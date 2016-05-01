@@ -16,6 +16,8 @@
 
 - 5²) välismaalane, kes taotleb tähtajalist elamisluba püsivalt Eestisse elama asumiseks;
 
+- 5³) erandina tähtajalist elamisluba püsivalt Eestisse elama asumiseks saava välismaalase abikaasa, alaealine laps ja täisealine laps, kes ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema;
+
 - 6) välismaalane, kellel puudub mõjuval põhjusel võimalus taotleda elamisluba Eesti välisesinduses;
 
 - 7) välismaalane, kellele on Politsei- ja Piirivalveamet Vabariigi Valitsuse liikme motiveeritud ettepaneku alusel selleks loa andnud põhjusel, et tema Eestisse saabumine on vajalik, lähtudes avalikust huvist;

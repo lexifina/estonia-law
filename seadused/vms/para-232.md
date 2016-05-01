@@ -20,7 +20,7 @@
 
 (2¹) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud elamisloa alusel elamise nõude asemel võib Eestis EL sinist kaarti omava välismaalase suhtes kohaldada nõuet, et ta on vahetult enne pikaajalise elaniku elamisloa taotluse esitamist elanud EL sinise kaardi alusel Euroopa Liidu liikmesriikides püsivalt vähemalt viis aastat, sealhulgas viimased kaks aastat EL sinise kaardi alusel Eestis.
 
-(2²) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud tingimuse täitmisel arvatakse vahetult enne pikaajalise elaniku elamisloa taotluse esitamisele eelneva Eestis püsivalt elamise aja hulka vahetult enne rahvusvahelise kaitse saamisele eelnenud varjupaigataotlejana elamise aeg ja rahvusvahelise kaitse saajana Eestis püsivalt elatud aeg.
+(2²) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud tingimuse täitmisel arvatakse vahetult enne pikaajalise elaniku elamisloa taotluse esitamisele eelneva Eestis püsivalt elamise aja hulka vahetult enne rahvusvahelise kaitse saamisele eelnenud rahvusvahelise kaitse taotlejana elamise aeg ja rahvusvahelise kaitse saajana Eestis püsivalt elamise aeg.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud elamisloa alusel elamise nõuet ja punkti 2 ei kohaldata välismaalase suhtes, kes on kaotanud Eesti kodakondsuse või kes on saanud ekslikult Eesti kodaniku isikut tõendava dokumendi, kuue kuu jooksul, arvates Eesti kodakondsuse kaotamisest või Eesti kodaniku isikut tõendava dokumendi kehtetuks tunnistamisest.
 
