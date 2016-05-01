@@ -25,3 +25,5 @@
 (3¹) Käesoleva paragrahvi lõikes 1 nimetatud nõuet abikaasa eelneva vähemalt kaheaastase Eestis elamise kohta ei kohaldata, kui abikaasa, kelle juurde elama asumiseks elamisluba antakse, on saanud elamisloa õppimiseks bakalaureuseõppes rahvusvahelise koostööprogrammi raames või riikidevahelise lepingu või kõrgkooli väliskoostöölepingu alusel või kui talle on määratud Eesti riigi poolt rahastatav või rahvusvaheliselt tunnustatud stipendium.
 
 (4) Euroopa Liidu sinise kaardi alusel Eestis elava välismaalase suhtes ja pikaajalise elaniku elamisluba omava välismaalase suhtes, kes on saanud pikaajalise elaniku elamisloa kui endine Euroopa Liidu sinise kaardi alusel Eestis elav välismaalane, ei kohaldata käesoleva paragrahvi lõikes 1 nimetatud elamisloa alusel nõuet eelneva vähemalt kaheaastase Eestis elamise kohta tema abikaasale elamisloa andmise tingimusena.
+
+(5) Käesoleva paragrahvi lõikes 1 nimetatud nõuet abikaasa eelneva vähemalt kaheaastase Eestis elamise kohta ei kohaldata, kui abikaasa, kelle juurde elama asumiseks elamisluba antakse, on saanud tähtajalise elamisloa käesoleva seaduse § 210³ alusel.

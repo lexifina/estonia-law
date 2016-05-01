@@ -16,4 +16,6 @@
 
 - 1) lähedasel sugulasel on tähtajaline elamisluba ning välismaalane ja lähedane sugulane, kelle juurde elama asumiseks elamisluba taotletakse, saabuvad Eestisse koos või
 
-- 2) lähedasel sugulasel on Euroopa Liidu sinine kaart.
+- 2) lähedasel sugulasel on Euroopa Liidu sinine kaart;
+
+- 3) lähedasel sugulasel on antud tähtajaline elamisluba käesoleva seaduse § 210³ alusel.

@@ -14,6 +14,8 @@
 
 - 6) välismaalane on rikkunud välismaalaste Eestisse saabumise, Eestis ajutise viibimise, Eestis elamise, Eestist lahkumise, Eestis töötamise või riigipiiri või ajutise kontrolljoone ületamise tingimusi;
 
+- 6¹) välismaalane on rikkunud välismaalasele rahvusvahelise kaitse andmise seaduse § 11 lõikes 1 või §-s 74¹ kehtestatud kohustust;
+
 - 7) on alust arvata, et välismaalase Eestisse saabumise tegelik eesmärk ei vasta väidetavale eesmärgile;
 
 - 8) on alust arvata, et välismaalane ei lahku viibimisaluse lõppedes Eestist, või
@@ -24,7 +26,7 @@
 
 - 1) välismaalane on esitanud võltsitud dokumente või valeandmeid menetluses tähtsust omavate asjaolude kohta, sealhulgas oma varasema tegevuse kohta, viisa, elamisloa või tööloa taotlemisel või elamisloa või tööloa pikendamise taotlemisel või Eesti kodakondsuse või Eesti kodaniku isikut tõendava dokumendi taotlemisel;
 
-- 2) välismaalane ei järgi põhiseaduslikku korda ning ei täida Eesti seadusi;
+- 2) välismaalane on rikkunud käesoleva seaduse §-s 11 kehtestatud kohustust;
 
 - 3) välismaalase tegevus on olnud suunatud või on suunatud või on põhjendatud alus arvata, et see on olnud või on suunatud Eesti riigi ja tema julgeoleku vastu;
 
