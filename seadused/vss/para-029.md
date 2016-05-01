@@ -18,7 +18,7 @@
 
 - 8) välismaalane on rikkunud välismaalaste Eestis viibimist või riigipiiri ületamist reguleerivaid õigusakte;
 
-- 9) välismaalane on esitanud valeandmeid või võltsitud dokumendi Eestis viibimise seadusliku aluse või selle pikendamise, Eesti kodakondsuse, varjupaiga või isikut tõendava dokumendi taotlemisel;
+- 9) välismaalane on esitanud valeandmeid või võltsitud dokumendi Eestis viibimise seadusliku aluse või selle pikendamise, Eesti kodakondsuse, rahvusvaheline kaitse või isikut tõendava dokumendi taotlemisel;
 
 - 10) välismaalasel on täitmata kohustusi Eesti riigi, riigiasutuse või kohaliku omavalitsuse ees.
 

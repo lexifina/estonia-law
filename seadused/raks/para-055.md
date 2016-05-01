@@ -1,6 +1,6 @@
 # § 55. Kalendripäeva keskmise tulu arvutamine
 
-(1) Kalendripäeva keskmine tulu arvutatakse, lähtudes Maksu- ja Tolliameti esitatud kindlustatud isikule arvestatud või makstud sotsiaalmaksu alusel arvutatud tulu andmetest ja käesoleva seaduse § 5 lõike 2 punktides 1, 2, 4 ja 5 ning lõigetes 3 ja 3¹ nimetatud isikute esitatud hüvitise saamise õigust tõendavatest andmetest. Kalendripäeva keskmise tulu arvutamisel ei võeta arvesse sotsiaalmaksuseaduse § 6 lõike 1 punktide 1–3 ja 6–14 ning lõigete 1¹ ja 1² alusel riigi, valla, linna või loomeliidu makstavat sotsiaalmaksu.
+(1) Kalendripäeva keskmine tulu arvutatakse, lähtudes Maksu- ja Tolliameti esitatud kindlustatud isikule arvestatud või makstud sotsiaalmaksu alusel arvutatud tulu andmetest ja käesoleva seaduse § 5 lõike 2 punktides 1, 2, 4 ja 5 ning lõigetes 3 ja 3¹ nimetatud isikute esitatud hüvitise saamise õigust tõendavatest andmetest. Kalendripäeva keskmise tulu arvutamisel ei võeta arvesse sotsiaalmaksuseaduse § 6 lõike 1 punktide 1–3 ja 6–15 ning lõigete 1¹ ja 1² alusel riigi, valla, linna või loomeliidu makstavat sotsiaalmaksu.
 
 (2) Käesoleva seaduse § 5 lõike 2 punkti 1 või 2 alusel kindlustatud isiku kalendripäeva keskmine tulu võrdub töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse alguspäeva kalendriaastale eelnenud kalendriaastal kindlustatud isikule arvestatud sotsiaalmaksu alusel arvutatud tulu ja arvu 365 jagatisega.
 
