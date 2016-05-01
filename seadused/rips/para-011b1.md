@@ -8,7 +8,7 @@
 
 (3) Riigipiiri ületaval kolmanda riigi kodanikul peab olema kehtiv välisriigi või rahvusvahelise organisatsiooni reisidokument, Eesti Vabariigi poolt antud välismaalase reisidokument või tagasipöördumise luba, kuhu on kantud viisa andmed, või esitab ta kontrollimisel lisaks reisidokumendile elamisluba või elamisõigust tõendava dokumendi, kui Euroopa Liidu õigusakt, välisleping või seadus ei sätesta teisiti.
 
-(3¹) Kolmanda riigi kodanikul, kellel puudub seaduslik alus või kehtiv reisidokument Eestisse sisenemiseks ning kes soovib taotleda Eestis varjupaika või ajutise kaitse elamisluba, lubatakse Eestisse siseneda pärast varjupaigataotluse või ajutise kaitse alusel elamisloa taotluse Politsei- ja Piirivalveametile esitamist juhul, kui ei ilmne välismaalasele rahvusvahelise kaitse andmise seaduse § 20 punktides 1 ja 2 ning paragrahvi 21 lõike 1 punktis 2 sätestatud asjaolusid.
+(3¹) Kolmanda riigi kodanikul, kellel puudub seaduslik alus või kehtiv reisidokument Eestisse sisenemiseks ning kes soovib taotleda Eestis rahvusvahelist kaitset või ajutise kaitse alusel elamisluba, lubatakse Eestisse siseneda pärast rahvusvahelise kaitse taotluse või ajutise kaitse alusel elamisloa taotluse Politsei- ja Piirivalveametile esitamist juhul, kui ei ilmne välismaalasele rahvusvahelise kaitse andmise seaduse § 20¹ punktis 1 ning § 21 lõike 1 punktides 1–3 sätestatud asjaolusid.
 
 (4) [Kehtetu]
 
