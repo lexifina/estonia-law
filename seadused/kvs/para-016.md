@@ -6,7 +6,7 @@
 
 (3) Ainult asutusesiseseks kasutamiseks on:
 
-- 1) avalikustatud deklaratsioonis käesoleva seaduse § 14 lõike 3 punktis 2 ja lõike 6 punktides 2 ja 3 nimetatud andmed ning abieluvaralepingu andmed, mida ei kanta abieluvararegistri kaardile;
+- 1) avalikustatud deklaratsioonis käesoleva seaduse § 14 lõike 6 punktides 2 ja 3 nimetatud andmed ning abieluvaralepingu andmed, mida ei kanta abieluvararegistri kaardile;
 
 - 2) deklaratsioonid, mille avalikustamine on lõppenud.
 
