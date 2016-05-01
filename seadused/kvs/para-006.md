@@ -1,4 +1,4 @@
-# § 6. Korruptsioonijuhtumist teatamine
+# § 6. Avaliku või erasektori korruptsioonijuhtumist teatamine
 
 (1) Ametiisikul ei ole lubatud varjata talle teada olevat käesoleva seaduse § 3 lõikes 1 sätestatud keelu rikkumist või muud korruptsioonijuhtumit.
 
@@ -8,4 +8,4 @@
 
 (4) Korruptsioonijuhtumist teatanud isiku kaitseks kohaldab kohus jagatud tõendamiskohustust. Kohtu poole pöörduv isik peab avalduses esitama faktilised asjaolud, mille alusel võib järeldada, et teda on ebavõrdselt koheldud. Kui isik, kelle vastu on avaldus esitatud, ei tõenda vastupidist, lähtutakse eeldusest, et ebavõrdne kohtlemine toimus korruptsioonijuhtumist teatamise tõttu.
 
-(5) Käesolevas paragrahvis sätestatud põhimõtteid kohaldatakse ka juhul, kui on teatatud väljaspool avaliku ülesande täitmist aset leidnud korruptsioonijuhtumist.
+(5) Käesoleva paragrahvi lõigetes 2–4 sätestatud põhimõtteid kohaldatakse ka juhul, kui ametiisik või muu isik on teatanud avalikus või erasektoris aset leidnud korruptsioonijuhtumist.

@@ -10,6 +10,8 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud juhul on ametiisikul keelatud anda oma alluvale ülesandeks teha toimingut või otsust tema asemel. Ametiisik peab käesoleva paragrahvi lõikes 1 nimetatud asjaolust viivitamata teavitama oma vahetut juhti või ametiisiku ametisse nimetamise õigusega isikut või organit, kes teeb toimingu või otsuse ise või annab selle ülesande teisele ametiisikule.
 
+(2¹) Kui toimingut või otsust ei saa teha ühise toimingu või otsuse tegemise pädevusega ametiisiku vahetu juht või ametiisiku ametisse nimetamise õigusega isik või organ või ametiisiku asendamine on võimatu, peab ametiisik käesoleva paragrahvi lõikes 1 nimetatud asjaolust viivitamata teavitama teisi ühise toimingu või otsuse tegemise ülesandega isikuid. Ühise toimingu või otsuse tegemiseks vajalik kvoorum on selle võrra väiksem, kui seadus ei näe ette muud taandamise korda.
+
 (3) Toimingupiiranguid ei kohaldata:
 
 - 1) õiguse üldakti vastuvõtmisel ja selle vastuvõtmises või ettevalmistamises osalemisel. Riigi ja kohaliku omavalitsuse eelarvet loetakse käesoleva seaduse tähenduses üldaktiks;
