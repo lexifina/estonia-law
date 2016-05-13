@@ -4,7 +4,7 @@
 
 (2) Otsuse-eelnõu arutatakse ühel lugemisel. Eelnõu menetlemine toimub käesoleva peatüki 2. ja 3. jao sätete kohaselt käesolevas paragrahvis ettenähtud erisustega.
 
-(3) Otsuse-eelnõule muudatusettepanekute esitamise tähtaja määrab Riigikogu esimees eelnõu menetlusse võtmisel. Muudatusettepanekuid võivad esitada Euroopa Liidu asjade komisjon, põhiseaduskomisjon ja fraktsioonid.
+(3) Otsuse-eelnõule muudatusettepanekute esitamise tähtaja määrab Riigikogu juhatus eelnõu menetlusse võtmisel. Muudatusettepanekuid võivad esitada Euroopa Liidu asjade komisjon, põhiseaduskomisjon ja fraktsioonid.
 
 (4) Otsuse-eelnõu lugemise käigus esinevad ettekannetega eelnõu esitaja ning juhtivkomisjoni esindaja. Riigikogu liige võib kummalegi ettekandjale esitada ühe suulise küsimuse.
 
