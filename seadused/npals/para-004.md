@@ -12,6 +12,8 @@
 
 (5¹) V nimekirjas loetletud ainete käitlemisele kohaldatakse üksnes käesoleva seaduse § 3 lõikes 1¹ sätestatud piirangut.
 
+(5²) VI nimekirjas loetletud ainete rühmadele kohaldatakse I nimekirjas loetletud ainetele kehtestatud piiranguid.
+
 (6) [Kehtetu]
 
 (7) [Kehtetu]

@@ -1,8 +1,8 @@
-# § 9. Narkootiliste, psühhotroopsete ja lähteainete lõplik identifitseerimine
+# § 9. Narkootiliste ja psühhotroopsete ainete ning nende lähteainete ja uute psühhoaktiivsete ainete lõplik identifitseerimine
 
-(1) Narkootiliste, psühhotroopsete ja lähteainete lõpliku identifitseerimise tagab riiklik ekspertiisiasutus.
+(1) Narkootiliste ja psühhotroopsete ainete ning nende lähteainete ja uute psühhoaktiivsete ainete lõpliku identifitseerimise tagab riiklik ekspertiisiasutus.
 
-(2) Narkootilisi, psühhotroopseid ja lähteaineid sisaldavate ravimite ja nende kõlblikkuse määramise tagab Ravimiamet.
+(2) Narkootilisi ja psühhotroopseid aineid ning nende lähteaineid sisaldavate ravimite ja nende kõlblikkuse määramise tagab Ravimiamet.
 
 (3) Narkootiliste ja psühhotroopsete ainete lõpliku identifitseerimise inimpäritoluga bioloogilistest materjalidest tagab riiklik ekspertiisiasutus.
 
