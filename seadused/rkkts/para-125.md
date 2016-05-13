@@ -2,7 +2,7 @@
 
 (1) Kui põhiseaduskomisjon teeb Riigikogule ettepaneku muuta põhiseadust rahvahääletusega, algatab ta enne põhiseaduse muutmise seaduse eelnõu kolmandat lugemist Riigikogu otsuse eelnõu rahvahääletuse korraldamiseks.
 
-(2) Otsuse-eelnõule määrab muudatusettepanekute esitamise tähtaja Riigikogu esimees eelnõu menetlusse võtmisel. Muudatusettepanekuid võivad esitada üksnes fraktsioonid.
+(2) Otsuse-eelnõule määrab muudatusettepanekute esitamise tähtaja Riigikogu juhatus eelnõu menetlusse võtmisel. Muudatusettepanekuid võivad esitada üksnes fraktsioonid.
 
 (3) Käesolevas paragrahvis ettenähtud juhul toimub põhiseaduse muutmise seaduse eelnõu kolmas lugemine koos rahvahääletuse korraldamise otsuse eelnõu lugemisega, kusjuures esmalt arutatakse põhiseaduse muutmise seaduse eelnõu ning pärast esitatud muudatusettepanekute hääletamist arutatakse otsuse-eelnõu.
 
