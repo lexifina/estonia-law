@@ -10,7 +10,7 @@
 
 - 1) ei vasta käesoleva paragrahvi lõikes 1 nimetatud nõuetele;
 
-- 2) ei ole edukalt läbinud käesoleva seaduse §-s 46⁷ nimetatud taustakontrolli.
+- 2) ei ole edukalt läbinud käesoleva seaduse §-s 46⁹ nimetatud taustakontrolli.
 
 (3) Õhusõiduki meeskonnaliikme sertifikaadi väljaandmise korra ja sertifikaadi vormi kehtestab valdkonna eest vastutav minister.
 

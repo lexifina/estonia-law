@@ -8,7 +8,9 @@
 
 - 3) lennuintsident Euroopa Parlamendi ja nõukogu määruse (EL) nr 996/2010 mõistes;
 
-- 4) vahejuhtum.
+- 4) vahetu mõjuta ohutusjuhtum.
+
+(1¹) Lennuohutust mõjutavatest juhtumitest teatatakse vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) nr 376/2014, mis käsitleb tsiviillennunduses toimunud juhtumitest teatamist ning juhtumite analüüsi ja järelmeid, millega muudetakse Euroopa Parlamendi ja nõukogu määrust (EL) nr 996/2010 ning tunnistatakse kehtetuks Euroopa Parlamendi ja nõukogu direktiiv 2003/42/EÜ ja komisjoni määrused (EÜ) nr 1321/2007 ja (EÜ) nr 1330/2007 (ELT L 122, 24.04.2014, lk 18–43).
 
 (2) [Kehtetu]
 
@@ -16,24 +18,26 @@
 
 (4) [Kehtetu]
 
-(5) Vahejuhtum on tegevuse katkemine, puudus, viga või muu mittetavapärane asjaolu, mis mõjutas või oleks võinud mõjutada lennuohutust, kuid mille tagajärjel ei toimunud sündmust, mida saab määratleda lennuõnnetuse või tõsise lennuintsidendina.
+(5) Vahetu mõjuta ohutusjuhtum on iga juhtum, mis ei ole oma iseloomult lennuõnnetus, tõsine lennuintsident või lennuintsident, kuid mis võib teatud kokkulangevuste korral selleks muutuda.
 
-(6) Lennuõnnetusest ja tõsisest lennuintsidendist peab iga asjaomane isik, kellel on teada lennuõnnetuse või tõsise lennuintsidendi toimumine, viivitamata teavitama Ohutusjuurdluse Keskust. Õhusõiduki kapten või kui temal ei ole see võimalik, siis õhusõiduki omanik, valdaja või käitaja peab esitama lennuõnnetuse või tõsise lennuintsidendi kohta kirjaliku ettekande Ohutusjuurdluse Keskusele hiljemalt 24 tunni jooksul lennuõnnetuse või tõsise lennuintsidendi toimumisest arvates.
+(5¹) Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 6 lõike 3 mõistes on pädevad asutused Lennuamet ja Ohutusjuurdluse Keskus.
 
-(7) Õhusõiduki kapten või, kui temal ei ole see võimalik, siis õhusõiduki omanik, valdaja või käitaja on kohustatud viivitamata teatama toimunud vahejuhtumist Lennuametile ja esitama juhtunust 72 tunni jooksul kirjaliku ettekande. Lennuamet edastab saadud teabe viivitamata Ohutusjuurdluse Keskusele.
+(5²) Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 4 lõikes 6 nimetatud isikud teatavad kõikidest lennuohutust mõjutavatest juhtumitest Lennuametile. Lennuõnnetusest ja tõsisest lennuintsidendist teatatakse lisaks Lennuametile ka Ohutusjuurdluse Keskusele.
 
-(8) Lisaks käesoleva paragrahvi lõigetes 6 ja 7 nimetatud isikutele on lennuohutust mõjutavast juhtumist kohustatud teatama:
+(5³) Lennuohutust mõjutavast juhtumist teatanud isik koostab juhtumi kohta ettekande ning esitab selle Lennuametile Euroopa teatamisportaali kaudu või Lennuameti eelneval heakskiidul organisatsiooni teatamissüsteemi kaudu. Ettekanne koostatakse vormingus, mis ühildub Euroopa ohutusjuhtumite keskandmebaasi (European Coordination Centre for Accident and Incident Reporting Systems – ECCAIRS) tarkvara ning taksonoomilise süsteemiga (Aviation Data Reporting Program – ADREP).
 
-- 1) isik, kes Lennuameti järelevalve all tegeleb gaasiturbiinmootoriga õhusõiduki või ühisõhusõiduki või selle mis tahes seadme või osa kavandamise, tootmise, tehnilise hoolduse või täiustamisega;
+(5⁴) Lennuamet on Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 6 lõike 3 mõistes teabeedastuse kontaktpunkt ning edastab teabe lennuohutust mõjutavate juhtumite kohta Euroopa kesksesse andmekogusse (European Central Repository).
 
-- 2) isik, kes Lennuameti järelevalve all allkirjastab gaasiturbiinmootoriga õhusõiduki või ühisõhusõiduki või selle mis tahes seadme või osa hooldustööde lehe või hooldustõendi;
+(5⁵) Juhtumitest, mida ei käsitleta Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 rakendusmäärustes või mille kohta on teavet kogutud Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 5 kohase vabatahtliku teatamise süsteemi kaudu, tuleb teatada Lennuametile nimetatud määruses sätestatud teatamise nõuete kohaselt.
 
-- 3) isik, kes täidab ametiülesannet, mis eeldab Lennuameti või mõne teise Euroopa Liidu liikmesriigi pädeva asutuse poolt antud luba töötamiseks lennujuhi või lennuinformaatorina;
+(5⁶) Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 16 lõigete 6, 9 ja 11 rakendamise eest vastutav asutus on Lennuamet.
 
-- 4) ärilisele lennutegevusele ja mittetulunduslikule lennutegevusele avatud lennuvälja või kopteriväljaku käitaja;
+(5⁷) Eestis kohaldatakse ka Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008 II lisas nimetatud õhusõidukite käitajatele Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 nõudeid.
 
-- 5) isik, kes täidab ametiülesannet, mis on seotud Lennuameti poolt sertifitseeritavate aeronavigatsiooniseadmete paigaldamise, muutmise, tehnohoolduse, remondi, ülevaatuse, lennukontrolli või järelevalvega;
+(6) [Kehtetu]
 
-- 6) isik, kes täidab ärilisele lennutegevusele ja mittetulunduslikule lennutegevusele avatud lennuväljal või kopteriväljakul õhusõiduki maapealse teenindusega seotud ametiülesandeid, kaasa arvatud tankimine, teenindus, lastiplaani koostamine, lastimine, jäätõrje ja pukseerimine.
+(7) [Kehtetu]
 
-(9) Lennuohutust mõjutavast juhtumist teatamise korra kehtestab valdkonna eest vastutav minister.
+(8) [Kehtetu]
+
+(9) [Kehtetu]
