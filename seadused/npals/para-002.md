@@ -2,9 +2,11 @@
 
 Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
-- 1) narkootilised ja psühhotroopsed ained – käesoleva seaduse § 3¹ lõike 1 alusel kehtestatud nimekirjas loetletud ained ja nende ainete stereoisomeerid, estrid, eetrid ja soolad ning nimetatud aineid sisaldavad ravimid;
+- 1) narkootilised ja psühhotroopsed ained – käesoleva seaduse § 3¹ lõike 1 alusel kehtestatud nimekirjades loetletud ained ja ainete rühmadesse kuuluvad ained ning nende ainete isomeerid, estrid, eetrid ja soolad ning nimetatud aineid sisaldavad ravimid;
 
-- 1¹) uus psühhoaktiivne aine – psühhoaktiivset toimet avaldav aine, mis ei ole kantud käesoleva seaduse § 3¹ lõike 1 alusel kehtestatud nimekirja;
+- 1¹) uus psühhoaktiivne aine – psühhoaktiivset toimet avaldav aine, mis ei ole kantud käesoleva seaduse § 3¹ lõike 1 alusel kehtestatud nimekirja või ei kuulu nimekirjas loetletud ainete rühma;
+
+- 1²) narkootiliste ja psühhotroopsete ainete rühm – käesoleva seaduse § 3¹ lõike 1 alusel kehtestatud VI nimekirjas loetletud ainete rühma kuuluvad ühesuguse üldise struktuurivalemiga ained;
 
 - 2) lähteained – Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 273/2004 narkootikumide lähteainete kohta (ELT L 047, 18.02.2004, lk 1–10) artikli 2 alapunktis a ja nõukogu määruse (EÜ) nr 111/2005, millega kehtestatakse ühenduse ja kolmandate riikide vahelise narkootikumide lähteainetega kauplemise järelevalve eeskirjad (ELT L 022, 26.01.2005, lk 1–10), artikli 2 alapunktis a nimetatud ained;
 
