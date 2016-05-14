@@ -12,6 +12,6 @@
 
 - 4) droogidele;
 
-- 5) akvaariumikaladel, puurilindudel, terraariumiloomadel, pisinärilistel ja lemmikloomadena peetavatel tuhkrutel ja küülikutel kasutamiseks ettenähtud ravimitele juhul, kui on välistatud nende ravimite kasutamine teistel loomaliikidel;
+- 5) akvaariumikaladel, puurilindudel, terraariumiloomadel, pisinärilistel ja lemmikloomadena peetavatel tuhkrutel ja küülikutel kasutamiseks ettenähtud ravimitele (edaspidi müügiloa kohustuseta veterinaarravim) juhul, kui on välistatud nende ravimite kasutamine teistel loomaliikidel;
 
 - 6) uudsetele ravimitele, mis on erandkorras valmistatud arsti ettekirjutusel ja kutsealasel vastutusel kasutamiseks konkreetsele patsiendile statsionaarse tervishoiuteenuse osutamisel Eestis.

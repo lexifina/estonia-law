@@ -1,11 +1,9 @@
-# § 80. Ravimikood ja koodikeskus
+# § 80. Pakendikood
 
-(1) Ravimikood on unikaalne numbrite kombinatsioon ravimi nimetuse, pakendi ja ravimvormi identifitseerimiseks.
+(1) Pakendikood on unikaalne numbrite kombinatsioon käesoleva seaduse § 79 lõikes 3 nimetatud ravimite ja toodete identifitseerimiseks.
 
-(2) Koodikeskus on Vabariigi Valitsuse poolt valdkonna eest vastutava ministri ettepanekul Ravimiameti juurde loodud riiklik register. Koodikeskuse pidamise põhimääruse kehtestab Vabariigi Valitsus.
+(2) Pakendikoodi kasutamine on kohustuslik kõikidele ravimi müügiloa hoidjatele ja ravimi käitlemise tegevusluba omavatele isikutele.
 
-(3) Koodikeskus annab ravimikoodi müügiloaga ravimi igale pakendisuurusele pärast ravimi müügiloa väljaandmist, sisseveetava müügiloata ravimi igale pakendisuurusele eriluba esmakordselt välja andes, apteegis seeriaviisiliselt või ekstemporaalselt valmistatud ravimitele ning Eesti Haigekassa poolt tasu maksmise kohustusega ülevõetavatele meditsiiniseadmetele ning imikute toitesegudele ja fenüülalaniini mittesisaldavatele toitainetele Eesti Haigekassa, apteegiteenuse osutaja või ravimi müügiloa hoidja taotluse alusel.
+(3) Ravimiregister annab pakendikoodi igale pakendisuurusele. Pakendikood antakse müügiloaga ravimile pärast ravimi müügiloa väljaandmist, müügiloata ravimile eriloa esmakordsel väljaandmisel, sellisele eritoidule ja toidulisandile, mille eest tasu maksmise kohustuse võtab üle Eesti Haigekassa, Eesti Haigekassa või Sotsiaalministeeriumi teavituse alusel ning müügiloa kohustuseta veterinaarravimile turustaja teavituse alusel.
 
-(4) Ravimikoodi kasutamine on kohustuslik kõikidele ravimi müügiloa hoidjatele ja ravimi käitlemise tegevusluba omavatele isikutele.
-
-(5) Valdkonna eest vastutav minister kehtestab määrusega ravimite kodeerimise ning ravimikoodi kasutamise korra.
+(4) Valdkonna eest vastutav minister kehtestab määrusega ravimiregistris sisalduvate ravimite ja toodete kodeerimise ning pakendikoodi kasutamise korra.

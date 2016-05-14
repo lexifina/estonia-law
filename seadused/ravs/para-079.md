@@ -1,9 +1,17 @@
 # § 79. Ravimiregister
 
-(1) Ravimiregister on Vabariigi Valitsuse poolt valdkonna eest vastutava ministri ettepanekul asutatud Eestis kehtiva müügiloaga ravimite riiklik register. Ravimiregistri pidamise põhimääruse kehtestab Vabariigi Valitsus.
+(1) Ravimiregister on valdkonna eest vastutava ministri poolt Ravimiameti juurde loodud riiklik register. Ravimiregistri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Ravimiregistri vastutavaks ja volitatud töötlejaks on Ravimiamet.
+(2) Ravimiregistri pidamise eesmärk on:
 
-(3) Ravimiregister sisaldab ravimi müügiloa andmeid, avalikku hinnanguaruannet koos riskijuhtimiskava kokkuvõttega, ravimi omaduste kokkuvõtet, pakendi infolehte ja pakendi märgistust. Ravimiregister on seotud Euroopa ravimite veebiportaaliga.
+- 1) identifitseerida Eestis turustatavaid ravimeid ning selliseid eritoite ja toidulisandeid, mille eest tasu maksmise kohustuse võtab üle Eesti Haigekassa, tervishoius kasutatavates infosüsteemides ja teabevahetuses igale pakendisuurusele omistatud ainulaadse koodi kaudu;
 
-(4) Ravimiregistri andmed on avalikud. Andmed avalikustatakse volitatud töötleja veebilehel.
+- 2) anda avalikkusele teavet käesoleva lõike punktis 1 nimetatud ravimite ja toodete kohta;
+
+- 3) pidada arvestust käesoleva lõike punktis 1 nimetatud ravimite ja toodete kohta.
+
+(3) Ravimiregistris töödeldakse andmeid Eestis kehtiva müügiloaga ravimite, Eestis turustatavate müügiloata ravimite ja müügiloa kohustuseta veterinaarravimite kohta ning selliste eritoitude ja toidulisandite kohta, mille eest tasu maksmise kohustuse võtab üle Eesti Haigekassa. Ravimiregister on seotud Euroopa ravimite veebiportaaliga.
+
+(4) Ravimiregistri vastutavad töötlejad on Ravimiamet ja Sotsiaalministeerium. Vastutava töötleja ülesannete edasi volitamine ei ole lubatud.
+
+(5) Andmed avalikustatakse Ravimiameti veebilehel, välja arvatud hinnakokkuleppega kehtestatud ravimpreparaatide hindade kohta, mis on juurdepääsupiiranguga. Kõik andmed on kättesaadavad X-tee kaudu.

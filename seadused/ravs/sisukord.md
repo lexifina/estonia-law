@@ -54,7 +54,7 @@
 
   - 3. jaotis Müügiloa saamise järgne mittesekkuv ohutusuuring
 
-- 6. jagu Ravimiregister, koodikeskus, ravimikood ja retseptikeskus
+- 6. jagu Ravimiregister, pakendikood ja retseptikeskus
 
 4. peatükk RAVIMIREKLAAM NING RAVIMI MÜÜGI JA MÄÄRAMISE MÕJUTAMINE KINGITUSTEGA
 
