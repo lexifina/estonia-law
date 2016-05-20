@@ -7,3 +7,7 @@
 (3) Käesoleva seaduse § 18 lõiget 4 kohaldatakse 2016. aasta 1. juulini.
 
 (4) Käesoleva seaduse § 18 lõiget 3 kohaldatakse alates 2016. aasta 1. juulist.
+
+(5) Enne 2016. aasta 20. maid kehtinud nõuetele vastavaid tubakatooteid võib müüa kuni 2017. aasta 20. maini.
+
+(6) Käesoleva seaduse § 8 lõikeid 5 ja 6 kohaldatakse eristava maitse või lõhnaga sigarettidele ja sigarettideks keeratavale suitsetamistubakale, mille müügimaht Euroopa Liidus on vähemalt 3 protsenti konkreetses tootekategoorias, alates 2020. aasta 20. maist.
