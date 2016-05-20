@@ -1,3 +1,9 @@
-# § 17. Sigarettide hulk müügipakendis
+# § 17. Tubakatoote ja tubakatootega seonduva toote hulk müügipakendis
 
-Sigarettide müügipakend peab sisaldama vähemalt 20 sigaretti.
+(1) Sigarettide müügipakend peab sisaldama vähemalt 20 sigaretti.
+
+(2) Suitsetamistubaka müügipakend peab sisaldama vähemalt 30 grammi tubakat.
+
+(3) Nikotiini sisaldava ühekordse elektroonilise sigareti ja ühekordselt kasutatava täitekapsli või mahuti maht ei tohi olla suurem kui kaks milliliitrit.
+
+(4) Nikotiini sisaldava elektroonilise sigareti täitevedeliku pakendi maht ei tohi olla suurem kui kümme milliliitrit.

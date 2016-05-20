@@ -1,43 +1,51 @@
-# § 13. Suitsetatava tubakatoote terviseohu hoiatused
+# § 13. Tubakatoote terviseohu hoiatused
 
-(1) Suitsetatava tubakatoote terviseohu hoiatused jagunevad terviseohu üldhoiatusteks ja terviseohu lisahoiatusteks.
+(1) Tubakatoote terviseohu hoiatused jagunevad terviseohu üldhoiatusteks, terviseohu lisateabeks ja terviseohu ühendhoiatusteks.
 
-(2) Terviseohu üldhoiatused on järgmised eestikeelsed tekstid:
+(2) Terviseohu üldhoiatus on järgmine eestikeelne tekst:
 
-- 1) «Suitsetamine võib tappa.»;
+„Suitsetamine tapab – loobu kohe.”.
 
-- 2) «Suitsetamine kahjustab raskelt sinu ja sind ümbritsevate inimeste tervist.»
+(3) Terviseohu lisateave on järgmine eestikeelne tekst:
 
-(3) Terviseohu lisahoiatused on järgmised eestikeelsed tekstid:
+„Tubakasuits sisaldab üle 70 teadaolevalt vähki tekitava aine.”.
 
-- 1) «Suitsetamine lühendab eluiga.»;
+(4) Terviseohu ühendhoiatus koosneb eestikeelsest teksthoiatusest ning sellele vastavast Euroopa Parlamendi ja nõukogu direktiivi 2014/40/EL tubaka- ja seonduvate toodete tootmist, esitlemist ja müüki käsitlevate liikmesriikide õigus- ja haldusnormide ühtlustamise kohta ning millega tunnistatakse kehtetuks direktiiv 2001/37/EÜ (ELT L 127, 29.04.2014, lk 1–38) (edaspidi tubakadirektiiv) II lisas esitatud värvifotost ja teabest suitsetamisest loobumise kohta, milleks on järgmine eestikeelne tekst: „Loobumisel leiad abi www.tubakainfo.ee”.
 
-- 2) «Suitsetamine ahendab artereid ning põhjustab südameinfarkti ja ajurabandust.»;
+(5) Terviseohu ühendhoiatuses kasutatakse järgmisi eestikeelseid teksthoiatusi:
 
-- 3) «Suitsetamine põhjustab kopsuvähki.»;
+- 1) „Suitsetamine põhjustab igast kümnest kopsuvähijuhtumist üheksa.”;
 
-- 4) «Raseduse ajal suitsetamine kahjustab sinu last.»;
+- 2) „Suitsetamine põhjustab suu- ja kurguvähki.”;
 
-- 5) «Kaitse lapsi: ära sunni neid hingama tubakasuitsu.»;
+- 3) „Suitsetamine rikub kopse.”;
 
-- 6) «Suitsetamisest loobumiseks saad abi arstilt või apteekrilt.»;
+- 4) „Suitsetamine põhjustab südamerabandust.”;
 
-- 7) «Suitsetamine tekitab kergesti sõltuvust. Ära alusta!»;
+- 5) „Suitsetamine põhjustab ajurabandust ja invaliidsust.”;
 
-- 8) «Suitsetamisest loobumine vähendab ohtu haigestuda südame- ja kopsuhaigustesse.»;
+- 6) „Suitsetamine ummistab veresooni.”;
 
-- 9) «Suitsetamine võib põhjustada aeglase ja valuliku surma.»;
+- 7) „Suitsetamine suurendab nägemise kaotuse riski.”;
 
-- 10) «Otsi abi suitsetamisest loobumiseks: küsi nõu oma perearstilt või apteekrilt.»;
+- 8) „Suitsetamine kahjustab hambaid ja igemeid.”;
 
-- 11) «Suitsetamine põhjustab vereringehäireid ja impotentsust.»;
+- 9) „Suitsetamine võib tappa su lapse juba emaüsas.”;
 
-- 12) «Suitsetamisega kaasneb naha kiire vananemine.»;
+- 10) „Suitsetades kahjustad sa oma lapsi, pereliikmeid ja sõpru.”;
 
-- 13) «Suitsetamine kahjustab spermat ja vähendab viljakust.»;
+- 11) „Suitsetajate lastest saavad suurema tõenäosusega ka suitsetajad.”;
 
-- 14) «Tubakasuits sisaldab benseeni, nitrosoamiini, formaldehüüdi ja sinihapet.»
+- 12) „Loobu juba täna – jää ellu oma lähedaste heaks.”;
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud terviseohu üldhoiatus kantakse suitsetatava tubakatoote müügipakendile ja seda vahetult ümbritsevale rühmapakendile korrapäraselt vaheldumisi. Terviseohu üldhoiatus kantakse müügipakendi kõige nähtavamale pinnale ja müügipakendit vahetult ümbritseva rühmapakendi pinnale. Läbipaistvast ümbrisest rühmapakendile terviseohu üldhoiatust ei kanta.
+- 13) „Suitsetamine vähendab viljakust.”;
 
-(5) Käesoleva paragrahvi lõikes 3 loetletud terviseohu lisahoiatus kantakse suitsetatava tubakatoote müügipakendile ja seda vahetult ümbritsevale rühmapakendile korrapäraselt vaheldumisi. Terviseohu lisahoiatus kantakse müügipakendi teisele hästi nähtavale pinnale ja müügipakendit vahetult ümbritseva rühmapakendi pinnale. Läbipaistvast ümbrisest rühmapakendile terviseohu lisahoiatust ei kanta.
+- 14) „Suitsetamine suurendab impotentsusriski.”.
+
+(6) Terviseohu ühendhoiatused jaotatakse tubakadirektiivi II lisa kohaselt kolme rühma, millest iga rühma kasutatakse teatud aastal ja mis vahelduvad korrapäraselt igal aastal.
+
+(7) Sigarettide ja suitsetamistubaka müügipakendi ja seda vahetult ümbritseva rühmapakendi kõige nähtavamale pinnale ning teisele hästi nähtavale pinnale kantakse käesoleva paragrahvi lõikes 4 nimetatud terviseohu ühendhoiatused sellel aastal kasutusel olevast ühendhoiatuste rühmast ja need vahelduvad korrapäraselt.
+
+(8) Käesoleva paragrahvi lõikes 2 nimetatud terviseohu üldhoiatus ja lõikes 3 nimetatud terviseohu lisateave kantakse sigarettide ja suitsetamistubaka müügipakendi ja seda vahetult ümbritseva rühmapakendi külgpinnale.
+
+(9) Sigarite ja sigarillode müügipakendi ja seda vahetult ümbritseva rühmapakendi kõige nähtavamale pinnale kantakse käesoleva paragrahvi lõikes 2 nimetatud terviseohu üldhoiatus ja teave suitsetamisest loobumise kohta, milleks on järgmine eestikeelne tekst: „Loobumisel leiad abi www.tubakainfo.ee”. Müügipakendi ja seda vahetult ümbritseva rühmapakendi teisele hästi nähtavale pinnale kantakse käesoleva paragrahvi lõikes 5 nimetatud ühendhoiatuse teksthoiatused, mis vahelduvad korrapäraselt.
