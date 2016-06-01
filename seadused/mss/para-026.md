@@ -10,7 +10,7 @@
 
 - 2) in vitro diagnostikameditsiiniseadmega tehtav toiming hõlmab analüütilist tehnoloogiat, mida pole varasema kolme aasta jooksul turul saadaval olnud.
 
-(3¹) Iga isik, kes Eestis laseb turule või võtab kasutusele II a, II b või III riskiklassi meditsiiniseadme või aktiivse siirdatava meditsiiniseadme või levitab seda esmakordselt või kasutab esmakordselt professionaalselt, teavitab sellest Terviseametit kümne päeva jooksul seadme turule laskmisest, kasutuselevõtust, esmakordsest levitamisest või professionaalse kasutamise alustamisest arvates.
+(3¹) Iga isik, kes esmakordselt Eestis levitab või kasutab professionaalselt II a, II b või III riskiklassi meditsiiniseadet või aktiivset siirdatavat meditsiiniseadet, teavitab sellest Terviseametit kümne päeva jooksul seadme esmakordsest levitamisest või professionaalse kasutamise alustamisest arvates.
 
 (3²) Kui Terviseametile esitatud andmed on puudulikud või ei vasta nõuetele, on Terviseametil õigus peatada meditsiiniseadme müük või levitamine ajani, kuni puudused on kõrvaldatud.
 
