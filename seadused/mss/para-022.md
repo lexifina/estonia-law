@@ -38,6 +38,6 @@
 
 (10) Meditsiiniseadme kliinilise uuringu tegija peab uuringu peatama või lõpetama kohe pärast Terviseameti asjakohase otsuse kättesaamist.
 
-(11) CE-märgiga meditsiiniseadme suhtes ei kohaldata käesoleva paragrahvi lõikeid 2–6, välja arvatud juhul, kui kliiniline uuring tehakse seadme sihtotstarbekohast kasutust arvestamata.
+(11) CE-märgisega meditsiiniseadme suhtes ei kohaldata käesoleva paragrahvi lõikeid 2–6, välja arvatud juhul, kui kliiniline uuring tehakse seadme sihtotstarbekohast kasutust arvestamata.
 
 (12) Meditsiiniseadme kliinilise uuringu taotluses esitatud andmed on konfidentsiaalsed.
