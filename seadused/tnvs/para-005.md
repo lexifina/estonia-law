@@ -6,7 +6,7 @@
 
 (3) Kui tootele on õigusaktiga ette nähtud selle vastavushindamine, ei või seda toodet turule lasta ega kasutusele võtta, kui ei ole järgitud õigusaktis sätestatud toote vastavushindamise korda.
 
-(4) Vabariigi Valitsus või tema volitatud minister võib määrusega kehtestada tootele nõuded ja nendele nõuetele vastavuse tõendamise korra ning määrata turujärelevalveasutuse, kes teeb turujärelevalvet nende nõuete täitmise üle.
+(4) Vabariigi Valitsus, tema volitatud minister ja valdkonna eest vastutav minister võib määrusega kehtestada tootele nõuded ja nendele nõuetele vastavuse tõendamise korra ning määrata turujärelevalveasutuse, kes teeb turujärelevalvet nende nõuete täitmise üle.
 
 (5) Käesoleva seaduse alusel kehtestatavad nõuded võivad lähtuda eesmärgist tagada inimeste tervis ja ohutus. Samuti võivad käesoleva seaduse alusel kehtestatavad nõuded lähtuda muust avaliku huvi kaitse aspektist, sealhulgas tarbijakaitse, tööohutuse, ühilduvuse, koostoimevõime või energia- või keskkonnasäästlikkuse tagamise vajadusest. Tootele nõuete kehtestamisel arvestatakse ka käesoleva seaduse 5. peatüki 1. jaost tulenevaid reegleid.
 

@@ -48,6 +48,6 @@
 
 (3) Sideettevõtja on kohustatud tegema avalikkusele kättesaadavaks oma veebilehel või veebilehe puudumisel muul mõistlikul viisil käesoleva paragrahvi lõike 1 punktides 1, 2 ja 4–19 nimetatud tingimused, samuti lõike 2 punktis 2 nimetatud tingimuse ning tema poolt sideteenuse osutamiseks kehtestatud muud tüüptingimused.
 
-(4) Sideettevõtja on kohustatud sideteenuse lepingu sõlmimisel pakkuma tarbijale vastavasisulise nõude esitamise korral võimalust sõlmida üheaastase tähtajaga sideteenuse leping.
+(4) Sideettevõtja on kohustatud sideteenuse lepingu sõlmimisel teavitama tarbijat võimalusest sõlmida leping, mille maksimaalne kestus on üks aasta.
 
 (5) Tarbijaga sõlmitava tähtajalise sideteenuse lepingu esialgne miinimumperiood ei tohi ületada kahte aastat.

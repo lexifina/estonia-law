@@ -13,3 +13,5 @@
 - 4) universaalteenuse taskukohase tasu prognoosi järgmiseks kalendriaastaks.
 
 (3) Tehnilise Järelevalve Amet koostab ja esitab üks kord kolme kuu jooksul Majandus- ja Kommunikatsiooniministeeriumile ülevaate elektroonilise side valdkonnas toimunud muutustest koos sideteenuse turu peamiste näitajate statistiliste andmetega.
+
+(4) Tehnilise Järelevalve Amet esitab Euroopa Komisjonile aruande käesoleva seaduse 11¹. peatüki kohaldamise kohta vähemalt iga kahe aasta järel.

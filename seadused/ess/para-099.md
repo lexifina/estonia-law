@@ -4,6 +4,8 @@
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule võib sideettevõtja muuta sideteenuse lepingut vastavalt sideteenuse lepingus sätestatud tingimustele.
 
-(3) Sideettevõtja peab teavitama kirjalikult lõppkasutajat sideteenuse lepingu muutmise kavatsusest vähemalt üks kuu ette ning esitama teates selgitused selle kohta, et lõppkasutajal on õigus muudatustega mittenõustumise korral leping üles öelda. Kokkulepe, mis kohustab lõppkasutajat maksma leppetrahvi lepingu ülesütlemise korral seoses selle muutmisega sideettevõtja poolt, on tühine.
+(3) Sideettevõtja teavitab lõppkasutajat sideteenuse lepingu tingimuste muutmise kavatsusest vähemalt üks kuu ette lepingus kokkulepitud viisil. Teade pealkirjastatakse ˮLepingu muutmineˮ ning teatesse märgitakse muudetavad tingimused, lõppkasutaja õigus muudatustega mittenõustumisel leping leppetrahvita üles öelda, tingimuste muutmise põhjus ja õiguslik alus.
 
-(4) Käesoleva paragrahvi lõikes 3 sätestatud teavitamiskohustuse täitmiseks võib sideettevõtja avaldada teate oma veebilehel või veebilehe puudumisel vähemalt ühes üleriigilise levikuga päevalehes.
+(3¹) Kõnekaardi lõppkasutajat teavitab sideettevõtja käesoleva paragrahvi lõikes 3 sätestatud kohustuse täitmiseks lühisõnumiga kõnekaardi numbril ja teatega sideettevõtja veebilehel. Lühisõnumile lisatakse otseviide sideettevõtja veebilehel asuvale täpsemale muudatuse sisule.
+
+(4) [Kehtetu]

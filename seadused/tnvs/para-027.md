@@ -4,6 +4,6 @@
 
 (2) Vastavushindamisasutusena võib tegutseda ka Euroopa Liidu ja kolmanda riigi vahel sõlmitud vastastikuse tunnustamise lepingus nimetatud asutus.
 
-(3) Eestis asutatud isikule annab vastavushindamisasutuse tegevusloa, selle kehtivuse peatab ja tunnistab kehtetuks Majandus- ja Kommunikatsiooniministeeriumi juurde loodud komisjon (edaspidi vastavushindamisasutuste komisjon). Vastavushindamisasutuste komisjoni asjaajamist korraldab Majandus- ja Kommunikatsiooniministeerium.
+(3) [Kehtetu]
 
-(4) Vastavushindamisasutuste komisjoni moodustamise korra ja töökorra ning komisjoni otsusele esitatavad nõuded kehtestab Vabariigi Valitsus määrusega.
+(4) [Kehtetu]

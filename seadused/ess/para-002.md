@@ -4,13 +4,13 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 1) alamkliendiliin on fikseeritud elektroonilise side võrgu lõpp-punkti ja vahejaotuspunkti vaheline füüsiline ühendus;
 
-- 2) aparatuur on terminalseade, raadioseade või mõlemad koos;
+- 2) [Kehtetu]
 
-- 3) aparatuuri kasutusele võtmine on tegevus, mis seisneb aparatuuri Euroopa Majanduspiirkonna liikmesriigis esmakordses otstarbekohases kasutamises;
+- 3) [Kehtetu]
 
-- 4) aparatuuri turule laskmine on tegevus, millega aparatuur tehakse Euroopa Majanduspiirkonna liikmesriigis esmakordselt kättesaadavaks kas levitamiseks või kasutusele võtmiseks;
+- 4) [Kehtetu]
 
-- 4¹) elektromagnetiline ühilduvus on aparatuuri võime toimida rahuldavalt elektromagnetilises keskkonnas, tekitamata elektromagnetilisi häireid teisele selles keskkonnas asuvale seadmele;
+- 4¹) elektromagnetiline ühilduvus on raadioseadme võime toimida rahuldavalt elektromagnetilises keskkonnas, tekitamata elektromagnetilisi häireid teisele selles keskkonnas asuvale seadmele;
 
 - 4²) ebaõnnestunud kõne on juhtum, mille korral ühendus loodi, kuid sellele ei vastatud või ühendust ei tekkinud elektroonilise side võrgu halduse tõttu;
 
@@ -44,7 +44,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 15) klient on üldkasutatavat elektroonilise side teenust kasutav isik, kellel on üldkasutatava elektroonilise side teenuse kasutamiseks leping sideettevõtjaga;
 
-- 16) koostalitusvõime on vastastikku seotud üldkasutatavate elektroonilise side võrkude ja nende vahendusel osutatavate samalaadsete üldkasutatavate elektrooniliste side teenuste või nende osade tehniline ja loogiline ühildatavus;
+- 16) koostalitlusvõime on vastastikku seotud üldkasutatavate elektroonilise side võrkude ja nende vahendusel osutatavate samalaadsete üldkasutatavate elektrooniliste side teenuste või nende osade tehniline ja loogiline ühildatavus;
 
 - 17) kõne on elektroonilise side teenuse osutamise käigus loodud ühendus, mis võimaldab kahepoolset häälsuhtlust;
 
@@ -100,17 +100,25 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 39) raadiohäire on elektromagnetlaine, mis häirib seadmete ja süsteemide, sealhulgas navigatsiooniseadmete tööd või mingil teisel viisil katkestab, takistab või oluliselt moonutab muud seaduslikult toimivat raadiosidet või meediateenuse osutamist;
 
+- 39¹) raadioliides on raadiosageduse kasutuse suhtes kohaldatav tehniline norm;
+
 - 40) raadiosaateseade on seade, mida kasutatakse raadiosageduskanalil signaalide edastamiseks;
 
-- 41) raadiosagedus on avatud keskkonnas vabalt leviva elektromagnetlaine võnkesagedus sagedusalas 9 kHz kuni 3000 GHz;
+- 41) raadiosagedus on avatud keskkonnas vabalt leviva elektromagnetlaine võnkesagedus sagedustel kuni 3000 GHz;
 
 - 42) raadiosagedusala on Rahvusvahelise Telekommunikatsiooni Liidu konventsiooni ja põhikirja täiendavates raadioeeskirjades ning Eesti raadiosagedusplaanis kindlaks kasutusotstarbeks määratud raadiosagedusvahemik;
 
 - 43) raadiosageduskanal on raadiosagedusala osa, mis on vajalik raadiosaateseadme abil signaalide edastamiseks ning mis on kindlaks määratud selle raadiosagedusala osa kesksageduse ning ribalaiusega või ülemise ja alumise piirsagedusega;
 
-- 44) raadioseade on tehniline seade või selle osa, mis suudab infovahetuse eesmärgil kiirata või vastu võtta raadiosideks eraldatud raadiosagedustel levivat elektromagnetlainet;
+- 44) raadioseade on elektriline või elektrooniline seade, mis kiirgab või võtab raadioside või raadiotuvastuse eesmärgil vastu raadiosagedusi, ja elektriline või elektrooniline seade, millele on lisatud tarvik, et kiirata või võtta raadiotuvastuse eesmärgil vastu raadiosagedusi;
+
+- 44¹) raadioseadme kasutusele võtmine on raadioseadme Euroopa Liidus esmakordne kasutamine lõppkasutajate poolt;
+
+- 44²) raadioseadmeklass on iseloomulike ja ühetaoliste kindlaksmääratud tehniliste näitajate, kasutusotstarbe, -viisi ja -võimalustega piiritletud raadioseade ja raadioliides, mille jaoks see raadioseade on mõeldud;
 
 - 45) raadioside on informatsiooni edastamise eesmärgil ühenduse loomine ja signaalide edastamine, milles kasutatakse informatsiooni kandjana avatud keskkonnas levivat elektromagnetlainet;
+
+- 45¹) raadiotuvastus on objekti asukoha, kiiruse või muude näitajate kindlaksmääramine või nende näitajatega seotud teabe hankimine raadiosageduse leviomadusi kasutades;
 
 - 46) raadiovastuvõtuseade on seade, mida kasutatakse raadiosageduskanalil signaalide vastuvõtuks;
 
@@ -120,7 +128,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 46³) ringhäälinguvõrk on üldkasutatav elektroonilise side võrk, mis on loodud meediateenuse osutamiseks;
 
-- 47) seadmeklass on iseloomulike ja ühetaoliste kindlaks määratud tehniliste näitajate, kasutusotstarbe, -viisi ja -võimalustega ning piiritletud aparatuuri ühisnimetus. Aparatuur võib kuuluda rohkem kui ühte seadmeklassi;
+- 47) [Kehtetu]
 
 - 47¹) seotud teenus on elektroonilise side võrgu või elektroonilise side teenuse osutamisega seotud teenus, mis võimaldab või toetab elektroonilise side teenuste osutamist nimetatud võrgu või teenuse kaudu. Seotud teenus on muu hulgas numbri transleerimine, tingimusjuurdepääsu süsteem ja elektrooniline programmijuht ning identifitseerimise, asukoha ja kohaloleku teenus;
 
@@ -134,7 +142,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 51) sidumisliin on sidumiseks kasutatav püsiliin, mis läbib sidumispunkti;
 
-- 52) sidumispunkt on üldkasutatava elektroonilise side võrgu punkt, mille kaudu toimub üldkasutatavate elektroonilise side võrkude sidumine ning tagatakse üldkasutatavate elektroonilise side võrkude ja osutatavate sideteenuste koostalitusvõime;
+- 52) sidumispunkt on üldkasutatava elektroonilise side võrgu punkt, mille kaudu toimub üldkasutatavate elektroonilise side võrkude sidumine ning tagatakse üldkasutatavate elektroonilise side võrkude ja osutatavate sideteenuste koostalitlusvõime;
 
 - 53) sõnum on edastaja ja vastuvõtja vaheline üldkasutatava elektroonilise side võrgu kaudu liikuv signaalide kogum;
 
