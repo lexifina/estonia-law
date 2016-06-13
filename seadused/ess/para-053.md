@@ -58,13 +58,13 @@
 
 - 8) sidumispunkti asukoht ning numeratsiooni ja sidumispunkti kasutuselevõtu tingimused;
 
-- 9) tegevus juhul, kui üks lepingu osapooltest soovib muuta võrgu konfiguratsiooni, mis võib mõjutada sidumist, võrkude koostalitusvõimet või osutatavat sidumise teenust;
+- 9) tegevus juhul, kui üks lepingu osapooltest soovib muuta võrgu konfiguratsiooni, mis võib mõjutada sidumist, võrkude koostalitlusvõimet või osutatavat sidumise teenust;
 
 - 10) võrgu seadmete ja liinirajatiste ühiskasutuse tingimused;
 
 - 11) võrgu ja teenuste kvaliteedinõuded ning nende tagamine;
 
-- 12) sidumise ja võrkude koostalitusvõime testimise kord;
+- 12) sidumise ja võrkude koostalitlusvõime testimise kord;
 
 - 13) sidumise tasude koosseis ja muutmise kord ning maksmise tingimused;
 

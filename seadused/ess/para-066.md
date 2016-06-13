@@ -8,7 +8,7 @@
 
 - 3) sideteenuse osutamise piiramine on vajalik sidevõrgu seadmete või liinirajatiste paigaldamiseks, remondiks, vahetamiseks või hooldamiseks,
 
-- 4) teenuse osutamist võimaldava sidevõrguga ühendatud või sellega seotud teine sidevõrk ei vasta juurdepääsu või sidumise tingimustele ning ei ole tagatud nende võrkude häireteta koostalitusvõime,
+- 4) teenuse osutamist võimaldava sidevõrguga ühendatud või sellega seotud teine sidevõrk ei vasta juurdepääsu või sidumise tingimustele ning ei ole tagatud nende võrkude häireteta koostalitlusvõime,
 
 - 5) tekib oht sidevõrgu terviklikule toimimisele,
 
