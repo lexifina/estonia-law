@@ -12,7 +12,7 @@
 
 - 1) Euroopa Liidu sees kõrvaldatakse sideteenuste osutamise takistused, sealhulgas sidevõrkude ja nendega seotud vahendite pakkumise takistused;
 
-- 2) toetatakse üleeuroopaliste sidevõrkude loomist ja arendamist ning üleeuroopaliste sideteenuste koostalitusvõimet ja läbivühendatavust;
+- 2) toetatakse üleeuroopaliste sidevõrkude loomist ja arendamist ning üleeuroopaliste sideteenuste koostalitlusvõimet ja läbivühendatavust;
 
 - 3) tehakse läbipaistvat koostööd sideteenuste valdkonnas tegutsevate teiste järelevalveasutuste, Euroopa Komisjoni ja Euroopa Sideametiga, et tagada ühtne ja järjepidev reguleerimispraktika areng ning elektroonilise side valdkonda reguleeriva Euroopa Liidu õiguse järjepidev rakendamine.
 

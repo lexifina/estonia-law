@@ -8,7 +8,7 @@
 
 - 3) edastatud või talletatud teabe kaitse tagamine;
 
-- 4) sidevõrkude ja -teenuste koostalitusvõime tagamine;
+- 4) sidevõrkude ja -teenuste koostalitlusvõime tagamine;
 
 - 5) tervise- ja keskkonnanõuete järgimine;
 
@@ -36,7 +36,7 @@
 
 - 5) erivajadustega inimestele sideteenuse osutamiseks,
 
-- 6) sidevõrkude vastastikuseks sidumiseks ja koostalitusvõime tagamiseks või
+- 6) sidevõrkude vastastikuseks sidumiseks ja koostalitlusvõime tagamiseks või
 
 - 7) sidumispunktide asukoha määramiseks,
 
