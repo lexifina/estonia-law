@@ -16,7 +16,7 @@
 
 (2) Sideettevõtja võib sideteenuse osutamist piirata üksnes siis, kui ta on lõppkasutajale sellest sobival viisil ette teatanud, märkides ühtlasi piiramise aja ning põhjused. Käesoleva paragrahvi lõike 1 punktis 4 ettenähtud tööde tegemisest peab sideettevõtja teatama vähemalt viis tööpäeva ette.
 
-(3) Sideteenuse piiramine käesoleva paragrahvi lõike 1 punktides 2 ja 3 sätestatud alusel toimub vastavalt käesoleva seaduse §-le 127.
+(3) [Kehtetu]
 
 (4) Sideettevõtja ei tohi sideteenuse osutamist piirata, kui lõppkasutaja kõrvaldab enne sideteenuse osutamise piiramist piiramise aluseks olnud asjaolu ning sideettevõtja on sellest teadlik.
 

@@ -26,6 +26,6 @@
 
 (2) Kui isik tõendab oma vastavust asjaomastes harmoneeritud standardites või nende osades sätestatud kriteeriumidele, eeldatakse tema vastavust õigusakti nõuetele, mis on nende standarditega hõlmatud.
 
-(3) Vastavushindamisasutus ja isik, kes taotleb vastavushindamisasutuse tegevusluba, peab olema tegevusloaga taotletavaks vastavushindamiseks akrediteeritud.
+(3) Vastavushindamisasutus ja isik, kes taotleb vastavushindamisasutuse tegevusluba, peab olema tegevusloaga taotletavaks vastavushindamiseks akrediteeritud määruse (EÜ) nr 765/2008 kohase akrediteerimisasutuse poolt.
 
-(4) Kui vastavushindamisasutust akrediteeris teise Euroopa Majanduspiirkonna lepinguriigi riiklik akrediteerimisasutus, esitab vastavushindamisasutus Majandus- ja Kommunikatsiooniministeeriumile selle akrediteerimisasutuse tehtud järelkontrolli aruande.
+(4) Kui vastavushindamisasutust akrediteeris teise Euroopa Majanduspiirkonna lepinguriigi riiklik akrediteerimisasutus, esitab vastavushindamisasutus talle tegevusõiguse andnud asutusele selle akrediteerimisasutuse tehtud järelkontrolli aruande.

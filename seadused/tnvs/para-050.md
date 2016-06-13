@@ -14,7 +14,7 @@
 
 - 2) elektriseadmed;
 
-- 3) aparatuur;
+- 3) raadioseade;
 
 - 4) küttegaas, küttegaasiseade, küttegaasiseadme abiseadmed;
 

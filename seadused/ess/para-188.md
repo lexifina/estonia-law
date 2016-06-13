@@ -4,7 +4,7 @@
 
 (2) Tehnilise Järelevalve Amet võib konfiskeerida käesoleva seaduse §-des 155 ja 159 sätestatud väärtegude toimepanemise vahetuks objektiks olnud eseme vastavalt karistusseadustikus sätestatule.
 
-(3) Käesoleva seaduse §-des 154, 155, 159, 162–164, 166–166², 171¹, 176, 177, 180, 182 ja 184¹ sätestatud väärtegude kohtuväline menetleja on Tehnilise Järelevalve Amet.
+(3) Käesoleva seaduse §-des 154, 155, 159, 162–164, 166–166², 171¹, 176, 177, 180 ja 184¹ sätestatud väärtegude kohtuväline menetleja on Tehnilise Järelevalve Amet.
 
 (4) Käesoleva seaduse §-des 176 ja 178 sätestatud väärtegude kohtuväline menetleja on vastavalt oma pädevusele Tarbijakaitseamet.
 

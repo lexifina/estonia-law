@@ -1,6 +1,6 @@
 # § 35. Tegevusloa kohta info avaldamine majandustegevuse registris
 
-(1) Majandus- ja Kommunikatsiooniministeerium avaldab avalikkuse teavitamise eesmärgil otsuse vastavushindamisasutusele tegevusloa andmise, selle kehtivuse peatamise või kehtetuks tunnistamise andmete kohta majandustegevuse registris registrikandena.
+(1) Tegevusloa andnud asutus avaldab avalikkuse teavitamise eesmärgil vastavushindamisasutusele tegevusloa andmise, selle kehtivuse peatamise või kehtetuks tunnistamise andmed majandustegevuse registris registrikandena.
 
 (2) [Kehtetu]
 

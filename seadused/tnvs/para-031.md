@@ -2,7 +2,7 @@
 
 (1) [Kehtetu]
 
-(2) Vastavushindamisasutuste komisjon võib keelduda tegevusloa andmisest, kui taotleja õigus tegutseda vastavushindamisasutusena on varem kehtetuks tunnistatud järgmistel alustel:
+(2) Tegevusloa andmisest võib keelduda, kui taotleja õigus tegutseda vastavushindamisasutusena on varem kehtetuks tunnistatud järgmistel alustel:
 
 - 1) vastavushindamisasutus ei ole täitnud ettekirjutust;
 

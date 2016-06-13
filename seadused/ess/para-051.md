@@ -10,11 +10,11 @@
 
 - 4) teatud teenuste osutamist hulgimüügi korras sideettevõtjatele nende teenuste edasimüümise eesmärgil;
 
-- 5) teenuste või virtuaalvõrguteenuste koostalituseks hädavajalikele tehnilistele liidestele, protokollidele ja muudele võtmetehnoloogiatele avatud juurdepääsu võimaldamist;
+- 5) teenuste või virtuaalvõrguteenuste koostalitluseks hädavajalikele tehnilistele liidestele, protokollidele ja muudele võtmetehnoloogiatele avatud juurdepääsu võimaldamist;
 
 - 6) ühispaiknemise või muude ühiskasutuse viiside pakkumist, sealhulgas kaablikanalisatsiooni, hoonete ja mastide ühiskasutuse võimaldamist;
 
-- 7) lõppkasutajatele läbivühendatavusel põhinevate teenuste koostalitusvõime tagamiseks vajalike teenuste, sealhulgas taipvõrguteenuseks ja mobiiltelefonivõrkude rändlusteenuseks vajalike vahendite pakkumist;
+- 7) lõppkasutajatele läbivühendatavusel põhinevate teenuste koostalitlusvõime tagamiseks vajalike teenuste, sealhulgas taipvõrguteenuseks ja mobiiltelefonivõrkude rändlusteenuseks vajalike vahendite pakkumist;
 
 - 8) teenuste osutamisel õiglase konkurentsi tagamiseks vajalikele tugisüsteemidele või samalaadsetele tarkvarasüsteemidele juurdepääsu pakkumist;
 
