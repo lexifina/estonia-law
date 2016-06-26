@@ -13,3 +13,5 @@
 (6) Tegutsevate lasteasutuste õppekavad viiakse koolieelse lasteasutuse seaduse §-s 16 sätestatuga vastavusse 2009. aasta 1. märtsiks.
 
 (7) Kui eraõigusliku juriidilise isiku osanik, aktsionär, asutaja või liige on riik või kohalik omavalitsus, siis viiakse tema peetava gümnaasiumi põhikirjas enne 2013. aasta 1. septembrit määratud õppekeel käesoleva seaduse § 15 lõikes 1¹ sätestatuga vastavusse 2016. aasta 1. septembriks.
+
+(8) Käesoleva seaduse § 1 lõiget 2² ei kohaldata kuni 2026. aasta 31. detsembrini erakoolile, kes tegutses § 1 lõike 2² jõustumise ajal ning keda pidava eraõigusliku juriidilise isiku üheks asutajaks, osanikuks, aktsionäriks või liikmeks oli nimetatud lõike jõustumise ajal ka eraõiguslik isik.

@@ -2,7 +2,7 @@
 
 (1) Põhikooli pidamisel tagab kooli pidaja põhikooli riikliku õppekava täitmiseks vajalike kvalifitseeritud õpetajate olemasolu, turvalisuse, tervisekaitse ja õppekava nõuetele vastava õppekeskkonna olemasolu ning võimalused õpilase arengu toetamiseks.
 
-(2) Koolikohustuse täitmise ja põhikooli riiklikule õppekavale vastava põhihariduse omandamise võimaluse valla või linna haldusterritooriumil elavatele koolikohustuslikele lastele tagab vald või linn.
+(2) Koolikohustuse täitmise ja põhikooli riiklikule õppekavale vastava põhihariduse omandamise võimaluse valla või linna haldusterritooriumil elavatele koolikohustuslikele lastele tagab vald või linn, vajaduse korral kaasates erakooli pidajat kohaliku omavalitsuse kehtestatud korras.
 
 (3) Vähemalt 80 protsendil õpilastest, kelle jaoks põhikool on elukohajärgne kool, ei tohi kooli jõudmiseks kuluda rohkem kui 60 minutit.
 

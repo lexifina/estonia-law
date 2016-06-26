@@ -39,3 +39,5 @@
 (6) Koolis võib korraldada huviharidust huvikooli seaduse tähenduses ja täienduskoolitust täiskasvanute koolituse seaduse tähenduses. Huvihariduse korraldamisele koolis laienevad huvikooli seaduse õppekorraldust, õpilaste õigusi ja kohustusi ning õppe rahastamist reguleerivad sätted ning täienduskoolituse korraldamisele täiskasvanute koolituse seaduse täienduskoolituse sätted. Huvihariduse korraldamisel on kooli direktoril, õppenõukogul ja hoolekogul ka huvikooli seadusest tulenev pädevus.
 
 (7) Gümnaasiumi ja kutseõppeasutuse ühe asutusena tegutsemise põhimõtete suhtes kohaldatakse kutseõppeasutuse seaduse § 51.
+
+(8) Koolivõrgu moodustavad põhikoolid ja gümnaasiumid nende omandivormist olenemata.

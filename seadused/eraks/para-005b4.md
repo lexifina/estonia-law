@@ -20,6 +20,10 @@
 
 - 8) koolitervishoiuteenuse osutaja kirjalik nõusolek koolitervishoiuteenuse osutamiseks ning andmed koolitervishoiuteenuse tegevusloa olemasolu kohta põhikoolis, gümnaasiumis ja kutseõppeasutuses;
 
+- 8¹) koolieelse lasteasutuse puhul koolieelse lasteasutuse asukohajärgse kohaliku omavalitsuse kirjalik arvamus;
+
+- 8²) põhikooli ja gümnaasiumi puhul erakooli asukohajärgse kohaliku omavalitsuse ja maavanema kirjalikud arvamused;
+
 - 9) kutseõppe läbiviimise õiguse taotlemisel andmed käesoleva seaduse § 2¹ lõikes 2 või 3 sätestatud kapitalinõuete täitmise kohta;
 
 - 10) kutseõppe läbiviimise õiguse taotlemisel põhjendused õppe avamise vajaduse kohta, sealhulgas andmed sihtrühma kohta;

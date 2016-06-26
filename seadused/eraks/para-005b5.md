@@ -8,7 +8,7 @@ Tegevusluba antakse isikule, kui ta vastab järgmistele nõuetele:
 
 - 3) arengukavast lähtuvalt on tagatud erakooli jätkusuutlikkus;
 
-- 4) erakooli direktor vastab Eesti Vabariigi lastekaitse seaduse §-s 51¹ sätestatud nõuetele;
+- 4) erakooli direktor vastab lastekaitseseaduse §-s 20 sätestatud nõuetele;
 
 - 5) erakool on täitnud isikuandmete kaitse seadusest tulenevad delikaatsete isikuandmete töötlemise nõuded;
 

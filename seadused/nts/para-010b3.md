@@ -2,7 +2,7 @@
 
 Tegevusluba antakse, kui:
 
-- 1) noorte- ja projektlaagri juhataja ning kasvatajad vastavad kvalifikatsiooni- ja Eesti Vabariigi lastekaitse seaduse §-s 51¹ sätestatud nõuetele;
+- 1) noorte- ja projektlaagri juhataja ning kasvatajad vastavad kvalifikatsiooni- ja lastekaitseseaduse §-s 20 sätestatud nõuetele;
 
 - 2) noortelaagri põhimäärus vastab käesolevas seaduses sätestatud nõuetele;
 
