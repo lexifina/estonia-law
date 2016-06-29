@@ -6,4 +6,4 @@
 
 (3) Riigikogu Kantselei õigused ja põhifunktsioonid, tema juhtimiskorraldus ning struktuuriüksuste pädevus sätestatakse Riigikogu Kantselei põhimääruses, mille kehtestab Riigikogu juhatus.
 
-(4) Riigikogu Kantselei struktuuri, teenistuskohtade koosseisu ja palgajuhendi kehtestab ning teenistuskohtade liigituse teenistusgruppideks võib kehtestada Riigikogu juhatus.
+(4) Riigikogu Kantselei struktuuri, teenistuskohtade koosseisu ja palgajuhendi kehtestab ning teenistuskohtade liigituse teenistusgruppideks võib kehtestada Riigikogu juhatus. Arenguseire Keskuse teenistuskohtade koosseisu ja palgajuhendi kehtestab Riigikogu Kantselei direktor Arenguseire Keskuse juhataja ettepanekul.
