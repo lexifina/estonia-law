@@ -1,6 +1,6 @@
 # § 5¹. Omakapitali investeeringud
 
-(1) Omakapitali investeeringuid võib teha riigi poolt ettevõtlus- ja elamumajanduslaenude tagamiseks asutatud sihtasutuse (edaspidi sihtasutus), sihtasutuse asutatud äriühingu või sihtasutuse osalusel asutatud äriühingu kaudu. Omakapitali investeeringute teostamiseks peab investeerimiskapitali paigutama asutatavasse või olemasolevasse investeerimisfondi, mis investeerib ise või teiste investeerimisfondide kaudu omakapitali investeeringu objektiks oleva äriühingu omakapitali.
+(1) Omakapitali investeeringuid võib teha riigi poolt ettevõtlus- ja elamumajanduslaenude tagamiseks asutatud sihtasutuse (edaspidi sihtasutus) kaudu või äriühingu kaudu, milles sihtasutusel on osalus. Omakapitali investeeringute tegemiseks peab investeerimiskapitali paigutama asutatavasse või olemasolevasse investeerimisfondi, mis investeerib ise või teiste investeerimisfondide kaudu omakapitali investeeringu objektiks oleva äriühingu omakapitali.
 
 (2) Majandus- ja Kommunikatsiooniministeerium ning sihtasutus sõlmivad omakapitali investeeringute tarbeks riigieelarvest eraldatud vahendite (edaspidi investeerimiskapital) üleandmiseks sihtasutusele rahastamislepingu.
 
@@ -8,7 +8,7 @@
 
 - 1) sihtasutusele üleantava investeerimiskapitali summa ning üleandmise ja investeerimise tingimused;
 
-- 2) nõusolek investeerimiskapitali üleandmiseks sihtasutuse poolt asutatud äriühingule, kui omakapitali investeering tehakse sihtasutuse asutatud äriühingu või sihtasutuse osalusel asutatud äriühingu kaudu;
+- 2) nõusolek investeerimiskapitali üleandmiseks äriühingule, milles sihtasutusel on osalus, kui omakapitali investeering tehakse sellise äriühingu kaudu;
 
 - 3) investeerimiskapitali investeerimisstrateegia ja investeeringute üle teostatava järelevalve põhimõtted;
 
@@ -22,4 +22,6 @@
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud rahastamislepingu täitmise üle teostab järelevalvet Majandus- ja Kommunikatsiooniministeerium.
 
-(5) Omakapitali investeeringute korraldamiseks võib valida fondivalitseja. Fondivalitseja valimisel peab olema tagatud valimisprotsessi läbipaistvus ja valimisprotseduuri kontrollitavus.
+(5) Omakapitali investeeringute korraldamiseks võib valida ühe või mitu fondivalitsejat. Fondivalitseja valimisel peab olema tagatud valimisprotsessi läbipaistvus ja valimisprotseduuri kontrollitavus.
+
+(6) Omakapitali investeeringute tegemisel investeerimisfondidesse paigutatud investeerimiskapitali väärtusele vastavas osas saadud investeerimisfondi aktsiate, osakute või muude samaväärsete õiguste omanik on riik. Käesolevas lõikes nimetatud aktsiate, osakute või muude samaväärsete õiguste valitsejaks erisusena riigivaraseaduse § 5 lõikest 2 on Majandus- ja Kommunikatsiooniministeerium.
