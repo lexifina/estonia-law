@@ -47,3 +47,9 @@
 - 1) käesoleva seaduse § 144 lõike 1 punktides 5–7 nimetatud andmed kolme kuu jooksul alates seaduse jõustumisest;
 
 - 2) käesoleva seaduse § 144 lõike 1 punktides 8–10 nimetatud andmed kuue kuu jooksul alates seaduse jõustumisest.
+
+(23) Käesoleva seaduse § 47 lõike 1 punktis 2 nimetatud isiku puhul on osalise või puuduva töövõime tingimus täidetud ka siis, kui isik on riikliku pensionikindlustuse seaduse alusel tunnistatud püsivalt töövõimetuks töövõime kaotusega 40–100 protsenti või isikule riiklike elatusrahade seaduse alusel tähtajatult määratud invaliidsusgrupp on riikliku pensionikindlustuse seaduse § 58 kohaselt arvatud vastavaks vanaduspensionieani määratud püsivale töövõimetusele töövõime kaotusega 40–100 protsenti.
+
+(24) Käesoleva seaduse § 101 lõike 1 punktis 3 sätestatud puuduva töövõime tingimus on täidetud ka isikul, kellel on tuvastatud töövõime kaotus vähemalt 80 protsenti.
+
+(25) Käesoleva seaduse § 101 lõike 2 punktis 2 ja lõike 3 punktis 2 sätestatud puuduva töövõime tingimus on täidetud ka isikul, kellel on tuvastatud töövõime kaotus vähemalt 90 protsenti.

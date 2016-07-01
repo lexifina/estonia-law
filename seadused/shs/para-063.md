@@ -4,7 +4,7 @@
 
 (2) Sotsiaalkindlustusameti töötajal on sotsiaalse rehabilitatsiooni teenuse eest tasu maksmise kohustuse ülevõtmise otsustamisel õigus saada:
 
-- 1) Eesti Töötukassalt andmeid isiku töötuna arveloleku ning isikule tööharjutuse, tööpraktika, karjäärinõustamise, tugiisikuga töötamise, töötamiseks vajaliku abivahendi ja tööalase rehabilitatsiooni teenuse osutamise kohta;
+- 1) Eesti Töötukassalt töövõime hindamisel antud eksperdiarvamust ja andmeid isiku töötuna arveloleku ning isikule tööharjutuse, tööpraktika, karjäärinõustamise, tugiisikuga töötamise, töötamiseks vajaliku abivahendi ja tööalase rehabilitatsiooni teenuse osutamise kohta;
 
 - 2) puude tuvastamise korral arstiõppe läbinud isiku arvamust isiku puude raskusastme kohta ja puude raskusastme tuvastamise otsuse andmeid;
 

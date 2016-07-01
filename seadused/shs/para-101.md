@@ -6,7 +6,7 @@
 
 - 2) isikul on puuetega inimeste sotsiaaltoetuste seaduse alusel tuvastatud raske või sügav puue;
 
-- 3) 18-aastasel kuni riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud isikul on tuvastatud töövõime kaotus vähemalt 80 protsenti;
+- 3) 18-aastasel kuni riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud isikul on tuvastatud töövõimetoetuse seaduse alusel puuduv töövõime;
 
 - 4) isiku rehabilitatsiooniplaanis on märgitud ööpäevaringse erihooldusteenuse vajadus;
 
@@ -22,7 +22,7 @@
 
 - 1) kes vastab käesoleva paragrahvi lõike 1 punktides 4–6 sätestatud tingimustele;
 
-- 2) kellel on tuvastatud töövõime kaotus vähemalt 90 protsenti, välja arvatud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud isiku puhul või
+- 2) kellel on tuvastatud töövõimetoetuse seaduse alusel puuduv töövõime, välja arvatud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud isiku puhul, või
 
 - 3) kes on jõudnud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka ja kellel on puuetega inimeste sotsiaaltoetuste seaduse alusel tuvastatud sügav puude raskusaste.
 
@@ -30,7 +30,7 @@
 
 - 1) kes vastab käesoleva paragrahvi lõike 1 punktides 4, 5 ja 6 sätestatud tingimustele;
 
-- 2) kellel on tuvastatud töövõime kaotus vähemalt 90 protsenti, välja arvatud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud isiku puhul;
+- 2) kellel on tuvastatud töövõimetoetuse seaduse alusel puuduv töövõime, välja arvatud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud isiku puhul, ja
 
 - 3) kellel on puuetega inimeste sotsiaaltoetuste seaduse alusel tuvastatud sügav puude raskusaste.
 
