@@ -1,0 +1,43 @@
+# § 12. Õigus töövõimetoetusele
+
+(1) Osalise töövõimega isikul on õigus töövõimetoetusele, kui ta vastab vähemalt ühele järgmistest tingimustest:
+
+- 1) töötab töölepingu alusel või töövõtulepingu, käsunduslepingu või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel või on avalikus teenistuses;
+
+- 2) on avaliku teenistuse seaduse § 2 lõike 3 punktides 1–8 ja 11 nimetatud isik või kohaliku omavalitsuse üksuse volikogu palgaline esimees või palgaline aseesimees või valla- või linnavalitsuse palgaline liige, sealhulgas vallavanem või linnapea;
+
+- 3) peab sõltumatu isikuna avalik-õiguslikku ametit;
+
+- 4) on juriidilise isiku juhtimis- või kontrollorgani liige;
+
+- 5) on registreeritud füüsilisest isikust ettevõtjana;
+
+- 6) on kantud maksukohustuslaste registrisse füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasana;
+
+- 7) on tööturuteenuste ja -toetuste seaduse kohaselt töötuna arvele võetud ja täidab tööturuteenuste ja -toetuste seaduses sätestatud töötule pandud kohustusi;
+
+- 8) omandab põhi-, kesk-, kutse- või kõrgharidust;
+
+- 9) kasvatab vähemalt ühte alla kolmeaastast last;
+
+- 10) hooldab abivajavat raske või sügava puudega pereliiget või puudega isikut sotsiaalhoolekande seaduse § 26 alusel;
+
+- 11) saab loomeliidu poolt määratud loometoetust;
+
+- 12) on paigutatud nõusolekuta hoolekandeasutusse ööpäevaringset erihooldusteenust saama;
+
+- 13) kohaldatakse tahtest olenematut ravi või kohaldatakse muud seaduses sätestatud asenduskaristust või mõjutusvahendit, millest tulenevalt isikul ei ole võimalik käesoleva lõike punktides 1–11 nimetatud tingimusi täita;
+
+- 14) viibib aja-, asendus- või reservteenistuses.
+
+(2) Puuduva töövõimega isikul on õigus töövõimetoetusele.
+
+(3) Käesoleva paragrahvi lõike 1 punktis 9 sätestatud alusel on õigus töövõimetoetusele ühel vähemalt ühte alla kolmeaastast last kasvataval vanemal, eestkostjal või hooldajal, kellega on sõlmitud kirjalik perekonnas hooldamise leping.
+
+(4) Töövõimetoetusele ei ole õigust isikul, kellele makstakse pensioni, vanaduspensioni ootel oleva päästeteenistuja toetust, prokuröri töövõimehüvitist või välisteenistuse seaduse või avaliku teenistuse seaduse alusel makstavat abikaasatasu.
+
+(5) Töövõimetoetusele ei ole õigust akadeemilisel puhkusel oleval osalise töövõimega isikul, välja arvatud juhul, kui akadeemiline puhkus on tingitud tervislikest põhjustest või kui isik vastab vähemalt ühele käesoleva paragrahvi lõikes 1 sätestatud tingimusele.
+
+(6) Töövõimetoetusele ei ole õigust isikul, kes kannab karistust vanglas või kes viibib vahi all.
+
+(7) Töövõimetoetusele ei ole isikul õigust nende päevade eest, millal ta kannab karistust arestimajas.
