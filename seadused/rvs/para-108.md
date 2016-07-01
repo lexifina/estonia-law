@@ -2,13 +2,13 @@
 
 (1) Riigivara valitsejad kehtestavad käesolevas seaduses ettenähtud korrad kuue kuu jooksul käesoleva seaduse jõustumisest arvates. Kuni kordade kehtestamiseni lähtutakse enne käesoleva seaduse jõustumist riigivaraseaduse alusel kehtestatud kordadest niivõrd, kuivõrd nendes sätestatu ei ole vastuolus käesolevas seaduses sätestatuga.
 
-(2) Rahandusministeerium esitab Vabariigi Valitsusele kinnitamiseks käesoleva seaduse § 90 lõikes 3 nimetatud kinnisvarakeskkonnas rakendatavad kvaliteedi-, pinnakasutus- ja kulunormid, § 91 lõikes 1 nimetatud üürihinna kujunemise alused ja riigile kasutamiseks andmise lepingute üldtingimused ühe aasta jooksul käesoleva seaduse jõustumisest arvates.
+(2) [Kehtetu]
 
 (3) Ministeeriumide põhimäärused viiakse kooskõlla käesoleva seadusega nelja kuu jooksul käesoleva seaduse jõustumisest arvates.
 
 (4) Ministeeriumide valitsemisalas olevate valitsusasutuste ja hallatavate riigiasutuste põhimäärused viiakse kooskõlla käesoleva seadusega kuue kuu jooksul käesoleva seaduse jõustumisest arvates.
 
-(5) Osaluse valitseja ja asutaja- või liikmeõiguste teostaja peab oma asutaja-, osaniku- või aktsionäriõiguste teostamisel hoolitsema, et riigi osalusega eraõiguslike juriidiliste isikute põhikirjad viidaks kooskõlla käesoleva seaduse sätetega kuue kuu jooksul käesoleva seaduse jõustumisest arvates. Käesoleva seaduse § 79 punkti 1 alusel hakkavad riigi sihtasutused tegema arveldusi riigikassa kaudu 2011. aasta 1. jaanuarist alates.
+(5) Osaluse valitseja ja asutaja- või liikmeõiguste teostaja peavad oma asutaja-, osaniku- või aktsionäriõiguste teostamisel hoolitsema, et riigi osalusega eraõiguslike juriidiliste isikute põhikirjad viidaks kooskõlla käesoleva seaduse § 79 lõike 1 punktides 1 ja 8, § 87 punktides 2, 3 ja 4 ning § 89 lõike 1 punktides 3, 4 ja 9 sätestatud nõuetega.
 
 (6) Rahandusministeerium esitab Vabariigi Valitsusele kinnitamiseks käesoleva seaduse § 98 lõikes 6 nimetatud nõuded, aruandluse esitamise korra ja vormid kahe kuu jooksul käesoleva seaduse jõustumisest arvates.
 

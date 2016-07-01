@@ -1,6 +1,6 @@
-# § 44. Vabariigi Valitsuse korralduse eelnõu, seletuskiri ja dokumendid
+# § 44. Vabariigi Valitsuse otsuse eelnõu, seletuskiri ja dokumendid
 
-(1) Käesoleva seaduse § 37 lõigetes 2, 3 ja 5 nimetatud juhul koostab riigivara valitseja Vabariigi Valitsuse korralduse eelnõu ja selle seletuskirja. Seletuskiri peab sisaldama vähemalt järgmisi andmeid:
+(1) Käesoleva seaduse § 37 lõigetes 2, 3 ja 5 nimetatud juhul koostab riigivara valitseja Vabariigi Valitsuse otsuse eelnõu ja selle seletuskirja. Seletuskiri peab sisaldama vähemalt järgmisi andmeid:
 
 - 1) andmeid riigivara kohta, sealhulgas vara koormatiste kohta;
 

@@ -1,6 +1,6 @@
 # § 102. Menetlused ja lepingud
 
-(1) Enne käesoleva seaduse jõustumist sõlmitud riigi kinnisvara kasutamiseks andmise või võõrandamise lepingute suhtes, välja arvatud lepingu muutmisel, käesoleva seaduse § 97 lõikes 2 sätestatut ei kohaldata.
+(1) Enne 2010. aasta 1. jaanuari sõlmitud riigi kinnisvara kasutamiseks andmise või võõrandamise lepingute suhtes ning lepingutega seotud tagatiste ja kõrvalkohustuste suhtes, välja arvatud lepingu muutmisel, käesoleva seaduse § 95 lõikes 11 sätestatut ei kohaldata.
 
 (2) Riigivara valitsejad viivad enne käesoleva seaduse jõustumist sõlmitud kasutuslepingud võimaluse korral kooskõlla seaduses riigivara kasutamiseks andmise kohta sätestatuga ühe aasta jooksul seaduse jõustumisest arvates.
 
@@ -8,4 +8,10 @@
 
 (3) Enne käesoleva seaduse jõustumist alustatud riigivara üleandmise, kasutamiseks andmise, võõrandamise ja kõlbmatuks tunnistamise menetlused võib viia lõpuni lähtudes enne käesoleva seaduse jõustumist kehtinud nõuetest hiljemalt kuue kuu jooksul pärast käesoleva seaduse jõustumist.
 
+(3¹) Enne 2016. aasta 1. juulit kehtinud riigivaraseaduse § 18 lõike 2 punktis 4 sätestatud alusel algatatud tööandja eluruumi kasutamiseks andmise toimingud võib viia lõpuni kuue kuu jooksul arvates käesoleva seaduse jõustumisest vastavalt 2016. aasta 1. juulini kehtinud riigivaraseaduse redaktsioonis sätestatule.
+
 (4) Käesoleva seaduse § 58 lõikes 4 sätestatud kohustus edastada õigustatud isikule enampakkumise teade rakendub 2010. aasta 1. aprillil.
+
+(5) Enne 2016. aasta 1. juulit kehtinud riigivaraseaduse § 33 lõike 1 punktide 1–3 alusel tasuta või alla hariliku väärtuse võõrandatud kinnisasjade edasi võõrandamisel hüvitise maksmisele kohaldatakse tagasiulatuvalt pärast 2016. aasta 1. juulit jõustunud riigivaraseaduse § 33 lõikeid 3 ja 9.
+
+(6) Enne 2016. aasta 1. juulit avanenud pärandite suhtes kohaldatakse riigipoolse vara pärimise korraldaja määramisel käesoleva seaduse § 7 lõiget 4.

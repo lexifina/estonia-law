@@ -1,10 +1,10 @@
 # § 43. Võõrandamise algatamine
 
-(1) Riigivara võõrandamise algatamisel peab riigivara valitseja tuvastama, et riigivara ei ole riigivõimu teostamiseks ega muul avalikul eesmärgil vajalik.
+(1) [Kehtetu]
 
-(2) Kui riigivara valitseja on tuvastanud, et tema valitsemisel olev kinnisasi ei ole talle ega tema valitsemisalas olevatele riigiasutustele vajalik, esitab ta riigi kinnisvararegistri kaudu kõikidele riigivara valitsejatele riigivara iseloomustava informatsiooni.
+(2) [Kehtetu]
 
-(3) Kui kinnisasi on teisele riigivara valitsejale riigivõimu teostamiseks või muul avalikul eesmärgil vajalik, otsustatakse selle üleandmine käesoleva seaduse §-s 12 sätestatud korras.
+(3) [Kehtetu]
 
 (4) Kinnisasja võõrandamise algatamisel otsustab riigivara valitseja võõrandamise tingimused kaalutlusõiguse alusel, arvestades muu hulgas kinnisvara ökonoomset kasutamist, senise maakasutuse jätkamist, planeeringute elluviimise võimalusi ja teisi maa või ehitise edaspidise kasutamise seisukohalt olulisi asjaolusid, ning näeb vajaduse korral ette kinnisasjade võõrandamise kogumina.
 

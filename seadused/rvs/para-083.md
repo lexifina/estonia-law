@@ -8,7 +8,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud kandidaat esitab järgmised andmed:
 
-- 1) ees- ja perekonnanimi, isikukood või selle puudumisel sünniaeg, elukoha aadress ja haridus;
+- 1) ees- ja perekonnanimi, isikukood või selle puudumisel sünniaeg, omandatud haridustase ja kontaktandmed, sealhulgas elukoha aadress;
 
 - 2) täielik ülevaade viimase viie aasta töö- ja ametikohtadest koos tähtaegadega, sealhulgas andmed osalemise kohta eraõigusliku juriidilise isiku juhtorganis;
 

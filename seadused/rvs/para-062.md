@@ -16,4 +16,4 @@
 
 (3) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud tagatise suuruseks võib otsustaja määrata kuni 10 protsenti avaliku enampakkumise või valikpakkumise alghinnast. Riigivara kasutamiseks andmisel võib määrata tagatisraha suuruseks ühe kuni kolme kuu kasutustasu summa.
 
-(4) Kui alghinda ei määrata, siis lähtutakse tagatise suuruse määramisel võõrandatava või kasutamiseks antava vara harilikust väärtusest, kui korraldaja ei otsusta teisiti.
+(4) Kui alghinda ei määrata ja otsustaja ei otsusta teisiti, siis lähtutakse tagatise suuruse määramisel kasutamiseks andmise korral turupõhisest kasutustasust ja vara võõrandamise korral vara harilikust väärtusest.

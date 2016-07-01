@@ -1,4 +1,4 @@
-# § 7. Riigivara valitseja määramine muudel juhtudel
+# § 7. Riigivara valitseja määramine
 
 (1) Riigi omandatav vara loetakse selle riigivara valitseja valitsemisele kuuluvaks, kellele see vara seaduse või tehingu alusel tuleb üle anda või kes on õigustatud või kohustatud selle vastu võtma.
 
@@ -6,7 +6,7 @@
 
 (3) Riigi poolt vallasasja hõivamise korraldajaks on riigivara valitseja, kes on õigustatud vallasasja hõivama.
 
-(4) Riigi poolt vara pärimise korraldajaks on pärandi avanemise asukohajärgne maavalitsus või Välisministeerium, kui pärand on avanenud välismaal. Riigi päritud vara valitseja määrab Vabariigi Valitsus.
+(4) Riigipoolne vara pärimise korraldaja Eestis läbiviidava pärimismenetluse korral on Rahandusministeerium. Kui pärimismenetlus viiakse läbi välisriigis, on riigipoolne vara pärimise korraldaja Välisministeerium. Riigi päritud kinnisvara valitseja määrab Vabariigi Valitsus.
 
 (5) Kriminaalasjas kohtuotsuse või -määrusega, väärteoasjas kohtuvälise menetleja otsuse või määrusega või kohtuotsuse või -määrusega konfiskeeritud vara (edaspidi konfiskeeritud vara) valitsejaks on konfiskeeritud vara asukohajärgne maavalitsus, kui õigusaktides ei ole sätestatud teisiti.
 

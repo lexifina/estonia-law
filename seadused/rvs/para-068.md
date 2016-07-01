@@ -32,4 +32,4 @@
 
 (7) Käesoleva seaduse § 66 lõikes 8 sätestatud juhul on otsustajal õigus tunnistada õigustatud isiku kasuks langetatud tulemuste kinnitamise otsus kehtetuks ja kinnitada tulemused enampakkumisel kõrgeima pakkumise teinud isiku kasuks.
 
-(8) Otsus tehakse avalikul enampakkumisel osalejatele teatavaks viivitamata.
+(8) Otsus tuleb viivitamata kätte toimetada isikutele, kelle õigusi ja kohustusi see puudutab. Otsuse resolutiivosa avaldatakse enampakkumise korraldaja avalikul veebilehel.

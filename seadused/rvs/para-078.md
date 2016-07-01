@@ -23,3 +23,21 @@
 (5) Vabariigi Valitsus teeb käesoleva paragrahvi lõigetes 1, 2 ja 4 nimetatud otsused asutaja- või liikmeõiguste teostaja või selliste õiguste taotleja ettepanekul. Küsimuse arutelu võib algatada ka teine Vabariigi Valitsuse liige.
 
 (6) Käesoleva paragrahvi lõigetes 2–4 sätestatut ei kohaldata käesoleva seaduse § 6 lõigetes 1 ja 2 nimetatud mittetulundusühingutes osalemisel.
+
+(7) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud otsuste tegemiseks esitab sihtasutuse asutajaõiguste teostaja Vabariigi Valitsusele järgmised dokumendid, juhul kui need ei ole kohtute registriosakonna keskandmebaasi andmeid kasutades kättesaadavad:
+
+- 1) sihtasutuse põhikiri või selle projekt, asutamisleping ja asutamisotsus või nende projektid;
+
+- 2) muud asutamisega seotud lepingud või nende projektid;
+
+- 3) teise eraõiguslikust juriidilisest isikust asutaja olemasolu korral tema eelmise majandusaasta auditeeritud aruanne.
+
+(8) Käesoleva paragrahvi lõikes 1 ja 2 nimetatud otsuste tegemiseks esitab sihtasutuse asutajaõiguste teostaja ja mittetulundusühingu liikmeõiguste teostaja Vabariigi Valitsusele järgmised andmed:
+
+- 1) sihtasutuses või mittetulundusühingus osalemise eesmärk ja seos valdkonna arengukavaga ning viide konkreetsele strateegilisele eesmärgile või meetmele;
+
+- 2) selle ministeeriumi seisukoht, kelle valitsemisalasse kuuluvad küsimused, millega sihtasutus või mittetulundusühing, kellele vara üle antakse, tegeleb või tegelema hakkab;
+
+- 3) sihtasutuse nõukogu või mittetulundusühingu pädeva organi kinnitatud järgmise nelja aasta strateegia, investeeringute kava ja finantsprognoosid, millele lisatakse kasumiaruanne, bilanss ja rahavoogude aruanne majandusaasta lõpu seisuga;
+
+- 4) sihtasutuse sihtkapitali suurendamisel sihtkapitali suurendamise põhjus ning sellekohased finants- ja tasuvusarvutused.

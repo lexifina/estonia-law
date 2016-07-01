@@ -22,10 +22,14 @@
 
 - 10) põhiseaduslikud institutsioonid – Riigikogu, Vabariigi President, Riigikontroll, õiguskantsler ja Riigikohus;
 
-- 11) volitatud asutus – riigiasutus, kelle valdusesse riigivara valitseja oma valitsemisel oleva vara on andnud.
+- 11) volitatud asutus – riigiasutus, kelle valdusesse riigivara valitseja oma valitsemisel oleva vara on andnud;
 
-(2) Riigile kuuluvale katastriüksusele, mida ei ole tulenevalt kinnistusraamatuseaduse § 8 lõikest 3 kinnistatud, ehitisele ja selle mõttelisele või reaalosale kuni ehitise aluse ja selle teenindamiseks vajaliku maatüki kandmiseni kinnistusraamatusse, samuti riigile kuuluvale laevale, mida ei ole tulenevalt laeva lipuõiguse ja laevaregistrite seaduse §-st 35 kinnistatud, kohaldatakse kinnisasja sätteid.
+- 12) kasutusleping – võlaõiguslik või asjaõiguslik leping, mille alusel riik võtab või annab kasutusse asja või selle osa.
+
+(2) Riigile kuuluvale maaüksusele, mida ei ole kinnistatud, ehitisele ja selle mõttelisele või reaalosale kuni ehitise aluse ja selle teenindamiseks vajaliku maatüki kandmiseni kinnistusraamatusse, samuti riigile kuuluvale laevale, mida ei ole laeva lipuõiguse ja laevaregistrite seaduse alusel kinnistatud, kohaldatakse kinnisasja sätteid.
 
 (3) Käesolevas seaduses vallasasja kohta sätestatut kohaldatakse ka varaliselt hinnatavale õigusele.
 
-(4) Käesolevas seaduses väärtpaberite kohta sätestatut kohaldatakse ka osaühingu osa suhtes, kui seaduses ei ole sätestatud teisiti.
+(4) Käesolevas seaduses väärtpaberite kohta sätestatut kohaldatakse ka osaühingu osa ja lepingulise fondi osaku või lepingulise fondi rahaliselt hinnatavate õiguste ja kohustuste suhtes, kui seaduses ei ole sätestatud teisiti. Lepingulises fondis osalemisele kohaldatakse käesolevas seaduses riigi eraõiguslikus juriidilises isikus aktsionäri või osanikuna osalemise kohta sätestatut.
+
+(5) Käesolevas seaduses kasutuslepingu kohta sätestatut kohaldatakse ka piiratud asjaõigustele, mille alusel isikul, kelle kasuks seatakse piiratud asjaõigus või kelle omandis oleva kinnisasja kasuks seatakse piiratud asjaõigus, tekib õigus asja või selle osa kasutada.

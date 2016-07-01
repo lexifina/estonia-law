@@ -1,6 +1,6 @@
 # § 4. Riigivara valitseja
 
-(1) Riigivara valitseja korraldab riigi nimel vara riigile omandamist, riigivara valdamist, kasutamist, käsutamist, kinnisasjade kasutamist kasutuslepingu või piiratud asjaõigusega koormamise lepingu alusel ning riigi osalemist aktsionäri, osaniku, asutaja või liikmena Eestis registrisse kantud aktsiaseltsis, osaühingus, sihtasutuses või mittetulundusühingus ja välismaises eraõiguslikus juriidilises isikus ning teostab sellest tulenevaid õigusi ja kohustusi käesoleva seadusega sätestatud korras.
+(1) Riigivara valitseja korraldab riigi nimel vara riigile omandamist, riigivara valdamist, kasutamist ja käsutamist, kinnisasjade kasutamist kasutuslepingu või piiratud asjaõigusega koormamise lepingu alusel ning riigi osalemist aktsionäri, osaniku, asutaja või liikmena Eestis registrisse kantud aktsiaseltsis, osaühingus, sihtasutuses või mittetulundusühingus ja välisriigis piiratud vastutusega eraõiguslikus juriidilises isikus ning teostab sellest tulenevaid õigusi ja kohustusi käesoleva seadusega sätestatud korras.
 
 (2) Riigivara valitsejad on:
 
@@ -19,6 +19,8 @@
 - 7) ministeerium.
 
 (3) Seaduses või Vabariigi Valitsuse määruses sätestatud juhtudel täidab riigivara valitseja ülesandeid maavalitsus või riigitulundusasutus.
+
+(3¹) Kui riigivara valitseja ülesandeid täidab maavalitsus või riigitulundusasutus, kohaldatakse neile ministeeriumi kohta sätestatut. Käesoleva seaduse alusel Vabariigi Valitsuse pädevuses olevate küsimuste otsustamiseks esitavad nimetatud asutused ettepanekud Vabariigi Valitsusele valdkonna eest vastutava ministri kaudu.
 
 (4) Riigivara valitsejal on kõik seadusest tulenevad omaniku, aktsionäri, osaniku, äriühingu asutaja, hooneühistu liikme, korteriühisuses osaleva korteriomaniku, kaaspärija, sihtasutuse asutaja või mittetulundusühingu liikme õigused ja kohustused.
 

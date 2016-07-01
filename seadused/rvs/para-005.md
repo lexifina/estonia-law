@@ -4,7 +4,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetamata riigile kuuluvate väärtpaberite valitsejaks määratakse Rahandusministeerium.
 
-(3) Riigile kuuluva vähemusosaluse valitsejaks on Rahandusministeerium. Kui riigi osalus äriühingus kahaneb vähemusosaluseni, esitab osaluse valitseja Vabariigi Valitsusele korralduse eelnõu anda osalus üle Rahandusministeeriumi valitsemisele. Nimetatud eelnõu esitatakse ühe kuu jooksul pärast aktsia- või osakapitali suurendamise või vähendamise registreerimist või aktsiate või osa võõrandamistehingu või muu tehingu toimumist, millega kaasnes riigi osaluse vähenemine.
+(3) Riigile kuuluva vähemusosaluse valitsejaks on Rahandusministeerium. Kui riigi osalus äriühingus kahaneb vähemusosaluseni, esitab osaluse valitseja Vabariigi Valitsusele otsuse eelnõu anda osalus üle Rahandusministeeriumi valitsemisele. Nimetatud eelnõu esitatakse ühe kuu jooksul pärast aktsia- või osakapitali suurendamise või vähendamise registreerimist või aktsiate või osa võõrandamistehingu või muu tehingu toimumist, millega kaasnes riigi osaluse vähenemine.
 
 (4) Riigi osaluse valitseja ühes ja samas äriühingus võib olla ainult üks ministeerium või riigitulundusasutus.
 

@@ -1,11 +1,21 @@
-# § 46. Võõrandamise tasu
+# § 46. Riigivara hariliku väärtuse hindamine
 
-(1) Riigivara võib võõrandada üksnes selle harilikule väärtusele vastava tasu eest rahas, kui seadusest ei tulene teisiti.
+(1) Võõrandatava kinnisasja hariliku väärtuse hindamiseks koostatakse hindamisaruanne, arvestades järgmist:
 
-(2) Võõrandatava kinnisasja hariliku väärtuse tuvastamiseks tellib riigivara võõrandamise otsustaja või riigivara müügi korraldaja üldiselt tunnustatud eksperdilt eksperdihinnangu riigivara hariliku väärtuse kohta. Eksperdihinnang peab olema kooskõlas valitseva hea tavaga.
+- 1) hindamisaruande koostab vastava kutsetunnistusega hindaja;
 
-(3) Rahandusministeeriumi eelneval kirjalikul nõusolekul ei pea eksperdihinnangut tellima. Rahandusministeerium kaalub nõusoleku andmisel, kas eksperdihinnangu maksumus on proportsionaalne kinnisasja või piiratud asjaõiguse võõrandamisest laekuva tuluga.
+- 2) hindamisaruanne koostatakse vara hindamise head tava arvestades.
 
-(4) Võõrandatava vallasasja hariliku väärtuse tuvastamise viisi otsustab riigivara valitseja.
+(2) Hindamisaruande võib koostada käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõuet järgimata, kui:
 
-(5) Eksperdihinnang ei tohi riigivara võõrandamise otsuse tegemise ajal olla vanem kui kuus kuud.
+- 1) hariliku väärtuse on hinnanud Maa-amet maakatastriseaduse § 9 lõike 2¹ alusel peetavas tehingute andmebaasis sisalduvate tehinguandmete ja turuanalüüsi alusel, lähtudes maa hindamise seaduse, looduskaitseseaduse või muu asjakohase seaduse alusel kinnitatud metoodikast;
+
+- 2) harilikku väärtust ei ole võimalik hinnata aktiivse turu puudumise või võrdlusandmete ebapiisavuse tõttu, selle kohta on vastava kutsetunnistusega hindaja kirjalik kinnitus ning võõrandamise tasus lepitakse kokku muudel põhjendatud alustel;
+
+- 3) vastav erisus tuleneb õigusaktist.
+
+(3) Võõrandatava vallasasja hariliku väärtuse hindamise viisi otsustab riigivara valitseja.
+
+(4) Kinnisvara hariliku väärtuse hindamisaruanne ei tohi riigivara võõrandamise otsuse tegemise ajal olla vanem kui kuus kuud.
+
+(5) Kinnisasja hariliku väärtuse hindamise korra ning nõuded hindamisaruandele ja selle tellimisele kehtestab Vabariigi Valitsus määrusega.

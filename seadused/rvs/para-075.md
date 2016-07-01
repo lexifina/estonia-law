@@ -12,7 +12,7 @@
 
 - 4) kui osaluse omandamine on ette nähtud seaduse või Riigikogu otsusega;
 
-- 5) kui osalus välisriigis registreeritud eraõiguslikus juriidilises isikus omandatakse seetõttu, et Eesti välisesindus saaks õiguse kasutada ruume.
+- 5) kui osalus välisriigis registreeritud piiratud vastutusega eraõiguslikus juriidilises isikus omandatakse seetõttu, et Eesti välisesindus saaks õiguse kasutada ruume.
 
 (3) Kui riigil on äriühingus vähemalt otsustusõigus, peab osaluse valitseja oma asutaja-, osaniku- või aktsionäriõiguste teostamisel hoolitsema, et äriühingu põhikirjas on märgitud selle tegevusvaldkond ja eesmärk.
 

@@ -1,6 +1,6 @@
 # § 6. Asutaja- ja liikmeõiguste teostaja sihtasutuses või mittetulundusühingus
 
-(1) Liikmeõigusi maaparandusühistus või muus kohustusliku liikmesusega mittetulundusühingus teostab mittetulundusühingu asukohajärgne maavalitsus. Kui maaparandusühistu tegevuspiirkonnas asuvad riigi kinnisasjad on ühe ministeeriumi valitsemisel, teostab riigi liikmeõigusi see ministeerium.
+(1) Liikmeõigusi maaparandusühistus või muus kohustusliku liikmesusega mittetulundusühingus teostab mittetulundusühingu asukohajärgne maavalitsus. Kui maaparandusühistu tegevuspiirkonnas asuvad riigi kinnisasjad on ühe ministeeriumi valitsemisel, teostab riigi liikmeõigusi see ministeerium või ministri volitusel valitsemisala asutus.
 
 (2) Liikmeõigusi korteriühistus või muus mittetulundusühingus, mille liikmesus on seotud riigivara valitsemisega, teostab riigivara valitseja või tema volitusel volitatud asutus. Sama kehtib korteriomandi esemega seotud õigussuhete korraldamise kohta korteriomanike ühisuse kaudu, samuti kaaspärijate ühisuse kaudu. Kui liikmesusega seotud riigivara on mitme riigivara valitseja valitsemisel:
 
