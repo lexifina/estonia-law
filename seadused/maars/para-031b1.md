@@ -1,3 +1,3 @@
-# § 31¹.
+# § 31¹. Välisriigi omandisse antav maa
 
 [Kehtetu]

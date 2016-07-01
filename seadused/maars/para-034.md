@@ -1,3 +1,3 @@
-# § 34.
+# § 34. Maa kasutamine rendilepingu alusel
 
-[Kehtetud]
+[Kehtetu]

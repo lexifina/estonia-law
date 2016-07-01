@@ -1,3 +1,3 @@
-# § 23¹.
+# § 23¹. Vaba põllumajandusmaa erastamine või kasutusvaldusesse andmine
 
 [Kehtetu]

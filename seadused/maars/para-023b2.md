@@ -1,3 +1,3 @@
-# § 23².
+# § 23². Vaba metsamaa erastamine
 
 [Kehtetu]

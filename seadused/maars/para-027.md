@@ -1,3 +1,3 @@
-# § 27.
+# § 27. Munitsipaalmaa valdamine, kasutamine ja käsutamine
 
-[Kehtetud]
+[Kehtetu]
