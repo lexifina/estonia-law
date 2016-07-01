@@ -12,6 +12,8 @@
 
 - 4) strateegiliste eesmärkide täitmiseks vajalikud tegevused arengukava perioodi lõpuni.
 
+(2¹) Kui Eesti territooriumi haldusjaotuse seaduse § 9¹ kohases ühinemislepingus on kokku lepitud investeeringute või muu arendustegevuse kavandamises, siis tuleb nimetatud investeeringud või arendustegevused esitada ka arengukavas.
+
 (3) Vald ja linn võivad koostada täiendava arengukava:
 
 - 1) mõne valla või linna territooriumi osa kohta;

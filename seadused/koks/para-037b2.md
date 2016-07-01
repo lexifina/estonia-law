@@ -8,6 +8,8 @@
 
 (4) Arengukava ja eelarvestrateegia eelnõu koostab valla- või linnavalitsus ning esitab vastuvõtmiseks valla- või linnavolikogule.
 
+(4¹) Kui vallas või linnas on moodustatud osavald või linnaosa, esitatakse arengukava ja eelarvestrateegia eelnõu seisukoha kujundamiseks ja ettepanekute esitamiseks osavalla või linnaosa esinduskogule (edaspidi osavalla- või linnaosakogu), kelle ettepanekute arutelu toimub käesoleva paragrahvi lõigete 1 ja 2 alusel sätestatud korras ja tähtaegadel.
+
 (5) Valla- või linnavalitsus korraldab avalike arutelude kaudu kõigi huvitatud isikute kaasamise arengukava ja eelarvestrateegia koostamisse.
 
 (6) Valla- või linnavalitsus avalikustab arengukava ja eelarvestrateegia eelnõu valla või linna veebilehel vähemalt kaheks nädalaks.

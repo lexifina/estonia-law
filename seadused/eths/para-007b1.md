@@ -1,4 +1,4 @@
-# § 7¹. Haldusterritoriaalse korralduse ning haldusüksuste piiride ja nime muutmise otsustamine ja valla või linna maakondliku kuuluvuse ja staatuse muutmine
+# § 7¹. Haldusterritoriaalse korralduse ning haldusüksuste piiride ja nime muutmise otsustamine ning valla ja linna maakondliku kuuluvuse ja liigi muutmine
 
 (1) Haldusterritoriaalse korralduse muutmise maakondade osas otsustab Riigikogu.
 
@@ -10,4 +10,4 @@
 
 (5) Valla või linna maakondliku kuuluvuse muutmise otsustab Vabariigi Valitsus.
 
-(6) Valla või linna staatuse muutmise otsustab Vabariigi Valitsus.
+(6) Valla või linna haldusüksuse liigi muutmise otsustab Vabariigi Valitsus.

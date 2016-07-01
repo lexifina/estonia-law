@@ -4,7 +4,7 @@
 
 (2) Volikogu liikme volitused peatatakse:
 
-- 1) kui volikogu liige on samas vallas või linnas valitud vallavanemaks või linnapeaks, kinnitatud valla- või linnavalitsuse liikmeks või nimetatud ametisse palgaliseks valitsuse liikmeks;
+- 1) kui volikogu liige on samas vallas või linnas valitud vallavanemaks või linnapeaks, kinnitatud valla- või linnavalitsuse liikmeks, nimetatud osavalla või linnaosa vanemaks või nimetatud ametisse palgaliseks valitsuse liikmeks;
 
 - 1¹) Riigikogu või Vabariigi Valitsuse liikme volituste täitmise ajaks kuni Riigikogu või Vabariigi Valitsuse liikme volituste lõppemiseni;
 
@@ -16,7 +16,7 @@
 
 - 5) ajaks, kui ta viibib aja-, asendus- või reservteenistuses.
 
-(3) Käesoleva paragrahvi 2. lõike punktis 1 sätestatud piirang ei kehti volikogu uude koosseisu valitud eelmise koosseisu poolt valitud vallavanema, linnapea ja kinnitatud või ametisse nimetatud valitsuse liikme suhtes, kes jätkavad oma tegevust kuni volikogu poolt uue valitsuse kinnitamiseni.
+(3) Käesoleva paragrahvi 2. lõike punktis 1 sätestatud piirang ei kehti volikogu uude koosseisu valitud eelmise koosseisu poolt valitud vallavanema, linnapea, kinnitatud või ametisse nimetatud valitsuse liikme ja ametisse nimetatud osavalla või linnaosa vanema suhtes, kes jätkavad oma tegevust kuni volikogu poolt uue valitsuse kinnitamiseni.
 
 (4) Valla- või linnasekretär saadab valla või linna valimiskomisjonile kolme tööpäeva jooksul:
 

@@ -14,9 +14,11 @@
 
 - 1) esitada maavanemale otsuse vormis põhjendatud arvamus Vabariigi Valitsuse ettepaneku kohta selles märgitud tähtpäevaks;
 
+- 1¹) korraldada selle valla või linna elanike arvamuse väljaselgitamine ja esitada maavanemale volikogu kinnitatud andmed valla- või linnaelanike arvamuse väljaselgitamise kohta koos käesoleva lõike punktis 1 nimetatud otsusega;
+
 - 2) leppida hiljemalt neli kuud enne volikogu korralisi valimisi teiste asjaomaste volikogudega kokku haldusterritoriaalse korralduse või piiride muutmisega kaasnevate võimalike organisatsiooniliste, eelarveliste ja muude varalisi kohustusi ja õigusi käsitlevate küsimuste lahendamine ning uue omavalitsusüksuse põhimääruse ja teiste õigusaktide vajalike muudatuste ettevalmistamine;
 
-- 3) teostada hiljemalt 120 päeva enne uue volikogu valimisi koostöös asjaomaste volikogudega kohaliku omavalitsuse volikogu valimise seaduses (RT I 2002, 36, 220; 57, 355; 63, 387; 68, 407; 72, õiend; RT III 2002, 22, 251; RT I 2003, 90, 601; 2004, 6, 32) sätestatud valimistoimingud.
+- 3) teostada hiljemalt 120 päeva enne uue volikogu valimisi koostöös asjaomaste volikogudega kohaliku omavalitsuse volikogu valimise seaduses sätestatud valimistoimingud.
 
 (4) Maavanema ülesanded käesoleva paragrahvi lõikes 1 nimetatud Vabariigi Valitsuse ettepaneku saamisel on järgmised:
 
