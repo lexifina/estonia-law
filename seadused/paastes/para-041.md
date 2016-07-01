@@ -4,23 +4,25 @@
 
 (2) Kui päästetööl osalev vabatahtlik päästja hukkub käesoleva paragrahvi lõikes 1 sätestatud asjaoludel, katab riik riikliku matusetoetuse seaduse §-s 3 sätestatud matuse korraldamise kulud.
 
-(3) Päästetööl saadud vigastuse või tekkinud haiguse tagajärjel püsivalt töövõimetuks tunnistatud päästetööle kaasatud vabatahtlikule päästjale maksab riik hüvitist, lähtudes Sotsiaalkindlustusameti esmakordse püsiva töövõimetuse ekspertiisiga tuvastatud töövõime kaotuse ulatusest järgmiselt (edaspidi hüvitise maksimummäär):
+(3) Päästetööle kaasatud vabatahtlikule päästjale, kellel on päästetööl saadud vigastuse või tekkinud haiguse tagajärjel tuvastatud osaline või puuduv töövõime, maksab riik hüvitist, lähtudes Eesti Töötukassa poolt töövõime esmakordsel hindamisel tuvastatud töövõime ulatusest, järgmiselt (edaspidi hüvitise maksimummäär):
 
-- 1) töövõime osalise kaotuse korral – tema kuni kahe aasta palga ulatuses;
+- 1) osalise töövõime korral – tema kuni kahe aasta palga ulatuses;
 
-- 2) töövõime täieliku kaotuse korral – tema kuni seitsme aasta palga ulatuses.
+- 2) puuduva töövõime korral – tema kuni seitsme aasta palga ulatuses.
 
-(4) Lõikes 3 toodud hüvitis makstakse välja osade kaupa. Osa suurus sõltub esmakordse või korduvekspertiisi otsuses määratud püsiva töövõimetuse kestusest.
+(3¹) Käesoleva paragrahvi lõikes 3 nimetatud seose isiku töövõime ulatuse ja päästetööl saadud vigastuse või tekkinud haiguse vahel tuvastab vajaduse korral Sotsiaalkindlustusamet avaliku teenistuse seaduse §-s 49¹ sätestatud korras.
 
-(5) Hüvitist ei maksta kokku rohkem esmakordse püsiva töövõime kaotuse ulatusele vastavast hüvitise maksimummäärast.
+(4) Käesoleva paragrahvi lõikes 3 sätestatud hüvitis makstakse välja osade kaupa. Osa suurus sõltub töövõime esmakordsel või kordushindamisel tuvastatud osalise või puuduva töövõime kestusest.
 
-(6) Kui isiku töövõime kaotuse ulatus muutub, lähtutakse hüvitise edasisel maksmisel korduvekspertiisiga määratud püsiva töövõime kaotuse ulatusele vastavast lõikes 3 toodud hüvitise määrast, võttes arvesse juba välja makstud hüvitist.
+(5) Hüvitist ei maksta kokku rohkem töövõime esmakordsel hindamisel tuvastatud töövõime ulatusele vastavast hüvitise maksimummäärast.
 
-(7) Kui korduvekspertiisi tulemusena on isikul õigus saada hüvitist väiksemas ulatuses, kui talle on välja makstud, siis enammakstud summat isikult tagasi ei nõuta.
+(6) Kui isiku töövõime ulatus muutub, lähtutakse hüvitise edasisel maksmisel töövõime kordushindamisel tuvastatud töövõime ulatusele vastavast käesoleva paragrahvi lõikes 3 sätestatud hüvitise määrast, võttes arvesse juba välja makstud hüvitist.
 
-(8) Isikule, kellele seoses püsiva töövõime kaotuse vähenemisega enam hüvitist ei makstud, kuid kelle püsiva töövõime kaotuse ulatus korduvekspertiisi otsuse alusel suureneb, ei tohi makstava hüvitise aeg koos ajaga, mille eest hüvitist ei makstud, kokku olla pikem tema hüvitise maksimummäära arvutamise aluseks olevast ajast.
+(7) Kui kordushindamise tulemusena on isikul õigus saada hüvitist väiksemas ulatuses, kui talle on välja makstud, siis enammakstud summat tagasi ei nõuta.
 
-(9) Kui korduvekspertiisiga määratud püsiva töövõime kaotuse periood algab esmakordsele ekspertiisile järgneval kalendriaastal, korrigeeritakse hüvitise arvutamise aluseks olevat palka töövõime kaotuse esmakordse määramise aasta tarbijahinnaindeksiga. Kui korduvekspertiisiga määratud töövõime kaotuse periood algab hiljem, korrigeeritakse hüvitise arvutamise aluseks olevat palka tarbijahinnaindeksitega alates püsiva töövõime kaotuse esmakordse määramise aastast kuni viimasele korduvekspertiisile eelneva aastani.
+(8) Isikul, kellele seoses töövõime kordushindamisega enam hüvitist ei makstud, kuid kelle töövõime uue kordushindamise alusel on vähenenud, ei tohi makstava hüvitise aeg koos ajaga, mille eest hüvitist ei makstud, kokku olla pikem tema hüvitise maksimummäära arvutamise aluseks olevast ajast.
+
+(9) Kui töövõime kordushindamisel tuvastatud osalise või puuduva töövõime periood algab töövõime esmakordsele hindamisele järgneval kalendriaastal, korrigeeritakse hüvitise arvutamise aluseks olevat palka osalise või puuduva töövõime esmakordse tuvastamise aasta tarbijahinnaindeksiga. Kui töövõime kordushindamisel tuvastatud osalise või puuduva töövõime periood algab hiljem, korrigeeritakse hüvitise arvutamise aluseks olevat palka tarbijahinnaindeksitega alates osalise või puuduva töövõime esmakordse tuvastamise aastast kuni viimasele töövõime kordushindamisele eelneva aastani.
 
 (10) Päästetööl osaleva vabatahtliku päästja ühe kuu palga arvutamise aluseks võetakse tema hukkumise või vigastada saamise kuule eelnenud töölepingu seaduse alusel arvutatud keskmine palk.
 

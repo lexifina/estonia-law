@@ -13,3 +13,15 @@
 (5) [Kehtetu]
 
 (6) Sotsiaalkindlustusamet osutab pensioni taotlejale vajaduse korral abi pensioni taotlemiseks vajalike dokumentide saamisel.
+
+(7) Sotsiaalkindlustusamet edastab teisele lepingupoolele Eesti Vabariigis elava isiku terviseandmed, kui isik taotleb püsiva töövõimetuse tuvastamist ja töövõimetuspensioni määramist teiselt lepingupoolelt kahepoolse välislepingu alusel.
+
+(8) Käesoleva paragrahvi lõikes 7 nimetatud terviseandmete edastamiseks isiku nõusolekul on arstiõppe läbinud isikul juurdepääs tervise infosüsteemis olevatele järgmistele andmetele:
+
+- 1) andmed andmete esitaja kohta;
+
+- 2) andmed ambulatoorsete visiitide ja haiglas viibimise kohta;
+
+- 3) andmed ravimite kohta.
+
+(9) Käesoleva paragrahvi lõikes 8 nimetatud isiku tervise infosüsteemi andmete loetelu ja päringute perioodid kehtestab valdkonna eest vastutav minister määrusega.

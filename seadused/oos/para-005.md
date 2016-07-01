@@ -20,7 +20,7 @@
 
 (2²) Üliõpilasel, kelle vajaduspõhise õppetoetuse taotlus on asjaomasel semestril jäetud rahuldamata põhjusel, et see ei vastanud käesoleva paragrahvi lõike 2¹ punktis 3 nimetatud tingimusele, on õigus taotleda vajaduspõhist eritoetust, kui:
 
-- 1) tema ja käesoleva seaduse § 5¹ lõikes 2 nimetatud perekonnaliikmete vajaduspõhise õppetoetuse taotluse esitamisele eelnenud kolme kuu keskmine sissetulek ei ületa igaks aastaks riigieelarvega kehtestatud vajaduspõhise õppetoetuse saamiseks arvestatava keskmise sissetuleku ülemmäära, eelkõige kui nimetatud sissetulek on vähenenud seoses üliõpilase või tema perekonnaliikme töötuna arvele võtmisega või töövõime püsiva kaotusega 80–100 protsenti või
+- 1) tema ja käesoleva seaduse § 5¹ lõikes 2 nimetatud perekonnaliikmete vajaduspõhise õppetoetuse taotluse esitamisele eelnenud kolme kuu keskmine sissetulek ei ületa igaks aastaks riigieelarvega kehtestatud vajaduspõhise õppetoetuse saamiseks arvestatava keskmise sissetuleku ülemmäära, eelkõige kui nimetatud sissetulek on vähenenud seoses üliõpilase või tema perekonnaliikme töötuna arvele võtmisega või puuduva töövõimega või
 
 - 2) ta vastab muudele õppeasutuse kehtestatud tingimustele, mis on seotud üliõpilase majandusliku olukorra halvenemisega või muu raske majandusliku olukorraga, mis takistab üliõpilasel õpingute jätkamist.
 

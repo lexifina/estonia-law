@@ -1,35 +1,15 @@
-# § 2². Puude raskusastme tuvastamine
+# § 2². Puude raskusastme tuvastamise taotlemine
 
-(1) Puude raskusastme ja lisakulud tuvastab Sotsiaalkindlustusamet, kaasates ekspertarste. Ekspertarste kaasatakse riikliku pensionikindlustuse seaduse § 16 kohaselt. Puude raskusastme ja lisakulude tuvastamise tingimused, korra ja tähtajad ning hüvitatavate lisakulude arvutamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega. Puude raskusastme ja lisakulude tuvastamiseks vajalike dokumentide loetelu ja vormid kehtestab valdkonna eest vastutav minister määrusega.
+(1) Puude raskusastme tuvastamiseks esitatakse taotlus Sotsiaalkindlustusametile.
 
-(1¹) Sotsiaalkindlustusameti ekspertiisiga tegeleval ametnikul ja Sotsiaalkindlustusameti ekspertarstil on isiku nõusolekul juurdepääs tervise infosüsteemis olevatele puude raskusastme ja lisakulude tuvastamiseks vajalikele järgmistele isikuandmetele:
+(2) Isik võib esitada puude raskusastme tuvastamise taotluse Eesti Töötukassa (edaspidi töötukassa) kaudu, kui taotlus esitatakse koos töövõimetoetuse seaduse alusel töötukassale esitatava töövõime hindamise taotlusega.
 
-- 1) andmed andmete esitaja kohta;
+(3) Valdkonna eest vastutav minister kehtestab määrusega tööealise inimese puude raskusastme tuvastamise taotlusele kantavate andmete loetelu, milles sisalduvad:
 
-- 2) andmed ambulatoorsete visiitide ja haiglas viibimiste kohta;
+- 1) puude raskusastme tuvastamist taotleva isiku nimi, sünniaeg ja sugu või isikukood, kontaktandmed, andmed hariduse ja töötamise, abivahendite ja kõrvalise abi kasutamise ning rehabilitatsiooni kohta;
 
-- 3) andmed ravimite kohta.
+- 2) töövõimet välistavate seisundite loetelu ning isiku kehalist ja vaimset võimekust iseloomustavate valdkondade loetelu.
 
-(1²) Kui käesoleva paragrahvi lõikes 1¹ sätestatud andmed tervise infosüsteemis puuduvad või need on puude raskusastme ja lisakulude tuvastamiseks ebapiisavad, edastab isiku pere- või eriarst puuduvad andmed tervise infosüsteemi ja teavitab sellest Sotsiaalkindlustusametit või täidab isiku kohta käesoleva paragrahvi lõike 1 alusel kehtestatud terviseseisundi kirjelduse vormi ja esitab selle Sotsiaalkindlustusametile 15 päeva jooksul Sotsiaalkindlustusametilt asjakohase taotluse saamisest arvates.
+(4) Valdkonna eest vastutav minister kehtestab määrusega lapse ja vanaduspensioniealise inimese puude raskusastme tuvastamise taotlusele kantavate andmete loetelu, milles sisalduvad puude raskusastme tuvastamist taotleva isiku nimi, sünniaeg ja sugu või isikukood, kontaktandmed, andmed õppimise või töötamise, terviseseisundist tingitud kõrvalabi, juhendamise ja järelevalve vajaduse, elutingimuste ning terviseseisundi muutuste kohta.
 
-(1³) Puude raskusastme ja lisakulude tuvastamiseks vajalike tervise infosüsteemi andmete loetelu ja päringute perioodid kehtestab valdkonna eest vastutav minister määrusega.
-
-(2) Puude raskusastme tuvastamisel võetakse arvesse järgmist:
-
-- 1) terviseseisund;
-
-- 2) tegevusvõime;
-
-- 3) kõrvalabi, juhendamise ja järelevalve vajadus, mis on suurem inimese eakohasest abivajadusest;
-
-- 4) kõrvalabi ja juhendamise vajadus, mis esineb inimesel tehniliste abivahendite kasutamisele vaatamata;
-
-- 5) elukeskkond;
-
-- 6) puudest tingitud lisakulud;
-
-- 7) rehabilitatsiooniplaani olemasolu korral selles ettenähtud tegevused.
-
-(3) Tööealisele ja vanaduspensioniealisele puudega inimesele määratakse puude raskusaste kestusega kuus kuud, üks aasta, kaks aastat, kolm aastat või viis aastat. Tööealisele puudega inimesele määratakse puude raskusaste mitte kauemaks kui vanaduspensioni eani. Lapsele määratakse puude raskusaste kestusega kuus kuud, üks aasta, kaks aastat või kolm aastat, kuid mitte kauemaks kui 16-aastaseks saamiseni.
-
-(4) [Kehtetu]
+(5) Puude raskusastme taotluse esitamise päevaks loetakse päev, millal taotlus esitatakse Sotsiaalkindlustusametile või käesoleva paragrahvi lõikes 2 sätestatud juhul töötukassale. Kui puude raskusastme tuvastamise taotlus saadetakse posti teel, loetakse taotluse esitamise päevaks lähtekoha postitempli kuupäev.

@@ -6,6 +6,8 @@
 
 (2¹) Puuetega inimeste sotsiaaltoetuste maksmine peatatakse süüdimõistetud toetuse saaja vanglas või arestimajas vangistuse kandmise ajaks, välja arvatud kui isik vajab oma puude tõttu individuaalset abivahendit.
 
+(2²) Kui vanglas või arestimajas karistust kandev isik vajab puude tõttu individuaalset abivahendit, lisab vangla või arestimaja isiku ekspertiisitaotlusele teatise, kus on märgitud abivahendi kasutamisega seotud kulud, nende finantseerimise allikad ja osakaal finantseerimisel.
+
 (3) Puudega lapse toetus makstakse välja täies suuruses, sõltumata haiglaravi kestusest.
 
 (4) [Kehtetu]
