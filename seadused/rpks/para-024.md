@@ -12,6 +12,8 @@
 
 - 1) ühele vanematest, vanema abikaasale, eestkostjale või peres hooldajale iga lapse kohta, kes on sündinud ajavahemikus 1980. aasta 31. detsembrist kuni 2012. aasta 31. detsembrini ning keda ta on kasvatanud vähemalt kaheksa aastat, kahe pensioni aastahinde suuruses;
 
+- 1¹) ühele vanematest, vanema abikaasale, eestkostjale või peres hooldajale iga lapse kohta, kes on sündinud enne 2013. aasta 1. jaanuari ning keda ta on kasvatanud vähemalt kaheksa aastat, ühe pensioni aastahinde suuruses;
+
 - 2) ühele vanematest, vanema abikaasale, eestkostjale või peres hooldajale, kes on sündinud enne 1983. aasta 1. jaanuari ja kes ei ole kohustatud isik kogumispensionide seaduse tähenduses, iga lapse kohta, kes on sündinud 2013. aasta 1. jaanuaril või hiljem ning keda ta on kasvatanud vähemalt kaheksa aastat, kolme pensioni aastahinde suuruses.
 
 (2) [Kehtetu]
