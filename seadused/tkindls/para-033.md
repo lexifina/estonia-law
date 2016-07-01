@@ -16,7 +16,7 @@
 
 - 4) eraldised reservkapitali;
 
-- 5) eraldised riigieelarvest tööturuteenuste osutamiseks ning tööturutoetuste ja erijuhtude sotsiaalmaksu maksmiseks.
+- 5) eraldised riigieelarvest tööturuteenuste osutamiseks ning tööturutoetuste, töövõimetoetuse ja erijuhtude sotsiaalmaksu maksmiseks.
 
 (4) Töötukassa tegevuskulud ja eraldised reservkapitali jagatakse proportsionaalselt töötuskindlustushüvitise sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vahel.
 

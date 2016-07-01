@@ -20,6 +20,6 @@
 
 - 1) pärast ettevalmistusteenistust on olnud teenistuses vanglaametnikuna või teenistuses Justiitsministeeriumis vähemalt kolm aastat või
 
-- 2) on teenistusest vanglaametnikuna või teenistusest Justiitsministeeriumis vabastatud omal algatusel seoses püsiva töövõimetuse või püsivalt töövõimetu perekonnaliikme hooldamise vajadusega.
+- 2) on teenistusest vanglaametnikuna või teenistusest Justiitsministeeriumis vabastatud seoses temal tuvastatud osalise või puuduva töövõimega või omal algatusel seoses vajadusega hooldada osalise või puuduva töövõimega perekonnaliiget.
 
 (3) Ettevalmistusteenistuse kulude arvestamise ja hüvitamise korra kehtestab määrusega valdkonna eest vastutav minister kooskõlastatult valdkondade eest vastutavate ministritega.

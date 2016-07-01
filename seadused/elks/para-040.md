@@ -6,9 +6,9 @@
 
 - 1) on töötamise või füüsilisest isikust ettevõtjana tegutsemise lõpetamise päevaks jõudnud vanaduspensioniikka või on lõpetanud töötamise ennetähtaegsele vanaduspensionile jäämiseks ja on Eestis töötanud või tegutsenud füüsilisest isikust ettevõtjana vähemalt viimased kaksteist kuud ning tähtajalise elamisõiguse alusel Eestis püsivalt elanud vähemalt viimased kolm aastat järjest,
 
-- 2) on tähtajalise elamisõiguse alusel Eestis püsivalt elanud vähemalt viimased kaks aastat järjest ning lõpetanud töötamise või füüsilisest isikust ettevõtjana tegutsemise püsiva töövõimetuse tõttu,
+- 2) on tähtajalise elamisõiguse alusel Eestis püsivalt elanud vähemalt viimased kaks aastat järjest ning lõpetanud töötamise või füüsilisest isikust ettevõtjana tegutsemise osalise või puuduva töövõime tõttu,
 
-- 3) elab Eestis tähtajalise elamisõiguse alusel ja on lõpetanud töötamise töövigastuse või kutsehaiguse tagajärjel tekkinud püsiva töövõimetuse tõttu või
+- 3) elab Eestis tähtajalise elamisõiguse alusel ja on lõpetanud töötamise töövigastuse või kutsehaiguse tagajärjel tekkinud osalise või puuduva töövõime tõttu või
 
 - 4) elab Eestis tähtajalise elamisõiguse alusel ja on Eestis töötanud või tegutsenud füüsilisest isikust ettevõtjana vähemalt kolm aastat järjest ja on asunud tööle teise Euroopa Liidu liikmesriiki, kuid elab Eestis ja pöördub Eestisse tagasi vähemalt kord nädalas.
 

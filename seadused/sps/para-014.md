@@ -10,7 +10,7 @@
 
 - 3) rahvusliku olümpiakomitee või paraolümpiakomitee teatis, millega tõendatakse vastavust käesoleva seaduse § 12 lõikes 1 sätestatud tingimustele;
 
-- 4) käesoleva seaduse § 12 lõike 2 punktis 2 sätestatud juhul püsivat töövõimetust tõendav dokument.
+- 4) käesoleva seaduse § 12 lõike 2 punktis 2 sätestatud juhul osalist või puuduvat töövõimet tõendav dokument.
 
 (3) Sotsiaalkindlustusametisse esitatakse originaaldokumendid või ametlikult kinnitatud ärakirjad. Sotsiaalkindlustusametisse jääva dokumendi koopia kinnitab Sotsiaalkindlustusamet, tagastades originaaldokumendid.
 

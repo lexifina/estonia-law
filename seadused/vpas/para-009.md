@@ -4,7 +4,7 @@
 
 (2) Kui presidendi ametivolitused on kestnud vähem kui viis aastat, vähendatakse pensioni määra 2 protsenti iga viieaastasest ametivolituste kestusest puudu jäänud kuu eest, kuid mitte alla poole käesoleva paragrahvi lõikes 1 nimetatud ametipensioni määra.
 
-(3) Kui president on ametivolituste ajal kaotanud täielikult või osaliselt töövõime, suurendatakse tema ametipensioni 25 protsendi võrra.
+(3) Kui presidendil on ametivolituste ajal tuvastatud osaline või puuduv töövõime, suurendatakse tema ametipensioni 25 protsendi võrra.
 
 (4) Muid riiklikke pensione presidendile ametipensioni saamise ajal ei maksta.
 

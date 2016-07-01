@@ -8,7 +8,7 @@
 
 - 1) pärast kindlustusvõtja 55-aastaseks saamist, kuid mitte enne viie aasta möödumist lepingu sõlmimisest, kindlustusandja poolt tehtavad väljamaksed;
 
-- 2) kindlustusvõtja täieliku ja püsiva töövõimetuse korral kindlustusandja poolt tehtavad väljamaksed;
+- 2) kindlustusvõtja puuduva töövõime korral kindlustusandja poolt tehtavad väljamaksed;
 
 - 3) kindlustusandja likvideerimisel tehtavad väljamaksed.
 
@@ -18,13 +18,13 @@
 
 - 1) pärast osakuomaniku 55-aastaseks saamist, kuid mitte enne viie aasta möödumist vabatahtliku pensionifondi osakute esmasest omandamisest tehtavad väljamaksed;
 
-- 2) osakuomaniku täieliku ja püsiva töövõimetuse korral tehtavad väljamaksed;
+- 2) osakuomaniku puuduva töövõime korral tehtavad väljamaksed;
 
 - 3) vabatahtliku pensionifondi likvideerimisel sellest pensionifondist tehtavad väljamaksed.
 
 (3¹) Kui vabatahtliku pensionifondi osakud on omandatud ülesöeldud täiendava kogumispensioni kindlustuslepingu tagastusväärtuse eest kogumispensionide seaduse § 63 lõike 5² kohaselt, arvestatakse viieaastast tähtaega ülesöeldud lepingu sõlmimisest arvates, kui see toimus osakuomaniku poolt vabatahtliku pensionifondi osakute esmasest omandamisest varem.
 
-(4) Tulumaksuga ei maksustata lõikes 2 nimetatud kindlustuslepingu alusel kindlustusvõtjale perioodiliselt pärast tema 55-aastaseks saamist või pärast tema täieliku ja püsiva töövõimetuse kindlakstegemist makstavat kindlustuspensioni tingimusel, et kindlustuslepingu kohaselt tehakse vastavaid väljamakseid võrdsete või suurenevate summadena vähemalt üks kord kolme kuu jooksul kuni kindlustusvõtja surmani.
+(4) Tulumaksuga ei maksustata käesoleva paragrahvi lõikes 2 nimetatud kindlustuslepingu alusel kindlustusvõtjale perioodiliselt pärast tema 55-aastaseks saamist või puuduva töövõime tuvastamist makstavat kindlustuspensioni tingimusel, et kindlustuslepingu kohaselt tehakse vastavaid väljamakseid võrdsete või suurenevate summadena vähemalt üks kord kolme kuu jooksul kuni kindlustusvõtja surmani.
 
 (5) Täiendava kogumispensioni kindlustuslepingu alusel makstud surmajuhtumi kindlustuse hüvitisi ei maksustata tulumaksuga.
 

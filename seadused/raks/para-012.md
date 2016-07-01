@@ -1,6 +1,6 @@
 # § 12. Kindlustatud isikuga võrdsustatud isiku kindlustuskaitse kestuse erisused
 
-(1) Püsivalt töövõimetuks tunnistatud isiku kindlustuskaitse lõpeb kolme kuu möödumisel püsiva töövõimetuse lõppemisest.
+(1) Püsivalt töövõimetuks tunnistatud või osalise või puuduva töövõimega isiku kindlustuskaitse lõpeb kolme kuu möödumisel püsiva töövõimetuse või osalise või puuduva töövõime tähtaja lõppemisest.
 
 (1¹) Käesoleva seaduse § 5 lõike 4 punktis 1 nimetatud isiku kindlustuskaitse lõpeb kolme kuu möödumisel arsti või ämmaemanda poolt määratud eeldatavast sünnitamise kuupäevast.
 

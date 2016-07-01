@@ -10,6 +10,6 @@
 
 - 3) töövõimetuse tõttu saamata jäänud tulu, sealhulgas sissetulekute vähenemisest või edasiste majanduslike võimaluste halvenemisest tingitud kahju.
 
-(3) Hüvitist töövõimetuse tõttu saamata jäänud tulu eest ei saa nõuda osas, milles kannatanul on õigus kahju tekitamisest tulenevalt saada töövõimetuspensioni.
+(3) Hüvitist töövõimetuse tõttu saamata jäänud tulu eest ei saa nõuda osas, milles kannatanul on õigus kahju tekitamisest tulenevalt saada töövõimetoetust.
 
 (4) Püsiva terviserikke tekitamisel tuleb kahju hüvitada perioodiliste rahaliste maksetena iga kolme kuu eest ette. Kahju iseloomu arvestades võib hüvitise määramisel või väljamõistmisel seda ajavahemikku muuta või näha ette ühekordse makse.

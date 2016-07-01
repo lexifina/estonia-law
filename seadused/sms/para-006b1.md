@@ -6,7 +6,7 @@
 
 - 1) füüsilisest isikust ettevõtja on maksustamisperioodi kestel kandnud oma ettevõtte tegevuses osaleva abikaasa maksukohustuslaste registrisse või kustutanud ta registrist;
 
-- 2) füüsilisest isikust ettevõtja ettevõtte tegevuses osalev abikaasa on kogu maksustamisperioodi olnud riikliku pensioni saaja või on selleks saanud maksustamisperioodil või
+- 2) füüsilisest isikust ettevõtja ettevõtte tegevuses osalev abikaasa on kogu maksustamisperioodi olnud riikliku pensioni saaja või osalise või puuduva töövõimega isik või on selleks saanud maksustamisperioodil või
 
 - 3) füüsilisest isikust ettevõtja ettevõtte tegevuses osalevale abikaasale on maksustamisperioodi või selle osa kohta väljastatud töövõimetusleht.
 
@@ -14,7 +14,7 @@
 
 - 1) füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasana registrisse kantud päevade arvuga;
 
-- 2) riikliku pensioni saajaks saamisele eelnenud päevade arvuga või
+- 2) riikliku pensioni saajaks või osalise või puuduva töövõimega isikuks saamisele eelnenud päevade arvuga või
 
 - 3) töövõimetuslehele märgitud perioodile eelnenud ja järgnenud päevade arvuga.
 

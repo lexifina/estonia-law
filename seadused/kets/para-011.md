@@ -20,7 +20,7 @@
 
 - 2) kutselise kalapüügiõiguse eest, kui püügivõimalusi ei ole taganud Eesti Vabariik. Nimetatud juhul tasub kalapüügiõiguse saanud isik vaatleja laeval viibimise kulud, kui vaatleja olemasolu laeval on nõutud;
 
-- 3) harrastuskalapüügiõiguse eest eelkooliealistelt lastelt, alla 16-aastastelt õpilastelt, pensionäridelt, õigusvastaselt represseeritud isikutelt, represseeritutega võrdsustatud isikutelt ja puuetega isikutelt, välja arvatud juhul, kui harrastuskalapüük toimub kalastuskaardi alusel.
+- 3) harrastuskalapüügiõiguse eest eelkooliealistelt lastelt, alla 16-aastastelt õpilastelt, pensionäridelt, õigusvastaselt represseeritud isikutelt, represseerituga võrdsustatud isikutelt, osalise või puuduva töövõimega isikutelt ja puudega isikutelt, välja arvatud juhul, kui harrastuskalapüük toimub kalastuskaardi alusel.
 
 (4) Kalapüügiõiguse tasu piirmäärad on:
 

@@ -10,7 +10,7 @@
 
 - 4) toetusesaaja arvelduskontole välisriigis, kusjuures toetusesaaja maksab oma makseteenuse pakkuja nõutavad tasud.
 
-(1¹) Sotsiaalkindlustusameti otsusel makstakse käesoleva seaduse §-des 11 ja 12 sätestatud toetused toetusesaajale teenust osutanud asutusele.
+(1¹) Sotsiaalkindlustusameti otsusel makstakse käesoleva seaduse §-s 12 sätestatud toetus toetusesaajale teenust osutanud asutusele.
 
 (2) [Kehtetu]
 
@@ -18,9 +18,9 @@
 
 (3¹) Sotsiaalkindlustusametile esitatud põhjendatud taotluse alusel makstakse puuetega inimeste sotsiaaltoetusi maksja kulul posti teel kojukandega isikule, kellel on liikumistakistus või kes elab hajaasustusalal ja kellele pangateenus on raskesti kättesaadav ning kes on:
 
-- 1) sügava puudega töövõimetuspensionär;
+- 1) sügava puudega isik, kellel on tuvastatud osaline või puuduv töövõime või
 
-- 2) sügava puudega püsivalt töövõimetuks tunnistatud rahvapensioni saav isik või
+- 2) [Kehtetu]
 
 - 3) vanaduspensioniealine isik.
 

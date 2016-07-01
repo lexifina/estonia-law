@@ -1,3 +1,3 @@
-# § 83. Hüvitis kohtuniku hukkumise ja töövõime kaotuse korral
+# § 83. Hüvitis kohtuniku surma ja töövõime vähenemise korral
 
-Kohtunikule või tema perekonnaliikmele makstakse kohtuniku hukkumise või töövõime kaotuse korral hüvitist avaliku teenistuse seaduse §-s 49 kehtestatud alusel ja korras.
+Kui kohtunik hukkub või sureb või kohtuniku töövõime väheneb seoses kohtuniku ametiülesannete täitmisega, maksab riik hüvitist avaliku teenistuse seaduse § 49 alusel ja korras.

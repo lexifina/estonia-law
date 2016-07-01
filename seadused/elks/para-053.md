@@ -14,7 +14,7 @@
 
 - 6) pensionile jäämisest;
 
-- 7) püsivast töövõimetusest.
+- 7) osalisest või puuduvast töövõimest.
 
 (2) Eestis elamisõigusega perekonnaliige peab Politsei- ja Piirivalveametit teavitama järgmistest asjaoludest:
 
