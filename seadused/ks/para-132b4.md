@@ -1,7 +1,7 @@
 # § 132⁴. Õigus kohtuniku töövõimetuspensionile
 
-Õigus kohtuniku töövõimetuspensionile on kohtunikuna töötamise ajal tekkinud püsiva töövõimetuse korral isikul, kes on:
+(1) Kohtunikul, kellel on tuvastatud püsiv töövõime kaotus riikliku pensionikindlustuse seaduse alusel enne 2016. aasta 1. juulit, on õigus taotleda töövõimetuspensioni, mis määratakse kuni 2016. aasta 1. juulini kehtinud kohtute seaduse redaktsiooni alusel.
 
-- 1) olnud kohtunikuametis pärast 1991. aasta 31. detsembrit ja kelle püsiv töövõimetus on tekkinud enne 2013. aasta 1. juulit;
+(2) Kohtunikule, kes saab töövõimetuspensioni kuni 2016. aasta 1. juulini kehtinud kohtute seaduse redaktsiooni alusel, jätkatakse pärast püsiva töövõimetuse ekspertiisiga tuvastatud püsiva töövõimetuse kestuse lõppemist töövõimetuspensioni maksmist endises suuruses töövõimet hindamata.
 
-- 2) kes on 2013. aasta 1. juulil ametis kohtunikuna.
+(3) Kui kohtuniku töövõimetuspensioni saav isik jõuab riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka, jätkatakse talle tema soovil vanaduspensioni maksmist senise töövõimetuspensioni suuruses.

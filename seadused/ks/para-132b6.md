@@ -4,12 +4,14 @@
 
 (2) Riigikohtu esimehe või isiku, kes on olnud Riigikohtu esimees, vanaduspensioni suurus on 75% Riigikohtu esimehe ametipalgast, mis kehtis päeval, millest alates pension määratakse, kui ta on Riigikohtu esimehena töötanud vähemalt viis aastat, ja 50%, kui ta on Riigikohtu esimehena töötanud vähem kui viis aastat.
 
-(3) Kohtuniku töövõimetuspensioni suurus on:
+(3) [Kehtetu]
 
-- 1) 100%-lise töövõime kaotuse korral 75% kohtuniku viimasest ametipalgast, mis kehtis päeval, millest alates pension määratakse;
+(3¹) Kohtunikule, kes saab kohtuniku vanaduspensioni käesoleva seaduse § 132² lõike 1 punktide 3 või 4 alusel, jätkatakse pärast:
 
-- 2) 80 või 90%-lise töövõime kaotuse korral 70% kohtuniku viimasest ametipalgast, mis kehtis päeval, millest alates pension määratakse;
+- 1) püsiva töövõimetuse ekspertiisiga tuvastatud püsiva töövõimetuse kestuse lõppemist vanaduspensioni maksmist endises suuruses töövõimet hindamata;
 
-- 3) 40–70%-lise töövõime kaotuse korral 30% kohtuniku viimasest ametipalgast, mis kehtis päeval, millest alates pension määratakse.
+- 2) Töötukassa poolt tuvastatud puuduva töövõime kestuse lõppemist vanaduspensioni maksmist endises suuruses töövõimet uuesti hindamata.
 
-(4) Kohtuniku surma korral makstakse toitjakaotuspensionile õigust omavale perekonnaliikmele toitjakaotuspensioni 30% kohtuniku viimasest ametipalgast, mis kehtis päeval, millest alates pension määratakse, kuid kokku mitte rohkem kui 70% kohtuniku viimasest ametipalgast, mis kehtis päeval, millest alates pension määratakse.
+(3²) Kohtunikule, kes saab kohtuniku vanaduspensioni kuni 2016. aasta 1. juulini kehtinud kohtute seaduse § 132² lõike 2 alusel, jätkatakse pärast püsiva töövõimetuse ekspertiisiga tuvastatud püsiva töövõimetuse kestuse lõppemist kohtuniku vanaduspensioni maksmist endises suuruses töövõimet hindamata.
+
+(4) [Kehtetu]
