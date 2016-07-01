@@ -54,7 +54,7 @@
 
 - 15) ametniku, töötaja või juriidilise isiku juhtimis- või kontrollorgani liikme eest tasutud §-s 28 sätestatud täiendava kogumispensioni kindlustusmakseid ja vabatahtliku pensionifondi osakute soetamiseks makstud summasid, mis ei ületa 15% talle kalendriaasta jooksul makstud ja tulumaksuga maksustatud väljamaksete summast ega 6000 eurot;
 
-- 16) politsei ja piirivalve seaduse § 37¹ lõike 8¹ alusel makstavat politseiametniku vormiriietuse hüvitist;
+- 16) politsei ja piirivalve seaduse § 37¹ lõike 8¹ alusel makstavat politseiametniku vormiriietuse hüvitist.
 
 - 17) kaitseväeteenistuse seaduse alusel rahvusvahelises sõjalises operatsioonis osalenud tegevväelasele ja teenistusülesannete täitmise tõttu püsiva tervisekahjustuse saanud tegevväelasele makstavat täiendus- ja ümberõppekulu hüvitist.
 
