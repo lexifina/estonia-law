@@ -12,6 +12,8 @@
 
 - 5) kindlustusosakute summa;
 
-- 6) pensionikindlustusstaaž.
+- 6) pensionikindlustusstaaž;
+
+- 7) isikustatud sotsiaalmaksu pensionikindlustuse osa keskmine suurus.
 
 (2) Pensionikindlustatu taotlusel väljastatakse talle käesoleva paragrahvi lõikes 1 nimetatud andmetega teatis.
