@@ -1,6 +1,6 @@
-# § 38.
+# § 38. Maareformi läbiviimise kord
 
-(1) Maareformi viivad läbi Vabariigi Valitsus Maa-ameti kaudu, maavanemad ja kohalikud omavalitsused käesoleva seaduse alusel Vabariigi Valitsuse kehtestatud korras.
+(1)
 
 (2) Maareformi läbiviimisel on Maa-ametil õigus:
 

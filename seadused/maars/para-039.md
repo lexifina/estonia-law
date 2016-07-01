@@ -1,3 +1,3 @@
-# § 39.
+# § 39. Maataotluste esitamine
 
 [Kehtetu]
