@@ -1,3 +1,3 @@
-# § 182. Õiguskantsleri seaduse muutmine
+# § 182.
 
-Õiguskantsleri seaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
