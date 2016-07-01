@@ -20,7 +20,7 @@ Käesoleva seaduse alusel ei hüvitata:
 
 - 9) kahju, mille puhul ei ole tegemist sõiduki kui suurema ohu allika tekitatud kahjule iseloomuliku kahjuga, välja arvatud sõiduki uksega teisele sõidukile tekitatud kahju;
 
-- 10) edasiste majanduslike võimaluste halvenemisest tekkinud kahju, välja arvatud käesoleva seaduse §-s 28 sätestatud töövõimetushüvitis püsiva töövõimetuse korral;
+- 10) edasiste majanduslike võimaluste halvenemisest tekkinud kahju, välja arvatud käesoleva seaduse §-s 28 sätestatud töövõimetushüvitis osalise või puuduva töövõime korral;
 
 - 11) kahjustatud asja väärtuse vähenemisest tekkinud kahju, välja arvatud käesoleva seaduse § 26 lõikes 9 nimetatud juhul;
 

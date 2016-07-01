@@ -23,3 +23,5 @@
 (11) Hüvitise arvutamisel arvestatakse kindlustusandja vastutuse ulatust.
 
 (12) Töövõimetushüvitise puhul arvestatakse kahjustatud isiku sotsiaalmaksuga maksustatavat tulu perioodil, mille kohta töövõimetushüvitis on arvestatud.
+
+(13) Hüvitis arvutatakse ümber, kui kahjustatud isikul tekib või oleks tekkinud õigus vanaduspensionile. Hüvitise ümberarvutamisel võetakse kahjustatud isiku netotulust enne kindlustusjuhtumit arvesse 60 protsenti.

@@ -29,3 +29,5 @@
 (14) Vajaduspõhist eritoetust on õigus taotleda alates 2013/14. õppeaastast õppeasutusse immatrikuleeritud üliõpilastel alates 2015. aasta 1. veebruarist.
 
 (15) 2014/15. õppeaastal kehtestab õppeasutus vajaduspõhise eritoetuse taotlemise, määramise ja maksmise tingimused ja korra 2015. aasta 1. veebruariks ja teeb selle üliõpilastele ning Haridus- ja Teadusministeeriumile teatavaks.
+
+(16) Kui isikul on kehtiv riikliku pensionikindlustuse seaduse alusel tuvastatud 80–100-protsendiline püsiv töövõimetus, loetakse käesoleva seaduse § 5 lõike 2² punktis 1 ning § 22 lõigetes 2 ja 4 sätestatud puuduva töövõime tingimus täidetuks.

@@ -1,11 +1,11 @@
 # § 30. Ülalpidamishüvitise ja töövõimetushüvitise muutmine
 
-(1) Kindlustusandjal on õigus kahjustatud isiku töövõime osalise taastumise korral töövõimetushüvitist vastavalt vähendada. Kui kahjustatud isiku töövõime pärast hüvitise vähendamist taas väheneb ning selle põhjustas kindlustusjuhtumi toimumine, suurendab kindlustusandja vastavalt töövõimetushüvitist.
+(1) Kindlustusandja arvutab töövõimetushüvitise ümber, kui muutuvad töövõimetushüvitise arvutamise aluseks olnud asjaolud või ilmnevad uued asjaolud, mida tuleb töövõimetushüvitise arvutamisel arvestada. Kui kindlustusandja arvutab töövõimetushüvitise ümber, siis netotulu uuesti ei indekseerita.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud asjaolude kindlakstegemiseks on kahjustatud isik kohustatud kindlustusandja nõudel läbima arstliku läbivaatuse. Kui kahjustatud isiku töövõime vähenes pärast töövõimetushüvitise vähendamist, on tal õigus nõuda enda arstlikule läbivaatusele saatmist. Arstliku läbivaatuse kulud kannab kindlustusandja.
+(2) Kui ümberarvutamise tulemusel selgub, et kindlustusandja on maksnud töövõimetushüvitist väiksemas summas, kui ta muutunud või ilmnenud uusi asjaolusid arvestades peaks maksma, makstakse puuduv osa töövõimetushüvitisest välja koos järgmise perioodi eest tasumisele kuuluva kindlustushüvitisega.
 
-(3) Kindlustusandja arvutab töövõimetushüvitise ümber, kui on muutunud kahjustatud isiku sotsiaalmaksuga maksustatav tulu või kahjustatud isikule makstav muu kohustusliku kindlustuse või seaduse alusel määratud hüvitise või kompensatsiooni summa.
+(3) Kui ümberarvestamise tulemusel selgub, et kindlustusandja on maksnud töövõimetushüvitist suuremas summas, kui ta muutunud või ilmnenud uusi asjaolusid arvestades oleks pidanud maksma, on kindlustusandjal õigus enammakstud summa järgmise perioodi eest tasumisele kuuluvast kindlustushüvitisest maha arvata.
 
-(4) Kindlustusandjal ei ole kohustust muuta ülalpidamishüvitise ega töövõimetushüvitise suurust tagasiulatuvalt.
+(4) Kindlustusandjal ei ole kohustust muuta ülalpidamishüvitise suurust tagasiulatuvalt.
 
-(5) Hüvitis arvutatakse ümber, kui kahjustatud isikul tekib või oleks tekkinud õigus vanaduspensionile. Hüvitise ümberarvutamisel võetakse kahjustatud isiku netotulust enne kindlustusjuhtumit arvesse 60 protsenti.
+(5) Töövõimetoetuse seaduse § 18 alusel töövõimetoetuse maksmise peatamise aja eest ei maksta kahjustatud isikule ka töövõimetushüvitist selle ajavahemiku eest.

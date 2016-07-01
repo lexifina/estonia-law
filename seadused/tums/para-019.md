@@ -30,13 +30,13 @@
 
 - 11) elatist ega elatisabi seaduse alusel saadud elatisabi;
 
-- 12) kaitseväeteenistuse seaduse § 196 lõike 1, Kaitseliidu seaduse § 61 lõike 5, politsei ja piirivalve seaduse §-de 7⁵³ ja 75, päästeteenistuse seaduse § 14, julgeolekuasutuste seaduse § 17 ja vangistusseaduse § 142 alusel makstavat hüvitist või toetust;
+- 12) kaitseväeteenistuse seaduse § 196 lõike 1, Kaitseliidu seaduse § 61 lõike 5, politsei ja piirivalve seaduse § 7⁵³ ning avaliku teenistuse seaduse § 49 alusel julgeolekuasutuse ametniku, politseiametniku, päästeteenistuja ja vanglaametniku hukkumise, surma ja töövõime vähenemise korral makstavat hüvitist või toetust;
 
 - 13) Kaitseliidu liikmele Kaitseliidu seaduse § 4 lõikes 1 sätestatud ülesannete täitmisel ja lõikes 2 sätestatud tegevustes osalemisel antava toitlustuse maksumust;
 
 - 14) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmääras ja korras Kaitseliidu tegevliikmele Kaitseliidu seaduse alusel makstavat välislähetuse päevaraha ning kulude hüvitist;
 
-- 15) asjaõigusseaduse § 158² lõike 1 alusel tehnovõrgu ja -rajatise talumise eest makstavat tasu talumiskohustusega seotud maalt tasutava maamaksu ulatuses;
+- 15) asjaõigusseaduse § 158² lõike 1 alusel tehnovõrgu ja -rajatise talumise eest makstavat tasu talumiskohustusega seotud maalt tasutava maamaksu ulatuses.
 
 - 16) kaitseväeteenistuse seaduse alusel teenistusülesannete täitmise tõttu püsiva tervisekahjustuse saanud ja seetõttu tegevteenistusest vabastatud isikule makstavat täiendus- ja ümberõppekulu hüvitist.
 

@@ -10,4 +10,4 @@
 
 (4) Käesoleva seaduse § 5 lõike 4 punktides 1–5 nimetatud isikute kindlustuskaitse lõpeb, kui isik ei vasta § 5 lõike 4 asjakohases punktis sätestatud tingimustele, arvestades käesoleva seaduse §-s 12 sätestatud erisusi.
 
-(5) Käesoleva seaduse § 5 lõike 4 punktides 3 ja 5 nimetatud isikute kindlustuskaitse lõppemisest on käesoleva paragrahvi lõigetes 2 ja 3 nimetatud dokumentide esitajad kohustatud haigekassale teatama kümne kalendripäeva jooksul.
+(5) Käesoleva seaduse § 5 lõike 4 punktides 3, 3¹ ja 5 nimetatud isikute kindlustuskaitse lõppemisest on käesoleva paragrahvi lõigetes 2–3 nimetatud dokumentide esitajad kohustatud haigekassale teatama kümne kalendripäeva jooksul.

@@ -19,3 +19,5 @@
 (9) Puudega lapse vanemale või võõrasvanemale Sotsiaalkindlustusameti kaudu määratud hooldajatoetuse määramise otsus tunnistatakse kehtetuks. Sotsiaalkindlustusamet teatab kirjalikult hooldajatoetuse saajale ja hooldajatoetuse saaja rahvastikuregistrijärgsele valla- või linnavalitsusele hooldajatoetuse määramise otsuse kehtetuks tunnistamisest.
 
 (10) Isikule, kes on esitanud ekspertiisitaotluse puude raskusastme ja lisakulude tuvastamiseks enne käesoleva seaduse § 2² lõigetes 1¹ ja 1² sätestatud tingimuste jõustumist, kohaldatakse menetlust, mis kehtis taotluse esitamise ajal.
+
+(11) Käesoleva seaduse 2016. aasta 1. jaanuaril jõustunud redaktsiooni koos rakendusaktidega kohaldatakse isikule, kes ei ole esitanud töövõime hindamise taotlust koos puude raskusastme tuvastamise taotlusega enne 2017. aasta 1. jaanuari.

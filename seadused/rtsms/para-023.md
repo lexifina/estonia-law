@@ -1,25 +1,21 @@
-# § 23. Hüvitis eksperdi missioonil ülesannete täitmisel töövõime kaotuse korral
+# § 23. Hüvitis eksperdi missioonil ülesannete täitmisel töövõime vähenemise korral
 
-(1) Kui ekspert tunnistatakse riikliku pensionikindlustuse seaduse alusel püsivalt töövõimetuks missioonil ülesannete täitmisel saadud vigastuse või tekkinud haiguse tagajärjel, on tal õigus saada hüvitist, lähtudes Sotsiaalkindlustusameti esmakordse püsiva töövõimetuse ekspertiisiga tuvastatud töövõime kaotuse ulatusest järgmiselt (edaspidi hüvitise maksimummäär):
+(1) Kui eksperdil tuvastatakse seoses missioonil ülesannete täitmisega saadud vigastuse või tekkinud haiguse tõttu töövõimetoetuse seaduse alusel osaline või puuduv töövõime, makstakse talle hüvitist, lähtudes tema keskmisest palgast või töötasust avaliku teenistuse seaduse §-s 49 sätestatud alusel ja korras ning arvestades käesolevas paragrahvis sätestatud erisusi.
 
-- 1) töövõime osalise kaotuse korral – tema kuni kahe aasta palga või töötasu ulatuses;
+(2) [Kehtetu]
 
-- 2) töövõime täieliku kaotuse korral – tema kuni seitsme aasta palga või töötasu ulatuses.
+(3) [Kehtetu]
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud hüvitis makstakse välja osade kaupa. Osa suurus sõltub esmakordse või korduvekspertiisi otsuses määratud püsiva töövõimetuse kestusest.
+(4) [Kehtetu]
 
-(3) Hüvitist ei maksta kokku rohkem esmakordse püsiva töövõime kaotuse ulatusele vastavast hüvitise maksimummäärast.
+(5) [Kehtetu]
 
-(4) Kui isiku töövõime kaotuse ulatus muutub, lähtutakse hüvitise edasisel maksmisel käesoleva paragrahvi lõikes 1 nimetatud hüvitise määrast, mis vastab korduvekspertiisiga määratud püsiva töövõime kaotuse ulatusele, võttes arvesse juba välja makstud hüvitist.
+(6) [Kehtetu]
 
-(5) Kui korduvekspertiisi tulemusena on isikul õigus saada hüvitist väiksemas ulatuses, kui talle on välja makstud, siis enammakstud summat isikult tagasi ei nõuta.
+(7) [Kehtetu]
 
-(6) Kui isikule lõpetati hüvitise maksmine püsiva töövõime kaotuse vähenemise tõttu, kuid korduvekspertiisi otsuse kohaselt on tema püsiva töövõime kaotuse ulatus suurenenud, ei tohi talle hüvitise maksmise aeg ja aeg, mille eest hüvitist ei makstud, olla kokku pikem tema hüvitise maksimummäära arvutamise aluseks olevast ajast.
+(8) Eksperdile, kellel tuvastatakse seoses missioonil ülesannete täitmisega tema vastu toimepandud ründe, tema poolt süüteo tõkestamise, päästesündmuse lahendamise või ohu tõrjumise tagajärjel ajutine töövõime kaotus, millega ei kaasne osalist või puuduvat töövõimet, maksab riik ühekordset hüvitist eksperdi ühe kuu keskmise palga või töötasu ulatuses.
 
-(7) Kui korduvekspertiisiga määratud püsiva töövõime kaotuse periood algab esmakordsele ekspertiisile järgneval kalendriaastal, korrigeeritakse hüvitise arvutamise aluseks olevat palka või töötasu töövõime kaotuse esmakordse määramise aasta tarbijahinnaindeksiga. Kui korduvekspertiisiga määratud töövõime kaotuse periood algab hiljem, korrigeeritakse hüvitise arvutamise aluseks olevat palka või töötasu tarbijahinnaindeksitega alates püsiva töövõime kaotuse esmakordse määramise aastast kuni viimasele korduvekspertiisile eelneva aastani.
-
-(8) Eksperdil, kes sai missioonil ülesannete täitmisel kehavigastuse, millega kaasneb ajutine töövõime kaotus kestusega üle 30 päeva, on õigus saada ühekordset hüvitist ühe kuu palga või töötasu ulatuses.
-
-(9) Kui ekspert on saanud missioonil ülesannete täitmisel kehavigastuse või haigestunud, kannab riik tema ravi- ja ravimikulud ulatuses, mis ei ole kaetud käesoleva seaduse § 9 lõike 3 alusel sõlmitud kindlustuslepinguga.
+(9) Kui ekspert on saanud viga või haigestunud seoses missioonil ülesannete täitmisega tema vastu toimepandud ründe, tema poolt süüteo tõkestamise, päästesündmuse lahendamise või ohu tõrjumise tagajärjel, kannab tema ravi- ja ravimikulud riik ulatuses, mida ei kaeta käesoleva seaduse § 9 lõike 3 kohaselt sõlmitud kindlustuslepingu alusel.
 
 (10) Käesolevas paragrahvis nimetatud kulud kaetakse Välisministeeriumi eelarvest. Kiireloomulise missiooni korral kantakse käesolevas paragrahvis nimetatud kulud Päästeameti eelarvest.
