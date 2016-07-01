@@ -20,7 +20,7 @@
 
 - 3) ostja viib kauba avamata pakendis ühendusest välja hiljemalt kauba võõrandamise kuule järgneva kolmanda kuu lõpuks;
 
-- 4) maksukohustuslasel on tolli kinnitus kauba ühendusest väljaviimise kohta ostja poolt.
+- 4) maksukohustuslasel on tolli või Politsei- ja Piirivalveameti kinnitus kauba ühendusest väljaviimise kohta ostja poolt.
 
 (3) Ühendusevälise riigi füüsilisele isikule võõrandatava kauba ekspordina käsitamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 

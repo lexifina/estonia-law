@@ -14,6 +14,8 @@
 
 (5) Põhivara võõrandamisel korrigeeritakse sisendkäibemaksu põhivara võõrandamise kuul. Sisendkäibemaksu korrigeerimist ei tule teha ettevõtluses kasutatava kinnisasja võõrandamise korral krediidi- või finantseerimisasutusele, kui kinnisasja võõrandanud isik on lepingu alusel võtnud selle kinnisasja samal maksustamisperioodil krediidi- või finantseerimisasutuselt kasutusse ja jätkab selle kasutamist ettevõtluses vähemalt kümne aasta täitumiseni kinnisasja oma ettevõtluses kasutamise algusest.
 
+(5¹) Kui põhivara võõrandamisel korrigeeritakse sisendkäibemaksu, arvestatakse põhivara ja selle tarbeks soetatud kauba või saadud teenuse kasutamist põhivara võõrandamise aastal kuni korrigeerimisperioodi lõpuni täielikult maksustatava käibe tarbeks kasutamisena. Kui põhivara võõrandamisel on selle maksustatav väärtus alla poole vara soetusmaksumusest, siis sisendkäibemaksu korrigeerimisel ajavahemikku põhivara võõrandamisele järgnevast kuust kuni korrigeerimisperioodi lõpuni arvesse ei võeta. Kui kinnisasja maksuvabal võõrandamisel korrigeeritakse sisendkäibemaksu, arvestatakse kinnisasja ja selle tarbeks soetatud kauba või saadud teenuse kasutamist kinnisasja võõrandamise aastal kuni korrigeerimisperioodi lõpuni täielikult maksuvaba käibe tarbeks kasutamisena.
+
 (6) Osaliselt mahaarvatud sisendkäibemaksu ümberarvutuse käibedeklaratsioonis kajastamise kord ja soetatud põhivara ning selle tarbeks soetatud kauba või saadud teenuse sisendkäibemaksu korrigeerimise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (7) Investeeringukulla maksuvaba käivet teostaval maksukohustuslasel on lubatud maha arvata:

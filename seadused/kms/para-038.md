@@ -4,21 +4,27 @@
 
 (2) Kauba importimisel makstakse käibemaksu tollieeskirjades sätestatud korras. Kauba importimisel käesoleva seaduse § 6 lõikes 4 nimetatud juhul esitab isik andmed kauba importimise kohta tollideklaratsiooni vormil ja maksab käibemaksu tollieeskirjades sätestatud korras.
 
-(2¹) Maksukohustuslane võib maksuhaldurit eelnevalt kirjalikult teavitades kauba impordilt arvestatavat käibemaksu deklareerida käibedeklaratsioonis juhul, kui on täidetud järgmised tingimused:
+(2¹) Maksukohustuslane võib maksuhaldurit eelnevalt kirjalikult teavitades kauba impordilt arvestatavat käibemaksu deklareerida käibedeklaratsioonis juhul, kui maksuhaldur on vastavalt käesoleva paragrahvi lõikele 2³ kinnitanud, et maksukohustuslane vastab järgmistele tingimustele:
 
-- 1) maksukohustuslane on olnud registreeritud järjestikku vähemalt 12 kuud enne sellise tollideklaratsiooni esitamist, mille alusel imporditavalt kaubalt arvestatud käibemaksu käibedeklaratsioonis deklareeritakse (edaspidi käesolevas lõikes tollideklaratsioon);
+- 1) ta on olnud registreeritud maksukohustuslasena järjestikku vähemalt eelnevad 12 kuud;
 
-- 2) maksukohustuslase tollideklaratsiooni esitamisele eelneva 12 kuu kogukäibest on nullprotsendise käibemaksumääraga maksustatav käive moodustanud vähemalt 50 protsenti;
+- 2) tema eelneva 12 kuu kogukäibest on nullprotsendise käibemaksumääraga maksustatav käive moodustanud vähemalt 50 protsenti;
 
-- 3) maksukohustuslane on 12 kuu jooksul enne tollideklaratsiooni esitamist esitanud maksudeklaratsioone üksnes elektrooniliselt;
+- 3 ) ta on eelneva 12 kuu jooksul esitanud maksudeklaratsioone üksnes elektrooniliselt;
 
-- 4) maksukohustuslasel ei ole tollideklaratsiooni esitamise ajaks tähtaegselt esitamata maksudeklaratsioone;
+- 4) tal ei ole eelneva 12 kuu jooksul olnud tähtajaks esitamata maksudeklaratsioone;
 
-- 5) maksukohustuslasel ei olnud enne esimese tollideklaratsiooni esitamist 12 kuu jooksul ega järgmiste tollideklaratsioonide esitamise ajal maksuvõlga.
+- 5) tal ei ole eelneva 12 kuu jooksul olnud maksuvõlga.
 
-(2²) Põhivara importimise korral ei pea maksukohustuslane vastama käesoleva paragrahvi lõike 2¹ punktides 1–3 nimetatud tingimustele. Kui maksukohustuslane ei vasta nimetatud tingimustele, peab ta maksuhaldurile esitama viimase nõudmisel tagatise.
+(2²) Põhivara importimise korral ei pea maksukohustuslane vastama käesoleva paragrahvi lõike 2¹ punktides 1–3 nimetatud tingimustele. Kui maksukohustuslane ei vasta nimetatud tingimustele, peab ta maksuhaldurile esitama viimase nõudmisel tagatise. Maksuhaldur teavitab maksukohustuslast tagatise nõudest kirjalikult viie tööpäeva jooksul käesoleva paragrahvi lõike 2¹ kohase kirjaliku teate saamisest arvates.
 
-(2³) Maksuhaldur kontrollib maksukohustuslase vastamist käesoleva paragrahvi lõikes 2¹ nimetatud tingimustele ja teavitab iga kuu 25-ndal kuupäeval maksukohustuslast, kes on maksuhaldurit käesoleva paragrahvi lõike 2¹ kohaselt kirjalikult teavitanud, kirjalikult tema tingimustele vastamisest. Maksuhaldur teavitab maksukohustuslast tagatise nõudest kirjalikult viie tööpäeva jooksul käesoleva paragrahvi lõike 2¹ kohase kirjaliku teate saamisest arvates.
+(2³) Maksuhaldur kontrollib maksukohustuslase vastavust käesoleva paragrahvi lõikes 2¹ nimetatud tingimustele, arvestades lõikes 2² sätestatud erisust, ja kinnitab 30 päeva jooksul lõike 2¹ kohase kirjaliku teate saamisest arvates maksukohustuslase tingimustele vastamist või teavitab tingimustele mittevastamisest.
+
+(2⁴) Maksuhaldur kontrollib igal kuul maksukohustuslase jätkuvat vastamist käesoleva paragrahvi lõikes 2¹ nimetatud tingimustele, arvestades lõikes 2² sätestatud erisust, arvates lõikes 2³ sätestatud maksukohustuslase tingimustele vastamise kinnitamisest, ning kui ta ei vasta neile, on maksuhalduril õigus peatada kauba impordilt arvestatava käibemaksu käibedeklaratsioonis deklareerimise õigus kuni järgmise kalendrikuu lõpuni. Maksuhalduril on õigus peatada kauba impordilt arvestatava käibemaksu käibedeklaratsioonis deklareerimise õigus maksumenetluse ajaks.
+
+(2⁵) Kauba impordilt arvestatava käibemaksu käibedeklaratsioonis deklareerimise õigus tunnistatakse kehtetuks maksukohustuslase kirjaliku teavituse alusel või maksukohustuslase kustutamisel maksukohustuslasena registrist.
+
+(2⁶) Maksuhaldur võib kauba impordilt arvestatava käibemaksu käibedeklaratsioonis deklareerimise õiguse kehtetuks tunnistada maksuotsusega või kui see õigus on käesoleva paragrahvi lõike 2⁴ alusel olnud peatatud kuus kuud järjestikku.
 
 (3) Käesoleva seaduse § 3 lõike 6 punktis 2 nimetatud isikul tuleb tasuda käibemaks arve või muu müügidokumendi väljastamise kuule järgneva kuu 20. kuupäevaks.
 
