@@ -6,7 +6,7 @@
 
 - 2) alaealise mõjutusvahendite seaduse § 1 lõigetes 2 ja 3 nimetatud isikul;
 
-- 3) tööealisel isikul, kellel on puue puuetega inimeste sotsiaaltoetuste seaduse § 2 tähenduses või kes on tunnistatud püsivalt töövõimetuks riikliku pensionikindlustuse seaduse alusel või kellele on riiklike elatusrahade seaduse alusel määratud invaliidsusgrupp tähtajatult ning kellel on tuvastatud sotsiaalse rehabilitatsiooni teenuse vajadus;
+- 3) tööealisel isikul, kellel on puue puuetega inimeste sotsiaaltoetuste seaduse § 2 tähenduses või kes on tunnistatud püsivalt töövõimetuks riikliku pensionikindlustuse seaduse alusel või kellele on riiklike elatusrahade seaduse alusel määratud invaliidsusgrupp tähtajatult või kellel on tuvastatud osaline töövõime töövõimetoetuse seaduse alusel ning kellel on tuvastatud sotsiaalse rehabilitatsiooni teenuse vajadus;
 
 - 4) tööealisel puuduva töövõimega isikul, kellel on tuvastatud sotsiaalse rehabilitatsiooni teenuse vajadus;
 

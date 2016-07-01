@@ -1,14 +1,6 @@
 # § 93. Nõuded töötamise toetamise teenusele
 
-(1) Töötamise toetamise teenuse osutaja peab leidma teenust saama suunatud isikule töö tegemise võimaluse:
-
-- 1) vähemalt 20 tundi nädalas, kui isiku töövõime kaotus on 40–50 protsenti;
-
-- 2) vähemalt 15 tundi nädalas, kui isiku töövõime kaotus on 60–70 protsenti;
-
-- 3) vähemalt 10 tundi nädalas, kui isiku töövõime kaotus on 80–90 protsenti ja
-
-- 4) vastavalt isiku võimetele ja oskustele, kui isiku töövõime kaotus on 100 protsenti.
+(1) [Kehtetu]
 
 (2) Hinnangu töötamise toetamise teenuse osutamise kestuse ja tegevuste soovitusliku sageduse kohta kuus annab ning raske, sügava või püsiva kuluga psüühikahäire olemasolu, sealhulgas diagnoosi märgib psühhiaater või rehabilitatsiooniteenuse osutaja Sotsiaalkindlustusametile esitatavas kirjalikus hinnangus või rehabilitatsiooniplaanis.
 

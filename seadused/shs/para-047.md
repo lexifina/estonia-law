@@ -4,7 +4,7 @@
 
 - 1) alaealisel isikul;
 
-- 2) alates 18. eluaastast tööealisel isikul, kes on tunnistatud püsivalt töövõimetuks töövõimekaotusega vähemalt 40 protsenti riikliku pensionikindlustuse seaduse alusel;
+- 2) alates 18. eluaastast tööealisel isikul, kellel on tuvastatud osaline töövõime või töövõime puudumine;
 
 - 3) riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud isikul.
 
