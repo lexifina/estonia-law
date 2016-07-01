@@ -4,7 +4,7 @@
 
 - 1) universaalne postiteenus postiseaduse tähenduses ja riikliku pensionikindlustuse seadusega ettenähtud korras riiklike pensionide, abirahade, toetuste ja hüvitiste posti vahendusel väljamaksmine;
 
-- 2) tervishoiuteenus tervishoiuteenuste korraldamise seaduse tähenduses ning valdkonna eest vastutava ministri määrusega kinnitatud nimekirjas nimetatud inimorgan või -kude, inimveri või inimverest valmistatud verepreparaat ja rinnapiim;
+- 2) tervishoiuteenus tervishoiuteenuste korraldamise seaduse tähenduses ning valdkonna eest vastutava ministri määrusega kinnitatud nimekirjas nimetatud inimpäritolu elund või kude, inimveri või inimverest valmistatud verepreparaat ja rinnapiim;
 
 - 2¹) hambatehniku poolt kutsealases tegevuses osutatav teenus ning hambaarsti või hambatehniku poolt võõrandatav hambaprotees;
 
@@ -18,7 +18,7 @@
 
 - 7) haige, vigastatu või puudega inimese vedu selleks kohandatud sõidukiga, mis vastab liiklusseaduse alusel kehtestatud nõuetele;
 
-- 8) teenus, mida sõltumatu isikuteühendus osutab oma liikmele, kui on täidetud järgmised tingimused: teenuse saaja käive on 90 protsendi ulatuses maksuvaba või tema tegevus ei kuulu käibemaksuga maksustamisele; teenus on otseselt vajalik liikme põhitegevuseks ning teenuse eest makstav tasu ei ületa teenuse osutamiseks tehtud kulutusi.
+- 8) teenus, mida sõltumatu isikuteühendus osutab oma liikmele, kui on täidetud järgmised tingimused: teenus on otseselt vajalik liikme põhitegevuseks, mis on maksuvaba või ei kuulu käibemaksuga maksustamisele; teenuse eest makstav tasu ei ületa teenuse osutamiseks tehtud kulutusi ja teenuse maksuvabastus ei mõjuta oluliselt konkurentsi.
 
 (2) Samuti ei maksustata käibemaksuga järgmiste kaupade ja teenuste käivet:
 
@@ -76,4 +76,4 @@
 
 (4) Kui maksukohustuslane lisab teenuste maksustatavale väärtusele käibemaksu käesoleva paragrahvi lõike 3 alusel, maksustatakse sellist käivet esimesest maksustamisperioodist alates vähemalt kahe aasta jooksul.
 
-(5) Käibemaksuga ei maksustata käesoleva paragrahvi lõigetes 1 ja 2 nimetatud kaupade ja teenuste käivet, mis on käsitatavad elektrooniliselt osutatava teenuse käibena.
+(5) Käibemaksuga ei maksustata käesoleva paragrahvi lõigetes 1–2¹ nimetatud teenuste käivet, mis on käsitatav elektrooniliselt osutatava teenuse käibena.
