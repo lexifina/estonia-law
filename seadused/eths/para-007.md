@@ -38,7 +38,7 @@
 
 (6) Vabariigi Valitsuse algatatud haldusterritoriaalse korralduse ning haldusüksuse piiride ja nime muutmisega kaasnevad kulud kaetakse riigieelarvest kooskõlas riigieelarve seaduse § 58 lõike 3 alusel kehtestatud korraga selleks ettenähtud vahenditest Vabariigi Valitsuse määratud ulatuses ja korras, välja arvatud haldusterritoriaalse korralduse muutmise puhul, millega seotud kulude katteks eraldatakse riigieelarvest toetust kohaliku omavalitsuse üksuste ühinemise soodustamise seaduse alusel.
 
-(7) Asjaomase volikogu algatatud haldusterritoriaalse korralduse ja haldusüksuse piiride muutmisega kaasneva elanike arvamuse väljaselgitamise ulatuse ja korra kehtestab asjaomane volikogu kooskõlas järgmiste alustega:
+(7) Haldusterritoriaalse korralduse ja haldusüksuse piiride muutmisel selgitatakse küsitluse teel välja asjaomase kohaliku omavalitsuse üksuse elanike arvamus haldusterritoriaalse korralduse ja haldusüksuse piiride muutmise kohta. Arvamust küsitakse elanike küsitluse ajaks vähemalt 16-aastaseks saanud elanikelt, kes elavad püsivalt asjaomase kohaliku omavalitsuse üksuse maa-alal ja kelle elukoha aadressiandmed on kantud Eesti rahvastikuregistrisse, kooskõlas järgmiste alustega:
 
 - 1) haldusterritoriaalse korralduse muutmisel korraldatakse elanike arvamuse väljaselgitamine kõigis asjaomastes omavalitsusüksustes;
 
@@ -46,6 +46,12 @@
 
 - 3) haldusüksuste piiride korrigeerimisel vastavalt maakorraldus- ja ehitusplaneerimisvajadustele elanike arvamuse väljaselgitamist üldjuhul ei toimu, vajaduse korral selgitatakse vaid asjaomaste elanike arvamus;
 
-- 4) lisaks eeltoodule võib korraldada valla või linna territooriumil asuva kinnisasja ning eluruumi kui vallasasja nende omanike arvamuse väljaselgitamise, kes ei ole selle valla või linna elanikud.
+- 4) välja võib selgitada ka nende valla või linna territooriumil asuva kinnisasja ja eluruumi kui vallasasja omanike arvamuse, kes ei ole selle valla või linna elanikud.
 
-(8) Vabariigi Valitsuse algatatud haldusterritoriaalse korralduse ja haldusüksuse piiride muutmisega kaasneva elanike arvamuse väljaselgitamise ulatuse ja korra kehtestab Vabariigi Valitsus kooskõlas käesoleva paragrahvi lõike 7 punktides 1 ja 2 toodud alustega.
+(7¹) Käesoleva paragrahvi lõikes 7 nimetatud elanike arvamuse väljaselgitamiseks korraldatavast küsitlusest ei võta osa isik, kes on:
+
+- 1) valimisõiguse tähenduses teovõimetuks tunnistatud
+
+- 2) kohtu poolt süüdi mõistetud ja kannab karistust kinnipidamiskohas.
+
+(8) Haldusterritoriaalse korralduse ja haldusüksuse piiride muutmisega kaasneva elanike arvamuse väljaselgitamise ulatuse ja korra kehtestab Vabariigi Valitsus määrusega.

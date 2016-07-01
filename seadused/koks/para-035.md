@@ -22,4 +22,8 @@
 
 (4) Kui sihtasutusel on mitu asutajat või kui äriühingus osaleb lisaks linnale või vallale ka teisi osanikke või aktsionäre, samuti kui vald või linn osaleb liikmena mittetulundusühingus, otsustab osalemise ja selle lõpetamise valla- või linnavolikogu. Muus osas teostab osaniku-, aktsionäri-, asutaja- või liikmeõigusi valla- või linnavalitsuse poolt nimetatud isik.
 
+(4¹) Kui sihtasutuse asutanud vald või linn ühineb ja kohaliku omavalitsuse üksuse õigusjärglus läheb üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksusele, ei kohaldata sihtasutuste seaduse § 5 lõikes 5 sätestatut ja sihtasutuse asutajaõigused lähevad üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksusele.
+
+(4²) Kui mittetulundusühingu liikmeks olev vald või linn ühineb ja kohaliku omavalitsuse üksuse õigusjärglus läheb üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksusele, ei kohaldata mittetulundusühingute seaduse § 14 lõikes 2 sätestatut, välja arvatud Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 69 lõikes 2 nimetatud kohaliku tegevusgrupi liikmeks oleva kohaliku omavalitsuse üksuse liikmeõiguste suhtes.
+
 (5) Vallal või linnal on õigus oma ülesannete täitmiseks sõlmida lepinguid.

@@ -10,7 +10,7 @@
 
 - 3) omavalitsusüksuse nime ja staatuse muutmisega seotud toimingud;
 
-- 4) omavalitsusüksuse ametiasutuste ja ametiasutuste hallatavate asutuste ümberkorraldamine, sealhulgas seadustes ettenähtud hüvitiste maksmine;
+- 4) omavalitsusüksuse ametiasutuste ja ametiasutuste hallatavate asutuste ümberkorraldamine, sealhulgas hüvitiste maksmine;
 
 - 4¹) ühekordse hüvitise maksmine asjaomase omavalitsusüksuse volikogu esimehele, vallavanemale ja linnapeale nende volituste lõppemisel kohaliku omavalitsuse korralduse seaduse § 54¹ lõigetes 3 ja 3¹ sätestatud juhtudel;
 
@@ -26,8 +26,12 @@
 
 (4) Ühinemise käigus moodustunud kohaliku omavalitsuse üksusele käesoleva paragrahvi lõikes 1 nimetatud ühinemistoetuse arvutamisel võetakse aluseks elanike arv rahvastikuregistri andmetel ühinemise käigus moodustunud kohaliku omavalitsuse volikogu valimiste päeva seisuga. Ühinemistoetus arvutatakse kümne euro täpsusega.
 
-(5) Käesoleva paragrahvi lõike 4 alusel arvutatud ühinemistoetus kantakse ühinemise käigus moodustunud kohaliku omavalitsuse üksusele üle hiljemalt nimetatud omavalitsusüksuse volikogu valimiste tulemuste väljakuulutamise aastale (edaspidi ühinemise aasta) järgneva aasta esimese poolaasta lõpuks. Vabariigi Valitsus võib kehtestada tingimused ja korra ühinemistoetuse eraldamiseks ja ülekandmiseks vajaduse korral arvestades riigieelarve seaduse § 58 lõike 3 alusel kehtestatud korda.
+(5) Käesoleva paragrahvi lõike 4 alusel arvutatud ühinemistoetus kantakse ühinemise käigus moodustunud kohaliku omavalitsuse üksusele üle hiljemalt nimetatud omavalitsusüksuse volikogu valimiste tulemuste väljakuulutamise aastale (edaspidi ühinemise aasta) järgneva aasta esimese poolaasta lõpuks.
 
-(6) Kui ühinemise käigus moodustunud kohaliku omavalitsuse üksuse kohta ühinemise aastale järgneval aastal riigieelarvest eraldatav toetus on väiksem, võrreldes toetuste summaga, mida oleksid ühinenud omavalitsusüksused saanud samadel tingimustel eraldiseisvatena, siis ühinemise aastale järgneva nelja aasta jooksul kompenseeritakse riigieelarvest eraldatava toetuse vähenemine täies mahus.
+(6) Kui ühinemise tulemusena moodustunud kohaliku omavalitsuse üksuse kohta ühinemise aastale järgneval aastal riigieelarvest eraldatav toetus on väiksem summast, mille ühinenud kohaliku omavalitsuse üksused oleksid saanud kokku eraldiseisvatena ühinemise aastale järgneval aastal kehtivatel toetuse jaotamise tingimustel, siis ühinemisest tingitud toetuse vähenemine kompenseeritakse. Ühinemise aastale järgneval aastal ühekordselt arvutatud kompensatsioon liidetakse toetuse summale ühinemise aastale järgneva kaheksa aasta jooksul.
 
-(7) Kui käesoleva paragrahvi lõike 6 alusel arvutatud riigieelarvest eraldatava toetuse vähenemine on väiksem kui 0,5% ühinemises osalenud kohaliku omavalitsuse üksuste ühinemise aasta eelarvete tulude kogusummast, millest on maha arvatud riigieelarvest tehtavad sihtotstarbelised eraldised, siis ei rakendata käesoleva paragrahvi lõikes 6 kehtestatud üleminekumehhanismi. Käesolevat lõiget ei kohaldata iga-aastasest riigieelarvest eraldatavate hariduskulu vahendite suhtes.
+(7) Kui käesoleva paragrahvi lõike 6 alusel arvutatud riigieelarvest eraldatav toetus väheneb alla 0,5% ühinemises osalenud kohaliku omavalitsuse üksuste ühinemise aasta eelarvete põhitegevuse tulude kogusummast, millest on maha arvatud riigieelarvest tehtavad juhtumipõhised toetused, siis ei rakendata käesoleva paragrahvi lõikes 6 kehtestatud üleminekumehhanismi. Käesolevat lõiget ei kohaldata põhikooli- ja gümnaasiumiseaduse § 82 lõikes 3 nimetatud haridustoetuse suhtes.
+
+(8) Käesoleva paragrahvi lõikes 6 nimetatud ühinemisest tingitud toetuse vähenemise kompensatsiooni andmine lõpetatakse, kui kompenseerimise perioodil lõpetatakse riigieelarvest vastava toetuse andmine.
+
+(9) Kui ühinemisest tingitud toetuse vähenemise kompensatsiooni andmise perioodil mõnel aastal ühinemise tulemusena moodustunud kohaliku omavalitsuse üksus ei täida toetuse saamise tingimusi ja toetust ei saa, siis sellel aastal käesoleva paragrahvi lõikes 6 nimetatud kompensatsiooni ei maksta.

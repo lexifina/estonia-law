@@ -2,6 +2,10 @@
 
 (1) Detailplaneeringu koostamine on nõutav linnades, alevites ja alevikes ning nendega piirnevas avalikus veekogus ehitusloakohustusliku:
 
+Lõike 1 sissejuhatava lause uus sõnastus:
+
+(1) Detailplaneeringu koostamine on nõutav linnades kui asustusüksustes, alevites ja alevikes ning nendega piirnevas avalikus veekogus ehitusloakohustusliku:
+
 - 1) hoone püstitamiseks;
 
 - 2) olemasoleva hoone laiendamiseks üle 33 protsendi selle esialgu kavandatud mahust;

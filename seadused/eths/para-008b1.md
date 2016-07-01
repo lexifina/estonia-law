@@ -14,7 +14,7 @@
 
 (6) Piiride muutmise algatamisega nõustumisel tagab iga asjaomane valla- või linnavalitsus:
 
-- 1) vajalike uuringute tegemise;
+- 1) [Kehtetu]
 
 - 2) piiride muutmisega kaasnevate põhimääruse ja teiste õigusaktide muudatuste ettevalmistamise;
 
@@ -36,7 +36,7 @@
 
 - 4) volikogu kinnitatud andmed valla- või linnaelanike arvamuse väljaselgitamise kohta, kus on näidatud arvamusuuringu läbiviimise aeg ja koht, haldusüksuse täisealiste alaliste elanike arv ja arvamust avaldanud elanike arv ning arvamusuuringu tulemused;
 
-- 5) tehtud uuringute tulemused;
+- 5) [Kehtetu]
 
 - 6) volikogu otsuse piiride muutmisega kaasnevate põhimääruse ja teiste õigusaktide muudatuste kohta;
 
@@ -50,6 +50,6 @@
 
 (11) Maavanem esitab piiride muutmise taotluse koos nõutava dokumentatsiooni ja omapoolse arvamusega Rahandusministeeriumile kümne päeva jooksul nende laekumisest arvates.
 
-(12) Volikogu otsust piiride muutmise ja sellega kaasnevate küsimuste lahendamise kohta võivad huvitatud isikud maavanema või Vabariigi Valitsuse ees vaidlustada kahe kuu jooksul, arvates volikogu vastava otsuse asukohajärgsele maavanemale esitamisest.
+(12) [Kehtetu]
 
 (13) Rahandusministeeriumil on õigus nõuda maavanemalt ja asjaomastelt volikogudelt täiendavaid andmeid ettepanekute ja vastuväidete läbivaatamiseks või ekspertiisideks.

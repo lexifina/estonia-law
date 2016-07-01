@@ -24,7 +24,9 @@
 
 - 9) valla või linna põhimääruse kinnitamine, muutmine ja kehtetuks tunnistamine;
 
-- 10) taotluse esitamine või arvamuse andmine valla või linna piiride või valla või linna nime muutmiseks ning sellega seotud varaliste või muude vaidluste lahendamiseks;
+- 10) haldusterritoriaalse korralduse ning haldusüksuse piiride ja nime muutmise algatamine, otsustamine, taotlemine ja nende kohta arvamuse andmine;
+
+- 10¹) haldusterritoriaalse korralduse muutmisel vastuvõetud ühinemislepingu ja ühinemiskokkuleppe muutmine;
 
 - 11) osavalla ja linnaosa moodustamine ja lõpetamine, tema pädevuse kindlaksmääramine ja põhimääruse kinnitamine;
 
@@ -96,6 +98,6 @@
 
 - 37) muud seadusega volikogu ainupädevusse antud küsimused.
 
-(2) Seadusega kohaliku omavalitsuse, kohaliku omavalitsusüksuse või kohaliku omavalitsusorgani pädevusse antud küsimusi otsustab kohaliku omavalitsuse volikogu, kes võib delegeerida nende küsimuste lahendamise valitsusele.
+(2) Õigusaktiga kohaliku omavalitsuse, kohaliku omavalitsuse üksuse või kohaliku omavalitsuse organi pädevusse antud küsimused otsustab omavalitsusüksuse nimel volikogu, kes võib nende küsimuste lahendamise volitada valla- või linnavalitsusele või volikogu poolt määratud osavalla või linnaosa esinduskogule, ametiasutusele, asutuse struktuuriüksusele või ametnikule.
 
 (3) Kohaliku omavalitsuse volikogu võib delegeerida valla- või linnavalitsusele muudatuste tegemise ametiasutuse struktuuris ja teenistuskohtade koosseisus volikogu kehtestatud palgafondi piires.

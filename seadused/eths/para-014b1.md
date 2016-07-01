@@ -8,7 +8,21 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud muudatuste puhul ei rakendata kohaliku omavalitsuse üksuse finantsjuhtimise seaduse § 23 lõikes 1 sätestatud eelarve eelnõu muudatusettepanekutele esitatavaid nõudeid.
 
-(5) Kui haldusterritoriaalse korralduse muutmise käigus moodustunud kohaliku omavalitsuse üksuse volikogu valimiste tulemused kuulutatakse välja pärast 1. oktoobrit, kinnitab volikogu ühinemise käigus moodustunud omavalitsusüksuse eelarvestrateegia 60 päeva jooksul pärast volikogu valimiste tulemuste väljakuulutamist.
+(4¹) Ühinenud kohaliku omavalitsuse üksuste õigusaktid kehtivad kuni haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse õigusaktide kehtestamiseni selle kohaliku omavalitsuse üksuse territooriumil, kus need valdade ja linnade ühinemiseni kehtisid.
+
+(4²) Haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu kehtestab valla või linna põhimääruse kuue kuu jooksul volikogu valimiste tulemuste väljakuulutamise päevast arvates ning uue põhimääruse kehtestamiseni lähtutakse ühinemislepingus kokkulepitud ühinenud kohaliku omavalitsuse üksuse põhimäärusest.
+
+(4³) Haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse koosseisu üleviidav hallatav asutus tegutseb kuni asutuse uue põhimääruse kehtestamiseni seni kehtinud põhimääruse järgi.
+
+(4⁴) Haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse arengukava vastuvõtmiseni ja üldplaneeringu kehtestamiseni kehtivad ühinenud kohaliku omavalitsuse üksuste arengukavad ja üldplaneeringud nendel territooriumidel, kus need enne ühinemist või liitumist kehtestati. Kuni ühinemise tulemusena moodustunud kohaliku omavalitsuse üksuse arengukava vastuvõtmiseni lähtutakse otsustamisel kõigi ühinenud kohaliku omavalitsuse üksuste arengukavadest.
+
+(4⁵) Kuni haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse valla või linna põhimääruse kehtestamiseni võib moodustunud kohaliku omavalitsuse üksus kasutada ühinemislepingus kokkulepitud ühinenud valla või linna sümboolikat, mis vastab kohaliku omavalitsuse korralduse seaduse § 14 lõikes 3 nimetatud nõuetele.
+
+(5) Kui haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu valimiste tulemused kuulutatakse välja vahemikus 1. oktoober kuni 31. detsember, kinnitab haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu arengukava ja eelarvestrateegia hiljemalt ühinemise aastale järgneva aasta 15. oktoobriks.
+
+(5¹) Kui haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu valimiste tulemused kuulutatakse välja muul ajal kui käesoleva paragrahvi lõikes 5 nimetatud perioodil, kinnitab haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu arengukava ja eelarvestrateegia üheksa kuu jooksul pärast volikogu valimiste tulemuste väljakuulutamist.
+
+(5²) Kuni haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse arengukava ja eelarvestrateegia vastuvõtmiseni kehtivad ühinenud kohaliku omavalitsuse üksuste arengukavad ja eelarvestrateegiad, millest tuleb lähtuda haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse eelarve koostamisel.
 
 (6) Käesoleva paragrahvi lõikes 2 nimetatud juhul jätkatakse kohaliku omavalitsuse üksuse finantsjuhtimise seaduse § 30 lõikes 1 nimetatud andmete esitamist ühinenud omavalitsusüksuste kaupa kuni eelarveaasta lõpuni eraldi. Kui eelarve vastuvõtmisel on lähtutud käesoleva paragrahvi lõikest 3, siis esitatakse vastavad andmed ühinemise teel moodustunud omavalitsusüksuse kohta esimesel võimalusel pärast eelarvete ühendamist.
 
@@ -19,3 +33,11 @@
 (9) Ühinemise teel moodustunud omavalitsusüksus võib näidata kohaliku omavalitsuse üksuse finantsjuhtimise seaduse § 29 lõike 4 punktides 2 ja 3 nimetatud arvnäitajad ühinenud kohaliku omavalitsuse üksuste kaupa eraldi kuni selle majandusaasta lõpuni, millal ühinenud kohaliku omavalitsuse üksused koostasid majandusaasta aruanded eraldi.
 
 (10) Kohaliku omavalitsuse üksuse finantsjuhtimise seaduse alusel algatatud raske finantsolukorra ohu kõrvaldamise menetlus lõppeb selle eelarveaasta algusest, millal hakkab kehtima ühinemise käigus moodustunud kohaliku omavalitsuse üksuse eelarve.
+
+(11) Haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu kehtestab moodustunud kohaliku omavalitsuse üksuse üldplaneeringu kolme aasta jooksul moodustunud kohaliku omavalitsuse üksuse volikogu valimiste tulemuste väljakuulutamise päevast arvates.
+
+(12) Pärast haldusterritoriaalse korralduse muutmise tulemusena ühinemise teel uue kohaliku omavalitsuse üksuse kui avalik-õigusliku juriidilise isiku moodustumist viiakse kõik ühinenud kohaliku omavalitsuse üksuste senised täitevorganid ning ametiasutused ja ametiasutuste hallatavad asutused üle moodustunud kohaliku omavalitsuse üksuse koosseisu.
+
+(13) Haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse ametiasutuse struktuuri, koosseisu ja palgajuhendi kehtestab uus valitud volikogu.
+
+(14) Volikogu korraliste valimiste käigus toimunud haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse moodustatavad uued ametiasutused alustavad tööd ühinemisele järgneva aasta 1. jaanuaril.

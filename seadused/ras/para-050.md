@@ -6,7 +6,7 @@
 
 - 2) omavalitsusüksuse nimest;
 
-- 3) asula või linnaosa nimest;
+- 3) asula nimest, kui asula ei jaotu linnaosadeks, mis on moodustatud enne 2016. aasta 1. juunit, või linnaosa nimest, kui linnaosa on moodustatud enne 2016. aasta 1. juunit;
 
 - 4) lähiaadressist.
 

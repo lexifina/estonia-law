@@ -14,7 +14,7 @@
 
 (6) Haldusterritoriaalse korralduse muutmise algatamisega nõustumisel tagab iga asjaomane valla- või linnavalitsus:
 
-- 1) vajalike uuringute tegemise;
+- 1) [Kehtetu]
 
 - 2) läbirääkimiste protsessi läbipaistvuse ja avalikustamise;
 
@@ -22,7 +22,7 @@
 
 (7) Asjaomane volikogu teeb otsuse haldusterritoriaalse korralduse muutmise taotlemise kohta pärast kõigi käesoleva paragrahvi lõikes 6 nimetatud küsimuste lahendamist.
 
-(8) Valimisringkondade ja -jaoskondade, samuti valimiskomisjonide ja jaoskonnakomisjonide moodustamist ning volikogu liikmete arvu käsitlevad samased otsused võetakse asjaomaste omavalitsusorganite poolt vastu kohaliku omavalitsuse volikogu valimise seadusega sätestatud korras vastavalt taotletavale haldusterritoriaalsele korraldusele. Nimetatud otsuste jõustumise ajana sätestatakse Vabariigi Valitsuse haldusterritoriaalset korraldust muutva määruse jõustumise aeg.
+(8) Valimisringkondade ja -jaoskondade, samuti valla või linna valimiskomisjoni moodustamist ning volikogu liikmete arvu käsitlevad samased otsused võetakse asjaomaste omavalitsusorganite poolt vastu kohaliku omavalitsuse volikogu valimise seadusega sätestatud korras vastavalt taotletavale haldusterritoriaalsele korraldusele. Nimetatud otsuste jõustumise ajana sätestatakse Vabariigi Valitsuse haldusterritoriaalset korraldust muutva määruse jõustumise aeg.
 
 (9) Haldusterritoriaalse korralduse muutmisel esitab asjaomane volikogu maavanemale:
 
@@ -30,9 +30,9 @@
 
 - 2) käesoleva paragrahvi lõikes 8 nimetatud otsused;
 
-- 3) volikogu kinnitatud andmed valla- või linnaelanike arvamuse väljaselgitamise kohta;
+- 3) volikogu kinnitatud andmed valla- või linnaelanike arvamuse väljaselgitamise kohta, kus on näidatud elanike küsitluse läbiviimise aeg ja koht, haldusüksuse vähemalt 16-aastaste elanike arv ja küsitluses osalenud elanike arv ning küsitluse tulemused;
 
-- 4) tehtud uuringute tulemused;
+- 4) [Kehtetu]
 
 - 5) asjaomasele volikogule esitatud ettepanekud ja vastuväited;
 

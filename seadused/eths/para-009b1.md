@@ -2,7 +2,7 @@
 
 (1) Kohaliku omavalitsuse üksuste ühinemise korral korraldavad ühinevate kohaliku omavalitsuse üksuste volikogud ühinemislepingu koostamise, kus sätestatakse:
 
-- 1) omavalitsusüksuse nimi, staatus ja sümboolika kasutamine;
+- 1) omavalitsusüksuse nimi, liik ja sümboolika;
 
 - 2) haldusterritoriaalse korralduse muutmisega kaasnevate põhimääruste ja teiste õigusaktide muutmine;
 
@@ -14,9 +14,17 @@
 
 - 6) haldusterritoriaalse korralduse muutmisega kaasnevate võimalike organisatsiooniliste ning eelarveliste ja muude varalisi kohustusi ja õigusi käsitlevate küsimuste lahendamine;
 
+- 6¹) osavalla või linnaosa moodustamine;
+
+- 6²) moodustatavate valimisringkondade arv;
+
+- 6³) moodustatava omavalitsusüksuse volikogu liikmete arv;
+
 - 7) ühinemislepingu kehtivuse tähtaeg;
 
 - 8) muud vajalikuks peetavad küsimused.
+
+(1¹) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud omavalitsusüksuse poolt kasutusele võetava sümboolika kohta tuleb enne sümboolika kokkuleppimist küsida Riigikantselei arvamust.
 
 (2) Ühinemislepingule lisatakse:
 
