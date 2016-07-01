@@ -6,7 +6,7 @@
 
 (3) Kaitseressursside Ametil ja Kaitseväel on käesolevas seaduses sätestatud ülesannete täitmiseks õigus saada teavet Politsei- ja Piirivalveametilt kaitseväeteenistuskohustuse täitmisest või asendusteenistusest kõrvalehoidva isiku asukoha kohta.
 
-(4) Kaitseressursside Ametil on käesoleva seaduse § 31 lõikes 5 sätestatud ülesande täitmiseks õigus saada teavet Sotsiaalkindlustusametilt kutsealuse, asendusteenistuja, reservis oleva isiku ja kaitseväekohustust võtta sooviva isiku kliinilise diagnoosi kohta, kui see on põhjustanud püsiva töövõimetuse vähemalt 40 protsendi ulatuses või puude.
+(4) Kaitseressursside Ametil on käesoleva seaduse § 31 lõikes 5 sätestatud ülesande täitmiseks õigus saada teavet kutsealuse, asendusteenistuja, reservis oleva isiku ja kaitseväekohustust võtta sooviva isiku terviseseisundi kohta Eesti Töötukassalt, kui isikul on tuvastatud osaline või puuduv töövõime, ning Sotsiaalkindlustusametilt, kui isikul on tuvastatud püsiv töövõimetus vähemalt 40 protsendi ulatuses või puue.
 
 (5) Teabe saamise põhjendatud taotluse vormistab Kaitseministeerium, Kaitseressursside Amet või Kaitsevägi kirjalikult, määrates teabe esitamise tähtaja, mis peab olema vähemalt kümme päeva.
 
