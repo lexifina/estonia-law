@@ -8,25 +8,25 @@
 
 - 2) välisteenistuse seaduse § 67 ja avaliku teenistuse seaduse § 46 alusel abikaasatasu saav isik;
 
-- 2¹) rahvusvahelise kaitseorganisatsiooni struktuuriüksuse ameti- või teenistuskohale lähetatud ametnik või tegevväelase kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni;
+- 2¹) rahvusvahelise kaitseorganisatsiooni struktuuriüksuse ameti- või teenistuskohale lähetatud ametnik või tegevväelase kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
 
-- 2²) Vabariigi Presidendi ametivolituste ajal ja pärast ametivolituste lõppemist Vabariigi Presidendi mittetöötav abikaasa, kes ei saa riiklikku pensioni;
+- 2²) Vabariigi Presidendi ametivolituste ajal ja pärast ametivolituste lõppemist Vabariigi Presidendi mittetöötav abikaasa, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
 
 - 3) ajateenija või asendusteenistuja;
 
 - 3¹) isik, kellel on aja-, reserv- või asendusteenistuse ajal tekkinud ajutine töövõimetus, kui isiku eest ei maksta sotsiaalmaksu käesoleva seaduse § 2 lõikes 1 või käesolevas lõikes sätestatud muul alusel;
 
-- 3²) pikaajaliselt välisriiki riiklike ülesannete täitmiseks lähetatud tegevväelase kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni;
+- 3²) pikaajaliselt välisriiki riiklike ülesannete täitmiseks lähetatud tegevväelase kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
 
 - 4) [Kehtetu]
 
-- 5) äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtja töötaja, kes saab töövõimetuspensioni, käesoleva paragrahvi lõikes 3 sätestatud tingimustel;
+- 5) äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtja töötaja, kes on osalise või puuduva töövõimega isik ning kelle eest sotsiaalmaksu maksmiseks on tööandja esitanud vastava taotluse, käesoleva paragrahvi lõikes 3 sätestatud tingimustel;
 
 - 6) töötutoetust saav isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 7 alusel;
 
 - 6¹) isik, kes on töötuna arvele võetud tööturuteenuste ja -toetuste seaduse § 6 alusel, kui tema eest ei maksta sotsiaalmaksu käesoleva lõike punkti 6 või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel;
 
-- 7) tuumakatastroofi, tuumakatsetuse või aatomielektrijaama avarii tagajärgede likvideerimisest osavõtnud mittetöötav isik, kes ei saa riiklikku pensioni;
+- 7) tuumakatastroofi, tuumakatsetuse või aatomielektrijaama avarii tagajärgede likvideerimisest osavõtnud mittetöötav isik, kes ei ole riikliku pensioni saaja ega osalise või puuduva töövõimega isik;
 
 - 8) ravikindlustuse seaduse § 5 lõike 2 punktis 1, 2, 4 või 5 või lõikes 3 nimetatud isiku ülalpeetav abikaasa, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest riik ei maksa sotsiaalmaksu käesoleva lõike punkti 1 või 1¹ alusel;
 
@@ -46,9 +46,9 @@
 
 (1¹) Vald või linn maksab sotsiaalmaksu Eestis elava isiku eest, kes:
 
-- 1) hooldab puudega isikut sotsiaalhoolekande seaduse § 26 alusel ja kellele valla- või linnavalitsus maksab toetust puudega isiku hooldamise eest ja kes ei tööta ega saa riiklikku pensioni või
+- 1) hooldab puudega isikut sotsiaalhoolekande seaduse § 26 alusel ja kellele valla- või linnavalitsus maksab toetust puudega isiku hooldamise eest ning kes ei tööta ega ole riikliku pensioni saaja ega osalise või puuduva töövõimega isik või
 
-- 2) hooldab puudega last ja kellele valla- või linnavalitsus maksab toetust puudega lapse hooldamise eest ja kes ei tööta ega saa riiklikku pensioni.
+- 2) hooldab puudega last ja kellele valla- või linnavalitsus maksab toetust puudega lapse hooldamise eest ning kes ei tööta ega ole riikliku pensioni saaja ega osalise või puuduva töövõimega isik.
 
 (1²) Loomeliit maksab sotsiaalmaksu vabakutselise loovisiku eest, kellele loomeliit maksab loometoetust loovisikute ja loomeliitude seaduse §-de 18 ja 19 alusel.
 
@@ -62,7 +62,7 @@
 
 (2⁴) Käesoleva paragrahvi lõike 1 punktis 14 nimetatud isiku eest makstav sotsiaalmaks arvutatakse igaks aastaks riigieelarvega kehtestatud doktoranditoetuse suuruselt.
 
-(3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud isikule makstud käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tasu osalt, mis ületab käesoleva seaduse §-s 2¹ nimetatud kuumäära, maksab sotsiaalmaksu käesoleva paragrahvi lõike 1 punktis 5 nimetatud äriühing, mittetulundusühing, sihtasutus või füüsilisest isikust ettevõtja. Kui käesoleva paragrahvi lõike 1 punktis 5 nimetatud isik on töösuhtes mitme samas punktis nimetatud äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtjaga, maksab riik sotsiaalmaksu tööandja eest, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt. Kui isik ei ole esitanud maksuvaba tulu arvestamise avaldust ühelegi tööandjale, valib ta kirjaliku avaldusega ühe tööandja, kelle eest riik maksab sotsiaalmaksu.
+(3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud isikule makstud käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tasu osalt, mis ületab käesoleva seaduse §-s 2¹ nimetatud kuumäära, maksab sotsiaalmaksu käesoleva paragrahvi lõike 1 punktis 5 nimetatud äriühing, mittetulundusühing, sihtasutus või füüsilisest isikust ettevõtja. Kui käesoleva paragrahvi lõike 1 punktis 5 nimetatud isik on töösuhtes mitme samas punktis nimetatud äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtjaga, maksab avalik-õiguslik juriidiline isik sotsiaalmaksu tööandja eest, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt. Kui isik ei ole esitanud maksuvaba tulu arvestamise avaldust ühelegi tööandjale, valib ta kirjaliku avaldusega ühe tööandja, kelle eest avalik-õiguslik juriidiline isik maksab sotsiaalmaksu.
 
 (3¹) Käesoleva paragrahvi lõike 1 punktis 6¹ nimetatud isiku eest makstakse sotsiaalmaksu alates 31. päevast tema töötuna arvele võtmisest arvates.
 
