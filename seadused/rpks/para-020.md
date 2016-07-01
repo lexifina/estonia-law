@@ -4,15 +4,15 @@
 
 (2) Toitjakaotuspensionile õigust omavaks perekonnaliikmeks on:
 
-- 1) toitja laps, vend, õde või lapselaps, kes on alla 18-aastane (alla 24-aastane gümnaasiumi või kutseõppeasutuse statsionaarses õppes või meditsiinilistel näidustustel muus õppevormis õppiv õpilane või ülikooli või rakenduskõrgkooli täiskoormusega õppiv üliõpilane) või sellest east vanem, kui ta on tunnistatud püsivalt töövõimetuks enne 18-aastaseks (päevases õppevormis või täiskoormusega õppija enne 24-aastaseks) saamist. Vennal, õel või lapselapsel on õigus pensionile juhul, kui tal ei ole töövõimelisi vanemaid;
+- 1) toitja laps, vend, õde või lapselaps, kes on alla 18-aastane (alla 24-aastane gümnaasiumi või kutseõppeasutuse statsionaarses õppes või meditsiinilistel näidustustel muus õppevormis õppiv õpilane või ülikoolis või rakenduskõrgkoolis täiskoormusega õppiv üliõpilane) või sellest east vanem, kui tal on vastavalt töövõimetoetuse seadusele tuvastatud osaline või puuduv töövõime enne 18-aastaseks (statsionaarses õppevormis või meditsiinilistel näidustustel muus õppevormis või täiskoormusega õppija enne 24-aastaseks) saamist. Vennal, õel või lapselapsel on õigus pensionile juhul, kui tal ei ole töövõimelisi vanemaid;
 
-- 2) toitja vanem, kes on vanaduspensionieas või püsivalt töövõimetu;
+- 2) toitja vanem, kes on vanaduspensionieas või kellel on vastavalt töövõimetoetuse seadusele tuvastatud osaline või puuduv töövõime;
 
 - 3) toitja mittetöötav lesk, kes on rase (alates 12. rasedusnädalast);
 
-- 4) toitja lesk, kes on püsivalt töövõimetu või vanaduspensionieas ja kelle abielu toitjaga oli kestnud vähemalt ühe aasta;
+- 4) toitja lesk, kellel on vastavalt töövõimetoetuse seadusele tuvastatud osaline või puuduv töövõime või kes on vanaduspensionieas ja kelle abielu toitjaga oli kestnud vähemalt ühe aasta;
 
-- 5) toitja lahutatud abikaasa, kes jõudis vanaduspensioniikka või tunnistati püsivalt töövõimetuks enne abielu lahutamist või enne kolme aasta möödumist abielu lahutamisest ja kelle abielu toitjaga oli kestnud vähemalt 25 aastat;
+- 5) toitja lahutatud abikaasa, kes jõudis vanaduspensioniikka või kellel on vastavalt töövõimetoetuse seadusele tuvastatud osaline või puuduv töövõime enne abielu lahutamist või enne kolme aasta möödumist abielu lahutamisest ja kelle abielu toitjaga oli kestnud vähemalt 25 aastat;
 
 - 6) mittetöötav toitja lapse vanem või eestkostja, kes kasvatab toitja kuni kolmeaastast last oma perekonnas.
 
@@ -32,4 +32,4 @@
 
 (6²) Käesoleva paragrahvi lõike 5 alusel makstakse toitjakaotuspensioni kuni toitja asukoha kindlakstegemiseni või surnuks tunnistamiseni, kuid mitte kauem kui viis aastat.
 
-(7) Püsivalt töövõimetu isik loetakse käesoleva paragrahvi lõike 2 tähenduses toitjakaotuspensionile õigust omavaks perekonnaliikmeks juhul, kui tal on õigus töövõimetuspensionile või püsiva töövõimetuse alusel rahvapensionile.
+(7) [Kehtetu]

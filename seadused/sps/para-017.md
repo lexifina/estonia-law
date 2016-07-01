@@ -6,6 +6,6 @@
 
 (3) Vanuse alusel makstav toetus määratakse tähtajatult.
 
-(4) Püsiva töövõimetuse alusel makstav toetus määratakse püsiva töövõimetuse ajaks.
+(4) Osalise või puuduva töövõime alusel makstav toetus määratakse osalise või puuduva töövõime kestuse ajaks.
 
-(5) Isikule, kellele makstakse toetust püsiva töövõimetuse alusel kuni käesoleva seaduse § 12 lõike 2 punktis 1 sätestatud vanuseni, määratakse toetus vanuse alusel ilma uut avaldust nõudmata.
+(5) Isikule, kellele makstakse toetust osalise või puuduva töövõime alusel kuni käesoleva seaduse § 12 lõike 2 punktis 1 sätestatud vanuseni, määratakse toetus vanuse alusel ilma uut avaldust nõudmata.

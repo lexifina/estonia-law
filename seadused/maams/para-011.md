@@ -20,7 +20,7 @@
 
 (4) Põllumajandussaaduste tootmiseks kasutusel oleva haritava maa ja loodusliku rohumaa maamaksu määr on 0,1 kuni 2,0 protsenti maa maksustamishinnast aastas.
 
-(5) Kohalik omavalitsusüksus võib täiendavalt vabastada maamaksust riikliku pensionikindlustuse seaduse alusel pensioni saaja tema kasutuses oleva elamumaa või maatulundusmaa õuemaa kõlviku osas linnas, vallasiseses linnas, alevis, alevikus ning üldplaneeringuga kohaliku omavalitsusüksuse või maakonnaplaneeringuga maavanema poolt tiheasustusega alaks määratud alal kuni 0,15 ha ulatuses.
+(5) Kohalik omavalitsusüksus võib täiendavalt vabastada maamaksust riikliku pensionikindlustuse seaduse alusel pensioni saaja või isiku, kellel on töövõimetoetuse seaduse alusel tuvastatud osaline või puuduv töövõime, tema kasutuses oleva elamumaa või maatulundusmaa õuemaa kõlviku osas linnas, vallasiseses linnas, alevis, alevikus ning üldplaneeringuga kohaliku omavalitsusüksuse või maakonnaplaneeringuga maavanema poolt tiheasustusega alaks määratud alal kuni 0,15 ha ulatuses.
 
 (6) Kohalik omavalitsusüksus võib täiendavalt vabastada maamaksust represseeritu ja represseerituga võrdsustatud isiku okupatsioonirežiimide poolt represseeritud isiku seaduse mõistes tema kasutuses oleva elamumaa või maatulundusmaa õuemaa kõlviku osas.
 

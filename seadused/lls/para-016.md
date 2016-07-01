@@ -14,11 +14,13 @@
 
 - 5) ei teeni kaitseväes või asendusteenistuses;
 
-- 6) ei saa riiklikku pensioni ega välisriigi poolt makstavat pensioni, välja arvatud töövõimetuspension osalise töövõime kaotuse korral, kui selle suurus ei ületa poolt käesoleva seaduse § 18 lõikes 5 nimetatud loometoetuse suurusest;
+- 6) ei saa riiklikku pensioni ega välisriigi poolt makstavat pensioni;
 
 - 7) [Kehtetu]
 
-- 8) ei saa vanemahüvitist vanemahüvitise seaduse alusel.
+- 8) ei saa vanemahüvitist vanemahüvitise seaduse alusel;
+
+- 9) ei saa töövõimetoetust rohkem kui pool käesoleva seaduse § 18 lõikes 5 nimetatud loometoetuse suurusest.
 
 (3) Loometegevusest saadava sissetuleku hulka ei arvata loovisikule laekuvat loometegevusest saadavat sissetulekut, mille suurus ei ületa poolt käesoleva seaduse § 18 lõikes 5 nimetatud loometoetuse suurusest kuus ja tulumaksuseaduse § 19 lõikes 3 nimetatud tulumaksuga mittemaksustatavat tulu.
 

@@ -6,6 +6,6 @@
 
 - 1) vanuse alusel – kümme aastat enne riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniea saabumist või
 
-- 2) püsiva töövõimetuse alusel – alates püsiva töövõimetuse tuvastamisest riikliku pensionikindlustuse seaduses sätestatud korras, juhul kui töövõime kaotus on vähemalt 40 protsenti.
+- 2) osalise või puuduva töövõime alusel – alates osalise või puuduva töövõime tuvastamisest töövõimetoetuse seaduses sätestatud korras.
 
 (3) Paraolümpiamängudel olümpiavõidu saavutanud isik võib taotleda toetust kümme aastat enne riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniea saabumist.

@@ -12,6 +12,8 @@
 
 6. peatükk RAKENDUSSÄTTED
 
-- 1. jagu Muudatused teistes seadustes
+- 1. jagu Üleminekusätted
+
+- 1¹. jagu Muudatused teistes seadustes
 
 - 2. jagu Jõustumine ja kehtivus

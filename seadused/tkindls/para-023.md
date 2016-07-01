@@ -1,6 +1,6 @@
 # § 23. Töötukassa eesmärk
 
-(1) Töötukassa eesmärk on tööturupoliitika elluviimine ja töötuskindlustuse korraldamine käesolevas seaduses, tööturuteenuste ja -toetuste seaduses ja teistes õigusaktides sätestatud korras.
+(1) Töötukassa eesmärk on tööturupoliitika elluviimine ja töötuskindlustuse korraldamine käesolevas seaduses, tööturuteenuste ja -toetuste seaduses, töövõimetoetuse seaduses ja teistes õigusaktides sätestatud korras.
 
 (2) Oma eesmärgi saavutamiseks täidab töötukassa järgmisi ülesandeid:
 
@@ -9,6 +9,8 @@
 - 2) korraldab tööturuteenuste osutamist ja osutab tööturuteenuseid;
 
 - 3) maksab tööturutoetusi;
+
+- 3¹) hindab töövõimet ja maksab töövõimetoetust;
 
 - 4) maksab sotsiaalmaksu sotsiaalmaksuseaduse § 2 lõike 1 punkti 8 ning § 6 lõike 1 punktide 6, 6¹ ja 7 alusel;
 

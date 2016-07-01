@@ -27,3 +27,5 @@
 (13) 2010. aasta 1. juulil jõustunud käesoleva seaduse § 3 punkti 5 redaktsiooni rakendatakse tagasiulatuvalt alates 2009. aasta 1. juulist.
 
 (14) Tulumaksuseaduse § 61 lõikes 43 sätestatud juhul võib enne 2011. aasta 1. jaanuari tehtud erisoodustuselt ning sellelt tasutud tulumaksult makstud sotsiaalmaksu maha arvata käesoleva seaduse § 2 lõike 1 punkti 7 alusel tasutavast sotsiaalmaksust.
+
+(15) Käesoleva seaduse § 6 lõike 1 punktis 5 sätestatud osalise või puuduva töövõime tingimus loetakse täidetuks ka isikul, kellel on tuvastatud vähemalt 40-protsendiline püsiv töövõimetus riikliku pensionikindlustuse seaduse alusel.

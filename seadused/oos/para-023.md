@@ -18,7 +18,7 @@
 
 - 1) õppelaenulepingu ja selle kõikide lisade ärakirjad;
 
-- 2) riigitagatise rakendumise aluseks olevaid asjaolusid tõendavate dokumentide (surmatunnistus, kohtumäärus surnuks tunnistamise kohta, arstliku ekspertiisi otsus jms) ärakirjad;
+- 2) riigitagatise rakendumise aluseks olevaid asjaolusid tõendavate dokumentide (surmatunnistus, kohtumäärus surnuks tunnistamise kohta, puuduva töövõime tuvastamise otsus jms) ärakirjad;
 
 - 3) muud riigitagatise rakendumiseks vajalikud andmed.
 
