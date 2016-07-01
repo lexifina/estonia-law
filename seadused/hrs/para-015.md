@@ -1,0 +1,7 @@
+# § 15. Osavalla ja linnaosa moodustamine haldusterritoriaalse korralduse muutmisel
+
+(1) Kohaliku omavalitsuse üksuste haldusterritoriaalse korralduse muutmisel võib ühineva kohaliku omavalitsuse üksuse volikogu otsuse alusel moodustada ühinemise tulemusena moodustunud kohaliku omavalitsuse üksuse maa-alal ja piires osavalla või linnaosa koos selle osavalla- või linnaosakoguga. Nimetatud juhul ei ole osavalla või linnaosa moodustamiseks teiste ühinevate kohaliku omavalitsuse üksuste volikogude nõusoleku saamine vajalik. Kohaliku omavalitsuse korralduse seaduse § 57 lõike 2 kohase osavalla või linnaosa põhimääruse kinnitab käesoleva lõike ja kohaliku omavalitsuse korralduse seaduse § 22 lõike 1 punkti 11 alusel haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu, kes sätestab selles ka osavalla- või linnaosakogu ülesanded.
+
+(2) Ühinenud kohaliku omavalitsuse üksuse maa-alal moodustatud osavalda või linnaosa ei või haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksus lõpetada esimese ühinemisjärgse valimisperioodi jooksul, välja arvatud osavalla- või linnaosakogu taotlusel.
+
+(3) Ühinemislepingus või ühinemiskokkuleppes kokku lepitud osavalla või linnaosa õiguste ja täidetavate ülesannete muutmisel esimese ühinemisjärgse valimisperioodi jooksul on vajalik volikogu koosseisu vähemalt kahekolmandikuline häälteenamus.
