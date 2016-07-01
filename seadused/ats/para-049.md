@@ -1,37 +1,51 @@
-# § 49. Hüvitis ametniku hukkumise ja töövõime kaotuse korral
+# § 49. Ametniku sotsiaalsed tagatised hukkumise, surma ja töövõime vähenemise korral
 
-(1) Kui ametnik hukkub seoses teenistusülesannete täitmisega õnnetusjuhtumi või tema vastu toimepandud ründe või tema poolt kuriteo tõkestamise tagajärjel, makstakse tema lapsele, vanemale ja lesele ning perekonnaseaduse tähenduses tema ülalpidamisel olnud teisele isikule ühekordset hüvitist kokku hukkunud ametniku kümne aasta põhipalga ulatuses.
+(1) Kui ametnik hukkub või sureb seoses teenistusülesannete täitmisega õnnetusjuhtumi tagajärjel, makstakse tema lapsele, vanemale ja lesele ning perekonnaseaduse tähenduses tema ülalpidamisel olnud teisele isikule ühekordset hüvitist kokku hukkunud või surnud ametniku kümne aasta keskmise palga ulatuses.
 
-(2) Ametnikul on õigus nimetada käesoleva paragrahvi lõikes 1 nimetatud hüvitisest kuni 50 protsenti saav füüsiline isik või füüsilised isikud.
+(2) Kui ametnik hukkub või sureb seoses teenistusülesannete täitmisega tema vastu toimepandud ründe või tema poolt süüteo tõkestamise, päästesündmuse lahendamise või ohu tõrjumise tagajärjel, makstakse tema lapsele, vanemale ja lesele ning perekonnaseaduse tähenduses tema ülalpidamisel olnud teisele isikule ühekordset hüvitist kokku hukkunud või surnud ametniku 20 aasta keskmise palga ulatuses.
 
-(3) Kui ametnik hukkub käesoleva paragrahvi lõikes 1 sätestatud asjaoludel, kannab riik tema matuse korraldamise kulud, mis on kehtestatud riikliku matusetoetuse seaduse §-s 3.
+(3) Ametnikul on õigus nimetada käesoleva paragrahvi lõigetes 1 ja 2 nimetatud hüvitisest kuni 50 protsenti saav füüsiline isik või füüsilised isikud. Kui ametnikul puuduvad lõigetes 1 ja 2 nimetatud isikud, makstakse kogu hüvitise summa välja ametniku poolt nimetatud füüsilisele isikule või füüsilistele isikutele.
 
-(4) Vabariigi Valitsus kehtestab määrusega käesoleva paragrahvi lõikes 2 nimetatud hüvitist saama õigustatud isikute ning neile makstava hüvitise osakaalu määramise korra, käesoleva paragrahvi lõikes 2 nimetatud isikute määramise avalduse vormi ja käesoleva paragrahvi lõikes 3 nimetatud matuse korraldamise kulude kandmise ulatuse, tingimused ja korra.
+(4) Kui ametnik hukkub või sureb käesoleva paragrahvi lõigetes 1 ja 2 sätestatud asjaoludel, kannab riik tema matuse korraldamise kulud, mis on kehtestatud riikliku matusetoetuse seaduse §-s 3.
 
-(5) Kui ametnik tunnistatakse seoses teenistusülesannete täitmisega õnnetusjuhtumi või tema vastu toimepandud ründe või tema poolt kuriteo tõkestamise tagajärjel püsivalt töövõimetuks, makstakse talle hüvitist, lähtudes Sotsiaalkindlustusameti esmakordse püsiva töövõimetuse ekspertiisi otsusest, järgmiselt:
+(5) Vabariigi Valitsus kehtestab määrusega käesoleva paragrahvi lõikes 3 nimetatud hüvitist saama õigustatud isikute ning neile makstava hüvitise osakaalu määramise korra ja käesoleva paragrahvi lõikes 3 nimetatud isikute määramise avalduse vormi.
 
-- 1) töövõime osalise kaotuse korral – kuni tema ühe aasta põhipalga ulatuses;
+(6) Kui ametnikul tuvastatakse seoses teenistusülesannete täitmisega õnnetusjuhtumi tagajärjel saadud vigastuse või tekkinud haiguse tõttu töövõimetoetuse seaduse alusel osaline või puuduv töövõime, makstakse talle hüvitist, lähtudes Eesti Töötukassa poolt töövõime esmakordsel hindamisel tuvastatud töövõime ulatusest järgmiselt:
 
-- 2) töövõime täieliku kaotuse korral – kuni tema viie aasta põhipalga ulatuses.
+- 1) osalise töövõime korral – tema kahe aasta keskmise palga ulatuses;
 
-(6) Käesoleva paragrahvi lõikes 5 sätestatud hüvitis makstakse välja osade kaupa. Osa suurus sõltub esmakordse või korduvekspertiisi otsuses määratud püsiva töövõime kaotuse kestusest, kuid kokku mitte rohkem esmakordse püsiva töövõime kaotuse ulatusele vastavast käesoleva paragrahvi lõikes 5 nimetatud ulatusest.
+- 2) puuduva töövõime korral – tema seitsme aasta keskmise palga ulatuses.
 
-(7) Kui isikule on määratud töövõime täielik kaotus ja tal tuvastatakse korduvekspertiisiga töövõime osaline kaotus, lähtutakse kogu hüvitise maksmisel käesoleva paragrahvi lõike 5 punktis 1 nimetatud ulatusest. Kui korduvekspertiisi tulemusena on isikul õigus saada hüvitist väiksemas summas, kui talle on välja makstud, siis enammakstud summat tagasi ei nõuta. Kui isikule korduvekspertiisi tulemusena töövõime kaotust ei määrata, siis talle hüvitist edasi ei maksta.
+(7) Kui ametnikul tuvastatakse seoses teenistusülesannete täitmisega tema vastu toimepandud ründe või tema poolt süüteo tõkestamise, päästesündmuse lahendamise või ohu tõrjumise tagajärjel saadud vigastuse või tekkinud haiguse tõttu töövõimetoetuse seaduse alusel osaline või puuduv töövõime, makstakse talle hüvitist, lähtudes Eesti Töötukassa poolt töövõime esmakordsel hindamisel tuvastatud töövõime ulatusest järgmiselt:
 
-(8) Kui isikule määrati esmakordse ekspertiisiga töövõime täielik kaotus ning talle on vahepeal määratud töövõime osaline kaotus, jätkatakse hüvitise maksmist, kui talle määratakse uuesti täielik töövõime kaotus ning talle ei ole hüvitist vajalikus ulatuses makstud. Sel juhul kohaldatakse kogu hüvitise maksmise perioodile koos ajaga, mille eest hüvitist ei makstud, ajalist piirangut, milleks on käesoleva paragrahvi lõike 5 punktis 2 sätestatud ulatus alates esmakordse püsiva töövõimetuse algusest.
+- 1) osalise töövõime korral – tema kuni kaheksa aasta keskmise palga ulatuses;
 
-(9) Kui korduvekspertiisiga määratud püsiva töövõimetuse periood algab esmakordsele ekspertiisile järgneval kalendriaastal, korrigeeritakse hüvitise arvutamise aluseks olevat põhipalka töövõimetuse esmakordse määramise aasta tarbijahinnaindeksi muutusega. Kui korduvekspertiisiga määratud töövõimetuse periood algab hiljem, korrigeeritakse hüvitise arvutamise aluseks olevat põhipalka tarbijahinnaindeksite muutustega alates püsiva töövõime kaotuse tuvastamise aastast kuni viimasele korduvekspertiisile eelneva aastani.
+- 2) puuduva töövõime korral – tema 13 aasta keskmise palga ulatuses.
 
-(10) Käesolevas paragrahvis sätestatut ei kohaldata, kui ametnik pani käesoleva paragrahvi lõikes 1 või 5 nimetatud juhul toime:
+(8) Käesoleva paragrahvi lõike 7 punktis 1 nimetatud hüvitis makstakse välja kahes osas. Hüvitise esimese osa suurus sõltub Eesti Töötukassa poolt töövõime esmakordsel hindamisel tuvastatud osalise töövõime kestusest, kuid see ei või olla väiksem kui nelja aasta keskmine palk.
 
-- 1) süüteo;
+(9) Kui Eesti Töötukassa tuvastab käesoleva paragrahvi lõike 7 punktis 1 nimetatud hüvitist saaval isikul töövõime kordushindamisel osalise või puuduva töövõime, makstakse talle esmakordse hindamise järel makstud ühekordse hüvitise ja hüvitise maksimummäära vahe.
 
-- 2) enesetapu või enesetapukatse;
+(10) Ametnikule, kellel seoses teenistusülesannete täitmisega tema vastu toimepandud ründe, tema poolt süüteo tõkestamise, päästesündmuse lahendamise või ohu tõrjumise tagajärjel tuvastati ajutine töövõime kaotus, millega ei kaasnenud osalist või puuduvat töövõimet, maksab riik ühekordset hüvitist ametniku ühe kuu keskmise palga ulatuses.
 
-- 3) enesevigastuse, mis ei ole põhjuslikus seoses haigusliku seisundiga ega tulene teiste isikute õigusvastasest käitumisest.
+(11) Käesoleva paragrahvi alusel hüvitise maksmisel võetakse ametniku keskmise palga arvutamise aluseks töölepingu seaduse § 29 lõike 8 alusel Vabariigi Valitsuse kehtestatud keskmise töötasu maksmise tingimused ja kord.
 
-(11) Otsuse hüvitise maksmise kohta teeb ametiasutuse juht või tema volitatud isik.
+(12) Kui ametnik on saanud viga või haigestunud seoses teenistusülesannete täitmisega tema vastu toimepandud ründe, tema poolt süüteo tõkestamise, päästesündmuse lahendamise või ohu tõrjumise tagajärjel, kannab tema ravi- ja ravimikulud riik.
 
-(12) Käesolevas paragrahvis nimetatud hüvitisi makstakse riigieelarvest selle ametiasutuse eelarve kaudu, kus isik oli teenistuses.
+(13) Vabariigi Valitsus kehtestab määrusega käesolevas paragrahvis nimetatud hüvitiste ja kulude arvutamise ja väljamaksmise korra.
 
-(13) Ametiasutus võib pärast käesoleva paragrahvi alusel hüvitise maksmist esitada sellest temale tulenenud kahju hüvitamiseks nõude kahju tekitanud isiku vastu võlaõigusseaduses sätestatud alusel.
+(14) Käesolevas paragrahvis sätestatut ei kohaldata, kui ametnik käesoleva paragrahvi lõikes 1, 2, 6–8 või 10 nimetatud juhul:
+
+- 1) pani toime süüteo;
+
+- 2) pani toime enesetapu või enesetapukatse;
+
+- 3) pani toime enesevigastuse, mis ei ole põhjuslikus seoses haigusliku seisundiga ega tulenenud teiste isikute õigusvastasest käitumisest;
+
+- 4) oli enda põhjustatud joobeseisundis.
+
+(15) Otsuse hüvitise maksmise ja kulude katmise kohta teeb ametiasutuse juht või tema volitatud isik.
+
+(16) Käesolevas paragrahvis nimetatud hüvitisi makstakse ning kulud kaetakse riigieelarvest selle ametiasutuse eelarve kaudu, kus isik oli teenistuses.
+
+(17) Ametiasutus võib pärast käesoleva paragrahvi alusel hüvitise maksmist esitada sellest temale tulenenud kahju hüvitamiseks nõude kahju tekitanud isiku vastu võlaõigusseaduses sätestatud alusel.
