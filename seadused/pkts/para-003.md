@@ -24,4 +24,4 @@
 
 (7) Kiriku, koguduse või koguduste liidu vaimulik täidab abielu sõlmimisega seonduvaid perekonnaseisuasutuse ülesandeid, kui valdkonna eest vastutav minister on talle käesoleva seaduse § 17 kohaselt vastava õiguse andnud.
 
-(8) Notar täidab abielu sõlmimise ja lahutamisega seotud perekonnaseisuasutuse ülesandeid notariaadiseaduses sätestatud erisustega.
+(8) Notar täidab abielu sõlmimise ja lahutamisega seotud perekonnaseisuasutuse ülesandeid notariaadiseaduses ja perekonnaseaduses sätestatud erisustega.

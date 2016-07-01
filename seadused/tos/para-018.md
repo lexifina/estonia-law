@@ -8,4 +8,4 @@
 
 (4) Kui tuleb kohaldada välismaa õigust või tekib selle kohta kahtlus, teatab notar sellest osalejatele ning märgib selle asjaolu notariaalakti.
 
-(5) Notar ei pea selgitama välismaa õiguse sisu ega tehingu maksuõiguslikke tagajärgi.
+(5) Notar ei pea selgitama välismaa õiguse sisu ega tehingu maksuõiguslikke tagajärgi, kui õigusaktidest ei tulene teisiti.
