@@ -2,6 +2,8 @@
 
 (1) Abielu sõlmimise või lahutamise avalduse vastuvõtmisel selgitab notar avaldajatele vastavalt abiellumise või lahutamisega seotud ja kaasnevaid õiguslikke tagajärgi, sealhulgas ülalpidamiskohustusi perekonnas.
 
+(1¹) Notar selgitab enne abielu lahutamise avalduse vastuvõtmist välja lõplikult kohaldatava õiguse. Notar selgitab avaldajatele abielu lahutamisele kohaldatava õiguse kokkuleppe sõlmimise võimalust ning kohaldatava õiguse sisu ja tagajärgi.
+
 (2) Notar esindab osalejaid ametitoiminguga seoses kohtu- ja haldusasutuses, sealhulgas:
 
 - 1) koostab ja edastab tõestatud tehingu registreerimiseks avalduse, samuti avalduse tagasivõtmise avalduse;

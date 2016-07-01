@@ -1,6 +1,6 @@
 # § 46. Abielu lahutamine
 
-(1) Perekonnaseisuametnik lahutab abielu mõlema abikaasa kohalolekul perekonnaseaduses sätestatud tingimustel.
+(1) Perekonnaseisuametnik lahutab abielu mõlema abikaasa kohalolekul perekonnaseaduses sätestatud tingimustel. Abielu lahutamisel maavalitsuses eeldatakse, et isiku elukoht on isiku rahvastikuregistrisse kantud elukoht.
 
 (2) Abielu lahutav perekonnaseisuametnik esitab lahutajatele allkirjastamiseks lahutuskande eeltäidetud väljatrüki.
 
