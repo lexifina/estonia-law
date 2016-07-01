@@ -1,3 +1,3 @@
-# § 32. Riigivara müük
+# § 32. Kaevise võõrandamine
 
-Riigivara võõrandatakse tasu eest müügi teel, kui seaduses ei ole sätestatud teisiti.
+Kaevis võõrandatakse riigivara valitseja kehtestatud korras, arvestades maapõueseaduses toodud erisusi.

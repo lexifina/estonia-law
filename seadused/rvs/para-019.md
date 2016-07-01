@@ -2,18 +2,24 @@
 
 (1) Riigivara kasutamiseks andmise otsustab riigivara valitseja.
 
-(2) Üksnes Vabariigi Valitsuse nõusolekul võib minister või riigisekretär otsustada kinnisasja kasutamiseks andmise või piiratud asjaõigusega koormamise järgmistel juhtudel:
+(1¹) Avalikult kasutatava riigitee ja selle teenindamiseks vajaliku maa kasutamiseks andmise tehnovõrgu või -rajatise või muu ehitise ehitamiseks otsustab Majandus- ja Kommunikatsiooniministeerium või tema volitusel Maanteeamet.
+
+(2) Üksnes Vabariigi Valitsuse nõusolekul võib valdkonna eest vastutav minister või riigisekretär otsustada kinnisasja kasutamiseks andmise järgmistel juhtudel:
 
 - 1) otsustuskorras, kui seadusega ei ole sätestatud teisiti;
 
 - 2) tähtajaga üle 10 aasta;
 
-- 3) kui Rahandusministeerium käesoleva seaduse §-s 101 sätestatud korras ei anna kooskõlastust või peab tehingu olulisuse tõttu vajalikuks pöördumist Vabariigi Valitsuse poole.
+- 3) [Kehtetu]
 
 (3) Kui vallasasja harilik väärtus on 1 000 000 eurot või rohkem ja vallasasi antakse kasutamiseks tähtajaga üle ühe aasta, võib minister või riigisekretär kasutamiseks andmise otsustada üksnes Vabariigi Valitsuse nõusolekul.
 
-(4) Kui vallasasja harilik väärtus on alla 10 000 euro, võib selle kasutamiseks anda riigivara valitseja kehtestatud korras arvestades käesoleva seaduse §-s 8 sätestatud põhimõtteid.
+(4) Riigivara antakse kasutamiseks riigivara valitseja kehtestatud korras järgmistel juhtudel:
 
-(5) Käesoleva paragrahvi lõike 2 punktides 1 ja 2 nimetatud Vabariigi Valitsuse nõusolekut ei ole vaja kinnisasja või hoonestusõiguse koormamisel reaalservituudi, ostueesõiguse või reaalkoormatisega, samuti tehnovõrgu või -rajatisega seotud isikliku kasutusõigusega.
+- 1) kinnisasja puhul eluruumi kasutusse andmisel ja käesoleva seaduse § 18¹ lõike 2 punktides 1−3 sätestatud juhtudel;
 
-(6) Äri-, tootmis-, transpordi- ja sotsiaalmaad sisaldava kinnisasja ettevõtluskeskkonna arendamiseks otsustuskorras hoonestusõigusega koormamise puhul lähtub Vabariigi Valitsus nõusoleku andmisel ja riigivara valitseja otsuse tegemisel Vabariigi Valitsuse määrusega kehtestatud korrast.
+- 2) vallasasja puhul, mille harilik väärtus on alla 30 000 euro.
+
+(5) Käesoleva paragrahvi lõike 2 punktides 1 ja 2 nimetatud Vabariigi Valitsuse nõusolekut ei ole vaja eluruumi kasutusse andmisel ega käesoleva seaduse § 18¹ lõike 2 punktides 4−5 sätestatud juhtudel.
+
+(6) [Kehtetu]

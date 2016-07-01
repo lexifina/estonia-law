@@ -2,7 +2,7 @@
 
 (1) Riigivara võib kasutamiseks anda tähtajatult või tähtajaliselt.
 
-(2) Tähtaega määramata antakse riigivara kasutamiseks, kui tulevikus on vara riigile riigivõimu teostamiseks või muul avalikul eesmärgil tõenäoliselt vaja või kui riigivara valitseja muul põhjusel peab jätma endale õiguse lepingut igal ajal lõpetada.
+(2) Riigivara valitseja peab riigivara kasutamiseks andmisel jätma endale õiguse lõpetada leping erakorraliselt olukorras, kus kasutamiseks antud riigivara on vajalik riigivõimu teostamiseks või muul avalikul eesmärgil.
 
 (3) Vallasasja tähtajaliselt kasutamiseks andmisel ei või tähtaeg ületada 10 aastat.
 

@@ -2,13 +2,17 @@
 
 (1) Riigivara, välja arvatud väärtpaberi võib tasuta või alla hariliku väärtuse võõrandada, kui:
 
-- 1) vara on vajalik kohaliku omavalitsuse üksusele tema seadusest tulenevate ülesannete täitmiseks või ettevõtluskeskkonna arendamiseks;
+- 1) vara on vajalik kohaliku omavalitsuse üksusele tema seadusest tulenevate ülesannete täitmiseks;
+
+- 1¹) vara võõrandatakse kohaliku omavalitsuse üksusele kui ettevõtluskeskkonna arendamiseks või elamumaaks sobiv kinnisasi käesoleva seaduse § 34 lõikes 1 nimetatud tingimustel;
+
+- 1²) vara võõrandatakse kohaliku omavalitsuse üksusele ettevõtluskeskkonna arendamiseks käesoleva seaduse § 74¹ alusel;
 
 - 2) vara on vajalik avalik-õiguslikule juriidilisele isikule, riigi poolt asutatud või asutatavale mittetulundusühingule või sihtasutusele tema seaduses või põhikirjas sätestatud ülesannete täitmiseks;
 
-- 3) vara on vajalik mittetulundusühingule või sihtasutusele tema põhikirjas sätestatud pääste-, haridus-, teadus-, kultuuri-, keele- või noortetööga seotud ülesande või tervishoiu- või sotsiaalteenuse osutamise ülesande täitmiseks;
+- 3) vara on vajalik mittetulundusühingule või sihtasutusele tema põhikirjas sätestatud pääste-, haridus-, teadus-, kultuuri-, keele- või noorsootööga seotud ülesande täitmiseks või tervishoiu- või sotsiaalteenuse osutamiseks või muul avalikul eesmärgil;
 
-- 4) kinnisasi on vajalik välisriigile diplomaatilise, konsulaar- või kaubandusesinduse tarbeks;
+- 4) [Kehtetu]
 
 - 5) vallasasi on vajalik rahvusvahelises koostöös osalemiseks või arengukoostööprojekti elluviimiseks;
 
@@ -16,14 +20,18 @@
 
 - 7) seadus näeb selle otseselt ette.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud isikud võivad tasuta või alla hariliku väärtuse omandatud kinnisasja võõrandada üksnes juhul, kui vara ei ole enam vaja või see on punktis 1, 2 või 3 nimetatud ülesannete täitmiseks muutunud kõlbmatuks. Käesolevat lõiget ei kohaldata, kui kohaliku omavalitsuse üksus on omandanud kinnisasja käesoleva paragrahvi lõike 1 punkti 1 alusel ettevõtluskeskkonna arendamiseks ning kui kinnisasi võõrandatakse kohaliku omavalitsuse üksuse valitseva mõju all olevale eraõiguslikule juriidilisele isikule.
+(2) [Kehtetu]
 
-(3) Kui kinnisasi võõrandatakse, sealhulgas antakse üle või seatakse hoonestusõigus eraõiguslikule juriidilisele isikule 10 aasta jooksul pärast kinnisasja käesoleva paragrahvi lõike 1 punktide 1–3 alusel omandamist, siis peab käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud isik hüvitama riigile 65 protsenti vara harilikust väärtusest, mis sellel oli tema poolt omandamise hetkel. Hüvitis tuleb kanda kolme kuu jooksul tehingu päevast arvates riigivara valitsejale, kellelt riigivara omandati.
+(3) Kui käesoleva paragrahvi lõike 1 punkti 1, 1², 2 või 3 alusel omandatud kinnisasi võõrandatakse või koormatakse hoonestusõigusega 10 aasta jooksul pärast kinnisasja omandamist, siis peab võõrandaja või hoonestusõiguse seadja hüvitama riigile 65 protsenti vara harilikust väärtusest, mis sellel oli tema poolt omandamise hetkel. Hüvitis tuleb võõrandamisel kanda viie aasta jooksul ja hoonestusõiguse seadmisel 10 aasta jooksul tehingu päevast arvates riigi tuludesse.
 
-(4) Kui kohaliku omavalitsuse üksus annab üle riigilt omandatud kinnisasja või seab hoonestusõiguse kohaliku omavalitsuse valitseva mõju all olevale eraõiguslikule juriidilisele isikule, siis kohaldatakse käesoleva paragrahvi lõikes 3 sätestatut, kui nimetatud eraõiguslik juriidiline isik omandatud kinnisasja või hoonestusõiguse võõrandab.
+(4) Kui kohaliku omavalitsuse üksus võõrandab riigilt tasuta või alla hariliku väärtuse omandatud kinnisasja või seab sellele hoonestusõiguse kohaliku omavalitsuse valitseva mõju all oleva eraõigusliku juriidilise isiku kasuks, siis käesoleva paragrahvi lõiget 3 ei kohaldata, välja arvatud juhul, kui juriidiline isik võõrandab omandatud kinnisasja või hoonestusõiguse või seab omandatud kinnisasjale hoonestusõiguse.
 
-(5) Riigil on õigus nõuda käesoleva paragrahvi lõike 1 punktis 1, 2 või 3 nimetatud isikule üle antud kinnisasja sihtotstarbelist kasutamist. Mittesihtotstarbelise kasutamise korral on riigilt kinnisasja omandanud isikult õigus nõuda leppetrahvi, mille suurus on vähemalt 25 protsenti vara väärtusest selle üleandmise hetkel.
+(5) Riigil on õigus nõuda käesoleva paragrahvi lõike 1 punktis 1, 1², 2 või 3 nimetatud isikule võõrandatud kinnisasja sihtotstarbelist kasutamist. Mittesihtotstarbelise kasutamise korral on riigil õigus nõuda kinnisasja omandanud isikult leppetrahvi, mille suurus on vähemalt 25 protsenti, kuid mitte rohkem kui 100 protsenti vara väärtusest selle võõrandamise hetkel.
 
-(6) Riigivara valitseja jälgib käesoleva paragrahvi lõigetes 2–5 nimetatud nõuete täitmist.
+(6) Riigivara valitseja jälgib käesoleva paragrahvi lõigetes 3–5 nimetatud nõuete täitmist.
 
-(7) Riigivara valitseja sätestab riigivara võõrandamise lepingus käesoleva paragrahvi lõike 1 punktis 1, 2 või 3 nimetatud isikule kohustuse teatada lõigetes 3 ja 4 nimetatud kinnisasja või hoonestusõiguse võõrandamisest.
+(7) Riigivara valitseja sätestab võõrandamislepingus käesoleva paragrahvi lõike 1 punktis 1, 1², 2 või 3 nimetatud isikule kohustuse teatada käesoleva paragrahvi lõikes 3 nimetatud kinnisasja võõrandamisest või hoonestusõiguse üleandmisest.
+
+(8) Kui käesoleva paragrahvi lõike 1 punktis 1, 1², 2 või 3 nimetatud isik omandas kinnisasja tasu eest, mille suurus oli alla kinnisasja hariliku väärtuse, arvestatakse tasutud summa maha käesoleva paragrahvi lõike 3 alusel makstavast hüvitisest.
+
+(9) Valdkonna eest vastutav minister võib otsustada, et käesoleva paragrahvi lõikes 3 nimetatud hüvitist ei tule maksta, kui riigilt omandatud kinnisasi võõrandatakse riigi äriühingule, riigi sihtasutusele, riigi mittetulundusühingule või avalik-õiguslikule juriidilisele isikule, või koormatakse hoonestusõigusega nimetatud isikute kasuks eesmärgi või ülesande täitmiseks, milleks riik kinnisasja käesoleva paragrahvi lõike 1 punktis 1, 1², 2 või 3 nimetatud isikule võõrandas.

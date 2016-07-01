@@ -1,13 +1,7 @@
-# § 14. Kasutamiseks andmise eesmärk
+# § 14. Kasutamiseks andmine
 
-(1) Riigivara antakse kasutamiseks teisele isikule eelkõige, kui:
+(1) Riigivara kasutamiseks andmisena käsitatakse vara kasutusse andmist teisele isikule (edaspidi kasutaja) kasutuslepingu alusel.
 
-- 1) vara ei ole ajutiselt vaja kasutada riigivõimu teostamiseks või muul avalikul eesmärgil;
+(2) Riigivara kasutamiseks andmisele piiratud asjaõigusega koormamise teel kohaldatakse riigivara kasutamiseks andmise regulatsiooni koos käesoleva seaduse § 22 lõikes 2 ja §-des 26–28 piiratud asjaõiguste kohta sätestatud erisustega.
 
-- 2) riigivara kasutamiseks andmise eesmärk on tulu saamine;
-
-- 3) vallasasja kasutamiseks andmine on vajalik avaliku teenuse osutamiseks.
-
-(2) Piiratud asjaõigusega koormamisele kohaldatakse riigivara kasutamiseks andmise regulatsiooni koos käesolevas seaduses piiratud asjaõiguste kohta sätestatud erisustega.
-
-(3) Käesolevas seaduses riigivara kasutamiseks andmisena ei käsitata laenu andmist.
+(3) Riigivara kasutamiseks andmisena ei käsitata käesolevas seaduses laenu andmist.

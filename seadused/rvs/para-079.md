@@ -2,7 +2,7 @@
 
 (1) Asutajaõiguste teostaja peab oma asutajaõiguste teostamisel hoolitsema, et riigi asutatud sihtasutuse põhikirjas on sätestatud järgmised erisused:
 
-- 1) riigi sihtasutuse arveldused tehakse riigikassa kaudu;
+- 1) riigi sihtasutus hoiab kõiki oma rahalisi vahendeid Rahandusministeeriumis, teeb rahaliste vahendite arvelt makseid Rahandusministeeriumi kaudu ja võib omada kontot krediidi- või finantseerimisasutuses üksnes kokkuleppel Rahandusministeeriumiga;
 
 - 2) riigi osalusel asutatud sihtasutus osaleb, omandab ja võõrandab osalusi äriühingutes, asutab teisi sihtasutusi, ühineb teise sihtasutusega või jaguneb üksnes kõigi asutajate eelneva ühehäälse otsuse alusel;
 
@@ -14,7 +14,9 @@
 
 - 6) riigi osalusel asutatud sihtasutus lõpetatakse või ühendatakse teise sihtasutusega riigi nõudmisel;
 
-- 7) riigi osalusel asutatud sihtasutust ei või lõpetada või teise sihtasutusega ühendada ilma riigi nõusolekuta.
+- 7) riigi osalusel asutatud sihtasutust ei või lõpetada või teise sihtasutusega ühendada ilma riigi nõusolekuta;
+
+- 8) riigi sihtasutus ei või anda laenu, tagada kolmandate isikute kohustusi, sõlmida krediidi- või finantseerimisasutustega hoiulepinguid ega paigutada oma rahalisi vahendeid finantsvarasse, sealhulgas väärtpaberitesse, välja arvatud juhul, kui selline õigus tuleneb põhikirjast.
 
 (2) Riigieelarve seaduse tähenduses keskvalitsusse kuuluva riigi asutatud sihtasutuse asutajaõiguste teostaja peab oma asutajaõiguste teostamisel hoolitsema, et nimetatud sihtasutuse põhikirjas on sätestatud järgmised erisused:
 

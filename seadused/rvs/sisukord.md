@@ -26,6 +26,8 @@
 
 - 4. jagu Väärtpaberite avalik müük
 
+- 5. jagu Erisused kinnisasja otsustuskorras hoonestusõigusega koormamisel ja võõrandamisel ettevõtluskeskkonna arendamiseks Eesti majandusarengule oluliste investeeringute tegemiseks
+
 6. peatükk RIIGI ERAÕIGUSLIKES JURIIDILISTES ISIKUTES OSALEMINE
 
 - 1. jagu Aktsionäri ja osaniku õiguste teostamine
@@ -42,7 +44,7 @@
 
 8. peatükk ANDMETE AVALDAMINE, ARUANDLUS JA KONTROLL
 
-- 1. jagu Riigi kinnisvararegister ja andmete avaldamine
+- 1. jagu Andmete avaldamine ja riigivara registreerimine
 
 - 2. jagu Aruandlus ja kontroll
 

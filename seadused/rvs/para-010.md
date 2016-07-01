@@ -18,4 +18,6 @@
 
 (5) Käesoleva paragrahvi lõikes 3 nimetamata juhtudel võib riik vara omandada üksnes Vabariigi Valitsuse nõusolekul.
 
-(6) Riigivara valitseja on kohustatud oma otsusega määrama enda valitsemisel oleva vara valitsemise eesmärgi, lähtudes käesoleva paragrahvi lõigetes 1 ja 2 sätestatust.
+(6) Riigivara valitseja on kohustatud määrama enda valitsemisel oleva vara valitsemise eesmärgi, lähtudes käesoleva paragrahvi lõigetes 1 ja 2 sätestatust.
+
+(7) Riigivara valitseja on kohustatud korraldama talle mittevajaliku riigivara üleandmise teisele riigivara valitsejale, kellele see riigivara on vajalik, või korraldama selle võõrandamise või hävitamise või esitama ettepaneku selliste toimingute tegemiseks.

@@ -1,35 +1,29 @@
-# § 18. Kasutamiseks andmise tasu
+# § 18. Kasutustasu
 
-(1) Riigivara antakse teisele isikule kasutamiseks vähemalt harilikule väärtusele vastava turupõhise kasutustasu eest.
+(1) Kui riigivara antakse kasutamiseks teisele isikule, tuleb seda teha vähemalt turupõhise kasutustasu eest. Turupõhine kasutustasu on tasu, mille suurus vastab sarnastel tingimustel sarnaste asjade kasutamiseks sõlmitud kasutuslepingutes kokku lepitud kasutustasudele turul.
 
-(2) Riigivara võib kasutamiseks anda harilikust väärtusest madalama tasu eest, kuid tasu eest, mis tagab riigivara majandusliku säilimise:
+(2) Riigivara võib kasutamiseks anda turupõhisest kasutustasust madalama tasu eest või tasuta, kui vara on vajalik:
 
-- 1) kohaliku omavalitsuse üksusele tema ülesannete täitmiseks või kinnisasja hoonestusõigusega koormamisel ettevõtluskeskkonna arendamise otstarbel;
+- 1) kohaliku omavalitsuse üksusele tema seadusest tulenevate ülesannete täitmiseks;
 
-- 2) avalik-õiguslikule juriidilisele isikule tema seaduses sätestatud ülesannete täitmiseks;
+- 2) hoonestusõigusega koormamiseks kohaliku omavalitsuse üksuse kasuks käesoleva seaduse §-s 74¹ nimetatud juhul;
 
-- 3) eraõiguslikule juriidilisele isikule seadusest tuleneva haldusülesande või halduslepingu alusel antud ülesande täitmiseks;
+- 3) avalik-õiguslikule juriidilisele isikule tema seaduses sätestatud ülesannete täitmiseks;
 
-- 4) tööandja eluruumina;
+- 4) eraõiguslikule juriidilisele isikule avaliku ülesande täitmiseks, mis tuleneb seadusest või halduslepingust;
 
-- 5) muudel seadusega sätestatud juhtudel.
+- 5) riigi asutatud või asutatavale mittetulundusühingule või sihtasutusele tema põhikirjas sätestatud ülesannete täitmiseks;
 
-(3) Tasu, mis tagab riigivara majandusliku säilimise, sisaldab üldjuhul remondi- ja tehnohooldusteenuse tasusid.
+- 6) mittetulundusühingule või sihtasutusele tema põhikirjas sätestatud pääste-, haridus-, teadus-, kultuuri-, keele- või noorsootööga seotud ülesande täitmiseks või tervishoiu- või sotsiaalteenuse osutamiseks või muul avalikul eesmärgil;
 
-(4) Kui kasutustasu harilik väärtus on madalam tasust, mis tagab riigivara majandusliku säilimise, võib riigivara anda kasutamiseks hariliku väärtuse kohase tasu eest.
+- 7) muude seaduses sätestatud ülesannete täitmiseks.
 
-(5) Riigivara võib tasuta kasutamiseks anda:
+(3) Kui riigivara antakse kasutamiseks turupõhisest kasutustasust madalama tasu eest või tasuta, peab kasutustasu katma vähemalt vara majandusliku säilimise kulud või tuleb kasutajale kasutuslepinguga üle anda vastutus vara majandusliku säilimise eest.
 
-- 1) välislepingu, ametkondliku välislepingu või muu rahvusvahelise kokkuleppe alusel välisriigi relvajõududele, tsiviilkoosseisule, rahvusvahelisele organisatsioonile või muule rahvusvahelise kokkuleppega loodud institutsioonile;
+(4) Vallasasja kasutustasu hindamise viisi otsustab riigivara valitseja.
 
-- 2) otseselt välissuhtlemisega seotud riigivarana.
+(5) Riigivara valitseja peab kasutuslepingus sätestama, et asjaga seotud kõrvalkulud, maksud ja koormised katab kasutaja proportsionaalselt kasutusõiguse ulatusega, või arvestama nimetatud kuludega kasutustasu kujundamisel.
 
-(6) Riigivara kasutamiseks andmisel peab riigivara valitseja kasutamislepingus sätestama, et kõrvalkulud ning varaga seotud maksud ja koormised katab kasutaja.
+(6) Üle kolmeaastase tähtajaga kasutuslepingus peab riigivara valitseja nägema ette kasutustasu suuruse muutmise tingimused.
 
-(7) Kinnisasja piiratud asjaõigusega koormamise tasu määratakse kindlaks, lähtudes piiratud asjaõiguse harilikust kasutustasust ning asjaõiguse sisust.
-
-(8) Kui tasu harilik väärtus ei ole eelnevalt teada, tellib riigivara valitseja tasu hariliku väärtuse suuruse kindlaksmääramiseks eksperdihinnangu üldiselt tunnustatud eksperdilt. Eksperdihinnang ei tohi riigivara kasutamiseks andmise otsuse tegemise ajal olla vanem kui kuus kuud.
-
-(9) Rahandusministeeriumi eelneval kirjalikul nõusolekul ei pea eksperdihinnangut tellima. Rahandusministeerium kaalub nõusoleku andmisel, kas eksperdihinnangu maksumus on proportsionaalne kinnisasja või piiratud asjaõiguse kasutamiseks andmisest laekuva tuluga.
-
-(10) Üle aastase kehtivusajaga kasutuslepingus peab riigivara valitseja nägema ette kasutustasu muutmise tingimused.
+(7) Riigivara kasutamiseks andja otsusel võib teha tasaarvestusi kasutaja poolt asja parendamiseks tehtud kulutuste hüvitamiseks, kui see on kasutuslepingus ette nähtud ja kui parendused on tehtud riigivara kasutusse andja nõusolekul. Tasaarvestuste tegemiseks nähakse lepingus ette tasaarvestuste tegemise aeg, ulatus ja tingimused.

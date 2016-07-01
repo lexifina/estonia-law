@@ -14,9 +14,11 @@
 
 - 6) müügi lisatingimusi valikpakkumisel;
 
-- 7) otsustuskorras võõrandamisel andmeid õigustatud isiku kohta ja hinna määramise viisi.
+- 7) otsustuskorras võõrandamisel andmeid õigustatud isiku kohta ja hinna määramise viisi;
 
-(2) Käesoleva seaduse § 37 lõigetes 2, 3 ja 5 nimetatud juhul peab Vabariigi Valitsuse korraldus sisaldama vähemalt käesoleva paragrahvi lõike 1 punktides 1–3, 6 ja 7 nimetatud teavet.
+- 8) otsustuskorras võõrandamisel andmeid riigiga sõlmitavate kasutuslepingute kohta.
+
+(2) Käesoleva seaduse § 37 lõigetes 2, 3 ja 5 nimetatud juhul peab Vabariigi Valitsuse otsus sisaldama vähemalt käesoleva paragrahvi lõike 1 punktides 1–3, 6 ja 7 nimetatud teavet.
 
 (3) Võõrandada võib mitmes etapis, määrates igas etapis võõrandamisega seotud olulised asjaolud.
 

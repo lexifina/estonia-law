@@ -1,6 +1,6 @@
 # § 45. Seletuskirja ja dokumentide erisused väärtpaberite võõrandamise puhul
 
-(1) Väärtpaberite võõrandamisel sisaldab Vabariigi Valitsuse korralduse eelnõu seletuskiri vähemalt järgmisi andmeid:
+(1) Väärtpaberite võõrandamisel sisaldab Vabariigi Valitsuse otsuse eelnõu seletuskiri vähemalt järgmisi andmeid:
 
 - 1) andmeid väärtpaberite ja nende emitendi ning ülevõtmise korral ülevõtja kohta;
 
@@ -8,7 +8,7 @@
 
 - 3) võõrandamisviisi ja muude võõrandamisega seotud oluliste asjaolude valiku põhjendust;
 
-- 4) väärtpaberite valitseja arvamust eksperdihinnangus näidatud väärtpaberite hariliku väärtuse kohta.
+- 4) väärtpaberite valitseja arvamust hindamisaruandes näidatud väärtpaberite hariliku väärtuse kohta.
 
 (2) Seletuskirjale peab lisama järgmised dokumendid:
 

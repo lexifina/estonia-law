@@ -14,26 +14,30 @@
 
 - 6) tasu muutmise reegleid;
 
-- 7) kasutamiseks andmise lisatingimusi valikpakkumisel.
+- 7) kasutamiseks andmise lisatingimusi valikpakkumisel;
 
-(2) Käesoleva seaduse § 19 lõigetes 2 ja 3 nimetatud juhul peab Vabariigi Valitsusele esitatav korralduse eelnõu sisaldama vähemalt käesoleva paragrahvi lõike 1 punktides 1, 3 ja 6 nimetatud andmeid.
+- 8) otsustuskorras kasutamiseks andmisel kasutaja nime ja registri- või isikukoodi.
 
-(3) Käesoleva seaduse § 19 lõigetes 2 ja 3 nimetatud korralduse eelnõu seletuskirjas märgitakse:
+(2) Käesoleva seaduse § 19 lõigetes 2 ja 3 nimetatud juhul peab Vabariigi Valitsusele esitatav otsuse eelnõu sisaldama vähemalt käesoleva paragrahvi lõike 1 punktides 1, 3 ja 6 nimetatud andmeid.
+
+(3) Käesoleva seaduse § 19 lõigetes 2 ja 3 nimetatud juhul märgitakse Vabariigi Valitsuse otsuse eelnõu seletuskirjas:
 
 - 1) eelnõus nimetatud asjaolude põhjendused;
 
-- 2) riigivara otsustuskorras kasutamiseks andmise põhjendus;
+- 2) riigivara otsustuskorras kasutamiseks andmise korral selle põhjendus;
 
 - 3) riigivara tähtajaga üle 10 aasta kasutamiseks andmise põhjendus;
 
-- 4) andmed kinnisasjal asuvate kasutatavate pindade suuruse ja kasutustasu kohta;
+- 4) andmed sõlmitava kasutuslepingu tingimuste kohta;
 
-- 5) hoonestusõiguse seadmisel andmed seoses ruumide kasutamisega riigile tekkivate kulutuste kohta;
+- 5) sõlmitavast lepingust riigile tulenevad kulud;
 
-- 6) otsustuskorras hoonestusõiguse seadmisel andmed hoonestaja kohta;
+- 6) riigivara kasutamiseks andmise muud olulised tingimused ja asjaolud.
 
-- 7) riigivara kasutamiseks andmise muud olulised tingimused ja asjaolud.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud seletuskirjale lisatakse:
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud seletuskirjale lisatakse kasutuslepingu projekt ning vähemalt samas lõikes nimetatud andmeid tõendavad dokumendid.
+- 1) kasutuslepingu projekt;
 
-(5) Käesoleva seaduse § 101 alusel Rahandusministeeriumile kooskõlastamiseks esitatava riigivara valitseja otsuse eelnõule kohaldatakse käesoleva paragrahvi lõigetes 3 ja 4 sätestatud nõudeid.
+- 2) esitatud andmeid tõendavad ja muud otsuse tegemisel tähendust omavad dokumendid.
+
+(5) [Kehtetu]

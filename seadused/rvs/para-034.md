@@ -1,7 +1,11 @@
-# § 34. Elamumaa alla hariliku väärtuse võõrandamine kohaliku omavalitsuse üksusele
+# § 34. Erisused ettevõtluskeskkonna arendamiseks ja elamumaaks sobiva kinnisasja võõrandamisel kohaliku omavalitsuse üksusele
 
-(1) Lisaks käesoleva seaduse § 33 lõikes 1 sätestatule võib võõrandada riigile kuuluvat elamumaa sihtotstarbega hoonestamata kinnisasja maa asukohajärgsele kohaliku omavalitsuse üksusele.
+(1) Kinnisasja müügihind kohaliku omavalitsuse üksusele on 65 protsenti selle harilikust väärtusest, kui:
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud juhul on kinnisasja müügihind 65 protsenti selle harilikust väärtusest.
+- 1) elamumaaks sobiv kinnisasi on vajalik kohaliku omavalitsuse üksusele;
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud müügihind tuleb tasuda kahe aasta jooksul võõrandamislepingu sõlmimisest arvates.
+- 2) vara on vajalik kohaliku omavalitsuse üksusele ettevõtluskeskkonna arendamiseks.
+
+(2) Käesoleva paragrahvi lõikes 1 nimetatud müügihind tuleb tasuda viie aasta jooksul lepingu sõlmimisest arvates ja see lepitakse kokku võõrandamislepingus.
+
+(3) Ettevõtluskeskkonna arendamiseks vajalik kinnisasi võõrandatakse kohaliku omavalitsuse üksusele tasuta, kui võõrandamine toimub käesoleva seaduse § 74¹ alusel.
