@@ -14,7 +14,7 @@
 
 (4) Tegevväelase tegevteenistusest vabastamisel kehtib tegevväelase suhtes tehtud viimane Kaitseväe arstliku komisjoni otsus kuni uue otsuse tegemiseni.
 
-(5) Kutsealuse, asendusteenistuja, reservis oleva isiku ja kaitseväekohustust võtta sooviva isiku, kellel on püsiv töövõime kaotus vähemalt 40 protsendi ulatuses või puue, terviseseisundit võib arstlik komisjon hinnata kutsealuse, asendusteenistuja, reservis oleva isiku ja kaitseväekohustust võtta sooviva isiku juuresolekuta.
+(5) Kutsealuse, asendusteenistuja, reservis oleva isiku ja kaitseväekohustust võtta sooviva isiku, kellel on tuvastatud püsiv töövõimetus vähemalt 40 protsendi ulatuses, osaline või puuduv töövõime või puue, terviseseisundit võib arstlik komisjon hinnata kutsealuse, asendusteenistuja, reservis oleva isiku ja kaitseväekohustust võtta sooviva isiku juuresolekuta.
 
 (6) Kaitseväeteenistuskohustuslase ja tegevväelase teenistusülesande täitmise tervisenõuded kehtestab Vabariigi Valitsus määrusega.
 

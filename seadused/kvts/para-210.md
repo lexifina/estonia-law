@@ -2,13 +2,13 @@
 
 (1) Kaitseväelase teenistusülesannete täitmise tõttu hukkumise korral on õigus toitjakaotuspensionile tema ülalpidamisel olnud järgmistel perekonnaliikmetel:
 
-- 1) laps, vend, õde või lapselaps, kes on alla 18-aastane või sellest east vanem, kui ta on tunnistatud töövõimetuks enne 18-aastaseks saamist;
+- 1) laps, vend, õde või lapselaps, kes on alla 18-aastane või sellest east vanem, kui ta on tunnistatud püsivalt töövõimetuks või kui tal on tuvastatud osaline või puuduv töövõime enne 18-aastaseks saamist;
 
-- 2) laps, vend, õde või lapselaps, kes on alla 24-aastane või sellest east vanem, kui ta õpib gümnaasiumi või kutseõppeasutuse statsionaarses õppes või on meditsiinilistel näidustustel muus õppevormis õppiv õpilane või on ülikoolis või rakenduskõrgkoolis täiskoormusega õppiv üliõpilane ja ta on töövõimetuks tunnistatud enne 24-aastaseks saamist;
+- 2) laps, vend, õde või lapselaps, kes on alla 24-aastane või sellest east vanem, kui ta õpib gümnaasiumi või kutseõppeasutuse statsionaarses õppes või on meditsiinilistel näidustustel muus õppevormis õppiv õpilane või ülikoolis või rakenduskõrgkoolis täiskoormusega õppiv üliõpilane ja ta on tunnistatud püsivalt töövõimetuks või kui tal on tuvastatud osaline või puuduv töövõime enne 24-aastaseks saamist;
 
-- 3) vanaduspensionieas või püsivalt töövõimetu vanem või lesk, kelle abielu toitjaga oli kestnud vähemalt viis aastat;
+- 3) vanaduspensionieas või püsivalt töövõimetu või osalise või puuduva töövõimega vanem või lesk, kelle abielu toitjaga oli kestnud vähemalt viis aastat;
 
-- 4) lahutatud abikaasa, kui ta jõudis vanaduspensioniikka või tunnistati püsivalt töövõimetuks enne abielu lahutamist;
+- 4) lahutatud abikaasa, kui ta jõudis vanaduspensioniikka või tunnistati püsivalt töövõimetuks või tal tuvastati osaline või puuduv töövõime enne abielu lahutamist;
 
 - 5) üks vanematest, lesk või eestkostja, kes ei tööta ning kasvatab toitja alla 18-aastaseid lapsi, vendi, õdesid või lapselapsi oma perekonnas.
 
