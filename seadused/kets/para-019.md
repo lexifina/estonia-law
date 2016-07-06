@@ -16,15 +16,7 @@
 
 - 7) raskmetallid ja nende ühendid – alates 2011. aasta 1. jaanuarist – 1228 eurot, alates 2012. aasta 1. jaanuarist – 1240 eurot, alates 2013. aasta 1. jaanuarist – 1252 eurot, alates 2014. aasta 1. jaanuarist – 1265 eurot, alates 2015. aasta 1. jaanuarist – 1278 eurot.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud saastetasumäärasid suurendatakse:
-
-- 1) 1,2 korda, kui saasteaineid heidetakse välisõhku Narva jõega piirnevate omavalitsusüksuste piires asuvatest paiksetest saasteallikatest, kus saasteainete väljumiskõrgus on üle 100 meetri maapinnast;
-
-- 2) 1,5 korda, kui saasteaineid heidetakse välisõhku Jõhvi, Kiviõli, Kohtla-Järve, Narva, Sillamäe ja Tartu linna haldusterritooriumi piires asuvatest paiksetest saasteallikatest;
-
-- 3) 2 korda, kui saasteaineid heidetakse välisõhku Tallinna linna haldusterritooriumi piires asuvatest paiksetest saasteallikatest;
-
-- 4) 2,5 korda, kui saasteaineid heidetakse välisõhku Haapsalu, Kuressaare, Narva-Jõesuu ja Pärnu linna haldusterritooriumi piires asuvatest paiksetest saasteallikatest.
+(2) [Kehtetu]
 
 (3) Süsinikdioksiidi (CO2) saastetasumäär tonni kohta on 2 eurot.
 

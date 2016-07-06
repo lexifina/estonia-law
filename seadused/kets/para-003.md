@@ -20,7 +20,7 @@
 
 (3) Keskkonnatasu jaguneb loodusvara kasutusõiguse tasuks ja saastetasuks.
 
-(4) Loodusvara kasutusõiguse tasu makstakse käesoleva seaduse alusel kehtestatud tasumäärade järgi. Tasumäärade kehtestamisel arvestatakse loodusvaravarude seisundit, kasutuskohta, kvaliteeti, defitsiitsust, kasutusviisi keskkonnaohtlikkust ning muude loodusvarade kaitse vajadust.
+(4) Loodusvarade kasutusõiguse tasu makstakse käesoleva seaduse alusel kehtestatud tasumäärade järgi. Tasumäärade kehtestamisel arvestatakse loodusvaravarude seisundit, kasutuskohta, kvaliteeti, defitsiitsust, kasutusviisi keskkonnaohtlikkust, muude loodusvarade kaitse vajadust ning käesolevas seaduses sätestatud juhul ka tasustatavast loodusvarast loodavat väärtust. Maavara kaevandamisõiguse tasumäära kehtestamisel üle käesolevas seaduses sätestatud alammäärade lähtutakse riigi tulu teenimise eesmärgist. Energeetilise maavara puhul lähtutakse lisaks tulu teenimise eesmärgile energeetilisest maavarast toodetavast lisandväärtusest.
 
 (5) Loodusvara on käesoleva seaduse tähenduses defitsiitne, kui selle kvaliteedil ja kogusel on riigi majandusarengu jaoks oluline tähtsus, kuid selle varud on piiratud.
 
