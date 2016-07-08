@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus sätestab tubakatootele ja selle pakendile ning tubakatootega seonduvatele toodetele kohaldatavad nõuded, tubakatoote käitlemisele esitatavad erinõuded, spondeerimispiirangu ja tubakatoote müügiedenduse keelu ning keelud ja piirangud tubakatoote tarbimisele, samuti järelevalve seaduse täitmise üle ning vastutuse seaduse rikkumise eest. Käesoleva seaduse esmane eesmärk on tagada inimese tervise kaitse.
+(1) Käesolev seadus sätestab tubakatootele ja selle pakendile ning tubakatootega seonduvale tootele kohaldatavad nõuded, tubakatoote ja tubakatootega seonduva toote käitlemisele esitatavad erinõuded, spondeerimispiirangu ja tubakatoote müügiedenduse keelu ning keelud ja piirangud tubakatoote tarbimisele, samuti järelevalve seaduse täitmise üle ning vastutuse seaduse rikkumise eest. Käesoleva seaduse esmane eesmärk on tagada inimese tervise kaitse.
 
 (2) Tubakatoote müügipakend maksumärgistatakse alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse kohaselt.
 
@@ -25,5 +25,7 @@
 - 3) tubakatoote kaugmüügil alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 21² lõike 1 tähenduses;
 
 - 4) tubakatootele, mida toodetakse või ladustatakse aktsiisilaos välisriiki võõrandamise eesmärgil.
+
+(5¹) Käesolevas seaduses elektroonilisele sigaretile ja selle täitepakendile sätestatud nõudeid ei kohaldata nendele toodetele, mille suhtes kohaldatakse ravimiseaduses sätestatud loakohustust või meditsiiniseadme seaduses sätestatud nõudeid.
 
 (6) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seadust, arvestades käesoleva seaduse erisusi.

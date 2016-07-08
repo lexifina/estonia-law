@@ -1,6 +1,6 @@
-# § 22. Keelud tubakatoote jaemüügil
+# § 22. Keelud tubakatoote ja tubakatootega seonduva toote jaemüügil
 
-(1) Tubakatoote jaemüük on keelatud müügikohas, mis paikneb järgmiste asutuste ruumides või nende piiratud maa-alal:
+(1) Tubakatoote ja tubakatootega seonduva toote jaemüük on keelatud müügikohas, mis paikneb järgmiste asutuste ruumides või nende piiratud maa-alal:
 
 - 1) laste hoolekandeasutus;
 
@@ -8,7 +8,7 @@
 
 - 3) haigla.
 
-(2) Tubakatoote jaemüük on keelatud:
+(2) Tubakatoote ja tubakatootega seonduva toote jaemüük on keelatud:
 
 - 1) kandekaubanduses;
 
@@ -18,7 +18,9 @@
 
 - 4) apteegis;
 
-- 5) aktsiisilaos.
+- 5) aktsiisilaos;
+
+- 6) piiriülesel kaugmüügil.
 
 (3) Tubakatootega tükikaupa või avatud müügipakendist või lahtiselt kaalu järgi kauplemine on keelatud, välja arvatud:
 
