@@ -2,13 +2,13 @@
 
 1. peatükk ÜLDSÄTTED
 
-2. peatükk TUBAKATOOTE KÄITLEMINE
+2. peatükk TUBAKATOOTE JA TUBAKATOOTEGA SEONDUVA TOOTE KÄITLEMINE
 
-- 1. jagu Tubakatootele esitatavad nõuded
+- 1. jagu Tubakatootele ja tubakatootega seonduvale tootele esitatavad nõuded
 
 - 2. jagu Tubakatoote pakendile esitatavad nõuded
 
-3. peatükk TUBAKATOOTE KÄITLEMISELE ESITATAVAD ERINÕUDED
+3. peatükk TUBAKATOOTE JA TUBAKATOOTEGA SEONDUVA TOOTE KÄITLEMISELE ESITATAVAD ERINÕUDED
 
 4. peatükk SPONDEERIMISPIIRANG JA TUBAKATOOTE MÜÜGIEDENDUSE KEELD
 
