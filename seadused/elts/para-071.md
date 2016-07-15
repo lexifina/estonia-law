@@ -18,7 +18,7 @@
 
 (3) Võrgutasude kehtestamisel aluseks võetud kriteeriumid peavad olema läbipaistvad ja järgima võrdse kohtlemise põhimõtet.
 
-(4) Võrgutasu hinda kujundades peab arvestama varustuskindluse ja tõhususe tagamise ning turgude integreerimise vajadust koos asjaomaste teadus- ja arendustegevuse kuludega.
+(4) Võrgutasu hinda kujundades järgib võrguettevõtja Euroopa Parlamendi ja nõukogu määrust (EÜ) nr 714/2009 ning Euroopa Parlamendi ja nõukogu direktiivi 2012/27/EL, milles käsitletakse energiatõhusust, muudetakse direktiive 2009/125/EÜ ja 2010/30/EL ning tunnistatakse kehtetuks direktiivid 2004/8/EÜ ja 2006/32/EÜ (ELT L 315, 14.11.2012, lk 1–56), XI lisas esitatud nõudeid, arvestab varustuskindluse ja tõhususe tagamise ning turgude integreerimise vajadust, samuti selles valdkonnas tehtavate uuringute tulemusi.
 
 (5) Võrgutasude suurus peab võimaldama võrguettevõtjal täita õigusaktist ja tegevusloa tingimustest tulenevaid kohustusi ning tagama põhjendatud tulukuse investeeritud kapitalilt.
 
