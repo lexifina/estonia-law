@@ -1,0 +1,67 @@
+# § 2. Terminid
+
+Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
+
+- 1) avaliku sektori asutus – hankija riigihangete seaduse tähenduses;
+
+- 2) avaliku sektori rakendusasutus – energiasäästu poliitika elluviimisesse kaasatud riigiasutus või avalik-õiguslik juriidiline isik, kes vastutab energia ja süsinikdioksiidi maksustamise, rahastamiskavade ja -instrumentide, eelarvepoliitika meetmete, standardite ja normide, energiamärgistuse süsteemide ning koolitus- ja haridustegevuse elluviimise või jälgimise eest;
+
+- 3) energia – energiatooted, sealhulgas põlevkütus, soojus, taastuvenergia, elekter ja muu energiatoode;
+
+- 4) energiaaudit – süstemaatiline menetlus, mida tehakse adekvaatsete teadmiste saamiseks hoone või hoonete rühma, tööstusliku või kaubandusliku protsessi või käitise või eraõiguslike või avalik-õiguslike teenuste energiatarbimise profiili kohta ning millega määratakse kulutõhusa energiasäästu võimalused ja säästu suurus ning mille tulemuste põhjal koostatakse aruanne;
+
+- 5) energia jaemüügi ettevõtja – füüsiline või juriidiline isik, kes müüb energiat lõpptarbijatele;
+
+- 6) energiajuhtimissüsteem – kogum üksteisega seotud või üksteist mõjutavaid elemente, mis esinevad kavas, millega kehtestatakse energiatõhususe eesmärk ja strateegia selle eesmärgi saavutamiseks;
+
+- 7) energia lõpptarbimine – kogu energia, mis tarnitakse tööstus-, transpordi-, teenindus- ja põllumajandussektorile ning kodumajapidamistele, välja arvatud tarned energia muundamise sektorile ja energiatööstusele;
+
+- 8) energiasääst – säästetud energia hulk, mis määratakse, mõõtes või hinnates tarbimist enne ja pärast energiatõhususe parandamise meetme rakendamist olukorras, kus on tagatud võrdsed välistingimused, mis võivad mõjutada energiatarbimist;
+
+- 9) energiatarnija – füüsiline või juriidiline isik, sealhulgas jaotusvõrguettevõtja, kes vastutab energia transpordi eest lõpptarbijale või tarbijapaigaldiseni;
+
+- 10) energiateenus – füüsiline kasu, teenus või kaup, mis saadakse energia kombineerimisel energiatõhusa tehnoloogiaga või tegevusega, mis võib hõlmata teenuse osutamiseks vajalikke toiminguid, hooldust ja kontrolli, mida tehakse lepingu alusel ja mille puhul on tõestatud, et tavaolukorras aitab see parandada kontrollitavat ja mõõdetavat või hinnatavat energiatõhusust või säästa primaarenergiat;
+
+- 11) energiateenuse osutaja – füüsiline või juriidiline isik, kes osutab energiateenuseid või rakendab muid energiatõhususe parandamise meetmeid lõpptarbija seadmetes või ruumides;
+
+- 12) energiatõhusus – töö, teenuse, kauba või energiaväljundi ja energiasisendi vaheline suhe;
+
+- 13) energiatõhususe leping – lõpptarbija ja energiateenuse osutaja vaheline leping, mille täitmist kontrollitakse ja jälgitakse kogu lepingu kehtivuse aja jooksul ning mille alusel lõpptarbija tasub energiateenuse osutamiseks tehtud investeeringute eest sõltuvalt lepingus kokkulepitud energiatõhususe parandamise tasemest või muust kokkulepitud energiatõhususe kriteeriumist, näiteks rahalisest säästust;
+
+- 14) energiatõhususe parandamine – energiatõhususe suurendamine tehnoloogiliste, käitumuslike või majanduslike muutuste abil;
+
+- 15) energiavahendaja – nõudluspoole teenusepakkuja, kes ühendab mitmed lühiajalised tarbimiskoormused müümiseks otse või enampakkumisel organiseeritud energiaturgudel, milleks on elektribörs või börsiväline turg energia, võimsuse, bilansi- ja lisateenustega kauplemiseks mis tahes ajavahemikul, sealhulgas tärminlepingute turud, päev-ette-turud ja päevasisesed turud;
+
+- 16) jaotusvõrguettevõtja – jaotusvõrguettevõtja elektrituruseaduse ja maagaasiseaduse tähenduses;
+
+- 17) kasulik üldpõrandapind – hoone köetav pind, mis on hoone kõigi nende ruumide suletud netopindade summa, mille ruumiõhu kvaliteedi tagamiseks, sealhulgas temperatuuri hoidmiseks, tõstmiseks või langetamiseks, kasutatakse energiat;
+
+- 18) kaugkütte ja -jahutuse taristu – torustike, seadmete, abiseadmete ja nendega seotud ehitiste kohakindlalt ehitatud talitluslik kogum või selle osa, mis on vajalik soojuse või jahutuse jaotamiseks, välja arvatud tarbijapaigaldised;
+
+- 19) keskvalitsus – riigi ametiasutused ja hallatavad riigiasutused;
+
+- 20) koostootmine – soojusenergia ja elektrienergia või mehaanilise energia samaaegne tootmine ühes protsessis;
+
+- 21) lõpptarbija – füüsiline või juriidiline isik, kes kasutab energiat oma vajadusteks. Kütte, jahutuse ja sooja tarbevee lõpptarbijaks kortermajades on ühistud või ühisused, kui energia müüki ei ole korraldatud teisiti;
+
+- 22) nutiarvesti – elektrooniline süsteem, mis on võimeline mõõtma energia tarbimist, andes kohtloetavast arvestist rohkem teavet, ning edastama ja vastu võtma andmeid elektroonilist sidevahendit kasutades;
+
+- 23) nõudluse juhtimine – abinõud, mille eesmärk on mõjutada elektritarbimise mahtu ja ajalist jaotust, et vähendada esmast elektritarbimist ja lühiajalisi kõrgeid koormusi (tipu koormusi);
+
+- 24) osalev isik – ettevõtja või avaliku sektori asutus, kes on võtnud endale vabatahtliku kokkuleppega kohustuse saavutada teatavad eesmärgid või kes on hõlmatud riikliku regulatiivse poliitikameetmega;
+
+- 25) poliitikameede – mõjutusvahend, mille Riigikogu, Vabariigi Valitsus või minister on ametlikult kehtestanud või rakendanud turuosalistele toetava raamistiku, nõude või stiimuli loomiseks, et pakkuda ja osta energiateenuseid ning rakendada muid abinõusid energiatõhususe parandamiseks. Poliitikameede võib olla regulatiivne mõjutusvahend, finants- või fiskaalinstrument, vabatahtlik tegevus või teavitustegevus;
+
+- 26) primaarenergia – looduslikust allikast saadud energia, mida tarbitakse teisteks energialiikideks muundamata, välja arvatud mitteenergeetilised kasutusalad;
+
+- 27) tõhus kaugküte ja -jahutus – kaugkütte- või kaugjahutussüsteem, mis kasutab vähemalt 50 protsenti taastuvenergiat, 50 protsenti heitsoojust, 75 protsenti koostoodetud soojust või 50 protsenti taastuvenergia ja heitsoojuse või koostoodetud soojuse kombinatsiooni;
+
+- 28) volitatud isik – juriidiline isik, kellele Vabariigi Valitsus või riigiasutus on delegeerinud volituse arendada, juhtida või hallata energiapoliitika osaks olevat rahastamiskava Vabariigi Valitsuse või riigiasutuse nimel;
+
+- 29) väikese ja keskmise suurusega ettevõtja – ettevõtja, kellel on vähem kui 250 töötajat ja kelle aastakäive ei ületa 50 miljonit eurot või aastabilansi kogumaht ei ületa 43 miljonit eurot;
+
+- 30) üksikmeede – meede, mis aitab parandada energiatõhususe kontrollitavat ja mõõdetavat või hinnatavat paranemist ning mida rakendatakse poliitikameetme tulemusena;
+
+- 31) üldine energiatõhususkohustus – käesolevas seaduses sätestatud kohustus energiasäästu saavutamiseks või energiatõhususe parandamiseks energia tootmisel, ülekandel ja jaotamisel ning energia lõpptarbija juures;
+
+- 32) ülekandevõrguettevõtja – põhivõrguettevõtja elektrituruseaduse tähenduses ja süsteemihaldur maagaasiseaduse tähenduses.
