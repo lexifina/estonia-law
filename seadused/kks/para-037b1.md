@@ -1,6 +1,14 @@
 # § 37¹. Kaasamine salajasse koostöösse
 
-(1) Rahvusvahelise sõjalise operatsiooni piirkonnas sõjalise operatsiooni ettevalmistamiseks ja läbiviimiseks ning sõjalisel operatsioonil osaleva Kaitseväe üksuse kaitseks teabe kogumiseks võib Kaitsevägi kaasata isikut tegema salajast koostööd.
+(1) Kaitsevägi võib kaasata isikut salajasse koostöösse:
+
+- 1) rahvusvahelise sõjalise operatsiooni piirkonnas sõjalise operatsiooni ettevalmistamiseks;
+
+- 2) rahvusvahelise sõjalise operatsiooni piirkonnas sõjalise operatsiooni läbiviimiseks;
+
+- 3) sõjalises operatsioonis osaleva Kaitseväe üksuse kaitseks;
+
+- 4) väljaspool Eesti Vabariigi territooriumi tegutsemiseks vajaliku teabe kogumiseks.
 
 (2) Salajast koostööd tegema kaasatud isik käesoleva seaduse tähenduses on isik, kelle koostöö Kaitseväega ei ole kolmandatele isikutele teada.
 
@@ -12,4 +20,4 @@
 
 (6) Isiku kaasamise dokumenteerimise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(7) Kui isik salajase koostööga seotud ülesannete täitmisel hukkub või talle tekitatakse kehavigastus, lähtutakse hüvitiste maksmisel rahvusvahelise sõjalise koostöö seaduse § 25 lõike 1 alusel kehtestatud rahvusvahelises sõjalises koostöös tekitatud lepinguvälise kahjunõude menetlemise, kompenseerimise ning kahjuhüvitisest loobumise korrast.
+(7) Kui isik salajase koostööga seotud ülesannete täitmisel rahvusvahelise sõjalise operatsiooni piirkonnas hukkub või talle tekitatakse kehavigastus, lähtutakse hüvitiste maksmisel riigikaitseseaduse § 32 alusel kehtestatud kahjunõude menetlemise korrast.

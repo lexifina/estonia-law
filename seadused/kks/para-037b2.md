@@ -1,6 +1,14 @@
 # § 37². Teesklemine
 
-(1) Rahvusvahelise sõjalise operatsiooni piirkonnas sõjalise operatsiooni ettevalmistamiseks ja läbiviimiseks ning sõjalisel operatsioonil osaleva Kaitseväe üksuse kaitseks teabe kogumiseks võib Kaitsevägi teeselda eraõiguslikku juriidilist isikut, tema struktuuriüksust või organit või äriühingu filiaali.
+(1) Kaitsevägi võib teeselda eraõiguslikku juriidilist isikut, tema struktuuriüksust või organit või äriühingu filiaali:
+
+- 1) rahvusvahelise sõjalise operatsiooni piirkonnas sõjalise operatsiooni ettevalmistamiseks;
+
+- 2) rahvusvahelise sõjalise operatsiooni piirkonnas sõjalise operatsiooni läbiviimiseks;
+
+- 3) sõjalises operatsioonis osaleva Kaitseväe üksuse kaitseks;
+
+- 4) väljaspool Eesti Vabariigi territooriumi tegutsemiseks vajaliku teabe kogumiseks.
 
 (2) Teeseldava isiku või äriühingu filiaali asutab või soetab Kaitsevägi valdkonna eest vastutava ministri kirjalikul nõusolekul. Isiku või äriühingu filiaali teesklemise lõpetamisest teavitatakse valdkonna eest vastutavat ministrit.
 
