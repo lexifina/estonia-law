@@ -14,6 +14,14 @@
 
 (1¹) Füüsilisel isikul ja eraõiguslikul juriidilisel isikul on õigus keelduda Kaitseväele teabe andmisest.
 
-(2) Rahvusvahelise sõjalise operatsiooni piirkonnas on Kaitseväel lisaks käesoleva paragrahvi lõikes 1 sätestatud viisil teabe kogumisele õigus isikuid küsitleda ja neid varjatult jälgida, kaasata isikut tegema salajast koostööd ning teeselda eraõiguslikku juriidilist isikut, tema struktuuriüksust või organit või äriühingu filiaali. Teabe kogumisel arvestatakse rahvusvahelise õiguse põhimõtteid ja norme.
+(2) Kaitseväel on õigus kaitseväeluure teostamiseks lisaks käesoleva paragrahvi lõikes 1 sätestatule:
 
-(3) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud viisil võivad teavet koguda üksnes Kaitseväe põhimääruses määratud Kaitseväe struktuuriüksused.
+- 1) rahvusvahelise sõjalise operatsiooni piirkonnas isikuid küsitleda ja varjatult jälgida, kaasata isikut salajasse koostöösse ning teeselda eraõiguslikku juriidilist isikut, tema struktuuriüksust, organit või äriühingu filiaali ja kasutada variisikut;
+
+- 2) väljaspool Eesti Vabariigi territooriumi tegutsemiseks isikuid küsitleda, kaasata isikut salajasse koostöösse ning teeselda eraõiguslikku juriidilist isikut, tema struktuuriüksust, organit või äriühingu filiaali ja kasutada variisikut;
+
+- 3) väljaspool Eesti Vabariigi territooriumi isikuid varjatult jälgida.
+
+(2¹) Käesoleva paragrahvi lõike 2 punktis 2 sätestatud juhul teabe töötlemisel ei koguta ega töödelda teavet Eesti kodaniku kohta, välja arvatud isiku kirjalikku taasesitamist võimaldavas vormis antud nõusolekul.
+
+(3) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 ning lõike 2 punktis 2 nimetatud viisil võivad teavet koguda üksnes Kaitseväe põhimääruses määratud Kaitseväe struktuuriüksused.
