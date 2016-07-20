@@ -1,39 +1,13 @@
 # § 14. Eritoit
 
-(1) Eritoiduna käsitatakse toitu, mis on mõeldud seedeprotsessi või ainevahetuse kõrvalekallete või füsioloogilise seisundi tõttu tavapärasest erinevate toitumisvajadustega inimestele ning mis on seetõttu valmistatud eritehnoloogiat kasutades või millel on tavatoidust erinev koostis. Eritoiduks loetakse ka imiku- ja väikelapsetoit.
+(1) Eritoit käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EL) nr 609/2013 imikute ja väikelaste toidu, meditsiinilisel näidustusel kasutamiseks ettenähtud toidu ning kehakaalu alandamiseks ettenähtud päevase toidu asendajate kohta, millega tunnistatakse kehtetuks nõukogu direktiiv 92/52/EMÜ, komisjoni direktiivid 96/8/EÜ, 1999/21/EÜ, 2006/125/EÜ ja 2006/141/EÜ, Euroopa Parlamendi ja nõukogu direktiiv 2009/39/EÜ ning komisjoni määrused (EÜ) nr 41/2009 ja (EÜ) nr 953/2009 (ELT L 181, 29.06.2013, lk 35–56), artikli 2 lõike 2 punktides c–h sätestatud imiku piimasegu, jätkupiimasegu, teraviljapõhine töödeldud toit, imikutoit, meditsiinilisel näidustusel kasutamiseks ettenähtud toit ja kehakaalu alandamiseks ettenähtud päevase toidu asendaja.
 
-(1¹) Kui tavatoit on sobiv käesoleva paragrahvi lõikes 1 nimetatud inimestele ja sellele soovitakse toidu kohta antavas teabes viidata, kohaldatakse sellise tavatoidu suhtes eritoidu kohta kehtestatud nõudeid.
+(2) Sellise eritoidu esmakordsest turuleviimisest Eestis, mille puhul on kehtestatud teavitamisnõue Euroopa Parlamendi ja nõukogu määruse (EL) nr 609/2013 artikli 11 lõike 1 punkti d kohaselt, teavitab turuleviija Veterinaar- ja Toiduametit hiljemalt turuleviimise päeval, edastades turuleviidava eritoidu puhul kasutatava märgistuse näidise koos teatisega, mis sisaldab vähemalt järgmisi andmeid:
 
-(2) Eritoit peab olema nõuetekohane, selgelt eristatav tavatoidust ja kasutatav deklareeritud eesmärgil.
-
-(3) [Kehtetu]
-
-(4) [Kehtetu]
-
-(5) Arvestades eritoitude kasutamise eesmärki ja toidugruppide eriomadusi, kehtestab Vabariigi Valitsus eritoitude koostis- ja kvaliteedinõuded ning eritoitude valmistamiseks kasutatavate ainete ja eritoidu käitlemise suhtes esitatavad nõuded.
-
-(5¹) Imiku piimasegu, meditsiinilisel näidustusel kasutamiseks ette nähtud eritoidu ning eritoidu, mille kohta ei ole kehtestatud nõudeid käesoleva paragrahvi lõike 5 alusel, esmakordsel turuleviimisel teavitab turuleviija sellest Veterinaar- ja Toiduametit hiljemalt turuleviimise päeval, edastades turuleviidava eritoidu puhul kasutatava märgistuse näidise koos teatisega, mis sisaldab vähemalt järgmisi andmeid:
-
-- 1) turuleviija nimi, elu- või asukoha aadress ning sidevahendite numbrid;
+- 1) eritoidu turuleviija nimi, elu- või asukoha aadress ning sidevahendite numbrid;
 
 - 2) eritoidu nimetus;
 
-- 3) eritoidu turuleviimise kuupäev.
+- 3) Eestis eritoidu turuleviimise kuupäev.
 
-(5²) Kui käesoleva paragrahvi lõikes 5¹ nimetatud eritoit on juba viidud Euroopa Liidu muu liikmesriigi turule, edastab eritoidu Eestis turuleviija Veterinaar- ja Toiduametile:
-
-- 1) turuleviidava eritoidu puhul kasutatava märgistuse näidise;
-
-- 2) käesoleva paragrahvi lõikes 5¹ nimetatud teatise;
-
-- 3) teabe selle järelevalveasutuse kohta, keda teavitati sama eritoidu esmakordsest turuleviimisest, välja arvatud imiku piimasegu puhul.
-
-(5³) Vajaduse korral võib Veterinaar- ja Toiduamet nõuda turuleviijalt teaduslikke lisaandmeid, mis kinnitavad eriomaduste olemasolu eritoidul. Kui nimetatud andmed on avalikult kättesaadavad, piisab viitest vastavale trükisele või muule püsivale avaldamiskohale.
-
-(6) [Kehtetu]
-
-(7) [Kehtetu]
-
-(8) [Kehtetu]
-
-(9) [Kehtetu]
+(3) Veterinaar- ja Toiduamet võib turuleviijalt nõuda teaduslikke lisaandmeid, mis kinnitavad eritoidu eriomaduste olemasolu. Kui nimetatud andmed on avalikult kättesaadavad, piisab viitest asjakohasele trükisele või muule püsivale avaldamiskohale.
