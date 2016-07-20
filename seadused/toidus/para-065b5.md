@@ -1,0 +1,3 @@
+# § 65⁵. Imiku piimasegust, meditsiinilisel näidustusel kasutamiseks ettenähtud eritoidust ja väga väikese energiasisaldusega eritoidust teavitamine
+
+Imiku piimasegu, meditsiinilisel näidustusel kasutamiseks ettenähtud eritoidu ja väga väikese energiasisaldusega eritoidu esmakordsel turuleviimisel teavitamisele kohaldatakse toiduseaduse § 14 lõigete 5¹ ja 5³ kuni 2016. aasta 19. juulini kehtinud redaktsiooni. Seda kohaldatakse kuni Euroopa Parlamendi ja nõukogu määruse (EL) nr 609/2013 artikli 11 lõike 1 alusel kehtestatud õigusakti kohaldamise alguse tähtpäevani samas õigusaktis sätestatud tingimustel.
