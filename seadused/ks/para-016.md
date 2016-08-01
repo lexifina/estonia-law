@@ -2,7 +2,7 @@
 
 (1) Tartu Maakohtus on registriosakond. Registriosakonnal on piirkondlikud talitused.
 
-(2) Registriosakonnas peetakse äriregistrit, mittetulundusühingute ja sihtasutuste registrit, kommertspandiregistrit ning laevakinnistusraamatut.
+(2) Registriosakonnas peetakse äriregistrit, mittetulundusühingute ja sihtasutuste registrit ning kommertspandiregistrit.
 
 (3) [Kehtetu]
 

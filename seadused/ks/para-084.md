@@ -2,7 +2,15 @@
 
 (1) Kohtunikul on õigus saada iga-aastast puhkust.
 
-(2) Kohtuniku puhkus on 35 kalendripäeva.
+(2) Kohtuniku põhipuhkus on 35 kalendripäeva. Kohtunikule antakse lisapuhkust kokku kuni seitse kalendripäeva kohtunikuna töötamise aja eest järgmiselt:
+
+- 1) kaks kalendripäeva viieaastase kohtunikustaaži täitumisel;
+
+- 2) neli kalendripäeva kümneaastase kohtunikustaaži täitumisel;
+
+- 3) seitse kalendripäeva viieteistkümneaastase kohtunikustaaži täitumisel.
+
+(2¹) Käesoleva paragrahvi lõikes 2 sätestatud lisapuhkusele kohaldatakse töölepingu seaduse §-des 68–71 põhipuhkuse kohta sätestatut.
 
 (3) [Kehtetu]
 

@@ -4,21 +4,21 @@
 
 - 1) kohtu tööpiirkonna määramisel (§ 10 lõige 1, § 18 lõige 3);
 
-- 2) kohtute struktuuri määramisel (§ 9 lõige 4; § 18 lõige 4; § 22 lõige 7);
+- 2) [Kehtetu]
 
 - 3) kohtu ja kohtumaja täpse asukoha määramisel (§ 9 lõige 3; § 18 lg 3; § 22 lg 6);
 
 - 4) kohtu ja kohtumajas alaliselt teenistuses olevate kohtunike arvu määramisel (§ 11; § 19; § 23);
 
-- 5) kohtu esimehe nimetamisel ja ennetähtaegsel vabastamisel (§ 12 lõige 1 ja lõike 4 punkt 2, § 20 lõige 1 ja lõike 4 punkt 2, § 24 lõige 1 ja lõike 4 punkt 2);
+- 5) kohtu esimehe nimetamisel ja ennetähtaegsel vabastamisel (§ 12 lõige 1 ja lõike 4 punkt 2, § 20, § 24 lõige 1 ja lõike 4 punkt 2);
 
-- 5¹) esimese ja teise astme kohtuniku teenistusvanuse ülemmäära tõstmisel (§ 99¹ lõige 2);
+- 5¹) kohtuniku teenistusvanuse ülemmäära tõstmisel (§ 99¹ lõige 2);
 
 - 6) rahvakohtunike arvu määramisel (§ 14);
 
 - 7) [Kehtetu]
 
-- 8) kohtunikukandidaatide arvu määramisel (§ 61 lõige 6);
+- 8) [Kehtetu]
 
 - 9) [Kehtetu]
 
@@ -36,7 +36,7 @@
 
 - 1) annab arvamuse Riigikohtu kohtuniku vabale kohale kandideerivate isikute kohta (§ 55 lg 4);
 
-- 2) annab arvamuse kohtuniku vabastamise kohta (§ 99 lõike 1 punktid 4–8);
+- 2) annab arvamuse kohtuniku vabastamise kohta (§ 99 lõike 1 punktid 5–8);
 
 - 3) arutab eelnevalt läbi Riigikohtu esimehe poolt Riigikogule esitatava ülevaate kohtukorralduse, õigusemõistmise ja seaduste ühetaolise kohaldamise kohta (§ 27 lõige 3);
 

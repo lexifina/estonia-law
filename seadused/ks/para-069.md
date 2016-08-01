@@ -6,6 +6,8 @@
 
 (3) Kohtunikueksamikomisjoni esimees moodustab komisjoni pädevuses olevate küsimuste lahendamiseks vähemalt viieliikmelised komisjonikoosseisud, milles on vähemalt kolm kohtunikku. Koosseisude moodustamise põhimõtted kehtestatakse kohtunikueksamikomisjoni töökorras.
 
+(3¹) Kohtunikueksamikomisjoni otsuse peale võib isik, keda see puudutab, esitada Riigikohtu üldkogule kaebuse 14 päeva jooksul arvates päevast, millal ta otsuse kätte sai.
+
 (4) Kohtunikueksamikomisjoni töökorra kinnitab kohtunikueksamikomisjon.
 
 (5) Kohtunikueksamikomisjoni tehnilise teenindamise tagab Riigikohus.

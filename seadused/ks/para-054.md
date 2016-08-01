@@ -1,6 +1,8 @@
 # § 54. Kohtunikuks kandideerija isiksuseomaduste sobivuse selgitamine
 
-(1) Kohtunikuks kandideerija isiksuseomaduste sobivust hinnatakse vestluse alusel. Kohtunikueksamikomisjon võib arvestada ka muid kohtuniku ülesannete täitmiseks olulisi andmeid, teha järelepärimisi ning küsida kohtunikukandidaadi juhendaja arvamust.
+(1) Kohtunikuks kandideerija isiksuseomaduste sobivust hindab kohtunikueksamikomisjon. Kohtunikueksamikomisjon arvestab kohtunikuks kandideerija isiksuseomaduste hindamisel kohtuniku ülesannete täitmiseks olulisi andmeid ning võib teha järelepärimisi.
+
+(1¹) Isiksuseomaduste hindamise vormid ja kord sätestatakse kohtunikueksamikomisjoni töökorras.
 
 (2) Kohtunikuks kandideerija peab enne kohtunikuks nimetamist läbima julgeolekukontrolli, välja arvatud juhul, kui ta omab kehtivat juurdepääsuluba täiesti salajase taseme riigisaladusele juurdepääsuks või kui ta on kandidaadiks saamise ajal ametikohal, millel on ametikohajärgne õigus juurdepääsuks kõigile riigisaladuse tasemetele.
 

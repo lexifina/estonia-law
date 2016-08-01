@@ -30,6 +30,8 @@
 
 (7⁵) Juhul kui registripidajal ei ole elektroonilist ligipääsu äriregistri kandes isikuandmete parandamise aluseks oleva muudatuse kontrollimiseks vastavast registrist, võib isikuandmeid parandada sellekohase teate ning vastava registri kinnitatud väljavõtte või muu usaldusväärse tõendi alusel. Välisriigis väljaantud dokument peab olema legaliseeritud või kinnitatud tunnistusega (apostilliga), kui välisleping ei sätesta teisiti.
 
+(7⁶) Tehniliste võimaluste olemasolu korral toimub käesoleva paragrahvi lõikes 7² nimetatud kande parandamine automatiseeritult.
+
 (8) Kui äriregistrile esitatakse ebaõigeid andmeid, vastutavad avaldusele alla kirjutanud isikud sellega süüliselt tekitatud kahju eest solidaarselt.
 
 (9) Avalduse esitamiseks õigustatud isik võib avalduse kuni selle kohta kandemääruse tegemiseni tagasi võtta. Avalduse tagasivõtmiseks tuleb registripidajale esitada notariaalselt kinnitatud avaldus, milles näidatakse ära tagasivõtmise põhjus. Avalduse tagasivõtmisel ei tagastata avaldust ega sellega koos esitatud dokumente.

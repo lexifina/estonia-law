@@ -2,7 +2,7 @@
 
 (1) Ametisse sobimatuse tõttu võib kohtuniku ametist vabastada üksnes kolme aasta jooksul ametisse nimetamisest, kui kohtunik on tunnistatud ametisse sobimatuks Riigikohtu üldkogu otsusega.
 
-(2) Kohtu esimees esitab kohtunikueksamikomisjonile üks kord aastas arvamuse kohtus töötava alla kolmeaastase ametistaažiga kohtuniku kohta. Arvamuse esitamise vormi kehtestab kohtunikueksamikomisjon.
+(2) Kohtu esimees esitab kohtunikueksamikomisjonile üks kord aastas arvamuse ja käesoleva seaduse § 73 lõikes 2 nimetatud aruande kohtus töötava alla kolmeaastase ametistaažiga kohtuniku kohta. Arvamuse esitamise vormi kehtestab kohtunikueksamikomisjon.
 
 (3) Kohtuniku ametisse sobivuse hindamisel arvestab Riigikohtu üldkogu distsiplinaarasja algatamiseks õigustatud isiku või organi ettepanekut, kohtunikueksamikomisjoni arvamust ja kohtuniku tööd iseloomustavaid muid andmeid.
 
