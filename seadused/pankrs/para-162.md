@@ -32,4 +32,4 @@
 
 (3) Haldur peab lõpparuandes märkima, kas maksejõuetuse tekkimise põhjuseks on kuriteo tunnustega tegu, raske juhtimisviga või muu asjaolu, samuti, kas haldur on esitanud avalduse kriminaalmenetluse alustamiseks.
 
-(4) Kui juriidilisest isikust võlgnik likvideeritakse, lisatakse lõpparuandele lõppbilanss. Haldur edastab võlgniku elu- või asukohajärgsele kohtu registriosakonnale viivitamatult kohtu kinnitatud lõpparuande ja koos sellega esitatud lõppbilansi.
+(4) Kui juriidilisest isikust võlgnik likvideeritakse, lisatakse lõpparuandele lõppbilanss. Haldur edastab Tartu Maakohtu registriosakonnale viivitamata kohtu kinnitatud lõpparuande ja koos sellega esitatud lõppbilansi.

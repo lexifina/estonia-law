@@ -12,6 +12,6 @@
 
 (5) Võlausaldajate üldkoosolek võib pankrotitoimkonna liikme vabastada. Võlausaldaja taotlusel või kohtu algatusel võib kohus vabastada pankrotitoimkonna liikme, kes ei tohi olla pankrotitoimkonna liige või kes on oma kohustusi rikkunud. Kohus võib pankrotitoimkonna liikme tema taotlusel vabastada, kui üldkoosolek on keeldunud oma vabastamist taotlenud pankrotitoimkonna liikme vabastamisest.
 
-(6) Haldur edastab äriregistrisse või mittetulundusühingute ja sihtasutuste registrisse kantud võlgniku asu- või elukoha järgsele kohtu registriosakonnale viivitamatult pankrotitoimkonna liikmete nimekirja ning selle muudatused.
+(6) Haldur edastab Tartu Maakohtu registriosakonnale viivitamata pankrotitoimkonna liikmete nimekirja ja selle muudatused.
 
 (7) Võlausaldajate üldkoosoleku otsusel võib jätta pankrotitoimkonna moodustamata. Pankrotitoimkonna ülesandeid täidab sel juhul võlausaldajate üldkoosolek.
