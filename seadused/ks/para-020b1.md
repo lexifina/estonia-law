@@ -1,6 +1,6 @@
 # § 20¹. Kohtumaja juht
 
-(1) Halduskohtu esimees nimetab kohtumajas teenistuses olevate kohtunike seast viieks aastaks kohtumaja juhi, kuulanud ära kohtumajas teenistuses olevate kohtunike arvamuse. Kohtumaja juhti ei nimetata kohtumajas, kus asub kohtu esimehe alaline teenistuskoht.
+(1) Halduskohtu esimees nimetab kohtumajas teenistuses olevate kohtunike seast seitsmeks aastaks kohtumaja juhi, kuulanud ära kohtumajas teenistuses olevate kohtunike arvamuse. Kohtumaja juhti ei nimetata kohtumajas, kus asub kohtu esimehe alaline teenistuskoht.
 
 (2) Kohtumaja juht korraldab kohtumaja ning halduskohtu esimehe vahelist suhtlemist ning täidab muid seadusest ja kohtu kodukorrast tulenevaid ülesandeid.
 

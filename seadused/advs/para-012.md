@@ -12,7 +12,7 @@ Juhatus:
 
 - 5) nimetab kutsesobivuskomisjoni advokaatidest liikmed ja nende asendusliikmed;
 
-- 6) otsustab kutsesobivuskomisjoni otsuse alusel advokatuuri vastuvõtmise ja vandeadvokaadi kutsenimetuse andmise;
+- 6) otsustab advokatuuri vastuvõtmise ja vandeadvokaadi kutsenimetuse andmise;
 
 - 7) otsustab advokatuuri assotsieerunud liikmena tegutsemiseks õiguse andmise;
 

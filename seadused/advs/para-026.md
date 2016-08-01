@@ -14,8 +14,10 @@
 
 - 2) olnud vandeadvokaat ja astub advokatuuri viie aasta jooksul pärast seda, kui ta on olnud advokatuurist käesoleva seaduse § 36 lõike 1 punktis 1 või 4 sätestatud alusel välja arvatud;
 
-- 3) olnud vähemalt kolm aastat kohtunik, notar või prokurör ja astub advokatuuri viie aasta jooksul pärast kohtuniku, notari või prokurörina tegutsemise lõpetamist.
+- 3) olnud vähemalt kolm aastat notar või abiprokurör ja astub advokatuuri viie aasta jooksul pärast notari või prokurörina tegutsemise lõpetamist.
 
-(3¹) Vandeadvokaadina võib advokatuuri liikmeks võtta isiku, kes on vähemalt kolm aastat tegutsenud riigikohtunikuna, kohtunikuna Euroopa Kohtus, Euroopa Inimõiguste Kohtus või Euroopa Liidu Üldkohtus või õiguskantslerina.
+(3¹) Vandeadvokaadina võib advokatuuri liikmeks võtta isiku, kes on vähemalt kolm aastat tegutsenud kohtunikuna, kohtunikuna Euroopa Kohtus, Euroopa Inimõiguste Kohtus või Euroopa Liidu Üldkohtus, õiguskantslerina või prokurörina, välja arvatud abiprokurörina.
+
+(3²) Käesoleva paragrahvi lõikes 3¹ nimetatud alusel isiku advokatuuri vastuvõtmiseks viib juhatus isikuga läbi vestluse, mille eesmärk on hinnata isiku vastavust käesoleva seaduse § 23 lõike 1 punkti 5 nõuetele. Juhatus otsustab isiku vastuvõtmise vestluse tulemuste alusel.
 
 (4) Vandeadvokaat peab olema vähemalt 24-aastane.

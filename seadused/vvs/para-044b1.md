@@ -16,6 +16,6 @@
 
 (8) Igas ministeeriumis ja maavalitsuses ning Riigikantseleis kogutakse andmeid riigi esindamise kohta kohtus vastavalt ministeeriumi valitsemisala, maavanema pädevuse ja Riigikantselei pädevuse piires.
 
-(9) Andmete loetelu riigi esindamise kohta kohtus tsiviil-, haldus- ja kriminaalasjades ning andmete Justiitsministeeriumisse edastamise korra kehtestab Vabariigi Valitsus.
+(9) [Kehtetu]
 
-(10) Valdkonna eest vastutav minister esitab analüüsi riigi esindamisest kohtus Vabariigi Valitsusele arutamiseks iga aasta 1. juuniks.
+(10) [Kehtetu]

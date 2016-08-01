@@ -4,7 +4,7 @@
 
 (2) [Kehtetu]
 
-(3) Elektrooniliselt peetava äriregistri ärakirja asendab väljatrükk, mille õigsuse kinnitab registripidaja isiku soovil. Isikule antav väljatrükk sisaldab kehtetuid andmeid vaid siis, kui seda on taotletud.
+(3) Elektrooniliselt peetava äriregistri ärakirja asendab väljatrükk, mille õigsuse kinnitab selleks pädev kohtuametnik isiku soovil. Isikule antav väljatrükk sisaldab kehtetuid andmeid vaid siis, kui seda on taotletud.
 
 (4) Valdkonna eest vastutav minister võib oma määrusega kehtestada:
 

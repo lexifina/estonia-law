@@ -4,6 +4,8 @@
 
 (1¹) Kohtu esimees võib käskkirjaga vähendada enda töökoormust õigusemõistmisel esimehe ülesannete täitmiseks vajalikus määras.
 
+(1²) Esimese astme kohtuniku ametisse asumisel on tema töökoormus õigusemõistmisel esimesel kuuel kuul 90%.
+
 (2) Töö tuleb kohtunike vahel jaotada, lähtudes järgmistest põhimõtetest:
 
 - 1) tööjaotusplaani järgi tuleb kohtunike vahel jaotada kõik kohtusse läbivaatamiseks saabuvad asjad;

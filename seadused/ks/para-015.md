@@ -2,7 +2,7 @@
 
 (1) Tartu Maakohtus on kinnistusosakond. Kinnistusosakonnal on piirkondlikud talitused.
 
-(2) Kinnistusosakonnas peetakse kinnistusraamatut ja abieluvararegistrit.
+(2) Kinnistusosakonnas peetakse kinnistusraamatut, laevakinnistusraamatut ja abieluvararegistrit.
 
 (3) [Kehtetu]
 
