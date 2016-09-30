@@ -1,6 +1,6 @@
 # § 139. Määruse jõustumine
 
-(1) [Käesolevast tekstist välja jäetud]
+(1) [Käesolevast tekstist välja jäetud.]
 
 (2) Paragrahvi 8 lõike 1 punktid 4, 5, 7, 8 ja 11 jõustuvad 1. jaanuaril 2009. a, välja arvatud teabe osas, mis oli riigisaladuseks enne 1. jaanuari 2008. a.
 
