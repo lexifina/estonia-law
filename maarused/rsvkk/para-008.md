@@ -64,6 +64,12 @@
 
 - 31) operatiivraadioside detailset ülesehitust või turbemeetodeid käsitlev teave kogumis, välja arvatud võrgu ülesehituse koondnumbrid. See teave salastatakse piiratud tasemel 20 aastaks.
 
+(1¹) Riigikaitseseaduse tähenduses riigikaitseobjektide, välja arvatud käesoleva paragrahvi lõikes 1 nimetatud asutuste valduses olevate riigikaitseobjektide ja avaliku korra tagamiseks oluliste riigikaitseobjektide valve- ja häiresüsteeme ning kaitsemeetmeid käsitleva teabe osas on riigisaladuseks:
+
+- 1) avaliku võimu organi kasutuses oleva või elutähtsa teenuse osutamisega või sisejulgeoleku tagamisega seotud riigikaitseobjekti riskianalüüsis ja turvaplaanis riigikaitseobjekti elektroonilist läbipääsu- või valvesüsteemi ning riigikaitseobjekti füüsilise kaitse miinimummeetmeid ja lisaturvameetmeid käsitlev koondteave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel 10 aastaks;
+
+- 2) riigikaitseobjekti, selle täpset paiknemist ning seoseid teiste riigikaitseobjektidega käsitlev teave, mis ohustab kaitsemeetmete rakendamist, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel 20 aastaks.
+
 (2) Riigisaladuse ja salastatud välisteabe töötlussüsteeme käsitleva teabe osas on riigisaladuseks:
 
 - 1) valdkonna eest vastutava ministri määrusega kehtestatavad krüptomaterjalide ning nende töötlemise ja kaitse nõuded. See teave salastatakse piiratud tasemel 30 aastaks;
