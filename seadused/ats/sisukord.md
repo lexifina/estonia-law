@@ -36,6 +36,8 @@
 
 - 1. jagu Üleminekusätted
 
+- 1¹. jagu Eesti Euroopa Liidu Nõukogu eesistumisega seotud teenistusülesandeid täitvale ametnikule kohaldatavad erisused
+
 - 2. jagu Seaduste muutmine ja kehtetuks tunnistamine
 
 - 3. jagu Seaduse jõustumine
