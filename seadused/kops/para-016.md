@@ -8,7 +8,7 @@
 
 (3) Vähemalt 18-aastane isik võib esitada valikuavalduse isiklikult otse registripidajale, kui:
 
-- 1) valikuavalduse esitajale on digitaalallkirja seaduse kohaselt väljaantud sertifikaat digitaalallkirja andmiseks ning valikuavaldus esitatakse digitaalallkirjaga või
+- 1) valikuavalduse esitajale on e-identimise ja e-tehingute usaldusteenuste seaduse nõuete kohaselt välja antud sertifikaat digitaalallkirja andmiseks ning valikuavaldus esitatakse digitaalallkirjaga või
 
 - 2) valikuavalduse esitaja isikusamasus tuvastatakse registripidaja ja kontohalduri vahelise kokkuleppe kohaselt vastavate organisatsiooniliste ning riist- ja tarkvaraliste vahenditega ning valikuavaldus esitatakse kirjalikku taasesitamist ja isiku identifitseerimist võimaldaval kujul.
 

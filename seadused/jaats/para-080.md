@@ -16,7 +16,7 @@
 
 (5) Jäätmeluba vormistatakse kahes eksemplaris, millest üks jääb loa andjale ja teine taotlejale.
 
-(6) Jäätmeloa võib vormistada taotleja soovil ka digitaaldokumendina, allkirjastades selle digitaalallkirja seaduses sätestatud korras.
+(6) Jäätmeloa võib vormistada taotleja soovil ka digitaaldokumendina, allkirjastades selle e-identimise ja e-tehingute usaldusteenuste seaduses sätestatud korras.
 
 (7) Jäätmeloa andmise teade avaldatakse ametlikus väljaandes Ametlikud Teadaanded. Jäätmeloa andmise teates sisalduvad alljärgnevad andmed:
 

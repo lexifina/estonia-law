@@ -6,6 +6,6 @@
 
 (3) Pärast hääletaja isiku tuvastamist käesoleva paragrahvi lõikes 2 sätestatud korras kuvatakse hääletajale hääletamissedelil olev tekst.
 
-(4) Hääletaja märgistab vastuse „jah” või „ei” ning kinnitab hääletamist digitaalallkirja seaduse nõuete kohase digitaalallkirjaga.
+(4) Hääletaja märgistab vastuse „jah” või „ei” ning kinnitab hääletamist e-identimise ja e-tehingute usaldusteenuste seaduse nõuete kohase digitaalallkirjaga.
 
 (5) Hääletaja saab pärast hääletamise kinnitamist teate hääle vastuvõtmise kohta.

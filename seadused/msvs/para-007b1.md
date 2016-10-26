@@ -6,6 +6,6 @@
 
 (3) Pöördumisele lisatakse elektrooniline nimekiri toetusallkirja andnud isikutest, märkides isiku nime ja isikukoodi.
 
-(4) Paberil kogutud toetusallkirjale lisatakse allkirja andnud isiku nimi ja isikukood. Elektrooniliste toetusallkirjade kogumisele kohaldatakse digitaalallkirja seadust.
+(4) Paberil kogutud toetusallkirjale lisatakse allkirja andnud isiku nimi ja isikukood. Elektrooniliste toetusallkirjade kogumisele kohaldatakse e-identimise ja e-tehingute usaldusteenuste seaduses digitaalallkirjale sätestatud nõudeid.
 
 (5) Samasisulise pöördumise võib esitada üks kord kahe aasta jooksul.

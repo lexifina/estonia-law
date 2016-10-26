@@ -1,6 +1,6 @@
 # § 28. Otsuse vastuvõtmine koosolekut kokku kutsumata
 
-(1) Juhatusel on õigus vastu võtta otsuseid juhatuse koosolekut kokku kutsumata, kui sellega on nõus kõik juhatuse liikmed ja igal juhatuse liikmel on digitaalallkirja seaduse kohaselt väljaantud sertifikaat digitaalallkirja andmiseks.
+(1) Juhatusel on õigus vastu võtta otsuseid juhatuse koosolekut kokku kutsumata, kui sellega on nõus kõik juhatuse liikmed ning igal juhatuse liikmel on e-identimise ja e-tehingute usaldusteenuste seaduse nõuete kohaselt välja antud sertifikaat digitaalallkirja andmiseks.
 
 (2) Juhatuse otsuse vastuvõtmisel käesoleva paragrahvi lõikes 1 sätestatud viisil kasutatakse kõikide ettepanekute, seisukohtade ja otsuste kinnitamisel digitaalallkirja.
 
