@@ -168,6 +168,8 @@
 
     - 5. jaotis Digitaalallkirja seaduse alusel tehtavad toimingud
 
+    - 5¹. jaotis E-identimise ja e-tehingute usaldusteenuste seaduse alusel tehtavad toimingud
+
     - 6. jaotis Raudteeseaduse alusel tehtavad toimingud
 
     - 7. jaotis Ehitusseadustiku alusel tehtavad toimingud

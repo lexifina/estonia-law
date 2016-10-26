@@ -1,6 +1,6 @@
 # § 77. Jäätmeloa taotlemine
 
-(1) Jäätmeloa taotlus esitatakse loa andjale paberil või digitaaldokumendina, mis allkirjastatakse digitaalallkirja seaduses sätestatud korras.
+(1) Jäätmeloa taotlus esitatakse loa andjale paberil või digitaaldokumendina, mis allkirjastatakse e-identimise ja e-tehingute usaldusteenuste seaduses sätestatud korras.
 
 (2) Jäätmeloa taotluse koopia esitab loa andja pärast taotluse nõuetele vastavuse kindlakstegemist arvamuse saamiseks taotleja tegevuskohajärgsele linna- või vallavalitsusele või, kui taotlejal puudub püsiv tegevuskoht, siis taotleja asukohajärgsele linna- või vallavalitsusele.
 
