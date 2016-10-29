@@ -4,9 +4,9 @@
 
 (2) Füüsiline isik esitab juurdepääsuloa kehtivuse pikendamise lisas 2 toodud taotluse vormil.
 
-(3) Füüsiline isik täidab juurdepääsuloa taotlemisel juurdepääsuloa taotleja ankeedi (lisa 3).
+(3) Füüsiline isik täidab juurdepääsuloa taotlemisel või juurdepääsuloa kehtivuse pikendamise taotlemisel juurdepääsuloa taotleja ja pikendaja ankeedi (lisa 3).
 
-(4) Füüsiline isik täidab juurdepääsuloa kehtivuse pikendamise taotlemisel juurdepääsuloa pikendaja ankeedi (lisa 4).
+(4) [Kehtetu]
 
 (5) Füüsiline isik täidab juurdepääsuloa ja selle kehtivuse pikendamise taotlemisel ankeedi lisana nõusoleku vormi (lisa 5).
 

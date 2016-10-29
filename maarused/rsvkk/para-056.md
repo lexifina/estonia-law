@@ -7,3 +7,5 @@
 (3) Juhul kui teabekandja sisaldab mitme avaldaja salastatud välisteavet, tehakse lõikes 2 sätestatud märge iga teabeavaldaja kohta eraldi.
 
 (4) Eri avaldajate teavet võib märgistada tekstilõikude ja illustratsioonide kaupa, tehes avaldaja salastatuse taseme märke lõigu esimese rea algusesse ja viimase rea lõppu või illustratsiooni ette ja järele. Avaldaja ja salastatuse taseme märge kirjutatakse suurtähtedega paksus kirjas nurk- või looksulgudes.
+
+(5) Riigi julgeoleku volitatud esindaja kirjalikul nõusolekul võib elektroonilise teabe jätta lõigetes 1–3 sätestatud nõuete kohaselt märgistamata, kui teave on märgistatud § 70 lõikes 1 sätestatud korras.

@@ -4,4 +4,4 @@
 
 (2) Registrikanne ise ei tohi võimaluse korral sisaldada salastatud teavet.
 
-(3) Töötlev üksus peab tagama registriandmete säilimise.
+(3) Töötlev üksus peab tagama registriandmete alalise säilimise.

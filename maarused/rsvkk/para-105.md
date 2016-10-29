@@ -2,15 +2,17 @@
 
 (1) Käesolevas osas sätestatakse elektroonilise teabeturbe nõuded salastatud teabe kaitseks selle elektroonilisel töötlemisel.
 
-(2) Salastatud teavet võib elektrooniliselt töödelda salastatud teabe töötlussüsteemis, mis vastab elektroonilise teabeturbe nõuetele ning millel on Teabeameti antud kehtiv vastavussertifikaat või ajutine kasutusluba.
+(2) [Kehtetu]
 
-(3) Salastatud teavet on lubatud töödelda ainult sisemises turvakeskkonnas paiknevate arvutite ja kohtvõrkude abil.
+(3) Salastatud teavet on lubatud elektrooniliselt töödelda ainult sisemises turvakeskkonnas paiknevate arvutite ja kohtvõrkude abil, välja arvatud 8. jaos sätestatud tingimustel ja korras.
 
-(4) Arvuti, milles töötlemiseks lubatud kõrgeim salastatud teabe tase on piiratud, võib viia väljapoole sisemist turvakeskkonda, kui:
+(3¹) Loa piiratud tasemel salastatud teabe elektrooniliseks töötlemiseks avalikus ruumis annab Teabeamet töötlussüsteemi akrediteerimise käigus.
+
+(4) Töötlusseadme, milles töötlemiseks lubatud kõrgeim teabe salastatuse tase on piiratud, võib viia väljapoole sisemist turvakeskkonda, kui:
 
 - 1) salastatud teave on krüpteeritud nõuetele vastavate krüptovahenditega;
 
-- 2) arvutil ei ole märgistust, mis viitaks töödeldava salastatud teabe salastatuse tasemele.
+- 2) töötlusseadmel ei ole märgistust, mis viitaks töödeldava salastatud teabe salastatuse tasemele.
 
 (5) Elektroonilise teabeturbe tagamisel salastatud välisteabe kaitseks võetakse täiendavalt arvesse salastatud välisteabe avaldaja poolt ettenähtud nõudeid.
 

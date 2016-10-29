@@ -2,31 +2,33 @@
 
 (1) Sõjalise riigikaitse ettevalmistamist, juhtimist ja tegevust käsitleva teabe osas on riigisaladuseks:
 
-- 1) Kaitseväe reservüksuse ja sõjaaja üksuse koosseisu ja varustuse koondandmeid kajastav teave. See teave salastatakse piiratud tasemel 10 aastaks või kuni mobilisatsiooni väljakuulutamiseni;
+- 1) Kaitseväe sõjaaja üksuste koosseisu kuuluvate struktuuriüksuste ja reservüksuste (välja arvatud grupi, Kaitseväe Ühendatud Õppeasutuste ja NATO küberkaitsekoostöö keskuse Eesti kontingendi) tüüpkoosseisutabelid ning Kaitseväe sõjaaja üksuste koosseisu kuuluvate struktuuriüksuste ja reservüksuste tüüpvarustustabelid. See teave salastatakse piiratud tasemel 10 aastaks või kuni sõjaseisukorra ajal mobilisatsiooni väljakuulutamiseni;
 
-- 1¹) Kaitseväe väeüksuste tüüpsuurusi käsitlev teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
+- 1¹) [Kehtetu]
 
 - 2) [Kehtetu]
 
-- 3) Kaitseväe kaitsetegevuse riigi ulatuses operatiivplaneerimist kajastav teave. See teave salastatakse salajasel tasemel 50 aastaks;
+- 3) Kaitseväe sõjalise riigikaitse riigi ulatuses operatiivplaneerimist ja operatiivjuhtimist kajastav teave. See teave salastatakse salajasel tasemel 50 aastaks;
 
-- 4) Kaitseväe kaitsetegevuse operatiivplaneerimist kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
+- 3¹) Kaitseväe sõjalise riigikaitse riigi territoriaalsel jaotusel põhinevat operatiivplaneerimist ja operatiivjuhtimist kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
-- 5) Kaitseväe kaitsetegevuse operatiivplaneerimist sõjaaja üksuse ulatuses kajastav teave. See teave salastatakse piiratud tasemel 30 aastaks;
+- 4) Kaitseväe väeliigi, väejuhatuse, brigaadi ja Kaitseväe korralduse seaduse § 37 lõike 1 punktides 1, 2 ja 5 ning lõikes 2 nimetatud viisil teavet koguva kaitseväeluure ülesannet või erioperatsioonide korraldamise ülesannet täitva üksuse operatiivplaneerimist ja operatiivjuhtimist kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
-- 6) Kaitseväe tegevuskava erakorralise seisukorra ajal. See teave salastatakse salajasel tasemel 20 aastaks. Salastatus kustub teabe avalikul kasutamisel erakorralise seisukorra ajal;
+- 5) Kaitseväe struktuuriüksuse ja reservüksuse operatiivplaneerimist ja operatiivjuhtimist kajastav teave, mida ei salastata punktide 3–4 alusel. See teave salastatakse piiratud tasemel 30 aastaks;
 
-- 7) Kaitseväe tegevuskava kõrgendatud valmisoleku, tõrjevalmisoleku ning täieliku valmisoleku puhul riigi ulatuses. See teave salastatakse salajasel tasemel 50 aastaks;
+- 6) [Kehtetu]
 
-- 8) Kaitseväe tegevuskava kõrgendatud valmisoleku, tõrjevalmisoleku ja täieliku valmisoleku korral. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
+- 7) [Kehtetu]
 
-- 9) Kaitseväe tegevuskava kõrgendatud valmisoleku, tõrjevalmisoleku ning täieliku valmisoleku korral sõjaaja üksuses. See teave salastatakse piiratud tasemel 30 aastaks;
+- 8) [Kehtetu]
 
-- 10) Kaitseväe sõjalisel operatsioonil osalemist, selle juhtimist ja läbiviimist kajastav, üksuste kaitseks vajalik teave. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 9) [Kehtetu]
 
-- 11) teave Kaitseväe sõjaaja struktuuri ja juhtimissüsteemi kohta. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks;
+- 10) Kaitseväe sõjalisel operatsioonil osalemist kajastav teave, mille avalikuks tulek võib ohustada operatsiooni korraldamist või kahjustada osaleva üksuse julgeolekut. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks sõjalise operatsiooni lõppemisest arvates;
 
-- 12) Kaitseväe sõjaaja info- ja sidesüsteemide ning nende kaitsevahendite ülesehitust kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 25 aastaks;
+- 11) Kaitseväe sõjaaja üksuste ja reservüksuste tervikstruktuur, nende koguarv ja nende koosseisus olevate ametikohtade arv. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks;
+
+- 12) [Kehtetu]
 
 - 13) teave sõjaaja raadiosageduste kohta. See teave salastatakse salajasel tasemel 50 aastaks;
 
@@ -34,15 +36,33 @@
 
 - 15) Kaitseväe sõjalaevade magnet- ja akustiliste väljade mõõtmise tulemused. See teave salastatakse salajasel tasemel 10 aastaks;
 
-- 16) sadamate sõjalise kaitse kava. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks;
+- 16) [Kehtetu]
 
-- 17) Kaitseväe relvastatud jõu kasutamise reeglid. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 17) Kaitseväe jõu kasutamise kord, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-- 18) Kaitseväe kaitsetegevuse operatiivjuhtimist kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks.
+- 18) [Kehtetu]
 
-(2) Mobilisatsiooni ettevalmistamist ja läbiviimist käsitleva teabe osas on riigisaladuseks mobilisatsiooni riiklikusse keskregistrisse kantud andmed kogumis. See teave salastatakse salajasel tasemel 30 aastaks.
+- 19) Kaitseväe erioperatsioonide korraldamise ülesannet täitva struktuuriüksuse ja allüksuse struktuuri ja koosseisu (välja arvatud struktuuriüksuste ülemate ametikohad), ülesandeid ja teenistujate tööülesandeid, ametikohtade komplekteerimist ja täituvust, eelarve kulude liigendust, eelarve täitmise aruandlust, eelarve planeerimist ja investeeringuid kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 25 aastaks;
 
-(3) Mobilisatsioonivaru käsitleva teabe osas on riigisaladuseks teave mobilisatsioonivaru üldkoguste kohta. See teave salastatakse salajasel tasemel 10 aastaks.
+- 20) teave Kaitseväe erioperatsioone korraldava struktuuriüksuse ülesande täitmisel kasutatavate meetodite ja vahendite kohta, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 25 aastaks.
+
+(2) Mobilisatsiooni ettevalmistamist ja läbiviimist käsitleva teabe osas on riigisaladuseks:
+
+- 1) mobilisatsiooniregistrisse kantud andmed kogumis. See teave salastatakse salajasel tasemel 30 aastaks;
+
+- 2) Kaitseväe sõjaaja üksuste koosseisu kuuluvate struktuuriüksuste täidetud ametikohtade andmed kogumis. See teave salastatakse salajasel tasemel 30 aastaks;
+
+- 3) Kaitseväe sõjaaja üksuste koosseisu kuuluva ühe struktuuriüksuse või reservüksuse täidetud ametikohtade andmed kogumis. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks;
+
+- 4) Kaitseväe sõjaaja üksuste koosseisu kuuluvate struktuuriüksuste olemasoleva varustuse andmed kogumis. See teave salastatakse salajasel tasemel 30 aastaks;
+
+- 5) Kaitseväe sõjaaja üksuste koosseisu kuuluva ühe struktuuriüksuse või reservüksuse olemasoleva varustuse andmed kogumis. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks;
+
+- 6) Kaitseväe sõjaaja üksuste koosseisu kuuluvate struktuuriüksuste lahinguvalmidust kajastavad andmed. See teave salastatakse salajasel tasemel 30 aastaks;
+
+- 7) Kaitseväe sõjaaja üksuste koosseisu kuuluva ühe struktuuriüksuse või reservüksuse lahinguvalmidust kajastavad andmed. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks.
+
+(3) Mobilisatsiooni korraldamiseks vajalikku varu käsitleva teabe osas on riigisaladuseks teave mobilisatsiooni korraldamiseks vajaliku varu ja vahendite üldkoguste kohta. See teave salastatakse salajasel tasemel 10 aastaks.
 
 (4) Kaitseväe ja Kaitseliidu sõjaväerelvi ja lahingumoona käsitleva teabe osas on riigisaladuseks:
 
@@ -50,7 +70,7 @@
 
 - 2) [Kehtetu]
 
-- 3) mereväe relvasüsteemide taktikalised andmed, välja arvatud rannakaitse relvasüsteemide taktikalised andmed. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks.
+- 3) mereväe relvasüsteemide taktikalised andmed, välja arvatud mereväebaasi relvasüsteemide taktikalised andmed. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks.
 
 (5) Kaitseväe radariteabe ja seiresüsteemidelt kogutud teabe osas on riigisaladuseks:
 
@@ -66,11 +86,11 @@
 
 - 6) radari kasutatavad töörežiimid, filtreeritud alad ja sihtmärgi kriteeriumid. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-- 7) radari tegevusseisund ja hooldusajad rahuajal. See teave salastatakse piiratud tasemel üheks aastaks;
+- 7) radari tegevusseisund ja hooldusajad üldise kaitsevalmiduse ajal. See teave salastatakse piiratud tasemel üheks aastaks;
 
-- 8) radari tegevusseisund ja hooldusajad sõjaajal. See teave salastatakse salajasel tasemel üheks aastaks;
+- 8) radari tegevusseisund ja hooldusajad kõrgendatud kaitsevalmiduse, sõjaseisukorra, erakorralise seisukorra ja mobilisatsiooni ajal. See teave salastatakse salajasel tasemel üheks aastaks;
 
-- 9) radarite asukoht täpsusega üle ühe sekundi. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 9) radari ja seiresüsteemi kõrgendatud kaitsevalmiduse, sõjaseisukorra, erakorralise seisukorra ja mobilisatsiooni ajaks planeeritud asukoht täpsusega üle ühe sekundi. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
 - 10) teave õhukaitsesüsteemi koodnimetuse kohta. See teave salastatakse piiratud tasemel 10 aastaks;
 
@@ -82,9 +102,9 @@
 
 - 14) teave õhukaitsesüsteemi paiknemise kohta täpsusega üle ühe sekundi ning vastutus- ja jälgimisala kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
-- 15) teave õhukaitsesüsteemi tegevusseisundi kohta rahuajal. See teave salastatakse piiratud tasemel üheks aastaks;
+- 15) teave õhukaitsesüsteemi tegevusseisundi kohta üldise kaitsevalmiduse ajal. See teave salastatakse piiratud tasemel üheks aastaks;
 
-- 16) teave õhukaitsesüsteemi tegevusseisundi kohta sõjaajal. See teave salastatakse salajasel tasemel üheks aastaks;
+- 16) teave õhukaitsesüsteemi tegevusseisundi kohta kõrgendatud kaitsevalmiduse, sõjaseisukorra, erakorralise seisukorra ja mobilisatsiooni ajal. See teave salastatakse salajasel tasemel üheks aastaks;
 
 - 17) mereseirevahenditega kogutud ja analüüsitud teave. See teave salastatakse salajasel tasemel 10 aastaks;
 
@@ -102,9 +122,13 @@
 
 - 3) varjatud jälgimise teel kogutud teave või selle põhjal sünteesitud teave. See teave salastatakse salajasel tasemel 30 aastaks;
 
-- 4) käesoleva lõike punktis 3 nimetatud teave, kui selle avaldamisega kaasneks oht inimese elule või tervisele. See teave salastatakse täiesti salajasel tasemel 50 aastaks;
+- 3¹) inimluure kaudu kogutud teave või selle põhjal sünteesitud teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 50 aastaks;
 
-- 5) teave, mis kajastab riigikaitselisi ja sõjalisi ohuallikaid. See teave salastatakse konfidentsiaalsel tasemel 15 aastaks;
+- 3²) julgeolekuluure teave või selle põhjal sünteesitud teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 50 aastaks;
+
+- 4) punktides 3–3² nimetatud teave, kui selle avaldamisega kaasneks oht inimese elule või tervisele. See teave salastatakse täiesti salajasel tasemel 50 aastaks;
+
+- 5) teave, mis kajastab riigi julgeolekut ähvardava ohu allikaid. See teave salastatakse konfidentsiaalsel tasemel 15 aastaks;
 
 - 6) teave, mis kajastab välisriike, rahvusvahelisi organisatsioone, välismaiseid sõjalisi tegureid ja tegevust. See teave salastatakse piiratud tasemel 15 aastaks;
 
@@ -112,7 +136,7 @@
 
 - 8) kaitseväeluuret teostava Kaitseväe struktuuriüksuse poolt julgeolekuasutuste korraldatud luure- ja vastuluureoperatsioonide käigus kogutud teave või selle alusel sünteesitud teave. See teave salastatakse salajasel tasemel 30 aastaks;
 
-- 9) välisriigi, rahvusvahelise organisatsiooni, rahvusvahelise kokkuleppega loodud institutsiooni või julgeolekuasutuste teave, mille lähteandmed on salastatud kõrgemal tasemel või pikemaks ajaks, kui on sätestatud käesoleva lõike punktides 5 ja 6, salastatakse lähteandmete kõrgeimat taset ja pikimat tähtaega sätestava riigisaladuse alaliigi alusel;
+- 9) välisriigi, rahvusvahelise organisatsiooni, rahvusvahelise kokkuleppega loodud institutsiooni või julgeolekuasutuste teave, mille lähteandmed on salastatud kõrgemal tasemel või pikemaks ajaks, kui on sätestatud punktides 5 ja 6. See teave salastatakse lähteandmete salastatuse kõrgeimat taset ja pikimat salastamise tähtaega sätestava riigisaladuse alaliigi alusel;
 
 - 10) piltluure kaudu kogutud teave või selle põhjal sünteesitud teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel 15 aastaks.
 
@@ -130,7 +154,7 @@
 
 (10) «Kaitseväe korralduse seaduse» § 37 lõike 1 punktides 1 ja 2 ning lõikes 2 nimetatud viisil teavet koguva kaitseväeluuret teostava Kaitseväe struktuuriüksusepoolt teabe kogumist kajastava teabe, kaasa arvatud kogumiseks kasutatavate meetodite, vahendite ja jälgitavaid objekte käsitleva teabe osas on riigisaladuseks:
 
-- 1) struktuuriüksuse poolt teabe varjatud kogumisel kasutatavad meetodid ja vahendid ning neid kajastav teave. See teave salastatakse salajasel tasemel 50 aastaks;
+- 1) struktuuriüksuse poolt teabe varjatud kogumisel kasutatavad meetodid, taktika ja vahendid ning neid kajastav teave. See teave salastatakse salajasel tasemel 50 aastaks;
 
 - 2) signaalluure ja muude tehniliste luurevahendite võimeid käsitlev teave. See teave salastatakse salajasel tasemel 50 aastaks;
 
@@ -138,9 +162,9 @@
 
 - 4) teabe kogumise alustamiseks ja lõpetamiseks tehtud otsuseid käsitlev teave. See teave salastatakse salajasel tasemel 50 aastaks;
 
-- 5) andmed Kaitseväe poolt Kaitseväe korralduse seaduse alusel salajast koostööd tegema kaasatud isiku kohta. See teave salastatakse salajasel või madalamal tasemel 50 aastaks;
+- 5) andmed Kaitseväe poolt Kaitseväe korralduse seaduse alusel salajast koostööd tegema kaasatud isiku kohta. See teave salastatakse salajasel tasemel 50 aastaks;
 
-- 6) andmed Kaitseväe poolt teeseldud juriidilise isiku või organi kohta, mis võivad paljastada tema seotust Kaitseväega. See teave salastatakse salajasel tasemel 50 aastaks.
+- 6) andmed, millest nähtub Kaitseväe poolt teeseldud juriidilise isiku, tema struktuuriüksuse, organi, äriühingu filiaali või variisiku seotus Kaitseväega. See teave salastatakse salajasel tasemel 50 aastaks.
 
 (11) Kaitseväeluurealast rahvusvahelist koostööd käsitleva teabe osas on riigisaladuseks:
 

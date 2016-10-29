@@ -1,3 +1,3 @@
-# § 102. Akrediteeritud süsteemi kasutamine
+# § 102. Elektrooniline töötlemine
 
-Salastatud teabe edastamine tehnilise sidekanali kaudu on lubatud ainult juhul, kui kasutatakse asjakohasel tasemel teabe edastamiseks akrediteeritud süsteemi.
+Salastatud teavet võib töödelda elektroonilise teabeturbe nõuetele vastavas töötlussüsteemis, millel on asjakohasel tasemel salastatud teabe töötlemiseks Teabeameti poolt antud vastavussertifikaat või ajutine kasutusluba (edaspidi akrediteeritud süsteem) ja töötlemise ajal viibitakse sõltuvalt edastatavast teabest kas administratiiv- või turvaalal, välja arvatud §-s 103 sätestatud juhul.
