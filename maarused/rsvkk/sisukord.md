@@ -58,7 +58,7 @@
 
   - 4. jaotis Salastatud teabekandja edastamine välismaale, välismaal ja välismaalt
 
-- 8. jagu Salastatud teabe edastamine tehnilise sidekanali kaudu
+- 8. jagu Salastatud teabe elektrooniline töötlemine
 
 - 9. jagu Elektrooniline teabeturve
 

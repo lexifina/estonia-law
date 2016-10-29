@@ -4,7 +4,7 @@
 
 (2) Salastatud teabe töötlussüsteem peab võimaldama:
 
-- 1) tuvastada ja registreerida isikud, kes omasid või võisid omada juurdepääsu salastatud teabele ja selle kaitsmist toetavatele süsteemitoimingutele ja -vahenditele;
+- 1) tuvastada ja registreerida isikud, kes omasid või võisid omada juurdepääsu salastatud teabe kaitsmist toetavatele süsteemitoimingutele ja -vahenditele;
 
 - 2) eristada süsteemi kasutajaid salastatud teabele juurdepääsu õiguse põhjal;
 
