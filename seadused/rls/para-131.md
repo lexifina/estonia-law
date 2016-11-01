@@ -1,5 +1,5 @@
-# § 131. Kiirgustegevusloa andmise ja muutmise taotluse läbivaatamine
+# § 131. Kiirgustegevuseks antava keskkonnaloa andmise ja muutmise taotluse läbivaatamine
 
-(1) Kiirgustegevusloa taotluse läbivaatamise eest tasutakse riigilõivu 130 eurot.
+(1) Kiirgustegevuseks antava keskkonnaloa taotluse läbivaatamise eest tasutakse riigilõivu 130 eurot.
 
-(2) Kiirgustegevusloa muutmise taotluse läbivaatamise eest kiirgusseaduse § 24 punktis 1, 4, 5 või 7 sätestatud kiirgustegevuse muutuse puhul, või kui loa andja kohustab kiirgusseaduse § 25 lõike 2 alusel loa omajat esitama uue taotluse kiirgustegevusloa saamiseks, tasutakse riigilõivu 64 eurot.
+(2) Kiirgustegevuseks antava keskkonnaloa muutmise taotluse läbivaatamise eest kiirgusseaduse § 78 lõike 1 punktis 1, 4, 5 või 7 sätestatud kiirgustegevuse muudatuse korral tasutakse riigilõivu 64 eurot.
