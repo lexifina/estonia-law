@@ -101,3 +101,5 @@
 (46) Paragrahvi 40 lõikes 5 nimetatud tööaja määr näidatakse esimest korda 2015. aasta detsembrikuu eest esitatavas deklaratsioonis.
 
 (47) Paragrahvi 13 lõike 3 punkti 1⁵ kohaldatakse tagasiulatuvalt 2015. aasta 1. jaanuarist.
+
+(48) Paragrahvi 50 lõikeid 1³ ja 1⁴ kohaldatakse väljamaksetele, mille aluseks olev dividend või omakapitali väljamakse on saadud alates 2016. aasta 1. novembrist.

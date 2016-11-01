@@ -8,7 +8,7 @@
 
 (4) Maksumaksja on kohustatud kandma §-de 48–53 alusel maksmisele kuuluva tulumaksu Maksu- ja Tolliameti pangakontole hiljemalt maksustamisperioodile järgneva kalendrikuu 10. kuupäevaks.
 
-(5) Kui residendist äriühing või mitteresident Eestis asuva püsiva tegevuskoha kaudu või arvel on saanud mitteresidendist äriühingult § 50 lõikes 1 või 2 nimetatud tulu, mis ei vasta § 50 lõike 1¹ või 2¹ nõuetele, või on saanud välismaal § 50 lõikes 1 või 2 nimetamata tulu, võib ta § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata välismaal sellelt tulult tasutud või kinnipeetud tulumaksu. Maha võib arvata ainult selle osa välisriigi tulumaksust, mille tasumine oli seaduse või välislepingu alusel kohustuslik. Igas riigis tasutud tulumaksu kohta peetakse eraldi arvestust. Paragrahvi 50 lõike 1¹ või 1² või § 53 lõike 4¹ või 4⁷ kohaselt mittemaksustatava väljamakse aluseks olevalt tulult välisriigis tasutud tulumaksu arvesse ei võeta.
+(5) Kui residendist äriühing või mitteresident Eestis asuva püsiva tegevuskoha kaudu või arvel on saanud mitteresidendist äriühingult § 50 lõikes 1 või 2 nimetatud tulu, millele ei kohaldata § 50 lõiget 1¹ või 2¹, või on saanud välismaal § 50 lõikes 1 või 2 nimetamata tulu, võib ta § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata välismaal sellelt tulult tasutud või kinnipeetud tulumaksu. Maha võib arvata ainult selle osa välisriigi tulumaksust, mille tasumine oli seaduse või välislepingu alusel kohustuslik. Igas riigis tasutud tulumaksu kohta peetakse eraldi arvestust. Paragrahvi 50 lõike 1¹ või 1² või § 53 lõike 4¹ või 4⁷ kohaselt mittemaksustatava väljamakse aluseks olevalt tulult välisriigis tasutud tulumaksu arvesse ei võeta.
 
 (5¹) [Kehtetu]
 
