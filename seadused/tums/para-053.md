@@ -14,7 +14,7 @@
 
 - 2) dividend saadi punktis 1 nimetamata välisriigi äriühingult (välja arvatud madala maksumääraga territooriumil asuv äriühing) ja dividendilt on tulumaks kinni peetud või selle aluseks olev kasumiosa on tulumaksuga maksustatud.
 
-(4²) Lõike 4¹ punktis 2 nimetatud juhul võetakse arvesse ainult tulumaks, mille tasumine oli seaduse või välislepingu alusel kohustuslik.
+(4²) Lõike 4¹ punktis 2 nimetatud juhul võetakse arvesse ainult tulumaks, mille tasumine oli seaduse või välislepingu alusel kohustuslik. Lõike 4¹ kohaldamisel lähtutakse § 50 lõigetest 1³ ja 1⁴.
 
 (4³) Kui residendist äriühing kustutatakse äriregistrist ilma likvideerimiseta ning äriühingu majandustegevust jätkatakse Eestis püsiva tegevuskoha kaudu, käsitatakse püsivale tegevuskohale omistatud kasumina lõike 4 tähenduses ka äriregistrist kustutatud äriühingu omakapitali osa, mis ületab omakapitali tehtud rahalisi ja mitterahalisi sissemakseid.
 
