@@ -6,4 +6,4 @@
 
 (3) Sellise teenistuskoha palgaaste, mille nimetuse täiendiks on «pea-», on kahe astme võrra kõrgem ning sellise teenistuskoha palgaaste, mille nimetuse täiendiks on «vanem-», on ühe astme võrra kõrgem §-s 45 sätestatud teenistuskohale vastavast kõrgeimast palgaastmest.
 
-(4) Välisministeeriumi koosseisulised ja koosseisuvälised mittediplomaatilised teenistuskohad, nende nimetused ning teenistuskohale vastava palgaastme määrab valdkonna eest vastutav minister.
+(4) [Kehtetu]

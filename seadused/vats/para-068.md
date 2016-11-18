@@ -36,6 +36,6 @@
 
 (8) Kui kaasasolev perekonnaliige on asukohariigist ajutiselt ära muul põhjusel, jätkatakse teenistujale käesoleva seaduse § 66 lõikes 3 nimetatud protsendimäära ning abikaasale § 67 lõikes 1 nimetatud tasu maksmist 60 kalendripäeva eest lähetusaasta jooksul tingimusel, et välisesinduse asukohariigis viibitakse teenistuja lähetusaasta jooksul vähemalt 183 päeva.
 
-(9) Üks kord lähetusaasta jooksul võib Välisministeeriumi kantsleri või lähetajaministeeriumi kantsleri loal hüvitada osaliselt või täielikult teenistuja ja tema kaasasoleva perekonnaliikme isiklikel põhjustel Eestisse ja tagasi sõidu kulud.
+(9) Üks kord lähetusaasta jooksul võib Välisministeeriumi kantsleri või lähetajaministeeriumi kantsleri või kummagi volitatud isiku loal hüvitada osaliselt või täielikult teenistuja ja tema kaasasoleva perekonnaliikme isiklikel põhjustel Eestisse ja tagasi sõidu kulud.
 
-(10) Kui teenistuja abikaasa või laps ei ole temaga välisesinduses pikaajalises lähetuses kaasas, võib üks kord lähetusaasta jooksul Välisministeeriumi kantsleri või lähetajaministeeriumi kantsleri loal hüvitada abikaasa ning alaealise lapse või põhi- või keskharidust omandava või abi vajava töövõimetu täisealise lapse välisesinduse asukohariiki ja sealt tagasi sõidu kulud.
+(10) Kui teenistuja abikaasa või laps ei ole temaga välisesinduses pikaajalises lähetuses kaasas, võib üks kord lähetusaasta jooksul Välisministeeriumi kantsleri või lähetajaministeeriumi kantsleri või kummagi volitatud isiku loal hüvitada abikaasa ning alaealise lapse või põhi- või keskharidust omandava või abi vajava töövõimetu täisealise lapse välisesinduse asukohariiki ja sealt tagasi sõidu kulud.
