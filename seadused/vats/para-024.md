@@ -1,6 +1,6 @@
 # § 24. Välisteenistusse võtmise tingimused
 
-Välisteenistusse võib võtta isiku:
+(1) Välisteenistusse võib võtta isiku:
 
 - 1) kellel on Eesti kodakondsus;
 
@@ -13,3 +13,5 @@ Välisteenistusse võib võtta isiku:
 - 5) kelle tervis võimaldab töötada välisteenistuses;
 
 - 6) kes on ustav Eesti põhiseaduslikule korrale, kaitseb Eesti iseseisvust ning on oma tegevuses korrektne ja väärikas, hoides kõrgel Eesti rahvusvahelist mainet.
+
+(2) Erialadiplomaadile ei kohaldata käesoleva paragrahvi lõike 1 punktis 3 sätestatud nõuet. Erialadiplomaadiks võib välisteenistusse võtta isiku, kes valdab inglise keelt valdkonna eest vastutava ministri kehtestatud ulatuses.

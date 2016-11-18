@@ -8,4 +8,4 @@
 
 (4) Sellise ametikoha palgaaste, mille nimetuse täiendiks on «vanem-», on ühe astme võrra kõrgem §-des 5 ja 6 sätestatud ametikohale vastavast kõrgeimast palgaastmest.
 
-(5) Välisministeeriumi koosseisulised ja koosseisuvälised diplomaatilised ametikohad, nende nimetused ning ametikohale vastava palgaastme määrab valdkonna eest vastutav minister. Koosseisuväliste diplomaatide puhul kooskõlastatakse nimetatud õigusakt lähetajaministeeriumiga.
+(5) [Kehtetu]

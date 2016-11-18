@@ -1,6 +1,6 @@
 # § 2. Mõisted
 
-Käesolevas seaduses kasutatakse järgmisi mõisteid:
+(1) Käesolevas seaduses kasutatakse järgmisi mõisteid:
 
 - 1) välisteenistus on diplomaadi riigiteenistus diplomaatilisel ametikohal;
 
@@ -33,3 +33,5 @@ Käesolevas seaduses kasutatakse järgmisi mõisteid:
 - 15) kaasasolev perekonnaliige käesoleva seaduse tähenduses on kaasasolev abikaasa või kaasasolev laps;
 
 - 16) välisesinduses töötamine käesoleva seaduse tähenduses on üle kuue kuu kestev lähetus välisesinduses. Välisesinduses töötamiseks loetakse ka alla kuue kuu kestvat lähetust välisesinduses, kui lähetuse plaanitud kestus oli üle kuue kuu, mida lühendati välislähetuse ajal.
+
+(2) Käesolevas seaduses lähetajaministeeriumi ja lähetajaministeeriumi kantsleri kohta sätestatut kohaldatakse vastavalt ka Riigikantseleile ja riigisekretärile ning Riigikogu Kantseleile ja Riigikogu Kantselei direktorile, kui käesolevas seaduses ei ole sätestatud teisiti.

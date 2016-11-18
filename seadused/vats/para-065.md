@@ -14,7 +14,7 @@
 
 - 6) Eestisse puhkusele ja sealt tagasi sõidu kulud üks kord lähetusaastas.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud kulude katmise aluseks on kuludokumendid.
+(2) [Kehtetu]
 
 (3) Kui teenistuja asub välisesindusse tööle või kui ta kutsutakse sealt tagasi, makstakse talle hüvitisena teise riiki tööle asumise eest uue teenistuskoha ühe kuu ametipalk, kui see on suurem tema eelmisest ametipalgast. Kui teenistuja uue teenistuskoha ametipalk on eelmisest väiksem, makstakse talle eelmise teenistuskoha ametipalk.
 

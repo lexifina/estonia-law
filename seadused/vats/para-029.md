@@ -6,6 +6,8 @@
 
 - 2) erialadiplomaadi kirjalik nõusolek.
 
+(1¹) Erialadiplomaadi ametikoht ja selle nimetust kehtestav õigusakt kooskõlastatakse lähetajaministeeriumiga.
+
 (2) Välisesindusse diplomaatilisele ametikohale erialadiplomaadi lähetamiseks esitab lähetajaministeerium Välisministeeriumile taotluse ja teenistujat käsitlevad dokumendid.
 
 (3) Välisesindusse lähetamise otsuse alus on atesteerimiskomisjoni ettepanek.
