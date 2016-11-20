@@ -1,6 +1,6 @@
 # § 37. Keskkonnamõju strateegilise hindamise programmi avalikustamine
 
-(1) Strateegilise planeerimisdokumendi koostamise korraldaja teavitab keskkonnamõju strateegilise hindamise programmi avalikust väljapanekust ja avaliku arutelu toimumisest 14 päeva jooksul programmi saamisest arvates Ametlikes Teadaannetes, ajalehes ja oma veebilehel ning elektrooniliselt, liht- või tähtkirjaga käesoleva seaduse § 36 lõike 2 punktis 5 nimetatud asutusi ja isikuid, valitsusväliseid keskkonnaorganisatsioone ühendavat organisatsiooni ning käesoleva seaduse § 36¹ lõikes 1 nimetatud asutusi.
+(1) Strateegilise planeerimisdokumendi koostamise korraldaja teavitab keskkonnamõju strateegilise hindamise programmi avalikust väljapanekust ja avaliku arutelu toimumisest 14 päeva jooksul programmi saamisest arvates Ametlikes Teadaannetes, ajalehes ja oma veebilehel ning elektrooniliselt, liht- või tähtkirjaga käesoleva seaduse § 36 lõike 2 punktis 6 nimetatud asutusi ja isikuid, valitsusväliseid keskkonnaorganisatsioone ühendavat organisatsiooni ning käesoleva seaduse § 36¹ lõikes 1 nimetatud asutusi.
 
 (2) Keskkonnamõju strateegilise hindamise programmi avalikustamise teade peab sisaldama vähemalt:
 
