@@ -24,6 +24,6 @@
 
 (6) Kui otsustaja tuvastab, et keskkonnamõju hindamise programm ei vasta käesoleva paragrahvi lõike 2 kohaselt kontrollitavatele nõuetele, tuleb arendajal esitada otsustajale täiendatud programm nõuetele vastavuse kontrollimiseks.
 
-(7) Kui arendaja ei ole kuue kuu jooksul keskkonnamõju hindamise algatamisest arvates esitanud otsustajale keskkonnamõju hindamise programmi nõuetele vastavuse kontrollimiseks, jätab otsustaja keskkonnamõju hindamise algatamise aluseks olnud tegevusloa taotluse läbi vaatamata ja tagastab selle arendajale.
+(7) Kui arendaja ei ole 18 kuu jooksul keskkonnamõju hindamise algatamisest arvates esitanud otsustajale keskkonnamõju hindamise programmi nõuetele vastavuse kontrollimiseks, jätab otsustaja keskkonnamõju hindamise algatamise aluseks olnud tegevusloa taotluse läbi vaatamata ja tagastab selle arendajale.
 
 (8) Kui arendaja ei ole kahe aasta jooksul käesoleva paragrahvi lõikes 3 nimetatud otsuse tegemisest arvates esitanud otsustajale käesoleva seaduse §-s 20 nimetatud keskkonnamõju hindamise aruannet avalikuks väljapanekuks, kaotab programm kehtivuse ning keskkonnamõju hindamiseks peab koostama uue programmi.
