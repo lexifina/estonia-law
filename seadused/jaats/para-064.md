@@ -2,9 +2,13 @@
 
 (1) Ohtlike jäätmete saatekiri (edaspidi saatekiri) on dokument, mis sisaldab andmeid käitlemiseks üleantavate ohtlike jäätmete liigi, koostise, koguse ja põhiomaduste ning nende jäätmete tekitaja, käitlemiseks üleandja, vedaja ja vastuvõtja kohta.
 
-(2) Saatekiri koostatakse digitaaldokumendina valdkonna eest vastutava ministri määratud veebipõhises andmebaasis.
+(2) Saatekiri koostatakse digitaaldokumendina ohtlike jäätmete saatekirjade andmekogus.
 
 (2¹) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatut ei kohaldata füüsilise isiku suhtes kodumajapidamises tekkivate ja päästeasutuse suhtes päästetööl kogutud ohtlike jäätmete üleandmisel jäätmekäitlejale.
+
+(2²) Ohtlike jäätmete saatekirjade andmekogu on riigi infosüsteemi kuuluv andmekogu, mille eesmärk on ohtlike jäätmete veoste jälgimine reaalajas käesoleva paragrahvi alusel koostatavate saatekirjade andmete alusel.
+
+(2³) Ohtlike jäätmete saatekirjade andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Saatekirja koostab jäätmeid vedamiseks üleandnud isik, kui ta omab käesoleva seaduse §-s 99 nimetatud ohtlike jäätmete käitluslitsentsi (edaspidi litsents).
 
