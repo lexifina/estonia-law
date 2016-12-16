@@ -18,4 +18,4 @@
 
 (6) Osavusmängu võib korraldada aktsiaselts või osaühing, mille aktsia- või osakapitali suurus on vähemalt 25 000 eurot.
 
-(7) Totot võib korraldada aktsiaselts või osaühing, mille aktsia- või osakapitali suurus on vähemalt 130 000 eurot. Totot, kus sündmus, mille suhtes mängija ennustuse teeb, on hobuste võiduajamise tulemus, võib korraldada ka Vabariigi Valitsuse määratud mittetulundusühing, mille tegevus põhikirja järgi on üksnes hobusekasvatus või hobumajandus ja mille raamatupidamise aastaaruandes esitatud bilansis kajastatud netovara moodustab vähemalt 2/5 varade mahust.
+(7) Totot võib korraldada aktsiaselts või osaühing, mille aktsia- või osakapitali suurus on vähemalt 130 000 eurot. Totot, kus sündmus, mille suhtes mängija ennustuse teeb, on hobuste võiduajamise tulemus, võib korraldada ka Vabariigi Valitsuse määratud mittetulundusühing, mille tegevus põhikirja järgi on üksnes hobusekasvatus või hobumajandus ja mille raamatupidamise aastaaruandes esitatud bilansis kajastatud netovara moodustab vähemalt 2/5 varade mahust. Totot, mille tulemus sõltub loterii tulemusest, ei või korraldada.

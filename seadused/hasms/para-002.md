@@ -22,6 +22,8 @@
 
 - 3) loterii, mille võidufondi väärtus on kuni 1000 eurot ja mida ei korraldata sagedamini kui kord nädalas;
 
+- 3¹) loterii, mille võidufondi väärtus on kuni 1000 eurot ja mida korraldatakse Eesti laevaregistrisse kantud rahvusvahelisel meresõidul reisijatevedu teostaval laeval;
+
 - 4) kaubanduslik loterii, mille võidufondi väärtus on kuni 10 000 eurot.
 
 (6) Käesoleva paragrahvi lõike 5 punktides 3 ja 4 nimetatud loteriidele ei kohaldata võlaõigusseaduse § 4 lõike 2 punktis 1 sätestatut.
