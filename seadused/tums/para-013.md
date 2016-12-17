@@ -1,6 +1,6 @@
 # § 13. Palgatulu
 
-(1) Tulumaksuga maksustatakse kõik rahalised tasud, mida makstakse töötajale või ametnikule, sealhulgas palk, lisatasu, juurdemakse, puhkusetasu, töölepingu ülesütlemisel või teenistusest vabastamisel ettenähtud hüvitis, kohtu või töövaidluskomisjoni väljamõistetud hüvitis või viivis, haigushüvitis ning riigieelarvest hüvitatav puhkusetasu. Seoses tööõnnetuse või kutsehaigusega makstav hüvitis maksustatakse tulumaksuga juhul, kui seda ei maksta kindlustushüvitisena. Ametnik käesoleva seaduse tähenduses on ka avaliku teenistuse seaduse § 2 lõikes 3 nimetatud isik.
+(1) Tulumaksuga maksustatakse kõik rahalised tasud, mida makstakse töötajale või ametnikule, sealhulgas palk, lisatasu, juurdemakse, puhkusetasu, töölepingu ülesütlemisel või teenistusest vabastamisel ettenähtud hüvitis, kohtu või töövaidluskomisjoni väljamõistetud hüvitis või viivis, haigushüvitis ning riigieelarvest hüvitatav puhkusetasu. Seoses tööõnnetuse või kutsehaigusega makstav hüvitis maksustatakse tulumaksuga juhul, kui seda ei maksta kindlustushüvitisena. Ametnik käesoleva seaduse tähenduses on ka avaliku teenistuse seaduse § 2 lõikes 3 nimetatud isik. Tööandja makstud tasuna käsitatakse ka Eestisse lähetatud töötajate töötingimuste seaduse § 5² alusel tööandjalt teenuse tellinud isiku makstud tasu.
 
 (1¹) Tulumaksuga maksustatakse töövõtu-, käsundus- või muu võlaõigusliku lepingu alusel makstud töö- või teenustasu.
 

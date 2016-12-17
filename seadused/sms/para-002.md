@@ -24,6 +24,8 @@
 
 (1²) Käesolevas seaduses äriregistrisse kantud füüsilisest isikust ettevõtja kohta sätestatu laieneb ka notarile ja kohtutäiturile.
 
+(1³) Tööandja makstud tasuna käsitatakse ka Eestisse lähetatud töötajate töötingimuste seaduse § 5² alusel tööandjalt teenuse tellinud isiku makstud tasu.
+
 (2) Sotsiaalmaksu makstakse töötajale või ametnikule kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt.
 
 (2¹) Mitme tööandjaga töö- või teenistussuhtes oleva isiku eest maksab sotsiaalmaksu vähemalt käesoleva seaduse §-s 2¹ nimetatud kuumääralt tööandja, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt.

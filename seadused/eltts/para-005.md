@@ -1,20 +1,22 @@
 # § 5. Kohaldatavad töötingimused
 
-(1) Lähetatud töötajale kohaldatavad Eestis kehtestatud töötingimused on järgmised:
+(1) Tööandja tagab, et lähetatud töötajale kohaldatakse Eestis kehtestatud järgmisi töötingimusi:
 
 - 1) tööaeg;
 
 - 2) puhkeaeg;
 
-- 3) vaba aeg sünnituseelseks läbivaatuseks;
+- 3) töötasu miinimum ja ületunnitöö hüvitamine;
 
-- 4) töötasu ja ületunnitöö hüvitamine;
+- 4) põhipuhkuse kestus;
 
-- 5) põhipuhkuse kestus;
+- 5) võrdne kohtlemine ja võrdsed võimalused;
 
-- 6) võrdne kohtlemine ja võrdsed võimalused.
+- 6) renditöö tingimused.
 
-(2) Lähetatud töötajale kohaldatakse töötervishoiu ja tööohutuse seadust ka siis, kui see on lähetatud töötajale vähem soodne kui välisriigi seaduse sätted. Käesolevas lõikes nimetatud nõuete täitmise tagab käesoleva seaduse § 2 lõike 1 punktis 1 sätestatud töötamise korral tellija ning käesoleva seaduse § 2 lõike 1 punktides 2 ja 3 sätestatud töötamise korral juriidiline isik või füüsilisest isikust ettevõtja, kelle juures lähetatud töötaja Eestis töötab.
+(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud töötingimustele kohaldatakse lähetatud töötajale töötervishoiu ja tööohutuse seadust. Lähetatud töötajale kohaldatakse töötervishoiu ja tööohutuse seadust ka siis, kui see on talle vähem soodne kui välisriigi seaduse sätted.
+
+(2¹) Lähetatud töötaja tööandja ja käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tellija või punktides 2 ja 3 nimetatud isik, kelle juures lähetatud töötaja Eestis töötab, lepivad kokku, kes neist töötervishoiu ja tööohutuse seaduse täitmise eest vastutab. Kui kokkulepet sõlmitud ei ole, vastutab töötervishoiu ja tööohutuse seaduse täitmise eest tellija või isik, kelle juures lähetatud töötaja Eestis töötab. Käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tellijale või punktides 2 ja 3 nimetatud isikule kohaldatakse töötervishoiu ja tööohutuse nõuete rikkumisel töötervishoiu ja tööohutuse seaduses vastutuse kohta sätestatut.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 4 ja 5 sätestatud töötingimusi ei kohaldata kuni kaheksapäevase lähetuse korral, kui lähetatud töötaja on oskustööline, kelle tööülesanne on tellitud kaupade kasutuselevõtmiseks vajalik kaupade esmane kokkupanek või paigaldamine, kui selline töö on tellimislepingu lahutamatu osa.
 
