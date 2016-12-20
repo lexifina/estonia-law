@@ -1,3 +1,3 @@
-# § 29. Eesti territooriumi haldusjaotuse seaduse muutmine
+# § 29.
 
-Eesti territooriumi haldusjaotuse seaduses tehakse järgmised muudatused:
+–
