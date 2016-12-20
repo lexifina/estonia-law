@@ -1,3 +1,3 @@
-# § 37. Ruumiandmete seaduse muutmine
+# § 37.
 
-Ruumiandmete seaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
