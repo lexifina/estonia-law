@@ -1,3 +1,3 @@
-# § 72. Õppetoetuste ja õppelaenu seaduse muutmine
+# § 72.
 
-Õppetoetuste ja õppelaenu seaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
