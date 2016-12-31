@@ -34,4 +34,8 @@
 
 - 4) töövõimetoetuse suuruse kindlaksmääramiseks – püsiva töövõimetuse andmeid, kordusekspertiisi tähtaega ja makstava töövõimetuspensioni suurust.
 
+(2¹) Maksu- ja Tolliametil on õigus saada töötukassalt õigusaktides sätestatud ülesannete täitmiseks teavet isiku osalise või puuduva töövõime perioodi kohta.
+
+(2²) Maksu- ja Tolliametil on õigus saada Sotsiaalkindlustusametilt õigusaktides sätestatud ülesannete täitmiseks teavet isiku töövõimetuspensioni või töövõimetuse alusel rahvapensioni saamise perioodi kohta.
+
 (3) Töövõime hindamisel antud eksperdiarvamuses sisalduvate käesoleva seaduse § 7 lõikes 4 nimetatud tervise infosüsteemi andmete töötlemise õigus on seaduses sätestatud juhul tervishoiuteenuse osutajal, arstiõppe läbinud isikul või muul isikul.
