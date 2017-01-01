@@ -1,3 +1,3 @@
-# § 16. Valimiskomisjoni abistamine
+# § 16. Hääletamise korraldaja abistamine
 
-Valimiskomisjoni abistatakse Riigikogu valimise seadust järgides.
+Hääletamise korraldaja abistamine toimub Riigikogu valimise seaduse §-s 18 ettenähtut järgides.

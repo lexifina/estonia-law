@@ -1,3 +1,3 @@
-# § 12. Valimiskomisjoni abistamine
+# § 12. Valimiste korraldaja abistamine
 
-Valimiskomisjoni abistamine toimub Riigikogu valimise seaduse §-s 13 ettenähtut järgides.
+Valimiste korraldaja abistamine toimub Riigikogu valimise seaduse §-s 18 ettenähtut järgides.

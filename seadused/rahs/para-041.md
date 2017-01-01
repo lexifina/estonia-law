@@ -1,10 +1,10 @@
 # § 41. Eelhääletamise ajal väljaspool elukohajärgset jaoskonda antud häälte arvestamine
 
-(1) Jaoskonnakomisjon pakib väljaspool elukohajärgset jaoskonda hääletanute hääletamissedelitega ümbrikud maakondade kaupa, Tallinna ja Tartu linna kaupa ning edastab need oma asukohajärgsele maakonna valimiskomisjonile.
+(1) Jaoskonnakomisjon pakib väljaspool elukohajärgset jaoskonda hääletanute hääletamissedelitega ümbrikud maakondade kaupa, Tallinna ja Tartu linna kaupa ning edastab need oma asukohajärgsele maakonna valimisjuhile.
 
-(2) Maakonna valimiskomisjon edastab lõikes 1 nimetatud hääletamissedelitega ümbrikud Vabariigi Valimiskomisjoni kaudu asjaomastele maakonna valimiskomisjonidele hiljemalt teisel päeval enne rahvahääletuse päeva.
+(2) Maakonna valimisjuht edastab lõikes 1 nimetatud hääletamissedelitega ümbrikud riigi valimisteenistuse kaudu asjaomastele maakonna valimisjuhtidele hiljemalt teisel päeval enne rahvahääletuse päeva.
 
-(3) Lõikes 2 ettenähtud korras teistelt maakonna valimiskomisjonidelt saadud hääletamissedelitega ümbrikud edastab maakonna valimiskomisjon asjaomastele jaoskonnakomisjonidele hiljemalt rahvahääletuse päevale eelneval päeval.
+(3) Lõikes 2 ettenähtud korras teistelt maakonna valimisjuhtidelt saadud hääletamissedelitega ümbrikud edastab maakonna valimisjuht asjaomastele jaoskonnakomisjonidele hiljemalt rahvahääletuse päevale eelneval päeval.
 
 (4) Saanud hääletamissedelitega ümbrikud lõikes 3 ettenähtud korras, kontrollib jaoskonnakomisjon, kas hääletaja on kantud jaoskonna hääletajate nimekirja ja kas hääletaja ei ole hääletanud mitu korda. Kontrollimise juures peab olema vähemalt kolm jaoskonnakomisjoni liiget.
 

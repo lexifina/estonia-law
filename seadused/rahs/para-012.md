@@ -1,13 +1,15 @@
-# § 12. Valimiskomisjonide liigid
+# § 12. Vabariigi Valimiskomisjoni pädevus
 
-(1) Rahvahääletust korraldavad järgmised valimiskomisjonid:
+(1) Vabariigi Valimiskomisjoni ülesanne on tagada käesoleva seaduse § 2 lõikes 1 sätestatud põhimõtete järgimine, teha kindlaks üleriigilised hääletamistulemused, valvata hääletamise korraldajate tegevuse järele, lahendada kaebusi ning täita muid seadustest tulenevaid ülesandeid.
 
-- 1) Vabariigi Valimiskomisjon;
+(2) Vabariigi Valimiskomisjonil on oma ülesannete täitmiseks õigus:
 
-- 2) maakonna valimiskomisjonid;
+- 1) teha hääletamise korraldajale ettekirjutus käesoleva seaduse § 2 lõikes 1 sätestatud põhimõtete kaitseks või isiku subjektiivsete õiguste tagamiseks;
 
-- 3) jaoskonnakomisjonid;
+- 2) tühistada eelhääletamisel antud hääled olulise seadusrikkumise tõttu osaliselt või täielikult ning kutsuda hääletajaid uuesti hääletama eelhääletamise ajal või rahvahääletuse päeval;
 
-- 4) elektroonilise hääletamise komisjon.
+- 3) tunnistada hääletamistulemused jaoskonnas, maakonnas, Tallinnas, Tartu linnas või riigis kehtetuks või tunnistada elektroonilise hääletamise tulemused kehtetuks täies ulatuses või osaliselt ning korraldada kordushääletamine, kui seadusrikkumine mõjutas või võis mõjutada hääletamistulemusi oluliselt;
 
-(2) Tallinnas ja Tartus täidab maakonna valimiskomisjoni ülesandeid linna valimiskomisjon.
+- 4) mitte alustada elektroonilist hääletamist või peatada või lõpetada elektrooniline hääletamine, kui elektroonilise hääletamise süsteemi turvalisust või töökindlust ei ole võimalik tagada selliselt, et elektroonilist hääletamist saaks läbi viia käesoleva seaduse nõuete kohaselt.
+
+(3) Vabariigi Valimiskomisjoni pädevuses oleva küsimuse lahendamiseks võtab Vabariigi Valimiskomisjon vastu otsuse, millele kirjutab alla komisjoni esimees. Otsus jõustub allakirjutamisel.

@@ -10,7 +10,7 @@
 
 - 4) korraldada Riigikogu liikmete ametihüvedega seonduvat;
 
-- 5) teenindada Vabariigi Valimiskomisjoni ja elektroonilise hääletamise komisjoni;
+- 5) täita Euroopa Parlamendi valimise seadusest, kohaliku omavalitsuse volikogu valimise seadusest, rahvahääletuse seadusest ja Riigikogu valimise seadusest tulenevaid ülesandeid, teenindada Vabariigi Valimiskomisjoni ja erakondade rahastamise järelevalve komisjoni;
 
 - 6) korraldada riigivara valitsemist vastavalt riigivaraseadusele;
 

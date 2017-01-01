@@ -2,7 +2,7 @@
 
 (1) Riigikohus võib asja lahendamisel:
 
-- 1) tühistada valimiskomisjoni otsuse, tunnistada valimiskomisjoni toimingu õigusvastaseks ning kohustada valimiskomisjoni tegema uue otsuse või toimingu;
+- 1) tühistada valimiskomisjoni otsuse, tunnistada valimiste korraldaja või valimiskomisjoni toimingu õigusvastaseks ning kohustada valimiskomisjoni tegema uue otsuse või toimingu või valimiste korraldajat tegema uue toimingu;
 
 - 2) jätta kaebuse või protesti rahuldamata.
 

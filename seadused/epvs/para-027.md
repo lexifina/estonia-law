@@ -40,7 +40,7 @@
 
 - 4) andmed päritoluliikmesriigi kohaliku omavalitsuse üksuse või valimisringkonna kohta, mille valijate registrisse tema nimi oli viimati kantud.
 
-(5) Vabariigi Valimiskomisjon avaldab käesoleva paragrahvi lõike 3 punktides 1, 3, 6, 7 ja 8 ning lõike 4 punktis 1 sätestatud andmed Vabariigi Valimiskomisjoni veebilehel.
+(5) Riigi valimisteenistus avaldab käesoleva paragrahvi lõike 3 punktides 1, 3, 6, 7 ja 8 ning lõike 4 punktis 1 sätestatud andmed.
 
 (6) Kandidaat kasutab kandideerimisel oma nimena üksnes ees- ja perekonnanime.
 
