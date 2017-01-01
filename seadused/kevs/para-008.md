@@ -20,7 +20,7 @@
 
 - 8) Euroopa Liitu veetavate või Euroopa Liidust välja veetavate jäätmete riikidevaheline vedu, milleks on vajalik luba või mis on keelatud vastavalt Euroopa Parlamendi ja nõukogu määrusele (EÜ) nr 1013/2006 jäätmesaadetiste kohta (ELT L 190, 12.07.2006, lk 1–98);
 
-- 9) välisõhu kaitse seaduse kohaselt süsinikdioksiidi maapõues säilitamisega seotud tegevus.
+- 9) atmosfääriõhu kaitse seaduse kohaselt süsinikdioksiidi maapõues säilitamisega seotud tegevus.
 
 (3) Keskkonnakahju ja kahju ohu vältimisele ning keskkonnakahju heastamisele kohaldatakse tsiviilseadustiku üldosa seaduse § 140 ja 141 ning võlaõigusseaduse § 104, 137, 138 ja 1052–1054, arvestades käesoleva seaduse erisusi.
 

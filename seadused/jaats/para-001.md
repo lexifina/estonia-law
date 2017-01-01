@@ -4,7 +4,7 @@
 
 (1¹) Käesoleva seaduse reguleerimisalasse ei kuulu:
 
-- 1) välisõhku heidetavad gaasilised heited ning maapõues säilitamise eesmärgil kogutud ja transporditud ning maapõues säilitatav süsinikdioksiid;
+- 1) välisõhku väljutatavad gaasilised heited ning maapõues säilitamise eesmärgil kogutud ja transporditud ning maapõues säilitatav süsinikdioksiid;
 
 - 2) ehitustegevuse käigus välja kaevatud saastumata pinnas ja muu loodusomane materjal, kui on kindel, et materjali kasutatakse selle loomulikus olekus ehitamiseks selles kohas, kust see välja kaevati;
 

@@ -12,9 +12,9 @@
 
 (6) Lisaained on muud ühendid kui süsivesinikühendid, mida lisatakse energiatootele või segatakse tootega selle omaduste muutmiseks.
 
-(7) Biokütus on välisõhu kaitse seaduse § 58 lõikes 2² nimetatud kütus.
+(7) Biokütus on atmosfääriõhu kaitse seaduse § 120 lõikes 3 nimetatud kütus.
 
-(8) Biomass on välisõhu kaitse seaduse § 58 lõikes 2³ nimetatud toode.
+(8) Biomass on atmosfääriõhu kaitse seaduse § 120 lõikes 5 nimetatud toode.
 
 (9) Diislikütuse varu hoidmise kohustuse käesoleva paragrahvi lõigete 2 ja 3 kohane toornafta ekvivalent arvutatakse diislikütuse, kerge kütteõli ja petrooli sisetarbimise või puhasimpordi kogusumma põhjal.
 
