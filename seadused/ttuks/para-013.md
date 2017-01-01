@@ -1,3 +1,3 @@
-# § 13. Ülikooliseaduse muutmine
+# § 13.
 
-Ülikooliseaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
