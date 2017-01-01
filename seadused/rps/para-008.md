@@ -2,4 +2,4 @@
 
 (1) Raamatupidamiskohustuslane koostab kontoplaani (kontode loetelu) majandustehingute ja reguleerimiskannete kirjendamiseks.
 
-(2) Riigiraamatupidamiskohustuslane koostab kontoplaani, arvestades üldeeskirja nõudeid.
+(2) Riigiraamatupidamiskohustuslane koostab kontoplaani, arvestades avaliku sektori finantsarvestuse ja -aruandluse juhendi nõudeid.

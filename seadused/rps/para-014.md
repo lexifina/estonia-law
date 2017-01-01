@@ -2,7 +2,7 @@
 
 (1) Raamatupidamiskohustuslane on kohustatud lõppenud majandusaasta kohta koostama majandusaasta aruande, mis koosneb raamatupidamise aastaaruandest ja tegevusaruandest.
 
-(1¹) Mikroettevõtja, kes lähtub finantsarvestuse ja -aruandluse korraldamisel Eesti heast raamatupidamistavast, võib koostada majandusaasta aruande, mis koosneb üksnes raamatupidamise aastaaruandest.
+(1¹) Mikroettevõtja, kes lähtub finantsarvestuse ja -aruandluse korraldamisel Eesti finantsaruandluse standardist, võib koostada majandusaasta aruande, mis koosneb üksnes raamatupidamise aastaaruandest.
 
 (2) Majandusaasta aruande koostamine hõlmab järgmisi tegevusi:
 

@@ -8,12 +8,12 @@
 
 - 1) tema suhtes on jõustunud süüdimõistev kohtuotsus kriminaalasjas;
 
-- 2) on ilmnenud, et ta on jätnud oma kohustused olulisel määral täitmata, kahjustanud Toimkonna huve või on muul mõjuval põhjusel sobimatu Toimkonna liikme kohustusi täitma.
+- 2) on ilmnenud, et ta on jätnud oma kohustused olulisel määral täitmata, kahjustanud toimkonna huve või on muul mõjuval põhjusel sobimatu toimkonna liikme kohustusi täitma.
 
 (4) Toimkonna liikme võib enne tema volituste lõppemist tagasi kutsuda, kui ta üle nelja kuu kestnud haiguse tõttu on võimetu oma kohustusi täitma.
 
-(5) Toimkonna liikme tagasikutsumise, tagasiastumise või surma korral nimetatakse tema asemele uus liige, kelle volitused kestavad kuni Toimkonna volituste tähtaja lõpuni.
+(5) Toimkonna liikme tagasikutsumise, tagasiastumise või surma korral nimetatakse tema asemele uus liige, kelle volitused kestavad kuni toimkonna volituste tähtaja lõpuni.
 
 (6) Toimkonna liikmete nimetamise, tagasikutsumise ja tagasiastumise täpsem kord sätestatakse töökorras.
 
-(7) Kui Toimkonna liikmete volituste lõppemise tähtajaks ei ole uut Toimkonna koosseisu nimetatud, pikenevad Toimkonna liikmete volitused kuni Toimkonna uue koosseisu nimetamiseni.
+(7) Kui toimkonna liikmete volituste lõppemise tähtajaks ei ole uut toimkonna koosseisu nimetatud, pikenevad toimkonna liikmete volitused kuni toimkonna uue koosseisu nimetamiseni.

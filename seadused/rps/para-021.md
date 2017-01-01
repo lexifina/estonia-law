@@ -34,7 +34,7 @@
 
 (3) Väikeettevõtja peab lühendatud raamatupidamise aastaaruande lisades avalikustama vähemalt:
 
-- 1) teabe selle kohta, et tegemist on lühendatud raamatupidamise aastaaruandega ja et see on koostatud kooskõlas Eesti hea raamatupidamistavaga;
+- 1) teabe selle kohta, et tegemist on lühendatud raamatupidamise aastaaruandega ja et see on koostatud kooskõlas Eesti finantsaruandluse standardiga;
 
 - 2) aastaaruande koostamisel kasutatud olulised arvestuspõhimõtted;
 
@@ -66,8 +66,8 @@
 
 (5) Raamatupidamise aastaaruande lisad peavad vastama ühele käesoleva seaduse §-s 17 nimetatud finantsaruandluse standardile.
 
-(6) Kui tegevjuhtkond jõuab järeldusele, et Eesti hea raamatupidamistava järgimisest ei piisa raamatupidamise aastaaruande eesmärgi saavutamiseks, tuleb raamatupidamise aastaaruande lisas anda informatsiooni, mis on vajalik asjakohase ja tõepäraselt esitatud finantsinformatsiooni saamiseks.
+(6) Kui tegevjuhtkond jõuab järeldusele, et Eesti finantsaruandluse standardi järgimisest ei piisa raamatupidamise aastaaruande eesmärgi saavutamiseks, tuleb raamatupidamise aastaaruande lisas anda informatsiooni, mis on vajalik asjakohase ja tõepäraselt esitatud finantsinformatsiooni saamiseks.
 
-(7) Kui Eesti hea raamatupidamistava mõne sätte järgimine takistab raamatupidamise aastaaruande eesmärgi saavutamist, on sellest sättest lubatud kõrvale kalduda, selgitades raamatupidamise aastaaruande koostamisel kasutatavaid arvestuspõhimõtteid kirjeldavas lisas kõrvalekaldumise põhjuseid.
+(7) Kui Eesti finantsaruandluse standardi mõne sätte järgimine takistab raamatupidamise aastaaruande eesmärgi saavutamist, on sellest sättest lubatud kõrvale kalduda, selgitades raamatupidamise aastaaruande koostamisel kasutatavaid arvestuspõhimõtteid kirjeldavas lisas kõrvalekaldumise põhjuseid.
 
 (8) Käesoleva paragrahvi lõigetes 6 ja 7 sätestatut ei kohaldata mikroettevõtja lühendatud raamatupidamise aastaaruandele.
