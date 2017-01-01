@@ -1,0 +1,3 @@
+# § 115. Lenduvaid orgaanilisi ühendeid sisaldavate värvide ja muude pinnakattevahendite ning sõidukite viimistlusmaterjalide erandkorras kasutamise luba
+
+Lenduvaid orgaanilisi ühendeid sisaldavate värvide ja muude pinnakattevahendite ning sõidukite viimistlusmaterjalide erandkorras kasutamise luba (edaspidi viimistlusmaterjalide kasutamisluba) annab õiguse kasutada erandkorras lenduvate orgaaniliste ühendite sisalduse piirväärtusele mittevastavat, käesoleva seaduse § 113 lõikes 1 nimetatud toodet ajaloolist ja kultuuriväärtust omava hoone või vanasõiduki restaureerimiseks ja hooldamiseks eesmärgil see turustada, sealhulgas see Euroopa Liidu territooriumile viia ning seal kasutada.

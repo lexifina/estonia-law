@@ -1,0 +1,3 @@
+# § 139. Kyoto kauplemisperiood
+
+Kyoto kauplemisperiood on ajavahemik 2013. aasta 1. jaanuarist 2020. aasta 31. detsembrini, mille jooksul Ühinenud Rahvaste Organisatsiooni kliimamuutuste raamkonventsiooni (edaspidi kliimamuutuste raamkonventsioon) lisas 1 nimetatud osalised tagavad iseseisvalt või koostöös teiste konventsiooniosalistega, et nimetatud konventsiooni Kyoto protokolli (edaspidi Kyoto protokoll) lisas A nimetatud inimtekkeliste kasvuhoonegaaside heitkoguse süsinikdioksiidi ekvivalendiks ümberarvutatud üldkogused ei ületa neile lubatud koguseid, mis arvutatakse Kyoto protokolli lisas B sätestatud heitkoguse piiramise ja vähendamise kohustust arvestades.

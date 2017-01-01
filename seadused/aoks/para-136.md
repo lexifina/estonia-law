@@ -1,0 +1,7 @@
+# § 136. Kasvuhoonegaaside heitkoguse ühikutega kauplemise register, isiku arvelduskonto ja isiku kauplemiskonto
+
+(1) Kasvuhoonegaaside heitkoguse ühikutega kauplemise register (edaspidi kauplemise register) on elektrooniline andmekogu, kus on salvestatud andmed Eesti Vabariigi ja kauplemissüsteemis osalevate isikute arvelduskontode, nende kasvuhoonegaaside heitkoguse ühikutega teostatud tehingute, käitistele eraldatud lubatud heitkoguse ühikute ja nendega tehtud tehingute, käitiste tõendatud ja tagastatud kasvuhoonegaaside heitkoguse ühikute, käitiste vastavusseisundi, ühisrakenduse ja puhta arengu mehhanismi projektide osaliste ning projektide elluviimise tulemusel vähendatud kasvuhoonegaaside heitkoguse ühikute kohta.
+
+(2) Isiku arvelduskonto käesoleva seaduse tähenduses on juriidilise või füüsilise isiku arvelduskonto, mille kaudu saab teostada tehinguid kauplemise registris vastavalt Euroopa Komisjoni määruse (EL) nr 389/2013, millega luuakse liidu register vastavalt Euroopa Parlamendi ja nõukogu direktiivile 2003/87/EÜ, Euroopa Parlamendi ja nõukogu otsustele nr 280/2004/EÜ ja nr 406/2009/EÜ ning tunnistatakse kehtetuks komisjoni määrused (EL) nr 920/2010 ja nr 1193/2011 (ELT L 122, 03.05.2013, lk 1–59), artiklile 65.
+
+(3) Isiku kauplemiskonto on käesoleva seaduse tähenduses juriidilise või füüsilise isiku arvelduskonto, mille kaudu saab teostada tehinguid kauplemise registris vastavalt Euroopa Komisjoni määruse (EL) nr 389/2013 artiklile 66.
