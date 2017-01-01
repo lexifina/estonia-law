@@ -1,8 +1,8 @@
 # § 9. Maavara kaevandamisõiguse tasu
 
-(1) Maavara kaevandamisõiguse tasu makstakse riigile kuuluva maavaravaru kaevandamise, kasutamise või kasutuskõlbmatuks muutmise eest.
+(1) Maavara kaevandamisõiguse tasu makstakse riigile kuuluva maavara kaevandamise, kasutamise või kasutuskõlbmatuks muutmise eest.
 
-(2) Maavara kaevandamisõiguse tasumäärad kehtestab Vabariigi Valitsus määrusega. Kaevandamisõiguse tasumäär kehtestatakse maavaravaru tonni või kuupmeetri kohta, lähtudes käesoleva paragrahvi lõikes 3 sätestatud alam- ja ülemmääradest.
+(2) Maavara kaevandamisõiguse tasumäärad kehtestab Vabariigi Valitsus määrusega. Kaevandamisõiguse tasumäär kehtestatakse maavara tonni või kuupmeetri kohta, lähtudes käesoleva paragrahvi lõikes 3 sätestatud alam- ja ülemmääradest.
 
 (3) Riigile kuuluva maavara kaevandamisõiguse tasu alam- ja ülemmäärad on:
 
@@ -24,7 +24,7 @@
 
 - 9) turvas – 0,29 ja 2,87 eurot tonni eest.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetamata maavaravaru kaevandamise eest tasu ei nõuta.
+(4) Käesoleva paragrahvi lõikes 3 nimetamata maavara kaevandamise eest tasu ei nõuta.
 
 (5) [Kehtetu]
 
@@ -34,12 +34,14 @@
 
 (7) Maavara kaevandamisõiguse tasu ei nõuta, kui:
 
-- 1) maavaravaru või keskkonnaregistris arvele võtmata kivimit, setendit, vedelikku või gaasi võtab füüsilisest isikust kinnisasja omanik maapõueseaduse § 59 lõikes 2 nimetatud otstarbel;
+- 1) maavara või keskkonnaregistris maavarana arvele võtmata kivimit, setendit, vedelikku või gaasi võtab füüsilisest isikust kinnisasja omanik maapõueseaduse § 95 lõikes 1 nimetatud otstarbel;
 
-- 2) maavaravaru kasutatakse või muudetakse kasutuskõlbmatuks ulatuses, mis on vajalik vara või keskkonna kaitseks erakorralises olukorras nagu tulekahju, üleujutus või muu õnnetus. Kaevandamisõiguse tasu maksmisest vabastatud maavaravaru koguse määrab kaevandamisloa omaniku kirjalikul taotlusel kaevandamisloa andja.
+- 2) maavara kasutatakse või muudetakse kasutuskõlbmatuks ulatuses, mis on vajalik vara või keskkonna kaitseks erakorralises olukorras nagu tulekahju, üleujutus või muu õnnetus. Kaevandamisõiguse tasu maksmisest vabastatud maavara koguse määrab kaevandamisloa omaniku kirjalikul taotlusel kaevandamisloa andja.
 
-(8) Maavara kaevandamisõiguse tasumäära kehtestamisel lähtutakse maavaravaru kvaliteedist, defitsiitsusest, kaasnevate maavaravarude kaitsevajadusest, kaevandamiskoha ökoloogilisest väärtusest, kaevandamistingimustest, maavarasid tõhusamalt kasutama suunamise vajadusest, maavarast loodavast väärtusest ning maavaravarude kasutusalast ja alternatiivsete materjalide kasutamisvõimalustest samal eesmärgil. Maavara kaevandamisõiguse tasumäära kehtestamisel üle käesolevas seaduses sätestatud alammäärade lähtutakse riigi tulu teenimise eesmärgist. Energeetilise maavara puhul lähtutakse lisaks tulu teenimise eesmärgile energeetilisest maavarast toodetavast lisandväärtusest.
+(8) Maavara kaevandamisõiguse tasumäära kehtestamisel lähtutakse maavara kvaliteedist, defitsiitsusest, kaasnevate maavarade kaitsevajadusest, kaevandamiskoha ökoloogilisest väärtusest, kaevandamistingimustest, maavarasid tõhusamalt kasutama suunamise vajadusest, maavarast loodavast väärtusest ning maavarade kasutusalast ja alternatiivsete materjalide kasutamisvõimalustest samal eesmärgil. Maavara kaevandamisõiguse tasumäära kehtestamisel üle käesolevas seaduses sätestatud alammäärade lähtutakse riigi tulu teenimise eesmärgist. Energeetilise maavara puhul lähtutakse lisaks tulu teenimise eesmärgile energeetilisest maavarast toodetavast lisandväärtusest.
 
-(9) Ehitise püstitamise, maaparandustööde või põllumajandustööde käigus tekkiva kaevise võõrandamise või väljaspool kinnisasja kasutamise korral ning pealmaakaevandamisel eemaldatava maavara katendi võõrandamise või väljaspool mäeeraldist kasutamise korral tuleb tasuda maavaraga võrdväärseks määratud maavara kaevandamisõiguse tasu.
+(9) Ehitamisel, maaparandushoiutööde, maaparandussüsteemi ehitamise ja põllumajandustööde käigus üle jääva maavara eest, mida tarbitakse sama kinnisasja piires, või kaevise võõrandamise või väljaspool kinnisasja tarbimise ning pealmaakaevandamisel eemaldatava maavara katendi ja mäeeraldise teenindusmaalt looduslikust seisundist eemaldatava maavara ning maavarana arvele võtmata kivimi ja setendi võõrandamise ning väljaspool mäeeraldist või mäeeraldise teenindusmaad tarbimise eest tuleb tasuda maavara kaevandamisõiguse tasu või maavarana arvele võtmata kivimi või setendi, kaevise või katendiga võrdväärseks määratud maavara kaevandamisõiguse tasu.
+
+(9¹) Käesoleva paragrahvi lõikes 9 sätestatud tasu maksmise kohustust ei kohaldata maaparandushoiutööde, maanteekraavide puhastamise, tehnovõrkude ja -rajatiste rajamise projektiga määratud mahus või projekti puudumisel vastava töö tegemiseks põhjendatud mahus tekkivale kaevisele ning tee ehitamisel saadud kaevisele, kui seda kasutatakse sama objekti tarbeks.
 
 (10) Maavaraliigi, millega võrdväärseks kaevis tunnistatakse, määrab olemasoleva teabe põhjal Keskkonnaamet. Kaevandamisõiguse tasu maksmisel kohaldatakse kaevandatava maavaraliigi täitepinnase tasumäära.

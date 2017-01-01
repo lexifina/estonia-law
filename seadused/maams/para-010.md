@@ -4,4 +4,4 @@
 
 (2) Maa koormamisel hoonestusõiguse või kasutusvaldusega maksab maamaksu hoonestaja või kasutusvaldaja.
 
-(3) Riigi- või munitsipaalomandis oleva kinnisasja maavaravaru kaevandamiseks andmise korral maksab maamaksu maa kasutamise õiguse saanud isik.
+(3) Riigi- või munitsipaalomandis oleva kinnisasja maavara kaevandamiseks andmise korral maksab maamaksu maa kasutamise õiguse saanud isik.

@@ -6,7 +6,7 @@
 
 - 2) pinna- või põhjavee kahjustamise eest veeseaduse § 39¹ alusel ega vastavalt keskkonnatasude seaduse 4. peatükile;
 
-- 3) pinnasesse saasteainete juhtimise eest maapõueseaduse § 74 alusel ega vastavalt keskkonnatasude seaduse 4. peatükile.
+- 3) pinnasesse saasteainete juhtimise eest maapõueseaduse § 112 alusel ega vastavalt keskkonnatasude seaduse 4. peatükile.
 
 (2) Kui lisaks keskkonnakahju heastamisele käesoleva seaduse kohaselt on isik tasunud ka käesoleva paragrahvi lõikes 1 nimetatud rahalise hüvitise, arvab amet rahalise hüvitise suuruse maha keskkonnakahju vältimise ja heastamisega seonduvatest kuludest, mis tuleb kahju tekitajal kanda, või hüvitab kahju tekitajale, kui kahju tekitaja kannab kõik keskkonnakahju vältimise ja heastamise kulud ise.
 
