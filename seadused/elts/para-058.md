@@ -4,7 +4,7 @@
 
 (2) Elektrienergia kogus, mille kohta antakse käesoleva seaduse §-s 58¹ nimetatud päritolutunnistus, samuti elektrienergia kogus, mille eest tervikuna või osaliselt makstakse §-s 59 nimetatud toetust, määratakse kindlaks kauglugemisseadmega ning selleks loetakse tootja elektrijaama kõikides liitumispunktides kokku kauplemisperioodi jooksul võrku antud saldeeritud toodang ning tegevusloa nõuete kohase otseliini kaudu tarbijale edastatud elektrienergia kogus.
 
-(3) Tootja esitab põhivõrguettevõtjale iga kalendrikuu viiendaks kuupäevaks tootmisseadmete kaupa andmed eelmise kalendrikuu kogu elektrienergia toodangu kohta ja selle kohta, kui palju ta tootis eelmise kalendrikuu jooksul elektrienergiat taastuvatest energiaallikatest või tõhusa koostootmise režiimil ning missugune osa sellest müüdi käesoleva seaduse §-s 59 nimetatud toetust kasutades. Tõhusa koostootmise režiimil toodetud elektrienergia koguse arvutamisel lähtutakse Euroopa Parlamendi ja nõukogu direktiivi 2004/8/EÜ lisas 2 esitatud metoodikast.
+(3) Tootja esitab põhivõrguettevõtjale iga kalendrikuu viiendaks kuupäevaks tootmisseadmete kaupa andmed eelmise kalendrikuu kogu elektrienergia toodangu kohta ja selle kohta, kui palju ta tootis eelmise kalendrikuu jooksul elektrienergiat taastuvatest energiaallikatest või tõhusa koostootmise režiimil ning missugune osa sellest müüdi käesoleva seaduse §-s 59 nimetatud toetust kasutades.
 
 (4) Konkurentsiametil ja põhivõrguettevõtjal on õigus nõuda tootjalt, liinivaldajalt ja võrguettevõtjalt, kelle liini või võrguga on tootja tootmisseadmed ühendatud, andmeid, mis on vajalikud käesoleva paragrahvi lõike 3 alusel esitatud teabe kontrollimiseks.
 
