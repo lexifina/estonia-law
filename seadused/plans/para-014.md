@@ -34,7 +34,7 @@
 
 - 8) riigikaitselise otstarbega merealade määratlemine ning neile kasutustingimuste määramine;
 
-- 9) maavaravaru kasutuselevõtuks vajalike meetmete tagamine ning maavaravaru kaevandamisest mõjutatud alade kasutustingimuste määramine;
+- 9) maavara kasutuselevõtuks vajalike meetmete tagamine ning maavara kaevandamisest mõjutatud alade kasutustingimuste määramine;
 
 - 10) puhkealade määratlemine ning nende kasutustingimuste määramine;
 

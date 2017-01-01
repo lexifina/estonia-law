@@ -4,4 +4,4 @@
 
 (2) Vajalik päästetöö käesoleva seaduse tähenduses on päästesündmuse toimumisel viivitamata rakendatavad, vältimatud ja edasilükkamatud päästetegevused tootja territooriumil kuni päästeasutuse saabumiseni.
 
-(3) Nõuded käesoleva paragrahvi lõikes 1 nimetatud päästetööd tegevale päästeüksusele ja koostöö korra päästeasutusega kehtestab Vabariigi Valitsus määrusega.
+(3) Nõuded käesoleva paragrahvi lõikes 1 nimetatud päästetööd tegevale päästeüksusele ja koostöö korra päästeasutusega kehtestab valdkonna eest vastutav minister määrusega.

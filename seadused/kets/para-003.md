@@ -4,9 +4,9 @@
 
 (2) Keskkonnakasutus käesoleva seaduse tähenduses on:
 
-- 1) kasvava metsa uuendusraie;
+- 1) [Kehtetu]
 
-- 2) maavaravaru kaevandamine;
+- 2) maavara kaevandamine;
 
 - 3) veevõtt;
 
@@ -14,7 +14,7 @@
 
 - 5) jahipidamine;
 
-- 6) saasteainete heitmine välisõhku, veekogusse, põhjavette või pinnasesse;
+- 6) saasteainete väljutamine välisõhku, veekogusse, põhjavette või pinnasesse;
 
 - 7) jäätmete kõrvaldamine ladestamise teel prügilasse või muude toimingute abil, mille tulemuseks on jäätmete keskkonda viimine (edaspidi jäätmete kõrvaldamine).
 

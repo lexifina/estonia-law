@@ -8,6 +8,8 @@
 
 (4) Võrguteenuse osutamise, elektrienergia pakkumise või müümise või muul viisil turul kättesaadavaks tegemise üle teostab järelevalvet Tarbijakaitseamet tarbijakaitseseadusega sätestatud pädevuse piires.
 
+(4¹) Käesoleva seaduse §-s 21² sätestatud nõuete üle teeb järelevalvet Päästeamet.
+
 (5) Liitumislepingust, võrgulepingust või elektrilepingust tuleneva vaidluse korral, mida pooled ei ole suutnud lahendada kokkuleppe teel, on tarbijal õigus esitada kaebus tarbijavaidluste komisjonile, mõnele teisele sellekohaseid vaidlusi lahendavale isikule või institutsioonile või kohtule.
 
 (6) Lisaks käesoleva paragrahvi lõikes 1 sätestatule täidab Konkurentsiamet järgmisi riikliku järelevalvega seotud ülesandeid:

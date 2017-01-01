@@ -2,10 +2,10 @@
 
 (1) Käesoleva seaduse § 9 lõike 2 alusel kehtestatud maavara kaevandamisõiguse viiekordset tasumäära rakendatakse:
 
-- 1) loata kaevandatud maavaravaru koguse eest;
+- 1) loata kaevandatud maavara koguse eest;
 
-- 2) loaga lubatud või maapõueseaduse § 25² lõike 6 või 15 alusel loa andja poolt kinnitatud kogusest suurema kaevandatud maavaravaru koguse eest;
+- 2) loaga lubatud või maapõueseaduse § 63 lõike 6 või § 64 lõike 9 alusel loa andja poolt kinnitatud kogusest suurema kaevandatud maavara koguse eest;
 
-- 3) kaasneva maavaravaru kaevandamata jäetud koguse eest.
+- 3) kaasneva maavara kaevandamata jäetud koguse eest.
 
-(2) Kui maavara kaevandamise loas on kehtestatud mitme loas nimetatud maavara kohta üks ühine maksimaalne kaevandamise aastakogus ja seda kogust aruandeaastal ületatakse, rakendatakse kogu maksimaalset lubatud aastakogust ületavale kaevandatud maavaravaru kogusele selle maavaraliigi kaevandamise viiekordset tasumäära, mille kaevandamisõiguse tasumäär on kõige kõrgem käesoleva seaduse § 9 lõike 2 alusel kehtestatud määruse kohaselt.
+(2) Kui maavara kaevandamise loas on kehtestatud mitme loas nimetatud maavara kohta üks ühine maksimaalne kaevandamise aastakogus ja seda kogust aruandeaastal ületatakse, rakendatakse kogu maksimaalset lubatud aastakogust ületavale kaevandatud maavara kogusele selle maavaraliigi kaevandamise viiekordset tasumäära, mille kaevandamisõiguse tasumäär on kõige kõrgem käesoleva seaduse § 9 lõike 2 alusel kehtestatud määruse kohaselt.
