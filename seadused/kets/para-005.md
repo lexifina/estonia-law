@@ -1,12 +1,12 @@
 # § 5. Keskkonnatasu maksmise kohustus
 
-(1) Keskkonnatasu maksab isik, kes on saanud keskkonnaloaga või seadusega sätestatud muul alusel õiguse eemaldada looduslikust seisundist loodusvara, heita keskkonda saasteaineid või kõrvaldada jäätmeid või on teinud seda vastavat õigust omamata.
+(1) Keskkonnatasu maksab isik, kes on saanud keskkonnaloaga või seadusega sätestatud muul alusel õiguse eemaldada looduslikust seisundist loodusvara, väljutada keskkonda saasteaineid või kõrvaldada jäätmeid või on teinud seda vastavat õigust omamata.
 
 (2) Keskkonnaluba käesoleva seaduse tähenduses on:
 
-- 1) metsateatis;
+- 1) [Kehtetu]
 
-- 2) maavaravaru kaevandamisluba;
+- 2) maavara kaevandamise luba ning kaevise või katendi ja mäeeraldise teenindusmaalt looduslikust seisundist eemaldatava maavara või maavarana arvele võtmata kivimi või setendi tarbimise või võõrandamise luba;
 
 - 3) keskkonnakompleksluba;
 
@@ -16,7 +16,7 @@
 
 - 6) jahipidamisõiguse tasu maksmist tõendav dokument või elektrooniline kinnitus selle kohta;
 
-- 7) välisõhu saasteluba ja erisaasteluba;
+- 7) õhusaasteluba;
 
 - 8) süsinikdioksiidi lubatud heitkogustega kauplemise luba;
 
@@ -26,9 +26,9 @@
 
 (4) Kui isik kasutab loodusvara, heidab keskkonda saasteaineid või kõrvaldab jäätmeid keskkonnaloas lubatust suuremas koguses, loa omamise nõuet eirates või keelatud kohas, maksab ta keskkonnatasu kõrgendatud määra järgi.
 
-(5) Kui saasteaineid heidetakse keskkonda või jäätmeid kõrvaldatakse kütuseterminalist, mootorsõidukilt, ujuvvahendilt, lennukilt või rongilt selleks mitteettenähtud kohas, sõltumata saasteainete keskkonda heitmise või jäätmete kõrvaldamise põhjusest, maksab saastetasu kütuseterminali omanik või mootorsõiduki, ujuvvahendi, lennuki või rongi otsene valdaja.
+(5) Kui saasteaineid heidetakse keskkonda või jäätmeid kõrvaldatakse kütuseterminalist, mootorsõidukilt, ujuvvahendilt, lennukilt või rongilt selleks mitteettenähtud kohas, sõltumata saasteainete keskkonda väljutamise või jäätmete kõrvaldamise põhjusest, maksab saastetasu kütuseterminali omanik või mootorsõiduki, ujuvvahendi, lennuki või rongi otsene valdaja.
 
-(6) Keskkonnatasu ei võeta, kui loodusvara kasutamine, saasteainete heitmine keskkonda või jäätmete kõrvaldamine keskkonnaloata või lubatust suuremas koguses toimub:
+(6) Keskkonnatasu ei võeta, kui loodusvara kasutamine, saasteainete väljutamine keskkonda või jäätmete kõrvaldamine keskkonnaloata või lubatust suuremas koguses toimub:
 
 - 1) sellega tekitatud kahjustusest veelgi suurema kahju ärahoidmiseks;
 
