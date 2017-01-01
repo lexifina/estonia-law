@@ -28,6 +28,8 @@
 
 - 6. peatükk Ehitisregister
 
+- 6¹. peatükk Kiire elektroonilise side võrgu kasutuselevõtu soodustamine
+
 2. osa ERIEHITISED JA ERINÕUDED
 
 - 7. peatükk Hoone energiatõhusus
