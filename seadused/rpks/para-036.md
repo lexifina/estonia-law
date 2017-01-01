@@ -1,14 +1,6 @@
 # § 36. Riikliku pensioni maksmine
 
-(1) Riiklikku pensioni makstakse igal kuul jooksva kuu eest vastavalt pensionäri soovile:
-
-- 1) pensionäri arvelduskontole Eestis;
-
-- 2) pensionäri Sotsiaalkindlustusametis vormistatud kirjaliku avalduse või notariaalselt tõestatud avalduse alusel teise isiku, sealhulgas kohaliku omavalitsuse üksuse arvelduskontole Eestis;
-
-- 3) pensionäri kulul posti teel kojukandena või
-
-- 4) pensioni saaja arvelduskontole välisriigis, kusjuures pensioni saaja maksab oma makseteenuse pakkuja nõutavad tasud.
+(1) Käesoleva seaduse alusel saadavat rahalist hüvitist makstakse iga kuu jooksva kuu eest sotsiaalseadustiku üldosa seaduse §-s 28 sätestatud korras, välja arvatud posti teel kojukandega Eestis makstud riiklik pension, mille kulud kannab pensionär.
 
 (2) [Kehtetu]
 
@@ -18,9 +10,9 @@
 
 (5) Sotsiaalkindlustusametile esitatud põhjendatud taotluse alusel makstakse riiklikku pensioni maksja kulul posti teel kojukandega isikule, kellel on liikumistakistus või kes elab hajaasustusalal ja kellele pangateenus on raskesti kättesaadav ning kes on:
 
-- 1) sügava puudega töövõimetuspensionär;
+- 1) [Kehtetu]
 
-- 2) sügava puudega püsivalt töövõimetuks tunnistatud rahvapensioni saav isik või
+- 2) [Kehtetu]
 
 - 3) vanaduspensioniealine isik.
 
