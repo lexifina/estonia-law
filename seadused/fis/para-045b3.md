@@ -10,4 +10,4 @@
 
 (5) Makseasutuste ja e-raha asutuste seaduse §-s 13 sätestatud loa taotlemisel tasutakse menetlustasu 300 eurot.
 
-(6) Välisõhu kaitse seaduse § 119⁴ lõikes 10 sätestatud loa taotlemisel tasutakse menetlustasu 300 eurot.
+(6) Atmosfääriõhu kaitse seaduse § 162 lõikes 1 sätestatud loa taotlemisel tasutakse menetlustasu 300 eurot.

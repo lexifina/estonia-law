@@ -88,7 +88,7 @@
 
 - 9) maagaasi või elektri-, soojus- või jahutusenergia võrgule ligipääsu võimaldamine ja maagaasi või elektri-, soojus- või jahutusenergia edastamine võrgu kaudu ning nendega otseselt seotud teenused;
 
-- 10) välisõhu kaitse seaduses reguleeritud kasvuhoonegaaside lubatud heitkoguste ühiku võõrandamine;
+- 10) atmosfääriõhu kaitse seaduses reguleeritud kasvuhoonegaaside lubatud heitkoguste ühiku võõrandamine;
 
 - 11) tasu eest käesoleva lõike punktides 1–10 nimetatud teenusest hoidumine, õiguse kasutamisest loobumine või olukorra talumine.
 
