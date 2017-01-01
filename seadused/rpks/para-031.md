@@ -4,11 +4,11 @@
 
 (1¹) Pensionitaotleja elukohaks on rahvastikuregistrisse kantud elukoht.
 
-(2) Pensioniavalduse vormi kehtestab valdkonna eest vastutav minister.
+(2) Pensioniavaldusele kantakse avaldaja ees- ja perekonnanimi, isikukood või sünniaeg, elukoha ja kontaktandmed, andmed taotletava pensioni liigi kohta, andmed välisriigist pensioni saamise ja töötamise kohta, andmed lapse kasvatamise ja hooldamise kohta, märge otsuse teatavakstegemise ja pensioni väljamaksmise viisi kohta, andmed isiku pensioniõiguslikku staaži tõendavate dokumentide kohta, avalduse esitamise kuupäev ja kinnitus pensioniavalduse esitamise kohta.
 
-(3) Pensioni taotlemise päevaks loetakse päev, millal Sotsiaalkindlustusamet võtab vastu pensioniavalduse koos kõigi vajalike dokumentidega. Dokumentide vastuvõtmise kohta antakse pensioni taotlejale tõend.
+(3) Pensioni taotlemise päevaks loetakse päev, millal Sotsiaalkindlustusamet võtab vastu pensioniavalduse.
 
-(4) Kui pensioniavaldus on saadetud posti teel ning seejuures on lisatud kõik vajalikud dokumendid, loetakse pensioni taotlemise päevaks avalduse lähtekoha postitempli kuupäev.
+(4) Kui pensioniavaldus on saadetud posti teel, loetakse riikliku pensioni taotlemise päevaks pensioniavalduse lähtekohas postitamise kuupäev.
 
 (5) [Kehtetu]
 

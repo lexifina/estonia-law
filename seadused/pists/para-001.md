@@ -4,4 +4,4 @@
 
 (2) Käesoleva seaduse eesmärk on puuetega inimeste iseseisva toimetuleku, sotsiaalse integratsiooni ja võrdsete võimaluste toetamine ning õppimise ja töötamise soodustamine puudest tingitud lisakulude osalise hüvitamise kaudu.
 
-(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
+(3) Käesolevas seaduses ettenähtud sotsiaalkaitsele kohaldatakse sotsiaalseadustiku üldosa seaduse sätteid, arvestades käesoleva seaduse erisusi.

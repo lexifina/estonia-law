@@ -12,4 +12,6 @@
 
 (6) Vaheajad lapse toitmiseks arvatakse tööaja hulka ja nende eest makstakse töölepingu seaduse § 29 lõike 8 alusel arvutatud keskmist töötasu riigieelarve vahenditest Sotsiaalministeeriumi valitsemisala eelarve kaudu, välja arvatud, kui emale makstakse vanemahüvitist lapse kasvatamise eest.
 
-(7) Vabariigi Valitsus kehtestab määrusega keskmise töötasu riigieelarve vahenditest hüvitamise korra.
+(7) Riigieelarvest hüvitatava keskmise töötasu maksmise korra ja hüvitamise taotluse andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
+
+(8) Keskmise töötasu riigieelarvest hüvitamisel lähtutakse töölepingu seaduse § 66 lõigetes 4–8 sätestatust.

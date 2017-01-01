@@ -24,4 +24,8 @@
 
 (10) Ajateenijal on õigus teenistusalastele tagatistele käesoleva seaduse 11. peatükis sätestatud ulatuses ja korras.
 
-(11) Ajateenija lapsel on õigus riiklike peretoetuste seaduses sätestatud ajateenija lapse toetusele.
+(11) Ajateenija alaealisel lapsel või alaealisel ülalpeetaval, kui ülalpidamiskohustus tuleneb perekonnaseadusest, on õigus igakuisele ajateenija lapse toetusele.
+
+(12) Ajateenija lapse toetuse maksmise ulatuse ja korra kehtestab Vabariigi Valitsus määrusega.
+
+(13) Sotsiaalkindlustusamet kohaldab käesolevas paragrahvis sätestatud sotsiaalkaitsele sotsiaalseadustiku üldosa seadust ja perehüvitiste seaduse üldsätteid.

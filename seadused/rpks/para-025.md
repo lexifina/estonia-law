@@ -2,7 +2,7 @@
 
 (1) Määratud riiklik pension arvutatakse ümber:
 
-- 1) registrisse kantud eelmise aasta isikustatud sotsiaalmaksu andmete alusel – kord aastas alates 1. aprillist;
+- 1) sotsiaalkaitse infosüsteemi kantud eelmise aasta isikustatud sotsiaalmaksu andmete alusel – kord aastas alates 1. aprillist;
 
 - 2) pensioni vähendamist tingivate asjaolude tekkimisel, välja arvatud käesoleva paragrahvi punktis 1 sätestatud juhul, – nende asjaolude tekkimise kuule järgneva kuu esimesest päevast;
 

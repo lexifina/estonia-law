@@ -54,7 +54,7 @@
 
 (2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud käesoleva paragrahvi lõigetes 2¹, 2² ja 2⁴ nimetatud juhtudel.
 
-(2¹) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud isiku eest makstav sotsiaalmaks arvutatakse riiklike peretoetuste seaduse § 9¹ lõikes 2 nimetatud toetuse summalt. Kui käesoleva seaduse §-s 2¹ nimetatud kuumäär on suurem kui käesolevas lõikes nimetatud toetus, makstakse sotsiaalmaksu kuumääralt.
+(2¹) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud isiku eest makstav sotsiaalmaks arvutatakse perehüvitiste seaduse § 21 lõikes 2 nimetatud toetuse summalt. Kui käesoleva seaduse §-s 2¹ nimetatud kuumäär on suurem kui käesolevas lõikes nimetatud toetus, makstakse sotsiaalmaksu kuumääralt.
 
 (2²) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud isiku eest makstav sotsiaalmaks arvutatakse samas punktis nimetatud abikaasatasu summalt.
 
@@ -67,3 +67,5 @@
 (3¹) Käesoleva paragrahvi lõike 1 punktis 6¹ nimetatud isiku eest makstakse sotsiaalmaksu alates 31. päevast tema töötuna arvele võtmisest arvates.
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud sotsiaalmaksu maksab asutus või avalik-õiguslik juriidiline isik, millele nähakse riigi-, valla või linna eelarves ette vastavad kulud. Käesoleva paragrahvi lõikes 1² nimetatud sotsiaalmaksu maksab loomeliit, kes maksab loometoetust loovisikute ja loomeliitude seaduse alusel. Sotsiaalmaksu maksmise korra kehtestab valdkonna eest vastutav minister.
+
+(5) Sotsiaalkindlustusamet kohaldab käesolevas paragrahvis sätestatud sotsiaalkaitsele sotsiaalseadustiku üldosa seaduse sätteid.

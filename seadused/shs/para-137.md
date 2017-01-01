@@ -1,6 +1,6 @@
 # § 137. Vajaduspõhise peretoetuse taotlemine
 
-(1) Vajaduspõhist peretoetust on õigus taotleda isikul, kellele makstakse perekonnaliikmete hulka kuuluva lapse või laste eest riiklike peretoetuste seaduse alusel lapsetoetust.
+(1) Vajaduspõhist peretoetust on õigus taotleda isikul, kellele makstakse perekonnaliikmete hulka kuuluva lapse või laste eest perehüvitiste seaduse alusel lapsetoetust.
 
 (2) Kui perekonnas on mitu käesoleva paragrahvi lõikes 1 nimetatud isikut, saab vajaduspõhist peretoetust taotleda üks nimetatud isikutest.
 

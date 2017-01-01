@@ -10,16 +10,16 @@
 
 - 2) [Kehtetu]
 
-- 3) isikut tõendavate dokumentide seaduse § 2 lõikes 2 sätestatud dokument.
+- 3) isikut tõendavate dokumentide seaduse § 2 lõikes 2 või §-s 4 sätestatud dokument.
 
 (3) Puuetega inimeste sotsiaaltoetuste taotlemiseks vajalike täiendavate dokumentide loetelu ja taotluse andmete loetelu kehtestab valdkonna eest vastutav minister.
 
 (3¹) Taotluse puuetega inimeste sotsiaaltoetuste määramiseks võib esitada ka koos puude raskusastme tuvastamise taotlusega.
 
-(4) Puuetega inimeste sotsiaaltoetuste taotlemise päevaks loetakse päev, millal Sotsiaalkindlustusamet võtab vastu taotluse koos kõigi vajalike dokumentidega.
+(4) Puuetega inimeste sotsiaaltoetuste taotlemise päevaks loetakse päev, millal Sotsiaalkindlustusamet võtab vastu taotluse.
 
 (4¹) Käesoleva paragrahvi lõikes 1¹ sätestatud juhul loetakse puuetega inimeste sotsiaaltoetuste taotlemise päevaks päev, millal taotlus esitati töötukassale.
 
-(5) Kui puuetega inimeste sotsiaaltoetuste taotlus on saadetud posti teel ning seejuures on lisatud kõik vajalikud dokumendid, loetakse toetuse taotlemise päevaks taotluse lähtekoha postitempli kuupäev.
+(5) Kui puuetega inimeste sotsiaaltoetuste taotlus on saadetud posti teel, loetakse toetuse taotlemise päevaks taotluse lähtekohas postitamise kuupäev.
 
-(6) Kui puuetega inimeste sotsiaaltoetuse taotlusele ei ole lisatud kõiki vajalikke dokumente või taotluses on muid puudusi, teatatakse toetuse taotlejale esimesel võimalusel, millised dokumendid tuleb täiendavalt esitada või millised puudused kõrvaldada ning määratakse dokumentide esitamise või puuduste kõrvaldamise tähtaeg.
+(6) [Kehtetu]
