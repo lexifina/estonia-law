@@ -2,7 +2,7 @@
 
 (1) [Kehtetu]
 
-(2) Tulumaksuga maksustatakse saadud pensionid, toetused, stipendiumid, kultuuri-, spordi- ja teaduspreemiad, hasartmänguvõidud, vanemahüvitise seaduse alusel saadud hüvitised ning spordilähetuse ja loomeliidu poolt loovisikule tema loometööga seotud lähetuse hüvitised ja päevaraha.
+(2) Tulumaksuga maksustatakse saadud pensionid, toetused, stipendiumid, kultuuri-, spordi- ja teaduspreemiad, hasartmänguvõidud, perehüvitiste seaduse alusel saadud hüvitised ning spordilähetuse ja loomeliidu poolt loovisikule tema loometööga seotud lähetuse hüvitised ja päevaraha.
 
 (3) Tulumaksuga ei maksustata:
 
@@ -28,9 +28,9 @@
 
 - 10) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmääras ja korras spordiseaduse §-s 7 nimetatud isikule spordilähetusega ning loomeliidu poolt loovisikule tema loometööga seotud lähetusega seoses makstavat kulude hüvitist ning välislähetuse päevaraha;
 
-- 11) elatist ega elatisabi seaduse alusel saadud elatisabi;
+- 11) elatist ega perehüvitiste seaduse alusel saadud elatisabi;
 
-- 12) kaitseväeteenistuse seaduse § 196 lõike 1, Kaitseliidu seaduse § 61 lõike 5, politsei ja piirivalve seaduse § 7⁵³ ning avaliku teenistuse seaduse § 49 alusel julgeolekuasutuse ametniku, politseiametniku, päästeteenistuja ja vanglaametniku hukkumise, surma ja töövõime vähenemise korral makstavat hüvitist või toetust;
+- 12) avaliku teenistuse seaduse § 49, kaitseväeteenistuse seaduse § 196 lõigete 1 ja 7, Kaitseliidu seaduse § 61 lõigete 4–5, politsei ja piirivalve seaduse § 7⁵³, abipolitseiniku seaduse § 38, päästeseaduse § 41 ning hädaolukorra seaduse § 45 alusel makstavat hüvitist või toetust;
 
 - 13) Kaitseliidu liikmele Kaitseliidu seaduse § 4 lõikes 1 sätestatud ülesannete täitmisel ja lõikes 2 sätestatud tegevustes osalemisel antava toitlustuse maksumust;
 
