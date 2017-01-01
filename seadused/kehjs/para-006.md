@@ -60,9 +60,9 @@
 
 - 27) niisuguse kodulinnu-, sea- või veisefarmi püstitamine, kus saab kasvatada rohkem kui 60 000 lindu, 3000 siga kehamassiga üle 30 kilogrammi, 900 emist, 600 piimalehma, 800 ammlehma või 1200 noorveist, kelleks loetakse üle kaheksa kuu vanuseid lehmmullikaid kuni poegimiseni ja üle kaheksa kuu vanuseid pulle;
 
-- 28) pealmaakaevandamine suuremal kui 25 hektari suurusel alal, allmaakaevandamine või turba mehhaniseeritud kaevandamine;
+- 28) pealmaakaevandamine suuremal kui 25 hektari suurusel alal või turba kaevandamine suuremal kui 150 hektari suurusel alal või allmaakaevandamine;
 
-- 29) pealmaakaevandamisega rikutud maa korrastamine suuremal kui 25 hektari suurusel alal, allmaakaevandamisega või turba mehhaniseeritud kaevandamisega rikutud maa korrastamine;
+- 29) [Kehtetu]
 
 - 30) kõrgepingeliini püstitamine, kui selle pinge on üle 220 kilovoldi ja pikkus üle 15 kilomeetri;
 
@@ -84,7 +84,7 @@
 
 - 1) põllu-, metsa- ja kalamajandus ning maaparandus;
 
-- 2) maavaravaru kaevandamine või kaevise rikastamine, geoloogiline uuring, üldgeoloogiline uurimistöö või maavaravaru kaevandamise lõpetamine;
+- 2) maavara kaevandamine või kaevise rikastamine, maavara geoloogiline uuring, üldgeoloogiline uurimistöö või kaevandatud maa korrastamine;
 
 - 3) energeetika;
 
