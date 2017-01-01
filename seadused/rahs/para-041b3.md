@@ -1,11 +1,11 @@
 # § 41³. Elektroonilise hääletamise kord
 
-(1) Hääletaja saab hääletada elektrooniliselt Riigikogu valimise seaduse § 48² lõikes 2 sätestatud süsteemi kasutades.
+(1) Hääletaja saab käesoleva seaduse § 31 lõike 2 punktis 3 ettenähtud päevadel hääletada elektrooniliselt Riigikogu valimise seaduse § 48² lõikes 1 sätestatud süsteemi kasutades.
 
-(2) Hääletaja tõendab oma isikut digitaalset tuvastamist võimaldava sertifikaadiga, mis on välja antud isikut tõendavate dokumentide seaduse alusel.
+(2) Elektroonilise hääletamise süsteemis tuvastatakse valija isik elektrooniliselt Riigikogu valimise seaduse § 48² lõike 3 punktis 1 sätestatud otsuses kirjeldatud korras.
 
-(3) Pärast hääletaja isiku tuvastamist käesoleva paragrahvi lõikes 2 sätestatud korras kuvatakse hääletajale hääletamissedelil olev tekst.
+(3) Pärast hääletaja isiku tuvastamist kuvatakse hääletajale hääletamissedelil olev tekst.
 
-(4) Hääletaja märgistab vastuse „jah” või „ei” ning kinnitab hääletamist e-identimise ja e-tehingute usaldusteenuste seaduse nõuete kohase digitaalallkirjaga.
+(4) Hääletaja märgistab vastuse „jah” või „ei”. Elektrooniliseks hääletamiseks kasutatav rakendus salastab hääletaja hääle häälte salastamise võtmega. Hääletaja kinnitab hääletamist e-identimise ja e-tehingute usaldusteenuste seaduse nõuete kohase digitaalallkirjaga.
 
 (5) Hääletaja saab pärast hääletamise kinnitamist teate hääle vastuvõtmise kohta.
