@@ -28,7 +28,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 11) riikliku statistika tegijale riikliku statistika seaduses sätestatud ülesannete täitmiseks statistikatöö tegemisel;
 
-- 12) Sotsiaalkindlustusametile sotsiaalhoolekande seaduses, riikliku pensionikindlustuse seaduses, riiklike peretoetuste seaduses ja ohvriabi seaduses sätestatud pensionide, toetuste ja hüvitiste määramiseks ning Euroopa Liidu sotsiaalkindlustust koordineerivate õigusaktide rakendamiseks;
+- 12) Sotsiaalkindlustusametile sotsiaalhoolekande seaduses, riikliku pensionikindlustuse seaduses, perehüvitiste seaduses ja ohvriabi seaduses sätestatud pensionide, toetuste ja hüvitiste määramiseks ning Euroopa Liidu sotsiaalkindlustust koordineerivate õigusaktide rakendamiseks;
 
 - 13) valla- või linnavalitsusele ning sotsiaalteenuste ja -toetuste andmeregistri vastutava töötleja ülesannete täitmisel Sotsiaalministeeriumile seoses füüsilisele isikule toetuse määramise või muu materiaalse abi osutamisega;
 
@@ -71,6 +71,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 - 31) Konkurentsiametile ettevõtja turgu valitseva seisundi kindlaksmääramise, ettevõtjatevaheliste kokkulepete, kooskõlastatud tegevuse, ettevõtjate ühenduste otsuste ja koondumise menetlemisega seotud konkurentsijärelevalve teostamiseks;
 
 - 32) erakondade rahastamise järelevalve komisjonile ulatuses, mis on vajalik komisjonile erakonnaseadusega pandud ülesannete täitmiseks;
+
+- 32¹) Keskkonnaministeeriumile keskkonnatasude rakendamise eesmärgi tagamiseks, tasumäärade kujundamiseks ning nende mõju hindamiseks;
 
 - 33) Keskkonnaametile keskkonnatasude seaduses sätestatud ülesannete täitmiseks;
 
