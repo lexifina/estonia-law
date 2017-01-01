@@ -28,6 +28,8 @@
 
 - 5) hoone energiatõhususe, energiamärgiste ja energiaauditi suhtes kehtestatud nõuete täitmise kontrollimine;
 
+- 5¹) huvipiirkonna määramise nõude täitmise kontrollimine;
+
 - 6) ettevõtjale ja pädevale isikule esitatud nõuete täitmise kontrollimine.
 
 (4) Tehnilise Järelevalve Amet kontrollib juhuvalikut kasutades statistiliselt olulise protsendi ulatuses aasta jooksul antud energiamärgiste nõuetele vastavust. Kontrollimine hõlmab:
