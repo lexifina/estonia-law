@@ -1,6 +1,6 @@
 # § 132. Juurdepääsusertifikaadi vormistamine
 
-(1) Juurdepääsusertifikaat vormistatakse riigi julgeoleku volitatud esindaja turvaelementidega kirjaplangil ja kinnitatakse riigi julgeoleku volitatud esindaja juhi allkirjaga. Juurdepääsusertifikaadil peavad olema vähemalt järgmised andmed:
+(1) Juurdepääsusertifikaadil peavad olema vähemalt järgmised andmed:
 
 - 1) väljaandmise kuupäev ja number;
 
