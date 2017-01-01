@@ -16,7 +16,7 @@
 
 - 6) õppetoetuste ja õppelaenu seaduse alusel makstud vajaduspõhist õppetoetust, vajaduspõhist eritoetust ja õppeasutuse moodustatud eritoetuse fondi vahenditest makstud toetust;
 
-- 7) riiklike peretoetuste seaduse alusel makstud kolmanda ja iga järgmise lapse lapsetoetust 45 euro ulatuses iga nimetatud lapsetoetust saava lapse kohta;
+- 7) perehüvitiste seaduse alusel makstud kolmanda ja iga järgmise lapse lapsetoetust 45 euro ulatuses iga nimetatud lapsetoetust saava lapse kohta;
 
 - 8) käesoleva seaduse alusel makstud vajaduspõhist peretoetust.
 

@@ -1,3 +1,3 @@
 # § 35. Pensionitunnistus
 
-Pensionärile antakse pensionitunnistus, mille vormi kehtestab valdkonna eest vastutav minister.
+Pensionärile antakse pensionitunnistus, mille andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.

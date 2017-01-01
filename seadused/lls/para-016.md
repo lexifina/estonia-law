@@ -18,7 +18,7 @@
 
 - 7) [Kehtetu]
 
-- 8) ei saa vanemahüvitist vanemahüvitise seaduse alusel;
+- 8) ei saa vanemahüvitist perehüvitiste seaduse alusel;
 
 - 9) ei saa töövõimetoetust rohkem kui pool käesoleva seaduse § 18 lõikes 5 nimetatud loometoetuse suurusest.
 

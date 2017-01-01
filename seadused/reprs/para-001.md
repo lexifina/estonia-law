@@ -4,4 +4,4 @@
 
 (2) Käesoleva seadusega sätestatakse õigusvastaselt represseeritud isiku mõiste, õigusvastaselt represseeritud isikutele laienevad soodustused ja toetused ning pensioniõigused. Käesoleva seaduse reguleerimisalasse ei kuulu vara õigusvastane võõrandamine ega sellega kaasnenud tagajärgede leevendamine. Õigusvastaselt represseeritud isiku mõiste käesolevas seaduses on määratletud rahvusvahelise õiguse alusel koos kõigi sellest tulenevate järeldustega.
 
-(3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
+(3) Käesolevas seaduses ettenähtud sotsiaalkaitsele kohaldatakse sotsiaalseadustiku üldosa seaduse sätteid.

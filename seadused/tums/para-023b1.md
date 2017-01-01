@@ -4,4 +4,4 @@
 
 (2) Täiendavat maksuvaba tulu rakendatakse alates lapse sündimise, eestkostja määramise või ülalpidamiskohustuse tekkimise aastast kuni lapse 17-aastaseks saamise aastani osas, mille võrra lapse maksustatav tulu on väiksem lõikes 1 nimetatud maksuvabast tulust.
 
-(3) Vaidluse korral käsitatakse last ülalpidava isikuna lõike 1 tähenduses isikut, kellele makstakse riiklike peretoetuste seaduse §-s 5 sätestatud lapsetoetust.
+(3) Vaidluse korral käsitatakse last ülalpidava isikuna lõike 1 tähenduses isikut, kellele makstakse perehüvitiste seaduse §-s 17 sätestatud lapsetoetust.

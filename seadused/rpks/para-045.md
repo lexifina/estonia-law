@@ -1,19 +1,11 @@
 # § 45. Saamata jäänud pension
 
-(1) Kui posti kaudu makstav pension on välja võtmata vähemalt kuus kuud, peatatakse pensioni maksmine. Pärast vastava avalduse ja isikut tõendavate dokumentide seaduse § 2 lõikes 2 sätestatud dokumendi esitamist makstakse pension välja tagantjärele.
+(1) Kui posti teel makstav pension on välja võtmata vähemalt kaks kuud, peatatakse pensioni maksmine. Pärast vastava avalduse ja isikut tõendavate dokumentide seaduse § 2 lõikes 2 või §-s 4 sätestatud dokumendi esitamist makstakse pension välja tagantjärele.
 
-(2) Pensionäri surma korral maksab Sotsiaalkindlustusamet saamata jäänud riikliku pensioni välja isikule, kellel on õigus saada toitjakaotuspensioni. Vanemal, abikaasal ja teistel perekonnaliikmetel on õigus saada saamata jäänud riiklikku pensioni ka siis, kui nad ei kuulu toitjakaotuspensioniga kindlustatavate isikute hulka.
+(2) [Kehtetu]
 
-(3) Käesoleva paragrahvi mõistes on teisteks perekonnaliikmeteks:
+(3) [Kehtetu]
 
-- 1) laps, lapselaps, abikaasa laps;
+(4) [Kehtetu]
 
-- 2) eestkostja, eestkostetav;
-
-- 3) vend, õde, õe- ja vennalaps;
-
-- 4) vanavanem, vanema abikaasa.
-
-(4) Mitme perekonnaliikme samaaegsel pöördumisel Sotsiaalkindlustusametisse pensionäri surma tõttu saamata jäänud riikliku pensioni nõudega jagatakse saada olev pension nende vahel võrdselt.
-
-(5) Riiklik pension makstakse pöördujale välja, kui avaldus on esitatud kuue kuu jooksul pensionäri surma päevast arvates.
+(5) [Kehtetu]

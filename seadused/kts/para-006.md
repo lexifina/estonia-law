@@ -8,6 +8,8 @@
 
 - 3) pärandi inventuuri tegemisel ja pärandvara valitsemisel pärimisseaduse alusel;
 
-- 4) seaduses ettenähtud juhtudel ja korras kohtu või haldusorgani taotlusel enampakkumise (edaspidi ametlik enampakkumine) läbiviimisel väljaspool täitemenetlust.
+- 4) seaduses ettenähtud juhtudel ja korras kohtu või haldusorgani taotlusel enampakkumise (edaspidi ametlik enampakkumine) läbiviimisel väljaspool täitemenetlust;
+
+- 5) välisriigist laekuva elatise vahendamisel perehüvitiste seaduse alusel.
 
 (2) Kohtutäitur võib keelduda ametitoimingu tegemisest ainult seaduses ettenähtud alustel ja korras.

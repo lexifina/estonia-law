@@ -8,7 +8,11 @@
 
 (4) Teenistuskoha juht võib anda asendusteenistujale eeskujuliku teenistuse eest lisapuhkust kuni kümme päeva.
 
-(5) Asendusteenistuja lapsel on õigus riiklike peretoetuste seaduses sätestatud asendusteenistuja lapse toetusele.
+(5) Asendusteenistuja alaealisel lapsel või alaealisel ülalpeetaval, kui ülalpidamiskohustus tuleneb perekonnaseadusest, on õigus igakuisele asendusteenistuja lapse toetusele.
+
+(5¹) Asendusteenistuja lapse toetuse maksmise ulatuse ja korra kehtestab Vabariigi Valitsus määrusega.
+
+(5²) Sotsiaalkindlustusamet kohaldab käesolevas paragrahvis sätestatud sotsiaalkaitsele sotsiaalseadustiku üldosa seadust ja perehüvitiste seaduse üldsätteid.
 
 (6) Asendusteenistujal on õigus käesoleva seaduse 11. peatükis sätestatud teenistusalastele tagatistele.
 
