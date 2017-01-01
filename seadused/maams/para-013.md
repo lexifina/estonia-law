@@ -1,6 +1,6 @@
 # § 13. Seaduse jõustumine
 
-(1) Käesolev seadus jõustub 1993. aasta 1. juulist.
+(1) Käesolev seadus jõustub 1993.aasta 1. juulist.
 
 (2) [Kehtetu]
 
