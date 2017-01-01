@@ -26,6 +26,6 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 12) teenistusväline füüsiline isik – füüsiline isik, kes ei ole ametnik ega töötaja ametiasutuses, valitsusasutuse hallatava asutuse töötaja ega Eesti Panga töötaja;
 
-- 13) riigi julgeoleku volitatud esindaja – Kaitseministeeriumi põhimääruses määratud Kaitseministeeriumi struktuuriüksus, mille ülesandeks on salastatud välisteabe kaitse korraldamine ja kontroll;
+- 13) riigi julgeoleku volitatud esindaja – Vabariigi Valitsuse määratud valitsusasutuse struktuuriüksus, mille ülesanne on salastatud välisteabe kaitse korraldamine ja kontroll;
 
 - 14) turvaala – konfidentsiaalse, salajase või täiesti salajase taseme riigisaladuse või salastatud välisteabe ja seda sisaldava salastatud teabekandja töötlemiseks lubatav ala.

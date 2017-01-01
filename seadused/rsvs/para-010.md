@@ -2,7 +2,7 @@
 
 Infrastruktuuri ja teabe kaitse riigisaladus on:
 
-- 1) Vabariigi Presidendi Kantselei, Riigikantselei, julgeolekuasutuse, Kaitseministeeriumi, Kaitseväe, Kaitseliidu, Kaitseressursside Ameti, Riigi Infosüsteemi Ameti, Eesti Panga, Siseministeeriumi, Politsei- ja Piirivalveameti ning Välisministeeriumi, sealhulgas välisesinduste valve-, häire-, side- ja infosüsteeme käsitlev teave, välja arvatud käesoleva paragrahvi punktis 2 nimetatud teave ja teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 30 aastaks;
+- 1) Vabariigi Presidendi Kantselei, Riigikantselei, julgeolekuasutuse, Kaitseministeeriumi, Kaitseväe, Kaitseliidu, Kaitseressursside Ameti, Riigi Infosüsteemi Ameti, Eesti Panga, Siseministeeriumi, Politsei- ja Piirivalveameti ning Välisministeeriumi, sealhulgas välisesinduste, ning nende valitsusasutuste hallatavate riigiasutuste valve-, häire-, side- ja infosüsteeme käsitlev teave, välja arvatud käesoleva paragrahvi punktis 2 nimetatud teave ja teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 30 aastaks;
 
 - 1¹) riigikaitseseaduse tähenduses riigikaitseobjektide, välja arvatud käesoleva paragrahvi punktis 1 nimetatud objektide ja avaliku korra tagamiseks oluliste riigikaitseobjektide valve- ja häiresüsteeme ning kaitsemeetmeid käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel kuni 20 aastaks;
 

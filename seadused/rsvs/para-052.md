@@ -34,6 +34,6 @@
 
 (5) Salastatud välisteavet sisaldavad teabekandjad antakse neid valdava asutuse, põhiseadusliku institutsiooni või juriidilise isiku tegevuse lõpetamisel viivitamata üle riigi julgeoleku volitatud esindajale.
 
-(6) Riigi julgeoleku volitatud esindaja ametnikel on õigus kanda ametiülesannete täitmisel teenistusrelva ja kasutada seda käesolevas seaduses sätestatud korras.
+(6) Riigi julgeoleku volitatud esindaja ametnikel on õigus kanda käesolevas seaduses sätestatud ülesannete täitmisel relva ning kasutada seda käesolevas seaduses ja relvaseaduses sätestatud korras.
 
-(7) Riigi julgeoleku volitatud esindaja ametnike poolt ametiülesannete täitmisel kasutatavate teenistusrelvade liigid ja nende käitlemise korra kehtestab valdkonna eest vastutav minister määrusega.
+(7) [Kehtetu]
