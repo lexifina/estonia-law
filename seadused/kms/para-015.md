@@ -8,7 +8,7 @@
 
 - 2) valdkonna eest vastutava ministri määrusega kehtestatud nimekirjas nimetatud ravim, rasestumisvastane vahend, sanitaar- ja hügieenitoode ning puudega isiku isiklikuks tarbeks mõeldud meditsiiniseade meditsiiniseadme seaduse tähenduses ja abivahend sotsiaalhoolekande seaduse tähenduses ja sellise abivahendi kasutada andmine puudega isikule;
 
-- 3) perioodiliselt väljaantav trükis, välja arvatud peamiselt reklaami või erakuulutusi avaldav või peamiselt erootilise või pornograafilise sisuga väljaanne;
+- 3) perioodiliselt väljaantav trükis, välja arvatud peamiselt reklaami või erakuulutusi avaldav või peamiselt erootilise või pornograafilise sisuga väljaanne.
 
 - 4) majutus või majutus koos hommikusöögiga, välja arvatud selle teenusega kaasnev kaup või teenus.
 
@@ -23,6 +23,8 @@
 - 4) peamiselt rahvusvahelisi lende korraldava lennuettevõtja kasutatav õhusõiduk ning selle varustus, seadmed, varuosad, kütus ja muud varud ning reisijale kohapeal tarbimiseks võõrandatav kaup, välja arvatud ühendusesisesel lennul õhusõidukis kaasamüüdav kaup;
 
 - 5) kaup, mis võõrandatakse ja toimetatakse teise liikmesriiki diplomaatilisele esindajale, konsulaarametnikule (välja arvatud aukonsul), erimissiooni või Välisministeeriumi tunnustatud rahvusvahelise organisatsiooni esindajale või esindusele, rahvusvahelise organisatsiooni peakorterile, diplomaatilisele esindusele, konsulaarasutusele, erimissioonile või liidu institutsioonile;
+
+- 5¹) kaup, mis võõrandatakse Eestis asuvale liidu institutsioonile tingimusel, et kauba kogumaksumus käibemaksuta on arve kohaselt vähemalt 53 eurot, välja arvatud kommunaalmaksete ja kütuse puhul vedelkütuse seaduse tähenduses;
 
 - 6) kaup, mis võõrandatakse ja toimetatakse teise liikmesriiki, mis on Põhja-Atlandi Lepingu Organisatsiooni (edaspidi NATO) liikmesriik, mis tahes muu NATO liikmesriigi relvajõudude või nendega kaasas oleva tsiviilkoosseisu ametikohustuste täitmiseks, kui need relvajõud osalevad ühises kaitsetegevuses, või rahvusvahelisele sõjalisele peakorterile;
 
@@ -74,13 +76,15 @@
 
 - 14¹) teenus, mida osutatakse Eestis asuvale rahvusvahelisele sõjalisele peakorterile, kui maksusoodustus on ette nähtud Riigikogus ratifitseeritud välislepingus, või käesoleva paragrahvi lõike 3 punktis 6¹ nimetatud relvajõududele ja nendega kaasas olevale tsiviilkoosseisule ametikohustuste täitmiseks;
 
+- 14²) teenus, mida osutatakse Eestis asuvale liidu institutsioonile tingimusel, et teenuse kogumaksumus käibemaksuta on arve kohaselt vähemalt 53 eurot, välja arvatud kommunaalmaksete ja sideteenuste puhul;
+
 - 15) teenus, mida osutab Riigikogus ratifitseeritud välislepingus ettenähtud tingimusel rahvusvahelise sõjalise peakorteri kantiin, kohvik või mess.
 
 (5) Nullprotsendise käibemaksumääraga maksustatava teenuse osutamist tõendatakse teenuse osutamise kohta sõlmitud lepinguga, tellimiskirjaga, arvega või teenuse osutamist tõendava muu dokumendiga. Maksuhalduril on õigus nõuda teenuse osutamist tõendavaid lisadokumente.
 
-(5¹) Käesoleva paragrahvi lõike 3 punktides 5–6¹ ning lõike 4 punktides 14 ja 14¹ nimetatud juhtudel on nullprotsendise käibemaksumääraga maksustatavat käivet tõendav dokument nõukogu rakendusmäärusega (EL) nr 282/2011, millega sätestatakse ühist käibemaksusüsteemi käsitleva direktiivi 2006/112/EÜ rakendusmeetmed (ELT L 77, 23.03.2011, lk 1–22), kehtestatud käibemaksuvabastustõend.
+(5¹) Käesoleva paragrahvi lõike 3 punktides 5–6¹ ning lõike 4 punktides 14–14² nimetatud juhtudel on nullprotsendise käibemaksumääraga maksustatavat käivet tõendav dokument nõukogu rakendusmäärusega (EL) nr 282/2011, millega sätestatakse ühist käibemaksusüsteemi käsitleva direktiivi 2006/112/EÜ rakendusmeetmed (ELT L 77, 23.03.2011, lk 1–22), kehtestatud käibemaksuvabastustõend.
 
-(5²) Käesoleva paragrahvi lõike 3 punktis 6¹ ja lõike 4 punktis 14¹ nimetatud juhtudel kinnitab ühises kaitsetegevuses osaleva NATO liikmesriigi relvajõudude ja nendega kaasas oleva tsiviilkoosseisu ning rahvusvahelise sõjalise peakorteri õigust nullprotsendise käibemaksumääraga kauba soetamiseks või teenuse saamiseks käesoleva paragrahvi lõikes 5¹ nimetatud käibemaksuvabastustõendil valdkonna eest vastutav minister või tema volitatud ametnik.
+(5²) Käesoleva paragrahvi lõike 3 punktides 5¹ ja 6¹ ning lõike 4 punktides 14¹ ja 14² nimetatud juhtudel kinnitab Eestis asuva liidu institutsiooni ja ühises kaitsetegevuses osaleva NATO liikmesriigi relvajõudude ja nendega kaasas oleva tsiviilkoosseisu ning rahvusvahelise sõjalise peakorteri õigust nullprotsendise käibemaksumääraga kauba soetamiseks või teenuse saamiseks käesoleva paragrahvi lõikes 5¹ nimetatud käibemaksuvabastustõendil valdkonna eest vastutav minister või tema volitatud ametnik.
 
 (6) Sõltumata käesoleva paragrahvi lõike 3 punktis 1 sätestatust, kohaldatakse nullprotsendilise käibemaksumäära asemel maksuvabastust järgmistel juhtudel:
 
