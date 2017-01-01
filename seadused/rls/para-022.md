@@ -30,7 +30,9 @@
 
 - 13¹) elektroonilise dokumendi elektroonilise väljastamise eest, samuti menetluse läbiviimiseks menetlusosalisele elektroonilise dokumendi väljatrüki esmakordse väljastamise eest;
 
-- 14) tsiviilasjas tehtud Eesti kohtulahendite ja muude täitedokumentide tunnustamiseks ja täitmiseks Euroopa Liidu liikmesriigis Euroopa Parlamendi ja nõukogu määruste kohaselt tõendite või kinnituste väljastamine.
+- 14) tsiviilasjas tehtud Eesti kohtulahendite ja muude täitedokumentide tunnustamiseks ja täitmiseks Euroopa Liidu liikmesriigis Euroopa Parlamendi ja nõukogu määruste kohaselt tõendite või kinnituste väljastamine;
+
+- 15) kannatanu varalise kahju hüvitamise tsiviilhagi läbivaatamine kriminaalmenetluses, samuti tsiviilkohtumenetluses, kui tsiviilhagi jäeti kriminaalmenetluses läbi vaatamata kriminaalmenetluse seadustiku § 244¹ alusel.
 
 (2) Riigilõivu tasumisest on vabastatud:
 
@@ -46,4 +48,6 @@
 
 - 6) maavalitsus maareformi seadusest tulenevate hüpoteegipidaja ülesannete täitmise korras hagi esitamisel riigi kasuks seatud hüpoteegi asjas;
 
-- 7) kohtutäitur kohtule täitemenetluse seadustiku alusel täitemenetluse läbiviimisega seotud avalduse ning tsiviilkohtumenetluse seadustiku § 599 alusel täitemenetlusega seotud määruskaebuse esitamisel.
+- 7) kohtutäitur kohtule täitemenetluse seadustiku alusel täitemenetluse läbiviimisega seotud avalduse ning tsiviilkohtumenetluse seadustiku § 599 alusel täitemenetlusega seotud määruskaebuse esitamisel;
+
+- 8) Eesti Vabariik kui kannatanu tsiviilhagi või avalik-õigusliku nõudeavalduse esitamisel kohtumenetluses.
