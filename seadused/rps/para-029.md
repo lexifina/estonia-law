@@ -8,9 +8,9 @@
 
 (4) Konsolideerimisgrupi majandusaasta aruande koostamise kohustusest on vabastatud konsolideeriv üksus, kelle konsolideeritavate üksuste bilansimahud kokku ei ületa 5% konsolideeriva üksuse bilansimahust ja müügitulu ei ületa 5% konsolideeriva üksuse müügitulust.
 
-(5) Konsolideerimisgrupi majandusaasta aruande koostamise kohustusest on vabastatud äriühing, kelle aktsiad või osad kuuluvad lepinguriigis registreeritud konsolideerivale üksusele ning kes on kohustatud koostama ja avalikustama konsolideerimisgrupi auditeeritud majandusaasta aruande. Osaluse määramisel ei võeta arvesse neid aktsiaid või osi, mis kuuluvad asjaomase äriühingu tegevjuhtkonnale ja kõrgema juhtorgani liikmetele.
+(5) Konsolideerimisgrupi majandusaasta aruande koostamise kohustusest on vabastatud tütarettevõtja, kelle kõik aktsiad või osad kuuluvad ühte konsolideerimisgruppi, mille lepinguriigis registreeritud konsolideeriv üksus on kohustatud koostama ja avalikustama konsolideerimisgrupi auditeeritud majandusaasta aruande. Osaluse määramisel ei võeta arvesse neid aktsiaid või osi, mis kuuluvad asjaomase tütarettevõtja tegevjuhtkonnale ja kõrgema juhtorgani liikmetele.
 
-(6) Konsolideerimisgrupi majandusaasta aruande koostamise kohustusest on vabastatud äriühing, kelle aktsiate või osadega esindatud häältest vähemalt 90% kuulub lepinguriigis registreeritud konsolideerivale üksusele, kui vabastamise on kõik äriühingu ülejäänud aktsionärid või osanikud heaks kiitnud ning valitsevat mõju omav konsolideeriv üksus on asukohamaa seaduste kohaselt kohustatud koostama ja avalikustama konsolideerimisgrupi auditeeritud majandusaasta aruande.
+(6) Konsolideerimisgrupi majandusaasta aruande koostamise kohustusest on vabastatud tütarettevõtja, kelle aktsiate või osadega esindatud häältest vähemalt 90 protsenti kuulub ühte konsolideerimisgruppi, mille lepinguriigis registreeritud konsolideeriv üksus on kohustatud koostama ja avalikustama konsolideerimisgrupi auditeeritud majandusaasta aruande, eeldusel et vabastamise on heaks kiitnud kõik selle tütarettevõtja ülejäänud aktsionärid või osanikud.
 
 (7) Käesoleva paragrahvi lõigetes 5 ja 6 sätestatud erandid ei kehti konsolideeriva üksuse suhtes, kes on äriühing, kelle emiteeritud väärtpaberid on võetud kauplemisele Eesti või muu lepinguriigi reguleeritud väärtpaberiturule.
 

@@ -1,25 +1,25 @@
 # § 7. Algdokument
 
-(1) Raamatupidamise algdokument on majandustehingu toimumist kinnitav tõend, millel peavad olema järgmised andmed:
+(1) Raamatupidamise algdokument on tõend, mille sisu ja vorm peavad vajaduse korral võimaldama kompetentsele ja sõltumatule osapoolele tõendada majandustehingu toimumise asjaolusid ja tõepärasust.
 
-- 1) dokumendi nimetus ja number;
+(2) Kui seaduses või selle alusel antud määruses ei ole sätestatud teisiti, peab algdokument sisaldama majandustehingu kohta vähemalt järgmisi andmeid:
 
-- 2) koostamise kuupäev;
+- 1) toimumisaeg;
 
-- 3) tehingu majanduslik sisu;
+- 2) majandusliku sisu kirjeldus;
 
-- 4) tehingu arvnäitajad (kogus, hind, summa);
+- 3) arvnäitajad, näiteks kogus, hind ja summa.
 
-- 5) tehingu osapoolte nimed;
+(3) Kui raamatupidamiskohustuslase tehingupooleks on raamatupidamiskohustuslane, riigiraamatupidamiskohustuslane või välismaa juriidiline isik, peab kauba võõrandamise või teenuse osutamise kohta esitatud arve sisaldama lisaks käesoleva paragrahvi lõikes 2 nimetatule ka arve numbrit või muud identifitseerimistunnust ja tehingupooli identifitseerida võimaldavaid andmeid.
 
-- 6) tehingu osapoolte asu- või elukoha aadressid;
+(4) Majandustehingu kirjendamisel raamatupidamisregistrites tuleb alg- või koonddokumendile lisada viide kirjendile.
 
-- 7) majandustehingut kirjendavat raamatupidamiskohustuslast esindava isiku allkiri (allkirjad), mis kinnitab (kinnitavad) majandustehingu toimumist;
+(5) Algdokument peab olema masintöödeldav. Algdokument võib olla muus püsivat kirjalikku taasesitamist võimaldavas vormis, kui see tuleneb õigusaktist või kui tehingupoolel ei ole masintöödeldava algdokumendi käitlemise võimalust ja selle võimaluse loomine nõuab temalt ebaproportsionaalselt suuri kulutusi või pingutusi.
 
-- 8) vastava raamatupidamiskirjendi järjekorranumber.
+(6) Masintöödeldavus käesoleva seaduse tähenduses on andmevoo tunnus, mis tekib, kui andmevoo loomisel on kasutatud ühtlustatud andmekirjeldust, nii et selleks loodud infotehnoloogilised rakendused suudavad üheselt tuvastada andmevoo sisemise struktuuri ja üksikud faktiväited.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 6–8 sätestatud nõuet ei kohaldata algdokumentidele, kui nendes punktides nimetatud andmed on kajastatud vastavate algdokumentide alusel koostatud koonddokumendis.
+(7) Algdokumentide põhjal koostatud koonddokumendile kohaldatakse algdokumendile kehtestatud nõudeid.
 
-(3) Aruande koostamisel tehtavate reguleerimiskannete algdokumendiks on raamatupidamisõiend. Raamatupidamisõiendil asendab käesoleva paragrahvi lõike 1 punktides 5 ja 6 nõutavaid rekvisiite algdokumendi koostaja nimi.
+(8) Kui raamatupidamisregistrit ei peeta masintöödeldavalt, on reguleerimiskande algdokumendiks raamatupidamisõiend.
 
-(4) Elektroonilisel kujul säilitatavaid algdokumente peab olema võimalik kirjalikult taasesitada.
+(9) Algdokumenti on lubatud üle viia teise vormingusse või teisele teabekandjale, kui üleviimise käigus ei muudeta majandustehingut puudutavaid algdokumendi andmeid ning tagatakse algdokumendi vastavus seaduses sätestatud nõuetele. Sellisel juhul võib raamatupidamiskohustuslane säilitada üksnes muudetud vorminguga või teisel teabekandjal algdokumenti.
