@@ -1,0 +1,3 @@
+# § 129. Seaduse kohaldamine enne käesoleva seaduse jõustumist antud üldgeoloogilise uurimistöö lubadele, uuringulubadele, maavara kaevandamise lubadele ja maa-ainese kaevandamise lubadele
+
+Enne käesoleva seaduse jõustumist antud üldgeoloogilise uurimistöö lubadele, uuringulubadele, maavara kaevandamise lubadele ja maa-ainese kaevandamise lubadele kohaldatakse käesoleva seaduse sätteid. Kuni loodusliku kivimi, setendi, vedeliku või gaasi lasundi või selle osa maavarana arvele võtmiseni kohaldatakse selle looduslikust seisundist eemaldamiseks antud maa-ainese kaevandamise lubadele maavara kaevandamise lubade kohta sätestatud nõudeid, käsitades kaevandatavat materjali täitepinnasena.

@@ -1,0 +1,21 @@
+# § 14. Maapõue ja maavara kaitse põhimõtted
+
+(1) Maapõue seisundit ja kasutamist mõjutava tegevuse korraldamisel tuleb haldusorganil tagada:
+
+- 1) maavara kaevandamisväärsena säilimine juhul, kui ei ole tegemist maavara kaevandamisega, muul viisil looduslikust seisundist eemaldamise, kasutamise ega tarbimisega käesolevas seaduses või selle alusel lubatud ulatuses;
+
+- 2) juurdepääs maavarale;
+
+- 3) maavara majanduslikult otstarbekas ja säästlik kasutamine.
+
+(2) Keskkonnaministeerium või valdkonna eest vastutava ministri volitatud asutus võib lubada maapõue seisundit ja kasutamist mõjutavat tegevust üksnes juhul, kui kavandatav tegevus:
+
+- 1) ei halvenda maavara kaevandamisväärsena säilimise või maavarale juurdepääsu olemasolevat olukorda;
+
+- 2) halvendab maavarale juurdepääsu olemasolevat olukorda, kuid tegevus ei ole püsiva iseloomuga või
+
+- 3) halvendab maavara kaevandamisväärsena säilimise või maavarale juurdepääsu olemasolevat olukorda, kuid tegemist on ülekaaluka avaliku huviga ehitise, sealhulgas tehnovõrgu, rajatise või ehitusseadustiku tähenduses riigikaitselise ehitise (edaspidi riigikaitseline ehitis) ehitamisega, mille jaoks ei ole mõistlikku alternatiivset asukohta.
+
+(3) Mäeeraldisest ei tohi välja jätta maavara, mille kaevandamine ei ole edaspidi majanduslikult või tehnoloogiliselt põhjendatud.
+
+(4) Käesoleva paragrahvi lõikes 3 sätestatut ei rakendata ulatuses, mis on vajalik ohutu töökeskkonna, vara säilimise, keskkonnaohu vältimise või keskkonnariski vähendamise tagamiseks.

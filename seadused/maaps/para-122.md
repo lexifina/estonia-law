@@ -1,0 +1,9 @@
+# § 122. Maavara ning maavarana arvele võtmata kivimi ja setendi loata võtmine
+
+(1) Maavara või maavarana arvele võtmata kivimi või setendi loata võtmise eest, kui luba on nõutav, –
+
+karistatakse rahatrahviga kuni 300 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 400 000 eurot.
