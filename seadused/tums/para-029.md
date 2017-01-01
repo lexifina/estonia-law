@@ -24,6 +24,8 @@
 
 (4¹) Tulumaksuga ei maksustata lõike 4 punktis 5 nimetatud osaluse tagastamisel või sama lõike punktis 6 nimetatud investeerimisfondi likvideerimisel saadud kasu osa, mille aluseks olev investeerimisfondi tulu on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
 
+(4²) Mitteresidendist füüsilisel isikul on õigus lõike 4 punktis 5 nimetatud juhul väärtpaberite võõrandamisel või tagastamisel või sama lõike punktis 6 nimetatud juhul lepingulise investeerimisfondi likvideerimisel saadud kasust maha arvata ja järgnevatele maksustamisperioodidele edasi kanda selliste väärtpaberite võõrandamisel või tagastamisel või lepingulise investeerimisfondi likvideerimisel saadud kahju §-s 39 sätestatud tingimustel.
+
 (5) Tulumaksuga maksustatakse § 15 lõigetes 2 ja 3 nimetatud väljamaksed, mida mitteresident sai residendist juriidiliselt isikult.
 
 (5¹) [Kehtetu]
@@ -44,7 +46,7 @@
 
 (8) [Kehtetu]
 
-(9) Tulumaksuga maksustatakse §-s 19 sätestatud tingimustel Eesti riigi, kohaliku omavalitsuse üksuse, residendi või mitteresidendi poolt Eestis asuva püsiva tegevuskoha kaudu või arvel mitteresidendile makstud pensionid ja stipendiumid, kultuuri-, spordi- ja teaduspreemiad, toetused, abirahad, hasartmänguvõidud ning vanemahüvitise seaduse alusel makstud hüvitised. Tulumaksuga maksustatakse §-des 20–21 sätestatud tingimustel mitteresidendile Eesti Haigekassa, Eesti Töötukassa või residendist kindlustusseltsi poolt või mitteresidendist kindlustusseltsi Eestis asuva püsiva tegevuskoha kaudu või arvel makstud kindlustushüvitised ning Eestis registreeritud pensionifondist tehtud väljamaksed.
+(9) Tulumaksuga maksustatakse §-s 19 sätestatud tingimustel Eesti riigi, kohaliku omavalitsuse üksuse, residendi või mitteresidendi poolt Eestis asuva püsiva tegevuskoha kaudu või arvel mitteresidendile makstud pensionid ja stipendiumid, kultuuri-, spordi- ja teaduspreemiad, toetused, abirahad, hasartmänguvõidud ning perehüvitiste seaduse alusel makstud hüvitised. Tulumaksuga maksustatakse §-des 20–21 sätestatud tingimustel mitteresidendile Eesti Haigekassa, Eesti Töötukassa või residendist kindlustusseltsi poolt või mitteresidendist kindlustusseltsi Eestis asuva püsiva tegevuskoha kaudu või arvel makstud kindlustushüvitised ning Eestis registreeritud pensionifondist tehtud väljamaksed.
 
 (10) Tulumaksuga maksustatakse mitteresidendist kunstnikule või sportlasele seoses tema esinemisega Eestis või seoses tema teoste esitamisega Eestis makstud tasu. Tulumaksuga maksustatakse ka mitteresidendist kolmandale isikule makstud tasu residendist või mitteresidendist kunstniku või sportlase Eestis toimunud tegevuse eest.
 
