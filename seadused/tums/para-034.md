@@ -24,4 +24,4 @@ Ettevõtlustulust ei ole lubatud maha arvata:
 
 - 11) pistist ja altkäemaksu;
 
-- 12) Eestis või välisriigis tasutud sotsiaalkindlustuse maksusid ega makseid, mille tasumise eesmärk oli isikule pensioni-, ravi-, emadus-, töötus-, tööõnnetus- või kutsehaiguskindlustuse tagamine.
+- 12) Eestis või välisriigis tasutud sotsiaalkindlustuse maksusid ega makseid, mille tasumise eesmärk oli isikule pensioni-, ravi-, emadus-, töötus-, tööõnnetus- või kutsehaiguskindlustuse tagamine, kui ettevõtlustulu maksustamisel kohaldatakse sotsiaalmaksuseadust.
