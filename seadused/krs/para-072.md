@@ -12,4 +12,4 @@
 
 - 5) muudel seaduses sätestatud juhtudel.
 
-(2) Riigile või kohaliku omavalitsuse üksusele kuuluva kinnisasja kohta avatud registriosa suletakse omaniku avalduse alusel, kui kinnisasja kinnistusraamatusse kandmine ei ole kohustuslik ja kinnisasi ei ole koormatud piiratud asjaõigusega.
+(2) Riigile või kohaliku omavalitsuse üksusele kuuluva kinnisasja kohta avatud registriosa suletakse omaniku avalduse alusel, kui kinnisasi ei ole koormatud piiratud asjaõigusega.
