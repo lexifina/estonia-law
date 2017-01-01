@@ -1,3 +1,3 @@
-# § 10. Päästeinfosüsteemi vastutav töötleja
+# § 10.
 
-Päästeinfosüsteemi vastutav töötleja on Päästeamet.
+–
