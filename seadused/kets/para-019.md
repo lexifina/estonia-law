@@ -1,6 +1,6 @@
-# § 19. Saastetasumäärad saasteainete heitmisel välisõhku
+# § 19. Saastetasumäärad saasteainete väljutamisel välisõhku
 
-(1) Saastetasumäärad saasteainetonni kohta saasteainete heitmisel välisõhku on järgmised:
+(1) Saastetasumäärad saasteainetonni kohta saasteainete väljutamisel välisõhku on järgmised:
 
 - 1) vääveldioksiid (SO2) ja muud anorgaanilised väävliühendid – alates 2011. aasta 1. jaanuarist – 51 eurot, alates 2012. aasta 1. jaanuarist – 66,21 eurot, alates 2013. aasta 1. jaanuarist – 86,08 eurot, alates 2014. aasta 1. jaanuarist – 111,90 eurot, alates 2015. aasta 1. jaanuarist – 145,46 eurot;
 
@@ -20,7 +20,7 @@
 
 (3) Süsinikdioksiidi (CO2) saastetasumäär tonni kohta on 2 eurot.
 
-(4) Süsinikdioksiidi (CO2) välisõhku heitmise eest maksab saastetasu soojuse tootja vastavalt soojuse tootmisel välisõhku heidetud CO2 kogusele.
+(4) Süsinikdioksiidi (CO2) välisõhku väljutamise eest maksab saastetasu soojuse tootja vastavalt soojuse tootmisel välisõhku heidetud CO2 kogusele.
 
 (5) [Kehtetu]
 
