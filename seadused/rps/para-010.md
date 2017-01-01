@@ -1,5 +1,3 @@
-# § 10. Parandused dokumentides ja registrites
+# § 10. Parandused registrites
 
-(1) Raamatupidamise alg- ja koonddokumentidel olevat informatsiooni ning raamatupidamiskirjendeid ei ole lubatud kustutada ega teha neis õienditeta parandusi. Ebakorrektne raamatupidamiskirjend parandatakse paranduskirjenditega, mis peab sisaldama viidet parandatava raamatupidamiskirjendi järjekorranumbrile. Kui parandus ei põhine algdokumendil, tuleb koostada parandust selgitav raamatupidamisõiend (parandusdokument).
-
-(2) Parandusdokument peab lisaks käesoleva seaduse § 7 lõigetes 1 ja 3 sätestatud rekvisiitidele, mis peavad olema raamatupidamisõiendis, sisaldama paranduse sisu. Varasemat algdokumenti ja raamatupidamiskirjendit tuleb täiendada viitega hilisemale parandusdokumendile ja -kirjendile.
+Kirjendi parandamine või kustutamine on lubatud üksnes juhul, kui kirjend tuleb viia vastavusse alg- või koonddokumendiga. Paranduse sisu või kustutamise põhjus ning paranduse või kustutamise aeg peavad käesoleva seaduse § 12 lõikes 2 nimetatud tähtaja jooksul olema tuvastatavad.
