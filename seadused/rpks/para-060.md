@@ -12,8 +12,8 @@
 
 (2¹) Toitja 3- kuni 14-aastast last, venda, õde või lapselast oma perekonnas kasvataval ühel vanematest, lesel või eestkostjal, kellele oli perioodil 2000. aasta 1. aprillist kuni 2001. aasta 31. detsembrini makstud toitjakaotuspensioni, jätkatakse pensioni maksmist endises suuruses ja tingimustel kuni määratud tähtajani.
 
-(3) Isikul, kellele oli enne kaitseväeteenistuse seaduse jõustumist määratud töövõimetuspension kaitseväeteenistuses teenistusülesannete täitmisel või seoses teenistuskohustustega tekkinud püsiva töövõimetuse alusel, säilib õigus töövõimetuspensionile.
+(3) [Kehtetu]
 
-(4) Isikul, kelle pensionile oli enne kaitseväeteenistuse seaduse jõustumist juurde arvutatud pensionilisa 25 protsenti rahvapensioni määrast kaitseväeteenistuses teenistusülesannete täitmisel või seoses teenistuskohustustega saadud vigastusest või sellega seotud haigusest põhjustatud püsiva töövõimetusega töövõime kaotusega vähemalt 40 protsenti, säilib õigus nimetatud pensionilisale.
+(4) [Kehtetu]
 
 (5) [Kehtetu]

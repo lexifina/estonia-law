@@ -8,7 +8,7 @@
 
 - 3) II maailmasõjast osavõtnule ja Omakaitse liikmele 10 protsenti rahvapensioni määrast.
 
-(1¹) Käesoleva seaduse alusel määratud vanaduspensionile, käesoleva seaduse § 18 lõike 1 punkti 1 alusel arvutatud töövõimetuspensionile ja käesoleva seaduse § 21 lõike 1 punkti 1 alusel arvutatud toitjakaotuspensionile arvutatakse juurde järgmine pensionilisa:
+(1¹) Käesoleva seaduse alusel määratud vanaduspensionile ja käesoleva seaduse § 21 lõike 1 punkti 1 alusel arvutatud toitjakaotuspensionile arvutatakse juurde järgmine pensionilisa:
 
 - 1) ühele vanematest, vanema abikaasale, eestkostjale või peres hooldajale iga lapse kohta, kes on sündinud ajavahemikus 1980. aasta 31. detsembrist kuni 2012. aasta 31. detsembrini ning keda ta on kasvatanud vähemalt kaheksa aastat, kahe pensioni aastahinde suuruses;
 

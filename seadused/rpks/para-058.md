@@ -14,7 +14,9 @@
 
 - 3) III invaliidsusgrupile vastab töövõime kaotus 60 protsenti.
 
-(5) Isikul, kes on vanuses 16 aastat kuni vanaduspensionieani ja kellele on riiklike elatusrahade seaduse alusel määratud invaliidsusgrupp tähtajatult, on õigus nõuda püsiva töövõimetuse suhtes arstliku töövõimetuse ekspertiisi tegemist käesoleva seaduse alusel sätestatud korras.
+(5) Isikul, kes on vanuses 16 aastat kuni vanaduspensioniiga ja kellele on riiklike elatusrahade seaduse alusel määratud invaliidsusgrupp tähtajatult, on õigus taotleda töövõime hindamist töövõimetoetuse seaduses sätestatud korras.
+
+(5¹) Kui isik kasutab käesoleva paragrahvi lõikes 5 sätestatud õigust, tunnistatakse otsus invaliidsusgrupi määramise kohta kehtetuks alates töövõimetoetuse seaduse alusel töövõime hindamise otsuse tegemise kalendrikuule järgnevast kuust.
 
 (6) Välja arvatud käesoleva paragrahvi lõikes 4 sätestatud juhtudel, loetakse 2003. aasta 31. märtsini invaliidsusgrupid vastavaks püsiva töövõimetuse astmetele järgmiselt:
 

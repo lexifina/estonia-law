@@ -4,7 +4,7 @@ Käesolev seadus sätestab järgmised riikliku pensioni liigid:
 
 - 1) vanaduspension;
 
-- 2) töövõimetuspension;
+- 2) [Kehtetu]
 
 - 3) toitjakaotuspension;
 

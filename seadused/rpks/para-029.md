@@ -4,4 +4,4 @@
 
 (2) Pensioni suuruse arvutamisel ümardatakse vähemalt kuue kuu pikkune pensioniõiguslik staaž täisaastaks, alla kuue kuu pikkune pensioniõiguslik staaž jäetakse arvestamata.
 
-(3) Vanadus-, töövõimetus- või toitjakaotuspensionile õigust andva pensionistaaži nõude täitmise kindlakstegemisel lähtutakse ümardamata pensioniõiguslikust staažist.
+(3) Vanadus- või toitjakaotuspensionile õigust andva pensionistaaži nõude täitmise kindlakstegemisel lähtutakse ümardamata pensioniõiguslikust staažist.
