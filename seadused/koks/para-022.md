@@ -32,7 +32,7 @@
 
 - 12) volikogu järgmise koosseisu liikmete arvu määramine;
 
-- 13) valimisringkondade arvu, piiride ja ühtse numeratsiooni ning igas valimisringkonnas mandaatide arvu määramine, valla või linna valimiskomisjoni ja jaoskonnakomisjoni moodustamine, välja arvatud kohaliku omavalitsuse volikogu valimise seaduse § 23 lõikes 3 nimetatud juhul;
+- 13) valimisringkondade arvu, piiride ja ühtse numeratsiooni ning igas valimisringkonnas mandaatide arvu määramine, valla või linna valimiskomisjoni ja jaoskonnakomisjoni moodustamine, välja arvatud kohaliku omavalitsuse volikogu valimise seaduse § 23³ lõikes 1 nimetatud juhul;
 
 - 14) volikogu esimehe, aseesimehe või aseesimeeste valimine;
 

@@ -1,6 +1,6 @@
 # § 12. Kohaliku omavalitsuse üksuse tegevus Vabariigi Valitsuse ettepaneku saamisel
 
-(1) Vabariigi Valitsuse algatatud haldusterritoriaalse korralduse muutmine toimub Eesti territooriumi haldusjaotuse seaduse §-s 8 sätestatud korras, arvestades käesolevas paragrahvis sätestatud erisusi. Eesti territooriumi haldusjaotuse seaduse § 8 lõikes 1, lõike 3 punktis 3 ja lõikes 4 ning kohaliku omavalitsuse volikogu valimise seaduse § 11 lõikes 4 ja § 23 lõikes 4 sätestatut käesolevas seaduses sätestatud Vabariigi Valitsuse algatatud haldusterritoriaalse korralduse muutmise puhul ei kohaldata.
+(1) Vabariigi Valitsuse algatatud haldusterritoriaalse korralduse muutmine toimub Eesti territooriumi haldusjaotuse seaduse §-s 8 sätestatud korras, arvestades käesolevas paragrahvis sätestatud erisusi. Eesti territooriumi haldusjaotuse seaduse § 8 lõikes 1, lõike 3 punktis 3 ja lõikes 4 ning kohaliku omavalitsuse volikogu valimise seaduse § 11 lõikes 4 ja § 17 lõikes 3 sätestatut käesolevas seaduses sätestatud Vabariigi Valitsuse algatatud haldusterritoriaalse korralduse muutmise puhul ei kohaldata.
 
 (2) Kohaliku omavalitsuse üksus teeb pärast Vabariigi Valitsuse ettepaneku saamist järgmised toimingud:
 
