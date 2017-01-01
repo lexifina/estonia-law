@@ -1,6 +1,6 @@
-# § 16. Saastetasu rakendamine saasteainete heitmisel välisõhku
+# § 16. Saastetasu rakendamine saasteainete väljutamisel välisõhku
 
-Saastetasu rakendatakse, kui välisõhku heidetakse paiksest saasteallikast:
+Saastetasu rakendatakse, kui välisõhku heidetakse paiksest heiteallikast:
 
 - 1) vääveldioksiidi (SO2) või muid anorgaanilisi väävliühendeid;
 
