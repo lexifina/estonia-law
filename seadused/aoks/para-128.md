@@ -1,0 +1,9 @@
+# § 128. Registreerimiskohustusega käitaja välisõhu saastamisega seotud aastaaruanne
+
+(1) Registreerimiskohustusega käitaja esitab registreeringu andjale välisõhu saastamisega seotud aastaaruande, mis peab sisaldama:
+
+- 1) põletusseadme korral andmeid kütuse kulu kohta, loomakasvatuse korral loomade arvu kohta, tankla korral naftasaadustuste laadimiskoguste kohta;
+
+- 2) andmeid igast heiteallikast välisõhku väljutatavate saasteainete tegelike heitkoguste kohta.
+
+(2) Registreerimiskohustusega käitaja aastaaruande vormi ja esitamise korra kehtestab valdkonna eest vastutav minister määrusega.

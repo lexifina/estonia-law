@@ -1,0 +1,3 @@
+# § 216. Heitkoguse ühikute tagastamine
+
+Käesoleva seaduse § 168 lõike 1 alusel kehtestatud lubatud heitkoguse ühikute tagastamise nõuet ei rakendata nende heitkoguste suhtes, mis on tõendatud käesoleva seaduse § 155 lõike 3 alusel kehtestatud korra kohaselt ja transporditud maapõues säilitamiseks käitisesse, millel on selleks kehtiv luba vastavalt Euroopa Parlamendi ja nõukogu direktiivile 2009/31/EÜ, milles käsitletakse süsinikdioksiidi geoloogilist säilitamist ning millega muudetakse nõukogu direktiivi 85/337/EMÜ ja direktiive 2000/60/EÜ, 2001/80/EÜ, 2004/35/EÜ, 2006/12/EÜ, 2008/1/EÜ ning määrust (EÜ) nr 1013/2006 (ELT L 140, 05.06.2009, lk 114–135).

@@ -1,0 +1,43 @@
+# § 161. Enampakkumisel saadud tulu kasutamine
+
+(1) Enampakkumisel saadud tulu laekub riigieelarvesse ning seda kasutatakse kooskõlas riigi eelarvestrateegiaga. Igal aastal kajastatakse riigieelarves selle aasta enampakkumise tulude ja kulude maht. Riigi eelarvestrateegias märgitakse enampakkumisest saadud tulu kasutamise kavandatud jaotus, määratakse kliimapoliitikaga seotud meetmete sihtotstarve ning tulu kasutamise eest vastutavad ministrid. Enampakkumise tulust kaetakse kauplemissüsteemi Eestiga seotud enampakkumise halduskulud.
+
+(2) Kauplemisperioodi 2013–2020 enampakkumisel saadud tulu kasutamise ja aruandluse üldtingimused kehtestab Vabariigi Valitsus määrusega.
+
+(3) Käesoleva paragrahvi lõike 1 kohaselt riigi eelarvestrateegias määratud meetmete elluviimiseks võib tulu kasutamise eest vastutav minister kehtestada määrusega enampakkumisest saadud tulu kasutamise tingimused ja korra.
+
+(4) Vähemalt 50 protsenti käesoleva paragrahvi lõikes 1 nimetatud enampakkumisel saadud tulust, sealhulgas Eestile solidaarsuse ja majanduskasvu eesmärgil eraldatud lubatud heitkoguse ühikutest saadud kogutulu või selle tuluga samaväärne summa, kasutatakse kasvuhoonegaaside heitkoguse teket piiravate eesmärkide saavutamise rahastamiseks. Need eesmärgid on:
+
+- 1) vähem keskkonnahäiringut tekitavatele transpordiliikidele ja ühistranspordile ülemineku ergutamine;
+
+- 2) taastuvenergeetika arendamine, et saavutada Eesti eesmärk suurendada taastuvenergia osatähtsust 2020. aastaks 25 protsendini, samuti teiste, ohutule ja säästvale, vähem süsihappegaasi heitmeid tekitavale majandusele üleminekut soodustavate tehnoloogiate väljaarendamine ning Euroopa Liidu eesmärgi suurendada energiatõhusust 2020. aastaks 20 protsendi võrra saavutamisele kaasa aitamine;
+
+- 3) energiatõhususe ja puhaste tehnoloogiate alase teadus- ja arendustegevuse rahastamine sektorites, mis on hõlmatud Euroopa Parlamendi ja nõukogu direktiiviga 2003/87/EÜ;
+
+- 4) energiatõhususe parandamise ja energiasäästu meetmete kasutusele võtmine;
+
+- 5) kasvuhoonegaaside heitkoguse vähendamise ja kliimamuutuste mõjuga kohanemise alase teadus- ja arendustegevuse ning näidisprojektide rahastamine;
+
+- 6) panustamine ülemaailmsesse energiatõhususe ja taastuvenergia fondi ning kohanemisfondi;
+
+- 7) kliimamuutuste mõjuga kohanemine ja kliimamuutuste leevendamine;
+
+- 8) osalemine Eesti ja Euroopa energiatehnoloogiate strateegilise plaani ning Euroopa tehnoloogiaplatvormide algatustes, samuti kliimamuutuste leevendamise poliitika ja energiapoliitika planeerimises ning nende poliitikate tulemuslikkuse seires;
+
+- 9) raadamise vältimise, metsastamise hoogustamise ja metsade ulatuslikuma uuendamise meetmete kasutusele võtmine arenguriikides, kes on ratifitseerinud kliimamuutuste raamkonventsiooni, ning tehnosiirde ja kliimamuutuste ebasoodsa mõjuga kohanemise hõlbustamine nendes riikides;
+
+- 10) süsinikdioksiidi sidumine metsanduses.
+
+(5) Käesoleva paragrahvi lõike 4 punktides 2 ja 4 nimetatud eesmärkide saavutamiseks antavate toetuste hulgas antakse väikeelamutes taastuvenergia kasutuselevõtu ja küttesüsteemide uuendamise toetust.
+
+(6) Käesoleva seaduse § 160 lõikes 2 nimetatud õhusõiduki käitajate lubatud heitkoguse ühikute enampakkumisel saadud kogu tulu kasutatakse järgmiste kasvuhoonegaaside heitkoguse teket piiravate eesmärkide saavutamise rahastamiseks:
+
+- 1) käesoleva paragrahvi lõike 4 punktides 1 ja 5–10 nimetatud eesmärkide saavutamise meetmete elluviimine;
+
+- 2) kliimamuutuste leevendamis- ja kohanemisprotsessiga seotud teadus- ja arendustegevus, eriti aeronautika ja õhutranspordi valdkonnas.
+
+(7) Lubatud heitkoguse ühikutega kauplemisest saadavate vahendite kasutamiseks võib vahendite kasutaja sõlmida halduslepingu riigi osalusega eraõigusliku juriidilise isikuga halduskoostöö seaduses sätestatud tingimustel ja korras, kohaldamata nimetatud seaduse § 6 lõiget 2. Halduslepinguga võib muu hulgas isikutele üle anda toetuste andmise ülesande ning kõigi selle ülesande täitmiseks vajalike toimingute sooritamise õiguse.
+
+(8) Käesoleva paragrahvi lõikes 7 nimetatud halduslepingu täitmise üle teostab järelevalvet halduslepingu sõlminud vahendite kasutaja.
+
+(9) Kui haldusleping lõpetatakse ühepoolselt või esineb muu põhjus, mis takistab käesoleva paragrahvi lõikes 7 nimetatud halduslepingu alusel haldusülesande saanud isikul jätkata haldusülesande täitmist, korraldab haldusülesande edasise täitmise vahendite kasutaja, kes on sõlminud asjaomase halduslepingu.
