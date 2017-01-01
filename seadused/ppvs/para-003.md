@@ -31,3 +31,7 @@
 (4²) Politsei poolt ajutiselt valvatavate objektide loetelu, objektide valve teostamise viisid ning ajalise kestuse määrab Politsei- ja Piirivalveameti peadirektor käskkirjaga.
 
 (5) Otsingu- ja päästetöö, sealhulgas Eesti merealal ning Peipsi, Lämmi- ja Pihkva järvel ning muus piiriveekogus merereostuse avastamise ja likvideerimise korra kehtestab Vabariigi Valitsus määrusega.
+
+(6) Politsei- ja Piirivalveamet menetleb käesoleva paragrahvi lõikes 1 sätestatud ülesannetega seoses talle saabunud või Häirekeskuse vastuvõetud hädaabiteadet.
+
+(7) Hädaabiteadete menetlemise korra kehtestab Vabariigi Valitsus määrusega.
