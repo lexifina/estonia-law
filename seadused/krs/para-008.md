@@ -4,6 +4,6 @@
 
 (2) Käesoleva paragrahvi 1. lõikes nimetatud registriosa loetakse kinnisasja suhtes kinnistusraamatuks.
 
-(3) Riigile või kohaliku omavalitsuse üksusele kuuluv kinnisasi kantakse kinnistusraamatusse, kui see koormatakse asjaõigusega või kui kande tegemist soovib omanik.
+(3) [Kehtetu]
 
 (4) Kinnistusregistriosa avatakse omaniku avalduse alusel.
