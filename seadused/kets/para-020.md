@@ -1,6 +1,6 @@
-# § 20. Saastetasumäärad saasteainete heitmisel veekogusse, põhjavette ja pinnasesse
+# § 20. Saastetasumäärad saasteainete väljutamisel veekogusse, põhjavette ja pinnasesse
 
-(1) Saastetasumäärad saasteaine ühe tonni heitmisel veekogusse, põhjavette või pinnasesse on järgmised:
+(1) Saastetasumäärad saasteaine ühe tonni väljutamisel veekogusse, põhjavette või pinnasesse on järgmised:
 
 - 1) orgaanilised ained, välja arvatud käesoleva lõike punktides 6 ja 7 nimetatud, ümberarvestatuna nende lagundamise biokeemiliseks hapnikutarbeks seitsme ööpäeva jooksul (BHT7) – alates 2011. aasta 1. jaanuarist – 1379 eurot, alates 2012. aasta 1. jaanuarist – 1392 eurot, alates 2013. aasta 1. jaanuarist – 1406 eurot, alates 2014. aasta 1. jaanuarist – 1420 eurot, alates 2015. aasta 1. jaanuarist – 1435 eurot;
 

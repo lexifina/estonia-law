@@ -1,4 +1,4 @@
-# § 17. Saastetasu rakendamine saasteainete heitmisel veekogusse, põhjavette ja pinnasesse
+# § 17. Saastetasu rakendamine saasteainete väljutamisel veekogusse, põhjavette ja pinnasesse
 
 (1) Saastetasu rakendatakse, kui veekogusse, põhjavette või pinnasesse heidetakse:
 
