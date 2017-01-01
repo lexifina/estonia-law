@@ -1,6 +1,6 @@
 # § 46. Tulumaksu tasumine ja tagastamine
 
-(1) Maksu- ja Tolliamet arvutab juurdemaksmisele kuuluva maksusumma (juurdemakse) ning saadab maksumaksjale sellekohase kirjaliku maksuteate. Abikaasad, kes esitasid ühise tuludeklaratsiooni, vastutavad juurdemaksmisele kuuluva tulumaksu tasumise eest solidaarselt ning nendele väljastatakse ühine maksuteade. Mitteresidendile maksuteadet ei väljastata, välja arvatud § 44 lõikes 5² nimetatud juhul.
+(1) Maksu- ja Tolliamet arvutab juurdemaksmisele kuuluva maksusumma (juurdemakse) ning saadab maksumaksjale sellekohase kirjaliku maksuteate. Mitteresidendile maksuteadet ei väljastata, välja arvatud § 44 lõikes 5² nimetatud juhul.
 
 (1¹) Kui maksumaksja kasutab § 37 lõikes 10 sätestatud õigust, arvutatakse juurdemakse kasvava metsa raieõiguse ja raiutud metsamaterjali võõrandamisest saadud kasult hiljemalt kasu saamise kalendriaastale järgneva kolmanda kalendriaasta eest esitatud tuludeklaratsiooni alusel.
 
@@ -14,4 +14,4 @@
 
 (5) Mitteresident, kes sai maksustatavat ettevõtlustulu, § 44 lõikes 4 nimetatud kasu või § 44 lõikes 5¹ nimetatud tulu, tasub juurdemaksmisele kuuluva maksusumma kolme kuu jooksul pärast § 44 lõikes 4, 5 või 5¹ sätestatud tuludeklaratsiooni esitamise tähtpäeva Maksu- ja Tolliameti pangakontole. Mitteresident, kes kasutab § 37 lõikes 10 sätestatud õigust, tasub juurdemakse Maksu- ja Tolliameti pangakontole kolme kuu jooksul pärast selle tuludeklaratsiooni esitamise tähtpäeva, mille alusel juurdemakse arvutatakse.
 
-(6) Füüsilise isiku poolt enammakstud maksusumma tagastab Maksu- ja Tolliamet maksudeklaratsioonil näidatud maksumaksja või tema abikaasa pangakontole või maksumaksja kirjaliku avalduse alusel kolmanda isiku pangakontole, välja arvatud maksukorralduse seaduses ettenähtud juhtudel. Enammakstud maksusumma tuleb tagastada hiljemalt lõikes 3 sätestatud tähtpäevaks, lõikes 4 nimetatud maksumaksja puhul aga lõikes 4 nimetatud tähtpäevaks.
+(6) Füüsilise isiku poolt enammakstud maksusumma tagastab Maksu- ja Tolliamet maksudeklaratsioonil näidatud maksumaksja pangakontole või maksumaksja kirjaliku avalduse alusel kolmanda isiku pangakontole, välja arvatud maksukorralduse seaduses ettenähtud juhtudel. Enammakstud maksusumma tuleb tagastada hiljemalt lõikes 3 sätestatud tähtpäevaks, lõikes 4 nimetatud maksumaksja puhul aga lõikes 4 nimetatud tähtpäevaks.
