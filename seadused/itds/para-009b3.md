@@ -1,6 +1,6 @@
 # § 9³. Foto või näokujutise dokumenti kandmine
 
-(1) Dokumenti kantakse dokumendi kasutaja foto või näokujutis, mis võimaldab dokumendi kasutaja isikusamasust üheselt kontrollida. Foto peab võimaldama näokujutise kandmist dokumenti ja näokujutise töötlemist. Fotol või näokujutisel peab isiku nägu alalõuast kuni otsmiku ülemise osani ning paremast kõrvast kuni vasaku kõrvani olema selgelt nähtav ning minimaalsete varjudega.
+(1) Dokumenti kantakse dokumendi kasutaja foto või näokujutis, mis võimaldab dokumendi kasutaja isikusamasust üheselt kontrollida. Foto peab võimaldama näokujutise kandmist dokumenti ja näokujutise töötlemist.
 
 (2) Dokumenti kantud fotol või näokujutisel võib isik olla peakattega usulistel põhjustel tingimusel, et peakatte kandmine on usulises ühenduses kohustuslik ja on täidetud käesoleva paragrahvi lõikes 1 sätestatud nõuded.
 

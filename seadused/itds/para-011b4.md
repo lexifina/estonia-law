@@ -16,4 +16,4 @@
 
 (5³) Kui käesoleva paragrahvi lõigetes 5¹ ja 5² nimetatud kolmanda riigi kodanik on alla 15-aastane või piiratud teovõimega täisealine isik, pöördub ta elamisloakaardi väljaandmise taotluse esitamiseks Eesti konsulaarametniku poole isiklikult koos seadusliku esindajaga, kes esitab taotluse elamisloakaardi väljaandmiseks eelnimetatud kolmanda riigi kodaniku eest.
 
-(6) Biomeetriliste andmetega dokumendi taotlemiseks ei pea isiklikult Politsei- ja Piirivalveametisse, Välisministeeriumisse või Eesti konsulaarametniku poole pöörduma, kui taotleja viimasest elamisloa, tööloa, elamisõiguse või isikut tõendava dokumendi väljaandmise menetluses toimunud daktüloskopeerimisest ei ole möödunud üle kahe aasta ja biomeetrilised andmed ei ole muutunud.
+(6) Biomeetriliste andmetega dokumendi taotlemiseks ei pea isiklikult Politsei- ja Piirivalveametisse, Välisministeeriumisse või Eesti konsulaarametniku poole pöörduma, kui taotleja elamisloa, tööloa, elamisõiguse või isikut tõendava dokumendi väljaandmise menetluses toimunud daktüloskopeerimisel võetud sõrmejäljed võimaldavad isiku tuvastamist ja vastavad valdkonna eest vastutava ministri määrusega kehtestatud nõuetele.

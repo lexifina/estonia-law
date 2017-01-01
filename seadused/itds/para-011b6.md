@@ -6,7 +6,7 @@
 
 (3) Dokumendi taotluse esitamisel taotleja daktüloskopeeritakse.
 
-(4) Dokumendi taotluse esitamisel esitab taotleja oma foto. Fotol peab isik olema üheselt tuvastatav, foto peab võimaldama näokujutise töötlemist ning ei tohi olla tehtud varem kui kuus kuud enne taotluse esitamist. Taotleja ei pea esitama oma fotot, kui taotluse esitamisel võetakse tema näokujutis.
+(4) Dokumendi taotluse esitamisel esitab taotleja oma foto, mis võimaldab tema üheselt tuvastamist. Taotleja ei pea esitama oma fotot, kui taotluse esitamisel võetakse tema näokujutis.
 
 (5) Kui isikul puuduvad kõik sõrmed või tema püsiv terviseseisund ei võimalda teda daktüloskopeerida, siis seda ei tehta. Terviseseisund, mille tõttu isikut ei ole võimalik daktüloskopeerida, peab olema isiku poolt tõendatud.
 
@@ -18,4 +18,4 @@
 
 (9) Dokumenti tehakse märge, millised sõrmejäljekujutised on dokumenti kantud.
 
-(10) Dokumendi taotlejat ei pea daktüloskopeerima, kui tema viimasest daktüloskopeerimisest ei ole möödunud üle kahe aasta ja biomeetrilised andmed ei ole muutunud.
+(10) Kui isik on elamisloa, elamisõiguse, tööloa või isikut tõendava dokumendi taotluse menetluses daktüloskopeeritud ning daktüloskopeerimisel võetud sõrmejäljed võimaldavad isiku tuvastamist ja vastavad valdkonna eest vastutava ministri määrusega kehtestatud nõuetele, ei pea taotlejat daktüloskopeerima.

@@ -12,8 +12,8 @@
 
 (6) Isikult tema kinnipidamiskohas Eestis dokumendi taotluse vastuvõtmiseks esitab vangla direktor kinnituse, mis tõendab vanglas kinni peetava isiku vajadust ületada riigipiiri.
 
-(7) Alla 6-aastast isikut ei daktüloskopeerita kolmanda riigi kodaniku elamisloa ja elamisõiguse taotluse esitamisel ning elamisloakaardi taotlemisel ja tema suhtes ei kohaldata biomeetriliste andmetega dokumendi taotlemisel isikliku ilmumise nõuet.
+(7) Valdkonna eest vastutav minister kehtestab määrusega vanuse alampiiri, millest nooremat isikut ei daktüloskopeerita reisidokumendi, kolmanda riigi kodaniku elamisloa või elamisõiguse taotluse esitamisel ning elamisloakaardi taotlemisel ja millest noorema isiku suhtes ei kohaldata biomeetriliste andmetega dokumendi taotlemisel isikliku ilmumise nõuet.
 
-(7¹) Alla 12-aastast isikut ei daktüloskopeerita reisidokumendi taotluse esitamisel ja tema suhtes ei kohaldata biomeetriliste andmetega reisidokumendi taotlemisel isikliku ilmumise nõuet.
+(7¹) [Kehtetu]
 
-(8) Biomeetriliste andmetega dokumendi taotlemisel käesoleva paragrahvi lõigetes 7 ja 7¹ nimetatud isikule ei pea tema seaduslik esindaja taotluse esitamiseks isiklikult pöörduma dokumendi väljaandmiseks pädevasse asutusse või Eesti konsulaarametniku poole, kui seaduslikule esindajale on välja antud käesoleva seaduse § 15 lõikes 4 nimetatud dokument või tal on kehtiv Eesti elamisluba.
+(8) Biomeetriliste andmetega dokumendi taotlemisel käesoleva paragrahvi lõikes 7 nimetatud isikule ei pea tema seaduslik esindaja taotluse esitamiseks isiklikult pöörduma dokumendi väljaandmiseks pädevasse asutusse või Eesti konsulaarametniku poole, kui seaduslikule esindajale on välja antud käesoleva seaduse § 15 lõikes 4 nimetatud dokument või tal on kehtiv Eesti elamisluba.

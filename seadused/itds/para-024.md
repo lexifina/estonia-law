@@ -1,10 +1,12 @@
 # § 24. Eesti kodaniku reisidokumendi kehtivusaeg
 
-(1) Eesti kodaniku pass antakse välja kehtivusajaga kuni viis aastat.
+(1) Eesti kodaniku pass antakse välja kehtivusajaga kuni kümme aastat.
 
 (2) [Kehtetu]
 
-(3) Lisapass antakse kehtivusajaga kuni viis aastat, kuid mitte kauemaks kui varem väljaantud Eesti kodaniku passi kehtivusajaks.
+(2¹) Alla 15-aastasele Eesti kodanikule antakse Eesti kodaniku pass välja kehtivusajaga kuni viis aastat.
+
+(3) Lisapass antakse kehtivusajaga kuni kümme aastat, kuid mitte kauemaks kui varem väljaantud Eesti kodaniku passi kehtivusajaks.
 
 (4) Diplomaatiline pass antakse kehtivusajaga kuni:
 
@@ -20,7 +22,7 @@
 
 - 5) viis aastat Riigikohtu esimehele, kuid mitte kauemaks kui tema ametivolituste lõppemiseni;
 
-- 6) viis aastat õiguskantslerile, kuid mitte kauemaks kui tema ametivolituste lõppemiseni;
+- 6) seitse aastat õiguskantslerile, kuid mitte kauemaks kui tema ametivolituste lõppemiseni;
 
 - 7) viis aastat riigikontrolörile, kuid mitte kauemaks kui tema ametivolituste lõppemiseni;
 
@@ -30,7 +32,7 @@
 
 - 10) viis aastat kaitseväe juhatajale, kuid mitte kauemaks kui tema ametivolituste lõppemiseni;
 
-- 11) kuni kolm aastat käesoleva seaduse § 22 lõikes 3 nimetatud isikule;
+- 11) viis aastat käesoleva seaduse § 22 lõikes 3 nimetatud isikule;
 
 - 12) viis aastat Välisministeeriumi koosseisuvälisele teenistujale ja temaga välislähetuses kaasas viibivale perekonnaliikmele, kuid mitte kauemaks kui üks kuu pärast koosseisuvälise teenistuja välislähetuse lõppemist;
 
