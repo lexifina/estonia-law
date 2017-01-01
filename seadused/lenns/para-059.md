@@ -8,7 +8,7 @@
 
 (2) Lennuvälja või kopteriväljaku teenuste kasutamise eest võetavad tasud on tasud lennuväljal või kopteriväljakul osutatud teenuste eest – maandumistasu, parkimistasu, reisijatasu, starditasu ja lennundusjulgestustasu.
 
-(3) Tasude määrad kehtestab teenuse osutaja. Tasude määramisel ja allahindluste tegemisel peab lähtuma Rahvusvahelise Tsiviillennunduse Organisatsiooni tasude määramise põhimõtetest ning Euroopa Parlamendi ja nõukogu määrusest (EÜ) nr 550/2004 ja Euroopa Komisjoni määrusest (EÜ) nr 1794/2006, milles sätestatakse aeronavigatsiooniteenuste ühine maksustamiskava (ELT L 341, 7.12.2006, lk 3–16), arvestades, et tasude suurus ja allahindluse tingimused peavad olema selgelt määratletud ja kehtima kõigile kehtestatud tingimustele vastavatele teenuse kasutajatele ning olema avalikustatud.
+(3) Tasude määrad kehtestab teenuse osutaja. Tasude määramisel ja allahindluste tegemisel peab lähtuma Euroopa Lennuliikluse Ohutuse Organisatsiooni tasude määramise põhimõtetest, Euroopa Parlamendi ja nõukogu määrusest (EÜ) nr 550/2004 ja komisjoni rakendusmäärusest (EL) nr 391/2013, milles sätestatakse ühine aeronavigatsioonitasude süsteem (ELT L 128, 09.05.2013, lk 31–58), arvestades, et tasude suurus ja allahindluse tingimused peavad olema selgelt kindlaks määratud ja kehtima kõigile kehtestatud tingimustele vastavatele teenuse kasutajatele ning olema avalikustatud.
 
 (4) Tasud avaldatakse lennundusteabe ringkirjas (Aeronautical Information Circular – AIC) vähemalt 30 päeva enne nende jõustumist ning lennundusteabe kogumikus.
 
