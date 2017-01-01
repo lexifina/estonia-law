@@ -12,6 +12,6 @@
 
 - 3) rahvatervise seaduse alusel hoolekandeasutusele kehtestatud tervisekaitsenõuetele.
 
-(4) Sõidukulud hüvitatakse sotsiaalse rehabilitatsiooni teenuse osutamise koha ja õigustatud isiku elukoha lühima kahekordse vahemaa ning kilomeetrikulu piirmäära ja kuludokumentide alusel. Sõidukulusid ei hüvitata tagasiulatuvalt rohkem kui eelmise eelarveaasta eest.
+(4) [Kehtetu]
 
-(5) Valdkonna eest vastutav minister kehtestab määrusega sõidukulude piirmäära ühe kilomeetri kohta, sõidu- ja majutuskulude hüvitamise korra ning sõidu- ja majutuskulude maksimaalse maksumuse õigustatud isiku ja alla 16-aastase õigustatud isiku saatja kohta ühes kalendriaastas.
+(5) Sõidu- ja majutuskulude maksimaalse maksumuse ning hüvitamise tingimused ja korra õigustatud isiku ja õigustatud isiku saatja kohta ühes kalendriaastas kehtestab valdkonna eest vastutav minister määrusega.

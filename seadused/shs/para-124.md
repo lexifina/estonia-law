@@ -2,9 +2,9 @@
 
 (1) Perevanem on füüsiline isik, kes elab ööpäevaringselt koos asenduskodu perega.
 
-(2) Perevanem peab olema teovõimeline isik, kes:
+(2) Perevanem peab olema isik, kes:
 
-- 1) vastab käesoleva seaduse § 129 lõikes 1 sätestatud nõuetele;
+- 1) vastab käesoleva seaduse § 129 lõike 1 punktides 1–6 sätestatud nõuetele;
 
 - 2) on vähemalt 25-aastane;
 
@@ -16,7 +16,7 @@
 
 (5) Perevanem võib töölepingu alusel töötada või muu lepingu alusel teenuseid osutada asenduskodus viibiva lapse eestkostja ülesandeid täitva või eestkostjaks määratud kohaliku omavalitsuse üksuse nõusolekul, kui töötamine või teenuste osutamine ei takista perevanemal käesolevast seadusest tulenevate kohustuste täitmist.
 
-(6) Perevanem võib asenduskoduteenuse osutamisel kasutada kolmanda isiku abi 42 kalendripäeval aastas. Kolmas isik peab vastama käesoleva paragrahvi lõikes 2 nimetatud perevanemale kehtestatud nõuetele.
+(6) [Kehtetu]
 
 (7) Perevanema vastavust käesolevas paragrahvis kehtestatud nõuetele kontrollib asenduskoduteenuse osutaja.
 

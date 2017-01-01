@@ -1,9 +1,29 @@
 # § 141. Sotsiaalteenuste ja -toetuste andmeregister
 
-(1) Sotsiaalteenuste ja -toetuste andmeregister on riigi infosüsteemi kuuluv keskne andmekogu, mis on asutatud juhtumikorralduse põhimõttel tehtava sotsiaaltöö dokumenteerimiseks ja menetlemiseks, sotsiaalteenuste ja -toetuste ning muu abi andmise dokumenteerimiseks ja menetlemiseks, lapsendamise ja eestkoste korraldamiseks ning sotsiaalhoolekandealase teabe ja kohaliku omavalitsuse makstavate, isikute individuaalsest abivajadusest, toimetulekuvõimest või majanduslikust olukorrast mittesõltuvate sotsiaaltoetuste kohta käiva teabe ja statistika kogumiseks.
+(1) Sotsiaalteenuste ja -toetuste andmeregister on riigi infosüsteemi kuuluv keskne andmekogu, mis on asutatud järgmistel eesmärkidel:
 
-(2) Sotsiaalteenuste ja -toetuste andmeregistri asutab ning selle põhimääruse ja andmete säilitamise tähtaja kehtestab Vabariigi Valitsus määrusega.
+- 1) sotsiaalteenuste ja -toetuste ning muu abi osutamise menetlemine ja dokumenteerimine;
+
+- 2) juhtumikorralduse põhimõttel tehtava sotsiaaltöö toimingute läbiviimine ja dokumenteerimine;
+
+- 3) lapsendamise ja eestkoste korraldamine ja dokumenteerimine;
+
+- 4) sotsiaalhoolekandealase teabe ja statistika kogumine.
+
+(2) Vabariigi Valitsus kehtestab määrusega sotsiaalteenuste ja -toetuste andmeregistri põhimääruse, milles sätestatakse:
+
+- 1) andmekogu volitatud töötleja;
+
+- 2) vastutava ja volitatud töötleja ülesanded;
+
+- 3) andmekogusse kogutavate andmete koosseis ja registrisse kandmise kord;
+
+- 4) andmetele juurdepääsu ja andmete väljastamise kord;
+
+- 5) andmete säilitamine;
+
+- 6) muud korraldusküsimused.
 
 (3) Sotsiaalteenuste ja -toetuste andmeregistri vastutav töötleja on Sotsiaalministeerium.
 
-(4) Sotsiaalteenuste ja -toetuste andmeregistri asutamise ja pidamise kulud kaetakse riigieelarvest.
+(4) [Kehtetu]

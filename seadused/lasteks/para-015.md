@@ -14,7 +14,7 @@
 
 (3) Sotsiaalkindlustusamet rakendab järgmisi lapsi ja peresid toetavaid riiklikke meetmeid:
 
-- 1) rahvusvahelise lapsendamise korraldamine ja rahvusvahelise lapsendamise komisjoni teenindamine;
+- 1) riigisisese ja rahvusvahelise lapsendamise korraldamine ning rahvusvahelise lapsendamise komisjoni teenindamine;
 
 - 2) lastekaitsealase statistika kogumine;
 

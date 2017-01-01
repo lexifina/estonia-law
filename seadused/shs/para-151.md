@@ -2,7 +2,7 @@
 
 Tegevusluba on nõutav järgmiste sotsiaalteenuste osutamiseks:
 
-- 1) riigi või kohaliku omavalitsuse üksuse rahastatav lapsehoiuteenus;
+- 1) lapsehoiuteenus;
 
 - 2) asenduskoduteenus;
 

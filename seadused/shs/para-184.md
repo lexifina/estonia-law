@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse § 59 lõike 1 punkt 4, § 176 punktid 1–2, 4–9 ja 11, § 177 punkt 3, § 179 punkt 4 ja § 180 jõustuvad 2016. aasta 1. juulil.
 
-(4) Käesoleva seaduse § 176 punkt 3 jõustub 2017. aasta 1. jaanuaril.
+(4) [Kehtetu]
 
 (5) Käesoleva seaduse § 52 lõige 2, § 55 lõike 1 punkt 5 ja lõige 2 jõustuvad 2018. aasta 1. jaanuaril.
 

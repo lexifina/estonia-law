@@ -4,7 +4,7 @@
 
 - 1) alaealisel isikul;
 
-- 2) alates 18. eluaastast tööealisel isikul, kellel on tuvastatud osaline töövõime või töövõime puudumine;
+- 2) alates 18. eluaastast tööealisel isikul, kellel on puue puuetega inimeste sotsiaaltoetuste seaduse § 2 tähenduses või kellel on tuvastatud osaline või puuduv töövõime töövõimetoetuse seaduse alusel;
 
 - 3) riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud isikul.
 
@@ -20,9 +20,9 @@
 
 (3) Tasu maksmise kohustuse ülevõtmise taotlemise õigust, välja arvatud individuaalse abivahendi korral, ei ole hoolekandeasutuses, vangistuses või eelvangistuses viibival isikul.
 
-(4) Abivahendi kasutamise vajaduse tuvastab sõltuvalt abivahendi keerukusest perearst, eriarstiabi osutav eriarst või käesoleva seaduse §-s 68 sätestatud nõuetele vastav rehabilitatsioonimeeskond.
+(4) [Kehtetu]
 
-(5) Abivahendi kasutamise vajaduse tuvastaja kehtestab abivahendite loeteluga seostatult valdkonna eest vastutav minister määrusega.
+(5) Valdkonna eest vastutav minister kehtestab määrusega abivahendi kasutamise vajaduse tuvastaja sõltuvalt abivahendi keerukusest.
 
 (6) Kui käesoleva paragrahvi lõikes 1 või 2 nimetatud isiku kasutuses on abivahend, mille eest tasu maksmise kohustus on üle võetud, on sellel isikul õigus taotleda uue, sama nimetusega abivahendi eest tasu maksmise kohustuse ülevõtmist pärast isiku kasutuses oleva abivahendi kasutusaja lõppemist.
 
