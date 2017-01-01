@@ -20,7 +20,7 @@
 
 - 3) võtab vastu ülikooli eelarve, kinnitab finantsplaani ja majandusaasta aruande;
 
-- 4) annab hinnangu ülikooliseaduse § 50¹ lõikest 4 tuleneva tulemuslepingu täitmisele;
+- 4) annab hinnangu ülikooliseaduse § 50¹ lõikest 5 tuleneva halduslepingu täitmisele;
 
 - 5) täidab ülikooliseaduse § 13³ lõikes 1 nimetatud ülikooli nõukogu ülesandeid;
 

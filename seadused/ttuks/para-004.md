@@ -22,7 +22,7 @@
 
 - 4) kinnitab ülikooli eelarve täitmise ja majandusaasta aruande;
 
-- 5) annab hinnangu ülikooliseaduse § 50¹ lõikest 4 tuleneva tulemuslepingu täitmisele;
+- 5) annab hinnangu ülikooliseaduse § 50¹ lõikest 5 tuleneva halduslepingu täitmisele;
 
 - 6) valib rektori ja kinnitab ta ametisse, kui nõukogu ei ole ühe kuu jooksul pärast rektori valimist kasutanud käesoleva seaduse § 5 lõike 3 punktis 10 nimetatud vetoõigust;
 
