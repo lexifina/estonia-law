@@ -18,7 +18,7 @@
 
 (5) Riiklikust koolitustellimusest ja tegevustoetusest saadud rahalisi vahendeid võib kasutada ainult erakooli õppetegevuseks, investeeringuteks ja infrastruktuursete kulude katmiseks.
 
-(6) Õppemaksu suuruse määrab erakooli pidaja ning seda ei muudeta õppeaasta jooksul. Õppemaksu suurust võib tõsta kuni 10 protsenti kahe õppeaasta vahel, kui erakooli pidaja ja õpilase vaheline leping ei sätesta teisiti.
+(6) Õppemaksu suuruse määrab erakooli pidaja ning seda ei muudeta õppeaasta jooksul. Õppemaksu suurust võib tõsta kuni 10 protsenti kahe õppeaasta vahel, kui erakooli pidaja ja õpilase vaheline leping ei sätesta teisiti. Eraüldhariduskooli pidaja võib tõsta õppemaksu suurust üle 10 protsendi kahe õppeaasta vahel, kui eraüldhariduskooli pidaja ja õpilase või tema seadusliku esindaja vaheline leping ei sätesta teisiti.
 
 (6¹) Kui erakoolile eraldatakse tegevustoetust, on erakooli pidajal õigus nõuda üliõpilaselt, kes õpib õppekaval, millel õppe läbiviimise kulud kaetakse tegevustoetuse vahenditest, õppekulude osalist hüvitamist ülikooliseaduse §-s 13³ ja rakenduskõrgkooli seaduse § 27 lõigetes 5–15 sätestatud alustel ning erakooli pidajal ei ole nimetatud üliõpilaselt õigus nõuda õppemaksu.
 
