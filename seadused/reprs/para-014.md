@@ -1,11 +1,11 @@
 # § 14. Õigus pensionilisale
 
-(1) Represseeritud isiku, kes on viibinud kinnipidamiskohas või asumisel, samuti sõjavangis või II maailmasõja ajal koonduslaagris või getos viibinud või käesoleva seaduse § 2 lõikes 2 nimetatud isiku töövõimetuspensionile arvutatakse juurde pensionilisa 20 protsenti rahvapensioni määrast.
+(1) Kinnipidamiskohas või asumisel viibinud represseeritud isiku, sõjavangis või II maailmasõja ajal koonduslaagris või getos viibinud isiku ja käesoleva seaduse § 2 lõikes 2 nimetatud isiku riikliku pensionikindlustuse seaduse alusel määratud vanaduspensionile arvutatakse juurde pensionilisa 20 protsenti rahvapensioni määrast, kui isikul on tuvastatud töövõimetoetuse seaduse alusel osaline või puuduv töövõime vähemalt kuni vanaduspensioni määramise tähtajani.
 
-(2) Õigus lõikes 1 sätestatud pensionilisa säilimisele vastavalt riikliku pensionikindlustuse seaduse § 19 lõikele 4 laieneb ka isikutele, kes on invaliidsuspensionilt või töövõimetuspensionilt üle viidud vanaduspensionile alates 2000. aasta 1. aprillist.
+(2) [Kehtetu]
 
 (3) Käesoleva paragrahvi lõikes 1 sätestatut ei kohaldata isikule, kellele riikliku pensionikindlustuse seaduse § 24 lõikest 3 lähtuvalt on määratud mõni muu riikliku pensionikindlustuse seaduse § 24 lõikes 1 nimetatud pensionilisa.
 
-(4) Riikliku pensionikindlustuse seaduse alusel määratud pensionile arvutatakse juurde pensionilisa tuumakatastroofi, tuumakatsetuse, samuti aatomielektrijaama avarii tagajärjel töövõime kaotuse protsendiga vähemalt 40 protsenti püsivalt töövõimetuks tunnistatud isikule 10 protsenti rahvapensioni määrast.
+(4) Isiku riikliku pensionikindlustuse seaduse alusel määratud pensionile arvutatakse juurde pensionilisa 10 protsenti rahvapensioni määrast, kui isikul on tuvastatud töövõimetoetuse seaduse alusel osaline või puuduv töövõime vähemalt kuni pensioni määramise tähtajani ning Sotsiaalkindlustusamet tuvastab meditsiinilise dokumendi alusel põhjusliku seose tuumakatastroofi, tuumakatsetuse või aatomielektrijaama avarii ja isiku vigastuse või haigestumise vahel.
 
 (5) Käesoleva seaduse alusel määratud pensionile arvutatakse juurde riikliku pensionikindlustuse seaduse § 24 lõikes 1¹ sätestatud pensionilisa samas seaduses sätestatud korra kohaselt.

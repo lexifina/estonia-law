@@ -22,7 +22,9 @@
 
 - 2) isikul, kes on last vanema abikaasana või kasuvanemana kasvatanud ja ülal pidanud vähemalt kaheksa aastat.
 
-(4) Käesoleva paragrahvi lõikes 2 või 3 nimetatud isikutele määratakse toitjakaotuspension, kui toitjal oli surma päevaks pensionistaaž, mis oleks olnud vajalik temale töövõimetuspensioni (§ 15) või vanaduspensioni (§ 7) määramiseks.
+(4) Käesoleva paragrahvi lõikes 2 või 3 nimetatud isikutele määratakse toitjakaotuspension, kui toitjal oli surma päevaks pensionistaaž, mis oleks olnud vajalik temale vanaduspensioni (§ 7) määramiseks, või vastavalt vanusele järgmine Eestis omandatud pensionistaaž:
+
+(4¹) Toitjakaotuspensioni määramiseks käesoleva paragrahvi lõikes 4 sätestatud pensionistaaži nõuet ei ole, kui toitja suri töövigastuse või kutsehaiguse tagajärjel.
 
 (5) Käesolevas paragrahvis sätestatud tingimustel määratakse toitjakaotuspension ka juhul, kui toitja on teadmata kadunud ja politsei on tema suhtes algatanud teadmata kadunud isiku asukoha tuvastamise menetluse ning politsei ei ole suutnud tema asukohta kindlaks teha 12 kuu jooksul.
 
