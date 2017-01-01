@@ -28,6 +28,8 @@
 
   - 10. jaotis Võlanõustamisteenus
 
+  - 11. jaotis Lapsehoiuteenus
+
 3. peatükk Riigi korraldatav abi
 
 - 1. jagu Abivahendi ostmisel või üürimisel tasu maksmise kohustuse riigi poolt ülevõtmine
@@ -77,6 +79,8 @@
 - 8. jagu Toimetulekutoetus
 
 - 9. jagu Vajaduspõhine peretoetus
+
+- 9¹. jagu Üksi elava pensionäri toetus
 
 - 10. jagu Sotsiaaltoetus välisriigist Eestisse elama asunud Eesti kodanikule või eesti rahvusest isikule ning tema abikaasale, lastele ja vanematele
 
