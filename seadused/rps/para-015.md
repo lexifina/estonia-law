@@ -4,7 +4,7 @@
 
 (2) Raamatupidamise aastaaruanne koosneb põhiaruannetest (bilanss, kasumiaruanne, rahavoogude aruanne ja omakapitali muutuste aruanne) ning lisadest.
 
-(2¹) Eesti heast raamatupidamistavast lähtuva mikroettevõtja ja väikeettevõtja raamatupidamise aastaaruanne koosneb vähemalt kahest põhiaruandest (bilanss, kasumiaruanne) ning lisadest (edaspidi lühendatud raamatupidamise aastaaruanne).
+(2¹) Eesti finantsaruandluse standardist lähtuva mikroettevõtja ja väikeettevõtja raamatupidamise aastaaruanne koosneb vähemalt kahest põhiaruandest (bilanss, kasumiaruanne) ning lisadest (edaspidi lühendatud raamatupidamise aastaaruanne).
 
 (2²) Mikroettevõtja eesmärk lühendatud raamatupidamise aastaaruande koostamisel ja avaldamisel on anda aruande kasutajale käesolevas seaduses nõutud informatsiooni oma finantsseisundi ja -tulemuse kohta.
 

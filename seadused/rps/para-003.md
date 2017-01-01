@@ -14,13 +14,13 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 6) kasum (kahjum) – raamatupidamiskohustuslase aruandeperioodi tulude ja kulude vahe;
 
-- 7) Eesti hea raamatupidamistava – rahvusvaheliselt tunnustatud arvestuse ja aruandluse põhimõtetele tuginev raamatupidamistava, mille põhinõuded kehtestatakse käesoleva seadusega ning mida täiendavad vastavalt käesoleva seaduse § 32 lõikele 1 väljaantavad Raamatupidamise Toimkonna juhendid (edaspidi ka toimkonna juhendid) ning riigi, riigiraamatupidamiskohustuslaste, kohaliku omavalitsuse üksuste, muude avalik-õiguslike juriidiliste isikute ning teiste raamatupidamiskohustuslaste, kelle üle eelnimetatud isikutel on otseselt või kaudselt või teiste valitseva või olulise mõju all olevate isikute kaudu valitsev mõju, puhul ka käesoleva seaduse § 36 lõike 1 alusel kehtestatud riigi raamatupidamise üldeeskirjas (edaspidi üldeeskiri) sätestatud nõuded;
+- 7) Eesti finantsaruandluse standard – rahvusvaheliselt tunnustatud arvestuse ja aruandluse põhimõtetele tuginev avalikkusele suunatud finantsaruandluse nõuete kogum, mille põhinõuded kehtestatakse käesoleva seadusega ning mida täpsustab käesoleva seaduse § 34 lõike 4 alusel kehtestatud valdkonna eest vastutava ministri määrus (edaspidi toimkonna juhend);
 
-- 8) rahvusvaheliselt tunnustatud arvestuse ja aruandluse põhimõtted – Euroopa Liidu raamatupidamise direktiivid, rahvusvahelised finantsaruandluse standardid ning avalik-õiguslike isikute puhul ka rahvusvahelised avaliku sektori raamatupidamise standardid;
+- 8) rahvusvaheliselt tunnustatud arvestuse ja aruandluse põhimõtted – Euroopa Liidu direktiivid, mis reguleerivad raamatupidamist, ja üldtunnustatud finantsaruandluse standardid;
 
-- 9) rahvusvahelised finantsaruandluse standardid (IFRS – ingl international financial reporting standards) – Rahvusvahelise Raamatupidamise Standardite Nõukogu (IASB – ingl International Accounting Standards Board) poolt kinnitatud standardid ja interpretatsioonid (SIC Interpretations);
+- 9) üldtunnustatud finantsaruandluse standardid – Rahvusvahelise Arvestusstandardite Nõukogu (IASB – ingl International Accounting Standards Board) kinnitatud rahvusvahelised finantsaruandluse standardid (IFRS – ingl International Financial Reporting Standards), väikese ja keskmise suurusega ettevõtete rahvusvaheline finantsaruandlusstandard (IFRS for SMEs – ingl International Financial Reporting Standard for Small and Medium-sized Entities), Rahvusvahelise Arvestusekspertide Föderatsiooni (IFAC – ingl International Federation of Accountants) Rahvusvahelise Avaliku Sektori Arvestusstandardi Nõukogu (International Public Sector Accounting Standards Board (IPSASB)) kinnitatud rahvusvahelised avaliku sektori finantsarvestuse standardid (IPSAS – ingl International Public Sector Accounting Standards) ja muud analoogsed standardid;
 
-- 10) rahvusvahelised avaliku sektori raamatupidamise standardid (IPSAS – ingl international public sector accounting standards) – Rahvusvahelise Raamatupidajate Föderatsiooni (IFAC – ingl International Federation of Accountants) Avaliku Sektori Komitee (Public Sector Committee) poolt kinnitatud standardid;
+- 10) [Kehtetu]
 
 - 11) tegevjuhtkond – raamatupidamiskohustuslase (välja arvatud füüsilisest isikust ettevõtja) igapäevast tegevust juhtima ja tehinguid tegema õigustatud isik või isikud (näiteks äriühingu juhatus);
 

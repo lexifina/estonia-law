@@ -4,7 +4,9 @@
 
 (2) Kasumiaruanne (tulude ja kulude aruanne) on raamatupidamisaruanne, mis kajastab raamatupidamiskohustuslase aruandeperioodi finantstulemust (tulusid, kulusid ja kasumit või kahjumit).
 
-(3) Raamatupidamiskohustuslane, kes koostab oma raamatupidamise aastaaruande vastavalt Eesti heale raamatupidamistavale, peab kasutama käesoleva seaduse lisas 1 esitatud bilansiskeemi ja ühte lisas 2 esitatud kasumiaruande skeemidest. Raamatupidamiskohustuslane, kes lähtub käesoleva seaduse § 14¹ lõike 2 alusel kehtestatud aruandevormidest, võib esitada käesoleva seaduse lisas 1 esitatud bilansiskeemi kirjeid kasvavas likviidsuse järjekorras.
+(3) Raamatupidamiskohustuslane, kes koostab oma raamatupidamise aastaaruande vastavalt Eesti finantsaruandluse standardile, peab kasutama käesoleva seaduse lisas 1 esitatud bilansiskeemi ja ühte lisas 2 esitatud kasumiaruande skeemidest.
+
+Raamatupidamiskohustuslane, kes lähtub käesoleva seaduse § 14¹ lõike 2 alusel kehtestatud aruandevormidest, võib esitada käesoleva seaduse lisas 1 esitatud bilansiskeemi kirjeid kasvavas likviidsuse järjekorras.
 
 (3¹) Lühendatud raamatupidamise aastaaruandes peab mikroettevõtja esitama bilansis vähemalt käesoleva seaduse lisas 1 esitatud bilansiskeemi tärniga tähistatud kirjed.
 
