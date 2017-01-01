@@ -4,7 +4,7 @@
 
 (2) Enne hääletamiskastide avamist loeb jaoskonnakomisjon üle ja kustutab kõik hääletajatele välja andmata jäänud hääletamissedelid ja hääletajate tagastatud rikutud hääletamissedelid. Hääletamissedelid kustutatakse sedeli nurga äralõikamisega.
 
-(3) Enne hääletamiskastide avamist teeb jaoskonnakomisjon hääletajate nimekirja alusel kindlaks hääletajate arvu ning hääletamissedeli saamise kohta antud allkirjade ja märkuste alusel esialgse hääletamisest osavõtnute arvu ning edastab need viivitamata Vabariigi Valimiskomisjonile. Arvestada tuleb hääletajate nimekirja märkusi väljaspool elukohta eelhääletanud, elektrooniliselt hääletanud ja kodus hääletanud hääletanute kohta. Hääletajate arv kantakse vormikohasesse protokolli.
+(3) Enne hääletamiskastide avamist teeb jaoskonnakomisjon hääletajate nimekirja alusel kindlaks hääletajate arvu ning hääletamissedeli saamise kohta antud allkirjade ja märkuste alusel esialgse hääletamisest osavõtnute arvu ning edastab need viivitamata riigi valimisteenistusele. Arvestada tuleb hääletajate nimekirja märkusi väljaspool elukohta eelhääletanud, elektrooniliselt hääletanud ja kodus hääletanud hääletanute kohta. Hääletajate arv kantakse vormikohasesse protokolli.
 
 (4) Hääletamiskasti avades kontrollitakse sellel oleva pitsatijäljendi seisukorda.
 
@@ -28,6 +28,6 @@
 
 (11) Pärast hääletamistulemuste kindlakstegemist pakitakse kehtivad sedelid vastusevariantide kaupa. Eraldi pakkidesse pannakse kehtetud sedelid, hääletajatele välja andmata jäänud sedelid ja hääletajate tagastatud rikutud sedelid. Pakile märgitakse, millise jaoskonna sedelid, millised sedelid ja kui palju neid pakis on. Märkele kirjutab alla jaoskonnakomisjoni esimees.
 
-(12) Hääletamissedelid, hääletajate nimekirjad, hääletamistulemuste protokollid ja komisjoni liikmete eriarvamused edastatakse viivitamata maakonna valimiskomisjonile.
+(12) Hääletamissedelid, hääletajate nimekirjad ja hääletamistulemuste protokollid edastatakse viivitamata maakonna valimisjuhile.
 
 (13) Hääletamistulemused tehakse jaoskonnakomisjonis kindlaks avalikult.

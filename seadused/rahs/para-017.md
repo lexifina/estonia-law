@@ -1,41 +1,17 @@
-# § 17. Vabariigi Valimiskomisjoni pädevus
+# § 17. Jaoskondade moodustamine
 
-(1) Vabariigi Valimiskomisjoni ülesanne on kindlaks teha üleriigilised hääletamistulemused, tagada rahvahääletuse ühetaolisus, juhendada teisi valimiskomisjone ja valvata nende tegevuse järele ning täita muid seadusest tulenevaid ülesandeid.
+(1) Iga valla ja linna ning Tallinnas linnaosa territooriumil moodustatakse vähemalt üks jaoskond.
 
-(2) Vabariigi Valimiskomisjonil on õigus:
+(2) Valla- või linnavalitsus määrab hiljemalt 50. päeval enne rahvahääletuse päeva määrusega kindlaks:
 
-- 1) peatada või lõpetada jaoskonnakomisjoni, elektroonilise hääletamise komisjoni või maakonna valimiskomisjoni liikme volitused, kui ta on rikkunud käesolevat seadust, Vabariigi Valimiskomisjoni määrust või kõrgemalseisva valimiskomisjoni juhist;
+- 1) jaoskondade arvu, piirid ja numeratsiooni;
 
-- 2) teha ettekirjutus maakonna valimiskomisjoni, elektroonilise hääletamise komisjoni või jaoskonnakomisjoni toimingu või maakonna valimiskomisjoni otsuse puuduste kõrvaldamiseks;
+- 2) hääletamisruumide asukohad eelhääletamise päevadel ja rahvahääletuse päeval;
 
-- 3) peatada maakonna valimiskomisjoni, elektroonilise hääletamise komisjoni või jaoskonnakomisjoni toiming või maakonna valimiskomisjoni otsuse kehtivus;
+- 3) vähemalt ühe jaoskonna, kus hääletajad saavad hääletada väljaspool oma elukohajärgset jaoskonda;
 
-- 4) tühistada maakonna valimiskomisjoni otsus või tunnistada jaoskonnakomisjoni, elektroonilise hääletamise komisjoni või maakonna valimiskomisjoni toiming seadusevastaseks ning teha jaoskonnakomisjonile, elektroonilise hääletamise komisjonile või maakonna valimiskomisjonile ettekirjutus seaduserikkumise kõrvaldamiseks;
+- 4) jaoskonna, kus saavad hääletada hääletajad, kelle elukoha andmed selles vallas või linnas on rahvastikuregistrisse kantud valla või linna, Tallinnas linnaosa täpsusega.
 
-- 5) mitte alustada elektroonilist hääletamist või peatada või lõpetada elektrooniline hääletamine, kui elektroonilise hääletamise süsteemi turvalisust või töökindlust ei ole võimalik tagada selliselt, et elektroonilist hääletamist saaks läbi viia käesoleva seaduse nõuetele vastavalt;
+(3) Jaoskonnad on alalised. Riigikogu, kohaliku omavalitsuse volikogu ja Euroopa Parlamendi valimistel ning rahvahääletusel korraldatakse hääletamine samades jaoskondades, kui valla- või linnavalitsus ei määra teisiti, muutes käesoleva paragrahvi lõikes 2 nimetatud määrust. Käesoleva paragrahvi lõikes 2 nimetatud määruse koostamiseks kannab valla- või linnavalitsus samas lõikes toodud andmed rahvastikuregistrisse.
 
-- 6) tühistada elektroonilise hääletamise peatamise või lõpetamise korral elektrooniliselt antud hääled täies ulatuses või osaliselt;
-
-- 7) tunnistada hääletamistulemused jaoskonnas, maakonnas, Tallinnas, Tartu linnas või riigis kehtetuks või tunnistada elektroonilise hääletamise tulemused kehtetuks täies ulatuses või osaliselt ning korraldada kordushääletamine, kui seaduserikkumine mõjutas või võis hääletamistulemusi oluliselt mõjutada.
-
-(3) Vabariigi Valimiskomisjon annab määrusi käesoleva paragrahvi lõikes 4 ettenähtud juhtudel. Vabariigi Valimiskomisjoni määrusele kirjutab alla esimees. Määrus jõustub kolmandal päeval Riigi Teatajas avaldamisest arvates.
-
-(4) Vabariigi Valimiskomisjon kehtestab oma määrusega:
-
-- 1) hääletajate nimekirja vormi;
-
-- 2) välisriigis hääletamise korra;
-
-- 3) hääletamise korraldamise ning hääletamistulemuste kindlakstegemise korra;
-
-- 4) hääletamissedeli vormi;
-
-- 5) hääletamistulemuste protokollide vormid;
-
-- 6) vaatleja staatuse;
-
-- 7) rahvahääletuse korraldamiseks eraldatud raha kasutamise korra.
-
-(5) Vabariigi Valimiskomisjoni pädevuses oleva üksikküsimuse lahendamiseks võtab Vabariigi Valimiskomisjon vastu otsuse. Otsusele kirjutab alla komisjoni esimees. Otsus jõustub allakirjutamisega.
-
-(6) Vabariigi Valimiskomisjoni määrus, otsus ja juhis on maakonna valimiskomisjonile, elektroonilise hääletamise komisjonile ning jaoskonnakomisjonile kohustuslikud.
+(4) Jaoskonna hääletamisruum või hääletamisruumid võivad igal eelhääletamise päeval asuda erinevas asukohas.

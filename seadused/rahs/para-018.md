@@ -1,21 +1,21 @@
-# § 18. Maakonna valimiskomisjoni pädevus
+# § 18. Jaoskonnakomisjoni moodustamine
 
-(1) Maakonna valimiskomisjoni ülesanne on kindlaks teha maakonna hääletamistulemused, juhendada jaoskonnakomisjone ja valvata nende tegevuse järele ning täita muid käesolevast seadusest tulenevaid ülesandeid.
+(1) Hääletamise korraldamiseks jaoskonna territooriumil moodustab kohaliku omavalitsuse volikogu (edaspidi volikogu) vähemalt viieliikmelise jaoskonnakomisjoni.
 
-(2) Maakonna valimiskomisjonil on õigus:
+(2) Volikogu nimetab otsusega valla- või linnasekretäri ettepanekul ning poliitilise tasakaalustatuse põhimõtet arvestades jaoskonnakomisjoni esimehe ja jaoskonnakomisjoni liikmed hiljemalt 20. päeval enne rahvahääletuse päeva.
 
-- 1) peatada jaoskonnakomisjoni liikme volitused, kui ta on rikkunud käesolevat seadust, Vabariigi Valimiskomisjoni määrust või kõrgemalseisva valimiskomisjoni juhist;
+(3) Poole jaoskonnakomisjoni liikmetest esitab valla- või linnasekretär ning ülejäänud liikmed esitavad mittetulundusühingute ja sihtasutuste registrisse kantud erakonnad.
 
-- 2) teha ettepanek Vabariigi Valimiskomisjonile rahvahääletuse seadust, Vabariigi Valimiskomisjoni määrust või kõrgemalseisva valimiskomisjoni juhist rikkunud jaoskonnakomisjoni liikme volituste lõpetamiseks;
+(4) Mittetulundusühingute ja sihtasutuste registrisse kantud erakond võib esitada ühe jaoskonnakomisjoni liikmekandidaadi valla- või linnasekretärile hiljemalt 40. päeval enne rahvahääletuse päeva.
 
-- 3) teha ettekirjutus jaoskonnakomisjoni toimingu puuduste kõrvaldamiseks;
+(5) Jaoskonnakomisjoni liikmeks nimetamiseks peab olema isiku nõusolek.
 
-- 4) peatada jaoskonnakomisjoni toiming;
+(6) Kui erakonnad kandidaate ei esita või kui nende esitatud kandidaatide arv on väiksem, kui on erakondadel kohti jaoskonnakomisjonis, nimetab volikogu ülejäänud liikmed valla- või linnasekretäri ettepanekul.
 
-- 5) tunnistada jaoskonnakomisjoni toiming seadusevastaseks;
+(7) Kui erakondade esitatud jaoskonnakomisjoni liikmekandidaate on rohkem, kui on erakondadel kohti jaoskonnakomisjonis, nimetatakse kõik ülejäänud kandidaadid jaoskonnakomisjoni asendusliikmeteks.
 
-- 6) teha Vabariigi Valimiskomisjonile ettepanek tunnistada hääletamistulemused jaoskonnas kehtetuks ning korraldada jaoskonnas kordushääletamine, kui seaduserikkumine mõjutas või võis hääletamistulemusi oluliselt mõjutada.
+(8) Volikogu nimetab valla- või linnasekretäri ettepanekul ning käesoleva paragrahvi lõikes 7 ettenähtut järgides vähemalt kaks jaoskonnakomisjoni asendusliiget.
 
-(3) Maakonna valimiskomisjoni pädevuses oleva üksikküsimuse lahendamiseks võtab maakonna valimiskomisjon vastu otsuse. Otsusele kirjutab alla komisjoni esimees. Otsus jõustub allakirjutamisega.
+(9) Jaoskonnakomisjoni aseesimehe valib jaoskonnakomisjon oma liikmete hulgast.
 
-(4) Maakonna valimiskomisjoni otsus ja juhis on jaoskonnakomisjonile kohustuslikud.
+(10) Jaoskonnakomisjoni volitused kestavad kuni rahvahääletuse tulemuste väljakuulutamiseni või käesoleva seaduse §-s 8 käsitletud rahvahääletuse ärajäämise teadaande avaldamiseni. Kui enne jaoskonnakomisjoni volituste lõppemist on Riigikogu võtnud vastu otsuse veel mõne rahvahääletuse korraldamise kohta, pikenevad jaoskonnakomisjoni volitused.

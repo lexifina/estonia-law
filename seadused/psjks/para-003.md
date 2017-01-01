@@ -2,7 +2,7 @@
 
 (1) Käesoleva seadusega Riigikohtu pädevusse antud asju lahendab põhiseaduslikkuse järelevalve kolleegium (edaspidi kolleegium) või üldkogu.
 
-(2) Kolleegium vaatab asja läbi viieliikmelises koosseisus. Kaebuse või protesti valimiskomisjoni otsuse või toimingu peale vaatab kolleegium läbi vähemalt kolmeliikmelises koosseisus. Kui valimiskomisjoni otsuse või toimingu peale esitatud kaebuse või protesti läbivaatamisel kontrollib Riigikohus lisaks asjassepuutuva õigustloova akti või selle andmata jätmise vastavust põhiseadusele, vaadatakse asi läbi viieliikmelises koosseisus.
+(2) Kolleegium vaatab asja läbi viieliikmelises koosseisus. Kaebuse või protesti valimiste korraldaja toimingu või valimiskomisjoni otsuse või toimingu peale vaatab kolleegium läbi vähemalt kolmeliikmelises koosseisus. Kui valimiste korraldaja toimingu või valimiskomisjoni otsuse või toimingu peale esitatud kaebuse või protesti läbivaatamisel kontrollib Riigikohus lisaks asjassepuutuva õigustloova akti või selle andmata jätmise vastavust põhiseadusele, vaadatakse asi läbi viieliikmelises koosseisus.
 
 (2¹) Taotluse anda seisukoht, kuidas tõlgendada põhiseadust koostoimes Euroopa Liidu õigusega, vaatab kolleegium läbi 5–9-liikmelises koosseisus.
 

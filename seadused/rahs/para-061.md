@@ -1,7 +1,7 @@
 # § 61. Hääletamistulemuste kehtetuks tunnistamine
 
-(1) Kui Vabariigi Valimiskomisjon või Riigikohus on tunnistanud jaoskonna või maakonna või Tallinna või Tartu linna või riigi hääletamistulemused kehtetuks, määrab Vabariigi Valimiskomisjon uue rahvahääletuse päeva ja asjaomases jaoskonnas või maakonnas või Tallinna või Tartu linnas või riigis korraldatakse kordushääletamine. Rahvahääletuse tulemused tehakse kindlaks pärast kordushääletamise tulemuste selgumist. Hääletamistulemusi ei tunnistata kehtetuks, kui seadusrikkumine rahvahääletuse tulemusi oluliselt ei mõjuta.
+(1) Kui Vabariigi Valimiskomisjon või Riigikohus on tunnistanud jaoskonna, maakonna, Tallinna, Tartu linna või riigi hääletamistulemused kehtetuks, määrab Vabariigi Valimiskomisjon uue rahvahääletuse päeva ja asjaomases jaoskonnas või maakonnas või Tallinnas, Tartu linnas või riigis korraldatakse kordushääletamine. Rahvahääletuse tulemused tehakse kindlaks pärast kordushääletamise tulemuste selgumist. Hääletamistulemusi ei tunnistata kehtetuks, kui seadusrikkumine rahvahääletuse tulemusi oluliselt ei mõjuta.
 
-(1¹) Kordushääletamist ei korraldata, kui Vabariigi Valimiskomisjon on tunnistanud elektroonilise hääletamise tulemused kehtetuks ja kutsunud elektrooniliselt hääletanuid hääletama rahvahääletuse päeval §-s 32 või 39 ettenähtud korras.
+(2) Kordushääletamist ei korraldata, kui Vabariigi Valimiskomisjon on tühistanud eelhääletamisel antud hääled olulise seadusrikkumise tõttu osaliselt või täielikult ning kutsunud hääletajaid uuesti hääletama eelhääletamise ajal või rahvahääletuse päeval.
 
-(2) Kordushääletamise suhtes ei kohaldata §-des 33−38, 40 ning 7¹. ja 8. peatükis ettenähtut.
+(3) Kordushääletamise suhtes ei kohaldata käesoleva seaduse §-des 33−38 ja 40 ning 7¹. ja 8. peatükis ettenähtut.

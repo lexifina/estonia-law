@@ -1,31 +1,31 @@
 # § 59¹. Elektrooniliselt antud häälte lugemine
 
-(1) Elektroonilise hääletamise komisjon teeb elektroonilise hääletamise tulemused kindlaks valimispäeval pärast kella 20.00.
+(1) Riigi valimisteenistus teeb elektroonilise hääletamise tulemused kindlaks valimispäeval pärast kella 20.00.
 
-(2) Häälte lugemise juures peab viibima vähemalt pool elektroonilise hääletamise komisjoni ning Vabariigi Valimiskomisjoni koosseisust, sealhulgas komisjonide esimehed või aseesimehed.
+(2) Häälte lugemise juures peab viibima vähemalt kolm riigi valimisteenistuse juhi määratud isikut ja vähemalt pool Vabariigi Valimiskomisjoni koosseisust.
 
-(3) Enne elektrooniliste häälte lugemist:
+(3) Enne elektrooniliste häälte lugemist riigi valimisteenistus:
 
-- 1) tühistab elektroonilise hääletamise komisjon Riigikogu valimise seaduse § 48⁷ lõigetes 4 ja 5 nimetatud teatise alusel elektroonilised hääled, mis on hääletamissedeliga hääletamisel muudetud;
+- 1) tühistab elektroonilised hääled, mida on hääletamissedeliga hääletamisel muudetud;
 
-- 2) eraldab elektroonilise hääletamise komisjon lugemisele minevad elektroonilised hääled valijate isikuandmetest.
+- 2) eraldab lugemisele minevad elektroonilised hääled valijate isikuandmetest.
 
-(4) Vabariigi Valimiskomisjon avab elektroonilised hääled Riigikogu valimise seaduse § 48³ lõikes 3 sätestatud häälte avamise võtmega.
+(4) Elektrooniliste häälte lugemiseks kasutavad Vabariigi Valimiskomisjoni liikmed ja riigi valimisteenistus Riigikogu valimise seaduse § 48³ lõikes 3 sätestatud ligipääsuvahendeid, mis tagavad juurdepääsu häälte avamise võtmele.
 
-(5) Elektroonilise hääletamise komisjon teeb iga valimisjaoskonna kohta kindlaks:
+(5) Riigi valimisteenistus teeb iga valimisjaoskonna ja alaliselt välisriigis hääletanud valijate kohta kindlaks:
 
 - 1) elektroonilisest hääletamisest osavõtnud valijate arvu;
 
 - 2) kehtetute elektrooniliste häälte arvu;
 
-- 3) käesoleva paragrahvi lõike 3 punktis 1 sätestatud korras tühistatud elektrooniliste häälte arvu;
+- 3) käesoleva paragrahvi lõike 3 punkti 1 alusel tühistatud elektrooniliste häälte arvu;
 
 - 4) kandidaatidele ja erakondadele antud elektrooniliste häälte arvu.
 
 (6) Elektrooniline hääl, mis ei sisalda kandidaadi registreerimisnumbrit või ei ole Vabariigi Valimiskomisjoni kehtestatud vormi kohane, on kehtetu.
 
-(7) Elektrooniliselt antud häälte lugemine on avalik käesoleva seaduse § 57 lõikes 13 sätestatud piiranguid arvestades. Häälte lugemise juures viibivad isikud peavad täitma elektroonilise hääletamise komisjoni liikmete suulisi korraldusi.
+(7) Elektrooniliselt antud häälte lugemine on avalik käesoleva seaduse § 57 lõikes 13 sätestatud piiranguid arvestades. Häälte lugemise juures viibivad isikud peavad täitma riigi valimisteenistuse juhi määratud isikute suulisi korraldusi.
 
-(8) Elektroonilise hääletamise komisjoni esimees allkirjastab elektroonilise hääletamise tulemused.
+(8) Riigi valimisteenistus sisestab hääletamistulemused valimiste infosüsteemi viivitamata.
 
-(9) Elektroonilise hääletamise komisjon sisestab hääletamistulemused valimiste infosüsteemi viivitamata.
+(9) Riigi valimisteenistuse juht allkirjastab elektroonilise hääletamise tulemused pärast elektroonilise hääletamise süsteemi andmete tervikluse kontrolli.

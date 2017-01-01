@@ -12,7 +12,7 @@
 
 - 4) rahvahääletusele pandud seaduseelnõu ja otsuse eelnõu;
 
-- 5) Vabariigi Valitsuse, ministri, Vabariigi Valimiskomisjoni ja Eesti Panga presidendi määrus;
+- 5) Vabariigi Valitsuse, ministri ja Eesti Panga presidendi määrus;
 
 - 6) ministeeriumi, Riigikantselei ja teiste riigiasutuste sõlmitud piiritlemata arvu juhtumeid reguleeriv haldusleping;
 

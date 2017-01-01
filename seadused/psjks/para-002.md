@@ -22,4 +22,4 @@ Käesoleva seaduse alusel Riigikohus:
 
 - 9) lahendab taotlusi lõpetada erakonna tegevus;
 
-- 10) lahendab kaebusi ja proteste valimiskomisjoni otsuste ja toimingute peale.
+- 10) lahendab kaebusi ja proteste valimiste korraldaja toimingute või valimiskomisjoni otsuste või toimingute peale.

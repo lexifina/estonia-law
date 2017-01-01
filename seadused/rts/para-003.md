@@ -6,7 +6,7 @@
 
 - 2) Vabariigi Presidendi seadlus;
 
-- 3) Vabariigi Valitsuse, ministri, Vabariigi Valimiskomisjoni ja Eesti Panga presidendi määrus;
+- 3) Vabariigi Valitsuse, ministri ja Eesti Panga presidendi määrus;
 
 - 4) Riigikogu otsus;
 

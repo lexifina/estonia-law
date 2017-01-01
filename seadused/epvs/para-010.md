@@ -1,23 +1,31 @@
-# § 10. Valimiskomisjoni liige
+# § 10. Riigi valimisteenistuse pädevus
 
-(1) Valimiskomisjoni liige võib olla isik, kellel on hääletamisõigus käesoleva seaduse § 4 lõigete 1–3 kohaselt ning kelle valimiskomisjoni liikme volitusi ei ole viimase viie aasta jooksul Vabariigi Valimiskomisjoni otsusega lõpetatud. Jaoskonnakomisjoni liige peab valdama eesti keelt.
+(1) Riigi valimisteenistuse ülesanne on:
 
-(2) Jaoskonnakomisjoni liikme suhtes kohaldatakse Riigikogu valimise seaduse § 11 lõigetes 2–4, 6 ja 9 ettenähtut.
+- 1) tagada valimiste seadusekohane korraldamine, korraldada elektrooniline hääletamine ja teha kindlaks elektroonilise hääletamise tulemus;
 
-(3) Valimiskomisjoni liikme volitused peatuvad:
+- 2) valvata valimiste korraldajate tegevuse järele;
 
-- 1) tema erakonna volitatud esindajaks asumisega;
+- 3) korraldada valimisseadustest tulenevate ülesannete täitmiseks vajalike tehniliste lahenduste arendus ja haldus;
 
-- 2) tema üksikkandidaadi volitatud esindajaks asumisega;
+- 4) täita muid käesolevast seadusest tulenevaid ülesandeid.
 
-- 3) tema Euroopa Parlamendi liikmekandidaadiks registreerimiseks esitamisega;
+(2) Ülesannete täitmiseks riigi valimisteenistus:
 
-- 4) maakonna valimiskomisjoni või Vabariigi Valimiskomisjoni otsusega.
+- 1) annab valimiste ühetaolisuse tagamiseks valimiste korraldajatele kirjalikke juhendeid;
 
-(4) Valimiskomisjoni liikme volitused taastuvad:
+- 2) annab valimiste korraldajatele täitmiseks kohustuslikke suulisi ja kirjalikke korraldusi;
 
-- 1) käesoleva paragrahvi lõike 3 punktides 1 ja 2 ettenähtud juhtudel – valimistulemuste väljakuulutamise päevast;
+- 3) koostab valimiste ettevalmistamise ja korraldamise eelarve projekti;
 
-- 2) käesoleva paragrahvi lõike 3 punktis 3 ettenähtud juhul – kandidaadi registreerimata jätmisele või kandideerimisest loobumisele järgnevast päevast või valimistulemuste väljakuulutamise päevast, kui kandidaat ei osutu valituks.
+- 4) jaotab maakonna valimisjuhtide vahel kooskõlastatult Vabariigi Valimiskomisjoniga valimiste korraldamiseks eraldatud raha ning kehtestab maakonna valimisjuhtidele ning jaoskonnakomisjonidele eraldatud raha kasutamise korra;
 
-(5) Valimiskomisjoni liige ei või agiteerida erakonna ega kandidaadi poolt ega vastu.
+- 5) tagab valimiste korraldamiseks vajaliku inventari ja teenuste olemasolu;
+
+- 6) juhendab ja koolitab valimiste korraldajaid;
+
+- 7) võib seadust või riigi valimisteenistuse korraldust rikkunud valimisi korraldava isiku kõrvaldada valimiste korraldamiselt;
+
+- 8) teeb vajaduse korral Vabariigi Valimiskomisjonile ettepaneku käesoleva seaduse § 8 lõike 2 punktides 2–4 sätestatud otsuste tegemiseks.
+
+(3) Riigi valimisteenistuse kirjalikule korraldusele kirjutab alla riigi valimisteenistuse juht. Kirjalik korraldus jõustub selle allakirjutamisel.

@@ -14,7 +14,7 @@
 
 - 3) Eesti Pank – Eesti Panga presidendi määrused;
 
-- 4) Riigikogu Kantselei – Vabariigi Valimiskomisjoni määrused;
+- 4) [Kehtetu]
 
 - 5) kohaliku omavalitsuse üksus – kohaliku omavalitsuse üksuse määrused.
 

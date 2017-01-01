@@ -1,19 +1,3 @@
-# § 58. Jaoskonnakomisjoni toimingu peale kaebuse esitamise ja kaebuse läbivaatamise kord
+# § 58. Kaebuse esitamise õigus
 
-(1) Kui huvitatud isik leiab, et jaoskonnakomisjoni toiminguga rikutakse tema õigusi, võib ta esitada kaebuse maakonna valimiskomisjonile.
-
-(2) Kaebus esitatakse maakonna valimiskomisjonile lõikes 1 ettenähtud toimingu tegemisest alates kolme päeva jooksul.
-
-(3) Maakonna valimiskomisjon vaatab kaebuse läbi ja teeb selle kohta otsuse kaebuse saamisest alates viie tööpäeva jooksul. Maakonna valimiskomisjon edastab otsuse kaebuse esitajale viivitamata.
-
-(4) Kaebus vaadatakse läbi avalikult. Maakonna valimiskomisjon teatab kaebuse esitajale kaebuse läbivaatamise aja ja koha.
-
-(5) Maakonna valimiskomisjon teeb ühe järgmistest otsustest:
-
-- 1) jätta kaebus rahuldamata;
-
-- 2) kaebus rahuldada;
-
-- 3) kaebus rahuldada osaliselt.
-
-(6) Kui maakonna valimiskomisjon kaebuse rahuldab, võib ta otsustada teha § 18 lõikes 2 loetletud toiminguid.
+Kaebuse esitamise õigus on üksikisikul (edaspidi huvitatud isik), kes leiab, et tema õigusi on vaidlustatava toiminguga rikutud.

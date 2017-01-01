@@ -1,3 +1,5 @@
-# § 16. Jaoskonnakomisjoni pädevus
+# § 16. Jaoskonnakomisjoni töökorraldus
 
-Jaoskonnakomisjoni ülesanne on korraldada hääletamine ja teha kindlaks hääletamistulemused valimisjaoskonnas ning täita muid käesolevast seadusest tulenevaid ülesandeid.
+(1) Kui jaoskonnakomisjoni liige ei saa oma ülesandeid täita, asendab teda jaoskonnakomisjoni esimehe kutsel asendusliige, kellel on kõik jaoskonnakomisjoni liikme õigused ja kohustused, välja arvatud esimehe või aseesimehe õigused ja kohustused. Maakonna valimisjuhi loal võib erandjuhul jaoskonnakomisjoni töös osaleda ka muu isik.
+
+(2) Jaoskonnakomisjoni teenindamise korraldab valla- või linnavalitsus.

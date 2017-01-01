@@ -1,6 +1,6 @@
 # § 23. Hääletajate nimekiri
 
-(1) Rahvastikuregistri vastutav töötleja korraldab rahvastikuregistri andmete alusel iga jaoskonna hääletajate nimekirja koostamise ja trükkimise ning selle jaoskonnakomisjonidele kättetoimetamise hiljemalt seitsmendaks päevaks enne rahvahääletuse päeva. Hääletajate elektroonilised nimekirjad edastatakse elektroonilise hääletamise komisjonile hiljemalt 13. päevaks enne rahvahääletuse päeva.
+(1) Rahvastikuregistri vastutav töötleja korraldab rahvastikuregistri andmete alusel iga jaoskonna hääletajate nimekirja koostamise ja trükkimise ning selle jaoskonnakomisjonidele kättetoimetamise hiljemalt seitsmendaks päevaks enne rahvahääletuse päeva. Hääletajate elektroonilised nimekirjad edastatakse riigi valimisteenistusele hiljemalt 13. päevaks enne rahvahääletuse päeva.
 
 (2) Hääletajate nimekirja koostamise aluseks on § 21 lõikes 3 ettenähtud andmed rahvahääletuse päevale eelneva 30. päeva seisuga. Hääletajate nimekirja koostamisel võetakse arvesse ka § 21 lõike 3 punktides 1–5 nimetatud andmetes pärast rahvahääletuse päevale eelnevat 30. päeva tehtud muudatused. Elukoha aadressiandmetes pärast rahvahääletuse päevale eelnevat 30. päeva tehtud muudatusi arvesse ei võeta.
 
@@ -18,6 +18,6 @@
 
 (6) Hääletajad kantakse hääletajate nimekirja nende perekonnanimede tähestikulises järjekorras.
 
-(7) Hääletajate nimekirja koostaja kirjutab nimekirjale alla hiljemalt seitsmendal päeval enne rahvahääletuse päeva ning jaoskonnakomisjoni esimees rahvahääletuse päeval pärast hääletamise lõppemist. Elektrooniliselt hääletanud hääletajate nimekirjale kirjutab pärast hääletamise lõppemist alla elektroonilise hääletamise komisjoni esimees.
+(7) Hääletajate nimekirja koostaja kirjutab nimekirjale alla hiljemalt seitsmendal päeval enne rahvahääletuse päeva ning jaoskonnakomisjoni esimees rahvahääletuse päeval pärast hääletamise lõppemist. Elektrooniliselt hääletanud hääletajate nimekirjale kirjutab pärast hääletamise lõppemist alla riigi valimisteenistuse juht.
 
 (8) [Kehtetu]

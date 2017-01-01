@@ -8,7 +8,11 @@
 
 4. peatükk JAOSKONNAD
 
-5. peatükk VALIMISKOMISJONID
+5. peatükk RAHVAHÄÄLETUSE KORRALDUS
+
+- 1. jagu Vabariigi Valimiskomisjon
+
+- 2. jagu Hääletamise korraldajad
 
 6. peatükk HÄÄLETAJATE ARVESTUS
 
@@ -22,7 +26,7 @@
 
 10. peatükk RAHVAHÄÄLETUSE KULUD
 
-11. peatükk KAEBUSED
+11. peatükk AVALDUSED JA KAEBUSED
 
 11¹. peatükk VASTUTUS
 
