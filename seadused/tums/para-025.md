@@ -6,4 +6,4 @@
 
 (3) Maksustatavast tulust võib üheaegselt maha arvata ainult ühe elamu või korteri soetamise laenu ja kapitalirendi (liisingu) intressid.
 
-(4) Last üksi kasvatav, maksustamisperioodil lapsehoolduspuhkust kasutanud vanem võib samal maksustamisperioodil tasutud käesoleva paragrahvi lõikes 1 nimetatud intressid täies ulatuses või osaliselt maha arvata järgnevate maksustamisperioodide tulust, arvestamata käesoleva seaduse §-s 28² sätestatud piirangut.
+(4) [Kehtetu]

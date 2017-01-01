@@ -6,7 +6,7 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 2) väljamakseid Eesti välisesindustes töötavatele asukohariigi elanikele, kui välislepinguga ei ole sätestatud teisiti;
 
-- 3) töötervishoiu ja tööohutuse seaduse § 12² alusel makstavat haigushüvitist, mis ei ületa töötaja keskmist töötasu ning § 13 lõikest 1 tulenevaid tööandja kulutusi töötaja töötervishoiu ja tööohutuse tagamiseks;
+- 3) töötervishoiu ja tööohutuse seaduse §-s 12² sätestatud tingimustele vastavat haigushüvitist, mida makstakse töötaja haigestumise või vigastuse teise kuni kaheksanda päeva eest ja mis ei ületa töötaja keskmist töötasu, ning § 13 lõikest 1 tulenevaid tööandja kulutusi töötaja töötervishoiu ja tööohutuse tagamiseks;
 
 - 4) Vabariigi Presidendi ametihüve seaduse § 3, Vabariigi Valitsuse seaduse § 31¹ ja välisteenistuse seaduse § 62 lõike 1 alusel tehtavaid väljamakseid;
 

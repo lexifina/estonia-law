@@ -103,3 +103,7 @@
 (47) Paragrahvi 13 lõike 3 punkti 1⁵ kohaldatakse tagasiulatuvalt 2015. aasta 1. jaanuarist.
 
 (48) Paragrahvi 50 lõikeid 1³ ja 1⁴ kohaldatakse väljamaksetele, mille aluseks olev dividend või omakapitali väljamakse on saadud alates 2016. aasta 1. novembrist.
+
+(49) Kuni 2016. aasta 31. detsembrini kehtinud § 25 lõiget 4 kohaldatakse maksumaksja suhtes, kellel oli selle kuupäeva seisuga nimetatud lõikes sätestatud õigus, kuni edasikantud intresside maha arvamise lõpuni.
+
+(50) Tuludeklaratsiooni esitamisel 2016. aasta eest kohaldatakse kuni 2016. aasta 31. detsembrini kehtinud § 44 lõiget 2 ning § 46 lõikeid 1–6.
