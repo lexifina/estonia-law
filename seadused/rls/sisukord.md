@@ -72,7 +72,7 @@
 
     - 2. jaotis Geneetiliselt muundatud organismide keskkonda viimise seaduse alusel tehtavad toimingud
 
-    - 3. jaotis Välisõhu kaitse seaduse alusel tehtavad toimingud
+    - 3. jaotis Atmosfääriõhu kaitse seaduse alusel tehtavad toimingud
 
   - 2. jagu Keskkonnaministeeriumi ja Keskkonnaameti toimingud
 
@@ -92,7 +92,7 @@
 
     - 6. jaotis Taimede paljundamise ja sordikaitse seaduse alusel tehtavad toimingud
 
-    - 7. jaotis Välisõhu kaitse seaduse alusel tehtavad toimingud
+    - 7. jaotis Atmosfääriõhu kaitse seaduse alusel tehtavad toimingud
 
   - 4. jagu Maa-ameti toimingud
 
