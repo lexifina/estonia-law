@@ -12,7 +12,7 @@
 
 - 5) sotsiaalse rehabilitatsiooni teenuse osutamiseks – töövõime hindamisel antud eksperdiarvamust ja töövõime hindamise otsuse andmeid;
 
-- 6) erihoolekandeteenuste osutamiseks – töövõime hindamisel antud eksperdiarvamust, välja arvatud selles sisalduvaid käesoleva seaduse § 7 lõikes 4 nimetatud tervise infosüsteemi andmeid, ja töövõime hindamise otsuse andmeid;
+- 6) erihoolekandeteenuste osutamiseks – töövõime hindamisel antud eksperdiarvamust, välja arvatud selles sisalduvaid käesoleva seaduse § 7 lõikes 4 nimetatud tervise infosüsteemi andmeid, ja töövõime hindamise otsuse ning määratud ja makstud töövõimetoetuse andmeid;
 
 - 7) abivahendi eest tasumiseks – töövõime hindamisel antud eksperdiarvamust, välja arvatud selles sisalduvaid käesoleva seaduse § 7 lõikes 4 nimetatud tervise infosüsteemi andmeid, ja töövõime hindamise otsuse andmeid;
 

@@ -1,4 +1,4 @@
-# § 144. Sotsiaalteenuste ja -toetuste andmeregistrisse kantavad andmed
+# § 144. Kohaliku omavalitsuse üksuse, sotsiaalteenuse osutaja ja Sotsiaalkindlustusameti sotsiaalteenuste ja -toetuste andmeregistrisse andmete kandmise kohustus
 
 (1) Kohaliku omavalitsuse üksus kannab sotsiaalteenuste ja -toetuste andmeregistrisse sotsiaalteenuste ja -toetuste andmeregistri põhimääruses kehtestatud korras järgmised andmed:
 
@@ -14,7 +14,7 @@
 
 - 6) andmed asenduskoduteenust saama suunamise otsuse kohta;
 
-- 7) riigi rahastatava lapsehoiuteenuse taotluse ja teenust saama suunamise otsuse andmed;
+- 7) raske ja sügava puudega laste lapsehoiuteenuse ja teiste sotsiaalteenuste taotluse andmed ja teenust saama suunamise otsuse andmed;
 
 - 8) andmed lastekaitseseaduse tähenduses abivajava lapse ning abivajava lapse juhtumiga seotud kohtulahendite, toimingute ja menetlustoimingute kohta;
 
@@ -22,13 +22,13 @@
 
 - 10) lastekaitseseaduse tähenduses abivajava lapse ja hädaohus oleva lapse juhtumiplaani andmed.
 
-(2) Muude sotsiaalteenuste, sotsiaaltoetuste, vältimatu sotsiaalabi ja muu abi andmisega seotud andmete, lapsendamise ja eestkoste korraldamise andmete ning nende kohaliku omavalitsuse üksuse makstavate sotsiaaltoetuste kandmine sotsiaalteenuste ja -toetuste andmeregistrisse, mida makstakse isikutele sõltumata nende individuaalsest abivajadusest, toimetulekuvõimest või majanduslikust olukorrast, on vabatahtlik.
+(2) Muude kohaliku omavalitsuse üksuse osutatavate sotsiaalteenuste, sotsiaaltoetuste, vältimatu sotsiaalabi ja muu abi andmisega seotud andmete, lapsendamise ja eestkoste korraldamise andmete ning nende kohaliku omavalitsuse üksuse makstavate sotsiaaltoetuste kandmine sotsiaalteenuste ja -toetuste andmeregistrisse, mida makstakse isikutele sõltumata nende individuaalsest abivajadusest, toimetulekuvõimest või majanduslikust olukorrast, on vabatahtlik.
 
 (3) Sotsiaalse rehabilitatsiooni, erihooldusteenuste ja abivahendite andmed kantakse sotsiaalteenuste ja -toetuste andmeregistrisse juhul, kui neid rahastatakse kohaliku omavalitsuse eelarvest.
 
-(4) Kui käesoleva paragrahvi lõikes 2 nimetatud andmed kantakse sotsiaalteenuste ja -toetuste andmeregistrisse, tuleb andmete kandmisel lähtuda sotsiaalteenuste ja -toetuste andmeregistri põhimääruses kehtestatust.
+(4) [Kehtetu]
 
-(5) Sotsiaalteenuse osutaja kannab sotsiaalteenuste ja -toetuste andmeregistrisse hiljemalt teenuse osutamise kuule järgneva kuu kümnendaks kuupäevaks:
+(5) Sotsiaalteenuse osutaja, keda rahastatakse riigi- või kohaliku omavalitsuse üksuse eelarvest, kannab sotsiaalteenuste ja -toetuste andmeregistrisse hiljemalt teenuse osutamise kuule järgneva kuu kümnendaks kuupäevaks:
 
 - 1) andmed käesoleva paragrahvi lõike 1 punktide 6 ja 7 alusel isikule teenuse osutamise kohta;
 
@@ -38,4 +38,6 @@
 
 - 1) andmed lastekaitseseaduse tähenduses abivajava lapse ning abivajava lapse juhtumiga seotud toimingute ja menetlustoimingute kohta, sealhulgas abivajava lapse sotsiaalteenust saama suunamise andmed;
 
-- 2) andmed lastekaitseseaduse tähenduses hädaohus oleva lapse ning hädaohus oleva lapse juhtumiga seotud kohtulahendite, tehtud toimingute ja menetlustoimingute kohta.
+- 2) andmed lastekaitseseaduse tähenduses hädaohus oleva lapse ning hädaohus oleva lapse juhtumiga seotud kohtulahendite, tehtud toimingute ja menetlustoimingute kohta;
+
+- 3) andmed lapsendamise sooviavalduse ning lapsendamise ettevalmistamisega seotud dokumentide ja toimingute kohta.

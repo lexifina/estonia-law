@@ -2,7 +2,11 @@
 
 (1) Asenduskoduteenust saama õigustatud lapsele osutatavat teenust rahastatakse riigieelarvest. Rahastamise tagab Sotsiaalministeerium maavalitsuste kaudu.
 
-(2) Riigieelarvest rahastatava asenduskoduteenuse hinna ja maksimaalse maksumuse asenduskoduteenust saama õigustatud lapse kohta kalendriaastas kehtestab valdkonna eest vastutav minister määrusega.
+(2) Valdkonna eest vastutav minister kehtestab määrusega riigieelarvest rahastatava asenduskoduteenuse:
+
+- 1) minimaalse ja maksimaalse maksumuse lapse kohta kalendrikuus ja -aastas;
+
+- 2) rahastuse jaotuse tingimused ja korra.
 
 (3) Maavanem tasub lapsele asenduskoduteenuse osutamise eest käesoleva seaduse § 119 lõike 2 alusel sõlmitud lepingu kohaselt esitatud arvete alusel käesoleva paragrahvi lõike 2 alusel kehtestatud maksimaalse maksumuse ulatuses.
 

@@ -22,7 +22,7 @@
 
 - 2) tal on vähemalt keskharidus ning sotsiaaltööalane riiklikult tunnustatud kutse- või kõrgharidus ning ta on läbinud käesoleva paragrahvi lõike 8 alusel kehtestatud pedagoogika täienduskoolituse või
 
-- 3) tal on vähemalt keskharidus ning muu riiklikult tunnustatud kutseharidus ning ta on läbinud käesoleva paragrahvi lõike 8 alusel kehtestatud sotsiaaltöö täienduskoolituse ja pedagoogika täienduskoolituse.
+- 3) tal on vähemalt keskharidus ning ta on läbinud käesoleva paragrahvi lõike 8 alusel kehtestatud sotsiaaltöö täienduskoolituse ja pedagoogika täienduskoolituse.
 
 (6) Vanemkasvataja on kasvatusala töötaja, kes peab lisaks käesoleva seaduse § 129 lõike 1 punktides 2–6 ja käesoleva paragrahvi lõike 5 punktis 1 või 2 sätestatud nõuetele vastama järgmistele nõuetele:
 
