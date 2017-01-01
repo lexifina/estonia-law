@@ -8,6 +8,8 @@ Autori nõusolekuta ja autoritasu maksmiseta, kuid kasutatud teose autori nime, 
 
 - 3) õiguspäraselt avaldatud teose reprodutseerimine õppe- ja teaduslikel eesmärkidel motiveeritud mahus haridus- ja teadusasutustes, mille tegevus ei taotle ärilisi eesmärke;
 
+- 3¹) õiguste objekti töötlemine teksti- ja andmekaeve eesmärkidel ning tingimusel, et selline kasutamine ei taotle ärilisi eesmärke;
+
 - 4) päevasündmuste kajastamisel sündmuste käigus nähtud või kuuldud teose ajakirjanduses reprodutseerimine ja üldsusele suunamine motiveeritud mahus, vormis ja ulatuses, mis vastab päevasündmuste kajastamise vajadusele;
 
 - 5) teose reprodutseerimine õigusemõistmise või avaliku julgeoleku tagamise eesmärgil ulatuses, mis vastab õigusemõistmise või avaliku julgeoleku tagamise eesmärkidele;
