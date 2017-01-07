@@ -26,4 +26,10 @@
 
 (4) Kriminaalmenetluses füüsilisest isikust kahtlustatava esitatud taotlus kaitsja määramiseks peab sisaldama vähemalt käesoleva paragrahvi lõike 1 punktides 1 ja 7 nimetatud andmeid ning osundust kriminaalasjale, milles kaitsja osalemist soovitakse.
 
-(5) Riigi õigusabi saamise taotlus esitatakse eesti keeles. Taotluse võib esitada ka inglise keeles, kui õigusabi taotleb füüsiline isik, kelle elukoht on mõnes muus Euroopa Liidu liikmesriigis või kes on mõne muu Euroopa Liidu liikmesriigi kodanik, või juriidiline isik, mille asukoht on mõnes muus Euroopa Liidu liikmesriigis. Muus keeles kohtule edastatud taotlus tagastatakse.
+(5) Riigi õigusabi saamise taotlus esitatakse eesti keeles.
+
+(6) Taotluse võib esitada ka inglise keeles, kui õigusabi taotleb füüsiline isik, kelle elukoht on mõnes muus Euroopa Liidu liikmesriigis või kes on mõne muu Euroopa Liidu liikmesriigi kodanik, või juriidiline isik, mille asukoht on mõnes muus Euroopa Liidu liikmesriigis.
+
+(7) Eestis enamlevinud muus keeles esitatud taotluse tõlkimise korraldab menetleja.
+
+(8) Kui taotluses esinevad muud menetlemist takistavad puudused, selgitab kohus isikule võimalusi saada abi taotluse nõuetekohaseks esitamiseks käesoleva seaduse § 31 lõikes 2 nimetatud konkursi võitjalt ning isiku soovi korral edastab taotluse konkursi võitjale nõuetekohaseks esitamiseks.
