@@ -18,4 +18,4 @@
 
 (7) Kui riigi õigusabi taotluse edastas kohtule või muule asutusele mõne muu Euroopa Liidu liikmesriigi õigusabi taotluste edastamiseks pädev asutus, saadetakse õigusabi taotluse kohta tehtud määruse ärakiri ka sellele asutusele.
 
-(8) Riigi õigusabi andmise või sellest keeldumise määruse peale võib esitada määruskaebuse kohtumenetlust reguleerivates seadustes sätestatud korras.
+(8) Riigi õigusabi andmise või sellest keeldumise määruse peale võib esitada määruskaebuse kohtumenetlust reguleerivates seadustes sätestatud korras. Tsiviil- ja haldusasjas tehtud riigi õigusabi andmise määruse peale on määruskaebuse esitamise õigus ka advokatuuril.

@@ -38,6 +38,8 @@
 
 - 1) alaealine määruskaebuse esitamisel asjas, milles talle on seadusega antud iseseisev kaebeõigus;
 
+- 1¹) alaealine või tema riigi õigusabi korras määratud advokaat määruskaebuse esitamisel asjas, milles alaealisele on antud riigi õigusabi;
+
 - 2) pensioni või toetuse taotleja pensioni- või toetussummade ebaõige maksmise ja maksmata jätmise asjas;
 
 - 3) füüsiline isik valimiskomisjoni otsuse peale kaebuse esitamisel;

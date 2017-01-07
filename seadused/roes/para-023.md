@@ -5,3 +5,5 @@
 (2) Väljaspool kohtumenetlust määrab maakohus või halduskohus riigi õigusabi tasu ja riigi õigusabi kulud kindlaks hagita menetluses.
 
 (3) Uurimisasutus või prokuratuur määrab riigi õigusabi tasu ja riigi õigusabi kulud kindlaks kriminaalmenetluse seadustikus ettenähtud korda järgides.
+
+(4) Advokatuuril on õigus tsiviil- ja haldusasjas tehtud riigi õigusabi tasu suuruse ja riigi õigusabi kulude hüvitamise ulatuse kindlaksmääramise kohtulahendi peale edasi kaevata kohtumenetlust reguleerivates seadustes sätestatud korras.

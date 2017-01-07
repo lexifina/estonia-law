@@ -4,6 +4,8 @@
 
 - 1) tsiviilasja lahendamisel mõistetakse kohtukulud täielikult või osaliselt välja vastaspoolelt – selles osas, milles kohtukulud kannab vastaspool;
 
+- 1¹) isikule määrati esindaja tsiviilasja hagita menetluses ilma isiku taotluseta;
+
 - 2) halduskohus rahuldab tema kaebuse täielikult või osaliselt – selles osas, milles kaebus rahuldatakse;
 
 - 3) halduskohus lõpetab asja menetluse seoses kompromissi kinnitamisega;
