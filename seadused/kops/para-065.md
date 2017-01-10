@@ -8,6 +8,8 @@
 
 - 2) isikukood;
 
+- 2¹) osakute liik, mille tagasivõtmist osakuomanik lepingu sõlmimiseks taotleb, kui pensionifondil on mitut liiki osakuid;
+
 - 3) osakute arv, mille tagasivõtmist osakuomanik lepingu sõlmimiseks taotleb;
 
 - 4) kindlustusandja nimi, kellega osakuomanik soovib lepingut sõlmida;

@@ -10,7 +10,7 @@
 
 (4) Residendist füüsiline isik, kes deklareeris ettevõtlustulu, kasu vara võõrandamisest või välisriigis saadud tulu, ning mitteresident, kes deklareeris § 31¹ lõikes 2 või 3 sätestatud mahaarvamisi, on kohustatud tasuma maksuteates näidatud juurdemakse Maksu- ja Tolliameti pangakontole maksustamisperioodile järgneva kalendriaasta 1. oktoobriks.
 
-(4¹) Lepinguline investeerimisfond, mis sai § 44 lõikes 3¹ nimetatud kasu või tulu, tasub juurdemaksmisele kuuluva maksusumma kolme kuu jooksul pärast § 44 lõikes 3¹ sätestatud tuludeklaratsiooni esitamise tähtpäeva Maksu- ja Tolliameti pangakontole.
+(4¹) Lepinguline investeerimisfond ja aktsiaseltsifond, mis sai § 44 lõikes 3¹ nimetatud kasu või tulu, tasub juurdemaksmisele kuuluva maksusumma kolme kuu jooksul pärast § 44 lõikes 3¹ sätestatud tuludeklaratsiooni esitamise tähtpäeva Maksu- ja Tolliameti pangakontole.
 
 (5) Mitteresident, kes sai maksustatavat ettevõtlustulu, § 44 lõikes 4 nimetatud kasu või § 44 lõikes 5¹ nimetatud tulu, tasub juurdemaksmisele kuuluva maksusumma kolme kuu jooksul pärast § 44 lõikes 4, 5 või 5¹ sätestatud tuludeklaratsiooni esitamise tähtpäeva Maksu- ja Tolliameti pangakontole. Mitteresident, kes kasutab § 37 lõikes 10 sätestatud õigust, tasub juurdemakse Maksu- ja Tolliameti pangakontole kolme kuu jooksul pärast selle tuludeklaratsiooni esitamise tähtpäeva, mille alusel juurdemakse arvutatakse.
 

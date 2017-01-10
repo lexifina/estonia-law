@@ -26,6 +26,8 @@
 
 (4⁷) Arvestades lõikes 4¹ sätestatud osaluse määra ja lõiget 4², ei maksustata lõikes 4 sätestatud tulumaksuga püsivast tegevuskohast väljaviidud kasumit, mille aluseks on mitteresidendi püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel saadud § 50 lõikes 2¹ nimetatud väljamakse osa.
 
-(4⁸) Püsivast tegevuskohast väljaviidud kasumit ei maksustata lõikes 4 sätestatud tulumaksuga, kui kasumi aluseks on püsiva tegevuskoha kaudu või arvel saadud tulu lepingulise investeerimisfondi osaku tagastamisel või lepingulise investeerimisfondi likvideerimisel või intressina fondist, mis on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
+(4⁸) Püsivast tegevuskohast väljaviidud kasumit ei maksustata lõikes 4 sätestatud tulumaksuga, kui kasumi aluseks on püsiva tegevuskoha kaudu või arvel saadud tulu lepingulise investeerimisfondi osaku või aktsiaseltsifondi aktsia tagastamisel või fondi likvideerimisel või intressina fondist, mis on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
+
+(4⁹) Dividendi saamisena lõike 4¹ tähenduses käsitatakse ka dividendi saamist usaldusfondi poolt, milles mitteresidendist juriidiline isik on osanik. Sellisel juhul käsitatakse lõikes 4¹ sätestatud osalusena mitteresidendi usaldusfondis oleva osa suurusele vastavat kaudset osalust lõikes 4¹ nimetatud äriühingus.
 
 (5) Paragrahvide 51 ja 52 alusel maksustatakse tulumaksuga kõik püsiva tegevuskoha kaudu või püsiva tegevuskoha tulu arvel tehtud ettevõtlusega mitteseotud kulud või muud väljamaksed. Mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaali kaudu tehtud ettevõtlusega mitteseotud väljamaksed maksustatakse § 51 ja § 52 lõike 3 alusel.

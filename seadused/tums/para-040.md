@@ -1,10 +1,10 @@
 # § 40. Tulumaksu kinnipidaja
 
-(1) Tulumaksu kinnipidaja on residendist juriidiline isik, riigi- või kohaliku omavalitsuse üksuse asutus, füüsilisest isikust ettevõtja või tööandja, samuti Eestis püsivat tegevuskohta omav või tööandjana tegutsev mitteresident, kes teeb füüsilisele isikule, mitteresidendile või lepingulisele investeerimisfondile käesoleva seaduse 3., 5. ja 5¹. peatüki kohaselt tulumaksuga maksustatavaid väljamakseid.
+(1) Tulumaksu kinnipidaja on residendist juriidiline isik, riigi- või kohaliku omavalitsuse üksuse asutus, füüsilisest isikust ettevõtja või tööandja, samuti Eestis püsivat tegevuskohta omav või tööandjana tegutsev mitteresident, kes teeb füüsilisele isikule, mitteresidendile, aktsiaseltsifondile või lepingulisele investeerimisfondile käesoleva seaduse 3., 5. ja 5¹. peatüki kohaselt tulumaksuga maksustatavaid väljamakseid.
 
 (2) Tulumaksu kinnipidaja on kohustatud pidama §-s 41 loetletud väljamaksetelt kinni tulumaksu vastavalt § 43 lõikes 1 sätestatud määradele. Tulumaks peetakse kinni väljamakse tegemisel. Tulumaksu ei peeta kinni järgmistelt väljamaksetelt:
 
-- 1) residendist juriidilisele isikule tehtavatelt väljamaksetelt;
+- 1) residendist juriidilisele isikule, välja arvatud aktsiaseltsifondile, tehtavatelt väljamaksetelt;
 
 - 2) mitteresidendi Eestis registreeritud püsivale tegevuskohale tehtavatelt väljamaksetelt;
 

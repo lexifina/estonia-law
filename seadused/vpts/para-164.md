@@ -12,6 +12,6 @@
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatud tingimustel kohaldatakse üksnes käesolevas seaduses ja selle alusel kehtestatud õigusaktides ülevõtmispakkumise kooskõlastamise, menetluse, õiglase ostuhinna määratlemise, avalikustamise ja ülevõtmispakkumise kohta koostatud prospekti (edaspidi ülevõtmispakkumisprospekt) sisu kohta sätestatut. Muul puhul kohaldatakse lepinguriigi sihtemitendi suhtes tema asukohariigi õigust.
 
-(5) Käesoleva peatüki sätteid ei kohaldata investeerimisfondina asutatud aktsiaseltsile investeerimisfondide seaduse § 1 tähenduses ning teises lepinguriigis registreeritud investeerimisfondile.
+(5) Käesoleva peatüki sätteid ei kohaldata aktsiaseltsina asutatud fondile investeerimisfondide seaduse § 6 tähenduses ning teises lepinguriigis registreeritud investeerimisfondile.
 
 (6) Käesolevas peatükis tähendab aktsia käesoleva seaduse § 2 lõike 1 punktides 1 ja 7 nimetatud väärtpaberit, samuti muud üleantavat õigust hääletamiseks aktsionäride üldkoosolekul.

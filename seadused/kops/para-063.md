@@ -18,6 +18,8 @@
 
 (5²) Käesoleva paragrahvi lõikes 5¹ nimetatud summasid kindlustusvõtjale välja ei maksta ja ülesöeldud lepingu kindlustusandja kannab vastavalt lepingu kogu tagastusväärtuse või osa tagastusväärtusest lepingus ettenähtud tähtaja jooksul, kuid mitte hiljem kui kaks kuud pärast lepingu ülesütlemise avalduse saamist, kindlustusvõtja sõlmitud teise lepingu kindlustusmaksena selle lepingu sõlminud kindlustusandjale või kooskõlastatult kindlustusvõtja valitud vabatahtliku pensionifondi fondivalitsejaga kindlustusvõtja sissemaksena vabatahtlikku pensionifondi.
 
+(5³) Käesoleva paragrahvi lõikes 5² sätestatut võib lepingu lõppemisel kohaldada kindlustusvõtja soovil ka selle lepingu alusel väljamaksmisele kuuluva kindlustuspensioni suhtes.
+
 (6) Lepingust tulenevad varalised õigused ei või olla laenu tagatiseks või muul viisil koormatud.
 
 (7) Lepingu sõlmimisel võivad pooled kokku leppida üksnes tingimustes, mis ei ole vastuolus käesolevas seaduses sätestatuga.

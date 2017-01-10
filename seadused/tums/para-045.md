@@ -6,7 +6,7 @@
 
 (3) Kui välisriigis saadud tulult arvutatud tulumaks on väiksem välisriigis tasutud tulumaksust, samuti juhul, kui maksumaksja tuludeklaratsiooni järgi kõikidest allikatest saadud tulult arvutatud tulumaks on väiksem välisriigis tasutud tulumaksust, siis välisriigis enammakstud tulumaksu Eestis ei hüvitata.
 
-(4) Kui residendist füüsiline isik on saanud § 18 lõike 4 või § 22 järgi maksustamisele kuuluvat tulu, on tal õigus arvata oma tasumisele kuuluvast tulumaksust maha proportsionaalne osa välisriigi juriidilise isiku, isikute ühenduse või varakogumi poolt välismaal tasutud või kinnipeetud tulumaksust, mis vastab residendi tuluna maksustatavale kasumiosale.
+(4) Kui residendist füüsiline isik on saanud § 18 lõike 4 või § 22 järgi maksustamisele kuuluvat tulu, on tal õigus arvata oma tasumisele kuuluvast tulumaksust maha proportsionaalne osa välisriigi juriidilise isiku, isikute ühenduse või varakogumi poolt välismaal tasutud või kinnipeetud tulumaksust, mis vastab residendi tuluna maksustatavale kasumiosale. Kui residendist füüsiline isik on saanud § 18 lõike 6 järgi maksustamisele kuuluvat tulu, on tal õigus arvata oma tasumisele kuuluvast tulumaksust maha proportsionaalne osa usaldusfondi tulult välismaal tasutud või kinni peetud tulumaksust, mis vastab tema osale usaldusfondis.
 
 (5) Välisriigis tasutud või kinnipeetud tulumaksu on lubatud Eestis tasumisele kuuluvast tulumaksust maha arvata ainult juhul, kui maksumaksja esitab välisriigi maksuhalduri või maksu kinnipidaja õiendi tulumaksu või muu tulumaksuga samaväärse maksu tasumise kohta.
 

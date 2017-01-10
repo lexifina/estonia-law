@@ -18,4 +18,6 @@
 
 (5⁴) [Kehtetu]
 
+(5⁵) Lõiget 5 kohaldatakse ka juhul, kui residendist äriühing või mitteresident Eestis asuva püsiva tegevuskoha arvel on usaldusfondi osanik ja lõikes 5 nimetatud tulu on saanud usaldusfond. Sellisel juhul võib maha arvata välismaal usaldusfondi tulult tasutud või kinni peetud tulumaksu proportsionaalselt residendi või mitteresidendi osalusega usaldusfondis.
+
 (6) Kui maksumaksja kasutab § 49 lõigetes 3 ja 5 nimetatud summeeritud arvestust või kui langevad ära § 51 lõike 2 punktides 3–5, § 51 lõikes 3 ning § 52 lõigetes 2 ja 3 maksustamise aluseks olevad asjaolud, on maksumaksjal õigus teha tulumaksu ümberarvutus ning nõuda enammakstud tulumaksu tagastamist. Vastavad ümberarvutused tehakse lõikes 2 nimetatud deklaratsioonis. Enammakstud tulumaksu tagastamine toimub maksukorralduse seaduses sätestatud korras.

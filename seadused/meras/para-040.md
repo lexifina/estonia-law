@@ -32,7 +32,7 @@
 
 - 15) pärast osaluse omandamist omatava olulise osaluse suurus ja selle omamisega seotud asjaolud vastavalt väärtpaberituru seaduse §-dele 9, 10 ja 72¹;
 
-- 16) makseasutuse või e-raha asutuse kontrollitavaks äriühinguks muutumise korral äriplaan ning muud kontrolli teostamisega ja saamisega seotud asjaolud;
+- 16) makseasutust või e-raha asutust kontrollivaks äriühinguks muutumise korral äriplaan ning muud kontrolli teostamisega ja saamisega seotud asjaolud;
 
 - 17) ülevaade makseasutuses või e-raha asutuses seoses osaluse omandamisega rakendatavast strateegiast, kui makseasutus või e-raha asutus omandamise tulemusel ei muutu kontrollitavaks äriühinguks.
 

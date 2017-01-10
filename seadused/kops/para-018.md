@@ -6,7 +6,7 @@ Sissemakseid pensionifondi tehakse:
 
 - 2) osakuomaniku poolt pensionifondi osakute vahetamisel käesoleva seaduse §-des 23–27 sätestatu kohaselt;
 
-- 3) pensionifondi osakute omandamisel pensionifondivalitseja poolt vastavalt investeerimisfondide seaduse §-des 78–83 sätestatule;
+- 3) pensionifondi osakute omandamisel pensionifondivalitseja poolt vastavalt investeerimisfondide seaduse §-des 68–71 sätestatule;
 
 - 4) osakute omandamisel teise pensionifondi likvideerimisel vastavalt käesoleva seaduse §-des 37–39 sätestatule;
 

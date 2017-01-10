@@ -17,3 +17,5 @@
 (7) [Kehtetu]
 
 (8) Krediidiandja ja -vahendaja kohustust tasuda järelevalvetasu mahuosa määra alusel ettemakset ja lõppmakset kohaldatakse alates 2017. eelarveaastast.
+
+(9) Käesoleva seaduse 2016. aasta 14. detsembril vastuvõetud redaktsiooniga kehtestatud järelevalvetasu mahuosa määrasid fondivalitseja suhtes kohaldatakse 2018. aasta eelarveaasta kohta.

@@ -6,7 +6,7 @@
 
 - 1) ettevõtlusega mitteseotud vara soetamine;
 
-- 2) madala maksumääraga territooriumil asuva juriidilise isiku (§ 10) poolt emiteeritud väärtpaberite soetamine, välja arvatud juhul, kui nimetatud väärtpaberid vastavad investeerimisfondide seaduse § 257 lõike 1 tingimustele;
+- 2) madala maksumääraga territooriumil asuva juriidilise isiku (§ 10) poolt emiteeritud väärtpaberite soetamine, välja arvatud juhul, kui nimetatud väärtpaberid vastavad investeerimisfondide seaduse § 107 lõikes 1 sätestatud tingimustele;
 
 - 3) osaluse omandamine madala maksumääraga territooriumil asuvas juriidilises isikus;
 

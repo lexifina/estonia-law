@@ -8,7 +8,7 @@ Tulumaks peetakse kinni:
 
 - 3) füüsilisele isikule töövõtu-, käsundus- või muu võlaõigusliku lepingu alusel makstud töö- või teenustasult (§ 13 lõige 1¹, § 29 lõige 1);
 
-- 4) residendist füüsilisele isikule, lepingulisele investeerimisfondile või mitteresidendile makstava tulumaksuga maksustatava intressi väljamakselt (§ 17 lõige 1, § 31⁴ ja § 29 lõige 7);
+- 4) residendist füüsilisele isikule, lepingulisele investeerimisfondile, aktsiaseltsifondile või mitteresidendile makstava tulumaksuga maksustatava intressi väljamakselt (§ 17 lõige 1, § 31⁴ ja § 29 lõige 7);
 
 - 5) [Kehtetu]
 
@@ -16,7 +16,7 @@ Tulumaks peetakse kinni:
 
 - 7) mitteresidendile või residendist füüsilisele isikule makstavalt renditulult (§ 16 lõige 1, § 29 lõike 6 punkt 2) ning residendist füüsilisele isikule makstavalt litsentsitasult (§ 16 lõiked 2 ja 3);
 
-- 7¹) lepingulisele investeerimisfondile makstavalt renditulult (§ 31³);
+- 7¹) lepingulisele investeerimisfondile või aktsiaseltsifondile makstavalt renditulult (§ 31³);
 
 - 8) mitteresidendile makstavalt litsentsitasult (§ 29 lõike 6 punkt 4);
 

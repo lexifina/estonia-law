@@ -8,7 +8,7 @@
 
 - 3) Eesti väärtpaberite keskregistri pidaja ja väärtpaberiarveldussüsteemi korraldaja korral õigusakti kohaselt nõutavast kõrgeimast minimaalsest omakapitali summast;
 
-- 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse, krediidiandja ja fondivalitseja korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsia- või osakapitali summast.
+- 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse, krediidiandja, fondivalitseja ja määratud väljamaksetega tööandja pensionifondi korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsia- või osakapitali summast.
 
 (2) Järelevalvetasu mahuosa on summa, mis võrdub:
 
@@ -20,13 +20,19 @@
 
 - 2) investeerimisühingu või välisriigi investeerimisühingu Eesti filiaali korral 0,15 kuni 0,75 protsendiga investeerimisühingu või vastava Eesti filiaali varast;
 
-- 3) investeerimisfondide seaduse §-s 252 sätestatud rahaturufondi või välisriigi investeerimisfondi, mida selle riigi õigusaktide kohaselt käsitletakse rahaturufondina (edaspidi rahaturufond), valitseva fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,001 kuni 0,1 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate rahaturufondide varast;
+- 3) [Kehtetu]
 
 - 4) kogumispensionide seaduse §-s 3 sätestatud pensionifondi valitseva fondivalitseja või pensionifondi valitseva välisriigi fondivalitseja Eesti filiaali korral 0,005 kuni 0,2 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate pensionifondide varast;
 
-- 4¹) investeerimisfondide seaduse §-s 254¹ sätestatud riskikapitalifondi või välisriigi investeerimisfondi, mida selle riigi õigusaktide kohaselt käsitletakse riskikapitalifondina, valitseva fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,005 kuni 0,5 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate riskikapitalifondide varast.
+- 4¹) [Kehtetu]
 
-- 5) käesoleva lõike punktides 3–4¹ nimetamata investeerimisfonde valitseva fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,01 kuni 0,25 protsendiga fondivalitseja või vastava Eesti filiaali poolt valitsetavate investeerimisfondide varast;
+- 5) [Kehtetu]
+
+- 5¹) fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,01–0,1 protsendiga vastavalt tema valitsetavate eurofondide või alternatiivfondide varast, kui käesoleva lõike punktist 5² ei tulene teisiti, või välisriigi fondivalitseja valitsetavate Eestis moodustatud või asutatud eurofondide või alternatiivfondide varast, kui neid fonde valitsetakse piiriüleselt, kusjuures vara hulka ei arvestata alternatiivfonde, mille vara kogumaht ei ületa investeerimisfondide seaduse § 3 lõikes 6 sätestatud künnist;
+
+- 5²) fondivalitseja korral 0,001–0,01 protsendiga tema valitsetavate välisriigis moodustatud või asutatud eurofondide või alternatiivfondide varast, kui nimetatud fondide osakuid või aktsiaid ei pakuta Eestis avalikult, kusjuures vara hulka ei arvestata alternatiivfonde, mille vara kogumaht ei ületa investeerimisfondide seaduse § 3 lõikes 6 sätestatud künnist;
+
+- 5³) määratud väljamaksetega tööandja pensionifondi korral 0,02−0,25 protsendiga fondi vara ja fondi tehtud sissemaksete kogusummast;
 
 - 6) kahjukindlustusega tegeleva kindlustusandja ning vastava välisriigi kindlustusandja Eesti filiaali korral 0,05 kuni 0,5 protsendiga kindlustusandja või vastava Eesti filiaali brutokindlustusmaksetest, sealjuures ei arvata brutokindlustusmaksete hulka kindlustusandja või vastava välisriigi kindlustusandja Eesti filiaali edasikindlustuse kindlustusmakseid juhul, kui edasikindlustuslepingu järgne edasikindlustusvõtja on Eestis registreeritud kindlustusandja;
 

@@ -1,4 +1,4 @@
-# § 18. Dividendid
+# § 18. Dividendid ja muu tulu osalusest
 
 (1) Tulumaksuga maksustatakse kõik dividendid ja muud kasumieraldised, mida residendist füüsiline isik saab välismaa juriidiliselt isikult rahalises või mitterahalises vormis.
 
@@ -11,3 +11,5 @@
 (4) Kui residendist füüsiline isik on sellise juriidilise isiku staatuseta isikuteühenduse liige või varakogumi osanik või kaasomanik, mida selle asutamise või moodustamise riigi õiguse kohaselt ei käsitata tulumaksuga maksustamisel juriidilise isikuna, maksustatakse nimetatud ühenduse või varakogumi puhaskasumi osa proportsionaalselt residendist füüsilise isiku osalusega, hääleõigusega või kaasomandi osaga. Selliselt maksustatud kasumiosa arvel saadud kasumieraldisi tulumaksuga ei maksustata.
 
 (5) Lõiget 4 ei kohaldata osalusele varakogumis, mille kohta on emiteeritud väärtpaber väärtpaberituru seaduse § 2 tähenduses. Sellisest varakogumist saadud tulu maksustatakse § 15 lõigete 1–3¹ või § 17 lõike 1 alusel.
+
+(6) Kui residendist füüsiline isik on usaldusfondi osanik, maksustatakse usaldusfondi saadud tulu proportsionaalselt tema osaga usaldusfondis. Nimetatud tulu arvel saadud kasumijaotisi tulumaksuga ei maksustata.

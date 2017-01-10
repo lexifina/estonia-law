@@ -12,7 +12,9 @@
 
 - 4) dividendi makstakse residendist äriühingu välisriigis asuvale püsivale tegevuskohale omistatud kasumi arvel ja see kasum on tulumaksuga maksustatud;
 
-- 5) dividendi makstakse lõikes 2¹ nimetatud väljamakse osa arvel.
+- 5) dividendi makstakse lõikes 2¹ nimetatud väljamakse osa arvel;
+
+- 6) dividendi makstakse aktsiaseltsifondi 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud tulu arvel.
 
 (1²) Lõike 1¹ punktides 3 ja 4 nimetatud juhul võetakse arvesse ainult tulumaks, mille tasumine oli seaduse või välislepingu alusel kohustuslik.
 
@@ -20,7 +22,9 @@
 
 (1⁴) Lõikeid 1¹ ja 2¹ ei kohaldata tehingu või tehingute ahela korral, mis ei ole tegelik, kuna selle peamine eesmärk või üks peamisi eesmärke on maksueelise saamine. Nimetatud lõikeid kohaldatakse niivõrd, kuivõrd tehing või tehingute ahel on tehtud ärilistel põhjustel, mis kajastavad sellise äritegevuse jaoks vajalikku ja kohast majanduslikku sisu.
 
-(2) Residendist äriühing maksab tulumaksu aktsia- või osakapitali või sissemaksete vähendamisel, aktsiate, osade, osamaksete või sissemaksete (edaspidi osalus) tagasiostmisel või tagastamisel või muul juhul omakapitalist tehtud väljamaksete ning makstud likvideerimisjaotiste summa osalt, mis ületab äriühingu omakapitali tehtud rahalisi ja mitterahalisi sissemakseid. Ühendanud või ühinemisel asutatud äriühingu omakapitali tehtud sissemaksena ei võeta arvesse ühe ühinenud äriühingu poolt teise ühinenud äriühingu omakapitali või ühinenud äriühingu poolt ühinemisel asutatud äriühingu omakapitali tehtud sissemakseid. Jagunemisel käsitatakse omandava äriühingu omakapitali sissemaksena enne jagunemist tema omakapitali tehtud sissemakseid, mille arvel ei ole tehtud omakapitalist väljamakseid või mida ei ole üle antud teisele äriühingule, ning jaguneva äriühingu poolt talle üle antud samasuguste sissemaksete osa.
+(1⁵) Dividendi saamisena lõike 1¹ punktides 1 ja 3 tähenduses käsitatakse ka dividendi saamist usaldusfondi poolt, milles residendist äriühing on osanik. Sellisel juhul käsitatakse lõike 1¹ punktides 1 ja 3 sätestatud osalusena residendist äriühingu usaldusfondis oleva osa suurusele vastavat kaudset osalust neis punktides nimetatud äriühingus.
+
+(2) Residendist äriühing, välja arvatud aktsiaseltsifond, maksab tulumaksu aktsia- või osakapitali või sissemaksete vähendamisel, aktsiate, osade, osamaksete või sissemaksete (edaspidi osalus) tagasiostmisel või tagastamisel või muul juhul omakapitalist tehtud väljamaksete ning makstud likvideerimisjaotiste summa osalt, mis ületab äriühingu omakapitali tehtud rahalisi ja mitterahalisi sissemakseid. Ühendanud või ühinemisel asutatud äriühingu omakapitali tehtud sissemaksena ei võeta arvesse ühe ühinenud äriühingu poolt teise ühinenud äriühingu omakapitali või ühinenud äriühingu poolt ühinemisel asutatud äriühingu omakapitali tehtud sissemakseid. Jagunemisel käsitatakse omandava äriühingu omakapitali sissemaksena enne jagunemist tema omakapitali tehtud sissemakseid, mille arvel ei ole tehtud omakapitalist väljamakseid või mida ei ole üle antud teisele äriühingule, ning jaguneva äriühingu poolt talle üle antud samasuguste sissemaksete osa.
 
 (2¹) Arvestades lõikes 1¹ sätestatud osaluse määra ning lõigetes 1² ja 1⁴ sätestatut, ei maksustata tulumaksuga lõikes 2 nimetatud väljamakset, mille aluseks on äriühingu saadud lõikes 1¹ nimetatud dividend või lõikes 2 nimetatud väljamakse osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud. Kui lõikes 2 nimetatud väljamakse saajaid oli mitu, rakendatakse selle edasimaksmisel maksuvabastust saadud väljamakse osa suhtes, mis on võrdeline väljamakse maksustatud osaga.
 
@@ -28,7 +32,7 @@
 
 (2³) Kui mitteresidendi püsiva tegevuskoha koosseisu kuuluv ettevõte antakse üle residendist äriühingule, käsitatakse äriühingu omakapitali tehtud rahaliste ja mitterahaliste sissemaksetena ka enne ettevõtte üleandmist püsiva tegevuskoha jaoks Eestisse toodud vara.
 
-(2⁴) Tulumaksuga ei maksustata lõigetes 1 ja 2 nimetatud väljamakset, mille aluseks olev tulu on saadud lepingulise investeerimisfondi osaku tagastamisel või lepingulise investeerimisfondi likvideerimisel või intressina fondist ning on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
+(2⁴) Tulumaksuga ei maksustata lõigetes 1 ja 2 nimetatud väljamakset, mille aluseks olev tulu on saadud lepingulise investeerimisfondi osaku või aktsiaseltsifondi aktsia tagastamisel või fondi likvideerimisel või intressina fondist ning on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
 
 (3) [Kehtetu]
 

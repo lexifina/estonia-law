@@ -12,7 +12,7 @@
 
 (4) Valikuavalduse esitamisega kohustub isik tegema kohustusliku kogumispensioni makseid valikuavalduses märgitud pensionifondi käesolevas seaduses sätestatud tingimustel ja korras.
 
-(5) Valikuavalduse esitamisel peab isikul olema võimalus tutvuda võrdselt kõigi registreeritud pensionifondide tingimuste ja emissiooniprospektidega.
+(5) Valikuavalduse esitamisel peab isikul olema võimalus tutvuda võrdselt kõigi registreeritud pensionifondide tingimuste, prospektide ja põhiteabega.
 
 (5¹) Valikuavalduse esitamine või kohustusliku pensionifondi osaku omamine ei või olla kindlustus-, finants- või investeerimisteenuste lepingu sõlmimise või muutmise või muu kohustusliku pensionifondi välise kasu saamise eeltingimus, samuti ei või nimetatud lepingute tingimused või muu kohustusliku pensionifondi välise kasu saamine sõltuda valikuavalduse esitamisest või kohustusliku pensionifondi osaku omamisest.
 

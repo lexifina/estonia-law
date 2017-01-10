@@ -1,6 +1,6 @@
 # § 31². Kasu vara võõrandamisest
 
-(1) Tulumaksuga maksustatakse lepingulise investeerimisfondi saadud kasu vara võõrandamisest, kui:
+(1) Tulumaksuga maksustatakse lepingulise investeerimisfondi ja aktsiaseltsifondi saadud kasu vara võõrandamisest, kui:
 
 - 1) võõrandatud kinnisasi asub Eestis või
 

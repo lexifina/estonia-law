@@ -2,7 +2,7 @@
 
 (1) Tulumaksuga maksustatakse täiendava kogumispensioni kindlustuslepingu alusel või vabatahtliku pensionifondi poolt osakuomanikule või tema pärijale tehtavad väljamaksed, arvestades lõigetes 2–7 toodud erisusi. Samuti maksustatakse tulumaksuga § 28 lõikes 1¹ sätestatu kohane täiendava kogumispensioni tagamise eesmärgil moodustatud eraldise negatiivne muutus.
 
-(1¹) Väljamaksena ei käsitata üles öeldud täiendava kogumispensioni kindlustuslepingu tagastusväärtust kogumispensionide seaduse § 63 lõikes 5² sätestatud juhul ega vabatahtliku pensionifondi osakute tagasivõtmist osakute vahetamisel või kogumispensionide seaduse § 64 kohaselt täiendava kogumispensioni kindlustuslepingu sõlmimisel.
+(1¹) Väljamaksena ei käsitata üles öeldud täiendava kogumispensioni kindlustuslepingu tagastusväärtust kogumispensionide seaduse § 63 lõikes 5² sätestatud juhul, lõppenud täiendava kogumispensioni kindlustuslepingu kindlustuspensioni sama paragrahvi lõikes 5³ sätestatud juhul ega vabatahtliku pensionifondi osakute tagasivõtmist osakute vahetamisel või kogumispensionide seaduse § 64 kohaselt täiendava kogumispensioni kindlustuslepingu sõlmimisel.
 
 (2) Paragrahvi 4 lõikes 2 sätestatud määraga maksustatakse kindlustusvõtjale kogumispensionide seaduse §-s 63 sätestatud tingimustele vastava või sellega samaväärse täiendava kogumispensioni kindlustuslepingu alusel kindlustusandja, kellel on lepinguriigis väljastatud tegevusluba, tehtavad järgmised väljamaksed:
 

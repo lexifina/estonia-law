@@ -16,11 +16,11 @@
 
 - 6) punktidega 1 ja 2 hõlmamata tuletisinstrumenti, mille osapooleks on punktis 1 nimetatud riigi residendist fondivalitseja, investeerimisühing või krediidiasutus ning mille alusvaraks on punktides 2–4 nimetatud finantsvara ja
 
-- 7) punktidega 1 ja 2 hõlmamata lühiajalist võlaväärtpaberit, kui võlaväärtpaber on likviidne ja selle väärtus on igal ajal täpselt määratav ning selle on emiteerinud punktis 1 nimetatud riigi resident, kes vastab investeerimisfondide seaduse § 257 lõike 2 punktides 1–3 sätestatud tingimustele.
+- 7) punktidega 1 ja 2 hõlmamata lühiajalist võlaväärtpaberit, kui võlaväärtpaber on likviidne ja selle väärtus on igal ajal täpselt määratav ning selle on emiteerinud punktis 1 nimetatud riigi resident, kes vastab investeerimisfondide seaduse § 107 lõike 2 punktides 1–4 sätestatud tingimustele.
 
 (3) Finantsvarana käsitatakse ka lõike 2 punktis 1 nimetamata riigi investeerimisfondi aktsiat või osakut ja sellise riigi turul kauplemisele võetud väärtpaberit tingimusel, et:
 
-- 1) selle investeerimisfondi või turu üle teostatakse finantsjärelevalvet ja
+- 1) selle investeerimisfondi, fondivalitseja või turu üle teostatakse finantsjärelevalvet ja
 
 - 2) maksumaksja teeb finantsvaraga seotud tehingu väärtpaberituru seaduse §-s 43 nimetatud investeerimisteenuse osutamise raames lõike 2 punktis 1 nimetatud riigi residendist krediidiasutuse, investeerimisühingu või fondivalitsejaga.
 

@@ -18,7 +18,7 @@
 
 - 5¹) nende osakute arv, mille vahetamist osakuomanik taotleb;
 
-- 6) isiku kinnitus, et tal on olnud võimalik tutvuda kõikide registreeritud kohustuslike pensionifondide tingimuste ja emissiooniprospektidega;
+- 6) isiku kinnitus, et tal on olnud võimalik tutvuda kõikide registreeritud kohustuslike pensionifondide tingimuste, prospektide ja põhiteabega;
 
 - 7) isiku kinnitus tema valitud pensionifondi tingimustega nõustumise kohta;
 

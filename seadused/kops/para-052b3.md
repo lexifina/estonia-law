@@ -74,6 +74,6 @@
 
 - 4) fondipensioni lõpetamiseks avalduse esitamisel osakuomaniku poolt;
 
-- 5) olukorras, kus kõigi osakuomanikule kuuluvate pensionifondide osakute tagasivõtmine on investeerimisfondide seaduse § 180 lõike 3 alusel peatatud või
+- 5) olukorras, kus kõigi osakuomanikule kuuluvate pensionifondide osakute tagasivõtmine on investeerimisfondide seaduse § 173 alusel peatatud või
 
 - 6) 1. aprillil, kui käesoleva seaduse § 52⁵ lõikes 6 nimetatud osakuomanikule kuuluvate osakute koguväärtus on võrdne 50-kordse rahvapensioni määraga või on sellest suurem.
