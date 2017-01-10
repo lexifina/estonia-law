@@ -28,7 +28,7 @@
 
 - 13) maksetehingud, mida tehakse emaettevõtja ja tütarettevõtja vahel või sama emaettevõtja mitme tütarettevõtja vahel makseteenuse pakkuja vahendava sekkumiseta, välja arvatud juhul, kui tegemist on samasse konsolideerimisgruppi kuuluva ettevõtja vahendava sekkumisega;
 
-- 14) sularahaautomaatidest sularaha väljavõtmise teenused, kui need töötavad ühe või mitme kaardi väljastaja huvides, kes ei ole kontolt raha välja võtva kliendiga sõlmitud makseteenuse lepingu osapool, tingimusel et selle teenuse pakkujad ei osuta muid käesoleva seaduse §-s 3 loetletud makseteenuseid.
+- 14) sularaha- või makseautomaadist sularaha väljavõtmise teenused, kui need töötavad ühe või mitme kaardi väljastaja huvides, kes ei ole kontolt raha välja võtva kliendiga sõlmitud makseteenuse lepingu osapool, tingimusel et selle teenuse pakkujad ei osuta muid käesoleva seaduse §-s 3 loetletud makseteenuseid.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule välistatakse käesoleva seaduse tähenduses makseteenuste hulgast ka tehingud, mis põhinevad mõnel järgmisel dokumendil, millega pakkuja annab raha makse saaja käsutusse:
 

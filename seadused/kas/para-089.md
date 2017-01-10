@@ -22,7 +22,7 @@
 
 (4) Krediidiasutus on kohustatud kliendi nõudmisel andma talle informatsiooni olulist osalust omavate aktsionäride osaluse suuruse kohta krediidiasutuse aktsiakapitalis ning krediidiasutuse juhtide kohta.
 
-(5) Krediidiasutuse poolt sooritatavate tehingute või osutatavate teenuste loetelu, krediidiasutuse ja kliendi vaheliste suhete üldtingimused (edaspidi üldtingimused), intressimäärad, teenustasud, samuti kõik tehtud muudatused eelloetletus peavad olema krediidiasutuse operatsioonisaalis nähtavale kohale välja pandud. Kliendil on õigus nõuda nende kohta krediidiasutuselt selgitusi ja juhiseid.
+(5) Krediidiasutuse sooritatavate tehingute või osutatavate teenuste loetelu, krediidiasutuse ja kliendi vaheliste suhete üldtingimused (edaspidi üldtingimused), intressimäärad ning teenustasud peavad olema avaldatud krediidiasutuse veebilehel ja krediidiasutuse klientide teenindamiseks ette nähtud tegevuskohas. Kliendil on õigus nõuda nende kohta krediidiasutuselt selgitusi ja juhiseid.
 
 (6) Üldtingimused käesoleva seaduse mõistes on kõigi krediidiasutuse klientide suhtes rakendatavaid standardseid tingimusi sisaldav dokument, mis sätestab krediidiasutuse ja kliendi vaheliste suhete põhialused, krediidiasutuse ja kliendi vahelise suhtlemise korra ja üldised tingimused kliendi ja krediidiasutuse vaheliste tehingute teostamisel. Üldtingimustes tuleb muu hulgas ette näha krediidiasutuse ja tema kliendi vahel vaidluste lahendamise kord ja tähtajad ning nimetada selle pädeva järelevalveasutuse kontaktandmed, kellele klient võib esitada kaebuse krediidiasutuse tegevuse peale.
 
@@ -30,7 +30,7 @@
 
 (8) Krediidiasutuses olevat kliendi vara võib arestida või konfiskeerida või pöörata sellele sissenõuet ainult seaduses ettenähtud korras.
 
-(9) Krediidiasutus on vaba otsustama, keda teenindamisele võtta või mitte võtta.
+(9) Krediidiasutus on vaba otsustama, keda teenindada või keda mitte, kui seaduses ei ole sätestatud teisiti.
 
 (10) Krediidiasutus, kes tegeleb e-raha väljastamisega, on kohustatud järgima makseasutuste ja e-raha asutuste seaduse § 6 lõigetes 3, 4 ja 6 ning §-s 63 sätestatut.
 

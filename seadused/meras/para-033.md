@@ -1,6 +1,6 @@
 # § 33. Loa taotluse menetlemine ja loa kehtetuks tunnistamine
 
-(1) Loa taotluse menetlemisele ja andmete kontrollimisele, loa andmisele ning kehtetuks tunnistamisele kohaldatakse käesoleva seaduse §-des 17–19 ja 22–23 sätestatut, kui käesolevast paragrahvist ei tulene teisiti.
+(1) Loa taotluse menetlemisele ja andmete kontrollimisele, loa andmisele ja kehtetuks tunnistamisele ning filiaali tunnuskoodi ja selle kasutamise õiguse väljastamisele ja kehtetuks tunnistamisele kohaldatakse käesoleva seaduse § 14 lõikes 7 ning §-des 17–19 ja 22–23 sätestatut, kui käesolevast paragrahvist ei tulene teisiti.
 
 (2) Lisaks käesoleva seaduse §-s 19 sätestatud alustele võib Finantsinspektsioon keelduda loa andmisest, kui kolmanda riigi finantsjärelevalve asutus ei taga piisavat järelevalvet taotleja üle või kolmanda riigi finantsjärelevalve asutusel ei ole õiguslikku alust või võimalusi koostööks Finantsinspektsiooniga.
 
