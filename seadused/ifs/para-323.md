@@ -1,0 +1,7 @@
+# § 323. Osaluse omandamisest teavitamine
+
+(1) Isik, kes kavatseb omandada olulise osaluse fondivalitsejas või suurendada osalust nii, et see ületab 20, 30 või 50 protsenti fondivalitseja aktsiakapitalist või aktsiatega esindatud häälte arvust, või teha tehingu, mille tulemusel muutuks fondivalitseja tema kontrollitavaks äriühinguks (edaspidi omandaja), teavitab oma kavatsusest enne Finantsinspektsiooni ning esitab käesoleva seaduse § 324 lõikes 1 nimetatud andmed ja dokumendid.
+
+(2) Käesolevas jaotises sätestatut kohaldatakse ka juhul, kui isik omandab mõne muu sündmuse tõttu või tehingu tulemusel fondivalitsejas olulise osaluse või tema osalus suureneb üle 20, 30 või 50 protsendi fondivalitseja aktsiakapitalist või aktsiatega esindatud häälte arvust või kui fondivalitseja muutub selle sündmuse tõttu või tehingu tulemusel tema kontrollitavaks äriühinguks. Sellisel juhul on isik kohustatud teavitama pärast fondivalitseja üle kontrolli saamisest või olulise osaluse omandamisest või osaluse suurendamisest teadasaamist viivitamata Finantsinspektsiooni.
+
+(3) Finantsinspektsioon teavitab omandajat kirjalikult kahe tööpäeva jooksul käesoleva paragrahvi lõikes 1 või 2 nimetatud teate või käesoleva seaduse § 324 lõike 6 alusel lisaandmete ja -dokumentide kättesaamisest ning §-s 325 sätestatud menetlustähtaja võimalikust lõppkuupäevast või jätab käesoleva seaduse § 325 lõike 2 alusel teate läbi vaatamata.

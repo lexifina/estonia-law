@@ -1,0 +1,11 @@
+# § 355. Fondivalitseja juhatuse liikme ja töötaja tulemustasu
+
+(1) Kui fondivalitseja valitsetavad eurofondid või alternatiivfondid moodustavad vähemalt 50 protsenti fondivalitseja valitsetavast varast, peab vähemalt 50 protsenti fondivalitseja juhatuse liikmete ja töötajate tulemustasust moodustama tasakaalustatud kogum nendest fondivalitseja valitsetavatest eurofondi või alternatiivfondi osakutest, aktsiatest või muudest sarnastest õigustest, mis on seotud fondi osakute või aktsiate omandamisega. Finantsinspektsioon võib seada piiranguid väärtpaberi liikidele või sisule, mida võib kasutada sellise tulemustasu osana.
+
+(2) Tulemustasu olulise osa, mis ei tohi olla väiksem kui 40 protsenti tulemustasust, väljamaksmine jaotatakse tasakaalustatult kolmele kuni viiele aastale, arvestades valitsetavate fondide äritsüklit, osakute või aktsiate tagasivõtmise tingimusi, investoritele soovitatud osakute või aktsiate hoidmise perioodi ja riskiprofiili. Kui tulemustasu osakaal kogu töötasust on olulise suurusega, peab 60 protsenti tulemustasust jaotama lähtuvalt käesoleva lõike esimeses lauses sätestatust. Käesolevas lõikes nimetatud tulemustasu olulise osa võib lisaks eelnimetatule välja maksta ka tervikuna kolmeaastase või sellest pikema ajaperioodi lõpus.
+
+(3) Tulemustasu osa, mis makstakse välja käesoleva paragrahvi lõikes 1 nimetatud väärtpaberites, tuleb säilitada nii, et fondivalitseja, tema valitsetava fondi ja selle investorite huvid oleksid kaitstud. Säilitada tuleb nii väljamakstud tulemustasu osa kui ka see tulemustasu osa, mille väljamaksmine on jaotatud vastavalt käesoleva paragrahvi lõikele 2.
+
+(4) Kui fondivalitsejas on ette nähtud täiendav pensionihüvitiste maksmise kord, tehakse juhatuse liikme või töötaja pensioniõiguse tekkimisel pensioni väljamaksed käesoleva paragrahvi lõikes 1 sätestatud proportsioonis ja väärtpaberitena ning kohaldatakse nendele käesoleva paragrahvi lõikes 3 nimetatud hoidmispoliitikas kajastatud väärtpaberite võõrandamise keeldu pikkusega vähemalt viis aastat.
+
+(5) Kui juhatuse liikme leping või töötaja leping fondivalitsejaga lõpeb enne tema pensioniõiguse tekkimist, tuleb fondivalitsejal säilitada isiku eest tehtud pensionimaksed viie aasta jooksul käesoleva paragrahvi lõikes 1 nimetatud instrumentidena.

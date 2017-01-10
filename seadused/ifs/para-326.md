@@ -1,0 +1,5 @@
+# § 326. Osaluse omandamise tingimused
+
+(1) Finantsinspektsioonil on õigus määrata omandajale tähtaeg, mille jooksul tal on õigus olulist osalust omandada, seda suurendada või muuta fondivalitseja tema kontrollitavaks äriühinguks. Finantsinspektsioon võib ette nähtud tähtaega pikendada. Oluline osalus tuleb omandada 12 kuu jooksul loa väljastamisest arvates. Omandaja on kohustatud nimetatud tähtaja jooksul teavitama olulise osaluse omandamise, selle suurendamise või fondivalitseja tema kontrollitavaks äriühinguks muutmise tehingu teostamisest või teostamata jätmise otsusest viivitamata Finantsinspektsiooni. Tähtaja jooksul olulise osaluse omandamata jätmisel muutub luba kehtetuks.
+
+(2) Olulise osaluse võib omandada, seda suurendada või fondivalitseja kontrollitavaks äriühinguks muuta, kui Finantsinspektsioon ei keela oma ettekirjutusega olulise osaluse omandamist, selle suurendamist või fondivalitseja kontrollitavaks äriühinguks muutmist, lähtudes käesoleva seaduse §-s 325 ja § 327 lõikes 1 sätestatust.
