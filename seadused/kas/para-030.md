@@ -40,7 +40,7 @@
 
 - 15) pärast osaluse omandamist omatava olulise osaluse suurus ja selle omamisega seotud asjaolud vastavalt käesoleva seaduse §-le 29 ja väärtpaberituru seaduse §-dele 10 ja 72¹;
 
-- 16) panga kontrollitavaks äriühinguks muutumise korral äriplaan ning muud kontrolli saamise ja teostamisega seotud asjaolud vastavalt käesoleva seaduse §-le 29 ja väärtpaberituru seaduse §-le 10;
+- 16) panka kontrollivaks äriühinguks muutumise korral äriplaan ning muud kontrolli saamise ja teostamisega seotud asjaolud vastavalt käesoleva seaduse §-le 29 ja väärtpaberituru seaduse §-le 10;
 
 - 17) ülevaade pangas rakendatavast strateegiast, kui ta omandamise tulemusel ei muutu kontrollitavaks äriühinguks.
 

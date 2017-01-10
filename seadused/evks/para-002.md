@@ -8,7 +8,7 @@
 
 - 3) Eestis registreeritud aktsiaseltsi aktsiad;
 
-- 4) Eestis registreeritud investeerimisfondide osakud, millega kaubeldakse reguleeritud väärtpaberiturul;
+- 4) Eestis registreeritud investeerimisfondide osakud ja aktsiad, millega kaubeldakse reguleeritud väärtpaberiturul;
 
 - 4¹) Eestis registreeritud pensionifondide osakud;
 

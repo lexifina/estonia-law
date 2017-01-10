@@ -8,7 +8,7 @@
 
 - 3) märkimisõigus või muu kaubeldav õigus, mis annab õiguse omandada käesoleva lõike punktis 1 või 2 nimetatud väärtpabereid;
 
-- 4) investeerimisfondi osak;
+- 4) investeerimisfondi osak ja aktsia;
 
 - 5) rahaturuinstrument;
 

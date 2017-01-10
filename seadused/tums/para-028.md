@@ -2,9 +2,9 @@
 
 (1) Residendist füüsilisel isikul on õigus oma maksustamisperioodi tulust maha arvata:
 
-- 1) kogumispensionide seaduse § 63 tingimustele vastava ja sellega samaväärse täiendava kogumispensioni kindlustuslepingu alusel kindlustusandjale, kellel on lepinguriigis väljastatud tegevusluba, maksustamisperioodi jooksul tasutud kindlustusmaksete osa, mille eesmärk on tagada kindlustussumma maksmine kindlustuspensionina, välja arvatud sama seaduse § 63 lõikes 5² ja §-s 64 sätestatud juhtudel;
+- 1) kogumispensionide seaduse § 63 tingimustele vastava ja sellega samaväärse täiendava kogumispensioni kindlustuslepingu alusel kindlustusandjale, kellel on lepinguriigis väljastatud tegevusluba, maksustamisperioodi jooksul tasutud kindlustusmaksete osa, mille eesmärk on tagada kindlustussumma maksmine kindlustuspensionina, välja arvatud sama seaduse § 63 lõigetes 5² ja 5³ ning §-s 64 sätestatud juhtudel;
 
-- 2) kogumispensionide seaduses sätestatud korras Eestis loodud vabatahtliku pensionifondi ja samaväärsetel alustel lepinguriigis tegutseva vabatahtliku pensionifondi osakute soetamiseks makstud summad, välja arvatud sama seaduse §-s 55 ja § 63 lõikes 5² sätestatud juhtudel.
+- 2) kogumispensionide seaduses sätestatud korras Eestis loodud vabatahtliku pensionifondi ja samaväärsetel alustel lepinguriigis tegutseva vabatahtliku pensionifondi osakute soetamiseks makstud summad, välja arvatud sama seaduse §-s 55 ning § 63 lõigetes 5² ja 5³ sätestatud juhtudel.
 
 (1¹) Lõike 1 punktis 1 nimetatud kindlustusmaksete osa arvutamise põhimõtted kehtestatakse valdkonna eest vastutava ministri määrusega. Kindlustuslepingu alusel täiendava kogumispensioni tagamise eesmärgil moodustatud tehnilise eraldise negatiivne muutus, mis tuleneb kogumispensionide seaduse § 63 alla mittekuuluvate kindlustuskaitsete eest arvestatud tasude mahaarvamisest, lisatakse füüsilise isiku maksustatavale tulule.
 

@@ -4,4 +4,4 @@
 
 (2) Osamaksed tasutakse Fondile.
 
-(3) Osamakseid ei tagastata pensionifondivalitsejatele, kui seadusest ei tulene teisiti.
+(3) Osamakseid ei tagastata pensionifondivalitsejale ega filiaalile, kui seadusest ei tulene teisiti.

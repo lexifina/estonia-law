@@ -6,7 +6,7 @@
 
 (3) Tulumaksuga maksustatakse juriidilise isiku likvideerimisel saadud likvideerimisjaotise osa, mis ületab osaluse soetamismaksumust, välja arvatud likvideerimisjaotise osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud, arvestades § 50 lõike 2¹ teises lauses sätestatut.
 
-(3¹) Tulumaksuga maksustatakse lepingulise investeerimisfondi osaku tagastamisel või lepingulise investeerimisfondi likvideerimisel saadud väljamakse osa, mis ületab osaku soetamismaksumust, välja arvatud nimetatud väljamakse osa, mille aluseks olev investeerimisfondi tulu on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
+(3¹) Tulumaksuga maksustatakse lepingulise investeerimisfondi osaku või aktsiaseltsifondi aktsia tagastamisel ja lepingulise investeerimisfondi või aktsiaseltsifondi likvideerimisel saadud väljamakse osa, mis ületab osaku või aktsia soetamismaksumust, välja arvatud nimetatud väljamakse osa, mille aluseks olev investeerimisfondi tulu on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
 
 (3²) Äriühingu ühinemisel füüsilise isiku varaga maksustatakse tulumaksuga äriühingult rahalises või mitterahalises vormis saadud tulu ning üle võetud kohustuste vahe, mis ületab osaluse soetamismaksumust, välja arvatud nimetatud kasu osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud. Kui äriühingult üle võetud kohustus langeb hiljem ära nõudest loobumise, aegumise, võlgniku ja võlausaldaja kokkulangemise tõttu või muul põhjusel, maksustatakse tulumaksuga äralangenud kohustuse summa, mille võrra ühinemisel äriühingust saadud tulu vähendati.
 
@@ -34,7 +34,7 @@
 
 - 10) tulu äriühingus osaluse (aktsiad, osad, osamaks, sissemakse) suurendamisest või omandamisest mitterahalise sissemakse teel;
 
-- 11) tulu investeerimisfondi osakute vahetamisest investeerimisfondide seaduse §-des 153 ja 154 sätestatud korras ning tulu investeerimisfondi osakute või muu osaluse vahetamisest investeerimisfondide ühinemise käigus.
+- 11) tulu lepinguriigi investeerimisfondi osakute või aktsiate vahetamisest investeerimisfondide seaduse § 14 lõike 3 punktis 2 või § 18 lõike 5 punktis 2 sätestatud tingimustel ja tulu investeerimisfondi osakute või muu osaluse vahetamisest investeerimisfondide ühinemise käigus.
 
 (5) Tulumaksuga ei maksustata kinnisasja, elamuühistu osamaksu või hooneühistu liikmesuse võõrandamisest saadud kasu, kui:
 

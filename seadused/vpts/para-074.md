@@ -32,7 +32,7 @@
 
 - 15) pärast osaluse omandamist omatava olulise osaluse suurus ja selle omamisega seotud asjaolud vastavalt käesoleva seaduse §-dele 10 ja 72¹;
 
-- 16) investeerimisühingu kontrollitavaks äriühinguks muutumise korral äriplaan ning muud kontrolli saamise ja teostamisega seotud asjaolud vastavalt käesoleva seaduse §-le 10;
+- 16) investeerimisühingut kontrollivaks äriühinguks muutumise korral äriplaan ning muud kontrolli saamise ja teostamisega seotud asjaolud vastavalt käesoleva seaduse §-le 10;
 
 - 17) ülevaade investeerimisühingus rakendatavast strateegiast, kui ta omandamise tulemusel ei muutu kontrollitavaks äriühinguks.
 

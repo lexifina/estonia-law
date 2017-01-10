@@ -10,7 +10,7 @@
 
 (2) Inspektsioon teavitab Euroopa Väärtpaberiturujärelevalve Asutust Eestis toimunud investeerimisteenuste ja investeerimiskõrvalteenustega seotud tarbijate kaebuste kohtuvälistest menetlustest ja nende lahenditest, mis on Inspektsioonile kättesaadavad.
 
-(3) Inspektsioon esitab Euroopa Väärtpaberiturujärelevalve Asutusele ja Euroopa Komisjonile investeerimisfondide seaduse §-s 260 nimetatud pandikirjade ja nende emitentide loetelu.
+(3) Inspektsioon esitab Euroopa Väärtpaberiturujärelevalve Asutusele ja Euroopa Komisjonile investeerimisfondide seaduse § 115 lõikes 9 nimetatud pandikirjade ja nende emitentide loetelu.
 
 (4) Inspektsioon teavitab Euroopa Väärtpaberiturujärelevalve Asutust väärtpaberiarveldussüsteemist ja selle korraldajast, teatades ka endast kui asutusest, kellele teatatakse väärtpaberiarveldussüsteemi või süsteemiühenduse liikme või sellise süsteemi või süsteemiühenduse korraldaja suhtes pankrotimenetluse algatamisest väärtpaberituru seaduse § 228 lõike 8 tähenduses või moratooriumi kehtestamisest krediidiasutusele.
 

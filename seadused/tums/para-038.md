@@ -26,4 +26,4 @@
 
 (8) Paragrahvide 48–50 alusel või välisriigis maksustatud vara soetamismaksumust suurendatakse tulumaksuga maksustatud summa võrra.
 
-(9) Käesoleva seaduse § 15 lõike 4 punktis 11 nimetatud investeerimisfondi osakute vahetamisel omandatavate osakute soetamismaksumuseks loetakse vahetuse käigus võõrandatud investeerimisfondi osakute soetamismaksumus.
+(9) Käesoleva seaduse § 15 lõike 4 punktis 11 nimetatud investeerimisfondi osakute või aktsiate vahetamisel omandatavate osakute või aktsiate soetamismaksumuseks loetakse vahetuse käigus võõrandatud investeerimisfondi osakute või aktsiate soetamismaksumus.

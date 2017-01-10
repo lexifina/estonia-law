@@ -2,6 +2,8 @@
 
 (1) Krediidiasutuse, makseasutuse, e-raha asutuse, investeerimisühingu, krediidiandja ja fondivalitseja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või välisriigi äriühingu Eesti filiaali vara, valitsetavate investeerimisfondide vara või krediidiandja puhul tarbijatele väljastatud tarbimiskrediidi jäägi aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi või aruannete andmetel eelmise aasta 31. detsembri ning jooksva aasta 31. märtsi ja 30. juuni seisuga.
 
+(1¹) Määratud väljamaksetega tööandja pensionifondi järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. detsembri ning jooksva aasta 31. märtsi ja 30. juuni seisuga, ja Inspektsioonile esitatud jooksva aasta esimese kuue kuu fondi tehtud sissemaksete kahekordne kogusumma.
+
 (2) Elukindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusandja Eesti filiaali vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. detsembri ning jooksva aasta 31. märtsi ja 30. juuni seisuga, ja Inspektsioonile esitatud jooksva aasta esimese kuue kuu brutokindlustusmaksete kahekordne kogusumma.
 
 (3) Kahjukindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusandja Eesti filiaali Inspektsioonile esitatud jooksva aasta esimese kuue kuu brutokindlustusmaksete kahekordne kogusumma.
