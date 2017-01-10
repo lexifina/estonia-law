@@ -1,0 +1,23 @@
+# § 439. Välisriigis asutatud fondivalitseja tegevus Eestis
+
+(1) Välisriigi fondivalitseja võib valitseda Eestis moodustatud vabatahtlikku pensionifondi, asutades selleks filiaali või osutades teenust piiriüleselt. Lepinguriigi fondivalitseja, kellele on antud tegevusluba eurofondi valitsemiseks, võib valitseda Eestis moodustatud kohustuslikku pensionifondi, asutades selleks filiaali.
+
+(2) Eestis teenuse osutamiseks peab välisriigi fondivalitseja taotlema Finantsinspektsioonilt pensionifondi valitseja tegevusluba, arvestades käesoleva seaduse §-s 313 sätestatut ning esitades filiaali asutamise korral selle ärinime ja aadressi ning filiaali juhtimise eest vastutavate isikute nimed. Kohustusliku pensionifondi valitsemiseks tegevusloa taotlemisel tuleb Finantsinspektsioonile esitada ka pensionikaitse osafondi ühekordse osamakse tasumise kohustuse võtmist tõendav dokument.
+
+(3) Finantsinspektsioonile tuleb esitada ka välisriigi fondivalitseja päritoluriigi finantsjärelevalve asutuse nõusolek vastavalt filiaali asutamiseks või piiriüleseks teenuse osutamiseks Eestis ning andmed fondivalitsejale antud tegevusloa ja tema omavahendite suuruse kohta.
+
+(4) Tegevusloa andmisele ja kehtetuks tunnistamisele kohaldatakse käesoleva seaduse §-des 314–318 ning § 332 lõigetes 2 ja 3 sätestatut. Lisaks käesoleva seaduse §-des 316 ja 318 sätestatule võib Finantsinspektsioon keelduda tegevusloa andmisest või tegevusloa kehtetuks tunnistada, kui ilmneb, et välisriigi finantsjärelevalve asutusel ei ole õiguslikku alust, võimalusi või valmisolekut piisavaks ja tõhusaks koostööks Finantsinspektsiooniga ning see takistab fondivalitseja piiriülese teenuse osutamise või filiaali tegevuse üle vajalikul tasemel järelevalve teostamist.
+
+(5) Välisriigi fondivalitseja, kes soovib valitseda Eestis moodustatud vabatahtlikku pensionifondi piiriüleselt teenust osutades, peab sõlmima selle fondi osakute ostu ja müügi korraldamiseks lepingu fondivalitseja, investeerimisühingu, krediidiasutuse, kindlustusandja või muu finantsjärelevalvele alluva finantseerimisasutusega, kes ise või kelle filiaal on asutatud Eestis.
+
+(6) Eestis teenuseid osutades peab välisriigi fondivalitseja, kellele Finantsinspektsioon on andnud tegevusloa vabatahtliku või kohustusliku pensionifondi valitsemiseks, või tema filiaal järgima kõiki käesoleva seaduse alusel pensionifondi valitseja tegevuse kohta kehtestatud nõudeid, sealhulgas pensionifondi moodustamise ja pensionifondi valitsemise suhtes, pensionifondi valitseja juhtimise ja usaldatavusnõuete ning aruannete esitamise ja teabe avalikustamise suhtes sätestatud nõudeid, kogumispensionide seaduses sätestatud tingimusi ning muid Eesti õigusaktidest tulenevaid nõudeid Eestis tegutsemise kohta.
+
+(7) Välisriigi pensionifondi valitseja võib oma päritoluriigis asutatud või moodustatud vabatahtliku pensionifondi osakuid või aktsiaid pakkuda Eestis, registreerides pakkumise Finantsinspektsioonis.
+
+(8) Vabatahtliku pensionifondi pakkumise registreerimiseks tuleb Finantsinspektsioonile esitada käesoleva seaduse § 432 lõike 2 punktides 1–3 nimetatud andmed ja dokumendid ning andmed investoritele pensionifondi kohta vastavalt käesoleva seaduse §-s 93 sätestatule esitatava informatsiooni kohta, sealhulgas käesoleva seaduse § 94 lõikes 1 sätestatule vastav põhiteave, koos fondivalitseja päritoluriigi finantsjärelevalve asutuse kinnitusega, et tegemist on vabatahtliku pensionifondiga. Kolmandas riigis asutatud või moodustatud vabatahtliku pensionifondi pakkumise registreerimiseks tuleb Finantsinspektsioonile esitada ka käesoleva seaduse § 432 lõikes 1 sätestatud andmed ja dokumendid.
+
+(9) Välisriigis asutatud või moodustatud vabatahtliku pensionifondi pakkumise registreerimisele kohaldatakse käesoleva seaduse § 432 lõike 3 esimeses lauses ja lõigetes 5–7 sätestatut. Finantsinspektsioon võib keelata välisriigis asutatud või moodustatud vabatahtliku pensionifondi pakkumise, kui see ei ole kooskõlas käesolevas paragrahvis sätestatud nõuetega, päritoluriigi finantsjärelevalve asutusel ei ole õiguslikku alust või võimalusi Finantsinspektsiooniga koostöö tegemiseks või registreerimisest keeldumine on muul põhjusel vajalik investorite õigustatud huvide kaitsmiseks.
+
+(10) Kui välisriigi pensionifondi valitseja ei ole asutanud Eestis filiaali, kes muu hulgas korraldaks tema päritoluriigis asutatud või moodustatud vabatahtliku pensionifondi pakkumist, tuleb tal sõlmida käesoleva paragrahvi lõikes 4 nimetatud leping.
+
+(11) Lepinguriigis asutatud või moodustatud tööandja pensionifondi Eestis pakkumisele kohaldatakse käesoleva seaduse §-s 440 sätestatut.

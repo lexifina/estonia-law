@@ -1,0 +1,23 @@
+# § 422. Lepinguriigis asutatud fondivalitseja tegevus fondi pakkumisel Eestis
+
+(1) Fondi Eestis pakkuda sooviv teise lepinguriigi fondivalitseja teavitab sellest oma päritoluriigi finantsjärelevalve asutuse kaudu Finantsinspektsiooni. Finantsinspektsioonile esitatakse kirjalikult pakkumise ingliskeelne teatis, millele lisatakse järgmised andmed ja dokumendid (edaspidi käesolevas paragrahvis teave):
+
+- 1) tegevuskava, mis sisaldab nimekirja fondidest, mille osakuid või aktsiaid soovitakse Eestis pakkuda, ja informatsiooni selle kohta, millises riigis on iga fond asutatud;
+
+- 2) fondi alusdokument;
+
+- 3) informatsioon fondi depositooriumi kohta;
+
+- 4) investoritele fondi kohta antava informatsiooni kirjeldus;
+
+- 5) investorfondi puhul informatsioon selle kohta, kus ühisfond on asutatud;
+
+- 6) investoritele esitatav informatsioon iga fondi kohta vastavalt käesoleva seaduse §-s 269 sätestatule;
+
+- 7) selle sihtriigi nimi, kus fondi osakuid või aktsiaid soovitakse pakkuda;
+
+- 8) ülevaade fondi pakkumise korraldusest Eestis ja kui asjakohane, siis informatsioon selle kohta, kuidas välistatakse fondi pakkumine isikutele, kes ei ole käsitatavad kutseliste investoritena, sealhulgas juhul, kui fondi pakub kolmas isik investeerimisteenuste või investeerimiskõrvalteenuste osutamise raames.
+
+(2) Pärast seda, kui Finantsinspektsioon on saanud teabe, millele on lisatud fondivalitseja päritoluriigi finantsjärelevalve asutuse kirjalik ingliskeelne kinnitus, et fondivalitsejale on antud tegevusluba vastavalt Euroopa Parlamendi ja nõukogu direktiivis 2011/61/EL sätestatule, võib fondivalitseja alustada fondi pakkumist Eestis.
+
+(3) Fondivalitseja teavitab Finantsinspektsiooni viivitamata kirjalikult teabe muutmisest juhul, kui muudatuste tagajärjel fondi pakkumine Eestis lõpeks.

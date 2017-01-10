@@ -1,0 +1,21 @@
+# § 121. Üldnõuded pensionifondi vara valitsemisele ja investeerimisele
+
+(1) Pensionifondi vara investeerimisele, riskide hajutamisele ja muudele pensionifondi varaga tehtavatele tehingutele kohaldatakse käesolevas peatükis eurofondi kohta sätestatut, kui käesolevas jaos ei ole sätestatud teisiti.
+
+(2) Pensionifondi vara võib investeerida lisaks käesoleva seaduse §-s 103 sätestatule:
+
+- 1) krediidiasutuste hoiustesse;
+
+- 2) väärismetallidesse;
+
+- 3) väärtpaberituru seaduse §-s 2 nimetatud väärtpaberitesse, sealhulgas väärtpaberitesse, mille alusvaraks on väärismetall või mille hind sõltub väärismetallist;
+
+- 4) kinnisasjadesse.
+
+(3) Käesoleva seaduse §-s 118 sätestatud piiranguid ei kohaldata pensionifondi vara investeerimisel.
+
+(4) Käesolevas seaduses pensionifondide vara investeerimisele, riskide hajutamisele ja muudele varaga tehtavatele tehingutele ette nähtud nõuete rakendamisel ei loeta pensionifondi valitsejale kuuluvaks tema valitsetavate pensioni- või teiste investeerimisfondide omatavaid osalusi teistes isikutes või neist tulenevaid hääleõigusi ning sellist isikut ei loeta pensionifondi valitsejaga ühte konsolideerimisgruppi kuuluvaks.
+
+(5) Pensionifond ei või olla täisühingu osanik ega usaldusühingu täisosanik, samuti mittetulundusühingu või tulundusühistu liige ega sihtasutuse asutaja. Nimetatud piirang ei kehti korteriühistu liikmeks olemise suhtes juhul, kui fondile kuulub korteriomand. Käesolevas lõikes sätestatut kohaldatakse ka välisriigi õiguse kohaselt asutatud samaväärsete isikute või varakogumite osanikuks, liikmeks või asutajaks olemisele.
+
+(6) Nõudeid pensionifondi vara investeerimisele, riskide hajutamisele ja muudele pensionifondi varaga tehtavatele tehingutele võib täpsustada valdkonna eest vastutav minister määrusega.

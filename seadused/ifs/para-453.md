@@ -1,0 +1,27 @@
+# § 453. Tegevusloata väikefondi valitseja tegevuse registreerimine
+
+(1) Väikefondi valitseja, kes ei taotle tulenevalt käesoleva seaduse § 306 lõikest 3 Finantsinspektsioonilt tegevusluba, peab oma tegevuse viivitamata pärast fondi valitsemisega alustamist registreerima Finantsinspektsioonis.
+
+(2) Väikefondi valitseja registreerimiseks esitab fondivalitseja juhatus Finantsinspektsioonile kirjaliku avalduse ning järgmised andmed ja dokumendid komisjoni delegeeritud määruse (EL) nr 231/2013 lisas 4 esitatud vormil (avaldus, andmed ja dokumendid ühiselt edaspidi käesolevas paragrahvis taotlus):
+
+- 1) väikefondi valitseja kontaktandmed ja põhikiri või muu samaväärne dokument;
+
+- 2) valitsetavate fondide arv ja nende nimetused või ärinimed;
+
+- 3) valitsetavate fondide moodustamise või asutamise kuupäevad ja millise riigi õiguse alusel on need moodustatud või asutatud;
+
+- 4) teave fondide investeerimispoliitika kohta, sealhulgas fondi investeeringute ja kaubeldavate instrumentide, kauplemiskohtade, fondi peamiste riskide ning valitsetava vara koosseisu ja koguväärtuse kohta.
+
+(3) Finantsinspektsioonil on õigus nõuda käesoleva paragrahvi lõikes 2 nimetatud andmete ja dokumentide täpsustamiseks või registreerimiskohustuslikkuse väljaselgitamiseks lisaandmeid või -selgitusi.
+
+(4) Taotluse võib esitada eesti- või ingliskeelsena. Finantsinspektsioonil on õigus vajaduse korral nõuda ingliskeelsena esitatud andmete ja dokumentide tõlkimist eesti keelde.
+
+(5) Kui taotlus ei vasta käesoleva paragrahvi lõikes 2 sätestatud nõuetele, nõuab Finantsinspektsioon taotlejalt puuduste kõrvaldamist või jätab registreerimisavalduse rahuldamata.
+
+(6) Finantsinspektsioon kannab väikefondi valitseja nime ja kontaktandmed Finantsinspektsiooni juhatuse otsuse alusel registrisse kahe kuu jooksul nõuetekohase registreerimisavalduse saamise päevast arvates.
+
+(7) Väikefondi valitseja teavitab viivitamata Finantsinspektsiooni oma kontaktandmete ja põhikirja või muu samaväärse dokumendi muutmisest ning esitab vastavad dokumendid.
+
+(8) Väikefondi valitseja esitab Finantsinspektsioonile regulaarselt teavet vastavalt käesoleva seaduse §-s 454 sätestatule.
+
+(9) Väikefondi valitseja teavitab viivitamata Finantsinspektsiooni väikefondi valitsejana tegutsemise lõpetamisest ning esitab tegutsemise lõpetamist kinnitavad andmed. Finantsinspektsioon kustutab sellisel juhul väikefondi valitseja registrist.

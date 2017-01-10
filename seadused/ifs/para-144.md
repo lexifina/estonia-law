@@ -1,0 +1,7 @@
+# § 144. Osakute või aktsiate tagasivõtmine ning osakute või aktsiate väljalaskmise ja tagasivõtmise peatamine ühinemisel
+
+(1) Ühendatava ja ühendava fondi osakuomanikel või aktsionäridel on õigus nõuda oma osakute või aktsiate tagasivõtmist tagasivõtmistasuta. Võimaluse korral on ühendatava ja ühendava fondi osakuomanikel või aktsionäridel ka õigus vahetada osakud või aktsiad lisatasuta teise sarnase investeerimispoliitikaga fondi osakute või aktsiate vastu, mida valitseb sama fondivalitseja, aktsiaseltsifond või mõni muu äriühing, kellega fondivalitseja või aktsiaseltsifond on seotud ühise juhtimise või olulise osaluse kaudu.
+
+(2) Käesoleva paragrahvi lõikes 1 sätestatud osakute või aktsiate tagasivõtmise nõudmise õigus või vahetamise õigus kehtib ühendatava ja ühendava fondi osakuomanikele või aktsionäridele vähemalt 30 kalendripäeva käesoleva seaduse §-s 156 nimetatud teabe esitamisest arvates ning lõpeb viis tööpäeva enne ühinemislepingus kokku lepitud asendussuhte arvutamise kuupäeva.
+
+(3) Lisaks käesolevas seaduses sätestatud osakute või aktsiate väljalaskmise ja tagasivõtmise peatamise tingimustele võib fondivalitseja või aktsiaseltsifond peatada fondi osakute või aktsiate väljalaskmise või tagasivõtmise, kui see on vajalik ühe või mitme ühinemisel osaleva fondi osakuomanike või aktsionäride õigustatud huvide kaitseks. Eelmises lauses nimetatud põhjusel võib osakute või aktsiate väljalaskmise või tagasivõtmise peatamist nõuda ka Finantsinspektsioon.
