@@ -92,4 +92,8 @@
 
 (10) [Kehtetu]
 
-(11) Krediidiasutusel on õigus oma kliendi taotluse alusel avaldada maksetehingu tegemisega seotud olulisi asjaolusid puudutav pangasaladus, kui see on vajalik täitmata jäetud või valesti täidetud maksega seotud uurimise tulemustest teavitamiseks.
+(11) Krediidiasutusel on õigus avaldada maksetehingu asjaolusid puudutav pangasaladus oma kliendile või maksetehingu täitmisega seotud makseteenuse pakkujale:
+
+- 1) kui see on vajalik täitmata jäetud või valesti täidetud maksega seotud uurimise tulemustest teavitamiseks või
+
+- 2) selleks, et krediidiasutuse enda või maksetehingu täitmisega seotud teise makseteenuse pakkuja klient saaks esitada vale saaja vastu õigusliku nõude rahaliste vahendite tagasinõudmiseks, kui vastavat klienti teenindava makseteenuse pakkuja kaudu rahaliste vahendite tagasisaamine ei õnnestunud.

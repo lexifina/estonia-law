@@ -14,6 +14,8 @@
 
 (4) Lepinguriigi makseasutus või e-raha asutus võib filiaali asutada ja alustada teenuste osutamist pärast käesoleva paragrahvi lõike 3 teises lauses nimetatud otsuse tegemist või ühe kuu möödumisel päevast, kui Finantsinspektsioon sai käesoleva paragrahvi lõikes 1 nimetatud andmed ja dokumendid.
 
+(4¹) Lepinguriigi makseasutuse või e-raha asutuse taotluse alusel väljastab Finantsinspektsioon filiaalile käesoleva seaduse § 14 lõikes 7 nimetatud tunnuskoodi ja õiguse seda kasutada alates käesoleva paragrahvi lõikes 4 sätestatud tähtajast. Kui taotluse saamise ja käesoleva paragrahvi lõikes 4 sätestatud tähtaja vahele jääv ajavahemik on lühem kui 30 kalendripäeva, võib Finantsinspektsioon tunnuskoodi ja selle kasutamise õiguse väljastamise otsustada 30 kalendripäeva jooksul vastava taotluse saamisest arvates.
+
 (5) Käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide muutumisest tuleb Finantsinspektsiooni teavitada võimaluse korral vähemalt üks kuu ette. Finantsinspektsioon võib ühe kuu jooksul arvates muudatusest teadasaamisest, muuta käesoleva paragrahvi lõikes 3 nimetatud otsust või teha nimetatud otsuse, kui seda ei ole varem tehtud.
 
 (6) Filiaali äriregistrisse kandmisel esitatakse Finantsinspektsiooni kinnitus käesoleva paragrahvi lõikes 1 nimetatud andmete saamise kohta, samuti käesoleva paragrahvi lõikes 3 nimetatud Finantsinspektsiooni otsus selle olemasolu korral. Kui Finantsinspektsioon teeb käesoleva paragrahvi lõikes 5 nimetatud otsuse, saadab ta selle ärakirja äriregistrile.

@@ -1,6 +1,6 @@
 # § 21². Filiaali asutamise loa taotluse menetlemine ja loa kehtetuks tunnistamine
 
-(1) Filiaali asutamise loa taotluse menetlemisele, andmete kontrollimisele, loa andmisele ning kehtetuks tunnistamisele kohaldatakse käesoleva seaduse §-des 13–15, 17 ja 18 sätestatut, kui käesolevast paragrahvist ei tulene teisiti.
+(1) Filiaali asutamise loa taotluse menetlemisele, andmete kontrollimisele, loa andmisele ja kehtetuks tunnistamisele ning filiaali tunnuskoodi ja selle kasutamise õiguse väljastamisele ja kehtetuks tunnistamisele kohaldatakse käesoleva seaduse §-des 13–15, 17 ja 18 sätestatut, kui käesolevast paragrahvist ei tulene teisiti.
 
 (2) [Kehtetu]
 

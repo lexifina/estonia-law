@@ -14,7 +14,7 @@
 
 - 6) rahasiire;
 
-- 7) maksetehingute täitmine, kui maksja nõusolek makse tegemiseks antakse telekommunikatsiooni-, digitaalse või infotehnoloogilise seadme abil ning maksetehing tehakse telekommunikatsiooni võrgu, infotehnoloogilise süsteemi või muu sellesarnase võrgu haldaja vahendusel, kes tegutseb üksnes vahendajana makseasutuse kliendi ja kaupade või teenuste pakkuja vahel.
+- 7) maksetehingute täitmine, kui maksja juhis makse tegemiseks antakse telekommunikatsiooni-, digitaalse või infotehnoloogilise seadme abil ning maksetehing tehakse telekommunikatsiooni võrgu, infotehnoloogilise süsteemi või muu sellesarnase võrgu haldaja vahendusel, kes tegutseb üksnes vahendajana makseasutuse kliendi ja kaupade või teenuste pakkuja vahel.
 
 (2) Käesoleva paragrahvi lõike 1 punktides 3, 4 ja 7 nimetatud makseteenuse sisu on:
 
@@ -22,7 +22,7 @@
 
 - 2) maksetehingu täitmine maksekaardi või muu samasuguse vahendi abil;
 
-- 3) kreeditkorralduse täitmine, sealhulgas püsikorralduse täitmine.
+- 3) kreeditkorralduste täitmine, sealhulgas maksja poolt makseteenuse pakkujale antud juhise alusel regulaarselt või eelnevalt määratud kuupäevadel püsikorralduse täitmine.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud rahasiire on makseteenus, mille käigus rahalised vahendid edastatakse maksjalt saajale või tema nimel tegutsevale makseteenuse pakkujale ilma raha maksja või saaja nimel maksekontot avamata.
 

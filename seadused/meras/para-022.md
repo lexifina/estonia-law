@@ -1,4 +1,4 @@
-# § 22. Tegevusloa kehtetuks tunnistamine
+# § 22. Tegevusloa ja tunnuskoodi kehtetuks tunnistamine
 
 (1) Tegevusloa kehtetuks tunnistamine on tegevusloaga antud õiguse äravõtmine.
 
@@ -45,3 +45,5 @@
 (6) Käesoleva paragrahvi lõikes 4 nimetatud taotluse vaatab Finantsinspektsioon läbi ning teeb otsuse tegevusloa kehtetuks tunnistamise või sellest keeldumise kohta kahe kuu jooksul taotluse saamisest arvates.
 
 (7) Otsus tegevusloa kehtetuks tunnistamise kohta toimetatakse viivitamata otsuse adressaadile kätte.
+
+(8) Finantsinspektsioon tunnistab kehtetuks käesoleva seaduse § 14 lõikes 7 nimetatud tunnuskoodi ja selle kasutamise õiguse tegevusloa kehtetuks tunnistamisel, lõppemisel või muul mõjuval põhjusel.

@@ -24,6 +24,8 @@
 
 - 7²) täita nõukogu määrusest (EL) nr 1024/2013, millega antakse Euroopa Keskpangale eriülesanded seoses krediidiasutuste usaldatavusnõuete täitmise järelevalve poliitikaga (ELT L 287, 29.10.2013, lk 63–89), tulenevaid ülesandeid;
 
+- 7³) hallata finantsteenuste kättesaadavuse ja nende teenustega seotud tasude võrreldavuse tagamiseks vajalikke andmeid;
+
 - 8) täita muid seadusest tulenevaid ülesandeid, mis on vajalikud finantsjärelevalve eesmärgi saavutamiseks.
 
 (1¹) Inspektsioon analüüsib ja jälgib finantskriisi lahendamise funktsiooni täitmiseks pidevalt finantsseisundi taastamise kava ning finantskriisi ennetamise ja lahendamise seaduses ning selle alusel antud õigusaktides sätestatud muude kohustuste järgimist subjektide poolt.
@@ -47,3 +49,5 @@
 (2) Inspektsioonil on oma ülesannete täitmisel kõik käesolevas seaduses ning käesoleva seaduse §-s 2 nimetatud seadustes ja nende alusel antud õigusaktides sätestatud õigused.
 
 (3) Finantsinspektsioon kohaldab finantsjärelevalve- ja kriisilahendusmenetluses haldusmenetluse seaduse sätteid, arvestades käesolevast seadusest ning käesoleva seaduse §-s 2 ja käesoleva paragrahvi lõike 1 punktis 7 nimetatud seadustest tulenevaid erisusi.
+
+(4) Finantsinspektsiooni tegevusele kohaldatakse korrakaitseseadust käesolevas seaduses, käesolevas seaduses nimetatud seadustes ja nende seaduste alusel antud õigusaktides ning Euroopa Liidu õigusaktides sätestatud erisustega.

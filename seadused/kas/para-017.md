@@ -1,4 +1,4 @@
-# § 17. Tegevusloa kehtetuks tunnistamine
+# § 17. Tegevusloa ja tunnuskoodi kehtetuks tunnistamine
 
 (1) Finantsinspektsioon võib tegevusloa kehtetuks tunnistada, kui:
 
@@ -37,3 +37,5 @@
 (2) Enne käesoleva paragrahvi lõike 1 alusel tegevusloa kehtetuks tunnistamise otsustamist võib Finantsinspektsioon teha krediidiasutusele ettekirjutuse, andes tähtaja kehtetuks tunnistamise aluseks olevate puuduste kõrvaldamiseks.
 
 (3) Tegevusloa kehtetuks tunnistamise otsus toimetatakse krediidiasutusele viivitamata kätte.
+
+(4) Finantsinspektsioon tunnistab kehtetuks käesoleva seaduse § 13 lõikes 3¹ nimetatud tunnuskoodi ja selle kasutamise õiguse tegevusloa kehtetuks tunnistamisel, lõppemisel või muul mõjuval põhjusel.

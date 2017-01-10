@@ -1,8 +1,8 @@
 # § 65. Võlaõigusseaduse sätetega vastuolus oleva tarbijate kollektiivseid huve kahjustava tegevuse lõpetamine
 
-(1) Tarbijakaitseameti peadirektor või tema volitatud ametiisik võib teha ettekirjutuse ja nõuda kauplejalt, kes on rikkunud võlaõigusseaduse §-des 14¹, 48, 48¹, § 49 lõikes 2³, §-des 54−55¹, § 56 lõikes 2⁴, §-des 62¹, 62², 380, 403¹−404¹, 406−408, 417¹, 418, 711, 711¹, 727, 727¹ ja 867–870 sätestatud teavitamiskohustusi, rikkumise lõpetamist ja edasisest rikkumisest hoidumist.
+(1) Tarbijakaitseameti peadirektor või tema volitatud ametiisik võib teha ettekirjutuse ja nõuda kauplejalt, kes on rikkunud võlaõigusseaduse §-des 14¹, 48, 48¹, § 49 lõikes 2³, §-des 54−55¹, § 56 lõikes 2⁴, §-des 62¹, 62², 380, 403¹−404¹, 406−408, 417¹, 418, 711, 711¹, 711³, 711⁵, 711⁶, 718¹, 727, 727¹ ja 867–870 sätestatud teavitamiskohustusi, rikkumise lõpetamist ja edasisest rikkumisest hoidumist.
 
-(2) Tarbijakaitseameti peadirektor või tema volitatud isik võib teha ettekirjutuse ja nõuda kauplejalt, kes on rikkunud võlaõigusseaduse §-des 28¹, 113², 401², 406², 419² ja 419³ sätestatut, rikkumise lõpetamist ja edasisest rikkumisest hoidumist.
+(2) Tarbijakaitseameti peadirektor või tema volitatud isik võib teha ettekirjutuse ja nõuda kauplejalt, kes on rikkunud võlaõigusseaduse §-des 28¹, 113², 401², 406², 419², 419³, 710¹, 711⁴ ja 721¹−721⁵ sätestatut, rikkumise lõpetamist ja edasisest rikkumisest hoidumist.
 
 (3) Tarbijakaitseamet võib pöörduda Eesti Vabariigi nimel hagiga maakohtusse ning nõuda kauplejalt tarbijate õiguste rikkumise lõpetamist ja rikkumisest hoidumist võlaõigusseaduse §-des 45, 50, 61, 236, 387, 420, 656, 733¹³ ja 881 sätestatu kohaselt.
 
