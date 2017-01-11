@@ -10,6 +10,8 @@
 
 - 4) 45% tema ametipalgast, kui kohtunike arv kohtus on vähemalt 45.
 
+(1¹) Viru Maakohtu esimehele makstakse lisatasu käesoleva paragrahvi lõikes 1 sätestatu kahekordses määras.
+
 (2) Riigikohtu ja ringkonnakohtu kolleegiumi esimehele makstakse kolleegiumi esimehe ülesannete täitmise eest lisatasu 15% tema ametipalgast.
 
 (3) Kohtu esimees määrab kohtumaja juhile lisatasu:
