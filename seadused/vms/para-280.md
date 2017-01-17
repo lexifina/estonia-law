@@ -10,4 +10,6 @@ Välismaalane on kohustatud teavitama Politsei- ja Piirivalveametit järgmistest
 
 - 4) välismaalase haigusest või vigastusest tingitud ravikulude tasumist tagava kindlustuslepingu lõppemisest või lõpetamisest ja
 
-- 5) välisriigi relvajõududesse ajateenistusse minemisest, välisriigi relvajõududes tegevteenistusse või lepingulisse teenistusse astumisest, reservi arvamisest või erru minemisest.
+- 5) välisriigi relvajõududesse ajateenistusse minemisest, välisriigi relvajõududes tegevteenistusse või lepingulisse teenistusse astumisest, reservi arvamisest või erru minemisest;
+
+- 6) majutuse asukoha ja tingimuste muutumisest, kui välismaalase lühiajaline töötamine on registreeritud käesoleva seaduse § 106 lõike 10 alusel ja välismaalase majutus ei ole tagatud tööandja poolt või kaudu.

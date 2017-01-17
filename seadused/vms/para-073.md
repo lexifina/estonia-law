@@ -22,8 +22,10 @@
 
 - 3) välismaalasele viisaga lubatud Eestisse sisenemiste arvu täitumisest arvates viisaga määratud viibimisaja lõppemisel, kui välismaalane ei lahku Eestist varem;
 
-- 4) välismaalasele viisaga lubatud Eestisse sisenemiste arvu täitumisest arvates välismaalase Eestist lahkumisel, kui viibimisaeg või kehtivusaeg ei lõpe varem;
+- 4) välismaalasele viisaga lubatud Eestisse sisenemiste arvu täitumisest arvates välismaalase Eestist lahkumisel, kui viibimisaeg või viisa kehtivusaeg ei lõpe varem;
 
-- 5) viisa tühistamisel või
+- 5) viisa tühistamisel;
 
-- 6) viisa kehtetuks tunnistamisel.
+- 6) viisa kehtetuks tunnistamisel;
+
+- 7) Eesti pädeva asutuse poolt elamisloa andmisel.

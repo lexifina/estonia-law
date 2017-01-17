@@ -86,6 +86,8 @@
 
     - 4¹. alljaotis Euroopa Liidu sinine kaart
 
+    - 4². alljaotis Tähtajaline elamisluba ettevõtjasiseseks üleviimiseks
+
     - 5. alljaotis Tähtajaline elamisluba ettevõtluseks
 
     - 6. alljaotis Tähtajaline elamisluba piisava legaalse sissetuleku olemasolu korral

@@ -5,3 +5,5 @@
 (1¹) Käesoleva seaduse § 106 lõikes 5 nimetatud erafondivalitsejale esitatavad nõuded või erafondivalitsejate loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Lühiajaliseks Eestis töötamiseks antav viisa vormistatakse lühiajalise või pikaajalise viisana.
+
+(3) Hooajatööle esitatavad nõuded ja hooajast sõltuvate tegevusalade loetelu kehtestab Vabariigi Valitsus määrusega.

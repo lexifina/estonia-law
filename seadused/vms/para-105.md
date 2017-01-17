@@ -6,4 +6,8 @@
 
 (3) Eestis ajutiseks viibimiseks seaduslikku alust omav välismaalane võib Eestis viibida Eestis registrisse kantud juriidilise isiku või välismaa äriühingu filiaali juhtimis- või järelevalvefunktsiooni täitmise eesmärgil kuni kuus kuud aasta jooksul.
 
-(4) Ilma töötamiseks antava elamisloata võib Eestis töötada välismaalane, kellel on Schengeni konventsiooni liikmesriigi pädeva asutuse antud viisa või elamisluba ja kes omab nimetatud liikmesriigis töötamise õigust, kui välismaalase Eestis töötamine on seotud ettevõtte asumisega Eestisse, välismaalasel on seaduslik alus Eestis viibimiseks ning töötamisaeg Eestis ei ületa 90 päeva 12 järjestikuse kuu jooksul.
+(4) Ilma töötamiseks antava elamisloata võib Eestis töötada välismaalane:
+
+- 1) kellel on Schengeni konventsiooni liikmesriigi pädeva asutuse antud viisa või elamisluba ja kes omab nimetatud liikmesriigis töötamise õigust, kui välismaalase Eestis töötamine on seotud ettevõtte asumisega Eestisse ja välismaalasel on seaduslik alus Eestis viibimiseks;
+
+- 2) kes on Välisministeeriumi poolt akrediteeritud ajakirjanik, kellel on Eestis viibimiseks seaduslik alus ning kelle töötamisaeg ei ületa 270 päeva 365 järjestikuse päeva jooksul.

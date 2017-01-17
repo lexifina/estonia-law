@@ -1,6 +1,6 @@
 # § 178. Makstavale töötasule esitatavad nõuded
 
-(1) Tööandja on kohustatud maksma välismaalasele tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise palga ja koefitsiendi 1,24 korrutisega.
+(1) Tööandja on kohustatud maksma välismaalasele tasu, mille suurus on vähemalt võrdne Statistikaameti viimati avaldatud Eesti aasta keskmise brutopalgaga.
 
 (1¹) Tööandja on kohustatud maksma välismaalasele, kellele on antud elamisluba töötamiseks käesoleva seaduse § 181 lõike 2 punkti 3 alusel, tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 2 korrutisega.
 
