@@ -1,10 +1,12 @@
-# § 276. Viisataotluse ja viibimisaja pikendamise taotluse läbivaatamine
+# § 276. Viisataotluse, viibimisaja vormistamise ja viibimisaja pikendamise taotluse läbivaatamine
 
 (1) Lennujaama transiitviisa taotluse läbivaatamise eest tasutakse riigilõivu 60 eurot.
 
 (2) Piiripunktis esitatud ühekordse lühiajalise viisa taotluse läbivaatamise eest tasutakse riigilõivu 60 eurot.
 
 (3) Pikaajalise viisa taotluse läbivaatamise eest tasutakse riigilõivu 80 eurot.
+
+(3¹) Tähtajalise elamisloa kehtivusaja lõppemisest tuleneva Eestis viibimise õiguse pikaajalise viisana vormistamise taotluse läbivaatamise eest tasutakse riigilõivu 30 eurot.
 
 (4) Viibimisaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu 30 eurot.
 
