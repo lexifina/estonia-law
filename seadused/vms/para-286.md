@@ -1,12 +1,12 @@
-# § 286. Tööandja kohustus seoses välismaalase töötamisega
+# § 286. Tööandja kohustus seoses välismaalase Eestis töötamisega
 
 (1) Tööandja on kohustatud kontrollima, et tema juures töötaval välismaalasel oleks Eestis viibimiseks ja töötamiseks õiguslik alus.
 
 (1¹) Kui välismaalane teeb Eestis renditööd, on kasutajaettevõtja kohustatud kontrollima, et tema juures töötaval välismaalasel oleks Eestis viibimiseks ja töötamiseks õiguslik alus.
 
-(2) Tööandjal on keelatud sõlmida lepingut töötamiseks välismaalasega, kellel puudub õiguslik alus Eestis viibimiseks või töötamiseks.
+(2) Tööandjal on keelatud sõlmida lepingut töötamiseks välismaalasega, kellel puudub õiguslik alus Eestis viibimiseks või töötamiseks, kui käesolev seadus ei sätesta teisiti.
 
-(3) Tööandja on kohustatud lõpetama lepingu välismaalasega, kellel puudub õiguslik alus Eestis viibimiseks või töötamiseks.
+(3) Tööandja on kohustatud lõpetama lepingu välismaalasega, kellel puudub õiguslik alus Eestis viibimiseks või töötamiseks, kui käesolev seadus ei sätesta teisiti.
 
 (4) Tööandja on kohustatud säilitama välismaalase töötamise ajal ja kümme aastat pärast välismaalase töötamise lõpetamist koopiaid andmetest ja dokumentidest, mis tõendavad välismaalase Eestis töötamise õigusliku aluse olemasolu tema töölevõtmisel ja töötamise ajal.
 

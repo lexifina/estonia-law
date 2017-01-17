@@ -1,3 +1,3 @@
 # § 47. Viibimisaja pikendamise taotluse õiguslik mõju
 
-Viibimisaja pikendamise taotluse esitamine ei ole välismaalase Eestis viibimise seaduslik alus ega lükka tema Eestist lahkumise kohustuse täitmist edasi.
+Kui välismaalane on taotlenud viibimisaja pikendamist ajutise viibimisaja jooksul, on tema Eestis viibimine seaduslik tema taotluse läbivaatamise ajal.

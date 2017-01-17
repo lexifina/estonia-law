@@ -20,6 +20,8 @@
 
 - 3) välismaalase Eestist lahkumisel;
 
-- 4) viisa tühistamisel või
+- 4) viisa tühistamisel;
 
-- 5) viisa kehtetuks tunnistamisel.
+- 5) viisa kehtetuks tunnistamisel;
+
+- 6) Eesti pädeva asutuse poolt elamisloa andmisel.

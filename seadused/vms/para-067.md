@@ -16,4 +16,6 @@
 
 - 4) mõjuv isiklik põhjus.
 
+(4¹) Pikaajalise viisaga määratud viibimisaega pikendatakse lühiajaliseks Eestis töötamiseks tingimusel, et välismaalase kogu viibimisaeg pikaajalise viisa alusel ei ületa 548 päeva 730 järjestikuse päeva jooksul.
+
 (5) Viisaga määratud viibimisaja pikendamisel kauemaks kui viisa kehtivusaeg, pikeneb viisa kehtivusaeg viisaga määratud viibimisaja lõppemiseni.

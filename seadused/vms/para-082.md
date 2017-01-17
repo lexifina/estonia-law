@@ -2,7 +2,9 @@
 
 (1) Konsulaarametnik on kohustatud viisa andmise kooskõlastama valdkonna eest vastutava ministri määratud Siseministeeriumi valitsemisala asutustega.
 
-(2) Kui valdkonna eest vastutava ministri määratud Siseministeeriumi valitsemisala asutus ei kooskõlasta viisa andmist, peab konsulaarametnik viisa andmisel oma otsust viisaregistris põhjendama.
+(1¹) Politsei- ja Piirivalveamet on kohustatud kooskõlastama Eestis viisa andmise valdkonna eest vastutava ministri määratud asutusega.
+
+(2) Kui valdkonna eest vastutava ministri määratud asutus ei kooskõlasta viisa andmist, peab konsulaarametnik või Politsei- ja Piirivalveamet viisa andmisel oma otsust viisaregistris põhjendama.
 
 (3) Teavet viisa andmise kooskõlastamise kohta ei avaldata välismaalasele ega muule isikule.
 

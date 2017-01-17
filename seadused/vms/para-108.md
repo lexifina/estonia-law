@@ -8,16 +8,28 @@
 
 - 3) välismaalase suhtes kehtib sissesõidukeeld;
 
-- 4) välismaalane või tema tööandja või kasutajaettevõtja on rikkunud välismaalaste seadust ja tema karistatus nimetatud rikkumise eest ei ole kustunud;
+- 4) [Kehtetu]
 
-- 5) tööandjal või kasutajaettevõtjal on maksuvõlgnevusi ja need ei ole ajatatud;
+- 5) [Kehtetu]
 
-- 6) tööandja või kasutajaettevõtja suhtes on algatatud pankrotimenetlus või likvideerimine või on välja kuulutatud ettevõtte pankrot;
+- 6) [Kehtetu]
 
-- 7) juriidilisest isikust tööandja või kasutajaettevõtja korral on juhtorgani liikme, täisühingu osaniku või usaldusühingu täisosaniku või füüsilisest isikust tööandja või kasutajaettevõtja suhtes kehtestatud ärikeeld;
+- 7) [Kehtetu]
 
 - 8) on kahtlus, et välismaalase Eestis töötamise eesmärk ei vasta tegelikule eesmärgile, või
 
-- 9) välismaalase või tema tööandja või kasutajaettevõtja usaldusväärsuses on põhjust kahelda.
+- 9) välismaalane, tööandja, kasutajaettevõtja või vastuvõttev üksus on esitanud valeandmeid menetluses tähtsust omavate asjaolude kohta, on kasutanud pettust või on esitanud võltsitud dokumente.
 
-(2) Kui käesoleva seaduse § 106 lõike 1 punktis 2, 3 või 12 nimetatud tingimus lühiajalise Eestis töötamise registreerimiseks ei ole täidetud, tunnistab Politsei- ja Piirivalveamet lühiajalise Eestis töötamise registreerimisest keeldumise asemel välismaalase lühiajalise töötamise registreerimise kehtetuks käesoleva seaduse § 109 sätestatu kohaselt.
+(1¹) Välismaalase Eestis töötamise registreerimisest võib keelduda, kui:
+
+- 1) välismaalane, tema tööandja või kasutajaettevõtja on rikkunud käesolevat seadust ja tema karistatus nimetatud rikkumise eest ei ole kustunud;
+
+- 2) tööandjal või kasutajaettevõtjal on maksuvõlgnevusi ja need ei ole ajatatud;
+
+- 3) tööandja või kasutajaettevõtja suhtes on algatatud pankrotimenetlus või likvideerimine, välja on kuulutatud ettevõtte pankrot või tööandjal või kasutajaettevõtjal puudub tegelik majandustegevus;
+
+- 4) juriidilisest isikust tööandja või kasutajaettevõtja juhtorgani liikme, täisühingu osaniku või usaldusühingu täisosaniku või füüsilisest isikust tööandja või kasutajaettevõtja suhtes on kehtestatud ärikeeld;
+
+- 5) välismaalase, tema tööandja või kasutajaettevõtja usaldusväärsuses on põhjust kahelda.
+
+(2) Kui välismaalase Eestis töötamine on registreeritud käesoleva seaduse § 107¹ lõike 1 kohaselt ning käesoleva seaduse § 106 lõikes 1⁴ või 13 või § 107¹ lõike 1 punktis 2 nimetatud tingimus lühiajalise Eestis töötamise registreerimiseks ei ole täidetud, tunnistab Politsei- ja Piirivalveamet lühiajalise Eestis töötamise registreerimisest keeldumise asemel välismaalase lühiajalise töötamise registreerimise kehtetuks käesoleva seaduse §-s 109 sätestatu kohaselt.

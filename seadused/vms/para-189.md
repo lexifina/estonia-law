@@ -13,3 +13,5 @@
 - 2) välismaalane asub tööle teise tööandja juurde;
 
 - 3) välismaalane asub tööle elamisloas kindlaks määratud kasutajaettevõtja asemel teise kasutajaettevõtja juurde või ühekorraga nii elamisloas kindlaks määratud kasutajaettevõtja kui ka teise kasutajaettevõtja juurde.
+
+(3) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud elamisloas kindlaks määratud töötamise tingimuse muutumiseks ei peeta seda, kui käesoleva seaduse §-s 190¹⁴ nimetatud juhul muudetakse ettevõtjasiseseks üleviimiseks antava tähtajalise elamisloa kehtivusajal Euroopa Liidu liikmesriiki, kui ettevõtjasiseselt üleviidud töötaja viiakse üle samasse kontserni kuuluvasse teise Euroopa Liidu liikmesriigi vastuvõtvasse üksusesse.

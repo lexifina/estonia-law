@@ -1,3 +1,5 @@
 # § 109¹. Lühiajalise Eestis töötamise registreeringu lõppemine
 
-Välismaalase lühiajalise Eestis töötamise registreering lõpeb ajutise viibimisaluse lõppemisel või elamisloa andmisel.
+(1) Välismaalase lühiajalise Eestis töötamise registreering lõpeb ajutise viibimisaluse lõppemisel või elamisloa andmisel.
+
+(2) Käesoleva paragrahvi lõiget 1 ei kohaldata välismaalase taotluse läbivaatamise ajal, kui välismaalane taotleb käesoleva seaduse § 67 lõike 4¹ alusel viibimisaja pikendamist või § 91¹ alusel pikaajalist viisat.

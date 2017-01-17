@@ -6,4 +6,6 @@
 
 (2¹) Kui välismaalane taotleb tähtajalist elamisluba töötamiseks renditöötajana, määratakse lisaks käesoleva paragrahvi lõikes 1 sätestatud tingimustele töötamiseks antud tähtajalises elamisloas kindlaks ka kasutajaettevõtja.
 
+(2²) Kui välismaalane taotleb tähtajalist elamisluba ettevõtjasiseseks üleviimiseks, määratakse tähtajalises elamisloas lisaks käesoleva paragrahvi lõikes 1 sätestatud tingimustele kindlaks ka Eestis registreeritud vastuvõttev üksus.
+
 (3) Välismaalasel, kellele on antud tähtajaline elamisluba töötamiseks, on lubatud Eestis töötada üksnes elamisloas kindlaks määratud tingimustel, kui käesolev seadus ei sätesta teisiti.

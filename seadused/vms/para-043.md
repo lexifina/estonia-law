@@ -16,7 +16,9 @@
 
 - 7) Välisministeeriumi antud diplomaadi- või teenistuskaart välisriigi diplomaatilise esinduse ja konsulaarasutuse ning rahvusvahelise organisatsiooni esinduse Eestisse akrediteeritud personalile, nende perekonnaliikmetele ja erapersonalile;
 
-- 8) tähtajalise elamisloa kehtivusaja lõppemisest tulenev õigus Eestis viibida.
+- 8) tähtajalise elamisloa kehtivusaja lõppemisest tulenev õigus Eestis viibida;
+
+- 9) Euroopa Liidu liikmesriigi pädeva asutuse Euroopa Parlamendi ja nõukogu direktiivi 2014/66/EL kolmandate riikide kodanike liikmesriiki sisenemise ja seal elamise tingimuste kohta ettevõtjasisese üleviimise korral (ELT L 157, 27.05.2014, lk 1–22) alusel antud ettevõtjasiseselt üleviidud töötaja elamisluba (edaspidi ettevõtjasiseselt üleviidud töötaja elamisluba).
 
 (2) Schengeni konventsiooni liikmesriigi pädeva asutuse antud pikaajaline viisa on välismaalase Eestis viibimise seaduslik alus vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) nr 265/2010, millega muudetakse Schengeni lepingu rakendamise konventsiooni ja määrust (EÜ) nr 562/2006 seoses isikute liikumisega pikaajalise viisa alusel (ELT L 85, 31.03.2010, lk 1–4).
 
@@ -25,3 +27,5 @@
 (4) Käesoleva paragrahvi lõike 1 punktis 8 sätestatud alus on välismaalase Eestis viibimise seaduslik alus järgneva 90 päeva jooksul elamisloa kehtivusaja lõppemise päevast arvates, kui välismaalase tähtajalise elamisloa kehtivusaeg lõppes tähtaja saabumisel.
 
 (5) Käesoleva paragrahvi lõike 1 punktis 8 sätestatud alus on välismaalase Eestis viibimise seaduslik alus järgneva 183 päeva jooksul käesoleva seaduse § 118 punkti 3 või § 181 lõike 1 punkti 6 alusel antud tähtajalise elamisloa kehtivusaja lõppemise päevast arvates, kui välismaalase elamisloa kehtivusaeg lõppes tähtaja saabumisel.
+
+(6) Ettevõtjasiseselt üleviidud töötaja elamisluba on seaduslikuks aluseks Eestis viibimiseks ettevõtjasisese üleviimise raames tehtava töö eesmärgil ning liikumisel transiidina teise Euroopa Liidu liikmesriiki ettevõtjasisese üleviimise eesmärgil.

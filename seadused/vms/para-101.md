@@ -28,10 +28,14 @@
 
 (3) Valdkonna eest vastutav minister kehtestab määrusega:
 
-- 1) viibimisaja pikendamise taotluse vormi ja täitmise nõuded ning
+- 1) viibimisaja pikendamise taotluse vormi ja selle täitmise nõuded ning taotluse esitamise tähtajad;
 
-- 2) viisa andmise kooskõlastamiseks pädevate asutuste loetelu.
+- 2) viisa andmise kooskõlastamiseks pädevate asutuste loetelu;
+
+- 3) viisakleebise andmeväljale „MÄRKUSED” kantavate riigisiseste märgete loetelu;
+
+- 4) tähtajalise elamisloa kehtivusaja lõppemisest tuleneva Eestis viibimise õiguse pikaajalise viisana vormistamise taotluse täitmise nõuded ning taotlemisel esitatavate andmete, mis on vajalikud isikusamasuse tuvastamiseks ja otsuse tegemiseks, loetelu ja nende esitamise nõuded.
 
 (4) Valdkonna eest vastutav minister võib kehtestada määrusega Schengeni konventsiooni liikmesriigi pädeva asutuse poolt antud ühtse viisa alase teabevahetuse korraldamiseks pädevate asutuste loetelu.
 
-(5) Valdkonna eest vastutav minister kehtestab määrusega pikaajalise viisa taotluse vormi ja täitmise nõuded.
+(5) Valdkonna eest vastutav minister kehtestab määrusega pikaajalise viisa taotluse vormi ja täitmise nõuded ning taotluse esitamise tähtajad.
