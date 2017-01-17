@@ -1,6 +1,6 @@
 # § 31. Pagulase reisidokumendi staatus ja andmise alus
 
-(1) Pagulase reisidokument on välismaalasele, kellele on antud Eestis rahvusvaheline kaitse, Eesti Vabariigi antav reisidokument.
+(1) Pagulase reisidokument on välismaalasele, kellele on antud Eestis pagulasstaatus, Eesti Vabariigi antav reisidokument.
 
 (2) Pagulase reisidokument ei anna selle kasutajale õigust Eesti välisesinduse poolsele kaitsele, kui seadus või välisleping ei sätesta teisiti.
 
