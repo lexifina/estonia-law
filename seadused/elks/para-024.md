@@ -1,6 +1,6 @@
 # § 24. Tähtajalise elamisõiguse taotlemine
 
-(1) Perekonnaliige peab tähtajalise elamisõiguse saamiseks esitama vormikohase taotluse Politsei- ja Piirivalveametile või Eesti välisesindusele, kes edastab selle menetlemiseks Politsei- ja Piirivalveametile.
+(1) Perekonnaliige peab tähtajalise elamisõiguse saamiseks esitama taotluse Politsei- ja Piirivalveametile või Eesti välisesindusele, kes edastab selle menetlemiseks Politsei- ja Piirivalveametile.
 
 (2) Tähtajalist elamisõigust taotlev perekonnaliige peab tähtajalise elamisõiguse taotluse esitamiseks ilmuma Eesti välisesindusse või Politsei- ja Piirivalveametisse.
 

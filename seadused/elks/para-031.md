@@ -14,6 +14,6 @@
 
 - 2) tähtajalise elamisõiguse pikendamise taotleja ei vasta enam käesoleva seaduse §-s 3 sätestatud perekonnaliikme määratlusele või
 
-- 3) perekonnaliige ei ela püsivalt Eestis.
+- 3) perekonnaliige ei ela Eestis.
 
 (3) Politsei- ja Piirivalveamet keeldub perekonnaliikme vastsündinud lapsel, kes ei ole Euroopa Liidu kodanik ega vasta käesoleva seaduse §-s 3 sätestatud perekonnaliikme määratlusele, tähtajalise elamisõiguse pikendamisest, kui tema vanema tähtajalist elamisõigust ei pikendata või vanemal ei ole tähtajalist elamisõigust Eestis.

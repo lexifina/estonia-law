@@ -2,6 +2,6 @@
 
 (1) Euroopa Liidu kodanik peab registreerima oma alalise elamisõiguse Politsei- ja Piirivalveametis.
 
-(2) Euroopa Liidu kodanik peab vormikohase alalise elamisõiguse registreerimise taotluse esitama Politsei- ja Piirivalveametile.
+(2) Euroopa Liidu kodanik peab alalise elamisõiguse registreerimise taotluse esitama Politsei- ja Piirivalveametile.
 
 (3) Politsei- ja Piirivalveamet kontrollib Euroopa Liidu kodanikul alalise elamisõiguse olemasolu ning annab selle olemasolu korral Euroopa Liidu kodanikule isikutunnistuse, mis on tema alalist elamisõigust tõendav dokument.

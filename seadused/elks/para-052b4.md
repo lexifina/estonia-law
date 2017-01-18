@@ -6,7 +6,7 @@
 
 - 1) on keeldutud talle tähtajalise elamisõiguse andmisest või selle pikendamisest;
 
-- 2) tema tähtajaline elamisõigus on lõppenud ja ta ei ole taotlenud selle pikendamist;
+- 2) tema tähtajaline elamisõigus on lõppenud ja ta ei ole taotlenud selle pikendamist ning täitunud on käesoleva seaduse § 10 lõikes 2³ sätestatud Eestis seaduslikult lubatud viibimise aeg;
 
 - 3) tema tähtajaline või alaline elamisõigus on lõpetatud;
 

@@ -14,6 +14,8 @@
 
 (2²) Perekonnaliikmel ei pea olema tervisekindlustuslepingut
 
+(2³) Perekonnaliikmel on õigus viibida Eestis järgneva 90 päeva jooksul alates elamisõiguse kehtivusaja lõppemise päevast arvates, kui tema elamisõigus lõppes tähtaja saabumisega.
+
 (3) Perekonnaliikmel on keelatud Eestis viibida, kui tal ei ole viibimisõigust või muud seaduslikku alust Eestis viibimiseks.
 
 (4) Eestis viibimisõiguse alusel viibiv perekonnaliige peab kolme kuu jooksul Eestisse sisenemise päevast arvates taotlema tähtajalist elamisõigust või lahkuma Eestist enne nimetatud tähtaja möödumist, kui ta ei ole esitanud taotlust tähtajalise elamisõiguse saamiseks.
