@@ -2,7 +2,7 @@
 
 (1) Pikaajalise elaniku elamisloa võib anda välismaalasele, kes vastab järgmistele tingimustele:
 
-- 1) ta on elanud Eestis elamisloa alusel püsivalt vähemalt viis aastat vahetult enne pikaajalise elaniku elamisloa taotluse esitamist;
+- 1) ta on elanud Eestis elamisloa alusel vähemalt viis aastat vahetult enne pikaajalise elaniku elamisloa taotluse esitamist;
 
 - 2) tal on kehtiv tähtajaline elamisluba;
 
@@ -16,11 +16,11 @@
 
 - 7) tema puhul ei esine pikaajalise elaniku elamisloa andmisest keeldumise aluseks olevaid asjaolusid.
 
-(2) Käesoleva paragrahvi lõike 1 punkte 1–3 ei kohaldata püsivalt Eestis elava Eesti kodaniku või püsivalt Eestis elava ja Eesti pikaajalise elaniku elamisluba omava välismaalase alla üheaastase lapse suhtes.
+(2) Käesoleva paragrahvi lõike 1 punkte 1–3 ei kohaldata Eestis elava Eesti kodaniku või Eestis elava ja Eesti pikaajalise elaniku elamisluba omava välismaalase alla üheaastase lapse suhtes.
 
-(2¹) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud elamisloa alusel elamise nõude asemel võib Eestis EL sinist kaarti omava välismaalase suhtes kohaldada nõuet, et ta on vahetult enne pikaajalise elaniku elamisloa taotluse esitamist elanud EL sinise kaardi alusel Euroopa Liidu liikmesriikides püsivalt vähemalt viis aastat, sealhulgas viimased kaks aastat EL sinise kaardi alusel Eestis.
+(2¹) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud elamisloa alusel elamise nõude asemel võib Eestis EL sinist kaarti omava välismaalase suhtes kohaldada nõuet, et ta on vahetult enne pikaajalise elaniku elamisloa taotluse esitamist elanud EL sinise kaardi alusel Euroopa Liidu liikmesriikides vähemalt viis aastat, sealhulgas viimased kaks aastat EL sinise kaardi alusel Eestis.
 
-(2²) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud tingimuse täitmisel arvatakse vahetult enne pikaajalise elaniku elamisloa taotluse esitamisele eelneva Eestis püsivalt elamise aja hulka vahetult enne rahvusvahelise kaitse saamisele eelnenud rahvusvahelise kaitse taotlejana elamise aeg ja rahvusvahelise kaitse saajana Eestis püsivalt elamise aeg.
+(2²) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud tingimuse täitmisel arvatakse vahetult enne pikaajalise elaniku elamisloa taotluse esitamisele eelneva Eestis elamise aja hulka vahetult enne rahvusvahelise kaitse saamisele eelnenud rahvusvahelise kaitse taotlejana elamise aeg ja rahvusvahelise kaitse saajana Eestis elamise aeg.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud elamisloa alusel elamise nõuet ja punkti 2 ei kohaldata välismaalase suhtes, kes on kaotanud Eesti kodakondsuse või kes on saanud ekslikult Eesti kodaniku isikut tõendava dokumendi, kuue kuu jooksul, arvates Eesti kodakondsuse kaotamisest või Eesti kodaniku isikut tõendava dokumendi kehtetuks tunnistamisest.
 

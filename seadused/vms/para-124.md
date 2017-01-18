@@ -16,7 +16,7 @@
 
 - 6¹) välismaalane on rikkunud välismaalasele rahvusvahelise kaitse andmise seaduse § 11 lõikes 1 või §-s 74¹ kehtestatud kohustust;
 
-- 7) on alust arvata, et välismaalase Eestisse saabumise tegelik eesmärk ei vasta väidetavale eesmärgile;
+- 7) on alust arvata, et välismaalase tähtajalise elamisloa taotlemise tegelik eesmärk ei vasta väidetud eesmärgile;
 
 - 8) on alust arvata, et välismaalane ei lahku viibimisaluse lõppedes Eestist, või
 

@@ -18,7 +18,7 @@
 
 (2) Valdkonna eest vastutav minister kehtestab määrusega:
 
-- 1) pikaajalise elaniku elamisloa ja pikaajalise elaniku elamisloa taastamise taotluse vormi;
+- 1) [Kehtetu]
 
 - 2) [Kehtetu]
 

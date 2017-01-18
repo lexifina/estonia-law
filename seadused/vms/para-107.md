@@ -26,7 +26,9 @@
 
 - 10) välismaalane on lähetatud töötaja Eestisse lähetatud töötaja töötingimuste seaduse tähenduses;
 
-- 11) töötamine hooajatöötajana.
+- 11) töötamine hooajatöötajana;
+
+- 12) töötamine iduettevõttes.
 
 (2) [Kehtetu]
 

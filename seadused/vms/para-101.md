@@ -34,7 +34,9 @@
 
 - 3) viisakleebise andmeväljale „MÄRKUSED” kantavate riigisiseste märgete loetelu;
 
-- 4) tähtajalise elamisloa kehtivusaja lõppemisest tuleneva Eestis viibimise õiguse pikaajalise viisana vormistamise taotluse täitmise nõuded ning taotlemisel esitatavate andmete, mis on vajalikud isikusamasuse tuvastamiseks ja otsuse tegemiseks, loetelu ja nende esitamise nõuded.
+- 4) tähtajalise elamisloa kehtivusaja lõppemisest tuleneva Eestis viibimise õiguse pikaajalise viisana vormistamise taotluse täitmise nõuded ning taotlemisel esitatavate andmete, mis on vajalikud isikusamasuse tuvastamiseks ja otsuse tegemiseks, loetelu ja nende esitamise nõuded;
+
+- 5) viisa taotlemisel iduettevõtte määratlusele vastavuse hindamise tingimused ja korra, selleks esitatavate andmete ja tõendite loetelu ning nende esitamise nõuded.
 
 (4) Valdkonna eest vastutav minister võib kehtestada määrusega Schengeni konventsiooni liikmesriigi pädeva asutuse poolt antud ühtse viisa alase teabevahetuse korraldamiseks pädevate asutuste loetelu.
 

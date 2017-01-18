@@ -2,7 +2,7 @@
 
 (1) Välismaalasele tähtajalise elamisloa andmise üldtingimused on järgmised:
 
-- 1) Eestisse elama asumise eesmärgi põhjendatus;
+- 1) Eesti tähtajalise elamisloa taotlemise eesmärk on põhjendatud;
 
 - 2) tegelik elukoht Eestis;
 

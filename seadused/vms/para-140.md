@@ -2,4 +2,22 @@
 
 (1) Kui välismaalane taotleb elama asumist Eestis elava abikaasa juurde, peab perekonnal olema registreeritud elukoht ja tegelik eluruum Eestis.
 
-(2) Kui välismaalasele antakse elamisluba elama asumiseks abikaasa juurde käesoleva seaduse § 137 lõikes 3 või 3¹ sätestatud juhul, ei kohaldata elamisloa andmise tingimusena registreeritud elukoha ja tegeliku eluruumi olemasolu nõuet.
+(2) Abikaasa juurde elama asumiseks tähtajalise elamisloa andmise tingimusena ei kohaldata registreeritud elukoha ja tegeliku eluruumi olemasolu nõuet, kui abikaasa, kelle juurde elama asumiseks elamisluba taotletakse, on saanud elamisloa ettevõtluseks või ühel järgmistest juhtudest elamisloa töötamiseks:
+
+- 1) töötamine etendusasutuses loomingulise töötajana etendusasutuse seaduse tähenduses;
+
+- 2) töötamine õpetajana Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
+
+- 3) teaduslik tegevus, kui välismaalasel on selleks erialane ettevalmistus või kogemus, või töötamine õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
+
+- 4) erialane tegevus sportlasena, treenerina, spordikohtunikuna või sporditöötajana vastava spordialaliidu kutsel;
+
+- 5) töötamine Eestis registreeritud juriidilise isiku juhtorgani liikmena juhtimis- või järelevalvefunktsiooni täitmiseks;
+
+- 6) töötamine eksperdi, nõustaja või konsultandina, kui välismaalasel on vastavas valdkonnas töötamiseks vajalik erialane ettevalmistus;
+
+- 7) töötamine seadmete paigaldaja või oskustöölisena, kui välismaalasel on vastavas valdkonnas töötamiseks vajalik erialane ettevalmistus;
+
+- 8) töötamine käesoleva seaduse § 181 lõike 2 punkti 3 alusel tippspetsialistina, kui välismaalasel on selles valdkonnas töötamiseks erialane ettevalmistus;
+
+- 9) töötamine iduettevõttes.

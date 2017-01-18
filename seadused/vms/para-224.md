@@ -20,12 +20,8 @@
 
 (1²) Valdkonna eest vastutav minister kehtestab määrusega käesoleva seaduse § 137 lõikes 3¹ ja § 216 lõike 1 punktis 24 nimetatud Eesti riigi poolt rahastatavate või rahvusvaheliselt tunnustatud stipendiumide, riikidevaheliste lepingute või kõrgkoolide väliskoostöölepingute või rahvusvaheliste koostööprogrammide loetelu või neile esitatavad nõuded.
 
-(2) Valdkonna eest vastutav minister kehtestab määrusega:
+(1³) Valdkonna eest vastutav minister kehtestab määrusega tähtajalise elamisloa ja tähtajalise elamisloa pikendamise taotlemisel iduettevõtte määratlusele vastavuse hindamise tingimused ja korra ning selleks esitatavate andmete ja tõendite loetelu ning nende esitamise nõuded.
 
-- 1) tähtajalise elamisloa ja tähtajalise elamisloa pikendamise taotluse vormi.
-
-- 2) [Kehtetu]
-
-- 3) [Kehtetu]
+(2) [Kehtetu]
 
 (3) Tähtajalise elamisloa taotluste, tähtajalise elamisloa pikendamise taotluste, tähtajalise elamisloa andmete välisriigi reisidokumenti kandmise taotluste ja Eestist eemalviibimise registreerimise taotluste menetluste käigus antud haldusaktide ja toimingute, samuti elamisloa ja tööloa kehtetuks tunnistamise menetluste käigus antud haldusaktide ja sooritatud toimingute andmeid töödeldakse elamislubade ja töölubade registris.

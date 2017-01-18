@@ -1,6 +1,6 @@
-# § 29. Taotluse vorm, esitatavad andmed ja lisatavad tõendid
+# § 29. Taotluses esitatavad andmed ja lisatavad tõendid
 
-(1) Käesolevast seadusest tulenevate haldusaktide andmise ja toimingute sooritamise taotlemiseks peab isik esitama vormikohase taotluse.
+(1) Käesolevast seadusest tulenevate haldusaktide andmise ja toimingute sooritamise taotlemiseks peab isik esitama taotluse.
 
 (2) Isik peab taotluses esitama kõik taotluses ettenähtud andmed.
 

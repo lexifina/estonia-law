@@ -18,7 +18,9 @@
 
 - 2) teaduslik tegevus, kui välismaalasel on selleks erialane ettevalmistus või kogemus, või töötamine õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
 
-- 3) töötamine tippspetsialistina, kui välismaalasel on selles valdkonnas töötamiseks erialane ettevalmistus.
+- 3) töötamine tippspetsialistina, kui välismaalasel on selles valdkonnas töötamiseks erialane ettevalmistus;
+
+- 4) töötamine iduettevõttes.
 
 (2) Ilma elamisloata töötamiseks võib välislepingus sätestatud tingimustel Eestis töötada välismaalane, kellel on seaduslik alus Eestis ajutiseks viibimiseks ja kelle töötamine on enne tööle asumist registreeritud Politsei- ja Piirivalveametis.
 
@@ -26,7 +28,7 @@
 
 (4) Käesoleva paragrahvi lõike 1⁴ punktis 3 nimetatud alusel võib lühiajalise töötamise registreerida, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähemalt 12 kuud ning lisaks käesoleva paragrahvi lõikes 1¹ sätestatud tingimustele on täidetud vähemalt üks järgmistest tingimustest:
 
-- 1) äriühingul on vähemalt 65 000 eurot kapitali, mis on investeeritud äritegevusse Eestis;
+- 1) äriühingul on vähemalt 65 000 eurot sissemakstud omakapitali, mille eest on Eestis soetatud ja põhivarana arvele võetud kinnisvara, masinaid või seadmeid või mille eest on tehtud investeering teise Eesti äriregistrisse kantud äriühingusse, millel on tegelik majandustegevus Eestis, või investeerimisfondide seaduse alusel loodud või asutatud investeerimisfondi;
 
 - 2) äriühingu müügitulu on vähemalt 200 000 eurot aastas;
 
@@ -34,7 +36,7 @@
 
 (5) Käesoleva paragrahvi lõike 1⁴ punktis 3 nimetatud alusel võib lühiajalise töötamise registreerida, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.
 
-(6) Käesolevas paragrahvis nimetatud äriühingu poolt äritegevusse investeeritud kapitali hulka loetakse ettevõtte omakapital, allutatud laen ja arvele võetud põhivara suurus.
+(6) [Kehtetu]
 
 (7) Välismaalase lühiajalise Eestis töötamise võib registreerida ka juhul, kui tegemist on renditööga kasutajaettevõtja juures töölepingu seaduse § 6 lõike 5 tähenduses, välja arvatud käesoleva paragrahvi lõikes 13 nimetatud alusel.
 

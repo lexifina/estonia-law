@@ -4,10 +4,14 @@
 
 (2) Välismaalasel, kes on vedurimeeskonna liige või vedurit või rongi teenindava personali liige või autojuht, kes toimetab sõitjaid või veoseid kohale riigipiiri ületades, või lennumeeskonna liige, on lubatud Eestis töötada, kui tal puudub Eestis elukoht ning tema tööandjal puudub Eestis tegevuskoht ning tal on Eestis ajutiseks viibimiseks seaduslik alus.
 
-(3) Eestis ajutiseks viibimiseks seaduslikku alust omav välismaalane võib Eestis viibida Eestis registrisse kantud juriidilise isiku või välismaa äriühingu filiaali juhtimis- või järelevalvefunktsiooni täitmise eesmärgil kuni kuus kuud aasta jooksul.
+(3) Eestis ajutiseks viibimiseks seaduslikku alust omav välismaalane võib Eestis viibida Eestis registrisse kantud juriidilise isiku või välismaa äriühingu filiaali juhtimis- või järelevalvefunktsiooni täitmise eesmärgil tema ajutise viibimisaja kestuse jooksul.
 
 (4) Ilma töötamiseks antava elamisloata võib Eestis töötada välismaalane:
 
 - 1) kellel on Schengeni konventsiooni liikmesriigi pädeva asutuse antud viisa või elamisluba ja kes omab nimetatud liikmesriigis töötamise õigust, kui välismaalase Eestis töötamine on seotud ettevõtte asumisega Eestisse ja välismaalasel on seaduslik alus Eestis viibimiseks;
 
-- 2) kes on Välisministeeriumi poolt akrediteeritud ajakirjanik, kellel on Eestis viibimiseks seaduslik alus ning kelle töötamisaeg ei ületa 270 päeva 365 järjestikuse päeva jooksul.
+- 2) kes on Välisministeeriumi poolt akrediteeritud ajakirjanik, kellel on Eestis viibimiseks seaduslik alus ning kelle töötamisaeg ei ületa 270 päeva 365 järjestikuse päeva jooksul;
+
+- 3) kellel on Eestis viibimiseks seaduslik alus, kelle töötamine on ajutise iseloomuga ning kelle töötamise kestus ei ületa viit päeva 30-päevase perioodi jooksul;
+
+- 4) kellel on tähtajalise elamisloa kehtivusaja lõppemisest tulenev õigus Eestis viibida.

@@ -2,7 +2,7 @@
 
 (1) Püsivalt Eestisse elama asumiseks antava tähtajalise elamisloa lisatingimused on:
 
-- 1) välismaalane on Eestis püsivalt elanud viie järjestikuse aasta jooksul vähemalt kolm aastat;
+- 1) välismaalane on Eestis elanud viie järjestikuse aasta jooksul vähemalt kolm aastat;
 
 - 2) välismaalane on Eestis hästi kohanenud ja
 

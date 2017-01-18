@@ -90,6 +90,8 @@
 
     - 5. alljaotis Tähtajaline elamisluba ettevõtluseks
 
+    - 5¹. alljaotis Suurinvestorile ettevõtluseks antav tähtajaline elamisluba
+
     - 6. alljaotis Tähtajaline elamisluba piisava legaalse sissetuleku olemasolu korral
 
     - 6¹. alljaotis Tähtajaline elamisluba kaaluka riikliku huvi korral

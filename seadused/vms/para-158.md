@@ -2,7 +2,7 @@
 
 (1) Eestis elava lähedase sugulase juurde elama asumiseks antud tähtajaline elamisluba tunnistatakse kehtetuks, kui:
 
-- 1) lähedane sugulane, kelle juurde elama asumiseks elamisluba anti, või välismaalane ei ela püsivalt Eestis;
+- 1) [Kehtetu]
 
 - 2) lähedane sugulane, kelle juurde elama asumiseks elamisluba anti, ei taga mõjuva põhjuseta välismaalase ülalpidamist Eestis või
 

@@ -8,4 +8,6 @@
 
 (2¹) Tööandjal ei ole käesoleva paragrahvi lõikes 1 nimetatud teavitamiskohustust andmete osas, mis ta on registreerinud töötamise registris.
 
+(2²) Tööandjal ei ole käesoleva paragrahvi lõikes 1 nimetatud teavitamiskohustust, kui välismaalane töötab Eestis käesoleva seaduse § 105 alusel.
+
 (3) Teadus- ja arendusasutus on kohustatud viivitamata teavitama Politsei- ja Piirivalveametit välismaalasega sõlmitud võõrustamislepingu lõpetamisest.

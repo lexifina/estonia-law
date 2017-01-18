@@ -8,7 +8,7 @@ Välismaalane on kohustatud teavitama Politsei- ja Piirivalveametit järgmistest
 
 - 3) töötamiseks antud tähtajalises elamisloas kindlaks määratud töötamistingimuste muutmisest, lepingu lõpetamisest ja töösuhte lõppemisest;
 
-- 4) välismaalase haigusest või vigastusest tingitud ravikulude tasumist tagava kindlustuslepingu lõppemisest või lõpetamisest ja
+- 4) välismaalase haigusest või vigastusest tingitud ravikulude tasumist tagava kindlustuslepingu lõppemisest või lõpetamisest või ravikindlustuse seaduses sätestatud ravikindlustuse lõppemisest;
 
 - 5) välisriigi relvajõududesse ajateenistusse minemisest, välisriigi relvajõududes tegevteenistusse või lepingulisse teenistusse astumisest, reservi arvamisest või erru minemisest;
 
