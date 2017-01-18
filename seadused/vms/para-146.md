@@ -6,7 +6,7 @@
 
 - 2) abielu on lõppenud;
 
-- 3) abikaasa või abikaasad ei ela püsivalt Eestis;
+- 3) [Kehtetu]
 
 - 4) abikaasa või perekonna legaalne sissetulek ei taga perekonna ülalpidamist Eestis;
 

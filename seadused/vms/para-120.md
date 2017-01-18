@@ -2,7 +2,7 @@
 
 (1) Välismaalane, kes taotleb elamisluba või elab Eestis, on kohustatud sõlmima järgmistele tingimustele vastava ravikulukindlustuse lepingu (edaspidi leping):
 
-- 1) leping sõlmitakse kindlustusandjaga, kellel on õigus kindlustada Eestis asuvat ravikulukindlustuse kindlustusriski;
+- 1) [Kehtetu]
 
 - 2) kindlustusjuhtumiks on lepingu alusel kindlustatud välismaalasega (edaspidi käesolevas paragrahvis kindlustatud isik) kindlustusperioodil toimunud ootamatu ja ettenägematu haigestumine või õnnetus;
 

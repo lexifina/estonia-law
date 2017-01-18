@@ -18,4 +18,8 @@
 
 (4¹) Pikaajalise viisaga määratud viibimisaega pikendatakse lühiajaliseks Eestis töötamiseks tingimusel, et välismaalase kogu viibimisaeg pikaajalise viisa alusel ei ületa 548 päeva 730 järjestikuse päeva jooksul.
 
+(4²) Pikaajalise viisaga määratud viibimisaega pikendatakse iduettevõtlusega tegelemiseks tingimusel, et välismaalase kogu viibimisaeg pikaajalise viisa alusel ei ületa 548 päeva 730 järjestikuse päeva jooksul.
+
+(4³) Kui välismaalase viisaga määratud viibimisaega pikendatakse käesoleva paragrahvi lõike 4² alusel, võib pikendada välismaalase abikaasa, alaealise lapse ja täisealise lapse, kes ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema, pikaajalise viisaga määratud viibimisaega samadel tingimustel nagu nimetatud välismaalasel.
+
 (5) Viisaga määratud viibimisaja pikendamisel kauemaks kui viisa kehtivusaeg, pikeneb viisa kehtivusaeg viisaga määratud viibimisaja lõppemiseni.

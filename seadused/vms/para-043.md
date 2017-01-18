@@ -24,6 +24,8 @@
 
 (3) Eestis kinnipidamisasutuses viibiva kinnipeetava, vahistatu ja arestialuse Eestis viibimise seaduslik alus on käesoleva paragrahvi lõike 1 punktis 5 sätestatud seaduslik alus ja neil ei pea kinnipidamisasutuses viibimise ajal olema Eestis viibimiseks muud käesolevas seaduses ega muus seaduses sätestatud seaduslikku alust.
 
+(3¹) Haldusakti või kohtulahendiga pandud kohustus Eestist lahkuda ei ole välismaalase Eestis ajutise viibimise seaduslik alus käesoleva paragrahvi lõike 1 punkti 5 tähenduses.
+
 (4) Käesoleva paragrahvi lõike 1 punktis 8 sätestatud alus on välismaalase Eestis viibimise seaduslik alus järgneva 90 päeva jooksul elamisloa kehtivusaja lõppemise päevast arvates, kui välismaalase tähtajalise elamisloa kehtivusaeg lõppes tähtaja saabumisel.
 
 (5) Käesoleva paragrahvi lõike 1 punktis 8 sätestatud alus on välismaalase Eestis viibimise seaduslik alus järgneva 183 päeva jooksul käesoleva seaduse § 118 punkti 3 või § 181 lõike 1 punkti 6 alusel antud tähtajalise elamisloa kehtivusaja lõppemise päevast arvates, kui välismaalase elamisloa kehtivusaeg lõppes tähtaja saabumisel.

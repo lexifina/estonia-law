@@ -9,3 +9,5 @@
 (2) [Kehtetu]
 
 (3) Töötamiseks antud tähtajalise elamisloa pikendamisel ei kohaldata Eesti Töötukassa loa nõuet.
+
+(4) Käesoleva seaduse § 185 lõikes 4 nimetatud juhul ei kohaldata Eesti Töötukassa loa nõuet.

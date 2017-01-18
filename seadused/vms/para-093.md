@@ -8,4 +8,4 @@
 
 (4) Kui välismaalase isiklik ilmumine Politsei- ja Piirivalveametisse ei ole nõutav, võib viibimisaja pikendamise taotluse esitada esindaja kaudu.
 
-(5) Viibimisaja pikendamise taotluse esitamisel välismaalane daktüloskopeeritakse. Viibimisaja pikendamise taotluse esitamisel ei pea välismaalast daktüloskopeerima, kui teda on varem viisa andmise või viibimisaja pikendamise taotlemisel daktüloskopeeritud ja tema viimasest daktüloskopeerimisest ei ole möödas rohkem kui 59 kuud.
+(5) Viibimisaja pikendamise taotluse esitamisel välismaalane daktüloskopeeritakse. Välismaalast ei pea daktüloskopeerima, kui teda on varem viisa andmise või viibimisaja pikendamise taotlemisel daktüloskopeeritud ning võetud sõrmejäljed võimaldavad isiku tuvastada ja vastavad käesoleva seaduse § 101 lõike 1 punktide 5–7 alusel kehtestatud nõuetele.

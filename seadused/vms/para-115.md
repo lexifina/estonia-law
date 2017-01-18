@@ -26,4 +26,12 @@ Sisserände piirarvu täitumise arvutamisel ei arvestata järgmisi isikuid:
 
 - 12) välismaalane, kellele on antud elamisluba käesoleva paragrahvi punktis 2 või 3 nimetatud alusel, kui ta taotleb elamisluba mis tahes alusel;
 
-- 13) välismaalane, kellele antakse elamisluba püsivalt Eestisse elama asumiseks.
+- 13) välismaalane, kellele antakse elamisluba püsivalt Eestisse elama asumiseks;
+
+- 14) välismaalane, kellele antakse elamisluba töötamiseks info- ja kommunikatsioonitehnoloogia erialasel ametikohal;
+
+- 15) välismaalane, kellele antakse elamisluba töötamiseks iduettevõttes;
+
+- 16) välismaalane, kellele antakse elamisluba ettevõtluseks seoses iduettevõtlusega;
+
+- 17) välismaalane, kellele antakse tähtajaline elamisluba ettevõtluseks suurinvestorina.

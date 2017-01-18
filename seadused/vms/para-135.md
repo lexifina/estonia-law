@@ -4,9 +4,11 @@
 
 - 1) välismaalane ei ole seaduses sätestatud tähtajaks registreerinud rahvastikuregistris oma elukohta Eestis;
 
-- 2) välismaalasel puudub tegelik elukoht Eestis või
+- 2) välismaalasel puudub tegelik elukoht Eestis;
 
-- 3) välismaalasel puudub kindlustusleping, mis tagaks tema haigusest või vigastusest tingitud ravikulude tasumise elamisloa kehtivusajal.
+- 3) välismaalasel puudub käesoleva seaduse §-s 120 sätestatud kindlustusleping, mis tagab tema haigusest või vigastusest tingitud ravikulude tasumise elamisloa kehtivuse ajal või
+
+- 4) välismaalane ei kasuta elamisluba eesmärgipäraselt.
 
 (2) Tähtajaline elamisluba tunnistatakse kehtetuks, kui:
 
@@ -18,9 +20,9 @@
 
 - 4) elamisloa andmise tingimused ei ole tähtajalise elamisloa kehtivusaja jooksul täidetud;
 
-- 5) välismaalane esitab selleks isikliku sooviavalduse või
+- 5) välismaalane esitab selleks isikliku sooviavalduse.
 
-- 6) välismaalane viibib väljaspool Eestit rohkem kui 183 päeva aasta jooksul kokku ja ta ei ole registreerinud oma Eestist eemalviibimist.
+- 6) [Kehtetu]
 
 (3) Tähtajalise elamisloa kehtetuks tunnistamiseks pädev haldusorgan võib tähtajalise elamisloa kehtetuks tunnistamise menetluse käigus määrata välismaalasele tähtaja käesoleva paragrahvi lõikes 1 nimetatud puuduste kõrvaldamiseks.
 

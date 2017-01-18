@@ -22,7 +22,9 @@
 
 - 10) välismaalasel on Euroopa Liidu liikmesriigi pikaajalise elaniku elamisluba;
 
-- 11) välismaalane on omandanud Eestis rakenduskõrgharidus- või bakalaureuseõppes, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevas õppes, magistriõppes või doktoriõppes kõrghariduse.
+- 11) välismaalane on omandanud Eestis rakenduskõrgharidus- või bakalaureuseõppes, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevas õppes, magistriõppes või doktoriõppes kõrghariduse;
+
+- 12) töötamine iduettevõttes.
 
 (2) Töötamiseks tähtajalise elamisloa võib anda ilma Eesti Töötukassa loa nõuet täitmata:
 
@@ -40,7 +42,7 @@
 
 (5) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud alusel võib elamisloa töötamiseks anda, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähemalt 12 kuud ja täidetud on vähemalt üks järgmistest tingimustest:
 
-- 1) äriühingul on vähemalt 65 000 eurot kapitali, mis on investeeritud äritegevusse Eestis;
+- 1) äriühingul on vähemalt 65 000 eurot sissemakstud omakapitali, mille eest on Eestis soetatud ja põhivarana arvele võetud kinnisvara, masinaid või seadmeid või mille eest on tehtud investeering teise Eesti äriregistrisse kantud äriühingusse, millel on tegelik majandustegevus Eestis, või investeerimisfondide seaduse alusel loodud või asutatud investeerimisfondi;
 
 - 2) äriühingu müügitulu on vähemalt 200 000 eurot aastas;
 
@@ -50,7 +52,7 @@
 
 (5²) Käesoleva paragrahvi lõikes 5¹ nimetatud äriühing peab ühe aasta möödumisel elamisloa andmise päevast arvates täitma vähemalt ühe käesoleva paragrahvi lõike 5 punktides 1–3 sätestatud tingimustest.
 
-(6) Käesolevas paragrahvis nimetatud äriühingu poolt äritegevusse investeeritud kapitali hulka loetakse ettevõtte omakapital, allutatud laen ja arvele võetud põhivara suurus.
+(6) [Kehtetu]
 
 (7) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud alusel võib elamisloa töötamiseks anda, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.
 
