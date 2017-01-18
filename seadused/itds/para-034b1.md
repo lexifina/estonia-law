@@ -1,8 +1,8 @@
 # § 34¹. Elamisloakaardi väljaandmise alus
 
-(1) Elamisloakaart on Eestis püsivalt elava või riigikaitseseaduse alusel viibiva kolmanda riigi kodaniku siseriiklik ja digitaalne dokument. Elamisloakaart antakse välja:
+(1) Elamisloakaart on Eestis elava või riigikaitseseaduse alusel viibiva kolmanda riigi kodaniku siseriiklik ja digitaalne dokument. Elamisloakaart antakse välja:
 
-- 1) Eestis püsivalt elavale kolmanda riigi kodanikule, kellel on kehtiv elamisluba või elamisõigus;
+- 1) Eestis elavale kolmanda riigi kodanikule, kellel on kehtiv elamisluba või elamisõigus;
 
 - 2) kolmanda riigi kodanikule, kellel on Eestis viibimiseks riigikaitseseaduse alusel antud luba;
 

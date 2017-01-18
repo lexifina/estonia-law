@@ -18,13 +18,13 @@
 
 - 8) dokumendi kasutaja surma või surnuks tunnistamise korral.
 
-(1¹) Politsei- ja Piirivalveamet võib turvalise isikutuvastamise ja digitaalallkirja andmise süsteemi korraldamiseks tunnistada isikutunnistusele, elamisloakaardile ja digitaalsele isikutunnistusele kantud digitaalset tuvastamist võimaldava sertifikaadi ja digitaalset allkirjastamist võimaldava sertifikaadi kehtetuks, kui dokumendi kehtivusajal muutuvad käesoleva seaduse § 9 lõike 5¹ alusel kehtestatud tehnilised nõuded digitaalse dokumendi andmekandja kohta või dokument ei vasta enam tingimustele, mis on vajalikud selle turvaliseks kasutamiseks.
+(1¹) Dokumendi väljaandja võib turvalise isikutuvastamise ja digitaalallkirja andmise süsteemi korraldamiseks tunnistada isikutunnistusele, elamisloakaardile ja digitaalsele isikutunnistusele kantud digitaalset tuvastamist võimaldava sertifikaadi ja digitaalset allkirjastamist võimaldava sertifikaadi kehtetuks, kui dokumendi kehtivusajal muutuvad käesoleva seaduse § 9 lõike 5¹ alusel kehtestatud tehnilised nõuded digitaalse dokumendi andmekandja kohta või dokument ei vasta enam tingimustele, mis on vajalikud selle turvaliseks kasutamiseks.
 
 (1²) Digitaalset tuvastamist võimaldava sertifikaadi ja digitaalset allkirjastamist võimaldava sertifikaadi peatamine või kehtetuks tunnistamine ei mõjuta isikutunnistuse ja elamisloakaardi kehtivust.
 
 (1³) Digitaalsele isikutunnistusele kantud digitaalset tuvastamist võimaldava sertifikaadi ja digitaalset allkirjastamist võimaldava sertifikaadi kehtetuks tunnistamisel kaotab digitaalne isikutunnistus kehtivuse.
 
-(2) Kui Politsei- ja Piirivalveamet tuvastab pärast dokumendi väljaandmist, et dokumendi väljaandmise aluseks olevate asjaolude kohta esitati valeandmeid või võltsitud dokumente, on isik kohustatud Politsei- ja Piirivalveameti nõudmisel dokumentaalselt tõendama dokumendi väljaandmise aluseks olevaid asjaolusid. Kui isik ei ole Politsei- ja Piirivalveameti määratud tähtaja jooksul esitanud nimetatud tõendeid, tunnistab Politsei- ja Piirivalveamet dokumendi kehtetuks valeandmete või võltsitud dokumentide esitamise tõttu.
+(2) Kui dokumendi väljaandja tuvastab pärast dokumendi väljaandmist, et dokumendi väljaandmise aluseks olevate asjaolude kohta esitati valeandmeid või võltsitud dokumente, on isik kohustatud dokumendi väljaandja nõudmisel dokumentaalselt tõendama dokumendi väljaandmise aluseks olevaid asjaolusid. Kui isik ei ole dokumendi väljaandja määratud tähtaja jooksul esitanud nimetatud tõendeid, tunnistab dokumendi väljaandja dokumendi kehtetuks valeandmete või võltsitud dokumentide esitamise tõttu.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 1–3 ja lõikes 2 nimetatud juhtudel teavitab dokumendi kehtetuks tunnistanud asutus dokumendi kasutajat dokumendi kehtetuks tunnistamisest põhjendamatu viivituseta.
 

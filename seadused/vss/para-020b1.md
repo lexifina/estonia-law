@@ -2,7 +2,7 @@
 
 (1) Väljasaadetavale, kellel puudub riigipiiri ületamiseks kehtiv reisidokument, võib anda vastuvõtva riigi poolt tunnustatud Euroopa Liidu ühtse reisidokumendi väljasaatmiseks (edaspidi väljasaatmisdokument).
 
-(2) Väljasaatmisdokument antakse väljasaadetavale vormikohase taotluseta ühekordseks Eestist lahkumiseks ja vastuvõtvasse riiki sisenemiseks.
+(2) Väljasaatmisdokument antakse väljasaadetavale ilma tema taotluseta ühekordseks Eestist lahkumiseks ja vastuvõtvasse riiki sisenemiseks.
 
 (3) Väljasaatmisdokumendi annab välja Politsei- ja Piirivalveamet.
 

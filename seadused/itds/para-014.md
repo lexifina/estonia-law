@@ -2,7 +2,7 @@
 
 (1) Dokumenti kantud andmete muutumisest on dokumendi kasutaja kohustatud teatama dokumendi väljaandnud valitsusasutusele ühe kuu jooksul andmete muutumisest arvates.
 
-(2) Dokumendi kasutamiskõlbmatuks muutumisest, kaotsiminekust või hävimisest on dokumendi kasutaja kohustatud teatama dokumendi väljaandnud valitsusasutusele kolme tööpäeva jooksul dokumendi kasutamiskõlbmatuks muutumise, kaotsimineku või hävimise või sellest teada saamise päevast arvates.
+(2) Dokumendi kasutamiskõlbmatuks muutumisest, kaotsiminekust või hävimisest on dokumendi kasutaja kohustatud teatama dokumendi väljaandnud valitsusasutusele 24 tunni jooksul dokumendi kasutamiskõlbmatuks muutumise, kaotsimineku või hävimise või sellest teada saamise päevast arvates.
 
 (3) Dokumendi kasutaja on kohustatud dokumendi väljastamisel esitama varem väljaantud kehtiva samaliigilise dokumendi, välja arvatud juhul, kui dokument on kaotsi läinud või hävinud.
 

@@ -1,6 +1,6 @@
 # § 10. Ettekirjutuse täitmise tagamine
 
-(1) Ettekirjutuse täitmise tagamiseks võib Politsei- ja Piirivalveamet ettekirjutuses või otsusega välismaalast kohustada järgima järelevalvemeetmeid ning tasuma sunniraha.
+(1) Põgenemisohu vältimiseks võib Politsei- ja Piirivalveamet kohustada välismaalast ettekirjutuses või otsusega järgima järelevalvemeetmeid ning tasuma sunniraha.
 
 (2) Järelevalvemeetmed on:
 
@@ -20,7 +20,7 @@
 
 (3¹) Välisriigi reisidokumendi ja isikut tõendava dokumendi hoiule andmise korral väljastab dokumendi hoiule võtnud asutus isikule tõendi dokumendi hoiule andmise kohta.
 
-(3²) Valdkonna eest vastutav minister võib kehtestada määrusega reisidokumendi ja isikut tõendava dokumendi hoiule andmise korral isikule väljastatava tõendi vormi.
+(3²) [Kehtetu]
 
 (4) Sunniraha rakendatakse alates 90. päevast ettekirjutuse tegemise päevast arvates.
 

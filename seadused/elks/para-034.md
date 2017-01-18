@@ -12,7 +12,7 @@
 
 - 1) Euroopa Liidu kodanik, kelle juurde elama asumiseks tähtajaline elamisõigus anti, ei vasta käesoleva seaduse §-s 20 sätestatud eeldusele või
 
-- 2) perekonnaliige ei ela püsivalt Eestis.
+- 2) perekonnaliige ei ela Eestis.
 
 (3) Perekonnaliikme tähtajaline elamisõigus Eestis lõpetatakse Politsei- ja Piirivalveameti otsusega.
 

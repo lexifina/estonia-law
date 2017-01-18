@@ -12,7 +12,7 @@
 
 (4) Alla 15-aastane alaealine, kes on Eestis sündinud või kes asub kohe pärast sündi koos vanema või vanematega püsivalt Eestisse elama, saab Eesti kodakondsuse naturalisatsiooni korras sünni hetkest arvates, kui tema vanemad või last üksi kasvatav vanem, keda ükski riik ei pea kehtivate seaduste alusel oma kodanikuks, on lapse sünni hetkeks elanud Eestis seaduslikult vähemalt viis aastat.
 
-(5) Käesoleva paragrahvi 4. lõike alusel antud Eesti kodakondsusest loobumiseks on vanematel või last üksi kasvataval vanemal õigus esitada Vabariigi Valitsuse volitatud valitsusasutusele vormikohane taotlus enne lapse üheaastaseks saamist.
+(5) Käesoleva paragrahvi 4. lõike alusel antud Eesti kodakondsusest loobumiseks on vanematel või last üksi kasvataval vanemal õigus esitada Vabariigi Valitsuse volitatud valitsusasutusele taotlus enne lapse üheaastaseks saamist.
 
 (5¹) Käesoleva paragrahvi 5. lõikes nimetatud juhul loetakse laps sünni hetkest alates isikuks, keda ükski riik ei pea kehtivate seaduste alusel oma kodanikuks, kuni Eesti või muu riigi kodakondsuse saamiseni.
 
