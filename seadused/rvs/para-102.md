@@ -15,3 +15,5 @@
 (5) Enne 2016. aasta 1. juulit kehtinud riigivaraseaduse § 33 lõike 1 punktide 1–3 alusel tasuta või alla hariliku väärtuse võõrandatud kinnisasjade edasi võõrandamisel hüvitise maksmisele kohaldatakse tagasiulatuvalt pärast 2016. aasta 1. juulit jõustunud riigivaraseaduse § 33 lõikeid 3 ja 9.
 
 (6) Enne 2016. aasta 1. juulit avanenud pärandite suhtes kohaldatakse riigipoolse vara pärimise korraldaja määramisel käesoleva seaduse § 7 lõiget 4.
+
+(7) Enne 2017. aasta 1. veebruari konfiskeeritud vara suhtes kohaldatakse konfiskeerimise ajal kehtinud seaduses sätestatut.
