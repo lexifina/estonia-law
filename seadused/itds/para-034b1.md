@@ -8,6 +8,6 @@
 
 - 3) välismaalase, kellel on Eestis viibimiseks riigikaitseseaduse alusel antud luba, ülalpeetavale isikule, kui ülalpeetav isik on kolmanda riigi kodanik ja viibib Eestis koos nimetatud välismaalasega;
 
-- 4) kolmanda riigi kodanikule, kes on Eestis asuva välisriigi diplomaatilise esinduse, konsulaarasutuse või rahvusvahelise organisatsiooni esinduse Eestisse akrediteeritud personal, selle perekonnaliige ja erapersonal.
+- 4) [Kehtetu]
 
 (2) Teised käesoleva seadusega sätestatud dokumendid antakse välja elamisloakaardi andmete alusel. Käesolev lõige ei laiene isikutele, kellel käesoleva seaduse alusel ei pea olema elamisloakaarti.

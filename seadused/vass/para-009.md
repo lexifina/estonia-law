@@ -56,7 +56,7 @@
 
 - 2) akrediteerib välisriikide ja rahvusvaheliste organisatsioonide diplomaate ja konsulaaresindajaid;
 
-- 3) annab välja diplomaadi- ja teenistuskaarte välisriikide diplomaatiliste esinduste ja konsulaarasutuste ning rahvusvaheliste organisatsioonide esinduste töötajatele;
+- 3) annab välja diplomaatilisi isikutunnistusi välisriikide diplomaatiliste esinduste ja konsulaarasutuste ning rahvusvaheliste organisatsioonide esinduste töötajatele;
 
 - 4) lahendab välisriikide esinduste ning rahvusvaheliste organisatsioonide ja nende esinduste Eesti Vabariigis tegutsemisega seotud küsimusi, sealhulgas annab loa kinnisomandi ja kinnisasja valduse üleandmiseks välisriigi või rahvusvahelise organisatsiooni esindusele.
 
@@ -88,7 +88,7 @@
 
 (9) Valdkonna eest vastutav minister, kooskõlastatult valdkonna eest vastutava ministriga ja kuulanud ära Riigikohtu esimehe, õiguskantsleri ja riigisekretäri arvamuse, esitab rahvusvaheliste kohtute kohtuniku kandidaadid Vabariigi Valitsusele heakskiitmiseks.
 
-(10) Valdkonna eest vastutav minister kehtestab määrusega diplomaadi- ja teenistuskaardi väljaandmise korra, diplomaadi- ja teenistuskaardi vormi, tehnilise kirjelduse ning kaardile kantavate andmete loetelu.
+(10) Valdkonna eest vastutav minister kehtestab määrusega diplomaatilise isikutunnistuse väljaandmise korra, diplomaatilise isikutunnistuse vormi, tehnilise kirjelduse ning kaardile kantavate andmete loetelu.
 
 (11) Valdkonna eest vastutav minister kehtestab määrusega arengukoostööprojekti ja arengukoostööprojekti aruande vormid.
 
