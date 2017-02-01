@@ -14,7 +14,7 @@
 
 - 6) Schengeni konventsiooni liikmesriigi pädeva asutuse antud elamisluba;
 
-- 7) Välisministeeriumi antud diplomaadi- või teenistuskaart välisriigi diplomaatilise esinduse ja konsulaarasutuse ning rahvusvahelise organisatsiooni esinduse Eestisse akrediteeritud personalile, nende perekonnaliikmetele ja erapersonalile;
+- 7) Välisministeeriumi antud diplomaatiline isikutunnistus välisriigi diplomaatilise esinduse ja konsulaarasutuse ning rahvusvahelise organisatsiooni esinduse Eestisse akrediteeritud personalile, nende perekonnaliikmetele ja erapersonalile;
 
 - 8) tähtajalise elamisloa kehtivusaja lõppemisest tulenev õigus Eestis viibida;
 
