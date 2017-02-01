@@ -1,6 +1,6 @@
 # § 272. Isikut tõendava dokumendi väljaandmise taotluse läbivaatamine
 
-(1) Isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 25 eurot ja välisesinduses 50 eurot.
+(1) Isikutunnistuse, välja arvatud diplomaatilise isikutunnistuse, väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 25 eurot ja välisesinduses 50 eurot.
 
 (2) Elamisloakaardi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 35 eurot ja välisesinduses 60 eurot.
 

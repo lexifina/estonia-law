@@ -10,4 +10,4 @@ Isikutunnistus on Eesti kodaniku ja Eestis elava või riigikaitseseaduse alusel 
 
 - 4) välismaalase, kellel on Eestis viibimiseks riigikaitseseaduse alusel antud luba, ülalpeetavale isikule, kui ülalpeetav isik on Euroopa Liidu kodanik ja viibib Eestis koos nimetatud välismaalasega;
 
-- 5) Euroopa Liidu kodanikule, kes on Eestis asuva välisriigi diplomaatilise esinduse, konsulaarasutuse või rahvusvahelise organisatsiooni esinduse Eestisse akrediteeritud personal, selle perekonnaliige või erapersonal.
+- 5) [Kehtetu]
