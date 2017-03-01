@@ -12,7 +12,7 @@
 
 (4) Ettevõttes täidetakse mahepõllumajanduse nõudeid taotluse esitamise päevast alates.
 
-(5) Tunnustatud ettevõtte kohta järgmise tunnustamise otsuse tegemise või tunnustamisest keeldumise otsustab järelevalveasutus omal algatusel kehtiva tunnustamise otsuse kehtivusaja lõppemise aastal, võttes aluseks selle aasta järelevalve tulemused. Käesoleva seaduse § 9 lõike 1 punktides 2–5 sätestatud aluste ilmnemisel võib järelevalveasutus keelduda järgmist tunnustamise otsust tegemast.
+(5) Tunnustatud ettevõtte kohta järgmise tunnustamise otsuse tegemise või tunnustamisest keeldumise otsustab Põllumajandusamet või Veterinaar- ja Toiduamet omal algatusel kehtiva tunnustamise otsuse kehtivusaja lõppemise aastal, võttes aluseks selle aasta järelevalve tulemused. Käesoleva seaduse § 9 lõike 1 punktides 2–5 sätestatud aluste ilmnemisel võib Põllumajandusamet või Veterinaar- ja Toiduamet keelduda järgmist tunnustamise otsust tegemast.
 
 (5¹) Käesoleva paragrahvi lõikes 5 nimetatud järgmise tunnustamise otsuse teatavaks tegemisega lõpeb ettevõtte kohta tehtud eelmise tunnustamise otsuse kehtivus.
 
