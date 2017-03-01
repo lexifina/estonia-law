@@ -7,3 +7,5 @@
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud talumiskohustuse puudumisel on kinnisasja omanikul õigus nõuda tehnovõrgu või -rajatise kõrvaldamist temale kuuluvalt kinnisasjalt asjaõigusseaduse §-s 89 sätestatud korras või kokku leppida tehnovõrgu või -rajatise ümberpaigutamises kinnisasjal tehnovõrgu või -rajatise omaniku kulul. Olemasolevate tehnovõrkude või -rajatiste kõrvaldamiseks on omaabi keelatud.
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud juhul võib kinnisasja omanik nõuda tehnovõrgu või -rajatise omanikult tehnovõrgu või -rajatise ümberpaigutamist temale kuuluval kinnisasjal, kui see on tehniliselt võimalik ja kinnisasja omanik hüvitab tehnovõrgu või -rajatise ümberpaigutamisega seotud kulud.
+
+(5) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud talumiskohustuse olemasolul võib tehnovõrgu või -rajatise omanik anda selle kirjalikus vormis sõlmitud lepinguga allkasutusse elektroonilise side teenuse osutamiseks vajalike rajatiste paigutamiseks ilma kinnisasja omaniku nõusolekuta, tingimusel et lisanduvate rajatiste kaitsevöönd ei ületa olemasoleva rajatise kaitsevööndit.
