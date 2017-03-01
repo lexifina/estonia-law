@@ -1,11 +1,7 @@
 # § 4¹. Toitlustusettevõttest teavitamine
 
-(1) Isik, kes soovib tegeleda toitlustusettevõttes mahepõllumajandusliku toote ettevalmistamise ja turuleviimisega, esitab enne tegevuse alustamist Veterinaar- ja Toiduametile kirjaliku teavitamise avalduse.
+(1) Isik, kes soovib tegeleda toitlustusettevõttes mahepõllumajandusliku toidu või mahepõllumajanduslikke koostisosi sisaldava toidu valmistamise ja turuleviimisega, esitab Veterinaar- ja Toiduametile sellekohase teabe koos toiduseaduse alusel toitlustusettevõttes toidu käitlemiseks esitatava majandustegevusteate või tegevusloa taotlusega.
 
-(2) Teavitamise avaldus sisaldab järgmisi andmeid:
+(2) Isik, kes on toiduseaduse alusel esitanud toitlustusettevõttes toidu käitlemiseks majandustegevusteate või kes omab tegevusluba, esitab käesoleva paragrahvi lõikes 1 nimetatud teabe Veterinaar- ja Toiduametile enne toitlustusettevõttes lõikes 1 nimetatud tegevusega alustamist.
 
-- 1) isiku nimi, isiku- või registrikood ning sidevahendite numbrid;
-
-- 2) isiku aadress;
-
-- 3) ettevõtte asukoht ja aadress.
+(3) Isik, kes loobub toitlustusettevõttes mahepõllumajandusliku toidu või mahepõllumajanduslikke koostisosi sisaldava toidu valmistamisest ja turuleviimisest, esitab Veterinaar- ja Toiduametile sellekohase teabe 30 tööpäeva jooksul loobumisest arvates.
