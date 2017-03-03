@@ -4,7 +4,7 @@
 
 - 1) selle äriühingu kaudu tervishoiuteenuseid osutav perearst;
 
-- 2) kohalik omavalitsusüksus, mille haldusterritooriumil asub üldarstiabi osutava äriühingu tegevuskoht.
+- 2) kohaliku omavalitsuse üksus või kohaliku omavalitsuse üksused, kui vähemalt ühel nende haldusterritooriumidest asub üldarstiabi osutava äriühingu tegevuskoht.
 
 (2) Kui käesoleva paragrahvi lõike 1 punktis 1 nimetatud osanikult või aktsionärilt on perearstina tegutsemise õigus ära võetud, peab ta oma osa või aktsia võõrandama perearstile, kes hakkab selle ühingu kaudu tervishoiuteenuseid osutama, või kohalikule omavalitsusüksusele kolme kuu jooksul perearstina tegutsemise õiguse äravõtmisest alates. Kui osa või aktsiat ei ole kolme kuu jooksul võõrandatud, on äriühing kohustatud osa või aktsia tühistama ja hüvitama perearstile osa või aktsia väärtuse.
 
