@@ -6,6 +6,10 @@
 
 (3) Igal Eesti kodanikul ja elamisloa alusel Eestis viibival välismaalasel on õigus registreeruda perearsti nimistusse ja vahetada kirjaliku avalduse alusel perearsti. Isiku üleminekut uue perearsti nimistusse arvestatakse järgmise kalendrikuu esimesest päevast.
 
+(3¹) Eestis sündinud vastsündinu registreeritakse sünni järel automaatselt tema ema perearsti nimistusse.
+
+(3²) Kui vastsündinu ema ei ole registreeritud perearsti nimistusse, registreeritakse laps vanema või eestkostja kirjaliku avalduse alusel avalduses märgitud perearsti nimistusse või määrab lapsele perearsti Terviseamet.
+
 (4) Perearsti nimistu moodustub perearsti juurde registreerunud isikutest ja Terviseameti poolt käesoleva paragrahvi lõikes 4¹ sätestatud nimistu piirsuurust arvestades Eesti rahvastikuregistri elukoha aadressi alusel määratud isikutest.
 
 (4¹) Perearsti nimistu piirsuurus on:
@@ -26,7 +30,33 @@
 
 (4⁷) Nimistute piirarvu kehtestamisel lähtub valdkonna eest vastutav minister Eesti rahvastikuregistri objektiks olevate isikute arvust ning üldarstiabi parema korralduse ja kättesaadavuse tagamise kaalutlustest.
 
-(4⁸) Terviseamet avaldab oma veebilehel perearsti nimistute andmed, märkides perearsti ja temaga koos töötavate tervishoiutöötajate nimed, perearsti teeninduspiirkonna ja tegevuskoha, nimistu piirsuuruse, andmed perearsti asendamise kohta ning äriühingu nime, mille kaudu perearst osutab üldarstiabi.
+(4⁸) Terviseamet avaldab oma veebilehel järgmised perearsti nimistu andmed:
+
+- 1) perearsti ja temaga koos töötava tervishoiutöötaja nimi;
+
+- 2) perearsti teeninduspiirkond ja tegevuskoht;
+
+- 3) perearsti ja pereõe iseseisva vastuvõtu ajad ja kontaktandmed;
+
+- 4) tegevuskoha lahtiolekuajad ja kontaktandmed;
+
+- 5) tegevuskoha veebilehe olemasolul selle aadress;
+
+- 6) nimistu piirsuurus;
+
+- 7) andmed perearsti asendamise kohta;
+
+- 8) selle füüsilisest isikust ettevõtja või äriühingu ärinimi, mille kaudu perearst üldarstiabi osutab.
+
+(4⁹) Üldarstiabi osutamise tegevusloa omaja esitab Terviseametile digitaalselt allkirjastatud teate, märkides perearsti nime ja tegevuskoha aadressi ning selle füüsilisest isikust ettevõtja või äriühingu ärinime, mille kaudu perearst üldarstiabi osutab, muudatuse jõustumise kuupäeva ja käesoleva seaduse § 4³ lõikes 1 nimetatud isikute koosseisu. Andmed edastatakse muudatuste korral viivitamata. Üldarstiabi osutamise tegevusloa omaja esitab Terviseametile Eesti teabevärava kaudu järgmised andmed:
+
+- 1) perearstiga koos töötava tervishoiutöötaja nimi;
+
+- 2) perearsti ja pereõe iseseisva vastuvõtu ajad ja kontaktandmed;
+
+- 3) tegevuskoha lahtiolekuajad ja kontaktandmed;
+
+- 4) tegevuskoha veebilehe olemasolul selle aadress.
 
 (5) [Kehtetu]
 
