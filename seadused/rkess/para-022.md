@@ -24,4 +24,6 @@
 
 - 9) jälgitavusele;
 
-- 10) hankimisel, käitlemisel või siirdamisel tekkinud vaidluste lahendamisele.
+- 10) hankimisel, käitlemisel või siirdamisel tekkinud vaidluste lahendamisele;
+
+- 11) impordisertifikaadi väljastamise taotlemiseks vajalike dokumentide loetelule, andmekoosseisule ning impordisertifikaadi vormile.

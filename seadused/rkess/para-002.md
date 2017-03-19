@@ -1,10 +1,10 @@
 # § 2. Mõisted
 
-(1) Rakkude, kudede ja elundite hankimine käesoleva seaduse tähenduses on doonori valimine, rakkude, kudede ja elundite eemaldamine ning hangitud rakkude, kudede ja elundite pakendamine, märgistamine ja väljastamine käitlejale või siirdajale.
+(1) Rakkude, kudede ja elundite hankimine käesoleva seaduse tähenduses on protsess, mille käigus tehakse annetatud rakud, koed ja elundid kättesaadavaks käitlemiseks ning siirdamiseks. Rakkude, kudede ja elundite hankimise protsess on eelkõige doonori valimine, rakkude, kudede ja elundite eemaldamine ning hangitud rakkude, kudede ja elundite kodeerimine, pakendamine, märgistamine ning väljastamine käitlejale või siirdajale.
 
 (2) Rakkude, kudede ja elundite käitlemine käesoleva seaduse tähenduses on rakkude, kudede ja elundite kirjeldamine, kodeerimine, märgistamine, uurimine, säilitamine ja töötlemine ning käideldud rakkude, kudede ja elundite pakendamine, märgistamine, ladustamine, vabastamine ja väljastamine siirdajale.
 
-(3) Rakkude, kudede ja elundite siirdamine käesoleva seaduse tähenduses on doonorilt eemaldatud rakkude, kudede või elundi raviotstarbeline ülekandmine teisele isikule.
+(3) Rakkude, kudede ja elundite siirdamine käesoleva seaduse tähenduses on doonorilt eemaldatud rakkude, kudede või elundi raviotstarbeline ülekandmine.
 
 (4) Rakud käesoleva seaduse tähenduses on üksikud inimrakud või inimrakukogumid, mida ei seo mis tahes vormis sidekude.
 
@@ -23,3 +23,7 @@
 (11) Käitleja käesoleva seaduse tähenduses on eraõiguslik juriidiline isik, kellele on antud tegevusluba rakkude või kudede käitlemiseks. Elundeid võib käidelda eriarstiabi osutaja, kellele on antud tegevusluba elundite käitlemiseks.
 
 (12) Siirdaja käesoleva seaduse tähenduses on eriarstiabi osutaja, kes tegeleb rakkude, kudede või elundite siirdamisega.
+
+(13) Inimkasutus käesoleva seaduse tähenduses on rakkude, kudede või elundite kasutamine inimesest retsipiendil või retsipiendis või kehaväliselt.
+
+(14) Euroopa Liidu ja Euroopa Majanduspiirkonna välise kolmanda riigi tarnija käesoleva seaduse tähenduses on Euroopa Liidu ja Euroopa Majanduspiirkonna välises kolmandas riigis asutatud rakkude ja kudede hankija või käitleja või muu isik, kes vastutab selliste rakkude ja kudede Euroopa Liitu ja Euroopa Majanduspiirkonda eksportimise eest, mida ta tarnib importivale rakkude ja kudede hankijale või käitlejale. Kolmanda riigi tarnija võib Euroopa Liidust ja Euroopa Majanduspiirkonnast väljaspool teha ühe või mitu toimingut, mis on seotud Euroopa Liitu ja Euroopa Majanduspiirkonda imporditavate rakkude ja kudede annetamise, hankimise, uurimise, töötlemise, säilitamise, ladustamise või väljastamisega.
