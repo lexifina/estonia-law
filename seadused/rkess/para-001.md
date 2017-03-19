@@ -2,7 +2,7 @@
 
 (1) Käesoleva seadusega kehtestatakse inimpäritolu rakkude, kudede ja elundite hankimise, käitlemise ja siirdamise tingimused ja korraldus ning riikliku järelevalve kord ja vastutus.
 
-(2) Käesolevat seadust kohaldatakse elus- või surnud inimdoonorilt (edaspidi doonor) eemaldatud ja kehaväliselt töödeldud või töötlemata rakkude, kudede ja elundite paikse või süsteemse siirdamise teel inimese organismiga vahetusse kontakti viimisele.
+(2) Käesolevat seadust kohaldatakse elus või surnud inimdoonorilt (edaspidi doonor) eemaldatud ja kehaväliselt töödeldud või töötlemata rakkude, kudede ja elundite inimkasutusele.
 
 (3) Käesolev seadus ei reguleeri:
 
