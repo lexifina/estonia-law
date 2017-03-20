@@ -16,4 +16,4 @@
 
 (4) Maaüksuse koha-aadressis ei esitata korterinumbreid ega teisi hooneosade koha-aadressi erilisandeid.
 
-(5) Tiheasustusalal ja detailplaneeringu kohustusega alal asuvatele maaüksustele, mis ei ole hoonestatud ja mida ei hoonestata, ning hajaasustuse maaüksustele võib lähiaadressiks määrata nime. Nime on lubatud määrata ka eelkirjeldatud maaüksuse paralleelaadressiks. Maaüksusel ei või olla eri paralleelaadressideks mitut nime.
+(5) Unikaalaadressi nõudega alal asuvale maaüksusele, mis ei ole hoonestatud ja mida ei hoonestata, ning hajaasustuse maaüksusele võib lähiaadressiks määrata nime. Nime võib määrata ka maaüksuse paralleelaadressiks. Maaüksusel, välja arvatud transpordimaa sihtotstarbega hoonestamata maaüksusel, ei või olla eri paralleelaadressideks mitut nime.

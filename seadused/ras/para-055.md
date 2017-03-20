@@ -6,4 +6,4 @@
 
 (3) Aadressiobjekti omaniku arvamust ei küsita, kui tema arvamus on tuvastatav aadressitoimingute teostamise menetluse dokumentidest.
 
-(4) Koha-aadressita maaüksuse koha-aadress tuleb määrata enne kohaliku omavalitsuse haldusakti vastuvõtmist selle aadressiobjekti moodustamise kohta. Uue hoone koha-aadress tuleb määrata hiljemalt enne selle hoone püstitamiseks ehitusloa andmist, korteri ja muu hooneosa koha-aadress tuleb määrata hiljemalt enne hoone kasutusloa andmist.
+(4) Koha-aadressita maaüksuse koha-aadress tuleb määrata enne kohaliku omavalitsuse haldusakti vastuvõtmist selle aadressiobjekti moodustamise kohta. Hoone, korteri ja muu hooneosa koha-aadress tuleb määrata hiljemalt enne ehitusloa andmist või vahetult pärast ehitusteatise esitamist.

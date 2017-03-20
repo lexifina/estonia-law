@@ -1,6 +1,6 @@
 # § 79. Geodeetilise märgi kaitse nõuete rikkumine, märgi kahjustamine, hävitamine ja omavoliline teisaldamine
 
-(1) Looduses tähistatud või ehitisel asuva riigi või kohaliku omavalitsuse geodeetilise märgi kaitsenõuete rikkumise, märgi kahjustamise, hävitamise või omavolilise teisaldamise eest –
+(1) Looduses või ehitisel asuva riigi või kohaliku omavalitsuse geodeetilise märgi kaitsenõuete rikkumise, märgi kahjustamise, hävitamise või omavolilise teisaldamise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
