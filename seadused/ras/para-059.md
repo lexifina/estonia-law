@@ -2,7 +2,7 @@
 
 (1) Aadressiandmete süsteemi kasutamine on kohustuslik:
 
-- 1) teabevaldajatele andmekogude pidamisel avaliku teabe seaduses sätestatud korras ja ruumiandmeteenuste osutamisel;
+- 1) [Kehtetu]
 
 - 2) koha-aadresside määramisel ja muutmisel ning teabevaldajatele koha-aadressidega seotud aadressiandmete töötlemisel.
 

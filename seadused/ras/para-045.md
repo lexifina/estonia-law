@@ -16,4 +16,4 @@ Koha-aadressi struktuurielemendid on:
 
 - 7) aadressiobjektiks oleva maaüksuse või hoone number (edaspidi aadressinumber) ja sellele vajaduse korral lisatav eristav number või täht (edaspidi tähtlisand);
 
-- 8) korteri või muu hooneosa number.
+- 8) korteri või muu hooneosa number ja sellele vajaduse korral lisatav eristav number või tähtlisand.

@@ -32,4 +32,4 @@
 
 (5) Käesoleva paragrahvi lõikes 4 sätestatut kohaldatakse ka siis, kui koha-aadress ei muutu, aga aadressitoimingute käigus muutuvad koha-aadressiga seotud aadressiandmed, sealhulgas andmed, mida koha-aadressi määraja esitas selle koha-aadressi esmasel registreerimisel.
 
-(6) Aadressiandmete süsteemi ümberkorraldamisel teostab koha-aadressi muudatused ADS-i infosüsteemi vastutav töötleja. Kokkuleppel koha-aadressi määrajaga võib ADS-i infosüsteemi vastutav töötleja muuta koha-aadressid ka käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud juhtudel.
+(6) Aadressiandmete süsteemi ümberkorraldamisel ning haldus- ja asustusjaotuse muutumise korral teeb koha-aadressi muudatused ADS-i infosüsteemi vastutav töötleja. Kokkuleppel koha-aadressi määrajaga võib ADS-i infosüsteemi vastutav töötleja muuta koha-aadressi ka käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud juhul, kui sellega ei kaasne haldusmenetlust.
