@@ -11,3 +11,5 @@
 (5) Kui käesoleva paragrahvi lõikes 3 nimetatud riigiabi andja jätab riigiabi teatises nõutud andmed esitamata, teatis ei vasta nõuetele või teatises või koos sellega esitatud teabes esineb puudusi, on Maaeluministeeriumil 20 tööpäeva jooksul teatise kättesaamisest arvates õigus küsida riigiabi andjalt lisateavet või teha talle ettepanek teatist täiendada.
 
 (6) Põllumajandusliku riigiabi teatise menetlemise käigus Euroopa Komisjoni nõutud lisateabe esitab riigiabi andja Maaeluministeeriumi kaudu elektrooniliselt Eesti Vabariigi Alalisele Esindusele Euroopa Liidu juures, kes edastab selle Euroopa Komisjonile.
+
+(7) Kui riigiabi andja otsustab Euroopa Komisjonile esitatud põllumajandusliku riigiabi teatise tagasi võtta, esitab ta sellekohase taotluse Maaeluministeeriumile, kes edastab selle Eesti Vabariigi Alalisele Esindusele Euroopa Liidu juures, kes edastab selle Euroopa Komisjonile.
