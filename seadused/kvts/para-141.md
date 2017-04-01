@@ -6,4 +6,4 @@
 
 (3) Asutus peab tegevväelase tegevteenistusest vabastamisel lõpparvest kinni puhkusetasu väljatöötamata põhipuhkuse eest ja makstud ettemakse, mille tegevväelane peab asutusele tagastama.
 
-(4) Kui tegevväelasega sõlmitakse tööleping Kaitseväes või Kaitseliidus või ta võetakse avaliku teenistuse seaduse alusel teenistusse Kaitseväkke, siis tegevväelase teenistusest vabastamisel lõpparvet ei maksta ja tema kasutama jäänud puhkus säilib.
+(4) Kui tegevväelasega sõlmitakse tööleping Kaitseväes või Kaitseliidus või ta võetakse avaliku teenistuse seaduse alusel teenistusse Kaitseväkke, siis tegevväelase teenistusest vabastamisel lõpparvet ei maksta ja tema kasutamata jäänud puhkus säilib.

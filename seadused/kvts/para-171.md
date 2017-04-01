@@ -1,6 +1,6 @@
 # § 171. Distsiplinaararest
 
-(1) Distsiplinaararest on distsiplinaarsüüteo toimepannud kaitseväelase eraldamine teistest kaitseväelastest selleks ettenähtud ruumi distsiplinaarkaristuse kandmise ajaks.
+(1) Distsiplinaararest on distsiplinaarsüüteo toimepannud kaitseväelase paigutamine distsiplinaarkaristuse kandmise ajaks vangistusseaduse § 156 lõikes 1 nimetatud arestimajja (edaspidi politsei arestimaja) või Kaitseväe arestimajja või kaitseväelase eraldamine teistest kaitseväelastest selleks ettenähtud ruumi distsiplinaarkaristuse kandmise ajaks.
 
 (2) Distsiplinaararest määratakse kaitseväelasele, kes on raskelt või korduvalt rikkunud kaitseväelist distsipliini.
 
@@ -14,7 +14,7 @@
 
 (7) Distsiplinaararesti määramisest teatab selle määranud ülem halduskohtule käesoleva seaduse §-s 173 sätestatud korras. Distsiplinaararestist halduskohtule teatamine ei peata distsiplinaararesti täideviimist.
 
-(8) Kui distsiplinaararestis kaitseväelane peab osa võtma sõjaväelisest väljaõppest, peatatakse arest sõjaväelise väljaõppe ajaks. Arest jätkub pärast sõjaväelise väljaõppe lõppemist.
+(8) Kui Kaitseväe arestimajas või selleks ettenähtud ruumis distsiplinaararesti kandev kaitseväelane peab osa võtma sõjaväelisest väljaõppest, peatatakse arest sõjaväelise väljaõppe ajaks. Arest jätkub Kaitseväe arestimajas või selleks ettenähtud ruumis pärast sõjaväelise väljaõppe lõppemist.
 
 (9) Distsiplinaararestis oldud aja eest, välja arvatud distsiplinaararesti peatamise aeg sõjaväelisest väljaõppest osavõtuks ja distsiplinaararesti tunnistamisel seadusvastaseks, ei maksta tegevväelasele palka ega ajateenijale ja reservväelasele toetust.
 
