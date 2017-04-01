@@ -18,7 +18,7 @@
 
 - 8) dokumendi kasutaja surma või surnuks tunnistamise korral.
 
-(1¹) Dokumendi väljaandja võib turvalise isikutuvastamise ja digitaalallkirja andmise süsteemi korraldamiseks tunnistada isikutunnistusele, elamisloakaardile ja digitaalsele isikutunnistusele kantud digitaalset tuvastamist võimaldava sertifikaadi ja digitaalset allkirjastamist võimaldava sertifikaadi kehtetuks, kui dokumendi kehtivusajal muutuvad käesoleva seaduse § 9 lõike 5¹ alusel kehtestatud tehnilised nõuded digitaalse dokumendi andmekandja kohta või dokument ei vasta enam tingimustele, mis on vajalikud selle turvaliseks kasutamiseks.
+(1¹) [Kehtetu]
 
 (1²) Digitaalset tuvastamist võimaldava sertifikaadi ja digitaalset allkirjastamist võimaldava sertifikaadi peatamine või kehtetuks tunnistamine ei mõjuta isikutunnistuse ja elamisloakaardi kehtivust.
 
