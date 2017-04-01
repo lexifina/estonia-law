@@ -21,3 +21,5 @@
 - 8) töötamine käesoleva seaduse § 181 lõike 2 punkti 3 alusel tippspetsialistina, kui välismaalasel on selles valdkonnas töötamiseks erialane ettevalmistus;
 
 - 9) töötamine iduettevõttes.
+
+(3) Abikaasa juurde elama asumiseks tähtajalise elamisloa andmise tingimusena ei kohaldata registreeritud elukoha ja tegeliku eluruumi olemasolu nõuet, kui abikaasa, kelle juurde elama asumiseks elamisluba taotletakse, on saanud elamisloa õppimiseks bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevas õppes või magistri- või doktoriõppes või kui abikaasa on saanud elamisloa õppimiseks rakenduskõrgharidus- või bakalaureuseõppes või neljanda või viienda taseme kutseõppes rahvusvahelise koostööprogrammi raames või riikidevahelise lepingu või õppeasutuse väliskoostöölepingu alusel või kui talle on määratud Eesti riigi rahastatav või rahvusvaheliselt tunnustatud stipendium.

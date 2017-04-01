@@ -22,7 +22,7 @@
 
 - 10) välismaalasel on Euroopa Liidu liikmesriigi pikaajalise elaniku elamisluba;
 
-- 11) välismaalane on omandanud Eestis rakenduskõrgharidus- või bakalaureuseõppes, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevas õppes, magistriõppes või doktoriõppes kõrghariduse;
+- 11) välismaalane on omandanud Eestis neljanda või viienda taseme kutseõppes kutsehariduse või rakenduskõrgharidus- või bakalaureuseõppes, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevas õppes, magistriõppes või doktoriõppes kõrghariduse;
 
 - 12) töötamine iduettevõttes.
 

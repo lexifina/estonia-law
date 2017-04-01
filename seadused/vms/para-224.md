@@ -18,7 +18,7 @@
 
 (1¹) Valdkonna eest vastutav minister kehtestab määrusega käesoleva seaduse § 181 lõikes 7 ja § 192 lõikes 2¹ nimetatud erafondivalitsejale esitatavad nõuded või erafondivalitsejate loetelu.
 
-(1²) Valdkonna eest vastutav minister kehtestab määrusega käesoleva seaduse § 137 lõikes 3¹ ja § 216 lõike 1 punktis 24 nimetatud Eesti riigi poolt rahastatavate või rahvusvaheliselt tunnustatud stipendiumide, riikidevaheliste lepingute või kõrgkoolide väliskoostöölepingute või rahvusvaheliste koostööprogrammide loetelu või neile esitatavad nõuded.
+(1²) Valdkonna eest vastutav minister kehtestab määrusega käesoleva seaduse § 140 lõikes 3 nimetatud Eesti riigi rahastatavate ja rahvusvaheliselt tunnustatud stipendiumide, riikidevaheliste lepingute, õppeasutuste väliskoostöölepingute ning rahvusvaheliste koostööprogrammide loetelu ja neile esitatavad nõuded.
 
 (1³) Valdkonna eest vastutav minister kehtestab määrusega tähtajalise elamisloa ja tähtajalise elamisloa pikendamise taotlemisel iduettevõtte määratlusele vastavuse hindamise tingimused ja korra ning selleks esitatavate andmete ja tõendite loetelu ning nende esitamise nõuded.
 

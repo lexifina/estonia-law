@@ -14,4 +14,4 @@
 
 - 6) õppimiseks välislepingu alusel asutatud õppeasutuses.
 
-(2) Tähtajaline elamisluba õppimiseks antakse käesoleva paragrahvi lõikes 1 nimetatud õppeasutuse õppekava täiskoormusega läbimiseks.
+(2) Tähtajaline elamisluba õppimiseks antakse käesoleva paragrahvi lõikes 1 nimetatud õppeasutuse õppekava täiskoormusega läbimiseks ülikooliseaduse § 23 tähenduses.
