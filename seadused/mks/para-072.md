@@ -1,12 +1,14 @@
 # § 72. Vaatlus ja muud menetlustoimingud
 
-(1) Maksuhalduri ametnikul on õigus vaatluse läbiviimiseks siseneda maatükile, ehitistesse ja ruumidesse, kus toimub maksukohustuslase majandus- või kutsetegevus. Maksuhalduri ametnikul ei ole õigust sooritada vaatluse käigus läbiotsimist, avada lukustatud ruume või panipaiku ega siseneda eluruumi selles elavate isikute tahte vastaselt, ka juhul, kui neis toimub isiku majandus- või kutsetegevus.
+(1) Maksuhalduri ametnikul on õigus vaatluse läbiviimiseks siseneda maatükile, ehitisse ja ruumi, kus toimub maksukohustuslase majandus- või kutsetegevus. Maksuhalduri ametnikul on õigus vaadelda ka maksukohustuslase majandus- või kutsetegevusega seotud vallasasja, mis ei asu maksukohustuslase majandus- või kutsetegevuse toimumise kohas. Maksuhalduri ametnikul ei ole õigust teha vaatluse käigus läbiotsimist, avada lukustatud ruume või panipaiku ega siseneda eluruumi selles elavate isikute tahte vastaselt, seda ka juhul, kui neis toimub isiku majandus- või kutsetegevus.
 
-(2) Maksuhalduri ametnikul on õigus vaadelda majandus- või kutsetegevusega mittetegeleva isiku omandis või valduses olevat vara, sealhulgas kinnisasju, ehitisi, laevu, sõidukeid ja muud vallasvara, kui vaatlus ei kujuta endast selle isiku tahte vastast eluruumi või valdusesse sisenemist ning selle läbiotsimist.
+(2) Maksuhalduri ametnikul on õigus vaadelda kolmanda isiku omandis või valduses olevat vara, sealhulgas kinnisasju, ehitisi, laevu ja sõidukeid ning vallasvara, kui vaatlus ei kujuta endast selle isiku tahte vastast eluruumi või valdusesse sisenemist ja selle läbiotsimist.
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud vaatluse läbiviimisest teatatakse ette sellise aja jooksul, mis võimaldab maksukohustuslasel kavandatava toimingu suhtes seisukohta võtta. Vaatluse läbiviimisest ei teatata ette kiireloomulistel juhtudel või kui ette teatamine võib ohustada vaatluse eesmärgi täitmist. Vaatluse läbiviimisest ei teatata ette ka juhul, kui maksuhalduril ei õnnestunud vara omaniku või valdaja elu- või asukohta kindlaks teha. Vaatluse läbiviimiseks esitatakse maksukohustuslasele või tema esindajale kirjalik korraldus, kuhu on märgitud ka vaatluse eesmärk. Kui vaatluse läbiviimiseks ei esitatud kirjalikku korraldust, on maksukohustuslasel õigus nõuda tagantjärele vaatluse kirjalikku põhjendamist.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud vaatlus viiakse läbi ettevõtte tööajal või üldisel tööajal. Vaatluse käik ja vaatlusega tuvastatud asjaolud protokollitakse.
+(4) Vaatlus maksukohustuslase majandus- või kutsetegevuse toimumise kohas viiakse läbi ettevõtte tööajal või üldisel tööajal. Vaatluse käik ja vaatlusega tuvastatud asjaolud protokollitakse.
+
+(4¹) Vaatluse juures viibivale menetlusosalisele tutvustatakse viivitamata tema õigusi ja kohustusi suuliselt või kirjalikult lihtsas ja arusaadavas keeles. Õiguste ja kohustuste selgitamise kohta võetakse protokolli menetlusosalise allkiri.
 
 (5) Vaatluse läbiviimiseks on maksuhalduri ametnikul õigus:
 

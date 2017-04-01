@@ -20,6 +20,6 @@
 
 - 8) vaidele lisatud dokumentide loetelu.
 
-(3) Vaidele kirjutab alla selle esitaja või tema esindaja. Vaide esitaja esindaja lisab volitust tõendava dokumendi, kui seda ei ole esitatud varem.
+(3) Vaidele kirjutab alla selle esitaja või tema esindaja. Vaide esitaja esindaja lisab volitust tõendava dokumendi, kui seda ei ole esitatud varem. Kui vaidele on esindajana alla kirjutanud advokaat, ei pea vaidele volikirja lisama, kuid maksuhalduril on põhjendatud juhul õigus selle esitamist nõuda.
 
 (4) Vaidele lisatakse asjasse puutuvad dokumendid. Kui dokumentide esitamine ei ole võimalik, tehakse vaides viide nende asukohale.

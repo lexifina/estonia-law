@@ -28,7 +28,7 @@
 
 - 3) Politsei- ja Piirivalveametile isikut tõendavate dokumentide seaduse § 20⁸ lõikes 3 sätestatud juhtudel ja ulatuses.
 
-(5) Kirjalikus või elektroonilises vormis esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladuse:
+(5) Kirjalikus või elektroonilises vormis või täitemenetluse seadustiku §-s 63¹ sätestatud elektroonilise arestimissüsteemi (edaspidi elektrooniline arestimissüsteem) kaudu esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladuse:
 
 - 1) kohtule kohtumenetlust reguleerivates seadustes ettenähtud juhtudel ja korras;
 
@@ -83,6 +83,18 @@
 - 1) järelepärimises märgitud kliendi maksekonto suhtes esindusõigust omava isiku kohta;
 
 - 2) kliendi kohta, kelle maksekonto suhtes järelepärimises märgitud isik esindusõigust omab.
+
+(6³) Käesoleva paragrahvi lõikes 5 nimetatud järelepärimises, mis on esitatud elektroonilise arestimissüsteemi kaudu, tuleb märkida:
+
+- 1) järelepärimise edastanud isiku identifitseerimist võimaldavad andmed;
+
+- 2) puudutatud isiku identifitseerimist võimaldavad andmed;
+
+- 3) taotletavate andmete loetelu või kirjeldus;
+
+- 4) järelepärimise esitamise õiguslik alus.
+
+(6⁴) Krediidiasutus ei ole kohustatud kontrollima elektroonilise arestimissüsteemi kaudu esitatud järelepärimise andmeväljadele sisestatud andmete õigsust.
 
 (7) Isikud, kellele on avaldatud pangasaladus, võivad seda kasutada ainult õigusaktidest tulenevate ülesannete täitmiseks ja järelepärimises nimetatud eesmärgil ning neile laieneb pangasaladuse tähtajatu hoidmise kohustus ja vastutus, kui seadusest ei tulene teisiti.
 

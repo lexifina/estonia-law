@@ -1,4 +1,4 @@
-# § 29. Andmete avaldamine riigi-, valla- ja linnaasutustele ning avalik-õiguslikke ülesandeid täitvatele isikutele
+# § 29. Maksusaladust sisaldava teabe avaldamine
 
 Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
@@ -8,9 +8,9 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 3) kohtule kriminaal-, tsiviil-, haldusasja või väärteo arutamise ettevalmistamiseks, arutamiseks ja kohtulahendi tegemiseks;
 
-- 4) kohtutäiturile, kui see on vajalik täitetoimingute sooritamiseks;
+- 4) kohtutäiturile, kui see on vajalik täitetoimingute tegemiseks ja pärimisseaduses sätestatud korras inventuuri tegemiseks;
 
-- 4¹) Riigikogu komisjonile ulatuses, mis on vajalik komisjonile seaduse või Riigikogu otsusega pandud ülesannete täitmiseks.
+- 4¹) Riigikogu komisjonile ulatuses, mis on vajalik komisjonile seaduse või Riigikogu otsusega pandud ülesannete täitmiseks;
 
 - 5) õiguskantslerile õiguskantsleri seaduses sätestatud ülesannete täitmiseks;
 
@@ -28,7 +28,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 11) riikliku statistika tegijale riikliku statistika seaduses sätestatud ülesannete täitmiseks statistikatöö tegemisel;
 
-- 12) Sotsiaalkindlustusametile sotsiaalhoolekande seaduses, riikliku pensionikindlustuse seaduses, perehüvitiste seaduses ja ohvriabi seaduses sätestatud pensionide, toetuste ja hüvitiste määramiseks ning Euroopa Liidu sotsiaalkindlustust koordineerivate õigusaktide rakendamiseks;
+- 12) Sotsiaalkindlustusametile sotsiaalhoolekande seaduses, riikliku pensionikindlustuse seaduses, perehüvitiste seaduses, vanemahüvitise seaduses ja ohvriabi seaduses sätestatud pensionide, toetuste, teenuste ja hüvitiste määramiseks ning Euroopa Liidu sotsiaalkindlustust koordineerivate õigusaktide rakendamiseks;
 
 - 13) valla- või linnavalitsusele ning sotsiaalteenuste ja -toetuste andmeregistri vastutava töötleja ülesannete täitmisel Sotsiaalministeeriumile seoses füüsilisele isikule toetuse määramise või muu materiaalse abi osutamisega;
 
@@ -66,7 +66,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 29) vedelkütusevaru moodustamise ja haldamise eesmärgil asutatud riigi äriühingule kütuse müüjate turuosa määramiseks, varu kasutuselevõtu valmisoleku tagamiseks ning varumakse tasumise kontrollimiseks vedelkütusevaru seaduse alusel;
 
-- 30) Põllumajanduse Registrite ja Informatsiooni Ametile toetuse saamise nõuetekohasuse ja toetusraha sihipärase kasutamise kontrollimiseks sotsiaalmaksu tasumise kohta töötajate arvu ja tasutud summade kaupa kuude lõikes ning Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduses ja vedelkütuse erimärgistamise seaduses sätestatud ülesannete täitmiseks;
+- 30) Põllumajanduse Registrite ja Informatsiooni Ametile toetuse saamise nõuetekohasuse ja toetusraha sihipärase kasutamise kontrollimiseks sotsiaalmaksu tasumise kohta töötajate arvu ja tasutud summade kaupa kuude lõikes ning Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduses, kalandusturu korraldamise seaduses, maaelu ja põllumajandusturu korraldamise seaduses ning vedelkütuse erimärgistamise seaduses sätestatud ülesannete täitmiseks;
 
 - 31) Konkurentsiametile ettevõtja turgu valitseva seisundi kindlaksmääramise, ettevõtjatevaheliste kokkulepete, kooskõlastatud tegevuse, ettevõtjate ühenduste otsuste ja koondumise menetlemisega seotud konkurentsijärelevalve teostamiseks;
 
@@ -84,7 +84,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 37) notari ja kohtutäituri kohta valdkonna eest vastutavale ministrile notarite ja kohtutäiturite ametitegevuse korraldamiseks ja järelevalve teostamiseks;
 
-- 38) Haridus- ja Teadusministeeriumile või tema hallatavale riigiasutusele või tema volitatud riigi asutatud sihtasutusele õppetoetuste ja õppelaenu seaduse alusel vajaduspõhiste õppetoetuste eraldamise korraldamiseks;
+- 38) Haridus- ja Teadusministeeriumile või tema hallatavale riigiasutusele või tema volitatud riigi asutatud sihtasutusele õppetoetuste ja õppelaenu seaduse alusel õppetoetuste eraldamise korraldamiseks;
 
 - 39) Keskkonnainspektsioonile nende ülesannete täitmiseks, mis on sätestatud naftareostusest põhjustatud kahju korral kehtiva tsiviilvastutuse 1969. aasta rahvusvahelise konventsiooni ja naftareostusest põhjustatud kahju kompenseerimise rahvusvahelise fondi asutamise 1971. aasta rahvusvahelise konventsiooni muutmise 1992. aasta protokollidega ühinemise seaduse §-s 5;
 
@@ -92,4 +92,18 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 41) kindlustusandjale liikluskindlustuse seaduse alusel hüvitise määramiseks;
 
-- 42) Majandus- ja Kommunikatsiooniministeeriumile majandustegevuse registri vastutava töötlejana ning majandustegevuse seadustiku üldosa seaduse § 8 lõikes 1 nimetatud muu samalaadse registri vastutavale töötlejale majandustegevuse seadustiku üldosa seaduse § 30 lõikes 7 sätestatud kohustuse täitmise kontrollimiseks.
+- 42) Majandus- ja Kommunikatsiooniministeeriumile majandustegevuse registri vastutava töötlejana ning majandustegevuse seadustiku üldosa seaduse § 8 lõikes 1 nimetatud muu samalaadse registri vastutavale töötlejale majandustegevuse seadustiku üldosa seaduse § 30 lõikes 7 sätestatud kohustuse täitmise kontrollimiseks;
+
+- 43) pärijale, testamenditäitjale ja pärandi hooldajale käesolevast seadusest ja maksuseadusest tulenevate õiguste ja kohustuste täitmiseks;
+
+- 44) Lennuametile kohustuste täitmiseks seoses kokkuleppelise esindaja ja tuntud saatja süsteemi ning volitatud ettevõtja süsteemi ühiste turvanõuete tunnustamisega;
+
+- 45) Kultuuriministeeriumile või valdkonna eest vastutava ministri volitatud eraõiguslikule juriidilisele isikule spordiseaduse § 9¹ lõike 7 alusel ettenähtud ulatuses treeneri tööjõukulu määramise nõuetekohasuse kontrollimiseks;
+
+- 46) perioodi 2007–2013 struktuuritoetuse seaduse §-s 1 ja perioodi 2014–2020 struktuuritoetuse seaduse §-s 1 nimetatud fondide korraldusasutusele ning fondispetsiifiliste reeglite alusel toetuse andmisega tegelevatele isikutele ulatuses, mis on vajalik toetuse saamise nõuetekohasuse, sihipärase kasutamise ja kulude abikõlblikkuse kontrollimiseks;
+
+- 47) vanglateenistuse ametnikule karistusseadustikus sätestatud ülesannete täitmiseks ning kinnipeetava ja kriminaalhooldusaluse kriminogeensete riskide hindamiseks;
+
+- 48) Rahandusministeeriumile avaliku teenistuse arendamise ja juhtimise analüüsimiseks;
+
+- 49) Rahandusministeeriumile riigi osalusega äriühingu ja sihtasutuse juhatuse, nõukogu ning auditi komitee liikmete palgapoliitika analüüsimiseks.

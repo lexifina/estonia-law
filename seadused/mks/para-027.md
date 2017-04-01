@@ -36,10 +36,16 @@
 
 (2) Maksukohustuse määramise korral maksuhalduri poolt on maksuvõla avalikustamine lubatud pärast haldusakti täitmise tähtpäeva saabumist ja kui haldusakti täitmist ei ole peatatud. Haldusakti vaidlustamise korral tehakse avaldatud maksuvõla juurde sellekohane märge maksukohustuslase taotlusel või ilma taotluseta, kui maksuhaldur on vaidlustamisest muul viisil teada saanud.
 
-(3) Maksuhaldur avaldab oma veebilehel maksukohustuslase kalendriaasta jooksul tasutud maksusummad kord kvartalis summeeritult kvartalile järgneva kuu 10. kuupäevaks järgmiselt:
+(3) Maksuhaldur avaldab oma veebilehel maksukohustuslase kvartali jooksul tasutud maksusummad summeeritult kvartalile järgneva kuu 10. kuupäevaks järgmiselt:
 
 - 1) kõikide riiklike maksude summa kassapõhiselt;
 
 - 2) sotsiaalmaksu, residendist füüsilise isiku tulult kinnipeetud tulumaksu ning kohustusliku kogumispensioni maksete ja töötuskindlustusmaksete summa kassapõhiselt.
 
-(4) Käesoleva paragrahvi lõiget 3 ei kohaldata füüsilisele isikule, kes ei ole registreeritud füüsilisest isikust ettevõtjana.
+(4) [Kehtetu]
+
+(5) Maksuhaldur avaldab oma veebilehel käibemaksukohustuslase kvartali jooksul deklareeritud käibemaksuseaduse § 15 lõigetes 1–4 sätestatud määraga maksustatavate toimingute ja tehingute käibe kogusumma summeeritult kvartalile järgneva kuu 10. kuupäevaks.
+
+(6) Maksuhaldur avaldab oma veebilehel töötamise registrisse kantud tööd võimaldava isiku juures tööd tegevate isikute arvu, millest on maha arvatud nende isikute arv, kelle töötamine on käesoleva seaduse § 25¹ lõike 3 punkti 5 tähenduses peatatud, kvartali viimase kuupäeva seisuga kvartalile järgneva kuu 10. kuupäevaks.
+
+(7) Käesoleva paragrahvi lõikeid 3, 5 ja 6 ei kohaldata füüsilisele isikule, kes ei ole registreeritud füüsilisest isikust ettevõtjana, ega julgeolekuasutuste seaduse §-s 5 nimetatud julgeolekuasutusele.

@@ -1,6 +1,6 @@
 # § 113. Maksuvõla tasumise ajatamise otsuse kehtetuks tunnistamine
 
-(1) Kui maksukohustuslane ei täida maksuvõla tasumise ajakava, ei tasu ajakava kehtimise perioodil tähtaegselt oma jooksvaid makse, ei täida asjaõigusseaduses sätestatud kohustust hoida maksuvõla tagamiseks pandiga koormatud asja või ei esita tagatise väärtuse vähenemise korral maksuhalduri aktsepteeritavat asendustagatist, on maksuhalduril õigus rakendada valikuliselt või koos järgmisi meetmeid:
+(1) Kui maksukohustuslane ei täida maksuvõla tasumise ajakava, ei esita ajakava kehtimise perioodil tähtajaks deklaratsioone, ei tasu ajakava kehtimise perioodil tähtajaks oma jooksvaid makse, ei täida asjaõigusseaduses sätestatud kohustust hoida maksuvõla tagamiseks pandiga koormatud asja või ei esita tagatise väärtuse vähenemise korral maksuhalduri aktsepteeritavat asendustagatist, on maksuhalduril õigus rakendada valikuliselt või koos järgmisi meetmeid:
 
 - 1) tunnistada maksuvõla tasumise ajatamise otsus kehtetuks;
 
