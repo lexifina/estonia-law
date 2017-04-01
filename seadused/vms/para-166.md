@@ -1,6 +1,6 @@
 # § 166. Vabatahtliku teenistuse lepingule esitatavad nõuded
 
-Välismaalase ja noorteühingu vahel, kelle noorteprojekti või -programmi raames vabatahtlikuks teenistuseks välismaalane elamisluba taotleb, sõlmitud vabatahtliku teenistuse lepingust peavad nähtuma järgmised andmed:
+Välismaalase ja asutuse või ühingu vahel, kelle noorteprojekti või -programmi raames vabatahtlikuks teenistuseks välismaalane elamisluba taotleb, sõlmitud vabatahtliku teenistuse lepingust peavad nähtuma järgmised andmed:
 
 - 1) välismaalase tööülesanded;
 
