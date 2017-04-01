@@ -14,4 +14,4 @@
 
 (5) Rahvusvahelisele sõjalisele operatsioonile lähetatav tegevväelane peab läbi tegema arstliku läbivaatuse ja terviseuuringu 30 päeva jooksul enne lähetuse algust ja 30 päeva jooksul pärast lähetuse lõppemist.
 
-(6) Tegevväelase rahuaja ametkoha tervisenõuded kehtestab Kaitseväe juhataja või tema volitatud struktuuriüksuse ülem.
+(6) Tegevväelase rahuaja ametikoha tervisenõuded kehtestab Kaitseväe juhataja või tema volitatud struktuuriüksuse ülem.

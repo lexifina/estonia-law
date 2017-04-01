@@ -11,3 +11,5 @@
 (5) Arestialuse suhtes ei kohaldata käesoleva seaduse § 64 lõiget 4¹.
 
 (6) Arestialune daktüloskopeeritakse ja temalt võetakse DNA-proov vajaduse korral isikusamasuse tuvastamise eesmärgil, kui muul moel ei ole võimalik isikusamasust tuvastada.
+
+(7) Distsiplinaararesti kandvat kaitseväelast ei daktüloskopeerita ja temalt ei võeta DNA-proovi.
