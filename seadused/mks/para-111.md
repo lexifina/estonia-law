@@ -1,6 +1,6 @@
 # § 111. Maksuvõla tasumise ajatamine
 
-(1) Maksuhalduril on õigus makseraskustes maksukohustuslase taotlusel ajatada tema maksuvõla tasumine. Maksuvõla tasumise ajatamine ei vabasta maksukohustuslast jooksvate maksukohustuste täitmisest.
+(1) Maksuhalduril on õigus makseraskustes maksukohustuslase taotlusel ajatada tema maksuvõla tasumine, samuti sellise teadaoleva kohustuse tasumine, mille täitmise tähtpäev ei ole saabunud. Maksuvõla tasumise ajatamine ei vabasta maksukohustuslast jooksvate maksukohustuste täitmisest.
 
 (2) [Kehtetu]
 

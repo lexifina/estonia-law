@@ -4,7 +4,7 @@
 
 (2) Maksusaladust on lubatud avaldada ainult maksukohustuslase kirjalikul nõusolekul või käesoleva seaduse §-des 27–30 nimetatud juhtudel.
 
-(2¹) Juurdepääsu maksusaladusele võivad omada Rahandusministeeriumi valitsemisala asutuse töötajad, kes tegelevad maksuhalduri info- ja sidesüsteemide hooldamise ja arendamisega.
+(2¹) Juurdepääs maksusaladusele on info- ja sidesüsteemide hooldamise ja arendamisega tegelevatel riigiasutuse töötajatel ulatuses, mis on vajalik riigiasutuse info- ja sidesüsteemide hooldamiseks ja arendamiseks.
 
 (2²) Maksusaladusele juurdepääsu õigus on maksuhalduri tegevust auditeerival isikul.
 

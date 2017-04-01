@@ -1,6 +1,6 @@
 # § 130. Maksuhalduri täitetoimingud
 
-(1) Kui kohustatud isik ei ole rahalist kohustust täitnud maksuhalduri haldusaktis või käesoleva seaduse § 128 lõike 4 punktis 2 nimetatud lahendis määratud tähtaja jooksul, alustab maksuhaldur võla sundkorras sissenõudmist. Maksuhalduril on õigus:
+(1) Kui kohustatud isik ei ole rahalist kohustust täitnud maksuhalduri haldusaktis või käesoleva seaduse § 128 lõike 4 punktis 2 või 3 nimetatud lahendis määratud tähtaja jooksul, alustab maksuhaldur võla sundkorras sissenõudmist. Maksuhalduril on õigus:
 
 - 1) taotleda käsutuskeeldu nähtavaks tegeva keelumärke kandmist kinnistusraamatusse või muusse vararegistrisse puudutatud isiku nõusolekuta;
 
@@ -12,6 +12,6 @@
 
 - 5) anda korraldus väärtpaberite või väärtpaberikonto blokeerimiseks vastavalt Eesti väärtpaberite keskregistri seaduses sätestatule.
 
-(1¹) Käesoleva paragrahvi lõikes 1 loetletud toimingute tegemiseks esitab käesoleva seaduse § 46 lõikes 5 nimetatud isik kirjaliku taotluse või korralduse.
+(1¹) Käesoleva paragrahvi lõikes 1 loetletud toimingute tegemiseks esitab maksuhaldur taotluse või korralduse või edastab korralduse elektroonilise arestimissüsteemi kaudu.
 
 (2) Maksuhaldur võib maksuvõla, käesoleva seaduse § 128 lõikes 4 nimetatud rahalise kohustuse ja enda määratud rahatrahvi sissenõudmiseks pöörduda kohtutäituri poole täitemenetluse jätkamiseks, kui maksuhalduri täitetoimingute tulemusel ei ole õnnestunud mõistliku aja jooksul rahalist kohustust täita. Maksuhalduri algatatud täitemenetluse jätkamisel kohtutäituri poolt ei rakendata täitemenetluse seadustiku §-des 24 ja 25 sätestatud nõudeid ning maksuhalduri kohaldatud keelumärked ja arestid jäävad kehtima.

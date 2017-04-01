@@ -6,17 +6,17 @@
 
 (3) Käesolevas jaos kasutatakse töötamise registriga seotud mõisteid järgmises tähenduses:
 
-- 1) töötamine – töö tegemine töölepingu või võlaõigusliku lepingu alusel, avalik teenistus avaliku teenistuse seaduse § 5 tähenduses või töö tegemine vabatahtlikkuse alusel tasu saamata;
+- 1) töötamine – töö tegemine töölepingu või võlaõigusliku lepingu alusel, avalik teenistus avaliku teenistuse seaduse § 5 tähenduses ja äriühingu või füüsilisest isikust ettevõtja majandushuvides töö tegemine tasu saamata;
 
 - 2) tööd tegev isik – füüsiline isik, kes teeb tööd käesoleva lõike punktis 1 toodud tähenduses;
 
 - 3) tööd võimaldav isik – Eesti residendist või mitteresidendist juriidiline isik, Eesti riigiasutus või kohaliku omavalitsusüksuse asutus, füüsiline isik või füüsilisest isikust ettevõtja, kes sõlmib töötamise aluseks oleva kokkuleppe või nimetab käesoleva lõike punktis 2 nimetatud isiku ametikohale;
 
-- 4) töötamise alustamine – töölepingu ja vabatahtlikkuse alusel tööd tegeva isiku tööle asumine kuupäeva täpsusega, võlaõigusliku lepingu korral lepingu jõustumise kuupäeva täpsusega ning avalikus teenistuses ametikohale asumise aeg kuupäeva täpsusega;
+- 4) töötamise alustamine – töölepingu alusel tööle asumine ja äriühingu või füüsilisest isikust ettevõtja majandushuvides tasu saamata tööle asumine kuupäeva täpsusega, võlaõigusliku lepingu alusel tööle asumine lepingu jõustumise kuupäeva täpsusega ning avalikus teenistuses ametniku ametikohale asumine kuupäeva täpsusega;
 
 - 5) töötamise peatumine – tööd tegeva isiku viibimine lapsehoolduspuhkusel, aja- ja asendusteenistuses või poolte kokkuleppel antaval tasustamata puhkusel;
 
-- 6) töötamise lõpetamine – töölepingu ja vabatahtlikkuse alusel tööd tegeva isiku töö lõpetamine kuupäeva täpsusega, võlaõigusliku lepingu lõppemine kuupäeva täpsusega ja teenistusest vabastamine kuupäeva täpsusega ning tööd tegeva isiku maksukohustuse üleminek teise riiki kuupäeva täpsusega.
+- 6) töötamise lõpetamine – töölepingu alusel töötamise ja äriühingu või füüsilisest isikust ettevõtja majandushuvides tasu saamata töötamise lõpetamine kuupäeva täpsusega, võlaõigusliku lepingu alusel töötamise lõpetamine lepingu lõppemise kuupäeva täpsusega ja ametniku avalikust teenistusest vabastamine kuupäeva täpsusega ning tööd tegeva isiku maksukohustuse üleminek teise riiki kuupäeva täpsusega.
 
 (4) Töötamise registrisse kantakse andmed järgmiste töötamise liikide ja füüsiliste isikute kohta, kelle töötamisel tekib maksukohustus Eestis:
 
@@ -48,11 +48,11 @@
 
 - 14) osavalla- või linnaosavanem;
 
-- 15) avalik-õigusliku ameti kandja;
+- 15) [Kehtetu]
 
 - 16) pikaajalisse välislähetusse saadetud ametnikuga kaasas olev mittetöötav abikaasa, kellele makstakse abikaasatasu avaliku teenistuse seaduse § 46 alusel, või välisteenistujaga või pikaajalises lähetuses Eesti Vabariigi välisesinduses töötava haldusteenistujaga kaasas olev mittetöötav abikaasa, kellele makstakse abikaasatasu välisteenistuse seaduse § 67 alusel.
 
-(5) Töötamise registrisse kantakse andmed äriühingus ja füüsilisest isikust ettevõtja juures vabatahtlikkuse alusel töötavate isikute kohta.
+(5) Töötamise registrisse kantakse andmed äriühingus ja füüsilisest isikust ettevõtja juures ettevõtja majandushuvides töötavate tasu mittesaavate isikute kohta.
 
 (6) Töötamise registri kande õigsuse eest vastutab kande tegija.
 
