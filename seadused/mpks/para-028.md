@@ -4,14 +4,14 @@
 
 (2) Tuulekaeraga saastunud põllumajandustoote ja pinnase käitlemisel rakendatakse tuulekaera leviku vältimiseks järgmisi abinõusid:
 
-- 1) põllumajandustoote kasutamine toidu või söödana üksnes töödeldud kujul;
+- 1) tuulekaeraga saastunud põllumajandustoodet kasutatakse toidu või söödana üksnes selliselt töödeldud kujul, et tuulekaeraseeme ei ole enam idanemisvõimeline;
 
-- 2) teravilja või seemnete sorteerimis- ja puhastamisjäätmete põletamine või hävitamine seemnete idanemist välistaval muul viisil;
+- 2) teravilja või seemnete sorteerimis- ja puhastamisjäätmed põletatakse või hävitatakse muul viisil, mis välistab tuulekaeraseemnete idanemise;
 
-- 3) põllumajandustoote müügidokumentidel märke «Saastunud tuulekaeraga» kasutamine;
+- 3) põllumajandustoote müügidokumendil kasutatakse märget „Saastunud tuulekaeraga”;
 
-- 4) pinnase müügi- või üleandmisdokumendil märke «Võimalik tuulekaeraga saastumise oht» kasutamine;
+- 4) pinnase müügi- või üleandmisdokumendil kasutatakse märget „Võimalik tuulekaeraga saastumise oht”;
 
-- 5) muu abinõu.
+- 5) põllumajandustoodet veetakse koormakattega kaetult.
 
-(3) Valdkonna eest vastutav minister võib kehtestada tuulekaeraga saastunud põllumajandustoote ja pinnase käitlemisel tuulekaera leviku vältimiseks rakendatavad täpsemad abinõud ning nende abinõude rakendamise tingimused ja korra.
+(3) [Kehtetu]
