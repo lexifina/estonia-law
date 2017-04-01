@@ -1,6 +1,6 @@
 # § 14⁴. Kindlustushüvitise määramine ja maksmine koondamise korral
 
-(1) Töötukassa vaatab tööandja avalduse läbi ja teeb otsuse kindlustushüvitise määramiseks koondamise korral 14 kalendripäeva jooksul avalduse vastuvõtmise päevast arvates.
+(1) Töötukassa vaatab avalduse kindlustushüvitise taotlemiseks koondamise korral läbi ja teeb otsuse 14 kalendripäeva jooksul käesoleva seaduse §-s 14³ sätestatud nõuetele vastava avalduse ja dokumentide vastuvõtmise päevast arvates.
 
 (2) Töötukassa võib mõjuval põhjusel avalduse läbivaatamise tähtaega pikendada 14 kalendripäeva võrra. Tähtaja pikendamisest koos põhjendustega teatab töötukassa tööandjale ja töötajale või ametnikule viivitamata.
 
