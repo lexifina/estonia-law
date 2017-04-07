@@ -1,6 +1,6 @@
-# § 217. Mehaanilise või digitaalse sõidumeeriku või juhi kaardi kasutamise nõuete rikkumine
+# § 217. Analoog- või digitaalse sõidumeeriku või juhikaardi kasutamise nõuete rikkumine
 
-(1) Mootorsõidukile paigaldatud mehaanilise või digitaalse sõidumeeriku või juhi kaardi kasutamisele kehtestatud nõuete rikkumise eest –
+(1) Mootorsõidukile paigaldatud analoog- või digitaalse sõidumeeriku või juhikaardi kasutamisele kehtestatud nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

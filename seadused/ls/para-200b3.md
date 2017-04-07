@@ -2,7 +2,7 @@
 
 (1) Eestis on Euroopa Liidu liikmesriikide vahelise liiklusohutusega seotud liiklusnõuete rikkumisega seotud sõidukite riiklike registreerimisandmete vahetuse pädevaks asutuseks Maanteeamet.
 
-(2) Käesolevas paragrahvis sätestatud andmevahetust kohaldatakse teise Euroopa Liidu liikmesriigi, välja arvatud Suurbritannia ja Põhja-Iiri Ühendkuningriigi ning Taani sõidukiga toimepandud järgmiste liiklusohutusega seotud liiklusnõuete rikkumiste korral vastavalt õigusrikkumise toimumise Euroopa Liidu liikmesriigi õigusaktides sätestatule:
+(2) Käesolevas paragrahvis sätestatud andmevahetust kohaldatakse teise Euroopa Liidu liikmesriigi sõidukiga toimepandud järgmiste liiklusohutusega seotud liiklusnõuete rikkumiste korral vastavalt õigusrikkumise toimumise Euroopa Liidu liikmesriigi õigusaktides sätestatule:
 
 - 1) lubatud sõidukiiruse ületamine;
 

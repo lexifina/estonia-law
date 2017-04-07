@@ -8,9 +8,11 @@
 
 (4) Toote tüübikinnitusele vastavuse kontrollimise eest tasutakse riigilõivu 68 eurot.
 
-(5) Tehnilise teenistuse tüübikinnituseks vajalike tüübikatsetuste ja kontrollimiste teostajaks tunnustamise eest tasutakse riigilõivu 340 eurot.
+(5) Tehniliseks teenistuseks määramise eest tasutakse riigilõivu 340 eurot.
 
-(6) Tehnilise teenistuse hindamise või ümberhindamise eest tasutakse riigilõivu 68 eurot.
+(6) Sellise tehnilise teenistuse määramise eest, mille nõuetele vastavust on hinnanud akrediteerimisasutus, tasutakse riigilõivu 68 eurot.
+
+(6¹) Tehnilise teenistuse pädevuse ulatuse laiendamise eest tasutakse riigilõivu 68 eurot.
 
 (7) Tootja rahvusvahelise valmistaja koodi ehk WMI-koodi omistamise eest tasutakse riigilõivu 340 eurot.
 

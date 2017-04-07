@@ -1,19 +1,19 @@
 # § 135. Kaardi kehtetuks tunnistamine
 
-(1) Kaart tunnistatakse kehtetuks, kui:
+(1) Juhikaart, töökojakaart, ettevõttekaart ja kontrollikaart tunnistatakse kehtetuks, kui:
 
-- 1) kaardi taotlemisel on esitatud tegelikkusele mittevastavaid andmeid;
+- 1) kaardi taotlemisel on esitatud teadvalt valeandmeid, mis mõjutasid kaardi väljaandmist;
 
 - 2) kaart on võltsitud;
 
-- 3) juht kasutab juhi kaarti, mis ei ole tema oma;
+- 3) kaart on hävinud, kadunud, varastatud või defektne.
 
-- 4) kaart on kadunud, hävinud või varastatud;
+(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatule tunnistatakse juhikaart kehtetuks, kui seda kasutab isik, kellele see ei kuulu.
 
-- 5) kaardi omanik ei vasta enam käesoleva seaduse § 132 lõigetes 2–4 sätestatud nõuetele või
+(3) Lisaks käesoleva paragrahvi lõikes 1 nimetatule tunnistatakse töökojakaart kehtetuks, kui töökoda on jätnud sõidukist või sõidumeerikust kõrvaldamata selle tööd häirida võimaldava seadme või ettevõtja ei ole käesoleva seaduse § 139¹ lõikes 3 nimetatud ettekirjutust tähtaegselt täitnud.
 
-- 6) kaardi omanik on esitanud taotluse tunnistada kaart kehtetuks.
+(4) Isik on kohustatud käesoleva paragrahvi lõike 1 punktis 1 või 2 nimetatud juhul kaardi Maanteeametile tagastama viie tööpäeva jooksul kaardi kehtetuks tunnistamise otsuse kättetoimetamise kuupäevast arvates.
 
-(2) Omanikule uue kaardi väljastamisel kaotab kehtivuse varem väljaantud kaart, mis kuulub tagastamisele Maanteeametile.
+(5) Kui isik ei ole käesoleva paragrahvi lõikes 4 sätestatud aja jooksul tagastanud kehtetuks tunnistatud kaarti, teeb Maanteeamet isikule ettekirjutuse kaardi tagastamiseks, andes isikule kaardi tagastamiseks tähtaja, mis ei ole lühem kui viis tööpäeva ega pikem kui 14 päeva.
 
-(3) Lisaks käesoleva paragrahvi lõikes 1 nimetatule tunnistatakse töökoja kaart kehtetuks, kui töökoda on jätnud kõrvaldamata sõidukist või sõidumeerikust selle tööd häirida võimaldava seadme või ettevõtja on käesoleva seaduse § 139¹ lõikes 3 sätestatud ettekirjutuse tähtaegselt täitmata jätnud.
+(6) Ettekirjutuse täitmata jätmise korral võib Maanteeamet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

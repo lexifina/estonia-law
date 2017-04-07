@@ -69,3 +69,5 @@
 (18) A-kategooria mootorsõiduki juhtimisõigusega isik võib 2016. aasta 1. jaanuarini juhtida B1-kategooria autot.
 
 (19) Käesoleva seaduse § 74 lõikes 1¹ esitatud nõudeid ei rakendata tehnonõuetele vastavuse kontrollijana töötanud isikule, kui süüdimõistev kohtuotsus on jõustunud enne käesoleva seaduse jõustumist.
+
+(20) Nõukogu määruse (EMÜ) nr 3821/85 autovedudel kasutatavate sõidumeerikute kohta I lisa kohast mehaanilist sõidumeerikut või IB lisa kohast digitaalset sõidumeerikut võib autoveol kasutada, kui Euroopa Parlamendi ja nõukogu määrusest (EL) nr 165/2014 ei tulene teisiti.

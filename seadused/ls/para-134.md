@@ -1,13 +1,19 @@
 # § 134. Kaardi väljastamisest keeldumine
 
-Kaardi väljastamisest keeldutakse, kui:
+(1) Kaardi väljastamisest keeldutakse, kui kaardi saamiseks ei ole esitatud vajalikke dokumente või andmeid või on esitatud teadvalt valeandmeid, mis mõjutavad kaardi väljastamise otsustamist.
 
-- 1) taotleja ei vasta käesoleva seaduse §-s 132 sätestatud nõuetele;
+(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatule keeldutakse juhikaardi väljastamisest, kui taotleja:
 
-- 2) kaardi taotlemiseks on esitatud tegelikkusele mittevastavaid andmeid;
+- 1) ei vasta käesoleva seaduse § 132 lõikes 2 sätestatud nõuetele;
 
-- 3) juhi kaardi taotleja eelmine juhi kaart on tunnistatud vähem kui kuue kuu eest kehtetuks seoses käesoleva seaduse § 135 lõike 1 punktides 1, 2 ja 6 nimetatud nõuete rikkumisega;
+- 2) eelmine juhikaart on tunnistatud vähem kui ühe kuu eest kehtetuks käesoleva seaduse § 135 lõikes 2 nimetatud juhul;
 
-- 4) töökoja kaardi taotleja ei vasta käesoleva seaduse § 132 lõikes 4 nimetatud erialase pädevuse nõudele või teda on karistatud § 216 alusel sõidumeeriku paigaldamise nõuete tõsise rikkumise eest või
+- 3) eelmine juhikaart on tunnistatud vähem kui kuue kuu eest kehtetuks käesoleva seaduse § 135 lõike 1 punktis 1 või 2 nimetatud juhul.
 
-- 5) taotleja ei ole tasunud riigilõivu.
+(3) Lisaks käesoleva paragrahvi lõikes 1 nimetatule keeldutakse töökojakaardi väljastamisest, kui taotleja:
+
+- 1) ei vasta käesoleva seaduse § 131¹ lõikes 1 sätestatud nõuetele;
+
+- 2) taotleb töökojakaarti isikule, kellel on kehtiv juhikaart;
+
+- 3) on karistatud käesoleva seaduse § 216 alusel, arvestades karistusregistri seaduse §-s 24 nimetatud karistusandmete kustutamise tähtaegu.

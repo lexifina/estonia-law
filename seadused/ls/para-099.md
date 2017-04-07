@@ -22,7 +22,9 @@
 
 (4) Käesoleva paragrahvi lõigetes 1, 2 ja 3 nimetatud juhiluba kehtib vaid tingimusel, et isiku juhtimisõigust ei ole juhiloa väljastanud riigis peatatud, ära võetud või kehtetuks tunnistatud.
 
-(4¹) Käesoleva paragrahvi lõigetes 1, 2 ja 3 nimetatud juhiluba ei kehti, kui see on välja antud isikule, kes loa saamise ajal elas rahvastikuregistri andmetel Eestis.
+(4¹) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud juhiluba ei kehti, kui see on välja antud isikule, kes juhiloa saamise ajal elas alaliselt Eestis. Nimetatud juhiloa saab vahetada Eesti juhiloa vastu pärast juhtimisõiguse saamiseks nõutava liiklusteooria- ja sõidueksami edukat sooritamist.
+
+(4²) Maanteeamet võib käesoleva paragrahvi lõike 1 punktis 1 nimetatud juhiloa tunnustamisest keelduda, kui teise Euroopa majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni pädeva ametiasutuse poolt juhiloale kantud märgetest tulenevate andmete põhjal või selle ametiasutuse väljastatud muu vaieldamatu teabe põhjal on tõendatud, et juhiloa väljastamise ajal ei elanud isik alaliselt juhiloa väljastanud riigis.
 
 (5) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud riigis väljaantud juhiluba kehtib sellele märgitud kehtivusajani. Kui juhiloa kehtivusperiood on pikem kui 15 aastat, tuleb see välja vahetada Eesti juhiloa vastu hiljemalt 2033. aasta 18. jaanuariks. Alates 2033. aasta 19. jaanuarist tuleb lõike 1 punktis 1 nimetatud juhiluba, mille kehtivusperiood on pikem kui 15 aastat, välja vahetada Eesti juhiloa vastu kohe pärast elamisõiguse saamist või Eestisse elama asumist. Käesoleva paragrahvi lõike 1 punktis 1 nimetatud riigis välja antud juhiloa omaniku Eestisse alaliselt elama asumisel kohaldatakse tema suhtes juhtimisõiguse piiramist, peatamist, äravõtmist või tühistamist käsitlevaid liiklusseaduse sätteid ja vajaduse korral võib Maanteeamet juhiloa välja vahetada Eesti juhiloa vastu.
 
@@ -32,4 +34,4 @@
 
 (7) Eestiga vastastikuse juhilubade tunnustamise rahvusvahelise lepingu sõlminud välisriigi juhiloa vahetus toimub rahvusvahelises lepingus nimetatud tingimustel.
 
-(8) Käesoleva paragrahvi lõikes 1 nimetatud juhiluba vahetatakse Eesti juhiloa vastu juhul, kui isiku juhtimisõigus ei ole juhiloa väljastanud riigis või Eestis peatatud, ära võetud või kehtetuks tunnistatud. Kui juhiluba ei ole vahetatud viie aasta jooksul sellele märgitud kehtivusaja möödumisest, siis vahetatakse juhiluba Eesti juhiloa vastu pärast liiklusteooria- ja sõidueksami edukat sooritamist.
+(8) Käesoleva paragrahvi lõikes 1 nimetatud juhiluba vahetatakse Eesti juhiloa vastu, välja arvatud juhul, kui isiku juhtimisõigus on juhiloa väljastanud riigis või Eestis peatatud, ära võetud, kehtetuks tunnistatud või kui juhiluba käesoleva paragrahvi lõike 4¹ alusel ei kehti. Kui juhiluba ei ole vahetatud viie aasta jooksul sellele märgitud kehtivusaja möödumisest, siis vahetatakse juhiluba Eesti juhiloa vastu pärast juhtimisõiguse saamiseks nõutava liiklusteooria- ja sõidueksami edukat sooritamist.

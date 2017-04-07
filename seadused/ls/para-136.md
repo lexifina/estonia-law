@@ -1,8 +1,8 @@
 # § 136. Kaardi kasutamine
 
-(1) Vedude korraldamisel mootorsõidukiga, millel on digitaalne sõidumeerik, peab tööandja:
+(1) Vedude korraldamisel mootorsõidukiga, millel on digitaalne sõidumeerik, peab veoettevõtja:
 
-- 1) andma tööülesandeid juhile, kellel on juhi kaart;
+- 1) andma tööülesandeid juhile, kellel on juhikaart;
 
 - 2) regulaarselt kontrollima sõidumeeriku kasutamist juhi poolt ning sõidu- ja puhkeaja vastavust nõuetele.
 
@@ -14,11 +14,11 @@
 
 - 3) peab täitma juhi töö-, sõidu- ja puhkeaja nõudeid;
 
-- 4) peab võimaldama tööandjale ja järelevalvega seotud toiminguteks käesoleva seaduse § 139 lõikes 1 nimetatud ametiisikutele juurdepääsu digitaalse sõidumeeriku ja juhi kaardi andmetele;
+- 4) peab võimaldama veoettevõtjale ja järelevalvega seotud toiminguteks käesoleva seaduse § 139 lõikes 1 nimetatud ametiisikutele juurdepääsu digitaalse sõidumeeriku ja juhikaardi andmetele;
 
-- 5) peab esitama sõidumeeriku salvestuslehe, juhi kaardi või muud dokumendid nõukogu määruse (EMÜ) nr 3821/85 artiklis 15 sätestatud ulatuses ja tingimustel;
+- 5) [Kehtetu]
 
-- 6) peab kaardi vargusest või kaotusest kohe asjaolu ilmnemisel teavitama kaardi väljastajat.
+- 6) [Kehtetu]
 
 (3) Töökoda peab:
 
@@ -28,6 +28,6 @@
 
 - 3) tagama korrakaitseorgani ametiisikutele nende andmete kättesaadavuse;
 
-- 4) andma tööandjale tõendi, kui digitaalse sõidumeeriku parandamiseks vastuvõtmisel ilmneb, et salvestatud andmed on hävinud;
+- 4) andma veoettevõtjale tõendi, kui digitaalse sõidumeeriku parandamiseks vastuvõtmisel ilmneb, et salvestatud andmed on hävinud;
 
-- 5) kõrvaldama sõidukist või sõidumeerikust selle tööd häirida võimaldava seadme.
+- 5) kõrvaldama sõidukist või sõidumeerikust selle töö häirimiseks ettenähtud või tööd häirida võiva seadme ning selle hävitama.

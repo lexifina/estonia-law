@@ -2,9 +2,13 @@
 
 (1) Kaitseväe ja Kaitseliidu sõidukid, mis ei ole kantud liiklusregistrisse, peavad olema kehtestatud korras registreeritud Kaitseväe ja Kaitseliidu sõidukite registris, läbinud käesolevas paragrahvis kehtestatud nõuete kohaselt tehnonõuetele vastavuse kontrolli ning neil peavad olema riiklikud registreerimismärgid.
 
-(2) Kaitseväe ja Kaitseliidu sõidukite registrisse kantud sõidukitele, nende nõuetele vastavuse kontrollimisele, registreerimisele, tüübikinnitusele, ümberehitamisele ning omaniku ja vastutava kasutaja kohustustele kohaldatakse käesoleva seaduse §-des 72, 73, 76, 79 ning 84 sätestatut, kui käesolevas paragrahvis ei ole sätestatud teisiti.
+(2) Kaitseväe ja Kaitseliidu sõidukite registrisse kantud sõidukitele, nende tehnonõuetele, nõuetele vastavuse kontrollimisele, registreerimisele, ümberehitamisele ning omaniku ja vastutava kasutaja kohustustele kohaldatakse käesoleva peatüki §-des 72, 73, 76, 79 ning 84 sätestatut, kui käesolevas paragrahvis ei ole sätestatud teisiti.
 
 (3) Kaitseväe ja Kaitseliidu sõidukite registrisse kantud sõiduki tehnonõuetele vastavuse kontrolli korraldab ning selle nõuetekohase läbiviimise ja kvaliteedi üle teostab haldusjärelevalvet Kaitsevägi.
+
+(3¹) Kaitseväe ja Kaitseliidu sõidukite registrisse kantud sõiduki tehnonõuetele vastavuse ja mittevastavuse kohta teeb otsuse Kaitsevägi.
+
+(3²) Kaitseväe ja Kaitseliidu sõidukite registrisse kantud sõiduki tüübikinnitusele ei kohaldata §-des 78–78⁵ sätestatut.
 
 (4) Kaitseväe ja Kaitseliidu sõidukite registrisse kantud sõiduki tüübikinnituse tunnistamisel ja järelevalve teostamisel ning ümberehituse hindamisel on pädevaks asutuseks Kaitsevägi.
 

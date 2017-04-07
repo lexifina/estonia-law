@@ -10,6 +10,10 @@
 
 - 4) kontrollida mootorsõidukijuhi töö-, sõidu- ja puhkeajanõuete täitmist;
 
+- 4¹) suunata mootorsõiduk, mille sõidumeeriku salvestatud andmete kontrollimise käigus on leitud piisavalt tõendeid sõidumeeriku tööd häirida võiva seadme olemasolu kohta, erikatsetuse korraldamiseks käesoleva seaduse § 131¹ lõikes 1 nimetatud ettevõtja juurde;
+
+- 4²) eemaldada mootorsõidukilt sõidumeeriku paigaldustahvel, kui paigaldustahvlil olevad andmed ei vasta tegelikkusele, sõidumeerik või selle osad ei vasta nõuetele või on ilmne sõidumeeriku andmete manipuleerimine või rikkumine;
+
 - 5) vajaduse või ohu korral keelata liiklus või piirata seda;
 
 - 6) kasutada mootorsõidukit jäädvustavat liiklusjärelevalveseadet, mille salvestist on võimalik vajaduse korral kasutada ka mootorsõidukijuhi tuvastamisel. Salvestisi säilitatakse vähemalt üks kuu, kuid mitte kauem kui üks aasta, välja arvatud juhul, kui tegemist on tõendiga süüteomenetluses;

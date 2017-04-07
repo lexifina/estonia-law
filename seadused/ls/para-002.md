@@ -26,7 +26,7 @@ Käesoleva seaduse tähenduses:
 
 - 12) hädapeatamine on sõiduki seismajätmine või -jäämine, kui sõidu jätkamine on ohtlik või tehniliselt võimatu;
 
-- 13) jalakäija on jalgsi või ratastoolis liikleja. Jalakäijaks loetakse ka rula, rulluiske või -suuski, tõukeratast või -kelku või muid sellesarnaseid abivahendeid kasutav liikleja;
+- 13) jalakäija on jalgsi, ratastoolis või muu sarnase üksnes piiratud liikumisvõimega isikule kasutamiseks ettenähtud sõidukiga liikleja. Jalakäijaks loetakse ka rula, rulluiske või -suuski, tõukeratast või -kelku või muid sellesarnaseid abivahendeid kasutav liikleja;
 
 - 14) jalgratas on vähemalt kaherattaline sõiduk, mis liigub sellega sõitva inimese või inimeste lihasjõul pedaalide või käsiväntade-hoobade abil. Jalgratas võib olla varustatud ka elektrimootoriga, mille maksimaalne püsi-nimivõimsus ei ületa 0,25 kilovatti. Jalgrattaks ei loeta ratastooli, mis on ette nähtud liikumiseks puudega isikule;
 
@@ -86,7 +86,7 @@ Käesoleva seaduse tähenduses:
 
 - 39) mootorratas on külghaagisega või külghaagiseta kaherattaline mootorsõiduk, mille sisepõlemismootori töömaht on üle 50 kuupsentimeetri või valmistajakiirus ületab 45 kilomeetrit tunnis. Mootorrattaks loetakse ka eelnimetatud tingimustele vastavat sümmeetrilise rataste asetusega kolmerattalist mootorsõidukit;
 
-- 40) mootorsõiduk on mootori jõul liikuv sõiduk. Mootorsõidukiks ei loeta mootoriga jalgratast, pisimopeedi, maastikusõidukit, trammi ega sõidukit, mille valmistajakiirus on alla kuue kilomeetri tunnis;
+- 40) mootorsõiduk on mootori jõul liikuv sõiduk, välja arvatud üksnes piiratud liikumisvõimega isikule kasutamiseks ettenähtud mootoriga sõiduk, elektrimootoriga jalgratas, tasakaaluliikur, pisimopeed, maastikusõiduk, tramm ja sõiduk, mille valmistajakiirus ei ületa kuut kilomeetrit tunnis;
 
 - 41) mootorsõiduki juhtimine on isiku igasugune tegevus mootorsõiduki juhi kohal, kui mootorsõiduk liigub. Mootorsõiduki juhtimiseks loetakse ka isiku tegevust, kui ta ei viibi juhi kohal, kuid mõjutab juhtimisseadiste (juhtrauad, rooliratas või muu selline) abil mootorsõiduki liikumissuunda või kiirust;
 
@@ -156,7 +156,7 @@ Käesoleva seaduse tähenduses:
 
 - 74) sõidukite kolonn on kaks või enam üksteise järel organiseeritult liikuvat sõidukit;
 
-- 75) sõidumeerik on autojuhi sõidu- ja puhkeaega registreeriv seade;
+- 75) [Kehtetu]
 
 - 76) sõidurada on sõidutee pikiriba, mis võib olla tähistatud asjakohaste liiklusmärkide või teekattemärgistega ja mille laius on küllaldane autode liiklemiseks ühes reas. Kaherattaline mootorratas ja mopeed võivad sõidurajal liikuda kahes reas;
 
@@ -186,7 +186,7 @@ Käesoleva seaduse tähenduses:
 
 - 89) täismass on valmistaja määratud juhi, sõitjate ja veosega täisvarustuses sõiduki suurim mass;
 
-- 90) tühimass on valmistaja määratud sõitjate ja veoseta, kuid juhiga täisvarustuses sõiduki mass. Mopeedidel ja mootorratastel ei arvestata tühimassi hulka juhi ja kütuse massi. Haagistel ei arvestata tühimassi hulka juhi massi;
+- 90) tühimass on valmistaja määratud täisvarustuses sõiduki mass;
 
 - 91) vahetatav pukseeritav seadeldis on põllu- või metsamajanduses kasutatav mehhanism, mille peamine otstarve on täiendada või muuta traktori funktsioone ja mis on konstrueeritud traktori haakes vedamiseks;
 
