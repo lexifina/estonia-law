@@ -23,3 +23,5 @@
 (11) Käesoleva seaduse § 101 lõige 8 jõustub 2013. aasta 19. jaanuaril.
 
 (12) Käesoleva seaduse § 131 lõikes 2¹ sätestatu jõustub 2020. aasta 1. jaanuaril.
+
+(13) Käesoleva seaduse § 133 lõige 2 jõustub 2018. aasta 1. jaanuaril.

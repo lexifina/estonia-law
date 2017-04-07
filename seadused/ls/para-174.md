@@ -24,6 +24,6 @@
 
 (5) Väikelaevajuhi ja jetijuhi tunnistuste andmebaasis peetakse arvestust juhtimisõiguse andmise, peatamise, äravõtmise, kehtetuks tunnistamise ja taastamise, samuti Eestis väljaantud juhtimisõigust tõendavate dokumentide üle.
 
-(6) Digitaalse sõidumeeriku kaartide andmebaasis peetakse arvestust juhi kaartide ja töökoja kaartide andmise, peatamise, äravõtmise, kehtetuks tunnistamise ja taastamise, samuti riiklikku järelevalvet teostava ametiisiku ja tööandja kaartide andmise ning kehtetuks tunnistamise üle.
+(6) Digitaalse sõidumeeriku kaartide andmebaasis peetakse arvestust juhikaartide ja töökojakaartide andmise, peatamise, äravõtmise, kehtetuks tunnistamise ja taastamise, samuti kontrollikaartide ja ettevõttekaartide andmise ning kehtetuks tunnistamise üle.
 
 (7) Juhtide ametikoolituse andmebaasis peetakse arvestust autoveoseaduse kohase juhtide ametikoolituse üle.

@@ -10,6 +10,10 @@
 
 - 4) mootorsõiduk või selle haagis on hävimise tõttu või nõuetekohase lammutustõendi alusel registrist kustutatud.
 
+(1¹) Maanteeamet võib keelduda sellise mootorsõiduki või selle haagise registreerimisest, mis vastab kehtivatele nõuetele, kuid millega siiski kaasneb oluline oht inimese elule, tervisele, keskkonnale või varale ning mille suhtes on Euroopa Liidu liikmesriigi turujärelevalveasutus või tüübikinnitusasutus rakendanud turujärelevalve meetmeid või tüübikinnitusele vastavuse järelevalvemeetmeid.
+
+(1²) Käesoleva paragrahvi lõikes 1¹ nimetatud juhul võib auto ja selle haagise registreerimisest keelduda kuni kuueks kuuks ning mopeedi, mootorratta ning traktori ja selle haagise registreerimisest, kuni valmistaja on täitnud kõik asjakohased tingimused.
+
 (2) Registriandmete muutmine on liiklusregistrisse kantud mootorsõiduki ja selle haagise ning nendega seotud isikute andmete muutmine, lisamine või ärajätmine.
 
 (3) Registriandmete muutmiseks peab mootorsõiduki ja selle haagise omanik või tema esindaja või muu õigustatud isik esitama Maanteeametile nõuetekohase taotluse viie tööpäeva jooksul andmete muutumisest arvates.

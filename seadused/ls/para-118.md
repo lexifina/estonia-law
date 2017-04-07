@@ -10,9 +10,9 @@
 
 - 4) vastama mootorsõidukijuhi õpetaja kvalifikatsiooninõuetele;
 
-- 5) ei tohi olla kehtivaid karistusi mootorsõiduki joobeseisundis või alkoholi piirmäära ületavas seisundis juhtimise eest ega liiklusnõuete sellise rikkumise eest, mille eest käesolev seadus näeb ette mootorsõiduki juhtimisõiguse äravõtmise või mille eest juhtimisõigus on ära võetud, arvestades karistusregistri seaduse §-s 25 nimetatud karistusandmete kustutamise tähtaegu;
+- 5) ei tohi olla kehtivaid karistusi mootorsõiduki joobeseisundis või alkoholi piirmäära ületavas seisundis juhtimise eest ega liiklusnõuete sellise rikkumise eest, mille eest käesolev seadus näeb ette mootorsõiduki juhtimisõiguse äravõtmise või mille eest juhtimisõigus on ära võetud, arvestades karistusregistri seaduse §-s 24 nimetatud karistusandmete kustutamise tähtaegu;
 
-- 6) ei tohi olla karistatud tahtlikult sooritatud kuriteo eest, arvestades karistusregistri seaduse §-s 25 nimetatud karistusandmete kustutamise tähtaegu.
+- 6) ei tohi olla karistatud tahtlikult sooritatud kuriteo eest, arvestades karistusregistri seaduse §-s 24 nimetatud karistusandmete kustutamise tähtaegu.
 
 (2) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud juhtimisõiguse omamise aja hulka arvestatakse esmase juhiloa omamise aeg. Mootorsõidukijuhi õpetaja tunnistust ei anta esmase juhiloa omajale.
 

@@ -1,6 +1,6 @@
 # § 50. Turujärelevalves osalevate asutuste pädevus
 
-(1) Toodetele õigusaktidega kehtestatud nõuete täitmise üle teevad riiklikku järelevalvet turujärelevalveasutused. Turujärelevalveasutused käesoleva seaduse tähenduses on Tarbijakaitseamet, Terviseamet, Veeteede Amet, Tehnilise Järelevalve Amet, Põllumajandusamet, Keskkonnainspektsioon ja Tööinspektsioon.
+(1) Toodetele õigusaktidega kehtestatud nõuete täitmise üle teevad riiklikku järelevalvet turujärelevalveasutused. Turujärelevalveasutused käesoleva seaduse tähenduses on Tarbijakaitseamet, Terviseamet, Veeteede Amet, Tehnilise Järelevalve Amet, Põllumajandusamet, Keskkonnainspektsioon, Tööinspektsioon ja Maanteeamet.
 
 (2) Tarbijakaitseamet teeb riiklikku järelevalvet tarbijale mõeldud toodetele kehtestatud nõuete täitmise üle.
 
@@ -41,5 +41,7 @@
 (7) Keskkonnainspektsioon teeb riiklikku järelevalvet probleemtoodetele ning muudele keskkonda ohustada võivatele toodetele kehtestatud nõuete täitmise üle.
 
 (8) Tööinspektsioon teeb riiklikku järelevalvet töökeskkonnas kasutatavatele isikukaitsevahenditele kehtestatud nõuete täitmise üle.
+
+(8¹) Maanteeamet teeb riiklikku järelevalvet sõidukile ning selle osale, süsteemile, varustusele või eraldi seadmestikule kehtestatud nõuete täitmise üle, välja arvatud sõidukile ning selle osale, süsteemile, varustusele või eraldi seadmestikule, mis on konstrueeritud ja valmistatud kasutamiseks relvajõududes.
 
 (9) Maksu- ja Tolliamet kontrollib imporditavate toodete ohutust ja nõuetele vastavust, tehes selleks koostööd asjaomase turujärelevalveasutusega.

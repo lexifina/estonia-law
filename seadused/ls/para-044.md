@@ -4,7 +4,7 @@
 
 - 1) teehoiuülesandeid ja teel möödapääsmatuid tööülesandeid täitval sõidukil (edaspidi hooldussõiduk);
 
-- 2) sõidukil, mida kasutatakse autoveoseaduse kohaselt.
+- 2) käesoleva seaduse § 34¹ lõike 7 alusel kehtestatud õigusakti kohaselt eriveol kasutataval sõidukil.
 
 (2) Kui on oht, et teised liiklejad sõidukit piisavalt aegsasti ei märka või kui sõiduk kujutab ohtu või takistab teisi liiklejaid, võib kollane vilkur olla paigaldatud ning sisse lülitatud teel liiklevale või teel töid teostavale sõidukile järgmiste toimingute ja olukordade puhul:
 

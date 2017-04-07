@@ -1,6 +1,6 @@
-# § 217¹. Mehaanilise sõidumeeriku salvestuslehtede või digitaalses sõidumeerikus salvestatud andmete või juhi kaardi lugemise võimalusele või andmete säilitamisele kehtestatud nõuete rikkumine
+# § 217¹. Analoogsõidumeeriku salvestuslehtede või digitaalses sõidumeerikus salvestatud andmete või juhikaardi lugemise võimalusele või andmete säilitamisele kehtestatud nõuete rikkumine
 
-(1) Mootorsõidukile paigaldatud mehaanilise sõidumeeriku salvestuslehtede või digitaalses sõidumeerikus salvestatud andmete või juhi kaardi lugemise võimalusele või andmete säilitamisele kehtestatud nõuete rikkumise eest –
+(1) Mootorsõidukile paigaldatud analoogsõidumeeriku salvestuslehtede või digitaalses sõidumeerikus salvestatud andmete või juhikaardi lugemise võimalusele või andmete säilitamisele kehtestatud nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

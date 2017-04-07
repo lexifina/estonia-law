@@ -6,6 +6,8 @@
 
 - 2) ees valge ja taga punane ning vähemalt ühe ratta mõlemal küljel kollane või valge helkur.
 
+(1¹) Lisaks käesoleva paragrahvi lõikes 1 sätestatule peab elektrimootoriga jalgratas ja pisimopeed vastama ka Euroopa Parlamendi ja nõukogu määruses (EL) nr 168/2013 sätestatud nõuetele.
+
 (2) Tasakaaluliikuril peab olema:
 
 - 1) signaalkell;

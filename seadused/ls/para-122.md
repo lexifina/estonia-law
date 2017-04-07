@@ -8,9 +8,9 @@
 
 - 3) omama kehtivat eksamineeritava kategooria mootorsõiduki juhtimisõigust vähemalt viis aastat koos B-kategooria juhiloaga või omama eksamineeritava kategooria mootorsõiduki juhtimisõigust ja olema töötanud B-kategooria autojuhi eksamineerijana vähemalt kolm aastat;
 
-- 4) ei tohi olla kehtivaid karistusi mootorsõiduki joobeseisundis või alkoholi piirmäära ületavas seisundis juhtimise eest ega liiklusnõuete sellise rikkumise eest, mille eest käesolev seadus näeb ette mootorsõiduki juhtimisõiguse äravõtmise või mille eest juhtimisõigus on ära võetud, arvestades karistusregistri seaduse §-s 25 nimetatud karistusandmete kustutamise tähtaegu;
+- 4) ei tohi olla kehtivaid karistusi mootorsõiduki joobeseisundis või alkoholi piirmäära ületavas seisundis juhtimise eest ega liiklusnõuete sellise rikkumise eest, mille eest käesolev seadus näeb ette mootorsõiduki juhtimisõiguse äravõtmise või mille eest juhtimisõigus on ära võetud, arvestades karistusregistri seaduse §-s 24 nimetatud karistusandmete kustutamise tähtaegu;
 
-- 5) ei tohi olla karistatud tahtlikult sooritatud kuriteo eest, arvestades karistusregistri seaduse §-s 25 nimetatud karistusandmete kustutamise tähtaegu;
+- 5) ei tohi olla karistatud tahtlikult sooritatud kuriteo eest, arvestades karistusregistri seaduse §-s 24 nimetatud karistusandmete kustutamise tähtaegu;
 
 - 6) olema läbinud Maanteeameti poolt korraldatava eksamineerijakoolituse;
 
@@ -24,7 +24,7 @@
 
 - 1) tunnistus on saadud pettuse või muu sellise teel;
 
-- 2) eksamineerijat on karistatud käesoleva paragrahvi lõike 1 punktides 4 ja 5 nimetatud rikkumiste eest, arvestades karistusregistri seaduse §-s 25 nimetatud karistusandmete kustutamise tähtaegu;
+- 2) eksamineerijat on karistatud käesoleva paragrahvi lõike 1 punktides 4 ja 5 nimetatud rikkumiste eest, arvestades karistusregistri seaduse §-s 24 nimetatud karistusandmete kustutamise tähtaegu;
 
 - 3) tunnistuse taotlemisel on esitatud tegelikkusele mittevastavaid andmeid;
 

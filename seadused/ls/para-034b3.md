@@ -1,4 +1,4 @@
-# § 34³. Eriloa kehtivuse peatamine, kehtetuks tunnistamine ja eriloa andmisest keeldumine
+# § 34³. Eriloa kehtetuks tunnistamine ja eriloa andmisest keeldumine
 
 (1) Eriloa andja keeldub eriloa andmisest, kui:
 

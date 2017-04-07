@@ -30,9 +30,9 @@
 
 (12) Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 561/2006 sätestatud nõudeid ei rakendata juhtide suhtes riigisisesel maanteeveol, kui:
 
-- 1) sõidukit kasutavad põllumajandus-, aiandus-, metsandus- või kalandusettevõtjad oma veoste veol kuni 50 kilomeetri raadiuses kohast, kus sõiduk tavaliselt paikneb, kaasa arvatud linnad, mis jäävad sellesse piirkonda;
+- 1) sõidukit kasutavad põllumajandus-, aiandus-, metsandus- või kalandusettevõtjad kaubaveoks oma äritegevuse raames kuni 50 kilomeetri raadiuses ettevõtte asukohast;
 
-- 2) sõidukit kasutatakse loomsete jäätmete või korjuste veol;
+- 2) sõidukit kasutatakse inimtoiduks mittemõeldud loomsete jäätmete või korjuste veol;
 
 - 3) sõidukit kasutatakse loomade veol põllumajandustootjalt samas maakonnas asuvale turule ja vastupidi või turult kuni 50 kilomeetri kaugusel asuvasse tapamajja;
 
@@ -48,12 +48,12 @@
 
 - 9) erisõiduk veab tsirkuse või lõbustuspargi varustust;
 
-- 10) sõidukit kasutatakse lautadest piima kogumiseks ning lautadesse piimamahutite tagastamiseks või söödaks mõeldud piimatoodete kohaletoimetamiseks;
+- 10) sõidukit kasutatakse lautadest piima kogumiseks, lautadesse piimamahutite tagastamiseks või söödaks mõeldud piimatoodete kohaletoimetamiseks;
 
 - 11) 10 kuni 17 istekohaga bussi omanik või vastutav kasutaja on rahvastikuregistri andmetel nelja või enama lapse vanem, sellekohane märge on sõiduki registreerimistunnistusel ja bussi kasutatakse mitteäriliseks sõitjateveoks.
 
 (13) Sõitjate liiniveol, mille liini pikkus selle alg- ja lõpp-punkti vahel on kuni 50 kilomeetrit, ei tohi juhi ööpäevane sõiduaeg ületada üheksat tundi ja ööpäevane katkematu puhkeperiood olla lühem kui üheksa tundi.
 
-(14) Käesoleva paragrahvi lõikes 12 nimetatud juhtudel peab tööandja juhti teavitama veo laadist, kusjuures ei tohi halveneda juhi töötingimused ega väheneda liiklusohutus.
+(14) Käesoleva paragrahvi lõikes 12 nimetatud juhtudel peab veoettevõtja juhti teavitama veo laadist, kusjuures ei tohi halveneda juhi töötingimused ega väheneda liiklusohutus.
 
 (15) Käesoleva paragrahviga määratlemata juhtudel kohaldatakse juhi töö- ja puhkeajale töölepingu seaduse 3. peatüki 3. jaos sätestatut.

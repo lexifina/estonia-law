@@ -1,21 +1,23 @@
-# § 132. Digitaalse sõidumeeriku kaardi taotlemine
+# § 132. Sõidumeeriku kaardi taotlemine, valmistamine ja väljastamine
 
-(1) Digitaalse sõidumeerikuga mootorsõiduki juhil, juhi tööandjal, riiklikku järelevalvet teostaval ametiisikul ja sõidumeeriku paigaldamise, remontimise või kontrollimisega tegeleval ettevõtjal peab olema asjakohane digitaalse sõidumeeriku kaart (edaspidi ka kaart), mis võimaldab kaardi kasutajat kindlaks teha, andmeid salvestada ja säilitada.
+(1) Digitaalse sõidumeerikuga mootorsõiduki juhil, digitaalse sõidumeerikuga mootorsõidukit kasutaval veoettevõtjal, riiklikku järelevalvet teostaval ametiisikul ja digitaalse sõidumeeriku paigaldamise, remontimise või kontrollimisega tegeleval ettevõtjal (edaspidi töökoda) peab olema Euroopa Parlamendi ja nõukogu määruse (EL) nr 165/2014 artikli 2 punkti f, i, j või k kohane juhikaart, ettevõttekaart, töökojakaart või kontrollikaart (edaspidi koos ka kaart), mis võimaldab sõltuvalt kaardi otstarbest selle kasutajat kindlaks teha ning andmeid salvestada ja säilitada.
 
-(2) Juhi kaarti võib taotleda Eestis töötamise õigust omav füüsiline isik, kui:
+(2) Digitaalse sõidumeerikuga mootorsõiduki juhikaarti võib taotleda Euroopa Parlamendi ja nõukogu määruse (EL) nr 165/2014 artikli 26 lõike 2 kohaselt alalist elukohta omav isik, kui:
 
-- 1) tal on kehtiv juhiluba selle kategooria mootorsõiduki juhtimiseks, millel on sõidumeeriku kasutamine kohustuslik;
+- 1) talle on väljastatud kehtiv juhiluba selle kategooria mootorsõiduki juhtimiseks, millel on sõidumeeriku kasutamine kohustuslik;
 
-- 2) talle ei ole varem välja antud kehtivat juhi kaarti ega digitaalse sõidumeeriku paigaldajana tegutsemiseks vajalikku töökoja kaarti.
+- 2) talle ei ole varem väljastatud kehtivat juhikaarti ega digitaalse sõidumeeriku paigaldajana tegutsemiseks vajalikku töökojakaarti.
 
-(3) Tööandja kaarti võib taotleda ettevõtja, kes kasutab või kavatseb kasutama hakata mootorsõidukit, millel on digitaalne sõidumeerik.
+(3) Ettevõttekaarti võib oma nimele taotleda veoettevõtja, kes kasutab või kavatseb kasutama hakata mootorsõidukit, millel on digitaalne sõidumeerik.
 
-(4) Töökoja kaarti võib taotleda ettevõtja, kes vastab käesoleva seaduse § 131¹ lõikes 1 nimetatud nõuetele.
+(4) Töökojakaarti võib taotleda ettevõtja, kes vastab käesoleva seaduse § 131¹ lõikes 1 sätestatud nõuetele.
 
-(5) Riiklikku järelevalvet teostava ametiisiku kaarti võib taotleda käesoleva seaduse §-s 139 nimetatud korrakaitseorgan.
+(4¹) Töökojakaarti saab taotleda ettevõtjaga töölepingu alusel või muu võlaõigusliku lepingu alusel töösuhtes oleva füüsilise isiku nimele. Ettevõtja ei saa taotleda töökojakaarti isikule, kellel on kehtiv juhikaart.
 
-(6) Kaartide valmistamist korraldab, kaardi taotleja vastavust nõuetele hindab, kaarte väljastab ja tunnistab kehtetuks Maanteeamet.
+(5) Riiklikku järelevalvet teostava ametiisiku kontrollikaarti võib taotleda käesoleva seaduse §-des 139 ja 139¹ nimetatud korrakaitseorgan. Kontrollikaart väljastatakse korrakaitseorgani nimele.
 
-(7) Digitaalse sõidumeerikuga mootorsõiduki juhi kaardi, tööandja, töökoja ja riiklikku järelevalvet teostava ametiisiku kaardi taotlemise, andmise ja kasutamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(6) Kaardi valmistamist korraldab, kaardi taotleja nõuetele vastavust hindab ning kaardi väljastab ja tunnistab kehtetuks Maanteeamet.
 
-(8) Kaardi väljastamise eest tuleb tasuda riigilõivu.
+(7) Digitaalse sõidumeerikuga mootorsõiduki juhikaardi, ettevõttekaardi, töökojakaardi ja kontrollikaardi taotlemise ja väljastamise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(8) Kaardi väljastamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.

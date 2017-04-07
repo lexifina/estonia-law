@@ -6,7 +6,7 @@
 
 (3) Riikliku järelevalve teostamiseks vajalikud dokumendid peab mootorsõidukijuht andma liiklusjärelevalve teostajale juhikohalt lahkumata, autost läbi avatud küljeakna. Juht ja sõitja peavad jääma oma kohale ja võivad sõidukist lahkuda ainult liiklusjärelevalve teostaja loal või korraldusel.
 
-(4) Kui sõidukil on kohustuslik sõidumeerik ja kiiruspiirik, peab juht võimaldama teostada riiklikku järelevalvet nimetatud seadmete olemasolu, töökorras oleku, paigaldusplaatide, plommide ning sõidumeeriku salvestuslehtede või salvestusandmete alusel sõidu- ja puhkeaja nõuetest kinnipidamise üle. Digitaalse sõidumeeriku korral peab juht võimaldama liiklusjärelevalve teostajal kasutada liiklusjärelevalve teostaja kaarti.
+(4) Kui sõidukil on kohustuslik sõidumeerik ja kiiruspiirik, peab juht võimaldama teostada riiklikku järelevalvet nimetatud seadmete olemasolu, töökorras oleku, paigaldusplaatide, plommide ning sõidumeeriku salvestuslehtede või salvestusandmete alusel sõidu- ja puhkeaja nõuetest kinnipidamise üle. Digitaalse sõidumeeriku korral peab juht võimaldama liiklusjärelevalve teostajal kasutada kontrollikaarti.
 
 (5) Juht peab võimaldama kontrollida sõiduki vastavust tehnonõuetele ja varustusele.
 

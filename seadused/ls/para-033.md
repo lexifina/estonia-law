@@ -20,6 +20,8 @@
 
 - 8) enne paigalt liikuma hakkamist, manöövri või sõiduki seismajäämise alustamist veenduma, et see on ohutu ega takista või ohusta teisi liiklejaid ning teel töötajaid;
 
+- 8¹) veenduma, et sõidukile paigaldatud lisaseadmed ei ohusta inimesi, ei riku keskkonda, ei põhjusta varalist kahju ega takista liiklust, ning võtma meetmeid lisaseadmetest lähtuva ohu kõrvaldamiseks;
+
 - 9) kui sõiduki suhtes on kohustuslik sõlmida vastutuskindlustusleping, enne sõidu alustamist veenduma sõiduki suhtes sõlmitud kohustusliku vastutuskindlustuslepingu kehtivuses (edaspidi liikluskindlustuse leping) ja selle alusel väljastatud poliisi olemasolus;
 
 - 10) juhtrauaga mootorratta ja mopeedi juhtimisel hoidma juhtrauast kinni kahe käega, välja arvatud käega hoiatusmärguandmise ajal, kandma peas kinnirihmatud motokiivrit ja mitte sõidutama sõitjat, kes pole viimast nõuet täitnud;

@@ -1,5 +1,5 @@
-# § 217². Teise isiku juhi kaardi kasutamine
+# § 217². Teise isiku juhikaardi kasutamine
 
-Teise isiku juhi kaardi kasutamise eest –
+Teise isiku juhikaardi kasutamise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.

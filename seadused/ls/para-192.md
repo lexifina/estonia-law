@@ -4,7 +4,7 @@
 
 - 1) äriühing peab olema usaldusväärne;
 
-- 2) äriühingu juhatuse või nõukogu liikmeid ei ole karistatud kuriteo eest, arvestades karistusregistri seaduse §-s 25 nimetatud karistusandmete kustutamise tähtaegu;
+- 2) äriühingu juhatuse või nõukogu liikmeid ei ole karistatud kuriteo eest, arvestades karistusregistri seaduse §-s 24 nimetatud karistusandmete kustutamise tähtaegu;
 
 - 3) äriühing ei ole oluliselt rikkunud temaga sõlmitud sõidukite tehnonõuetele vastavuse kontrollimiseks sõlmitud halduslepinguid ja teda ei ole kuulutatud pankrotis olevaks või tema suhtes ei ole algatatud likvideerimismenetlust ja puuduvad muud asjaolud, mis võiksid põhjustada tema püsiva maksejõuetuse või tegevuse lõpetamise;
 
