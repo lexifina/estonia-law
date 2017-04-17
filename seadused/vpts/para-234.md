@@ -2,7 +2,7 @@
 
 (1) Inspektsioonil on õigus teha ettekirjutusi:
 
-- 1) kui järelevalve tulemusel on avastatud seaduste ja nende alusel kehtestatud õigusaktide rikkumisi;
+- 1) kui järelevalve tulemusel on avastatud õigusakti rikkumine;
 
 - 2) õiguserikkumiste ärahoidmiseks või kui väärtpaberituru kutselise osalise poolt võetud riskid on oluliselt suurenenud või kui esineb muid tema tegevust, investorite või väärtpaberituru kui terviku huve või usaldusväärsust ohustavaid või ohustada võivaid asjaolusid;
 

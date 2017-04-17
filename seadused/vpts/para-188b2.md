@@ -1,3 +1,3 @@
 # § 188². Turukuritarvitus
 
-Turukuritarvitus käesoleva seaduse tähenduses on siseteabe väärkasutamine ja turumanipulatsiooni sooritamine.
+Turukuritarvitusena käesoleva seaduse tähenduses käsitatakse turukuritarvituse määruse artiklites 14 ja 15 nimetatud tegevusi.

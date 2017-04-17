@@ -14,6 +14,26 @@
 
 - 3) järelevalvetegevuses kasutatavad meetodid ja üldkriteeriumid vastavalt Euroopa Pangandusjärelevalve Komitee juhistele.
 
+(3¹) Inspektsioon avalikustab oma veebilehel kergesti leitaval eraldi jaotisel käesoleva seaduse § 50² lõikes 1 nimetatud teavituse vastuvõtmise kohta vähemalt järgmise teabe:
+
+- 1) käesoleva seaduse § 50² lõikes 2 nimetatud teave;
+
+- 2) selgitus, et teavituse võib esitada kirjalikus ja püsivat kirjalikku taasesitamist võimaldavas vormis, telefoni teel ning kohtumisel Inspektsiooni määratud töötajaga;
+
+- 3) kinnitus, et teavitajal on õigus jääda anonüümseks;
+
+- 4) viide teabesalvestusfunktsiooniga telefonile, kui see on kindlaks määratud;
+
+- 5) viide käesoleva seaduse § 50³ lõigetes 1–3 sätestatud konfidentsiaalsuse tagamise meetmetele;
+
+- 6) viide käesoleva seaduse § 50³ lõikes 4 sätestatud kaitsele seoses rikkumisest teavitamise tulemusel aset leidnud tagakiusamise, diskrimineerimise või muu ebaõiglase kohtlemisega;
+
+- 7) viited Inspektsiooni ja teiste isikute koostööle käesoleva lõike punktis 6 nimetatud juhtudel;
+
+- 8) viide käesoleva seaduse § 50³ lõigetes 5 ja 6 sätestatule;
+
+- 9) teavituste vastuvõtmise ja töötlemise statistika isikustamata kujul.
+
 (4) Inspektsioon avalikustab oma veeblilehel valdkonna eest vastutava ministri kehtestatud korras ja ulatuses andmed:
 
 - 1) Eesti finantsjärelevalve subjektide, nende välisriigis asuvate filiaalide, tütarettevõtjate, esinduste ning nende poolt välisriigis piiriüleste teenuste osutamise kohta;
