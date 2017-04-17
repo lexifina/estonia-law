@@ -84,7 +84,7 @@
 
     - 2. jaotis Teave väärtpaberiomanikele
 
-- 21. peatükk TURUKURITARVITUSE KEELAMINE JA INVESTEERIMISSOOVITUS
+- 21. peatükk TURUKURITARVITUSE KEELAMINE
 
   - 1. jagu Üldsätted
 
@@ -95,6 +95,8 @@
   - 4. jagu Investeerimissoovitusele esitatavad nõuded
 
   - 5. jagu Andmete esitamise kohustus
+
+  - 6. jagu Rikkumisest teavitamine
 
 - 22. peatükk VAHEKOHUS
 

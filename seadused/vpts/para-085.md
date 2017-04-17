@@ -26,8 +26,8 @@
 
 - 12) tagama oma tegevuseks vajalike finantsvahendite pideva olemasolu;
 
-- 13) rakendama tõhusaid organisatsioonilisi ning haldusmeetmeid huvide konflikti ärahoidmiseks seoses investeerimissoovituste, sealhulgas investeerimisanalüüside koostamise ja levitamisega ning avalikustama need oma veebilehel;
+- 13) [Kehtetu]
 
-- 14) avaldama igas kvartalis oma veebilehel antud väärtpaberite omandamise, võõrandamise ja hoidmise soovituste ning muude seda laadi investeerimissoovituste eraldi osakaalu kõikides samal perioodil antud investeerimissoovitustes ning selliste emitentide osakaalu igas eeltoodud investeerimissoovituse kategoorias, kellele investeerimisühing on viimase 12 kuu jooksul olulisel määral osutanud käesoleva seaduse § 43 lõike 1 punktides 6 ja 7 ning § 44 punktides 3–6 nimetatud investeerimis- või investeerimiskõrvalteenust (edaspidi investeerimispangandusteenus).
+- 14) [Kehtetu]
 
 (2) Kui investeerimisühing annab investeerimisnõustamise raames soovitusi investeerimisriskiga elukindlustuslepingu, investeerimishoiuse või vabatahtliku pensionifondi osakute kohta või kui ta tegutseb investeerimisriskiga elukindlustuslepingu, investeerimishoiuse või vabatahtliku pensionifondi osakute pakkumisel kindlustusvahendajana või krediidiasutuse, fondivalitseja või kontohalduri nimel, on ta kohustatud esitama vajaliku teabe ning hindama selle lepingu, hoiuse või nende osakute sobivust kliendile ja potentsiaalsele kliendile vastavalt kindlustustegevuse seaduses, krediidiasutuste seaduses või kogumispensionide seaduses sätestatule.

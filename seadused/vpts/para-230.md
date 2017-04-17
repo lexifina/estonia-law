@@ -6,7 +6,13 @@
 
 - 2) Euroopa Parlamendi ja nõukogu määrus (EL) nr 648/2012 börsiväliste tuletisinstrumentide, kesksete vastaspoolte ja kauplemisteabehoidlate kohta (ELT L 201, 27.07.2012, lk 1–59);
 
-- 3) Euroopa Parlamendi ja nõukogu määrus (EL) nr 462/2013, millega muudetakse määrust (EÜ) nr 1060/2009 reitinguagentuuride kohta (ELT L 146, 21.05.2013, lk 1–33).
+- 3) Euroopa Parlamendi ja nõukogu määrus (EL) nr 462/2013, millega muudetakse määrust (EÜ) nr 1060/2009 reitinguagentuuride kohta (ELT L 146, 21.05.2013, lk 1–33);
+
+- 4) Euroopa Parlamendi ja nõukogu määrus (EL) nr 1286/2014;
+
+- 5) turukuritarvituse määrus;
+
+- 6) Euroopa Parlamendi ja nõukogu määrus (EL) nr 600/2014 finantsinstrumentide turgude kohta ning millega muudetakse määrust (EL) nr 648/2012 (ELT L 173, 12.06.2014, lk 84–148).
 
 (2) Inspektsioonil on õigus teostada järelevalvet väärtpaberituru kutselise osalisega samasse kontserni kuuluvate äriühingute tegevuse üle niivõrd, kuivõrd see on vajalik väärtpaberituru kutselise osalise kontrollimiseks.
 
@@ -14,14 +20,16 @@
 
 (4) Kõikides lepinguriikides informatsiooni tegeliku, tõhusa ja ühetaolise kättesaadavuse huvides jälgib inspektsioon informatsiooni edastamist ja avalikustamist käesoleva seaduse § 184 lõikes 1 nimetatud emitentide poolt, samuti nende emitentide aktsionäride või isikute poolt, kellele loetakse kuuluvaks emitendi väärtpaberitest tulenevad hääleõigused vastavalt käesoleva seaduse § 10 lõikele 3. Inspektsioonil on õigus avalikustada, et nimetatud isikud ei täida oma kohustusi.
 
-(4¹) Inspektsioon avalikustab korraldatud teabe avalikustamise kohustuse rikkumisega seoses väärteoasjas tehtud lahendi või haldusakti viivitamata pärast selle jõustumist, märkides vähemalt rikkumise liigi ja laadi, rikkumise eest vastutava isiku andmed (juriidilise isiku puhul ärinimi ja registrikood selle olemasolul, füüsilise isiku puhul ees- ja perekonnanimi ning isikukood või selle puudumisel sünniaeg) ja teabe lahendi või haldusakti vaidlustamise kohta.
+(4¹) Inspektsioon avalikustab oma veebilehel käesoleva seaduse 20. ja 21. peatükis, turukuritarvituse määruses ning Euroopa Parlamendi ja nõukogu määruses (EL) nr 1286/2014, mis käsitleb kombineeritud jae- ja kindlustuspõhiste investeerimistoodete (PRIIPid) põhiteabedokumente (ELT L 352, 09.12.2014, lk 1–23), sätestatud kohustuse rikkumisega seoses väärteoasjas tehtud lahendi või haldusakti viivitamata pärast selle teatavaks tegemist. Inspektsioon märgib vähemalt rikkumise liigi ja laadi, rikkumise eest vastutava isiku andmed, milleks on juriidilise isiku puhul ärinimi ja registrikood selle olemasolul, füüsilise isiku puhul ees- ja perekonnanimi ning isikukood või selle puudumisel sünniaeg, ning teabe lahendi või haldusakti vaidlustamise ja tühistamise kohta. Inspektsioon tagab, et kogu käesolevas lõikes nimetatud teave on tema veebilehel avalikult kättesaadav vähemalt viie aasta jooksul, kui seaduses ei ole sätestatud teisiti.
 
-(4²) Inspektsioonil on õigus väärteoasjas tehtud lahendi või haldusakti avalikustamine edasi lükata või jätta rikkuja isik avalikustamata, kui on täidetud üks järgmistest tingimustest:
+(4²) Inspektsioonil on asjaolusid hinnates õigus lükata väärteoasjas tehtud lahendi või haldusakti avalikustamine edasi või jätta rikkuja isik seaduses sätestatud juhul isikuandmete kaitse tagamiseks avalikustamata, kuni on täidetud vähemalt üks järgmistest tingimustest:
 
-- 1) füüsilisele isikule määratud karistuse puhul on isikuandmete avaldamine määratud karistusega võrreldes ebaproportsionaalne;
+- 1) rikkumise eest vastutava isiku avalikustamine on määratud karistusega võrreldes ebaproportsionaalne;
 
 - 2) väärteoasjas tehtud lahendi, haldusakti või rikkuja isiku avalikustamine ohustaks tõsiselt finantssüsteemi stabiilsust või pooleliolevat järelevalvemenetlust;
 
 - 3) väärteoasjas tehtud lahendi, haldusakti või rikkuja isiku avalikustamine põhjustaks asjassepuutuvatele isikutele ebaproportsionaalset ja olulist kahju.
+
+(4³) Inspektsioonil on õigus jätta väärteoasjas tehtud lahend või haldusakt avalikustamata, kui tema hinnangul ei ole ühelgi käesoleva paragrahvi lõikes 4² nimetatud viisil võimalik vältida finantssüsteemi stabiilsuse ohustamist või saavutada väärteoasjas tehtud lahendi või haldusakti avalikustamise proportsionaalsust väheoluliste meetmete rakendamisel.
 
 (5) Inspektsioon jälgib ja hindab pidevalt, kas investeerimisühingus rakendatavad eeskirjad, protseduurid, strateegiad, juhtimise korraldus ja aruandlussüsteem ning sisekontrollisüsteemid tagavad riskide usaldusväärse juhtimise ja kõikide võetud riskide piisava katmise omavahenditega. Nimetatud hinnang antakse vähemalt kord aastas.

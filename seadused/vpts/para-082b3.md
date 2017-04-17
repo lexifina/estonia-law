@@ -14,13 +14,13 @@
 
 - 4) tehing tehti isiku arvel, kellel on tegevisikuga selline lepinguline õigussuhe, kus tegevisikul on tehingu tegemise tulemusega seoses muud olulised huvid kui kauplemise eest saadav teenus- või vahendustasu.
 
-(4) Investeerimisühing on kohustatud kehtestama sise-eeskirjadega korra, mille eesmärk on järgmiste tehingute vältimine juhul, kui vastava tegevusega on seotud mõni tegevisik, kelle puhul võib tekkida huvide konflikt või kellel on juurdepääs siseteabele või klientidega seonduvale konfidentsiaalsele teabele:
+(4) Investeerimisühing kehtestab sise-eeskirjadega korra ja rakendab seda, et vältida järgmisi tegevusi, millega seotud tegevisikul võib tekkida huvide konflikt või tal on juurdepääs siseteabele turukuritarvituse määruse tähenduses (edaspidi siseteave) või klientidega seonduvale konfidentsiaalsele teabele:
 
-- 1) isikliku tehingu tegemine, kui see on käesoleva seaduse § 188⁶ kohaselt keelatud või tehinguga kaasneb konfidentsiaalse teabe väärkasutamine või tehing on käesoleva seadusega vastuolus või võib käesolevas seaduses sätestatud nõuetega vastuollu sattuda;
+- 1) isikliku tehingu tegemine, kui see on turukuritarvituse määruse artikli 14 kohaselt keelatud või tehinguga kaasneb konfidentsiaalse teabe väärkasutamine või tehing on käesolevas seaduses sätestatud nõuetega vastuolus või võib nendega vastuollu sattuda;
 
-- 2) kui isikliku tehingu tegemisega kaasneb kolmandale isikule väärtpaberitehingu tegemiseks soovituse andmine, mis ei ole seotud tegevisiku tavapärase tööülesande täitmise või investeerimisteenuse osutamisega, ning kui sellisele tegevusele kohalduks käesoleva seaduse § 82⁵ lõike 5 punktis 1 ja § 87⁵ lõikes 6 sätestatu;
+- 2) kolmandale isikule väärtpaberitehingu tegemiseks sellise soovituse andmine, mis ei ole seotud tegevisiku tavapärase tööülesande täitmise või investeerimisteenuse osutamisega ning sellisele väärtpaberitehingule isikliku tehinguna kohalduks käesoleva seaduse § 82⁵ lõike 5 punktis 1 või § 87⁵ lõikes 6 sätestatu;
 
-- 3) võttes arvesse käesoleva seaduse § 188⁶ lõike 1 punktis 2 sätestatut, kui tegevisik avalikustab tavapärase tööülesande täitmise või investeerimisteenuse osutamisega mitteseotud tegevuse käigus informatsiooni kolmandale isikule ning tegevisik teab või võib mõistlikult eeldada, et selle tulemusena kolmas isik sõlmib väärtpaberitehingu, mille suhtes kohalduks käesoleva lõike punktis 1, käesoleva seaduse § 82⁵ lõike 5 punktis 1 või 2 või § 87⁵ lõikes 6 sätestatu, või annab kolmandale isikule sellise tehingu sõlmimiseks soovituse või ajendab teda selleks.
+- 3) kolmandale isikule teabe või arvamuse avaldamine, mis ei ole seotud tavapärase töö- või ametiülesande täitmise või investeerimisteenuse osutamisega, kui tegevisik teab või võib mõistlikult eeldada, et kolmas isik võib selle tulemusena sõlmida väärtpaberitehingu, millele isikliku tehinguna kohalduks käesoleva lõike punktis 1, käesoleva seaduse § 82⁵ lõike 5 punktis 1 või 2 või § 87⁵ lõikes 6 sätestatu, või anda muule isikule soovituse sellise tehingu sõlmimiseks või ajendada muud isikut tehingut sõlmima.
 
 (5) Investeerimisühing on kohustatud asjakohaste meetmetega tagama, et:
 

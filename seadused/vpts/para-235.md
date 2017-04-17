@@ -4,11 +4,13 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 1) keelata teatud tehingute või toimingute tegemine või piirata nende mahtu;
 
+- 1¹) keelata investeerimisühingu tegevisikul või muul rikkumise eest vastutaval füüsilisel isikul ajutiselt oma arvel väärtpaberitehingute tegemine;
+
 - 2) keelata osaliselt või täielikult kasumist tehtavad väljamaksed;
 
 - 2¹) nõuda investeerimisühingu juhatuse liikmete või aktsiaemitendi juhtide tulemustasude vähendamist, nende maksmise peatamist või tehtud maksete tagastamist vastavalt käesoleva seaduse §-s 79¹ sätestatule või kui esineb käesoleva seaduse § 135² lõikes 7 sätestatud alus;
 
-- 3) nõuda emitendilt, kelle väärtpabereid pakutakse avalikult, teabe viivitamatut avalikustamist, kui sellise teabe avalikustamise kohustus tuleneb käesolevast seadusest;
+- 3) nõuda emitendilt või muult isikult teabe viivitamatut avalikustamist, kui sellise teabe avalikustamise kohustus tuleneb õigusaktist, ja emitendi või muu isiku avalikustatud või levitatud vale- või eksitava teabe kohta parandusteate avalikustamist;
 
 - 3¹) nõuda käesoleva seaduse § 184 lõikes 1 nimetatud emitendilt, selle emitendi juhtidelt, aktsionäridelt ja isikutelt, kellele kuuluvad emitendi väärtpaberitest tulenevad hääleõigused vastavalt käesoleva seaduse § 10 lõikele 3, korraldatud teabe või muu teabe ja dokumentide avalikustamist inspektsiooni poolt määratud vahendite abil ning inspektsiooni poolt määratud tähtaja jooksul;
 
@@ -24,7 +26,7 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 7¹) nõuda investeerimisühingult või reguleeritud turu korraldajalt kauplemise peatamist või lõpetamist;
 
-- 7²) nõuda igaühelt käesoleva seaduse 19.–21. peatükis sätestatud normi rikkumise peatamist või lõpetamist;
+- 7²) nõuda igaühelt õigusaktiga sätestatud kohustuse või nõude rikkumise või muu ebaseadusliku tegevuse peatamist või lõpetamist ja kohustada rikkumise eest vastutavat isikut hoiduma selle kordamisest;
 
 - 7³) teha reguleeritud turul kaubeldava väärtpaberi emitendi üldkoosolekule ettepanek audiitori vahetamiseks;
 

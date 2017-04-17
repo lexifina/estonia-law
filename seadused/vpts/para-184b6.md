@@ -28,4 +28,4 @@
 
 - 5) väljastaja poolt korraldatud teabele seatud mis tahes keeluga seotud andmed.
 
-(10) Inspektsioon võib anda juhendeid, et lihtsustada korraldatud teabe ning Euroopa Parlamendi ja nõukogu direktiivi 2003/6/EÜ siseringitehingute ja turuga manipuleerimise (turu kuritarvitamise) kohta (ELT L 96, 12.04.2003, lk 16–25) ja prospektidirektiivi alusel kehtestatud õigusaktide kohaselt avaldatava teabe avalikustamist eesmärgiga luua elektrooniline teabevõrk inspektsiooni, reguleeritud turu korraldaja ja äriregistri vahel ning lepinguriikide vaheline elektrooniline teabevõrk.
+(10) [Kehtetu]
