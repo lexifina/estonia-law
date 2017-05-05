@@ -1,6 +1,6 @@
 # § 34. Keskkonnamõju strateegilise hindamise osalised
 
-(1) Keskkonnamõju strateegilise hindamise eest vastutab ja sellega seotud kulud kannab strateegilise planeerimisdokumendi koostamise korraldaja.
+(1) Keskkonnamõju strateegilise hindamise eest vastutab ja sellega seotud kulud kannab strateegilise planeerimisdokumendi koostamise korraldaja. Planeeringu koostamise korraldaja võib ehitusprojekti koostamise aluseks oleva planeeringu keskkonnamõju strateegilise hindamise kulude kandmiseks sõlmida planeerimisseaduse § 4 lõikes 2¹ sätestatud lepingu.
 
 (2) Keskkonnamõju strateegilise hindamise algatab või jätab algatamata strateegilise planeerimisdokumendi koostamise algataja. Kui strateegilise planeerimisdokumendi koostamise algataja ja koostamise korraldaja ei kattu, võib keskkonnamõju strateegilise hindamise algatada strateegilise planeerimisdokumendi koostamise korraldaja.
 
