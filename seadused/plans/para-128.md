@@ -12,11 +12,13 @@
 
 - 4) planeeringu elluviimisega kaasneks ebaproportsionaalne kolmanda isiku õiguste riive;
 
-- 5) käesoleva seaduse § 125 lõikes 5 sätestatud juhul.
+- 5) käesoleva seaduse § 125 lõikes 5 sätestatud juhul või
+
+- 6) planeeringu koostamise korraldaja eelarves puuduvad vahendid planeeringu koostamise, koostamise tellimise ja mõjude hindamisega kaasnevate kulude kandmiseks ja planeeringu koostamisest huvitatud isik selliseid kulusid ei kanna.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 1 sätestatut ei kohaldata käesoleva seaduse §-s 142 sätestatud üldplaneeringut muutva detailplaneeringu puhul.
 
-(4) Detailplaneering algatatakse või jäetakse algatamata 30 päeva jooksul selle algatamise taotluse saamisest arvates. Mõjuval põhjusel, eelkõige planeeringuala suurusest, uuringute läbiviimise vajadusest, halduslepingu sõlmimise eelduseks olevate asjaolude selgitamiseks või kaasatavate ja koostöötegijate suurest hulgast tingitud põhjusel, võib nimetatud tähtaega pikendada 90 päevani.
+(4) Detailplaneering algatatakse või jäetakse algatamata 30 päeva jooksul selle algatamise taotluse saamisest arvates. Mõjuval põhjusel, eelkõige planeeringuala suurusest, uuringute läbiviimise vajadusest, halduslepingu või planeeringu koostamise tellimise kulude kandmiseks sõlmitava lepingu eelduseks olevate asjaolude selgitamisest või kaasatavate ja koostöötegijate suurest hulgast tingitud põhjusel, võib nimetatud tähtaega pikendada 90 päevani.
 
 (5) Detailplaneeringu algatamise otsuses märgitakse:
 
