@@ -4,9 +4,11 @@
 
 (2) Riigi eriplaneeringut ja keskkonnamõju strateegilist hindamist ei algatata eelkõige juhul, kui:
 
-- 1) on ilmne, et algatatava planeeringu elluviimine tulevikus ei ole võimalik, või
+- 1) on ilmne, et algatatava planeeringu elluviimine tulevikus ei ole võimalik;
 
-- 2) selleks on muu ülekaalukal avalikul huvil põhinev põhjus.
+- 2) selleks on muu ülekaalukal avalikul huvil põhinev põhjus või
+
+- 3) planeeringu koostamise korraldaja eelarves puuduvad vahendid planeeringu koostamise, koostamise tellimise ja mõjude hindamisega kaasnevate kulude kandmiseks ja planeeringu koostamisest huvitatud isik selliseid kulusid ei kanna.
 
 (3) Riigi eriplaneering ja keskkonnamõju strateegiline hindamine algatatakse või jäetakse algatamata 90 päeva jooksul riigi eriplaneeringu algatamise taotluse saamisest arvates.
 

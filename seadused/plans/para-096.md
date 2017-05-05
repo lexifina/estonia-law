@@ -6,11 +6,13 @@
 
 - 1) algatamine on ilmselgelt vastuolus üldplaneeringuga;
 
-- 2) on ilmne, et algatatava planeeringu elluviimine tulevikus ei ole võimalik, või
+- 2) on ilmne, et algatatava planeeringu elluviimine tulevikus ei ole võimalik;
 
-- 3) selleks on muu ülekaalukal avalikul huvil põhinev põhjus.
+- 3) selleks on muu ülekaalukal avalikul huvil põhinev põhjus või
 
-(3) Kohaliku omavalitsuse eriplaneering ja keskkonnamõju strateegiline hindamine algatatakse või jäetakse algatamata 30 päeva jooksul kohaliku omavalitsuse eriplaneeringu algatamise taotluse saamisest arvates. Mõjuval põhjusel, eelkõige planeeringuala suurusest, uuringute läbiviimise vajadusest või kaasatavate ja koostöötegijate suurest hulgast tingitud põhjusel, võib nimetatud tähtaega pikendada 90 päevani.
+- 4) planeeringu koostamise korraldaja eelarves puuduvad vahendid planeeringu koostamise, koostamise tellimise ja mõjude hindamisega kaasnevate kulude kandmiseks ja planeeringu koostamisest huvitatud isik selliseid kulusid ei kanna.
+
+(3) Kohaliku omavalitsuse eriplaneering ja keskkonnamõju strateegiline hindamine algatatakse või jäetakse algatamata 30 päeva jooksul kohaliku omavalitsuse eriplaneeringu algatamise taotluse saamisest arvates. Mõjuval põhjusel, eelkõige planeeringuala suurusest, uuringute läbiviimise vajadusest, planeeringu koostamise tellimise kulude kandmiseks sõlmitava lepingu eelduseks olevate asjaolude selgitamisest või kaasatavate ja koostöötegijate suurest hulgast tingitud põhjustel, võib nimetatud tähtaega pikendada 90 päevani.
 
 (4) Kohaliku omavalitsuse eriplaneeringu ja keskkonnamõju strateegilise hindamise algatamise otsuses märgitakse:
 
