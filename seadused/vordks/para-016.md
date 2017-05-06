@@ -16,6 +16,6 @@ Volinik:
 
 - 7) avaldab aruandeid soolise võrdõiguslikkuse ja võrdse kohtlemise põhimõtte rakendamise kohta;
 
-- 8) teeb koostööd teiste isikute ja asutustega soolise võrdõiguslikkuse ja võrdse kohtlemise edendamisel;
+- 8) teeb koostööd teiste isikute ja asutustega soolise võrdõiguslikkuse ja võrdse kohtlemise edendamisel, sealhulgas tegutseb Euroopa Liidu liikmesriikide koostöö kontaktpunktina Euroopa Liidu ja Euroopa Majanduspiirkonna liikmesriigi kodanikest töötajate ning nende pereliikmete vaba liikumise õiguse teostamise toetamiseks;
 
 - 9) võtab tarvitusele meetmeid võrdse kohtlemise ja soolise võrdõiguslikkuse edendamiseks.
