@@ -4,7 +4,7 @@
 
 (1¹) Euroopa Liidu kodaniku ja tema perekonnaliikme suhtes kohaldatakse väljasõidukohustuse ja sissesõidukeelu seaduses välismaalasele väljasõidukohustuse ja sissesõidukeelu kohaldamise kohta sätestatut, arvestades välislepingus või käesolevas seaduses sätestatud erisusi.
 
-(2) Käesolevat seadust kohaldatakse Euroopa Liidu ja Euroopa Majanduspiirkonna liikmesriigi kodaniku, kes ei ole Eesti kodanik, ja Šveitsi Konföderatsiooni kodaniku (edaspidi Euroopa Liidu kodanik) ning nende perekonnaliikmete suhtes.
+(2) Käesolevat seadust kohaldatakse Euroopa Liidu ja Euroopa Majanduspiirkonna liikmesriigi kodaniku, kes ei ole Eesti kodanik, ja Šveitsi Konföderatsiooni kodaniku (edaspidi Euroopa Liidu kodanik) ning nende perekonnaliikmete suhtes, kui käesolevas seaduses ei sätestata teisiti.
 
 (3) Käesolevat seadust ei kohaldata riigikaitseseaduse alusel Eestis viibiva Euroopa Liidu kodaniku ja tema perekonnaliikme suhtes.
 
