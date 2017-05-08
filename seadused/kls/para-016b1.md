@@ -1,3 +1,5 @@
-# § 16¹. Riikliku järelevalve teostamine
+# § 16¹. Riikliku ja haldusjärelevalve teostamine
 
-Riiklikku järelevalvet käesoleva seaduse nõuete täitmise üle teostab Tööinspektsioon töötervishoiu ja tööohutuse seaduses sätestatud tingimustel ja korras.
+(1) Riiklikku ja haldusjärelevalvet käesoleva seaduse nõuete täitmise üle teostab Tööinspektsioon.
+
+(2) Tööinspektsioon võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30–32 ja 49–51 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.

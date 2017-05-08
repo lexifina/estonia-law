@@ -4,13 +4,11 @@
 
 (2) Tühine on kokkulepe, mille kohaselt:
 
-- 1) 7–12-aastasele alaealisele töötajale jääb 24-tunnise ajavahemiku jooksul vähem kui 21 tundi järjestikust puhkeaega;
+- 1) 7–12-aastasele töötajale jääb 24-tunnise ajavahemiku jooksul õppeveerandi kestel vähem kui 22 tundi järjestikust puhkeaega ja koolivaheajal vähem kui 20 tundi järjestikust puhkeaega;
 
-- 2) 13–14-aastasele alaealisele või koolikohustuslikule töötajale jääb 24-tunnise ajavahemiku jooksul vähem kui 20 tundi järjestikust puhkeaega;
+- 2) 13–14-aastasele või vanemale koolikohustuslikule töötajale jääb 24-tunnise ajavahemiku jooksul õppeveerandi kestel vähem kui 21 tundi järjestikust puhkeaega ja koolivaheajal vähem kui 15 tundi järjestikust puhkeaega;
 
-- 3) 15-aastasele alaealisele töötajale, kes ei ole koolikohustuslik, jääb 24-tunnise ajavahemiku jooksul vähem kui 18 tundi järjestikust puhkeaega;
-
-- 4) 16-aastasele alaealisele töötajale, kes ei ole koolikohustuslik, ja 17-aastasele töötajale jääb 24-tunnise ajavahemiku jooksul vähem kui 17 tundi järjestikust puhkeaega.
+- 3) 15–17-aastasele töötajale, kes ei ole koolikohustuslik, jääb 24-tunnise ajavahemiku jooksul vähem kui 14 tundi järjestikust puhkeaega.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud piirangust võib teha erandeid kollektiivlepinguga Euroopa Nõukogu direktiivi 2003/88/EÜ tööaja korralduse teatavate aspektide kohta (ELT L 299, 18.11.2003, lk 9–19) artikli 17 lõikes 3 nimetatud juhtudel ning tingimusel, et töötamine ei kahjusta töötaja tervist ja ohutust.
 

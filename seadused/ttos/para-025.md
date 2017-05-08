@@ -1,6 +1,6 @@
-# § 25. Riiklik järelevalve
+# § 25. Riiklik ja haldusjärelevalve
 
-(1) Riiklikku järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Tööinspektsioon.
+(1) Riiklikku ja haldusjärelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Tööinspektsioon.
 
 (2) Töötervishoiuteenuse osutaja ja tema majandustegevuse vastavuse üle käesoleva seaduse §-des 19–19² sätestatud nõuetele teostab riiklikku järelevalvet Terviseamet tervishoiuteenuste korraldamise seaduses sätestatud tingimustel ja korras.
 

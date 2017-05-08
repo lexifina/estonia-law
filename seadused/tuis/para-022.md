@@ -1,3 +1,7 @@
-# § 22. Riikliku järelevalve teostamine
+# § 22. Riikliku ja haldusjärelevalve teostamine
 
-Riiklikku järelevalvet käesoleva seaduse § 9 punktides 1 ja 2, § 13 lõikes 3 ning §-des 17, 18 ja 20 sätestatud nõuete täitmise üle teostab Tööinspektsioon töötervishoiu ja tööohutuse seaduses sätestatud tingimustel ja korras.
+(1) Riiklikku ja haldusjärelevalvet käesoleva seaduse § 9 punktides 1 ja 2 ning § 13 lõikes 3 sätestatud nõuete täitmise üle teostab Tööinspektsioon.
+
+(2) Riiklikku järelevalvet käesoleva seaduse §-des 17, 18 ja 20 sätestatud nõuete täitmise üle teostab Tööinspektsioon.
+
+(3) Tööinspektsioon võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30–32 ja 49–51 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.

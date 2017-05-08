@@ -18,6 +18,16 @@
 
 (4) Tööandja võib 13–14-aastase alaealisega või 15–16-aastase koolikohustusliku alaealisega sõlmida töölepingu ja lubada teda tööle, kus töökohustused on lihtsad ega nõua suurt kehalist või vaimset pingutust (kerge töö). 7–12-aastasel alaealisel on lubatud teha kerget tööd kultuuri-, kunsti-, spordi- või reklaamitegevuse alal.
 
-(5) Vabariigi Valitsus kehtestab määrusega alaealisele lubatud kergete tööde liigid.
+(4¹) Tööandja võib 13-aastase alaealisega töölepingu sõlmida järgmiste tööde tegemiseks:
+
+- 1) põllumajandustööd;
+
+- 2) kaubandus- või teenindusettevõttes tehtavad abitööd;
+
+- 3) toitlustus- või majutusettevõttes tehtavad abitööd;
+
+- 4) muud tööd, mis vastavad käesoleva paragrahvi lõigetes 2 ja 4 sätestatud nõuetele.
+
+(5) [Kehtetu]
 
 (6) Käesolevas paragrahvis nimetatud piiranguid rikkudes sõlmitud tööleping on tühine.
