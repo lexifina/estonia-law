@@ -8,13 +8,13 @@
 
 (4) Kui tööandja ja töötaja ei ole kokku leppinud lühemas tööajas, on täistööaeg (lühendatud täistööaeg):
 
-- 1) 7–12-aastasel – 3 tundi päevas ja 15 tundi seitsmepäevase ajavahemiku jooksul;
+- 1) 7–12-aastasel – 2 tundi päevas ja 12 tundi seitsmepäevase ajavahemiku jooksul õppeveerandi kestel väljaspool kooliaega ning 3 tundi päevas ja 15 tundi seitsmepäevase ajavahemiku jooksul koolivaheajal;
 
-- 2) 13–14-aastasel või koolikohustuslikul töötajal – 4 tundi päevas ja 20 tundi seitsmepäevase ajavahemiku jooksul;
+- 2) 13–14-aastasel või vanemal koolikohustuslikul töötajal – 2 tundi päevas ja 12 tundi seitsmepäevase ajavahemiku jooksul õppeveerandi kestel väljaspool kooliaega ning 7 tundi päevas ja 35 tundi seitsmepäevase ajavahemiku jooksul koolivaheajal.
 
-- 3) 15-aastasel töötajal, kes ei ole koolikohustuslik – 6 tundi päevas ja 30 tundi seitsmepäevase ajavahemiku jooksul;
+(4¹) Kui 14-aastane alaealine, kes õpib kutseõppeasutuses, on praktikal kutseõppeasutuse seaduse tähenduses, siis võib tema tööaeg olla 7 tundi päevas ja 35 tundi seitsmepäevase ajavahemiku jooksul. Vähemalt 15-aastasel alaealisel võib samadel tingimustel olla tööaeg 8 tundi päevas ja 40 tundi seitsmepäevase ajavahemiku jooksul.
 
-- 4) 16-aastasel töötajal, kes ei ole koolikohustuslik, ja 17-aastasel töötajal – 7 tundi päevas ja 35 tundi seitsmepäevase ajavahemiku jooksul.
+(4²) Kui koolikohustuslik alaealine teeb kerget tööd kultuuri-, kunsti-, spordi- või reklaamitegevuse alal, siis võib tema tööaeg õppeveerandi kestel väljaspool kooliaega olla 3 tundi päevas ja 12 tundi seitsmepäevase ajavahemiku jooksul.
 
 (5) Kokkulepe, millega kohaldatakse summeeritud tööaja arvestust alaealise töötaja suhtes käesoleva paragrahvi lõikes 4 nimetatud piirangut ületades, on tühine.
 
