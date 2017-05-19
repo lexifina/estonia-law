@@ -22,6 +22,6 @@
 
 (11) Andmed enne 2011. aasta 4. detsembrit antud ühistranspordilubade ja nendele tehtud rahvusvahelise sõitjateveo korraldamise õiguse kannete ning ühistranspordiloa alusel sõitjatevedu teostavatele vedajatele antud sõidukikaartide kohta säilitatakse ja avalikustatakse majandustegevuse registris.
 
-(12) Riigisiseste liinivedude korral kohaldatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 181/2011 artikli 2 lõike 4 alusel erandit, mille kohaselt ei rakendata kuni 2017. aasta 28. veebruarini määruse nr 181/2011 sätteid, välja arvatud artikli 4 lõige 2, artikkel 9, artikli 10 lõige 1, artikli 16 lõike 1 punkt b ja lõige 2, artikli 17 lõiked 1 ja 2 ning artiklid 24–28.
+(12) Riigisiseste liinivedude korral kohaldatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 181/2011 artikli 2 lõike 4 alusel erandit, mille kohaselt ei rakendata kuni 2021. aasta 28. veebruarini määruse (EÜ) nr 181/2011 sätteid, välja arvatud artikli 4 lõige 2, artikkel 9, artikli 10 lõige 1, artikli 16 lõike 1 punkt b ja lõige 2, artikli 17 lõiked 1 ja 2 ning artiklid 24–28.
 
-(13) Liinivedudele, mille oluline osa, sealhulgas vähemalt üks sõiduplaanijärgne peatus, on väljaspool Euroopa Liitu, kohaldatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 181/2011 artikli 2 lõike 5 alusel erandit, mille kohaselt ei rakendata kuni 2017. aasta 28. veebruarini määruse nr 181/2011 sätteid.
+(13) Liinivedudele, mille oluline osa, sealhulgas vähemalt üks sõiduplaanijärgne peatus, on väljaspool Euroopa Liitu, kohaldatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 181/2011 artikli 2 lõike 5 alusel erandit, mille kohaselt ei rakendata kuni 2021. aasta 28. veebruarini määruse (EÜ) nr 181/2011 sätteid.
