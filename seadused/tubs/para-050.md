@@ -1,6 +1,6 @@
 # § 50. Suitsetamiskoha piiramise nõude rikkumine
 
-(1) Suitsetamise võimaldamise eest kohas, kus seaduse alusel ei ole suitsetamine lubatud, samuti suitsetamisruumile või suitsetamisalale kehtestatud nõuete rikkumise eest –
+(1) Suitsetamise võimaldamise eest kohas, kus seaduse alusel ei ole suitsetamine lubatud, samuti suitsetamisruumile kehtestatud nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 
