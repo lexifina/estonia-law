@@ -8,7 +8,7 @@ Riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusakt
 
 - 3) valla- ja linnavalitsused – tubakatoodete ja tubakatootega seonduva toote jaemüügiga seotud nõuete ning nende toodete tarbimise keeldude ja piirangute, välja arvatud suitsetamisruumile kehtestatud nõuded, täitmise üle oma haldusterritooriumil;
 
-- 4) Terviseamet – tubakatoote ja tubakatootega seonduva toote koostisest teavitamise, teatavatest erinimekirja kantud lisaainetest teavitamise ja uudsest tubakatootest teavitamise kohta kehtestatud nõuetest kinnipidamise ning suitsetamisruumile ja suitsetamisalale kehtestatud nõuete järgimise üle vastavalt ameti põhimääruses sätestatud ülesannetele;
+- 4) Terviseamet – tubakatoote ja tubakatootega seonduva toote koostisest teavitamise, teatavatest erinimekirja kantud lisaainetest teavitamise ja uudsest tubakatootest teavitamise kohta kehtestatud nõuetest kinnipidamise ning suitsetamisruumile kehtestatud nõuete järgimise üle vastavalt ameti põhimääruses sätestatud ülesannetele;
 
 - 5) Tehnilise Järelevalve Amet – elektroonilise sigareti seadmele kehtestatud nõuete täitmise üle;
 
