@@ -1,3 +1,3 @@
 # § 47. Salastatud teabekandjate registreerimise üldnõuded
 
-Salastatud teabekandjate registreerimisel juhindutakse «Avaliku teabe seaduse» § 58 lõike 1 alusel kehtestatud Vabariigi Valitsuse määrusest käesolevas määruses sätestatud erisustega.
+Salastatud teabekandja registreerimisel juhindutakse avaliku teabe seadusest ning avaliku teabe seaduse ja arhiiviseaduse alusel antud õigusaktidest ja juhistest käesolevas määruses sätestatud erisustega.
