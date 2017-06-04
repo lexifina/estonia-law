@@ -13,3 +13,5 @@
 (6) Aruandeperioodile, mis algas enne 2013. aasta 1. jaanuari, ja selle kohta koostatud aruandele kohaldatakse käesoleva seaduse § 13 sätteid enne 2013. aasta 1. jaanuari kehtinud redaktsioonis.
 
 (7) Käesoleva seaduse § 9 lõiget 5¹ kohaldatakse alates 2015. aasta 1. jaanuarist.
+
+(8) Käesoleva seaduse § 56 lõike 1 punkti 2 rakendatakse käesoleva lõike jõustumisel kehtivas sõnastuses tagasiulatuvalt alates 2017. aasta 1. jaanuarist.

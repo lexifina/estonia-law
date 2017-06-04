@@ -10,7 +10,7 @@
 
 - 2) fosforiit – 1,53 ja 3,19 eurot tonni eest;
 
-- 3) kristalliinne ehituskivi – 1,27 ja 2,57 eurot kuupmeetri eest;
+- 3) aluskorra ehituskivi – 1,27 ja 2,57 eurot kuupmeetri eest;
 
 - 4) kruus – 0,57 ja 3,38 eurot kuupmeetri eest;
 
