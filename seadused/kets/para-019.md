@@ -6,7 +6,7 @@
 
 - 2) süsinikoksiid (CO) – alates 2011. aasta 1. jaanuarist – 5,25 eurot, alates 2012. aasta 1. jaanuarist – 5,78 eurot, alates 2013. aasta 1. jaanuarist – 6,35 eurot, alates 2014. aasta 1. jaanuarist – 6,99 eurot, alates 2015. aasta 1. jaanuarist – 7,70 eurot;
 
-- 3) tahked osakesed, välja arvatud raskmetallid või nende ühendid – alates 2011. aasta 1. jaanuarist – 51,19 eurot, alates 2012. aasta 1. jaanuarist – 66,53 eurot, alates 2013. aasta 1. jaanuarist – 86,47 eurot, alates 2014. aasta 1. jaanuarist – 112,42 eurot, alates 2015. aasta 1. jaanuarist – 146,16 eurot;
+- 3) osakesed, välja arvatud raskmetallid või nende ühendid – alates 2011. aasta 1. jaanuarist – 51,19 eurot, alates 2012. aasta 1. jaanuarist – 66,53 eurot, alates 2013. aasta 1. jaanuarist – 86,47 eurot, alates 2014. aasta 1. jaanuarist – 112,42 eurot, alates 2015. aasta 1. jaanuarist – 146,16 eurot;
 
 - 4) lämmastikoksiidid ümberarvestatuna lämmastikdioksiidiks ja muud anorgaanilised lämmastikuühendid – alates 2011. aasta 1. jaanuarist – 83,53 eurot, alates 2012. aasta 1. jaanuarist – 91,90 eurot, alates 2013. aasta 1. jaanuarist – 101,10 eurot, alates 2014. aasta 1. jaanuarist – 111,20 eurot, alates 2015. aasta 1. jaanuarist – 122,32 eurot;
 

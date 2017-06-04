@@ -8,7 +8,7 @@ Saastetasu rakendatakse, kui välisõhku heidetakse paiksest heiteallikast:
 
 - 3) süsinikdioksiidi (CO2);
 
-- 4) tahkeid osakesi;
+- 4) osakesi;
 
 - 5) lämmastikoksiide või muid anorgaanilisi lämmastikuühendeid;
 

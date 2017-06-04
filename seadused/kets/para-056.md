@@ -4,7 +4,7 @@
 
 - 1) kalapüügiõiguse, jahipidamisõiguse ja saastetasudest riigieelarvesse laekunud raha – 2009. aastal kehtinud keskkonnatasu määrade ulatuses;
 
-- 2) vee erikasutusõiguse ja maavara kaevandamisõiguse tasudest, välja arvatud käesoleva seaduse § 9¹ lõikes 1 nimetatud energeetiliste maavarade kaevandamisõiguse tasu, riigieelarvesse laekunud raha – 50 protsendi ulatuses 2009. aastal kehtinud keskkonnatasu määradest.
+- 2) vee erikasutusõiguse tasudest ja maapõueseaduse § 11 lõikes 1 nimetatud maavarade, välja arvatud põlevkivi kaevandamisõiguse tasudest riigieelarvesse laekunud raha – 50 protsendi ulatuses 2009. aastal kehtinud keskkonnatasu määradest.
 
 (1¹) Käesoleva paragrahvi lõikes 1 nimetatud sihtasutuse nõukogu liikmetest neli on Riigikogu liikmed, kes nimetatakse Riigikogu otsusega Riigikogu keskkonnakomisjoni ettepanekul. Valdkonna eest vastutav minister on sihtasutuse nõukogu liige oma ametikoha järgselt. Teised sihtasutuse nõukogu liikmed nimetab asutajaõiguste teostaja, sealhulgas kolm liiget valdkonna eest vastutava ministri ettepanekul.
 

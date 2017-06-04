@@ -8,4 +8,4 @@
 
 - 3) jäätmete põletamise korral, kui saastetasu nõutakse põletamisel tekkinud saasteainete välisõhku väljutamise eest.
 
-(2) Saastetasu ei rakendata jäätmete keskkonda viimise korral nende taaskasutamise eesmärgil jäätmeseaduse tähenduses.
+(2) [Kehtetu]
