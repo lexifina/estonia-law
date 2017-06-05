@@ -11,3 +11,5 @@
 (5) Käesoleva seaduse § 33 lõige 4 ja § 49 lõige 3 kehtivad 2011. aasta 31. detsembrini.
 
 (6) Käesoleva seaduse § 33 lõiked 4² ja 4³ kehtivad 2012. aasta 31. detsembrini.
+
+(7) Käesoleva seaduse §-des 78⁸–78¹² sätestatut kohaldatakse tsiviilasja suhtes, mis on kohtumenetlusse võetud pärast nimetatud paragrahvide jõustumist.
