@@ -1,6 +1,6 @@
 # § 63⁷. Kohustuse võtmine, kohustuse võtmise taotlus ja kohustuse võtmise heakskiitmine
 
-(1) Ettevõtja, kelle tegevus võib rikkuda käesoleva seaduse §-s 4 või 16 või Euroopa Liidu toimimise lepingu artiklis 101 või 102 sätestatut ning kelle puhul Konkurentsiamet kaalub ettekirjutusega korrarikkumise kõrvaldamise kohustuse panemist, võib esitada kirjalikult Konkurentsiametile taotluse omapoolse kohustuse võtmiseks (edaspidi kohustuse võtmise taotlus).
+(1) Ettevõtja, kelle tegevus võib seisneda keelatud teo toimepanemises ning kelle puhul Konkurentsiamet kaalub ettekirjutusega korrarikkumise kõrvaldamise kohustuse panemist, võib esitada kirjalikult Konkurentsiametile taotluse omapoolse kohustuse võtmiseks (edaspidi kohustuse võtmise taotlus).
 
 (2) Kohustus peab olema suunatud konkurentsiolukorra parandamisele ja sobiv rikkumise kahjulike mõjude lõpetamiseks.
 

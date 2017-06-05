@@ -1,5 +1,3 @@
-# § 54. Riikliku järelevalve korraldus
+# § 54. Riikliku ja haldusjärelevalve korraldus
 
-(1) Konkurentsiamet teostab riiklikku järelevalvet käesoleva seaduse täitmise üle, välja arvatud 6. ja 7. peatükis sätestatu täitmise üle.
-
-(2) [Kehtetu]
+Konkurentsiamet teostab riiklikku ja haldusjärelevalvet käesoleva seaduse täitmise üle, välja arvatud 6. ja 7. peatükis sätestatu täitmise üle.
