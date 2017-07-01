@@ -16,4 +16,4 @@
 
 (4) Juriidilisele isikule antakse töötlemisluba alles siis, kui juriidilise isiku juures riigisaladuse kaitset korraldavale isikule on antud juurdepääsuluba.
 
-(5) Töötlussüsteemi võib riigisaladuse töötlemiseks kasutada üksnes Teabeameti antud vastavussertifikaadi või ajutise kasutusloa olemasolu korral.
+(5) Töötlussüsteemi võib riigisaladuse töötlemiseks kasutada üksnes Välisluureameti antud vastavussertifikaadi või ajutise kasutusloa olemasolu korral.

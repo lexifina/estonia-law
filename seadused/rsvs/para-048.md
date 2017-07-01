@@ -4,9 +4,9 @@
 
 (2) [Kehtetu]
 
-(3) Teabeamet teostab julgeolekukontrolli järgmiste isikute suhtes:
+(3) Välisluureamet teostab julgeolekukontrolli järgmiste isikute suhtes:
 
-- 1) Teabeameti teenistusse kandideeriv ja Teabeameti teenistuses olev isik, välja arvatud Teabeameti peadirektor ja tema asetäitja;
+- 1) Välisluureameti teenistusse kandideeriv ja Välisluureameti teenistuses olev isik, välja arvatud Välisluureameti peadirektor ja tema asetäitja;
 
 - 2) Kaitsepolitseiameti peadirektor ja tema asetäitja;
 

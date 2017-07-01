@@ -1,12 +1,12 @@
-# § 23. Teabeameti pädevus riigisaladuse kaitse korraldamisel
+# § 23. Välisluureameti pädevus riigisaladuse kaitse korraldamisel
 
-(1) Teabeamet:
+(1) Välisluureamet:
 
 - 1) korraldab elektroonilist teabeturvet ja kontrollib selleks kehtestatud nõuete täitmist;
 
 - 2) korraldab ja kontrollib riigisaladuse kaitset välisesindustes ning väljaspool Eesti Vabariigi territooriumi asuvates Kaitseväe struktuuriüksustes ja allüksustes.
 
-(2) Elektroonilise teabeturbe korraldamisel ja kontrollimisel Teabeamet:
+(2) Elektroonilise teabeturbe korraldamisel ja kontrollimisel Välisluureamet:
 
 - 1) nõustab ja juhendab teabevaldajaid riigisaladuse kaitse tagamisel elektroonilise teabeturbe küsimustes;
 
@@ -24,7 +24,7 @@
 
 - 8) korraldab regulaarselt koolitust elektroonilise teabeturbe nõuetele vastavuse tagamiseks.
 
-(3) Välisesindustes ning väljaspool Eesti Vabariigi territooriumi asuvates Kaitseväe üksustes Teabeamet:
+(3) Välisesindustes ning väljaspool Eesti Vabariigi territooriumi asuvates Kaitseväe üksustes Välisluureamet:
 
 - 1) kontrollib riigisaladuse kaitse korralduse vastavust nõuetele ning füüsiliste isikute juurdepääsu riigisaladusele;
 
@@ -38,8 +38,8 @@
 
 - 6) kontrollib ohuhinnangust lähtuvalt, et teabevaldaja turvaalal ei oleks ebaseaduslikult pealtkuulamisseadmeid.
 
-(4) Teabeametil on käesolevas paragrahvis sätestatud ülesannete täitmisel õigus tutvuda kogu vajaliku teabega ning teha teabevaldajale ettekirjutusi käesolevast seadusest ja selle alusel antud õigusaktidest tulenevate nõuete rikkumise või rikkumise ohu kõrvaldamiseks.
+(4) Välisluureametil on käesolevas paragrahvis sätestatud ülesannete täitmisel õigus tutvuda kogu vajaliku teabega ning teha teabevaldajale ettekirjutusi käesolevast seadusest ja selle alusel antud õigusaktidest tulenevate nõuete rikkumise või rikkumise ohu kõrvaldamiseks.
 
-(5) Kui kontrollimise käigus on välja selgitatud käesoleva seaduse või selle alusel antud õigusaktidega kehtestatud nõuete rikkumine, mis võib kaasa tuua riigisaladuse avalikuks tuleku, on Teabeametil õigus teha teabevaldajale ettekirjutus riigisaladuse ja salastatud teabekandjate töötlemise peatamise kohta ning vajaduse korral võtta salastatud teabekandja või töötlussüsteemi osa hoiule kuni nõutud tingimuste loomiseni.
+(5) Kui kontrollimise käigus on välja selgitatud käesoleva seaduse või selle alusel antud õigusaktidega kehtestatud nõuete rikkumine, mis võib kaasa tuua riigisaladuse avalikuks tuleku, on Välisluureametil õigus teha teabevaldajale ettekirjutus riigisaladuse ja salastatud teabekandjate töötlemise peatamise kohta ning vajaduse korral võtta salastatud teabekandja või töötlussüsteemi osa hoiule kuni nõutud tingimuste loomiseni.
 
-(6) Teabeametil on õigus rakendada käesoleva paragrahvi lõigetes 4 ja 5 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 3200 eurot.
+(6) Välisluureametil on õigus rakendada käesoleva paragrahvi lõigetes 4 ja 5 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 3200 eurot.

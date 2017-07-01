@@ -14,7 +14,7 @@
 
 (2) Korraga võib kohaldada mitut ergutust.
 
-(3) Ergutuse kohaldamise õigus on julgeolekuasutuse juhil ja asjaomasel ministril. Käesoleva paragrahvi lõike 1 punktides 2 ja 5 nimetatud ergutuse kohaldamise õigus on ainult asjaomasel ministril või Teabeameti peadirektoril.
+(3) Ergutuse kohaldamise õigus on julgeolekuasutuse juhil ja asjaomasel ministril. Käesoleva paragrahvi lõike 1 punktides 2 ja 5 nimetatud ergutuse kohaldamise õigus on ainult asjaomasel ministril või Välisluureameti peadirektoril.
 
 (4) Teenetemedali kirjelduse ning selle andmise ja kandmise korra kehtestab asjaomane minister määrusega.
 

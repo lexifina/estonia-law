@@ -4,7 +4,7 @@
 
 - 1) kuritegeliku ründe tõkestamisel, kui ohus on teise inimese või julgeolekuasutuse ametniku enda elu;
 
-- 2) relvastatud kurjategija relvitustamisel ja kinnipidamisel;
+- 2) relvastatud isiku relvitustamisel ja kinnipidamisel;
 
 - 3) julgeolekuasutuse ametnikule grupiviisilise või relvastatud kallaletungi tõrjumisel.
 
