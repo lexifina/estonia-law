@@ -4,7 +4,7 @@
 
 (2) Sotsiaalkindlustusamet peab eraldi rehabilitatsioonijärjekorda kuni 15-aastaste ning 16-aastaste ja vanemate isikute kohta.
 
-(3) Väljaspool rehabilitatsioonijärjekorda on õigus taotleda tasu maksmise kohustuse ülevõtmist käesoleva seaduse § 59 lõike 1 punktides 2 ja 8 nimetatud isikul.
+(3) Väljaspool rehabilitatsioonijärjekorda on õigus taotleda tasu maksmise kohustuse ülevõtmist käesoleva seaduse § 59 lõike 1 punktides 2 ja 8 nimetatud isikul ning § 59 lõike 1 punktis 1 nimetatud isikul, kellel on esimest korda tuvastatud puude raskusaste.
 
 (4) Sotsiaalkindlustusamet teavitab õigustatud isikut, kui rehabilitatsioonijärjekord on jõudnud temani.
 
