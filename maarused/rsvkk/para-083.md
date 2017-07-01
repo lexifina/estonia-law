@@ -4,6 +4,6 @@
 
 (2) Piiratud tasemel salastatud paberkandja hävitamiseks kasutatav paberipurustaja peab paberi purustama tükkideks, mis ei tohi olla suuremad kui 4 x 40 mm.
 
-(3) Teisaldatava salvestuskandja hävitamise seadmed tuleb kooskõlastada Teabeametiga.
+(3) Teisaldatava salvestuskandja hävitamise seadmed tuleb kooskõlastada Välisluureametiga.
 
-(4) Lõigetes 1–3 nimetamata seadmeid võib kasutada salastatud teabekandja hävitamiseks vastavalt Kaitsepolitseiameti, Kaitseväe või Teabeameti nõusolekul.
+(4) Lõigetes 1–3 nimetamata seadmeid võib kasutada salastatud teabekandja hävitamiseks vastavalt Kaitsepolitseiameti, Kaitseväe või Välisluureameti nõusolekul.

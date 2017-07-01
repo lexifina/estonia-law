@@ -18,9 +18,9 @@ Salastatud teavet valdava asutuse, põhiseadusliku institutsiooni ja juriidilise
 
 - 8) pidama seifide kasutajate nimekirja;
 
-- 9) edastama iga 90 päeva järel vastavalt Kaitsepolitseiametile, Kaitseväele või Teabeametile info juurdepääsuluba mitteomavate isikute ametisse nimetamisest ametikohale, millel on ette nähtud piiratud tasemel riigisaladusele juurdepääsu õigus, samuti sellisel ametikohal oleva isiku ametikohalt vabastamisest ning teenistusvälistele isikutele piiratud taseme riigisaladusele juurdepääsu lubamise otsustamisest;
+- 9) edastama iga 90 päeva järel vastavalt Kaitsepolitseiametile, Kaitseväele või Välisluureametile info juurdepääsuluba mitteomavate isikute ametisse nimetamisest ametikohale, millel on ette nähtud piiratud tasemel riigisaladusele juurdepääsu õigus, samuti sellisel ametikohal oleva isiku ametikohalt vabastamisest ning teenistusvälistele isikutele piiratud taseme riigisaladusele juurdepääsu lubamise otsustamisest;
 
-- 10) korraldama elektroonilise teabeturbe nõuete täitmist ja andma Teabeametile sellekohast teavet viimase nõudmisel;
+- 10) korraldama elektroonilise teabeturbe nõuete täitmist ja andma Välisluureametile sellekohast teavet viimase nõudmisel;
 
 - 11) turvanõuete rakendamise juhendi kohaselt dokumenteerima teabe töötlussüsteemide ja nende osade kohta;
 
@@ -36,7 +36,7 @@ Salastatud teavet valdava asutuse, põhiseadusliku institutsiooni ja juriidilise
 
 - 17) selgitama välja sündmuse või protsessi mittetoimumise või töötlussüsteemi volitustevastase kasutamise asjaolud;
 
-- 18) teavitama viivitamatult Kaitsepolitseiametit ja vastavalt Kaitseväge, Teabeametit või riigi julgeoleku volitatud esindajat, kui talle on teatavaks saanud «Riigisaladuse ja salastatud välisteabe seaduse» ning selle alusel antud õigusaktidest tulenevate nõuete rikkumine või teabe teatavaks saamine vastava taseme juurdepääsuõigust mitteomavale isikule;
+- 18) teavitama viivitamatult Kaitsepolitseiametit ja vastavalt Kaitseväge, Välisluureametit või riigi julgeoleku volitatud esindajat, kui talle on teatavaks saanud «Riigisaladuse ja salastatud välisteabe seaduse» ning selle alusel antud õigusaktidest tulenevate nõuete rikkumine või teabe teatavaks saamine vastava taseme juurdepääsuõigust mitteomavale isikule;
 
 - 18¹) teavitama viivitamata käesoleva määruse § 103 lõikes 2 sätestatud erandi kasutamisest ja seda kasutanud isikust kirjalikult Kaitsepolitseiametit ning salastatud välisteabe edastamise korral riigi julgeoleku volitatud esindajat, välja arvatud riigisaladuse ja salastatud välisteabe seaduse § 52 lõikes 3 sätestatud juhul;
 

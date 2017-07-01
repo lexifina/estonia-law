@@ -6,7 +6,7 @@
 
 (3) Salastatud teavet on lubatud elektrooniliselt töödelda ainult sisemises turvakeskkonnas paiknevate arvutite ja kohtvõrkude abil, välja arvatud 8. jaos sätestatud tingimustel ja korras.
 
-(3¹) Loa piiratud tasemel salastatud teabe elektrooniliseks töötlemiseks avalikus ruumis annab Teabeamet töötlussüsteemi akrediteerimise käigus.
+(3¹) Loa piiratud tasemel salastatud teabe elektrooniliseks töötlemiseks avalikus ruumis annab Välisluureamet töötlussüsteemi akrediteerimise käigus.
 
 (4) Töötlusseadme, milles töötlemiseks lubatud kõrgeim teabe salastatuse tase on piiratud, võib viia väljapoole sisemist turvakeskkonda, kui:
 
