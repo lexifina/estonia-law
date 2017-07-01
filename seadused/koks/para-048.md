@@ -2,9 +2,9 @@
 
 (1) Volikogu moodustab oma volituste ajaks vähemalt kolmeliikmelise revisjonikomisjoni.
 
-(2) Revisjonikomisjoni esimees ja liikmed valitakse volikogu liikmete hulgast. Käesoleva paragrahvi lõikes 2¹ nimetatud juhul võib komisjoni liige olla muu isik.
+(2) Revisjonikomisjoni esimees ja liikmed valitakse volikogu liikmete hulgast.
 
-(2¹) Kui revisjonikomisjon täidab auditikomitee ülesannet ja revisjonikomisjoni liikmete hulgas ei ole audiitortegevuse seaduse § 97 lõikes 3 kehtestatud nõuetele vastavat isikut, kinnitatakse revisjonikomisjoni liikmeks muu nõuetele vastav isik, arvestades audiitortegevuse seaduse § 100 lõikega 2.
+(2¹) [Kehtetu]
 
 (3) Revisjonikomisjonil on õigus:
 

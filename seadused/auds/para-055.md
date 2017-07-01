@@ -4,6 +4,10 @@
 
 (1¹) Kliendileping peab sisaldama kliendilepingu ülesütlemise korda ja teavitamiskohustust vastavalt käesoleva seaduse §-le 57.
 
+(1²) Leping raamatupidamise aastaaruande kohustusliku auditi tegemiseks sõlmitakse vähemalt kaheks aastaks.
+
+(1³) Avaliku huvi üksuse raamatupidamise aastaaruande kohustusliku auditi tegemiseks võib lepinguid sõlmida või sõlmitud lepinguid pikendada järjest kuni kümneks aastaks. Järgides Euroopa Parlamendi ja nõukogu määruse (EL) nr 537/2014, mis käsitleb avaliku huvi üksuste kohustusliku auditi erinõudeid ning millega tunnistatakse kehtetuks komisjoni otsus 2005/909/EÜ (ELT L 158/77, 27.05.2014, lk 77–112), artikli 17 lõike 4 punktis a ja lõikes 5 sätestatud tingimusi, võib lepinguid sõlmida või sõlmitud lepinguid pikendada kokku kuni 20 järjestikuseks aastaks.
+
 (2) Kliendilepingus lepitakse kokku vähemalt:
 
 - 1) audiitorteenuses ja selle objektis;

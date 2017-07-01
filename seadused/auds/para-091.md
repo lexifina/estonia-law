@@ -6,7 +6,7 @@
 
 - 2) varad bilansipäeva seisuga kokku 2 000 000 eurot;
 
-- 3) keskmine töötajate arv 60 inimest.
+- 3) keskmine töötajate arv 50 inimest.
 
 (2) Raamatupidamise aastaaruande audit on kohustuslik raamatupidamise seaduse tähenduses raamatupidamiskohustuslasele, kelle raamatupidamise aastaaruandes toodud aruandeaasta näitajatest vähemalt üks ületab alljärgnevaid tingimusi:
 

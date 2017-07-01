@@ -1,6 +1,6 @@
 # § 161. Koostöö lepinguriigi pädevate asutustega
 
-(1) Järelevalvenõukogu teeb igakülgset koostööd lepinguriikide pädevate asutustega.
+(1) Järelevalvenõukogu teeb igakülgset koostööd lepinguriikide pädevate asutustega ja nimetab esindaja Euroopa audiitorite järelevalveasutuste komiteesse.
 
 (2) Audiitorkogu liikmed alluvad lepinguriigis osutatud vandeaudiitori kutsetegevuses sealse pädeva asutuse järelevalvele ja kvaliteedikontrollile.
 
