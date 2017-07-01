@@ -2,6 +2,8 @@
 
 (1) Kui mittetulundusühing ei ole registripidajale seaduses sätestatud tähtaja möödumisest alates kuue kuu jooksul esitanud nõutavat majandusaasta aruannet, kohustab registripidaja teda registrist kustutamise hoiatusel esitama majandusaasta aruande määratud tähtaja jooksul, mis peab olema vähemalt kuus kuud.
 
+(1¹) Käesoleva paragrahvi lõikes 1 nimetatud hoiatust ei allkirjastata digitaalselt, vaid sellele lisatakse Tartu Maakohtu registriosakonna digitaalne tempel.
+
 (2) Kui mittetulundusühing ei ole käesoleva paragrahvi lõikes 1 nimetatud tähtaja jooksul esitanud majandusaasta aruannet ega esitanud ja põhistanud registripidajale mõjuvat põhjust, mis takistab tal aruannet esitada, võib registripidaja avaldada ametlikus väljaandes Ametlikud Teadaanded teate majandusaasta aruande esitamata jätmise kohta ettenähtud aja jooksul ning kutsuda mittetulundusühingu võlausaldajaid üles teatama oma nõuetest mittetulundusühingu vastu ja taotlema likvideerimismenetluse läbiviimist kuue kuu jooksul alates teate avaldamisest koos hoiatusega, et vastasel korral võidakse mittetulundusühing registrist kustutada likvideerimismenetluseta.
 
 (3) Kui mittetulundusühing käesoleva paragrahvi lõikes 2 nimetatud teate avaldamisest alates kuue kuu jooksul ei ole esitanud registripidajale majandusaasta aruannet ega esitanud ja põhistanud registripidajale mõjuvat põhjust, mis takistab tal aruannet esitada, ning mittetulundusühingu võlausaldajad ei ole taotlenud mittetulundusühingu likvideerimist, võib registripidaja mittetulundusühingu registrist kustutada, järgides käesoleva seaduse § 53 lõikes 3 sätestatut.

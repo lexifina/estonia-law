@@ -1,3 +1,3 @@
-# § 2. Maakohtu kinnistusosakond
+# § 2. Kinnistusraamatu vastutav ja volitatud töötleja
 
-Kinnistusraamatut peab Tartu Maakohtu kinnistusosakond (edaspidi kinnistusraamatu pidaja).
+Kinnistusraamatu vastutav töötleja on Justiitsministeerium ja volitatud töötlejad on Tartu Maakohtu kinnistusosakond ning Registrite ja Infosüsteemide Keskus.

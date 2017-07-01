@@ -6,7 +6,7 @@
 
 (3) Kinnistuspäevik on mõeldud asutusesiseseks kasutamiseks ja sellega tutvumist ei võimaldata.
 
-(4) Kinnistusraamatu ja kinnistustoimikuga saab tutvuda kinnistusosakonnas, notaribüroos või vastava veebilehe kaudu.
+(4) Kinnistusraamatu ja kinnistustoimikuga saab tutvuda notaribüroos või vastava veebilehe kaudu.
 
 (5) Käesoleva paragrahvi 4. lõikes nimetatud veebilehe kaudu võib kinnistu omanik volitada teist isikut tutvuma temale kuuluva kinnistu kohta peetava kinnistustoimikuga. Volitus antakse edasivolitamise õiguseta digitaalselt allkirjastatuna. Veebilehe kaudu antud volitus võetakse tagasi veebilehe kaudu.
 

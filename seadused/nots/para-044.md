@@ -69,3 +69,5 @@
 - 10) rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud hoolsusmeetmete ja protseduurireeglite täitmise kohta;
 
 - 11) käesoleva seaduse § 16 lõikes 5 nimetatud dokumentide säilitamise tähtaegade ja säilitamise ning üleandmise korra kohta.
+
+(4) Notarite Koda tagab tasuta avaliku ja äritoimikuga tutvumise ühe notaribüroo kaudu Harju, Tartu, Pärnu ja Ida-Viru maakonnas.

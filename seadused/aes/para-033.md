@@ -36,7 +36,7 @@
 
 (9) Avalduse esitamiseks õigustatud isik võib avalduse kuni selle kohta kandemääruse tegemiseni tagasi võtta. Avalduse tagasivõtmiseks tuleb registripidajale esitada notariaalselt kinnitatud avaldus, milles näidatakse ära tagasivõtmise põhjus. Avalduse tagasivõtmisel ei tagastata avaldust ega sellega koos esitatud dokumente.
 
-(10) Lõikes 9 nimetatud juhul tagastatakse avaldajale registriosakonnas või lihtpostiga kõik esitatud paberdokumendid. Sel juhul jäävad registritoimikusse digiteeritud dokumendid.
+(10) Lõikes 9 nimetatud juhul tagastatakse avaldajale lihtpostiga kõik esitatud paberdokumendid. Sel juhul jäävad registritoimikusse digiteeritud dokumendid.
 
 (11) Digitaalallkirjastatud avaldus ja avalduse esitamise volikiri loetakse võrdseks notariaalselt kinnitatud avalduse ja avalduse esitamise volikirjaga.
 
@@ -44,6 +44,6 @@
 
 (12¹) Notariaalselt kinnitatud avaldus esitatakse koos kande tegemiseks vajalike dokumentidega registripidajale avalduse kinnitanud notari vahendusel notarite elektroonilise infosüsteemi (edaspidi e-notar) kaudu. Mõjuval põhjusel võib avalduse ja kande tegemiseks vajalikud dokumendid esitada teise notari vahendusel. Notar selgitab isikule, millised dokumendid tuleb avaldusele lisada ja millised nõuded neile kehtivad.
 
-(13) Kui avalduste esitamine otse elektrooniliselt peetava äriregistri infosüsteemi ei ole võimalik infosüsteemi püsiva tehnilise rikke tõttu, võib avaldusi ja nendele lisatud dokumente esitada paberil või e-posti teel. Esitatud dokumendid võetakse elektrooniliselt peetava äriregistri infosüsteemi üle esimesel võimalusel pärast rikke kõrvaldamist ja avaldus vaadatakse läbi viie tööpäeva jooksul.
+(13) Kui avalduste esitamine otse elektrooniliselt peetava äriregistri infosüsteemi ei ole võimalik infosüsteemi püsiva tehnilise rikke tõttu, võib avaldusi ja nendele lisatud dokumente esitada posti või e-posti teel. Esitatud dokumendid võetakse elektrooniliselt peetava äriregistri infosüsteemi üle esimesel võimalusel pärast rikke kõrvaldamist ja avaldus vaadatakse läbi viie tööpäeva jooksul.
 
 (14) Käesoleva paragrahvi lõikes 13 kirjeldatud dokumentide esitamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.

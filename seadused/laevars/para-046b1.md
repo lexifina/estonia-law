@@ -1,6 +1,6 @@
 # § 46¹. Tõend kinnistamisavalduse vastuvõtmise kohta
 
-(1) Kinnistamisavalduse vastuvõtmisel väljastab kinnistusosakond avaldaja soovil tõendi, mis kinnitab avalduse vastuvõtmist.
+(1) Kinnistamisavalduse vastuvõtmisel väljastab kinnistusosakond või Veeteede Amet avaldaja soovil tõendi, mis kinnitab avalduse vastuvõtmist.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud tõendi võib avaldaja soovil väljastada ka inglise keeles.
 

@@ -4,7 +4,7 @@
 
 - 1) füüsilise isiku nimi ja Eesti isikukood;
 
-- 1¹) Eesti isikukoodi puudumisel välismaa isikukood või seda asendav muu tunnus ning sünniaeg (päev, kuu, aasta);
+- 1¹) Eesti isikukoodi puudumisel välismaa isikukood;
 
 - 1²) isikukoodi puudumisel isikukoodi asendav muu tunnus või sünniaeg;
 

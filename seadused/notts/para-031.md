@@ -36,7 +36,7 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 14¹) kinnistus- või registriosakonna peetavasse registrisse või pärimisregistrisse kantud andmete või kinnistus- või registriosakonna poolt peetavas või pärimisregistris säilitatava dokumendiga tutvumise võimaldamine – 3,20 eurot ühe päringu või dokumendiga tutvumise eest;
 
-- 14²) kinnistus-, registri-, avaliku või äritoimikuga tutvumise võimaldamine – 9,60 eurot;
+- 14²) kinnistus- või registritoimikuga tutvumise võimaldamine – 9,60 eurot;
 
 - 14³) kinnistus- või registriosakonna peetava registri või pärimisregistri andmete väljatrüki kinnitamine ja väljastamine – 3,20 eurot sõltumata lehekülgede arvust;
 

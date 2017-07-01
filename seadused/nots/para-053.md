@@ -16,4 +16,6 @@
 
 - 7) vangladirektor – kinnipeetava ja vahistatu allkirja õigsuse ning kinnipeetava taotlusel dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel.
 
+(1¹) Käesoleva paragrahvi lõike 1 punkti 2 ei kohaldata kohtute seaduse § 15 lõikes 2 ja § 16 lõikes 2 nimetatud registrite dokumentide ärakirjade ja väljavõtete õigsuse kinnitamisele.
+
 (2) Valdkonna eest vastutaval ministril on õigus anda määrusi käesoleva paragrahvi lõike 1 punktides 2, 3, 4 ja 7 nimetatud isikute ja asutuste pädevuses olevate tõestamistoimingute vormistamise, registreerimise ja Justiitsministeeriumile sellekohase statistilise aruandluse esitamise kohta.
