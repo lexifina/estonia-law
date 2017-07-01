@@ -34,4 +34,4 @@
 
 (6) Politsei- ja Piirivalveamet menetleb käesoleva paragrahvi lõikes 1 sätestatud ülesannetega seoses talle saabunud või Häirekeskuse vastuvõetud hädaabiteadet.
 
-(7) Hädaabiteadete menetlemise korra kehtestab Vabariigi Valitsus määrusega.
+(7) Hädaabiteadete menetlemise korra kehtestab valdkonna eest vastutav minister määrusega.
