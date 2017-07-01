@@ -14,10 +14,10 @@
 
 - 2) 1000 korda käesoleva seaduse § 20 lõike 1 punktis 8 nimetatud saasteainete puhul.
 
-(3) Jäätmete kõrvaldamisel ilma loata kõrgendatakse käesoleva seaduse § 21 lõikes 1 sätestatud saastetasumäärasid:
+(3) Jäätmete kõrvaldamisel ilma keskkonnaloata, sealhulgas kõrvaldatud jäätmeliigi puudumisel keskkonnaloalt, kõrgendatakse käesoleva seaduse § 21 lõikes 1 sätestatud saastetasumäärasid:
 
-- 1) 10 korda käesoleva seaduse § 21 lõike 1 punktides 1–3, 5 ja 8–10 nimetatud jäätmete puhul;
+- 1) 10 korda käesoleva seaduse § 21 lõike 1 punktides 1, 3 ja 4 nimetatud jäätmete puhul;
 
-- 2) 200 korda käesoleva seaduse § 21 lõike 1 punktis 6 nimetatud jäätmete puhul;
+- 2) [Kehtetu]
 
-- 3) 1000 korda käesoleva seaduse § 21 lõike 1 punktides 4 ja 7 nimetatud jäätmete puhul.
+- 3) 1000 korda käesoleva seaduse § 21 lõike 1 punktis 2 nimetatud jäätmete puhul.
