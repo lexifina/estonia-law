@@ -2,7 +2,7 @@
 
 (1) Erandkorras võib turvaala rajada ka liikuvatele platvormidele (edaspidi liikuv turvaala) või aladele, mis tavaliselt ei ole kasutuses turvaalana (edaspidi ajutine turvaala). Liikuvaks ja ajutiseks turvaalaks võib olla näiteks sõiduk, haagis, laev, punker, konteiner, soojak, telk, ülesande täitmiseks sobiv olemasolev ehitis. Võimaluse korral tuleb ajutise turvaalana kasutada püsiehitist.
 
-(2) Sellise turvaala kasutusele võtmine tuleb eelnevalt kooskõlastada vastavalt Kaitsepolitseiameti, Kaitseväe või Teabeametiga, salastatud välisteabega turvaala korral ka riigi julgeoleku volitatud esindajaga. Liikuva või ajutise turvaala kooskõlastamist taotleval asutusel tuleb kooskõlastuse saamiseks esitada kooskõlastavale asutusele kirjalik taotlus vähemalt 30 päeva enne sellise turvaala kasutusele võtmist.
+(2) Sellise turvaala kasutusele võtmine tuleb eelnevalt kooskõlastada vastavalt Kaitsepolitseiameti, Kaitseväe või Välisluureametiga, salastatud välisteabega turvaala korral ka riigi julgeoleku volitatud esindajaga. Liikuva või ajutise turvaala kooskõlastamist taotleval asutusel tuleb kooskõlastuse saamiseks esitada kooskõlastavale asutusele kirjalik taotlus vähemalt 30 päeva enne sellise turvaala kasutusele võtmist.
 
 (2¹) Julgeolekuasutus võib võtta liikuva või ajutise turvaala kasutusele oma juhi või tema volitatud isiku otsusel ilma lõikes 2 sätestatud teise julgeolekuasutuse kooskõlastuseta. Liikuva või ajutise turvaala, millel töödeldakse salastatud välisteavet, kasutusele võtmine tuleb ka sel juhul kooskõlastada riigi julgeoleku volitatud esindajaga. Liikuva või ajutise turvaala kasutuselevõtmisel teavitab julgeolekuasutus teist julgeolekuasutust kirjalikult esimesel võimalusel.
 

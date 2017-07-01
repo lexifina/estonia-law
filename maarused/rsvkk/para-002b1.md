@@ -1,3 +1,3 @@
 # § 2¹. Riigi julgeoleku volitatud esindaja
 
-Riigi julgeoleku volitatud esindaja on Teabeameti struktuuriüksus.
+Riigi julgeoleku volitatud esindaja on Välisluureameti struktuuriüksus.
