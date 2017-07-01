@@ -1,3 +1,3 @@
 # § 5. Julgeolekuasutused
 
-Julgeolekuasutused on Kaitsepolitseiamet ja Teabeamet.
+Julgeolekuasutused on Kaitsepolitseiamet ja Välisluureamet.

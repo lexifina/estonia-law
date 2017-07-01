@@ -1,21 +1,9 @@
-# § 23. Isiku, asutuse ja organi teesklemine
+# § 23. Variandmed ja konspiratsioonivõtted
 
-(1) Julgeolekuasutuse ülesannete täitmiseks vajaliku isiku teesklemiseks tehakse asjaomase ministri avalduse alusel vastav kanne äriregistrisse või mittetulundusühingute ja sihtasutuste registrisse. Kanne kustutatakse teesklemisvajaduse lõppemisel asjaomase ministri avalduse alusel üldises korras.
+(1) Julgeolekuasutus võib oma ülesannete täitmiseks või täitmise tagamiseks kasutada variandmeid ja konspiratsioonivõtteid, et varjata andmesubjekti eest toimingu tegijaid, toimingu eesmärki, õiguste ja kohustuste ning kasutatava kinnis- ja vallasasja kuuluvust.
 
-(2) Minister esitab isiku registrisse kandmise avalduse julgeolekuasutuse juhi taotlusel. Taotluses näidatakse:
+(2) Käesoleva paragrahvi lõikes 1 nimetatud tegevusega seotud tehingud loetakse julgeolekuasutuse tehtud tehinguteks.
 
-- 1) isiku teesklemise vajadus;
+(3) Käesoleva paragrahvi lõikes 1 nimetatud tegevusega seotud andmekogu kande õigsuse eest vastutab julgeolekuasutus.
 
-- 2) teeseldava isiku liik;
-
-- 3) isiku teesklemise kulud;
-
-- 4) isiku teesklemise kestus;
-
-- 5) andmed, mis kantakse äriregistri äritoimikusse või mittetulundusühingute ja sihtasutuste registrisse (sealhulgas kandeavaldus).
-
-(3) Asutuse või organi teesklemise julgeolekuasutuste ülesannete täitmiseks otsustab asjaomane minister käesoleva paragrahvi lõikes 2 nimetatud asjaolude alusel.
-
-(4) Teeseldud isiku, asutuse või organi nimel tehtud tehing loetakse julgeolekuasutuse tehtud tehinguks.
-
-(5) Julgeolekuasutuse juht esitab iga nelja kuu järel asjaomasele ministeeriumile ülevaate julgeolekuasutuse poolt teeseldud isikute, asutuste ja organite tegevuse kohta.
+(4) Käesoleva paragrahvi lõikes 1 nimetatud tegevusega seotud toimingute dokumenteerimise korra kehtestab julgeolekuasutuse juht käskkirjaga.
