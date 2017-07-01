@@ -2,6 +2,8 @@
 
 (1) Üldarstiabi on ambulatoorne tervishoiuteenus, mida osutavad perearst ja temaga koos töötavad tervishoiutöötajad.
 
+(1¹) Üldarstiabi osutajad osutavad üldhuviteenust majandustegevuse seadustiku üldosa seaduse § 5 tähenduses.
+
 (2) Perearst on sellekohase eriala omandanud eriarst, kes tegutseb:
 
 - 1) perearsti nimistu alusel;

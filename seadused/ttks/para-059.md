@@ -1,11 +1,55 @@
-# § 59. Tervishoiukorraldus hädaolukorras
+# § 59. Tervishoiuteenuste osutamise korraldus hädaolukorraks valmistumisel, hädaolukorra ohu korral ja hädaolukorra ajal
 
-(1) Tervishoiukorraldus hädaolukorras ning elutähtsate tervishoiuteenuste toimepidevuse tagamise korraldus kehtestatakse Vabariigi Valitsuse määrusega, milles määratakse:
+(1) Hädaolukorraks valmistumiseks kehtestab valdkonna eest vastutav minister valmisoleku tasemed ja nende sisu hädaolukorra ohu korral ja hädaolukorra ajal.
 
-- 1) Vabariigi Valitsuse, valdkonna eest vastutava ministri, Terviseameti ja tervishoiuvaldkonnas teenust osutava isiku, sealhulgas elutähtsa teenuse osutaja pädevus ja ülesanded hädaolukorra lahendamisel ning hädaolukorraks valmistumise korraldamisel;
+(2) Hädaolukorraks valmistumisel ja hädaolukorra ohu korral Terviseamet:
 
-- 2) tervishoiukorralduse toimimiseks vajaliku riigi tervishoiuvaru uuendamise, hoidmise ja kasutamise kord ning riigi tervishoiuvaru uuendamisest laekuva tulu kasutamise kord;
+- 1) annab tervishoiuteenuse osutajatele täpseid ülesandeid hädaolukorraks valmistumiseks;
 
-- 3) tervishoiuteenuse osutaja ravimite ja meditsiinivahendite tegevusvaru moodustamise tähtajad, kogused ja kord.
+- 2) koostab ja esitab Sotsiaalministeeriumile kord aastas käesoleva seaduse § 17 lõikes 1¹ ja § 22 lõikes 4¹ nimetatud tervishoiuteenuse osutajate kriisireguleerimise võimekuse hindamiseks ülevaate hädaolukorra lahendamiseks kasutusele võetavatest ja vajalikest ressurssidest ning küsib selleks vajalikke andmeid tervishoiuteenuse osutajatelt;
 
-(2) Tervishoiuteenuse osutajad on kohustatud tegutsema hädaolukorraks valmistumisel ja hädaolukorras ning teenuse toimepidevuse tagamisel vastavalt käesoleva paragrahvi lõike 1 alusel kehtestatud Vabariigi Valitsuse määrusele.
+- 3) annab tervishoiuteenuse osutajatele hädaolukorra ohu korral korraldusi tervishoiuteenuste osutamise ajutiseks ümberkorraldamiseks, lähtudes käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemetest.
+
+(3) Hädaolukorraks valmistumisel ja hädaolukorra ohu korral kiirabibrigaadi pidaja ja haiglavõrgu haigla pidaja:
+
+- 1) kirjeldavad hädaolukorra seaduse § 39 alusel koostatud toimepidevuse plaanis oma tegevust sama seaduse § 9 lõike 1 alusel kehtestatud määruses nimetatud ohtudest põhjustatud hädaolukorra korral, mis mõjutavad tervishoiuteenuste osutamist;
+
+- 2) korraldavad personali kriisialase väljaõppe;
+
+- 3) määravad kriisireguleerimise eest vastutava pädeva isiku või isikud ja teatavad Terviseametile pädeva isiku või isikute kontaktandmed;
+
+- 4) esitavad Terviseametile tema nõudmisel hädaolukorra lahendamiseks planeeritavate ressursside ja vajalike täiendavate ressursside andmed;
+
+- 5) korraldavad hädaolukorra ohu korral tervishoiuteenuste osutamise ümber käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemete ja Terviseameti korralduste kohaselt, teavitavad õigeaegselt oma patsiente tervishoiuteenuste osutamise ümberkorraldusest ning teavitavad Terviseametit täiendavate ressursside vajadusest.
+
+(4) Hädaolukorra ajal võib valdkonna eest vastutav minister kehtestada ajutised tervishoiuteenuste kvaliteedi ja kättesaadavuse piirangud ning tervishoiuteenuste osutamise tavapärasest erinevad ajutised nõuded, lähtudes käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemetest.
+
+(5) Terviseametil on õigus nimetada hädaolukorra meditsiinijuht või -juhid, kes alluvad hädaolukorra lahendamist juhtivale asutusele ja koordineerivad tervishoiuteenuse osutajate tegevust tervishoiualase hädaolukorra lahendamise ajal.
+
+(6) Hädaolukorra meditsiinijuhil on õigus anda hädaolukorra lahendamiseks ja tervishoiuteenuste tagamiseks korraldusi tervishoiuteenuse osutajatele tegevuse ümberkorraldamiseks ning eraõiguslikele juriidilistele isikutele, arvestades nende pädevust ja volitusi.
+
+(7) Hädaolukorra lahendamisel Terviseamet:
+
+- 1) annab tervishoiuteenuse osutajale korraldusi tegevuse ümberkorraldamiseks, lähtudes käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemetest ja käesoleva paragrahvi lõike 5 alusel kehtestatud haldusaktidest;
+
+- 2) otsustab tervishoiuteenuse osutaja tegevusvaru ümberjagamise.
+
+(8) Hädaolukorra lahendamisel kiirabibrigaadi pidaja ja haiglavõrgu haigla pidaja:
+
+- 1) osutavad tervishoiuteenust, lähtudes käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemetest ja käesoleva paragrahvi lõike 5 alusel kehtestatud haldusaktidest, Terviseameti ja hädaolukorra meditsiinijuhi korraldustest ning käesoleva seaduse ja hädaolukorra seaduse alusel koostatud plaanidest;
+
+- 2) teavitavad hädaolukorra meditsiinijuhti või Terviseametit täiendava personali ning täiendavate meditsiiniseadmete ja ravimite vajadusest;
+
+- 3) teavitavad hädaolukorra meditsiinijuhti või Terviseametit patsientide teise tervishoiuteenuse osutaja juurde ümberpaigutamisest olulises mahus või abi vajadusest selle korraldamisel;
+
+- 4) teavitavad õigeaegselt oma patsiente tervishoiuteenuste osutamise ümberkorraldusest;
+
+- 5) annavad hädaolukorra meditsiinijuhile ja Terviseametile tema nõudmisel hädaolukorra lahendamise juhtimiseks vajalikku teavet.
+
+(9) Hädaolukorra ohu korral ja hädaolukorra lahendamisel üldarstiabi osutaja:
+
+- 1) korraldab üldarstiabi osutamise ümber käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemete ja käesoleva paragrahvi lõike 5 alusel kehtestatud haldusaktide kohaselt või Terviseameti ja hädaolukorra meditsiinijuhi korralduste kohaselt;
+
+- 2) teavitab õigeaegselt oma patsiente tervishoiuteenuste osutamise ümberkorraldusest;
+
+- 3) annab hädaolukorra meditsiinijuhile ja Terviseametile nende nõudmisel hädaolukorra lahendamiseks vajalikku teavet ja teavitab täiendavate ressursside vajadusest.

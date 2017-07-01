@@ -33,3 +33,5 @@
 - 2) hädaolukorra lahendamise üle terrorikuriteo korral.
 
 (4) Majandus- ja Kommunikatsiooniministeeriumi pädevuses on riiklik järelevalve lennuettevõtja lennutegevusloa Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1008/2008 sätestatud nõuetele vastavuse üle.
+
+(5) Käesoleva seaduse §-s 59¹ nimetatud lennuvälja käitaja ning aeronavigatsiooniteenuse osutaja poolt hädaolukorra seaduse § 41 lõigetes 1 ja 2 ning § 41 lõike 3 alusel kehtestatud nõuete täitmise üle teostab järelevalvet Riigi Infosüsteemi Amet.

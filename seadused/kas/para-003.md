@@ -2,7 +2,7 @@
 
 (1) Krediidiasutus võib tegutseda aktsiaseltsi või tulundusühistuna ja temale kohaldatakse aktsiaseltsi või hoiu-laenuühistu kohta sätestatut, kui käesolevast seadusest ei tulene teisiti.
 
-(2) Krediidiasutus või välisriigi krediidiasutuse filiaal on hädaolukorra seaduse § 34 lõikes 8 nimetatud elutähtsa teenuse osutaja, kui on täidetud vähemalt üks järgmistest tingimustest:
+(2) Krediidiasutus ja välisriigi krediidiasutuse filiaal on hädaolukorra seaduse § 36 lõike 3 punktides 1 ja 2 nimetatud elutähtsa teenuse osutaja, kui on täidetud vähemalt üks järgmistest tingimustest:
 
 - 1) tema osutatava teenuse katkemine või lõpetamine mõjutab märkimisväärselt Eesti finantsturu stabiilsust ning makse- ja arveldussüsteemi järjepidevat toimimist;
 

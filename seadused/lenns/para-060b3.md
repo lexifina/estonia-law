@@ -11,3 +11,5 @@
 (5) Ettekirjutus tuleb viivitamata täita ning selle vaidlustamine ei peata ettekirjutuse täitmist.
 
 (6) Ettekirjutuse täitmata jätmise korral on asendustäitmise ja sunniraha seaduses sätestatud korras rakendatava sunniraha ülemmäär 3500 eurot.
+
+(7) Riigi Infosüsteemi Ameti ettekirjutuse täitmata jätmise korral on asendustäitmise ja sunniraha seaduses sätestatud korras rakendatava sunniraha ülemmäär 2000 eurot.

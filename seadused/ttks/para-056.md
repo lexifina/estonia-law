@@ -14,12 +14,14 @@
 
 - 6) tervishoiutöötajate kvalifikatsiooni omandamisele eelneva ja järgneva koolituse õppebaasiks olevate haiglate, üldarstiabi ja eriarstiabi osutavate ettevõtjate loetelu ja õppebaasina tegutsemise korra;
 
-- 7) tervishoiuteenuste kvaliteedi tagamise nõuded.
+- 7) tervishoiuteenuste kvaliteedi tagamise nõuded;
 
 - 8) [Kehtetu]
 
 - 9) [Kehtetu]
 
 - 10) [Kehtetu]
+
+- 11) hädaolukorra seaduse § 11 ja riigikaitseseaduse § 5 lõike 4 alusel tervishoiuvaldkonna varu moodustamise, hoidmise, kasutamise, kontrollimise, uuendamise, täiendamise ja aruandluse korra.
 
 (2) Sotsiaalministeeriumi või valdkonna eest vastutava ministri määratud asutus avaldab eelmise kalendriaasta tervishoiu statistilised andmed iga aasta kolmandas kvartalis veebipõhiselt.

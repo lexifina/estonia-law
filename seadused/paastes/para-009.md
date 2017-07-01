@@ -2,7 +2,7 @@
 
 (1) Päästeinfosüsteem on riigi infosüsteemi kuuluv andmekogu, kus töödeldakse:
 
-- 1) päästesündmuse lahendamisega seotud toimingute ja menetluste andmeid, et Päästeameti ülesandeid tõhusalt ja kiirelt täita ning järelevalvet teostada;
+- 1) päästesündmuse lahendamisega seotud toimingute ja menetluste andmeid, et Päästeameti ülesandeid tõhusalt ja kiirelt täita, ning järelevalve- ja kooskõlastamismenetluste andmeid;
 
 - 2) päästesündmuse käigus hukkunu ja vigastatu andmeid, koolitamise ja teavitamise käigus kogutud andmeid ning eluaseme valdaja tuleohutusnõustamisel isiku nõusolekul kontrollitud objekti ja objekti valdaja kohta kogutud andmeid, et kujundada turvaline elukeskkond ja seda hoida, ennetada ohtusid ning planeerida Päästeameti tegevust.
 
@@ -16,7 +16,7 @@
 
 - 4) päästesündmusel osalenud isiku andmed;
 
-- 5) järelevalve ja ennetustöö andmed;
+- 5) järelevalve- ja kooskõlastamismenetluste ning ennetustöö andmed;
 
 - 6) eluaseme valdaja tuleohutusnõustamise ja tehtud ennetustöö andmed;
 

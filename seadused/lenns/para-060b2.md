@@ -4,6 +4,8 @@
 
 (1¹) Kaitsepolitseiamet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 33, 34, 35, 35¹, 44, 45, 46, 47, 48, 49, 50, 51, 52 ja 53 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
+(1²) Riigi Infosüsteemi Amet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30–32 ning 49–53 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
+
 (2) Korrakaitseorganil on õigus:
 
 - 1) keelata või peatada lennukõlblikkuse või keskkonnakõlblikkuse nõuetele mittevastava õhusõiduki, samuti lennuvälja või kopteriväljaku või mis tahes muu lennundustegevusega seotud objekti, sealhulgas ehitise ja seadme käitamine, kui ei ole tagatud käitamise ohutus, lennu- ja keskkonnaohutus või turvalisus;

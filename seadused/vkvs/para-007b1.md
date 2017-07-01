@@ -8,7 +8,7 @@
 
 - 3) muu käesoleva seaduse §-s 7² nimetatud nõuandva komisjoni ettepanekul esitatud vedelkütuse kasutamist vähendav meede.
 
-(2) Piirangute kehtestamisel võib eelistada ettevõtjaid, kes tagavad riigile elutähtsate teenuste toimimise hädaolukorra seaduse tähenduses.
+(2) Piirangute kehtestamisel võib eelistada operatiivteenistusi ning ettevõtjaid, kes tagavad riigile elutähtsate teenuste toimimise hädaolukorra seaduse tähenduses.
 
 (3) Käesoleva seaduse § 7 lõikes 2 nimetatud korraldusega on Vabariigi Valitsusel õigus:
 

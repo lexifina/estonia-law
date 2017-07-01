@@ -20,4 +20,4 @@
 
 (6) Äriühing võib kütust müüa või selle hoiuteenust osutada ainult oma registrisse kantud tegevuskohas. Hoiuteenust ei või osutada tanklas.
 
-(7) Kütuse müüja, kes omab 10 ning enam tanklat ja kes on esindatud vähemalt kolmes maakonnas, on hädaolukorra seaduse § 34 lõike 2 punktis 3 nimetatud elutähtsa teenuse osutaja.
+(7) Kütuse müüja, kes omab kümmet või enamat tanklat ja kelle tanklad asuvad vähemalt kolmes maakonnas, on hädaolukorra seaduse § 36 lõike 1 punktis 3 nimetatud elutähtsa teenuse osutaja.

@@ -1,6 +1,6 @@
 # § 21¹. Elutähtsa teenuse osutaja
 
-Elutähtsa teenuse osutaja hädaolukorra seaduse § 34 lõike 2 punkti 1 mõistes on:
+Hädaolukorra seaduse § 36 lõike 1 punktis 1 nimetatud elutähtsa teenuse osutaja on:
 
 - 1) tootja, kelle elektrijaama netovõimsus on suurem kui 200 MW;
 
@@ -8,4 +8,4 @@ Elutähtsa teenuse osutaja hädaolukorra seaduse § 34 lõike 2 punkti 1 mõiste
 
 - 3) põhivõrguettevõtja;
 
-- 4) jaotusvõrguettevõtja, kes osutab võrguteenust 10 000 elanikuga või suuremas omavalitsusüksuses.
+- 4) võrguettevõtja, kelle jaotusvõrguga on ühendatud üle 10 000 tarbija.
