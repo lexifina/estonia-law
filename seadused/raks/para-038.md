@@ -6,7 +6,7 @@
 
 (3) Ravijärjekorra maksimumpikkuse kinnitab haigekassa nõukogu. Ravijärjekorra maksimumpikkuse pikendamine ei kehti kindlustatud isikute suhtes, kes on kantud ravijärjekorda.
 
-(4) Ravijärjekorra pikkus võib olla haigekassa piirkondlikel struktuuriüksustel erinev, kuid see ei tohi ületada ravijärjekorra maksimumpikkust.
+(4) [Kehtetu]
 
 (5) Ravijärjekorda võib kanda ainult kindlustatud isiku, kellel on ravijärjekorda kandmisel tõendatud meditsiiniline vajadus tervishoiuteenuse saamiseks. Ravijärjekorrast tuleb viivitamatult kustutada kindlustatud isik, kellel ei ole enam tervishoiuteenuse saamise tõendatud meditsiinilist vajadust. Haigekassal on õigus igal ajal ravijärjekorraga tutvuda või nõuda ravijärjekorra esitamist tutvumiseks.
 

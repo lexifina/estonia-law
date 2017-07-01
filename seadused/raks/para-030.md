@@ -16,6 +16,6 @@
 
 - 6) tervishoiuteenuse piirhinna, kindlustatud isikult üle võetava tasu maksmise kohustuse piirmäära ja kindlustatud isiku omaosaluse määra kohaldamise tingimused.
 
-(3) Kindlustatud isiku omaosalus on tervishoiuteenuse piirhinna osa, mille tasumise kohustust ei võta üle haigekassa. Kõigi kindlustatud isikute omaosalus on ühesuurune ega tohi ületada 50 protsenti tervishoiuteenuse piirhinnast.
+(3) Kindlustatud isiku omaosalus on tervishoiuteenuse piirhinna osa, mille tasumise kohustust ei võta üle haigekassa. Kõigi kindlustatud isikute omaosalus on ühesuurune ega tohi ületada 50 protsenti tervishoiuteenuse piirhinnast, kui käesolevas seaduses ei sätestata teisiti. Vältimatu abi osutamisel omaosalust ei rakendata.
 
 (4) Tervishoiuteenuste loetelus märgitud piirhind hõlmab kõiki tervishoiuteenuse osutamiseks vajalikke kulusid, välja arvatud kulutused teadustegevusele ning õpilaste ja üliõpilaste koolitamisele.

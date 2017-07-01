@@ -18,7 +18,7 @@
 
 (4) Kindlustusjuhtum, mille esinemisel makstakse kindlustatud isikule hooldushüvitist, on:
 
-- 1) alla 12-aastase lapse põetamine;
+- 1) alla 12-aastase lapse või alla 19-aastase puudega kindlustatud isiku põetamine;
 
 - 2) haige perekonnaliikme kodus põetamine;
 

@@ -37,3 +37,7 @@
 (16) Haigekassa maksab kindlustatud isikule piiriülese tervishoiuteenuse hüvitist nende tervishoiuteenuste ja nende osutamise käigus välja kirjutatud retseptiravimite ja meditsiiniseadmete eest, mis on osutatud või välja kirjutatud alates 2013. aasta 25. oktoobrist.
 
 (17) Ravimite puhul, mis on kindlustatud isikule väljastatud enne 2015. aasta 1. jaanuari, kohaldab haigekassa täiendava ravimihüvitise suuruse arvutamisel 2014. aasta 31. detsembrini kehtinud käesoleva seaduse §-s 47 sätestatut.
+
+(18) Ravimite puhul, mis on kindlustatud isikule väljastatud enne 2017. aasta 1. juulit, kohaldub haigekassa täiendava ravimihüvitise suuruse arvutamisel kuni 2017. aasta 30. juunini kehtinud ravikindlustuse seaduse redaktsioon.
+
+(19) Enne 2017. aasta 1. juulit osutatud hambaraviteenuste eest makstakse täiskasvanute hambaraviteenuse hüvitis välja kuni 2017. aasta 30. juunini kehtinud ravikindlustuse seaduse redaktsiooni alusel juhul, kui avaldus hüvitise saamiseks on esitatud hiljemalt 2017. aasta 1. oktoobriks. Kindlustatule 2017. aastal võimaldatavate hambaraviteenuse hüvitiste summa kokku ei ületa käesoleva seaduse § 33¹ lõike 3 alusel kehtestatud hambaraviteenuse hüvitise kõrgendatud piirmäära. Haigekassa kannab hüvitise kindlustatud isiku või tema poolt määratud kolmanda isiku arveldusarvele hiljemalt 2018. aasta 25. jaanuariks.

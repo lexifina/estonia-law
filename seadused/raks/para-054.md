@@ -4,7 +4,7 @@
 
 - 1) 70 protsenti statsionaarse ja ambulatoorse tervishoiuteenuse osutamise ning terviseseisundile mittevastavast tööst keeldumise, ajutiselt teenistuskohustuste täitmisest vabastamise ja karantiini korral;
 
-- 1¹) 80 protsenti alla 3-aastase lapse või alla 16-aastase puudega lapse hooldamise korral, kui hooldav isik ise on haige või hooldavale isikule osutatakse sünnitusabi, haige perekonnaliikme kodus põetamise ning alla 12-aastase lapse haiglas või kodus põetamise korral;
+- 1¹) 80 protsenti alla 3-aastase lapse või alla 16-aastase puudega lapse hooldamise korral, kui hooldav isik ise on haige või hooldavale isikule osutatakse sünnitusabi, haige perekonnaliikme kodus põetamise ning alla 12-aastase lapse või alla 19-aastase puudega kindlustatud isiku põetamise korral;
 
 - 2) [Kehtetu]
 
