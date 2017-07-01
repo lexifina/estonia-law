@@ -1,6 +1,6 @@
 # § 11. Bilansivastutusega seonduvad mõisted
 
-(1) Bilanss käesoleva seaduse tähenduses on tasakaal turuosalise gaasi müügilepingus kokkulepitud gaasikoguse ning turuosalise tarbitud või edasi müüdud gaasikoguse vahel.
+(1) Bilanss käesoleva seaduse tähenduses on tasakaal turuosalisele bilansiperioodiks kokkulepitud gaasikoguse ning bilansiperioodil turuosalisele tarnitud energiaühikutes väljendatud gaasikoguse vahel. Energiaühikuna kasutatakse kilovatt-tundi.
 
 (2) Bilansihaldur on turuosaline, kes on sõlminud bilansilepingu süsteemihalduriga bilansi tagamiseks.
 
