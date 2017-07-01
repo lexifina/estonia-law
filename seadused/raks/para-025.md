@@ -14,7 +14,7 @@
 
 - 1) ajutise töövõimetuse hüvitis;
 
-- 2) täiskasvanute hambaraviteenuse hüvitis;
+- 2) täiskasvanu hambaproteesihüvitis;
 
 - 3) [Kehtetu]
 

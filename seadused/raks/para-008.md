@@ -4,7 +4,7 @@
 
 (2) Maksu- ja Tolliamet esitab haigekassale viivitamata andmed isikute kohta, kelle eest on ühes kuus sotsiaalmaksu deklareeritud sotsiaalmaksu miinimumkohustuse ulatuses.
 
-(3) Kindlustatud isiku kindlustuskaitse peatub järgmisel päeval pärast isiku eest Maksu- ja Tolliametilt saadud andmete kohaselt sotsiaalmaksu miinimumkohustuse ulatuses sotsiaalmaksu deklareerimata jätmist sotsiaalmaksuseaduse § 9 lõike 1 punktis 4 sätestatud tähtpäevaks.
+(3) Kindlustatud isiku kindlustuskaitse peatub ühe kuu möödumisel isiku eest Maksu- ja Tolliametilt saadud andmete kohaselt sotsiaalmaksu miinimumkohustuse ulatuses sotsiaalmaksu deklareerimata jätmisest sotsiaalmaksuseaduse § 9 lõike 1 punktis 4 sätestatud tähtpäevaks.
 
 (4) Käesoleva paragrahvi lõike 3 alusel peatunud kindlustuskaitse jätkub järgmisel päeval pärast Maksu- ja Tolliametilt deklareeritud sotsiaalmaksu miinimumkohustuse täitmist tõendavate andmete saamist.
 
