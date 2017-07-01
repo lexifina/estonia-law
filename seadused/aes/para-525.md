@@ -6,9 +6,9 @@
 
 - 1) vaatab läbi registripidajale esitatud kandeavaldusi ja koostab nende kohta kandemääruste eelnõusid;
 
-- 2) kinnitab ärakirja ja väljatrüki õigsust;
+- 2) [Kehtetu]
 
-- 3) annab käesoleva seadustiku § 28 4. lõikes nimetatud tõendeid;
+- 3) [Kehtetu]
 
 - 4) teeb tsiviilkohtumenetluse seadustiku § 22¹ 3. lõikes nimetatud määrusi;
 
@@ -22,7 +22,7 @@
 
 - 7) täidab muid teenistuskohustusi valdkonna eest vastutava ministri kehtestatud korras.
 
-(2¹) Käesoleva paragrahvi lõike 2 punktides 2 ja 3 nimetatud toiminguid võib teha ka muu selleks pädev kohtuametnik.
+(2¹) [Kehtetu]
 
 (3) [Kehtetu]
 

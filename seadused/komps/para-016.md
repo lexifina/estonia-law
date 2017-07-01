@@ -12,6 +12,8 @@
 
 (4²) Kui digitaalallkirjastatud avalduse saab esitada otse arvutis peetava kommertspandiregistri infosüsteemi, ei või avaldust esitada e-posti teel. Vastasel juhul tagastab registripidaja e-postiga esitatud avalduse koos põhjuse äranäitamisega ning registripäevikus registreerimata.
 
+(4³) Posti teel esitatud dokumendid skaneeritakse, salvestatakse elektroonilisse toimikusse ning tagastatakse avaldaja soovil lihtpostiga. Dokumendid, mille tagastamist ei nõuta, hävitatakse ühe kuu möödudes nende esitamisest arvates.
+
 (5) Kommertspante ei saa seada ühele ja samale järjekohale, välja arvatud käesoleva paragrahvi 4. lõikes sätestatud juhul, kui pandilepingud on sõlmitud samal kuupäeval. Kommertspant võib kuuluda murdosades mitmele pandipidajale ühiselt.
 
 (6) Kommertspandi kande muutmiseks on nõutav nende pandipidajate notariaalselt kinnitatud nõusolek, kelle registrisse kantud õigust selline kande muutmine kahjustab.

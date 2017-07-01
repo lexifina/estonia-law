@@ -8,6 +8,6 @@
 
 (3¹) Registrikaart suletakse alati, kui registripidaja saab teada abielu lõppemise faktist.
 
-(3²) Tehniliste võimaluste korral suletakse registrikaart automaatselt.
+(3²) Tehniliste võimaluste korral suletakse registrikaart automaatselt. Tsiviilkohtumenetluse seadustiku § 597 lõikes 4 sätestatut ei kohaldata.
 
 (4) Suletud registrikaarti peab olema võimalik taasesitada.

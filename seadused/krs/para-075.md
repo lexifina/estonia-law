@@ -1,6 +1,6 @@
 # § 75. Väljatrüki tegemine
 
-(1) Kinnistusraamatust tehakse kinnitatud ja kinnitamata väljatrükke. Kinnitatud väljatrükk väljastatakse pärast riigilõivu tasumist, kui seaduses ei ole sätestatud teisiti.
+(1) Kinnistusraamatust tehakse kinnitatud ja kinnitamata väljatrükke.
 
 (2) Tehniliste võimaluste olemasolu korral väljastatakse digitaalselt kinnitatud väljatrükke.
 
