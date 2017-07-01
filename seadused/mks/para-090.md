@@ -4,4 +4,4 @@
 
 (2) Kui puudusi maksuhalduri määratud tähtajal ei kõrvaldata, loetakse deklaratsioon esitamata jäetuks.
 
-(3) Tollideklaratsiooni puudused kõrvaldatakse tollieeskirjades sätestatud korras.
+(3) Tollideklaratsiooni puudused kõrvaldatakse tollialastes õigusaktides sätestatud korras.

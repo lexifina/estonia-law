@@ -2,15 +2,15 @@
 
 (1) Kauba import on:
 
-- 1) liiduvälise kauba vabasse ringlusse lubamise tolliprotseduurile, imporditollimaksudest osalise vabastusega ajutise impordi tolliprotseduurile või tagasimaksesüsteemiga seestöötlemise tolliprotseduurile suunamine;
+- 1) liiduvälise kauba vabasse ringlusse lubamise tolliprotseduurile või imporditollimaksudest osalise vabastusega ajutise impordi tolliprotseduurile suunamine;
 
 - 2) välistöötlemise tolliprotseduuril oleva kauba suunamine vabasse ringlusse lubamise tolliprotseduurile;
 
-- 3) muud juhud, millega kaasneb tollivõla tekkimine ühenduse tolliseadustiku tähenduses.
+- 3) muud juhud, millega kaasneb tollivõla tekkimine tolliseadustiku tähenduses.
 
 (2) Liiduvälise kauba vabasse ringlusse lubamise tolliprotseduurile suunamist ei käsitata kauba impordina, kui sellele:
 
-- 1) eelnes kauba suunamine imporditollimaksudest osalise vabastusega ajutise impordi tolliprotseduurile või tagasimaksesüsteemiga seestöötlemise tolliprotseduurile;
+- 1) eelnes kauba suunamine imporditollimaksudest osalise vabastusega ajutise impordi tolliprotseduurile;
 
 - 2) vahetult järgneb kauba toimetamine ühendusevälisesse riiki, mis on liidu tolliterritooriumi osa, ja kaup on kuni selle Eestist väljatoimetamiseni tolli järelevalve all.
 

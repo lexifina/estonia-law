@@ -2,7 +2,7 @@
 
 (1) Maksukohustuslane või piiratud maksukohustuslane tasub tasumisele kuuluva käibemaksusumma käibedeklaratsiooni esitamise kuupäevaks. Samas korras peab ta tasuma käibemaksusumma, mille ta on väljastatud arvele või muule müügidokumendile märkinud seaduses sätestatut eirates.
 
-(2) Kauba importimisel makstakse käibemaksu tollieeskirjades sätestatud korras. Kauba importimisel käesoleva seaduse § 6 lõikes 4 nimetatud juhul esitab isik andmed kauba importimise kohta tollideklaratsiooni vormil ja maksab käibemaksu tollieeskirjades sätestatud korras.
+(2) Kauba importimisel makstakse käibemaksu tollialastes õigusaktides sätestatud korras. Kauba importimisel käesoleva seaduse § 6 lõikes 4 nimetatud juhul esitab isik andmed kauba importimise kohta tollideklaratsiooni vormil ja maksab käibemaksu tollialastes õigusaktides sätestatud korras.
 
 (2¹) Maksukohustuslane võib maksuhaldurit eelnevalt kirjalikult teavitades kauba impordilt arvestatavat käibemaksu deklareerida käibedeklaratsioonis juhul, kui maksuhaldur on vastavalt käesoleva paragrahvi lõikele 2³ kinnitanud, et maksukohustuslane vastab järgmistele tingimustele:
 
@@ -32,7 +32,7 @@
 
 (5) Käesoleva seaduse § 3 lõike 6 punktis 4 nimetatud isik tasub käibemaksu alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses sätestatud aktsiisi maksmise korra kohaselt.
 
-(5¹) Käesoleva seaduse § 3 lõike 6 punktides 5 ja 6 nimetatud isik, kes ei ole maksukohustuslane, esitab andmed kauba kohta tollideklaratsiooni vormil ja maksab käibemaksu tollieeskirjades sätestatud korra kohaselt, arvestades vajalike erisustega.
+(5¹) Käesoleva seaduse § 3 lõike 6 punktides 5 ja 6 nimetatud isik, kes ei ole maksukohustuslane, esitab andmed kauba kohta tollideklaratsiooni vormil ja maksab käibemaksu tollialastes õigusaktides sätestatud korra kohaselt, arvestades vajalike erisustega.
 
 (6) Käibemaks laekub riigieelarvesse.
 

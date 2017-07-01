@@ -26,7 +26,7 @@
 
 (6) Käibemaksu peab maksma ka:
 
-- 1) võlgnik ühenduse tolliseadustiku (Euroopa Ühenduste Nõukogu määrus nr 2913/92/EMÜ) tähenduses;
+- 1) võlgnik Euroopa Parlamendi ja nõukogu määruse (EL) nr 952/2013, millega kehtestatakse liidu tolliseadustik (ELT L 269, 10.10.2013, lk 1–101) (edaspidi tolliseadustik), tähenduses;
 
 - 2) maksukohustuslasena registreerimata isik tehingult, mille kohta ta on esitanud arve või muu müügidokumendi, millele ta on märkinud käibemaksusumma;
 

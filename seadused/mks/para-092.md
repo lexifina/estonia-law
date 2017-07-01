@@ -8,6 +8,8 @@
 
 - 3) kui maksukohustuslane on esitanud valeandmeid, mille tagajärjel tema poolt arvutatud või tema esitatud andmete alusel arvutatud tagastamisele kuuluv maksusumma on suurem maksuseaduse kohaselt tagastamisele kuuluvast summast;
 
+- 3¹) kui tollivõlg tekib tolliseadustiku artiklites 79 ja 82 nimetatud alusel;
+
 - 4) muudel seaduse või määrusega ettenähtud juhtudel.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatut kohaldatakse ka juhul, kui maksuseaduses on ette nähtud maksu tasumine maksumärkide ostmise teel ning maksuhaldur teeb kindlaks, et tasutud maksusumma erineb seaduse alusel tasumisele kuuluvast maksusummast.

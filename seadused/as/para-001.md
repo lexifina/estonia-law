@@ -30,8 +30,8 @@
 
 (5) Euroopa Liitu, liikmesriiki ja liiduvälist riiki käsitatakse käesolevas seaduses alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 1¹ tähenduses.
 
-(6) Liidu alkoholina käsitatakse käesolevas seaduses alkoholi, mis on ühenduse kauba staatuses nõukogu määruse (EMÜ) nr 2913/92, millega kehtestatakse ühenduse tolliseadustik (EÜT L 302, 19.10.1992, lk 1–50) (edaspidi ühenduse tolliseadustik), artikli 4 lõike 7 tähenduses.
+(6) Liidu alkoholina käsitatakse käesolevas seaduses alkoholi, mis on liidu kauba staatuses Euroopa Parlamendi ja nõukogu määruse (EL) nr 952/2013, millega kehtestatakse liidu tolliseadustik (ELT L 269, 10.10.2013, lk 1–101) (edaspidi tolliseadustik), artikli 5 punkti 23 tähenduses.
 
-(7) Eestisse toimetamisena käsitatakse käesolevas seaduses liiduvälisest riigist Eestisse toimetatud alkoholi vabasse ringlusse lubamist ühenduse tolliseadustiku tähenduses või alkoholi toimetamist Eestisse teisest liikmesriigist.
+(7) Eestisse toimetamisena käsitatakse käesolevas seaduses liiduvälisest riigist Eestisse toimetatud alkoholi vabasse ringlusse lubamist tolliseadustiku tähenduses või alkoholi toimetamist Eestisse teisest liikmesriigist.
 
 (8) Alkoholi tarbimisse lubamist käsitatakse käesolevas seaduses alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 4¹ tähenduses.

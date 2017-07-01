@@ -14,7 +14,7 @@
 
 - 6) saneerimismenetluse või võlgade ümberkujundamise menetluse algatamisest kuni saneerimiskava või võlgade ümberkujundamise kava kinnitamiseni.
 
-(2) Intressi ei arvestata tähtpäevaks tasumata maksusummalt või selle osalt, mis on võrdne maksuhalduri poolt maksukohustuslasele käesoleva seaduse, maksuseaduse või tollieeskirjade alusel maksmisele või tagastamisele kuuluva maksusummaga.
+(2) Intressi ei arvestata tähtpäevaks tasumata maksusummalt või selle osalt, mis on võrdne maksuhalduri poolt maksukohustuslasele käesoleva seaduse, maksuseaduse või tollialaste õigusaktide alusel maksmisele või tagastamisele kuuluva maksusummaga.
 
 (3) Kui maksuseaduses ei ole sätestatud teisiti, siis intressinõuet ei esitata, kui intressisumma on väiksem kui 10 eurot. Alammäära ei kohaldata intressi tasaarvestamisel tagastusnõudega ega sundtäitmisel.
 

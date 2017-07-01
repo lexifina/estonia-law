@@ -46,7 +46,7 @@
 
 - 3) alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses aktsiisilao pidaja, registreeritud kaubasaaja ja registreeritud kaubasaatja tegevus;
 
-- 4) tolliseaduse tähenduses hoiukoha, tolliterminali ja tollilao pidaja, vabatsooni omaniku või valdaja ning tolliagentuuri tegevus.
+- 4) tollialaste õigusaktide Euroopa Parlamendi ja nõukogu määruse (EL) nr 952/2013, millega kehtestatakse liidu tolliseadustik (ELT L 269, 10.10.2013, lk 1–101) (edaspidi tolliseadustik), tähenduses ajutise ladustamise koha ja tollilao pidaja, vabatsooni valdaja ning tolliagentuuri tegevus.
 
 (6) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seadust käesolevas seaduses sätestatud erisustega.
 

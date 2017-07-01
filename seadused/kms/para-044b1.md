@@ -2,7 +2,7 @@
 
 (1) Maksuladustamine on nõukogu direktiivi 2006/112/EÜ V lisas nimetatud liidu kauba paigutamine maksuhalduri heakskiidetud kohta käibemaksusoodustuse kohaldamiseks. Maksuladu on koht, kus toimub maksuladustamine.
 
-(2) Maksulaopidajal peab olema tagatis maksuladustatud kaubalt tekkida võiva maksukohustuse täitmise tagamiseks. Tagatis esitatakse ja vabastatakse, seda kasutatakse ning selle suurus arvutatakse tollieeskirjades tollilao tagatise kohta sätestatud korras, arvestades maksulao erisusi.
+(2) Maksulaopidajal peab olema tagatis maksuladustatud kaubalt tekkida võiva maksukohustuse täitmise tagamiseks. Maksukorralduse seaduses reguleerimata juhtudel kohaldatakse tagatise esitamisele, aktsepteerimisele, vabastamisele, kasutamisele ja selle suuruse arvutamisele tollialastes õigusaktides tollivõla kohta sätestatut.
 
 (3) Maksulao pidamiseks on vaja maksuhalduri luba. Maksuladu pidada sooviv isik esitab kirjaliku taotluse, milles on maksulao pidamise loa saamiseks vajalik informatsioon.
 

@@ -4,9 +4,9 @@
 
 - 1) liidu kauba võõrandamine koos selle toimetamisega väljaspool liidu tolliterritooriumi asuvasse sihtkohta kauba võõrandaja või välisriigi isikust kauba soetaja poolt;
 
-- 2) imporditollimaksudest osalise vabastusega ajutise importimise tolliprotseduuril oleva liiduvälise kauba taasväljavedu liidu tolliterritooriumilt reekspordi tollikäitlusviisiga;
+- 2) imporditollimaksudest osalise vabastusega ajutise impordi tolliprotseduuril oleva liiduvälise kauba reeksport liidu tolliterritooriumilt;
 
-- 3) peatamissüsteemiga seestöötlemise tolliprotseduuril oleva liiduvälise kauba reeksport liidu tolliterritooriumilt või toimetamine liiduvälisesse riiki suunduvale vee- või õhusõidukile kaasavõetava varuna või tarbevaruna reekspordi tollikäitlusviisiga;
+- 3) seestöötlemise tolliprotseduuril oleva liiduvälise kauba reeksport liidu tolliterritooriumilt või toimetamine liiduvälisesse riiki suunduvale vee- või õhusõidukile kaasavõetava varuna, varuosadena, lisavarustusena või tarbevaruna;
 
 - 4) välistöötlemise tolliprotseduuriga liidu tolliterritooriumilt väljaveetud kauba võõrandamine ja selle suhtes tolliprotseduuri lõpetamine;
 
@@ -24,8 +24,8 @@
 
 (3) Ühendusevälise riigi füüsilisele isikule võõrandatava kauba ekspordina käsitamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
-(4) Kauba ekspordina käsitatakse ka kauba võõrandamist ühendusevälisesse riiki suunduvale reisijale reisijate liikluseks avatud rahvusvahelise lennujaama tollikontrolli tsoonis asuvas müügipunktis.
+(4) Kauba ekspordina käsitatakse ka kauba võõrandamist ühendusevälisesse riiki suunduvale reisijale rahvusvaheliseks liikluseks avatud lennujaama ainult reisijatele ettenähtud alal asuvas müügipunktis.
 
 (5) Kauba eksporti tõendatakse kauba ühendusest väljatoimetamist ja kauba võõrandamist tõendavate dokumentidega. Maksuhalduril on õigus nõuda kauba eksporti tõendavaid lisadokumente.
 
-(6) Reisijate liikluseks avatud rahvusvahelise lennujaama tollikontrolli tsoonis asuvas müügipunktis võõrandatava kauba ekspordina käsitamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
+(6) Rahvusvahelise lennujaama ainult reisijatele ettenähtud alal asuvas müügipunktis võõrandatava kauba ekspordina käsitamise korra kehtestab valdkonna eest vastutav minister määrusega.

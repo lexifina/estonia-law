@@ -1,6 +1,6 @@
 # § 7. Gaasi import, ülekanne, jaotamine ja müük
 
-(1) Gaasi import on gaasile vabasse ringlusse lubamise tolliprotseduuri kohaldamine EÜ Nõukogu määruse 2913/92/EMÜ, millega kehtestatakse ühenduse tolliseadustik (EÜT L 302, 19.10.1992, lk 1–50), tähenduses.
+(1) Gaasi import on gaasile vabasse ringlusse lubamise tolliprotseduuri kohaldamine Euroopa Parlamendi ja nõukogu määruse (EL) nr 952/2013, millega kehtestatakse liidu tolliseadustik (ELT L 269, 10.10.2013, lk 1–101), tähenduses.
 
 (2) Gaasi ülekanne käesoleva seaduse tähenduses on gaasi transportimine kõrgsurvetorustiku kaudu tarbijapaigaldisteni või kokkulepitud liitumispunktini. Gaasi ülekandeks ei peeta tootmisetapi torustiku ega kõrgsurvetorustiku osa kasutamist gaasi kohalikuks jaotamiseks.
 

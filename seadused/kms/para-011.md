@@ -16,6 +16,6 @@
 
 (5) Kui mõni käesoleva paragrahvi lõikes 1 nimetatud toiminguist oli tehtud enne maksukohustuslase kohustuste tekkimist (§ 24), peab maksukohustuslane arvestama tehingu maksustatavalt väärtuselt käibemaksu vaid juhul, kui kaup lähetati ostjale või tehti talle kättesaadavaks või teenus osutati eelnimetatud kohustuste kehtimise ajal.
 
-(6) Kauba importimisel käesoleva seaduse § 6 lõike 1 punktides 1 ja 2 nimetatud juhtudel on importimise ajaks päev, mil kaup vabastatakse ühenduse tolliseadustiku tähenduses, käesoleva seaduse § 6 lõike 1 punktis 3 nimetatud juhtudel tollivõla tekkimise päev ja käesoleva seaduse § 6 lõikes 4 nimetatud juhul päev, mil kaup toimetati Eestisse.
+(6) Kauba importimisel käesoleva seaduse § 6 lõike 1 punktides 1 ja 2 nimetatud juhtudel on importimise ajaks päev, mil kaup vabastatakse tolliseadustiku tähenduses, käesoleva seaduse § 6 lõike 1 punktis 3 nimetatud juhtudel tollivõla tekkimise päev ja käesoleva seaduse § 6 lõikes 4 nimetatud juhul päev, mil kaup toimetati Eestisse.
 
 (7) Sellise korduskasutuspakendi, millele on pakendiseaduse alusel määratud tagatisraha ja mis ei ole arvatud kauba maksustatava väärtuse hulka ning mis on maksukohustuslasest tootjale kalendriaasta jooksul tagastamata, käive loetakse tekkinuks 31. detsembril. Käibe suurus võrdub kalendriaasta jooksul tagastamata korduskasutuspakendite tagatisraha summaga.

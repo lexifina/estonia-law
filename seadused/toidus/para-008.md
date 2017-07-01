@@ -18,7 +18,7 @@
 
 - 8) ettevõte, kus tegeletakse väljaspool Euroopa Liidu territoriaalvett rahvusvahelisi vedusid teostava laeva Euroopa Liidu õigusaktides sätestatud nõuetele mittevastava loomse toiduga (edaspidi mittenõuetekohane loomne toit) varustamisega;
 
-- 9) ettevõte, kus tegeletakse mittenõuetekohase loomse toidu ladustamisega vabatsoonis, vabalaos või tollilaos.
+- 9) ettevõte, kus tegeletakse mittenõuetekohase loomse toidu ladustamisega vabatsoonis või tollilaos.
 
 (2) Tegevusluba annab ettevõtjale õiguse majandustegevuse alustamiseks ja teostamiseks tegevusloas märgitud ettevõttes või ettevõtte osas.
 

@@ -22,6 +22,6 @@
 
 (8) Mitteloomse sööda ühendusevälisest riigist Eestisse toimetamisest teavitamise korra, teavitamise avalduse sisu- ja vorminõuded ning avaldusele lisatavate dokumentide loetelu kehtestab valdkonna eest vastutav minister.
 
-(9) Mitteloomse sööda ühendusevälisest riigist Eestisse toimetamise korral on selle vabasse ringlusse lubamine, Eesti kaudu Euroopa Liidu teise liikmesriiki toimetamine või tollikontrolli all töötlemine lubatud Veterinaar- ja Toiduameti nõusolekul.
+(9) Mitteloomse sööda ühendusevälisest riigist Eestisse toimetamise korral on selle vabasse ringlusse lubamine, Eesti kaudu Euroopa Liidu teise liikmesriiki toimetamine või seestöötlemine lubatud Veterinaar- ja Toiduameti nõusolekul.
 
-(10) Seestöötlemise ja tollikontrolli all töötlemise tolliprotseduuri on lubatud kohaldada üksnes juhul, kui sööta töötleb käesoleva seaduse alusel teatamis- või loakohustuse täitnud ettevõtja.
+(10) Seestöötlemise tolliprotseduuri on lubatud kohaldada üksnes juhul, kui sööta töötleb käesoleva seaduse alusel teatamis- või loakohustuse täitnud ettevõtja.
