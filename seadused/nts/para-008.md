@@ -10,6 +10,6 @@ Valla- või linnavolikogu:
 
 - 4) konsulteerib selle olemasolul noortevolikoguga noorsootöö kavandamisel, teostamisel ja hindamisel;
 
-- 5) kinnitab valla või linna haldusterritooriumil projektlaagri pidamise tingimused ja korra ning projektlaagri pidamise loa väljastamise korra;
+- 5) [Kehtetu]
 
 - 6) täidab teisi noorsootöö korraldamise ülesandeid oma haldusterritooriumil.

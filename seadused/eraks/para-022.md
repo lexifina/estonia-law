@@ -10,7 +10,7 @@
 
 (2²) [Kehtetu]
 
-(2³) Huvikooli kulude osaline katmine toimub huvikooli seaduse § 21 lõikes 4 sätestatud alustel.
+(2³) [Kehtetu]
 
 (3) Kui erakool on tegevustoetust taotlenud ning tegevustoetuse eraldamine on riiklikult vajalik, kaetakse erakooli vastaval õppekaval kõrgharidustaseme õppe läbiviimise kulud tegevustoetuse mahus riigi rakenduskõrgkoolidele ja avalik-õiguslikele ülikoolidele õigusaktidega kehtestatud alusel, tingimustel ja korras.
 
