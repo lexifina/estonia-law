@@ -10,8 +10,10 @@
 
 - 3) muudel seadusega ettenähtud juhtudel.
 
-(1¹) Maksuhaldur võib nõuda kauba tollijärelevalve all hoidmisel ja selle vabasse ringlusse lubamisel tollivõla tekkimisega seoses tasumisele kuuluvate maksude tagamist. Tagatise esitamine, vabastamine ja kasutamine ning tagatise suuruse arvutamine toimub tollieeskirjades sätestatud korras.
+(1¹) Maksuhaldur võib nõuda kauba tollijärelevalve all hoidmisel ja selle vabasse ringlusse lubamisel tollivõla tekkimisega seoses tasumisele kuuluvate maksude tagamist.
 
 (2) Tagatist ei nõuta, kui nõue on alla 64 euro.
 
 (3) Tagatist ei nõuta riigi-, valla- ja linnaasutuselt.
+
+(4) Tollivõla tekkimisega seoses tasumisele kuuluvate tollimaksust erinevate maksude tasumise tagamiseks nõutava tagatise suuruse määramise ja arvutamise alused kehtestab valdkonna eest vastutav minister määrusega.

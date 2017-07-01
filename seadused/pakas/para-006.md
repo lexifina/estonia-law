@@ -16,4 +16,4 @@
 
 (5) Kui maksustamisperioodil on taaskasutatava pakendi kogus väiksem käesoleva seaduse § 8 lõikes 1 sätestatud määrast, tuleb aktsiis tasuda selle määra ja sellest määrast väiksema tegelikult taaskasutatud pakendi koguse vahe eest.
 
-(6) Pakendi sisseveol muudel juhtudel, kui sellega kaasneb tollivõla tekkimine ühenduse tolliseadustiku mõistes, tekib maksukohustus võlgnikul tollivõla tekkimise päeval.
+(6) Pakendi sisseveol muudel juhtudel, kui sellega kaasneb tollivõla tekkimine tolliseadustiku mõistes, tekib maksukohustus võlgnikul tollivõla tekkimise päeval.

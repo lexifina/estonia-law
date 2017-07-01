@@ -18,7 +18,7 @@
 
 - 5) isiku ja tema juhtimis- ja kontrollorgani liikmete ning äripartnerite ärialasest reputatsioonist, samuti isiku esitatud käesolevas lõikes nimetatud andmete ja dokumentide usaldusväärsusest ja tõepärasusest;
 
-- 6) isiku ja tema juhtimis- ja kontrollorgani liikmete poolt toime pandud maksuseaduste, tollieeskirjade ja käesoleva seaduse rikkumise juhtumitest;
+- 6) isiku ja tema juhtimis- ja kontrollorgani liikmete poolt toime pandud maksuseaduste, tollialaste õigusaktide ja käesoleva seaduse rikkumise juhtumitest;
 
 - 7) esitatavatest andmetest ja dokumentidest, mis tõendavad vastavust käesoleva seaduse § 3 lõikes 1 sätestatud nõuetele.
 
@@ -28,7 +28,7 @@
 
 - 1) isikul ja tema juhtimis- ja kontrollorgani liikmetel ning äripartneritel on laitmatu ärialane reputatsioon;
 
-- 2) isik ja tema juhtimis- ja kontrollorgani liikmed kokku ei ole viimase kolme aasta jooksul toime pannud mitut maksuseaduste, tollieeskirjade ega käesoleva seaduse rikkumist ning isiku ega tema juhtimis- ega kontrollorgani liikme suhtes ei ole alustatud maksuseaduste, tollieeskirjade ega käesoleva seaduse rikkumise süüteomenetlust;
+- 2) isik ja tema juhtimis- ja kontrollorgani liikmed kokku ei ole viimase kolme aasta jooksul toime pannud mitut maksuseaduste, tollialaste õigusaktide ega käesoleva seaduse rikkumist ning isiku ega tema juhtimis- ega kontrollorgani liikme suhtes ei ole alustatud maksuseaduste, tollialaste õigusaktide ega käesoleva seaduse rikkumise süüteomenetlust;
 
 - 3) isikul ei ole maksuvõlga ega ajatatud maksuvõlga.
 

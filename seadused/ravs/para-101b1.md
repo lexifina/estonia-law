@@ -2,7 +2,7 @@
 
 (1) Ravimiametil on õigus järelevalve teostamisel oma ettekirjutusega:
 
-- 1) peatada ravimi müük ja väljastamine, muu hulgas tolliseaduse tähenduses kauba ajutise ladustamise kohas, tollilaos, vabatsoonis ja vabalaos, kui Ravimiametil on põhjendatud kahtlus, et ravim võib olla võltsitud või ohustada inimese või looma elu või tervist või keskkonda;
+- 1) peatada ravimi müük ja väljastamine, muu hulgas tolliseaduse tähenduses kauba ajutise ladustamise kohas, tollilaos ja vabatsoonis, kui Ravimiametil on põhjendatud kahtlus, et ravim võib olla võltsitud või ohustada inimese või looma elu või tervist või keskkonda;
 
 - 2) lõpetada ravimi turustamine või väljastamine ning vajaduse korral nõuda ravimi turult kõrvaldamist, kui ravim ei vasta müügiloa andmise aluseks olnud tingimustele, ravimi käitlemisel ei ole järgitud kehtivaid nõudeid, ravim on defektne või võltsitud, ravimil puudub kehtiv müügiluba või kui ilmnevad asjaolud, mis kinnitavad, et ravim võib olla inimese või looma elule või tervisele või keskkonnale ohtlik;
 
@@ -14,7 +14,7 @@
 
 (2) Ravimiametil on õigus riikliku ja haldusjärelevalve teostamisel teha vajaduse korral kontrolloste isikule ette teatamata.
 
-(3) Ravimiametil on õigus siseneda järelevalve teostamise eesmärgil kontrollitavasse kohta, sealhulgas müügiloa hoidja või tema esindaja asukohta, ravimi tootja kvaliteedikontrolli teostamise kohta, kauba ajutise ladustamise kohta, tollilattu, vabatsooni, vabalattu ja inimtervishoius kasutatava ravimi abiaine tootja ning importija tegutsemiskohta.
+(3) Ravimiametil on õigus siseneda järelevalve teostamise eesmärgil kontrollitavasse kohta, sealhulgas müügiloa hoidja või tema esindaja asukohta, ravimi tootja kvaliteedikontrolli teostamise kohta, kauba ajutise ladustamise kohta, tollilattu, vabatsooni ja inimtervishoius kasutatava ravimi abiaine tootja ning importija tegutsemiskohta.
 
 (4) Ravimiametil on õigus ravimite kvaliteedi ja ravimite valmistamiseks kasutatavate ainete kvaliteedi kontrollanalüüsiks nõuda ja saada tasuta proove.
 

@@ -1,12 +1,12 @@
 # § 105. Tasumine ja tasaarvestamine
 
-(1) Maksukohustuslane on kohustatud maksusumma ja maksu kõrvalkohustustest tulenevad summad (§ 31) tasuma selleks määratud kontole. Maksuseaduses või tollieeskirjades ettenähtud juhtudel tasutakse maks maksuhaldurile sularahas või maksumärkide ostmise teel maksuseaduses või tollieeskirjades sätestatud tähtpäevaks või seadusega ettenähtud juhtudel maksuhalduri määratud tähtpäevaks. Käesolevas lõikes sätestatut ei kohaldata, kui maksukohustuslane esitab maksudeklaratsiooni (§ 85) tähtaja jooksul ning tema rahalised kohustused on võimalik tasaarvestada tagastusnõudega (§ 33).
+(1) Maksukohustuslane on kohustatud maksusumma ja maksu kõrvalkohustustest tulenevad summad (§ 31) tasuma selleks määratud kontole. Maksuseaduses või tollialastes õigusaktides ettenähtud juhtudel tasutakse maks maksuhaldurile sularahas või maksumärkide ostmise teel maksuseaduses või tollialastes õigusaktides sätestatud tähtpäevaks või seadusega ettenähtud juhtudel maksuhalduri määratud tähtpäevaks. Käesolevas lõikes sätestatut ei kohaldata, kui maksukohustuslane esitab maksudeklaratsiooni (§ 85) tähtaja jooksul ning tema rahalised kohustused on võimalik tasaarvestada tagastusnõudega (§ 33).
 
 (1¹) Käesoleva seaduse § 1 lõikes 6 nimetatud rahaline kohustus tasutakse selleks määratud pangakontole. Kui tasuma kohustavas dokumendis on märgitud viitenumber, tuleb see kohustuse tasumisel märkida.
 
 (2) Maksukohustuslasel on õigus tulevikus tekkivate rahaliste kohustuste tähtaegse tasumise kindlustamiseks teha maksuhaldurile makseid enne rahalise kohustuse tasumise tähtpäeva või jätta muul viisil tekkinud tagastusnõue (§ 33) tulevaste rahaliste kohustuste katteks.
 
-(3) Maksuseaduses või tollieeskirjades sätestatud rahalise kohustuse tasumise tähtpäeval või seadusega ettenähtud juhtudel maksuhalduri määratud tähtpäeval tasaarvestab maksuhaldur maksudeklaratsiooni alusel maksukohustuslase rahalised kohustused tema tagastusnõudega (§ 33). Rahalise kohustuse tasumise tähtpäeval toimub tasaarvestamine jooksvalt ilma maksukohustuslase sellekohase taotluseta.
+(3) Maksuseaduses või tollialastes õigusaktides sätestatud rahalise kohustuse tasumise tähtpäeval või seadusega ettenähtud juhtudel maksuhalduri määratud tähtpäeval tasaarvestab maksuhaldur maksudeklaratsiooni alusel maksukohustuslase rahalised kohustused tema tagastusnõudega (§ 33). Rahalise kohustuse tasumise tähtpäeval toimub tasaarvestamine jooksvalt ilma maksukohustuslase sellekohase taotluseta.
 
 (4) Maksuteate (§ 88) alusel tasumisele kuuluva või maksuotsusega (§ 95) määratud maksusumma tasaarvestamine maksukohustuslase tagastusnõudega toimub 30 päeva möödumisel haldusakti kättetoimetamisest arvates, kui maksukohustuslane ei taotle varasemat tasumist.
 

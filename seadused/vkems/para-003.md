@@ -1,10 +1,10 @@
 # § 3. Erimärgistamise korraldus
 
-(1) Eestisse on lubatud importida eriotstarbelist diislikütust, mis on eelnevalt välisriigis lisaainetega erimärgistatud, ning diislikütust, mis erimärgistatakse enne importi tolliterminalis, tollilaos või aktsiisilaos.
+(1) Eestisse on lubatud importida eriotstarbelist diislikütust, mis on eelnevalt välisriigis lisaainetega erimärgistatud, ning diislikütust, mis erimärgistatakse enne importi ajutise ladustamise kohas, tollilaos või aktsiisilaos.
 
 (2) Välisriigis erimärgistatud eriotstarbelise diislikütuse erimärgistuse vastavuse eest käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatule vastutab eriotstarbelise diislikütuse importija.
 
-(3) Impordiks ettenähtud diislikütus erimärgistatakse tolliterminalis, tollilaos või aktsiisilaos. Diislikütuse erimärgistamise eest tolliterminalis, tollilaos või aktsiisilaos vastutab vastavalt tolliterminali, tollilao või aktsiisilao pidaja.
+(3) Impordiks ettenähtud diislikütus erimärgistatakse ajutise ladustamise kohas, tollilaos või aktsiisilaos. Diislikütuse erimärgistamise eest ajutise ladustamise kohas, tollilaos või aktsiisilaos vastutab vastavalt ajutise ladustamise koha, tollilao või aktsiisilao pidaja.
 
 (4) Eestis toodetav ja teisest liikmesriigist Eestisse sisseveetav diislikütus erimärgistatakse aktsiisilaos hiljemalt kütuse väljastamisel.
 

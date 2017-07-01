@@ -22,7 +22,7 @@
 
 - 10) ühelt füüsiliselt isikult teisele füüsilisele isikule saadetud kuni 500 grammi kohvi või 200 grammi kohviekstrakti või -essentsi ja 100 grammi teed või 40 grammi tee-ekstrakti või -essentsi ühe kuni 45 euro väärtusega saadetise kohta.
 
-(2) Nõukogu määruses (EÜ) nr 1186/2009, millega kehtestatakse ühenduse tollimaksuvabastuse süsteem (ELT L 324, 10.12.2009, lk 23–57), välja arvatud artiklites 23, 24, 42, 44–52, 57, 58 ning artiklite 67 lõike 1 punktis a ja 68 lõike 1 punktis a nimetatud kaupade importi ei maksustata käibemaksuga tollimaksuvabastuse kohaldamiseks sätestatud tingimustel. Ühenduse tolliseadustiku 6. jaotise 2. peatükis nimetatud tollisoodustusega kaupade importi ei maksustata käibemaksuga juhul, kui kauba on reimportinud selle kauba eksportinud isik. Nimetatud kaupade importi ei maksustata käibemaksuga ka käesoleva seaduse § 6 lõikes 4 nimetatud impordi puhul, kui see on kooskõlas tollimaksuvabastuse kohaldamise nõuetega.
+(2) Nõukogu määruses (EÜ) nr 1186/2009, millega kehtestatakse ühenduse tollimaksuvabastuse süsteem (ELT L 324, 10.12.2009, lk 23–57), välja arvatud artiklites 23, 24, 42, 44–52, 57 ja 58 ning artikli 67 lõike 1 punktis a ja artikli 68 lõike 1 punktis a, nimetatud kaupade ja tolliseadustiku 6. jaotise 2. peatükis nimetatud tollisoodustusega kaupade importi ei maksustata käibemaksuga tollimaksuvabastuse kohaldamiseks sätestatud tingimustel. Tolliseadustiku 6. jaotise 2. peatüki 1. jaos nimetatud tollisoodustusega kaupade importi ei maksustata käibemaksuga juhul, kui kauba on reimportinud selle kauba eksportinud isik. Käesolevas lõikes nimetatud kaupade importi ei maksustata käibemaksuga ka käesoleva seaduse § 6 lõikes 4 nimetatud impordi puhul, kui see on kooskõlas tollimaksuvabastuse kohaldamise nõuetega.
 
 (2¹) Käibemaksuga ei maksustata kauba importi liiduvälise kauba vabasse ringlusse lubamise tolliprotseduurile suunamisel, kui on täidetud järgmised tingimused:
 
@@ -34,7 +34,7 @@
 
 - 4) kauba importija või teda esindav tolliagentuur tõendab importimisel kavatsust toimetada kaup teise liikmesriiki seal registreeritud maksukohustuslasele või piiratud maksukohustuslasele ning pärast toimetamist esitab tollile kauba ühendusesisest käivet tõendavad dokumendid;
 
-- 5) käesolevas lõikes sätestatud tingimuste mittetäitmisel tekkida võiva maksukohustuse täitmise tagamiseks on esitatud tagatis. Tagatis esitatakse ja vabastatakse, seda kasutatakse ning selle suurus arvutatakse tollieeskirjades sätestatud korras.
+- 5) käesolevas lõikes sätestatud tingimuste mittetäitmisel tekkida võiva maksukohustuse täitmise tagamiseks on esitatud tagatis. Tagatis esitatakse ja vabastatakse, seda kasutatakse ning selle suurus arvutatakse tollialastes õigusaktides sätestatud korras.
 
 (2²) Kauba importijat esindava tolliagentuuri poolt kauba toimetamist teise liikmesriigi maksukohustuslasele käsitatakse käesoleva paragrahvi lõike 2¹ punktis 3 sätestatud tingimust arvestades tolliagentuuri ühendusesisese käibena.
 

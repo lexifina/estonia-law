@@ -2,7 +2,7 @@
 
 (1) Maksukohustuslase poolt tasumisele kuuluv käibemaksusumma on maksustamisperioodil käesoleva seaduse § 3 lõikes 4 ning lõike 6 punktides 5 ja 6 nimetatud tehingutelt või toimingutelt arvestatud käibemaks, millest on maha arvatud maksustatava käibe tarbeks, samuti ettevõtlusega seotud § 4 lõikes 2 nimetatud tehingute või toimingute või välisriigis toimuva ettevõtluse, välja arvatud maksuvaba käibena käsitatavad tehingud (§ 16), tarbeks kasutatava kauba või teenuse sama maksustamisperioodi sisendkäibemaks. Maha võib arvata ka ühendusevälise riigi isikule osutatava käesoleva seaduse § 16 lõike 2 punktides 1 ja 6 või lõikes 2¹ nimetatud teenuse tarbeks kasutatava kauba või teenuse sama maksustamisperioodi sisendkäibemaksu.
 
-(2) Arvestatud käibemaks on maksukohustuslase tehtud käesoleva seaduse § 3 lõikes 4 ning lõike 6 punktides 5 ja 6 nimetatud tehingute ja toimingute maksustatavalt väärtuselt arvutatud käibemaks. Arvestatud käibemaksu hulka ei arvata tollieeskirjade kohaselt tasutud käibemaksu.
+(2) Arvestatud käibemaks on maksukohustuslase tehtud käesoleva seaduse § 3 lõikes 4 ning lõike 6 punktides 5 ja 6 nimetatud tehingute ja toimingute maksustatavalt väärtuselt arvutatud käibemaks. Arvestatud käibemaksu hulka ei arvata tollialaste õigusaktide kohaselt tasutud käibemaksu.
 
 (3) Sisendkäibemaks on maksukohustuslase poolt:
 
@@ -36,4 +36,4 @@
 
 (12) Piiratud maksukohustuslase poolt tasumisele kuuluv käibemaksusumma on maksustamisperioodil käesoleva seaduse § 3 lõikes 5 nimetatud toimingutelt arvestatud käibemaks.
 
-(13) Käibemaksusumma arvestamisel lähtutakse käesoleva seaduse § 11 kohaselt määratud päeval kehtivast maksumäärast. Kui kauba impordi puhul on käibemaksusumma arvestamiseks vajalikud andmed väljendatud välisvaluutas, määratakse vahetuskurss tolliväärtuse arvutamist reguleerivate ühenduse tolliseadustiku sätete kohaselt. Kui muu tehingu puhul on käibemaksu arvestamiseks vajalikud andmed väljendatud välisvaluutas, kohaldatakse käesoleva seaduse § 11 kohaselt määratud päeval kehtivat Euroopa Keskpanga määratud euro vahetuskurssi.
+(13) Käibemaksusumma arvestamisel lähtutakse käesoleva seaduse § 11 kohaselt määratud päeval kehtivast maksumäärast. Kui kauba impordi puhul on käibemaksusumma arvestamiseks vajalikud andmed väljendatud välisvaluutas, määratakse vahetuskurss tolliväärtuse arvutamist reguleerivate tolliseadustiku sätete kohaselt. Kui muu tehingu puhul on käibemaksu arvestamiseks vajalikud andmed väljendatud välisvaluutas, kohaldatakse käesoleva seaduse § 11 kohaselt määratud päeval kehtivat Euroopa Keskpanga määratud euro vahetuskurssi.

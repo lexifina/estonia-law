@@ -8,9 +8,9 @@
 
 - 3) kütuse käitlemine on tarbimisse lubatud kütuse müük või müügiks pakkumine (edaspidi müük), vedu, hoiuteenuse osutamine ja ladustamine ning kütuse import, eksport ja tootmine;
 
-- 4) kütuse import on kütusele vabasse ringlusse lubamise tolliprotseduuri kohaldamine EÜ Nõukogu määruse 2913/92/EMÜ, millega kehtestatakse ühenduse tolliseadustik (EÜT L 302, 19.10.1992, lk 1–50) (edaspidi ühenduse tolliseadustik), tähenduses;
+- 4) kütuse import on kütusele vabasse ringlusse lubamise tolliprotseduuri kohaldamine Euroopa Parlamendi ja nõukogu määruse (EL) nr 952/2013, millega kehtestatakse liidu tolliseadustik (ELT L 269, 10.10.2013, lk 1–101) (edaspidi tolliseadustik), tähenduses;
 
-- 5) kütuse eksport on kütusele ekspordi tolliprotseduuri kohaldamine ühenduse tolliseadustiku tähenduses;
+- 5) kütuse eksport on kütusele ekspordi tolliprotseduuri kohaldamine tolliseadustiku tähenduses;
 
 - 6) kütuse hoiuteenuse osutamine on isiku poolt tema majandustegevuse raames teisele isikule kuuluva kütuse hoidmine ja ladustamine, välja arvatud riigikaitseülesannete täitmiseks vajalike vahendite ja varu hoidmine riigikaitseseaduse tähenduses;
 

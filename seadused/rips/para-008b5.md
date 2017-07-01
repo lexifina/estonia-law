@@ -10,7 +10,7 @@
 
 - 1) sõidukile, mis veab rahvusvahelise delegatsiooni liiget või välisriikide diplomaatilise esinduse või konsulaarasutuse töötajat;
 
-- 2) sõidukile, mille veoseks on tolliseaduse § 59¹ lõike 2 alusel kehtestatud ajatundlike kaupade nomenklatuuris olev kaup;
+- 2) sõidukile, mille veoseks on ajatundlikud kaubad tolliseaduse tähenduses;
 
 - 3) sõidukile, millel on eelisjärjekorras piiriületuseks rahvusvahelisest kokkuleppest või välislepingust tulenev õigus;
 
@@ -18,13 +18,13 @@
 
 - 5) sõidukile, mille piiriületuseks on muu mõjuv ja kiireloomuline vajadus.
 
-(5) Piiriületuse ootejärjekorda võib pidada sõidukite kategooriate ja piiriületuse põhjuste, sealhulgas komisjoni määruses 2454/93/EMÜ, millega kehtestatakse rakendussätted nõukogu määrusele 2913/92/EMÜ, millega kehtestatakse ühenduse tolliseadustik (EÜT L 253, 11.10.1993, lk 1–766), nimetatud volitatud ettevõtjate (AEO) kaupa. Loetelu sõidukite kategooriatest ja piiriületuse põhjustest, mille alusel piiriületuse järjekorda peetakse, sätestatakse andmekogu põhimääruses.
+(5) Piiriületuse ootejärjekorda võib pidada sõidukite kategooriate ja piiriületuse põhjuste, sealhulgas Euroopa Parlamendi ja nõukogu määruses (EL) nr 952/2013, millega kehtestatakse liidu tolliseadustik (ELT L 269, 10.10.2013, lk 1–101), nimetatud volitatud ettevõtjate kaupa. Loetelu sõidukite kategooriatest ja piiriületuse põhjustest, mille alusel piiriületuse järjekorda peetakse, sätestatakse andmekogu põhimääruses.
 
 (5¹) Eraldi järjekorras piiriületuseks võib võtta ootejärjekorra koha sõidukile, millega veetava kauba eksportija on ka kauba omanik, kui kauba eksportijal ja temaga veolepingu sõlminud isikul on volitatud ettevõtja staatus ning selle sõidukiga ei veeta samal ajal volitatud ettevõtjale mittekuuluvat kaupa.
 
 (5²) Ootejärjekorra koha kasutamiseks käesoleva paragrahvi lõikes 5¹ nimetatud juhul peab isik olema andnud tollile nõusoleku esitada kauba ekspordi tollideklaratsiooni andmed teise riigi tollile, kui see on kiire piiriületuse võimaldamise tingimuseks teises riigis.
 
-(5³) Käesoleva paragrahvi lõikes 5¹ nimetatud ootejärjekorra koha kasutamise õiguse võib toll peatada kuni üheks aastaks, kui volitatud ettevõtja on võtnud ootejärjekorra koha valel alusel või rikkunud tollieeskirju.
+(5³) Käesoleva paragrahvi lõikes 5¹ nimetatud ootejärjekorra koha kasutamise õiguse võib toll peatada kuni üheks aastaks, kui volitatud ettevõtja on võtnud ootejärjekorra koha valel alusel või rikkunud tollialaseid õigusakte.
 
 (6) Nende sõidukite, mis ei ole mootorsõidukid liiklusseaduse tähenduses, ega kindlal marsruudil liikuvate liiniveo busside ühistranspordiseaduse tähenduses piiriületuse ootejärjekorda ei peeta ja nende andmeid ei töödelda andmekogus.
 

@@ -30,11 +30,11 @@
 
 - 6¹) kaup, mis võõrandatakse Eestis asuvale rahvusvahelisele sõjalisele peakorterile, kui maksusoodustus on ette nähtud Riigikogus ratifitseeritud välislepingus, või ühises kaitsetegevuses osaleva NATO liikmesriigi, välja arvatud Eesti relvajõududele ja nendega kaasas olevale tsiviilkoosseisule ametikohustuste täitmiseks;
 
-- 7) vabatsoonis või vabalaos olev liiduväline kaup (ühenduse tolliseadustiku tähenduses), kui seda kaupa ei ole suunatud ühelegi tolliprotseduurile ning seda ei ole tarbitud ega kasutatud muudel kui tollieeskirjades ettenähtud juhtudel;
+- 7) [Kehtetu]
 
-- 8) vabatsooni või vabalattu paigutatud või muu liiduväline kaup, mis on suunatud tolliladustamise tolliprotseduurile, peatamissüsteemiga seestöötlemise tolliprotseduurile, transiidi tolliprotseduurile või imporditollimaksudest täieliku vabastusega ajutise impordi tolliprotseduurile, või ajutiselt ladustatud liiduväline kaup tingimusel, et seda kaupa ei ole viidud tollijärelevalve alt ebaseaduslikult välja ja ei ole tarbitud ega kasutatud muudel kui tollieeskirjades ettenähtud juhtudel;
+- 8) liiduväline kaup, mis on suunatud tolliladustamise, vabatsooni, seestöötlemise, transiidi või imporditollimaksudest täieliku vabastusega ajutise impordi tolliprotseduurile, või ajutiselt ladustatud liiduväline kaup, tingimusel et seda kaupa ei ole viidud tollijärelevalve alt ebaseaduslikult välja ja ei ole tarbitud ega kasutatud muudel kui tollialastes õigusaktides tolliseadustiku tähenduses ettenähtud juhtudel;
 
-- 9) ekspordi eesmärgil vabatsooni või vabalattu toimetatav ja võõrandatav liidu kaup ja vabatsoonis või vabalaos olev liidu kaup, mis eksporditakse vahetult vabatsoonist või vabalaost kahe kuu jooksul vabatsooni või vabalattu toimetamisest arvates;
+- 9) ekspordi eesmärgil vabatsooni toimetatav ja võõrandatav liidu kaup ja vabatsoonis olev liidu kaup, mis eksporditakse vahetult vabatsoonist kahe kuu jooksul vabatsooni toimetamisest arvates;
 
 - 10) Eesti Pangale võõrandatav kuld;
 
@@ -88,7 +88,7 @@
 
 (6) Sõltumata käesoleva paragrahvi lõike 3 punktis 1 sätestatust, kohaldatakse nullprotsendilise käibemaksumäära asemel maksuvabastust järgmistel juhtudel:
 
-- 1) pärast ühenduse tolliseadustiku tähenduses eksportimist Eestisse tagasitoodud kauba asemel sellega sarnase kauba eksportimisel, kui asendatav kaup toodi Eestisse tagasi maksuvabalt käesoleva seaduse § 17 lõike 2 alusel;
+- 1) pärast tolliseadustiku tähenduses eksportimist Eestisse tagasitoodud kauba asemel sellega sarnase kauba eksportimisel, kui asendatav kaup toodi Eestisse tagasi maksuvabalt käesoleva seaduse § 17 lõike 2 alusel;
 
 - 2) Eestisse käesoleva paragrahvi lõike 3 alusel nullprotsendilise käibemaksumääraga või käesoleva seaduse § 17 alusel maksuvabalt imporditud kauba eksportimisel.
 

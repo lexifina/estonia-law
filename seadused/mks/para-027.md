@@ -10,7 +10,7 @@
 
 - 2²) maksulaopidaja nime, registrikoodi, maksulao pidamise loa registreerimisnumbri, maksulao aadressi ning loa peatamise ja kehtetuks tunnistamise kuupäeva;
 
-- 2³) tolliterminali, tollilao ja tolliagentuuri ning vabatsoonis ja vabalaos tegutsemise loa omaniku nime, registrikoodi, loa numbri, juriidilise aadressi ja tegevuskoha aadressi;
+- 2³) ajutise ladustamise koha, tollilao ja tolliagentuuri ning vabatsoonis tegutsemise loa omaniku nime, registrikoodi, loa numbri, juriidilise aadressi ja tegevuskoha aadressi;
 
 - 2⁴) printsipaali nime, registrikoodi, juriidilise aadressi ja tegevuskoha aadressi;
 

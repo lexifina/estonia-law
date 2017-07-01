@@ -10,7 +10,7 @@
 
 - 2) kütuse aktsiisilaost tarbimisse lubamisel, välja arvatud juhul, kui Euroopa Liidu liikmesriigist lähetatud kütus on ladustatud aktsiisilaos eraldi mahutis.
 
-(4) Kütus, mille vastavust kehtestatud nõuetele tuleb käesoleva paragrahvi lõikes 3 nimetatud juhtudel tõendada, paigutatakse Eestisse toimetamisel tollilattu, tolliterminali või aktsiisilattu.
+(4) Kütus, mille vastavust kehtestatud nõuetele tuleb käesoleva paragrahvi lõikes 3 nimetatud juhtudel tõendada, paigutatakse Eestisse toimetamisel tollilattu, ajutise ladustamise kohta, vabatsooni või aktsiisilattu.
 
 (5) Vastavussertifikaat või vastavusdeklaratsioon:
 

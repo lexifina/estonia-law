@@ -4,7 +4,7 @@
 
 (2) Käesolevas seaduses sätestatut kohaldatakse kõikidele riiklikele maksudele, kui maksuseaduses või maksualase teabevahetuse seaduses ei ole sätestatud teisiti.
 
-(3) Käesolevas seaduses sätestatut kohaldatakse kaupade importimisel ja eksportimisel tasumisele kuuluvatele maksudele, kui tollieeskirjades nõukogu määruse (EMÜ) nr 2913/92, millega kehtestatakse ühenduse tolliseadustik (EÜT L 302, 19.10.1992, lk 1–50), tähenduses ei ole sätestatud teisiti.
+(3) Käesolevas seaduses sätestatut kohaldatakse kaupade importimisel ja eksportimisel tasumisele kuuluvatele maksudele, kui tollialastes õigusaktides Euroopa Parlamendi ja nõukogu määruse (EL) nr 952/2013, millega kehtestatakse liidu tolliseadustik (ELT L 269, 10.10.2013, lk 1–101) (edaspidi tolliseadustik), tähenduses ei ole sätestatud teisiti.
 
 (4) Käesolevas seaduses sätestatut kohaldatakse kohalikele maksudele niivõrd, kuivõrd kohalike maksude seaduses ei ole sätestatud teisiti.
 

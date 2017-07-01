@@ -1,6 +1,6 @@
 # § 27. Tasu audiovisuaalse teose ja teose helisalvestise kasutamise eest isiklikeks vajadusteks
 
-(1) Käesoleva seaduse §-s 26 nimetatud tasu maksavad salvestusseadmete ja salvestuskandjate tootja, importija, müüja, isik, kes toob salvestusseadmeid ja -kandjaid Euroopa Ühenduse tolliterritooriumilt EÜ Nõukogu määruse 2913/92/EMÜ ühenduse tolliseadustiku kehtestamine (EÜT L 302, 19.10.1992, lk 1–50) mõistes Eestisse.
+(1) Käesoleva seaduse §-s 26 nimetatud tasu maksavad salvestusseadmete ja salvestuskandjate tootja, importija, müüja ning isik, kes toob salvestusseadmeid ja -kandjaid Euroopa Ühenduse tolliterritooriumilt Euroopa Parlamendi ja nõukogu määruse (EL) nr 952/2013, millega kehtestatakse liidu tolliseadustik (ELT L 269, 10.10.2013, lk 1–101), artikli 4 tähenduses Eestisse.
 
 (2) Müüja maksab tasu juhul, kui tootja, importija või isik, kes toob salvestusseadmeid ja -kandjaid Euroopa Ühenduse tolliterritooriumilt Eestisse, ei ole tasu maksnud.
 
