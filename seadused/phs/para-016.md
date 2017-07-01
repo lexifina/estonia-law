@@ -10,7 +10,7 @@
 
 - 4) eestkostetava või hooldatava lapse toetus;
 
-- 5) seitsme- ja enamalapselise pere vanema toetus.
+- 5) lasterikka pere toetus.
 
 (2) Ühekordsed peretoetused on:
 
