@@ -1,6 +1,6 @@
-# § 119. Alaealisega töölepingu sõlmimine seadusliku esindaja ja tööinspektori nõusolekuta
+# § 119. Alaealisega töölepingu sõlmimine seadusliku esindaja nõusolekuta ja alaealise tööle lubamine tööinspektori nõusolekuta
 
-(1) Alaealisega töölepingu sõlmimise eest tööandja poolt ilma seadusliku esindaja ja tööinspektori nõusolekuta –
+(1) Alaealisega töölepingu sõlmimise eest tööandja poolt ilma seadusliku esindaja nõusolekuta ja alaealise tööle lubamise eest tööinspektori nõusolekuta –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 
