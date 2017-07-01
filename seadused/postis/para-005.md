@@ -12,4 +12,4 @@
 
 (4) Universaalse postiteenuse osutaja on isik, kellele on väljastatud tegevusluba universaalse postiteenuse osutamiseks.
 
-(5) Universaalse postiteenuse osutaja on hädaolukorra seaduse § 34 lõike 2 punktis 18 nimetatud elutähtsa teenuse osutaja.
+(5) Universaalse postiteenuse osutaja on üldhuviteenuse osutaja majandustegevuse seadustiku üldosa seaduse tähenduses.

@@ -6,7 +6,7 @@
 
 - 2) vanglal – vangla territooriumil;
 
-- 3) Vabariigi Valitsuse kriisikomisjonil hädaolukorra lahendamiseks hädaolukorra piirkonnas;
+- 3) [Kehtetu]
 
 - 4) sisejulgeolekut tagaval asutusel – kõrgendatud turvameetmeid nõudva sündmuse julgestamiseks selle toimumise piirkonnas;
 

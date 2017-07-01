@@ -6,6 +6,8 @@
 
 (2¹) Vabariigi Valitsuse kaitsevalmiduse kõrgendamise korraldus, Riigikogu sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni väljakuulutamise ning kaitsevalmiduse kõrgendamise heaks kiitmise ja heakskiidu lõpetamise otsus, Vabariigi Presidendi sõjaseisukorra ning mobilisatsiooni väljakuulutamise otsus, samuti Vabariigi Valitsuse, peaministri, sisekaitseülema ja Kaitseväe juhataja või Kaitseväe juhataja volitatud ülema, samuti Kaitseväe juhataja volitatud rahvusvahelise organisatsiooni või välisriigi relvajõudude ülema kõrgendatud kaitsevalmiduse korraldamiseks ja sõjaseisukorra lahendamiseks ning mobilisatsiooni ja demobilisatsiooni eesmärgi saavutamiseks antud haldusakt esitatakse avaldamiseks viivitamata.
 
+(2²) Vabariigi Valitsuse eriolukorra väljakuulutamise ja lõpetamise, eriolukorra asjaolude muutmise ning eriolukorra väljakuulutamise põhjustanud hädaolukorra lahendamisega seotud korraldus esitatakse avaldamiseks viivitamata.
+
 (3) Terviktekstid koostab ja esitab avaldamiseks:
 
 - 1) Justiitsministeerium – seadused, Vabariigi Presidendi seadlused, Riigikogu otsused ning Vabariigi Valitsuse määrused ja korraldused;
@@ -25,6 +27,8 @@
 (6) Akt avaldatakse seitsme tööpäeva jooksul avaldamiseks esitamisest. Terviktekstid avaldatakse samal päeval algtekstiga, mille alusel terviktekstid koostati.
 
 (6¹) Käesoleva paragrahvi lõikes 2¹ nimetatud akt avaldatakse hiljemalt akti esitamisele järgneval päeval.
+
+(6²) Käesoleva paragrahvi lõikes 2² nimetatud korraldus avaldatakse hiljemalt korralduse esitamisele järgneval päeval.
 
 (7) Vigadega või nõuetele mittevastava akti avaldamise võib Riigi Teataja väljaandja peatada ja nõuda uue akti esitamist. Sel juhul peatub avaldamise tähtaeg kuni nõuetekohase akti saamiseni.
 

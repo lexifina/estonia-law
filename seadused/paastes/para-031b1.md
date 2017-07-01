@@ -1,5 +1,5 @@
-# § 31¹. Kaitseväe ja Kaitseliidu kaasamine päästetöösse
+# § 31¹. Kaitseväe ja Kaitseliidu kaasamine päästesündmuse lahendamisse
 
-(1) Kaitseväge ja Kaitseliitu võib kaasata päästetöösse.
+(1) Päästesündmuse lahendamisse võib kaasata Kaitseväge ja Kaitseliitu.
 
-(2) Kaitseväe ja Kaitseliidu päästetöösse kaasamise korra kehtestab Vabariigi Valitsus määrusega.
+(2) Päästesündmuse lahendamisse Kaitseväe ja Kaitseliidu kaasamise korra kehtestab Vabariigi Valitsus määrusega.

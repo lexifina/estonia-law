@@ -4,7 +4,7 @@
 
 - 1) kiirabi osutamist;
 
-- 2) riigi tervishoiuvaru moodustamist, hoidmist ja uuendamist;
+- 2) hädaolukorra seaduse § 11 ja riigikaitseseaduse § 5 lõike 4 alusel tervishoiuvaldkonna varu moodustamist, hoidmist ja uuendamist;
 
 - 3) tervishoiuteenuse kvaliteedi ekspertkomisjoni tegevust;
 

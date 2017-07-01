@@ -6,6 +6,8 @@
 
 (3) Dokumendi väljaandja võib dokumenti kantava sertifikaadi väljaandmiseks anda lepingu alusel üle kohustusi e-identimise ja e-tehingute usaldusteenuste seaduse nõuete kohasesse usaldusnimekirja kantud kvalifitseeritud usaldusteenuse osutajale.
 
+(3¹) Käesoleva seaduse alusel välja antud dokumentidele kantud sertifikaadiga digitaalset tuvastamist ja digitaalset allkirjastamist võimaldava sertifitseerimisteenuse osutaja on hädaolukorra seaduse § 36 lõike 1 punktis 8 nimetatud elutähtsa teenuse osutaja.
+
 (4) Dokumendi väljaandja võib dokumenti kantava digitaalset tuvastamist võimaldava sertifikaadi tehnilise moodustamise anda lepingu alusel üle sellealast pädevust omavale teenuse osutajale.
 
 (5) Digitaalset allkirjastamist võimaldava sertifikaadi dokumenti kandmisel ei kanta sertifikaati kasutusvaldkonna piirangute kirjeldust.

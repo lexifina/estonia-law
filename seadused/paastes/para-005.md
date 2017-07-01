@@ -34,4 +34,4 @@
 
 (3¹) Käesoleva paragrahvi lõike 1 punktis 1¹ sätestatud ülesande täitmisel lähtutakse politsei ja piirivalve seaduse § 3 lõikes 4¹ sätestatud kiirema abi põhimõttest.
 
-(4) Hädaabiteate menetlemise korra ja hädaabiteadete menetlemiseks vajalikele vahenditele esitatavad nõuded kehtestab Vabariigi Valitsus määrusega.
+(4) Hädaabiteadete menetlemise korra ja hädaabiteadete menetlemise toimimisele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
