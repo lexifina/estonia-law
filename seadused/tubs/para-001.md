@@ -20,7 +20,7 @@
 
 - 1) tubakatoote jaemüügil liikmesriikidevahelisel reisil laeva või õhusõiduki pardal;
 
-- 2) tubakatoote jaemüügil tollikontrolli tsoonis asuvas müügipunktis;
+- 2) tubakatoote jaemüügil rahvusvaheliseks liikluseks avatud lennujaama ainult reisijatele ettenähtud alal asuvas müügipunktis;
 
 - 3) tubakatoote kaugmüügil alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 21² lõike 1 tähenduses;
 
