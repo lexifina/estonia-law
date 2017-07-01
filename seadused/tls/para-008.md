@@ -4,12 +4,16 @@
 
 (2) Alaealise seaduslik esindaja ei tohi anda nõusolekut koolikohustusliku alaealise töötamiseks koolivaheajal rohkem kui pooleks iga koolivaheaja kestusest.
 
-(3) Töölepingu sõlmimiseks 7–14-aastase alaealisega taotleb tööandja tegevuskohajärgselt tööinspektorilt nõusoleku. Taotluses esitab tööandja andmed alaealise töötingimuste, sealhulgas töö tegemise koha ja töökohustuste, vanuse ja koolikohustuslikkuse kohta.
+(3) Tööandja ei tohi lubada tööle 7–14-aastast alaealist enne kümne tööpäeva möödumist alaealise registreerimisest maksukorralduse seaduse §-s 25¹ sätestatud töötamise registris.
 
-(4) Kui tööinspektor on kindlaks teinud, et töö ei ole alaealisele keelatud ja alaealise töötingimused on kooskõlas seaduses nimetatud nõuetega ning alaealine soovib tööd teha, annab tööinspektor tööandjale käesoleva paragrahvi lõikes 3 nimetatud nõusoleku.
+(4) 7–14-aastase alaealise registreerimisel töötamise registris kannab tööandja registrisse andmed alaealise seadusliku esindaja nõusoleku, alaealise töötingimuste, sealhulgas töö tegemise koha ja töökohustuste ning koolikohustuslikkuse kohta.
 
-(5) Kui tööinspektoril tekib 7–12-aastase alaealise soovi väljaselgitamisel põhjendatud kahtlus, et alaealine ei väljenda seadusliku esindaja juuresolekul oma tegelikku tahet, selgitab tööinspektor alaealise tahte välja alaealise ja tema elukohajärgse lastekaitsetöötaja juuresolekul.
+(5) Tööinspektor on kohustatud pärast käesoleva paragrahvi lõikes 3 sätestatud registrikande tegemist kontrollima, et töö ei ole alaealisele keelatud ja alaealise töötingimused on kooskõlas seaduses sätestatud nõuetega ning alaealine soovib tööd teha.
 
-(6) Tööleping, mis on sõlmitud alaealisega käesolevas paragrahvis nimetatud nõusolekuteta, on tühine.
+(6) Tööinspektori nõusolekut 7–14-aastase alaealise tööle lubamiseks eeldatakse, kui käesoleva paragrahvi lõikes 3 sätestatud tähtaeg on möödunud ja tööinspektor ei ole nõusoleku andmisest keeldunud.
 
-(7) Tööandjal on keelatud alaealist tööle lubada ilma seadusliku esindaja nõusoleku või heakskiiduta.
+(7) Kui tööinspektoril tekib 7–12-aastase alaealise soovi väljaselgitamisel põhjendatud kahtlus, et alaealine ei väljenda seadusliku esindaja juuresolekul oma tegelikku tahet, selgitab tööinspektor alaealise tahte välja alaealise ja tema elukohajärgse lastekaitsetöötaja juuresolekul.
+
+(8) 7–14-aastase alaealisega sõlmitud tööleping on tühine, kui tööinspektor keeldub käesoleva paragrahvi lõikes 4 sätestatud asjaolude kontrollimise tulemusena nõusoleku andmisest.
+
+(9) Tööandjal on keelatud alaealist tööle lubada ilma seadusliku esindaja nõusoleku või heakskiiduta.
