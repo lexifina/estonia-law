@@ -1,10 +1,14 @@
 # § 99. Auditikomitee moodustamise kohustus
 
-(1) Auditikomitee peab moodustama käesoleva seaduse § 13:
+(1) Auditikomitee moodustamise kohustus on avaliku huvi üksusel ja avaliku sektori üksuse enamusosalusega või valitseva mõju all oleval juriidilisel isikul, mille raamatupidamise või konsolideerimisgrupi raamatupidamise aastaaruandes toodud aruandeaasta näitajatest vähemalt kolm ületab alljärgnevaid näitajaid:
 
-- 1) lõike 1 punktides 1–3 sätestatud avaliku huvi üksus;
+- 1) müügitulu või tulu – 14 000 000 eurot;
 
-- 2) lõigetes 2 ja 3 sätestatud avaliku huvi üksus.
+- 2) varad bilansipäeva seisuga kokku – 7 000 000 eurot;
+
+- 3) keskmine töötajate arv – 200 inimest;
+
+- 4) nõukogu liikmete arv – 8 inimest.
 
 (2) Raamatupidamiskohustuslane, kes on vastavalt raamatupidamise seaduse § 28 lõikele 1 ja §-le 29 kohustatud koostama konsolideeritud majandusaasta aruande, lähtub auditikomitee kohustuslikkuse määramisel konsolideeritud näitajatest.
 

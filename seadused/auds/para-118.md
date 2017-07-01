@@ -2,7 +2,7 @@
 
 (1) Revisjonikomisjon on kolmeliikmeline.
 
-(2) Revisjonikomisjon kontrollib Audiitorkogu majandusaasta aruannet. Revisjoni käigus tuleb läbi viia vähemalt käesoleva seaduse § 53¹ lõike 3 punktides 1–4 nimetatud toimingud.
+(2) Revisjonikomisjon kontrollib Audiitorkogu majandusaasta aruannet. Revisjoni käigus tuleb teha vähemalt käesoleva seaduse § 53¹ lõikes 3 nimetatud toimingud.
 
 (2¹) Revisjonikomisjonile võib Audiitorkogu tegevuse seaduslikkuse, otstarbekuse, tulemuslikkuse ning vara kasutamise sihipärasuse kontrollimiseks ja hindamiseks anda ühekordseid ülesandeid Audiitorkogu üldkoosolek otsusega, mille eelnõu valmistab ette juhatus või järelevalvenõukogu.
 

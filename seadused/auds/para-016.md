@@ -4,9 +4,9 @@
 
 (2) Kutseeksamitasu maksimaalne suurus on:
 
-- 1) raamatupidamise eriosa korraldamise ja vastuvõtmise eest 150 eurot;
+- 1) raamatupidamise eriosa korraldamise ja vastuvõtmise eest 300 eurot;
 
-- 2) vandeaudiitori eriosa korraldamise ja vastuvõtmise eest 250 eurot;
+- 2) vandeaudiitori eriosa korraldamise ja vastuvõtmise eest 300 eurot;
 
 - 3) tunnustamise sobivustesti korraldamise ja vastuvõtmise eest 650 eurot;
 
