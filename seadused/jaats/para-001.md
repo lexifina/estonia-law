@@ -10,7 +10,7 @@
 
 - 3) radioaktiivsed jäätmed kiirgusseaduse tähenduses;
 
-- 4) lõhkematerjali jäätmed lõhkematerjaliseaduse tähenduses;
+- 4) lõhkeainet ja pürotehnilist ainet sisaldava toote jäätmed;
 
 - 5) loomade väljaheited, kui need ei ole hõlmatud käesoleva paragrahvi lõike 2 punktiga 2, põhk ega muud loodusomased mitteohtlikud põllumajandustootmisest või metsandusest pärinevad materjalid, mida kasutatakse põllumajanduses, metsanduses või biomassist energia tootmiseks menetluste või meetoditega, mis ei kahjusta keskkonda ega ohusta inimese tervist;
 

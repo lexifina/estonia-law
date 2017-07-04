@@ -6,7 +6,7 @@
 
 - 1) taotluse läbivaatamine;
 
-- 2) akrediteerimine, sealhulgas järelevalve akrediteeritud asutuse üle;
+- 2) akrediteerimine, sealhulgas järelevalve akrediteeritud asutuse üle ja mõõtja erialase pädevuse hindamine;
 
 - 3) akrediteeringu ja mõõtja erialast pädevust tõendava tunnistuse kehtivana hoidmine.
 
