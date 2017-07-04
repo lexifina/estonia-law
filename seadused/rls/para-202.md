@@ -2,17 +2,27 @@
 
 (1) Lõhkematerjali käitlemisloa taotluse läbivaatamise eest tasutakse riigilõivu 290 eurot.
 
-(2) Lõhkematerjalitehase käitamisloa taotluse läbivaatamise eest tasutakse riigilõivu 640 eurot.
+(1¹) Lõhkematerjali ja pürotehnilise toote käitlemiskoha käitamisloa taotluse läbivaatamise eest tasutakse riigilõivu järgmiselt:
 
-(3) Lõhkematerjalilao käitamisloa taotluse läbivaatamise eest tasutakse riigilõivu 515 eurot.
+- 1) 1030 eurot, kui käitlemiskoht on samal ajal A-kategooria suurõnnetuse ohuga ettevõte kemikaaliseaduse tähenduses;
 
-(4) Väljaspool lõhkematerjaliladu lõhkematerjali hoidmise loa taotluse läbivaatamise eest tasutakse riigilõivu 385 eurot.
+- 2) 900 eurot, kui käitlemiskoht on samal ajal B-kategooria suurõnnetuse ohuga ettevõte kemikaaliseaduse tähenduses;
 
-(5) Enamohtliku lõhketöö loa taotluse läbivaatamise eest tasutakse riigilõivu 195 eurot.
+- 3) 640 eurot, kui käitlemiskoht on samal ajal C-kategooria ettevõte kemikaaliseaduse tähenduses;
 
-(6) Enamohtliku lõhketöö loa kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu 65 eurot.
+- 4) käesoleva lõike punktides 1−3 nimetamata juhul 385 eurot.
 
-(7) Lõhkematerjali sisse- ja väljaveo loa või lõhkematerjali veoloa taotluse läbivaatamise eest tasutakse riigilõivu 130 eurot.
+(2) [Kehtetu]
+
+(3) [Kehtetu]
+
+(4) [Kehtetu]
+
+(5) Ohtlikuma lõhketöö loa taotluse läbivaatamise eest tasutakse riigilõivu 250 eurot.
+
+(6) Ohtlikuma lõhketöö loa kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu 65 eurot.
+
+(7) Veoloa taotluse läbivaatamise eest tasutakse riigilõivu 130 eurot.
 
 (8) Lõhkematerjali valdkonnas töötava isiku pädevustunnistuse taotluse läbivaatamise eest tasutakse riigilõivu 130 eurot.
 

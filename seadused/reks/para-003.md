@@ -16,7 +16,7 @@
 
 - 4) kutsuda üles inimese tervist ega keskkonda kahjustavale tegevusele;
 
-- 5) eksponeerida tehnoloogiat ja seadmeid viisil, mis võib soodustada reaalsusele mittevastava ohutustunde tekkimist või põhjustada ohtlikku käitumist;
+- 5) soodustada reaalsusele mittevastava ohutustunde tekkimist või ohtlikku käitumist;
 
 - 6) kutsuda üles avalikku korda ega riigi julgeolekut ohustavale tegevusele, samuti toetada ega soodustada nimetatud tegevust;
 
