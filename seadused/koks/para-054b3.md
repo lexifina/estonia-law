@@ -1,0 +1,3 @@
+# § 54³. Ametnike ja töötajate sotsiaalsed garantiid
+
+Kui valla või linna ametiasutuses töötava ametniku või töötaja ametist vabastamine toimub seoses haldusterritoriaalse korralduse muutmisest tuleneva ameti- või töökoha koondamisega, võib ametnikule või töötajale volikogu otsusega maksta ametist vabastamisel hüvitist või preemiat pikaajalise ja eeskujuliku teenistus- või tööülesannete täitmise eest kuni kolme kuu ametipalga ulatuses, kui ta on töötanud valla või linna ametiasutuses ametniku või töötajana kaks kuni kaheksa aastat, ja kuni kuue kuu ametipalga ulatuses, kui ta on töötanud ametniku või töötajana rohkem kui kaheksa aastat.

@@ -25,3 +25,9 @@
 (12) Riigisiseste liinivedude korral kohaldatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 181/2011 artikli 2 lõike 4 alusel erandit, mille kohaselt ei rakendata kuni 2021. aasta 28. veebruarini määruse (EÜ) nr 181/2011 sätteid, välja arvatud artikli 4 lõige 2, artikkel 9, artikli 10 lõige 1, artikli 16 lõike 1 punkt b ja lõige 2, artikli 17 lõiked 1 ja 2 ning artiklid 24–28.
 
 (13) Liinivedudele, mille oluline osa, sealhulgas vähemalt üks sõiduplaanijärgne peatus, on väljaspool Euroopa Liitu, kohaldatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 181/2011 artikli 2 lõike 5 alusel erandit, mille kohaselt ei rakendata kuni 2021. aasta 28. veebruarini määruse (EÜ) nr 181/2011 sätteid.
+
+(14) Hiljemalt 2017. aasta 31. detsembril asutavad omavalitsusüksused, kes ei ole seni ühegi piirkondliku ühistranspordikeskuse liikmed, käesoleva seaduse § 15 lõike 1 kohaselt piirkondlikud ühistranspordikeskused ühistranspordikeskuse asutajate ettenähtud tegevuspiirkonnas või esitavad avalduse mõne olemasoleva piirkondliku ühistranspordikeskuse liikmeks astumiseks.
+
+(15) Käesoleva paragrahvi lõikes 14 nimetatud piirkondlikele ühistranspordikeskustele tuleb käesoleva seaduse § 15 lõike 2 alusel sõlmitava halduslepinguga anda asjakohased pädeva asutuse ülesanded, välja arvatud § 19 lõike 1 punktides 1–3 sätestatud ülesanded ja § 19 lõike 1 punktis 4 nimetatud ülesanded laeva-, väikelaeva-, parvlaeva- ja lennuliikluses, täitmiseks hiljemalt 2018. aasta 1. jaanuaril.
+
+(16) Hiiu ja Saare Maavalitsused võivad hiljemalt 2017. aasta 31. detsembril sõlmitava halduslepinguga volitada Hiiumaa ja Saaremaa maakonnakeskuseks olevaid omavalitsusüksusi halduslepingu alusel täitma maakonna omavalitsusüksuste nimel asjakohaseid käesoleva seaduse §-s 14 nimetatud ülesandeid, välja arvatud § 19 lõike 1 punktis 4 nimetatud ülesanded laeva-, väikelaeva-, parvlaeva- ja lennuliikluses.

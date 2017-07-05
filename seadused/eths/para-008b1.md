@@ -18,6 +18,8 @@
 
 - 2) piiride muutmisega kaasnevate põhimääruse ja teiste õigusaktide muudatuste ettevalmistamise;
 
+- 2¹) õigusaktide kehtivuse kokkuleppimise piiride muutmise käigus üle antud territooriumiosal, kuni see kohaliku omavalitsuse üksus, kelle koosseisu territooriumiosa arvati, on kehtestanud uued õigusaktid;
+
 - 3) piiride muutmisega kaasnevate organisatsiooniliste ning eelarveliste ja muude varalisi kohustusi ja õigusi käsitlevate küsimuste lahendamise;
 
 - 4) läbirääkimiste protsessi läbipaistvuse ja avalikustamise;
@@ -32,9 +34,9 @@
 
 - 2) seletuskirja, milles peab olema märgitud piiride muutmise vajaduse põhjendus ning ühe omavalitsusüksuse koosseisust teise omavalitsusüksuse koosseisu arvatava territooriumiosa suurus (pindala) ja alaliste elanike arv;
 
-- 3) valla või linna, mille piiride muutmist taotletakse, maakatastrikaardi (valdade puhul mõõtkavas 1:10 000 ning linnade ja teiste tiheasustusega alade puhul mõõtkavas 1:2000), kuhu on märgitud nii haldusüksuse senine kui ka kavandatav piir koos piirimuudatustega, ning kavandatava piiri kirjelduse koos piiripunktide koordinaatidega;
+- 3) valla või linna piiride muutmise taotlemise korral kaardi, kuhu on märgitud nii haldusüksuse senine kui ka kavandatav piir koos piirimuudatustega;
 
-- 4) volikogu kinnitatud andmed valla- või linnaelanike arvamuse väljaselgitamise kohta, kus on näidatud arvamusuuringu läbiviimise aeg ja koht, haldusüksuse täisealiste alaliste elanike arv ja arvamust avaldanud elanike arv ning arvamusuuringu tulemused;
+- 4) volikogu kinnitatud andmed valla- või linnaelanike arvamuse väljaselgitamise kohta, kus on näidatud arvamusuuringu läbiviimise aeg ja koht, haldusüksuse vähemalt 16-aastaste alaliste elanike arv ja arvamust avaldanud elanike arv ning arvamusuuringu tulemused;
 
 - 5) [Kehtetu]
 
