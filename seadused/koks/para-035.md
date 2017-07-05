@@ -24,6 +24,6 @@
 
 (4¹) Kui sihtasutuse asutanud vald või linn ühineb ja kohaliku omavalitsuse üksuse õigusjärglus läheb üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksusele, ei kohaldata sihtasutuste seaduse § 5 lõikes 5 sätestatut ja sihtasutuse asutajaõigused lähevad üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksusele.
 
-(4²) Kui mittetulundusühingu liikmeks olev vald või linn ühineb ja kohaliku omavalitsuse üksuse õigusjärglus läheb üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksusele, ei kohaldata mittetulundusühingute seaduse § 14 lõikes 2 sätestatut, välja arvatud Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 69 lõikes 2 nimetatud kohaliku tegevusgrupi liikmeks oleva kohaliku omavalitsuse üksuse liikmeõiguste suhtes.
+(4²) Kui mittetulundusühingu liikmeks olev vald või linn ühineb ja kohaliku omavalitsuse üksuse õigusjärglus läheb üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksusele, ei kohaldata mittetulundusühingute seaduse § 14 lõikes 2 sätestatut ja ühinemise korral läheb liikmeõigus üle moodustunud kohaliku omavalitsuse üksusele.
 
 (5) Vallal või linnal on õigus oma ülesannete täitmiseks sõlmida lepinguid.

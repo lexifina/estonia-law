@@ -32,7 +32,7 @@
 
 - 2) haldusterritoriaalse korralduse muutmise otsustanud valdade või linnade majandusaasta auditeeritud aruanded;
 
-- 3) ühineva omavalitsusüksuse kaart mõõtkavas 1:50 000, kuhu on märgitud ühinemist taotlevate omavalitsusüksuste senised piirid ja uue ühinenud omavalitsusüksuse piir. Kui omavalitsusüksused ei ühine tervikuna või kaasneb ühinemisega mõne omavalitsusüksuse territooriumiosa ühinemine, siis lisatakse kaardile piirikirjeldus koos piirikoordinaatide äratoomisega selle piirilõigu kohta, mis ei kattu omavalitsusüksuse seniste piiridega.
+- 3) ühineva kohaliku omavalitsuse üksuse kaart, kuhu on märgitud ühinemist taotlevate omavalitsusüksuste senised piirid ja uue ühinemise tulemusena moodustuva omavalitsusüksuse piir. Kui omavalitsusüksused ei ühine tervikuna või ühinemisega kaasneb mõne omavalitsusüksuse territooriumiosa ühinemine, siis lisatakse kaardile piirikirjeldus selle piirilõigu kohta, mis ei kattu omavalitsusüksuse seniste piiridega.
 
 (3) Kui omavalitsusüksus kavatseb kohaliku omavalitsuse üksuste ühinemise soodustamise seaduse § 6 lõikes 1 nimetatud ühinemistoetust kasutada investeeringute finantseerimiseks, tuleb ühinemislepingule lisada haldusterritoriaalse korralduse muutmisega kaasnevate investeeringute tegemise vajaduse põhjendus ja eelarve.
 

@@ -10,7 +10,7 @@
 
 - 3) omavalitsusüksuse nime ja staatuse muutmisega seotud toimingud;
 
-- 4) omavalitsusüksuse ametiasutuste ja ametiasutuste hallatavate asutuste ümberkorraldamine, sealhulgas hüvitiste maksmine;
+- 4) omavalitsusüksuse ametiasutuste ja ametiasutuste hallatavate asutuste ümberkorraldamine ning hüvitiste ja volikogude algatatud ühinemise korral preemiate maksmine;
 
 - 4¹) ühekordse hüvitise maksmine asjaomase omavalitsusüksuse volikogu esimehele, vallavanemale ja linnapeale nende volituste lõppemisel kohaliku omavalitsuse korralduse seaduse § 54¹ lõigetes 3 ja 3¹ sätestatud juhtudel;
 
