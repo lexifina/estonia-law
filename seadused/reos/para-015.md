@@ -16,4 +16,6 @@ Juriidilisele isikule kohaldatava õiguse alusel määratakse eelkõige:
 
 - 7) vastutus juriidilise isiku kohustuste eest;
 
-- 8) juriidilise isiku seadusjärgne esindus.
+- 8) juriidilise isiku seadusjärgne esindus;
+
+- 9) juriidilises isikus osaluse või sellega sarnase õiguse õiguslik olemus ning osaluse või õiguse tekkimise ja teostamise põhimõtted.

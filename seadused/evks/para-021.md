@@ -12,11 +12,13 @@
 
 - 3¹) võlakohustuselt intressi maksmisest ja võlakohustuse lunastusmakse tegemisest;
 
-- 3²) aktsionäride üldkoosoleku kokkukutsumisest, kui emitendi aktsiad on võetud kauplemisele reguleeritud turul või mitmepoolses kauplemissüsteemis. Registripidaja võib teavituse nõudmisest loobuda, kui teave üldkoosoleku kokkukutsumise kohta on registripidajale kättesaadav reguleeritud turu või mitmepoolse kauplemissüsteemi korraldaja kaudu. Registripidaja teeb käesoleva punkti teises lauses nimetatud info emitendile kättesaadavaks oma veebilehel või teavitab sellest emitenti esimesel võimalusel kirjalikus või kirjalikku taasesitamist võimaldavas vormis;
+- 3²) emitendi üldkoosoleku kokkukutsumisest, kui emitendi aktsiad või võlakohustused või investeerimisfondi osakud või aktsiad on võetud kauplemisele reguleeritud turul või mitmepoolses kauplemissüsteemis;
 
 - 4) kõigist muudatustest emitenti registripidaja suhtes esindama õigustatud isikute seas;
 
 - 5) muudest registripidamise korras sätestatud asjaoludest.
+
+(2¹) Registripidaja võib käesoleva paragrahvi lõike 2 punktides 2, 3¹ ja 3² nimetatud teavituste nõudmisest loobuda, kui teave on registripidajale tema kehtestatud korras kättesaadav reguleeritud turu või mitmepoolse kauplemissüsteemi korraldajaga sõlmitud lepingu alusel. Registripidaja teavitab teavituste nõudmisest loobumisest emitenti esimesel võimalusel kirjalikus või kirjalikku taasesitamist võimaldavas vormis ja avaldab sellekohase teate oma veebilehel.
 
 (3) Kui registripidamise korras ei ole ette nähtud teisiti, peab emitent otsuses, mis on aluseks väärtpaberitest tulenevate õiguste tekkimisele, muutmisele või lõpetamisele, määrama päeva (fikseerimispäev), mis võetakse aluseks nende isikute kindlaksmääramisel, kelle õigusi nimetatud otsus puudutab.
 

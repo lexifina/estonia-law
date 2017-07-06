@@ -34,6 +34,6 @@
 
 - 3) allahinnatud võlainstrumentide uuesti noteerimist või kauplemisele lubamist, ilma et tuleks täita Euroopa Parlamendi ja nõukogu direktiivi 2003/71/EÜ väärtpaberite üldsusele pakkumisel või kauplemisele lubamisel avaldatava prospekti ja direktiivi 2001/34/EÜ muutmise kohta (ELT L 345, 31.12.2003, lk 64–89) kohast prospekti avaldamise nõuet.
 
-(5) Finantsinspektsioon teavitab viivitamata äriregistrit, Eesti väärtpaberite keskregistri pidajat ja muid vastavaid registreid kriisilahendusmenetluse algatamise otsusest ning esitab kriisilahendusmeetme rakendamise otsuse alusel asjakohasel juhul kandeavaldusi.
+(5) Finantsinspektsioon teavitab viivitamata äriregistrit, väärtpaberite keskdepositooriumi ja muid vastavaid registreid kriisilahendusmenetluse algatamise otsusest ning esitab kriisilahendusmeetme rakendamise otsuse alusel asjakohasel juhul kandeavaldusi.
 
 (6) Kriisilahendusmenetluses ei kohaldata õigusnorme, mis sätestavad nõude saada tehingule või toimingule aktsionäri või võlausaldaja või muu kolmanda isiku eelnev heakskiit või nõusolek, ega õigusnorme eelneva teate või prospekti või muu sellesarnase teabe või dokumendi esitamise või registreerimise kohustuse kohta.

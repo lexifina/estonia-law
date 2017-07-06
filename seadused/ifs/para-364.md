@@ -24,6 +24,6 @@
 
 (4) Ülesannete edasiandmine kolmandale isikule ei vabasta fondivalitsejat vastutusest seoses fondi valitsemisega.
 
-(5) Osakute või aktsiate väljalaskmise ja tagasivõtmise korraldamise võib lisaks käesoleva seaduse § 365 lõike 1 punktis 2 nimetatud isikutele edasi anda ka Eesti väärtpaberite keskregistri pidajale.
+(5) Osakute või aktsiate väljalaskmise ja tagasivõtmise korraldamise võib lisaks käesoleva seaduse § 365 lõike 1 punktis 2 nimetatud isikutele edasi anda ka väärtpaberite keskdepositooriumile.
 
 (6) Osakute või aktsiate registri pidamise võib edasi anda üksnes käesoleva seaduse §-des 60 ja 61 sätestatud nõudeid arvestades.

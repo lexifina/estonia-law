@@ -8,7 +8,7 @@
 
 - 3) pensionifondi osakute tagasivõtmine osakuomanikule väljamakse tegemiseks.
 
-(2) Depositoorium teatab Eesti väärtpaberite keskregistri pidajale iga tööpäeva alguseks kohustusliku pensionifondi osaku väljalaskmis- ja tagasivõtmishinna ning väljalaskmis- ja tagasivõtmistasu suuruse.
+(2) Depositoorium teatab pensioniregistri pidajale iga tööpäeva alguseks kohustusliku pensionifondi osaku väljalaskmis- ja tagasivõtmishinna ning väljalaskmis- ja tagasivõtmistasu suuruse.
 
 (3) Lisaks käesoleva seaduse § 298 lõikes 3 sätestatule võib pensionifondi depositoorium vabaneda kolmandale isikule üle antud fondi väärtpaberi kaotsimineku korral vastutusest, kui ta suudab tõendada käesoleva seaduse § 298 lõikes 4 sätestatud tingimuste täitmist.
 

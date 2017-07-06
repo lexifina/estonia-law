@@ -6,7 +6,7 @@
 
 (3) Pensionifondi kohta koostatud andmed ja dokumendid avalikustatakse vähemalt eesti keeles.
 
-(4) Kohustusliku pensionifondi valitseja esitab Eesti väärtpaberite keskregistri pidajale viimase veebilehel avalikustamiseks kohustusliku pensionifondi tingimused, prospekti ja põhiteabe ning nende muutmise korral muudetud tingimused, prospekti ja põhiteabe.
+(4) Kohustusliku pensionifondi valitseja esitab pensioniregistri pidajale viimase veebilehel avalikustamiseks kohustusliku pensionifondi tingimused, prospekti ja põhiteabe ning nende muutmise korral muudetud tingimused, prospekti ja põhiteabe.
 
 (5) Kohustusliku pensionifondi kohta avalikustatav teave ei tohi sisaldada fondiväliste hüvede pakkumisi ega olla muul viisil seotud selliste pakkumistega, mis võivad mõjutada isikuid tegema kohustusliku pensionifondi valikul otsust lähtuvalt nendest fondivälistest hüvedest.
 

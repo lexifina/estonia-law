@@ -2,7 +2,7 @@
 
 (1) Pensionifondi depositooriumiks võib olla üksnes krediidiasutus, mis on kantud aktsiaseltsina või välisriigi äriühingu filiaalina Eesti äriregistrisse.
 
-(2) Kohustusliku pensionifondi depositooriumiks võib olla üksnes Eesti väärtpaberite keskregistri seaduses nimetatud Eesti või välisriigi kontohaldurist krediidiasutus.
+(2) Kohustusliku pensionifondi depositooriumiks võib olla üksnes väärtpaberite registri pidamise seaduses nimetatud Eesti või välisriigi kontohaldurist krediidiasutus.
 
 (3) Lisaks käesoleva seaduse §-s 287 sätestatule peavad kohustusliku pensionifondi depositooriumi tegevuse organisatsioonilise ja tehnilise korralduse tase, finantsseisund, depositooriumi kohustuste täitmisega tegelevate töötajate pädevus ja kogemused ning tehnilised süsteemid ja vahendid olema küllaldased, et tagada kogumispensionide seaduse § 22 lõikes 1 ja § 52⁵ lõikes 3 nimetatud lepingus depositooriumile ette nähtud ülesannete täitmine.
 

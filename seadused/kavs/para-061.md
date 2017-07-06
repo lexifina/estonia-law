@@ -1,3 +1,3 @@
 # § 61. Ümberkujundamine
 
-Krediidiandja või -vahendaja ümberkujundamine ei ole lubatud.
+Krediidiandja või -vahendaja ümberkujundamine on lubatud üksnes osaühingust aktsiaseltsiks.

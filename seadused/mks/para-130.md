@@ -10,7 +10,7 @@
 
 - 4) arestida muud varalised õigused, millele ei saa sissenõuet pöörata käesoleva lõike punkti 3 alusel, samuti taotleda käsutuskeeldu nähtavaks tegeva keelumärke kandmist õiguste kohta peetavasse registrisse;
 
-- 5) anda korraldus väärtpaberite või väärtpaberikonto blokeerimiseks vastavalt Eesti väärtpaberite keskregistri seaduses sätestatule.
+- 5) anda korraldus väärtpaberite või väärtpaberikonto blokeerimiseks vastavalt väärtpaberite registri pidamise seaduses sätestatule.
 
 (1¹) Käesoleva paragrahvi lõikes 1 loetletud toimingute tegemiseks esitab maksuhaldur taotluse või korralduse või edastab korralduse elektroonilise arestimissüsteemi kaudu.
 

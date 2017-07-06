@@ -2,11 +2,11 @@
 
 (1) Erastamisväärtpaber on vastavalt õigusvastaselt võõrandatud vara maksumuse määramise ja kompenseerimise seadusele õigusvastaselt võõrandatud vara kompenseerimiseks välja antud hüvitusväärtpaber ja vastavalt eluruumide erastamise seadusele välja antud rahvakapitali obligatsioon. Erastamisväärtpaberi nimiväärtus moodustub hüvitusväärtpaberi arvestuslikust väärtusest ja rahvakapitali obligatsiooni arvestuslikust väärtusest.
 
-(2) Erastamisväärtpaberit säilitatakse elektroonilisel kujul Vabariigi Valitsuse asutatud Erastamisväärtpaberite Keskregistris avatud erastamisväärtpaberiarvel või Vabariigi Valitsuse asutatud Eesti Väärtpaberite Keskregistris avatud väärtpaberiarvel. Nimetatud arveid teenindavad juriidilised isikud vastavalt valdkonna eest vastutava ministriga sõlmitud lepingule.
+(2) Erastamisväärtpaberit säilitatakse elektroonilisel kujul Vabariigi Valitsuse asutatud Erastamisväärtpaberite Keskregistris avatud erastamisväärtpaberiarvel või Vabariigi Valitsuse asutatud Eesti väärtpaberite registris avatud väärtpaberiarvel. Nimetatud arveid teenindavad juriidilised isikud vastavalt valdkonna eest vastutava ministriga sõlmitud lepingule.
 
 (2¹) Vabariigi Valitsus otsustab Erastamisväärtpaberite Keskregistri likvideerimise 2011. aasta 1. juuliks.
 
-(3) Erastamisväärtpaberit võib omada ja omandada iga füüsiline isik, Eestis registreeritud juriidiline isik ning Eesti riik või kohalik omavalitsusüksus. Pärimise teel võib erastamisväärtpaberi omandada ka Eestis registreerimata juriidiline isik. Omandiõigust erastamisväärtpaberile tõendab nimeline kirje Erastamisväärtpaberite Keskregistris või Eesti Väärtpaberite Keskregistris.
+(3) Erastamisväärtpaberit võib omada ja omandada iga füüsiline isik, Eestis registreeritud juriidiline isik ning Eesti riik või kohalik omavalitsusüksus. Pärimise teel võib erastamisväärtpaberi omandada ka Eestis registreerimata juriidiline isik. Omandiõigust erastamisväärtpaberile tõendab nimeline kirje Erastamisväärtpaberite Keskregistris või Eesti väärtpaberite registris.
 
 (4) Erastamisväärtpaberite väljaandmine, nendega arveldamine ning nende kasutamine, võõrandamine ja kustutamine toimub Vabariigi Valitsuse kehtestatud korras. Arveldamiseks kasutatavad juhendid ja vormid kehtestab valdkonna eest vastutav minister.
 

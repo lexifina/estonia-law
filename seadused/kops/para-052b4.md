@@ -10,7 +10,7 @@
 
 - 3) osakuomaniku kontaktandmed;
 
-- 4) osakuomaniku pangakonto number ja krediidiasutuse ärinimi, kus pangakonto on avatud;
+- 4) osakuomaniku pangakonto number ning vajaduse korral selle krediidiasutuse ärinimi, aadress ja muud pangaülekande tegemiseks vajalikud andmed, kus pangakonto on avatud;
 
 - 5) fondipensioni arvestuslik kestus aastates;
 

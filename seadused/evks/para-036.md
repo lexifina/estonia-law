@@ -1,10 +1,10 @@
 # § 36. Kontohalduri staatuse tühistamine
 
-(1) Õigusaktides või registripidajaga sõlmitud lepingus sätestatud nõuete olulise rikkumise korral kontohalduri staatuses tegutseva isiku poolt, samuti tema mittevastavuse korral õigusaktides või registripidajaga sõlmitud lepingus sätestatud nõuetele, on registripidaja nõukogul õigus tühistada kontohalduri staatus, kui nõudeid rikkunud või nõuetele mittevastava isiku tegutsemine kontohaldurina on võimatu või kui see kujutaks otsest ohtu väärtpaberikonto omajate õigustele.
+(1) Õigusaktides või registripidajaga sõlmitud lepingus sätestatud nõuete olulise rikkumise korral kontohalduri staatuses tegutseva isiku poolt, samuti tema mittevastavuse korral õigusaktides või registripidajaga sõlmitud lepingus sätestatud nõuetele, on registripidajal õigus tühistada kontohalduri staatus, kui nõudeid rikkunud või nõuetele mittevastava isiku tegutsemine kontohaldurina on võimatu või kui see kujutaks otsest ohtu väärtpaberikonto omajate õigustele.
 
 (2) Kontohalduri staatuse tühistamisel korraldab registripidaja väärtpaberikontode haldamisõiguse üleandmise kontohalduri staatuses tegutsemise õigust omavatele isikutele.
 
-(3) Haldamisõigus antakse üle registripidaja nõukogu otsusega, milles märgitakse:
+(3) Haldamisõigus antakse üle registripidaja otsusega, milles märgitakse:
 
 - 1) haldamisõiguse ülemineku aeg;
 

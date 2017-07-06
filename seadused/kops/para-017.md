@@ -18,7 +18,7 @@
 
 (6) Pensionikonto avatakse viivitamata pärast valikuavalduse andmete laekumist või käesoleva seaduse § 12 lõikes 2 nimetatud andmete laekumist registripidajale, välja arvatud käesoleva paragrahvi lõikes 2 sätestatud juhul.
 
-(7) Pensionikontole kantavate andmete loetelu kehtestamine, samuti pensionikontol kannete tegemine, kannetest isiku teavitamine ning tasu võtmine pensionikonto pidamisega seotud teenuste eest toimub investeerimisfondide seaduses, Eesti väärtpaberite keskregistri seaduses ning nende alusel kehtestatud õigusaktides ning registripidaja hinnakirjas sätestatud tingimustel ja korras.
+(7) Pensionikontole kantavate andmete loetelu kehtestamine, samuti pensionikontol kannete tegemine, kannetest isiku teavitamine ning tasu võtmine pensionikonto pidamisega seotud teenuste eest toimub investeerimisfondide seaduses, väärtpaberite registri pidamise seaduses ning nende alusel kehtestatud õigusaktides ning registripidaja hinnakirjas sätestatud tingimustel ja korras.
 
 (8) Pensionikonto omaniku korraldused kande või muu käesolevas seaduses sätestatud toimingu tegemiseks peavad vastama registripidaja poolt kehtestatud nõuetele.
 

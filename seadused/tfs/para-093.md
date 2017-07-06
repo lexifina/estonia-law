@@ -1,6 +1,6 @@
 # § 93. Teiste isikute teavitamine
 
-(1) Fond on kohustatud andma teavet Inspektsioonile, Rahandusministeeriumile, Eesti Pangale ja registripidajale ulatuses, mis on vajalik nende ülesannete täitmiseks.
+(1) Fond on kohustatud andma teavet Inspektsioonile, Rahandusministeeriumile, Eesti Pangale ja pensioniregistri pidajale ulatuses, mis on vajalik nende ülesannete täitmiseks.
 
 (2) Fond on kohustatud hoiustajate, investorite ja osakuomanike nõudel teatama neile määratud hüvitise suuruse ning muud hüvitamisega seotud asjaolud.
 

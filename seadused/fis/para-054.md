@@ -24,7 +24,7 @@
 
 - 7) rahvusvahelisele organisatsioonile käesoleva seaduse §-s 46 või välisriigi pädevale asutusele või isikule käesoleva seaduse §-s 47 sätestatud juhul;
 
-- 8) Eesti väärtpaberite keskregistri pidajale kogumispensionide seaduses ja Tagatisfondi seaduses sätestatud ulatuses;
+- 8) pensioniregistri pidajale kogumispensionide seaduses ja Tagatisfondi seaduses sätestatud ulatuses;
 
 - 9) depoopangale investeerimisfondide seaduses ja kogumispensionide seaduses sätestatud ulatuses;
 

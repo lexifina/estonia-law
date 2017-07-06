@@ -1,6 +1,6 @@
 # § 12. Laekunud vahendite ja andmete edastamine registripidajale
 
-(1) Maksu- ja Tolliamet kannab makse, täiendava makse ja käesoleva seaduse § 10¹ lõikes 1 sätestatud sissemakse summad üle Eesti väärtpaberite keskregistri pidaja (edaspidi registripidaja) pangakontole 15 tööpäeva jooksul laekumise päevast arvates.
+(1) Maksu- ja Tolliamet kannab makse, täiendava makse ja käesoleva seaduse § 10¹ lõikes 1 sätestatud sissemakse summad üle pensioniregistri pidaja (edaspidi registripidaja) pangakontole 15 tööpäeva jooksul laekumise päevast arvates.
 
 (2) Samaaegselt käesoleva paragrahvi lõikes 1 nimetatud summade ülekandmisega edastab Maksu- ja Tolliamet registripidajale nende isikute kohta, kelle summad registripidajale üle kanti, järgmised andmed:
 

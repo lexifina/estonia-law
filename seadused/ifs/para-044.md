@@ -8,10 +8,10 @@
 
 - 3) tööandja pensionifondi sissemakseid tegema hakkava tööandja nõusolek fondi tingimustega.
 
-(2) Kohustusliku pensionifondi tingimuste kooskõlastamise kohta tehtud otsuse teeb Finantsinspektsioon viivitamata teatavaks ka Eesti väärtpaberite keskregistri pidajale.
+(2) Kohustusliku pensionifondi tingimuste kooskõlastamise kohta tehtud otsuse teeb Finantsinspektsioon viivitamata teatavaks ka pensioniregistri pidajale.
 
 (3) Finantsinspektsioon võib lisaks käesoleva seaduse §-s 33 nimetatule kohustusliku pensionifondi tingimuste kooskõlastamisest keelduda järgmistel põhjustel:
 
 - 1) kohustusliku pensionifondi tingimustes ette nähtud investeerimispoliitika ei erine oluliselt nende kohustuslike pensionifondide investeerimispoliitikast, mida avalduse esitanud fondivalitseja juba valitseb või mille tingimuste kooskõlastamist ta on samal ajal taotlenud;
 
-- 2) kogumispensionide seaduse § 22 lõikes 1 või § 52⁵ lõikes 3 nimetatud leping sisaldab sätteid, mis ei ole omavahel või õigusaktidega kooskõlas või milles ei ole üheselt mõistetavalt ja piisava täpsusega kindlaks määratud registripidaja, pensionifondi depositooriumi ja fondivalitseja õigused ning kohustused kohustusliku pensionifondi osakute väljalaskmise ja tagasivõtmise korraldamisel.
+- 2) kogumispensionide seaduse § 22 lõikes 1 või § 52⁵ lõikes 3 nimetatud leping sisaldab sätteid, mis ei ole omavahel või õigusaktidega kooskõlas või milles ei ole üheselt mõistetavalt ja piisava täpsusega kindlaks määratud pensioniregistri pidaja, pensionifondi depositooriumi ja fondivalitseja õigused ning kohustused kohustusliku pensionifondi osakute väljalaskmise ja tagasivõtmise korraldamisel.

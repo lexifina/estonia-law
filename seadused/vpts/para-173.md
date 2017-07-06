@@ -16,6 +16,6 @@ Sihtemitendi üle valitseva mõju saanud isiku vastava kirjaliku avalduse alusel
 
 - 7) valitsev mõju saadi pärimise, kinkimise või abieluvara jaotamise tulemusel ning valitseva mõju saaja loobub sellest kolmanda isiku kasuks, kes ei ole temaga kooskõlastatult tegutsev isik, 10 tööpäeva jooksul, arvates valitseva mõju saamisest, tingimusel, et nimetatud tähtaja jooksul ei toimu sihtemitendi aktsionäride üldkoosolekut;
 
-- 8) valitsev mõju saadi sihtemitendi ümberkujundamise, saneerimise või tervendamise tulemusel ning valitseva mõju saaja loobub sellest kolmanda isiku kasuks, kes ei ole temaga kooskõlastatult tegutsev isik, 10 tööpäeva jooksul, arvates valitseva mõju saamisest, tingimusel, et nimetatud tähtaja jooksul ei toimu sihtemitendi aktsionäride üldkoosolekut;
+- 8) valitsev mõju saadi sihtemitendi ümberkujundamise, saneerimise või tervendamise tulemusel;
 
-- 9) valitsev mõju saadi pantimise või finantstagatise seadmise tulemusel ning valitseva mõju saaja loobub sellest kolmanda isiku kasuks, kes ei ole temaga kooskõlastatult tegutsev isik, 10 tööpäeva jooksul, arvates valitseva mõju saamisest, tingimusel, et nimetatud tähtaja jooksul ei toimu sihtemitendi aktsionäride üldkoosolekut.
+- 9) valitsev mõju saadi pantimise või finantstagatise seadmise tulemusel.

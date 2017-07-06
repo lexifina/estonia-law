@@ -1,7 +1,7 @@
-# § 26. Nõuded registripidaja kapitalile
+# § 26. Nõuded pensioniregistri pidaja kapitalile
 
-(1) Registripidaja aktsiakapital ja omakapital peavad olema vähemalt 730 000 eurot.
+(1) Pensioniregistri pidaja aktsiakapital ja omakapital peavad olema vähemalt 200 000 eurot.
 
-(2) Registripidaja reservkapital peab olema vähemalt 1/5 registripidaja aktsiakapitalist, kuid mitte väiksem kui registripidaja kuue kuu tegevuskulud. Tegevuskulude arvestamise alused kehtestab valdkonna eest vastutav minister.
+(2) Pensioniregistri pidaja reservkapital peab olema vähemalt 1/5 pensioniregistri pidaja aktsiakapitalist, kuid mitte väiksem kui pensioniregistri pidaja kuue kuu tegevuskulud. Tegevuskulude arvestamise alused kehtestab valdkonna eest vastutav minister.
 
-(3) Registripidaja aktsiakapitali vähendamiseks, põhikirja muutmiseks ja registripidaja lõpetamiseks on vajalik Finantsinspektsiooni nõusolek.
+(3) Pensioniregistri pidaja aktsiakapitali vähendamiseks, põhikirja muutmiseks ja pensioniregistri pidaja lõpetamiseks on vajalik Finantsinspektsiooni nõusolek.

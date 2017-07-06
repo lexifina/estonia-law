@@ -12,7 +12,7 @@
 
 (5¹) Sotsiaalkindlustusamet esitab Maksu- ja Tolliametile 31. detsembri seisuga § 23¹ lõikes 3 nimetatud lapsetoetust saavate isikute nimed ja isikukoodid ning laste nimed ja isikukoodid.
 
-(5²) Eesti väärtpaberite keskregistri pidaja esitab Maksu- ja Tolliametile maksustamisperioodil väärtpabereid võõrandanud residendist füüsilise isiku kohta järgmised andmed:
+(5²) Väärtpaberite keskdepositoorium ja pensioniregistri pidaja esitab Maksu- ja Tolliametile maksustamisperioodil väärtpabereid võõrandanud residendist füüsilise isiku kohta järgmised andmed:
 
 - 1) ees- ja perekonnanimi ning isikukood;
 

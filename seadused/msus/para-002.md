@@ -34,7 +34,7 @@
 
 - 5) väärtpaberituru seaduse tähenduses investeerimisühinguna, investeerimisagendina ja reguleeritud turu korraldajana tegutsemine;
 
-- 6) Eesti väärtpaberite keskregistri seaduse tähenduses Eesti väärtpaberite keskregistri kontohaldurina tegutsemine;
+- 6) väärtpaberite registri pidamise seaduse tähenduses kontohaldurina tegutsemine;
 
 - 7) strateegilise kauba seaduse tähenduses strateegilise kauba kontrolli süsteemile.
 

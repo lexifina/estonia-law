@@ -8,7 +8,7 @@
 
 - 3) kauplemisele võetakse krediidiasutuse poolt kestvalt või korduvalt emiteeritavad mittekapitaliväärtpaberid, mis ei ole allutatud, vahetatavad ega asendatavad, mis ei anna teist liiki väärtpaberite omandamis- või vahetamisõigust ning mis ei ole tuletisväärtpaberite alusvaraks, koguväärtusega vähem kui 75 000 000 eurot kõikide lepinguriikide kohta kokku väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul;
 
-- 3¹) kauplemisele võetakse väärtpaberid, mis kuuluvad lepinguriikides pakkumisse koguväärtusega vähem kui 5 000 000 eurot väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul;
+- 3¹) [Kehtetu]
 
 - 4) kauplemisele võetavate aktsiate arv moodustab 12 kuu jooksul varem samal turul kauplemisele võetud sama liiki aktsiate arvust kuni 10 protsenti;
 
@@ -22,13 +22,13 @@
 
 - 9) kauplemisele võetakse aktsiad, mille puhul dividende makstakse välja sama liiki aktsiatena, millega juba samal turul kaubeldakse tingimusel, et on kättesaadav dokument, mis sisaldab asjakohast teavet vastavate aktsiate arvu ja omaduste ning pakkumise põhjuste ja üksikasjade kohta;
 
-- 10) kauplemisele võetakse emitendi või temaga samasse konsolideerimisgruppi kuuluva äriühingu emiteeritud väärtpaberitega samaliigilised väärtpaberid, mida pakutakse emitendi olemasolevatele või endistele nõukogu või juhatuse liikmetele või töötajatele tingimusel, et äriühingu peakorter või registreeritud asukoht on lepinguriigis ja kättesaadav on dokument, mis sisaldab asjakohast teavet vastavate väärtpaberite arvu ja omaduste ning pakkumise põhjuste ja üksikasjade kohta;
+- 10) kauplemisele võetakse emitendi või temaga samasse konsolideerimisgruppi kuuluva äriühingu emiteeritud väärtpaberitega samaliigilised väärtpaberid, mida pakutakse emitendi olemasolevatele või endistele nõukogu või juhatuse liikmetele või töötajatele ja kättesaadav on dokument, mis sisaldab asjakohast teavet vastavate väärtpaberite arvu ja omaduste ning pakkumise põhjuste ja üksikasjade kohta;
 
 - 11) kauplemisele võetakse samal turul kaubeldavate aktsiatega samaliigilised aktsiad, mida emiteeritakse seoses teiste väärtpaberite vahetamise või neist tulenevate õiguste täitmisega;
 
 - 12) kauplemisele võetakse väärtpaberid, millega juba mõnel teisel lepinguriigi reguleeritud turul kaubeldakse, kui on täidetud kõik käesoleva paragrahvi lõikes 2 sätestatud tingimused.
 
-(1¹) Käesoleva paragrahvi lõike 1 punkti 10 kohaldatakse ka kolmandates riikides asutatud äriühingute suhtes, mille väärtpaberid on kauplemisele võetud kas reguleeritud turul või kolmanda riigi turul. Viimasel juhul kohaldatakse erandit juhul, kui piisav teave, sealhulgas käesoleva paragrahvi lõike 1 punktis 10 nimetatud dokument, on kättesaadav vähemalt inglise keeles ning kui Euroopa Komisjon on kõnealuse kolmanda riigi turu kohta vastu võtnud samaväärsust kinnitava otsuse.
+(1¹) [Kehtetu]
 
 (2) Kauplemisprospekti ei pea avalikustama, kui mõnel teisel lepinguriigi reguleeritud turul kaubeldavate väärtpaberite puhul on täidetud järgmised tingimused:
 
@@ -42,7 +42,7 @@
 
 (3) Kui mõned prospektimääruses sätestatu kohaselt kauplemisprospektis nõutavad andmed ei ole kauplemisprospektis esitamiseks asjakohased, arvestades emitendi tegevusvaldkondi või õiguslikku vormi või turul kaubeldavaid väärtpabereid, tuleb kauplemisprospektis esitada nõutavate andmetega vähemalt samaväärne teave tingimusel, et sellega ei kahjustata investorite nõuetekohast teavitamist.
 
-(4) Kui kauplemisele võetakse väärtpaberid, mis kuuluvad lepinguriikides pakkumisse koguväärtusega vähem kui 5 000 000 eurot väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul, peab avaliku pakkumise, kauplemis- ja noteerimisprospekti koostama ning avalikustama kas prospektimäärusega või käesoleva seaduse § 17 lõike 4 alusel prospekti ja selles esitatava teabe kohta kehtestatud nõuetele vastavalt.
+(4) [Kehtetu]
 
 (5) Valdkonna eest vastutava ministri määrusega sätestatud tingimustel ja korras võib inspektsioon teha erandeid kauplemisprospektis avalikustatava teabe, samuti selles avalikustatavate andmete koosseisu suhtes, kui:
 

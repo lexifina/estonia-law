@@ -8,7 +8,7 @@
 
 (4) Kui vabatahtliku pensionifondi tootlust garanteeritakse, ei ole selle fondi ühinemine teise fondiga lubatud.
 
-(5) Lisaks käesoleva seaduse § 147 lõikes 5 sätestatule teeb Finantsinspektsioon pensionifondile ühinemisloa andmise või sellest keeldumise otsuse viivitamata teatavaks ka Eesti väärtpaberite keskregistri pidajale.
+(5) Lisaks käesoleva seaduse § 147 lõikes 5 sätestatule teeb Finantsinspektsioon pensionifondile ühinemisloa andmise või sellest keeldumise otsuse viivitamata teatavaks ka pensioniregistri pidajale.
 
 (6) Kohustusliku pensionifondi ühinemise teave esitatakse investoritele pärast ühinemisloa saamist, kuid hiljemalt 100 kalendripäeva enne kohustusliku pensionifondi ühinemise jõustumise kuupäeva.
 
