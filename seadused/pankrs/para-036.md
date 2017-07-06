@@ -4,7 +4,7 @@
 
 (2) Võlgniku poolt pärast pankroti väljakuulutamist tehtud pankrotivara hulka kuuluva eseme käsutustehing on tühine. Teisele poolele tagastatakse tema poolt käsutustehingu alusel üleantu, kui see on pankrotivaras säilinud, või hüvitatakse, kui pankrotivara on üleantu arvel suurenenud.
 
-(3) Käesoleva paragrahvi lõiget 2 ei kohaldata heausksele omandamisele asjaõigusseaduse § 56¹ lõike 2, laeva asjaõigusseaduse § 7 lõike 1 ja Eesti väärtpaberite keskregistri seaduse § 9 lõike 2 alusel.
+(3) Käesoleva paragrahvi lõiget 2 ei kohaldata heausksele omandamisele asjaõigusseaduse § 56¹ lõike 2, laeva asjaõigusseaduse § 7 lõike 1 ja väärtpaberite registri pidamise seaduse § 9 lõike 2 alusel.
 
 (4) Kui võlgnik käsutas eset pankroti väljakuulutamise päeval, siis eeldatakse, et käsutustehing tehti pärast pankroti väljakuulutamist. Asjaõigusseaduse §-s 314¹ sätestatud finantstagatise seadmine pärast pankroti väljakuulutamist on kehtiv, kui see toimub pankroti väljakuulutamise päeval ning finantstagatise kokkuleppe teine pool tõendab, et ta ei teadnud ega pidanudki teadma ajutise halduri nimetamisest. Pankroti väljakuulutamine ei mõjuta finantstagatise saajale antud õigust finantstagatise eset käsutada või finantstagatisega tagatud nõue finantstagatise arvel rahuldada finantstagatise seadmise kokkuleppes kokkulepitud viisil.
 
