@@ -1,3 +1,3 @@
-# § 528. Eesti Arengufondi seaduse muutmine
+# § 528.
 
-Eesti Arengufondi seaduses tehakse järgmised muudatused:
+–
