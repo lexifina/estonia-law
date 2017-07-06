@@ -15,3 +15,5 @@
 (4) Hagi tagamise määruse täitmise eest, samuti hagi tagamise tühistamise korral maksab kohtutäituri tasu isik, kes taotles hagi tagamise abinõu rakendamist.
 
 (5) Kohtutäituri tasu muutub sissenõutavaks hagi tagamise määruse esitamisega sundtäitmiseks. Kui sissenõudja ei maksa kohtutäituri tasu, võib kohtutäitur jätta täitemenetluse algatamata.
+
+(6) Euroopa Parlamendi ja nõukogu määruse (EL) nr 655/2014, millega luuakse pangakontode Euroopa arestimismääruse menetlus, et hõlbustada võlgade piiriülest sissenõudmist tsiviil- ja kaubandusasjades (ELT L 189, 27.06.2014, lk 59–92), alusel tehtud Euroopa arestimismääruse täitmise eest makstava põhitasu suurusele, maksmisele ja sissenõutavusele kohaldatakse mitterahalise nõude tagamiseks tehtud hagi tagamise määruse täitmise kohta sätestatut.

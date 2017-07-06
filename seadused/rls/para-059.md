@@ -33,3 +33,5 @@
 (16) Menetluskulude rahalise suuruse kindlaksmääramise peale apellatsioonkaebuse esitamisel tasutakse riigilõivu 50 eurot.
 
 (17) Hagi tagamise või eeltõendamismenetluse taotluse esitamisel tasutakse riigilõivu 50 eurot.
+
+(18) Euroopa Parlamendi ja nõukogu määruse (EL) nr 655/2014, millega luuakse pangakontode Euroopa arestimismääruse menetlus, et hõlbustada võlgade piiriülest sissenõudmist tsiviil- ja kaubandusasjades (ELT L 189, 27.06.2014, lk 59–92), alusel Euroopa arestimismääruse taotluse ja nimetatud määrusest tulenevate muude kohtule esitatavate taotluste esitamisel tasutakse riigilõivu 50 eurot.
