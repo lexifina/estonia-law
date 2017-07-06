@@ -1,6 +1,6 @@
 # § 52. Karistusseadustikus sätestatud väärtegude kohtuvälised menetlejad
 
-(1) Karistusseadustiku § 108 lõigetes 3 ja 5, § 151 lõigetes 1 ja 3, § 152 lõikes 1, § 153 lõikes 1, §-des 157, 165–170, 179¹, 180, 224¹, 225, 226 ja 264¹, § 266 lõigetes 1 ja 3, §-des 269, 271, 305, 334¹ ja 334², § 336 lõigetes 1 ja 3 ning §-des 337, 338, 342, 372¹ ja 426 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet.
+(1) Karistusseadustiku § 108 lõigetes 3 ja 5, § 151 lõigetes 1 ja 3, § 152 lõigetes 1 ja 3, § 153 lõigetes 1 ja 3, §-s 153¹, §-des 157, 165–170, 179¹, 180, 224¹, 225, 226 ja 264¹, § 266 lõigetes 1 ja 3, §-des 269, 271, 305, 334¹ ja 334², § 336 lõigetes 1 ja 3 ning §-des 337, 338, 342, 372¹ ja 426 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet.
 
 (2) Karistusseadustiku § 157¹ lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on Andmekaitse Inspektsioon.
 
