@@ -6,7 +6,7 @@
 
 (3) Väärtpaberikonto omaja teavitab kontohaldurit viivitamata igast muudatusest tema poolt väärtpaberikonto avamisel esitatud andmetes.
 
-(4) Registripidajal on õigus korraldada väärtpaberikontode avamist ja osutada registritoimingutega seotud teenuseid ilma kontohalduri vahenduseta. Kui registripidaja kasutab käesoleva lõike esimeses lauses sätestatud õigust, võib väärtpaberikonto registris avada otse registripidajale esitatud taotluse alusel:
+(4) Registripidajal on õigus korraldada väärtpaberikontode avamist ja osutada registritoimingutega seotud teenuseid ilma kontohalduri vahenduseta. Sellisel juhul ei kohaldata kontohaldurile käesoleva seaduse § 31 lõikes 4 sätestatud registriteenuste osutamise kohustust. Kui registripidaja kasutab käesoleva lõike esimeses lauses sätestatud õigust, võib väärtpaberikonto registris avada otse registripidajale esitatud taotluse alusel:
 
 - 1) registripidajaga sellekohase lepingu (käesolevas paragrahvis edaspidi kontoleping) sõlminud füüsilisele isikule, kelle isikusamasus on tuvastatud ja kontrollitud vastavalt rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud nõuetele;
 
@@ -23,3 +23,5 @@
 - 3) käesoleva seaduse §-s 16 sätestatud pandi registreerimine väärtpaberikontol registreeritud väärtpaberite suhtes;
 
 - 4) käesoleva seaduse § 20 lõikes 7 sätestatud teabe saamiseks vajalikud päringud.
+
+(6) Pensionikonto avab pensioniregistri pidaja kogumispensionide seaduse §-s 17 või § 54 lõikes 4 või 5 sätestatu kohaselt.

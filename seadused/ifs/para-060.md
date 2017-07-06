@@ -6,4 +6,4 @@
 
 (3) Kõik fondi sama liiki osakud või aktsiad peavad olema registreeritud ühe ja sama registripidaja juures. Kui fondil on mitut liiki osakuid või aktsiaid, võib eri liiki osakutel või aktsiatel olla erinev registripidaja.
 
-(4) Kui fondi osakud või aktsiad registreeritakse Eesti väärtpaberite keskregistris, ei kohaldata osakute või aktsiate registreerimisele käesoleva seaduse §-des 61–63 sätestatut.
+(4) Kui fondi osakud või aktsiad registreeritakse Eesti väärtpaberite registris, ei kohaldata osakute või aktsiate registreerimisele käesoleva seaduse §-des 61–63 sätestatut.

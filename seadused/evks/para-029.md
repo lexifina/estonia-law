@@ -14,6 +14,6 @@
 
 (7) Registripidaja on kohustatud Finantsinspektsiooni teavitama nõukogu ja juhatuse liikmete valimisest või määramisest, samuti nende tagasiastumisest või tagasikutsumise algatamisest enne volituste tähtaja lõppemist ning esitama käesoleva paragrahvi lõikes 4 nimetatud dokumendid Finantsinspektsioonile 10 päeva jooksul vastava otsuse tegemisest arvates.
 
-(8) Kui registripidaja nõukogu või juhatuse liige ei vasta käesolevas paragrahvis sätestatud nõuetele, on Finantsinspektsioonil õigus ettekirjutusega nõuda vastava juhatuse või nõukogu liikme tema ametikohalt tagasikutsumist.
+(8) Kui registripidaja nõukogu või juhatuse liige ei vasta käesolevas paragrahvis sätestatud nõuetele, on Finantsinspektsioonil õigus ettekirjutusega nõuda nii juhatuse või nõukogu liikme tema ametikohalt tagasikutsumist kui ka peatada tema volitused.
 
 (9) Kui registripidaja ei ole täitnud käesoleva paragrahvi lõikes 8 nimetatud ettekirjutust, on Finantsinspektsioonil õigus nõuda juhatuse või nõukogu liikme tagasikutsumist kohtu kaudu.

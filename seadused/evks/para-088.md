@@ -2,13 +2,13 @@
 
 (1) Käesolev seadus jõustub 2001. aasta 1. jaanuaril.
 
-(2) Käesoleva seaduse jõustumise ajal olemasolevate ning käesoleva seaduse § 2 lõike 1 punktides 1, 2 ja 5 nimetatud väärtpaberite registreerimiseks Eesti väärtpaberite keskregistris tuleb esitada avaldus hiljemalt 2001. aasta 1. septembriks. Käesoleva seaduse jõustumise ajal olemasolevate ning käesoleva seaduse § 2 lõike 1 punktis 4 nimetatud väärtpaberite registreerimiseks Eesti väärtpaberite keskregistris tuleb esitada avaldus hiljemalt 2005. aasta 1. jaanuariks.
+(2) Käesoleva seaduse jõustumise ajal olemasolevate ning käesoleva seaduse § 2 lõike 1 punktides 1, 2 ja 5 nimetatud väärtpaberite registreerimiseks Eesti väärtpaberite registris tuleb esitada avaldus hiljemalt 2001. aasta 1. septembriks. Käesoleva seaduse jõustumise ajal olemasolevate ning käesoleva seaduse § 2 lõike 1 punktis 4 nimetatud väärtpaberite registreerimiseks Eesti väärtpaberite registris tuleb esitada avaldus hiljemalt 2005. aasta 1. jaanuariks.
 
-(3) Käesoleva seaduse jõustumise ajal olemasolevad aktsiaseltsid, samuti aktsiaseltsid, mida ei ole selleks ajaks veel äriregistrisse kantud, kuid mille asutamisotsus on vastu võetud või asutamisleping sõlmitud, peavad esitama taotluse oma aktsiate registreerimiseks Eesti väärtpaberite keskregistris hiljemalt 2003. aasta 1. jaanuariks. Eesti väärtpaberite keskregistri pidaja ei võta vastu taotlust aktsiaseltsilt, kelle põhikiri välistab nimeliste aktsiate olemasolu. Aktsiate registreerimisest Eesti väärtpaberite keskregistris on vabastatud aktsiaselts, kelle pankroti kohus välja kuulutas või kelle sundlõpetamise otsustas kohus muul alusel kui käesolev paragrahv või kes esitas kohtu registriosakonnale hiljemalt 2003. aasta 1. juuliks kandeavalduse:
+(3) Käesoleva seaduse jõustumise ajal olemasolevad aktsiaseltsid, samuti aktsiaseltsid, mida ei ole selleks ajaks veel äriregistrisse kantud, kuid mille asutamisotsus on vastu võetud või asutamisleping sõlmitud, peavad esitama taotluse oma aktsiate registreerimiseks Eesti väärtpaberite registris hiljemalt 2003. aasta 1. jaanuariks. Eesti väärtpaberite registri pidaja ei võta vastu taotlust aktsiaseltsilt, kelle põhikiri välistab nimeliste aktsiate olemasolu. Aktsiate registreerimisest Eesti väärtpaberite registris on vabastatud aktsiaselts, kelle pankroti kohus välja kuulutas või kelle sundlõpetamise otsustas kohus muul alusel kui käesolev paragrahv või kes esitas kohtu registriosakonnale hiljemalt 2003. aasta 1. juuliks kandeavalduse:
 
 - 1) täis-, usaldus- või osaühinguks ümberkujundamise kohta;
 
-- 2) ühinemise kohta, kui ühendavaks ühinguks on aktsiaselts, kelle aktsiad on Eesti väärtpaberite keskregistris registreeritud või vastav taotlus on esitatud hiljemalt eelnimetatud kuupäeval;
+- 2) ühinemise kohta, kui ühendavaks ühinguks on aktsiaselts, kelle aktsiad on Eesti väärtpaberite registris registreeritud või vastav taotlus on esitatud hiljemalt eelnimetatud kuupäeval;
 
 - 3) ühinemise kohta, kui ühendavaks ühinguks on täis-, usaldus- või osaühing;
 
@@ -16,13 +16,13 @@
 
 - 5) vabatahtliku lõpetamise kohta.
 
-(4) Aktsiaseltsid, kelle aktsiaid emiteeritakse või pakutakse avalikult, peavad oma aktsiad enne nende avalikku emiteerimist või pakkumist registreerima Eesti väärtpaberite keskregistris.
+(4) Aktsiaseltsid, kelle aktsiaid emiteeritakse või pakutakse avalikult, peavad oma aktsiad enne nende avalikku emiteerimist või pakkumist registreerima Eesti väärtpaberite registris.
 
 (5) Aktsiaselts, kes on välja lasknud esitajaaktsiaid, peab need vahetama nimelisteks aktsiateks hiljemalt 2001. aasta 31. detsembriks.
 
-(5¹) Äriregistri pidajal on õigus nõuda aktsiaseltsilt, kelle aktsiad ei ole Eesti väärtpaberite keskregistris registreeritud, aktsiaraamatu kehtivaid andmeid sisaldava väljavõtte esitamist. Väljavõttele kirjutab selle õigsuse kinnitamiseks alla vähemalt üks juhatuse liige, või kui juhatuse liikmed on õigustatud esindama aktsiaseltsi ainult ühiselt, siis ühiselt esindama õigustatud juhatuse liikmed.
+(5¹) Äriregistri pidajal on õigus nõuda aktsiaseltsilt, kelle aktsiad ei ole Eesti väärtpaberite registris registreeritud, aktsiaraamatu kehtivaid andmeid sisaldava väljavõtte esitamist. Väljavõttele kirjutab selle õigsuse kinnitamiseks alla vähemalt üks juhatuse liige, või kui juhatuse liikmed on õigustatud esindama aktsiaseltsi ainult ühiselt, siis ühiselt esindama õigustatud juhatuse liikmed.
 
-(6) Eesti väärtpaberite keskregistri pidaja esitab äriregistri pidajale 2002. aasta 1. veebruariks ja 2003. aasta 1. veebruariks andmed aktsiaseltside kohta, kelle aktsiad on registreeritud Eesti väärtpaberite keskregistris.
+(6) Eesti väärtpaberite registri pidaja esitab äriregistri pidajale 2002. aasta 1. veebruariks ja 2003. aasta 1. veebruariks andmed aktsiaseltside kohta, kelle aktsiad on registreeritud Eesti väärtpaberite registris.
 
 (7) Aktsiaselts, kes ei ole tähtaegselt täitnud käesoleva paragrahvi lõikes 5 nimetatud kohustust, loetakse sundlõpetatuks.
 
@@ -34,7 +34,7 @@
 
 (9) Kuni esitajaaktsiate ümbervahetamiseni või esitajaaktsiatega aktsiaseltsi lõppemiseni kohaldatakse esitajaaktsiatele äriseadustikus esitajaaktsiate kohta kuni käesoleva seaduse jõustumiseni kehtinud sätteid.
 
-(10) Kuni nimeliste aktsiate registreerimiseni Eesti väärtpaberite keskregistris või nimeliste aktsiatega aktsiaseltsi lõppemiseni ning aktsiaraamatu pidamise üleandmiseni kohaldatakse nimetatud aktsiaseltsidele äriseadustikus kuni käesoleva seaduse jõustumiseni aktsiatähtede ning aktsiaraamatu ja selle pidamise kohta sätestatut.
+(10) Kuni nimeliste aktsiate registreerimiseni Eesti väärtpaberite registris või nimeliste aktsiatega aktsiaseltsi lõppemiseni ning aktsiaraamatu pidamise üleandmiseni kohaldatakse nimetatud aktsiaseltsidele äriseadustikus kuni käesoleva seaduse jõustumiseni aktsiatähtede ning aktsiaraamatu ja selle pidamise kohta sätestatut.
 
 (11) Registripidaja peab viima oma tegevuse vastavusse käesoleva seaduse § 23 lõikes 1² sätestatuga hiljemalt 2007. aasta 1. juuliks.
 

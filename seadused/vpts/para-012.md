@@ -12,7 +12,7 @@
 
 - 4) nimiväärtusega või arvestusliku väärtusega vähemalt 100 000 eurot iga väärtpaberi eest või
 
-- 5) väiksema kui 100 000-eurose koguväärtusega kõikide lepinguriikide kohta kokku väärtpaberite pakkumise üheaastase ajavahemiku jooksul.
+- 5) väiksema kui 2 500 000-eurose koguväärtusega kõikide lepinguriikide kohta kokku väärtpaberite pakkumise üheaastase ajavahemiku jooksul.
 
 (3) Iga käesoleva paragrahvi lõikes 2 sätestatud väärtpaberite pakkumisele järgnevat selliste väärtpaberite edasimüüki loetakse eraldi pakkumiseks, mille puhul tuleb eraldi hinnata, kas nimetatud pakkumine on avalik või mitte.
 

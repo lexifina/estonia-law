@@ -2,7 +2,7 @@
 
 (1) Pensionileping on osakuomaniku ja kindlustusandja vahel sõlmitud kohustusliku kogumispensioni kindlustusleping, mille alusel kindlustusandja kohustub tegema lepingus kokkulepitud tingimustel ja korras lepingu sõlminud osakuomanikule (edaspidi kindlustusvõtja) pensionimakseid kuni tema surmani ning kindlustusvõtja kohustub tasuma kindlustusandjale kindlustusmakse.
 
-(2) Pensionilepingu sõlmimise õigus on annuiteedi tegevusluba omaval Eestis asutatud kindlustusandjal ja Euroopa Majanduspiirkonna lepinguriigis asutatud kindlustusandja Eesti filiaalil, kes on Tagatisfondi seaduses ettenähtud pensionilepingute osafondi fondiosaline ning kellel on Eesti väärtpaberite keskregistri pidajaga kehtiv Eesti väärtpaberite keskregistri seaduse § 37¹ lõikes 1 nimetatud leping.
+(2) Pensionilepingu sõlmimise õigus on annuiteedi tegevusluba omaval Eestis asutatud kindlustusandjal ja Euroopa Majanduspiirkonna lepinguriigis asutatud kindlustusandja Eesti filiaalil, kes on Tagatisfondi seaduses ettenähtud pensionilepingute osafondi fondiosaline ning kellel on pensioniregistri pidajaga kehtiv väärtpaberite registri pidamise seaduse § 37¹ lõikes 1 nimetatud leping.
 
 (3) Pensionilepingu sõlmimisel võetakse tagasi kõik kindlustusvõtjale kuuluvad pensionifondide osakud või vähemalt 700-kordsele riikliku pensionikindlustuse seaduse alusel kehtestatud rahvapensioni määrale (edaspidi rahvapensioni määr) vastavad pensionifondide osakud ning neile vastava summa eest tehakse ühekordne kindlustusmakse isiku valitud kindlustusandjale. Osakute tagasivõtmise ja raha kandmise pensionifondist kindlustusandjale korraldab registripidaja.
 

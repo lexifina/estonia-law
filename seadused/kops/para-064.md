@@ -1,8 +1,8 @@
 # § 64. Osakute tagasivõtmine lepingu sõlmimisel
 
-(1) Käesolevas seaduses sätestatud tingimustel võib osakuomanik nõuda vabatahtliku pensionifondi osakute tagasivõtmist ja osakute tagasivõtmishinna eest lepingu sõlmimist (edaspidi käesolevas jaos osakute tagasivõtmine).
+(1) Osakuomanik võib lepingu käesolevas seaduses sätestatud tingimustel sõlmida temale kuuluvate vabatahtliku pensionifondi osakute tagasivõtmisel nende osakute tagasivõtmishinna eest.
 
-(1¹) Kui vabatahtliku pensionifondi tingimustes on ette nähtud, et osakuomanikule hakatakse väljamakseid tegema pärast teatud vanusesse jõudmist või juhul, kui osakuomanikul on osaline või puuduv töövõime, on sellist liiki osakute tagasivõtmist õigus nõuda osakuomanikul, kes vastab nimetatud tingimustele.
+(1¹) Kui vabatahtliku pensionifondi tingimustes on ette nähtud, et osakuomanikule hakatakse väljamakseid tegema pärast teatud vanusesse jõudmist või juhul, kui osakuomanikul on osaline või puuduv töövõime, on osakute tagasivõtmine lepingu sõlmimiseks lubatud, kui osakuomanik vastab nimetatud tingimustele.
 
 (2) [Kehtetu]
 

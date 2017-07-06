@@ -28,4 +28,4 @@
 
 - 2) andmed äriühingute kohta, milles tegevusloa taotleja või tema juhatuse või nõukogu liikme osalus on suurem kui 25 protsenti, kusjuures need andmed peavad sisaldama aktsia- või osakapitali suurust, tegevusalade loetelu ning tegevusloa taotleja ja iga juhatuse või nõukogu liikme osaluse suurust.
 
-(4) Maksu- ja Tolliametile ei pea esitama käesoleva paragrahvi lõigetes 2 ja 3 nimetatud andmeid ja dokumente, mis on kättesaadavad äriregistri elektroonilise teabesüsteemi, kinnistusregistri elektroonilise teabesüsteemi, Eesti väärtpaberite keskregistri või maksukohustuslaste registri kaudu. Maksu- ja Tolliamet ei või selliste andmete või dokumentide esitamist nõuda.
+(4) Maksu- ja Tolliametile ei pea esitama käesoleva paragrahvi lõigetes 2 ja 3 nimetatud andmeid ja dokumente, mis on kättesaadavad äriregistri elektroonilise teabesüsteemi, kinnistusregistri elektroonilise teabesüsteemi, väärtpaberite keskdepositooriumi peetava registri või maksukohustuslaste registri kaudu. Maksu- ja Tolliamet ei või selliste andmete või dokumentide esitamist nõuda.

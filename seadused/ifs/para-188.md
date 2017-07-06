@@ -4,9 +4,9 @@
 
 (2) Finantsinspektsioon võib keelduda pensionifondi likvideerimise loa andmisest lisaks käesoleva seaduse §-s 171 sätestatule juhul, kui fondivalitseja ei ole Finantsinspektsiooni hinnangul kasutanud kõiki võimalusi pensionifondi valitsemise üleandmiseks.
 
-(3) Finantsinspektsioon teeb käesoleva seaduse § 170 lõikes 6 nimetatud otsuse viivitamata teatavaks ka Eesti väärtpaberite keskregistri pidajale.
+(3) Finantsinspektsioon teeb käesoleva seaduse § 170 lõikes 6 nimetatud otsuse viivitamata teatavaks ka pensioniregistri pidajale.
 
-(4) Fondivalitseja teavitab Eesti väärtpaberite keskregistri pidajat pensionifondi likvideerimise teate avaldamisest hiljemalt likvideerimisteate ilmumisele eelneval päeval.
+(4) Fondivalitseja teavitab pensioniregistri pidajat pensionifondi likvideerimise teate avaldamisest hiljemalt likvideerimisteate ilmumisele eelneval päeval.
 
 (5) Finantsinspektsioon võib kohustusliku pensionifondi likvideerimise loa andmise otsusega kehtestada järgmised likvideerimise tingimused:
 

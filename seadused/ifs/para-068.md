@@ -20,6 +20,6 @@
 
 (8) Ettekirjutuse täiendavate osakute omandamise ja selle tingimuste kohta teeb pensionifondi valitsejale Finantsinspektsioon.
 
-(9) Pensionifondi valitsejale või pensionifondi valitsejana tegutsenud isikule kuuluvate kohustusliku pensionifondi osakute osakaalu määramiseks käesoleva jaotise tähenduses jagatakse sellele isikule kuuluvate osakute arv Eesti väärtpaberite keskregistri pidaja registreeritud selle fondi osakute arvuga, mida võib korrigeerida vastavalt laekunud, kuid arveldamata ostu- ja müügikorraldustest tulenevatele osakutele.
+(9) Pensionifondi valitsejale või pensionifondi valitsejana tegutsenud isikule kuuluvate kohustusliku pensionifondi osakute osakaalu määramiseks käesoleva jaotise tähenduses jagatakse sellele isikule kuuluvate osakute arv pensioniregistri pidaja registreeritud selle fondi osakute arvuga, mida võib korrigeerida vastavalt laekunud, kuid arveldamata ostu- ja müügikorraldustest tulenevatele osakutele.
 
 (10) Fondivalitsejale ei või kuuluda nende pensionifondide osakuid, mida ta ei valitse. Fondivalitseja võib omada kohustusliku pensionifondi osakuid, mille valitsemise ta on üle andnud, kui valitsemise üleandmisest ei ole möödunud rohkem kui kolm kuud.

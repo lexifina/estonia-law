@@ -1,6 +1,6 @@
 # § 462. Vara kasutamise ja käsutamise piiramine
 
-(1) Finantsinspektsioonil on järelevalve teostamiseks õigus otse ja viivitamata saada krediidi- ja finantseerimisasutuselt ning Eesti väärtpaberite keskregistri pidajalt teavet fondivalitseja, depositooriumi ja nende ülesandeid täitvate kolmandate isikute kontode käivete ja saldode kohta. Finantsinspektsioonil on põhjendatud kahtluse korral, et tegu on õigusrikkumisega, õigus oma ettekirjutusega eelnimetatud kontod arestida kuni kümneks tööpäevaks ettekirjutuse jõustumisest arvates.
+(1) Finantsinspektsioonil on järelevalve teostamiseks õigus otse ja viivitamata saada krediidi- ja finantseerimisasutuselt ning väärtpaberite keskdepositooriumilt ja pensioniregistri pidajalt teavet fondivalitseja, depositooriumi ja nende ülesandeid täitvate kolmandate isikute kontode käivete ja saldode kohta. Finantsinspektsioonil on põhjendatud kahtluse korral, et tegu on õigusrikkumisega, õigus oma ettekirjutusega eelnimetatud kontod arestida kuni kümneks tööpäevaks ettekirjutuse jõustumisest arvates.
 
 (2) Finantsinspektsioonil on põhjendatud kahtluse korral, et tegu on õigusrikkumisega, õigus kehtestada oma ettekirjutusega käesoleva paragrahvi lõikes 1 nimetatud isikute varale kasutamise või käsutamise keeld või piirang vara säilimise tagamiseks kuni kümneks tööpäevaks ettekirjutuse jõustumisest arvates.
 

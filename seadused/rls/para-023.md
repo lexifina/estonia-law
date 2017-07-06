@@ -8,7 +8,7 @@
 
 - 3) sama omavalitsuse üksuse piires aadressi muutmine;
 
-- 4) äriregistris märke tegemine äriühingu osade või aktsiate Eesti väärtpaberite keskregistris registreerimise kohta;
+- 4) äriregistris märke tegemine osanike nimekirja või aktsiaraamatu pidaja kohta;
 
 - 5) täisühingu usaldusühinguks või usaldusühingu täisühinguks ümberkujundamise kande tegemine;
 

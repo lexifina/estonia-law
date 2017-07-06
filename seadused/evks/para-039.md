@@ -1,13 +1,13 @@
-# § 39. Järelevalve teostaja ülesanded
+# § 39. Järelevalve teostaja õigused ja ülesanded järelevalve teostamisel
 
-Järelevalve teostaja:
+(1) Järelevalve teostajal on käesolevas seaduses ja Finantsinspektsiooni seaduse § 6 lõike 1 punktis 7 nimetatud seadustes või nende alusel kehtestatud õigusaktides sätestatu kohase täitmise üle järelevalve teostamisel kõik käesolevas seaduses ja Finantsinspektsiooni seaduses sätestatud õigused. Finantsinspektsioonil on järelevalve teostamisel eelnimetatud õigused muu hulgas ka Euroopa Parlamendi ja nõukogu määruses (EL) nr 909/2014 sätestatu täitmise üle.
 
-- 1) kontrollib registripidaja, kontohalduri, kindlustusandja ja esindajakonto omajategevuse vastavust käesolevale seadusele ja muudele nende tegevust reguleerivatele õigusaktidele;
+(2) Järelevalve teostajal on õigus teostada järelevalvet registripidaja ja pensioniregistri pidaja samasse kontserni kuuluvate äriühingute tegevuse üle niivõrd, kuivõrd see on vajalik registripidaja ja pensioniregistri pidaja kontrollimiseks.
 
-- 2) annab seadusega ettenähtud heakskiite ja kooskõlastusi;
+(3) Järelevalve teostaja jälgib ja hindab pidevalt, kas registripidajas ja pensioniregistri pidajas rakendatavad eeskirjad, protseduurid, strateegiad, juhtimise korraldus ja aruandlussüsteem ning sisekontrollisüsteemid tagavad riskide usaldusväärse juhtimise ja kõikide võetud riskide piisava katmise omavahenditega.
 
-- 3) teeb vajaduse korral käesolevast seadusest ja teistest õigusaktidest tulenevate nõuete rikkumise lõpetamiseks registripidajale, kontohaldurile, kindlustusandjale ja esindajakonto omajale täitmiseks kohustuslikke ettekirjutusi;
+(4) Järelevalve teostaja avalikustab Euroopa Parlamendi ja nõukogu määruse (EL) nr 909/2014 artikli 63 lõikes 1 sätestatud nõuete rikkumise eest väärteoasjas tehtud jõustunud lahendi või haldusakti vastavalt sama määruse artiklile 62.
 
-- 4) koostab protokollid käesoleva seaduse ja sellest tulenevate õigusaktide rikkumise kohta;
+(5) Järelevalve teostaja annab seadusega ettenähtud heakskiite ja kooskõlastusi.
 
-- 5) täidab muid seadustest ja teistest õigusaktidest tulenevaid ülesandeid.
+(6) Järelevalve teostaja teeb vajaduse korral käesolevast seadusest, Euroopa Parlamendi ja nõukogu määrusest (EL) nr 909/2014 ja teistest õigusaktidest tulenevate nõuete rikkumise lõpetamiseks registripidajale, kontohaldurile, kindlustusandjale, pensionifondivalitsejale ja esindajakonto omajale täitmiseks kohustuslikke ettekirjutusi.

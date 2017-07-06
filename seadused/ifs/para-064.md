@@ -14,9 +14,9 @@
 
 (7) Kohustusliku pensionifondi osak ei kuulu abikaasade ühisvarasse.
 
-(8) Pensionifondi osakud registreeritakse Eesti väärtpaberite keskregistris vastavalt Eesti väärtpaberite keskregistri seaduses sätestatule.
+(8) Pensionifondi osakud registreeritakse vastavalt väärtpaberite registri pidamise seaduses sätestatule.
 
-(9) Penisonifondi registrisse kantud andmetega on õigus tutvuda ja neist väljavõtteid saada ka Tagatisfondi määratud isikul Tagatisfondi seaduse § 92 lõike 1 alusel.
+(9) Pensioniregistrisse kantud andmetega on õigus tutvuda ja neist väljavõtteid saada ka Tagatisfondi määratud isikul Tagatisfondi seaduse § 92 lõike 1 alusel.
 
 (10) Pensionifondi osakute vahetamisel ja väljamaksete tegemisel lähtutakse kogumispensionide seaduse §-des 23–27, 30, 31, 40–52⁵ ja 55–60 sätestatust.
 

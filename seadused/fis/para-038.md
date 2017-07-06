@@ -2,7 +2,7 @@
 
 (1) Järelevalvetasu koosneb kapitaliosast ja mahuosast.
 
-(2) Investeerimisühing, Eesti väärtpaberite keskregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja, kindlustusandja, krediidiasutus, makseasutus, e-raha asutus, krediidiandja, fondivalitseja ja määratud väljamaksetega tööandja pensionifond maksavad järelevalvetasu kapitali- ja mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5–8 sätestatud juhtudel. Äriühing, kes kasutab makseasutuste ja e-raha asutuste seaduse §-s 13 sätestatud õigust, maksab üksnes järelevalvetasu mahuosa.
+(2) Investeerimisühing, väärtpaberite keskdepositoorium ja pensioniregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja, kindlustusandja, krediidiasutus, makseasutus, e-raha asutus, krediidiandja, fondivalitseja ja määratud väljamaksetega tööandja pensionifond maksavad järelevalvetasu kapitali- ja mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5–8 sätestatud juhtudel. Äriühing, kes kasutab makseasutuste ja e-raha asutuste seaduse §-s 13 sätestatud õigust, maksab üksnes järelevalvetasu mahuosa.
 
 (3) Kindlustusmaakler, krediidivahendaja ja välisriigi äriühingu Eesti filiaal, kes tegutseb investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, krediidiandja, krediidivahendaja, makseasutuse, e-raha asutuse või fondivalitseja tegevusalal, välisriigi fondivalitseja, kes valitseb Eestis moodustatud või asutatud eurofonde või alternatiivfonde piiriüleselt, ning atmosfääriõhu kaitse seaduse § 162 lõike 1 alusel enampakkumisel otsepakkumiste esitamiseks luba taotlenud isik maksab üksnes järelevalvetasu mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5–8 sätestatud juhtudel.
 
@@ -26,7 +26,7 @@
 
 - 3) investeerimisühingu tegevusalal tegutsev äriühing, kes ei ole krediidiasutus ega fondivalitseja, maksab järelevalvetasu investeerimisühinguna;
 
-- 4) Eesti väärtpaberite keskregistri pidajana tegutsev äriühing, kes ei ole krediidiasutus, fondivalitseja ega investeerimisühing, maksab järelevalvetasu Eesti väärtpaberite keskregistri pidajana;
+- 4) väärtpaberite keskdepositooriumina ja pensioniregistri pidajana tegutsev äriühing, kes ei ole krediidiasutus, fondivalitseja ega investeerimisühing, maksab järelevalvetasu väärtpaberite keskdepositooriumina ja pensioniregistri pidajana;
 
 - 5) e-raha asutusena tegutsev äriühing, kes ei ole krediidiasutus, maksab järelevalvetasu e-raha asutusena;
 

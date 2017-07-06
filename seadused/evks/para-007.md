@@ -8,7 +8,7 @@
 
 - 2) käesoleva lõike punktis 1 nimetamata väärtpaberite omajate kohta – emitendil ja isikutel, kellel on selleks õigustatud huvi.
 
-(2¹) Käesoleva paragrahvi lõikes 2 nimetatud emitendil on õigus teada saada väärtpaberi omaja aadressi.
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud emitendil on õigus teada saada väärtpaberi omaja aadress ja teised väärtpaberi omaja väärtpaberikonto kohta registrisse kantud kontaktandmed.
 
 (3) Käesoleva seaduse § 5 lõikes 4 ja § 5¹ lõikes 4 sätestatud andmetega võib tutvuda, neist väljavõtteid saada või nende kohta registripidajaga kokkulepitud andmeturvameetmetel ning arvutivõrgul põhineva andmevahetussüsteemi abil päringuid teha:
 
@@ -32,7 +32,7 @@
 
 - 10) Tagatisfond, kui see on vajalik tema ülesannete täitmiseks.
 
-(3¹) Pensionikontole kantud ja sellega seotud andmete kohta võivad lisaks käesoleva paragrahvi lõikes 3 sätestatud isikutele saada registripidajalt teavet vastava pensionifondi pensionifondivalitseja, depositoorium ja kogumispensionide seaduse 2. peatüki 8. jaos kehtestatud pensionilepinguid sõlmiv kindlustusandja (edaspidi kindlustusandja).
+(3¹) Pensionikontole kantud ja sellega seotud andmete kohta võivad lisaks käesoleva paragrahvi lõikes 3 sätestatud isikutele saada pensioniregistri pidajalt teavet vastava pensionifondi pensionifondivalitseja, depositoorium ja kogumispensionide seaduse 2. peatüki 8. jaos kehtestatud pensionilepinguid sõlmiv kindlustusandja (edaspidi kindlustusandja).
 
 (3²) Käesoleva paragrahvi lõikes 3¹ sätestatud andmete ulatuse ja edastamise korra kehtestab valdkonna eest vastutav minister.
 
@@ -42,18 +42,18 @@
 
 (6) Registri andmetega tutvumine muude kui käesoleva paragrahvi lõigetes 1–3 nimetatud isikute või asutuste poolt ja muul kui seal sätestatud viisil on lubatud üksnes seadusega sätestatud ulatuses ja korras.
 
-(6¹) Registripidajal peab olema veebileht (edaspidi registripidaja veebileht), mille kaudu on võimalik teostada päringuid isikute kohta, kellele on avatud pensionikonto, avalikustades aasta, kui isikul tekkis või tekib makse tasumise kohustus ja kui nimetatud kohustus lõppes või lõpeb. Päringu aluseks on isikukood.
+(6¹) Pensioniregistri pidajal peab olema veebileht, mille kaudu on võimalik isikukoodi alusel teha päringut, kas isik on kogumispensionide seaduse alusel kohustatud kohustusliku kogumispensioni makset tasuma või mitte. Veebilehel avalikustatakse aasta, millal isikul tekkis või tekib kohustusliku kogumispensioni makse tasumise kohustus ja millal nimetatud kohustus lõppes.
 
 (6²) Registripidaja veebilehe kaudu peab olema võimalik teostada päringuid selle kohta, kas ning millise väärtpaberikonto numbriga on isiku nimel registris avatud väärtpaberikonto. Päringu aluseks on isiku- või registrikood.
 
-(6³) Registripidaja peab oma veebilehel tegema kättesaadavaks kogumispensionide seaduse 2. peatüki 8. jaos kehtestatud pensionilepingute pensionimaksete kalkulaatori, mille koostamiseks ja uuendamiseks vajalikud andmed on kohustatud registripidajale vastava lepingu alusel kättesaadavaks tegema kindlustusandjad. Kalkulaatori tulemus peab olema esitatud iga kindlustusandja kohta ning märkega, et tegemist ei ole siduva pakkumusega kogumispensionide seaduse § 49 lõike 2 tähenduses.
+(6³) Pensioniregistri pidaja peab oma veebilehel tegema kättesaadavaks kogumispensionide seaduse 2. peatüki 8. jaos kehtestatud pensionilepingute pensionimaksete kalkulaatori, mille koostamiseks ja uuendamiseks vajalikud andmed on kohustatud pensioniregistri pidajale vastava lepingu alusel kättesaadavaks tegema kindlustusandjad. Kalkulaatori tulemus peab olema esitatud iga kindlustusandja kohta ning märkega, et tegemist ei ole siduva pakkumusega kogumispensionide seaduse § 49 lõike 2 tähenduses.
 
-(6⁴) Registripidaja peab oma veebilehel tegema kättesaadavaks kõigi kohustuslike pensionifondide tingimused ja emissiooniprospektid.
+(6⁴) Pensioniregistri pidaja peab oma veebilehel tegema kättesaadavaks kõigi kohustuslike pensionifondide tingimused ja emissiooniprospektid.
 
 (7) Registripidaja koostab registrisse kantud andmete kohta regulaarseid koondaruandeid ning teeb need arvutivõrgul põhineva andmevahetussüsteemi kaudu kättesaadavaks Maksu- ja Tolliametile, Eesti Pangale, Finantsinspektsioonile ja Rahandusministeeriumile.
 
 (7¹) Käesoleva paragrahvi lõikes 7 sätestatud aruannete vormid, nende koostamise ja kättesaadavaks tegemise tähtajad ning korra võib kehtestada valdkonna eest vastutav minister määrusega.
 
-(8) Registripidaja esitab äriregistri keskandmebaasi haldavale asutusele andmed Eesti väärtpaberite keskregistris registreeritud üle 10 protsendi aktsiatega määratud hääli omavate aktsiate omajate ja osaühingute osanike kohta.
+(8) Registripidaja esitab äriregistri keskandmebaasi haldavale asutusele andmed Eesti väärtpaberite registris registreeritud üle 10 protsendi aktsiatega määratud hääli omavate aktsiate omajate ja osaühingute osanike kohta.
 
 (9) Käesoleva paragrahvi lõikes 8 sätestatud andmete loetelu, esitamise viisi ja tähtaja kehtestab valdkonna eest vastutav minister määrusega.

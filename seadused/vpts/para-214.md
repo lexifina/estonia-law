@@ -6,6 +6,10 @@
 
 - 1) Eesti Pank;
 
-- 2) isik, kellele inspektsioon on sellekohaseks tegutsemiseks andnud vastava tegevusloa.
+- 2) väärtpaberite keskdepositoorium.
 
 (3) Igal süsteemil võib olla üksnes üks süsteemi korraldaja.
+
+(4) Väärtpaberite keskdepositoorium teavitab inspektsiooni süsteemist, millele kohaldatakse Eesti õigust. Teatele lisatakse süsteemi reeglid.
+
+(5) Inspektsioon peab nimekirja süsteemide kohta, millele kohaldatakse Eesti õigust, ning esitab iga nimekirja kantud süsteemi kohta Euroopa Parlamendi ja nõukogu direktiivi 98/26/EÜ arvelduse lõplikkuse kohta makse- ja väärtpaberiarveldussüsteemides (EÜT L 166, 11.06.1998, lk 45–50) kohaselt nõutud teate.

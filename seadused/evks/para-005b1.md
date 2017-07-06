@@ -1,17 +1,19 @@
 # § 5¹. Pensionikonto
 
-(1) Pensionikonto on väärtpaberikonto eriliik, millel registreeritakse üksnes kogumispensionide seaduses sätestatud kohustusliku pensionifondi osakud.
+(1) Pensionikonto on väärtpaberikonto eriliik, millel registreeritakse üksnes kogumispensionide seaduses sätestatud pensionifondi osakud.
 
-(2) Pensionikonto avatakse üksnes isikule, kellel on vastavalt kogumispensionide seadusele õigus omada kohustusliku pensionifondi osakuid.
+(2) Pensionikonto avatakse üksnes isikule, kellel on vastavalt kogumispensionide seadusele õigus omada kohustusliku või vabatahtliku pensionifondi osakuid.
 
 (3) Isikul võib olla vaid üks pensionikonto.
 
-(4) Lisaks käesoleva seaduse § 5 lõikes 4 sätestatule kantakse pensionikontole:
+(4) Pensionikonto kohta kantakse registrisse käesoleva seaduse § 5 lõike 4 punktides 1–3, 6 ja 7 nimetatud andmed ning:
 
-- 1) kohustusliku pensionifondi nimetus, mille osakuid pensionikonto omaja omandab;
+- 1) selle pensionifondi nimetus, mille osakuid pensionikonto omaja omandab;
 
 - 2) pensionifondi osakute registreerimise aeg ja osakute registrikood;
 
-- 3) osakute omandamise ja kannete tegemise alus (sissemaksed, väljamaksed, vahetamine, kohustusliku kogumispensioni kindlustuslepingu sõlmimine, pärimine, likvideerimine jms);
+- 3) pensionifondi osakute omandamise ja kannete tegemise alus;
 
-- 4) isiku eelistused temale teatiste edastamise viisi kohta.
+- 4) pensionikonto omaja pangakonto number ning vajaduse korral selle krediidiasutuse ärinimi, aadress ja muud pangaülekande tegemiseks vajalikud andmed, kus pangakonto on avatud;
+
+- 5) isiku valik temale teatiste edastamise viisi kohta.

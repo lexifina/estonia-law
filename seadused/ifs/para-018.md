@@ -1,6 +1,6 @@
 # § 18. Aktsiaseltsifondi aktsia erisused
 
-(1) Aktsiaseltsifondile ei kohaldata äriseadustiku §-s 223 sätestatut. Aktsiaseltsifondi aktsiate registreerimisele ei kohaldata Eesti väärtpaberite keskregistri seaduse § 2 lõike 1 punktis 3 sätestatut.
+(1) Aktsiaseltsifondile ei kohaldata äriseadustiku §-s 223 sätestatut. Aktsiaseltsifondi aktsiate registreerimisele ei kohaldata väärtpaberite registri pidamise seaduse § 2 lõike 1 punktis 3 sätestatut.
 
 (2) Aktsiaseltsifondi aktsiaraamatut peab aktsiaseltsifondi juhatus, kui aktsiaseltsifond ei ole sõlminud lepingut aktsiaraamatu pidamise ülesande edasi andmiseks kolmandale isikule, kelle kohta on tehtud kanne äriregistrisse.
 

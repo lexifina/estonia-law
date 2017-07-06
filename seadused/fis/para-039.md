@@ -6,9 +6,11 @@
 
 - 2) kindlustusandja korral tegevusloas märgitud kindlustustegevuse liigiga tegelemiseks õigusakti kohaselt nõutavast miinimumkapitalinõude alammäärast;
 
-- 3) Eesti väärtpaberite keskregistri pidaja ja väärtpaberiarveldussüsteemi korraldaja korral õigusakti kohaselt nõutavast kõrgeimast minimaalsest omakapitali summast;
+- 3) väärtpaberite keskdepositooriumi ja pensioniregistri pidaja ja väärtpaberiarveldussüsteemi korraldaja korral õigusakti kohaselt nõutavast kõrgeimast minimaalsest omakapitali summast;
 
-- 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse, krediidiandja, fondivalitseja ja määratud väljamaksetega tööandja pensionifondi korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsia- või osakapitali summast.
+- 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse, krediidiandja, fondivalitseja ja määratud väljamaksetega tööandja pensionifondi korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsia- või osakapitali summast;
+
+- 5) pensionifondi fondivalitseja korral õigusakti kohaselt nõutavast algkapitali minimaalsest summast.
 
 (2) Järelevalvetasu mahuosa on summa, mis võrdub:
 
@@ -42,7 +44,7 @@
 
 - 8) kindlustusmaakleri või vastava välisriigi kindlustusmaakleri Eesti filiaali korral 0,5 kuni 5 protsendiga kindlustusmaakleri või vastava Eesti filiaali kogutud vahendustasude kogusummast;
 
-- 9) Eesti väärtpaberite keskregistri pidaja korral 0,1 kuni 0,7 protsendiga ärituludest;
+- 9) väärtpaberite keskdepositooriumi ja pensioniregistri pidaja korral 0,1 kuni 0,7 protsendiga ärituludest;
 
 - 10) väärtpaberiarveldussüsteemi korraldaja ja reguleeritud väärtpaberituru korraldaja korral 0,1 kuni 0,5 protsendiga ärituludest;
 

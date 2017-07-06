@@ -6,7 +6,7 @@
 
 (3) Tagasivõtmistasu ei ole lubatud võtta kohustusliku pensionifondi osakuomanikult, kes on riikliku pensionikindlustuse seaduses sätestatud vanaduspensionieas või kellel sellesse ikka jõudmiseni on jäänud viis aastat või vähem.
 
-(4) Depootasu, Tagatisfondi seaduse alusel tehtavad pensionikaitse osafondi osamaksed, Finantsinspektsiooni seaduse alusel makstav järelevalvetasu ja Eesti väärtpaberite keskregistri pidajale makstav registritasu ning muud kohustusliku pensionifondi valitsemisega seotud käesoleva seaduse § 58 lõike 1 punktides 1 ja 3 nimetamata tasud makstakse ning kulud kaetakse fondivalitseja arvel.
+(4) Depootasu, Tagatisfondi seaduse alusel tehtavad pensionikaitse osafondi osamaksed, Finantsinspektsiooni seaduse alusel makstav järelevalvetasu ja pensioniregistri pidajale makstav registritasu ning muud kohustusliku pensionifondi valitsemisega seotud käesoleva seaduse § 58 lõike 1 punktides 1 ja 3 nimetamata tasud makstakse ning kulud kaetakse fondivalitseja arvel.
 
 (5) Kohustusliku pensionifondi arvel võib tasuda või katta üksnes selliseid käesoleva seaduse § 58 lõike 1 punktis 3 nimetatud tasusid ja kulusid, mis ei ületa vastava teenuse eest tavapäraselt makstavat vahendus- või teenustasu või mis on kohustusliku pensionifondi valitsemiseks vältimatult vajalikud.
 

@@ -16,6 +16,8 @@
 
 - 3²) avaldus käsutuspiirangu registrisse kandmiseks, kui pantija ja pandipidaja on kokku leppinud, et panditud väärtpaberite võõrandamiseks või käsutamiseks on nõutav pandipidaja kirjalik nõusolek;
 
+- 3³) märge, kas pandiga on hõlmatud ka tulevikus emiteeritavad aktsiad või osad;
+
 - 4) muud registripidamise korras sätestatud andmed.
 
 (4) Panditud väärtpaberi käsutamisel kehtib pant väärtpaberi omandaja suhtes edasi. Registripidaja kannab pandi üle panditud väärtpaberi omandaja väärtpaberikontole.
@@ -23,6 +25,8 @@
 (4¹) Pandi üleminekul uuele pandipidajale muudab kontohaldur pandipidaja andmed varasema pandipidaja avalduse alusel. Pandipidaja õiguste üleminekul pärimise või juriidilise isiku ühinemise, jagunemise või ümberkujundamise teel, muudab kontohaldur pandipidaja andmed uue pandipidaja avalduse alusel.
 
 (5) Korralduse pandi kustutamise kohta annab kontohaldurile pandipidaja.
+
+(5¹) Väärtpaberi pant kustutatakse registrist panditud väärtpaberi emitendi äriregistrist kustutamise korral.
 
 (6) Väärtpaberi pandiga tagatud nõude täitmata jätmise korral võib panditud väärtpaberi nõude katteks üle kanda pandipidaja kontohaldurile või pandipidaja andmed registripidajale edastanud kontohaldurile antud korralduse alusel, kui korralduse on andnud kohtutäitur või pandipidaja, kellele antud käsutusõiguse kohta on registrisse tehtud käesoleva paragrahvi lõike 3 punkti 3¹ kohane märge. Pantija ja pandipidaja kokkuleppe alusel võib panditud väärtpaberite realiseerimisest etteteatamise tähtaeg olla lühem asjaõigusseaduse §-s 293 sätestatust. Kontohaldur ega registripidaja ei kontrolli pandi realiseerimiseks õigusliku aluse olemasolu ega vastuta sellest tuleneva võimaliku kahju eest.
 

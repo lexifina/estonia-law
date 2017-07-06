@@ -10,6 +10,8 @@
 
 (2³) Aktsiakapitali tingimusliku suurendamise korral äriseadustiku § 351² lõikes 1 sätestatud juhul registreerib registripidaja täiendavalt emiteeritud aktsiad registris pärast seda, kui aktsiakapitali tingimuslik suurendamine on kantud äriregistrisse ja emitent on esitanud registripidajale käesoleva paragrahvi lõikes 2² nimetatud teatise ning registripidaja on kontrollinud, et aktsiad lastakse välja kahe kuu jooksul äriseadustiku § 351² lõikes 1 sätestatud üldkoosoleku otsuse vastuvõtmisest arvates. Kuni käesoleva lõike esimeses lauses nimetatud tingimuste täitmiseni tähistab registripidaja täiendavalt emiteeritavad aktsiad registris ajutise registrikoodiga.
 
+(2⁴) Maksed aktsiates ja osades tuleb ümardada allapoole esimese täisnumbrini. Ümardamise tulemusena tekkida võivad väärtpaberite murdosad tühistatakse.
+
 (3) [Kehtetu]
 
 (4) [Kehtetu]

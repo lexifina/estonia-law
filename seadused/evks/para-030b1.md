@@ -4,6 +4,6 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud aruannete koostamise alused ja esitamise korra kehtestab valdkonna eest vastutav minister.
 
-(3) Registripidaja esitab oma majandusaasta aruande lisana kohustusliku kogumispensioni registriteenuse aruande ning nimetatud teenuse ja registripidaja muude teenuste vahel kulude jaotamise põhimõtted.
+(3) Pensioniregistri pidaja esitab oma majandusaasta aruande lisana kohustusliku kogumispensioni registriteenuse aruande ning nimetatud teenuse ja pensioniregistri pidaja muude teenuste vahel kulude jaotamise põhimõtted.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud majandusaasta aruande lisa vormi ja selle täitmise juhendi kehtestab valdkonna eest vastutav minister määrusega.

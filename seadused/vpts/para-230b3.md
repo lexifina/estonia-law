@@ -4,7 +4,7 @@
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule on inspektsioonil õigus teha käesoleva seaduse § 230 lõikes 3 sätestatud juhul päring elektroonilise side seaduse § 111¹ lõigetes 2 ja 3 sätestatud andmete saamiseks.
 
-(3) Inspektsioonil on järelevalve teostamiseks õigus otse ja viivitamata saada krediidiasutuselt ning Eesti väärtpaberite keskregistri pidajalt teavet väärtpaberituru kutselise osalise, emitendi, investori ning siseteavet valdava isiku pangakonto ja väärtpaberikonto käibe ja saldo kohta. Inspektsioonil on õigus põhjendatud kahtluse korral, et tegu on õigusrikkumisega, esitada kohtule motiveeritud avaldus kontode kasutamise piiramiseks.
+(3) Inspektsioonil on järelevalve teostamiseks õigus otse ja viivitamata saada krediidiasutuselt ning Eesti väärtpaberite registri pidajalt teavet väärtpaberituru kutselise osalise, emitendi, investori ning siseteavet valdava isiku pangakonto ja väärtpaberikonto käibe ja saldo kohta. Inspektsioonil on õigus põhjendatud kahtluse korral, et tegu on õigusrikkumisega, esitada kohtule motiveeritud avaldus kontode kasutamise piiramiseks.
 
 (4) Inspektsioonil on õigus esitada päring teabe saamiseks otse Eesti turu korraldaja lepinguriigi kaugliikmele, teavitades sellisest teabenõudest lepinguriigi väärtpaberiturujärelevalve asutust.
 

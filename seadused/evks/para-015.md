@@ -16,4 +16,6 @@
 
 - 4) makse vastu väärtpaberiülekande korral puudub rahaliste kohustuste arveldamiseks vajalik raha;
 
-- 5) väärtpaberiülekande tegemiseks edastatud korraldused tehingu mõlema poole kontohalduritelt erinevad teineteisest.
+- 5) kontohaldurite või teiste väärtpaberiülekande korralduse andmiseks õigustatud isikute korraldused erinevad üksteisest.
+
+(5) Väärtpaberiülekannete tegemise täpsemad tingimused võib kehtestada registripidaja.
