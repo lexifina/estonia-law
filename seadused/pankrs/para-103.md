@@ -6,7 +6,7 @@
 
 (3) Kui võlausaldaja on enne nõuete kaitsmise koosolekut esitanud kirjaliku vastuväite ja koosolekul ei osale, on kirjalikult esitatud vastuväitel sama tähendus kui koosolekul esitatud vastuväitel.
 
-(4) Nõuete kaitsmise koosolekul loetakse kaitsmiseta tunnustatuks nõue, mis on kohtu või vahekohtu jõustunud lahendiga rahuldatud, ja pandiõigus, mida on kohtu või vahekohtu jõustunud lahendiga tunnustatud või mis on kantud kinnistusraamatusse, laevakinnistusraamatusse, kommertspandiregistrisse või Eesti väärtpaberite keskregistrisse.
+(4) Nõuete kaitsmise koosolekul loetakse kaitsmiseta tunnustatuks nõue, mis on kohtu või vahekohtu jõustunud lahendiga rahuldatud, ja pandiõigus, mida on kohtu või vahekohtu jõustunud lahendiga tunnustatud või mis on kantud kinnistusraamatusse, laevakinnistusraamatusse, kommertspandiregistrisse või väärtpaberite registrisse.
 
 (5) Pärast nõude või nõuet tagava pandiõiguse tunnustamist ei võeta nõuete kaitsmise koosolekul vastuväiteid selle nõude või pandiõiguse kohta arvesse, välja arvatud käesoleva seaduse § 106 lõikes 2 nimetatud juhul.
 
