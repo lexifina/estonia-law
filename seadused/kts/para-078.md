@@ -44,4 +44,6 @@ Koja ülesanded on muu hulgas:
 
 - 21) kohtutäituritele täitmiseks antavate avalik-õiguslike nõuete jaotamine vastavalt õigusaktidega kehtestatud korrale;
 
-- 22) täitemenetluses ja pankrotimenetluses müüdava vallasvara ühislao pidamine.
+- 22) täitemenetluses ja pankrotimenetluses müüdava vallasvara ühislao pidamine;
+
+- 23) Euroopa Parlamendi ja nõukogu määruse (EL) nr 655/2014 artiklis 14 sätestatud teabeasutuse ülesannete täitmine.
