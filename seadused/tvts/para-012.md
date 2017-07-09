@@ -26,13 +26,15 @@
 
 - 12) on paigutatud nõusolekuta hoolekandeasutusse ööpäevaringset erihooldusteenust saama;
 
-- 13) kohaldatakse tahtest olenematut ravi või kohaldatakse muud seaduses sätestatud asenduskaristust või mõjutusvahendit, millest tulenevalt isikul ei ole võimalik käesoleva lõike punktides 1–11 nimetatud tingimusi täita;
+- 13) viibib ambulatoorsel või statsionaarsel ravil või tema suhtes kohaldatakse seaduses sätestatud asenduskaristust või mõjutusvahendit, millest tulenevalt isikul ei ole võimalik käesoleva lõike punktides 1–11 nimetatud tingimusi täita;
 
 - 14) viibib aja-, asendus- või reservteenistuses.
 
 (2) Puuduva töövõimega isikul on õigus töövõimetoetusele.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 9 sätestatud alusel on õigus töövõimetoetusele ühel vähemalt ühte alla kolmeaastast last kasvataval vanemal, eestkostjal või hooldajal, kellega on sõlmitud kirjalik perekonnas hooldamise leping.
+
+(3¹) Osalise töövõimega isikul, kes pärast põhi-, kesk-, kutse- või kõrghariduse omandamist kavatseb jätkata hariduse omandamist samal või muul haridustasemel või kõrgharidusastmel, on õigus töövõimetoetusele käesoleva paragrahvi lõike 1 tingimusi täitmata pärast õppeasutuse nimekirjast välja arvamist kuni õppima asumiseni, kuid mitte kauem kui 95 päeva.
 
 (4) Töövõimetoetusele ei ole õigust isikul, kellele makstakse pensioni, vanaduspensioni ootel oleva päästeteenistuja toetust, prokuröri töövõimehüvitist või välisteenistuse seaduse või avaliku teenistuse seaduse alusel makstavat abikaasatasu.
 

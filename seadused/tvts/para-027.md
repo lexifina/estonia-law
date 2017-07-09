@@ -12,8 +12,14 @@
 
 (6) Kui isiku töövõime on hinnatud käesoleva seaduse alusel ja ta esitab töövõimetoetuse taotluse Sotsiaalkindlustusameti tuvastatud püsiva töövõimetuse kestuse ajal, määratakse töövõimetoetus töövõimetuspensionile või töövõimetuse alusel makstavale rahvapensionile õiguse lõppemise päevale järgnevast päevast.
 
-(7) Käesoleva paragrahvi lõikes 6 nimetatud isikule, kellele on määratud töövõimetoetus, teeb töötukassa hiljemalt töövõime hindamise otsuse tegemise kalendrikuule järgneva kuu kümnendaks kuupäevaks töövõimetoetuse ettemakse, et tagada isikule sissetulek ülemineku korral töövõimetuspensioni maksmiselt töövõimetoetuse maksmisele, välja arvatud juhul, kui isiku õigus töövõimetuspensionile või töövõimetuse alusel makstavale rahvapensionile lõppes enne töövõime hindamise otsuse tegemist.
+(7) Et tagada ülemineku korral töövõimetuspensioni maksmiselt töövõimetoetuse maksmisele isikule sissetulek, teeb töötukassa isikule, kes esitas töövõime hindamise ja töövõimetoetuse taotlused püsiva töövõimetuse korduvekspertiisi tähtajal, töövõimetoetuse ettemakse. Ettemakse tehakse pärast töövõimetoetuse määramist hiljemalt töövõimetuspensioni õiguse lõppemise kalendrikuule järgneva kuu kümnendaks kuupäevaks.
 
-(8) Käesoleva paragrahvi lõikes 7 nimetatud töövõimetoetuse suurus võrdub isikule ühe kalendripäeva eest määratud töövõimetoetuse ja selle väljamaksmise kuu kalendripäevade arvu korrutisega.
+(7¹) Isikule, kes esitas töövõime hindamise ja töövõimetoetuse taotlused püsiva töövõimetuse kestuse ajal, kuid pärast korduvekspertiisi tähtaega, teeb töötukassa käesoleva paragrahvi lõikes 7 nimetatud eesmärgil töövõimetoetuse ettemakse viie päeva jooksul töövõimetoetuse määramisest arvates, kuid mitte enne töövõimetuspensioni või töövõimetuse alusel makstava rahvapensioni saamise õiguse lõppemist.
 
-(9) Käesoleva paragrahvi lõikes 7 nimetatud töövõimetoetuse väljamaksmisel ei kohaldata käesoleva seaduse § 12 lõikes 1 ning § 13 lõigetes 3 ja 5–7 sätestatut.
+(7²) Isikule, kes esitas töövõime hindamise ja töövõimetoetuse taotlused püsiva töövõimetuse kestuse ajal ja kelle töövõime hindamise taotluse menetlemise tähtaega on pikendatud isikust olenemata põhjusel, teeb töötukassa käesoleva paragrahvi lõikes 7 nimetatud eesmärgil töövõimetuspensionist arvutatud ettemakse viie päeva jooksul töövõime hindamise taotluse menetlemise tähtaja pikendamisest arvates, kuid mitte enne töövõimetuspensioni või töövõimetuse alusel makstava rahvapensioni saamise õiguse lõppemist. Kui töövõimetuspensionist arvutatud ettemakse on väiksem määratud töövõimetoetusest, makstakse töövõimetoetuse ja ettemakse vahe järgmise töövõimetoetuse maksega.
+
+(8) Käesoleva paragrahvi lõigetes 7 ja 7¹ nimetatud töövõimetoetuse suurus võrdub isikule ühe kalendripäeva eest määratud töövõimetoetuse ja selle väljamaksmise kuu kalendripäevade arvu korrutisega.
+
+(8¹) Käesoleva paragrahvi lõikes 7² nimetatud ettemakse suurus võrdub isikule makstud töövõimetuspensionist arvutatud päevamäära ja väljamaksmise kuu kalendripäevade arvu korrutisega. Päevamäär leitakse töövõimetuspensioni kuu üldsumma jagamisel 30-ga.
+
+(9) Käesoleva paragrahvi lõigetes 7–7² nimetatud ettemakse tegemisel ei kohaldata käesoleva seaduse § 12 lõikes 1 ning § 13 lõigetes 3 ja 5–7 sätestatut.

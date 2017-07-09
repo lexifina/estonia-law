@@ -2,6 +2,8 @@
 
 (1) Puuetega inimeste sotsiaaltoetuste maksmine lõpetatakse, peatatakse või nende suurus arvutatakse ümber, kui toetust saav inimene on niivõrd paranenud, et see muudab käesolevas seaduses sätestatud puuetega inimeste sotsiaaltoetuste saamise õigust või saadava toetuse suurust.
 
+(1¹) Puuetega inimeste sotsiaaltoetust makstakse inimesele varem määratud suuruses kuni uue puude raskusastme tuvastamise või mittetuvastamise otsuse tegemiseni, kui Sotsiaalkindlustusamet on pikendanud kehtiva puude raskusastme tuvastamise otsuse kestust käesoleva seaduse § 2⁴ lõikes 2¹ sätestatud juhul.
+
 (2) [Kehtetu]
 
 (2¹) Puuetega inimeste sotsiaaltoetuste maksmine peatatakse süüdimõistetud toetuse saaja vanglas või arestimajas vangistuse kandmise ajaks, välja arvatud kui isik vajab oma puude tõttu individuaalset abivahendit.
