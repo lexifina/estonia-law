@@ -1,6 +1,6 @@
-# § 85. Kalapüük ja veekogus kala püügijärgne hoidmine keelatud ajal ja alal ning püüda keelatud kalaliigi isendite ja alamõõdulise kala püük
+# § 85. Kalapüük ja veekogus kala püügijärgne hoidmine keelatud ajal ja alal ning püüda keelatud kalaliigi isendite ja alamõõdulise kala püük ning püüda lubatud kala koguse ületamine
 
-(1) Kalapüügi või veekogus kala püügijärgse hoidmise eest keelatud ajal või alal või püüda keelatud kalaliigi isendite püügi eest või alamõõdulise kala püüdmise eest kaaspüügi tingimusi rikkudes –
+(1) Kalapüügi või veekogus kala püügijärgse hoidmise eest keelatud ajal või alal või püüda keelatud kalaliigi isendite või alamõõdulise kala püüdmise eest kaaspüügi tingimusi rikkudes või harrastuspüügil püüda lubatud kala koguse ületamise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
