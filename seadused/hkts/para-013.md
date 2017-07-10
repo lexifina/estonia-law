@@ -8,7 +8,7 @@
 
 - 1¹) mittetulundusühingule, mille liikmeteks saavad vastavalt põhikirjale olla ainult kohaliku omavalitsuse üksused, riigi või kohaliku omavalitsuse haldusülesande täitmiseks volitamise haldusleping;
 
-- 2) ülikooliseaduse § 50¹ lõikes 4 nimetatud haldusleping;
+- 2) ülikooliseaduse § 50¹ lõikes 5 nimetatud haldusleping;
 
 - 2¹) ülikooliseaduse § 10 lõike 1 alusel sõlmitud haldusleping;
 
@@ -50,7 +50,7 @@
 
 - 18) tervislikku seisundit kajastavate registrite volitatud töötlejatega sõlmitavad halduslepingud;
 
-- 19) spordiseaduse § 6¹ lõike 1 alusel asutatud spordi andmekogu volitatud töötlejaga ja § 9¹ lõike 4 alusel sõlmitav haldusleping;
+- 19) spordiseaduse § 6¹ lõike 1 alusel asutatud spordi andmekogu volitatud töötlejaga sõlmitav, § 9 lõike 2² alusel sõlmitav ja § 9¹ lõike 4 alusel sõlmitav haldusleping;
 
 - 20) asendusteenistuse läbiviimiseks sõlmitud haldusleping;
 
