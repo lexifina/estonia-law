@@ -1,19 +1,23 @@
 # § 11. Bilansivastutusega seonduvad mõisted
 
-(1) Bilanss käesoleva seaduse tähenduses on tasakaal turuosalisele bilansiperioodiks kokkulepitud gaasikoguse ning bilansiperioodil turuosalisele tarnitud energiaühikutes väljendatud gaasikoguse vahel. Energiaühikuna kasutatakse kilovatt-tundi.
+(1) Bilanss käesoleva seaduse tähenduses on tasakaal turuosalisele bilansiperioodiks kokkulepitud gaasikoguse ning bilansiperioodil turuosalisele tarnitud gaasikoguse vahel.
 
-(2) Bilansihaldur on turuosaline, kes on sõlminud bilansilepingu süsteemihalduriga bilansi tagamiseks.
+(2) Bilansiperiood on 24-tunnine periood, mis algab hommikul kell 7.00 ja lõpeb järgmise päeva hommikul kell 7.00.
 
-(3) Bilansileping on süsteemihalduri ja bilansihalduri vahel sõlmitud avatud tarne leping, mille alusel bilansihaldur kohustub tagama bilansi.
+(3) Bilansiportfell on bilansihalduri bilansivastutuse piirkond, mis on määratud nende turuosaliste mõõtepunktidega, kelle bilansi bilansihaldur tagab.
 
-(3¹) Avatud tarne on turuosalisele bilansiperioodil süsteemihalduri või bilansihalduri poolt lepingus sätestatud koguse piirides gaasi müümine või ülejääva gaasi ostmine.
+(4) Bilansihaldur on turuosaline, kes tarnib gaasi ülekandevõrku või kellele ülekandevõrgust tarnitakse gaasi asjaomaste ühenduspunktide kaudu ja kes on bilansivastutuseks sõlminud süsteemihalduriga bilansilepingu. Kodutarbija bilansihaldur on müüja või võrguettevõtja nimetatud müüja, kui kodutarbijal puudub avatud tarne leping.
 
-(3²) Määratud tarne on turuosalisele temaga bilansiperioodiks kokkulepitud sellise gaasikoguse müümine, millest on bilansihaldurile ette teatatud.
+(5) Avatud tarne on turuosalisele bilansiperioodil mõõteandmete alusel gaasi müümine või ebabilansina puudujääva gaasi müümine või ülejääva gaasi ostmine.
 
-(4) Bilansivastutus on turuosalise kohustus tagada bilanss igal bilansiperioodil.
+(6) Avatud tarnija on avatud tarnet osutav süsteemihaldur, gaasi müüja või avatud tarne lepingu katkemisel võrguettevõtja nimetatud müüja, kelle võrguga on tarbija gaasipaigaldis ühendatud.
 
-(5) Bilansiselgitus on bilansi kindlaksmääramine bilansiperioodil.
+(7) Bilansileping on süsteemihalduri ja bilansihalduri vahel sõlmitud avatud tarne leping, mille alusel bilansihaldur kohustub bilansi tagama. Bilansilepingu lahutamatuks osaks on bilansilepingu tüüptingimused, milles sätestatakse süsteemihalduri ja bilansihalduri õigused ja kohustused bilansivastutuse tagamisel.
 
-(6) Bilansiperiood on ajavahemik, mille lõikes bilanss tagatakse.
+(8) Määratud tarne on turuosalisele temaga bilansiperioodiks kokkulepitud gaasikoguse tarnimine.
 
-(7) Bilansigaas on gaas, mida bilansi tagamise eesmärgil ostab või müüb süsteemihaldur bilansilepingu alusel.
+(9) Bilansivastutus on turuosalise kohustus tagada bilanss igal bilansiperioodil.
+
+(10) Bilansigaas on gaas, mida süsteemihaldur müüb bilansihaldurile või ostab bilansihaldurilt bilansihalduri bilansiportfellis bilansiperioodil tekkinud ebabilansi katteks.
+
+(11) Tasakaalustamisgaas on bilansiperioodil ülekandevõrku sisenenud või ülekandevõrgust väljunud gaas, mida ülekandevõrgu töövõime säilitamise eesmärgil ostab või müüb süsteemihaldur. Bilansiperioodil ostetud või müüdud tasakaalustamisgaasi kogus arvutatakse energiaühikutes bilansiperioodil ülekandevõrku sisenenud ja ülekandevõrgust väljunud gaasi koguse vahena.

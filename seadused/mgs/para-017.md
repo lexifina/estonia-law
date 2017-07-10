@@ -12,7 +12,7 @@
 
 (6) Süsteemihalduril on õigus nõuda bilansihaldurilt bilansiselgitusega seotud kulude katmist.
 
-(6¹) Süsteemihalduril on õigus osta ja müüa bilansigaasi. Bilansigaasi impordiks ja müügiks ei ole tegevusluba nõutav.
+(6¹) Süsteemihalduril on õigus osta ja müüa gaasisüsteemi toimimise ja varustuskindluse tagamiseks bilansigaasi ja tasakaalustamisgaasi. Bilansigaasi ja tasakaalustamisgaasi impordiks ja müügiks ei nõuta süsteemihaldurilt tegevusluba.
 
 (7) Süsteemihaldur ei hüvita käesoleva paragrahvi lõigetes 1–3 ja 5 nimetatud tegevuste ja korralduste täitmisest tulenevat kahju ega kulutusi, välja arvatud juhul, kui süsteemihalduri tegevus või korraldused on olnud õigusvastased.
 

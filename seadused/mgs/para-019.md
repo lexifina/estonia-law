@@ -1,12 +1,12 @@
 # § 19. Võrguga liitumise lepingu sõlmimine
 
-(1) Võrguga liitumiseks sõlmivad võrguettevõtja ja võrguga liidetava tarbijapaigaldise omanik või tema volitatud esindaja kirjaliku lepingu.
+(1) Võrguga liitumiseks sõlmivad võrguettevõtja ja võrguga liidetava tarbija- või tootjapaigaldise omanik või tema volitatud esindaja kirjaliku lepingu.
 
 (2) Lepingus määratakse muu hulgas kindlaks:
 
 - 1) liitumispunkt;
 
-- 1¹) gaasi tarbimisrežiim liitumispunktis;
+- 1¹) gaasi tarbimis- või tootmisrežiim liitumispunktis;
 
 - 2) mõõtesüsteemi asukoht ja mõõtevahendite tüüp;
 

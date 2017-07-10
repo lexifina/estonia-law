@@ -38,11 +38,11 @@
 
 (14) Võrguettevõtja peab tagama oma tegevuse kohta käiva äriliselt kasuliku teabe kasutamise võrdse kohtlemise põhimõttest lähtuvalt.
 
-(15) Hädaolukorra seaduse § 36 lõike 1 punktis 2 nimetatud elutähtsa teenuse osutajaks on ettevõtja:
+(15) Hädaolukorra seaduse § 34 lõike 2 punktis 2 nimetatud elutähtsa teenuse osutaja on:
 
-- 1) kelle jaotusvõrguga on ühendatud vähemalt 10 000 tarbijat või
+- 1) ettevõtja, kes osutab gaasivõrgus ülekandeteenust;
 
-- 2) kes osutab gaasivõrgus ülekandeteenust.
+- 2) ettevõtja, kelle jaotusvõrguga on ühendatud üle 10 000 tarbija.
 
 (15¹) Võrguettevõtja esitab Konkurentsiametile tingimused piiriülesele taristule juurdepääsuks ning metoodika võimsuse jaotamiseks ja ülekoormusega tegelemiseks. Võrguettevõtja muudab Konkurentsiameti põhjendatud ettepanekul nimetatud tingimusi ja metoodikat.
 

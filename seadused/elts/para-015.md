@@ -1,6 +1,6 @@
 # § 15. Nõuded tegutsemisvormile ja kapitalile
 
-(1) Elektriettevõtja on äriregistrisse kantud või asutamisel olev aktsiaselts või osaühing.
+(1) Elektriettevõtja on Euroopa Majanduspiirkonnas registreeritud juriidiline isik.
 
 (2) Võrguettevõtja ja riigipiiri ületavat alalisvooluliini kasutava liinivaldaja aktsia- või osakapital on vähemalt 127 800 eurot.
 
