@@ -2,17 +2,17 @@
 
 Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
-- 1) võrk on gaasitorustike ja nendega seotud ehitiste kohtkindlalt ehitatud talituslik kogum, mis on vajalik gaasi ülekandeks ja jaotamiseks, kusjuures võrku kuuluvaiks ei loeta tarbijapaigaldisi ega seadmeid;
+- 1) võrk on gaasitorustike ja nendega seotud ehitiste kohakindlalt ehitatud talitluslik kogum, mis on vajalik gaasi ülekandeks või jaotamiseks, välja arvatud eraldatud võrk, tarbija- või tootjapaigaldis ning tarbija või tootja seadmed;
 
 - 2) [Kehtetu]
 
-- 3) tarbijapaigaldis on ühel või mitmel kinnistul, ehitistes või ühtse majandusüksuse moodustavas funktsionaalselt seotud ehitiste kompleksis ja nende teenindamiseks vajalikul maal omavahel ühendatud gaasitorustike talituslik kogum tarbija varustamiseks gaasiga;
+- 3) tarbijapaigaldis on ühel või mitmel kinnistul, ehitistes või ühtse majandusüksuse moodustavas funktsionaalselt seotud ehitiste kompleksis ja nende teenindamiseks vajalikul maal omavahel ühendatud gaasitorustike talitluslik kogum tarbija varustamiseks gaasiga;
 
 - 4) võrgupiirkond on maa-ala, kus asub ja kus arendatakse ühe võrguettevõtja omandis või valduses olevat võrku;
 
 - 5) tegevuspiirkond on tegevusloaga kindlaks määratud ala, kus võrguettevõtja tegutseb;
 
-- 6) liitumispunkt on võrgu ja tarbijapaigaldise või võrgu ja teisele võrguettevõtjale kuuluva võrgu ühenduskoht;
+- 6) liitumispunkt on võrgu ja tarbija- või tootjapaigaldise või võrgu ja teisele võrguettevõtjale kuuluva võrgu ühenduskoht;
 
 - 7) võrgu teeninduspiir on piir, milleni võrguettevõtja võrku lepingu alusel haldab;
 
@@ -42,4 +42,10 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 20) kaitsetu tarbija on kodutarbija, kellele on määratud toimetulekutoetus sotsiaalhoolekande seaduse § 131 lõigete 2 ja 3 alusel;
 
-- 21) jaotusvõrguettevõtja on võrguettevõtja, kes osutab võrguteenust alla 16-baarise töörõhuga võrgus.
+- 21) jaotusvõrguettevõtja on võrguettevõtja, kes osutab võrguteenust alla 16-baarise töörõhuga võrgus;
+
+- 22) eraldatud võrk on gaasijaotustoru, millel puudub ühendus jaotusvõrguga või ülekandevõrguga ning mis on ette nähtud gaasi transportimiseks ülekandevõrguga või jaotusvõrguga ühendamata isikule;
+
+- 23) biometaan on maagaasi kvaliteedinõuetele vastav gaasilises olekus aine, mida toodetakse biolagunevatest jäätmetest, reoveest ja reoveesettest, põllumajandusliku päritoluga jäätmetest ning erinevat päritolu biomassist;
+
+- 24) tootjapaigaldis on gaasi tootmiseks kasutatavatest seadmetest koosnev kohtkindlalt paigaldatud talitluslik kogum.

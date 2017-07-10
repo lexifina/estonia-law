@@ -16,4 +16,4 @@
 
 (4) Kui liitumise tehniliste tingimuste muutmine liitumispunktis toimub võrguettevõtja algatusel, tasub kulud võrguettevõtja.
 
-(5) Võrguettevõtja võib võtta põhjendatud tasu gaasitarbimise tehniliste tingimuste muutmise eest, mis toimub tarbija või teise gaasiettevõtja algatusel.
+(5) Võrguettevõtja võib võtta põhjendatud tasu gaasi tarbimise või tootmise tehniliste tingimuste muutmise eest, mis toimub tarbija, tootja või teise gaasiettevõtja algatusel.

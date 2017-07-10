@@ -1,8 +1,8 @@
 # § 29⁵. Jaotusvõrguettevõtja juhtimise eraldamine
 
-(1) Jaotusvõrguettevõtja juhatuse liige ei tohi samal ajal olla jaotusvõrguettevõtjaga ühte kontserni kuuluva teise gaasiettevõtja juhatuse liige või muul viisil otse või kaudselt vastutada jaotusvõrguettevõtjaga ühte kontserni kuuluva teise gaasiettevõtja igapäevase majandustegevuse eest.
+(1) Kui jaotusvõrguettevõtja võrguga on ühendatud üle 100 000 tarbija, ei tohi tema juhatuse liige samal ajal olla sama jaotusvõrguettevõtjaga valitseva mõju kaudu seotud gaasiettevõtja juhatuse liige või muul viisil vastutada sama jaotusvõrguettevõtjaga valitseva mõju kaudu seotud gaasiettevõtja igapäevase majandustegevuse eest.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud keeld kehtib ka selle gaasiettevõtja kohta, kes jaotusvõrguettevõtjaga ühte kontserni ei kuulu, kuid kellel on jaotusvõrguettevõtja üle või kelle üle on jaotusvõrguettevõtjal muul viisil valitsev mõju konkurentsiseaduse tähenduses.
+(2) [Kehtetu]
 
 (3) Jaotusvõrguettevõtja juhatuse liikmele makstav tasu või temale ettenähtud muu hüve ei tohi sõltuda teise gaasiettevõtja majandustegevuse edukusest või selle isiku majandustegevuse edukusest, kellel on selle gaasiettevõtja üle valitsev mõju.
 

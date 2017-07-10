@@ -2,7 +2,7 @@
 
 (1) Ettevõtjal peab olema tegevusluba järgmistel tegevusaladel tegutsemiseks:
 
-- 1) gaasi müük;
+- 1) [Kehtetu]
 
 - 2) gaasi ülekande teenuse osutamine;
 
