@@ -16,7 +16,9 @@
 
 - 7) sellise kala müümist, ostmist või käitlemist, mille päritolu ei ole tõendatav, välja arvatud käesoleva seaduse § 13 lõikes 6 sätestatud juhtudel;
 
-- 8) alamõõdulise kala müümist, ostmist või käitlemist, välja arvatud kaaspüügi tingimustel püütud alamõõdulise kala transport ja käesoleva seaduse § 10 lõikes 9 sätestatud erand.
+- 8) alamõõdulise kala müümist, ostmist või käitlemist, välja arvatud kaaspüügi tingimustel püütud alamõõdulise kala transport ja käesoleva seaduse § 10 lõikes 9 sätestatud erand;
+
+- 9) harrastuskalapüügil käesoleva seaduse või selle alusel kehtestatud õigusakti kohaselt lubatud kala koguse ületamist.
 
 (2) Kala- ja veetaimevarule tekitatud kahju tuleb hüvitada.
 

@@ -32,7 +32,7 @@
 
 - 4) harrastuskalapüügi korral 0,03 kuni 12,75 eurot ööpäevas. Harrastuskalapüügi korral vähinata või vähimõrraga 0,95 kuni 12,75 eurot ühe püügivahendi kohta ööpäevas.
 
-(5) Siseveekogudel, kus riik teeb kulutusi angerjavaru taastootmiseks, määratakse püügiõiguse tasu püügivahendi kohta, millega angerjat püütakse, võttes arvesse kõik kulutused, mis nendel veekogudel eelnenud seitsmenda kuni kaheteistkümnenda kalendriaasta kestel angerja taastootmiseks on tehtud. Selleks jagatakse 30 protsenti nimetatud ajavahemikul angerja taastootmiseks tehtud keskmistest kulutustest sel aastal kasutada lubatud nende püügivahendite arvuga, mille kohta tasu kehtestatakse.
+(5) Siseveekogudel, kus riik teeb kulutusi angerjavaru taastootmiseks, määratakse püügiõiguse tasu püügivahendi kohta, millega angerjat püütakse, võttes arvesse kõik kulutused, mis nendel veekogudel eelnenud seitsmenda kuni kaheteistkümnenda kalendriaasta kestel angerja taastootmiseks on tehtud. Selleks jagatakse 30–50 protsenti nimetatud ajavahemikul angerja taastootmiseks tehtud keskmistest kulutustest sel aastal kasutada lubatud nende püügivahendite arvuga, mille kohta tasu kehtestatakse.
 
 (6) Püügikoormuse reguleerimiseks võib teadusasutuse ettepanekul kehtestada käesoleva paragrahvi lõikes 4 sätestatust kõrgema püügiõiguse tasu isendi kohta või püügivahendi kohta, millega püütakse kalaliiki, mille varu olukord on halb. Kõrgem püügiõiguse tasu ei tohi olla suurem kui 60 protsenti tasu kehtestamise aastale eelnenud aastal püügivahendiga või püügipäeval püügipiirkonnas keskmiselt väljapüütud kalakoguse või püütud isendite harilikust väärtusest.
 

@@ -8,7 +8,7 @@
 
 - 3) räimeõng;
 
-- 4) nakkevõrk;
+- 4) nakkevõrk ning Peipsi, Lämmi- ja Pihkva järvel kaldavõrk;
 
 - 5) kuni 100 konksust koosnev õngejada;
 
