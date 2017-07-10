@@ -4,4 +4,10 @@
 
 (2) Spordiorganisatsiooni arengukavas nähakse ette spordiorganisatsiooni missioon ja eesmärgid ning nende täitmiseks kavandatav tegevus ja vahendid. Arengukava koostatakse vähemalt neljaks aastaks.
 
-(3) Riigieelarvest Kultuuriministeeriumile spordi toetuseks eraldatud vahendite jaotamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(2¹) Toetuse määramise spordiorganisatsioonile otsustab valdkonna eest vastutav minister.
+
+(2²) Valdkonna eest vastutav minister võib halduslepingu alusel volitada rahvuslikku olümpiakomiteed määrama toetust spordialaliidule. Halduslepingu sõlmimisel teostab halduslepingu täitmise üle haldusjärelevalvet Kultuuriministeerium.
+
+(2³) Kui käesoleva paragrahvi lõikes 2² nimetatud haldusleping lõpetatakse ühepoolselt või esineb muu põhjus, mis takistab haldusülesande täitjal jätkata nimetatud haldusülesande täitmist, korraldab haldusülesande edasise täitmise Kultuuriministeerium.
+
+(3) Riigieelarvest Kultuuriministeeriumile spordi toetamiseks eraldatud vahenditest antavate sporditoetuste liigid ning toetuse taotlemise, taotleja hindamise, toetuse määramise ja määramisest keeldumise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
