@@ -1,6 +1,6 @@
-# § 234. Bensiini veo ning terminalides ja tanklates hoidmise nõuete rikkumine
+# § 234. Bensiini veo ning terminalides ja teenindusjaamades hoidmise nõuete rikkumine
 
-(1) Bensiini veo ning terminalides ja tanklates hoidmise nõuete rikkumise eest –
+(1) Bensiini veo ning terminalides ja teenindusjaamades hoidmise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
