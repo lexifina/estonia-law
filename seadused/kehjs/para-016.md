@@ -2,7 +2,7 @@
 
 (1) Otsustaja korraldab vähemalt 14-päevase kestusega keskkonnamõju hindamise programmi avaliku väljapaneku. Seejärel korraldab arendaja koostöös otsustajaga keskkonnamõju hindamise programmi avaliku arutelu.
 
-(2) Otsustaja teavitab keskkonnamõju hindamise programmi avalikust väljapanekust ja avalikust arutelust 14 päeva jooksul programmi saamisest arvates vähemalt:
+(2) Otsustaja teavitab keskkonnamõju hindamise programmi avalikust väljapanekust ja avalikust arutelust 14 päeva jooksul käesoleva seaduse § 15¹ lõike 7 kohase kontrolli tulemuste selgumisest arvates vähemalt:
 
 - 1) Ametlikes Teadaannetes;
 
@@ -10,7 +10,7 @@
 
 - 3) kavandatava tegevuse asukoha vähemalt ühes üldkasutatavas hoones või kohas (näiteks raamatukogu, kauplus, kool, bussipeatus).
 
-(3) Otsustaja teavitab keskkonnamõju hindamise programmi avalikust väljapanekust ja avalikust arutelust elektrooniliselt, liht- või tähtkirjaga 14 päeva jooksul programmi saamisest arvates:
+(3) Otsustaja teavitab keskkonnamõju hindamise programmi avalikust väljapanekust ja avalikust arutelust elektrooniliselt, liht- või tähtkirjaga 14 päeva jooksul käesoleva seaduse § 15¹ lõike 7 kohase kontrolli tulemuste selgumisest arvates:
 
 - 1) neid maavalitsusi ja kohalike omavalitsuste üksusi, kelle territooriumi piiresse võib ulatuda kavandatavast tegevusest lähtuv keskkonnamõju;
 
@@ -32,7 +32,7 @@
 
 - 2) kavandatava tegevuse lühikirjeldust, eesmärke ja täpset asukohta;
 
-- 3) programmi ja muude asjakohaste dokumentidega tutvumise aega ja kohta;
+- 3) programmi ja muude asjakohaste dokumentidega tutvumise aega ja kohta, sealhulgas veebilehe aadressi, kus dokumendid on kättesaadavad;
 
 - 4) programmi kohta ettepanekute, vastuväidete ja küsimuste esitamise aega ja viisi;
 
@@ -42,4 +42,4 @@
 
 (5¹) Keskkonnamõju hindamise programmi avalikul arutelul tutvustatakse muu hulgas programmi kohta asjaomaste asutuste esitatud ja avaliku väljapaneku käigus laekunud seisukohti ning selgitatakse tehtud ettepanekute ja vastuväidete arvestamist või arvestamata jätmist.
 
-(6) Otsustaja avalikustab keskkonnamõju hindamise programmi muu hulgas oma veebilehel, tagades avalikkusele programmiga tutvumise võimaluse vähemalt kuni programmi kohta ettepanekute, vastuväidete ja küsimuste esitamise tähtaja lõpuni.
+(6) Otsustaja avalikustab keskkonnamõju hindamise programmi muu hulgas oma või muul veebilehel, tagades avalikkusele programmiga tutvumise võimaluse vähemalt kuni programmi kohta ettepanekute, vastuväidete ja küsimuste esitamise tähtaja lõpuni.

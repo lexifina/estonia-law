@@ -12,4 +12,4 @@
 
 (6) Juhtekspert või eksperdirühm teeb koos arendajaga vajaduse korral käesoleva paragrahvi lõike 5 alusel programmis parandused ja täiendused ning selgitab seisukohtade arvestamist või põhjendab arvestamata jätmist. Arendaja esitab otsustajale keskkonnamõju hindamise täiendatud programmi. Asjaomaste asutuste kirjade koopiad lisatakse programmile.
 
-(7) Otsustaja kontrollib parandatud ja täiendatud keskkonnamõju hindamise programmi, sealhulgas asjaomaste asutuste seisukohtade arvestamist või arvestamata jätmist, kaasates vajaduse korral menetlusse asjaomase asutuse, kelle seisukohta ei ole arvestatud.
+(7) Otsustaja kontrollib parandatud ja täiendatud keskkonnamõju hindamise programmi, sealhulgas asjaomaste asutuste seisukohtade arvestamist või arvestamata jätmist, 14 päeva jooksul nimetatud programmi saamisest arvates ja kaasab vajaduse korral menetlusse asjaomase asutuse, kelle seisukohta ei ole arvestatud.

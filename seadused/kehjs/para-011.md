@@ -2,17 +2,23 @@
 
 (1) Arendaja esitab otsustajale õigusaktis sätestatud juhul ja korras tegevusloa taotluse.
 
-(2) Otsustaja vaatab tegevusloa taotluse läbi ning teeb otsuse kavandatava tegevuse keskkonnamõju hindamise algatamise või algatamata jätmise kohta õigusaktis sätestatud tegevusloa taotluse menetlemise aja jooksul.
+(2) Otsustaja vaatab tegevusloa taotluse läbi ning teeb otsuse keskkonnamõju hindamise algatamise või algatamata jätmise kohta käesoleva seaduse § 6 lõikes 1 nimetatud tegevuse korral õigusaktis sätestatud tegevusloa taotluse menetlemise aja jooksul ning § 6 lõikes 2 nimetatud valdkondade tegevuse ja lõikes 2¹ viidatud tegevuse korral õigusaktis sätestatud tegevusloa taotluse menetlemise aja jooksul, kuid hiljemalt 90. päeval pärast § 6¹ lõikes 1 loetletud teabe saamist.
 
-(2¹) Kui kavandatava tegevuse keskkonnamõju hindamise algatamise või algatamata jätmise otsus tehakse käesoleva seaduse § 6 lõike 2 või 2¹ alusel, võib õigusaktis sätestatud tegevusloa taotluse menetlemise aega põhjendatud juhul eelhindamise teostamiseks pikendada maksimaalselt 30 päeva võrra.
+(2¹) Kui kavandatava tegevuse keskkonnamõju hindamise algatamise või algatamata jätmise otsus tehakse käesoleva seaduse § 6 lõike 2 või 2¹ alusel, võib õigusaktis sätestatud tegevusloa taotluse menetlemise aega põhjendatud juhul pikendada maksimaalselt 30 päeva võrra, teavitades arendajat sellest kirjalikult.
+
+(2²) Enne käesoleva seaduse § 6 lõikes 2 nimetatud valdkondade tegevuse ja lõikes 2¹ viidatud tegevuse keskkonnamõju hindamise vajalikkuse üle otsustamist peab otsustaja küsima seisukohta kõigilt asjaomastelt asutustelt, esitades neile seisukoha võtmiseks eelhinnangu ning keskkonnamõju hindamise algatamise või algatamata jätmise otsuse eelnõu.
+
+(2³) Käesoleva seaduse § 6 lõikes 2 nimetatud valdkondade tegevuse ja lõikes 2¹ viidatud tegevuse keskkonnamõju hindamise vajalikkus otsustatakse, lähtudes eelhinnangust ja asjaomase asutuse seisukohast.
+
+(2⁴) Kui kavandatavaks tegevuseks väljastatud tegevusloa taotluse menetluses on otsustaja käesoleva paragrahvi lõike 2³ alusel jätnud keskkonnamõju hindamise algatamata, võib ta samaks tegevuseks vajaliku muu tegevusloa taotluse menetluses jätta keskkonnamõju hindamise algatamata samal alusel, juhul kui asjaolud ei ole olulisel määral muutunud.
 
 (3) Käesoleva seaduse § 6 lõikes 1 nimetatud tegevuse korral algatatakse kavandatava tegevuse keskkonnamõju hindamine selle vajadust põhjendamata.
 
-(4) Kui kavandatava tegevuse keskkonnamõju hindamise algatamise või algatamata jätmise otsus tehakse käesoleva seaduse § 6 lõike 2 või 2¹ alusel, lisatakse otsusele eelhindamise tulemused kõikide käesoleva seaduse § 6 lõikes 3 loetletud kriteeriumide ulatuses.
+(4) Kui kavandatava tegevuse keskkonnamõju hindamise algatamise või algatamata jätmise otsus tehakse käesoleva seaduse § 6 lõike 2 või 2¹ alusel, lisatakse otsusele eelhinnang.
 
 (5) [Kehtetu]
 
-(6) Kui kavandatava tegevusega kaasneb eeldatavalt oluline keskkonnamõju, jätab otsustaja selle keskkonnamõju hindamise algatamata, kui käesoleva seaduse § 6 lõikes 3 esitatud kriteeriumidele tugineva hinnangu tulemusena selgub, et kavandatava tegevuse keskkonnamõju on juba keskkonnamõju hindamise või keskkonnamõju strateegilise hindamise käigus asjakohaselt hinnatud ja otsustajal on tegevusloa andmiseks piisavalt teavet.
+(6) Kui kavandatava tegevusega kaasneb eeldatavalt oluline keskkonnamõju, jätab otsustaja selle keskkonnamõju hindamise algatamata, kui eelhinnangust selgub, et kavandatava tegevuse keskkonnamõju on juba keskkonnamõju hindamise või keskkonnamõju strateegilise hindamise käigus asjakohaselt hinnatud ja otsustajal on tegevusloa andmiseks piisavalt teavet.
 
 (6¹) [Kehtetu]
 
@@ -33,6 +39,8 @@
 - 5) teave kavandatava tegevuse keskkonnamõju hindamise menetluste liitmise kohta;
 
 - 6) teave vajalike keskkonnauuringute kohta.
+
+(8¹) Keskkonnamõju hindamise algatamata jätmise otsus peab muu hulgas sisaldama asjakohaseid käesoleva seaduse § 6¹ lõike 1 punkti 6 alusel esitatud kavandatava tegevuse erisusi või keskkonnameetmeid muidu ilmneda võiva olulise ebasoodsa keskkonnamõju vältimiseks või ennetamiseks.
 
 (9) Otsustaja võib kavandatava tegevuse keskkonnamõju hindamise algatamata jätmise otsuse esitada tegevusloa andmise või andmata jätmise otsuse ühe osana.
 

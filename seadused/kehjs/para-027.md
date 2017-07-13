@@ -1,6 +1,6 @@
 # § 27. Kaevandatud maa korrastamise keskkonnamõju hindamise erisus
 
-(1) Lisaks käesoleva seaduse §-s 3 sätestatule hinnatakse keskkonnamõju kaevandatud maa korrastamise projekti koostamise käigus, kui see on asjakohane.
+(1) Lisaks käesoleva seaduse § 3 lõikes 1 sätestatule hinnatakse keskkonnamõju kaevandatud maa korrastamise projekti koostamise käigus, kui see on asjakohane.
 
 (2) Arendaja käesoleva paragrahvi tähenduses on maavara kaevandamiseks antud keskkonnaloa omaja.
 

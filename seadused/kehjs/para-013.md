@@ -18,4 +18,6 @@ Pärast kavandatava tegevuse keskkonnamõju hindamise algatamise otsuse tegemist
 
 - 8) andmed arendaja kohta ning juhteksperdi nimi või eksperdirühma koosseis, nimetades ja põhjendades, milliseid valdkondi ja millist mõju hakkab iga rühma kuuluv isik hindama;
 
-- 9) asjaomaste asutuste loetelu koos menetlusse kaasamise põhjendusega.
+- 9) asjaomaste asutuste loetelu koos menetlusse kaasamise põhjendusega;
+
+- 10) tegevusloa taotluse koopia.

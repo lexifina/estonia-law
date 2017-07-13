@@ -1,6 +1,6 @@
 # § 28. Prügila sulgemise keskkonnamõju hindamise erisus
 
-(1) Lisaks käesoleva seaduse §-s 3 sätestatule hinnatakse prügila sulgemise keskkonnamõju enne sulgemiskava koostamist käesolevas seaduses sätestatud korras, arvestades käesolevast paragrahvist tulenevaid erisusi.
+(1) Lisaks käesoleva seaduse § 3 lõikes 1 sätestatule hinnatakse prügila sulgemise keskkonnamõju enne sulgemiskava koostamist käesolevas seaduses sätestatud korras, arvestades käesolevast paragrahvist tulenevaid erisusi.
 
 (2) Arendaja käesoleva paragrahvi tähenduses on suletava prügila käitaja.
 
