@@ -8,6 +8,14 @@
 
 (4) Fondi aastaaruanne või majandusaasta aruanne koostatakse, esitatakse ja avalikustatakse vähemalt eesti keeles. Välisriigis asutatud fondivalitseja võib koostada, esitada ja avalikustada fondi aastaaruande või majandusaasta aruande inglise keeles. Finantsinspektsioonil on õigus nõuda välisriigis asutatud fondivalitsejalt ingliskeelse fondi aastaaruande või majandusaasta aruande tõlkimist eesti keelde.
 
+(4¹) Fondi aasta- ja poolaastaaruanne või majandusaasta aruanne koosneb järgmistest aruannetest:
+
+- 1) raamatupidamise aruanne;
+
+- 2) investeeringute aruanne;
+
+- 3) tehingu- ja vahendustasude aruanne.
+
 (5) Fondi, välja arvatud pensionifondi aastaaruanne või majandusaasta aruanne sisaldab lisaks bilansile, kulude ja tulude aruandele ja tegevusaruandele järgmisi andmeid:
 
 - 1) fondivalitseja poolt majandusaastal makstud töötasude kogusumma, eristades põhitöö- ja tulemustasu kogusummat, töötasu saajate arv ning fondi varast makstud tasud;
@@ -22,4 +30,4 @@
 
 - 3) tasustamise põhimõtetes tehtud olulised muudatused.
 
-(7) Nõuded avalikustamisele kuuluvate fondi aasta- ja poolaastaaruannete sisule ja koostamise metoodikale kehtestab valdkonna eest vastutav minister määrusega.
+(7) Nõuded avalikustamisele kuuluvate fondi aruannete sisule ja koostamise metoodikale kehtestab valdkonna eest vastutav minister määrusega.

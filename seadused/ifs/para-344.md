@@ -22,7 +22,7 @@
 
 - 8) investori kaebuste lahendamise kord;
 
-- 9) käesoleva seaduse § 340 lõikes 10 nimetatud õigusrikkumisest teavitamise kord;
+- 9) käesoleva seaduse § 343 lõikes 3 nimetatud asjaoludest teavitamise kord;
 
 - 10) fondivalitseja aruannete ja teabe avalikustamise kord;
 

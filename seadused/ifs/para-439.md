@@ -18,6 +18,6 @@
 
 (9) Välisriigis asutatud või moodustatud vabatahtliku pensionifondi pakkumise registreerimisele kohaldatakse käesoleva seaduse § 432 lõike 3 esimeses lauses ja lõigetes 5–7 sätestatut. Finantsinspektsioon võib keelata välisriigis asutatud või moodustatud vabatahtliku pensionifondi pakkumise, kui see ei ole kooskõlas käesolevas paragrahvis sätestatud nõuetega, päritoluriigi finantsjärelevalve asutusel ei ole õiguslikku alust või võimalusi Finantsinspektsiooniga koostöö tegemiseks või registreerimisest keeldumine on muul põhjusel vajalik investorite õigustatud huvide kaitsmiseks.
 
-(10) Kui välisriigi pensionifondi valitseja ei ole asutanud Eestis filiaali, kes muu hulgas korraldaks tema päritoluriigis asutatud või moodustatud vabatahtliku pensionifondi pakkumist, tuleb tal sõlmida käesoleva paragrahvi lõikes 4 nimetatud leping.
+(10) Kui välisriigi pensionifondi valitseja ei ole asutanud Eestis filiaali, kes muu hulgas korraldaks tema päritoluriigis asutatud või moodustatud vabatahtliku pensionifondi pakkumist, tuleb tal sõlmida käesoleva paragrahvi lõikes 5 nimetatud leping.
 
 (11) Lepinguriigis asutatud või moodustatud tööandja pensionifondi Eestis pakkumisele kohaldatakse käesoleva seaduse §-s 440 sätestatut.

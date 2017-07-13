@@ -2,7 +2,9 @@
 
 (1) Pensionifondi valitseja asukohas ja fondivalitseja või selle konsolideerimisgrupi, millesse fondivalitseja kuulub, veebilehel peab igal isikul olema võimalus tasuta tutvuda käesoleva seaduse § 81 lõike 2 punktides 1, 2 ja 4 nimetatud dokumentidega ning kohustusliku pensionifondi puhul selle viimase investeeringute aruandega.
 
-(2) Kohustusliku pensionifondi investeeringute aruande periood on üks kuu, aruanne avalikustatakse aruandeperioodile järgneva kuu 15. kuupäevaks.
+(2) Kohustusliku pensionifondi investeeringute aruande periood on üks kuu, aruanne koostatakse käesoleva seaduse § 83 lõike 7 alusel kehtestatud valdkonna eest vastutava ministri määruse kohaselt ja avalikustatakse aruandeperioodile järgneva kuu 15. kuupäevaks.
+
+(2¹) Pensionifondi kohta poolaastaaruannet ei koostata.
 
 (3) Pensionifondi kohta koostatud andmed ja dokumendid avalikustatakse vähemalt eesti keeles.
 
@@ -12,4 +14,4 @@
 
 (6) Tööandja pensionifondi kohta käesoleva paragrahvi lõike 1 kohaselt avalikustatud dokumentidega peab fondivalitseja asukohas ja fondivalitseja või selle konsolideerimisgrupi, millesse fondivalitseja kuulub, veebilehel olema võimalus tutvuda tööandja pensionifondi sissemakseid tegema hakkaval ja sissemakseid tegeval tööandjal, tema töötajatel, teenistujatel, juhtimis- ja kontrollorgani liikmetel ning fondi osakuomanikel.
 
-(7) Tööandja pensionifondi aastaaruanne tehakse käesoleva paragrahvi lõikes 6 nimetatud isikutele kättesaadavaks nelja kuu jooksul pärast majandusaasta lõppemist ja poolaastaaruanne kahe kuu jooksul pärast poolaasta lõppemist.
+(7) Tööandja pensionifondi aastaaruanne tehakse käesoleva paragrahvi lõikes 6 nimetatud isikutele kättesaadavaks nelja kuu jooksul pärast majandusaasta lõppemist.

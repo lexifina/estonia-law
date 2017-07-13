@@ -50,4 +50,4 @@
 
 (7) Kuni käesoleva paragrahvi lõikes 6 sätestatud avalduse esitamise tähtpäevani võib isik oma avaldust muuta, esitades selleks uue, käesoleva paragrahvi lõikes 1 nimetatud avalduse.
 
-(8) Avalduse vorm kehtestatakse valdkonna eest vastutava ministri määrusega, milles võib vajaduse korral lisaks käesoleva paragrahvi lõikes 2 sätestatule näha ette täiendavad andmed, mis tuleb avalduses märkida.
+(8) Käesoleva paragrahvi lõikes 2 nimetatud andmed esitatakse avaldusel registripidaja ette antud vormil, seejuures peavad avaldusel tähestikulises järjekorras ja võrdsetel alustel olema välja toodud kõikide kohustuslike pensionifondide ametlikud nimetused, mis on Finantsinspektsiooni veebilehel avaldatud ning mille tingimused on Finantsinspektsioonis registreeritud.

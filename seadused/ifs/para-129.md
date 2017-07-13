@@ -8,7 +8,7 @@
 
 - 3) rahaturuinstrumentidesse, kui need on võetud reguleeritud turul kauplemisele;
 
-- 4) selliste fondide osakutesse või aktsiatesse, mille vara investeeritakse peamiselt krediidiasutuste hoiustesse või võlakirjadesse vastavalt käesoleva paragrahvi lõikes 2 sätestatule või rahaturuinstrumentidesse;
+- 4) selliste fondide osakutesse või aktsiatesse, mille vara investeeritakse peamiselt krediidiasutuste hoiustesse või võlakirjadesse vastavalt käesoleva paragrahvi lõikes 2 sätestatule, tuletisinstrumentidesse vastavalt käesoleva lõike punktis 5 sätestatule või rahaturuinstrumentidesse;
 
 - 5) tuletisinstrumentidesse, mille alusvaraks on käesoleva lõike punktides 1–4 nimetatud vara või võlakirja- või muud finantsindeksid, intressimäärad, valuuta või valuutakursid või mille hind sõltub otseselt või kaudselt eelnimetatust.
 
@@ -22,7 +22,7 @@
 
 - 4) mille on taganud vähemalt reitinguagentuuri investeerimisjärgu krediidireitingut omav lepinguriik või OECD liikmesriik.
 
-(3) Käesoleva paragrahvi lõike 1 punktis 4 nimetatud fondi puhul tuleb arvesse võtta fondi tingimusi ja põhikirja või muud vastavat dokumenti ning hinnata piisava regulaarsusega, kui palju nimetatud fondi vara reaalselt nõuetele vastavatesse krediidiasutuste hoiustesse, võlakirjadesse või rahaturuinstrumentidesse investeeritakse.
+(3) Käesoleva paragrahvi lõike 1 punktis 4 nimetatud fondi puhul tuleb arvesse võtta fondi tingimusi ja põhikirja või muud vastavat dokumenti ning hinnata piisava regulaarsusega, kui palju nimetatud fondi vara reaalselt nõuetele vastavatesse krediidiasutuste hoiustesse, võlakirjadesse, tuletisinstrumentidesse või rahaturuinstrumentidesse investeeritakse.
 
 (4) Fondivalitseja määrab oma riskijuhtimise reeglites need reitinguagentuurid, kelle antud krediidireitinguid ta jälgib ning konservatiivse pensionifondi investeeringute ja riskide juhtimiseks kasutab. Nimetatud reitinguagentuuride antud erinevate krediidireitingute puhul võtab fondivalitseja arvesse kehtivatest krediidireitingutest viimasena avaldatud krediidireitingu.
 
