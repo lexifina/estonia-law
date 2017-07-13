@@ -1,6 +1,6 @@
 # § 43. Pensionifondi tingimused
 
-(1) Pensionifondi tingimused peavad lisaks käesoleva seaduse § 29 lõike 1 punktides 1, 2, 5, 6, 8, 9, 11 ja 12 sätestatule sisaldama järgmist:
+(1) Pensionifondi tingimused peavad lisaks käesoleva seaduse § 29 lõike 1 punktides 1, 2, 5, 6 ja 8–12 sätestatule sisaldama järgmist:
 
 - 1) märge, kas fond on kohustuslik või vabatahtlik pensionifond, sealhulgas tööandja pensionifond;
 

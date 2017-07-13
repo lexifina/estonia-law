@@ -33,3 +33,5 @@
 (4) Poliisil märgitud andmete muutumise korral on kindlustusandja kohustatud väljastama kindlustusvõtjale uue poliisi.
 
 (5) Pensionilepingu poliis peab olema kirjalikus vormis.
+
+(6) Pensionilepingu poliisi suhtes ei kohaldata võlaõigusseaduse §-s 434 sätestatut.

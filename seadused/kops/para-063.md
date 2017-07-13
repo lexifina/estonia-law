@@ -20,6 +20,10 @@
 
 (5³) Käesoleva paragrahvi lõikes 5² sätestatut võib lepingu lõppemisel kohaldada kindlustusvõtja soovil ka selle lepingu alusel väljamaksmisele kuuluva kindlustuspensioni suhtes.
 
+(5⁴) Kindlustusandja võib välistada ülesöeldud lepingu tagastusväärtuse kindlustusvõtjale väljamaksmise ja sätestada lepingu tingimustes tagastusväärtuse ülekandmise käesoleva paragrahvi lõikes 5² sätestatu kohaselt kindlustusvõtja sõlmitud teise lepingusse, mille tagastusväärtuse suhtes kehtivad samasugused nõuded, või tema valitud vabatahtliku pensionifondi osakute omandamiseks, mille arvelt ei tehta väljamakseid enne pensioniikka jõudmist.
+
+(5⁵) Käesoleva paragrahvi lõikes 5⁴ sätestatud juhul on kindlustusvõtjal õigus lisaks tagastusväärtuse ülekandmisele muuta leping kindlustusmaksevabaks.
+
 (6) Lepingust tulenevad varalised õigused ei või olla laenu tagatiseks või muul viisil koormatud.
 
 (7) Lepingu sõlmimisel võivad pooled kokku leppida üksnes tingimustes, mis ei ole vastuolus käesolevas seaduses sätestatuga.

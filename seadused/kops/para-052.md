@@ -14,7 +14,11 @@
 
 (3) Käesoleva paragrahvi lõikes 1 sätestatud teave tuleb esitada rahalises suuruses või kui see ei ole võimalik, siis protsentuaalses suuruses ning see peab vastama käesoleva seaduse § 50 lõikes 3 sätestatud tingimustele.
 
-(4) Kindlustusandja poolt registripidajale esitatava avalduse vormi kehtestab valdkonna eest vastutav minister määrusega ja sellel peavad olema märgitud:
+(3¹) Pensionilepingu kohta teabe esitamise suhtes ei kohaldata võlaõigusseaduse §-s 429 sätestatut.
+
+(3²) Kindlustusandja veebilehel peavad olema kättesaadavad sõlmitavate pensionilepingute garanteeritud intressimäärad ja oodatava eluea eeldused ning kindlustusandja võetavate tasude suurus.
+
+(4) Kindlustusandja poolt registripidajale esitataval avaldusel peavad olema märgitud:
 
 - 1) kindlustusandja nimi;
 

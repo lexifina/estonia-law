@@ -58,11 +58,7 @@
 
 (10) Kui osakuomanikul on mitme pensionifondi osakuid, jaotatakse osakute piirmäär või käesoleva paragrahvi lõikes 9 nimetatud osakute arv erinevate pensionifondide vahel vastavalt igas pensionifondis osakuomanikule kuuluvate osakute arvu osakaalule, määrates nii osakud, mis võetakse väljamakse tegemisel tagasi igas pensionifondis.
 
-(11) Osakuomanikul on õigus pärast fondipensioni kokkuleppimist muuta:
-
-- 1) väljamaksete aluseks olevat osakute arvu, arvestades käesoleva paragrahvi lõigetes 6 ja 9 sätestatut;
-
-- 2) väljamaksete tegemise sagedust.
+(11) [Kehtetu]
 
 (12) Fondipension lõpeb ja väljamaksete tegemine lõpetatakse:
 

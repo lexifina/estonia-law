@@ -6,4 +6,4 @@
 
 (3) Lisaks käesoleva seaduse §-s 318 sätestatud alustele võib Finantsinspektsioon kohustusliku pensionifondi valitseja tegevusloa kehtetuks tunnistada, kui fondivalitseja ei ole ette nähtud tähtajal või täies ulatuses tasunud Tagatisfondi seaduse kohaseid pensionikaitse osafondi makseid.
 
-(4) Pensionifondi valitseja ei saa muuta tegevusloa ulatust käesoleva seaduse § 319 lõikes 3 kirjeldatud viisil.
+(4) Pensionifondi valitseja ei saa muuta tegevusloa ulatust käesoleva seaduse § 319 lõikes 4 kirjeldatud viisil.

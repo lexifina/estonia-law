@@ -18,4 +18,4 @@
 
 (3) Kui ühiseurofond on moodustatud või asutatud teises lepinguriigis, tuleb investeerimisloa taotlusele lisada ühiseurofondi päritoluriigi finantsjärelevalve asutuse kinnitus, et ühiseurofond on eurofond, mida valitseb fondivalitseja, kes vastab käesoleva seaduse § 3 lõikes 3 nimetatud tingimustele.
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud andmed ja dokumendid, välja arvatud teave osakuomanikele või aktsionäridele, esitatakse Finantsinspektsioonile ingliskeelsena ja viimase nõudmisel ka eesti keeles. Käesoleva paragrahvi lõike 2 punktis 3 nimetatud teave osakuomanikele või aktsionäridele esitatakse eesti keeles.
+(4) Käesoleva paragrahvi lõikes 2 nimetatud andmed ja dokumendid, välja arvatud teave osakuomanikele või aktsionäridele, esitatakse Finantsinspektsioonile eesti- või ingliskeelsena. Finantsinspektsioonil on õigus vajaduse korral nõuda ingliskeelsena esitatud andmete ja dokumentide tõlkimist eesti keelde. Käesoleva paragrahvi lõike 2 punktis 3 nimetatud teave osakuomanikele või aktsionäridele esitatakse eesti keeles.

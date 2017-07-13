@@ -6,7 +6,7 @@
 
 (3) Kui kohustusliku pensionifondi valitsejaga samasse konsolideerimisgruppi kuuluva teise fondivalitseja poolt valitsetava fondi aktsiate või osakute kohustusliku pensionifondi arvel omamisega kaasneb sellelt investeeringult teise fondivalitseja võetava valitsemistasu või sellest osa tagasimaksmine või kohustusliku pensionifondi valitsejale muu tasu maksmine, tuleb vastav summa kanda kohustuslikku pensionifondi.
 
-(4) Kohustusliku pensionifondi valitseja ei või ühegi enda valitsetava fondi ega endaga samasse konsolideerimisgruppi kuuluva teise fondivalitseja valitsetava fondi osakuid või aktsiaid omandada ega omada rohkem kui 20 protsendi ulatuses selle fondi varast.
+(4) Kohustusliku pensionifondi valitseja ei või kõigi oma valitsetavate kohustuslike pensionifondide arvel kokku omandada ega omada ühegi enda valitsetava fondi ega endaga samasse konsolideerimisgruppi kuuluva teise fondivalitseja valitsetava fondi osakuid või aktsiaid rohkem kui 20 protsendi ulatuses selle fondi varast.
 
 (5) Kohustusliku pensionifondi valitseja valitsetavate teiste fondide aktsiaid või osakuid võib kohustusliku pensionifondi arvel omandada või omada juhul, kui lisaks käesoleva seaduse § 117 lõikes 3 sätestatule ei võta fondivalitseja ka valitsemistasu või kannab sellelt investeeringult võetava valitsemistasu kohustuslikku pensionifondi tagasi.
 
