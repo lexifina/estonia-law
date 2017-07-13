@@ -6,7 +6,7 @@
 
 - 2) omab vähemalt viieaastast töökogemust loodusteaduste või keskkonnakaitsega seotud tegevusalal;
 
-- 3) on läbinud keskkonnamõju hindamise alase koolituse, mis käsitleb hinnangute andmist muu hulgas käesoleva seaduse § 20 lõikes 1 nimetatule, vähemalt 60 tunni mahus ja sooritanud positiivse tulemusega vastava eksami;
+- 3) on läbinud keskkonnamõju hindamise alase koolituse, mis käsitleb hinnangute andmist muu hulgas käesoleva seaduse §-s 20 ja selle alusel kehtestatud nõuetele, vähemalt 60 tunni mahus ja sooritanud positiivse tulemusega vastava eksami;
 
 - 4) on läbinud juhtimisalase koolituse vähemalt 60 tunni mahus ja omab vähemalt kahe projekti juhtimise kogemust;
 

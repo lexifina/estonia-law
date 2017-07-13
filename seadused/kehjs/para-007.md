@@ -2,7 +2,7 @@
 
 Tegevusluba käesoleva seaduse tähenduses on:
 
-- 1) ehitusluba või ehitise kasutusluba;
+- 1) projekteerimistingimused, ehitusluba või ehitise kasutusluba;
 
 - 2) keskkonnakompleksluba või keskkonnaluba keskkonnaseadustiku üldosa seaduse tähenduses või hoonestusluba;
 

@@ -128,22 +128,14 @@
 
 (2¹) Kui käesoleva paragrahvi lõike 1 punktides 1–34¹ nimetatud tegevust või käitist muudetakse või ehitist laiendatakse, peab otsustaja andma eelhinnangu selle kohta, kas kavandataval tegevusel on oluline keskkonnamõju.
 
-(2²) Käesoleva paragrahvi lõikes 2 nimetatud valdkondade tegevuse ja lõikes 2¹ viidatud tegevuse keskkonnamõju hindamise vajalikkus otsustatakse, lähtudes käesoleva paragrahvi lõike 3 kohasest eelhinnangu tulemusest ja käesoleva paragrahvi lõikes 3¹ nimetatud asjaomase asutuse seisukohast.
+(2²) [Kehtetu]
 
-(3) Otsustaja annab käesoleva paragrahvi lõigetes 2 ja 2¹ nimetatud eelhinnangu, lähtudes kõikidest järgmistest kriteeriumidest:
+(2³) Käesoleva paragrahvi lõigetes 2 ja 2¹ sätestatud eelhinnangu võib jätta andmata, kui kavandatud tegevus jääb väljapoole lõike 2¹ reguleerimisala ja lõike 4 alusel kehtestatud määruse reguleerimisala.
 
-- 1) tegevuse ala ja selle lähiümbruse keskkonnatingimustest, nagu maakasutusest, alal esinevatest loodusvaradest, nende omadustest ja taastumisvõimest ning looduskeskkonna vastupanuvõimest. Keskkonna vastupanuvõime hindamisel lähtutakse eelkõige märgalade, randade ja kallaste, pinnavormide, metsade, kaitstavate loodusobjektide, sealhulgas Natura 2000 võrgustiku alade, alade, kus õigusaktidega kehtestatud nõudeid on juba ületatud, maareformi seaduse tähenduses tiheasutusega alade ning ajaloo-, kultuuri- või arheoloogilise väärtusega alade vastupanuvõimest;
+(2⁴) Käesoleva paragrahvi lõike 2³ kohaldamisel on otsustaja kohustatud andma eelhinnangu, kui tegevusloa taotluse menetlemise aja jooksul ilmnevad täiendavad asjaolud, mis toovad kaasa eelhinnangu andmise kohustuse vastavalt lõigetele 2 ja 2¹.
 
-- 2) tegevuse iseloomust, kaasa arvatud selle tehnoloogiline tase, loodusvarade kasutamine, jäätme- ja energiamahukus, ning lähipiirkonna teistest tegevustest;
+(3) [Kehtetu]
 
-- 3) tegevusega kaasnevatest tagajärgedest, nagu vee, pinnase või õhu saastatus, jäätmeteke, müra, vibratsioon, valgus, soojus, kiirgus ja lõhn;
-
-- 4) tegevusega kaasnevate avariiolukordade esinemise võimalikkusest;
-
-- 4¹) kavandatava tegevuse eeldatavast mõjust Natura 2000 võrgustiku alale või mõnele muule kaitstavale loodusobjektile;
-
-- 5) käesoleva lõike punktides 1–4¹ nimetatuga kaasneva mõju suurusest, ruumilisest ulatusest, kestusest, sagedusest ja pöörduvusest, toimest, kumulatiivsusest ja piiriülesest mõjust ning mõju ilmnemise tõenäosusest.
-
-(3¹) Käesoleva paragrahvi lõikes 2 nimetatud valdkondade tegevuse ja lõikes 2¹ viidatud tegevuse keskkonnamõju hindamise vajalikkuse üle otsustamisel peab otsustaja enne otsuse tegemist küsima seisukohta kõigilt asjaomastelt asutustelt, esitades neile seisukoha võtmiseks käesoleva paragrahvi lõikes 3 nimetatud kriteeriumide alusel tehtud otsuse eelnõu.
+(3¹) [Kehtetu]
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud tegevusvaldkondade täpsustatud loetelu kehtestab Vabariigi Valitsus määrusega.

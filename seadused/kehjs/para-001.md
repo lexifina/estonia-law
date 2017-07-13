@@ -6,7 +6,7 @@
 
 (3) Käesolevat seadust ei kohaldata:
 
-- 1) strateegilisele planeerimisdokumendile, mille ainus eesmärk on riigi julgeolek või tsiviilkaitse;
+- 1) strateegilisele planeerimisdokumendile, mille ainus eesmärk on riigi julgeoleku tagamine või hädaolukorra lahendamine;
 
 - 2) rahandus- või eelarvekavale, -programmile ja -strateegiale;
 

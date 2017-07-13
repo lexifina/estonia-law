@@ -18,7 +18,7 @@
 
 (5) Mõjutatava riigi soovi korral edastab Keskkonnaministeerium mõjutatavale riigile keskkonnamõju hindamise programmi ja aruande eelnõu niipea kui võimalik, kuid mitte hiljem, kui algab programmi või aruande avalik väljapanek Eesti Vabariigis. Programmi või aruande avalikustamise teade peab sisaldama vähemalt käesoleva seaduse § 16 lõikes 4 nimetatud teavet.
 
-(6) Mõjutatava riigi soovi korral võimaldatakse tema esindajal osaleda keskkonnamõju hindamise menetluses ja alustatakse konsultatsioone kavandatava tegevusega kaasneva keskkonnamõju ja selle leevendamise või vältimise meetmete asjus.
+(6) Mõjutatava riigi soovi korral võimaldatakse tema esindajal osaleda keskkonnamõju hindamise menetluses ja alustatakse konsultatsioone kavandatava tegevusega kaasneva keskkonnamõju ja võetavate keskkonnameetmete asjus.
 
 (7) Keskkonnaministeerium ja mõjutatav riik lepivad kokku:
 
