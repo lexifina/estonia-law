@@ -1,6 +1,6 @@
 # § 249. Menetlus
 
-(1) Käesoleva seaduse §-des 227–232, 234, 235, 237 ja 245–247 sätestatud väärtegude kohtuväline menetleja on Keskkonnainspektsioon.
+(1) Käesoleva seaduse §-des 227–232, 234, 235, 235¹, 237 ja 245–247¹ sätestatud väärtegude kohtuväline menetleja on Keskkonnainspektsioon.
 
 (2) Käesoleva seaduse §-s 233 sätestatud väärteo kohtuvälised menetlejad on:
 

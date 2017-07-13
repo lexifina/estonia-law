@@ -4,6 +4,6 @@
 
 (2) Kui riigi kasvuhoonegaaside tegelik heitkogus aastas on väiksem selleks aastaks Euroopa Komisjoni poolt riigile määratud kasvuhoonegaaside heitkoguse piirkogusest ja riik otsustab sõlmida jagatud kohustuse otsuse kohase müügilepingu, laekub müügilepingu alusel saadav tulu riigieelarvesse.
 
-(3) Kui riigi kasvuhoonegaaside tegelik heitkogus aastas on suurem selleks aastaks Euroopa Komisjoni poolt riigile määratud kasvuhoonegaaside heitkoguse piirkogusest ja riik otsustab sõlmida jagatud otsuse kohase ostulepingu, kaetakse ostulepinguga kaasnev kulu riigieelarvest.
+(3) Kui riigi kasvuhoonegaaside tegelik heitkogus aastas on suurem selleks aastaks Euroopa Komisjoni poolt riigile määratud kasvuhoonegaaside heitkoguse piirkogusest ja riik otsustab sõlmida jagatud kohustuse otsuse kohase ostulepingu, kaetakse ostulepinguga kaasnev kulu riigieelarvest.
 
 (4) Jagatud kohustuse otsuse kohase kauplemise tegevusplaan määratakse riigi eelarvestrateegias.
