@@ -30,7 +30,7 @@
 
 (2) Peenosakesed (PM10) on käesoleva seaduse tähenduses osakesed, mis standardi EVS-EN 12341 või muu samaväärse rahvusvahelise või Euroopa standardiorganisatsiooni standardi kohasel proovivõtmisel ja mõõtmisel 50 protsendil juhtudest läbivad kümne mikromeetri suuruse aerodünaamilise diameetriga mõõduselektiivse ava.
 
-(3) Eriti peened osakesed (PM2,5) on käesoleva seaduse tähenduses osakesed, mis standardi EVS-EN 14907 või muu samaväärse rahvusvahelise või Euroopa standardiorganisatsiooni standardi kohasel proovivõtmisel ja mõõtmisel 50 protsendil juhtudest läbivad 2,5 mikromeetri suuruse aerodünaamilise diameetriga mõõduselektiivse ava.
+(3) Eriti peened osakesed (PM2,5) on käesoleva seaduse tähenduses osakesed, mis standardi EVS-EN 12341 või muu samaväärse rahvusvahelise või Euroopa standardiorganisatsiooni standardi kohasel proovivõtmisel ja mõõtmisel 50 protsendil juhtudest läbivad 2,5 mikromeetri suuruse aerodünaamilise diameetriga mõõduselektiivse ava.
 
 (4) Polütsüklilised aromaatsed süsivesinikud käesoleva paragrahvi lõike 1 punkti 9 tähenduses on orgaanilised ühendid, mis koosnevad vähemalt kahest konjugeeritud, ainult süsinikku ja vesinikku sisaldavast aromaatsest tuumast.
 
