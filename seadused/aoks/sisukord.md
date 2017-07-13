@@ -46,6 +46,8 @@
 
 - 3. jagu Kütuste kohta esitatavad nõuded, vedelkütuste kvaliteedi ja koguste seire
 
+- 4. jagu Kütuse elutsükli jooksul tekkivate kasvuhoonegaaside heitkoguste vähendamine
+
 6. peatükk Aastaaruannete ja koondandmete esitamine õhukvaliteedi seire, keskkonnaloa omaja ja registreerimiskohustusega käitise tegevuse ning liikuvate heiteallikate kohta
 
 7. peatükk Kliimamuutuste leevendamine ja osoonikihi kaitsmine
@@ -65,6 +67,8 @@
 - 3. jagu Roheline investeerimisskeem
 
 - 4. jagu Kasvuhoonegaaside heitkoguste piiramine sektorites, mis ei kuulu kauplemissüsteemi
+
+- 4¹. jagu Kauplemisskeemide alusel antud toetuse tagasinõudmine
 
 - 5. jagu Osoonikihti kahandavate ainete kasutamise reguleerimine
 
