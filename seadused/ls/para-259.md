@@ -1,6 +1,6 @@
-# § 259. Jalakäija, tasakaaluliikuri juhi, jalgratturi, pisimopeedijuhi, loomveoki juhi või sõitja poolt liiklusnõuete muu rikkumine
+# § 259. Jalakäija, tasakaaluliikuri juhi, robotliikuri juhi või kasutaja, jalgratturi, pisimopeedijuhi, loomveoki juhi või sõitja poolt liiklusnõuete muu rikkumine
 
-(1) Jalakäija, tasakaaluliikuri juhi, jalgratturi, pisimopeedijuhi, loomveoki juhi või sõitja poolt liiklusnõuete muu rikkumise eest, kui puudub käesoleva seaduse §-s 226, 234, 236, 237, 239 või 241 sätestatud väärteokoosseis, –
+(1) Jalakäija, tasakaaluliikuri juhi, robotliikuri juhi või kasutaja, jalgratturi, pisimopeedijuhi, loomveoki juhi või sõitja poolt liiklusnõuete muu rikkumise eest, kui puudub käesoleva seaduse §-s 226, 234, 236, 237, 239 või 241 sätestatud väärteokoosseis, –
 
 karistatakse rahatrahviga kuni kümme trahviühikut.
 

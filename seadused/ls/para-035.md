@@ -1,6 +1,6 @@
-# § 35. Juhi kohustused jalakäija, tasakaaluliikuri juhi ja jalgratturi ohutuse tagamisel
+# § 35. Juhi kohustused jalakäija, tasakaaluliikuri juhi, robotliikuri ja jalgratturi ohutuse tagamisel
 
-(1) Juht ei tohi oma tegevusega ohustada jalakäijat, tasakaaluliikuri juhti ega jalgratturit. Eriti tähelepanelik peab juht olema lapse, vanuri ning haigustunnustega, liikumispuudega ja pimeda inimese suhtes.
+(1) Juht ei tohi oma tegevusega ohustada jalakäijat, tasakaaluliikuri juhti, robotliikurit ega jalgratturit. Eriti tähelepanelik peab juht olema lapse, vanuri ning haigustunnustega, liikumispuudega ja pimeda inimese suhtes.
 
 (2) Lisaks käesoleva seaduse § 17 lõikes 5 sätestatule peab juht andma teed jalakäijale:
 
@@ -24,6 +24,6 @@
 
 (10) Kui foorituli või reguleerija märguanne keelab juhil sõita reguleeritavale ülekäigurajale, peab juht seisma jääma stoppjoone või stoppjoonemärgi ees, nende puudumisel ülekäiguraja ees.
 
-(11) Kui reguleeritav ülekäigurada tuleb ületada kõrvalepöörde lõpul, võib juht juhul, kui tema sõidusuunas pole stoppjoont või stoppjoonemärki, ülekäiguraja ületada, andes teed lubava fooritule ajal sõiduteed ületavale jalakäijale, jalgratturile ja tasakaaluliikurijuhile.
+(11) Kui reguleeritav ülekäigurada tuleb ületada kõrvalepöörde lõpul, võib juht juhul, kui tema sõidusuunas pole stoppjoont või stoppjoonemärki, ülekäiguraja ületada, andes teed lubava fooritule ajal sõiduteed ületavale jalakäijale, jalgratturile, tasakaaluliikuri juhile ja robotliikurile.
 
 (12) Kui reguleeritav jalgrattatee tuleb ületada kõrvalepöörde lõpul, võib juht juhul, kui tema sõidusuunas pole stoppjoont või stoppjoonemärki, jalgrattateed ületada, andes teed lubava fooritule ajal sõiduteed ületavale jalgratturile ja tasakaaluliikurijuhile.

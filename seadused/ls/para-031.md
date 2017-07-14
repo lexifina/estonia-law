@@ -17,3 +17,5 @@
 (8) Jalgratturid, pisimopeedi- ja mopeedijuhid võivad mööduda seisvast või aeglaselt liikuvast sõidukist paremalt, kui selleks on piisavalt ruumi ja selle sõiduki juht ei ole andnud märku parempöördeks.
 
 (9) Sõiduteega lõikumise kohale mööda jalgratta- ja jalgteed lähenev jalgrattur ja tasakaaluliikuri juht ning mööda jalgrattateed lähenev jalgrattur, tasakaaluliikuri juht, pisimopeedi- ja mopeedijuht peavad vähendama kiirust. Jalgrattur, tasakaaluliikuri juht, pisimopeedi- ja mopeedijuht peavad sõidutee ületama jalakäija tavakiirusega.
+
+(10) Jalgrattur ja tasakaaluliikuri juht ei tohi põhjendamatult takistada robotliikurit.

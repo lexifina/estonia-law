@@ -1,6 +1,6 @@
 # § 22. Jalakäija asukoht teel
 
-(1) Jalakäija peab liikuma temale ettenähtud teel või teeosal. Rula, rulluiske või -suuski, tõukeratast või -kelku või muid sellesarnaseid vahendeid kasutav jalakäija ei tohi ohustada kõnniteel ning jalgratta- ja jalgteel jala käijat või ratastoolis liikujat.
+(1) Jalakäija peab liikuma temale ettenähtud teel või teeosal. Rula, rulluiske või -suuski, tõukeratast või -kelku või muid sellesarnaseid vahendeid kasutav jalakäija ei tohi ohustada kõnniteel ning jalgratta- ja jalgteel jala käijat või ratastoolis liikujat. Jalakäija ei tohi põhjendamatult takistada teist jalakäijat ega ülekäigurajal, kõnniteel või jalgratta- ja jalgteel liikuvat jalgratturit, tasakaaluliikuri juhti või robotliikurit.
 
 (2) Kui liiklustihedus võimaldab, tohib jalakäija liikuda ka jalgrattateel, takistamata jalgratta-, tasakaaluliikuri, mopeedi- ja pisimopeediliiklust, ning jalgratta- ja jalgtee jalgratturile ettenähtud osal, takistamata jalgrattaliiklust.
 

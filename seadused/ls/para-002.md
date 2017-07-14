@@ -30,13 +30,13 @@ Käesoleva seaduse tähenduses:
 
 - 14) jalgratas on vähemalt kaherattaline sõiduk, mis liigub sellega sõitva inimese või inimeste lihasjõul pedaalide või käsiväntade-hoobade abil. Jalgratas võib olla varustatud ka elektrimootoriga, mille maksimaalne püsi-nimivõimsus ei ületa 0,25 kilovatti. Jalgrattaks ei loeta ratastooli, mis on ette nähtud liikumiseks puudega isikule;
 
-- 15) jalgratta- ja jalgtee on jalgrattaga, tasakaaluliikuri ja jalakäija liiklemiseks ettenähtud eraldi tee või teeosa, mis on asjakohaste liiklusmärkidega tähistatud. Sõiduteega teede ristmikul on jalgratta- ja jalgtee tee osa;
+- 15) jalgratta- ja jalgtee on jalgrattaga, tasakaaluliikuri, robotliikuri ja jalakäija liiklemiseks ettenähtud eraldi tee või teeosa, mis on asjakohaste liiklusmärkidega tähistatud. Sõiduteega teede ristmikul on jalgratta- ja jalgtee tee osa;
 
 - 16) jalgrattarada on jalgratta, pisimopeedi või mopeediga liiklemiseks ettenähtud ja teekattemärgisega tähistatud pikisuunaline sõiduteeosa;
 
 - 17) jalgrattatee on jalgratta, tasakaaluliikuri, pisimopeedi või mopeediga liiklemiseks ettenähtud sõiduteest ehituslikult eraldatud või eraldi asuv teeosa või omaette tee, mis on tähistatud asjakohase liiklusmärgiga. Sõiduteega teede ristmikul on jalgrattatee tee osa;
 
-- 18) jalgtee on jalakäija ja tasakaaluliikuriga liiklemiseks ettenähtud omaette tee, mis võib olla tähistatud asjakohase liiklusmärgiga;
+- 18) jalgtee on jalakäija, robotliikuri ja tasakaaluliikuriga liiklemiseks ettenähtud omaette tee, mis võib olla tähistatud asjakohase liiklusmärgiga;
 
 - 19) juht on isik, kes juhib sõidukit või maastikusõidukit, juhib või ajab teel loomi. Õppesõidu või sõidupraktika ajal loetakse juhiks ka mootorsõidukijuhi õpetajat või -juhendajat, eksamisõidul loetakse juhiks eksamineeritav;
 
@@ -50,7 +50,7 @@ Käesoleva seaduse tähenduses:
 
 - 24) kontrollija on seadusega antud pädevuse piires sõidukeid, liiklejaid ja sõitjaid kontrolliv isik, kellel on kaasas oma pädevust tõendav dokument;
 
-- 25) kõnnitee on jalakäija ja tasakaaluliikuriga liiklemiseks ettenähtud ja äärekiviga või muul viisil sõiduteest või jalgrattateest eraldatud teeosa, mis võib olla tähistatud asjakohaste liiklusmärkide või teekattemärgistega;
+- 25) kõnnitee on jalakäija, robotliikuri ja tasakaaluliikuriga liiklemiseks ettenähtud ja äärekiviga või muul viisil sõiduteest või jalgrattateest eraldatud teeosa, mis võib olla tähistatud asjakohaste liiklusmärkide või teekattemärgistega;
 
 - 26) kõrvalepööre on parem- või vasakpööre;
 
@@ -86,7 +86,7 @@ Käesoleva seaduse tähenduses:
 
 - 39) mootorratas on külghaagisega või külghaagiseta kaherattaline mootorsõiduk, mille sisepõlemismootori töömaht on üle 50 kuupsentimeetri või valmistajakiirus ületab 45 kilomeetrit tunnis. Mootorrattaks loetakse ka eelnimetatud tingimustele vastavat sümmeetrilise rataste asetusega kolmerattalist mootorsõidukit;
 
-- 40) mootorsõiduk on mootori jõul liikuv sõiduk, välja arvatud üksnes piiratud liikumisvõimega isikule kasutamiseks ettenähtud mootoriga sõiduk, elektrimootoriga jalgratas, tasakaaluliikur, pisimopeed, maastikusõiduk, tramm ja sõiduk, mille valmistajakiirus ei ületa kuut kilomeetrit tunnis;
+- 40) mootorsõiduk on mootori jõul liikuv sõiduk, välja arvatud üksnes piiratud liikumisvõimega isikule kasutamiseks ettenähtud mootoriga sõiduk, elektrimootoriga jalgratas, tasakaaluliikur, pisimopeed, robotliikur, maastikusõiduk, tramm ja sõiduk, mille valmistajakiirus ei ületa kuut kilomeetrit tunnis;
 
 - 41) mootorsõiduki juhtimine on isiku igasugune tegevus mootorsõiduki juhi kohal, kui mootorsõiduk liigub. Mootorsõiduki juhtimiseks loetakse ka isiku tegevust, kui ta ei viibi juhi kohal, kuid mõjutab juhtimisseadiste (juhtrauad, rooliratas või muu selline) abil mootorsõiduki liikumissuunda või kiirust;
 
@@ -143,6 +143,12 @@ Käesoleva seaduse tähenduses:
 - 67) reguleerija on oma pädevuse piires liiklejaid suunav või peatav isik;
 
 - 68) ristmik on samatasandiliste sõiduteedega teede lõikumisel moodustunud ala. Ristmikuks ei loeta parkla, õueala, puhkekoha ega teega külgneva ala teega piirnemise kohta, samuti parkla, õueala, puhkekoha ega teega külgneva ala juurdesõiduteed, üherajalise tee ning põllu- või metsatee teega lõikumise kohta ja selliste teede omavahelisi lõikumisi. Ristmik on reguleeritav, kui liiklejate liikumise järjekorra määravad foorituled või reguleerija märguanded. Muul juhul on ristmik reguleerimata;
+
+- 68¹) robotliikur on ratastel või muul veermikul maapinnaga kontaktis liikuv osaliselt või täielikult automaatne või kaugjuhitav sõiduk, mis kasutab ümbritseva keskkonna kohta teabe saamiseks andureid, kaameraid või muid seadmeid ja mis on saadud teavet kasutades suuteline liikuma osaliselt või täielikult juhi kontrollita;
+
+- 68²) robotliikuri kasutaja on füüsiline või juriidiline isik, kes on robotliikuri otsene valdaja ja kasutab robotliikurit liikluses. Robotliikuri kasutaja ei ole isik, kellele osutatakse robotliikuriga lepingu alusel või muul alusel teenust ja teenuse kasutaja ei oma sisulist kontrolli robotliikuri hooldamise, käitamise ega robotliikuri liiklusesse lubamise üle;
+
+- 68³) robotliikuri juhtimine on robotliikuri liikumiskiiruse või -suuna muutmine füüsilise isiku poolt vahetult või kaugjuhtimise teel elektrooniliste, manuaalsete või muude juhtimisseadmete abil. Robotliikuri juhtimiseks loetakse ka robotliikurile liikumisteekonna või sihtkoha määramist ja sellega seonduvate liikumis- ja peatumiskäskude andmist ajaks, millal robotliikur osaleb liikluses osaliselt või täielikult juhi kontrollita, kuid üksnes ulatuses, milles robotliikur tegutseb nende käskude kohaselt;
 
 - 69) rööbassõiduk on rööbastel liiklemiseks ettenähtud sõiduk. Rööbassõidukiks käesoleva seaduse mõistes ei loeta raudteesõidukit;
 
@@ -204,8 +210,8 @@ Käesoleva seaduse tähenduses:
 
 - 98) ühissõidukirada on ühistranspordiseaduse kohaselt liinivedu teostavale ühissõidukile, samuti sõitjat vedavale taksole ja sõitjat vedavale bussile liiklemiseks ettenähtud sõiduteeosa, mis on tähistatud asjakohaste liiklusmärkide või teekattemärgistega;
 
-- 99) ülekäigukoht on sõidutee, jalgrattatee või trammitee ületamiseks jalakäijale ettenähtud, arusaadavalt rajatud ja asjakohaselt tähistatud teeosa, kus jalakäijal ei ole sõidukijuhi suhtes eesõigust, välja arvatud juhul, kui jalakäija ületab ülekäigukohal sõiduteed, millele sõidukijuht pöörab. Ülekäigukohal võib sõidutee ületada jalgrattaga või tasakaaluliikuriga sõites, kuid jalgratturil ega tasakaaluliikuri juhil ei ole sõidukijuhi suhtes eesõigust, välja arvatud juhul, kui jalgrattur või tasakaaluliikurijuht ületab ülekäigukohal sõiduteed, millele sõidukijuht pöörab. Ülekäigukohal sõiduteed ületades ei tohi jalgrattur ega tasakaaluliikuri juht ohustada sõiduteed ületavat jalakäijat;
+- 99) ülekäigukoht on sõidutee, jalgrattatee või trammitee ületamiseks jalakäijale ettenähtud, arusaadavalt rajatud ja asjakohaselt tähistatud teeosa, kus jalakäijal ei ole sõidukijuhi suhtes eesõigust, välja arvatud juhul, kui jalakäija ületab ülekäigukohal sõiduteed, millele sõidukijuht pöörab. Ülekäigukohal võib sõidutee ületada jalgrattaga või tasakaaluliikuriga sõites või robotliikuriga, kuid jalgratturil, tasakaaluliikuri juhil ega robotliikuril ei ole sõidukijuhi suhtes eesõigust, välja arvatud juhul, kui jalgrattur, tasakaaluliikuri juht või robotliikur ületab ülekäigukohal sõiduteed, millele sõidukijuht pöörab. Ülekäigukohal sõiduteed ületades ei tohi jalgrattur ega tasakaaluliikuri juht ohustada sõiduteed ületavat jalakäijat ja robotliikuriga ühtegi eelnimetatutest;
 
-- 100) ülekäigurada on jalakäijale sõidutee, jalgrattatee või trammitee ületamiseks ettenähtud asjakohaste liiklusmärkide või teekattemärgisega tähistatud sõidutee, jalgrattatee või trammitee osa, kus juht on kohustatud andma jalakäijale teed. Ülekäigurada on reguleeritav, kui liiklejate liikumise järjekorra määravad foorituled või reguleerija märguanded. Muul juhul on ülekäigurada reguleerimata. Ülekäigurajal võib sõidutee ületada jalgrattaga või tasakaaluliikuriga sõites, kuid sel juhul ei ole reguleerimata ülekäigurajal jalgratturil ega tasakaaluliikuri juhil sõidukijuhi suhtes eesõigust, välja arvatud juhul, kui jalgrattur või tasakaaluliikuri juht ületab ülekäigurajal sõiduteed, millele sõidukijuht pöörab. Ülekäigurajal sõiduteed ületades ei tohi jalgrattur ega tasakaaluliikuri juht ohustada sõiduteed ületavat jalakäijat;
+- 100) ülekäigurada on jalakäijale sõidutee, jalgrattatee või trammitee ületamiseks ettenähtud asjakohaste liiklusmärkide või teekattemärgisega tähistatud sõidutee, jalgrattatee või trammitee osa, kus juht on kohustatud andma jalakäijale teed. Ülekäigurada on reguleeritav, kui liiklejate liikumise järjekorra määravad foorituled või reguleerija märguanded. Muul juhul on ülekäigurada reguleerimata. Ülekäigurajal võib sõidutee ületada jalgrattaga või tasakaaluliikuriga sõites ja robotliikuriga, kuid sel juhul ei ole reguleerimata ülekäigurajal jalgratturil, tasakaaluliikuri juhil ega robotliikuril sõidukijuhi suhtes eesõigust, välja arvatud juhul, kui jalgrattur, tasakaaluliikuri juht või robotliikur ületab ülekäigurajal sõiduteed, millele sõidukijuht pöörab. Ülekäigurajal sõiduteed ületades ei tohi jalgrattur ega tasakaaluliikuri juht ohustada sõiduteed ületavat jalakäijat ja robotliikuriga ühtegi eelnimetatutest;
 
 - 101) ümberpõige on möödumine sõiduteel seisvast ühest või mitmest sõidukist või muust takistusest kasutatavalt sõidurajalt välja sõites.
