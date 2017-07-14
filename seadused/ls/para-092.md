@@ -20,13 +20,25 @@
 
 - 8) ühissõidukirajale.
 
+(2¹) Robotliikuri võib teisaldada valvega hoiukohta või politseiasutusse, kui:
+
+- 1) robotliikur on pargitud käesoleva paragrahvi lõike 2 punktis 1, 2, 3, 6, 7 või 8 sätestatud viisil;
+
+- 2) robotliikuril puudub identifitseerimisnumber, kasutaja telefoninumber ja nimi;
+
+- 3) robotliikurile kantud telefoninumbril ei saa kasutajaga ühendust;
+
+- 4) robotliikurile kantud kasutaja andmed ei vasta tegelikule kasutajale;
+
+- 5) käesoleva seaduse § 151² lõikes 1 sätestatud nõuetele vastav kasutaja või juht ei ole tuvastatav.
+
 (3) Käesoleva paragrahvi lõike 2 punktis 5 sätestatu ei kehti jalgratta suhtes.
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud valvega hoiukoha asukoha kehtestab kohalik omavalitsus.
 
-(5) Käesoleva paragrahvi lõikes 2 sätestatud juhtudel on sõiduki teisaldamise õigus politseiasutusel ja kohalikul omavalitsusel.
+(5) Käesoleva paragrahvi lõikes 2 sätestatud juhtudel on sõiduki teisaldamise õigus politseiasutusel ja kohalikul omavalitsusel ning lõikes 2¹ sätestatud juhtudel politseiasutusel.
 
-(5¹) Eratee omanikul on õigus nõuda sõiduki teisaldamist käesoleva paragrahvi lõikes 2 sätestatud juhtudel politseiasutuselt või kohalikult omavalitsuselt.
+(5¹) Eratee omanikul on õigus nõuda sõiduki teisaldamist käesoleva paragrahvi lõikes 2 sätestatud juhtudel politseiasutuselt või kohalikult omavalitsuselt ning lõikes 2¹ sätestatud juhtudel politseiasutuselt.
 
 (6) Käesoleva paragrahvi lõikes 2 nimetatud sõidukit võib teisaldada ainult siis, kui sõiduki juures ei ole juhti või sõiduki omanikku, valdajat või tema esindajat või sõidukis ei viibi sõitjat või kui asjaosalised ei ole võimelised või keelduvad valesti pargitud sõidukiga tekitatud takistuse või ohu kõrvaldamisest.
 

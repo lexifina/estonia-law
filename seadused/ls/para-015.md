@@ -14,7 +14,7 @@
 
 - 5¹) eriveol 90 kilomeetrit tunnis, kui käesoleva seaduse § 34¹ lõikes 3 toodud eriloa väljastaja ei ole suurimat lubatud sõidukiirust vähendanud;
 
-- 6) õuealal 20 kilomeetrit tunnis. Jalakäija vahetuses läheduses tohib sõiduk liikuda selle jalakäija kiirusega;
+- 6) õuealal 20 kilomeetrit tunnis. Jalakäija või robotliikuri vahetus läheduses tohib sõiduk liikuda jalakäija või robotliikuri kiirusega;
 
 - 7) bussil 60 kilomeetrit tunnis, kui bussis on seisvad või küljega sõidusuunas asuvatel istmetel istuvad sõitjad;
 
@@ -27,6 +27,8 @@
 - 11) pisimopeedil 25 kilomeetrit tunnis;
 
 - 12) tasakaaluliikuril 20 kilomeetrit tunnis;
+
+- 12¹) robotliikuril kuus kilomeetrit tunnis;
 
 - 13) maastikusõidukil 50 kilomeetrit tunnis, kui maastikusõidukit kasutatakse käesoleva seaduse § 154 lõikes 1 nimetatud juhul teel liikudes.
 
