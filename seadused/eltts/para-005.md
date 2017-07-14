@@ -24,6 +24,6 @@
 
 (5) Käesoleva paragrahvi lõikes 3 nimetatud erandit ei kohaldata, kui töö, mida lähetatud töötaja teeb, on seotud hoonete ehitamise, remondi, hooldamise, muutmise või lammutamisega seonduvate ehitustöödega, kaasa arvatud kaevetööd, pinnaeemaldustööd, tegelikud ehitustööd, valmiselementide koostamis- ja lammutustööd, ühendamis- või paigaldustööd, muutmis-, renoveerimis-, remondi-, lahtivõtmis-, lammutus-, hooldus-, värvimis- ja puhastustööd ning parandustööd.
 
-(6) Käesoleva paragrahvi lõike 1 punkti 4 kohaldamisel loetakse lähetusega seotud, rahas makstud hüvitised töötasu osaks, välja arvatud juhul, kui need on makstud lähetuse vältel tehtud sõidu-, majutus- ja toitlustuskulude katteks.
+(6) Käesoleva paragrahvi lõike 1 punkti 3 kohaldamisel loetakse lähetusega seotud, rahas makstud hüvitised töötasu osaks, välja arvatud juhul, kui need on makstud lähetuse vältel tehtud sõidu-, majutus- ja toitlustuskulude katteks.
 
 (7) [Kehtetu]
