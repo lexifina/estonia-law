@@ -16,7 +16,7 @@
 
 - 6) kui kohalik omavalitsus ei täida tähtaegselt seadusel põhinevaid ettekirjutusi, anda kooskõlastatult maavanemaga maareformi seadusega kohaliku omavalitsuse pädevusse antud toimingu teostamise õigus üle maavalitsusele.
 
-(3) Käesoleva seaduse §-s 2 sätestatud eesmärgi saavutamiseks ning §-s 3 sätestatud ülesannete täitmiseks võib Maa-amet korraldada erastatava, munitsipaalomandisse antava ning riigi omandisse jäetava maa väljaselgitamist.
+(3) Käesoleva seaduse §-s 2 sätestatud eesmärgi saavutamiseks ning §-s 3 sätestatud ülesannete täitmiseks võib Maa-amet korraldada erastatava, munitsipaalomandisse antava ja riigi omandisse jäetava maa väljaselgitamist ning esitada dokumente maa kandmiseks maakatastrisse ja kinnistusraamatusse.
 
 (4) Maa erastamise õigust omav isik on kohustatud maa erastamise menetluses tegema Vabariigi Valitsuse kehtestatud tähtaegadel ja korras menetluseks vajalikke toiminguid. Kui maa erastamise õigust omav isik mõjuva põhjuseta ei tee talle kirjalikult teatatud tähtaja jooksul vajalikke toiminguid, loetakse ta erastamisnõudest loobunuks ja erastamismenetlus lõpetatakse, ehitise teenindamiseks vajalik maa jäetakse riigi omandisse ning sellele seatakse Vabariigi Valitsuse poolt kehtestatud korras hoonestusõigus ehitise omaniku kasuks.
 

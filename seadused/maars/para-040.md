@@ -6,7 +6,7 @@
 
 (3) Valla- või linnavalitsus koostab ehitise teenindamiseks vajaliku maa piiride kulgemise ettepaneku hiljemalt 2015. aasta 31. detsembril.
 
-(4) Kohalik omavalitsus esitab taotluse maa munitsipaalomandisse saamiseks hiljemalt 2016. aasta 30. juunil. Kui maa tagastamata või erastamata jätmine otsustatakse vähem kui kuus kuud enne nimetatud tähtpäeva, võib valla- või linnavalitsus taotluse esitada kuue kuu jooksul pärast maa tagastamata või erastamata jätmise otsustamist.
+(4) Kohalik omavalitsus esitab taotluse maa munitsipaalomandisse saamiseks hiljemalt 2016. aasta 30. juunil.
 
 (5) Valla- või linnavalitsus esitab hiljemalt 2014. aasta 31. jaanuaril maavanemale nimekirja ehitistest, mille omaniku kasuks seatakse käesoleva seaduse § 35¹ alusel hoonestusõigus, märkides iga ehitise puhul ära, kas hoonestusõiguse seadmise avaldus on esitatud või mitte.
 
