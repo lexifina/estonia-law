@@ -1,0 +1,3 @@
+# § 68¹. Bioloogilise mitmekesisuse konventsiooni geneetilistele ressurssidele juurdepääsu ja nende kasutamisest saadava tulu õiglase ja erapooletu jaotamise Nagoya protokolli rakendamine
+
+Bioloogilise mitmekesisuse konventsiooni geneetilistele ressurssidele juurdepääsu ja nende kasutamisest saadava tulu õiglase ja erapooletu jaotamise Nagoya protokolli reguleerimisalasse kuuluvate geneetiliste ressursside kasutamisel tuleb juhinduda Euroopa Parlamendi ja nõukogu määrusest (EL) nr 511/2014 geneetilistele ressurssidele juurdepääsu ja nende kasutamisest saadava tulu õiglase ja erapooletu jaotamise Nagoya protokollist tulenevate kasutajate jaoks ette nähtud vastavusmeetmete kohta liidus (ELT L 150, 20.05.2014, lk 59–71).
