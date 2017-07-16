@@ -6,25 +6,29 @@
 
 - 2) võimelisus tegutseda temalt oodatava hoolsusega ning tema ametikohale esitatavate nõuete kohaselt, lähtudes juriidilise isiku eesmärkidest ja huvidest ning vajadusest tagada riigi kui aktsionäri, osaniku, asutaja või liikme huvide tõhus kaitse.
 
-(2) Osaluse valitseja peab oma asutaja-, osaniku- või aktsionäriõiguste teostamisel hoolitsema, et äriühingu põhikirjas on sätestatud, et äriühingu nõukogu liikmeks ei või olla:
+(2) Osaluse valitseja peab oma asutaja-, osaniku- või aktsionäriõiguste teostamisel hoolitsema, et äriühingu põhikirjas on sätestatud, et äriühingu nõukogu liikmeks ei või olla isik, kellel on riigi osalusega äriühinguga sisuline huvide konflikt, mille allikaks võib muu hulgas olla asjaolu, et isik või temaga seotud isik:
 
-- 1) füüsilisest isikust ettevõtja, kes tegutseb äriühinguga samal tegevusalal ega ole äriühingu aktsionär või osanik;
+- 1) on füüsilisest isikust ettevõtja, kes tegutseb riigi osalusega äriühinguga samal tegevusalal ja kes ei ole riigi osalusega äriühingu osanik või aktsionär;
 
-- 2) äriühinguga samal tegevusalal tegutseva täisühingu osanik või usaldusühingu täisosanik, kui ta ei ole äriühingu osanik või aktsionär;
+- 2) on riigi osalusega äriühinguga samal tegevusalal tegutseva täisühingu osanik või usaldusühingu täisosanik, kui ta ei ole riigi osalusega äriühingu osanik või aktsionär;
 
-- 3) isik, kellele kuuluva osaga või aktsiatega on esindatud vähemalt 1/10 osa- või aktsiakapitalist äriühingus, mis tegutseb äriühinguga samal tegevusalal ning see äriühing ei ole äriühingu osanik või aktsionär;
+- 3) omab olulist osalust väärtpaberituru seaduse § 9 tähenduses (edaspidi oluline osalus) äriühingus, mis tegutseb riigi osalusega äriühinguga samal tegevusalal ja mis ei ole riigi osalusega äriühingu osanik või aktsionär;
 
-- 4) äriühinguga samal tegevusalal tegutseva äriühingu juhtorgani liige, välja arvatud, kui tegu on riigi osalusega äriühinguga või selle äriühinguga samasse kontserni kuuluva äriühinguga või äriühinguga, mis on selle äriühingu osanik või aktsionär.
+- 4) on riigi osalusega äriühinguga samal tegevusalal tegutseva äriühingu juhtorgani liige, välja arvatud, kui tegu on riigi osalusega äriühinguga või selle riigi osalusega äriühinguga samasse kontserni kuuluva äriühinguga või äriühinguga, mis on selle riigi osalusega äriühingu osanik või aktsionär;
 
-(3) Asutajaõiguste teostaja peab oma asutajaõiguste teostamisel hoolitsema, et sihtasutuse põhikirjas on sätestatud, et sihtasutuse nõukogu liikmeks ei või olla:
+- 5) omab riigi osalusega äriühinguga seotud olulisi ärihuve, mis väljenduvad muu hulgas olulise osaluse omamises sellises juriidilises isikus või kuulumises sellise juriidilise isiku juhtorganisse, kes on selle riigi osalusega äriühingu oluline kaupade müüja või ostja, teenuste osutaja või tellija.
 
-- 1) füüsilisest isikust ettevõtja, kes tegeleb sama majandustegevusega kui sihtasutus ega ole sihtasutuse kaasasutaja;
+(3) Asutajaõiguste teostaja peab oma asutajaõiguste teostamisel hoolitsema, et sihtasutuse põhikirjas on sätestatud, et sihtasutuse nõukogu liikmeks ei või olla isik, kellel on riigi asutatud sihtasutusega sisuline huvide konflikt, mille allikaks võib muu hulgas olla asjaolu, et isik või temaga seotud isik:
 
-- 2) täisühingu osanik või usaldusühingu täisosanik, kes tegeleb sama majandustegevusega kui sihtasutus ning ta ise või tema osalusega täis- või usaldusühing ei ole sihtasutuse kaasasutaja;
+- 1) on füüsilisest isikust ettevõtja, kes tegeleb sama majandustegevusega kui sihtasutus ega ole sihtasutuse kaasasutaja;
 
-- 3) isik, kellele kuuluva osa või aktsiatega on esindatud vähemalt 1/10 osa- või aktsiakapitalist äriühingus, mis tegeleb sama majandustegevusega kui sihtasutus ning ta ise või äriühing, mille osanik või aktsionär ta on, ei ole sihtasutuse kaasasutaja;
+- 2) on täisühingu osanik või usaldusühingu täisosanik, kes tegeleb sama majandustegevusega kui sihtasutus ning ta ise või tema osalusega täis- või usaldusühing ei ole sihtasutuse kaasasutaja;
 
-- 4) sihtasutusega samal tegevusalal tegutseva äriühingu juhtorgani liige, välja arvatud, kui tegu on riigi osalusega äriühinguga, selle äriühinguga samasse kontserni kuuluva äriühinguga või äriühinguga, mis on sihtasutuse kaasasutaja.
+- 3) omab olulist osalust äriühingus, mis tegeleb sama majandustegevusega kui sihtasutus ning ta ise või äriühing, mille osanik või aktsionär ta on, ei ole sihtasutuse kaasasutaja;
+
+- 4) on sihtasutusega samal tegevusalal tegutseva äriühingu juhtorgani liige, välja arvatud, kui tegu on riigi osalusega äriühinguga, selle äriühinguga samasse kontserni kuuluva äriühinguga või äriühinguga, mis on sihtasutuse kaasasutaja;
+
+- 5) omab riigi asutatud sihtasutusega seotud olulisi ärihuve, mis väljenduvad muu hulgas olulise osaluse omamises sellises juriidilises isikus või kuulumises sellise juriidilise isiku juhtorganisse, kes on selle riigi asutatud sihtasutuse oluline kaupade müüja või ostja, teenuste osutaja või tellija.
 
 (4) Osaluse valitseja ja asutajaõiguste teostaja peab oma asutaja-, osaniku- või aktsionäriõiguste teostamisel hoolitsema, et äriühingu ja sihtasutuse põhikirjas on sätestatud, et nimetatud isiku juhtorgani liikmeks ei või olla isik:
 
@@ -38,10 +42,12 @@
 
 - 5) keda on majandusalase, ametialase või varavastase kuriteo eest karistatud;
 
-- 6) kellel on selle eraõigusliku juriidilise isikuga seotud olulised ärihuvid, mis väljenduvad muu hulgas olulise osaluse omamises selles juriidilises isikus väärtpaberituru seaduse § 9 tähenduses (edaspidi oluline osalus) või kuulumises sellise äriühingu juhtorganisse, kes on selle eraõigusliku juriidilise isiku oluline kaupade müüja või ostja, teenuste osutaja või tellija.
+- 6) [Kehtetu]
 
 (5) Osaluse valitseja ja asutajaõiguste teostaja peab oma asutaja-, osaniku- või aktsionäriõiguste teostamisel hoolitsema, et äriühingu ja riigi asutatud sihtasutuse põhikirjas on sätestatud, et:
 
 - 1) käesoleva paragrahvi lõike 4 punktides 1–4 nimetatud piirangud kehtivad viis aastat pärast pankroti väljakuulutamist, tegevusloa kehtetuks tunnistamist, ärikeelu lõppemist või kahju hüvitamist;
 
 - 2) käesoleva paragrahvi lõike 4 punktis 5 sätestatud keeld ei laiene isikutele, kelle karistusandmed on karistusregistrist kustutatud.
+
+(6) Käesoleva seaduse tähenduses loetakse seotud isikuks abikaasa, vanem, laps ja lapselaps ning isik, keda seob käesoleva paragrahvi lõikes 2 nimetatud isikuga ühine majapidamine.
