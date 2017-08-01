@@ -24,6 +24,10 @@
 
 - 2¹) punktis 2 nimetatud isikule, kellel on puue, makstavat hüvitist seoses isikliku mootorsõiduki kasutamisega sõiduks elukoha ja töökoha vahel, kui selleks ei ole võimalik kasutada ühistransporti või ühistranspordi kasutamine põhjustab liikumis- ja töövõime olulist langust. Käesolevas punktis ja punktis 2 sätestatud kulusid võib hüvitada kokku maksuvabalt punktis 2 sätestatud piirmäära ulatuses. Hüvitist makstakse ja sõitude kohta peetakse arvestust punktis 2 nimetatud korras;
 
+- 2²) töövaidluse lahendamise seaduse § 10 kohaselt töövaidluskomisjoni istungil osalemisega seotud kaasistuja kulude hüvitisi vastavalt käesoleva lõike punktidele 1 ja 2;
+
+- 2³) punktis 2 nimetatud isikule makstavat parkimistasu hüvitist seoses isikliku sõiduauto kasutamisega teenistus-, töö- või ametiülesannete täitmisel;
+
 - 3) Riigikogu liikme staatuse seaduse alusel Riigikogu liikmele tehtavaid väljamakseid töö ja lähetusega seotud kulude ning eluasemekulude katteks ning Riigikogu liikme elamispinnaga kindlustamise kulusid;
 
 - 4) Vabariigi Presidendi ametihüve seaduse alusel Vabariigi Presidendile ja tema abikaasale, samuti presidendile pärast ametivolituste lõppemist ja tema abikaasale tehtavad väljamaksed esinduskulude ja muude kulutuste katteks;

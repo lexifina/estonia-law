@@ -12,6 +12,8 @@
 
 (2) [Kehtetu]
 
+(2¹) Residendist maksumaksja, kes oli maksustamisperioodi viimase päeva seisuga abielus, võib oma tuludeklaratsioonis maha arvata residendist abikaasa eest §-s 23⁴ sätestatud täiendava maksuvaba tulu ning teha §-des 25–27 sätestatud mahaarvamisi, arvestades §-s 28² sätestatud piiranguid. Käesolevas lõikes sätestatud mahaarvamisi võivad kasutada ka abikaasad, kellest üks on resident ja teine on § 31¹ lõikes 2 või 3 nimetatud mitteresident või kes mõlemad on lepinguriigi residendid, kelle maksustatav tulu Eestis vastab § 31¹ lõikes 2 või 3 sätestatud tingimustele.
+
 (3) Paragrahvi 36 lõikes 6 sätestatud juhul on füüsiline isik kohustatud esitama tuludeklaratsiooni ühe kuu jooksul, alates pankroti väljakuulutamisest.
 
 (3¹) Lepingulise investeerimisfondi fondivalitseja ja aktsiaseltsifond on kohustatud esitama § 31² kohaselt maksustatava kasu kohta Maksu- ja Tolliametile tuludeklaratsiooni kuu aja jooksul pärast kasu saamist. Kui lepinguline investeerimisfond või aktsiaseltsifond on saanud § 31³ või 31⁴ kohaselt maksustatavat tulu, millelt ei ole tulumaksu kinni peetud, on fondivalitseja või aktsiaseltsifond kohustatud esitama sellise tulu kohta Maksu- ja Tolliametile tuludeklaratsiooni tulu saamise kalendriaastale järgneva aasta 31. märtsiks.
