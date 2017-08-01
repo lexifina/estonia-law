@@ -18,6 +18,8 @@
 
 - 5) sõiduautot kasutatakse eranditult vaid ettevõtluse tarbeks, välja arvatud sõiduauto tasu eest kasutada andmine maksukohustuslase töötajale, teenistujale või juhtimis- või kontrollorgani liikmele.
 
+(4¹) Sõiduauto ettevõtluses kasutamisena käsitatakse ka töötajate transporti elu- ja töökoha vahel tulumaksuseaduse § 48 lõikes 5¹ sätestatud tingimustel.
+
 (5) Käesoleva paragrahvi lõigetes 3 ja 4 sätestatud juhtudel ettevõtluses kasutatava sõiduauto soetamisel või kasutuslepingu alusel kasutamisel ning sellise sõiduauto tarbeks kaupade soetamisel ja teenuste saamisel arvestatakse sisendkäibemaksu mahaarvamisel ka käesoleva seaduse §-s 32 sätestatut.
 
 (6) Käesoleva paragrahvi lõigete 3 ja 4 rakendamisest tuleb maksuhaldurit teavitada käesoleva seaduse § 27 lõike 1 alusel valdkonna eest vastutava ministri kehtestatud käibedeklaratsiooni vormil.

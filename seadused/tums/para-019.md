@@ -12,7 +12,7 @@
 
 - 3) seaduses või valla- või linnavolikogu määruses sätestatud toetust, välja arvatud toetus, mida makstakse seoses ettevõtlusega, töö- või teenistussuhtega või juriidilise isiku juhtimis- või kontrollorgani liikmeks olekuga, ning lõikes 4 nimetatud toetused;
 
-- 3¹) Euroopa Liidu struktuuritoetusest töötule makstavat sõidu- ja majutustoetust tööturuteenuste ja -toetuste seaduse tähenduses;
+- 3¹) Euroopa Liidu struktuuritoetusest töötule makstavat sõidu- ja majutustoetust ning stipendiumi tööturuteenuste ja -toetuste seaduse tähenduses;
 
 - 4) rahvusvahelisi ja riiklikke kultuuri- ja teaduspreemiaid ning Vabariigi Valitsuse poolt antavaid spordipreemiaid;
 
@@ -38,7 +38,9 @@
 
 - 15) asjaõigusseaduse § 158² lõike 1 alusel tehnovõrgu ja -rajatise talumise eest makstavat tasu talumiskohustusega seotud maalt tasutava maamaksu ulatuses.
 
-- 16) kaitseväeteenistuse seaduse alusel teenistusülesannete täitmise tõttu püsiva tervisekahjustuse saanud ja seetõttu tegevteenistusest vabastatud isikule makstavat täiendus- ja ümberõppekulu hüvitist.
+- 16) kaitseväeteenistuse seaduse alusel teenistusülesannete täitmise tõttu püsiva tervisekahjustuse saanud ja seetõttu tegevteenistusest vabastatud isikule makstavat täiendus- ja ümberõppekulu hüvitist;
+
+- 17) paragrahvi 49 lõikes 4¹ nimetatud isikule, kes täidab välisriigis §-s 11 nimetatud ühingu antud ülesannet, tehtud väljamakset, mis ei ületa § 13 lõike 3 punktis 1 sätestatud välislähetuse päevaraha maksuvaba piirmäära iga välisriigis viibitud päeva kohta.
 
 (4) Lõike 3 punktis 3 sätestatud tulumaksuvabastus ei kehti järgmiste toetuste suhtes:
 

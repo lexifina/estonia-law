@@ -32,13 +32,31 @@
 
 (5) Erisoodustuste hulka ei kuulu rahalised väljamaksed, mida tavaliselt loetakse palgaks, lisatasuks, juurdemakseks, juhtimis- või kontrollorgani liikme tasuks või tasuks müüdud kauba või osutatud teenuse eest. Samuti ei kuulu erisoodustuste hulka sellised füüsilistele isikutele tehtud väljamaksed, millelt on kinni peetud tulumaks § 41 alusel või mis ei kuulu tulumaksuga maksustamisele §-de 13–21 või 30–31 kohaselt.
 
-(5¹) Erisoodustuseks ei loeta kulutusi töötajate transpordiks elukoha ja töökoha vahel, kui ühistransporti kasutades ei ole võimalik seda teekonda läbida mõistliku aja- või rahakuluga või kui puudega töötajal ei ole võimalik kasutada ühistransporti või ühistranspordi kasutamine põhjustab liikumis- ja töövõime olulist langust.
+(5¹) Erisoodustuseks ei loeta kulutusi töötajate transpordiks elukoha ja töökoha vahel, kui ühistransporti kasutades ei ole võimalik seda teekonda läbida mõistliku aja- või rahakuluga või kui puudega töötajal ei ole võimalik kasutada ühistransporti või ühistranspordi kasutamine põhjustab liikumis- ja töövõime olulist langust. Samuti ei loeta erisoodustuseks tööandja ettevõtlusega seotud kulutusi töölepingu alusel töötava töötaja transpordiks elu- ja töökoha vahel, kui töötaja elukoht asub vähemalt 50 kilomeetri kaugusel töökohast või kui tööandja korraldab transporti sõidukiga, millel on vähemalt kaheksa istekohta, või bussiga liiklusseaduse tähenduses.
 
 (5²) Erisoodustuseks ei loeta kulutusi, mida Eesti Vabariigi välisesindus teeb seoses diplomaadi osalemisega välissuhtlemise eesmärgil korraldatud diplomaatilisel vastuvõtul, kohtumisel või muul üritusel.
 
-(5³) Erisoodustuseks ei loeta osalusoptsiooni andmist. Kui osalusoptsiooni alusvara on osalus tööandjas või tööandjaga samasse kontserni kuuluvas äriühingus, ei loeta erisoodustuseks osalusoptsiooni alusvaraks oleva osaluse omandamist, kui osalus omandatakse mitte varem kui kolme aasta möödumisel osalusoptsiooni andmisest arvates. Töötajal on kohustus teatada tööandjale osalusoptsiooni võõrandamisest.
+(5³) Erisoodustuseks ei loeta osalusoptsiooni andmist. Kui osalusoptsiooni alusvara on osalus tööandjas või tööandjaga samasse kontserni kuuluvas äriühingus, ei loeta erisoodustuseks osalusoptsiooni alusvaraks oleva osaluse omandamist, kui osalus omandatakse mitte varem kui kolme aasta möödumisel osalusoptsiooni andmisest arvates. Töötajal on kohustus teatada tööandjale osalusoptsiooni võõrandamisest. Optsiooni alusvara muutumise korral arvestatakse nimetatud tähtaega esialgse optsiooni andmisest arvates. Kui kogu osalus tööandjas või temaga samasse kontserni kuuluvas äriühingus võõrandatakse vähemalt kolmeaastase tähtajaga optsioonilepingu kehtivuse ajal, samuti kui töötajal tuvastatakse täielik töövõimetus või töötaja sureb, ei loeta erisoodustuseks optsiooni alusvaraks oleva osaluse omandamist ulatuses, mis vastab proportsionaalselt optsiooni hoidmise ajale enne nimetatud sündmust. Kui optsioonileping ei ole digitaalselt allkirjastatud ega notariaalselt kinnitatud, on tööandja kohustatud esitama nimetatud lepingu Maksu- ja Tolliametile viie tööpäeva jooksul selle sõlmimisest arvates.
 
-(5⁴) Erisoodustuseks ei loeta kulutusi, mida tehakse töötajale, kellel on tuvastatud töövõime kaotus alates 40%-st (kuulmispuude puhul kuulmislangusega alates 30 detsibellist) või kellele on määratud puude raskusaste, abivahendite andmiseks väärtuses, mis kalendriaastas ei ületa 50% töötajale selle aasta jooksul makstud ja sotsiaalmaksuga maksustatud väljamaksete summast. Erisoodustuse tekkimine määratakse kindlaks abivahendite andmise kalendriaasta viimase kuu eest esitatavas § 54 lõikes 1 nimetatud deklaratsioonis.
+(5⁴) Erisoodustuseks ei loeta töötajale, kellel on tuvastatud osaline või puuduv töövõime (kuulmispuude puhul kuulmislangusega alates 30 detsibellist) või kellele on määratud puude raskusaste, abivahendite andmiseks tehtud kulutusi kuni 50% ulatuses talle selle aasta jooksul makstud sotsiaalmaksuga maksustatud summast. Erisoodustuse tekkimine määratakse kindlaks abivahendite andmise kalendriaasta viimase kuu eest esitatavas § 54 lõikes 1 nimetatud deklaratsioonis.
+
+(5⁵) Erisoodustusena ei maksustata järgmisi töötaja tervise edendamiseks tehtavaid kulutusi 100 euro ulatuses töötaja kohta kvartalis, kui tööandja on neid võimaldanud kõikidele töötajatele:
+
+- 1) avaliku rahvaspordiürituse osavõtutasu;
+
+- 2) sportimis- või liikumispaiga regulaarse kasutamisega otseselt seotud kulutusi;
+
+- 3) tööandja olemasolevate spordirajatiste ülalpidamiseks tehtavaid kulutusi;
+
+- 4) kulutusi tervishoiutöötajate riiklikusse registrisse kantud või vastavat kutsetunnistust omava taastusarsti, füsioterapeudi, tegevusterapeudi, kliinilise logopeedi või kliinilise psühholoogi teenustele;
+
+- 5) ravikindlustuslepingu kindlustusmakset.
+
+(5⁶) Erisoodustuseks ei loeta tööandja ettevõtlusega seotud kulutusi töölepingu alusel töötava töötaja majutamiseks, kui on täidetud mõlemad alljärgnevad tingimused:
+
+- 1) töötaja elukoht asub vähemalt 50 kilomeetri kaugusel töökohast ja töötaja omandis ei ole töökohale lähemal asuvat eluasemena kasutatavat kinnisvara ning need tingimused on täidetud kogu majutamise perioodil;
+
+- 2) kulutused majutatava töötaja kohta on kuni 200 eurot kalendrikuus majutamise korral Tallinnas või Tartus ja kuni 100 eurot muudel juhtudel.
 
 (6) Tööandja tehtud erisoodustuseks loetakse ka need lõikes 4 nimetatud soodustused, mida tööandja annab lõikes 3 nimetatud isiku abikaasale, elukaaslasele või otse- või külgjoones sugulasele või mida annab tööandjaga samasse kontserni kuuluv isik. Töötajal on kohustus teatada tööandjale erisoodustuse saamisest eelmises lauses nimetatud isikult.
 
