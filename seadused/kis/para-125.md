@@ -1,3 +1,3 @@
-# § 125. Riigilõivuseaduse muutmine
+# § 125.
 
-Riigilõivuseaduses tehakse järgmised muudatused:
+-

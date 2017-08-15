@@ -1,3 +1,3 @@
-# § 126. Kiirgusseaduse kehtetuks tunnistamine
+# § 126.
 
-Kiirgusseadus (RT I 2004, 26, 173) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud]
