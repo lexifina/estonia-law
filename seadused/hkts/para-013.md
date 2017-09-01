@@ -1,6 +1,6 @@
 # § 13. Isikuga halduslepingu sõlmimise kord
 
-(1) Isikuga haldusülesande täitmiseks volitamise halduslepingu sõlmimisel juhindutakse riigihangete seaduses teenuste hankelepingu sõlmimise tingimustest ja hankemenetluse läbiviimise korrast, arvestades käesolevas paragrahvis sätestatud erisusi.
+(1) Isikuga haldusülesande täitmiseks volitamise halduslepingu sõlmimisel juhindutakse riigihangete seaduses teenuste hankelepingu sõlmimise tingimustest ja riigihanke läbiviimise korrast, arvestades käesolevas paragrahvis sätestatud erisusi.
 
 (1¹) Käesolevat paragrahvi ei kohaldata järgmiste halduslepingute suhtes:
 
@@ -18,7 +18,7 @@
 
 - 4) tervishoiuteenuste korraldamise seaduse ning selle alusel kehtestatud õigusaktide tähenduses tervishoiuteenuste ja kiirabiteenuste tellimiseks sõlmitav haldusleping;
 
-- 5) planeerimisseaduse §-s 130 nimetatud leping;
+- 5) planeerimisseaduse §-des 130 ja 131 nimetatud haldusleping;
 
 - 6) perioodi 2004–2006 struktuuritoetuse seaduse § 14 lõikes 3 ja perioodi 2007–2013 struktuuritoetuse seaduse § 11 lõikes 2, § 20 lõikes 3, § 36 lõigetes 3 ja 4 ning § 38 lõikes 1 nimetatud haldusleping;
 
@@ -62,10 +62,10 @@
 
 - 24) ühistranspordiseaduse § 15 lõikes 2 nimetatud haldusleping.
 
-(2) Riigihanke hankemenetluse korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
+(2) Riigihanke korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
-(3) Pakkujate kvalifitseerimisel on hankemenetluse korraldaja kohustatud kontrollima pakkujate vastavust käesolevas seaduses sätestatud nõuetele.
+(3) Pakkujate kvalifitseerimisel on riigihanke korraldaja kohustatud kontrollima pakkujate vastavust käesolevas seaduses sätestatud nõuetele.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud halduslepingute suhtes ei kohaldata riigihangete seaduse §-sid 107–114 ja 117–129.
+(4) Käesoleva paragrahvi lõikes 1 nimetatud halduslepingute suhtes ei kohaldata riigihangete seaduse 8. ja 9. peatükis sätestatut.
 
-(5) Riigihanke hankemenetluse korraldamisel käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu sõlmimiseks ei rakendata riigihangete seaduse hanketeate, eelteate ja riigihanke aruande riiklikule riigihangete registrile esitamise korda. Hanketeade halduslepingu sõlmimiseks ja sellele vastav aruanne ning vajaduse korral aruande lisa avaldatakse Ametlikes Teadaannetes, arvestades riigihangete seaduses sätestatud tähtaegu.
+(5) Riigihanke korraldamisel käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu sõlmimiseks ei rakendata riigihangete seaduses sätestatud hanketeate, eelteate ja hankelepingu sõlmimise teate riigihangete registrile esitamise korda. Hanketeade halduslepingu sõlmimiseks ja sellele vastav hankelepingu sõlmimise teade avaldatakse Ametlikes Teadaannetes, arvestades riigihangete seaduses sätestatud tähtaegu.

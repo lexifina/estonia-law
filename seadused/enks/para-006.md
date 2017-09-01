@@ -4,7 +4,7 @@
 
 (2) Vabariigi Valitsus kehtestab keskvalitsuse ostetavate toodete, teenuste ja hoonete energiatõhususe nõuded määrusega.
 
-(3) Käesoleva paragrahvi lõikes 1 sätestatud kohustust kohaldatakse keskvalitsuse poolt toodete, teenuste ja hoonete ostmiseks sõlmitavate lepingute suhtes, mille maksumus on riigihangete seaduse § 15 lõikes 2 sätestatud riigihanke rahvusvahelise piirmääraga võrdne või sellest suurem.
+(3) Käesoleva paragrahvi lõikes 1 sätestatud kohustust kohaldatakse keskvalitsuse poolt toodete, teenuste ja hoonete ostmiseks sõlmitavate lepingute suhtes, mille maksumus on riigihangete seaduse § 14 lõikes 3 sätestatud riigihanke rahvusvahelise piirmääraga võrdne või sellest suurem.
 
 (4) Käesoleva paragrahvi lõikes 1 kehtestatud kohustust kohaldatakse relvajõudude lepingute suhtes vaid sellises ulatuses, mis ei ole vastuolus relvajõudude tegevuse olemuse ja põhieesmärgiga. Nimetatud kohustust ei kohaldata kaitseotstarbelise varustuse hankelepingute suhtes, mis on nimetatud Euroopa Parlamendi ja nõukogu direktiivis 2009/81/EÜ, millega kooskõlastatakse teatavate kaitse- ja julgeolekuvaldkonnas ostjate poolt sõlmitavate ehitustööde ning asjade ja teenuste riigihankelepingute sõlmimise kord ja muudetakse direktiive 2004/17/EÜ ja 2004/18/EÜ (ELT L 216, 20.08.2009, lk 76–136).
 

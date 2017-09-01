@@ -12,15 +12,15 @@
 
 - 5) äriühing, mille osa- või aktsiakapitalist rohkem kui poolt omavad või mille aktsiate või osadega esindatud häältest rohkem kui poolt valitsevad või mille juhatuse või nõukogu liikmetest rohkem kui poole määravad käesoleva lõike punktides 1 ja 2 nimetatud isikud, ning muu eraõiguslik juriidiline isik tingimusel, et ta on asutatud eesmärgiga täita või ta täidab põhi- või kõrvaltegevusena avalikes huvides ülesannet, millel ei ole tööstuslikku ega ärilist iseloomu ja mille täitmist põhiliselt rahastavad käesoleva lõike punktides 1 ja 2 nimetatud isikud;
 
-- 6) isik, kellele on antud eri- või ainuõigus tegutseda riigihangete seaduse §-des 83–89 nimetatud valdkondades.
+- 6) isik, kellele on antud eri- või ainuõigus tegutseda riigihangete seaduse §-des 146–152 nimetatud valdkondades.
 
 (2) Tellija on kohustatud tellima kunstiteose, kui on täidetud kõik järgmised tingimused:
 
-- 1) tellija sõlmis hankijana riigihangete seaduse § 4 lõikes 3 nimetatud ehitustööde hankelepingu või riigihangete seaduse § 72 lõikes 1 nimetatud ehitustööde kontsessioonilepingu;
+- 1) tellija sõlmis hankijana riigihangete seaduse § 8 lõikes 5 nimetatud ehitustööde hankelepingu või riigihangete seaduse § 137 lõikes 1 nimetatud ehitustööde kontsessioonilepingu;
 
 - 2) ehitustöö seisneb avaliku otstarbega hoone püstitamises, laiendamises või ümberehitamises;
 
-- 3) ehitustööde hankelepingu või kontsessioonilepingu hind koos käibemaksuga on võrdne riigihangete seaduse § 15 lõikes 1 nimetatud ehitustööde riigihanke kolmekordse piirmääraga või ületab seda.
+- 3) ehitustööde hankelepingu või kontsessioonilepingu hind koos käibemaksuga on võrdne riigihangete seaduse § 14 lõike 2 punktis 3 nimetatud ehitustööde riigihanke kolmekordse piirmääraga või ületab seda.
 
 (2¹) Kunstiteose tellimise kohustust ei ole, kui:
 
