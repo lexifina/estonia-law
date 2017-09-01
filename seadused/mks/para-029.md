@@ -24,7 +24,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 9) Riigikontrollile riigikontrolli seaduses sätestatud ülesannete täitmiseks;
 
-- 10) Rahandusministeeriumile taotleja või pakkuja kvalifikatsiooni kontrollimiseks vastavalt riigihangete seadusele;
+- 10) Rahandusministeeriumile isiku kõrvaldamise aluste puudumise kontrollimiseks vastavalt riigihangete seadusele;
 
 - 11) riikliku statistika tegijale riikliku statistika seaduses sätestatud ülesannete täitmiseks statistikatöö tegemisel;
 

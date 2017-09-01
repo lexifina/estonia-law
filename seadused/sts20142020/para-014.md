@@ -32,7 +32,7 @@ Avatud taotlemisel toetuse andmiseks kehtestab rakendusasutuse juht toetuse andm
 
 - 15) toetuse kasutamisega seotud teabe, dokumentide ja aruannete esitamise kord;
 
-- 16) hankedokumentide esitamise ja eel- või järelkontrolli kord, kui see on asjakohane;
+- 16) alusdokumentide esitamise ja eel- või järelkontrolli kord, kui see on asjakohane;
 
 - 17) vajaduse korral kohustus kasutada käesoleva seaduse § 27 lõike 1 tähenduses kompetentsikeskust, kui see on määratud;
 
