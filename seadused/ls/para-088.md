@@ -6,6 +6,10 @@
 
 (3) Kui juhil on kaasas isikut tõendav dokument, ei ole Eestis registreeritud mootorsõiduki registreerimistunnistuse ja selle haagise registreerimistunnistuse kaasaskandmine kohustuslik, kui juht on kantud liiklusregistrisse omanikuna, vastutava kasutajana, kasutajana või kui omanik, vastutav kasutaja või kasutaja viibib sõidukis.
 
+(3¹) Kui tehnonõuetele vastavuse kontrolli läbimine on kohustuslik, peab välisriigi mootorsõiduki või selle haagise juhil olema kaasas mootorsõiduki või selle haagise tehnonõuetele vastavuse kontrolli läbimist tõendav dokument.
+
+(3²) Välisriigi bussi, üle 3500-kilogrammise täismassiga veoauto ja üle 3500-kilogrammise täismassiga haagise juhil peab kaasas olema viimati antud tehnonõuetele vastavuse kontrollkaart või selle koopia või elektroonilise kontrollkaardi korral selle kinnitatud väljatrükk ja liiklusjärelevalve käigus antud tehnonõuetele vastavuse kontrollkaart, kui nimetatud dokumendid on väljastatud.
+
 (4) Lisaks käesoleva paragrahvi lõikes 1 nimetatud dokumentidele peab juhil kaasas olema mootorsõiduki omaniku poolt väljaantud mootorsõiduki kasutamise kirjalik nõusolek, kui juht soovib Eestis registreeritud sõiduautoga või kuni 3500-kilogrammise täismassiga veoautoga sõita Eestist välja mitte Euroopa Liidu liikmesriiki ja tema nimi ei ole kantud mootorsõiduki kasutajana sõiduki registreerimistunnistusele. Kirjalikku nõusolekut ei pea olema, kui omanik või registreerimistunnistusele kasutajana kantud isik on kaassõitja.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud kirjalikku nõusolekut asendab mootorsõiduki kasutusleping, kui mootorsõiduki omanik ja kasutuseleandja on Eesti äriregistrisse kantud juriidiline isik, kelle põhikirjaliseks tegevuseks on mootorsõidukite rentimine, liisimine või üürimine. Kasutusleping peab sisaldama käesoleva seaduse § 89 lõikes 1 nimetatud andmeid.

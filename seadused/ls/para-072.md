@@ -13,3 +13,5 @@
 - 4) mootorsõidukit kasutanud isiku juhiloa number.
 
 (3) Vastutavale kasutajale laienevad käesoleva paragrahvi lõikes 2 sätestatud kohustused seoses tema kasutuses oleva mootorsõidukiga.
+
+(4) Mootorsõiduki omanik ja vastutav kasutaja peavad tagama, et läbisõidumõõdiku näitu ei muudeta eesmärgiga anda mootorsõiduki läbisõidust vale ettekujutus.

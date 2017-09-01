@@ -14,6 +14,10 @@
 
 - 6) liiklusalase politseioperatsiooniga.
 
+(1¹) Liiklusjärelevalve teostamisel võidakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009, millega kehtestatakse ühiseeskirjad autoveo-ettevõtja tegevusalal tegutsemise tingimuste kohta ja tunnistatakse kehtetuks nõukogu direktiiv 96/26/EÜ (ELT L 300, 14.11.2009, lk 51–71), artikli 2 punktis 4 nimetatud ettevõtja kasutatav buss või üle 3500-kilogrammise täismassiga veoauto või haagis kontrolliks välja valida käesoleva seaduse § 200² punktides 1–3 kogutud andmete alusel.
+
+(1²) Käesoleva paragrahvi lõikes 1¹ sätestatu ei takista sõidukit kontrolliks välja valida ka juhuvaliku alusel või kui on põhjust arvata, et sõidukil võib esineda käesoleva seaduse § 73 lõikes 7¹ nimetatud oluline või ohtlik rike või puudus.
+
 (2) Statsionaarse automaatse liiklusjärelevalve süsteemi andmekogu on valdkonna eest vastutava ministri asutatud andmekogu, milles töödeldakse kohalikele teedele ja riigimaanteedele püsipaigaldatud liiklusjärelevalve süsteemidega kogutud liiklusalaste õigusrikkumiste andmeid eesmärgiga tagada tõhus liiklusjärelevalve.
 
 (3) Statsionaarse automaatse liiklusjärelevalve süsteemi andmekogusse kantud andmetel on õiguslik tähendus.

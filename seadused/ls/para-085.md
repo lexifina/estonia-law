@@ -16,6 +16,6 @@
 
 (6) Kaitseväe ja Kaitseliidu sõidukite registris andmete muutmiseks peab sõiduki omanik, tema esindaja või muu õigustatud isik esitama Kaitseväele nõuetekohase taotluse viie tööpäeva jooksul andmete muutmisest arvates.
 
-(7) Kaitseväe ja Kaitseliidu sõidukite registrisse kantud sõiduki registreerimise ja tehnonõuetele vastavuse kontrollimise korra ning tehnonõuded ja nõuded varustusele kehtestab valdkonna eest vastutav minister määrusega.
+(7) Kaitseväe ja Kaitseliidu sõidukite registrisse kantud sõiduki registreerimise ja tehnonõuetele vastavuse kontrolli korra, tehnonõuetele vastavuse kontrolli tähtajad, korduvasse tehnonõuetele vastavuse kontrolli esitamise tähtaja, rikete ja puuduste liigitamise tingimused ja korra ning tehnonõuded ja nõuded varustusele kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Kaitseväe ja Kaitseliidu sõidukite registrisse kantud sõiduki tüübikinnituse korra, tingimused ja nõuded kehtestab valdkonna eest vastutav minister määrusega.

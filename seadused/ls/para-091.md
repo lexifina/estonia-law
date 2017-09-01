@@ -12,7 +12,7 @@
 
 - 4) tal puudub vastava sõiduki kasutamise õigus;
 
-- 5) mootorsõiduki rikke, heitmete saasteainesisalduse, mürataseme või muu puuduse tõttu on sellega sõidu jätkamine keelatud;
+- 5) sõiduki rikke, heitmete saasteainesisalduse, mürataseme või muu puuduse tõttu on sellega sõidu jätkamine keelatud;
 
 - 6) tema juhtimisõigust tõendav dokument saadetakse ekspertiisi seoses võltsimise tunnuste ilmnemisega;
 

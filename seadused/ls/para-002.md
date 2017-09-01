@@ -90,7 +90,7 @@ Käesoleva seaduse tähenduses:
 
 - 41) mootorsõiduki juhtimine on isiku igasugune tegevus mootorsõiduki juhi kohal, kui mootorsõiduk liigub. Mootorsõiduki juhtimiseks loetakse ka isiku tegevust, kui ta ei viibi juhi kohal, kuid mõjutab juhtimisseadiste (juhtrauad, rooliratas või muu selline) abil mootorsõiduki liikumissuunda või kiirust;
 
-- 42) mopeed on kaherattaline mootorsõiduk, mille valmistajakiirus ei ületa 45 kilomeetrit tunnis ja mille töömaht sisepõlemismootori korral ei ületa 50 kuupsentimeetrit või mille suurim püsi-nimivõimsus elektrimootori korral ei ületa nelja kilovatti. Mopeediks loetakse ka kolmerattalist mootorsõidukit, mille valmistajakiirus ei ületa 45 kilomeetrit tunnis ja mille töömaht sädesüütega sisepõlemismootori korral ei ületa 50 kuupsentimeetrit või mille mootori suurim kasulik võimsus muu sisepõlemismootori korral ei ületa nelja kilovatti. Mopeediks loetakse ka eelnimetatud kolmerattalise mopeedi tingimustele vastavat neljarattalist mootorsõidukit, mille tühimass ei ületa 350 kilogrammi. Neljarattalise elektrisõiduki korral ei arvestata akude massi tühimassi hulka;
+- 42) mopeed on kahe-, kolme- või neljarattaline mootorsõiduk, mille tühimass ei ületa 425 kilogrammi ja mille valmistajakiirus ei ületa 45 kilomeetrit tunnis ning mille sisepõlemismootori kasulik võimsus või elektrimootori suurim püsi-nimivõimsus ei ületa kahe- ja kolmerattalisel mopeedil nelja kilovatti ning neljarattalisel mopeedil kuut kilovatti. Kaherattalise mopeedi sisepõlemismootori töömaht ei ületa 50 kuupsentimeetrit ning kolme- ja neljarattalise mopeedi sädesüütega sisepõlemismootori töömaht ei ületa 50 kuupsentimeetrit;
 
 - 43) märguriietus on reguleerija märgatavuse suurendamiseks ettenähtud riietusese;
 

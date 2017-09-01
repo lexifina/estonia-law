@@ -52,12 +52,12 @@
 
 (8²) Maanteeamet peatab mootorsõiduki või selle haagise registrikande, kui on möödunud kaks aastat:
 
-- 1) käesoleva seaduse § 73 lõike 3 kohaselt sõiduki tehnonõuetele vastavuse kehtivusest ja
+- 1) käesoleva seaduse § 73 lõike 6 kohaselt sõiduki tehnonõuetele vastavuse kehtivusest ja
 
 - 2) sõiduki suhtes sõlmitud viimasest kindlustuslepingu poliisi kehtivusest.
 
 (8³) Mootorsõiduki või selle haagise registrikanne taastub, kui sõiduk vastab kehtivatele tehnonõuetele ning läbib tehnonõuetele vastavuse kontrolli.
 
-(8⁴) Mootorsõiduk või selle haagis, mis on liiklusregistrist ajutiselt kustutatud või mille registrikanne on peatatud, loetakse registreerimata sõidukiks ning sellise sõiduki kasutamine liikluses on keelatud. Erandkorras võib mootorsõidukit või selle haagist, mille registrikanne on peatatud, kasutada liikluses käesoleva seaduse § 73 lõikes 5 nimetatud juhtudel.
+(8⁴) Mootorsõiduk või selle haagis, mis on liiklusregistrist ajutiselt kustutatud või mille registrikanne on peatatud, loetakse registreerimata sõidukiks ning sellise sõiduki kasutamine liikluses on keelatud. Erandkorras võib mootorsõidukit või selle haagist, mille registrikanne on peatatud, kasutada liikluses käesoleva seaduse § 73 lõikes 7⁴ nimetatud juhtudel.
 
 (9) Käsutuspiiranguga koormatud mootorsõiduki või selle haagise registriandmete muutmiseks mootorsõiduki ja haagise võõrandamisel, kasutaja vahetumisel või registrist kustutamiseks peab esitama piirangu kehtestaja kirjaliku nõusoleku.

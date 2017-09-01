@@ -10,7 +10,7 @@
 
 - 1) takistamatult ja ette teatamata kontrollida mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrolli läbiviimist ja selle kvaliteeti;
 
-- 2) kontrolli läbiviimiseks siseneda tehnonõuetele vastavuse kontrollpunkti, nõuda tehnonõuetele vastavuse kontrolli läbiviimiseks õigust omavalt isikult ja käesoleva seaduse §-s 74 nimetatud isikult vajalike dokumentide, andmete ja muude materjalide ning selgituste esitamist;
+- 2) kontrolli läbiviimiseks siseneda tehnonõuetele vastavuse kontrollpunkti, nõuda tehnonõuetele vastavuse kontrolli läbiviimiseks õigust omavalt isikult ja käesoleva seaduse §-s 73 nimetatud isikult vajalike dokumentide, andmete ja muude materjalide ning selgituste esitamist;
 
 - 3) kontrollida tehnonõuetele vastavuse kontrollimise punkti vastavust õigusaktides sätestatud nõuetele;
 
