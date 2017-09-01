@@ -4,7 +4,7 @@ Vastutav täitja:
 
 - 1) kogub seireandmeid;
 
-- 2) koondab ja töötleb allprogrammi täitmise käigus kogutud seireandmeid, analüüsib ja üldistab kogutud teabe ning esitab selle keskkonnaregistrisse;
+- 2) koondab ja töötleb allprogrammi täitmise käigus kogutud seireandmeid, analüüsib ja üldistab kogutud teabe ning esitab seireandmed keskkonnaseire andmekogusse;
 
 - 3) annab hinnangu keskkonna seisundile ja selle muutustele;
 

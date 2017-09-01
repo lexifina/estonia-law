@@ -4,7 +4,7 @@
 
 (2) Keskkonnaseire programmi täitmise ja selle alusel kogutavate keskkonnaseire andmete töötlemise ja säilitamise korra kehtestab kohaliku omavalitsuse üksus, arvestades riikliku keskkonnaseire kohta sätestatud nõudeid.
 
-(3) Kohaliku omavalitsuse üksusele seadusega pandud ülesannete täitmiseks tehtava keskkonnaseire andmed edastatakse keskkonnaregistrisse.
+(3) Kohaliku omavalitsuse üksusele seadusega pandud ülesannete täitmiseks tehtava keskkonnaseire andmed edastatakse keskkonnaseire andmekogu vastutavale töötlejale.
 
 (4) Kohaliku omavalitsuse üksuse keskkonnaseiret finantseeritakse:
 
