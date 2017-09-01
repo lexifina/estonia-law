@@ -2,7 +2,7 @@
 
 (1) Riigikooli asutab valdkonna eest vastutav minister, munitsipaalkooli valla- või linnavolikogu.
 
-(2) Kooli asutamise vajalikkuse kohta lähtuvalt piirkondlikust hariduspoliitikast ja koolivõrgu kujundamise vajadusest annab arvamuse maavanem ning riigikoolide puhul ka kooli asukohajärgne vald või linn.
+(2) Riigikooli asutamise vajalikkuse kohta lähtuvalt piirkondlikust hariduspoliitikast ja koolivõrgu kujundamise vajadusest annab arvamuse kooli asukohajärgne vald või linn.
 
 (3) Mitme valla või linna poolt ühiselt hallatava kooli (edaspidi ühiskool) asutavad valla- või linnavolikogud. Ühiskooli tegutsemise alused määratakse kindlaks valla- või linnavolikogude volitusel valla- või linnavalitsuste vahel sõlmitava halduslepinguga, milles määratletakse poolte õigused ja kohustused kooli pidamisel.
 

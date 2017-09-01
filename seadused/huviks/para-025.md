@@ -10,10 +10,10 @@ Haldusjärelevalve läbiviijal on õigus:
 
 - 4) saada huvikoolilt informatsiooni õigusaktide rakendamise kohta;
 
-- 5) teha huvikooli direktorile ja kooli pidajale ettepanekuid huvikooli tegevuse parendamiseks ning täitmiseks kohustuslikke ettekirjutusi õppe- ja kasvatustegevuses esinevate puuduste kõrvaldamiseks;
+- 5) [Kehtetu]
 
-- 6) teha huvikooli direktorile, õppenõukogule, hoolekogule ning kooli pidajale, välja arvatud valla- ja linnavalitsusele ning valla- ja linnavolikogule, täitmiseks kohustuslikke ettekirjutusi nende poolt antud ja seaduse või seaduse alusel antud muu õigusaktiga vastuolus olevate õppe- ja kasvatustegevust reguleerivate üksikaktide kooskõlla viimiseks seaduse või seaduse alusel antud muu õigusaktiga;
+- 6) [Kehtetu]
 
-- 7) teha maavanemale ettepanek haldusjärelevalve teostamiseks valla- ja linnavalitsuse ning valla- ja linnavolikogu üksikaktide seaduslikkuse üle vastavalt Vabariigi Valitsuse seadusele;
+- 7) [Kehtetu]
 
-- 8) teha kooli pidajale ettepanek lõpetada tööleping kooli direktoriga, kes on pannud toime vääritu teo, ametialase süüteo või korruptiivse teo, või teha ettekirjutus lõpetada tööleping kooli direktoriga, kes ei vasta oma ametikohale.
+- 8) [Kehtetu]

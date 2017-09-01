@@ -20,4 +20,6 @@
 
 - 8) ettekirjutuse vaidlustamise võimalused, tähtaeg ja kord.
 
+(4) [Kehtetu]
+
 (6) Kui kooli pidaja ei täida ettekirjutust hoiatuses märgitud tähtaja jooksul, siis võib järelevalveorgan rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.
