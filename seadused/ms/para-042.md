@@ -15,3 +15,5 @@
 (1¹) Maareformi seaduse alusel Eesti Vabariigi kasuks koormatud kinnisasjal kasvava metsa majandamiseks tellib metsaomanik metsamajandamiskava, mis on metsamajanduslike tööde planeerimisel järgimiseks kohustuslik.
 
 (2) Käesoleva paragrahvi lõike 1 punktis 2 sätestatud nõuded ei laiene metsale, mida kasutatakse riigikaitse otstarbel.
+
+(3) Planeeringuga linna kui asustusüksuse rohealaks määratud alal kasvavat metsa ei tohi raiuda kohaliku omavalitsuse nõusolekuta. Raie kooskõlastatakse kohaliku omavalitsusega enne metsateatise esitamist.

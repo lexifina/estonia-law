@@ -1,5 +1,5 @@
 # § 9. Metsaressursi arvestuse riiklik register
 
-(1) Riik peab metsa paiknemise, pindala, tagavara, seisundi, kasutamise ja selle kitsenduste arvestust metsaressursi arvestuse riiklikus registris.
+(1) Riik peab metsa paiknemise, pindala, tagavara, seisundi ja kasutamise arvestust metsaressursi arvestuse riiklikus registris (edaspidi metsaregister).
 
-(2) Metsaressursi arvestuse riikliku registri asutab ja registri põhimääruse kinnitab Vabariigi Valitsus.
+(2) Metsaregistri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.

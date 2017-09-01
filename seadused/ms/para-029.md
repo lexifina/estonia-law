@@ -26,7 +26,7 @@
 
 - 1) männi ja kõvalehtpuude lageraie korral 90–160 aastat;
 
-- 2) kuuse lageraie korral 80–120 aastat;
+- 2) kuuse lageraie korral 60–120 aastat;
 
 - 3) kase ja sanglepa lageraie korral 60–80 aastat;
 
