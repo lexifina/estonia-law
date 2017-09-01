@@ -1,3 +1,3 @@
 # § 40. Elektrituruseaduse muutmine
 
-Elektrituruseaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
