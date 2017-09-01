@@ -1,0 +1,23 @@
+# § 50. Riigihanke korraldamine väljakuulutamiseta läbirääkimistega hankemenetlusena riigihangetes eeldatava maksumusega alla rahvusvahelise piirmäära
+
+Lisaks käesoleva seaduse §-s 49 sätestatud alustele on hankijal õigus korraldada riigihange väljakuulutamiseta läbirääkimistega hankemenetlusena, kui riigihanke eeldatav maksumus on väiksem rahvusvahelisest piirmäärast ja:
+
+- 1) hankelepingu ese on litsents kasutada raamatukogu dokumente või andmebaasi;
+
+- 2) asju ostetakse väga lühikese aja jooksul pakutud eriti soodsat võimalust ära kasutades tavalisest turuhinnast oluliselt madalama hinnaga;
+
+- 3) asju ostetakse või teenuseid või ehitustöid tellitakse diplomaatilise esinduse jaoks välisriigis;
+
+- 4) asju ostetakse või teenuseid tellitakse kinnipidamisasutuselt või selle tootmisüksusi haldavalt riigi äriühingult käesoleva seaduse § 5 lõike 2 punktides 1 ja 2 nimetatud hankija poolt;
+
+- 5) hankelepingu ese on õhutransporditeenused;
+
+- 6) hankelepingu ese on arhivaal, teavik, teavikute kasutuslitsents või muuseumikogusse arvatav kultuuriväärtusega asi ja hankijaks on muuseum, arhiiv või raamatukogu;
+
+- 7) hankelepingu ese on teadus- ja arendustegevuseks otseselt kasutatav asi ja hankijaks on teadus- ja arendustegevuse korralduse seaduse alusel atesteeritud teadus- ja arendusasutus;
+
+- 8) asju ostetakse seoses lavastuse või kontsertkava ettevalmistamise ja läbiviimisega ning hankijaks on etendusasutus;
+
+- 9) ostetakse toidukaupu, või
+
+- 10) võistleva dialoogi, innovatsioonipartnerluse või konkurentsipõhise läbirääkimistega hankemenetluse käigus ei esitatud ühtegi pakkumust ega taotlust või kõik esitatud pakkumused olid riigihanke alusdokumentidele mittevastavad või kõik taotlused esitati taotlejate poolt, kes kuuluvad või võivad kuuluda kõrvaldamisele käesoleva seaduse § 95 lõike 1 või 4 alusel või kes ei vasta kvalifitseerimise tingimustele, ja riigihanke esialgseid tingimusi oluliselt ei muudeta.

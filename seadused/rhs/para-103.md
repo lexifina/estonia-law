@@ -1,0 +1,15 @@
+# § 103. Teise ettevõtja vahenditele tuginemine
+
+(1) Kui see on pakkuja või taotleja kvalifikatsiooni tõendamiseks vajalik ja asjakohane, võib pakkuja või taotleja tõendada oma vastavust majanduslikule ja finantsseisundile ning tehnilisele ja kutsealasele pädevusele esitatud nõuetele konkreetse hankelepingu täitmise raames teiste ettevõtjate vahendite alusel, sõltumata õigusliku suhte iseloomust nende ettevõtjatega. Selleks peab ta hankijale vastuvõetaval viisil tõendama, et nendel ettevõtjatel on vastavad vahendid olemas, nad on nõus vahendite kasutamisega ja pakkuja või taotleja kasutab neid hankelepingu täitmisel.
+
+(2) Käesoleva seaduse § 101 lõike 1 punktis 6 sätestatud hariduse ja kutsekvalifikatsiooni ning vastava kogemuse puhul on teise ettevõtja vahenditele tuginemine lubatud üksnes juhul, kui hankelepingu või selle osa täitmiseks on vajalik sellise hariduse, kutsekvalifikatsiooni või kogemuse olemasolu ning ettevõtjad, kelle vahenditele tuginetakse, täidavad vastavat hankelepingut või selle osa isiklikult.
+
+(3) Kui pakkuja või taotleja soovib tõendada oma vastavust majanduslikule ja finantsseisundile esitatud nõuetele teise ettevõtja vahendite alusel, võib hankija riigihanke alusdokumentides nõuda, et pakkuja või taotleja ja teine ettevõtja vastutavad solidaarselt hankelepingu selle osa täitmise eest, mille suhtes teise ettevõtja vahenditele tugineti.
+
+(4) Ühispakkujad ja ühistaotlejad võivad oma majandusliku ja finantsseisundi ning tehnilise ja kutsealase pädevuse tõendamiseks tugineda teiste ühispakkujate või ühistaotlejate vahenditele vastavalt käesoleva paragrahvi lõigetes 1–3 ja 7 sätestatud tingimustele. Hankija võib nõuda riigihanke alusdokumentides ühispakkujatelt iga ühispakkuja poolt täidetava hankelepingu osa suuruse ja iseloomu näitamist.
+
+(5) Hankija kontrollib, kas ettevõtjatel, kelle vahenditele vastavalt käesolevale paragrahvile tuginetakse, esinevad käesoleva seaduse § 95 lõikes 1 sätestatud kõrvaldamise alused ja kas nad vastavad esitatud kvalifitseerimise tingimustele, mille osas pakkuja või taotleja on nende näitajatele tuginenud.
+
+(6) Hankija nõuab pakkujalt või taotlejalt sellise ettevõtja asendamist, kelle vahenditele vastavalt käesolevale paragrahvile tuginetakse ja kellel esinevad käesoleva seaduse § 95 lõikes 1 sätestatud kõrvaldamise alused, andes selleks vähemalt viie tööpäeva pikkuse tähtaja. Hankija võib sama tähtaja jooksul nõuda pakkujalt või taotlejalt sellise ettevõtja asendamist, kelle suhtes esinevad käesoleva seaduse § 95 lõikes 4 sätestatud kõrvaldamise alused. Kui pakkuja või taotleja hankija nõudel ettevõtjat ei asenda, jätab hankija pakkuja või taotleja kvalifitseerimata, kui pakkuja või taotleja ei täida esitatud kvalifitseerimise tingimusi iseseisvalt.
+
+(7) Teenuste või ehitustööde hankelepingute või selliste asjade hankelepingute sõlmimisel, mille esemeks on ka asjade kohaletoomine või paigaldamine, võib hankija riigihanke alusdokumentides nõuda, et pakkuja või taotleja teeks mõned olulised tööd hankelepingust ise.

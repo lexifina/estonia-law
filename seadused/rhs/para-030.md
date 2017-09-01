@@ -1,0 +1,35 @@
+# § 30. Hankelepingute sõlmimine raamlepingu alusel
+
+(1) Raamlepingul põhinevate hankelepingute sõlmimisel lähtutakse raamlepingu tingimustest ja käesolevas paragrahvis sätestatud korrast, raamlepingu tingimusi oluliselt muutmata.
+
+(2) Raamlepingu alusel sõlmivad hankelepingu üksnes hankijad, keda on võimalik tuvastada riigihanke alusdokumentide põhjal, üksnes pakkujatega, kellega raamleping sõlmiti.
+
+(3) Ühe pakkujaga sõlmitud raamlepingu alusel sõlmitakse hankeleping raamlepingus sätestatud tingimuste kohaselt. Hankija võib paluda pakkujal vajaduse korral esialgset pakkumust täpsustada.
+
+(4) Kui raamlepingus, mille hankija on sõlminud mitme pakkujaga, ei ole sätestatud kõiki selle alusel sõlmitavate hankelepingute tingimusi, korraldab hankija raamlepingu alusel hankelepingu sõlmimiseks raamlepingu osapoolteks olevate pakkujate vahel minikonkursi.
+
+(5) Minikonkurss on raamlepingu poolteks olevate pakkujate vahel käesolevas seaduses ja raamlepingus sätestatud korras korraldatav konkurss, mille eesmärgiks on hankelepingu sõlmimine.
+
+(6) Kui raamlepingus, mille hankija on sõlminud mitme pakkujaga, on sätestatud kõik selle alusel sõlmitavate hankelepingute tingimused, saab hankija hankelepingu sõlmimiseks valida järgmiste võimaluste vahel:
+
+- 1) hankeleping sõlmitakse raamlepingus sätestatud tingimuste kohaselt, minikonkurssi korraldamata;
+
+- 2) hankeleping sõlmitakse osaliselt raamlepingu tingimuste ja osaliselt minikonkursi tulemuste alusel.
+
+(7) Käesoleva paragrahvi lõike 6 punktis 2 nimetatud võimalus tuleb ette näha riigihanke alusdokumentides, näidates ära objektiivsed kriteeriumid, millest lähtuvalt hankija otsustab minikonkursi korraldamise kasuks vastava hankelepingu eseme või riigihanke osa suhtes. Riigihanke alusdokumentides tuleb sätestada, milliseid raamlepingu tingimusi võib minikonkurss käsitleda.
+
+(8) Hankija võib käesoleva paragrahvi lõikes 6 nimetatud raamlepingus sätestada hankelepingu sõlmimise tingimuse, mille kohaselt võib hankija sõlmida hankelepingu raamlepingu pooleks oleva vabalt valitud pakkujaga eeldusel, et nende hankelepingute kogumaksumus ei ületa 20 protsenti kogu raamlepingu maksumusest ja iga sellise hankelepingu maksumus on väiksem kui riigihanke piirmäär.
+
+(9) Minikonkursile kohaldatakse raamlepingus sätestatud korda järgmistel tingimustel:
+
+- 1) hankija teeb kirjalikku taasesitamist võimaldavas vormis ettepaneku pakkumuse esitamiseks kõigile raamlepingu osapoolteks olevatele pakkujatele, kes suudavad sellist hankelepingut täita;
+
+- 2) hankija sätestab pakkumuste esitamiseks mõistliku tähtaja, arvestades hankelepingu eseme keerukust ja pakkumuste esitamiseks vajalikku aega;
+
+- 3) pakkumused esitatakse kirjalikku taasesitamist võimaldavas vormis ja need avatakse pärast käesoleva lõike punktis 2 nimetatud tähtaega;
+
+- 4) hankija sõlmib hankelepingu pakkujaga, kes on riigihanke alusdokumentide tingimuste kohaselt esitanud majanduslikult soodsaima pakkumuse.
+
+(10) Hankija võib esitada nõuded pakkuja täiendavaks kvalifitseerimiseks minikonkursil. Minikonkursi korraldamisel võib hankija nõuda pakkujal aastase netokäibe olemasolu summas, mis ei või olla suurem kui sama raamlepingu alusel samal ajal täidetavatest hankelepingutest kõige suurema hankelepingu kahekordne eeldatav maksumus. Kui hankelepingute eeldatavad maksumused ei ole teada, arvutatakse nõutav minimaalne aastane netokäive raamlepingu eeldatava maksumuse alusel.
+
+(11) Hankija võib teha hankelepingu sõlmimise otsuse ja esitada igale raamlepingu osapooleks olevale pakkujale selle otsuse kohta teate, milles sisalduvad väljavalitud pakkuja või pakkujate nimed ja väljavalituks mitteosutunud pakkujale esitatavas teates lisaks väljavalitud pakkumust iseloomustavad andmed ja eelised teate saaja pakkumusega võrreldes. Teade esitatakse arvestusega, et hankelepingu sõlmimisele eelneb seitsmepäevane ooteaeg teate esitamisest arvates.
