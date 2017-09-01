@@ -12,39 +12,45 @@
 
 - 5) korraldada Audiitorkogu raamatupidamist;
 
-- 6) koostada, välja arvatud käesoleva seaduse § 105 lõike 4 punktide 2 ja 3 ulatuses, ja esitada üldkoosolekule kinnitamiseks Audiitorkogu majandusaasta eelarve ja aruanne ning vähemalt järgmise majandusaasta eelarve prognoos;
+- 5¹) esitada valdkonna eest vastutavale ministrile käesoleva seaduse § 106 lõikes 6 nimetatu;
 
-- 7) otsustada Audiitorkogu tegevuseks vajalike tehingute tegemine, välja arvatud käesoleva seaduse § 105 lõike 4 punktide 2 ja 3 osas, üldkoosoleku poolt kinnitatud eelarve ulatuses ja kohaselt;
+- 5²) määrata tegevusloamaksu summa suurus käesoleva seaduse § 106 lõike 8 alusel;
+
+- 5³) otsustada Audiitorkogu liikme liikmemaksu tingimused käesoleva seaduse § 106 lõike 10 alusel;
+
+- 6) koostada ja esitada üldkoosolekule kinnitamiseks Audiitorkogu lõppenud majandusaasta raamatupidamise aastaaruanne, jooksva majandusaasta eelarve üldosa ja järgmise majandusaasta eelarve üldosa prognoos;
+
+- 7) otsustada Audiitorkogu tegevuseks vajalike tehingute tegemine üldkoosoleku poolt kinnitatud eelarve üldosa või selle prognoosi ulatuses ja kohaselt;
 
 - 8) korraldada koostööd teadusasutuste ja ülikoolidega.
 
 (2) Järelevalve alal on juhatuse pädevus:
 
-- 1) esindada Audiitorkogu järelevalvenõukogu nõusolekul;
+- 1) [Kehtetu]
 
-- 2) teha otsuseid seoses kutseeksamiga käesoleva seaduse § 24 lõike 2 alusel;
+- 2) [Kehtetu]
 
-- 3) viia läbi kvaliteedikontrollid järelevalvenõukogu kinnitatud korra kohaselt;
+- 3) [Kehtetu]
 
-- 4) viia läbi distsiplinaarmenetlused järelevalvenõukogu kinnitatud korra kohaselt;
+- 4) [Kehtetu]
 
-- 5) viia läbi Audiitorkogu liikme kohta laekunud kaebuste menetlemine ja uurimine järelevalvenõukogu kinnitatud korra kohaselt;
+- 5) [Kehtetu]
 
 - 6) viia läbi vandeaudiitorite täiendusõpe kooskõlas täiendusõppe korraga;
 
-- 7) otsustada täiendusõppe tunnustamine käesoleva seaduse § 42 lõike 4 alusel;
+- 7) otsustada täiendusõppe tunnustamine käesoleva seaduse § 42 lõike 3 alusel;
 
-- 8) korraldada registriandmete töötlemist valdkonna eest vastutava ministri volituse alusel;
+- 8) [Kehtetu]
 
-- 9) teha Rahandusministeeriumile ettepanek käesoleva seaduse § 32 lõike 4 või § 87 lõike 5 alusel;
+- 9) [Kehtetu]
 
-- 10) teavitada järelevalvenõukogu ja Rahandusministeeriumi käesoleva seaduse § 88 lõike 3 alusel;
+- 10) [Kehtetu]
 
-- 11) teha järelevalvenõukogule ettepanek käesoleva seaduse § 106 lõike 6 alusel;
+- 11) [Kehtetu]
 
-- 12) teha järelevalvenõukogule ettepanek kvaliteedikontrollide kontrolliperioodide kohta;
+- 12) [Kehtetu]
 
-- 13) korraldada käesolevas lõikes sätestatud pädevuse ulatuses info kogumist, töötlemist ja aruannete esitamist järelevalvenõukogule.
+- 13) [Kehtetu]
 
 (3) Juhatuse ülesanne on töötada välja või muuta ja esitada järelevalvenõukogule:
 
@@ -52,11 +58,11 @@
 
 - 2) käesoleva seaduse § 46 lõikes 2 sätestatud standardid ja nende tõlgendused;
 
-- 3) kvaliteedikontrolli kord;
+- 3) [Kehtetu]
 
-- 4) distsiplinaarmenetluse kord;
+- 4) [Kehtetu]
 
-- 5) kaebuste menetlemise ja uurimise kord;
+- 5) [Kehtetu]
 
 - 6) tegevusaruande ja läbipaistvusaruande koostamise, esitamise ja avaldamise kord;
 
@@ -76,6 +82,8 @@
 
 - 2) vandeaudiitori juhendamisel praktiseerimise ja kutsealal tegutsemise tõendamise kord.
 
-(5) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud eelarve ja eelarve prognoosi esitab juhatus üldkoosolekule pärast nende kooskõlastamist järelevalvenõukoguga.
+(5) [Kehtetu]
 
-(6) Käesoleva paragrahvi lõike 2 punktis 9 sätestatud ettepanekud ja lõikes 4 sätestatud korrad esitab juhatus Rahandusministeeriumile pärast nende kooskõlastamist järelevalvenõukoguga.
+(6) Käesoleva paragrahvi lõikes 4 sätestatud korrad esitab juhatus Rahandusministeeriumile pärast nende kooskõlastamist järelevalvenõukoguga.
+
+(7) Juhatus annab järelevalvenõukogu esimehele eelarve järelevalveosa kasutamiseks ja käsutamiseks vajalikud volitused.

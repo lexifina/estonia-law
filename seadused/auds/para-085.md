@@ -1,6 +1,6 @@
 # § 85. Tegevusloa andmisest keeldumise alused
 
-Rahandusministeerium võib keelduda tegevusloa andmisest, kui:
+Järelevalvenõukogu võib keelduda tegevusloa andmisest, kui:
 
 - 1) tegevusluba taotlev vandeaudiitor ei vasta käesolevas seaduses vandeaudiitori kohta sätestatud nõuetele;
 

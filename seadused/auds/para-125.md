@@ -8,6 +8,10 @@
 
 - 2) Riigikontroll – ühe liikme kohta;
 
-- 3) Justiitsministeerium – ühe liikme kohta;
+- 3) Justiitsministeerium – ühe liikme kohta.
 
-- 4) Audiitorkogu – kahe liikme kohta.
+- 4) [Kehtetu]
+
+(3) Järelevalvenõukogu liikmele makstava tasu suuruse määrab valdkonna eest vastutav minister.
+
+(4) Järelevalvenõukogu liikme nimetamiseks on vajalik tema kirjalik nõusolek.

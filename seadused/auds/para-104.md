@@ -4,7 +4,7 @@
 
 (2) Audiitorkogu organid on üldkoosolek, president, juhatus, revisjonikomisjon ja järelevalvenõukogu. President kuulub Audiitorkogu juhatusse.
 
-(3) Audiitorkogu organeid valides valitakse kõigepealt president, seejärel juhatuse liikmed ja asendusliikmed, revisjonikomisjoni liikmed ja asendusliikmed ning järelevalvenõukogu liikmed ja asendusliikmed.
+(3) Audiitorkogu organeid valides valitakse kõigepealt president, seejärel juhatuse liikmed ja asendusliikmed, siis revisjonikomisjoni liikmed ja asendusliikmed.
 
 (4) Audiitorkogu organite pädevus sätestatakse käesoleva seadusega.
 

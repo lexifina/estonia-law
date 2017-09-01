@@ -6,7 +6,7 @@
 
 - 2) audiitorettevõtja tegevusloa andmise otsuse jõustumisest arvates;
 
-- 3) isik, kelle kutset on valdkonna eest vastutav minister tunnustanud käesoleva seaduse § 30 lõike 1 alusel, vandeaudiitori vande vastuvõtmise kuupäevast alates.
+- 3) isik, kelle kutset on tunnustatud käesoleva seaduse § 30 lõike 1 alusel, vandeaudiitori vande vastuvõtmise kuupäevast alates.
 
 (2) Audiitorkogu liikme liikmesus Audiitorkogus lõpeb:
 

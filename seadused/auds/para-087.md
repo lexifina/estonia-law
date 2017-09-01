@@ -1,12 +1,12 @@
 # § 87. Tegevusloa kehtetuks tunnistamine
 
-(1) Tegevusloa tunnistab kehtetuks Rahandusministeerium.
+(1) Tegevusloa tunnistab kehtetuks järelevalvenõukogu.
 
 (2) Audiitorettevõtja algatusel tunnistatakse tegevusluba kehtetuks tema avalduse alusel.
 
 (3) Kui audiitorettevõtja või temaga seotud vandeaudiitori suhtes on alustatud käesoleva seaduse alusel kvaliteedikontrolli, distsiplinaarmenetlust, kaebuse menetlust, väärteomenetlust või uurimist, võib otsuse tegevusloa kehtetuks tunnistamise kohta käesoleva paragrahvi lõike 2 alusel teha, kui vastav menetlus on lõpetatud.
 
-(4) Rahandusministeerium võib tunnistada tegevusloa kehtetuks, kui:
+(4) Järelevalvenõukogu võib tunnistada tegevusloa kehtetuks, kui:
 
 - 1) audiitorettevõtja on kahe aasta jooksul korduvalt või olulisel määral rikkunud tema tegevust reguleerivates õigusaktides sätestatut;
 
@@ -16,7 +16,7 @@
 
 - 4) audiitorettevõtja esitab või avaldab teadvalt ebaõigeid või eksitavaid andmeid või avaldab teadvalt ebaõiget või eksitavat reklaami ja nendest rikkumistest tulenevalt on audiitorettevõtjat karistatud väärteomenetluse korras;
 
-- 5) audiitorettevõtja, kelle tegevusluba on peatatud, ei ole täitnud ettenähtud tähtpäevaks või ulatuses Audiitorkogu otsust või Rahandusministeeriumi otsust või ettekirjutust;
+- 5) audiitorettevõtja, kelle tegevusluba on peatatud, ei ole täitnud ettenähtud tähtpäevaks või ulatuses järelevalvenõukogu otsust või ettekirjutust;
 
 - 6) tegevusluba on olnud peatatud järjest vähemalt 18 kuud;
 
@@ -28,6 +28,6 @@
 
 - 10) käesoleva seaduse alusel piisava järelevalve teostamine on takistatud.
 
-(5) Audiitorkogu peab tegema käesoleva paragrahvi lõikes 4 nimetatud asjaolude ilmnemisel Rahandusministeeriumile ettepaneku tegevusloa kehtetuks tunnistamiseks.
+(5) [Kehtetu]
 
-(6) Enne tegevusloa kehtetuks tunnistamise otsustamist annab Rahandusministeerium võimaluse audiitorettevõtja või tema esindaja ära kuulata.
+(6) Enne tegevusloa kehtetuks tunnistamise otsustamist annab järelevalvenõukogu audiitorettevõtjale või tema esindajale võimaluse olla ära kuulatud.

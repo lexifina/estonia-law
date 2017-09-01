@@ -1,10 +1,10 @@
 # § 89. Luba vandeaudiitori kutsetegevusega seotud tehingute ja toimingute lõpetamiseks
 
-(1) Pärast tegevusloa kehtivuse peatamist või lõppemist võib Rahandusministeerium järelevalvenõukogu ettepanekul anda loa vandeaudiitori kutsetegevusega seotud tehingute või toimingute lõpetamiseks, kui see on vajalik ja audiitorettevõtja tegevusloa kehtivuse peatamise või lõppemise asjaolusid arvestades võimalik.
+(1) Pärast tegevusloa kehtivuse peatamist või lõppemist võib järelevalvenõukogu anda loa vandeaudiitori kutsetegevusega seotud tehingute või toimingute lõpetamiseks, kui see on audiitorettevõtja tegevusloa kehtivuse peatamise või lõppemise asjaolusid arvestades vajalik ja võimalik.
 
-(2) Rahandusministeerium võib nõuda vandeaudiitori kutsetegevusega seotud tehingute või toimingute lõpetamist võimaldava loa andmise otsuse põhjendatuse kontrollimiseks täiendavaid dokumente ja andmeid.
+(2) Järelevalvenõukogu võib nõuda vandeaudiitori kutsetegevusega seotud tehingute või toimingute lõpetamist võimaldava loa andmise otsuse põhjendatuse kontrollimiseks täiendavaid dokumente ja andmeid.
 
-(3) Tegevusloa kehtivuse peatamise või lõppemise järgses otsuses, millega Rahandusministeerium annab loa vandeaudiitori kutsetegevusega seotud tehingute või toimingute lõpetamiseks, tuleb märkida:
+(3) Tegevusloa kehtivuse peatamise või lõppemise järgses otsuses, millega järelevalvenõukogu annab loa vandeaudiitori kutsetegevusega seotud tehingute või toimingute lõpetamiseks, tuleb märkida:
 
 - 1) tehingud või toimingud, mille lõpetamiseks luba antakse;
 

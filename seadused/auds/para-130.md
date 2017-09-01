@@ -1,32 +1,34 @@
-# § 130. Rahandusministeeriumi ettekirjutus
+# § 130. Rahandusministeeriumi ja järelevalvenõukogu ettekirjutused
 
 (1) Rahandusministeerium võib teha ettekirjutuse, milles:
 
-- 1) esitab järelevalvenõukogu liikmele või siseaudiitorile nõude lõpetada õigusrikkumine;
+- 1) esitab Audiitorkogule või siseaudiitorile nõude lõpetada õigusrikkumine;
 
-- 2) esitab järelevalvenõukogu liikmele nõude toimingu tagasitäitmiseks;
+- 2) esitab Audiitorkogule nõude toimingu tagasitäitmiseks;
 
-- 3) esitab järelevalvenõukogule nõude haldusakti andmiseks, toimingu sooritamiseks või asja uueks otsustamiseks;
+- 3) esitab Audiitorkogule nõude haldusakti andmiseks, toimingu sooritamiseks või asja uueks otsustamiseks;
 
-- 4) suunab siseaudiitori täiendavale kutseeksamile;
+- 4) suunab siseaudiitori täiendavale kutseeksamile.
 
-- 5) esitab audiitorettevõtja juhatuse liikmele, täis- või usaldusühingut juhtima õigustatud osanikule või füüsilisest isikust ettevõtjana tegutsevale vandeaudiitorile nõude käesoleva seaduse §-s 89¹ sätestatud audiitorühingu vabatahtliku lõpetamise korra rikkumise lõpetamiseks.
+- 5) [Kehtetu]
 
-(2) Rahandusministeerium võib teha järelevalvenõukogu ettepanekul ettekirjutuse, milles:
+(2) Järelevalvenõukogu võib teha ettekirjutuse, milles:
 
-- 1) esitab Audiitorkogu juhatuse liikmele, vandeaudiitorile või audiitorettevõtjale nõude lõpetada õigusrikkumine;
+- 1) esitab vandeaudiitorile või audiitorettevõtjale nõude lõpetada õigusrikkumine;
 
-- 2) esitab Audiitorkogu juhatuse liikmele nõude toimingu tagasitäitmiseks;
+- 2) [Kehtetu]
 
-- 3) esitab Audiitorkogu juhatusele nõude haldusakti andmiseks, toimingu sooritamiseks või asja uueks otsustamiseks;
+- 3) [Kehtetu]
 
 - 4) esitab audiitorettevõtjale nõude tegevusloa kehtetuks tunnistamise aluseks olevate puuduste kõrvaldamiseks;
 
 - 5) esitab vandeaudiitorile nõude kutse äravõtmise aluseks olevate puuduste kõrvaldamiseks;
 
-- 6) esitab nõude käesoleva seaduse §-s 9 sätestatud ärinime kasutamise korra rikkumise lõpetamiseks.
+- 6) esitab nõude käesoleva seaduse §-s 9 sätestatud ärinime kasutamise korra rikkumise lõpetamiseks;
 
-(3) Rahandusministeeriumi ettekirjutuses peab sisalduma:
+- 7) esitab audiitorettevõtja juhatuse liikmele, täis- või usaldusühingut juhtima õigustatud osanikule või füüsilisest isikust ettevõtjana tegutsevale vandeaudiitorile nõude käesoleva seaduse §-s 89¹ sätestatud audiitorühingu vabatahtliku lõpetamise korra rikkumise lõpetamiseks.
+
+(3) Ettekirjutuses peab sisalduma:
 
 - 1) ettekirjutuse koostaja nimi ja ametikoht;
 

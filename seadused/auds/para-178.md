@@ -15,3 +15,9 @@
 (7) Audiitorkogu liikmelisus Audiitorkogu liikme ühekordse täiendava liikmemaksu osas määratakse 2010. aasta 8. märtsi seisuga.
 
 (8) Käesoleva paragrahvi lõike 6 alusel kehtestatud ühekordse täiendava liikmemaksu tasumise tähtpäev on 2010. aasta 30. aprill.
+
+(9) Kvaliteedikontroll, distsiplinaarmenetlus ja kaebuse uurimine, mida on alustatud enne 2017. aasta 1. septembrit , viiakse lõpule menetluse algatamise ajal kehtinud korra kohaselt.
+
+(10) Järelevalvenõukogu alustab kvaliteedikontrollide läbiviimist, sealhulgas kinnitab uue kvaliteedikontrolli perioodi ja kvaliteedikontrolli valimi, enne 2017. aasta 30. septembrit.
+
+(11) 2017. aasta 1. septembril arvatakse Audiitorkogu raamatupidamise aastaaruandes seisuga 2017. aasta 30. juuni bilansis kirjel „Raha” kajastatavad ja lisas 2 avatud likviidsed rahalised vahendid käesoleva seaduse § 105 lõikes 7 nimetatud summa ulatuses likviidsusreservi kuuluvaks.

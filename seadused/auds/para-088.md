@@ -1,8 +1,8 @@
 # § 88. Tegevusloa kehtivuse peatamine ja taastamine
 
-(1) Tegevusloa kehtivuse peatab ja taastab Rahandusministeerium audiitorettevõtja avalduse alusel.
+(1) Tegevusloa kehtivuse peatab ja taastab järelevalvenõukogu audiitorettevõtja avalduse alusel.
 
-(2) Rahandusministeerium võib järelevalvenõukogu ettepanekul tegevusloa kehtivuse peatada, kui:
+(2) Järelevalvenõukogu võib tegevusloa kehtivuse peatada, kui:
 
 - 1) audiitorettevõtja on seotud vandeaudiitori või tema kutsetegevuse mainet või klienti oluliselt kahjustada võivate vaidlustega;
 
@@ -10,12 +10,12 @@
 
 - 3) audiitorettevõtjale on tehtud käesoleva seaduse alusel korduv ettekirjutus;
 
-- 4) audiitorettevõtja, kes tegutseb füüsilisest isikust ettevõtjana, on Audiitorkogu juhatuse otsusega suunatud täiendavale kutseeksamile.
+- 4) audiitorettevõtjaga käesoleva seaduse § 7 lõike 5 tähenduses seotud vandeaudiitor on suunatud täiendavale kutseeksamile.
 
-(3) Audiitorettevõtja või Audiitorkogu peab teatama käesoleva paragrahvi lõike 2 punktis 1 või 2 nimetatud asjaolude või punktis 3 nimetatud ettekirjutuse põhjustanud asjaolude äralangemisest järelevalvenõukogule ja Rahandusministeeriumile kümne tööpäeva jooksul asjaolude äralangemisest teadasaamisest arvates.
+(3) Audiitorettevõtja peab teatama käesoleva paragrahvi lõike 2 punktis 1 või 2 nimetatud asjaolude või punktis 3 nimetatud ettekirjutuse põhjustanud asjaolude äralangemisest järelevalvenõukogule kümne tööpäeva jooksul asjaolude äralangemisest teadasaamisest arvates.
 
 (4) Käesoleva paragrahvi lõike 2 punkti 1 või 2 alusel peatatud tegevusloa kehtivus taastatakse nimetatud asjaolude äralangemisest teadasaamisel.
 
 (5) Käesoleva paragrahvi lõike 2 punkti 3 alusel peatatud tegevusloa kehtivus taastatakse ettekirjutuse põhjustanud asjaolude äralangemisest teadasaamisel.
 
-(6) Täiendavale kutseeksamile suunatud peatatud tegevusloaga audiitorettevõtja, kes tegutseb füüsilisest isikust ettevõtjana, tegevusloa kehtivus taastatakse kutseeksami sooritamise järel.
+(6) Käesoleva paragrahvi lõike 2 punkti 4 alusel peatatud tegevusloa kehtivus taastatakse, kui vandeaudiitor on sooritanud täiendava kutseeksami.

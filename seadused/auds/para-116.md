@@ -8,7 +8,7 @@
 
 (4) Juhatuse otsus on vastu võetud, kui selle poolt on antud üle poole hääletamises osalenud juhatuse liikmete häältest. Häälte võrdsel jagunemisel on otsustav presidendi hääl.
 
-(5) Distsiplinaarmenetluses teeb juhatus otsuse, milles loeb distsiplinaarsüüteo tuvastatuks ja määrab distsiplinaarkaristuse või loeb distsiplinaarsüüteo puudumise tuvastatuks.
+(5) [Kehtetu]
 
 (6) Juhatuse otsus tehakse Audiitorkogu liikmele, kelle suhtes otsus tehti, viivitamata teatavaks.
 

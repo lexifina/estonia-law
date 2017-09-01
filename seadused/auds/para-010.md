@@ -4,4 +4,4 @@
 
 (2) Käesoleva seaduse tähenduses on kolmas riik iga riik, mis ei ole lepinguriik.
 
-(3) Audiitorkogu organitest on pädevaks asutuseks järelevalvenõukogu.
+(3) Eestis on pädevaks asutuseks audiitortegevuse järelevalve nõukogu.

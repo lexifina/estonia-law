@@ -1,6 +1,6 @@
 # § 82. Tegevusluba
 
-(1) Tegevusloa annab Rahandusministeerium.
+(1) Tegevusloa annab järelevalvenõukogu.
 
 (2) Tegevusluba ei ole üleantav ning selle kasutamine teise isiku poolt on keelatud.
 
@@ -10,4 +10,4 @@
 
 (5) Tegevusloale antakse järjekorranumber.
 
-(6) Tegevusloa andmise ja kehtivuse ning käesoleva seaduse § 89 lõikes 1 sätestatud loa andmise kohta teeb Rahandusministeerium märke registrisse.
+(6) Tegevusloa andmise ja kehtivuse ning käesoleva seaduse § 89 lõikes 1 sätestatud loa andmise kohta teeb järelevalvenõukogu märke registrisse.

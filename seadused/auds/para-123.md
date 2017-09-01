@@ -6,13 +6,13 @@
 
 - 2) haldusjärelevalve Audiitorkogu üle;
 
-- 3) vandeaudiitori kutse andmise, andmisest keeldumise ja äravõtmise otsustamine käesoleva seaduse § 32 lõike 4 alusel;
+- 3) [Kehtetu]
 
-- 4) tegevusloa andmise, andmisest keeldumise, peatamise, taastamise ja kehtivuse lõpetamise otsustamine;
+- 4) [Kehtetu]
 
-- 5) vandeaudiitori kutse samaväärsuse tunnustamise ja tunnustamisest keeldumise otsustamine;
+- 5) [Kehtetu]
 
-- 5¹) kolmanda riigi vandeaudiitori registrisse kandmise või registrist kustutamise otsustamine;
+- 5¹) [Kehtetu]
 
 - 6) järelevalve siseaudiitorite üle;
 
@@ -32,9 +32,11 @@
 
 - 14) seaduses ettenähtud alustel, ulatuses ja korras haldussunni rakendamine;
 
-- 15) käesolevas seaduses pandud kohustuste mittenõuetekohase täitmise või täitmata jätmisega seotud väärtegude menetlemine ning Audiitorkogu liikmele või selle juhatuse liikmele karistuse määramine.
+- 15) käesoleva seaduse 10. peatükis nimetatud väärtegude menetlemine;
 
-(1¹) Kui kolmanda riigi registreeritud vandeaudiitori või käesoleva seaduse § 7 lõike 5 tähenduses temaga seotud vandeaudiitori või audiitorettevõtja suhtes on alustatud kvaliteedikontrolli, distsiplinaarmenetlust, kaebuse menetlust, väärteomenetlust või uurimist, võib otsuse kolmanda riigi registreeritud vandeaudiitori registrist kustutamise kohta kolmanda riigi vandeaudiitori avalduse alusel teha, kui vastav menetlus on lõpetatud.
+- 16) järelevalvetasu määra kehtestamine vastavalt käesoleva seaduse § 106 lõigetele 5¹ ja 7¹.
+
+(1¹) [Kehtetu]
 
 (2) Rahandusministeeriumi ülesanne on töötada välja või muuta:
 

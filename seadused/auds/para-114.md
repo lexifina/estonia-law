@@ -1,6 +1,6 @@
 # § 114. Juhatus
 
-(1) Juhatus on seitsme- kuni üheteistkümneliikmeline Audiitorkogu alaliselt tegutsev organ, mis korraldab Audiitorkogu tegevust.
+(1) Juhatus on vähemalt kolmeliikmeline Audiitorkogu alaliselt tegutsev organ, mis korraldab Audiitorkogu tegevust Audiitorkogu seaduslike ja põhikirjaliste eesmärkide saavutamiseks.
 
 (2) Juhatuse liikmed valitakse kuni 42 kuuks.
 

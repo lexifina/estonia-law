@@ -7,3 +7,5 @@
 (3) Avaliku sektori üksuses töötav avaliku sektori vandeaudiitor allkirjastab vandeaudiitori ja seonduva audiitorteenuse muu aruande enda või esindatava nimel isiklikult.
 
 (4) Audiitorettevõtja prokurist peab olema vandeaudiitor.
+
+(5) Kliendilepingut, vandeaudiitori aruannet ega muud seonduva audiitorteenuse aruannet ei tohi allkirjastada vandeaudiitor, kes on suunatud täiendavale kutseeksamile, kuid kes ei ole seda sooritanud.

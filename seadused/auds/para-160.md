@@ -8,6 +8,8 @@
 
 - 2) isikuandmete edastamisel rikutaks isikuandmete kaitse seaduse §-s 18 sätestatut;
 
-- 3) Eesti ametivõimud on juba algatanud sama tegevuse suhtes kohtumenetluse;
+- 3) Eesti ametivõimud on juba algatanud sama tegevuse ja samade isikute suhtes kohtumenetluse;
+
+- 3¹) kui sama tegevuse ja samade isikute suhtes on juba läbi viidud kaebuse menetlus, uurimine või distsiplinaar- või väärteomenetlus;
 
 - 4) taotletavat ei kasutataks vandeaudiitori kutsetegevuse järelevalveks avalikes huvides.

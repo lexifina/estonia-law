@@ -10,7 +10,7 @@
 
 (2) Eksamineeritav peab olema enne kutseeksami tegemiseks avalduse esitamist praktiseerinud käesoleva paragrahvi lõike 7 alusel kehtestatud korras:
 
-- 1) vandeaudiitori juhendamisel vähemalt kolm aastat, kui ta taotleb vandeaudiitori kutset;
+- 1) mõnes lepinguriigis tunnustatud vandeaudiitori juhendamisel vähemalt kolm aastat, kui ta taotleb vandeaudiitori kutset;
 
 - 2) tunnustatud siseaudiitori juhendamisel vähemalt kaks aastat, kui ta taotleb siseaudiitori kutset või kutsetaset.
 
