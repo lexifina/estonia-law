@@ -18,7 +18,7 @@
 
 - 6) andmed kooli tegevuseks vajalike ruumide, hoonete, maa-ala, õpperuumide ja õppehoonete sisustuse olemasolu ning nende vastavuse kohta tervisekaitse- ja ohutusnõuetele;
 
-- 7) maavanema arvamus asutatava kooli kohta;
+- 7) [Kehtetu]
 
 - 8) riigilõivu tasumist tõendav dokument.
 

@@ -14,7 +14,7 @@
 
 - 5) muudetakse käesoleva seaduse §-ga 2 sätestatud põhikooli või gümnaasiumi tegutsemise vormi.
 
-(3) Kooli ümberkorraldamise ja tegevuse lõpetamise otsusest tuleb Haridus- ja Teadusministeeriumi, asukohajärgset maavanemat, kooli, vanemaid, õpilasi ja õpilaste elukohajärgseid valla- või linnavalitsusi teavitada kirjalikku taasesitamist võimaldavas vormis vähemalt viis kuud enne uue õppeaasta algust.
+(3) Kooli ümberkorraldamise ja tegevuse lõpetamise otsusest tuleb Haridus- ja Teadusministeeriumi, kooli, vanemaid, õpilasi ja õpilaste elukohajärgseid valla- või linnavalitsusi teavitada kirjalikku taasesitamist võimaldavas vormis vähemalt viis kuud enne uue õppeaasta algust.
 
 (4) Kui kooli pidaja on teinud otsuse kool ümber korraldada ning muuta põhikooli või gümnaasiumi tegutsemise vormi selliselt, et koolitustegevus mõnel haridustasemel või põhikooli kooliastmel lõpetatakse, võib ümberkorraldamise otsusega sätestada, et koolitustegevuse lõpetamine vastaval haridustasemel või põhikooli kooliastmel toimub järkjärguliselt ning osades klassides ei toimu õppetööd juba enne kooli lõplikku ümberkorraldamist.
 

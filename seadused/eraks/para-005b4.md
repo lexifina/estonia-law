@@ -22,7 +22,7 @@
 
 - 8¹) koolieelse lasteasutuse puhul koolieelse lasteasutuse asukohajärgse kohaliku omavalitsuse kirjalik arvamus;
 
-- 8²) põhikooli ja gümnaasiumi puhul erakooli asukohajärgse kohaliku omavalitsuse ja maavanema kirjalikud arvamused;
+- 8²) põhikooli ja gümnaasiumi puhul erakooli asukohajärgse kohaliku omavalitsuse kirjalik arvamus;
 
 - 9) kutseõppe läbiviimise õiguse taotlemisel andmed käesoleva seaduse § 2¹ lõikes 2 või 3 sätestatud kapitalinõuete täitmise kohta;
 
