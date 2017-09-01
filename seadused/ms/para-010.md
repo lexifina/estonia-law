@@ -12,9 +12,9 @@
 
 - 5) meetmeid erametsas metsaomanikust sõltumatult tekkida võivate metsakahjustuste ärahoidmiseks ja nende leviku tõkestamiseks;
 
-- 6) erametsaomanike metsa inventeerimist ja metsamajandamiskava koostamist.
+- 6) erametsaomanike metsa inventeerimist.
 
-(2) Toetust võib saada erametsaomanik, metsaühistu või konsulent.
+(2) Toetust võib saada erametsaomanik, metsaühistu või konsulent, sealhulgas eelistatakse toetuse saajana väiksema metsaomandiga erametsaomanikku.
 
 (3) [Kehtetu]
 
@@ -26,25 +26,27 @@
 
 (6) Toetuse saaja peab olema:
 
-- 1) maksuvõimeline, tema vara ei tohi olla sekvesteeritud ja tema suhtes ei tohi olla algatatud likvideerimismenetlust ega tehtud pankrotiotsust;
+- 1) maksuvõimeline, tema vara ei tohi olla sekvesteeritud ja tema suhtes ei tohi olla algatatud likvideerimismenetlust ega nimetatud pankrotiseaduse kohaselt ajutist pankrotihaldurit või välja kuulutatud pankrotti;
 
-- 2) täitnud kõik oma kohustused riiklike ja kohalike maksude osas;
+- 2) täitnud kõik oma riiklike ja kohalike maksudega seotud kohustused;
 
-- 3) kasutanud talle varem antud metsandusalaseid toetusi sihipäraselt.
+- 3) kasutanud talle varem antud metsandusalaseid toetusi sihipäraselt;
+
+- 4) kehtiva kustutamishoiatuseta.
 
 (7) [Kehtetu]
 
 (8) [Kehtetu]
 
-(9) Kui pärast toetuse andmist selgub, et toetuse saaja esitas valeandmeid, ei kasutanud toetust sihipäraselt või selguvad asjaolud, mis oleks tinginud taotluse rahuldamata jätmise, nõuab Keskkonnaministeerium või käesoleva seaduse § 6 lõike 3 alusel Keskkonnaministeeriumiga halduslepingu sõlminud isik toetuse saajalt toetusena saadud raha tagasimaksmist.
+(9) Kui pärast toetuse väljamaksmist selgub, et toetuse saaja esitas valeandmeid, ei kasutanud toetust sihipäraselt või selguvad asjaolud, mis oleks tinginud taotluse rahuldamata jätmise, nõuab Keskkonnaministeerium või käesoleva seaduse § 6 lõike 3 alusel Keskkonnaministeeriumiga halduslepingu sõlminud isik (edaspidi toetuse andja) toetuse saajalt toetusena saadud raha tagasimaksmist.
 
-(9¹) Taotlus jäetakse rahuldamata, kui:
+(9¹) Taotlus jäetakse rahuldamata ja toetust ei maksta, kui:
 
 - 1) taotleja, toetuse saaja või taotlus ei vasta vähemalt ühele toetuse saamise nõudele;
 
 - 2) toetuse liigi või tegevuse rahastamise eelarve ei võimalda teha taotluse rahuldamise otsust;
 
-- 3) taotluses on teadlikult esitatud valeandmeid;
+- 3) taotleja on teadlikult esitanud valeandmeid või sama toetusliigi toetuse korral on valeandmete esitamisest möödas vähem kui aasta;
 
 - 4) taotleja mõjutab taotluse menetlemist pettuse või ähvardusega või muul õigusvastasel viisil;
 
@@ -62,6 +64,8 @@
 
 - 3) puuduste avastamise korral nõuda nende kõrvaldamist määratud tähtajaks.
 
+(9³) Toetusena saadud raha jäetakse tagasi nõudmata, kui tagasinõutav summa on alla 100 euro.
+
 (10) [Kehtetu]
 
 (11) Toetuse andmise alused, taotlusele esitatavad nõuded, toetuse taotlemise ja taotluse menetlemise korra, taotluse hindamise alused ning toetuse tagasinõudmise korra kehtestab valdkonna eest vastutav minister määrusega.
@@ -70,7 +74,7 @@
 
 (13) [Kehtetu]
 
-(14) Taotluse rahuldamise, taotluse rahuldamata jätmise, toetuse maksmise ja tagasimaksmise ning muud toetusega seotud otsused teeb Keskkonnaministeerium või käesoleva seaduse § 6 lõike 3 alusel Keskkonnaministeeriumiga halduslepingu sõlminud isik.
+(14) Taotluse rahuldamise, taotluse rahuldamata jätmise, toetuse maksmise ja tagasimaksmise ning muud toetusega seotud otsused teeb toetuse andja.
 
 (14¹) Käesoleva paragrahvi lõikes 14 nimetatud otsuse peale esitatud vaie lahendatakse 30 päeva jooksul vaide seda läbivaatavale asutusele edastamisest arvates.
 

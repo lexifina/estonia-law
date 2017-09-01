@@ -11,3 +11,9 @@
 (5) Enne käesoleva seaduse jõustumist ametisse nimetatud RMK peadirektori volitused kehtivad kuni RMK juhatuse liikmete valimise kohta tehtava nõukogu otsuse jõustumiseni.
 
 (6) Enne käesoleva lõike jõustumist vastu võetud metsamajandamiskava kehtestamise otsused ei ole pärast käesoleva lõike jõustumist esitatud metsateatiste menetlemisel Keskkonnaametile õiguslikult siduvad.
+
+(7) Enne käesoleva lõike jõustumist välja antud metsakorraldaja tunnistus kehtib viis aastat käesoleva lõike jõustumisest arvates.
+
+(8) Käesoleva seaduse § 28 lõige 10 jõustub 2022. aasta 1. septembril.
+
+(9) Käesoleva seaduse § 42 lõige 3 jõustub 2020. aasta 1. septembril.

@@ -14,7 +14,7 @@
 
 - 5) loodusliku uuenduse tekke ja arengu soodustamine muul viisil.
 
-(3) Metsaomanik on kohustatud rakendama käesoleva paragrahvi lõikes 2 nimetatud metsa uuendamise võtteid ulatuses, mis hiljemalt viis aastat ning loo metsakasvukohatüüpides kümme aastat pärast raiet või metsa hukkumist tagab uuenenud metsa.
+(3) Metsaomanik on kohustatud rakendama käesoleva paragrahvi lõikes 2 nimetatud metsa uuendamise võtteid ulatuses, mis hiljemalt viis aastat ning loo, siirdesoo, madalsoo, raba, osja, tarna ja lodu metsakasvukohatüüpides kümme aastat pärast raiet või metsa hukkumist tagab uuenenud metsa.
 
 (4) Käesoleva seaduse tähenduses loetakse mets uuenenuks, kui alal, kus mets hukkus või maha raiuti, kasvab ülepinnaliselt paiknevaid metsakasvukohatüübile sobiva liigi puid, mille mõõtmed ja kogus tagavad uue metsapõlve tekke. Puude olemasolu pole nõutav hukkunud metsaosas või raiesmikul paiknevates looduslikes sulglohkudes, oksavallidel ja raidmetega tugevdatud kokkuveoteedel.
 

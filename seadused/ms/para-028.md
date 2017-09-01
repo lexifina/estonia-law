@@ -48,10 +48,12 @@
 
 - 3) metsa sanitaarse seisundi parandamiseks ja ohuallikat mittekujutavate surevate või surnud puude puidu kasutamise võimaldamiseks, kui see ei ohusta elustiku mitmekesisust (sanitaarraie).
 
-(8) Valikraiet tehakse püsimetsana majandamise eesmärgil puistus, mis on saavutanud käesoleva seaduse § 29 lõike 5 alusel kehtestatud raievanuse, üksikute puude ja väikehäilude raiumisega. Väikehäilude läbimõõt võib olla kuni pool puistu keskmisest kõrgusest.
+(8) Valikraiet tehakse püsimetsana majandamise eesmärgil puistus, mis on saavutanud käesoleva seaduse § 29 lõike 5 alusel kehtestatud raievanuse, üksikute puude ja väikehäilude raiumisega. Väikehäilude läbimõõt võib olla kuni 20 meetrit. Püsimetsas säilitatakse säilikpuud § 29 lõike 1 punkti 3 järgi.
 
 (8¹) Puistut iseloomustavad tunnused, mis lubavad teha valikraiet, ning puistu rinnaspindala ja täiuse alammäära pärast valikraiet ning valikraiega aasta jooksul raiuda lubatava maksimaalse määra kehtestab valdkonna eest vastutav minister metsa majandamise eeskirjaga.
 
 (8²) Püsimetsana majandamine käesoleva seaduse tähenduses on välja raiutud või välja langenud puude pidev asendumine või asendamine uute kasvukohale looduslikult omaste puudega.
 
 (9) Kvartalisihtide sisseraiumisel peab minimaalseks kvartali suuruseks jääma kümme hektarit.
+
+(10) Raie tegemisel harvesteriga peab selle operaatorile olema kutseseaduses ja selle alusel sätestatud korras antud harvesterioperaatori kutse 4. tase.

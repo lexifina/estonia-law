@@ -29,3 +29,5 @@
 (4) Kui käesoleva paragrahvi lõikes 1 nimetatud tegevusi ei esitatud kaitstava loodusobjekti valitsejale kooskõlastamiseks või tegevustes ei arvestatud käesoleva paragrahvi lõike 3 alusel seatud tingimusi, ei teki isikul, kelle huvides nimetatud tegevus on, vastavalt haldusmenetluse seadusele õiguspärast ootust sellise tegevuse õiguspärasuse osas.
 
 (5) [Kehtetu]
+
+(6) Kaitstaval loodusobjektil valik- ja turberaie tegemisel tuleb arvestada käesoleva seaduse lisas sätestatud tingimustega, kui kaitse-eeskiri ei sätesta teisiti.

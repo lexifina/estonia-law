@@ -10,9 +10,9 @@
 
 - 2) [Kehtetu]
 
-- 3) raieõiguse või metsamaterjali võõrandamise leping;
+- 3) raieõiguse või metsamaterjali võõrandamise leping või akt suulise lepingu sõlmimise kohta;
 
-- 4) Keskkonnaameti raiet lubava märkega või metsaressursi arvestuse riiklikus registris registreeritud metsateatis;
+- 4) raiet registreeriv kanne või metsakaitseekspertiisi akt metsaregistris;
 
 - 5) isikut tõendav dokument.
 
@@ -20,7 +20,7 @@
 
 (5) Metsas raiet tegeval füüsilisel isikul ja juriidilise isiku esindajal peab raiekohas kaasas olema isikut tõendav dokument ning see tuleb esitada raiumise seaduslikkust kontrollima volitatud ametiisikule tema nõudmisel.
 
-(6) Raieõiguse võõrandamisel sõlmivad võõrandaja ja omandaja kirjaliku raieõiguse võõrandamise lepingu või vormistavad suulise lepingu sõlmimisel kirjaliku akti, milles märgitakse vähemalt:
+(6) Raieõiguse võõrandamisel sõlmivad võõrandaja ja omandaja kirjalikus või kirjalikku taasesitamist võimaldavas vormis raieõiguse võõrandamise lepingu või vormistavad akti suulise lepingu sõlmimise kohta, milles märgitakse vähemalt:
 
 - 1) raieõiguse võõrandaja ja omandaja nimi, isiku- või registrikood;
 
@@ -38,7 +38,7 @@
 
 (7) Raieõigus annab õiguse langetada puid lepingus fikseeritud ulatuses, kohas, ajal ja tingimustel, omandada langetatud puud, valmistada nendest puudest puidusortimente ja saadud sortimendid metsast ära vedada. Raieõiguse võõrandamise lepinguga kaasneb õigus kasutada maad vastavalt raieõiguse sisule. Raieõiguse võõrandamise leping ei lõpe kinnisasja võõrandamisega, kui raieõiguse võõrandaja on enne kinnisasja omandiõiguse üleminekut raieõiguse saajale üle andnud kinnisasja selle osa valduse, millel kasvab raieõiguse esemeks olev mets. Raieõiguse võõrandamise lepingust tulenevad õigused ja kohustused lähevad üle kinnisasja omandajale.
 
-(8) Metsamaterjali võõrandamisel ning metsamaterjali töötlemiseks või ladustamiseks andmisel sõlmivad võõrandaja või töötlemiseks või ladustamiseks andja ja metsamaterjali omandaja või töötlemiseks või ladustamiseks võtja kirjaliku metsamaterjali võõrandamise lepingu või muu eraõigusliku lepingu või vormistavad suulise lepingu sõlmimisel kirjaliku akti. Nimetatud lepingus ja aktis märgitakse vähemalt:
+(8) Metsamaterjali võõrandamisel ning metsamaterjali töötlemiseks või ladustamiseks andmisel sõlmivad võõrandaja või töötlemiseks või ladustamiseks andja ja metsamaterjali omandaja või töötlemiseks või ladustamiseks võtja kirjalikus või kirjalikku taasesitamist võimaldavas vormis metsamaterjali võõrandamise lepingu või vormistavad akti suulise lepingu sõlmimise kohta. Nimetatud lepingus ja aktis märgitakse vähemalt:
 
 - 1) metsamaterjali võõrandaja ja omandaja või töötlemiseks või ladustamiseks andja ja võtja nimi, isiku- või registrikood;
 

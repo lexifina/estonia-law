@@ -1,12 +1,12 @@
 # § 23. Vääriselupaik ja selle kaitse
 
-(1) Vääriselupaik käesoleva seaduse tähenduses on kuni seitsme hektari suuruse pindalaga kaitset vajav ala väljaspool kaitstavat loodusobjekti, kus kitsalt kohastunud, ohustatud, ohualdiste või haruldaste liikide esinemise tõenäosus on suur.
+(1) Vääriselupaik on ala, kus kitsalt kohastunud, ohustatud, ohualdiste või haruldaste liikide esinemise tõenäosus on suur.
 
 (2) Vääriselupaiga klassifikaatori ja valiku juhendi kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Riigimetsas korraldab vääriselupaiga kaitset riigimetsa majandaja valdkonna eest vastutava ministri käskkirja kohaselt.
+(3) Avalik-õigusliku juriidilise isiku omandis olevas metsas korraldab vääriselupaiga kaitset maa omanik või tema volitatud esindaja, riigimetsas riigimetsa majandaja valdkonna eest vastutava ministri määrusega kehtestatud korras. Nimetatud määrusega võib vääriselupaigas piirata või keelata majandustegevust vääriselupaiga kaitse-eesmärgi alusel.
 
-(4) Vääriselupaiga kaitseks sõlmitakse kinnisasja omanikuga notariaalne leping (edaspidi leping), mille alusel koormatakse kinnisasi isikliku kasutusõigusega riigi kasuks Keskkonnaministeeriumi kaudu tähtajaga 20 aastat. Lepingut saab sõlmida keskkonnaregistrisse kantud vääriselupaiga kaitseks.
+(4) Vääriselupaiga kaitseks võib sõlmida eraomandis kinnisasja omanikuga notariaalse lepingu (edaspidi leping), mille alusel koormatakse kinnisasi isikliku kasutusõigusega riigi kasuks Keskkonnaministeeriumi kaudu tähtajaga 20 aastat. Lepingut saab sõlmida väljaspool kaitstavat loodusobjekti asuva keskkonnaregistrisse kantud vääriselupaiga kaitseks.
 
 (5) Isiklik kasutusõigus on riigi õigus kasutada kinnisasja vääriselupaiga kaitseks. Riigil on õigus vääriselupaigas keelata või piirata majandustegevust vääriselupaiga kaitse-eesmärgist tulenevalt ja metsaomanik on kohustatud tagama vääriselupaiga säilimise.
 
