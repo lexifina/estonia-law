@@ -6,13 +6,13 @@
 
 (1²) Vandeaudiitor kaotab kutse, kui ta on käesoleva seaduse § 103 lõike 2 punktis 3 nimetatud juhul Audiitorkogust välja arvatud.
 
-(2) Kui vandeaudiitori või temaga seotud audiitorettevõtja suhtes on alustatud kvaliteedikontrolli, distsiplinaarmenetlust, kaebuse menetlust, väärteomenetlust või uurimist, võib otsuse vandeaudiitori kutse äravõtmiseks vandeaudiitori avalduse alusel teha, kui vastav menetlus on lõpetatud.
+(2) Kui vandeaudiitori, kolmanda riigi registreeritud vandeaudiitori või käesoleva seaduse § 7 lõike 5 tähenduses nendega seotud audiitorettevõtja suhtes on alustatud kvaliteedikontrolli, distsiplinaarmenetlust, kaebuse menetlust, väärteomenetlust või uurimist, võib otsuse vandeaudiitori kutse äravõtmiseks või kolmanda riigi registreeritud vandeaudiitori registrist kustutamiseks vandeaudiitori avalduse alusel teha, kui vastav menetlus on lõpetatud.
 
 (3) Kutse tunnustamise lõpetamisele ja lõppemisele kohaldatakse vandeaudiitori kutse äravõtmise ja kutse kaotamise kohta sätestatut.
 
-(4) Valdkonna eest vastutav minister otsustab Audiitorkogu ettepanekul vandeaudiitori kutse äravõtmise:
+(4) Järelevalvenõukogu võib vandeaudiitori kutse ära võtta:
 
-- 1) vandeaudiitori tegevuse või kutsetegevuse aluste korduva ja olulise rikkumise korral;
+- 1) vandeaudiitori tegevuse või kutsetegevuse aluste korduva või olulise rikkumise korral;
 
 - 2) teadvalt valeandmete esitamise korral vandeaudiitori kutse saamise või säilitamise eesmärgil või tunnustamisel või registrisse kande tegemisel;
 
@@ -32,9 +32,9 @@
 
 (6) Käesoleva paragrahvi lõike 4 punktis 1 sätestatud rikkumistele kohaldatakse käesoleva seaduse § 148 lõikes 2 sätestatud aegumistähtaegu.
 
-(7) Rahandusministeerium teatab käesoleva paragrahvi lõikes 5 nimetatud otsusest kirjalikult ja viivitamata isikule, kellelt vandeaudiitori kutse ära võeti, ning teeb vastava kande registrisse.
+(7) Järelevalvenõukogu teatab käesoleva paragrahvi lõikes 5 nimetatud otsusest kirjalikult ja viivitamata isikule, kellelt vandeaudiitori kutse ära võeti, ning teeb vastava kande registrisse.
 
-(8) Käesoleva paragrahvi lõikes 5 nimetatud otsusest ja selle alustest teavitab Rahandusministeerium viivitamata lepinguriikide pädevaid asutusi, millega on otsuses märgitud isik seotud käesoleva seaduse alusel registrisse tehtud tegutsemise koha märkega.
+(8) Käesoleva paragrahvi lõikes 5 nimetatud otsusest ja selle alustest teavitab järelevalvenõukogu viivitamata lepinguriikide pädevaid asutusi, millega on otsuses märgitud isik seotud käesoleva seaduse alusel registrisse tehtud tegutsemise koha märkega ning Euroopa audiitorite järelevalveasutuste komiteed.
 
 (9) Vandeaudiitori kutse äravõtmisel võib isik, kellelt kutse ära võeti käesoleva paragrahvi lõike 4 punktis 1 või 2 nimetatud asjaolude alusel, taotleda kutset uuesti kolme aasta möödumisel vandeaudiitori kutse äravõtmisest arvates, kuid mitte enne, kui karistusandmed on karistusregistrist karistusregistri seaduse kohaselt kustutatud.
 

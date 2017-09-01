@@ -12,6 +12,6 @@
 
 - 2) pädeva asutuse, selle töötajate ja varem töötanud isikute kohta kehtib kutsesaladuse hoidmise kohustus;
 
-- 3) pädev asutus võib taotletavat vandeaudiitori kutsetegevusega seotud infot või dokumente kasutada või avaldada ainult vandeaudiitori kutsetegevuse järelevalves avalikes huvides.
+- 3) pädev asutus võib taotletavat vandeaudiitori kutsetegevusega seotud infot või dokumente kasutada või avaldada ainult vandeaudiitori kutsetegevuse järelevalves avalikes huvides ja ohustamata auditeeritava üksuse tööstus- ja intellektuaalomandi kaitstust.
 
 (5) Rahandusministeerium esitab käesoleva paragrahvi lõikes 2 nimetatud koostöölepingus sätestatud töökorralduse Euroopa Komisjonile.

@@ -20,4 +20,6 @@
 
 - 3) muu mõjuva põhjuse tõttu järelevalvenõukogu otsusega täiendusõppe kohustusest vabastatud isikule.
 
+(6¹) Käesoleva paragrahvi lõikes 6 nimetatud juhul väheneb vandeaudiitorile kohalduv käesoleva paragrahvi lõikes 3 sätestatud kohustusliku täiendusõppe määr proportsionaalselt vabastuse kestuse suhtega arvestusperioodi kestusse.
+
 (7) Täiendusõppe arvestusperiood algab Audiitorkogu majandusaasta algusest. Vandeaudiitori kutse saamise või tunnustamise järel algab täiendusõppe arvestusperiood vandeaudiitori vande vastuvõtmise aastale järgneva Audiitorkogu majandusaasta algusest.

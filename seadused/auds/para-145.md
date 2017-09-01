@@ -2,7 +2,7 @@
 
 Distsiplinaarmenetluses on Audiitorkogu liikme distsiplinaarkaristused:
 
-- 1) märkus;
+- 1) [Kehtetu]
 
 - 2) noomitus;
 

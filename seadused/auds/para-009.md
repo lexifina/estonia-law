@@ -6,4 +6,4 @@
 
 (3) Sõna «audiitorettevõtja» või selle tuletisi ja võõrkeelseid vasteid võib oma tegevuses või ärinimes kasutada üksnes audiitorettevõtja, arvestades äriseadustikus ärinime kohta sätestatut.
 
-(4) Füüsilisest isikust ettevõtjana tegutsev vandeaudiitor ei või sama ärinime all tegutseda tegevusalal, mis pole vandeaudiitori kutseteenuse osutamine või muu äritegevus käesoleva seaduse § 58 lõike 3 punktis 5 sätestatud mõistes.
+(4) Füüsilisest isikust ettevõtjana tegutsev vandeaudiitor ei või sama ärinime all tegutseda tegevusalal, mis pole vandeaudiitori kutseteenuse osutamine või muu äritegevus käesoleva seaduse § 44 lõikes 3¹ sätestatud tähenduses.

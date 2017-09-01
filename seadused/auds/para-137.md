@@ -10,6 +10,8 @@
 
 (5) Audiitorettevõtja suhtes, kes on avaliku huvi üksusega sõlminud kliendilepingu, samuti vandeaudiitori suhtes, kes osutab selles üksuses audiitorteenust avaliku sektori üksuses töötades, teostatakse korralist kvaliteedikontrolli vähemalt kord kolme aasta jooksul sellele avaliku huvi üksusele vandeaudiitori aruande väljastamisest arvates.
 
+(5¹) Korralist kvaliteedikontrolli ei viida läbi audiitorettevõtja suhtes, kellele on antud tegevusluba käesoleva seaduse § 79¹ alusel.
+
 (6) Kvaliteedikontrolli teostamise käigus hinnatakse:
 
 - 1) käesoleva seaduse § 46 alusel kehtestatud või kinnitatud vandeaudiitori kutsetegevuse standardite ja käesoleva seadusega sätestatud nõuete täitmist;
@@ -19,3 +21,5 @@
 - 3) sisekontrolli kui süsteemi ja selle toimivust;
 
 - 4) muid toiminguid ja protseduure, mis on vajalikud järelevalve eesmärkide saavutamiseks või ülesannete täitmiseks.
+
+(7) Kvaliteedikontrolli läbiviimisel arvestatakse kontrollitava tegevuse ulatust ja mahtu ning asjaolu, et käesoleva paragrahvi lõike 6 punktis 1 nimetatud standardid on mõeldud kohaldamiseks viisil, mis on proportsionaalne auditeeritava üksuse tegevuse ulatuse ja keerukusega.

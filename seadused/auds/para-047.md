@@ -1,6 +1,6 @@
 # § 47. Vandeaudiitori sõltumatus kutsetegevuses
 
-(1) Audiitorettevõtja ja seaduse alusel audiitorühingut esindav vandeaudiitor peavad olema vandeaudiitori kutsetegevuses sõltumatud teenuse osutamiseks sõlmitud kliendilepingu teiseks osapooleks olevast isikust, asutusest või organist (edaspidi klient), tema tegevjuhtkonna või kõrgema juhtorgani raamatupidamise seaduse tähenduses (edaspidi tegevjuhtkond või kõrgem juhtorgan) liikmest, osanikust, aktsionärist, liikmest ja temaga muul viisil seotud isikust vastavalt käesoleva seaduse § 46 alusel kehtestatud või kinnitatud eetikakoodeksile.
+(1) Audiitorettevõtja ja seaduse alusel audiitorühingut esindav vandeaudiitor peavad olema vandeaudiitori kutsetegevuses sõltumatud kindlustandva audiitorteenuse osutamiseks sõlmitud kliendilepingu teiseks osapooleks olevast isikust, asutusest või organist (edaspidi usaldusklient), tema tegevjuhtkonna või kõrgema juhtorgani raamatupidamise seaduse tähenduses (edaspidi tegevjuhtkond või kõrgem juhtorgan) liikmest, osanikust, aktsionärist, liikmest ja temaga muul viisil seotud isikust vastavalt käesoleva seaduse § 46 alusel kehtestatud või kinnitatud eetikakoodeksile.
 
 (2) Kui audiitorettevõtja või seaduse alusel audiitorühingut esindava vandeaudiitori sõltumatust ähvardavad märkimisväärsed ohud, peavad nad rakendama kaitsemeetmeid nende ohtude vähendamiseks. Kui ohtude mõju rakendatud kaitsemeetmetega võrreldes on nii suur, et sõltumatus on saanud või saab kahjustada, siis on vandeaudiitori kutsetegevus nimetatud ulatuses keelatud.
 

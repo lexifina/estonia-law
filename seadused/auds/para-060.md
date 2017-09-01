@@ -16,8 +16,4 @@
 
 (6) Käesoleva seaduse § 81 lõikes 3 nimetatud isiku kutsetegevuse dokumentide säilitamise kohustus on avaliku sektori üksusel.
 
-(7) Käesoleva paragrahvi lõikes 1 sätestatud dokumentide säilitamise kohustus jätkub ka siis, kui:
-
-- 1) audiitorettevõtja tegevusloa kehtivus käesoleva seaduse § 86 punktide 2–9 alusel lõpeb;
-
-- 2) vandeaudiitori kutse käesoleva seaduse § 32 lõike 1 punkti 2 või 3 ning lõike 3 või 4 alusel ära võetakse.
+(7) Käesoleva paragrahvi lõikes 1 sätestatud dokumentide säilitamise kohustus jätkub ka siis, kui vandeaudiitorilt kutse ära võetakse või audiitorettevõtja tegevusloa kehtivus lõpeb muul põhjusel kui vandeaudiitori surma tõttu, kuid mitte kauem kui kaks aastat pärast kutse äravõtmist või tegevusloa kehtivuse lõppu.

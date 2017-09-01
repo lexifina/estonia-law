@@ -1,6 +1,6 @@
 # § 113. President
 
-(1) President esindab Audiitorkogu kõigis õigustoimingutes, arvestades käesoleva seaduse § 115 lõike 2 punktis 1 sätestatut.
+(1) President esindab Audiitorkogu kõigis õigustoimingutes, mis pole käesoleva seaduse kohaselt antud järelevalvenõukogu esimehe pädevusse.
 
 (2) President korraldab juhatuse tööd ning juhatab juhatuse ja üldkoosoleku istungeid.
 
@@ -10,4 +10,4 @@
 
 (5) President valitakse kolmeks aastaks.
 
-(6) Kedagi ei tohi valida presidendiks rohkem kui üheks ametiajaks järjest.
+(6) [Kehtetu]

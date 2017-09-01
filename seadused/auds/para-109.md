@@ -8,7 +8,7 @@
 
 - 2) määrab juhatuse liikmete ja asendusliikmete arvu;
 
-- 3) valib vandeaudiitorite hulgast presidendi, juhatuse, revisjonikomisjoni ning Audiitorkogu esindavad järelevalvenõukogu liikmed ja asendusliikmed;
+- 3) valib vandeaudiitorite hulgast presidendi, juhatuse ja revisjonikomisjoni liikmed ning asendusliikmed;
 
 - 4) otsustab vandeaudiitorite hulgast valitud liikmete ja asendusliikmete tagasikutsumise;
 
@@ -16,7 +16,11 @@
 
 - 6) lahendab kaebused käesoleva seaduse § 115 lõikes 1 sätestatud pädevuse osas;
 
-- 7) kinnitab Audiitorkogu majandusaasta eelarve ja aruande ning vähemalt järgmise majandusaasta eelarve prognoosi;
+- 7) kinnitab Audiitorkogu majandusaasta aruande, jooksva majandusaasta eelarve üldosa ja vähemalt järgmise majandusaasta eelarve üldosa prognoosi;
+
+- 7¹) kinnitab tegevusloamaksu määra ja vandeaudiitori liikmemaksu suuruse;
+
+- 7²) annab juhatusele suunise käesoleva seaduse § 106 lõike 6 punktis 1 nimetatud ettepaneku tegemiseks;
 
 - 8) kinnitab Audiitorkogu sümbolid;
 

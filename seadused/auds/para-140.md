@@ -10,11 +10,11 @@
 
 - 3) tööl põhinevaid leide, seisukohti, järeldusi, ettepanekuid ja eriarvamusi.
 
-(3) Töörühma töö tulemuste kohta esitab töörühma juht Audiitorkogu juhatusele töörühma aruande, millele kirjutavad alla kõik töörühma liikmed.
+(3) Töörühma töö tulemuste kohta esitab töörühm järelevalvenõukogule töörühma aruande, millele kirjutavad alla kõik töörühma liikmed.
 
 (4) Töörühma aruanne peab sisaldama vähemalt:
 
-- 1) töörühma koosseisu ja sõltumatu vaatleja andmeid;
+- 1) töörühma koosseisu;
 
 - 2) töö tegemise aega ja kirjeldust;
 
@@ -24,22 +24,16 @@
 
 - 5) töörühma põhjendatud arvamust vandeaudiitori kutsetegevuse vastavuse või mittevastavuse kohta käesolevas seaduses sätestatud nõuetele;
 
-- 6) töörühma ettepanekut Audiitorkogu juhatusele;
+- 6) töörühma ettepanekut järelevalvenõukogule;
 
 - 7) töörühma töö käigus vormistatud protokolle, õiendeid ja muid dokumente;
 
 - 8) töö käiku iseloomustavaid ja töörühma arvamust motiveerivaid tõendusmaterjale.
 
-(5) Sõltumatu vaatleja ei anna allkirja käesoleva paragrahvi lõigetes 1 ja 3 nimetatud protokollile ja aruandele.
+(5) [Kehtetu]
 
-(6) Sõltumatu vaatleja koostab teda määranud organile kvaliteedikontrolli või distsiplinaarmenetluse kohta aruande, milles:
+(6) [Kehtetu]
 
-- 1) annab ülevaate töörühma tegevusest;
-
-- 2) annab ülevaate oma tegevusest;
-
-- 3) esitab asjakohased leiud, järeldused, ettepanekud ja kokkuvõtte.
-
-(7) Käesoleva paragrahvi lõikes 6 sätestatud aruandele lisatakse aruandes kajastatud tegevusi ja leide iseloomustavad ning järeldusi, ettepanekuid või kokkuvõtteid motiveerivad tõendusmaterjalid.
+(7) [Kehtetu]
 
 (8) Töörühma töö kohta protokolli ja aruande koostamise ning esitamise kord sätestatakse kvaliteedikontrolli korras.

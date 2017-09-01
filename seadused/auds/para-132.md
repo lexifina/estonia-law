@@ -6,6 +6,6 @@
 
 (3) Eesti registrisse kantud kolmandate riikide vandeaudiitorite suhtes rakendab järelevalvenõukogu uurimismeetmeid nende tegevuse kohta Eestis.
 
-(4) Järelevalvenõukogu võib uurimismenetluses asjaolude selgitamiseks moodustada töörühma või anda Audiitorkogu juhatusele volituse uurimismenetluseks või uurimistoiminguks.
+(4) Järelevalvenõukogu võib uurimismenetluses asjaolude selgitamiseks moodustada töörühma.
 
 (5) Rahandusministeerium võib siseaudiitori tegevust iseseisvalt uurida, et avastada, korrigeerida või vältida käesolevas seaduses sätestatud nõuetele mittevastavat tegevust.

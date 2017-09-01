@@ -18,4 +18,4 @@
 
 - 4) seonduvate teenuste tasudeks;
 
-- 5) nõustamise, koolituse või muu käesoleva seaduse § 22 lõikes 1 nimetatud valdkonda kuuluva tegevuse (edaspidi muu äritegevus), sealhulgas maksunõustamisteenuse tasudeks.
+- 5) muu äritegevuse tasudeks.

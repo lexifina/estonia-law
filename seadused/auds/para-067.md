@@ -20,4 +20,6 @@
 
 - 3) muu mõjuva põhjuse tõttu Rahandusministeeriumi otsusega täiendusõppe kohustusest vabastatud isikule.
 
+(7¹) Käesoleva paragrahvi lõikes 7 nimetatud juhul väheneb siseaudiitorile kohalduv käesoleva paragrahvi lõikes 3 sätestatud kohustusliku täiendusõppe määr proportsionaalselt vabastuse kestuse suhtega arvestusperioodi kestusse.
+
 (8) Täiendusõppe arvestusperiood algab kalendriaasta algusest. Siseaudiitori kutse või kutsetaseme saamise järel algab täiendusõppe arvestusperiood kutse või kutsetaseme saamise aastale järgneva kalendriaasta algusest.

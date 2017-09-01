@@ -1,6 +1,6 @@
 # § 53¹. Arvestusalane revisjon
 
-(1) Arvestusalane revisjon on käesoleva seaduse § 58 lõike 3 punktis 5 nimetatud muu äritegevus.
+(1) Arvestusalane revisjon on käesoleva seaduse § 44 lõikes 3¹ nimetatud muu äritegevus.
 
 (2) Arvestusalane revisjon on sisekontrolli osa. Revisjoni eesmärgi, ulatuse ja kontrolliprotseduurid kinnitab revisjoni määranud isik, organ või kogu või revisjoni teostaja.
 

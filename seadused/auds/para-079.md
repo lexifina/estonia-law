@@ -1,6 +1,6 @@
 # § 79. Tegevusloa taotlemine audiitorühingule
 
-(1) Tegevusloa saamiseks audiitorühingule esitab asutatava või tegutseva audiitorühingu asutamislepingusse või äriregistri registrikaardile kantud esindama õigustatud isik Rahandusministeeriumile registri infosüsteemi vahendusel taotluse koos järgmiste dokumentide ja andmetega:
+(1) Tegevusloa saamiseks audiitorühingule esitab asutatava või tegutseva audiitorühingu asutamislepingusse või äriregistri registrikaardile kantud esindama õigustatud isik järelevalvenõukogule registri infosüsteemi vahendusel taotluse koos järgmiste dokumentide ja andmetega:
 
 - 1) kehtiva põhikirja koopia;
 
@@ -12,6 +12,6 @@
 
 - 4) asutatava audiitorühingu puhul asutamislepingu või -otsuse või ühingulepingu notariaalselt kinnitatud ärakirja koopia.
 
-(2) Audiitorühingu tegevusloa taotluse menetlemise ajal käesoleva paragrahvi lõikes 1 sätestatud andmetes või dokumentides toimunud muudatustest teatab audiitorühing viivitamata pärast muudatuste tegemist või nendest teadasaamist Rahandusministeeriumile ja esitab uued andmed või dokumentide koopiad.
+(2) Audiitorühingu tegevusloa taotluse menetlemise ajal käesoleva paragrahvi lõikes 1 sätestatud andmetes või dokumentides toimunud muudatustest teatab audiitorühing viivitamata pärast muudatuste tegemist või nendest teadasaamist järelevalvenõukogule ja esitab uued andmed või dokumentide koopiad.
 
-(3) Audiitorühing ei ole kohustatud Rahandusministeeriumile esitama käesoleva paragrahvi lõigetes 1 ja 2 nimetatud dokumente, nende koopiaid või andmeid, mis on kättesaadavad riigi infosüsteemi andmekogudest.
+(3) Audiitorühing ei ole kohustatud järelevalvenõukogule esitama käesoleva paragrahvi lõigetes 1 ja 2 nimetatud dokumente, nende koopiaid või andmeid, mis on kättesaadavad riigi infosüsteemi andmekogudest.

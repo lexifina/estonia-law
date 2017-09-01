@@ -4,7 +4,7 @@
 
 (2) Audiitorettevõtja on vandeaudiitorite ühing või füüsilisest isikust ettevõtjana tegutsev vandeaudiitor.
 
-(3) Vandeaudiitorite ühing (edaspidi audiitorühing) on äriühing, mille üheks tegevusalaks on vandeaudiitori kutseteenuse osutamine. Oma nimel vandeaudiitori kutseteenuse osutamine on audiitorühingu peamine ja püsiv tegevus.
+(3) Vandeaudiitorite ühing (edaspidi audiitorühing) on äriühing, mille üheks tegevusalaks on vandeaudiitori kutseteenuse osutamine.
 
 (4) Eestis võib vandeaudiitori kutsenimetuse all vandeaudiitori kutseteenust osutada üksnes audiitorettevõtja, kui käesolevast seadusest ei tulene teisiti.
 

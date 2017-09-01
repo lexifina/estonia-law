@@ -48,7 +48,7 @@
 
 - 2. jagu Järelevalve konfidentsiaalsus, tegevuse avalikustamine ja aruandlus
 
-- 3. jagu Kutseühendusesisene kvaliteedikontroll järelevalve osana
+- 3. jagu Kvaliteedikontroll järelevalve osana
 
 - 4. jagu Kutseühendusesisene distsiplinaarmenetlus järelevalve osana
 

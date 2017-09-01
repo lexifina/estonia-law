@@ -1,3 +1,3 @@
 # § 169. Menetlus
 
-Käesoleva seaduse §-des 164 ja 165 sätestatud väärtegude kohtuväline menetleja on Rahandusministeerium.
+Käesoleva seaduse §-des 164–166³ sätestatud väärtegude kohtuväline menetleja on Rahandusministeerium.

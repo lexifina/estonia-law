@@ -1,6 +1,6 @@
 # § 144. Audiitorkogu liikme distsiplinaarsüüteod
 
-(1) Audiitorkogu liikme distsiplinaarsüüteod on käesolevas seaduses sätestatud Audiitorkogu liikme kohustuse süüline täitmata jätmine või mittenõuetekohane täitmine, Audiitorkogu liikme tegevust reguleerivate muude õigusaktide, samuti Audiitorkogu või Rahandusministeeriumi otsuste täitmata jätmine või mittenõuetekohane täitmine, kui selle rikkumise eest ei ole käesolevas seaduses ette nähtud kutse äravõtmist või tegevusloa kehtetuks tunnistamist.
+(1) Audiitorkogu liikme distsiplinaarsüüteod on käesolevas seaduses sätestatud Audiitorkogu liikme kohustuse süüline täitmata jätmine või mittenõuetekohane täitmine, Audiitorkogu liikme tegevust reguleerivate muude õigusaktide, samuti järelevalvenõukogu otsuste täitmata jätmine või mittenõuetekohane täitmine.
 
 (2) Audiitorkogu liikme distsiplinaarsüüteod on muu hulgas:
 

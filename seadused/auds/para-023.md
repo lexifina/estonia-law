@@ -1,6 +1,6 @@
 # § 23. Kutseeksami tegemiseks esitatavad dokumendid
 
-(1) Kutseeksami tegemiseks esitab eksamineeritav registri infosüsteemi vahendusel Rahandusministeeriumile:
+(1) Kutseeksami tegemiseks esitab eksamineeritav registri infosüsteemi vahendusel:
 
 - 1) avalduse kutseeksami tegemiseks, näidates eri- ja alamosa, kui see on asjakohane;
 
