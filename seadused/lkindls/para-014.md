@@ -4,6 +4,6 @@
 
 (2) Kindlustusandjal on õigus keelduda lepingu sõlmimisest, kui sõidukit ei ole registreeritud ettenähtud korras.
 
-(3) Kindlustusandjal ei ole õigust keelduda kuni 30-päevase kindlustusperioodiga lepingu sõlmimisest sõiduki suhtes, mille registrikanne on liiklusseaduse § 77 lõikes 8¹ sätestatud korras peatatud. Lepingujärgne kindlustuskaitse kindlustatu suhtes kehtib tingimusel, et enne tehnonõuetele vastavuse kontrolli läbimist kasutatakse sõidukit üksnes erandkorras, järgides liiklusseaduse § 73 lõike 5 nõudeid.
+(3) Kindlustusandjal ei ole õigust keelduda kuni 30-päevase kindlustusperioodiga lepingu sõlmimisest sõiduki suhtes, mille registrikanne on liiklusseaduse § 77 lõikes 8¹ sätestatud korras peatatud. Lepingujärgne kindlustuskaitse kindlustatu suhtes kehtib tingimusel, et enne tehnonõuetele vastavuse kontrolli läbimist kasutatakse sõidukit üksnes erandkorras, järgides liiklusseaduse § 73 lõike 7⁴ nõudeid.
 
 (4) Kindlustusandja võib sõlmida lepingu lepinguriigis omandatud ja Eestisse toimetatava sõiduki suhtes enne selle liiklusregistris registreerimist tingimusel, et sõiduki Eestisse toimetamise algusest ei ole möödunud rohkem kui 30 kalendripäeva. Sõiduki Eestisse toimetamise algust arvestatakse sõidukile transiitmärgi väljastamisest. Kui sõidukile transiitmärki ei väljastata, arvestatakse sõiduki Eestisse toimetamise algust ajast, mil sõiduk anti omandajale üle.
