@@ -4,7 +4,7 @@ Registrikaardile kantakse:
 
 - 1) ettevõtja või ühingu ärinimi ja registrikood;
 
-- 2) ettevõtja või ühingu elu- või asukoht ja aadress;
+- 2) ettevõtja või ühingu asukoht ja aadress;
 
 - 3) füüsilisest isikust ettevõtja andmed;
 
