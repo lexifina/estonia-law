@@ -8,7 +8,7 @@
 
 (4) Juriidilise isiku asukohana esitatakse registripidajale ja kantakse registrisse kohaliku omavalitsuse üksus, kus ta asub.
 
-(5) Isiku aadressina esitatakse registripidajale täpsed andmed elu- või asukohajärgse aadressi kohta (maja ja korteri number, tänava või talu nimi, asula, kohaliku omavalitsuse üksuse ja maakonna nimi, postisihtnumber).
+(5) Isiku aadressina esitatakse registripidajale isiku elu- või asukohaks oleva aadressiobjekti aadressiandmete süsteemi infosüsteemis registreeritud koha-aadress (hoone ja hooneosa number, liikluspinna või väikekoha nimi, maaüksuse nimi, asula, selle olemasolu korral linnaosa nimi, kohaliku omavalitsuse üksuse ja maakonna nimi) ning sihtnumber. Kui isik on rahvastikuregistri objekt, kantakse registrisse isiku rahvastikuregistrisse kantud elukoha andmed.
 
 (5¹) Välisriigi puhul näidatakse elu- ja asukoha ning aadressi andmetes ka osariik, provints või muu haldusüksus, kui see on olemas, ning välisriik.
 
