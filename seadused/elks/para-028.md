@@ -14,4 +14,4 @@
 
 - 6) perekonnaliikme suhtes ei esine tähtajalise elamisõiguse pikendamisest keeldumise aluseid.
 
-(2) Politsei- ja Piirivalveamet pikendab tähtajalist elamisõigust perekonnaliikme vastsündinud lapsel, kes ei ole Euroopa Liidu kodanik ega vasta käesoleva seaduse §-s 3 sätestatud perekonnaliikme määratlusele, tema vanema tähtajalise elamisõiguse ajaks.
+(2) Perekonnaliikme alaealise lapse tähtajaline elamisõigus pikeneb tema vanema tähtajalise elamisõiguse ajaks, kui Politsei- ja Piirivalveamet pikendab vanema tähtajalist elamisõigust.

@@ -8,6 +8,6 @@
 
 - 3) Euroopa Liidu kodanik, kelle juurde ta soovib elama asuda, õpib Eestis ning tal on enda ja oma perekonnaliikmete ülalpidamiseks piisavalt rahalisi vahendeid ja ta on ravikindlustuse seaduses sätestatud korras kindlustatud isik.
 
-(2) Politsei- ja Piirivalveamet annab tähtajalise elamisõiguse perekonnaliikme vastsündinud lapsele, kes ei ole Euroopa Liidu kodanik ega vasta käesoleva seaduse §-s 3 sätestatud perekonnaliikme määratlusele, eeldusel, et vanemal on tähtajaline elamisõigus Eestis.
+(2) Perekonnaliikme alaealine laps, kes sünnib Eestis või asub Eestisse elama, saab tähtajalise elamisõiguse, kui vanemal on tähtajaline elamisõigus.
 
 (3) Eestis õppimiseks loetakse õppimist Eesti põhikoolis, gümnaasiumis, kutseõppeasutuses, rakenduskõrgkoolis või ülikoolis, osalemist nimetatud õppeasutustes korraldatavatel ettevalmistuskursustel või täienduskoolitusel, Eesti ülikoolis või rakenduskõrgkoolis teadus- või uurimistöö tegemist, osalemist rahvusvahelise üliõpilasorganisatsiooni vahendatud praktikal Eestis.

@@ -12,4 +12,4 @@
 
 (2) Käesoleva seaduse § 20 lõike 1 punktis 3 sätestatud juhul antakse tähtajaline elamisõigus ainult abikaasale ja ülalpeetavale lapsele.
 
-(3) Eestis tähtajalise elamisõigusega perekonnaliikme vastsündinud lapsele, kes ei ole Euroopa Liidu kodanik ega vasta käesoleva seaduse §-s 3 sätestatud perekonnaliikme määratlusele, antakse tähtajaline elamisõigus tema vanema tähtajalise elamisõiguse ajaks.
+(3) Perekonnaliikme alaealine laps, kes sünnib Eestis või asub Eestisse elama, saab tähtajalise elamisõiguse vanema tähtajalise elamisõiguse ajaks.
