@@ -16,7 +16,7 @@
 
 - 7) tema puhul ei esine pikaajalise elaniku elamisloa andmisest keeldumise aluseks olevaid asjaolusid.
 
-(2) Käesoleva paragrahvi lõike 1 punkte 1–3 ei kohaldata Eestis elava Eesti kodaniku või Eestis elava ja Eesti pikaajalise elaniku elamisluba omava välismaalase alla üheaastase lapse suhtes.
+(2) Käesoleva paragrahvi lõike 1 punkte 1–3 ei kohaldata Eestis elava Eesti kodaniku või Eestis elava ja Eesti pikaajalise elaniku elamisluba omava välismaalase alla 15-aastase lapse suhtes.
 
 (2¹) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud elamisloa alusel elamise nõude asemel võib Eestis EL sinist kaarti omava välismaalase suhtes kohaldada nõuet, et ta on vahetult enne pikaajalise elaniku elamisloa taotluse esitamist elanud EL sinise kaardi alusel Euroopa Liidu liikmesriikides vähemalt viis aastat, sealhulgas viimased kaks aastat EL sinise kaardi alusel Eestis.
 
