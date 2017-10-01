@@ -1,6 +1,6 @@
 # § 44. Teenistustähtaeg
 
-(1) Politseiametnik nimetatakse ametikohale asutuse koosseisus ettenähtud vabale ametikohale määramata ajaks, välja arvatud käesoleva paragrahvi lõikes 2 sätestatud juhtudel.
+(1) Politseiametnik nimetatakse asutuse koosseisus ettenähtud vabale ametikohale määramata ajaks, välja arvatud käesoleva paragrahvi lõikes 2 sätestatud juhtudel.
 
 (2) Määratud ajaks nimetatakse ametikohale:
 

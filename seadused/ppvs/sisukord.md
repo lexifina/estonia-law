@@ -32,6 +32,8 @@
 
 - 3. jagu Schengeni infosüsteemi riiklik register
 
+- 4. jagu Riigipiiri valvamise korraldamise andmekogu
+
 4. peatükk VAHETU SUND
 
 5. peatükk POLITSEITEENISTUS

@@ -16,7 +16,7 @@
 
 - 7) süütegude menetlemine ja karistuste täideviimine seaduses sätestatud alustel ja korras;
 
-- 8) Vabariigi Presidendi ja tema perekonna, samuti seaduses sätestatud juhul ametist lahkunud presidendi, peaministri, välisriigi riigipeade, valitsusjuhtide, välisministrite ning Politsei- ja Piirivalveameti peadirektori poolt käesoleva paragrahvi lõike 3 alusel määratud isikute kaitsmine ning Vabariigi Valitsuse poolt käesoleva paragrahvi lõike 4 alusel või Politsei- ja Piirivalveameti peadirektori poolt käesoleva paragrahvi lõike 4¹ alusel määratud objektide valvamine;
+- 8) Vabariigi Presidendi ja tema perekonna, samuti seaduses sätestatud juhul ametist lahkunud presidendi, peaministri, välisriigi riigipeade, valitsusjuhtide, välisministrite ning Politsei- ja Piirivalveameti peadirektori poolt käesoleva paragrahvi lõike 3 alusel määratud isikute kaitsmine ning Vabariigi Valitsuse poolt käesoleva paragrahvi lõike 4 alusel või Politsei- ja Piirivalveameti peadirektori poolt käesoleva paragrahvi lõike 4² alusel määratud objektide valvamine;
 
 - 9) muude seadusest ja selle alusel antud õigusaktidest tulenevate ülesannete täitmine.
 

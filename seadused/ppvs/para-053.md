@@ -26,4 +26,6 @@
 
 (7) Politseiametniku teenistusastet võib ülendada tema ametikoha kõrgeima teenistusastmeni.
 
+(7¹) Rahvusvahelises organisatsioonis või rahvusvahelise koostöö raames loodud ametikohale nimetatud või tööle võetud või rahvusvahelisel tsiviilmissioonil osaleva politseiametniku teenistusastet võib käesoleva paragrahvi lõigetes 2–7 ja 8 sätestatut arvestamata ülendada rahvusvahelises organisatsioonis või rahvusvahelise koostöö raames loodud ametikohal teenistuses olemise või töötamise ajaks või rahvusvahelisel tsiviilmissioonil osalemise ajaks, kui see on vajalik teenistus- või tööülesannete täitmiseks.
+
 (8) Teenistusastet ei ülendata politseiametniku distsiplinaarkaristuse kehtivuse ajal.
