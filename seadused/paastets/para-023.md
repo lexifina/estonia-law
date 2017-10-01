@@ -12,6 +12,6 @@
 
 - 5) autasustamine päästeteenistuse aumärgiga.
 
-(2) Päästeteenistuse aumärkide liigid, kirjelduse, andmise ja kandmise korra kehtestab valdkonna eest vastutav minister määrusega kooskõlastatult Riigikantseleiga.
+(2) Päästeteenistuse aumärkide liigid, kirjelduse, andmise, kandmise ja äravõtmise korra kehtestab valdkonna eest vastutav minister määrusega kooskõlastatult Riigikantseleiga.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud ergutusi kohaldatakse ka isikutele, kes ei ole päästeteenistujad.
