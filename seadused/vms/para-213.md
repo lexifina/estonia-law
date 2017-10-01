@@ -7,3 +7,5 @@
 (2) Vähemalt 15-aastane alaliselt välisriigis elav alaealine laps võib tähtajalise elamisloa taotluse esitada iseseisvalt üksnes seadusliku esindaja notariaalselt kinnitatud nõusolekul.
 
 (3) Alaealisele lapsele elamisloa taotlemisel tuleb esitada Eestisse elama mitteasuva vanema notariaalselt või Eesti välisesinduses ametlikult kinnitatud nõusolek. Vanema nõusolekut eeldatakse, kui ta esitab elamisloa taotluse alaealise lapse eest.
+
+(4) Käesoleva paragrahvi lõiget 3 ei kohaldata, kui alaealine laps saab tähtajalise elamisloa elama asumiseks vanema juurde käesoleva seaduse § 150¹ alusel.
