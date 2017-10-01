@@ -11,3 +11,5 @@
 (3) Teenistusastme vanuse hulka arvestatakse aeg, mil politseiametniku avaliku võimu teostamise õigus oli peatunud.
 
 (4) Teenistusastme vanuse hulka ei arvestata aega, mil politseiametniku teenistusaste oli alandatud.
+
+(5) Teenistusastme ajutise ülendamise aeg arvatakse selle teenistusastme vanuse hulka, mis oli politseiametnikul enne teenistusastme ajutist ülendamist.

@@ -2,7 +2,7 @@
 
 (1) Valveaeg on aeg, millal politseiametnik peab olema teenistusülesannete täitmiseks kättesaadav kokkulepitud kohas või viibima laeval käesoleva seaduse § 76 lõike 2 alusel sätestatud töötsükli ajal edasilükkamatute teenistusülesannete täitmiseks oma puhkeajal.
 
-(2) Politseiametniku valveaja kestus on kuni 150 tundi kuus, laeval teenival politseiametnikul ning õhusõiduki meeskonnaliikmel ja lennutehnilisel koosseisul kuni 200 tundi kuus.
+(2) Politseiametniku valveaja kestus on kuni 155 tundi kuus, laeval teenival politseiametnikul ning õhusõiduki meeskonnaliikmel ja lennutehnilisel koosseisul kuni 200 tundi kuus.
 
 (3) Valveaega ei arvata tööaja hulka.
 

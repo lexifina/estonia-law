@@ -8,4 +8,4 @@
 
 (2) Politseiametnik vabastatakse politseiteenistusest käesoleva paragrahvi lõikes 1 märgitud piirvanuse täitumisele järgneva kuu esimesel tööpäeval.
 
-(3) Politsei- ja Piivalveameti peadirektor või Kaitsepolitseiameti peadirektor võib pikendada politseiametniku teenistusaega ühe aasta kaupa kuni riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniea saabumiseni. Sel juhul vabastatakse politseiametnik teenistusest üldise pensioniea saabumisel.
+(3) Politsei- ja Piivalveameti peadirektor või Kaitsepolitseiameti peadirektor või sisekaitselise rakenduskõrgkooli rektor võib pikendada politseiametniku teenistusaega ühe aasta kaupa kuni riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniea saabumiseni. Sel juhul vabastatakse politseiametnik teenistusest üldise pensioniea saabumisel.

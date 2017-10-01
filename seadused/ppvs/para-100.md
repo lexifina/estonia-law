@@ -10,6 +10,8 @@
 
 (2) Kui käesoleva paragrahvi lõike 1 punkti 1 kohaselt valitud ametikoha soodsaim palgamäär jääb ajavahemikku enne käesoleva seaduse jõustumist, arvutatakse pension vastavalt politseiteenistuse seaduse või piirivalveteenistuse seaduse viimase kehtinud redaktsiooni alusel, sõltuvalt sellest, kas politseiametnik oli politseiteenistuses või piirivalveteenistuses.
 
+(2¹) Politseiametniku pensioni suuruse arvutamisel ei võeta aluseks teenistusastme ajutise ülendamise ajal tema ajutisele teenistusastmele vastavat teenistusastmetasu.
+
 (3) Kui ametnik, kes vabastati piirivalveteenistusest seoses ametikohale nimetamisega teises valitsusasutuses või rahvusvahelises organisatsioonis, jääb politseiametniku pensionile teenistusest selles valitsusasutuses või rahvusvahelises organisatsioonis, kuhu ametikohale nimetamisega seoses ta piirivalveteenistusest vabastati, ja tema piirivalveametniku piirivalveauastet ei ole vastavusse viidud politseiametniku teenistusastmega, loetakse tema piirivalveametniku piirivalveauaste vastavaks käesoleva seaduse § 112 lõikes 1 sätestatud vastava politseiametniku teenistusastmega.
 
 (4) Kui ametnik, kes vabastati politseiteenistusest seoses ametikohale nimetamisega valitsusasutuses või rahvusvahelises organisatsioonis, jääb politseiametniku pensionile teenistusest selles valitsusasutuses või rahvusvahelises organisatsioonis, kuhu ametikohale nimetamisega seoses ta politseiteenistusest vabastati, ja tema politseiametniku ametinimetust ei ole vastavusse viidud käesolevas seaduses sätestatud politseiametniku teenistusastmega, loetakse tema politseiametniku ametinimetus vastavaks käesoleva seaduse § 116 lõigetes 1 ja 2 nimetatud vastava politseiametniku teenistusastmega.
