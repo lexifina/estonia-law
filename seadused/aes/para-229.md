@@ -6,8 +6,8 @@
 
 (2¹) Aktsionärid võivad ostueesõigust teostada üksnes ühiselt täies ulatuses. Kui mõni aktsionär loobub ostueesõiguse teostamisest, on ülejäänutel õigus teostada ostueesõigust ühiselt täies ulatuses.
 
-(2²) Kui aktsiaseltsi põhikirjas on ette nähtud aktsionäride ostueesõigus, kantakse aktsiaseltsi taotlusel Eesti väärtpaberite keskregistrisse ostueesõiguse kohta märge. Aktsia käsutamine pärast märke kandmist registrisse on tühine osas, milles see ostueesõiguse teostamist kahjustab või piirab.
+(2²) Kui aktsiaseltsi põhikirjas on ette nähtud aktsionäride ostueesõigus, kantakse aktsiaseltsi taotlusel Eesti väärtpaberite registrisse ostueesõiguse kohta märge. Aktsia käsutamine pärast märke kandmist registrisse on tühine osas, milles see ostueesõiguse teostamist kahjustab või piirab.
 
 (3) [Kehtetu]
 
-(4) Omandajal on õigus nõuda enda kandmist aktsionärina aktsiaraamatusse. Aktsiaseltsi suhtes loetakse aktsia üleläinuks omandaja kandmisest aktsiaraamatusse.
+(4) Omandajal on õigus nõuda enda kandmist aktsionärina aktsiaraamatusse. Aktsiaseltsi suhtes loetakse aktsia üleläinuks omandaja kandmisest äriregistrisse kantud aktsiaraamatu pidaja peetavasse aktsiaraamatusse.

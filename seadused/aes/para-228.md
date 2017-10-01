@@ -1,6 +1,6 @@
 # § 228. Nimelised aktsiad
 
-(1) Aktsiad on nimelised. Aktsiad peavad olema registreeritud Eesti väärtpaberite keskregistris. Aktsiaseltsi asutamisel tuleb äriregistri pidajale esitatavale avaldusele lisada Eesti väärtpaberite keskregistri pidaja teatis aktsiate registreerimise kohta.
+(1) Aktsiad on nimelised. Aktsiad peavad olema registreeritud Eesti väärtpaberite registris. Kui aktsiaseltsi põhikirjas ei ole ette nähtud aktsionäride ostueesõigust või aktsiate pantimise keeldu, võib väärtpaberite registri pidamise seaduse §-s 18¹ sätestatu kohaselt aktsiaraamatu pidaja olla ka mõni muu depositoorium.
 
 (2) Nimelisest aktsiast tulenevad õigused kuuluvad isikule, kes on aktsionärina kantud aktsiaraamatusse.
 

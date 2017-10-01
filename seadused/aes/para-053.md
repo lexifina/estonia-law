@@ -18,7 +18,7 @@
 
 - 4) osakapitali tehakse asutamisel ja osakapitali suurendamisel üksnes rahalisi sissemakseid ning need on asutamise korral laekunud deposiidina registripidaja kontole või rahapesu ja terrorismi rahastamise tõkestamise seaduse § 15 lõikes 4¹ nimetatud kontole, välja arvatud juhul, kui osaühingu asutamiseks on valitud käesoleva seadustiku §-s 140¹ sätestatud asutamisviis;
 
-- 5) äriregistrisse kantava või osakapitali suurust muutva osaühingu osad ei ole registreeritud Eesti väärtpaberite keskregistris;
+- 5) äriregistrisse kantava või osakapitali suurust muutva osaühingu osad ei ole registreeritud Eesti väärtpaberite registris;
 
 - 6) riigilõiv äriregistri kande eest on laekunud selleks määratud arveldusarvele riigilõivuseaduses sätestatud määras;
 

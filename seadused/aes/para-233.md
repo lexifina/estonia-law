@@ -10,4 +10,4 @@
 
 - 4) [Kehtetu]
 
-(2) Aktsiaraamatut peab Eesti väärtpaberite keskregistri pidaja. Aktsiaraamatus sisalduvad andmed määratakse Eesti väärtpaberite keskregistri pidamist reguleerivate õigusaktidega. Aktsiaseltsi juhatus tagab aktsiaraamatu pidajale seadusega sätestatud ja õigete andmete õigeaegse esitamise.
+(2) Aktsiaraamatut peab Eesti väärtpaberite registri pidaja või muu depositoorium. Aktsiaraamatus sisalduvad andmed määratakse väärtpaberite registreerimist reguleerivate õigusaktidega. Aktsiaseltsi juhatus tagab aktsiaraamatu pidajale seadusega sätestatud ja õigete andmete õigeaegse esitamise.

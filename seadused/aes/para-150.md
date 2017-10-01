@@ -10,4 +10,4 @@
 
 (5) Kui osa võõrandamise tagajärjel jääb osaühingule üks osanik või kui lisaks ühele osanikule kuulub selle osaühingu osa ainult osaühingule endale, peab osaühingu juhatus esitama äriregistri pidajale vastavasisulise kirjaliku teadaande. Teadaandes tuleb ainuosaniku kohta ära näidata käesoleva seadustiku § 182 1. lõikes nimetatud andmed. Teadaannet säilitatakse äritoimikus.
 
-(6) Käesoleva paragrahvi 1. ja 3. lõikes sätestatut ei kohaldata osaühingule, mille osad on registreeritud Eesti väärtpaberite keskregistris.
+(6) Käesoleva paragrahvi 1. ja 3. lõikes sätestatut ei kohaldata osaühingule, mille osad on registreeritud Eesti väärtpaberite registris.

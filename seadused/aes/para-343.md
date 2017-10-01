@@ -14,7 +14,7 @@
 
 - 6) mitterahalise sissemaksega tasumisel – sissemakse väärtust ja selle üleandmist tõendavad dokumendid;
 
-- 6¹) Eesti väärtpaberite keskregistri pidaja teatis selle kohta, et juhatus on teda teavitanud aktsiakapitali suurendamisest;
+- 6¹) Eesti väärtpaberite registri pidaja või muu depositooriumi teatis selle kohta, et juhatus on teda teavitanud aktsiakapitali suurendamisest;
 
 - 7) muud seaduses sätestatud dokumendid.
 

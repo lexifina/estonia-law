@@ -26,7 +26,7 @@ Registrikaardile kantakse:
 
 - 12) märge osaühingu sissemakseta asutamise kohta;
 
-- 13) märge ühingu osade või aktsiate registreerimise kohta Eesti väärtpaberite keskregistris;
+- 13) märge osade registreerimise kohta Eesti väärtpaberite registris või märge aktsiaraamatu pidaja kohta;
 
 - 14) majandusaasta algus ja lõpp;
 

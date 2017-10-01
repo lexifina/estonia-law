@@ -20,7 +20,7 @@
 
 - 9) Konkurentsiameti otsus koondumiseks loa andmise kohta, kui kohustus selle taotlemiseks tuleneb konkurentsiseadusest;
 
-- 10) kui ühineva ühingu aktsiad või osad on registreeritud Eesti väärtpaberite keskregistris, siis Eesti väärtpaberite keskregistri pidaja kinnitus selle kohta, et ühineva ühingu juhatus on teda teavitanud ühinemisest;
+- 10) kui ühineva ühingu aktsiad või osad on registreeritud Eesti väärtpaberite registris või muus depositooriumis, siis Eesti väärtpaberite registri pidaja või muu depositooriumi kinnitus selle kohta, et ühineva ühingu juhatus on teda teavitanud ühinemisest;
 
 - 11) vahebilanss või nõusolekud selle koostamata jätmiseks.
 

@@ -1,3 +1,5 @@
-# § 511³. Märke tegemine aktsiate või osade registreerituse kohta Eesti väärtpaberite keskregistris
+# § 511³. Märke tegemine osanike nimekirja pidaja kohta
 
-Tehniliste võimaluste olemasolu korral võib märke aktsiate või osade registreerituse kohta Eesti väärtpaberite keskregistris teha registrikaardile automatiseeritult Eesti väärtpaberite keskregistrist saadud andmete alusel valdkonna eest vastutava ministri kehtestatud korras. Teade märke tegemise kohta edastatakse ettevõtjale valdkonna eest vastutava ministri määratud korras.
+(1) Tehniliste võimaluste olemasolu korral võib märke osade registreerituse kohta Eesti väärtpaberite registris teha registrikaardile automatiseeritult Eesti väärtpaberite registrist saadud andmete alusel.
+
+(2) Käesoleva paragrahvi 1. lõikes nimetatud märke tegemise täpsed tingimused kehtestab valdkonna eest vastutav minister määrusega.

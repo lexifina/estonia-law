@@ -10,4 +10,4 @@
 
 (5) Panditud osa võõrandamisel jääb pandiõigus osale kehtima, välja arvatud juhul, kui osa omandaja tõendab, et pandiõigusest ei olnud võõrandamise ajaks äriregistri pidajale teatatud ja ta ei teadnud pandiõigusest ega pidanudki sellest teadma.
 
-(6) Käesoleva paragrahvi 2., 4. ja 5. lõikes sätestatut ei kohaldata Eesti väärtpaberite keskregistris registreeritud osade pantimisel.
+(6) Käesoleva paragrahvi 2., 4. ja 5. lõikes sätestatut ei kohaldata Eesti väärtpaberite registris registreeritud osade pantimisel.

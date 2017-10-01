@@ -6,7 +6,7 @@
 
 - 2) [Kehtetu]
 
-- 2¹) Eesti väärtpaberite keskregistri pidaja teatis selle kohta, et juhatus on teda teavitanud aktsiakapitali vähendamisest;
+- 2¹) Eesti väärtpaberite registri pidaja või muu depositooriumi teatis selle kohta, et juhatus on teda teavitanud aktsiakapitali vähendamisest;
 
 - 2²) viide Ametlike Teadaannete kuupäevadele, millal on avaldatud teated võlausaldajatele;
 

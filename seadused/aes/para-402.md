@@ -4,4 +4,4 @@
 
 (2) Ühinemisega seotud avaldused liidetakse ühte menetlusse.
 
-(3) Kui ühendatava ühingu aktsiad või osad on registreeritud Eesti väärtpaberite keskregistris, teavitab äriregistri pidaja ühinemisest viivitamata Eesti väärtpaberite keskregistri pidajat.
+(3) Kui ühendatava ühingu aktsiad või osad on registreeritud Eesti väärtpaberite registris või muus depositooriumis, teavitab äriregistri pidaja ühinemisest viivitamata Eesti väärtpaberite registri pidajat või muud depositooriumi.

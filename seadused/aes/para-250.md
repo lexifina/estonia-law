@@ -20,7 +20,7 @@
 
 - 7) aktsiaseltsi sidevahendite andmed (telefoni ja faksi numbrid, e-posti ja Interneti kodulehe aadress jms);
 
-- 7¹) Eesti väärtpaberite keskregistri pidaja teatis aktsiate registreerimise kohta;
+- 7¹) aktsiaraamatu pidaja teatis aktsiate registreerimise kohta;
 
 - 8) muud seaduses sätestatud dokumendid.
 

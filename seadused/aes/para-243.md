@@ -16,6 +16,8 @@
 
 - 6) kui aktsia eest tasutakse mitterahalise sissemaksega – mitterahalise sissemakse ese ja selle hindamise kord;
 
+- 6¹) aktsiaraamatu pidaja ärinimi, registrikood või muu registreerimisnumber ja aadress;
+
 - 7) juhatuse ja nõukogu liikmete, samuti audiitori andmed;
 
 - 8) prokuristi määramise korral tema andmed;
