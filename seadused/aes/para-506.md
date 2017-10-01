@@ -6,7 +6,7 @@
 
 (2¹) Käesoleva seadustiku §-des 187 ja 315 ning § 506 2. lõikes sätestatud isiklikku vastutust kohaldatakse ettevõtteregistrisse kantud ettevõtte juhile juhul, kui ta ei tõenda, et ta tehingu tegemise või toimingu tegemata jätmise ajal ei olnud ettevõtte juht.
 
-(2²) Käesoleva seadustiku §-des 363¹–363¹⁰ sätestatut kohaldatakse üksnes aktsiaseltsile, kelle aktsiad on registreeritud Eesti väärtpaberite keskregistris.
+(2²) Käesoleva seadustiku §-des 363¹–363¹⁰ sätestatut kohaldatakse üksnes aktsiaseltsile, kelle aktsiad on registreeritud Eesti väärtpaberite registris.
 
 (3) Kuni äriühingu äriregistrisse kandmiseni toimub osaühingu ja aktsiaseltsi juhtimine, mille kõik osad või aktsiad kuuluvad riigile, Vabariigi Valitsuse poolt kehtestatud erisusi arvestades.
 

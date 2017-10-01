@@ -6,4 +6,4 @@
 
 (2¹) Trahv määratakse tsiviilkohtumenetluse seadustikus sätestatud ulatuses, aga mitte vähem kui 200 eurot.
 
-(3) Käesolevat paragrahvi kohaldatakse ka käesoleva seadustiku § 15 lõikes 2 sätestatud nõuete rikkumise ja Eesti väärtpaberite keskregistri seaduse § 42 lõikes 7 nimetatud rikkumiste suhtes.
+(3) Käesolevat paragrahvi kohaldatakse ka käesoleva seadustiku § 15 2. lõikes sätestatud nõuete rikkumise ja väärtpaberite registri pidamise seaduse § 42 7. lõikes nimetatud rikkumiste suhtes.

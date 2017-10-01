@@ -20,7 +20,7 @@
 
 - 9) [Kehtetu]
 
-- 10) kui ümberkujundatava äriühingu aktsiad või osad on registreeritud Eesti väärtpaberite keskregistris või kui ühing kujundatakse ümber aktsiaseltsiks, siis Eesti väärtpaberite keskregistri pidaja kinnitus selle kohta, et ümberkujundatava ühingu juhatus või ühingut esindama õigustatud osanikud on teda teavitanud ümberkujundamisest;
+- 10) kui ümberkujundatava äriühingu aktsiad või osad on registreeritud Eesti väärtpaberite registris või muus depositooriumis või kui ühing kujundatakse ümber aktsiaseltsiks, siis Eesti väärtpaberite registri pidaja või muu depositooriumi kinnitus selle kohta, et ümberkujundatava ühingu juhatus või ühingut esindama õigustatud osanikud on teda teavitanud ümberkujundamisest;
 
 - 11) vahebilanss või nõusolekud selle koostamata jätmiseks.
 

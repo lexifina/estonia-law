@@ -18,4 +18,6 @@
 
 - 7) majandusaasta algus ja lõpp;
 
+- 7¹) aktsiaraamatu pidaja ärinimi, registrikood või muu registreerimisnumber ja aadress;
+
 - 8) muud seaduses sätestatud andmed.

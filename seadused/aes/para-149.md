@@ -8,4 +8,4 @@
 
 (4) Osa võõrandamise kohustustehing ja käsutustehing peavad olema notariaalselt tõestatud. Osa võõrandamise käsutustehingu tõestanud notar saadab lepingu tõestamisest alates kahe päeva jooksul äriregistri pidajale valdkonna eest vastutava ministri kehtestatud vormis teate osa võõrandamise kohta.
 
-(5) Käesoleva paragrahvi 4. lõikes sätestatut ei kohaldata Eesti väärtpaberite keskregistris registreeritud osade võõrandamisel.
+(5) Käesoleva paragrahvi 4. lõikes sätestatut ei kohaldata Eesti väärtpaberite registris registreeritud osade võõrandamisel.

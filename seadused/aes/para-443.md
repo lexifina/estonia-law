@@ -18,7 +18,7 @@
 
 - 8) [Kehtetu]
 
-- 9) kui jaguneva ühingu aktsiad või osad on registreeritud Eesti väärtpaberite keskregistris, siis Eesti väärtpaberite keskregistri pidaja kinnitus selle kohta, et jaguneva ühingu juhatus on teda teavitanud jagunemisest;
+- 9) kui jaguneva ühingu aktsiad või osad on registreeritud Eesti väärtpaberite registris või muus depositooriumis, siis Eesti väärtpaberite registri pidaja või muu depositooriumi kinnitus selle kohta, et jaguneva ühingu juhatus on teda teavitanud jagunemisest;
 
 - 10) vahebilanss või nõusolekud selle koostamata jätmiseks.
 
