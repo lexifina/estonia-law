@@ -10,7 +10,9 @@
 
 - 2) Euroopa Liidu kodanik töötas või tegutses füüsilisest isikust ettevõtjana Eestis ning tema surma põhjustas tööõnnetus või kutsehaigus.
 
-(4) Eestis alalise elamisõigusega perekonnaliikme vastsündinud lapsel, sõltumata tema kodakondsusest, on õigus alalisele elamisõigusele.
+(4) Perekonnaliikme alaealine laps, kes sünnib Eestis või asub Eestisse elama, saab alalise elamisõiguse, kui tema vanemal on alaline elamisõigus.
+
+(4¹) Perekonnaliikme alaealine laps saab alalise elamisõiguse, kui tema vanem registreerib oma alalise elamisõiguse.
 
 (5) Alalise elamisõigusega perekonnaliige on Eesti alaline elanik.
 

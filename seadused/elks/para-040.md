@@ -12,7 +12,9 @@
 
 - 4) elab Eestis tähtajalise elamisõiguse alusel ja on Eestis töötanud või tegutsenud füüsilisest isikust ettevõtjana vähemalt kolm aastat järjest ja on asunud tööle teise Euroopa Liidu liikmesriiki, kuid elab Eestis ja pöördub Eestisse tagasi vähemalt kord nädalas.
 
-(3) Eestis alalise elamisõigusega Euroopa Liidu kodaniku vastsündinud lapsel on õigus alalisele elamisõigusele.
+(3) Euroopa Liidu kodaniku alaealine laps, kes sünnib Eestis või asub Eestisse elama, saab alalise elamisõiguse, kui tema vanemal on alaline elamisõigus.
+
+(3¹) Euroopa Liidu kodaniku alaealine laps saab alalise elamisõiguse, kui tema vanem registreerib oma alalise elamisõiguse.
 
 (4) Alalise elamisõigusega Euroopa Liidu kodanik on Eesti alaline elanik.
 
