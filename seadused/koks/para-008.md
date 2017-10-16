@@ -2,7 +2,7 @@
 
 (1) Valla või linna põhimääruses sätestatakse:
 
-- 1) volikogu esimehe ja aseesimehe või aseesimeeste valimise kord, volikogu komisjonide moodustamise kord, õigused ja kohustused ning volikogu komisjonide esimeeste ja aseesimeeste valimise kord;
+- 1) volikogu esimehe ja aseesimehe või aseesimeeste valimise kord, volikogu komisjonide moodustamise kord, õigused ja kohustused;
 
 - 2) valitsuse moodustamise kord, vallavanema või linnapea valimise kord, valitsuse pädevus;
 
