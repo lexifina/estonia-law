@@ -1,6 +1,6 @@
-# § 48². Valitsuse liikmele esitatavad nõuded
+# § 48². Vallavanemale, linnapeale ja valitsuse liikmele esitatavad nõuded
 
-(1) Vallavanemaks või linnapeaks võib valida ja valitsuse liikmeks võib kinnitada täieliku teovõimega Eesti Vabariigi kodaniku, kes valdab eesti keelt seaduses või seaduse alusel sätestatud ulatuses.
+(1) Vallavanemaks või linnapeaks võib valida ja valitsuse liikmeks võib kinnitada täieliku teovõimega Eesti Vabariigi kodaniku, kes valdab eesti keelt keeleseaduses ja keeleseaduse alusel antud õigusaktis ametnikule esitatud nõuete ulatuses.
 
 (2) Vallavanemaks või linnapeaks ei või valida ja valitsuse liikmeks ei või kinnitada isikut, kellel on karistatus tahtlikult toimepandud kuriteo eest.
 
