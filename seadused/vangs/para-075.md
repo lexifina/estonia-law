@@ -2,6 +2,8 @@
 
 (1) Kinnipeetav vabastatakse viimasel karistuspäeval võimalikult vara, kuid mitte hiljem kui kell 12.00. Kui vabastamise päev langeb riiklikule pühale või puhkepäevale, vabastatakse kinnipeetav viimasel tööpäeval enne riiklikku püha või puhkepäeva.
 
+(1¹) Kinnipeetavale, kes kannab karistusseadustiku § 66 kohaselt karistust ositi või karistusseadustiku § 73 või 74 kohaselt osaliselt täitmisele pööratud kuni 30-päevast vangistust, ei kohaldata käesoleva paragrahvi lõike 1 teises lauses sätestatud vabastamist.
+
 (2) Kui ühel päeval kuulub vabastamisele mitu kinnipeetavat, peab vanglateenistus kindlustama vabastatavate lahkumise vanglast eraldi.
 
 (3) Vabastamisel tagastatakse kinnipeetavale vanglateenistuse hoiul olnud esemed ja dokumendid ning isiklikud riided. Kui isiklikud riided puuduvad või ei vasta aastaajale, antakse vabastatavale riided vanglateenistuse poolt tasuta.
