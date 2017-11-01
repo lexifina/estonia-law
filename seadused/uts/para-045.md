@@ -4,7 +4,7 @@
 
 (2) Liiniveol kasutatavad ühissõidukid peavad olema selleks projekteeritud ja ehitatud ning sobima vastavalt valla-, linna-, maakonna- või kaugliini teenindamiseks.
 
-(3) Tasulisel sõitjateveol, välja arvatud kuni üheksa istekohaga sõiduautoga ühenduse tegevusloa alusel teostataval tasulisel sõitjateveol, kasutatava sõiduki parempoolsel välisküljel peab olema nähtav vedaja nimi või kaubamärgiseaduse § 5 tähenduses õiguskaitset omav vedajale kuuluv või talle lepingu alusel kasutada antud kaubamärk. Liiniveol kasutataval ühissõidukil peab nähtaval kohal olema ka liini number ja nimetus.
+(3) Tasulisel sõitjateveol, välja arvatud kuni üheksa istekohaga sõiduautoga ühenduse tegevusloa alusel teostataval tasulisel sõitjateveol ja taksoveol, mille tellimine ja hinna arvestamine toimub infoühiskonna teenuse seaduse tähenduses infoühiskonna teenuse (edaspidi infoühiskonna teenus) vahendusel, kasutatava sõiduki parempoolsel välisküljel peab olema nähtav vedaja nimi või kaubamärgiseaduse § 5 tähenduses õiguskaitset omav vedajale kuuluv või talle lepingu alusel kasutada antud kaubamärk. Liiniveol kasutataval ühissõidukil peab nähtaval kohal olema ka liini number ja nimetus.
 
 (4) Nõuded vedaja nime ning liini nimetuse ja numbri tähistamisele sõidukil kehtestab valdkonna eest vastutav minister määrusega.
 

@@ -28,7 +28,7 @@
 
 - 13) tagab sõitjatele vajaliku teabe olemasolu, sealhulgas teabe väljumisaegade, liiklusintervallide ja infotelefonide numbrite kohta valla- või linnaliinide peatuskohtades;
 
-- 14) võib liiklusohutust ja -intensiivsust, parkimisvõimalusi ning sõitjate vajadusi arvestades määrata munitsipaalmaal taksopeatused, kus kliendi ootel võib seista ainult sõiduk, millele on antud sõidukikaart taksoveoks selles omavalitsusüksuses.
+- 14) võib liiklusohutust ja -intensiivsust, parkimisvõimalusi ning sõitjate vajadusi arvestades määrata munitsipaalmaal taksopeatused, kus kliendi ootel võib seista ainult sõiduk, millele on antud sõidukikaart taksoveoks ning mis vastab käesoleva seaduse § 64 lõigetes 2 ja 3 sätestatud nõuetele.
 
 (2) Vajaduse korral täidab omavalitsusorgan käesoleva paragrahvi lõikes 1 nimetatud ülesandeid koostöös teiste omavalitsusorganite, maavalitsuste ja omavalitsusüksuste liiduga.
 

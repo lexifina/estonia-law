@@ -14,6 +14,8 @@
 
 (7) Kuue kuu jooksul käesoleva seaduse jõustumisest arvates võib taksoveol sõidukijuhina töötada ka isik, kellele ei ole antud teenindajakaarti.
 
+[Lõige 7 kehtis kuni 31.03.2016.]
+
 (8) Isik, kellele on antud enne 2011. aasta 4. detsembrit kehtinud nõuete kohaselt rahvusvahelise sõitjateveo vedude eest vastutava isiku koolitustunnistus, ei pea veokorraldaja koolituskursust läbima, koolituskursuse kirjalikku lõpueksamit sooritama ega sellekohast koolitustunnistust omama. Sellisel juhul loetakse rahvusvahelise sõitjateveo vedude eest vastutava isiku koolitustunnistus bussiveol nõutavaks veokorraldaja koolitustunnistuseks.
 
 (9) Bussiveo korral ei pea veokorraldaja koolituskursust läbima ega lõpueksamit sooritama isik, kes tõendab, et ta on enne 2009. aasta 4. detsembrit eelneva kümne aasta jooksul pidevalt juhtinud vedaja veotegevust.
@@ -25,6 +27,8 @@
 (12) Riigisiseste liinivedude korral kohaldatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 181/2011 artikli 2 lõike 4 alusel erandit, mille kohaselt ei rakendata kuni 2021. aasta 28. veebruarini määruse (EÜ) nr 181/2011 sätteid, välja arvatud artikli 4 lõige 2, artikkel 9, artikli 10 lõige 1, artikli 16 lõike 1 punkt b ja lõige 2, artikli 17 lõiked 1 ja 2 ning artiklid 24–28.
 
 (13) Liinivedudele, mille oluline osa, sealhulgas vähemalt üks sõiduplaanijärgne peatus, on väljaspool Euroopa Liitu, kohaldatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 181/2011 artikli 2 lõike 5 alusel erandit, mille kohaselt ei rakendata kuni 2021. aasta 28. veebruarini määruse (EÜ) nr 181/2011 sätteid.
+
+(13¹) Käesoleva seaduse § 44 lõikes 5 nimetatud veokorraldaja ametialast pädevust tõendab ka enne 2017. aasta 1. novembrit välja antud kehtiv taksojuhi kutsetunnistus.
 
 (14) Hiljemalt 2017. aasta 31. detsembril asutavad omavalitsusüksused, kes ei ole seni ühegi piirkondliku ühistranspordikeskuse liikmed, käesoleva seaduse § 15 lõike 1 kohaselt piirkondlikud ühistranspordikeskused ühistranspordikeskuse asutajate ettenähtud tegevuspiirkonnas või esitavad avalduse mõne olemasoleva piirkondliku ühistranspordikeskuse liikmeks astumiseks.
 

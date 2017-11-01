@@ -4,7 +4,7 @@
 
 - 1) omama kehtivat vähemalt B-kategooria mootorsõiduki juhtimise õigust;
 
-- 2) olema läbinud autoveoseaduse § 27 lõike 1 punktis 3 nimetatud taksojuhi ametikoolituse kursuse;
+- 2) [Kehtetu]
 
 - 3) [Kehtetu]
 

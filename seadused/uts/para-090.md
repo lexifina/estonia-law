@@ -1,6 +1,6 @@
-# § 90. Taksotunnuste või neid matkivate tunnuste kasutamine sõidukikaardita sõidukil
+# § 90. Plafooni, taksomeetri ja hinnakirja või neid matkivate tunnuste kasutamine sõidukikaardita sõidukil
 
-(1) Taksotunnuste kasutamise eest sõidukikaardita sõidukil või nende paigaldamise eest sõidukikaardita sõidukile, samuti taksotunnuseid matkivate tunnuste kasutamise eest sõidukil või nende paigaldamise eest sõidukile –
+(1) Plafooni, taksomeetri ja hinnakirja kasutamise eest sõidukikaardita sõidukil või nende paigaldamise eest sõidukikaardita sõidukile, samuti plafooni, taksomeetrit ja hinnakirja matkivate tunnuste kasutamise eest sõidukil või nende paigaldamise eest sõidukile –
 
 karistatakse rahatrahviga kuni 150 trahviühikut.
 

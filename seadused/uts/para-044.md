@@ -18,7 +18,7 @@
 
 (4) Veokorraldaja koolituskursust ei pea läbima isik, kes on vähemalt viis aastat olnud vedaja juures riigisisese sõitjateveo korraldaja ja on sooritanud käesoleva paragrahvi lõikes 3 nimetatud veokorraldaja koolituskursuse kirjaliku lõpueksami.
 
-(5) Isikut, kes füüsilisest isikust ettevõtjana korraldab sõitjatevedu ühenduse tegevusloa alusel kuni üheksa istekohaga sõiduautoga ja on ühtlasi veokorraldaja, peetakse ametialaselt pädevaks ka juhul, kui ta ei vasta käesoleva paragrahvi lõikes 3 nimetatud nõudele, kuid on läbinud autoveoseaduse kohase autojuhi ametikoolituse, sooritanud sellekohase eksami ja omab taksojuhi kutsetunnistust.
+(5) Isikut, kes füüsilisest isikust ettevõtjana korraldab sõitjatevedu ühenduse tegevusloa alusel kuni üheksa istekohaga sõiduautoga ja on ühtlasi veokorraldaja, peetakse ametialaselt pädevaks ka juhul, kui ta ei vasta käesoleva paragrahvi lõikes 3 nimetatud nõudele, kuid on läbinud autoveoseaduse kohase autojuhi ametikoolituse, sooritanud sellekohase eksami ja omab autojuhi kutsetunnistust.
 
 (6) Isik, kes omab ülikooli või rakenduskõrgkooli diplomit, mille saamine eeldab teadmisi veokorraldaja koolituskursuse õppekavas nimetatud ainetes, ei pea veokorraldaja koolituskursust läbima ega koolituskursuse kirjalikku lõpueksamit sooritama osas, milles ülikooli või rakenduskõrgkooli diplomi saamisele eelnenud õppes läbitu kattub veokorraldaja koolituskursusel läbitavaga.
 
