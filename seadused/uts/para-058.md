@@ -8,11 +8,15 @@
 
 - 3) kui taotleja soovib, et talle antava loa kehtivusaega piirataks võrreldes käesolevas seaduses ettenähtuga, siis loa soovitud kehtivusaeg.
 
-(2) Sõidukikaarti saab taotleda mootorsõidukile, mis on kantud liiklusregistrisse ning vastab käesoleva seaduse § 64 lõike 10 alusel kehtestatud nõuetele. Tehnonõuetele vastavuse kontroll peab olema läbitud hiljemalt sõidukikaardi andmise ajaks. Sõidukikaardi taotleja esitab sõidukikaardi andjale lisaks käesoleva paragrahvi lõike 1 punktis 1 nimetatud dokumendile:
+(2) Sõidukikaarti saab taotleda mootorsõidukile, mis on kantud liiklusregistrisse ning mis vastab käesolevast seadusest tulenevatele nõuetele. Tehnonõuetele vastavuse kontroll peab olema läbitud hiljemalt sõidukikaardi andmise ajaks. Sõidukikaardi taotleja esitab sõidukikaardi andjale lisaks käesoleva paragrahvi lõike 1 punktis 1 või lõike 3 punktis 1 nimetatud dokumendile:
 
 - 1) sõiduki kasutuslepingu, kui taotleja ei ole sõiduki omanik või kasutaja sõiduki registreerimistunnistuse alusel;
 
-- 2) taksomeetri kohandamistunnistuse, mille võib esitada vahetult enne sõidukikaardi andmist.
+- 2) taksomeetri kohandamistunnistuse, kui sõidukiga soovitakse teostada taksovedu, mille tellimine ja hinna arvestamine toimub infoühiskonna teenuse vahenduseta;
+
+- 3) vedaja taksoveoloa numbri, kui sõidukikaarti taotleb teenindajakaardi omaja, kes ei ole ise vedaja.
+
+(2¹) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud taksomeetri kohandamistunnistuse võib esitada ka vahetult enne sõidukikaardi andmist.
 
 (3) Teenindajakaardi taotleja esitab teenindajakaardi andjale järgmised andmed ja dokumendid:
 
@@ -20,7 +24,7 @@
 
 - 2) juhiluba, kui see ei ole kantud Eesti liiklusregistrisse;
 
-- 3) autoveoseaduse § 27 lõike 1 punktis 3 nimetatud taksojuhi ametikoolituse kursuse läbimist tõendav tunnistus;
+- 3) [Kehtetu]
 
 - 4) [Kehtetu]
 

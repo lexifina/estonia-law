@@ -208,7 +208,7 @@ Käesoleva seaduse tähenduses:
 
 - 97) ühissõiduk on ühistranspordiseaduse kohaselt ühistransporditeenust osutav buss, troll, tramm või sõitjaid vedav ühistransporditeenuse osutamiseks ettenähtud sõiduauto;
 
-- 98) ühissõidukirada on ühistranspordiseaduse kohaselt liinivedu teostavale ühissõidukile, samuti sõitjat vedavale taksole ja sõitjat vedavale bussile liiklemiseks ettenähtud sõiduteeosa, mis on tähistatud asjakohaste liiklusmärkide või teekattemärgistega;
+- 98) ühissõidukirada on ühistranspordiseaduse kohaselt liinivedu teostavale ühissõidukile, samuti sõitjat vedavale ühistranspordiseaduse § 64 lõike 2 nõuetele vastavale taksole ja sõitjat vedavale bussile liiklemiseks ettenähtud sõiduteeosa, mis on tähistatud asjakohaste liiklusmärkide või teekattemärgistega;
 
 - 99) ülekäigukoht on sõidutee, jalgrattatee või trammitee ületamiseks jalakäijale ettenähtud, arusaadavalt rajatud ja asjakohaselt tähistatud teeosa, kus jalakäijal ei ole sõidukijuhi suhtes eesõigust, välja arvatud juhul, kui jalakäija ületab ülekäigukohal sõiduteed, millele sõidukijuht pöörab. Ülekäigukohal võib sõidutee ületada jalgrattaga või tasakaaluliikuriga sõites või robotliikuriga, kuid jalgratturil, tasakaaluliikuri juhil ega robotliikuril ei ole sõidukijuhi suhtes eesõigust, välja arvatud juhul, kui jalgrattur, tasakaaluliikuri juht või robotliikur ületab ülekäigukohal sõiduteed, millele sõidukijuht pöörab. Ülekäigukohal sõiduteed ületades ei tohi jalgrattur ega tasakaaluliikuri juht ohustada sõiduteed ületavat jalakäijat ja robotliikuriga ühtegi eelnimetatutest;
 

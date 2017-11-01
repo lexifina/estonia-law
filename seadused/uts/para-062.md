@@ -18,13 +18,15 @@
 
 (2) Sõidukikaardi kohta avalikustatakse majandustegevuse registris lisaks käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatule:
 
-- 1) taksoveoloa number;
+- 1) taksoveoloa, ja kui sõidukikaarti taotleb teenindajakaardi omaja, siis ka teenindajakaardi number;
 
 - 2) sõiduki mark ja mudel;
 
 - 3) sõiduki registreerimismärk;
 
 - 4) istekohtade arv;
+
+- 4¹) taksomeetri ja hinnakirja kasutamise kohustus;
 
 - 5) sõiduki omaniku või vastutava kasutaja nimi;
 
@@ -36,6 +38,6 @@
 
 - 9) sõidukikaardi kehtimise aeg.
 
-(3) Teenindajakaardile kantakse teenindaja foto ja käesoleva paragrahvi lõike 4 alusel kehtestatud vormil ettenähtud andmed. Samuti avalikustatakse need andmed teenindajakaardi kohta riiklikus ühistranspordiregistris.
+(3) Teenindajakaardi kohta avalikustatakse riiklikus ühistranspordiregistris käesoleva seaduse § 73 lõike 3 alusel kehtestatud õigusaktis sätestatud andmed.
 
 (4) Teenindajakaardi vormi kehtestab valdkonna eest vastutav minister määrusega.

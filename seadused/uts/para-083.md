@@ -12,7 +12,7 @@
 
 - 5) rahvusvahelisel juhuveol ühenduse tegevusloa tõestatud koopia, rahvusvaheliste juhuvedude kontrolldokument, milles on enne veo alustamist täidetud sõiduleht, ning juhuveo puhul, millele ei kohaldata Euroopa Parlamendi ja nõukogu määrust (EÜ) nr 1073/2009, sõitjate siht- ja transiidiriigi veoluba, kui nendes riikides on veoluba nõutav ja kui välislepinguga ei ole sätestatud teisiti;
 
-- 6) taksoveol teenindajakaart ja taksomeetri kohandamistunnistus;
+- 6) taksoveol teenindajakaart, kui see on nõutav, ja taksoveol, mille tellimine ja hinna arvestamine toimub infoühiskonna teenuse vahenduseta, taksomeetri kohandamistunnistus;
 
 - 7) kuni üheksa istekohaga sõiduautoga ühenduse tegevusloa alusel teostataval tasulisel sõitjateveol ühenduse tegevusloa tõestatud koopia, välja arvatud riigisisese veo puhul.
 

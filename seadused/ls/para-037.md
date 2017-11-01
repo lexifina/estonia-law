@@ -1,6 +1,6 @@
 # § 37. Juhi kohustused ühissõidukiraja kasutamisel ja ühissõidukile eesõiguse andmisel
 
-(1) Ühissõidukirajal võib sõita ühistranspordiseaduse kohast liinivedu teostava ühissõidukiga, sõitjat vedava taksoga ja sõitjat vedava bussiga.
+(1) Ühissõidukirajal võib sõita ühistranspordiseaduse kohast liinivedu teostava ühissõidukiga, sõitjat vedava ühistranspordiseaduse § 64 lõike 2 nõuetele vastava taksoga ja sõitjat vedava bussiga.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule võib ühissõidukirajal sõita eritalituse sõidukiga, kui täidetakse tööülesandeid, täiselektrilise veoajamiga elektrisõidukiga ning muu sõidukiga, kui seda lubab asjakohane liikluskorraldusvahend.
 

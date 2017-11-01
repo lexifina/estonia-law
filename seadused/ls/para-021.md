@@ -36,7 +36,7 @@
 
 - 16) kauba laadimiseks aeglustus- ja kiirendusrajal ning kohas, kus ainult vasak- või tagasipööret võimaldava sõiduraja kõrval on üks sõidurada.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 8 nimetatud D-kategooria ühissõiduki peatuskohas võivad peatuda D-kategooria ühissõidukid, taksopeatuses võivad peatuda ning parkida taksod.
+(3) Käesoleva paragrahvi lõike 2 punktis 8 nimetatud D-kategooria ühissõiduki peatuskohas võivad peatuda D-kategooria ühissõidukid ning taksopeatuses võivad peatuda ja parkida ühistranspordiseaduse § 64 lõigete 2 ja 3 nõuetele vastavad taksod.
 
 (4) Parkida ei tohi:
 
