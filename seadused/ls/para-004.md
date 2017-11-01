@@ -4,7 +4,9 @@
 
 - 1) ohutu liiklemise harjumused ja kes tajuvad liikluskeskkonda ning hoiduvad käitumast teisi liiklejaid ohustavalt ja liiklust takistavalt;
 
-- 2) teadmised ja oskused, mis toetavad nende endi ja teiste liiklejate toimetulekut ja ohutust mitmesugustes liiklusolukordades nii jalakäija, sõitja kui ka juhina.
+- 2) teadmised ja oskused, mis toetavad nende endi ja teiste liiklejate toimetulekut ja ohutust mitmesugustes liiklusolukordades nii jalakäija, sõitja kui ka juhina;
+
+- 3) tauniv hoiak lubatud alkoholi piirmäära ületanuna või joobeseisundis juhtimise, samuti sellises seisundis oleva mootorsõidukijuhi juhitavas sõidukis sõitmise suhtes.
 
 (2) Laste liikluskasvatust viivad läbi ja neid valmistavad ohutuks liiklemiseks ette:
 
