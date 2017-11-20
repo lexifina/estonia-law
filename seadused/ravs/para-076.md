@@ -22,6 +22,8 @@
 
 - 5) Euroopa Komisjon on teinud vastava otsuse.
 
+(6¹) Ravimiamet võib müügiloa kehtetuks tunnistada, kui ravim ei ole Eestis kolme järjestikuse aasta jooksul müügiloa hoidjalt kättesaadav, välja arvatud, kui rahvatervise huvides on vajalik müügiluba kehtima jätta.
+
 (7) Enne Ravimiameti algatusel müügiloa muutmist, müügiloa kehtivuse peatamist või müügiloa kehtetuks tunnistamist teavitab Ravimiamet müügiloa hoidjat asjakohase menetluse alustamisest ning annab müügiloa hoidjale mõistliku tähtaja arvamuse ja vastuväidete esitamiseks, määrates vajaduse korral ka nende esitamise vormi.
 
 (8) Kui ravimi müügiloa peatamise põhjustanud asjaolud on määratud tähtaja jooksul kõrvaldatud, lõpetatakse müügiloa kehtivuse peatamine Ravimiameti peadirektori otsusega, vastasel korral tunnistatakse ravimi müügiluba kehtetuks.
