@@ -24,6 +24,8 @@
 
 (4⁴) Inspektsioon peab võimaldama kontrollida finantsasutuse või tema tütarettevõtjaga seotud teavet vastava taotluse esitanud teise lepinguriigi finantsjärelevalve asutusel või tema määratud vandeaudiitoril või eksperdil, sealhulgas võimaldama eelnimetatud taotluse esitanud finantsjärelevalve asutuse esindajatel viibida teabe kontrollimise juures.
 
+(4⁵) Inspektsioon annab teada või selgitab teise lepinguriigi pädevale asutusele tema taotluse alusel, kuidas Inspektsioon on järelevalve käigus arvesse võtnud eelnimetatud liikmesriigi pädeva asutuse esitatud teavet ja tuvastatud asjaolusid.
+
 (5) Inspektsioon teavitab teise lepinguriigi finantsjärelevalve asutust, kui tal on põhjendatud kahtlus, et tema järelevalve alla mittekuuluv isik on teise lepinguriigi territooriumil rikkunud käesolevas seaduse § 2 lõikes 1 nimetatud õigusakti.
 
 (6) Inspektsioon algatab järelevalvemenetluse teise lepinguriigi finantsjärelevalve asutuselt niisuguse teabe saamisel, mis viitab, et finantsjärelevalve subjekt on rikkunud käesoleva seaduse § 2 lõikes 1 nimetatud õigusakti. Inspektsioon teavitab teabe esitanud teise lepinguriigi finantsjärelevalve asutust järelevalvemenetluse tulemusest ning võimaluse korral ka olulistest vahetulemustest.

@@ -26,7 +26,7 @@
 
 - 12) raamatupidamise sise-eeskiri ja käesoleva seaduse §-s 82 nimetatud sise-eeskirjad või nende projektid;
 
-- 13) rahapesu ja terrorismi rahastamise tõkestamise seaduse § 29 lõikes 1 sätestatud protseduurireeglid ning nende täitmise kontrollimise sisekontrollieeskirja;
+- 13) rahapesu ja terrorismi rahastamise tõkestamise seaduse § 14 lõikes 1 sätestatud protseduurireeglid ning nende täitmise kontrollimise sisekontrollieeskirja;
 
 - 14) dokument, millega taotleja võtab kohustuse tasuda Tagatisfondi seaduses ettenähtud ühekordne osamakse;
 
