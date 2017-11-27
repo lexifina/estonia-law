@@ -14,7 +14,7 @@
 
 (1²) Inspektsioon esitab vastava taotluse või aruandlusvormi alusel Euroopa Pangandusjärelevalve Asutusele viivitamata teabe, mis on vajalik selle Euroopa järelevalveasutuse ülesannete täitmiseks määruse (EL) nr 1093/2010 artikli 35 kohaselt.
 
-(1³) Inspektsioon esitab vastava taotluse või aruandlusvormi alusel Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutusele viivitamata teabe, mis on vajalik selle Euroopa järelevalveasutuse ülesannete täitmiseks määruse (EL) nr 1095/2010 artikli 35 kohaselt.
+(1³) Inspektsioon esitab vastava taotluse või aruandlusvormi alusel Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutusele viivitamata teabe, mis on vajalik selle Euroopa järelevalveasutuse ülesannete täitmiseks määruse (EL) nr 1094/2010 artikli 35 kohaselt.
 
 (1⁴) Vajaduse korral esitab Inspektsioon Euroopa Järelevalveasutuste Ühiskomiteele viivitamata teabe, mis on vajalik selle Euroopa järelevalveasutuse ülesannete täitmiseks.
 
@@ -30,7 +30,7 @@
 
 (2¹) Kui Inspektsiooni taotlust teabe saamiseks, järelevalvemenetluse algatamiseks või muu sellise toimingu tegemiseks, samuti Inspektsiooni töötajate kohalolekuks teise lepinguriigi finantsjärelevalve asutuse korraldatavas menetluses ei täideta mõistliku aja jooksul või taotlus lükatakse tagasi, võib Inspektsioon teavitada sellisest tagasilükkamisest või täitmata jätmisest mõistliku aja jooksul asjaomast Euroopa järelevalveasutust.
 
-(3) Inspektsioonil on õigus kasutada käesoleva seaduse ja muude õigusaktidega talle antud õigusi ja volitusi, et täita Euroopa järelevalveasutuse, lepinguriigi ja muu välisriigi finantsjärelevalve asutuse taotlus teabe saamiseks, õiguse kitsendamiseks või muu akti või toimingu tegemiseks.
+(3) Inspektsioonil on õigus kasutada käesoleva seaduse ja muude õigusaktidega või nende alusel talle antud õigusi, volitusi ja teavet, et täita Euroopa järelevalveasutuse, lepinguriigi ning muu välisriigi finantsjärelevalve asutuse taotlus teabe saamiseks, õiguse kitsendamiseks või muu akti või toimingu tegemiseks. Kui edastatav teave seondub rahapesu ja terrorismi rahastamise või selliste tegevuste tõkestamisega ning pärineb teise lepinguriigi pädevalt asutuselt, tohib seda edastada üksnes selle asutuse loal või sellise loa andmisel seatud piirides.
 
 (3¹) Inspektsioon täidab käesoleva paragrahvi lõikes 3 sätestatud muu välisriigi finantsjärelevalve asutuse taotluse, kui:
 

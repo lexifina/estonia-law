@@ -24,6 +24,8 @@
 
 - 4) asjakohastest kolmandatest riikidest, kus kehtivad rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatuga võrdväärsed nõuded, ja riikidest, kus selle riigi õigusaktid ei võimalda eelnimetatud seaduses sätestatuga võrdväärsete meetmete rakendamist;
 
+- 4¹) rahapesu ja terrorismi rahastamise tõkestamise seaduse alusel menetletud väärteoasjas tehtud jõustunud lahendist või haldusaktist ning sunniraha määramisest, samuti nimetatud otsuste suhtes esitatud vaietest või kaebustest;
+
 - 5) kõigist oma otsustest finantsasutuste tegevusloa andmise ja kehtetuks tunnistamise, sealhulgas kehtetuks tunnistamise põhjenduste kohta.
 
 (4) Inspektsioon teavitab Euroopa Komisjoni:
@@ -53,3 +55,5 @@
 (7) Euroopa Komisjoni nõudmisel peatab Inspektsioon kuni kolmeks kuuks otsuse tegemise finantsasutuse tegevusloa taotluse või finantsasutuses olulise osaluse omandamise menetluses vastavalt käesoleva paragrahvi lõikes 5 sätestatule juhul, kui ilmneb käesoleva paragrahvi lõike 3 punktis 3 nimetatud asjaolu.
 
 (8) Inspektsioon teavitab Euroopa Komisjoni ja asjaomast Euroopa järelevalveasutust ning teise lepinguriigi finantsjärelevalve asutust kõikidest kokkulepetest, mis on sõlmitud järelevalveülesannete üleandmiseks, sealhulgas sellise üleandmise täpsetest tingimustest.
+
+(9) Inspektsioon teeb koostööd Euroopa Komisjoniga kaaskindlustuse tegevuse üle järelevalve teostamisel. Koostöö hõlmab selliste juhtude ülevaatamist, kui juhtiv kindlustusandja ei täida juhtiva kindlustusandja ülesandeid täielikult või kui mitme kindlustusandja osalemine ei ole teatud kindlustusriskide kindlustamisel asjakohane.
