@@ -18,6 +18,16 @@
 
 (6) Inspektsioon lepib teiste finantsjärelevalve asutustega kokku kindlustusgrupi kolleegiumi moodustamise ja toimimise koostöökorra vastavalt komisjoni delegeeritud määruse (EL) nr 2015/35 artiklile 355.
 
+(6¹) Koostöökord peab sisaldama:
+
+- 1) kindlustustegevuse seaduse § 241 lõikes 2 ja § 243 lõikes 4 nimetatud ühisotsustele jõudmise ning §-s 244 sätestatud kindlustusgrupi lisakapitalinõude määramise protsessi kirjeldust;
+
+- 2) kindlustusgrupi kolleegiumis koostöökorra üle konsulteerimise protsessi kirjeldust;
+
+- 3) asjasse puutuvate finantsjärelevalve asutuste vahelise konsulteerimise protsessi kirjeldust, kui kindlustusgrupi järelevalve teostaja on esitanud kindlustustegevuse seaduse § 242 lõike 1 punktis 2 sätestatud teavituse.
+
+(6²) Lisaks käesoleva paragrahvi lõikes 6¹ sätestatule võib koostöökord sisaldada kirjeldusi selle kohta, kuidas toimub asjasse puutuvate finantsjärelevalve asutuste vaheline konsulteerimine või kokkuleppele jõudmine käesoleva seaduse § 47⁷ lõigetes 5–7 ning kindlustustegevuse seaduse § 88 lõikes 4, § 89 lõikes 2, § 90 lõikes 5, § 92 lõikes 5, § 239 lõikes 7, § 240 lõigetes 1 ja 1¹, § 242 lõigetes 2 ja 3, § 245 lõigetes 2–4, § 246 lõigetes 2 ja 4, § 247 lõikes 4 ning § 248 lõigetes 2 ja 9 sätestatu rakendamiseks ning koostöö teiste finantsjärelevalve asutustega.
+
 (7) Kindlustusgrupi kolleegiumi toimimise tõhustamiseks võib teatud ülesandeid täita kolleegium vähendatud koosseisuga.
 
 (8) Kui käesoleva paragrahvi lõikes 6 nimetatud koostöökorra kohta esinevad finantsjärelevalve asutuste vahel eriarvamused, võib Inspektsioon pöörduda Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutuse poole vastavalt Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1094/2010 artiklile 19.
