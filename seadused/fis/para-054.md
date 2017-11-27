@@ -18,7 +18,7 @@
 
 - 4) kohtule ja finantsjärelevalve subjekti likvideerijale, ajutisele haldurile või pankrotihaldurile finantsjärelevalve subjekti likvideerimis- või pankrotimenetluses, samuti krediidiasutuse moratooriumihaldurile või kindlustusseltsi erirežiimihaldurile nende ülesannete täitmiseks vajalikus ulatuses;
 
-- 5) Tagatisfondile tema ülesannete täitmiseks vajalikus ulatuses;
+- 5) Tagatisfondile või teise lepinguriigi asjaomasele asutusele või Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 113 lõikes 7 osutatud krediidiasutuste ja investeerimisühingute lepingulisele või omaalgatuslikule kaitseskeemile nende ülesannete täitmiseks vajalikus ulatuses;
 
 - 6) finantsjärelevalve subjekti audiitorile tema tegevuseks vajalikus ulatuses;
 

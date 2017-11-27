@@ -58,7 +58,7 @@
 
 - 2) krediidiasutusega samasse konsolideerimisgruppi kuuluvale finantseerimisasutusele või teisele krediidiasutusele, kes vajab andmeid kliendi maksekohustuste täitmise ajaloo kohta krediidiriski kapitalinõuete arvutamiseks ja vastutustundliku laenamise põhimõtte rakendamiseks;
 
-- 3) krediidiasutusega samasse konsolideerimisgruppi kuuluvale ettevõtjale, kes vajab pangasaladuseks olevaid andmeid rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud hoolsusmeetmete kohaldamiseks.
+- 3) krediidiasutusega samasse konsolideerimisgruppi kuuluvale ettevõtjale, kes vajab pangasaladuseks olevaid andmeid rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud hoolsusmeetmete kohaldamiseks, ning teisele isikule rahapesu ja terrorismi rahastamise tõkestamise seaduse § 51 rakendamiseks vajalikus ulatuses.
 
 (5²) Käesoleva paragrahvi lõike 5¹ punktis 2 nimetatud isikutele on lubatud edastada kliendi kohustuse rikkumisega seotud andmeid, kui rikkumise lõppemisest ei ole möödunud rohkem kui seitse aastat, ja kliendi kohustuse rikkumisega seotud isikuandmeid, kui rikkumise lõppemisest ei ole möödunud rohkem kui viis aastat.
 

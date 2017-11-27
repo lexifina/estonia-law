@@ -20,7 +20,7 @@
 
 - 7) vandeaudiitorite võrgustikku kuulumisel sisemise kvaliteedikontrolli läbiviijaile;
 
-- 8) rahapesu ja terrorismi rahastamise tõkestamise seaduse § 34 lõike 3 punkti 2 alusel;
+- 8) rahapesu ja terrorismi rahastamise tõkestamise seaduse § 51 lõike 2 punkti 4 alusel;
 
 - 9) muudele isikutele kliendi kirjalikul loal.
 
