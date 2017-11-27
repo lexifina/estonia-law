@@ -1,0 +1,9 @@
+# § 89. Ärisuhte seire kohustuse rikkumine
+
+(1) Kohustatud isiku, tema juhatuse liikme või tema töötaja poolt käesolevas seaduses sätestatud ärisuhte seire kohustuse rikkumise eest –
+
+karistatakse rahatrahviga kuni 300 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 400 000 eurot.

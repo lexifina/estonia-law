@@ -1,0 +1,15 @@
+# § 76. Tegeliku kasusaaja andmete hoidmise kohustus
+
+(1) Eraõiguslik juriidiline isik kogub ja hoiab andmeid oma tegeliku kasusaaja kohta, sealhulgas teavet tema omandiõiguse või kontrolli tegemise viiside kohta. Tegeliku kasusaaja andmeid hoiab eraõigusliku juriidilise isiku juhatus äriregistri juures.
+
+(2) Eraõigusliku juriidilise isiku osanikud, aktsionärid või liikmed peavad käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmise võimaldamiseks andma juriidilise isiku juhatusele kogu neile teadaoleva teabe tegeliku kasusaaja kohta, sealhulgas teabe tema omandiõiguse või kontrolli tegemise viiside kohta.
+
+(3) Käesoleva paragrahvi lõikes 1 nimetatud kohustust ei kohaldata:
+
+- 1) korteriühistuseaduses sätestatud korteriühistule;
+
+- 2) hooneühistuseaduses sätestatud hooneühistule;
+
+- 3) reguleeritud turul noteeritud äriühingule;
+
+- 4) sihtasutuste seaduses sätestatud sihtasutusele, kelle majandustegevuse eesmärk on põhikirjas määratud soodustatud isikute või isikute ringi huvides vara hoidmine või kogumine ja kellel puudub muu majandustegevus.
