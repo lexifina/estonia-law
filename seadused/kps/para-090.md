@@ -7,3 +7,5 @@
 (3) Enne käesoleva seaduse jõustumist antud ja käesoleva seadusega kooskõlas olevad kalalaevatunnistused, rannakaluri kutsetunnistused, eripüügiload, elektripüügivahendi tõendid, kalapüügiload ja kalastuskaardid kehtivad nendes märgitud kehtivusaja lõpuni ning harrastuspüügiõigus kuni tähtaja lõpuni.
 
 (4) Käesoleva seaduse jõustumisel käesoleva paragrahvi lõikes 3 nimetatud pooleliolevate haldusaktide taotlemise menetlused viiakse lõpuni käesolevas seaduses sätestatu kohaselt.
+
+(5) Alates 2017. aasta 1. detsembrist lahendab Veterinaar- ja Toiduamet kalapüügiloa ja kalalaevatunnistuse saamise taotluse, mis on esitatud enne 2017. aasta 1. detsembrit.

@@ -8,4 +8,4 @@
 
 (4) Enampakkumise toimumise korra kehtestab Vabariigi Valitsus määrusega.
 
-(5) Isik, kelle süü tõttu enampakkumine on nurjunud, ei või osaleda sama aasta sama liiki püügivõimaluse enampakkumisel.
+(5) Enampakkumisel võib osaleda isik, kes on esitanud kalapüügiloa taotluse enampakkumisel müüdava püügivõimaluse kasutamiseks ja kellele võib anda asjakohase kalapüügiloa. Isik, kelle süü tõttu enampakkumine on nurjunud, ei või osaleda sama aasta sama liiki püügivõimaluse enampakkumisel.

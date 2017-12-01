@@ -2,7 +2,7 @@
 
 (1) Eripüügiks annab õiguse eripüügiluba selles määratud tingimustel ja vahendiga.
 
-(2) Keskkonnauuringute eesmärgil teostataval eripüügil võib kasutada elektripüügivahendit, mis on kantud keskkonnaregistrisse ning mille kasutamiseks on antud tõend.
+(2) Keskkonnauuringute eesmärgil teostataval eripüügil võib kasutada elektripüügivahendit, mis on kantud teadus- ja harrastuskalapüügi andmekogusse ning mille kasutamiseks on antud tõend.
 
 (3) Eripüügiloa ja elektripüügivahendi kasutamise tõendi annab Keskkonnaministeerium.
 
