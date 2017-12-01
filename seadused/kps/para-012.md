@@ -1,6 +1,6 @@
 # § 12. Kohustus kalapüügiõigust tõendada
 
-(1) Kalapüüki teostaval isikul peab eripüügil, kutselisel ja harrastuskalapüügil alati kaasas olema kalapüügiõigust tõendav dokument ning ta on kohustatud riiklikku järelevalvet teostava isiku nõudmisel selle esitama.
+(1) Kalapüügiga tegeleval isikul peab eripüügil ja harrastuskalapüügil kaasas olema kalapüügiõigust tõendav dokument. Kaluri kalapüügiloa alusel kalapüügiga tegeleval isikul peab kalapüügil kaasas olema isikut tõendav dokument. Kalapüügiga tegelev isik on riiklikku järelevalvet teostava isiku nõudmisel kohustatud esitama käesolevas lõikes nimetatud dokumendi.
 
 (2) Kui harrastuskalapüügiõigus on soetatud harrastuskalapüügiõiguse, sealhulgas kalastuskaardi eest tasumisega, tõendab püügiõigust isikut tõendav dokument.
 
@@ -10,4 +10,4 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud volikirjale esitatavad nõuded ja volikirjast teavitamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Kalalaeva kalapüügiloa alusel toimuval kalapüügil tunnistatakse loa koopiat kalapüügiõigust tõendava dokumendina seitsme päeva jooksul loa andmisest arvates. Eelmises lauses nimetatud ajaline piirang ei kehti kalapüügil väljaspool Eesti Vabariigi jurisdiktsiooni oleval veealal.
+(6) Kui EL, kalapüüki reguleeriv riik või rahvusvaheline organisatsioon nõuab, et kalapüügiga tegeleval isikul peab kutselisel kalapüügil kaasas olema kalapüügiõigust tõendav dokument, mille on andnud Eesti Vabariik, peab sellel isikul kaasas olema kalapüügiloa paberärakiri.

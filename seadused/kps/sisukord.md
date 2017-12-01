@@ -12,13 +12,15 @@
 
 - 3. jagu Harrastuskalapüügiõigus
 
+- 3¹. jagu Teadus- ja harrastuskalapüügi andmekogu
+
 - 4. jagu Kutselise kalapüügi õigus
 
   - 1. jaotis Üldsätted
 
   - 2. jaotis Püügivõimalused
 
-  - 3. jaotis Piiratud püügivõimaluste jaotamine, ajalooline püügiõigus ja püügivõimaluste ostmine enampakkumisel
+  - 3. jaotis Püügivõimaluste jaotamine, ajalooline püügiõigus ja püügivõimaluste ostmine enampakkumisel
 
   - 4. jaotis Püügivõimaluse vabanemine, vähendamine, suurendamine, kasutada andmine ja saamine ning ajaloolise püügiõiguse võõrandamine ja ajaloolisest püügiõigusest loobumine
 

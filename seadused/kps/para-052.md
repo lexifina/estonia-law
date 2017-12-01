@@ -4,6 +4,6 @@
 
 (2) Kui kehtestatud püügivõimalust on varem kasutatud muul viisil ja kõiki kalapüügilubade taotlusi ei ole võimalik rahuldada, rakendatakse püügivõimaluste jaotamisel käesoleva seaduse § 51 lõikes 1 sätestatut, arvestades ajaloolise püügivõimaluse jaotamisel eelnevalt omandatud püügiõigust, mis arvutatakse ümber uuel viisil kehtestatud püügivõimaluseks.
 
-(3) Kui esmakordselt kehtestatud püügivõimalusi on varem kasutatud muul viisil ja püügivõimalused ei võimalda kalapüügilubade taotluste rahuldamist täies ulatuses, kuid püügivõimalusi varem kasutanud isikud püügivõimalusi ei taotle, kohaldatakse käesoleva seaduse § 53 lõikes 1 sätestatut.
+(3) Kui kehtestatud püügivõimalusi on varem kasutatud muul viisil ja püügivõimalused ei võimalda kalapüügilubade taotluste rahuldamist täies ulatuses, kuid püügivõimalusi varem kasutanud isikud püügivõimalusi ei taotle, kohaldatakse käesoleva seaduse § 53 lõikes 1 sätestatut.
 
 (4) Kui Vabariigi Valitsus ei ole kalavaru säilimise eesmärgil kolmel aastal järjest kehtestanud püügivõimalusi käesoleva seaduse § 45 või 46 alusel või neid ei ole kehtestatud ELi määrusega, siis nende püügivõimaluste taaskehtestamise korral jagatakse järgmise seitsme aasta jooksul püügivõimalused käesoleva seaduse § 51 lõike 1 alusel, lugedes õiguspäraselt omandatuks need püügivõimalused, mis olid nende kasutamise viimasel aastal loale märgitud ja mille eest on makstud kalapüügiõiguse tasu, või loa alusel välja võetud püügivõimalused, mille eest kalapüügiõiguse tasu maksmine ei olnud nõutav.

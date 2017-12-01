@@ -2,6 +2,6 @@
 
 (1) Ettevõtja võib talle taotluses nimetatud aastaks määratud püügivõimaluse, mille eest ta on tasunud kalapüügiõiguse tasu, anda jooksval aastal kasutamiseks teise riigi ettevõtjale või saada püügivõimaluse jooksval aastal kasutamiseks teise riigi ettevõtjalt Maaeluministeeriumi nõusolekul.
 
-(2) Püügivõimaluse kasutamiseks vajaliku kalapüügiloa annab Eesti ettevõtjale Maaeluministeerium, arvestades ELi või asjaomasel veealal kalapüüki reguleeriva rahvusvahelise organisatsiooni kehtestatud nõudeid.
+(2) Püügivõimaluse kasutamiseks vajaliku kalapüügiloa annab Eesti ettevõtjale Veterinaar- ja Toiduamet, arvestades ELi või asjaomasel veealal kalapüüki reguleeriva rahvusvahelise organisatsiooni kehtestatud nõudeid.
 
 (3) Käesoleva paragrahvi alusel püügivõimaluse kasutada andmine või saamine ei mõjuta ettevõtja ajaloolist püügiõigust ning võib toimuda ulatuses, mida ettevõtjal on õigus püügivõimaluse kasutada andmise ajal loa kohaselt välja võtta.

@@ -4,14 +4,14 @@
 
 (2) Erandina käesoleva paragrahvi lõikes 1 sätestatust annab kaluri kalapüügiluba õiguse püüda kala nakkevõrgu ja põhjanoodaga Eesti Vabariigi territoriaal- ja sisemeres, sõltumata mere sügavusest.
 
-(3) Kaluri kalapüügiluba antakse äriregistris registreeritud ettevõtjale või füüsilisest isikust ettevõtjale, kelle ettevõte on registreeritud äriregistris.
+(3) Kaluri kalapüügiluba antakse äriregistris registreeritud ettevõtjale.
 
 (4) Kalapüügiloale võib kanda ainult sellise kaluri nime, kellel on vähemalt rannakaluri neljanda taseme kutsekvalifikatsioon kutseseaduse tähenduses. Kalapüügiloale võib kanda ka välisriigi kutsekvalifikatsiooni omandanud isiku, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Maaeluministeerium.
 
-(5) Kui ettevõtja ei ole ise kalur, märgitakse kalapüügiloale ettevõtja kirjaliku taotluse alusel kalapüüki vahetult teostava kaluri nimi.
+(5) Ettevõtja kirjaliku taotluse alusel kantakse kalapüügiloale kalapüügiga vahetult tegeleva kaluri nimi ja isikukood.
 
 (6) Ettevõtja võib asendada temale antud kaluri kalapüügiloas nimetatud kaluri teisega, esitades kalapüügiloa andjale kirjaliku taotluse loa tingimuste muutmiseks. Muudetud tingimustega kalapüügiluba antakse ettevõtjale viie tööpäeva jooksul taotluse saamisest arvates.
 
 (7) Kaluri poolt kalapüügile kaasavõetavate isikute arv ei ole piiratud.
 
-(8) Kaluri kalapüügiloa annab ministeerium või valdkonna eest vastutava ministri määratud valitsusasutus.
+(8) Kaluri kalapüügiloa annab Veterinaar- ja Toiduamet.

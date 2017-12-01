@@ -1,6 +1,6 @@
 # § 33. Kalalaev
 
-(1) Kutseliseks kalapüügiks merel võib kasutada üksnes kalalaevade riiklikku registrisse kantud kalalaeva, millel on kehtiv kalalaevatunnistus.
+(1) Kutseliseks kalapüügiks merel võib kasutada üksnes kutselise kalapüügi registrisse kantud kalalaeva, millel on kehtiv kalalaevatunnistus.
 
 (2) Kalalaev käesoleva seaduse tähenduses on laev, mis on kohandatud kala- või muu vee-elusvaru kaubanduslikuks kasutamiseks.
 

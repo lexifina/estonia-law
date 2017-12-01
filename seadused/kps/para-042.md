@@ -6,7 +6,7 @@
 
 (3) Laeva püügikoormus on käesoleva seaduse tähenduses laeva kogumahutavuse või peamasina võimsuse ja püügipäeva korrutis.
 
-(4) Laeva püügivõimsus on käesoleva seaduse tähenduses laeva kogumahutavus ja peamasina võimsus.
+(4) [Kehtetu]
 
 (5) Kutselise kalapüügi loa taotlus esitatakse järgmiseks aastaks jooksval aastal ajavahemikus 1. septembrist 1. detsembrini. Valdkonna eest vastutav minister võib mõjuvatel põhjustel taotluste esitamise tähtaega pikendada.
 

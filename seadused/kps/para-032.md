@@ -1,5 +1,5 @@
-# § 32. Kutselise kalapüügi õigust tõendavad dokumendid
+# § 32. Kutselise kalapüügi luba
 
-(1) Kutselise kalapüügi õiguse annab kalapüügiluba, mis võib olla kalalaeva kalapüügiluba või kaluri kalapüügiluba.
+(1) Kutselise kalapüügi õiguse annab kalapüügiluba, mis võib olla kalalaeva kalapüügiluba või kaluri kalapüügiluba. Kalalaeva kalapüügiluba ja kaluri kalapüügiluba antakse elektroonilises vormis.
 
 (2) Kui ELi õigusakti kohaselt on kalapüügiloa omamine kohustuslik, kohaldatakse kutselise kalapüügi loa andmisel komisjoni rakendusmäärust (EL) nr 404/2011, millega kehtestatakse nõukogu määruse (EÜ) nr 1224/2009 (millega luuakse ühenduse kontrollisüsteem ühise kalanduspoliitika eeskirjade järgimise tagamiseks) üksikasjalikud rakenduseeskirjad (ELT L 112, 30.04.2011, lk 1–153). Kalapüügiks tingimustel, mis on nimetatud nõukogu määruse (EÜ) nr 1006/2008, mis käsitleb ühenduse kalalaevadele loa andmist püügitegevuseks ühenduse vetest väljaspool ning kolmandate riikide laevade juurdepääsu ühenduse vetele ning millega muudetakse määrusi (EMÜ) nr 2847/93 ja (EÜ) nr 1627/94 ning tunnistatakse kehtetuks määrus (EÜ) nr 3317/94 (ELT L 286, 29.10.2008, lk 33–44), artiklis 1, kohaldatakse kutselise kalapüügi loa andmisel nõukogu määruses (EÜ) nr 1006/2008 sätestatut.

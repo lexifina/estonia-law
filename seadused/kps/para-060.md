@@ -1,6 +1,6 @@
 # § 60. Ajaloolise püügiõiguse võõrandamine ja ajaloolisest püügiõigusest loobumine
 
-(1) Ajaloolist püügiõigust on lubatud võõrandada isikule, kellele tohib anda kalapüügiluba. Väikesaare püsielaniku ajaloolist püügiõigust saab võõrandada ainult sama väikesaare püsielanikule, kelle elukoha andmed on kantud rahvastikuregistrisse väikesaarel asuva asustusüksuse täpsusega, vähemalt üks aasta enne ajaloolise püügiõiguse võõrandamise tehingu tegemist.
+(1) Ajaloolist püügiõigust on lubatud võõrandada isikule, kellele tohib anda kalapüügiluba. Väikesaare püsielaniku ajaloolist püügiõigust võib võõrandada ainult sama väikesaare püsielanikule, kes on olnud selle saare püsielanik vähemalt ühe aasta enne ajaloolise püügiõiguse võõrandamise tehingu tegemist, või äriühingule, kelle kõik osanikud, aktsionärid või liikmed on olnud sama väikesaare püsielanikud vähemalt ühe aasta enne ajaloolise püügiõiguse võõrandamise tehingu tegemist.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud võõrandamise tehing peab olema notariaalselt tõestatud. Tehingudokumendis peab olema kirjas võõrandatava püügiõiguse ulatus, selle alus ning püügiõiguse ülemineku aeg. Püügiõiguse üleminek jõustub võõrandamistehingu ärakirja kalapüügiloa andjale üleandmise päeval, kui tehingus ei ole sätestatud hilisemat tähtpäeva.
 
