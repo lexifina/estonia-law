@@ -4,4 +4,4 @@
 
 (2) Kohus võib lükata kaebuse arutamise menetlusosalise taotlusel või oma algatusel edasi Riigikohtu menetluses oleva põhiseaduslikkuse järelevalve asja lahendamise ajaks kuni Riigikohtu otsuse jõustumiseni, kui see võib mõjutada antud väärteoasjas kohaldamisele kuuluva õigustloova akti kehtivust.
 
-(3) Kui kaebuse esitanud isik või tema kaitsja ei ilmu käesoleva paragrahvi lõikes 1 või 2 sätestatud korras edasilükatud asja arutamisele ning talle on asja arutamise aeg ja koht teatavaks tehtud, jätab kohtunik kaebuse läbi vaatamata. Kaebuse läbi vaatamata jätmine vormistatakse määrusega.
+(3) [Kehtetu]
