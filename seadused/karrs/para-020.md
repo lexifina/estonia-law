@@ -16,7 +16,7 @@
 
 - 7) prokuratuuril kriminaalmenetluse läbiviimise ning jälitustoimingu planeerimise eesmärgil;
 
-- 8) vanglateenistusel vanglaametniku erialale õppima asuva isiku või vanglaametniku erialal õppiva isiku seaduse nõuetele vastavuse kontrollimise ning kinnipeetava kriminogeensete riskide hindamise eesmärgil;
+- 8) vanglateenistusel vanglaametniku erialale õppima asuva isiku või vanglaametniku erialal õppiva isiku seaduse nõuetele vastavuse kontrollimise ning kinnipeetava või kriminaalhooldusaluse kriminogeensete riskide hindamise eesmärgil;
 
 - 9) lastekaitseseaduse tähenduses lastega töötava isiku võtmisel alaealistega seotud tööle, teenistusse, asendusteenistusse, vabatahtlikku tegevusse, osutama tööturuteenuseid või praktikale või lastega töötamiseks tegevusloa andmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
@@ -28,7 +28,9 @@
 
 - 13) Maaeluministeeriumil ning Põllumajanduse Registrite ja Informatsiooni Ametil kalandusturu korraldamise seaduse § 2 lõikes 1 nimetatud kalandusturu korraldamise abinõude rakendamise ning riikliku järelevalve teostamise eesmärgil;
 
-- 14) Haridus- ja Teadusministeeriumil välisriigi kutsekvalifikatsiooni tunnustamise seaduses sätestatud hoiatusmehhanismi rakendamiseks.
+- 14) Haridus- ja Teadusministeeriumil välisriigi kutsekvalifikatsiooni tunnustamise seaduses sätestatud hoiatusmehhanismi rakendamiseks;
+
+- 15) rahapesu andmebürool rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud ülesannete täitmiseks.
 
 (2) Registri arhiivis asuvaid andmeid väljastatakse päringu alusel, milles on märgitud käesoleva seaduse § 15 lõikes 2 loetletud andmed ning viide andmete saamise õiguslikule alusele.
 
