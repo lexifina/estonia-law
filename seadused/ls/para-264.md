@@ -73,3 +73,5 @@
 (20) Nõukogu määruse (EMÜ) nr 3821/85 autovedudel kasutatavate sõidumeerikute kohta I lisa kohast mehaanilist sõidumeerikut või IB lisa kohast digitaalset sõidumeerikut võib autoveol kasutada, kui Euroopa Parlamendi ja nõukogu määrusest (EL) nr 165/2014 ei tulene teisiti.
 
 (21) Käesoleva seaduse tähenduses loetakse mopeediks ka selline kahe- või kolmerattaline mootorsõiduk, mis on valmistatud enne 2003. aasta 9. novembrit ja mille valmistajakiirus ei ületa 50 kilomeetrit tunnis ja mille sisepõlemismootori töömaht ei ületa 50 kuupsentimeetrit või mille elektrimootori suurim püsi-nimivõimsus ei ületa nelja kilovatti.
+
+(22) Teekasutustasu tasumise kohustust kohaldatakse alates 2018. aasta 1. jaanuarist.

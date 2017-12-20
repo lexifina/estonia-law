@@ -12,4 +12,4 @@
 
 (3) Elektroonilise maksukogumissüsteemi tehnoloogilised lahendused ja teemaksu andmekogu võib kehtestada valdkonna eest vastutav minister määrusega, arvestades Euroopa Parlamendi ja nõukogu direktiivi 2004/52/EÜ ühenduse elektroonilise maanteemaksu koostalitlusvõime kohta (ELT L 166, 30.04.2004, lk 124–143).
 
-(4) Riigitee kasutamise eest tasu ei võeta.
+(4) Riigitee kasutamise eest ei koguta elektroonilist teemaksu Euroopa Parlamendi ja nõukogu direktiivi 2004/52/EÜ tähenduses.

@@ -10,7 +10,7 @@
 
 (4) Maksuteate (§ 88) alusel tasumisele kuuluva või maksuotsusega (§ 95) määratud maksusumma tasaarvestamine maksukohustuslase tagastusnõudega toimub 30 päeva möödumisel haldusakti kättetoimetamisest arvates, kui maksukohustuslane ei taotle varasemat tasumist.
 
-(5) Käesoleva paragrahvi lõikes 1 sätestatud juhul loetakse tasumise päevaks tasutava summa selleks määratud kontole või maksuhalduri kassasse sularahana laekumise päev. Kohtutäituri läbiviidava sundtäitmise korral loetakse tasumise päevaks summa kohtutäiturile tasumise või tema ametialasele pangakontole laekumise päev.
+(5) Käesoleva paragrahvi lõikes 1 sätestatud juhul loetakse tasumise päevaks tasutava summa selleks määratud kontole või maksuhalduri kassasse sularahana või makse autoriseerimise andmete maksuhaldurile laekumise päev. Kohtutäituri läbiviidava sundtäitmise korral loetakse tasumise päevaks summa kohtutäiturile tasumise või tema ametialasele pangakontole laekumise päev.
 
 (6) Maksukohustuslase rahalised kohustused tasutakse või tasaarvestatakse kohustuste tekkimise järjekorras, välja arvatud juhul, kui maksukohustuslane taotleb enne täitmise tähtpäeva käesoleva lõike punktides 14–16 nimetatud kohustuste täitmise välistamist tasaarvestusest. Ühe ja sama tähtpäevaga nõuete täitmisel võetakse aluseks järgmine järjestus:
 
