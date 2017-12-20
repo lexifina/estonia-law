@@ -60,7 +60,9 @@
 
 - 23) liikluskindlustuse seaduse § 69 lõikes 1 nimetatud haldusleping;
 
-- 24) ühistranspordiseaduse § 15 lõikes 2 nimetatud haldusleping.
+- 24) ühistranspordiseaduse § 15 lõikes 2 nimetatud haldusleping;
+
+- 25) liiklusseaduse § 190⁴ lõikes 3 nimetatud haldusleping, kui ei ole tegemist riigihankelepinguga.
 
 (2) Riigihanke korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 

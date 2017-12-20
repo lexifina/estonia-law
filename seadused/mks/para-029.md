@@ -106,4 +106,6 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 48) Rahandusministeeriumile avaliku teenistuse arendamise ja juhtimise analüüsimiseks;
 
-- 49) Rahandusministeeriumile riigi osalusega äriühingu ja sihtasutuse juhatuse, nõukogu ning auditi komitee liikmete palgapoliitika analüüsimiseks.
+- 49) Rahandusministeeriumile riigi osalusega äriühingu ja sihtasutuse juhatuse, nõukogu ning auditi komitee liikmete palgapoliitika analüüsimiseks;
+
+- 50) Maanteeametile teekasutustasu tasumisega seotud teabe väljastamiseks.

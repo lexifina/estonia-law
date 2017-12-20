@@ -2,7 +2,7 @@
 
 Liiklusjärelevalve infosüsteemi kantakse:
 
-- 1) teedel liiklusjärelevalve teostamisel kogutud andmed mootorsõidukite ja haagiste tehnoseisundi, massi, teljekoormuse ja mõõtmete, autojuhtide sõidu- ja puhkeaja nõuete täitmise, seaduse või välislepingu alusel veo teostamiseks nõutavate dokumentide ning ohtlike veoste autoveo kontrollimise kohta, samuti kontrollimise käigus tuvastatud süüteo kvalifikatsioon ja karistuse liik, kaasa arvatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 1 punktis b nimetatud raskete rikkumiste andmed;
+- 1) teedel liiklusjärelevalve teostamisel kogutud andmed mootorsõidukite ja haagiste tehnoseisundi, massi, teljekoormuse ja mõõtmete, teekasutustasu tasumise, autojuhtide sõidu- ja puhkeaja nõuete täitmise, seaduse või välislepingu alusel veo teostamiseks nõutavate dokumentide ning ohtlike veoste autoveo kontrollimise kohta, samuti kontrollimise käigus tuvastatud süüteo kvalifikatsioon ja karistuse liik, kaasa arvatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 1 punktis b nimetatud raskete rikkumiste andmed;
 
 - 2) ettevõttes autojuhtide töö-, sõidu- ja puhkeaja nõuete täitmise kontrollimisel kogutud andmed;
 

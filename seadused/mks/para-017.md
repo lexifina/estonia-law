@@ -24,7 +24,9 @@
 
 - 10) juriidilise isiku staatuseta välismaine isikuteühendus või varakogum;
 
-- 11) isik, kelle andmeid töödeldakse maksualase teabevahetuse seaduse alusel.
+- 11) isik, kelle andmeid töödeldakse maksualase teabevahetuse seaduse alusel;
+
+- 12) mitteresident seoses teekasutustasu kohustusega.
 
 (2¹) Registris peetakse eraldi arvestust iga registrisse kantud isiku käesolevast seadusest ja maksuseadusest tulenevate õiguste ja kohustuste kohta, samuti käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste ning nende täitmise kohta.
 

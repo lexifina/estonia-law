@@ -1,6 +1,6 @@
 # § 91. Sõiduki juhtimiselt kõrvaldamine
 
-(1) Sõiduki juhtimiselt kõrvaldamine on liiklusjärelvalve teostaja otsus, mille sisuks on sõiduki juhtimise keelamine kuni juhtimiselt kõrvaldamise aluse äralangemiseni.
+(1) Sõiduki juhtimiselt kõrvaldamine on liiklusjärelvalve teostaja või muu korrakaitseorgani otsus, mille sisuks on sõiduki juhtimise keelamine kuni juhtimiselt kõrvaldamise aluse äralangemiseni.
 
 (2) Juht kõrvaldatakse sõiduki juhtimiselt, kui:
 
@@ -21,6 +21,8 @@
 - 8) sõidumeerikuga mootorsõiduki juht ei ole täitnud käesoleva seaduse §-s 130 sätestatud puhkeaja nõudeid;
 
 - 9) kõrge ohuastmega ohtliku veose veo nõuete rikkumiste korral.
+
+(2¹) Juhi võib juhtimiselt kõrvaldada, kui veoauto või selle haagise eest ei ole teekasutustasu tasutud.
 
 (3) Juhtimiselt kõrvaldamise otsuses märgitakse:
 

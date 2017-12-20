@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus sätestab liikluskorralduse Eesti teedel, liiklusreeglid, liiklusohutuse tagamise alused ja põhinõuded, tee omaniku kohustused ja teede rahastamise, mootorsõidukite, trammide ja nende haagiste ning maastikusõidukite registreerimise ja neile esitatavad nõuded, juhtimisõiguse andmise, mootorsõidukijuhi töö- ja puhkeaja ning liiklusregistri korraldamise ja pidamise nõuded ning vastutuse liiklusreeglite rikkumise eest.
+(1) Käesolev seadus sätestab liikluskorralduse Eesti teedel, liiklusreeglid, liiklusohutuse tagamise alused ja põhinõuded, tee omaniku kohustused ja teede rahastamise, teekasutustasu tasumise tingimused ja määrad, mootorsõidukite, trammide ja nende haagiste ning maastikusõidukite registreerimise ja neile esitatavad nõuded, juhtimisõiguse andmise, mootorsõidukijuhi töö- ja puhkeaja ning liiklusregistri korraldamise ja pidamise nõuded ning vastutuse liiklusreeglite rikkumise eest.
 
 (2) Käesolev seadus reguleerib ka maastikusõidukite maastikul liiklemist.
 
