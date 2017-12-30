@@ -2,7 +2,7 @@
 
 (1) Sõitjaid ja veoseid tohib vedada ainult viisil, mis ei takista sõiduki juhtimist ega piira juhi vaatevälja, ei varja sõiduki tulesid, registreerimis- ja tunnusmärke ega juhi märguandeid.
 
-(2) Sõitjaid tohib vedada ainult valmistaja poolt sõidukis ettenähtud kohtadel ja viisil. D1E-alamkategooria autorongi koosseisus olevat haagist ei tohi kasutada sõitjate veoks. Veoauto kastis tohib sõita vaid veost saatev või veose järele minev isik tingimusel, et tema jaoks on allpool luukide ülemist serva istumiseks sobiv ja ohutu koht, kusjuures suurim lubatud sõidukiirus ei tohi ületada 60 kilomeetrit tunnis.
+(2) Sõitjaid tohib vedada ainult valmistaja poolt sõidukis ettenähtud kohtadel ja viisil. D1E-alamkategooria autorongi koosseisus olevat haagist ei tohi kasutada sõitjate veoks. Sõitjate veoks kohandatud veoauto veoseruumis või kastis tohib isik sõita vaid saarel, välja arvatud püsiasustusega väikesaarte seaduse tähenduses suursaarel, kasutatavas veoautos tingimusel, et selle jaoks on veoseruumis või kastis allpool luukide ülemist serva istumiseks tagatud sobiv, ohutu ning kinnihoidmist võimaldav koht, kusjuures suurim lubatud sõidukiirus ei tohi ületada 40 kilomeetrit tunnis.
 
 (3) Kaitseväes ja Kaitseliidus tohib sõitjaid vedada inimeste veoks kohandatud veoautodega, kusjuures suurim lubatud sõidukiirus ei tohi ületada 60 kilomeetrit tunnis.
 
