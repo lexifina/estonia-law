@@ -18,7 +18,7 @@
 
 - 7) bussil 60 kilomeetrit tunnis, kui bussis on seisvad või küljega sõidusuunas asuvatel istmetel istuvad sõitjad;
 
-- 8) veoautol 60 kilomeetrit tunnis, kui veoauto kastis on veost saatev või veose järele minev isik või kui veoautot kasutatakse kaitseväes ja Kaitseliidus inimeste veol;
+- 8) veoautol 60 kilomeetrit tunnis, kui Kaitseväes ja Kaitseliidus veetakse sõitjaid veoauto veoseruumis või kastis, või 40 kilomeetrit tunnis, kui saarel, välja arvatud püsiasustusega väikesaarte seaduse tähenduses suursaarel, veetakse sõitjaid veoauto veoseruumis või kastis käesoleva seaduse § 34 lõikes 2 nimetatud juhul;
 
 - 9) mopeedil 45 kilomeetrit tunnis;
 
