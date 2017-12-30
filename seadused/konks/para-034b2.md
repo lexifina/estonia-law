@@ -1,10 +1,12 @@
 # § 34². Grupierandiga hõlmatud riigiabi
 
-(1) Grupierandiga hõlmatud riigiabiks loetakse nõukogu määruse (EÜ) nr 994/98, milles käsitletakse Euroopa Liidu toimimise lepingu artiklite 107 ja 108 kohaldamist teatavate horisontaalse riigiabi liikide suhtes (EÜT L 142, 14.05.1998, lk 1–4), artiklis 1 nimetatud abi, mille kohta Euroopa Komisjon on kehtestanud vastava grupierandi määruse.
+(1) Grupierandiga hõlmatud riigiabiks loetakse nõukogu määruse (EL) nr 2015/1588, milles käsitletakse Euroopa Liidu toimimise lepingu artiklite 107 ja 108 kohaldamist teatavate horisontaalse riigiabi liikide suhtes (kodifitseeritud tekst) (ELT L 248, 24.09.2015, lk 1–8), artiklis 1 nimetatud abi, mille kohta Euroopa Komisjon on kehtestanud vastava grupierandi määruse.
 
 (2) Grupierandiga hõlmatud riigiabi andmiseks ei ole vaja käesoleva seaduse §-s 34¹ nimetatud riigiabi teatist Euroopa Komisjonile esitada.
 
-(2¹) Grupierandiga hõlmatud riigiabi andmise korral on abi andja kohustatud abi andmise otsuses märkima, et antav abi on grupierandiga hõlmatud riigiabi Euroopa Komisjoni grupierandi määruse tähenduses.
+(2¹) Grupierandiga hõlmatud riigiabi andmise korral on abi andja kohustatud abi andmise otsuses, mis annab abi saajale õigusliku aluse abi saada, märkima, et antav abi on grupierandiga hõlmatud riigiabi Euroopa Komisjoni grupierandi määruse tähenduses, välja arvatud maksualase abi puhul, kui abi andmise otsust ei tehta.
+
+(2²) Grupierandiga hõlmatud riigiabi andmise korral on abi andja enne grupierandiga hõlmatud riigiabi andmise otsuse tegemist kohustatud abi saajat teavitama grupierandi määruses sätestatud üldpõhimõtetest, mis kohalduvad abi saajale antava abi suhtes. Kui grupierandiga hõlmatud riigiabi antakse abikava raames, piisab, kui abi andja sätestab grupierandi määruses sätestatud asjakohased üldpõhimõtted abikavas.
 
 (3) Grupierandiga hõlmatud riigiabi andmise korral esitab riigiabi andja hiljemalt 10 tööpäeva enne kavandatava individuaalse riigiabi andmist või abikava rakendamist Euroopa Komisjoni kehtestatud nõuetele vastava grupierandiga hõlmatud riigiabi andmise kokkuvõtliku teabelehe (edaspidi grupierandi teatis) kirjalikult ja Euroopa Komisjoni poolt ettenähtud veebirakenduse kaudu elektrooniliselt Rahandusministeeriumile läbivaatamiseks. Koos grupierandi teatisega esitatakse Rahandusministeeriumile individuaalse riigiabi või abikava andmise aluseks olev õigusakt või selle eelnõu ja vajaduse korral abi kirjeldus, mis tõendab kavandatava riigiabi kokkusobivust Euroopa Komisjoni grupierandi määruses sätestatud tingimustega.
 
