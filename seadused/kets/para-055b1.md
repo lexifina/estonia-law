@@ -54,7 +54,17 @@
 
 - 26) 100 protsenti kaevise või katendi tekkimise või keskkonnaregistrisse kandmata setendi, kivimi, vedeliku või gaasi lasundi või selle osa looduslikust seisundist eemaldamise asukoha kohaliku omavalitsuse üksuse eelarvesse, kui tasutakse maavaraga võrdväärseks määratud kaevise või katendi või muu ainese kaevandamisõiguse tasu käesoleva seaduse § 9 lõike 9 või § 30 lõike 1 punkti 1 kohaselt.
 
-(2) Käesoleva seaduse § 32 lõike 2¹ alusel põlevkivi koguse eest laekunud tasu kantakse laekumisel riigieelarvesse, ettemakstud koguse kaevandamisel kantakse riigieelarvest kohaliku omavalitsuse üksuse eelarvesse käesoleva seaduse § 32 lõike 2² alusel deklareeritud põlevkivi kaevandatud koguste alusel, lähtudes käesoleva paragrahvi lõike 1 punktist 25.
+(1¹) Kui aruandekvartalis kehtiv põlevkivi kaevandamisõiguse tasu on võrdne 0,29 euroga tonni kohta või sellest suurem, kohaldatakse selle aruandekvartali eest arvestatud põlevkivi kaevandamisõiguse tasu jaotamisel riigieelarve ja kohaliku omavalitsuse üksuste eelarvete vahel järgmiseid nõudeid:
+
+- 1) põlevkivi kaevandamisõiguse tasust kantakse 0,24 eurot ühe kaevandatud tonni eest põlevkivi kaevandamisala asukoha kohaliku omavalitsuse üksuse eelarvesse ja 0,05 eurot ühe kaevandatud tonni eest põlevkivi mäeeraldiste asukoha kohaliku omavalitsuse üksuste eelarvetesse, jaotades selle kohaliku omavalitsuse üksuste vahel kohaliku omavalitsuse üksuse mäeeraldistega kattuva pindalaühiku arvestusliku väärtuse järgi;
+
+- 2) käesoleva lõike punktis 1 sätestatud tasu eraldamiseks mäeeraldise asukoha kohaliku omavalitsuse üksusele jagatakse 0,05 eurot kaevandatud põlevkivi tonni eest mäeeraldisega kattuvate arvestuslike pindalaühikute väärtuste kogusummaga ja korrutatakse kohaliku omavalitsuse üksuse mäeeraldistega kattuva arvestusliku pindalaühiku väärtusega;
+
+- 3) mäeeraldiste ja kohaliku omavalitsuse üksuste pindala arvestatakse kaevandamise aasta 1. jaanuari seisuga.
+
+(1²) Mäeeraldistega kattuva arvestusliku pindalaühiku väärtuse arvutamiseks korrutatakse kohaliku omavalitsuse üksuse territooriumil asuvate põlevkivi mäeeraldiste pindala osakaal kohaliku omavalitsuse üksuse kogupindalast kohaliku omavalitsuse üksuse territooriumil asuvate põlevkivi mäeeraldiste pindalaga.
+
+(2) Käesoleva seaduse § 32 lõike 2¹ alusel põlevkivi koguse eest laekunud tasu kantakse laekumisel riigieelarvesse, ettemakstud koguse kaevandamisel kantakse riigieelarvest kohaliku omavalitsuse üksuse eelarvesse käesoleva seaduse § 32 lõike 2² alusel deklareeritud põlevkivi kaevandatud koguste alusel käesoleva paragrahvi lõike 1 punktis 25 või asjakohasel juhul käesoleva paragrahvi lõigetes 1¹ ja 1² sätestatud tasu osa ja jaotamise valemi alusel.
 
 (3) Vee erikasutusõiguse tasust kantakse 100 protsenti riigieelarvesse, kui vett võetakse erikasutuse korras piiriveekogust.
 
