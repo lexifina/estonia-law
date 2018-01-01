@@ -1,5 +1,5 @@
-# § 13. Toetuse finantseerimine ja toetuse määrad
+# § 13. Toetuse finantseerimine ja toetuse suurus
 
 (1) Toetust finantseeritakse riigieelarvest.
 
-(2) Toetuse arvutamise aluseks on toetuse määrad (eraldi olümpiavõitjatele ja paraolümpiamängude võitjatele), mis kehtestatakse igaks eelarveaastaks riigieelarvega. Toetuste uued määrad ei või olla väiksemad kehtivatest määradest.
+(2) Toetuse suurus on Statistikaameti avaldatud eelmise kalendriaasta kolmanda kvartali keskmine brutokuupalk. Toetuse uus suurus ei või olla väiksem eelmise aasta toetuse suurusest.
