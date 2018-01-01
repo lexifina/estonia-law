@@ -24,8 +24,8 @@
 
 - 10) Vabariigi President;
 
-- 11) Riigikogu liige;
+- 11) Riigikogu liige.
 
-- 12) maavanem.
+- 12) [Kehtetu]
 
 (3) Kuriteos süüdistatavat isikut ei või kriminaalmenetluse ajal rahvakohtunikuks nimetada.

@@ -2,7 +2,9 @@
 
 (1) Igas maakonnas peab olema maakonnaraamatukogu. Maakonnaraamatukogu on rahvaraamatukogu, kes täidab täiendavalt raamatukoguteeninduse maakondliku koordineerimise ülesandeid.
 
-(2) Valdkonna eest vastutav minister nimetab maakonnaraamatukogu maavanema ettepanekul. Ettepaneku tegemisel maakonnaraamatukogu nimetamiseks lähtub maavanem käesoleva paragrahvi lõikes 5 loetletud ülesannete täitmiseks vajalike tingimuste olemasolust ja vastava valla- või linnavolikogu nõusolekust.
+(2) Valdkonna eest vastutav minister nimetab maakonnaraamatukogu kõigi maakonna kohaliku omavalitsuse üksuste ühisel ettepanekul. Ettepaneku tegemisel maakonnaraamatukogu nimetamiseks lähtuvad kohaliku omavalitsuse üksused käesoleva paragrahvi lõikes 5 loetletud ülesannete täitmiseks vajalike tingimuste olemasolust ja asjaomase valla- või linnavolikogu nõusolekust.
+
+(2¹) Kui maakonna kohaliku omavalitsuse üksused ei saavuta maakonnaraamatukogu nimetamise ettepaneku tegemiseks vajalikku üksmeelt, nimetab valdkonna eest vastutav minister maakonnaraamatukogu kohaliku omavalitsuse üksuste ettepanekuta, kuulates ära maakonna kohaliku omavalitsuse üksuste arvamused ning lähtudes käesoleva paragrahvi lõikes 5 loetletud ülesannete täitmiseks vajalike tingimuste olemasolust ja asjaomase valla- või linnavolikogu nõusolekust.
 
 (3) Linnas või vallas, kus on mitu rahvaraamatukogu, võib linna- või vallavolikogu raamatukoguteeninduse koordineerimiseks nimetada ühe rahvaraamatukogudest linna või valla keskraamatukoguks.
 

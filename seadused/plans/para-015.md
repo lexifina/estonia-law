@@ -2,7 +2,7 @@
 
 (1) Üleriigiline planeering koostatakse koostöös ministeeriumide ja üleriigiliste omavalitsusliitudega.
 
-(2) Üleriigilise planeeringu koostamisse kaasatakse Riigikogu, maavanemad, kohaliku omavalitsuse üksused ja asutused, kellel võib olla põhjendatud huvi eeldatavalt kaasneva olulise keskkonnamõju või planeeringuala ruumiliste arengusuundumuste vastu, sealhulgas valitsusvälised keskkonnaorganisatsioonid neid ühendava organisatsiooni kaudu. Üleriigilise planeeringu teemaplaneeringu koostamisse kaasatakse planeeritava ala naabrusesse jäävate maakondade maavanemad.
+(2) Üleriigilise planeeringu koostamisse kaasatakse Riigikogu ja kohaliku omavalitsuse üksused, samuti isikud ja asutused, kellel võib olla põhjendatud huvi eeldatavalt kaasneva olulise keskkonnamõju või planeeringuala ruumiliste arengusuundumuste vastu, sealhulgas valitsusvälised keskkonnaorganisatsioonid neid ühendava organisatsiooni kaudu.
 
 (3) Üleriigilise planeeringu koostamisse võib kaasata isiku, kes on avaldanud selleks soovi. Kui üleriigilise planeeringu koostamise korraldaja kaasab käesolevas lõikes nimetatud isiku, kohaldatakse tema suhtes käesoleva paragrahvi lõikes 2 nimetatud isiku ja asutuse suhtes sätestatut.
 

@@ -28,6 +28,6 @@
 
 (11) Pärast hääletamistulemuste kindlakstegemist pakitakse kehtivad sedelid vastusevariantide kaupa. Eraldi pakkidesse pannakse kehtetud sedelid, hääletajatele välja andmata jäänud sedelid ja hääletajate tagastatud rikutud sedelid. Pakile märgitakse, millise jaoskonna sedelid, millised sedelid ja kui palju neid pakis on. Märkele kirjutab alla jaoskonnakomisjoni esimees.
 
-(12) Hääletamissedelid, hääletajate nimekirjad ja hääletamistulemuste protokollid edastatakse viivitamata maakonna valimisjuhile.
+(12) Hääletamissedelid, hääletajate nimekirjad ja hääletamistulemuste protokollid edastatakse viivitamata valla- või linnasekretärile.
 
 (13) Hääletamistulemused tehakse jaoskonnakomisjonis kindlaks avalikult.

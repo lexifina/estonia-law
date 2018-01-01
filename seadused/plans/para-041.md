@@ -1,6 +1,6 @@
 # § 41. Riigi eriplaneeringu asukoha eelvaliku otsuse ja keskkonnamõju strateegilise hindamise esimese etapi aruande vastuvõtmine
 
-(1) Pärast käesoleva seaduse § 40 lõike 2 kohaste muudatuste tegemist riigi eriplaneeringu asukoha eelvaliku otsuse eelnõus ja keskkonnamõju strateegilise hindamise esimese etapi aruandes, teeb riigi eriplaneeringu koostamise korraldaja asukoha eelvaliku ja keskkonnamõju strateegilise hindamise esimese etapi aruande vastuvõtmise või sellest keeldumise otsuse.
+(1) Pärast käesoleva seaduse § 40 lõike 2 kohaste muudatuste tegemist riigi eriplaneeringu asukoha eelvaliku otsuse eelnõus ja keskkonnamõju strateegilise hindamise esimese etapi aruandes teeb Vabariigi Valitsus riigi eriplaneeringu asukoha eelvaliku ning keskkonnamõju strateegilise hindamise esimese etapi aruande vastuvõtmise otsuse.
 
 (2) Asukoha eelvaliku otsuse vastuvõtmisega kinnitab riigi eriplaneeringu koostamise korraldaja, et valitud asukoht on kõige sobivam riigi eriplaneeringuga kavandatava ehitise püstitamiseks ning et ehitise asukoht, püstitamise üldised tingimused, asukoha eelvaliku tegemine, asukoha eelvaliku otsus ja keskkonnamõju strateegilise hindamise esimese etapi aruanne vastavad õigusaktidele ning keskkonnamõju strateegilise hindamise esimese etapi aruandes sisalduv teave on piisav erinevate kaalutud asukohtade vahel valiku tegemiseks.
 

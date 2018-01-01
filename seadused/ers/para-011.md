@@ -4,7 +4,7 @@
 
 - 1) riigivara ostu-müügilepingud ja järelmaksuga maa erastamise lepingud, millele seatud hüpoteek ulatub ka käesoleva seaduse alusel järelmaksuga erastatud riigivarale, ning nendest tulenevad õigused ja kohustused – Rahandusministeeriumile;
 
-- 2) riigimaa erastamise korraldamine ja sellest tulenevad õigused ja kohustused – maavalitsustele;
+- 2) riigimaa erastamise korraldamine ja sellest tulenevad õigused ja kohustused – Maa-ametile;
 
 - 3) Erastamisagentuuri muud õigused ja kohustused ning Erastamisagentuuri vara – Vabariigi Valitsuse määratud valitsusasutustele.
 
@@ -18,6 +18,6 @@
 
 - 3) käesoleva paragrahvi 2. lõikes nimetatud nõuete müük käesoleva seaduse või riigivaraseaduse alusel.
 
-(4) Kui riigivara erastamise käigus on erastataval maal asuvad ehitised võõrandanud Erastamisagentuur või need kuuluvad juriidilisele isikule, kelle aktsiad või osad on müünud Erastamisagentuur, esitab kohalik omavalitsus alates 2001. aasta 1. juunist maa erastamise toimikud erastatava maa asukoha järgsele maavanemale, kes viib lõpule maa erastamise menetluse. 2001. aasta 25. oktoobriks lõpetamata maa erastamise toimikud annab Erastamisagentuur 2001. aasta 1. novembriks üle erastatava maa asukoha järgsele maavanemale, kes viib lõpule maa erastamise menetluse.
+(4) [Kehtetu]
 
 (5) Alates 2001. aasta 1. juulist toimub Erastamisagentuuri ülalpidamiskulude ja tema lõpetamisega seotud kulude katmine Vabariigi Valitsuse eelarvevälisest omandireformi reservfondist erastamisest laekuva raha kasutamise seaduse §-s 7 sätestatu alusel.

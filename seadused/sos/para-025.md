@@ -1,6 +1,6 @@
 # § 25. Volitatud veterinaararst
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 5 lõikes 1 nimetatud tegevuste ja loomade söötmise nõuetekohasuse üle teostab riiklikku järelevalvet Veterinaar- ja Toiduameti kohalik asutus või volitatud veterinaararst veterinaarkorralduse seaduse § 5 lõike 1 tähenduses.
+(1) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 5 lõikes 1 nimetatud tegevuste ja loomade söötmise nõuetekohasuse üle teostab riiklikku järelevalvet Veterinaar- ja Toiduamet või volitatud veterinaararst veterinaarkorralduse seaduse § 5 lõike 1 tähenduses.
 
 (2) [Kehtetu]
 

@@ -2,7 +2,7 @@
 
 (1) Detailplaneering koostatakse koostöös valitsusasutustega, kelle valitsemisalas olevaid küsimusi detailplaneering käsitleb.
 
-(2) Detailplaneeringu koostamisse kaasatakse isikud, kelle õigusi võib planeering puudutada, ja isikud, kes on avaldanud soovi olla selle koostamisse kaasatud. Kui detailplaneeringu koostamisel on kohustuslik keskkonnamõju strateegiline hindamine, kaasatakse detailplaneeringu koostamisse ka asutused, keda detailplaneeringu rakendamisega eeldatavalt kaasnev keskkonnamõju tõenäoliselt puudutab või kellel võib olla põhjendatud huvi eeldatavalt kaasneva olulise keskkonnamõju vastu, sealhulgas valitsusvälised keskkonnaorganisatsioonid neid ühendava organisatsiooni kaudu ning planeeritava maa-ala elanikke esindavad mittetulundusühingud ja sihtasutused.
+(2) Detailplaneeringu koostamisse kaasatakse isikud, kelle õigusi võib planeering puudutada, ja isikud, kes on avaldanud soovi olla kaasatud. Kui detailplaneeringu koostamisel on kohustuslik keskkonnamõju strateegiline hindamine, kaasatakse detailplaneeringu koostamisse ka isikud ja asutused, keda detailplaneeringu rakendamisega eeldatavalt kaasnev keskkonnamõju tõenäoliselt puudutab või kellel võib olla põhjendatud huvi eeldatavalt kaasneva olulise keskkonnamõju vastu, sealhulgas valitsusvälised keskkonnaorganisatsioonid neid ühendava organisatsiooni kaudu ning planeeritava maa-ala elanikke esindavad mittetulundusühingud ja sihtasutused.
 
 (3) Detailplaneeringu koostamisse võib kaasata isiku, kelle huve planeering võib puudutada. Kui detailplaneeringu koostamise korraldaja kaasab käesolevas lõikes nimetatud isiku, kohaldatakse tema suhtes käesoleva paragrahvi lõikes 2 nimetatud isiku ja asutuse suhtes sätestatut.
 

@@ -34,7 +34,7 @@
 
 - 16) laeva või ehitatava laeva laevakinnistusraamatust kustutamine;
 
-- 17) maavanema poolt maareformi käigus hoonestusõiguse seadmise eesmärgil riigi omandisse jäetud maa puhul hoonestusõiguse kande tegemine.
+- 17) Maa-ameti poolt maareformi käigus hoonestusõiguse seadmise eesmärgil riigi omandisse jäetud maa puhul hoonestusõiguse kande tegemine.
 
 (2) Riigilõivu tasumisest on vabastatud:
 

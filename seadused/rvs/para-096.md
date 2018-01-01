@@ -4,9 +4,9 @@
 
 - 1) teised riigivara valitsejad;
 
-- 2) Rahandusministeerium planeerimisseaduse §-des 14 ja 27 nimetatud ülesannete täitmiseks;
+- 2) Rahandusministeerium planeerimisseaduse §-des 14, 27 ja 56 nimetatud ülesannete täitmiseks;
 
-- 3) asukohajärgne maavalitsus planeerimisseaduse §-s 56 nimetatud ülesannete täitmiseks;
+- 3) [Kehtetu]
 
 - 4) asukohajärgne kohaliku omavalitsuse üksus planeerimisseaduse §-des 75, 95 ja 126 ning kohaliku omavalitsuse korralduse seaduse §-s 6 nimetatud ülesannete täitmiseks;
 

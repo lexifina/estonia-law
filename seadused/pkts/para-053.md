@@ -1,7 +1,3 @@
-# § 53. Haldusjärelevalve teostaja õigused
+# § 53. Ettekirjutus
 
-Haldusjärelevalve teostamisel on seda teostaval ametnikul õigus:
-
-- 1) saada haldusjärelevalve teostamiseks vajalikke andmeid, sealhulgas tutvuda dokumentidega ja pääseda ruumidesse, kus perekonnaseisutoiminguid tehakse või perekonnaseisutoimingutega seotud dokumente hoitakse;
-
-- 2) teha perekonnaseisutoimingute tegemise nõuete rikkumise korral ettekirjutus rikkumise lõpetamiseks ja perekonnaseisutoimingu nõuetekohaseks tegemiseks.
+Kui järelevalve teostaja leiab, et järelevalve käigus avastatud rikkumised on tingitud perekonnaseisuametniku teadmiste või oskuste puudumisest, võib ta teha perekonnaseisuametnikule käesoleva seaduse § 4 lõikes 3 sätestatud eksami tegemise ettekirjutuse.

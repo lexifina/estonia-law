@@ -14,7 +14,7 @@
 
 (3) Katseaja ebarahuldavate tulemuste tõttu teenistusest vabastamisest võib ametnikule ette teatada katseaja kestel, kaasa arvatud katseaja viimasel päeval, arvestades käesoleva paragrahvi lõikes 2 sätestatud tähtaega.
 
-(4) Ministeeriumi kantsleri ja maavanema teenistusest vabastamisest koostöö mittelaabumise tõttu vastavalt käesoleva seaduse §-le 96 või 97 teatatakse kantslerile ja maavanemale kirjalikult vähemalt 30 kalendripäeva ette.
+(4) Ministeeriumi kantsleri teenistusest vabastamisest koostöö mittelaabumise tõttu vastavalt käesoleva seaduse §-le 96 teatatakse kantslerile kirjalikult vähemalt 30 kalendripäeva ette.
 
 (5) Teenistusest vabastamisest ei pea ette teatama, kui ametnik vabastatakse käesoleva seaduse § 88, 94 või 95 alusel.
 

@@ -6,4 +6,6 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud teemaplaneeringu kehtestamisel kantakse teemaplaneeringuga tehtud muudatused varem kehtestatud maakonnaplaneeringusse 30 päeva jooksul teemaplaneeringu kehtestamisest arvates. Muudatuste sissekandmisel tuleb maakonnaplaneeringu juures viidata, millises ulatuses on planeeringut muudetud või tehnilise võimaluse korral kanda teemaplaneeringuga kavandatud muudatused maakonnaplaneeringu kaardile ja seletuskirja.
 
+(3¹) Maakonnaplaneeringu vastavusse viimiseks pärast maakonnaplaneeringu kehtestamist muudetud või kehtestatud õigusaktidega või jõustunud kohtuotsusega kannab maakonnaplaneeringu koostamise korraldaja muudatused planeeringusse toiminguna, ilma avalikku menetlust läbi viimata. Muudatustest teavitatakse vastavalt maakonnaplaneeringu kehtestamisest teavitamise nõuetele.
+
 (4) Maakonnaplaneeringu muutmisel käesoleva paragrahvi lõikes 2 nimetatud planeeringuala osa hõlmava planeeringuga või teemaplaneeringuga peab olema tagatud maakonnaplaneeringu terviklahenduse elluviidavus pärast maakonnaplaneeringu muutmist.

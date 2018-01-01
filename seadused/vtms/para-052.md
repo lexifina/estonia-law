@@ -20,7 +20,7 @@
 
 (10) Karistusseadustiku § 280 lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet ning andmete saamiseks õigustatud haldusorgan.
 
-(11) Karistusseadustiku §-s 282 ettenähtud väärtegude kohtuväline menetleja on maavalitsus ning valla- või linnavalitsus.
+(11) Karistusseadustiku §-s 282 ettenähtud väärtegude kohtuväline menetleja on valla- või linnavalitsus.
 
 (12) Karistusseadustiku § 339 lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet ning Tarbijakaitseamet.
 

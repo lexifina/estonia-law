@@ -2,7 +2,7 @@
 
 (1) Üldplaneering koostatakse koostöös valitsusasutustega, kelle valitsemisalas olevaid küsimusi üldplaneering käsitleb, ja planeeringualaga piirnevate kohaliku omavalitsuse üksustega.
 
-(2) Üldplaneeringu koostamisse kaasatakse maavanem ja isikud, kelle õigusi planeering võib puudutada, isikud, kes on avaldanud soovi olla selle koostamisse kaasatud, samuti asutused, kellel võib olla põhjendatud huvi eeldatavalt kaasneva olulise keskkonnamõju või planeeringuala ruumiliste arengusuundumuste vastu, sealhulgas valitsusvälised keskkonnaorganisatsioonid neid ühendava organisatsiooni kaudu ning planeeritava maa-ala elanikke esindavad mittetulundusühingud ja sihtasutused.
+(2) Üldplaneeringu koostamisse kaasatakse valdkonna eest vastutav minister, isikud, kelle õigusi planeering võib puudutada, isikud, kes on avaldanud soovi olla kaasatud, samuti isikud ja asutused, kellel võib olla põhjendatud huvi eeldatavalt kaasneva olulise keskkonnamõju või üldplaneeringu elluviimise või planeeringuala ruumiliste arengusuundumuste vastu, sealhulgas valitsusvälised keskkonnaorganisatsioonid neid ühendava organisatsiooni kaudu ning planeeritava maa-ala elanikke esindavad mittetulundusühingud ja sihtasutused.
 
 (3) Üldplaneeringu koostamisse võib kaasata isiku, kelle huve planeering võib puudutada. Kui üldplaneeringu koostamise korraldaja kaasab nimetatud isiku, kohaldatakse tema suhtes käesoleva paragrahvi lõikes 2 nimetatud isiku ja asutuse suhtes sätestatut.
 

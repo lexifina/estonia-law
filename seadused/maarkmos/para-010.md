@@ -16,6 +16,6 @@
 
 - 6) võõrandataval kinnisasjal lasuvate kitsenduste, kasutuspiirangute või koormatiste andmeid;
 
-- 7) müügilepingu sõlmimise tähtaega, mis võib olla kuni kaks kuud maa võõrandamise otsuse tegemisest.
+- 7) müügi- ja asjaõiguslepingu sõlmimise tähtaega, mis võib olla kuni neli kuud maa võõrandamise otsuse tegemisest.
 
 (3) Otsus maa võõrandamise või sellest keeldumise kohta edastatakse kasutusvaldajale viie tööpäeva jooksul otsuse tegemisest arvates.

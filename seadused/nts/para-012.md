@@ -1,6 +1,6 @@
 # § 12. Riiklik või haldusjärelevalve noortelaagri üle
 
-(1) Noortelaagri õppe- ja kasvatustegevuse üle teostab riiklikku või haldusjärelevalvet Haridus- ja Teadusministeerium või valdkonna eest vastutava ministri ülesandel noortelaagri asukohajärgne maavanem, määrates selleks riiklikku või haldusjärelevalvet teostavad ametnikud.
+(1) Noortelaagri õppe- ja kasvatustegevuse üle teostab riiklikku või haldusjärelevalvet Haridus- ja Teadusministeerium, määrates selleks riiklikku või haldusjärelevalvet teostavad ametnikud.
 
 (1¹) Korrakaitseorgan võib käesolevas paragrahvis sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30 ja 50 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 

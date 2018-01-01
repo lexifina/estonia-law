@@ -2,7 +2,7 @@
 
 (1) Eesti territooriumi haldusjaotus on Eesti territooriumi jaotus maakondadeks, valdadeks ja linnadeks.
 
-(2) Maakonnas teostatakse seaduse alusel riiklikku haldamist maavanema ja valitsusasutuste poolt.
+(2) Maakonnas teostavad seaduse alusel riiklikku haldamist valdkonna eest vastutav minister ja valitsusasutused.
 
 (3) Vallas ja linnas teostatakse omavalitsuslikku haldamist kohaliku omavalitsuse korralduse seaduse §-des 3 ja 4 sätestatud alustel.
 

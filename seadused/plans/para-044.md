@@ -2,7 +2,7 @@
 
 (1) Riigi eriplaneeringu detailse lahenduse koostamine viiakse läbi koostöös valitsusasutustega, kelle valitsemisalas olevaid küsimusi detailne lahendus käsitleb.
 
-(2) Riigi eriplaneeringu detailse lahenduse koostamisse kaasatakse kohaliku omavalitsuse üksused, kelle territooriumile kaalutakse kavandatava ehitise rajamist, isikud, kelle õigusi võib planeering puudutada, isikud, kes on avaldanud soovi olla selle koostamisse kaasatud, ja asutused, kellel võib olla põhjendatud huvi eeldatavalt kaasneva olulise keskkonnamõju või riigi eriplaneeringu elluviimise vastu, sealhulgas valitsusvälised keskkonnaorganisatsioonid neid ühendava organisatsiooni kaudu ning planeeritava maa-ala elanikke esindavad mittetulundusühingud ja sihtasutused.
+(2) Riigi eriplaneeringu detailse lahenduse koostamisse kaasatakse kohaliku omavalitsuse üksused, kelle territooriumile kaalutakse kavandatava ehitise rajamist, isikud, kelle õigusi võib planeering puudutada, isikud, kes on avaldanud soovi olla kaasatud, samuti isikud ja asutused, kellel võib olla põhjendatud huvi eeldatavalt kaasneva olulise keskkonnamõju või riigi eriplaneeringu elluviimise vastu, sealhulgas valitsusvälised keskkonnaorganisatsioonid neid ühendava organisatsiooni kaudu ning planeeritava maa-ala elanikke esindavad mittetulundusühingud ja sihtasutused.
 
 (3) Riigi eriplaneeringu detailse lahenduse koostamisse võib kaasata isiku, kelle huve planeering võib puudutada. Kui riigi eriplaneeringu koostamise korraldaja kaasab käesolevas lõikes nimetatud isiku, kohaldatakse tema suhtes käesoleva paragrahvi lõikes 2 nimetatud isiku ja asutuse suhtes sätestatut.
 

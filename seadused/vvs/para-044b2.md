@@ -12,7 +12,7 @@
 
 - 1) minister ministeeriumi valitsemisala piires;
 
-- 2) maavanem oma pädevuse piires;
+- 2) [Kehtetu]
 
 - 3) riigisekretär Riigikantselei pädevuse piires.
 

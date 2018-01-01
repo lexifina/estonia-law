@@ -36,6 +36,10 @@
 
 - 9²) [Kehtetu]
 
+- 9³) korraldab valimisi või rahvahääletusi vallas või linnas Euroopa Parlamendi valimise seaduses, kohaliku omavalitsuse volikogu valimise seaduses, Riigikogu valimise seaduses või rahvahääletuse seaduses sätestatud korras;
+
 - 10) täidab teisi seaduses, valla või linna põhimääruses ja kohaliku omavalitsuse üksuse õigusaktis valla- või linnasekretärile sätestatud ülesandeid.
 
 (5) Valla- või linnasekretäri äraolekul asendab teda vallavanema või linnapea käskkirjaga määratud isik. Valla- või linnasekretäri asendajal on kõik valla- või linnasekretäri õigused ja kohustused ning ta peab vastama käesoleva paragrahvi lõikes 2 sätestatud vanuse ja kodakondsuse nõudele ning ühele lõike 2 punktides 1–3 valla- või linnasekretäri ametisse nimetamiseks esitatud tingimusele.
+
+(6) Kui valla- või linnasekretär kandideerib Euroopa Parlamendi, kohaliku omavalitsuse volikogu või Riigikogu valimistel, asub nendel valimistel volitatud esindajaks või tal ei ole muul põhjusel võimalik täita valimiste korraldaja ülesandeid, nimetab vallavanem või linnapea käskkirjaga valla- või linnasekretäri asendaja käesoleva paragrahvi lõike 4 punktis 9³ sätestatud ülesannete täitmiseks.

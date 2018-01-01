@@ -4,7 +4,7 @@
 
 (2) [Kehtetu]
 
-(3) Karantiini korral on kindlustatud isikul õigus saada haigushüvitist kuni maavanema kehtestatud karantiini lõpetamise päevani, kuid mitte rohkem kui seitse kalendripäeva.
+(3) Karantiini korral on kindlustatud isikul õigus saada haigushüvitist kuni kohaliku omavalitsuse üksuse kehtestatud karantiini lõpetamise päevani, kuid mitte rohkem kui seitse kalendripäeva.
 
 (4) [Kehtetu]
 

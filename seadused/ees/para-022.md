@@ -20,9 +20,7 @@
 
 (8) Kui mitteeluruumidega elamute puhul ei ole korterile või mitteeluruumile vastava elamu muu osa suuruse kindlaksmääramisel lähtutud käesoleva seaduse § 3 2. lõikest, tehakse ümberarvestus mitteeluruumi erastaja kulul.
 
-(9) Järelevalvet eluruumide erastamise seaduslikkuse üle teostab Vabariigi Valitsuse kehtestatud korras munitsipaalomandisse kuuluvate eluruumide puhul maavanem, muude eluruumide puhul valdkonna eest vastutav minister. Valdkonna eest vastutaval ministril on õigus teha maavanemale taotlus järelevalvemenetluse alustamiseks. Kui valdkonna eest vastutav minister või maavanem leiab, et kohustatud subjekt on rikkunud seadust, on tal õigus pöörduda kohtusse. Valdkonna eest vastutav minister või maavanem võib enne kohtusse pöördumist teha kohustatud subjektile kirjaliku ettekirjutuse rikkumise kõrvaldamiseks.
-
-(10) [Kehtetu]
+(9) [Kehtetu]
 
 (11) [Kehtetu]
 

@@ -10,6 +10,6 @@
 
 (4¹) Riigimaantee, raudtee, torujuhtme, kõrgepingeliini või muu joonehitise rajamiseks vajaminevat maad võib omandada valdkonna eest vastutava ministri või tema volitatud asutuse loal. Loa andmise või sellest keeldumise otsustab valdkonna eest vastutav minister või tema volitatud asutus kooskõlas planeeringu ja joonehitise kinnitatud ehitusprojektiga. Kui planeeringu koostamise kohustus puudub, siis otsustatakse loa andmine või sellest keeldumine joonehitise kinnitatud ehitusprojekti alusel.
 
-(4²) Kohaliku omavalitsuse ülesannete täitmiseks või muul avalikul eesmärgil vajaliku maa võõrandamise võimalikkuse otsustab maavanem.
+(4²) Kohaliku omavalitsuse ülesannete täitmiseks või muul avalikul eesmärgil vajaliku maa võõrandamise võimalikkuse otsustab Maa-ameti peadirektor.
 
 (5) Kui kasutusvaldusesse antud maa koosseisus on käesoleva paragrahvi lõikes 2, 3, 4, 4¹ või 4² nimetatud maad või muud riigivõimu teostamiseks või avalikul eesmärgil vajalikku maad, mis ei kuulu käesoleva seaduse alusel omandamisele, võib omandada vaid sellist kasutusvaldusesse antud maad, mille omandamiseks ei ole piiranguid. Omandamisele kuuluva maa eraldamiseks kinnisasi jagatakse.
