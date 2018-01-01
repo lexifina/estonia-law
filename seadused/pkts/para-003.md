@@ -6,21 +6,55 @@
 
 - 1) valla- ja linnavalitsus;
 
-- 2) maavalitsus;
+- 2) maakonnakeskuse kohaliku omavalitsuse üksus;
 
 - 3) Eesti välisesindus;
 
 - 4) Siseministeerium.
 
-(3) Valla- ja linnavalitsused registreerivad sünde ja surmi käesoleva seaduse §-des 21 ja 31 sätestatud juhtudel ning väljastavad esmaseid sünni- ja surmatõendeid. Valla- ja linnavalitsused registreerivad sünde ja surmi üksnes juhul, kui nende haldamisel oleval territooriumil ei asu maavalitsust. Valdkonna eest vastutav minister võib anda valla- või linnavalitsusele mõjuval põhjusel õiguse teha käesoleva paragrahvi lõikes 4 sätestatud toiminguid.
+(3) Valla- ja linnavalitsus registreerib sünde ja surmi, väljastab esmaseid sünni- ja surmatõendeid ning teeb sünni registreerimisega seonduvaid nimeõiguslikke muudatusi.
 
-(3¹) Sünni ja surma registreerimise kui kohaliku omavalitsuse üksuse täidetava riikliku ülesande kulud hüvitatakse valla- ja linnavalitsusele riigieelarvest Vabariigi Valitsuse kehtestatud ulatuses.
+(3¹) Käesoleva seaduse alusel valla- või linnavalitsuses tehtava perekonnaseisutoimingu kui kohaliku omavalitsuse üksuse täidetava riikliku ülesande kulud hüvitatakse valla- ja linnavalitsusele riigieelarvest Vabariigi Valitsuse kehtestatud ulatuses.
 
-(4) Maavalitsused registreerivad sünde ja surmi, kinnitavad abielude sõlmimist ja lahutamist, muudavad ja parandavad perekonnaseisuandmeid, teevad andmehõivekandeid perekonnaseisuaktide, kohtulahendite, välisriigi perekonnaseisudokumentide ja kirikuraamatute alusel, annavad väljavõtteid perekonnaseisuandmetest ja ärakirju perekonnakirjadest, säilitavad kirikuraamatuid, perekonnaseisuakte ja perekonnakirju, teevad nimeõiguslikke muudatusi kajastavaid kandeid ning seaduses sätestatud juhtudel muid perekonnaseisutoiminguid. Maavalitsused juhendavad kohaliku omavalitsuse üksuste perekonnaseisuametnikke ja vaimulikke perekonnaseisutoimingute tegemise küsimustes ning korraldavad koostöös Siseministeeriumiga kohaliku omavalitsuse üksuste perekonnaseisuametnike koolitust ja eksamit.
+(3²) Maakonnakeskuse kohaliku omavalitsuse üksus käesoleva seaduse tähenduses on kohaliku omavalitsuse üksus või tema õigusjärglane, kuhu kuulub loetelus nimetatud haldusüksus:
+
+- 1) Haapsalu linn;
+
+- 2) Hiiu vald (Kärdla linn);
+
+- 3) Jõgeva linn;
+
+- 4) Jõhvi vald (Jõhvi linn);
+
+- 5) Kuressaare linn;
+
+- 6) Narva linn;
+
+- 7) Paide linn;
+
+- 8) Põlva vald (Põlva linn);
+
+- 9) Pärnu linn;
+
+- 10) Rakvere linn;
+
+- 11) Rapla vald (Rapla linn);
+
+- 12) Tallinn;
+
+- 13) Tartu linn;
+
+- 14) Valga linn;
+
+- 15) Viljandi linn;
+
+- 16) Võru linn.
+
+(4) Maakonnakeskuse kohaliku omavalitsuse üksus registreerib sünde ja surmi, kinnitab abielude sõlmimist ja lahutamist, muudab ja parandab perekonnaseisuandmeid, teeb andmehõivekandeid perekonnaseisuaktide, kohtulahendite, rahvusvahelise kaitse andmise otsuste ja välisriigi perekonnaseisudokumentide alusel, annab väljavõtteid perekonnaseisuandmetest ja ärakirju perekonnaseisudokumentidest, teeb nimeõiguslikke muudatusi kajastavaid kandeid ning seaduses sätestatud juhtudel muid perekonnaseisutoiminguid. Maakonnakeskuse kohaliku omavalitsuse üksus juhendab vaimulikke perekonnaseisutoimingute tegemise küsimustes.
 
 (5) Konsulaarametnik teeb kandeid välisriigi perekonnaseisudokumentide alusel ja annab väljavõtteid perekonnaseisuandmetest.
 
-(6) Siseministeerium juhendab teisi perekonnaseisuasutusi perekonnaseisutoimingute tegemise küsimustes, muudab ja parandab perekonnaseisuandmeid, annab väljavõtteid perekonnaseisudokumentidest, mis ei ole maavalitsuses säilinud, ja ärakirju perekonnakirjadest, teeb andmehõivekandeid kirikuraamatute, perekonnaseisudokumentide ja kohtulahendite alusel ning nimeõiguslikke muudatusi kajastavaid kandeid, säilitab perekonnakirju, kirikuraamatuid, nimemuutmise toimikuid, perekonnaseisuakte ja perekonnaseisukannete väljatrükke ning teeb seaduses sätestatud juhtudel muid perekonnaseisutoiminguid. Siseministeerium korraldab koostöös maavalitsustega maavalitsuse perekonnaseisuametnike koolitust ja eksamit.
+(6) Siseministeerium juhendab perekonnaseisuasutusi perekonnaseisutoimingute tegemise küsimustes, muudab ja parandab perekonnaseisuandmeid, annab väljavõtteid ja ärakirju perekonnaseisudokumentidest, teeb andmehõivekandeid perekonnaseisudokumentide ja kohtulahendite alusel ning nimeõiguslikke muudatusi kajastavaid kandeid, säilitab Siseministeeriumile üleantud perekonnaseisudokumente ja teeb seaduses sätestatud juhtudel muid perekonnaseisutoiminguid. Siseministeerium korraldab perekonnaseisuametnike koolitust ja eksamit ning lahendab perekonnaseisutoimingute tegemise kohta esitatud vaideid.
 
 (7) Kiriku, koguduse või koguduste liidu vaimulik täidab abielu sõlmimisega seonduvaid perekonnaseisuasutuse ülesandeid, kui valdkonna eest vastutav minister on talle käesoleva seaduse § 17 kohaselt vastava õiguse andnud.
 
