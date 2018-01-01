@@ -4,7 +4,7 @@
 
 (2) Fondipension hõlmab kõiki pensionifonde, mille osakuid osakuomanik omab. Arvesse ei võeta osakuid, mille tagasivõtmine on investeerimisfondide seaduse alusel keelatud.
 
-(3) Osakuomanikul on õigus leppida kokku fondipension, kui talle kuuluvate osakute koguväärtus on väiksem kui 50-kordne rahvapensioni määr.
+(3) Osakuomanikul on õigus kokku leppida fondipension, kui talle kuuluvate kõigi pensionifondide osakute arvu ja nende puhasväärtuse korrutamisel saadav summa (edaspidi osakute koguväärtus) on enne esimese pensionilepingu sõlmimist väiksem kui 50-kordne rahvapensioni määr. Osakute koguväärtuse määramisel ei võeta arvesse osakuid, mille tagasivõtmine on investeerimisfondide seaduse alusel keelatud.
 
 (4) Osakuomanikul on õigus leppida kokku fondipension ka juhul, kui ta kasutab käesoleva seaduse § 41 lõikes 6 sätestatud õigust.
 
