@@ -30,6 +30,10 @@
 
   - 11. jaotis Lapsehoiuteenus
 
+  - 12. jaotis Asendushooldusteenus
+
+  - 13. jaotis Järelhooldusteenus
+
 3. peatükk Riigi korraldatav abi
 
 - 1. jagu Abivahendi ostmisel või üürimisel tasu maksmise kohustuse riigi poolt ülevõtmine
@@ -68,13 +72,17 @@
 
   - 6. jaotis Ööpäevaringne erihooldusteenus
 
-- 4. jagu Isiku nõusolekuta hooldamine
+- 4. jagu Täisealise isiku nõusolekuta hooldamine
 
 - 5. jagu Lapsehoiuteenus
 
 - 6. jagu Asenduskoduteenus
 
+- 6¹. jagu Asendushooldusteenuse osutamine saatjata alaealisele välismaalasele
+
 - 7. jagu Lapse hooldamine perekonnas
+
+- 7¹. jagu Kinnise lasteasutuse teenus
 
 - 8. jagu Toimetulekutoetus
 
@@ -83,6 +91,8 @@
 - 9¹. jagu Üksi elava pensionäri toetus
 
 - 10. jagu Sotsiaaltoetus välisriigist Eestisse elama asunud Eesti kodanikule või eesti rahvusest isikule ning tema abikaasale, lastele ja vanematele
+
+- 11. jagu Sotsiaaltoetus sunniviisiliselt tuumakatastroofi tagajärgede likvideerimisele saadetud isikutele
 
 4. peatükk Andmekogu
 
