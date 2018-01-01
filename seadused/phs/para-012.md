@@ -2,9 +2,9 @@
 
 (1) Sotsiaalkindlustusamet peatab perehüvitiste maksmise, kui laps eraldatakse perest.
 
-(2) Sotsiaalkindlustusamet peatab perehüvitiste maksmise, kui valla- või linnavalitsus on paigutanud lapse asenduskodusse enne kohtumääruse tegemist.
+(2) [Kehtetu]
 
-(3) Sotsiaalkindlustusamet jätkab perehüvitiste maksmist lapse vanemale, kui käesoleva paragrahvi lõikes 1 või 2 nimetatud põhjus on ära langenud.
+(3) Sotsiaalkindlustusamet jätkab perehüvitiste maksmist lapse vanemale, kui käesoleva paragrahvi lõikes 1 nimetatud põhjus on ära langenud.
 
 (4) Sotsiaalkindlustusamet peatab perehüvitiste maksmise, kui perehüvitiste saaja viibib kinnipeetava, arestialuse või vahistatuna kinnipidamisasutuses, välja arvatud käesoleva seaduse § 30 lõikes 6 sätestatud juhul. Perehüvitiste maksmist jätkatakse teisele taotlejale käesolevas seaduses sätestatud tingimustel.
 

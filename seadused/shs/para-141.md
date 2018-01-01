@@ -10,7 +10,7 @@
 
 - 4) sotsiaalhoolekandealase teabe ja statistika kogumine.
 
-(2) Vabariigi Valitsus kehtestab määrusega sotsiaalteenuste ja -toetuste andmeregistri põhimääruse, milles sätestatakse:
+(2) Valdkonna eest vastutav minister kehtestab määrusega sotsiaalteenuste ja -toetuste andmeregistri põhimääruse, milles sätestatakse:
 
 - 1) andmekogu volitatud töötleja;
 

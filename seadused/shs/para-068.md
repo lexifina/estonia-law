@@ -16,6 +16,8 @@
 
 - 6) kutseseaduse alusel antud tegevusterapeudi kutse, riiklikult tunnustatud kõrgharidus tegevusteraapias või sellele vastav kvalifikatsioon;
 
+- 6¹) kutseseaduse alusel antud muusikaterapeudi kutse, riiklikult tunnustatud kõrgharidus muusikateraapias või sellele vastav kvalifikatsioon;
+
 - 7) kutseseaduse alusel antud loovterapeudi kutse, riiklikult tunnustatud kõrgharidus kunstiteraapias (loovteraapias) või sellele vastav kvalifikatsioon või
 
 - 8) kutseseaduse alusel antud eripedagoogi kutse, riiklikult tunnustatud kõrgharidus eripedagoogikas või sellele vastav kvalifikatsioon.

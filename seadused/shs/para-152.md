@@ -1,28 +1,20 @@
 # § 152. Sotsiaalteenuse osutaja tegevusloa taotlemine
 
-(1) Sotsiaalteenuse osutaja tegevusloa taotluse lahendab:
+(1) Sotsiaalteenuse osutaja tegevusloa taotluse lahendab käesoleva seaduse §-s 151 nimetatud teenuste osutamiseks Sotsiaalkindlustusamet tegevusloa andmise või andmisest keeldumisega 30 päeva jooksul taotluse esitamisest arvates.
 
-- 1) käesoleva seaduse § 151 punktides 1–4 nimetatud teenuste osutamiseks maavanem;
-
-- 2) käesoleva seaduse § 151 punktides 5–9 nimetatud teenuste osutamiseks Sotsiaalkindlustusamet.
-
-(2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud taotlus esitatakse:
-
-- 1) füüsilise isiku puhul tema rahvastikuregistrijärgse elukoha maavanemale ja juriidilise isiku puhul tema asukohajärgsele maavanemale, kui lapsehoiuteenust soovitakse osutada lapsehoiuteenust saava lapse eluruumis;
-
-- 2) kõigil muudel juhtudel tegevuskohajärgsele maavanemale.
+(2) [Kehtetu]
 
 (3) Sotsiaalteenuse osutaja tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele järgmised andmed:
 
 - 1) nende isikute arv, kellele taotleja soovib tegevuskohas teenust osutada;
 
-- 2) esmase tegevusloa taotlemise korral hooldustöötajate, turvakodus teenust vahetult osutavate isikute, tegevusjuhendajate, lapsehoidjate, kasvatusala töötajate või perevanemate kirjalik nõusolek tegevusluba taotleva teenuse osutaja juurde tööle asumiseks.
+- 2) esmase tegevusloa taotlemise korral hooldustöötajate, turvakodus teenust vahetult osutavate isikute, tegevusjuhendajate, lapsehoidjate, kasvatajate või perevanemate kirjalik nõusolek tegevusluba taotleva teenuse osutaja juurde tööle asumiseks.
 
-(4) Turvakoduteenuse, lapsehoiuteenuse või asenduskoduteenuse osutamise tegevusloa taotlemise korral esitab taotleja lisaks käesoleva paragrahvi lõikes 3 nimetatule turvakodus teenust vahetult osutava isiku, lapsehoidja, perevanema või kasvatusala töötaja tervisetõendi nakkushaiguste suhtes tervisekontrolli läbimise kohta.
+(4) Turvakoduteenuse, lapsehoiuteenuse või asendushooldusteenuse osutamise tegevusloa taotlemise korral esitab taotleja lisaks käesoleva paragrahvi lõikes 3 nimetatule turvakodus teenust vahetult osutava isiku, lapsehoidja, perevanema või kasvataja tervisetõendi nakkushaiguste suhtes tervisekontrolli läbimise kohta.
 
-(5) Kui lapsehoiuteenust või asenduskoduteenust soovitakse osutada lapsehoidja või perevanema eluruumides, tuleb esitada lisaks käesoleva paragrahvi lõigetes 3 ja 4 nimetatud dokumentidele:
+(5) Kui lapsehoiuteenust või asendushooldusteenust soovitakse osutada lapsehoidja või perevanema eluruumides, tuleb esitada lisaks käesoleva paragrahvi lõigetes 3 ja 4 nimetatud dokumentidele:
 
-- 1) eluruumi omaniku nõusolek lapsehoiuteenuse või asenduskoduteenuse osutamiseks lapsehoidja või perevanema eluruumides;
+- 1) eluruumi omaniku nõusolek lapsehoiuteenuse või asendushooldusteenuse osutamiseks lapsehoidja või perevanema eluruumides;
 
 - 2) lapsehoidja või perevanemaga ühist eluruumi kasutava täisealise isiku tervisetõend nakkushaiguste suhtes tervisekontrolli läbimise kohta.
 

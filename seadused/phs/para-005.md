@@ -4,6 +4,6 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud hüvitise õiguse tingimuste vastavust kontrollitakse järgmiste andmete alusel:
 
-- 1) isiku üldandmed – isikukood, perekonna- ja eesnimi, elukoha ja kontaktandmed, andmed perekonnaseisu, surma, surnuks tunnistamise, teadmata kadumise või tagaotsimise või eestkoste seadmise või hooldajaks määramise kohta, andmed isikuhooldusõiguse äravõtmise kohta, andmed elamisloa või -õiguse ja kodakondsuse kohta;
+- 1) isiku üldandmed – isikukood, perekonna- ja eesnimi, elukoha ja kontaktandmed, andmed perekonnaseisu, surma, surnuks tunnistamise, teadmata kadumise või tagaotsimise või eestkoste seadmise või sotsiaalhoolekande seaduse tähenduses hoolduspere vanemaks (edaspidi hoolduspere vanem) olemise kohta, andmed isikuhooldusõiguse äravõtmise kohta, andmed elamisloa või -õiguse ja kodakondsuse kohta;
 
 - 2) andmed aja- või asendusteenistuse perioodi kohta.

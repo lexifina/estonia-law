@@ -16,6 +16,8 @@
 
 - 1) riigisisese ja rahvusvahelise lapsendamise korraldamine ning rahvusvahelise lapsendamise komisjoni teenindamine;
 
+- 1¹) hooldusperede sobivuse hindamine ja hooldusperede ettevalmistamisega seotud toimingute tegemine;
+
 - 2) lastekaitsealase statistika kogumine;
 
 - 3) riigi ja kohaliku omavalitsuse üksuse ametiasutuste ja nende ametiisikute ning avalik-õiguslike ja eraõiguslike juriidiliste isikute ööpäevaringne nõustamine abivajava või hädaohus oleva lapse abistamiseks;

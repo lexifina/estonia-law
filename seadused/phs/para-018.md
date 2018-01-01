@@ -18,7 +18,7 @@
 
 (6) Kui lapsehoolduspuhkust kasutab vanema asemel mõni teine isik, on tal õigus lapsehooldustasule suuruses 38,36 eurot iga hooldatava lapse kohta, kuid kokku mitte rohkem kui 115,08 eurot kuus. Vanemale sama lapse kohta selle aja eest lapsehooldustasu ei maksta.
 
-(7) Lapse eestkostjal või hooldajal, kellega on sõlmitud kirjalik perekonnas hooldamise leping, on õigus lapsehooldustasule käesolevas paragrahvis sätestatud tingimustel.
+(7) Lapse eestkostjal või hoolduspere vanemal on õigus lapsehooldustasule käesolevas paragrahvis sätestatud tingimustel.
 
 (8) Lapsehooldustasu ei maksta:
 

@@ -24,7 +24,7 @@
 
 - 11) teenuse osutamise lõpetamisel hindama kirjalikult isikule suunamisotsuses seatud eesmärgi täitmist või selle mittetäitmist ning esitama hinnangu koos selgitusega eesmärgi täitmise või mittetäitmise põhjuste kohta hiljemalt koos viimase arvega Sotsiaalkindlustusametile;
 
-- 12) koostama statistilisi aruandeid käesoleva seaduse § 11 alusel kehtestatud korras ja esitama need tegevuskohajärgsele maavanemale;
+- 12) koostama statistilisi aruandeid erihoolekandeteenuste kohta käesoleva seaduse § 11 lõike 4 alusel kehtestatud korras ja esitama need Sotsiaalkindlustusametile;
 
 - 13) tagama erihoolekandeteenuse osutamise, teenuse osutamiseks vajalike ruumide ja maa-ala vastavuse rahvatervise seaduse alusel kehtestatud erihoolekandeteenuste tervisekaitsenõuetele, kui teenust osutatakse teenuseosutaja omandis või kasutuses oleval maa-alal või ruumides.
 

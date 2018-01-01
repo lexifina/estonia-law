@@ -1,6 +1,6 @@
 # § 25. Peretoetuste taotleja
 
-(1) Peretoetusi taotleb last kasvatav vanem, eestkostja, hooldaja või:
+(1) Peretoetusi taotleb last kasvatav vanem, eestkostja, hoolduspere vanem või:
 
 - 1) vanema asemel lapsehoolduspuhkust kasutav isik;
 
@@ -10,7 +10,7 @@
 
 - 4) iseseisvalt elama asunud üle 18-aastane peretoetustele õigust omav isik;
 
-- 5) elluastumistoetuse taotlemise korral isik, kes vastab käesoleva seaduse § 24 lõikes 1 sätestatud tingimustele;
+- 5) [Kehtetu]
 
 - 6) lapse perest eraldamise korral last kasvatav isik.
 

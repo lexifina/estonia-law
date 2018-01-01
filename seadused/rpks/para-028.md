@@ -26,7 +26,7 @@
 
 - 11) töötamise aeg talus, kui kooskõlas Eesti NSV taluseadusega oli talu maksude maksmisest vabastatud;
 
-- 12) ühel vanematest või vanema abikaasal või eestkostjal või peres hooldajal kaks aastat iga lapse kohta, keda ta on kasvatanud vähemalt kaheksa aastat;
+- 12) ühel vanematest või vanema abikaasal või eestkostjal või hoolduspere vanemal kaks aastat iga lapse kohta, keda ta on kasvatanud vähemalt kaheksa aastat;
 
 - 13) [Kehtetu]
 

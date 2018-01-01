@@ -8,7 +8,7 @@
 
 - 3) üksikvanema lapse toetus;
 
-- 4) eestkostetava või hooldatava lapse toetus;
+- 4) eestkostetava lapse toetus;
 
 - 5) lasterikka pere toetus.
 
@@ -16,6 +16,6 @@
 
 - 1) sünnitoetus;
 
-- 2) lapsendamistoetus;
+- 2) lapsendamistoetus.
 
-- 3) elluastumistoetus.
+- 3) [Kehtetu]
