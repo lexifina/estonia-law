@@ -18,7 +18,9 @@
 
 - 7) aktsiisid;
 
-- 8) raskeveokimaks.
+- 8) raskeveokimaks;
+
+- 9) ettevõtlustulu maks.
 
 (3) Kohalikud maksud kehtestatakse valla- või linnavolikogu määrusega vastavalt kohalike maksude seaduses sätestatud tingimustele.
 

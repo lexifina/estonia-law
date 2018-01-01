@@ -24,7 +24,7 @@
 
 - 1) rahapesu andmebüroole ja Kaitsepolitseiametile rahapesu ja terrorismi rahastamise tõkestamise seaduses ja rahvusvahelise sanktsiooni seaduses ettenähtud juhtudel ja ulatuses;
 
-- 2) Maksu- ja Tolliametile maksukorralduse seaduses, maksualase teabevahetuse seaduses ning tulumaksuseaduse §-s 57² sätestatud juhtudel ja ulatuses;
+- 2) Maksu- ja Tolliametile maksukorralduse seaduses, maksualase teabevahetuse seaduses ja ettevõtlustulu lihtsustatud maksustamise seaduses sätestatud juhtudel ja ulatuses;
 
 - 3) Politsei- ja Piirivalveametile isikut tõendavate dokumentide seaduse § 20⁸ lõikes 3 sätestatud juhtudel ja ulatuses.
 
