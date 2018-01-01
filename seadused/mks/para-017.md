@@ -20,7 +20,7 @@
 
 - 8) käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste tasumiseks kohustatud isik;
 
-- 9) tööturuteenuste ja -toetuste seaduse 4¹. peatükis nimetatud füüsiline isik;
+- 9) [Kehtetu]
 
 - 10) juriidilise isiku staatuseta välismaine isikuteühendus või varakogum;
 
