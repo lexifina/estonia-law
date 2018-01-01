@@ -1,6 +1,6 @@
-# § 40. Sigarettidega kauplemine ettenähtust kõrgema hinnaga
+# § 40. Sigarettide, sigarite ja sigarillodega kauplemine ettenähtust kõrgema hinnaga
 
-(1) Sigarettide jaemüügi eest nende müügipakendile kinnitatud maksumärgile trükitud maksimaalsest jaehinnast kõrgema hinnaga –
+(1) Sigarettide, sigarite või sigarillode jaemüügi eest nende müügipakendile kinnitatud maksumärgile trükitud maksimaalsest jaehinnast kõrgema hinnaga –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
