@@ -1,14 +1,26 @@
 # § 160. Üleminekusätted
 
-(1) Kuni 2019. aasta 31. detsembrini võib asenduskodu pere koosneda kuni kaheksast lapsest.
+(1) Kuni 2019. aasta 31. detsembrini võib perekodu ja asenduskodu pere koosneda kuni kaheksast lapsest.
 
-(2) Kasvatusala töötajal, kes on 2007. aasta 1. jaanuaril töö- või käsunduslepingulises suhtes asenduskoduteenuse osutajaga ja kellel on keskharidus ning kellel tekkis õigus riiklikule vanaduspensionile enne 2012. aasta 1. jaanuari, on õigus töötada nooremkasvataja ametikohal kuni riiklikule vanaduspensionile jäämiseni.
+(1¹) Kohaliku omavalitsuse üksus võib enne 2018. aasta 1. jaanuari sõlmitud perekonnas hooldamise lepinguid jätkata, arvestamata käesoleva seaduse § 45¹¹ lõikes 4 sätestatut, kuni lapse asendushooldusteenuse osutamise vajaduse äralangemiseni, lapse 18-aastaseks saamiseni või § 45⁹ lõikes 2 nimetatud ajani, kui see on lapse huvidest lähtuvalt vajalik.
 
-(3) Kuni 2017. aasta 31. detsembrini võib erihoolekandeteenust osutada tegevusjuhendaja, kellel on vähemalt põhiharidus, kes on registreerunud käesoleva seaduse § 86 lõike 7 alusel kehtestatud kava kohasele koolitusele ning kes vastab nimetatud paragrahvi lõikes 3 sätestatud nõudele.
+(1²) Enne 2018. aasta 1. jaanuari sõlmitud asenduskoduteenuse osutamise lepingud kehtivad edasi, need loetakse sõlmituks kohaliku omavalitsuse üksuse ja asendushooldusteenuse osutaja vahel ning nende sisu tuleb viia vastavusse käesoleva seaduse nõuetega 2018. aasta 31. detsembriks.
 
-(4) Kuni 2017. aasta 31. detsembrini võib erihoolekandeteenust kohtumäärusega hoolekandeasutusse paigutatud isikule osutada tegevusjuhendaja, kes vastab käesoleva paragrahvi lõikes 3 nimetatud nõuetele ja kes on registreerunud käesoleva seaduse § 86 lõike 7 alusel kehtestatud kava kohasele täienduskoolitusele tööks suurema ohtlikkusastmega isikutega.
+(1³) Teiste seaduste rakendamisel käsitatakse hoolduspere vanemana ka käesoleva seaduse kuni 2017. aasta 31. detsembrini kehtinud redaktsioonis nimetatud lapse perekonnas hooldajat.
 
-(5) Kuni 2017. aasta 31. detsembrini võib sügava liitpuudega või ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega isikule teenust osutada lisaks käesoleva seaduse § 86 lõikes 6 nimetatud tegevusjuhendajale ka tegevusjuhendaja, kes vastab vähemalt ühele nimetatud paragrahvi lõikes 1 kehtestatud nõudele, lõikes 3 kehtestatud nõudele ning kes on registreerunud käesoleva seaduse § 86 lõike 7 alusel kehtestatud kava kohasele täienduskoolitusele tööks sügava liitpuudega või ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega isikutega.
+(1⁴) Enne 2018. aasta 1. jaanuari välja antud asenduskoduteenuse tegevusloa alusel asenduskoduteenust osutanud teenuseosutaja võib jätkata sama tegevusloa alusel asendushooldusteenuse osutamist perekodus ja asenduskodus.
+
+(1⁵) Käesoleva seaduse § 45¹³ lõike 1 punktis 12 nimetatud täienduskoolituse nõue peab olema täidetud 2020. aasta 31. detsembriks.
+
+(1⁶) Enne 2018. aasta 1. jaanuari asenduskodusse suunatud ja seal täisealiseks saanud isikud võivad asendushooldusel viibida käesoleva seaduse §-s 45¹⁶ nimetatud tingimustel kuni 2018. aasta 31. detsembrini.
+
+(2) [Kehtetu]
+
+(3) Kuni 2019. aasta 31. detsembrini võib erihoolekandeteenust osutada tegevusjuhendaja, kellel on vähemalt põhiharidus, kes on registreerunud käesoleva seaduse § 86 lõike 7 alusel kehtestatud kava kohasele koolitusele ning kes vastab nimetatud paragrahvi lõikes 3 sätestatud nõudele.
+
+(4) Kuni 2019. aasta 31. detsembrini võib erihoolekandeteenust kohtumäärusega hoolekandeasutusse paigutatud isikule osutada tegevusjuhendaja, kes vastab käesoleva paragrahvi lõikes 3 nimetatud nõuetele ja kes on registreerunud käesoleva seaduse § 86 lõike 7 alusel kehtestatud kava kohasele täienduskoolitusele tööks suurema ohtlikkusastmega isikutega.
+
+(5) Kuni 2019. aasta 31. detsembrini võib sügava liitpuudega või ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega isikule teenust osutada lisaks käesoleva seaduse § 86 lõikes 6 nimetatud tegevusjuhendajale ka tegevusjuhendaja, kes vastab vähemalt ühele nimetatud paragrahvi lõikes 1 kehtestatud nõudele, lõikes 3 kehtestatud nõudele ning kes on registreerunud lõike 7 alusel kehtestatud kava kohasele täienduskoolitusele tööks sügava liitpuudega või ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega isikutega.
 
 (6) Enne 2009. aasta 1. jaanuari läbitud täienduskoolitus tööks suurema ohtlikkusastmega isikutega on võrdsustatud § 86 lõikes 7 nimetatud koolitusega.
 
@@ -55,3 +67,25 @@
 (25) Käesoleva seaduse § 101 lõike 2 punktis 2 ja lõike 3 punktis 2 sätestatud puuduva töövõime tingimus on täidetud ka isikul, kellel on tuvastatud töövõime kaotus vähemalt 90 protsenti.
 
 (26) Sotsiaalkindlustusamet on kohustatud kandma käesoleva seaduse § 144 lõike 6 punktis 3 nimetatud ning 2017. aasta 1. jaanuari seisuga aktiivsete juhtumite andmed sotsiaalteenuste ja -toetuste andmeregistrisse hiljemalt 2017. aasta 31. detsembriks.
+
+(27) Alaealiste komisjonide menetluses olevad alaealise õigusrikkumise asjad, mida ei ole 2018. aasta 1. jaanuariks lõpetatud, antakse üle lapse elukohajärgsele kohaliku omavalitsuse üksusele, kes menetleb neid lastekaitseseaduse 6. peatükis sätestatud alustel.
+
+(28) Järelevalve teostamist alaealiste komisjoni tehtud otsuse alusel mõjutusvahendi määramisest tulenevate kohustuste täitmise üle jätkab kuni mõjutusvahendi kohaldamise tähtaja lõpuni isik, kellele alaealiste komisjon on pannud järelevalve kohustuse.
+
+(29) Enne 2018. aasta 1. jaanuari kasvatuse eritingimusi vajavate õpilaste kooli suunatud lastele jätkatakse nimetatud koolis viibimise mõjutusvahendi või kohtumääruse alusel ööpäevaringse erihoolekandeteenuse kohaldamist. Pärast 2018. aasta 1. jaanuari kohaldatakse kasvatuse eritingimusi vajavate õpilaste koolis viibimisele ning kohtumääruse alusel ööpäevaringsel erihoolekandeteenusel viibimisele kinnise lasteasutuse teenuse regulatsiooni.
+
+(30) Käesoleva seaduse § 65 alusel sõlmitud tasu maksmise kohustuse ülevõtmise leping, mis on sõlmitud alaealise kohta, kellele on mõjutusvahendina määratud sotsiaalse rehabilitatsiooni teenuse osutamine, kehtib lepingu tähtaja lõpuni.
+
+(31) Kohaliku omavalitsuse üksus on kohustatud kandma käesoleva seaduse § 144 lõike 1 punktides 11–14 nimetatud ning 2020. aasta 1. jaanuari seisuga kehtivad andmed sotsiaalteenuste ja -toetuste andmeregistrisse 2021. aasta 31. detsembriks.
+
+(32) Sotsiaalteenuse osutaja, keda rahastatakse riigi- või kohaliku omavalitsuse üksuse eelarvest, on kohustatud kandma käesoleva seaduse § 144 lõike 1 punktis 11 nimetatud ning 2020. aasta 1. jaanuari seisuga kehtivad andmed sotsiaalteenuste ja -toetuste andmeregistrisse 2021. aasta 31. detsembriks.
+
+(33) Enne 2018. aasta 1. jaanuari esitatud vajaduspõhise peretoetuse taotlusi menetleb, toetuse määrab ja toetust maksab kohaliku omavalitsuse üksus enne 2018. aasta 1. jaanuari kehtinud tingimustel ja korras.
+
+(34) 2018. aastal vajaduspõhise peretoetuse maksete väljamaksmise korral on nendel kuudel toimetulekutoetuse arvestamisel perekonna iga lapse toimetulekupiir võrdne perekonna esimese liikme toimetulekupiiriga.
+
+(35) 2018. aastal riigieelarvest kohaliku omavalitsuse üksusele vajaduspõhise peretoetuse maksmise kulude hüvitamiseks lahutatakse kohaliku omavalitsuse üksuse jooksvale eelarveaastale eelnenud aasta kuludest eelmistel aastatel saadud vahendite jääk ning tulemus jagatakse neljaga.
+
+(36) 2018. aastal ei tehta riigieelarvest kohaliku omavalitsuse üksusele väljamakseid vajaduspõhise peretoetuse menetlemise ja väljamaksmise kulude hüvitamiseks.
+
+(37) Kohaliku omavalitsuse üksus võib 2018. aastal hüvitatud vajaduspõhise peretoetuse maksmise kulude jääki kasutada toimetulekutoetuse maksmiseks. Alates 2019. aastast võetakse riigieelarvest kohaliku omavalitsuse üksusele toimetulekutoetuse maksmise kulude hüvitamisel arvesse ka vajaduspõhise peretoetuse maksmise kulude jääk.
