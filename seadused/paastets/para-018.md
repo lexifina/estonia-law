@@ -1,6 +1,6 @@
 # § 18. Päästeteenistuja riiklik vanaduspension
 
-(1) Päästeteenistujale kindlustatakse riiklik vanaduspension riikliku pensionikindlustuse seaduse alusel, arvestades käesolevas seaduses sätestatud erisusi.
+(1) Päästeteenistuja riiklikule vanaduspensionile kohaldatakse riikliku pensionikindlustuse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (2) Riiklikke vanaduspensione suurendatakse järgmiselt:
 

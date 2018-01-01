@@ -2,6 +2,8 @@
 
 (1) Käesoleva seaduse alusel saadavat rahalist hüvitist makstakse iga kuu jooksva kuu eest sotsiaalseadustiku üldosa seaduse §-s 28 sätestatud korras, välja arvatud posti teel kojukandega Eestis makstud riiklik pension, mille kulud kannab pensionär.
 
+(1¹) Välisriigis elava isiku kirjaliku avalduse alusel võib pensioni maksta üks kord kvartalis või üks kord poolaastas tagantjärele.
+
 (2) [Kehtetu]
 
 (3) [Kehtetu]

@@ -2,7 +2,9 @@
 
 (1) Riikliku pensioni taotleja esitab pensioniavalduse Sotsiaalkindlustusametile.
 
-(1¹) Pensionitaotleja elukohaks on rahvastikuregistrisse kantud elukoht.
+(1¹) [Kehtetu]
+
+(1²) Välisriigis elav või välisriiki elama asuv isik, kes soovib varem määratud pensioni maksmist välisriiki, esitab Sotsiaalkindlustusametile kirjaliku avalduse.
 
 (2) Pensioniavaldusele kantakse avaldaja ees- ja perekonnanimi, isikukood või sünniaeg, elukoha ja kontaktandmed, andmed taotletava pensioni liigi kohta, andmed välisriigist pensioni saamise ja töötamise kohta, andmed lapse kasvatamise ja hooldamise kohta, märge otsuse teatavakstegemise ja pensioni väljamaksmise viisi kohta, andmed isiku pensioniõiguslikku staaži tõendavate dokumentide kohta, avalduse esitamise kuupäev ja kinnitus pensioniavalduse esitamise kohta.
 

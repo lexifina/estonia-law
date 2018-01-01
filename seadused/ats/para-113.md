@@ -30,7 +30,7 @@
 
 (8) Riikliku vanaduspensioni suurendust makstakse riigieelarve vahenditest Sotsiaalministeeriumi eelarve kaudu.
 
-(9) Käesolevas paragrahvis sätestatud vanaduspensioni suurenduse maksmisel rakendatakse riikliku pensionikindlustuse seaduse sätteid, kui käesolevas seaduses ei sätestata teisiti.
+(9) Riikliku vanaduspensioni suurendusele kohaldatakse riikliku pensionikindlustuse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (10) Isik, kes vabastatakse teenistusest käesoleva seaduse § 95 alusel tahtlikult toimepandud kuriteo eest süüdimõistva kohtuotsuse jõustumise tõttu, kaotab õiguse käesolevas seaduses sätestatud riikliku vanaduspensioni suurendusele teenistusstaaži alusel.
 

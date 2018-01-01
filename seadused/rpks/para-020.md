@@ -22,9 +22,11 @@
 
 - 2) isikul, kes on last vanema abikaasana või kasuvanemana kasvatanud ja ülal pidanud vähemalt kaheksa aastat.
 
-(4) Käesoleva paragrahvi lõikes 2 või 3 nimetatud isikutele määratakse toitjakaotuspension, kui toitjal oli surma päevaks pensionistaaž, mis oleks olnud vajalik temale vanaduspensioni (§ 7) määramiseks, või vastavalt vanusele järgmine Eestis omandatud pensionistaaž:
+(4) Käesoleva paragrahvi lõikes 2 või 3 nimetatud isikule määratakse toitjakaotuspension, kui toitjal oli surma päevaks pensionistaaž, mis oleks olnud vajalik temale vanaduspensioni (§ 7) määramiseks, või järgmine vanusele vastav Eestis omandatud pensionistaaž:
 
-(4¹) Toitjakaotuspensioni määramiseks käesoleva paragrahvi lõikes 4 sätestatud pensionistaaži nõuet ei ole, kui toitja suri töövigastuse või kutsehaiguse tagajärjel.
+(4¹) Toitjakaotuspensioni määramiseks käesoleva paragrahvi lõikes 4 sätestatud pensionistaaži nõuet ei ole, kui toitja suri Eesti õigusaktide alusel tuvastatud tööõnnetuse või kutsehaiguse tagajärjel.
+
+(4²) Käesoleva paragrahvi lõikes 2 või 3 nimetatud isikule, kelle toitja vanus surma päeval oli kuni 24 aastat, määratakse toitjakaotuspension, kui toitja oli elanud Eestis käesoleva seaduse § 4 lõike 1 punktis 1 või 2 nimetatud alusel vähemalt ühe aasta vahetult enne surma või kui toitjal oli vähemalt ühe aasta pikkune Eestis omandatud pensionistaaž.
 
 (5) Käesolevas paragrahvis sätestatud tingimustel määratakse toitjakaotuspension ka juhul, kui toitja on teadmata kadunud ja politsei on tema suhtes algatanud teadmata kadunud isiku asukoha tuvastamise menetluse ning politsei ei ole suutnud tema asukohta kindlaks teha 12 kuu jooksul.
 
@@ -35,3 +37,5 @@
 (6²) Käesoleva paragrahvi lõike 5 alusel makstakse toitjakaotuspensioni kuni toitja asukoha kindlakstegemiseni või surnuks tunnistamiseni, kuid mitte kauem kui viis aastat.
 
 (7) [Kehtetu]
+
+(8) Toitjakaotuspensioni käesoleva seaduse alusel ei määrata ning määratud toitjakaotuspensioni maksmine lõpetatakse, kui isik saab mõne teise riigi vanadus-, töövõimetus- või rahvapensioni.
