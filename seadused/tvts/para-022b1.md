@@ -22,7 +22,9 @@
 
 - 10) peretoetuste ja vanemahüvitiste määramiseks ja maksmiseks teises Euroopa Liidu või Euroopa Majanduspiirkonna riigis või Šveitsis elavale isikule – määratud ja makstud töövõimetoetuse andmeid;
 
-- 11) eriseadustes sätestatud töövõime ulatuse ja teenistusülesannete või muude seaduses sätestatud ülesannete täitmisel saadud vigastuse või tekkinud haiguse vahelise seose tuvastamiseks – töövõime hindamisel antud eksperdiarvamust ja töövõime hindamise otsuse andmeid.
+- 11) eriseadustes sätestatud töövõime ulatuse ja teenistusülesannete või muude seaduses sätestatud ülesannete täitmisel saadud vigastuse või tekkinud haiguse vahelise seose tuvastamiseks – töövõime hindamisel antud eksperdiarvamust ja töövõime hindamise otsuse andmeid;
+
+- 12) õppetoetuste ja õppelaenu seaduse § 22 lõikes 2 sätestatud riigitagatise saamise õiguse kindlakstegemiseks – töövõime hindamise otsuse andmeid.
 
 (2) Töötukassal on õigus saada Sotsiaalkindlustusametilt õigusaktides sätestatud ülesannete täitmiseks järgmisi andmeid:
 
