@@ -1,6 +1,6 @@
 # § 100. Püsiasustusega väikesaare kohaliku omavalitsuse üksuse õigus maapõue kasutamiseks
 
-(1) Maavara ning maavarana arvele võtmata kivimit ja setendit on püsiasustusega väikesaarte seaduse § 2 punktis 3 nimetatud väikesaare (edaspidi püsiasustusega väikesaare) kohaliku omavalitsuse üksusel või tema volitatud isikul õigus sellel püsiasustusega väikesaarel asuvalt kinnisasjalt võtta kaevandamisloata kohaliku omavalitsuse üksuse ülesannete täitmise eesmärgil, kui seadus ei sätesta teisiti.
+(1) Maavara ning maavarana arvele võtmata kivimit ja setendit on püsiasustusega väikesaarte seaduse § 2¹ lõike 1 alusel väikesaarte nimistusse arvatud väikesaare (edaspidi püsiasustusega väikesaare) kohaliku omavalitsuse üksusel või tema volitatud isikul õigus sellel püsiasustusega väikesaarel asuvalt kinnisasjalt võtta kaevandamisloata kohaliku omavalitsuse üksuse ülesannete täitmise eesmärgil, kui seadus ei sätesta teisiti.
 
 (2) Kui kinnisasi, kust maavara ning maavarana arvele võtmata kivimit ja setendit soovitakse võtta, ei kuulu püsiasustusega väikesaare kohaliku omavalitsuse üksusele, on maavara ning maavarana arvele võtmata kivimi ja setendi võtmiseks vaja kinnisasja omaniku kirjalikku nõusolekut.
 
