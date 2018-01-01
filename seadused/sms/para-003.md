@@ -2,7 +2,7 @@
 
 Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimetatud isikutele makstud summasid või antud soodustusi:
 
-- 1) tulumaksuseaduse § 13 lõike 3 punktides 1–2¹, 6 ja 14 ning § 31 lõike 1 punktides 7 ja 8 nimetatud väljamakseid;
+- 1) tulumaksuseaduse § 13 lõike 3 punktides 1–2³, 6 ja 14 ning § 31 lõike 1 punktides 7 ja 8 nimetatud väljamakseid;
 
 - 2) väljamakseid Eesti välisesindustes töötavatele asukohariigi elanikele, kui välislepinguga ei ole sätestatud teisiti;
 
@@ -34,4 +34,6 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 16) politsei ja piirivalve seaduse § 37¹ lõike 8¹ alusel makstavat politseiametniku vormiriietuse hüvitist;
 
-- 17) tulumaksuseaduse § 13 lõike 3 punktis 17 nimetatud hüvitist.
+- 17) tulumaksuseaduse § 13 lõike 3 punktis 17 nimetatud hüvitist;
+
+- 18) haigestumise või vigastuse teise kuni kaheksanda päeva kohta arvestatud ning töötervishoiu ja tööohutuse seaduse §-s 12² sätestatud tingimustele vastavat arvestuslikku haigushüvitist, mis vastab füüsilisest isikust ettevõtja eelmise aasta kalendripäeva keskmisele sotsiaalmaksuga maksustatavale tulule, arvestades käesoleva seaduse § 2 lõikes 5 sätestatut.

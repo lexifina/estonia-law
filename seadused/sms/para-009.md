@@ -22,15 +22,25 @@
 
 (3) Füüsilisest isikust ettevõtja on kohustatud:
 
-- 1) tasuma maksustamisperioodi kestel sotsiaalmaksu avansiliste maksetena Maksu- ja Tolliameti pangakontole iga kvartali kolmanda kuu 15. kuupäevaks jooksva kvartali eest kolmekordse käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud summa, välja arvatud isik, kes on kogu kvartali jooksul olnud riikliku pensioni saaja või osalise või puuduva töövõimega isik, ning käesoleva paragrahvi lõigetes 4, 5 ja 5¹ sätestatud juhtudel;
+- 1) tasuma maksustamisperioodi kestel sotsiaalmaksu avansiliste maksetena Maksu- ja Tolliameti pangakontole iga kvartali kolmanda kuu 15. kuupäevaks jooksva kvartali eest kolmekordse käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud summa, välja arvatud isik, kes on kogu kvartali jooksul olnud riikliku pensioni saaja või osalise või puuduva töövõimega isik või kindlustatud isikuga võrdsustatud isik ravikindlustuse seaduse § 5 lõike 4 punkti 5 alusel, ning käesoleva paragrahvi lõigetes 4, 5 ja 5¹ sätestatud juhtudel;
 
 - 2) tasuma käesoleva paragrahvi lõike 6 punktis 1 nimetatud juurdemaksmisele kuuluva maksusumma 1. oktoobriks Maksu- ja Tolliameti pangakontole.
 
-(4) Kui füüsilisest isikust ettevõtja eest maksab käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali jooksul sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn, vald või juriidiline isik, võib tema makstavate avansiliste maksete summa olla kolm korda väiksem käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummast, kui tööandja või § 6 alusel riigi, linna, valla või juriidilise isiku poolt eelnimetatud kvartali jooksul tema eest ja tema poolt avansiliste maksetena makstav sotsiaalmaksu summa kokku on võrdne kolmekordse käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummaga.
+(4) Kui füüsilisest isikust ettevõtja eest maksab sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn, vald või juriidiline isik, võib tema makstavate avansiliste maksete summa olla väiksem kui kolmekordselt käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusumma, kui tööandja või § 6 alusel riigi, linna, valla või juriidilise isiku poolt maksustamisperioodi jooksul tema eest ja avansiliste maksetena tema poolt makstav sotsiaalmaksu summa kokku on võrdne kolmekordselt käesoleva seaduse §-s 2¹ nimetatud kuumääralt arvutatud maksusummaga. Tööandja või käesoleva seaduse § 6 alusel riigi, linna, valla või juriidilise isiku makstavat sotsiaalmaksu arvestatakse summeeritult alates kalendriaasta algusest.
 
-(5) Avansilisi makseid makstakse proportsionaalselt kuude arvuga, mille kestel isik oli registreeritud füüsilisest isikust ettevõtjana, või riikliku pensioni saajaks või osalise või puuduva töövõimega isikuks saamisele eelnenud kuude arvuga juhul, kui füüsilisest isikust ettevõtja on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel kantud äriregistrisse või kustutatud äriregistrist või saanud riikliku pensioni saajaks või osalise või puuduva töövõimega isikuks.
+(5) Füüsilisest isikust ettevõtja maksab sotsiaalmaksu avansilisi makseid proportsionaalselt:
 
-(5¹) Füüsilisest isikust ettevõtja, kes on äriseadustiku § 3 lõike 3 kohaselt teatanud äriregistri pidajale tegevuse peatamisest või ajutise või hooajalise tegevuse algus- ja lõppkuupäeva, ning notar, vandetõlk ja kohtutäitur, kelle kohta on maksukorralduse seaduse § 20¹ kohaselt teatatud Maksu- ja Tolliametile samad andmed, maksavad avansilisi makseid proportsionaalselt ettevõtlusega tegelemise kuude arvuga.
+- 1) füüsilisest isikust ettevõtjana registreeritud päevade arvuga, kui füüsilisest isikust ettevõtja on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel kantud äriregistrisse või kustutatud äriregistrist;
+
+- 2) riikliku pensioni saajaks või osalise või puuduva töövõimega isikuks saamisele eelnenud päevade arvuga, kui ta on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel saanud riikliku pensioni saajaks või osalise või puuduva töövõimega isikuks;
+
+- 3) riikliku pensioni saaja või osalise või puuduva töövõimega isiku staatuse lõppemisele järgnenud päevade arvuga, kui tal on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel lõppenud õigus saada riiklikku pensioni või osalise või puuduva töövõimega isiku staatus;
+
+- 4) ravikindlustuse seaduse § 5 lõike 4 punkti 5 alusel kindlustatud isikuga võrdsustatud isiku staatuse tekkimisele eelnenud päevade arvuga, kui tal on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel tekkinud õigus olla võrdsustatud isik ravikindlustuse seaduse § 5 lõike 4 punkti 5 alusel;
+
+- 5) ravikindlustuse seaduse § 5 lõike 4 punkti 5 alusel kindlustatud isikuga võrdsustatud isiku staatuse lõppemisele järgnenud päevade arvuga, kui tal on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel lõppenud õigus olla võrdsustatud isik ravikindlustuse seaduse § 5 lõike 4 punkti 5 alusel.
+
+(5¹) Füüsilisest isikust ettevõtja, kes on äriseadustiku § 3 lõike 3 kohaselt teatanud äriregistri pidajale tegevuse peatamisest või ajutise või hooajalise tegevuse algus- ja lõppkuupäeva, ning notar, vandetõlk ja kohtutäitur, kelle kohta on maksukorralduse seaduse § 20¹ kohaselt teatatud Maksu- ja Tolliametile samad andmed, maksavad avansilisi makseid proportsionaalselt ettevõtlusega tegelemise päevade arvuga.
 
 (6) Maksu- ja Tolliamet on kohustatud:
 

@@ -9,3 +9,5 @@
 (4) Füüsilisest isikust ettevõtja võib omatoodetud töötlemata põllumajandussaaduste, samuti talle kuuluvalt kinnisasjalt saadud metsamaterjali võõrandamisest saadud tulust, millest on tehtud lõikes 1 nimetatud mahaarvamised, maksustamisperioodil täiendavalt maha arvata kuni 2877 eurot.
 
 (5) Töötlemiseks lõike 4 tähenduses ei loeta põllumajandussaaduste puhastamist, sorteerimist, tükeldamist, kuivatamist, jahutamist ja pakendamist.
+
+(6) Ettevõtlusega seotud kuluna käsitatakse ka füüsilisest isikust ettevõtja enda tervise edendamiseks tehtud kulusid ja ajutiselt välisriigis ettevõtlusega tegeledes tehtud dokumentaalselt tõendatud isiklikke toitlustamise kulusid § 33 lõigetes 4 ja 5 sätestatud tingimustel.
