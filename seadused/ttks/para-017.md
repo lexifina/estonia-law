@@ -8,7 +8,7 @@
 
 (3) Valdkonna eest vastutav minister kehtestab:
 
-- 1) riigieelarvest rahastatavate kiirabibrigaadide arvu;
+- 1) käesoleva seaduse alusel rahastatavate kiirabibrigaadide arvu;
 
 - 2) [Kehtetu]
 
@@ -20,47 +20,17 @@
 
 - 6) [Kehtetu]
 
-(4) Terviseamet:
+(4) Kiirabi osutatakse käesolevas seaduses ja teistes õigusaktides sätestatud nõuetest lähtudes ning käesoleva seaduse § 17² lõike 1 alusel sõlmitud halduslepingus kokkulepitud tingimustel.
 
-- 1) korraldab kiirabiteenuse tellimist ja sõlmib kiirabibrigaadi pidajaga kuni viieks aastaks halduslepingu, lähtudes halduskoostöö seaduses sätestatud tingimustest. Kiirabibrigaadi pidajaga, kellega sõlmitakse leping esmakordselt, sõlmitakse leping kuni kolmeks aastaks;
+(4¹) [Kehtetu]
 
-- 2) kinnitab riigieelarvest rahastatavate kiirabibrigaadide teeninduspiirkondade arvu ja paiknemise ning kiirabibrigaadide jaotuse teeninduspiirkondade kaupa;
+(4²) [Kehtetu]
 
-- 3) korraldab kiirabibrigaadide ajutist asendamist.
+(4³) [Kehtetu]
 
-- 4) [Kehtetu]
+(4⁴) [Kehtetu]
 
-(4¹) Kiirabi osutamise lepingu sõlmimise, lepingu uuendamise ning lepingu tähtaja üle otsustamisel arvestab Terviseamet järgmiste asjaoludega:
-
-- 1) kiirabi osutamiseks nõutava tegevusloa kehtivuse tähtaeg;
-
-- 2) konkreetse teeninduspiirkonna vajadus kiirabiteenuse järele;
-
-- 3) kiirabibrigaadi pidaja jätkusuutlikkus;
-
-- 4) kiirabiteenuse kvaliteet ja tingimused;
-
-- 5) tervishoiuteenuste osutamist reguleerivate õigusaktide nõuetekohane täitmine kiirabibrigaadi pidaja poolt;
-
-- 6) käesoleva paragrahvi lõike 3 punkti 1 alusel kehtestatud kiirabibrigaadide arv.
-
-(4²) Kiirabibrigaadi pidajaga, kes on osutanud teenust vastavalt käesoleva paragrahvi lõikes 4¹ ja halduslepingus sätestatud tingimustele, sõlmib Terviseamet uue lepingu. Kiirabibrigaadi pidaja ja Terviseamet võivad lepingut muuta üksnes käesoleva paragrahvi lõikes 4¹ sätestatud asjaolusid arvestades.
-
-(4³) Terviseamet ei ole kohustatud sõlmima kiirabi osutamise lepingut kõigi kiirabibrigaadi pidajatega.
-
-(4⁴) Terviseamet korraldab avaliku konkursi kiirabi osutaja valikuks, kui esineb vähemalt üks järgmistest tingimustest:
-
-- 1) teenust seni osutanud kiirabibrigaadi pidaja loobub teenuse osutamisest ja konkreetses teeninduspiirkonnas säilib vajadus kiirabiteenuse järele endises mahus;
-
-- 2) Terviseamet otsustab teenust seni osutanud kiirabibrigaadi pidajaga lepingut mitte sõlmida või lõpetab lepingu seoses kiirabibrigaadi pidaja või tema poolt osutatava teenuse mittevastavusele käesoleva seadusega kehtestatud nõuetele;
-
-- 3) Terviseamet on kiirabibrigaadi pidaja kiirabi osutamise tegevusloa kehtetuks tunnistanud;
-
-- 4) muudetakse teeninduspiirkondade jaotust;
-
-- 5) ajutine asendamine kestab rohkem kui 30 päeva.
-
-(4⁵) Konkurss kuulutatakse välja 15 päeva jooksul käesoleva paragrahvi lõikes 4⁴ nimetatud asjaolu ilmnemisest arvates. Kuni konkursi võitjaga lepingu sõlmimiseni korraldab Terviseamet vajaduse korral teenuse osutamise ajutise asendamise kaudu.
+(4⁵) [Kehtetu]
 
 (5) Häirekeskusel on õigus suunata kiirabibrigaad abi kohese kättesaadavuse tagamiseks teise teeninduspiirkonda.
 
