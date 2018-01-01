@@ -1,3 +1,3 @@
-# § 43¹.
+# § 43¹. Kaitsevägi
 
 [Kehtetu]
