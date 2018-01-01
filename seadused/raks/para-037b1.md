@@ -1,8 +1,8 @@
-# § 37¹. Vähemalt 19-aastasele kindlustatud isikule hambaraviteenuse osutajaga ravi rahastamise lepingu sõlmimise tingimused
+# § 37¹. Vähemalt 19-aastasele kindlustatud isikule hambaravi- ja hambaproteesiteenuse osutajaga ravi rahastamise lepingu sõlmimise tingimused
 
-(1) Haigekassa sõlmib kindlustatud isikult käesoleva seaduse § 29 lõikes 2 sätestatud hambaraviteenuse eest tasu maksmise kohustuse ülevõtmiseks hambaraviteenuse osutamise tegevusluba omava tervishoiuteenuse osutajaga vähemalt kolmeaastase tähtajaga ravi rahastamise lepingu.
+(1) Haigekassa sõlmib kindlustatud isikult käesoleva seaduse § 29 lõigetes 2 ja 2² sätestatud hambaraviteenuse eest tasu maksmise kohustuse ülevõtmiseks hambaraviteenuse osutamise tegevusluba omava tervishoiuteenuse osutajaga vähemalt kolmeaastase tähtajaga ravi rahastamise lepingu.
 
-(2) Kui haigekassal ei ole hambaraviteenuse osutajaga kehtivat ravi rahastamise lepingut, sõlmitakse temaga käesoleva paragrahvi lõikes 1 nimetatud leping üheaastase tähtajaga. Ravi rahastamise lepingu tähtaega pikendatakse vähemalt kaheks aastaks, kui tervishoiuteenuse osutaja ei ole lepingu kehtivuse esimese aasta jooksul lepingutingimusi rikkunud.
+(2) Kui haigekassal ei ole hambaravi- või hambaproteesiteenuse osutajaga kehtivat ravi rahastamise lepingut, sõlmitakse temaga käesoleva paragrahvi lõikes 1 nimetatud leping üheaastase tähtajaga. Ravi rahastamise lepingu tähtaega pikendatakse vähemalt kaheks aastaks, kui tervishoiuteenuse osutaja ei ole lepingu kehtivuse esimese aasta jooksul lepingutingimusi rikkunud.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud ravi rahastamise lepingus lepitakse kokku järgmised tingimused:
 
@@ -14,7 +14,7 @@
 
 - 4) tähtaeg, mille jooksul peab tervishoiuteenuse osutaja esitama haigekassale informatsiooni kindlustatud isikule osutatud tervishoiuteenuse eest tasu maksmise kohustuse ülevõtmise kohta;
 
-- 5) juhtumid, millal pooltel on õigus leping ühepoolselt lõpetada, lepingut muuta või lepingu täitmine osaliselt või täielikult peatada;
+- 5) juhtumid, millal pooltel on õigus ühepoolselt leping lõpetada, lepingut muuta või lepingu täitmine osaliselt või täielikult peatada;
 
 - 6) ravijärjekordade ja osutatud teenuste kohta haigekassale andmete esitamise sagedus ja esitatavate andmete koosseis;
 
