@@ -28,6 +28,6 @@
 
 - 1) reguleeritud turul noteeritud äriühingule, millele kohaldatakse Euroopa Liidu õigusega kooskõlas olevaid avalikustamisnõudeid või samaväärseid rahvusvahelisi standardeid, millega tagatakse omanikke käsitleva teabe piisav läbipaistvus;
 
-- 2) korteriühistuseaduses sätestatud korteriühistule;
+- 2) korteriomandi- ja korteriühistuseaduses sätestatud korteriühistule;
 
 - 3) hooneühistuseaduses sätestatud hooneühistule.
