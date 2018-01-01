@@ -1,6 +1,6 @@
 # § 54⁷. Ametipensioni ja toitjakaotuspensioni määramine ning maksmine
 
-(1) Ametipension ja toitjakaotuspension määratakse ning neid makstakse riikliku pensionikindlustuse seaduses sätestatud korras, kui käesolev seadus ei sätesta teisiti.
+(1) Käesolevas seaduses sätestatud pensionile kohaldatakse riikliku pensionikindlustuse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (2) Ametipension ja toitjakaotuspension, välja arvatud jooksva aasta palga alusel arvutatud pension, indekseeritakse iga aasta 1. aprilliks riikliku pensionikindlustuse seaduse § 26 alusel Vabariigi Valitsuse määrusega kinnitatud pensioniindeksiga.
 

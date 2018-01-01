@@ -1,6 +1,6 @@
 # § 132⁷. Kohtunikupensioni määramine ning maksmine
 
-(1) Kohtunikupensioni määramine ning maksmine toimub riikliku pensionikindlustuse seaduses sätestatud korras, kui käesolev seadus ei sätesta teisiti.
+(1) Kohtunikupensionile kohaldatakse riikliku pensionikindlustuse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (2) Kohtunikupension, välja arvatud jooksva aasta palga alusel arvutatud pension, indekseeritakse iga aasta 1. aprilliks kõrgemate riigiteenijate ametipalkade seaduse § 2 lõikes 2 nimetatud kõrgeima palgamäära indeksiga.
 

@@ -10,7 +10,7 @@
 
 (5) Pensioni maksmine lõpetatakse, kui president loobub ametipensionist, valitakse presidendi ametisse tagasi või sureb.
 
-(6) Pensioni maksmine presidendile peatatakse vabadusekaotuse kandmise või meditsiinilise iseloomuga sunnivahendi kohaldamise ajaks.
+(6) Pensioni maksmine presidendile peatatakse vabadusekaotuse kandmise või psühhiaatrilise sundravi kohaldamise ajaks.
 
 (7) Isik, kes on süüdi mõistetud karistusseadustiku 15. peatükis või 17. peatüki 2. jaos sätestatud süüteo eest, mille eest karistusseadustik näeb ette vähemalt kuni viieaastase vangistuse, kaotab õiguse presidendi ametipensionile.
 

@@ -2,11 +2,11 @@
 
 (1) Õigus rahvapensionile on:
 
-- 1) vanaduspensioniealiseks saanud isikul, kellel ei ole õigust vanaduspensionile ja kes on elanud Eestis alalise elanikuna või tähtajalise elamisloa või tähtajalise elamisõiguse alusel vähemalt viis aastat vahetult enne pensioni taotlemist;
+- 1) vanaduspensioniealiseks saanud isikul, kellel ei ole õigust vanaduspensionile ja kes on elanud Eestis käesoleva seaduse § 4 lõike 1 punktis 1 või 2 nimetatud alusel vähemalt viis aastat vahetult enne pensioni taotlemist;
 
 - 2) [Kehtetu]
 
-- 3) käesoleva seaduse §-s 20 nimetatud isikutel, kellel seoses toitjal nõutava pensionistaaži puudumisega ei ole õigust toitjakaotuspensionile, kui toitja oli elanud Eestis alalise elanikuna või tähtajalise elamisloa või tähtajalise elamisõiguse alusel vähemalt üks aasta vahetult enne surma;
+- 3) käesoleva seaduse §-s 20 nimetatud isikutel, kellel seoses toitjal nõutava pensionistaaži puudumisega ei ole õigust toitjakaotuspensionile, kui toitja oli elanud Eestis käesoleva seaduse § 4 lõike 1 punktis 1 või 2 nimetatud alusel vähemalt ühe aasta vahetult enne surma;
 
 - 4) vanaduspensioniikka jõudnud isikul, kellele maksti käesoleva seaduse § 60 lõike 1 alusel endises suuruses säilitatud pensioni kuni määratud tähtajani.
 
