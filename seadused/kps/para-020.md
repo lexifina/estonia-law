@@ -4,7 +4,7 @@
 
 (2) Keskkonnauuringute eesmärgil teostataval eripüügil võib kasutada elektripüügivahendit, mis on kantud teadus- ja harrastuskalapüügi andmekogusse ning mille kasutamiseks on antud tõend.
 
-(3) Eripüügiloa ja elektripüügivahendi kasutamise tõendi annab Keskkonnaministeerium.
+(3) Eripüügiloa ja elektripüügivahendi kasutamise tõendi annab Keskkonnaministeerium elektrooniliselt. Kui isik märgib taotluses, et soovib luba või tõendit paberil, antakse see paberil. Keskkonnaministeerium kannab loa ja tõendi andmed teadus- ja harrastuskalapüügi andmekogusse.
 
 (4) Eripüügiloa taotlus loetakse põhjendatuks, kui:
 

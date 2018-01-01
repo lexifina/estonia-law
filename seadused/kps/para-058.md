@@ -1,6 +1,6 @@
 # § 58. Püügivõimaluse kasutada andmine ja saamine
 
-(1) Ettevõtja võib talle taotluses nimetatud aastaks määratud püügivõimaluse, mille eest kalapüügiõiguse tasu on tasutud, anda jooksval aastal kasutamiseks Eesti ettevõtjale, kellele samaks aastaks on määratud püügivõimalus samal veekogul. Selleks esitavad ettevõtjad Maaeluministeeriumile ühise avalduse, kus on märgitud kasutada antava püügivõimaluse ulatus.
+(1) Ettevõtja võib temale taotluses nimetatud aastaks määratud püügivõimaluse, mille eest ta on maksnud kalapüügiõiguse tasu, ning teise riigi ettevõtjalt kasutamiseks saadud püügivõimaluse anda jooksval aastal kasutamiseks Eesti ettevõtjale, kellele on samaks aastaks määratud püügivõimalus samal veekogul. Selleks esitavad ettevõtjad Veterinaar- ja Toiduametile ühise avalduse, milles on märgitud kasutada antava püügivõimaluse ulatus.
 
 (2) Kui lubatud aastasaak on kehtestatud kastmõrra kaupa, võib ettevõtja talle taotletavaks aastaks määratud kastmõrra püügivõimaluse anda käesoleva paragrahvi lõike 1 kohaselt jooksvaks aastaks kasutamiseks teisele ettevõtjale ainult koos lubatud aastasaagiga. Ettevõtja ei või anda kastmõrra püügivõimalust teise ettevõtja kasutusse esimeses lauses sätestatu kohaselt pärast seda, kui ta on selle püügivõimaluse loaga välja võtnud.
 

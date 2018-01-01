@@ -6,6 +6,8 @@
 
 (3) Kaluri kalapüügiluba antakse äriregistris registreeritud ettevõtjale.
 
+(3¹) Kalapüügiluba püsiasustusega väikesaare püügivõimaluse kasutamiseks antakse ainult sama väikesaare püsielanikust füüsilisest isikust ettevõtjale või äriühingule, kelle kõik osanikud, aktsionärid või liikmed on sama väikesaare püsielanikud.
+
 (4) Kalapüügiloale võib kanda ainult sellise kaluri nime, kellel on vähemalt rannakaluri neljanda taseme kutsekvalifikatsioon kutseseaduse tähenduses. Kalapüügiloale võib kanda ka välisriigi kutsekvalifikatsiooni omandanud isiku, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Maaeluministeerium.
 
 (5) Ettevõtja kirjaliku taotluse alusel kantakse kalapüügiloale kalapüügiga vahetult tegeleva kaluri nimi ja isikukood.
