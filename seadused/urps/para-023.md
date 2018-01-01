@@ -1,3 +1,3 @@
 # § 23.
 
-Pensioni arvutamine, ümberarvutamine ja väljamaksmine toimub Riigikogu Kantselei kaudu.
+Pensioni arvutamine, ümberarvutamine, määramine ja väljamaksmine toimub Sotsiaalkindlustusameti kaudu.
