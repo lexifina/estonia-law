@@ -111,3 +111,21 @@
 (51) Paragrahvi 23⁴ ja § 44 lõiget 2¹ rakendatakse tagasiulatuvalt 2017. aasta 1. jaanuarist.
 
 (52) Paragrahvi 13 lõike 3 punkti 2³, § 19 lõike 3 punktide 3¹ ja 17, § 48 lõigete 5¹, 5³, 5⁴ ja 5⁶ ning § 61 lõike 45 2017. aasta 1. augustil jõustunud redaktsiooni rakendatakse tagasiulatuvalt 2017. aasta 1. juulist.
+
+(53) Paragrahvi 50¹ alusel eelmise kolme kalendriaasta keskmise maksustatud jaotatud kasumi arvutamisel loetakse esimeseks arvesse võetavaks aastaks aasta 2018. Paragrahvi 4 lõikes 5 sätestatud määra rakendatakse:
+
+- 1) 2019. aastal ühele kolmandikule 2018. aastal jaotatud kasumist, millelt residendist äriühing on maksnud tulumaksu;
+
+- 2) 2020. aastal ühele kolmandikule 2018. ja 2019. aastal jaotatud kasumist, millelt residendist äriühing on maksnud tulumaksu.
+
+(54) Paragrahvis 50² sätestatud tõendamise kohustus ja § 56⁵ sätestatud laenude deklareerimise kohustus rakendub alates 2017. aasta 1. juulist antud laenu suhtes, samuti sellise laenu suhtes, mille puhul on alates 2017. aasta 1. juulist laenusummat suurendatud, laenu tagastamise tähtaega pikendatud või muid olulisi tingimusi muudetud.
+
+(55) Residendist äriühing on kohustatud deklareerima lõikes 54 nimetatud laenud 2018. aasta 20. aprilliks esitatavas §-s 56⁵ nimetatud maksudeklaratsioonis.
+
+(56) Residendist krediidiasutus ja mitteresidendist krediidiasutuse Eesti filiaal on kohustatud tasuma Maksu- ja Tolliameti pangakontole §-s 47¹ nimetatud esimese avansilise makse § 4 lõikes 5 sätestatud määraga 2018. aasta teises kvartalis teenitud kasumilt 2018. aasta 10. septembriks. Paragrahvi 47¹ lõike 2 alusel ei vähendata krediidiasutuste kasumit enne 2018. aasta teist kvartalit tekkinud kahjumi võrra.
+
+(57) Kui riikliku pensioni saaja ei saanud 2017. aastal sotsiaalmaksuga maksustatavat tulu, loetakse § 42 lõikes 1 nimetatud avaldus esitatuks Sotsiaalkindlustusametile 2018. aasta 1. jaanuaril ühe kaheteistkümnendiku § 23 lõikes 1 sätestatud summa ulatuses, välja arvatud juhul, kui isik on väljendanud soovi Sotsiaalkindlustusametile avaldust mitte esitada.
+
+(58) Paragrahvi 35 alusel võib 2018. aasta ettevõtlustulu ületava kulude summa maha arvata kuni kaheksa järgneva maksustamisperioodi ettevõtlustulust.
+
+(59) Paragrahvi 35 alusel võib 2019. aasta ettevõtlustulu ületava kulude summa maha arvata kuni üheksa järgneva maksustamisperioodi ettevõtlustulust.
