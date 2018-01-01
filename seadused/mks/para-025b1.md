@@ -2,11 +2,11 @@
 
 (1) Töötamise register on käesoleva seaduse § 17 lõikes 1 sätestatud registri alamregister, mida peetakse Maksu- ja Tolliametile, Tööinspektsioonile, Eesti Töötukassale, Eesti Haigekassale, Sotsiaalkindlustusametile ning Politsei- ja Piirivalveametile seadusega pandud ülesannete täitmise tagamiseks.
 
-(2) Töötamise registri volitatud töötlejad on Tööinspektsioon ja Eesti Töötukassa. Tööinspektsioonil on õigus teha käesoleva seaduse § 25⁵ punktis 4 nimetatud otsuse alusel individuaalse töövaidluse lahendamise seaduse §-s 25¹ nimetatud kandeid. Töötukassal on õigus teha käesoleva seaduse § 25⁵ punktis 3 nimetatud dokumendi alusel kandeid, juhul kui selle alusel tuvastatakse õigus töötuskindlustuse seaduse alusel määratavale hüvitisele või tööturuteenuste ja -toetuste seaduse alusel määratavale töötutoetusele.
+(2) Töötamise registri volitatud töötlejad on Tööinspektsioon ja Eesti Töötukassa. Töövaidluskomisjoni juhatajal või sekretäril on õigus teha käesoleva seaduse § 25⁵ punktis 4 nimetatud otsuse alusel töövaidluse lahendamise seaduse §-s 63 nimetatud kandeid. Töötukassal on õigus teha käesoleva seaduse § 25⁵ punktis 3 nimetatud dokumendi alusel kandeid, juhul kui selle alusel tuvastatakse õigus töötuskindlustuse seaduse alusel määratavale hüvitisele või tööturuteenuste ja -toetuste seaduse alusel määratavale töötutoetusele.
 
 (3) Käesolevas jaos kasutatakse töötamise registriga seotud mõisteid järgmises tähenduses:
 
-- 1) töötamine – töö tegemine töölepingu või võlaõigusliku lepingu alusel, avalik teenistus avaliku teenistuse seaduse § 5 tähenduses ja äriühingu või füüsilisest isikust ettevõtja majandushuvides töö tegemine tasu saamata;
+- 1) töötamine – töö tegemine töölepingu või võlaõigusliku lepingu alusel, avalik teenistus avaliku teenistuse seaduse § 5 tähenduses, äriühingu või füüsilisest isikust ettevõtja majandushuvides töö tegemine tasu saamata ja ettevõtlustulu lihtsustatud maksustamise seaduse §-s 1 nimetatud teenuse osutamine või kauba müümine;
 
 - 2) tööd tegev isik – füüsiline isik, kes teeb tööd käesoleva lõike punktis 1 toodud tähenduses;
 
@@ -50,7 +50,9 @@
 
 - 15) [Kehtetu]
 
-- 16) pikaajalisse välislähetusse saadetud ametnikuga kaasas olev mittetöötav abikaasa, kellele makstakse abikaasatasu avaliku teenistuse seaduse § 46 alusel, või välisteenistujaga või pikaajalises lähetuses Eesti Vabariigi välisesinduses töötava haldusteenistujaga kaasas olev mittetöötav abikaasa, kellele makstakse abikaasatasu välisteenistuse seaduse § 67 alusel.
+- 16) pikaajalisse välislähetusse saadetud ametnikuga kaasas olev mittetöötav abikaasa, kellele makstakse abikaasatasu avaliku teenistuse seaduse § 46 alusel, või välisteenistujaga või pikaajalises lähetuses Eesti Vabariigi välisesinduses töötava haldusteenistujaga kaasas olev mittetöötav abikaasa, kellele makstakse abikaasatasu välisteenistuse seaduse § 67 alusel;
+
+- 17) ettevõtlustulu maksu maksja ettevõtlustulu lihtsustatud maksustamise seaduse tähenduses;
 
 (5) Töötamise registrisse kantakse andmed äriühingus ja füüsilisest isikust ettevõtja juures ettevõtja majandushuvides töötavate tasu mittesaavate isikute kohta.
 
