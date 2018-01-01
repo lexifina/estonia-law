@@ -2,7 +2,7 @@
 
 (1) Riigieelarvest Sotsiaalministeeriumi kaudu rahastatakse:
 
-- 1) kiirabi osutamist;
+- 1) kiirabi osutamist 10 protsendi ulatuses kiirabi aastaeelarvest;
 
 - 2) hädaolukorra seaduse § 11 ja riigikaitseseaduse § 5 lõike 4 alusel tervishoiuvaldkonna varu moodustamist, hoidmist ja uuendamist;
 
@@ -54,7 +54,7 @@
 
 (2²) Käesoleva paragrahvi lõike 2¹ punktis 4 nimetatud taastusravi osutamise ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Riigieelarves ravikindlustuseks ettenähtud vahenditest rahastatakse tervishoidu ravikindlustuse seaduses sätestatud korras.
+(3) Riigieelarves ravikindlustuseks ettenähtud vahenditest rahastatakse tervishoidu ravikindlustuse seaduses ja käesolevas seaduses sätestatud korras.
 
 (4) Tervishoiuteenuse osutajate ehitiste kulum tasutakse riigieelarvest selleks ettenähtud vahenditest Sotsiaalministeeriumi ja Eesti Haigekassa vahel sõlmitud lepingu alusel vastavalt ravikindlustuse seadusele.
 
