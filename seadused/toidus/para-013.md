@@ -1,33 +1,7 @@
 # § 13. Uuendtoit ja geneetiliselt muundatud toit
 
-(1) Uuendtoitu tähenduses, mis on toodud Euroopa Parlamendi ja EL Nõukogu määruses 258/97/EÜ uuendtoidu ja toidu uuendkoostisosade kohta (EÜT L 043, 14.02.1997, lk 1–6), võib turule viia üksnes vastavalt nimetatud määruse nõuetele.
+(1) Uuendtoitu Euroopa Parlamendi ja nõukogu määruse (EL) 2015/2283, mis käsitleb uuendtoitu, millega muudetakse Euroopa Parlamendi ja nõukogu määrust (EL) nr 1169/2011 ning tunnistatakse kehtetuks Euroopa Parlamendi ja nõukogu määrus (EÜ) nr 258/97 ja komisjoni määrus (EÜ) nr 1852/2001 (ELT L 327, 11.12.2015, lk 1–22), tähenduses võib turule viia üksnes nimetatud määruse nõuete kohaselt.
 
-(2) Toiduks kasutatavat geneetiliselt muundatud organismi ja geneetiliselt muundatud toitu tähenduses, mis on toodud Euroopa Parlamendi ja EL Nõukogu määruses 1829/2003/EÜ geneetiliselt muundatud toidu ja sööda kohta (ELT L 268, 18.10.2003, lk 1–23), võib turule viia üksnes vastavalt nimetatud määruse nõuetele.
+(2) Toiduks kasutatavat geneetiliselt muundatud organismi ja geneetiliselt muundatud toitu Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1829/2003 geneetiliselt muundatud toidu ja sööda kohta (ELT L 268, 18.10.2003, lk 1–23) tähenduses võib turule viia üksnes nimetatud määruse nõuete kohaselt.
 
-(3) Hindamisasutuseks Euroopa Parlamendi ja EL Nõukogu määruse 258/97/EÜ artikli 4 lõike 3 tähenduses ning pädevaks asutuseks Euroopa Parlamendi ja EL Nõukogu määruse 1829/2003/EÜ artikli 5 lõike 2 tähenduses on Veterinaar- ja Toiduamet.
-
-(4) Käesoleva paragrahvi lõikest 3 tulenevate ülesannete täitmisel võib Veterinaar- ja Toiduamet pöörduda seisukoha saamiseks valdkonna eest vastutava ministri moodustatud nõuandva õigusega uuendtoidukomisjoni poole, mille koosseisu kaasatakse asjatundjaid järgmistest valdkondadest:
-
-- 1) toiduainete tehnoloogia;
-
-- 2) toiduainete keemia;
-
-- 3) biotehnoloogia;
-
-- 4) geenitehnoloogia;
-
-- 5) toksikoloogia;
-
-- 6) mikrobioloogia;
-
-- 7) arstiteadus;
-
-- 8) toitumisteadus;
-
-- 9) tarbijakaitse, toidualased õigusaktid ning toidujärelevalve;
-
-- 10) veterinaaria;
-
-- 11) söötmisteadus.
-
-(5) Uuendtoidukomisjoni tegevust finantseeritakse riigieelarvest Veterinaar- ja Toiduameti eelarve kaudu.
+(3) Pädev asutus Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1829/2003 artikli 5 lõike 2 tähenduses on Veterinaar- ja Toiduamet.
