@@ -2,7 +2,7 @@
 
 (1) Sünni tõendamiseks väljastatakse kinnitatud väljavõte järgmistest rahvastikuregistri andmetest:
 
-- 1) sündinu isikunimi, isikukood, sünniaeg- ja sünnikoht;
+- 1) sündinu isikunimi, isikukood, sünniaeg ja sünnikoht;
 
 - 2) sündinu mõlema vanema isikunimi, isikukood ja sünniaeg;
 

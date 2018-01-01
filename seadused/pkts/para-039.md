@@ -2,7 +2,7 @@
 
 (1) Abieluvõimetõend on abielluja elukoha- või kodakondsusriigi väljastatud dokument, millega tema elukoha- või kodakondsusriigi pädev asutus kinnitab, et isikul puuduvad takistused abielu sõlmimiseks tema elukoha- või kodakondsusriigi õiguse järgi.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud tõend kehtib sellel märgitud ajani, kuid mitte kauem kui kuus kuud selle väljastamisest arvates. Tõend peab abielu sõlmimise ajal kehtima.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud tõend kehtib sellel märgitud ajani, kuid mitte kauem kui seitse kuud selle väljastamisest arvates. Tõend peab abielu sõlmimise ajal kehtima.
 
 (3) Abieluvõimetõendi peab esitama isik, kelle elukoht on välisriigis või kes on elanud Eestis alla kuue kuu vahetult enne abiellumisavalduse esitamist.
 

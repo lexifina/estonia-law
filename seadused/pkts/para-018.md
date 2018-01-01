@@ -1,6 +1,6 @@
 # § 18. Õiguse taotlemine ja esitatavad dokumendid
 
-(1) Usuliste ühenduste registrisse kantud kirik, kogudus või koguduste liit esitab valdkonna eest vastutavale ministrile taotluse vaimulikule abielu sõlmimisega seonduvate ülesannete täitmise õiguse andmiseks.
+(1) Usuliste ühenduste registrisse kantud kirik, kogudus või koguduste liit esitab valdkonna eest vastutavale ministrile või tema volitatud isikule taotluse vaimulikule abielu sõlmimisega seonduvate ülesannete täitmise õiguse andmiseks.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud taotluses märgitakse järgmised andmed:
 

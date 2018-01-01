@@ -1,6 +1,6 @@
 # § 13. Perekonnaseisuandmete muutmine
 
-(1) Perekonnaseisuandmeid muudab andmete muutmise avalduse saanud perekonnaseisuasutus. Käesoleva paragrahvi lõikes 3 sätestatud juhul teeb Eesti kohtu lahendi alusel muutmiskande kohtu asukohajärgne maavalitsus.
+(1) Perekonnaseisuandmeid muudab perekonnaseisuasutus.
 
 (2) Isiku perekonnaseisuandmeid muudetakse tema avalduse, kohtuotsuse, perekonnaseisuasutuse otsuse või muu muudatust tõendava dokumendi alusel. Perekonnaseisuasutuse otsuse alusel muudetakse andmeid üksnes juhul, kui perekonnaseisuasutusel on registrisse kantava asjaolu kinnitamise või tuvastamise pädevus.
 
@@ -13,3 +13,7 @@
 (6) Kui kanne on tehtud perekonnaseisuakti alusel, mis on kehtetu või tühine, tunnistab perekonnaseisuasutus tehtud kande kehtetuks.
 
 (7) Perekonnaseisuaktilt andmehõivekandega rahvastikuregistrisse kantud perekonnaseisuandmete muutmisel andmete registrisse kandmise aluseks olnud perekonnaseisuakti ei muudeta.
+
+(8) Kui perekonnaseisuasutusel või notaril puudub tehniline võimekus rahvastikuregistris andmete muutmiseks või on andmete muutmine perekonnaseisuasutuse või notari poolt ebamõistlikult keeruline, teatab ta viivitamata muutmise vajadusest rahvastikuregistri volitatud töötlejale, kes võib kokkuleppel perekonnaseisuametniku või notariga perekonnaseisuandmeid muuta.
+
+(9) Rahvastikuregistri andmete kvaliteedi tõstmise eesmärgil võib rahvastikuregistri volitatud töötleja vastutava töötleja korraldusel muuta perekonnaseisuandmetes andmehõive käigus tekkinud või tarkvarast tingitud vead.

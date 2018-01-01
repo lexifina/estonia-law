@@ -1,6 +1,6 @@
 # § 11. Perekonnaseisuandmete muutmise ja parandamise üldpõhimõtted
 
-(1) Perekonnaseisuandmeid muudetakse ja parandatakse üksnes käesolevas seaduses, perekonnaseaduses või nimeseaduses sätestatud juhtudel ja korras.
+(1) Perekonnaseisuandmeid muudetakse ja parandatakse üksnes käesolevas seaduses, perekonnaseaduses, rahvastikuregistri seaduses või nimeseaduses sätestatud juhtudel ja korras.
 
 (2) Perekonnaseisuandmeid muutes ja parandades asendatakse senised andmed õigete andmetega. Asendatud andmed kantakse rahvastikuregistri arhiivi.
 
