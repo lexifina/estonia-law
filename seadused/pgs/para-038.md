@@ -6,4 +6,4 @@
 
 (3) [Kehtetu]
 
-(4) Õpilane võetakse pikapäevarühma vastu ja arvatakse sealt välja direktori otsusega ja vanema taotluse alusel või alaealise mõjutusvahendite seaduses sätestatud juhul alaealiste komisjoni otsuse alusel.
+(4) Õpilane võetakse pikapäevarühma vastu ja arvatakse sealt välja direktori otsusega ja vanema taotluse alusel.

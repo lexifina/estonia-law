@@ -14,7 +14,7 @@
 
 - 4) eripedagoog, kui hinnatakse alaealise isiku tegevusvõimet;
 
-- 5) psühhiaater või psühholoog, kui hinnatakse alaealiste komisjoni poolt suunatud isiku tegevusvõimet;
+- 5) psühhiaater või psühholoog, kui hinnatakse kohaliku omavalitsuse üksuse suunatud lapse tegevusvõimet;
 
 - 6) psühhiaater ja tegevusterapeut, kui hinnatakse 16-aastase ja vanema raske, sügava või püsiva kuluga psüühikahäirega isiku tegevusvõimet;
 

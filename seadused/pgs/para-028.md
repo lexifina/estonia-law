@@ -18,7 +18,7 @@
 
 - 8) kui õpilane mittestatsionaarses õppes õppides ei ole viie järjestikuse õppenädala jooksul õppetööle ilmunud, välja arvatud koolikohustuslik õpilane;
 
-- 9) kui õpilane omandas haridust koolis, mis korraldab õpet vanglas või kasvatuse eritingimusi vajavate õpilaste koolis ning ta vabastati vanglast või kasvatuse eritingimusi vajavate õpilaste koolis viibimise tähtaeg lõppes;
+- 9) kui õpilane omandas haridust koolis, mis korraldab õpet vanglas, ning ta vabastati vanglast;
 
 - 10) kui õpilane on täitnud põhikooli või gümnaasiumi lõpetamise tingimused ja talle on väljastatud lõputunnistus;
 

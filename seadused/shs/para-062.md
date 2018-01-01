@@ -23,3 +23,15 @@
 - 3) suhtlemise ja vaba aja valdkonnas suurendada eneseteadvust, arendada eneseregulatsiooni, suhtlemis- ja koostööoskusi, mille tulemusel inimene osaleb võimetekohaselt ühiskonnaelus;
 
 - 4) töövõime eelduste arendamise valdkonnas arendada isiku valmisolekut võimetekohasele tööle asumiseks.
+
+(3) Kohaliku omavalitsuse üksus määrab kindlaks käesoleva seaduse § 59 lõike 1 punktis 2 nimetatud lapse sotsiaalse rehabilitatsiooni teenuse vajaduse, kui varasemate abimeetmete rakendamine ei ole osutunud piisavaks või muude abimeetmete kasutamine ei ole võimalik ning lapsel esinevad olulised puudujäägid vähemalt kahes järgmises lapse heaolu valdkonnas:
+
+- 1) füüsiline või tervislik seisund;
+
+- 2) psühholoogiline või emotsionaalne seisund;
+
+- 3) sotsiaalne seisund;
+
+- 4) kognitiivne või hariduslik seisund.
+
+(4) Käesoleva seaduse § 59 lõike 1 punktis 2 nimetatud lapse sotsiaalse rehabilitatsiooni teenuse vajaduse tuvastamise tingimused kehtestab valdkonna eest vastutav minister määrusega.
