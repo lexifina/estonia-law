@@ -2,7 +2,9 @@
 
 (1) Retseptikeskus on retseptide ja meditsiiniseadme kaartide väljakirjutamiseks ja töötlemiseks ning ravikindlustuse seaduses sätestatud tingimustel kindlustatud isikutele ravimihüvitise ja meditsiiniseadmehüvitise võimaldamiseks asutatud andmekogu, mille eesmärk on tagada retseptiravimeid kasutavate isikute tervise kaitse ja järelevalve ravimite väljastamise õigsuse ja põhjendatuse üle ning luua riigile võimalused ravimistatistika tegemiseks.
 
-(2) Retseptikeskuse asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega.
+(1¹) Retseptikeskusesse kantud andmeid säilitatakse seitse aastat nende andmekogusse kandmise hetkest arvates.
+
+(2) Retseptikeskuse asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Retseptikeskuse vastutav töötleja on Eesti Haigekassa. Vastutava töötleja ülesannete edasi volitamine ning volitatud töötleja nimetamine ei ole lubatud.
 
@@ -14,7 +16,7 @@
 
 - 3) retsepti või meditsiiniseadme kaardi alusel ravimi või meditsiiniseadme väljastanud isikud;
 
-- 4) Sotsiaalministeerium;
+- 4) [Kehtetu]
 
 - 5) Eesti Haigekassa;
 
