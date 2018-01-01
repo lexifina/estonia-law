@@ -10,6 +10,6 @@
 
 (5) Halduskohtule hankeasjas kaebuse esitamisel tasutakse riigilõivu käesoleva seaduse §-s 258 sätestatud määras.
 
-(6) Halduskohtule esialgse õiguskaitse taotluse esitamisel, samuti kohtu määruse peale määruskaebuse esitamisel tasutakse riigilõivu 15 eurot.
+(6) Halduskohtule esialgse õiguskaitse taotluse esitamisel tasutakse riigilõivu 15 eurot.
 
 (7) Halduskohtu otsuse peale apellatsioonkaebuse esitamisel tasutakse riigilõivu sama palju, kui tuleb tasuda kaebuse esialgsel esitamisel halduskohtule, arvestades apellatsioonkaebuse ulatust.
