@@ -2,7 +2,7 @@
 
 (1) Osalise töövõimega isikul on õigus töövõimetoetusele, kui ta vastab vähemalt ühele järgmistest tingimustest:
 
-- 1) töötab töölepingu alusel või töövõtulepingu, käsunduslepingu või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel või on avalikus teenistuses;
+- 1) töötab töölepingu alusel või töövõtulepingu, käsunduslepingu või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel või osutab teenust või müüb kaupa ettevõtlustulu lihtsustatud maksustamise seaduse tähenduses või on avalikus teenistuses;
 
 - 2) on avaliku teenistuse seaduse § 2 lõike 3 punktides 1–8 ja 11 nimetatud isik või kohaliku omavalitsuse üksuse volikogu palgaline esimees või palgaline aseesimees või valla- või linnavalitsuse palgaline liige, sealhulgas vallavanem või linnapea;
 
@@ -32,7 +32,7 @@
 
 (2) Puuduva töövõimega isikul on õigus töövõimetoetusele.
 
-(3) Käesoleva paragrahvi lõike 1 punktis 9 sätestatud alusel on õigus töövõimetoetusele ühel vähemalt ühte alla kolmeaastast last kasvataval vanemal, eestkostjal või hooldajal, kellega on sõlmitud kirjalik perekonnas hooldamise leping.
+(3) Käesoleva paragrahvi lõike 1 punktis 9 sätestatud alusel on õigus töövõimetoetusele ühel vähemalt ühte alla kolmeaastast last kasvataval vanemal, eestkostjal või hoolduspere vanemal.
 
 (3¹) Osalise töövõimega isikul, kes pärast põhi-, kesk-, kutse- või kõrghariduse omandamist kavatseb jätkata hariduse omandamist samal või muul haridustasemel või kõrgharidusastmel, on õigus töövõimetoetusele käesoleva paragrahvi lõike 1 tingimusi täitmata pärast õppeasutuse nimekirjast välja arvamist kuni õppima asumiseni, kuid mitte kauem kui 95 päeva.
 
