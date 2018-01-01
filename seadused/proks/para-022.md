@@ -1,31 +1,33 @@
 # § 22. Ametipalk
 
-(1) Prokuröride palgaastmed ja neile vastavate ametikohtade nimetused on:
+(1) Riigi peaprokuröri ametipalk määratakse kõrgemate riigiteenijate ametipalkade seaduses.
 
-- 1) riigi peaprokurör – palgaaste 8;
+(2) Prokuröride ametipalk, välja arvatud riigi peaprokuröri ja abiprokuröri ametipalk, määratakse protsendina riigi peaprokuröri ametipalgast järgmiselt:
 
-- 2) juhtiv riigiprokurör – palgaaste 7;
+- 1) juhtiv riigiprokurör – ametipalk on 95 protsenti riigi peaprokuröri ametipalgast;
 
-- 3) juhtivprokurör – palgaaste 6;
+- 2) juhtivprokurör – ametipalk on 90 protsenti riigi peaprokuröri ametipalgast;
 
-- 4) riigiprokurör – palgaaste 5;
+- 3) riigiprokurör – ametipalk on 80 protsenti riigi peaprokuröri ametipalgast;
 
-- 5) vanemprokurör – palgaaste 4;
+- 4) vanemprokurör – ametipalk on 75 protsenti riigi peaprokuröri ametipalgast;
 
-- 6) eriasjade prokurör – palgaaste 3;
+- 5) eriasjade prokurör – ametipalk on 75 protsenti riigi peaprokuröri ametipalgast;
 
-- 7) ringkonnaprokurör – palgaaste 2;
+- 6) ringkonnaprokurör – ametipalk on 70 protsenti riigi peaprokuröri ametipalgast.
 
-- 8) abiprokurör – palgaaste 1.
+(3) Abiprokuröri ametipalk ei või ületada ringkonnaprokuröri ametipalka ja pärast katseaega moodustada vähem kui 60 protsenti ringkonnaprokuröri ametipalgast.
 
-(2) Prokuröri ametipalk määratakse vähemalt üheks aastaks.
+(4) Riigi peaprokurör võib Ida-Viru maakonda Viru Ringkonnaprokuratuuri ametisse nimetatavatel või üleviidavatel prokuröridel suurendada ametipalka kuni 1000 euro võrra kuni neljaks aastaks.
 
-(3) Prokuröride palgaastmetele vastavad palgamäärad ning avaliku teenistuse seaduses sätestatud muutuvpalga maksmise tingimused ja korra kehtestab Vabariigi Valitsus määrusega, juhindudes kõrgemate riigiteenijate ametipalkade seaduses sätestatud kohtunike ametipalkade määramise põhimõtetest.
+(5) Käesoleva paragrahvi lõikes 4 ettenähtud ametipalga suurendamise otsustab riigi peaprokurör eraldi iga ametisse nimetatava või üleviidava prokuröri puhul.
 
-(3¹) Prokuröride ametikohtadele vastavate palgaastmete siseselt võib kehtestada diferentseeritud palgamäärad mõnda piirkonda ametisse nimetatavatele või üleviidavatele prokuröridele või seal piirkonnas töötavatele prokuröridele. Diferentseeritud palgamäära suuruse, selle rakendamise alused, aja ja erisused kehtestab Vabariigi Valitsus määrusega.
+(6) Riigi peaprokurör võib avaliku teenistuse seaduses sätestatud põhimõtetest juhindudes määrata prokurörile muutuvpalgana tulemuspalga kindlaks määratud kriteeriumide alusel konkreetse töö või perioodi eest, preemia erakordsete teenistusalaste saavutuste eest või lisatasu täiendavate teenistusülesannete täitmise eest. Riigi peaprokurörile ei maksta muutuvpalka.
 
-(3²) Riigi peaprokuröri kuupalgamäär ei tohi olla kõrgem kui kõrgemate riigiteenijate ametipalkade seaduse § 2 lõikes 1 nimetatud palgamäära, lõikes 2 nimetatud kõrgeima palgamäära indeksi ning koefitsiendi 0,85 korrutis. Riigi peaprokurörile ei maksta muutuvpalka.
+(7) Tulemuspalga määramise aluseks on prokuröri töötulemustele antud hinnang.
 
-(4) Prokuröri ametipalga kujundamise alused kehtestatakse prokuratuuri palgajuhendis. Palgajuhendi kehtestab valdkonna eest vastutav minister käskkirjaga.
+(8) Tulemuspalga määramise aluseks võib olla ka asutuse või selle struktuuriüksuse töö tulemuslikkusele antud hinnang, milles võetakse arvesse kollektiivset panust asutuse eesmärkide saavutamisel. Asutuse või selle struktuuriüksuse töö tulemuslikkust eesmärkide saavutamisel hindab riigi peaprokurör.
 
-(5) [Kehtetu]
+(9) Täiendavateks teenistusülesanneteks loetakse riigi peaprokuröri, prokuröri vahetu juhi või struktuuriüksuse juhi poolt prokurörile antud, kuid tööjaotuskavas nimetamata teenistusülesandeid.
+
+(10) Prokuröri muutuvpalga maksmise tingimused ja kord ning abiprokuröri ametipalga kujundamise alused kehtestatakse prokuratuuri palgajuhendis. Palgajuhendi kehtestab valdkonna eest vastutav minister käskkirjaga.

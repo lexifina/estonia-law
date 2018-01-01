@@ -16,13 +16,15 @@
 
 (8) Riigikohtu liikme ametipalga koefitsient on 0,85.
 
+(8¹) Riigi peaprokuröri ametipalga koefitsient on 0,85.
+
 (9) Ministri ametipalga koefitsient on 0,85.
 
 (10) Riigisekretäri ametipalga koefitsient on 0,85.
 
 (11) Riigikogu komisjoni esimehe ja fraktsiooni esimehe ametipalga koefitsient on 0,85.
 
-(12) [Välja jäetud]
+(12)
 
 (13) Riigikogu komisjoni aseesimehe ja fraktsiooni aseesimehe ametipalga koefitsient on 0,75.
 
