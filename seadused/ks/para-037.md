@@ -14,14 +14,18 @@
 
 - 3) asjade jaotamisel jaotatakse võimalikult palju asju selles kohtumaja teenistuses olevate kohtunike vahel, kus asi kohtuistungil arutamisele tuleb;
 
+- 3¹) asjade jaotamine peab tagama kohtunike spetsialiseerumise;
+
 - 4) asjade jaotamine peab tagama kohtunike ühtlase töökoormuse kohtu piires;
 
-- 4¹) kohtu esimehele asjade jaotamisel arvestatakse käesoleva paragrahvi lõike 1¹ alusel vähendatud töökoormust õigusemõistmisel;
+- 4¹) kohtu esimehele asjade jaotamisel arvestatakse käesoleva paragrahvi lõike 1¹ alusel vähendatud töökoormust õigusemõistmisel.
 
-- 5) kohtute haldamise nõukoda võib vastu võtta täiendavaid põhimõtteid kohtunike tööjaotusplaani koostamiseks. Tööjaotusplaani kinnitades peavad kohtud lähtuma põhimõtetest, mis kohtute haldamise nõukoda on vastu võtnud.
+- 5) [Kehtetu]
 
 (3) Tööjaotusplaanis nähakse ette kohtu koosseisude moodustamise ja kohtunike asendamise kord.
 
 (4) Tööjaotusplaan kinnitatakse üheks kalendriaastaks. Üldkogu võib tööaasta kestel tööjaotusplaani muuta üksnes mõjuval põhjusel.
+
+(4¹) Kohtute haldamise nõukoda kehtestab kohtunike tööjaotusplaani koostamise täpsemad alused, sealhulgas kohtunike spetsialiseerumise põhimõtted. Tööjaotusplaaniga tuleb tagada kohtunike spetsialiseerumine alaealistega seotud asjadele. Kohtud lähtuvad tööjaotusplaani kinnitades käesolevast seadusest ja kohtute haldamise nõukoja kehtestatud alustest.
 
 (5) Igaüks võib tööjaotusplaaniga tutvuda kohtu kantseleis.
