@@ -10,6 +10,6 @@
 
 (5) Tasu jooksva aasta eest makstakse välja hiljemalt sama aasta 1. detsembriks.
 
-(6) Korteriomanditeks jagatud kinnisasja puhul võib käesoleva paragrahvi lõikes 2 sätestatud taotluse esitada korteriühistu või korteriomandite valitseja. Sellisel juhul makstakse hüvitis korteriühistule või korteriomandite valitsejale, kes on kohustatud vastava hüvitise maksma korteriomanikele või tasaarvestama selle majandamiskulude nõudega.
+(6) Korteriomandite esemeks oleva kinnisasja puhul esitab käesoleva paragrahvi lõikes 2 nimetatud taotluse korteriühistu. Sellisel juhul makstakse hüvitis korteriühistule, kes on kohustatud selle maksma korteriomanikele või tasaarvestama selle majandamiskulude nõudega.
 
 (7) Tasu saamise nõude aegumistähtaeg on kolm aastat. Aegumistähtaeg algab iga aasta 1. juulist.

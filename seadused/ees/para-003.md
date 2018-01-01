@@ -36,7 +36,7 @@
 
 (6) Riikliku kaitse all olevaid, samuti ajaloolistes kaitsetsoonides asuvaid eluruume erastatakse üksnes tingimusel, et selle omandaja kohustub järgima kehtestatud kaitserežiimi. Nimetatud kohustuse täitmise tagamiseks antakse eluruumi omandajale kaitsekohustuse teatis.
 
-(7) Mitme korteriga elamute erastamine toimub käesoleva seaduse §-s 15 sätestatud tingimustel, mis fikseeritakse erastamisel sõlmitavas ostu-müügilepingus.
+(7) [Kehtetu]
 
 (8) Linna ja valla omavalitsuse volikogu võib kindlaks määrata eluruumid, mida ei erastata seoses nende lammutamise, rekonstrueerimise, edasise kasutamisega üürilepingu alusel või muul mõjuval põhjusel üldistes huvides. Nimetatud põhjused avalikustab volikogu ajalehes, kus avaldatakse omavalitsusüksuse ametlikud teated.
 
