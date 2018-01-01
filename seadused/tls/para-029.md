@@ -15,3 +15,5 @@
 (7) [Kehtetu]
 
 (8) Vabariigi Valitsus kehtestab määrusega keskmise töötasu maksmise tingimused ja korra.
+
+(9) Töötasu nõude esitamise tähtaeg on kolm aastat arvates töötasu sissenõutavaks muutumisest.
