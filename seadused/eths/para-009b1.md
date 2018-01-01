@@ -34,7 +34,7 @@
 
 - 3) ühineva kohaliku omavalitsuse üksuse kaart, kuhu on märgitud ühinemist taotlevate omavalitsusüksuste senised piirid ja uue ühinemise tulemusena moodustuva omavalitsusüksuse piir. Kui omavalitsusüksused ei ühine tervikuna või ühinemisega kaasneb mõne omavalitsusüksuse territooriumiosa ühinemine, siis lisatakse kaardile piirikirjeldus selle piirilõigu kohta, mis ei kattu omavalitsusüksuse seniste piiridega.
 
-(3) Kui omavalitsusüksus kavatseb kohaliku omavalitsuse üksuste ühinemise soodustamise seaduse § 6 lõikes 1 nimetatud ühinemistoetust kasutada investeeringute finantseerimiseks, tuleb ühinemislepingule lisada haldusterritoriaalse korralduse muutmisega kaasnevate investeeringute tegemise vajaduse põhjendus ja eelarve.
+(3) [Kehtetu]
 
 (4) Ühinemisleping ja selle lisad pannakse avalikkusele tutvumiseks välja, tagades avalikkusele nimetatud dokumentidega tutvumise võimaluse ning määrates ettepanekute ja vastuväidete esitamise tähtaja, mis ei või olla lühem kui kolm nädalat väljapaneku algusest arvates.
 
