@@ -1,11 +1,7 @@
 # § 23. Maksuvaba tulu
 
-Residendist füüsilise isiku maksustamisperioodi tulust arvatakse maha maksuvaba tulu:
+(1) Residendist füüsilise isiku maksustamisperioodi tulust arvatakse maha maksuvaba tulu 6000 eurot, arvestades lõiget 2.
 
-- 1) 2040 eurot 2016. aastal;
+(2) Kui tulu on suurem kui 14 400 eurot, arvutatakse maksuvaba tulu summa järgmise valemi kohaselt: 6000 – 6000 / 10 800 × (tulu summa – 14 400). Seejuures ei või maksuvaba tulu olla väiksem kui null.
 
-- 2) 2160 eurot 2017. aastal;
-
-- 3) 2280 eurot 2018. aastal;
-
-- 4) 2460 eurot alates 2019. aastast.
+(3) Tuluna lõike 2 tähenduses käsitatakse lisaks tulumaksuga maksustatavale tulule ka maksustamisperioodil saadud § 44 lõikes 1³ nimetatud tulu, §-s 50 nimetatud, füüsilise isiku tasemel täiendavalt maksustamata tulu ja ettevõtlustulu lihtsustatud maksustamise seaduse alusel maksustatud summat, mida on vähendatud ettevõtlustulu maksu sotsiaalmaksu osa võrra.
