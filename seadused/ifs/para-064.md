@@ -4,6 +4,8 @@
 
 (2) Pensionifondi osakuid võivad omandada ja omada üksnes füüsilised isikud ning pensionifondi valitseja ja pensionifondi valitsejana tegutsenud isik käesoleva seaduse §-des 68–72 sätestatud tingimustel ja korras.
 
+(2¹) Kogumispensionide seaduse 2. peatüki 8. jaos sätestatud investeerimisriskiga kohustusliku kogumispensioni kindlustuslepingu alusvarana võib kohustusliku pensionifondi osakuid omandada ja omada ka kindlustusandja.
+
 (3) Pensionifondi osakuid ei või võõrandada ega koormata.
 
 (4) Kohustuslikul pensionifondil võivad olla üksnes ühte liiki osakud.

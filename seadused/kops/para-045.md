@@ -4,7 +4,9 @@
 
 (2) Üleelamisriski arvestamisel on kindlustusandja kohustatud pensionilepingute sõlmimisel kasutama ühes vanuses meeste ja naiste puhul sama väärtusega oodatavat eluiga kirjeldavaid suremusnäitajaid. Muudatusi kasutatavates suremusnäitajates võib kohaldada üksnes pensionilepingute suhtes, mis sõlmitakse pärast suremusnäitajates muudatuste tegemist, samuti pensionilepingute kasumi suhtes, mille võrra suurendatakse pensionimakseid.
 
-(3) Pensionilepinguga seotud investeerimisrisk on kindlustusandjal.
+(3) [Kehtetu]
+
+(3¹) Pensionilepingu garanteeritud intressimäär ei või olla negatiivne.
 
 (4) Pensionilepingu kindlustusvõtja võib olla üksnes füüsiline isik, kellel on käesoleva seaduse § 40 lõike 1 alusel õigus kohustuslikule kogumispensionile.
 
@@ -32,4 +34,4 @@
 
 (10) Pensionilepingu suhtes kohaldatakse võlaõigusseaduse sätteid, arvestades käesolevast seadusest tulenevaid erisusi.
 
-(11) Käesoleva paragrahvi lõigetes 1–10 kehtestatud tingimustest kõrvalekalduv tingimus on tühine, välja arvatud juhul, kui selline tingimus lepiti kokku käesoleva seaduse § 46 alusel.
+(11) Pensionilepinguid sõlmiv kindlustusandja on kohustatud pakkuma vähemalt käesoleva paragrahvi lõigetes 1–10 kehtestatud tingimustele vastavat pensionilepingut. Nimetatud tingimustest kõrvale kalduv tingimus on tühine, välja arvatud juhul, kui selline tingimus lepiti kokku käesoleva seaduse § 46 alusel.

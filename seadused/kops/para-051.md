@@ -26,6 +26,10 @@
 
 - 12) pädeva järelevalveasutuse kontaktandmed, millel osakuomanik võib esitada kaebuse kindlustusandja tegevuse peale.
 
+(1¹) Investeerimisriskiga pensionilepingu poliisil väljendatakse pensionimakse suurus tagasivõtmisele kuuluvate pensionifondi osakute arvus.
+
+(1²) Tähtajalisena sõlmitud pensionilepingu poliisil peab lisaks käesoleva paragrahvi lõikes 1 sätestatule olema märgitud lepingu maksimaalne kestus.
+
 (2) Pensionilepingu kindlustusmakse ning pensionimaksed poliisil ja lepingupoolte allkirjastatud pakkumusel võivad erineda osas, mis tuleneb pensionilepingu sõlmimise ja käesoleva seaduse § 49 lõikes 10 sätestatud osakute tagasivõtmise vahelisel ajal toimunud osakute arvu või väärtuse muutusest.
 
 (3) Kui kindlustusandjale laekunud kindlustusmakse on suurem, kui pakkumuses märgitud, on kindlustusandja kohustatud vastavalt suurendama ka pensionilepingu pensionimakseid.
