@@ -8,9 +8,13 @@
 
 - 2¹) kinnitab ravijärjekorra maksimumpikkuse;
 
-- 2²) teeb valdkonna eest vastutavale ministrile ettepaneku haigekassa meditsiiniseadmete loetelu kehtestamiseks, tervishoiuteenuste korraldamise seaduse § 50⁴ lõikes 1 sätestatud juurdepääsupiirangu ja ravikindlustuse seaduse § 66³ lõikes 1 sätestatud eelloa nõude kehtestamiseks, kohaldamiseks või kohaldamise lõpetamiseks ning ravikindlustuse seaduse § 66¹ lõikes 1 sätestatud tervishoiuteenuste loetelu ja väljaspool ravijärjekorda osutatud tervishoiuteenuse kulu hüvitamise korra kehtestamiseks;
+- 2²) teeb valdkonna eest vastutavale ministrile ettepaneku haigekassa meditsiiniseadmete ja ravimite loetelu kehtestamiseks, ravimite piirhindade kehtestamiseks, tervishoiuteenuste korraldamise seaduse § 50⁴ lõikes 1 sätestatud juurdepääsupiirangu ja ravikindlustuse seaduse § 66³ lõikes 1 sätestatud eelloa nõude kehtestamiseks, kohaldamiseks või kohaldamise lõpetamiseks ning ravikindlustuse seaduse § 66¹ lõikes 1 sätestatud tervishoiuteenuste loetelu ja väljaspool ravijärjekorda osutatud tervishoiuteenuse kulu hüvitamise korra kehtestamiseks;
 
 - 2³) kinnitab ravikindlustuse seaduse § 22 lõikes 1 nimetatud lepingu tüüptingimused, § 36 lõikes 4 sätestatud asjaolude hindamise alused ja § 36 lõikes 4² sätestatud lepingu tähtaja üle otsustamise tingimused;
+
+- 2⁴) kinnitab tervishoiuteenuste korraldamise seaduse § 17² lõikes 3 sätestatud asjaolude hindamise alused;
+
+- 2⁵) kuulanud ära juhatuse arvamuse, teeb valdkonna eest vastutavale ministrile ettepaneku kiirabi eest tasumise korra, kiirabibrigaadi pidajale makstava tasu arvutamise metoodika ja kiirabi hinna ning meditsiinilise kaugkonsultatsiooni teenuse eest makstava tasu arvutamise metoodika ja selle teenuse hinna kehtestamiseks või selle muutmiseks;
 
 - 3) kinnitab juhatuse ettepanekul haigekassa eelarve, lähtudes riigieelarvest;
 
