@@ -12,4 +12,10 @@
 
 (3³) 18-aastaseks saanud raske ja sügava puudega isiku puhul võib käesoleva paragrahvi lõikes 3¹ nimetatud toetust kasutada kuni selle kalendriaasta lõpuni.
 
-(4) Käesoleva paragrahvi lõigetes 1–3³ nimetatud kohaliku omavalitsuse üksustele eraldatavate ja kohaliku omavalitsuse üksuste vahel rahaliste vahendite jaotamise põhimõtted kehtestab riigieelarve seaduse alusel Vabariigi Valitsus määrusega.
+(3⁴) Riigieelarvest määratakse vastavalt riigieelarve võimalustele toetus kohaliku omavalitsuse üksustele asendus- ja järelhooldusteenuse osutamiseks ja korraldamiseks ning hooldusperede toetamiseks. Toetus jaotatakse kohaliku omavalitsuse üksuste vahel proportsionaalselt vastavalt käesoleva seaduse § 45⁵ lõike 3 punkti 1 ja § 45¹⁶ lõike 1 alusel asendus- ja järelhooldusel viibinud isikute arvule, lahutades tulemusest kohaliku omavalitsuse üksusele jooksvale aastale eelnenud aastatel samaks otstarbeks antud vahendite jäägi. Seejuures korrutatakse järelhooldusel olevate isikute arv 1,0-ga, hooldusperes asendushooldusel olevate isikute arv 2,0-ga, asenduskodus asendushooldusel olevate isikute arv 2,3-ga ja perekodus asendushooldusel olevate isikute arv 2,4-ga.
+
+(3⁵) Kohaliku omavalitsuse üksus võib kasutada käesoleva paragrahvi lõikes 3⁴ nimetatud toetust asendus- ja järelhooldusteenuse osutamiseks ja korraldamiseks ning hooldusperede toetamiseks.
+
+(3⁶) Riigieelarvest määratakse vastavalt riigieelarve võimalustele kohaliku omavalitsuse üksustele toetus isikule matuse korraldamise kulude katmise toetamiseks ja kohaliku omavalitsuse üksuse poolt matuse korraldamise kulude katmiseks. Toetusest jaotatakse 21 protsenti proportsionaalselt 19–64-aastaste isikute arvuga ning 79 protsenti 65-aastaste ja vanemate isikute arvuga, lahutades tulemusest kohaliku omavalitsuse üksusele jooksvale aastale eelnenud aastatel samaks otstarbeks antud vahendite jäägi.
+
+(4) Käesoleva paragrahvi lõigetes 1–3⁶ nimetatud kohaliku omavalitsuse üksustele eraldatavate ja kohaliku omavalitsuse üksuste vahel rahaliste vahendite jaotamise põhimõtted kehtestab riigieelarve seaduse alusel Vabariigi Valitsus määrusega.

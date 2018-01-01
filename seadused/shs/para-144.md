@@ -10,9 +10,9 @@
 
 - 4) käesoleva seaduse §-s 26 sätestatud täisealise isiku hoolduse eest makstava toetuse taotlemiseks ja maksmiseks vajalikud andmed;
 
-- 5) käesoleva seaduse §-s 127 sätestatud lapse perekonnas hooldamise lepingu andmed;
+- 5) käesoleva seaduse §-des 45⁵ ja 45¹⁵ sätestatud asendus- ja järelhooldusteenuse rahastamise, osutamise ja saajate andmed;
 
-- 6) andmed asenduskoduteenust saama suunamise otsuse kohta;
+- 6) [Kehtetu]
 
 - 7) raske ja sügava puudega laste lapsehoiuteenuse ja teiste sotsiaalteenuste taotluse andmed ja teenust saama suunamise otsuse andmed;
 
@@ -20,9 +20,19 @@
 
 - 9) andmed lastekaitseseaduse tähenduses hädaohus oleva lapse ning hädaohus oleva lapse juhtumiga seotud kohtulahendite, toimingute ja menetlustoimingute kohta;
 
-- 10) lastekaitseseaduse tähenduses abivajava lapse ja hädaohus oleva lapse juhtumiplaani andmed.
+- 10) lastekaitseseaduse tähenduses abivajava lapse ja hädaohus oleva lapse juhtumiplaani andmed;
 
-(2) Muude kohaliku omavalitsuse üksuse osutatavate sotsiaalteenuste, sotsiaaltoetuste, vältimatu sotsiaalabi ja muu abi andmisega seotud andmete, lapsendamise ja eestkoste korraldamise andmete ning nende kohaliku omavalitsuse üksuse makstavate sotsiaaltoetuste kandmine sotsiaalteenuste ja -toetuste andmeregistrisse, mida makstakse isikutele sõltumata nende individuaalsest abivajadusest, toimetulekuvõimest või majanduslikust olukorrast, on vabatahtlik.
+- 11) kohaliku omavalitsuse üksuse korraldatava sotsiaalteenuse taotlemise ja teenust saama suunamise otsuse andmed;
+
+- 12) kohaliku omavalitsuse üksuse poolt makstava individuaalsest abivajadusest, toimetulekuvõimest ja majanduslikust olukorrast sõltuva sotsiaaltoetuse taotlemiseks ja maksmiseks vajalikud andmed;
+
+- 13) eestkoste korraldamise ja seadmise ning eestkostja ülesannete täitmisega seotud andmed;
+
+- 14) kohaliku omavalitsuse üksuse korraldatava vältimatu sotsiaalabi andmisega seotud andmed;
+
+- 15) kohaliku omavalitsuse üksuse poolt matuse korraldamise kulude katmiseks makstava toetuse andmed ja kohaliku omavalitsuse üksuse poolt matuse korraldamise andmed.
+
+(2) Nende kohaliku omavalitsuse üksuse makstavate sotsiaaltoetuste kandmine sotsiaalteenuste ja -toetuste andmeregistrisse, mida makstakse isikutele sõltumata nende individuaalsest abivajadusest, toimetulekuvõimest või majanduslikust olukorrast, on vabatahtlik.
 
 (3) Sotsiaalse rehabilitatsiooni, erihooldusteenuste ja abivahendite andmed kantakse sotsiaalteenuste ja -toetuste andmeregistrisse juhul, kui neid rahastatakse kohaliku omavalitsuse eelarvest.
 
@@ -30,9 +40,9 @@
 
 (5) Sotsiaalteenuse osutaja, keda rahastatakse riigi- või kohaliku omavalitsuse üksuse eelarvest, kannab sotsiaalteenuste ja -toetuste andmeregistrisse hiljemalt teenuse osutamise kuule järgneva kuu kümnendaks kuupäevaks:
 
-- 1) andmed käesoleva paragrahvi lõike 1 punktide 6 ja 7 alusel isikule teenuse osutamise kohta;
+- 1) andmed käesoleva paragrahvi lõike 1 punktide 5, 7 ja 11 alusel isikule teenuse osutamise kohta;
 
-- 2) andmed käesoleva paragrahvi lõike 1 punktis 6 nimetatud teenust saama suunatud isiku asukoha kohta.
+- 2) andmed käesoleva paragrahvi lõike 1 punktis 5 nimetatud teenust saama suunatud isiku asukoha kohta.
 
 (6) Sotsiaalkindlustusamet kannab sotsiaalteenuste ja -toetuste andmeregistrisse sotsiaalteenuste ja -toetuste andmeregistri põhimääruses kehtestatud korras järgmised andmed:
 
@@ -40,4 +50,6 @@
 
 - 2) andmed lastekaitseseaduse tähenduses hädaohus oleva lapse ning hädaohus oleva lapse juhtumiga seotud kohtulahendite, tehtud toimingute ja menetlustoimingute kohta;
 
-- 3) andmed lapsendamise sooviavalduse ning lapsendamise ettevalmistamisega seotud dokumentide ja toimingute kohta.
+- 3) andmed lapsendamise sooviavalduse ning lapsendamise ettevalmistamisega seotud dokumentide ja toimingute kohta;
+
+- 4) andmed hoolduspere sooviavalduse ning hoolduspere ettevalmistamisega seotud dokumentide ja toimingute kohta.
