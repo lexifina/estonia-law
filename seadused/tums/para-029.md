@@ -44,6 +44,8 @@
 
 (7) Tulumaksuga maksustatakse intress, mida mitteresident sai seoses osalusega lepingulises investeerimisfondis või muus varakogumis, mille varast intressi maksmise ajal või mõnel perioodil sellele eelnenud kahe aasta jooksul moodustasid otse või kaudselt üle 50% Eestis asuvad kinnisasjad või ehitised kui vallasasjad ja milles mitteresidendil oli intressi saamise ajal vähemalt 10-protsendine osalus. Tulumaksuga ei maksustata intressi, mille aluseks olev investeerimisfondi tulu on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
 
+(7¹) Tulumaksuga maksustatakse dividend (§ 18 lõige 2) või muu kasumieraldis, mida mitteresidendist füüsiline isik sai residendist äriühingult, kui see on § 50¹ alusel maksustatav dividendi maksva äriühingu tasemel või dividendi maksmise aluseks olevat kasumit jaotanud äriühingu tasemel ja kui see ei ole maksustatav § 50 lõike 1 alusel.
+
 (8) [Kehtetu]
 
 (9) Tulumaksuga maksustatakse §-s 19 sätestatud tingimustel Eesti riigi, kohaliku omavalitsuse üksuse, residendi või mitteresidendi poolt Eestis asuva püsiva tegevuskoha kaudu või arvel mitteresidendile makstud pensionid ja stipendiumid, kultuuri-, spordi- ja teaduspreemiad, toetused, abirahad, hasartmänguvõidud ning perehüvitiste seaduse alusel makstud hüvitised. Tulumaksuga maksustatakse §-des 20–21 sätestatud tingimustel mitteresidendile Eesti Haigekassa, Eesti Töötukassa või residendist kindlustusseltsi poolt või mitteresidendist kindlustusseltsi Eestis asuva püsiva tegevuskoha kaudu või arvel makstud kindlustushüvitised ning Eestis registreeritud pensionifondist tehtud väljamaksed.

@@ -5,3 +5,5 @@
 (2) Riigiasutus ja avalik-õiguslikke ülesandeid täitev isik on vabastatud riigilõivu tasumisest seaduse, halduslepingu või haldusakti alusel avaliku ülesande täitmiseks vajalike liiklusregistri andmete kinnitatud väljavõtte eest.
 
 (3) Kui pankrotihaldur või ajutine pankrotihaldur taotleb ametiülesande korras liiklusregistrist andmete väljastamist, ei tasu ta selle eest riigilõivu.
+
+(4) Sõidukite andmebaasi kande tegemisel ja muutmisel liiklusseaduse § 174 lõikes 2² sätestatud alusel sõiduauto kasutamise kohta üksnes töö-, ameti- või teenistusülesannete täitmiseks ei tasuta riigilõivu.

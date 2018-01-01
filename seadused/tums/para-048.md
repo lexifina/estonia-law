@@ -62,6 +62,10 @@
 
 (7) Erisoodustuse hinna määramisel lähtutakse üldjuhul erisoodustusena antud kauba või teenuse turuhinnast. Erisoodustuse hinna määramise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
-(8) Tööandja sõiduauto töö-, ameti- või teenistusülesannete või tööandja ettevõtlusega mitteseotud tegevuseks tasuta või soodushinnaga kasutada andmise erisoodustuse hinna ülempiir on 256 eurot kuus iga nimetatud tegevuseks kasutatud sõiduauto kohta. Selle erisoodustuse hind määratakse vastavalt sõiduauto erisoodustusena kasutamisele valdkonna eest vastutava ministri kehtestatud korras peetava arvestuse alusel. Arvestuse puudumise korral võetakse maksustamisel aluseks hinna ülempiir.
+(8) Tööandja omandis või valduses oleva sõiduauto töö-, ameti- või teenistusülesannete või tööandja ettevõtlusega mitteseotud tegevuseks kasutamise võimaldamisel on erisoodustuse hind 1,96 eurot sõiduauto liiklusregistris märgitud mootori võimsuse ühiku (kW) kohta kuus. Üle viie aasta vanuse sõiduauto puhul on erisoodustuse hind sõiduauto mootori võimsuse ühiku (kW) kohta 1,47 eurot. Erisoodustust ei teki maksustamisperioodil, kui sõiduauto on ajutiselt liiklusregistrist kustutatud või registrikanne on peatatud.
+
+(8¹) Lõikes 8 sätestatud erisoodustuse hinna määramise korda võib kasutada ka liiklusseaduse tähenduses kuni 3500 kilogrammise täismassiga veoauto kasutamise võimaldamisel töö-, ameti- või teenistusülesannete või tööandja ettevõtlusega mitteseotud tegevuseks.
+
+(8²) Kui tööandja, kes on sõiduauto omanik või liiklusseaduse mõttes vastutav kasutaja, ei võimalda enda omandis või valduses oleva sõiduauto kasutamist töö-, ameti- või teenistusülesannetega või tööandja ettevõtlusega mitteseotud tegevuseks, teavitab ta sõiduauto soetamisel või kasutusele võtmisel Maanteeametit, kes teeb sõiduki liiklusregistri andmetesse märke sõiduauto üksnes töö-, ameti- või teenistusülesannete täitmiseks kasutamise kohta. Sellise sõiduauto töö-, ameti- või teenistusülesannetega või tööandja ettevõtlusega mitteseotud tegevuseks kasutusele võtmise korral peab tööandja sellest eelnevalt teavitama Maanteeametit.
 
 (9) Tulumaksuga ei maksustata erisoodustust, mis antakse töötajale seoses välisriigis töötamisega, kui on täidetud § 13 lõikes 4 sätestatud tingimused.
