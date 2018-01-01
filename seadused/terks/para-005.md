@@ -8,9 +8,9 @@
 
 (4) Riik vastutab haigekassa kohustuste täitmise eest reservkapitali ebapiisavuse või selle kasutamise võimaluste või aluste puudumise korral, kui:
 
-- 1) haigekassa ei saa täita oma lepingulisi kohustusi või maksta ravikindlustushüvitisi raha vähemlaekumise tõttu, võrreldes riigieelarves ravikindlustuseks ettenähtud summadega;
+- 1) haigekassa ei saa täita oma lepingulisi kohustusi või maksta ravikindlustushüvitisi raha vähemlaekumise tõttu, võrreldes riigieelarves haigekassa eelarveks ettenähtud summadega;
 
-- 2) Vabariigi Valitsuse või valdkonna eest vastutava ministri kehtestatud ravikindlustushüvitiste piirhindu ja piirmäärasid reguleerivad õigusaktid või sõlmitud hinnakokkulepped ei võimalda haigekassal täita oma lepingulisi kohustusi või maksta ravikindlustushüvitisi.
+- 2) Vabariigi Valitsuse või valdkonna eest vastutava ministri kehtestatud ravikindlustushüvitiste piirhindu ja piirmäärasid reguleerivad õigusaktid või haigekassa sõlmitud hinnakokkulepped ei võimalda haigekassal täita oma lepingulisi kohustusi või maksta ravikindlustushüvitisi.
 
 (5) Haigekassa ei saa olla pankrotivõlgnik.
 
