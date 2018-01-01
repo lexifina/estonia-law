@@ -36,6 +36,14 @@
 
 - 4²) kohtute seaduse § 76¹ alusel Riigikohtu esimehele tehtavaid väljamakseid;
 
+- 4³) prokuratuuriseaduse § 22³ alusel riigi peaprokurörile tehtavaid väljamakseid;
+
+- 4⁴) õiguskantsleri seaduse § 14 lõike 5¹ alusel õiguskantslerile tehtavaid väljamakseid;
+
+- 4⁵) Riigikontrolli seaduse § 27 lõike 7¹ alusel riigikontrolörile tehtavaid väljamakseid;
+
+- 4⁶) Vabariigi Valitsuse seaduse § 79 lõike 3¹ alusel riigisekretärile tehtavaid väljamakseid;
+
 - 5) [Kehtetu]
 
 - 6) laevapere liikmele ja tsiviilõhusõiduki meeskonnaliikmele reisil viibimise ajal antava toitlustamise maksumust, mis ei ületa 10 eurot isiku kohta päevas;

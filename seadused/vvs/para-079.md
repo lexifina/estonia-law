@@ -6,6 +6,8 @@
 
 (3) Riigisekretär võtab sõnaõigusega osa valitsuse istungitest.
 
+(3¹) Riigisekretärile makstakse iga kuu 20 protsenti ametipalgast esinduskuludeks.
+
 (4) Riigisekretär ei tohi olla väljaspool ametikohustusi ühelgi muul valitaval või nimetataval ametikohal ega tegutseda töölepingu või teenuste osutamise lepingu alusel, välja arvatud teaduslik ja pedagoogiline töö. Riigisekretär peab viivitamata teavitama peaministrit kirjalikult, kui ta tegeleb või kavatseb tegeleda väljaspool ametikohustusi ettevõtjana või täisosanikuna täis- või usaldusühingus või juriidilise isiku juhtimis- või kontrollorgani liikmena.
 
 (4¹) Peaminister keelab riigisekretäril haldusaktiga täielikult või osaliselt käesoleva paragrahvi lõikes 4 nimetatud kõrvaltegevuse, kui kõrvaltegevusele kuluva tööjõu maht või laad takistab korrapärast teenistusülesannete täitmist või kõrvaltegevus toob kaasa teenistuskohustuse rikkumise.
