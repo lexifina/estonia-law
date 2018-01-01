@@ -2,7 +2,7 @@
 
 (1) Päästetööl osaleva vabatahtliku päästja hukkumise või päästetööl saadud vigastuse tagajärjel saabunud surma korral maksab riik vabatahtliku päästja perekonnaliikmetele ning perekonnaseaduses ettenähtud alustel ja korras tema ülalpidamisel olnud isikutele ühekordset hüvitist kokku hukkunud või surnud isiku kümne aasta palga ulatuses.
 
-(2) Kui päästetööl osalev vabatahtlik päästja hukkub käesoleva paragrahvi lõikes 1 sätestatud asjaoludel, katab riik riikliku matusetoetuse seaduse §-s 3 sätestatud matuse korraldamise kulud.
+(2) Kui päästetööl osalev vabatahtlik päästja hukkub käesoleva paragrahvi lõikes 1 sätestatud asjaoludel, katab riik avaliku teenistuse seaduse § 49 lõikes 4 sätestatud matuse korraldamise kulud.
 
 (3) Päästetööle kaasatud vabatahtlikule päästjale, kellel on päästetööl saadud vigastuse või tekkinud haiguse tagajärjel tuvastatud osaline või puuduv töövõime, maksab riik hüvitist, lähtudes Eesti Töötukassa poolt töövõime esmakordsel hindamisel tuvastatud töövõime ulatusest, järgmiselt (edaspidi hüvitise maksimummäär):
 

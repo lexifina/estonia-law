@@ -6,7 +6,7 @@
 
 (3) Ametnikul on õigus nimetada käesoleva paragrahvi lõigetes 1 ja 2 nimetatud hüvitisest kuni 50 protsenti saav füüsiline isik või füüsilised isikud. Kui ametnikul puuduvad lõigetes 1 ja 2 nimetatud isikud, makstakse kogu hüvitise summa välja ametniku poolt nimetatud füüsilisele isikule või füüsilistele isikutele.
 
-(4) Kui ametnik hukkub või sureb käesoleva paragrahvi lõigetes 1 ja 2 sätestatud asjaoludel, kannab riik tema matuse korraldamise kulud, mis on kehtestatud riikliku matusetoetuse seaduse §-s 3.
+(4) Kui ametnik hukkub või sureb käesoleva paragrahvi lõigetes 1 ja 2 sätestatud asjaoludel, kannab riik tema matuse korraldamise kulud. Matuse korraldamise kulud on surnu transportimise, tuhastamise või matmise ja leinatalituse kulud.
 
 (5) Vabariigi Valitsus kehtestab määrusega käesoleva paragrahvi lõikes 3 nimetatud hüvitist saama õigustatud isikute ning neile makstava hüvitise osakaalu määramise korra ja käesoleva paragrahvi lõikes 3 nimetatud isikute määramise avalduse vormi.
 
