@@ -1,17 +1,13 @@
 # § 4. Maksumäärad
 
-(1) Tulumaksu määr, välja arvatud lõikes 2 ning § 43 lõikes 4 nimetatud juhtudel, on:
+(1) Tulumaksu määr, välja arvatud lõigetes 2, 4 ja 5 ning § 43 lõikes 4 nimetatud juhtudel, on 20%.
 
-- 1) 21%;
-
-- 2) alates 2015. aastast 20%.
-
-(1¹) Paragrahvi 1 lõigetes 2–4 nimetatud maksuobjekti puhul jagatakse maksustatav summa enne maksumääraga korrutamist maksukohustuse tekkimise ajale vastavalt:
-
-- 1) arvuga 0,79;
-
-- 2) alates 2015. aastast arvuga 0,80.
+(1¹) Paragrahvi 1 lõigetes 2–4 nimetatud maksuobjekti puhul jagatakse maksustatav summa enne maksumääraga korrutamist arvuga 0,80, välja arvatud käesoleva paragrahvi lõikes 5 nimetatud juhul.
 
 (2) Paragrahvi 21 lõigetes 2 ja 3 nimetatud tulu puhul on tulumaksu määr 10%.
 
 (3) [Kehtetu]
+
+(4) Paragrahvi 18 lõikes 1³ nimetatud juhul on tulumaksu määr 7%.
+
+(5) Paragrahvides 47¹ ja 50¹ nimetatud juhul on tulumaksu määr 14%. Paragrahvis 50¹ nimetatud juhul jagatakse maksustatav summa enne maksumääraga korrutamist arvuga 0,86.
