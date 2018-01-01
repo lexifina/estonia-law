@@ -9,3 +9,5 @@
 (3¹) Käesolevas seaduses õppetoetuste taotlemise, määramise ja maksmise kohta sätestatut kohaldatakse ka ühisõppekava suhtes, kusjuures õppeasutuse ülesandeid täidab vastavalt oma pädevusele ühisõppekava koostöölepingus kokku lepitud õppeasutus.
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
+
+(5) Käesolevas seaduses ettenähtud sotsiaalkaitsele kohaldatakse sotsiaalseadustiku üldosa seaduse sätteid, arvestades käesolevas seaduses sätestatud erisusi.
