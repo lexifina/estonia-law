@@ -1,14 +1,14 @@
 # § 6. Asustusüksused
 
-(1) Asustusüksused on asula ja asum.
+(1) Vald ja linn jagunevad asustusüksusteks.
 
-(2) Vald jaguneb asulateks, milleks on külad, alevikud, alevid ja vallasisesed linnad.
+(2) Asustusüksused on asulad, milleks on linnad, külad, alevikud ja alevid.
 
-(3) Linn haldusüksusena on samades piirides ka asula.
+(3) Linn haldusüksusena on samades piirides ka asula. Kui haldusüksusena linna haldusterritooriumil asub linn asustusüksusena, mille piir ei lange haldusüksuse piiridega kokku, siis ei ole linn haldusüksusena käsitletav asulana.
 
-(4) Linn võib jaguneda asumiteks.
+(4) [Kehtetu]
 
-(5) Asustusüksuste liik, nimi ja lahkmejooned määratakse, lähtuvalt valla- või linnavolikogude taotlustest, Vabariigi Valitsuse poolt määratud alustel ja korras.
+(5) Asustusüksuste liigi, nime ja lahkmejoonte määramise alused ja korra kehtestab Vabariigi Valitsus määrusega.
 
 (5¹) Asustusüksuste nimistu maakondade ning neisse kuuluvate valdade ja linnade lõikes ning muudatused asustusjaotuses kehtestatakse valdkonna eest vastutava ministri määrusega.
 
