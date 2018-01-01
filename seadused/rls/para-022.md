@@ -18,7 +18,7 @@
 
 - 8) pensioniõigusliku staaži tõendamise asja läbivaatamine;
 
-- 9) haldusasjas protesti läbivaatamine;
+- 9) haldusasjas määruskaebuse ja protesti läbivaatamine;
 
 - 10) menetlusabi taotluse läbivaatamine ja selles asjas määruskaebuse esitamine;
 
@@ -26,7 +26,7 @@
 
 - 12) kehavigastuse või muu terviserikkega, samuti toitja surmaga tekitatud kahju hüvitamise hagi või kaebuse läbivaatamine;
 
-- 13) haldusasjas menetlusdokumentidest kuni viieleheküljelise ärakirja tegemine;
+- 13) [Kehtetu]
 
 - 13¹) elektroonilise dokumendi elektroonilise väljastamise eest, samuti menetluse läbiviimiseks menetlusosalisele elektroonilise dokumendi väljatrüki esmakordse väljastamise eest;
 
@@ -48,7 +48,7 @@
 
 - 5) maksuhaldur pankrotiavalduse või muu pankrotimenetlusega seotud avalduse esitamisel ja maksusumma määramise asjas;
 
-- 6) maavalitsus maareformi seadusest tulenevate hüpoteegipidaja ülesannete täitmise korras hagi esitamisel riigi kasuks seatud hüpoteegi asjas;
+- 6) Maa-amet maareformi seadusest tulenevate hüpoteegipidaja ülesannete täitmise korras hagi esitamisel riigi kasuks seatud hüpoteegi asjas;
 
 - 7) kohtutäitur kohtule täitemenetluse seadustiku alusel täitemenetluse läbiviimisega seotud avalduse ning tsiviilkohtumenetluse seadustiku § 599 alusel täitemenetlusega seotud määruskaebuse esitamisel;
 
