@@ -14,9 +14,9 @@
 
 (5²) [Kehtetu]
 
-(5³) Füüsilisest isikust ettevõtja maksustamisperioodi ettevõtlustulust tehakse ettevõtlusega seotud mahaarvamised ning saadud summa jagatakse enne maksumääraga korrutamist 1,33-ga.
+(5³) Füüsilisest isikust ettevõtja maksustamisperioodi ettevõtlustulust tehakse ettevõtlusega seotud mahaarvamised ning saadud summa jagatakse enne maksumääraga korrutamist 1,33-ga, kui ettevõtlustulu maksustamisel kohaldatakse sotsiaalmaksuseadust.
 
-(5⁴) Kui lõike 5³ kohaselt arvutatud summa ja arvu 0,33 korrutis on väiksem sotsiaalmaksuseaduse § 2 lõigete 5, 6 ja 8 kohaselt arvutatud sotsiaalmaksust, siis lõike 5³ kohast jagamistehet ei tehta ja tulumaks arvutatakse ettevõtlustulult, millest on tehtud ettevõtlusega seotud mahaarvamised ning mida on vähendatud sotsiaalmaksuseaduse § 2 lõigete 5, 6 ja 8 kohaselt arvutatud sotsiaalmaksu võrra. Kui tasutav sotsiaalmaks ületab ettevõtlustulu, millest on tehtud ettevõtlusega seotud mahaarvamised, ei kanta seda käesoleva seaduse § 35 alusel edasi järgmistele maksustamisperioodidele.
+(5⁴) Kui lõike 5³ kohaselt arvutatud summa ja arvu 0,33 korrutis on väiksem sotsiaalmaksuseaduse § 2 lõike 5 kohaselt arvutatud sotsiaalmaksust, siis lõike 5³ kohast jagamistehet ei tehta ja tulumaks arvutatakse ettevõtlustulult, millest on tehtud ettevõtlusega seotud mahaarvamised ning mida on vähendatud sotsiaalmaksuseaduse § 2 lõike 5 kohaselt arvutatud sotsiaalmaksu võrra. Maksustamisele kuuluvat ettevõtlustulu ületav sotsiaalmaksu summa kantakse § 35 alusel edasi järgmistele maksustamisperioodidele.
 
 (5⁵) Kui lõike 5³ kohaselt arvutatud summa ja arvu 0,33 korrutis on suurem sotsiaalmaksuseaduse § 2 lõike 1 punkti 5 kohaselt arvutatud sotsiaalmaksust, siis lõike 5³ kohast jagamistehet ei tehta ja tulumaks arvutatakse ettevõtlustulult, millest on tehtud ettevõtlusega seotud mahaarvamised ning mida on vähendatud sotsiaalmaksuseaduse § 2 lõike 1 punkti 5 kohaselt arvutatud sotsiaalmaksu võrra.
 
@@ -27,3 +27,9 @@
 (8) Lõikes 7 nimetatud tehingute turuväärtuse määramise meetodid kehtestab valdkonna eest vastutav minister määrusega.
 
 (9) Lõiget 7 ei kohaldata siirdehinna ja tehingu turuväärtuse vahele, kui füüsilisest isikust ettevõtja on sellelt tulumaksu tasunud või sellelt on § 41 kohaselt tulumaks kinni peetud. Lõiget 7 ei kohaldata ka § 37 lõikes 7 sätestatud juhul.
+
+(10) Kui füüsilisest isikust ettevõtja teenib välisriigis ettevõtlustulu, ei maksustata seda Eestis tulumaksuga, kui on täidetud mõlemad alljärgnevad tingimused:
+
+- 1) ettevõtlustulu on teenitud tema välisriigis asuva püsiva tegevuskoha kaudu;
+
+- 2) välisriigis on nimetatud tulu olnud maksustatav tulu ning see on dokumentaalselt tõendatud ja tõendil on näidatud tulumaksu summa.

@@ -2,9 +2,9 @@
 
 (1) Residendist füüsiliste isikute makstud tulumaks laekub järgmiselt:
 
-- 1) arvestamata 4. peatükis sätestatud mahaarvamisi, laekub maksumaksja elukohajärgsele kohaliku omavalitsuse üksusele 11,60% residendist füüsilise isiku maksustatavast tulust;
+- 1) arvestamata 4. peatükis sätestatud mahaarvamisi, laekub maksumaksja elukohajärgsele kohaliku omavalitsuse üksusele 11,86% residendist füüsilise isiku maksustatavast tulust;
 
-- 2) punktis 1 nimetatud summat ületav tulumaksu osa, samuti pensionidelt ja vara võõrandamisest saadud kasult makstud tulumaks laekub riigile.
+- 2) punktis 1 nimetatud summat ületav tulumaksu osa, samuti pensionidelt, § 18 lõikes 1³ nimetatud dividendilt ja vara võõrandamisest saadud kasult makstud tulumaks laekub riigile.
 
 (1¹) [Kehtetu]
 
