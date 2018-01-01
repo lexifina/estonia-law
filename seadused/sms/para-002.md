@@ -10,7 +10,7 @@
 
 - 4) juriidilise isiku juhtimis- või kontrollorgani tulumaksuseaduse § 9 tähenduses liikmele ning füüsilise isiku pankrotimenetluses pankrotihaldurile ja pankrotitoimkonna liikmele makstud tasudelt käesoleva seaduse § 9 lõike 1 punktis 2 sätestatud juhul;
 
-- 5) füüsilisest isikust ettevõtja ettevõtlusest saadud tulult tulumaksuseaduse § 14 tähenduses, millest on tehtud tulumaksuseaduses lubatud ettevõtlusega seotud mahaarvamised, arvestades käesoleva paragrahvi lõigetes 5, 7 ja 8 sätestatut, kuid mitte rohkem kui maksustamisperioodi kuude töötasu alammäärade 15-kordselt summalt aastas;
+- 5) füüsilisest isikust ettevõtja ettevõtlusest saadud tulult tulumaksuseaduse § 14 tähenduses, millest on tehtud tulumaksuseaduses lubatud ettevõtlusega seotud mahaarvamised, arvestades käesoleva paragrahvi lõigetes 5 ja 11 sätestatut, kuid mitte rohkem kui maksustamisperioodi kuude töötasu alammäära 10-kordselt summalt aastas;
 
 - 6) füüsilisele isikule töövõtu-, käsundus- või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel makstud tasudelt käesoleva seaduse § 9 lõike 1 punktis 2 sätestatud juhul;
 
@@ -54,12 +54,36 @@
 
 - 5) kuni 12 kuu jooksul tööle asumisest töötaja või ametniku puhul, kes 12 kuu jooksul enne tööle asumist on olnud tööturuteenuste ja -toetuste seaduse § 6 alusel töötuna arvel vähemalt kuus kuud;
 
-- 6) töötaja või ametniku puhul, kes saab pensioni Eesti riigilt või tulenevalt sotsiaalkindlustuslepingust või sotsiaalkindlustussüsteemide koordineerimise alasest Euroopa Liidu õigusaktist (edaspidi riikliku pensioni saaja) või kellel vastavalt töövõimetoetuse seadusele on tuvastatud osaline või puuduv töövõime (edaspidi osalise või puuduva töövõimega isik).
+- 6) töötaja või ametniku puhul, kes saab pensioni Eesti riigilt või tulenevalt sotsiaalkindlustuslepingust või sotsiaalkindlustussüsteemide koordineerimise alasest Euroopa Liidu õigusaktist (edaspidi riikliku pensioni saaja) või kellel vastavalt töövõimetoetuse seadusele on tuvastatud osaline või puuduv töövõime (edaspidi osalise või puuduva töövõimega isik);
 
-(5) Füüsilisest isikust ettevõtja maksab sotsiaalmaksu aastas mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumäära 12-kordselt summalt, välja arvatud käesoleva paragrahvi lõigetes 7 ja 8 sätestatud juhul ning juhul, kui füüsilisest isikust ettevõtja on kogu maksustamisperioodi jooksul olnud riikliku pensioni saaja või osalise või puuduva töövõimega isik või maksustamisperioodi kestel kantud äriregistrisse või kustutatud äriregistrist või saanud riikliku pensioni saajaks või osalise või puuduva töövõimega isikuks.
+- 7) kohaliku omavalitsuse volikogu liikme puhul.
 
-(6) Kui füüsilisest isikust ettevõtja on maksustamisperioodi kestel kantud äriregistrisse või kustutatud äriregistrist või saanud riikliku pensioni saajaks või osalise või puuduva töövõimega isikuks, makstakse sotsiaalmaksu proportsionaalselt füüsilisest isikust ettevõtjana registreeritud kuude arvuga või riikliku pensioni saajaks või osalise või puuduva töövõimega isikuks saamisele eelnenud kuude arvuga.
+(5) Füüsilisest isikust ettevõtja maksab sotsiaalmaksu aastas vähemalt käesoleva seaduse §-s 2¹ nimetatud kuumäära 12-kordselt summalt, välja arvatud järgmistel juhtudel:
+
+- 1) käesoleva paragrahvi lõigetes 6, 7, 8 ja 10 sätestatud juhul;
+
+- 2) füüsilisest isikust ettevõtja on kogu maksustamisperioodi jooksul olnud riikliku pensioni saaja või osalise või puuduva töövõimega isik;
+
+- 3) füüsilisest isikust ettevõtja on kogu maksustamisperioodi jooksul olnud kindlustatud isikuga võrdsustatud isik ravikindlustuse seaduse § 5 lõike 4 punkti 5 alusel.
+
+(6) Füüsilisest isikust ettevõtja maksab sotsiaalmaksu proportsionaalselt:
+
+- 1) füüsilisest isikust ettevõtjana registreeritud päevade arvuga, kui ta on maksustamisperioodi kestel kantud äriregistrisse või kustutatud äriregistrist;
+
+- 2) riikliku pensioni saajaks või osalise või puuduva töövõimega isikuks saamisele eelnenud päevade arvuga, kui ta on maksustamisperioodi kestel saanud riikliku pensioni saajaks või osalise või puuduva töövõimega isikuks;
+
+- 3) riikliku pensioni saaja või osalise või puuduva töövõimega isiku staatuse lõppemisele järgnenud päevade arvuga, kui tal on maksustamisperioodi kestel lõppenud õigus saada riiklikku pensioni või osalise või puuduva töövõimega isiku staatus;
+
+- 4) ravikindlustuse seaduse § 5 lõike 4 punkti 5 alusel kindlustatud isikuga võrdsustatud isiku staatuse tekkimisele eelnenud päevade arvuga, kui tal on maksustamisperioodi kestel tekkinud õigus olla võrdsustatud isik ravikindlustuse seaduse § 5 lõike 4 punkti 5 alusel;
+
+- 5) ravikindlustuse seaduse § 5 lõike 4 punkti 5 alusel kindlustatud isikuga võrdsustatud isiku staatuse lõppemisele järgnenud päevade arvuga, kui tal on maksustamisperioodi kestel lõppenud õigus olla võrdsustatud isik ravikindlustuse seaduse § 5 lõike 4 punkti 5 alusel.
 
 (7) Kui füüsilisest isikust ettevõtja eest maksab sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn, vald või juriidiline isik ja tema ettevõtlusest saadud tulu on käesoleva seaduse §-s 2¹ nimetatud kuumäära 12-kordsest summast väiksem, võib tema ettevõtlusest saadud tulu alusel makstava sotsiaalmaksu summa olla nimetatud summalt arvutatud maksusummast väiksem tingimusel, et tööandja või käesoleva seaduse § 6 alusel riigi, linna, valla või juriidilise isiku poolt tema eest ja ettevõtlusest saadud tulu alusel makstav sotsiaalmaksu summa kokku on vähemalt võrdne sellelt summalt arvutatud maksusummaga.
 
-(8) Füüsilisest isikust ettevõtja, kes on äriseadustiku § 3 lõike 3 kohaselt teatanud äriregistri pidajale tegevuse peatamisest või ajutise või hooajalise tegevuse algus- ja lõppkuupäeva, ning notar, vandetõlk ja kohtutäitur, kelle kohta on maksukorralduse seaduse § 20¹ kohaselt teatatud Maksu- ja Tolliametile samad andmed, maksavad sotsiaalmaksu proportsionaalselt ettevõtlusega tegelemise kuude arvuga.
+(8) Füüsilisest isikust ettevõtja, kes on äriseadustiku § 3 lõike 3 kohaselt teatanud äriregistri pidajale tegevuse peatamisest või ajutise või hooajalise tegevuse algus- ja lõppkuupäeva, ning notar, vandetõlk ja kohtutäitur, kelle kohta on maksukorralduse seaduse § 20¹ kohaselt teatatud Maksu- ja Tolliametile samad andmed, maksavad sotsiaalmaksu proportsionaalselt ettevõtlusega tegelemise päevade arvuga.
+
+(9) Ettevõtluskontole laekunud tulu maksustatakse vastavalt ettevõtlustulu lihtsustatud maksustamise seadusele.
+
+(10) Füüsilisest isikust ettevõtjal, kes on ajutiselt töövõimetu ravikindlustuse seaduse tähenduses, on õigus maksta sotsiaalmaksu proportsionaalselt ettevõtlusega tegelemise päevade arvuga, kui ta on esitanud Maksu- ja Tolliametile andmed oma ajutise töövõimetuse perioodide kohta.
+
+(11) Tulumaksuseaduse § 14 lõike 10 alusel tulumaksuga mittemaksustatavalt tulult arvutatakse sotsiaalmaks välisriigi tulumaksuga maksustamist reguleerivate õigusaktide alusel arvutatud ettevõtlustulemilt, arvestades tulumaksuseaduse § 14 lõigetes 5³–5⁵ sätestatut.
