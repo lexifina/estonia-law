@@ -1,3 +1,3 @@
-# § 52. Konfiskeeritud tubakatootega tehtavad toimingud
+# § 52. Konfiskeeritud tubakatootega ja tubakatootega seonduva tootega tehtavad toimingud
 
-Konfiskeeritud tubakatoode hävitatakse tolliseaduse või väärteomenetluse seadustiku alusel kehtestatud korras.
+Konfiskeeritud tubakatoode ja tubakatootega seonduv toode hävitatakse tolliseaduse või väärteomenetluse seadustiku alusel kehtestatud korras.

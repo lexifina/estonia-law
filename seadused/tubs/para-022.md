@@ -22,7 +22,7 @@
 
 - 6) piiriülesel kaugmüügil.
 
-(3) Tubakatootega tükikaupa või avatud müügipakendist või lahtiselt kaalu järgi kauplemine on keelatud, välja arvatud:
+(3) Tubakatootega ning alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses alternatiivse tubakatootega kauplemine tükikaupa, avatud müügipakendist või lahtiselt kaalu järgi on keelatud, välja arvatud:
 
 - 1) sigari jaemüügil avatud müügipakendist tingimusel, et sigarid on pakendatud ühekaupa ja iga sigar on eraldi maksumärgistatud;
 
@@ -32,6 +32,6 @@
 
 (4) Keelatud on kaubelda tubakatootega ja muu tootega, mis asuvad ühtses pakendis.
 
-(5) Sigarettide jaemüügil on keelatud rakendada võtteid, mille eesmärgipärane või võimalik tulem on sigarettide maksimaalse jaehinna ületamine.
+(5) Sigarettide, sigarite ja sigarillode jaemüügil on keelatud rakendada võtteid, mille eesmärgipärane või võimalik tulem on sigarettide, sigarite või sigarillode maksimaalse jaehinna ületamine.
 
 (6) Müüjal on keelatud anda kasutusse vesipiibu suulist, mida on juba tarvitatud.
