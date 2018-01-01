@@ -16,7 +16,7 @@
 
 (4) Ühenduse tegevusloa, ühenduse tegevusloa tõestatud koopia või liiniloa andja võib nimetatud dokumendi tunnistada kehtetuks ka selle omaja taotlusel. Kui ühenduse tegevusloa omajal on liiniluba, peab ta taotluse esitamisest viivitamata teatama liiniloa andjale.
 
-(5) Kui vedaja taotleb liiniloa kehtetuks tunnistamist, peab ta esitama taotluse liiniloa andjale vähemalt 90 päeva ette, kui liiniloa andja ja liiniloa omaja ei lepi kokku lühemas tähtajas. Lisaks peab vedaja liiniloa kehtetuks tunnistamise taotlemise korral kaugliinil teavitama asjaomaseid maavalitsusi ja maakonnaliinil asjaomaseid omavalitsusüksusi vähemalt 90 päeva ette.
+(5) Kui vedaja taotleb liiniloa kehtetuks tunnistamist, peab ta esitama taotluse liiniloa andjale vähemalt 90 päeva ette, kui liiniloa andja ja liiniloa omaja ei lepi kokku lühemas tähtajas. Lisaks peab vedaja kaugliiniloa ja maakonnaliiniloa kehtetuks tunnistamise taotlemise korral teavitama asjaomaseid omavalitsusüksusi vähemalt 90 päeva ette.
 
 (6) Kui ühenduse tegevusloa, ühenduse tegevusloa tõestatud koopia või liiniloa kehtivus on peatatud või kui see on tunnistatud kehtetuks, tuleb dokument selle andjale viivitamata, kuid mitte hiljem kui viie tööpäeva jooksul tagastada.
 

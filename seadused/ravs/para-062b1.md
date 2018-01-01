@@ -8,7 +8,7 @@
 
 - 2) asub tööle või tegutsema viie aasta jooksul kutse omandamisest arvates;
 
-- 3) asub esimese proviisori või farmatseudina tööle või tegutsema üldapteegis või haruapteegis, mis asub linnas või vallasiseses linnas, kus ei ole teist üldapteeki või haruapteeki, või asub muus asustusüksuses linnast või vallasisesest linnast vähemalt 10 kilomeetri kaugusel ja olemasolevast üldapteegist või haruapteegist vähemalt viie kilomeetri kaugusel;
+- 3) asub esimese proviisori või farmatseudina tööle või tegutsema üldapteegis või haruapteegis, mis asub linnas asustusüksusena, kus ei ole teist üldapteeki või haruapteeki, või asub muus asustusüksuses, mis on linnast vähemalt kümne kilomeetri kaugusel ja olemasolevast üldapteegist või haruapteegist vähemalt viie kilomeetri kaugusel;
 
 - 4) töötab või tegutseb töökoormusega vähemalt 30 tundi nädalas.
 

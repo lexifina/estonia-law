@@ -8,7 +8,7 @@
 
 - 3) lahendab ja korraldab kohaliku elu küsimusi, mis ei kuulu volikogu pädevusse;
 
-- 4) lahendab küsimusi, mis on käesoleva seaduse § 22 2. lõike alusel delegeeritud valitsusele.
+- 4) lahendab küsimusi, mis on käesoleva seaduse § 22 lõike 2 alusel delegeeritud valitsusele, või volitab nende küsimuste lahendamise valla või linna ametiasutusele, ametiasutuse struktuuriüksusele või ametnikule täitmiseks.
 
 - 5) [Kehtetu]
 

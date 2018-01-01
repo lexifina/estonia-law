@@ -8,4 +8,4 @@
 
 - 3) moodustada kohaliku omavalitsuse üksuste liite ja muid ühendusi.
 
-(2) Käesoleva paragrahvi 1. lõikes tähendatud koostöö korral võivad vallad ja linnad näha lepinguga ette ühisasutuste moodustamise.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud koostöö korral võivad vallad ja linnad ühiste ülesannete täitmiseks halduslepingu alusel otsustada moodustada ühisameti või -asutuse.

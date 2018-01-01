@@ -1,6 +1,6 @@
 # § 35. Majandustegevus ja osalemine juriidilistes isikutes
 
-(1) Vald või linn võib teenuste osutamiseks asutada valla või linna ametiasutuse hallatavaid asutusi, mis ei ole juriidilised isikud. Vald või linn võib olla osanik või aktsionär äriühingus, samuti asutada sihtasutusi ja olla mittetulundusühingu liige, arvestades kohaliku omavalitsuse üksuse finantsjuhtimise seaduses esitatud tingimusi. Valla või linna eraõiguslikes isikutes osalemise ning kohaliku omavalitsuse üksuse finantsjuhtimise seaduse täitmise korraldamise tingimused ja korra kehtestab valla- või linnavolikogu.
+(1) Vald või linn võib teenuste osutamiseks asutada valla või linna ametiasutuse hallatavaid asutusi või valdade ja linnade ühisasutusi, mis ei ole juriidilised isikud. Vald või linn võib olla osanik või aktsionär äriühingus, samuti asutada sihtasutusi ja olla mittetulundusühingu liige, arvestades kohaliku omavalitsuse üksuse finantsjuhtimise seaduses esitatud tingimusi. Valla või linna eraõiguslikes isikutes osalemise ning kohaliku omavalitsuse üksuse finantsjuhtimise seaduse täitmise korraldamise tingimused ja korra kehtestab valla- või linnavolikogu.
 
 (2) Valla või linna ametiasutuse hallatava asutuse asutamise ja selle tegevuse lõpetamise otsustab volikogu. Hallatava asutuse põhimääruse, struktuuri ja koosseisu kinnitamine ning muutmine toimub volikogu poolt kehtestatud korras. Valla või linna ametiasutus ja ametiasutuse hallatav asutus registreeritakse riigi ja kohaliku omavalitsuse asutuste registris.
 

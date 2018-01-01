@@ -66,6 +66,8 @@
 
 (2) Üldplaneeringuga lahendatavate ülesannete otsustamisel lähtutakse kohaliku omavalitsuse üksuse ruumilistest vajadustest ja planeeringu eesmärgist.
 
+(2¹) Kohaliku omavalitsuse üksuste omavahelisel kokkuleppel mitme valla või linna territooriumi kohta koostatud üldplaneeringuga lahendatavate ülesannete otsustamisel lähtutakse muu hulgas maakonna arengustrateegia ruumilistest vajadustest ja planeeringu eesmärgist.
+
 (3) Üldplaneeringuga võib teha ettepaneku maakonnaplaneeringu muutmiseks.
 
 (4) Maakasutuse juhtotstarve on üldplaneeringuga määratav maa-ala kasutamise valdav otstarve, mis annab kogu määratud piirkonnale edaspidise maakasutuse põhisuunad.

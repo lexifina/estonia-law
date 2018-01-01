@@ -20,7 +20,7 @@
 
 - 2) valla- või linnavalitsuse ametnik käesoleva seaduse § 83 lõike 1 punktides 1, 3, 4, 6 ja 7 ning lõigetes 3 ja 4 nimetatud dokumente;
 
-- 3) maavalitsuse ametnik käesoleva seaduse § 83 lõike 1 punktides 1, 3, 4 ja 7 ning lõigetes 3 ja 4 nimetatud dokumente;
+- 3) [Kehtetu]
 
 - 4) Maanteeameti ametnik kõiki käesoleva seaduse §-s 83 nimetatud dokumente;
 
@@ -36,4 +36,4 @@
 
 (7) Ühenduse tegevusloa või taksoveoloa andja peab loa omaja vastavust käesoleva seaduse §-s 43 või 56 kehtestatud nõuetele kontrollima karistusregistrist vähemalt kord aastas.
 
-(8) Kui valla- või linnavalitsus, maavanem, Maanteeameti peadirektor või valdkonna eest vastutav minister lõpetab ühepoolselt halduslepingu või ilmneb muu põhjus, mis takistab eraõiguslikul juriidilisel isikul jätkata haldusülesande edasist täitmist, antakse ülesande täitmisega seotud vara viivitamata üle halduslepingu sõlminud asutusele, kes korraldab viivitamata ülesande edaspidise täitmise.
+(8) Kui valla- või linnavalitsus, Maanteeameti peadirektor või valdkonna eest vastutav minister lõpetab ühepoolselt halduslepingu või ilmneb muu põhjus, mis takistab eraõiguslikul juriidilisel isikul jätkata haldusülesande edasist täitmist, antakse ülesande täitmisega seotud vara viivitamata üle halduslepingu sõlminud asutusele, kes korraldab viivitamata ülesande edaspidise täitmise.

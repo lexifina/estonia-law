@@ -10,7 +10,7 @@
 
 - 1) Majandus- ja Kommunikatsiooniministeerium Vabariigi Valitsusele;
 
-- 2) maavalitsus ja Maanteeamet Majandus- ja Kommunikatsiooniministeeriumile;
+- 2) Maanteeamet Majandus- ja Kommunikatsiooniministeeriumile;
 
 - 3) valla- või linnavalitsus valla- või linnavolikogule.
 

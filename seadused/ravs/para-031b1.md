@@ -6,7 +6,7 @@
 
 (3) Ravimiamet arvestab apteegiteenuse osutamise kohustamisel järgmisi kriteeriume:
 
-- 1) samale isikule on antud üle 20 000 elanikuga linnas või linnades kokku vähemalt kümme üldapteegiteenuse osutamise tegevusluba;
+- 1) samale isikule on üle antud 20 000 elanikuga asustusüksuses kokku vähemalt kümme üldapteegiteenuse osutamise tegevusluba;
 
 - 2) käesoleva lõike punktis 1 nimetatud isiku eelneva nelja kvartali ravimite müügikäive kokku;
 
