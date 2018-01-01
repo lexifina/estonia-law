@@ -1,7 +1,3 @@
-# § 149. Seaduste kehtetuks tunnistamine
+# § 149.
 
-Käesoleva seadusega tunnistatakse kehtetuks:
-
-- 1) maapõueseadus (RT I 2004, 84, 572);
-
-- 2) kaevandamisseadus.
+[Käesolevast tekstist välja jäetud.]
