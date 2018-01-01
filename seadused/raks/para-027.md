@@ -6,4 +6,4 @@
 
 (3) Haigekassa keeldub käesoleva paragrahvi lõikes 2 nimetatud loa andmisest või lepingu sõlmimisest, kui taotletavat tervishoiuteenust saab kindlustatud isikule osutada Eestis, kuid haigekassa ei võimalda kindlustatud isikule taotletava tervishoiuteenuse osutamise korral Eestis mitterahalisi ega rahalisi ravikindlustushüvitisi.
 
-(4) Täiskasvanu hambaproteesihüvitis makstakse välja käesolevas seaduses sätestatud tingimustel, sõltumata teenuse osutamise kohast.
+(4) [Kehtetu]
