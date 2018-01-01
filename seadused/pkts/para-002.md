@@ -1,8 +1,10 @@
 # § 2. Perekonnaseisukanne
 
-(1) Perekonnaseisukanne on sünni, surma, abielu sõlmimise, abielu lahutamise ning muu registreerimisele kuuluva perekonna- või nimeõigusliku muudatuse kohta rahvastikuregistrisse kantavate andmete (edaspidi perekonnaseisuandmed) kogum.
+(1) Perekonnaseisukanne on perekonnasündmuse kohta rahvastikuregistrisse kantavate andmete (edaspidi perekonnaseisuandmed) kogum.
 
-(2) Valdkonna eest vastutav minister võib määrusega kehtestada perekonnaseisukannete tegemise täpse korra.
+(1¹) Käesoleva paragrahvi lõikes 1 nimetatud perekonnasündmus on sünd, surm, abielu sõlmimine, abielu lahutamine või muu rahvastikuregistris registreeritav perekonna- või nimeõiguslik muudatus.
+
+(2) Valdkonna eest vastutav minister võib määrusega kehtestada perekonnaseisukannete tegemise täpse korra. Valdkonna eest vastutav minister võib käskkirjaga kinnitada juhendeid ja selgitusi käesoleva seaduse alusel tasutud riigilõivu aruandluse korraldamise kohta.
 
 (3) Perekonnaseisuandmeid säilitatakse rahvastikuregistris.
 

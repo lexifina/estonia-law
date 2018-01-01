@@ -16,11 +16,11 @@
 
 - 3) avalduse selgelt sõnastatud sisu;
 
-- 4) sünnikoha andmed;
+- 4) [Kehtetu]
 
 - 5) elukoha andmed;
 
-- 6) kontaktandmed, sealhulgas telefoninumber ja elektronposti aadress;
+- 6) kontaktandmed, sealhulgas telefoninumber ja elektronposti aadress või postiaadress;
 
 - 7) kodakondsus;
 
@@ -30,20 +30,22 @@
 
 - 10) emakeel;
 
-- 11) haridus;
+- 11) kõrgeim omandatud haridustase;
 
-- 12) tegevusala.
+- 12) [Kehtetu]
 
 (5¹) Isiku elukoht käesoleva seaduse tähenduses on isiku rahvastikuregistrisse kantud elukoht.
 
 (6) Kui avalduse esitab välisriigi kodanik, kellel puudub Eesti isikukood, märgib ta perekonnaseisuasutusele esitatavas avalduses lisaks käesoleva paragrahvi lõikes 5 toodud andmetele oma kodakondsust tõendava dokumendi andmed ning välisriigi isikukoodi olemasolul selle isikukoodi.
 
-(7) Avaldus registreeritakse juhul, kui see sisaldab vähemalt käesoleva paragrahvi lõike 5 punktides 1–3 nimetatud andmeid. Kui nimetatud andmed on puudulikud, siis avaldust vastu ei võeta. Avaldus registreeritakse rahvastikuregistris.
+(7) Avaldus registreeritakse juhul, kui see sisaldab vähemalt käesoleva paragrahvi lõike 5 punktides 1–3 ja 6 nimetatud andmeid. Kui nimetatud andmed on puudulikud, siis avaldust vastu ei võeta. Avaldus registreeritakse rahvastikuregistris.
+
+(7¹) Isik ei pea märkima perekonnaseisuasutusele esitatavas avalduses käesoleva paragrahvi lõike 5 punktides 7–11 nimetatud andmeid, mis on juba rahvastikuregistrisse kantud ega ole muutunud.
 
 (8) Avaldaja võib kuni kande tegemiseni oma avaldust muuta või selle tagasi võtta käesoleva paragrahvi lõikes 2 nimetatud vormis.
 
 (9) Käesoleva paragrahvi lõike 5 punktides 9–12 nimetatud andmeid kogutakse statistilisel eesmärgil ning avaldajale teatatakse, et nende esitamine on vabatahtlik.
 
-(10) Isiku tõendamiseks esitab avaldaja isikut tõendavate dokumentide seaduse § 2 lõike 2 punktides 1–8 või §-s 4 nimetatud dokumendi või välisriigi reisidokumendi, välja arvatud digitaalallkirjaga kinnitatud avalduse esitamise korral.
+(10) Isiku tõendamiseks esitab avaldaja isikut tõendavate dokumentide seaduse § 2 lõike 2 punktides 1, 1²–8 või §-s 4 nimetatud dokumendi või välisriigi reisidokumendi, välja arvatud digitaalallkirjaga kinnitatud avalduse esitamise korral.
 
 (11) Valdkonna eest vastutav minister võib määrusega kehtestada perekonnaseisuasutusele esitatavate avalduste vormid.

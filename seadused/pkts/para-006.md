@@ -8,4 +8,4 @@
 
 (4) Perekonnaseisukande aluseks olev välisriigi kohtulahend peab olema tunnustatud vastavalt välislepingule või tsiviilkohtumenetluse seadustikule.
 
-(5) Perekonnaseisuasutusele esitatavad dokumendid peavad olema eesti keeles või võõrkeelsete dokumentide puhul tõlgitud eesti, vene või inglise keelde, välja arvatud juhul, kui dokument on vene- või ingliskeelne. Tõlge peab olema vandetõlgi tehtud või tõlke õigsus peab olema notariaalselt kinnitatud.
+(5) Perekonnaseisuasutusele esitatavad dokumendid peavad olema eesti keeles või võõrkeelsete dokumentide puhul tõlgitud eesti, vene või inglise keelde, välja arvatud juhul, kui dokument on vene- või ingliskeelne. Tõlge peab olema vandetõlgi tehtud või tõlke õigsus peab olema notariaalselt kinnitatud, välja arvatud juhul, kui perekonnaseisukande aluseks olev välisriigi võõrkeelne dokument edastatakse perekonnaseisuasutusele ametlike kanalite kaudu.

@@ -1,6 +1,6 @@
 # § 17. Abielu sõlmimisega seonduvate ülesannete täitmise õigus
 
-(1) Valdkonna eest vastutav minister võib anda kiriku, koguduse ja koguduste liidu vaimulikule õiguse täita abielu sõlmimisega seonduvaid perekonnaseisuasutuse ülesandeid, kui:
+(1) Valdkonna eest vastutav minister või tema volitatud isik võib anda kiriku, koguduse ja koguduste liidu vaimulikule õiguse täita abielu sõlmimisega seonduvaid perekonnaseisuasutuse ülesandeid, kui:
 
 - 1) vaimulik on teovõimeline;
 
