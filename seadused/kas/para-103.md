@@ -11,3 +11,5 @@
 - 4) see on vajalik krediidiasutuste klientide huvide kaitseks või finantssektori läbipaistvuse tagamiseks.
 
 (2) Kui krediidiasutus ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 või selle alusel antud õigusaktides sätestatud sisemeetodi kasutamise loa nõuetele, võib Finantsinspektsioon tunnistada sisemeetodi kasutamise loa kehtetuks või muuta loa kasutamise tingimusi, arvestades krediidiasutuse järgitavate nõuete valdkondi.
+
+(3) Finantsinspektsioonil on õigus rakendada Euroopa Parlamendi ja nõukogu määruse (EL) nr 1286/2014 artiklis 24 sätestatud meetmeid. Finantsinspektsioon avalikustab nimetatud artikli kohaste meetmete alusel tehtud otsuse kohta teate oma veebilehel vastavalt määruse artiklile 29.

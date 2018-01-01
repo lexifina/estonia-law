@@ -31,3 +31,5 @@
 - 14) [Kehtetu]
 
 (2) Kui investeerimisühing annab investeerimisnõustamise raames soovitusi investeerimisriskiga elukindlustuslepingu, investeerimishoiuse või vabatahtliku pensionifondi osakute kohta või kui ta tegutseb investeerimisriskiga elukindlustuslepingu, investeerimishoiuse või vabatahtliku pensionifondi osakute pakkumisel kindlustusvahendajana või krediidiasutuse, fondivalitseja või kontohalduri nimel, on ta kohustatud esitama vajaliku teabe ning hindama selle lepingu, hoiuse või nende osakute sobivust kliendile ja potentsiaalsele kliendile vastavalt kindlustustegevuse seaduses, krediidiasutuste seaduses või kogumispensionide seaduses sätestatule.
+
+(3) Kui investeerimisühing on Euroopa Parlamendi ja nõukogu määruse (EL) nr 1286/2014, mis käsitleb kombineeritud jae- ja kindlustuspõhiste investeerimistoodete (PRIIPid) põhiteabedokumente (ELT L 352, 09.12.2014, lk 1–23), artikli 4 punktis 3 nimetatud kombineeritud jae- ja kindlustuspõhise investeerimistoote koostaja või müüja sama artikli punktide 4 ja 5 tähenduses või kui ta annab soovitusi sellise toote kohta, on ta kohustatud järgima nimetatud määruses sätestatud nõudeid.
