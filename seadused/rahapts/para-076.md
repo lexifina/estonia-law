@@ -6,7 +6,7 @@
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud kohustust ei kohaldata:
 
-- 1) korteriühistuseaduses sätestatud korteriühistule;
+- 1) korteriomandi- ja korteriühistuseaduses sätestatud korteriühistule;
 
 - 2) hooneühistuseaduses sätestatud hooneühistule;
 
