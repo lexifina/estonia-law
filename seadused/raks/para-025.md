@@ -6,19 +6,19 @@
 
 - 1) haiguste ennetamiseks või raviks osutatud tervishoiuteenus (tervishoiuteenuse hüvitis);
 
-- 2) ravim või meditsiiniseade (ravimihüvitis ja meditsiiniseadmehüvitis).
+- 2) ravim või meditsiiniseade (ravimihüvitis, täiendav ravimihüvitis ja meditsiiniseadmehüvitis).
 
-(3) Haigekassa kulud ravimihüvitisele ei või ületada ravikindlustuse aastaeelarves 20 protsenti tervishoiuteenuse hüvitise kuludest. Haigestumise prognoosimatust kasvust tulenevate ravimihüvitise täiendavate kulude katmiseks võib haigekassa nõukogu otsusega kasutada Eesti Haigekassa seaduse §-s 39¹ sätestatud riskireservi vahendeid.
+(3) Haigekassa kulud ravimihüvitisele ei või ületada tervishoiukulude aastaeelarves 20 protsenti tervishoiuteenuse hüvitise kuludest. Haigestumise prognoosimatust kasvust tulenevate ravimihüvitise täiendavate kulude katmiseks võib haigekassa nõukogu otsusega kasutada Eesti Haigekassa seaduse §-s 39¹ sätestatud riskireservi vahendeid.
 
 (4) Rahaline ravikindlustushüvitis on kindlustatud isikule haigekassa poolt makstav:
 
 - 1) ajutise töövõimetuse hüvitis;
 
-- 2) täiskasvanu hambaproteesihüvitis;
+- 2) [Kehtetu]
 
 - 3) [Kehtetu]
 
-- 4) täiendav ravimihüvitis;
+- 4) [Kehtetu]
 
 - 5) väljaspool ravijärjekorda osutatud tervishoiuteenuse hüvitis;
 

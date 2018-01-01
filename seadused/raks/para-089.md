@@ -41,3 +41,15 @@
 (18) Ravimite puhul, mis on kindlustatud isikule väljastatud enne 2017. aasta 1. juulit, kohaldub haigekassa täiendava ravimihüvitise suuruse arvutamisel kuni 2017. aasta 30. juunini kehtinud ravikindlustuse seaduse redaktsioon.
 
 (19) Enne 2017. aasta 1. juulit osutatud hambaraviteenuste eest makstakse täiskasvanute hambaraviteenuse hüvitis välja kuni 2017. aasta 30. juunini kehtinud ravikindlustuse seaduse redaktsiooni alusel juhul, kui avaldus hüvitise saamiseks on esitatud hiljemalt 2017. aasta 1. oktoobriks. Kindlustatule 2017. aastal võimaldatavate hambaraviteenuse hüvitiste summa kokku ei ületa käesoleva seaduse § 33¹ lõike 3 alusel kehtestatud hambaraviteenuse hüvitise kõrgendatud piirmäära. Haigekassa kannab hüvitise kindlustatud isiku või tema poolt määratud kolmanda isiku arveldusarvele hiljemalt 2018. aasta 25. jaanuariks.
+
+(20) Enne 2018. aasta 1. jaanuari osutatud hambaproteesiteenuse eest makstakse täiskasvanu hambaproteesihüvitis välja kuni 2017. aasta 31. detsembrini kehtinud ravikindlustuse seaduse redaktsiooni alusel juhul, kui teenuseosutaja esitab koondarve või kindlustatud isik esitab avalduse hiljemalt 2018. aasta 31. jaanuariks.
+
+(21) Käesoleva seaduse § 29 lõikes 2² sätestatud hambaproteesiteenuse eest tasu maksmise kohustuse ülevõtmisel võtab haigekassa arvesse 2017. aasta 31. detsembrini kehtinud ravikindlustuse seaduse redaktsioonis sätestatud isikule kolme aasta kohta makstavat täiskasvanu hambaproteesihüvitist, mis on isikule juba välja makstud või mida ta taotleb vastavalt käesoleva paragrahvi lõikele 20. Kindlustatud isiku suhtes enne 2018. aasta 1. jaanuari alanud kolmeaastase ajavahemiku arvestus jätkub kuni selle ajavahemiku lõpuni.
+
+(22) Enne 2018. aasta 1. jaanuari osutatud kehavälise viljastamise ja embrüo siirdamise tervishoiuteenused ning retseptiravimitele tehtud kulutused hüvitatakse vastavalt 2017. aasta 31. detsembrini kehtinud kunstliku viljastamise ja embrüokaitse seaduse §-s 35¹ sätestatule.
+
+(23) Enne 2018. aasta 1. jaanuari kehtinud ravikindlustuse seaduse § 42 lõike 4 alusel ravimitootja ja valdkonna eest vastutava ministri vahel sõlmitud halduslepingus sätestatud valdkonna eest vastutava ministri õigused ja kohustused lähevad üle haigekassale alates 2018. aasta 1. jaanuarist.
+
+(24) Kuni 2017. aasta 31. detsembrini kindlustatud isiku ambulatoorseks raviks vajalike ja ravimite loetellu kantud ravimite ostmiseks põhjendatult ning tõendatult tasutud summade hüvitamisel kohaldab haigekassa täiendava ravimihüvitise suuruse arvutamisel ja menetlemisel käesoleva seaduse redaktsiooni, mis kehtis kuni 2017. aasta 31. detsembrini.
+
+(25) Enne 2018. aasta 1. jaanuari ravikindlustuse seaduse § 43 lõike 3 alusel esitatud taotluste menetlemisele kohaldab haigekassa 2018. aasta 1. jaanuaril jõustunud käesoleva seaduse redaktsiooni.
