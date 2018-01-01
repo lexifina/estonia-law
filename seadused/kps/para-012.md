@@ -2,7 +2,7 @@
 
 (1) Kalapüügiga tegeleval isikul peab eripüügil ja harrastuskalapüügil kaasas olema kalapüügiõigust tõendav dokument. Kaluri kalapüügiloa alusel kalapüügiga tegeleval isikul peab kalapüügil kaasas olema isikut tõendav dokument. Kalapüügiga tegelev isik on riiklikku järelevalvet teostava isiku nõudmisel kohustatud esitama käesolevas lõikes nimetatud dokumendi.
 
-(2) Kui harrastuskalapüügiõigus on soetatud harrastuskalapüügiõiguse, sealhulgas kalastuskaardi eest tasumisega, tõendab püügiõigust isikut tõendav dokument.
+(2) Eripüügil ja juhul kui harrastuskalapüügiõigus on soetatud harrastuskalapüügiõiguse, sealhulgas kalastuskaardi eest tasumisega, tõendab püügiõigust püüdja isikut tõendav dokument.
 
 (3) Kui käesoleva seaduse § 28 lõikes 3 nimetatud dokumendil puudub foto, peab püügil kaasas olema ka isikut tõendav dokument.
 
