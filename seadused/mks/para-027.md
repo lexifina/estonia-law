@@ -32,7 +32,9 @@
 
 - 10) andmeid süütegude kohta, kui avalik huvi andmete avalikustamiseks kaalub üles huvi nende avalikustamata jätmiseks ning avalikustamine ei ohusta tõe väljaselgitamist kriminaal- või väärteomenetluses;
 
-- 11) andmeid keskkonnatasude maksja keskkonnakasutuse kohta.
+- 11) andmeid keskkonnatasude maksja keskkonnakasutuse kohta;
+
+- 12) ettevõtlustulu lihtsustatud maksustamise seaduse tähenduses ettevõtlustulu maksu maksja kohta töötamise registrisse kantud andmeid.
 
 (2) Maksukohustuse määramise korral maksuhalduri poolt on maksuvõla avalikustamine lubatud pärast haldusakti täitmise tähtpäeva saabumist ja kui haldusakti täitmist ei ole peatatud. Haldusakti vaidlustamise korral tehakse avaldatud maksuvõla juurde sellekohane märge maksukohustuslase taotlusel või ilma taotluseta, kui maksuhaldur on vaidlustamisest muul viisil teada saanud.
 

@@ -4,7 +4,7 @@
 
 (2) Ettevõtlusega mitteseotud kulu lõike 1 tähenduses on:
 
-- 1) paragrahvi 34 punktides 3–6 ja 11 nimetatud kulud või väljamaksed;
+- 1) paragrahvi 34 punktides 3–6, 11 ja 13 nimetatud kulud või väljamaksed;
 
 - 2) mittetulundusühingutele tasutud sisseastumis- ja liikmemaksud, kui nendes ühingutes osalemine ei ole otseselt seotud maksumaksja ettevõtlusega;
 

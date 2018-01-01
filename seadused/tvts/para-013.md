@@ -18,7 +18,7 @@
 
 (4) Töövõimetoetuse maksmise kuu on kalendrikuu, mille eest toetust makstakse.
 
-(5) Käesoleva paragrahvi lõikes 3 nimetatud sissetulek ühes kalendrikuus arvutatakse, võttes arvesse Maksu- ja Tolliameti andmeid tasu kohta, millelt makstakse sotsiaalmaksu sotsiaalmaksuseaduse § 2 lõike 1 punktide 1, 3, 4, 6 ja 9 alusel, ning andmeid välisriigist saadava töötasu kohta. Sissetulekuks loetakse ka töötuskindlustushüvitis, vanemahüvitis, ajutise töövõimetuse hüvitis ja tööandja makstav haigushüvitis.
+(5) Käesoleva paragrahvi lõikes 3 nimetatud sissetulek ühes kalendrikuus arvutatakse, võttes arvesse Maksu- ja Tolliameti andmeid tasu kohta, millelt makstakse sotsiaalmaksu sotsiaalmaksuseaduse § 2 lõike 1 punktide 1, 3, 4, 6 ja 9 alusel, andmeid summa kohta, millelt makstakse maksu ettevõtlustulu lihtsustatud maksustamise seaduse alusel, ning andmeid välisriigist saadava töötasu kohta. Sissetulekuks loetakse ka töötuskindlustushüvitis, vanemahüvitis, ajutise töövõimetuse hüvitis ja tööandja makstav haigushüvitis.
 
 (6) Kui osalise või puuduva töövõimega isikule määratakse töövõimetoetus perioodi eest, mille eest talle maksti töötutoetust, vähendatakse sama perioodi eest makstavat töövõimetoetust töötutoetuse summa võrra.
 
