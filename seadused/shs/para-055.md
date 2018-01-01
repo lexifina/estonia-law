@@ -20,7 +20,9 @@
 
 - 9) olema kehtestanud asutusesisese kaebuste esitamise korra.
 
-(2) Abivahendi müüja või üürija peab tagama ettevõtte igas müügipunktis vähemalt ühe spetsialisti olemasolu, kellel on kutseseaduse alusel välja antud abivahendispetsialisti kutse.
+(2) Abivahendi müüja või üürija peab tagama ettevõtte igas müügipunktis vähemalt ühe spetsialisti olemasolu, kellel on kutseseaduse alusel välja antud abivahendispetsialisti kutse, või käesoleva paragrahvi lõike 2¹ alusel kehtestatud määruses nimetatud spetsialisti olemasolu, kellel on abivahendi müümiseks või üürimiseks sobiv kvalifikatsioon ja vajalik ettevalmistus.
+
+(2¹) Valdkonna eest vastutav minister kehtestab määrusega abivahendite kaupa loetelu spetsialistide kohta, kellel ei ole kutseseaduse alusel välja antud abivahendispetsialisti kutset, kuid kellel on abivahendi müümiseks või üürimiseks sobiv kvalifikatsioon ja vajalik ettevalmistus.
 
 (3) Abivahendi kasutamise koolituse täpsustatud korra ja ulatuse kehtestab valdkonna eest vastutav minister määrusega.
 
