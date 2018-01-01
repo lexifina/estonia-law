@@ -2,7 +2,7 @@
 
 (1) Valitsusasutused on aruandekohustuslikud Vabariigi Valitsuse või vastava ministri või riigisekretäri ees, kes suunab ja koordineerib nende tegevust ning teostab nende üle seaduses sätestatud korras teenistuslikku järelevalvet.
 
-(2) Valitsusasutusel on põhimäärus (välja arvatud maavalitsusel), eelarve ja väikese riigivapiga pitsat. Valitsusasutuse põhimääruses võib ette näha valitsusasutuse sümboolika ja teenetemärgid, mis kooskõlastatakse Vabariigi Valitsuse poolt kehtestatud korras.
+(2) Valitsusasutusel on põhimäärus, eelarve ja väikese riigivapiga pitsat. Valitsusasutuse põhimääruses võib ette näha valitsusasutuse sümbolid ja teenetemärgid, mis kooskõlastatakse Vabariigi Valitsuse kehtestatud korras.
 
 (3) Valitsusasutused kasutavad riigieelarvelisi vahendeid ning annavad sellest aru seaduse ja Vabariigi Valitsuse määrusega kehtestatud korras.
 

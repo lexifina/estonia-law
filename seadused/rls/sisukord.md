@@ -338,6 +338,8 @@
 
   - 5. jagu Arhiiviseaduse alusel tehtavad toimingud
 
+  - 6. jagu Maareformi seaduse alusel kasutusvaldusesse antud maa omandamise seaduse alusel tehtavad toimingud
+
 4. osa TEHINGUVÄÄRTUSED
 
 - 18. peatükk Tehinguväärtuse määramine

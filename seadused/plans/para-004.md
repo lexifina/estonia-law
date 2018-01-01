@@ -1,6 +1,6 @@
 # § 4. Planeerimisalase tegevuse korraldaja
 
-(1) Planeerimisalase tegevuse korraldaja on vastavalt pädevusele Rahandusministeerium või muu valitsusasutus, maavanem või kohaliku omavalitsuse üksus.
+(1) Planeerimisalase tegevuse korraldaja on vastavalt pädevusele Rahandusministeerium, muu valitsusasutus või kohaliku omavalitsuse üksus.
 
 (2) Planeerimisalase tegevuse korraldaja ülesanded on:
 

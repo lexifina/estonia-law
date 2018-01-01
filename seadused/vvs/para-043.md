@@ -6,9 +6,9 @@
 
 (3) Valitsusasutuste hallatavaid riigiasutusi moodustavad, korraldavad ümber ja nende tegevuse lõpetavad Vabariigi Valitsus või Vabariigi Valitsuse määratavas korras valitsusasutused, kui seaduses ei sätestata teisiti.
 
-(4) Valitsusasutuste hallatavad riigiasutused kuuluvad Vabariigi Valitsuse määratud ministeeriumi valitsemisalasse või Riigikantselei või maavalitsuse haldamisele.
+(4) Valitsusasutuste hallatavad riigiasutused kuuluvad Vabariigi Valitsuse määratud ministeeriumi valitsemisalasse või Riigikantselei haldamisele.
 
-(5) Valitsusasutuste hallatava riigiasutuse põhimääruse kinnitab Vabariigi Valitsus, minister, riigisekretär või maavanem.
+(5) Valitsusasutuste hallatava riigiasutuse põhimääruse kinnitab Vabariigi Valitsus, minister või riigisekretär.
 
 (6) Käesolevas paragrahvis nimetatud asutused registreeritakse riigi ja kohaliku omavalitsuse asutuste riiklikus registris, mille asutab Vabariigi Valitsus valdkonna eest vastutava ministri ettepaneku alusel.
 

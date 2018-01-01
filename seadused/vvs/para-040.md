@@ -1,6 +1,6 @@
 # § 40. Valitsusasutuste moodustamine, ümberkorraldamine ja lõpetamine
 
-(1) Ministeeriumid, Riigikantselei, maavalitsused, samuti ametid ja inspektsioonid ning teised seadusega ettenähtud valitsusasutused moodustatakse, korraldatakse ümber ja nende tegevus lõpetatakse seaduse alusel.
+(1) Ministeeriumid, Riigikantselei, ametid ja inspektsioonid ning teised seadusega ettenähtud valitsusasutused moodustatakse, korraldatakse ümber ja nende tegevus lõpetatakse seaduse alusel.
 
 (2) Ametite ja inspektsioonide kohalikud asutused moodustab, korraldab ümber ja nende tegevuse lõpetab minister.
 

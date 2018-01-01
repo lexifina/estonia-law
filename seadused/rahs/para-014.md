@@ -18,9 +18,13 @@
 
 - 3) koostab rahvahääletuse ettevalmistamise ja korraldamise eelarve projekti ja esitab selle Vabariigi Valitsusele valdkonna eest vastutava ministri kaudu;
 
-- 4) jaotab maakonna valimisjuhtide vahel kooskõlastatult Vabariigi Valimiskomisjoniga rahvahääletuse korraldamiseks eraldatud raha ning kehtestab maakonna valimisjuhtidele ja jaoskonnakomisjonidele eraldatud raha kasutamise korra;
+- 4) jaotab kohaliku omavalitsuse üksuste vahel kooskõlastatult Vabariigi Valimiskomisjoniga rahvahääletuse korraldamiseks eraldatud raha ning kehtestab valla- ja linnasekretäridele ning jaoskonnakomisjonidele eraldatud raha kasutamise korra;
 
 - 5) tagab rahvahääletuse korraldamiseks vajaliku inventari ja teenuste olemasolu;
+
+- 5¹) kehtestab valimisvahendite ja väljaspool elukohta hääletanud hääletajate hääletamissedelitega ümbrike jaoskonnakomisjonidele edastamise korra ning jaotuspiirkonnad;
+
+- 5²) kehtestab valimisvahendite kasutamise ja säilitamise korra;
 
 - 6) juhendab ja koolitab hääletamise korraldajaid;
 

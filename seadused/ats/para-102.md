@@ -6,4 +6,4 @@
 
 (3) Ministeeriumi kantsleri teenistusest vabastamise korral käesoleva seaduse §-s 96 sätestatud alusel makstakse talle hüvitisena põhipalka ametiaja lõpuni jäävate kuude eest, kuid mitte rohkem kui kuue kuu põhipalk.
 
-(4) Maavanema teenistusest vabastamise korral käesoleva seaduse §-s 97 sätestatud alusel makstakse talle hüvitisena põhipalka ametiaja lõpuni jäävate kuude eest, kuid mitte rohkem kui kuue kuu põhipalk.
+(4) [Kehtetu]

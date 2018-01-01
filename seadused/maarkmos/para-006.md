@@ -1,5 +1,5 @@
 # § 6. Kasutusvaldusesse antud maa võõrandamise korraldaja
 
-(1) Käesoleva seaduse alusel maa võõrandamist korraldab maavanem.
+(1) Käesoleva seaduse alusel maa võõrandamist korraldab Maa-amet.
 
-(2) Maavanem võib volitada maavalitsuse ametnikku tegema maa võõrandamiseks vajalikke toiminguid.
+(2) [Kehtetu]

@@ -4,7 +4,7 @@
 
 (2) Andmekogu asutab ja selle pidamise põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Andmekogu vastutav töötleja on Rahandusministeerium ning volitatud töötlejad on maavalitsused.
+(3) Andmekogu vastutav töötleja on Rahandusministeerium ning volitatud töötleja määratakse andmekogu põhimääruses.
 
 (4) Andmekogusse kantakse maareformi läbiviimisel sõlmitud maa võõrandamise ja koormamise lepingud ning nendest lepingutest tulenevate riigi rahaliste nõuete haldamiseks vajalikud andmed. Andmekogusse kantavate andmete täpsem loetelu kehtestatakse andmekogu põhimääruses.
 

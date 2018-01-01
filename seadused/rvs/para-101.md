@@ -1,6 +1,6 @@
 # § 101. Kooskõlastamine Rahandusministeeriumiga
 
-(1) Ministeerium, Riigikantselei ja maavalitsus kooskõlastavad Vabariigi Valitsuse või riigivara valitseja otsuse eelnõu Rahandusministeeriumiga järgmistel juhtudel:
+(1) Ministeerium ja Riigikantselei kooskõlastavad Vabariigi Valitsuse või riigivara valitseja otsuse eelnõu Rahandusministeeriumiga järgmistel juhtudel:
 
 - 1) riigi osalusega eraõiguslikule juriidilisele isikule riigivara üleandmine käesoleva seaduse §-s 51 sätestatud korras;
 

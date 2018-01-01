@@ -12,4 +12,4 @@ Vallal ja linnal on kohustus:
 
 - 4) määrata oma haldusterritooriumil spordi korraldamisega tegelev teenistuja või määrata need ülesanded mõnele teisele valla või linna ametiasutuse teenistujale;
 
-- 5) informeerida spordiehitise otstarbe muutmise kavatsusest maavalitsust ja Kultuuriministeeriumi.
+- 5) informeerida spordiehitise otstarbe muutmise kavatsusest Kultuuriministeeriumi.

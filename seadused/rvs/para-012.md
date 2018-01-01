@@ -1,6 +1,6 @@
 # § 12. Riigivara valitsemise üleandmise otsustamine
 
-(1) Kinnisasja või piiratud asjaõiguse valitsemine antakse üle ühelt riigivara valitsejalt teisele nende omavahelisel kokkuleppel, kui üleandjaks on maavalitsus või käesoleva seaduse § 4 lõike 2 punktides 6 ja 7 nimetatud riigivara valitseja.
+(1) Kinnisasja või piiratud asjaõiguse valitsemine antakse üle ühelt riigivara valitsejalt teisele nende omavahelisel kokkuleppel, kui üleandjaks on käesoleva seaduse § 4 lõike 2 punktides 6 ja 7 nimetatud riigivara valitseja.
 
 (2) Kinnisasja või piiratud asjaõiguse enda valitsemisele saamiseks võib teiselt riigivara valitsejalt kinnisasja või piiratud asjaõiguse üleandmist taotlev käesoleva seaduse § 4 lõike 2 punktides 6 ja 7 nimetatud riigivara valitseja pöörduda Vabariigi Valitsuse poole, kui kokkulepet ei saavutata.
 

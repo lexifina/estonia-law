@@ -4,7 +4,7 @@
 
 - 1) Vabariigi Valitsus – riigis tervikuna;
 
-- 2) maavanem – maakonnas tervikuna;
+- 2) Politsei- ja Piirivalveameti peadirektor või tema volitatud politseiametnik – maakonnas tervikuna;
 
 - 3) valla- või linnavalitsus – oma haldusterritooriumil tervikuna või teatud müügikohtades või ühes müügikohas.
 

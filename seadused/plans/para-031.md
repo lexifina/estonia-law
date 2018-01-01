@@ -2,7 +2,7 @@
 
 (1) Riigi eriplaneeringu eelvalik tehakse koostöös ministeeriumide ja teiste valitsusasutustega, kelle valitsemisalas olevaid küsimusi eriplaneering käsitleb.
 
-(2) Riigi eriplaneeringu eelvaliku tegemisse kaasatakse Riigikogu, maavanemad, planeeringuala kohaliku omavalitsuse üksused ja isikud, kelle õigusi võib planeering puudutada, samuti isikud, kes on avaldanud soovi olla eelvaliku tegemisse kaasatud, ning asutused, kellel võib olla põhjendatud huvi eeldatavalt kaasneva olulise keskkonnamõju või riigi eriplaneeringu elluviimise vastu, sealhulgas valitsusvälised keskkonnaorganisatsioonid neid ühendava organisatsiooni kaudu.
+(2) Riigi eriplaneeringu eelvaliku tegemisse kaasatakse Riigikogu, planeeringuala kohaliku omavalitsuse üksused, isikud, kelle õigusi võib planeering puudutada, isikud, kes on avaldanud soovi olla eelvaliku tegemisse kaasatud, samuti isikud ja asutused, kellel võib olla põhjendatud huvi eeldatavalt kaasneva olulise keskkonnamõju või riigi eriplaneeringu elluviimise vastu, sealhulgas valitsusvälised keskkonnaorganisatsioonid neid ühendava organisatsiooni kaudu.
 
 (3) Riigi eriplaneeringu eelvaliku tegemisse võib kaasata isiku, kelle huve planeering võib puudutada. Kui riigi eriplaneeringu koostamise korraldaja kaasab käesolevas lõikes nimetatud isiku, kohaldatakse tema suhtes käesoleva paragrahvi lõikes 2 nimetatud isiku ja asutuse suhtes sätestatut.
 

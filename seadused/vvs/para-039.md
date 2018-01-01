@@ -4,4 +4,4 @@
 
 (2) Valitsusasutused on ametiasutusteks avaliku teenistuse seaduse § 6 tähenduses.
 
-(3) Valitsusasutused on ministeeriumid, kaitsevägi, Riigikantselei ja maavalitsused, samuti ametid ja inspektsioonid ning nende kohalikud täidesaatva riigivõimu volitusi omavad asutused. Seadusega võib ette näha ka teisi valitsusasutusi.
+(3) Valitsusasutused on ministeeriumid, kaitsevägi ja Riigikantselei, samuti ametid ja inspektsioonid ning nende kohalikud täidesaatva riigivõimu volitusi omavad asutused. Seadusega võib ette näha ka teisi valitsusasutusi.

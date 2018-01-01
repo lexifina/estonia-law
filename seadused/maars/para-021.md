@@ -6,13 +6,13 @@
 
 (2) Välismaalane võib erastada talle Eesti NSV taluseaduse alusel põliseks kasutamiseks antud maad, talle kuuluva ehitise teenindamiseks vajalikku maad ja käesoleva seaduse § 22 lõikes 1³ nimetatud maad. Välismaalane käesoleva seaduse tähenduses on füüsiline isik, kes ei ole Eesti kodanik.
 
-(3) Välismaine juriidiline isik võib erastada talle kuuluva ehitise teenindamiseks vajalikku maad ja käesoleva seaduse § 22 lõikes 1³ nimetatud maad maavanema loal. Seejuures peab välismaise äriühingu filiaal olema kantud Eesti äriregistrisse. Välisriigil ei ole maa ostueesõigusega erastamise õigust.
+(3) Välismaine juriidiline isik võib erastada talle kuuluva ehitise teenindamiseks vajalikku maad ja käesoleva seaduse § 22 lõikes 1³ nimetatud maad. Seejuures peab välismaise äriühingu filiaal olema kantud Eesti äriregistrisse. Välisriigil ei ole maa ostueesõigusega erastamise õigust.
 
 (4) Eesti eraõiguslik juriidiline isik võib maad erastada, kui ta on kantud Eesti äriregistri pidaja poolt peetavasse registrisse. Kirikute ja koguduste seaduse, mittetulundusühingute seaduse või sihtasutuste seaduse alusel tegutsev ja vastavasse registrisse kantud isik võib maad erastada sihtotstarbeliselt vastavuses oma põhikirjalise tegevusega.
 
-(5) Vabariigi Valitsus kehtestab riigipiiri, piiriveekogu või mererannikuga piirnevate kohalike omavalitsusüksuste või maa-alade, samuti muude riigi julgeolekule tähtsate maa-alade loetelu, kus maa erastamiseks välismaalase või Eesti eraõigusliku juriidilise isiku poolt on vajalik maavanema luba.
+(5) Vabariigi Valitsus kehtestab riigipiiri, piiriveekogu või mererannikuga piirnevate kohalike omavalitsusüksuste või maa-alade, samuti muude riigi julgeolekule tähtsate maa-alade loetelu, kus maa erastamiseks välismaalase või Eesti eraõigusliku juriidilise isiku poolt on vajalik Siseministeeriumi luba.
 
-(6) Maavanem kuulab enne loa andmist ära maa asukohajärgse kohaliku omavalitsuse seisukoha. Luba antakse, kui maa erastamine ei ole vastuolus riigi ja kohaliku omavalitsusüksuse avalike huvide või julgeolekuga. Kui kohalik omavalitsus on loa andmise vastu, kuid maavanem soovib seda anda, peab maavanem esitama taotluse otsustamiseks Vabariigi Valitsusele. Loa andmine või sellest keeldumine otsustatakse ühe kuu jooksul, arvates selle taotlemisest või taotluse edastamisest Vabariigi Valitsusele.
+(6) Siseministeerium kuulab enne loa andmist ära maa asukohajärgse kohaliku omavalitsuse seisukoha. Luba antakse, kui maa erastamine ei ole vastuolus riigi ja kohaliku omavalitsusüksuse avalike huvide või julgeolekuga. Kui kohalik omavalitsus on loa andmise vastu, kuid Siseministeerium soovib seda anda, peab Siseministeerium esitama taotluse otsustamiseks Vabariigi Valitsusele. Loa andmine või sellest keeldumine otsustatakse ühe kuu jooksul, arvates selle taotlemisest või taotluse edastamisest Vabariigi Valitsusele.
 
 (7) Maa enampakkumisega erastamisel ei või osaleda välismaalane, välisriik, välismaine juriidiline isik, kohalik omavalitsus, avalik-õiguslik juriidiline isik, samuti eraõiguslik juriidiline isik, mille aktsiatest või osadest vähemalt üks kolmandik kuulub riigile või kohalikule omavalitsusele.
 

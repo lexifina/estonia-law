@@ -2,9 +2,9 @@
 
 (1) Teenistuslikku järelevalvet rahvaraamatukogu tegevuse üle teostab kohalik omavalitsus.
 
-(2) Haldusjärelevalvet rahvaraamatukogude võrgu üle teostab Kultuuriministeerium.
+(2) Haldusjärelevalvet rahvaraamatukogude võrgu ja maakonnaraamatukogu ülesannete täitmise üle teostab Kultuuriministeerium.
 
-(3) Haldusjärelevalvet maakonnaraamatukogu ülesannete täitmise üle teostab maavanem.
+(3) [Kehtetu]
 
 (4) Rahvaraamatukogu esitab oma tegevuse kohta õigusaktides ettenähtud aruanded. Valla- või linnavalitsus esitab Kultuuriministeeriumile aruande rahvaraamatukogule riigieelarvest eraldatud summade kasutamise kohta hiljemalt iga aasta 20. jaanuariks.
 

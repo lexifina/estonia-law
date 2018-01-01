@@ -4,14 +4,20 @@
 
 - 1) riigi valimisteenistus;
 
-- 2) maakonna valimisjuhid;
+- 2) valla- ja linnasekretärid;
 
-- 3) jaoskonnakomisjon.
+- 3) jaoskonnakomisjonid;
 
-(2) Riigi valimisteenistuse moodustamise ja maakonna valimisjuhi nimetamise kord sätestatakse Riigikogu valimise seaduses.
+- 4) häältelugemiskomisjonid.
 
-(3) Hääletamist korraldav isik peab olema hääletamisõiguslik käesoleva seaduse § 2 lõigete 2 ja 3 kohaselt ning valdama eesti keelt.
+(2) Riigi valimisteenistuse moodustamise kord sätestatakse Riigikogu valimise seaduses.
 
-(4) Hääletamist korraldav isik on oma ülesandeid täites sõltumatu ja tal on keelatud agiteerida rahvahääletusele pandud küsimuses poolt või vastu hääletama ning rahvahääletusel osalema või sellest loobuma.
+(3) Valla- ja linnasekretäri ametisse nimetamise ja asendamise kord sätestatakse kohaliku omavalitsuse korralduse seaduses.
 
-(5) Hääletamist korraldaval isikul on õigus saada temale antud tööülesannete täitmise eest tasu.
+(4) Valla või linna häältelugemiskomisjoni ülesandeid rahvahääletusel täidab kohaliku omavalitsuse volikogu valimise seaduses sätestatud korras moodustatud valla või linna valimiskomisjon.
+
+(5) Hääletamist korraldav isik peab olema hääletamisõiguslik käesoleva seaduse § 2 lõigete 2 ja 3 kohaselt ning valdama eesti keelt.
+
+(6) Hääletamist korraldav isik ja teda abistav isik on oma ülesandeid täites sõltumatu ja tal on keelatud agiteerida rahvahääletusele pandud küsimuses poolt või vastu hääletama või rahvahääletusel osalema või sellest loobuma.
+
+(7) Hääletamist korraldaval isikul, valla- või linnavalitsuse ametnikul või töötajal või muul isikul on õigus saada tasu valimiste korraldamisega seotud ülesannete täitmise eest.
