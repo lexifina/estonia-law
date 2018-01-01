@@ -1,9 +1,5 @@
 # § 125. Detailplaneeringu koostamise kohustus
 
-(1) Detailplaneeringu koostamine on nõutav linnades, alevites ja alevikes ning nendega piirnevas avalikus veekogus ehitusloakohustusliku:
-
-Lõike 1 sissejuhatava lause uus sõnastus:
-
 (1) Detailplaneeringu koostamine on nõutav linnades kui asustusüksustes, alevites ja alevikes ning nendega piirnevas avalikus veekogus ehitusloakohustusliku:
 
 - 1) hoone püstitamiseks;
