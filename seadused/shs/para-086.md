@@ -12,7 +12,9 @@
 
 - 5) tal on keskharidus ja riiklikult tunnustatud tegevusjuhendamisalane kutseharidus või kutseseaduse alusel antud tegevusjuhendaja kutse;
 
-- 6) tal on vähemalt keskharidus ning riiklikult tunnustatud vaimse tervise õenduse alane kutse- või kõrgharidus.
+- 6) tal on vähemalt keskharidus ning riiklikult tunnustatud vaimse tervise õenduse alane kutse- või kõrgharidus;
+
+- 7) tal on riiklikult tunnustatud psühholoogiaalane kõrgharidus.
 
 (2) Kui ööpäevaringset erihooldusteenust osutatakse sügava liitpuudega psüühikahäirega isikule, võib ühe tegevusjuhendaja ööpäevaringse kohalolu asendada hooldustöötaja ööpäevaringse kohaloluga juhul, kui hooldustöötaja:
 

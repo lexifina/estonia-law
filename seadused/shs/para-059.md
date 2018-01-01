@@ -4,7 +4,7 @@
 
 - 1) kuni 16-aastasel isikul, kellel on puue puuetega inimeste sotsiaaltoetuste seaduse § 2 tähenduses;
 
-- 2) alaealise mõjutusvahendite seaduse § 1 lõigetes 2 ja 3 nimetatud isikul;
+- 2) lapsel, kellel on tuvastatud lastekaitseseaduse § 28 alusel abivajadus ning käesoleva seaduse § 62 lõigete 3 ja 4 alusel sotsiaalse rehabilitatsiooni teenuse vajadus;
 
 - 3) tööealisel isikul, kellel on puue puuetega inimeste sotsiaaltoetuste seaduse § 2 tähenduses või kes on tunnistatud püsivalt töövõimetuks riikliku pensionikindlustuse seaduse alusel või kellele on riiklike elatusrahade seaduse alusel määratud invaliidsusgrupp tähtajatult või kellel on tuvastatud osaline töövõime töövõimetoetuse seaduse alusel ning kellel on tuvastatud sotsiaalse rehabilitatsiooni teenuse vajadus;
 

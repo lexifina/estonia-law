@@ -4,6 +4,6 @@ Koolikohustuse täitmise tagamiseks toetab koolikohustusliku isiku elukohajärgn
 
 - 1) korraldab koolikohustuslike isikutega tegelemist, koolikohustuse täitmata jätmise põhjuste väljaselgitamist ning meetmete rakendamist koolikohustust mittetäitvate isikute suhtes, määrates ametikoha või struktuuriüksuse, mille ülesannete hulka see kuulub;
 
-- 2) korraldab võimaluse korral koolitusi vanematele, kelle lapsed ei täida koolikohustust, et toetada neid tingimuste loomisel koolikohustuse täitmiseks;
+- 2) korraldab võimaluse korral koolitusi vanematele, kelle lapsed ei täida koolikohustust, et toetada neid tingimuste loomisel koolikohustuse täitmiseks.
 
-- 3) esitab alaealise mõjutusvahendite seaduse kohaselt alaealiste komisjonile taotluse alaealise õigusrikkumise asja arutamiseks.
+- 3) [Kehtetu]

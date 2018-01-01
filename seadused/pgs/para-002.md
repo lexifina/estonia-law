@@ -32,7 +32,7 @@
 
 - 8) gümnaasium ja kutseõppeasutus, mis tegutsevad ühe asutusena.
 
-(4) Hariduslike erivajadustega õpilaste õppe paremaks korraldamiseks võib asutada ja pidada hariduslike erivajadustega õpilastele suunatud kooli. Riik tagab koolide asutamise ja pidamise nägemis- ja kuulmispuudega õpilastele, liikumispuudega õpilastele, kellel lisaks liikumispuudele esineb täiendav hariduslik erivajadus, tundeelu- ja käitumishäiretega õpilastele, toimetuleku- ja hooldusõppel olevatele õpilastele ning kasvatuse eritingimusi vajavatele õpilastele.
+(4) Hariduslike erivajadustega õpilaste õppe paremaks korraldamiseks võib asutada ja pidada hariduslike erivajadustega õpilastele suunatud kooli. Riik tagab koolide asutamise ja pidamise nägemis- ja kuulmispuudega õpilastele, liikumispuudega õpilastele, kellel lisaks liikumispuudele esineb täiendav hariduslik erivajadus, tundeelu- ja käitumishäiretega õpilastele, toimetuleku- ja hooldusõppel olevatele õpilastele.
 
 (5) Ühe asutusena tegutseva üldhariduskooli ja lasteasutuse puhul kohaldatakse lasteasutuse osale koolieelse lasteasutuse seadust ning üldhariduskooli osale käesolevat seadust. Ühe asutusena tegutseva üldhariduskooli ja lasteasutuse direktoril on käesolevast seadusest ja koolieelse lasteasutuse seadusest tulenev pädevus.
 
