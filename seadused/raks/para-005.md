@@ -14,6 +14,8 @@
 
 - 5) töövõtu-, käsundus- või muu teenuse osutamiseks sõlmitud ühe või mitme võlaõigusliku lepingu alusel töö- või teenustasusid saav isik, kes ei ole kantud äriregistrisse füüsilisest isikust ettevõtjana ja kelle eest lepingu teine pool maksab või teised pooled maksavad sotsiaalmaksu sotsiaalmaksuseaduse § 9 lõike 1 punkti 2 alusel ühes kuus kokku vähemalt sotsiaalmaksu miinimumkohustuse ulatuses;
 
+- 5¹) ettevõtlustulu maksu maksja, kes ettevõtlustulu lihtsustatud maksustamise seaduse alusel maksab ühes kuus sotsiaalmaksu vähemalt käesoleva paragrahvi lõike 2 punktis 4 sätestatud sotsiaalmaksu miinimumkohustuse ulatuses või kes nimetatud seaduse alusel maksab ja kelle eest käesoleva paragrahvi lõike 2 punkti 5 alusel makstakse sotsiaalmaksu ühes kuus kokku vähemalt sotsiaalmaksu miinimumkohustuse ulatuses;
+
 - 6) töötuskindlustuse seaduse alusel töötuskindlustushüvitist saav isik, kelle eest on kohustatud sotsiaalmaksu maksma Eesti Töötukassa sotsiaalmaksuseaduse § 2 lõike 1 punkti 8 alusel.
 
 (3) Kindlustatud isik, kes iseenda eest maksab sotsiaalmaksu, on füüsilisest isikust ettevõtjana äriregistrisse kantud isik ning Maksu- ja Tolliametis registreeritud notar, vandetõlk ja kohtutäitur, kes maksab sotsiaalmaksu ettevõtlusest saadavalt tulult vastavalt sotsiaalmaksuseadusele.
@@ -32,4 +34,6 @@
 
 - 4) kindlustatud isiku ülalpeetav abikaasa, kellel on vanaduspensionieani jäänud kuni viis aastat;
 
-- 5) õigusaktide alusel asutatud ja tegutsevas Eesti õppeasutuses või välisriigi samaväärses õppeasutuses põhiharidust või üldkeskharidust omandav isik, kutseõppe tasemeõppes õppiv isik ning Eesti alalisest elanikust üliõpilane, välja arvatud doktoranditoetust saav doktorant.
+- 5) õigusaktide alusel asutatud ja tegutsevas Eesti õppeasutuses või välisriigi samaväärses õppeasutuses põhiharidust või üldkeskharidust omandav isik, kutseõppe tasemeõppes õppiv isik ning Eesti alalisest elanikust üliõpilane, välja arvatud doktoranditoetust saav doktorant;
+
+- 6) usuliste ühenduste registrisse kantud kloostri liikmeskonda kuuluv munk ja nunn.
