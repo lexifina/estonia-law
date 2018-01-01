@@ -18,15 +18,15 @@
 
 - 7) muud tingimused ja kohustused, mis on vajalikud ravikindlustusraha efektiivse ja otstarbeka kasutamise ning hinnakokkuleppe tingimuste täitmise tagamiseks.
 
-(3) Hinnakokkuleppe sõlmimise ettepaneku teeb Sotsiaalministeeriumile ravimitootja või isik, kellele on väljastatud ravimi müügiluba. Hinnakokkuleppe sõlmimise menetluse võib algatada Sotsiaalministeerium.
+(3) Hinnakokkuleppe sõlmimise ettepaneku teeb haigekassale ravimitootja või isik, kellele on väljastatud ravimi müügiluba. Hinnakokkuleppe sõlmimise menetluse võib algatada haigekassa.
 
-(3¹) Kui ravim on ainus ravimite loetellu kantud sama toimeaine ja manustamisviisiga ravim ja kui hinnakokkuleppes sätestatud hind ületab käesoleva seaduse § 45 lõike 6 alusel kehtestatud määruses nimetatud Euroopa Liidu liikmesriikides kehtivat sama ravimi kõrgeimat hinda, esitab Sotsiaalministeerium või ravimitootja hinna muutmiseks hinnakokkuleppe muutmise taotluse.
+(3¹) Kui ravim on ainus ravimite loetellu kantud sama toimeaine ja manustamisviisiga ravim ja kui hinnakokkuleppes sätestatud hind ületab käesoleva seaduse § 45 lõike 6 alusel kehtestatud määruses nimetatud Euroopa Liidu liikmesriikides kehtivat sama ravimi kõrgeimat hinda, esitab haigekassa või ravimitootja hinna muutmiseks hinnakokkuleppe muutmise taotluse.
 
 (4) [Kehtetu]
 
 (5) [Kehtetu]
 
-(5¹) Kui hinnakokkuleppe sõlmimise või muutmise tingimustes ei saavutata mõistliku aja jooksul kokkulepet, algatab Sotsiaalministeerium käesoleva seaduse § 43 lõike 3 alusel kehtestatud korras menetluse ravimi väljaarvamiseks ravimite loetelust.
+(5¹) Kui hinnakokkuleppe sõlmimise või muutmise tingimustes ei saavutata mõistliku aja jooksul kokkulepet, võib haigekassa algatada käesoleva seaduse § 43 lõike 3 alusel kehtestatud korras menetluse ravimi väljaarvamiseks ravimite loetelust.
 
 (5²) Alates hinnakokkuleppe lõppemisest, arvestades käesoleva paragrahvi lõike 2 punktis 6 nimetatud tähtaega, või ravimi piirhinna kehtetuks tunnistamisest kuni ravimi loetelust väljaarvamiseni või hinnakokkuleppe sõlmimiseni loetakse haigekassa poolt ravimi müügi eest tasu maksmise kohustuse ülevõtmisel ravimi hinnakokkuleppe hinnaks hinnakokkuleppe muutmise taotluse või sõlmimise ettepaneku esitamise ajal käesoleva seaduse § 45 lõike 6 alusel kehtestatud määruses nimetatud Euroopa Liidu liikmesriikides kehtiv madalaim hulgimüügi ostuhinna alusel arvutatud maksimaalne jaemüügihind.
 

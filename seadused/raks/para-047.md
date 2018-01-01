@@ -1,15 +1,17 @@
 # § 47. Täiendav ravimihüvitis
 
-(1) Kalendriaasta jooksul kindlustatud isiku ambulatoorseks raviks vajalike ja ravimite loetellu kantud ravimite ostmiseks põhjendatult ja tõendatult tasutud summad alates 300 eurost hüvitab haigekassa täiendavalt (edaspidi täiendav ravimihüvitis).
+(1) Haigekassa võtab täiendavalt tasu maksmise kohustuse üle, kui kindlustatud isiku tasutud summa kalendriaastas ambulatoorseks raviks vajalike ja ravimite loetellu kantud ravimite ostmiseks ületab kalendriaastas 100 eurot (edaspidi täiendav ravimihüvitis).
 
-(2) Täiendava ravimihüvitise suuruse arvutab haigekassa kindlustatud isiku või tema seadusliku esindaja avalduse alusel vastavalt ravikindlustuse andmekogu andmetele.
+(2) Täiendava ravimihüvitise suuruse arvutab retseptikeskus kindlustatud isiku ravimi väljaostmise hetkel, arvestades retseptikeskuses olevaid andmeid.
 
-(3) Täiendava ravimihüvitise arvutamisel ei võeta arvesse haigekassa tasutud summasid, samuti tasutud omaosaluse alusmäära ja summasid, mis ületavad piirhinda või hinnakokkuleppes märgitud hinda, ning kunstliku viljastamise ja embrüokaitse seaduse § 35¹ lõikes 2 nimetatud isiku poolt samas lõikes nimetatud näidustuse korral sama paragrahvi lõike 5 alusel kehtestatud määruses loetletud toimeaineid sisaldavate ravimite eest tasutud summasid.
+(3) Kui kindlustatud isikule ei ole objektiivsetel põhjustel võimalik ettenähtud täiendava ravimihüvitise võrra soodustust teha, võimaldatakse see talle järgmisel ostul või hüvitatakse saamata jäänud täiendav ravimihüvitis kindlustatud isiku taotlusel.
 
-(4) Kui käesoleva paragrahvi lõike 3 kohaselt arvutatud summa on 300 kuni 500 eurot, hüvitab haigekassa 300 eurot ületavast osast 50 protsenti.
+(4) Käesoleva paragrahvi lõikes 3 sätestatud korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Kui käesoleva paragrahvi lõike 3 kohaselt arvutatud summa ületab 500 eurot, hüvitab haigekassa lisaks käesoleva paragrahvi lõikes 4 arvutatule 500 eurot ületavast osast 90 protsenti.
+(5) Kui kindlustatud isik ei tee jooksval kalendriaastal järgmist ostu või ei esita käesoleva paragrahvi lõikes 3 nimetatud taotlust, siis kandub isiku viimase ostu hetkel saamata jäänud täiendav ravimihüvitis üle järgmisesse kalendriaastasse.
 
-(6) [Kehtetu]
+(6) Täiendava ravimihüvitise arvutamisel ei võeta arvesse haigekassa tasutud summasid, samuti summasid, mis ületavad piirhinda või hinnakokkuleppes märgitud hinda.
 
-(7) Täiendava ravimihüvitise taotlemise ja maksmise täpsema korra kehtestab valdkonna eest vastutav minister määrusega.
+(7) Kui käesoleva paragrahvi lõike 2 kohaselt arvutatud summa on 100 kuni 300 eurot, hüvitab haigekassa 100 eurot ületavast osast 50 protsenti.
+
+(8) Kui käesoleva paragrahvi lõike 2 kohaselt arvutatud summa ületab 300 eurot, hüvitab haigekassa lisaks käesoleva paragrahvi lõikes 7 arvutatule 300 eurot ületavast osast 90 protsenti.

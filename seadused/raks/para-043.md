@@ -1,8 +1,8 @@
 # § 43. Ravimite loetelu
 
-(1) Ravimite loetelu kehtestab valdkonna eest vastutav minister määrusega.
+(1) Ravimite loetelu kehtestab valdkonna eest vastutav minister määrusega haigekassa nõukogu ettepanekul.
 
-(2) Ravimite loetelu kehtestamisel arvestatakse järgmisi kriteeriume:
+(2) Ravimi ravimite loetellu kandmise ettepaneku tegemisel ja ravimite loetelu kehtestamisel arvestatakse järgmisi kriteeriume:
 
 - 1) kindlustatud isiku vajadus saada ravimit tulenevalt tervishoiuteenuse osutamisest;
 
@@ -15,6 +15,10 @@
 - 5) vastavus ravikindlustuse rahalistele vahenditele, sealhulgas käesoleva seaduse § 25 lõikes 3 sätestatud põhimõttele.
 
 (3) Valdkonna eest vastutav minister kehtestab määrusega ravimite loetelu koostamise ja muutmise korra ning käesoleva paragrahvi lõikes 2 sätestatud kriteeriumide täpsema sisu ja kriteeriumidele vastavuse hindajad.
+
+(3¹) Haigekassa viib läbi käesoleva paragrahvi lõike 3 alusel sätestatud haldusmenetluse ravimite loetelu koostamiseks ja selle muutmiseks. Menetluse läbiviimiseks moodustab haigekassa nõuandva ravimikomisjoni, mille liikmete määramine ja töökord kehtestatakse käesoleva paragrahvi lõikes 3 nimetatud valdkonna eest vastutava ministri määruses.
+
+(3²) Ravimitootja esitatud taotlus ravimi ravimite loetellu kandmise või loetelu muutmise kohta on avalik teave, välja arvatud taotluse lisa või muu teave, mis võib kahjustada menetluse läbiviimise erapooletust.
 
 (4) Ravimite loetellu võib kanda ainult Eestis kehtivat müügiluba omava ravimi.
 
