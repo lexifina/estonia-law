@@ -1,5 +1,5 @@
 # § 25. Eriti ohtliku nakkushaiguse leviku tõkestamise nõuded
 
-(1) Eriti ohtliku nakkushaiguse kahtluse või diagnoosimise korral võib valdkonna eest vastutav minister Terviseameti ettepanekul moodustada haiguskoldes nakkusohu likvideerimiseks ja nakkushaiguse leviku tõkestamise juhtimiseks riikliku nakkustõrjekomisjoni või maavanem Terviseameti direktori ettepanekul maakonna nakkustõrjekomisjoni.
+(1) [Kehtetu]
 
 (2) Eesti riigipiiril eriti ohtlike nakkushaiguste leviku tõkestamise kord ja tingimused kehtestatakse Vabariigi Valitsuse määrusega.

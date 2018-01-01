@@ -24,7 +24,7 @@
 
 (5) Terviseamet osaleb pädeva asutusena Maailma Terviseorganisatsiooni ning Haiguste Ennetamise ja Tõrje Euroopa Keskuse haigusspetsiifilises epidemioloogilises tegevuses, sealhulgas rahvusvahelistes haiguste tõrje programmides, täites nakkushaiguste asjakohastes uuringuvaldkondades riikliku referentlabori rolli.
 
-(6) Käesolevas seaduses ettenähtud ülesandeid täites teeb Terviseamet koostööd maavalitsuste ja kohalike omavalitsustega nakkushaiguste ennetamiseks, seireks, leviku tõkestamiseks ja tõrjeks.
+(6) Käesolevas seaduses ettenähtud ülesandeid täites teeb Terviseamet koostööd kohalike omavalitsustega nakkushaiguste ennetamiseks, seireks, leviku tõkestamiseks ja tõrjeks.
 
 (7) Terviseamet on nakkushaiguste rahvusvahelises tõrjes osaledes kohustatud teavitama teisi riike nakkushaiguse esinemisest ja haiguspuhangu tõrje meetmetest. Nakkushaiguste tõrjeks tehtava rahvusvahelise koostöö ja teavitamise nõuded ning korra kehtestab Vabariigi Valitsus.
 

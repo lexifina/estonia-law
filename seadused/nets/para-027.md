@@ -4,10 +4,10 @@
 
 (2) Käesoleva seaduse tähenduses on haiguskolle piiritletud territoorium, kus asuvad haiged või nakkuskahtlased isikud ning kus elanikud on tervisekaitseasutuse tugevdatud järelevalve all.
 
-(3) Karantiini kehtestab maavanem kirjaliku korraldusega Terviseameti peadirektori ettepanekul.
+(3) Karantiini kehtestab kohaliku omavalitsuse üksus Terviseameti piirkondliku talituse ettepanekul.
 
 (4) Karantiininõuded ja nende täitmise järelevalve kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
-(5) Karantiini lõpetab maavanem kirjaliku korraldusega Terviseameti peadirektori ettepanekul, kui nakkushaiguse levik on tõkestatud, nakkushaiguse tõrje nõuded täidetud ja haiguskolle kahjutustatud.
+(5) Karantiini lõpetab kohaliku omavalitsuse üksus Terviseameti piirkondliku talituse ettepanekul, kui nakkushaiguse levik on tõkestatud, nakkushaiguse tõrje nõuded on täidetud ja haiguskolle kahjutustatud.
 
 (6) Karantiininõuete kehtestamine ja nende kehtivuse lõpetamine tehakse teatavaks massiteabevahendite kaudu.
