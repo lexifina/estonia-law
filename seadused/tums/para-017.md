@@ -4,10 +4,6 @@
 
 (1¹) Tulumaksuga ei maksustata lõikes 1 nimetatud intressi, mille aluseks olev investeerimisfondi tulu on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
 
-(2) Tulumaksuga ei maksustata lepinguriigi residendist krediidiasutuse või krediidiasutuse lepinguriigis asuva püsiva tegevuskoha kaudu või arvel hoiuselt saadud intressi.
+(2) [Kehtetu]
 
-(3) Lõikes 2 sätestatut ei kohaldata intressile:
-
-- 1) mis osaliselt või täielikult sõltub väärtpaberi, hoiuse, valuuta, muu instrumendi või selle alusvara väärtusest või selle muutusest või
-
-- 2) mida saadakse raha hoiustamise eest §-s 17² nimetatud investeerimiskontol.
+(3) [Kehtetu]

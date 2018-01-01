@@ -10,7 +10,7 @@
 
 - 3) punktidega 1 ja 2 hõlmamata investeerimisfondi aktsiat või osakut investeerimisfondide seaduse tähenduses või punktis 1 nimetatud välisriigis asutatud sellise investeerimisfondi aktsiat või osakut, mille üle teostatakse finantsjärelevalvet;
 
-- 4) punktis 1 nimetatud riigi residendist krediidiasutuses või krediidiasutuse nimetatud riigis asuvas püsivas tegevuskohas avatud hoiust, millelt makstav intress on § 17 kohaselt tulumaksuga maksustatav;
+- 4) punktis 1 nimetatud riigi residendist krediidiasutuses või krediidiasutuse nimetatud riigis asuvas püsivas tegevuskohas avatud hoiust;
 
 - 5) alates 2010. aasta 1. augustist sõlmitud investeerimisriskiga elukindlustuslepingut, mille alusvaraks on punktides 1–4 ja lõike 3 punktis 1 nimetatud finantsvara ning mis on sõlmitud punktis 1 nimetatud riigi kindlustusandjaga;
 
