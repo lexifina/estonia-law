@@ -12,7 +12,7 @@
 
 (3) Otsustaja teavitab keskkonnamõju hindamise programmi avalikust väljapanekust ja avalikust arutelust elektrooniliselt, liht- või tähtkirjaga 14 päeva jooksul käesoleva seaduse § 15¹ lõike 7 kohase kontrolli tulemuste selgumisest arvates:
 
-- 1) neid maavalitsusi ja kohalike omavalitsuste üksusi, kelle territooriumi piiresse võib ulatuda kavandatavast tegevusest lähtuv keskkonnamõju;
+- 1) neid kohalike omavalitsuste üksusi, kelle territooriumi piiresse võib ulatuda kavandatavast tegevusest lähtuv keskkonnamõju;
 
 - 2) asjaomaseid asutusi;
 
