@@ -18,7 +18,7 @@
 
 (9) Käesoleva paragrahvi lõigetes 1 ja 3–7 nimetatud andmete esitamise korra, viisi ja tähtajad, andmete saaja ja vajaduse korral ka esitaja kehtestab Vabariigi Valitsus määrusega.
 
-(10) Käesoleva paragrahvi lõigete 4–5 ja 7 kohaselt esitatavate andmete vastavuse hindamiseks võib Vabariigi Valitsus kehtestada määrusega kala kaalumise metoodika.
+(10) [Kehtetu]
 
 (11) Käesoleva paragrahvi lõike 9 alusel kehtestatud nõuded kalapüügi ja sellega seonduvate muude andmete esitamise kohta laienevad eraomandis oleva veekogu omanikule ja Eesti lipu all sõitvale laevale, olenemata püügikohast.
 
