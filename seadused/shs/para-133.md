@@ -2,9 +2,11 @@
 
 (1) Toimetulekutoetuse arvestamise aluseks on üksi elava isiku või perekonna kõigi liikmete eelmise kuu netosissetulek, millest arvestatakse maha makstud elatis, jooksval kuul tasumisele kuuluvad eluasemekulud ning kehtestatud toimetulekupiir.
 
+(1¹) Käesoleva paragrahvi lõikes 1 nimetatud eelmise kuu netosissetulekuks loetakse eelmisel kalendrikuul saadud sissetulek või põhjendatud juhtudel taotluse esitamisele eelnenud 30 kalendripäeva jooksul saadud sissetulek.
+
 (2) Toimetulekutoetuse arvestamisel ei arvata üksi elava isiku või perekonna sissetulekute hulka:
 
-- 1) riigi- või kohaliku omavalitsuse üksuse eelarve vahenditest makstud ühekordseid toetusi, välja arvatud tööturuteenuste ja -toetuste seaduse alusel makstud madala sissetulekuga töötavate isikute iga-aastane tagasimakse;
+- 1) riigi- või kohaliku omavalitsuse üksuse eelarve vahenditest makstud ühekordseid toetusi;
 
 - 2) kohaliku omavalitsuse üksuse õigusaktide kohaselt perekonna sissetulekust sõltuvaid või konkreetse teenuse kulu kompenseerimiseks määratud kohaliku omavalitsuse eelarve vahenditest makstud perioodilisi toetusi;
 
@@ -12,15 +14,33 @@
 
 - 4) riigi tagatisel antud õppelaenu;
 
-- 5) tööturuteenuste ja -toetuste seaduse alusel või struktuuritoetuste vahenditest makstavat stipendiumi ning sõidutoetust;
+- 5) tööturuteenuste ja -toetuste seaduse alusel või struktuuritoetuste vahenditest makstud stipendiumi ning sõidu- ja majutustoetust;
 
-- 6) õppetoetuste ja õppelaenu seaduse alusel makstud vajaduspõhist õppetoetust, vajaduspõhist eritoetust ja õppeasutuse moodustatud eritoetuse fondi vahenditest makstud toetust;
+- 6) õppetoetuste ja õppelaenu seaduse alusel makstud põhitoetust, vajaduspõhist õppetoetust, vajaduspõhist eritoetust ja õppeasutuse moodustatud eritoetuse fondi vahenditest makstud toetust;
 
-- 7) perehüvitiste seaduse alusel makstud kolmanda ja iga järgmise lapse lapsetoetust 45 euro ulatuses iga nimetatud lapsetoetust saava lapse kohta;
+- 7) [Kehtetu]
 
-- 8) käesoleva seaduse alusel makstud vajaduspõhist peretoetust.
+- 8) käesoleva seaduse alusel makstud vajaduspõhist peretoetust;
 
-(3) Lisaks käesoleva paragrahvi lõikes 2 nimetatule võib kohaliku omavalitsuse üksus üksi elava isiku või perekonna sissetulekute hulka mitte arvata sihtotstarbeliselt makstud stipendiume ning konkreetse kulu või kahju katmiseks makstud hüvitisi.
+- 9) töist sissetulekut, mille on saanud põhikoolis, gümnaasiumis või kutseõppe tasemeõppes õppiv keskhariduseta laps kuni 19-aastaseks saamiseni või pärast 19-aastaseks saamist kuni jooksva õppeaasta lõpuni või õpilase kooli nimekirjast väljaarvamiseni.
+
+(2¹) Kui toimetulekutoetuse taotleja või toetust taotleva perekonna liige hakkab saama töist sissetulekut ning enne seda oli talle vähemalt kahel järjestikusel kuul määratud toimetulekutoetus, mille arvestamisel ei võetud arvesse töist sissetulekut, ei arvata töise sissetuleku saamisele vahetult järgnevatel kuudel toimetulekutoetuse arvestamisel üksi elava isiku või perekonna sissetulekute hulka:
+
+- 1) kahel kuul 100 protsenti töisest sissetulekust ja
+
+- 2) seejärel neljal kuul 50 protsenti töisest sissetulekust.
+
+(2²) Käesoleva paragrahvi lõikes 2¹ sätestatut kohaldatakse toimetulekutoetuse arvestamisel ühel korral 24 kuu jooksul lõike 2¹ kohaldamisest arvates.
+
+(2³) Töiseks sissetulekuks käesoleva paragrahvi lõike 2 punkti 9 ja lõike 2¹ tähenduses loetakse tasu, mis on saadud töö- või teenistussuhtes või võlaõigusliku teenuse osutamise lepingu alusel, samuti füüsilisest isikust ettevõtja ettevõtlusest saadud tulu.
+
+(3) Lisaks käesoleva paragrahvi lõigetes 2 ja 2¹ nimetatule võib kohaliku omavalitsuse üksus toimetulekutoetuse arvestamisel üksi elava isiku või perekonna sissetulekute hulka mitte arvata:
+
+- 1) õppimist ja töötamist soodustavaid stipendiume ning toetusi;
+
+- 2) konkreetse kulu või kahju katmiseks saadud hüvitisi;
+
+- 3) lähedastelt toimetuleku parandamiseks saadud rahalisi toetusi ja kingitusi kuni poole toimetulekupiiri ulatuses perekonna kohta kuus.
 
 (4) Kui toimetulekutoetuse taotleja või tema perekonnaliige saab sissetulekuid, mis on makstud mitmeks kuuks ette või tagantjärele, võib toimetulekutoetuse arvestamise aluseks võtta taotlemisele eelnenud kuue kuu keskmise sissetuleku.
 
@@ -49,6 +69,8 @@
 - 11) olmejäätmete veo tasu.
 
 (6) Kohaliku omavalitsuse üksus kehtestab toimetulekutoetuse määramiseks käesoleva paragrahvi lõikes 5 nimetatud kulude piirmäärad, mis tagavad isiku ja tema perekonnaliikmete inimväärse äraelamise. Kohaliku omavalitsuse üksus vaatab kehtestatud piirmäärad vähemalt üks kord aastas üle ning vajaduse korral kehtestab uued piirmäärad.
+
+(6¹) Lisaks käesoleva paragrahvi lõikes 5 nimetatule võib kohaliku omavalitsuse üksus toimetulekutoetuse arvestamisel üksi elavale isikule või perekonnale, kellele on toimetulekutoetuse arvestamisele vahetult eelnenud kuuel kuul määratud toimetulekutoetus, võtta arvesse muid ühekordseid eluasemekulusid, mille tegemise vajadus on vältimatu ja tuleneb õigusaktist või on tingitud ohust inimese tervisele või elule, kuni ühe toimetulekupiiri ulatuses kalendriaasta jooksul.
 
 (7) Eluasemekulude tasumisel varem tekkinud võlgnevust ei arvata toimetulekutoetuse arvestamisel jooksval kuul tasumisele kuuluvate eluasemekulude hulka ja see ei kuulu katmisele toimetulekutoetuse arvelt.
 

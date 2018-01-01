@@ -8,7 +8,7 @@
 
 (4) Perekonna teise ja iga järgmise täisealise liikme toimetulekupiir on 80 protsenti perekonna esimese liikme toimetulekupiirist.
 
-(5) Perekonna iga lapse toimetulekupiir on võrdne perekonna esimese liikme toimetulekupiiriga.
+(5) Perekonna iga lapse toimetulekupiir on 120 protsenti perekonna esimese liikme toimetulekupiirist.
 
 (6) Kui laps saab toimetulekutoetuse taotlemise kuul 18-aastaseks, loetakse teda käesoleva paragrahvi lõike 5 tähenduses lapseks.
 

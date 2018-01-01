@@ -16,7 +16,7 @@
 
 (8) Surnu matmise või tuhastamise kulude kandmise kohustus on surnu omastel. Kui kohalik omavalitsus on korraldanud surnu matmise või tuhastamise, on tal õigus surnu matmise või tuhastamise kulud surnu pärandi vastu võtnud pärijalt sisse nõuda.
 
-(9) Käesoleva paragrahvi lõigetes 3, 4, 6 ja 7 ning käesoleva seaduse § 10 lõikes 11 nimetatud juhul võib valla- või linnavalitsus matusekorraldajana taotleda surnu matmise või tuhastamise korraldamise kulude hüvitamiseks matusetoetust riikliku matusetoetuse seaduses sätestatud korras.
+(9) [Kehtetu]
 
 (10) Kirstuga matmisel peab haua sügavus olema 1,5–2 meetrit maapinnast. Urniga matmisel peab matmise sügavus olema vähemalt 1 meeter. Kui haua kaevamisel tuleb välja varem maetu säilmeid, siis tuleb need matta sama haua põhja kaevatud süvendisse, tervena säilinud kirst jäetakse puutumata.
 
