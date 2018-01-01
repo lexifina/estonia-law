@@ -1,6 +1,6 @@
 # § 132. Toimetulekutoetuse taotlemine
 
-(1) Toimetulekutoetuse taotleja esitab jooksva kuu eest toimetulekutoetuse saamiseks taotluse hiljemalt 20. kuupäevaks kohaliku omavalitsuse üksusele, kelle haldusterritooriumil asub tema tegelik elukoht.
+(1) Toimetulekutoetuse taotleja esitab jooksva kuu eest toimetulekutoetuse saamiseks taotluse hiljemalt kuu viimaseks tööpäevaks kohaliku omavalitsuse üksusele, kelle haldusterritooriumil asub tema tegelik elukoht.
 
 (2) Taotluses märgib taotleja käesoleva seaduse § 131 lõigete 7 ja 8 järgi toimetulekutoetuse määramisel arvesse võetavate isikute nimed, nende isikukoodi või sünniaja ja sotsiaalse seisundi.
 
@@ -22,4 +22,4 @@
 
 - 3) väärtpaberid väärtpaberituru seaduse tähenduses.
 
-(7) Toimetulekutoetust ei määrata isikule, kellele osutatakse väljaspool kodu ööpäevaringselt osutatavat üldhooldusteenust, ööpäevaringset majutust sisaldavat erihoolekandeteenust või asenduskoduteenust, samuti isikule, kes viibib kinnipeetava või vahistatuna kinnipidamisasutuses.
+(7) Toimetulekutoetust ei määrata isikule, kellele osutatakse väljaspool kodu ööpäevaringselt osutatavat üldhooldusteenust, ööpäevaringset majutust sisaldavat erihoolekandeteenust või asendushooldusteenust, samuti isikule, kes viibib kinnipeetava või vahistatuna kinnipidamisasutuses.

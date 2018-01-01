@@ -8,8 +8,8 @@
 
 (4) [Kehtetu]
 
-(5) Käesoleva seaduse § 52 lõige 2, § 55 lõike 1 punkt 5 ja lõige 2 jõustuvad 2018. aasta 1. jaanuaril.
+(5) Käesoleva seaduse § 52 lõige 2 ja § 55 lõike 1 punkt 5 jõustuvad 2018. aasta 1. jaanuaril.
 
-(6) Käesoleva seaduse § 66 punkt 3 ja § 176 punkt 10 jõustuvad 2018. aasta 1. juulil.
+(6) Käesoleva seaduse § 176 punkt 10 jõustub 2018. aasta 1. juulil.
 
-(7) Käesoleva seaduse § 22 lõiked 3 ja 4, § 36 lõige 2 ning § 151 punktid 3 ja 4 jõustuvad 2020. aasta 1. jaanuaril.
+(7) Käesoleva seaduse § 22 lõiked 3 ja 4, § 36 lõige 2, § 55 lõiked 2 ja 2¹ ning § 151 punktid 3 ja 4 jõustuvad 2020. aasta 1. jaanuaril.
