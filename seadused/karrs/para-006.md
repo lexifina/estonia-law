@@ -8,7 +8,7 @@ Registrisse kantakse isiku karistusandmed järgmiste kohtulahendite ja ametnike 
 
 - 3) kohtumäärus isikule psühhiaatrilise sundravi kohaldamise kohta;
 
-- 4) kohtumäärus nooremale kui kaheksateistaastasele isikule mõjutusvahendi kohaldamise kohta;
+- 4) [Kehtetu]
 
 - 5) kohtu või kohtuvälise menetleja otsus või määrus, mis põhineb käesoleva paragrahvi punktides 1–4 nimetatud otsusel või määrusel ning sisaldab käesoleva seaduse §-s 12 sätestatud andmeid;
 

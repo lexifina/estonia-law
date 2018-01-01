@@ -20,6 +20,6 @@ Kohtuotsuse tegemiseks selgitatakse:
 
 - 9) kas mõista karistus karistusseadustiku § 63 lõike 1 või 3 kohaselt;
 
-- 10) kas lõpetada väärteomenetlus ja kohaldada karistusseadustiku §-s 87 sätestatud alaealisele kohaldatavaid mõjutusvahendeid või anda väärteoasja materjalid üle alaealiste komisjonile;
+- 10) kas lõpetada väärteomenetlus ja kohaldada karistusseadustiku §-s 87 sätestatud alaealisele kohaldatavaid mõjutusvahendeid;
 
 - 11) kuidas lahendada taotlus hüvitada süüteomenetluses tekitatud kahju süüteomenetluses tekitatud kahju hüvitamise seaduse kohaselt.

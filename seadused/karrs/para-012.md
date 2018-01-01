@@ -56,7 +56,7 @@
 
 - 13) isikule narkomaanide sõltuvusravi või seksuaalkurjategijate kompleksravi kohaldamise alustamise ja lõpetamise kuupäev;
 
-- 14) nooremale kui kaheksateistaastasele isikule mõjutusvahendi kohaldamise alustamise ja lõpetamise kuupäev;
+- 14) [Kehtetu]
 
 - 15) Vabariigi Presidendi armuandmisotsuse jõustumise kuupäev.
 

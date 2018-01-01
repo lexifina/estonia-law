@@ -32,7 +32,7 @@
 
 - 1) väärteo eest mõistetud või määratud rahatrahvi tasumisest, aresti kandmisest, üldkasuliku töö sooritamisest või põhikaristusena juhtimisõiguse äravõtmisest on möödunud üks aasta;
 
-- 2) psühhiaatrilise sundravi lõpetamisest või mõjutusvahendi kohaldamise lõpetamisest on möödunud üks aasta;
+- 2) psühhiaatrilise sundravi lõpetamisest on möödunud üks aasta;
 
 - 3) sõltuvusravi kohaldamise lõpetamisest on möödunud üks aasta;
 

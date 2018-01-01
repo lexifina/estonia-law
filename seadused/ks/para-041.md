@@ -41,3 +41,5 @@
 - 3) arutab eelnevalt läbi Riigikohtu esimehe poolt Riigikogule esitatava ülevaate kohtukorralduse, õigusemõistmise ja seaduste ühetaolise kohaldamise kohta (§ 27 lõige 3);
 
 - 4) arutab teisi küsimusi Riigikohtu esimehe või valdkonna eest vastutava ministri algatusel.
+
+(4) Nõukoda kehtestab kohtunike tööjaotusplaani koostamise alused.
