@@ -1,3 +1,3 @@
 # § 114. Vaidluste lahendamine
 
-Töölepingust tulenevad vaidlused lahendatakse käesolevas seaduses ja individuaalse töövaidluse lahendamise seaduses sätestatud tingimustel ja korras.
+Töölepingust tulenevad vaidlused lahendatakse käesolevas seaduses ja töövaidluse lahendamise seaduses sätestatud tingimustel ja korras.
