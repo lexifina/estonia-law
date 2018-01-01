@@ -4,4 +4,4 @@
 
 Riigikogu liikme volituste peatumisel tema nimetamise tõttu Vabariigi Valitsuse liikmeks võrdsustatakse tema töötamise aeg peaministri või ministrina Riigikogu liikmena töötamise ajaga.
 
-Pensionistaaži arvestatakse teistes riiklikke pensione käsitlevates seadustes sätestatud korras.
+Pensionistaaži arvestatakse riikliku pensionikindlustuse seaduses sätestatud korras.
