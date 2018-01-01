@@ -1,18 +1,20 @@
 # § 42. Tulumaksu kinnipidamisel tehtavad mahaarvamised
 
-(1) Residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse maksumaksja ühekordse kirjaliku avalduse alusel enne kinnipeetava tulumaksu arvutamist maha igas kalendrikuus 1/12 §-s 23 sätestatud maksuvabast tulust.
+(1) Residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse maksumaksja kirjaliku avalduse alusel igas kalendrikuus enne kinnipeetava tulumaksu arvutamist maha summa, mis on arvutatud järgmise valemi kohaselt: 500 – 500 / 900 × (väljamakse – 1200). Nimetatud summa ei või olla väiksem kui null. Maksumaksja võib oma avalduses ette näha väiksema summa mahaarvamise.
 
-(1¹) Residendist füüsilisele isikule Eesti riigi poolt seaduse alusel makstavast pensionist ja kogumispensionide seaduses sätestatud kohustuslikust kogumispensionist arvatakse enne kinnipeetava tulumaksu arvutamist maha täiendav maksuvaba tulu pensionile (§ 23²) nimetatud pensioni ulatuses, kuid igas kalendrikuus kokku mitte rohkem kui 1/12 §-s 23² sätestatud summast.
+(1¹) [Kehtetu]
 
-(1²) Residendist füüsilisele isikule tehtud tööõnnetus- või kutsehaigushüvitise väljamaksest arvatakse maksumaksja ühekordse kirjaliku avalduse alusel enne kinnipeetava tulumaksu arvutamist maha täiendav maksuvaba tulu tööõnnetus- või kutsehaigushüvitisele (§ 23³) nimetatud hüvitise ulatuses, kuid igas kalendrikuus mitte rohkem kui 1/12 §-s 23³ sätestatud summast.
+(1²) [Kehtetu]
 
-(2) Kui väljamakse saaja saab maksustatavat tulu mitmelt tulumaksu kinnipidajalt, võib lõikes 1 lubatud mahaarvamise teha ainult üks, maksumaksja poolt valitud tulumaksu kinnipidaja.
+(2) Kui väljamakse saaja saab maksustatavat tulu mitmelt tulumaksu kinnipidajalt, võib ta lõikes 1 nimetatud avalduse esitada ainult ühele enda valitud tulumaksu kinnipidajale, välja arvatud lõikes 2³ sätestatud juhul.
 
-(2¹) Kohustuslikust kogumispensionist võib enne kinnipeetava tulumaksu arvutamist arvata maha käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud maksuvaba tulu osa, mida ei kasutatud seaduse alusel makstavast pensionist tulumaksu kinnipidamisel. Kohustuslikust pensionifondist tehtud väljamaksest võib enne kinnipeetava tulumaksu arvutamist maha arvata maksuvaba tulu osa, mida ei kasutatud kogumispensionide seaduses sätestatud pensionilepingu alusel tehtud väljamakselt tulumaksu kinnipidamisel.
+(2¹) Kohustuslikust kogumispensionist võib enne kinnipeetava tulumaksu arvutamist arvata maha maksuvaba tulu osa, mida ei kasutatud seaduse alusel makstavast pensionist tulumaksu kinnipidamisel. Kohustuslikust pensionifondist tehtud väljamaksest võib enne kinnipeetava tulumaksu arvutamist maha arvata maksuvaba tulu osa, mida ei kasutatud kogumispensionide seaduses sätestatud pensionilepingu alusel tehtud väljamakselt tulumaksu kinnipidamisel.
 
-(2²) Käesoleva paragrahvi lõikes 2¹ sätestatud maksuvaba tulu arvestamiseks vahetavad andmeid valdkonna eest vastutava ministri määrusega kehtestatud korras pensioniregistri pidaja, Sotsiaalkindlustusamet ja pensionilepinguid sõlmivad kindlustusandjad.
+(2²) Maksuvaba tulu arvestamiseks vahetavad andmeid valdkonna eest vastutava ministri määrusega kehtestatud korras pensioniregistri pidaja, Sotsiaalkindlustusamet ja pensionilepinguid sõlmivad kindlustusandjad.
 
-(3) Kui maksumaksjale ei tehtud tulumaksuga maksustatavaid väljamakseid igal kuul või kui väljamakse oli mõnel kuul väiksem 1/12-st §-s 23, 23² või 23³ sätestatud maksuvabast tulust, on samal tulumaksu kinnipidajal õigus kanda lõikes 1, 1¹ või 1² lubatud maksuvaba tulu mahaarvamise kasutamata osa nende kuude eest edasi sama kalendriaasta järgmistele kuudele. Residendist füüsilisele isikule Eesti riigi poolt seaduse alusel makstava pensioni ja kogumispensionide seaduses sätestatud kohustusliku kogumispensioni väljamaksmisel võib käesoleva paragrahvi lõikes 1 ja 1¹ sätestatud maksuvaba tulu arvestada summeeritult kalendriaasta algusest.
+(2³) Kui väljamakse saaja saab samaaegselt maksustatavat tulu Sotsiaalkindlustusametilt ja §-s 13 nimetatud tasu maksjalt, võib ta esitada avalduse mõlemale tulumaksu kinnipidajale. Sel juhul ei või avaldustele märgitud maksuvaba tulu kokku ületada üht kaheteistkümnendikku § 23 lõikes 1 sätestatud summast.
+
+(3) [Kehtetu]
 
 (4) [Kehtetu]
 
@@ -21,3 +23,5 @@
 (6) Residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse enne kinnipeetava tulumaksu arvutamist maha väljamakselt kogumispensionide seaduse § 11 lõike 1 punktide 1 ja 2 kohaselt kinnipeetud kohustusliku kogumispensioni makse.
 
 (7) Residendist füüsilisele isikule makstud § 41 punktis 1 nimetatud summadest arvatakse enne kinnipeetava tulumaksu arvutamist maha tema eest tasutud täiendava kogumispensioni kindlustusmaksed ja vabatahtliku pensionifondi osakute soetamiseks makstud summad § 13 lõike 3 punktis 15 sätestatud ulatuses. Arvestust peetakse summeeritult kalendriaasta algusest.
+
+(8) Kui maksumaksja kohta on tulumaksu kinnipidamisel arvestatud maksuvaba tulu suuremas kui § 42 lõikes 1 toodud valemi kohaselt arvutatud summas, on Maksu- ja Tolliametil õigus teavitada tulumaksu kinnipidajat.
