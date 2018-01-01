@@ -24,6 +24,6 @@
 
 (9) Haigla- ja veterinaarapteegi struktuuriüksuseks on haruapteek. Üldapteegi struktuuriüksuseks on haruapteek ja apteegibuss. Üld- ja veterinaarapteegi haruapteegi asukoht peab olema tähistatud apteegi nimega, millele on lisatud sõna „haruapteek”. Apteegibuss peab olema tähistatud üldapteegi nimega, millele on lisatud sõna „apteegibuss”.
 
-(9¹) Üldapteegi haruapteek võib asuda asustusüksuses, mis ei ole linn ega vallasisene linn. Haruapteek võib asuda ka linnas või vallasiseses linnas, kui seal on vähem kui 4000 elanikku.
+(9¹) Üldapteegi haruapteek võib asuda asustusüksuses, mis ei ole linn. Üldapteegi haruapteek võib asuda linnas asustusüksusena, kui seal on vähem kui 4000 elanikku.
 
 (10) Haruapteegi ja apteegibussi tegevusele kohaldatakse vastavat liiki apteegi kohta kehtestatud nõudeid. Apteegi struktuuriüksused kantakse apteegi tegevusloale.

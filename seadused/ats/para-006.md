@@ -28,4 +28,6 @@
 
 - 4) osavalla- ja linnaosavalitsus asutusena;
 
-- 5) valla- ja linnavalitsuse amet.
+- 5) valla- ja linnavalitsuse amet;
+
+- 6) valla või linna ühisamet.

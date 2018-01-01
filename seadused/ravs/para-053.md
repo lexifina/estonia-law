@@ -6,7 +6,7 @@
 
 - 1) ta oli pädevaks isikuks tegutsemiskohas, mille tegevusluba tunnistati kehtetuks ravimialaste õigusaktide rikkumise tõttu ning tegevusloa kehtetuks tunnistamisest on möödunud vähem kui kaks aastat;
 
-- 2) isik osutab apteegiteenust teise apteegiteenuse osutamise tegevusloa alusel tegutsevas apteegis, välja arvatud juhul, kui apteek asub vähem kui 4000 elanikuga linnas või vallasiseses linnas või muus asustusüksuses kui linn või vallasisene linn.
+- 2) isik osutab apteegiteenust teise apteegiteenuse osutamise tegevusloa alusel tegutsevas apteegis, välja arvatud juhul, kui apteek asub vähem kui 4000 elanikuga linnas asustusüksusena või asustusüksuses, mis ei ole linn.
 
 (3) Ravimite tootmise tegutsemiskohta määratud pädeva isiku ettevalmistus ja kogemus peavad vastama tootmistegevustele ning pädeva isiku asendaja peab vastama pädevale isikule kehtestatud nõuetele.
 

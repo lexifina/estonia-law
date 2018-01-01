@@ -80,9 +80,11 @@
 
 - 34) valla või linna ametiasutuse ja valla või linna ametiasutuse hallatava asutuse moodustamine, ümberkorraldamine ja tegevuse lõpetamine ning ametiasutuse põhimääruse kinnitamine;
 
+- 34¹) ühisameti või -asutuse moodustamine, ümberkorraldamine ja tegevuse lõpetamine ning ühisameti või -asutuse põhimääruse kinnitamine;
+
 - 35) valla- või linnaametnikele ja töötajatele sotsiaalsete garantiide kehtestamine;
 
-- 36) valla või linna ametiasutuse struktuuri ja teenistuskohtade koosseisu ning palgajuhendi kehtestamine;
+- 36) valla või linna ametiasutuse ja ühisameti struktuuri ning teenistuskohtade koosseisu ja palgajuhendi kehtestamine;
 
 - 36¹) kaevetööde eeskirjade ja heakorra tagamiseks heakorraeeskirjade kehtestamine;
 

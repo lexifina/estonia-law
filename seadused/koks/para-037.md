@@ -4,7 +4,7 @@
 
 (2) Arengukava koostatakse valla või linna kohta ja selles esitatakse vähemalt:
 
-- 1) majandusliku, sotsiaalse ja kultuurilise keskkonna ning looduskeskkonna arengu pikaajalised suundumused ja vajadused;
+- 1) majandusliku, sotsiaalse ja kultuurilise keskkonna ning looduskeskkonna ja rahvastiku tervise arengu pikaajalised suundumused ja vajadused;
 
 - 2) probleemide ja võimaluste hetkeolukorra analüüs tegevusvaldkondade lõikes;
 
@@ -23,5 +23,7 @@
 - 3) mitme valla või linna või nende territooriumi osade kohta kokkuleppe alusel.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud täiendavad arengukavad peavad olema kooskõlas arengukavaga. Arengukava peab arvestama valla ja linna üldplaneeringut.
+
+(4¹) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud arengukavad peavad arvestama maakonna arengustrateegiat.
 
 (5) Kui käesoleva paragrahvi lõike 3 punktis 2 nimetatud täiendav arengukava sisaldab tegevusvaldkonna hetkeolukorra analüüsi, ei pea seda arengukavas esitama.

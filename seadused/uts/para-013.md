@@ -6,7 +6,7 @@
 
 - 2) korraldab elanike liikumisvajaduse uuringuid, et selgitada välja nõudlus ühistranspordi järele ning eri liiki vedude korraldamise otstarbekus ja võimalused;
 
-- 3) kujundab valla või linna ühistranspordi liinivõrgu ning kinnitab või volitab valla või linna ametiasutust kinnitama valla- või linnaliinide sõiduplaanid, arvestades sõiduplaanide koostamise nõudeid ja võimaluse korral asjaomase maavalitsuse ettepanekuid ning maakonna ja üleriigilist liinivõrku;
+- 3) kujundab valla või linna ühistranspordi liinivõrgu ning kinnitab või volitab valla või linna ametiasutust kinnitama valla- või linnaliinide sõiduplaanid, arvestades sõiduplaanide koostamise nõudeid ja võimaluse korral Maanteeameti või piirkondliku ühistranspordikeskuse ettepanekuid ning maakonna ja üleriigilist liinivõrku;
 
 - 4) korraldab ühistranspordi taristu objektide planeerimist, rajamist, korrashoidu ja kasutamist ning rakendab meetmeid ühissõidukitele soodusliiklusolude loomiseks;
 
@@ -14,7 +14,7 @@
 
 - 6) sõlmib vedajatega avaliku teenindamise lepinguid ning korraldab riigihankeid vedajate leidmiseks avalikule liiniveole;
 
-- 7) võib esitada oma asukoha järgsele maavalitsusele taotluse valla või linna ühistranspordi osaliseks rahastamiseks riigieelarvest;
+- 7) võib esitada Maanteeametile või piirkondlikule ühistranspordikeskusele, kui teda on volitatud täitma Maanteeameti ülesandeid, taotluse valla või linna ühistranspordi osaliseks rahastamiseks riigieelarvest;
 
 - 8) kehtestab valla- või linnaliinide avaliku liiniveo sõidukilomeetri tariifid või sõidupiletihinnad;
 
@@ -30,12 +30,12 @@
 
 - 14) võib liiklusohutust ja -intensiivsust, parkimisvõimalusi ning sõitjate vajadusi arvestades määrata munitsipaalmaal taksopeatused, kus kliendi ootel võib seista ainult sõiduk, millele on antud sõidukikaart taksoveoks ning mis vastab käesoleva seaduse § 64 lõigetes 2 ja 3 sätestatud nõuetele.
 
-(2) Vajaduse korral täidab omavalitsusorgan käesoleva paragrahvi lõikes 1 nimetatud ülesandeid koostöös teiste omavalitsusorganite, maavalitsuste ja omavalitsusüksuste liiduga.
+(2) Vajaduse korral täidab omavalitsusorgan käesoleva paragrahvi lõikes 1 nimetatud ülesandeid koostöös teiste omavalitsusorganite, Maanteeameti ja omavalitsusüksuste liiduga.
 
-(3) Omavalitsusorganid võivad omavahelisel ja asukohajärgse maavalitsusega kokkuleppel toetada oma eelarvest ja riigieelarve sihtotstarbelisest toetusest nende haldusterritooriume ühendavaid maakonnaliine ning liine, mis küll ületavad valla või linna piiri, kuid mida käesoleva seaduse § 4 lõike 2 alusel loetakse valla- või linnaliiniks.
+(3) Omavalitsusorganid võivad omavahelisel ja Maanteeametiga kokkuleppel toetada oma eelarvest ja riigieelarve sihtotstarbelisest toetusest nende haldusterritooriume ühendavaid maakonnaliine ning liine, mis küll ületavad valla või linna piiri, kuid mida käesoleva seaduse § 4 lõike 2 alusel loetakse valla- või linnaliiniks.
 
 (4) Käesolevas paragrahvis loetletud omavalitsusorgani ülesannete täitja ja täitmise korra, kui need ei ole sätestatud käesoleva seaduse teistes paragrahvides, määrab kindlaks valla- või linnavolikogu või tema volitusel valla- või linnavalitsus.
 
-(5) Omavalitsusorgan võib eraldada osa omavalitsusüksuse eelarve vahenditest maakonna ühistranspordi arendamiseks. Kokkuleppel maavalitsusega võib omavalitsusorgan toetada ka käesoleva seaduse § 14 lõikes 3 nimetatud kaugliine.
+(5) Omavalitsusorgan võib eraldada osa omavalitsusüksuse eelarve vahenditest maakonna ühistranspordi arendamiseks. Kokkuleppel Maanteeametiga võib omavalitsusorgan toetada ka käesoleva seaduse § 16 lõikes 2 nimetatud kaugliine.
 
 (6) Valla- või linnavolikogu võib määrusega kehtestada valla- või linnaliinide sõiduplaanide vormistamise nõuded.

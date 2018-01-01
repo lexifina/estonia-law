@@ -8,7 +8,7 @@
 
 - 3) valla või linna sümbolid ja nende kasutamise kord;
 
-- 4) valla või linna ametiasutuste moodustamise kord;
+- 4) valla või linna ametiasutuste ja ühisametite või -asutuste moodustamise kord;
 
 - 5) valla või linna arengukava, eelarvestrateegia ja eelarve koostamise ja muutmise ning finantsjuhtimise üldised põhimõtted;
 

@@ -18,7 +18,7 @@
 
 - 1) taotlus taotleja kontaktandmetega, sealhulgas telefoninumber, elektronposti aadress ja postiaadress;
 
-- 2) kirjalik seisukoht käesoleva paragrahvi lõike 4 punktis 1 nimetatud sõiduplaani kohta maakonnaliinil igalt asjaomaselt valla- või linnavalitsuselt ja riigisisesel kaugliinil igalt asjaomaselt maavalitsuselt ning Tallinna, Tartu, Narva, Kohtla-Järve ja Pärnu haldusterritooriumil ka asjaomaselt linnavalitsuselt;
+- 2) kirjalik seisukoht käesoleva paragrahvi lõike 4 punktis 1 nimetatud sõiduplaani kohta maakonnaliinil igalt asjaomaselt valla- või linnavalitsuselt ja riigisisesel kaugliinil igalt asjaomaselt ühistranspordikeskuselt või käesoleva seaduse § 19 lõikes 5 nimetatud ühinemise tulemusel moodustunud omavalitsusüksuselt ning Tallinna, Tartu, Narva, Kohtla-Järve ja Pärnu haldusterritooriumil ka asjaomaselt linnavalitsuselt;
 
 - 3) veotingimuste kavand, välja arvatud rahvusvahelise liiniloa taotlemise puhul.
 
@@ -40,7 +40,7 @@
 
 - 1) taotlus taotleja kontaktandmetega, sealhulgas telefoninumber, elektronposti aadress ja postiaadress;
 
-- 2) sõiduplaan koos maakonnaliinil iga asjaomase valla- või linnavalitsuse ja riigisisesel kaugliinil iga asjaomase maavalitsuse ning Tallinna, Tartu, Narva, Kohtla-Järve ja Pärnu haldusterritooriumil ka asjaomase linnavalitsuse kirjaliku seisukohaga;
+- 2) kirjalik seisukoht käesoleva paragrahvi lõike 4 punktis 1 nimetatud sõiduplaani kohta maakonnaliinil igalt asjaomaselt valla- või linnavalitsuselt ja riigisisesel kaugliinil igalt asjaomaselt ühistranspordikeskuselt või käesoleva seaduse § 19 lõikes 5 nimetatud ühinemise tulemusel moodustunud omavalitsusüksuselt ning Tallinna, Tartu, Narva, Kohtla-Järve ja Pärnu haldusterritooriumil ka asjaomaselt linnavalitsuselt;
 
 - 3) eriotstarbelise kommertsliiniveo puhul vedaja ja tellija vaheline leping.
 

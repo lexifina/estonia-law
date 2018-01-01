@@ -2,6 +2,8 @@
 
 (1) Üldplaneeringu eesmärk on kogu valla või linna territooriumi või selle osa ruumilise arengu põhimõtete ja suundumuste määratlemine.
 
+(1¹) Üldplaneeringu võib koostada kohaliku omavalitsuse üksuste omavahelisel kokkuleppel mitme valla või linna territooriumi kohta muu hulgas maakonna arengustrateegia elluviimiseks.
+
 (2) Üldplaneeringu võib koostada käesoleva seaduse § 75 lõike 1 punktis 5 nimetatud juhul avaliku veekogu planeerimiseks.
 
 (3) Üldplaneeringu alusel võib kinnisomandile seada kitsendusi.
