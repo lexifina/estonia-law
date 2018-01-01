@@ -14,4 +14,4 @@
 
 (7) Välismaalase lahkumiskohustuse sundtäitmisega seotud kulusid arvestatakse ja need nõutakse sisse käesoleva seaduse §-s 292 sätestatud korras.
 
-(8) Välismaalane, kellel tööandja võimaldas Eestis töötada, võib töötasu välja nõuda individuaalse töövaidluse lahendamise seaduses sätestatud korras
+(8) Välismaalane, kellel tööandja võimaldas Eestis töötada, võib töötasu välja nõuda töövaidluse lahendamise seaduses sätestatud korras.
