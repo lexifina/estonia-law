@@ -2,7 +2,7 @@
 
 (1) Riik või avalik-õiguslik juriidiline isik maksab sotsiaalmaksu järgmiste isikute eest:
 
-- 1) üks Eestis elav ning alla 3-aastast Eestis elavat last kasvatav vanem, eestkostja või hooldaja, kellega on sõlmitud kirjalik perekonnas hooldamise leping, või isik, kes kasutab vanema asemel lapsehoolduspuhkust ning kes kasvatab Eestis alla 3-aastast last;
+- 1) üks Eestis elav ning alla 3-aastast Eestis elavat last kasvatav vanem, eestkostja või hoolduspere vanem või isik, kes kasutab vanema asemel lapsehoolduspuhkust ning kes kasvatab Eestis alla 3-aastast last;
 
 - 1¹) üks Eestis elav mittetöötav vanem, kes kasvatab kolme või enamat alla 19-aastast Eestis elavat last, kellest vähemalt üks on alla 8-aastane;
 
@@ -18,6 +18,8 @@
 
 - 3²) pikaajaliselt välisriiki riiklike ülesannete täitmiseks lähetatud tegevväelase kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
 
+- 3³) kaitseväeteenistuse seaduse § 56 lõike 1 punkti 1 tähenduses ajateenistuse lõpetanud isiku eest kaks kuud ajateenistusest vabastamise päevast arvates, välja arvatud juhul, kui tema eest makstakse või ta ise maksab sotsiaalmaksu käesoleva seaduse § 2 lõikes 1 või käesolevas paragrahvis sätestatud muul alusel või kui ta on kindlustatud isik ravikindlustuse seaduse § 5 lõike 4 alusel;
+
 - 4) [Kehtetu]
 
 - 5) äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtja töötaja, kes on osalise või puuduva töövõimega isik ning kelle eest sotsiaalmaksu maksmiseks on tööandja esitanud vastava taotluse, käesoleva paragrahvi lõikes 3 sätestatud tingimustel;
@@ -28,11 +30,11 @@
 
 - 7) tuumakatastroofi, tuumakatsetuse või aatomielektrijaama avarii tagajärgede likvideerimisest osavõtnud mittetöötav isik, kes ei ole riikliku pensioni saaja ega osalise või puuduva töövõimega isik;
 
-- 8) ravikindlustuse seaduse § 5 lõike 2 punktis 1, 2, 4 või 5 või lõikes 3 nimetatud isiku ülalpeetav abikaasa, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest riik ei maksa sotsiaalmaksu käesoleva lõike punkti 1 või 1¹ alusel;
+- 8) ravikindlustuse seaduse § 5 lõike 2 punktis 1, 2, 4, 5 või 5¹ või lõikes 3 nimetatud isiku ülalpeetav abikaasa, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest riik ei maksa sotsiaalmaksu käesoleva lõike punkti 1 või 1¹ alusel;
 
 - 9) sotsiaalhoolekande seaduse § 140 alusel määratud sotsiaaltoetust saav isik;
 
-- 10) üks Eestis elav vanem, eestkostja või hooldaja, kellega on sõlmitud perekonnas hooldamise leping ja kes kasvatab Eestis seitset või enamat alla 19-aastast Eestis elavat last;
+- 10) üks Eestis elav vanem, eestkostja või hoolduspere vanem, kes kasvatab Eestis seitset või enamat alla 19-aastast Eestis elavat last;
 
 - 11) tööturuteenuste ja -toetuste seaduse §-s 13 sätestatud vähemalt 80 tundi kestvas tööturukoolituses, §-s 15 sätestatud tööpraktikas või §-s 17 sätestatud tööharjutuses osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6, 6¹ või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel;
 
