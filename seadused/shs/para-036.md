@@ -4,7 +4,7 @@
 
 - 1) isiku hooldusõigust lapse suhtes ei ole piiratud või täielikult ära võetud;
 
-- 2) isikut ei ole kõrvaldatud eestkostja või hooldaja kohustuste täitmisest;
+- 2) isikut ei ole kõrvaldatud eestkostja, hooldaja või hoolduspere vanema kohustuste täitmisest;
 
 - 3) isikul ei ole sõltuvust alkoholist, narkootilistest või psühhotroopsetest ainetest.
 

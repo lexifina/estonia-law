@@ -6,7 +6,7 @@ Sotsiaalse rehabilitatsiooni teenuse osutaja, kes osutab sotsiaalse rehabilitats
 
 - 2) tagama, et sotsiaalse rehabilitatsiooni teenust vahetult osutav isik vastab käesoleva seaduse §-s 68 sätestatud nõuetele;
 
-- 3) rakendama sertifitseeritavat kvaliteedijuhtimise süsteemi, mis järgib vähemalt järgmisi põhimõtteid: juurdepääsetavus informatsioonile, isikukesksus, tulemusele orienteeritus, koostöö, vajaduspõhine lähenemine, isiku kaasamine, teenuse jõustav iseloom, organisatsiooni töökorralduse ja juhtimise kvaliteedi tagamine;
+- 3)
 
 - 4) tagama, et teenuse osutamise koht vastab tuleohutuse ja tervisekaitse nõuetele;
 

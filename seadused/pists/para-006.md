@@ -4,7 +4,7 @@
 
 (2) Puudega lapse toetust makstakse kuni lapse 16-aastaseks saamiseni.
 
-(3) Puudega lapse toetus makstakse välja lapse vanemale.
+(3) Puudega lapse toetus makstakse välja lapse vanemale või eestkostjale.
 
 (4) [Kehtetu]
 

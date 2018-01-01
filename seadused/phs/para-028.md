@@ -6,6 +6,6 @@
 
 (3) Ühekordne toetus määratakse, kui toetust on taotletud kuue kuu jooksul toetuse õiguse tekkimise päevast arvates.
 
-(4) Sünnitoetuse maksmisel eestkostjale või hooldajale hakkab kuus kuud kulgema alates kohtumääruse jõustumise või perekonnas hooldamise lepingu sõlmimise päevast.
+(4) Sünnitoetuse maksmisel eestkostjale või hoolduspere vanemale hakkab kuus kuud kulgema alates kohtumääruse jõustumise või hoolduspere vanemaga lepingu sõlmimise päevast.
 
 (5) Määratud igakuist peretoetust makstakse jooksva kuu eest.

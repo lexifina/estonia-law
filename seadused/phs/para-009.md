@@ -4,6 +4,6 @@ Taotleja on kohustatud Sotsiaalkindlustusametile viivitamata teatama järgmistes
 
 - 1) taotleja või lapse elama või õppima asumine teise riiki või teises riigis õpingute katkestamine või lõpetamine;
 
-- 2) pereliikme – vanema, eestkostja, hooldaja, vanema abikaasa või muu hüvitist saama õigustatud isiku – tööle asumine Euroopa Majanduspiirkonna lepinguriiki või Šveitsi Konföderatsiooni;
+- 2) pereliikme – vanema, eestkostja, hoolduspere vanema, vanema abikaasa või muu hüvitist saama õigustatud isiku – tööle asumine Euroopa Majanduspiirkonna lepinguriiki või Šveitsi Konföderatsiooni;
 
 - 3) perehüvitiste saamine välisriigilt.

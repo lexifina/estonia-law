@@ -14,7 +14,7 @@
 
 - 5) alaealine laps, kelle vanem või eestkostja üliõpilane on.
 
-(2¹) Kui üliõpilane on kuni täisealiseks saamiseni olnud suunatud asenduskoduteenusele või perekonnas hooldamisele või talle on määratud eestkostja kuni täisealiseks saamiseni ning ta on esitanud seda tõendavad dokumendid, ei loeta tema perekonnaliikmete hulka käesoleva paragrahvi lõike 2 punktides 1–3 nimetatud isikuid, kui üliõpilane ei ole abielus ega lapse vanem või eestkostja.
+(2¹) Kui üliõpilane on kuni täisealiseks saamiseni olnud suunatud asendushooldusele või talle on määratud eestkostja kuni täisealiseks saamiseni ning ta on esitanud seda tõendavad dokumendid, ei loeta tema perekonnaliikmete hulka käesoleva paragrahvi lõike 2 punktides 1–3 nimetatud isikuid, kui üliõpilane ei ole abielus ega lapse vanem või eestkostja.
 
 (3) Kui vajaduspõhise õppetoetuse taotleja on mitteresident või tema perekonnaliikmete hulgas on mitteresidente, on üliõpilase keskmise sissetuleku arvestamise aluseks nende isikute käesoleva paragrahvi lõikes 1 nimetatud tululiikidega samaväärsed tulud. Taotleja lisab käesoleva seaduse § 5 lõikes 7² nimetatud taotlusele neid tulusid tõendavad dokumendid.
 

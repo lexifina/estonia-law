@@ -1,6 +1,6 @@
 # § 10. Täiendav sissemakse
 
-(1) Kohustatud isikule, kes on kuni kolmeaastast Eestis elavat last kasvatav vanem, vanema abikaasa, eestkostja või hooldaja, kellega on sõlmitud kirjalik lapse perekonnas hooldamise leping sotsiaalhoolekande seaduse § 130 lõike 3 alusel (edaspidi käesolevas paragrahvis vanem), eraldatakse riigieelarvest kohustuslikku pensionifondi (edaspidi käesolevas peatükis pensionifond) sissemaksete tegemiseks täiendavalt 4% Eesti keskmisest sotsiaalmaksuga maksustatavast ühe kalendrikuu tulust (edaspidi täiendav sissemakse) iga kuni kolmeaastase lapse kohta. Täiendavat sissemakset pensionifondi tehakse korraga ühe vanema eest.
+(1) Kohustatud isikule, kes on kuni kolmeaastast Eestis elavat last kasvatav vanem, vanema abikaasa, eestkostja või hoolduspere vanem sotsiaalhoolekande seaduse § 45⁵ lõike 2 tähenduses (edaspidi käesolevas paragrahvis vanem), eraldatakse riigieelarvest kohustuslikku pensionifondi (edaspidi käesolevas peatükis pensionifond) sissemaksete tegemiseks täiendavalt 4% Eesti keskmisest sotsiaalmaksuga maksustatavast ühe kalendrikuu tulust (edaspidi täiendav sissemakse) iga kuni kolmeaastase lapse kohta. Täiendavat sissemakset pensionifondi tehakse korraga ühe vanema eest.
 
 (2) Eesti keskmise sotsiaalmaksuga maksustatava ühe kalendrikuu tulu arvutab Sotsiaalkindlustusamet vastavalt perehüvitiste seaduse §-le 38.
 

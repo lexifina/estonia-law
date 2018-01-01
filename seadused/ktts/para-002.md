@@ -34,7 +34,7 @@
 
 - 5) ehitatakse karistusasutuse hoonet;
 
-- 6) ehitatakse asenduskodu hoonet.
+- 6) ehitatakse perekodu või asenduskodu hoonet.
 
 (3) Kunstiteoste hind ilma käibemaksuta peab kokku olema vähemalt 1/100 järgmisest hinnast, kuid mitte üle 65 000 euro:
 
