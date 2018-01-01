@@ -2,7 +2,7 @@
 
 (1) Kogukonnas elamise teenust ja ööpäevaringset erihooldusteenust saama suunatud isik on kohustatud tasuma omaosaluse toitlustamise ja majutamise eest.
 
-(2) Kui isiku omaosalus kaetakse isiku riiklikust pensionist riikliku pensionikindlustuse seaduse tähenduses, kogumispensionist kogumispensionide seaduse tähenduses, töövõimetoetusest töövõimetoetuse seaduse tähenduses, sotsiaalmaksuga maksustatavast tulust sotsiaalmaksuseaduse tähenduses, üüri- või renditulust või muust eseme kasutusse andmisest saadud tulust (edaspidi tulud), peab isikule pärast omaosaluse, tulumaksu, töötuskindlustusmakse, kogumispensioni makse ja elatise tasumist jääma isiklikuks kasutamiseks vähemalt 15 protsenti tema tuludest, mis tal oleks jäänud kasutamiseks pärast tulumaksu, töötuskindlustusmakse, kogumispensioni makse ja elatise tasumist.
+(2) Kui isiku omaosalus kaetakse isiku riiklikust pensionist riikliku pensionikindlustuse seaduse tähenduses, kogumispensionist kogumispensionide seaduse tähenduses, töövõimetoetusest töövõimetoetuse seaduse tähenduses, sotsiaalmaksuga maksustatavast tulust sotsiaalmaksuseaduse tähenduses (edaspidi tulud), peab isikule pärast omaosaluse, tulumaksu, töötuskindlustusmakse ja kogumispensioni makse tasumist jääma isiklikuks kasutamiseks vähemalt 15 protsenti tema tuludest, mis tal oleks jäänud kasutamiseks pärast tulumaksu, töötuskindlustusmakse ja kogumispensioni makse tasumist.
 
 (3) Kui isiku omaosaluse puudujääv osa on väiksem kui 2 eurot kalendrikuus, võib talle jääda isiklikuks kasutamiseks puudujääva osa võrra väiksem osa tuludest.
 
