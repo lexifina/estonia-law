@@ -32,7 +32,7 @@
 
 - 4) investeerimisfondide seaduse tähenduses fondivalitsejana tegutsemine;
 
-- 5) väärtpaberituru seaduse tähenduses investeerimisühinguna, investeerimisagendina ja reguleeritud turu korraldajana tegutsemine;
+- 5) väärtpaberituru seaduse tähenduses investeerimisühinguna, aruandlusteenuse osutajana, investeerimisagendina ja reguleeritud turu korraldajana tegutsemine;
 
 - 6) väärtpaberite registri pidamise seaduse tähenduses kontohaldurina tegutsemine;
 

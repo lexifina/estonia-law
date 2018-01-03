@@ -18,6 +18,6 @@
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud väärtpabereid ei pea registris registreerima, kui:
 
-- 1) tegemist on väärtpaberitega, mis registreeritakse muu keskdepositooriumi kui registripidaja peetavas registris ja kui sellised väärtpaberid on kauplemisele võetud kauplemiskohas Euroopa Parlamendi ja nõukogu direktiivi 2014/65/EL finantsinstrumentide turgude kohta ning millega muudetakse direktiive 2002/92/EÜ ja 2011/61/EL (ELT L 173, 12.06.2014, lk 349–496) artikli 4 lõike 1 punkti 24 tähenduses (edaspidi kauplemiskoht);
+- 1) tegemist on väärtpaberitega, mis registreeritakse muu keskdepositooriumi kui registripidaja peetavas registris ja kui sellised väärtpaberid on kauplemisele võetud kauplemiskohas väärtpaberituru seaduse § 3 tähenduses (edaspidi kauplemiskoht);
 
 - 2) tegemist on käesoleva lõike punktis 1 nimetamata väärtpaberitega, mis registreeritakse muu keskdepositooriumi kui registripidaja peetavas registris, kui nimetatud keskdepositoorium on saanud Eestis tegevusloa või õiguse Eestis teenuseid osutada vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 909/2014 artiklile 23.

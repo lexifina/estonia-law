@@ -1,23 +1,37 @@
-# § 79. Investeerimisühingu juhid
+# § 79. Investeerimisühingu juhtide valimisele, pädevusele ja tegevusele esitatavad nõuded
 
-(1) Investeerimisühingu juhiks võib valida või määrata üksnes isikuid, kellel on investeerimisühingu juhtimiseks vajalik haridus, kogemused, kutsealane sobivus ning laitmatu maine.
+(1) Investeerimisühingu juhatuse või nõukogu liikmeks (edaspidi käesolevas peatükis juht) võib valida või määrata isiku, kellel on investeerimisühingu juhtimiseks vajalikud teadmised, haridus, oskused, kogemused, kutsealane sobivus, laitmatu ärialane maine ja piisavalt aega oma tööülesannete täitmiseks ning kes sobitub oma teadmiste, kogemuste ja oskuste poolest juhtide koosseisu.
 
-(2) Investeerimisühingu juhatuses on vähemalt kaks liiget.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud ärialane maine ei ole laitmatu muu hulgas, kui:
 
-(3) Investeerimisühingu juhatuse liikmel peab olema kõrgharidus või sellega võrdsustatud haridus ja investeerimisühingu juhtimiseks vajalik töökogemus.
+- 1) isiku tegevus või tegevusetus on kaasa toonud investeerimisühingu või muu finantsjärelevalve alla kuuluva isiku pankroti või tegevusloa kehtetuks tunnistamise finantsjärelevalve asutuse algatusel;
 
-(4) Investeerimisühingu juhiks ei või olla isik:
+- 2) isikut on karistatud esimese astme kuriteo eest ja tema vastavad karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud;
 
-- 1) kelle tegevus või tegevusetus on kaasa toonud äriühingu pankroti või sundlikvideerimise või äriühingule antud tegevusloa kehtetuks tunnistamise;
+- 3) kohus on isiku suhtes kohaldanud tegutsemiskeeldu või ettevõtluskeeldu vastavalt karistusseadustiku §-le 49 või 49¹, samuti kui isiku suhtes on kohaldatud seaduses või kohtulahendis ettenähtud ärikeeldu või teataval erialal või ametikohal töötamise keeldu või teda on karistatud sellise keelu rikkumise eest ja tema vastavad karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud;
 
-- 2) kelle tegevus on näidanud, et ta ei ole suuteline korraldama äriühingu juhtimist selliselt, et äriühingu aktsionäride, osanike, liikmete, võlausaldajate ja klientide huvid oleksid piisavalt kaitstud;
+- 4) isik ei ole suuteline korraldama investeerimisühingu tegevust selliselt, et klientide huvid oleksid piisavalt kaitstud;
 
-- 3) pankrotivõlgnik ega isik, kelle suhtes on kohaldatud ärikeeldu või kellelt on seaduse alusel ära võetud õigus olla ettevõtja;
+- 5) isik on esitanud inspektsioonile valeteavet või jätnud olulise teabe esitamata;
 
-- 4) keda on karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest ning karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud.
+- 6) isikut on karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest või terrorikuriteo või selle toimepanemisele suunatud tegevuse rahastamise või toetamise eest ning tema vastavad karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud või tema suhtes on kohaldatud rahvusvahelist sanktsiooni.
 
-(5) Investeerimisühingu juhid ning töötajad on kohustatud tegutsema nendelt oodatava ettenägelikkuse ja pädevusega ning vastavalt nende ametikohale esitatavatele nõuetele, lähtudes investeerimisühingu ning selle klientide huvidest.
+(3) Juhtide valimise või määramise tulemusena peab juhtide koosseis olema investeerimisühingu juhtimiseks vähemalt käesoleva paragrahvi esimeses lõikes nimetatud tingimusi arvestades piisavalt mitmekesine ja vastama investeerimisühingu kehtestatud juhtide koosseisu mitmekesisuse põhimõttele. Juhtidel peavad olema kollektiivselt piisavad teadmised, oskused ja kogemused, et mõista investeerimisühingu tegevust, sealhulgas peamisi riske.
 
-(6) Investeerimisühingu juhid peavad tagama, et investeerimisühingu organisatsiooniline struktuur on läbipaistev ja selgelt määratud vastutusaladega ning kehtestatud on riskide tuvastamise, mõõtmise, juhtimise, pideva jälgimise ja raporteerimise protseduurid, mis on investeerimisühingu tegevuse laadi, ulatust ja keerukuse astet arvestades piisavad ja proportsionaalsed.
+(4) Investeerimisühingu juhatuses on vähemalt kaks liiget.
 
-(7) Investeerimisühingu juhid on kohustatud enda kursis hoidmiseks või kurssi viimiseks regulaarselt läbi vaatama käesoleva seaduse ning selle alusel antud õigusaktide täitmiseks kehtestatud eeskirjad ja muud protseduurireeglid, hindama seejuures nende tulemuslikkust ning võtma tarvitusele asjakohased meetmed puuduste kõrvaldamiseks.
+(5) Investeerimisühingu juhid määravad kindlaks investeerimisühingu efektiivse ja usaldusväärse juhtimise meetmed ning vastutavad nende rakendamise ja regulaarse ülevaatamise eest, arvestades väärtpaberituru korrapärase toimimisega ning lähtudes klientide huvidest. Meetmete rakendamisel määratakse investeerimisühingus kindlaks selged vastutusalad ja huvide konflikti ennetamine.
+
+(6) Käesoleva paragrahvi lõikes 5 nimetatud meetmete kindlaksmääramisel peavad investeerimisühingu juhid muu hulgas:
+
+- 1) määrama organisatsiooni ülesehituse investeerimisteenuste osutamiseks, sealhulgas töötajate teadmistele ja oskustele esitatavad nõuded, samuti ressursid ja protseduurid teenuste osutamiseks, võttes arvesse investeerimisühingu tegevuse laadi, ulatust ja keerukuse astet;
+
+- 2) kinnitama teenuste osutamise ja toodete pakkumise üldise poliitika, arvestades klientide vajadusi ja huve ning lähtudes investeerimisühingu riskitaluvusest, samuti asjakohaste stressitestide läbiviimise korralduse;
+
+- 3) kinnitama investeerimisteenuste osutamisega seotud isikute tasustamise poliitika, et tagada vastutustundlik ärijuhtimine ja klientide võrdne kohtlemine, sealhulgas huvide konflikti vältimine suhetes klientidega.
+
+(7) Investeerimisühingu juhid vaatavad regulaarselt üle investeerimisühingu strateegiliste eesmärkide ning juhtimiskorralduse asjakohasuse seoses investeerimisteenuste ja kõrvalteenuste osutamisega ning klientidele teenuste osutamise poliitika ja võtavad vajalikud meetmed tuvastatud puuduste kõrvaldamiseks.
+
+(8) Investeerimisühingu juhil peab olema piisav juurdepääs andmetele ja dokumentidele, mis on vajalikud investeerimisühinguga seotud juhtimisotsuste ülevaatamiseks ja jälgimiseks.
+
+(9) Investeerimisühingu juhid peavad omama ja pühendama piisavalt aega oma ülesannete täitmiseks investeerimisühingu juhtimisel. Investeerimisühing peab eraldama piisavalt ressurssi ametisse nimetatud juhtide juhendamiseks ja nende kutsealaste teadmiste täiendamiseks vastavalt ametikohale esitatavatele nõuetele.

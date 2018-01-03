@@ -1,17 +1,15 @@
-# § 59. Tütarettevõtja ja filiaal välisriigis
+# § 59. Filiaal kolmandas riigis
 
-(1) Kui Eestis registreeritud investeerimisühing soovib asutada investeerimisteenuseid osutavat tütarettevõtjat või filiaali kolmandas riigis või omandada osalust mõnes kolmanda riigi investeerimisühingus ja selle tulemusel muutub viimane tema tütarettevõtjaks, tuleb tal selleks taotleda inspektsioonilt vastav luba (edaspidi käesolevas jaos luba).
+(1) Kolmandas riigis filiaali asutamiseks taotleb investeerimisühing inspektsioonilt loa (edaspidi käesolevas jaos luba).
 
-(2) Loa taotlemiseks tuleb esitada inspektsioonile kirjalik avaldus ja järgmised andmed:
+(2) Investeerimisühing esitab loa taotluses järgmised andmed:
 
-- 1) riigi nimetus, kus tütarettevõtjat või filiaali soovitakse asutada või kus registreeritud investeerimisühingus soovitakse osalust omandada;
+- 1) riik, kus filiaali soovitakse asutada;
 
-- 2) tütarettevõtja ärinimi ja aadress või filiaali nimetus ja aadress;
+- 2) filiaali nimetus ja aadress;
 
-- 3) kolmanda riigi investeerimisühingu, milles soovitakse omandada osalust, kahe viimase majandusaasta aruanded koos esitaja poolt allkirjastatud eestikeelse tõlkega;
+- 3) filiaali tegevuskava, mis sisaldab vähemalt kavandatavate tegevuste, taotleja organisatsioonilise ülesehituse ja edasiantavate funktsioonide kirjeldust;
 
-- 4) tütarettevõtja või filiaali käesoleva seaduse § 54 lõike 1 punktis 11 nimetatud äriplaan, millele lisatakse suhete kirjeldus asutava investeerimisühinguga;
+- 4) teave filiaali juhtimise eest vastutavate isikute (edaspidi filiaali juhid) kohta vastavalt käesoleva seaduse § 54 lõike 1 punktis 5 sätestatule.
 
-- 5) käesoleva seaduse § 54 lõike 1 punktis 5 nimetatud andmed tütarettevõtja juhtimisorganite liikmete või filiaali juhataja kohta;
-
-- 6) käesoleva seaduse § 73 lõikes 2 nimetatud andmed tütarettevõtjas olulist osalust omavate isikute kohta.
+(3) Investeerimisteenuse osutamisele kolmandas riigis asutatud investeerimisagendi vahendusel kohaldatakse käesolevas seaduses filiaali asutamise ja tegevuse kohta sätestatut.

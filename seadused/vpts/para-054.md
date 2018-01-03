@@ -1,6 +1,6 @@
 # § 54. Taotlemisel esitatavad andmed
 
-(1) Tegevusloa taotlemiseks tuleb taotlejal esitada järgmised andmed ja dokumendid:
+(1) Tegevusloa taotlemiseks tuleb taotlejal esitada Euroopa Parlamendi ja nõukogu direktiivi 2014/65/EL finantsinstrumentide turgude kohta ning millega muudetakse direktiive 2002/92/EÜ ja 2011/61/EL (ELT L 173, 12.06.2014, lk 349–496) artikli 7 lõike 4 alusel antud komisjoni delegeeritud määruses nimetatud andmed ja dokumendid ning järgmised andmed ja dokumendid:
 
 - 1) äriühingu asutamisel – asutamislepingu või -otsuse notariaalselt kinnitatud ärakiri;
 
@@ -28,7 +28,7 @@
 
 - 13) rahapesu ja terrorismi rahastamise tõkestamise seaduse § 14 lõikes 1 sätestatud protseduurireeglid ning nende täitmise kontrollimise sisekontrollieeskirja;
 
-- 14) dokument, millega taotleja võtab kohustuse tasuda Tagatisfondi seaduses ettenähtud ühekordne osamakse;
+- 14) dokument, millega taotleja võtab kohustuse tasuda Tagatisfondi seaduses ettenähtud investorikaitse osafondi ühekordne osamakse;
 
 - 15) tõend inspektsioonile menetlustasu maksmise kohta.
 

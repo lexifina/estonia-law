@@ -14,7 +14,7 @@
 
 - 3) väärtpaberi või rahaturuinstrumendi emitendiks on investeerimisfond, mida valitseb fondivalitseja tegevusluba omav äriühing;
 
-- 4) väärtpaberit või rahaturuinstrumenti pakutakse lepinguriigis või OECD liikmesriigis avalikult väärtpaberituru seaduse või vastava välisriigi õigusakti tähenduses või see on võetud kauplemisele eelnimetatud riigi reguleeritud väärtpaberiturul või mitmepoolses kauplemissüsteemis;
+- 4) väärtpaberit või rahaturuinstrumenti pakutakse lepinguriigis või OECD liikmesriigis avalikult väärtpaberituru seaduse või vastava välisriigi õigusakti tähenduses või see on võetud kauplemisele eelnimetatud riigis korraldatavas kauplemiskohas väärtpaberituru seaduse § 3 tähenduses;
 
 - 5) tegemist on käesoleva seaduse § 126 lõike 6 punktis 1 nimetatud väärtpaberiga.
 

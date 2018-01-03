@@ -22,6 +22,8 @@
 
 - 6) kehtivat tegevusluba omavate Eestis registreeritud väärtpaberiarveldussüsteemi korraldajate kohta;
 
+- 6¹) kehtivat tegevusluba omavate Eestis registreeritud aruandlusteenuse osutajate kohta;
+
 - 7) käesoleva lõike punktides 3, 5 ja 6 nimetatud juriidiliste isikute nõukogu ja juhatuse liikmete kohta;
 
 - 8) Eestis registreeritud investeerimisühingute välisriigis asutatud filiaalide kohta;

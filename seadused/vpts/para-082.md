@@ -8,7 +8,7 @@
 
 - 1) investeerimisühingu sisese teabe ja dokumentide liikumise kord, sealhulgas teabe esitamise ja edastamise nõuded;
 
-- 2) investeerimis- ja investeerimiskõrvalteenuste osutamise kord, sealhulgas kava investeerimisteenuste osutamisega seotud äritegevuse katkemise ohu määramiseks, selle riski maandamiseks või vältimiseks;
+- 2) investeerimisteenuste ja kõrvalteenuste osutamise kord, sealhulgas kava investeerimisteenuste osutamisega seotud äritegevuse katkemise ohu määramiseks, selle riski maandamiseks või vältimiseks;
 
 - 3) töötajate valikukriteeriumid, töö- või ametiülesanded, alluvussuhted, aruandlusahelad, aruannete esitamise protseduur ja õiguste delegeerimine, sätestades funktsioonide lahususe investeerimisühingu nimel kohustuste võtmisel, teenuste kajastamisel raamatupidamises ja aruannetes ning riskide hindamisel;
 

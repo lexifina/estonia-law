@@ -6,22 +6,20 @@
 
 (3) Investeerimisühing on kliendi nõudmisel kohustatud kliendile tõendama, et investeerimisühing on kliendi korralduse täitnud kooskõlas investeerimisühingus kehtivate kliendi korralduste parima täitmise reeglitega.
 
-(4) Investeerimisühing on kliendi korraldusi täites kohustatud käesoleva paragrahvi lõikes 2 nimetatud tegurite tähtsuse määramisel võtma arvesse järgmisi andmeid:
+(4) [Kehtetu]
 
-- 1) klienti iseloomustavad andmed, sealhulgas tema liigitus kas tavakliendiks või asjatundlikuks kliendiks;
+(5) [Kehtetu]
 
-- 2) kliendi korraldust iseloomustavad andmed;
-
-- 3) neid väärtpabereid iseloomustavad andmed, mille suhtes korraldus on esitatud;
-
-- 4) neid täitmiskohti, kuhu korralduse võib suunata, iseloomustavad andmed.
-
-(5) Täitmiskoha all mõistetakse käesoleva seaduse tähenduses reguleeritud turgu, mitmepoolset kauplemissüsteemi, kliendi korralduste süsteemset täitjat, turutegijat või muud likviidsuse tagajat või kolmanda riigi vastavat isikut, kes täidab eelnimetatud isikutega samaväärseid ülesandeid või funktsioone.
-
-(6) Investeerimisühing täidab käesoleva paragrahvi lõikes 2 sätestatud kohustust, võttes tarvitusele kõik mõistlikud meetmed, et saavutada kliendi jaoks parim võimalik tulemus kliendi korraldust või selle konkreetset osa täites, järgides seejuures kliendi poolt selle suhtes antud konkreetseid juhendeid.
+(6) [Kehtetu]
 
 (7) Kui investeerimisühing täidab tavakliendi nimel korraldust, määratakse parim võimalik tulemus kogumaksumuse alusel, mis koosneb väärtpaberi hinnast ja täitmisega seotud kuludest, mille hulka kuuluvad kõik kliendi poolt kantud korralduse täitmisega otseselt seotud kulud, sealhulgas täitmiskoha teenustasud, arveldustasud ja muud korralduse täitmisega seotud kolmandatele isikutele makstud tasud.
 
 (8) Kui korraldust saab täita mitmes võistlevas täitmiskohas, võrdleb ja hindab investeerimisühing kliendi jaoks saavutatavaid tulemusi kõigis nendes täitmiskohtades, mis on loetletud investeerimisühingu kliendi korralduste parima täitmise reeglites ja on kõlblikud vastava korralduse täitmiseks. Täitmiskohtade võrdlemisel ja hindamisel võtab investeerimisühing muu hulgas arvesse oma vahendustasud ja kulud, mis kaasnevad korralduse täitmisega igas täitmiskohas.
 
-(9) Investeerimisühingul ei ole lubatud rühmitada või struktureerida oma vahendustasusid ega nõuda nende tasumist sellisel viisil, mis põhjustaks ebavõrdse olukorra kauplemiskohtade vahel.
+(9) [Kehtetu]
+
+(10) Pärast kliendi nimel korralduse täitmist teatab investeerimisühing kliendile korralduse täitmise koha.
+
+(11) Kauplemiskoha korraldaja avalikustab vähemalt kord aastas tasuta andmed Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 artiklites 23 ja 28 nimetatud väärtpaberitega seotud korralduste täitmise kvaliteedi kohta selles kauplemiskohas, eelkõige andmed eri väärtpaberitega seotud korralduste täitmise hinna, kulu, kiiruse ja tõenäosuse kohta. Igale korralduste täitjale kohaldatakse käesoleva lõike esimeses lauses sätestatut seoses esimeses lauses nimetamata väärtpaberitega.
+
+(12) Investeerimisühing avalikustab kord aastas kokkuvõtte viiest peamisest täitmiskohast, kus investeerimisühing eelmise aasta jooksul kliendi korraldusi täitis, kauplemismahu põhjal iga väärtpaberi liigi kohta ja nendes täitmiskohtades tehingute täitmise kvaliteedi kohta.

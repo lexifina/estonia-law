@@ -6,7 +6,7 @@
 
 - 2) õiguserikkumiste ärahoidmiseks või kui väärtpaberituru kutselise osalise poolt võetud riskid on oluliselt suurenenud või kui esineb muid tema tegevust, investorite või väärtpaberituru kui terviku huve või usaldusväärsust ohustavaid või ohustada võivaid asjaolusid;
 
-- 3) kui see on vajalik investorite kaitseks või turu läbipaistvuse tagamiseks.
+- 3) kui see on vajalik investorite kaitseks või turu läbipaistvuse tagamiseks, kaasa arvatud juhul, kui väärtpaber, investeerimishoius või muu finantstegevus või -tava ohustab finants-, väärtpaberi-, toorme- või kaubaturgude korrapärast toimimist või usaldusväärsust või finantssüsteemi stabiilsust vähemalt ühes lepinguriigis, samuti kui tuletisinstrumendil on kahjulik mõju hinna kujunemisele alusvara turul.
 
 (1¹) Inspektsioonil on õigus ettekirjutusega nõuda käesoleva seaduse § 94 lõikes 2 ning Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 sätestatud nõudeid ületavaid omavahendeid, kui investeerimisühingu kõik riskid ei ole piisavalt kaetud omavahenditega või riskijuhtimine ei ole korraldatud käesoleva seaduse ja selle alusel antud õigusaktide nõuete kohaselt.
 

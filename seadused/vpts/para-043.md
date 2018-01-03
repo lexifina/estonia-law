@@ -16,14 +16,16 @@
 
 - 7) väärtpaberi pakkumise või emiteerimise korraldamine;
 
-- 8) mitmepoolse kauplemissüsteemi korraldamine, kus ühetaolistel tingimustel viiakse kokku erinevate isikute väärtpaberite omandamis- ja võõrandamishuvid, mille kokkuviimise tulemuseks on lepingu sõlmimine (edaspidi mitmepoolse kauplemissüsteemi korraldamine).
+- 8) mitmepoolse kauplemissüsteemi korraldamine;
 
-(2) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud investeerimisteenuse sisu on teo tegemine lepingu sõlmimiseks või lepingu sõlmimine kliendi nimel või arvel eesmärgiga omandada või võõrandada väärtpabereid.
+- 9) organiseeritud kauplemissüsteemi korraldamine.
+
+(2) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud investeerimisteenuse sisu on mis tahes toiming lepingu sõlmimiseks või lepingu sõlmimine kliendi nimel või arvel eesmärgiga omandada või võõrandada väärtpabereid, kaasa arvatud selliseid väärtpabereid, mille emitendiks nende emiteerimise hetkel on investeerimisühing.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud investeerimisteenuse sisu on oma kapitali arvel tehingu tegemine väärtpaberiga.
 
-(4) Käesoleva paragrahvi lõike 1 punktis 4 nimetatud investeerimisteenuse sisu on väärtpaberitest moodustatud portfelli valitsemine kliendi antud volituse alusel ja iga kliendi puhul eraldi.
+(4) Käesoleva paragrahvi lõike 1 punktis 4 nimetatud investeerimisteenuse sisu on ühest või mitmest väärtpaberist moodustatud portfelli valitsemine kliendi antud volituse alusel, omal äranägemisel ja iga kliendi puhul eraldi.
 
-(5) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud investeerimisteenuse sisu on kliendile väärtpaberiga seotud tehingu kohta isikliku soovituse andmine.
+(5) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud investeerimisteenuse sisu on kliendile väärtpaberiga seotud tehingu kohta isikliku soovituse andmine komisjoni delegeeritud määruse (EL) nr 2017/565 artikli 9 tähenduses.
 
-(6) Käesoleva paragrahvi lõikes 5 nimetatud isiklik soovitus on isikule kui investorile või investori esindajale antud soovitus. Investori esindajale antud soovitust peetakse investorile antud soovituseks. Soovitus ei ole isiklik, kui see on mõeldud üksnes avalikustamiseks või infokanali abil avalikkusele teatavaks või kättesaadavaks tegemiseks.
+(6) [Kehtetu]

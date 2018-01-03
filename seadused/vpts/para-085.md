@@ -1,6 +1,6 @@
-# § 85. Investeerimisühingu üldised kohustused
+# § 85. Investeerimisühingu tegevuse üldpõhimõtted
 
-(1) Investeerimisühing on investeerimisteenuse ja investeerimiskõrvalteenuse osutamisel kohustatud:
+(1) Investeerimisühing on investeerimisteenuse ja kõrvalteenuse osutamisel kohustatud:
 
 - 1) osutama teenuseid õiguspäraselt, piisava asjatundlikkuse, täpsuse ja hoolikusega, lähtudes eelkõige oma kliendi parimatest huvidest;
 
@@ -12,7 +12,11 @@
 
 - 5) teavitama klienti piisavalt investeerimisteenuse olemusest ja sellega seonduvatest riskidest;
 
-- 6) hindama kliendi sobivust ja asjakohasust tarbida soovitavat investeerimisteenust;
+- 6) hindama investeerimisteenuse ja väärtpaberi sobivust või asjakohasust kliendile;
+
+- 6¹) tagama, et tema poolt müügi eesmärgil välja töötatud väärtpaber vastab selle väärtpaberi kindlaks määratud sihtrühma kuuluvate lõppklientide vajadustele vastavalt klientide liigitusele, väärtpaberi turustamisstrateegia vastab sihtrühmale ja väärtpaberit turustatakse üksnes sihtrühmale;
+
+- 6²) mõistma kliendile pakutavate või soovitatavate väärtpaberite omadusi, hindama väärtpaberi sihtrühma arvesse võttes selliste väärtpaberite vastavust kliendi vajadustele ja pakkuma või soovitama väärtpabereid üksnes siis, kui see on kooskõlas kliendi huvidega;
 
 - 7) täitma kliendi korralduse parimal viisil ja käitlema kliendi korraldust vastavalt käesolevas seaduses ning selle alusel kehtestatud õigusaktides sätestatule;
 
@@ -30,6 +34,6 @@
 
 - 14) [Kehtetu]
 
-(2) Kui investeerimisühing annab investeerimisnõustamise raames soovitusi investeerimisriskiga elukindlustuslepingu, investeerimishoiuse või vabatahtliku pensionifondi osakute kohta või kui ta tegutseb investeerimisriskiga elukindlustuslepingu, investeerimishoiuse või vabatahtliku pensionifondi osakute pakkumisel kindlustusvahendajana või krediidiasutuse, fondivalitseja või kontohalduri nimel, on ta kohustatud esitama vajaliku teabe ning hindama selle lepingu, hoiuse või nende osakute sobivust kliendile ja potentsiaalsele kliendile vastavalt kindlustustegevuse seaduses, krediidiasutuste seaduses või kogumispensionide seaduses sätestatule.
+(2) Kui investeerimisühing annab investeerimisnõustamise raames soovitusi vabatahtliku pensionifondi osakute kohta või kui ta tegutseb vabatahtliku pensionifondi osakute pakkumisel fondivalitseja või kontohalduri nimel, on ta kohustatud esitama vajaliku teabe ning hindama selliste osakute sobivust kliendile ja potentsiaalsele kliendile vastavalt kogumispensionide seaduses sätestatule.
 
 (3) Kui investeerimisühing on Euroopa Parlamendi ja nõukogu määruse (EL) nr 1286/2014, mis käsitleb kombineeritud jae- ja kindlustuspõhiste investeerimistoodete (PRIIPid) põhiteabedokumente (ELT L 352, 09.12.2014, lk 1–23), artikli 4 punktis 3 nimetatud kombineeritud jae- ja kindlustuspõhise investeerimistoote koostaja või müüja sama artikli punktide 4 ja 5 tähenduses või kui ta annab soovitusi sellise toote kohta, on ta kohustatud järgima nimetatud määruses sätestatud nõudeid.

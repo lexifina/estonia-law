@@ -1,6 +1,6 @@
 # § 46. Investeerimisühingu klient
 
-(1) Investeerimisühingu klient käesoleva seaduse III osa tähenduses on iga isik, kellele investeerimisühing osutab investeerimis- või investeerimiskõrvalteenust. Investeerimisühingu potentsiaalse kliendina käsitatakse isikut (edaspidi potentsiaalne klient), kellele soovitakse investeerimis- või investeerimiskõrvalteenust osutada või pakkuda, kuid kellega ei ole veel lepingulistesse suhetesse asutud.
+(1) Investeerimisühingu klient käesoleva seaduse 3. osa tähenduses on iga isik, kellele investeerimisühing osutab investeerimisteenust või kõrvalteenust. Investeerimisühingu potentsiaalne klient on isik, kellele soovitakse investeerimisteenust või kõrvalteenust osutada, kuid kellega ei ole veel lepingulisse suhtesse astutud (edaspidi potentsiaalne klient).
 
 (2) Investeerimisühingu asjatundlik klient on käesoleva seaduse § 6 lõike 2 punktides 1–5 nimetatud isik.
 
@@ -36,6 +36,6 @@
 
 (12) Asjatundlik klient on kohustatud investeerimisühingut teavitama muutustest, mis võivad mõjutada tema käsitamist asjatundliku kliendina. Kui investeerimisühingule saab teatavaks, et asjatundliku kliendina käsitatav klient ei vasta enam käesolevas paragrahvis sätestatud tingimustele, peab investeerimisühing kliendile kohaldama tavakliendi sätteid vastavalt muutunud asjaoludele.
 
-(13) Investeerimisühingul on õigus nii omal algatusel kui ka kliendi taotlusel kohelda tavakliendina või asjatundliku kliendina klienti, keda võiks käsitleda võrdse vastaspoolena vastavalt käesoleva seaduse §-s 46¹ sätestatule.
+(13) [Kehtetu]
 
 (14) Käesolevas paragrahvis sätestatud vorminõuete järgimata jätmine ei too kaasa lepingu tühisust.

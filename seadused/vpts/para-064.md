@@ -1,16 +1,20 @@
-# § 64. Erisused investeerimisühingu filiaali asutamisel lepinguriigis
+# § 64. Filiaal teises lepinguriigis ja investeerimisteenuse osutamine teise lepinguriigi investeerimisagendi vahendusel
 
-(1) Investeerimisühing, kes soovib osutada oma tegevusloas sätestatud investeerimis- ja investeerimiskõrvalteenust teises lepinguriigis ning selleks asutada filiaali nimetatud teise lepinguriigi territooriumil, teavitab oma kavatsusest inspektsiooni ning esitab inspektsioonile järgmised andmed ja dokumendid:
+(1) Investeerimisühing teavitab inspektsiooni kavatsusest asutada oma tegevusloas sätestatud investeerimisteenuse ja kõrvalteenuse osutamiseks teises lepinguriigis filiaal või kasutada selles lepinguriigis investeerimisagenti ning esitab inspektsioonile järgmised andmed ja dokumendid:
 
-- 1) lepinguriigi nimi, kus investeerimisühing soovib asutada filiaali;
+- 1) lepinguriik, kus investeerimisühing soovib filiaali asutada või investeerimisagenti kasutada;
 
-- 2) filiaali äriplaan, mis peab sisaldama andmeid kõigi lepinguriigis osutada kavandatavate investeerimis- ja investeerimiskõrvalteenuste kohta ning kirjeldama filiaali organisatsioonilist ülesehitust ja seda, kas filiaal kavatseb kasutada investeerimisagente, ning agendi olemasolu korral tema isikuandmed;
+- 2) tegevuskava, mis peab sisaldama andmeid kõigi kavandatavate teenuste kohta;
 
-- 3) filiaali aadress;
+- 3) filiaali asutamise korral andmed filiaali organisatsioonilise ülesehituse kohta ja selle kohta, kas filiaal kavatseb kasutada investeerimisagenti, ning agendi kasutamise korral agendi nimi, elu- või asukoht, isikukood või selle puudumise korral sünniaeg või registrikood;
 
-- 4) filiaali juhtide nimed.
+- 4) üksnes investeerimisagendi kasutamise korral investeerimisagendi kirjeldus, sealhulgas teave aruandlusahelate ja selle kohta, kuidas agent sobitub investeerimisühingu äristruktuuri;
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud dokumendid esitatakse eesti keeles koos vandetõlgi tehtud või notari kinnitatud tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest, kus investeerimisühing soovib filiaali asutada.
+- 5) filiaali või investeerimisagendi kontaktaadress lepinguriigis, kus on võimalik saada vajalikke dokumente;
+
+- 6) andmed filiaali juhtide või investeerimisagendi juhtimise eest vastutavate isikute kohta.
+
+(2) Käesoleva paragrahvi lõikes 1 nimetatud dokumendid esitatakse eesti keeles koos vandetõlgi tehtud tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest, kus investeerimisühing soovib filiaali asutada.
 
 (3) Inspektsioon teeb otsuse käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide lepinguriigi väärtpaberiturujärelevalve asutusele edastamise kohta või sellest keeldumise kohta käesoleva paragrahvi lõikes 5 sätestatud alustel kahe kuu jooksul kõigi nõutud andmete ja dokumentide saamisest arvates, kuid mitte hiljem kui kolme kuu jooksul vastava taotluse saamisest arvates. Otsuse andmete ja dokumentide edastamise või sellest keeldumise kohta teeb inspektsioon investeerimisühingule viivitamata teatavaks.
 
@@ -22,13 +26,13 @@
 
 (5) Inspektsioon teeb otsuse käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide edastamisest keeldumise kohta, kui:
 
-- 1) investeerimisühingu finantsseisund, organisatsiooniline ülesehitus või muud võimalused ei ole piisavad äriplaanis nimetatud teenuste osutamiseks lepinguriigis;
+- 1) investeerimisühingu finantsseisund, organisatsiooniline ülesehitus või muud võimalused ei ole piisavad tegevuskavas nimetatud teenuste osutamiseks lepinguriigis;
 
-- 2) filiaali asutamine või investeerimisühingu esitatud äriplaani rakendamine võib kahjustada tema klientide huve, investeerimisühingu finantsseisundit või tegevuse usaldusväärsust;
+- 2) filiaali asutamine või investeerimisühingu esitatud tegevuskava rakendamine võib kahjustada tema klientide huve, investeerimisühingu finantsseisundit või tegevuse usaldusväärsust;
 
 - 3) edastamiseks esitatud andmed või dokumendid on ebaõiged, eksitavad või puudulikud;
 
-- 4) investeerimisühing soovib osutada üksnes investeerimiskõrvalteenuseid.
+- 4) investeerimisühing soovib osutada üksnes kõrvalteenuseid.
 
 (6) Käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide edastamise korral esitab inspektsioon lepinguriigi väärtpaberiturujärelevalve asutusele andmed ka Eestis rakendatava investori kaitse skeemi kohta.
 
@@ -44,6 +48,6 @@
 
 - 2) lepinguriigi väärtpaberiturujärelevalve asutus on inspektsiooni teavitanud lepinguriigi õigusakti rikkumisest investeerimisühingu poolt.
 
-(11) Inspektsioon toimetab käesoleva paragrahvi lõikes 10 nimetatud ettekirjutuse investeerimisühingule viivitamata kätte. Investeerimisühing on kohustatud hiljemalt inspektsiooni määratud tähtpäevaks lõpetama oma teenuse osutamise selles lepinguriigis asutatud filiaali kaudu.
+(11) Investeerimisühing on kohustatud hiljemalt ettekirjutuses määratud tähtpäevaks lõpetama teenuse osutamise selles lepinguriigis asutatud filiaali kaudu.
 
-(12) Kui investeerimisühing soovib kasutada teises lepinguriigis asutatud investeerimisagenti, loetakse investeerimisagendi kasutamine võrdseks filiaali asutamisega ja kohaldatakse käesolevas seaduses filiaali asutamist ja tegevust reguleerivaid sätteid.
+(12) [Kehtetu]

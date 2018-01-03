@@ -8,6 +8,6 @@
 
 (4) Investeerimisühingu omavahendid peavad igal hetkel olema võrdsed käesoleva seaduse §-s 93 sätestatud algkapitali minimaalsuurusega või seda ületama.
 
-(5) Investeerimisühingu juhtimis- ja sisekontrollisüsteemid, raamatupidamise korraldus ning kõigi tehingute ja toimingute dokumenteerimise ja säilitamise süsteem peavad võimaldama Finantsinspektsioonil igal ajahetkel kontrollida õigusaktidest tulenevate nõuete täitmist ning tagama usaldatavusnormatiivide nõuetekohase arvutamise ja sellekohase aruandluse õigsuse.
+(5) Investeerimisühingu juhtimis- ja sisekontrollisüsteemid, raamatupidamise korraldus ning kõigi tehingute ja toimingute dokumenteerimise ja säilitamise süsteem peavad võimaldama inspektsioonil igal ajahetkel kontrollida õigusaktidest tulenevate nõuete täitmist ning tagama usaldatavusnormatiivide nõuetekohase arvutamise ja sellekohase aruandluse õigsuse.
 
 (6) Kui investeerimisühing kuulub finantskonglomeraati krediidiasutuste seaduse § 110¹ tähenduses, peab ta järgima krediidiasutuste seaduse 9¹. peatükis sätestatut.

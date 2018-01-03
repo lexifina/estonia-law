@@ -8,4 +8,4 @@
 
 (4) Valdkonna eest vastutav minister võib oma määrusega kehtestada välisriigi investeerimisühingu filiaalile aruannete sisu, koostamise metoodika ning esitamise korra.
 
-(5) Finantsinspektsioonil on õigus nõuda täiendavalt aruandeid ja andmeid, mis on vajalikud järelevalve teostamiseks käesolevas seaduses sätestatud ulatuses, samuti andmeid ja aruandeid investeerimisühingu osutatavate teenuste kohta, mis on vajalikud Finantsinspektsiooni ülesannete täitmiseks Euroopa Parlamendi ja nõukogu määruse 1095/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Väärtpaberiturujärelevalve) (ELT L 331, 15.12.2010, lk 84–119), alusel.
+(5) Inspektsioonil on õigus nõuda täiendavalt aruandeid ja andmeid, mis on vajalikud järelevalve teostamiseks käesolevas seaduses sätestatud ulatuses, samuti andmeid ja aruandeid investeerimisühingu osutatavate teenuste kohta, mis on vajalikud inspektsiooni ülesannete täitmiseks Euroopa Parlamendi ja nõukogu määruse 1095/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Väärtpaberiturujärelevalve) (ELT L 331, 15.12.2010, lk 84–119), alusel.

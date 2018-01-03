@@ -6,11 +6,11 @@
 
 - 2) taotleja ei esitanud tähtaegselt või on keeldunud esitamast inspektsioonile tegevusloa taotlemisel esitamisele kuuluvaid või muid inspektsiooni poolt nõutud andmeid, dokumente või teavet;
 
-- 3) taotleja ei suuda tulenevalt oma organisatsioonilisest ülesehitusest, õiguslikest ja tehnilistest lahenditest ning vara ja omakapitali ebapiisavusest täita käesoleva seaduse ja selle alusel kehtestatud õigusaktidega korraldajale, turule või mitmepoolsele kauplemissüsteemile kehtestatud nõudeid;
+- 3) taotleja ei suuda tulenevalt oma organisatsioonilisest ülesehitusest, õiguslikest ja tehnilistest lahenditest ning vara ja omakapitali ebapiisavusest täita käesoleva seaduse ja selle alusel kehtestatud õigusaktidega korraldajale, turule või korraldaja korraldatavale muule kauplemiskohale kehtestatud nõudeid;
 
-- 4) taotleja muud tegevusalad seavad ohtu turu või mitmepoolse kauplemissüsteemi korra- või õiguspärase toimimise või korraldajana tegutsemise;
+- 4) taotleja muud tegevusalad seavad ohtu turu või korraldaja korraldatava muu kauplemiskoha korra- või õiguspärase toimimise või korraldajana tegutsemise;
 
-- 5) inspektsiooni hinnangul ei ole taotleja nõukogu ja juhatuse liikmetel piisavalt turu või mitmepoolse kauplemissüsteemi korraldamiseks vajalikke teadmisi või nad ei ole võimelised korraldama turu või mitmepoolse kauplemissüsteemi korra- ja õiguspärast toimimist, samuti kui taotleja juhil ei ole oma kohustuste täitmiseks vajalikku haridust, teadmisi, kogemusi või laitmatut mainet;
+- 5) inspektsiooni hinnangul ei ole taotleja nõukogu ja juhatuse liikmetel piisavalt turu või korraldaja korraldatava muu kauplemiskoha korraldamiseks vajalikke teadmisi või nad ei ole võimelised korraldama turu või korraldaja korraldatava muu kauplemiskoha korra- ja õiguspärast toimimist, samuti kui taotleja juhil ei ole oma kohustuste täitmiseks vajalikku haridust, teadmisi, kogemusi või laitmatut mainet;
 
 - 6) juht on olnud pankrotivõlgnik või tema suhtes on pankrotimenetlus raugenud, juhi tegevus või tegevusetus on põhjustanud isiku pankroti, sundlõpetamise või tegevusloa kehtetuks tunnistamise või juhi tegevus või tegevusetus on näidanud tema suutmatust korraldada väärtpaberituru kutselise osalise või kutselise investori tegevust selliselt, et võlausaldajate huvid oleksid küllaldaselt kaitstud;
 

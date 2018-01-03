@@ -4,7 +4,7 @@
 
 (2) Otsuse nimekirja kandmise või sellest keeldumise kohta teeb taotluse saanud investeerimisühing 14 päeva jooksul taotluse saamisest arvates. Investeerimisühing kannab taotleja nimekirja viivitamata vastava otsuse tegemise järel.
 
-(3) Nimekirja ei kanta isikut, kes ei vasta käesolevas seaduses investeerimisagendile kehtestatud nõuetele.
+(3) Nimekirja ei kanta isikut, kes ei vasta käesoleva seaduse § 79¹ lõigetes 1, 2, 4 ja 5 ning §-s 119³ sätestatud nõuetele.
 
 (4) Füüsilisest isikust investeerimisagendi kohta kantakse nimekirja tema ees- ja perekonnanimi, isikukood ja kontaktandmed ning investeerimisühingu nimi, keda ta esindab.
 

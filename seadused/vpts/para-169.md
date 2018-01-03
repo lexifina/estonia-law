@@ -2,7 +2,7 @@
 
 (1) Inspektsioon kontrollib ülevõtmispakkumise vastavust õigusaktidele.
 
-(2) Inspektsioon koos vastava börsikorraldaja või korraldajaga teostab järelevalvet ülevõtmispakkumiste üle.
+(2) Inspektsioon koos vastava börsikorraldaja või turu korraldajaga teostab järelevalvet ülevõtmispakkumiste üle.
 
 (3) Inspektsioonil on õigus nõuda ülevõtjalt ja sihtemitendilt teavet seoses ülevõtmispakkumisega.
 

@@ -2,7 +2,7 @@
 
 (1) Korraldajal on õigus peatada või lõpetada väärtpaberitega tehingute tegemine turul:
 
-- 1) kui väärtpaberi emitent on rikkunud korraldaja suhtes õigusakti või reglemendi alusel tekkinud kohustust;
+- 1) kui emitent või kauplemise taotleja on rikkunud korraldaja suhtes õigusakti või reglemendi alusel tekkinud kohustust;
 
 - 2) kui kaubeldav väärtpaber ei vasta reglemendi nõuetele;
 
@@ -10,11 +10,15 @@
 
 - 4) turu korra- või õiguspärase toimimise ohustamise vältimiseks või muul reglemendis sätestatud alusel.
 
-(2) Korraldajal on õigus lõpetada väärtpaberitega tehingute tegemine turul nende väärtpaberite emitendi või väärtpaberite turule kauplemiseks võtmist taotlenud isiku avalduse alusel, kui emitent või see isik on korraldaja suhtes nõuetekohaselt täitnud kõik õigusaktide ja reglemendi alusel tekkinud kohustused.
+(1¹) Käesoleva paragrahvi lõikes 1 sätestatud juhul peatab või lõpetab korraldaja tehingute tegemise ka väärtpaberiga seotud või sellele viitavate, käesoleva seaduse § 2 lõikes 11 nimetatud tuletislepingutega, kui see on vajalik väärtpaberiga tehingute tegemise peatamise või lõpetamise eesmärgi saavutamiseks.
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud väärtpaberitega tehingute tegemise peatamine või lõpetamine ei tohi põhjustada investoritele olulist kahju või oluliselt kahjustada turu korrapärast toimimist.
+(1²) Kui kauplemine peatatakse või lõpetatakse seoses turukuritarvituse kahtluse, ülevõtmispakkumise või turukuritarvituse määruse artiklis 7 või 17 sätestatu rikkumisega, sealhulgas teise lepinguriigi järelevalveasutuse nõudel, nõuab inspektsioon väärtpaberi ja käesoleva paragrahvi lõikes 1¹ nimetatud tuletislepingutega tehingute tegemise peatamist või lõpetamist ka muus kauplemiskohas ning süsteemse täitja poolt, kelle üle inspektsioon teostab järelevalvet.
 
-(4) Korraldaja teavitab viivitamata inspektsiooni käesoleva paragrahvi lõigetes 1 ja 2 nimetatud peatamisest või lõpetamisest ja avaldab sellekohase teabe ka oma veebilehel.
+(2) [Kehtetu]
+
+(3) Käesoleva paragrahvi lõigetes 1, 1¹, 1² ja 6 nimetatud juhtudel väärtpaberiga tehingute tegemise peatamine või lõpetamine ei tohi põhjustada olulist kahju investori huvidele ega ohustada turu korrapärast toimimist.
+
+(4) Korraldaja teavitab viivitamata inspektsiooni käesoleva paragrahvi lõigetes 1, 1¹ ja 2 nimetatud peatamisest või lõpetamisest või selle tühistamisest ja avalikustab nende kohta teabe oma veebilehel.
 
 (5) Investorite huvide kaitseks, turu korra- või õiguspärase toimimise ohustamise vältimiseks või muu olulise õiguse kaitseks või ohu vältimiseks on inspektsioonil õigus teha korraldajale ettekirjutus või kiiret reageerimist nõudvatel juhtudel anda korraldajale korraldus:
 
@@ -24,6 +28,6 @@
 
 - 3) käesoleva paragrahvi lõikes 1 sätestatud peatamise või lõpetamise otsuse muutmiseks.
 
-(6) Inspektsioonil on õigus nõuda teise lepinguriigi väärtpaberiturujärelevalve asutuselt selles lepinguriigis tegutseval turul väärtpaberitega tehingute tegemise peatamist, kui see on vajalik Eesti investorite huvide kaitseks, turu korra- või õiguspärase toimimise ohustamise vältimiseks või muu olulise õiguse kaitseks või ohu vältimiseks ning kui ei esine käesoleva paragrahvi lõikes 5 sätestatud asjaolusid.
+(6) Inspektsioonil on õigus nõuda teise lepinguriigi väärtpaberiturujärelevalve asutuselt selles lepinguriigis tegutseval turul väärtpaberi ja käesoleva paragrahvi lõikes 1¹ nimetatud tuletislepingutega tehingute tegemise peatamist või lõpetamist, kui see on vajalik Eesti investorite huvide kaitseks, turu korra- või õiguspärase toimimise ohustamise vältimiseks või muu olulise õiguse kaitseks või ohu vältimiseks, sealhulgas juhul, kui inspektsioon saab lõikes 4 nimetatud teabe või kui kauplemine peatatakse või lõpetatakse seoses turukuritarvituse kahtluse, ülevõtmispakkumise või turukuritarvituse määruse artiklis 7 või 17 sätestatu rikkumisega ning kui ei esine lõikes 5 nimetatud asjaolusid.
 
-(7) Inspektsioon teavitab käesoleva paragrahvi lõigetes 1 ja 2 nimetatud korraldaja poolt kauplemise peatamisest või lõpetamisest, lõikes 5 nimetatud peatamise või lõpetamise ettekirjutusest või korraldusest ja lõikes 6 nimetatud inspektsiooni nõudest lepinguriikide väärtpaberiturujärelevalve asutusi ja Euroopa Väärtpaberiturujärelevalve Asutust ning avaldab vastava teabe oma veebilehel.
+(7) Kui inspektsioon teeb käesoleva paragrahvi lõigetes 1², 5 ja 6 nimetatud juhtudel väärtpaberi ja lõikes 1¹ nimetatud tuletislepingutega tehingute tegemise peatamise või lõpetamise ettekirjutuse või esitab korralduse või jätab selle esitamata või tühistab ettekirjutuse, teavitab ta selles lepinguriikide väärtpaberiturujärelevalve asutusi ja Euroopa Väärtpaberiturujärelevalve Asutust ning avalikustab vastava teabe oma veebilehel.

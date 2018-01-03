@@ -6,9 +6,11 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 1¹) keelata investeerimisühingu tegevisikul või muul rikkumise eest vastutaval füüsilisel isikul ajutiselt oma arvel väärtpaberitehingute tegemine;
 
+- 1²) keelata, piirata või ajutiselt peatada väärtpaberi või investeerimishoiuse turustamine või muu finantstegevus või -tava Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 artiklites 40–42 sätestatud korras ja tingimustel;
+
 - 2) keelata osaliselt või täielikult kasumist tehtavad väljamaksed;
 
-- 2¹) nõuda investeerimisühingu juhatuse liikmete või aktsiaemitendi juhtide tulemustasude vähendamist, nende maksmise peatamist või tehtud maksete tagastamist vastavalt käesoleva seaduse §-s 79¹ sätestatule või kui esineb käesoleva seaduse § 135² lõikes 7 sätestatud alus;
+- 2¹) nõuda investeerimisühingu juhatuse liikmete või aktsiaemitendi juhtide tulemustasude vähendamist, nende maksmise peatamist või tehtud maksete tagastamist vastavalt käesoleva seaduse § 79¹ lõikes 3 sätestatule või kui esineb käesoleva seaduse § 135² lõikes 7 sätestatud alus;
 
 - 3) nõuda emitendilt või muult isikult teabe viivitamatut avalikustamist, kui sellise teabe avalikustamise kohustus tuleneb õigusaktist, ja emitendi või muu isiku avalikustatud või levitatud vale- või eksitava teabe kohta parandusteate avalikustamist;
 
@@ -24,7 +26,7 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 7) teha ettepanek väärtpaberituru kutselise osalise aktsionäride üldkoosolekule nõukogu liikme tagasikutsumiseks;
 
-- 7¹) nõuda investeerimisühingult või reguleeritud turu korraldajalt kauplemise peatamist või lõpetamist;
+- 7¹) nõuda investeerimisühingult või reguleeritud turu korraldajalt kauplemiskohas väärtpaberiga kauplemise peatamist või lõpetamist;
 
 - 7²) nõuda igaühelt õigusaktiga sätestatud kohustuse või nõude rikkumise või muu ebaseadusliku tegevuse peatamist või lõpetamist ja kohustada rikkumise eest vastutavat isikut hoiduma selle kordamisest;
 
@@ -37,5 +39,7 @@ Inspektsioonil on õigus ettekirjutusega:
 - 7⁶) nõuda Tagatisfondi seaduses ettenähtud osamakse tasumist;
 
 - 7⁷) käesoleva seaduse §-s 185 sätestatud häälte arvust teavitamise kohustuse rikkumise korral keelata käesoleva seaduse § 184 lõikes 1 nimetatud emitendi aktsiakapitalis otsest või kaudset osalust omaval isikul hääleõiguse või muude kontrolli võimaldavate õiguste teostamine või piirata seda;
+
+- 7⁸) ajutiselt piirata investeerimisühingul osalise või kliendina kauplemiskohas osaleda;
 
 - 8) esitada muid nõudmisi väärtpaberituru kutselise osalise tegevust reguleerivate õigusaktide täitmiseks.

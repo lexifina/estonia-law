@@ -1,13 +1,13 @@
 # § 46¹. Tehing võrdse vastaspoolega
 
-(1) Käesoleva seaduse § 43 lõike 1 punktis 1, 2 või 3 nimetatud investeerimisteenuse osutamiseks tegevusluba omaval investeerimisühingul on õigus teha tehinguid võrdse vastaspoolega ja osutada talle investeerimiskõrvalteenuseid, mis on seotud nimetatud tehingutega, kohaldamata käesoleva seaduse § 85 lõike 1 punkte 5–7 ja 9 ning §-e 86–87⁵ ja 89¹, välja arvatud turukuritarvitust keelavad sätted.
+(1) Käesoleva seaduse § 43 lõike 1 punktis 1, 2 või 3 nimetatud investeerimisteenuse osutamiseks tegevusluba omavale investeerimisühingule ei kohaldata võrdse vastaspoolega tehingu tegemisel ja sellise tehinguga otseselt seotud kõrvalteenuse osutamisel § 79¹ lõigetes 2 ja 4, § 85 lõike 1 punktides 1, 5–7 ja 9, §-des 85² ja 85⁴–85⁷, § 86 lõigetes 1, 2 ja 5 ning §-des 87¹–87⁵ sätestatut. Investeerimisühing võib käesoleva seaduse § 85 lõike 1 punktis 1 ja § 86 lõikes 2 sätestatud kohustuse täitmisel arvesse võtta võrdse vastaspoole ja tema äritegevuse olemust.
 
-(2) Võrdne vastaspool käesoleva seaduse tähenduses on käesoleva seaduse § 6 lõike 2 punktides 1, 2 ja 3 ning § 47 lõike 1 punktides 11 ja 12 nimetatud isik.
+(2) Võrdne vastaspool käesoleva seaduse tähenduses on käesoleva seaduse § 6 lõike 2 punktides 1, 2 ja 3 nimetatud isik.
 
-(3) Investeerimisühing võib asjatundliku kliendi nõusolekul teda käsitleda võrdse vastaspoolena. Sellisel juhul selgitab investeerimisühing enne investeerimisühingu poolt asjatundliku kliendi võrdse vastaspoolena käsitlemist talle põhjalikult sellise seisundi muutumise tagajärgi.
+(3) Investeerimisühing võib asjatundliku kliendi nõusolekul teda käsitada võrdse vastaspoolena. Sellisel juhul selgitab investeerimisühing enne asjatundliku kliendi võrdse vastaspoolena käsitamist kliendile põhjalikult sellise seisundi muutumise tagajärgi.
 
 (4) Võrdsel vastaspoolel on õigus investeerimisühingult nõuda enda muud liiki kliendina kohtlemist üldiselt või konkreetse tehingu suhtes. Sellisel juhul investeerimisühingu ja kliendi suhtes käesoleva paragrahvi lõiget 1 ei kohaldata.
 
-(5) Kui võrdne vastaspool taotleb käesoleva paragrahvi lõike 4 kohaselt enda kohtlemist muud liiki kliendina, kelle suhetele investeerimisühinguga kohaldatakse käesoleva seaduse § 85 lõike 1 punktides 5–7 ja 9 ning §-des 86–87⁶ ja 89¹ sätestatut, kuid kes ei taotle selgesõnaliselt enda kohtlemist tavakliendina, ja investeerimisühing nõustub selle taotlusega, kohtleb investeerimisühing seda võrdset vastaspoolt asjatundliku kliendina.
+(5) [Kehtetu]
 
-(6) Kui võrdne vastaspool taotleb enda kohtlemist tavakliendina, kohaldatakse tema suhtes käesoleva seaduse §-s 46 sätestatut.
+(6) [Kehtetu]

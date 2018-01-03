@@ -8,6 +8,6 @@
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatud teisel reguleeritud turul kauplemiseks võtmisel ei kohaldata väärtpaberite emitendi suhtes käesolevas paragrahvis ja käesoleva seaduse § 135 lõikes 1 sätestatud kohustusi anda teavet vahetult sellele teisele turule.
 
-(5) Korraldajal on õigus reglemendis sätestada täiendavad andmed või täpsustada andmeid, mida turul kaubeldava väärtpaberi emitent peab edastama korraldajale.
+(5) [Kehtetu]
 
-(6) Turul osalejad edastavad viivitamata korraldajale vajalikku teavet käesoleva seaduse §-des 144–144² ning nende alusel kehtestatud õigusaktides sätestatud kohustuste täitmiseks.
+(6) [Kehtetu]

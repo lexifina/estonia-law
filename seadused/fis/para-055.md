@@ -12,7 +12,7 @@
 
 - 1) keelata tehingute, toimingute või kasumist väljamaksete tegemine või piirata seda täielikult või osaliselt, sealhulgas kehtestada varale kasutamise või käsutamise keeld või piirang vara säilimise tagamiseks;
 
-- 2) peatada või lõpetada väärtpaberitega tehingute tegemine reguleeritud väärtpaberiturul või mitmepoolses kauplemissüsteemis;
+- 2) peatada või lõpetada väärtpaberitega tehingute tegemine kauplemiskohas;
 
 - 3) kehtestada erirežiim, moratoorium või erijärelevalve või otsustada pankrotiavalduse esitamine;
 

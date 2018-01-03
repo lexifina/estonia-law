@@ -2,11 +2,11 @@
 
 (1) Kauplemisprospekti ei pea avalikustama, kui väärtpaberite Eesti turul kauplemisele võtmisel on täidetud vähemalt üks alljärgnevatest tingimustest:
 
-- 1) kauplemisele võetavate mittekapitaliväärtpaberite emitendiks on lepinguriik, lepinguriigi keskpank või regionaalse või kohaliku omavalitsuse üksus, Euroopa Keskpank või rahvusvaheline organisatsioon, kuhu kuulub vähemalt üks lepinguriik;
+- 1) kauplemisele võetavate mitteomakapitaliväärtpaberite emitendiks on lepinguriik, lepinguriigi keskpank või regionaalse või kohaliku omavalitsuse üksus, Euroopa Keskpank või rahvusvaheline organisatsioon, kuhu kuulub vähemalt üks lepinguriik;
 
 - 2) kauplemisele võetakse väärtpaberid, mis on tingimusteta ja tühistamatult garanteeritud lepinguriigi või lepinguriigi regionaalse või kohaliku omavalitsuse üksuse poolt;
 
-- 3) kauplemisele võetakse krediidiasutuse poolt kestvalt või korduvalt emiteeritavad mittekapitaliväärtpaberid, mis ei ole allutatud, vahetatavad ega asendatavad, mis ei anna teist liiki väärtpaberite omandamis- või vahetamisõigust ning mis ei ole tuletisväärtpaberite alusvaraks, koguväärtusega vähem kui 75 000 000 eurot kõikide lepinguriikide kohta kokku väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul;
+- 3) kauplemisele võetakse krediidiasutuse poolt kestvalt või korduvalt emiteeritavad mitteomakapitaliväärtpaberid, mis ei ole allutatud, vahetatavad ega asendatavad, mis ei anna teist liiki väärtpaberite omandamis- või vahetamisõigust ning mis ei ole tuletisväärtpaberite alusvaraks, koguväärtusega vähem kui 75 000 000 eurot kõikide lepinguriikide kohta kokku väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul;
 
 - 3¹) [Kehtetu]
 

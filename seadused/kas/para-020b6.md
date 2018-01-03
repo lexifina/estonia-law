@@ -7,3 +7,5 @@
 (3) Käesoleva paragrahvi lõikes 1 nimetatud isikule, kes ei vasta käesoleva paragrahvi lõikes 2 sätestatud nõuetele, kohaldatakse käesoleva seaduse paragrahvides 21–21³, 22 ja § 97² lõigetes 1–3 sätestatut. See isik võib Eestis teenuseid osutada üksnes filiaali kaudu.
 
 (4) Piiriülene teenus käesoleva paragrahvi tähenduses on teenus, mida Eestis osutab isik, kes ise või kelle filiaal ei ole registreeritud Eestis. Piiriülese teenuse kohta sätestatut kohaldatakse ka juhul, kui piiriülest teenust pakutakse kolmanda isiku kaudu.
+
+(5) Kui teise lepinguriigi krediidiasutus soovib osutada investeerimisteenuseid ja kõrvalteenuseid investeerimisagendi vahendusel, kohaldatakse tema suhtes väärtpaberituru seaduse 8. peatüki 3. jaos investeerimisühingu kohta sätestatut.
