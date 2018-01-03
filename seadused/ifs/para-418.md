@@ -16,7 +16,7 @@
 
 - 1) esineb mõni käesoleva paragrahvi lõikes 1 nimetatud alus;
 
-- 2) fondivalitseja on olulisel määral rikkunud asjaomase kolmanda riigi õigusaktide nõudeid ja see võib kahjustada fondivalitseja valitsetava fondi osakuomanike, aktsionäride või investeerimisteenuse või investeerimiskõrvalteenuse klientide huve;
+- 2) fondivalitseja on olulisel määral rikkunud asjaomase kolmanda riigi õigusaktide nõudeid ja see võib kahjustada fondivalitseja valitsetava fondi osakuomanike, aktsionäride või investeerimisteenuse või kõrvalteenuse klientide huve;
 
 - 3) fondivalitseja või selle filiaal ei vasta loa saamise tingimustele;
 

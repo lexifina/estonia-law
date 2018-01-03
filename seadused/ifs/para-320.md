@@ -6,6 +6,6 @@
 
 - 1) fondivalitseja kohustused seoses valitsetava fondiga ei ole lõppenud;
 
-- 2) tegevusloa kehtetuks tunnistamine võib kahjustada fondivalitseja valitsetava fondi investorite või investeerimisteenuse või investeerimiskõrvalteenuse klientide õigustatud huve.
+- 2) tegevusloa kehtetuks tunnistamine võib kahjustada fondivalitseja valitsetava fondi investorite või investeerimisteenuse või kõrvalteenuse klientide õigustatud huve.
 
 (3) Otsus täiendava tegevusloa andmise või tegevusloa kehtetuks tunnistamise kohta jõustub otsuses märgitud ajal, kuid mitte enne otsuse fondivalitsejale teatavaks tegemist. Tegevusloa kehtetuks tunnistamise otsusest teavitamisele kohaldatakse käesoleva seaduse § 317 lõikes 4 sätestatut.

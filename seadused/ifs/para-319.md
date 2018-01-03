@@ -4,13 +4,13 @@
 
 (2) Täiendava tegevusloa taotlemiseks esitavad fondivalitseja juhatuse liikmed Finantsinspektsioonile kirjaliku avalduse ning käesoleva seaduse § 313 lõikes 1 nimetatud andmed ja dokumendid, milles on tehtud muudatused seoses täiendava tegevusloa taotlemisega, ning vajaduse korral § 330 lõikes 1 ja § 332 lõikes 1 nimetatud andmed ja dokumendid.
 
-(3) Sellise investeerimisteenuse või investeerimiskõrvalteenuse tegevusloa kehtetuks tunnistamiseks, mida fondivalitseja ei kavatse enam osutada, või fondide kohta, mida fondivalitseja ei kavatse valitseda, esitavad fondivalitseja juhatuse liikmed Finantsinspektsioonile kirjaliku avalduse, fondivalitseja äriplaani ja sise-eeskirjad.
+(3) Sellise investeerimisteenuse või kõrvalteenuse tegevusloa kehtetuks tunnistamiseks, mida fondivalitseja ei kavatse enam osutada, või fondide kohta, mida fondivalitseja ei kavatse valitseda, esitavad fondivalitseja juhatuse liikmed Finantsinspektsioonile kirjaliku avalduse, fondivalitseja äriplaani ja sise-eeskirjad.
 
 (4) Tegevusloa ulatuse muutmiseks viisil, et fondivalitsejal on õigus tegutseda vaid väikefondi valitsejana, esitavad fondivalitseja juhatuse liikmed Finantsinspektsioonile kirjaliku avalduse, fondivalitseja äriplaani, sise-eeskirjad ja käesoleva seaduse § 453 lõikes 2 nimetatud teabe valitsetavate fondide kohta.
 
 (5) Fondivalitseja võib taotleda tegevusloa kehtetuks tunnistamist, kui:
 
-- 1) fondivalitseja ei osuta investeerimisteenust või investeerimiskõrvalteenust, milleks tal on tegevusluba;
+- 1) fondivalitseja ei osuta investeerimisteenust või kõrvalteenust, milleks tal on tegevusluba;
 
 - 2) fondivalitseja ei valitse enam ühtegi fondi, milleks tal on tegevusluba, ega ühegi fondi vara või
 

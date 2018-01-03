@@ -1,6 +1,6 @@
 # § 307. Fondivalitseja osutatavad teenused
 
-(1) Eurofondi või alternatiivfondi valitseja võib taotleda tegevusluba fondi valitsemiseks koos õigusega osutada ühte või mitut järgmist investeerimisteenust või investeerimiskõrvalteenust:
+(1) Eurofondi või alternatiivfondi valitseja võib taotleda tegevusluba fondi valitsemiseks koos õigusega osutada ühte või mitut järgmist investeerimisteenust või kõrvalteenust:
 
 - 1) väärtpaberiportfelli valitsemine väärtpaberituru seaduse § 43 lõike 1 punkti 4 tähenduses;
 

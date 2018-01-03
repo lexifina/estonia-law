@@ -12,4 +12,4 @@
 
 (4) Kui fondivalitseja valitseb fondi välisriigis, tuleb fondi raamatupidamine korraldada vastavalt fondi päritoluriigi õigusaktidele ning teha välisriigi fondi aruanded kättesaadavaks ka fondi päritoluriigi finantsjärelevalve asutusele.
 
-(5) Lisaks fondi pakkumisele ja valitsemisele võib fondivalitseja osutada teises lepinguriigis investeerimisteenuseid või investeerimiskõrvalteenuseid vastavalt väärtpaberituru seaduses sätestatule.
+(5) Lisaks fondi pakkumisele ja valitsemisele võib fondivalitseja osutada teises lepinguriigis investeerimisteenuseid või kõrvalteenuseid vastavalt väärtpaberituru seaduses sätestatule.

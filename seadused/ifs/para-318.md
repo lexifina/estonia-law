@@ -6,7 +6,7 @@ Finantsinspektsioon võib tegevusloa täielikult või osaliselt kehtetuks tunnis
 
 - 2) tegevusloa taotlemisel on esitatud valeandmeid, millel oli tegevusloa andmise otsustamisel oluline tähendus, samuti muudel juhtudel, kui fondivalitseja poolt või eest on Finantsinspektsioonile esitatud valeandmeid;
 
-- 3) fondivalitseja, selle juhid, audiitorettevõtja või aktsionärid ei vasta käesolevas seaduses kehtestatud nõuetele või fondivalitseja juhi tegevus on näidanud, et ta ei ole suuteline korraldama fondivalitseja juhtimist selliselt, et fondi, fondi investorite, investeerimisteenuse või investeerimiskõrvalteenuse klientide või võlausaldajate huvid oleksid piisavalt kaitstud;
+- 3) fondivalitseja, selle juhid, audiitorettevõtja või aktsionärid ei vasta käesolevas seaduses kehtestatud nõuetele või fondivalitseja juhi tegevus on näidanud, et ta ei ole suuteline korraldama fondivalitseja juhtimist selliselt, et fondi, fondi investorite, investeerimisteenuse või kõrvalteenuse klientide või võlausaldajate huvid oleksid piisavalt kaitstud;
 
 - 4) fondivalitseja on rikkunud olulisel määral tema tegevust reguleerivates õigusaktides sätestatut, fondivalitsejat või tema juhti on karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest ja karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud või fondivalitseja tegevus või tegevusetus ei vasta heale äritavale;
 
@@ -14,11 +14,11 @@ Finantsinspektsioon võib tegevusloa täielikult või osaliselt kehtetuks tunnis
 
 - 6) fondivalitseja ja teise isiku vaheline märkimisväärne seos takistab fondivalitseja üle vajalikul tasemel järelevalve teostamist või faktid õigustavad põhjendatud kahtlust sellises märkimisväärses seoses, mis takistab fondivalitseja üle tõhusa järelevalve teostamist, või selle riigi, kus on asutatud isik, kellega taotlejal on märkimisväärne seos, õigusaktidest tulenevad nõuded või õigusaktide rakendamine takistavad fondivalitseja üle vajalikul tasemel järelevalve teostamist;
 
-- 7) fondivalitseja ei ole võimeline täitma endale võetud kohustusi või tema tegevus kahjustab muul põhjusel oluliselt fondi, fondi investorite, investeerimisteenuse või investeerimiskõrvalteenuse klientide huve või väärtpaberituru korrapärast toimimist;
+- 7) fondivalitseja ei ole võimeline täitma endale võetud kohustusi või tema tegevus kahjustab muul põhjusel oluliselt fondi, fondi investorite, investeerimisteenuse või kõrvalteenuse klientide huve või väärtpaberituru korrapärast toimimist;
 
 - 8) fondivalitseja ei täida õigusaktides sätestatud usaldatavusnõudeid;
 
-- 9) fondivalitseja, kes osutab investeerimisteenust või investeerimiskõrvalteenust, ei ole ette nähtud tähtajal või täies ulatuses tasunud Tagatisfondi seaduse kohaseid investorikaitse osafondi osamakseid;
+- 9) fondivalitseja, kes osutab investeerimisteenust või kõrvalteenust, ei ole ette nähtud tähtajal või täies ulatuses tasunud Tagatisfondi seaduse kohaseid investorikaitse osafondi osamakseid;
 
 - 10) fondivalitseja on rikkunud tema valitsetava fondi alusdokumenti, prospekti või valitsemislepingut ja sellise rikkumise tõttu võivad ohtu sattuda fondivalitseja valitsetava fondi või fondi investorite huvid;
 

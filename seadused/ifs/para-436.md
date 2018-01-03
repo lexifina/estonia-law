@@ -18,7 +18,7 @@
 
 - 4) investoritele fondi kohta antava informatsiooni kirjeldus;
 
-- 5) ülevaade fondi pakkumise korraldusest Eestis ja informatsioon selle kohta, kuidas välistatakse fondi pakkumine isikutele, kes ei ole käsitatavad kutseliste investoritena, sealhulgas juhul, kui fondi pakub kolmas isik investeerimisteenuste või investeerimiskõrvalteenuste osutamise raames.
+- 5) ülevaade fondi pakkumise korraldusest Eestis ja informatsioon selle kohta, kuidas välistatakse fondi pakkumine isikutele, kes ei ole käsitatavad kutseliste investoritena, sealhulgas juhul, kui fondi pakub kolmas isik investeerimisteenuste või kõrvalteenuste osutamise raames.
 
 (4) Lisaks käesoleva paragrahvi lõikes 3 nimetatud andmetele ja dokumentidele esitab fondivalitseja andmed ja dokumendid, mis kinnitavad järgmiste tingimuste täitmist:
 

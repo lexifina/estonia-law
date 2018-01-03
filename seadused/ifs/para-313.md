@@ -12,7 +12,7 @@
 
 - 5) taotleja algbilanss, ülevaade tuludest ja kuludest või tegutseva äriühingu puhul bilanss ja kasumiaruanne taotluse esitamisele eelneva kuu lõpu seisuga ning olemasolul viimase kolme majandusaasta aruanded;
 
-- 6) fondivalitseja sise-eeskirjad või nende projektid ja investeerimisteenuse või investeerimiskõrvalteenuse osutamiseks väärtpaberituru seaduses sätestatud tingimustele vastavad sise-eeskirjad või nende projektid;
+- 6) fondivalitseja sise-eeskirjad või nende projektid ja investeerimisteenuse või kõrvalteenuse osutamiseks väärtpaberituru seaduses sätestatud tingimustele vastavad sise-eeskirjad või nende projektid;
 
 - 7) taotleja juhtide ja olemasolul siseaudiitori andmed, mis sisaldavad neist igaühe ees- ja perekonnanime, isikukoodi või selle puudumisel sünniaega, kodakondsust, elukohta, hariduskäiku, varasemate töö- ja ametikohtade täielikku loetelu, juhatuse liikmete puhul nende vastutusvaldkonna kirjeldust, muud juhtide usaldusväärsust ning käesoleva seaduse nõuetele vastavust kinnitavaid dokumente;
 
@@ -24,7 +24,7 @@
 
 - 11) andmed äriühingu kohta, milles taotleja või selle juhi osalus on suurem kui 20 protsenti või mis on tema kontrollitav, kusjuures need andmed peavad sisaldama aktsia- või osakapitali suurust, tegevusalade loetelu ja nimetatud isiku osaluse suurust või kontrolli teostamise asjaolusid;
 
-- 12) kui taotleja taotleb tegevusluba koos õigusega osutada investeerimisteenust või investeerimiskõrvalteenust, siis investorikaitse osafondi ühekordse osamakse tasumise kohustuse võtmist tõendav dokument.
+- 12) kui taotleja taotleb tegevusluba koos õigusega osutada investeerimisteenust või kõrvalteenust, siis investorikaitse osafondi ühekordse osamakse tasumise kohustuse võtmist tõendav dokument.
 
 (2) Äriplaan esitatakse vähemalt kolme aasta kohta. Äriplaan peab sisaldama järgmiste asjaolude kirjeldust, prognoose ja analüüsi:
 
@@ -54,7 +54,7 @@
 
 - 13) käesoleva seaduse §-s 330 või 332 nimetatud teave, kui taotleja taotleb alternatiivfondi valitseja või pensionifondi valitseja tegevusluba.
 
-(3) Kui fondivalitseja taotleb õigust tegutseda mitme käesoleva seaduse § 306 lõikes 5 nimetatud fondi valitsejana või osutada täiendavalt ühte või mitut investeerimisteenust või investeerimiskõrvalteenust, märgitakse see selgelt taotluses. Sellisel juhul peab taotlus vastama iga sellise tegevuse kohta õigusaktides esitatud nõuetele.
+(3) Kui fondivalitseja taotleb õigust tegutseda mitme käesoleva seaduse § 306 lõikes 5 nimetatud fondi valitsejana või osutada täiendavalt ühte või mitut investeerimisteenust või kõrvalteenust, märgitakse see selgelt taotluses. Sellisel juhul peab taotlus vastama iga sellise tegevuse kohta õigusaktides esitatud nõuetele.
 
 (4) Käesoleva paragrahvi lõike 1 punktides 7 ja 10 nimetatud füüsiliste isikute andmete ja dokumentide õigsust kinnitavad need isikud oma allkirjaga.
 

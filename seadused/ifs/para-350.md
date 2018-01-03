@@ -18,4 +18,4 @@
 
 (5) Käesoleva paragrahvi lõikes 4 sätestatud kohustusi ei pea järgima, kui fondivalitseja suudab tõendada, et arvestades tema äritegevuse ja valitsetavate fondide iseloomu, ulatust ja keerukust, ei ole nimetatud kohustus proportsionaalne ning et fondivalitseja riskikontrolli ülesannete täitmiseks on kohaldatud kaitsemeetmeid huvide konflikti vältimiseks ja riskikontrolli teostamine on ka ilma vastavat kohustust täitmata tegelikkuses tulemuslik.
 
-(6) Riskikontrolli juht on kohustatud talle fondivalitseja kohta teatavaks saanud teabe, mis osutab fondivalitseja õigusrikkumisele või fondi, fondi investorite ja investeerimisteenuse või investeerimiskõrvalteenuse klientide huvide kahjustamisele, viivitamata edastama fondivalitseja juhtidele.
+(6) Riskikontrolli juht on kohustatud talle fondivalitseja kohta teatavaks saanud teabe, mis osutab fondivalitseja õigusrikkumisele või fondi, fondi investorite ja investeerimisteenuse või kõrvalteenuse klientide huvide kahjustamisele, viivitamata edastama fondivalitseja juhtidele.
