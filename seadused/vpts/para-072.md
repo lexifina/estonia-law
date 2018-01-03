@@ -1,6 +1,6 @@
 # § 72. Olulist osalust omandavatele ja omavatele isikutele esitatavad nõuded
 
-Investeerimisühingus võib olulise osaluse omandada, seda omada ja suurendada ning investeerimisühingu üle kontrolli saavutada, seda omada ja suurendada igaüks (edaspidi käesoleva seaduse §-des 72–78 isik):
+Investeerimisühingus võib olulise osaluse omandada, seda omada ja suurendada ning investeerimisühingu üle kontrolli saavutada, seda omada ja suurendada igaüks:
 
 - 1) kes on laitmatu ärialase mainega ning kelle tegevus seoses omandamisega vastab investeerimisühingu kindla ja usaldusväärse juhtimise põhimõtetele;
 

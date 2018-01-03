@@ -6,4 +6,6 @@
 
 (3) Krediidiasutusena ei käsitata Eesti Panka.
 
-(4) Investeerimis- ja investeerimiskõrvalteenust osutavale krediidiasutusele kohaldatakse väärtpaberituru seaduse § 69 lõikes 6, §-des 81¹–82¹, 82³–82⁶, 82⁸ ning 83–83², peatükkides 10., 13¹. ja 18¹. ja VI osas ning nende rakendamiseks kehtestatud õigusaktides sätestatut. Krediidiasutusele ei kohaldata väärtpaberituru seaduse § 88³ lõikes 1 sätestatut juhul, kui ta hoiustab ise kliendi raha, ning § 88¹ punktis 5 sätestatut.
+(4) Väärtpaberituru seaduse tähenduses investeerimisteenust või investeerimisteenuse kõrvalteenust osutavale krediidiasutusele kohaldatakse väärtpaberituru seaduse §-des 45, 46¹, 48 ja 49, § 54 lõike 1 punktis 14, §-des 65, 69 ja 70, § 79 lõigetes 5–8, § 79¹ lõigetes 2 ja 4, §-des 81¹, 82, 82³–83², 132, 134¹ ja 138¹, peatükkides 10, 13¹, 17 ja 18¹, 21. peatüki 6. jaos ja seaduse 6. osas ning nende täiendamiseks või rakendamiseks või nende alusel kehtestatud õigusaktides sätestatut. Krediidiasutusele ei kohaldata väärtpaberituru seaduse § 88³ lõikes 1 sätestatut juhul, kui ta hoiustab ise kliendi raha, ning § 88¹ punktis 5 sätestatut.
+
+(5) Krediidiasutusele, kes pakub või soovitab investeerimisriskiga hoiust käesoleva seaduse § 89¹ lõike 2 tähenduses, kohaldatakse väärtpaberituru seaduse § 47 lõikes 7 sätestatut.

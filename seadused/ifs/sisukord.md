@@ -326,6 +326,8 @@
 
 - 32. peatükk Üleminekusätted ja regulatsiooni ülevaatamine
 
+- 32¹. peatükk Täiendavad rakendussätted
+
 - 33. peatükk Seaduste muutmine ja kehtetuks tunnistamine
 
 - 34. peatükk Seaduse jõustumine

@@ -8,4 +8,4 @@
 
 (4) Inspektsioon teeb otsuse reglemendi muudatuste kooskõlastamise või sellest keeldumise kohta 30 päeva jooksul vastava avalduse esitamisest arvates, kuid mitte hiljem kui 20 päeva pärast kõigi käesoleva paragrahvi lõikes 3 nimetatud andmete esitamist.
 
-(5) Inspektsioon keeldub kooskõlastamisest, kui reglemendi muudatused on vastuolus õigusaktidega, on vastuolulised, eksitavad või mittetäielikud või kui nende rakendamine ei taga küllaldaselt investorite või reglemendi poolteks olevate isikute huvide kaitset.
+(5) Inspektsioon keeldub kooskõlastamisest, kui reglemendi muudatused on vastuolus õigusaktidega, ebamõistlikult kahjustavad, vastuolulised, eksitavad või mittetäielikud või kui nende rakendamine ei taga küllaldaselt investorite, emitentide või turul osalejate huvide kaitset.

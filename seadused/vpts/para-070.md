@@ -1,11 +1,17 @@
-# § 70. Piiriüleste investeerimisteenuste osutamine Eestis
+# § 70. Lepinguriigi investeerimisühingu poolt teenuse piiriülene osutamine Eestis
 
-(1) Piiriülene investeerimisteenus käesoleva paragrahvi ja käesoleva seaduse § 70¹ tähenduses on Eestis elavatele või asuvatele isikutele investeerimis- või investeerimiskõrvalteenuse osutamine isiku poolt, kes ise või kelle filiaal ei ole registreeritud Eestis.
+(1) Lepinguriigi investeerimisühing, kes soovib Eestis investeerimisteenust ja kõrvalteenust piiriüleselt osutada, sealhulgas oma päritoluriigis asuva investeerimisagendi vahendusel, teavitab sellest lepinguriigi väärtpaberiturujärelevalve asutuse kaudu inspektsiooni. Inspektsioonile esitatakse järgmised andmed ja dokumendid:
 
-(2) Lepinguriigis registreeritud investeerimisühing võib alustada piiriüleste investeerimisteenuste osutamist Eestis pärast seda, kui inspektsioon on saanud käesoleva seaduse § 65 lõikes 1 nimetatud andmeid sisaldava teabe vastava lepinguriigi väärtpaberiturujärelevalve asutuselt. Käesolevas lõikes nimetatud võõrkeelsed andmed ja dokumendid tuleb esitada koos vandetõlgi tehtud või notari kinnitatud eestikeelse tõlkega. Inspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada inglise keeles.
+- 1) tegevuskava, mis peab sisaldama andmeid kõigi kavandatavate teenuste kohta;
 
-(3) Mitmepoolse kauplemissüsteemi korraldamise piiriülest teenust võib Eestis hakata osutama pärast seda, kui inspektsioon on saanud vastava teate selle lepinguriigi väärtpaberiturujärelevalve asutuselt.
+- 2) teave selle kohta, kas investeerimisühing kavatseb kasutada investeerimisagenti, ning agendi kasutamise korral agendi nimi, elu- või asukoht, isikukood või selle puudumise korral sünniaeg või registrikood.
 
-(4) Inspektsioon võib esitada taotluse lepinguriigi väärtpaberiturujärelevalve asutusele Eestis piiriüleseid investeerimisteenuseid osutava vastava lepinguriigi investeerimisühingu investeerimisagentide isikuandmete saamiseks, samuti selle investeerimisühingu mitmepoolse kauplemissüsteemi liikmete ja osalejate andmete saamiseks.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud võõrkeelsed andmed ja dokumendid tuleb esitada koos vandetõlgi tehtud või notari kinnitatud eestikeelse tõlkega. Inspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada muus keeles.
 
-(5) Inspektsioonil on õigus avalikustada Eestis piiriüleseid investeerimisteenuseid osutava lepinguriigi investeerimisühingu investeerimisagentide isikuandmed.
+(3) Lepinguriigi investeerimisühing võib alustada investeerimisteenuse piiriülest osutamist Eestis pärast seda, kui inspektsioon on saanud käesoleva paragrahvi lõikes 1 nimetatud andmed vastava lepinguriigi väärtpaberiturujärelevalve asutuselt.
+
+(4) Mitmepoolse kauplemissüsteemi või organiseeritud kauplemissüsteemi korraldamise teenust võib Eestis hakata piiriüleselt osutama pärast seda, kui inspektsioon on saanud asjakohase teate selle lepinguriigi väärtpaberiturujärelevalve asutuselt ja olemasolu korral teabe meetmete kohta, millega soodustatakse juurdepääsu eelnimetatud kauplemissüsteemi liikmeks saamisel või selles osalemiseks.
+
+(5) Inspektsioon võib taotleda lepinguriigi väärtpaberiturujärelevalve asutuselt Eestis investeerimisteenuseid piiriüleselt osutava vastava lepinguriigi investeerimisühingu mitmepoolse kauplemissüsteemi või organiseeritud kauplemissüsteemi liikmete ja selles osalejate andmeid.
+
+(6) Inspektsioonil on õigus avalikustada Eestis investeerimisteenust piiriüleselt osutava lepinguriigi investeerimisühingu investeerimisagendi andmed, sealhulgas agendi nimi, asukoht, isikukood või selle puudumise korral sünniaeg või registrikood.

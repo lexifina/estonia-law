@@ -8,7 +8,11 @@
 
 - 3) välisriigi emitendi ja finantsasutuse raamatupidamise ja aruandluse õigsuse üle järelevalve teostajatega;
 
-- 4) välisriigi emitenti ja finantsasutust auditeeriva audiitori üle järelevalve teostajatega.
+- 4) välisriigi emitenti ja finantsasutust auditeeriva audiitori üle järelevalve teostajatega;
+
+- 5) kasvuhoonegaaside heitkoguse ühikutega kauplemise registri ja investeeringute kavasse arvatud lubatud heitkoguse ühikute kasutamise üle järelevalve teostajaga;
+
+- 6) põllumajanduskaupade tuletisinstrumentide turgude üle järelevalve teostajaga.
 
 (1¹) Inspektsioon esitab vastava taotluse või aruandlusvormi alusel Euroopa Väärtpaberiturujärelevalve Asutusele viivitamata teabe, mis on vajalik selle ülesannete täitmiseks Euroopa Parlamendi ja nõukogu määruse (EL) nr 1092/2010 finantssüsteemi makrotasandi usaldatavusjärelevalve kohta Euroopa Liidus ja Euroopa Süsteemsete Riskide Nõukogu asutamise kohta (ELT L 331, 15.12.2010, lk 1–11) artikli 15 kohaselt, Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Pangandusjärelevalve), muudetakse otsust nr 716/2009/EÜ ning tunnistatakse kehtetuks komisjoni otsus 2009/78/EÜ (ELT L 331, 15.12.2010, lk 12–47), artikli 35 kohaselt, Euroopa Parlamendi ja nõukogu määruse (EL) nr 1094/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Kindlustus- ja Tööandjapensionide Järelevalve), muudetakse otsust nr 716/2009/EÜ ning tunnistatakse kehtetuks komisjoni otsus 2009/79/EÜ (ELT L 331, 15.12.2010, lk 48–83), artikli 35 kohaselt ja Euroopa Parlamendi ja nõukogu määruse (EL) nr 1095/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Väärtpaberiturujärelevalve), muudetakse otsust nr 716/2009/EÜ ning tunnistatakse kehtetuks komisjoni otsus 2009/77/EÜ (ELT L 331, 15.12.2010, lk 84–119), artikli 35 kohaselt.
 
@@ -42,7 +46,7 @@
 
 (5) Inspektsioonil on õigus keelduda lepinguriigi finantsjärelevalve asutuse taotluse täitmisest üksnes järgmistel juhtudel:
 
-- 1) taotluse täitmine võib kahjustada Eesti suveräänsust, julgeolekut või avalikku korda;
+- 1) [Kehtetu]
 
 - 2) sama asjaolu tõttu või isiku suhtes on algatatud menetlus Eesti kohtus;
 

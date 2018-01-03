@@ -10,6 +10,6 @@
 
 - 4) järgima ausa ja õiglase kauplemise põhimõtteid ning turul kehtivaid häid tavasid.
 
-(2) Turul osalejad ei ole kohustatud turul omavaheliste pakkumuste ja tehingute tegemisel rakendama üksteise suhtes käesoleva seaduse § 85 lõike 1 punktides 1, 5–7 ja 9 ning §-des 86–87⁶ ja 89¹ sätestatut, välja arvatud juhul, kui pakkumusi ja tehinguid tehakse kliendi nimel või arvel.
+(2) Turul osalejad ei ole kohustatud turul omavaheliste pakkumuste ja tehingute tegemisel rakendama üksteise suhtes käesoleva seaduse § 79¹ lõigetes 2 ja 4, § 85 lõike 1 punktides 1, 5–7 ja 9 ning §-des 85², 85⁴–87⁶ ja 89¹ sätestatut, välja arvatud juhul, kui pakkumusi ja tehinguid tehakse kliendi nimel või arvel.
 
-(3) Korraldaja teavitab inspektsiooni vähemalt üks kord aastas või inspektsiooni nõudmisel turul osalejatest.
+(3) Korraldaja teavitab inspektsiooni vähemalt üks kord aastas ja inspektsiooni nõudmisel turul osalejatest.

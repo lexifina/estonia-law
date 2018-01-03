@@ -4,9 +4,9 @@
 
 (2) Investeerimisühingu poolt kliendile ja potentsiaalsele kliendile avaldatav teave peab olema arusaadav, õigeaegne, täpne ja täielik.
 
-(3) Teave pakutava investeerimisteenuse ja sellega seotud väärtpaberi olemuse ning riskide kohta tuleb esitada kujul, mis võimaldab kliendil ja potentsiaalsel kliendil teha igakülgselt kaalutud investeerimisotsuse, seejuures ei ole lubatud rõhutada investeerimisteenusest või väärtpaberist saadavat võimalikku kasu, kui samaaegselt ei viidata selgelt selle investeerimisteenusega või väärtpaberiga seotud riskidele. Teabe esitamisel tuleb võimaldada kliendile ja potentsiaalsele kliendile piisavalt aega sellega tutvumiseks.
+(3) Teave osutatava investeerimisteenuse ning sellega seotud väärtpaberi olemuse ja riskide kohta vastavalt käesoleva seaduse §-s 87 sätestatule ning investeerimisühingu poolt seoses investeerimisteenuse või kõrvalteenuse osutamisega antud või saadud rahalise või mitterahalise tasu või hüve kohta vastavalt §-des 85²–85⁶ sätestatule tuleb esitada kujul, mis võimaldab kliendil ja potentsiaalsel kliendil mõista investeerimisteenuse või pakutava väärtpaberi olemust ja sellega seotud riske ning teha igakülgselt kaalutud investeerimisotsuse. Seejuures ei ole lubatud rõhutada investeerimisteenusest või väärtpaberist saadavat võimalikku kasu, kui samal ajal ei viidata selgelt selle investeerimisteenusega või väärtpaberiga seotud riskidele.
 
-(4) Investeerimisühing esitab vastava teabe püsival andmekandjal.
+(4) [Kehtetu]
 
 (5) Investeerimisühing on kohustatud kliendi või potentsiaalse kliendi nõudmisel andma talle teavet:
 
@@ -18,4 +18,4 @@
 
 - 4) investeerimisühingu juhatuse liikmete ülesannete kohta investeerimisühingus;
 
-- 5) osutatavate investeerimis- ja investeerimiskõrvalteenuste kohta.
+- 5) osutatavate investeerimisteenuste ja kõrvalteenuste kohta.

@@ -12,7 +12,7 @@
 
 (4) Kindlustusmaakleri järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusmaakleri Eesti filiaali Inspektsioonile esitatud eelmise aasta vahendustasude kogusumma.
 
-(5) Väärtpaberite keskdepositooriumi ja pensioniregistri pidaja, väärtpaberiarveldussüsteemi korraldaja ja reguleeritud väärtpaberituru korraldaja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku eelmise aasta kasumiaruandes kajastatud äritulu.
+(5) Väärtpaberite keskdepositooriumi ja pensioniregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja ning aruandlusteenuse osutaja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku eelmise aasta kasumiaruandes kajastatud äritulu.
 
 (5¹) Krediidivahendaja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava krediidivahendaja Eesti filiaali Inspektsioonile esitatud eelmise aasta raamatupidamise aastaaruandes kajastatud tarbijatele vahendatud tarbimiskrediidi kogusumma.
 

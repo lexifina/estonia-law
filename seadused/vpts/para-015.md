@@ -4,7 +4,7 @@
 
 (2) Prospekt tuleb avalikustada hiljemalt väärtpaberite avaliku pakkumise väljakuulutamise päeval.
 
-(3) Prospekti peab avalikustama, järgides prospektimääruse artiklites 29 ja 30 sätestatud nõudeid, ühel järgmistest viisidest:
+(3) Prospekti peab avalikustama, järgides komisjoni delegeeritud määruses (EL) 2016/301, millega täiendatakse Euroopa Parlamendi ja nõukogu direktiivi 2003/71/EÜ regulatiivsete tehniliste standarditega prospekti kinnitamise ja avaldamise ning reklaamide levitamise kohta ja muudetakse komisjoni määrust (EÜ) nr 809/2004 (ELT L 58, 04.03.2016, lk 13–20), sätestatud nõudeid, ühel järgmistest viisidest:
 
 - 1) vähemalt ühes üleriigilise levikuga päevalehes;
 

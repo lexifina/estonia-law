@@ -24,7 +24,11 @@
 
 - 1) osakuomaniku või aktsionäri nõudel võetakse osak või aktsia tagasivõtmistasuta tagasi vähemalt ühe kuu jooksul enne fondi tingimuste või põhikirja muudatuste jõustumist;
 
-- 2) fondivalitseja tagab osakuomanikule või aktsionärile võimaluse võõrandada fondi osak või aktsia vähemalt ühe kuu jooksul enne fondi tingimuste või põhikirja muudatuste jõustumist hinnaga, mis ei ole osaku või aktsia puhasväärtusest väiksem.
+- 2) fondivalitseja tagab osakuomanikule või aktsionärile võimaluse võõrandada fondi osak või aktsia vähemalt ühe kuu jooksul enne fondi tingimuste või põhikirja muudatuste jõustumist hinnaga, mis ei ole osaku või aktsia puhasväärtusest väiksem;
+
+- 3) fondi osakuomanike üldkoosolekul on fondi tingimuste või põhikirja olulise muutmise poolt vähemalt 90% üldkoosolekul esindatud häältest.
+
+(4¹) Fondi tingimuste või põhikirjaga võib kehtestada käesoleva paragrahvi lõike 4 punktis 3 sätestatud juhul kõrgema häälteenamuse nõude.
 
 (5) Käesoleva paragrahvi lõikes 4 sätestatud tingimustest teavitab lepingulise fondi valitseja või aktsiaseltsifond käesoleva seaduse § 40 lõikes 1 nimetatud teates.
 

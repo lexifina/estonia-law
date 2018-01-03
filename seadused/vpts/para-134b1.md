@@ -1,3 +1,3 @@
-# § 134¹. Turul osalemine kohalolekuta turu asukohas
+# § 134¹. Turul osalemine otse ja kaugliikmena
 
-Turul osaleda soovivad teise lepinguriigi investeerimisühing ja krediidiasutus võivad turul osaleda kohalolekuta turu asukohas (kaugliikmena) ning käesoleva seaduse §-s 70 sätestatut järgimata, kui turu reglement ei nõua füüsilist kohalolekut turul tehingute tegemiseks.
+Korraldaja võimaldab teise lepinguriigi investeerimisühingul ja krediidiasutusel osaleda turul otse, kui investeerimisühing või krediidiasutus on Eestis asutanud filiaali, või turu asukohas kohal olemata (edaspidi kaugliige), välja arvatud juhul, kui kohalolek turul tehingute tegemiseks on vajalik turu kauplemistingimustest ja süsteemidest tulenevalt. Kaugliikmele ei kohaldata käesoleva seaduse §-s 70 sätestatut.

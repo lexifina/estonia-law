@@ -1,12 +1,12 @@
 # § 58. Tegevusloa kehtetuks tunnistamine
 
-(1) Tegevusloa kehtetuks tunnistamine on tegevusloaga antud õiguse täielik või osaline äravõtmine. Tegevusloa võib tunnistada kehtetuks täielikult või üksikute investeerimis- või investeerimiskõrvalteenuste kaupa, piiritledes õigused, mis tegevusloa omanik tegevusloa kehtetuks tunnistamisega kaotab.
+(1) Tegevusloa kehtetuks tunnistamine on tegevusloaga antud õiguse täielik või osaline äravõtmine. Tegevusloa võib tunnistada kehtetuks täielikult või üksikute investeerimisteenuste või kõrvalteenuste kaupa, piiritledes õigused, mis tegevusloa omanik tegevusloa kehtetuks tunnistamisega kaotab.
 
 (2) Inspektsioon võib tegevusloa kehtetuks tunnistada, kui:
 
 - 1) investeerimisühing ei ole alustanud tegevust või investeerimisühingu asutajad on oma tegevusega näidanud, et investeerimisühing ei suuda tegevust alustada 12 kuu jooksul tegevusloa andmisest arvates või investeerimisühing ei ole tegelenud investeerimisteenuse osutamisega kuue järjestikuse kuu jooksul;
 
-- 2) on ilmnenud, et investeerimisühing on esitanud või tegevusloa taotlemisel on esitatud inspektsioonile eksitavaid andmeid või dokumente või valeandmeid või -dokumente;
+- 2) on ilmnenud, et taotleja esitas tegevusloa taotlemisel valeandmeid või tegevusluba on saadud muul ebaausal viisil, samuti muudel juhtudel, kui investeerimisühingu poolt või nimel on inspektsioonile esitatud valeandmeid;
 
 - 3) investeerimisühing on rikkunud korduvalt või olulisel määral tema tegevust reguleerivates õigusaktides sätestatut, investeerimisühingut või tema juhti on karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest ning karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud või investeerimisühingu tegevus ei vasta heale äritavale;
 

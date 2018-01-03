@@ -6,7 +6,7 @@
 
 - 1) isiku, kelle kohta otsus tehakse, nimi ja registrikood;
 
-- 2) investeerimis- või investeerimiskõrvalteenuse liik või liigid, mille kohta otsus tehakse;
+- 2) investeerimisteenuse või kõrvalteenuse liik või liigid, mille kohta otsus tehakse;
 
 - 3) otsuse tegemise ja jõustumise kuupäev.
 

@@ -1,5 +1,9 @@
-# § 237⁹. Kliendi varade hoidmise ja kaitse nõude rikkumine
+# § 237⁹. Kliendi vara hoidmise ja kaitse nõuete rikkumine
 
-Investeerimisühingu, krediidiasutuse või muu investeerimisteenuse osutaja poolt kliendi varade hoidmise või kaitsega seotud kohustuste täitmata jätmise eest –
+(1) Investeerimisteenuse või kõrvalteenuse osutamisel kliendi vara hoidmise või kaitse või kliendi väärtpaberite kasutamise või käsutamise nõuete rikkumise eest –
+
+karistatakse rahatrahviga kuni 300 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 
 karistatakse rahatrahviga kuni 32 000 eurot.

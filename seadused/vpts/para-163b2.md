@@ -1,7 +1,7 @@
-# § 163². Teabe esitamine mitmepoolsele kauplemissüsteemile ja kauplemisteabe avalikustamine
+# § 163². Kauplemisteabe avalikustamine
 
-(1) Mitmepoolse kauplemissüsteemi korraldajale kohaldatakse käesoleva seaduse § 144 lõigetes 1 ja 3 ning §-des 144¹, 144² ja 146 sätestatut. Mitmepoolse kauplemissüsteemi korraldaja ei pea kauplemisteavet iseseisvalt avaldama, kui mitmepoolse kauplemissüsteemi kauplemisteave on avaldatud reguleeritud turu vahendusel.
+(1) Mitmepoolse kauplemissüsteemi või organiseeritud kauplemissüsteemi korraldaja avalikustab kauplemisteabe, välja arvatud juhul, kui kauplemisteave on avalikustatud reguleeritud turu vahendusel, või tagab juurdepääsu kauplemisteabele.
 
-(2) Käesoleva paragrahvi lõike 1 kohaselt avaldatud teave peab võimaldama selle kasutajatel kujundada investeerimisalaseid seisukohti, arvestades kauplemissüsteemis osaleja iseloomu ja kaubeldava väärtpaberi liiki.
+(2) Käesoleva paragrahvi lõike 1 kohaselt avalikustatav või kättesaadavaks tehtav teave peab olema piisav, et võimaldada selle kasutajal kujundada investeerimisotsuseid, arvestades mitmepoolses kauplemissüsteemis või organiseeritud kauplemissüsteemis osaleja olemust ja kaubeldava väärtpaberi liiki.
 
-(3) Emitent ei ole kohustatud täitma siseteabe ja muu korraldatud teabe avalikustamise nõudeid mitmepoolsele kauplemissüsteemile või selle korraldajale, kui süsteemis kaubeldakse emitendi nõusolekuta tema emiteeritud käesoleva seaduse § 2 lõike 1 punktis 1, 2, 3, 6 või 7 nimetatud ja reguleeritud turule kauplemiseks võetud väärtpaberiga.
+(3) Kui mitmepoolses kauplemissüsteemis või organiseeritud kauplemissüsteemis kaubeldakse emitendi nõusolekuta reguleeritud turule kauplemisele võetud käesoleva seaduse § 2 lõike 1 punktis 1, 2, 3, 6 või 7 nimetatud väärtpaberiga, kohaldatakse selle väärtpaberi emitendile § 135 lõikes 1 sätestatut.

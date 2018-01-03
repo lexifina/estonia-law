@@ -14,9 +14,11 @@
 
 - 4) hoius makstakse välja käesoleva seaduse §-s 40¹ sätestatud korras;
 
-- 5) notari või kohtutäituri ametitoiminguks avatud hoiusest, ühishoiusest või muust sellisest hoiusest tulenev nõue tuleb täita mitmele võlausaldajale tingimusel, et võlausaldaja isikusamasus on tuvastatud ja kontrollitud.
+- 5) notari või kohtutäituri ametitoiminguks avatud hoiusest, ühishoiusest või muust sellisest hoiusest tulenev nõue tuleb täita mitmele võlausaldajale tingimusel, et võlausaldaja isikusamasus on tuvastatud ja kontrollitud;
 
-(2²) Käesoleva paragrahvi lõike 2¹ punktides 1 ja 2 sätestatu lükatakse edasi kuni kohtuotsuse jõustumiseni või arestimise määruse või rahvusvahelise sanktsiooni kehtetuks tunnistamiseni. Käesoleva paragrahvi lõike 2¹ punktides 3–5 sätestatu lükatakse edasi mõistlikuks ajaks, mille pikkuse määrab nõukogu.
+- 6) puudub kindlus, et hoiustajal on õigus tagasimaksele, sealhulgas puudub hoiuse või hoiustaja kohta teave, mis on vajalik hüvitise väljamaksmiseks.
+
+(2²) Käesoleva paragrahvi lõike 2¹ punktides 1 ja 2 sätestatu lükatakse edasi kuni kohtuotsuse jõustumiseni või arestimise määruse või rahvusvahelise sanktsiooni kehtetuks tunnistamiseni. Käesoleva paragrahvi lõike 2¹ punktides 3–6 sätestatu lükatakse edasi mõistlikuks ajaks, mille pikkuse määrab nõukogu.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud tähtaja jooksul väljamaksmata hüvitised hoiustab Fond krediidiasutuses vastavalt nõukogu otsusele.
 

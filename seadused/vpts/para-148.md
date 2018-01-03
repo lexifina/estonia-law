@@ -1,10 +1,10 @@
 # § 148. Korraldaja järelevalve teostamise õigused ja kohustused
 
-(1) Korraldaja teostab turul järelevalvet turule kauplemiseks võetud väärtpaberi emitendi poolt avaldamisele kuuluva teabe avaldamise üle ning selle ajakohasuse, õigsuse, täpsuse ja täielikkuse üle mõistlikkuse piires ning turul kaubeldava väärtpaberi vastavuse üle reglemendi sätetele, väärtpaberi hinna kujunemise, tehingute tegemise ja täitmise üle, et avastada ning vähendada turukuritarvitusi ja teisi õigusrikkumisi ning mittevastavust reglemendile.
+(1) Korraldaja kehtestab õiguslikud, tehnilised ja organisatsioonilised meetmed ning rakendab neid, et teostada järelevalvet turule kauplemisele võetud vabalt võõrandatava väärtpaberi emitendi poolt avaldamisele kuuluva teabe avaldamise, selle ajakohasuse, õigsuse, täpsuse ja täielikkuse üle ning väärtpaberi hinna kujunemise, tehingute tegemise ja täitmise, sealhulgas korralduste esitamise ja tühistamise üle turu kauplemissüsteemis, et avastada ning vähendada väärtpaberituru korra- või õiguspärast toimimist ohustavaid asjaolusid, kauplemisega seotud süsteemikatkestusi, turukuritarvitusena käsitatavaid toiminguid ja teisi õigusrikkumisi ning mittevastavust reglemendile.
 
-(2) Korraldaja teostab järelevalvet turul osaleja ja turul kaubeldava väärtpaberi emitendi üle õigusaktides sätestatud ulatuses, reglemendis sätestatud alustel ja ulatuses.
+(2) [Kehtetu]
 
-(3) Korraldajal on õigus reglemendis sätestada oma õigused järelevalve teostamisel lisaks õigusaktides sätestatule.
+(3) [Kehtetu]
 
 (4) Korraldajal on õigus kontrollida turul osaleja tema turul osalemise õigusega seotud dokumente ning saada turul osalejalt järelevalve teostamiseks vajalikku teavet. Korraldajal on sama õigus turul kaubeldava väärtpaberi emitendi suhtes.
 

@@ -30,6 +30,10 @@
 
 - 9. peatükk INVESTEERIMISÜHINGU KONTROLLILE, JUHTIMISELE JA ORGANISATSIOONILISELE ÜLESEHITUSELE ESITATAVAD NÕUDED
 
+  - 1. jagu Oluline osalus ja juhtimine
+
+  - 2. jagu Organisatsioonilised nõuded
+
 - 10. peatükk INVESTEERIMISÜHINGU TEGEVUSELE ESITATAVAD NÕUDED
 
 - 11. peatükk USALDATAVUSNÕUDED
@@ -40,17 +44,23 @@
 
 - 13¹. peatükk INVESTEERIMISAGENT
 
+3¹. osa ARUANDLUSTEENUSED
+
+- 13². peatükk TEGUTSEMISE ÕIGUS
+
+- 13³. peatükk ARUANDLUSTEENUSE OSUTAJA JUHTIMISELE JA ORGANISATSIOONILISELE ÜLESEHITUSELE ESITATAVAD NÕUDED
+
 4. osa REGULEERITUD TURG
 
 - 14. peatükk TEGUTSEMISE ÕIGUS
 
 - 14¹. peatükk TURU KORRALDAJA KONTROLLILE, JUHTIMISELE JA ORGANISATSIOONILISELE ÜLESEHITUSELE ESITATAVAD NÕUDED
 
-- 15. peatükk ISEREGULEERIMINE
+- 15. peatükk REGLEMENT
 
 - 16. peatükk TURU KORRALDAMINE
 
-  - 1. jagu Turul osaleja ja emitent
+  - 1. jagu Turul osalemine ja väärtpaberi kauplemisele võtmine
 
   - 2. jagu Tehingud turul
 
@@ -62,13 +72,15 @@
 
   - 1. jagu Tegutsemise erisused
 
-  - 2. jagu Isereguleerimine
+  - 2. jagu Börsi reglement
 
   - 3. jagu Börsi korraldamine
 
   - 4. jagu Börsijärelevalve
 
-- 18¹. peatükk MITMEPOOLNE KAUPLEMISSÜSTEEM
+- 18¹. peatükk MITMEPOOLNE KAUPLEMISSÜSTEEM JA ORGANISEERITUD KAUPLEMISSÜSTEEM
+
+- 18². peatükk KAUBATULETISINSTRUMENTIDE POSITSIOONIPIIRANGUD
 
 - 19. peatükk ÜLEVÕTMISPAKKUMINE
 

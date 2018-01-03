@@ -2,11 +2,11 @@
 
 (1) Prospekti ei pea avalikustama, kui väärtpaberite avalik pakkumine Eestis vastab vähemalt ühele alljärgnevatest tingimustest:
 
-- 1) pakutavate mittekapitaliväärtpaberite emitendiks on lepinguriik, lepinguriigi keskpank või regionaalse või kohaliku omavalitsuse üksus, Euroopa Keskpank või rahvusvaheline organisatsioon, kuhu kuulub vähemalt üks lepinguriik;
+- 1) pakutavate mitteomakapitaliväärtpaberite emitendiks on lepinguriik, lepinguriigi keskpank või regionaalse või kohaliku omavalitsuse üksus, Euroopa Keskpank või rahvusvaheline organisatsioon, kuhu kuulub vähemalt üks lepinguriik;
 
 - 2) pakutakse väärtpabereid, mis on tingimusteta ja tühistamatult garanteeritud lepinguriigi või lepinguriigi regionaalse või kohaliku omavalitsuse üksuse poolt;
 
-- 3) krediidiasutus pakub kestvalt või korduvalt emiteeritavaid mittekapitaliväärtpabereid, mis ei ole allutatud, vahetatavad ega asendatavad, mis ei anna teist liiki väärtpaberite omandamis- või vahetamisõigust ning mis ei ole tuletisväärtpaberite alusvaraks, koguväärtusega vähem kui 75 000 000 eurot kõikide lepinguriikide kohta kokku väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul;
+- 3) krediidiasutus pakub kestvalt või korduvalt emiteeritavaid mitteomakapitaliväärtpabereid, mis ei ole allutatud, vahetatavad ega asendatavad, mis ei anna teist liiki väärtpaberite omandamis- või vahetamisõigust ning mis ei ole tuletisväärtpaberite alusvaraks, koguväärtusega vähem kui 75 000 000 eurot kõikide lepinguriikide kohta kokku väärtpaberite emiteerimise või pakkumise üheaastase ajavahemiku jooksul;
 
 - 4) pakutakse aktsiaid, mis on vahetatavad sama aktsiaseltsi sama liiki juba emiteeritud aktsiate vastu, kui sellega ei kaasne nimetatud aktsiaseltsi aktsiakapitali suurenemine;
 
@@ -20,7 +20,17 @@
 
 - 9) emitendi või temaga samasse konsolideerimisgruppi kuuluva äriühingu emiteeritud väärtpabereid pakutakse emitendi olemasolevatele või endistele nõukogu või juhatuse liikmetele või töötajatele tingimusel, et äriühingu peakorter või registreeritud asukoht on lepinguriigis ja kättesaadav on dokument, mis sisaldab asjakohast teavet vastavate väärtpaberite arvu ja omaduste ning pakkumise põhjuste ja üksikasjade kohta.
 
-(1¹) Käesoleva paragrahvi lõike 1 punkti 9 kohaldatakse ka kolmandates riikides asutatud äriühingute suhtes, mille väärtpaberid on kauplemisele võetud kas reguleeritud turul või kolmanda riigi turul. Viimasel juhul kohaldatakse erandit juhul, kui piisav teave, sealhulgas käesoleva paragrahvi lõike 1 punktis 9 nimetatud dokument, on kättesaadav vähemalt inglise keeles ja kui Euroopa Komisjon on kõnealuse kolmanda riigi turu kohta vastu võtnud samaväärsust kinnitava otsuse.
+(1¹) Käesoleva paragrahvi lõike 1 punkti 9 kohaldatakse ka kolmandas riigis asutatud äriühingu suhtes, mille väärtpaberid on kauplemisele võetud kas reguleeritud turul või kolmanda riigi turul, kui piisav teave, sealhulgas lõike 1 punktis 9 nimetatud dokument, on kättesaadav vähemalt inglise keeles ja Euroopa Komisjon on selle kolmanda riigi turu kohta vastu võtnud samaväärsust kinnitava otsuse. Käesoleva lõike esimeses lauses nimetatud otsuse puudumise korral taotleb inspektsioon Euroopa Komisjonilt otsuse vastuvõtmist selle kolmanda riigi turu samaväärsuse kohta, märkides taotluses, miks võib hinnata kolmanda riigi õiguskorda ja järelevalve korraldust samaväärseks.
+
+(1²) Käesoleva paragrahvi lõike 1¹ teises lauses sätestatud juhul võib inspektsioon kolmanda riigi õiguskorda ja järelevalve korraldust hinnata samaväärseks, kui on täidetud vähemalt järgmised tingimused:
+
+- 1) kolmandas riigis tegutsevale reguleeritud turu korraldajale kohaldatakse tegevusloa nõuet ja tema üle teostatakse pidevat järelevalvet;
+
+- 2) väärtpaberite kauplemisele võtmisele kolmandas riigis tegutsevatel reguleeritud turgudel kehtivad selged ja läbipaistvad reeglid ning kauplemisele võetud väärtpaberitega on võimalik kaubelda õiglaselt ja korrapäraselt ning väärtpaberid on vabalt kaubeldavad;
+
+- 3) emitentidele kohaldatakse perioodilise ja igakordse teabe avaldamise nõudeid, et tagada kõrge investorikaitse tase;
+
+- 4) reguleeritud turu läbipaistvus ja terviklikkus on tagatud turukuritarvituse keelamisega.
 
 (2) Kui mõned prospektimääruses sätestatu kohaselt prospektis nõutavad andmed ei ole prospektis esitamiseks asjakohased, arvestades emitendi tegevusvaldkondi või õiguslikku vormi või pakutavaid väärtpabereid, tuleb prospektis esitada nõutavate andmetega vähemalt samaväärne teave tingimusel, et sellega ei kahjustata investorite nõuetekohast teavitamist.
 

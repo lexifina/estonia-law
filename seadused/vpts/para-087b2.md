@@ -1,21 +1,37 @@
 # § 87². Sobivuse ja asjakohasuse hindamata jätmine teatud investeerimisteenuse puhul
 
-(1) Investeerimisühing ei pea täitma käesoleva seaduse §-s 87¹ sätestatud kohustusi käesoleva seaduse § 43 lõike 1 punktis 1 või 2 sätestatud investeerimisteenuse osutamisel koos investeerimiskõrvalteenuste osutamisega või ilma selleta, kui täidetud on kõik järgmised tingimused:
+(1) Investeerimisteenuse või väärtpaberi asjakohasust ei pea hindama käesoleva seaduse § 43 lõike 1 punktis 1 või 2 sätestatud investeerimisteenuse osutamisel koos kõrvalteenuse osutamisega või ilma selleta, välja arvatud § 44 punktis 2 nimetatud kõrvalteenus, mis ei hõlma kliendi laenu, arvelduskonto ja arvelduskrediidi olemasolevaid krediidilimiite, kui on täidetud kõik järgmised tingimused:
 
-- 1) investeerimis- või investeerimiskõrvalteenuse osutamine on seotud rahaturuinstrumentidega, tuletisinstrumenti mittesisaldavate võlakirjadega või muude selliste võlakirjadega samaväärsete väärtpaberitega, eurofondide aktsiatega või osakutega, reguleeritud turule või samaväärsele kolmanda riigi turule kauplemiseks võetud aktsiatega ja muude vähem keerukate väärtpaberitega;
+- 1) investeerimisteenuse või kõrvalteenuse osutamine on seotud vähem keerukate väärtpaberitega;
 
-- 2) investeerimis- või investeerimiskõrvalteenust osutatakse kliendi või potentsiaalse kliendi algatusel;
+- 2) investeerimisteenust või kõrvalteenust osutatakse kliendi või potentsiaalse kliendi algatusel;
 
-- 3) investeerimisühing on klienti või potentsiaalset klienti selgelt hoiatanud, et investeerimisteenuse osutamisel ei nõuta investeerimisühingult pakutava väärtpaberi, investeerimis- ja investeerimiskõrvalteenuse sobivuse hindamist ning kliendi huvid võivad olla vähem kaitstud.
+- 3) investeerimisühing on klienti või potentsiaalset klienti selgesõnaliselt hoiatanud, et käesolevas lõikes sätestatud tingimustel ei hinda investeerimisühing pakutava väärtpaberi ja teenuse asjakohasust ning selle tagajärjel võivad kliendi huvid olla vähem kaitstud.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud kolmanda riigi reguleeritud turu all mõistetakse turgu, mis vastab käesoleva seaduse IV osas kehtestatud nõuetega samaväärsetele nõuetele.
+(1¹) Vähem keerukad väärtpaberid käesoleva seaduse tähenduses on:
 
-(3) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud vähem keerukaks väärtpaberiks peetakse väärtpaberit, kui see vastab järgmistele tunnustele:
+- 1) reguleeritud turule või samaväärsele kolmanda riigi turule või mitmepoolsesse kauplemissüsteemi kauplemisele võetud tuletisinstrumenti mittesisaldav äriühingu või eurofondi aktsia;
 
-- 1) tegemist on väärtpaberiga, mis ei ole sätestatud käesoleva seaduse § 2 lõike 1 punktides 3 ja 6, välja arvatud vahetusväärtpaberiga;
+- 2) reguleeritud turule või samaväärsele kolmanda riigi turule või mitmepoolsesse kauplemissüsteemi kauplemisele võetud tuletisinstrumenti mittesisaldav võlakiri, mille struktuur ei raskenda sellega seotud riskide mõistmist, või muu sellise võlakirjaga samaväärne võlakohustus;
 
-- 2) väärtpaberit on võimalik piisavalt lühikese aja jooksul võõrandada, lunastada või muul moel realiseerida turuosalistele avalikult teadaoleva turuhinnaga või väärtpaberi emitendist sõltumatute hindamissüsteemide poolt kättesaadavaks tehtud hinnaga;
+- 3) tuletisinstrumenti mittesisaldav rahaturuinstrument, mille struktuur ei raskenda sellega seotud riskide mõistmist;
 
-- 3) väärtpaberiga ei kaasne kliendi jaoks ühtegi kohustust, mille väärtus ületab väärtpaberi hinda selle omandamise hetkel;
+- 4) eurofondi aktsia või osak, välja arvatud struktureeritud eurofondi aktsia või osak komisjoni määruse (EL) nr 583/2010, millega rakendatakse Euroopa Parlamendi ja nõukogu direktiivi 2009/65/EÜ seoses investorile esitatava põhiteabega ja tingimustega, mida tuleb täita investorile esitatava põhiteabe või prospekti esitamisel veebilehel või muul püsival andmekandjal kui paberil (ELT L 176, 10.07.2010, lk 1–15), artikli 36 lõike 1 tähenduses;
 
-- 4) väärtpaberi omaduste kohta on avalikult kättesaadav põhjalik teave, millest keskmine tavaklient kergesti aru saab ja mis võimaldab tal teha nimetatud väärtpaberiga tehingu tegemise kohta igakülgselt kaalutletud otsuse.
+- 5) krediidiasutuste seaduse § 89¹ lõikes 2 nimetatud investeerimisriskiga hoius, mille struktuur ei raskenda tootlusega seotud riski ja hoiuse ennetähtaegse sulgemisega seotud kulude mõistmist;
+
+- 6) muud vähem keerukad väärtpaberid komisjoni delegeeritud määruse (EL) nr 2017/565 artikli 57 tähenduses.
+
+(2) Käesoleva paragrahvi lõike 1¹ punktides 1 ja 2 nimetatud kolmanda riigi reguleeritud turuna käsitatakse turgu, mille kohta Euroopa Komisjon on vastu võtnud samaväärsust kinnitava otsuse. Sellise otsuse puudumise korral taotleb inspektsioon Euroopa Komisjonilt otsuse vastuvõtmist selle kolmanda riigi turu samaväärsuse kohta, märkides taotluses, miks võib hinnata kolmanda riigi õiguskorda ja järelevalve korraldust samaväärseks.
+
+(2¹) Käesoleva paragrahvi lõike 2 teises lauses sätestatud juhul võib inspektsioon kolmanda riigi õiguskorda ja järelevalve korraldust hinnata samaväärseks, kui on täidetud vähemalt järgmised tingimused:
+
+- 1) kolmandas riigis tegutsevale turu korraldajale kohaldatakse tegevusloa nõuet ja tema üle teostatakse pidevat järelevalvet;
+
+- 2) kolmandas riigis tegutsevatel turgudel väärtpaberite kauplemisele võtmisele kehtivad selged ja läbipaistvad reeglid ning kauplemisele võetud väärtpaberitega on võimalik kaubelda õiglaselt ja korrapäraselt ning väärtpaberid on vabalt kaubeldavad;
+
+- 3) emitentidele kohaldatakse perioodilise ja igakordse teabe avaldamise nõudeid, et tagada investorikaitse kõrge tase;
+
+- 4) turu läbipaistvus ja terviklikkus on tagatud turukuritarvituse keelamisega.
+
+(3) [Kehtetu]

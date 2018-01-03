@@ -8,7 +8,7 @@
 
 - 3) investeerimisühing on filiaali asutamise loa taotlemisel või muul juhul esitanud filiaali kohta inspektsioonile eksitavaid andmeid või dokumente või valeandmeid või -dokumente;
 
-- 4) investeerimisühingut, tema juhte või filiaali juhatajat on karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest ning karistusandmed ei ole karistusregistrist karistusregistri seaduse kohaselt kustutatud;
+- 4) [Kehtetu]
 
 - 5) filiaali tegevusest tulenevad riskid on oluliselt suuremad kui investeerimisühingu tegevusest tulenevad riskid;
 

@@ -34,6 +34,6 @@
 
 (10) Krediidiasutus, kes tegeleb e-raha väljastamisega, on kohustatud järgima makseasutuste ja e-raha asutuste seaduse § 6 lõigetes 3, 4 ja 6 ning §-s 63 sätestatut.
 
-(11) Krediidiasutus, kes tegeleb investeerimis- ja investeerimiskõrvalteenuste osutamisega, on kohustatud lisaks järgima väärtpaberituru seaduse §-s 82⁷ sätestatut.
+(11) [Kehtetu]
 
 (12) Kui krediidiasutus on Euroopa Parlamendi ja nõukogu määruse (EL) nr 1286/2014, mis käsitleb kombineeritud jae- ja kindlustuspõhiste investeerimistoodete (PRIIPid) põhiteabedokumente (ELT L 352, 09.12.2014, lk 1–23), artikli 4 punktis 3 nimetatud kombineeritud jae- ja kindlustuspõhise investeerimistoote koostaja või müüja sama artikli punktide 4 ja 5 tähenduses või kui ta annab soovitusi sellise toote kohta, on ta kohustatud järgima nimetatud määruses sätestatud nõudeid.

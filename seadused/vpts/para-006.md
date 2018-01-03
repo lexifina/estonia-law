@@ -6,7 +6,7 @@
 
 - 1) krediidiasutus, investeerimisühing, fondivalitseja, investeerimisfond, kindlustusandja ja muu finantsjärelevalve alla kuuluv finantseerimisasutus;
 
-- 2) Eesti Vabariik, välisriik, Eesti või välisriigi kohaliku või regionaalse omavalitsuse üksus või keskpank;
+- 2) Eesti Vabariik, välisriik, Eesti või välisriigi regionaalse omavalitsuse üksus või keskpank;
 
 - 3) rahvusvaheline asutus või organisatsioon, sealhulgas Rahvusvaheline Valuutafond, Euroopa Keskpank ja Euroopa Investeerimispank;
 
