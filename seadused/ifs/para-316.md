@@ -1,8 +1,8 @@
 # § 316. Tegevusloa andmisest keeldumise alused
 
-(1) Finantsinspektsioon võib keelduda fondivalitseja tegevusloa, ühe või mitme investeerimisteenuse või investeerimiskõrvalteenuse osutamise õiguse andmisest, kui:
+(1) Finantsinspektsioon võib keelduda fondivalitseja tegevusloa, ühe või mitme investeerimisteenuse või kõrvalteenuse osutamise õiguse andmisest, kui:
 
-- 1) taotleja, selle juht, audiitorettevõtja või aktsionärid ei vasta õigusaktides kehtestatud nõuetele või taotleja juhi tegevus on näidanud, et ta ei ole suuteline korraldama fondivalitseja juhtimist selliselt, et fondi, fondi investorite, investeerimisteenuse või investeerimiskõrvalteenuse klientide ja võlausaldajate huvid oleksid piisavalt kaitstud;
+- 1) taotleja, selle juht, audiitorettevõtja või aktsionärid ei vasta õigusaktides kehtestatud nõuetele või taotleja juhi tegevus on näidanud, et ta ei ole suuteline korraldama fondivalitseja juhtimist selliselt, et fondi, fondi investorite, investeerimisteenuse või kõrvalteenuse klientide ja võlausaldajate huvid oleksid piisavalt kaitstud;
 
 - 2) ei ole tõendatud asutamisel oleva äriühingu aktsiakapitali täielik sissemaksmine või tegutseva äriühingu algkapitali või piisavate omavahendite olemasolu;
 

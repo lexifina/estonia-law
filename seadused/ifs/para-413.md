@@ -16,7 +16,7 @@
 
 - 7) selle sihtriigi nimi, kus fondi osakuid või aktsiaid soovitakse pakkuda;
 
-- 8) ülevaade fondi pakkumise korraldusest Eestis ja kui asjakohane, siis informatsioon selle kohta, kuidas välistatakse fondi pakkumine isikutele, kes ei ole käsitatavad kutseliste investoritena, sealhulgas juhul, kui fondi pakub kolmas isik investeerimisteenuste või investeerimiskõrvalteenuste osutamise raames.
+- 8) ülevaade fondi pakkumise korraldusest Eestis ja kui asjakohane, siis informatsioon selle kohta, kuidas välistatakse fondi pakkumine isikutele, kes ei ole käsitatavad kutseliste investoritena, sealhulgas juhul, kui fondi pakub kolmas isik investeerimisteenuste või kõrvalteenuste osutamise raames.
 
 (2) Pärast seda, kui Finantsinspektsioon on saanud nõuetekohase teabe, millele on lisatud fondivalitseja päritoluriigi finantsjärelevalve asutuse kirjalik ingliskeelne kinnitus, et fondivalitsejale on antud tegevusluba vastavalt Euroopa Parlamendi ja nõukogu direktiivis 2011/61/EL sätestatule, võib fondivalitseja alustada fondi pakkumist Eestis.
 

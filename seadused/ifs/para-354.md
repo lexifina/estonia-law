@@ -6,7 +6,7 @@
 
 - 1) olema selged, läbipaistvad, kooskõlas usaldusväärsete ja tõhusate riskide juhtimise põhimõtetega ja mitte soodustama riskide võtmist, mis ei ole kooskõlas fondivalitseja valitsetavate fondide alusdokumentide ja investeerimispoliitikaga;
 
-- 2) olema kooskõlas fondivalitseja äristrateegia, väärtuste, fondivalitseja ja tema poolt valitsetavate fondide majandustulemustega ning fondi investorite parimate huvide ja investeerimisteenuse või investeerimiskõrvalteenuse klientide õigustatud huvidega ning sisaldama meetmeid huvide konflikti maandamiseks ja vältimiseks;
+- 2) olema kooskõlas fondivalitseja äristrateegia, väärtuste, fondivalitseja ja tema poolt valitsetavate fondide majandustulemustega ning fondi investorite parimate huvide ja investeerimisteenuse või kõrvalteenuse klientide õigustatud huvidega ning sisaldama meetmeid huvide konflikti maandamiseks ja vältimiseks;
 
 - 3) lähtuma fondivalitseja pikaajalistest eesmärkidest ja võtma arvesse suutlikkust toime tulla väliskeskkonna muutustega.
 

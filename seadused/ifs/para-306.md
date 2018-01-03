@@ -20,14 +20,14 @@
 
 - 5) väikefondi valitsejana tegutsemine;
 
-- 6) investeerimisteenuste ja investeerimiskõrvalteenuste ning muude käesoleva seaduse §-s 307 nimetatud teenuste osutamine.
+- 6) investeerimisteenuste ja kõrvalteenuste ning muude käesoleva seaduse §-s 307 nimetatud teenuste osutamine.
 
-(6) Fondivalitseja võib valitseda neid fonde ja osutada neid investeerimisteenuseid või investeerimiskõrvalteenuseid, milleks tal on tegevusluba, kui käesolevast seadusest ei tulene teisiti.
+(6) Fondivalitseja võib valitseda neid fonde ja osutada neid investeerimisteenuseid või kõrvalteenuseid, milleks tal on tegevusluba, kui käesolevast seadusest ei tulene teisiti.
 
 (7) Eurofondi valitseja võib valitseda alternatiivfondi ja alternatiivfondi valitseja võib valitseda eurofondi, kui fondivalitseja on saanud täiendava tegevusloa sellise fondi valitsejana tegutsemiseks. Pensionifondi valitseja võib valitseda eurofondi või alternatiivfondi, kui ta on saanud täiendava tegevusloa sellise fondi valitsejana tegutsemiseks. Pensionifondi valitseja võib valitseda vaid selliseid alternatiivfonde, mis on asutatud käesoleva seaduse alusel.
 
 (8) Eurofondi ega pensionifondi valitseja ei pea taotlema täiendavat tegevusluba, et valitseda alternatiivfondi, mille vara maht on alla käesoleva seaduse § 3 lõikes 6 nimetatud väikefondi valitsejale seatud varakünnise.
 
-(9) Väikefondi valitseja võib valitseda vaid mitteavalikku fondi. Ta võib taotleda tegevusluba üksnes mitteavalikult pakutavate fondide valitsemiseks. Ta ei saa taotleda õigust investeerimisteenuste ja investeerimiskõrvalteenuste osutamiseks väärtpaberituru seaduse tähenduses.
+(9) Väikefondi valitseja võib valitseda vaid mitteavalikku fondi. Ta võib taotleda tegevusluba üksnes mitteavalikult pakutavate fondide valitsemiseks. Ta ei saa taotleda õigust investeerimisteenuste ja kõrvalteenuste osutamiseks väärtpaberituru seaduse tähenduses.
 
 (10) Kui väikefondi valitseja valitsetava vara kogumaht ületab käesoleva seaduse § 3 lõikes 6 sätestatud varakünnist, tuleb fondivalitsejal esitada Finantsinspektsioonile tegevusloa taotlus käesoleva seaduse § 313 kohaselt 30 kalendripäeva jooksul varakünnise ületamisest arvates.

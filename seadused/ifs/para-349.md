@@ -12,4 +12,4 @@
 
 - 3) fondivalitseja nõukogule esitatakse regulaarselt aruandeid.
 
-(4) Siseaudiitor on kohustatud talle fondivalitseja kohta teatavaks saanud teabe, mis osutab fondivalitseja õigusrikkumisele või fondi, fondi investorite ja investeerimisteenuse või investeerimiskõrvalteenuse klientide huvide kahjustamisele, viivitamata edastama fondivalitseja juhtidele.
+(4) Siseaudiitor on kohustatud talle fondivalitseja kohta teatavaks saanud teabe, mis osutab fondivalitseja õigusrikkumisele või fondi, fondi investorite ja investeerimisteenuse või kõrvalteenuse klientide huvide kahjustamisele, viivitamata edastama fondivalitseja juhtidele.

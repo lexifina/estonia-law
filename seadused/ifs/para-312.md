@@ -8,4 +8,4 @@ Finantsinspektsioon võib ettekirjutusega nõuda fondivalitsejalt juhi tagasikut
 
 - 3) isiku valimise või määramisega seoses on esitatud eksitavaid või tegelikkusele mittevastavaid andmeid, jäetud oluline informatsioon esitamata või on võltsitud dokumente või
 
-- 4) juhi tegevus fondivalitseja juhtimisel on näidanud, et ta ei ole suuteline korraldama fondivalitseja juhtimist selliselt, et fondi, fondi investorite, investeerimisteenuse või investeerimiskõrvalteenuse klientide või võlausaldajate huvid oleksid piisavalt kaitstud.
+- 4) juhi tegevus fondivalitseja juhtimisel on näidanud, et ta ei ole suuteline korraldama fondivalitseja juhtimist selliselt, et fondi, fondi investorite, investeerimisteenuse või kõrvalteenuse klientide või võlausaldajate huvid oleksid piisavalt kaitstud.

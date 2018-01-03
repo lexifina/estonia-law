@@ -2,7 +2,7 @@
 
 (1) Tegevusloa kehtetuks tunnistamine on fondivalitsejale tegevusloaga antud õiguste täielik või osaline äravõtmine.
 
-(2) Tegevusluba tunnistatakse kas täielikult või osaliselt kehtetuks fondi valitsemise õiguse või investeerimisteenuse või investeerimiskõrvalteenuse osutamise õiguse äravõtmiseks. Tegevusloa osalise kehtetuks tunnistamise korral määrab Finantsinspektsioon kindlaks õigused, mis tegevusloa omaja tegevusloa osalise kehtetuks tunnistamisega kaotab.
+(2) Tegevusluba tunnistatakse kas täielikult või osaliselt kehtetuks fondi valitsemise õiguse või investeerimisteenuse või kõrvalteenuse osutamise õiguse äravõtmiseks. Tegevusloa osalise kehtetuks tunnistamise korral määrab Finantsinspektsioon kindlaks õigused, mis tegevusloa omaja tegevusloa osalise kehtetuks tunnistamisega kaotab.
 
 (3) Enne tegevusloa täielikult või osaliselt kehtetuks tunnistamise otsustamist võib Finantsinspektsioon teha fondivalitsejale ettekirjutuse, andes tähtaja kehtetuks tunnistamise aluseks olevate puuduste kõrvaldamiseks.
 

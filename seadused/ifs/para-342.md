@@ -6,6 +6,6 @@
 
 (3) Fondivalitseja valitsetava fondi depositooriumi juhatuse liikmed ei või moodustada rohkem kui poole fondivalitseja juhatuse liikmetest.
 
-(4) Fondivalitseja juhatus kontrollib regulaarselt fondivalitsejas kehtestatud sise-eeskirjade ja nende alusel kehtestatud meetmete tõhusust ning fondivalitseja juhtimise ja tegevuse vastavust nendele ning rakendab puuduste kõrvaldamiseks vajalikke meetmeid, et oleks tagatud fondi investorite ja investeerimisteenuse või investeerimiskõrvalteenuse klientide huvide parim kaitse.
+(4) Fondivalitseja juhatus kontrollib regulaarselt fondivalitsejas kehtestatud sise-eeskirjade ja nende alusel kehtestatud meetmete tõhusust ning fondivalitseja juhtimise ja tegevuse vastavust nendele ning rakendab puuduste kõrvaldamiseks vajalikke meetmeid, et oleks tagatud fondi investorite ja investeerimisteenuse või kõrvalteenuse klientide huvide parim kaitse.
 
 (5) Fondivalitseja nõukogu teostab järelevalvet käesoleva paragrahvi lõikes 4 nimetatud kohustuse täitmise üle.

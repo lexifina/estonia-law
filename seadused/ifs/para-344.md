@@ -2,7 +2,7 @@
 
 (1) Fondivalitsejas kehtestatakse juhtide ja töötajate tegevust reguleerivad sise-eeskirjad, mis on piisavad ja proportsionaalsed, arvestades fondivalitseja tegevuse laadi, ulatust ja keerukusastet.
 
-(2) Sise-eeskirjad peavad tagama fondivalitseja tegevust reguleerivate õigusaktide ja fondivalitseja juhtorganite otsuste täitmise, samuti fondi vara investeerimise vastavalt fondi tingimustele, põhikirjale või prospektile ning investeerimisteenuse või investeerimiskõrvalteenuse õigus- ja korrapärase osutamise.
+(2) Sise-eeskirjad peavad tagama fondivalitseja tegevust reguleerivate õigusaktide ja fondivalitseja juhtorganite otsuste täitmise, samuti fondi vara investeerimise vastavalt fondi tingimustele, põhikirjale või prospektile ning investeerimisteenuse või kõrvalteenuse õigus- ja korrapärase osutamise.
 
 (3) Sise-eeskirjadega määratakse muu hulgas kindlaks:
 
@@ -38,4 +38,4 @@
 
 (4) Fondivalitseja ei või fondi vara investeerimisel või riskide hindamisel tugineda üksnes või mehaaniliselt krediidireitingutele, mille on andnud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1060/2009 artikli 3 lõike 1 punktis b nimetatud reitinguagentuurid.
 
-(5) Investeerimisteenuseid või investeerimiskõrvalteenuseid osutava fondivalitseja sise-eeskirjad peavad vastama lisaks käesolevas seaduses sätestatule väärtpaberituru seaduses sätestatud nõuetele.
+(5) Investeerimisteenuseid või kõrvalteenuseid osutava fondivalitseja sise-eeskirjad peavad vastama lisaks käesolevas seaduses sätestatule väärtpaberituru seaduses sätestatud nõuetele.

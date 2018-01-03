@@ -18,6 +18,6 @@
 
 - 4) märkusega arvamuse avaldamine fondivalitseja raamatupidamise kohta;
 
-- 5) fondivalitseja juhatuse või nõukogu liikme või töötaja tegevusega tekitatud oluline varaline kahju fondivalitsejale või tema valitsetavale fondile, fondi investoritele, investeerimisteenuse või investeerimiskõrvalteenuse klientidele.
+- 5) fondivalitseja juhatuse või nõukogu liikme või töötaja tegevusega tekitatud oluline varaline kahju fondivalitsejale või tema valitsetavale fondile, fondi investoritele, investeerimisteenuse või kõrvalteenuse klientidele.
 
 (4) Käesoleva paragrahvi lõike 3 kohaselt Finantsinspektsioonile andmete esitamisega ei riku vandeaudiitor talle õigusakti või lepinguga pandud andmete saladuses hoidmise kohustust.

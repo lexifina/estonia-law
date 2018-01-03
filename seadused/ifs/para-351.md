@@ -8,7 +8,7 @@
 
 - 2) meetmed, mida tuleb rakendada huvide konflikti lahendamiseks.
 
-(3) Huvide konflikti maandamise ja vältimise kord peab tagama, et isikud, kes on seotud äritegevusega, millega kaasneb või võib kaasneda huvide konflikt, teostavad äritegevust sellisel viisil, mis on fondi investorite või investeerimisteenuse või investeerimiskõrvalteenuse klientide huvide kahjustamise riski maksimaalselt maandav.
+(3) Huvide konflikti maandamise ja vältimise kord peab tagama, et isikud, kes on seotud äritegevusega, millega kaasneb või võib kaasneda huvide konflikt, teostavad äritegevust sellisel viisil, mis on fondi investorite või investeerimisteenuse või kõrvalteenuse klientide huvide kahjustamise riski maksimaalselt maandav.
 
 (4) Huvide konflikti maandamise ja vältimise kord peab sisaldama fondivalitsejaga seotud tegevisikute isiklike tehingute tegemise korda ning tagama fondivalitseja valitsetavate fondide investorite huvide kaitse ja sellise tegevuse vältimise, mis ei ole kooskõlas turu õigus- ja korrapärase toimimisega. Kui see on vajalik ja asjakohane, peab huvide konflikti maandamise ja vältimise kord hõlmama:
 

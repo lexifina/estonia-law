@@ -12,4 +12,4 @@ Finantsinspektsioon võib keelduda ühinemisloa andmisest, kui:
 
 - 5) ühendava fondivalitseja ja teise isiku vaheline märkimisväärne seos takistab fondivalitseja üle vajalikul tasemel järelevalve teostamist;
 
-- 6) ühinemine võib muul põhjusel kahjustada fondi, fondi investorite või investeerimisteenuse või investeerimiskõrvalteenuse klientide huve.
+- 6) ühinemine võib muul põhjusel kahjustada fondi, fondi investorite või investeerimisteenuse või kõrvalteenuse klientide huve.
