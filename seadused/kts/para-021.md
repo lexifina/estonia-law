@@ -20,4 +20,6 @@
 
 - 6) kui kohtutäitur ei asu ametisse käesoleva seaduse § 19 lõikes 10 ettenähtud ajal;
 
-- 7) kui kohtutäituri suhtes on välja kuulutatud pankrot või kui pankrotimenetlus on lõpetatud raugemise tõttu.
+- 7) kui kohtutäituri suhtes on välja kuulutatud pankrot või kui pankrotimenetlus on lõpetatud raugemise tõttu;
+
+- 8) kui kohtutäitur ei hüvita temalt käesoleva seaduse § 9 lõike 1 alusel jõustunud kohtuotsusega välja mõistetud nõuet täies ulatuses mõistliku aja jooksul või kohtutäitur on esitanud seoses kõnesoleva nõudega kohtule avalduse võlgade ümberkujundamiseks.

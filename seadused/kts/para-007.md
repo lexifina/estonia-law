@@ -4,13 +4,13 @@
 
 - 1) täitemenetluse peatamine ja lõpetamine;
 
-- 2) täitemenetluse seadustiku §-des 101 ja 102 sätestatud viisil võlgniku vara müümine;
+- 2) [Kehtetu]
 
 - 3) täitemenetluses toimunud enampakkumisel müüdud vara kohta kinnistusosakonnale kinnistamisavalduse ja teistele vararegistritele omandi üleandmise avalduste esitamine;
 
 - 4) täitemenetluses vara müügist saadud tulemi jaotamine;
 
-- 5) täitedokumendi täitmine lapsega suhtlemise õiguse ja lapse väljaandmise asjas;
+- 5) [Kehtetu]
 
 - 6) pärandi inventuuri nimekirja allkirjastamine.
 

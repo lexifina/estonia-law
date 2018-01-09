@@ -1,6 +1,6 @@
-# § 15. Dokumentide ja asjaajamise üleandmine kohtutäituri ametist vabastamise ning ametivolituste peatamise korral
+# § 15. Dokumentide ja asjaajamise üleandmine kohtutäituri ametist vabastamise, ametist tagandamise ning ametivolituste peatamise korral
 
-(1) Ametist lahkuva (edaspidi lahkuv kohtutäitur) või surnud kohtutäituri poolt ametitoimingute tegemisel loodud dokumendid ning nendega seotud õigused ja kohustused, sealhulgas täitemenetluses makstud ettemaksud ning kohtutäituri ametialane arvelduskonto, lähevad üle asjaajamist ülevõtvale kohtutäiturile (edaspidi ülevõttev kohtutäitur). Ülevõtmist korraldab ametikogu.
+(1) Kui kohtutäitur ametist vabastatakse või tagandatakse (edaspidi koos lahkuv kohtutäitur) või sureb, lähevad tema ametitoimingute tegemisel loodud dokumendid ning nendega seotud õigused ja kohustused, sealhulgas täitemenetluses makstud ettemaksud ning kohtutäituri ametialase arvelduskonto käsutamise õigus, üle asjaajamist ülevõtvale kohtutäiturile (edaspidi ülevõttev kohtutäitur). Ülevõtmist korraldab ametikogu.
 
 (2) Lahkuv kohtutäitur ja ülevõttev kohtutäitur allkirjastavad pooleliolevate ametitoimingute, sealhulgas täitemenetlustega seotud nõuete ja nende nõuetega seotud ettemaksude üleandmise kohta üleandmis-vastuvõtmisakti, mille koopia edastatakse kojale ja Justiitsministeeriumile.
 

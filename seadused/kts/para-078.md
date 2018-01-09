@@ -32,7 +32,7 @@ Koja ülesanded on muu hulgas:
 
 - 15) kohtutäiturite tegevuse kohta statistiliste aruannete koostamine ja esitamine Justiitsministeeriumile valdkonna eest vastutava ministri määratud tähtaegadel;
 
-- 16) andmete väljastamine kohtutäituri ametitegevuse raamatust selleks õigustatud isikutele;
+- 16) andmete väljastamine täitemenetlusregistrist selleks õigustatud isikutele;
 
 - 17) kohtutäiturite ja pankrotihaldurite arhiveeritavate dokumentide haldamise korraldamine ameti- või kutsekogu otsuse alusel;
 
@@ -46,4 +46,6 @@ Koja ülesanded on muu hulgas:
 
 - 22) täitemenetluses ja pankrotimenetluses müüdava vallasvara ühislao pidamine;
 
-- 23) Euroopa Parlamendi ja nõukogu määruse (EL) nr 655/2014 artiklis 14 sätestatud teabeasutuse ülesannete täitmine.
+- 23) Euroopa Parlamendi ja nõukogu määruse (EL) nr 655/2014 artiklis 14 sätestatud teabeasutuse ülesannete täitmine;
+
+- 24) koja vahekohtu tegevuse korraldamine.

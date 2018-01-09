@@ -18,6 +18,8 @@
 
 (2) Ametivolituste peatamise ajal ei kohaldata kohtutäiturile ametitoimingute tegemisega seotud kohtutäituri tegevust reguleerivaid õigusnorme. Ametivolituste peatamise ajal säilib kohtutäituri kohustus käituda ja tegutseda väärikalt.
 
+(2¹) Kohtutäituri suhtes on õigus läbi viia distsiplinaar- ja aukohtumenetlust ajal, kui tema ametivolitused on peatatud.
+
 (3) Ametivolituste peatamise ajal on kohtutäituril keelatud teha ametitoiminguid ja osutada ametiteenuseid.
 
 (4) Kohtutäituri ametivolitused taastab valdkonna eest vastutav minister viivitamata pärast ametivolituste peatamise aluse äralangemisest teadasaamist.
