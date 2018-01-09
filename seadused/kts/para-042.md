@@ -1,8 +1,8 @@
-# § 42. Dokumendi koopia valmistamise ja õiendi väljastamise tasu
+# § 42. Väljatrüki ja õiendi väljastamise tasu
 
-(1) Dokumendi koopia valmistamise eest tasub koopia tegemist taotlenud isik. Sätet ei kohaldata haldusorganile, kellel on seadusest tulenev õigus saada täitetoimikust teavet.
+(1) Väljatrüki väljastamise eest tasub väljatrükki taotlenud isik. Sätet ei kohaldata haldusorganile, kellel on seadusest tulenev õigus saada täitetoimikust teavet.
 
-(2) Kohtutäituri tasu dokumendi koopia valmistamise eest on:
+(2) Kohtutäituri tasu dokumendi väljatrüki väljastamise eest on:
 
 - 1) A4 formaadis lehekülje eest 0,31 eurot;
 

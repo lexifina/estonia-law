@@ -8,4 +8,4 @@
 
 (4) Ameti- või kutsekogu pädevuses olevate küsimuste otsustamiseks on otsuse vastuvõtmiseks vaja, et selle poolt on hääletanud üle poole korralisel või erakorralisel ameti- või kutsekogul osalenud liikmetest.
 
-(5) Igal koja liikmel on ameti- või kutsekogus, kuhu ta kuulub, üks hääl. Kui kohtutäitur kuulub nii ameti- kui ka kutsekogusse, loetakse tema hääl ametikogu hääleks.
+(5) Igal koja liikmel on ameti- või kutsekogus, kuhu ta kuulub, üks hääl. Kui kohtutäitur kuulub nii ameti- kui ka kutsekogusse, on tal mõlemas kogus üks hääl.

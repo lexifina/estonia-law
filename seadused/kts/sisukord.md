@@ -48,6 +48,8 @@
 
   - 6. jaotis Aukohus
 
+- 3. jagu Koja vahekohus
+
 4. peatükk RAKENDUSSÄTTED
 
 - 1. jagu Üleminekusätted

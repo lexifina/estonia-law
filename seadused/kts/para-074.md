@@ -1,6 +1,6 @@
 # § 74. Koja liikmemaks
 
-(1) Koja liikmemaksu miinimummäära kehtestavad ameti- ja kutsekogu, olles selle eelnevalt kooskõlastanud Justiitsministeeriumiga.
+(1) Ametikogu liikmemaksu arvestatakse kohtutäituri ametitegevuse pealt ning kutsekogu liikmemaksu arvestatakse pankrotihalduri kutsetegevuse pealt. Koja liikmemaksu miinimummäära kehtestavad ameti- ja kutsekogu, olles selle eelnevalt kooskõlastanud Justiitsministeeriumiga.
 
 (2) Kohtutäiturite liikmemaksu suuruse ja selle arvestamise alused kehtestab ametikogu, pankrotihaldurite liikmemaksu suuruse ja selle arvestamise alused kutsekogu, arvestades liikmemaksu miinimummäära. Liikmemaks tuleb kehtestada suuruses, mis tagab koja piisava rahastatuse õigusaktidega ja koja arengukavaga seatud eesmärkide saavutamiseks ning ülesannete täitmiseks.
 

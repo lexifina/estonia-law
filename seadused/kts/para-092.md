@@ -4,7 +4,7 @@ Ameti- ja kutsekogu juhatuse ülesanded on sõltuvalt nende ameti- või kutseteg
 
 - 1) viia ellu vastavalt ameti- või kutsekogu otsuseid ning eestseisuse otsuseid;
 
-- 2) korraldada õigustatud isikutele teabe väljastamist kohtutäituri ametitegevuse raamatust ja koja arhiveeritud pankrotiasjade toimikutest;
+- 2) korraldada õigustatud isikutele teabe väljastamist täitemenetlusregistrist ja koja arhiveeritud pankrotiasjade toimikutest;
 
 - 3) osaleda koja arengukava eelnõu koostamisel ning eelarve planeerimisel ja koostamisel;
 

@@ -1,6 +1,6 @@
 # § 25. Kohtutäituri asendamine
 
-(1) Kui kohtutäitur soovib viibida ametikohustuste täitmisest eemal üle kahe kuu kalendriaastas, peab ta selleks taotlema ametikogu kaudu valdkonna eest vastutavalt ministrilt ametivolituste peatamist. Kui kohtutäitur ei saa nimetatud taotlust esitada, teavitab ametikogu Justiitsministeeriumi kohtutäituri ametikohustuste täitmisest eemalviibimisest.
+(1) Kui kohtutäitur soovib viibida ametikohustuste täitmisest eemal üle kahe järjestikuse kuu kalendriaastas, peab ta selleks taotlema ametikogu kaudu valdkonna eest vastutavalt ministrilt või tema volitatud ametnikult ametivolituste peatamist. Kui kohtutäitur ei saa nimetatud taotlust esitada, teavitab ametikogu Justiitsministeeriumi kohtutäituri ametikohustuste täitmisest eemalviibimisest.
 
 (2) Kui kohtutäitur soovib viibida või on sunnitud viibima oma ametikohustuste täitmisest eemal üle kümne tööpäeva kalendrikuus, peab ta sellest kirjalikult teavitama ametikogu, kes määrab kohtutäiturile asendaja. Kohtutäituri taotlusel võib kohtutäiturile määrata asendaja ka lühema eemalviibimise korral.
 

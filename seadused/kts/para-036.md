@@ -10,6 +10,8 @@
 
 - 4) kaasomanikevahelise enampakkumise korraldamine;
 
+- 4¹) avaliku enampakkumise korraldamine, millega lõpetatakse kaas- või ühisomand;
+
 - 5) sundvõõrandatava kinnisasja üleskirjutamine ja hindamine;
 
 - 6) sundvõõrandatava kinnisasja valduse ülevõtmise ja -andmise korralduse täitmine;
@@ -19,6 +21,8 @@
 (2) Kohtutäituri põhitasu käesoleva paragrahvi lõike 1 punktides 1–3 ja 7 nimetatud toimingu eest on 140 eurot ja kohtutäituri tasu ettemaks 92 eurot.
 
 (3) Kaasomanikevahelise enampakkumise korral on kohtutäituri põhitasu 278 eurot. Tasu maksab parima pakkumise teinud kaasomanik.
+
+(3¹) Avaliku enampakkumise korraldamise korral, millega lõpetatakse kaas- või ühisomand, on kohtutäituri põhitasu 278 eurot. Täitekulud arvestatakse maha müügitulemist ning täitekulud kannavad kaas- või ühisomanikud võrdeliselt neile väljamaksmisele kuuluva tulemi osaga.
 
 (4) Sundvõõrandamistoimingute põhitasu maksab sundvõõrandi saaja. Tasu arvutatakse käesoleva seaduse § 35 alusel järgmiselt:
 

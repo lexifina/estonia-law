@@ -1,3 +1,3 @@
 # § 90. Koja kantsler
 
-Koja kantsler on kojas alaliselt töötav isik, kes korraldab koja tegevust, juhatab koja kantseleid ja tagab koja organite teenindamise. Kantsler allub koja esimehele.
+Koja kantsler korraldab koja tegevust, juhatab koja kantseleid ja tagab koja organite teenindamise. Kantsleri ametiaja kestus on viis aastat. Kantsler allub koja esimehele.
