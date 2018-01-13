@@ -18,6 +18,10 @@
 
 - 8) makseasutuste ühinemiste ja e-raha asutuste ühinemiste kohta;
 
-- 9) äriühingute kohta, kes on Finantsinspektsioonilt saanud käesoleva seaduse § 13 kohase loa.
+- 9) makseasutustele käesoleva seaduse § 11 lõigete 1–3 ja § 12 lõike 1 alusel kohaldatud erandite kohta;
+
+- 10) käesoleva seaduse § 4¹ lõigetes 1 ja 3 nimetatud teated esitanud isikute ning teadetes kirjeldatud teenuste kohta;
+
+- 11) isikute kohta, kelle makseteenuste osutamise või e-raha teenuste osutamise tegevusluba on kehtetuks tunnistatud.
 
 (2) Käesolevas paragrahvis nimetatud andmed avalikustatakse vastavalt Finantsinspektsiooni seaduse § 53 lõikes 4 sätestatule.

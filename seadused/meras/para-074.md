@@ -12,4 +12,4 @@
 
 - 5) 0,25 protsenti maksete mahu osast, mis on üle 250 miljoni euro.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud maksete mahu osade arvutuste aluseks on 1/12 makseasutuse eelneva aasta jooksul täidetud maksetehingute kogusummast.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud maksete mahu osade arvutuste aluseks on 1/12 makseasutuse eelneva aasta jooksul täidetud maksetehingute kogusummast. Makseasutus, kes on eelneval aastal tegutsenud vähem kui 12 kuud, jagab asjakohase näitaja saamiseks eelneva aasta jooksul täidetud maksete mahu summa eelneval aastal tegutsetud kuude arvuga.

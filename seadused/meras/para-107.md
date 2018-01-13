@@ -1,6 +1,6 @@
 # § 107. Teabe esitamata jätmine
 
-(1) Järelevalveks vajalike aruannete, dokumentide, selgituse või muu teabe esitamisest keeldumise või mitteõigeaegse esitamise või ebaõige või puuduliku teabe esitamise või avalikustamise kohustuse rikkumise eest või andmete esitamise eest sellisel kujul, mis ei võimaldanud järelevalve teostamist, –
+(1) Käesolevas seaduses sätestatud aruannete, dokumentide, selgituste või muu teabe või muude andmete esitamisest keeldumise või mitteõigeaegse esitamise või ebaõige või puuduliku teabe esitamise või avalikustamise kohustuse rikkumise eest või andmete esitamise eest sellisel kujul, mis ei võimaldanud järelevalve teostamist, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

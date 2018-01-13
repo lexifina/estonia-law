@@ -12,4 +12,18 @@
 
 - 1) teise lepinguriigi finantsjärelevalve asutus ei ole täitnud Euroopa Liidu õigusest tulenevaid kohustusi järelevalve teostamisel Eestis piiriüleseid teenuseid osutava või filiaali asutanud krediidiasutuse üle, kes rikub õigusaktide nõudeid, või kui on suurenenud nõuete rikkumise risk;
 
-- 2) Inspektsioonil on vastuväiteid teise lepinguriigi finantsjärelevalve asutuse poolt krediidiasutuse filiaali suhtes ennetus- või muude meetmete rakendamisel või järelevalve teostamisel asjakohase teabe arvesse võtmata jätmise kohta.
+- 2) Inspektsioonil on vastuväiteid teise lepinguriigi finantsjärelevalve asutuse poolt krediidiasutuse filiaali suhtes ennetus- või muude meetmete rakendamisel või järelevalve teostamisel asjakohase teabe arvesse võtmata jätmise kohta;
+
+- 3) teise lepinguriigi finantsjärelevalve asutus ei järgi Euroopa Parlamendi ja nõukogu direktiivi 2015/2366/EL makseteenuste kohta siseturul, direktiivide 2002/65/EÜ, 2009/110/EÜ ning 2013/36/EL ja määruse (EL) nr 1093/2010 muutmise ning direktiivi 2007/64/EÜ kehtetuks tunnistamise kohta (ELT L 337, 23.12.2015, lk 35–127) artiklist 26 või artiklitest 28–31 tulenevaid kohustusi.
+
+(6) Kui teise lepinguriigi finantsjärelevalve asutus pöördub seoses Inspektsiooni poolelioleva haldusmenetlusega Euroopa Parlamendi ja nõukogu direktiivi 2015/2366/EL artikli 27 lõike 1 alusel Euroopa Pangandusjärelevalve Asutuse poole, lükkab Inspektsioon asjaomase haldusakti andmise või toimingu tegemise edasi, kuni erimeelsused on lahendatud vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010 artiklile 19, välja arvatud makseasutuste ja e-raha asutuste seaduse § 93 lõikes 8 sätestatud juhul. Erimeelsuste lahendamise ajaks peatuvad seaduses sätestatud menetlustähtajad.
+
+(7) Inspektsioon esitab Euroopa Pangandusjärelevalve Asutusele teavet:
+
+- 1) makseasutuste kohta vastavalt Euroopa Parlamendi ja nõukogu direktiivi 2015/2366/EL artikli 15 lõikes 5 nimetatud Euroopa Komisjoni rakendusmäärusele;
+
+- 2) makseasutuste ja e-raha asutuste seaduse § 4¹ lõigetes 1 ja 3 nimetatud teated esitanud isikute kohta, näidates ära, millisel alusel välistatakse isiku täidetud maksetehingud ja osutatud teenused makseasutuste ja e-raha asutuste seaduse kohaldamisalast.
+
+(8) Inspektsioon teavitab pärast makseasutuste ja e-raha asutuste seaduse § 63⁶ lõikes 1 nimetatud teate saamist viivitamata Euroopa Pangandusjärelevalve Asutust ja Euroopa Keskpanka olulisest operatsiooni- või turvaintsidendist.
+
+(9) Inspektsioon edastab Euroopa Pangandusjärelevalve Asutusele ja Euroopa Keskpangale koondkujul vastavalt makseasutuste ja e-raha asutuste seaduse § 63⁶ lõikele 3 saadud statistilised andmed.

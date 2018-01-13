@@ -10,6 +10,8 @@
 
 (5) Siseaudiitor on kohustatud talle makseasutuse ja e-raha asutuse kohta teatavaks saanud teabe, mis osutab õigusrikkumistele või klientide huvide kahjustamisele, viivitamata kirjalikult edastama makseasutuse või e-raha asutuse juhtidele ning Finantsinspektsioonile.
 
+(5¹) Makseasutus ja e-raha asutus kontrollivad oma agentide ja filiaalide tegevuse vastavust nõuetele ning teostavad selleks vähemalt üks kord aastas kohapealse kontrolli agendi või filiaali tegevuskohas.
+
 (6) Makseasutus ja e-raha asutus ning nende välisriigi filiaalid säilitavad käesolevas seaduses sätestatud andmed muutumatuna ja Finantsinspektsioonile kättesaadavana vähemalt viie aasta jooksul, kui Finantsinspektsioon ei ole kehtestanud teistsugust tähtaega või seaduses ei ole sätestatud pikemat tähtaega.
 
 (7) Makseasutus ja e-raha asutus ning nende välisriigi filiaalid säilitavad dokumente, milles sätestatakse teenuse osutamise lepingu kohased makseasutuse või e-raha asutuse ja kliendi õigused ja kohustused või tingimused, mille alusel kliendile teenust osutatakse, vähemalt nii kaua, kuni lepinguline või muu makseteenuse või e-raha teenuse osutamisega seotud õigussuhe kliendiga ei ole lõppenud, kui käesolevas seaduses ja muus õigusaktis ei ole sätestatud pikemat tähtaega.

@@ -8,7 +8,7 @@
 
 - 3) välisriikide makseasutuste ja e-raha asutuste Eestis asutatud filiaale, kui vastava välisriigi finantsjärelevalve asutusega ei ole kokku lepitud teisiti;
 
-- 4) käesoleva seaduse § 13 kohase loa saanud äriühinguid;
+- 4) [Kehtetu]
 
 - 5) makseasutusega samasse konsolideerimisgruppi ja e-raha asutusega samasse konsolideerimisgruppi kuuluvaid äriühinguid.
 

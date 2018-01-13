@@ -2,11 +2,11 @@
 
 (1) E-raha asutuse omavahendid peavad igal hetkel olema võrdsed järgmiste näitajatega või ületama neid:
 
-- 1) käesoleva seaduse § 64 lõikes 2 nimetatud aktsia- või osakapitali suurus;
+- 1) käesoleva seaduse § 64 lõikes 2 nimetatud aktsia-, osa- või algkapitali suurus;
 
 - 2) käesoleva paragrahvi lõigetes 2 ja 5 sätestatud meetodite kohaselt arvutatud omavahendite nõuete summa.
 
-(2) E-raha asutuse e-raha väljastamisega seotud omavahendite nõue on kaks protsenti e-raha asutuse väljastatud keskmisest e-raha mahust vastavalt käesoleva seaduse § 12 lõikes 5 sätestatule.
+(2) E-raha asutuse e-raha väljastamisega seotud omavahendite nõue on kaks protsenti e-raha asutuse väljastatud keskmisest e-raha mahust vastavalt käesoleva seaduse § 12 lõikes 2 sätestatule.
 
 (3) Kui e-raha asutus osutab makseteenuseid, mis ei ole seotud e-raha väljastamisega või muude käesoleva seaduse § 7 lõikes 2 nimetatud teenuste osutamisega või tegevustega ja väljastatud e-raha maht ei ole ette teada, siis võib võtta omavahendite nõuete arvutamise aluseks väljastatava e-raha hinnangulise mahu. Eelnimetatud hinnanguline maht peab olema prognoositud varasemate andmete alusel. Finantsinspektsiooni nõudmisel esitab e-raha asutus põhjendused ja asjassepuutuvad andmed hinnangulise mahu arvutamise kohta.
 

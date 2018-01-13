@@ -10,7 +10,7 @@
 
 - 4) taotleja omavahendite minimaalsuurus, mis on arvutatud käesoleva seaduse §-s 16 sätestatud äriplaanis planeeritud kohustusi arvestades, ei vasta makseasutusele või e-raha asutusele õigusaktidega kehtestatud nõuetele;
 
-- 5) taotleja juhid, audiitor või aktsionärid ei vasta käesolevas seaduses või nende alusel antud õigusaktides sätestatud nõuetele;
+- 5) taotleja juhid, audiitor, aktsionärid, osanikud või liikmed ei vasta käesolevas seaduses või nende alusel antud õigusaktides sätestatud nõuetele;
 
 - 6) taotleja ja teise isiku vaheline märkimisväärne seos takistab taotleja üle piisava järelevalve teostamist või see on takistatud teise riigi, kus isik, kellega taotlejal on märkimisväärne seos, on asutatud, õigusaktidest tulenevate nõuete või nende rakendamise tõttu;
 
@@ -29,3 +29,5 @@
 - 3) käesoleva seaduse §-s 16 sätestatud äriplaani adekvaatsust ja piisavust;
 
 - 4) taotleja, tema emaettevõtja ja teiste taotlejaga samasse konsolideerimisgruppi kuuluvate isikute tegevust, finantsseisundit, reputatsiooni ja kogemusi.
+
+(3) Kui taotleja on esitanud taotluse kohaldada käesoleva seaduse § 11 lõikes 1 või 2 või § 12 lõikes 1 nimetatud erandit, on Finantsinspektsioonil lisaks käesoleva paragrahvi lõikes 1 sätestatud juhtudele õigus keelduda taotlejale tegevusloa andmisest, kui erandi kohaldamisega kaasneb klientide huvide, raharingluse, rahaturu toimimise või maksesüsteemi stabiilsuse või usaldusväärsuse kahjustamise oluline risk.

@@ -6,4 +6,4 @@
 
 (3) Finantsinspektsioonil on käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatu täitmise üle järelevalve teostamisel kõik käesolevas seaduses ja Finantsinspektsiooni seadusest sätestatud õigused.
 
-(4) Käesolevas peatükis peetakse makseasutuseks või e-raha asutuseks ka käesoleva seaduse § 13 kohase loa saanud äriühingut.
+(4) [Kehtetu]

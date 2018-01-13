@@ -20,4 +20,18 @@
 
 - 7) sisekontrolli süsteemi toimimise kord;
 
-- 8) sisemised protseduurireeglid rahvusvahelise sanktsiooni seaduse alusel kehtestatud rahvusvaheliste sanktsioonide rakendamiseks ning rahapesu ja terrorismi rahastamise tõkestamise seaduse rakendamiseks ning nende täitmise kontrollimise sisekontrollieeskirjad.
+- 8) sisemised protseduurireeglid rahvusvahelise sanktsiooni seaduse alusel kehtestatud rahvusvaheliste sanktsioonide rakendamiseks ning rahapesu ja terrorismi rahastamise tõkestamise seaduse rakendamiseks ning nende täitmise kontrollimise sisekontrollieeskirjad;
+
+- 9) turvalisusega seotud kliendikaebuste ja turvaintsidentide väljaselgitamise ja lahendamise ning nende suhtes meetmete rakendamise kord, sealhulgas intsidentidest teatamise kord vastavalt käesoleva seaduse §-le 63⁶, ning oluliste operatsiooni- ja turvaintsidentide avastamise ja klassifitseerimise menetlus;
+
+- 10) tundlikele makseandmetele juurdepääsu registreerimise, seire, jälgimise ja piiramise kord;
+
+- 11) talitluspidevuse tagamise kord, sealhulgas oluliste toimingute loetelu, tõhusad hädaolukorra lahendamise plaanid ning nende plaanide asjakohasuse ja tõhususe regulaarse katsetamise ja läbivaatamise menetlus;
+
+- 12) tulemuslikkuse, tehingute ja pettuse kohta statistiliste andmete kogumise kord;
+
+- 13) filiaalide või agentide olemasolu korral käesoleva seaduse § 51 lõike 5¹ kohase tegevuse nõuetele vastavuse kontrollimise kord.
+
+(4) Selle makseasutuse sise-eeskirjad, kes pakub üksnes käesoleva seaduse § 3 lõike 1 punktis 8 nimetatud makseteenust, ei pea sisaldama käesoleva paragrahvi lõike 3 punktis 12 nimetatud korda.
+
+(5) Valdkonna eest vastutav minister võib määrusega kehtestada sise-eeskirjadele esitatavad täpsemad nõuded.

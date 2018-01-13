@@ -14,6 +14,8 @@
 
 (6¹) Kui käesoleva seaduse §-s 47³ nimetatud ühisotsustusmenetlust on alustatud enne 2012. aasta 31. detsembrit, on käesoleva seaduse § 47³ lõikes 4 sätestatud ajavahemik kuus kuud.
 
+(6²) Käesoleva seaduse § 39 lõike 2 punktis 12 sätestatud mahuosa määrasid rakendatakse makseasutuste suhtes 2018. aasta ja sellele järgnevate eelarveaastate kohta.
+
 (7) [Kehtetu]
 
 (8) Krediidiandja ja -vahendaja kohustust tasuda järelevalvetasu mahuosa määra alusel ettemakset ja lõppmakset kohaldatakse alates 2017. eelarveaastast.

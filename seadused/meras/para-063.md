@@ -1,6 +1,6 @@
 # § 63. Makseteenuse ja e-raha teenuse osutamisele esitatavad nõuded
 
-(1) Makseteenuste osutamise ja makseteenuse lepingu, sealhulgas arvelduslepingu suhtes kohaldatakse võlaõigusseaduse 40. peatükis ja muudes õigusaktides maksekäsundi ja makseteenuste kohta sätestatut.
+(1) Makseteenuste osutamise ja makseteenuse lepingu suhtes kohaldatakse võlaõigusseaduse 40. peatükis ja muudes õigusaktides maksekäsundi ja makseteenuste kohta sätestatut.
 
 (2) E-raha väljastaja on kohustatud kliendi raha vastu viivitamata väljastama e-raha vastavalt saadud raha nimiväärtusele.
 
