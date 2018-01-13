@@ -10,7 +10,7 @@
 
 - 2) käesoleva paragrahvi lõikes 1 sätestatud tähtajast pikema tähtaja, mille jooksul peab taotleja viima ennast tegevusloa saamise aluseks olevate nõuetega kooskõlla.
 
-(4) Kui esitatud dokumentidest ja andmetest nähtub, et taotleja äriplaanis kavandatud teenustega seotud riskid ei ole piisavalt kaetud, sealhulgas tema organisatsiooniline ülesehitus ja juhtimisstruktuur ei ole piisavad makseasutuse või e-raha asutuse järjepidevaks tegevuseks ning tema siseprotseduurid ja -kontroll ei taga piisavat riskide juhtimist, võib Finantsinspektsioon taotleja klientide huvide kaitseks lisaks käesoleva paragrahvi lõikes 3 sätestatule kehtestada tegevusloa andmisel taotlejale kõrvaltingimusi, millega:
+(4) Kui esitatud dokumentidest ja andmetest nähtub, et makseteenustega mitteseotud teenuste osutamine takistab makseasutuse või e-raha asutuse üle vajalikul tasemel järelevalve teostamist või taotleja äriplaanis kavandatud teenustega seotud riskid ei ole piisavalt kaetud, sealhulgas tema organisatsiooniline ülesehitus ja juhtimisstruktuur ei ole piisavad makseasutuse või e-raha asutuse järjepidevaks tegevuseks ning tema siseprotseduurid ja -kontroll ei taga piisavat riskide juhtimist, võib Finantsinspektsioon taotleja klientide huvide kaitseks lisaks käesoleva paragrahvi lõikes 3 sätestatule tegevusloa andmisel ette näha taotlejale kõrvaltingimusi, millega:
 
 - 1) piiratakse makseteenuste või e-raha teenuste või nendega seotud kõrvalteenuste osutamist;
 
@@ -21,6 +21,8 @@
 - 1) selle isiku nimi ja registrikood, kelle kohta otsus tehakse;
 
 - 2) selle teenuse liik või liigid, mille kohta otsus tehakse;
+
+- 2¹) erandi kohaldamine, kui vastav taotlus rahuldatakse;
 
 - 3) otsuse tegemise ja jõustumise kuupäev.
 

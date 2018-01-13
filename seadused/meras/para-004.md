@@ -4,7 +4,7 @@
 
 - 1) maksetehingud, mis tehakse üksnes sularahas otse maksjalt saajale ilma mis tahes vahendava sekkumiseta;
 
-- 2) maksetehingud maksjalt saajale, mis tehakse majandusagendi vahendusel, kes võib maksja või saaja nimel pidada läbirääkimisi kauba või teenuse müügi või ostu üle või tema nimel sõlmida müügi- või ostutehinguid;
+- 2) maksetehingud maksjalt saajale, mis tehakse majandusagendi vahendusel, kellel on lepinguga antud õigus kas üksnes maksja või üksnes saaja nimel pidada läbirääkimisi kauba või teenuse müügi või ostu üle või tema nimel sõlmida müügi- või ostulepinguid;
 
 - 3) pangatähtede ja müntide vedu, nende kogumine, töötlemine ja tarnimine;
 
@@ -12,7 +12,7 @@
 
 - 5) teenused, mille puhul makse saaja tasub seoses kauba või teenuse ostmisega kliendi selge taotluse korral talle sularaha ühe osana maksetehingust enne maksetehingu täitmist;
 
-- 6) sularaha vahetusteenus, mille puhul raha ei hoita maksekontol;
+- 6) sularaha valuutavahetusteenus, mille puhul raha ei hoita maksekontol;
 
 - 7) maksetehingud, mis tehakse makse- või väärtpaberiarveldussüsteemis arveldusagentide, kesksete osapoolte, arvelduskodade või keskpankade ja muude süsteemis osalejate ning makseteenuse pakkujate vahel;
 
@@ -20,9 +20,9 @@
 
 - 9) makseteenuste osutamise tehnilised tugiteenused, sealhulgas andmetöötluse ja andmete säilitamisega ning usalduse ja eraelu puutumatuse kaitsega seotud teenused, andmete ja olemi autentimisega, sidevõrgu- ja infotehnoloogiliste teenuste osutamisega, makseteenustes kasutatavate terminalide ja seadmete kasutamiseks andmise ja nende hooldusega seotud teenused, mille käigus ülekantav raha ei kuulu selliste teenuste pakkujatele;
 
-- 10) teenused või tehingud, mis põhinevad maksevahenditel, mida saab kaupade või teenuste ostmiseks kasutada üksnes eelnimetatud maksevahendi väljaandja valduses olevates siseruumides ja maa-alal või väljaandjaga majandustegevuses sõlmitud lepingu alusel kas ühise piiratud teenusepakkujatega võrgustiku vahendusel või piiratud valikuga kaupade või teenuste ostmiseks;
+- 10) teenused, mis põhinevad üksnes piiratud viisil kasutataval makseinstrumendil ja mille puhul on täidetud vähemalt üks käesoleva paragrahvi lõikes 3 sätestatud tingimus;
 
-- 11) mis tahes telekommunikatsiooni-, digitaalse või infotehnoloogilise seadme abil täidetavad maksetehingud, kui ostetavad kaubad või teenused toimetatakse kohale ning neid kasutatakse nimetatud telekommunikatsiooni-, digitaalse või infotehnoloogilise seadme abil, tingimusel et telekommunikatsiooni-, digitaalse või infotehnoloogilise lahenduse pakkuja ei tegutse üksnes makseasutuse kliendi ning kaupade või teenuste pakkuja vahelise vahendajana;
+- 11) elektroonilise side teenuse kasutaja maksetehingud, mida elektroonilise side ettevõtja täidab lisaks elektroonilise side teenuste osutamisele, ja mis vastavad käesoleva paragrahvi lõikes 4 sätestatud tingimustele;
 
 - 12) maksetehingud, mida tehakse makseteenuste pakkujate, nende agentide või filiaalide vahel nende enda nimel;
 
@@ -45,3 +45,19 @@
 - 6) paberil reisitšekid;
 
 - 7) paberil rahakaardid vastavalt Ülemaailmse Postiliidu määratlusele.
+
+(3) Makseteenusena ei käsitata käesoleva paragrahvi lõike 1 punktis 10 nimetatud teenust, mis põhineb makseinstrumendil:
+
+- 1) mille valdajal on võimalik omandada kaupu või kasutada teenuseid ainult makseinstrumendi väljastaja ruumides või vahetult väljastajaga sõlmitud lepingu alusel kaupu müüvate või teenuseid osutavate isikute piiratud võrgustikus;
+
+- 2) mida saab kasutada üksnes väga piiratud valiku kaupade või teenuste omandamiseks;
+
+- 3) mis kehtib vaid Eestis ja mis antakse ettevõtja või riigi- või kohaliku omavalitsuse asutuse taotluse korral ning mida reguleerib riik või kohalik omavalitsus sotsiaalsetel või maksustamisega seotud eesmärkidel, et omandada konkreetseid kaupu või saada teenuseid tarnijatelt, kes on sõlminud väljaandjaga kaupade müügi või teenuste osutamise lepingu.
+
+(4) Makseteenusena ei käsitata käesoleva paragrahvi lõike 1 punktis 11 nimetatud maksetehingute täitmist, kui ükski maksetehing ei ole suurem kui 50 eurot ja maksetehingute kogusumma ei ületa kasutaja kohta 300 eurot kuus või 300 eurot kalendrikuus elektroonilise side ettevõtja juures asuva konto eelrahastamise korral ning kui maksetehingud vastavad ühele järgmistest tingimustest:
+
+- 1) tehing tehakse kasutaja või teenuse tellija jaoks digitaalse infosisu ja häälepõhiste teenuste ostmiseks, olenemata digitaalse infosisu ostmiseks või tarbimiseks kasutatavast seadmest, ja tehingu summa lisatakse elektroonilise side teenustega seonduvale arvele;
+
+- 2) tehing täidetakse elektroonilise seadme abil ja tehingu summa lisatakse elektroonilise side teenustega seonduvale arvele heategevuse raames, piletite ostmiseks või parkimistasu maksmiseks.
+
+(5) Käesoleva paragrahvi lõike 4 punktis 1 nimetatud digitaalne infosisu hõlmab kaupu või teenuseid, mida pakutakse või mis on toodetud ja tarnitud digitaalsel kujul ja mille kasutamine või tarbimine on võimalik vaid tehnilise seadmega, ega hõlma mingil viisil füüsiliste kaupade ja teenuste kasutamist või tarbimist.

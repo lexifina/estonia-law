@@ -1,6 +1,6 @@
 # § 41. Järelevalvetasu ettemakse arvutamine
 
-(1) Krediidiasutuse, makseasutuse, e-raha asutuse, investeerimisühingu, krediidiandja ja fondivalitseja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või välisriigi äriühingu Eesti filiaali vara, valitsetavate investeerimisfondide vara või krediidiandja puhul tarbijatele väljastatud tarbimiskrediidi jäägi aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi või aruannete andmetel eelmise aasta 31. detsembri ning jooksva aasta 31. märtsi ja 30. juuni seisuga.
+(1) Krediidiasutuse, e-raha asutuse, investeerimisühingu, krediidiandja ja fondivalitseja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või välisriigi äriühingu Eesti filiaali vara, valitsetavate investeerimisfondide vara või krediidiandja puhul tarbijatele väljastatud tarbimiskrediidi jäägi aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi või aruannete andmetel eelmise aasta 31. detsembri ning jooksva aasta 31. märtsi ja 30. juuni seisuga.
 
 (1¹) Määratud väljamaksetega tööandja pensionifondi järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. detsembri ning jooksva aasta 31. märtsi ja 30. juuni seisuga, ja Inspektsioonile esitatud jooksva aasta esimese kuue kuu fondi tehtud sissemaksete kahekordne kogusumma.
 
@@ -12,9 +12,11 @@
 
 (4) Kindlustusmaakleri järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusmaakleri Eesti filiaali Inspektsioonile esitatud eelmise aasta vahendustasude kogusumma.
 
-(5) Väärtpaberite keskdepositooriumi ja pensioniregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja ning aruandlusteenuse osutaja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku eelmise aasta kasumiaruandes kajastatud äritulu.
+(5) Väärtpaberite keskdepositooriumi ja pensioniregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja, aruandlusteenuse osutaja ja makseasutuse, kellele kohaldatakse makseasutuste ja e-raha asutuste seaduse § 11 lõikes 3 nimetatud erandit või kes osutab sama seaduse § 3 lõike 1 punktis 5 nimetatud makseteenust, järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku eelmise aasta kasumiaruandes kajastatud äritulu.
 
 (5¹) Krediidivahendaja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või vastava krediidivahendaja Eesti filiaali Inspektsioonile esitatud eelmise aasta raamatupidamise aastaaruandes kajastatud tarbijatele vahendatud tarbimiskrediidi kogusumma.
+
+(5²) Makseasutuse järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või vastava makseasutuse Eesti filiaali poolt Inspektsioonile eelmise aasta kohta esitatud aruannetes kajastatud täidetud või algatatud maksetehingute kogusumma.
 
 (6) Lõpetamise korral võetakse aluseks likvideerimisbilanss.
 

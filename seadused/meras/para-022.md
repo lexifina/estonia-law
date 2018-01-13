@@ -10,6 +10,10 @@
 
 - 3) makseasutus või e-raha asutus ei vasta kehtivatele tegevusloa andmise tingimustele;
 
+- 3¹) makseasutus või e-raha asutus ei täida käesoleva seaduse § 14 lõikes 3² sätestatud kohustusi;
+
+- 3²) keeldutakse käesoleva seaduse § 14 lõike 3² punktis 1 nimetatud taotluse alusel tegevusloa andmise otsuse muutmisest ja erandi kohaldamise lõpetamisest;
+
 - 4) ilmnevad käesoleva seaduse § 19 lõike 1 punktis 5 sätestatud asjaolud;
 
 - 5) makseasutus või e-raha asutus on korduvalt või olulisel määral rikkunud tema tegevust reguleerivates õigusaktides sätestatut;
@@ -20,9 +24,11 @@
 
 - 8) makseasutus või e-raha asutus avaldab oma tegevuse või juhtide kohta oluliselt ebaõiget või eksitavat teavet või reklaami;
 
-- 9) makseasutus või e-raha asutus ei ole võimeline täitma endale võetud kohustusi või tema tegevus kahjustab muul põhjusel oluliselt klientide huve, raharinglust, rahaturu toimimist või maksesüsteemi stabiilsust;
+- 9) makseasutus või e-raha asutus ei ole võimeline täitma endale võetud kohustusi või tema tegevus kahjustab muul põhjusel klientide huve, raharinglust, rahaturu toimimist või maksesüsteemi stabiilsust või usaldusväärsust oluliselt;
 
 - 10) makseasutuse või e-raha asutuse omavahendite suurus ei vasta käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud nõuetele;
+
+- 10¹) makseasutusel, kes osutab käesoleva seaduse § 3 lõike 1 punktis 7 või 8 nimetatud makseteenust, ei ole käesoleva seaduse §-le 63⁷ vastavat vastutuskindlustust või garantiilepingut;
 
 - 11) makseasutus või e-raha asutus kuulub konsolideerimisgruppi, mille struktuur ei võimalda saada konsolideeritud järelevalveks vajalikku informatsiooni, või makseasutusega või e-raha asutusega samasse konsolideerimisgruppi kuuluv äriühing tegutseb välisriigi õigusaktide alusel ja seetõttu on piisava järelevalve teostamine takistatud;
 

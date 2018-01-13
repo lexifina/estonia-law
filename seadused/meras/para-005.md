@@ -1,6 +1,6 @@
 # § 5. Makseasutus
 
-(1) Makseasutus on äriühing, kelle püsiv tegevus on makseteenuste osutamine. Makseasutus võib tegutseda üksnes aktsiaseltsina, kui ta osutab mõnda käesoleva seaduse § 3 lõikes 1, välja arvatud punktis 6, nimetatud makseteenust. Makseasutus on finantseerimisasutus krediidiasutuste seaduse § 5 tähenduses.
+(1) Makseasutus on äriühing, kelle püsiv tegevus on makseteenuste osutamine. Makseasutus võib tegutseda üksnes aktsiaseltsina, kui ta osutab mõnda käesoleva seaduse § 3 lõike 1 punktides 1–5 nimetatud makseteenust. Makseasutus on finantseerimisasutus krediidiasutuste seaduse § 5 tähenduses.
 
 (2) Lisaks käesoleva seaduse §-s 3 loetletud makseteenuste osutamisele võib makseasutus tegeleda järgmiste teenuste ja tegevustega:
 
@@ -10,9 +10,9 @@
 
 - 3) muud makseteenuste osutamisega mitteseotud tegevused, kui seaduses ei ole sätestatud teisiti.
 
-(3) Makseasutus võib tema poolt hoitavaid maksekontosid kasutada üksnes maksetehingute täitmiseks. Makseasutuse kliendilt makseteenuse osutamiseks saadud raha ei käsitata hoiuse ega muu tagasimakstava vahendina krediidiasutuste seaduse § 4 tähenduses ega e-rahana käesoleva seaduse § 6 tähenduses.
+(3) Makseasutus võib tema poolt hoitavaid maksekontosid kasutada üksnes maksetehingute täitmiseks. Makseasutuse kliendilt makseteenuse osutamiseks saadud rahalisi vahendeid ei käsitata hoiuse ega muu tagasimakstava vahendina krediidiasutuste seaduse § 4 tähenduses ega e-rahana käesoleva seaduse § 6 tähenduses.
 
-(4) Makseasutus võib makseteenuse osutamisega seotud laenu anda üksnes juhul, kui täidetud on järgmised tingimused:
+(4) Makseasutus võib anda laenu üksnes seoses käesoleva seaduse § 3 lõike 1 punktides 4 ja 5 nimetatud makseteenuste osutamisega ja juhul, kui täidetud on järgmised tingimused:
 
 - 1) laenu andmine on kõrvalteenus ning seda antakse üksnes maksetehingu täitmiseks;
 
@@ -28,4 +28,4 @@
 
 (6) Makseasutus ei tohi tegeleda hoiuste ja muude tagasimakstavate vahendite kaasamisega krediidiasutuste seaduse § 4 tähenduses.
 
-(7) Hoiu-laenuühistu, kes osutab makseteenuseid, on makseteenuse osutaja käesoleva seaduse tähenduses ja talle kohaldatakse käesolevas seaduses ja teistes õigusaktides makseteenuse osutaja kohta sätestatut käesolevas seaduses ja hoiu-laenuühistu seaduses ettenähtud erisustega. Hoiu-laenuühistu suhtes ei kohaldata käesoleva paragrahvi lõike 1 teises lauses sätestatut.
+(7) Hoiu-laenuühistu, kes osutab makseteenuseid, on makseteenuse pakkuja käesoleva seaduse tähenduses ja talle kohaldatakse käesolevas seaduses ja teistes õigusaktides makseteenuse pakkuja kohta sätestatut käesolevas seaduses ja hoiu-laenuühistu seaduses ettenähtud erisustega. Hoiu-laenuühistu suhtes ei kohaldata käesoleva paragrahvi lõike 1 teises lauses sätestatut.

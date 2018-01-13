@@ -14,7 +14,7 @@
 
 (4) Käesolevas seaduses tähendab märkimisväärne seos olukorda, kus vähemalt kaks isikut on seotud:
 
-- 1) osaluse kaudu, mille puhul äriühingus või muus juriidilises isikus omatakse vähemalt 20 protsenti aktsia- või osakapitalist või aktsiate või osadega määratud häältest;
+- 1) osaluse kaudu, mille puhul äriühingus või muus juriidilises isikus omatakse vähemalt 20 protsenti aktsia-, osa- või algkapitalist või aktsiate või osadega määratud häältest;
 
 - 2) kontrollsuhte kaudu käesoleva paragrahvi lõike 3 tähenduses.
 

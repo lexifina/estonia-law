@@ -18,8 +18,14 @@
 
 - 8) riskide juhtimise üldpõhimõtted ja riskide juhtimise strateegia;
 
-- 9) investeerimispoliitika.
+- 9) investeerimispoliitika;
+
+- 10) muud tähtsust omavad asjaolud.
 
 (2) Äriplaan esitatakse vähemalt kolme aasta kohta.
 
-(3) Finantsinspektsioonil on õigus nõuda äriplaani täiendamist, kui tema hinnangul ei ole äriplaanis esitatud finantsnäitajad ja muud andmed usaldusväärsed ning omavahendite minimaalsuurus, mis on arvutatud äriplaanis planeeritud kohustusi arvestades, ei vasta makseasutustele või e-raha asutusele õigusaktidega kehtestatud nõuetele.
+(3) Finantsinspektsioonil on õigus nõuda äriplaani täiendamist, kui tema hinnangul:
+
+- 1) ei ole äriplaanis esitatud finantsnäitajad ja muud andmed usaldusväärsed ning omavahendite minimaalsuurus, mis on arvutatud äriplaanis planeeritud kohustusi arvestades, ei vasta makseasutusele või e-raha asutusele õigusaktidega kehtestatud nõuetele;
+
+- 2) ei ole äriplaani põhjal võimalik veenduda taotleja suutlikkuses rakendada usaldusväärseks tegutsemiseks kohaseid ja proportsionaalseid süsteeme, vahendeid ning protseduure.

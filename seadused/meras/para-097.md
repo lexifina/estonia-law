@@ -1,6 +1,14 @@
 # § 97. Kohapealne kontroll
 
-(1) Finantsinspektsioonil on järelevalve teostamiseks õigus teostada makseasutuse või e-raha asutuse ja tema konsolideerimisgruppi kuuluva äriühingu (edaspidi käesolevas peatükis kontrollitav) asu- või tegevuskohas kohapealset kontrolli.
+(1) Finantsinspektsioonil on järelevalve teostamiseks õigus teostada kohapealset kontrolli järgmiste isikute (edaspidi käesolevas peatükis kontrollitav) asu- ja tegevuskohas:
+
+- 1) makseasutus ja e-raha asutus;
+
+- 2) makseasutuse või e-raha asutuse konsolideerimisgruppi kuuluv äriühing;
+
+- 3) makseagent;
+
+- 4) isik, kellele on vastavalt käesoleva seaduse §-le 62 edasi antud tööülesandeid või tegevusi.
 
 (2) Kohapealne kontroll tehakse, kui:
 

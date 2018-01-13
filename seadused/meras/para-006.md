@@ -14,7 +14,7 @@
 
 (4) E-raha teenus käesoleva seaduse tähenduses on e-raha väljastamine ja e-raha väljastamise või haldamisega vahetult seotud lisateenus.
 
-(5) Ühele e-raha seadmele võib salvestada e-raha kuni 1000 euro väärtuses, kui e-raha seade ei võimalda sellele korduvat e-raha salvestamist (edaspidi taaslaadimine). Kui e-raha seade võimaldab taaslaadimist, võib kalendriaasta jooksul ühele e-raha seadmele salvestada või taaslaadida kuni 2500 euro väärtuses e-raha.
+(5) [Kehtetu]
 
 (6) E-raha ei käsitata hoiuse ega muu tagasimakstava vahendina krediidiasutuste seaduse § 4 tähenduses.
 
@@ -22,7 +22,7 @@
 
 - 1) e-raha asutus käesoleva seaduse tähenduses;
 
-- 2) äriühing, kes on saanud loa kasutada käesoleva seaduse §-s 12 nimetatud erandit;
+- 2) [Kehtetu]
 
 - 3) krediidiasutus krediidiasutuste seaduse tähenduses;
 

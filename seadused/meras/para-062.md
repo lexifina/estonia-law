@@ -2,7 +2,7 @@
 
 (1) Makseasutusel ja e-raha asutusel on oma kohustuste paremaks täitmiseks õigus makseteenuse ja e-raha teenuse osutamisega seotud tegevusi või tööülesandeid edasi anda kolmandale isikule (edaspidi käesolevas paragrahvis edasiandmine). Nimetatud juhul peavad makseasutus ja e-raha asutus sellest eelnevalt teavitama Finantsinspektsiooni.
 
-(2) Olulisi tööülesandeid ja tegevusi ei või edasi anda sellisel viisil, mis võib kahjustada või vähendada makseasutuse või e-raha asutuse suutlikkust teostada efektiivset sisekontrolli või makseasutuse või e-raha asutuse üle vajalikul tasemel järelevalve teostamist.
+(2) Olulisi tööülesandeid, tegevusi ja infosüsteeme ei või edasi anda sellisel viisil, mis võib kahjustada või vähendada makseasutuse või e-raha asutuse suutlikkust teostada efektiivset sisekontrolli või makseasutuse või e-raha asutuse üle vajalikul tasemel järelevalve teostamist.
 
 (3) Oluline tööülesanne või tegevus on selline tegevus, mille puudulik täitmine või täitmata jätmine kahjustaks oluliselt makseasutuse või e-raha asutuse vastavust käesoleva seaduse nõuetele või selle alusel antud õigusaktide nõuetele või tegevusloa saamise tingimustele ja sellega kaasnevatele kohustustele või kahjustaks oluliselt makseasutuse või e-raha asutuse finantstulemust, usaldusväärsust või osutatavate teenuste usaldusväärsust või nende osutamise järjepidevust.
 
@@ -23,6 +23,8 @@
 (7) Kui makseasutus või e-raha asutus ei ole täitnud oma kohustusi käesoleva paragrahvi lõikes 1 sätestatud kolmanda isiku ees, ei saa nimetatud kolmas isik pöörata oma sellekohaseid nõudeid makseasutuse ega e-raha asutuse klientide vastu.
 
 (8) Makseasutusel ja e-raha asutusel peab olema õigus vajaduse korral edasiandmise leping lõpetada mõistliku etteteatamistähtajaga, kahjustamata sealjuures oma klientidele teenuste osutamise järjepidevust ja kvaliteeti ning nende õigustatud huve.
+
+(8¹) Makseasutus ja e-raha asutus teavitavad Finantsinspektsiooni viivitamata tegevuse ja tööülesande edasiandmise lõpetamisest või muutustest edasiandmise asjaoludes.
 
 (9) Finantsinspektsioon võib teha makseasutusele või e-raha asutusele ettekirjutuse, millega nõutakse makseagendile või edasimüüjale antud teenuse osutamise õiguse tagasivõtmist, kui rikutakse makseasutuse või e-raha asutuse klientide õigustatud huve või on sellise rikkumise oht.
 

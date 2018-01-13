@@ -8,7 +8,7 @@
 
 - 3) väärtpaberite keskdepositooriumi ja pensioniregistri pidaja ja väärtpaberiarveldussüsteemi korraldaja korral õigusakti kohaselt nõutavast kõrgeimast minimaalsest omakapitali summast;
 
-- 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse, krediidiandja, fondivalitseja ja määratud väljamaksetega tööandja pensionifondi korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsia- või osakapitali summast;
+- 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse, krediidiandja, fondivalitseja ja määratud väljamaksetega tööandja pensionifondi korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsia-, osa- või algkapitali summast;
 
 - 5) pensionifondi fondivalitseja korral õigusakti kohaselt nõutavast algkapitali minimaalsest summast.
 
@@ -30,9 +30,9 @@
 
 - 5) [Kehtetu]
 
-- 5¹) fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,01–0,1 protsendiga vastavalt tema valitsetavate eurofondide või alternatiivfondide varast, kui käesoleva lõike punktist 5² ei tulene teisiti, või välisriigi fondivalitseja valitsetavate Eestis moodustatud või asutatud eurofondide või alternatiivfondide varast, kui neid fonde valitsetakse piiriüleselt, kusjuures vara hulka ei arvestata alternatiivfonde, mille vara kogumaht ei ületa investeerimisfondide seaduse § 3 lõikes 6 sätestatud künnist;
+- 5¹) fondivalitseja või välisriigi fondivalitseja Eesti filiaali korral 0,01–0,1 protsendiga tema valitsetavate eurofondide või alternatiivfondide varast, kui käesoleva lõike punktist 5² ei tulene teisiti, või välisriigi fondivalitseja valitsetavate Eestis moodustatud või asutatud eurofondide või alternatiivfondide varast, kui neid fonde valitsetakse piiriüleselt, kusjuures vara hulka ei arvestata väikesemahuliste alternatiivfondide fondivalitseja valitsetavaid alternatiivfonde;
 
-- 5²) fondivalitseja korral 0,001–0,01 protsendiga tema valitsetavate välisriigis moodustatud või asutatud eurofondide või alternatiivfondide varast, kui nimetatud fondide osakuid või aktsiaid ei pakuta Eestis avalikult, kusjuures vara hulka ei arvestata alternatiivfonde, mille vara kogumaht ei ületa investeerimisfondide seaduse § 3 lõikes 6 sätestatud künnist;
+- 5²) fondivalitseja korral 0,001–0,01 protsendiga tema valitsetavate välisriigis moodustatud või asutatud eurofondide või alternatiivfondide varast, kui nimetatud fondide osakuid või aktsiaid ei pakuta Eestis avalikult, kusjuures vara hulka ei arvestata väikesemahuliste alternatiivfondide fondivalitseja valitsetavaid alternatiivfonde;
 
 - 5³) määratud väljamaksetega tööandja pensionifondi korral 0,02−0,25 protsendiga fondi vara ja fondi tehtud sissemaksete kogusummast;
 
@@ -50,7 +50,11 @@
 
 - 11) e-raha asutuse või välisriigi e-raha asutuse Eesti filiaali korral 0,05–0,5 protsendiga e-raha asutuse või vastava Eesti filiaali varast;
 
-- 12) makseasutuse või välisriigi makseasutuse Eesti filiaali korral 0,05–0,5 protsendiga makseasutuse või vastava Eesti filiaali varast;
+- 12) makseasutuse või välisriigi makseasutuse Eesti filiaali korral 0,0035–0,035 protsendiga makseasutuse või Eesti filiaali täidetud ning makseasutuste ja e-raha asutuste seaduse § 3 lõike 1 punktis 7 nimetatud makseteenuse osutamise käigus algatatud maksetehingute kogusummast;
+
+- 12¹) makseasutuse korral, kellele kohaldatakse makseasutuste ja e-raha asutuste seaduse § 11 lõikes 3 nimetatud erandit, või välisriigi makseasutuse Eesti filiaali korral, kes osutab üksnes makseasutuste ja e-raha asutuste seaduse § 3 lõike 1 punktis 8 nimetatud makseteenust, 0,1–0,7 protsendiga ärituludest;
+
+- 12²) makseasutuse või välisriigi makseasutuse Eesti filiaali korral, kes osutab makseasutuste ja e-raha asutuste seaduse § 3 lõike 1 punktis 5 nimetatud makseteenust, 0,1–0,7 protsendiga ärituludest;
 
 - 13) atmosfääriõhu kaitse seaduse § 162 lõike 1 alusel enampakkumisel otsepakkumiste esitamiseks loa taotlenud isiku korral 0,01–0,5 protsendiga isiku tehtud otsepakkumiste mahust;
 

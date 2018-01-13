@@ -2,7 +2,7 @@
 
 (1) Kui makseasutus või e-raha asutus kuulub konsolideerimisgruppi, kuhu kuulub vähemalt üks krediidiasutus, käsitatakse konsolideerimisgruppi krediidiasutuse konsolideerimisgrupina ja sellele kohaldatakse krediidiasutuste seaduses ja selle alusel sätestatut.
 
-(2) Kui makseasutus või e-raha asutus ja makseasutuse või e-raha asutuse emaettevõtjaks olev krediidiasutus kuuluvad Finantsinspektsiooni konsolideeritud järelevalve alla, ei pea makseasutus ega e-raha asutus Finantsinspektsiooni nõusolekul omavahendite arvutamisel käesolevas peatükis sätestatut järgima.
+(2) Kui makseasutus või e-raha asutus ja makseasutuse või e-raha asutuse emaettevõtjaks olev krediidiasutus kuuluvad Finantsinspektsiooni konsolideeritud järelevalve alla, ei pea makseasutus ega e-raha asutus Finantsinspektsiooni nõusolekul omavahendite arvutamisel järgima käesoleva seaduse § 71 lõike 1 punktis 2 ning § 72 lõike 2 punktis 2 sätestatut.
 
 (3) Finantsinspektsioon annab käesoleva paragrahvi lõikes 2 nimetatud nõusoleku, kui on täidetud järgmised tingimused:
 

@@ -8,7 +8,7 @@
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud konfidentsiaalse teabe ja finantsjärelevalve tulemusi kajastavate dokumentide avaldamine on lubatud:
 
-- 1) kriminaalasja arutavale kohtule ja uurimisorganile seoses finantsjärelevalve teostamisel avastatud tegudega, samuti finantsjärelevalve subjekti, selle juhi või töötaja tegudega, millel on kuriteo tunnused;
+- 1) süütegu arutavale kohtule, uurimisasutusele ja prokuratuurile seoses finantsjärelevalve teostamisel avastatud tegudega, samuti finantsjärelevalve subjekti, selle juhi või töötaja tegudega, millel on süüteo tunnused;
 
 - 1¹) olemasoleva teabe ulatuses julgeolekuasutusele julgeolekuasutuste seaduse §-s 6 ja § 7 lõikes 1 sätestatud ülesannete täitmiseks kuritegude ennetamisel ja tõkestamisel ning riigisaladuse ja salastatud välisteabe seaduses nimetatud julgeolekukontrolli teostamiseks;
 

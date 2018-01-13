@@ -24,4 +24,4 @@
 
 - 4) tähtaegselt esitamata, kuid tunnustatud nõuded.
 
-(6) Makseasutuse või e-raha asutuse käesoleva seaduse § 68 lõike 1 punktis 1 sätestatud omavahenditest tulenevad tunnustatud nõuded rahuldatakse pärast tähtaegselt esitamata, kuid tunnustatud nõuete rahuldamist.
+(6) [Kehtetu]

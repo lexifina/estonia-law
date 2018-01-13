@@ -6,7 +6,7 @@
 
 - 2) äriühingu asutamise puhul asutamislepingu või -otsuse notariaalselt kinnitatud ärakiri;
 
-- 3) sissemakstud või sissemakstava aktsia- või osakapitali olemasolu tõendav dokument;
+- 3) aktsia- või osakapitali sissemaksmist või algkapitali olemasolu tõendav dokument;
 
 - 4) tegevuskava, kus eelkõige kirjeldatakse kavandatavaid makseteenuseid või e-raha teenuseid;
 
@@ -18,13 +18,13 @@
 
 - 8) käesoleva seaduse §-s 50 sätestatud sise-eeskirjad ja raamatupidamise sise-eeskiri või nende projektid;
 
-- 9) andmed kavandatavate teenuste osutamiseks vajalike info- ja muude tehnoloogiliste vahendite ja süsteemide, turvasüsteemide, kontrollimehhanismide ja -süsteemide kohta;
+- 9) andmed kavandatavate teenuste osutamiseks vajalike infotehnoloogiliste ja muude vahendite ning süsteemide kohta;
 
 - 10) kirjeldus sisekontrolli süsteemi ja meetmete kohta, mis tagaks kohustuste täitmise seoses rahapesu ja terrorismi rahastamise tõkestamisega ning raha ülekandmisel edastatava teabega maksja kohta;
 
 - 11) taotleja organisatsioonilise struktuuri kirjeldus, mis sisaldab vajaduse korral tema agentide või filiaalide kasutamise või teenuse edasiandmise korra kirjeldust, samuti tema osalust nii riigisisestes kui ka rahvusvahelistes maksesüsteemides;
 
-- 12) taotleja aktsionäride nimekiri, milles on näidatud neist igaühe nimi, olemasolu korral registrikood või isikukood või selle puudumise korral sünniaeg ning andmed iga aktsionäri poolt omandatavate või talle kuuluvate aktsiate või osade ja häälte arvu kohta;
+- 12) taotleja aktsionäride või liikmete nimekiri, milles on näidatud neist igaühe nimi, olemasolu korral registrikood või isikukood või selle puudumise korral sünniaeg ning andmed iga aktsionäri või liikme poolt omandatavate või talle kuuluvate aktsiate või osade ja häälte arvu kohta;
 
 - 13) käesoleva seaduse §-s 40 nimetatud andmed taotlejas olulist osalust omavate isikute kohta;
 
@@ -36,8 +36,24 @@
 
 - 17) tegutseva äriühingu puhul omavahendite suurust tõendavad dokumendid koos vandeaudiitori aruandega;
 
-- 18) Eesti Panga poolt eelnevalt heaks kiidetud maksesüsteemi toimimise tehnilised, majanduslikud ja juriidilised põhimõtted ning nimetatud süsteemi tööd korraldavate reeglite kavand, kui taotleja soovib tegeleda maksesüsteemide haldamisega.
+- 18) kui taotleja soovib tegeleda maksesüsteemi haldamisega, Eesti Panga hinnang selle maksesüsteemi toimimise tehniliste, majanduslike ja juriidiliste põhimõtete ning maksesüsteemi tööd korraldavate reeglite kavandi kohta;
 
-(2) Kui tegevusloa taotluse menetlemise ajal toimuvad käesoleva paragrahvi lõikes 1 nimetatud andmetes või dokumentides muudatused, esitab taotleja viivitamata pärast muudatuste tegemist või nendest teadasaamist Finantsinspektsioonile need andmed või dokumendid uuendatud kujul.
+- 19) turvapoliitika kirjeldus.
 
-(3) Taotleja esitab kirjelduse käesoleva paragrahvi lõike 1 punktides 7, 8 ja 10 sätestatud dokumentide ja nende täitmise auditeerimiskorra ja organisatsioonilise korralduse kohta, mille ta on kehtestanud selleks, et rakendada kõiki vajalikke meetmeid oma klientide õigustatud huvide kaitsmiseks ja makseteenuste toimimise jätkuvuse ning usaldusväärsuse tagamiseks.
+(1¹) Käesoleva paragrahvi lõike 1 punktis 19 nimetatud turvapoliitika kirjeldus sisaldab:
+
+- 1) põhjalikku osutatavate makseteenustega seotud riskide hinnangut ning nende turvalisuskontrolli ja riskide maandamise meetmete kirjeldust, mis on võetud tarvitusele klientidele piisava kaitse pakkumiseks väljaselgitatud ohtude, sealhulgas pettuse ning tundlike ja isikuandmete ebaseadusliku kasutamise eest;
+
+- 2) selgitust, kuidas turvalisuskontrolli ja riskide maandamise meetmetega, sealhulgas käesoleva seaduse § 63⁵ lõikes 1 nimetatud turvameetmetega, tagatakse andmekaitse ja tehnilise turvalisuse kõrge tase, muu hulgas infosüsteemide jaoks, mida kasutavad taotleja või kolmandad isikud, kellele antakse edasi makseteenuse osutamisega seotud tegevusi või tööülesandeid.
+
+(1²) Taotleja, kes taotleb tegevusluba käesoleva seaduse § 3 lõike 1 punktis 7 või 8 nimetatud makseteenuse osutamiseks, esitab koos taotlusega käesoleva seaduse §-s 63⁷ nimetatud vastutuskindlustuse või muu võrreldava tagatise olemasolu tõendava dokumendi. Käesoleva paragrahvi lõike 1 punktis 7 sätestatut ei kohaldata taotleja suhtes, kes taotleb tegevusluba üksnes käesoleva seaduse § 3 lõike 1 punktis 7 nimetatud teenuse osutamiseks.
+
+(1³) Taotleja, kes taotleb käesoleva seaduse § 11 lõikes 1 või 2 või § 12 lõikes 1 sätestatud erandi kohaldamist, esitab Finantsinspektsioonile üksnes käesoleva paragrahvi lõike 1 punktides 1–5, 7, 8, 10, 11, 14, 16 ja 19 ning lõikes 3 nimetatud andmed ja dokumendid.
+
+(1⁴) Taotleja, kes taotleb käesoleva seaduse § 11 lõikes 3 sätestatud erandi kohaldamist, esitab Finantsinspektsioonile üksnes käesoleva paragrahvi lõike 1 punktides 1–5, 8, 14, 16 ja 19 ning lõikes 1² nimetatud andmed ja dokumendid, samuti käesoleva paragrahvi lõikes 3 nimetatud meetmete kirjelduse sise-eeskirja ja raamatupidamise sise-eeskirja kohta.
+
+(2) Kui tegevusloa taotluse menetlemise ajal toimuvad käesoleva paragrahvi lõigetes 1²–1⁴ nimetatud andmetes või dokumentides muudatused, esitab taotleja viivitamata pärast muudatuste tegemist või nendest teadasaamist Finantsinspektsioonile need andmed või dokumendid uuendatud kujul.
+
+(3) Taotleja esitab kirjelduse käesoleva paragrahvi lõike 1 punktides 7, 8, 10 ja 11 sätestatud dokumentide ja nende täitmise auditeerimiskorra ja organisatsioonilise korralduse kohta, mille ta on kehtestanud selleks, et rakendada kõiki vajalikke meetmeid oma klientide õigustatud huvide kaitsmiseks ja makseteenuste toimimise jätkuvuse ning usaldusväärsuse tagamiseks.
+
+(4) Valdkonna eest vastutav minister võib määrusega kehtestada käesoleva paragrahvi lõigetes 1–1⁴ nimetatud andmetele ja dokumentidele esitatavad täpsemad nõuded.
