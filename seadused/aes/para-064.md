@@ -4,7 +4,9 @@ Registrikaardile kantakse:
 
 - 1) ettevõtja või ühingu ärinimi ja registrikood;
 
-- 2) ettevõtja või ühingu asukoht ja aadress;
+- 2) ettevõtja või ühingu asukoht ja aadress ning elektronposti aadress;
+
+- 2¹) juhatuse või seda asendava organi asukoha aadress, kui see asub välisriigis;
 
 - 3) füüsilisest isikust ettevõtja andmed;
 
@@ -19,6 +21,8 @@ Registrikaardile kantakse:
 - 8) ühingu põhikirja kinnitamise aeg;
 
 - 9) kokkulepped osanike esindusõiguste kohta või ühingu juhatuse liikmete ja likvideerijate volitused ühingu esindamisel;
+
+- 9¹) kontaktisiku nimi või ärinimi, isiku- või registrikood ning ettevõtjale suunatud tahteavalduste ja ettevõtja menetlusdokumentide kättetoimetamise Eesti aadress, samuti kontaktisiku elektronposti aadress;
 
 - 10) ettevõtja usaldusosanike andmed ning nende sissemaksete suurused;
 

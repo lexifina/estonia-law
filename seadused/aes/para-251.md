@@ -14,7 +14,11 @@
 
 - 5) juhatuse liikmete nimed ja isikukoodid;
 
+- 5¹) juhatuse asukoha aadress, kui see asub välisriigis;
+
 - 6) kes juhatuse liikmetest võib esindada aktsiaseltsi erinevalt käesoleva seadustiku § 307 1. lõikes sätestatust;
+
+- 6¹) kontaktisiku nimi või ärinimi, isiku- või registrikood ning osaühingule suunatud tahteavalduste ja osaühingu menetlusdokumentide kättetoimetamise Eesti aadress, samuti kontaktisiku elektronposti aadress;
 
 - 7) majandusaasta algus ja lõpp;
 

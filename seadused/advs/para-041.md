@@ -14,6 +14,8 @@
 
 - 5) kinnitama kliendile tema osutatava õigusteenuse raames kohtule ja teistele ametiasutustele esitatavate dokumentide ärakirju ja allkirju;
 
+- 5¹) osutama äriseadustiku §-s 63¹ nimetatud kontaktisiku teenust;
+
 - 6) tegutsema vahekohtuniku ja lepitusseaduses sätestatud korras lepitajana;
 
 - 7) tegutsema pankrotihaldurina, kui ta on koja liige.

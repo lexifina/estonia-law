@@ -15,3 +15,5 @@
 (5) Kui äriregistrisse kantud äriühingu põhikiri ei sisalda seaduses nõutavaid sätteid või mõni põhikirja sätetest on vastuolus seadusega, määrab registripidaja äriühingule puuduste kõrvaldamiseks tähtaja, mis ei tohi olla lühem kui kuus kuud. Kui äriühing määratud tähtaja jooksul puudusi ei kõrvalda, võib registripidaja otsustada äriühingu sundlõpetamise.
 
 (6) Kui äriühingu juhatuse koosseis ei vasta seaduse või põhikirja nõuetele, määrab registripidaja äriühingule juhatuse koosseisu seaduse või põhikirja nõuetega vastavusse viimiseks tähtaja, mis ei tohi olla lühem kui kuus kuud. Kui äriühing määratud tähtaja jooksul seda ei tee, võib registripidaja otsustada äriühingu sundlõpetamise.
+
+(7) Kui äriühing ei ole määranud käesoleva seadustiku § 63¹ 2. või 4. lõikes nimetatud kontaktisikut, määrab registripidaja kontaktisiku määramiseks tähtaja, mis ei tohi olla lühem kui üks kuu, kuid mitte pikem kui kolm kuud. Kui äriühing määratud tähtaja jooksul kontaktisikut ei määra, võib registripidaja otsustada äriühingu sundlõpetamise või välismaa äriühingu filiaali kustutamise.

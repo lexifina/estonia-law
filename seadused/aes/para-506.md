@@ -25,3 +25,5 @@
 (8) Enne 2005. aasta 1. detsembrit alanud ühinemiste, jagunemiste ja ümberkorraldamiste suhtes kohaldatakse käesoleva seadustiku § 400 lõike 2, § 443 lõike 2, § 480 lõike 3 ja § 485 lõike 2 sätteid enne 2005. aasta 1. detsembrit kehtinud redaktsioonis.
 
 (9) Aktsiaseltsid, kes on võtnud nimiväärtuseta aktsia kasutusele ja kelle nimiväärtuseta aktsiate arvu ei ole äriregistrisse kantud, peavad koos äriregistrile esitatava avaldusega, millega taotletakse äriregistrisse põhikirja muutmise kohta kande tegemist, esitama avalduse nimiväärtuseta aktsiate arvu äriregistrisse kandmiseks, kui põhikirja muudetakse seoses nimiväärtuseta aktsiate arvuga.
+
+(10) Registripidajale enne 2018. aasta 15. jaanuari esitatud ettevõtja ja välismaa äriühingu filiaali elektronposti aadress kantakse registrikaardile automaatselt.

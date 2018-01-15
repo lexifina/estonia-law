@@ -36,6 +36,8 @@
 
 - 17) dokument, millega taotleja võtab kohustuse tasuda Tagatisfondi seaduses ettenähtud hoiuste tagamise osafondi ühekordne osamakse ning investorikaitse osafondi ühekordne osamakse, kui käesoleva seaduse §-s 13² sätestatud äriplaanis kavandatakse investeerimisteenuste osutamist.
 
+(1¹) Krediidiasutuse ühinguleping või põhikiri peab kindlaks määrama, et krediidiasutuse registrijärgne asukoht ja peakontor on Eestis.
+
 (2) Kui tegevusloa taotluse menetlemise ajal toimuvad muudatused käesoleva paragrahvi lõikes 1 nimetatud andmetes või dokumentides, esitab taotleja viivitamata pärast muudatuste tegemist või nendest teadasaamist Finantsinspektsioonile vastavad andmed või dokumendid uuendatud kujul.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 10 ja 11 nimetatud füüsiliste isikute kohta esitatud andmete ja dokumentide õigsust kinnitavad need isikud oma allkirjaga.

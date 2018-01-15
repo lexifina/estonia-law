@@ -8,6 +8,8 @@
 
 - 3) kui nõukogu ei ole teinud põhikirjas ettenähtud juhul lõpetamisotsust või juhatus ei ole esitanud seaduses ettenähtud lõpetamisavaldust;
 
+- 3¹) kui sihtasutus ei ole nimetanud äriseadustiku § 63¹ lõikes 2 nimetatud kontaktisikut;
+
 - 4) muudel tsiviilseadustiku üldosa seaduse §-s 40 sätestatud alustel.
 
 (2) [Kehtetu]

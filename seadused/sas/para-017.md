@@ -4,7 +4,7 @@
 
 (2) Juhatuse liige peab olema teovõimeline füüsiline isik.
 
-(3) Vähemalt poolte juhatuse liikmete elukoht peab olema Eestis, mõnes teises Euroopa Majanduspiirkonna liikmesriigis või Šveitsis.
+(3) [Kehtetu]
 
 (4) Kui juhatusel on üle kahe liikme, valivad juhatuse liikmed endi hulgast juhatuse esimehe, kes korraldab juhatuse tegevust.
 

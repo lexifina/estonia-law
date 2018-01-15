@@ -8,9 +8,13 @@
 
 - 3) asukoht ja aadress;
 
+- 3¹) juhatuse asukoha aadress, kui see asub välisriigis;
+
 - 4) eesmärk;
 
 - 5) juhatuse liikme andmed;
+
+- 5¹) äriseadustiku §-s 63¹ nimetatud kontaktisiku nimi või ärinimi, isiku- või registrikood ning sihtasutusele suunatud tahteavalduste ja sihtasutuse menetlusdokumentide kättetoimetamise Eesti aadress;
 
 - 6) pankrotihalduri andmed;
 

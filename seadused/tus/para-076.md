@@ -6,6 +6,8 @@
 
 - 2) juhatuse ametiaeg on lõppenud rohkem kui kaks aastat tagasi ja uut juhatust ei ole valitud;
 
+- 2¹) kui tulundusühistu ei ole nimetanud äriseadustiku § 63¹ lõikes 2 nimetatud kontaktisikut;
+
 - 3) muudel seadusega sätestatud juhtudel.
 
 (2) Ühistu sundlõpetamise avalduse võib esitada juhatus, nõukogu, juhatuse liige, nõukogu liige, ühistu liige, samuti teised seadusega nimetatud isikud. Kohus võib sundlõpetamise otsustada ka omal algatusel, kui seadusest ei tulene teisiti.

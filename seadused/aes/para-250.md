@@ -16,9 +16,11 @@
 
 - 5¹) teave kavandatud põhitegevusala kohta;
 
+- 5²) juhatuse asukoha aadress, kui see asub välisriigis;
+
 - 6) [Kehtetu]
 
-- 7) aktsiaseltsi sidevahendite andmed (telefoni ja faksi numbrid, e-posti ja Interneti kodulehe aadress jms);
+- 7) aktsiaseltsi elektronposti aadress ja muud sidevahendite andmed (telefoni ja faksi numbrid, Interneti kodulehe aadress jms);
 
 - 7¹) aktsiaraamatu pidaja teatis aktsiate registreerimise kohta;
 

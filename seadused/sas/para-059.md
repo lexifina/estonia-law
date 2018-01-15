@@ -1,6 +1,6 @@
 # § 59. Dokumentide säilitamine
 
-(1) Likvideerijad annavad sihtasutuse dokumendid hoiule likvideerijale, arhiivipidajale või muule usaldusväärsele isikule. Kui likvideerijad dokumentide hoidjat määranud ei ole, määrab selle vajaduse korral kohus.
+(1) Likvideerijad annavad sihtasutuse dokumendid hoiule likvideerijale, arhiivipidajale või muule usaldusväärsele isikule. Kui likvideerijad dokumentide hoidjat määranud ei ole, määrab selle vajaduse korral kohus. Dokumente hoitakse Eestis.
 
 (2) Dokumentide hoidja nimi, elu- või asukoht ja isiku- või registrikood kantakse registrisse likvideerijate avalduse alusel, kohtu määratud hoidja puhul kohtumääruse alusel. Dokumentide hoidja vahetatakse ja uus hoidja kantakse registrisse kohtumääruse alusel.
 

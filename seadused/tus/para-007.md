@@ -8,11 +8,13 @@
 
 - 3) juhatuse liikmete, audiitori ja revidendi, nõukogu olemasolu korral ka selle liikmete nimed ja isikukoodid;
 
+- 3¹) juhatuse asukoha aadress, kui see asub välisriigis;
+
 - 4) [Kehtetu]
 
 - 4¹) teave kavandatud põhitegevusala kohta;
 
-- 5) tulundusühistu sidevahendite andmed (telefoni ja faksi numbrid, e-posti ja Interneti kodulehe aadress jms);
+- 5) tulundusühistu elektronposti aadress ja muud sidevahendite andmed (telefoni ja faksi numbrid, Interneti kodulehe aadress jms);
 
 - 6) muud seadusega sätestatud dokumendid.
 

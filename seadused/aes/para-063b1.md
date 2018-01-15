@@ -1,5 +1,11 @@
-# § 63¹. Dokumentide kättesaamiseks pädev isik
+# § 63¹. Kontaktisik
 
-(1) Ettevõtja, muu hulgas välismaa äriühingu filiaal, võib lisaks oma aadressile esitada registripidajale ühe isiku Eesti aadressi, millel saab sellele isikule kätte toimetada ettevõtja menetlusdokumente ja ettevõtjale suunatud tahteavaldusi. Kolmandate isikute suhtes kehtib nimetatud isiku õigus võtta ettevõtja nimel vastu ettevõtja menetlusdokumente ja ettevõtjale suunatud tahteavaldusi vastavalt käesoleva seadustiku § 34 lõikes 2 sätestatule.
+(1) Ettevõtja, muu hulgas välismaa äriühing, kellel on Eestis filiaal, võib määrata isiku, kellele saab Eestis kätte toimetada ettevõtja menetlusdokumente ja ettevõtjale suunatud tahteavaldusi (edaspidi kontaktisik). Menetlusdokumendi või tahteavalduse kontaktisikule kättetoimetamisel loetakse vastav menetlusdokument või tahteavaldus kättetoimetatuks ka ettevõtjale.
 
-(2) Kui vähemalt poolte osaühingu, aktsiaseltsi või filiaali juhatuse liikmete elukoht ei ole Eestis, mõnes teises Euroopa Majanduspiirkonna liikmesriigis või Šveitsi Konföderatsioonis, peab osaühing, aktsiaselts või välismaa äriühing nimetama käesoleva paragrahvi lõikes 1 sätestatud isiku.
+(2) Kui äriühingu juhatus või seda asendav organ asub välisriigis, peab äriühing määrama käesoleva paragrahvi 1. lõikes nimetatud kontaktisiku. Kontaktisikuks võib sellisel juhul määrata üksnes notari, notaribüroo, advokaadi, advokaadibüroo, vandeaudiitori, audiitorettevõtja, mitteresidendi maksuesindaja maksukorralduse seaduse tähenduses või rahapesu ja terrorismi tõkestamise seaduse §-s 8 nimetatud usaldusfondide ja äriühingute teenuse pakkuja. Kontaktisiku aadress loetakse sellisel juhul äriühingu aadressiks.
+
+(3) Kui äriühingu juhatuse või seda asendava organi liikmel, osanikul, aktsionäril või prokuristil on elukoht Eestis, võib käesoleva paragrahvi 2. lõikes nimetatud kontaktisikuks määrata ühe samas lõikes nimetatud isikutest.
+
+(4) Kui vähemalt poolte välismaa äriühingu filiaali juhatajate elukoht ei ole Eestis, mõnes teises Euroopa Majanduspiirkonna liikmesriigis või Šveitsi Konföderatsioonis, peab välismaa äriühing nimetama käesoleva paragrahvi 1. lõikes nimetatud isiku.
+
+(5) Äriregistrile tuleb esitada kontaktisiku nimi või ärinimi, isiku- või registrikood, elu- või asukoht, aadress ning ettevõtja menetlusdokumentide ja ettevõtjale suunatud tahteavalduste kättetoimetamise Eesti aadress. Registripidajale esitatakse ka kontaktisiku digitaalallkirjastatud või notari kinnitatud nõusolek tema kontaktisikuna äriregistrisse kandmiseks.

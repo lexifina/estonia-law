@@ -14,6 +14,8 @@
 
 - 4¹) kõigi juhatuse liikmete notariaalselt kinnitatud nõusolek juhatuse liikmeks olemise kohta ja kinnitus, et ei esine asjaolusid, mis seaduse kohaselt välistavad juhatuse liikmeks oleku;
 
+- 4²) juhatuse asukoha aadress, kui see asub välisriigis;
+
 - 5) [Kehtetu]
 
 - 5¹) teave kavandatud põhitegevusala kohta;
@@ -22,7 +24,7 @@
 
 - 6¹) [Kehtetu]
 
-- 7) osaühingu sidevahendite andmed (telefoni ja faksi numbrid, e-posti ja Interneti kodulehe aadress jms);
+- 7) osaühingu elektronposti aadress ja muud sidevahendite andmed (telefoni ja faksi numbrid, Interneti kodulehe aadress jms);
 
 - 8) muud seaduses sätestatud dokumendid.
 

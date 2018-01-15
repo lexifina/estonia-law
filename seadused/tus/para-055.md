@@ -2,7 +2,7 @@
 
 (1) Juhatus on ühistu juhtorgan, mis esindab ja juhib ühistut.
 
-(2) Juhatusel võib olla üks liige (juhataja) või mitu liiget. Juhatuse liikmete arv määratakse põhikirjaga. Juhatuse liige ei pea olema ühistu liige. Juhatuse liige peab olema teovõimeline füüsiline isik. Vähemalt poolte juhatuse liikmete elukoht peab olema Eestis, mõnes teises Euroopa Majanduspiirkonna liikmesriigis või Šveitsis.
+(2) Juhatusel võib olla üks liige (juhataja) või mitu liiget. Juhatuse liikmete arv määratakse põhikirjaga. Juhatuse liige ei pea olema ühistu liige. Juhatuse liige peab olema teovõimeline füüsiline isik.
 
 (3) Juhatuse liikmeks ei või olla nõukogu liige. Juhatuse liikmeks ei või olla ka isik, kelle suhtes kohus on vastavalt karistusseadustiku §-le 49 või 49¹ kohaldanud juhatuse liikmena tegutsemise keeldu või ettevõtluskeeldu, samuti isik, kellel on keelatud tegutseda ühistuga samal tegevusalal või kellel on keelatud olla juhatuse liige seaduse või kohtulahendi alusel.
 

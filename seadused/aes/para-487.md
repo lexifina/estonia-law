@@ -6,7 +6,7 @@
 
 (2¹) Kui ümberkujundatava äriühingu aktsiad või osad on registreeritud Eesti väärtpaberite registris või muus depositooriumis või kui ühing kujundatakse ümber aktsiaseltsiks, teavitab äriregistri pidaja viivitamata Eesti väärtpaberite registri pidajat või muud depositooriumi ümberkujundamise äriregistrisse kandmisest.
 
-(3) Kui ümberkujundamisega kaasneb ühingu registripiirkonna muutus, loetakse ühing ümberkujundatuks uue ühingu äriregistrisse kandmisest.
+(3) [Kehtetu]
 
 (4) Ümberkujundamist ei saa vaidlustada pärast selle äriregistrisse kandmist.
 
