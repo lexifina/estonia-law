@@ -6,7 +6,7 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud piiriülese ühinemise tõendi koostamise ja väljastamise korra kehtestab valdkonna eest vastutav minister.
 
-(4) Kui Eesti äriregistrisse kantud äriühing osaleb piiriüleses ühinemises ühendatava ühinguna, märgitakse ühendatava ühingu asukoha äriregistrisse, et ühinemine loetakse toimunuks vastavalt selle liikmesriigi õigusele, millele ühendav ühing allub. Saanud selle liikmesriigi kohtult, notarilt või muult pädevalt asutuselt, mille õigusele ühendav äriühing allub, teate ühinemise toimumise kohta, märgib registripidaja äriregistrisse, millal on ühinemine saadud teate kohaselt toimunud, ning teavitab sellest ka Eesti väärtpaberite registri pidajat või muud depositooriumi, kui ühendatava ühingu osad või aktsiad on registreeritud Eesti väärtpaberite registris või muus depositooriumis.
+(4) Kui Eesti äriregistrisse kantud äriühing osaleb piiriüleses ühinemises ühendatava ühinguna, märgitakse ühendatava ühingu registrikaardile, et ühinemine loetakse toimunuks vastavalt selle liikmesriigi õigusele, millele ühendav ühing allub. Saanud selle liikmesriigi kohtult, notarilt või muult pädevalt asutuselt, mille õigusele ühendav äriühing allub, teate ühinemise toimumise kohta, märgib registripidaja äriregistrisse, millal on ühinemine saadud teate kohaselt toimunud, ning teavitab sellest ka Eesti väärtpaberite registri pidajat või muud depositooriumi, kui ühendatava ühingu osad või aktsiad on registreeritud Eesti väärtpaberite registris või muus depositooriumis.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud toimingute järel edastab registripidaja kõik talle ühendatava ühingu kohta esitatud dokumendid elektrooniliselt selle liikmesriigi kohtule, notarile või muule pädevale asutusele, mille õigusele ühendav ühing allub.
 

@@ -30,9 +30,9 @@ Sundlõpetatud ettevõtte juhatuse või seda asendava organi esindusõigus säil
 
 - 4) andmed avalduse aluseks oleva nõude suuruse, aluse ja maksetähtaja kohta, kui avalduse esitab võlausaldaja; sel juhul lisatakse avaldusele tõendid nõude olemasolu kohta.
 
-Avaldusele tuleb lisada isiku nõusolek, kelle likvideerijaks määramist taotletakse, välja arvatud juhul, kui taotletakse ettevõtteregistrisse kantud ettevõtte juhi likvideerijaks määramist. Samuti tuleb avaldusele lisada riigilõivu tasumise tõend.
+- Avaldusele tuleb lisada isiku nõusolek, kelle likvideerijaks määramist taotletakse, välja arvatud juhul, kui taotletakse ettevõtteregistrisse kantud ettevõtte juhi likvideerijaks määramist. Samuti tuleb avaldusele lisada riigilõivu tasumise tõend.
 
-Kui kohus on juba määranud sundlõpetatud ettevõttele likvideerija, käsitletakse järgmisi avaldusi likvideerimismenetluse läbiviimiseks nõuetest teatamisena ning kohus edastab nad likvideerijale. Isik, kes on esitanud kohtule teadvalt vale avalduse likvideerimise läbiviimiseks, peab hüvitama sellega ettevõttele, selle võlausaldajatele, aktsionäridele, osanikele või liikmetele tekitatud kahju.
+- Kui kohus on juba määranud sundlõpetatud ettevõttele likvideerija, käsitletakse järgmisi avaldusi likvideerimismenetluse läbiviimiseks nõuetest teatamisena ning kohus edastab nad likvideerijale. Isik, kes on esitanud kohtule teadvalt vale avalduse likvideerimise läbiviimiseks, peab hüvitama sellega ettevõttele, selle võlausaldajatele, aktsionäridele, osanikele või liikmetele tekitatud kahju.
 
 (3²) Sundlõpetatud ettevõte ei tohi:
 

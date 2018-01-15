@@ -1,6 +1,6 @@
 # § 402. Ühinemise kanne
 
-(1) Ühinemine kantakse ühendava ühingu asukoha äriregistrisse, kui see on kantud kõigi ühendatavate ühingute asukoha äriregistritesse. Kandes ühendatava ühingu asukoha äriregistris märgitakse, et ühinemine loetakse toimunuks selle kandmisega ühendava ühingu asukoha äriregistrisse.
+(1) Ühinemine kantakse ühendava ühingu registrikaardile, kui see on kantud kõigi ühendatavate ühingute registrikaartidele. Kandes ühendatava ühingu registrikaardil märgitakse, et ühinemine loetakse toimunuks selle kandmisega ühendava ühingu registrikaardile.
 
 (2) Ühinemisega seotud avaldused liidetakse ühte menetlusse.
 
