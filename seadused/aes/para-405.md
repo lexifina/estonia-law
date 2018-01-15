@@ -10,4 +10,4 @@
 
 (5) Ühineva ühingu juhatus või ühingut esindama õigustatud osanikud esitavad avalduse ühinemise kandmiseks äriregistrisse.
 
-(6) Ühinevate ühingute juhatused või ühinguid esindama õigustatud osanikud esitavad ühise avalduse uue ühingu kandmiseks selle asukoha äriregistrisse.
+(6) Ühinevate ühingute juhatused või ühinguid esindama õigustatud osanikud esitavad ühise avalduse uue ühingu kandmiseks selle registrikaardile.
