@@ -6,6 +6,8 @@
 
 - 2) panga teatis sihtasutusele üleantud raha kohta;
 
+- 2¹) juhatuse asukoha aadress, kui see asub välisriigis;
+
 - 3) sidevahendite numbrid;
 
 - 4) muud seaduses sätestatud dokumendid.

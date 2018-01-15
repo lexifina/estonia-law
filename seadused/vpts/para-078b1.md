@@ -1,3 +1,5 @@
-# § 78¹. Investeerimisühingu asukoht ja tegevuskoht
+# § 78¹. Investeerimisühingu asukoht ja peakontor
 
-Eesti äriregistrisse kantud investeerimisühingu asukoht ja peamine tegevuskoht peab asuma Eestis.
+(1) Eestis äriregistrisse kantud ja Finantsinspektsioonilt tegevusloa saanud investeerimisühingu registrijärgne asukoht ja peakontor peavad olema Eestis.
+
+(2) Investeerimisühingu ühinguleping või põhikiri peab kindlaks määrama, et investeerimisühingu registrijärgne asukoht ja peakontor on Eestis.

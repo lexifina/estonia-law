@@ -10,6 +10,8 @@ Mittetulundusühingu registrikaardile kantakse tema kohta järgmised andmed:
 
 - 4) juhatuse liikme andmed;
 
+- 4¹) äriseadustiku §-s 63¹ nimetatud kontaktisiku nimi või ärinimi, isiku- või registrikood ning mittetulundusühingule suunatud tahteavalduste ja mittetulundusühingu menetlusdokumentide kättetoimetamise aadress;
+
 - 5) pankrotihalduri andmed;
 
 - 6) likvideerija andmed;

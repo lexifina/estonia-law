@@ -2,7 +2,7 @@
 
 (1) Välismaa äriühing peab filiaali kohta pidama eraldi raamatupidamist. Raamatupidamist tuleb filiaali kohta pidada vastavalt raamatupidamise seaduse nõuetele.
 
-(2) Välismaa äriühingu filiaali juhataja peab ühe kuu jooksul arvates äriühingu majandusaasta aruande kinnitamisest või seitsme kuu jooksul arvates majandusaasta lõppemisest esitama filiaali asukoha äriregistrile äriühingu audiitorkontrolli läbinud ja kinnitatud majandusaasta aruande. Aruande esitamise nõuet ei kohaldata Euroopa Majanduspiirkonna lepinguriigi äriühingutele, kelle majandusaasta aruannet ei pea asukohariigi õigusaktide kohaselt avalikustama.
+(2) Välismaa äriühingu filiaali juhataja peab ühe kuu jooksul arvates äriühingu majandusaasta aruande kinnitamisest või seitsme kuu jooksul arvates majandusaasta lõppemisest esitama äriregistrile äriühingu audiitorkontrolli läbinud ja kinnitatud majandusaasta aruande. Aruande esitamise nõuet ei kohaldata Euroopa Majanduspiirkonna lepinguriigi äriühingutele, kelle majandusaasta aruannet ei pea asukohariigi õigusaktide kohaselt avalikustama.
 
 (3) [Kehtetu]
 

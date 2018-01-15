@@ -1,6 +1,6 @@
 # § 386. Filiaali registrisse kandmine
 
-(1) Välismaa äriühingu filiaal kantakse selle asukoha äriregistrisse filiaali juhataja avaldusel. Avalduses märgitakse käesoleva seadustiku §-s 387 sätestatud andmed.
+(1) Välismaa äriühingu filiaal kantakse äriregistrisse filiaali juhataja avaldusel. Avalduses märgitakse käesoleva seadustiku §-s 387 sätestatud andmed.
 
 (2) Avaldusele lisatakse:
 
@@ -14,7 +14,7 @@
 
 - 4¹) teave filiaali kavandatud põhitegevusala kohta;
 
-- 5) äriühingu ja filiaali sidevahendite andmed (telefoni ja faksi numbrid, e-posti ja Interneti kodulehe aadress jms);
+- 5) äriühingu ja filiaali elektronposti aadress ning muud sidevahendite andmed (telefoni ja faksi numbrid, Interneti kodulehe aadress jms);
 
 - 6) [Kehtetu]
 

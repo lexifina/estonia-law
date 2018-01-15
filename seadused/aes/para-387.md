@@ -26,6 +26,8 @@
 
 - 11¹) välismaa äriühingu seadusjärgsete esindajate nimed ja isikukoodid ning esindusõiguse tekkimise ja lõppemise aeg;
 
+- 11²) kontaktisiku nimi või ärinimi, isiku- või registrikood ning filiaalile suunatud tahteavalduste ja filiaali menetlusdokumentide kättetoimetamise Eesti aadress, samuti kontaktisiku elektronposti aadress;
+
 - 12) äriühingu majandusaasta algus ja lõpp ning kas ühing peab majandusaasta aruande avaldama;
 
 - 13) muud seaduses sätestatud andmed.

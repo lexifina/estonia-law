@@ -4,6 +4,8 @@
 
 - 1) asutamisleping ja sellega kinnitatud põhikiri;
 
+- 1¹) juhatuse asukoha aadress, kui see asub välisriigis;
+
 - 2) [Kehtetu]
 
 - 3) [Kehtetu]

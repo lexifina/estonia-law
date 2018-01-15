@@ -20,6 +20,8 @@
 
 - 7) väljaspool käesoleva seaduse §-s 30 sätestatud ametikohustusi avalduse ja teate edastamine ning tõendi väljaandmine sellise edastamise toimumise või võimatuse kohta tõestamisseaduse alusel;
 
+- 7¹) äriseadustiku §-s 63¹ nimetatud kontaktisiku teenuse osutamine;
+
 - 8) raha, välja arvatud sularaha, väärtpaberite, dokumentide ja muude esemete hoiule võtmine, kui see ei ole ametitoiming ega sellega kaasnev ametikohustus;
 
 - 9) dokumendi tõlke õigsuse kinnitamine võõrkeelest eesti keelde;

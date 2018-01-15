@@ -6,6 +6,8 @@
 
 - 2) mittetulundusühingu asukoht ja aadress;
 
+- 2¹) juhatuse asukoha aadress, kui see asub välisriigis;
+
 - 3) põhikirja kinnitamise aeg;
 
 - 3¹) majandusaasta algus ja lõpp;
@@ -13,6 +15,8 @@
 - 4) juhatuse liikmete nimed ja isikukoodid;
 
 - 5) juhatuse esindusõiguse erisused vastavalt käesoleva seaduse §-le 27;
+
+- 5¹) äriseadustiku §-s 63¹ nimetatud kontaktisiku nimi või ärinimi, isiku- või registrikood ning mittetulundusühingule suunatud tahteavalduste ja mittetulundusühingu menetlusdokumentide kättetoimetamise Eesti aadress;
 
 - 6) ühingu tähtaeg, kui mittetulundusühing on tähtajaline;
 
