@@ -1,3 +1,3 @@
-# § 20. Arveldamine tubakatoote hulgimüügil
+# § 20. Arveldamine tubakatoote ja tubakatootega seonduva toote hulgimüügil
 
-Tubakatoote hulgimüügil arveldatakse sularahata arvelduse korras.
+Tubakatoote ja tubakatootega seonduva toote hulgimüügil arveldatakse sularahata arvelduse korras.

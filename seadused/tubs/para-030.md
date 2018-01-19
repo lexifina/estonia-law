@@ -35,3 +35,5 @@
 - 5) õhu väljatõmbe ventilatsioonisüsteem on iseseisev ja pidev või ühendatud teiste pidevalt toimivate õhu väljatõmbe süsteemidega eraldi püstiku kaudu.
 
 (4) [Kehtetu]
+
+(5) Käesoleva paragrahvi lõikes 2 sätestatud piiranguid kohaldatakse ka elektroonilise sigareti tarvitamisele.

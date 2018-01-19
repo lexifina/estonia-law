@@ -18,7 +18,7 @@
 
 (6) Tubakatooteid võõrandamiseks Eestisse toov või Eestis tubakatooteid tootev ettevõtja esitab Terviseametile müügikogused tootemarkide ja -liikide kaupa.
 
-(7) Lisaks käesoleva paragrahvi lõikes 1 nimetatud aruandele tuleb mõnede sigarettides ja suitsetamistubakas sisalduvate lisaainete kohta teha täiendavad uuringud, milles iga lisaaine puhul uuritakse, kas see:
+(7) Lisaks käesoleva paragrahvi lõikes 1 nimetatud aruandele tuleb mõnede sigarettides ja suitsetamistubakas sisalduvate ning komisjoni rakendusotsusega (EL) 2016/787, millega sätestatakse sigarettides ja isevalmistatavate sigarettide tubakas sisalduvate lisaainete erinimekiri seoses rangemate teatamiskohustustega (ELT L 131, 20.05.2016, lk 88–90), kinnitatud erinimekirja (edaspidi erinimekiri) kantud lisaainete kohta teha täiendavad uuringud, milles iga lisaaine kohta uuritakse, kas see:
 
 - 1) mõjutab toote toksilisust või sõltuvust tekitavat toimet ja kas see suurendab märkimisväärselt või mõõdetavalt toote toksilisust või sõltuvust tekitavat toimet;
 

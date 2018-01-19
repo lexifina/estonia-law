@@ -1,6 +1,6 @@
-# § 45. Tubakatoote käitlemisel vanusepiirangu rikkumine
+# § 45. Tubakatoote ja tubakatootega seonduva toote käitlemisel vanusepiirangu rikkumine
 
-(1) Tubakatoote, tubakatoote tarvitamiseks mõeldud toote, tubakatoote kujuga sarnaneva toote, tubakatootega sarnaselt kasutatava toote või selle osiste käitlemisel vanusepiirangu rikkumise eest –
+(1) Tubakatoote või tubakatootega seonduva toote käitlemisel vanusepiirangu rikkumise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

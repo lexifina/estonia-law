@@ -1,6 +1,6 @@
-# § 43. Tubakatoote müügiedenduse keelu rikkumine
+# § 43. Tubakatoote ja tubakatootega seonduva toote müügiedenduse keelu rikkumine
 
-(1) Tubakatoote müügiedenduse keelu rikkumise eest –
+(1) Tubakatoote või tubakatootega seonduva toote müügiedenduse keelu rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
