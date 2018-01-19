@@ -4,7 +4,7 @@
 
 (2) Alkohoolse joogi pakkumine, võõrandamine või üleandmine alaealisele on keelatud.
 
-(3) Käesoleva paragrahvi lõikes 2 sätestatud keelu järgimiseks võib alkohoolse joogi võõrandaja või üleandja nõuda vastuvõtjalt isikut tõendava dokumendi esitamist ja keelduda alkohoolse joogi üleandmisest eelnimetatud dokumendi esitamata jätmise korral.
+(3) Alkohoolse joogi valduse üleandmisel peab senine valdaja tuvastama valduse omandaja vanuse isikut tõendava dokumendi alusel. Isikut tõendava dokumendi alusel ei pea valduse omandaja vanust tuvastama, kui ta on ilmselgelt täisealine või tema isik on senisele valdajale teada. Kui valduse omandaja ei ole senisele valdajale teadaolevalt täisealine ning ta ei esita isikut tõendavat dokumenti, ei või senine valdaja anda alkohoolse joogi valdust üle.
 
 (4) Alkohoolset jooki ei tohi teadvalt võõrandada või üle anda isikule, kes võtab alkohoolse joogi vastu selle alaealisele pakkumise või üleandmise eesmärgil.
 
