@@ -1,6 +1,6 @@
-# § 54. Käitlemiseks mittelubatud alkoholi omandamine, hoidmine ja edasitoimetamine
+# § 54. Käitlemiseks mittelubatud alkoholi hoidmine ja edasitoimetamine
 
-(1) Käitlemiseks mittelubatud alkoholi teadvalt omandamise, hoidmise või edasitoimetamise eest –
+(1) Käitlemiseks mittelubatud alkoholi teadvalt hoidmise või edasitoimetamise eest –
 
 karistatakse rahatrahviga kuni 100 trahviühikut või arestiga.
 

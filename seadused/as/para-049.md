@@ -1,6 +1,6 @@
 # § 49. Riiklik järelevalve
 
-(1) Riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle, välja arvatud toiduohutuse, alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuetele vastavus, riikliku alkoholiregistri toimimisega, alkoholi impordi ja ekspordiga seonduvad nõuded ning alkohoolse joogi tarbimisega seonduvad piirangud, teostab Tarbijakaitseamet.
+(1) Riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle, välja arvatud toiduohutuse, alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuetele vastavus, riikliku alkoholiregistri toimimisega, alkoholi impordi ja ekspordiga seonduvad nõuded ning käesoleva seaduse §-s 46 ning § 47 lõigetes 1, 5 ja 6 sätestatud nõuded, teostab Tarbijakaitseamet.
 
 (2) Riiklikku järelevalvet alkoholi käitlemisega seonduvate nõuete, välja arvatud toiduohutuse ning alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuetele vastavus, täitmise üle teostab Maksu- ja Tolliamet.
 
