@@ -2,7 +2,7 @@
 
 Riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle teostavad:
 
-- 1) Maksu- ja Tolliamet – tubakatoote ja tubakatootega seonduva toote kohta kehtestatud nõuetest kinnipidamise ja nende käitlemise korra ning nende toodete käitlemisel kehtivate erinõuete järgimise üle vastavalt ameti põhimääruses sätestatud ülesannetele;
+- 1) Maksu- ja Tolliamet – tubakatoote ja tubakatootega seonduva toote kohta kehtestatud nõuetest kinnipidamise, nende toodete käitlemise korra ja nende toodete käitlemisel kehtivate erinõuete, samuti nende toodete Eestisse toimetamisega seotud keeldude ja piirangute järgimise üle vastavalt ameti põhimääruses sätestatud ülesannetele;
 
 - 2) Tarbijakaitseamet – tubakatoote ja tubakatootega seonduva toote kohta kehtestatud nõuetest kinnipidamise ja nende käitlemise korra, nende toodete käitlemisel kehtivate erinõuete ning suitsetamiskoha piiramise nõuete järgimise üle vastavalt ameti põhimääruses kehtestatud ülesannetele, samuti spondeerimispiirangu ja müügiedenduse keelu järgimise üle;
 

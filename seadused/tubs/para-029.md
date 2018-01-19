@@ -42,4 +42,4 @@
 
 - 20) õigusaktis ettenähtud muus kohas.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud kohtades on tubakatootega sarnaselt kasutatava toote tarvitamine keelatud.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud keeldu kohaldatakse elektroonilisele sigaretile ning lõike 1 punkte 1 ja 2 ka teistele tubakatootega sarnaselt kasutatavatele toodetele.

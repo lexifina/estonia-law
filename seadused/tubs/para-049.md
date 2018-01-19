@@ -1,5 +1,5 @@
-# § 49. Suitsetamine selleks keelatud kohas
+# § 49. Suitsetamine või tubakatootega sarnaselt kasutatava toote tarvitamine selleks keelatud kohas
 
-Suitsetamise eest kohas, kus suitsetamine on keelatud, –
+Suitsetamise või tubakatootega sarnaselt kasutatava toote tarvitamise eest kohas, kus suitsetamine või tubakatootega sarnaselt kasutatava toote tarvitamine on keelatud, –
 
 karistatakse rahatrahviga kuni 20 trahviühikut.

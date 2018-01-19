@@ -10,13 +10,15 @@
 
 3. peatükk TUBAKATOOTE JA TUBAKATOOTEGA SEONDUVA TOOTE KÄITLEMISELE ESITATAVAD ERINÕUDED
 
-4. peatükk SPONDEERIMISPIIRANG JA TUBAKATOOTE MÜÜGIEDENDUSE KEELD
+4. peatükk SPONDEERIMISPIIRANG JA TUBAKATOOTE JA TUBAKATOOTEGA SEONDUVA TOOTE MÜÜGIEDENDUSE KEELD
 
-5. peatükk TUBAKATOOTE TARBIMISE KEELUD JA PIIRANGUD
+5. peatükk TUBAKATOOTE JA TUBAKATOOTEGA SEONDUVA TOOTE TARBIMISE KEELUD JA PIIRANGUD
 
 - 1. jagu Alaealisele kohaldatav keeld ja meetmed keelu tagamiseks
 
 - 2. jagu Suitsetamiseks keelatud ja lubatud kohad
+
+- 3. jagu Tubakatoote ja tubakatootega seonduva toote Eestisse toimetamisega seotud keelud ja piirangud
 
 6. peatükk RIIKLIK JÄRELEVALVE
 

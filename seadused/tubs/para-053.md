@@ -17,3 +17,5 @@
 (8) Enne 2016. aasta 20. novembrit turuleviidud elektroonilisi sigarette ja nende täitepakendeid, mis ei vasta käesoleva seaduse nõuetele, võib müüa kuni 2017. aasta 20. maini.
 
 (9) Tubakatooteid võõrandamiseks Eestisse toov või Eestis tubakatooteid tootev ettevõtja esitab Terviseametile teabe müügikoguste kohta tootemarkide ja -liikide kaupa alates 2015. aasta 1. jaanuarist.
+
+(10) Käesoleva seaduse § 13 lõikes 6 sätestatud terviseohu ühendhoiatuste vaheldumise nõuet kohaldatakse alates 2017. aasta 20. maist ja alates 2019. aastast vahelduvad hoiatused korrapäraselt iga aasta 1. jaanuaril.

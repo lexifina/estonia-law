@@ -25,3 +25,5 @@
 (7) Sigarettide ja sigarettideks keeratava suitsetamistubakaga kasutatavad filtrid, paberid ja kapslid ei tohi sisaldada tubakat ega nikotiini.
 
 (8) Tubakatoodete suhtes kohaldatakse Euroopa Parlamendi ja nõukogu määrust (EÜ) nr 1907/2006, mis käsitleb kemikaalide registreerimist, hindamist, autoriseerimist ja piiramist (REACH) ja millega asutatakse Euroopa Kemikaaliamet ning muudetakse direktiivi 1999/45/EÜ ja tunnistatakse kehtetuks nõukogu määrus (EMÜ) nr 793/93, komisjoni määrus (EÜ) nr 1488/94 ning samuti nõukogu direktiiv 76/769/EMÜ ja komisjoni direktiivid 91/155/EMÜ, 93/67/EMÜ, 93/105/EÜ ja 2000/21/EÜ (ELT L 136, 29.05.2007, lk 3–280).
+
+(9) Tubakatoote eristava maitse või lõhna olemasolu kindlakstegemisel kohaldatakse komisjoni rakendusmäärust (EL) 2016/779, millega sätestatakse ühtsed eeskirjad tubakatoodete eristava maitse või lõhna olemasolu kindlakstegemise menetluse kohta (ELT L 131, 20.05.2016, lk 48–54).

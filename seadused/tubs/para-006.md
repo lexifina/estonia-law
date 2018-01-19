@@ -24,4 +24,6 @@
 
 (3¹) Käesoleva paragrahvi lõike 3 punktis 3 nimetatud jaemüüja asukoht on liikmesriigis, kui ta on füüsiline isik ja tema tegevuskoht asub selles liikmesriigis või muudel juhtudel, kui jaemüüja põhikirjajärgne asukoht, juhatuse asukoht või tegevuskoht, sealhulgas filiaali, esinduse või mõne muu asutuse asukoht, on selles liikmesriigis.
 
+(3²) Käesoleva paragrahvi lõike 3 punktis 3 sätestatud piiriülese kaugmüügina käsitatakse ka Eestis asuva jaemüüja teostatud kaugmüüki tarbijale, kes asub teises liikmesriigis või kolmandas riigis.
+
 (4) Kui ettevõtja võimaldab kasutada piipu, milles suits kulgeb läbi vedeliku (edaspidi vesipiip), sellekohase suitsetamistubaka (edaspidi vesipiibutubakas) tarvitamiseks, käsitatakse seda tubakatoote jaemüügiga seonduva teenusena, millele kohaldatakse tubakatoote jaemüügi kohta kehtivaid sätteid.

@@ -25,3 +25,5 @@
 (5) Sigarettide müügipakend peab olema risttahukakujuline. Suitsetamistubaka müügipakend peab olema risttahuka-, silindri- või taskukujuline.
 
 (6) Sigarettide müügipakend võib olla kartongist või pehmest materjalist. Välistatud peab olema võimalus, et pakendit saab pärast avamist sulgeda või kinni kleepida, välja arvatud kaaneklapiga pakendi ja liigendklapiga toestatud pakendi puhul. Kaaneklapiga pakendi ja liigendklapiga toestatud pakendi puhul peab liigendpind jääma müügipakendi tagaküljele.
+
+(7) Käesoleva paragrahvi lõike 2 punktides 1–7 sätestatud nõudeid kohaldatakse ka tubakatoote pakendisse lisatavatele trükistele.

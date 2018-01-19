@@ -19,3 +19,5 @@
 (3) Käesolevas paragrahvis sätestatud teatamiskohustus täidetakse Eesti teabevärava või notari kaudu.
 
 (4) Kui majandustegevuse seadustiku üldosa seaduse § 58 lõikes 1 nimetatud teadet ei esitata Eesti teabevärava kaudu, siis esitatakse see ettevõtja asukohajärgsele kohalikule omavalitsusele, kes kannab teates sisalduvad andmed majandustegevuse registrisse.
+
+(5) Majandustegevusteate esitamise kohustust kohaldatakse ka tubakatootega seonduva toote puhul.
