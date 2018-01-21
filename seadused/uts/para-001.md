@@ -16,6 +16,8 @@
 
 (8) Motoriseerimata transpordivahendi, mootoriga jalgratta ja muu käesoleva seaduse reguleerimisalast väljajääva sõiduki kasutamist tasuliseks sõitjateveoks teeliikluses reguleeritakse kohaliku omavalitsuse üksuse (edaspidi omavalitsusüksus) õigusaktidega.
 
+(8¹) Käesoleva paragrahvi lõikes 8 nimetatud juhul võib valla- või linnavolikogu kehtestada määrusega sõitjate ohutust ja mugavust tagavad nõuded tasuliseks sõitjateveoks teeliikluses kasutatavale motoriseerimata transpordivahendile, mootoriga jalgrattale ning muule käesoleva seaduse reguleerimisalast väljajäävale sõidukile, sõitjatevedu teostava juhi vanuse alampiirile, juhtimisõigusele ja heale mainele ning näha ette, et tasulist sõitjatevedu teostaval juhil peab olema teenindajakaart, ja kehtestada selle andmise nõuded ja korra ning teenindajakaardi vormi.
+
 (9) Vedaja ja sõitja vahelisele õigussuhtele ja sellest tulenevatele tagajärgedele, sealhulgas avaliku teenindamise lepingu alusel korraldatavale sõitjateveole, kohaldatakse võlaõigusseadust, arvestades käesoleva seaduse erisusi.
 
 (10) Käesolevas seaduses reguleeritud ettevõtja majandustegevuse alustamisele, teostamisele ja lõppemisele kohaldatakse majandustegevuse seadustiku üldosa seadust, võttes arvesse käesolevas seaduses sätestatud erisusi.

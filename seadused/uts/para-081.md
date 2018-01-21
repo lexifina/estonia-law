@@ -18,7 +18,7 @@
 
 - 1) politseiametnik kõiki käesoleva seaduse §-s 83 nimetatud dokumente;
 
-- 2) valla- või linnavalitsuse ametnik käesoleva seaduse § 83 lõike 1 punktides 1, 3, 4, 6 ja 7 ning lõigetes 3 ja 4 nimetatud dokumente;
+- 2) valla- või linnavalitsuse ametnik käesoleva seaduse § 1 lõike 8¹ alusel kehtestatud õigusaktis teenindajakaardi kohustuse kehtestamisel teenindajakaarti ning § 83 lõike 1 punktides 1, 3, 4, 6 ja 7 ning lõigetes 3 ja 4 nimetatud dokumente;
 
 - 3) [Kehtetu]
 
