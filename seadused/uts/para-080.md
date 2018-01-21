@@ -2,7 +2,7 @@
 
 (1) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides, Euroopa Liidu määrustes, välislepingutes, avaliku teenindamise lepingus ning halduslepingus sätestatud nõuete täitmise üle teostavad riiklikku järelevalvet valla- ja linnavalitsus, Maanteeamet, Majandus- ja Kommunikatsiooniministeerium, Politsei- ja Piirivalveamet ning Tarbijakaitseamet.
 
-(2) Valla- ja linnavalitsus teostab järelevalvet valla- või linnaliiniloa, taksoveoloa, sõidukikaardi ja teenindajakaardi ning tema sõlmitud avaliku teenindamise lepingu ja halduslepingu nõuete täitmise üle.
+(2) Valla- ja linnavalitsus teostab järelevalvet valla- või linnaliiniloa, taksoveoloa, sõidukikaardi ja teenindajakaardi ning tema sõlmitud avaliku teenindamise lepingu ja halduslepingu ning käesoleva seaduse § 1 lõike 8¹ alusel kehtestatud nõuete täitmise üle.
 
 (3) [Kehtetu]
 
