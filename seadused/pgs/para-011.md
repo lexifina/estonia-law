@@ -12,7 +12,7 @@
 
 - 5) kasutama meetmeid, mida talle pakub kool või elukohajärgne valla- või linnavalitsus;
 
-- 6) pöörduma kooli ettepanekul nõustamiskomisjoni poole;
+- 6) pöörduma kooli ettepanekul koolivälise nõustamismeeskonna poole;
 
 - 7) taotlema vajaduse korral koolilt ja õpilase elukohajärgselt valla- või linnavalitsuselt õigusaktides sätestatud koolikohustuse täitmise tagamise meetmete rakendamist.
 

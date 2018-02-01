@@ -1,5 +1,15 @@
-# § 23. Koduõpe vanema taotlusel
+# § 23. Koduõpe ja haiglaõpe
 
-(1) Põhiharidust omandavat õpilast võib õpetada vanema taotlusel koduõppes. Vanema taotlusel koduõppe rakendamisel korraldab ja rahastab väljaspool kooli toimuva õppe osa vanem.
+(1) Koduõppena mõistetakse väljaspool kooliruume korraldatavat õpet. Koduõpet rakendatakse:
 
-(2) Koduõppe tingimused ja korra kehtestab valdkonna eest vastutav minister.
+- 1) kui õpilase terviseseisund ei võimalda tal kooli päevakavas ettenähtud õppes osaleda või
+
+- 2) kui vanem soovib põhiharidust omandava õpilase õppetööd iseseisvalt korraldada.
+
+(2) Kodu- ja haiglaõppe tingimused ning korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(3) Terviseseisundist tulenevat koduõpet korraldab kool vanema taotlusel ja koolivälise nõustamismeeskonna soovitusel.
+
+(4) Koduõpet vanema soovil korraldab ja rahastab vanem.
+
+(5) Haiglaõppena mõistetakse haiglaravil viibiva põhi- või üldkeskharidust omandava õpilase õpet.

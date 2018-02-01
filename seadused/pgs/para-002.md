@@ -14,7 +14,7 @@
 
 - 1) põhikool;
 
-- 2) koolieelne lasteasutus (edaspidi lasteasutus) ja põhikool, mis tegutsevad ühe asutusena ning millega hariduslike erivajadustega õpilastele suunatud kooli puhul võib olla liidetud ka gümnaasium (edaspidi üldhariduskool ja lasteasutus);
+- 2) koolieelne lasteasutus (edaspidi lasteasutus) ja põhikool, mis tegutsevad ühe asutusena;
 
 - 3) põhikool, kus õpe toimub I või I ja II kooliastmel, kusjuures II kooliastmel ei pea õpe toimuma kõikide II kooliastme klasside ulatuses;
 
@@ -28,11 +28,13 @@
 
 - 6) gümnaasium, milles võib olla põhikooli klasse ning kus toimub üksnes mittestatsionaarne õpe;
 
+- 6¹) gümnaasium, milles võib olla põhikooli klasse ning mille põhikooli klassides võib toimuda ainult mittestatsionaarne õpe;
+
 - 7) [Kehtetu]
 
 - 8) gümnaasium ja kutseõppeasutus, mis tegutsevad ühe asutusena.
 
-(4) Hariduslike erivajadustega õpilaste õppe paremaks korraldamiseks võib asutada ja pidada hariduslike erivajadustega õpilastele suunatud kooli. Riik tagab koolide asutamise ja pidamise nägemis- ja kuulmispuudega õpilastele, liikumispuudega õpilastele, kellel lisaks liikumispuudele esineb täiendav hariduslik erivajadus, tundeelu- ja käitumishäiretega õpilastele, toimetuleku- ja hooldusõppel olevatele õpilastele.
+(4) Õpilase vajadusest lähtuvalt võib asutada ja pidada kooli tõhustatud tuge või erituge vajavatele õpilastele.
 
 (5) Ühe asutusena tegutseva üldhariduskooli ja lasteasutuse puhul kohaldatakse lasteasutuse osale koolieelse lasteasutuse seadust ning üldhariduskooli osale käesolevat seadust. Ühe asutusena tegutseva üldhariduskooli ja lasteasutuse direktoril on käesolevast seadusest ja koolieelse lasteasutuse seadusest tulenev pädevus.
 

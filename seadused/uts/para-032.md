@@ -12,7 +12,7 @@
 
 - 2) õpilaspiletiga;
 
-- 3) nõustamiskomisjoni tõendiga selle kohta, et põhikooli- ja gümnaasiumiseaduse alusel on antud soovitus lapse koolikohustuse täitmise alustamine edasi lükata;
+- 3) koolivälise nõustamismeeskonna tõendiga selle kohta, et põhikooli- ja gümnaasiumiseaduse alusel on antud soovitus lapse koolikohustuse täitmise alustamine edasi lükata;
 
 - 4) muu dokumendi, elektroonilise vahendi või asjaoluga, mis võimaldab järeldada sõidusoodustuse olemasolu.
 

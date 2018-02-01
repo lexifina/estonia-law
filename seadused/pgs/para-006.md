@@ -2,7 +2,7 @@
 
 Õppe korraldamisel lähtuvad riik, koolide pidajad ja koolid järgmistest põhimõtetest:
 
-- 1) kvaliteetne üldharidus on võrdväärselt kättesaadav kõigile isikutele, sõltumata nende sotsiaalsest ja majanduslikust taustast, rahvusest, soost, elukohast või hariduslikust erivajadusest;
+- 1) kvaliteetne üldharidus järgib kaasava hariduse põhimõtteid ning on võrdväärselt kättesaadav kõigile isikutele, sõltumata nende sotsiaalsest ja majanduslikust taustast, rahvusest, soost, elukohast või hariduslikust erivajadusest;
 
 - 2) õpilaste liikumisel ühelt kooliastmelt, õppevormilt või haridustasemelt teisele ei ole riiklikest õppekavadest lähtuvaid takistusi;
 

@@ -1,13 +1,9 @@
-# § 50. Nõustamiskomisjon
+# § 50. Lisaõpe põhikooli lõpetanutele
 
-(1) Valdkonna eest vastutav minister või käesoleva seaduse § 37 lõikes 2² nimetatud juhul riigi sihtasutus moodustab igas maakonnas vähemalt ühe nõustamiskomisjoni, mille ülesanne on soovituste andmine koolikohustuse täitmise edasilükkamiseks, alla seitsmeaastase lapse kooli vastuvõtmiseks ning hariduslike erivajadustega isikute õppe ja kasvatuse korraldamiseks käesolevas seaduses ja koolieelse lasteasutuse seaduses ettenähtud juhtudel. Lähtuvalt õpilase erivajadusest või tugimeetme vajadusest võib valdkonna eest vastutav minister või käesoleva seaduse § 37 lõikes 2² nimetatud juhul riigi sihtasutus moodustada üleriigilise nõustamiskomisjoni.
+(1) Kooli pidaja otsusel võib põhikoolis pakkuda lisaõpet lihtsustatud, toimetuleku- ja hooldusõppe alusel põhikooli lõpetanutele ning põhikooli riikliku õppekava järgi põhikooli lõpetanutele, kellele tulenevalt hariduslikust erivajadusest on vaja pakkuda täiendavat ettevalmistust ja tuge õppe sujuvaks jätkamiseks või tööturule üleminekuks.
 
-(2) Nõustamiskomisjoni peavad kuuluma vähemalt eripedagoog, logopeed, koolipsühholoog ja sotsiaaltöötaja. Vajaduse korral võib nõustamiskomisjon oma töösse kaasata ka muid eksperte. Nõustamiskomisjoni töökorra kehtestab komisjoni moodustaja.
+(2) Lisaõppesse võetakse õpilasi, kes on saanud põhikooli lõputunnistuse samal aastal ja kes ei ole valmis õpinguid jätkama või tööturule suunduma või kes ei pääsenud soovitud õppeasutusse. Lisaõppes osalevatele õpilastele kohaldatakse õigusaktides statsionaarses õppes põhiharidust omandavate õpilaste kohta sätestatut käesolevast paragrahvist tulenevate erisustega.
 
-(3) Haridusliku erivajadusega isiku kohta soovituste andmisel tugineb nõustamiskomisjon selle isiku kohta eelnevalt tehtud ja komisjonile esitatud pedagoogilise ja psühholoogilise, vajaduse korral ka meditsiinilise uuringu tulemustele.
+(3) Lisaõpe kestab ühe õppeaasta. Lisaõppes osalejale võimaldatakse juhendatud õpet 1050 õppetunni ulatuses. Juhendatud õpe koosneb üldhariduslikust õppest, kutsealasest ettevalmistusest ning sotsiaalsete ja enesekohaste oskuste arendamisest. Kutsealast ettevalmistust tehakse koostöös kohase kutseõppeasutuse või tööandjaga.
 
-(4) Nõustamiskomisjonile taotluse esitamise tingimused ja korra kehtestab valdkonna eest vastutav minister.
-
-(5) Nõustamiskomisjon teavitab kooli, kus õpilane õpib, nõustamiskomisjoni antud soovitusest selle õpilase kohta. Nõustamiskomisjoni soovitused on õpet korraldavale koolile täitmiseks kohustuslikud, kui õpilane ja piiratud teovõimega õpilase puhul vanem on andnud nõusoleku.
-
-(6) Riigieelarves nähakse ette toetus nõustamiskomisjoni tegutsemiskulude katmiseks.
+(4) Igale õpilasele koostatakse üleminekuplaan, kus määratakse tema konkreetne õppe sisu ja päevakava. Üleminekuplaani koostamisel arvestatakse õpilase teadmisi ja oskusi, õpilase ning vanema soove ja vajadusi ning kooli võimalusi.
