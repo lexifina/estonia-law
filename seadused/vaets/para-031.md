@@ -12,7 +12,7 @@
 
 (6) Katseprotokolli põhjal teeb korrakaitseorgan väetise edasise käitlemise lubamise või keelamise otsuse kümne tööpäeva jooksul katseprotokolli saamise päevast arvates.
 
-(7) Käitlejale saadetakse käesoleva paragrahvi lõikes 4 nimetatud otsuse ärakiri otsuse tegemise päevast arvates viie tööpäeva jooksul. Korrakaitseorgan teavitab käesoleva paragrahvi lõigetes 4 ja 5 nimetatud käskkirjast viivitamata avalikkust, avaldades selle Põllumajandusameti veebilehel.
+(7) Korrakaitseorgan teavitab käesoleva paragrahvi lõigetes 4 ja 5 nimetatud käskkirjast viivitamata avalikkust, avaldades selle Põllumajandusameti veebilehel.
 
 (8) Kui käitleja ei nõustu analüüsi tulemustega, on tal õigus valida kordusanalüüsi tegemiseks teine akrediteeritud laboratoorium, kus ta laseb kordusproove analüüsida omal kulul.
 

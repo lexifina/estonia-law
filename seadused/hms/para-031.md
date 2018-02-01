@@ -4,7 +4,7 @@
 
 - 1) dokument on vaja kätte toimetada enam kui sajale isikule;
 
-- 2) puuduvad andmed menetlusosalise aadressi kohta või kui menetlusosaline ei ela teadaoleval aadressil ja tema tegelik viibimiskoht ei ole teada ning dokumenti ei ole muul viisil võimalik kätte toimetada;
+- 2) puuduvad andmed menetlusosalise aadressi või elektronposti aadressi kohta või kui menetlusosaline ei ela teadaoleval aadressil ja tema tegelik viibimiskoht ei ole teada või kui füüsiline isik ei kinnita elektrooniliselt edastatud dokumendi kättesaamist ning dokumenti ei ole muul viisil võimalik kätte toimetada;
 
 - 3) haldusakt on vaja avalikult teatavaks teha ja haldusakt ei kuulu avaldamisele Riigi Teatajas.
 

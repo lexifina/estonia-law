@@ -16,7 +16,7 @@
 
 - 5) muid õigusaktidega ettenähtud andmeid.
 
-(4) Elektrooniliselt edastatud taotlusele lisatakse digitaalallkiri ning vajaduse korral digitaalne tempel.
+(4) Elektrooniliselt edastatud taotlusele lisatakse digitaalallkiri ning vajaduse korral e-tempel. Digitaalallkirja ja e-templit ei pea lisama, kui taotlus on esitatud elektroonilise kanali kaudu ning haldusorgan on taotluse esitaja turvalisel viisil tuvastanud.
 
 (5) Taotluse esitamise tähtaeg kehtestatakse seadusega või selle alusel.
 

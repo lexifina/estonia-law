@@ -6,7 +6,7 @@
 
 (3) Loomkatseprojekti loataotluse vormid kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Loaandja teatab loa taotlejale elektrooniliselt või posti teel nii kiiresti kui võimalik tähtaja, mille jooksul tehakse loa andmise või sellest keeldumise otsus.
+(4) Loaandja teatab loa taotlejale kirjalikult nii kiiresti kui võimalik tähtaja, mille jooksul tehakse loa andmise või sellest keeldumise otsus.
 
 (5) Geneetiliselt muundatud loomaga loomkatse läbiviimiseks edastab loaandja loataotluse ja sellele lisatud dokumentide koopiad arvamuse andmiseks geneetiliselt muundatud organismide keskkonda viimise seaduse §-s 5 nimetatud geenitehnoloogia komisjonile. Loaandja arvestab loa andmise või loa andmisest keeldumise otsustamisel geenitehnoloogia komisjoni arvamust.
 
@@ -14,6 +14,6 @@
 
 (7) Loaandja otsustab loa andmise või sellest keeldumise 40 tööpäeva jooksul nõuetekohase loataotluse saamisest arvates.
 
-(8) Loaandja võib käesoleva paragrahvi lõikes 7 nimetatud tähtaega pikendada üks kord kuni 15 tööpäeva, kui taotletakse luba täiendavat ekspertiisi nõudva loomkatseprojekti läbiviimiseks või kui loomkatseprojekt hõlmab mitut valdkonda. Tähtaja pikendamisest teavitatakse loa taotlejat elektrooniliselt või posti teel.
+(8) Loaandja võib käesoleva paragrahvi lõikes 7 nimetatud tähtaega pikendada üks kord kuni 15 tööpäeva, kui taotletakse luba täiendavat ekspertiisi nõudva loomkatseprojekti läbiviimiseks või kui loomkatseprojekt hõlmab mitut valdkonda. Tähtaja pikendamisest teavitatakse loa taotlejat kirjalikult.
 
 (9) Loataotlust koos sellele lisatud dokumentidega, loa ärakirja ja muid loomkatsega seotud dokumente säilitatakse kolm aastat loomkatseprojekti lõpetamisest arvates.

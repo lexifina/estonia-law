@@ -8,6 +8,6 @@
 
 (3) Piirkonna kahjustajavabaks tunnistamise taotlemise nõuded, taotluse esitamise ja menetlemise korra, kahjustajavaba piirkonna nõuded ning piirkonna kahjustajavabana säilitamise korra ja nõuded kehtestab valdkonna eest vastutav minister.
 
-(4) Otsuse piirkonna kahjustajavabaks tunnistamise või põhjendatud otsuse taotluse rahuldamata jätmise kohta teeb Põllumajandusamet. Otsuse ärakiri või väljavõte sellest saadetakse isikule otsuse tegemisest arvates 10 tööpäeva jooksul posti teel väljastusteatega tähtkirjaga.
+(4) Otsuse piirkonna kahjustajavabaks tunnistamise või põhjendatud otsuse taotluse rahuldamata jätmise kohta teeb Põllumajandusamet. Otsus toimetatakse isikule kätte 10 tööpäeva jooksul otsuse tegemisest arvates.
 
 (5) Käesoleva paragrahvi lõikes 2 nimetatud taotlus jäetakse rahuldamata, kui riikliku järelevalve tulemuste ja muude asjakohaste tõendite alusel selgub, et piirkond ei vasta kahjustajavaba piirkonna kohta esitatavatele nõuetele.

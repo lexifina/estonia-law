@@ -6,7 +6,7 @@
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatud juhul teeb Põllumajandusamet eelmise kalendrikuu jooksul tehtud taimetervise järelevalvetoimingute eest järelevalvetasu sissenõudmise otsuse iga kalendrikuu 10. kuupäevaks. Järelevalvetasu sissenõudmise otsuse tegemisel arvestab Põllumajandusamet ühe kalendrikuu jooksul kontrollitud kaubasaadetiste arvu, neis sisalduvate taimede, taimsete saaduste ja muude objektide liiki ja kogust.
 
-(4) Järelevalvetasu sissenõudmise otsuse ärakiri väljastatakse kohustatud isikule allkirja vastu või saadetakse käesoleva paragrahvi lõikes 2 nimetatud juhul posti teel lihtkirjaga või elektrooniliselt viie tööpäeva jooksul otsuse tegemisest arvates.
+(4) Järelevalvetasu sissenõudmise otsus toimetatakse kohustatud isikule kätte viie tööpäeva jooksul otsuse tegemisest arvates.
 
 (5) Käesoleva paragrahvi lõikes 2 sätestatud juhul peab kohustatud isik kandma järelevalvetasu sissenõudmise otsuses määratud summa üle otsuses näidatud pangakontole 10 tööpäeva jooksul järelevalvetasu sissenõudmise otsuse ärakirja saamisest arvates.
 

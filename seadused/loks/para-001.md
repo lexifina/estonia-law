@@ -7,3 +7,5 @@
 (3) Loomade kaitset haiguste ja loomataudide eest reguleeritakse loomatauditõrje seadusega.
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
+
+(5) Kui käesoleva seaduse alusel tehtud otsus toimetatakse kätte posti teel, võib selle kätte toimetada lihtkirjaga, tähtkirjaga või väljastusteatega tähtkirjaga.

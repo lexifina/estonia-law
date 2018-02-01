@@ -18,4 +18,4 @@
 
 - 7) vaidele lisatud dokumentide loetelu.
 
-(3) Vaidele kirjutab alla selle esitaja või tema esindaja. Vaide esitaja esindaja lisab volikirja või muu volitust tõendava dokumendi, kui seda ei ole esitatud varem.
+(3) Vaidele kirjutab alla selle esitaja või tema esindaja. Vaide esitaja esindaja lisab volikirja või muu volitust tõendava dokumendi, kui seda ei ole esitatud varem. Vaidele ei pea lisama digitaalallkirja, kui vaie on esitatud elektroonilise kanali kaudu ja haldusorgan on vaide esitaja turvalisel viisil tuvastanud.

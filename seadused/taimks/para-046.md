@@ -4,7 +4,7 @@
 
 (2) Ettevõtte nõuetele vastavuse hindamiseks kontrollib Põllumajandusamet taotluses esitatud andmete õigsust ning ettevõtte vastavust käesoleva seaduse nõuetele kohapeal, kaasates vajaduse korral eksperte. Ekspertide kaasamisega seotud kulud tasub ettevõtja.
 
-(3) Kui ettevõte vastab käesoleva seaduse nõuetele, teeb Põllumajandusamet ettevõtte nõuetele vastavaks tunnistamise otsuse. Otsuse ärakiri või väljavõte sellest saadetakse isikule otsuse tegemisest arvates 10 tööpäeva jooksul posti teel lihtkirjaga või väljastusteatega tähtkirjaga.
+(3) Kui ettevõte vastab käesoleva seaduse nõuetele, teeb Põllumajandusamet ettevõtte nõuetele vastavaks tunnistamise otsuse. Otsus toimetatakse isikule kätte 10 tööpäeva jooksul otsuse tegemisest arvates.
 
 (4) Ettevõtte, kus tegeletakse puidu kuivatamise või puidust toodete valmistamisega, nõuetele vastavaks tunnistamise taotlemise ja taotluse menetlemise kord kehtestatakse valdkonna eest vastutava ministri määrusega. Nimetatud korras nähakse ette nõuded ka käesoleva paragrahvi lõikes 2 nimetatud ekspertidele.
 
