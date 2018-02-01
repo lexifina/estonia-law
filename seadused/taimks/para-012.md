@@ -4,7 +4,7 @@
 
 (1¹) Põllumajandusamet võib eriloa andmisest keelduda või eriloa andmise otsuse kehtetuks tunnistada, kui sordiaretaja, teadus- ja arendusasutus või Põllumajandusuuringute Keskus on jätnud käesoleva paragrahvi lõikes 2 nimetatud taimetervisenõuded täitmata.
 
-(1²) Eriloa andmise, eriloa andmisest keeldumise või eriloa kehtetuks tunnistamise otsus tehakse 60 päeva jooksul taotluse saamisest arvates. Nimetatud otsus toimetatakse isikule kätte posti teel lihtkirjaga või elektrooniliselt hiljemalt viiendal tööpäeval otsuse tegemisest arvates.
+(1²) Eriloa andmise, eriloa andmisest keeldumise või eriloa kehtetuks tunnistamise otsus tehakse 60 päeva jooksul taotluse saamisest arvates. Otsus toimetatakse isikule kätte viie tööpäeva jooksul otsuse tegemisest arvates.
 
 (2) Ohtlike taimekahjustajate ja nende peremeestaimede leviku vältimiseks väljapoole sordiaretuseks, katseteks või muuks teadustööks ettenähtud kohta kehtestab Vabariigi Valitsus ohtlike taimekahjustajate ja nende peremeestaimede Eestisse toimetamise ja riigisiseselt edasitoimetamise ning sordiaretuses, katsetes ja muus teadustöös kasutamise nõuded ja eriloa väljastamise korra.
 

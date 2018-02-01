@@ -6,4 +6,4 @@
 
 (3) Vastuväite esitajal on õigus oma vastuväites toodud asjaolu tõendamiseks saada dokumente registripidajalt.
 
-(4) Registripidaja teavitab taotlejat esitatud vastuväitest selle saamisest arvates kümne tööpäeva jooksul väljastusteatega tähtkirjaga.
+(4) Registripidaja teavitab taotlejat esitatud vastuväitest selle saamisest arvates kümne tööpäeva jooksul.

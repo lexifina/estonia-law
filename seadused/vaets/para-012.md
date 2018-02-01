@@ -4,7 +4,7 @@
 
 (2) Põllumajandusamet võib loa andmisest keelduda, kui väetise koostis ei vasta käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele.
 
-(3) Väetise Eestisse toimetamiseks loa andmise või sellest keeldumise otsuse teeb Põllumajandusamet taotluse ja muude otsuse tegemiseks vajalike dokumentide saamisest arvates 15 tööpäeva jooksul. Taotlejale saadetakse otsuse ärakiri otsuse tegemisest arvates viie tööpäeva jooksul posti teel.
+(3) Väetise Eestisse toimetamiseks loa andmise või sellest keeldumise otsuse teeb Põllumajandusamet taotluse ja muude otsuse tegemiseks vajalike dokumentide saamisest arvates 15 tööpäeva jooksul.
 
 (4) Teadustöös kasutatava väetise Eestisse toimetamiseks loa saamiseks esitatava taotluse vormi, esitatavate dokumentide loetelu ja taotluse menetlemise korra kehtestab valdkonna eest vastutav minister.
 

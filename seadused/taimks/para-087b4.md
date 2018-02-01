@@ -6,4 +6,4 @@
 
 (3) Põllumajandusamet võib volituse andmisest keelduda juhul, kui isik ei vasta käesolevas seaduses sätestatud nõuetele.
 
-(4) Otsus volituse andmise või sellest keeldumise kohta tehakse isikule teatavaks posti teel lihtkirjaga viie tööpäeva jooksul otsuse tegemisest arvates.
+(4) Otsus volituse andmise või sellest keeldumise kohta toimetatakse isikule kätte viie tööpäeva jooksul otsuse tegemisest arvates.

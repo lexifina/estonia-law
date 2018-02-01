@@ -1,6 +1,6 @@
 # § 92. Määruse vorm
 
-(1) Määrus antakse kirjalikult.
+(1) Määrus antakse kirjalikult. Kirjalikus vormis määruse võib anda elektrooniliselt. Elektroonilise määruse suhtes kohaldatakse kirjalikule määrusele esitatavaid nõudeid, arvestades dokumendi elektroonilisest vormist tingitud erisusi.
 
 (2) Määruses tuleb viidata määruse andmise aluseks olevale volitusnormile. Kui määruse annab haldusorgan edasivolituse alusel, tuleb viidata ka edasivolitusele. Seda nõuet ei kohaldata volitusnormita antud määruse kehtetuks tunnistamise suhtes.
 
