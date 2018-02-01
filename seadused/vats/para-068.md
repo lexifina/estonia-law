@@ -4,9 +4,9 @@
 
 - 1) käesoleva seaduse § 65 lõikes 1 nimetatud kulude katmist;
 
-- 2) käesoleva seaduse § 66 lõigetes 1 ja 2 nimetatud protsendimäära ning § 67 lõikes 1 nimetatud tasu maksmist;
+- 2) käesoleva seaduse § 66 lõike 5 alusel kehtestatud protsendimäära ning § 67 lõikes 1 nimetatud tasu maksmist;
 
-- 3) käesoleva seaduse § 66 lõikes 3 nimetatud protsendimäära maksmist.
+- 3) [Kehtetu]
 
 (2) Kui teenistuja ajutise Välisministeeriumi, lähetajaministeeriumi või selle valitsemisala asutuse käsutusse kutsumise korral tuleb kaasasolev perekonnaliige temaga Eestisse kaasa, jätkatakse abikaasa eest § 67 lõikes 1 nimetatud tasu maksmist ja hüvitatakse kaasasoleva perekonnaliikme eest Eestisse ja tagasi sõidu kulud. Samuti jätkatakse välisesinduse asukohariigis teenistuja eluruumiga seotud kulude hüvitamist. Muud kulud võib katta Välisministeeriumi kantsleri või lähetajaministeeriumi kantsleri otsuse alusel.
 
@@ -16,9 +16,9 @@
 
 - 1) käesoleva seaduse § 65 lõikes 1 nimetatud kulude katmist, kuid mitte kauem kui kuus kuud pärast teenistuja tagasikutsumist;
 
-- 2) käesoleva seaduse § 66 lõigetes 1 ja 2 nimetatud protsendimäära ning § 67 lõikes 1 nimetatud tasu maksmist, kuid mitte kauem kui kuus kuud pärast teenistuja tagasikutsumist;
+- 2) käesoleva seaduse § 66 lõike 5 alusel kehtestatud protsendimäära ning § 67 lõikes 1 nimetatud tasu maksmist, kuid mitte kauem kui kuus kuud pärast teenistuja tagasikutsumist;
 
-- 3) käesoleva seaduse § 66 lõikes 3 nimetatud protsendimäära maksmist, kuid mitte kauem kui kuus kuud pärast teenistuja tagasikutsumist.
+- 3) [Kehtetu]
 
 (5) Kui teenistuja kutsutakse erakorraliselt tagasi enne lähetusaja lõppemist ja teenistujaga kaasasolev abikaasa ei leia pärast Eestisse naasmist tööd, makstakse talle käesoleva seaduse § 67 lõikes 1 nimetatud tasu, kuid mitte kauem kui kuue kuu jooksul pärast Eestisse naasmist.
 
@@ -28,13 +28,13 @@
 
 - 2) käesoleva seaduse § 65 lõikes 1 nimetatud kulude hüvitamist;
 
-- 3) käesoleva seaduse § 66 lõigetes 1 ja 2 nimetatud protsendimäära ning § 67 lõikes 1 nimetatud tasu maksmist;
+- 3) käesoleva seaduse § 66 lõike 5 alusel kehtestatud protsendimäära ning § 67 lõikes 1 nimetatud tasu maksmist;
 
-- 4) käesoleva seaduse § 66 lõikes 3 nimetatud protsendimäära maksmist.
+- 4) [Kehtetu]
 
 (7) Kui kaasasolev mittetöötav abikaasa on asukohariigist ajutiselt ära sünnituse tõttu Eestis, jätkatakse tema eest käesoleva seaduse § 67 lõikes 1 nimetatud tasu maksmist, kuid mitte kauem kui kaks kuud.
 
-(8) Kui kaasasolev perekonnaliige on asukohariigist ajutiselt ära muul põhjusel, jätkatakse teenistujale käesoleva seaduse § 66 lõikes 3 nimetatud protsendimäära ning abikaasale § 67 lõikes 1 nimetatud tasu maksmist 60 kalendripäeva eest lähetusaasta jooksul tingimusel, et välisesinduse asukohariigis viibitakse teenistuja lähetusaasta jooksul vähemalt 183 päeva.
+(8) Kui kaasasolev perekonnaliige on asukohariigist ajutiselt ära muul põhjusel, jätkatakse teenistujale käesoleva seaduse § 66 lõike 5 alusel kehtestatud kaasasoleva lapse eest makstava protsendimäära ning abikaasale § 67 lõikes 1 nimetatud tasu maksmist 60 kalendripäeva eest lähetusaasta jooksul tingimusel, et välisesinduse asukohariigis viibitakse teenistuja lähetusaasta jooksul vähemalt 183 päeva.
 
 (9) Üks kord lähetusaasta jooksul võib Välisministeeriumi kantsleri või lähetajaministeeriumi kantsleri või kummagi volitatud isiku loal hüvitada osaliselt või täielikult teenistuja ja tema kaasasoleva perekonnaliikme isiklikel põhjustel Eestisse ja tagasi sõidu kulud.
 

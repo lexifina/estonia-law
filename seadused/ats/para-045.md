@@ -26,7 +26,7 @@
 
 (7) Käesoleva paragrahvi lõike 4 punktis 3 nimetatud ravikulude loetelu kehtestab Vabariigi Valitsus määrusega.
 
-(8) Ametnikuga kaasas oleva mittetöötava abikaasa eest suurendatakse ametniku välislähetustasu 25 protsenti.
+(8) Ametnikuga kaasas oleva mittetöötava abikaasa eest suurendatakse ametniku välislähetustasu Vabariigi Valitsuse määratud summa ulatuses.
 
 (9) Iga kaasasoleva lapse eest suurendatakse ametniku välislähetustasu Vabariigi Valitsuse määratud summa ulatuses.
 
