@@ -4,7 +4,7 @@
 
 (2) Õppeaasta koosneb õppeveeranditest ja koolivaheaegadest.
 
-(3) Õppeveerandites on kokku vähemalt 175 õppepäeva. Lõpuklassis on õppeveerandites kokku vähemalt 185 õppepäeva. Lõpueksami toimumise päeval ja vähemalt kahel päeval enne seda õppetunde ei toimu. Lõpueksami toimumise päev ja sellele eelnevad kaks päeva arvatakse õppepäevade hulka.
+(3) Õppeveerandites on kokku vähemalt 175 õppepäeva. Lõpueksami toimumise päeval ja vähemalt kahel päeval enne seda õppetunde ei toimu. Lõpueksami toimumise päev ja sellele eelnevad kaks päeva arvatakse õppepäevade hulka.
 
 (4) Õppepäev on kalendripäev, mil õpilane on päevakava või individuaalse õppekava alusel kohustatud õppes osalema. Ühes nädalas on kuni viis õppepäeva.
 

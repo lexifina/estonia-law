@@ -4,7 +4,7 @@
 
 (2) Enne tugi- või mõjutusmeetme määramist kuulatakse ära õpilase selgitused ja põhjendatakse õpilasele tugi- või mõjutusmeetme valikut. Õpilasel ja käesoleva paragrahvi lõike 3 punktis 12 sätestatud mõjutusmeetme rakendamisel ka vanemal võimaldatakse enne mõjutusmeetme rakendamist anda arvamus õpilase käitumise ja mõjutusmeetme rakendamise kohta.
 
-(3) Õpilase suhtes võib rakendada käesolevas seaduses sätestatud tingimustel ja korras kohaldatavaid tugimeetmeid (sealhulgas arenguvestluse läbiviimine, individuaalse õppekava rakendamine, õpilase vastuvõtmine pikapäevarühma, kooli juures tegutsevasse huviringi või õpilaskodusse, tugispetsialisti teenuse osutamine, õpilase üleviimine käitumisprobleemidega või kasvatusraskustega õpilaste klassi) ning üht või mitut järgmist mõjutusmeedet:
+(3) Õpilase suhtes võib rakendada käesolevas seaduses sätestatud tingimustel ja korras kohaldatavaid tugimeetmeid (sealhulgas arenguvestluse läbiviimine, individuaalse õppekava rakendamine, õpilase vastuvõtmine pikapäevarühma, kooli juures tegutsevasse huviringi või õpilaskodusse, tugispetsialisti teenuse osutamine, käitumise tugikava koostamine) ning üht või mitut järgmist mõjutusmeedet:
 
 - 1) õpilase käitumise arutamine vanemaga;
 

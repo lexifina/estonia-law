@@ -7,3 +7,5 @@
 (3) Toetuse eraldamisel võetakse aluseks eraüldhariduskooli õpilaste arv eelarveaastale eelneva aasta 10. novembri seisuga Eesti Hariduse Infosüsteemi alusel.
 
 (4) Tegevuskulude katmise toetuse eraldamiseks sõlmivad eraüldhariduskooli pidaja ning Haridus- ja Teadusministeerium lepingu.
+
+(5) Tõhustatud tuge ja erituge saavate õpilaste eest ei eraldata käesoleva paragrahvi alusel toetust tegevuskulude katmiseks.

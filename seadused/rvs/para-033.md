@@ -22,7 +22,7 @@
 
 (2) [Kehtetu]
 
-(3) Kui käesoleva paragrahvi lõike 1 punkti 1, 1², 2 või 3 alusel omandatud kinnisasi võõrandatakse või koormatakse hoonestusõigusega 10 aasta jooksul pärast kinnisasja omandamist, siis peab võõrandaja või hoonestusõiguse seadja hüvitama riigile 65 protsenti vara harilikust väärtusest, mis sellel oli tema poolt omandamise hetkel. Hüvitis tuleb võõrandamisel kanda viie aasta jooksul ja hoonestusõiguse seadmisel 10 aasta jooksul tehingu päevast arvates riigi tuludesse.
+(3) Kui käesoleva paragrahvi lõike 1 punkti 1, 1², 2 või 3 alusel omandatud kinnisasi võõrandatakse või koormatakse hoonestusõigusega kümne aasta jooksul pärast kinnisasja omandamist, siis peab võõrandaja või hoonestusõiguse seadja hüvitama riigile 65 protsenti vara harilikust väärtusest, mis sellel oli tema poolt omandamise hetkel, välja arvatud käesoleva paragrahvi lõikes 10 sätestatud juhul. Hüvitis tuleb riigi tuludesse kanda võõrandamise korral viie aasta jooksul ja hoonestusõiguse seadmise korral kümne aasta jooksul tehingu päevast arvates.
 
 (4) Kui kohaliku omavalitsuse üksus võõrandab riigilt tasuta või alla hariliku väärtuse omandatud kinnisasja või seab sellele hoonestusõiguse kohaliku omavalitsuse valitseva mõju all oleva eraõigusliku juriidilise isiku kasuks, siis käesoleva paragrahvi lõiget 3 ei kohaldata, välja arvatud juhul, kui juriidiline isik võõrandab omandatud kinnisasja või hoonestusõiguse või seab omandatud kinnisasjale hoonestusõiguse.
 
@@ -35,3 +35,5 @@
 (8) Kui käesoleva paragrahvi lõike 1 punktis 1, 1², 2 või 3 nimetatud isik omandas kinnisasja tasu eest, mille suurus oli alla kinnisasja hariliku väärtuse, arvestatakse tasutud summa maha käesoleva paragrahvi lõike 3 alusel makstavast hüvitisest.
 
 (9) Valdkonna eest vastutav minister võib otsustada, et käesoleva paragrahvi lõikes 3 nimetatud hüvitist ei tule maksta, kui riigilt omandatud kinnisasi võõrandatakse riigi äriühingule, riigi sihtasutusele, riigi mittetulundusühingule või avalik-õiguslikule juriidilisele isikule, või koormatakse hoonestusõigusega nimetatud isikute kasuks eesmärgi või ülesande täitmiseks, milleks riik kinnisasja käesoleva paragrahvi lõike 1 punktis 1, 1², 2 või 3 nimetatud isikule võõrandas.
+
+(10) Vabariigi Valitsus võib kinnisasja või piiratud asjaõiguse tasuta või alla hariliku väärtuse võõrandamise nõusoleku andmisel otsustada, et käesoleva paragrahvi lõikes 3 nimetatud hüvitist ei tule tasuda, kui koos varaga antakse üle avaliku ülesande täitmise kohustus ning hüvitise tasumine oleks vastuolus riigilt omandatud kinnisasja omandamise aluseks olnud kokkulepetega.

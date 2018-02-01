@@ -1,7 +1,19 @@
-# § 49. Nõustamiskomisjoni soovitusel rakendatavad meetmed haridusliku erivajadusega õpilase arengu toetamiseks
+# § 49. Tõhustatud toe ja eritoe rakendamine haridusliku erivajadusega õpilasele
 
-(1) Nõustamiskomisjoni soovitusel ja vanema nõusolekul rakendab kool õpilasele lihtsustatud, toimetuleku või hooldusõpet, õpilase üleviimist käesoleva seaduse § 51 lõike 1 punktides 5–12 sätestatud hariduslike erivajadustega õpilaste klassi, õppe korraldamist põhikooli lihtsustatud riikliku õppekava järgi, terviseseisundist tulenevat koduõpet või ühele õpilasele keskendatud õpet, põhikooli riiklikus õppekavas ettenähtud õpitulemuste asendamist või vähendamist või kohustusliku õppeaine õppimisest vabastamist.
+(1) Tõhustatud tuge rakendatakse õpilasele, kes oma püsiva õpiraskuse, psüühika- ja käitumishäire või muu terviseseisundi või puude tõttu vajab vähemalt üht järgmistest teenustest:
 
-(2) Õppe korraldamisel ja meetmete rakendamisel nõustamiskomisjoni soovituste kohaselt jätkatakse õpilase arengu ja toimetuleku jälgimist. Nõustamiskomisjoni määratud tähtaja lõppemisel või vähemalt korra õppeaastas hindab haridusliku erivajadusega õpilase õppe koordineerija koostöös õpetajate ja tugispetsialistidega nõustamiskomisjoni soovitatud õppekorralduse või meetmete rakendamise mõju õpilase arengule ja toimetulekule ning teeb selle põhjal ettepanekud edasiseks tegevuseks, sealhulgas täiendavate uuringute läbiviimiseks või uute soovituste saamiseks nõustamiskomisjoni poole pöördumiseks.
+- 1) pidevat tugispetsialistide teenust ja individuaalset õppekava ühes, mitmes või kõikides ainetes;
 
-(3) Kui elukohajärgses koolis ei ole võimalik korraldada õpet tulenevalt õpilase hariduslikust erivajadusest, on õpilase elukohajärgne vald või linn kohustatud koostöös teiste koolide ja kooli pidajatega tagama õpilasele hariduse omandamise võimalused nõustamiskomisjoni soovituste kohaselt. Kui õpilane asub nõustamiskomisjoni soovitusel õppima väljaspool elukohajärgse valla või linna haldusterritooriumi asuvasse kooli, on elukohajärgne vald või linn kohustatud korraldama transpordi või hüvitama õpilase sõidukulud. Transpordi korraldamine ja sõidukulud hüvitatakse valla- või linnavalitsuse kehtestatud korras, välja arvatud kui sõidukulud hüvitatakse riigieelarvest ühistranspordiseaduse § 35 lõike 2 või § 36 lõike 2 alusel kehtestatud korras.
+- 2) pidevat tugispetsialistide teenust ja osaajaga õpet individuaalselt või rühmas;
+
+- 3) pidevat tugispetsialistide teenust ja individuaalset tuge klassis toimuva õppetöö ajal;
+
+- 4) õpet eriklassis.
+
+(2) Erituge rakendatakse õpilasele, kes tulenevalt tema raskest ja püsivast psüühikahäirest, intellekti- või meelepuudest või liitpuudest vajab:
+
+- 1) puudespetsiifilist õppekorraldust, -keskkonda, -metoodikat, -vahendeid ning õppes osalemiseks pidevat tugispetsialistide teenust lõimituna sotsiaal- või tervishoiuteenustega või mõlemaga;
+
+- 2) osaajaga õpet individuaalselt või rühmas või pidevat individuaalset tuge klassis või õpet eriklassis.
+
+(3) Tõhustatud toe ja eritoe rakendamiseks on kooli direktoril ja haridusliku erivajadusega õpilase õppe koordineerijal õigus töödelda hariduse infosüsteemi teise kooli või lasteasutuse ja koolivälise nõustamismeeskonna kantud andmeid koolivälise nõustamismeeskonna soovituse ning tuge saavale õpilasele rakendatud tõhustatud toe ja eritoe kohta, kuid üksnes mahus ja ulatuses, mis on vajalik tõhustatud toe ja eritoe rakendamiseks.

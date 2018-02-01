@@ -1,15 +1,15 @@
 # § 37. Õpilase arengu toetamine
 
-(1) Õpetajad jälgivad õpilase arengut ja toimetulekut koolis ning vajaduse korral kohandavad õpet õpilase vajaduste kohaselt. Õpilase võimete ja annete arendamiseks tuleb koolis selgitada välja õpilase individuaalsed õpivajadused, valida sobivad õppemeetodid ning korraldada vajaduse korral diferentseeritud õpet. Kool tagab õpilasele, kellel tekib ajutine mahajäämus eeldatavate õpitulemuste saavutamisel, täiendava pedagoogilise juhendamise väljaspool õppetunde.
+(1) Õpetajad jälgivad õpilase arengut ja toimetulekut koolis ning vajaduse korral kohandavad õpet õpilase individuaalsete vajaduste ja võimete järgi.
 
-(2) Õpilasele tagatakse koolis tasuta vähemalt eripedagoogi (sealhulgas logopeedi), psühholoogi ja sotsiaalpedagoogi (edaspidi tugispetsialistid) teenus. Tugispetsialistide teenuse rakendamiseks loob võimalused kooli pidaja ning selle korraldab direktor. Direktor võib tugispetsialistide teenust tellida Haridus- ja Teadusministeeriumilt või käesoleva paragrahvi lõikes 2² nimetatud juhul riigi sihtasutuselt, kes pakub vähemalt igas maakonnas koolidele eripedagoogi ja psühholoogi teenust. Teenuste hinnad peavad olema kulupõhised ja need kehtestab käesoleva paragrahvi lõikes 2¹ nimetatud määrusega valdkonna eest vastutav minister.
+(2) Vajaduse korral tagatakse õpilasele koolis tasuta vähemalt eripedagoogi, logopeedi, psühholoogi ja sotsiaalpedagoogi (edaspidi koos tugispetsialistid) teenus. Tugispetsialistide teenuse rakendamiseks loob võimalused kooli pidaja ning teenuse rakendamist korraldab direktor.
 
-(2¹) Tugispetsialistide teenuse kirjelduse, selle teenuse riigi poolt osutamise ulatuse, tingimused ja korra ning teenuste hinnad kehtestab valdkonna eest vastutav minister määrusega.
+(3) Tugispetsialistide teenuse kirjelduse ja teenuse rakendamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(2²) Valdkonna eest vastutav minister võib käesoleva paragrahvi lõikes 2 nimetatud ülesande täitmiseks sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(4) Kui ilmneb õpilase andekus, tagatakse talle koolis individuaalse õppekava rakendamine ning vajaduse korral täiendav juhendamine aineõpetajate või teiste spetsialistide poolt haridusprogrammide või haridusasutuste kaudu.
 
-(3) Õpilase arengu toetamiseks korraldatakse temaga koolis vähemalt üks kord õppeaasta jooksul arenguvestlus, mille põhjal lepitakse kokku edasises õppes ja arengu eesmärkides.
+(5) Õpilase arengu toetamiseks korraldatakse temaga koolis vähemalt üks kord õppeaastas arenguvestlus, mille põhjal lepitakse kokku edasises õppes ja arengu eesmärkides.
 
-(4) Arenguvestlusel osalevad õpilane, klassijuhataja ja piiratud teovõimega õpilase puhul vanem. Kui kool ei ole saanud koolikohustusliku õpilase vanemaga kontakti, et leppida kokku arenguvestluse aeg või vanem ei ole teistkordselt ilmunud arenguvestlusele kokkulepitud ajal, teavitab kool sellest õpilase elukohajärgset valla- või linnavalitsust, kes korraldab vajaduse korral lapse õiguste kaitsmiseks vajalike meetmete rakendamise. Vajaduse korral kaasatakse ka teovõimelise õpilase vanem, kui õpilane on andnud selleks nõusoleku, teisi koolitöötajaid, tugispetsialiste ning õpilase elukohajärgse valla- või linnavalitsuse esindajaid.
+(6) Arenguvestlusel osalevad õpilane, klassijuhataja ja piiratud teovõimega õpilase puhul vanem. Kui kool ei ole saanud koolikohustusliku õpilase vanemaga arenguvestluse aja kokkuleppimiseks kontakti või vanem ei ole teist korda ilmunud arenguvestlusele kokkulepitud ajal, teavitab kool sellest õpilase elukohajärgset valla- või linnavalitsust, kes vajaduse korral rakendab meetmeid lapse õiguste kaitsmiseks. Vajaduse korral ja teovõimelise õpilase nõusolekul kaasatakse arenguvestlusesse ka tema vanem.
 
-(5) Arenguvestluse korraldamise tingimused ja korra kehtestab kooli direktor, esitades selle enne arvamuse andmiseks õppenõukogule ja hoolekogule.
+(7) Arenguvestluse korraldamise tingimused ja korra kehtestab kooli direktor, esitades need enne kehtestamist arvamuse andmiseks õppenõukogule ning hoolekogule.

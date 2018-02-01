@@ -10,7 +10,7 @@
 
 - 4) kooli hoolekogu ja direktori ülesanded;
 
-- 5) õppe ja kasvatuse korraldus koolis, sealhulgas koolis omandatava hariduse liik ja tase, õppekeel või õppekeeled, koolis toimuv statsionaarne või mittestatsionaarne õpe või mõlemad ning vajaduse korral koolis tegutsevad hariduslike erivajadustega õpilaste klassid ja rühmad;
+- 5) õppe ja kasvatuse korraldus koolis, sealhulgas koolis omandatava hariduse liik ja tase, õppekeel või õppekeeled, koolis toimuv statsionaarne või mittestatsionaarne õpe või mõlemad;
 
 - 6) koolis toimuva õppekavavälise tegevuse korraldamise alused;
 

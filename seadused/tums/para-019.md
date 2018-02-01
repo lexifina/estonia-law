@@ -14,7 +14,7 @@
 
 - 3¹) Euroopa Liidu struktuuritoetusest töötule makstavat sõidu- ja majutustoetust ning stipendiumi tööturuteenuste ja -toetuste seaduse tähenduses;
 
-- 4) rahvusvahelisi ja riiklikke kultuuri- ja teaduspreemiaid ning Vabariigi Valitsuse poolt antavaid spordipreemiaid;
+- 4) rahvusvahelisi ja riiklikke kultuuri- ja teaduspreemiaid ning Vabariigi Valitsuse poolt antavaid haridus- ja spordipreemiaid;
 
 - 5) [Kehtetu]
 

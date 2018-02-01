@@ -12,7 +12,7 @@
 
 - 3. jagu Õpilase arengu toetamine koolis
 
-- 4. jagu Haridusliku erivajadusega õpilase õppekorralduse erisused
+- 4. jagu Õpilasele vajaliku toe väljaselgitamine ja rakendamine
 
 4. peatükk ÕPILASED JA VANEMAD
 

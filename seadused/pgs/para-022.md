@@ -6,7 +6,7 @@
 
 (3) Mittestatsionaarne õpe on täiskasvanud õppijatele suunatud õpe, kus õppetundide kõrval on võrreldes statsionaarse õppega suurem osakaal iseseisval õppimisel. Õppetundide hulka arvatakse ka õpilase arengut toetavate erinevate teenuste osutamise aeg, näiteks karjäärinõustamine.
 
-(4) Põhiharidust võivad mittestatsionaarses õppes omandada 17-aastased ja vanemad isikud. Nõustamiskomisjoni soovitusel võivad mittestatsionaarses õppes põhiharidust omandada ka koolikohustuslikud isikud, kelle puhul see on tingitud nende hariduslikust erivajadusest või muust põhjusest, mis raskendab hariduse omandamist statsionaarses õppes õppides.
+(4) Põhiharidust võivad mittestatsionaarses õppes omandada 17-aastased ja vanemad isikud. Koolivälise nõustamismeeskonna soovitusel võivad mittestatsionaarses õppes põhiharidust omandada ka koolikohustuslikud isikud, kelle puhul see on tingitud nende hariduslikust erivajadusest või muust põhjusest, mis raskendab hariduse omandamist statsionaarses õppes õppides.
 
 (5) Mittestatsionaarses õppes tagab kool õpilasele koormuse vähemalt 24 õppetundi õppeveerandi iga nädala kohta. Kuni kümne õpilasega klassis tagab kool õpilasele koormuse vähemalt 15 õppetundi õppeveerandi iga nädala kohta. Õpilase nõusolekul võib koormust vähendada. Õpilase koormus sätestatakse kooli päevakavaga või vajaduse korral individuaalse õppekavaga.
 
