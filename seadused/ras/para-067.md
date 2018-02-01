@@ -4,6 +4,6 @@
 
 (2) Andmete uuendamine ETAK-is toimub topograafiliste andmete hõive kaudu.
 
-(3) ETAK-isse kogutavate andmete koosseis, vastutav töötleja (haldaja), andmeandjad ja andmete registreerimiseks esitamise korralduslikud küsimused sätestatakse ETAK-i põhimääruses.
+(3) ETAK-isse kogutavate andmete koosseis, vastutav ja volitatud töötleja, andmeandjad ja andmete registreerimiseks esitamise korralduslikud küsimused sätestatakse ETAK-i põhimääruses.
 
 (4) ETAK-i asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega.

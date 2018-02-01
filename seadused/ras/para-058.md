@@ -16,4 +16,4 @@
 
 - 5) koha-aadressi määramise, muutmise või kehtetuks tunnistamise registreerimiseks esitatavate andmete koosseis ja registreerimismenetluse kord;
 
-- 6) ADS-i infosüsteemi vastutav töötleja (haldaja), nõuded infosüsteemi pidamise kohta, infosüsteemile esitatavate ja sellesse kogutavate andmete koosseis, andmeandjad ja vajaduse korral muud infosüsteemi pidamise korralduslikud küsimused.
+- 6) ADS-i infosüsteemi vastutav ja volitatud töötleja, nõuded infosüsteemi pidamise kohta, infosüsteemile esitatavate ja sellesse kogutavate andmete koosseis, andmeandjad ja vajaduse korral muud infosüsteemi pidamise korralduslikud küsimused.
