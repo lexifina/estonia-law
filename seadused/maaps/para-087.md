@@ -10,4 +10,4 @@
 
 - 2) teha kaevandamisloa andjale ettepanek kaevandatud maa korrastamise kohustuse täidetuks tunnistamise kohta, kui see on korrastatud nõuetekohaselt ja vastavuses korrastamisprojektiga, või kui maa ei ole korrastatud nõuete ja korrastamisprojekti kohaselt, teha motiveeritud ettepanek jätta kaevandatud maa korrastamise kohustus täidetuks tunnistamata.
 
-(4) Kaevandatud maa korrastamise kohustuse täidetuks tunnistamise otsuse koopia edastab kaevandamisloa andja maakatastri volitatud töötlejale.
+(4) Kaevandatud maa korrastamise kohustuse täidetuks tunnistamise otsuse koopia edastab kaevandamisloa andja katastripidajale.
