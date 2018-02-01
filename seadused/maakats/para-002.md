@@ -8,9 +8,9 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 3) katastri kaardid (edaspidi kaardid) – katastri koosseisu kuuluvad kaardid registrisse kantava informatsiooni (piiride, kitsendusi põhjustavate objektide paiknemise, maa kvaliteedi andmete jne) graafiliseks esitamiseks. Kaartideks on katastrikaart (§ 11), kitsenduste kaart (§ 12) ning maa kvaliteedi ja hindamise kaart (§ 14);
 
-- 4) katastripiirkond – haldusüksus või selle osa, mille määramisel arvestatakse omavalitsusüksuste piire;
+- 4)
 
-- 5) asum – katastri pidamisel kasutatav katastripiirkonna osa, mille määramisel arvestatakse olemasoleva asustuse väljakujunenud piire;
+- 5)
 
 - 6) katastritunnus – numbriline kood, mis on ette nähtud katastriüksuste identifitseerimiseks ja andmete sidumiseks teiste registritega;
 
