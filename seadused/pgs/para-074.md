@@ -1,6 +1,6 @@
 # § 74. Koolitöötajad
 
-(1) Koolitöötajad on direktor, õppealajuhataja, õpetajad, tugispetsialistid, teised õppe- ja kasvatusalal töötavad ning muud töötajad.
+(1) Koolitöötajad on direktor, õppealajuhataja, õpetajad, tugispetsialistid, abiõpetajad, teised õppe- ja kasvatusalal töötavad ning muud töötajad.
 
 (2) Koolitöötajate koosseisu kinnitab direktor kooli pidaja kehtestatud korras.
 
@@ -14,6 +14,8 @@
 
 (6) Õppealajuhataja, õpetajate, tugispetsialistide ning teiste õppe- ja kasvatusalal töötavate isikute ametikohtade täitmiseks korraldab direktor avaliku konkursi, kui välislepingus ei ole sätestatud teisiti. Konkursi läbiviimise korra kehtestab kooli hoolekogu direktori ettepanekul.
 
-(7) Kui õpetaja vaba ametikoha täitmiseks korraldatud konkursil ei leita kvalifikatsiooninõuetele vastavat õpetajat, võib direktor sõlmida tähtajalise töölepingu kuni üheks aastaks isikuga, kellel on vähemalt keskharidus. Sellisel juhul korraldab direktor aasta jooksul uue avaliku konkursi.
+(7) Kui õpetaja vaba ametikoha täitmiseks korraldatud konkursil ei leita kvalifikatsiooninõuetele vastavat õpetajat, võib direktor sõlmida tähtajalise töölepingu kuni üheks aastaks isikuga, kellel on vähemalt keskharidus ning kelle kvalifikatsioon ja pedagoogiline kompetentsus on piisavad, et tagada kooli õppekavas määratud õpieesmärkide täitmine ning õpitulemuste saavutamine. Sellisel juhul korraldab direktor aasta jooksul uue avaliku konkursi.
 
 (8) [Kehtetu]
+
+(9) Koolis töötavate kvalifikatsiooninõuetele vastavate õpetajate arv peab nende läbiviidava õppe- ja kasvatustegevuse mahust lähtuvalt olema piisav, et tagada kooli õppekavas määratud õpieesmärkide täitmine ning õpitulemuste saavutamine.
