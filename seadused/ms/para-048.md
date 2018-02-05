@@ -12,7 +12,9 @@
 
 - 4) riigimetsa avaliku funktsiooni täitmise tagamine;
 
-- 5) loodusväärtuste kaitse.
+- 5) loodusväärtuste kaitse;
+
+- 6) kaitstavat loodusobjekti sisaldava kinnisasja looduskaitseseaduse § 20 alusel omandamine.
 
 (3) RMK saab oma majandustegevusega tulu, mis tagab riigimetsa majandamise ja riigimetsale pandud avalike funktsioonide täitmise vastavalt seaduse nõuetele.
 

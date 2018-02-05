@@ -1,6 +1,6 @@
 # § 63. Vara omandamine
 
-(1) RMK omandab vara riigimetsa majandamiseks või tulu saamiseks RMK eelarves selleks määratud vahendite arvelt.
+(1) RMK omandab vara riigimetsa majandamiseks või tulu saamiseks või looduskaitseseaduse §-s 20 sätestatud riigi ülesande täitmiseks RMK eelarves selleks määratud vahendite arvelt.
 
 (2) RMK vara omandamine on:
 

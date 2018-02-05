@@ -9,3 +9,5 @@
 (4) Vara omandamise läbirääkimiste pidamise kord sätestatakse RMK põhimääruses.
 
 (5) Teade vara omandamise kohta avaldatakse RMK veebilehel.
+
+(6) Kaitstavat loodusobjekti sisaldavat kinnisasja omandab RMK looduskaitseseadusega ja selle alusel kehtestatud korda järgides.
