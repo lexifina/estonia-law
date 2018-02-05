@@ -20,7 +20,7 @@
 
 - 2) kinnisasja hõlmab osaliselt I kaitsekategooria liigi püsielupaik või kaitstava looduse üksikobjekti piiranguvöönd.
 
-(2) Kinnisasja omandamise ettepaneku tegemise õigus on kinnisasja omanikul, kaitstava loodusobjekti valitsejal või valdkonna eest vastutaval ministril. Kinnisasja omandamise algatamise ning omandamise otsustab valdkonna eest vastutav minister. Kinnisasja omandamisega seotud kulud kannab riik ja omandamist finantseeritakse riigieelarvest igaks eelarveaastaks määratud summa piires.
+(2) Kinnisasja omandamise ettepaneku tegemise õigus on kinnisasja omanikul, kaitstava loodusobjekti valitsejal või valdkonna eest vastutaval ministril. Kinnisasja omandamise algatamise ning omandamise otsustab valdkonna eest vastutav minister. Kinnisasja omandamisega seotud kulud kannab riik ja omandamist finantseeritakse riigieelarvest igaks eelarveaastaks määratud summa piires või riigitulundusasutuse eelarvest.
 
 (2¹) Kinnisasja väärtus, välja arvatud metsaga kinnisasja väärtus, määratakse tehingute võrdlemise meetodil. Kinnisasja väärtuse määramisel arvestatakse asjaõigustega, mida nende olemuse tõttu ei ole võimalik kinnistusraamatust kustutada (näiteks servituudid, naabrusõigused), samuti seadustest, välja arvatud kinnisasja omandamise aluseks olevast kaitsekorrast tulenevate kinnisomandi kitsendustega.
 
