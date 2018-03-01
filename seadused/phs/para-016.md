@@ -10,7 +10,9 @@
 
 - 4) eestkostetava lapse toetus;
 
-- 5) lasterikka pere toetus.
+- 5) lasterikka pere toetus;
+
+- 6) kolmikute või enamaarvuliste mitmike toetus.
 
 (2) Ühekordsed peretoetused on:
 

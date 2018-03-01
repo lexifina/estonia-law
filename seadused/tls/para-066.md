@@ -6,7 +6,7 @@
 
 (3) [Kehtetu]
 
-(4) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud puhkusetasu hüvitamiseks riigieelarvest esitab tööandja taotluse Sotsiaalkindlustusametile sotsiaalkaitse infosüsteemi kaudu.
+(4) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud puhkusetasu hüvitamiseks riigieelarvest esitab tööandja taotluse Sotsiaalkindlustusametile.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud taotlus esitatakse ühe isiku kohta hiljemalt kolme kuu jooksul arvates isiku puhkuse kasutamise kuust.
 
