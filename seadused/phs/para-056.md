@@ -14,4 +14,4 @@
 
 (3) Kui kohtutäitur saab teada käesoleva paragrahvi lõike 1 punktis 4 nimetatud asjaolust, teavitab ta sellest viivitamata Sotsiaalkindlustusametit.
 
-(4) Kui käesoleva paragrahvi lõikes 1 nimetatud tasaarvestus ei ole viinud nõude rahuldamiseni, on Sotsiaalkindlustusametil õigus edastada nõue sissenõudmiseks valdkonna eest vastutava ministri käskkirjaga määratud asutusele.
+(4) Kui käesoleva paragrahvi lõikes 1 nimetatud tasaarvestuse tulemusel ei ole nõue rahuldatud, on Sotsiaalkindlustusametil õigus edastada nõue sissenõudmiseks Riigi Tugiteenuste Keskusele.

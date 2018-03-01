@@ -1,6 +1,6 @@
 # § 42. Vanemahüvitise ümberarvutamine
 
-(1) Kui vanemahüvitise saaja saab hüvitise maksmise kalendrikuul hüvitise määrast suuremat sotsiaalmaksuga maksustatavat tulu, sealhulgas teisest Euroopa Majanduspiirkonna lepinguriigist või Šveitsi Konföderatsioonist, välja arvatud füüsilisest isikust ettevõtja ettevõtlustulu (edaspidi tulu), lahutatakse hüvitisest hüvitise määra ületav tuluosa, mis on jagatud kahega. Hüvitise suurus on vähemalt pool isikule määratud hüvitisest, kuid mitte väiksem kui hüvitise määr.
+(1) Kui vanemahüvitise saaja saab hüvitise maksmise kalendrikuul sotsiaalmaksuga maksustatavat tulu, mis on suurem kui pool hüvitise ülempiirist, sealhulgas teisest Euroopa Majanduspiirkonna lepinguriigist või Šveitsi Konföderatsioonist, välja arvatud füüsilisest isikust ettevõtja ettevõtlustulu (edaspidi tulu), lahutatakse hüvitisest poolt hüvitise ülempiiri ületav tuluosa, mis on jagatud kahega. Hüvitise suurust ei vähendata alla hüvitise määra.
 
 (2) Kui sotsiaalmaksu maksja süü tõttu makstakse vanemahüvitise maksmise kalendrikuul vanemahüvitise saajale õigel ajal maksmata jäänud sotsiaalmaksuga maksustatav tulu, on Sotsiaalkindlustusametil õigus vanemahüvitise saaja esitatud tõendite alusel lugeda sotsiaalmaksuga maksustatav tulu välja makstuks kalendrikuul, millal sotsiaalmaksu maksja oleks pidanud selle tulu tegelikult välja maksma.
 
