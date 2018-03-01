@@ -1,3 +1,5 @@
 # § 1. Kõrgemate riigiteenijate ametipalk
 
-Käesolevas seaduses nimetatud kõrgemate riigiteenijate ametipalk on käesoleva seaduse § 2 lõikes 1 nimetatud kõrgeima palgamäära, lõikes 2 nimetatud kõrgeima palgamäära indeksi ning §-s 3 sätestatud koefitsiendi korrutis.
+(1) Käesolev seadus reguleerib kõrgemate riigiteenijate ametipalka.
+
+(2) Kõrgemate riigiteenijate ametipalk on käesoleva seaduse §-s 2 nimetatud kõrgeima palgamäära ja §-s 3 sätestatud koefitsiendi korrutis.
