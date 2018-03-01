@@ -1,5 +1,5 @@
-# § 16. Abieluvararegistri säilitamine
+# § 16. Abieluvararegistri arhiiv
 
-(1) Abieluvararegistrisse kantud andmeid ja registritoimiku dokumente säilitatakse elektrooniliselt tähtajatult.
+(1) Abieluvararegistrisse kantud andmeid, abieluvaralepinguid, kohtulahendeid ja muid kande aluseks olevaid dokumente säilitatakse elektrooniliselt tähtajatult.
 
-(2) Abieluvararegistri säilitamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(2) [Kehtetu]

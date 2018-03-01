@@ -2,10 +2,12 @@
 
 (1) Igaüks võib abieluvararegistri registrikaardile kantud andmetega tutvuda ja saada nendest väljatrükke.
 
-(2) Registritoimikuga võib tutvuda ja selle koosseisu kuuluvatest dokumentidest väljatrükke saada õigustatud huvi olemasolu korral. Abikaasa, notari, kohtutäituri, pankrotihalduri, kohtu ja järelevalveõigusliku asutuse õigustatud huvi eeldatakse.
+(2) Abieluvararegistri dokumentidega võib tutvuda ning neist väljatrükke saada õigustatud huvi olemasolu korral. Abikaasa, notari, perekonnaseisuametniku, kohtutäituri, pankrotihalduri, kohtu ja järelevalveõigusliku asutuse õigustatud huvi eeldatakse.
 
 (3) Registritoimikuga tutvumise loa annab notar. Kui notar keeldub registritoimikuga tutvumise loa andmisest, kohaldatakse notariaadiseaduse § 41.
 
-(4) Registripäevik on asutusesiseseks kasutamiseks ja sellega tutvumist ei võimaldata.
+(4) [Kehtetu]
 
-(5) Abieluvararegistri andmetega saab tutvuda notaribüroos või vastava veebilehe kaudu. Abieluvararegistri andmetega tutvumisel notaribüroos tasutakse notari tasu notari tasu seaduse kohaselt.
+(5) Abieluvararegistrisse kantud andmetega ja dokumentidega saab tutvuda notaribüroos notari tasu seaduses sätestatud tasu eest. Abieluvararegistri andmetega saab tutvuda vastava veebilehe kaudu tasuta.
+
+(6) Abieluvararegistrisse kantud andmed avalikustatakse ajakohasena ning viisil ja vormis, mis võimaldab üksikpäringuna saadud teabe allalaadimist masinloetaval kujul. Automatiseeritud päringuid võidakse avada üksnes seadusest tuleneva avalik-õigusliku ülesande täitmiseks.

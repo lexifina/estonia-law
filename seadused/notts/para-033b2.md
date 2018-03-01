@@ -1,6 +1,6 @@
 # § 33². Tasu abielu sõlmimise, abielu lahutamise ja abielu lahutamisele kohaldatava õiguse kokkuleppe sõlmimise eest
 
-(1) Notari tasu abielu sõlmimise või lahutamise kinnitamise eest on 64 eurot. Tasu hõlmab ka abielu sõlmimise või abielulahutuse avalduse vastuvõtmist, seaduses ettenähtud nõustamist ja kande koostamist.
+(1) Notari tasu abielu sõlmimise või lahutamise kinnitamise eest on 64 eurot. Tasu hõlmab ka abielu sõlmimise või abielulahutuse avalduse vastuvõtmist, seaduses ettenähtud nõustamist ja kande tegemist.
 
 (1¹) Notari tasu abielu lahutamisele kohaldatava õiguse kokkuleppe sõlmimise eest on 64 eurot.
 
