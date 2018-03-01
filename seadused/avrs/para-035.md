@@ -1,11 +1,13 @@
-# § 35. Ärakirjade tegemine
+# § 35. Väljatrükkide tegemine ja tõendite väljastamine
 
-(1) Abieluvararegistri andmetest tehakse ärakirju ja väljatrükke käesoleva seaduse § 6 kohaselt.
+(1) Abieluvararegistri andmetest tehakse väljatrükke käesoleva seaduse § 6 kohaselt.
 
-(2) Ärakiri ja väljatrükk peavad sisaldama registrikaardi kõiki kehtivaid kandeid. Ärakiri ja väljatrükk peavad sisaldama kustutatud kannet, kui seda on taotletud või kui seda on vaja teise kande mõistmiseks.
+(2) Väljatrükk sisaldab registrikaardi kõiki kehtivaid kandeid. Väljatrükk sisaldab kustutatud kannet, kui seda on taotletud või kui seda on vaja teise kande mõistmiseks.
 
-(3) Kui registripidajale on esitatud kandeavaldus, mille kohta ei ole kandemäärust veel tehtud, peavad ärakiri ja väljatrükk sisaldama viidet kandeavaldusele, mis on kantud registripäevikusse.
+(3) [Kehtetu]
 
-(4) Isiku nõudel annab registripidaja tõendi, et kannet ei ole muudetud või et kannet või järgmisi kandeid registris ei ole.
+(3¹) Kui abikaasade kohta ei ole tehtud abieluvararegistrisse kannet, väljastab notar isiku soovil tõendi, et abikaasade varalistele suhetele kohaldatakse varaühisuse varasuhet.
+
+(4) Isiku nõudel annab perekonnaseisuametnik või perekonnaseisuasutuse ülesandeid täitev isik tõendi, et kannet ei ole muudetud või et kannet või järgmisi kandeid registris ei ole.
 
 (5) [Kehtetu]

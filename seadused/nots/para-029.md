@@ -18,7 +18,7 @@
 
 - 6) juriidilise isiku taotlusel tema majandusaasta aruande edastamine registrit pidavale kohtule äriseadustiku § 67 lõike 4 punkti 1 alusel kehtestatud korras;
 
-- 7) abielu sõlmimise ja lahutamise kinnitamine ning abielukande ja abielulahutuse kande koostamine perekonnaseaduse ja perekonnaseisutoimingute seaduse alusel;
+- 7) abielu sõlmimise ja lahutamise kinnitamine ning abielukande ja abielulahutuse kande tegemine perekonnaseaduse ja perekonnaseisutoimingute seaduse alusel, abieluvarakande tegemine abieluvararegistri seaduses sätestatud korras ning abieluvararegistris andmete sisaldumise kohta tõendi väljastamine abieluvararegistri seaduses sätestatud korras;
 
 - 8) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1215/2012 kohtualluvuse ning kohtuotsuste tunnustamise ja täitmise kohta tsiviil- ja kaubandusasjades (ELT L 351, 20.12.2012, lk 1–32) artikli 60 ja II lisa alusel tunnistuse väljaandmine Eestis täitmisele kuuluva notariaaldokumendi koostamise kohta;
 

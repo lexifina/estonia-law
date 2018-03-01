@@ -1,23 +1,23 @@
-# § 19. Avaldus kande tegemiseks
+# § 19. Abieluvararegistri kanded
 
-(1) Kanne tehakse abikaasade notariaalselt kinnitatud avalduse või seaduses sätestatud juhtudel perekonnaseisuametniku või notari esitatud teate alusel. Abikaasade poolt tehtud avaldus võib sisalduda abieluvaralepingus.
+(1) Abieluvararegistri kande teeb notar või perekonnaseisuametnik. Käesoleva paragrahvi lõikes 2¹ sätestatud juhul teeb kande Notarite Koda. Kanne tehakse koos notari või perekonnaseisuametniku ametitoiminguga hiljemalt kande aluseks oleva toimingu tegemise päevale järgneval tööpäeval.
 
-(1¹) Kanne kustutatakse ja muudetakse abikaasade notariaalselt kinnitatud avalduse alusel. Abikaasade poolt tehtud avaldus võib sisalduda abieluvaralepingus.
+(1¹) Kande abieluvaralepingu alusel varasuhtes tehtud muudatuste kohta teeb notar abieluvaralepingu alusel. Kui abieluvaraleping on sõlmitud notari juures enne abielu sõlmimist, jõustub kanne abieluvaralepingu kohta abieluvararegistris pärast abielukande tegemist rahvastikuregistris.
 
-(2) Ühe abikaasa avalduse alusel tehakse kanne, kui:
+(2) [Kehtetu]
 
-- 1) kande aluseks on abieluvaraleping või jõustunud kohtuotsus;
+(2¹) Notarite Koda teeb abieluvararegistri kande, kui:
 
-- 2) abieluvaraleping on lõppenud abielu lõppemise tõttu;
+- 1) kande aluseks on jõustunud kohtulahend;
 
-- 3) [Kehtetu]
+- 2) parandatakse ebaõiget kannet.
 
-- 4) parandatakse ebaõiget kannet.
+(2²) Perekonnaseisuametniku tehtavale abieluvararegistri kandele kohaldatakse perekonnaseisutoimingute seaduse §-s 7 sätestatut käesolevas seaduses sätestatud erisustega.
 
-(3) Avalduses peab olema väljendatud soov kande tegemiseks, andmed puudutatud isikute kohta ning millise dokumendi alusel kannet teha soovitakse. Avalduses peab olema näidatud selle registrikaardi number, millele kande tegemist taotletakse, kui registrikaart on avatud.
+(3) [Kehtetu]
 
-(3¹) Kui registripidajal on elektrooniline juurdepääs registrile, kuhu andmed käesoleva paragrahvi lõikes 3 nimetatud puudutatud isikute kohta on kantud põhiandmetena avaliku teabe seaduse tähenduses, piisab, kui kandeavaldusse märgitakse abikaasa kohta nimi ja isikukood.
+(3¹) [Kehtetu]
 
 (4) [Kehtetu]
 
-(5) Avaldust, mille täitmine on seotud tingimusega, ei rahuldata. Kui avalduses soovitakse mitut kannet, võib avaldaja seada tingimuseks, et ühte kannet ei tehta teist kannet tegemata või et üks kanne tehakse enne teist.
+(5) [Kehtetu]

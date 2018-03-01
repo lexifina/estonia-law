@@ -16,7 +16,7 @@
 
 - 5) osutada valdkonna eest vastutavale ministrile kaasabi käesoleva seaduse §-s 5 nimetatud haldusjärelevalve teostamisel;
 
-- 6) hallata ja arendada notarite elektroonilist infosüsteemi;
+- 6) hallata ja arendada Notarite Koja peetavaid infosüsteeme;
 
 - 7) notari tasu maksmisest vabastamise kohta tehtud kohtulahendite täitmine.
 
