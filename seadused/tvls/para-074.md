@@ -1,3 +1,3 @@
-# § 74. Seaduse kehtetuks tunnistamine
+# § 74.
 
-Individuaalse töövaidluse lahendamise seadus tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
