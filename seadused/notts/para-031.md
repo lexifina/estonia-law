@@ -34,19 +34,23 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 14) dokumendi ärakirja või väljavõtte, samuti väljatrüki kinnitamine – 3,19 eurot lehekülg, kuid kokku mitte rohkem kui 31,95 eurot;
 
-- 14¹) kinnistus- või registriosakonna peetavasse registrisse või pärimisregistrisse kantud andmete või kinnistus- või registriosakonna poolt peetavas või pärimisregistris säilitatava dokumendiga tutvumise võimaldamine – 3,20 eurot ühe päringu või dokumendiga tutvumise eest;
+- 14¹) kinnistus- või registriosakonna peetavasse registrisse, abieluvararegistrisse või pärimisregistrisse kantud andmete või kinnistus- või registriosakonna poolt peetavas registris, abieluvararegistris või pärimisregistris säilitatava dokumendiga tutvumise võimaldamine – 3,20 eurot ühe päringu või dokumendiga tutvumise eest;
 
-- 14²) kinnistus- või registritoimikuga tutvumise võimaldamine – 9,60 eurot;
+- 14²) kinnistus- või registritoimikuga või abieluvararegistri dokumentidega tutvumise võimaldamine – 9,60 eurot;
 
-- 14³) kinnistus- või registriosakonna peetava registri või pärimisregistri andmete väljatrüki kinnitamine ja väljastamine – 3,20 eurot sõltumata lehekülgede arvust;
+- 14³) kinnistus- või registriosakonna peetava registri, abieluvararegistri või pärimisregistri andmete väljatrüki kinnitamine ja väljastamine – 3,20 eurot sõltumata lehekülgede arvust;
 
-- 14⁴) kinnistus- või registriosakonna peetavas registris või pärimisregistris säilitatava dokumendi väljatrüki kinnitamine ja väljastamine – 6,35 eurot sõltumata lehekülgede arvust;
+- 14⁴) kinnistus- või registriosakonna peetavas registris, abieluvararegistris või pärimisregistris säilitatava dokumendi väljatrüki kinnitamine ja väljastamine – 6,35 eurot sõltumata lehekülgede arvust;
 
-- 14⁵) kinnistus- või registriosakonna peetava registri või pärimisregistri andmete väljatrüki digitaalne kinnitamine ja väljastamine – 4,80 eurot sõltumata andmemahust;
+- 14⁵) kinnistus- või registriosakonna peetava registri, abieluvararegistri või pärimisregistri andmete väljatrüki digitaalne kinnitamine ja väljastamine – 4,80 eurot sõltumata andmemahust;
 
-- 14⁶) kinnistus- või registriosakonna peetavas registris või pärimisregistris säilitatava dokumendi väljatrüki digitaalne kinnitamine ja väljastamine – 6,35 eurot;
+- 14⁶) kinnistus- või registriosakonna peetavas registris, abieluvararegistris või pärimisregistris säilitatava dokumendi väljatrüki digitaalne kinnitamine ja väljastamine – 6,35 eurot;
 
 - 14⁷) välisriigi registrisse kantud testamentide või pärimislepingute andmete kohta päringu tegemine – 7 eurot ühe päringu kohta;
+
+- 14⁸) abieluvararegistri kande tegemine – 25 eurot;
+
+- 14⁹) abieluvararegistri kande muutmine või kustutamine – 10 eurot;
 
 - 15) digitaalse ärakirja väljastamine, sõltumata andmemahust – 12,75 eurot;
 
