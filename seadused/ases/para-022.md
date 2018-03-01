@@ -1,3 +1,3 @@
-# § 22. Eesti Arengufondi seaduse kehtetuks tunnistamine
+# § 22.
 
-Eesti Arengufondi seadus tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
