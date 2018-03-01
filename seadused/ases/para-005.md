@@ -10,7 +10,7 @@
 
 (5) Nõukoda kehtestab oma töökorra.
 
-(6) Nõukoja liikme kuutöötasu on kõrgemate riigiteenijate ametipalkade seaduse § 2 lõikes 1 nimetatud kõrgeima palgamäära, lõikes 2 nimetatud kõrgeima palgamäära indeksi ja kordaja 0,04 korrutis. Töötasu maksmise kord sätestatakse nõukoja töökorras.
+(6) Nõukoja liikme kuutöötasu on kõrgemate riigiteenijate ametipalkade seaduse § 2 lõikes 1 nimetatud kõrgeima palgamäära, §-s 2¹ nimetatud kõrgeima palgamäära indeksi ja kordaja 0,04 korrutis. Töötasu maksmise kord sätestatakse nõukoja töökorras.
 
 (7) Nõukoja liikmete töötasu kaetakse arenguseire eelarvest.
 

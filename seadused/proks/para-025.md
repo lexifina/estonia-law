@@ -6,7 +6,7 @@
 
 (3) Prokuröri vanaduspensioni suurus on 65 protsenti tema viimasele ametikohale vastavast kõrgemate riigiteenijate ametipalkade seadusega või käesoleva seaduse § 22 alusel kehtestatud ametipalgast, arvestamata eripiirkonnas töötamisest tulenevat ametipalga suurendust.
 
-(4) Kui muutub selle prokuröri ametikoha ametipalk, kellena prokuröri vanaduspensioni saav isik töötas, arvutatakse prokuröri vanaduspension ümber. Sel juhul makstakse pensioni muutunud suuruses alates järgneva kuu esimesest kuupäevast.
+(4) Prokuröri vanaduspension, välja arvatud jooksva aasta palga alusel arvutatud pension, indekseeritakse iga aasta 1. aprilliks kõrgemate riigiteenijate ametipalkade seaduse §-s 2¹ nimetatud kõrgeima palgamäära indeksiga.
 
 (5) Prokuröri vanaduspensioni see osa, mis ületab üldise vanaduspensioni, makstakse riigieelarvest.
 
