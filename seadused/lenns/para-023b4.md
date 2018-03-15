@@ -24,4 +24,4 @@
 
 (7) Lennunduse erialakeele oskustaseme testija sertifikaadi väljaandmise, muutmise, kehtivuse peatamise ja kehtetuks tunnistamise korra ning sertifikaadi vormi kehtestab valdkonna eest vastutav minister.
 
-(8) Lennunduse erialakeele oskustaseme testija sertifikaadi taotluse ja kehtivusaja pikendamise taotluse läbivaatamise eest tuleb tasuda riigilõivu.
+(8) Lennunduse erialakeele oskustaseme testija sertifikaadi taotluse ja kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.

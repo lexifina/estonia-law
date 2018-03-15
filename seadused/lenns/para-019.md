@@ -20,4 +20,4 @@
 
 (5) Õhusõidukite registrisse esitatud andmete õigsuse eest, sealhulgas registerpandi kohta registrisse esitatud andmete õigsuse eest vastutab andmete esitaja.
 
-(6) Muudatuste tegemise eest õhusõiduki registreerimissertifikaadis tuleb tasuda riigilõivu.
+(6) Muudatuste tegemise eest õhusõiduki registreerimissertifikaadis tasutakse riigilõivu riigilõivuseaduses sätestatud määras.

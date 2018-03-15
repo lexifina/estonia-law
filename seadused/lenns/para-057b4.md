@@ -30,4 +30,4 @@
 
 (9) Lennuprotseduuride väljatöötaja sertifikaat kehtib kuus aastat.
 
-(10) Lennuprotseduuride väljatöötaja sertifikaadi taotluse, sertifikaadi muutmise taotluse ja sertifikaadi kehtivuse pikendamise taotluse läbivaatamise eest tuleb tasuda riigilõivu.
+(10) Lennuprotseduuride väljatöötaja sertifikaadi taotluse, sertifikaadi muutmise taotluse ja sertifikaadi kehtivuse pikendamise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
