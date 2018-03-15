@@ -1,3 +1,3 @@
-# § 177¹. Julgestusinstruktori tunnustamine
+# § 177¹. Julgestusinstruktori sertifitseerimine
 
-Julgestusinstruktori tunnustamise taotluse läbivaatamise eest tasutakse riigilõivu 21 eurot.
+Julgestusinstruktori sertifikaadi taotluse läbivaatamise eest tasutakse riigilõivu 21 eurot.

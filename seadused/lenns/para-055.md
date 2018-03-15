@@ -26,9 +26,11 @@
 
 - 4) terviseseisund, mis on tekkinud õhusõiduki ohutu käitamise võimet halvendava või halvava aine toimel.
 
-(6) Lennuohutust mõjutava terviseseisundi tuvastab käesoleva seaduse §-s 24² nimetatud tervisekontrolli tegija.
+(6) Käesoleva paragrahvi lõike 5 punktis 1 nimetatud lennuohutust mõjutava terviseseisundi tuvastab lennundusarst.
 
-(7) Lennuohutust mõjutava terviseseisundi kahtluse korral toimetab politsei isiku lähima tervisekontrolli tegija juurde.
+(6¹) Käesoleva paragrahvi lõike 5 punktides 2–4 nimetatud lennuohutust mõjutava terviseseisundi tuvastab tervishoiutöötajate registris registreeritud arst.
+
+(7) Käesoleva paragrahvi lõike 5 punktides 2–4 nimetatud lennuohutust mõjutava terviseseisundi kahtluse korral toimetab politsei isiku lähima statsionaarse tervishoiuteenuse osutamise tegevusloaga tervishoiuteenuse osutaja juurde.
 
 (8) Lennuohutust mõjutava terviseseisundi meditsiinilise tuvastamise kulud tasub Lennuamet.
 

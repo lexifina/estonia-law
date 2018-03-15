@@ -6,4 +6,4 @@
 
 - 2) MTOW õhusõidukil 751–5700 kg – 180 eurot;
 
-- 3) MTOW õhusõidukil üle 5700 kg – 360 × kaalukoefitsient „K” (kus K = MTOW (kilogrammides) : 1000) + 130 eurot.
+- 3) MTOW õhusõidukil üle 5700 kg – 23 × kaalukoefitsient „K” (kus K = MTOW (kilogrammides) : 1000) + 130 eurot.

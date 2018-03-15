@@ -16,4 +16,4 @@
 
 (2) Mitte-EASA õhusõiduki omanik võib käesoleva paragrahvi lõikes 1 sätestatud jätkuva lennukõlblikkuse korraldamise ülesannete täitmiseks sõlmida lepingu jätkuvat lennukõlblikkust korraldava organisatsiooniga. Sellisel juhul võtab jätkuvat lennukõlblikkust korraldav organisatsioon vastutuse nende ülesannete nõuetekohase täitmise eest.
 
-(3) Kui tegemist on mitte-EASA õhusõidukiga maksimaalse stardimassiga üle 2730 kg või turbiinmootoriga mitte-EASA õhusõidukiga, tagab selle omanik, et jätkuva lennukõlblikkuse korraldamise ülesandeid täidab jätkuvat lennukõlblikkust korraldav organisatsioon. Sellisel juhul võtab see organisatsioon vastutuse nende ülesannete nõuetekohase täitmise eest.
+(3) Kui tegemist on mitte-EASA õhusõidukiga, mille maksimaalne stardimass on üle 2730 kg, turbiinmootoriga mitte-EASA õhusõidukiga või erilendu teostava mitte-EASA õhusõidukiga, tagab selle omanik, et jätkuva lennukõlblikkuse korraldamise ülesandeid täidab jätkuvat lennukõlblikkust korraldav organisatsioon. Sellisel juhul võtab see organisatsioon vastutuse nende ülesannete nõuetekohase täitmise eest.

@@ -24,7 +24,9 @@
 
 - 10) lennutreeningseadme sertifitseerimise nõuete üle;
 
-- 11) langevarjuhüpete korraldaja üle.
+- 11) langevarjuhüpete korraldaja üle;
+
+- 12) lennundusmeditsiinikeskuste üle.
 
 (3) Kaitsepolitseiameti pädevuses on riiklik järelevalve:
 

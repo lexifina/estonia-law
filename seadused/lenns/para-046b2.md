@@ -30,4 +30,4 @@
 
 - 5) kooskõlastab relva ja selle laskemoona kaasavõtmise ärilises lennutranspordis kasutatava õhusõiduki reisijatesalongi;
 
-- 6) koostab ja kinnitab Eesti tsiviillennunduse julgestuskäsiraamatu (National Civil Aviation Security Programme) ja haldab seda.
+- 6) koostab ja kinnitab Eesti tsiviillennunduse julgestuskäsiraamatu (National Civil Aviation Security Programme), milles sisalduv teave on juurdepääsupiiranguga teave avaliku teabe seaduse tähenduses, ja ajakohastab seda.

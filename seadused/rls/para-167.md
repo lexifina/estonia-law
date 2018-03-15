@@ -2,19 +2,19 @@
 
 (1) Lennundusloa taotluse läbivaatamise eest tasutakse riigilõivu:
 
-- 1) õhusõiduki piloodiõpilase, lennujuhiõpilase, harrastuspiloodi, erapiloodi, purilennuki, õhupalli ja ülikerglennuki piloodi või lennundustehnilise töötaja taotluse puhul 40 eurot;
+- 1) lennujuhiõpilase, erapiloodi, purilennuki, õhupalli, ülikerglennuki ja kergõhusõiduki piloodi ning lennundustehnilise töötaja taotluse puhul 40 eurot;
 
 - 2) ameti- ja liinipiloodi, lennujuhi, lennuinformaatori või lendude korraldaja taotluse puhul 80 eurot.
 
 (2) Lennundusloa uuendamise või duplikaadi väljaandmise eest tasutakse riigilõivu:
 
-- 1) harrastuspiloodi, erapiloodi, purilennuki, õhupalli ja ülikerglennuki piloodi või lennundustehnilise töötaja taotluse puhul 20 eurot;
+- 1) erapiloodi, purilennuki, õhupalli, ülikerglennuki ja kergõhusõiduki piloodi ning lennundustehnilise töötaja taotluse puhul 20 eurot;
 
 - 2) ameti- ja liinipiloodi, lennujuhi, lennuinformaatori või lendude korraldaja taotluse puhul 50 eurot.
 
-(3) Rahvusliku lennundusloa vahetamise eest Euroopa Ühinenud Lennuametite (Joint Aviation Authorities – JAA) või Euroopa Lennuohutusadministratsiooni (European Aviation Safety Agency – EASA) vormi 26 nõuetele vastavaks lennundusloaks tasutakse riigilõivu:
+(3) Rahvusliku lennundusloa vahetamise eest komisjoni määrusega (EL) nr 1321/2014 õhusõidukite ja lennundustoodete ning nende osade ja seadmete jätkuva lennukõlblikkuse ning sellega tegelevate organisatsioonide ja isikute sertifitseerimise kohta (ELT L 362, 17.12.2014, lk 1–194) kehtestatud vormi 26 ja komisjoni määruse (EL) nr 1178/2011, millega kehtestatakse tsiviillennunduses kasutatavate õhusõidukite meeskonnaga seotud tehnilised nõuded ja haldusmenetlused vastavalt Euroopa Parlamendi ja nõukogu määrusele (EÜ) nr 216/2008 (ELT L 311, 25.11.2011, lk 1−193), nõuetele vastavaks lennundusloaks tasutakse riigilõivu:
 
-- 1) harrastuspiloodi, erapiloodi ja lennundustehnilise töötaja taotluse puhul 35 eurot;
+- 1) erapiloodi, purilennuki ja õhupalli piloodi ning lennundustehnilise töötaja taotluse puhul 35 eurot;
 
 - 2) ameti- ja liinipiloodi taotluse puhul 85 eurot.
 

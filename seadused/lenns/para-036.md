@@ -6,4 +6,6 @@
 
 (3) Lennuvälju ja kopteriväljakuid sertifitseerib ja sertifikaate väljastab Lennuamet.
 
-(4) Lennuvälja ja kopteriväljaku sertifikaadi esmase taotluse ja muutmise taotluse läbivaatamise, käitamistingimuste muutmise ning sertifikaadi kehtivuse lõppemisel uue sertifikaadi väljaandmise eest tuleb tasuda riigilõivu.
+(4) Lennuvälja ja kopteriväljaku sertifikaadi esmase taotluse ja muutmise taotluse läbivaatamise, käitamistingimuste muutmise ning sertifikaadi kehtivuse lõppemisel uue sertifikaadi väljaandmise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
+
+(5) Komisjoni määruse (EL) nr 139/2014, millega kehtestatakse lennuväljadega seotud nõuded ja haldusmenetlused vastavalt Euroopa Parlamendi ja nõukogu määrusele (EÜ) nr 216/2008 (ELT L 44, 14.02.2014, lk 1–34), kohase lennuvälja sertifikaadi väljaandmise taotluse ja käitamistingimuste muutmise taotluse läbivaatamise ning sertifikaadi hoidmise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
