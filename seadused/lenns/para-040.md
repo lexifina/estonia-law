@@ -4,7 +4,7 @@
 
 (2) Lennutegevusloa väljaandmise, kehtivuse peatamise ja kehtetuks tunnistamise korra kehtestab Vabariigi Valitsus.
 
-(2¹) Lennutegevusloa taotluse läbivaatamise ja lennutegevusloas muudatuste tegemise taotluse läbivaatamise eest tuleb tasuda riigilõivu.
+(2¹) Lennutegevusloa taotluse läbivaatamise ja lennutegevusloas muudatuste tegemise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
 
 (3) [Kehtetu]
 

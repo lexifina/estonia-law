@@ -2,7 +2,7 @@
 
 (1) Mitte-EASA õhusõiduki hooldustööd võib teha:
 
-- 1) lennundustehniline töötaja, kellel on asjaomase tüübipädevusmärkega Lennuameti väljastatud komisjoni määruse (EÜ) nr 2042/2003 III lisa 66. osa kohane lennundustehnilise töötaja luba;
+- 1) lennundustehniline töötaja, kellel on asjaomase tüübipädevusmärkega Lennuameti väljastatud komisjoni määruse (EL) nr 1321/2014 III lisa 66. osa kohane lennundustehnilise töötaja luba;
 
 - 2) lennundustehniline töötaja, kellel on asjaomase tüübipädevusmärkega Lennuameti tunnustatud Rahvusvahelise Tsiviillennunduse Organisatsiooni liikmesriigi pädeva asutuse välja antud lennundustehnilise töötaja luba;
 
@@ -14,11 +14,11 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud omanik-piloot võib teha hooldustöid mitte-EASA õhusõidukile, mille maksimaalne stardimass on 2730 kg ja millega lennatakse ainult visuaallennureeglite järgi.
 
-(3) Mitte-EASA õhusõiduki maksimaalse stardimassiga üle 2730 kg või turbiinmootoriga mitte-EASA õhusõiduki hooldustöid tohib teha ainult käesoleva paragrahvi lõike 1 punktis 4 nimetatud sertifitseeritud hooldusorganisatsioon.
+(3) Kui tegemist on mitte-EASA õhusõidukiga, mille maksimaalne stardimass on üle 2730 kg, turbiinmootoriga mitte-EASA õhusõidukiga või erilendu teostava mitte-EASA õhusõidukiga, tohib selle hooldustöid teha ainult käesoleva paragrahvi lõike 1 punktis 4 nimetatud sertifikaati omav hooldusorganisatsioon.
 
 (4) Mitte-EASA õhusõiduki komponentide hooldust võib teha:
 
-- 1) asjaomase komponendi hoolduse pädevusega Lennuameti poolt komisjoni määruse (EÜ) nr 2042/2003 II lisa 145. osa kohaselt sertifitseeritud hooldusorganisatsioon;
+- 1) asjaomase komponendi hoolduse pädevusega Lennuameti poolt komisjoni määruse (EL) nr 1321/2014 II lisa 145. osa kohaselt sertifitseeritud hooldusorganisatsioon;
 
 - 2) asjaomase komponendi hoolduse pädevusega käesoleva seaduse § 9¹¹ lõike 2 kohast sertifikaati omav hooldusorganisatsioon;
 

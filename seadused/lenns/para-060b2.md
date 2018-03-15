@@ -1,10 +1,14 @@
-# § 60². Riikliku järelevalve teostamine
+# § 60². Riikliku ja haldusjärelevalve teostamine
 
 (1) Korrakaitseorgan võib riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 49, 50 ja 51 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
 (1¹) Kaitsepolitseiamet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 33, 34, 35, 35¹, 44, 45, 46, 47, 48, 49, 50, 51, 52 ja 53 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
 (1²) Riigi Infosüsteemi Amet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30–32 ning 49–53 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
+
+(1³) Lennuamet võib riikliku ja haldusjärelevalve käigus teha järelevalve erimeetmena Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 300/2008 II lisa kohaseid teste.
+
+(1⁴) Käesoleva paragrahvi lõikes 1³ nimetatud teste võib teha Lennuameti lennundusjulgestusalast järelevalvet teostav ametnik ja testide tegemisel võib osaleda Lennuameti volitatud isik.
 
 (2) Korrakaitseorganil on õigus:
 
@@ -16,6 +20,8 @@
 
 (3) Ehitisele kehtestatud lennuohutusnõuete järgimise riikliku järelevalve korral peab Lennuamet informeerima kohalikku omavalitsust selle tulemustest.
 
-(4) Lennundusjulgestuse järelevalve teostamise korra, sealhulgas nõuded lennundusjulgestusalast riiklikku järelevalvet teostavale ametnikule, kehtestab valdkonna eest vastutav minister määrusega.
+(4) [Kehtetu]
+
+(4¹) Lennuamet koostab ja kinnitab riikliku tsiviillennundusjulgestuse järelevalve programmi, milles sisalduv teave on juurdepääsupiiranguga teave avaliku teabe seaduse tähenduses, ning ajakohastab seda.
 
 (5) Kaitsepolitseiametil on lubatud kasutada vahetut sundi korrakaitseseaduses sätestatud alusel ja korras.

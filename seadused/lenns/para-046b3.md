@@ -56,7 +56,7 @@
 
 (4) Lisaks käesoleva paragrahvi lõikes 1 esitatule lennuettevõtja:
 
-- 1) määratleb julgestuskäsiraamatus meetmed ja protseduurid õhusõiduki pardal ohutuse tagamiseks, kui õhusõidukiga reisib käesoleva seaduse §-s 46¹³ nimetatud erikohtlemist vajav reisija, ning tagab võimaluse korral õhusõiduki kapteni informeerituse nimetatud reisijast;
+- 1) määratleb julgestuskäsiraamatus meetmed ja protseduurid õhusõiduki pardal ohutuse tagamiseks, kui õhusõidukiga reisib käesoleva seaduse §-s 46¹⁵ nimetatud erikohtlemist vajav reisija, ning tagab võimaluse korral õhusõiduki kapteni informeerituse nimetatud reisijast;
 
 - 2) tagab õhusõiduki nõuetekohase julgestuskontrolli ja läbiotsimise ning pärast nõuetekohast õhusõiduki julgestuskontrolli või läbiotsimist õhusõiduki kaitstuse lubamatu juurdepääsu eest kuni õhusõiduki lahkumiseni;
 

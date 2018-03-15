@@ -1,27 +1,5 @@
-# § 42. Lennuettevõtja sertifikaat ja lennutegevuse käsiraamat
+# § 42. Lennuettevõtja sertifikaadi taotluse lahendamine
 
-(1) Lennuettevõtja sertifikaat on Lennuameti välja antud dokument, mis kinnitab sertifikaati omava isiku valmisolekut ärilise lennutranspordi või lennutööde nõuetekohaseks korraldamiseks. Lennuettevõtja sertifikaadi juurde kuuluvad käitamistingimused.
+(1) Lennuamet lahendab komisjoni määruse (EL) nr 965/2012 kohase lennuettevõtja sertifikaadi taotluse sertifikaadi andmise või andmisest keeldumisega 90 päeva jooksul taotluse esitamisest arvates. Lennuamet võib taotluse lahendamise tähtaega üks kord kuni 90 päeva võrra pikendada, kui see on vajalik üksikjuhtumi keerukuse tõttu. Kui taotlust ei vaadata läbi tähtaja jooksul, ei loeta sertifikaati tähtaja möödumisel taotlejale vaikimisi antuks.
 
-(2) Äriline lennutransport on reisijate, posti või lasti vedu õhu teel tasu eest.
-
-(3) Lennutöödeks loetakse teenuste osutamist, mis ei ole käsitletav reisijate, posti või lasti veona (näiteks väetiste ja teiste kemikaalide puistamine põllumajandustöödel, objektide tõstmine ja paigaldamine ehitustegevuses, õhust fotografeerimine, vaatlus- ja patrull-lennud, õhus reklaamimine, huvilennud kopteri ja õhupalliga).
-
-(4) Lennuettevõtja sertifikaadid liigitatakse:
-
-- 1) ärilise lennutranspordiga tegeleva lennuettevõtja sertifikaat (Air Operator Certificate – AOC);
-
-- 2) lennutöödega tegeleva lennuettevõtja sertifikaat (Aerial Work Certificate – AWC).
-
-(5) [Kehtetu]
-
-(6) Lennutöödega tegeleva lennuettevõtja sertifikaat kehtib viis aastat.
-
-(7) [Kehtetu]
-
-(8) Lennuettevõtja sertifikaati omaval isikul peab olema lennutegevuse käsiraamat. Lennutegevuse käsiraamat tuleb kooskõlastada Lennuametiga lennuettevõtja sertifikaadi taotlemisel ja käsiraamatu muutmisel. Lennutegevuse käsiraamat on instruktsioonide, juhendite, protseduuride kirjelduste, tegevus- või töökorralduslike regulatsioonide kogumik, millest sertifikaati omav isik juhindub lennutegevuse korraldamisel ning õhusõidukite käitamisel.
-
-(9) Lennutöödega tegeleva lennuettevõtja lennutegevuse käsiraamatu sisule ja koostamisele esitatavad nõuded kehtestab valdkonna eest vastutav minister.
-
-(10) Lennuettevõtja sertifikaadi väljaandmise, muutmise, kehtivusaja pikendamise, peatamise ja kehtetuks tunnistamise korra, sealhulgas sertifikaadi taotlusele ja käitamistingimuste sisule esitatavad nõuded ning sertifikaatide vormid, kehtestab valdkonna eest vastutav minister.
-
-(11) Lennuettevõtja sertifikaadi esmase taotluse läbivaatamise, sertifikaadi kehtivusaja pikendamise taotluse läbivaatamise, sertifikaadi käitamistingimuste muutmise taotluse, välja arvatud õhusõiduki registreerimistunnuste muutmise taotluse läbivaatamise ning lennuettevõtja sertifikaadi käitamistingimustesse uue õhusõiduki tüübi sisseviimise eest tuleb tasuda riigilõivu.
+(2) Lennuettevõtja sertifikaadi taotluse läbivaatamise, käitamistingimuste muutmise taotluse, käitamistingimustesse uue õhusõiduki tüübi lisamise taotluse, eriloa ja maandumiseks sobimatu ala kohal kopteri ärilisel eesmärgil käitamise loa taotluse läbivaatamise ning sertifikaadi hoidmise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras. Käitamistingimustes õhusõiduki registreerimistunnuse ja lennuettevõtja kontaktandmete muutmise taotluse läbivaatamise eest riigilõivu ei võeta.

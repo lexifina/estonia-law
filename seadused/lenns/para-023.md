@@ -4,6 +4,6 @@
 
 (2) Lennundusspetsialiste eksamineerib, lennunduslube annab välja ja välisriigis väljaantud lennunduslube tunnustab ning nende kohta peab arvestust Lennuamet.
 
-(3) Lennundusloa taotluse läbivaatamise, lennundusloa uuendamise ja lennundusloa duplikaadi taotluse läbivaatamise eest, lennundusloa iga uue kande tegemise ja lennundusloa kannete kehtivusaja pikendamise eest, välisriigi lennundusloa tunnustamise kehtivustõendi taotluse läbivaatamise eest ning lennundusloa eksami sooritamise eest Lennuametis tuleb tasuda riigilõivu.
+(3) Lennundusloa taotluse läbivaatamise, lennundusloa uuendamise ja lennundusloa duplikaadi taotluse läbivaatamise eest, lennundusloa iga uue kande tegemise ja lennundusloa kannete kehtivusaja pikendamise eest, välisriigi lennundusloa tunnustamise kehtivustõendi taotluse läbivaatamise eest ning lennundusloa eksami sooritamise eest Lennuametis tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
 
-(4) Rahvusliku lennundusloa vahetamise eest Euroopa Ühinenud Lennuametite või Euroopa Lennuohutusadministratsiooni (European Aviation Safety Agency – EASA) Euroopa Ühenduste Komisjoni määrusega (EÜ) nr 2042/2003 kehtestatud vormi 26 nõuetele vastavaks lennundusloaks tuleb tasuda riigilõivu.
+(4) Rahvusliku lennundusloa vahetamise eest komisjoni määrusega (EL) nr 1321/2014 kehtestatud vormi 26 ja komisjoni määruse (EL) nr 1178/2011, millega kehtestatakse tsiviillennunduses kasutatavate õhusõidukite meeskonnaga seotud tehnilised nõuded ja haldusmenetlused vastavalt Euroopa Parlamendi ja nõukogu määrusele (EÜ) nr 216/2008 (ELT L 311, 25.11.2011, lk 1−193), nõuetele vastavaks lennundusloaks tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
