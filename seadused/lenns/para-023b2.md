@@ -14,4 +14,4 @@
 
 (3) Õhusõiduki meeskonnaliikme sertifikaadi väljaandmise korra ja sertifikaadi vormi kehtestab valdkonna eest vastutav minister.
 
-(4) Õhusõiduki meeskonnaliikme sertifikaadi taotluse läbivaatamise eest tuleb tasuda riigilõivu.
+(4) Õhusõiduki meeskonnaliikme sertifikaadi taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.

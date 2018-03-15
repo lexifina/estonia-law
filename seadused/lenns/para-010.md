@@ -26,4 +26,4 @@
 
 (4⁵) Lennuamet tunnistab lennukõlblikkussertifikaadi kehtetuks või peatab sertifikaadi kehtivuse, kui mitte-EASA õhusõiduk ja selle jätkuva lennukõlblikkuse kirjed ei vasta jätkuva lennukõlblikkuse nõuetele.
 
-(5) Lennuameti tehtud õhusõiduki lennukõlblikkuse kontrolli eest tuleb tasuda riigilõivu.
+(5) Lennuameti tehtud õhusõiduki lennukõlblikkuse kontrolli eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.

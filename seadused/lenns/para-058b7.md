@@ -16,4 +16,4 @@
 
 (8) Langevarjundustegevuse käsiraamatu vormi ning käsiraamatus kajastatavate teemade loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
-(9) Langevarjundustegevuse käsiraamatu läbivaatamise eest tuleb tasuda riigilõivu.
+(9) Langevarjundustegevuse käsiraamatu läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
