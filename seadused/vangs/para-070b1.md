@@ -1,6 +1,6 @@
-# § 70¹. Vangla erivahendid ja teenistusrelvad
+# § 70¹. Vanglateenistuse erivahendid ja teenistusrelvad
 
-(1) Vangla erivahendid on:
+(1) Vanglateenistuse erivahendid on:
 
 - 1) ohjeldusmeetmena kasutatavad käe- ja jalarauad, sidumisvahendid, rahustussärk, -tool ja -voodi;
 
@@ -18,7 +18,7 @@
 
 - 8) eriotstarbeline värvimis- ja märgistusvahend.
 
-(2) Vangla teenistusrelvad on:
+(2) Vanglateenistuse teenistusrelvad on:
 
 - 1) tulirelv;
 
@@ -29,3 +29,5 @@
 - 4) külmrelv;
 
 - 5) elektrišokirelv.
+
+(3) Vanglateenistuse teenistusrelvadele ja nende laskemoonale kohaldatakse relvaseaduse sätteid, arvestades käesolevas seaduses või selle alusel sätestatud erisusi.

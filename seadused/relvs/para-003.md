@@ -16,6 +16,8 @@
 
 (4) Teenistusrelvade liigid ning teenistusrelvade, nende laskemoona ja tulirelva osade käitlemise ja üleandmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
+(4¹) Vanglateenistuse teenistusrelvadele ja nende laskemoona ning osade käitlemisele ja üleandmisele kohaldatakse käesoleva seaduse § 3 lõike 4 alusel kehtestatud korda, kui vangistusseadus ei sätesta teisiti.
+
 (5) Teenistusrelvad kantakse teenistus- ja tsiviilrelvade riiklikusse registrisse, mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul avaliku teabe seadusega kehtestatud korras.
 
 (6) Sõjaväe-, teenistus- ja Kaitseliidu relva registrikanne näitab, millise korra alusel toimub selle relva käitlemine.

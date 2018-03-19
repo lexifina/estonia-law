@@ -1,4 +1,4 @@
-# § 71. Vangla erivahendite ja teenistusrelvade kasutamine
+# § 71. Vanglateenistuse erivahendite ja teenistusrelvade kasutamine ja käitlemine
 
 (1) Käesoleva seaduse § 70¹ lõike 1 punktides 3–8 nimetatud erivahendite ja teenistusrelvade kasutamine vanglateenistuse ametniku poolt on lubatud ainult äärmuslikel juhtudel, kui kõik ülejäänud meetmed kinnipeetava põgenemise takistamiseks, põgenenud kinnipeetava tabamiseks, relvastatud või mõne muu ohtliku esemega varustatud kinnipeetava kahjutuks tegemiseks, kallaletungi kõrvaldamiseks või kõrvaliste isikute vanglasse sissetungimise takistamiseks on ammendatud. Erivahendi ning teenistusrelva kasutamise korral tuleb hoiduda inimeste tervise kahjustamisest suuremal määral, kui see on antud juhul vältimatu.
 
@@ -36,4 +36,4 @@
 
 (7³) Valdkonna eest vastutav minister kehtestab määrusega ohjeldusmeetmete ja terviseseisundi kontrollimise täpsema korra, sealhulgas kontrollimise sageduse ohjeldusmeetme kestva kasutamise korral, ja protokollile esitatavad nõuded.
 
-(8) Erivahendite ja teenistusrelvade kasutamise ja käitlemise täpsema korra ning tulirelva kandmise õigust omavate vanglateenistuse ametnike loetelu kehtestab valdkonna eest vastutav minister.
+(8) Vanglateenistuse erivahendite, teenistusrelvade ja nende laskemoona ning osade kasutamise, käitlemise ja üleandmise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
