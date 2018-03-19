@@ -1,3 +1,3 @@
-# § 110.
+# § 110. Vanglateenistuse mõiste
 
 [Kehtetu]
