@@ -17,3 +17,5 @@
 (7) Käesolevat seadust ei kohaldata riigivara valitseja põhitegevust tutvustavate või informatiivse loomuga trükiste ja teavikute, samuti meenete võõrandamisele. Sellise vara võõrandamise korra kehtestab riigivara valitseja.
 
 (8) Käesolevat seadust ei kohaldata riigi osalemisele välislepingute alusel moodustatud finantsinstitutsioonides ja välisriigi eraõiguslikes juriidilistes isikutes, kui riigi osalemine tuleneb Euroopa Liidu õigusaktist või välislepingust.
+
+(9) Riigi osalusega äriühingu puhul, mille väärtpaberid on noteeritud reguleeritud väärtpaberiturul või mille väärtpaberite noteerimiseks on esitatud avaldus, ei kohaldata käesoleva seaduse sätteid, mis ei ole kooskõlas reguleeritud väärtpaberiturul kehtivate äriühingu juhtimise, teabe avalikustamise ja erikontrolli tegemise nõuetega.
