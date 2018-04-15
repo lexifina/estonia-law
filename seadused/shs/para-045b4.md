@@ -6,7 +6,7 @@
 
 - 2) olema lapsehoiuteenuse osutamiseks vajaliku füüsilise ja vaimse tervisega;
 
-- 3) vastama käesoleva seaduse § 129 lõike 1 punktides 2–6 sätestatud nõuetele.
+- 3) vastama käesoleva seaduse § 45¹³ lõike 1 punktides 3–7 sätestatud nõuetele.
 
 (2) Isik peab lapsehoidjana tegutsemiseks:
 

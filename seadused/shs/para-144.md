@@ -32,6 +32,8 @@
 
 - 15) kohaliku omavalitsuse üksuse poolt matuse korraldamise kulude katmiseks makstava toetuse andmed ja kohaliku omavalitsuse üksuse poolt matuse korraldamise andmed.
 
+(1¹) Käesoleva seaduse § 15¹ lõikes 2 sätestatud isiku abivajaduse ja sellele vastava abi väljaselgitamisel kannab kohaliku omavalitsuse üksus sotsiaalteenuste ja -toetuste andmeregistrisse abivajaduse, edasise juhtumiplaani ja menetlustoimingute andmed.
+
 (2) Nende kohaliku omavalitsuse üksuse makstavate sotsiaaltoetuste kandmine sotsiaalteenuste ja -toetuste andmeregistrisse, mida makstakse isikutele sõltumata nende individuaalsest abivajadusest, toimetulekuvõimest või majanduslikust olukorrast, on vabatahtlik.
 
 (3) Sotsiaalse rehabilitatsiooni, erihooldusteenuste ja abivahendite andmed kantakse sotsiaalteenuste ja -toetuste andmeregistrisse juhul, kui neid rahastatakse kohaliku omavalitsuse eelarvest.

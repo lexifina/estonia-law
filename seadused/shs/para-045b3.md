@@ -12,7 +12,7 @@
 
 (4) Kui lapsehoiuteenust osutatakse eluruumis, mis ei ole lapsehoiuteenust saava lapse eluruum, peab samas eluruumis elav isik:
 
-- 1) vastama käesoleva seaduse § 129 lõike 1 punktides 3–6 sätestatud tingimustele;
+- 1) vastama käesoleva seaduse § 45¹³ lõike 1 punktides 4–7 sätestatud nõuetele;
 
 - 2) läbima korrapärase tervisekontrolli nakkushaiguste suhtes, sealhulgas iga kahe aasta järel kopsude röntgenuuringu, ja tal peab olema nakkushaiguste tervisekontrolli läbimise kohta perearsti väljastatud tervisetõend.
 

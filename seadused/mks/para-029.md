@@ -30,7 +30,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 12) Sotsiaalkindlustusametile sotsiaalhoolekande seaduses, riikliku pensionikindlustuse seaduses, perehüvitiste seaduses ja ohvriabi seaduses sätestatud ülesannete täitmiseks, sealhulgas pensionide, toetuste, teenuste ja hüvitiste määramiseks ning järelevalve teostamiseks, samuti tervishoiuteenuste korraldamise seaduses sätestatud riigieelarve eraldise arvestamiseks ja Euroopa Liidu sotsiaalkindlustust koordineerivate õigusaktide rakendamiseks;
 
-- 13) valla- või linnavalitsusele ning sotsiaalteenuste ja -toetuste andmeregistri vastutava töötleja ülesannete täitmisel Sotsiaalministeeriumile seoses füüsilisele isikule toetuse määramise või muu materiaalse abi osutamisega;
+- 13) sotsiaalteenuste ja -toetuste andmeregistri vastutavale töötlejale ning valla- või linnavalitsusele sotsiaalhoolekande seaduse §-s 15¹ sätestatud ülesande täitmiseks ja isikule toetuse määramiseks või muu materiaalse abi osutamiseks;
 
 - 14) Haigekassale sotsiaalmaksu maksja, kindlustatud isiku ja kindlustuskaitset taotleva isiku kohta või kindlustuskaitse kehtivuse kontrollimiseks;
 
@@ -108,4 +108,6 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 49) Rahandusministeeriumile riigi osalusega äriühingu ja sihtasutuse juhatuse, nõukogu ning auditi komitee liikmete palgapoliitika analüüsimiseks;
 
-- 50) Maanteeametile teekasutustasu tasumisega seotud teabe väljastamiseks.
+- 50) Maanteeametile teekasutustasu tasumisega seotud teabe väljastamiseks;
+
+- 51) Majandus- ja Kommunikatsiooniministeeriumile, Keskkonnaministeeriumile ja Keskkonnaametile vedelkütuse seaduse §-s 2¹ sätestatud kohustuse täitmise hindamiseks.
