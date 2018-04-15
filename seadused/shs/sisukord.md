@@ -106,7 +106,7 @@
 
 9. peatükk Rakendussätted
 
-- 1. jagu Üleminekusätted
+- 1. jagu Üleminekusätted ja järelhindamine
 
 - 2. jagu Seaduste muutmine ja kehtetuks tunnistamine
 
