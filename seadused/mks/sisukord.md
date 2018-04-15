@@ -10,6 +10,8 @@
 
 - 3¹. jagu Töötamise register
 
+- 3². jagu Laoarvestuse ja -aruandluse andmekogu
+
 - 4. jagu Maksusaladus
 
 2. peatükk MAKSUNÕUDED JA -KOHUSTUSED
