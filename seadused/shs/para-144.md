@@ -4,7 +4,7 @@
 
 - 1) toimetulekutoetuse ja käesoleva seaduse §-s 135 sätestatud riigieelarvest makstava täiendava sotsiaaltoetuse taotlemiseks ja maksmiseks vajalikud andmed;
 
-- 2) vajaduspõhise peretoetuse taotlemiseks ja maksmiseks vajalikud andmed;
+- 2) [Kehtetu]
 
 - 3) käesoleva seaduse §-s 26 sätestatud täisealise isiku hoolduse seadmise ja hooldaja määramise andmed;
 
