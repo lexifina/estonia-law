@@ -18,7 +18,23 @@
 
 - 8) kütuselisand on aine või ainete segu, mille lisamine kütusele parendab selle omadusi või energiamuundamisseadme tööd;
 
-- 9) kütuse tarbimisse lubamine on aktsiisikauba tarbimisse lubamine alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses.
+- 9) kütuse tarbimisse lubamine on aktsiisikauba tarbimisse lubamine alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses;
+
+- 10) biokütus on biokütus atmosfääriõhu kaitse seaduse tähenduses;
+
+- 11) biomass on biomass atmosfääriõhu kaitse seaduse tähenduses;
+
+- 12) tarneahel on tegevuste kogum, mis hõlmab isikuid ja tegevusi alates biokütuse tootmiseks vajaliku tooraine kasvatamisest kuni biokütuse tarbijale kättesaadavaks tegemiseni;
+
+- 13) energiasisaldus on kütuse alumine kütteväärtus, mis on määratud 15 ºC juures ja väljendatud ühikutes megadžauli liitri kohta või megadžauli kilogrammi kohta;
+
+- 14) jäätmed on jäätmed jäätmeseaduse tähenduses, välja arvatud asjad, mida on tahtlikult muudetud või saastatud, et asi vastaks kõnealusele määratlusele;
+
+- 15) jääk on asi, mis ei ole tootmisprotsessi sihipärane lõpptoodang ja tootmise esmane eesmärk ning mille tootmiseks ei ole tootmisprotsesse teadlikult muudetud, ning asi, mis on põllumajanduse, vesiviljeluse, kalanduse või metsamajanduse tööstuse otsene kõrvaltoodang;
+
+- 16) esimese põlvkonna biokütus on biokütus, mida toodetakse teraviljast ja muust tärkliserikkast põllukultuurist, suhkru- ja õlikultuurist ning kultuurist, mida kasvatatakse põllumajandusmaal põhikultuurina peamiselt energia tootmiseks;
+
+- 17) teise põlvkonna biokütus on biokütus, mida toodetakse käesoleva seaduse § 2¹ lõike 4 alusel kehtestatud määruses loetletud jäätmetest ja jääkidest.
 
 (2) [Kehtetu]
 

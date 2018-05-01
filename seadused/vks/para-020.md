@@ -6,7 +6,9 @@
 
 - 2) Maksu- ja Tolliamet;
 
-- 3) Tarbijakaitseamet.
+- 3) Tarbijakaitseamet;
+
+- 4) Keskkonnainspektsioon.
 
 (2) Konkurentsiameti pädevusse kuulub:
 
@@ -24,7 +26,9 @@
 
 - 3) kütuse käitlemise aruannete töötlemine;
 
-- 4) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine.
+- 4) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine;
+
+- 5) bensiini käesoleva seaduse §-s 2¹ nimetatud nõudele vastavuse hindamine.
 
 (4) Tarbijakaitseameti pädevusse kütuse müügil kuulub:
 
@@ -33,3 +37,5 @@
 - 2) kütuse ja kütuse käitlemise nõuetele vastavuse kontrollimine;
 
 - 3) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine.
+
+(5) Keskkonnainspektsiooni pädevusse kuulub järelevalve käesoleva seaduse §-s 2⁴ nimetatud aruande esitamise kohustuse täitmise ja aruande käesolevas seaduses sätestatud nõuetele vastavuse üle.
