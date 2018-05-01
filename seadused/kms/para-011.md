@@ -8,7 +8,7 @@
 
 - 3) omatarbe puhul kauba võõrandamine või teenuse osutamine või ettevõtte kauba kasutuselevõtmine maksukohustuslase enda, tema töötaja, teenistuja või juhtimis- või kontrollorgani liikme poolt või muul ettevõtlusega mitteseotud eesmärgil.
 
-(2) Ühendusesisene käive on tekkinud või kaup on ühendusesiseselt soetatud kauba lähetamise või kättesaadavaks tegemise kuule järgneva kuu 15. kuupäeval või kauba eest arve väljastamise päeval, kui kauba arve väljastatakse enne kauba ostjale lähetamise või kättesaadavaks tegemise kuule järgneva kuu 15. kuupäeva, välja arvatud käesoleva seaduse § 7 lõikes 3 ja § 8 lõikes 4 sätestatud juhtudel.
+(2) Kauba ühendusesisene käive on tekkinud või kaup on ühendusesiseselt soetatud kauba lähetamise või kättesaadavaks tegemise kuule järgneva kuu 15. kuupäeval või kauba eest arve väljastamise päeval, kui kauba arve väljastatakse enne kauba ostjale lähetamise või kättesaadavaks tegemise kuule järgneva kuu 15. kuupäeva, välja arvatud käesoleva seaduse § 7 lõikes 3 ja § 8 lõikes 4 sätestatud juhtudel.
 
 (3) Kui käesoleva paragrahvi lõike 1 kohaselt on käibe tekkimise ajaks kauba või teenuse eest osalise või täieliku makse laekumine või maksmine, on käive tekkinud makstud osa ulatuses. Kauba või teenuse harilikust väärtusest madalama hinnaga võõrandamiseks sihtotstarbelise toetuse saamist ei käsitata selle kauba või teenuse eest makse laekumisena.
 
