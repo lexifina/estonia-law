@@ -20,7 +20,7 @@
 
 - 7) [Kehtetu]
 
-- 8) käesoleva seaduse alusel makstud vajaduspõhist peretoetust;
+- 8) [Kehtetu]
 
 - 9) töist sissetulekut, mille on saanud põhikoolis, gümnaasiumis või kutseõppe tasemeõppes õppiv keskhariduseta laps kuni 19-aastaseks saamiseni või pärast 19-aastaseks saamist kuni jooksva õppeaasta lõpuni või õpilase kooli nimekirjast väljaarvamiseni.
 
