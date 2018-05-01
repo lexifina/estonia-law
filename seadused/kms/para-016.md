@@ -10,7 +10,7 @@
 
 - 3) teenus, mida mittetulundusühing tasuta või liikmemaksu eest osutab oma liikmetele, ning spordirajatise või spordivahendite kasutamise teenus, mida mittetulundusühing või sihtasutus osutab füüsilisele isikule;
 
-- 4) sotsiaalhoolekande seaduse §-des 17, 20, 23, 26, 41, 45⁵, 45¹⁵, 56, 87, 91, 94, 97, 100 ja 130¹ nimetatud sotsiaalteenus ning §-s 45¹ nimetatud riigi- või kohaliku omavalitsuse üksuse eelarvest rahastatav sotsiaalteenus;
+- 4) sotsiaalhoolekande seaduse §-des 8, 17, 20, 23, 26, 27, 30, 33, 41, 44, 45⁵, 45¹⁵, 56, 87, 91, 94, 97, 100 ja 130¹ nimetatud sotsiaalteenus ning §-s 45¹ nimetatud riigi- või kohaliku omavalitsuse üksuse eelarvest rahastatav sotsiaalteenus;
 
 - 5) laste ja noorukite kaitsega seotud turvakoduteenus;
 
@@ -32,7 +32,7 @@
 
 - 5) [Kehtetu]
 
-- 6) väärtpaber, välja arvatud väärtpaber või osalus, mis annab selle omanikule käesoleva paragrahvi lõike 2 punkti 3 teises lauses nimetatud kinnisasja või selle osa omandiõiguse või selle omanikuna kasutamise ja käsutamise õiguse;
+- 6) väärtpaber, välja arvatud kasvuhoonegaaside heitkoguse ühik atmosfääriõhu kaitse seaduse § 137 lõike 1 tähenduses ja selline väärtpaber või osalus, mis annab selle omanikule käesoleva paragrahvi lõike 2 punkti 3 teises lauses nimetatud kinnisasja või selle osa omandiõiguse või selle omanikuna kasutamise ja käsutamise õiguse;
 
 - 7) loteriipilet ja hasartmängu korraldamine, välja arvatud kaubandusliku loterii korraldamine, ning sellise osavusmängu korraldamine, mille ainus võimalik võit on võimalus uuesti osaleda samas mängus;
 
@@ -54,9 +54,9 @@
 
 - 6) tagatis- ja garantiitehingud ning muud isikule tulevikus siduvaid kohustusi tekitavad tehingud;
 
-- 7) tehingud nii oma kui ka klientide arvel väärtpaberituru seaduse §-s 2 sätestatud kaubeldavate väärtpaberite ja välisvaluutaga ning muud rahaturutehingud, sealhulgas tehingud tšekkide, vekslite, hoiusesertifikaatide ja muude selletaoliste instrumentidega;
+- 7) tehingud nii oma kui ka klientide arvel väärtpaberituru seaduse § 2 lõike 1 punktides 1–7 sätestatud kaubeldavate väärtpaberite ja välisvaluutaga ning muud rahaturutehingud, sealhulgas tehingud tšekkide, vekslite, hoiusesertifikaatide ja muude selletaoliste instrumentidega;
 
-- 8) väärtpaberite emiteerimise, müügi ja ostmisega seotud tehingud ja toimingud;
+- 8) käesoleva lõike punktis 7 nimetatud väärtpaberite emiteerimise ja müügiga seotud tehingud ja toimingud;
 
 - 9) rahamaakleri tegevus;
 
