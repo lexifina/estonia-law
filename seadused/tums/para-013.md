@@ -68,7 +68,9 @@
 
 - 16) politsei ja piirivalve seaduse § 37¹ lõike 8¹ alusel makstavat politseiametniku vormiriietuse hüvitist.
 
-- 17) kaitseväeteenistuse seaduse alusel rahvusvahelises sõjalises operatsioonis osalenud tegevväelasele ja teenistusülesannete täitmise tõttu püsiva tervisekahjustuse saanud tegevväelasele makstavat täiendus- ja ümberõppekulu hüvitist.
+- 17) kaitseväeteenistuse seaduse alusel rahvusvahelises sõjalises operatsioonis osalenud tegevväelasele ja teenistusülesannete täitmise tõttu püsiva tervisekahjustuse saanud tegevväelasele makstavat täiendus- ja ümberõppekulu hüvitist;
+
+- 18) Kaitseliidu liikmele teenistuskohustuse täitmisel isikliku sõiduauto kasutamise eest Kaitseliidu seaduse § 67 lõike 2 alusel makstavat hüvitist.
 
 (4) Kui isik saab välisriigis töötamise eest lõigetes 1, 1¹ või 2 nimetatud tulu või erisoodustust (§ 48), ei maksustata seda Eestis tulumaksuga, kui on täidetud kõik alljärgnevad tingimused:
 
