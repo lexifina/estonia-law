@@ -24,7 +24,9 @@
 
 - 6) meremehe teenistusraamatu;
 
-- 7) meresõidutunnistuse.
+- 7) meresõidutunnistuse;
+
+- 8) Euroopa tagasisaatmise reisidokumendi.
 
 (5) Välisministeerium:
 

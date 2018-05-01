@@ -26,6 +26,8 @@
 
 - 9) tagasipöördumistunnistus;
 
-- 10) tagasipöördumise luba.
+- 10) tagasipöördumise luba;
+
+- 11) Euroopa tagasisaatmise reisidokument Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1953, mis käsitleb Euroopa reisidokumendi kehtestamist riigis ebaseaduslikult viibivate kolmandate riikide kodanike tagasisaatmiseks ja millega tunnistatakse kehtetuks nõukogu 30. novembri 1994. aasta soovitus (ELT L 311, 17.11.2016, lk 13−19), tähenduses.
 
 (3) Dokumendi väljaandmisel arvestatakse Euroopa Liidu ja rahvusvaheliste organisatsioonide poolt dokumendile, selle käideldavusele ja väljaandmise turvalisusele esitatavaid nõudeid.
