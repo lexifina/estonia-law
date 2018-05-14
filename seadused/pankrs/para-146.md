@@ -10,4 +10,6 @@
 
 - 4) pankrotimenetluse kulud.
 
+(1¹) Ajutise halduri tasu ja tema ülesannete täitmiseks vajalike kulutuste hüvitise väljamakse tehakse, arvestades käesoleva seaduse § 31 lõike 6 kolmandas lauses sätestatut.
+
 (2) Kui jaotamisele kuuluvast varast ei jätku kõigi samas järjekorras rahuldamisele kuuluvate nõuete rahuldamiseks, tehakse väljamaksed võrdeliselt vastavate nõuete suurusega.

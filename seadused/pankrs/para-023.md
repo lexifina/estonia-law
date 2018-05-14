@@ -8,8 +8,10 @@
 
 (4) Kui võlgniku avalduse alusel alustatud menetlus lõpetatakse raugemisega pankrotti välja kuulutamata ja võlgniku varast ei jätku vajalikeks väljamakseteks, mõistab kohus ajutise halduri tasu ja hüvitatavad kulutused välja võlgnikult, kuid võib määrata nende hüvitamise riigi vahenditest. Riigi vahenditest ei hüvitata ajutise halduri tasu ja kulutusi suuremas summas kui 397 eurot (sealhulgas seaduses ettenähtud maksud, välja arvatud käibemaks).
 
+(4¹) Kohus määrab ajutise halduri tasu ja kulutuste hüvitamise ka juhul, kui pankrotiavalduse esitanud isik võtab avalduse tagasi pärast ajutise halduri nimetamist, kuid enne kohtu poolt pankrotiavalduse läbivaatamist.
+
 (5) Kohus ei määra ajutise halduri tasu ja kulutuste hüvitamist riigi vahenditest, kui võlgnik, võlausaldaja või kolmas isik on maksnud deposiidina selleks ettenähtud kontole ajutise halduri tasu ja hüvitatavate kulutuste katteks kohtu poolt määratud summa.
 
 (6) Kohus võib ajutise halduri tasu ja hüvitatavate kulutuste tasumise määrata büroole, mille kaudu ajutine haldur tegutseb.
 
-(7) Ajutise halduri tasu ja kulutuste hüvitamise kohta tehtud kohtumääruse peale võivad võlgnik, pankrotiavalduse esitaja ja ajutine haldur esitada määruskaebuse.
+(7) Ajutise halduri tasu ja kulutuste hüvitamise kohta tehtud kohtumääruse peale võivad võlgnik, pankrotiavalduse esitaja, pankrotimenetluse raugemise vältimiseks deposiidi tasunud isik ja ajutine haldur esitada määruskaebuse.

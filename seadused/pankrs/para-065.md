@@ -1,6 +1,6 @@
 # § 65. Halduri tasu
 
-(1) Halduril on õigus saada tasu oma ülesannete täitmise eest. Pankrotihalduri tasu määrab kohus pankrotimenetluse lõpparuande kinnitamisel, olles ära kuulanud halduri, võlgniku ning pankrotitoimkonna arvamuse. Halduri taotlusel määrab kohus halduri tasu büroole, mille kaudu haldur tegutseb.
+(1) Halduril on õigus saada tasu oma ülesannete täitmise eest. Pankrotihalduri tasu määrab kohus pankrotimenetluse lõpparuande kinnitamisel, olles ära kuulanud halduri ning pankrotitoimkonna arvamuse. Halduri taotlusel määrab kohus halduri tasu büroole, mille kaudu haldur tegutseb.
 
 (1¹) Halduri tasu sisaldab seaduses ettenähtud makse, välja arvatud käibemaks. Kui haldur on kantud äriregistrisse füüsilisest isikust ettevõtjana ning ta on käibemaksukohustuslane käibemaksuseaduse tähenduses, lisatakse halduri tasule käibemaks. Halduri tasule lisatakse käibemaks ka juhul, kui see makstakse välja büroole ning büroo on käibemaksukohustuslane käibemaksuseaduse tähenduses.
 
@@ -31,3 +31,5 @@
 (10) Valdkonna eest vastutav minister võib määrusega kehtestada ajutise halduri ja halduri tasu ning hüvitamisele kuuluvate kulutuste arvestamise täpse korra.
 
 (11) Kui kohus on kuulutanud pankroti välja käesoleva seaduse § 171 lõike 1¹ alusel ja võlgnikul ei ole pankrotimenetluse kulude katmiseks piisavalt vara, määrab kohus halduri tasu käesoleva seaduse § 23 lõigete 1–3 alusel. Halduri tasu ja kulutuste hüvitamiseks võib kohus määrata menetlusabi andmise. Menetlusabi taotluse võib esitada haldur.
+
+(12) Kui halduri tasu arvestamise aluseks olev pankrotivara puudub, selle maht on hoolimata halduri tegevusest väike, haldurit ei kinnitata võlausaldajate esimesel üldkoosolekul või haldur vabastatakse, välja arvatud juhul, kui halduri vabastamise põhjuseks on tema ülesannete täitmata jätmine või mittenõuetekohane täitmine, määrab kohus pankrotihalduri taotlusel pankrotihalduri tasu käesoleva seaduse § 23 lõigete 1–3 alusel.

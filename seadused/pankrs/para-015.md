@@ -22,6 +22,8 @@
 
 (4) Kui on esitatud saneerimisavaldus, lükkab kohus ajutise halduri määramise otsustamise edasi kuni saneerimiskava kinnitamise otsustamiseni.
 
+(4¹) Kui töötaja on esitanud tööõigussuhtest tuleneva nõude alusel tööandja vastu pankrotiavalduse ning kohus on nõudnud töötajalt käesoleva seaduse §-s 11 nimetatud rahasumma tasumist ja ajutise halduri nimetamata jätmise aluseks on muu hulgas käesoleva paragrahvi lõike 3 punkt 5, teeb kohus, kui töötaja on pankrotiavaldust piisavalt põhistanud ja oma nõude olemasolu tõendanud, ajutise halduri nimetamata jätmise kohta määruse, milles hindab, kas töötaja on pankrotiavaldust piisavalt põhistanud ja oma nõude olemasolu tõendanud, ning toob välja asjaolud, millest nähtub, et pankrotivara ei jätku pankrotimenetluse kulude katteks.
+
 (5) Ajutise halduri nimetamata jätmise määruse peale võib pankrotiavalduse esitanud isik esitada määruskaebuse.
 
 (6) Kui kohus ei nimeta võlausaldaja pankrotiavalduse alusel ajutist haldurit, kannab avalduse läbivaatamisega seotud menetluskulud pankrotiavalduse esitaja.

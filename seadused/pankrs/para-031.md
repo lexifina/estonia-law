@@ -10,7 +10,7 @@
 
 (5) Pankroti kuulutab kohus välja määrusega (pankrotimäärus). Pankrotimääruses tuleb märkida pankroti väljakuulutamise kellaaeg. Pankroti väljakuulutamisega algab pankrotimenetlus.
 
-(6) Pankroti väljakuulutamisel otsustab kohus võlausaldajate esimese üldkoosoleku toimumise aja ja koha, pankrotihalduri (haldur) nimetamise ning hagi tagamise abinõude kohaldamise. Kui hagi tagamise abinõusid oli kohaldatud enne pankroti väljakuulutamist, jäävad need kehtima, kui kohus ei otsusta teisiti.
+(6) Pankroti väljakuulutamisel otsustab kohus võlausaldajate esimese üldkoosoleku toimumise aja ja koha, pankrotihalduri (haldur) nimetamise ning hagi tagamise abinõude kohaldamise. Kui hagi tagamise abinõusid oli kohaldatud enne pankroti väljakuulutamist, jäävad need kehtima, kui kohus ei otsusta teisiti. Kohus mõistab pankrotimäärusega välja ajutise halduri tasu ja kulutuste hüvitise ning ajutisele haldurile tehakse väljamakse.
 
 (7) Pankrotimäärus kuulub viivitamatule täitmisele. Pankrotimääruse täitmist ei saa peatada ega ajatada, samuti ei saa muuta pankrotimääruse seaduses sätestatud täitmise viisi ja korda.
 
