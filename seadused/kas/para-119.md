@@ -6,7 +6,7 @@
 
 (3) Finantsinspektsioonil on õigus sekkuda likvideerijate tegevusse ja nõuda kohtu kaudu uute likvideerijate määramist, kui on andmeid, et likvideerijate tegevus ei vasta seadusele või võlausaldajate nõudeid ei rahuldata objektiivselt.
 
-(4) Likvideerijad saavad likvideeritava krediidiasutuse arvel tasu, mis vastab nende ülesannetele, kuid mitte rohkem kui tegutseva krediidiasutuse juhatuse liikmed keskmiselt. Likvideerijate abilistele, sealhulgas ekspertidele ja audiitoritele ei või maksta tasu rohkem kui tegutseva krediidiasutuse poolt keskmiselt makstakse vastavatel ametikohtadel töötavatele või tegutsevatele isikutele.
+(4) Likvideerijate tasu määrab kohus Finantsinspektsiooni ettepanekut arvestades. Tasu suurus ei või aastatasuna ületada 1 protsenti sissenõutud võlgade, müüdud vara ja võlausaldajate rahuldatud nõuete kogusummast. Likvideerijate abilistele, sealhulgas ekspertidele ja audiitoritele, ei maksta tasu rohkem kui tegutseva krediidiasutuse poolt keskmiselt makstakse vastavatel ametikohtadel töötavatele või tegutsevatele isikutele.
 
 (5) Likvideerijate volitusi lepinguriigis tõendab nende valimise või määramise otsuse kinnitatud ärakiri koos otsuse tõlkega vastava lepinguriigi ametlikku keelde või ühte ametlikest keeltest.
 
