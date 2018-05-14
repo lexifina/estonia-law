@@ -12,7 +12,7 @@
 
 (6) Ajutine haldur ja pankrotihaldur on kohustatud seitsme päeva jooksul pärast määramist esitama käesoleva seaduse § 119 lõikes 2 nimetatud informatsiooni kohtule ja Finantsinspektsioonile.
 
-(7) Krediidiasutuse pankrotihalduri tasu määramisel ei kohaldata pankrotiseaduse § 65 lõike 5 teises lauses sätestatut. Pankrotihalduri abilistele, sealhulgas ekspertidele ja audiitoritele tasu maksmisel kohaldatakse käesoleva seaduse § 119 lõikes 4 sätestatut.
+(7) Krediidiasutuse pankrotihalduri tasu määrab kohus Finantsinspektsiooni ettepanekut arvestades. Tasu suurus ei või aastatasuna ületada 1 protsenti pankrotivara müügist ja tagasivõitmisest ning halduri muu tegevuse tulemusena pankrotivarasse laekunud ja pankrotivara hulka arvatud summast. Krediidiasutuse pankrotihalduri tasu määramisel ei kohaldata pankrotiseaduse § 65¹ lõiget 4.
 
 (8) Krediidiasutuse ajutise halduri ja pankrotihalduri volitusi lepinguriigis tõendab tema määramise kohta tehtud kohtu määruse või otsuse kinnitatud ärakiri koos nimetatud dokumendi tõlkega vastava lepinguriigi ametlikku keelde või ühte ametlikest keeltest.
 
