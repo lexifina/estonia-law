@@ -4,6 +4,8 @@
 
 (2) Kindlustusvõtja on lepingu alusel kohustatud tasuma kindlustusmakseid seaduses ja lepingus ettenähtud korras. Kindlustusvõtja eest võib kindlustusmakseid tasuda tema tööandja. Alates lepingus sätestatud tähtpäeva saabumisest tekib kindlustusandjal kohustus maksta kindlustuspensioni lepingus sätestatud korras.
 
+(2¹) Isiku taotlusel on tööandja, kes tasus tema eest kindlustusmakseid, kohustatud talle kirjalikku taasesitamist võimaldavas vormis selgitama, millised on võimalused kindlustusmaksete tasumise jätkamiseks pärast töölt lahkumist ja õigused seoses sõlmitud täiendava kogumispensioni kindlustuslepinguga, ning soovitama kaaluda lahendusi, mis võimaldavad kindlustussummat kasutada eelkõige pensionieas.
+
 (3) Kindlustuspensioni maksmist võib alustada kas lepingus sätestatud tähtajal (edaspidi käesolevas paragrahvis pensioniiga), kuid mitte varem kui kindlustusvõtja 55-aastaseks saamisel, või kindlustusvõtja puuduva töövõime korral alates puuduva töövõime tuvastamisest.
 
 (4) Kindlustuspensioni makstakse perioodiliselt, mitte harvem kui kord kolme kuu järel kuni kindlustusvõtja surmani, kui lepingus ei ole sätestatud teisiti.
