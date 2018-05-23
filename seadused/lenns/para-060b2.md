@@ -4,7 +4,7 @@
 
 (1¹) Kaitsepolitseiamet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 33, 34, 35, 35¹, 44, 45, 46, 47, 48, 49, 50, 51, 52 ja 53 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
-(1²) Riigi Infosüsteemi Amet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30–32 ning 49–53 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
+(1²) [Kehtetu]
 
 (1³) Lennuamet võib riikliku ja haldusjärelevalve käigus teha järelevalve erimeetmena Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 300/2008 II lisa kohaseid teste.
 

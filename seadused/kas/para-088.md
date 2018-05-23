@@ -28,6 +28,8 @@
 
 - 3) Politsei- ja Piirivalveametile isikut tõendavate dokumentide seaduse § 20⁸ lõikes 3 sätestatud juhtudel ja ulatuses.
 
+(4³) Krediidiasutusel on õigus avaldada pangasaladust Riigi Infosüsteemi Ametile küberturvalisuse seaduses sätestatud riikliku järelevalve tegemisel.
+
 (5) Kirjalikus või elektroonilises vormis või täitemenetluse seadustiku §-s 63¹ sätestatud elektroonilise arestimissüsteemi (edaspidi elektrooniline arestimissüsteem) kaudu esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladuse:
 
 - 1) kohtule kohtumenetlust reguleerivates seadustes ettenähtud juhtudel ja korras;

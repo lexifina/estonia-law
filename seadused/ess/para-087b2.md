@@ -14,4 +14,4 @@
 
 - 2) telliks pädeva sõltumatu asutuse või pädeva riigiasutuse läbi viidava turvaauditi ning teeks selle tulemused Riigi Infosüsteemi Ametile kättesaadavaks. Auditi läbiviimisega seotud kulud katab sideettevõtja.
 
-(6) Sideettevõtja, kes osutab kaabelleviteenust või ringhäälinguvõrgu teenust, peab teenuse elektroonilise turvalisuse tagamiseks täitma hädaolukorra seaduse § 41 lõigetes 1 ja 2 ning § 41 lõike 3 alusel kehtestatud nõudeid.
+(6) Sideettevõtjale, kes osutab elutähtsat teenust, kaabelleviteenust, mida tarbib vähemalt 10 000 lõppkasutajat, või ringhäälinguvõrgu teenust, kohaldatakse käesoleva paragrahvi lõigetes 1–5 sätestatud nõuete asemel küberturvalisuse seaduse §-dega 7 ja 8 ning nende alusel kehtestatud nõudeid.
