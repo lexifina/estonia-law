@@ -4,6 +4,6 @@
 
 (2) Nende asutuste ja isikute loetelu, kellele kriitilise tähtsusega sidet osutatakse, ning turvaklassi kinnitab Vabariigi Valitsus korraldusega.
 
-(3) Kriitilise tähtsusega side teenuse osutaja peab teenuse elektroonilise turvalisuse tagamiseks täitma hädaolukorra seaduse § 41 lõigetes 1 ja 2 ning § 41 lõike 3 alusel kehtestatud nõudeid.
+(3) Kriitilise tähtsusega sideteenuse osutaja peab teenuse osutamiseks kasutatava võrgu- ja infosüsteemi turvalisuse tagamiseks täitma küberturvalisuse seaduse §-dega 7 ja 8 ning nende alusel kehtestatud nõudeid.
 
 (4) Kriitilise tähtsusega side nõuded ja kriitilise tähtsusega side tagamise korra kehtestab valdkonna eest vastutav minister määrusega.

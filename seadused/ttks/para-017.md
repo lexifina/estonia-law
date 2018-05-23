@@ -4,6 +4,8 @@
 
 (1¹) Kiirabibrigaadi pidaja on hädaolukorra seaduse § 36 lõikes 2 nimetatud elutähtsa teenuse osutaja.
 
+(1²) Kiirabibrigaadi pidaja peab kiirabi osutamisel kasutatava võrgu- ja infosüsteemi turvalisuse tagamiseks täitma küberturvalisuse seaduse §-dega 7 ja 8 ning nende alusel kehtestatud nõudeid.
+
 (2) Vabariigi Valitsus kehtestab kiirabi, haiglate ning pääste- ja politseiasutuste kiirabialase koostöö korra.
 
 (3) Valdkonna eest vastutav minister kehtestab:

@@ -8,4 +8,4 @@
 
 (4) Riiklikku järelevalvet §-s 12¹ sätestatud nõuete täitmise üle teostab Tarbijakaitseamet.
 
-(5) Käesoleva seaduse § 13 lõikes 4 nimetatud sadama poolt hädaolukorra seaduse § 41 lõigetes 1 ja 2 ning § 41 lõike 3 alusel kehtestatud nõuete täitmise üle teostab järelevalvet Riigi Infosüsteemi Amet.
+(5) Riiklikku järelevalvet käesoleva seaduse § 13 lõike 4 nõuete täitmise üle teostab Riigi Infosüsteemi Amet küberturvalisuse seaduses sätestatud pädevuse piires.

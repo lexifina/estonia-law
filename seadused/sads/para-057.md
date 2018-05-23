@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse §-des 48 ja 51 sätestatud väärtegude kohtuväline menetleja on Veeteede Amet.
 
-(1¹) Käesoleva seaduse §-s 48¹ sätestatud väärteo kohtuväline menetleja on Riigi Infosüsteemi Amet.
+(1¹) [Kehtetu]
 
 (2) Käesoleva seaduse §-s 51 sätestatud väärteo kohtuväline menetleja on Keskkonnainspektsioon.
 

@@ -6,4 +6,4 @@
 
 (3) Turvanõuded sadamateenuse osutamisel tulenevad rahvusvahelisest konventsioonist inimelude ohutusest merel ning selle alusel kehtestatud rahvusvahelisest laevade ja sadamarajatiste turvalisuse koodeksist, samuti Euroopa Parlamendi ja nõukogu määrusest (EÜ) nr 725/2004 laevade ja sadamarajatiste turvalisuse tugevdamise kohta (ELT L 129, 29.04.2004, lk 6–91).
 
-(4) Sadam, mis teenindab käesoleva paragrahvi lõigetes 1 ja 2 nimetatud laevu, peab elektroonilise turvalisuse tagamiseks täitma hädaolukorra seaduse § 41 lõigetes 1 ja 2 ning § 41 lõike 3 alusel kehtestatud nõudeid.
+(4) Sadamateenuse osutaja, kes teenindab käesoleva paragrahvi lõigetes 1 ja 2 nimetatud laevu, peab teenuse osutamiseks kasutatava võrgu- ja infosüsteemi turvalisuse tagamiseks täitma küberturvalisuse seaduse §-dega 7 ja 8 ning nende alusel kehtestatud nõudeid.

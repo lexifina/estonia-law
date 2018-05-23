@@ -14,4 +14,4 @@
 
 (7) Käesoleva seaduse §-s 155¹ sätestatud väärteo kohtuväline menetleja on Terviseamet.
 
-(8) Käesoleva seaduse §-des 170¹ ja 170² sätestatud väärtegude kohtuväline menetleja on Riigi Infosüsteemi Amet.
+(8) Käesoleva seaduse §-s 170¹ sätestatud väärteo kohtuväline menetleja on Riigi Infosüsteemi Amet.
