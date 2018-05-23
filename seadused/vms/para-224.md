@@ -14,7 +14,9 @@
 
 - 6) tähtajalise elamisloa vormi;
 
-- 7) ettevõtluseks tähtajalise elamisloa taotlemisel esitatava äriplaani kirjelduse andmete loetelu.
+- 7) ettevõtluseks tähtajalise elamisloa taotlemisel esitatava äriplaani kirjelduse andmete loetelu;
+
+- 8) võõrustamislepingus sisalduvate andmete loetelu.
 
 (1¹) Valdkonna eest vastutav minister kehtestab määrusega käesoleva seaduse § 181 lõikes 7 ja § 192 lõikes 2¹ nimetatud erafondivalitsejale esitatavad nõuded või erafondivalitsejate loetelu.
 

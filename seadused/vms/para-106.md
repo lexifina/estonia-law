@@ -65,3 +65,13 @@
 - 2) välismaalane saabub Eestisse ettevõtjasisese üleviimise eesmärgil;
 
 - 3) ettevõtjasiseselt üleviidud töötajal on väljaspool Euroopa Liidu liikmesriiki paikneva äriühinguga tööleping, mille alusel vastuvõttev üksus kohustub isiku tööle võtma töölepingus kindlaks määratud tingimustel.
+
+(15) Lühiajalise töötamise praktika eesmärgil võib registreerida, kui:
+
+- 1) välismaalane omandab kõrgharidust või on omandanud kõrghariduse kahe aasta jooksul enne lühiajalise töötamise registreerimise taotluse esitamist;
+
+- 2) praktika võimaldaja ja praktikandi vahel on sõlmitud leping;
+
+- 3) praktika on seotud omandatud või omandatava haridusega.
+
+(16) Lühiajalise töötamise kutseõppe praktika eesmärgil võib registreerida välisriigis asuva õppeasutuse suunamisel, kui praktika on õppeprogrammi osa.

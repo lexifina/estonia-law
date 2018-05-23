@@ -10,4 +10,4 @@
 
 - 4) välismaalase ning teadus- ja arendusasutuse vahel on sõlmitud võõrustamisleping teadus- või uurimistöö tegemiseks.
 
-(2) Võõrustamislepingut ei pea sõlmima juhul, kui töölepingu sõlmimisel välismaalase ning teadus- ja arendusasutuse vahel on järgitud käesoleva seaduse § 183 lõikes 1 sätestatud tingimusi ning tööleping sisaldab käesoleva seaduse § 184 lõikes 1 sätestatud andmeid.
+(2) Võõrustamislepingut ei pea sõlmima juhul, kui töölepingu sõlmimisel välismaalase ning teadus- ja arendusasutuse vahel on järgitud käesoleva seaduse § 183 lõikes 1 sätestatud tingimusi ning tööleping sisaldab käesoleva seaduse § 224 lõike 1 punkti 8 alusel kehtestatud määruses ettenähtud andmeid.
