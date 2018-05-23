@@ -24,7 +24,9 @@
 
 - 11) välismaalane on omandanud Eestis neljanda või viienda taseme kutseõppes kutsehariduse või rakenduskõrgharidus- või bakalaureuseõppes, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevas õppes, magistriõppes või doktoriõppes kõrghariduse;
 
-- 12) töötamine iduettevõttes.
+- 12) töötamine iduettevõttes;
+
+- 13) töötamine lapsehoidja-koduabilisena.
 
 (2) Töötamiseks tähtajalise elamisloa võib anda ilma Eesti Töötukassa loa nõuet täitmata:
 

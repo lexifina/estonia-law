@@ -4,6 +4,6 @@ Tähtajalise elamisloa õppimiseks võib anda riigi poolt tunnustatud kutseõppe
 
 - 1) praktika on seotud omandatava haridusega;
 
-- 2) praktika ei ole tasustatud ja
+- 2) [Kehtetu]
 
 - 3) välismaalase ja praktikat läbiviiva asutuse vahel on sõlmitud praktikaleping.

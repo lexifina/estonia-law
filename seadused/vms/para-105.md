@@ -14,4 +14,8 @@
 
 - 3) kellel on Eestis viibimiseks seaduslik alus, kelle töötamine on ajutise iseloomuga ning kelle töötamise kestus ei ületa viit päeva 30-päevase perioodi jooksul;
 
-- 4) kellel on tähtajalise elamisloa kehtivusaja lõppemisest tulenev õigus Eestis viibida.
+- 4) kellel on tähtajalise elamisloa kehtivusaja lõppemisest tulenev õigus Eestis viibida;
+
+- 5) kellel on käesoleva seaduse § 43 lõike 1 punktis 10 nimetatud Euroopa Liidu liikmesriigi pädeva asutuse antud pikaajaline viisa või elamisluba õppimiseks, tingimusel et tema Eestis töötamine ei takista õppimist;
+
+- 6) kellel on Eestis viibimiseks käesoleva seaduse § 43 lõike 1 punktides 1–4 ja 6–8 nimetatud seaduslik alus ning kes on vastu võetud õppeasutuse neljanda või viienda taseme kutseõppesse, rakenduskõrgharidus- või bakalaureuseõppesse, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevasse õppesse või magistri- või doktoriõppesse, tingimusel et tema Eestis töötamine ei takista õppimist.

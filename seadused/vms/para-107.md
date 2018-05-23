@@ -14,7 +14,7 @@
 
 - 4) erialane tegevus sportlase, treeneri, spordikohtuniku või sporditöötajana vastava spordialaliidu kutsel;
 
-- 5) töötamine kutseõppe või kõrgharidustaseme õppe eesmärgil praktika korras välisriigis asuva õppeasutuse või üliõpilasorganisatsiooni vahendusel või välisriigis asuva õppeasutuse suunamisel, kui see on õppeprogrammi osa;
+- 5) töötamine praktika eesmärgil;
 
 - 6) töötamine noorteprojekti või -programmi raames, kui noorteprojekti või -programmi tunnustab Haridus- ja Teadusministeerium;
 
@@ -28,7 +28,9 @@
 
 - 11) töötamine hooajatöötajana;
 
-- 12) töötamine iduettevõttes.
+- 12) töötamine iduettevõttes;
+
+- 13) töötamine lapsehoidja-koduabilisena.
 
 (2) [Kehtetu]
 
