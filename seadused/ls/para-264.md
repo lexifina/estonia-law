@@ -75,3 +75,9 @@
 (21) Käesoleva seaduse tähenduses loetakse mopeediks ka selline kahe- või kolmerattaline mootorsõiduk, mis on valmistatud enne 2003. aasta 9. novembrit ja mille valmistajakiirus ei ületa 50 kilomeetrit tunnis ja mille sisepõlemismootori töömaht ei ületa 50 kuupsentimeetrit või mille elektrimootori suurim püsi-nimivõimsus ei ületa nelja kilovatti.
 
 (22) Teekasutustasu tasumise kohustust kohaldatakse alates 2018. aasta 1. jaanuarist.
+
+(23) Käesoleva seaduse § 84¹ lõikes 2 nimetatud alarmsõidukijuht, kellele on enne käesoleva seaduse jõustumist väljastatud alarmsõidukijuhi tähtajatu koolitustunnistus, peab täienduskoolituse läbima enne 2026. aasta 1. jaanuari.
+
+(24) Käesoleva seaduse § 84¹ lõikes 3 sätestatut rakendatakse alates 2020. aasta 1. märtsist.
+
+(25) Kuni 2018. aasta 1. juunini kehtinud autoveoseaduse alusel Majandus- ja Kommunikatsiooniministeeriumi tunnustatud alarmsõidukijuhi koolitaja teatamiskohustus loetakse käesoleva seaduse jõustumisel täidetuks.
