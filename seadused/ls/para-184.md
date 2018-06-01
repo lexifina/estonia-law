@@ -36,6 +36,6 @@
 
 (11) Käesoleva paragrahvi lõikes 10 nimetatud taotluse esitamise korral on avalikud ka käesoleva paragrahvi lõike 3 punktides 2–4 sätestatud liiklusregistri andmed.
 
-(12) Liiklusregistri andmeid väljastatakse käesoleva paragrahvi lõikes 10 nimetatud taotluse, muu ühekordse taotluse või Maanteeameti ja vastava isiku vahel sõlmitud lepingu alusel. Liiklusregistrist dokumendi või muu ühekordse taotluse alusel andmete väljastamise eest tuleb tasuda riigilõivu.
+(12) Liiklusregistri andmeid väljastatakse seaduses sätestatud ülesande täitmiseks või käesoleva paragrahvi lõikes 10 nimetatud taotluse, muu ühekordse taotluse või Maanteeameti ja asjaomase isiku vahel sõlmitud lepingu alusel. Liiklusregistrist dokumendi või muu ühekordse taotluse alusel andmete väljastamise eest tuleb tasuda riigilõivu.
 
 (13) Liiklusregistri elektroonsetele andmetele juurdepääsu korra kehtestab valdkonna eest vastutav minister määrusega.

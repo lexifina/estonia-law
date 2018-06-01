@@ -1,3 +1,3 @@
 # § 146¹. Ühenduse tegevusloa taotluse läbivaatamine
 
-Ühenduse tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu 195 eurot.
+Ühenduse tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu 210 eurot.

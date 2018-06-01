@@ -6,7 +6,7 @@
 
 - 2) esitama ühissõidukijuhi või muu kontrollimisõigusega isiku esimesel nõudmisel pileti ja sõidusoodustuse õigust tõendava dokumendi. Õpilase sõidusoodustuse olemasolu tõendavat dokumenti ei pea sõidusoodustuse saamiseks esitama ilmselgelt alla 14-aastane laps.
 
-(2) Liiniveol, välja arvatud eriotstarbelisel liiniveol, peab sõitja soovi korral saama ühissõidukist osta käesoleva paragrahvi lõigetes 3 ja 4 sätestatud nõuete kohase ja kehtestatud hinnale vastava paberpileti. Kui sõitjale seda ei võimaldata, on tal õigus sõita tasu maksmata.
+(2) Liiniveol, välja arvatud eriotstarbelisel liiniveol, peab ühissõidukijuht sõitjale väljastama käesoleva paragrahvi lõigetes 3 ja 4 sätestatud nõuete kohase ja kehtestatud hinnale vastava paberpileti. Kui sõitjale seda ei võimaldata, on tal õigus sõita tasu maksmata.
 
 (3) Linna- ja vallaliinidele väljastatud paberpiletile peab olema loetavalt märgitud pileti number, hind koos käibemaksuga, käibemaksu suurus ja pileti kehtivuspiirkond. Piletil ei tohi olla parandusi.
 

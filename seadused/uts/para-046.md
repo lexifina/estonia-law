@@ -10,7 +10,7 @@
 
 - 4) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artiklis 7 nimetatud finantssuutlikkust iseloomustavad dokumendid;
 
-- 5) veokorraldaja nimi ja isikukood või selle puudumise korral sünniaeg, kontaktandmed, sealhulgas telefoninumber ja elektronposti aadress, isiku nõusolek veokorraldajaks määramise kohta, veokorraldaja ametialast pädevust kinnitav dokument ning veokorraldaja määramist kinnitav dokument või kirjalik kinnitus veokorraldajaks oleku kohta, kui veokorraldaja on füüsilisest isikust ettevõtja ise või juriidilise isiku ainuesindusõigusega juhatuse liige.
+- 5) veokorraldusjuhi nimi ja isikukood või selle puudumise korral sünniaeg, kontaktandmed, sealhulgas telefoninumber ja elektronposti aadress, isiku nõusolek veokorraldusjuhiks määramise kohta, veokorraldusjuhi ametialast pädevust kinnitav dokument ning veokorraldusjuhi määramist kinnitav dokument või kirjalik kinnitus veokorraldusjuhiks oleku kohta, kui veokorraldusjuht on füüsilisest isikust ettevõtja ise või juriidilise isiku ainuesindusõigusega juhatuse liige.
 
 (2) Ühenduse tegevusloa tõestatud koopiat saab taotleda mootorsõidukile, mis on kantud liiklusregistrisse ja läbinud tehnonõuetele vastavuse kontrolli. Ühenduse tegevusloa tõestatud koopia taotleja esitab selle andjale lisaks käesoleva paragrahvi lõike 1 punktides 1 ja 4 nimetatud dokumentidele sõiduki kasutuslepingu, kui taotleja ei ole sõiduki omanik või kasutaja sõiduki registreerimistunnistuse alusel.
 
@@ -46,8 +46,8 @@
 
 (6) Taotlejalt ei või nõuda ning taotleja ei pea esitama andmeid, mis on kantud seaduse alusel asutatud andmekogusse, välja arvatud taotlejat tuvastada võimaldavad andmed ja taotleja kontaktandmed. Keeld kehtib ka andmete suhtes, mida on võimalik tasuta saada Euroopa Majanduspiirkonna lepinguriigi asjaomasest registrist või tasu eest, kui taotleja kinnitab, et kannab nimetatud andmete hankimise kulud.
 
-(7) Enne taotluse esitamist peab ühenduse tegevusloa ja ühenduse tegevusloa tõestatud koopia ning liiniloa või sõiduplaani kinnitamise taotleja tasuma riigilõivu, välja arvatud juhul, kui selle dokumendi andja või kinnitaja on mittetulundusühing või piirkondlik ühistranspordikeskus.
+(7) Enne taotluse esitamist peab ühenduse tegevusloa, ühenduse tegevusloa tõestatud koopia, juhuveo kontrolldokumendi ning liiniloa või sõiduplaani kinnitamise taotleja tasuma riigilõivu, välja arvatud juhul, kui selle dokumendi andja või kinnitaja on mittetulundusühing või piirkondlik ühistranspordikeskus.
 
-(8) Kui ühenduse tegevusluba ja ühenduse tegevusloa tõestatud koopiat või liiniluba on volitatud andma või sõiduplaani kinnitama mittetulundusühing või piirkondlik ühistranspordikeskus, on mittetulundusühingul või piirkondlikul ühistranspordikeskusel õigus võtta nimetatud dokumendi andmise või kinnitamise taotluse läbivaatamise eest tasu, mille suurus ei ületa riigilõivu määra, mis on nimetatud taotluse läbivaatamise eest ette nähtud.
+(8) Kui ühenduse tegevusluba, ühenduse tegevusloa tõestatud koopiat, juhuveo kontrolldokumenti või liiniluba on volitatud andma või sõiduplaani kinnitama mittetulundusühing või piirkondlik ühistranspordikeskus, on mittetulundusühingul või piirkondlikul ühistranspordikeskusel õigus võtta nimetatud dokumendi andmise või kinnitamise taotluse läbivaatamise eest tasu, mille suurus ilma käibemaksuta ei ületa riigilõivuseaduses sätestatud määra, mida riigiasutus võib nimetatud dokumendi taotluse läbivaatamise eest võtta.
 
 (9) Ühenduse tegevusluba ja ühenduse tegevusloa tõestatud koopiat või liiniloa andjale või sõiduplaani kinnitajale esitatud dokumente ei avaldata kolmandatele isikutele, kui seadusega ei ole sätestatud teisiti.

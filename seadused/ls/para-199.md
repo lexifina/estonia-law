@@ -30,4 +30,4 @@
 
 (7) Nõuded kiirusmõõturi ja kiirusmõõtesüsteemi mõõteprotseduurile ja mõõtetulemuste töötlemisele kehtestab Vabariigi Valitsus määrusega.
 
-(8) Nõuded sõiduki koormuse mõõtmise mõõteprotseduurile ja mõõtetulemuste töötlemisele Vabariigi Valitsus määrusega.
+(8) Nõuded sõiduki massi mõõtmise mõõteprotseduurile ja mõõtetulemuste töötlemisele Vabariigi Valitsus määrusega.

@@ -20,7 +20,7 @@
 
 - 8) sõidumeerikuga mootorsõiduki juht ei ole täitnud käesoleva seaduse §-s 130 sätestatud puhkeaja nõudeid;
 
-- 9) kõrge ohuastmega ohtliku veose veo nõuete rikkumiste korral.
+- 9) mootorsõiduki, autorongi või masinrongi massi mõõtmisel tuvastatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009, millega kehtestatakse ühiseeskirjad autoveo-ettevõtja tegevusalal tegutsemise tingimuste kohta ja tunnistatakse kehtetuks nõukogu direktiiv 96/26/EÜ (ELT L 300, 14.11.2009, lk 51–71), IV lisa punktis 7 nimetatud rikkumine.
 
 (2¹) Juhi võib juhtimiselt kõrvaldada, kui veoauto või selle haagise eest ei ole teekasutustasu tasutud.
 

@@ -2,4 +2,4 @@
 
 Teise isiku juhikaardi kasutamise eest –
 
-karistatakse rahatrahviga kuni 300 trahviühikut.
+karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.

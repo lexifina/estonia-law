@@ -8,4 +8,4 @@ Liiklusjärelevalve infosüsteemi kantakse:
 
 - 3) välislepingu alusel välisriigist Majandus- ja Kommunikatsiooniministeeriumile saadetud andmed Eesti vedaja kontrollimisel avastatud autoveo- või liiklusalase õigusrikkumise ja selle osas kohaldatud karistuste kohta, kaasa arvatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 1 punktis b nimetatud raskete rikkumiste andmed;
 
-- 4) autoveoseaduse §-s 19² toodud alustel hea maine nõuetele mittevastavaks tunnistatud veokorraldaja andmed.
+- 4) autoveoseaduse § 48 lõikes 2 nimetatud andmed hea maine nõudele mittevastavaks tunnistatud veokorraldusjuhi kohta.

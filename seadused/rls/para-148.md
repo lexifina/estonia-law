@@ -1,3 +1,3 @@
-# § 148. Sõidukikaardi väljastamine
+# § 148. Ühenduse tegevusloa kinnitatud ärakirja taotluse läbivaatamine
 
-Ühenduse tegevusloa kinnitatud ärakirja väljastamise eest tasutakse riigilõivu 18 eurot.
+Ühenduse tegevusloa kinnitatud ärakirja taotluse läbivaatamise eest tasutakse riigilõivu 18 eurot.

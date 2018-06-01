@@ -27,3 +27,5 @@
 - 3) 17-aastane – C1-alamkategooria mootorsõidukiga;
 
 - 4) 17,5-aastane – T-kategooria mootorsõidukiga, mille täismass üksi või koos haagisega ületab 18 000 kilogrammi.
+
+(3) Käesoleva seaduse § 104 lõikes 3 nimetatud juhul võib isik juhtimisõiguse saamisega seotud õppesõitu teha, kui ta on vähemalt 17 aastat ja kuus kuud vana.

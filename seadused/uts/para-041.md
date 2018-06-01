@@ -10,6 +10,6 @@
 
 (3) Liinivedu ja tasu eest korraldatav sõitjatevedu, mis oma laadilt on võrreldav liiniveoga, on käesoleva seaduse §-s 40 nimetatud dokumendita keelatud.
 
-(4) Ühenduse tegevusloa tõestatud koopia, liiniloa ja kinnitatud sõiduplaani võib üle anda ainult vedaja juures töölepingu või muul lepingulisel alusel töötavale isikule.
+(4) Ühenduse tegevusloa tõestatud koopia, juhuveo kontrolldokumendi, liiniloa ja kinnitatud sõiduplaani võib üle anda ainult vedaja juures töölepingu või muul lepingulisel alusel töötavale isikule.
 
 (5) Kui välislepinguga ei ole sätestatud teisiti, peab rahvusvahelise juhuveo, millele ei kohaldata Euroopa Parlamendi ja nõukogu määrust (EÜ) nr 1073/2009, korraldamisel olema vedajal sõidu siht- ja transiidiriigi veoluba, kui selles riigis on veoluba nõutav.

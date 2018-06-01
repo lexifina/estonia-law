@@ -6,7 +6,17 @@
 
 (3) [Kehtetu]
 
-(4) Maanteeamet teostab järelevalvet maakonna- ja kaugliiniloa ning rahvusvahelise liiniloa nõuete täitmise üle, tema sõlmitud avaliku teenindamise lepingu ja halduslepingu täitmise üle ning maakonna-, kaug-, valla- ja linnaliiniveol sõlmitud avaliku teenindamise lepingu nõuete täitmise üle, kui avaliku teenindamise kohustuse eest makstakse sihtotstarbelist toetust riigieelarvest. Maanteeamet teostab järelevalvet ka sõitja sõiduõiguse olemasolu üle bussi-, laeva-, lennu- ja raudteeliikluses ning vajalike dokumentide olemasolu üle sõitjate juhuveol ja eriotstarbelisel liiniveol.
+(4) Maanteeamet teostab järelevalvet:
+
+- 1) kaugliiniloa ja maakonnaliiniloa nõuete täitmise üle;
+
+- 2) Majandus- ja Kommunikatsiooniministeeriumi antud rahvusvahelise liiniloa nõuete täitmise üle;
+
+- 3) bussiliikluses kaug- ja maakonnaliiniveol sõlmitud avaliku teenindamise lepingu nõuete täitmise üle;
+
+- 4) valla- ja linnaliiniveol sõlmitud avaliku teenindamise lepingu nõuete täitmise üle, kui avaliku teenindamise kohustuse eest makstakse sihtotstarbelist toetust riigieelarvest;
+
+- 5) eriotstarbelise liiniveo ja juhuveo teostamise nõuete üle.
 
 (5) Majandus- ja Kommunikatsiooniministeerium teostab järelevalvet rahvusvahelise liiniloa nõuete täitmise üle, samuti tema sõlmitud avaliku teenindamise lepingute ja halduslepingute nõuete täitmise üle.
 
