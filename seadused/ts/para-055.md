@@ -8,9 +8,9 @@
 
 - 3) rahvusvahelisel veol kasutatavate sõidukite registreerimisnumbrid, nende sõidukite omanike nimed, ja kui sõiduki omanik ei ole TIR-märkmike kasutamise loa taotleja, ka sõiduki vastutava kasutaja nimi;
 
-- 4) autoveoseaduse §-s 7 nimetatud nõuetele vastavate veokorraldajate nimed, isikukoodid ja ametipädevust tõendavate dokumentide koopiad;
+- 4) autoveoseaduse §-s 8 sätestatud nõuetele vastavate veokorraldusjuhtide nimed, isikukoodid ja ametipädevust tõendavate dokumentide koopiad;
 
-- 5) autoveoseaduse § 27 lõike 1 punktis 1 nimetatud tingimustele vastavate veoautojuhtide nimed, isikukoodid, kutsetunnistuste koopiad või ametikoolituse läbimist tõendava märkega autojuhilubade koopiad;
+- 5) autoveoseaduse § 36 lõike 2 punktis 1 nimetatud tingimustele vastavate veoautojuhtide nimed, isikukoodid ja autojuhi ameti- või täienduskoolituse läbimist tõendavate dokumentide koopiad;
 
 - 6) TIR-konventsiooni nõuete täitmise kinnitus vastavalt TIR-konventsiooni 9. lisa II osa punkti 1 alapunktile e.
 

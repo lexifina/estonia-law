@@ -1,8 +1,14 @@
-# § 42. Ühenduse tegevusloa, ühenduse tegevusloa tõestatud koopia ja liiniloa andmine ning sõiduplaani kinnitamine
+# § 42. Ühenduse tegevusloa, ühenduse tegevusloa tõestatud koopia, juhuveo kontrolldokumendi ja liiniloa andmine, sõiduplaani kinnitamine ning haldusülesande täitmiseks volitamine
 
-(1) Ühenduse tegevusloa ja ühenduse tegevusloa tõestatud koopia annab Majandus- ja Kommunikatsiooniministeerium või tema volitusel Maanteeamet.
+(1) Ühenduse tegevusloa, ühenduse tegevusloa tõestatud koopia ja juhuveo kontrolldokumendi annab Majandus- ja Kommunikatsiooniministeeriumi volitusel Maanteeamet.
 
-(2) Ühenduse tegevusloa ja ühenduse tegevusloa tõestatud koopia andmise võib Vabariigi Valitsuse korralduse alusel volitada mittetulundusühingule. Sellekohase halduslepingu sõlmib valdkonna eest vastutav minister. Mittetulundusühingul on õigus võtta ühenduse tegevusloa ja ühenduse tegevusloa tõestatud koopia taotluse läbivaatamise eest tasu, mille suurus ei ületa riigilõivu määra, mis on nimetatud taotluse läbivaatamise eest ette nähtud.
+(2) Ühenduse tegevusloa, ühenduse tegevusloa tõestatud koopia ja juhuveo kontrolldokumendi andmise, nende kehtivuse peatamise ning kehtetuks tunnistamise või veokorraldaja (edaspidi veokorraldusjuht) hea maine nõudele mittevastavaks tunnistamise ja vedaja tegevusalal tegutsemise nõuetele vastavuse kontrolli teostamise võib Majandus- ja Kommunikatsiooniministeerium volitada halduslepinguga mittetulundusühingule.
+
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud halduslepingu täitmise üle teostab haldusjärelevalvet Majandus- ja Kommunikatsiooniministeerium.
+
+(2²) Kui käesoleva paragrahvi lõikes 2 nimetatud haldusleping lõpetatakse, siis võtab halduslepingu täitmise üle Majandus- ja Kommunikatsiooniministeerium või tema volitusel Maanteeamet.
+
+(2³) Kui ühenduse tegevusluba, ühenduse tegevusloa tõestatud koopiat või juhuveo kontrolldokumenti on volitatud andma mittetulundusühing, on mittetulundusühingul õigus võtta nimetatud dokumendi taotluse läbivaatamise eest tasu, mille suurus ilma käibemaksuta ei ületa riigilõivuseaduses sätestatud määra, mida riigiasutus võib nimetatud dokumendi taotluse läbivaatamise eest võtta.
 
 (3) Liiniloa annab ja sõiduplaani, sealhulgas eriotstarbelise kommertsliini sõiduplaani kinnitab:
 

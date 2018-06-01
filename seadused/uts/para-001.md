@@ -12,7 +12,7 @@
 
 (6) Käesolevas seaduses ei käsitleta raudtee-, vee- ja lennuliikluses sõitjate veoks vajalike tegevuslubade ning kõigis veoliikides kiirabi- ja meditsiinitranspordi tegevuslubade andmise, pikendamise, peatamise ning kehtetuks tunnistamise korda ja tingimusi, mida reguleeritakse teiste seadustega.
 
-(7) Teeliikluses oma kulul sõitjateveo korraldamist reguleeritakse autoveoseadusega.
+(7) Teeliikluses oma kulul sõitjateveo korraldamisel ning siht- ja transiidiriigi veoloa puhul kohaldatakse autoveoseadust.
 
 (8) Motoriseerimata transpordivahendi, mootoriga jalgratta ja muu käesoleva seaduse reguleerimisalast väljajääva sõiduki kasutamist tasuliseks sõitjateveoks teeliikluses reguleeritakse kohaliku omavalitsuse üksuse (edaspidi omavalitsusüksus) õigusaktidega.
 

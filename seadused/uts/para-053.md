@@ -2,7 +2,7 @@
 
 (1) Ühenduse tegevusloa ja ühenduse tegevusloa tõestatud koopia andja võib selle omajale teha puuduste kõrvaldamiseks ettekirjutuse või ühenduse tegevusloa ja ühenduse tegevusloa tõestatud koopia kehtivuse kindlaksmääratud ajaks peatada või selle kehtetuks tunnistada, kui:
 
-- 1) loa omaja või veokorraldaja ei vasta talle kehtestatud nõuetele;
+- 1) loa omaja või veokorraldusjuht ei vasta talle kehtestatud nõuetele;
 
 - 2) loa omaja andmed ei vasta loal märgitule;
 

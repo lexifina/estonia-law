@@ -10,7 +10,7 @@
 
 (5) Kaitseväe ja Kaitseliidu sõitjate ja veose veo korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Veos peab olema paigutatud, kinnitatud ja kaetud nii, et see ei ohustaks inimesi, ei rikuks keskkonda, ei põhjustaks varalist kahju ega takistaks liiklust. Veosevedu peab toimuma autoveoseaduse alusel kehtestatud korras.
+(6) Veos peab vastavalt oma eripärale ja pakendamisele olema paigutatud, kinnitatud ja kaetud nii, et see ei ohusta inimest ega keskkonda, ei põhjusta varalist kahju ega takista liiklust.
 
 (7) Sõites estakaadi, viadukti, elektri- või sideliini või muu sellise alt läbi, peab juht alati veenduma, et see on ohutu.
 
@@ -26,6 +26,12 @@
 
 (13) Kui veosega või veoseta sõiduki, autorongi või masinrongi tegelik mass või teljekoormus ületab käesoleva seaduse § 80 lõike 3 alusel kehtestatud nõudeid, võib sõidukit, autorongi või masinrongi kasutada käesoleva seaduse §-s 34¹ sätestatud korras.
 
-(14) Ohtliku veose vedu toimub autoveoseaduse alusel kehtestatud korras. Ohtlikku veost vedaval sõidukil peab olema ettenähtud kohtades asjakohane ohumärgis ja ohtliku veose tunnusmärk.
+(13¹) Veose paigutamisel arvestatakse, et selle mass on sõidukil jaotatud võimalikult ühtlaselt ja veos moodustab ühtse terviku, raskuskese on võimalikult madalal, välditud on nihkumine ning teravad otsad on suunatud tahapoole.
+
+(13²) Veose kinnitamiseks kasutatavad kinnitusvahendid peavad vastama kinnitusvahenditele esitatud nõuetele, olema kasutusotstarbele vastavad, terved, töökorras ning piisavalt tugevad, et hoida veost paigal ja koos.
+
+(14) Ohtliku veose vedu toimub autoveoseaduse alusel kehtestatud korras.
 
 (15) Pukseeritava seadme vedu toimub käesoleva seaduse § 63 alusel kehtestatud korras.
+
+(16) Veose paigutamise, kinnitamise ja katmise täpsemad tingimused ja korra ning liiklusjärelevalve teostaja poolt kasutatavad kontrollimise meetodid kehtestab valdkonna eest vastutav minister määrusega.

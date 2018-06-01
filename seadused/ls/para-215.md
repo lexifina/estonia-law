@@ -2,4 +2,4 @@
 
 Sõidumeeriku tööd häirida võimaldava seadmega varustatud mootorsõiduki juhtimise eest –
 
-karistatakse rahatrahviga kuni 300 trahviühikut.
+karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.

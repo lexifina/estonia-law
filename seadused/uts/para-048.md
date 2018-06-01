@@ -6,7 +6,7 @@
 
 - 2) taotleja eelmise ühenduse tegevusloa kehtetuks tunnistamise põhjus on õigusaktidega kehtestatud nõuete rikkumine, millest ei ole möödunud kahte aastat;
 
-- 3) taotleja või ühenduse tegevusloa taotlemise korral ei vasta veokorraldaja talle kehtestatud nõuetele;
+- 3) taotleja või ühenduse tegevusloa taotlemise korral ei vasta veokorraldusjuht talle kehtestatud nõuetele;
 
 - 4) taotleja juures töötavat ühissõidukijuhti on ametialase tegevuse tõttu karistatud karistusseadustiku §-des 422–424 sätestatud kuriteo eest või liiklusseaduse § 221 lõikes 2, § 222 lõikes 2, §-des 223–226, § 227 lõigetes 2–4, § 230 lõikes 2, §-s 234, §-des 236 ja 237, § 242 lõikes 2 või käesoleva seaduse §-s 88, § 89 lõikes 1 või §-s 90 sätestatud väärteo eest ja nimetatud karistuste karistusandmed ei ole karistusregistri seaduse kohaselt sellest registrist kustutatud. Ühenduse tegevusloa taotlemise puhul võetakse arvesse ka välisriikidest saadud veondus- ja liiklusalaste rikkumiste karistusandmeid, kui välisriigis toimepandud õigusrikkumise kohta tehtud otsuse täitmisest ei ole möödunud karistusregistri seaduse §-s 24 sätestatud karistusandmete kustutamise tähtaeg;
 
