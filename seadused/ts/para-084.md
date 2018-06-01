@@ -1,3 +1,3 @@
-# § 84. Alkoholiseaduse muutmine
+# § 84.
 
-Alkoholiseaduses tehakse järgmised muudatused:
+–
