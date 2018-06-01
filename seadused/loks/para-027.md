@@ -4,7 +4,9 @@
 
 (2) Tehistingimustes kasvatatud kalu ja loomadega kaupleva isiku loomi võib avalikult näidata ärilisel eesmärgil, kui on tagatud loomade heaolu ja on täidetud nende pidamise nõuded. Eelnimetatud tingimustel võib akvaariumikalu demonstreerida ka ruumide sisekujunduses.
 
-(3) Loomanäitusel, -võistlusel, -laadal, -oksjonil või loomade kokkutoomisega seotud muul avalikul üritusel on lubatud kasutada ainult tehistingimustes sündinud loomi.
+(3) Loomanäitusel, -võistlusel, -laadal, -oksjonil või loomade kokkutoomisega seotud muul avalikul üritusel on lubatud kasutada üksnes sellist tehistingimustes sündinud looma, kelle liigiomased käitumisharjumused või eluviis seda võimaldavad ilma looma tervist kahjustamata.
+
+(3¹) Nende loomaliikide ja alamliikide loetelu, kuhu kuuluvaid loomi on lubatud loomanäitusel, -võistlusel, -laadal, -oksjonil või loomade kokkutoomisega seotud muul avalikul üritusel kasutada, kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Looma on keelatud kasutada loomanäitusel, -võistlusel, -laadal, -oksjonil või loomade kokkutoomisega seotud muul avalikul üritusel, kui sellega võib kaasneda talle valu, kannatuste või vigastuste põhjustamine, samuti on keelatud looma treenida viisil, mis põhjustab talle valu, kannatusi või vigastusi.
 
