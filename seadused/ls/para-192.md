@@ -16,9 +16,9 @@
 
 - 7) äriühingul on käesoleva seaduse § 74 alusel kehtestatud nõuetele vastavad töötajad;
 
-- 8) äriühingul on käesoleva paragrahvi lõike 4 alusel kehtestatud nõuetele vastavad tehnonõuetele vastavuse kontrolli kvaliteedi tagamise võimalused;
+- 8) äriühingul on käesoleva paragrahvi lõike 4 alusel kehtestatud nõuetele vastavad tehnonõuetele vastavuse kontrolli kvaliteedi tagamise võimalused.
 
-- 9) äriühing peab olema pädev mõõtja mõõteseaduse tähenduses ja omama asjakohast erialase pädevuse tunnistust.
+- 9) [Kehtetu]
 
 (1¹) Käesoleva seaduse § 191 lõikes 1 nimetatud äriühing peab tagama tehnonõuetele vastavuse kontrolli objektiivsuse, ohutuse, keskkonnasäästlikkuse ja kõrge kvaliteedi.
 
