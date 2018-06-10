@@ -14,7 +14,7 @@
 
 - 4) valib kolmeks aastaks viis ringkonnakohtunikku ja viis esimese astme kohtunikku, kes osalevad distsiplinaarasjade lahendamisel Riigikohtu juures asuvas distsiplinaarkolleegiumis;
 
-- 5) valib kohtunikueksamikomisjoni kohtunikest liikmed;
+- 5) valib kohtunikueksamikomisjoni esimese ja teise astme kohtu kohtunikest liikmed;
 
 - 6) valib kohtunikuabi konkursi komisjoni (edaspidi konkursikomisjon) kohtunikest liikmed ja asendusliikmed;
 

@@ -1,6 +1,6 @@
 # § 5. Ametialased kitsendused
 
-(1) Kohtutäitur ei või kohtutäituri ameti kõrval pidada teisi tasustatavaid ameteid ega olla muul tasustataval tööl, välja arvatud õppe-, teadus- ja loometöö ning tegutsemine pankrotihaldurina.
+(1) Kohtutäitur ei või kohtutäituri ameti kõrval pidada teisi tasustatavaid ameteid ega olla muul tasustataval tööl, välja arvatud õppe-, teadus- ja loometöö ning tegutsemine pankrotihalduri või likvideerijana.
 
 (2) Kohtutäitur ei või tegelda ettevõtlusega ega:
 

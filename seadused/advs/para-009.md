@@ -2,9 +2,9 @@
 
 Üldkogu:
 
-- 1) määrab juhatuse ning revisjonikomisjoni liikmete ja asendusliikmete arvu ning aukohtu advokaatidest asendusliikmete arvu;
+- 1) määrab juhatuse, revisjonikomisjoni ning aukohtu liikmete ja asendusliikmete arvu;
 
-- 2) valib esimehe, juhatuse ning revisjonikomisjoni liikmed ja asendusliikmed ning aukohtu advokaatidest liikmed ja asendusliikmed;
+- 2) valib esimehe, juhatuse, revisjonikomisjoni ning aukohtu vandeadvokaatidest liikmed ja asendusliikmed;
 
 - 3) kinnitab advokatuuri eelmise majandusaasta eelarve täitmise aruande ja uue majandusaasta eelarve;
 

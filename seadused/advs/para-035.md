@@ -10,7 +10,9 @@
 
 - 3) on valitud Riigikogu või Euroopa Parlamendi liikmeks või Vabariigi Presidendiks;
 
-- 4) on nimetatud Vabariigi Valitsuse või Euroopa Komisjoni liikmeks.
+- 4) on nimetatud Vabariigi Valitsuse või Euroopa Komisjoni liikmeks;
+
+- 5) on esitanud sooviavalduse liikmesuse peatamiseks kuni üheks aastaks.
 
 (1¹) Advokatuuri liikmesuse peatamise tähtaja otsustab juhatus. Liikmesust ei saa korraga peatada kauemaks kui viieks aastaks. Liikmesuse peatamist võib pikendada samal alusel ühe korra, kuid mitte pikemaks perioodiks kui täiendavaks viieks aastaks.
 

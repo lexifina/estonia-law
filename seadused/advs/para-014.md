@@ -10,4 +10,4 @@
 
 (5) Audiitorkontrolli akti esitab revisjonikomisjon üldkogule.
 
-(6) Valdkonna eest vastutaval ministril või valdkonna eest vastutava ministri määratud isikul on õigus kontrollida riigi õigusabi osutamise korraldamist ja riigieelarvest eraldatud vahendite kasutamist, sealhulgas tutvuda sellega seotud dokumentatsiooniga ning saada selle kohta teavet. Valdkonna eest vastutaval ministril on õigus kooskõlastatult advokatuuri juhatusega määrata riigi kulul audiitor advokatuuri muu majandustegevuse kontrollimiseks.
+(6) Justiitsministeeriumil on õigus kontrollida riigi õigusabi osutamise korraldamist ja riigieelarvest eraldatud vahendite kasutamist, sealhulgas tutvuda sellega seotud dokumentatsiooniga ning saada selle kohta teavet. Justiitsministeeriumil on õigus kooskõlastatult advokatuuri juhatusega määrata riigi kulul audiitor advokatuuri muu majandustegevuse kontrollimiseks.

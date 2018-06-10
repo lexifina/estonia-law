@@ -18,6 +18,8 @@
 
 - 1) kui notari suhtes on jõustunud süüdimõistev kohtuotsus tahtlikult toimepandud kuriteo eest, samuti notari suhtes tehtud muu süüdimõistva kohtuotsuse jõustumisel, millega mõistetud kriminaalkaristus teeb võimatuks notarina tegutsemise;
 
+- 1¹) kui notari suhtes on välja kuulutatud pankrot või kui pankrotimenetlus on lõpetatud raugemise tõttu;
+
 - 2) raske ametialase üleastumise korral;
 
 - 3) [Kehtetu]
