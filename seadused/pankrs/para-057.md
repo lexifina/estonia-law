@@ -18,7 +18,7 @@
 
 (4) Väljaõpet ei pea läbima halduri eksami sooritanud isik, kes on töötanud vähemalt kolm aastat õigusalast, majandusalast või finantsjuhtimisalast kõrgharidust nõudval tööl.
 
-(5) Halduri eksami sooritanud ja seaduses ettenähtud juhul väljaõppe läbinud isik esitab koja haldurite kutsekogu juhatusele (edaspidi kutsekogu juhatus) kirjaliku taotluse haldurina tegutsemise õiguse saamiseks. Taotlus esitatakse hiljemalt ühe aasta möödumisel halduri eksami sooritamisest. Kutsekogu juhatus otsustab taotluse rahuldamise ühe kuu jooksul taotluse esitamisest, tehes selle kohta kirjaliku otsuse. Otsuse ärakiri saadetakse isikule ja Justiitsministeeriumile. Taotluse rahuldamata jätmist peab põhjendama.
+(5) Halduri eksami sooritanud ja seaduses ettenähtud juhul väljaõppe läbinud isik esitab koja haldurite kutsekogu juhatusele (edaspidi kutsekogu juhatus) kirjaliku taotluse haldurina tegutsemise õiguse saamiseks. Taotlus esitatakse hiljemalt ühe aasta möödumisel halduri eksami sooritamisest. Kutsekogu juhatus otsustab taotluse rahuldamise ühe kuu jooksul taotluse esitamisest, tehes selle kohta kirjaliku otsuse. Otsuse ärakiri saadetakse isikule. Taotluse rahuldamata jätmist peab põhjendama.
 
 (6) Haldurina tegutsemise õigust ei anta isikule:
 
