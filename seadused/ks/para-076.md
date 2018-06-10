@@ -27,3 +27,5 @@
 (4) Kohtunikku ja kohtunikuabi ettevalmistuskava täitjat juhendavale kohtunikule makstakse juhendamise ajal iga juhendatava eest lisatasu 5% ametipalgast. Ajal, kui kohtunikuabi ettevalmistuskava täitmine on peatatud, juhendajale lisatasu ei maksta.
 
 (5) Kohtunikule, kes täidab Eesti Euroopa Liidu Nõukogu eesistumisega seonduvaid teenistusülesandeid Eesti Euroopa Liidu Nõukogu eesistumisperioodil, makstakse lisatasu.
+
+(6) Kohtunikul, kes täidab tööülesandeid rahvusvahelise institutsiooni juures või kes osaleb eksperdina rahvusvahelises koostööprogrammis, on õigus saada selle eest tasu.

@@ -2,4 +2,4 @@
 
 (1) Notar peab ametisse asuma nelja kuu jooksul pärast ametisse nimetamist.
 
-(2) Enne ametisse asumist esitab notar Justiitsministeeriumile ametikindlustusdokumendi.
+(2) Enne ametisse asumist esitab notar Notarite Kojale ametikindlustusdokumendi.

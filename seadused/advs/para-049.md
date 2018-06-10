@@ -4,6 +4,8 @@
 
 (2) Advokaadibüroo pidaja on advokaadiühing või füüsilisest isikust ettevõtjana tegutsev vandeadvokaat.
 
+(2¹) Kui vandeadvokaat on võetud advokatuuri liikmeks käesoleva seaduse § 26 lõike 3¹ alusel, võib ta olla advokaadibüroo pidajaks pärast üheaastast tegutsemist advokatuuri liikmena.
+
 (3) Äriühing või füüsilisest isikust ettevõtja võib pidada üht või mitut advokaadibürood.
 
 (4) Füüsilisest isikust ettevõtjana tegutsevad vandeadvokaadid võivad advokaadibüroo pidamiseks sõlmida seltsingulepingu.

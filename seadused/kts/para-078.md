@@ -30,7 +30,7 @@ Koja ülesanded on muu hulgas:
 
 - 14) välissuhtlusega seotud küsimuste korraldamine ning koja liikmete esindamine kodu- ja välismaiste institutsioonide juures;
 
-- 15) kohtutäiturite tegevuse kohta statistiliste aruannete koostamine ja esitamine Justiitsministeeriumile valdkonna eest vastutava ministri määratud tähtaegadel;
+- 15) kohtutäiturite tegevuse kohta statistiliste aruannete koostamine ja avaldamine seaduses sätestatud korras;
 
 - 16) andmete väljastamine täitemenetlusregistrist selleks õigustatud isikutele;
 

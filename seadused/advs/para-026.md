@@ -12,12 +12,12 @@
 
 - 1) õigusteaduse doktor;
 
-- 2) olnud vandeadvokaat ja astub advokatuuri viie aasta jooksul pärast seda, kui ta on olnud advokatuurist käesoleva seaduse § 36 lõike 1 punktis 1 või 4 sätestatud alusel välja arvatud;
+- 2) [Kehtetu]
 
 - 3) olnud vähemalt kolm aastat notar või abiprokurör ja astub advokatuuri viie aasta jooksul pärast notari või prokurörina tegutsemise lõpetamist.
 
-(3¹) Vandeadvokaadina võib advokatuuri liikmeks võtta isiku, kes on vähemalt kolm aastat tegutsenud kohtunikuna, kohtunikuna Euroopa Kohtus, Euroopa Inimõiguste Kohtus või Euroopa Liidu Üldkohtus, õiguskantslerina või prokurörina, välja arvatud abiprokurörina.
+(3¹) Vandeadvokaadina võib advokatuuri liikmeks võtta isiku, kes on vähemalt kolm aastat tegutsenud vandeadvokaadina, kohtunikuna, kohtunikuna Euroopa Kohtus, Euroopa Inimõiguste Kohtus või Euroopa Liidu Üldkohtus, õiguskantslerina või prokurörina, välja arvatud abiprokurörina, ja kes soovib advokatuuri astuda viie aasta jooksul pärast advokatuurist käesoleva seaduse § 36 lõike 1 punktis 1 või 4 sätestatud alusel välja arvamist või kohtuniku, õiguskantsleri või prokurörina tegutsemise lõpetamist. Samuti võib vandeadvokaadina advokatuuri liikmeks võtta isiku, kes on vähemalt kolm aastat töötanud muul käesoleva lõike esimeses lauses nimetamata ameti- või töökohal, mille ülesannete keerukus ja vastutus vastavad vandeadvokaadi töö keerukusele ja vastutusele ja sellel ameti- või töökohal töötamisest ei ole möödunud üle viie aasta.
 
-(3²) Käesoleva paragrahvi lõikes 3¹ nimetatud alusel isiku advokatuuri vastuvõtmiseks viib juhatus isikuga läbi vestluse, mille eesmärk on hinnata isiku vastavust käesoleva seaduse § 23 lõike 1 punkti 5 nõuetele. Juhatus otsustab isiku vastuvõtmise vestluse tulemuste alusel.
+(3²) Käesoleva paragrahvi lõikes 3¹ nimetatud alusel isiku advokatuuri vastuvõtmiseks viib kutsesobivuskomisjon isikuga läbi vestluse, mille eesmärk on hinnata isiku vastavust käesoleva seaduse § 23 lõike 1 punkti 5 nõuetele ning tema teadmisi advokaadi kutsetegevuse ja kutse-eetika nõuete kohta. Juhatus otsustab isiku vastuvõtmise vestluse tulemuste alusel.
 
 (4) Vandeadvokaat peab olema vähemalt 24-aastane.

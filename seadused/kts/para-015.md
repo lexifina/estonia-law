@@ -2,7 +2,7 @@
 
 (1) Kui kohtutäitur ametist vabastatakse või tagandatakse (edaspidi koos lahkuv kohtutäitur) või sureb, lähevad tema ametitoimingute tegemisel loodud dokumendid ning nendega seotud õigused ja kohustused, sealhulgas täitemenetluses makstud ettemaksud ning kohtutäituri ametialase arvelduskonto käsutamise õigus, üle asjaajamist ülevõtvale kohtutäiturile (edaspidi ülevõttev kohtutäitur). Ülevõtmist korraldab ametikogu.
 
-(2) Lahkuv kohtutäitur ja ülevõttev kohtutäitur allkirjastavad pooleliolevate ametitoimingute, sealhulgas täitemenetlustega seotud nõuete ja nende nõuetega seotud ettemaksude üleandmise kohta üleandmis-vastuvõtmisakti, mille koopia edastatakse kojale ja Justiitsministeeriumile.
+(2) Lahkuv kohtutäitur ja ülevõttev kohtutäitur allkirjastavad pooleliolevate ametitoimingute, sealhulgas täitemenetlustega seotud nõuete ja nende nõuetega seotud ettemaksude üleandmise kohta üleandmis-vastuvõtmisakti, mille koopia edastatakse kojale.
 
 (3) Lahkuv kohtutäitur peab säilitama ametitoimingutega seotud dokumendid ja muudel teabekandjatel oleva teabe ning edastama need ülevõtvale kohtutäiturile.
 

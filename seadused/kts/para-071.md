@@ -14,4 +14,4 @@
 
 (2) Koja eestseisus võib anda ametikogu eelarveosa arvelt kohtutäiturile ametitegevuse alustamiseks või ametitegevusega seotud oluliste muudatuste elluviimiseks laenu või tagada samal otstarbel kohtutäituri poolt võetavat laenu.
 
-(3) Valdkonna eest vastutava ministri, ameti- või kutsekogu või revisjonikomisjoni nõudel määrab eestseisus koja majandustegevuse või majandustegevuse aastaaruande audiitorkontrolli. Audiitorkontrolli viib läbi ameti- ja kutsekogu nimetatud audiitor.
+(3) Justiitsministeeriumi, ameti- või kutsekogu või revisjonikomisjoni nõudel määrab eestseisus koja majandustegevuse või majandustegevuse aastaaruande audiitorkontrolli. Audiitorkontrolli viib läbi ameti- ja kutsekogu nimetatud audiitor.

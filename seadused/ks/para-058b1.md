@@ -1,6 +1,6 @@
 # § 58¹. Kohtuniku töötamine rahvusvahelises kohtuinstitutsioonis ja osalemine eksperdina rahvusvahelisel tsiviilmissioonil
 
-(1) Kohtuniku valimisel või nimetamisel rahvusvahelise kohtuinstitutsiooni kohtunikuks või osalemisel eksperdina rahvusvahelisel tsiviilmissioonil kohtuniku volitused ja teenistussuhe peatuvad.
+(1) Kohtuniku valimisel või nimetamisel rahvusvahelise kohtuinstitutsiooni kohtuniku ametikohale või sellega võrdväärsele ametikohale, samuti kohtuniku osalemisel eksperdina rahvusvahelisel tsiviilmissioonil, kohtuniku volitused ja teenistussuhe peatuvad.
 
 (1¹) Kohtuniku osalemine eksperdina rahvusvahelisel tsiviilmissioonil tuleb kooskõlastada kohtu esimehega ning esimese ja teise astme kohtu kohtunike puhul lisaks ka valdkonna eest vastutava ministriga. Kohtuniku osalemise korral rahvusvahelisel tsiviilmissioonil kohaldatakse rahvusvahelisel tsiviilmissioonil osalemise seadust, kui käesolev seadus ei sätesta teisiti.
 

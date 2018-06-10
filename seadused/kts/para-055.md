@@ -1,6 +1,6 @@
 # § 55. Haldusjärelevalve teostamine
 
-(1) Haldusjärelevalve teostaja kontrollib kohtutäituri ametitegevuse nõuetekohasust, sealhulgas käesoleva seaduse § 54 lõikes 3 nimetatud valdkondi ja:
+(1) Haldusjärelevalve teostaja kontrollib kohtutäituri ametitegevuse nõuetekohasust, sealhulgas:
 
 - 1) kohtutäituri ametialase arvelduskonto käivet;
 
