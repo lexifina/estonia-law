@@ -48,7 +48,7 @@
 
 (11) Tüübikinnituse tulemusena tsiviilrelvaks tunnistatud relvamudeli andmed kantakse teenistus- ja tsiviilrelvade registri tüübikinnituste loetelusse tsiviilkäibesse lubatud tsiviilrelva mudelina. Relvamodifikatsiooni andmed kantakse teenistus- ja tsiviilrelvade registrisse ilma tüübikinnituseta. Registrikande alusel loetakse tsiviilrelva laskemoonaks sellised padrunid, mille kohta on teenistus- ja tsiviilrelvade registrisse kantud valmistaja ja pihtamislaengu andmed. Enne 2002. aasta 31. märtsi tsiviilkäibesse lubatud relvade ja laskemoona mudelid ning modifikatsioonid loetakse tüübikinnituse saanuks, kui registrikandega ei ole määratud teisiti.
 
-(12) Tsiviilkäibesse keelatud relva- ja padrunimudelid ning nende modifikatsioonid kantakse teenistus- ja tsiviilrelvade riiklikusse registrisse ainult vastava relva või padruni kollektsioneerimise registreerimiseks.
+(12) Tsiviilkäibes keelatud relva- ja padrunimudelitele ning nende modifikatsioonidele tehakse tüübikinnitus ainult selle relva või padruni kollektsioneerimise registreerimiseks.
 
 (13) Tüübikinnituse tegemise korra kehtestab valdkonna eest vastutav minister määrusega.
 

@@ -30,7 +30,9 @@
 
 - 14) Haridus- ja Teadusministeeriumil välisriigi kutsekvalifikatsiooni tunnustamise seaduses sätestatud hoiatusmehhanismi rakendamiseks;
 
-- 15) rahapesu andmebürool rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud ülesannete täitmiseks.
+- 15) rahapesu andmebürool rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud ülesannete täitmiseks;
+
+- 16) Politsei- ja Piirivalveametil relvaseaduses sätestatud taustakontrolli tegemiseks.
 
 (2) Registri arhiivis asuvaid andmeid väljastatakse päringu alusel, milles on märgitud käesoleva seaduse § 15 lõikes 2 loetletud andmed ning viide andmete saamise õiguslikule alusele.
 

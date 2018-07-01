@@ -10,7 +10,7 @@
 
 - 4) kauba päritolu-, lähte- või sihtriigi isikuga sõlmitud leping, mille alusel teostatakse kauba sissevedu, väljavedu või transiit või osutatakse teenus;
 
-- 5) lõppkasutaja kinnitus lõppkasutuse tingimuste kohta või komisjoni nõudmise korral välisriigi asjaomase asutuse lõppkasutuse järelevalve dokument;
+- 5) lõppkasutaja kinnitus lõppkasutuse tingimuste kohta ja komisjoni nõudmise korral välisriigi asjaomase asutuse lõppkasutuse järelevalve dokument ning teave taotleja poolt võetud lõppkasutuse kohustuste kohta;
 
 - 6) riigilõivu tasumist tõendav dokument.
 

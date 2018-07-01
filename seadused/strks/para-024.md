@@ -19,3 +19,5 @@
 (3) Komisjon võib oma otsusega määrata litsentsi saajale aruandekohustuse, tuginedes käesoleva paragrahvi lõikes 2 loetletud teabele. Aruanne koostatakse iga möödunud poolaasta kohta 30. juuni ja 31. detsembri seisuga ning esitatakse komisjonile 30 kalendripäeva jooksul aruandlusperioodi lõppemisest arvates.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud aruande vormi kehtestab valdkonna eest vastutav minister määrusega.
+
+(5) Käesolevas paragrahvis sätestatut kohaldatakse ka kauba vedu, kaubaga seotud teenuse osutamist või tehingu tegemist käsitlevatele dokumentidele, kui sellise kauba veoks, kaubaga seotud teenuse osutamiseks või tehingu tegemiseks on väljastatud rahvusvahelise sanktsiooni seaduse § 10 lõike 2¹ alusel kaubaveoluba.

@@ -10,4 +10,4 @@
 
 (5) Taotluse menetlusse võtmata jätmise korral teatab komisjon sellest taotlejale ning tagastab esitatud dokumendid. Tasutud riigilõiv tagastatakse riigilõivu seaduses sätestatud korras.
 
-(6) Taotluse menetlemine lõpetatakse, kui taotleja ei esita komisjoni nõutud asjasse puutuvat lisateavet.
+(6) Taotluse menetlemine lõpetatakse, kui taotleja ei esita komisjoni nõutud asjakohast lisateavet 30 tööpäeva jooksul nõude saamisest arvates.

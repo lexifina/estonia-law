@@ -14,6 +14,6 @@
 
 - 3) sätestada tingimused, mille täitmata jätmine on ettevõtjale väljastatud sertifikaadi või sertifitseerimise otsuse kehtivuse peatamise või tühistamise aluseks.
 
-(5) Sertifikaat või sertifitseerimise otsuse ärakiri saadetakse isikule posti teel väljastusteatega, lihtkirjaga või antakse kätte allkirja vastu. Isik märgib soovitava saatmisviisi taotlusel.
+(5) Sertifikaat või sertifitseerimisotsuse ärakiri väljastatakse elektroonselt või saadetakse isikule posti teel väljastusteatega või lihtkirjaga või antakse kätte allkirja vastu. Isik märgib soovitava saatmisviisi taotlusel.
 
 (6) Käesoleva paragrahvi lõikes 2 nimetatud sertifikaadi vormi kehtestab valdkonna eest vastutav minister määrusega.
