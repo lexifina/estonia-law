@@ -1,3 +1,3 @@
-# § 59. Seaduse kehtetuks tunnistamine
+# § 59.
 
-Lõhkematerjaliseadus (RT I 2004, 25, 170) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
