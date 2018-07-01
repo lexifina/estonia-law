@@ -10,7 +10,7 @@
 
 (4) Käesoleva paragrahvi lõigetes 1–3 nimetamata juhtudel kutsutakse surnu juurde kiirabi, kes teavitab isiku surmast perearsti tervishoiuteenuste korraldamise seaduse alusel sätestatud korras.
 
-(5) Välisriigi kodaniku surmast teavitab surma fakti tuvastanud arst viivitamata kirjalikult Välisministeeriumi. Teatele lisatakse arstlik surmateatis.
+(5) Välisriigi kodaniku surmast teavitab surma fakti tuvastanud arst viivitamata kirjalikult Välisministeeriumi. Teatele lisatakse surmateatis.
 
 (6) Käesoleva paragrahvi lõikes 3 nimetatud juhul teavitab prokuratuur välisriigi kodaniku surmast ja kriminaalmenetluse alustamisest või alustamata jätmisest viivitamata Välisministeeriumi.
 

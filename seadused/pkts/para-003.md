@@ -54,7 +54,7 @@
 
 (5) Konsulaarametnik teeb kandeid välisriigi perekonnaseisudokumentide alusel ja annab väljavõtteid perekonnaseisuandmetest.
 
-(6) Siseministeerium juhendab perekonnaseisuasutusi perekonnaseisutoimingute tegemise küsimustes, muudab ja parandab perekonnaseisuandmeid, annab väljavõtteid ja ärakirju perekonnaseisudokumentidest, teeb andmehõivekandeid perekonnaseisudokumentide ja kohtulahendite alusel ning nimeõiguslikke muudatusi kajastavaid kandeid, säilitab Siseministeeriumile üleantud perekonnaseisudokumente ja teeb seaduses sätestatud juhtudel muid perekonnaseisutoiminguid. Siseministeerium korraldab perekonnaseisuametnike koolitust ja eksamit ning lahendab perekonnaseisutoimingute tegemise kohta esitatud vaideid.
+(6) Siseministeerium juhendab perekonnaseisuasutusi perekonnaseisutoimingute tegemise küsimustes, muudab ja parandab perekonnaseisuandmeid, annab väljavõtteid ja ärakirju perekonnaseisudokumentidest, teeb andmehõivekandeid perekonnaseisudokumentide ja kohtulahendite alusel ning nimeõiguslikke muudatusi kajastavaid kandeid, säilitab Siseministeeriumile üleantud perekonnaseisudokumente, teeb surmakandeid käesoleva seaduse § 36¹ kohaselt ja seaduses sätestatud juhtudel muid perekonnaseisutoiminguid. Siseministeerium korraldab perekonnaseisuametnike koolitust ja eksamit ning lahendab perekonnaseisutoimingute tegemise kohta esitatud vaideid.
 
 (7) Kiriku, koguduse või koguduste liidu vaimulik täidab abielu sõlmimisega seonduvaid perekonnaseisuasutuse ülesandeid, kui valdkonna eest vastutav minister on talle käesoleva seaduse § 17 kohaselt vastava õiguse andnud.
 
