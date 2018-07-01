@@ -160,6 +160,8 @@
 
     - 1. jaotis Lõhkematerjaliseaduse alusel tehtavad toimingud
 
+    - 1¹. jaotis Relvaseaduse alusel tehtavad toimingud
+
     - 2. jaotis Kaevandamisseaduse alusel tehtavad toimingud
 
     - 3. jaotis Mõõteseaduse alusel tehtavad toimingud
@@ -286,9 +288,17 @@
 
     - 1. jaotis Strateegilise kauba seaduse alusel tehtavad toimingud
 
+    - 2. jaotis Rahvusvahelise sanktsiooni seaduse alusel tehtavad toimingud
+
   - 2. jagu Eesti välisesinduse toimingud
 
     - 1. jaotis Konsulaarteenused
+
+- 13¹. peatükk Kaitseministeeriumi valitsemisala toimingud
+
+  - 1. jagu Kaitseväe toimingud
+
+    - 1. jaotis Strateegilise kauba seaduse alusel tehtavad toimingud
 
 - 14. peatükk Vabariigi Presidendi Kantselei toimingud
 

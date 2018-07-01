@@ -2,7 +2,7 @@
 
 (1) Sertifitseerimist võib taotleda püsivalt Eestis elav füüsiline isik või Eestis registreeritud juriidiline isik.
 
-(2) Sertifitseerimiseks esitatakse komisjonile vormikohane taotlus koos lisadokumentidega paberil või elektrooniliselt. Taotlusele kirjutab alla füüsilisest isikust taotleja isiklikult või juriidilisest isikust taotleja seaduslik esindaja.
+(2) Sertifitseerimiseks esitatakse komisjonile vormikohane taotlus koos lisadokumentidega elektroonselt või erandjuhul paberil. Taotlusele kirjutab alla füüsilisest isikust taotleja isiklikult või juriidilisest isikust taotleja seaduslik esindaja.
 
 (3) Taotluses esitatakse järgmised andmed:
 

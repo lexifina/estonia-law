@@ -1,25 +1,27 @@
-# § 3. Sõjaväe-, teenistus- ja tsiviilrelvad ning laskemoon
+# § 3. Relvade ja laskemoona liigitus kasutusvaldkonna ning omaduste järgi
 
-(1) Põhilise kasutusvaldkonna ja omaduste järgi jagunevad relvad ning laskemoon järgmiselt:
+(1) Relvad jagunevad põhilise kasutusvaldkonna järgi järgmiselt:
 
-- 1) sõjaväerelv – relv, mis on põhiliselt ette nähtud Kaitseväele ja Kaitseliidule lahingutegevuseks ning Kaitseväele, Kaitseliidule ja Kaitseministeeriumi valitsemisalas olevatele asutustele teenistusülesannete täitmiseks. Omaduste poolest loetakse sõjaväerelvaks ja selle laskemoonaks üksnes käesoleva seadusega kehtestatud tingimustele vastav eriohtlikkusega tulirelv ja laskemoon;
+- 1) ametirelv – relv, mis on seadusega ette nähtud avalikku võimu teostavatele valitsusasutustele, kohaliku omavalitsuse organitele ja asutustele ning kohtutele teenistusülesannete täitmiseks, sisekaitselisele rakenduskõrgkoolile õppetööks ja teenistusülesande täitmiseks ning Kaitseliidule teenistuskohustuste täitmiseks;
 
-- 2) teenistusrelv – relv, mis on seadusega ette nähtud avalikku võimu teostavatele valitsusasutustele, kohaliku omavalitsuse organitele ja asutustele ning kohtutele teenistusülesannete täitmise tagamiseks ning sisekaitselisele rakenduskõrgkoolile õppetööks ja vastava teenistusülesande täitmiseks. Omaduste poolest loetakse teenistusrelvaks ja selle laskemoonaks üksnes käesoleva seadusega tsiviilkäibes keelatud relv ja laskemoon, välja arvatud eriohtlikkusega relvad ja laskemoon ning tulirelv, millel puudub valmistaja markeering;
+- 2) tsiviilrelv ‒ relv, mis on põhiliselt ette nähtud jahipidamiseks, asjakohase spordialaga tegelemiseks või turvalisuse tagamiseks.
 
-- 3) tsiviilrelv – relv, mis on põhiliselt ette nähtud jahipidamiseks, vastava spordialaga tegelemiseks või turvalisuse tagamiseks;
+(2) Ametirelvad jagunevad järgmiselt:
 
-- 4) sõjaline relv – relv strateegilise kauba seaduse § 2 lõike 3 tähenduses.
+- 1) teenistusrelv – relv, mis on ette nähtud avalikku võimu teostavatele valitsusasutustele, kohaliku omavalitsuse organitele ja asutustele ning kohtutele teenistusülesannete täitmiseks ning sisekaitselisele rakenduskõrgkoolile õppetööks ja teenistusülesande täitmiseks;
 
-(2) Sõjaväerelvade käitlemise ja üleandmise korra kehtestab valdkonna eest vastutav minister määrusega.
+- 2) sõjaväerelv – relv, mis on ette nähtud Kaitseministeeriumi valitsemisala asutustele teenistusülesannete või teenistuskohustuste täitmiseks.
 
-(3) Sõjaväerelv ja Kaitseliidu relv kantakse Kaitseväe ja Kaitseliidu relvaregistrisse, mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus määrusega.
+(3) Sõjarelv on sõjalisel otstarbel kasutatav või sõjalisel otstarbel kasutamiseks konstrueeritud, valmistatud, määratud või kohandatud relv.
 
-(4) Teenistusrelvade liigid ning teenistusrelvade, nende laskemoona ja tulirelva osade käitlemise ja üleandmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(4) Harjutusrelv on ametirelv, mis on spetsiaalselt konstrueeritud või kohandatud mittekahjustava või vähe kahjustava suunatud lendkeha väljalaskmiseks ja milles kasutatakse mittekahjustavat või vähe kahjustavat laskemoona, või treeninguks kasutatav tulirelv, millest ei ole võimalik tulistada.
 
-(4¹) Vanglateenistuse teenistusrelvadele ja nende laskemoona ning osade käitlemisele ja üleandmisele kohaldatakse käesoleva seaduse § 3 lõike 4 alusel kehtestatud korda, kui vangistusseadus ei sätesta teisiti.
+(5) Teenistusrelvade, nende laskemoona ja lahingumoona liigid ning teenistusrelvade, nende laskemoona ja lahingumoona ning tulirelva osade käitlemise ja üleandmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Teenistusrelvad kantakse teenistus- ja tsiviilrelvade riiklikusse registrisse, mille asutab ja mille põhimääruse kinnitab Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul avaliku teabe seadusega kehtestatud korras.
+(6) Sõjaväerelvade, nende laskemoona ning lahingumoona käitlemise nõuded ja korra ning üleandmise korra kehtestab riigikaitse korraldamise valdkonna eest vastutav minister määrusega.
 
-(6) Sõjaväe-, teenistus- ja Kaitseliidu relva registrikanne näitab, millise korra alusel toimub selle relva käitlemine.
+(7) Vanglateenistuse teenistusrelvadele ja nende laskemoona ning osade käitlemisele ja üleandmisele kohaldatakse käesoleva paragrahvi lõike 5 alusel kehtestatud korda, kui vangistusseadus ei sätesta teisiti.
 
-(7) Sõjaväerelvi ja teenistusrelvi ning nende laskemoona ja tulirelva osi võib üle anda vastavalt käesoleva paragrahvi lõigete 2 ja 4 alusel kehtestatud korrale.
+(8) Ametirelvi, nende laskemoona ja lahingumoona ning tulirelva osi võib üle anda käesoleva paragrahvi lõigete 5 ja 6 või vangistusseaduse § 71 lõike 8 alusel kehtestatud korra kohaselt.
+
+(9) Ametirelva registrikanne näitab, mis korra kohaselt seda relva käideldakse ja selle üle arvestust peetakse.

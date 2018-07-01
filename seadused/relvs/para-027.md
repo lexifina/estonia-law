@@ -12,4 +12,4 @@
 
 (3) Kollektsiooni jaoks soetatava relva soetamisloa taotlemisele ei laiene käesoleva seaduse §-dega 35 ja 37 kehtestatud kord.
 
-(4) Relva või laskemoona sissevedu relvakollektsiooni jaoks ja väljavedu toimub käesoleva seaduse § 60 lõigetega 2 ja 6 ning toimetamine § 62² lõikega 2 ja § 62³ lõikega 1 kehtestatud korras. Sõjalise relva ja tsiviilkäibes keelatud relva ning laskemoona sissevedu, väljavedu, transiit ja teenuse osutamine toimub strateegilise kauba seadusega kehtestatud korras.
+(4) Relva või laskemoona sissevedu relvakollektsiooni jaoks ja väljavedu toimub käesoleva seaduse § 60 lõigetega 2 ja 6 ning toimetamine § 62² lõikega 2 ja § 62³ lõikega 1 kehtestatud korras. Strateegilise kauba seaduse § 2 lõikes 10 nimetatud strateegilise kauba nimekirja kuuluva relva (edaspidi strateegiliseks kaubaks olev relv) ja tsiviilkäibes keelatud relva ning laskemoona sissevedu, väljavedu, transiit ja teenuse osutamine toimub strateegilise kauba seadusega kehtestatud korras.

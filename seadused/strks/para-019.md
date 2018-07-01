@@ -34,6 +34,12 @@
 
 - 7) strateegilise kauba või teenuse sihtriigis asuv lõppkasutaja ja lõppkasutus ei ole teada või kui lõppkasutaja keeldub komisjonile esitamast või esitab puudulikult täidetud lõppkasutuse järelevalve dokumendid;
 
+- 7¹) taotleja ei ole teavitanud komisjoni lepingu sõlmimise kavatsusest relvaseaduse §-s 83¹⁸ sätestatud nõuete kohaselt;
+
+- 7²) taotleja ei ole täitnud teiste riikide isikute või ametiasutuste ees võetud lõppkasutuse või lõppkasutaja kohustusi või keeldub komisjonile asjakohase teabe esitamisest;
+
+- 7³) ei ole täidetud rahvusvahelist sanktsiooni kehtestavas või rakendavas õigusaktis ettenähtud tingimused;
+
 - 8) esinevad muud mõjuvad põhjused.
 
 (3) Komisjon võtab otsuse tegemisel arvesse:

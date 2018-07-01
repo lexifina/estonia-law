@@ -4,13 +4,17 @@
 
 (2) Kollektsiooni võib asutada ja pidada vähemalt 18-aastane Eesti kodanik, välismaalane, kellel on Eesti elamisluba, või Eestis registreeritud juriidiline isik Politsei- ja Piirivalveameti antud relva- ja padrunikollektsioneerimisloa (edaspidi kollektsioneerimisluba) alusel.
 
-(3) Kollektsioneerida on lubatud kõiki, sealhulgas sõjaväerelvade hulka arvatud ja muid tsiviilkäibes keelatud tulirelvi, külmrelvi ja padruneid, samuti tulirelva olulisi osi, helisummutit, lasersihikut ja öösihikut, välja arvatud:
+(3) Kollektsioneerida on lubatud kõiki tulirelvi, külmrelvi ja padruneid, samuti tulirelva olulisi osi, helisummutit, lasersihikut ning öösihikut, välja arvatud:
 
 - 1) kasteet, kasteetnuga, teraspiits, samuti muu spetsiaalselt kehavigastuse tekitamiseks valmistatud ese;
 
 - 2) relv, mille mõju põhineb elektrienergia, radioaktiivse kiirguse või bioloogilise faktori kasutamisel;
 
-- 3) lõhkelaskemoon, süütelaskemoon, eriohtlikkusega tulirelvade laskemoon ning närviparalüütilist, nahakahjustust tekitavat, üldmürgitava ja lämmatava toimega ainet sisaldav laskemoon.
+- 3) lõhkelaskemoon, süütelaskemoon, eriohtlikkusega tulirelvade laskemoon ning närviparalüütilist, nahakahjustust tekitavat, üldmürgitava ja lämmatava toimega ainet sisaldav laskemoon;
+
+- 4) lahingumoon;
+
+- 5) üle 12,7 mm kaliibriga vintraudne tulirelv ja üle 12,7 mm kaliibriga vintraudse tulirelva laskemoon.
 
 (4) Kollektsiooni kuuluvad relvad tuleb registreerida elu- või asukohajärgses prefektuuris käesoleva seaduse §-s 33 kehtestatud korras. Andmed registreeritud relvade kohta kantakse kollektsioneerimisloale.
 

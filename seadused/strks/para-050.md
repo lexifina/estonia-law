@@ -2,13 +2,13 @@
 
 (1) Sõjalise kauba vahendajaks registreerimist võib taotleda püsivalt Eestis elav füüsiline isik või Eestis registreeritud juriidiline isik.
 
-(2) Registreerimise taotlemiseks esitatakse komisjonile vormikohane taotlus koos lisadokumentidega paberil või elektrooniliselt. Taotlusele kirjutab alla füüsilisest isikust taotleja isiklikult või juriidilisest isikust taotleja seaduslik esindaja.
+(2) Registreerimise taotlemiseks esitatakse komisjonile vormikohane taotlus koos lisadokumentidega elektroonselt või erandjuhul paberil. Taotlusele kirjutab alla füüsilisest isikust taotleja isiklikult või juriidilisest isikust taotleja seaduslik esindaja.
 
 (3) Taotluses esitatakse järgmised andmed:
 
 - 1) taotleja nimi, aadress, telefoni- ja faksinumber ning elektronposti ja veebilehe aadress, füüsilise isiku isikukood või sünniaeg ja/või juriidilise isiku registrikood;
 
-- 2) kauba või teenuse saaja ja kauba lõppkasutaja nimi, aadress, telefoni- ja faksinumber ning elektronposti ja veebilehe aadress, füüsilise isiku isikukood või sünniaeg ja/või juriidilise isiku registrikood;
+- 2) kauba või teenusega seotud riigid;
 
 - 3) kauba või teenuse kirjeldus, lõppkasutusvaldkond ja -koht;
 

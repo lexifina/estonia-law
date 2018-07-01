@@ -4,7 +4,7 @@
 
 2. peatükk RELVADE JA LASKEMOONA LIIGITAMINE JA TSIVIILKÄIVE. TULIRELVA OSAD
 
-3. peatükk RELVA JA LASKEMOONA TÜÜBIKINNITUS. TSIVIILRELVADE ARVESTUS
+3. peatükk RELVA JA LASKEMOONA TÜÜBIKINNITUS. RELVADE ARVESTUS
 
 4. peatükk RELVADE KOLLEKTSIONEERIMINE
 
@@ -23,6 +23,26 @@
 10. peatükk TEGEVUSLUBA RELVADE JA LASKEMOONAGA SEONDUVATEL TEGEVUSALADEL
 
 11. peatükk RELVADE JA LASKEMOONA VALMISTAMINE, MARKEERIMINE, MÜÜK, PARANDAMINE, ÜMBERTEGEMINE, LASKEKÕLBMATUKS MUUTMINE NING LASKEKÕLBMATUSNÕUETELE VASTAVUSE TUVASTAMINE, LAMMUTAMINE JA HÄVITAMINE
+
+11¹. peatükk SÕJARELVA, SELLE LASKEMOONA JA LAHINGUMOONA KÄITLEMINE
+
+- 1. jagu Üldsätted
+
+- 2. jagu Sõjarelva, laskemoona ja lahingumoona käitlemisega tegeleva ettevõtja aktsiate ja osade ning ettevõtja omandamisel kohaldatavad erandid
+
+- 3. jagu Sõjarelva, laskemoona ja lahingumoona käitlemisega tegeleva ettevõtja maksejõuetuse korral kohaldatavad erandid
+
+- 4. jagu Tellijaga lepingu sõlmimise erisused
+
+- 5. jagu Nõuded sõjarelva, laskemoona ja lahingumoona käitlevale ettevõtjale
+
+- 6. jagu Taustakontroll
+
+- 7. jagu Tegevusluba sõjarelvade, laskemoona ja lahingumoonaga seotud tegevusaladel
+
+- 8. jagu Sõjarelva, laskemoona ja lahingumoona käitlemiskoht ning sõjarelva, laskemoona ja lahingumoona käitleva ettevõtte käitamisluba
+
+- 9. jagu Sõjarelva, laskemoona ja lahingumoona soetamine, valmistamine, hoidmine, edasitoimetamine, vedu ja hävitamine, sõjarelva kandmine, parandamine, ümbertegemine, laskekõlbmatuks muutmine ja lammutamine
 
 12. peatükk LASKETIIR JA LASKEPAIK
 

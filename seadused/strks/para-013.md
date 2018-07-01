@@ -1,6 +1,6 @@
 # § 13. Litsentsi taotlemine
 
-(1) Litsentsi saamiseks esitatakse komisjonile vormikohane taotlus koos lisadokumentidega paberil või elektrooniliselt. Taotlusele kirjutab alla füüsilisest isikust taotleja isiklikult või juriidilisest isikust taotleja seaduslik esindaja.
+(1) Litsentsi saamiseks esitatakse komisjonile vormikohane taotlus koos lisadokumentidega elektroonselt või erandjuhul paberil. Taotlusele kirjutab alla füüsilisest isikust taotleja isiklikult või juriidilisest isikust taotleja seaduslik esindaja. Avalik-õigusliku juriidilise isiku nimel võib taotlusele alla kirjutada selleks volitatud isik.
 
 (2) Taotluses esitatakse järgmised andmed:
 
@@ -19,6 +19,8 @@
 - 7) kauba sisse- või väljaveo, transiidi või teenuse osutamise ajavahemik, tarkvara ja tehnoloogia edastamise aeg;
 
 - 8) kauba kogus ja väärtus;
+
+- 8¹) relva ja relva oluliste osade markeering, kui see on relvaseadusega nõutav;
 
 - 9) kauba kood tollitariifistiku järgi;
 

@@ -1,6 +1,6 @@
 # § 61. Lõppkasutuse järelevalve dokumendi taotlemine
 
-(1) Lõppkasutuse järelevalve dokumendi saamiseks esitatakse komisjonile vormikohane taotlus koos lisadokumentidega paberil või elektrooniliselt. Taotlusele kirjutab alla füüsilisest isikust taotleja isiklikult või juriidilisest isikust taotleja seaduslik esindaja.
+(1) Lõppkasutuse järelevalve dokumendi saamiseks esitatakse komisjonile vormikohane taotlus koos lisadokumentidega elektroonselt või erandjuhul paberil. Taotlusele kirjutab alla füüsilisest isikust taotleja isiklikult või juriidilisest isikust taotleja seaduslik esindaja. Avalik-õigusliku juriidilise isiku nimel võib alla kirjutada selleks volitatud isik.
 
 (2) Taotluses esitatakse järgmised andmed:
 

@@ -11,3 +11,5 @@
 (5) Kaitseväeteenistusväliste isikute loetelu, kellele võib väljastada kaitseväelase eraldusmärgi ja vormiriietuse, ning nimetatud isikutele kaitseväelase eraldusmärgi ja vormiriietuse väljastamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Kaitseväeteenistusväliste isikute Kaitseväe eraldusmärkide ja vormiriietuse kandmise korra kehtestab Kaitseväe juhataja.
+
+(7) Valdkonna eest vastutav minister võib kehtestada kaitseväelase vormiriietuse demilitariseerimise nõuded määrusega.

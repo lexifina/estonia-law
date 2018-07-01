@@ -22,6 +22,8 @@
 
 7. peatükk Teavitamiskohustused
 
+7¹. peatükk Sõjalise kauba demilitariseerimine
+
 8. peatükk Riiklik järelevalve
 
 9. peatükk Vastutus
