@@ -40,4 +40,4 @@
 
 (3) Õhukvaliteedi parandamise kava võib sisaldada käesoleva seaduse § 78 lõigetes 1–4 nimetatud meetmeid.
 
-(4) Õhukvaliteedi parandamise kava peab võimaluste piires vastama käesoleva seaduse § 108 lõikes 2 nimetatud saasteainete heitkoguste vähendamise riiklikule programmile ja § 63 lõikes 5 nimetatud välisõhus leviva müra vähendamise tegevuskavale.
+(4) Õhukvaliteedi parandamise kava peab võimaluste piires vastama käesoleva seaduse § 108 lõikes 2 nimetatud teatavate õhusaasteainete heitkoguste vähendamise riiklikule programmile ja § 63 lõikes 5 nimetatud välisõhus leviva müra vähendamise tegevuskavale.

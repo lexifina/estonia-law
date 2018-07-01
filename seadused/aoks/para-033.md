@@ -2,7 +2,7 @@
 
 (1) Õhukvaliteeti juhitakse ja hinnatakse järgmiste saasteainete suhtes:
 
-- 1) vääveldioksiid (SO2);
+- 1) kõik väävliühendid väljendatuna vääveldioksiidina (SO2), sealhulgas vääveltrioksiid (SO3), väävelhape (H2SO4) ja taandatud väävliühendid, nagu vesiniksulfiid (H2S), merkaptaanid ja dimetüülsulfiidid;
 
 - 2) lämmastikdioksiid (NO2) ja lämmastikoksiidid (NOx), milleks on lämmastikoksiidi ja lämmastikdioksiidi sisalduse summa (NO + NO2) ümberarvutatuna lämmastikdioksiidiks;
 

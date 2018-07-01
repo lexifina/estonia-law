@@ -12,7 +12,7 @@
 
 (6) Õhukvaliteedi parandamise kava ajakohastatakse vastavalt vajadusele, kuid mitte harvemini kui iga viie aasta järel selle koostamisest või ajakohastamisest arvates.
 
-(7) Piirkondades, kus osooni sihtväärtus on ületatud, rakendatakse käesoleva seaduse § 108 lõike 2 kohaselt koostatud saasteainete heitkoguste vähendamise riiklikku programmi.
+(7) Piirkondades, kus osooni sihtväärtus on ületatud, rakendatakse käesoleva seaduse § 108 lõike 2 kohaselt koostatud teatavate õhusaasteainete heitkoguste vähendamise riiklikku programmi.
 
 (8) Õhukvaliteedi parandamise kava või käesoleva seaduse § 108 lõikes 2 nimetatud programmi rakendatakse juhul, kui osooni kohta kehtestatud sihtväärtus on saavutatav meetmetega, mis ei põhjusta ebaproportsionaalseid kulutusi.
 
