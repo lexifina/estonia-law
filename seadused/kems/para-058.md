@@ -1,3 +1,3 @@
-# § 58. Seaduse kehtetuks tunnistamine
+# § 58.
 
-Kemikaaliseadus (RT I 1998, 47, 697) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
