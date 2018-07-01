@@ -10,6 +10,8 @@
 
 (3) Käesoleva paragrahvi lõike 2 punktis 2 sätestatud juhul võetakse pensioni suuruse arvutamise aluseks ametikoha palgaastmestiku keskmine, mis kehtis ajal, kui isik teenis valitud ametikohal.
 
+(3¹) Pikaajalises välislähetuses viibinud tegevväelasele, kellele määrati välislähetuses viibimise ajaks põhipalk käesoleva seaduse § 128 lõikes 7 sätestatud alusel, palgaastmestiku keskmise arvutamisel võetakse aluseks käesoleva seaduse § 128 lõike 8 alusel määratud rahuaja palgaastmestiku keskmine.
+
 (4) Iga aasta eest, mille võrra tegevväelase tegevteenistusstaaž ületab 20-aastast tegevteenistusstaaži, liidetakse käesoleva paragrahvi lõikes 1 nimetatud 50 protsendile juurde 2,5 protsenti.
 
 (4¹) Igal rahvusvahelisel sõjalisel operatsioonil osalemise eest liidetakse käesoleva paragrahvi lõikes 1 nimetatud 50 protsendile üks protsent.

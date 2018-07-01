@@ -6,7 +6,7 @@
 
 (3) Kui distsiplinaarmenetluse käigus selgub, et distsiplinaarsüüteo toimepanemise asjaolud ei ole selged või et distsiplinaarsüüteo asjaolude tõttu peaks kaitseväelast karistama distsiplinaararestiga, tuleb algatada distsiplinaarjuurdlus.
 
-(4) Tulenevalt distsiplinaarsüüteo tehiolude keerukusest või distsiplinaarmenetluse tulemuse mõjust Kaitseväele või Kaitseliidule on Kaitseväe juhatajal õigus anda kaitseväelase suhtes tehtav distsiplinaarjuurdlus sõjaväepolitsei menetleda.
+(4) Tulenevalt distsiplinaarsüüteo tehiolude keerukusest või distsiplinaarmenetluse tulemuse mõjust Kaitseväele või Kaitseliidule on Kaitseväe juhatajal õigus anda kaitseväelase suhtes tehtav distsiplinaarjuurdlus Kaitseväe põhimääruses sätestatud sõjaväepolitsei põhiülesannete täitmise eest vastutava struktuuriüksuse menetleda.
 
 (5) Kaitseväelasele, kelle suhtes distsiplinaarmenetlus algatati, peab andma võimaluse esitada kirjalik seletus distsiplinaarsüüteo kohta viie tööpäeva jooksul.
 

@@ -1,13 +1,13 @@
 # § 13. Väeüksus
 
-(1) Väeüksus on brigaad, grupp, pataljon, divisjon, laevastik ja baas.
+(1) [Kehtetu]
 
 (2) [Kehtetu]
 
-(2¹) Alalist väeüksust nimetatakse väeosaks.
+(2¹) [Kehtetu]
 
-(3) Väeüksuste tüüpsuurused, ülesehitus, allüksuste nimetused, kuulumine väeliiki ja relvaliiki määratakse Kaitseväe põhimääruses.
+(3) [Kehtetu]
 
-(4) Väeüksuste jagunemise alalises valmiduses olevateks väeüksusteks, kiirreageerimisväeüksusteks ja põhivalmiduses olevateks väeüksusteks määrab Vabariigi Valitsus Kaitseväe põhimääruses.
+(4) [Kehtetu]
 
-(5) Valdkonna eest vastutav minister kehtestab nõuded väeüksuste reageerimiskiirusele, väljaõppe tasemele ja varustatusele.
+(5) Valdkonna eest vastutav minister kehtestab nõuded üksuste reageerimiskiirusele, väljaõppe tasemele ja varustatusele.

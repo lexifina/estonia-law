@@ -1,9 +1,11 @@
 # § 21. Sõjaväepolitsei
 
-(1) Sõjaväepolitsei on Kaitseväe struktuuriüksus, mille ülesanded on järelevalve teostamine Kaitseväe distsipliini üle, süütegude menetlemine oma pädevuse piires ning lähtuvalt ohuhinnangust välisriigi kaitseministrite, välisriikide relvajõudude juhtkonna, Põhja-Atlandi Lepingu Organisatsiooni tsiviil- ja sõjaliste peakorterite juhtkonna, valdkonna eest vastutava ministri ja Kaitseväe juhataja ning käesoleva paragrahvi lõike 1¹ alusel määratud isikute kaitse ja muude seadusest või põhimäärusest tulenevate ülesannete täitmine.
+(1) Sõjaväepolitsei on täidesaatva riigivõimu institutsioon Kaitseministeeriumi valitsemisalas ning selle põhiülesanded on menetleda süütegusid ja distsiplinaarsüütegusid, teha järelevalvet kaitseväelise distsipliini järgimise üle, teha haldus- ja riiklikku järelevalvet ning osutada isikukaitset.
 
-(1¹) Vajaduse korral määrab valdkonna eest vastutav minister käskkirjaga käesoleva paragrahvi lõikes 1 nimetamata kaitsealused isikud.
+(1¹) Isikukaitse hõlmab välisriikide kaitseministrite, välisriikide relvajõudude juhtkonna, Põhja-Atlandi Lepingu Organisatsiooni tsiviil- ja sõjaliste peakorterite juhtkonna, valdkonna eest vastutava ministri ja Kaitseväe juhataja kaitsmist. Lisaks loetletuile võib valdkonna eest vastutav minister vajaduse korral määrata käskkirjaga veel kaitstavaid isikuid.
 
-(1²) Valdkonna eest vastutav minister kehtestab määrusega sõjaväepolitsei kaitstavate isikute kaitse korraldamise alused ja teostamise viisid.
+(1²) Isikukaitse korraldamise alused ja osutamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Sõjaväepolitsei õigused ja kohustused oma ülesannete täitmisel sätestab seadus.
+(2) [Kehtetu]
+
+(3) Käesoleva paragrahvi lõikes 1 nimetatud põhiülesannete täitmise eest vastutav struktuuriüksus sätestatakse Kaitseväe põhimääruses.

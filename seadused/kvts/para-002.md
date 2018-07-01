@@ -12,7 +12,7 @@
 
 - 4) tegevteenistuses olev üle 60-aastane isik, kes ei ole ületanud piirvanust;
 
-- 5) piirvanuse ületanud tegevväelane, kes on Kaitseväe juhataja, Kaitseväe juhataja asetäitja, Kaitseväe peastaabi ülema, väeliigi ülema, väejuhatuse ülema või luurekeskuse ülema ametikohal, kuni ametikohalt vabastamiseni.
+- 5) piirvanuse ületanud tegevväelane, kes on Vabariigi Valitsuse või valdkonna eest vastutava ministri nimetataval ametikohal, kuni ametikohalt vabastamiseni.
 
 (3) Kutsealune on 17–27-aastane (kaasa arvatud) meessoost isik kuni aja- või asendusteenistusse asumiseni või aja- või asendusteenistusse asumisest vabastamiseni.
 

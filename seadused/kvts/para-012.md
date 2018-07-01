@@ -12,6 +12,8 @@
 
 - 2) sõduri, allohvitseri ja ohvitseri põhiliigi ametikohtadeks.
 
+(4¹) Sõjaväelise auastmega rahuaja ametikoha võib ette näha Kaitseväe alaliselt tegutseva struktuuriüksuse või Kaitseliidu struktuuriüksuse koosseisus. Sõjaväelise auastmega sõjaaja ametikoht on Kaitseväe sõjaaja üksuses olev ametikoht.
+
 (5) Kaitseväes olevale sõjaväelise auastmega rahuaja ametikohale (edaspidi rahuaja ametikoht) võib nimetada ainult ajateenija ja tegevväelase, Kaitseliidus olevale rahuaja ametikohale võib nimetada ainult tegevväelase.
 
 (6) Kaitseväes olevale sõjaväelise auastmega sõjaaja ametikohale (edaspidi sõjaaja ametikoht) võib nimetada iga kaitseväekohustuslase, välja arvatud kutsealuse ja asendusteenistuja, kui seadus ei sätesta teisiti. Sõjaaja ametikohale nimetab isiku Kaitseväe juhataja või tema volitatud isik.
