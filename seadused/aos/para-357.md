@@ -1,3 +1,3 @@
-# § 357.
+# § 357. Hüpoteegi laienemine juurdeliidetud kinnisasjale
 
 [Kehtetu]
