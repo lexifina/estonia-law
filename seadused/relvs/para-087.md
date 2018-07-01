@@ -1,6 +1,6 @@
 # § 87. Laskemoona müük lasketiirus
 
-(1) Laskemoona võib lasketiirus müüa isik, kellel on tegevusluba laskemoona müügiks.
+(1) Laskemoona võib lasketiirus või laskepaigas müüa isik, kellel on tegevusluba laskemoona müügiks.
 
 (2) Laskemoona võib müüa relvaomanikule või -valdajale relvaloa alusel käesoleva seaduse § 46 lõikes 5 kehtestatud koguses.
 

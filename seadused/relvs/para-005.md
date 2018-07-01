@@ -6,7 +6,7 @@
 
 - 1) esitada taotlus päritud relva kohta relvaloa saamiseks;
 
-- 2) esitada taotlus päritud relva laskekõlbmatuks muutmiseks või käesoleva seaduse alusel kehtestatud laskekõlbmatusnõuetele vastavuse tuvastamiseks;
+- 2) esitada taotlus päritud relva laskekõlbmatuks muutmiseks või selle laskekõlbmatusnõuetele vastavuse tuvastamiseks;
 
 - 3) võõrandada päritud relv ja laskemoon käesoleva seadusega kehtestatud korras.
 

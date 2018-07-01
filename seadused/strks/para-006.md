@@ -18,4 +18,4 @@
 
 (9) Teenuse osutamise korral esitatakse vajalikud dokumendid või teave järelevalveasutuse nõudmisel.
 
-(10) Käesoleva seaduse § 5 lõikes 2 sätestatud loale kauba veoks ja teenuse osutamiseks kohaldatakse litsentsi kohta sätestatut.
+(10) Käesoleva seaduse § 5 lõikes 2 sätestatud loale kohaldatakse litsentsi kohta sätestatut.

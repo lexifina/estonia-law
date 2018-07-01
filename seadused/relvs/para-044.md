@@ -1,6 +1,6 @@
 # § 44. Soetamisloa või relvaloa kehtivuse lõppemise, peatamise või kehtetuks tunnistamise tagajärjed
 
-(1) Pärast soetamisloa või relvaloa kehtivuse lõppemist, peatamist või kehtetuks tunnistamist on loa omaja, vastava relva omanik, valdaja või muu isik, kelle valduses on vastav luba, Euroopa tulirelvapass, relv ja selle laskemoon, kohustatud need hiljemalt loa kehtivuse viimasel tööpäeval või kehtetuks tunnistamise või kehtivuse peatamise otsuse teatavakstegemisele järgneval tööpäeval üle andma politseile. Juriidilise isiku relva ja laskemoona võib jätta politsei poolt pitseeritud juriidilise isiku relvahoidlasse.
+(1) Pärast soetamisloa või paberil relvaloa kehtivuse lõppemist, peatamist või kehtetuks tunnistamist on loa omaja, vastava relva omanik, valdaja või muu isik, kelle valduses on vastav luba, Euroopa tulirelvapass, relv ja selle laskemoon, kohustatud need hiljemalt loa kehtivuse viimasel tööpäeval või kehtetuks tunnistamise või kehtivuse peatamise otsuse teatavakstegemisele järgneval tööpäeval üle andma politseile. Juriidilise isiku relva ja laskemoona võib jätta politsei poolt pitseeritud juriidilise isiku relvahoidlasse.
 
 (2) Paralleelrelvaloa kehtivuse lõppemisel, peatamisel või kehtetuks tunnistamisel peab paralleelrelvaloa omaja käesoleva paragrahvi lõikes 1 sätestatud tähtaja jooksul tagastama relva ja laskemoona selle omanikule ning paralleelrelvaloa politseile. Juhul kui relva ja laskemoona ei ole võimalik relva ja laskemoona omanikule tagastada, antakse need hoiule politseisse.
 

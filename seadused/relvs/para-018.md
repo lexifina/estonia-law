@@ -10,15 +10,17 @@
 
 - 3¹) tääknuga;
 
+- 3²) torketääk;
+
 - 4) allveenuga;
 
 - 5) spordiotstarbeline vehklemisrelv (epee, espadron, florett jt);
 
 - 6) ajaloolise kultuuri-, võitlus- või sporditraditsiooniga seonduv külmrelv (mõõk, pistoda, rapiir jt) või selle koopia;
 
-- 7) amb tõmbejõuga kuni 75 kg (kaasa arvatud);
+- 7) amb;
 
-- 8) sportvibu tõmbejõuga kuni 45 kg (kaasa arvatud);
+- 8) sportvibu;
 
 - 9) allveerelv.
 

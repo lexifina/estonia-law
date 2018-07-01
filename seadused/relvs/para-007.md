@@ -6,7 +6,7 @@
 
 - 1) esitada avaldus omandatud relva kohta relvaloa saamiseks;
 
-- 2) esitada taotlus relva laskekõlbmatuks muutmiseks või käesoleva seaduse alusel kehtestatud laskekõlbmatusnõuetele vastavuse tuvastamiseks;
+- 2) esitada taotlus relva laskekõlbmatuks muutmiseks või selle laskekõlbmatusnõuetele vastavuse tuvastamiseks;
 
 - 3) võõrandada relv ja laskemoon kolme kuu jooksul käesoleva seadusega kehtestatud korras.
 

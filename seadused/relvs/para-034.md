@@ -1,6 +1,6 @@
 # § 34. Relvaluba
 
-(1) Politsei- ja Piirivalveamet väljastab relvaloa ametniku suulise otsuse alusel isikule:
+(1) Politsei- ja Piirivalveamet väljastab relvaloa paberil või elektrooniliselt ametniku suulise otsuse alusel isikule:
 
 - 1) kes on Politsei- ja Piirivalveametile esitanud käesoleva seaduse § 35 lõikes 2 sätestatud dokumendid;
 
@@ -8,7 +8,7 @@
 
 - 3) kes on sooritanud käesoleva seaduse § 35 lõikes 5 sätestatud eksami.
 
-(2) Füüsilise isiku relvaluba annab selle omajale õiguse relvaloale kantud relva ja selle laskemoona ning helisummuti ja lasersihiku käitlemiseks käesoleva seaduse ning selle alusel antud õigusaktidega kehtestatud tingimustel ja korras. Relvaluba, millele on kantud vaid relva liik, annab selle omajale õiguse soetada kasutusse andmise üleandmise-vastuvõtmise akti alusel kasutusse võetud relva laskemoona. Soetatava laskemoona ühekordne kogus ei tohi ületada käesoleva seaduse § 46 lõikes 5 nimetatud kogust.
+(2) Füüsilise isiku relvaluba annab selle omajale õiguse käidelda relvaloale kantud relva või sama liiki relva ja selle laskemoona ning helisummutit ja lasersihikut käesoleva seaduse ning selle alusel kehtestatud õigusaktidega sätestatud tingimustel ja korras. Relvaluba, millele on kantud vaid relva liik, annab selle omajale õiguse soetada relva kasutusse andmise üleandmise-vastuvõtmise akti alusel kasutusse võetud relva laskemoona.
 
 (2¹) Füüsilise isiku relvaloale kantakse isiku registreeritud relv ja temale lubatud relva liik tulenevalt käesoleva seaduse § 11 punktidest 1–5 ja § 12 lõike 1 punktidest 1–3.
 
@@ -16,7 +16,7 @@
 
 (4) Paralleelrelvaluba antakse ühele või kahele füüsilisele isikule juhul, kui relvaomanik on andnud kirjaliku nõusoleku temale kuuluva relva kasutamiseks konkreetselt näidatud isiku või isikute poolt.
 
-(5) Relva andmisel paralleelrelvaloa omaja valdusse koostatakse akt relva üleandmise-vastuvõtmise kohta, näidates selles relva vastuvõtmise koha, kuupäeva ja kellaaja. Akt koostatakse kahes eksemplaris, millest üks jääb relva üleandjale, teine vastuvõtjale. Relva tagastamisel omanikule koostatakse analoogne akt.
+(5) [Kehtetu]
 
 (6) Juriidilise isiku relvaluba annab selle omajale õiguse vastava laskemoona ja helisummuti soetamiseks, relva, helisummuti ja laskemoona hoidmiseks ja edasitoimetamiseks (veoks) ning õiguse anda relva ja laskemoona oma töötajale või relva, helisummutit ja laskemoona Eesti laskespordiorganisatsiooni (edaspidi laskespordiorganisatsioon) liikmele kandmiseks käesoleva seaduse ning selle alusel antud õigusaktidega kehtestatud korras ja tingimustel.
 
