@@ -1,1 +1,3 @@
-# § 136. Ühisveevärgi ja -kanalisatsiooni seaduse muutmine
+# § 136.
+
+[Käesolevast tekstist välja jäetud.]
