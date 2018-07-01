@@ -6,10 +6,12 @@
 
 (3) Relva, selle olulise osa ja osa ning laskemoona sissevedu, väljavedu ja ajutine väljavedu toimub käesoleva seaduse, tolliseaduse, strateegilise kauba seaduse ning kultuuriväärtuste väljaveo, ekspordi ja sisseveo seaduse ning nende alusel kehtestatud õigusaktidega kehtestatud korras.
 
-(4) Tsiviilrelva, selle olulise osa ja laskemoona võib käesoleva seaduse kohaselt sisse ja ajutiselt välja vedada üksnes eriloa alusel. Eriloa väljastab seda taotlevale isikule Politsei- ja Piirivalveamet.
+(4) Tsiviilrelva, selle olulise osa ja laskemoona võib käesoleva seaduse kohaselt sisse ja ajutiselt välja vedada üksnes eriloa alusel. Eriloa väljastab seda taotlevale isikule Politsei- ja Piirivalveamet, välja arvatud käesoleva seaduse § 59² lõikes 2 sätestatud juhul.
 
-(5) Eriloa väljastamise ja vormistamise korra, eriloa alusel Eestisse sisse- ja Eestist ajutiselt väljaveetavate relvade, tulirelva olulise osa ja laskemoona nomenklatuuri ning eriloa vormi kehtestab valdkonna eest vastutav minister määrusega.
+(5) Eriloa alusel Eestisse sisse- ja Eestist ajutiselt väljaveetavate relvade, tulirelva oluliste osade ning laskemoona nomenklatuuri ja eriloa vormi kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Sõjalise relva sissevedu ning tsiviilrelva, sõjalise relva ja tsiviilkäibes keelatud relva, selle olulise osa või osa ning laskemoona väljavedu, transiit ja teenuse osutamine toimub strateegilise kauba seadusega kehtestatud korras, välja arvatud käesoleva seaduse § 60 lõigetes 4–7 sätestatud juhtudel.
+(6) Strateegiliseks kaubaks oleva relva, selle laskemoona ja tsiviilkäibes keelatud relva sissevedu ning tsiviilrelva, strateegiliseks kaubaks oleva relva ja tsiviilkäibes keelatud relva, selle osa, olulise osa ning laskemoona väljavedu, transiit ja vastava teenuse osutamine, samuti sõjalisele lõppkasutajale või sõjaliseks lõppkasutuseks ettenähtud relva, selle osa, olulise osa ja laskemoona sisse- ja väljavedu toimub strateegilise kauba seaduses sätestatud korras, välja arvatud käesoleva seaduse § 60 lõigetes 4–7 sätestatud juhtudel.
 
 (7) Politsei- ja Piirivalveamet saadab kolme tööpäeva jooksul teate relva ajutise väljaveo kohta sihtriigi pädevale asutusele.
+
+(8) Eriloa kaotusest, vargusest, hävimisest või kasutuskõlbmatuks muutumisest peab Politsei- ja Piirivalveametit viivitamata kirjalikult teavitama.

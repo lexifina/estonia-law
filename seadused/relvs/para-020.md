@@ -4,7 +4,7 @@
 
 - 1) tulirelv, mis imiteerib mõne muu eseme kuju;
 
-- 2) sileraudne püss, mille üldpikkus on alla 840 mm või mille iga raua pikkus on alla 450 mm;
+- 2) [Kehtetu]
 
 - 3) tulirelv, mida on võimalik antud relvaliigile tavalist määra ületavalt kokku panna (lükata) või lühendada;
 
@@ -14,11 +14,11 @@
 
 - 6) tulirelv, millel puudub valmistaja markeering;
 
-- 7) eriohtlikkusega tulirelv.
+- 7) eriohtlikkusega relv, sealhulgas sõjarelv.
 
 (2) Tsiviilkäibes keelatud külmrelvad on:
 
-- 1) kasteet, kasteetnuga, torketääk, teleskoopnui, teraspiits, samuti muu spetsiaalselt kehavigastuse tekitamiseks valmistatud ese;
+- 1) kasteet, kasteetnuga, teleskoopnui, teraspiits, samuti muu spetsiaalselt kehavigastuse tekitamiseks valmistatud ese;
 
 - 2) lõike-, torke- või löögirelv, mis imiteerib mõne muu eseme kuju või on peidetud selle sisse;
 
@@ -38,6 +38,6 @@
 
 - 5) õõnsaotsalise kuuliga püstoli- ja revolvripadrun;
 
-- 6) eriohtlikkusega tulirelvade laskemoon.
+- 6) eriohtlikkusega relvade, sealhulgas sõjarelvade laskemoon.
 
 (5) Eriohtlikkusega relvade ja laskemoona liikide loetelu kehtestab valdkonna eest vastutav minister määrusega.

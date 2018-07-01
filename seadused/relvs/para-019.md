@@ -8,9 +8,11 @@
 
 - 3) külmrelvad, välja arvatud § 18 lõike 1 punktides 3–6 ning § 20 lõikes 2 nimetatud külmrelvad;
 
-- 4) heitrelvad, välja arvatud § 18 lõike 1 punktides 7–9 nimetatud heitrelvad;
+- 4) [Kehtetu]
 
 - 5) tulirelvad, välja arvatud § 20 lõikes 1 nimetatud tulirelvad.
+
+(1¹) Piiratud tsiviilkäibega võib olla ka sõjarelv, millele on käesoleva seaduse § 23 kohane tüübikinnitus antud enne 2018. aasta 1. juulit ning mida ei ole nimetatud § 20 lõike 1 punktides 5 ja 7 ega sama paragrahvi lõike 5 alusel kehtestatud loetelus, ning selle laskemoon.
 
 (2) Piiratud tsiviilkäibega relvi võib soetada käesoleva seaduse §-s 32 sätestatud relvasoetamisloa (edaspidi soetamisluba) alusel koos järgneva registreerimisega relvaomaniku või -valdaja nimele, välja arvatud juhul, kui relv soetatakse relvade, tulirelva osade või laskemoona valmistamisega, relvade, tulirelva osade või laskemoona müügiga või relvade ja tulirelva osade ümbertegemise ja parandamise teenuse osutamisega tegelemiseks.
 

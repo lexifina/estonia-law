@@ -25,3 +25,23 @@
 (10) Kui käesoleva paragrahvi lõikes 8 nimetatud isik ei ole relva võõrandanud käesoleva paragrahvi lõigetes 8 või 9 kehtestatud tähtaja jooksul, kuulub see sundvõõrandamisele.
 
 (11) Enne 2013. aasta 1. aprilli kehtinud määrused, mis reguleerivad Kaitseliidu relvade käitlemist ja registreerimist, kehtivad kuni nende kehtetuks tunnistamiseni või Kaitseliidu seaduse alusel vastavate õigusaktide kehtestamiseni niivõrd, kuivõrd nad ei ole vastuolus käesoleva seadusega.
+
+(12) Välismaalane, kellel on Eesti elamisluba või kes elab Eestis elamisõiguse alusel ja kellele on käesoleva seaduse alusel väljastatud relvaluba enne 2018. aasta 1. juulit, võib soetada, omada ja vallata käesoleva seaduse § 29 lõikes 1 loetletud relva relvaloa kehtivuse lõpuni.
+
+(13) Isiku suhtes, kes enne 2018. aasta 1. juulit on üksnes turvalisuse tagamise otstarbel soetanud enam kui kaheksa tulirelva, rakendatakse käesoleva seaduse § 29 lõikes 1 sätestatud nõuet alates 2019. aasta 1. juulist.
+
+(14) Käesoleva seaduse § 38 lõikes 2 sätestatud relvaloa nõue ei kehti isiku kohta, kes on enne 2018. aasta 1. juulit määratud vastutavaks isikuks juriidilise isiku kirjaliku otsusega.
+
+(15) Isik, kellele kuulub relv, mis on muudetud laskekõlbmatuks ja millele on väljastatud laskekõlbmatust kinnitav dokument enne 2018. aasta 1. juulit, esitab laskekõlbmatu relva teenistus- ja tsiviilrelvade riiklikusse registrisse kandmiseks Politsei- ja Piirivalveametile hiljemalt 2019. aasta 1. juulil avalduse, milles märgitakse relva omaniku andmed, sealhulgas füüsilise isiku ees- ja perekonnanimi, isikukood või selle puudumisel sünniaeg, elukoht ja telefoninumber, juriidilise isiku puhul nimi, registrikood või registreerimisnumber, aadress ja telefoninumber ning laskekõlbmatu relva liik, mark, mudel ja markeering, ning lisab avaldusele laskekõlbmatust kinnitava dokumendi koopia. Teenistus- ja tsiviilrelvade riiklikusse registrisse sellise kande tegemise eest riigilõivu ei tasuta.
+
+(16) Isik, kes esitab Politsei- ja Piirivalveametile hiljemalt 2019. aasta 1. juulil laskekõlbmatust kinnitava dokumendita laskekõlbmatu relva teenistus- ja tsiviilrelvade riiklikusse registrisse kandmiseks, peab relva andma üle Politsei- ja Piirivalveametile ning sellest kolme kuu jooksul:
+
+- 1) esitama taotluse relva laskekõlbmatuks muutmiseks või laskekõlbmatusnõuetele vastavuse tuvastamiseks või
+
+- 2) võõrandama relva käesoleva seadusega kehtestatud korras.
+
+(17) Kui käesoleva paragrahvi lõikes 16 nimetatud isik ei ole Politsei- ja Piirivalveametile üle antud relva võõrandanud, laskekõlbmatuks muutnud või selle laskekõlbmatusnõuetele vastavust tuvastanud kolme kuu jooksul, peab relva hävitama käesoleva seaduse §-s 83 sätestatud korras.
+
+(18) Kohalik omavalitsus, kes on enne 2018. aasta 1. juulit andnud nõusoleku rajada lasketiir või laskepaik, teavitab Politsei- ja Piirivalveametit tema territooriumil asuvatest lasketiirudest ja laskepaikadest hiljemalt 2018. aasta 1. detsembril.
+
+(19) Käesoleva seaduse 2018. aasta 1. juulil jõustunud § 24 lõike 2 redaktsiooni kohaldatakse alates 2021. aasta 1. jaanuarist.
