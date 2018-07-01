@@ -14,7 +14,7 @@
 
 (2¹) Sõjaväepolitsei võib kohaldada korrakaitseseaduse §-des 30, 32, 44 ja 47 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud korras, kui need on vajalikud kaitstava isiku ohutuse tagamiseks.
 
-(2²) Sõjaväepolitsei võib isiku kinni pidada, kui see on vältimatu kaitstava isiku elu või kehalist puutumatust ähvardava vahetu ohu tõrjumiseks. Kinnipeetud isik tuleb viivitamata üle anda politseile.
+(2²) Sõjaväepolitsei võib isiku kinni pidada, kui see on vältimatu kaitstava isiku elu või kehalist puutumatust ähvardava vahetu ohu tõrjumiseks. Kinnipeetud isik tuleb viivitamata üle anda Politsei- ja Piirivalveametile.
 
 (2³) Sõjaväepolitsei järgib käesoleva paragrahvi lõigetes 2¹ ja 2² nimetatud meetmete kohaldamisel järgmisi põhimõtteid:
 

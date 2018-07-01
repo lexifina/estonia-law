@@ -1,6 +1,6 @@
 # § 46². Riigiasutuste lennundusjulgestusalased ülesanded ja vastutus
 
-(1) Kaitseministeeriumi valitsemisalas korraldab lennundusjulgestusalast tegevust Õhuväe Staap.
+(1) Kaitseministeeriumi valitsemisalas korraldab lennundusjulgestusalast tegevust Kaitsevägi.
 
 (2) Lennuväljadel või kopteriväljakutel, mida kasutavad ühiselt riiklik ja tsiviillennundus, töötab lennuvälja või kopteriväljaku käitaja välja ühised lennundusjulgestuse meetmed.
 

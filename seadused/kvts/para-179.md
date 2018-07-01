@@ -4,7 +4,7 @@
 
 (2) Distsiplinaarmenetluse algatab distsiplinaarsüüteo toime pannud kaitseväelase vahetu või otsene ülem või distsiplinaarsüüteo toimepanemiskoha järgne ülem.
 
-(3) Sõjaväepolitsei ülem võib algatada distsiplinaarmenetluse distsiplinaarsüüteo tehiolude keerukuse tõttu või distsiplinaarmenetluse tulemuse mõju tõttu Kaitseväele või Kaitseliidule.
+(3) Lisaks käesoleva paragrahvi lõikes 2 sätestatule võib distsiplinaarmenetluse algatada sõjaväepolitsei põhiülesannete täitmise eest vastutava struktuuriüksuse ülem.
 
 (4) Distsiplinaarmenetluse algatanud isiku otsene ülem võib oma menetlusse võtta iga talle alluva isiku läbiviidava distsiplinaarmenetluse.
 

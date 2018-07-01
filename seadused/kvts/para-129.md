@@ -1,7 +1,7 @@
-# § 129. Kaitseväe juhataja, Kaitseväe juhataja asetäitja, Kaitseväe peastaabi ülema, väeliigi ülema, väejuhatuse ülema ja luurekeskuse ülema põhipalk
+# § 129. Vabariigi Valitsuse või valdkonna eest vastutava ministri poolt nimetatud tegevväelase põhipalk
 
-(1) Kaitseväe juhataja põhipalga suuruse kehtestab Vabariigi Valitsus korraldusega.
+(1) [Kehtetu]
 
 (2) Kaitseväe juhatajale ei maksta muutuvpalka.
 
-(3) Kaitseväe juhataja asetäitja, Kaitseväe peastaabi ülema, väeliigi ülema, väejuhatuse ülema ja luurekeskuse ülema põhipalga määrab valdkonna eest vastutav minister käskkirjaga.
+(3) Kui tegevväelase nimetab rahuaja ametikohale Vabariigi Valitsus või valdkonna eest vastutav minister, määrab tema põhipalga valdkonna eest vastutav minister käskkirjaga.

@@ -6,7 +6,7 @@
 
 (3) Joobeseisundit kontrollitakse ning see tuvastatakse korrakaitseseaduses kehtestatud korras.
 
-(4) Kaitseväelase joobeseisundi kontrollimise õigus on tegevväelasel ja politseiametnikul. Joobeseisundi tuvastamise õigus on politseiametnikul.
+(4) Kaitseväelase joobeseisundi kontrollimise õigus on tegevväelasel, sõjaväepolitsei ülesandeid täitval ametnikul ja politseiametnikul. Joobeseisundi tuvastamise õigus on politseiametnikul.
 
 (5) Tegevväelase joobeseisundi tuvastamisel loetakse joobeseisundi kontrollimise päeval tegevteenistussuhe peatunuks käesoleva seaduse § 131 lõike 1 punkti 8 tähenduses ning selle päeva eest tegevväelasele palka ja seadusega ettenähtud lisatasusid ei maksta.
 

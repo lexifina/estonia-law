@@ -11,3 +11,7 @@
 (5) Tegevväelasele ei maksta lisatasu ega toetust, mille maksmise õigus ei tulene seadusest.
 
 (6) Suunatud tegevväelasele maksab palka või töötasu suunamiskoha asutus asutuses kehtiva korra järgi.
+
+(7) Tegevväelase pikaajalises välislähetuses viibimise ajaks määratakse põhipalk ja makstakse palka vastavalt avaliku teenistuse seaduses sätestatud korrale.
+
+(8) Käesoleva paragrahvi lõikes 7 sätestatud juhul määratakse tegevväelasele välislähetuse ajaks tema rahuaja ametikoha palgaaste.

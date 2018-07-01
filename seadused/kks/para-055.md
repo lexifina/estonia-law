@@ -10,4 +10,4 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud alusel kinni peetud isik tuleb viivitamata juhatada julgeolekualalt välja ja vabastada.
 
-(3) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 sätestatud alusel kinni peetud isik tuleb viivitamata üle anda politseile.
+(3) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 sätestatud alusel kinni peetud isik tuleb viivitamata üle anda Politsei- ja Piirivalveametile, välja arvatud juhul, kui süüteo kohtuväliseks menetlejaks on Kaitsevägi.

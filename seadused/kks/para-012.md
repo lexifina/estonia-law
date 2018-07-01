@@ -1,7 +1,15 @@
 # § 12. Kaitseväe ülesehitus
 
-(1) Kaitseväe ülesehitus, struktuuriüksuste põhiülesanded, paiknemine ning väeliikide ja struktuuriüksuste ülemate õigused ning kohustused määratakse kindlaks Kaitseväe põhimääruses, mille kehtestab Vabariigi Valitsus.
+(1) Kaitseväe põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
-(2) Kaitseväe struktuuriüksused on Kaitseväe peastaap, õhuväe staap, väeüksused, sõjaväepolitsei, Kaitseväe Ühendatud Õppeasutused, NATO küberkaitsekoostöö keskuse Eesti kontingent, luurekeskus, toetuse väejuhatus ja erioperatsioonide väejuhatus.
+(2) [Kehtetu]
 
-(3) Alaliselt tegutsevate struktuuriüksuste põhimäärused kehtestab Kaitseväe juhataja.
+(3) [Kehtetu]
+
+(4) Kaitseväe põhimääruses sätestatakse muu hulgas:
+
+- 1) alaliselt tegutsevad struktuuriüksused;
+
+- 2) sõjaaja üksused.
+
+(5) Konkreetse eesmärgi täitmiseks võib Kaitseväe juhataja kehtestatud korras moodustada ajutisi üksusi.

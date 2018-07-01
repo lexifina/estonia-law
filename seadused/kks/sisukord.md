@@ -16,4 +16,6 @@
 
 6¹. peatükk KAITSEVÄE AKTSIISILADU
 
+6². peatükk VASTUTUS
+
 7. peatükk RAKENDUSSÄTTED
