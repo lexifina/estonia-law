@@ -9,3 +9,5 @@
 - 2) vedu toimub ühelt ja samalt radioaktiivsete jäätmete omajalt samale vastuvõtjale ning veo dokumendid on kooskõlastanud ja väljastanud samad pädevad asutused;
 
 - 3) vedu toimub samade piiripunktide ja samade läbiveoriikide kaudu.
+
+(3) Radioaktiivsete jäätmete veoks kiirgustegevusloa (edaspidi veoluba) taotlus esitatakse Keskkonnaametile elektrooniliselt digitaalselt allkirjastatuna.

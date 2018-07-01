@@ -12,6 +12,8 @@
 
 - 5) kiirgusohutushinnang, mis annab ülevaate inimese kaitse ja kiirgusallika ohutusega seotud kiirgustegevuse aspektidest, sealhulgas kasutatavatest kaitse- ja ohutusmeetmetest ning nii normaalsetes töötingimustes kui ka avarii- ja püsikiirituse olukorras kiirgustöötajatele ja elanikele põhjustatavatest potentsiaalsetest hinnatavatest doosidest, ning millele on lisatud andmed kiirgusohutuse tagamiseks võetavate meetmete kohta;
 
+- 5¹) mõõduka ja suure ohuga kiirgustegevuse puhul kiirgustöötaja aastase ekvivalent- või efektiivdoosi ja elaniku efektiivdoosi piirangud kavandatud kiirgustegevuse korral normaalsetes töötingimustes;
+
 - 6) suure ohuga kiirgustegevuse korral avariikiirituse olukorras tegutsemise plaan, mis põhineb potentsiaalse kiirituse hinnangul;
 
 - 7) andmed radioaktiivse aine, seda sisaldava seadme ning radioaktiivsete jäätmete ohutustamiseks vajaliku finantstagatise kohta;
@@ -28,4 +30,4 @@
 
 (3) Kui kiirgustegevusluba taotletakse radioaktiivse aine Eesti Vabariiki sisseveoks riigist, mis ei ole Euroopa Liidu liikmesriik, või Eestist väljaveoks riiki, mis ei ole Euroopa Liidu liikmesriik, esitab loa taotleja keskkonnaseadustiku üldosa seaduse § 42 lõike 1 punktides 1, 2, 5 ja 6 nimetatud andmed ning radioaktiivset ainet iseloomustavad andmed.
 
-(4) Kiirgustegevusloa taotlusele esitatavad täpsustatud nõuded ja taotluse vormid kehtestab valdkonna eest vastutav minister määrusega.
+(4) Kiirgustegevusloa taotlusele esitatavad täpsustatud nõuded ja taotluse andmete nimistud kehtestab valdkonna eest vastutav minister määrusega.

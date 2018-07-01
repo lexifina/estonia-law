@@ -26,4 +26,6 @@
 
 - 3) kasutusest kõrvaldatud kiirgusallika nõuetekohane kiirgusohutusalane haldamine selle üleandmiseni tootjale, teisele kiirgustegevusluba omavale isikule või radioaktiivsete jäätmete ladustuskohta.
 
-(3) Kiirgustegevusloa vormid kehtestab valdkonna eest vastutav minister määrusega.
+(2¹) Kiirgustegevusluba ja selle andmise otsus vormistatakse keskkonnaotsuste infosüsteemi kaudu digitaalselt allkirjastatuna.
+
+(3) Kiirgustegevusloa andmete nimistud kehtestab valdkonna eest vastutav minister määrusega.
