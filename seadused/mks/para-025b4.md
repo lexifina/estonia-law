@@ -14,6 +14,8 @@
 
 - 6) käesoleva seaduse § 25¹ lõikes 4 või 5 nimetatud töötamise liik;
 
+- 6¹) töötamine riigikaitselise töökohustusega ameti- või töökohal;
+
 - 7) ametinimetus ja töökoha aadress, kui tegemist on kolmanda riigi kodakondsust või määratlemata kodakondsust omava isikuga, kes elab Eestis töötamist lubava tähtajalise elamisloa alusel, või kolmanda riigi kodakondsust või määratlemata kodakondsust omava isikuga, kes viibib Eestis viisa või viisavabaduse alusel ja kellel on õigus lühiajaliselt Eestis töötada;
 
 - 8) töötamise peatumise algus- ja lõppkuupäev ning peatumise alus;
