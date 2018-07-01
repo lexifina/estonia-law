@@ -12,6 +12,8 @@
 
 - 3. jagu Ümberkruntimine
 
+- 4. jagu Riigi maakorraldus
+
 4. peatükk Vaidluste lahendamine
 
 5. peatükk Lõppsätted

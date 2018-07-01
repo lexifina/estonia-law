@@ -1,7 +1,9 @@
 # § 55. Piiratud asjaõiguste kannete ülekandmine jagamisel
 
-(1) Piiratud asjaõigusega koormatud kinnistu jagamisel jäetakse vastav kanne endises registriosas püsima ja ühtlasi tehakse kanne ka uude registriossa, kui kinnistu omaniku ja puudutatud isiku vahelise notariaalselt tõestatud kokkuleppega ei ole määratud teisiti.
+(1) Kui jagatakse piiratud asjaõigusega koormatud kinnistut, mille piiratud asjaõiguse esemeks on kinnistu tervikuna, jäetakse kanne endises registriosas püsima ja tehakse kanne ka uude registriossa.
+
+(1¹) Kui piiratud asjaõiguse esemeks on jagatava kinnistu osa, jäetakse piiratud asjaõiguse kanne vastavas registriosas kehtima või tehakse vastavasse uude registriossa uus kanne.
 
 (2) [Kehtetu]
 
-(3) Kinnistute jagamisel tuleb kinnistusosakonnale esitada asjaõigusseaduse §-s 356 sätestatud kokkulepe.
+(3) [Kehtetu]

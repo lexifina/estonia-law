@@ -16,6 +16,6 @@
 
 (8) Kohaliku omavalitsuse eriplaneeringu kehtestamisest teatamisel tuleb anda lühikokkuvõte kohaliku omavalitsuse eriplaneeringu sisu kohta, sealhulgas selle kohta, milliseks võivad kujuneda kohaliku omavalitsuse eriplaneeringu elluviimisega eeldatavalt kaasneda võivad majanduslikud, sotsiaalsed ja kultuurilised mõjud ning mõju looduskeskkonnale.
 
-(9) Kohaliku omavalitsuse eriplaneeringu koostamise korraldaja teatab kohaliku omavalitsuse eriplaneeringu kehtestamisest 14 päeva jooksul käesoleva seaduse § 99 lõigetes 1 ja 2 ning § 112 lõigetes 1 ja 2 nimetatud isikutele ja asutustele.
+(9) Kohaliku omavalitsuse eriplaneeringu koostamise korraldaja teatab kohaliku omavalitsuse eriplaneeringu kehtestamisest 14 päeva jooksul käesoleva seaduse § 99 lõigetes 1 ja 2 ning § 112 lõigetes 1 ja 2 nimetatud isikutele ja asutustele. Samuti teavitatakse kinnisasja omanikku, kelle kinnisasi või selle osa on vaja kohaliku omavalitsuse eriplaneeringu elluviimiseks avalikes huvides omandada, sealhulgas sundvõõrandada, või selle suhtes sundvaldus seada.
 
 (10) Kui kohaliku omavalitsuse eriplaneering sisaldab ettepanekut maakonnaplaneeringu muutmiseks ja valdkonna eest vastutav minister on tehtud ettepanekuga nõustunud, kantakse muudatus maakonnaplaneeringusse 30 päeva jooksul kohaliku omavalitsuse eriplaneeringu kehtestamisest arvates. Muudatuste sissekandmisel tuleb maakonnaplaneeringu juures viidata, millises ulatuses on planeeringut muudetud, või tehnilise võimaluse korral kanda kavandatud muudatused maakonnaplaneeringu kaardile ja seletuskirja.

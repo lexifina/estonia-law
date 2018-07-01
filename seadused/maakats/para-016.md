@@ -1,7 +1,19 @@
 # § 16. Katastriüksuse moodustamine
 
-(1) Katastriüksuse moodustamiseks teostab vannutatud maamõõtja või vastavat litsentsi omav isik maaomaniku lihtkirjaliku avalduse alusel katastrimõõdistamised. Vannutatud maamõõtja või vastavat litsentsi omav isik koostab õigusaktis sätestatud korras katastriüksuse moodustamise toimiku, mille ta esitab õigusaktis sätestatud korras katastripidajale katastriüksuse registreerimiseks.
+(1) Katastriüksuse moodustamiseks taotleb kinnisasja omanik või seaduses sätestatud isik katastrimõõdistamise tingimusi. Katastripidaja väljastatud tingimuste alusel tellib kinnisasja omanik maamõõtjalt katastrimõõdistamise. Maamõõtja esitab katastrimõõdistamise andmed katastripidajale elektrooniliselt.
 
-(2) Katastrimõõdistamisi teostav vannutatud maamõõtja või vastavat litsentsi omav isik vastutab tema poolt teostatud mõõdistamise ning koostatud katastriüksuse moodustamise toimiku õigsuse ja seaduslikkuse eest.
+(2) Maamõõtja vastutab tema teostatud mõõdistamise andmete õigsuse ja katastrimõõdistamise seaduslikkuse eest.
 
-(3) Katastriüksuse minimaalsuuruseks on 30 m². Minimaalsuurusest väiksema katastriüksuse võib moodustada kohaliku omavalitsuse volikogu otsusega.
+(3) Katastripidaja määrab katastriüksuse moodustamise viisi ja vajaduse korral katastrimõõdistamise tingimused, sealhulgas katastrimõõdistamise ulatuse, ning mõõdistamise tulemuste esitamise tingimused ja vormi.
+
+(4) Katastripidaja teeb maamõõtjale kättesaadavaks puudutatud katastriüksuste kinnistusraamatusse kantud omanike andmed ja rahvastiku- või äriregistrisse kantud elukoha või asukoha ja elektronposti aadressid.
+
+(5) Katastripidaja võib lubada katastriüksuse osalist mõõdistamist, lähtudes katastrimõõdistamise eesmärgist, puudutatud katastriüksuste moodustamise alusandmete kvaliteedist ja muudest tähtsust omavatest asjaoludest.
+
+(6) Katastripidajal on õigus maakorraldustoimingute käigus kinnisasja omaniku taotluse alusel moodustada katastriüksusi ilma katastrimõõdistamiseta juhul, kui selleks ei ole vaja määrata maastikul uut piiripunkti ning seda võimaldavad puudutatud katastriüksuste alusandmete kvaliteet ja muud tähtsust omavad asjaolud.
+
+(7) Katastripidaja moodustab katastriüksuse esitatud mõõdistusandmete ja olemasolevate katastriandmete alusel ning määrab selle pindala piiripunktide andmete alusel ja kõlvikud kõlvikukaardi andmete alusel.
+
+(8) Katastripidajal on õigus uute mõõdistamisandmete alusel otsustada kõikide puudutatud katastriüksuste piiripunktide andmete muutmine, määrata piiripunktide andmete alusel puudutatud katastriüksuste pindala ja kõlvikukaardi andmete alusel kõlvikud. Puudutatud katastriüksuste andmete muutmise otsustamisel tuleb arvestada katastriüksuse alusandmete kvaliteeti ja muid tähtsust omavaid asjaolusid.
+
+(9) Katastriüksuse moodustamise taotluse ja sellega seotud andmete esitamine, katastrikande tegemiseks esitatavate dokumentide loetelu ja katastrimõõdistamise tingimuste väljastamine reguleeritakse katastriüksuse moodustamise korraga, mille kehtestab valdkonna eest vastutav minister määrusega.

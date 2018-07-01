@@ -58,7 +58,7 @@
 
 - 28) maaparandussüsteemide asukoha ja nendest tekkivate kitsenduste määramine;
 
-- 29) käesolevas lõikes nimetatud ülesannete elluviimiseks sundvõõrandamise või sundvalduse seadmise vajaduse märkimine;
+- 29) käesolevas lõikes nimetatud ülesannete täitmiseks avalikes huvides omandamise, sealhulgas sundvõõrandamise, või sundvalduse seadmise vajaduse märkimine;
 
 - 30) sanitaarkaitsealaga veehaarete asukoha ja nendest tekkivate kitsenduste määramine;
 

@@ -2,7 +2,17 @@
 
 (1) Katastripidaja esitab kohalikule omavalitsusorganile andmed selle haldusterritooriumil asuvate katastriüksuste pindalades, kõlvikulises koosseisus, maa maksustamishinnas, kitsendustes ja kasutuspiirangutes toimunud muudatustest mitte harvem kui kord kvartalis.
 
-(2) Kohalik omavalitsusorgan esitab katastripidajale andmed tema poolt kinnitatud katastriüksuse sihtotstarbe, üldplaneeringu, kohaliku omavalitsuse eriplaneeringu, detailplaneeringu ja maakorralduskava, seadusjärgsete ja teiste kitsenduste muudatuste ning teiste katastri andmeid muutvate otsuste vastuvõtmise kohta mitte harvem kui kord kvartalis, kui seaduses ei ole ette nähtud teisiti.
+(2) Kui seaduses ei ole sätestatud teisiti, esitab kohalik omavalitsus katastripidajale mitte harvem kui kord kvartalis:
+
+- 1) katastriüksusele määratud koha-aadressi;
+
+- 2) katastriüksusele määratud sihtotstarbe;
+
+- 3) andmed kehtestatud üldplaneeringu, kohaliku omavalitsuse eriplaneeringu ja detailplaneeringu kohta;
+
+- 4) katastriüksuse seadusjärgsete ja teiste kitsenduste muudatused;
+
+- 5) teabe katastri andmeid muutvate otsuste vastuvõtmise kohta.
 
 (3) Käesolevas paragrahvis ettenähtud andmevahetus toimub tasuta.
 

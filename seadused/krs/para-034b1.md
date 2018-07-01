@@ -40,6 +40,8 @@
 
 - 4) notar taotleb vastuväite kandmist kinnistusraamatusse pärast pärimistunnistuse kehtetuks tunnistamist;
 
-- 5) annakusaaja taotleb eelmärke kandmist kinnistusraamatusse kinnisasjaõiguse üleandmise tagamiseks ja kinnistamisavaldusele on lisatud vastavasisuline annakusaaja tunnistus.
+- 5) annakusaaja taotleb eelmärke kandmist kinnistusraamatusse kinnisasjaõiguse üleandmise tagamiseks ja kinnistamisavaldusele on lisatud vastavasisuline annakusaaja tunnistus;
+
+- 6) maakatastri pidaja taotleb kande tegemist, muutmist või kustutamist ümberkruntimiskava kinnitamise või katastrikande muutmise või parandamise otsuse alusel.
 
 (8) Puudutatud isiku nõusolekut võib asendada jõustunud või viivitamata täitmisele kuuluv kohtulahend, millega on tuvastatud nõusoleku andmise kohustus.

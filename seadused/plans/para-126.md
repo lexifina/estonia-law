@@ -40,7 +40,7 @@
 
 - 19) eraõigusliku isiku kinnisasjal asuva olemasoleva või kavandatava puhkeala avalikult kasutatavaks alaks määramise vajaduse märkimine;
 
-- 20) eespool loetletud ülesannete elluviimiseks sundvõõrandamise või sundvalduse seadmise vajaduse märkimine;
+- 20) käesoleva lõike punktides 1‒19 loetletud ülesannete täitmiseks avalikes huvides omandamise, sealhulgas sundvõõrandamise, või sundvalduse seadmise vajaduse märkimine;
 
 - 21) põhjendatud juhul nendele ehitistele tingimuste seadmine, mille ehitamiseks ei ole detailplaneeringu koostamine nõutav;
 
@@ -62,7 +62,7 @@
 
 - 5) asjakohasel juhul hoonete või olulise avaliku huviga rajatiste suurim lubatud sügavus.
 
-(5) Krundi kasutamise sihtotstarve määrab, millisel otstarbel võib krunti pärast planeeringu kehtestamist kasutada. Krundi kasutamise sihtotstarbe alusel määrab kohalik omavalitsus katastriüksuse sihtotstarbe ja ehitise kasutamise otstarbe. Krundile võib määrata mitu kasutamise sihtotstarvet.
+(5) Krundi kasutamise sihtotstarve määrab, millisel otstarbel võib krunti pärast planeeringu kehtestamist kasutada. Krundi kasutamise sihtotstarbe alusel määrab linna- või vallavalitsus katastriüksuse sihtotstarbe ja ehitise kasutamise otstarbe. Krundile võib määrata mitu kasutamise sihtotstarvet.
 
 (6) Kui detailplaneeringus on krunt määratud, on see katastriüksuse moodustamise alus.
 

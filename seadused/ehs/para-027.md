@@ -36,4 +36,4 @@
 
 - 8) planeeringuala hoonestuslaadi, sealhulgas krundijaotust, kui see on seotud ehitusliku kompleksi ehitamisega, tingimusel et ei muutu planeeringualale esialgselt antud ehitusõigus.
 
-(5) Kui projekteerimistingimuste andmise käigus selgub, et projekteerimistingimuste kehtestamine võib kaasa tuua kinnisasja või selle osa sundvõõrandamise või selle suhtes sundvalduse seadmise vajaduse, teavitab pädev asutus kinnisasja omanikku seitsme päeva jooksul sundvõõrandamise või sundvalduse seadmise vajaduse ilmnemise päevast arvates.
+(5) Kui projekteerimistingimuste andmise käigus selgub, et nende kehtestamine võib kaasa tuua kinnisasja või selle osa avalikes huvides omandamise, sealhulgas sundvõõrandamise, või selle suhtes sundvalduse seadmise vajaduse, teavitab pädev asutus kinnisasja omanikku seitsme päeva jooksul avalikes huvides omandamise, sealhulgas sundvõõrandamise, või sundvalduse seadmise vajaduse ilmnemise päevast arvates.

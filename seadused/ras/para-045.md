@@ -6,7 +6,7 @@ Koha-aadressi struktuurielemendid on:
 
 - 2) omavalitsusüksuse nimi;
 
-- 3) asula nimi, kui asula ei jaotu linnaosadeks, mis on moodustatud enne 2016. aasta 1. juunit, või linnaosa nimi, kui linnaosa on moodustatud enne 2016. aasta 1. juunit;
+- 3) asula nimi, kui asula ei ole samades piirides haldusüksus või linnaosa nimi, kui linnaosa on moodustatud enne 2016. aasta 1. juunit;
 
 - 4) väikekoha nimi;
 

@@ -8,6 +8,6 @@
 
 - 3) Rahandusministeerium kohanimede kohta;
 
-- 4) kohaliku omavalitsuse üksused koha-aadresside määramise, muutmise ja kehtetuks tunnistamise kohta.
+- 4) linna- või vallavalitsused koha-aadresside määramise, muutmise ja kehtetuks tunnistamise kohta.
 
 (2) Vabariigi Valitsus võib käesoleva seaduse § 58 lõikes 1 sätestatud aadressiandmete süsteemi kehtestava määrusega ADS-i infosüsteemile andmete esitajate ringi laiendada.

@@ -14,4 +14,4 @@
 
 (7) Konkurentsiamet teeb käesoleva paragrahvi lõikes 1 nimetatud võrguettevõtjale, kellele Konkurentsiamet lõike 3 alusel teeninduspiirkonda ei määra, teeninduspiirkonna määramata jätmise viivitamata teatavaks. Võrguettevõtja turuluba ja riigiga sõlmitud leping kaotavad kehtivuse teeninduspiirkonna määramata jätmise teate saatmisest alates 90 päeva möödudes.
 
-(8) Konkurentsiametil on õigus kohustada käesoleva paragrahvi lõikes 7 nimetatud võrguettevõtjat tegevust jätkama kooskõlas käesoleva seaduse §-ga 37 ja/või algatada kooskõlas §-ga 100 võrgu või muu sellise vara sundvõõrandamine, mida võrguettevõtja on kasutanud turuloa alusel toimunud tegevuses.
+(8) Konkurentsiametil on õigus kohustada käesoleva paragrahvi lõikes 7 nimetatud võrguettevõtjat tegevust jätkama kooskõlas käesoleva seaduse §-ga 37 ja/või algatada kooskõlas §-ga 100 võrgu või muu sellise vara avalikes huvides omandamine, sealhulgas sundvõõrandamine, mida võrguettevõtja on kasutanud turuloa alusel toimunud tegevuses.

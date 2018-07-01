@@ -18,11 +18,11 @@
 
 - 8) riigi maareserv;
 
-- 9) üleriigilise tähtsusega maardlate maa olemasoleva mäeeraldise piirides, välja arvatud kehtestatud korras rekultiveeritud maa, mille tagastamist taotletakse;
+- 9) [Kehtetu]
 
 - 10) teise isiku ehitise teenindamiseks vajalik maa, millele seatakse hoonestusõigus;
 
-- 11) [kehtetu]
+- 11) [Kehtetu]
 
 - 12) maa, millele seatakse kasutusvaldus vastavalt käesoleva seaduse §-le 34¹;
 

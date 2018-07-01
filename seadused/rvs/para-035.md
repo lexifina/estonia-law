@@ -2,7 +2,7 @@
 
 (1) Riigivara võib otsustuskorras võõrandada vahetamise teel:
 
-- 1) sundvõõrandamisel kinnisasja sundvõõrandamise seaduse alusel;
+- 1) avalikes huvides omandamise, sealhulgas sundvõõrandamise korral kinnisasja avalikes huvides omandamise seaduse alusel;
 
 - 2) kui vahetamine on vajalik avalikul eesmärgil ja riigile kasulik;
 

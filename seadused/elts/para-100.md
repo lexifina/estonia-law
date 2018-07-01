@@ -1,15 +1,15 @@
-# § 100. Sundvõõrandamine
+# § 100. Vara avalikes huvides omandamine
 
-(1) Lisaks kinnisasja sundvõõrandamise seaduse § 3 lõikes 1 sätestatud alustele võib Konkurentsiamet taotleda:
+(1) Lisaks kinnisasja avalikes huvides omandamise seaduses sätestatud alustele võib Konkurentsiamet taotleda järgmise vara või asjaõiguse avalikes huvides omandamist, sealhulgas sundvõõrandamist:
 
-- 1) tegevusloas sätestatud tegevuses kasutatava vara sundvõõrandamist, kui tegevusloa alusel tegutsev isik ei täida jätkamise ettekirjutust;
+- 1) tegevusloas sätestatud tegevuses kasutatav vara, kui tegevusloa alusel tegutsev isik ei täida jätkamise ettekirjutust;
 
-- 2) tegevusloas nimetatud tegevuses kasutatava vara sundvõõrandamist, kui tegevusloa kehtivusaeg on lõppenud või tegevusluba on tunnistatud kehtetuks ja nimetatud varal põhineva tegevuse jätkamine kooskõlas käesoleva seadusega ei ole tagatud ning see võib seada ohtu süsteemi varustuskindluse;
+- 2) tegevusloas nimetatud tegevuses kasutatav vara, kui tegevusloa kehtivusaeg on lõppenud või tegevusluba on tunnistatud kehtetuks ja nimetatud varal põhineva tegevuse jätkamine kooskõlas käesoleva seadusega ei ole tagatud ning see võib seada ohtu süsteemi varustuskindluse;
 
-- 3) võrgu ja selle kasutamist võimaldava piiratud asjaõiguse sundvõõrandamist, kui võrgu omanik ei täida käesoleva seaduse § 64 lõikes 1 ettenähtud kohustust või kui võrgu omanikust või kasutajast võrguettevõtjal ei ole käesoleva seaduse kohast tegevusluba.
+- 3) võrgu ja selle kasutamist võimaldav piiratud asjaõigus, kui võrgu omanik ei täida käesoleva seaduse § 64 lõikes 1 ettenähtud kohustust või kui võrgu omanikust või kasutajast võrguettevõtjal ei ole käesoleva seaduse kohast tegevusluba.
 
-(2) Konkurentsiamet võib käesoleva paragrahvi lõikes 1 sätestatud alustel taotleda sundvõõrandamist üksnes juhul, kui ta on sundvõõrandamise taotluse esitamise kavatsusest teavitanud sundvõõrandamise esemeks oleva vara omanikku ning vara omanik ei ole sundvõõrandamise aluseks olevat asjaolu Konkurentsiameti antud mõistliku tähtaja jooksul kõrvaldanud.
+(2) Konkurentsiamet võib käesoleva paragrahvi lõikes 1 sätestatud alustel taotleda vara avalikes huvides omandamist, sealhulgas sundvõõrandamist, üksnes juhul, kui ta on eelnevalt vara omanikule andnud mõistliku tähtaja asjaolu kõrvaldamiseks ja vara omanik ei ole selle tähtaja jooksul asjaolu kõrvaldanud.
 
-(3) Konkurentsiametil ei ole käesoleva paragrahvi lõikes 2 ettenähtud kohustust juhul, kui selle kohustuse täitmine võib seada ohtu varustuskindluse.
+(3) Konkurentsiametil ei ole käesoleva paragrahvi lõikes 2 ettenähtud tähtaja andmise kohustust juhul, kui selle kohustuse täitmine võib seada ohtu varustuskindluse.
 
-(4) Sundvõõrandamine toimub kinnisasja sundvõõrandamise seaduses sätestatud korras.
+(4) Vara avalikes huvides omandamine, sealhulgas sundvõõrandamine, toimub kinnisasja avalikes huvides omandamise seaduses sätestatud korras. Menetluse läbiviimisel ei pea järgima nimetatud seaduses sätestatud tähtaegu ning vara omanikule ei maksta lisaks tasule täiendavaid hüvitisi.

@@ -1,8 +1,10 @@
-# § 13. Kinnisasja jagamine
+# § 13. Kinnisasja jagamine ja liitmine
 
 (1) Kinnisasja omaniku soovil jagatakse kinnisasi selle olemust rikkumata kaheks või enamaks reaalosaks, kusjuures pärast jagamist on iga osa iseseisev kinnisasi.
 
-(2) Kinnisasja jagamisel koostab maakorralduse läbiviija jagamisplaani, mille kooskõlastab osalistega.
+(1¹) Kinnisasja omaniku soovil liidetakse temale kuuluvad külgnevad kinnisasjad või nende reaalosad üheks kinnisasjaks.
+
+(2) Kinnisasja jagamisel või liitmisel koostatakse jagamis- või liitmisplaan, mis kooskõlastatakse osalistega.
 
 (3) Ühises omandis oleva kinnisasja jagamisel kohaldatakse asjaõigusseaduse kaasomandis oleva asja jagamise sätteid.
 

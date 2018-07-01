@@ -1,23 +1,25 @@
-# § 16¹. Maakorraldustööde tegevuslitsentsi väljaandmine
+# § 16¹. Maakorraldustööde tegemise õigus ja tegevuslitsentsi väljaandmine
 
-(1) Maakorraldustööde tegemise õigus on maakorraldustööde tegevuslitsentsi (edaspidi litsents) omaval isikul.
+(1) Maakorraldustööde tegemise ja katastrimõõdistamise õigus on maakorraldustööde tegevuslitsentsi (edaspidi litsents) omaval füüsilisel isikul ja katastripidajal. Kui maakorraldustööde tegija on katastripidaja, on vastavate erialaste oskustega teenistujal litsentsi omava isiku õigused ja kohustused.
 
-(1¹) Maakorraldustööde tegemise õigus on ka välisriigi kutsekvalifikatsiooni omandanud isikul, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Maa-amet.
+(1¹) Maakorraldustööde ja katastrimõõdistamise tegemise õigus on ka välisriigi kutsekvalifikatsiooni omandanud isikul, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt ja talle on väljastatud litsents. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Maa-amet.
 
-(2) Litsentsi andmiseks moodustatakse Maa-ameti juurde ekspertkomisjon. Komisjoni koosseisu kinnitab Maa-ameti peadirektor. Litsentsi annab välja Maa-ameti peadirektor ekspertkomisjoni ettepanekul. Litsents antakse viieks aastaks. Litsentsi pikendamise järgmiseks kehtivuse perioodiks otsustab litsentsi omava isiku taotlusel tegevuslitsentsi väljaandja ekspertkomisjoni ettepanekul. Litsents ei ole üleantav ning selle üleandmine teisele isikule ja kasutamine teise isiku poolt on keelatud.
+(2) Litsentsi andmiseks moodustatakse Maa-ameti juurde ekspertkomisjon. Komisjoni koosseisu kinnitab Maa-ameti peadirektor. Litsentsi annab välja Maa-amet ekspertkomisjoni ettepanekul. Litsents antakse viieks aastaks. Litsentsi pikendamise järgmiseks kehtivuse perioodiks otsustab litsentsi omava isiku taotlusel tegevuslitsentsi väljaandja ekspertkomisjoni ettepanekul. Litsents ei ole üleantav ning selle üleandmine teisele isikule ja kasutamine teise isiku poolt on keelatud.
 
-(3) Litsents antakse isikule, kes on sooritanud kaks katsetööd ja eksami maakorralduse ja maareformi läbiviimise ning maakorraldustööde teostamise teoorias ja praktikas.
+(3) Litsents antakse isikule, kellel on kutseseadusele vastav kehtiv maakorraldaja kutse ja kes on sooritanud kaks katastrimõõdistamise katsetööd. Katsetöid ei ole vaja teha, kui taotlejal on katastris kahe aasta jooksul litsentsi taotlemisest alates registreeritud kaks katastrimõõdistamist.
 
-(3¹) Litsentsi taotluse läbivaatamise eest tasutakse riigilõiv riigilõivuseaduses sätestatud määras.
+(3¹) Litsentsi andmise ja kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
 
-(4) Litsentsi väljaandja võib keelduda tegevuslitsentsi väljaandmisest juhul, kui taotleja:
+(4) Litsentsi väljaandja võib keelduda tegevuslitsentsi väljaandmisest või pikendamisest juhul, kui taotleja:
 
 - 1) on litsentsi taotlemisel esitanud valeandmeid;
 
 - 2) ei sooritanud katsetöid;
 
-- 3) ei sooritanud eksamit;
+- 3) ei oma maakorraldaja kutset;
 
-- 4) ei ole tasunud riigilõivu.
+- 4) ei ole tasunud riigilõivu;
 
-(5) Litsentsi väljaandmise, peatamise ja tühistamise korra kehtestab Vabariigi Valitsus. Katsetööde, eksami ja hariduse suhtes esitatavad nõuded kehtestab valdkonna eest vastutav minister.
+- 5) litsents on kehtetuks tunnistatud viimase kahe aasta jooksul käesoleva seaduse § 16² lõike 2 punkti 2 alusel.
+
+(5) Litsentsi väljaandmine, kehtivuse pikendamine, kehtivuse peatamine, kehtetuks tunnistamine ning ekspertkomisjoni liikmete arv ja otsustusvõimelisus reguleeritakse katastriüksuse moodustamise korraga, mille kehtestab valdkonna eest vastutav minister määrusega.

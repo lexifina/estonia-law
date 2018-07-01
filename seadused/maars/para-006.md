@@ -10,7 +10,7 @@
 
 - 3) maal asuvad teisele isikule kuuluvad hooned või rajatised, sealhulgas aiandus-, suvila-, elamu- või garaažiühistu hooned või rajatised ühistu ringpiiri sees, ning ei lepita kokku hoonestusõiguse või kasutusvalduse seadmises, rendileandmises või muul viisil vastavalt käesoleva seaduse §-dele 7, 9 ja 10;
 
-- 4) maa jäetakse riigi omandisse vastavalt käesoleva seaduse § 31 1. lõike punktidele 1 kuni 5, 7, 9, 10 ja 13 või antakse munitsipaalomandisse vastavalt käesoleva seaduse § 28 1. lõike punktidele 1, 3 ja 4;
+- 4) maa jäetakse riigi omandisse vastavalt käesoleva seaduse § 31 1. lõike punktidele 1 kuni 5, 7, 10 ja 13 või antakse munitsipaalomandisse vastavalt käesoleva seaduse § 28 1. lõike punktidele 1, 3 ja 4;
 
 - 5) [kehtetu]
 
@@ -20,7 +20,7 @@
 
 (3¹) Teed ning tehnovõrgud ja -rajatised, mis võimaldavad tagastatava maa otstarbekohast kasutamist, ei ole rajatised käesoleva seaduse tähenduses. Ehitisena ei käsitata ajutisi hooneid ja rajatisi ning lagunenud ja kasutusest väljalangenud ümbrust või maastikupilti tunduvalt kahjustavaid ehitisi. Viimati nimetatud ehitised kõrvaldab omanik määratud tähtpäevaks. Tähtpäevaks kõrvaldamata ehitised muutuvad maareformi käigus maatüki oluliseks osaks.
 
-(3²) Elamu käesoleva seaduse tähenduses on hoone, mille üldpinnast vähemalt 20 protsenti on ette nähtud alaliseks elamiseks ja ülejäänud osa põllumajanduslikuks tootmiseks või muuks elamuga seotud sihtotstarbeks. Elamu kohta sätestatut kohaldatakse ka lõpetamata elamu suhtes, mis vastab käesoleva paragrahvi lõikes 3 sätestatud hoone tunnustele. Lõpetamata ehitise vastavus käesolevas lõikes sätestatud elamu tunnustele määratakse ehitise ehitusprojekti alusel. Lõpetamata elamut, mis ei vasta käesoleva paragrahvi lõikes 3 sätestatud hoone tunnustele, ja enne 2003. aasta 1. jaanuari elamu püstitamiseks seaduslikus korras väljaantud ehitusluba käsitletakse käesolevas seaduses muu ehitisena.
+(3²) Elamu käesoleva seaduse tähenduses on hoone, mille üldpinnast vähemalt 20 protsenti on ette nähtud alaliseks elamiseks ja ülejäänud osa põllumajanduslikuks tootmiseks või muuks elamuga seotud sihtotstarbeks. Elamu kohta sätestatut kohaldatakse ka lõpetamata elamu suhtes, mis vastab käesoleva paragrahvi lõikes 3 sätestatud hoone tunnustele. Lõpetamata ehitise vastavus käesolevas lõikes sätestatud elamu tunnustele määratakse ehitise ehitusprojekti alusel. Lõpetamata elamut, mis ei vasta käesoleva paragrahvi lõikes 3 sätestatud hoone tunnustele, käsitletakse käesolevas seaduses muu ehitisena.
 
 (3³) Ehitise (ehitiste kompleksi) teenindamiseks vajalikuks maaks määratakse ehitisealune ning ehitist ümbritsev vähim tarvilik ja piisav kogus maad, mis tagab ehitise sihtotstarbelise kasutamise, hooldamise, ohutu ekspluateerimise ning füüsilise säilimise. Kui sama maatükki saab arvata mitme ehitise teenindamiseks vajaliku maa hulka, jagatakse vastav maatükk nii pindala kui ka väärtust ning maakorraldus- ja muid nõudeid arvestades võimalikult võrdselt. Ehitise teenindamiseks vajaliku maa määramisel arvestatakse seaduslikus korras koostatud ja kinnitatud ehitusprojekte, mis põhjendavad sellele ehitisele juurdeehitamise või selle ehitisega seotud teise ehitise rajamise vajadust, kui see ei kahjusta maa tagastamise õigustatud subjekti huve. Ehitise teenindamiseks vajaliku maa määramisel ei lähtuta maaüksuste õigusvastase võõrandamise aegsetest piiridest.
 

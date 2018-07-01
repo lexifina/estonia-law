@@ -1,7 +1,7 @@
-# § 10. Katastriüksuse plaan
+# § 10. Katastriüksuse andmete väljavõte
 
-(1) Katastriüksuse plaanile peavad olema kantud katastriüksuse piirid, ehitised (hooned, rajatised), kõlvikute paiknemine ja kitsendusi põhjustavate objektide asukoht ning andmed kõlvikute pindalade kohta. Katastriüksuse plaan on katastriüksuse piiride ja kitsendusi põhjustavate objektide asukohta tõendavaks algdokumendiks katastrisse kandmisel.
+(1) Katastriüksuse andmete väljavõte sisaldab katastriüksuse piiride asukohta aluskaardil, katastritunnust, koha-aadressi, pindala, piiripunkti andmeid, sihtotstarvet, kõlvikulist koosseisu, kitsendust põhjustavate objektide loetelu, katastriüksuse moodustamise viisi ja katastripidaja märget.
 
-(2) Katastriüksuse plaani koostab vannutatud maamõõtja või vastavat litsentsi omav isik. Üks eksemplar sellest plaanist kuulub katastriüksuse moodustamise toimiku koosseisu.
+(2) [Kehtetu]
 
-(3) Katastriüksuse moodustamise ajaks rajatud või kaitse alla võetud kitsendust põhjustav objekt loetakse seaduslikuks ja kitsendus seadusjärgseks ning selle asukoht (piirid) kantakse katastriüksuse plaanile.
+(3) [Kehtetu]

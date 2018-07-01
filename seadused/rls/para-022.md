@@ -48,7 +48,7 @@
 
 - 5) maksuhaldur pankrotiavalduse või muu pankrotimenetlusega seotud avalduse esitamisel ja maksusumma määramise asjas;
 
-- 6) Maa-amet maareformi seadusest tulenevate hüpoteegipidaja ülesannete täitmise korras hagi esitamisel riigi kasuks seatud hüpoteegi asjas;
+- 6) Riigi Tugiteenuste Keskus maareformi seadusest tulenevate hüpoteegipidaja ülesannete täitmise korras hagi esitamisel riigi kasuks seatud hüpoteegi asjas;
 
 - 7) kohtutäitur kohtule täitemenetluse seadustiku alusel täitemenetluse läbiviimisega seotud avalduse ning tsiviilkohtumenetluse seadustiku § 599 alusel täitemenetlusega seotud määruskaebuse esitamisel;
 

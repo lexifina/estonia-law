@@ -14,7 +14,7 @@
 
 - 5) ümberkruntimise algatamine;
 
-- 6) kinnisasja hindamine;
+- 6) kinnisasja hindamine ja hindamiskaardi koostamine;
 
 - 7) läbirääkimised;
 
@@ -26,4 +26,4 @@
 
 - 11) kinnisasja registreerimine riigi maakatastris ja muudatuste kandmine kinnistusraamatusse.
 
-(3) Kui ümberkruntimist ei ole võimalik otstarbekalt läbi viia maakorralduspiirkonda arvatud kinnisasja endise väärtuse alusel, võib moodustatava kinnisasja väärtus olla kuni 10% väiksem endise kinnisasja väärtusest. Väärtuste vahe ulatuses makstakse osalisele, kelle kinnisasja väärtus väheneb, rahalist hüvitust. Hüvituse tasub osaline, kes saab suurema väärtusega kinnisasja.
+(3) Kui ümberkruntimist ei ole võimalik otstarbekalt läbi viia maakorralduspiirkonda arvatud kinnisasja endise väärtuse alusel, võib moodustatava kinnisasja väärtus erineda kinnisasja endisest väärtusest. Väärtuste vahe ulatuses makstakse osalisele, kelle kinnisasja väärtus väheneb, rahalist hüvitist. Hüvitise tasub osaline, kes saab suurema väärtusega kinnisasja.
