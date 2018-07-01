@@ -2,7 +2,7 @@
 
 (1) Sõjalise riigikaitse ettevalmistamist, juhtimist ja tegevust käsitleva teabe osas on riigisaladuseks:
 
-- 1) Kaitseväe sõjaaja üksuste koosseisu kuuluvate struktuuriüksuste ja reservüksuste (välja arvatud grupi, Kaitseväe Ühendatud Õppeasutuste ja NATO küberkaitsekoostöö keskuse Eesti kontingendi) tüüpkoosseisutabelid ning Kaitseväe sõjaaja üksuste koosseisu kuuluvate struktuuriüksuste ja reservüksuste tüüpvarustustabelid. See teave salastatakse piiratud tasemel 10 aastaks või kuni sõjaseisukorra ajal mobilisatsiooni väljakuulutamiseni;
+- 1) Kaitseväe põhimääruses nimetatud sõjaaja üksuse tüüpvarustustabel. See teave salastatakse piiratud tasemel 10 aastaks. Salastatus kustub teabe avalikul kasutamisel pärast mobilisatsiooni väljakuulutamist;
 
 - 1¹) [Kehtetu]
 
@@ -14,7 +14,7 @@
 
 - 4) Kaitseväe väeliigi, väejuhatuse, brigaadi ja Kaitseväe korralduse seaduse § 37 lõike 1 punktides 1, 2 ja 5 ning lõikes 2 nimetatud viisil teavet koguva kaitseväeluure ülesannet või erioperatsioonide korraldamise ülesannet täitva üksuse operatiivplaneerimist ja operatiivjuhtimist kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
-- 5) Kaitseväe struktuuriüksuse ja reservüksuse operatiivplaneerimist ja operatiivjuhtimist kajastav teave, mida ei salastata punktide 3–4 alusel. See teave salastatakse piiratud tasemel 30 aastaks;
+- 5) Kaitseväe sõjaaja üksuse operatiivplaneerimist ja operatiivjuhtimist kajastav teave, mida ei salastata punktide 3–4 alusel. See teave salastatakse piiratud tasemel 30 aastaks;
 
 - 6) [Kehtetu]
 
@@ -26,7 +26,7 @@
 
 - 10) Kaitseväe sõjalisel operatsioonil osalemist kajastav teave, mille avalikuks tulek võib ohustada operatsiooni korraldamist või kahjustada osaleva üksuse julgeolekut. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks sõjalise operatsiooni lõppemisest arvates;
 
-- 11) Kaitseväe sõjaaja üksuste ja reservüksuste tervikstruktuur, nende koguarv ja nende koosseisus olevate ametikohtade arv. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks;
+- 11) Kaitseväe sõjaaja üksuse sõjaväelise auastmega sõjaaja ametikohtade arv ja komplekteeritus. See teave salastatakse piiratud tasemel 10 aastaks. Sõjaaja üksuse tüüpkoosseisu sõjaväelise auastmega sõjaaja ametikohtade arv ei ole riigisaladus;
 
 - 12) [Kehtetu]
 
@@ -42,7 +42,7 @@
 
 - 18) [Kehtetu]
 
-- 19) Kaitseväe erioperatsioonide korraldamise ülesannet täitva struktuuriüksuse ja allüksuse struktuuri ja koosseisu (välja arvatud struktuuriüksuste ülemate ametikohad), ülesandeid ja teenistujate tööülesandeid, ametikohtade komplekteerimist ja täituvust, eelarve kulude liigendust, eelarve täitmise aruandlust, eelarve planeerimist ja investeeringuid kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 25 aastaks;
+- 19) Kaitseväe erioperatsioonide korraldamise ülesannet täitva alaliselt tegutseva struktuuriüksuse ning sõjaaja üksuse, välja arvatud üksuse ülema ametikoht, ja nende allüksuse koosseis ja komplekteeritus, ülesandeid ja teenistujate ülesandeid, eelarve kulude liigendust, eelarve täitmise aruandlust, eelarve planeerimist ja investeeringuid kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 25 aastaks;
 
 - 20) teave Kaitseväe erioperatsioone korraldava struktuuriüksuse ülesande täitmisel kasutatavate meetodite ja vahendite kohta, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 25 aastaks.
 
@@ -50,17 +50,17 @@
 
 - 1) mobilisatsiooniregistrisse kantud andmed kogumis. See teave salastatakse salajasel tasemel 30 aastaks;
 
-- 2) Kaitseväe sõjaaja üksuste koosseisu kuuluvate struktuuriüksuste täidetud ametikohtade andmed kogumis. See teave salastatakse salajasel tasemel 30 aastaks;
+- 2) [Kehtetu]
 
-- 3) Kaitseväe sõjaaja üksuste koosseisu kuuluva ühe struktuuriüksuse või reservüksuse täidetud ametikohtade andmed kogumis. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks;
+- 3) [Kehtetu]
 
-- 4) Kaitseväe sõjaaja üksuste koosseisu kuuluvate struktuuriüksuste olemasoleva varustuse andmed kogumis. See teave salastatakse salajasel tasemel 30 aastaks;
+- 4) Kaitseväe sõjaaja üksuste olemasoleva varustuse andmed kogumis. See teave salastatakse salajasel tasemel 30 aastaks;
 
-- 5) Kaitseväe sõjaaja üksuste koosseisu kuuluva ühe struktuuriüksuse või reservüksuse olemasoleva varustuse andmed kogumis. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks;
+- 5) ühe Kaitseväe sõjaaja üksuse olemasoleva varustuse andmed kogumis. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks;
 
-- 6) Kaitseväe sõjaaja üksuste koosseisu kuuluvate struktuuriüksuste lahinguvalmidust kajastavad andmed. See teave salastatakse salajasel tasemel 30 aastaks;
+- 6) Kaitseväe sõjaaja üksuste lahinguvalmidust kajastavad andmed kogumis. See teave salastatakse salajasel tasemel 30 aastaks;
 
-- 7) Kaitseväe sõjaaja üksuste koosseisu kuuluva ühe struktuuriüksuse või reservüksuse lahinguvalmidust kajastavad andmed. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks.
+- 7) ühe Kaitseväe sõjaaja üksuse lahinguvalmidust kajastavad andmed kogumis. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks.
 
 (3) Mobilisatsiooni korraldamiseks vajalikku varu käsitleva teabe osas on riigisaladuseks teave mobilisatsiooni korraldamiseks vajaliku varu ja vahendite üldkoguste kohta. See teave salastatakse salajasel tasemel 10 aastaks.
 
