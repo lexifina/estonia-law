@@ -1,9 +1,27 @@
-# § 8. Arstlik surmateatis
+# § 8. Surmateatis
 
-(1) Pärast surma põhjuse tuvastamist väljastab surma põhjuse tuvastanud arst, välja arvatud kiirabibrigaadi juht, surnu omastele või tema seaduslikule esindajale ja elukohajärgsele kohalikule omavalitsusele või omasteta surnu puhul elukohajärgsele kohalikule omavalitsusele arstliku surmateatise.
+(1) Surmateatis on surnud isiku, surmaaja ja -koha ning surma fakti tuvastanud tervishoiuteenuse osutaja andmeid kajastav elektrooniline dokument või meditsiinilise dokumendi osa, mis on aluseks surma automaatseks registreerimiseks rahvastikuregistris.
 
-(2) Ebaselge surmapõhjuse korral teeb surma põhjust tuvastav arst tervishoiuteenuse osutamist tõendavasse dokumenti märke selle kohta, kas surnukeha on saadetud patoanatoomilisele lahangule või surma põhjuse tuvastamiseks on teavitatud uurimisasutust või prokuratuuri. Pärast surma põhjuse tuvastamist väljastab surma põhjust tuvastav arst, kohtuarst või patoloog surnu omastele või tema seaduslikule esindajale ja elukohajärgsele kohalikule omavalitsusele või omasteta surnu puhul elukohajärgsele kohalikule omavalitsusele arstliku surmateatise.
+(2) Pärast surma fakti tuvastamist edastab seda teinud tervishoiuteenuse osutaja käesolevas seaduses sätestatud korras surmateatise tervise infosüsteemile.
 
-(3) Patoanatoomilise lahangu ärajätmisel väljastab surma põhjuse tuvastanud arst surnu omastele või tema seaduslikule esindajale ja elukohajärgsele kohalikule omavalitsusele või omasteta surnu puhul elukohajärgsele kohalikule omavalitsusele arstliku surmateatise. Isiku tervishoiuteenuse osutamist tõendavasse dokumenti kantakse põhjendus patoanatoomilise lahangu ärajätmise kohta ning surma põhjus.
+(3) Tervise infosüsteem edastab Eesti isikukoodi omava surnud isiku surmateatiselt järgmised surma fakti andmed rahvastikuregistrile:
 
-(4) Arstliku surmateatise vormi ja täitmise korra kehtestab valdkonna eest vastutav minister.
+- 1) surnu isikuandmed;
+
+- 2) surmaaeg ja -koht;
+
+- 3) teatise esitaja andmed.
+
+(4) Tervise infosüsteem edastab surmateatiselt järgmised surma fakti andmed surma põhjuste registrile:
+
+- 1) surnu isikuandmed;
+
+- 2) surmaaeg, -koht ja suremispaik;
+
+- 3) teatise esitaja andmed;
+
+- 4) surmateatise koostamise aeg.
+
+(5) Objektiivsetel põhjustel koostatakse surmateatis paberil. Objektiivse põhjusena käsitatakse muu hulgas olukorda, kus surnud isiku sünd ei ole veel rahvastikuregistris registreeritud. Paberil koostatud surmateatis väljastatakse surnu omastele või tema seaduslikule esindajale ja elukohajärgsele kohalikule omavalitsusele või omasteta surnu puhul elukohajärgsele kohalikule omavalitsusele surma registreerimiseks perekonnaseisuasutuses.
+
+(6) Surmateatis koostatakse tervishoiuteenuste korraldamise seaduse § 59² lõike 2 alusel kehtestatud andmekoosseisus.
