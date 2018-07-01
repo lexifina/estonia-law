@@ -4,7 +4,7 @@
 
 (2) Laskepaik on koht, mis sobib või on kohandatud laskevõistluste või -harjutuste ajutiseks korraldamiseks.
 
-(3) Lasketiiru või laskepaiga rajamiseks peab olema selle kohaliku omavalitsuse kirjalik nõusolek, kelle territooriumile see tahetakse rajada.
+(3) Lasketiiru või laskepaiga rajamiseks peab olema selle kohaliku omavalitsuse kirjalik nõusolek, kelle territooriumile see tahetakse rajada, ning Politsei- ja Piirivalveameti kirjalik nõusolek.
 
 (4) Lasketiir või laskepaik peab asetsema, olema rajatud ja seadistatud selliselt, et selle kasutamisel on tagatud lasketiiru või laskepaiga kasutajate ja ümbruse ohutus ning välistatud kõrvaliste inimeste ja loomade pääs laskmispiirkonda.
 
@@ -15,3 +15,5 @@
 (7) Lasketiiru ja laskepaiga ning laskevõistluse ja treeninglaskmise ohutusnõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Käesoleva paragrahvi mõisted ja nõuded ei laiene Kaitseväe ja Kaitseliidu lasketiirule.
+
+(9) Käesolevas paragrahvis kasutatud termineid ja esitatud nõudeid ei kohaldata teenistusrelvi käitleva asutuse lasketiirule ja laskepaigale.

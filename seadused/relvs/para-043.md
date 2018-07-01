@@ -2,11 +2,11 @@
 
 (1) Politsei- ja Piirivalveamet peatab soetamisloa või relvaloa kehtivuse, kui:
 
-- 1) loa omajat on väärteomenetluse korras karistatud mootorsõiduki või trammi juhtimise eest lubatud alkoholipiirmäära ületades või õhusõiduki, veesõiduki või raudteeveeremi juhtimise eest alkoholijoobes;
+- 1) loa omajat on väärteomenetluse korras karistatud mootorsõiduki, maastikusõiduki või trammi juhtimise eest lubatud alkoholipiirmäära ületades või õhusõiduki, veesõiduki või raudteeveeremi juhtimise eest alkoholijoobes;
 
-- 1¹) loa omajat on väärteomenetluse korras karistatud narkootilise või psühhotroopse aine ebaseadusliku tarvitamise, valdamise või omandamise eest;
+- 1¹) loa omajat on väärteomenetluse korras karistatud väikeses koguses narkootilise või psühhotroopse aine ebaseadusliku käitlemise eest;
 
-- 2) loa omaja on kriminaalmenetlusest tulenevatel asjaoludel kahtlustatav või süüdistatav mootorsõiduki või trammi joobeseisundis juhtimises, isikuvastases kuriteos, tulirelva ja laskemoonaga seotud kuriteos või kuriteos, mis on toime pandud relva või relvana kasutatava muu esemega või sellega ähvardades;
+- 2) loa omaja on tagaotsitav, kahtlustatav või süüdistatav elu- või tervisevastases kuriteos, tulirelva või laskemoonaga seotud kuriteos või kuriteos, mis pandi toime relva kasutades või sellega ähvardades, või mõnes karistusseadustiku §-des 231–239 või §-des 241, 244, 246, 251, 255, 256 ja 424 sätestatud kuriteos;
 
 - 2¹) loa omaja suhtes esineb põhjendatud kahtlus, et ta võib oma eluviisi või käitumisega ohustada enda või teise isiku turvalisust;
 
@@ -16,15 +16,19 @@
 
 - 5) isikupoolse relva käitlemise või kasutamisega on põhjustatud isiku surm või tekitatud isikule tervisekahjustus või varaline kahju;
 
-- 6) loa omaja suhtes on kriminaalmenetlus lõpetatud kriminaalmenetluse seadustiku § 202 või 205 alusel.
+- 6) [Kehtetu]
 
-(1¹) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud karistatuse korral peatatakse soetamisloa või relvaloa kehtivus kuuest kuust kuni ühe aastani.
+- 7) juriidilise isiku aktsionäri või osaniku, nõukogu või juhatuse liikme või juriidilise isiku juhtimise üle valitsevat mõju omava muu isiku suhtes esineb käesoleva seaduse § 40 lõike 1 punktides 5‒8 nimetatud asjaolu.
+
+(1¹) Käesoleva paragrahvi lõike 1 punktides 1 ja 1¹ nimetatud karistatuse korral peatatakse soetamisloa või relvaloa kehtivus alates kuuest kuust kuni ühe aastani.
 
 (1²) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud juhtudel peatatakse relvaloa kehtivus kuni isiku uue tervisekontrolli läbimiseni ja talle tervisetõendi väljastamiseni.
 
-(1³) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud juhtudel peatatakse soetamisloa või relvaloa kehtivus kriminaalmenetluse seadustiku § 202 lõike 2 alusel isikule pandud kohustuse täitmiseni või § 205 lõikes 2 sätestatud tähtajani.
+(1³) Politsei- ja Piirivalveamet võib peatada soetamisloa või relvaloa kehtivuse, kui loa omaja suhtes on kriminaalmenetlus lõpetatud kriminaalmenetluse seadustiku § 202, 203¹ või 205 alusel. Loa kehtivuse võib peatada kriminaalmenetluse seadustiku § 202 lõike 2 alusel isikule pandud kohustuse täitmiseni või § 203¹ lõikes 5 või § 205 lõikes 2 sätestatud tähtajani.
 
 (1⁴) Isiku relvaloa kehtivus peatub, kui tema suhtes on jõustunud täitemenetluse seadustiku § 177² lõike 1 punkti 3 alusel tehtud kohtumäärus.
+
+(1⁵) Politsei- ja Piirivalveamet võib peatada juriidilise isiku soetamisloa või relvaloa kehtivuse käesoleva seaduse § 40 lõike 1¹ punktides 1‒4 sätestatud juhul.
 
 (2) Soetamisloa või relvaloa kehtivuse peatatus lõpetatakse peatamise aluseks olnud asjaolude äralangemisel või loa kehtetuks tunnistamisel käesoleva paragrahvi lõikes 3 sätestatud korras.
 
@@ -53,6 +57,10 @@
 - 10) [Kehtetu]
 
 (3¹) Politsei- ja Piirivalveamet võib tunnistada soetamisloa või relvaloa kehtetuks, kui loa omaja on enda või teise isiku turvalisust ohustava eluviisi või käitumise tõttu sobimatu seda liiki relva soetama või omama.
+
+(3²) Politsei- ja Piirivalveamet võib tunnistada soetamisloa või relvaloa kehtetuks, kui loa omaja suhtes on põhjendatud kahtlus, et ta võib ohustada Eesti Vabariigi julgeolekut.
+
+(3³) Politsei- ja Piirivalveamet võib tunnistada soetamisloa või relvaloa kehtetuks, kui loa omajat on karistatud korduvalt toimepandud süüteo eest ja tema karistusandmed ei ole karistusregistrist karistusregistri seaduse kohaselt kustutatud.
 
 (4) Paralleelrelvaluba kaotab kehtivuse või selle kehtivus peatub vastavalt relvaloa kehtetuks tunnistamisel või kehtivuse peatamisel. Paralleelrelvaluba võidakse tunnistada kehtetuks ka relvaomaniku avalduse alusel.
 

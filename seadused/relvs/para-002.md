@@ -6,17 +6,23 @@
 
 - 2) enne 1870. aastat valmistatud tulirelvale ja selle koopiale tingimusel, et nendest ei saa tulistada käesoleva seaduse §-des 19 ja 20 nimetatud laskemoona;
 
-- 3) käesoleva seaduse alusel kehtestatud nõuete kohaselt laskekõlbmatuks muudetud relvale, mille vastavus laskekõlbmatuks tunnistatud relva kohta kehtivatele tehnilistele nõuetele (edaspidi laskekõlbmatusnõuded) on tuvastatud ja mille kohta on väljastatud käesoleva seaduse § 78² lõikes 1 nimetatud tunnistus;
+- 3) laskekõlbmatuks muudetud relvale, mille kohta on väljastatud komisjoni rakendusmääruse (EL) 2015/2403, millega kehtestatakse tulirelvade laskekõlbmatuks muutmise norme ja meetodeid käsitlevad ühised suunised, et tagada laskekõlbmatuks muudetud tulirelvade jäädav kasutuskõlbmatus (edaspidi Euroopa Komisjoni rakendusmäärus), III lisas sätestatud laskekõlbmatust tõendav dokument, kui käesolev seadus ei sätesta teisiti;
 
-- 4) strateegilise kauba seaduse kohaselt demilitariseeritud sõjalisele relvale, välja arvatud selle kasutuskõlblikele osadele;
+- 3¹) enne 2016. aasta 8. aprilli laskekõlbmatuks muudetud relvale, mille kohta on käesoleva seaduse alusel väljastatud laskekõlbmatust tõendav tunnistus, kui käesolev seadus ei sätesta teisiti;
 
-- 5) lõhkematerjalile ja pürotehnilisele tootele osas, mis on reguleeritud lõhkematerjaliseadusega;
+- 4) strateegilise kauba seaduse kohaselt demilitariseeritud sõjarelvale, kui käesolev seadus ei sätesta teisiti;
+
+- 4¹) sõjarelvade, nende oluliste osade, sõjalise otstarbega laskemoona ja lahingumoona Eestisse sisseveole ja Eestist väljaveole strateegilise kauba seaduse §-s 6 sätestatud eriloa alusel;
+
+- 5) lõhkematerjalile ja pürotehnilisele tootele lõhkematerjaliseadusega reguleeritud küsimustes, välja arvatud sõjalise otstarbega laskemoonale ja pürotehnilisele tootele ning lahingumoonale, kui käesolev seadus ei sätesta teisiti;
+
+- 5¹) seadeldisele, millel on padrunipesa ja mis on valmistatud üksnes paukpadrunite või pürotehnilise signaali andmiseks mõeldud laskemoonaga tulistamiseks;
 
 - 6) terariistale, mis on valmistatud kasutamiseks koduses majapidamises või olmes ja millel puuduvad käesoleva seaduse § 20 lõike 2 punktis 2 nimetatud eritunnused;
 
 - 7) riigi- ja munitsipaalmuuseumi relvakollektsioonile, välja arvatud käesoleva seaduse § 25 lõikes 10 sätestatud juhul;
 
-- 8) sõjaväe- ja teenistusrelvadele ning nende laskemoonale, sõjaliste relvade veole ja teenuse osutamisele, kui käesolev seadus ei sätesta teisiti;
+- 8) ametirelvadele, nende laskemoonale ning valitsusasutuse või Kaitseliidu valduses olevale lahingumoonale, kui käesolev seadus ei sätesta teisiti;
 
 - 9) Kaitseliidu relvale ja selle laskemoonale, kui käesolev seadus või Kaitseliidu seadus ei sätesta teisiti;
 
@@ -24,4 +30,6 @@
 
 - 11) riigi omandis olevale relvale ja laskemoonale, mida riiklik ekspertiisiasutus kasutab ekspertiiside tegemiseks, välja arvatud käesoleva seaduse §-s 10¹ sätestatud juhul.
 
-(2) Käesoleva seaduse 8. ja 8¹. peatükki ei kohaldata teises riigis laskekõlbmatuks muudetud tulirelvale, mis on toodud käesolevas seaduses sätestatud laskekõlbmatusnõuetele vastavuse tuvastamisele.
+(2) Käesoleva seaduse 8. ja 8¹. peatükki ei kohaldata teises riigis laskekõlbmatuks muudetud tulirelvale, mis on toodud Eestisse eesmärgiga seda siin püsivalt vallata.
+
+(3) Käesolevas seaduses Euroopa Liidu ja Euroopa Liidu liikmesriikide kohta sätestatut kohaldatakse ka Euroopa Majanduspiirkonna lepinguriikide ja Šveitsi suhtes.
