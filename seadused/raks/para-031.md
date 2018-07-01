@@ -14,7 +14,15 @@
 
 (1²) Tervishoiuteenuse piirhinna muutmisel arvestatakse vähemalt käesoleva seaduse § 31 lõike 1 punktides 2, 3 ja 4 sätestatud kriteeriume.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud kriteeriumide täpsema sisu, kriteeriumidele vastavuse hindajad ning hindamise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.
+(1³) Haigekassa moodustab nõuandva tervishoiuteenuste loetelu komisjoni, kes annab haigekassa juhatusele arvamuse tervishoiuteenuste loetelu muutmise kohta vastavalt käesoleva paragrahvi lõikes 2 nimetatud Vabariigi Valitsuse määrusele.
+
+(2) Vabariigi Valitsus kehtestab määrusega:
+
+- 1) käesoleva paragrahvi lõikes 1 sätestatud tervishoiuteenuste loetelu kriteeriumide täpsema sisu ning kriteeriumidele vastavuse hindajad;
+
+- 2) tervishoiuteenuste loetelu hindamise tingimused ja korra;
+
+- 3) tervishoiuteenuste loetelu komisjoni moodustamise ja töökorra ning arvamuse andmise korra.
 
 (3) Tervishoiuteenuse võib tervishoiuteenuste loetellu kanda kindlustatud isiku omaosalusega, kui:
 
