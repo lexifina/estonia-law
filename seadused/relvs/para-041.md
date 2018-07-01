@@ -8,9 +8,9 @@
 
 - 1) kirjalik avaldus, milles näidatakse loa vahetamise põhjus;
 
-- 2) vahetamisele kuuluv relvaluba või relvakandmisluba, välja arvatud kaotsimineku või hävimise korral;
+- 2) vahetamisele kuuluv relvaluba, kui see on väljastatud paberil, või relvakandmisluba, välja arvatud selle kaotsimineku või hävimise korral;
 
-- 3) foto mõõtmetega 3×4 cm;
+- 3) foto mõõtmetega 3×4 cm või anda nõusolek kasutada isikut tõendavate dokumentide andmekogus olevat fotot;
 
 - 4) seoses relvaloa või relvakandmisloa kehtivuse lõppemisega tervisetõend.
 
@@ -38,4 +38,4 @@
 
 (10) Relvaloa või relvakandmisloa kõlbmatuks muutumise, kaotsimineku ja hävimise korral, relva või relvaloa omaja andmete või relvahoidla asukoha muutumise korral, samuti paralleelrelvaloa või relvakandmisloa vahetamise korral relvaloa vastu väljastatakse luba vahetatavas loas märgitud kehtivusajaga.
 
-(11) Endine relvaluba või relvakandmisluba säilitatakse relvatoimikus, välja arvatud loa kaotsimineku või hävimise korral.
+(11) Endine paberil relvaluba või relvakandmisluba säilitatakse relvatoimikus, välja arvatud loa kaotsimineku või hävimise korral.

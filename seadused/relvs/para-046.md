@@ -10,7 +10,7 @@
 
 (5) Füüsiline isik võib hoida laskemoona järgmistes kogustes:
 
-- 1) kuni 100 püstoli- või revolvripadrunit;
+- 1) kuni 200 padrunit isiku omandis või valduses olevate turvalisuse tagamise otstarbega tulirelvade kohta;
 
 - 2) kuni 100 gaasirelvapadrunit;
 
@@ -18,11 +18,11 @@
 
 - 4) kuni 300 padrunit iga sileraudse jahitulirelva kohta;
 
-- 5) kuni 1000 padrunit iga sporditulirelva kohta;
+- 5) kuni 5000 padrunit isiku omandis või valduses olevate sporditulirelvade kohta;
 
 - 6) kuni 1 kg püssirohtu iga tulirelva kohta, kuid kokku mitte üle 5 kg;
 
-- 7) kuni 1000 sütikut.
+- 7) kuni 5000 sütikut.
 
 (6) Padruneid, püssirohtu ja sütikuid hoitakse relvakapis relvadest eraldi lukustatavas osas või relvahoidlas.
 

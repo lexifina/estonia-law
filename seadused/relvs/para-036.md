@@ -12,23 +12,23 @@
 
 - 5) on piiratud teovõimega ja kellele on seetõttu määratud eestkostja;
 
-- 6) on kriminaalkorras karistatud;
+- 6) on karistatud elu- või tervisevastase kuriteo eest, tulirelva või laskemoonaga seotud kuriteo eest või kuriteo eest, mis pandi toime relvaga või sellega ähvardades, või karistusseadustiku §-des 231–239 või §-s 241, 244, 246, 251, 255, 256 või 424 sätestatud kuriteo eest;
 
-- 7) on väärteomenetluse korras karistatud relva ja laskemoona soetamist, hoidmist, kandmist, vedu või kasutamist reguleeriva õigusaktiga sätestatud nõuete rikkumise eest või jahipidamise eest ilma jahitunnistuseta;
+- 7) on väärteomenetluse korras karistatud relva, tulirelva olulise osa või laskemoona soetamist, hoidmist, kandmist, vedu või kasutamist reguleerivas õigusaktis sätestatud nõude rikkumise eest;
 
-- 8) on kriminaalmenetlusest tulenevatel alustel kahtlustatav või süüdistatav;
+- 8) on kahtlustatav või süüdistatav elu- või tervisevastases kuriteos, tulirelva või laskemoonaga seotud kuriteos või kuriteos, mis pandi toime relvaga või sellega ähvardades, või karistusseadustiku §-des 231–239 või §-s 241, 244, 246, 251, 255, 256 või 424 sätestatud kuriteos;
 
 - 9) on soetamisloa või relvaloa taotlemisel tahtlikult esitanud valeandmeid, millel on oluline tähtsus loa andmise küsimuse otsustamisel;
 
 - 10) ei oma käesoleva seadusega ettenähtud tingimusi relva ja laskemoona hoidmiseks;
 
-- 11) on väärteomenetluse korras karistatud mootorsõiduki või trammi juhtimise eest lubatud alkoholipiirmäära ületades või õhusõiduki, veesõiduki või raudteeveeremi juhtimise eest alkoholijoobes;
+- 11) on väärteomenetluse korras karistatud mootorsõiduki, maastikusõiduki või trammi juhtimise eest lubatud alkoholipiirmäära ületades või õhusõiduki, veesõiduki või raudteeveeremi juhtimise eest alkoholijoobes;
 
-- 11¹) on väärteomenetluse korras karistatud narkootilise või psühhotroopse aine ebaseadusliku tarvitamise, valdamise või omandamise eest;
+- 11¹) on väärteomenetluse korras karistatud narkootilise või psühhotroopse aine väikeses koguses ebaseadusliku käitlemise eest;
 
-- 12) oli kriminaalmenetluses tunnistatud kahtlustatavaks või süüdistatavaks ja kelle suhtes kriminaalmenetlus lõpetati kriminaalmenetluse seadustiku § 202 alusel;
+- 12) [Kehtetu]
 
-- 13) oli kriminaalmenetluses tunnistatud kahtlustatavaks või süüdistatavaks ja kelle suhtes kriminaalmenetlus lõpetati kriminaalmenetluse seadustiku § 205 alusel;
+- 13) [Kehtetu]
 
 - 14) on väärteomenetluse korras karistatud ajateenistuse kohustuse eiramise või õppekogunemise eiramise eest;
 
@@ -38,7 +38,7 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktides 6, 7, 11, 11¹ ja 14 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud karistusregistrist karistusregistri seaduse kohaselt, ning käesoleva paragrahvi lõike 1 punktis 15 sätestatud keeld lõpetatakse, kui isiku suhtes on jõustunud täitemenetluse seadustiku § 177⁵ lõike 1 alusel tehtud kohtumäärus.
 
-(2¹) Käesoleva paragrahvi lõike 1 punktides 12 ja 13 sätestatud keeld laieneb isikule kriminaalmenetluse seadustiku § 202 lõike 2 alusel pandud kohustuse täitmiseni või § 205 lõikes 2 sätestatud tähtajani.
+(2¹) [Kehtetu]
 
 (3) [Kehtetu]
 
@@ -48,6 +48,14 @@
 
 - 2) isikule, kellele soetamisloa andmisest on varem keeldutud, kusjuures sellest on möödunud vähem kui kaks aastat ja keeldumine oli tingitud käesoleva paragrahvi lõike 1 punktides 8–10 nimetatud asjaoludest;
 
-- 3) isikule, kes enda või teise isiku turvalisust ohustava eluviisi või käitumise tõttu on sobimatu antud liiki relva soetama ja omama.
+- 3) isikule, kes enda või teise isiku turvalisust ohustava eluviisi või käitumise tõttu on sobimatu antud liiki relva soetama ja omama;
+
+- 4) isikule, kelle suhtes on põhjendatud kahtlus, et ta võib ohustada Eesti Vabariigi julgeolekut;
+
+- 5) isikule, keda on karistatud korduvalt toimepandud süüteo eest ja kelle karistusandmed ei ole karistusregistrist karistusregistri seaduse kohaselt kustutatud;
+
+- 6) isikule, kes oli kriminaalmenetluses tunnistatud kahtlustatavaks või süüdistatavaks ja kelle suhtes kriminaalmenetlus lõpetati kriminaalmenetluse seadustiku § 202, 203¹ või 205 alusel.
+
+(4¹) Käesoleva paragrahvi lõike 4 punktis 6 sätestatud juhul võib loa andmisest keelduda kriminaalmenetluse seadustiku § 202 lõike 2 alusel isikule pandud kohustuse täitmiseni või § 203¹ lõikes 5 või § 205 lõikes 2 sätestatud tähtajani.
 
 (5) Soetamisloa või relvaloa andmise või andmisest keeldumise otsus tehakse taotluse esitajale teatavaks kümne päeva jooksul, arvates otsuse vastuvõtmise päevast.

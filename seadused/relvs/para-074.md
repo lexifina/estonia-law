@@ -2,15 +2,19 @@
 
 (1) Relvade või laskemoona müügi tegevusluba omav isik on kohustatud:
 
-- 1) nõudma relva ostjalt isikut tõendava dokumendi ja antud liiki relva soetamisloa esitamist, laskemoona ostjalt aga isikut tõendava dokumendi ja relvaloa esitamist;
+- 1) nõudma relva ostjalt isikut tõendava dokumendi ja käesoleva seaduse või Kaitseliidu seaduse alusel väljastatud seda liiki relva soetamisloa esitamist, laskemoona ostjalt aga isikut tõendava dokumendi ja käesoleva seaduse või Kaitseliidu seaduse alusel väljastatud relvaloa esitamist;
 
-- 2) nõudma komisjonimüügile antava relva kohta selle võõrandamisluba;
+- 2) nõudma komisjonimüügile antava relva puhul selle võõrandamisluba;
 
 - 3) teatama võõrandamisloa alusel müüki võetud relvast Politsei- ja Piirivalveametile kolme tööpäeva jooksul, arvates relva müüki võtmise päevast;
 
 - 4) hoidma müügiks soetatud relvi ja laskemoona kohas ja tingimustes, mis vastavad kehtestatud nõuetele;
 
-- 5) teatama Politsei- ja Piirivalveametile andmed müüdud relva ja selle ostnud isiku kohta kolme tööpäeva jooksul pärast relva müümist.
+- 5) teatama Politsei- ja Piirivalveametile andmed müüdud relva ja selle ostnud isiku kohta kolme tööpäeva jooksul pärast relva müümist;
+
+- 6) teatama Kaitseliidule andmed müüdud relva ja selle ostnud isiku kohta kolme tööpäeva jooksul pärast relva müümist, kui relv müüakse Kaitseliidu seaduse §-s 46 sätestatud tegevliikme relva soetamisloa alusel.
+
+(1¹) Relvade või laskemoona müügi tegevusluba omav isik kannab Kaitseliidu seaduse § 46 lõike 5 alusel kehtestatud tegevliikme relva soetamisloale andmed müüdud relva ja selle müüja kohta.
 
 (2) On keelatud:
 

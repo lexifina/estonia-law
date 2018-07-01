@@ -2,9 +2,9 @@
 
 (1) Tegevusluba peab olema järgmistel tegevusaladel tegutsemiseks:
 
-- 1) relva, tulirelva olulise osa, tulirelva lisaseadise või laskemoona müük;
+- 1) relva, tulirelva olulise osa või laskemoona müük;
 
-- 1¹) relva, tulirelva olulise osa, tulirelva lisaseadise või laskemoona valmistamine;
+- 1¹) relva, tulirelva olulise osa või laskemoona valmistamine;
 
 - 2) relvade ümbertegemine ja parandamine teenusena;
 

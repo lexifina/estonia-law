@@ -4,7 +4,7 @@
 
 - 1) relva ümbertegemisest tingitud muudatused relvaandmetes (liik, mark, kaliiber, markeering). Relva ümbertegemiseks peab olema Politsei- ja Piirivalveameti eelnev luba;
 
-- 2) relvaomaniku või -valdaja nime muutumisega, elu- või asukoha vahetamisega teise haldusüksusesse, relvahoidla asukoha muutumisega seotud muudatused;
+- 2) relvaomaniku või -valdaja nime muutumisega ja relvade hoiukoha asukoha muutumisega seotud muudatused;
 
 - 3) muudatused muudes teenistus- ja tsiviilrelvade registrisse kantavates andmetes.
 

@@ -8,4 +8,4 @@
 
 (3) Lukk on tulirelva oluline osa, mis sulgeb padrunipesa ja hoiab löögimehhanismi padrunipesa suhtes lasu tegemiseks ettenähtud asendis.
 
-(4) Adapter on tulirelva relvarauda paigutatav relvaraud või vahetatav mehhanism, mis võimaldab kasutada väiksema kaliibriga laskemoona.
+(4) Adapter on tulirelva relvarauda paigutatav relvaraud või vahetatav mehhanism.

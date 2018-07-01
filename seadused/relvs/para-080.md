@@ -22,7 +22,7 @@
 
 - 3) teises riigis laskekõlbmatu relva kohta välja antud tõendi koopia selle olemasolul.
 
-(3) Avaldusele lisatakse relvaluba, selle puudumisel aga relva omamise seaduslikkust tõendav dokument. Nimetatud dokumendid tagastatakse pärast kontrollimist loa taotlejale.
+(3) Relvaloa puudumise korral lisatakse avaldusele relva omamise seaduslikkust tõendav dokument, mis tagastatakse pärast kontrollimist loa taotlejale.
 
 (4) Politsei- ja Piirivalveamet vaatab taotluse läbi hiljemalt ühe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise päevast.
 

@@ -4,7 +4,7 @@
 
 (2) Tulirelva osadena käsitatakse ka selle lisaseadmeid helisummutit, lasersihikut ja öösihikut.
 
-(3) Helisummuti on tulirelvaga tulistamisel tekkiva heli summutamiseks ettenähtud seade. Helisummuti omandamise õiguse annab relvaluba, millele on kantud sporditulirelv. Helisummutit on lubatud omada ja vallata sporditulirelva kasutamise eesmärgil lasketiirus. Helisummuti on lubatud kinnitada sporditulirelvale vaid lasketiirus.
+(3) Helisummuti on tulirelvaga tulistamisel tekkiva heli summutamiseks ettenähtud seade, mida on tulirelvale lubatud kinnitada ja kasutada jahipidamisel või lasketiirus või laskepaigas. Helisummuti omandamise õiguse annab relvaluba.
 
 (4) Lasersihik on tulirelvale sihtimiseks ettenähtud seade, kus sihtimiseks kasutatakse laserikiirt. Lasersihikut võib soetada, omada ja vallata vaid vastava spordialaga tegelemise eesmärgil.
 
