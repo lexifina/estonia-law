@@ -1,28 +1,6 @@
 # § 20¹. Notari poolt andmete edastamise kohustus
 
-(1) Notar on kohustatud kümne päeva jooksul pärast ehitise kui vallasasja või selle osa võõrandamise tehingu tõestamist esitama katastripidajale tehingu õiendi, kus on järgmised andmed:
-
-- 1) notariaalregistri number;
-
-- 2) tehingu liik (müük, vahetus, kinge või muu);
-
-- 3) tehinguobjekti asukoht;
-
-- 4) tehinguobjekti liik (ehitis, ehitise reaalosa);
-
-- 5) tehinguobjekti omandiosa suurus;
-
-- 6) tehinguobjekti pindala;
-
-- 7) ehitiste loetelu ja kasutusotstarve;
-
-- 8) andmed koormatiste olemasolu kohta;
-
-- 9) tehingu sooritamise kuupäev;
-
-- 10) tehingu hind, selle puudumisel tehinguväärtus;
-
-- 11) andmed tehingu poolte kohta (isiku liik, tehingu osapoolte arv).
+(1) [Kehtetu]
 
 (2) Notar on kohustatud kümne päeva jooksul pärast kinnistu või selle mõttelise osa võõrandamise tehingu tõestamist esitama katastripidajale võõrandaja kulul lepingu ärakirja. Ärakirja esitamise asemel võib notar Notarite Koja ja Maa-ameti kokkuleppe alusel, mis muu hulgas sisaldab andmete edastamise viisi, esitada katastripidajale tehingu õiendi, kus on järgmised andmed:
 

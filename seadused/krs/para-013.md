@@ -16,6 +16,8 @@
 
 (2) Käesoleva paragrahvi 1. lõike punktides 1–3 ja 5 sätestatud andmed esitab enne kinnistamist riigi maakatastri pidaja. Nimetatud andmed ei ole kanneteks asjaõigusseaduse ega käesoleva seaduse tähenduses.
 
-(3) Käesoleva paragrahvi 2. lõikes nimetatud andmete muutumisel, kui sellega ei kaasne kinnistu piiride muutumist katastriüksuse plaanil, parandab kinnistamiseks pädev isik need andmed registriosa esimeses jaos riigi maakatastri pidaja kirjaliku taotluse alusel.
+(3) Käesoleva paragrahvi 2. lõikes nimetatud andmete muutumisel, kui sellega ei kaasne kinnistu piiride muutumist looduses, parandab kinnistamiseks pädev isik need andmed registriosa esimeses jaos riigi maakatastri pidaja kirjaliku taotluse alusel.
 
-(4) Kui kinnistu pindala muutumisega kaasneb kinnistu piiride muutumine katastriüksuse plaanil, esitab riigi maakatastri pidaja koos andmete parandamise taotlusega kinnistu omaniku ja teiste kinnistusraamatust nähtuvate puudutatud isikute nõusoleku nende andmete parandamiseks kinnistusregistris. Omaniku ja puudutatud isiku nõusolek peab olema notariaalselt kinnitatud või digitaalselt allkirjastatud.
+(3¹) Kui käesoleva paragrahvi 2. lõikes nimetatud andmete muutmise või parandamise aluseks on ümberkruntimiskava kinnitamise või maakatastri andmete muutmise või parandamise otsus, parandab kinnistamiseks pädev isik need andmed registriosa esimeses jaos riigi maakatastri pidaja kinnistamisavalduse alusel.
+
+(4) Kui katastriüksuse piirid muutuvad looduses, esitab riigi maakatastri pidaja kinnistamisavalduse andmete muutmiseks. Avaldusele lisatakse kinnisasja omaniku ja teiste kinnistusraamatust nähtuvate puudutatud isikute nõusolekud.

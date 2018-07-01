@@ -8,7 +8,7 @@
 
 - 3) märke kustutamine, kui sellega kaasneb märkega tagatud õiguse kandmine kinnistusraamatusse või laevakinnistusraamatusse;
 
-- 4) kinnisasja, laeva või ehitatava laeva sundvõõrandamise teel riigile ülemineku kohta kande tegemine;
+- 4) kinnisasja, laeva või ehitatava laeva avalikes huvides omandamise, sealhulgas sundvõõrandamise teel riigile ülemineku kohta kande tegemine;
 
 - 5) kinnisasjast, laevast või ehitatavast laevast loobumise kande tegemine;
 
@@ -34,7 +34,9 @@
 
 - 16) laeva või ehitatava laeva laevakinnistusraamatust kustutamine;
 
-- 17) Maa-ameti poolt maareformi käigus hoonestusõiguse seadmise eesmärgil riigi omandisse jäetud maa puhul hoonestusõiguse kande tegemine.
+- 17) Maa-ameti poolt maareformi käigus hoonestusõiguse seadmise eesmärgil riigi omandisse jäetud maa puhul hoonestusõiguse kande tegemine;
+
+- 18) avalikes huvides kinnisasja vahetamisel nii riigi omandisse antava kui ka riigilt üle antava kinnisasja kohta kande tegemine.
 
 (2) Riigilõivu tasumisest on vabastatud:
 

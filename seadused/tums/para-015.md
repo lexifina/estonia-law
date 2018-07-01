@@ -16,7 +16,9 @@
 
 - 2) omandireformi käigus tagastatud vara;
 
-- 3) sundvõõranditasu ja hüvitisi sundvõõrandamisel, samuti riigile või kohaliku omavalitsuse üksusele kinnisasja sundvõõrandamise seaduse § 3 lõikes 1 sätestatud eesmärgil kinnisasja sundvõõrandamismenetluseta võõrandamisel saadud kasu juhul, kui võõrandamistehingule eelnevalt olid täidetud kinnisasja sundvõõrandamise seaduse § 3 lõikes 4 sätestatud nõuded;
+- 3) kinnisasja avalikes huvides omandamise seaduse alusel omandamise, sealhulgas sundvõõrandamise, ja sundvalduse seadmise eest makstavat tasu ja hüvitist, samuti sama seaduse alusel läbiviidud kinnisasjade vahetamisest ja maakorraldusest saadud tulu ja hüvitist;
+
+- 3¹) maakorraldustoimingu käigus saadud hüvitist;
 
 - 4) tulu isiklikus tarbimises oleva vallasasja võõrandamisest;
 

@@ -2,6 +2,6 @@
 
 (1) Katastripidaja kannab kitsenduste kaardile katastriüksuse kasutamise kitsendust põhjustava objekti asukoha (piirid) ning vajaduse korral esitab kitsenduse ulatuse.
 
-(2) Kitsenduste kaardile kannete tegemine, muutmine ja kustutamine toimub Tartu Maakohtu kinnistusosakonna teatise või vannutatud maamõõtja või vastavat litsentsi omava isiku poolt esitatud katastriüksuse moodustamise toimiku või muude õigusaktides sätestatud dokumentide alusel või õigusaktis ettenähtud muudel alustel.
+(2) Kanded kitsenduste kaardile teeb katastripidaja kitsenduste selgitamisel saadud andmete alusel. Katastriüksuse kasutamise kitsenduse ulatus arvutatakse kitsenduste kaardile kantud kitsenduse objekti ja mõjuala andmete alusel.
 
-(3) Kitsenduste kaardi mõõtkava võib katastripidaja otsusel olla suurem käesoleva seaduse § 11 2. lõikes ettenähtud mõõtkavast.
+(3) [Kehtetu]

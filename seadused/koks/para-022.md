@@ -70,7 +70,7 @@
 
 - 29) [Kehtetu]
 
-- 30) kinnisasja sundvõõrandamise taotluse esitamine;
+- 30) [Kehtetu]
 
 - 31) üldplaneeringu algatamine ja kehtestamine;
 

@@ -6,4 +6,4 @@
 
 (3) Planeeringu koostamise käigus läbiviidavale keskkonnamõju strateegilisele hindamisele kohaldatakse käesolevast seadusest tulenevaid menetlusnõudeid. Nõuded keskkonnamõju hindamise aruande sisule ja muudele tingimustele tulenevad keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seadusest.
 
-(4) Kehtestatud üld-, detail-, riigi või kohaliku omavalitsuse eriplaneeringu alusel läbiviidavale kinnisasja sundvõõrandamisele kohaldatakse kinnisasja sundvõõrandamise seadust.
+(4) Kehtestatud planeeringu alusel läbiviidavale kinnisasja avalikes huvides omandamisele, sealhulgas sundvõõrandamisele, kohaldatakse kinnisasja avalikes huvides omandamise seadust.

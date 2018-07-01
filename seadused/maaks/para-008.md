@@ -10,7 +10,7 @@
 
 - 4) [Kehtetu]
 
-- 5) nõuda kinnisasja piiri looduses kättenäitamist enne maakorralduskava kooskõlastamist;
+- 5) nõuda moodustatava kinnisasja asukoha looduses kättenäitamist enne maakorralduskava kooskõlastamist;
 
 - 6) nõuda maakorralduse tõttu kinnisasja väärtuse ja kasutamistingimuste muutumisel rendi- või hoonestusõiguse tasu muutmist;
 

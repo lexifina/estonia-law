@@ -1,23 +1,7 @@
 # § 73. ETAK-i andmete kasutusse andmine
 
-(1) ETAK-i andmed antakse kasutusse tärkandmetena, digitaalsete või tardkujul kaartidena või ruumiandmekogumitena.
+(1) ETAK-i andmed on digitaalsete ruumiandmekogumitena avalikkusele tasuta kättesaadavad.
 
-(2) Tasuliste andme- ja võrguteenuste, millega võimaldatakse käesoleva paragrahvi lõikes 1 nimetatud andmete kasutusse andmine, teenustasude alam- ja ülempiirid teenuste liikide kaupa on järgmised:
+(2) ETAK-i andmetest loodud kaardi ja plaani ning nende digitaalse trükifaili kasutusse andmise tasumäär on 2–20 eurot kaardilehe kohta või 2–60 eurot kaardi kohta
 
-- 1) andmete allalaadimise või kopeerimise korral 0,01–0,1 eurot megabaidi kohta ja 5–100 eurot abonenditasuna kuus;
-
-- 2) aero- ja ortofotode kasutusse andmise korral 0,01–1 eurot megapiksli kohta;
-
-- 3) ETAK-i andmete kasutusse andmise korral rasterkujul 0,01–1 eurot megapiksli kohta;
-
-- 4) ETAK-i andmete kasutusse andmise korral vektorkujul 0,01–0,5 eurot objekti kohta;
-
-- 5) kõrgusandmete kasutusse andmise korral 0,01–10 eurot ühe miljoni kõrguspunkti kohta;
-
-- 6) [Kehtetu]
-
-- 7) topograafiliste kaartide ja -plaanide ning teemakaartide ja -plaanide kasutusse andmise korral rasterkujul 2–20 eurot kaardilehe kohta;
-
-- 8) topograafiliste kaartide ja -plaanide ning teemakaartide ja -plaanide kasutusse andmise korral tardkujul 2–20 eurot kaardilehe kohta või 2–60 eurot kaardi kohta.
-
-(3) Arvestades käesoleva paragrahvi lõikes 2 sätestatut, kehtestab valdkonna eest vastutav minister määrusega ETAK-i tasuliste andme- ja võrguteenuste täpsustatud loetelu ning vastavad tasumäärad, samuti andmete kasutusse andmise ja teenuste osutamise tingimused.
+(3) ETAK-i kaartide ja plaanide loetelu, tasumäärad ning teenuste osutamise tingimused kehtestab valdkonna eest vastutav minister määrusega.

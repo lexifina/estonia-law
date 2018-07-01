@@ -10,7 +10,9 @@
 
 - 4) kohtunik, kohtunikuabi, kohtu kantseleijuhataja, kohtu arhivaar ning kinnistus- ja registrisekretär – kohtus säilitatava dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel;
 
-- 5) vannutatud maamõõtja – piiriprotokollil ning kinnisasja piiri muutmiseks antud nõusolekul oleva allkirja õigsuse kinnitamisel;
+- 5) maamõõtja – piiriprotokollile ja kinnisasjade jagamise, liitmise, piiride muutmise ning kinnisasja osade vahetamise plaanile antud kinnisasja omaniku allkirja õigsuse kinnitamisel;
+
+- 5¹) ümberkruntimist läbi viima õigustatud isik – maakorralduse osalise ja piiratud asjaõiguse omaja ümberkruntimiskavale antud allkirja õigsuse kinnitamisel;
 
 - 6) vandetõlk – dokumendi tõlke ja ärakirja õigsuse kinnitamisel;
 

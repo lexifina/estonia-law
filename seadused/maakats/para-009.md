@@ -6,9 +6,9 @@
 
 - 1) katastritunnus;
 
-- 2) asukoht ja olemasolul nimi;
+- 2) koha-aadress;
 
-- 3) omavalitsusüksuse nimetus;
+- 3) [Kehtetu]
 
 - 4) katastris registreerimise kuupäev, kuu ja aasta;
 
@@ -16,17 +16,19 @@
 
 - 6) kinnistamise kuupäev;
 
-- 7) omaniku, hoonestaja nimi, aadress ja isikukood, juriidilisel isikul asukoht, postiaadress ja registreerimisnumber;
+- 7) omaniku nimi ja isikukood või sünniaeg, juriidilise isiku puhul nimi ja registrikood;
 
 - 8) kasutamise kitsendused;
 
 - 9) sihtotstarve;
 
-- 10) üldpindala;
+- 10) pindala;
 
-- 11) pindalad kõlvikute ja sihtotstarvete lõikes;
+- 11) pindalad kõlvikute lõikes;
 
 - 12) piiripunktide andmed;
+
+- 12¹) moodustamise viis;
 
 - 13) [Kehtetu]
 
@@ -34,7 +36,9 @@
 
 - 15) [Kehtetu]
 
-- 16) katastritunnus või -tunnused, millest antud katastriüksus on moodustatud.
+- 16) katastritunnus või -tunnused, millest antud katastriüksus on moodustatud;
+
+- 17) katastripidaja märge.
 
 (2¹) Maa korralise ja erakorralise hindamise läbiviimiseks ning maa väärtust kajastavate andmete töötlemiseks moodustatakse tehingute andmebaas.
 
@@ -64,10 +68,16 @@
 
 - 12) andmed tehingu poolte kohta (isiku liik, tehingu osapoolte arv).
 
+(2³) Katastripidaja teeb katastriüksuse kohta katastrisse märke „Vajadus piiri asukoht kindlaks teha” juhul, kui naaberkatastriüksuste piiriandmed on vastuolulised või kui on tuvastatud, et piiripunktide asukohad maastikul ei ole kooskõlas katastrisse kantud piiriandmetega.
+
+(2⁴) Katastripidaja teeb katastriüksuse kohta katastrisse märke „Pindala on ebatäpne” juhul, kui katastriüksus on moodustatud kaardimaterjali alusel või aerofotogeodeetilisel meetodil või kui katastripidaja tuvastab ebatäpsed või vastuolulised piiriandmed.
+
+(2⁵) Katastriüksuse kohta võib teha mitu märget. Katastripidaja märge „Vajadus piiri asukoht kindlaks teha” ja märge „Pindala on ebatäpne” kantakse kinnistusraamatu esimesse jakku.
+
 (3) Katastripidaja võib vajaduse korral katastrisse kanda katastriüksuse kohta muid andmeid, sealhulgas katastriüksusel asuvate ehitiste andmed, ja moodustada andmebaase.
 
-(4) Maaregistrisse kande tegemine, sealhulgas muutmine ja kustutamine toimub seaduse, Vabariigi Valitsuse määruse, kohtuotsuse, Tartu Maakohtu kinnistusosakonna teatise, kohaliku omavalitsusorgani otsuse või vannutatud maamõõtja või vastavat litsentsi omava isiku poolt esitatud katastriüksuse moodustamise toimiku või muude õigusaktides sätestatud dokumentide alusel. Kande tegemise aluseks võib olla ka riigi või kohaliku omavalitsusorgani ülesandel tehtud erakorralise hindamise akt.
+(4) Maaregistri kande aluseks on kanne katastriüksuse kohta andmeid põhiandmetena pidavas riigi teises andmekogus.
 
 (4¹) Tehingute andmebaasi kande tegemine, sealhulgas muutmine ja kustutamine toimub tehingu õiendi või muude õigusaktides sätestatud dokumentide alusel.
 
-(5) Maaregistri juurde kuuluvad katastriüksuse plaan, katastrikaart, kitsenduste kaart ning maa kvaliteedi ja hindamise kaart.
+(5) Maaregistri juurde kuuluvad katastrikaart, kitsenduste kaart, katastri kõlvikukaart ning maa kvaliteedi ja hindamise kaart.

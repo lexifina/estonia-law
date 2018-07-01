@@ -2,4 +2,6 @@
 
 (1) Maakorralduses määratakse kindlaks kinnisomandi kitsendusi põhjustava objekti asukoht ja kitsenduse ulatus.
 
-(2) Kinnisomandi kitsendusi põhjustava objekti asukoht ja ulatus määratakse katastriüksuse plaanil.
+(2) [Kehtetu]
+
+(3) Kui maakorraldustoimingut viiakse läbi kinnisasjaga, mis on koormatud servituudiga, siis koostatakse servituudiala asukoha ja ulatuse plaan, millel näidatakse ka katastriüksuse piirid.

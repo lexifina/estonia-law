@@ -12,7 +12,7 @@
 
 - 4¹) avaliku enampakkumise korraldamine, millega lõpetatakse kaas- või ühisomand;
 
-- 5) sundvõõrandatava kinnisasja üleskirjutamine ja hindamine;
+- 5) [Kehtetu]
 
 - 6) sundvõõrandatava kinnisasja valduse ülevõtmise ja -andmise korralduse täitmine;
 
@@ -26,6 +26,6 @@
 
 (4) Sundvõõrandamistoimingute põhitasu maksab sundvõõrandi saaja. Tasu arvutatakse käesoleva seaduse § 35 alusel järgmiselt:
 
-- 1) sundvõõrandatava kinnisasja üleskirjutamise ja hindamise eest on kohtutäituri tasu pool tasumäärast, mis vastab üleskirjutatud kinnisasja hinnale hindamisakti kohaselt;
+- 1) [Kehtetu]
 
-- 2) sundvõõrandatava kinnisasja valduse ülevõtmise ja -andmise korralduse täitmise eest on kohtutäituri tasu üks kolmandik tasumäärast, mis vastab määratud sundvõõranditasu suurusele.
+- 2) sundvõõrandatava kinnisasja valduse ülevõtmise ja -andmise korralduse täitmise eest on kohtutäituri tasu üks kolmandik tasumäärast, mis vastab sundvõõrandamise otsuses märgitud tasule.

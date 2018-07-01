@@ -14,7 +14,7 @@
 
 - 1) isikule, kelle avaliku väljapaneku käigus tehtud arvamusi planeeringu kehtestamisel ei arvestatud;
 
-- 2) kinnisasja omanikule, kelle kinnisasi või selle osa on vaja detailplaneeringu elluviimiseks sundvõõrandada või seada selle suhtes sundvaldus;
+- 2) kinnisasja omanikule, kelle kinnisasi või selle osa on vaja detailplaneeringu elluviimiseks avalikes huvides omandada, sealhulgas sundvõõrandada, või selle suhtes sundvaldus seada;
 
 - 3) kinnisasja omanikule, kelle kinnisasjale kehtestati planeeringu koostamise käigus ajutine planeerimis- ja ehituskeeld;
 

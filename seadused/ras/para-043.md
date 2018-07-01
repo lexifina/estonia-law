@@ -4,7 +4,7 @@
 
 (2) Unikaalaadressi nõudvad aadressiobjektid on:
 
-- 1) elamud;
+- 1) elu- või ühiskondlik hoone;
 
 - 2) hooned, milles on eluruume ehk kortereid ja muid aadressi alusel eristamist vajavaid hooneosi;
 

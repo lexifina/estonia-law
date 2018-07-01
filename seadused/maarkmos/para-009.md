@@ -2,7 +2,7 @@
 
 (1) Kasutusvaldusesse antud maa ostuhinnaks on maa harilik väärtus.
 
-(2) Maa ostuhinna määramiseks tellib maa võõrandamise korraldaja maa erakorralise hindamise. Maa hindamisel lähtutakse maa sihtotstarbest. Maa hindamisel ei arvestata maad koormavat kasutusvaldust.
+(2) Maa hariliku väärtuse määramisel juhindutakse riigivaraseaduse §-s 46 sätestatust. Maa hindamisel lähtutakse maa sihtotstarbest. Maa hindamisel ei arvestata maad koormavat kasutusvaldust.
 
 (3) Hindamisakt ei tohi riigivara võõrandamise otsuse tegemise ajal olla vanem kui kuus kuud.
 

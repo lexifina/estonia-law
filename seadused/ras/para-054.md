@@ -1,6 +1,6 @@
 # § 54. Koha-aadressi määraja
 
-(1) Koha-aadressi määraja on kohalik omavalitsus.
+(1) Koha-aadressi määraja on linna- või vallavalitsus.
 
 (2) Koha-aadressi määraja tagab:
 

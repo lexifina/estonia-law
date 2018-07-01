@@ -34,4 +34,4 @@
 
 (8) Detailplaneeringu algatamisest teavitatakse käesoleva seaduse § 127 lõigetes 1 ja 2 nimetatud isikuid ja asutusi 30 päeva jooksul selle algatamisest arvates.
 
-(9) Kui detailplaneeringu algatamisel on teada või planeeringu koostamise käigus selgub, et detailplaneering võib kaasa tuua kinnisasja või selle osa sundvõõrandamise või selle suhtes sundvalduse seadmise vajaduse, teatab planeeringu koostamise korraldaja detailplaneeringu algatamisest kinnisasja omanikule seitsme päeva jooksul planeeringu algatamise otsuse tegemisest või sundvõõrandamise või sundvalduse seadmise vajaduse ilmnemise päevast arvates.
+(9) Kui detailplaneeringu algatamisel on teada või planeeringu koostamise käigus selgub, et detailplaneering võib kaasa tuua kinnisasja või selle osa avalikes huvides omandamise, sealhulgas sundvõõrandamise, või selle suhtes sundvalduse seadmise vajaduse, teatab planeeringu koostamise korraldaja detailplaneeringu algatamisest kinnisasja omanikule seitsme päeva jooksul planeeringu algatamise otsuse tegemisest või avalikes huvides omandamise, sealhulgas sundvõõrandamise, või sundvalduse seadmise vajaduse ilmnemise päevast arvates.

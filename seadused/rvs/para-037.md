@@ -34,6 +34,8 @@
 
 - 5) [Kehtetu]
 
+- 6) kinnisasi võõrandatakse ümberkruntimispiirkonnas maakorraldusseaduse alusel.
+
 (5) Vabariigi Valitsusel on õigus määrata sellise valitsusasutuste valitsemisel oleva riigivara liigid või väärtus, mille võõrandamise otsustab igal üksikjuhul Vabariigi Valitsus.
 
 (6) Vallasasja hariliku väärtusega alla 30 000 euro võib käesoleva paragrahvi lõigetes 3–5 nimetamata juhul võõrandada riigivara valitseja kehtestatud korras, arvestades käesoleva seaduse §-s 8 sätestatud põhimõtteid.

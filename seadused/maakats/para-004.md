@@ -4,11 +4,11 @@
 
 (2) Katastripidaja esitab Tartu Maakohtu kinnistusosakonnale:
 
-- 1) kinnistatava maaüksuse katastritunnuse, sihtotstarbe, aadressi- ja piiriandmed, pindala, katastriüksuse moodustamise viisi ning katastriüksuse plaani;
+- 1) kinnistatava katastriüksuse katastritunnuse, sihtotstarbe, aadressiandmed, pindala, katastripidaja märke selle olemasolul ning ligipääsu katastrikaardile elektroonilise keskkonna kaudu;
 
 - 2) käesoleva lõike punktis 1 nimetatud andmete muudatused.
 
-(2¹) Käesoleva paragrahvi lõikes 2 nimetatud andmete õigsuse eest vastutab katastripidaja.
+(2¹) [Kehtetu]
 
 (3) Tartu Maakohtu kinnistusosakond esitab katastripidajale:
 
@@ -25,6 +25,8 @@
 (3¹) Katastri ja kinnistusraamatu andmete elektroonilise ristkasutuse korral vahetatakse käesoleva paragrahvi 2. ja 3. lõikes nimetatud andmeid.
 
 (4) Katastripidaja ja Tartu Maakohtu kinnistusosakond võivad vahetada muid andmeid Vabariigi Valitsuse poolt kehtestatud korras ja ulatuses.
+
+(4¹) Kui katastriandmeid ei vahetata elektroonilise ristkasutuse teel, esitab katastripidaja Tartu Maakohtu kinnistusosakonnale kinnistamisavalduse maakorraldustoimingu alusel kande tegemiseks, katastriandmete muutmiseks või katastriandmete parandamiseks. Avaldusele lisatakse kinnisasja omanike vaheline kokkulepe või maakorralduskava kinnitamise või kande muutmise või parandamise otsus.
 
 (5) Andmed tuleb esitada mitte hiljem kui 10 päeva jooksul pärast vastava kande tegemist katastrisse või kinnistusraamatusse.
 

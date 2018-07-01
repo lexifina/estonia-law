@@ -6,6 +6,6 @@
 
 (2) Kinnisasja omandiõiguse üleminekul maakorraldustoimingute läbiviimise ajal loetakse uus omanik maakorralduse osaliseks ja talle lähevad üle endise omaniku õigused ja kohustused.
 
-(3) Riiki kui kinnisasja omanikku esindab maakorralduses osalisena kinnisasja valitsejaks määratud riigiasutus. Riiki kui kinnistamata kinnisasja omanikku esindab maakorraldustoimingute läbiviimisel osalisena kinnisasja asukohajärgne maavanem või tema poolt volitatud isik.
+(3) Riiki kui kinnisasja omanikku esindab maakorralduses osalisena riigivara valitseja või volitatud asutus.
 
-(4) Kui osaline on surnud, esindab kuni pärimisõiguse tunnistuse väljastamiseni osalist maakorraldustoimingu läbiviimisel osalisena kinnisasja asukohajärgne maavanem või tema poolt volitatud isik.
+(4) Kui osaline on surnud, esindab kuni pärimistunnistuse väljastamiseni osalist maakorraldustoimingu läbiviimisel osalisena kinnisasja asukohajärgne kohalik omavalitsus või tema poolt volitatud isik.
