@@ -8,7 +8,7 @@
 
 - 3) tubakatoote või sellega seonduva toote hoidmine, ladustamine või edasitoimetamine kaubanduslikul eesmärgil või kaubanduslikus koguses.
 
-(2) Isiku valduses olevate tubakatoodete ning alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses alternatiivsete tubakatoodete hulga määramisel kaubanduslikuks koguseks lähtutakse suitsuvabade tubakatoodete puhul käesoleva seaduse § 24 lõike 2 punktis 1 nimetatud piirkogusest ja muude toodete puhul alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 57¹ lõikes 1 nimetatud piirkogustest.
+(2) Isiku valduses olevate tubakatoodete ning alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses alternatiivsete tubakatoodete hulga määramisel kaubanduslikuks koguseks lähtutakse suitsuvabade tubakatoodete puhul käesoleva seaduse § 31¹ lõike 1 punktis 1 nimetatud piirkogusest ning muude toodete puhul alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse §-s 57¹ nimetatud piirkogustest.
 
 (2¹) Käitlemiseks mittelubatud suitsetatavaid tubakatooteid või alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses alternatiivseid tubakatooteid on suures koguses, kui nende tubakatoodete kogusele vastav arvestuslik aktsiis ületab sajakordselt või enam alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 56 lõikes 1¹ nimetatud aktsiisisumma.
 
