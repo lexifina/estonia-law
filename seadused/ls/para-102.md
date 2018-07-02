@@ -1,6 +1,6 @@
 # § 102. Tervisesekontrolli teostamine
 
-(1) A-, B-, BE-, C-, CE-, D- ja DE-kategooria ning nende alamkategooriate mootorsõiduki, T-kategooria traktori ja liikurmasina, B-kategooria takso ning A-, B- ja C-kategooria alarmsõiduki juhi ja juhtimisõiguse taotleja ning mootorsõidukijuhi õpetaja tervisekontrolli teeb perearst, töötervishoiuarst või tervishoiuteenuse osutaja juurde moodustatud liiklusmeditsiini komisjon (edaspidi liiklusmeditsiini komisjon).
+(1) A-, B-, BE-, C-, CE-, D- ja DE-kategooria ning nende alamkategooriate mootorsõiduki, T-kategooria traktori ja liikurmasina, B-kategooria takso ning A-, B- ja C-kategooria alarmsõiduki juhi ja juhtimisõiguse taotleja ning mootorsõidukijuhi õpetaja tervisekontrolli teeb perearst, töötervishoiuarst või tervishoiuteenuse osutaja juurde moodustatud liiklusmeditsiini komisjon (edaspidi liiklusmeditsiini komisjon). Kaitseväes võib tervisekontrolli teha eriarstiabi tegevusloa alusel tegutsev arst.
 
 (2) [Kehtetu]
 
