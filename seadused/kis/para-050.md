@@ -2,6 +2,8 @@
 
 (1) Kiirgustegevusloa omaja korraldab kiirgustöötajate isikudooside seiret ning seireandmete esitamise doosiregistrisse.
 
+(1¹) Kiirgustegevusloa omaja annab töötajale või välistöötajale tema soovi korral juurdepääsu tema individuaalse seire tulemustele, sealhulgas mõõtmistulemustele, mida tulemuste hindamisel võidi kasutada, või dooside hindamise tulemustele, kui hindamise aluseks oli järelevalve töökohas.
+
 (2) A-kategooria kiirgustöötajate isikudooside seire töökohal on pidev ja isikudooside seireandmete kontrollimine toimub vähemalt üks kord kuus.
 
 (3) B-kategooria kiirgustöötajate isikudooside seire peab olema piisav näitamaks, et töötaja on liigitatud B-kategooriasse õigesti.

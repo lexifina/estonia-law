@@ -30,4 +30,6 @@
 
 (3) Kui kiirgustegevusluba taotletakse radioaktiivse aine Eesti Vabariiki sisseveoks riigist, mis ei ole Euroopa Liidu liikmesriik, või Eestist väljaveoks riiki, mis ei ole Euroopa Liidu liikmesriik, esitab loa taotleja keskkonnaseadustiku üldosa seaduse § 42 lõike 1 punktides 1, 2, 5 ja 6 nimetatud andmed ning radioaktiivset ainet iseloomustavad andmed.
 
+(3¹) Kiirgustegevusloa taotlus koos lisadega esitatakse loa andjale keskkonnaotsuste infosüsteemi kaudu ja taotlus kinnitatakse digitaalallkirjaga.
+
 (4) Kiirgustegevusloa taotlusele esitatavad täpsustatud nõuded ja taotluse andmete nimistud kehtestab valdkonna eest vastutav minister määrusega.

@@ -1,7 +1,9 @@
 # § 44. Diagnostiline referentsväärtus
 
-(1) Meditsiiniradioloogia protseduuride optimeerimisel kasutatakse diagnostilisi referentsväärtusi. Nende ületamisel tuleb kaaluda meetmeid patsiendikiirituse vähendamiseks.
+(1) Diagnostilisi referentsväärtusi kasutatakse meditsiinikiirituse protseduuride optimeerimisel. Nende ületamisel tuleb kaaluda asjakohaseid meetmeid patsiendidoosi vähendamiseks.
 
-(2) Diagnostiline referentsväärtus on diagnostilise meditsiiniradioloogia protseduuriga kaasneva doosi või radiofarmatseutilise ravimi aktiivsuse võrdlustase standardsuurusega, mida kasutatakse patsiendidoosi optimeerimise eesmärgil.
+(2) Diagnostiline referentsväärtus on meditsiinikiirituse protseduuriga kaasneva kiirgusdoosi või radiofarmatseutilise ravimi aktiivsuse võrdlustase standardsuurusega patsiendi jaoks.
 
-(3) Diagnostilised referentsväärtused kehtestab valdkonna eest vastutav minister määrusega.
+(2¹) Diagnostiliste referentsväärtuste määramise tagab Terviseamet.
+
+(3) Diagnostilised referentsväärtused ja diagnostiliste referentsväärtuste määramise nõuded kehtestab valdkonna eest vastutav minister määrusega.

@@ -8,7 +8,7 @@
 
 - 3) kiirgustegevuskoha seireprogrammid;
 
-- 4) kiirgusseireks kasutatavad mõõtevahendid;
+- 4) kaitsevahendid ja mõõteseadmed, kaasa arvatud nende valik ja kontrollimine;
 
 - 5) kiirgusohutuse kvaliteedijuhtimise süsteemi koostamine;
 
@@ -16,6 +16,8 @@
 
 - 7) riskianalüüs ja kiirgushädaolukorra lahendamise planeerimine;
 
-- 8) kiirgustöötajate koolitamine.
+- 8) kiirgustöötajate ja kiirgusohutuse spetsialistide koolitamine;
+
+- 9) uue või kohandatud kiirgusallika kasutuselevõtt.
 
 (2) Kiirguseksperdina tohib tegutseda sellekohase tunnistuse saanud või tunnustatud füüsiline isik.

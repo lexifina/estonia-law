@@ -1,3 +1,5 @@
-# § 112. Riikliku järelevalve teostamine
+# § 112. Riiklik järelevalve
 
-Kiirgusohutuse riiklikku järelevalvet teostab Keskkonnainspektsioon. Käesoleva seaduse 8. peatükis nimetatud kaitsemeetmete rakendamisel teostavad järelevalvet ka Keskkonnaamet, Päästeamet ning Politsei- ja Piirivalveamet.
+(1) Kiirgusohutuse riiklikku järelevalvet teeb Keskkonnainspektsioon. Käesoleva seaduse 8. peatükis nimetatud kaitsemeetmete rakendamisel teeb järelevalvet ka Keskkonnaamet.
+
+(2) Käesoleva seaduse § 97 lõike 3 alusel kehtestatud määruse nõuete täitmise järelevalvet teevad Tööinspektsioon ja Keskkonnainspektsioon määruses sätestatu kohaselt.

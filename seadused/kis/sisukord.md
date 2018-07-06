@@ -26,7 +26,7 @@
 
 - 2. jagu Kiirgustegevusluba radioaktiivsete jäätmete sisse-, välja- ja läbiveoks
 
-- 3. jagu Kiirgusekspert ja meditsiinifüüsika spetsialist
+- 3. jagu Kiirgusekspert ja meditsiinifüüsika ekspert
 
 5. peatükk Looduskiiritus
 

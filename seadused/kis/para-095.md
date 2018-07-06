@@ -1,15 +1,25 @@
-# § 95. Meditsiinifüüsika spetsialist
+# § 95. Meditsiinifüüsika ekspert
 
-(1) Meditsiinifüüsika spetsialist on isik, kes nõustab oma teadmiste ja oskuste ulatuses nii meditsiiniradioloogia protseduuri teostajaid kui ka muid huvitatud osalisi, muu hulgas järgmistes valdkondades:
+(1) Meditsiinifüüsika ekspert tegutseb, nõustab ja osaleb oma teadmiste ja oskuste ulatuses meditsiinivaldkonnas:
 
-- 1) patsiendidosimeetria;
+- 1) meditsiinikiiritusseadme kasutamisel kiirgusfüüsikaga seonduvates küsimustes;
 
-- 2) meditsiinikiirituse optimeerimine;
+- 2) patsiendi dosimeetria küsimustes;
 
-- 3) meditsiiniteenuse kvaliteedi tagamine.
+- 3) meditsiinikiirituse optimeerimisel;
 
-(2) Meditsiinifüüsika spetsialist osaleb meditsiiniradioloogia protseduuri optimeerimisel ning meditsiinikiiritusseadmete ja kiirguskaitsevahendite kvaliteedikontrolli ja hankimise protsessis.
+- 4) meditsiinikiirituse protseduuri kvaliteedi tagamisel;
 
-(3) Meditsiinifüüsika spetsialistina tohib tegutseda füüsiline isik, kellel on biomeditsiinitehnika inseneri või sellega võrdsustatud kutsetunnistus diagnostilise radioloogia, nukleaarmeditsiini või kiiritusravi erialal.
+- 5) meditsiinikiiritusseadme heakskiidukatsete tegemisel;
 
-(4) Biomeditsiinitehnika inseneri kutsetunnistus antakse kutseseaduses sätestatud korras.
+- 6) meditsiinikiiritusseadme, kaitsevahendi ja mõõteseadme hankimise ja hindamise protsessis;
+
+- 7) meditsiinikiiritusseadme ja -rajatise tehnilise kirjelduse ettevalmistamises;
+
+- 8) selliste sündmuste analüüsimises, millega kaasneb või võib kaasneda avariikiiritus või kavandamata meditsiinikiiritus;
+
+- 9) töötajate koolitamisel.
+
+(2) Heakskiidukatsed on meditsiinikiiritusseadme esmakordsele või ümberehitusjärgsele kasutamisele vahetult eelnevad katsed seadmele ettenähtud ohutuse ja toimimisnäitajate kontrollimiseks ning toimimisnäitajate baasväärtuse määramiseks.
+
+(3) Meditsiinifüüsika eksperdina tohib tegutseda füüsiline isik, kellel on volitatud biomeditsiinitehnika inseneri või sellega võrdsustatud kutsetunnistus diagnostilise radioloogia, nukleaarmeditsiini või kiiritusravi erialal.

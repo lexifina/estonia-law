@@ -9,3 +9,7 @@
 - 2) ioniseerivat kiirgust emiteeriva ja suurema kui 5-kilovoldise potentsiaalide vahe juures töötava elektriseadme kasutamine;
 
 - 3) tuumakäitise käitamine.
+
+(3) Töötlemine käesoleva seaduse tähenduses on keemilised ja füüsikalised toimingud radioaktiivse materjaliga, sealhulgas kaevandamine, muundamine, lõhustuva või fertiilse tuumamaterjali rikastamine ning kasutatud tuumkütuse ümbertöötamine.
+
+(4) Radioaktiivne materjal on radioaktiivseid aineid sisaldav materjal.

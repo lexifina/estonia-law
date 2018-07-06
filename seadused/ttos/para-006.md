@@ -12,6 +12,8 @@
 
 (3) Tööandja tagab, et radioaktiivset ainet kasutades või seda ainet sisaldava töövahendiga töötades järgitaks kiirgusseaduses sätestatud ohutusnõudeid ning et aine või töövahend ei satuks kõrvalise isiku kätte.
 
+(3¹) Tööruumide õhu radoonisisalduse viitetase, õhu radoonisisalduse mõõtmise kord ja tööandja kohustused kõrgendatud radooniriskiga töökohtadel sätestatakse kiirgusseaduse § 97 lõike 3 alusel kehtestatud määruses.
+
 (4) Töökoha sisekliima – õhutemperatuur ja -niiskus ning õhu liikumise kiirus – peab olema tööülesande täitmiseks sobiv, tagada tuleb töökohtade varustatus värske õhuga. Sobiva sisekliima määramisel tuleb arvestada töötajate arvu ruumis, töötajate vaimset ja füüsilist koormust, tööruumi suurust, kasutatavate töövahendite spetsiifikat ning tehnoloogilise protsessi laadi.
 
 (5) Töökeskkonna müra ja vibratsioon peavad olema sellise tasemega, et nende kahjulik toime töötajale oleks välditud või viidud võimalikult madalale tasemele ka pikaajalise töötamise vältel. Kontsentreerumist, mõtlemist, otsustamist ja suhtlemist vajava töö puhul ei tohi müra segada tööülesande täitmist. Müra ei tohi segada helisignaalide arusaadavust.

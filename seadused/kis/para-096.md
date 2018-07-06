@@ -2,10 +2,38 @@
 
 (1) Keskkonnaamet tagab uuringute või muude asjakohaste meetodite abil kõikide toimingute väljaselgitamise, mille korral looduslikud kiirgusallikad võivad põhjustada töötajatele või elanikele suuremat kiiritust, kui on käesoleva seaduse alusel kehtestatud elaniku efektiivdoosi piirmäär.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud toiminguteks on muu hulgas:
+(1¹) Looduslik kiirgusallikas on looduslik, maapinnas sisalduv või kosmilise päritoluga ioniseeriva kiirguse allikas.
 
-- 1) tööd mineraalveeallikatel, koobastes, kaevandustes ja allmaarajatistes;
+(2) Toimingud, mille korral looduslikud kiirgusallikad võivad põhjustada töötajatele või elanikele suuremat kiiritust, kui on käesoleva seaduse alusel kehtestatud elaniku efektiivdoosi piirmäär, on muu hulgas:
 
-- 2) tööd ainetega, mis sisaldavad lisandina looduslikke radioaktiivseid aineid;
+- 1) haruldaste muldmetallide eraldamine monatsiidist;
 
-- 3) lennumeeskonna töö kõrglendudel.
+- 2) tooriumiühendite tootmine ja tooriumi sisaldavate toodete valmistamine;
+
+- 3) nioobiumi-tantaalimaagi töötlemine;
+
+- 4) nafta ja gaasi tootmine;
+
+- 5) geotermilise energia tootmine;
+
+- 6) TiO2 pigmendi tootmine;
+
+- 7) fosfori termiline tootmine;
+
+- 8) tsirkooni ja tsirkooniumi töötlemine;
+
+- 9) fosforväetiste tootmine;
+
+- 10) tsemendi tootmine ja klinkerahjude hooldus;
+
+- 11) kivisöega köetavate elektrijaamade käitamine ja keskküttekatelde hooldus;
+
+- 12) fosforhappe tootmine;
+
+- 13) raua esmane tootmine;
+
+- 14) tina, plii ja vase sulatamine;
+
+- 15) põhjavee puhastusjaamade käitamine;
+
+- 16) muude maakide kui uraani kaevandamine.

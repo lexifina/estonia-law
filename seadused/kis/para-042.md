@@ -1,15 +1,15 @@
-# § 42. Nõuded meditsiiniradioloogia protseduuridele
+# § 42. Meditsiinikiirituse protseduur
 
-(1) Meditsiiniradioloogia protseduuri tegev tervishoiuteenuse osutaja on kohustatud:
+(1) Meditsiinikiirituse protseduuri tegemisel peab meditsiinikiirituse kasutamine olema põhjendatud ja protseduuri tegemisest tulenev eeldatav kasu üksikisikule või ühiskonnale peab kaaluma üles kiiritamisest tuleneva võimaliku isikukahjustuse.
 
-- 1) teostama protseduure põhjendatult ja optimeeritult, sealhulgas tagama, et kiiritust antakse ainult vajalikul hulgal selleks määratud kehaosadele ning patsiendile manustatava radioaktiivse aine kogus on õige;
+(1¹) Meditsiinikiirituse protseduuri tuleb teha optimeeritult, hoides protseduuri tegemisel kiirgusdoosi nii väiksena, kui see on protseduuri eesmärgi saavutamiseks võimalik ja mõistlik.
 
-- 2) teavitama patsienti ioniseeriva kiirgusega kaasnevatest ohtudest;
+(1²) Patsienti peab enne meditsiinikiirituse protseduuri tegemist teavitama ioniseeriva kiirgusega kaasnevatest ohtudest ja kättesaadava teabe põhjal peavad olema välja selgitatud andmed patsiendile varem tehtud meditsiinikiirituse protseduuride kohta.
 
-- 3) välja selgitama tema käsutuses oleva teabe põhjal andmed patsiendile varem teostatud meditsiiniradioloogia protseduuride kohta.
+(2) Meditsiinikiirituse protseduur on iga toiming, mis on seotud meditsiinikiiritusega.
 
-(2) Meditsiiniradioloogia protseduur on iga toiming, mis on seotud meditsiinikiiritusega.
+(2¹) Meditsiinikiiritusest tingitud võimalik isikukahjustus on üksikisikul või tema järeltulijal kliiniliselt avalduv kahjulik mõju, mis ilmneb kohe või viivitusega.
 
-(3) Meditsiiniradioloogia protseduuri tegev tervishoiuteenuse osutaja tagab kiirgusallika ohutuse ja kaitsesüsteemide korrasoleku.
+(3) [Kehtetu]
 
-(4) Kiirgusohutusnõuded meditsiiniradioloogia protseduuride tegemisel ja meditsiinikiiritust saavate isikute kaitse nõuded kehtestab valdkonna eest vastutav minister määrusega.
+(4) Meditsiinikiirituse protseduuride kiirgusohutusnõuded kehtestab valdkonna eest vastutav minister määrusega.
