@@ -1,3 +1,3 @@
-# § 75. Seaduse kehtetuks tunnistamine
+# § 75.
 
-Autoveoseadus (RT I 2000, 54, 346) tunnistatakse kehtetuks.
+–
