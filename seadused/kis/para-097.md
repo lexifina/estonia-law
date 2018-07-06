@@ -1,17 +1,19 @@
 # § 97. Meetmed töötajate ja elanike kaitseks
 
-(1) Lennumeeskonna kaitsmiseks, kui see võib kosmilise kiirguse tõttu saada aastas suuremat kiiritust, kui on käesoleva seadusega kehtestatud elaniku efektiivdoosi piirmäär, peab tööandja:
+(1) Toimingute puhul, mille korral looduslikud kiirgusallikad võivad põhjustada töötajatele või elanikele suuremat kiiritust, kui on käesoleva seaduse alusel kehtestatud elaniku efektiivdoosi piirmäär, on Keskkonnaametil õigus nõuda tööandjalt:
 
-- 1) korraldama kiiritusest põhjustatud dooside seire;
+- 1) kiirgusohutushinnangu esitamist;
 
-- 2) arvestama dooside suurust töögraafikute koostamisel;
+- 2) kiiritusest põhjustatud dooside seire korraldamist;
 
-- 3) teavitama töötajaid nende tööga seotud terviseriskist;
+- 3) dooside suuruse arvestamist töögraafiku koostamisel;
 
-- 4) rakendama erimeetmeid naistöötajate tervise kaitseks raseduse ajal ja vajaduse korral lapse imetamise ajal.
+- 4) töötajate teavitamist nende tööga seotud terviseriskist ja asjakohast juhendamist;
 
-(2) Kui Keskkonnaametil on põhjendatud kahtlus, et tööandja tegevusalas on toiminguid, mille korral looduslikud kiirgusallikad võivad põhjustada töötajate või elanike suuremat kiiritust kui on käesoleva seaduse alusel kehtestatud elaniku efektiivdoosi piirmäär, on Keskkonnaametil õigus nõuda tööandjalt kiirgusseire korraldamist või kiirgusohutushinnangu esitamist.
+- 5) erimeetmete rakendamist naistöötajate tervise kaitseks raseduse ajal ja vajaduse korral lapse imetamise ajal;
 
-(3) Kui kiirgusseire tulemusel või kiirgusohutushinnangu põhjal selgub, et elaniku efektiivdoosi piirmäära ületatakse, peab tööandja rakendama käesoleva paragrahvi lõikes 1 sätestatud meetmeid ning võtma tarvitusele abinõud, mis välistavad elanikel piirmäära ületava doosi saamise.
+- 6) asjakohaste abinõude tarvitusele võtmist, et vältida või minimeerida töötajatel ja elanikel käesoleva seaduse alusel kehtestatud elaniku efektiivdoosi piirmäära ületava doosi saamise võimalust.
 
-(4) Kui Keskkonnaameti hinnangul ei ole käesoleva paragrahvi lõikes 1 sätestatud meetmete rakendamine inimese tervise püsivaks kaitseks küllaldane, võib ta nõuda tööandjalt kiirgustegevusluba.
+(2) Kui Keskkonnaameti hinnangul ei ole käesoleva paragrahvi lõikes 1 sätestatud meetmete rakendamine piisav ja töötajad võivad saada elaniku efektiivdoosi piirmäärast suurema aastase efektiivdoosi, peab tööandja taotlema kiirgustegevusloa.
+
+(3) Tööruumide õhu radoonisisalduse viitetaseme, õhu radoonisisalduse mõõtmise korra ja tööandja kohustused kõrgendatud radooniriskiga töökohtadel kehtestab valdkonna eest vastutav minister määrusega.

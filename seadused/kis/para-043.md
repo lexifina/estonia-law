@@ -1,9 +1,13 @@
-# § 43. Meditsiiniradioloogia protseduuride kliiniline audit
+# § 43. Meditsiinikiirituse protseduuride kliiniline audit
 
-(1) Meditsiiniradioloogia protseduuri tegev kiirgustegevusloa omaja peab meditsiiniradioloogia protseduuride kvaliteedi tagamiseks läbi viima sõltumatu meditsiiniradioloogia protseduuride kliinilise auditi.
+(1) Meditsiinikiirituse protseduuride kliinilise auditi nõuetekohase tegemise tagab kiirgustegevusloa omaja.
 
-(2) Meditsiiniradioloogia protseduuride kliiniline audit on meditsiinikiirituse kasutamise kliinilise tulemuslikkuse, sealhulgas ohutuse ja kvaliteedi parandamise eesmärgil teostatav meditsiiniradioloogia praktika kavakindel läbivaatamine ja võrdlemine hea tava standarditega.
+(2) Meditsiinikiirituse protseduuride kliiniline audit on kliinilise tulemuslikkuse, ohutuse ja kvaliteedi parandamise eesmärgil meditsiinikiirituse praktika kavakindel läbivaatamine ja võrdlemine hea tava standarditega, vajaduse korral muutes asjakohaselt meditsiinikiirituse praktikat, kohandades standardeid ja korraldades kiirgustöötajate või meditsiinikiirituse protseduuridega seotud muude töötajate koolitust ja juhendamist.
 
-(3) Kliinilise auditi käigus hinnatakse kompleksselt meditsiinikiiritusega seotud kliinilist tegevust.
+(2¹) Meditsiinikiirituse praktika on meditsiinikiirituse protseduuride tegemine ning protseduuriga seotud eelnevate ja järgnevate toimingute tegemine.
 
-(4) Kliiniline audit, mille teostavad sama asutusega seotud auditeerivas valdkonnas kliinilist pädevust omavad isikud, peab toimuma kord aastas. Asutusevälised auditeerivas valdkonnas kliinilist pädevust omavad isikud tuleb kaasata kliinilisse auditisse kord viie aasta jooksul.
+(3) [Kehtetu]
+
+(4) [Kehtetu]
+
+(5) Meditsiinikiirituse protseduuride kliinilise auditi nõuded kehtestab valdkonna eest vastutav minister määrusega.

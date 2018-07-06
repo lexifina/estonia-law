@@ -1,3 +1,3 @@
-# § 25. Kiirgusohutusalase tegevuse korraldamine
+# § 25. Kiirgusohutustegevuse korraldamine
 
-Kiirgusohutusalast tegevust korraldab oma pädevuse piires Keskkonnaministeerium Keskkonnainspektsiooni ja Keskkonnaameti kaudu.
+Kiirgusohutustegevust korraldab oma pädevuse piires Keskkonnaministeerium Keskkonnainspektsiooni ja Keskkonnaameti kaudu, kaasates selleks teisi asjaomaseid asutusi ning võttes muu hulgas arvesse valdkonnapõhiseid käitamiskogemusi, otsustusprotsessi tulemusi, asjaomase tehnoloogia arengut ja teadusuuringuid.

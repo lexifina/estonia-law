@@ -1,3 +1,3 @@
 # § 51. Välistöötaja
 
-Välistöötaja on kiirgustöötaja, kaasa arvatud praktikant ja üliõpilane, kes ajutiselt või alaliselt töötab teises ettevõttes käesoleva seaduse § 53 lõike 1 punktis 1 nimetatud kontrollialal, sealhulgas remondib või hooldab kiirgusallika kiirgust tekitavaid osi.
+Välistöötaja on kiirgustöötaja, kaasa arvatud praktikant ja üliõpilane, keda ei ole tööle võtnud jälgimisala või kontrolliala eest vastutav isik, kuid kes täidab neil aladel tööülesandeid.
