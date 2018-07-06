@@ -16,13 +16,13 @@
 
 (5) Vedajat võib pidada hea maine nõudele mittevastavaks, kui teda on tasulisel või oma kulul korraldataval veoseveol karistatud rohkem kui ühe korra:
 
-- 1) karistusseadustiku §-s 279, käesoleva seaduse § 64 lõikes 3 või 6, liiklusseaduse §-s 202, 208, 210, 210², 210⁴, 210⁶, 213, 216, 217¹, 225, 243, 244, 261² või 261³ sätestatud väärteo eest või
+- 1) karistusseadustiku §-s 279, käesoleva seaduse käesoleva seaduse § 66 lõikes 3 või raske ohtlikkuse tasemega rikkumisena lõikes 4, liiklusseaduse §-s 202, 208, 210, 210², 210⁴, 210⁶, 213, 216, 217¹, 225, 243, 243¹, 244, 261² või 261³ sätestatud väärteo eest või
 
 - 2) välisriigis toime pandud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 1 punktis b nimetatud raske õigusrikkumise eest.
 
 (6) Käesoleva paragrahvi lõikes 5 sätestatud alusel teeb otsuse Majandus- ja Kommunikatsiooniministeerium või tema volitusel Maanteeamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
 
-(7) Tegevusloa taotleja ja vedaja hea maine nõudele vastavuse hindamisel võetakse arvesse käesoleva paragrahvi lõikes 4 või 5 nimetatud õigusrikkumise karistusandmeid, mis ei ole karistusregistri seaduse kohaselt sellest registrist kustutatud, või asjaolu, et nimetatud rikkumise toimepanemisel välisriigis ei ole välisriigis tehtud otsuse jõustumisest möödunud karistusregistri seaduse §-s 24 sätestatud karistusandmete kustutamise tähtaeg. Asjaolu, kas tegevusloa taotlejat või vedajat on karistatud tasulisel või oma kulul korraldataval veoseveol, tehakse kindlaks liiklusseaduse § 200² punktide 1–3 alusel liiklusjärelevalve infosüsteemi kantud andmete põhjal.
+(7) Tegevusloa taotleja ja vedaja hea maine nõudele vastavuse hindamisel võetakse arvesse käesoleva paragrahvi lõikes 4 või 5 nimetatud õigusrikkumise karistusandmeid, mis ei ole karistusregistri seaduse kohaselt sellest registrist kustutatud, või asjaolu, et nimetatud rikkumise toimepanemisel välisriigis ei ole välisriigis tehtud otsuse jõustumisest möödunud karistusregistri seaduse §-s 24 sätestatud karistusandmete kustutamise tähtaeg. Asjaolu, kas tegevusloa taotlejat või vedajat on karistatud tasulisel või oma kulul korraldataval veoseveol, tehakse kindlaks karistusregistri ja liiklusseaduse § 200² punktide 1–3 alusel liiklusjärelevalve infosüsteemi kantud andmete põhjal.
 
 (8) Tegevusloa taotleja peab määrama ja vedaja veokorraldust peab pidevalt juhtima vähemalt üks Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artiklis 4 nimetatud veokorraldaja (edaspidi veokorraldusjuht), kelle maine on artikli 3 lõike 1 punkti b tähenduses hea ning kes vastab käesoleva seaduse §-s 8 sätestatud nõuetele.
 
