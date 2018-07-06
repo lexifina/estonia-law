@@ -20,7 +20,7 @@
 
 (4) Veokorraldusjuhti võib pidada hea maine nõudele mittevastavaks, kui teda on karistatud rohkem kui ühe korra:
 
-- 1) liiklusseaduse §-s 202, 208, 210, 210², 210⁴, 210⁶, 213, 216, 217¹, 224–226, § 227 lõikes 3 või 4, § 243 lõikes 2, §-s 244 või 261³ sätestatud väärteo eest või
+- 1) liiklusseaduse §-s 202, 208, 210, 210², 210⁴, 210⁶, 213, 216, 217¹, 224–226, § 227 lõikes 3 või 4, § 243¹ lõikes 1, §-s 244 või 261³ sätestatud väärteo eest või
 
 - 2) välisriigis toime pandud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 1 punktis b nimetatud raske õigusrikkumise eest.
 

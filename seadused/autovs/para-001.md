@@ -2,13 +2,13 @@
 
 (1) Käesolevas seaduses sätestatakse autoveo korraldamise ning veokorraldaja ja autojuhi koolituse korraldamise alused, veoseveo korraldaja ja veose saatja kohustused, nõuded veoseohutusele, nõuded autovedu teostavale autojuhile, vastutus nõuete rikkumise eest ning riikliku järelevalve korraldus.
 
-(2) Tasulise sõitjateveo korraldamist reguleeritakse ühistranspordiseadusega. Tasulisele sõitjateveole kohaldatakse ka käesoleva seaduse 6. peatükis kahepoolset veoluba käsitlevaid sätteid, § 29 lõike 1 punkte 3 ja 6, § 30 lõiget 4, §-e 36–38, 12. peatükis sätestatud riikliku järelevalve meetmeid seoses kahepoolse veoloa ning autojuhi ameti- ja täienduskoolitusega, §-e 55 ja 58, §-de 59 ja 60 sätteid seoses kahepoolse veoloaga, §-e 65–67 ja 71 ning § 72 lõikeid 3 ja 4.
+(2) Tasulise sõitjateveo korraldamist reguleeritakse ühistranspordiseadusega. Tasulisele sõitjateveole kohaldatakse ka käesoleva seaduse 6. peatükis kahepoolset veoluba käsitlevaid sätteid, § 29 lõike 1 punkte 3 ja 6, § 30 lõiget 4, § 31 lõiget 3, §-e 36–38, 12. peatükis sätestatud riikliku järelevalve meetmeid seoses kahepoolse veoloa ning autojuhi ameti- ja täienduskoolitusega, §-e 55 ja 60, §-de 61 ja 62 sätteid seoses kahepoolse veoloaga, §-e 67–69 ja 73 ning § 74 lõikeid 2 ja 3.
 
 (3) Käesolevat seadust ei kohaldata sõiduautoga oma kulul sõitjateveole.
 
 (4) Käesolevat seadust ei kohaldata Kaitseväe ja Kaitseliidu ning riigikaitseseaduse alusel Eestis viibiva välisriigi relvajõudude sõidukiga autoveo korraldamisele.
 
-(5) Käesolevat seadust ei kohaldata autoveole, mida tehakse riigikaitselise sundkoormise seaduse alusel määratud veokohustuse täitmiseks.
+(5) Käesolevat seadust ei kohaldata autoveole, mida tehakse riigikaitseliste sundkoormiste seaduse alusel määratud veokohustuse täitmiseks.
 
 (6) Käesolevat seadust ei kohaldata välisesinduse auto või autorongiga autoveo korraldamisele.
 
