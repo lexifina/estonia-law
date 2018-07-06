@@ -1,3 +1,3 @@
-# § 80. Ühistranspordiseaduse muutmine
+# § 80.
 
-Ühistranspordiseaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
