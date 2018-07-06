@@ -1,5 +1,9 @@
-# § 26¹. Tööandja kohustuste täitmata jätmine suhetes ametiühinguga
+# § 26¹. Kohustuste täitmata jätmine suhetes ametiühinguga
 
-Tööandja poolt kollektiiv- või muu lepingu sõlmimise või muutmise läbirääkimistesse mitteasumise, samuti ametiühingu organi töös või koolituses osalemise mittevõimaldamise eest või töötaja õiguste piiramise eest sõltuvalt tema kuulumisest ametiühingusse või tegutsemisest ametiühingu valitud esindajana –
+(1) Kollektiiv- või muu lepingu sõlmimise või muutmise läbirääkimistesse asumata jätmise, samuti ametiühingu organi töös või koolituses osalemise võimaldamata jätmise eest või töötaja õiguste piiramise eest sõltuvalt tema kuulumisest ametiühingusse või tegutsemisest ametiühingu valitud esindajana –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 3200 eurot.
