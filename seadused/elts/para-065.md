@@ -28,9 +28,11 @@
 
 - 4) võrguettevõtja võrgus puudub võrguteenuse osutamiseks vajalik edastamisvõimsus;
 
+- 4¹) tootmisseadme liitumiseks või tarbimis- ja tootmistingimuste muutmiseks puudub võrguettevõtja teeninduspiirkonnas asuvas üliväikeses eraldatud võrgus võrguteenuse osutamiseks vajalik tarbimisnõudlus;
+
 - 5) selline õigus tuleneb käesolevas seaduses sätestatud muust alusest.
 
-(4) Võrguettevõtja põhjendab võrguteenuse osutamisest keeldumist. Keeldumist põhjendades tuleb viidata keeldumise õiguslikule alusele. Käesoleva paragrahvi lõike 3 punktis 4 sätestatud alusel keeldumisest teatab võrguettevõtja Konkurentsiametile.
+(4) Võrguettevõtja põhjendab võrguteenuse osutamisest keeldumist. Keeldumist põhjendades tuleb viidata keeldumise õiguslikule alusele. Käesoleva paragrahvi lõike 3 punktis 4 või 4¹ sätestatud alusel keeldumisest teatab võrguettevõtja Konkurentsiametile.
 
 (5) Võrguteenuste kvaliteedinõuded ja võrgutasude vähendamise tingimused nimetatud nõuete rikkumise korral kehtestab valdkonna eest vastutav minister.
 
@@ -39,3 +41,7 @@
 (7) Võrguettevõtja avaldab oma veebilehel teabe võrguteenuste ja võrguteenuste hindade kohta ning selle kohta, kuidas tarbija pääseb ligi oma tarbimisandmetele.
 
 (8) Kui tarbija on selleks soovi avaldanud, esitab võrguettevõtja tarbijale tema tarbimisandmed võrgueeskirjas esitatud andmevahetuse vormi kohaselt. Andmete väljastamise eest võib tasu nõuda vastavalt isikuandmete kaitse seaduse §-le 19.
+
+(9) Jaotusvõrguettevõtja võib oma tegevuse lõpetada ainult juhul, kui ta on andnud käesolevast paragrahvist tulenevad kohustused üle teisele jaotusvõrguettevõtjale, võttes arvesse käesoleva seaduse § 91 lõikes 4² sätestatut.
+
+(10) Jaotusvõrguettevõtja peab vähemalt 12 kuud enne oma tegevuse lõpetamist teavitama sellest kirjalikult Konkurentsiametit ning esitama ülevaate tegevuskavast, mille kohaselt tagatakse käesolevas paragrahvis sätestatud nõuete täitmine.

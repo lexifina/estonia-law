@@ -6,7 +6,9 @@
 
 - 2) ehitatakse otseliin ning seda kasutatakse vastavuses käesoleva seaduse §-ga 61 ja asjakohase tegevusloaga;
 
-- 3) ehitatakse riigipiiri ületav alalisvooluliin ja seda kasutatakse vastavuses käesoleva seaduse §-ga 61 ja asjakohase tegevusloaga.
+- 3) ehitatakse riigipiiri ületav alalisvooluliin ja seda kasutatakse vastavuses käesoleva seaduse §-ga 61 ja asjakohase tegevusloaga;
+
+- 4) ehitatakse suletud jaotusvõrku või suletud jaotusvõrgus edastatakse elektrienergiat.
 
 (2) Käesoleva paragrahvi lõikega 1 ei ole vastuolus, kui jaotusvõrguettevõtja tegevusloas nimetatud teeninduspiirkonnas:
 

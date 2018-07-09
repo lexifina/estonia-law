@@ -24,6 +24,6 @@
 
 (5) Andmevahetusplatvormi kaudu isikustatud andmete edastamiseks müüjale, kellega füüsilisest isikust tarbijal ei ole lepingut, peab olema füüsilisest isikust tarbija nõusolek. Nõusolek peab vastama isikuandmete kaitse seaduse §-s 12 sätestatud tingimustele.
 
-(6) Andmevahetusplatvormile kantud andmeid säilitatakse viis aastat ning seejärel kustutatakse.
+(6) Andmevahetusplatvormile kantud andmeid säilitatakse kaksteist aastat ning seejärel kustutatakse.
 
 (7) Süsteemihaldur avaldab oma veebilehel andmevahetusplatvormi kasutamise ja sellega liitumise tehnilise juhendi.

@@ -14,6 +14,8 @@
 
 (4¹) Võrguettevõtja võib võrgulepingu üles öelda enne kokkulepitud tähtpäeva või käesoleva paragrahvi lõikes 3 nimetatud etteteatamistähtaja lõppu, kui lepingujärgne tarbimiskoht on võõrandatud ning tarbijal puudub selle kasutamiseks seaduslik alus.
 
+(4²) Jaotusvõrguettevõtja, kelle teeninduspiirkonnas paikneb temale kuuluv kinnistu ja kes lõpetab tegutsemise käesoleva seaduse § 65 lõike 9 tähenduses ning soovib jätkata tema kinnistul asuvale tarbijale elektrienergia edastamist ja müüki § 15 lõike 6 punktis 1 esitatud tingimustel, võib selle tarbijaga sõlmitud võrgulepingu üles öelda sellekohase kokkuleppe olemasolul.
+
 (5) Võrguettevõtjaga võrgulepingu sõlminud isik ei või seda lepingut üles öelda, kui lepingu esemeks oleva võrguühenduse suhtes on olemas kehtiv elektrileping teise isikuga, kes ei ole selle võrguühenduse osas võrgulepingut sõlminud.
 
 (6) Tarbija võib tähtajalise või tähtajatu võrgulepingu üles öelda, kui ta on sellest vähemalt 30 päeva ette teatanud. Sätet ei kohaldata käesoleva paragrahvi lõikes 5 nimetatud juhul.

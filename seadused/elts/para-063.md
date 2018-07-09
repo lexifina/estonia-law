@@ -1,6 +1,6 @@
 # § 63. Teeninduspiirkonna muutmine
 
-(1) Jaotusvõrguettevõtjad võivad omavahel kokku leppida teeninduspiirkondade vastastikuses muutmises nii, et enne muutmist nende teeninduspiirkondadega hõlmatud territoorium oleks seda ka pärast muutmist.
+(1) Jaotusvõrguettevõtjad võivad omavahel kokku leppida teeninduspiirkondade vastastikuses muutmises nii, et enne muutmist nende teeninduspiirkondadega hõlmatud territoorium oleks seda ka pärast muutmist. Teeninduspiirkonna muutmise kokkuleppe peab sõlmima ka see jaotusvõrguettevõtja, kes soovib oma tegevust lõpetada.
 
 (2) Jaotusvõrguettevõtjad edastavad käesoleva paragrahvi lõikes 1 nimetatud teeninduspiirkondade muutmise teate ja nendevahelise asjakohase kokkuleppe Konkurentsiametile. Teates esitatakse andmed, mis võimaldavad määratleda jaotusvõrguettevõtjad ja nende teeninduspiirkondade uued piirid käesoleva seaduse § 62 lõike 1 kohaselt.
 

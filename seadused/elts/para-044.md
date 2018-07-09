@@ -22,6 +22,8 @@
 
 (5) Bilansihalduri avatud tarnija on süsteemihaldur. Avatud tarneks sõlmib bilansihaldur süsteemihalduriga bilansilepingu.
 
+(5¹) Üliväikeses eraldatud võrgus on bilansihalduri avatud tarnija käesoleva seaduse §-s 55¹ nimetatud tootmiskohustusega tootja.
+
 (6) Avatud tarnija teavitab avatud tarne algusest ja lõppemisest elektriettevõtjat, kes selgitab avatud tarne teise poole bilanssi.
 
 (7) Avatud tarnija edastab käesoleva paragrahvi lõikes 6 nimetatud teabe ka:

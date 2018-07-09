@@ -14,6 +14,8 @@
 
 - 6) tarnitud elektrienergiast päritolutunnistustega tõendamata osa, kasutades põhivõrguettevõtja avaldatud segajääki.
 
+(1¹) Kui võrguettevõtja korrigeerib võrgueeskirjas sätestatud korras andmevahetusplatvormil turuosalise mõõteandmeid, esitab müüja turuosalisele korrigeeriva arve, märkides arvele korrigeerimise põhjuse.
+
 (2) Müüja vahetamise korral esitab müüja tarbijale lõpparve hiljemalt kuue nädala jooksul pärast müügilepingu lõppemist. Kui pärast lõpparve esitamist tuvastatakse mõõtesüsteemi rike või esitatud andmete erinevus tegelikust tarbimisest, korrigeeritakse andmevahetusplatvormil tarbija mõõteandmeid ning müüja esitab tarbijale lõpparvet korrigeeriva arve.
 
 (3) Arve esitamise eest lisatasu ei võeta.

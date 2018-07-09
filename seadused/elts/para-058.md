@@ -2,7 +2,7 @@
 
 (1) Tootja ei või subsideerida taastuvatest energiaallikatest tootmist muu tootmise arvel ja vastupidi. Konkurentsiameti nõudel esitab tootja taastuvatest energiaallikatest tootmise tulude ja kulude jaotuse andmed eraldi muu tootmise asjaomastest andmetest.
 
-(2) Elektrienergia kogus, mille kohta antakse käesoleva seaduse §-s 58¹ nimetatud päritolutunnistus, samuti elektrienergia kogus, mille eest tervikuna või osaliselt makstakse §-s 59 nimetatud toetust, määratakse kindlaks kauglugemisseadmega ning selleks loetakse tootja elektrijaama kõikides liitumispunktides kokku kauplemisperioodi jooksul võrku antud saldeeritud toodang ning tegevusloa nõuete kohase otseliini kaudu tarbijale edastatud elektrienergia kogus.
+(2) Elektrienergia kogus, mille kohta antakse käesoleva seaduse §-s 58¹ nimetatud päritolutunnistus, samuti elektrienergia kogus, mille eest tervikuna või osaliselt makstakse §-s 59, 59⁴, 59⁵ või 59⁶ nimetatud toetust, määratakse kindlaks kauglugemisseadmega ning selleks loetakse tootja elektrijaama kõikides liitumispunktides kokku kauplemisperioodi jooksul tegevusloa alusel tegutseva võrguettevõtja võrku antud saldeeritud toodang ja käesoleva seaduse kohase otseliini kaudu tarbijale edastatud elektrienergia kogus. Käesoleva seaduse §-s 108¹ nimetatud juhul määratakse elektrienergia kogus, mille eest makstakse toetust või mille kohta väljastatakse päritolutunnistus, kindlaks iga elektritootmiseks kasutatava elektripaigaldise põhiselt eraldi selleks ettenähtud kauglugemisseadmega.
 
 (3) Tootja esitab põhivõrguettevõtjale iga kalendrikuu viiendaks kuupäevaks tootmisseadmete kaupa andmed eelmise kalendrikuu kogu elektrienergia toodangu kohta ja selle kohta, kui palju ta tootis eelmise kalendrikuu jooksul elektrienergiat taastuvatest energiaallikatest või tõhusa koostootmise režiimil ning missugune osa sellest müüdi käesoleva seaduse §-s 59 nimetatud toetust kasutades.
 
@@ -14,4 +14,4 @@
 
 (7) Taastuvast energiaallikast toodetava elektrienergia osakaalu määramise tingimused ja korra kehtestab valdkonna eest vastutav minister.
 
-(8) Põhivõrguettevõtja avaldab oma veebilehel käesoleva paragrahvi lõikes 3 nimetatud andmed ja nende esitamise korra.
+(8) Põhivõrguettevõtja avaldab oma veebilehel käesoleva paragrahvi lõikes 3 nimetatud andmete esitamise korra.

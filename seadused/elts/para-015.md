@@ -8,7 +8,9 @@
 
 (4) Käesoleva paragrahvi lõiget 1 ei kohaldata otseliini kasutavale liinivaldajale.
 
-(5) Käesoleva paragrahvi lõikeid 1 ja 3 ei kohaldata tootjale ja müüjale, kes toodab ja müüb temale kuuluvate kokku alla 100 kW netovõimsusega tootmisseadmete abil toodetud elektrienergiat.
+(5) Käesoleva paragrahvi lõikeid 1 ja 3 ei kohaldata tootjale ja müüjale, kes toodab ja müüb temale kuuluvate kokku kuni 200 kW netovõimsusega tootmisseadmete abil toodetud elektrienergiat.
+
+(5¹) Käesoleva paragrahvi lõikeid 1 ja 3 ei kohaldata elektrienergia müügil tarbija poolt, kui elektrienergia on tarbijale edastatud otseliini kaudu ja toodetud kokku kuni 200 kW netovõimsusega tootmisseadmete abil.
 
 (6) Käesoleva paragrahvi lõikeid 1–3 ei kohaldata:
 

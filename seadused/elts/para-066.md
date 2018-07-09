@@ -2,9 +2,9 @@
 
 (1) Võrguettevõtja arendab võrku oma teeninduspiirkonnas viisil, mis tagab võimaluse järjepidevalt osutada õigusakti ja tegevusloa tingimuste kohast võrguteenust võrguga ühendatud tarbijatele, tootjatele, liinivaldajatele ja teistele võrguettevõtjatele, arvestades nende põhjendatud vajadusi, ning ühendada võrguga oma teeninduspiirkonnas asuva turuosalise nõuetekohane elektripaigaldis. Võrku arendades järgib võrguettevõtja varustuskindluse tagamise, tõhususe ning turgude integreerimise vajadust, arvestades neis valdkondades tehtavate uurimuste tulemusi.
 
-(2) Jaotusvõrguettevõtja esitab iga aasta 15. aprilliks kirjalikult Konkurentsiametile aastakaupa võimalikult täpse hinnangu selle kohta, missugune on tarbimisvõimsuse eeldatav kogunõudlus tema teeninduspiirkonnas hinnangu esitamisest alates seitsme aasta jooksul. Jaotusvõrguettevõtja nimetab seejuures eeldused, millele tema hinnang tugineb, ning toob välja kõik olulised üksikasjad.
+(2) Jaotusvõrguettevõtja esitab iga aasta 15. aprilliks kirjalikult Konkurentsiametile ja põhivõrguettevõtjale võimalikult täpse hinnangu selle kohta, missugune on tarbimisvõimsuse eeldatav kogunõudlus tema teeninduspiirkonnas aasta kaupa hinnangu esitamisest alates seitsme aasta jooksul. Jaotusvõrguettevõtja nimetab seejuures eeldused, millele tema hinnang tugineb.
 
-(3) Konkurentsiamet edastab käesoleva paragrahvi lõikes 2 nimetatud hinnangu viivitamata põhivõrguettevõtjale, kes esitab iga aasta 15. juuniks kirjalikult Konkurentsiametile aastakaupa võimalikult täpse hinnangu selle kohta, missugune on tarbimisvõimsuse eeldatav kogunõudlus põhivõrgus hinnangu esitamisest alates seitsme aasta jooksul. Põhivõrguettevõtja nimetab seejuures eeldused, millele tema hinnang tugineb, ning toob välja kõik olulised üksikasjad.
+(3) Põhivõrguettevõtja esitab iga aasta 15. juuniks kirjalikult Konkurentsiametile võimalikult täpse hinnangu selle kohta, missugune on tarbimisvõimsuse eeldatav kogunõudlus põhivõrgus aasta kaupa hinnangu esitamisest alates seitsme aasta jooksul. Põhivõrguettevõtja nimetab seejuures eeldused, millele tema hinnang tugineb.
 
 (4) Koos käesoleva paragrahvi lõigetes 2 ja 3 nimetatud hinnanguga peab võrguettevõtja Konkurentsiametile kirjalikult esitama üksikasjaliku kava selle kohta, kuidas ta tagab võrguteenuste osutamise hinnangus nimetatud tarbimisvõimsuse eeldatava nõudluse rahuldamiseks.
 

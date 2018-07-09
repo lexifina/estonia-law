@@ -6,6 +6,8 @@
 
 (3) Käesoleva paragrahvi lõikes 1 sätestatud aruande koostamise käigus analüüsib energiasäästu koordinaator riigi territooriumi hõlmava kütte ja jahutuse energiatõhusust edendavate meetmete majanduslikku põhjendatust, lähtudes Euroopa Parlamendi ja nõukogu direktiivi 2012/27/EÜ IX lisa 1. osast. Analüüsi koostamisel võetakse aluseks kliimatingimused, meetmete majanduslik teostatavus ja tehniline sobivus. Analüüsi tulemus peab võimaldama kindlaks teha kõige ressursi- ja kulutõhusamad lahendused kütte- ja jahutusvajaduse rahuldamiseks.
 
+(3¹) Küte ja jahutus on tõhus, kui kütmise ja jahutamise uues kavandatud tootmislahenduses kasutatakse algselt kavandatud tootmislahendusest vähem primaarenergiat ning primaarenergia kogust on võimalik mõõta. Seejuures võetakse tootmislahenduse hindamisel arvesse kasutatava kütuse kaevandamiseks, muundamiseks, transpordiks ja jaotamiseks vajalikku energiat.
+
 (4) Ettevõtja lähtub kaugkütte ja -jahutuse infrastruktuuri väljatöötamisel käesoleva paragrahvi lõikes 1 nimetatud aruandest ja lõikes 3 nimetatud analüüsi tulemusest.
 
 (5) Riigieelarve seaduse § 19 lõike 3 kohase energeetika valdkonda reguleeriva arengukava koostamisel tuleb lähtuda põhimõttest soodustada tõhusate kütte- ja jahutussüsteemide, eelkõige tõhusat koostootmist kasutavate süsteemide kasutusvõimaluste rakendamist kohaliku ja piirkondliku soojusmajanduse arendamisel.

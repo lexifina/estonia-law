@@ -28,6 +28,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 9¹) import – elektrienergia sissevedu väljastpoolt Euroopa Majanduspiirkonda või Šveitsi Konföderatsiooni eesmärgiga müüa või tarbida elektrienergiat Eestis;
 
+- 9²) investeeringutoetus – tootmisseadme või selle osa rajamise või ümberehitamisega seotud kulutuste katmiseks väljastatav rahaline abi;
+
 - 10) jaotamine – elektrienergia edastamine jaotusvõrgu kaudu;
 
 - 11) jaotusvõrk – võrk, mis ei ole põhivõrk;
@@ -52,7 +54,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 19¹) netovõimsuse kasutatavus – valmisolek anda elektriline netovõimsus võrku 24 tunni jooksul süsteemihalduri asjakohase korralduse tegemisest alates;
 
-- 20) otseliin – võrguettevõtja teeninduspiirkonnas asuv liin, millel puudub eraldi võrguühendus võrguga, kuid mis võib olla võrguga kaudses ühenduses tootja või tarbija elektripaigaldise kaudu ning mis on ette nähtud elektrienergia edastamiseks ühest elektrijaamast teise või ühele tarbijale;
+- 20) otseliin – võrguettevõtja teeninduspiirkonnas asuv liin, millel puudub eraldi võrguühendus võrguga, välja arvatud suletud jaotusvõrguga, kuid mis võib olla võrguga kaudses ühenduses turuosalise elektripaigaldise kaudu ning mis on ette nähtud elektrienergia edastamiseks ühest elektrijaamast teise või teisele turuosalisele kas oma tarbeks kasutamiseks, edasimüügiks või edastamiseks;
 
 - 21) põhivõrk – vähemalt 110 kV pingega üleriigiline võrk koos üle 10 kV pingega ühendustega teiste riikide võrkudega ning süsteemi kui terviku toimimiseks, haldamiseks ja arendamiseks vajalike muude, ka keskpingel talitlevate elektripaigaldistega ning juhtimis-, kaitse- ja sideseadmestikuga, mis moodustavad ühtse majandusüksuse;
 
@@ -60,9 +62,13 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 22¹) segajääk – tarnitud elektrienergia päritolutunnuste kogum, mida ei ole kasutatud tarbijale edastatud elektrienergia päritolu tõendamiseks või mis on saadud arvutuse teel;
 
+- 22²) suletud jaotusvõrk – jaotusvõrk, mille kaudu edastatakse elektrienergiat geograafiliselt piiratud tootmiskoha, ärirajatise või ühisteenuste koha piires seal asuvatele äritarbijatele, kelle tegevus või tootmisprotsess on tehnilistel või ohutusega seotud põhjustel omavahel ühendatud, või mille kaudu edastatakse elektrienergiat peamiselt võrgu omanikule või võrguettevõtjale, kes seda võrku haldab, või nendega valitseva mõju kaudu seotud ettevõtjale;
+
 - 23) süsteem – elektrienergia tootmise ja edastamise tehniline süsteem, mille moodustavad Eesti territooriumil asuvad elektrijaamad ning neid üksteisega, tarbijatega ja teiste riikide elektrisüsteemidega ühendav võrk koos vastavate juhtimis-, kaitse- ja sidesüsteemidega;
 
 - 23¹) tarbimiskoht – turuosalise elektripaigaldise liitumispunkt või kogum liitumispunkte, mis on turuosalise elektripaigaldise kaudu omavahel elektriliselt ühendatud;
+
+- 23²) tasakaalustamine – komisjoni määruse (EL) 2017/2195, millega kehtestatakse elektrisüsteemi tasakaalustamise eeskiri (ELT L 312, 28.11.2017, lk 6–53), artikli 2 punktis 1 nimetatud meetmed ja toimingud;
 
 - 24) tootmine – elektrienergia tootmine. Tootmiseks käesoleva seaduse tähenduses ei ole elektrienergia tootmine süsteemiga ühendamata tootmisseadmetega, mille netovõimsus kokku ei ületa 100 kW;
 
@@ -94,4 +100,6 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 34) võrguühenduse kasutamine – võrguteenuste kasutamine võrguühenduse kaudu;
 
-- 35) ülekandmine – elektrienergia edastamine põhivõrgu kaudu.
+- 35) ülekandmine – elektrienergia edastamine põhivõrgu kaudu;
+
+- 36) üliväike eraldatud võrk – jaotusvõrguettevõtja teeninduspiirkonnas asuv talle kuuluv võrk, millel puudub elektriline ühendus süsteemiga ja kus tarbimine oli 1996. aastal väiksem kui 1 gigavatt-tund (edaspidi GWh).

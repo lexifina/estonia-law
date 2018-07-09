@@ -4,6 +4,16 @@
 
 (1¹) Võrguettevõtja, kelle teeninduspiirkonnas käesoleva paragrahvi lõikes 1 nimetatud võrguga varem liitunud tarbija asub, peab jätkama tarbijale võrguteenuste osutamist samadel tehnilistel tingimustel, arvestades tema kasutusse antud võrgu tehnoseisundit ja läbilaskevõimet.
 
+(1²) Käesoleva paragrahvi lõikes 1¹ nimetatud võrguettevõtja kannab lõikes 1 nimetatud võrgu enda kasutusse võtmisega seonduvad kulud. Kui võrgu kasutusse võtmine ei ole tehniliselt võimalik või otstarbekas, ühendab võrguettevõtja omal kulul selle võrguga ühendatud tarbija elektripaigaldise oma võrguga.
+
+(1³) Kui võrgu on rajanud ajavahemikus 2003. aasta 1. juuli kuni 2018. aasta 30. juuni isik, kes ei ole tegevusluba omav võrguettevõtja, kannab selle võrgu käesoleva paragrahvi lõikes 1¹ nimetatud võrguettevõtja kasutusse andmisega seonduvad kulud võrgu omanik solidaarselt võrgu valdajaga, kes kasutab võrku tarbijale elektrienergia edastamiseks ja müügiks. Kui võrgu kasutusse andmine ei ole tehniliselt võimalik või otstarbekas, ühendab võrguettevõtja selle võrguga ühendatud tarbija elektripaigaldise oma võrguga ning selleks vajalikud kulud kannavad solidaarselt võrgu omanik ja võrgu valdaja.
+
+(1⁴) Kui võrgu rajab pärast 2018. aasta 1. juulit isik, kes ei ole tegevusluba omav võrguettevõtja, kannab selle võrgu käesoleva paragrahvi lõikes 1¹ nimetatud võrguettevõtja kasutusse andmisega seonduvad kulud võrgu omanik solidaarselt võrgu valdajaga, kes kasutab võrku tarbijale elektrienergia edastamiseks ja müügiks. Võrguettevõtjal ei ole kohustust seda võrku kasutusse võtta.
+
+(1⁵) Käesoleva paragrahvi lõigetes 1, 1³ ja 1⁴ nimetatud võrgu omanik tagab oma võrguga liitunud tarbijatele elektrienergia edastamise tarbijaga kokkulepitud tehnilistel tingimustel kuni selle võrgu andmiseni asjakohase tegevusloaga võrguettevõtja kasutusse. Võrgu omanik võib võrguühenduse katkestada vaid käesoleva seaduse §-s 90 esitatud korras.
+
 (2) Kui omanik võrgu võõrandab, teeb ta selle Konkurentsiametile viivitamata teatavaks. Teates esitatakse võõrandaja ja omandaja nimed, isikukoodid või äriregistrikoodid ja kontaktandmed ning andmed, mis võimaldavad määratleda võõrandatud võrku.
 
 (3) Konkurentsiamet võib asjakohase taotluse alusel vabastada käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisest sellise võrgu omaniku, kelle võrk asub mõne võrguettevõtja teeninduspiirkonnas ega ole vajalik elektrienergia edastamiseks tarbijatele.
+
+(4) Käesolevas paragrahvis sätestatut ei kohaldata suletud jaotusvõrgu suhtes.

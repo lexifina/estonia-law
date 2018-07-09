@@ -8,7 +8,7 @@
 
 - 3) kavandab ja juhib tootmist süsteemis ning elektrienergia ülekannet põhivõrgus ja tarbimist, arvestades süsteemi tehnilisi võimalusi;
 
-- 3¹) koostab ja pärast kooskõlastamist Konkurentsiametiga avaldab oma veebilehel süsteemi tunnisisese reguleerimise põhimõtted, piiriüleste võimsuste jaotuskava ning ülekoormuse juhtimise põhimõtted, lähtudes Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 714/2009 sätestatud ülekoormuse juhtimise põhimõtetest;
+- 3¹) koostab ja pärast Konkurentsiametiga kooskõlastamist avaldab oma veebilehel süsteemi tunnisisese reguleerimise põhimõtted, piiriüleste võimsuste jaotuskava ning ülekoormuse juhtimise põhimõtted, lähtudes Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 714/2009 ning komisjoni määruses (EL) 2015/1222 sätestatud ülekoormuse juhtimise põhimõtetest;
 
 - 4) korraldab koostööd naabersüsteemidega reaalajas, arvestades nende süsteemide tehnilisi võimalusi;
 
@@ -40,7 +40,7 @@
 
 - 17) täidab muid käesolevast seadusest või võrgueeskirjast tulenevaid ülesandeid.
 
-(2) Kui süsteemihaldur annab käesoleva seaduse § 40 lõikes 2 nimetatud korralduse tootjale, kellel ei ole temaga sõlmitud asjaomast tootmisvõimsuse reguleerimislepingut, või vähendab või suurendab tootmist § 40 lõikes 2 nimetatud alustel ja see põhjustab tootjale kulutusi, hüvitab ta pärast seda mõistliku aja jooksul need kulutused, mis on põhjendatud ja tõendatud ning mida ei oleks tekkinud, kui korraldus oleks jäetud andmata või kui ta ei oleks tootmist suurendanud või vähendanud.
+(2) Kui süsteemihaldur annab käesoleva seaduse § 40 lõikes 2 nimetatud korralduse tootjale või bilansihaldurile, kellel ei ole temaga sõlmitud asjaomast tootmisvõimsuse reguleerimislepingut, või vähendab või suurendab tootmist § 40 lõikes 2 nimetatud alustel ja see põhjustab tootjale või bilansihaldurile kulutusi, hüvitab ta pärast seda mõistliku aja jooksul need kulutused, mis on põhjendatud ja tõendatud ning mida ei oleks tekkinud, kui korraldus oleks jäetud andmata või kui ta ei oleks tootmist suurendanud või vähendanud.
 
 (2¹) Süsteemihaldur ei hüvita tootjale saamata jäänud tulu, kui ta andis tootjale tootmise vähendamise korralduse käesoleva seaduse § 40 lõikes 2 nimetatud alustel ja kõik muud võimalused olid ammendatud.
 

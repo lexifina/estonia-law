@@ -7,3 +7,5 @@
 (3) Võrguettevõtjal on õigus esitada Konkurentsiametile kooskõlastamise taotlusi erinevate võrgutasude osas nii koos kui eraldi ning Konkurentsiamet on kohustatud tegema nende taotluste osas otsuse vastavuses käesoleva seadusega.
 
 (4) Võrguettevõtja võtab võrguteenuse eest tasu, mis on arvutatud Konkurentsiameti kooskõlastatud asjakohaste võrgutasude alusel. Sätet ei kohaldata võrguga ühendamise, tarbimis- või tootmistingimuste muutmise ega elektrienergia transiidi suhtes.
+
+(5) Võrguettevõtjale, kes osutab võrguteenust suletud jaotusvõrgu kaudu, kohaldatakse käesoleva paragrahvi lõikeid 1–4 juhul, kui seda nõuab äritarbija, kelle elektripaigaldis on ühendatud suletud jaotusvõrguga.

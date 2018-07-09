@@ -1,16 +1,16 @@
 # § 59. Toetus
 
-(1) Tootjal on õigus saada põhivõrguettevõtjalt toetust:
+(1) Tootjal on õigus saada põhivõrguettevõtjalt käesolevas paragrahvis nimetatud toetust:
 
-- 1) taastuvast energiaallikast tootmisseadmega, mille netovõimsus ei ületa 100 MW;
+- 1) elektrienergia eest, kui ta on selle tootnud taastuvast energiaallikast tootmisseadmega, mille netovõimsus ei ületa 125 MW;
 
 - 2) alates 2010. aasta 1. juulist elektrienergia eest, kui ta on selle tootnud biomassist koostootmise režiimil, välja arvatud juhul, kui biomassist toodetakse elektrienergiat kondensatsioonirežiimil, siis toetust ei maksta. Koostootmise täpsema juhise kehtestab Vabariigi Valitsus määrusega valdkonna eest vastutava ministri ettepanekul. Koostootmise täpsema juhise ettepaneku esitamisel Vabariigi Valitsusele võtab valdkonna eest vastutav minister aluseks Konkurentsiameti ettepaneku;
 
 - 3) elektrienergia eest, kui ta on selle tootnud tõhusa koostootmise režiimil jäätmetest jäätmeseaduse tähenduses, turbast või põlevkivitöötlemise uttegaasist;
 
-- 4) elektrienergia eest, kui ta on selle tootnud tõhusa koostootmise režiimil tootmisseadmega, mille elektriline võimsus ei ületa 10 MW;
+- 4) elektrienergia eest, kui ta on selle tootnud tõhusa koostootmise režiimil tootmisseadmega, mille elektriline võimsus ei ületa 10 MW.
 
-- 5) põlevkivil töötava tootmisseadme installeeritud netovõimsuse kasutatavuse eest, kui tootmisseade on tööd alustanud ajavahemikus 2013. aasta 1. jaanuarist kuni 2016. aasta 1. jaanuarini.
+- 5) [Kehtetu]
 
 (2) Põhivõrguettevõtja maksab tootjale tema taotluse alusel toetust:
 
@@ -18,15 +18,31 @@
 
 - 2) 0,032 eurot ühe kilovatt-tunni elektrienergia eest, kui see on toodetud käesoleva paragrahvi lõike 1 punkti 3 või 4 kohaselt;
 
-- 3) ühe kilovatt-tunni elektrienergia eest käesoleva lõike punktis 1 või 2 nimetatud määras või Konkurentsiameti kooskõlastatud määras, kui elektrienergia on toodetud tõhusa koostootmise režiimil taastuvast energiaallikast või turbast;
+- 3) ühe kilovatt-tunni elektrienergia eest käesoleva lõike punktis 1 või 2 nimetatud määras või Konkurentsiameti kooskõlastatud määras, kui elektrienergia on toodetud tõhusa koostootmise režiimil taastuvast energiaallikast või turbast.
 
-- 4) 0,016 eurot tunnis ühe kilovati käesoleva paragrahvi lõike 1 punktis 5 ja § 108 lõikes 1¹ nimetatud netovõimsuse kasutatavuse eest, kui kasvuhoonegaaside lubatud heitkoguse hind on üle 20.00 euro ühe tonni eest;
+- 4) [Kehtetu]
 
-- 5) 0,015 eurot tunnis ühe kilovati käesoleva paragrahvi lõike 1 punktis 5 ja § 108 lõikes 1¹ nimetatud netovõimsuse kasutatavuse eest, kui kasvuhoonegaaside lubatud heitkoguse hind on 15.00–20.00 eurot ühe tonni eest;
+- 5) [Kehtetu]
 
-- 6) 0,014 eurot tunnis ühe kilovati käesoleva paragrahvi lõike 1 punktis 5 ja § 108 lõikes 1¹ nimetatud netovõimsuse kasutatavuse eest, kui kasvuhoonegaaside lubatud heitkoguse hind on 10.00–14.99 eurot ühe tonni eest.
+- 6) [Kehtetu]
 
-(3) Konkurentsiamet võib kooskõlastada käesoleva paragrahvi lõikes 1 nimetatud tootja taotluse alusel lõike 2 punktis 1, 2 või 3 nimetatud toetuse määrast erineva määra, kui elektrienergia on toodetud tõhusa koostootmise režiimil taastuvast energiaallikast või turbast.
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud toetus on riigiabi Euroopa Liidu toimimise lepingu artikli 107 lõike 1 tähenduses, mille andmisel järgitakse Euroopa Komisjoni keskkonna- ja energiaalase riigiabi suuniseid ning Euroopa Komisjoni asjakohast riigiabi andmist lubavat otsust.
+
+(2²) Vähemalt 1 MW elektrilise võimsusega tootmisseadmega toodetud elektrienergia eest on tootjal õigus taotleda käesoleva paragrahvi lõikes 2 nimetatud toetust, kui tootja on hiljemalt 2016. aasta 31. detsembri seisuga alustanud seda tootmisseadet puudutava investeerimisprojekti osas töödega vähemalt ühel järgmistest viisidest:
+
+- 1) alustanud elektrienergia tootmist;
+
+- 2) alustanud seda investeerimisprojekti puudutavate ehitustöödega;
+
+- 3) võtnud endale kindla kohustuse tellida seadmeid tootmisseadme rajamiseks;
+
+- 4) võtnud mis tahes muu kohustuse, mis muudab selle investeerimisprojekti pöördumatuks; seejuures ei loeta investeerimisprojekti pöördumatuks muutvate kohustuste hulka tootmisseadmealuse kinnistu omandamist, lubade hankimist ega ettevalmistustöid.
+
+(2³) Kui tootja taotleb põhivõrguettevõtjalt hinnangut enda vastavuse kohta käesoleva paragrahvi lõikes 2² nimetatud tingimusele, peab põhivõrguettevõtja hinnangu andma 90 päeva jooksul alates asjakohase taotluse laekumisest. Taotluse menetlemise tähtaeg peatub, kui põhivõrguettevõtjale ei ole esitatud otsuse tegemiseks vajalikku teavet.
+
+(2⁴) Alla 1 MW elektrilise võimsusega tootmisseadme puhul peab tootja asjakohane tootmisseade käesoleva paragrahvi lõikes 2 nimetatud toetuse saamiseks elektrienergiat tootma hiljemalt 2018. aasta 31. detsembril.
+
+(3) Konkurentsiamet võib kooskõlastada tootja taotluse alusel käesoleva paragrahvi lõike 2 punktides 1–3 nimetatud toetuse määrast erineva määra, kui elektrienergia on toodetud tõhusa koostootmise režiimil taastuvast energiaallikast või turbast. Uue toetuse määra kooskõlastamisel esitab Majandus- ja Kommunikatsiooniministeerium Euroopa Komisjonile eraldi riigiabi teatise vastavalt konkurentsiseaduse §-le 34¹. Konkurentsiameti uut kooskõlastatud toetuse määra hakkab põhivõrguettevõtja rakendama pärast Euroopa Komisjoni lubavat otsust.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud toetuse määra kooskõlastamisel võetakse arvesse, et toetus koos elektrienergia turuhinnaga peab võimaldama tootjal:
 
