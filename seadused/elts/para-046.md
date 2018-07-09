@@ -21,3 +21,5 @@
 (7) Võrguettevõtja kooskõlastab oma teeninduspiirkonna tüüpkoormusgraafikud Konkurentsiametiga.
 
 (8) Kui turuosalise või nende rühma eripära tõttu erineb selle turuosalise või nende rühma elektrienergia kasutamine oluliselt tüüpkoormusgraafikus ettenähtud kasutamisest, võib asjaomane jaotusvõrguettevõtja Konkurentsiametilt nõuda, et see turuosalise või nende rühma eripära arvestades viivitamata kooskõlastab uue tüüpkoormusgraafiku. Jaotusvõrguettevõtja võib samuti alustada nimetatud turuosalise või nende rühma poolt kasutatava elektrienergia mõõtmist kauglugemisseadmega. Kauglugemisseadme maksumuse ning selle paigaldamiseks tehtud kulutused, samuti mõõteandmete kogumiseks ja töötlemiseks tehtavad täiendavad kulutused hüvitab jaotusvõrguettevõtjale asjaomane turuosaline.
+
+(9) Elektrienergia bilanss üliväikeses eraldatud võrgus kujuneb selle võrgu põhiselt ja süsteemi bilansist lahus.

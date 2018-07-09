@@ -7,3 +7,5 @@
 (3) Elektriettevõtja soodustab tarbija tegevust, mille eesmärk on elektrienergiat säästa.
 
 (4) Käesolevas seaduses käsitletud haldusmenetlusele kohaldatakse haldusmenetluse seadust, arvestades käesolevast seadusest tulenevaid erisusi.
+
+(5) Käesolevat seadust, välja arvatud §-e 58–59⁶, 92⁵, 108, 108¹ ja § 111³ lõiget 3, ei kohaldata võrguga ühendamata elektrijaamale.

@@ -12,6 +12,8 @@
 
 - 2) võrguettevõtja toodab elektrienergiat ainult võrgukadude korvamiseks;
 
+- 2¹) jaotusvõrguettevõtja, kelle teeninduspiirkonnas asub üliväike eraldatud võrk, toodab või müüb elektrienergiat elektrimüüjale üliväikese eraldatud võrgu piirkonnas;
+
 - 3) võrguettevõtjaga ühte kontserni kuuluvad teised ettevõtjad tegutsevad ka muudel tegevusaladel.
 
 - 4) [Kehtetu]

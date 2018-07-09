@@ -4,7 +4,7 @@
 
 (1¹) Müüdava gaasi kogused väljendatakse paralleelselt kuupmeetrites ja kilovatt-tundides.
 
-(2) Gaasi müügihind ei sisalda võrguteenuse hinda.
+(2) Gaasi müügihind ei sisalda võrguteenuse hinda, välja arvatud komisjoni määruses (EL) nr 2017/460, millega kehtestatakse võrgueeskiri gaasi ülekandetasude ühtlustatud ülesehituse põhimõtete kohta (ELT L 72, 17.03.2017, lk 29–56), nimetatud ülekandetasu.
 
 (3) [Kehtetu]
 

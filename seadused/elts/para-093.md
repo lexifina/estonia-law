@@ -14,7 +14,9 @@
 
 (6) Lisaks käesoleva paragrahvi lõikes 1 sätestatule täidab Konkurentsiamet järgmisi riikliku järelevalvega seotud ülesandeid:
 
-- 1) kontrollib Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 714/2009 sätestatud tingimuste täitmist;
+- 1) kontrollib Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 714/2009 ning selle alusel kehtestatud komisjoni määrustes sätestatud tingimuste täitmist;
+
+- 1¹) kontrollib Euroopa Parlamendi ja nõukogu määruse (EL) nr 1227/2011 täitmist;
 
 - 2) jälgib tootmisvõimsustesse investeerimist ning teeb varustuskindlust arvestades süsteemihaldurile vajaduse korral kohustuseks korraldada käesoleva seaduse § 4 lõikes 4¹ nimetatud konkurss;
 
@@ -28,7 +30,7 @@
 
 - 7) kontrollib jaotusvõrguettevõtja vastavust käesoleva seaduse § 18 nõuetele;
 
-- 8) kontrollib käesoleva seaduse § 59² lõikes 4 nimetatud toetuste haldamiseks põhivõrguettevõtja tehtavate kulutuste põhjendatust;
+- 8) kontrollib käesoleva seaduse § 59² lõikes 4 nimetatud põhivõrguettevõtja tehtavate kulutuste põhjendatust;
 
 - 9) kontrollib, kas käesoleva seaduse § 44 lõikes 4² nimetatud avatud tarne raames müüdava elektrienergia hind on põhjendatud;
 

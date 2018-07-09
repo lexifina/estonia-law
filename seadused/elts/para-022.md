@@ -12,13 +12,13 @@
 
 - 5) riigipiiri ületava alalisvooluliini kaudu elektrienergia edastamine;
 
-- 6) otseliini kaudu elektrienergia edastamine.
+- 6) otseliini või otseliinide kaudu elektrienergia edastamine.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud loakohustus puudub järgmistel juhtudel:
 
 - 1) elektrienergia tootmisel ühe tootja poolt kokku alla 100 kW netovõimsusega tootmisseadmete abil;
 
-- 2) jaotusvõrgu kaudu võrguteenuse osutamisel, kui võrguteenust osutatakse käesoleva seaduse § 15 lõike 6 punkti 1 või 2 kohaselt;
+- 2) elektrienergia edastamisel käesoleva seaduse § 15 lõike 6 punkti 1 või 2 kohaselt või suletud jaotusvõrgu kaudu;
 
 - 3) elektrienergia müügil, kui elektrienergiat müüakse käesoleva seaduse § 15 lõike 6 punkti 1 või 2 kohaselt;
 

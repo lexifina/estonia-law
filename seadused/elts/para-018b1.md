@@ -1,4 +1,4 @@
-# § 18¹. Põhivõrguettevõtja juhtimine
+# § 18¹. Põhivõrguettevõtja ja riigipiiri ületavat alalisvooluliini kasutava liinivaldaja juhtimine
 
 (1) Põhivõrguettevõtja üle valitsevat mõju omav isik ei tohi omada valitsevat mõju elektrienergiat või maagaasi tootva või müüva ettevõtja üle ega teostada tema suhtes muid õigusi. Elektrienergiat tootva või müüva ettevõtja üle valitsevat mõju omav isik ei tohi omada valitsevat mõju põhivõrguettevõtja või maagaasi ülekandeteenust osutava ettevõtja üle ega teostada tema suhtes muid õigusi.
 
@@ -13,3 +13,5 @@
 (5) Kui käesoleva paragrahvi lõigetes 1 ja 3 nimetatud isik on riik, ei tohi põhivõrguettevõtja üle omada valitsevat mõju sama valitsusasutus, kes omab valitsevat mõju elektrienergiat tootva või müüva ettevõtja üle.
 
 (6) Tootmise või müügiga tegelev ettevõtja ei tohi omada valitsevat mõju põhivõrguettevõtja üle selles Euroopa Liidu liikmesriigis, kes kohaldab põhivõrguettevõtja suhtes omandilise eraldamise nõuet tootmise ja müügiga tegelevast ettevõtjast.
+
+(7) Riigipiiri ületavat alalisvooluliini kasutava liinivaldaja juhtimise suhtes kohaldatakse käesolevas paragrahvis põhivõrguettevõtja kohta sätestatud nõudeid.

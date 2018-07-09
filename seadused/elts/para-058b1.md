@@ -4,7 +4,7 @@
 
 (1¹) Päritolutunnistuse normenergiaühik on üks megavatt-tund. Iga toodetud megavatt-tunni elektrienergia kohta väljastatakse üks päritolutunnistus.
 
-(1²) Tarbitud elektrienergia päritolu tõendamiseks kasutatakse Eestis või teises Euroopa Liidu liikmesriigis väljastatud päritolutunnistust. Tunnistuse võib osta toodetud elektrienergiast eraldi. Päritolutunnistuse kasutamisest peab selle omanik teada andma põhivõrguettevõtjale vastavalt kehtestatud korrale.
+(1²) Tarbitud elektrienergia päritolu tõendamiseks kasutatakse Euroopa Majanduspiirkonna riigis väljastatud päritolutunnistust. Tunnistuse võib osta toodetud elektrienergiast eraldi. Päritolutunnistuse kasutamisest peab selle omanik teada andma põhivõrguettevõtjale vastavalt kehtestatud korrale.
 
 (1³) Päritolutunnistust võib kasutada 12 kuu jooksul pärast asjaomase energiaühiku tootmist. Päritolutunnistuse kehtivus lõpeb pärast selle kasutamist. Kui päritolutunnistus kasutatakse ära energiaühiku tootmise kalendriaastal või hiljemalt energiaühiku tootmisele järgneva kalendriaasta 31. märtsiks, siis arvestatakse, et päritolutunnistus kasutati ära energiaühiku tootmise kalendriaastal. Kui päritolutunnistus kasutati ära hiljem kui energiaühiku tootmisele järgneva kalendriaasta 31. märts, siis arvestatakse, et päritolutunnistus kasutati ära energiaühiku tootmisele järgneval kalendriaastal.
 

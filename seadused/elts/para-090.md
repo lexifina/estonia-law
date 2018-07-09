@@ -22,6 +22,8 @@
 
 - 2) kasutab elektrienergiat või võrguteenust ebaseaduslikult käesoleva seaduse § 68 tähenduses;
 
+- 2¹) annab elektrienergiat võrku võrguettevõtjaga sõlmitud lepinguta;
+
 - 3) kasutab elektripaigaldisi, mis ei ole nõuetekohased, on ohtlikud, häirivad kogu võrgu toimimist või ohustavad varustuskindlust.
 
 (10) Võrguühenduse katkestamine käesolevas paragrahvis nimetatud alustel ei vabasta tarbijat liitumislepingus, elektrilepingus ega võrgulepingus ettenähtud tasude maksmise kohustusest.
@@ -30,4 +32,4 @@
 
 (12) Käesoleva paragrahvi lõikeid 1, 2 ja 8–11 kohaldatakse ka tootja ja liinivaldaja ning teise võrguettevõtja võrguühenduse katkestamisele ja võrguühenduse võimsuse piiramisele.
 
-(13) Käesoleva paragrahvi sätteid kohaldatakse ka sel juhul, kui võrguteenust osutatakse ja elektrienergiat müüakse käesoleva seaduse § 15 lõike 6 punkti 1 või 2 kohaselt.
+(13) Käesoleva paragrahvi sätteid kohaldatakse ka juhul, kui elektrienergiat edastatakse ja müüakse käesoleva seaduse § 15 lõike 6 punkti 1 või 2 kohaselt.

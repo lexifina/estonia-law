@@ -22,4 +22,6 @@
 
 (5) Tegevusluba võrguteenuse osutamiseks põhivõrgu kaudu antakse ainult ühele võrguettevõtjale.
 
-(6) Riigipiiri ületava alalisvooluliini kaudu elektrienergia edastamiseks ja otseliini kaudu elektrienergia edastamiseks antakse ettevõtjale tegevusluba juhul, kui ettevõtja vastab käesoleva paragrahvi lõigetes 1–3 sätestatule ja tegevusloa andmine ei ole vastuolus käesoleva seaduse §-des 60 ja 61 sätestatuga.
+(6) Otseliini kaudu elektrienergia edastamiseks antakse ettevõtjale tegevusluba juhul, kui tegevusloa andmine on kooskõlas käesoleva seaduse §-des 60 ja 61 sätestatuga.
+
+(7) Riigipiiri ületava alalisvooluliini kaudu elektrienergia edastamiseks antakse isikule tegevusluba juhul, kui ta vastab käesoleva seaduse § 15 lõikes 2 ja §-s 18¹ sätestatud nõuetele ning tegevusloa andmine on kooskõlas §-des 60 ja 61 sätestatuga.

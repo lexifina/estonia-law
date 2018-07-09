@@ -1,0 +1,3 @@
+# § 108¹. Toetusmeetmete kombineerimine
+
+Tootjal, kelle elektrijaam või tootmisseade koosneb mitmest elektrienergia tootmise elektripaigaldisest, on õigus iga elektripaigaldise puhul eraldi valida, kas sellega toodetud elektrienergia eest maksab põhivõrguettevõtja või käesoleva seaduse §-s 92⁵ nimetatud teine liikmesriik samale tootjale toetust §-s 59, 59⁴, 59⁵ või 59⁶ sätestatud toetusmeetme või § 92⁵ kohaselt sõlmitud koostöölepingu alusel. Valikuõiguse kasutamise eelduseks on tingimus, et iga elektripaigaldisega toodetud elektrienergiat mõõdetakse eraldi õigusakti nõuete kohase mõõteseadmega, mille mõõteandmetele tagatakse juurdepääs võrguettevõtjale, põhivõrguettevõtjale ja liinivaldajale.
