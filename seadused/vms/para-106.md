@@ -10,7 +10,7 @@
 
 (1²) Lühiajalise Eestis töötamise registreerimise nõuded peavad olema välismaalase lühiajalise Eestis töötamise jooksul jätkuvalt täidetud.
 
-(1³) Lühiajaline Eesti töötamine on lubatud kuni 270 päeva 365 järjestikuse päeva jooksul, kui käesolev seadus ei sätesta teisiti.
+(1³) Lühiajaline Eestis töötamine on lubatud kuni 365 päeva 455 järjestikuse päeva jooksul, kui käesolev seadus ei sätesta teisiti.
 
 (1⁴) Käesoleva paragrahvi lõiget 1³ ei kohaldata järgmistel juhtudel:
 
@@ -21,6 +21,8 @@
 - 3) töötamine tippspetsialistina, kui välismaalasel on selles valdkonnas töötamiseks erialane ettevalmistus;
 
 - 4) töötamine iduettevõttes.
+
+(1⁵) Lühiajaline Eestis töötamine hooajatöötajana on lubatud kuni 270 päeva 365 järjestikuse päeva jooksul.
 
 (2) Ilma elamisloata töötamiseks võib välislepingus sätestatud tingimustel Eestis töötada välismaalane, kellel on seaduslik alus Eestis ajutiseks viibimiseks ja kelle töötamine on enne tööle asumist registreeritud Politsei- ja Piirivalveametis.
 

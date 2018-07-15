@@ -10,7 +10,7 @@
 
 - 1) kellel on Schengeni konventsiooni liikmesriigi pädeva asutuse antud viisa või elamisluba ja kes omab nimetatud liikmesriigis töötamise õigust, kui välismaalase Eestis töötamine on seotud ettevõtte asumisega Eestisse ja välismaalasel on seaduslik alus Eestis viibimiseks;
 
-- 2) kes on Välisministeeriumi poolt akrediteeritud ajakirjanik, kellel on Eestis viibimiseks seaduslik alus ning kelle töötamisaeg ei ületa 270 päeva 365 järjestikuse päeva jooksul;
+- 2) kes on Välisministeeriumi poolt akrediteeritud ajakirjanik ja kellel on Eestis viibimiseks seaduslik alus;
 
 - 3) kellel on Eestis viibimiseks seaduslik alus, kelle töötamine on ajutise iseloomuga ning kelle töötamise kestus ei ületa viit päeva 30-päevase perioodi jooksul;
 
