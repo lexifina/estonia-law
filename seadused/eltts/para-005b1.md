@@ -16,7 +16,7 @@
 
 - 7) info selle kohta, millisel tegevusalal lähetatud töötaja Eestis töötama hakkab ja lähetatud töötaja töö tegemise koha aadress.
 
-(2) Lähetatud töötaja tööandja esitab Tööinspektsioonile käesoleva paragrahvi lõikes 1 nimetatud andmed e-posti teel hiljemalt lähetatud töötaja Eestis töö tegemise alustamise päeval.
+(2) Lähetatud töötaja tööandja esitab Tööinspektsioonile käesoleva paragrahvi lõikes 1 nimetatud andmed e-posti teel enne lähetatud töötaja Eestis töö tegemise alustamist.
 
 (3) Lähetatud töötaja tööandja esitab Tööinspektsiooni nõudmisel Tööinspektsioonile dokumendid, mis on vajalikud riikliku või haldusjärelevalve teostamiseks.
 
