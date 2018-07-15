@@ -34,4 +34,6 @@ Sisserände piirarvu täitumise arvutamisel ei arvestata järgmisi isikuid:
 
 - 16) välismaalane, kellele antakse elamisluba ettevõtluseks seoses iduettevõtlusega;
 
-- 17) välismaalane, kellele antakse tähtajaline elamisluba ettevõtluseks suurinvestorina.
+- 17) välismaalane, kellele antakse tähtajaline elamisluba ettevõtluseks suurinvestorina;
+
+- 18) välismaalane, kellele antakse käesoleva seaduse § 181 lõike 2 punkti 3 alusel tähtajaline elamisluba töötamiseks tippspetsialistina.
