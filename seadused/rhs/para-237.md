@@ -1,3 +1,3 @@
-# § 237. Ühisveevärgi ja -kanalisatsiooni seaduse muutmine
+# § 237.
 
-Ühisveevärgi ja -kanalisatsiooni seaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
