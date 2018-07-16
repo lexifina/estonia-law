@@ -4,11 +4,11 @@
 
 (2) Prokuröri töövõimehüvitise suurus on:
 
-- 1) osalise töövõime korral 50% prokuröri viimasele ametikohale vastavast Vabariigi Valitsuse määrusega kehtestatud minimaalsest palgamäärast, arvestamata eripiirkonnas töötamisest tulenevat palgamäära suurendust;
+- 1) osalise töövõime korral 50% prokuröri viimasele ametikohale vastavast kõrgemate riigiteenijate ametipalkade seadusega või käesoleva seaduse § 22 alusel kehtestatud ametipalgast, arvestamata eripiirkonnas töötamisest tulenevat palgamäära suurendust;
 
-- 2) puuduva töövõime korral 65% prokuröri viimasele ametikohale vastavast Vabariigi Valitsuse määrusega kehtestatud minimaalsest palgamäärast, arvestamata eripiirkonnas töötamisest tulenevat palgamäära suurendust.
+- 2) puuduva töövõime korral 65% prokuröri viimasele ametikohale vastavast kõrgemate riigiteenijate ametipalkade seadusega või käesoleva seaduse § 22 alusel kehtestatud ametipalgas, arvestamata eripiirkonnas töötamisest tulenevat palgamäära suurendust.
 
-(3) Prokuröri töövõimehüvitis, välja arvatud jooksva aasta palgamäära alusel arvutatud hüvitis, indekseeritakse iga aasta 1. aprilliks riikliku pensionikindlustuse seaduse § 26 alusel Vabariigi Valitsuse määrusega kinnitatud pensioniindeksiga.
+(3) Prokuröri töövõimehüvitis, välja arvatud jooksva aasta ametipalga alusel arvutatud hüvitis, indekseeritakse iga aasta 1. aprilliks riikliku pensionikindlustuse seaduse § 26 alusel Vabariigi Valitsuse määrusega kinnitatud pensioniindeksiga.
 
 (4) Pärast osalise või puuduva töövõime kestuse lõppu jätkatakse prokuröri töövõimehüvitise maksmist töövõimet hindamata.
 
