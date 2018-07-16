@@ -20,7 +20,7 @@
 
 (7) Enne auditi ja kontrolli läbiviimist ei avalikustata nende läbiviimise ettevalmistamise dokumente.
 
-(8) Rahandusministeerium avalikustab oma veebilehel käesoleva seaduse § 45 lõike 1 punktide 1–6 alusel tehtud finantskorrektsiooni otsuses nimetatud toetuse saaja, otsuse aluseks olevate asjaolude lühikirjelduse, vähendatud või tühistatud toetuse summa ja otsuse teinud asutuse nime.
+(8) Korraldusasutus avalikustab oma veebilehel käesoleva seaduse § 45 lõike 1 punktide 1–6 alusel tehtud finantskorrektsiooni otsuses nimetatud toetuse saaja, otsuse aluseks olevate asjaolude lühikirjelduse, vähendatud või tühistatud toetuse summa ja otsuse teinud asutuse nime.
 
 (9) Taotlejal ja toetuse saajal on õigus tutvuda tema kohta koostatud dokumendis sisalduva või sellega lahutamatult seotud teabega muul andmekandjal.
 

@@ -1,6 +1,8 @@
 # § 63¹. Korraldusasutuse, ühise tehnilise sekretariaadi, auditeerimisasutuse ja riigi ametiasutuse ülesannete täitmine
 
-(1) Rahandusministeerium täidab komisjoni rakendusmääruse (EL) nr 897/2014 artikli 25 lõike 1 tähenduses korraldusasutuse ja artikli 20 lõike 2 tähenduses auditeerimisasutuse ülesandeid, mis on sätestatud samas rakendusmääruses ja käesolevas seaduses, ning artikli 20 lõike 6 punkti a tähenduses ENI programmi elluviimisega seotud riigi ametiasutuse ülesandeid.
+(1) Rahandusministeerium täidab ENI programmi elluviimisega seotud riigi ametiasutuse ülesandeid, mis on sätestatud komisjoni rakendusmääruse (EL) nr 897/2014 artikli 20 lõike 6 punktis a.
+
+(1¹) Rahandusministeerium või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsusasutus täidab komisjoni rakendusmääruse (EL) nr 897/2014 artikli 20 lõigete 1 ja 2 ning artikli 27 tähenduses korraldusasutuse, ühise sekretariaadi ja auditeerimisasutuse ülesandeid, mis on sätestatud samas määruses, käesolevas seaduses ja selle alusel antud õigusaktides.
 
 (2) Korraldusasutus võib asuda täitma komisjoni rakendusmääruse (EL) nr 897/2014 artiklis 26 sätestatud korraldusasutuse ülesandeid, kui auditeerimisasutus on artikli 25 lõikes 2 sätestatud korras tunnistanud ENI programmi haldus- ja kontrolliprotseduurid nõuetele vastavaks.
 
@@ -8,7 +10,9 @@
 
 (4) Kui käesoleva paragrahvi lõikes 3 nimetatud ülesanne antakse täitmiseks eraõiguslikule juriidilisele isikule, sõlmib valdkonna eest vastutav minister ülesande täitmiseks halduslepingu halduskoostöö seaduses sätestatud tingimustel ja korras.
 
-(5) Valdkonna eest vastutav minister võib määrata komisjoni rakendusmääruse (EL) nr 897/2014 artikli 20 lõike 6 punktis b nimetatud kontrolli kontaktpunkti ülesannet täitma valitsusasutuse või valitsusasutuse hallatava riigiasutuse.
+(4¹) Kui programmis osalevad riigid on kokku leppinud, et korraldusasutus loob komisjoni rakendusmääruse (EL) nr 897/2014 artikli 27 lõikes 3 nimetatud allkontori, võib korraldusasutus sõlmida teenuste lepingu allkontori loomiseks ning õiguste ja kohustuste määramiseks.
+
+(5) Valdkonna eest vastutav minister võib määrata komisjoni rakendusmääruse (EL) nr 897/2014 artikli 20 lõike 6 punktis b nimetatud kontrolli kontaktpunkti ja sama rakendusmääruse artikli 32 lõikes 1 nimetatud pädeva ametiisiku ülesannet täitma valitsusasutuse või valitsusasutuse hallatava riigiasutuse.
 
 (6) Komisjoni rakendusmääruse (EL) nr 897/2014 artiklis 21 nimetatud ühise seirekomitee Eesti liikmed nimetab valdkonna eest vastutav minister.
 

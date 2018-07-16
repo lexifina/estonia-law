@@ -14,4 +14,4 @@
 
 (7) Vabariigi Valitsus kehtestab määrusega toetuse tagasimaksmise ajatamise tingimused ja korra.
 
-(8) Kui tagasimaksmisele kuuluvat toetust ei maksta tagasi tagasimaksmise tähtaja jooksul ja ei ole võimalik rakendada käesoleva paragrahvi lõikes 3 sätestatut, annab finantskorrektsiooni otsuse teinud asutus finantskorrektsiooni sundtäitmisele täitemenetluse seadustikus sätestatud korras.
+(8) Tagasimaksmisele kuuluva toetuse kohta tehtud finantskorrektsiooni otsus on täitedokument täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses. Kui tagasimaksmisele kuuluvat toetust ei maksta tagasi tähtaja jooksul ja ei ole võimalik rakendada käesoleva paragrahvi lõikes 3 sätestatut, annab finantskorrektsiooni otsuse teinud asutus otsuse sundtäitmisele täitemenetluse seadustikus sätestatud korras.

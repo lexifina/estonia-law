@@ -6,11 +6,15 @@
 
 (3) Valdkonna eest vastutav minister määrab Euroopa Parlamendi ja nõukogu määruse (EL) nr 1299/2013 artikli 23 lõikes 2 nimetatud ühise sekretariaadi (edaspidi sekretariaat) ülesannete täitmise eest vastutava isiku või asutuse, milleks võib olla valitsusasutus või valitsusasutuse hallatav riigiasutus, või volitab ülesannet täitma eraõigusliku juriidilise isiku.
 
-(4) Käesoleva paragrahvi lõikeid 1–3 rakendatakse juhul, kui Eesti täidab ETK programmi kohaselt Euroopa Parlamendi ja nõukogu määruses (EL) nr 1303/2013 ja Euroopa Parlamendi ja nõukogu määruses (EL) nr 1299/2013 nimetatud korraldusasutuse, sertifitseerimisasutuse, sekretariaadi või auditeeriva asutuse ülesandeid.
+(3¹) Kui programmis osalevad riigid on kokku leppinud, et korraldusasutus loob info- või kontaktpunkti, võib korraldusasutus sõlmida teenuste lepingu info- või kontaktpunkti loomiseks ning selle õiguste ja kohustuste määramiseks.
+
+(4) Käesoleva paragrahvi lõikeid 1–3¹ rakendatakse juhul, kui Eesti täidab ETK programmi kohaselt Euroopa Parlamendi ja nõukogu määruses (EL) nr 1303/2013 ja Euroopa Parlamendi ja nõukogu määruses (EL) nr 1299/2013 nimetatud korraldusasutuse, sertifitseerimisasutuse, sekretariaadi või auditeeriva asutuse ülesandeid.
 
 (5) Valdkonna eest vastutav minister võib määrata Euroopa Parlamendi ja nõukogu määruse (EL) nr 1299/2013 artikli 23 lõikes 4 nimetatud kontrollija ülesande valitsusasutusele või valitsusasutuse hallatavale riigiasutusele või volitada ülesannet täitma eraõigusliku juriidilise isiku.
 
 (6) Kui käesoleva paragrahvi lõikes 3 või 5 nimetatud ülesanne antakse täitmiseks eraõiguslikule juriidilise isikule, sõlmib valdkonna eest vastutav minister ülesande täitmiseks halduslepingu.
+
+(6¹) Kui eraõiguslikule juriidilisele isikule antud korraldusasutuse, sertifitseerimisasutuse, ühise sekretariaadi, auditeeriva asutuse või kontrollija ülesandeid hakkab osaliselt või täielikult täitma teine asutus või muu juriidiline isik, kohaldatakse selliste ülesannete täitmisega seotud töötajate töölepingute üleandmisel teisele asutusele või muule juriidilisele isikule töölepingu seaduse § 112 lõiget 1.
 
 (7) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1303/2013 artiklis 47 nimetatud seirekomisjoni ja artiklis 108 nimetatud ühise tegevuskava juhtkomitee ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 1299/2013 artikli 12 lõikes 1 nimetatud juhtkomitee Eesti liikmed nimetab valdkonna eest vastutav minister.
 
