@@ -1,12 +1,12 @@
 # § 30. Maksetaotluse menetlemise peatamine ja maksmise ulatus
 
-(1) Rakendusüksus võib peatada maksetaotluse või ettemakse kasutamise aruande menetlemise osaliselt või täielikult, kui:
+(1) Rakendusüksus võib peatada maksetaotluse või ettemakse kasutamise aruande menetlemise osaliselt või täielikult või peatada edasiste maksetaotluste menetlemise, kui:
 
 - 1) maksetaotluses või ettemakse kasutamise aruandes esineb puudus;
 
 - 2) toetuse kasutamisega seotud kohustus on täitmata;
 
-- 3) kulu abikõlblikkus ei ole üheselt selge;
+- 3) menetluses oleva maksetaotluse või sama projekti ükskõik millise varasema maksetaotluse kulu abikõlblikkus ei ole üheselt selge;
 
 - 4) ilmnenud asjaolude põhjal on kahtlus, et toetuse saaja ei suuda viia ettenähtud ajaks projekti ellu või saavutada kavandatud tulemust;
 
