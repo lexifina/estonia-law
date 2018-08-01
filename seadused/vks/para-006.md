@@ -1,6 +1,6 @@
 # § 6. Saatedokument
 
-(1) Kütuse müüja või isik, kes lähetab kütuse või annab kütuse üle hoidjale või hoiuleandjale, vormistab kütuse müügil, kütuse veol ning kütuse üleandmisel hoidjale või hoiuleandjale kütuse saatedokumendi, mis võimaldab kütust ja selle kogust identifitseerida. Saatedokumendi vormistamine ei ole nõutav kütuse müügil tanklast.
+(1) Kütuse müügi tegevusluba mitteomava isiku kütuse veol või üleandmisel hoidjale või hoiuleandjale vormistab kütuse lähetaja või üleandja kütuse saatedokumendi, mis võimaldab kütust ja selle kogust identifitseerida.
 
 (2) Saatedokumendil peavad raamatupidamise seaduse alusel algdokumendis esitatavatele andmetele lisaks olema järgmised andmed:
 
