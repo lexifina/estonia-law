@@ -44,7 +44,7 @@
 
 - 15) [Kehtetu]
 
-- 16) jahiseaduse § 29 lõikes 2, § 36 lõikes 2 ja § 45 lõikes 2 nimetatud halduslepingud;
+- 16) jahiseaduse § 29 lõikes 3, § 36 lõikes 8, § 40 lõikes 6² ja § 42 lõikes 8 nimetatud halduslepingud;
 
 - 17) [Kehtetu]
 
