@@ -24,11 +24,15 @@
 
 - 2) kütuse nõuetele vastavuse ja nõuetele vastavust tõendavate dokumentide kontrollimine kütuse käitlemisel;
 
+- 2¹) kütuse käitlemise nõuetele vastavuse kontrollimine;
+
 - 3) kütuse käitlemise aruannete töötlemine;
 
 - 4) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine;
 
-- 5) bensiini käesoleva seaduse §-s 2¹ nimetatud nõudele vastavuse hindamine.
+- 5) bensiini käesoleva seaduse §-s 2¹ nimetatud nõudele vastavuse hindamine;
+
+- 6) kütusemahuti registreerimise kohustuse täitmise kontroll ning järelevalve käesoleva seaduse §-s 19³ nimetatud andmekogusse kantud andmete õigsuse üle.
 
 (4) Tarbijakaitseameti pädevusse kütuse müügil kuulub:
 
@@ -38,4 +42,4 @@
 
 - 3) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine.
 
-(5) Keskkonnainspektsiooni pädevusse kuulub järelevalve käesoleva seaduse §-s 2⁴ nimetatud aruande esitamise kohustuse täitmise ja aruande käesolevas seaduses sätestatud nõuetele vastavuse üle.
+(5) Keskkonnainspektsiooni pädevusse kuuluvad kütusemahuti registreerimise kohustuse täitmise kontroll ning järelevalve käesoleva seaduse §-s 2⁴ nimetatud aruande esitamise kohustuse täitmise ja aruande käesolevas seaduses sätestatud nõuetele vastavuse üle.

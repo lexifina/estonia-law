@@ -1,0 +1,37 @@
+# § 5¹. Kütuse käitlemise andmekogu
+
+(1) Kütuse käitlemise andmekogu on elektrooniline andmekogu, mille eesmärk on riiklike maksude kogumise tagamiseks, maksupettuste tõkestamiseks ja ebakvaliteetse kütuse ringluse siseturul vähem tõenäoliseks tegemise tagamiseks kütuse käitlemise kohta teabe kogumine ja töötlemine.
+
+(2) Kütuse müügi tegevusluba omav isik kannab kütuse käitlemise andmekogusse temale kuuluva kütuse kohta järgmiste sündmuste ja toimingute andmed:
+
+- 1) kütuse võõrandamine, välja arvatud müük tanklast;
+
+- 2) kütuse vedu, välja arvatud tanklast soetatud kütuse vedu ja vedu, millega kaasneb mõni teine käesolevas lõikes sätestatud sündmus või toiming, eeldusel et veoga kaasnev sündmus või toiming on juba andmekogusse kantud;
+
+- 3) kütuse üleandmine hoidjale või hoiuleandjale;
+
+- 4) kütuse omatarve;
+
+- 5) kütuse tootmine väljaspool aktsiisiladu;
+
+- 6) kütuse kadu või jääkide mahakandmine;
+
+- 7) tarbimisse lubatud kütuse omandamine muul viisil kui soetamine teiselt kütuse müügi tegevusloaga isikult;
+
+- 8) kütuse jääkide arvele võtmine.
+
+(3) Kütust ei tohi võõrandada, vedada, hoidjale või hoiuleandjale üle anda ega kadusid või jääke maha kanda, kui asjaomasesse asu- või lähtekohta viimise kohta puudub andmekogus varasem kanne.
+
+(4) Andmed tarbimisse lubatud kütuse impordi ja ekspordi ning kütuse tarbimisse lubamise kohta kannab kütuse käitlemise andmekogusse Maksu- ja Tolliamet, võttes aluseks tolliseaduse §-s 13 nimetatud e-tolli andmekogu andmetöötlussüsteemi ning alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 45 lõike 14⁵ alusel asutatud siseriiklike aktsiisikauba saatedokumentide haldamise elektroonilise süsteemi (SADHES) andmed. Käesoleva seaduse § 2¹ lõikes 1 nimetatud isik kinnitab eelmises lauses nimetatud andmete õigsust kütuse käitlemise andmekogus. Käesoleva seaduse § 2¹ lõikes 1 nimetatud isik lisab andmekogusse käesoleva seaduse § 2³ lõikes 2 nimetatud andmed ning atmosfääriõhu kaitse seaduse § 123³ lõikes 2 ja lõikega 6 kehtestatud määruses kütuse tarnijate aruandlust puudutavad andmed.
+
+(5) Kütuse käitlemise andmekogu vastutav töötleja on Maksu- ja Tolliamet ning volitatud töötleja on valdkonna eest vastutava ministri määratud asutus.
+
+(6) Kütuse käitlemise andmekogu andmed ei ole avalikud. Andmekogule on juurdepääs lisaks andmekogu vastutavale ja volitatud töötlejale järgmistel isikutel:
+
+- 1) käesoleva paragrahvi lõikes 2 loetletud andmete andmekogusse kandjal tema sisestatud andmete ulatuses;
+
+- 2) kütuse vedajal, soetajal või vastuvõtjal tema nimele sisestatud sündmuste puhul;
+
+- 3) vastavussertifikaadi ja vastavusdeklaratsiooni ning nende aluseks tehtud mõõtmise tulemusi kajastava dokumendi andmekogusse kandjal ja käesoleva seaduse § 9 lõikes 5² nimetatud isikul tema poolt või tema nimel sisestatud andmetele.
+
+(7) Kütuse käitlemise andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
