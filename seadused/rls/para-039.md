@@ -1,6 +1,6 @@
 # § 39. Välismaalaste seaduse alusel tehtava toimingu eest riigilõivu tasumisest vabastamine ja riigilõivumäära vähendamine
 
-(1) Riigilõivu ei võeta välismaalaste seaduse alusel kriminaalmenetluses osalemiseks antava tähtajalise elamisloa või selle pikendamise taotluse läbivaatamise eest.
+(1) Riigilõivu ei võeta välismaalaste seaduse alusel kriminaalmenetluses osalemiseks antava tähtajalise elamisloa või selle pikendamise taotluse läbivaatamise eest ning välismaalaste seaduse § 106 lõike 17 alusel esitatud lühiajalise Eestis töötamise registreerimise taotluse läbivaatamise eest.
 
 (2) Viisataotluse läbivaatamise eest on riigilõivu tasumisest vabastatud:
 
