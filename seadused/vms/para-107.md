@@ -30,7 +30,9 @@
 
 - 12) töötamine iduettevõttes;
 
-- 13) töötamine lapsehoidja-koduabilisena.
+- 13) töötamine lapsehoidja-koduabilisena;
+
+- 14) töötamine teenuse osutamise eesmärgil käesoleva seaduse § 106 lõikes 17 nimetatud juhul.
 
 (2) [Kehtetu]
 
