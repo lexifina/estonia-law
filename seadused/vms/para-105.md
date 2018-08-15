@@ -8,7 +8,7 @@
 
 (4) Ilma töötamiseks antava elamisloata võib Eestis töötada välismaalane:
 
-- 1) kellel on Schengeni konventsiooni liikmesriigi pädeva asutuse antud viisa või elamisluba ja kes omab nimetatud liikmesriigis töötamise õigust, kui välismaalase Eestis töötamine on seotud ettevõtte asumisega Eestisse ja välismaalasel on seaduslik alus Eestis viibimiseks;
+- 1) [Kehtetu]
 
 - 2) kes on Välisministeeriumi poolt akrediteeritud ajakirjanik ja kellel on Eestis viibimiseks seaduslik alus;
 

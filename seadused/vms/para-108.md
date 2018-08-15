@@ -32,4 +32,4 @@
 
 - 5) välismaalase, tema tööandja või kasutajaettevõtja usaldusväärsuses on põhjust kahelda.
 
-(2) Kui välismaalase Eestis töötamine on registreeritud käesoleva seaduse § 107¹ lõike 1 kohaselt ning käesoleva seaduse § 106 lõikes 1⁴ või 13 või § 107¹ lõike 1 punktis 2 nimetatud tingimus lühiajalise Eestis töötamise registreerimiseks ei ole täidetud, tunnistab Politsei- ja Piirivalveamet lühiajalise Eestis töötamise registreerimisest keeldumise asemel välismaalase lühiajalise töötamise registreerimise kehtetuks käesoleva seaduse §-s 109 sätestatu kohaselt.
+(2) Kui välismaalase Eestis töötamine on registreeritud käesoleva seaduse § 107¹ lõike 1 kohaselt ning käesoleva seaduse § 106 lõikes 1⁴, 13 või 17 või § 107¹ lõike 1 punktis 2 nimetatud tingimus lühiajalise Eestis töötamise registreerimiseks ei ole täidetud, tunnistab Politsei- ja Piirivalveamet lühiajalise Eestis töötamise registreerimisest keeldumise asemel välismaalase lühiajalise töötamise registreerimise kehtetuks käesoleva seaduse §-s 109 sätestatu kohaselt.

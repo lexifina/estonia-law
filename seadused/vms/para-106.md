@@ -77,3 +77,7 @@
 - 3) praktika on seotud omandatud või omandatava haridusega.
 
 (16) Lühiajalise töötamise kutseõppe praktika eesmärgil võib registreerida välisriigis asuva õppeasutuse suunamisel, kui praktika on õppeprogrammi osa.
+
+(17) Tööandja on kohustatud välismaalase lühiajalise Eestis töötamise registreerima, kui välismaalase Eestis töötamine on seotud teises Schengeni konventsiooni liikmesriigis registreeritud ettevõtte asumisega Eestisse seoses teenuste osutamisega ning välismaalasel on selle liikmesriigi pädeva asutuse antud viisa või elamisluba ja tal on nimetatud liikmesriigis töötamise õigus.
+
+(18) Välismaalase teenuse osutamise eesmärgil lühiajalise Eestis töötamise registreerimisel ei kohaldata käesoleva paragrahvi lõikes 1¹ sätestatut.
