@@ -1,5 +1,3 @@
-# § 33. Struktuuriüksused ja töölepingud
+# § 33. Struktuuriüksused
 
-(1) Haigekassa peamised struktuuriüksused ning nende asukoht ja pädevus sätestatakse haigekassa põhikirjas.
-
-(2) Haigekassa struktuuriüksuste juhtidega sõlmitakse tähtajalised töölepingud tähtajaga kuni viis aastat.
+Haigekassa peamised struktuuriüksused ning nende asukoht ja pädevus sätestatakse haigekassa põhikirjas.
