@@ -21,3 +21,5 @@
 (4) Kui vastavalt meetme tingimustele, programmile või halduslepingule täidab rakendusüksuse ülesandeid rakendusasutus või korraldusasutus, kohaldatakse talle nende ülesannete täitmisel käesolevas seaduses rakendusüksuse kohta sätestatut.
 
 (5) Kui käesoleva paragrahvi lõikes 1 nimetatud isik või asutus või rakendusüksuse ülesandeid täitev rakendusasutus või korraldusasutus ei täida talle pandud rakendusüksuse ülesandeid, otsustab Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul isiku või asutuse volituste peatamise, jätkamise või lõpetamise ning rakendusüksuse ülesannete edasise täitmise.
+
+(6) Kui rakendusüksuse ülesandeid hakkab täitma teine asutus või muu juriidiline isik, kohaldatakse selliste ülesannete täitmisega seotud töötajate töölepingute üleandmisel teisele asutusele või muule juriidilisele isikule töölepingu seaduse § 112 lõiget 1.

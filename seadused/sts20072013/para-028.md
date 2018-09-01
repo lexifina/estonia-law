@@ -14,6 +14,6 @@
 
 (6) Riigiasutus ei pea intressi ega viivist tasuma. Kui komisjon nõuab viivise tasumist riigilt, tasub riigiasutus viivist riigi poolt komisjonile tasutud summa ulatuses.
 
-(7) Rakendusüksus, Euroopa territoriaalse koostöö puhul makseasutus ja § 26 lõikes 8 sätestatud juhul Rahandusministeerium võivad loobuda tagasinõutava toetuse, intressi ja viivise kogusumma jäägi nõudmisest, kui see on alla 3 euro ning tasutud intressi ja viivise kogusummast on võimalik hüvitada tagasimaksmata toetuse summa jääk.
+(7) Rakendusüksus, Euroopa territoriaalse koostöö puhul makseasutus ja § 26 lõikes 8 sätestatud juhul Rahandusministeerium või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsusasutus võivad loobuda tagasinõutava toetuse, intressi ja viivise kogusumma jäägi nõudmisest, kui see on alla 3 euro ning tasutud intressi ja viivise kogusummast on võimalik hüvitada tagasimaksmata toetuse summa jääk.
 
 (8) Toetuse tagasimaksmisel tehtavad maksed loetakse sooritatuks järgmises järjekorras: esimeses järjekorras loetakse tasutuks viivis, teises järjekorras intressid vastavalt nende ajalisele tekkele, alustades varaseimast, ning viimases järjekorras tagastatav toetus või selle osad, alates varaseimast võlgnevusest.
