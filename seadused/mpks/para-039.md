@@ -1,8 +1,8 @@
 # § 39. Riikliku ja haldusjärelevalve teostajad
 
-(1) Kui käesoleva seaduse §-des 3 ja 4 sätestatud riigiabi, §-s 17 sätestatud vähese tähtsusega abi ning § 20¹ lõikes 1 sätestatud muud toetust annab riik Maaeluministeeriumi või PRIA kaudu, teostab riigiabi, vähese tähtsusega abi ja muu toetuse saaja tegevuse üle riiklikku ja haldusjärelevalvet vastavalt Maaeluministeerium või PRIA.
+(1) Kui käesoleva seaduse §-des 3 ja 4 sätestatud riigiabi, §-s 17 sätestatud vähese tähtsusega abi, § 20¹ lõikes 1 sätestatud muud toetust ning § 20³ lõikes 1 sätestatud toetust regionaalprogrammi rakendamiseks annab riik Maaeluministeeriumi, PRIA või regionaalse abi andja kaudu, teostab riigiabi, vähese tähtsusega abi ja muu toetuse saaja tegevuse üle riiklikku ja haldusjärelevalvet vastavalt Maaeluministeerium, PRIA või regionaalse abi andja.
 
-(2) Haldusjärelevalvet käesoleva seaduse § 8, § 19 lõike 2 ja § 20⁴ lõike 3 kohaselt sõlmitud halduslepingu täitmise üle sihtasutuse või regionaalse abi andja poolt teostab Maaeluministeerium. Kui haldusleping lõpetatakse ühepoolselt või kui esineb muu põhjus, mis takistab sihtasutusel või regionaalse abi andjal jätkata haldusülesande edasist täitmist, on täitmise edasine korraldaja Maaeluministeerium.
+(2) Haldusjärelevalvet käesoleva seaduse § 8 ja § 19 lõike 2 kohaselt sõlmitud halduslepingu täitmise üle sihtasutuse poolt teostab Maaeluministeerium. Kui haldusleping lõpetatakse ühepoolselt või kui esineb muu põhjus, mis takistab sihtasutusel jätkata haldusülesande edasist täitmist, on täitmise edasine korraldaja Maaeluministeerium.
 
 (3) [Kehtetu]
 

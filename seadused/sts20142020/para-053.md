@@ -1,6 +1,8 @@
 # § 53. Korraldusasutuse, sertifitseerimisasutuse, sekretariaadi, auditeeriva asutuse ja liikmesriigi ülesannete täitmine
 
-(1) Rahandusministeerium täidab Euroopa Parlamendi ja nõukogu määruse (EL) nr 1299/2013 artikli 21 lõike 1 tähenduses korraldusasutuse, sertifitseerimisasutuse ja auditeeriva asutuse ülesandeid, mis on sätestatud samas määruses, käesolevas seaduses ja selle alusel antud õigusaktides, ning ETK programmi elluviimisega seotud liikmesriigi ülesandeid, mis on sätestatud nimetatud määruses ning Euroopa Parlamendi ja nõukogu määruses (EL) nr 1303/2013.
+(1) Rahandusministeerium täidab ETK programmi elluviimisega seotud liikmesriigi ülesandeid, mis on sätestatud Euroopa Parlamendi ja nõukogu määrustes (EL) nr 1299/2013 ning (EL) nr 1303/2013.
+
+(1¹) Rahandusministeerium või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsusasutus täidab Euroopa Parlamendi ja nõukogu määruse (EL) nr 1299/2013 artikli 21 lõike 1 ja artikli 23 lõike 2 tähenduses korraldusasutuse, sertifitseerimisasutuse, ühise tehnilise sekretariaadi (edaspidi ühine sekretariaat) ja auditeeriva asutuse ülesandeid, mis on sätestatud samas määruses, käesolevas seaduses ja selle alusel antud õigusaktides.
 
 (2) Korraldusasutus võib asuda täitma Euroopa Parlamendi ja nõukogu määruse (EL) nr 1299/2013 artiklites 23 ja 24 sätestatud korraldusasutuse ja sertifitseerimisasutuse ülesandeid, kui auditeeriv asutus on tunnistanud nende tööprotseduurid Euroopa Parlamendi ja nõukogu määruse (EL) nr 1303/2013 artiklis 124 sätestatud nõuetele vastavaks.
 

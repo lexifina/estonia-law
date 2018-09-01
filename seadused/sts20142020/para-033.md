@@ -1,10 +1,10 @@
 # § 33. Valdkondlik komisjon
 
-(1) Vastavalt rakenduskava seirekomisjoni ettepanekule asutab korraldusasutuse või rakendusasutuse juht valdkonna tulemuslikumaks juhtimiseks ühe või mitme prioriteetse suuna meedet või meetme tegevust hõlmava valdkondliku komisjoni.
+(1) Vastavalt rakenduskava seirekomisjoni ettepanekule asutab valdkonna eest vastutav minister või rakendusasutuse juht valdkonna tulemuslikumaks juhtimiseks ühe või mitme prioriteetse suuna meedet või meetme tegevust hõlmava valdkondliku komisjoni.
 
 (2) Valdkondliku komisjoni liikmed on korraldusasutuse, rakendusasutuse ja valdkonna partnerorganisatsioonide esindajad.
 
-(3) Korraldusasutuse või rakendusasutuse juht kehtestab valdkondliku komisjoni töökorra ning tagab asjaajamise, sealhulgas materjalide ettevalmistamise ja komisjoni koosolekute protokollimise.
+(3) Valdkonna eest vastutav minister või rakendusasutuse juht kehtestab valdkondliku komisjoni töökorra ning tagab asjaajamise, sealhulgas materjalide ettevalmistamise ja komisjoni koosolekute protokollimise.
 
 (4) Valdkondlik komisjon täidab järgmisi ülesandeid:
 

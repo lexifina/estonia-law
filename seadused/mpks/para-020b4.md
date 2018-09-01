@@ -12,7 +12,7 @@
 
 - 4) taotluse esitamise tähtpäev.
 
-(3) Regionaalprogrammi rakendamiseks annab toetust regionaalse abi andja Maaeluministeeriumiga sõlmitud halduslepingus märgitud alusel ja korras.
+(3) Regionaalprogrammi rakendamiseks annab toetust regionaalse abi andja käesolevas seaduses ja regionaalprogrammis sätestatud alustel ja korras.
 
 (4) Taotlejale, kelle tegevus on tegevuskavas heaks kiidetud, toetuse määramise või abi maksmise või taotleja taotluse rahuldamata jätmise otsuse ning abi andmisega seotud muu otsuse teeb regionaalse abi andja.
 
