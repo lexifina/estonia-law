@@ -8,7 +8,7 @@
 
 (4) Kindlustusandja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kogumispensionide seaduse § 63 tingimustele vastava täiendava kogumispensioni kindlustuslepingu alusel kalendriaastal saadud kindlustusmaksete osa kohta, mille tasumise eesmärk oli kindlustussumma maksmine kindlustuspensionina. Deklaratsioonis ei näidata kogumispensionide seaduse § 63 lõikes 5² ja § 65 lõikes 3 nimetatud kindlustusmakseid.
 
-(5) Vabatahtliku pensionifondi valitseja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni tema valitsetava vabatahtliku pensionifondi osakute soetamiseks kalendriaastal makstud summade kohta. Deklaratsioonis ei näidata summasid, mille eest pensionifondi osakud soetati osakute vahetamise käigus, ega kogumispensionide seaduse § 63 lõikes 5² nimetatud sissemakset.
+(5) Pensioniregistri pidaja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni vabatahtlike pensionifondide osakute soetamiseks kalendriaastal makstud summade kohta. Deklaratsioonis ei näidata summasid, mille eest pensionifondi osakud soetati osakute vahetamise käigus, ega kogumispensionide seaduse § 63 lõikes 5² nimetatud sissemakset.
 
 (5¹) Sotsiaalkindlustusamet esitab Maksu- ja Tolliametile 31. detsembri seisuga § 23¹ lõikes 3 nimetatud lapsetoetust saavate isikute nimed ja isikukoodid ning laste nimed ja isikukoodid.
 
