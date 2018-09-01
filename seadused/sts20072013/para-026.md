@@ -34,7 +34,7 @@
 
 (3²) Rahandusministeerium informeerib toetuse saajat viivitamata riigieelarve või tasandusfondi eraldise ülekandmise peatamisest või nimetatud vahenditest kinnipidamiste tegemisest.
 
-(4) Toetuse tagasinõudmise otsuse täitmata jätmise korral annab rakendusüksus, Euroopa territoriaalse koostöö puhul makseasutus või käesoleva paragrahvi lõikes 8 sätestatud juhul Rahandusministeerium otsuse sundtäitmisele täitemenetluse seadustikus sätestatud korras.
+(4) Toetuse tagasinõudmise otsuse täitmata jätmise korral annab rakendusüksus, Euroopa territoriaalse koostöö puhul makseasutus või käesoleva paragrahvi lõikes 8 sätestatud juhul Rahandusministeerium või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsusasutus otsuse sundtäitmisele täitemenetluse seadustikus sätestatud korras.
 
 (5) Tagasinõudmise otsuse võib teha hiljemalt 2025. aasta 31. detsembril. Nõukogu määruse (EÜ) nr 1083/2006 artiklis 88 sätestatud juhul võib tagasinõudmise otsuse teha kuni Vabariigi Valitsuse määratud dokumentide säilitamise tähtpäevani.
 
@@ -42,6 +42,6 @@
 
 (7) Kui Euroopa territoriaalse koostöö rakenduskavas nimetatud isik või asutus esitab tagasinõude Eesti riigile, nõutakse Eesti-poolselt partnerilt toetus tagasi vastavalt käesoleva paragrahvi lõike 6 alusel kehtestatud õigusaktis sätestatule.
 
-(8) Kui komisjoni määruse (EÜ) nr 951/2007 artikli 14 lõikes 1 nimetatud ühine juhtorgan (edaspidi ENPI ühine juhtorgan) esitab komisjoni määruse (EÜ) nr 951/2007 artikli 27 lõikes 2 nimetatud tagasinõude Eesti riigile, nõuab Rahandusministeerium toetuse tagasi vastavalt käesoleva paragrahvi lõike 6 alusel kehtestatud õigusaktis sätestatule.
+(8) Kui komisjoni määruse (EÜ) nr 951/2007 artikli 14 lõikes 1 nimetatud ühine juhtorgan (edaspidi ENPI ühine juhtorgan) esitab komisjoni määruse (EÜ) nr 951/2007 artikli 27 lõikes 2 nimetatud tagasinõude Eesti riigile, nõuab Rahandusministeerium või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsusasutus toetuse tagasi vastavalt käesoleva paragrahvi lõike 6 alusel kehtestatud õigusaktis sätestatule.
 
 (9) Rakendusüksus võib jätta tegemata toetuse tagasinõudmise otsuse, kui tagasinõutava toetuse summa projekti kohta jääb alla käesoleva paragrahvi lõike 6 alusel kehtestatud õigusaktis sätestatud miinimumsumma.
