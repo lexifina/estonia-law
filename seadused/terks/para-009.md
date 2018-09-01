@@ -1,13 +1,7 @@
 # § 9. Nõukogu liikmed
 
-(1) Valdkonna eest vastutav minister, valdkonna eest vastutav minister ja Riigikogu sotsiaalkomisjoni esimees on nõukogu liikmed ametikoha järgi.
+(1) Tervishoiu korraldamise valdkonna eest vastutav minister ja riigi eelarvepoliitika valdkonna eest vastutav minister on nõukogu liikmed ametikoha järgi.
 
-(2) Sotsiaalkomisjoni ettepanekul määrab Riigikogu oma liikmete hulgast ühe nõukogu liikme.
+(2) Vabariigi Valitsus nimetab korraldusega Eesti Tööandjate Keskliidu ettepanekul kaks nõukogu liiget, Eesti Ametiühingute Keskliidu ettepanekul ühe nõukogu liikme ja Eesti Puuetega Inimeste Koja ettepanekul ühe nõukogu liikme. Ettepaneku tegija on kohustatud enne Vabariigi Valitsusele ettepaneku tegemist kontrollima nõukogu liikme vastavust käesoleva seaduse §-s 10 sätestatud nõuetele.
 
-(3) Vabariigi Valitsus nimetab valdkonna eest vastutava ministri ettepanekul Sotsiaalministeeriumi ametnike hulgast ühe nõukogu liikme.
-
-(4) Vabariigi Valitsuse poolt määratud kindlustatute huve esindavate organisatsioonide poolt tehtud ettepanekute alusel nimetab Vabariigi Valitsus viis nõukogu liiget.
-
-(5) Vabariigi Valitsuse poolt määratud tööandjate organisatsioonide poolt tehtud ettepanekute alusel nimetab Vabariigi Valitsus viis nõukogu liiget.
-
-(6) Riigikogu võib enda poolt määratud nõukogu liikme igal ajal tagasi kutsuda. Vabariigi Valitsus võib tema poolt nimetatud nõukogu liikme tagasi kutsuda selle liikme nimetamise ettepaneku teinud isiku ettepanekul.
+(3) Vabariigi Valitsus võib nõukogu liikme tagasi kutsuda selle liikme nimetamise ettepaneku teinud organisatsiooni ettepanekul või kui nimetatud nõukogu liige ei vasta enam käesoleva seaduse §-s 10 sätestatud nõuetele.

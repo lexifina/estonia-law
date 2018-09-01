@@ -1,0 +1,3 @@
+# § 48². Haigekassa nõukogu liikmete volituste tähtaeg seoses nõukogu ümberkorraldamisega
+
+Eesti Haigekassa nõukogu ümberkorraldamise tulemusena jätkavad 2018. aasta 1. septembrist kaks Eesti Tööandjate Keskliidu ettepanekul nimetatud nõukogu liiget ning üks Eesti Ametiühingute Keskliidu ja üks Eesti Puuetega Inimeste Koja ettepanekul nimetatud nõukogu liige kuni oma volituste tähtaja lõppemiseni, kui nad vastavad käesoleva seaduse §-s 10 sätestatud nõuetele, ja käesoleva seaduse § 9 lõikes 1 nimetatud valdkondade eest vastutavad ministrid. Alates 2018. aasta 1. septembrist on teiste nõukogu liikmete volitused lõppenud.
