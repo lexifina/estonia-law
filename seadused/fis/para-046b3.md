@@ -12,6 +12,12 @@
 
 - 3) käesoleva lõike punktis 2 sätestatud iga avalikustamise kohta lisakapitalinõude osakaal, mis on määratud vastavalt kindlustustegevuse seaduse § 234 lõike 1 punktidele 1–3;
 
-- 4) kindlustusandjate arv, kelle suhtes kohaldatakse kindlustustegevuse seaduse § 124 lõigetes 1 ja 2 sätestatud regulaarsete järelevalveliste aruannete esitamise erisusi, koos nende kindlustusandjate kapitalinõuete, tehniliste eraldiste, kindlustusmaksete ja vara mahu osakaaluga vastavalt kõikide kindlustusandjate kapitalinõuete, tehniliste eraldiste, kindlustusmaksete ja vara mahust.
+- 4) kindlustusandjate arv, kelle suhtes kohaldatakse kindlustustegevuse seaduse § 124 lõigetes 1 ja 2 sätestatud regulaarsete järelevalveliste aruannete esitamise erisusi, koos nende kindlustusandjate kapitalinõuete, tehniliste eraldiste, kindlustusmaksete ja vara mahu osakaaluga vastavalt kõikide kindlustusandjate kapitalinõuete, tehniliste eraldiste, kindlustusmaksete ja vara mahust;
+
+- 5) koondaruanne kindlustustegevuse seaduse § 224 lõikes 1² viidatud kohustuste rikkumistega seoses väärteoasjades tehtud lahendite ja haldusaktide kohta.
 
 (4) Kui Inspektsioon on kindlustusgrupi järelevalve teostaja, edastab ta Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutusele kord aastas kindlustusgruppide arvu, kelle suhtes kohaldatakse kindlustustegevuse seaduse § 124 lõikes 7 sätestatud kindlustusgrupi järelevalvelise aruandluse erisusi, koos nende kindlustusgruppide kapitalinõuete, kindlustusmaksete, tehniliste eraldiste ja vara mahu osakaaluga vastavalt kõikide kindlustusgruppide kapitalinõuete, kindlustusmaksete, tehniliste eraldiste ja vara mahust.
+
+(5) Inspektsioon edastab Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutusele teabe, mida Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutus vajab Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/97, mis käsitleb kindlustustoodete turustamist (uuesti sõnastatud) (ELT L 26, 02.02.2016, lk 19–59), artikli 3 lõikes 4 sätestatud kohustuse täitmiseks.
+
+(6) Inspektsioon teavitab kindlustustegevuse seaduse § 224 lõikes 1² viidatud kohustuse rikkumisega seoses väärteoasjas tehtud lahendist või haldusaktist Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutust ning esitab teabe lahendi avalikustamise või kindlustustegevuse seaduse § 224 lõike 1⁵ alusel avalikustamata jätmise kohta.

@@ -26,7 +26,7 @@
 
 - 1¹) krediidiandjate ja -vahendajate seaduse tähenduses krediidi andmine ja krediidi vahendamine;
 
-- 2) kindlustustegevuse seaduse tähenduses kindlustustegevus ja kindlustusvahendus;
+- 2) kindlustustegevuse seaduse tähenduses kindlustustegevus ja kindlustuse turustamine;
 
 - 3) makseasutuste ja e-raha asutuste seaduse tähenduses makseasutusena ja e-raha asutusena tegutsemine;
 

@@ -50,7 +50,7 @@
 
 - 4) lepinguriigi finantsjärelevalve asutusele lepinguriigi krediidiasutuse Eestis paikneva tütarettevõtjast krediidiasutuse järelevalveülesannete üleandmise kokkulepe ja selle sisu;
 
-- 5) lepinguriigi kindlustusandja Eesti filiaali suhtes tehtud otsus kindlustustegevuse seaduse § 237 lõikes 6 sätestatud ettekirjutuse tegemiseks.
+- 5) lepinguriigi kindlustusandja Eesti filiaali või Eestis kindlustuse turustamisega tegeleva lepinguriigi vahendaja suhtes tehtud otsus kindlustustegevuse seaduse § 237 lõikes 6 nimetatud ettekirjutuse tegemiseks.
 
 (7) Euroopa Komisjoni nõudmisel peatab Inspektsioon kuni kolmeks kuuks otsuse tegemise finantsasutuse tegevusloa taotluse või finantsasutuses olulise osaluse omandamise menetluses vastavalt käesoleva paragrahvi lõikes 5 sätestatule juhul, kui ilmneb käesoleva paragrahvi lõike 3 punktis 3 nimetatud asjaolu.
 
