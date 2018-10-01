@@ -4,7 +4,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud isik on kohustatud esitama käibedeklaratsiooni ning tasuma käibemaksu käesoleva seaduse jõustumisele eelnenud maksustamisperioodi eest enne käesoleva seaduse jõustumist kehtinud käibemaksuseaduses ettenähtud korras.
 
-(3) Käibemaksuga ei maksustata ehitise ja selle aluse maa võõrandamist enne nende esmast kasutuselevõttu juhul, kui ehitamist on alustatud enne käesoleva seaduse jõustumist, ning krundi, millel ei asu ehitist, võõrandamist juhul, kui maatükk on soetatud enne käesoleva seaduse jõustumist (§ 16 lõike 2 punkt 3).
+(3) [Kehtetu]
 
 (4) Maksukohustuslasel, kes enne 2004. aasta 1. jaanuari on maksuhaldurit kirjalikult teavitanud oma soovist, et maksustataks tema eluruumi käivet või eluruumi üürile andmise teenuse ning tema kui eluruumi üürileandja poolt teenuse saajalt nõutavate maamaksu- ja hoonekindlustuskulude käivet, võidakse nimetatud käivete maksustamist jätkata kuni 2014. aasta 1. maini.
 
