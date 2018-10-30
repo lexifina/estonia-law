@@ -4,7 +4,7 @@
 
 (2) Kohaliku omavalitsuse üksusele, mille haldusterritooriumil elab vähem kui 1500 inimest, korraldatud jäätmeveo korraldamise kohustus käesoleva seaduse §-de 66–69 tähenduses ei laiene.
 
-(2¹) Käesoleva seaduse § 72 lõike 4 punktis 2 sätestatud tingimust kohaldatakse haldusreformi seaduses sätestatud korras valdade ja linnade haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksusele § 72 lõikes 1 nimetatud toetuse andmisel alates 2018. aasta 1. oktoobrist.
+(2¹) [Kehtetu]
 
 (3) Jäätmevaldajaks käesoleva seaduse §-de 66–69 tähenduses loetakse ka suvila, elu- või äriruumina kasutatava ehitise või korteri kui vallasasja omanik või valdaja.
 
