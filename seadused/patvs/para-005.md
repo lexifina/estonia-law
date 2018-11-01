@@ -6,7 +6,9 @@
 
 - 2) teavitama teda volitanud isikut õigusteenuse osutamisega seotud toimingutest;
 
-- 3) pidama õigusteenuse osutamisega seotud toimingute nimekirja.
+- 3) pidama õigusteenuse osutamisega seotud toimingute nimekirja;
+
+- 4) läbima käesoleva seaduse §-s 18¹ nimetatud täiendusõppe.
 
 (2) Patendivolinik ei omanda isikule õigusteenust osutades tema õigusi.
 
@@ -14,7 +16,7 @@
 
 (4) Patendivolinik võib oma algatusel loobuda isikule õigusteenuse osutamisest, kui isik on:
 
-- 1) esitanud nõude, mille täitmiseks patendivolinik peab rikkuma seadust või kutse-eetika nõudeid;
+- 1) esitanud nõude, mille täitmiseks patendivolinik peab rikkuma seadust või kutsetava nõudeid;
 
 - 2) jätnud korduvalt õigusteenuse eest tähtaegselt tasumata;
 

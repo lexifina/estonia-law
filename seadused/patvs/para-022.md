@@ -10,7 +10,7 @@
 
 - 3) registreeringu kustutamise kanne.
 
-(3) Registrikanne tehakse komisjoni, valdkonna eest vastutava ministri või tema volitatud ametniku või kohtu otsuse alusel viie tööpäeva jooksul registrikande aluseks olevate dokumentide registrisse jõudmise päevast arvates.
+(3) Registrikanne tehakse komisjoni, valdkonna eest vastutava ministri või tema volitatud ametniku või koja või kohtu otsuse alusel viie tööpäeva jooksul registrikande aluseks olevate dokumentide registrisse jõudmise päevast arvates.
 
 (4) Registrikanne jõustub selle tegemise päeval.
 

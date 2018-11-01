@@ -6,11 +6,13 @@
 
 - 2) ei ole korduvalt täitnud käesoleva seaduse § 5 lõikes 1 sätestatud kohustusi;
 
+- 2¹) kutsekomisjon on teinud käesoleva seaduse § 18¹ lõikes 7 nimetatud ettepaneku;
+
 - 3) ei vasta käesoleva seaduse § 14 lõikes 1 sätestatud nõuetele;
 
 - 4) esitab patendivoliniku kutsest loobumise avalduse.
 
-(2) Valdkonna eest vastutav minister või tema volitatud ametnik teeb patendivoliniku kutse äravõtmise otsuse 10 tööpäeva jooksul patendivoliniku kutse äravõtmise alusest teada saamise päevast arvates.
+(2) Patendivolinike Koda teeb patendivoliniku kutse äravõtmise otsuse 10 tööpäeva jooksul patendivoliniku kutse äravõtmise alusest teada saamise päevast arvates.
 
 (3) Patendivoliniku kutse äravõtmise otsus jõustub patendivoliniku kutse äravõtmise otsuse registreeringu tegemisel registris.
 
