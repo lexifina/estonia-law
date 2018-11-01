@@ -18,4 +18,4 @@
 
 (6) Patendivoliniku kutse andmisest keeldumise otsuse ärakiri saadetakse patendivoliniku kutse taotlejale kolme tööpäeva jooksul patendivoliniku kutse andmisest keeldumise otsuse jõustumise päevast arvates.
 
-(7) Patendivoliniku kutse taotlemise eest tasutud riigilõivu ei tagastata.
+(7) Patendivoliniku kutse taotlemise eksami ja korduseksami osalemistasu ei tagastata.

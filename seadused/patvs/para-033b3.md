@@ -1,0 +1,3 @@
+# § 33³. Koja põhikiri
+
+Koja esimene koosolek võtab vastu Justiitsministeeriumiga eelnevalt kooskõlastatud põhikirja. Kui esimene koosolek põhikirja vastu ei võta, kutsutakse kokku erakorraline koosolek kahe kuu jooksul esimesest koosolekust arvates. Kui erakorraline koosolek ei võta vastu Justiitsministeeriumiga eelnevalt kooskõlastatud põhikirja, siis kehtestab koja põhikirja valdkonna eest vastutav minister määrusega. Valdkonna eest vastutava ministri määrus tunnistatakse kehtetuks, kui koosolek võtab vastu eelnevalt Justiitsministeeriumiga kooskõlastatud põhikirja, mis hakkab kehtima valdkonna eest vastutava ministri määruse kehtetuks tunnistamisest arvates.
