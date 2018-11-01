@@ -4,6 +4,10 @@
 
 (2) Tarbimisse lubatud kütuse müüja tagatis on 100 000 eurot.
 
+(2¹) Vedelkütusevaru seaduse § 4 alusel tegutsev riigi äriühing esitab Maksu- ja Tolliametile iga kalendrikuu 9. kuupäevaks eelmisel kalendrikuul kasutusele võetud varu müügihindade aritmeetilise keskmise kütuse nimetuse põhiselt. Kütuse keskmine müügihind arvutatakse eelmises lauses nimetatud hindade aritmeetilise keskmise ja eelmisel kalendrikuul kehtinud kütuseaktsiisimäära summana. Kütuse keskmine müügihind arvutatakse ilma käibemaksuta. Maksu- ja Tolliamet avaldab kütuse keskmise müügihinna andmed oma veebilehel.
+
+(2²) Maksu- ja Tolliamet võib otsuse tagatise suuruse määramise kohta toimetada isikule kätte Maksu- ja Tolliameti e-teenuse keskkonna e-maksuamet/e-toll (edaspidi e-maksuamet) kaudu. Otsus loetakse isikule kättetoimetatuks selle e-maksuametis avamisel.
+
 (3) Tagatise nõuet ei kohaldata kütuse müüjale, kes käitleb ainult lennukikütuseid, vedelgaasi või biogaasi.
 
 (4) Maksu- ja Tolliametil on õigus riski hindamisele tuginedes nõuda kütuse müüjalt suuremat tagatist, sealhulgas vaadata üle juba määratud tagatis, lähtudes eelkõige:
