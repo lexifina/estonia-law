@@ -30,7 +30,7 @@
 
 - 7) tuumakatastroofi, tuumakatsetuse või aatomielektrijaama avarii tagajärgede likvideerimisest osavõtnud mittetöötav isik, kes ei ole riikliku pensioni saaja ega osalise või puuduva töövõimega isik;
 
-- 8) ravikindlustuse seaduse § 5 lõike 2 punktis 1, 2, 4, 5 või 5¹ või lõikes 3 nimetatud isiku ülalpeetav abikaasa, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest riik ei maksa sotsiaalmaksu käesoleva lõike punkti 1 või 1¹ alusel;
+- 8) ravikindlustuse seaduse § 5 lõike 2 punktis 1, 2, 4, 5 või 5¹ või lõikes 3 nimetatud isiku ülalpeetav abikaasa, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest või kelle abikaasa eest riik ei maksa sotsiaalmaksu käesoleva lõike punkti 1 või 1¹ alusel;
 
 - 9) sotsiaalhoolekande seaduse § 140 alusel määratud sotsiaaltoetust saav isik;
 

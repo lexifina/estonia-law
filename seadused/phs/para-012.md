@@ -1,6 +1,6 @@
 # § 12. Perehüvitiste maksmise peatamine ja jätkamine
 
-(1) Sotsiaalkindlustusamet peatab perehüvitiste maksmise, kui laps eraldatakse perest.
+(1) Sotsiaalkindlustusamet peatab perehüvitiste maksmise, kui laps eraldatakse perest või kui lapse suhtes on algatatud eestkoste seadmise menetlus.
 
 (2) [Kehtetu]
 
