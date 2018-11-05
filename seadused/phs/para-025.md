@@ -12,6 +12,8 @@
 
 - 5) [Kehtetu]
 
-- 6) lapse perest eraldamise korral last kasvatav isik.
+- 6) lapse perest eraldamise korral last kasvatav isik;
+
+- 7) eestkoste seadmise menetluse algatamise korral isik, kelle kasuks on eestkoste seadmise menetlus algatatud ning kes täidab kohustust last kasvatada ja tema eest hoolitseda.
 
 (2) Käesoleva seaduse § 26 lõikes 3 nimetatud juhul on peretoetuste taotlejaks vanem, kelle pere koosseisu laps arvati.
