@@ -2,7 +2,7 @@
 
 (1) Retseptiravimeid võib üldapteegist ja veterinaarapteegist tarbijatele väljastada ainult nõuetekohaselt täidetud retsepti või veterinaarretsepti alusel.
 
-(1¹) Retseptiravimeid võib üldapteegist ja veterinaarapteegist väljastada Euroopa Liidu liikmesriigis, Euroopa Majanduspiirkonna liikmesriigis või Šveitsis õiguspäraselt väljakirjutatud retsepti (edaspidi Euroopa Liidu retsept) alusel.
+(1¹) Retseptiravimeid võib üldapteegist ja veterinaarapteegist väljastada Euroopa Liidu liikmesriigis, Euroopa Majanduspiirkonna liikmesriigis või Šveitsis õiguspäraselt väljakirjutatud retsepti (edaspidi Euroopa Liidu retsept) alusel. Euroopa Liidu elektroonilise retsepti alusel võib ravimeid väljastada tervishoiuteenuste korraldamise seaduse § 50⁷ lõikes 1 nimetatud terviseandmete piiriülese andmevahetusplatvormi vahendusel isikule, kellele retsept on välja kirjutatud.
 
 (1²) Ravimi ohutu kasutamise tagamiseks on Euroopa Liidu retsept kehtiv:
 
