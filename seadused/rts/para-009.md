@@ -36,6 +36,6 @@
 
 - 1) avaldamiseks esitatud ja avaldatud aktid elektrooniliselt;
 
-- 2) avaldatud algtekstid paberil, välja arvatud kohaliku omavalitsuse üksuste määrused, mida säilitavad nad ise.
+- 2) avaldatud seaduste algtekstid paberil.
 
 (9) Valdkonna eest vastutav minister võib kehtestada määrusega aktide avaldamiseks esitamise, algtekstide paberil säilitamise ja terviktekstide koostamise korra.
