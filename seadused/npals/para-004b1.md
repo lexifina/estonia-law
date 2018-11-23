@@ -6,11 +6,13 @@
 
 - 2) nõukogu määrusest (EÜ) nr 111/2005, millega kehtestatakse ühenduse ja kolmandate riikide vahelise narkootikumide lähteainetega kauplemise järelevalve eeskirjad;
 
-- 3) komisjoni määrusest (EÜ) nr 1277/2005, millega kehtestatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 273/2004 (narkootikumide lähteainete kohta) ja nõukogu määruse (EÜ) nr 111/2005 (millega kehtestatakse ühenduse ja kolmandate riikide vahelise narkootikumide lähteainetega kauplemise järelevalve eeskirjad) rakenduseeskirjad (ELT L 202, 03.08.2005, lk 7–33).
+- 3) komisjoni delegeeritud määrusest (EL) 2015/1011, millega täiendatakse Euroopa Parlamendi ja nõukogu määrust (EÜ) nr 273/2004 narkootikumide lähteainete kohta ja nõukogu määrust (EÜ) nr 111/2005, millega kehtestatakse liidu ja kolmandate riikide vahelise narkootikumide lähteainetega kauplemise järelevalve eeskirjad, ning millega tunnistatakse kehtetuks komisjoni määrus (EÜ) nr 1277/2005 (ELT L 162, 27.06.2015, lk 12–25);
+
+- 4) komisjoni rakendusmäärusest (EL) 2015/1013, millega kehtestatakse eeskirjad seoses Euroopa Parlamendi ja nõukogu määrusega (EÜ) nr 273/2004 narkootikumide lähteainete kohta ning nõukogu määrusega (EÜ) nr 111/2005, millega kehtestatakse liidu ja kolmandate riikide vahelise narkootikumide lähteainetega kauplemise järelevalve eeskirjad (ELT L 162, 27.06.2015, lk 33–64).
 
 (2) Esimesse kategooriasse kuuluvate lähteainete omamiseks, turuleviimiseks, impordiks, ekspordiks või vahendustegevuseks nõutava tegevusloa väljaandjaks on Ravimiamet.
 
-(3) Tegevusloa saamiseks ja uuendamiseks peab tegevusloa taotleja esitama Ravimiametile komisjoni määruse (EÜ) nr 1277/2005 artiklis 5 nimetatud dokumendid ja tasuma riigilõivu.
+(3) Tegevusloa saamiseks ja uuendamiseks peab tegevusloa taotleja esitama Ravimiametile komisjoni delegeeritud määruse (EL) 2015/1011 artikli 3 lõike 2 punktis b nimetatud dokumendid ning tasuma riigilõivu.
 
 (4) Teise kategooria lähteaine turuleviimiseks, impordiks, ekspordiks ja vahendustegevuseks ning kolmanda kategooria lähteaine ekspordiks peab ettevõte registreerima oma tootmis- ja kauplemiskohtade (tegevuskohaks olevate ruumide) aadressid Ravimiametis.
 
@@ -24,4 +26,4 @@
 
 (7¹) Sihtriigi pädevale asutusele narkootikumide lähteainete ekspordi eelse teate saatjaks on Ravimiamet.
 
-(8) Lähteainete käitlemise aruanne vastavalt komisjoni määruse (EÜ) nr 1277/2005 artiklitele 17–19 tuleb esitada Ravimiametile.
+(8) Lähteainete käitlemise aruanne tuleb komisjoni delegeeritud määruse (EL) 2015/1011 artikli 9 ja komisjoni rakendusmääruse (EL) 2015/1013 artikli 10 kohaselt esitada Ravimiametile.

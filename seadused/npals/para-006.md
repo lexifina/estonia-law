@@ -6,7 +6,7 @@
 
 (3) Ravimiametil on õigus kontrollida käesoleva paragrahvi lõikes 1 nimetatud arvestust ning teha ettekirjutusi.
 
-(4) Käesoleva paragrahvi lõikes 1 ettenähtud korras ning komisjoni määruse (EÜ) nr 1277/2005 artiklite 17–19 alusel kogutud informatsioon narkootiliste ja psühhotroopsete ainete ning nende lähteainete kohta edastatakse Rahvusvahelisele Narkootikumide Kontrollinõukogule.
+(4) Käesoleva paragrahvi lõikes 1 ettenähtud korras ning komisjoni delegeeritud määruse (EL) 2015/1011 artikli 9 ja komisjoni rakendusmääruse (EL) 2015/1013 artikli 10 alusel kogutud informatsioon narkootiliste ja psühhotroopsete ainete ning nende lähteainete kohta edastatakse Euroopa Komisjonile.
 
 (5) Statistilised andmed narkootiliste, psühhotroopsete ja lähteainete kogukäibe kohta riigis on avalikud.
 
