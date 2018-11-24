@@ -12,6 +12,8 @@
 
 - 4) Vilsandi – Lääne-Eesti saarestiku rannikumaastike looduse ja kultuuripärandi kaitseks;
 
-- 5) Matsalu – Lääne-Eesti iseloomulike koosluste ning Väinamere looduse ja kultuuripärandi kaitseks.
+- 5) Matsalu – Lääne-Eesti iseloomulike koosluste ning Väinamere looduse ja kultuuripärandi kaitseks;
+
+- 6) Alutaguse – Ida-Eesti tüüpiliste ja haruldaste soo-, metsa- ja rannikumaastike looduse ning kultuuripärandi kaitseks.
 
 (3) Rahvuspargis võimalikud vööndid on loodusreservaat, sihtkaitsevöönd ja piiranguvöönd.
