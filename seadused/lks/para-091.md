@@ -41,3 +41,5 @@
 (17) Enne 2013. aasta 1. maid algatatud kaitse alla võtmise menetlustele kohaldatakse edasisel menetlusel 2013. aasta 1. maist kehtivaid nõudeid.
 
 (18) Käesoleva seaduse § 9 lõike 1 alusel algatatud pooleli olevates kaitse alla võtmise menetlustes, mille avalik väljapanek on toimunud rohkem kui kaks aastat enne 2013. aasta 1. maid, või kui menetluse ajal on asjaolud muutunud, korraldatakse uus avalik väljapanek käesoleva seaduse § 9 lõigetes 7–9 sätestatud korras. Kaitse alla võtmise menetluse läbiviija avaldab käesoleva seaduse § 9 lõike 4 kohase teabega teate avaliku väljapaneku toimumise kohta Keskkonnaameti kodulehel, ametlikus väljaandes Ametlikud Teadaanded ning vähemalt ühes üleriigilise levikuga ajalehes ja kohalikus ajalehes.
+
+(19) Käesoleva seaduse § 26 lõike 2 punktis 6 nimetatud rahvuspargis kehtivad Puhatu, Agusalu, Muraka ja Selisoo looduskaitseala, Kurtna, Smolnitsa, Jõuga, Struuga ja Mäetaguse maastikukaitseala, Narva jõe ülemjooksu hoiuala ning Iisaku parkmetsa piirid ja kaitsekord kuni rahvuspargi kaitse-eeskirja jõustumiseni, kuid mitte kauem kui 2021. aasta 1. jaanuarini.
