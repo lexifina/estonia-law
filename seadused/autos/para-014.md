@@ -2,7 +2,7 @@
 
 (1) Autoril on õigus saada tasu teose kasutamise eest teiste isikute poolt (autoritasu), välja arvatud käesoleva seadusega ettenähtud juhud.
 
-(2) Autoritasu, sealhulgas rendi suurus, selle kogumise ja väljamaksmise kord, määratakse kindlaks autori ja teose kasutaja vahelise kokkuleppega (lepinguga) või autori volitusel autoreid esindava kollektiivse esindamise organisatsiooni või muu isiku ja teose kasutaja vahelise kokkuleppega käesoleva seaduse § 76 3. lõikes ning § 77 3. lõikes sätestatud erisusi arvestades.
+(2) Autoritasu, sealhulgas rendi suurus ning selle kogumise ja väljamaksmise kord, määratakse kindlaks autori ja teose kasutaja vahelise kokkuleppega (lepinguga) või autori volitusel autoreid esindava kollektiivse esindamise organisatsiooni või muu isiku ja teose kasutaja vahelise kokkuleppega käesoleva seaduse IX peatükis sätestatud erisusi arvestades.
 
 (3) Kuni ei ole saavutatud käesoleva paragrahvi 2. lõikes märgitud kokkulepet, on teose kasutamine keelatud.
 

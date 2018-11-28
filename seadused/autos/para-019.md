@@ -14,6 +14,6 @@ Autori nõusolekuta ja autoritasu maksmiseta, kuid kasutatud teose autori nime, 
 
 - 5) teose reprodutseerimine õigusemõistmise või avaliku julgeoleku tagamise eesmärgil ulatuses, mis vastab õigusemõistmise või avaliku julgeoleku tagamise eesmärkidele;
 
-- 6) õiguspäraselt avaldatud teose reprodutseerimine, levitamine ja üldsusele suunamine puuetega inimeste huvides viisil, mis on otseselt seotud nende puudega, tingimusel et selline kasutamine ei taotle ärilisi eesmärke. Autori nõusolekuta ei ole lubatud reprodutseerida, levitada ja kättesaadavaks teha teost, mis on spetsiaalselt loodud puuetega inimeste jaoks;
+- 6) õiguspäraselt avaldatud teose reprodutseerimine, levitamine ja üldsusele suunamine puuetega inimeste huvides viisil, mis on otseselt seotud nende puudega, tingimusel et selline kasutamine ei taotle ärilisi eesmärke ning käesoleva seaduse IV peatüki 2¹. jaos sätestatud erisusi arvestades, välja arvatud juhul, kui tegemist on teosega, mis on loodud spetsiaalselt puuetega inimeste või käesoleva seaduse § 25² 2. lõikes nimetatud soodustatud isikute jaoks;
 
 - 7) õiguspäraselt avaldatud teose kasutamine karikatuuris, paroodias ja pastišis sel eesmärgil motiveeritud mahus.

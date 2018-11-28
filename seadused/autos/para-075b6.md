@@ -6,4 +6,6 @@
 
 - 2) koos andmebaasi avaldamisallika kohustusliku äranäitamisega tehakse andmebaasist väljavõte illustreeriva materjalina õppe- või teadusliku uurimistöö eesmärkidel, nende eesmärkidega motiveeritud mahus ja tingimusel, et selline kasutamine ei taotle ärilisi eesmärke;
 
-- 3) väljavõtte tegemine või taaskasutamine toimub avaliku julgeoleku, haldustegevuse või õigusemõistmise käigus ulatuses, mis vastab ühiskondliku julgeoleku kaitse, haldusfunktsioonide teostamise ja õigusemõistmise eesmärkidele.
+- 3) väljavõtte tegemine või taaskasutamine toimub avaliku julgeoleku, haldustegevuse või õigusemõistmise käigus ulatuses, mis vastab ühiskondliku julgeoleku kaitse, haldusfunktsioonide teostamise ja õigusemõistmise eesmärkidele;
+
+- 4) väljavõtte tegemine või taaskasutamine toimub käesoleva seaduse § 25³ 1. lõikes nimetatud juhul.
