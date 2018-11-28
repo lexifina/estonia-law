@@ -12,7 +12,7 @@
 
 - 5) teha koopia füüsilise isiku jaoks käesoleva seaduse §-s 18 nimetatud eesmärgil;
 
-- 6) teha koopia kohtu- või riigiasutuse tellimusel käesoleva seaduse § 19 punktis 6 nimetatud eesmärgil.
+- 6) teha koopia kohtu- või riigiasutuse tellimusel käesoleva seaduse § 19 punktis 5 nimetatud eesmärgil.
 
 (2) Käesoleva paragrahvi 1. lõike punktides 1–3 nimetatut kohaldatakse juhul, kui ei ole võimalik omandada teose uut koopiat.
 
