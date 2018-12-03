@@ -2,6 +2,8 @@
 
 (1) Riiklikku järelevalvet käesoleva seaduse ja teiste õigusaktide alusel tarbijale antud õiguste tagamise üle teostab Tarbijakaitseamet.
 
+(1¹) Tarbijakaitseamet tagab Euroopa Parlamendi ja nõukogu määruse (EL) 2018/302, mis käsitleb siseturul toimuvat põhjendamatut asukohapõhist tõkestust ja muul viisil diskrimineerimist kliendi kodakondsuse, elukoha või asukoha alusel ning millega muudetakse määrusi (EÜ) nr 2006/2004 ja (EL) 2017/2394 ning direktiivi 2009/22/EÜ (ELT L 60 I, 02.03.2018, lk 1–15), rakendamise ning teostab järelevalvet määruses sätestatud nõuete täitmise üle.
+
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule teostavad riiklikku järelevalvet ka järgmised korrakaitseorganid:
 
 - 1) Terviseamet tarbijale osutatava teenuse terviseohutuse nõuete täitmise üle;
