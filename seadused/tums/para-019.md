@@ -14,6 +14,8 @@
 
 - 3¹) Euroopa Liidu struktuuritoetusest töötule makstavat sõidu- ja majutustoetust ning stipendiumi tööturuteenuste ja -toetuste seaduse tähenduses;
 
+- 3²) Euroopa Liidu struktuuritoetusest füüsilisele isikule makstavat toetust kinnistule vee- ja kanalisatsioonitorustiku ehitamiseks või kogumismahuti paigaldamiseks;
+
 - 4) rahvusvahelisi ja riiklikke kultuuri- ja teaduspreemiaid ning Vabariigi Valitsuse poolt antavaid haridus- ja spordipreemiaid;
 
 - 5) [Kehtetu]
