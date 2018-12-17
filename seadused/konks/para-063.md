@@ -1,6 +1,6 @@
 # § 63. Ärisaladuse hoidmise kohustus
 
-(1) Ärisaladuseks loetakse niisugune teave ettevõtja äritegevuse kohta, mille avaldamine teistele isikutele võib selle ettevõtja huve kahjustada, eelkõige oskusteavet puudutav tehniline ja finantsteave ning teave kulude hindamise metoodika, tootmissaladuste ja -protsesside, tarneallikate, ostu-müügi mahtude, turuosade, klientide ja edasimüüjate, turundusplaanide, kulu- ja hinnastruktuuride ning müügistrateegia kohta. Ärisaladus ei ole avalikustamisele kuuluv või avalikustatud teave, Konkurentsiameti tehtud otsus ja ettekirjutus ning Konkurentsiameti peadirektori või Konkurentsiameti muu ametniku koostatud dokument, millest on ärisaladused välja jäetud.
+(1) [Kehtetu]
 
 (2) Konkurentsiameti ametnikul ei ole õigust avaldada teistele isikutele ega avalikustada ettevõtja nõusolekuta ärisaladusi, sealhulgas pangasaladusi, mida ta on teada saanud oma teenistuskohustuste täitmise käigus, kui käesoleva seadusega ei ole ette nähtud teisiti. Ettevõtja määrab kindlaks ja märgib ära teabe, mida ta põhjendatult loeb oma ärisaladuseks. Konkurentsiameti nõudmisel peab ettevõtja ärisaladuseks peetava teabe ära märkima ja põhjendama teabe määramist ärisaladuseks. Muud teavet ei loeta ärisaladuseks, välja arvatud teave, mis õigusaktide kohaselt avaldamisele ei kuulu. Konkurentsiameti nõudel on ettevõtja kohustatud koostama dokumendist ärisaladust mittesisaldava kokkuvõtte.
 
