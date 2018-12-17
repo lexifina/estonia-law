@@ -6,7 +6,7 @@
 
 - 1) avaliku teabe seaduse §-s 5 nimetatud teabevaldaja taotlusega seotud andmed;
 
-- 2) teadus- ja arendusasutuse taotlusega seotud andmed toetuse andmise tingimuste õigusaktis sätestatud korras ja nimetatud isikutele, kui toetust taotletakse teadus- ja arendustegevuseks, välja arvatud andmed projekti äriplaani ja tehnoloogiliste lahenduste kohta ning muud andmed, mida peetakse konkurentsiseaduse § 63 lõike 1 ja avaliku teabe seaduse § 35 lõike 1 punkti 17 kohaselt ärisaladuseks;
+- 2) teadus- ja arendusasutuse taotlusega seotud andmed toetuse andmise tingimuste õigusaktis sätestatud korras ja nimetatud isikutele, kui toetust taotletakse teadus- ja arendustegevuseks, välja arvatud andmed projekti äriplaani ja tehnoloogiliste lahenduste kohta ning muud andmed, mida peetakse ebaausa konkurentsi takistamise ja ärisaladuse kaitse seaduse § 5 lõike 2 ja avaliku teabe seaduse § 35 lõike 1 punkti 17 kohaselt ärisaladuseks;
 
 - 3) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1303/2013 artikli 100 tähenduses suurprojekti nimi, taotleja ja taotletava toetuse summa enne selle heakskiitmist Euroopa Komisjoni poolt.
 
