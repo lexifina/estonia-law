@@ -6,4 +6,4 @@
 
 (3) Kui kirjalikule deklaratsioonile kirjutab alla volitatud esindaja, esitatakse maksuhaldurile ka volitust tõendav dokument, kui seda ei ole varem esitatud.
 
-(4) Deklaratsiooni esitamise korral elektroonilist andmesidet kasutades peab elektrooniline allkiri olema antud viisil, mis võimaldab tuvastada deklaratsiooni esitanud isikut ja allkirja andmise aega. Elektrooniline allkiri antakse kas e-identimise ja e-tehingute usaldusteenuste seaduses sätestatud või valdkonna eest vastutava ministri poolt käesoleva seaduse § 45¹ alusel määrusega kehtestatud viisil.
+(4) Deklaratsiooni esitamise korral elektroonilist andmesidet kasutades peab elektrooniline allkiri olema antud viisil, mis võimaldab tuvastada deklaratsiooni esitanud isikut ja allkirja andmise aega. E-allkiri antakse e-identimise ja e-tehingute usaldusteenuste seaduses sätestatud tingimustel ja korras. E-allkirja ei lisata, kui deklaratsioon on esitatud e-maksuameti kaudu ja maksuhaldur on deklaratsiooni esitaja turvalisel viisil tuvastanud.

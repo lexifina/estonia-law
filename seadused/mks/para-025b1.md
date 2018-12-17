@@ -56,6 +56,8 @@
 
 (5) Töötamise registrisse kantakse andmed äriühingus ja füüsilisest isikust ettevõtja juures ettevõtja majandushuvides töötavate tasu mittesaavate isikute kohta.
 
+(5¹) Töötamise registrisse võib kanda andmed käesoleva seaduse § 20² lõikes 2 nimetatud füüsilisest isikust ettevõtja majandustegevuses osaleva abikaasa kohta.
+
 (6) Töötamise registri kande õigsuse eest vastutab kande tegija.
 
 (7) Vea ilmnemisel on kande tegija kohustatud ebaõige kande viivitamata parandama. Kui kande tegijal ei ole võimalik kannet ise parandada, esitab ta vastutavale töötlejale taotluse käesoleva seaduse § 25⁶ lõikes 2 sätestatud korras.

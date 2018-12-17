@@ -110,4 +110,12 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 50) Maanteeametile teekasutustasu tasumisega seotud teabe väljastamiseks;
 
-- 51) Majandus- ja Kommunikatsiooniministeeriumile, Keskkonnaministeeriumile ja Keskkonnaametile vedelkütuse seaduse §-s 2¹ sätestatud kohustuse täitmise hindamiseks.
+- 51) Majandus- ja Kommunikatsiooniministeeriumile, Keskkonnaministeeriumile ja Keskkonnaametile vedelkütuse seaduse §-s 2¹ sätestatud kohustuse täitmise hindamiseks;
+
+- 52) Rahvusarhiivile arhiiviseaduses sätestatud ülesannete täitmiseks;
+
+- 53) Kaitseressursside Ametile kaitseväeteenistuse seaduses sätestatud kutsealuse ja asendusteenistuja kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve korraldamiseks ning riigikaitseliste sundkoormiste seaduse alusel riigikaitselise sundkoormise määramiseks ja teatavaks tegemiseks ning riigikaitseseaduses sätestatud riigikaitselise töökohustuse nõuete kontrollimiseks;
+
+- 54) Kaitseväele kaitseväeteenistuse seaduses ja riigikaitseseaduses nimetatud reservis oleva isiku kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve korraldamiseks ning Kaitseväe korralduse seaduses sätestatud kaitseväeluure teostamiseks;
+
+- 55) riigikaitseseaduse § 53 lõikes 1 ja hädaolukorra seaduse § 26 lõikes 1 nimetatud isikule riigikaitselise sundtöökohustuse või eriolukorra töökohustuse määramise otsustamiseks.

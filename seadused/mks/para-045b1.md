@@ -1,3 +1,3 @@
 # § 45¹. Elektrooniline asjaajamine
 
-Valdkonna eest vastutav minister kehtestab määrusega riiklike maksude maksuhaldurile elektrooniliselt esitatavate dokumentide vormingu- ja allkirjanõuded ning muud maksumenetluses elektroonilisele teabevahetusele esitatavad nõuded.
+Maksu- ja Tolliameti e-teenuse keskkonnas elektroonilise asjaajamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.

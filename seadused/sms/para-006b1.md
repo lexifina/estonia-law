@@ -1,10 +1,10 @@
 # § 6¹. Füüsilisest isikust ettevõtja sotsiaalmaksu maksmise erijuht
 
-(1) Füüsilisest isikust ettevõtja, välja arvatud käesoleva seaduse § 2 lõikes 1² nimetatud isik, maksab sotsiaalmaksu abikaasa eest, kes on kantud maksukohustuslaste registrisse füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasana.
+(1) Füüsilisest isikust ettevõtja, välja arvatud käesoleva seaduse § 2 lõikes 1² nimetatud isik, maksab sotsiaalmaksu abikaasa eest, kes on kantud töötamise registrisse füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasana.
 
 (2) Füüsilisest isikust ettevõtja maksab sotsiaalmaksu tema ettevõtte tegevuses osaleva abikaasa eest käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud käesoleva paragrahvi lõikes 4 sätestatud juhul ning juhul, kui:
 
-- 1) füüsilisest isikust ettevõtja on maksustamisperioodi kestel kandnud oma ettevõtte tegevuses osaleva abikaasa maksukohustuslaste registrisse või kustutanud ta registrist;
+- 1) füüsilisest isikust ettevõtja on maksustamisperioodi kestel kandnud oma ettevõtte tegevuses osaleva abikaasa töötamise registrisse või kustutanud ta registrist;
 
 - 2) füüsilisest isikust ettevõtja ettevõtte tegevuses osalev abikaasa on kogu maksustamisperioodi olnud riikliku pensioni saaja või osalise või puuduva töövõimega isik või on selleks saanud maksustamisperioodil või
 

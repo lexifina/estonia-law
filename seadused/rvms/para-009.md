@@ -25,3 +25,5 @@
 - 10) veoauto registreerimise, registrikande muutmise või registrist kustutamise kuupäev.
 
 (3) Kui liiklusregistris maksustamise aluseks olevad raskeveoki või maksumaksja andmed maksustamisperioodi jooksul muutuvad, on Maanteeamet kohustatud sellest Maksu- ja Tolliametile teatama maksustamisperioodile järgneva kuu 10. kuupäevaks.
+
+(4) Maksu- ja Tolliametil on õigus nõuda raskeveoki omanikult või valdajalt Maanteeametile esitatud andmete korrigeerimist.
