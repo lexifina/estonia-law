@@ -6,4 +6,4 @@
 
 (2) Kui käesoleva seaduse §-s 1 nimetatud raskeveoki omanik ei ole käesoleva paragrahvi lõikes 1 nimetatud isik või asutus, maksab raskeveokimaksu raskeveoki valdaja, kes on kantud liiklusregistrisse.
 
-(3) Raskeveokimaksu maksja elu- või asukoht, raskeveoki registri- või täismass, telgede arv ja veoteljel õhkvedrustuse või sellega samaväärse vedrustuse olemasolu on määratud liiklusregistrisse kantud andmetega.
+(3) Raskeveokimaksu maksja elu- või asukoht, raskeveoki registri- või täismass, telgede arv ja veoteljel õhkvedrustuse või sellega samaväärse vedrustuse olemasolu on määratud liiklusregistrisse kantud andmetega. Raskeveoki omanik või valdaja vastutab liiklusregistrile esitatud andmete õigsuse eest.
