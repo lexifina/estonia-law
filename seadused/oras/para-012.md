@@ -18,7 +18,7 @@
 
 - 6) [Kehtetu]
 
-- 7) kohaliku omavalitsuse ettepanekul valdkonna eest vastutav minister otsustab, et õigusvastaselt võõrandatud vara eraldamine teeb ülejäänud vara sihipärase kasutamise tehnoloogiliselt võimatuks või ehitisega majanduslikult seotud kõrvalhoone tagastamise korral oleks ehitise normaalne ekspluateerimine häiritud;
+- 7) kohaliku omavalitsuse ettepanekul Rahandusministeerium otsustab, et õigusvastaselt võõrandatud vara eraldamine teeb ülejäänud vara sihipärase kasutamise tehnoloogiliselt võimatuks või ehitisega majanduslikult seotud kõrvalhoone tagastamise korral oleks ehitise normaalne ekspluateerimine häiritud;
 
 - 8) vara asub maal, mida ei tagastata Eesti Vabariigi maareformi seaduse (RT 1991, 34, 426; RT I 1996, 41, 796) § 31 1. lõike punkti 2 alusel.
 

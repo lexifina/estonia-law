@@ -10,9 +10,9 @@
 
 (4) Eesti eraõiguslik juriidiline isik võib maad erastada, kui ta on kantud Eesti äriregistri pidaja poolt peetavasse registrisse. Kirikute ja koguduste seaduse, mittetulundusühingute seaduse või sihtasutuste seaduse alusel tegutsev ja vastavasse registrisse kantud isik võib maad erastada sihtotstarbeliselt vastavuses oma põhikirjalise tegevusega.
 
-(5) Vabariigi Valitsus kehtestab riigipiiri, piiriveekogu või mererannikuga piirnevate kohalike omavalitsusüksuste või maa-alade, samuti muude riigi julgeolekule tähtsate maa-alade loetelu, kus maa erastamiseks välismaalase või Eesti eraõigusliku juriidilise isiku poolt on vajalik Siseministeeriumi luba.
+(5) Vabariigi Valitsus kehtestab nende riigipiiri, piiriveekogu või mererannikuga piirnevate kohaliku omavalitsuse üksuste või maa-alade, samuti muude riigi julgeolekule tähtsate maa-alade loetelu, kus maa erastamine välismaalase või Eesti eraõigusliku juriidilise isiku poolt on lubatud üksnes siis, kui see ei ole vastuolus riigi ja kohaliku omavalitsuse üksuse avalike huvide või julgeolekuga.
 
-(6) Siseministeerium kuulab enne loa andmist ära maa asukohajärgse kohaliku omavalitsuse seisukoha. Luba antakse, kui maa erastamine ei ole vastuolus riigi ja kohaliku omavalitsusüksuse avalike huvide või julgeolekuga. Kui kohalik omavalitsus on loa andmise vastu, kuid Siseministeerium soovib seda anda, peab Siseministeerium esitama taotluse otsustamiseks Vabariigi Valitsusele. Loa andmine või sellest keeldumine otsustatakse ühe kuu jooksul, arvates selle taotlemisest või taotluse edastamisest Vabariigi Valitsusele.
+(6) Erastamise korraldaja küsib käesoleva paragrahvi lõikes 5 nimetatud juhul maa asukohajärgse kohaliku omavalitsuse üksuse ja Siseministeeriumi seisukohta. Valdkonna eest vastutav minister võib volitada Siseministeeriumi seisukohta andma Siseministeeriumi valitsusasutuse. Kui maa erastamine on vastuolus kohaliku omavalitsuse üksuse avalike huvidega, otsustab erastamise lubatavuse Vabariigi Valitsus.
 
 (7) Maa enampakkumisega erastamisel ei või osaleda välismaalane, välisriik, välismaine juriidiline isik, kohalik omavalitsus, avalik-õiguslik juriidiline isik, samuti eraõiguslik juriidiline isik, mille aktsiatest või osadest vähemalt üks kolmandik kuulub riigile või kohalikule omavalitsusele.
 

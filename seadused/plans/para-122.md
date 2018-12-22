@@ -1,6 +1,6 @@
 # § 122. Kohaliku omavalitsuse eriplaneeringu kehtestamine
 
-(1) Valdkonna eest vastutava ministri poolt heakskiidetud kohaliku omavalitsuse eriplaneeringu kehtestab kohaliku omavalitsuse volikogu otsusega.
+(1) Valdkonna eest vastutava ministri või tema volitatud ametniku poolt heakskiidetud kohaliku omavalitsuse eriplaneeringu kehtestab kohaliku omavalitsuse volikogu otsusega.
 
 (2) Kohaliku omavalitsuse eriplaneeringu kehtestamisega peatub kohaliku omavalitsuse eriplaneeringuga hõlmatud planeeringualal varem kehtestatud kohaliku omavalitsuse eriplaneering ja detailplaneering või nende osa. Peatunud kehtivusega planeeringutega hõlmatud alal asendab kohaliku omavalitsuse eriplaneering peatunud kehtivusega planeeringuid.
 
@@ -18,4 +18,4 @@
 
 (9) Kohaliku omavalitsuse eriplaneeringu koostamise korraldaja teatab kohaliku omavalitsuse eriplaneeringu kehtestamisest 14 päeva jooksul käesoleva seaduse § 99 lõigetes 1 ja 2 ning § 112 lõigetes 1 ja 2 nimetatud isikutele ja asutustele. Samuti teavitatakse kinnisasja omanikku, kelle kinnisasi või selle osa on vaja kohaliku omavalitsuse eriplaneeringu elluviimiseks avalikes huvides omandada, sealhulgas sundvõõrandada, või selle suhtes sundvaldus seada.
 
-(10) Kui kohaliku omavalitsuse eriplaneering sisaldab ettepanekut maakonnaplaneeringu muutmiseks ja valdkonna eest vastutav minister on tehtud ettepanekuga nõustunud, kantakse muudatus maakonnaplaneeringusse 30 päeva jooksul kohaliku omavalitsuse eriplaneeringu kehtestamisest arvates. Muudatuste sissekandmisel tuleb maakonnaplaneeringu juures viidata, millises ulatuses on planeeringut muudetud, või tehnilise võimaluse korral kanda kavandatud muudatused maakonnaplaneeringu kaardile ja seletuskirja.
+(10) Kui kohaliku omavalitsuse eriplaneering sisaldab ettepanekut maakonnaplaneeringu muutmiseks ja valdkonna eest vastutav minister või tema volitatud ametnik on tehtud ettepanekuga nõustunud, kantakse muudatus maakonnaplaneeringusse 30 päeva jooksul kohaliku omavalitsuse eriplaneeringu kehtestamisest arvates. Muudatuste sissekandmisel tuleb maakonnaplaneeringu juures viidata, millises ulatuses on planeeringut muudetud, või tehnilise võimaluse korral kanda kavandatud muudatused maakonnaplaneeringu kaardile ja seletuskirja.

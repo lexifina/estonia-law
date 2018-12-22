@@ -8,6 +8,8 @@
 
 - 1¹) mittetulundusühingule, mille liikmeteks saavad vastavalt põhikirjale olla ainult kohaliku omavalitsuse üksused, riigi või kohaliku omavalitsuse haldusülesande täitmiseks volitamise haldusleping;
 
+- 1²) kohaliku omavalitsuse korralduse seaduse § 6¹ lõikes 3¹ nimetatud haldusleping;
+
 - 2) ülikooliseaduse § 50¹ lõikes 5 nimetatud haldusleping;
 
 - 2¹) ülikooliseaduse § 10 lõike 1 alusel sõlmitud haldusleping;
