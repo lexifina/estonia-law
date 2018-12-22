@@ -22,7 +22,9 @@
 
 - 2) seaduses ettenähtud juhtudel täidesaatva riigivõimu asutuse ja ametiisiku akti või toimingu peale esitatud kaebuse või protesti kohtueelsele lahendamisele;
 
-- 3) aktide ja toimingute seaduslikkuse kontrollimisele, kui nende aktide ja toimingute seaduslikkust kinnitab jõustunud kohtuotsus.
+- 3) aktide ja toimingute seaduslikkuse kontrollimisele, kui nende aktide ja toimingute seaduslikkust kinnitab jõustunud kohtuotsus;
+
+- 4) Konkurentsiametile elektrituruseadusest ja maagaasiseadusest tulenevate ülesannete täitmisel.
 
 (6¹) Teenistusliku järelevalve teostaja võib põhjendatult jätta akti kehtetuks tunnistamata, kui:
 
