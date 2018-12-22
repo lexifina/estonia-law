@@ -4,6 +4,6 @@
 
 (2) Ida-Petserimaal ja Narva jõe tagusel Virumaal õigusvastaselt võõrandatud vara tagastamisnõude õiguse püsimise seaduses nimetatud vara eest määrab kompensatsiooni õigusvastaselt võõrandatud vara tagastamise ja kompenseerimise keskkomisjon.
 
-(3) Järelevalvet vara maksumuse ja kompensatsiooni määramise üle teostab Vabariigi Valitsuse kehtestatud korras valdkonna eest vastutav minister, kellel on õigus rakendada Vabariigi Valitsuse seaduses sätestatud abinõusid. Järelevalvemenetluses on valdkonna eest vastutaval ministril õigus otsustada ekspertiisi määramine ja nimetada ekspertkomisjon vara võõrandamisaegse maksumuse kindlakstegemiseks. Sellisel juhul tehakse ekspertiis riigi kulul.
+(3) Järelevalvet vara maksumuse ja kompensatsiooni määramise üle teostab Vabariigi Valitsuse kehtestatud korras Rahandusministeerium, kellel on õigus rakendada Vabariigi Valitsuse seaduses sätestatud abinõusid. Järelevalvemenetluses on Rahandusministeeriumil õigus otsustada ekspertiisi määramine ja nimetada ekspertkomisjon vara võõrandamisaegse maksumuse kindlakstegemiseks. Sellisel juhul tehakse ekspertiis riigi kulul.
 
 (4) Vara kompenseerimisega seotud kulud kaetakse analoogselt §-s 9 sätestatuga.
