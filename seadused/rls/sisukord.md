@@ -180,6 +180,8 @@
 
     - 9. jaotis Kemikaaliseaduse alusel tehtavad toimingud
 
+    - 10. jaotis Atmosfääriõhu kaitse seaduse alusel tehtavad toimingud
+
   - 7. jagu Maanteeameti toimingud
 
   - 8. jagu Nimemärgiste riikliku registri toimingud
