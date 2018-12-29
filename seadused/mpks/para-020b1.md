@@ -4,8 +4,8 @@
 
 (2) Muud toetust annab riik PRIA kaudu, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(3) Arvestades riigieelarvest eraldatud rahalisi vahendeid, kehtestab valdkonna eest vastutav minister määrusega eelarveaastal antava muu toetuse liigid.
+(3) [Kehtetu]
 
-(4) Muu toetuse andmiseks ettenähtud eelarvevahendite jaotuse toetuse liikide kaupa otsustab valdkonna eest vastutav minister käskkirjaga.
+(4) [Kehtetu]
 
-(5) Toetuse saamise õigust ei teki, kui selle andmist ei ole käesoleva paragrahvi lõike 3 alusel eelarveaastal ette nähtud.
+(5) [Kehtetu]
