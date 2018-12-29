@@ -36,8 +36,8 @@
 
 (4) Regionaalprogramm avaldatakse Maaeluministeeriumi ja regionaalse abi andja veebilehel.
 
-(5) Arvestades riigieelarvest eraldatud rahalisi vahendeid, kehtestab valdkonna eest vastutav minister määrusega eelarveaastal regionaalprogrammi rakendamiseks toetuse andmise.
+(5) [Kehtetu]
 
-(6) Regionaalprogrammide rakendamiseks ettenähtud eelarvevahendite jaotuse regionaalprogrammide kaupa otsustab valdkonna eest vastutav minister käskkirjaga.
+(6) [Kehtetu]
 
-(7) Regionaalprogrammi alusel toetuse saamise õigust ei teki, kui selle andmist ei ole käesoleva paragrahvi lõike 5 alusel eelarveaastal ette nähtud.
+(7) [Kehtetu]
