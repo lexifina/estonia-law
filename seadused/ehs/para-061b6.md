@@ -24,8 +24,8 @@
 
 (5) Võrguvaldaja võib taotluse rahuldamata jätta, kui ta on teinud taotletud teabe avalikkusele elektrooniliselt kättesaadavaks.
 
-(6) Kui käesolevas paragrahvis sätestatud õiguste ja kohustustega seoses tekib vaidlus, on mõlemal poolel õigus pöörduda vaidluse lahendamiseks Tehnilise Järelevalve Ameti poole, esitades selleks kirjaliku avalduse ja tasudes riigilõivu riigilõivuseaduses sätestatud korras.
+(6) Kui käesolevas paragrahvis sätestatud õiguste ja kohustustega seoses tekib vaidlus, on mõlemal poolel õigus pöörduda vaidluse lahendamiseks Tarbijakaitse ja Tehnilise Järelevalve Ameti poole, esitades selleks kirjaliku avalduse ja tasudes riigilõivu riigilõivuseaduses sätestatud korras.
 
-(7) Tehnilise Järelevalve Amet teeb vaidluse lahendamiseks otsuse kahe kuu jooksul kirjaliku avalduse saamisest arvates. Põhjendatud juhul võib Tehnilise Järelevalve Amet pikendada vaidluse lahendamise aega mõistliku aja võrra.
+(7) Tarbijakaitse ja Tehnilise Järelevalve Amet teeb vaidluse lahendamiseks otsuse kahe kuu jooksul kirjaliku avalduse saamisest arvates. Põhjendatud juhul võib Tarbijakaitse ja Tehnilise Järelevalve Amet pikendada vaidluse lahendamise aega mõistliku aja võrra.
 
 (8) Käesolevas paragrahvis sätestatut ei kohaldata ehitamisele, mille teostamiseks ei ole vaja esitada ehitusteatist ega saada ehitusluba, ning riigikaitselise või julgeolekuasutuse ehitisega seotud füüsilisele taristule.

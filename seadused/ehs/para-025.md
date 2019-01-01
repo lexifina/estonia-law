@@ -22,8 +22,8 @@
 
 (3) Majandustegevusteade on esitatud, kui majandustegevuse registris on olemas pädeva isiku kinnitus oma õigussuhte kohta ettevõtjaga. Pädev isik ei või samal ajal tegutseda rohkem kui kolme ettevõtja pädeva isikuna.
 
-(4) Kui majandustegevuse seadustiku üldosa seaduse § 58 lõikes 1 nimetatud teadet ei esitata Eesti teabevärava kaudu, siis esitatakse see koos pädeva isiku kinnitusega Tehnilise Järelevalve Ametile, kes kannab teates ja pädeva isiku kinnituses sisalduvad andmed majandustegevuse registrisse.
+(4) Kui majandustegevuse seadustiku üldosa seaduse § 58 lõikes 1 nimetatud teadet ei esitata Eesti teabevärava kaudu, siis esitatakse see koos pädeva isiku kinnitusega Tarbijakaitse ja Tehnilise Järelevalve Ametile, kes kannab teates ja pädeva isiku kinnituses sisalduvad andmed majandustegevuse registrisse.
 
-(5) Kui pädev isik ei esita kinnitust või kinnitusest loobumist Eesti teabevärava kaudu, siis esitab ta selle Tehnilise Järelevalve Ametile, kes kannab kinnituse või sellest loobumise majandustegevuse registrisse.
+(5) Kui pädev isik ei esita kinnitust või kinnitusest loobumist Eesti teabevärava kaudu, siis esitab ta selle Tarbijakaitse ja Tehnilise Järelevalve Ametile, kes kannab kinnituse või sellest loobumise majandustegevuse registrisse.
 
 (6) Pädeva isiku ja ettevõtja vahelise õigussuhte katkemisel on pädeval isikul õigus kinnitusest loobuda. Kui pädev isik on kinnitusest loobunud, tuleb ettevõtjal esitada registripidajale majandustegevuse üldandmete muutumise teade majandustegevuse seadustiku üldosa seaduse § 30 lõike 5 kohaselt. Kui kinnitusest loobunud pädev isik on asjaomasel tegevusala alaliigil ettevõtja ainus pädev isik, loetakse, et ettevõtjal ei ole sellel tegevusala alaliigil teatamiskohustus täidetud.
