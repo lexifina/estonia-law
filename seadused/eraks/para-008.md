@@ -10,4 +10,6 @@
 
 (5) [Kehtetu]
 
-(6) Kutseõppe läbiviimise õiguse andmisel tehakse taotluse hindamiseks ekspertiis kutseõppeasutuse seaduse §-s 11 kehtestatud ulatuses, tingimustel ja korras.
+(6) Kutseõppe läbiviimise õiguse taotlemine ja andmine ning õppekavarühma ekspertiis toimuvad kutseõppeasutuse seaduse §-des 9–12 kehtestatud ulatuses, tingimustel ja korras.
+
+(7) Kutseõppe kvaliteeti hinnatakse vastavalt kutseõppeasutuse seaduse §-s 14¹ sätestatule.
