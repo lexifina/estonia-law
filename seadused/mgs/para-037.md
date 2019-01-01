@@ -46,7 +46,7 @@
 
 - 16) hindab gaasi ülekandevõrgu tegevusluba taotleva isiku vastavust käesoleva seaduse §-s 29¹ sätestatud nõuetele, järgides käesoleva seaduse §-des 29³ ja 29⁴ sätestatut;
 
-- 17) metoodikate väljatöötamisel konsulteerib gaasiettevõtjaid esindavate organisatsioonide ja Tarbijakaitseametiga;
+- 17) metoodikate väljatöötamisel konsulteerib gaasiettevõtjaid esindavate organisatsioonide ja Tarbijakaitse ja Tehnilise Järelevalve Ametiga;
 
 - 18) kontrollib, et ülekande-, jaotus- ja tarnetegevuste ning veeldatud maagaasi käitlemise puhul ei esine ristsubsideerimist;
 

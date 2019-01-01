@@ -4,7 +4,7 @@ Riiklikku järelevalvet biotsiididele ja biotsiidi sisaldavatele toodetele ning 
 
 - 1) Terviseamet – biotsiidi ja biotsiidiga töödeldud toote kättesaadavaks tegemisele kehtestatud nõuete täitmise üle biotsiidi tootja ja importija juures ning toodete hulgimüügil, biotsiidile kehtestatud nõuete ja selle kasutamise üle kutselise kahjuritõrjeteenuse osutaja juures ning rahvatervise seaduse ja tervishoiuteenuste korraldamise seadusega reguleeritud valdkondades;
 
-- 2) Tarbijakaitseamet – biotsiidi ja biotsiidiga töödeldud toote turul kättesaadavaks tegemisele kehtestatud nõuete täitmise üle jaemüügil;
+- 2) Tarbijakaitse ja Tehnilise Järelevalve Amet – biotsiidi ja biotsiidiga töödeldud toote turul kättesaadavaks tegemisele kehtestatud nõuete täitmise üle jaemüügil;
 
 - 3) Tööinspektsioon – biotsiidi kasutamisele kehtestatud nõuete täitmise üle töötervishoiu- ja tööohutuse seadusega reguleeritud valdkonnas;
 

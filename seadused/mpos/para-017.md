@@ -6,7 +6,7 @@
 
 - 2) Veterinaar- ja Toiduamet;
 
-- 3) Tarbijakaitseamet.
+- 3) Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (2) Põllumajandusamet teostab riiklikku järelevalvet (edaspidi järelevalve) isiku üle, kes tegeleb:
 
@@ -28,4 +28,4 @@
 
 (4) Nõukogu määruse (EÜ) nr 834/2007 artikli 27 lõikes 10 nimetatud koodnumbrid kehtestab valdkonna eest vastutav minister.
 
-(5) Tarbijakaitseamet teostab lisaks Veterinaar- ja Toiduametile järelevalvet põllumajandustootel mahepõllumajandusele viitava teabe esitamise kohta kehtestatud nõuete täitmise ning esitatud teabe õigsuse üle jaekaubandusettevõttes.
+(5) Tarbijakaitse ja Tehnilise Järelevalve Amet teostab lisaks Veterinaar- ja Toiduametile järelevalvet põllumajandustootel mahepõllumajandusele viitava teabe esitamise kohta kehtestatud nõuete täitmise ning esitatud teabe õigsuse üle jaekaubandusettevõttes.

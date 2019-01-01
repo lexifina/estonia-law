@@ -6,7 +6,7 @@
 
 (3) Karistusseadustiku § 218 lõigetes 1 ja 2, §-s 275 ning § 325 lõikes 1 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet, Justiitsministeerium ja vangla.
 
-(4) Karistusseadustiku §-s 225¹ ettenähtud väärtegude kohtuväline menetleja on Tehnilise Järelevalve Amet.
+(4) Karistusseadustiku §-s 225¹ ettenähtud väärtegude kohtuväline menetleja on Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (5) Karistusseadustiku § 261 lõigetes 1 ja 3 ning §-s 262 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet ning valla- või linnavalitsus.
 
@@ -22,7 +22,7 @@
 
 (11) Karistusseadustiku §-s 282 ettenähtud väärtegude kohtuväline menetleja on valla- või linnavalitsus.
 
-(12) Karistusseadustiku § 339 lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet ning Tarbijakaitseamet.
+(12) Karistusseadustiku § 339 lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet ning Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (13) Karistusseadustiku §-s 352 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet, Keskkonnainspektsioon ning Päästeamet.
 

@@ -6,7 +6,7 @@
 
 - 2) Maksu- ja Tolliamet;
 
-- 3) Tarbijakaitseamet;
+- 3) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
 - 4) Politsei- ja Piirivalveamet;
 

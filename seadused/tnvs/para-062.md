@@ -1,3 +1,3 @@
 # § 62. Menetlus
 
-Käesolevas peatükis sätestatud väärtegude kohtuvälised menetlejad on oma pädevuse piires Tarbijakaitseamet, Terviseamet, Veeteede Amet, Tehnilise Järelevalve Amet, Põllumajandusamet, Keskkonnainspektsioon ja Tööinspektsioon.
+Käesolevas peatükis sätestatud väärtegude kohtuvälised menetlejad on oma pädevuse piires Tarbijakaitse ja Tehnilise Järelevalve Amet, Terviseamet, Veeteede Amet, Põllumajandusamet ning Keskkonnainspektsioon.

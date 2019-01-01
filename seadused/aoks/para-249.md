@@ -6,7 +6,7 @@
 
 - 1) Keskkonnainspektsioon – lenduvaid orgaanilisi ühendeid sisaldavate värvide ja muude pinnakattevahendite ning sõidukite viimistlusmaterjalide kasutamise kohta esitatavate nõuete rikkumise korral;
 
-- 2) Tarbijakaitseamet – lenduvaid orgaanilisi ühendeid sisaldavate värvide ja muude pinnakattevahendite ning sõidukite viimistlusmaterjalide jaemüüginõuete rikkumise korral;
+- 2) Tarbijakaitse ja Tehnilise Järelevalve Amet – lenduvaid orgaanilisi ühendeid sisaldavate värvide ja muude pinnakattevahendite ning sõidukite viimistlusmaterjalide jaemüüginõuete rikkumise korral;
 
 - 3) Maksu- ja Tolliamet – lenduvaid orgaanilisi ühendeid sisaldavate värvide ja muude pinnakattevahendite ning sõidukite viimistlusmaterjalide sisseveo kohta esitatavate nõuete rikkumise korral;
 

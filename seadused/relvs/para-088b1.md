@@ -4,4 +4,4 @@
 
 (2) Politsei- ja Piirivalveamet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 37, 38, 39, 41, 45, 48, 49, 50, 51, 52 ja 53 sätestatud erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
-(3) Tehnilise Järelevalve Amet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30–32, 37, 38, 44, 47 ja 49–52 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alustel ja korras.
+(3) Tarbijakaitse ja Tehnilise Järelevalve Amet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30–32, 37, 38, 44, 47 ja 49–52 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alustel ja korras.

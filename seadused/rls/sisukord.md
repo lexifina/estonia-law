@@ -156,7 +156,7 @@
 
     - 4. jaotis Kaubandusliku meresõidu seaduse alusel tehtavad toimingud
 
-  - 6. jagu Tehnilise Järelevalve Ameti toimingud
+  - 6. jagu Tarbijakaitse ja Tehnilise Järelevalve Ameti toimingud
 
     - 1. jaotis Lõhkematerjaliseaduse alusel tehtavad toimingud
 

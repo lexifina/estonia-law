@@ -2,7 +2,7 @@
 
 (1) [Kehtetu]
 
-(2) Käesoleva seaduse §-des 33–35 sätestatud väärteo kohtuvälised menetlejad on Tarbijakaitseamet ja vastavalt oma pädevusele järgmised haldusorganid:
+(2) Käesoleva seaduse §-des 33–35 sätestatud väärteo kohtuvälised menetlejad on Tarbijakaitse ja Tehnilise Järelevalve Amet ja vastavalt oma pädevusele järgmised haldusorganid:
 
 - 1) Ravimiamet käesoleva seaduse 2. peatükis ning §-s 18 sätestatud nõuete rikkumise korral ravimi reklaami osas;
 

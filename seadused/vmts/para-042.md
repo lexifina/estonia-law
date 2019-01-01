@@ -1,6 +1,6 @@
 # § 42. Riiklik järelevalve
 
-(1) Käesolevas seaduses sätestatud nõuete, välja arvatud väärismetalltoodete sisseveoga seonduvad nõuded, järgimise üle teostab järelevalvet Tarbijakaitseamet.
+(1) Käesolevas seaduses sätestatud nõuete, välja arvatud väärismetalltoodete sisseveoga seonduvad nõuded, järgimise üle teostab järelevalvet Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule teostavad järelevalvet järgmised korrakaitseorganid vastavalt oma pädevusele:
 

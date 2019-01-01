@@ -16,7 +16,7 @@
 
 - 6) kohaliku tee kasutamise ja kaitsmise nõuete järgimise kontrollimine.
 
-(3) Tehnilise Järelevalve Amet teostab riiklikku järelevalvet, täites selleks järgmisi ülesandeid:
+(3) Tarbijakaitse ja Tehnilise Järelevalve Amet teostab riiklikku järelevalvet, täites selleks järgmisi ülesandeid:
 
 - 1) käesoleva paragrahvi lõike 2 punktides 1–5 sätestatud ülesanded raudteerajatise, survetorustiku ja -anuma, elektripaigaldise, sideehitise, lifti, köistee või muu tõsteseadme, avalikus veekogus kaldaga püsivalt ühendamata ehitise, riigikaitselise või julgeolekuasutuse ehitise nõuetele vastavuse kontrollimiseks;
 
@@ -30,9 +30,11 @@
 
 - 5¹) huvipiirkonna määramise nõude täitmise kontrollimine;
 
-- 6) ettevõtjale ja pädevale isikule esitatud nõuete täitmise kontrollimine.
+- 6) ettevõtjale ja pädevale isikule esitatud nõuete täitmise kontrollimine;
 
-(4) Tehnilise Järelevalve Amet kontrollib juhuvalikut kasutades statistiliselt olulise protsendi ulatuses aasta jooksul antud energiamärgiste nõuetele vastavust. Kontrollimine hõlmab:
+- 7) kasutuses oleva ehitise või selle osa, kus osutatakse avalikkusele suunatud teenust, puudega inimeste erivajadustest tulenevatele nõuetele vastavuse kontrollimine.
+
+(4) Tarbijakaitse ja Tehnilise Järelevalve Amet kontrollib juhuvalikut kasutades statistiliselt olulise protsendi ulatuses aasta jooksul antud energiamärgiste nõuetele vastavust. Kontrollimine hõlmab:
 
 - 1) hoone energiamärgise andmise aluseks olnud sisendandmete ja märgisele kantud tulemuste kehtivuse kontrolli;
 

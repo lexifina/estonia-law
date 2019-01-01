@@ -6,7 +6,7 @@
 
 (3) Konkurentsiamet on käesolevast seadusest tulenevate ülesannete täitmisel sõltumatu.
 
-(4) Võrguteenuse osutamise, elektrienergia pakkumise või müümise või muul viisil turul kättesaadavaks tegemise üle teostab järelevalvet Tarbijakaitseamet tarbijakaitseseadusega sätestatud pädevuse piires.
+(4) Võrguteenuse osutamise, elektrienergia pakkumise või müümise või muul viisil turul kättesaadavaks tegemise üle teostab järelevalvet Tarbijakaitse ja Tehnilise Järelevalve Amet tarbijakaitseseadusega sätestatud pädevuse piires.
 
 (4¹) Käesoleva seaduse §-s 21² sätestatud nõuete üle teeb järelevalvet Päästeamet.
 

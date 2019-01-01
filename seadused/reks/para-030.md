@@ -1,6 +1,6 @@
 # § 30. Riiklik järelevalve
 
-(1) Käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete, välja arvatud käesoleva seaduse §-des 14, 15 ja 29¹ sätestatud nõuete järgimise üle teostab riiklikku järelevalvet Tarbijakaitseamet.
+(1) Käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete, välja arvatud käesoleva seaduse §-des 14, 15 ja 29¹ sätestatud nõuete järgimise üle teostab riiklikku järelevalvet Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule teostavad riiklikku järelevalvet ka järgmised korrakaitseorganid:
 

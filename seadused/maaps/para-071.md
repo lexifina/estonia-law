@@ -18,4 +18,4 @@
 
 (3) Käesoleva paragrahvi lõike 2 punkti 3 rakendamisel arvestatakse iga loaga seotud rikkumisi eraldi.
 
-(4) Kaevandamisloa andja teavitab loa kehtetuks tunnistamisest mäeeraldise asukoha kohaliku omavalitsuse üksust, Maa-ametit, Keskkonnaministeeriumi, Keskkonnainspektsiooni ja Tehnilise Järelevalve Ametit.
+(4) Kaevandamisloa andja teavitab loa kehtetuks tunnistamisest mäeeraldise asukoha kohaliku omavalitsuse üksust, Maa-ametit, Keskkonnaministeeriumi, Keskkonnainspektsiooni ja Tarbijakaitse ja Tehnilise Järelevalve Ametit.

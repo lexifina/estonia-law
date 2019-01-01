@@ -1,6 +1,6 @@
 # § 50. Riikliku järelevalve erisused
 
-(1) Korrakaitseseaduse §-des 49 ja 50 sätestatud meetmeid võib Tarbijakaitseamet, Maksu- ja Tolliamet, Veterinaar- ja Toiduamet ning valla- või linnavalitsus kohaldada üksnes sisenemisel alkoholi käitleja territooriumile, hoonesse, rajatisse ja ruumi või avades tema veovahendeid käitleja või tema esindaja juuresolekul.
+(1) Korrakaitseseaduse §-des 49 ja 50 sätestatud meetmeid võib Tarbijakaitse ja Tehnilise Järelevalve Amet, Maksu- ja Tolliamet, Veterinaar- ja Toiduamet ning valla- või linnavalitsus kohaldada üksnes sisenemisel alkoholi käitleja territooriumile, hoonesse, rajatisse ja ruumi või avades tema veovahendeid käitleja või tema esindaja juuresolekul.
 
 (2) Korrakaitseorganil on täiendavalt õigus:
 

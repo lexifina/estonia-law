@@ -1,12 +1,16 @@
 # § 42. Riiklik järelevalve
 
-(1) Tehnilise Järelevalve Ameti pädevuses on riikliku järelevalve tegemine:
+(1) Tarbijakaitse ja Tehnilise Järelevalve Ameti pädevuses on riikliku järelevalve tegemine:
 
 - 1) lõhkematerjali ja pürotehnilise toote käitlejale esitatud nõuete täitmise üle;
 
 - 2) lõhkematerjali ja pürotehnilise toote käitlemise nõuete täitmise üle;
 
-- 3) lõhkematerjali ja pürotehnilise toote käitlemisega seotud objektide üle.
+- 3) lõhkematerjali ja pürotehnilise toote käitlemisega seotud objektide üle;
+
+- 4) pürotehnilise toote jaekaubanduses võõrandamise nõuete üle;
+
+- 5) pürotehnilisele tootele kehtestatud nõuete järgimise üle.
 
 (2) Politseiametniku pädevuses on riikliku järelevalve tegemine:
 
@@ -20,6 +24,6 @@
 
 (3) Päästeameti pädevuses on riikliku järelevalve tegemine lõhkematerjali ja pürotehnilise toote käitlemise koha tuleohutusele kehtestatud nõuete täitmise üle.
 
-(4) Tarbijakaitseameti pädevuses on riikliku järelevalve tegemine pürotehnilise toote jaekaubanduses võõrandamise nõuete ja pürotehnilisele tootele kehtestatud nõuete järgimise üle.
+(4) [Kehtetu]
 
 (5) Maksu- ja Tolliameti pädevuses on riikliku järelevalve tegemine lõhkematerjali ja pürotehnilise toote kolmandast riigist sisseveole ja kolmandasse riiki väljaveole ning teisest Euroopa Majanduspiirkonna lepinguriigist toomisele kehtestatud nõuete täitmise üle.

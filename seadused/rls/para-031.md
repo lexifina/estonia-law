@@ -1,4 +1,4 @@
-# § 31. Tehnilise Järelevalve Ameti toimingu eest riigilõivu tasumisest vabastamine
+# § 31. Tarbijakaitse ja Tehnilise Järelevalve Ameti toimingu eest riigilõivu tasumisest vabastamine
 
 (1) Riigilõivu ei võeta toimingute eest, mis on seotud:
 
@@ -24,4 +24,4 @@
 
 - 7) raadioside piiramise õigust omav isik raadioside piiramisel avaliku korra ja riigi julgeoleku tagamiseks;
 
-- 8) Tehnilise Järelevalve Amet tema pädevuses oleva ülesande täitmiseks vajalike sageduslubadega seotud toimingute tegemisel.
+- 8) Tarbijakaitse ja Tehnilise Järelevalve Amet tema pädevuses oleva ülesande täitmiseks vajalike sageduslubadega seotud toimingute tegemisel.

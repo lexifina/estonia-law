@@ -6,6 +6,6 @@
 
 (3) Riiklikku järelevalvet teiste käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Veeteede Amet.
 
-(4) Riiklikku järelevalvet §-s 12¹ sätestatud nõuete täitmise üle teostab Tarbijakaitseamet.
+(4) Riiklikku järelevalvet §-s 12¹ sätestatud nõuete täitmise üle teostab Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (5) Riiklikku järelevalvet käesoleva seaduse § 13 lõike 4 nõuete täitmise üle teostab Riigi Infosüsteemi Amet küberturvalisuse seaduses sätestatud pädevuse piires.
