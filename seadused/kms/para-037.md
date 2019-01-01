@@ -4,6 +4,8 @@
 
 (1¹) Kui käibe tekkimise koht on Eesti, on maksukohustuslane kauba võõrandamise ja teenuse osutamise korral kohustatud väljastama käesoleva paragrahvi nõuetele vastava arve. Maksukohustuslane väljastab käesoleva paragrahvi nõuetele vastava arve ka juhul, kui käibe tekkimise koht on ühendusevälises riigis, ning juhul, kui teise liikmesriigi maksukohustuslasena või piiratud maksukohustuslasena registreeritud isikule võõrandatakse kaupa või osutatakse teenust, mis kuulub maksustamisele kauba soetaja või teenuse saaja liikmesriigis, välja arvatud juhul, kui kauba soetaja või teenuse saaja teises liikmesriigis väljastab arve talle võõrandatud kauba või osutatud teenuse kohta maksukohustuslase eest.
 
+(1²) Maksukohustuslane ja ettevõtlusega tegelev ühendusevälise riigi isik väljastab käesoleva paragrahvi nõuetele vastava arve juhul, kui ta rakendab käesoleva seaduse §-s 43 sätestatud elektroonilise side teenuse ja elektrooniliselt osutava teenuse käibemaksuga maksustamise erikorda.
+
 (2) Kui käive tekib kauba või teenuse eest osalisel või täielikul makse laekumisel, tuleb arve väljastada seitsme kalendripäeva jooksul, arvates kauba või teenuse eest osalise või täieliku makse laekumise päevast.
 
 (2¹) Kauba ühendusesisese käibe korral või teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele käesoleva seaduse § 10 lõike 4 punktis 9 nimetatud teenuse osutamisel on maksukohustuslane kohustatud väljastama arve kauba lähetamisele või kättesaadavaks tegemisele või teenuse osutamisele järgneva kalendrikuu 15. kuupäevaks.

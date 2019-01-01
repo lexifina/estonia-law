@@ -10,6 +10,8 @@
 
 - 4) kauba sundvõõrandamine tasu eest.
 
+(1¹) Üheotstarbelise vautšeri üleandmist enda nimel tegutseva isiku poolt käsitatakse vautšeriga seotud kauba võõrandamise või teenuse osutamisena. Kui üheotstarbelise vautšeri annab üle teise isiku nimel tegutsev isik, käsitatakse sellise vautšeri üleandmist vautšeriga seotud kauba võõrandamisena või teenuse osutamisena teise isiku poolt, kelle nimel vautšeri üle andnud isik tegutseb.
+
 (2) Käivet ei teki:
 
 - 1) ettevõtte või selle osa üleandmisest võlaõigusseaduse tähenduses;

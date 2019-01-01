@@ -2,6 +2,8 @@
 
 (1) Käibe maksustatava väärtuse ning kauba ühendusesisese soetamise ja saadava teenuse maksustatava väärtuse moodustavad kauba või teenuse müügihind ning kõik muu tasuna käsitatav, mille kauba võõrandaja või teenuse osutaja kauba ostjalt, teenuse saajalt või kolmandalt isikult kauba või teenuse eest on saanud või saab. Sätet ei kohaldata käesoleva paragrahvi lõigetes 3, 6, 7¹, 10, 13 ja 14 nimetatud juhtudel.
 
+(1¹) Sellise kauba või teenuse maksustatav väärtus, mille eest tasutakse mitmeotstarbelise vautšeriga, on vautšeri eest makstud tasu või selle kohta teabe puudumise korral vautšeril või sellega seotud dokumentides märgitud rahaline väärtus ja kõik muu tasuna käsitatav, mille kauba võõrandaja või teenuse osutaja kauba ostjalt või teenuse saajalt või kolmandalt isikult kauba või teenuse eest on saanud või saab.
+
 (2) Maksustatava väärtuse hulka arvatakse ka maksukohustuslasele kauba või teenuse harilikust väärtusest madalama hinnaga võõrandamiseks antav sihtotstarbeline toetus. Toetuse maksustatava väärtuse hulka arvamise ja maksustamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (3) Kauba tasuta võõrandamise ja kauba tasuta ühendusesisese soetamise puhul, samuti kauba ühendusesisese käibena käsitatava kauba teise liikmesriiki toimetamise korral (§ 7 lõike 1 punkt 3) on maksustatav väärtus kauba või muu sarnase kauba soetusmaksumuse või selle puudumisel omahinna alusel eelnimetatud toimingute tegemise ajal määratud väärtus.

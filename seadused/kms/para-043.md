@@ -2,7 +2,7 @@
 
 (1) Elektroonilise side teenuse ja elektrooniliselt osutatava teenuse (edaspidi käesolevas paragrahvis erikorraga hõlmatud teenus) puhul võivad maksukohustuslane ja ettevõtlusega tegelev ühendusevälise riigi isik (edaspidi käesolevas paragrahvis erikorda rakendav isik) rakendada erikorraga hõlmatud teenuse käibemaksuga maksustamise erikorda (edaspidi käesolevas paragrahvis erikord) tingimusel, et:
 
-- 1) ettevõtlusega tegelev ühendusevälise riigi isik, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena, osutab erikorraga hõlmatud teenust liikmesriigi isikule, kes ei ole registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
+- 1) ettevõtlusega tegelev ühendusevälise riigi isik, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, osutab erikorraga hõlmatud teenust liikmesriigi isikule, kes ei ole registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
 
 - 2) maksukohustuslane, kelle ettevõtte asukoht on Eestis, osutab erikorraga hõlmatud teenust teises liikmesriigis asu- või elukohta omavale isikule, kes ei ole registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
 
@@ -10,7 +10,7 @@
 
 (2) Erikorda rakendav isik on kohustatud erikorda kohaldama kõigile erikorraga hõlmatud teenustele, mida maksustatakse käesolevas paragrahvis sätestatud tingimustel.
 
-(3) Erikorda ei rakendata liikmesriigis, kus erikorda rakendav isik on registreeritud maksukohustuslasena.
+(3) Maksukohustuslane, kelle ettevõtte asukoht või püsiv tegevuskoht on Eestis, ei rakenda erikorda Eestis ega teises liikmesriigis, kus asub tema püsiv tegevuskoht.
 
 (4) Maksukohustuslane, kes soovib erikorda rakendada, või ettevõtlusega tegelev ühendusevälise riigi isik, kes soovib end erikorra alusel Eestis registreerida, esitab maksuhalduri veebilehel elektroonilise portaali kaudu selleks avalduse.
 
