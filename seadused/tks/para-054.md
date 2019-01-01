@@ -20,4 +20,4 @@
 
 (2) Protokollile kirjutavad alla komisjoni esimees ja protokollija.
 
-(3) Istungite protokolle säilitatakse Tarbijakaitseametis.
+(3) Istungite protokolle säilitatakse Tarbijakaitse ja Tehnilise Järelevalve Ametis.

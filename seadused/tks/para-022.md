@@ -1,8 +1,8 @@
-# § 22. Tarbijakaitseameti järelevalve infosüsteem
+# § 22. Tarbijakaitse ja Tehnilise Järelevalve Ameti järelevalve infosüsteem
 
-(1) Tarbijakaitseameti järelevalve infosüsteem on andmekogu, mille pidamise eesmärk on ameti õigusaktidest tulenevate ülesannete täitmisega seonduvate toimingute ja menetlustega seotud andmete elektrooniline talletamine, süstematiseerimine, asjaomaste asutuste vahel vahetamine ning nende andmete alusel järelevalve teostamine ja ülevaadete koostamine.
+(1) Tarbijakaitse ja Tehnilise Järelevalve Ameti järelevalve infosüsteem on andmekogu, mille pidamise eesmärk on ameti õigusaktidest tulenevate ülesannete täitmisega seonduvate toimingute ja menetlustega seotud andmete elektrooniline talletamine, süstematiseerimine, asjaomaste asutuste vahel vahetamine ning nende andmete alusel järelevalve teostamine ja ülevaadete koostamine.
 
-(2) Andmekogu vastutav töötleja on Tarbijakaitseamet.
+(2) Andmekogu vastutav töötleja on Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (3) Andmekogusse kantakse:
 
