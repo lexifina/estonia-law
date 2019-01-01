@@ -1,0 +1,9 @@
+# § 47. Juurdepääs andmetele, mis ei võimalda isikut otseselt või kaudselt tuvastada
+
+(1) Rahvastikuregistrist on lubatud väljastada andmeid, mis ei võimalda isikut otseselt või kaudselt tuvastada:
+
+- 1) etteantud tunnuste alusel koostatud valimisse kantud isikute elukoha aadresside nimekirjana muid rahvastikuregistrisse kantud andmeid väljastamata;
+
+- 2) statistiliste koonditena.
+
+(2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud tunnustena võib aluseks võtta isiku soo, vanuse, elukoha andmed, emakeele, haridustaseme, perekonnaseisu. Käesolevas lõikes nimetamata tunnuste alusel elukoha andmetele juurdepääsu võimaldamise otsustab vastutav töötleja igal üksikjuhul eraldi, lähtudes isikuandmete töötlemise üldistest põhimõtetest ja eesmärkidest.
