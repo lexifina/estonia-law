@@ -10,6 +10,8 @@
 
 - 4) kutsealal tegutsemiseks;
 
-- 5) kollektsioneerimiseks.
+- 5) kollektsioneerimiseks;
+
+- 6) ajaloolise või kultuurilise sündmuse etendamiseks.
 
 (2) Relva kasutamisel ei tohi rikkuda teiste isikute õigusi ega avalikku korda.

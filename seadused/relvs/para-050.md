@@ -15,3 +15,5 @@
 (5) [Kehtetu]
 
 (6) Jahitulirelva ja jahiseaduse § 27 lõike 1 mõistes jahivibuna kasutatava sportvibu kandmist jahil reguleerib jahiseadus ja selle alusel väljaantud õigusaktid.
+
+(7) Akustilist relva võib kanda vaid ajalooliste sündmuste taasetendamisel või muul avalikul kultuuriüritusel. Nii üritusele minnes kui ka sealt tulles tuleb akustilist relva edasi toimetada käesoleva seaduse § 55 kohaselt.

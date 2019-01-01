@@ -22,13 +22,13 @@
 
 (4) Paralleelrelvaloa taotleja peab esitama ka relvaomaniku kirjaliku nõusoleku tema relva kasutamiseks paralleelrelvaloa alusel.
 
-(5) Soetamisloa või relvaloa võib väljastada isikule, kes on sooritanud relva käitlemist reguleerivate õigusaktide nõuete tundmise eksami. Eksami käigus sooritatakse teooriaeksam ning tulirelva käsitsemise ja laskeoskuse katse vastavalt taotletava tulirelva liigile käesoleva seaduse § 12 lõike 1 punktide 1–3 kohaselt. Eksamitulemus kehtib üks aasta eksami sooritamise päevast arvatest.
+(5) Soetamisloa või relvaloa võib väljastada isikule, kes on sooritanud eksami, mis koosneb teooriaeksamist ja relva käsitsemise katsest (edaspidi relvaeksam). Kui taotletakse gaasi- või akustilise relva soetamisluba või relvaluba, ei pea relvaeksami käigus sooritama relva käsitsemise katset. Relvaeksami tulemus kehtib üks aasta eksami sooritamise päevast arvates.
 
-(5¹) Käesoleva paragrahvi lõikes 5 nimetatud eksam sooritatakse eesti keeles. Kui isik ei valda eesti keelt, võib ta sooritada teooriaeksami tõlgi abil muus keeles, kusjuures tõlkimise kulud kannab eksamit sooritada soovinud isik.
+(5¹) Relvaeksam sooritatakse eesti keeles. Kui isik ei valda eesti keelt, võib ta sooritada teooriaeksami tõlgi abil muus keeles, kusjuures tõlkimise kulud kannab eksamit sooritada soovinud isik.
 
-(5²) Enne käesoleva paragrahvi lõikes 5 nimetatud eksami sooritamist peab isik tasuma riigilõivu.
+(5²) Enne relvaeksami sooritamist peab isik tasuma riigilõivu. Kui relvaeksami käigus sooritatakse üksnes teooriaeksam või relva käsitsemise katse, tasutakse riigilõiv selle relvaeksami osa eest.
 
-(6) Käesoleva paragrahvi lõikes 5 nimetatud eksami läbiviimise korra, relva käsitsemise ning laskeoskuse eksami ning soetamisloa ja relvaloa andmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(6) Relvaeksami nõuded ja läbiviimise korra ning soetamisloa ja relvaloa andmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Käesoleva paragrahvi lõike 2 punktis 3 ja lõikes 5 sätestatud nõuded ei laiene:
 
@@ -42,6 +42,10 @@
 
 (7¹) Käesoleva paragrahvi lõike 7 punktides 1–3 nimetatud isikutele väljastatakse käesoleva paragrahvi lõike 2 punktides 1, 2 ja 4 sätestatud dokumentide, relva kandmise õiguse olemasolu tõendava dokumendi ja tervisetõendi või tervisenõuetele vastavuse kohta ametiasutuse kinnituse esitamisel otsus soetamisloa või relvaloa andmise kohta ametniku suulise otsuse alusel. Tervisenõuetele vastavust kinnitavas dokumendis peab olema märgitud selle kehtivusaeg.
 
-(8) Relvaloa omaja ei pea relvaloa kehtivuse ajal järgmise sama liiki relva soetamisel läbima tervisekontrolli ega sooritama uut eksamit. Lähtuvalt relva pikkusest ja relvaraua pikkusest peab relvaloa omaja teist liiki tulirelva soetamisel sooritama relva käsitsemise ning laskeoskuse eksami.
+(8) Relvaloa omaja ei pea relvaloa kehtivuse ajal järgmise sama liiki relva soetamisel läbima tervisekontrolli ega sooritama uut eksamit. Arvestades nii tulirelva kui ka relvaraua pikkust peab relvaloa omaja teist liiki tulirelva soetamisel sooritama tulirelva käsitsemise katse.
 
-(9) Enne käesoleva paragrahvi lõikes 8 nimetatud relva käsitsemise ning laskeoskuse eksami sooritamist peab isik tasuma riigilõivu.
+(9) Enne käesoleva paragrahvi lõikes 8 nimetatud tulirelva käsitsemise katse sooritamist peab isik tasuma riigilõivu.
+
+(10) Kui käesoleva seaduse § 19 lõike 1 punktis 1, 2, 3 või 6 nimetatud relva soetamisluba või relvaluba taotleb isik, kellel on sama lõike punktis 5 nimetatud relva käitlemiseks relvaluba, ei pea selle relvaloa kehtivuse ajal sooritama käesoleva paragrahvi lõikes 5 sätestatud relvaeksamit.
+
+(11) Kui käesoleva seaduse § 19 lõike 1 punktis 5 nimetatud relva soetamisluba või relvaluba taotleb isik, kellel on sama lõike punktis 1, 2, 3 või 6 nimetatud relva käitlemiseks relvaluba, ei pea selle relvaloa kehtivuse ajal sooritama käesoleva paragrahvi lõikes 5 sätestatud teooriaeksamit.

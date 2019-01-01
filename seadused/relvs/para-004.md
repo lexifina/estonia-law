@@ -1,5 +1,3 @@
-# § 4. Relva kasutamine filmivõtetel ja etendustel
+# § 4. Tulirelva kasutamine ajalooliste sündmuste taasetendamisel või muul avalikul kultuuriüritusel
 
-(1) Laskekõlblikku tulirelva võib filmivõtetel ja etendustel kasutada üksnes Politsei- ja Piirivalveameti ühekordse loa alusel. Tulistada on lubatud ainult paukpadrunitega.
-
-(2) Külmrelva võib ohutust tagades kasutada filmivõtetel, etendustel ja etenduste ettevalmistamisel.
+Ajalooliste sündmuste taasetendamisel või muul avalikul kultuuriüritusel, sealhulgas filmivõtetel ja etendustel, võib tulirelva kasutada üksnes Politsei- ja Piirivalveameti ühekordse loa alusel isik, kellel on relvaluba. Kasutada on lubatud üksnes paukpadruneid.

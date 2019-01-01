@@ -4,6 +4,8 @@
 
 - 1) asjale, mis ei ole relvaks konstrueeritud või kohandatud, kuid mida on võimalik sellena kasutada;
 
+- 1¹) esemetele, mis on ette nähtud häire või märguandmiseks, elupäästmiseks, loomatapuks või -uinutamiseks või tööstuslikuks või tehniliseks kasutamiseks, tingimusel et neid saab kasutada üksnes sel otstarbel;
+
 - 2) enne 1870. aastat valmistatud tulirelvale ja selle koopiale tingimusel, et nendest ei saa tulistada käesoleva seaduse §-des 19 ja 20 nimetatud laskemoona;
 
 - 3) laskekõlbmatuks muudetud relvale, mille kohta on väljastatud komisjoni rakendusmääruse (EL) 2015/2403, millega kehtestatakse tulirelvade laskekõlbmatuks muutmise norme ja meetodeid käsitlevad ühised suunised, et tagada laskekõlbmatuks muudetud tulirelvade jäädav kasutuskõlbmatus (edaspidi Euroopa Komisjoni rakendusmäärus), III lisas sätestatud laskekõlbmatust tõendav dokument, kui käesolev seadus ei sätesta teisiti;

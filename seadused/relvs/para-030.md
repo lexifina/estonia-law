@@ -12,4 +12,4 @@
 
 (5) Välisriigi diplomaatilise või konsulaaresinduse töötaja, kes on välisriigi kodanik, võib soetada, omada ja vallata relva, välja arvatud kumminui, käesoleva seadusega kehtestatud korras Välisministeeriumi taotlusel Politsei- ja Piirivalveameti antud loa alusel tingimusel, et tal on kodakondsusjärgse riigi relvaluba.
 
-(6) Välismaalane võib Eestis spordivõistlusel, õppusel või jahil kasutada teise isiku nimele käesoleva seadusega kehtestatud korras registreeritud relva ning laskemoona tingimusel, et tal on seda liiki jahitulirelva või sporditulirelva kohta antud relvaluba.
+(6) Välismaalane võib Eestis spordivõistlusel, jahil või ajalooliste sündmuste taasetendamisel kasutada teise isiku nimele käesoleva seadusega kehtestatud korras registreeritud tulirelva ja laskemoona, kui tal on seda liiki tulirelva relvaluba.
