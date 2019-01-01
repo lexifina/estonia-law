@@ -1,3 +1,3 @@
-# § 20. Elektrituruseaduse muutmine
+# § 20.
 
-Elektrituruseaduses tehakse järgmised muudatused:
+–
