@@ -6,7 +6,7 @@
 
 - 2) riigi- ja kohaliku omavalitsuse asutusele ning juriidilisele ja füüsilisele isikule neile seadusega või seaduse alusel antud avaliku ülesande täitmiseks;
 
-- 3) juriidilisele ja füüsilisele isikule õigustatud huvi korral, arvestades rahvastikuregistri seaduse § 72 lõikes 3 sätestatut.
+- 3) juriidilisele ja füüsilisele isikule õigustatud huvi korral, arvestades rahvastikuregistri seaduse § 51 lõikes 5 sätestatut.
 
 (1¹) Käesoleva paragrahvi lõikes 1 nimetatud dokumendilt andmete väljastamiseks võib isik edastada avalduse lisaks käesoleva seaduse § 9 lõikes 2 sätestatule ka posti teel või esindaja kaudu.
 

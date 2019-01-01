@@ -44,7 +44,7 @@
 
 (8) Avaldaja võib kuni kande tegemiseni oma avaldust muuta või selle tagasi võtta käesoleva paragrahvi lõikes 2 nimetatud vormis.
 
-(9) Käesoleva paragrahvi lõike 5 punktides 9–12 nimetatud andmeid kogutakse statistilisel eesmärgil ning avaldajale teatatakse, et nende esitamine on vabatahtlik.
+(9) [Kehtetu]
 
 (10) Isiku tõendamiseks esitab avaldaja isikut tõendavate dokumentide seaduse § 2 lõike 2 punktides 1, 1²–8 või §-s 4 nimetatud dokumendi või välisriigi reisidokumendi, välja arvatud digitaalallkirjaga kinnitatud avalduse esitamise korral.
 

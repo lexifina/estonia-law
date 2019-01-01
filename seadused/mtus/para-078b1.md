@@ -12,4 +12,4 @@
 
 (5¹) Välisriigi puhul näidatakse elu- ja asukoha ning aadressi andmetes ka osariik, provints või muu haldusüksus, kui see on olemas, ning välisriik.
 
-(6) Mittetulundusühingu juhatuse liige ja likvideerija ning sihtasutuse juhatuse ja nõukogu liige ning likvideerija, kes ei ole Eesti rahvastikuregistri objektiks, esitab registripidajale ka oma aadressi ning teatab viivitamata selle muudatustest.
+(6) Mittetulundusühingu juhatuse liige ja likvideerija ning sihtasutuse juhatuse ja nõukogu liige ning likvideerija, kes ei ole Eesti rahvastikuregistri andmesubjektiks, esitab registripidajale ka oma aadressi ning teatab viivitamata selle muudatustest.

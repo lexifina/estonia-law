@@ -2,6 +2,16 @@
 
 (1) Toimetulekutoetuse taotleja esitab jooksva kuu eest toimetulekutoetuse saamiseks taotluse hiljemalt kuu viimaseks tööpäevaks kohaliku omavalitsuse üksusele, kelle haldusterritooriumil asub tema tegelik elukoht.
 
+(1¹) Käesoleva paragrahvi lõike 1 tähenduses loetakse isiku tegelikuks elukohaks:
+
+- 1) rahvastikuregistrisse kantud elukoht;
+
+- 2) rahvastikuregistrisse kantud lisa-aadressi järgne elukoht;
+
+- 3) rahvastikuregistrisse kantud viibimiskoht või
+
+- 4) muu elukoht.
+
 (2) Taotluses märgib taotleja käesoleva seaduse § 131 lõigete 7 ja 8 järgi toimetulekutoetuse määramisel arvesse võetavate isikute nimed, nende isikukoodi või sünniaja ja sotsiaalse seisundi.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud taotlusele lisatakse dokumendid, mis tõendavad üksi elava isiku või perekonnaliikmete eelmisel kuul saadud netosissetulekuid ja makstud elatise suurust. Kui mõne sissetuleku liiki või suurust ei ole võimalik dokumentaalselt tõendada, kinnitab toimetulekutoetuse taotleja seda oma allkirjaga.
