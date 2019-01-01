@@ -20,6 +20,8 @@
 
 - 9) muude seadusest ja selle alusel antud õigusaktidest tulenevate ülesannete täitmine.
 
+(1¹) Nõuded politsei ülesannete täitmisel sündmuskoha lineaarmõõtmise mõõteprotseduurile ja mõõtetulemuse töötlemisele kehtestab Vabariigi Valitsus või tema volitatud minister määrusega.
+
 (2) Isikute kaitse ja objektide valve korraldamise alused, teostamise viisid ning koostöö korra kehtestab Vabariigi Valitsus määrusega.
 
 (3) Politsei- ja Piirivalveameti peadirektor määrab vajaduse korral käskkirjaga kaitsealused isikud, nende kaitse teostamise viisid ja ajalise kestuse.
