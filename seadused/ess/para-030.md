@@ -12,4 +12,4 @@
 
 (2) Eesti numeratsiooniplaan ei reguleeri rahvusvaheliste andmesidevõrkude ülemaailmsete ja muude aadresside kasutamist.
 
-(3) Eesti numeratsiooniplaani kehtestab valdkonna eest vastutav minister ning seda haldab Tehnilise Järelevalve Amet.
+(3) Eesti numeratsiooniplaani kehtestab valdkonna eest vastutav minister ning seda haldab Tarbijakaitse ja Tehnilise Järelevalve Amet.

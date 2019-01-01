@@ -1,6 +1,6 @@
 # § 50. Märkimisväärse turujõuga ettevõtja kohustused seoses juurdepääsu ja sidumisega
 
-(1) Tehnilise Järelevalve Amet võib sideettevõtja suhtes, kes on tunnistatud märkimisväärse turujõuga ettevõtjaks, kehtestada vastaval turul seoses sidumise või juurdepääsuga järgmisi kohustusi:
+(1) Tarbijakaitse ja Tehnilise Järelevalve Amet võib sideettevõtja suhtes, kes on tunnistatud märkimisväärse turujõuga ettevõtjaks, kehtestada vastaval turul seoses sidumise või juurdepääsuga järgmisi kohustusi:
 
 - 1) kohustus avaldada juurdepääsu või sidumisega seotud andmed kuluarvestuse, tehniliste tingimuste, võrgu omaduste, teenuse osutamise tingimuste, sealhulgas tingimuste, mis piiravad juurdepääsu teenusele ning selle rakendusele ja kasutamisele, ja tasude kohta;
 
@@ -8,7 +8,7 @@
 
 - 3) mittediskrimineerimise kohustus, mis peab tagama, et märkimisväärse turujõuga ettevõtja ning eriti vertikaalselt integreeritud märkimisväärse turujõuga ettevõtja, kes pakub teenuseid ettevõtjatele, kellega ta konkureerib jaemüügi tasandil, rakendab teiste ettevõtjate suhtes, kes osutavad sarnaseid teenuseid, samadel asjaoludel samaväärseid tingimusi ning et märkimisväärse turujõuga ettevõtja osutab teenuseid ja avaldab informatsiooni nendele ettevõtjatele samadel tingimustel ja samasuguse kvaliteediga nagu enda või oma tütarettevõtjate või partnerite puhul;
 
-- 4) sidumise või juurdepääsuga seotud tegevuste kohta eraldi arvestuse pidamise kohustus, mille raames Tehnilise Järelevalve Amet võib nõuda, et vertikaalselt integreeritud ettevõtja muudaks läbipaistvaks oma hulgimüügi hinnad ja sisemised transferthinnad;
+- 4) sidumise või juurdepääsuga seotud tegevuste kohta eraldi arvestuse pidamise kohustus, mille raames Tarbijakaitse ja Tehnilise Järelevalve Amet võib nõuda, et vertikaalselt integreeritud ettevõtja muudaks läbipaistvaks oma hulgimüügi hinnad ja sisemised transferthinnad;
 
 - 5) kohustus rahuldada teise sideettevõtja mõistlik taotlus juurdepääsuks konkreetsetele võrguelementidele ja võrguga seotud vahenditele ja võimaldada nende kasutamine vastavalt käesoleva seaduse §-le 51, kui juurdepääsust keeldumine või juurdepääs ebamõistlikel tingimustel takistab konkurentsi arengut jaemüügi tasandil või on lõppkasutajate huve kahjustav;
 
@@ -18,4 +18,4 @@
 
 - 8) kohustus funktsioonipõhise eraldamise kohta vastavalt käesoleva seaduse §-le 55.
 
-(2) Tehnilise Järelevalve Amet võib kehtestada märkimisväärse turujõuga ettevõtjale käesoleva paragrahvi lõikes 1 loetlemata kohustusi. Sellisel juhul juhindub Tehnilise Järelevalve Amet käesoleva seaduse § 48¹ lõikes 8 sätestatust.
+(2) Tarbijakaitse ja Tehnilise Järelevalve Amet võib kehtestada märkimisväärse turujõuga ettevõtjale käesoleva paragrahvi lõikes 1 loetlemata kohustusi. Sellisel juhul juhindub Tarbijakaitse ja Tehnilise Järelevalve Amet käesoleva seaduse § 48¹ lõikes 8 sätestatust.

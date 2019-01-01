@@ -18,4 +18,4 @@
 
 (5) Sideettevõtja peab tagama kliendi alustatud kõne edastamise üleeuroopaliselt harmoniseeritud 116-algusega lühinumbrile.
 
-(6) Tehnilise Järelevalve Amet on kohustatud avaldama informatsiooni üleeuroopaliselt harmoniseeritud 116-algusega lühinumbri kasutusele võtmisest oma veebilehel.
+(6) Tarbijakaitse ja Tehnilise Järelevalve Amet on kohustatud avaldama informatsiooni üleeuroopaliselt harmoniseeritud 116-algusega lühinumbri kasutusele võtmisest oma veebilehel.

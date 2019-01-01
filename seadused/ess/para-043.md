@@ -1,9 +1,9 @@
 # § 43. Turgude piiritlemine
 
-(1) Tehnilise Järelevalve Amet piiritleb kooskõlas Euroopa Liidu konkurentsiõiguse põhimõtetega sideteenuste turud ja nende geograafilise käibimisala. Turgude piiritlemisel juhindub Tehnilise Järelevalve Amet Euroopa Komisjoni turgude loetelu puudutavatest soovitustest ja suunistest ning Euroopa Komisjoni ja Euroopa Kohtu otsustest.
+(1) Tarbijakaitse ja Tehnilise Järelevalve Amet piiritleb kooskõlas Euroopa Liidu konkurentsiõiguse põhimõtetega sideteenuste turud ja nende geograafilise käibimisala. Turgude piiritlemisel juhindub Tarbijakaitse ja Tehnilise Järelevalve Amet Euroopa Komisjoni turgude loetelu puudutavatest soovitustest ja suunistest ning Euroopa Komisjoni ja Euroopa Kohtu otsustest.
 
-(1¹) Tehnilise Järelevalve Ametil on õigus, kui see on põhjendatud siseriikliku konkurentsiolukorraga, piiritleda sideteenuse turg erinevalt Euroopa Komisjoni soovituses määratletud turgudest. Nimetatud juhul teavitab Tehnilise Järelevalve Amet sideteenuse turu erinevast piiritlemisest Euroopa Komisjoni, juhindudes käesoleva seaduse §-s 48 sätestatust.
+(1¹) Tarbijakaitse ja Tehnilise Järelevalve Ametil on õigus, kui see on põhjendatud siseriikliku konkurentsiolukorraga, piiritleda sideteenuse turg erinevalt Euroopa Komisjoni soovituses määratletud turgudest. Nimetatud juhul teavitab Tarbijakaitse ja Tehnilise Järelevalve Amet sideteenuse turu erinevast piiritlemisest Euroopa Komisjoni, juhindudes käesoleva seaduse §-s 48 sätestatust.
 
-(2) Sideteenuse geograafilise käibimisalana võib Tehnilise Järelevalve Amet piiritleda kogu Eesti Vabariigi territooriumi või osa sellest. Kui sideteenuse geograafiline käibimisala ületab Eesti Vabariigi riigipiiri, informeerib Tehnilise Järelevalve Amet sellest Euroopa Komisjoni.
+(2) Sideteenuse geograafilise käibimisalana võib Tarbijakaitse ja Tehnilise Järelevalve Amet piiritleda kogu Eesti Vabariigi territooriumi või osa sellest. Kui sideteenuse geograafiline käibimisala ületab Eesti Vabariigi riigipiiri, informeerib Tarbijakaitse ja Tehnilise Järelevalve Amet sellest Euroopa Komisjoni.
 
 (3) Teatud piirkond moodustab ühtse geograafilise käibimisala, kui selles piirkonnas on sarnased või piisavalt homogeensed konkurentsitingimused ning seda piirkonda saab eristada teistest piirkondadest, kus vastavad konkurentsitingimused on märkimisväärsel määral erinevad.

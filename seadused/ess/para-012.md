@@ -1,6 +1,6 @@
 # § 12. Sagedusloa taotlemine
 
-(1) Sagedusloa saamiseks esitab isik Tehnilise Järelevalve Ametile vormikohase taotluse, mis sisaldab vähemalt järgmisi andmeid:
+(1) Sagedusloa saamiseks esitab isik Tarbijakaitse ja Tehnilise Järelevalve Ametile vormikohase taotluse, mis sisaldab vähemalt järgmisi andmeid:
 
 - 1) taotleja nimi, elu- või asukoht, sünniaeg või registri- või isikukood, sidevahendite numbrid ja e-posti aadress;
 
@@ -14,7 +14,7 @@
 
 - 6) raadiosageduse või sagedusala kasutamise alguse aeg.
 
-(2) Tehnilise Järelevalve Amet avaldab sagedusloa taotluse vormi oma veebilehel.
+(2) Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab sagedusloa taotluse vormi oma veebilehel.
 
 (3) Kui isik taotleb sagedusluba raadioteenuse osutamiseks, tuleb käesoleva paragrahvi lõikes 1 nimetatud taotlusele lisada raadioteenuse osutamise tegevusluba või kirjalik kokkulepe raadioteenuse osutamise tegevusluba omava raadioteenuse osutajaga tema programmi edastamiseks, kui nimetatud luba ei ole antud sagedusloa taotlejale.
 
