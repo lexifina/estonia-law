@@ -12,6 +12,6 @@
 
 - 4) programmikataloogi vastutava toimetaja nimi ja tema kontaktandmed;
 
-- 5) viide Tehnilise Järelevalve Ametile kui riikliku järelevalve tegijale.
+- 5) viide Tarbijakaitse ja Tehnilise Järelevalve Ametile kui riikliku järelevalve tegijale.
 
 (3) Käesolevas paragrahvis sätestatud teatamiskohustus täidetakse üksnes Eesti teabevärava või notari kaudu.

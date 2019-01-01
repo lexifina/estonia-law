@@ -20,4 +20,4 @@
 
 (9) [Kehtetu]
 
-(10) Televisiooniteenuse osutaja esitab Tehnilise Järelevalve Ametile igal aastal 15. veebruariks andmed käesoleva paragrahvi lõigetes 1–4 nimetatud nõuete täitmise kohta eelmisel kalendriaastal.
+(10) Televisiooniteenuse osutaja esitab Tarbijakaitse ja Tehnilise Järelevalve Ametile igal aastal 15. veebruariks andmed käesoleva paragrahvi lõigetes 1–4 nimetatud nõuete täitmise kohta eelmisel kalendriaastal.
