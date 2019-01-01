@@ -1,4 +1,4 @@
-# § 59. Rahastamiseks esitatud projektitaotluste hindamine
+# § 59. Keskkonnakaitse valdkonna rahastamiseks esitatud projektitaotluste hindamine
 
 (1) Keskkonnakaitse valdkondade rahastamiseks esitatud projektitaotluste hindamise korraldab Keskkonnaministeerium. Projektitaotluste rahuldamise või rahuldamata jätmise otsuse teeb sihtasutuse nõukogu valdkonna eest vastutava ministri ettepanekul.
 
@@ -8,10 +8,10 @@
 
 - 1) projekti positiivse keskkonnamõju ulatuslikkus;
 
-- 2) projekti kooskõla Eesti keskkonnastrateegia ja keskkonnategevuskavaga;
+- 2) [Kehtetu]
 
 - 3) projekti kooskõla keskkonnaalaste ja keskkonnakaitsega seotud tegevus- ja arengukavadega.
 
-(4) Keskkonnakaitse valdkonna projekti rahastamise taotluse kohta esitatavad nõuded, taotluste hindamise tingimused, korra ja kriteeriumid, otsuse tegemise, lepingu täitmise üle kontrolli teostamise ning aruandluse korra kehtestab valdkonna eest vastutav minister määrusega. Taotluste hindamise kriteeriumide puhul lähtutakse käesoleva paragrahvi lõikes 3 sätestatust, arvestades valdkonna iseärasusi.
+(4) Keskkonnakaitse valdkonna projekti rahastamise taotluse kohta esitatavad nõuded, taotluste hindamise tingimused, korra ja kriteeriumid, toetatavad tegevused, otsuse tegemise, lepingu täitmise üle kontrolli teostamise ning aruandluse korra kehtestab valdkonna eest vastutav minister määrusega. Taotluste hindamise kriteeriumide puhul lähtutakse käesoleva paragrahvi lõikes 3 sätestatust, arvestades valdkonna iseärasusi.
 
 (5) Rahastamiseks esitatud projektitaotluse rahuldamisest keeldutakse, kui taotlus ei vasta käesoleva paragrahvi lõikes 3 sätestatud alustele või lõike 4 alusel kehtestatud kriteeriumidele.

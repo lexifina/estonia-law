@@ -1,6 +1,6 @@
 # § 60. Muud eraldised loodusvarade taastootmiseks, keskkonnaseisundi hoidmiseks ja keskkonnakahjustuste heastamiseks
 
-(1) Lisaks käesolevas seaduses sätestatule võib Keskkonnaministeerium keskkonnaseisundi hoidmiseks, loodusvarade taastootmiseks ja keskkonnakahjustuste heastamiseks sõlmida käesoleva seaduse §-s 56 nimetatud sihtasutusega halduslepinguid, et korraldada:
+(1) Lisaks käesolevas seaduses sätestatule võib Keskkonnaministeerium keskkonnaseisundi hoidmiseks, loodusvarade taastootmiseks ja keskkonnakahjustuste heastamiseks sõlmida käesoleva seaduse §-s 56 nimetatud sihtasutusega sama paragrahvi lõikes 2 sätestatud korras halduslepinguid, et korraldada:
 
 - 1) riigieelarvest ja kohalikest eelarvetest tehtud muude sihtotstarbeliste eraldiste kasutamist;
 

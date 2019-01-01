@@ -1,6 +1,6 @@
 # § 33⁴. Keskkonnatasu deklareerimine
 
-(1) Keskkonnatasu deklaratsioon saadetakse posti teel, elektroonilisel andmekandjal, elektroonilist andmesidet kasutades või antakse üle Keskkonnaametis hiljemalt aruandekvartalile järgneva kuu 17. kuupäevaks.
+(1) Keskkonnatasu deklaratsioon saadetakse posti teel, elektroonilisel andmekandjal, elektroonilist andmesidet kasutades või keskkonnaotsuste infosüsteemi või muu infosüsteemi kaudu või antakse üle Keskkonnaametis hiljemalt aruandekvartalile järgneva kuu 17. kuupäevaks.
 
 (2) Kui deklaratsioonile kirjutab alla volitatud esindaja, esitatakse koos deklaratsiooniga ka volitust tõendav dokument, kui seda ei ole varem Keskkonnaametile esitatud.
 

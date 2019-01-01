@@ -2,7 +2,7 @@
 
 Loodusvara kasutusõiguse tasu on:
 
-- 1) kasvava metsa raieõiguse tasu;
+- 1) [Kehtetu]
 
 - 2) maavara kaevandamisõiguse tasu;
 
