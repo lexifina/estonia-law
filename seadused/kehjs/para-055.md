@@ -4,4 +4,4 @@
 
 (2) Käesoleva seaduse §-s 53 sätestatud väärtegude kohtuväline menetleja on Keskkonnainspektsioon.
 
-(3) Käesoleva seaduse §-s 54 sätestatud väärtegude kohtuväline menetleja on Tarbijakaitseamet.
+(3) Käesoleva seaduse §-s 54 sätestatud väärtegude kohtuväline menetleja on Tarbijakaitse ja Tehnilise Järelevalve Amet.
