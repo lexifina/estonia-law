@@ -102,7 +102,7 @@
 
 (47) Paragrahvi 13 lõike 3 punkti 1⁵ kohaldatakse tagasiulatuvalt 2015. aasta 1. jaanuarist.
 
-(48) Paragrahvi 50 lõikeid 1³ ja 1⁴ kohaldatakse väljamaksetele, mille aluseks olev dividend või omakapitali väljamakse on saadud alates 2016. aasta 1. novembrist.
+(48) Paragrahvi 50 lõiget 1³ kohaldatakse väljamaksetele, mille aluseks olev dividend või omakapitali väljamakse on saadud alates 2016. aasta 1. novembrist.
 
 (49) Kuni 2016. aasta 31. detsembrini kehtinud § 25 lõiget 4 kohaldatakse maksumaksja suhtes, kellel oli selle kuupäeva seisuga nimetatud lõikes sätestatud õigus, kuni edasikantud intresside maha arvamise lõpuni.
 
@@ -129,3 +129,5 @@
 (58) Paragrahvi 35 alusel võib 2018. aasta ettevõtlustulu ületava kulude summa maha arvata kuni kaheksa järgneva maksustamisperioodi ettevõtlustulust.
 
 (59) Paragrahvi 35 alusel võib 2019. aasta ettevõtlustulu ületava kulude summa maha arvata kuni üheksa järgneva maksustamisperioodi ettevõtlustulust.
+
+(60) Paragrahvis 53 nimetatud mitteresident on kohustatud Maksu- ja Tolliametile deklareerima 2019. aasta 10. veebruariks esitatavas § 54 lõikes 2 nimetatud maksudeklaratsioonis püsiva tegevuskoha jaoks Eestisse toodud ja tagasi välja viimata vara 2018. aasta 31. detsembri seisuga.
