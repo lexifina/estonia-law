@@ -14,7 +14,7 @@
 
 - 5) haldusakti täitmist ei ole peatatud.
 
-(3) Maksukohustuslase poolt deklareeritud ja tasumata jäetud maksusumma või maksuteate alusel tasumisele kuuluva maksusumma sundtäitmine on lubatud alles pärast seda, kui maksukohustuslasele on antud vähemalt üks kord tähtaeg maksuvõla tasumiseks koos hoiatusega kohustuse tähtajal täitmatajätmise tagajärgede kohta (§ 129).
+(3) Maksukohustuslase poolt tasumisele kuuluva maksusumma sundtäitmine on lubatud alles pärast seda, kui maksukohustuslasele on antud vähemalt üks kord tähtaeg maksuvõla tasumiseks koos hoiatusega kohustuse tähtajal täitmatajätmise tagajärgede kohta (§ 129).
 
 (4) Maksuhaldur võib sisse nõuda ka:
 
@@ -22,7 +22,11 @@
 
 - 2) otsusega, mille täitmisele pööraja on väärteomenetluse seadustiku § 202 lõike 1 kohaselt Maksu- ja Tolliamet, määratud rahatrahvid ning muud nimetatud otsusest tulenevad menetluskulud;
 
-- 3) kriminaalmenetluses jõustunud kohtulahendist tulenevad kohustused, mille sissenõudjaks on Maksu- ja Tolliamet.
+- 3) kriminaalmenetluses jõustunud kohtulahendist tulenevad kohustused, mille sissenõudjaks on Maksu- ja Tolliamet;
+
+- 4) käesoleva seaduse § 42 kohaselt lepingu alusel võetud kohustused ja tagatisega tagatud, kuid tähtajaks täitmata rahalised kohustused;
+
+- 5) täitekulud, mis kaasnevad enne maksuseadusest tuleneva rahalise nõude esitamist või kohustuse määramist käesoleva seaduse § 136¹ lõike 1¹ punktides 1 ja 2 nimetatud toimingute tegemisega.
 
 (4¹) Käesoleva paragrahvi lõikes 4 nimetatud rahalise kohustuse sundtäitmisel kohaldatakse käesolevas seaduses maksuvõla sundtäitmise kohta sätestatut.
 

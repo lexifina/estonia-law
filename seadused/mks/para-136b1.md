@@ -12,6 +12,8 @@
 
 (1³) Käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud taotlus esitatakse halduskohtule, mille tööpiirkonnas on maksukohustuslase või vastutusotsuse adressaadi elu- või asukoht. Kui maksukohustuslase või vastutusotsuse adressaadi elu- või asukoht ei ole teada või ei ole Eestis, esitatakse taotlus halduskohtule, mille tööpiirkonnas on asjassepuutuva vara asukoht.
 
+(1⁴) Käesoleva paragrahvi lõike 1¹ punktides 1 ja 2 nimetatud toimingute tegemisega seotud täitekulude sissenõudmiseks koostab maksuhaldur korralduse, milles määrab nende tasumiseks tähtaja ja teeb hoiatuse, et täitekulude tähtaja jooksul tasumata jätmise korral täitmata kohustus sundtäidetakse vastavalt käesoleva seaduse §-des 128–132 sätestatule.
+
 (2) Halduskohtule esitatavas taotluses märgitakse:
 
 - 1) põhjendus, millest nähtub võimaliku maksukohustuse sissenõudmise oluline raskenemine või võimatus;

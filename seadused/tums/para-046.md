@@ -1,6 +1,6 @@
 # § 46. Tulumaksu tasumine ja tagastamine
 
-(1) Maksu- ja Tolliamet arvutab juurdemaksmisele kuuluva maksusumma (juurdemakse) ning saadab maksumaksjale sellekohase kirjaliku maksuteate. Mitteresidendile maksuteadet ei väljastata, välja arvatud § 44 lõikes 5² nimetatud juhul.
+(1) Maksu- ja Tolliamet arvutab juurdemaksmisele kuuluva maksusumma (juurdemakse) ning saadab maksumaksjale sellekohase kirjaliku maksuteate. Maksuteadet ei väljastata elektrooniliselt esitatud deklaratsiooni puhul ning mitteresidendile, välja arvatud § 44 lõikes 5² nimetatud juhul. Maksuhaldur avaldab maksuarvestuse Maksu- ja Tolliameti e-teenuse keskkonnas „e-maksuamet/e-toll” ning teavitab kohustuste tekkimise tähtpäevast ja võimalusest tutvuda maksuarvestusega keskkonnas „e-maksuamet/e-toll”.
 
 (1¹) Kui maksumaksja kasutab § 37 lõikes 10 sätestatud õigust, arvutatakse juurdemakse kasvava metsa raieõiguse ja raiutud metsamaterjali võõrandamisest saadud kasult hiljemalt kasu saamise kalendriaastale järgneva kolmanda kalendriaasta eest esitatud tuludeklaratsiooni alusel.
 

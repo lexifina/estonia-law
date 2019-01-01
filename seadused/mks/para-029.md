@@ -58,7 +58,15 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 25) strateegilise kauba komisjonile strateegilise kauba seaduses sätestatud ülesannete täitmiseks;
 
-- 26) Politsei- ja Piirivalveametile välismaalaste seaduses sätestatud ülesannete täitmiseks;
+- 26) Politsei- ja Piirivalveametile välismaalaste seaduse alusel välismaalase Eestisse saabumise ning Eestis ajutise viibimise, elamise ja töötamise lubamise otsustamiseks, samuti Eestisse saabumise ning Eestis ajutise viibimise, elamise ja töötamise tingimuste rikkumiste kõrvaldamiseks ning selliste rikkumiste ohu ennetamiseks, väljaselgitamiseks ja tõrjumiseks;
+
+- 26¹) Politsei- ja Piirivalveametile Euroopa Liidu kodaniku seaduse alusel Euroopa Liidu kodaniku ja tema kolmandast riigist pärit perekonnaliikme Eestis elamise ja töötamise lubamise otsustamiseks, samuti Eestis elamise ja töötamise tingimuste rikkumiste kõrvaldamiseks ning selliste rikkumiste ohu ennetamiseks, väljaselgitamiseks ja tõrjumiseks;
+
+- 26²) Politsei- ja Piirivalveametile väljasõidukohustuse ja sissesõidukeelu seaduse alusel Eestis seadusliku aluseta viibiva isiku ebaseadusliku töötamise kõrvaldamiseks ning sellise rikkumise ohu ennetamiseks, väljaselgitamiseks ja tõrjumiseks;
+
+- 26³) Politsei- ja Piirivalveametile välismaalasele rahvusvahelise kaitse andmise seaduses sätestatud ülesannete täitmiseks, sealhulgas rahvusvahelise kaitse taotleja, pagulase, täiendava kaitse saaja, ajutise kaitse saaja ja nende perekonnaliikmete Eestis viibimise, elamise ja töötamise lubamise otsustamiseks, samuti ohu ennetamiseks, väljaselgitamiseks ja tõrjumiseks ning korrarikkumise kõrvaldamiseks;
+
+- 26⁴) Politsei- ja Piirivalveametile isikut tõendavate dokumentide seaduses sätestatud ülesannete täitmiseks, sealhulgas e-residendi digitaalse isikutunnistuse väljaandmiseks, välja andmisest keeldumiseks, kehtivuse peatamiseks või kehtetuks tunnistamiseks, samuti ohu ennetamiseks, väljaselgitamiseks ja tõrjumiseks ning korrarikkumise kõrvaldamiseks;
 
 - 27) kohtule ja Rahandusministeeriumile või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsemisala asutusele riigi õigusabi seaduses sätestatud ülesannete täitmiseks;
 
