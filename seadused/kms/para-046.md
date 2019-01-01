@@ -45,3 +45,5 @@
 (20) Käesoleva seaduse § 27 lõikes 1 nimetatud käibedeklaratsiooni lisa tuleb esmakordselt esitada 2014. aasta 20. detsembriks.
 
 (21) Kuni 2016. aasta 20. jaanuarini on maksukohustuslasel õigus kajastada käibedeklaratsiooni lisal arvete summad summeerituna tehingupartnerite kaupa valdkonna eest vastutava ministri määrusega kehtestatud korras.
+
+(22) Käesoleva seaduse § 2 lõikes 13, § 4 lõikes 1¹, § 11 lõikes 2¹ ja § 12 lõikes 1¹ sätestatud vautšerite maksustamist puudutavat regulatsiooni kohaldatakse üksnes alates 2019. aasta 1. jaanuarist väljastatud vautšeritele.

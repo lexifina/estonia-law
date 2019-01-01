@@ -8,15 +8,15 @@
 
 - 1) ta on olnud registreeritud maksukohustuslasena järjestikku vähemalt eelnevad 12 kuud;
 
-- 2) tema eelneva 12 kuu kogukäibest on nullprotsendise käibemaksumääraga maksustatav käive moodustanud vähemalt 50 protsenti;
+- 2) [Kehtetu]
 
-- 3 ) ta on eelneva 12 kuu jooksul esitanud maksudeklaratsioone üksnes elektrooniliselt;
+- 3) [Kehtetu]
 
 - 4) tal ei ole eelneva 12 kuu jooksul olnud tähtajaks esitamata maksudeklaratsioone;
 
 - 5) tal ei ole eelneva 12 kuu jooksul olnud maksuvõlga.
 
-(2²) Põhivara importimise korral ei pea maksukohustuslane vastama käesoleva paragrahvi lõike 2¹ punktides 1–3 nimetatud tingimustele. Kui maksukohustuslane ei vasta nimetatud tingimustele, peab ta maksuhaldurile esitama viimase nõudmisel tagatise. Maksuhaldur teavitab maksukohustuslast tagatise nõudest kirjalikult viie tööpäeva jooksul käesoleva paragrahvi lõike 2¹ kohase kirjaliku teate saamisest arvates.
+(2²) Põhivara importimise korral ei pea maksukohustuslane vastama käesoleva paragrahvi lõike 2¹ punktis 1 nimetatud tingimusele. Kui maksukohustuslane ei vasta nimetatud tingimusele, peab ta maksuhaldurile esitama viimase nõudmisel tagatise. Maksuhaldur teavitab maksukohustuslast tagatise nõudest kirjalikult viie tööpäeva jooksul käesoleva paragrahvi lõike 2¹ kohase kirjaliku teate saamisest arvates.
 
 (2³) Maksuhaldur kontrollib maksukohustuslase vastavust käesoleva paragrahvi lõikes 2¹ nimetatud tingimustele, arvestades lõikes 2² sätestatud erisust, ja kinnitab 30 päeva jooksul lõike 2¹ kohase kirjaliku teate saamisest arvates maksukohustuslase tingimustele vastamist või teavitab tingimustele mittevastamisest.
 
