@@ -32,13 +32,21 @@
 
 - 14) on väärteomenetluse korras karistatud ajateenistuse kohustuse eiramise või õppekogunemise eiramise eest;
 
+- 14¹) ei osale kutsealusena Kaitseressursside Ameti arstlikus komisjonis terviseseisundi hindamisel, ei asu ajateenistusse või eirab õppekogunemisele ilmumise kohustust;
+
 - 15) ei täida lapse ülalpidamise kohustust.
 
 (1¹) Käesoleva paragrahvi lõike 1 punkti 15 kohaldatakse, kui isiku suhtes on jõustunud täitemenetluse seadustiku § 177² lõike 1 punkti 3 ja lõike 2 alusel tehtud kohtumäärus.
 
+(1²) Käesoleva paragrahvi lõike 1 punkti 10 ei kohaldata, kui paralleelrelvaloa taotleja ei hoia relvi oma hoiukohas.
+
+(1³) Käesoleva paragrahvi lõike 1 punkti 14¹ kohaldatakse, kui halduskohus on kaitseväeteenistuse seaduse § 33¹ lõikes 5 või § 71¹ lõikes 5 sätestatud taotluse alusel andnud loa keelduda soetamisluba või relvaluba omavale isikule soetamisloa ja relvaloa andmisest.
+
 (2) Käesoleva paragrahvi lõike 1 punktides 6, 7, 11, 11¹ ja 14 sätestatud keeld ei laiene isikule, kelle karistusandmed on kustutatud karistusregistrist karistusregistri seaduse kohaselt, ning käesoleva paragrahvi lõike 1 punktis 15 sätestatud keeld lõpetatakse, kui isiku suhtes on jõustunud täitemenetluse seadustiku § 177⁵ lõike 1 alusel tehtud kohtumäärus.
 
 (2¹) [Kehtetu]
+
+(2²) Käesoleva paragrahvi lõike 1 punktis 14¹ sätestatud keeld lõpetatakse, kui isikule soetamisloa ja relvaloa andmisest keeldumise asjaolud on ära langenud ja Kaitseressursside Amet või Kaitsevägi on sellest teavitanud Politsei- ja Piirivalveametit ning halduskohtu määrusest ei tulene teisiti.
 
 (3) [Kehtetu]
 
