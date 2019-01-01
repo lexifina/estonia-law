@@ -16,19 +16,21 @@
 
 - 6) dividendi makstakse aktsiaseltsifondi 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud tulu arvel;
 
-- 7) dividendi makstakse § 50² alusel maksustatud tagastatud laenu arvel.
+- 7) dividendi makstakse § 50² alusel maksustatud tagastatud laenu arvel;
+
+- 8) dividendi makstakse välismaiselt kontrollitavalt äriühingult saadud dividendi või sellise äriühingu müügist saadud kasu arvel § 54³ alusel tulumaksuga maksustatud summa ulatuses.
 
 (1²) Lõike 1¹ punktides 3 ja 4 nimetatud juhul võetakse arvesse ainult tulumaks, mille tasumine oli seaduse või välislepingu alusel kohustuslik.
 
 (1³) Lõike 1¹ punkte 1 ja 3 ning lõiget 2¹ kohaldatakse, kui äriühingul, kellelt dividend on saadud, ei ole õigust seda maksustatavast kasumist maha arvata.
 
-(1⁴) Lõikeid 1¹ ja 2¹ ei kohaldata tehingu või tehingute ahela korral, mis ei ole tegelik, kuna selle peamine eesmärk või üks peamisi eesmärke on maksueelise saamine. Nimetatud lõikeid kohaldatakse niivõrd, kuivõrd tehing või tehingute ahel on tehtud ärilistel põhjustel, mis kajastavad sellise äritegevuse jaoks vajalikku ja kohast majanduslikku sisu.
+(1⁴) [Kehtetu]
 
 (1⁵) Dividendi saamisena lõike 1¹ punktides 1 ja 3 tähenduses käsitatakse ka dividendi saamist usaldusfondi poolt, milles residendist äriühing on osanik. Sellisel juhul käsitatakse lõike 1¹ punktides 1 ja 3 sätestatud osalusena residendist äriühingu usaldusfondis oleva osa suurusele vastavat kaudset osalust neis punktides nimetatud äriühingus.
 
 (2) Residendist äriühing, välja arvatud aktsiaseltsifond, maksab tulumaksu aktsia- või osakapitali või sissemaksete vähendamisel, aktsiate, osade, osamaksete või sissemaksete (edaspidi osalus) tagasiostmisel või tagastamisel või muul juhul omakapitalist tehtud väljamaksete ning makstud likvideerimisjaotiste summa osalt, mis ületab äriühingu omakapitali tehtud rahalisi ja mitterahalisi sissemakseid. Ühendanud või ühinemisel asutatud äriühingu omakapitali tehtud sissemaksena ei võeta arvesse ühe ühinenud äriühingu poolt teise ühinenud äriühingu omakapitali või ühinenud äriühingu poolt ühinemisel asutatud äriühingu omakapitali tehtud sissemakseid. Jagunemisel käsitatakse omandava äriühingu omakapitali sissemaksena enne jagunemist tema omakapitali tehtud sissemakseid, mille arvel ei ole tehtud omakapitalist väljamakseid või mida ei ole üle antud teisele äriühingule, ning jaguneva äriühingu poolt talle üle antud samasuguste sissemaksete osa.
 
-(2¹) Arvestades lõikes 1¹ sätestatud osaluse määra ning lõigetes 1² ja 1⁴ sätestatut, ei maksustata tulumaksuga lõikes 2 nimetatud väljamakset, mille aluseks on äriühingu saadud lõikes 1¹ nimetatud dividend või lõikes 2 nimetatud väljamakse osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud. Kui lõikes 2 nimetatud väljamakse saajaid oli mitu, rakendatakse selle edasimaksmisel maksuvabastust saadud väljamakse osa suhtes, mis on võrdeline väljamakse maksustatud osaga.
+(2¹) Arvestades lõikes 1¹ sätestatud osaluse määra ning lõikes 1² sätestatut, ei maksustata tulumaksuga lõigetes 2 ja 2² nimetatud väljamakset, mille aluseks on äriühingu saadud lõikes 1¹ nimetatud summa või lõikes 2 või 2² nimetatud väljamakse osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud. Kui lõikes 2 või 2² nimetatud väljamakse saajaid oli mitu, rakendatakse selle edasimaksmisel maksuvabastust saadud väljamakse osale, mis on võrdeline väljamakse maksustatud osaga.
 
 (2²) Residendist äriühing, kes kustutatakse registrist ilma likvideerimiseta, maksab tulumaksu omakapitali osalt, mis ületab omakapitali tehtud rahalisi ja mitterahalisi sissemakseid. Käesolevat lõiget ei kohaldata, kui registrist kustutatud äriühingu vara kasutatakse jätkuvalt Eestis majandustegevuses teises äriühingus või mitteresidendist äriühingu püsivas tegevuskohas. Kui majandustegevust jätkatakse teise residendist äriühingu kaudu, maksustatakse nimetatud omakapitali osa §-de 48–52 alusel. Kui äriühingul säilib Eestis püsiv tegevuskoht, maksustatakse nimetatud omakapitali osa § 53 alusel.
 
