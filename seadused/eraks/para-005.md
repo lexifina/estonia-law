@@ -10,7 +10,7 @@
 
 (3) Käesoleva paragrahvi lõiget 2 ei kohaldata õppetöö läbiviimisel huvikoolis.
 
-(4) Kutseõppe läbiviimise õigus on ettevõtjale kolmeks aastaks antud tegevusluba, mille alusel võib läbi viia kutseõpet asjaomases õppekavarühmas.
+(4) Kutseõppe läbiviimise õigus antakse ettevõtjale tähtajalise või tähtajatu tegevusloaga, mille alusel on tal õigus viia läbi tasemeõpet asjaomases õppekavarühmas.
 
 (5) Kõrgharidustaseme õppe läbiviimise ning vastavate akadeemiliste kraadide ja diplomite väljaandmise õigus on ettevõtjal, kellele vastavalt käesoleva seaduse §-le 5¹ on antud tegevusluba.
 

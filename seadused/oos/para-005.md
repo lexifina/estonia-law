@@ -4,7 +4,7 @@
 
 - 1) on Eesti kodanik või viibib Eestis pikaajalise elaniku või tähtajalise elamisloa või alalise või tähtajalise elamisõiguse alusel;
 
-- 2) õpib kutseõppe tasemeõppe õppekaval, kus on riikliku koolitustellimuse alusel moodustatud koolituskohti;
+- 2) õpib kutseõppe tasemeõppe õppekaval, kus on tegevustoetusest moodustatud koolituskohad;
 
 - 3) õpib kutseõppe tasemeõppe õppekaval statsionaarses õppes ja ei ole ületanud õppekava nominaalkestust.
 
@@ -54,7 +54,7 @@
 
 (7⁴) Üliõpilasel on õigus esitada vähemalt kaks korda õppeaastas õppeasutusele taotlus vajaduspõhise eritoetuse saamiseks kuni viieks õppekuuks – septembrist jaanuarini ja veebruarist juunini. Toetust makstakse alates toetuse taotlemise kuust.
 
-(8) Õppeasutus kehtestab õppetoetuste, välja arvatud vajaduspõhise õppetoetuse, taotlemise, määramise ja maksmise tingimused ja korra iga aasta 1. septembriks ja teeb selle õpilastele, üliõpilastele ning Haridus- ja Teadusministeeriumile teatavaks.
+(8) Õppeasutus kehtestab õppetoetuste, välja arvatud vajaduspõhise õppetoetuse taotlemise, määramise ja maksmise tingimused ja korra ning teeb selle õpilastele ja üliõpilastele teatavaks.
 
 (9) Kui valdkonna eest vastutav minister volitab vajaduspõhiste õppetoetuste eraldamist korraldama riigi asutatud sihtasutuse, sõlmib valdkonna eest vastutav minister riigi asutatud sihtasutusega vajaduspõhiste õppetoetuste eraldamise korraldamiseks, sealhulgas taotluste menetlemiseks ja vajaduspõhiste õppetoetuste määramiseks, halduslepingu.
 
