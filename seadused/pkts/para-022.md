@@ -2,7 +2,7 @@
 
 (1) Sünni registreerimisel kantakse rahvastikuregistrisse järgmised andmed:
 
-- 1) lapse isikunimi, sugu, sünniaeg, isikukood, sünnikoht ja kodakondsus;
+- 1) lapse isikunimi, sugu, sünniaeg, isikukood, sünnikoht, kodakondsus, emakeel ja rahvus;
 
 - 2) ema isikukood;
 

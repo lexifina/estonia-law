@@ -6,4 +6,4 @@
 
 (3) Politsei- ja Piirivalveamet tunnistab tähtajalise elamisõiguse lõpetamisel Euroopa Liidu kodaniku isikutunnistuse kehtetuks.
 
-(4) Tähtajalise elamisõiguse lõpetamisel lakkab Euroopa Liidu kodanik olemast Eesti rahvastikuregistri objekt.
+(4) Tähtajalise elamisõiguse lõpetamisel lakkab Euroopa Liidu kodanik olemast Eesti rahvastikuregistri andmesubjekt.

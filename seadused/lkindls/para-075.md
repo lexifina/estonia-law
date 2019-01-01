@@ -4,7 +4,7 @@
 
 (2) Politsei infosüsteemi volitatud töötleja esitab registrisse andmed liikluses osalenud kindlustamata sõidukite, tagaotsitavate sõidukite ja politsei registreeritud liiklusõnnetuste ning liiklusõnnetuste teadete kohta.
 
-(3) Eesti rahvastikuregistri volitatud töötleja esitab registrisse kindlustusvõtjate, sõidukiomanike, vastutavate kasutajate, kahjustatud isikute ja kindlustusjuhtumi põhjustanud sõidukijuhtide rahvastikuregistri seaduse § 21 lõike 1 punktides 1–4, 6, 6¹, 9, 9¹ ja 14 nimetatudandmed.
+(3) Eesti rahvastikuregistri volitatud töötleja esitab registrisse kindlustusvõtjate, sõidukiomanike, vastutavate kasutajate, kahjustatud isikute ja kindlustusjuhtumi põhjustanud sõidukijuhtide rahvastikuregistri seaduse § 21 lõike 1 punktides 1–4, 6–9 ja 14 nimetatud andmed.
 
 (4) Kaitseväe ja Kaitseliidu sõidukite registri volitatud töötleja esitab registrisse andmed liiklusseaduse § 185 lõike 2 alusel kehtestatud korra kohaselt.
 
