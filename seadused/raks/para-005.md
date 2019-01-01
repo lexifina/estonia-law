@@ -18,6 +18,8 @@
 
 - 6) töötuskindlustuse seaduse alusel töötuskindlustushüvitist saav isik, kelle eest on kohustatud sotsiaalmaksu maksma Eesti Töötukassa sotsiaalmaksuseaduse § 2 lõike 1 punkti 8 alusel.
 
+(2¹) Käesoleva paragrahvi lõike 2 punktis 1 sätestatud tähtajalise töölepingu tähtaega ei rakendata kindlustuskaitse tekkimiseks arst-residendi praktilise koolituse ajaks sõlmitud töölepingu puhul.
+
 (3) Kindlustatud isik, kes iseenda eest maksab sotsiaalmaksu, on füüsilisest isikust ettevõtjana äriregistrisse kantud isik ning Maksu- ja Tolliametis registreeritud notar, vandetõlk ja kohtutäitur, kes maksab sotsiaalmaksu ettevõtlusest saadavalt tulult vastavalt sotsiaalmaksuseadusele.
 
 (3¹) Kindlustatud isik, kelle eest maksab sotsiaalmaksu äriregistrisse kantud füüsilisest isikust ettevõtja, on tema abikaasa, kes on kantud töötamise registrisse füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasana maksukorralduse seaduse § 20² alusel (edaspidi füüsilisest isikust ettevõtja ettevõtte tegevuses osalev abikaasa).
