@@ -2,9 +2,9 @@
 
 (1) Riigi antidootide varu (edaspidi antidootide varu) on elu ohustavate mürgistuste raviks vajaliku tervishoiuteenuse osutamiseks kasutatavate vastumürkide kogum.
 
-(2) Antidootide varu moodustab Terviseamet, kes määrab varu nomenklatuuri, kogused ja jaotuse.
+(2) Eesti Haigekassa ja Terviseamet määravad antidootide nomenklatuuri, kogused ning jaotuse Eesti Haigekassa ja Terviseameti vahel sõlmitud halduslepingu alusel. Antidootide varu moodustab Terviseamet kooskõlastatult Eesti Haigekassaga.
 
-(3) Terviseamet tagab varu ja selle kasutamiseks andmise, kasutamise ja mahakandmise dokumenteerimise.
+(3) Terviseamet tagab antidootide varu ja selle kasutamiseks andmise, kasutamise ning mahakandmise ja selle dokumenteerimise.
 
 (4) Antidoodid antakse tervishoiuteenuse osutajale üle tasuta. Terviseametilt tasuta antidoote saanud tervishoiuteenuse osutaja ei tohi saada nende eest hüvitist tervishoiuteenuse eest maksjalt.
 
@@ -12,4 +12,4 @@
 
 (6) Tervishoiuteenuse osutaja tagab Terviseameti poolt talle kasutamiseks antud antidootide nõuetekohase hoidmise, eesmärgipärase kasutamise ja aegunud antidootide kahjutustamise ning teavitab antidootide kasutamisest Terviseametit.
 
-(7) Antidootide varu moodustamist ja uuendamist vastavalt käesoleva paragrahvi lõike 2 alusel kehtestatud jaotusele rahastatakse riigieelarvest käesoleva seaduse § 52 lõike 1 punkti 7¹ alusel.
+(7) Antidootide varu moodustamist ja uuendamist vastavalt käesoleva paragrahvi lõike 2 alusel kehtestatud jaotusele rahastab Eesti Haigekassa.
