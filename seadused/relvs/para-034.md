@@ -8,6 +8,12 @@
 
 - 3) kes on sooritanud käesoleva seaduse § 35 lõikes 5 sätestatud eksami.
 
+(1¹) Isik, kes taotleb relvaluba akustilisele relvale käesoleva seaduse § 28 lõike 1 punktis 6 sätestatud otstarbel, peab esitama Politsei- ja Piirivalveametile tõendi selle kohta, et ta on:
+
+- 1) sellise Eesti äriregistrisse või mittetulundusühingute ja sihtasutuste registrisse kantud äriühingu, mittetulundusühingu või sihtasutuse liige, kelle üks põhikirjalisi tegevusi on ajalooliste sündmuste taasetendamine, või
+
+- 2) etendusasutuste seaduse tähenduses sellise etendusasutuse töötaja või juriidilise isiku liige, kes on Eesti äriregistrisse või mittetulundusühingute ja sihtasutuste registrisse kantud äriühing, mittetulundusühing või sihtasutus, kelle üks põhikirjalisi tegevusi on korraldada avalikkusele mõeldud üritusi, kus võib olla vaja kasutada akustilist relva.
+
 (2) Füüsilise isiku relvaluba annab selle omajale õiguse käidelda relvaloale kantud relva või sama liiki relva ja selle laskemoona ning helisummutit ja lasersihikut käesoleva seaduse ning selle alusel kehtestatud õigusaktidega sätestatud tingimustel ja korras. Relvaluba, millele on kantud vaid relva liik, annab selle omajale õiguse soetada relva kasutusse andmise üleandmise-vastuvõtmise akti alusel kasutusse võetud relva laskemoona.
 
 (2¹) Füüsilise isiku relvaloale kantakse isiku registreeritud relv ja temale lubatud relva liik tulenevalt käesoleva seaduse § 11 punktidest 1–5 ja § 12 lõike 1 punktidest 1–3.

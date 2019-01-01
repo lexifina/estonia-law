@@ -14,7 +14,7 @@
 
 - 6) tulirelv, millel puudub valmistaja markeering;
 
-- 7) eriohtlikkusega relv, sealhulgas sõjarelv.
+- 7) eriohtlikkusega relv, granaadiheitja ja käesoleva seaduse § 83³ lõike 1 punktides 2–4 nimetatud sõjarelv.
 
 (2) Tsiviilkäibes keelatud külmrelvad on:
 
@@ -38,6 +38,6 @@
 
 - 5) õõnsaotsalise kuuliga püstoli- ja revolvripadrun;
 
-- 6) eriohtlikkusega relvade, sealhulgas sõjarelvade laskemoon.
+- 6) eriohtlikkusega relvade, granaadiheitja ja käesoleva seaduse § 83³ lõike 1 punktides 2–4 nimetatud sõjarelva laskemoon.
 
 (5) Eriohtlikkusega relvade ja laskemoona liikide loetelu kehtestab valdkonna eest vastutav minister määrusega.

@@ -6,9 +6,9 @@
 
 (3) Lubatud on ainult sellise relva, selle olulise osa ja laskemoona sissevedu, mille tüübikinnitusega tsiviilrelvaks tunnistatud mudel või modifikatsioon on kantud teenistus- ja tsiviilrelvade registrisse.
 
-(4) Füüsiline isik võib enda nimele registreeritud relva, selle olulise osa ja laskemoona välja vedada spordivõistlusel või õppusel osalemiseks, jahipidamiseks ja muudeks samalaadseteks üritusteks, kui tal on käesoleva seaduse § 59 lõikes 4 nimetatud eriluba. Relv ja selle oluline osa peab olema loal märgitud tähtajaks Eestisse sisse veetud.
+(4) Füüsiline isik võib enda nimele registreeritud relva, selle olulise osa ja laskemoona välja vedada, et osaleda spordivõistlusel, ajalooliste sündmuste taasetendamisel või jahipidamisel, kui tal on käesoleva seaduse § 59 lõikes 4 nimetatud eriluba. Relv ja selle oluline osa peavad olema loal märgitud tähtajaks Eestisse sisse veetud.
 
-(5) Välisriigi füüsiline või juriidiline isik võib enda nimele registreeritud relva, selle olulise osa ja laskemoona Eestisse sisse vedada spordivõistlusel või õppusel osalemiseks, jahipidamiseks ja muudeks samalaadseteks üritusteks, kui tal on käesoleva seaduse § 59 lõikes 4 nimetatud eriluba. Sisseveetud relv ja selle oluline osa peab olema loal märgitud tähtajaks Eestist välja veetud.
+(5) Välisriigi füüsiline või juriidiline isik võib enda nimele registreeritud relva, selle olulise osa ja laskemoona Eestisse sisse vedada, et osaleda spordivõistlusel, ajalooliste sündmuste taasetendamisel või jahipidamisel, kui tal on käesoleva seaduse § 59 lõikes 4 nimetatud eriluba. Sisseveetud relv ja selle oluline osa peavad olema loal märgitud tähtajaks Eestist välja veetud.
 
 (6) Füüsiline või juriidiline isik võib oma nimele registreeritud relva või käesoleva seaduse § 30 lõikes 3 sätestatud soetamisloa alusel soetatud relva, mis ei ole strateegiliseks kaubaks olev relv või tsiviilkäibes keelatud relv, selle olulise osa ning laskemoona Eestist ajutiselt välja vedada, kui tal on käesoleva seaduse § 59 lõikes 4 nimetatud eriluba. Eriloa väljastamisel võib konsulteerida strateegilise kauba komisjoniga.
 

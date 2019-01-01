@@ -6,6 +6,8 @@
 
 - 2) kuni 4,5-millimeetrise kaliibriga (kaasa arvatud) pneumorelv;
 
+- 2¹) hoiatus- ja signaalrelv, mis vastab käesoleva seaduse alusel kehtestatud tehnilistele nõuetele ning millest ei ole võimalik tulistada gaasipadrunis sisalduva gaasilaenguga;
+
 - 3) jahinuga ja -puss;
 
 - 3¹) tääknuga;
@@ -36,7 +38,7 @@
 
 (6) Lubatud on üksnes lakrimaatoritega CS või pipragaasiga (kapsaitsiiniga) täidetud gaasipihustid. Kasutatava gaasi kontsentratsioon seejuures võib olla kuni 5%.
 
-(7) Gaasipihusti ja pneumorelva valmistamiseks ja ümbertegemiseks on nõutav käesoleva seaduse §-s 66 sätestatud tegevusluba.
+(7) Gaasipihusti, pneumorelva, hoiatus- ja signaalrelva valmistamiseks ja ümbertegemiseks on nõutav käesoleva seaduse §-s 66 sätestatud tegevusluba.
 
 (8) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud külmrelva võib ohutust tagades kanda ja kasutada ajaloolise kultuuri-, võitlus- või sporditraditsiooni järgimiseks ning traditsioone järgiva võitluse imiteerimiseks.
 

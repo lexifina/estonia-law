@@ -14,7 +14,7 @@
 
 - 5) relvade või laskemoona hoidmine teenusena;
 
-- 6) gaasipihusti ja pneumorelva valmistamine ja ümbertegemine.
+- 6) gaasipihusti, pneumorelva, hoiatus- ja signaalrelva valmistamine ja ümbertegemine.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud tegevusluba on nõutav ka isikul, kes omab mõne teise Euroopa Majanduspiirkonna lepinguriigi väljastatud tegevusluba.
 

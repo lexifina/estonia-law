@@ -2,7 +2,7 @@
 
 (1) Eesti kodanik võib soetada, omada ja vallata järgmisi relvi:
 
-- 1) vähemalt 18-aastane isik – sporditulirelva, pneumo-, heit- ja külmrelva, välja arvatud kumminui, vastava spordialaga tegelemiseks, jahitulirelva jahipidamiseks, gaasirelva ja sileraudset püssi turvalisuse tagamiseks (enese ja vara kaitseks);
+- 1) vähemalt 18-aastane isik – sporditulirelva, pneumo-, heit- ja külmrelva, välja arvatud kumminui, vastava spordialaga tegelemiseks, jahitulirelva jahipidamiseks, gaasirelva ja sileraudset püssi turvalisuse tagamiseks (enese ja vara kaitseks), akustilist relva ajaloolise või kultuurilise sündmuse etendamiseks;
 
 - 2) vähemalt 21-aastane isik – kõiki käesoleva paragrahvi lõike 1 punktis 1 nimetatud relvi samadel otstarvetel ja kombineeritud või vintraudset püssi, püstolit või revolvrit turvalisuse tagamiseks.
 
@@ -11,6 +11,12 @@
 (2) Sporditulirelv on rahvusvaheliselt tunnustatud, laskmisega seotud spordiala harrastamiseks ettenähtud tulirelv. Sporditulirelva võib isik soetada, omada ja vallata tingimusel, et ta on vastava spordialaga tegeleva spordiorganisatsiooni liige.
 
 (2¹) Pneumo-, külm- ja heitrelva võib isik vastava spordialaga tegelemiseks soetada, omada ja vallata tingimusel, et ta on selle spordialaga tegeleva spordiklubi või muu mittetulundusühingu liige, mille üheks põhikirjaliseks tegevuseks on vastava spordialaga tegelemine.
+
+(2²) Akustilist relva võib isik soetada, omada ja vallata:
+
+- 1) ajalooliste sündmuste taasetendamiseks, kui ta on sellise Eesti äriregistrisse või mittetulundusühingute ja sihtasutuste registrisse kantud äriühingu, mittetulundusühingu või sihtasutuse liige, kelle üks põhikirjalisi tegevusi on ajalooliste sündmuste taasetendamine, või
+
+- 2) muul kultuurilisel eesmärgil, kui ta on etendusasutuste seaduse tähenduses etendusasutuse töötaja või sellise juriidilise isiku liige, kes on Eesti äriregistrisse või mittetulundusühingute ja sihtasutuste registrisse kantud äriühing, mittetulundusühing või sihtasutus, kelle üks põhikirjalisi tegevusi on korraldada avalikkusele mõeldud üritusi, kus võib olla vaja kasutada akustilist relva.
 
 (3) Jahitulirelv on jahipidamiseks ette nähtud sileraudne püss, vintraudne püss, kombineeritud püss, püstol ja revolver. Jahipidamiseks ette nähtud sileraudsel, vintraudsel ja kombineeritud püssil peab olema kergesti lülitatav kaitseriiv. Isik võib jahitulirelva soetada, seda omada ja vallata tingimusel, et tal on jahitunnistus.
 
