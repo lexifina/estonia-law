@@ -1,6 +1,6 @@
 # § 33¹. Riikliku järelevalve erisused
 
-(1) Maksu- ja Tolliamet, Tarbijakaitseamet ning valla- ja linnavalitsus võivad korrakaitseseaduse §-des 49 ja 50 sätestatud tingimustel siseneda üksnes tubakatoote ja tubakatootega seonduva toote käitleja valdusse ja avada tema veovahendeid käitleja või tema esindaja juuresolekul.
+(1) Maksu- ja Tolliamet, Tarbijakaitse ja Tehnilise Järelevalve Amet ning valla- ja linnavalitsus võivad korrakaitseseaduse §-des 49 ja 50 sätestatud tingimustel siseneda üksnes tubakatoote ja tubakatootega seonduva toote käitleja valdusse ja avada tema veovahendeid käitleja või tema esindaja juuresolekul.
 
 (2) Korrakaitseorganil on õigus:
 

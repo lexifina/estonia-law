@@ -8,6 +8,6 @@
 
 (4) Käesoleva seaduse §-s 50 nimetatud väärteo kohtuväline menetleja suitsetamisruumile kehtestatud nõuete osas on Terviseamet.
 
-(5) Käesoleva seaduse §-des 39–43 ja 50 nimetatud väärtegude kohtuväline menetleja on Tarbijakaitseamet.
+(5) Käesoleva seaduse §-des 39–43 ja 50 nimetatud väärtegude kohtuväline menetleja on Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (6) Käesoleva seaduse §-s 39 nimetatud väärteo toimepanemise vahetuks objektiks olnud esemele kohaldab kohus, Maksu- ja Tolliamet või Politsei- ja Piirivalveamet konfiskeerimist.
