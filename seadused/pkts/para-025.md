@@ -6,7 +6,7 @@
 
 (3) Lapse emaga abielus oleva mehe andmeid ei kanta isa andmetena rahvastikuregistrisse üksnes perekonnaseaduse §-s 85 nimetatud juhtudel, kui abikaasad on selle kohta esitanud perekonnaseisuasutusele ühise avalduse või kui teine mees on isaduse omaks võtnud. Ühise avalduse võib esitada isiklikult kohale ilmudes või notariaalselt kinnitatuna. Välisriigis elav vanem võib esitada kirjaliku avalduse, millel avaldaja allkirja õigsuse on notariaalselt kinnitanud Eesti konsulaarametnik.
 
-(4) Kui vanem on surnud, esitatakse perekonnaseisuasutusele vanema surma tõendav dokument.
+(4) Kui vanem on surnud, esitatakse perekonnaseisuasutusele vanema surma tõendav dokument juhul, kui vanema surmaandmed ei ole rahvastikuregistrisse kantud.
 
 (5) Kui lapse põlvnemine ei ole perekonnaseaduse kohaselt tuvastatud, jäetakse vanema andmed registrisse kandmata.
 
