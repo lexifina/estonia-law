@@ -18,6 +18,6 @@
 
 (5) Toetatud elamise teenust osutatakse vaimse alaarenguga isikutele ja psüühikahäiretega isikutele eraldi ruumides.
 
-(6) Käesoleva seaduse § 94 lõikes 2 nimetatud tegevusi tuleb toetatud elamise teenust saama suunatud isiku suhtes ellu viia vähemalt kaks tundi nädalas.
+(6) Käesoleva seaduse § 94 lõikes 2 nimetatud tegevusi tuleb toetatud elamise teenust saama suunatud isiku suhtes ellu viia vähemalt kaks tundi nädalas. Teenuseosutaja on kohustatud pidama arvestust tundide üle, millal isikule on toetatud elamise teenust vahetult osutatud.
 
 (7) Toetatud elamise teenuse osutaja tagab ühe täistööajaga tegevusjuhendaja olemasolu kümne toetatud elamise teenust saama suunatud isiku kohta.

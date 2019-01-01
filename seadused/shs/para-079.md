@@ -1,6 +1,6 @@
 # § 79. Kulude hüvitamine erihoolekandeteenuse osutajale
 
-(1) Sotsiaalkindlustusamet kohustub halduslepinguga hüvitama erihoolekandeteenuse osutajale iga kuu erihoolekandeteenuse osutamise kulud esitatud arvete alusel arvel märgitud ulatuses, kuid kõige rohkem käesoleva seaduse § 72 lõike 5 alusel kehtestatud teenuse maksimaalse maksumuse ulatuses, kui:
+(1) Sotsiaalkindlustusamet kohustub lepinguga hüvitama erihoolekandeteenuse osutajale iga kuu erihoolekandeteenuse osutamise kulud esitatud arvete alusel arvel märgitud ulatuses, kuid kõige rohkem käesoleva seaduse § 72 lõike 5 alusel kehtestatud teenuse maksimaalse maksumuse ulatuses, kui:
 
 - 1) teenust osutati Sotsiaalkindlustusameti suunamisotsusega teenuseosutaja poole pöördunud erihoolekandeteenust saama õigustatud isikule;
 
@@ -10,7 +10,7 @@
 
 - 4) isikule osutati suunamisotsuses märgitud teenust selles märgitud tähtaja jooksul.
 
-(1¹) Sotsiaalkindlustusamet võib lisaks käesoleva paragrahvi lõikes 1 sätestatule halduslepingu alusel hüvitada täitmata erihoolekandeteenuse koha kulud erihoolekandeteenuse osutajale, kes osutab teenust kohtumäärusega hoolekandeasutusse paigutatud isikutele. Hüvitamine toimub iga kuu esitatud arvete alusel arvel märgitud ulatuses, kuid kõige rohkem 95 protsenti käesoleva seaduse § 72 lõike 5 alusel kehtestatud teenuse maksimaalsest maksumusest.
+(1¹) Sotsiaalkindlustusamet võib lisaks käesoleva paragrahvi lõikes 1 sätestatule lepingu alusel hüvitada täitmata erihoolekandeteenuse koha kulud erihoolekandeteenuse osutajale, kes osutab teenust kohtumäärusega hoolekandeasutusse paigutatud isikutele. Hüvitamine toimub iga kuu esitatud arvete alusel arvel märgitud ulatuses, kuid kõige rohkem 95 protsenti käesoleva seaduse § 72 lõike 5 alusel kehtestatud teenuse maksimaalsest maksumusest.
 
 (2) Kui erihoolekandeteenust saama suunatud isik ei pöördu teenuseosutaja poole teenuse osutamise alustamiseks käesoleva seaduse § 71 lõigetes 6 ja 7 sätestatud tähtaja jooksul, tasub Sotsiaalkindlustusamet teenuseosutajale selle erihoolekandeteenuse osutamise eest, mida saama isik on suunatud, riigieelarvest makstavat tasu esitatud arve alusel. Tasu makstakse kõige rohkem kolme päeva ulatuses igapäevaelu toetamise teenuse, töötamise toetamise teenuse ja toetatud elamise teenuse puhul, seitsme päeva ulatuses kogukonnas elamise teenuse ja ööpäevaringse erihooldusteenuse puhul ning kümne päeva ulatuses sundravilt või tahtevastaselt ravilt vabaneva ja kohtumäärusega erihoolekandeteenust saama suunatud isiku puhul.
 
@@ -24,6 +24,6 @@
 
 (4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud juhtudel tasutakse teenuseosutajale 95 protsenti käesoleva seaduse § 72 lõike 5 alusel kehtestatud selle teenuse maksimaalsest maksumusest, mida isikule osutati, kuid kõige rohkem arvel märgitud ulatuses.
 
-(5) Arvete esitamise täpsemad tingimused ja kord lepitakse kokku Sotsiaalkindlustusameti ja teenuseosutaja vahel sõlmitud halduslepingus.
+(5) Arvete esitamise täpsemad tingimused ja kord lepitakse kokku Sotsiaalkindlustusameti ja teenuseosutaja vahel sõlmitud lepingus.
 
 (6) Sotsiaalkindlustusameti poolt riigieelarvest makstava tasu maksmise täpsemad tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.

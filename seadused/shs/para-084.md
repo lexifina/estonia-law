@@ -2,7 +2,7 @@
 
 (1) Erihoolekandeteenust saama suunatud isik või tema seaduslik esindaja esitab suunamisotsuses märgitud teenuseosutajale teenuse saamiseks rehabilitatsiooniplaani ärakirja.
 
-(2) Toetatud elamise teenust, kogukonnas elamise teenust või ööpäevaringset erihooldusteenust saama suunatud isik on kohustatud lisaks rehabilitatsiooniplaanile esitama oma terviseseisundi kohta tõendi, milles on märgitud ravi nõudvate somaatiliste haiguste esinemine ning teenuseosutaja nõudmisel ka teave nakkushaiguste esinemise kohta.
+(2) Toetatud elamise teenust, kogukonnas elamise teenust või ööpäevaringset erihooldusteenust saama suunatud isik on kohustatud esitama suunamisotsuses nimetatud teenuseosutajale oma terviseseisundi kohta tõendi, milles on märgitud ravi nõudvate somaatiliste haiguste esinemine ja raviarsti määratud raviskeemid ning teenuseosutaja nõudmise korral ka teave nakkushaiguste esinemise kohta.
 
 (3) Rehabilitatsiooniplaani ärakirja ei tule esitada järgmistel juhtudel:
 

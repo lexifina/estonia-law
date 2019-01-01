@@ -2,7 +2,7 @@
 
 (1) Kui teenust saama õigustatud isikul ei ole käesoleva seaduse § 73 lõigetes 2 ja 4 sätestatut arvestades piisavalt rahalisi vahendeid omaosaluse tasumiseks, hüvitatakse isiku eest riigieelarvega kehtestatud isiku omaosaluse maksimaalsest maksumusest puudujääv osa (edaspidi puudujääv osa) riigieelarvest Sotsiaalkindlustusameti eelarve kaudu, välja arvatud juhul, kui puudujääv osa on väiksem kui 2 eurot kalendrikuus.
 
-(2) Puudujääva osa hüvitamiseks riigieelarvest esitab isik Sotsiaalkindlustusametile taotluse koos erihoolekandeteenuse taotlusega. Erihoolekandeteenust saav isik esitab taotluse Sotsiaalkindlustusametile puudujääva osa hüvitamiseks riigieelarvest.
+(2) Puudujääva osa hüvitamiseks riigieelarvest esitab isik Sotsiaalkindlustusametile taotluse koos erihoolekandeteenuse taotlusega.
 
 (3) Puudujääva osa hüvitamisel riigieelarvest võtab Sotsiaalkindlustusamet aluseks Maksu- ja Tolliameti andmed teenust saama õigustatud isiku suunamise otsusele eelneva kalendrikuu tulude kohta, millest arvestab maha tulumaksu, töötuskindlustusmakse ja kogumispensioni makse, arvestades käesoleva seaduse § 73 lõigetes 2 ja 3 sätestatut.
 

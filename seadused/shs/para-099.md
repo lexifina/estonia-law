@@ -8,4 +8,4 @@
 
 (4) Kogukonnas elamise teenuse osutaja peab tagama § 83 lõike 1 punktis 13 sätestatud nõude täitmise, kui kogukonnas elamise teenust osutatakse rohkem kui kümnele erivajadusega isikule.
 
-(5) Kogukonnas elamise teenuse osutaja tagab ühe tegevusjuhendaja kohalolu kümne teenust saava isiku kohta. Ööajal peab teenuseosutaja tagama ühe tegevusjuhendaja kättesaadavuse kõigi selle teenuseosutaja juures teenust saavate isikute kohta.
+(5) Kogukonnas elamise teenuse osutaja tagab ühe tegevusjuhendaja kohalolu kuni kümne teenust saava isiku kohta väljaspool ööaega vastavalt isikute vajadustele. Ööajal tuleb tagada tegevusjuhendaja kättesaadavus kõigile selle teenuseosutaja juures teenust saavatele isikutele.

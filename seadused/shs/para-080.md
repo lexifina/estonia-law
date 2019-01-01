@@ -4,7 +4,7 @@
 
 - 1) isik ei kasuta teenust kauem kui kaks kuud järjest, välja arvatud statsionaarse tervishoiuteenuse osutamise korral;
 
-- 2) teenuseosutaja ja Sotsiaalkindlustusameti vahel sõlmitud haldusleping lõpeb ning samad pooled ei sõlmi sama erihoolekandeteenuse osutamiseks uut halduslepingut või
+- 2) teenuseosutaja ja Sotsiaalkindlustusameti vahel sõlmitud leping lõpeb ning samad pooled ei sõlmi sama erihoolekandeteenuse osutamiseks uut lepingut või
 
 - 3) Sotsiaalkindlustusamet on tunnistanud kehtetuks käesoleva seaduse § 70 lõikes 4 nimetatud otsuse.
 
