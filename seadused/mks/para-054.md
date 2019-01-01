@@ -8,6 +8,8 @@
 
 (2) Dokumendi e-maksuametis kättesaadavaks tegemise kohta saadetakse dokumendi adressaadile sellekohane teade tema elektronposti aadressil või lühisõnumiga mobiiltelefoni numbril.
 
+(2¹) Maksukohustuslase taotluse alusel antud automaatse haldusakti ja dokumendi kättetoimetamise ajaks loetakse dokumendi andmise hetk. Maksuhaldur teeb maksukohustuslase taotluse alusel koostatud automaatse haldusakti või dokumendi e-maksuameti kaudu kättesaadavaks viivitamata. Maksukohustuslase nõusolekul kättetoimetamise kohta teadet ei saadeta.
+
 (3) Elektronposti aadressil saadetud dokument loetakse kättetoimetatuks, kui adressaat saadab kinnituse dokumendi kättesaamise kohta. E-maksuametisse üleslaaditud dokument loetakse kättetoimetatuks selle avamisel, dokumendi kättetoimetamise registreerib infosüsteem automaatselt.
 
 (4) Elektrooniliselt kättesaadavaks tehtud dokument toimetatakse kätte ka posti teel, kui:

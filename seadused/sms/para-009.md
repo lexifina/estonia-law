@@ -48,6 +48,8 @@
 
 - 2) tagastama enammakstud sotsiaalmaksu summa maksustamisperioodile järgneva aasta 1. oktoobriks füüsilisest isikust ettevõtja poolt maksudeklaratsioonil näidatud pangakontole, välja arvatud maksukorralduse seaduses ettenähtud juhtudel.
 
+(6¹) Maksuteadet ei väljastata elektrooniliselt esitatud deklaratsiooni puhul. Maksuhaldur avaldab maksuarvestuse Maksu- ja Tolliameti e-teenuse keskkonnas „e-maksuamet/e-toll” ning teavitab kohustuste tekkimise tähtpäevast ja võimalusest tutvuda maksuarvestusega keskkonnas „e-maksuamet/e-toll”.
+
 (7) Maksudeklaratsioonide vormid ja täitmise korra ning maksu arvestamise korra kehtestab valdkonna eest vastutav minister.
 
 (8) Asutuse töötajate, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, sotsiaalmaksu arvestust peetakse valdkonna eest vastutava ministri määrusega kehtestatud korras.

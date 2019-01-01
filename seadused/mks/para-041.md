@@ -4,4 +4,4 @@
 
 (2) Kui käesoleva paragrahvi lõike 1 alusel vastutab mitu isikut, vastutavad nad kohustuste täitmise eest solidaarselt.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud vastutus ei lõpe maksukohustuse lõppemisega, kuid pärast maksukohustuse lõppemist nõutakse maksuvõlg sisse tsiviilhagi esitamise teel.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud vastutus ei lõpe maksukohustuse lõppemisega, kuid pärast maksukohustuse lõppemist nõutakse maksuvõlg sisse tsiviilhagi või avalik-õigusliku nõudeavalduse esitamise teel.

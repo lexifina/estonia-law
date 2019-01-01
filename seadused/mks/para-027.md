@@ -18,9 +18,9 @@
 
 - 3) andmeid maksumaksja residentsuse kohta;
 
-- 4) maksuvõlgade suuruse ja tekkimise aja;
+- 4) maksuvõlgade ning tähtajaks tasumata käesoleva seaduse § 31 lõike 1 punktis 4 ja § 128 lõikes 4 nimetatud kohustuste suuruse ja tekkimise aja, kui kõikide kohustuste summa kokku ületab 100 eurot, arvestamata haldusaktiga kindlaksmääramata intressi;
 
-- 5) ajatatud maksuvõla suuruse, andmed maksuvõla ajatamiseks esitatud tagatise kohta ja maksuvõla tasumise ajakava kestuse;
+- 5) ajatatud maksuvõla ning käesoleva seaduse § 31 lõike 1 punktis 4 ja § 128 lõikes 4 nimetatud kohustuste suuruse, andmed ajatamiseks esitatud tagatiste kohta ja kohustuste täitmise ajakava kestuse;
 
 - 6) kohtulahendit maksuvaidluses või resolutsiooni vaide lahendamise kohta, mille peale kohtusse kaebuse esitamise tähtaeg on kaebust esitamata möödunud;
 
@@ -36,7 +36,7 @@
 
 - 12) ettevõtlustulu lihtsustatud maksustamise seaduse tähenduses ettevõtlustulu maksu maksja kohta töötamise registrisse kantud andmeid.
 
-(2) Maksukohustuse määramise korral maksuhalduri poolt on maksuvõla avalikustamine lubatud pärast haldusakti täitmise tähtpäeva saabumist ja kui haldusakti täitmist ei ole peatatud. Haldusakti vaidlustamise korral tehakse avaldatud maksuvõla juurde sellekohane märge maksukohustuslase taotlusel või ilma taotluseta, kui maksuhaldur on vaidlustamisest muul viisil teada saanud.
+(2) Maksuhalduri haldusaktist ja jõustunud kohtulahendist tuleneva kohustuse korral on maksuvõla ning käesoleva seaduse § 31 lõike 1 punktis 4 ja § 128 lõikes 4 nimetatud kohustuste suurus ja tekkimise aeg lubatud avalikustada pärast kohustuse täitmise tähtpäeva saabumist, kui selle täitmist ei ole peatatud. Kui maksukohustuslane on kohustuse täitmise aluseks oleva haldusakti vaidlustanud, tehakse tema taotlusel sellekohane märge avaldatavate andmete juurde. Ilma maksukohustuslase taotluseta tehakse vastav märge avaldatavate andmete juurde juhul, kui maksuhaldur on vaidlustamisest muul viisil teada saanud.
 
 (3) Maksuhaldur avaldab oma veebilehel maksukohustuslase kvartali jooksul tasutud maksusummad summeeritult kvartalile järgneva kuu 10. kuupäevaks järgmiselt:
 

@@ -6,7 +6,7 @@
 
 (3) Kui maksuhaldur on vastavalt käesoleva seaduse § 107 lõikes 3 sätestatule määranud maksukohustuslasele tähtaja täiendavate dokumentide esitamiseks, ei arvestata maksukohustuslase kasuks intressi, alates vastavasisulise otsuse kättetoimetamise päevast kuni täiendavate dokumentide esitamise päevani.
 
-(4) Maksukohustuslane võib taotleda käesoleva paragrahvi lõigetes 1 ja 2 nimetatud intressi maksmist kahe aasta jooksul, arvates:
+(4) Kui maksuhaldur ei ole käesoleva paragrahvi lõigetes 1 ja 2 nimetatud intressi kandnud omal algatusel maksukohustuslase ettemaksukonto arvestusse, võib maksukohustuslane seda taotleda kahe aasta jooksul arvates:
 
 - 1) maksuotsuse või tagastusnõude täitmisest keeldumise kohta tehtud otsuse muutmise või kehtetuks tunnistamise otsuse jõustumise päevast;
 
