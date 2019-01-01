@@ -24,7 +24,7 @@
 
 - 6) perioodi 2004–2006 struktuuritoetuse seaduse § 14 lõikes 3 ja perioodi 2007–2013 struktuuritoetuse seaduse § 11 lõikes 2, § 20 lõikes 3, § 36 lõigetes 3 ja 4 ning § 38 lõikes 1 nimetatud haldusleping;
 
-- 7) sotsiaalhoolekande seaduse § 77 lõikes 1 nimetatud haldusleping;
+- 7) [Kehtetu]
 
 - 7¹)
 
@@ -64,7 +64,13 @@
 
 - 24) ühistranspordiseaduse § 15 lõikes 2 nimetatud haldusleping;
 
-- 25) liiklusseaduse § 190⁴ lõikes 3 nimetatud haldusleping, kui ei ole tegemist riigihankelepinguga.
+- 25) liiklusseaduse § 190⁴ lõikes 3 nimetatud haldusleping, kui ei ole tegemist riigihankelepinguga;
+
+- 26) rakkude, kudede ja elundite hankimise, käitlemise ja siirdamise seaduse § 7 lõikes 1 nimetatud haldusleping;
+
+- 27) atmosfääriõhu kaitse seaduse § 30 lõikes 5, § 121 lõikes 1, §-s 143, § 184 lõikes 1 ja §-s 190 nimetatud halduslepingud;
+
+- 28 ) keskkonnaseire seaduse § 5 lõike 2 punktis 3 nimetatud haldusleping.
 
 (2) Riigihanke korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
