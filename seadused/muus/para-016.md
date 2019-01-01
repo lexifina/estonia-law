@@ -8,4 +8,4 @@
 
 (4) Andmesubjekti nõudel lõpetatakse museaalis või seda kirjeldavates andmetes sisalduvate isikuandmete üldsusele kättesaadavaks tegemine muuseumide andmekogus.
 
-(5) Kui jõustub kohtuotsus või haldusakt, millega keelatakse museaali levitamine või üldsusele kättesaadavaks tegemine, võib isik teadus- ja õppetöö eesmärgil taotleda juurdepääsu muuseumi kaudu, kelle muuseumikogusse museaal kuulub. Juurdepääsuõiguse andmise otsustab muuseumi juht, avalik-õigusliku isiku muuseumi asutaja määratud isik või otsustuskogu, kes hindab otsuse tegemisel taotluse põhjendatust, juurdepääsu vajadust ning üldsusele levitamise keelamise põhjust.
+(5) Kui jõustub kohtuotsus või haldusakt, millega keelatakse museaali levitamine või üldsusele kättesaadavaks tegemine, võib isik teadus- ja õppetöö eesmärgil taotleda juurdepääsu muuseumi kaudu, kelle muuseumikogusse museaal kuulub. Juurdepääsuõiguse andmise otsustab muuseumi juht, avalik-õigusliku isiku muuseumi asutaja määratud isik või otsustuskogu, kes hindab otsustamisel taotluse põhjendatust, juurdepääsu vajadust ning üldsusele levitamise keelamise põhjust.

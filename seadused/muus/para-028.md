@@ -6,7 +6,7 @@
 
 - 2) sissetuleva näituse korral alates hetkest, kui näitus antakse välisriigis üle vedajale, kuni hetkeni, kui vedaja annab välisriiki tagastatava näituse üle selle kasutamiseks andnud välisriigi asutusele või isikule.
 
-(2) Näituse kahjuhüvitise tagamise otsuses võib määrata, et tagatava näituse kahjuhüvitisega kaetakse üksnes osa näituse koosseisust, väärtusest, eksponeerimise või vedamise perioodist, territooriumist või riskidest ning tagamata osa tuleb tagada võlaõigusseaduse kohaselt sõlmitava kindlustuslepingu kohaselt.
+(2) Näituse kultuuriloolist olulisust, tagatava kahjuhüvitise tavapäratult suurt hinda või võlaõigusseaduse alusel sõlmitava kindlustuslepingu või välisriigi samaväärse õiguse kohaselt antava garantii olemasolu arvestades võib kahjuhüvitise tagamise otsustamisel määrata, et tagatava kahjuhüvitisega kaetakse üksnes osa näituse koosseisust, väärtusest, eksponeerimise või vedamise perioodist või territooriumist. Kui tagamata kahjuhüvitise osa ei ole kaetud välisriigi samaväärse õiguse kohaselt antava garantiiga, tuleb see tagada võlaõigusseaduse alusel sõlmitava kindlustuslepinguga.
 
 (3) Iga-aastases riigieelarve seaduses:
 
