@@ -28,7 +28,7 @@
 
 (5) Tegevusjuhendaja, kes osutab ööpäevaringset erihooldusteenust vahetult kohtumäärusega hoolekandeasutusse paigutatud isikule, peab lisaks käesoleva paragrahvi lõigetes 1 ja 3 nimetatud nõuete täitmisele olema läbinud käesoleva paragrahvi lõike 7 alusel kehtestatud kava kohase täienduskoolituse tööks suurema ohtlikkusastmega isikutega.
 
-(6) Tegevusjuhendaja, kes osutab ööpäevaringset erihooldusteenust vahetult sügava liitpuudega või ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega isikule, peab lisaks käesoleva paragrahvi lõigetes 1 ja 3 nimetatud nõuete täitmisele olema läbinud käesoleva paragrahvi lõike 7 alusel kehtestatud kava kohase täienduskoolituse tööks sügava liitpuudega või ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega isikuga.
+(6) Tegevusjuhendaja, kes osutab ööpäevaringset erihooldusteenust vahetult sügava liitpuudega või ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega isikule, peab lisaks käesoleva paragrahvi lõigetes 1 ja 3 nimetatud nõuete täitmisele olema läbinud lõike 7 alusel kehtestatud kava kohase täienduskoolituse tööks sügava liitpuudega või ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega isikuga või omama kutseseaduse alusel antud hooldustöötaja kutset.
 
 (7) Käesoleva paragrahvi lõigetes 1, 4, 5 ja 6 nimetatud koolituse ja täienduskoolituse kavad, sealhulgas koolituste täpsustatud mahud ja sisu, praktilise väljaõppe läbimise ja lõputöö koostamise kohustuse ning õppe lõpetamise tingimused, kehtestab valdkonna eest vastutav minister määrusega.
 

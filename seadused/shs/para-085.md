@@ -8,4 +8,4 @@
 
 - 2) isiku vajadustele vastavate tegevuste elluviimise ajakava ja kirjeldust ning teenuseosutaja hinnangut tegevuste elluviimise kohta vähemalt üks kord kvartalis.
 
-(3) Tegevusplaan koostatakse isikule erihoolekandeteenuse osutamise ajaks ning vaadatakse üle ja vajaduse korral täpsustatakse vähemalt üks kord aastas.
+(3) Tegevusplaan koostatakse isikule erihoolekandeteenuse osutamise ajaks. Üks kord aastas koostatakse eelneva 12 kuu kohta kirjalik hinnang tegevusplaanis nimetatud tegevuste täitmise ja eesmärkide saavutamise kohta. Vajaduse korral täiendatakse või muudetakse tegevusplaani.

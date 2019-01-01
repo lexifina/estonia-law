@@ -89,3 +89,7 @@
 (36) 2018. aastal ei tehta riigieelarvest kohaliku omavalitsuse üksusele väljamakseid vajaduspõhise peretoetuse menetlemise ja väljamaksmise kulude hüvitamiseks.
 
 (37) Kohaliku omavalitsuse üksus võib 2018. aastal hüvitatud vajaduspõhise peretoetuse maksmise kulude jääki kasutada toimetulekutoetuse maksmiseks. Alates 2019. aastast võetakse riigieelarvest kohaliku omavalitsuse üksusele toimetulekutoetuse maksmise kulude hüvitamisel arvesse ka vajaduspõhise peretoetuse maksmise kulude jääk.
+
+(38) Sotsiaalkindlustusamet hüvitab kohaliku omavalitsuse üksusele väljaspool kodu osutatava üldhooldusteenuse kulud, kui teenust osutatakse isikutele, kes on suunatud ööpäevaringset erihooldusteenust saama enne 2001. aasta 1. jaanuari ja kelle rahvastikuregistrisse kantud elukohaks on erihoolekandeteenuse osutaja tegevuskoht vähemalt kohaliku omavalitsuse üksuse täpsusega ning kellele ei jätkata riigieelarvest rahastatava erihoolekandeteenuse osutamist. Kulude hüvitamise tingimused ja määra kehtestab Sotsiaalkindlustusameti peadirektor käskkirjaga.
+
+(39) Kohaliku omavalitsuse üksus peab käesoleva paragrahvi lõikes 38 nimetatud isikute puhul lähtuma väljaspool kodu osutatava üldhooldusteenuse eest tasu võtmisel käesoleva seaduse § 73 lõigetes 2–4 sätestatud põhimõtetest.
