@@ -14,9 +14,15 @@
 
 - 4) seoses relvaloa või relvakandmisloa kehtivuse lõppemisega tervisetõend.
 
+(3¹) Kui kehtivuse lõppemise tõttu vahetatakse relvaluba, millel on märgitud relva otstarbena üksnes turvalisuse tagamine (enese ja vara kaitseks), peab isik sooritama käesoleva seaduse § 35 lõikes 5 nimetatud tulirelva käsitsemise katse.
+
+(3²) Enne käesoleva seaduse § 35 lõikes 5 nimetatud tulirelva käsitsemise katse sooritamist peab isik tasuma riigilõivu.
+
 (4) Enne relvaloa või relvakandmisloa vahetamist peab relvaloa omaja tasuma riigilõivu.
 
 (5) Käesoleva paragrahvi lõike 3 punktis 4 sätestatud nõue ei laiene käesoleva seaduse § 35 lõike 7 punktides 1 ja 2 nimetatud isikule relva kandmise õigust tõendava dokumendi ja tervisetõendi või tervisenõuetele vastavuse kohta ametiasutuse kinnituse esitamisel. Tervisenõuetele vastavust kinnitavas dokumendis peab olema märgitud selle kehtivusaeg.
+
+(5¹) Käesoleva paragrahvi lõikes 3¹ sätestatud nõue ei laiene käesoleva seaduse § 35 lõike 7 punktides 1–3 nimetatud isikutele relva kandmise õigust tõendava dokumendi esitamisel.
 
 (6) Käesoleva paragrahvi lõikes 3 nimetatud dokumendid tuleb Politsei- ja Piirivalveametile esitada:
 
