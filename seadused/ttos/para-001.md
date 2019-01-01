@@ -1,8 +1,8 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus sätestab töötajate ja ametnike (edaspidi töötaja) tööle esitatavad töötervishoiu ja tööohutuse nõuded, tööandja ja töötaja õigused ja kohustused tervisele ohutu töökeskkonna loomisel ja tagamisel, töötervishoiu ja tööohutuse korralduse ettevõtte ja riigi tasandil, vaidemenetluse korra ning vastutuse töötervishoiu ja tööohutuse nõuete rikkumise eest.
+(1) Käesolev seadus sätestab töötajate ja ametnike (edaspidi töötaja) tööle esitatavad töötervishoiu ja tööohutuse nõuded, tööandja ja töötaja õigused ja kohustused tervisele ohutu töökeskkonna loomisel ja tagamisel, töötervishoiu ja tööohutuse korralduse ettevõtte ja riigi tasandil ning vastutuse töötervishoiu ja tööohutuse nõuete rikkumise eest.
 
-(2) Käesolevat seadust kohaldatakse kaitseväelaste ja asendusteenistujate teenistustingimuste ning Politsei- ja Piirivalveameti, Kaitsepolitseiameti ja päästeasutuste töötajate töö kohta niivõrd, kuivõrd eriseadustega või nende alusel kehtestatud õigusaktidega ei ole sätestatud teisiti.
+(2) Käesolevat seadust kohaldatakse kaitseväelaste ja asendusteenistujate teenistustingimuste ning Politsei- ja Piirivalveameti, julgeolekuasutuste ja päästeasutuste töötajate töö kohta niivõrd, kuivõrd eriseadustega või nende alusel kehtestatud õigusaktidega ei ole sätestatud teisiti.
 
 (3) Käesolevat seadust kohaldatakse ka:
 

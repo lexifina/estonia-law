@@ -14,7 +14,7 @@
 
 - 6) kohe teatama tööandjale või tema esindajale ja töökeskkonnavolinikule õnnetusjuhtumist või selle tekkimise ohust, tööõnnetusest või tööülesande täitmist takistavast tervisehäirest ning kõikidest kaitsesüsteemide puudustest;
 
-- 7) täitma tööandja, töökeskkonnaspetsialisti, töötervishoiuarsti, tööinspektori ja töökeskkonnavoliniku töötervishoiu- ja tööohutusalase korralduse;
+- 7) täitma tööandja, töökeskkonnaspetsialisti, töökeskkonnavoliniku, töötervishoiuarsti ja Tööinspektsiooni töötervishoiu- ja tööohutusalaseid juhiseid;
 
 - 8) kasutama töövahendeid ja ohtlikke kemikaale nõuetekohaselt;
 
@@ -30,7 +30,7 @@
 
 - 1) nõuda tööandjalt töötervishoiu ja tööohutuse nõuetele vastavaid töötingimusi ning ühis- ja isikukaitsevahendeid;
 
-- 2) saada teavet töökeskkonna ohuteguritest, töökeskkonna riskianalüüsi tulemustest, tervisekahjustuste vältimiseks rakendatavatest abinõudest, tervisekontrolli tulemustest ja tööinspektori ettekirjutusest tööandjale;
+- 2) saada teavet töökeskkonna ohuteguritest, töökeskkonna riskianalüüsi tulemustest, tervisekahjustuste vältimiseks rakendatavatest abinõudest, tervisekontrolli tulemustest ja Tööinspektsiooni ettekirjutusest tööandjale;
 
 - 3) tõsise ja vältimatu õnnetusohu korral peatada töö ning lahkuda oma töökohalt või ohualalt;
 
@@ -42,4 +42,4 @@
 
 - 6) saada tööst põhjustatud tervisekahjustuse eest hüvitist võlaõigusseaduses sätestatud ulatuses;
 
-- 7) pöörduda töökeskkonnavoliniku, töökeskkonnanõukogu liikmete, töötajate usaldusisiku ja tegevuskohajärgse tööinspektori poole, kui tema arvates tööandja poolt rakendatavad abinõud ja antud vahendid ei taga töökeskkonna ohutust.
+- 7) pöörduda töökeskkonnavoliniku, töökeskkonnanõukogu liikmete ja teiste töötajate esindajate ning Tööinspektsiooni poole, kui tema arvates tööandja poolt rakendatavad abinõud ja antud vahendid ei taga töökeskkonna ohutust.

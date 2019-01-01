@@ -12,42 +12,42 @@
 
 - 5) korraldama uue töökeskkonna riskianalüüsi, kui töötingimused on muutunud, töövahendeid või tehnoloogiat on vahetatud või uuendatud, kui on ilmnenud uued andmed ohuteguri mõju kohta inimese tervisele, kui õnnetuse või ohtliku olukorra tõttu on riskitase esialgse tasemega võrreldes muutunud või kui töötervishoiuarst on tervisekontrolli käigus tuvastanud töötaja tööga seotud haigestumise;
 
-- 5¹) tagama, et ohualal töötab ainult asjakohase erijuhendamise või eriväljaõppe saanud töötaja või tööd tehakse sellise töötaja järelevalve all;
+- 5¹) tagama, et ohualal töötab ainult asjakohase juhendamise ja väljaõppe saanud töötaja või tööd tehakse sellise töötaja järelevalve all;
 
 - 5²) teavitama alaealist ja alla 15-aastase alaealise seaduslikku esindajat alaealise tööga seotud riskidest ning tema ohutuse ja tervise kaitseks rakendatud abinõudest;
 
-- 6) teavitama töötajaid töökeskkonnavolinike, töökeskkonnanõukogu liikmete ja töötajate usaldusisikute kaudu ohuteguritest, töökeskkonna riskianalüüsi tulemustest ning tervisekahjustuste vältimiseks rakendatavatest abinõudest;
+- 6) teavitama töötajaid, töökeskkonnanõukogu, töökeskkonnavolinikke ja teisi töötajate esindajaid ohuteguritest, töökeskkonna riskianalüüsi tulemustest ning tervisekahjustuste vältimiseks rakendatavatest abinõudest;
 
 - 6¹) rakendama töötaja tervisekahjustuse vältimiseks ja käesoleva seaduse §-des 6–9 loetletud töökeskkonna ohutegurite mõju neutraliseerimiseks töö- ja kollektiivlepingutes sätestatud abinõusid;
 
 - 6²) korraldama töötervishoiuteenuste osutamist ja kandma sellega seotud kulud;
 
-- 7) korraldama käesolevas või muudes seadustes või nende alusel kehtestatud õigusaktidega sätestatud korras tervisekontrolli töötajatele, kelle tervist võib tööprotsessi käigus mõjutada töökeskkonna ohutegur või töö laad, ning kandma sellega seotud kulud. Töötajate tervisekontrolli korra kehtestab valdkonna eest vastutav minister;
+- 7) korraldama töötaja tervisekontrolli;
 
-- 7¹) korraldama valdkonna eest vastutava ministri poolt käesoleva lõike punkti 7 alusel kehtestatud korras tervisekontrolli öötöötajatele nii enne öötööle asumist kui ka regulaarsete vaheaegade järel töötamise ajal ja kandma sellega seotud kulud;
+- 7¹) [Kehtetu]
 
-- 8) määrama ettevõttes esmaabi andmiseks töötajad, võttes arvesse ettevõtte suurust ja jagunemist struktuuriüksusteks, ning korraldama neile oma kulul väljaõppe. Ettevõtte mitme territoriaalselt eraldatud struktuuriüksuse või vahetustega töö korral peab igas struktuuriüksuses või vahetuses olema kohal vähemalt üks esmaabiväljaõppe läbinud töötaja;
+- 8) tagama töötajale esmaabi ja esmaabivahendite kättesaadavuse töökohal;
 
-- 9) tagama kõigile töötajatele esmaabivahendite kättesaadavuse. Esmaabivahendeid tuleb hoida nõuetekohaselt märgistatud ja kergesti juurdepääsetavas kohas;
+- 9) [Kehtetu]
 
 - 10) viima töötaja töö- ja teenistussuhteid reguleerivates seadustes sätestatud korras tema nõudmisel ja arsti otsuse alusel ajutiselt või alaliselt teisele tööle või kergendama ajutiselt tema töötingimusi;
 
 - 11) oma kulul andma töötajale isikukaitsevahendid, tööriietuse ning puhastus- ja pesemisvahendid, kui töö laad seda nõuab, ning korraldama töötajale isikukaitsevahendi kasutamise väljaõppe;
 
-- 12) tutvustama töötajale töötervishoiu ja tööohutuse nõudeid ning kontrollima nende täitmist;
+- 12) kontrollima töötervishoiu ja tööohutuse nõuete täitmist;
 
-- 13) korraldama töötajale enne tööleasumist või töö vahetamist töökohale ja ametile vastava tööohutus- ja töötervishoiualase juhendamise ja väljaõppe. Juhendamist või väljaõpet tuleb korrata, kui töövahendeid või tehnoloogiat vahetatakse või uuendatakse;
+- 13) korraldama töötaja juhendamise ja väljaõppe;
 
-- 14) koostama ja kinnitama ohutusjuhendi tehtava töö ja kasutatava töövahendi kohta ning andma töötajale juhised keskkonna saastamisest hoidumiseks;
+- 14) koostama ohutusjuhendi tehtava töö ja kasutatava töövahendi kohta;
 
 - 15) kõrvaldama töölt alkoholi-, narkootilises või toksilises joobes või psühhotroopse aine mõju all oleva töötaja;
 
 - 16) [Kehtetu]
 
-- 17) teavitama Tööinspektsiooni kohalikku asutust kirjalikult või Tööinspektsiooni kliendiportaali kaudu kirjalikku taasesitamist võimaldavas vormis oma tegevuse alustamisest või tegevusala muutmisest;
+- 17) [Kehtetu]
 
-- 18) tegema tööinspektori või Tööinspektsiooni kohaliku asutuse juhataja või tema asetäitja (edaspidi tööinspektor) ettekirjutuse teatavaks töötajale, töökeskkonnavolinikule või töötajate usaldusisikule, töökeskkonnanõukogu liikmetele ja töökeskkonnaspetsialistile;
+- 18) tegema Tööinspektsiooni ettekirjutuse teatavaks töötajatele, töökeskkonnaspetsialistile, töökeskkonnanõukogule, töökeskkonnavolinikele ja teistele töötajate esindajatele;
 
-- 19) täitma tööinspektori ettekirjutuse tähtaegselt ja teavitama tööinspektorit kirjalikult või Tööinspektsiooni kliendiportaali kaudu kirjalikku taasesitamist võimaldavas vormis selle täitmisest.
+- 19) täitma Tööinspektsiooni ettekirjutuse tähtpäevaks ja teavitama selle täitmisest Tööinspektsiooni kliendiportaali kaudu või kirjalikku taasesitamist võimaldavas vormis.
 
 (2) Tööandjal on õigus kehtestada ettevõttes õigusaktides ettenähtust rangemaid töötervishoiu ja tööohutuse nõudeid.
