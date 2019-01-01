@@ -26,9 +26,9 @@
 
 - 4) ärisaladust.
 
-(7) Kui käesolevas paragrahvis sätestatud õiguste ja kohustustega seoses tekib vaidlus, on mõlemal poolel õigus pöörduda vaidluse lahendamiseks Tehnilise Järelevalve Ameti poole, esitades selleks kirjaliku avalduse ja tasudes riigilõivu riigilõivuseaduses sätestatud korras.
+(7) Kui käesolevas paragrahvis sätestatud õiguste ja kohustustega seoses tekib vaidlus, on mõlemal poolel õigus pöörduda vaidluse lahendamiseks Tarbijakaitse ja Tehnilise Järelevalve Ameti poole, esitades selleks kirjaliku avalduse ja tasudes riigilõivu riigilõivuseaduses sätestatud korras.
 
-(8) Tehnilise Järelevalve Amet teeb vaidluse lahendamiseks otsuse kahe kuu jooksul kirjaliku avalduse saamisest arvates. Põhjendatud juhul võib Tehnilise Järelevalve Amet pikendada vaidluse lahendamise aega mõistliku aja võrra.
+(8) Tarbijakaitse ja Tehnilise Järelevalve Amet teeb vaidluse lahendamiseks otsuse kahe kuu jooksul kirjaliku avalduse saamisest arvates. Põhjendatud juhul võib Tarbijakaitse ja Tehnilise Järelevalve Amet pikendada vaidluse lahendamise aega mõistliku aja võrra.
 
 (9) Käesolevas paragrahvis sätestatut ei kohaldata füüsilisele taristule, mis ei ole sidevõrgu kasutuselevõtuks tehniliselt sobiv, ega riigikaitselisele ja julgeolekuasutuse ehitisega seotud füüsilisele taristule.
 

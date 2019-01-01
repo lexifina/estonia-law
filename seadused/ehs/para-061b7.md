@@ -10,9 +10,9 @@
 
 - 3) taotlus esitatakse vähemalt üks kuu enne seda, kui kohaliku omavalitsuse üksusele esitatakse ehitusteatis või ehitusloa saamiseks lõplik ehitusprojekt.
 
-(3) Kui ehitamise ühises teostamises ei jõuta kokkuleppele ühe kuu jooksul käesoleva paragrahvi lõikes 1 nimetatud taotluse esitamisest arvates, on mõlemal poolel õigus pöörduda vaidluse lahendamiseks Tehnilise Järelevalve Ameti poole, esitades selleks kirjaliku avalduse ja tasudes riigilõivu riigilõivuseaduses sätestatud korras.
+(3) Kui ehitamise ühises teostamises ei jõuta kokkuleppele ühe kuu jooksul käesoleva paragrahvi lõikes 1 nimetatud taotluse esitamisest arvates, on mõlemal poolel õigus pöörduda vaidluse lahendamiseks Tarbijakaitse ja Tehnilise Järelevalve Ameti poole, esitades selleks kirjaliku avalduse ja tasudes riigilõivu riigilõivuseaduses sätestatud korras.
 
-(4) Tehnilise Järelevalve Amet teeb vaidluse lahendamiseks otsuse kahe kuu jooksul kirjaliku avalduse saamisest arvates. Vajaduse korral määrab Tehnilise Järelevalve Amet otsusega ehitamise ühise teostamise tingimused. Põhjendatud juhul võib Tehnilise Järelevalve Amet pikendada vaidluse lahendamise aega mõistliku aja võrra.
+(4) Tarbijakaitse ja Tehnilise Järelevalve Amet teeb vaidluse lahendamiseks otsuse kahe kuu jooksul kirjaliku avalduse saamisest arvates. Vajaduse korral määrab Tarbijakaitse ja Tehnilise Järelevalve Amet otsusega ehitamise ühise teostamise tingimused. Põhjendatud juhul võib Tarbijakaitse ja Tehnilise Järelevalve Amet pikendada vaidluse lahendamise aega mõistliku aja võrra.
 
 (5) Käesolevas paragrahvis sätestatut ei kohaldata ehitamisele, mille teostamiseks ei ole vaja esitada ehitusteatist ega saada ehitusluba, samuti riigikaitselise või julgeolekuasutuse ehitisega seotud füüsilisele taristule.
 

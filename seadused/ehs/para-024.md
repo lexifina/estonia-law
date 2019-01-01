@@ -32,7 +32,7 @@
 
 (3) Kui isik on omandanud töö eripärale vastava kvalifikatsiooni välisriigis, ei pea ta oma kvalifikatsiooni tõendama kutseseaduse kohase kutsega või muu õigusakti kohase pädevustunnistusega. Välisriigis omandatud kvalifikatsiooni vastavust käesolevast seadustikust tulenevatele nõuetele hindab ja tõendab välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt:
 
-- 1) Tehnilise Järelevalve Amet;
+- 1) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
 - 2) Maanteeamet teede ehituse valdkonnas ja liiklusohutuse auditi tegevusalal;
 

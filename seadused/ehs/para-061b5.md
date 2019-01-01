@@ -22,8 +22,8 @@
 
 - 7) see ohustab riigi julgeolekut.
 
-(5) Kui võrguvaldaja keeldub juurdepääsu andmisest või kahe kuu jooksul käesoleva paragrahvi lõikes 2 nimetatud taotluse kättesaamise kuupäevast arvates ei jõuta kokkuleppele juurdepääsu konkreetsetes tingimustes, on mõlemal poolel õigus pöörduda vaidluse lahendamiseks Tehnilise Järelevalve Ameti poole, esitades selleks kirjaliku avalduse ja tasudes riigilõivu riigilõivuseaduses sätestatud korras.
+(5) Kui võrguvaldaja keeldub juurdepääsu andmisest või kahe kuu jooksul käesoleva paragrahvi lõikes 2 nimetatud taotluse kättesaamise kuupäevast arvates ei jõuta kokkuleppele juurdepääsu konkreetsetes tingimustes, on mõlemal poolel õigus pöörduda vaidluse lahendamiseks Tarbijakaitse ja Tehnilise Järelevalve Ameti poole, esitades selleks kirjaliku avalduse ja tasudes riigilõivu riigilõivuseaduses sätestatud korras.
 
-(6) Tehnilise Järelevalve Amet teeb vaidluse lahendamiseks otsuse nelja kuu jooksul kirjaliku avalduse saamisest arvates. Vajaduse korral määrab Tehnilise Järelevalve Amet oma otsusega võrguvaldaja füüsilisele taristule juurdepääsu tingimused. Põhjendatud juhul võib Tehnilise Järelevalve Amet pikendada vaidluse lahendamise aega mõistliku aja võrra.
+(6) Tarbijakaitse ja Tehnilise Järelevalve Amet teeb vaidluse lahendamiseks otsuse nelja kuu jooksul kirjaliku avalduse saamisest arvates. Vajaduse korral määrab Tarbijakaitse ja Tehnilise Järelevalve Amet oma otsusega võrguvaldaja füüsilisele taristule juurdepääsu tingimused. Põhjendatud juhul võib Tarbijakaitse ja Tehnilise Järelevalve Amet pikendada vaidluse lahendamise aega mõistliku aja võrra.
 
-(7) Tehnilise Järelevalve Amet peab käesoleva paragrahvi lõikes 6 sätestatud tingimuste määramisel arvestama, et juurdepääsu pakkujal on võimalus saada tagasi oma füüsilisele taristule juurdepääsu pakkumisega seotud kulud, võttes arvesse kõiki asjassepuutuvaid asjaolusid.
+(7) Tarbijakaitse ja Tehnilise Järelevalve Amet peab käesoleva paragrahvi lõikes 6 sätestatud tingimuste määramisel arvestama, et juurdepääsu pakkujal on võimalus saada tagasi oma füüsilisele taristule juurdepääsu pakkumisega seotud kulud, võttes arvesse kõiki asjassepuutuvaid asjaolusid.

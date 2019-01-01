@@ -4,7 +4,7 @@ Käesoleva seadustiku §-des 134–140 sätestatud väärtegude kohtuväline men
 
 - 1) linna- või vallavalitsus;
 
-- 2) Tehnilise Järelevalve Amet;
+- 2) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
 - 3) Keskkonnainspektsioon;
 
