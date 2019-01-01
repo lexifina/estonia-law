@@ -1,3 +1,3 @@
-# § 26. Digitaalallkirja seaduse kehtetuks tunnistamine
+# § 26.
 
-Digitaalallkirja seadus tunnistatakse kehtetuks.
+–
