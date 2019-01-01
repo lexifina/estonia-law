@@ -18,7 +18,7 @@
 
 - 6) lubjakivi – 0,83 ja 5,11 eurot kuupmeetri eest;
 
-- 7) põlevkivi – 0,275 ja 6,39 eurot tonni eest;
+- 7) põlevkivi – 0,275 ja 10 eurot tonni eest;
 
 - 8) savi – 0,51 ja 1,91 eurot kuupmeetri eest;
 
@@ -44,4 +44,4 @@
 
 (9¹) Käesoleva paragrahvi lõikes 9 sätestatud tasu maksmise kohustust ei kohaldata maaparandushoiutööde, maanteekraavide puhastamise, tehnovõrkude ja -rajatiste rajamise projektiga määratud mahus või projekti puudumisel vastava töö tegemiseks põhjendatud mahus tekkivale kaevisele ning tee ehitamisel saadud kaevisele, kui seda kasutatakse sama objekti tarbeks.
 
-(10) Maavaraliigi, millega võrdväärseks kaevis tunnistatakse, määrab olemasoleva teabe põhjal Keskkonnaamet. Kaevandamisõiguse tasu maksmisel kohaldatakse kaevandatava maavaraliigi täitepinnase tasumäära.
+(10) Maavara, millega võrdväärseks maavarana arvele võtmata kivim, setend, kaevis või katend tunnistatakse, määrab olemasoleva teabe põhjal Keskkonnaamet. Kaevandamisõiguse tasu maksmisel kohaldatakse võrdväärseks määratud maavara madalaima tasumääraga alaliigi tasumäära. Kui maavarana arvele võtmata kivim, setend, kaevis või katend ei ole olemuselt ega kasutusalalt võrdväärne ühegi käesoleva paragrahvi lõikes 3 nimetatud maavaraga, siis selle eest maavara kaevandamisõiguse tasu ei nõuta.
