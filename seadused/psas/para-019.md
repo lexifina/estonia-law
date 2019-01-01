@@ -1,3 +1,3 @@
-# § 19. Riigieelarvest finantseeritav psühhiaatriline abi, ravi ja ekspertiis
+# § 19. Ravikindlustusega hõlmamata isiku vältimatu psühhiaatrilise abi eest tasumine
 
-Ravikindlustusega hõlmamata isikule antava vältimatu psühhiaatrilise abi, psüühikahäire tõttu vaeguriks tunnistatud isiku hooldamise ja taastusabi kulud, kohtupsühhiaatriaekspertiisi ja kaitseväeteenistuseks kõlblikkuse psühhiaatriaekspertiisi tegemise, psühhiaatrilise sundravi, seksuaalkurjategijate kompleksravi ja üheksa kuu pikkuse sõltuvusravi kohaldamise kulud ning kohtu poolt psühhiaatriahaiglasse paigutatud isiku psühhiaatrilise ravi kulud kaetakse riigieelarvest.
+Ravikindlustusega hõlmamata isikule antava vältimatu psühhiaatrilise abi kulud tasutakse Eesti Haigekassa eelarvest Eesti Haigekassa tervishoiuteenuste loetelus sätestatud alustel, tingimustel ja korras.
