@@ -12,4 +12,4 @@
 
 - 4) tagaotsitav või käesoleva lõike punktis 3 nimetatud süüteos kahtlustatav või süüdistatav.
 
-(3) Lõhkematerjali käitleja peab lõhkematerjali vahetute käitlejate nimekirja. Nimekirjas märgitakse isiku ees- ja perekonnanimi, isikukood, selle puudumise korral sünniaeg, ja elukoht ning isiku ametikoha nimetus. Käitleja esitab nimekirja ja selles tehtavad muudatused Tehnilise Järelevalve Ametile.
+(3) Lõhkematerjali käitleja peab lõhkematerjali vahetute käitlejate nimekirja. Nimekirjas märgitakse isiku ees- ja perekonnanimi, isikukood, selle puudumise korral sünniaeg, ja elukoht ning isiku ametikoha nimetus. Käitleja esitab nimekirja ja selles tehtavad muudatused Tarbijakaitse ja Tehnilise Järelevalve Ametile.
