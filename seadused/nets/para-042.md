@@ -2,9 +2,13 @@
 
 (1) Riigieelarvest Sotsiaalministeeriumi kaudu rahastatakse:
 
-- 1) immuniseerimiskava täitmiseks ja vältimatu abi korras immuniseerimiseks vajalike vaktsiinide ja immuunglobuliinide hankimist, vaktsiinide säilitamist, vedu ja külmahela toimimist ning elanike immuunsustausta uuringuid;
+- 1) [Kehtetu]
 
 - 2) referentlaborile esitatud riikliku tellimuse täitmist.
+
+(1¹) Eesti Haigekassa eelarvest rahastatakse antiretroviirusravimeid ja tuberkuloosiravimeid ning tuberkuloosiravimitega seonduvaid kõrvaltoimeravimeid.
+
+(1²) Eesti Haigekassa eelarvest rahastatakse immuniseerimiskava täitmiseks ja vältimatu abi korras immuniseerimiseks vajalike vaktsiinide ning immuunglobuliinide hankimist, säilitamist, vedu ja külmahela toimimist ning elanike immuunsustausta uuringuid.
 
 (2) Riigieelarvest Kaitseministeeriumi kaudu rahastatakse välismissioonile saadetavate kaitseväelaste täiendavat immuniseerimist.
 
