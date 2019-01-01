@@ -40,10 +40,10 @@
 
 (9) Raamatupidamise seaduse ja selle alusel antud õigusaktide tähenduses kohaliku omavalitsuse üksuse valitseva ja olulise mõju all olev äriühing, sihtasutus ja mittetulundusühing esitavad nelja kuu jooksul majandusaasta lõppemisest arvates valla- või linnavalitsusele kinnitatud majandusaasta aruande ja vandeaudiitori aruande, kui raamatupidamise aastaaruande audiitorkontroll on audiitortegevuse seaduse alusel kohustuslik.
 
-(10) Enne majandusaasta aruande kinnitamist volikogus vaatab revisjonikomisjon volikogule esitatud majandusaasta aruande läbi ja koostab selle kohta kirjaliku aruande, mis esitatakse volikogule. Aruandes avaldab revisjonikomisjon, kas ta toetab valla- või linnavalitsuse koostatud majandusaasta aruande kinnitamist. Lisaks annab revisjonikomisjon aruandes ülevaate oma tegevuse kohta.
+(10) Enne majandusaasta aruande kinnitamist volikogus vaatab revisjonikomisjon volikogule esitatud majandusaasta aruande läbi ning kuulab ära seda auditeerinud audiitori, kes selgitab olulisemate auditi käigus tehtud tähelepanekute ja avastatud ebareeglipärasuste sisu. Seejärel koostab revisjonikomisjon kirjaliku aruande, mis esitatakse volikogule. Aruandes avaldab revisjonikomisjon, kas ta toetab valla- või linnavalitsuse koostatud majandusaasta aruande kinnitamist, ning teeb vajaduse korral majandusaasta aruande käigus tehtud tähelepanekuid ja avastatud ebareeglipärasusi arvestades volikogule ettepanekuid sisekontrollisüsteemi parandamiseks. Lisaks annab revisjonikomisjon aruandes ülevaate oma tegevusest.
 
 (11) Valla- või linnavalitsus esitab heakskiidetud ja allkirjastatud majandusaasta aruande volikogule kinnitamiseks hiljemalt 31. maiks. Majandusaasta aruandele lisatakse vandeaudiitori aruanne ja valla- või linnavalitsuse protokolliline otsus aruande heakskiitmise kohta. Volikogu kinnitab majandusaasta aruande hiljemalt 30. juuniks otsusega.
 
 (12) Majandusaasta aruanne, vandeaudiitori aruanne, valla- või linnavalitsuse protokolliline otsus aruande heakskiitmise kohta ning volikogu otsus aruande kinnitamise kohta avaldatakse pärast nende kinnitamist seitsme tööpäeva jooksul kohaliku omavalitsuse üksuse veebilehel.
 
-(13) Kohaliku omavalitsuse üksuse raamatupidamise aastaaruande audiitorkontroll toimub vastavalt audiitortegevuse seadusele.
+(13) Kohaliku omavalitsuse üksuse raamatupidamise aastaaruande audiitorkontroll toimub vastavalt audiitortegevuse seadusele ja vandeaudiitori aruande koostamisel rakendatakse avaliku huvi üksuse aruandele kehtestatud vormi.

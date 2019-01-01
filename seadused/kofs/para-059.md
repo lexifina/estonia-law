@@ -35,3 +35,5 @@
 (9) Käesoleva seaduse § 63 punkte 4 ja 10–19 rakendatakse 2013. aasta 1. jaanuarist.
 
 (10) Kohaliku omavalitsuse üksus on kohustatud koostama eelarve tekkepõhiselt hiljemalt ülejärgmise eelarveaasta kohta pärast seda, kui riigieelarve on koostatud tekkepõhiselt.
+
+(11) Käesoleva seaduse § 29 lõigete 10 ja 13 2019. aasta 1. jaanuaril jõustunud redaktsiooni kohaldatakse aruandeperioodide suhtes, mis algavad 2018. aasta 1. jaanuaril või hiljem.
