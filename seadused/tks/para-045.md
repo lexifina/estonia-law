@@ -1,6 +1,6 @@
 # § 45. Komisjoni tööga ja vaidluse menetlemisega seotud kulud
 
-(1) Komisjoni tegevust rahastatakse riigieelarvest Tarbijakaitseametile selleks eraldatud vahendite arvel.
+(1) Komisjoni tegevust rahastatakse riigieelarvest Tarbijakaitse ja Tehnilise Järelevalve Ametile selleks eraldatud vahendite arvel.
 
 (2) Komisjoni esimehe töötasustamise määrad kehtestab valdkonna eest vastutav minister määrusega.
 

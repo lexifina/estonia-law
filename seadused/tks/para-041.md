@@ -14,20 +14,20 @@
 
 (5) Komisjoni esimeeste nimekirja kooskõlastab valdkonna eest vastutav minister justiitsministriga ja kinnitab selle käskkirjaga viieks aastaks.
 
-(6) Ettepaneku isiku kandmiseks komisjoni liikmete nimekirja teevad ettevõtlus- või kutseliidud ning tarbijate huve esindavad organisatsioonid või asutused, esitades Tarbijakaitseametile isiku nõusolekul tema kohta järgmised andmed:
+(6) Ettepaneku isiku kandmiseks komisjoni liikmete nimekirja teevad ettevõtlus- või kutseliidud ning tarbijate huve esindavad organisatsioonid või asutused, esitades Tarbijakaitse ja Tehnilise Järelevalve Ametile isiku nõusolekul tema kohta järgmised andmed:
 
 - 1) isiku ees- ja perekonnanimi;
 
 - 2) töökoht ja kontaktandmed.
 
-(7) Komisjoni liikmete nimekirja kinnitab Tarbijakaitseameti peadirektor käskkirjaga neljaks aastaks.
+(7) Komisjoni liikmete nimekirja kinnitab Tarbijakaitse ja Tehnilise Järelevalve Ameti peadirektor käskkirjaga neljaks aastaks.
 
 (8) Komisjoni esimees arvatakse nimekirjast välja esimehe enda kirjalikul taotlusel, mis esitatakse valdkonna eest vastutavale ministrile.
 
-(9) Komisjoni liige arvatakse nimekirjast välja liikme esitanud organisatsiooni või liikme enda kirjalikul taotlusel, mis esitatakse Tarbijakaitseametile.
+(9) Komisjoni liige arvatakse nimekirjast välja liikme esitanud organisatsiooni või liikme enda kirjalikul taotlusel, mis esitatakse Tarbijakaitse ja Tehnilise Järelevalve Ametile.
 
 (10) Komisjoni esimeeste nimekirja ja liikmete nimekirja võib vajaduse korral täiendada uute esimeeste ja liikmetega.
 
-(11) Iga vaidluse läbivaatamiseks kinnitab Tarbijakaitseameti peadirektor või tema volitatud ametiisik vähemalt kolmeliikmelise komisjoni koosseisu. Komisjoni koosseisus on esimees ja võrdne arv ettevõtjate ja tarbijate esindajaid.
+(11) Iga vaidluse läbivaatamiseks kinnitab Tarbijakaitse ja Tehnilise Järelevalve Ameti peadirektor või tema volitatud ametiisik vähemalt kolmeliikmelise komisjoni koosseisu. Komisjoni koosseisus on esimees ja võrdne arv ettevõtjate ja tarbijate esindajaid.
 
 (12) Komisjoni esimehed ja liikmed ei või avaldada neile komisjoni menetluses teatavaks saanud andmeid, mille avaldamine on seadusega keelatud.

@@ -2,7 +2,7 @@
 
 (1) Tarbijavaidluste komisjon (edaspidi komisjon) on tarbijavaidlusi lahendav sõltumatu ja erapooletu üksus.
 
-(2) Komisjon tegutseb Tarbijakaitseameti juures Majandus- ja Kommunikatsiooniministeeriumi valitsemisalas ning lahendab vaidlusi sõltumatult, lähtudes seadusest ja muudest õigusaktidest.
+(2) Komisjon tegutseb Tarbijakaitse ja Tehnilise Järelevalve Ameti juures Majandus- ja Kommunikatsiooniministeeriumi valitsemisalas ning lahendab vaidlusi sõltumatult, lähtudes seadusest ja muudest õigusaktidest.
 
 (3) Komisjoni pädevuses on lahendada tarbija ja kaupleja vahelisest lepingust tulenevaid nii riigisiseseid kui ka piiriüleseid tarbija algatatud tarbijavaidlusi, mille üheks osapooleks on kaupleja, kelle asutamiskoht on Eesti Vabariigis.
 

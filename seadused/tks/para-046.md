@@ -30,4 +30,4 @@
 
 (9) Komisjoni sekretariaat võib avalduse esitanud tarbijale teha ettepaneku avaldus tagasi võtta, kui kohaldatavate õigusaktide, komisjoni otsuste või jõustunud kohtuotsuste alusel on põhjendatud eeldada, et vaidlus lahendatakse tarbija kahjuks.
 
-(10) Tarbijakaitseametil on õigus välja töötada tarbijavaidluste komisjonile esitatava avalduse vorm ja teha see kättesaadavaks oma veebilehel.
+(10) Tarbijakaitse ja Tehnilise Järelevalve Ametil on õigus välja töötada tarbijavaidluste komisjonile esitatava avalduse vorm ja teha see kättesaadavaks oma veebilehel.
