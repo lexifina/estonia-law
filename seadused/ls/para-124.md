@@ -16,6 +16,8 @@
 
 (4¹) Kohus peatab mootorsõiduki juhtimisõiguse täitemenetluse seadustiku § 177² lõike 1 punkti 2 alusel. Juhtimisõigus loetakse peatunuks kohtumääruse jõustumisest arvates.
 
+(4²) Maanteeamet peatab mootorsõiduki juhtimise õiguse, kui halduskohus on kaitseväeteenistuse seaduse § 33¹ lõikes 5 või § 71¹ lõikes 5 sätestatud taotluse alusel andnud loa mootorsõiduki juhtimise õigus peatada. Maanteeamet lähtub otsuse tegemisel Kaitseressursside Ameti, Kaitseväe või halduskohtu poolt isiku ärakuulamisel kogutud andmetest, kui lisaandmete saamine ei ole vajalik.
+
 (5) Juhtimisõiguse peatamise otsuses märgitakse:
 
 - 1) otsuse tegemise aeg ja koht;
@@ -31,3 +33,5 @@
 (6) Käesoleva paragrahvi lõikes 3 nimetatud juhtudel peatub mootorsõiduki juhtimisõigus juhiloa või tervisetõendi kehtivuse lõpupäevale või järgmise tervisekontrolli läbimise tähtpäevale järgneval päeval.
 
 (7) Käesoleva paragrahvi lõikes 4 sätestatud juhul vormistab Maanteeamet juhtimisõiguse peatamise otsuse kahes eksemplaris, millest üks antakse kohe pärast otsuse allkirjastamist isikule kätte allkirja vastu otsuse teisel eksemplaril või saadetakse tähtkirjaga rahvastikuregistris registreeritud elukoha aadressile või muule teada olevale elukoha aadressile. Mootorsõiduki juhtimisõigus peatub otsuse isikule kättetoimetamise hetkel.
+
+(8) Käesoleva paragrahvi lõikes 4² nimetatud otsuse toimetab Maanteeamet kätte posti teel väljastusteatega tähtkirjaga isiku rahvastikuregistris märgitud aadressil, muul Maanteeametile teadaoleval aadressil või isiku elektronposti aadressil või annab isikule kätte allkirja vastu teatisel. Maanteeamet võib otsuse avaldada väljaandes Ametlikud Teadaanded, kui otsust ei ole muul viisil võimalik kätte toimetada. Otsus loetakse avalikult kättetoimetatuks, kui on möödunud kümme päeva selle Ametlikes Teadaannetes ilmumise päevast või kui isik kinnitab Ametlike Teadaannete infosüsteemis teate kättesaamist.
