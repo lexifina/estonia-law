@@ -1,3 +1,3 @@
-# § 212¹. Hoiatustrahvi laekumine
+# § 212¹. Hoiatustrahvi ja mõjutustrahvi laekumine
 
-Hoiatustrahv kantakse riigieelarvesse. Kui hoiatustrahvi määranud kohtuväline menetleja on valla- või linnavalitsus, kantakse hoiatustrahv otsuse teinud kohaliku omavalitsuse eelarvesse. Kui hoiatustrahvi määranud kohtuväline menetleja on valla- või linnavalitsusega halduslepingu sõlminud eraõiguslik juriidiline isik, kantakse hoiatustrahv eraõigusliku juriidilise isikuga halduslepingu sõlminud kohaliku omavalitsuse eelarvesse.
+Hoiatustrahv ja mõjutustrahv kantakse riigieelarvesse. Kui hoiatustrahvi või mõjutustrahvi määranud kohtuväline menetleja on valla- või linnavalitsus, kantakse hoiatustrahv või mõjutustrahv otsuse teinud kohaliku omavalitsuse eelarvesse.

@@ -1,13 +1,5 @@
-# § 239. Turvavarustuse nõuetekohaselt kinnitamata jätmine
+# § 239. Turvavöö nõuetekohaselt kinnitamata jätmine
 
-(1) Turvavöö nõuetekohaselt kinnitamata jätmise eest:
+Turvavöö nõuetekohaselt kinnitamata jätmise eest sõidukijuhi või sõitja poolt –
 
-- 1) sõidukijuhi poolt;
-
-- 2) sõitja poolt –
-
-- karistatakse rahatrahviga kuni 50 trahviühikut.
-
-(2) Käesoleva paragrahvi lõike 1 punktis 1 või 2 sätestatud teo eest, kui isikut on varem karistatud sellise teo eest, –
-
-karistatakse rahatrahviga kuni 100 trahviühikut.
+karistatakse rahatrahviga kuni 50 trahviühikut.
