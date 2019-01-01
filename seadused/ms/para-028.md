@@ -10,7 +10,7 @@
 
 - 4) metsamaterjali koondamist ja kokkuvedu.
 
-(1¹) Raieks käesoleva seaduse tähenduses ei loeta metsamaal olemasoleva tee-, kraavi- või muu trassi, sihi või kaitsevööndi ning valmiva või küpse metsa puhastamist kuni kaheksasentimeetrise keskmise rinnasdiameetriga puudest ja põõsastest ning maaparandusseaduse § 49 tähenduses maaparandussüsteemi hooldamise käigus maaparandussüsteemi puhastamist puittaimestikust.
+(1¹) Raieks käesoleva seaduse tähenduses ei loeta metsamaal olemasoleva tee-, kraavi- või muu trassi, sihi või kaitsevööndi ning valmiva või küpse metsa puhastamist kuni kaheksasentimeetrise keskmise rinnasdiameetriga puudest ja põõsastest ning maaparandusseaduse tähenduses maaparandushoiutöö käigus maaparandussüsteemi rajatiste ja eesvoolu kaitsevööndi puhastamist puittaimestikust.
 
 (2) Metsamaterjal on:
 
