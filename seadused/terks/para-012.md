@@ -16,6 +16,8 @@
 
 - 2⁵) kuulanud ära juhatuse arvamuse, teeb valdkonna eest vastutavale ministrile ettepaneku kiirabi eest tasumise korra, kiirabibrigaadi pidajale makstava tasu arvutamise metoodika ja kiirabi hinna ning meditsiinilise kaugkonsultatsiooni teenuse eest makstava tasu arvutamise metoodika ja selle teenuse hinna kehtestamiseks või selle muutmiseks;
 
+- 2⁶) annab valdkonna eest vastutavale ministrile arvamuse ravikindlustusega hõlmamata isikule osutatavate rahvatervise kaitsega seotud tervishoiuteenuste loetelu kehtestamise või selle muutmise kohta;
+
 - 3) kinnitab juhatuse ettepanekul haigekassa eelarve, lähtudes riigieelarvest;
 
 - 3¹) otsustab juhatuse ettepanekul haigekassa eelmiste perioodide jaotamata kasumi kasutuselevõtu kooskõlas käesoleva seaduse §-ga 36¹;
