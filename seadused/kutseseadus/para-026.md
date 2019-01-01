@@ -11,3 +11,5 @@
 (5) Enne käesoleva seaduse jõustumist kutseseaduse alusel peetud kutseregistris sisaldunud andmed viiakse kuue kuu jooksul üle käesoleva seaduse § 14 alusel peetavasse kutseregistrisse.
 
 (6) Enne 2015. aasta 1. märtsi moodustatud kutsenõukogud tegutsevad kuni uute kutsenõukogude moodustamiseni, kuid mitte kauem kui 2015. aasta 31. detsembrini.
+
+(7) Kõik kutseõppe õppekavad, mis kuuluvad õppekavarühma, millel on 2019. aasta 1. jaanuariks õppe läbiviimise õigus pikendatud kuueks aastaks, loetakse kutseseaduse tähenduses riiklikult tunnustatuks.

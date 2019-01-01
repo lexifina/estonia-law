@@ -1,6 +1,6 @@
 # § 22¹. Kutse andmine õppe lõpetamise korral
 
-(1) Konkursita valitud kutse andjana tegutseva õppeasutuse kutse andmisele ei kohaldata käesoleva seaduse §-des 16, 17, 18, 19, 21 ja 22 sätestatut.
+(1) Konkursita valitud kutse andjana tegutseva õppeasutuse kutse andmisele ei kohaldata käesoleva seaduse §-des 16, 17, 18 ja 19 sätestatut, kõrghariduse õppekavade lõpetajate puhul ka §-des 21 ja 22 sätestatut.
 
 (2) Konkursita valitud kutse andjana tegutsev õppeasutus ei moodusta kutsekomisjoni. Kutse andmisel õppe lõpetamisel täidab kutsekomisjoni ülesandeid konkursiga valitud kutse andja või selle puudumisel, kutseasutuse poolt moodustatud kutsekomisjon. Õppeasutuste esindusorganisatsioonid nimetavad sellesse kutsekomisjoni oma esindaja.
 

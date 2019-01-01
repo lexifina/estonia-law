@@ -12,7 +12,7 @@
 
 - 3) kutsesüsteemiga seotud dokumendivormide ja näidiste väljatöötamine ning kinnitamine;
 
-- 4) haldusjärelevalve kutset andvate organite kutse andmise tegevuse üle;
+- 4) haldusjärelevalve kutsenõukogude ja kutset andvate organite kutse andmise tegevuse üle;
 
 - 5) kutse andmisega seotud dokumentide arhiveerimise korra väljatöötamine ja kinnitamine;
 

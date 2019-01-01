@@ -8,7 +8,7 @@
 
 - 3) kutse andmise korraldamisega seotud kulud;
 
-- 4) kutsetunnistuse ja selle duplikaadi tehnilise väljaandmisega seotud kulud.
+- 4) kutsetunnistuse ja selle duplikaadi kutseregistris registreerimise ja väljaandmisega seotud kulud.
 
 (2) Kutse andmisega seotud kulud kaetakse:
 
