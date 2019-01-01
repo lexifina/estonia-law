@@ -22,4 +22,4 @@
 
 - 2) ilutulestiku korraldajal puudub tegevusluba, kui see on nõutav.
 
-(6) Valla- või linnavalitsus teavitab loa andmisest Tehnilise Järelevalve Ametit.
+(6) Valla- või linnavalitsus teavitab loa andmisest Tarbijakaitse ja Tehnilise Järelevalve Ametit.

@@ -18,4 +18,4 @@
 
 - 3) olema läbinud erialase väljaõppe ja omama vähemalt aastast asjakohast töökogemust.
 
-(4) Erandina käesoleva paragrahvi lõikes 1 sätestatust võib Tehnilise Järelevalve Amet lubada pürotehnilise toote käitlemise korraldajana tegutseda ka kemikaaliseaduse kohast ohutusnõuniku tunnistust omaval isikul, kelle kompetentsus vastab valdavas osas pürotehnilise toote käitleja tegevusloaga hõlmatud tegevustele.
+(4) Erandina käesoleva paragrahvi lõikes 1 sätestatust võib Tarbijakaitse ja Tehnilise Järelevalve Amet lubada pürotehnilise toote käitlemise korraldajana tegutseda ka kemikaaliseaduse kohast ohutusnõuniku tunnistust omaval isikul, kelle kompetentsus vastab valdavas osas pürotehnilise toote käitleja tegevusloaga hõlmatud tegevustele.

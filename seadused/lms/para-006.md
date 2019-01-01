@@ -6,6 +6,6 @@
 
 (3) Käesoleva seaduse §-s 4 nimetatud kategooria pürotehnilise toote vastavushindamist teinud teavitatud asutus peab registrit pürotehniliste toodete kohta, millele ta on andnud EÜ tüübihindamissertifikaadi. Teavitatud asutus hoiab registri ajakohasena ja teeb selle internetis avalikult kättesaadavaks. Registris olevat teavet säilitatakse vähemalt kümme aastat alates kuupäevast, kui teavitatud asutus andis sertifikaadi või kinnituse.
 
-(4) Tegevuse lõpetamisel annab lõhkematerjali käitleja, pürotehnilise toote tootja või importija andmed toodete käibe kohta üle Tehnilise Järelevalve Ametile.
+(4) Tegevuse lõpetamisel annab lõhkematerjali käitleja, pürotehnilise toote tootja või importija andmed toodete käibe kohta üle Tarbijakaitse ja Tehnilise Järelevalve Ametile.
 
 (5) Nõuded lõhkematerjali ja pürotehnilise toote käibe jälgitavuse tagamisele ning lõhkematerjali arvestuse pidamisele kehtestab valdkonna eest vastutav minister määrusega.

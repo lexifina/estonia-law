@@ -2,7 +2,7 @@
 
 (1) Lõhkematerjali vedamisel Eestis ja liikmesriigist Eestisse toomisel ning Eestit läbivaks liikmesriikidevaheliseks veoks loa andmisel, samuti teise liikmesriigi antud loa kooskõlastamisel kohaldatakse käesoleva seaduse § 37, arvestades käesolevas paragrahvis sätestatud erisusi.
 
-(2) Loa saamiseks esitatakse taotlus Tehnilise Järelevalve Ametile koos järgmiste andmetega:
+(2) Loa saamiseks esitatakse taotlus Tarbijakaitse ja Tehnilise Järelevalve Ametile koos järgmiste andmetega:
 
 - 1) taotleja nimi, aadress ja kontaktandmed;
 
@@ -24,6 +24,6 @@
 
 - 6) vajaduse korral riiki sisenemise ja riigist väljumise kohad.
 
-(4) Kui Tehnilise Järelevalve Amet annab lõhkematerjali veole loa, annab ta lõhkematerjali saajale dokumendi käesoleva paragrahvi lõikes 2 ja vajaduse korral lõikes 3 nimetatud andmetega. Dokument peab olema lõhkematerjaliga kaasas lõhkematerjali sihtkohta jõudmiseni. Dokumendi koopia säilitamise kohustus on lõhkematerjali saajal.
+(4) Kui Tarbijakaitse ja Tehnilise Järelevalve Amet annab lõhkematerjali veole loa, annab ta lõhkematerjali saajale dokumendi käesoleva paragrahvi lõikes 2 ja vajaduse korral lõikes 3 nimetatud andmetega. Dokument peab olema lõhkematerjaliga kaasas lõhkematerjali sihtkohta jõudmiseni. Dokumendi koopia säilitamise kohustus on lõhkematerjali saajal.
 
 (5) Kui käesoleva seaduse § 37 lõike 9 alusel rakendatakse abinõusid liikmesriikidevahelisele veole, peab nendest eelnevalt teatama Euroopa Komisjonile.

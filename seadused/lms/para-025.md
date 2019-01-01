@@ -20,4 +20,4 @@
 
 (3) Käitamisloaga nähakse ette käitlemiskohas lubatavad tegevused ning hoitava lõhkematerjali ja pürotehniliste toodete maksimaalne kogus allklasside ja sobivusrühmade järgi.
 
-(4) Käitlemiskohas tehtavatest ümberehitustest, seadmete vahetamisest, tootmistehnoloogia muutmisest, maksimaalse tootmis- või hoiustamismahu suurendamisest või käitlemiskoha muul viisil laiendamisest teavitatakse Tehnilise Järelevalve Ametit. Tehnilise Järelevalve Amet alustab vajaduse korral käitamisloa muutmise menetluse.
+(4) Käitlemiskohas tehtavatest ümberehitustest, seadmete vahetamisest, tootmistehnoloogia muutmisest, maksimaalse tootmis- või hoiustamismahu suurendamisest või käitlemiskoha muul viisil laiendamisest teavitatakse Tarbijakaitse ja Tehnilise Järelevalve Ametit. Tarbijakaitse ja Tehnilise Järelevalve Amet alustab vajaduse korral käitamisloa muutmise menetluse.
