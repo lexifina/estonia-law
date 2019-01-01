@@ -6,6 +6,8 @@
 
 (3) Käesolevat seadustikku ei kohaldata maavara kaevandamisele, kui kaevandamist reguleeriv seadus ei sätesta teisiti.
 
+(3¹) Käesolevat seadustikku ei kohaldata maaparandussüsteemide ehitamisele, kui maaparandusseadus ei sätesta teisiti.
+
 (4) Käesolevas seadustikus ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seadustiku erisusi.
 
 (5) Käesolevat seadustikku kohaldatakse riigikaitselisele ja julgeolekuasutuse ehitisele, selle kavandamisele ning ehitamisele, kasutamisele ja korrashoiule niivõrd, kuivõrd see ei lähe vastuollu riigisaladuse ja salastatud välisteabe seadusega. Käesolevat seadustikku ei kohaldata Kaitseväe ja Kaitseliidu väljaõppe käigus ajutise ehitise ehitamisele.
