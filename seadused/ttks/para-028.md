@@ -22,6 +22,8 @@
 
 (8) Isik on kohustatud esitama Terviseametile käesoleva paragrahvi lõikes 1 nimetatud dokumendid hiljemalt viie aasta jooksul kvalifikatsiooni tõendava dokumendi väljaandmisest alates.
 
-(9) Käesoleva paragrahvi lõikes 8 nimetatud registreerimistähtaja ületanud isik võib taotleda enda registreerimist Terviseametis, kui ta sooritab tervishoiutöötaja teooria- ja praktikaeksami valdkonna eest vastutava ministri kehtestatud korras ning esitab eksami sooritamist tõendava dokumendi Terviseametile.
+(9) Käesoleva paragrahvi lõikes 8 nimetatud registreerimistähtaja ületanud isik võib taotleda enda registreerimist Terviseametis, kui ta sooritab tervishoiutöötaja teooria- ja praktikaeksami, tasub selle eest kõige rohkem 1000 eurot ning esitab eksami sooritamist tõendava dokumendi Terviseametile.
 
-(10) Isik, kelle kvalifikatsiooni tõendav dokument ei sisaldu käesoleva paragrahvi lõike 3 alusel kehtestatud loetelus, peab enda tervishoiutöötajana registreerimise taotlemiseks sooritama tervishoiutöötaja teooria- ja praktikaeksami valdkonna eest vastutava ministri kehtestatud korras.
+(10) Isik, kelle kvalifikatsiooni tõendav dokument ei sisaldu käesoleva paragrahvi lõike 3 alusel kehtestatud loetelus, peab enda tervishoiutöötajana registreerimise taotlemiseks sooritama tervishoiutöötaja teooria- ja praktikaeksami, tasuma selle eest kõige rohkem 1000 eurot ning esitama eksami sooritamist tõendava dokumendi Terviseametile.
+
+(11) Käesoleva paragrahvi lõigetes 9 ja 10 nimetatud tervishoiutöötaja teooria- ja praktikaeksami koostamise, korraldamise ja hindamise korra ning tasu suuruse kehtestab valdkonna eest vastutav minister määrusega.
