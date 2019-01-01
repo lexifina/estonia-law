@@ -1,3 +1,3 @@
-# § 204. Mõõtevahendi tüübikinnituse väljastamine, muutmine ja kehtivusaja pikendamine
+# § 204. Mõõtevahendi riigisisese tüübikinnitustunnistuse taotluse läbivaatamine
 
-Riigisisese tüübikinnitustunnistuse väljastamise, muutmise või kehtivusaja pikendamise eest tasutakse riigilõivu 240 eurot.
+Riigisisese tüübikinnitustunnistuse andmise, selle muutmise või kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu 240 eurot.
