@@ -1,6 +1,6 @@
 # § 15. Kutse andmine
 
-(1) Kutse andmine on kutset taotleva isiku (edaspidi taotleja) kompetentsuse kutsestandardis nimetatud nõuetele vastavuse hindamine, mille tulemusena väljastatakse taotlejale kutsetunnistus.
+(1) Kutse andmine on kutset taotleva isiku (edaspidi taotleja) kompetentsuse kutsestandardis nimetatud nõuetele vastavuse hindamine, mille tulemusena kantakse taotlejale antud kutse kutseregistrisse. Paberkandjal kutsetunnistus väljastatakse kutse saanud isikule tema taotlusel.
 
 (2) Kutsetunnistuse omamine ei ole töötamise eeltingimus, välja arvatud juhul, kui õigusaktiga on teataval ametikohal töötamiseks sätestatud kutsetunnistuse olemasolu nõue.
 
@@ -14,4 +14,4 @@
 
 - 2) õppekava vastab kutsestandardile ning on riiklikult tunnustatud.
 
-(6) Õppe lõpetamisel loetakse kutse isikule antuks kutse andja õigust omava õppeasutuse väljastataval akadeemilisel õiendil või hinnetelehel tehtava märkega, kutseõppe lõpetamisel lõputunnistusel tehtava märkega.
+(6) Õppe lõpetamisel loetakse kutse isikule antuks registreeringuga kutseregistris ning kutse andja õigust omava õppeasutuse väljastataval akadeemilisel õiendil või hinnetelehel tehtava märkega, kutseõppe lõpetamisel lõputunnistusel tehtava märkega ja kutse saanud isikule tema taotlusel kutsetunnistuse väljastamisega.

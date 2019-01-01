@@ -10,6 +10,6 @@
 
 (2) Väljastatud kutsetunnistuse kehtetuks tunnistamisel kustutatakse see kutsetunnistus kutseregistrist ning kutsetunnistuse kehtetuks tunnistanud organ teatab otsusest asjaomasele isikule tähtkirjaga ja avaldab sellekohase kuulutuse Ametlikes Teadaannetes.
 
-(3) Kutsetunnistuse kehtetuks tunnistamise korral on asjaomane isik kohustatud loovutama kutsetunnistuse kutse andjale.
+(3) [Kehtetu]
 
 (4) Kutsetunnistuse kehtetuks tunnistamise otsust on võimalik vaidlustada halduskohtus halduskohtumenetluse seadustikus sätestatud tingimustel ja korras või esitades vaide asjakohasele kutse andjale haldusmenetluse seadusega sätestatud korras.

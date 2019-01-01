@@ -30,4 +30,4 @@
 
 (2) Kutse andja määrab käesoleva paragrahvi lõikes 1 loetletud ülesannete täitmiseks vastutava isiku.
 
-(3) Ilma konkursita valitud kutse andja täidab käesoleva paragrahvi lõike 1 punktides 5 ja 8–11 nimetatud ülesandeid.
+(3) Ilma konkursita valitud kutse andja täidab käesoleva paragrahvi lõike 1 punktides 5 ja 7–11 nimetatud ülesandeid.
