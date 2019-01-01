@@ -18,7 +18,7 @@
 
 - 7) õhusaasteluba;
 
-- 8) süsinikdioksiidi lubatud heitkogustega kauplemise luba;
+- 8) [Kehtetu]
 
 - 9) jäätmeluba jäätmete kõrvaldamiseks või põletamiseks.
 

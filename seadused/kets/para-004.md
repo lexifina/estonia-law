@@ -4,6 +4,6 @@
 
 (2) Keskkonnatasudest saadav raha jaotatakse käesoleva seadusega sätestatud ulatuses riigieelarve ja keskkonnakasutuse asukoha või muul alusel määratud kohaliku omavalitsuse üksuste eelarvete vahel.
 
-(3) Käesoleva seaduse § 56 lõikes 1 nimetatud sihtasutusele laekuvat raha kasutatakse sihtotstarbeliselt vastavalt keskkonnaseadustiku üldosa seaduse §-s 1 sätestatud eesmärgile.
+(3) Keskkonnakasutusest riigile laekuvast tulust eraldatakse riigieelarvega Keskkonnaministeeriumile vahendid sihtotstarbeliseks kasutamiseks keskkonnaseadustiku üldosa seaduse §-s 1 sätestatud eesmärkide täitmiseks, sealhulgas taastuvate loodusvarade taastootmiseks ja kaitseks.
 
-(4) Taastuvate loodusvarade (kalavaru, kasvav mets, jahiulukid) kasutamisest laekunud raha suunatakse nende varade taastootmiseks ja kaitseks.
+(4) [Kehtetu]

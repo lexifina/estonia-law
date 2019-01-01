@@ -7,3 +7,5 @@
 (3) Õhukvaliteedi hindamine on õhukvaliteedi taseme mõõtmine, sealhulgas seire, arvutuslik hindamine, hinnanguline määramine ja prognoosimine.
 
 (4) Õhukvaliteeti ei hinnata õhukvaliteedi piirkonna kohas, kuhu avalikkusel puudub juurdepääs ja kus ei ole püsivat asustust, ning töökeskkonnas, kus kehtivad töötervishoidu ja tööohutust käsitlevad nõuded.
+
+(5) Käesolevas seaduses sätestatud õhukvaliteedi hindamiseks võib Keskkonnaministeerium halduskoostöö seaduses sätestatud korras sõlmida halduslepingu riigi omandis oleva äriühinguga, kelle põhitegevus on keskkonnauuringute läbiviimine. Sellise halduslepingu sõlmimisele ei kohaldata halduskoostöö seaduse §-e 6 ja 14.

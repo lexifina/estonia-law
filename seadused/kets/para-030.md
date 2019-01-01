@@ -4,7 +4,7 @@
 
 - 1) loata kaevandatud maavara koguse eest;
 
-- 2) loaga lubatud või maapõueseaduse § 63 lõike 6 või § 64 lõike 9 alusel loa andja poolt kinnitatud kogusest suurema kaevandatud maavara koguse eest;
+- 2) loaga lubatud, maapõueseaduse § 61 lõike 1 alusel määratud või asjakohasel juhul ka maapõueseaduse § 63 lõike 6 või § 64 lõike 9 alusel loa andja poolt kinnitatud kogusest suurema kaevandatud maavara koguse eest, arvestades maapõueseaduse § 58 lõikes 4 sätestatut;
 
 - 3) kaasneva maavara kaevandamata jäetud koguse eest.
 

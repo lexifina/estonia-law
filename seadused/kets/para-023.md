@@ -8,6 +8,6 @@
 
 - 3) 100 korda käesoleva seaduse § 19 lõike 1 punktis 7 nimetatud saasteainete puhul.
 
-(2) Süsinikdioksiidi väljutamisel paiksest heiteallikast välisõhku kauplemisloas lubatud heitkogusest suurema ja aastaaruandes kajastamata jäetud koguse eest tasutakse saastetasu iga süsinikdioksiiditonni eest 99,70 eurot.
+(2) [Kehtetu]
 
-(3) Paikse heiteallika valdaja ei pea maksma käesoleva paragrahvi lõikes 2 nimetatud saastetasu, kui tema süsinikdioksiidi lubatust suurem heitkogus on kaetud juurdeostetud lubatud heitkogustega ja kajastatud aastaaruandes.
+(3) [Kehtetu]

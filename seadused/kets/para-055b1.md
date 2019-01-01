@@ -108,9 +108,9 @@
 
 - 4) 37,5 protsenti Kose vallale;
 
-- 5) 5 protsenti Albu vallale;
+- 5) 5 protsenti Järva vallale;
 
-- 6) 5 protsenti Paide vallale.
+- 6) 5 protsenti Paide linnale.
 
 (7) Lisaks käesoleva paragrahvi lõike 1 punktis 1 ja lõikes 3 sätestatule kantakse riigieelarvesse:
 
@@ -119,3 +119,5 @@
 - 2) kalapüügiõiguse tasu ja jahipidamisõiguse tasu;
 
 - 3) saastetasu.
+
+(8) Keskkonnatasu andmete muutmise korral tehakse ümberarvestus tagasiulatuvalt ning kohaliku omavalitsuse üksustele eraldatavat keskkonnatasu korrigeeritakse ülekandmata või rohkem ülekantud eraldiste summaga.
