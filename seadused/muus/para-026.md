@@ -8,14 +8,8 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud summa võib ulatuda kuni näituse väärtuseni.
 
-(3) Näituse kahjuhüvitis ei kata kahju, mille on põhjustanud:
+(3) Näituse kahjuhüvitis ei kata rahvusvaheliste näituste eksponeerimise praktikas tunnustatud riske, mida näituse eksponeerija ei saa mõjutada ja millega tagatise andmise ajal arvestada.
 
-- 1) näituse konfiskeerimine teise riigi poolt;
+(3¹) Täpsustava loetelu riskidest, mida näituse kahjuhüvitis ei kata, kehtestab Vabariigi Valitsus määrusega.
 
-- 2) teose loomulik vananemine;
-
-- 3) varasemal restaureerimisel või konserveerimisel tehtud, kuid alles näituse kahjuhüvitisega kaetud perioodil ilmnenud viga;
-
-- 4) vääramatu jõud.
-
-(4) Näituse kahjuhüvitisega kaetakse üksnes kahju, mis on tekkinud pärast näituse kahjuhüvitise tagamise otsuse tegemist.
+(4) Näituse kahjuhüvitisega kaetakse üksnes kahju, mis on tekkinud pärast näituse kahjuhüvitise tagamise otsustamist.
