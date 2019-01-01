@@ -2,7 +2,7 @@
 
 (1) Erakond koostab kandidaatide nimekirja.
 
-(2) Kandidaatide nimekirjas võib olla kuni 12 kandidaati.
+(2) Kandidaatide arv nimekirjas võib ületada Eestist Euroopa Parlamenti valitavate liikmete arvu kahe võrra.
 
 (3) Isik võib kandideerida ainult ühe erakonna kandidaatide nimekirjas. Kandidaatide nimekirjas ei või kandideerida üksikkandidaadina registreerimiseks esitatud isik või teise Eestis registreeritud erakonna liige.
 
