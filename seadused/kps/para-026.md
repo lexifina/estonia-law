@@ -14,4 +14,4 @@
 
 (7) Kalastuskaardi taotlemise korral vahetult loa andjalt makstakse tasu kümne päeva jooksul pärast kalastuskaardi andja otsust kaardi andmise kohta. Vastasel juhul muutub kalastuskaardi andmise otsus kehtetuks.
 
-(8) Kalastuskaardi taotlemise ja andmise korra, tähtajad, taotlemise viisid ja taotluses esitatavad andmed ning vahetult loa andjale esitatava taotluse vormi kehtestab valdkonna eest vastutav minister määrusega.
+(8) Kalastuskaardi taotlemise, andmise ja peatamise korra, tähtajad, taotlemise viisid ja taotluses esitatavad andmed ning vahetult loa andjale esitatava taotluse vormi kehtestab valdkonna eest vastutav minister määrusega.
