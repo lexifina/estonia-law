@@ -1,6 +1,6 @@
 # § 39. Tegevusloa taotlemine
 
-(1) Tegevusloa taotluse lahendab Tehnilise Järelevalve Amet.
+(1) Tegevusloa taotluse lahendab Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (2) Tegevusloa taotluses märgitakse taotletava loa liik, programmi iseloomustus, andmed edastatava programmi levipiirkonna kohta ja muud andmed, mis on vajalikud, et kinnitada programmi pakkuja tegevuse vastavust tegevusloa tingimustele ja kõrvaltingimustele.
 
