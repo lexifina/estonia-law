@@ -1,6 +1,6 @@
 # § 26. Isaduse omaksvõtu ja omaksvõtuks nõusoleku andmise avalduse esitamine
 
-(1) Põlvnemise kinnitamiseks esitatakse isaduse omaksvõtu avaldus, samuti isaduse omaksvõtuks ettenähtud nõusolek perekonnaseisuasutusele isiklikult kohale ilmudes või notariaalselt tõestatud vormis. Välisriigis elav vanem võib esitada kirjaliku avalduse, millel avaldaja allkirja õigsuse on notariaalselt kinnitanud Eesti konsulaarametnik.
+(1) Põlvnemise kinnitamiseks esitatakse isaduse omaksvõtu avaldus, samuti isaduse omaksvõtuks ettenähtud nõusolek perekonnaseisuasutusele isiklikult kohale ilmudes, käesoleva seaduse § 23 lõikes 3 sätestatud juhul digitaalallkirjaga kinnitatult turvalises veebikeskkonnas või notariaalselt tõestatud vormis. Välisriigis elav vanem võib esitada kirjaliku avalduse, millel avaldaja allkirja õigsuse on notariaalselt kinnitanud Eesti konsulaarametnik.
 
 (2) [Kehtetu]
 
