@@ -8,4 +8,4 @@
 
 (4) Juriidilisele isikule, riigi või kohaliku omavalitsuse asutusele ning avalik-õiguslikule juriidilisele isikule saadetakse trahviteade registrisse kantud aadressil lihtkirjaga või elektrooniliselt käesoleva seaduse § 41 lõike 4 kohaselt. Trahviteate elektroonilisel saatmisel ei ole nõutav teate kaitsmine kolmandate isikute eest ning trahviteate kättesaamise kinnitamine. Juriidilise isiku, riigi või kohaliku omavalitsuse asutuse ning avalik-õigusliku juriidilise isiku registrisse kantud aadressil või registris avaldatud elektronposti aadressil saadetud dokument loetakse kättetoimetatuks, kui on möödunud kolmkümmend päeva selle saatmisest.
 
-(5) Trahviteade saadetakse viie tööpäeva jooksul väärteo tuvastamisest arvates.
+(5) Trahviteade saadetakse kümne tööpäeva jooksul väärteo tuvastamisest arvates.

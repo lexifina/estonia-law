@@ -34,6 +34,8 @@
 
 - 1¹. jagu Kirjalik hoiatamismenetlus
 
+- 1². jagu Lühimenetlus
+
 - 2. jagu Kiirmenetlus
 
 - 3. jagu Üldmenetlus
