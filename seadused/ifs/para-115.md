@@ -46,4 +46,4 @@
 
 (11) Eurofondi varasse kuuluvate ühe isiku emiteeritud väärtpaberite ja rahaturuinstrumentide, sealhulgas pandikirjade, tuletisinstrumentide ning sellesse isikusse paigutatud hoiuste väärtus kokku ei või moodustada rohkem kui 35 protsenti fondi vara väärtusest. Esimeses lauses sätestatut ei kohaldata käesoleva paragrahvi lõikes 8 nimetatud juhul.
 
-(12) Käesolevas paragrahvis käsitatakse ühe isikuna kõiki isikuid, kes vastavalt Euroopa Liidu õigusaktidele või rahvusvahelistele finantsaruandluse standarditele kuuluvad samasse konsolideerimisgruppi.
+(12) Käesolevas paragrahvis käsitatakse ühe isikuna kõiki isikuid, kes vastavalt Euroopa Liidu õigusaktidele või rahvusvahelistele finantsaruandluse standarditele kuuluvad samasse konsolideerimisgruppi. Erinevalt käesoleva paragrahvi lõikes 1 sätestatust võib ühte konsolideerimisgruppi kuuluvate isikute emiteeritud väärtpaberitesse ja rahaturuinstrumentidesse investeerida kuni 20 protsenti eurofondi vara väärtusest.

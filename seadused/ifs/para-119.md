@@ -2,7 +2,7 @@
 
 (1) Eurofondi arvel võib võtta lühiajalise tähtajaga laenu kuni kümne protsendi ulatuses fondi vara väärtusest.
 
-(2) Aktsiaseltsifondist eurofondi arvel võib lisaks omandada kinnisvara kuni kümne protsendi ulatuses fondi vara väärtusest, kui nimetatud kinnisvara on mõeldud üksnes fondi igapäevaseks äritegevuseks.
+(2) Aktsiaseltsifondist eurofondi arvel võib lisaks võtta laenu kinnisvara omandamiseks kuni kümne protsendi ulatuses fondi vara väärtusest, kui nimetatud kinnisvara on mõeldud üksnes fondi igapäevaseks äritegevuseks.
 
 (3) Eurofondi arvel ei või käesoleva paragrahvi lõigetes 1 ja 2 nimetatud kohustusi võtta kokku rohkem kui 15 protsendi ulatuses fondi vara väärtusest.
 

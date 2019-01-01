@@ -12,7 +12,9 @@
 
 - 4) kinnisasjadesse.
 
-(3) Käesoleva seaduse §-s 118 sätestatud piiranguid ei kohaldata pensionifondi vara investeerimisel.
+(2¹) Lisaks lõikes 2 nimetatule võib pensionifondi arvel kokku kuni kümne protsendi ulatuses pensionifondi vara väärtusest anda laenu isikutele, kelle emiteeritud võlakirjadesse on pensionifondil lubatud investeerida. Pensionifondi poolt laenu andmisele kohaldatakse käesolevas jaos sätestatud väärtpaberitesse investeerimise piiranguid.
+
+(3) Käesoleva seaduse §-s 118 sätestatud piiranguid ei kohaldata pensionifondi vara investeerimisel. Pensionifondi arvel laenu võtmisel ei kohaldata käesoleva seaduse § 119 lõikes 1 laenu tähtaja kohta sätestatud tingimust.
 
 (4) Käesolevas seaduses pensionifondide vara investeerimisele, riskide hajutamisele ja muudele varaga tehtavatele tehingutele ette nähtud nõuete rakendamisel ei loeta pensionifondi valitsejale kuuluvaks tema valitsetavate pensioni- või teiste investeerimisfondide omatavaid osalusi teistes isikutes või neist tulenevaid hääleõigusi ning sellist isikut ei loeta pensionifondi valitsejaga ühte konsolideerimisgruppi kuuluvaks.
 

@@ -1,6 +1,6 @@
 # § 166. Pensionifondide ühinemine
 
-(1) Kohustuslik pensionifond võib ühineda üksnes teise kohustusliku pensionifondiga, kui ühendaval ja ühendataval pensionifondil on sarnane investeerimispoliitika.
+(1) Kohustuslik pensionifond võib ühineda üksnes teise kohustusliku pensionifondiga.
 
 (2) Tööandja pensionifond võib ühineda üksnes teise tööandja pensionifondiga.
 
