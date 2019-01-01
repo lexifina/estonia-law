@@ -6,4 +6,4 @@ Käesolevas peatükis sätestatud väärtegude kohtuvälised menetlejad on:
 
 - 2) Keskkonnaamet;
 
-- 3) Tarbijakaitseamet.
+- 3) Tarbijakaitse ja Tehnilise Järelevalve Amet.

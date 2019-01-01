@@ -12,7 +12,7 @@
 
 (3) Päästeameti pädevuses on järelevalve tegemine ohtlikus ettevõttes ja suurõnnetuse ohuga ettevõttes õnnetuse ärahoidmise ja võimalike õnnetuste tagajärgede leevendamise ning avalikkuse teavitamise üle.
 
-(4) Tarbijakaitseameti pädevuses on järelevalve tegemine:
+(4) Tarbijakaitse ja Tehnilise Järelevalve Ameti pädevuses on järelevalve tegemine:
 
 - 1) REACH- ja CLP-määrusega kehtestatud aine ja segu märgistamise ja pakendamise nõuete täitmise üle jaemüügis;
 
@@ -20,15 +20,15 @@
 
 - 3) detergendimäärusega detergendi turule laskmisele esitatud nõuete täitmise üle jaemüügis;
 
-- 4) nõukogu määruse (EL) nr 98/2013 kohaselt piiranguga lõhkeaine lähteaine turustamise nõuete täitmise üle jaemüügis.
+- 4) nõukogu määruse (EL) nr 98/2013 kohaselt piiranguga lõhkeaine lähteaine turustamise nõuete täitmise üle jaemüügis;
 
-(5) Tehnilise Järelevalve Ameti pädevuses on järelevalve tegemine:
+- 5) ohtliku ettevõtte ja suurõnnetuse ohuga ettevõtte käitamisloa kontrolliesemesse kuuluvate nõuete ning vastutuskindlustuse nõude täitmise üle;
 
-- 1) ohtliku ettevõtte ja suurõnnetuse ohuga ettevõtte käitamisloa kontrolliesemesse kuuluvate nõuete ning vastutuskindlustuse nõude täitmise üle;
+- 6) ohtlikus ettevõttes ja suurõnnetuse ohuga ettevõttes ohtliku kemikaali arvestuse üle;
 
-- 2) ohtlikus ettevõttes ja suurõnnetuse ohuga ettevõttes ohtliku kemikaali arvestuse üle;
+- 7) küttegaasi turule laskmise nõuete täitmise üle.
 
-- 3) küttegaasi turule laskmise nõuete täitmise üle.
+(5) [Kehtetu]
 
 (6) Terviseameti pädevuses on järelevalve tegemine:
 

@@ -16,13 +16,13 @@
 
 - 6) [Kehtetu]
 
-- 7) Tarbijakaitseamet;
+- 7) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
 - 8) Veeteede Amet;
 
 - 9) [Kehtetu]
 
-- 10) Tehnilise Järelevalve Amet;
+- 10) [Kehtetu]
 
 - 11) [Kehtetu]
 

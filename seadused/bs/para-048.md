@@ -8,7 +8,7 @@
 
 - 2) Keskkonnainspektsioon;
 
-- 3) Tarbijakaitseamet;
+- 3) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
 - 4) Terviseamet;
 

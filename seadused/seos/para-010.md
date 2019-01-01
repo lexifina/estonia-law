@@ -12,9 +12,9 @@
 
 - 2) kelle on vastavateks toiminguteks akrediteerinud akrediteerimisasutus, kes vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 765/2008 nõuetele;
 
-- 3) kes on teavitanud pädevustunnistusest Tehnilise Järelevalve Ametit käesoleva seaduse §-s 12 nimetatud infosüsteemi kaudu.
+- 3) kes on teavitanud pädevustunnistusest Tarbijakaitse ja Tehnilise Järelevalve Ametit käesoleva seaduse §-s 12 nimetatud infosüsteemi kaudu.
 
-(5) Kui käesolevast seadusest tulenevalt peab isiku kompetentsus olema tõendatud ning isik on omandanud nõutaval tasemele kompetentsuse välisriigis, kohaldatakse selle tunnustamisele välisriigi kutsekvalifikatsiooni tunnustamise seadust. Käesoleva seadusega reguleeritud kompetentsusele esitatavate nõuete puhul on välisriigi kutsekvalifikatsiooni tunnustamiseks pädev asutus Tehnilise Järelevalve Amet.
+(5) Kui käesolevast seadusest tulenevalt peab isiku kompetentsus olema tõendatud ning isik on omandanud nõutaval tasemele kompetentsuse välisriigis, kohaldatakse selle tunnustamisele välisriigi kutsekvalifikatsiooni tunnustamise seadust. Käesoleva seadusega reguleeritud kompetentsusele esitatavate nõuete puhul on välisriigi kutsekvalifikatsiooni tunnustamiseks pädev asutus Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (6) Valdkonna eest vastutav minister võib määrusega kehtestada:
 

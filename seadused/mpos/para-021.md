@@ -10,4 +10,4 @@
 
 - 3) [Kehtetu]
 
-- 4) Tarbijakaitseamet.
+- 4) Tarbijakaitse ja Tehnilise Järelevalve Amet.

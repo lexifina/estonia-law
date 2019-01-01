@@ -4,6 +4,6 @@
 
 - 1) Põllumajandusamet;
 
-- 2) Tarbijakaitseamet.
+- 2) Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (2) Käesoleva seaduse §-des 37¹ ja 39 sätestatud väärtegude kohtuväline menetleja on Põllumajandusamet.

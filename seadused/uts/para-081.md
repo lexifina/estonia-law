@@ -24,7 +24,7 @@
 
 - 4) Maanteeameti ametnik kõiki käesoleva seaduse §-s 83 nimetatud dokumente;
 
-- 5) Tarbijakaitseameti ametnik kõiki käesoleva seaduse §-s 83 nimetatud dokumente.
+- 5) Tarbijakaitse ja Tehnilise Järelevalve Ameti ametnik kõiki käesoleva seaduse §-s 83 nimetatud dokumente.
 
 (3) Riikliku järelevalve teostaja võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30–32, 45, 49, 50 ja 52 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 

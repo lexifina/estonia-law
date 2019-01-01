@@ -4,7 +4,7 @@
 
 (2) Andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Andmekogu vastutav töötleja on Tehnilise Järelevalve Amet. Andmekogu volitatud töötleja määratakse andmekogu põhimääruses.
+(3) Andmekogu vastutav töötleja on Tarbijakaitse ja Tehnilise Järelevalve Amet. Andmekogu volitatud töötleja määratakse andmekogu põhimääruses.
 
 (4) Andmekogusse kantakse andmed:
 
@@ -14,6 +14,6 @@
 
 - 3) riikliku järelevalve kohta.
 
-(5) Lisaks käesoleva paragrahvi lõikes 4 nimetatud andmetele võib andmekogusse kanda ka muid Tehnilise Järelevalve Ameti ülesannetega seotud asjakohaseid andmeid. Andmekogusse kantavate andmete täpne koosseis, andmete esitamise ja andmetele juurdepääsu tingimused sätestatakse andmekogu pidamise põhimääruses.
+(5) Lisaks käesoleva paragrahvi lõikes 4 nimetatud andmetele võib andmekogusse kanda ka muid Tarbijakaitse ja Tehnilise Järelevalve Ameti ülesannetega seotud asjakohaseid andmeid. Andmekogusse kantavate andmete täpne koosseis, andmete esitamise ja andmetele juurdepääsu tingimused sätestatakse andmekogu pidamise põhimääruses.
 
 (6) Andmekogusse kantud andmetel on informatiivne tähendus. Auditi järeldusotsustel on õiguslik tähendus.

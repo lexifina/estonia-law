@@ -6,7 +6,7 @@
 
 - 2) Maksu- ja Tolliamet;
 
-- 3) Tarbijakaitseamet;
+- 3) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
 - 4) Keskkonnainspektsioon.
 
@@ -34,7 +34,7 @@
 
 - 6) kütusemahuti registreerimise kohustuse täitmise kontroll ning järelevalve käesoleva seaduse §-s 19³ nimetatud andmekogusse kantud andmete õigsuse üle.
 
-(4) Tarbijakaitseameti pädevusse kütuse müügil kuulub:
+(4) Tarbijakaitse ja Tehnilise Järelevalve Ameti pädevusse kütuse müügil kuulub:
 
 - 1) tegevusloa olemasolu kontrollimine kütuse käitlemisel;
 

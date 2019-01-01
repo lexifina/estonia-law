@@ -4,7 +4,7 @@
 
 (2) Auditi tegija peab juhtima seadme kasutamise eest vastutava isiku tähelepanu auditi käigus ilmnenud puudustele.
 
-(3) Auditi tulemustest teavitab auditi tegija Tehnilise Järelevalve Ametit käesoleva seaduse §-s 12 nimetatud infosüsteemi kaudu.
+(3) Auditi tulemustest teavitab auditi tegija Tarbijakaitse ja Tehnilise Järelevalve Ametit käesoleva seaduse §-s 12 nimetatud infosüsteemi kaudu.
 
 (4) Valdkonna eest vastutav minister kehtestab määrusega:
 

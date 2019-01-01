@@ -4,4 +4,4 @@
 
 (2) Käesoleva seaduse §-des 124¹ ja 124³ sätestatud väärtegude kohtuväline menetleja on Veeteede Amet.
 
-(3) Käesoleva seaduse §-des 124⁴–124⁶ sätestatud väärtegude kohtuväline menetleja on Tarbijakaitseamet
+(3) Käesoleva seaduse §-des 124⁴–124⁶ sätestatud väärtegude kohtuväline menetleja on Tarbijakaitse ja Tehnilise Järelevalve Amet.

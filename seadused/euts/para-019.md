@@ -6,7 +6,7 @@
 
 - 1) sertifikaadi omaja;
 
-- 2) pädev asutus, infoturbe pädev asutus või Andmekaitse Inspektsioon;
+- 2) pädev asutus või Andmekaitse Inspektsioon;
 
 - 3) kohus, prokuratuur või kriminaalasjas kohtueelne uurimisasutus.
 
