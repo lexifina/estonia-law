@@ -24,6 +24,8 @@
 
 - 9) märge, kas tegemist on individuaalse abivahendiga;
 
+- 9¹) märge, kas tegemist on abivahendiga, mis on otseselt seotud hooldusteenuse osutamise või teenuse osutamiseks kasutatava hoonega;
+
 - 10) õigustatud isikult ülevõetava tasu maksmise kohustuse piirmäär;
 
 - 11) abivahendi piirhind;
