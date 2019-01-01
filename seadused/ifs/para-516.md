@@ -13,3 +13,9 @@
 (6) Käesoleva seaduse § 65 lõikes 2 sätestatud kohustusliku pensionifondi tagasivõtmistasu määrasid rakendatakse alates käesoleva seaduse jõustumisest.
 
 (7) Käesoleva seaduse § 65 lõike 1 teises lauses sätestatud kohustusliku pensionifondi osaku tagasivõtmistasu pensionifondi maksmist rakendatakse alates 2017. aasta 1. septembrist.
+
+(8) Käesoleva seaduse § 65 lõikes 3¹ sätestatud kohustusliku pensionifondi valitsemistasu määra rakendatakse alates 2019. aasta 2. septembrist.
+
+(9) Käesoleva seaduse §-s 65¹ sätestatud valitsemistasu määra vähendav kordaja arvutatakse esimest korda vara väärtuse 2020. aasta 3. jaanuari seisuga ja valitsemistasu määra vähendamist rakendatakse alates sama aasta 1. veebruarist.
+
+(10) Kuni käesoleva paragrahvi lõikes 9 sätestatud valitsemistasu määra vähendamiseni rakendatakse käesoleva seaduse kuni 2019. aasta 1. jaanuarini kehtinud § 65 lõike 8 alusel kehtestatud õigusaktis sätestatud valitsemistasu määra vähendamise korda.

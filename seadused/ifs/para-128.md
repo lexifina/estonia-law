@@ -1,8 +1,8 @@
 # § 128. Investeerimine kinnisasjadesse
 
-(1) Investeeringud kinnisasjadesse ei või ületada 20 protsenti vabatahtliku ja kümmet protsenti kohustusliku pensionifondi vara väärtusest.
+(1) [Kehtetu]
 
-(2) Ühe kinnisasja soetusväärtus ei või omandamise ajal ületada viit protsenti pensionifondi vara väärtusest. Esimeses lauses sätestatut kohaldatakse ka juhul, kui pensionifondi vara investeeritakse kinnisasjadesse teise fondi või äriühingu kaudu.
+(2) Ühe kinnisasja soetusväärtus ei või omandamise ajal ületada kümmet protsenti pensionifondi vara väärtusest. Esimeses lauses sätestatut kohaldatakse ka juhul, kui pensionifondi vara investeeritakse kinnisasjadesse teise fondi või äriühingu kaudu.
 
 (3) Kinnisasjade, kinnisasjadesse investeeriva teise fondi või muu äriühingu osakute ja aktsiate ja muude väärtpaberite väärtus kokku ei või moodustada rohkem kui 70 protsenti vabatahtliku ning rohkem kui 40 protsenti kohustusliku pensionifondi vara väärtusest.
 

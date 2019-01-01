@@ -1,6 +1,6 @@
 # § 130. Huvide konflikti maandamine ja vältimine teistesse fondidesse investeerimisel
 
-(1) Pensionifondi valitseja valitsetavate teiste fondide aktsiate ja osakute väärtus kokku ei või ületada kümmet protsenti kohustusliku pensionifondi ja 50 protsenti vabatahtliku pensionifondi vara väärtusest. Käesolevas lõikes sätestatut kohaldatakse ka juhul, kui fondivalitsejale on antud õigus valitseda või investeerida teise fondivalitseja fondide vara ülesannete edasiandmise korras.
+(1) Pensionifondi valitseja valitsetavate teiste fondide aktsiate ja osakute väärtus kokku ei või ületada kümmet protsenti kohustusliku pensionifondi ja 50 protsenti vabatahtliku pensionifondi vara väärtusest.
 
 (2) Kohustusliku pensionifondi valitsejaga samasse konsolideerimisgruppi kuuluvate fondivalitsejate valitsetavate muude fondide aktsiate ja osakute väärtus kokku ei või ületada 50 protsenti kohustusliku pensionifondi vara väärtusest, kusjuures täidetud peavad olema käesoleva seaduse § 117 lõigetes 3 ja 4 sätestatud tingimused.
 
@@ -10,4 +10,6 @@
 
 (5) Kohustusliku pensionifondi valitseja valitsetavate teiste fondide aktsiaid või osakuid võib kohustusliku pensionifondi arvel omandada või omada juhul, kui lisaks käesoleva seaduse § 117 lõikes 3 sätestatule ei võta fondivalitseja ka valitsemistasu või kannab sellelt investeeringult võetava valitsemistasu kohustuslikku pensionifondi tagasi.
 
-(6) Kohustusliku pensionifondi arvel võib omandada kohustusliku pensionifondi valitseja valitsetavate teiste fondide ja fondivalitsejaga samasse konsolideerimisgruppi kuuluva fondivalitseja valitsetavate fondide, mis ei ole avalikud või mis on kinnised, aktsiaid või osakuid kokku kuni viie protsendi ulatuses kohustusliku pensionifondi varast.
+(6) Kohustusliku pensionifondi arvel võib omandada kohustusliku pensionifondi valitseja valitsetavate teiste fondide ja fondivalitsejaga samasse konsolideerimisgruppi kuuluva fondivalitseja valitsetavate fondide, mis ei ole avalikud või mis on kinnised, aktsiaid või osakuid kokku kuni kümne protsendi ulatuses kohustusliku pensionifondi varast.
+
+(7) Käesolevas paragrahvis sätestatut kohaldatakse ka juhul, kui fondivalitsejale on antud õigus valitseda või investeerida teise fondivalitseja fondi vara fondi valitsemise ülesannete edasiandmise korras.

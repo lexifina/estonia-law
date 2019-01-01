@@ -14,7 +14,7 @@
 
 - 6) depositooriumi ja fondivalitseja ning nende kolmandate isikute, kellele fondi valitsemisega või vara hoidmisega seotud ülesanded on edasi antud, ärinimi, registrikood ja asukoht;
 
-- 7) fondi või osakuomanike või aktsionäride arvel makstavate tasude ja kulude, välja arvatud likvideerimiskulude summaarne piirmäär ning valitsemistasu ja depootasu määrad;
+- 7) fondi või osakuomanike või aktsionäride arvel makstavate tasude ja kulude, välja arvatud likvideerimiskulude summaarne piirmäär ning valitsemistasu, sealhulgas edukustasu, kui seda võetakse, ja depootasu määrad;
 
 - 8) fondi vara ja osaku või aktsia puhasväärtuse ning osakute või aktsiate väljalaskmis- ja tagasivõtmishinna kindlaksmääramise ja avalikustamise kord ning sagedus;
 
