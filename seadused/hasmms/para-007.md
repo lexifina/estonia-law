@@ -4,23 +4,27 @@
 
 (2) Riigieelarves nähakse ette järgmised kulud:
 
-- 1) Eesti Kultuurkapitalile – summas, mille suurus vastab 46 protsendile hasartmängumaksu kavandatavast laekumisest ja millest 63 protsenti eraldatakse kultuuriehitistele;
+- 1) Eesti Kultuurkapitalile – summas, mille suurus vastab 47,8 protsendile hasartmängumaksu kavandatavast laekumisest ning millest 60,6 protsenti eraldatakse kultuuriehitistele ja 3,8 protsenti kunstide ja rahvakultuuri valdkondade õppejõudude loometöö edendamiseks;
 
-- 2) Hasartmängumaksu Nõukogule (edaspidi nõukogu) – summas, mille suurus vastab 37,4 protsendile hasartmängumaksu kavandatavast laekumisest. Nimetatud summast eraldatakse 31,8 protsenti teadus-, haridus-, laste- ja noorteprojektide toetamiseks, 22 protsenti olümpiaettevalmistusprojektide toetamiseks, 10 protsenti teiste spordiprojektide toetamiseks, 31,7 protsenti hasartmängusõltuvusega ning pere, meditsiini ja hoolekandega ning vanurite ja puuetega inimestega seotud projektide toetamiseks, 4 protsenti kultuuriprojektide toetamiseks ning 0,5 protsenti käesoleva paragrahvi lõikes 4 nimetatud nõukogu teenindamisega seotud kulude katteks;
+- 2) Rahandusministeeriumile või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsusasutusele – summas, mille suurus vastab 12,7 protsendile hasartmängumaksu kavandatavast laekumisest ja mida kasutatakse regionaalsete investeeringutoetuste andmiseks;
 
-- 3) Rahandusministeeriumile või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsusasutusele – summas, mille suurus vastab 12,7 protsendile hasartmängumaksu kavandatavast laekumisest ja mida kasutatakse regionaalsete investeeringutoetuste andmiseks;
+- 3) Haridus- ja Teadusministeeriumile – summas, mille suurus vastab 10,1 protsendile hasartmängumaksu kavandatavast laekumisest ning mida kasutatakse teadus-, haridus-, laste- ja noorteprojektide toetamiseks;
 
-- 4) Eesti Punasele Ristile – summas, mille suurus vastab 3,9 protsendile hasartmängumaksu kavandatavast laekumisest.
+- 4) Sotsiaalministeeriumile – summas, mille suurus vastab 15,3 protsendile hasartmängumaksu kavandatavast laekumisest ning millest 93,5 protsenti eraldatakse meditsiini, hoolekande, perede, vanurite ja puuetega inimestega seotud projektide toetamiseks ja 6,5 protsenti hasartmängusõltuvusega inimestega seotud tegevuste toetamiseks;
 
-(3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud toetuse taotlemise, andmise, kasutamise ning tagasinõudmise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.
+- 5) Kultuuriministeeriumile – summas, mille suurus vastab 14,1 protsendile hasartmängumaksu kavandatavast laekumisest ja millest 58,2 protsenti eraldatakse olümpiaettevalmistusprojektide toetamiseks, 3,5 protsenti puuetega inimeste spordikatusorganisatsioonide võistlusspordi projektide toetamiseks, 26,2 protsenti muude spordiprojektide toetamiseks, 10,5 protsenti kultuuriprojektide toetamiseks ning 1,6 protsenti spordivõistlustega manipuleerimise vastase võitlusega seotud tegevuste toetamiseks.
 
-(3¹) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud toetuse taotlemise, andmise, kasutamise ning tagasinõudmise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(2¹) Käesoleva paragrahvi lõike 2 punktides 3–5 nimetatud ministeeriumid võivad kasutada kuni 0,5 protsenti neis punktides nimetatud summadest samades punktides nimetatud toetuste administreerimisega seotud kulude katteks.
 
-(4) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud projektide toetamiseks esitatud taotlused vaatab läbi ning toetuse andmise ja selle suuruse otsustab Riigikogu moodustatud nõukogu, millesse kuulub kuus Riigikogu liiget, üks Haridus- ja Teadusministeeriumi, üks Kultuuriministeeriumi ja üks Sotsiaalministeeriumi esindaja. Nõukogu teenindamise tagab Vabariigi Valitsus.
+(3) [Kehtetu]
 
-(5) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud projektide toetamiseks esitatakse taotlused nõukogule käesoleva paragrahvi lõike 3 alusel kehtestatud Vabariigi Valitsuse määruses nimetatud ministeeriumi kaudu. Ministeerium kontrollib taotluse ja sellega koos esitatud dokumentide vastavust õigusaktidega kehtestatud nõuetele ning edastab materjalid nõukogule koos oma kirjaliku arvamusega kümne tööpäeva jooksul materjalide saamisest arvates. Nõukogu otsustab toetuse andmise või sellest keeldumise kahe kuu jooksul taotluse vastuvõtmisest arvates. Nõukogu otsusest teatab taotlejale ministeerium.
+(3¹) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud toetuse taotlemise, andmise, kasutamise ning tagasinõudmise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Nõukogu istungi kutsub kokku ja seda juhatab nõukogu esimees, tema äraolekul nõukogu aseesimees. Nõukogu on otsustusvõimeline, kui kohal on vähemalt pool nõukogu liikmetest. Nõukogu teeb otsuseid lihthäälteenamusega. Häälte võrdse jaotumise korral on otsustav nõukogu esimehe hääl.
+(4) [Kehtetu]
+
+(5) [Kehtetu]
+
+(6) [Kehtetu]
 
 (7) [Kehtetu]
 
