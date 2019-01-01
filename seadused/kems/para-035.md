@@ -1,6 +1,6 @@
-# § 35. Tehnilise Järelevalve Ameti pädevus
+# § 35. Tarbijakaitse ja Tehnilise Järelevalve Ameti pädevus
 
-Tehnilise Järelevalve Amet on pädev asutus, kelle ülesanded kemikaalide valdkonnas on:
+Tarbijakaitse ja Tehnilise Järelevalve Amet on pädev asutus, kelle ülesanded kemikaalide valdkonnas on:
 
 - 1) anda ohtliku ettevõtte ja suurõnnetuse ohuga ettevõtte käitamislubasid, sealhulgas kooskõlastada kohustuslikke dokumente, hinnates ohtlikkuse määramist, õnnetuse ennetusmeetmeid ja suurõnnetuse vältimise põhimõtteid;
 
