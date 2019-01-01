@@ -40,7 +40,9 @@
 
 (2³) Kui tootja taotleb põhivõrguettevõtjalt hinnangut enda vastavuse kohta käesoleva paragrahvi lõikes 2² nimetatud tingimusele, peab põhivõrguettevõtja hinnangu andma 90 päeva jooksul alates asjakohase taotluse laekumisest. Taotluse menetlemise tähtaeg peatub, kui põhivõrguettevõtjale ei ole esitatud otsuse tegemiseks vajalikku teavet.
 
-(2⁴) Alla 1 MW elektrilise võimsusega tootmisseadme puhul peab tootja asjakohane tootmisseade käesoleva paragrahvi lõikes 2 nimetatud toetuse saamiseks elektrienergiat tootma hiljemalt 2018. aasta 31. detsembril.
+(2⁴) Tootmisseadme puhul, mille elektriline võimsus on suurem kui 50 kW ja väiksem kui 1 MW, peab tootja asjakohane tootmisseade käesoleva paragrahvi lõikes 2 nimetatud toetuse saamiseks elektrienergiat tootma hiljemalt 2018. aasta 31. detsembril.
+
+(2⁵) Alla 50 kW elektrilise võimsusega tootmisseadmega toodetud elektrienergia eest võib tootja saada käesoleva paragrahvi lõikes 2 nimetatud toetust juhul, kui elektrienergiat toodetakse hiljemalt 2020. aasta 31. detsembril ning asjakohase tootmisseadme rajamiseks ei ole tootja saanud riigilt investeeringutoetust.
 
 (3) Konkurentsiamet võib kooskõlastada tootja taotluse alusel käesoleva paragrahvi lõike 2 punktides 1–3 nimetatud toetuse määrast erineva määra, kui elektrienergia on toodetud tõhusa koostootmise režiimil taastuvast energiaallikast või turbast. Uue toetuse määra kooskõlastamisel esitab Majandus- ja Kommunikatsiooniministeerium Euroopa Komisjonile eraldi riigiabi teatise vastavalt konkurentsiseaduse §-le 34¹. Konkurentsiameti uut kooskõlastatud toetuse määra hakkab põhivõrguettevõtja rakendama pärast Euroopa Komisjoni lubavat otsust.
 
