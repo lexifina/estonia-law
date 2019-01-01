@@ -10,7 +10,7 @@
 
 (4) Intressiarvestus peatub toetuse saaja pankroti väljakuulutamisel.
 
-(5) Kui tagasinõudmise otsuses ettenähtud tähtpäevaks toetust ei tagastata, peab toetuse saaja maksma tagasimaksmisele kuuluva toetuse summa jäägilt viivist 0,1 protsenti iga toetuse tagasimaksmisega viivitatud kalendripäeva eest toetuse väljamaksmise valuutas.
+(5) Kui tagasinõudmise otsuses ettenähtud tähtpäevaks toetust ei tagastata, peab toetuse saaja maksma tagasimaksmisele kuuluva toetuse summa jäägilt viivist 0,1 protsenti iga toetuse tagasimaksmisega viivitatud kalendripäeva eest toetuse väljamaksmise valuutas. Viivise arvestamine lõpeb, kui viivise summa ületab selle arvestamise aluseks oleva tagasinõutava toetuse suuruse.
 
 (6) Riigiasutus ei pea intressi ega viivist tasuma. Kui komisjon nõuab viivise tasumist riigilt, tasub riigiasutus viivist riigi poolt komisjonile tasutud summa ulatuses.
 
