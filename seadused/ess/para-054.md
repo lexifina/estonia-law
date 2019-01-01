@@ -1,8 +1,8 @@
 # § 54. Märkimisväärse turujõuga ettevõtja kohustused teenuste jaemüügiturul
 
-(1) Kui Tehnilise Järelevalve Amet leiab käesoleva seaduse § 44 kohaselt jaemüügiturul teostatud turuanalüüsi tulemusena, et mõnel § 43 lõike 1 kohaselt piiritletud jaemüügiturul ei toimi konkurents ning § 50 lõikes 1 sätestatud juurdepääsu ja sidumisega seotud kohustuse kehtestamine sideettevõtjale ei taga konkurentsi toimimist, kehtestab Tehnilise Järelevalve Amet vastaval teenuse turul märkimisväärse turujõuga ettevõtjaks tunnistatud ettevõtjale käesoleva paragrahvi lõikes 2 sätestatud ühe või mitu kohustust.
+(1) Kui Tarbijakaitse ja Tehnilise Järelevalve Amet leiab käesoleva seaduse § 44 kohaselt jaemüügiturul teostatud turuanalüüsi tulemusena, et mõnel § 43 lõike 1 kohaselt piiritletud jaemüügiturul ei toimi konkurents ning § 50 lõikes 1 sätestatud juurdepääsu ja sidumisega seotud kohustuse kehtestamine sideettevõtjale ei taga konkurentsi toimimist, kehtestab Tarbijakaitse ja Tehnilise Järelevalve Amet vastaval teenuse turul märkimisväärse turujõuga ettevõtjaks tunnistatud ettevõtjale käesoleva paragrahvi lõikes 2 sätestatud ühe või mitu kohustust.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud alusel võib Tehnilise Järelevalve Amet kohustada märkimisväärse turujõuga ettevõtjat hoiduma:
+(2) Käesoleva paragrahvi lõikes 1 sätestatud alusel võib Tarbijakaitse ja Tehnilise Järelevalve Amet kohustada märkimisväärse turujõuga ettevõtjat hoiduma:
 
 - 1) ülemäära kõrgete hindade rakendamisest;
 
@@ -12,8 +12,8 @@
 
 - 4) pakutavate teenuste omavahelisest põhjendamatust sidumisest selliselt, et klient on sunnitud ühe teenuse kasutamisel kasutama ka teist teenust ja tasuma selle eest.
 
-(3) Käesoleva paragrahvi lõikes 2 loetlemata kohustusi võib Tehnilise Järelevalve Amet kehtestada üksnes käesoleva seaduse § 48¹ lõikes 8 sätestatud korda järgides.
+(3) Käesoleva paragrahvi lõikes 2 loetlemata kohustusi võib Tarbijakaitse ja Tehnilise Järelevalve Amet kehtestada üksnes käesoleva seaduse § 48¹ lõikes 8 sätestatud korda järgides.
 
-(4) Kui käesoleva paragrahvi alusel on märkimisväärse turujõuga ettevõtjale kehtestatud kohustusi, peab märkimisväärse turujõuga ettevõtja kasutama vajalikke ja kohaseid kuluarvestuse meetodeid. Tehnilise Järelevalve Ametil on õigus määrata kuluarvestuse meetodid ja aruandluse vormid.
+(4) Kui käesoleva paragrahvi alusel on märkimisväärse turujõuga ettevõtjale kehtestatud kohustusi, peab märkimisväärse turujõuga ettevõtja kasutama vajalikke ja kohaseid kuluarvestuse meetodeid. Tarbijakaitse ja Tehnilise Järelevalve Ametil on õigus määrata kuluarvestuse meetodid ja aruandluse vormid.
 
-(5) Märkimisväärse turujõuga ettevõtjale käesoleva paragrahvi alusel kehtestatud kohustuste täitmist kontrollib igal aastal Tehnilise Järelevalve Amet või Tehnilise Järelevalve Ameti tellimusel vastavaid eriteadmisi omav sõltumatu isik. Märkimisväärse turujõuga ettevõtja avaldab oma veebilehel kord aastas kinnituse nimetatud kohustuste täitmise kohta.
+(5) Märkimisväärse turujõuga ettevõtjale käesoleva paragrahvi alusel kehtestatud kohustuste täitmist kontrollib igal aastal Tarbijakaitse ja Tehnilise Järelevalve Amet või Tarbijakaitse ja Tehnilise Järelevalve Ameti tellimusel vastavaid eriteadmisi omav sõltumatu isik. Märkimisväärse turujõuga ettevõtja avaldab oma veebilehel kord aastas kinnituse nimetatud kohustuste täitmise kohta.

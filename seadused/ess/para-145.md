@@ -1,3 +1,3 @@
-# § 145. Tehnilise Järelevalve Ameti haldusaktid
+# § 145. Tarbijakaitse ja Tehnilise Järelevalve Ameti haldusaktid
 
-Käesolevas seaduses sätestatud ülesannete täitmiseks annab Tehnilise Järelevalve Amet haldusakte. Tehnilise Järelevalve Ameti haldusaktid on ettekirjutus ja otsus.
+Käesolevas seaduses sätestatud ülesannete täitmiseks annab Tarbijakaitse ja Tehnilise Järelevalve Amet haldusakte. Tarbijakaitse ja Tehnilise Järelevalve Ameti haldusaktid on ettekirjutus ja otsus.

@@ -2,7 +2,7 @@
 
 (1) Valdkonna eest vastutaval ministril on õigus kooskõlas raadiosageduste kasutamise eesmärkidega määrata raadiosageduste kasutamise võimalus käesoleva seaduse §-s 11 sätestatud sagedusloata, kehtestades raadiosageduste kasutamise tingimused kindlaks määratud raadiosageduste osas ning tehnilised nõuded, mis on vajalikud, et vältida raadiohäireid ning tagada seadmete koostoime ja avalikkuse kaitse elektromagnetväljade kahjuliku mõju eest.
 
-(2) Tehnilise Järelevalve Amet avaldab raadiosageduste sagedusloata kasutamise tingimused oma veebilehel.
+(2) Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab raadiosageduste sagedusloata kasutamise tingimused oma veebilehel.
 
 (3) Valdkonna eest vastutav minister võib muuta käesoleva paragrahvi lõike 1 alusel kehtestatud raadiosageduste kasutamise tingimusi, kui:
 

@@ -1,6 +1,6 @@
 # § 120⁴. Liidesest teavitamine
 
-(1) Sideettevõtja avalikustab sideteenuse osutamise käigus lõppkasutajale pakutavate liideste tüüpide spetsifikatsioonid enne sideteenuse osutamise alustamist nende liideste kaudu. Sideettevõtja ajakohastab spetsifikatsioonid vähemalt üks kord aastas. Liideste avalikustamisest ja ajakohastamisest teatab sideettevõtja kolme tööpäeva jooksul Tehnilise Järelevalve Ametile.
+(1) Sideettevõtja avalikustab sideteenuse osutamise käigus lõppkasutajale pakutavate liideste tüüpide spetsifikatsioonid enne sideteenuse osutamise alustamist nende liideste kaudu. Sideettevõtja ajakohastab spetsifikatsioonid vähemalt üks kord aastas. Liideste avalikustamisest ja ajakohastamisest teatab sideettevõtja kolme tööpäeva jooksul Tarbijakaitse ja Tehnilise Järelevalve Ametile.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud liideste tüüpide spetsifikatsioonide avalikustamise ja ajakohastamise korra kehtestab valdkonna eest vastutav minister
 

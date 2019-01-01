@@ -22,4 +22,4 @@
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud avaliku konkursi läbiviimise korra ning lõigetes 2¹ ja 2² nimetatud nõuded ja tingimused kehtestab valdkonna eest vastutav minister.
 
-(5) Tehnilise Järelevalve Amet avaldab Eesti raadiosagedusplaani oma veebilehel.
+(5) Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab Eesti raadiosagedusplaani oma veebilehel.

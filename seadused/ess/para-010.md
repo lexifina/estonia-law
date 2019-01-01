@@ -1,6 +1,6 @@
 # § 10. Eesti raadiosagedusplaani muutmine
 
-(1) Tehnilise Järelevalve Amet vaatab vähemalt kord aastas Eesti raadiosagedusplaani läbi ning esitab valdkonna eest vastutavale ministrile ettepaneku Eesti raadiosagedusplaani muutmiseks, kui:
+(1) Tarbijakaitse ja Tehnilise Järelevalve Amet vaatab vähemalt kord aastas Eesti raadiosagedusplaani läbi ning esitab valdkonna eest vastutavale ministrile ettepaneku Eesti raadiosagedusplaani muutmiseks, kui:
 
 - 1) seda tingib elektroonilise side tehnoloogia areng;
 
