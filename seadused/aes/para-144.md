@@ -6,7 +6,7 @@
 
 - 2) põhikiri;
 
-- 3) panga teatis osakapitali sissemaksmise kohta kui asutamislepingu kohaselt tuleb sissemaksed teha enne osaühingu äriregistrisse kandmist;
+- 3) krediidiasutuse või makseasutuse teatis osakapitali sissemaksmise kohta kui asutamislepingu kohaselt tuleb sissemaksed teha enne osaühingu äriregistrisse kandmist;
 
 - 3¹) osanike nimed, isiku- või registrikoodid ja aadressid ning igaühe osa nimiväärtus. Aadressi ning isiku- ja registrikoodi suhtes kohaldatakse käesoleva seadustiku § 62;
 

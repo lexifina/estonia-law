@@ -8,7 +8,7 @@
 
 - 3) põhikirja uus tekst, kui põhikirja muudetakse;
 
-- 4) aktsiakapitali suurendamisel uute sissemaksetega – panga teatis aktsiakapitali sissemaksmise kohta;
+- 4) aktsiakapitali suurendamisel uute sissemaksetega – krediidiasutuse või makseasutuse teatis aktsiakapitali sissemaksmise kohta;
 
 - 5) fondiemissiooni korral – selle läbiviimise aluseks olnud majandusaasta aruanne või vahebilanss;
 

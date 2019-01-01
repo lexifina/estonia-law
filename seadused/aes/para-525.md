@@ -20,6 +20,8 @@
 
 - 6²) teeb §-s 521¹ nimetatud toiminguid;
 
+- 6³) otsustab registrisse e-posti aadressi kandmise ja selle muutmise;
+
 - 7) täidab muid teenistuskohustusi valdkonna eest vastutava ministri kehtestatud korras.
 
 (2¹) [Kehtetu]
