@@ -12,6 +12,6 @@
 
 - 5) iseseisvalt ämmaemandusabi osutamine.
 
-(2) Haiglavõrgu arengukavas nimetatud haigla pidajale antakse tegevusluba tervishoiuteenuse osutamiseks ainult temale haiglavõrgu arengukavaga kinnitatud haigla liigi osas.
+(2) Haiglavõrgu kavas nimetatud haigla pidajale antakse tegevusluba tervishoiuteenuse osutamiseks ainult temale haiglavõrgu kavaga kinnitatud haigla liigi osas.
 
 (3) Tegevusluba annab õiguse osutada tervishoiuteenuseid tegevusloas märgitud tegevuskohas.

@@ -32,7 +32,7 @@
 
 (4²) Kui haigekassa, arvestades käesoleva paragrahvi lõikes 4 nimetatud asjaolusid, sõlmib ravi rahastamise lepingu tervishoiuteenuse osutajaga esimest korda, sõlmitakse leping kuni kolmeaastase tähtajaga.
 
-(5) Haigekassa sõlmib vähemalt viieaastase tähtajaga ravi rahastamise lepingu isikuga, kes peab tervishoiuteenuste korraldamise seaduse § 55 lõike 1 alusel Vabariigi Valitsuse määrusega kehtestatud haiglavõrgu arengukavas nimetatud haiglat.
+(5) Haigekassa sõlmib vähemalt viieaastase tähtajaga ravi rahastamise lepingu isikuga, kes peab tervishoiuteenuste korraldamise seaduse § 55 lõike 1 alusel Vabariigi Valitsuse määrusega kehtestatud haiglavõrgu kavas nimetatud haiglat.
 
 (5¹) Haigekassa sõlmib vähemalt viieaastase tähtajaga ravi rahastamise lepingu kinnitatud perearsti nimistu alusel üldarstiabi osutava isikuga.
 
