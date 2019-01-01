@@ -1,6 +1,8 @@
 # § 46. Füüsilise ja juriidilise isiku relva ja laskemoona hoidmine
 
-(1) Füüsiline isik peab hoidma relva hoiukohas, mis asub isiku elukohas või tema määratud aadressil asuvas hoiukohas, mis on kooskõlastatud Politsei- ja Piirivalveametiga.
+(1) Füüsiline isik peab hoidma relva hoiukohas, mis asub isiku elukohas või tema määratud aadressil asuvas hoiukohas, mis on kooskõlastatud Politsei- ja Piirivalveametiga. Lisaks võib relva hoida kuni kahes eri aadressil asuvas ajutises hoiukohas, mis on kooskõlastatud Politsei- ja Piirivalveametiga.
+
+(1¹) Füüsiline isik, kellele on väljastatud paralleelrelvaluba, võib hoida relva käesoleva paragrahvi lõikes 1 sätestatud hoiukohas või relva omaniku nõusolekul tema relva hoiukohas.
 
 (2) Juriidiline isik peab hoidma relva tema poolt määratud hoiukohas.
 
@@ -29,6 +31,8 @@
 (7) Teisi relvi hoitakse hoiukohas, mis asub relvakapis, lukustatavas sahtlis või laekas.
 
 (8) Relvakapp, lukustatav sahtel ega laegas ei ole nõutav ühe relva ja selle laskemoona puhul. Sel juhul tuleb relva ja selle laskemoona hoida hoiukohas, mis on kõrvalisele isikule raskesti avastatav ja kättesaadav.
+
+(8¹) Akustilist relva tuleb hoida hoiukohas, mis on kõrvalisele isikule raskesti avastatav ja kättesaadav. Rohkem kui üht akustilist relva tuleb hoida käesoleva paragrahvi lõikes 3 sätestatud korras.
 
 (9) Politsei- ja Piirivalveamet kontrollib vähemalt kaks korda aastas juriidilise isiku relvade ja laskemoona hoidmise nõuete täitmist. Kontrollimise tulemuse kohta koostatakse akt kahes eksemplaris, millest üks antakse kontrollitavale isikule ja teine lisatakse relvatoimikusse.
 
