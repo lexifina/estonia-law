@@ -4,8 +4,8 @@
 
 (2) Tööõnnetus liigitatakse raskusastme järgi kergeks, raskeks või surmaga lõppenud tööõnnetuseks. Raskeks loetakse tööõnnetust, mis põhjustas töötajale raske kehavigastuse või eluohtliku seisundi.
 
-(3) Arst teatab raskest ja surmaga lõppenud tööõnnetusest ning töötajale tööõnnetuse tagajärjel ajutise töövõimetuse määramisest viivitamata kirjalikult või kirjalikku taasesitamist võimaldavas vormis Tööinspektsiooni kohalikule asutusele.
+(3) Arst teatab raskest ja surmaga lõppenud tööõnnetusest ning töötajale tööõnnetuse tagajärjel ajutise töövõimetuse määramisest viivitamata kirjalikult või kirjalikku taasesitamist võimaldavas vormis Tööinspektsioonile.
 
 (3¹) Tööinspektsioon teavitab tööandjat viivitamata kirjalikult või Tööinspektsiooni kliendiportaali kaudu kirjalikku taasesitamist võimaldavas vormis käesoleva paragrahvi lõikes 3 nimetatud teate saamisest.
 
-(4) Tööandja teatab raskest või surmaga lõppenud tööõnnetusest viivitamata Tööinspektsiooni kohalikule asutusele ning surmaga lõppenud tööõnnetusest ka politseile.
+(4) Tööandja teatab raskest või surmaga lõppenud tööõnnetusest viivitamata Tööinspektsioonile ning surmaga lõppenud tööõnnetusest ka politseile.

@@ -1,25 +1,21 @@
 # § 24. Tööõnnetuse ja kutsehaigestumise uurimine ning registreerimine
 
-(1) Tööõnnetuse ja kutsehaigestumise asjaolud ja põhjused selgitab uurimine, mille viib läbi tööandja ning milles hääleõigusega peab osalema töökeskkonnavolinik, selle puudumisel töötajate usaldusisik. Kui tööandjal puuduvad vajalikud teadmised, peab ta uurimisse kaasama pädeva eksperdi.
+(1) Tööandja uurib kõiki tööõnnetusi ja kutsehaigestumisi. Tööõnnetuse ja kutsehaigestumise uurimise eesmärk on välja selgitada tööõnnetuse ja kutsehaigestumise asjaolud ja põhjused ning kindlaks määrata abinõud samalaadse juhtumi kordumise vältimiseks. Uurimises osaleb hääleõigusega töökeskkonnavolinik, tema puudumisel muu töötajate esindaja. Kui tööandjal puuduvad vajalikud teadmised, peab ta uurimisse kaasama pädeva eksperdi.
 
-(1¹) Kui tööõnnetus toimub füüsilisest isikust ettevõtjaga käesoleva seaduse § 12 lõikes 8 sätestatud olukorras, teeb kõik käesolevas peatükis sätestatud tööõnnetusega seotud toimingud tööandja, kes korraldab töid või kellega füüsilisest isikust ettevõtjal on lepinguline suhe.
+(2) Kui tööõnnetus on toimunud füüsilisest isikust ettevõtjaga käesoleva seaduse § 12 lõikes 8 sätestatud olukorras, teeb kõik käesolevas peatükis sätestatud tööõnnetusega seotud toimingud töid korraldav ettevõtja.
 
-(2) Tööandja esitab uurimistulemuste kohta raporti kannatanule või tema huvide kaitsjale ja Tööinspektsiooni kohalikule asutusele. Raportis nimetatakse abinõud, mida tööandja rakendab samalaadse tööõnnetuse ja kutsehaiguse ennetamiseks.
+(3) Tööandja registreerib kõik tööõnnetused ja kutsehaigestumised ning teeb sellekohased andmed, sealhulgas uurimise tulemused, teatavaks kannatanule, töökeskkonnaspetsialistile, töökeskkonnanõukogule, töökeskkonnavolinikule ja teistele töötajate esindajatele.
 
-(3) Tööandja registreerib kõik tööõnnetused, kutsehaigusjuhud ja tööst põhjustatud haigestumised ning teeb sellekohased andmed teatavaks töökeskkonnaspetsialistile, töökeskkonnavolinikule, töötajate usaldusisikule ja töökeskkonnanõukogule.
+(4) Tööandja koostab kutsehaigestumise uurimise tulemuste kohta raporti. Tööõnnetuse uurimise tulemuste kohta tuleb raport koostada juhul, kui tööõnnetuse tagajärg on ajutine töövõimetus, raske kehavigastus või surm. Tööandja esitab raporti kannatanule või tema huvide kaitsjale ja Tööinspektsioonile.
 
-(3¹) Tööõnnetuse ja kutsehaigestumise uurimise käigus ning tööst põhjustatud haigestumisest saadud andmed töötaja terviseseisundi kohta on delikaatsed isikuandmed, mida töödeldakse isikuandmete kaitse seaduses sätestatud korras.
+(5) Tööinspektsioon uurib vajaduse korral tööõnnetusi ja kutsehaigestumisi.
 
-(4) Tööinspektor uurib kõiki surmaga lõppenud tööõnnetusi ning vajadusel kutsehaigusjuhtumeid ja teisi tööõnnetusi. Uurimise vajaduse otsustab Tööinspektsiooni kohaliku asutuse juhataja.
+(6) Tööinspektsioon ei uuri tööõnnetust, millega seoses toimub kriminaalmenetlus.
 
-(4¹) Tööinspektoril on õigus nõuda tööandjalt täiendava uurimise läbiviimist ja tööõnnetuse või kutsehaiguse raporti muutmist juhul, kui ta tuvastab, et uurimine ei ole läbi viidud või raport ei ole koostatud nõuetekohaselt.
+(7) Pärast kriminaalmenetluse lõpetamist uurib Tööinspektsioon surmaga lõppenud tööõnnetusi, raske tervisekahjustusega lõppenud tööõnnetusi, mille puhul alustati kriminaalmenetlust töötervishoiu ja tööohutuse nõuete eiramise tõttu, ja vajaduse korral tööõnnetusi, mille puhul alustati kriminaalmenetlust ettevaatamatusest töötervishoiu ja tööohutuse nõuete eiramise tõttu.
 
-(5) Tööõnnetuse ja kutsehaigestumise uurimise andmeid säilitatakse 55 aastat.
+(8) Tööinspektsioonil on õigus nõuda tööandjalt täiendavat uurimist ja tööõnnetuse või kutsehaigestumise raporti muutmist juhul, kui ta tuvastab, et uurimist ei ole tehtud või raport ei ole koostatud nõuetekohaselt.
 
-(6) Tööõnnetuse ja kutsehaigestumise registreerimise, teatamise ja uurimise korra kehtestab Vabariigi Valitsus.
+(9) Tööõnnetuse ja kutsehaigestumise uurimise andmeid säilitatakse 55 aastat.
 
-(7) [Kehtetu]
-
-(8) [Kehtetu]
-
-(9) Tööinspektsioon esitab andmeid tööturuteenuste ja -toetuste seaduse § 8¹ alusel asutatud andmekogusse selle põhimäärusele vastavas mahus ja korras.
+(10) Tööõnnetuse ja kutsehaigestumise registreerimise, teatamise ja uurimise korra kehtestab Vabariigi Valitsus määrusega.

@@ -6,7 +6,7 @@
 
 - 2) õhu liikumise kiirus, õhutemperatuur ja -niiskus, kõrge või madal õhurõhk;
 
-- 3) masinate ja seadmete liikuvad või teravad osad, valgustuse puudused, kukkumis- ja elektrilöögioht ning muud samalaadsed tegurid.
+- 3) masinate ja seadmete liikuvad või teravad osad, valgustuse puudused, kukkumis-, elektrilöögi- ja plahvatusoht ning muud samalaadsed tegurid.
 
 (2) Tööandja peab rakendama abinõusid, et füüsikalistest ohuteguritest tulenevat terviseriski vältida või viia see võimalikult madalale tasemele.
 

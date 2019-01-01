@@ -2,9 +2,9 @@
 
 (1) Töökeskkond on ümbrus, milles inimene töötab.
 
-(2) Töökeskkonnas toimivad füüsikalised, keemilised, bioloogilised, füsioloogilised ja psühholoogilised tegurid ei või ohustada töötaja ega muu töökeskkonnas viibiva isiku elu ega tervist.
+(2) Töökeskkonnas toimivad füüsikalised, keemilised, bioloogilised, füsioloogilised ja psühhosotsiaalsed tegurid ei või ohustada töötaja ega muu töökeskkonnas viibiva isiku elu ega tervist.
 
-(3) Töökeskkonna keemiliste ohutegurite ja käesoleva seaduse § 6 lõike 1 punktis 1 loetletud füüsikaliste ohutegurite parameetrid ei tohi ületada piirnorme. Piirnorm on ohuteguri parameetri ajaühikus mõõdetud keskmine väärtus, mis 8-tunnise tööpäeva (40-tunnise töönädala) jooksul töötajale mõjudes ei põhjusta tervisekahjustust.
+(3) Töökeskkonna keemiliste ohutegurite ja käesoleva seaduse § 6 lõike 1 punktis 1 loetletud füüsikaliste ohutegurite parameetrid ei tohi ületada piirnorme.
 
 (4) Töökeskkonna ohutegurite piirnormid ja ohutegurite parameetrite mõõtmise korra kehtestab Vabariigi Valitsus.
 
