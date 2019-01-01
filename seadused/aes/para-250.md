@@ -6,7 +6,7 @@
 
 - 2) põhikiri;
 
-- 3) panga teatis aktsiakapitali sissemaksmise kohta;
+- 3) krediidiasutuse või makseasutuse teatis aktsiakapitali sissemaksmise kohta;
 
 - 4) mitterahalise sissemaksega tasumisel – sissemakse aktsiaseltsile üleandmise leping ja sissemakse väärtust tõendavad dokumendid ning audiitori poolt allakirjutatud arvamus mitterahalise sissemakse hindamise kohta, välja arvatud käesoleva seadustiku §-s 249¹ sätestatud juhul;
 

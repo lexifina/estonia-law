@@ -26,6 +26,6 @@
 
 (2) Käesoleva paragrahvi esimese lõike punktis 3¹ nimetatud kande kustutamiseks esitatavale avaldusele tuleb juurde lisada:
 
-- 1) panga teatis osakapitali sissemaksmise kohta;
+- 1) krediidiasutuse või makseasutuse teatis osakapitali sissemaksmise kohta;
 
 - 2) mitterahalise sissemaksega tasumisel – sissemakse osaühingule üleandmise leping ning juhatuse kinnitus selle kohta, et sissemakse on osaühingule üle antud ja selle väärtus katab osa nimiväärtuse, samuti käesoleva seadustiku § 143 3. lõikes nimetatud juhtudel vandeaudiitori aruanne mitterahalise sissemakse väärtuse piisavuse hindamise kontrollimise kohta.

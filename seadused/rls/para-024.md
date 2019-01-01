@@ -12,7 +12,9 @@
 
 - 5) likvideeritud mittetulundusühingu või sihtasutuse dokumentide hoidja andmete registrisse kandmine või andmete muutmine;
 
-- 6) mittetulundusühingu või sihtasutuse registrist kustutamine.
+- 6) mittetulundusühingu või sihtasutuse registrist kustutamine;
+
+- 7) andmete ja kannete muutmine automatiseeritult.
 
 (2) Riigilõivu tasumisest on vabastatud:
 

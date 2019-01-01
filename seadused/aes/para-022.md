@@ -1,6 +1,6 @@
 # § 22. Äriregistri pidamine ja kohtumenetlus
 
-(1) Äriregistrit peab Tartu Maakohtu registriosakond (edaspidi registripidaja) Eestis asuvate füüsilisest isikust ettevõtjate ettevõtete ja äriühingute kohta.
+(1) Äriregister on riigi infosüsteemi kuuluv andmekogu, mille pidamise eesmärk on koguda, säilitada ja avalikustada teavet Eestis asuvate füüsilisest isikust ettevõtjate ettevõtete, äriühingute ja välismaa äriühingu filiaalide kohta. Äriregistrit peab Tartu Maakohtu registriosakond (edaspidi registripidaja).
 
 (2) [Kehtetu]
 

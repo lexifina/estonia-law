@@ -2,7 +2,7 @@
 
 (1) Ettevõtja, muu hulgas välismaa äriühing, kellel on Eestis filiaal, võib määrata isiku, kellele saab Eestis kätte toimetada ettevõtja menetlusdokumente ja ettevõtjale suunatud tahteavaldusi (edaspidi kontaktisik). Menetlusdokumendi või tahteavalduse kontaktisikule kättetoimetamisel loetakse vastav menetlusdokument või tahteavaldus kättetoimetatuks ka ettevõtjale.
 
-(2) Kui äriühingu juhatus või seda asendav organ asub välisriigis, peab äriühing määrama käesoleva paragrahvi 1. lõikes nimetatud kontaktisiku. Kontaktisikuks võib sellisel juhul määrata üksnes notari, notaribüroo, advokaadi, advokaadibüroo, vandeaudiitori, audiitorettevõtja, mitteresidendi maksuesindaja maksukorralduse seaduse tähenduses või rahapesu ja terrorismi tõkestamise seaduse §-s 8 nimetatud usaldusfondide ja äriühingute teenuse pakkuja. Kontaktisiku aadress loetakse sellisel juhul äriühingu aadressiks.
+(2) Kui äriühingu juhatus või seda asendav organ asub välisriigis, peab äriühing määrama käesoleva paragrahvi 1. lõikes nimetatud kontaktisiku. Kontaktisikuks võib sellisel juhul määrata üksnes notari, advokaadi, advokaadibüroo, vandeaudiitori, audiitorettevõtja, mitteresidendi maksuesindaja maksukorralduse seaduse tähenduses või rahapesu ja terrorismi tõkestamise seaduse §-s 8 nimetatud usaldusfondide ja äriühingute teenuse pakkuja. Kontaktisiku aadress loetakse sellisel juhul äriühingu aadressiks.
 
 (3) Kui äriühingu juhatuse või seda asendava organi liikmel, osanikul, aktsionäril või prokuristil on elukoht Eestis, võib käesoleva paragrahvi 2. lõikes nimetatud kontaktisikuks määrata ühe samas lõikes nimetatud isikutest.
 

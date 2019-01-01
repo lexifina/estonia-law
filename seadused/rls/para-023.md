@@ -20,7 +20,11 @@
 
 - 9) likvideeritud äriühingu dokumentide hoidja andmete registrisse kandmine või andmete muutmine;
 
-- 10) kommertspandi järjekoha muutmise kande tegemine, kui selle aluseks on varasema järjekohaga pandi kustutamise tõttu järgmisel järjekohal olnud kommertspandi etteastumine.
+- 10) kommertspandi järjekoha muutmise kande tegemine, kui selle aluseks on varasema järjekohaga pandi kustutamise tõttu järgmisel järjekohal olnud kommertspandi etteastumine;
+
+- 11) andmete ja kannete muutmine automatiseeritult;
+
+- 12) ettevõtja, äriühingu ja kontaktisiku e-posti aadressi äriregistrisse kandmine ja muutmine.
 
 (2) Riigilõivu tasumisest on vabastatud:
 

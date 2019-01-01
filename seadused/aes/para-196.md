@@ -8,7 +8,7 @@
 
 - 3) osanike koosoleku protokoll või käesoleva seadustiku §-s 173 sätestatud juhul hääletamisprotokoll;
 
-- 4) osakapitali suurendamisel uute sissemaksetega – panga teatis osakapitali sissemaksmise kohta;
+- 4) osakapitali suurendamisel uute sissemaksetega – krediidiasutuse või makseasutuse teatis osakapitali sissemaksmise kohta;
 
 - 5) fondiemissiooni korral – selle läbiviimise aluseks olnud majandusaasta aruanne või vahebilanss;
 
