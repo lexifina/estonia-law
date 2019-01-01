@@ -1,3 +1,3 @@
-# § 30.
+# § 30. Haldusõiguserikkumise protokolli koostamine
 
 [Kehtetu]
