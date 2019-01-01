@@ -14,7 +14,7 @@
 
 (3) Valla- ja linnavalitsus registreerib sünde ja surmi, väljastab esmaseid sünni- ja surmatõendeid ning teeb sünni registreerimisega seonduvaid nimeõiguslikke muudatusi.
 
-(3¹) Käesoleva seaduse alusel valla- või linnavalitsuses tehtava perekonnaseisutoimingu kui kohaliku omavalitsuse üksuse täidetava riikliku ülesande kulud hüvitatakse valla- ja linnavalitsusele riigieelarvest Vabariigi Valitsuse kehtestatud ulatuses.
+(3¹) Kohaliku omavalitsuse üksuse poolt käesoleva seaduse kohaselt perekonnaseisutoimingu tegemise kui riikliku ülesande täitmise kulud hüvitatakse kohaliku omavalitsuse üksusele riigieelarvest, võttes aluseks eelarveaastale eelnenud aastal tehtud toimingute arvu ning vastava aasta riigieelarves sätestatud ühe toimingu keskmise arvutatud kulu.
 
 (3²) Maakonnakeskuse kohaliku omavalitsuse üksus käesoleva seaduse tähenduses on kohaliku omavalitsuse üksus või tema õigusjärglane, kuhu kuulub loetelus nimetatud haldusüksus:
 
