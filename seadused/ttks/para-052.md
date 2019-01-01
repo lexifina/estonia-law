@@ -2,7 +2,7 @@
 
 (1) Riigieelarvest Sotsiaalministeeriumi kaudu rahastatakse:
 
-- 1) kiirabi osutamist 10 protsendi ulatuses kiirabi aastaeelarvest;
+- 1) [Kehtetu]
 
 - 2) hädaolukorra seaduse § 11 ja riigikaitseseaduse § 5 lõike 4 alusel tervishoiuvaldkonna varu moodustamist, hoidmist ja uuendamist;
 
@@ -12,13 +12,13 @@
 
 - 5) tervishoiualast teadus- ja arendustegevust;
 
-- 6) riiklikke investeeringuid Vabariigi Valitsuse kinnitatud haiglavõrgu arengukava alusel;
+- 6) riiklikke investeeringuid Vabariigi Valitsuse kinnitatud haiglavõrgu kava alusel;
 
 - 7) valmisoleku tagamist tervishoiuteenuste osutamiseks hädaolukorras, kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal; tervishoiuteenuse osutaja tegevusvaru moodustamist ja uuendamist; tervishoiuteenuste osutamise korralduse ümberkorraldamise planeerimist ja ümberkorraldamist ning tervishoiuteenuse osutajate väljaõpet;
 
-- 7¹) valmisolekut mürgistuste raviks antidootidega;
+- 7¹) [Kehtetu]
 
-- 8) ravikindlustusega hõlmamata isikutele vältimatu abi osutamist;
+- 8) [Kehtetu]
 
 - 9) [Kehtetu]
 
