@@ -8,7 +8,7 @@
 
 - 2. jagu Elektriettevõtjatele esitatavad nõuded
 
-- 3. jagu Tegevusluba
+- 3. jagu Ettevõtja teatamis- ja loakohustus
 
 3. peatükk SÜSTEEMIVASTUTUS
 
