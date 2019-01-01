@@ -8,7 +8,7 @@
 
 - 3) vedaja on rikkunud käesoleva seaduse § 5 lõikes 3 sätestatud nõuet ja ei ole selle rikkumise kohta tehtud ettekirjutuse kohaselt puudusi ettenähtud tähtaja jooksul kõrvaldanud;
 
-- 4) vedajat, tema veokorraldusjuhti või vedaja juures töölepingu või võlaõigusliku lepingu alusel veosevedu teostavaid või teostanud autojuhte on rohkem kui ühe korra tasulisel või oma kulul korraldataval veoseveol karistatud liiklusseaduse §-de 261⁶–261⁹ rikkumise eest.
+- 4) vedajale, tema veokorraldusjuhile või vedaja juures töölepingu või võlaõigusliku lepingu alusel veosevedu teostavale või teostanud autojuhile on rohkem kui ühe korra tasulisel või oma kulul korraldataval veoseveol määratud või mõistetud karistus või mõjutustrahv liiklusseaduse §-de 261⁶–261⁹ rikkumise eest.
 
 (2) Lisaks Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 13 lõikes 3, Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1072/2009 artikli 12 lõigetes 1 ja 2 ning majandustegevuse seadustiku üldosa seaduse § 37 lõikes 2 sätestatud alustele võib tegevusloa või tegevusloa ärakirja kehtetuks tunnistada, kui:
 
@@ -18,7 +18,9 @@
 
 - 3) vedajat või tema veokorraldusjuhti on rohkem kui ühe korra tasulisel või oma kulul korraldataval veoseveol karistusseadustiku § 279 alusel karistatud autojuhi töö-, sõidu- ja puhkeaja nõuete täitmise üle riikliku järelevalve teostamise takistamise eest ning selle õigusrikkumise karistusandmed ei ole karistusregistri seaduse kohaselt sellest registrist kustutatud;
 
-- 4) vedajat, tema veokorraldusjuhti või vedaja juures töölepingu või võlaõigusliku lepingu alusel veosevedu teostavaid või teostanud autojuhte on rohkem kui ühe korra tasulisel või oma kulul korraldataval veoseveol karistatud liiklusseaduse §-de 261⁶–261⁹ rikkumise eest.
+- 4) vedajale, tema veokorraldusjuhile või vedaja juures töölepingu või võlaõigusliku lepingu alusel veosevedu teostavale või teostanud autojuhile on rohkem kui ühe korra tasulisel või oma kulul korraldataval veoseveol määratud või mõistetud karistus või mõjutustrahv liiklusseaduse §-de 261⁶–261⁹ rikkumise eest.
+
+(2¹) Käesoleva paragrahvi lõike 1 punktis 4 ja lõike 2 punktis 4 sätestatud mõjutustrahvi kohta e-toimiku süsteemi kantud andmetel on õiguslik tähendus.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud tegevusloa või tegevusloa ärakirja kehtivuse kindlaksmääratud ajaks peatamise aluseid ja käesoleva paragrahvi lõike 2 punktides 2 ja 3 sätestatud tegevusloa või tegevusloa ärakirja kehtetuks tunnistamise aluseid ei rakendata juhul, kui asjaomase haldusmenetluse käigus leitakse, et tegevusloa või tegevusloa ärakirja kehtivuse kindlaksmääratud ajaks peatamine või kehtetuks tunnistamine oleks ebaproportsionaalne meede.
 
