@@ -1,8 +1,8 @@
 # § 29. Käitamisloa kehtivuse peatamine ja kehtetuks tunnistamine
 
-(1) Käitamisloa kehtetuks tunnistamise aluse ilmnemisel võib Tehnilise Järelevalve Amet, arvestades asjaolude kaalukust, peatada käitamisloa kehtivuse. Käitamisluba peatatakse kuni peatamise aluseks olnud asjaolu kõrvaldamise või äralangemiseni.
+(1) Käitamisloa kehtetuks tunnistamise aluse ilmnemisel võib Tarbijakaitse ja Tehnilise Järelevalve Amet, arvestades asjaolude kaalukust, peatada käitamisloa kehtivuse. Käitamisluba peatatakse kuni peatamise aluseks olnud asjaolu kõrvaldamise või äralangemiseni.
 
-(2) Tehnilise Järelevalve Amet võib käitamisloa kehtetuks tunnistada, kui:
+(2) Tarbijakaitse ja Tehnilise Järelevalve Amet võib käitamisloa kehtetuks tunnistada, kui:
 
 - 1) isik on esitanud valeandmeid;
 

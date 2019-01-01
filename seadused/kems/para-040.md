@@ -2,7 +2,7 @@
 
 (1) REACH- ja CLP-määruse nõuete täitmise üle järelevalvet tegev korrakaitseorgan esitab Terviseametile tema nõudel REACH-määruse artiklis 117 ettenähtud aruande koostamiseks artiklis 127 nõutud andmed ning andmed CLP-määruse artiklis 46 nõutud aruande koostamiseks.
 
-(2) Tehnilise Järelevalve Amet ja Päästeamet arvestavad suurõnnetuse ohuga ettevõtete üle järelevalve tegemisel Euroopa Parlamendi ja nõukogu direktiivi 2012/18/EL ohtlike ainetega seotud suurõnnetuse ohu ohjeldamise ning nõukogu direktiivi 96/82/EÜ muutmise ja hilisema kehtetuks tunnistamise kohta (ELT L 197, 24.07.2012, lk 1−37) artiklist 20 tulenevaid kohustusi. Riikliku järelevalve teostamiseks koostatud ohuprognoosis tuleb kajastada vähemalt järgmisi andmeid:
+(2) Tarbijakaitse ja Tehnilise Järelevalve Amet ja Päästeamet arvestavad suurõnnetuse ohuga ettevõtete üle järelevalve tegemisel Euroopa Parlamendi ja nõukogu direktiivi 2012/18/EL ohtlike ainetega seotud suurõnnetuse ohu ohjeldamise ning nõukogu direktiivi 96/82/EÜ muutmise ja hilisema kehtetuks tunnistamise kohta (ELT L 197, 24.07.2012, lk 1−37) artiklist 20 tulenevaid kohustusi. Riikliku järelevalve teostamiseks koostatud ohuprognoosis tuleb kajastada vähemalt järgmisi andmeid:
 
 - 1) ohutusküsimuste üldhinnang;
 
@@ -18,4 +18,4 @@
 
 - 7) koostöö teiste asutustega.
 
-(3) Ohtliku ettevõtte ja suurõnnetuse ohuga ettevõtte töötajate esindajal, töötajate usaldusisikul ja töökeskkonnavolinikul on õigus olla Tehnilise Järelevalve Ameti ja Päästeameti poolt käitises tehtavate järelevalve kontrollkäikude juures, välja arvatud kui järelevalvet tegev ametisik ei pea seda vajalikuks.
+(3) Ohtliku ettevõtte ja suurõnnetuse ohuga ettevõtte töötajate esindajal, töötajate usaldusisikul ja töökeskkonnavolinikul on õigus olla Tarbijakaitse ja Tehnilise Järelevalve Ameti ja Päästeameti poolt käitises tehtavate järelevalve kontrollkäikude juures, välja arvatud kui järelevalvet tegev ametisik ei pea seda vajalikuks.

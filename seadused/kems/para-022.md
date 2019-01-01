@@ -16,6 +16,6 @@
 
 (5) Ettevõtte hädaolukorra lahendamise plaani katsetamiseks korraldab suurõnnetuse ohuga ettevõtet käitav isik vähemalt kord kolme aasta jooksul õppuse. Õppusest teavitatakse Päästeametit vähemalt 20 tööpäeva enne selle toimumist.
 
-(6) Ohtliku ettevõtte ja suurõnnetuse ohuga ettevõtte käitaja teavitab ettevõtte alalise sulgemise või tegevuse lõpetamise korral Tehnilise Järelevalve Ametit vähemalt viis tööpäeva enne ettevõtte sulgemist või tegevuse lõpetamist.
+(6) Ohtliku ettevõtte ja suurõnnetuse ohuga ettevõtte käitaja teavitab ettevõtte alalise sulgemise või tegevuse lõpetamise korral Tarbijakaitse ja Tehnilise Järelevalve Ametit vähemalt viis tööpäeva enne ettevõtte sulgemist või tegevuse lõpetamist.
 
 (7) Valdkonna eest vastutav minister kehtestab määrusega kemikaali ohtlikkuse alammäära ja ohtliku kemikaali künniskoguse ning ettevõtte ohtlikkuse kategooria määramise korra.
