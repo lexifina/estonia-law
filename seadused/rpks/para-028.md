@@ -26,7 +26,7 @@
 
 - 11) töötamise aeg talus, kui kooskõlas Eesti NSV taluseadusega oli talu maksude maksmisest vabastatud;
 
-- 12) ühel vanematest või vanema abikaasal või eestkostjal või hoolduspere vanemal kaks aastat iga lapse kohta, keda ta on kasvatanud vähemalt kaheksa aastat;
+- 12) vanemal või vanema abikaasal või eestkostjal või hoolduspere vanemal kaks aastat iga lapse kohta, keda ta on kasvatanud vähemalt kaheksa aastat;
 
 - 13) [Kehtetu]
 
@@ -35,6 +35,8 @@
 - 15) aeg, mil töötaja või käesoleva paragrahvi punktis 14 nimetatud füüsilisest isikust ettevõtja oli ajutiselt töövõimetu;
 
 - 16) kohustuslikus korras tööle rakendatud tingimisi vabadusekaotusega karistatud isiku töötamise aeg, vabadusekaotuseta paranduslikel töödel töötatud aeg või ravi- ja tööprofülaktooriumis töötatud aeg.
+
+(2¹) Isikud lepivad kokku, kelle pensioniõigusliku staaži hulka arvatakse käesoleva paragrahvi lõike 2 punktis 12 nimetatud aeg. Kui vanemad ei saavuta kokkulepet, kuid mõlemal on õigus arvata nimetatud aeg pensioniõigusliku staaži hulka, jaotatakse see võrdselt mõlema vanema vahel.
 
 (3) Sooduskorras arvatakse Eestis omandatud pensioniõigusliku staaži hulka:
 
