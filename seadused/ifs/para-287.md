@@ -10,6 +10,8 @@
 
 (5) Finantsinspektsiooni eelnevalt teavitades on depositooriumil õigus depooleping fondivalitsejapoolse olulise rikkumise korral üles öelda või loobuda depoolepingu lõppemisel käesolevas seaduses sätestatud ülesannete täitmisest.
 
-(6) Depositooriumil ja depositooriumi töötajatel tuleb teatada käesoleva seaduse nõuete rikkumisest vastavalt käesoleva seaduse § 343 lõikes 1 sätestatule ning õigusrikkumisest teavitamiseks tuleb depositooriumil tagada käesoleva seaduse § 343 lõikes 3 nimetatud kord ja tingimused.
+(6) Depositooriumil ja depositooriumi töötajatel tuleb teatada käesolevas seaduses sätestatud nõuete rikkumisest vastavalt käesoleva seaduse § 343 lõikele 1. Rikkumisest teatajale kohaldatakse käesoleva seaduse § 343 lõiget 2.
+
+(6¹) Depositoorium kehtestab oma töötajatele käesolevas seaduses sätestatud nõuete rikkumisest teavitamise korra, mis võimaldab sõltumatut ja autonoomset õigusrikkumisest teavitamist.
 
 (7) Käesolevas paragrahvis nimetatud nõuded kohalduvad ka kolmandatele isikutele, kellele on fondi vara hoidmise ülesanded edasi antud.

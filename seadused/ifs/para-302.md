@@ -1,6 +1,6 @@
 # § 302. Pensionifondi depositooriumi tegevus ja vastutus
 
-(1) Lisaks käesolevas peatükis sätestatule kontrollib pensionifondi depositoorium järgmiste tehingute vastavust õigusaktides, pensionifondi tingimustes ja prospektis ning kohustusliku pensionifondi korral kogumispensionide seaduse § 22 lõikes 1 ja § 52⁵ lõikes 3 nimetatud lepingus kehtestatud nõuetele:
+(1) Lisaks käesoleva seaduse 24. peatükis sätestatule kontrollib pensionifondi depositoorium järgmiste tehingute vastavust õigusaktides, pensionifondi tingimustes ja prospektis ning kohustusliku pensionifondi korral kogumispensionide seaduse § 22 lõikes 1 ja § 52⁵ lõikes 3 nimetatud lepingus kehtestatud nõuetele:
 
 - 1) pensionifondi osakute vahetamine;
 

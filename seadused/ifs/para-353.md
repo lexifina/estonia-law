@@ -1,6 +1,6 @@
 # § 353. Nõuded fondivalitseja tegevisiku isiklikule tehingule
 
-(1) Käesoleva seaduse § 309 lõikes 8 nimetamata fondivalitseja kehtestab sise-eeskirjadega korra, et vältida tegevusi, millega on seotud tegevisik, kellel võib tekkida huvide konflikt või kellel on juurdepääs siseteabele Euroopa Parlamendi ja nõukogu määruse (EL) nr 596/2014, mis käsitleb turukuritarvitusi ning millega tunnistatakse kehtetuks Euroopa Parlamendi ja nõukogu direktiiv 2003/6/EÜ ja komisjoni direktiivid 2003/124/EÜ, 2003/125/EÜ ja 2004/72/EÜ (ELT L 173, 12.06.2014, lk 1–61), tähenduses või fondi investoriga seonduvale konfidentsiaalsele teabele.
+(1) Käesoleva seaduse § 309 lõikes 8 nimetamata fondivalitseja kehtestab sise-eeskirjadega korra, et vältida tegevusi, millega on seotud tegevisik, kellel võib tekkida huvide konflikt või kellel on juurdepääs siseteabele Euroopa Parlamendi ja nõukogu määruse (EL) nr 596/2014, mis käsitleb turukuritarvitusi ning millega tunnistatakse kehtetuks Euroopa Parlamendi ja nõukogu direktiiv 2003/6/EÜ ja komisjoni direktiivid 2003/124/EÜ, 2003/125/EÜ ja 2004/72/EÜ (ELT L 173, 12.06.2014, lk 1–61), tähenduses või fondi investoriga seonduvale konfidentsiaalsele teabele. Käesolevas paragrahvis tegevisiku kohta sätestatut ei kohaldata fondivalitseja nõukogu liikme isiklikule tehingule.
 
 (2) Fondivalitseja on kohustatud asjakohaste meetmetega tagama, et:
 
@@ -30,4 +30,6 @@
 
 - 1) [Kehtetu]
 
-- 2) fondi aktsiate või osakutega juhul, kui Finantsinspektsioon või teise lepinguriigi finantsjärelevalve asutus teostab fondi üle järelevalvet ja sellele fondile kohaldatakse fondivalitseja valitsetava fondiga samaväärseid riskide hajutamise nõudeid varade investeerimise suhtes ning tegevisik ja mis tahes muu isik, kelle arvel tehing tehakse, ei ole nimetatud fondi juhtimisega seotud.
+- 2) fondi aktsiate või osakutega juhul, kui Finantsinspektsioon või teise lepinguriigi finantsjärelevalve asutus teostab fondi üle järelevalvet ja sellele fondile kohaldatakse fondivalitseja valitsetava fondiga samaväärseid riskide hajutamise nõudeid varade investeerimise suhtes ning tegevisik ja mis tahes muu isik, kelle arvel tehing tehakse, ei ole nimetatud fondi juhtimisega seotud;
+
+- 3) väärtpaberiportfelli valitsemise teenuse osutamise raames, kui tehingule ei eelne sellega seonduvat teabevahetust väärtpaberiportfelli valitseja ja tegevisiku või muu isiku vahel, kelle arvel tehing tehakse.

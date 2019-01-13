@@ -21,3 +21,7 @@
 - 3) keda on karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest ja karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud;
 
 - 4) kelle suhtes kohus on vastavalt karistusseadustiku §-dele 49 ja 49¹ kohaldanud tegutsemis- või ettevõtluskeeldu, samuti isik, kelle suhtes on kohus vastavalt pankrotiseaduse §-le 91 kohaldanud ärikeeldu või kelle tegutsemisõigust ärialal on muul moel seaduse, kohtuotsuse või -määruse alusel piiratud.
+
+(5) Välisriigi kodaniku puhul on käesoleva paragrahvi lõikes 4 sätestatud asjaolude välistamise tõendamiseks aktsepteeritav tema päritoluriigi karistusregistri tõend või pädeva kohtu- või haldusorgani väljastatud samaväärne dokument, tingimusel et selle väljastamisest ei ole möödunud rohkem kui kolm kuud.
+
+(6) Kui isiku päritoluriigis ei väljastata käesoleva paragrahvi lõikes 5 nimetatud dokumenti, on aktsepteeritav ka vastava välisriigi pädeva notari, kohtu- või haldusorgani dokument, mis tõendab isiku poolt notari, kohtu- või haldusorgani või muu pädeva organi ees antud vande tõesust, tingimusel et selle dokumendi väljastamisest ei ole möödunud rohkem kui kolm kuud.

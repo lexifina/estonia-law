@@ -8,6 +8,6 @@
 
 (4) Finantsinspektsioon teeb enda rakendatavad meetmed enne teatavaks lepinguriigi finantsjärelevalve asutusele.
 
-(5) Erandjuhul võib Finantsinspektsioon investorite või avaliku huvi kaitse eesmärgil rakendada käesoleva seaduse § 440 lõikes 2 või 5 sätestatud nõudeid rikkuva lepinguriigi tööandja pensionifondi pakkuja suhtes meetmeid ilma neid enne pakkuja finantsjärelevalve asutusele teatavaks tegemata.
+(5) Kui lepinguriigi tööandja pensionifondi pakkumisel rikutakse käesoleva seaduse § 440 lõikes 2 või 5 sätestatud tingimusi, on Finantsinspektsioonil õigus taotleda selle lepinguriigi finantsjärelevalve asutuselt, et viimane arestiks lepinguriigi tööandja pensionifondi valitseja või tema depositooriumi kontod või rakendaks nimetatud isikute varale kasutamise või käsutamise keeldu või piirangut vara säilimise tagamiseks.
 
-(6) Finantsinspektsioon teeb käesoleva paragrahvi lõikes 5 nimetatud meetmete rakendamise viivitamata teatavaks Euroopa Komisjonile, Euroopa Väärtpaberiturujärelevalve Asutusele ja lepinguriigi finantsjärelevalve asutusele.
+(6) Kui lepinguriigi tööandja pensionifondi pakkumise üle järelevalve teostamisel esineb Finantsinspektsioonil erimeelsus selle lepinguriigi finantsjärelevalve asutusega, on Finantsinspektsioonil õigus erimeelsuse lahendamiseks pöörduda Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutuse poole Euroopa Parlamendi ja nõukogu määruse (EL) nr 1094/2010 artikli 31 punkti c kohaselt.

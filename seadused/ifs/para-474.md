@@ -11,3 +11,5 @@
 (5) Kui Finantsinspektsiooni arvamuse kohaselt ei ole tervendamiskava realiseeritav või see ei taga määratud väljamaksetega tööandja pensionifondi pensioniskeemiga hõlmatud isikute huvide kaitset või kui määratud väljamaksetega tööandja pensionifond ei ole võimeline tähtaegselt ellu viima tervendamiskavas esitatud tegevusi ja meetmeid, on Finantsinspektsioonil õigus ettekirjutusega keelata fondi varaga seotud tehingute või toimingute tegemine või piirata nende mahtu, tunnistada fondi tegevusluba kehtetuks või rakendada muid käesolevast seadusest tulenevaid meetmeid.
 
 (6) Rakendatud meetmetest teavitab Finantsinspektsioon viivitamata nende lepinguriikide finantsjärelevalve asutusi, kus määratud väljamaksetega tööandja pensionifondi pakutakse.
+
+(7) Käesoleva seaduse §-s 462 sätestatud meetmeid võib Finantsinspektsioon rakendada ka selle lepinguriigi finantsjärelevalve asutuse taotlusel, kus määratud väljamaksetega tööandja pensionifondi pakutakse.

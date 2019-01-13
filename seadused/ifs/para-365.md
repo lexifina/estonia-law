@@ -4,7 +4,7 @@
 
 - 1) edasiandmine on kooskõlas fondi investeerimispoliitikaga ja fondivalitseja otsusega sellise poliitika rakendamise kohta;
 
-- 2) vara investeerimine antakse edasi Eestis või välisriigis asutatud fondivalitsejale, krediidiasutusele või investeerimisühingule, kellel on tegevusluba väärtpaberiportfelli valitsemise teenuse osutamiseks.
+- 2) vara investeerimine antakse edasi Eestis või välisriigis asutatud ja tegevusluba omavale fondivalitsejale või väärtpaberiportfelli valitsemise teenuse osutamise õigust omavale krediidiasutusele või investeerimisühingule.
 
 (2) Vara investeerimise ülesannet ei või edasi anda fondi depositooriumile ega sellisele kolmandale isikule, kellel võib ilmneda huvide konflikt fondivalitseja, fondi või fondi investoriga.
 

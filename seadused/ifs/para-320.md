@@ -1,6 +1,6 @@
 # § 320. Tegevusloa ulatuse muutmise menetlus
 
-(1) Tegevusloa ulatuse muutmise taotlemisele kohaldatakse käesoleva seaduse §-des 308 ja 314–316 sätestatut, arvestades käesoleva seaduse §-s 319 nimetatud erisustega. Tegevusloa ulatuse muutmise avalduse vaatab Finantsinspektsioon läbi ning teeb otsuse täiendava tegevusloa andmise või tegevusloa kehtetuks tunnistamise kohta kahe kuu jooksul avalduse laekumisest arvates.
+(1) Tegevusloa ulatuse muutmise taotlemisele kohaldatakse käesoleva seaduse §-des 308 ja 314–316 sätestatut, arvestades käesoleva seaduse §-s 319 nimetatud erisustega. Finantsinspektsioon vaatab tegevusloa ulatuse muutmise avalduse läbi ning teeb otsuse täiendava tegevusloa andmise või tegevusloa kehtetuks tunnistamise kohta kahe kuu jooksul kõigi vajalike andmete ja dokumentide saamisest arvates, kuid hiljemalt kuus kuud pärast nõuetekohase taotluse esitamist.
 
 (2) Finantsinspektsioon võib keelduda tegevusloa kehtetuks tunnistamisest, kui:
 
