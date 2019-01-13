@@ -16,6 +16,8 @@
 
 - 4) pensioniskeemiga hõlmatud isikutele kuuluva fondi vara tagastusväärtuse arvestamise kord.
 
+(4¹) Määratud väljamaksetega tööandja pensionifondi põhikirjas tuleb fondi investeerimispoliitika kirjeldamisel märkida, kas ja kuidas järgitakse vastutustundliku investeerimise põhimõtteid ning kas ja kuidas võetakse investeerimisotsuste tegemisel arvesse keskkonna-, kliima-, sotsiaalseid ja juhtimistegureid.
+
 (5) Määratud väljamaksetega tööandja pensionifondi põhikirjas võib ette näha ka muid tingimusi, mis ei ole vastuolus õigusaktidega.
 
 (6) Pensioniskeemiga hõlmatud isikud on töötajad, avalikud teenistujad ning juhtimis- ja kontrollorgani liikmed, kelle eest lepinguriigi tööandja teeb sissemakseid määratud väljamaksetega tööandja pensionifondi, samuti isikud, kelle eest enam sissemakseid ei tehta, kuid kelle ees fondil on kohustused, sealhulgas isikud, kellele tehakse fondist väljamakseid.

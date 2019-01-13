@@ -20,7 +20,7 @@
 
 - 5) väikefondi valitsejana tegutsemine;
 
-- 6) investeerimisteenuste ja kõrvalteenuste ning muude käesoleva seaduse §-s 307 nimetatud teenuste osutamine.
+- 6) investeerimisteenuste ja kõrvalteenuste osutamine.
 
 (6) Fondivalitseja võib valitseda neid fonde ja osutada neid investeerimisteenuseid või kõrvalteenuseid, milleks tal on tegevusluba, kui käesolevast seadusest ei tulene teisiti.
 

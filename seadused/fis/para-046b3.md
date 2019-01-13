@@ -2,7 +2,11 @@
 
 (1) Inspektsioon teavitab teise lepinguriigi finantsjärelevalve asutust, kes teostab finantsjärelevalvet tööandjapensioni pakkuva ettevõtja üle, Eestis piiriüleselt tööandjapensioni teenust pakkuvast ning selleks Inspektsioonilt loa saanud ettevõtjast.
 
-(2) Inspektsioon teavitab Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutust, kui tööandjapensionide skeemidele kohaldatakse usaldatavusnormatiivi nõudeid, mida ei hõlma Euroopa Parlamendi ja nõukogu direktiivi 2003/41/EÜ tööandjapensioni kogumisasutuste tegevuse ja järelevalve kohta (ELT L 235, 23.09.2003, lk 10–21) artikli 20 lõikes 1 osutatud riigisisesed sotsiaal- ja tööõigusaktid.
+(2) Inspektsioon teavitab Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutust, kui tööandjapensionide skeemidele kohaldatakse usaldatavusnormatiivi nõudeid, mida ei hõlma Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/2341 tööandja kogumispensioni asutuste tegevuse ja järelevalve kohta (ELT L 354, 23.12.2016, lk 37–85) artikli 11 lõikes 1 osutatud riigisisesed sotsiaal- ja tööõigusaktid, ning ajakohastab seda teavet vähemalt iga kahe aasta tagant.
+
+(2¹) Inspektsioon teavitab Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutust tööandja pensionifondist ja määratud väljamaksetega tööandja pensionifondist, mida pakutakse teistes lepinguriikides, nimetades need lepinguriigid.
+
+(2²) Inspektsioon teavitab Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutust tööandja pensionifondist, mille valitsemise loa ta on fondivalitsejalt ära võtnud, ja määratud väljamaksetega tööandja pensionifondist, kellelt ta on tegevusloa ära võtnud.
 
 (3) Inspektsioon edastab Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutusele kord aastas järgmise teabe:
 

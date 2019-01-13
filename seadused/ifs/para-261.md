@@ -33,3 +33,5 @@
 (3) Usaldusfondi usaldusosaniku sissemaksete tagastamisele ja vähendamisele ei kohaldata äriseadustiku § 132 lõigetes 2–4 ning §-s 133 sätestatut.
 
 (4) Usaldusfondist lahkuvale usaldusosanikule ei kohaldata äriseadustiku § 102 lõigetes 2 ja 3 sätestatut.
+
+(5) Sissemakse täielikult tasunud usaldusosanik ei vastuta usaldusühingu kohustuste eest. Kui usaldusosanik ei ole oma sissemakset täielikult tasunud ja usaldusfondi kohustust ei ole võimalik täita usaldusfondi vara arvel, vastutab usaldusosanik usaldusfondi ees oma tasumata sissemakse ulatuses. Sissemakse tasumist usaldusfondile saab nõuda ka võlausaldaja, arvestades ühingulepingu tingimusi sissemaksete tasumise kohta. Usaldusosaniku vastutusele ei kohaldata äriseadustiku §-e 101 ja 124 ning § 132 lõiget 1.

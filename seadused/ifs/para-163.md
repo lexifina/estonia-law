@@ -6,4 +6,4 @@
 
 (3) Ühinemisel uue aktsiaseltsifondi asutamisega kohalduvad lisaks käesolevas paragrahvis sätestatule aktsiaseltsifondi äriregistrile esitatavale avaldusele ja äriregistri kandele käesoleva seaduse §-s 34 sätestatud nõuded.
 
-(4) Aktsiaseltsifondi lõppbilanss koostatakse vastavalt aktsiaseltsifondi majandusaasta aruande osaks olevale bilansile esitatavatele nõuetele ja sellele kohaldatakse käesolevas seaduses aktsiaseltsifondi majandusaasta aruande kinnitamise ning audiitorkontrolli teostamise kohta sätestatut. Lõppbilanss koostatakse ühinemise jõustumise kavandatud kuupäevale eelneva päeva seisuga.
+(4) Aktsiaseltsifondi lõppbilanss koostatakse vastavalt aktsiaseltsifondi majandusaasta aruande osaks olevale bilansile esitatavatele nõuetele ja sellele kohaldatakse käesolevas seaduses aktsiaseltsifondi majandusaasta aruande kinnitamise ning audiitorkontrolli teostamise kohta sätestatut.

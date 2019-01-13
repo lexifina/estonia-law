@@ -226,7 +226,7 @@
 
     - 3. jaotis Täiendavad nõuded alternatiivfondi valitseja juhtimisele ja tegevusele
 
-    - 4. jaotis Täiendavad nõuded kohustusliku pensionifondi valitseja juhtimisele ja tegevusele
+    - 4. jaotis Täiendavad nõuded pensionifondi valitseja juhtimisele ja tegevusele
 
   - 4. jagu Fondivalitseja ülesannete edasiandmine
 

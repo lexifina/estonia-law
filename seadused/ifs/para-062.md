@@ -18,7 +18,7 @@
 
 - 8) muud andmed, mida registripidaja peab vajalikuks.
 
-(2) Kui osakuomanikule või aktsionärile kuuluvaid osakuid või aktsiaid hoiab tema eest kolmas isik, kellel on seadusest tulenev õigus hoida osakuid või aktsiaid oma nimel ja teise isiku arvel, võib käesoleva paragrahvi lõike 1 punktis 3 või 4 nimetatud andmetena kanda registrisse kolmanda isiku andmed. Kui teise isiku nimel ja arvel hoiab osakuid või aktsiaid kolmas isik, ei kanta registrisse käesoleva paragrahvi lõike 1 punktis 7 nimetatud andmeid.
+(2) Kui osakuomanikule või aktsionärile kuuluvaid osakuid või aktsiaid hoiab tema eest kolmas isik, kellel on seadusest tulenev õigus hoida osakuid või aktsiaid oma nimel ja teise isiku arvel, võib käesoleva paragrahvi lõike 1 punktis 3 või 4 nimetatud andmetena kanda registrisse kolmanda isiku andmed. Kui teise isiku nimel ja arvel hoiab osakuid või aktsiaid kolmas isik, ei kanta registrisse käesoleva paragrahvi lõike 1 punktis 7 nimetatud andmeid. Käesoleva lõike esimeses lauses nimetatud kolmandal isikul on õigus anda fondivalitsejale infot investorite kohta, kellele kuuluvaid osakuid või aktsiaid nimetatud kolmas isik hoiab.
 
 (3) Registri andmete töötlemisel lähtub registripidaja isikuandmete kaitse seaduses sätestatud nõuetest ja fondivalitseja või aktsiaseltsifondi kehtestatud või fondivalitseja või aktsiaseltsifondi ja registripidaja vahel kokku lepitud andmete käitlemise korrast. Andmete käitlemise korraga tagatakse isikuandmete kestvalt muutumatu säilitamine ning nende piisav kaitse loata töötlemise ja hävimise eest.
 

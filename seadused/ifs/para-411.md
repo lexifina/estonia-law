@@ -14,7 +14,7 @@
 
 - 3) filiaali juhtide nimed ja kontaktandmed.
 
-(3) Finantsinspektsioon esitab nõuetekohase teabe sihtriigi finantsjärelevalve asutusele koos omapoolse ingliskeelse kinnitusega, et fondivalitsejale on antud tegevusluba vastavalt Euroopa Parlamendi ja nõukogu direktiivis 2011/61/EL sätestatule. Nimetatud kinnitus ja käesoleva paragrahvi lõikes 1 nimetatud teave esitatakse ühe kuu jooksul nõuetekohase teabe saamisest arvates. Filiaali asutamisel esitatakse nimetatud kinnitus ning käesoleva paragrahvi lõigetes 1 ja 2 nimetatud teave ühe kuu jooksul nõuetekohase teabe saamisest arvates.
+(3) Finantsinspektsioon esitab nõuetekohase teabe sihtriigi finantsjärelevalve asutusele koos omapoolse ingliskeelse kinnitusega, et fondivalitsejale on antud tegevusluba vastavalt Euroopa Parlamendi ja nõukogu direktiivis 2011/61/EL sätestatule. Nimetatud kinnitus ja käesoleva paragrahvi lõikes 1 nimetatud teave esitatakse ühe kuu jooksul nõuetekohase teabe saamisest arvates. Filiaali asutamisel esitatakse nimetatud kinnitus ning käesoleva paragrahvi lõigetes 1 ja 2 nimetatud teave kahe kuu jooksul nõuetekohase teabe saamisest arvates.
 
 (4) Finantsinspektsioon võib keelduda käesoleva paragrahvi lõikes 3 nimetatud teabe sihtriigi finantsjärelevalvele asutusele esitamisest vaid juhul, kui fondivalitseja tegevus või esitatud teave ei vasta käesolevas seaduses sätestatud nõuetele.
 

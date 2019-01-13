@@ -8,4 +8,4 @@
 
 (2) Käesoleva paragrahvi lõike 1 kohaselt Finantsinspektsioonile andmete esitamisega ei riku fondivalitseja töötaja või muu fondivalitseja tegevusega seotud kolmas isik talle õigusakti või lepinguga pandud andmete saladuses hoidmise kohustust.
 
-(3) Fondivalitseja kehtestab korra, millega nähakse ette käesoleva paragrahvi lõike 1 alusel asjaoludest teavitamiseks sõltumatu ja eraldatud kanal, teate vastuvõtmise menetlus ja teate kontroll, rikkumisest või kahjust teavitanud töötaja ebavõrdse kohtlemise vältimise meetmed, töötaja isikuandmete kaitse meetmed ning teabe esitamise konfidentsiaalsus.
+(3) Fondivalitseja kehtestab oma töötajatele käesolevas seaduses sätestatud nõuete rikkumisest teavitamise korra, mis võimaldab sõltumatut õigusrikkumisest teavitamist.

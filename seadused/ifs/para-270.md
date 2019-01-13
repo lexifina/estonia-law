@@ -10,7 +10,7 @@
 
 - 3) majandusaastal alternatiivfondi valitseja juhtidele ja teistele töötajatele, kelle tööülesannete hulka kuulub fondi riskiprofiili oluliselt mõjutavate riskide võtmine, makstud töötasude summa.
 
-(3) Fondi aastaaruanne peab olema auditeeritud.
+(3) Fondi aastaaruandes esitatud bilanss ning kulude ja tulude aruanne peavad olema auditeeritud.
 
 (4) Kui aastaaruanne on avalikustatud vastavalt väärtpaberituru seaduses emitendile kohaldatavatele nõuetele, tuleb aastaaruandele lisada käesoleva paragrahvi lõikes 2 nimetatud teave, kui seda ei ole esitatud emitendi aastaaruandes.
 

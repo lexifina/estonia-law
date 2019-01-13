@@ -1,6 +1,6 @@
 # § 453. Tegevusloata väikefondi valitseja tegevuse registreerimine
 
-(1) Väikefondi valitseja, kes ei taotle tulenevalt käesoleva seaduse § 306 lõikest 3 Finantsinspektsioonilt tegevusluba, peab oma tegevuse registreerima viivitamata pärast fondi valitsemisega alustamist või kui tal on kavatsus hakata usaldusfondi valitsema, sealhulgas täisosanikuna.
+(1) Eestis asutatud väikefondi valitseja, kes ei taotle tulenevalt käesoleva seaduse § 306 lõikest 3 Finantsinspektsioonilt tegevusluba, peab oma tegevuse registreerima viivitamata pärast fondi valitsemisega alustamist või kui tal on kavatsus hakata usaldusfondi valitsema, sealhulgas täisosanikuna.
 
 (2) Väikefondi valitseja registreerimiseks esitab fondivalitseja juhatus Finantsinspektsioonile kirjaliku avalduse ning järgmised andmed ja dokumendid komisjoni delegeeritud määruse (EL) nr 231/2013 lisas 4 esitatud vormil (avaldus, andmed ja dokumendid ühiselt edaspidi käesolevas paragrahvis taotlus):
 
