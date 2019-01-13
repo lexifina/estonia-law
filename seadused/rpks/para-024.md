@@ -10,11 +10,11 @@
 
 (1¹) Käesoleva seaduse alusel määratud vanaduspensionile ja käesoleva seaduse § 21 lõike 1 punkti 1 alusel arvutatud toitjakaotuspensionile arvutatakse juurde järgmine pensionilisa:
 
-- 1) ühele vanematest, vanema abikaasale, eestkostjale või hoolduspere vanemale iga lapse kohta, kes on sündinud ajavahemikus 1980. aasta 31. detsembrist kuni 2012. aasta 31. detsembrini ning keda ta on kasvatanud vähemalt kaheksa aastat, kahe pensioni aastahinde suuruses;
+- 1) vanemale, vanema abikaasale, eestkostjale või hoolduspere vanemale iga lapse kohta, kes on sündinud ajavahemikus 1980. aasta 31. detsembrist kuni 2012. aasta 31. detsembrini ning keda ta on kasvatanud vähemalt kaheksa aastat, kahe pensioni aastahinde suuruses;
 
-- 1¹) ühele vanematest, vanema abikaasale, eestkostjale või hoolduspere vanemale iga lapse kohta, kes on sündinud enne 2013. aasta 1. jaanuari ning keda ta on kasvatanud vähemalt kaheksa aastat, ühe pensioni aastahinde suuruses;
+- 1¹) vanemale, vanema abikaasale, eestkostjale või hoolduspere vanemale iga lapse kohta, kes on sündinud enne 2013. aasta 1. jaanuari ning keda ta on kasvatanud vähemalt kaheksa aastat, ühe pensioni aastahinde suuruses;
 
-- 2) ühele vanematest, vanema abikaasale, eestkostjale või hoolduspere vanemale, kes on sündinud enne 1983. aasta 1. jaanuari ja kes ei ole kohustatud isik kogumispensionide seaduse tähenduses, iga lapse kohta, kes on sündinud 2013. aasta 1. jaanuaril või hiljem ning keda ta on kasvatanud vähemalt kaheksa aastat, kolme pensioni aastahinde suuruses.
+- 2) vanemale, vanema abikaasale, eestkostjale või hoolduspere vanemale, kes on sündinud enne 1983. aasta 1. jaanuari ja kes ei ole kohustatud isik kogumispensionide seaduse tähenduses, iga lapse kohta, kes on sündinud 2013. aasta 1. jaanuaril või hiljem ning keda ta on kasvatanud vähemalt kaheksa aastat, kolme pensioni aastahinde suuruses.
 
 (2) [Kehtetu]
 
@@ -28,7 +28,7 @@
 
 (7) Kui sama lapse suhtes on õigus taotleda pensionilisa mitmel käesoleva paragrahvi lõikes 1¹ nimetatud isikul, lepivad need isikud kokku, kes õigust pensionilisale kasutab. Kokkulepet väljendab kirjalik nõusolek pensionilisa saamise õiguse kasutamisest loobumise kohta teise isiku kasuks.
 
-(8) Kui üks käesoleva paragrahvi lõikes 1¹ nimetatud isikutest ei anna teisele isikule pensionilisa taotlemiseks kirjalikku nõusolekut, on pensionilisa taotlejal õigus pöörduda vaidluse lahendamiseks kohtu poole.
+(8) Kui üks käesoleva paragrahvi lõikes 1¹ nimetatud isikutest ei anna teisele isikule pensionilisa taotlemiseks kirjalikku nõusolekut ja mõlemal isikul on õigus pensionilisale, jaotatakse pensionilisa võrdselt mõlema vanema vahel.
 
 (9) Käesoleva paragrahvi lõikeid 7 ja 8 kohaldatakse ka juhul, kui mitmel isikul on õigus taotleda sama lapse kohta pensioniõigusliku staaži arvestamist käesoleva seaduse § 28 lõike 2 punkti 12 alusel või pensionilisa käesoleva paragrahvi lõike 1¹ punkti 1 alusel.
 

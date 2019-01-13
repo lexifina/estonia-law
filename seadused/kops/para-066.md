@@ -1,4 +1,4 @@
-# § 66. Makse maksmise kohustuse rakendamine
+# § 66. Makse maksmise kohustuse rakendamine ja valikuavalduse esitamise erisused aastatel 2002–2010
 
 (1) Kohustusliku kogumispensioni makset ei pea tasuma isikud, kes on sündinud enne 1983. aasta 1. jaanuari.
 

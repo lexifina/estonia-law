@@ -16,6 +16,6 @@
 
 (2) Kui samade laste suhtes on õigus taotleda soodustingimustel vanaduspensioni mitmel käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud isikul, lepivad need isikud kokku, kes õigust soodustingimustel vanaduspensionile kasutab. Kokkulepet väljendab kirjalik nõusolek soodustingimustel vanaduspensioni õiguse kasutamisest loobumise kohta teise pensionitaotleja kasuks.
 
-(3) Kui üks käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud isikutest ei anna teisele isikule soodustingimustel vanaduspensioni taotlemiseks kirjalikku nõusolekut, on pensioni taotlejal õigus vaidluse lahendamiseks pöörduda kohtu poole.
+(3) Kui üks käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud isikutest ei anna teisele isikule soodustingimustel vanaduspensioni õiguse kasutamiseks kirjalikku nõusolekut ja mõlemal isikul on õigus soodustingimustel vanaduspensionile, määratakse soodustingimustel vanaduspension mõlemale, lähtudes iga isiku enda vanaduspensionieast. Käesoleva paragrahvi lõike 1 punktides 1–3 sätestatud aastad, mille võrra on õigus enne vanaduspensioniikka jõudmist soodustingimustel vanaduspensionile, jaotatakse võrdselt mõlema isiku vahel.
 
 (4) Soodustingimustel vanaduspension määratakse eluajaks.

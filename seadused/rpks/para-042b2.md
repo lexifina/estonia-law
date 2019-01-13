@@ -18,6 +18,6 @@
 
 - 2) välisriigis elavale isikule ei määrata ega maksta välisriiki töövõime vähenemisega seotud pensione, välja arvatud töövõime vähenemisega seotud pensione, mille maksmist jätkatakse vanaduspensionieas.
 
-(4) Käesolevas paragrahvis sätestatud erisusi ei kohaldata isikule, kes elab välisriigis, millega Eesti on sõlminud välislepingu.
+(4) Isikule, kes elab välisriigis, millega Eesti on sõlminud välislepingu, ei kohaldata käesolevas paragrahvis sätestatud erisusi välislepingu kohaldamisalas olevate pensionide määramisel ja maksmisel.
 
 (5) Kui välisriigis elavale isikule on riiklik pension määratud käesoleva paragrahvi alusel enne selle paragrahvi lõikes 4 nimetatud välislepingu jõustumist, kohaldatakse talle alates selle jõustumisest välislepingut. Määratud riiklik pension arvutatakse pensioni ümberarvutamist tingivate asjaolude tekkimisel ümber alates välislepingu jõustumise päevast.
