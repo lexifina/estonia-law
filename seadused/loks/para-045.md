@@ -1,6 +1,6 @@
 # § 45. Loomkatse läbiviimise luba ja loa andja
 
-(1) Loomkatseprojekti läbiviimiseks peab olema loomkatseprojekti luba (edaspidi luba). Loale märgitakse loomkatseprojekti kavandaja ja loomkatseprojekti eest vastutava isiku nimi ja aadress, loomkatseprojekti kaasatava isiku nimi, loomkatseprojekti läbiviimise aeg ja koht, katseloomade liik ja arv, loomkatses rakendatavad menetlused ning vajaduse korral muud loomkatse läbiviimise tingimused.
+(1) Loomkatseprojekti läbiviimiseks peab olema loomkatseprojekti luba (edaspidi luba). Loale märgitakse loomkatseprojekti loa omaniku ja loomkatseprojekti eest vastutava isiku nimi ja aadress, loomkatseprojekti läbiviimise koht, loomkatseprojekti hindamisest tulenevad eritingimused, sealhulgas loomkatseprojekti järelhindamise vajadus, ning vajaduse korral muud loomkatseprojekti läbiviimise tingimused.
 
 (2) Loa annab valdkonna eest vastutava ministri moodustatud loomkatseprojekti loakomisjon.
 

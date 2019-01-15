@@ -2,10 +2,14 @@
 
 Tegevusloale lisatakse järgmised kõrvaltingimused:
 
-- 1) isik, kes vastutab ettevõtte tegevuse nõuetekohasuse eest;
+- 1) ettevõtte tegevuse nõuetekohasuse eest vastutava isiku nimi ja kontaktandmed;
 
-- 2) isik, kes vastutab katseloomade heaolu ja hooldamise eest;
+- 2) katseloomade heaolu ja hooldamise eest vastutava isiku nimi ja kontaktandmed;
 
-- 3) veterinaararst või asjakohase kvalifikatsiooniga isik, kelle ülesanne on anda nõu katseloomade hoolduse ja ravi küsimustes;
+- 3) selle isiku nimi ja kontaktandmed, kes tagab katseloomadega tegeleva töötaja ligipääsu teabele ettevõttes peetavate loomaliikide kohta;
 
-- 4) tegevusloa tähtaeg.
+- 4) ettevõtte töötajate hariduse ja pädevuse eest vastutava isiku nimi ja kontaktandmed;
+
+- 5) selle veterinaararsti või asjakohase kvalifikatsiooniga isiku nimi ja kontaktandmed, kelle ülesanne on anda nõu katseloomade heaolu ja ravi küsimustes;
+
+- 6) tegevusloa tähtaeg.

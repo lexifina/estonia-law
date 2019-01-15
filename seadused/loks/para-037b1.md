@@ -12,4 +12,6 @@
 
 (4) Jätkusuutlik koloonia käesoleva seaduse tähenduses on koloonia, milles looma paljundamiseks kasutatakse vaid kolooniasiseselt või teisest kolooniast saadud, kuid mitte loodusest kinni püütud looma ja milles looma peetakse viisil, mis tagab tema harjumise inimesega.
 
+(4¹) Loomkatses võib kasutada ka käesoleva paragrahvi lõikes 3 sätestatud päritolu nõudele mittevastavaid ahvilisi, kui on teaduslikult põhjendatud, et loomkatse eesmärgi saavutamiseks ei piisa selliste ahviliste kasutamisest, kes on tehistingimustes kasvanud loomade järglased või pärinevad jätkusuutlikust kolooniast.
+
 (5) Loomkatses on keelatud kasutada inimahve.

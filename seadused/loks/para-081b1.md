@@ -19,3 +19,5 @@
 (9) Kui käesoleva paragrahvi lõikes 8 nimetatud dokumentide alusel on isiku enne 2013. aasta 1. jaanuari omandatud vähemalt kolmeaastane loomade tapmise ja sellega seotud toimingute tegemise kogemus tõendatud, väljastab Veterinaar- ja Toiduamet 20 tööpäeva jooksul dokumentide esitamisest arvates isikule nõukogu määruse (EÜ) nr 1099/2009 artiklis 21 nimetatud tunnistuse.
 
 (10) Käesoleva seaduse § 36 lõiked 6 ja 7 kehtivad kuni 2013. aasta 11. juulini.
+
+(11) Käesoleva seaduse alusel enne 2019. aasta 1. jaanuari antud katseloomade kasvatamise, katseloomadega varustamise ja katseloomade kasutamise tegevusload kehtivad nendes märgitud tähtaja lõpuni.

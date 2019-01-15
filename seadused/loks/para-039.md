@@ -12,4 +12,4 @@
 
 (3) Katseloomade kasvatamise, katseloomadega varustamise ja katseloomade kasutamise ettevõttele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Teaduslikult põhjendatud eesmärgil võib loomkatse läbi viia loomakasvatushoones, -rajatises, looma pidamiseks piiritletud alal või loomaaias, millele ei ole antud tegevusluba katseloomade kasutamiseks.
+(4) Loomkatse viiakse läbi katseloomade kasutamise ettevõttes, välja arvatud juhul, kui on teaduslikult põhjendatud, et seda on vaja teha väljaspool nimetatud ettevõtet, näiteks looduskeskkonnas, loomakasvatushoones, -rajatises, looma pidamiseks piiritletud alal või loomaaias, milles tegutsemiseks ei ole antud tegevusluba katseloomade kasutamiseks.
