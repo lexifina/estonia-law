@@ -16,4 +16,4 @@
 
 - 6) sihtkapitali osaliseks finantseerimiseks.
 
-(3) Töötukassal on õigus Euroopa Sotsiaalfondist rahastatavate tegevuste kulude finantseerimiseks kasutada ajutiselt kuni väljamaksetaotluse rahuldamiseni koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vahendeid. Väljamaksetaotluse rahuldamata jätmisel kaetakse eelnimetatud tegevuste kulud tööturuteenuste ja -toetuste seaduse §-s 40 ettenähtud vahenditest.
+(3) Töötukassal on õigus tööhõivet soodustavast Euroopa Liidu toetusest kaasrahastatavate tegevuste kulude finantseerimiseks kasutada ajutiselt kuni väljamaksetaotluse rahuldamiseni koondamise ja tööandja maksejõuetuse korral makstavate hüvitiste sihtfondi vahendeid. Väljamaksetaotluse rahuldamata jätmise korral kaetakse eelnimetatud tegevuste kulud käesoleva seaduse §-s 38¹ ettenähtud vahenditest.

@@ -16,4 +16,4 @@
 
 (4) Töötukassa teeb töövõimetoetuse määramise otsuse käesoleva paragrahvi lõikes 2 nimetatud isikule kümne tööpäeva jooksul päevast arvates, kui lõpeb ravikindlustuse seaduse § 57 lõike 1 alusel isiku õigus saada haigushüvitist, kuid mitte varem kui kümne tööpäeva jooksul töövõime hindamise otsuse tegemise päevast arvates.
 
-(5) Töötukassa saadab isikule käesoleva paragrahvi lõigetes 3 ja 4 nimetatud töövõimetoetuse määramise otsuse vastavalt isiku poolt töövõimetoetuse taotluses tehtud valikule elektrooniliselt, lihtkirjaga või tähtkirjaga või teeb selle kättesaadavaks töötukassa kohalikus osakonnas viie tööpäeva jooksul otsuse tegemise päevast arvates.
+(5) Töötukassa toimetab käesoleva paragrahvi lõigetes 3 ja 4 nimetatud töövõimetoetuse määramise otsuse isikule kätte elektrooniliselt, posti teel lihtkirjaga või töötukassa kohalikus osakonnas.

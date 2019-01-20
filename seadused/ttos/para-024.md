@@ -16,6 +16,6 @@
 
 (8) Tööinspektsioonil on õigus nõuda tööandjalt täiendavat uurimist ja tööõnnetuse või kutsehaigestumise raporti muutmist juhul, kui ta tuvastab, et uurimist ei ole tehtud või raport ei ole koostatud nõuetekohaselt.
 
-(9) Tööõnnetuse ja kutsehaigestumise uurimise andmeid säilitatakse 55 aastat.
+(9) [Kehtetu]
 
 (10) Tööõnnetuse ja kutsehaigestumise registreerimise, teatamise ja uurimise korra kehtestab Vabariigi Valitsus määrusega.

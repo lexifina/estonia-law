@@ -10,9 +10,9 @@
 
 (3) Kui osalise või puuduva töövõimega isiku sissetulek töövõimetoetuse maksmise kuule eelnenud kalendrikuul ületab 90-kordset kehtivat päevamäära, arvutatakse toetuse suurus ümber, vähendades tema toetust töövõimetoetuse maksmise kuu eest summa võrra, mis on pool tema sissetuleku ja 90-kordse päevamäära vahest.
 
-(3¹) Kui töövõimetoetuse saaja on tõendanud, et tasu või hüvitist maksti ettenähtud kalendrikuust erineval ajal, loetakse tasu või hüvitis väljamakstuks kalendrikuul, millal maksja oleks pidanud selle tegelikult välja maksma.
+(3¹) Kui töövõimetoetuse saaja on tõendanud, et tema sissetulek töövõimetoetuse maksmise kuule eelnenud kalendrikuul ületas 90-kordset kehtivat päevamäära puhkusetasu, tööandja makstava haigushüvitise või ajutise töövõimetuse hüvitise väljamaksmise aja või temast olenemata põhjusel muutunud tasu või hüvitise väljamaksmise aja tõttu, loetakse sissetulek saaduks kalendrikuul, millal see oleks välja makstud, kui nimetatud asjaolusid ei oleks esinenud.
 
-(3²) Kui töövõimetoetuse saaja on tõendanud, et tema sissetulek töövõimetoetuse maksmise kuule eelnenud kalendrikuus ületas 90-kordset kehtivat päevamäära seetõttu, et talle on makstud puhkuse- ja töötasu samas kalendrikuus, loetakse puhkusetasu väljamakstuks puhkusel viibitud kuul. Kui puhkuse periood hõlmab mitut kuud, võib töötukassa lugeda puhkusetasu väljamakstuks mitmel kuul proportsionaalselt puhkuse kestusega.
+(3²) [Kehtetu]
 
 (3³) Kui töövõimetoetuse saaja on tõendanud, et ta osutas teenust pikema kui ühekuulise võlaõigusliku lepingu alusel ja talle on tasu välja makstud lepingu kestusest vähemate kuude eest, võib töötukassa väljamakstud tasude summa jagada lepingu kestuse kalendrikuude arvuga.
 

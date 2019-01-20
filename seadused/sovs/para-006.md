@@ -20,4 +20,4 @@
 
 (3) Diskrimineerimiseks loetakse ka isiku ebasoodsamat kohtlemist tema soo tõttu seoses tema kuulumisega töötajate või tööandjate organisatsioonidesse või muudesse organisatsioonidesse, mille liikmed tegutsevad teataval kutsealal, samuti seoses tema osalemisega nende töös ning seoses nende organisatsioonide poolt antavate soodustustega.
 
-(4) Tööandja ning tööturuteenuse osutajana majandustegevuse registrisse kantud eraõiguslik juriidiline isik ja füüsilisest isikust ettevõtja ei või nõuda tema poole tööleidmise sooviga pöördunud isikult andmeid käesoleva paragrahvi lõike 2 punktis 1 nimetatud asjaolude kohta.
+(4) Ettevõtja, kes tegeleb tööturuteenuste ja -toetuste seaduse § 12 lõikes 1 nimetatud töövahendusega, ja tööandja ei või nõuda tema poole tööleidmise sooviga pöördunud isikult andmeid käesoleva paragrahvi lõike 2 punktis 1 nimetatud asjaolude kohta.

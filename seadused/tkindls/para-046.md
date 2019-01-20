@@ -1,6 +1,6 @@
 # § 46. Enammakstud hüvitiste tagasinõudmine
 
-(1) Kindlustatule, töötajale või ametnikule (edaspidi hüvitise saaja) õigusliku aluseta määratud ja makstud hüvitised nõuab töötukassa hüvitise saajalt tagasi.
+(1) Töötukassa võib nõuda kindlustatule, töötajale või ametnikule (edaspidi hüvitise saaja) õigusliku aluseta määratud ja makstud hüvitised hüvitise saajalt tagasi.
 
 (2) Hüvitise saajale õigusliku aluseta määratud ja makstud töötuskindlustushüvitise võib töötukassa nõuda tagasi tööandjalt, kui hüvitis maksti tööandja esitatud ebaõigete andmete tõttu ja hüvitise saajalt ei ole võimalik hüvitist tagasi nõuda.
 
@@ -12,4 +12,4 @@
 
 (6) Kui isik ei maksa alusetult määratud ja makstud hüvitisi tagasi, tehakse enammakstud summade tagasinõudmiseks ettekirjutus koos hoiatusega. Hoiatuses märgitud tähtaja jooksul ettekirjutuse täitmata jätmise korral on töötukassal õigus anda ettekirjutus sundtäitmiseks täitemenetluse seadustikus sätestatud korras.
 
-(7) Ettekirjutus koos hoiatusega saadetakse isikule posti teel kolme päeva jooksul ettekirjutuse ja hoiatuse tegemise päevast arvates.
+(7) Ettekirjutus koos hoiatusega toimetatakse kätte elektrooniliselt või posti teel väljastusteatega tähtkirjaga.

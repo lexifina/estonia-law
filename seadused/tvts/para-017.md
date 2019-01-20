@@ -6,7 +6,7 @@
 
 - 1) tema arvelduskontole Eestis maksja kulul;
 
-- 2) tema töötukassas vormistatud kirjaliku avalduse, digitaalselt allkirjastatud elektroonilise avalduse või notariaalselt tõestatud avalduse alusel teise isiku, sealhulgas kohaliku omavalitsuse üksuse arvelduskontole Eestis maksja kulul;
+- 2) tema elektroonilise, notariaalselt tõestatud või töötukassa kohalikus osakonnas vormistatud kirjaliku avalduse alusel teise isiku, sealhulgas kohaliku omavalitsuse üksuse pangakontole Eestis maksja kulul;
 
 - 3) posti teel kojukandena saaja kulul või
 

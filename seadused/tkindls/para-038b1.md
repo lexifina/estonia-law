@@ -10,6 +10,8 @@
 
 - 1) tööturuteenuste osutamiseks;
 
-- 2) tööturutoetuste, välja arvatud töötutoetuse maksmiseks.
+- 2) tööturutoetuste, välja arvatud töötutoetuse maksmiseks;
 
 - 3) [Kehtetu]
+
+- 4) tööhõivet soodustavast Euroopa Liidu toetusest kaasrahastatavate teenuste osutamiseks ja toetuste maksmiseks.

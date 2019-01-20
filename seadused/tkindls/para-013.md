@@ -16,4 +16,4 @@
 
 (3) Töötuskindlustushüvitise maksmise lõpetamise otsuse teeb töötukassa.
 
-(4) Töötukassa saadab käesoleva paragrahvi lõikes 3 nimetatud otsuse kindlustatule vastavalt avalduses tehtud valikule lihtkirjaga või elektrooniliselt kolme päeva jooksul otsuse tegemise päevast arvates.
+(4) Töötukassa toimetab käesoleva paragrahvi lõikes 3 nimetatud otsuse kindlustatule kätte elektrooniliselt või posti teel lihtkirjaga.

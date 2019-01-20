@@ -10,4 +10,4 @@
 
 (5) Kui töövõimetoetuse maksmine lõpetatakse enne enammakstud summa tagasimaksmist ja töövõimetoetuse saaja ei maksa enammakstud summat tagasi, tehakse enammakstud summa tagasinõudmiseks ettekirjutus koos hoiatusega. Hoiatuses märgitud tähtaja jooksul ettekirjutuse täitmata jätmise korral on töötukassal õigus anda ettekirjutus sundtäitmiseks täitemenetluse seadustikus sätestatud korras.
 
-(6) Töötukassa toimetab kätte ettekirjutuse koos hoiatusega töövõimetoetuse saajale elektrooniliselt, lihtkirjaga või tähtkirjaga või teeb selle kättesaadavaks töötukassa kohalikus osakonnas viie tööpäeva jooksul ettekirjutuse ja hoiatuse tegemise päevast arvates.
+(6) Käesoleva paragrahvi lõikes 5 nimetatud ettekirjutus koos hoiatusega toimetatakse kätte elektrooniliselt või posti teel väljastusteatega tähtkirjaga.
