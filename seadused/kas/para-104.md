@@ -20,7 +20,7 @@
 
 - 8) nõuda krediidiasutuse sise-eeskirjade ja protseduurireeglite ning tasustamise põhimõtete muutmist, sealhulgas kehtestada täiendavaid edasilükkavaid tingimusi tulemustasude või nende osade väljamaksmisele, piirata või keelata tulemustasude väljamaksmist teatud aktsiate, aktsiaoptsioonide või muude sarnaste õiguste vormis;
 
-- 9) nõuda krediidiasutuse nõukogult juhatuse liikme tagasikutsumist;
+- 9) nõuda krediidiasutuse nõukogult juhatuse liikme tagasikutsumist või tema volituste ajutist peatamist;
 
 - 10) nõuda krediidiasutuse üldkoosolekult nõukogu liikme tagasikutsumist, kui esineb käesoleva seaduse § 50 lõikes 1 nimetatud alus;
 
@@ -42,9 +42,11 @@
 
 - 19) nõuda sisemeetodite mudelite parendamist;
 
-- 20) nõuda õigusaktides ettenähtud teabe avalikustamist.
+- 20) nõuda õigusaktides ettenähtud teabe avalikustamist;
 
-(2) Lähtudes käesoleva seaduse § 63¹ lõikes 1 sätestatust, on Finantsinspektsioonil õigus ettekirjutusega nõuda käesoleva seaduse §-des 86⁴⁴–86⁴⁹ ning Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 sätestatud nõudeid ületavaid omavahendeid, kui krediidiasutuse kõik riskid ei ole piisavalt kaetud omavahenditega või riskijuhtimine ei ole korraldatud käesoleva seaduse ja selle alusel antud õigusaktide nõuete kohaselt.
+- 21) nõuda õigusaktides ettenähtud teabe esitamist või koostöökohustuse täitmist.
+
+(2) Lähtudes käesoleva seaduse § 63¹ lõikes 1 sätestatust, on Finantsinspektsioonil õigus ettekirjutusega nõuda §-des 86⁴⁴–86⁴⁹ ning Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 sätestatud nõudeid ületavaid omavahendeid, kui krediidiasutuse kõik riskid, sealhulgas samas määruses nimetamata riskid, ei ole piisavalt kaetud omavahenditega või riskijuhtimine ei ole korraldatud käesoleva seaduse ja selle alusel antud õigusaktide nõuete kohaselt.
 
 (3) Finantsinspektsioonil on õigus lubada ettekirjutuses ettenähtud ajavahemiku jooksul krediidiasutusel usaldatavusnormatiive mitte täita, kui see on vajalik krediidiasutuse tervendamiskava elluviimiseks seoses finantsstabiilsuse tagamisega. Eelnimetatud ajavahemik ei või olla pikem kui kuus kuud.
 

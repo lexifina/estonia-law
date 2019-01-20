@@ -8,4 +8,4 @@
 
 - 1) tegemist on käesoleva seaduse § 4 punktides 3–5 nimetatud sõidukiga;
 
-- 2) kindlustusjuhtumi toimumise ajaks oli sõiduk liiklusregistrist kustutatud, sealhulgas ajutiselt kustutatud, või sõiduki registrikanne oli peatatud.
+- 2) kindlustusjuhtum põhjustatakse liiklusregistris registreerimata sõidukiga, sealhulgas sõidukiga, mis loetakse registreerimata sõidukiks, või sõidukiga, mille suhtes on rakendunud automaatne liikluskindlustus.

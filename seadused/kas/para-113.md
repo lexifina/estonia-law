@@ -30,7 +30,7 @@
 
 (6) Moratooriumihaldur peab välja selgitama, kas krediidiasutus suudab makseraskused kõrvaldada ja oma tegevust jätkata.
 
-(7) Moratooriumihaldur esitab Finantsinspektsioonile hiljemalt 30 päeva jooksul ametisse määramisest arvates kirjaliku aruande krediidiasutuse finantsseisundist. Aruande vormi kehtestab Eesti Pank.
+(7) Moratooriumihaldur esitab Finantsinspektsioonile 30 päeva jooksul pärast ametisse määramist Finantsinspektsiooni nõutud vormis kirjaliku aruande krediidiasutuse finantsseisundi kohta.
 
 (8) Moratooriumihaldur on kohustatud esitama tegevusaruandeid Finantsinspektsiooni nõudmisel, kuid mitte harvem kui üks kord kuus.
 

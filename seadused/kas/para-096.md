@@ -10,6 +10,8 @@
 
 (5) Finantsinspektsioon jälgib ja hindab pidevalt, kas krediidiasutuses rakendatavad strateegiad, juhtimise korraldus, protseduurid, sealhulgas raamatupidamises rakendatavad protseduurid, aruandlussüsteemid ja sisekontroll on kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013, käesoleva seaduse ja muude õigusaktide nõuetega, et usaldusväärselt hinnata riske, sealhulgas süsteemset riski ja stressitesti käigus ilmnenud riski, ning hindab, kas likviidsus ja omavahendid on piisavad krediidiasutuse usaldusväärseks juhtimiseks ja riskide katmiseks. Finantsinspektsioon hindab vähemalt kord aastas, kas krediidiasutuse kõik riskid on, lähtudes käesoleva seaduse § 63¹ lõikes 1 sätestatust, piisavalt omavahenditega kaetud.
 
+(5¹) Võttes arvesse asjaomase krediidiasutuse suurust ja süsteemset olulisust ning selle tegevuse laadi, ulatust ja keerukust, võib Finantsinspektsioon käesoleva paragrahvi lõikes 5 nimetatud hindamist teostada harvem kui kord aastas, välja arvatud krediidiasutuse suhtes, mis kujutab endast süsteemset riski finantssüsteemile või mille jätkuvat majanduslikku usaldusväärsust ähvardavad märkimisväärsed riskid või mille puhul on Finantsinspektsioon viimasest hindamisest alates tuvastanud käesolevas seaduses või Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 sätestatud nõuete olulise rikkumise.
+
 (6) Finantsinspektsioon hindab muu hulgas krediidiasutuse:
 
 - 1) väärtpaberistamise tehingute tegemise tingimusi;

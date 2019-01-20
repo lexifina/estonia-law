@@ -2,13 +2,23 @@
 
 (1) Automaatne liikluskindlustus on sundkindlustuse liik, mille eesmärk on:
 
-- 1) anda liiklusregistris registreeritud lepinguta sõidukile, välja arvatud vanasõiduk ja võistlusauto, automaatne kindlustuskaitse;
+- 1) anda liiklusregistris registreeritud lepinguta sõidukile, välja arvatud vanasõiduk ja võistlussõiduk, automaatne kindlustuskaitse;
 
 - 2) vähendada lepinguta sõidukite osakaalu liikluses;
 
 - 3) koguda rahalisi vahendeid lepinguta sõidukitega ja automaatse kindlustuskaitsega sõidukitega tekitatud kahjude hüvitamiseks.
 
-(2) Automaatse liikluskindlustuse kindlustussuhe tekib fondi ja kindlustuskohustusega isiku vahel, kui liiklusregistris registreeritud sõiduki puhul, välja arvatud vanasõiduki ja võistlusauto, on kindlustuskohustus täitmata.
+(2) Automaatne kindlustuskaitse lepinguta sõiduki, välja arvatud vanasõiduki ja võistlussõiduki suhtes tekib, kui:
+
+- 1) sõiduk registreeritakse liiklusregistris;
+
+- 2) möödub 12 kalendrikuud sõiduki suhtes sõlmitud viimase lepingu kehtivusest;
+
+- 3) sõiduki ajutiselt liiklusregistrist kustutamise kanne lõpeb;
+
+- 4) sõiduki peatatud liiklusregistri registrikanne taastatakse või
+
+- 5) liiklusregistris muutub kindlustuskohustusega isik.
 
 (3) Sõiduki automaatne kindlustuskaitse lõpeb, kui:
 

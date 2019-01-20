@@ -11,3 +11,11 @@
 (4) Kui fondiosaline on jätnud osamakse tähtaegselt tasumata või muu käesolevast seadusest tuleneva kohustuse täitmata, teavitab Fond sellest viivitamata Inspektsiooni.
 
 (5) Kui osamakse tasumise või muu käesolevast seadusest tuleneva kohustuse on jätnud täitmata lepinguriigi krediidiasutuse, investeerimisasutuse või kindlustusandja filiaal, teavitab Inspektsioon sellest lepinguriigi pädevat asutust, kes teostab järelevalvet selle fondiosalise üle.
+
+(6) Fond teavitab Euroopa Pangandusjärelevalve Asutust:
+
+- 1) iga aasta 31. märtsiks eelneva aasta 31. detsembri seisuga tagatud hoiuste summast;
+
+- 2) iga aasta 31. märtsiks eelneva aasta 31. detsembri seisuga hoiuste tagamise osafondis hoitavate likviidsete käibevahendite summast;
+
+- 3) teise lepinguriigi hoiuste tagamise skeemile või kriisilahendusfondile antud laenu algsest intressimäärast ja laenu kestusest.

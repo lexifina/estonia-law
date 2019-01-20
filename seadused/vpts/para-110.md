@@ -6,6 +6,8 @@
 
 (3) Valdkonna eest vastutav minister võib kehtestada määrusega avalikustamisele kuuluvate andmete loetelu, aruannete koostamise metoodika ning nende avalikustamise ja inspektsioonile esitamise korra.
 
+(3¹) Investeerimisühingule kohaldatakse aruannete avalikustamisel krediidiasutuste seaduse § 92 lõigetes 1, 3¹ ja 5–10 sätestatud nõudeid.
+
 (4) Investeerimisühingu avalikustatav aruanne peab olema kättesaadav investeerimisühingu asukohas, tema kõigis filiaalides ja esindustes ning investeerimisühingu veebilehel. Veebilehe puudumisel esitab investeerimisühing avalikustatava aruande inspektsioonile avalikustamiseks inspektsiooni veebilehel.
 
 (5) Välisriigi investeerimisühingu filiaal avalikustab vähemalt investeerimisühingu viimase aruande majandusaasta kohta, mis on koostatud vastavalt investeerimisühingu asukohariigi õigusaktidele ning tõlgitud eesti keelde.

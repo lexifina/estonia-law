@@ -2,7 +2,7 @@
 
 Leping tuleb sõlmida järgmise mootorsõiduki ja selle haagise (edaspidi koos sõiduk) suhtes:
 
-- 1) sõiduk, mis on registreeritud või tuleb registreerida liiklusseaduse alusel loodud liiklusregistris (edaspidi liiklusregister), välja arvatud vanasõiduk ja võistlusauto, mida ei kasutata liikluses;
+- 1) sõiduk, mis on registreeritud või tuleb registreerida liiklusseaduse alusel loodud liiklusregistris (edaspidi liiklusregister), välja arvatud vanasõiduk ja võistlussõiduk, mida ei kasutata liikluses;
 
 - 2) tramm ja troll;
 

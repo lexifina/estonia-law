@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse tähenduses loetakse laenuks krediidiasutuse vara või bilansivälist kohustust, mis tuleneb lepingust, mille kohaselt laenuandja annab või kohustub andma raha või muu vara laenusaajale või lepingust tulenevalt muule õigustatud isikule, laenusaaja aga kohustub laenuandjale raha või muu vara tagastama kindlaksmääratud tingimustel.
 
-(2) Nõuded laenude andmisele ja jälgimisele kehtestab Eesti Pank.
+(2) Nõuded laenude andmisele ja jälgimisele kehtestab valdkonna eest vastutav minister määrusega.
 
 (2¹) Makrofinantsjärelevalve eesmärgil võib Eesti Pank kehtestada kõigile Eestis tegutsevatele krediidiasutustele, nende Eestis asuvatele ema- ja tütarettevõtjatele ning välisriikide krediidiasutuste Eestis tegutsevatele tütarettevõtjatele, filiaalidele ja esindustele nõuded:
 

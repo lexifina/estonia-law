@@ -1,6 +1,6 @@
 # § 62. Auditikomitee, riskikomitee ja nomineerimiskomitee
 
-(1) Krediidiasutuses moodustatakse juhatuse tegevuse kontrollimiseks auditikomitee. Kui see on proportsionaalne krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega, tuleb krediidiasutuses lisaks moodustada riskikomitee ja nomineerimiskomitee. Krediidiasutus ei pea moodustama riskikomiteed või nomineerimiskomiteed, kui riskikomitee või nomineerimiskomitee on moodustanud tema krediidiasutusest emaettevõtja ja selle komitee tegevus hõlmab kogu konsolideerimisgruppi.
+(1) Krediidiasutuses moodustatakse juhatuse tegevuse kontrollimiseks auditikomitee. Kui see on proportsionaalne krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega või krediidiasutus on süsteemselt oluline, tuleb krediidiasutuses lisaks moodustada riskikomitee ja nomineerimiskomitee.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud komiteed moodustatakse nõukogu liikmetest, juhul kui käesolevas paragrahvis ei ole sätestatud teisiti. Eelnimetatud komiteede pädevuse, õigused ja tegevuse põhimõtted määrab krediidiasutuse nõukogu.
 

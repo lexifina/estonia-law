@@ -14,7 +14,9 @@
 
 - 6) märkimisõiguste tühistamist täiendavate aktsiate või muude omandiõiguse instrumentide omandamiseks;
 
-- 7) uute aktsiate või muude kapitaliinstrumentide emiteerimist.
+- 7) uute aktsiate või muude kapitaliinstrumentide emiteerimist;
+
+- 8) sõlmitud lepingu tingimuste muutmist, lepingust taganemist või selle ülesütlemist.
 
 (2) Finantsinspektsioonil on käesoleva paragrahvi lõike 1 punktis 3 sätestatud kohustuste ja nõudeõiguste teisendamisel õigus nõuda kriisilahendusmenetluses oleva krediidiasutuse:
 

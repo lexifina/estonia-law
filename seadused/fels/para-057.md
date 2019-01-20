@@ -34,6 +34,8 @@
 
 - 4) teisendamise määr, millega määratakse kindlaks iga kapitaliinstrumendiga seoses pakutavate esimese taseme põhiomavahendite instrumentide arv, on kooskõlas käesoleva seaduse §-s 75 sätestatud põhimõtetega ja Euroopa Pangandusjärelevalve Asutuse vastavate suunistega.
 
+(6¹) Kui Finantsinspektsioon kavatseb vara võõrandada sildasutusele, tuleb kapitaliinstrumentide allahindamisel arvestada sildasutuse hilisemat täiendavat kapitalivajadust.
+
 (7) Finantsinspektsioon võib nõuda krediidiasutuselt või temaga samasse konsolideerimisgruppi kuuluvalt isikult kapitaliinstrumentide teisendamiseks esimese taseme põhiomavahendite instrumentide emiteerimist kapitaliinstrumentide omanikele.
 
 (8) Esimese taseme põhiomavahendite instrumentide pakkumiseks kooskõlas käesoleva paragrahvi lõikega 6 võib Finantsinspektsioon nõuda, et krediidiasutus või temaga samasse konsolideerimisgruppi kuuluv isik peab eelnevalt saama Finantsinspektsiooni nõusoleku vastava arvu esimese taseme põhiomavahendite instrumentide emiteerimiseks.

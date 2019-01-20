@@ -10,7 +10,7 @@
 
 (1¹) Tasustamise põhimõtetega tuleb kindlaks määrata alused, mis eristavad selgelt krediidiasutuse juhatuse liikmele või töötajale makstavat põhitöötasu ning majandustulemustelt ja tehingutelt makstavaid tasusid, samuti täiendava töö tegemise eest makstavaid tasusid (edaspidi tulemustasu). Põhitöötasu määramise aluseks on eelkõige isiku erialased kogemused ja lepingust tulenevad juhatuse liikme või töötaja ülesanded.
 
-(1²) Tasustamise põhimõtted peavad hõlmama huvide konflikti vältimise meetmeid, kusjuures krediidiasutuses tarbija maksevõimelisuse hindamise eest vastutava juhatuse liikme või töötaja tasustamine ei tohi sõltuda üksnes heakskiidetud krediiditaotluste hulgast, osakaalust või sõlmitud krediidilepingute arvust.
+(1²) Tasustamise põhimõtted peavad hõlmama huvide konflikti vältimise meetmeid, kusjuures krediidiasutuses tarbija maksevõimelisuse hindamise eest vastutava juhatuse liikme või töötaja tasustamine ei tohi sõltuda üksnes heakskiidetud krediiditaotluste hulgast, osakaalust või sõlmitud krediidilepingute arvust. Kontrollifunktsiooni täitva isiku tasustamine peab lähtuma kontrollitegevuse eesmärkide saavutamisest ega tohi sõltuda tema kontrollitavate majandustegevuse valdkondade töötulemustest.
 
 (1³) Kui krediidiasutus osutab laenu andmisel või vahendamisel nõustamisteenust, ei või tasustamise põhimõtted piirata nõustamisteenusega seotud töötaja võimalust tegutseda tarbija huvides ning töötaja tasustamine ei või põhineda peamiselt sõlmitavate krediidilepingute arvul või teenuse osutamise tegevusplaani mahul.
 

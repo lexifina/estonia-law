@@ -10,7 +10,7 @@
 
 - 2) kokkulepete sõlmimine järelevalve ülesannete täitmiseks või nende edasiandmiseks;
 
-- 3) ühiste järelevalveliste kontrollprogrammide kindlaksmääramine krediidiasutuste seaduse § 96 lõike 4¹ kohaselt;
+- 3) ühiste järelevalveliste kontrollprogrammide kindlaksmääramine krediidiasutuste seaduse § 96 lõike 10 kohaselt;
 
 - 4) finantsjärelevalve teostamise efektiivsuse tõstmine, eelkõige dubleerimise vähendamine seoses informatsiooni nõudmisega finantsjärelevalve subjektidelt;
 

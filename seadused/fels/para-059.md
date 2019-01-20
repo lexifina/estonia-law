@@ -4,6 +4,8 @@
 
 (2) Finantsinspektsioon määrab, millistel tingimustel vara ja aktsiaid võõrandatakse, arvestades seejuures turutingimustel võõrandamise põhimõtet. Vara ja nende kogumeid võib võõrandada eraldiseisvalt. Vara müük toimub enampakkumisel, kui Finantsinspektsioon ei otsusta teisiti. Ilma enampakkumist korraldamata võib Finantsinspektsiooni nõusolekul müüa vara, kui vara müük sel viisil annab suuremat kasu.
 
+(2¹) Vara ja aktsiate võõrandaja suhtes kohaldatakse käesoleva seaduse § 62 lõikes 2 sätestatut.
+
 (3) Vara ja aktsiate võõrandamisel nõuab Finantsinspektsioon krediidiasutuselt vara ja aktsiate ülekandmist omandajale. Finantsinspektsioon võib vara ja aktsiate võõrandamise õigust kasutada rohkem kui üks kord.
 
 (4) Krediidiasutuse vara või aktsiaid võib võõrandada järgmistel tingimustel:

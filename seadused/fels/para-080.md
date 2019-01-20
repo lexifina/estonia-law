@@ -16,4 +16,6 @@
 
 (4) Hüvitise määramisega seotud nõuded vaadatakse läbi tsiviilkohtumenetluse korras hagita menetluses. Avaldus hüvitise määramiseks tuleb kohtule esitada kolme kuu jooksul järelhindamise tulemustele tugineva Finantsinspektsiooni juhatuse otsuse avaldamisest arvates.
 
+(4¹) Käesoleva paragrahvi lõikes 4 sätestatut kohaldatakse ka käesoleva seaduse § 55 lõikes 12 nimetatud vara üleandmisest tulenevate vaidluste suhtes.
+
 (5) Finantsinspektsiooni kriisilahendusmenetluse algatamise või kriisilahendusmeetme või -õiguse rakendamise otsuse osaline või täielik tühistamine ei mõjuta kriisilahendusmenetluse ajal tehtud tehingute ja toimingute kehtivust ja kahju hüvitis piirdub otsese varalise kahju hüvitamisega.

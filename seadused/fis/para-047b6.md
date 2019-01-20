@@ -43,3 +43,5 @@
 (13) Teabe vahetamisele kindlustusgrupi kolleegiumis kohaldatakse ka komisjoni delegeeritud määruse (EL) nr 2015/35 artiklis 357 sätestatut.
 
 (14) Kui Inspektsiooni hinnangul ei täida kindlustusgrupi järelevalve teostaja nõuetekohaselt oma ülesandeid või kui koostöö kindlustusgrupi kolleegiumis ei toimi, võib Inspektsioon pöörduda Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutuse poole vastavalt Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1094/2010 artiklile 19.
+
+(15) Kui Inspektsioon on kindlustusgrupi järelevalve teostaja, esitab ta Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutusele kindlustusgrupi kolleegiumi tegevuse ja esinenud raskuste kohta teabe, mis on vajalik nimetatud asutuse kolleegiumide toimimise suuniste väljatöötamiseks.

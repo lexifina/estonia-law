@@ -8,4 +8,4 @@
 
 (4) Kriisilahendusmenetluses oleva krediidiasutuse nendel aktsionäridel või võlausaldajatel ja kolmandatel isikutel, kelle vara ei ole omandajale üle antud, ei teki õigusi seoses omandajale üle antava varaga või selle suhtes.
 
-(5) Finantsinspektsioon võib teha omandajale ettekirjutuse kanda vara ja aktsiad tagasi krediidiasutusele või algsetele aktsionäridele. Vara ja aktsiate üleandmise järel loetakse omanikuks krediidiasutus või algsed aktsionärid. Krediidiasutus ja algsed aktsionärid on kohustatud nimetatud vara ja aktsiad tagasi võtma.
+(5) Finantsinspektsioon võib nõuda vara ja aktsiate tagasikandmist krediidiasutusele või algsetele aktsionäridele juhul, kui omandaja on nõus. Vara ja aktsiate üleandmise järel loetakse omanikuks krediidiasutus või algsed aktsionärid. Krediidiasutus ja algsed aktsionärid on kohustatud nimetatud vara ja aktsiad tagasi võtma.

@@ -22,7 +22,7 @@
 
 - 2) nimetamine või valimine ametikohale ühingus, organisatsioonis või muus isikus, mis ei ole asutatud majandustegevuse kaudu tulu saamise eesmärgil;
 
-- 3) Finantsinspektsioon on andnud loa nõukogu liikme kohale asumiseks.
+- 3) Finantsinspektsioon on andnud loa ühele täiendavale nõukogu liikme kohale asumiseks.
 
 (1⁴) Käesoleva paragrahvi lõike 1³ punktis 3 nimetatud loa taotlemisele kohaldatakse käesoleva seaduse § 48 lõigetes 6 ja 7 sätestatut. Finantsinspektsioon teavitab loa andmisest või sellest keeldumisest krediidiasutust ja nõukogu liiget ning Euroopa Pangandusjärelevalve Asutust.
 
@@ -34,6 +34,6 @@
 
 (3) Krediidiasutuse juhatuse liige ei või olla töölepingulistes suhetes teiste isikutega. Krediidiasutuse juhatuse liikmel on keelatud sõlmida teiste isikutega lepinguid, mille kohaselt on tema ülesandeks investeerimine, laenu- ja investeerimisprojektide koostamine või vahendamine või muu sarnane tegevus. Käesolevas lõikes sätestatut ei kohaldata pedagoogilise ega teadustegevuse suhtes.
 
-(4) Krediidiasutuse juhid on kohustatud deklareerima oma majanduslikud huvid ja majanduslike huvide konfliktid Eesti Panga poolt kehtestatud tingimustel ja korras.
+(4) Krediidiasutus peab tagama oma juhtide, siseauditi üksuse juhi, välisriigis asuva tütarettevõtjast krediidiasutuse juhtide ning välisriigis asuva krediidiasutuse filiaali juhataja majanduslike huvide ja varaliste kohustuste kirjaliku deklareerimise krediidiasutusele. Deklaratsioon esitatakse enne vastavale ametikohale asumist ning vähemalt üks kord aastas vastava teabe uuenemisel. Majanduslikest huvidest ja varalistest kohustustest krediidiasutusele tekkivad riskid peavad olema maandatud.
 
 (5) Käesoleva seaduse § 57¹ lõikes 3 nimetatud krediidiasutuse töötajad on kohustatud esitama majanduslike huvide deklaratsiooni vastavalt krediidiasutuses kehtestatud sise-eeskirjadele. Krediidiasutuse juhatuse nõudmisel peavad deklaratsiooni esitama ka käesoleva lõike esimeses lauses nimetamata töötajad, kui see on proportsionaalne krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega ning vajalik, lähtudes krediidiasutuse organisatsioonilisest ülesehitusest, osutatavatest teenustest ja riskijuhtimise korraldusest.

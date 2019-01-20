@@ -1,6 +1,6 @@
 # § 15. Tegevusloa andmisest keeldumise alused
 
-(1) Finantsinspektsioon võib keelduda taotlejale tegevusloa andmisest, kui:
+(1) Finantsinspektsioon keeldub taotlejale tegevusloa andmisest, kui:
 
 - 1) taotleja ei vasta käesolevas seaduses või selle alusel antud õigusaktides krediidiasutuse suhtes kehtestatud nõuetele;
 

@@ -1,6 +1,6 @@
 # § 41¹. Hüvitise maksmine kriisilahenduse raames
 
-(1) Kui Inspektsioon on rakendanud finantskriisi ennetamise ja lahendamise seaduse kohast kriisilahendusmeedet või -õigust ning tingimusel, et selle meetme või õigusega tagatakse, et hoiustajatel on jätkuv juurdepääs oma hoiustele, võib Inspektsiooni otsuse alusel osafondi arvel hüvitada:
+(1) Kui Inspektsioon on rakendanud finantskriisi ennetamise ja lahendamise seaduse kohast kriisilahendusmeedet või -õigust ning tingimusel, et selle meetme või õigusega tagatakse, et hoiustajatel on jätkuv juurdepääs oma hoiustele, võib Inspektsioon pärast Fondiga konsulteerimist otsustada osafondi arvel hüvitada:
 
 - 1) kohustuste ja nõudeõiguste teisendamise meetme kohaldamisel summa, mille võrra tagatud hoiused oleks alla hinnatud, et hüvitada krediidiasutuse kahju finantskriisi ennetamise ja lahendamise seaduse § 78 lõike 2 punkti 1 alusel, kui tagatud hoiuste puhul oleks rakendatud kohustuste ja nõudeõiguste teisendamise vahendit ning allahindamist samas ulatuses nagu sama rahuldamisjärguga võlausaldajate nõuete puhul pankrotimenetluses, või
 

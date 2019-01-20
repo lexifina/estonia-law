@@ -24,7 +24,15 @@
 
 - 3) Tagatisfondi seaduse 4. peatüki alusel tagatud investeeringutest tulenevate nõuete suhtes.
 
-(4) Käesoleva paragrahvi lõike 2 punkti 3 kohaldatakse ka kriisilahendusmenetluses oleva krediidiasutuse tütarettevõtja lepingupoole õigusele leping üles öelda, kui kõnealusest lepingust tulenevaid kohustusi tagab või toetab muul viisil kriisilahendusmenetluses olev krediidiasutus ja ülesütlemisõigus põhineb üksnes kriisilahendusmenetluses oleva krediidiasutuse maksejõuetusel või finantsseisundil.
+(4) Finantsinspektsioon võib nõuda, et käesoleva paragrahvi lõike 2 punkti 3 kohaldatakse ka kriisilahendusmenetluses oleva krediidiasutuse tütarettevõtja mis tahes lepingupoolega sõlmitud lepingu suhtes, kui:
+
+- 1) kõnealusest lepingust tulenevaid kohustusi tagab või toetab muul viisil kriisilahendusmenetluses olev krediidiasutus;
+
+- 2) ülesütlemisõigus põhineb üksnes kriisilahendusmenetluses oleva krediidiasutuse maksejõuetusel või finantsseisundil ja
+
+- 3) kriisilahendusmenetluses oleva krediidiasutuse suhtes on kasutatud või võidakse kasutada üleandmisõigust ning kõnealuse lepinguga seotud tütarettevõtja vara ja kohustused on üle antud ja saaja poolt vastu võetud või võidakse üle anda ja saaja poolt vastu võtta.
+
+(4¹) Käesoleva paragrahvi lõikes 4 sätestatut kohaldatakse juhul, kui Finantsinspektsioon pakub muul viisil piisava kaitse vastavatele lepingulistele kohustustele.
 
 (5) Isik, kelle suhtes kohaldatakse käesoleva paragrahvi lõike 2 punktis 3 sätestatut, võib kasutada lepingust tulenevat ülesütlemisõigust enne käesoleva paragrahvi lõikes 2 nimetatud ajavahemiku lõppu, kui ta saab Finantsinspektsioonilt teate, et lepinguga hõlmatud õigusi ja kohustusi ei anta üle teisele ettevõtjale või ei hinnata alla ega teisendata kohustuste ja nõudeõiguste teisendamise meetme rakendamisel.
 

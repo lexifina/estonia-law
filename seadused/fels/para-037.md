@@ -1,6 +1,6 @@
 # § 37. Ajutine erihaldur
 
-(1) Kui Finantsinspektsiooni hinnangul ei ole krediidiasutuse juhatuse või nõukogu liikme tagasikutsumine käesoleva seaduse § 36 lõike 7 alusel andnud soovitud tulemusi krediidiasutusega seotud olukorra parandamiseks, võib Finantsinspektsioon määrata krediidiasutusele ühe või mitu ajutist erihaldurit.
+(1) Kui Finantsinspektsiooni hinnangul ei ole krediidiasutuse juhatuse või nõukogu liikme tagasikutsumine käesoleva seaduse § 36 lõike 7 alusel andnud soovitud tulemusi krediidiasutusega seotud olukorra parandamiseks, võib Finantsinspektsioon määrata krediidiasutusele ühe või mitu ajutist erihaldurit. Ajutise erihalduri määramise otsus avalikustatakse Finantsinspektsiooni veebilehel.
 
 (2) Ajutise erihalduri võib määrata töötama koos juhatusega ja nõukoguga. Kui ajutine erihaldur määratakse töötama koos juhatusega, täpsustab Finantsinspektsioon ajutise erihalduri ning juhatuse ja nõukogu omavahelised ülesanded, õigused ja kohustused, muu hulgas krediidiasutuse juhtorganile kehtestatud nõuded seoses vajadusega konsulteerida ajutise erihalduriga või saada temalt nõusolek enne mõnede otsuste tegemist või meetmete rakendamist.
 

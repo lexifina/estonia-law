@@ -19,3 +19,5 @@
 (6) Krediidiasutus või emaettevõtja peab finantsseisundi taastamise kava üle vaatama vähemalt kord aastas või pärast krediidiasutuse või konsolideerimisgrupi õigusliku seisundi või organisatsioonilise struktuuri muutmist, selle majandustegevuse või finantsolukorraga seotud sündmust või juhtumit, mis võib kava oluliselt mõjutada või luua vajaduse selle muutmiseks. Finantsinspektsioon võib nõuda kava sagedamat ajakohastamist. Uuendatud kava tuleb esitada Finantsinspektsioonile.
 
 (7) Finantsinspektsioon kehtestab esimese finantsseisundi taastamise kava koostamise tähtaja.
+
+(8) Kui krediidiasutus või emaettevõtja ei koosta finantsseisundi taastamise kava käesoleva paragrahvi lõikes 7 nimetatud tähtaja jooksul, võib Finantsinspektsioon teha ettekirjutuse, millega nõuab, et krediidiasutus esitab taastamise kava esimese mõistliku tähtaja jooksul.

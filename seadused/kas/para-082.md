@@ -47,3 +47,5 @@
 (3¹⁰) Krediidiasutus peab laenuportfelle piisavalt hajutama, arvestades oma sihtturge ja krediidistrateegiat.
 
 (4) Krediidiasutuse juhatus on kohustatud viivitamatult teatama Finantsinspektsioonile kõigist asjaoludest, mis võivad oluliselt mõjutada krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluvate äriühingute finantsseisundit.
+
+(5) Krediidiasutus peab kõigi oluliste äriprotsesside kohta välja töötama talitluspidevuse plaani majandustegevuse taastamise ja jätkuvuse tagamiseks. Nimetatud talitluspidevuse plaan tuleb regulaarselt üle vaadata, seda testida ja vajaduse korral uuendada.

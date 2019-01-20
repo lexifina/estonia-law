@@ -26,6 +26,10 @@
 
 - 3) aktsiakapitali suurendamisega või kapitaliinstrumentide omandamisega turutingimustel, kusjuures ükski käesoleva paragrahvi lõike 2 punktides 1–3 ja käesoleva seaduse § 56 lõike 1 punktis 5 nimetatud tingimustest ei esine juba erakorralise avaliku finantstoetuse andmise ajal.
 
+(3¹) Käesoleva paragrahvi lõikes 3 sätestatut kohaldatakse riigigarantii suhtes, mis antakse maksevõimelisele krediidiasutusele ajutise proportsionaalse ettevaatusabinõuna tähtajaliselt, et leevendada tõsiste häirete tagajärgi. Riigigarantii abil saadud vahendeid ei või kasutada sellise kahjumi katmiseks, mis krediidiasutusel on tekkinud või lähiajal tõenäoliselt tekib.
+
+(3²) Riigigarantii andmisel käesoleva paragrahvi lõike 3 punkti 3 alusel on selle suurus piiratud kapitali vajadusega, mis on kindlaks tehtud pädeva järelevalveasutuse läbi viidud stressitestide, varade kvaliteedi hindamise või muu samaväärse tegevuse käigus.
+
 (4) Kriisilahendusmeetme või -õiguse rakendamist käsitatakse käesoleva paragrahvi lõike 1 punkti 3 kohaselt avaliku huvi seisukohast vajalikuna, kui see aitab kaasa ühe või mitme kriisilahenduse eesmärgi saavutamiseks ja on proportsionaalne ning krediidiasutuse lõpetamine ja likvideerimine pankrotimenetluses ei aitaks kriisilahenduse eesmärke saavutada.
 
 (5) Finantsinspektsioon võib krediidiasutuse tütarettevõtjast finantseerimisasutuse suhtes kriisilahendusmeetmeid või -õigusi rakendada üksnes siis, kui on täidetud kõik käesoleva paragrahvi lõikes 1 sätestatud tingimused nii finantseerimisasutuse enda kui ka konsolideeritud järelevalve alla kuuluva emaettevõtja puhul.
