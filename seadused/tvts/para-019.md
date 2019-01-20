@@ -26,8 +26,8 @@
 
 - 5) kui tema töövõimet hinnatakse osalise või puuduva töövõime kestuse ajal, välja arvatud juhul, kui töövõimetoetuse taotlus esitati käesoleva seaduse § 8 lõikes 3 sätestatud tähtaja jooksul – korduva töövõime hindamise ja sellega seotud töövõimetoetuse perioodi alguse päevast arvates.
 
-(4) Töötukassa teeb toetuse maksmise lõpetamise otsuse 15 tööpäeva jooksul selle aluseks olevast asjaolust teadasaamise päevast arvates.
+(4) Töötukassa teeb toetuse maksmise lõpetamise otsuse käesoleva paragrahvi lõike 3 punktis 1, 2, 4 või 5 sätestatud juhul 15 tööpäeva jooksul selle aluseks olevast asjaolust teadasaamise päevast arvates.
 
-(5) Töötukassa toimetab kätte käesoleva paragrahvi lõikes 4 nimetatud otsuse vastavalt isiku poolt töövõimetoetuse taotluses tehtud valikule elektrooniliselt, lihtkirjaga või tähtkirjaga või teeb selle kättesaadavaks töötukassa kohalikus osakonnas viie tööpäeva jooksul otsuse tegemise päevast arvates.
+(5) Töötukassa toimetab käesoleva paragrahvi lõikes 4 nimetatud otsuse isikule kätte elektrooniliselt, posti teel lihtkirjaga või töötukassa kohalikus osakonnas.
 
 (6) Töötukassa on kohustatud välja selgitama menetletavas asjas olulise tähendusega asjaolud ja vajaduse korral koguma selleks tõendeid oma algatusel haldusmenetluse seaduse § 6 tähenduses. Töötukassa ei tohi töövõimetoetuse maksmist peatada või lõpetada enne käesoleva seaduse § 18 lõigetes 1 ja 2 või § 19 lõikes 1 nimetatud asjaolude väljaselgitamist.

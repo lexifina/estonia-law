@@ -36,4 +36,4 @@
 
 (7) [Kehtetu]
 
-(8) Töötukassa esitab andmekogust andmeid tööturuteenuste ja -toetuste seaduse § 8¹ alusel asutatud andmekogusse viimase põhimäärusele vastavas mahus ja korras.
+(8) [Kehtetu]

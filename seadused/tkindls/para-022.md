@@ -14,7 +14,7 @@
 
 (2) Töötukassa võib mõjuval põhjusel avalduse läbivaatamise tähtaega pikendada 14 päeva võrra. Tähtaja pikendamisest koos põhjendustega teatab töötukassa avalduse esitajale viivitamatult.
 
-(3) Töötukassa saadab käesoleva paragrahvi lõikes 1 nimetatud otsuse avalduse esitajale posti teel viie päeva jooksul otsuse tegemise päevast arvates.
+(3) Töötukassa toimetab käesoleva paragrahvi lõikes 1 nimetatud otsuse avalduse esitajale kätte elektrooniliselt või posti teel lihtkirjaga.
 
 (4) Hüvitise määramisel maksab töötukassa hüvitise töötajale hiljemalt viiendal päeval hüvitise määramise päevast arvates.
 
@@ -24,4 +24,4 @@
 
 - 2) töötaja pangakontole välisriigis saaja kulul, kui välislepinguga ei ole sätestatud teisiti, või
 
-- 3) töötaja töötukassas vormistatud kirjaliku avalduse, digitaalselt allkirjastatud elektroonilise avalduse või notariaalselt tõestatud avalduse alusel teise isiku pangakontole Eestis maksja kulul.
+- 3) töötaja elektroonilise, notariaalselt tõestatud või töötukassas vormistatud kirjaliku avalduse alusel teise isiku pangakontole Eestis maksja kulul.

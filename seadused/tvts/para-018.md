@@ -16,4 +16,4 @@
 
 (4) Töötukassa teeb töövõimetoetuse maksmise peatamise otsuse viie tööpäeva jooksul selle aluseks olevast asjaolust teadasaamise päevast arvates.
 
-(5) Töötukassa toimetab kätte osalise töövõimega isikule käesoleva paragrahvi lõikes 4 nimetatud otsuse vastavalt isiku poolt töövõimetoetuse taotluses tehtud valikule elektrooniliselt, lihtkirjaga või tähtkirjaga või teeb selle kättesaadavaks töötukassa kohalikus osakonnas viie tööpäeva jooksul otsuse tegemise päevast arvates.
+(5) Töötukassa toimetab käesoleva paragrahvi lõikes 4 nimetatud otsuse isikule kätte elektrooniliselt, posti teel lihtkirjaga või töötukassa kohalikus osakonnas.

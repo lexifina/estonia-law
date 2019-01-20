@@ -10,4 +10,4 @@
 
 - 2) kindlustatu pangakontole välisriigis saaja kulul, kui välislepinguga ei ole sätestatud teisiti, või
 
-- 3) kindlustatu töötukassas vormistatud kirjaliku avalduse, digitaalselt allkirjastatud elektroonilise avalduse või notariaalselt tõestatud avalduse alusel teise isiku pangakontole Eestis maksja kulul.
+- 3) kindlustatu elektroonilise, notariaalselt tõestatud või töötukassas vormistatud kirjaliku avalduse alusel teise isiku pangakontole Eestis maksja kulul.
