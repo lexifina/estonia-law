@@ -4,7 +4,7 @@
 
 (2) Krediidiasutuse sisekontrolli süsteem peab hõlmama kõiki krediidiasutuse juhtimis- ja tegevustasandeid, et tagada krediidiasutuse tegevuse efektiivsus, finantsaruandluse usaldatavus ning vastavus seadustele ja muudele õigusaktidele, krediidiasutuse juhtimisorganite poolt kinnitatud dokumentidele ning headele pangandustavadele ning otsuste vastuvõtmine usaldusväärse ja asjakohase informatsiooni alusel.
 
-(3) Krediidiasutuse sisekontrolli süsteemi osana moodustatakse sõltumatu siseauditi üksus, mis jälgib kogu krediidiasutuse tegevust. Siseauditi üksuse tasustamine peab lähtuma kontrolltegevuse eesmärkide saavutamisest ega tohi sõltuda tema poolt kontrollitavate majandustegevuse valdkondade töötulemustest.
+(3) Krediidiasutuse sisekontrolli süsteemi osana moodustatakse sõltumatu siseauditi üksus, mis jälgib kogu krediidiasutuse tegevust.
 
 (4) Siseauditi üksus hindab krediidiasutuse tavapärast majandustegevust ja sise-eeskirjade ja protseduurireeglite vastavust ja piisavust krediidiasutuse tegevusele ning kontrollib pidevalt nõukogu ja juhatuse kehtestatud eeskirjadest, protseduurireeglitest, limiitidest ja muudest normidest kinnipidamist ning jälgib Finantsinspektsiooni ettekirjutuste täitmist.
 

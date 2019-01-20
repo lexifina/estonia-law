@@ -6,7 +6,7 @@
 
 (1²) Krediidiasutus esitab hoiustajale Tagatisfondi tagatavate hoiuste kohta teabe konto väljavõttel, milles viidatakse hoiustajale esitatavale teabelehele vastavalt Tagatisfondi seaduse §-le 31.
 
-(1³) Krediidiasutus ei või nõuda kliendilt kahju hüvitamist ega leppetrahvi, kui krediidiasutus on ühinenud teise krediidiasutusega või tütarettevõtjast krediidiasutus on muutunud filiaaliks ning klient on kolme kuu jooksul vastavasisulise teate krediidiasutuse veebilehel ilmumisest arvates makseteenuse- või hoiustamislepingu üles öelnud ja andnud maksejuhise Tagatisfondi seaduse § 25 lõikes 1 nimetatud hoiuse ja kogunenud intresside ülekandmiseks kliendi määratud kontole teises krediidiasutuses.
+(1³) Krediidiasutus ei või nõuda kliendilt kahju hüvitamist ega leppetrahvi, kui krediidiasutus on ühinenud teise krediidiasutusega või tütarettevõtjast krediidiasutus on muutunud filiaaliks ning klient on kolme kuu jooksul vastavasisulise teate krediidiasutuse veebilehel ilmumisest arvates makseteenuse- või hoiustamislepingu üles öelnud ja andnud maksejuhise Tagatisfondi seaduse § 25 lõikes 1 nimetatud hoiuse ja kogunenud intresside ülekandmiseks kliendi määratud kontole teises krediidiasutuses või hoiustaja taotluse alusel välja maksmiseks sularahas.
 
 (2) Krediidiasutuste suhted klientidega reguleeritakse kirjalikus või kirjalikku taasesitamist võimaldavas või elektroonilises vormis sõlmitud lepingutega.
 

@@ -6,7 +6,7 @@
 
 - 1) krediidiasutus ei täida olulises ulatuses talle kohalduvaid usaldatavusnormatiive;
 
-- 2) krediidiasutus ei täida käesoleva seaduse § 80 lõikes 1, 2 või 4 sätestatud kohustusi ja ei suuda rahuldada hoiustajate ning muude võlausaldajate õigustatud nõudeid;
+- 2) krediidiasutus ei täida käesoleva seaduse § 80 lõikes 1 või 2 sätestatud kohustusi ja ei suuda rahuldada hoiustajate ning muude võlausaldajate õigustatud nõudeid;
 
 - 3) krediidiasutust ei juhita kindlalt ega usaldusväärselt, tema juhtidelt oodatava ettenägelikkuse ja kompetentsusega ning juhtimisel ei lähtuta krediidiasutuse ning tema hoiustajate ja muude klientide huvidest, tekitades seeläbi olulisi riske krediidiasutuse majandustegevuse jätkuvusele või äriprotsesside talitluspidevusele.
 

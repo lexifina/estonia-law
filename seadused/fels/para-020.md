@@ -22,4 +22,4 @@
 
 - 7) emaettevõtjale kuulub enam kui 50 protsenti tütarettevõtja aktsiate või osadega seotud hääleõigustest või emaettevõtjal on õigus määrata ametisse või vabastada ametist enamik tütarettevõtja juhtorgani liikmetest;
 
-- 8) Eestis asutatud krediidiasutusest tütarettevõtja suhtes ei kohaldata Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 7 lõike 3 kohaselt usaldatavusnõudeid individuaalsel alusel.
+- 8) Eestis asutatud krediidiasutusest tütarettevõtja suhtes ei kohaldata Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 7 lõike 1 kohaselt usaldatavusnõudeid individuaalsel alusel.

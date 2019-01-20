@@ -8,7 +8,7 @@
 
 - 2) käesoleva seaduse § 6 lõike 1 punktides 2–12 nimetatud tehinguid ja toiminguid teostab finantseerimisasutus Eestis;
 
-- 3) emaettevõtjale või -ettevõtjatele kuulub üle 90% finantseerimisasutuse aktsiate või osadega esindatud häältest;
+- 3) emaettevõtjale või -ettevõtjatele kuulub vähemalt 90 protsenti finantseerimisasutuse aktsiate või osadega esindatud häältest;
 
 - 4) emaettevõtja või -ettevõtjad tagavad finantseerimisasutuse usaldusväärse juhtimise;
 

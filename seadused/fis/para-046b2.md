@@ -6,6 +6,8 @@
 
 (3) Kui Inspektsioon tuvastab kontrolli käigus, et krediidiasutus võib omada süsteemset riski Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Pangandusjärelevalve), muudetakse otsust nr 716/2009/EÜ ning tunnistatakse kehtetuks komisjoni otsus 2009/78/EÜ (ELT L 331, 15.12.2010, lk 12–47), tähenduses, teavitab Inspektsioon viivitamata kontrolli tulemustest Euroopa Pangandusjärelevalve Asutust.
 
+(3¹) Inspektsioon teavitab Euroopa Pangandusjärelevalve Asutust, kui likviidsusriski realiseerumine võib põhjustada krediidiasutuse, investeerimisühingu või finantssüsteemi süsteemse ebastabiilsuse.
+
 (4) Inspektsioon teavitab Euroopa Pangandusjärelevalve Asutust, kui lepinguriigi finantsjärelevalve asutus on keeldunud koostööst, sealhulgas teabe vahetamisest, või ei ole vastavale taotlusele vastanud mõistliku aja jooksul.
 
 (5) Inspektsioon võib esitada taotluse ja paluda abi Euroopa Pangandusjärelevalve Asutuselt vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010 artiklile 19, kui:
@@ -14,7 +16,9 @@
 
 - 2) Inspektsioonil on vastuväiteid teise lepinguriigi finantsjärelevalve asutuse poolt krediidiasutuse filiaali suhtes ennetus- või muude meetmete rakendamisel või järelevalve teostamisel asjakohase teabe arvesse võtmata jätmise kohta;
 
-- 3) teise lepinguriigi finantsjärelevalve asutus ei järgi Euroopa Parlamendi ja nõukogu direktiivi 2015/2366/EL makseteenuste kohta siseturul, direktiivide 2002/65/EÜ, 2009/110/EÜ ning 2013/36/EL ja määruse (EL) nr 1093/2010 muutmise ning direktiivi 2007/64/EÜ kehtetuks tunnistamise kohta (ELT L 337, 23.12.2015, lk 35–127) artiklist 26 või artiklitest 28–31 tulenevaid kohustusi.
+- 3) teise lepinguriigi finantsjärelevalve asutus ei järgi Euroopa Parlamendi ja nõukogu direktiivi 2015/2366/EL makseteenuste kohta siseturul, direktiivide 2002/65/EÜ, 2009/110/EÜ ning 2013/36/EL ja määruse (EL) nr 1093/2010 muutmise ning direktiivi 2007/64/EÜ kehtetuks tunnistamise kohta (ELT L 337, 23.12.2015, lk 35–127) artiklist 26 või artiklitest 28–31 tulenevaid kohustusi;
+
+- 4) kavatsetakse kohaldada üht või mitut finantskriisi ennetamise ja lahendamise seaduse § 36 lõike 4 punktis 1 nimetatud varajase sekkumise meedet seoses sama seaduse § 11 lõike 1 punktides 4, 10, 11 ja 19 nimetatud alustega ning sama seaduse § 36 lõike 4 punktis 4 või 5 nimetatud meedet.
 
 (6) Kui teise lepinguriigi finantsjärelevalve asutus pöördub seoses Inspektsiooni poolelioleva haldusmenetlusega Euroopa Parlamendi ja nõukogu direktiivi 2015/2366/EL artikli 27 lõike 1 alusel Euroopa Pangandusjärelevalve Asutuse poole, lükkab Inspektsioon asjaomase haldusakti andmise või toimingu tegemise edasi, kuni erimeelsused on lahendatud vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010 artiklile 19, välja arvatud makseasutuste ja e-raha asutuste seaduse § 93 lõikes 8 sätestatud juhul. Erimeelsuste lahendamise ajaks peatuvad seaduses sätestatud menetlustähtajad.
 

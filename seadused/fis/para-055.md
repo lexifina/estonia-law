@@ -23,3 +23,5 @@
 (5) Üleriigilise levikuga päevalehes avaldamisele kuuluv Inspektsiooni haldusakt kehtib akti resolutiivosa üleriigilise levikuga päevalehes avaldamisest arvates, kui see haldusakt ei ole eelnevalt adressaadi suhtes kehtima hakanud.
 
 (6) Käesoleva paragrahvi lõikes 4 nimetatud juhtudel teavitatakse haldusakti resolutiivosa teatavaks tegemise või kättetoimetamisega koos adressaati haldusakti tervikuna teatavaks tegemise ajast, mis ei tohi olla pikem kui kolm tööpäeva haldusakti resolutiivosa kehtima hakkamisest arvates. Inspektsiooni haldusakti vaidlustamise tähtaeg hakkab kulgema haldusakti tervikuna adressaadile teatavaks tegemisest või kättetoimetamisest arvates.
+
+(7) Kui Inspektsiooni teeb käesoleva seaduse § 2 lõikes 1 nimetatud seaduse alusel ettekirjutuse isiku tagasikutsumiseks, siis peatuvad isiku ametiseisundist tulenevad õigused ja kohustused finantsjärelevalve subjekti juhtorganis alates ettekirjutuse teatavaks tegemisest või kättetoimetamisest.

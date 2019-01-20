@@ -16,7 +16,9 @@
 
 - 7) Euroopa Parlamendi ja nõukogu määrus (EL) nr 2015/2365, mis käsitleb väärtpaberite kaudu finantseerimise tehingute ja uuesti kasutamise läbipaistvust ning millega muudetakse määrust (EL) nr 648/2012 (ELT L 337, 23.12.2015, lk 1–34);
 
-- 8) Euroopa Parlamendi ja nõukogu määrus (EL) nr 2016/1011, mis käsitleb indekseid, mida kasutatakse võrdlusalustena finantsinstrumentide ja -lepingute puhul või investeerimisfondide tootluse mõõtmiseks, ning millega muudetakse direktiive 2008/48/EÜ ja 2014/17/EL ning määrust (EL) nr 596/2014 (ELT L 171, 29.06.2016, lk 1–65).
+- 8) Euroopa Parlamendi ja nõukogu määrus (EL) nr 2016/1011, mis käsitleb indekseid, mida kasutatakse võrdlusalustena finantsinstrumentide ja -lepingute puhul või investeerimisfondide tootluse mõõtmiseks, ning millega muudetakse direktiive 2008/48/EÜ ja 2014/17/EL ning määrust (EL) nr 596/2014 (ELT L 171, 29.06.2016, lk 1–65);
+
+- 9) Euroopa Parlamendi ja nõukogu määrus (EL) nr 575/2013.
 
 (2) Inspektsioonil on õigus teostada järelevalvet väärtpaberituru kutselise osalisega samasse kontserni kuuluvate äriühingute tegevuse üle niivõrd, kuivõrd see on vajalik väärtpaberituru kutselise osalise kontrollimiseks.
 

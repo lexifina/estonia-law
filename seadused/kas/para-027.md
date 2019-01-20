@@ -12,6 +12,6 @@
 
 (3) Finantsinspektsioon keeldub põhikirjamuudatuste kohta nõusoleku andmisest, kui põhikirjamuudatused ei vasta kehtivatele õigusaktidele.
 
-(4) Finantsinspektsioon teeb motiveeritud otsuse nõusoleku andmise või sellest keeldumise kohta hiljemalt kahe nädala möödumisel, arvates taotluse esitamisest.
+(4) Finantsinspektsioon teeb põhikirja muudatuste kohta motiveeritud otsuse nõusoleku andmise või sellest keeldumise kohta kahe kuu jooksul taotluse esitamisest arvates.
 
 (5) Äriregistrile esitatavale avaldusele lisatakse Finantsinspektsiooni nõusolek krediidiasutuse põhikirja muudatuste kohta.

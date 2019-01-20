@@ -32,6 +32,6 @@
 
 - 15) muud tehingud ja toimingud, mis on sisult sarnased käesoleva lõike punktides 1–14 loetletud finantsteenustega.
 
-(2) Krediidiasutused võivad teha käesoleva paragrahvi lõikes 1 loetlemata tehinguid ja toiminguid, kui need abistavad või täiendavad vahetult põhitegevust. Nimetatud tehingute ja toimingute tegemiseks võib krediidiasutus asutada äriühingu või omandada kontrolli teise äriühingu üle (edaspidi abiettevõtja).
+(2) Krediidiasutused võivad teha käesoleva paragrahvi lõikes 1 loetlemata tehinguid ja toiminguid, kui need abistavad või täiendavad vahetult põhitegevust. Nimetatud tehingute ja toimingute tegemiseks võib asutada äriühingu või omandada kontrolli teise äriühingu üle (edaspidi abiettevõtja).
 
 (3) Krediidiasutuse abiettevõtja käesoleva seaduse tähenduses on äriühing, mille peamine ja püsiv tegevus on kinnisvara valitsemine, infotehnoloogiateenuste osutamine või mõni muu sellesarnane tegevus, mis abistab või täiendab ühe või mitme krediidiasutuse põhitegevust.

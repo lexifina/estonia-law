@@ -31,3 +31,17 @@
 (6) Inspektsioon algatab järelevalvemenetluse teise lepinguriigi finantsjärelevalve asutuselt niisuguse teabe saamisel, mis viitab, et finantsjärelevalve subjekt on rikkunud käesoleva seaduse § 2 lõikes 1 nimetatud õigusakti. Inspektsioon teavitab teabe esitanud teise lepinguriigi finantsjärelevalve asutust järelevalvemenetluse tulemusest ning võimaluse korral ka olulistest vahetulemustest.
 
 (7) Inspektsioonil on õigus üle anda lepinguriigi krediidiasutuse Eestis paikneva tütarettevõtjast krediidiasutuse järelevalve ülesannete täitmine kirjaliku kokkuleppe alusel krediidiasutuse emaettevõtjale tegevusloa väljaandnud lepinguriigi pädevale finantsjärelevalve asutusele. Nimetatud õiguse üleandmisest teavitatakse kohe Euroopa Pangandusjärelevalve Asutust.
+
+(8) Kui Inspektsioon kasutab Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 7 lõikes 3 sätestatud valikuõigust, tuleb tal avaldada järgmine konsolideerimata esitatud teave:
+
+- 1) kohaldatavad kriteeriumid, et teha kindlaks olemasolevate või prognoositavate oluliste praktiliste või õiguslike takistuste puudumine omavahendite koheseks ülekandmiseks või kohustuste tagasimaksmiseks;
+
+- 2) Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 7 lõikes 3 sätestatud valikuõiguse kasutamisest kasu saavate emaettevõtjana tegutsevate krediidiasutuste ja investeerimisühingute arv ning kolmandas riigis selliste emaettevõtjate arv, kes omavad tütarettevõtjaid.
+
+(9) Kui Inspektsioon kasutab käesoleva paragrahvi lõikes 8 nimetatud valikuõigust, tuleb tal avaldada järgmine liikmesriigi konsolideerituna esitatud teave:
+
+- 1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 7 lõikes 3 sätestatud valikuõiguse kasutamisest liikmesriigis kasu saava emaettevõtjana tegutseva krediidiasutuse või investeerimisühingu kolmandas riigis asuvate tütarettevõtjate käsutuses olevate omavahendite kogumaht konsolideeritud alusel;
+
+- 2) sama määruse artikli 7 lõikes 3 sätestatud valikuõiguse kasutamisest liikmesriigis kasu saavate emaettevõtjana tegutseva krediidiasutuse ja investeerimisühingu kolmandas riigis asuvate tütarettevõtjate käsutuses olevate omavahendite protsentuaalne osakaal kõigis emaettevõtja omavahendites konsolideeritud alusel;
+
+- 3) sama määruse artikli 7 lõikes 3 sätestatud valikuõiguse kasutamisest liikmesriigis kasu saavate emaettevõtjana tegutseva krediidiasutuse ja investeerimisühingu kolmandas riigis asuvate tütarettevõtjate käsutuses olevate omavahendite protsentuaalne osakaal kõigis kõnealuse määruse artikli 92 kohaselt nõutavates omavahendites konsolideeritud alusel.

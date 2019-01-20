@@ -11,3 +11,7 @@
 (5) Krediidiasutuse juhatus on kohustatud viivitamata teatama Finantsinspektsioonile usaldatavusnormatiivide või krediidiasutuse kohustusliku reservi nõuete rikkumisest.
 
 (6) Krediidiasutus on kohustatud hoidma vähemalt Euroopa Keskpanga sätestatud ulatuses oma likviidseid vahendeid Eesti Pangas, kui kehtivast õigusest ei tulene teisiti.
+
+(7) Finantsinspektsioon võib välja töötada sisemudelite näidisportfellid, kuid seda tuleb teha koostöös Euroopa Pangandusjärelevalve Asutusega.
+
+(8) Krediidiasutused esitavad käesoleva paragrahvi lõikes 7 nimetatud näidisportfellide ja Euroopa Pangandusjärelevalve Asutuse välja töötatud näidisportfellide arvutused eraldi.

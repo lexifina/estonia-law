@@ -12,6 +12,14 @@
 
 - 5) krediidiasutus või temaga samasse konsolideerimisgruppi kuuluv isik on taotlenud erakorralist avalikku finantstoetust.
 
+(1¹) Finantsinspektsioon võtab kapitaliinstrumentide allahindamise või teisendamise õiguse rakendamise otsustamisel aluseks käesoleva seaduse §-s 52 sätestatud krediidiasutuse varalise seisundi hindamise eesmärke ja tingimusi.
+
+(1²) Lisaks käesoleva paragrahvi lõikes 1¹ sätestatule peab Finantsinspektsioon võtma kapitaliinstrumentide allahindamise või teisendamise õiguse rakendamise otsustamisel aluseks:
+
+- 1) summa, mille võrra tuleb krediidiasutuse esimese taseme põhiomavahendeid vähendada ja asjaomaseid kapitaliinstrumente alla hinnata või teisendada, arvestades käesoleva seaduse § 57 lõikes 4 sätestatud nõuete rahuldamisjärke krediidiasutuse pankrotimenetluses;
+
+- 2) kogusumma, mille Finantsinspektsioon on kindlaks teinud kooskõlas käesoleva seaduse §-ga 73.
+
 (2) Kapitaliinstrumentide allahindamisel või teisendamisel käsitletakse krediidiasutust või temaga samasse konsolideerimisgruppi kuuluvat isikut või kogu konsolideerimisgruppi jätkusuutmatuna üksnes juhul, kui nimetatud krediidiasutus, isik või konsolideerimisgrupp on maksejõuetu või tema maksejõuetus on tõenäoline ning eraõiguslikud meetmed või järelevalvemeetmed ei aita krediidiasutuse maksejõuetust mõistliku aja jooksul ära hoida.
 
 (3) Konsolideerimisgruppi kuuluva tütarettevõtja emiteeritud kapitaliinstrumente ja emaettevõtja emiteeritud sama järgu kapitaliinstrumente hinnatakse alla või teisendatakse samadel tingimustel.

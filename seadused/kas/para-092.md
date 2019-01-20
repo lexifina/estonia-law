@@ -2,7 +2,7 @@
 
 (1) Krediidiasutus on kohustatud avalikustama majandusaasta aruande, kasumi jaotamise või kahjumi katmise ettepaneku ja otsuse ning vandeaudiitori aruande kahe nädala jooksul pärast aktsionäride üldkoosoleku toimumist, kuid mitte hiljem kui neli kuud pärast majandusaasta lõppu oma veebilehel ja tegema need üldiseks tutvumiseks kättesaadavaks oma asukohas ja tegevuskohtades.
 
-(2) Eesti Pank võib kehtestada täiendavad aruannete ja teabe avalikustamise nõuded.
+(2) Valdkonna eest vastutav minister võib määrusega kehtestada täiendavad aruannete ja teabe avalikustamise nõuded.
 
 (2¹) Finantsinspektsioon võib nõuda Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 8. osas sätestatud teabe avaldamist sagedamini kui kord aastas ja otsustada selle avaldamise tähtajad.
 

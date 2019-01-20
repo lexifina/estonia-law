@@ -18,4 +18,4 @@
 
 (8) Kõigi asjaolude ja kohustuste kohta, mis ei ole kooskõlas käesoleva seadusega ja mida krediidiasutus ei saa kõrvaldada või täita käesolevas paragrahvis ettenähtud tähtaja jooksul, tuleb koostada loetelu ja esitada see Eesti Pangale kuue kuu jooksul, käesoleva seaduse jõustumisest arvates, koos nende asjaolude kõrvaldamise ja kohustuste täitmise kavaga. Eesti Pank määrab nende asjaolude ja puuduste kõrvaldamiseks tähtaja.
 
-(9) Eesti Pangal on õigus kehtestada käesoleva seaduse rakendamiseks õigusakte, anda selgitusi ja juhendeid.
+(9) [Kehtetu]

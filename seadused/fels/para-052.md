@@ -22,7 +22,7 @@
 
 (4) Hindamine peab põhinema usaldusväärsetel eeldustel, sealhulgas tuleb arvesse võtta krediidiasutuse likvideerimise võimalust ja kõikvõimalike kahjude ulatust. Hindamisel ei tohi arvestada võimaliku erakorralise avaliku finantstoetusega, erakorralise likviidsuslaenu ega muu Eesti Panga erakorralise toetusega.
 
-(5) Hindamisel võetakse arvesse kriisilahendusmenetluse läbiviimisel tekkivad põhjendatud kulud.
+(5) Hindamisel võetakse arvesse kriisilahendusmenetluse läbiviimisel tekkivad põhjendatud kulud kooskõlas käesoleva seaduse § 55 lõikega 6 ja Tagatisfondi poolt kriisilahendusmenetluses olevale krediidiasutusele antud laenudelt ja tagatistelt tasutud intressid või muud tasud.
 
 (6) Hindamisaktile lisatakse järgmine teave:
 

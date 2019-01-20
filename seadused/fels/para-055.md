@@ -26,6 +26,8 @@
 
 - 3) lahutada vastava kulu sildasutuse või varade valitsemise ettevõtja tegevuse lõpetamisel tekkinud tulust.
 
+(6¹) Kulude sissenõudmisel eelistatakse sissenõudmist käesoleva paragrahvi lõike 6 punktides 2 ja 3 nimetatud isikutelt.
+
 (7) Finantsinspektsioon võib kehtestada moratooriumi, teha ettepaneku krediidiasutuse aktsiate sundvõõrandamiseks või rakendada muid käesoleva paragrahvi lõigetes 1 ja 2 nimetamata kriisilahendusmeetmeid ja -õigusi, kui on täidetud järgmised tingimused:
 
 - 1) see ei takista käesolevas seaduses ette nähtud kriisilahendusmenetluse efektiivset läbiviimist konsolideerimisgrupi puhul;
