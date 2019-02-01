@@ -8,7 +8,7 @@
 
 - 3) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
-- 4) Politsei- ja Piirivalveamet;
+- 4) [Kehtetu]
 
 - 5) Keskkonnainspektsioon.
 

@@ -1,6 +1,6 @@
 # § 19². Aktsiisilaopidaja ja maksulaopidaja kohustused tegevusloaga seoses
 
-(1) Aktsiisilaopidaja on kütuse tarbimisse lubamisel ja maksulaopidaja kütuse maksuladustamise lõpetamisel kohustatud kontrollima majandustegevuse registrist, kas kütuse tarbimisse lubamist või kütuse maksuladustamise lõpetamist soovival isikul on tegevusluba kütuse müügiks, sealhulgas peab registris olema käesoleva seaduse § 13 lõikes 3 nimetatud märge. Kütuse tarbimisse lubamine ja kütuse maksuladustamise lõpetamine on keelatud, kui selle kütuse omanikul puudub käesolevas lõikes nimetatud märge. Sätet ei kohaldata maksuladustamise lõpetamisel käibemaksuseaduse § 15 lõike 3 punktides 2–6 nimetatud juhtudel.
+(1) Aktsiisilaopidaja on kütuse tarbimisse lubamisel ja maksulaopidaja kütuse maksuladustamise lõpetamisel kohustatud kontrollima majandustegevuse registrist, kas kütuse tarbimisse lubamist või kütuse maksuladustamise lõpetamist soovival isikul on tegevusluba kütuse müügiks, sealhulgas peab registris olema käesoleva seaduse § 13 lõikes 3 nimetatud märge. Kütuse tarbimisse lubamine ja kütuse maksuladustamise lõpetamine on keelatud, kui selle kütuse omanikul puudub käesolevas lõikes nimetatud märge. Sätet ei kohaldata maksuladustamise lõpetamisel käibemaksuseaduse § 15 lõike 3 punktides 2–6¹ nimetatud juhtudel.
 
 (2) Maksu- ja Tolliamet võib peatada aktsiisilao tegevusloa ja maksulao pidamise loa kehtivuse kuni kuueks kuuks, kui:
 
