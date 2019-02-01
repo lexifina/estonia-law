@@ -26,7 +26,7 @@
 
 - 2¹) kütuse käitlemise nõuetele vastavuse kontrollimine;
 
-- 3) kütuse käitlemise aruannete töötlemine;
+- 3) kütuse käitlemise aruannete ja kütuse käitlemise andmekogu andmete töötlemine;
 
 - 4) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine;
 

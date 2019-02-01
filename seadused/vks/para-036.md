@@ -15,3 +15,21 @@
 (7) Tarbimisse lubatud kütuse müüja, kes kavatseb jätkata tegevusloa alusel tegutsemist pärast 2019. aasta 1. veebruarit, esitab Maksu- ja Tolliametile andmed kahel järjestikusel kalendrikuul müüa kavatsetava kütuse koguse kohta hiljemalt 2018. aasta 15. novembril.
 
 (8) Maksu- ja Tolliamet määrab kütuse müüjale, kes on esitanud Maksu- ja Tolliametile käesoleva paragrahvi lõikes 7 nimetatud andmed, uue tagatise hiljemalt 2018. aasta 15. detsembril. Käesoleva seaduse § 4⁴ lõikes 2¹ sätestatud tingimustele vastava kütuse müüja puhul loetakse, et ta on tagatise vähendamise taotluse esitanud.
+
+(9) Tarbimisse lubatud kütuse müüjale, kes ei ole käesoleva paragrahvi lõikes 7 sätestatud andmeid tähtajaks esitanud, kohaldatakse käesoleva seaduse § 4⁵ lõikes 2 kehtestatud piirangut alates 2019. aasta 1. veebruarist. Kalendrikuus lubatud müüdava kütuse kogus arvutatakse isiku esitatud tagatise suuruse alusel. Kui tarbimisse lubatud kütuse müüja esitatud tagatis 2019. aasta 1. veebruari seisuga on väiksem kui 5000 eurot, peatab Maksu- ja Tolliamet isiku tegevusloa kehtivuse.
+
+(10) Kütuse müüja, kes kavatseb jätkata kütuse importimise, tarbimisse lubamise ja maksuladustamise lõpetamise õiguse kasutamist alates 2019. aasta 1. veebruarist ning kelle tagatis on Maksu- ja Tolliameti otsusega vähendatud alla 1 000 000 euro, esitab tagatise 1 000 000 eurot hiljemalt 2019. aasta 31. jaanuaril. Kui kütuse müüja esitatud tagatis 2019. aasta 1. veebruari seisuga on väiksem kui 1 000 000 eurot, peatab Maksu- ja Tolliamet isiku tegevusloa kehtivuse.
+
+(11) Enne 2019. aasta 1. veebruarit alustatud kütuse veole, mis kestab 2019. aasta 1. veebruaril või pärast seda, kohaldatakse 2019. aasta 31. jaanuaril kehtinud käesoleva seaduse §-s 6 sätestatud saatelehe vormistamise nõuet.
+
+(12) Kütuse müüja esitab käesoleva seaduse kuni 2019. aasta 31. jaanuarini kehtinud redaktsiooni § 7 lõike 1 kohase aruande 2019. aasta jaanuari eest sama aasta 15. veebruariks. Täiendavalt esitab kütuse müüja kütuse käitlemise andmekogu kaudu 2019. aasta 15. veebruariks kütuse jääkide kohta 2019. aasta 31. jaanuari seisuga ühekordse aruande, mis sisaldab järgmisi andmeid:
+
+- 1) kütuse nimetus, KN-i kaubakood, kogus ja asukoht;
+
+- 2) bensiini puhul selle oktaaniarv;
+
+- 3) erimärgistatud diislikütuse puhul märge erimärgistatuse kohta;
+
+- 4) kütuse vastavussertifikaadi või vastavusdeklaratsiooni number, väljaandja nimi ja väljaandmise kuupäev.
+
+(13) Käesoleva seaduse § 5¹ lõike 4 kolmandas lauses nimetatud andmed tuleb esmakordselt lisada 2019. aasta 1. augustil.
