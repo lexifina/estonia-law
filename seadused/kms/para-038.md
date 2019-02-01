@@ -18,13 +18,15 @@
 
 (2²) Põhivara importimise korral ei pea maksukohustuslane vastama käesoleva paragrahvi lõike 2¹ punktis 1 nimetatud tingimusele. Kui maksukohustuslane ei vasta nimetatud tingimusele, peab ta maksuhaldurile esitama viimase nõudmisel tagatise. Maksuhaldur teavitab maksukohustuslast tagatise nõudest kirjalikult viie tööpäeva jooksul käesoleva paragrahvi lõike 2¹ kohase kirjaliku teate saamisest arvates.
 
-(2³) Maksuhaldur kontrollib maksukohustuslase vastavust käesoleva paragrahvi lõikes 2¹ nimetatud tingimustele, arvestades lõikes 2² sätestatud erisust, ja kinnitab 30 päeva jooksul lõike 2¹ kohase kirjaliku teate saamisest arvates maksukohustuslase tingimustele vastamist või teavitab tingimustele mittevastamisest.
+(2³) Maksuhaldur kontrollib maksukohustuslase vastavust käesoleva paragrahvi lõikes 2¹ nimetatud tingimustele, arvestades lõigetes 2² ja 2⁷ sätestatud erisust, ja kinnitab 30 päeva jooksul lõike 2¹ kohase kirjaliku teate saamisest arvates maksukohustuslase tingimustele vastamist või teavitab tingimustele mittevastamisest.
 
-(2⁴) Maksuhaldur kontrollib igal kuul maksukohustuslase jätkuvat vastamist käesoleva paragrahvi lõikes 2¹ nimetatud tingimustele, arvestades lõikes 2² sätestatud erisust, arvates lõikes 2³ sätestatud maksukohustuslase tingimustele vastamise kinnitamisest, ning kui ta ei vasta neile, on maksuhalduril õigus peatada kauba impordilt arvestatava käibemaksu käibedeklaratsioonis deklareerimise õigus kuni järgmise kalendrikuu lõpuni. Maksuhalduril on õigus peatada kauba impordilt arvestatava käibemaksu käibedeklaratsioonis deklareerimise õigus maksumenetluse ajaks.
+(2⁴) Maksuhaldur kontrollib igal kuul maksukohustuslase jätkuvat vastamist käesoleva paragrahvi lõikes 2¹ nimetatud tingimustele, arvestades lõigetes 2² ja 2⁷ sätestatud erisust, arvates lõikes 2³ sätestatud maksukohustuslase tingimustele vastamise kinnitamisest, ning kui ta ei vasta neile, on maksuhalduril õigus peatada kauba impordilt arvestatava käibemaksu käibedeklaratsioonis deklareerimise õigus kuni järgmise kalendrikuu lõpuni. Maksuhalduril on õigus peatada kauba impordilt arvestatava käibemaksu käibedeklaratsioonis deklareerimise õigus maksumenetluse ajaks.
 
 (2⁵) Kauba impordilt arvestatava käibemaksu käibedeklaratsioonis deklareerimise õigus tunnistatakse kehtetuks maksukohustuslase kirjaliku teavituse alusel või maksukohustuslase kustutamisel maksukohustuslasena registrist.
 
 (2⁶) Maksuhaldur võib kauba impordilt arvestatava käibemaksu käibedeklaratsioonis deklareerimise õiguse kehtetuks tunnistada maksuotsusega või kui see õigus on käesoleva paragrahvi lõike 2⁴ alusel olnud peatatud kuus kuud järjestikku.
+
+(2⁷) Kütuse importimise korral ei pea maksukohustuslane, kes on kütuse müüja vedelkütuse seaduse tähenduses, vastama käesoleva paragrahvi lõikes 2¹ nimetatud tingimustele, kui tal on kütuse importimisel tagatise esitamise kohustus.
 
 (3) Käesoleva seaduse § 3 lõike 6 punktis 2 nimetatud isikul tuleb tasuda käibemaks arve või muu müügidokumendi väljastamise kuule järgneva kuu 20. kuupäevaks.
 
