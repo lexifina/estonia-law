@@ -18,9 +18,13 @@
 
 - 2⁵) kontrollima inimtervishoiu ravimite tootmiseks kasutatavate toimeainete ja abiainete ehtsust ja kvaliteeti;
 
-- 2⁶) tegema ravimi sisseveol kindlaks ravimi pakendi vastavuse müügiloale ning inimtervishoius kasutatava ravimi vastuvõtmisel veenduma, et ravim ei ole võltsitud, kontrollides pakendi turvaelemente Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ artikli 54a lõigetes 2a ja 2d osundatud nõuete kohaselt;
+- 2⁶) tegema ravimi sisseveol kindlaks ravimi pakendi vastavuse müügiloale ning inimtervishoius kasutatava ravimi vastuvõtmisel ja turustamisel veenduma, et ravim ei ole võltsitud, kontrollides ravimi turvaelementide ehtsust ja terviklikkust komisjoni delegeeritud määruse (EL) 2016/161 nõuete kohaselt;
 
-- 2⁷) teavitama viivitamata Ravimiametit ja müügiloa hoidjat või tema esindajat ravimist, mis on või võib olla võltsitud või defektne, sõltumata sellest, kas ravimit turustati või sooviti turustada seaduslikus tarneahelas või ebaseaduslikult, sealhulgas ravimite kaugmüügil;
+- 2⁷) teavitama viivitamata Ravimiametit ja müügiloa hoidjat või tema esindajat ravimist, mis on või võib olla võltsitud või defektne, sõltumata sellest, kas ravimit turustati või sooviti turustada seaduslikus tarneahelas või ebaseaduslikult;
+
+- 2⁸) tagama, et oleksid täidetud nõuded, mis on sätestatud komisjoni delegeeritud määruses (EL) 2016/161 inimtervishoius kasutatavate ravimite välispakendil olevate ravimite turvaelementide kohta;
+
+- 2⁹) tagama inimtervishoius kasutatavate ravimite turvaelementide ehtsuse ja terviklikkuse kontrolli ning kõrvaldama kasutuselt ainulaadse identifikaatori, kui ravim väljastatakse käesoleva seaduse § 27 lõike 1 või § 28 lõike 1 alusel või käesoleva paragrahvi lõikes 4 nimetatud isikutele või jaemüügiõiguseta isikutele, kellel on õigus väljastada ravimeid üldsusele, välja arvatud väljastamisel haiglaapteegile;
 
 - 3) tagama, et ravimeid väljastataks ainult nende ravimite käitlemise õigust omavale isikule käesoleva seaduse ja selle alusel kehtestatud õigusaktides ning teistes ravimite käitlemist reguleerivates õigusaktides sätestatud tingimustel ja korras;
 
@@ -53,3 +57,5 @@
 - 2) tagama ravimite tootmise vastavuse teaduse ja tehnika arengule;
 
 - 3) tagama, et ravimite tootmisel kasutataks üksnes aineid, mille omadused, puhtus ja koostis on määratud kehtivate farmakopöade või teiste eeskirjadega.
+
+(4) Lisaks käesoleva paragrahvi lõike 1 punktis 2⁹ nimetatud isikutele võib valdkonna eest vastutav minister kehtestada määrusega täiendava nimekirja isikutest, kelle eest on hulgimüüja kohustatud kontrollima ravimite turvaelementide ehtsust ja terviklikkust ning kelle eest kõrvaldama kasutusest ravimi ainulaadse identifikaatori.

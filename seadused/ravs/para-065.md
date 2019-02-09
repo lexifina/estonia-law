@@ -32,4 +32,6 @@
 
 - 2) ravimi teisese müügiloa taotlemiseks esitatavate dokumentide loetelu, taotluse menetlemise tingimused ja korra;
 
-- 3) ravimi müügiloa andmise ja müügiloa uuendamise taotlemise ja taotluse menetlemise ning Euroopa Majanduspiirkonna liikmesriigi pädeva asutuse hinnangu tunnustamise tingimused ja korra.
+- 3) ravimi müügiloa andmise ja müügiloa uuendamise taotlemise ja taotluse menetlemise ning Euroopa Majanduspiirkonna liikmesriigi pädeva asutuse hinnangu tunnustamise tingimused ja korra;
+
+- 4) selliste ravimite loetelu, mille puhul hüvitamise või ravimiohutuse järelevalve eesmärgil laiendatakse nõuet, et ravimil peab olema ainulaadne identifikaator ja rikkumisvastane seade, retseptiravimitele ja hüvitamisele kuuluvatele ravimitele.

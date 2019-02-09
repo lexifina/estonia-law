@@ -10,11 +10,13 @@
 
 - 4) peatada ja lõpetada ravimi kliiniline uuring;
 
-- 5) kohustada ravimi müügiloa hoidjat või hulgimüüjat teavitama avalikkust või tervishoiutöötajaid ravimiga seotud ohtudest.
+- 5) kohustada ravimi müügiloa hoidjat või hulgimüüjat teavitama avalikkust või tervishoiutöötajaid ravimiga seotud ohtudest;
+
+- 6) kohustada käesoleva seaduse § 10² lõikes 4 nimetatud mittetulunduslikku juriidilist isikut mõistliku aja jooksul võimaldama müügiloa hoidjal turustada turvaelementidega ravimit, kui see on vajalik rahvatervise kaitse kaalutustel, kui on põhjendatud oht nimetatud ravimi kättesaadavusele ja kui samaväärse toimeainega ravimit ei turustata.
 
 (2) Ravimiametil on õigus riikliku ja haldusjärelevalve teostamisel teha vajaduse korral kontrolloste isikule ette teatamata.
 
-(3) Ravimiametil on õigus siseneda järelevalve teostamise eesmärgil kontrollitavasse kohta, sealhulgas müügiloa hoidja või tema esindaja asukohta, ravimi tootja kvaliteedikontrolli teostamise kohta, kauba ajutise ladustamise kohta, tollilattu, vabatsooni ja inimtervishoius kasutatava ravimi abiaine tootja ning importija tegutsemiskohta.
+(3) Ravimiametil on õigus siseneda järelevalve teostamise eesmärgil kontrollitavasse kohta, sealhulgas müügiloa hoidja või tema esindaja asukohta, ravimi tootja kvaliteedikontrolli teostamise kohta, kauba ajutise ladustamise kohta, tollilattu, vabatsooni, käesoleva seaduse § 10² lõikes 4 nimetatud mittetulundusliku juriidilise isiku ja inimtervishoius kasutatava ravimi abiaine tootja ning importija tegutsemiskohta.
 
 (4) Ravimiametil on õigus ravimite kvaliteedi ja ravimite valmistamiseks kasutatavate ainete kvaliteedi kontrollanalüüsiks nõuda ja saada tasuta proove.
 
