@@ -1,8 +1,8 @@
 # § 118. Ehitusteatis ja ehitusluba
 
-(1) Riigikaitselise või julgeolekuasutuse ehitise ehitamiseks esitatakse ehitusteatis Tarbijakaitse ja Tehnilise Järelevalve Ametile. Riigikaitselise tee ehitamiseks ei ole ehitusteatis nõutav.
+(1) Riigikaitselise ja julgeolekuasutuse ehitise ning riigipiiri taristu ehitamiseks esitatakse ehitusteatis Tarbijakaitse ja Tehnilise Järelevalve Ametile. Riigikaitselise tee ehitamiseks ei ole ehitusteatis nõutav.
 
-(2) Riigikaitselise või julgeolekuasutuse ehitise ehitusloa annab Tarbijakaitse ja Tehnilise Järelevalve Amet. Riigikaitselise tee ehitamiseks ei ole ehitusluba nõutav.
+(2) Riigikaitselise ja julgeolekuasutuse ehitise ning riigipiiri taristu ehitusloa annab Tarbijakaitse ja Tehnilise Järelevalve Amet. Riigikaitselise tee ehitamiseks ei ole ehitusluba nõutav.
 
 (3) Seaduses sätestatud juhul peab riigikaitselise või julgeolekuasutuse ehitise ehitusluba vastama riigi eriplaneeringule.
 

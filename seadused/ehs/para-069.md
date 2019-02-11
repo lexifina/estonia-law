@@ -8,6 +8,6 @@
 
 - 1) soojus- ja jahutusseadme kohta, mis tuleb registreerida fluoritud kasvuhoonegaase ja osoonikihti kahandavaid aineid sisaldavate toodete, seadmete, süsteemide ja mahutite ning käitlemistoimingute registris;
 
-- 2) riigikaitselise ja julgeolekuasutuse ehitise soojus- ja jahutusseadme kohta.
+- 2) riigikaitselise ja julgeolekuasutuse ehitise ning riigipiiri taristu soojus- ja jahutusseadme kohta.
 
 (4) Valdkonna eest vastutav minister kehtestab määrusega soojus- ja jahutusseadmete täpse määratluse, ehitisregistrisse kantavate andmete loetelu ning andmete edastamise korra.

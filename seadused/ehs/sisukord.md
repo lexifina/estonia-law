@@ -44,7 +44,7 @@
 
 - 12. peatükk Ehitis avalikus veekogus
 
-- 13. peatükk Riigikaitseline ja julgeolekuasutuse ehitis
+- 13. peatükk Riigikaitseline ja julgeolekuasutuse ehitis ning riigipiiri taristu
 
 - 14. peatükk Puurkaev ja puurauk ning salvkaev
 

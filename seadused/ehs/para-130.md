@@ -18,7 +18,7 @@
 
 (3) Tarbijakaitse ja Tehnilise Järelevalve Amet teostab riiklikku järelevalvet, täites selleks järgmisi ülesandeid:
 
-- 1) käesoleva paragrahvi lõike 2 punktides 1–5 sätestatud ülesanded raudteerajatise, survetorustiku ja -anuma, elektripaigaldise, sideehitise, lifti, köistee või muu tõsteseadme, avalikus veekogus kaldaga püsivalt ühendamata ehitise, riigikaitselise või julgeolekuasutuse ehitise nõuetele vastavuse kontrollimiseks;
+- 1) käesoleva paragrahvi lõike 2 punktides 1–5 sätestatud ülesanded raudteerajatise, survetorustiku ja -anuma, elektripaigaldise, sideehitise, lifti, köistee või muu tõsteseadme, avalikus veekogus kaldaga püsivalt ühendamata ehitise, riigikaitselise ja julgeolekuasutuse ehitise ning riigipiiri taristu nõuetele vastavuse kontrollimiseks;
 
 - 2) käesoleva paragrahvi lõike 2 punktides 1–5 sätestatud ülesanded eelkõige ehitise kasutusjärgse ohutuse kontrollimiseks;
 

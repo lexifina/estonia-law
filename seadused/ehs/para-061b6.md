@@ -28,4 +28,4 @@
 
 (7) Tarbijakaitse ja Tehnilise Järelevalve Amet teeb vaidluse lahendamiseks otsuse kahe kuu jooksul kirjaliku avalduse saamisest arvates. Põhjendatud juhul võib Tarbijakaitse ja Tehnilise Järelevalve Amet pikendada vaidluse lahendamise aega mõistliku aja võrra.
 
-(8) Käesolevas paragrahvis sätestatut ei kohaldata ehitamisele, mille teostamiseks ei ole vaja esitada ehitusteatist ega saada ehitusluba, ning riigikaitselise või julgeolekuasutuse ehitisega seotud füüsilisele taristule.
+(8) Käesolevas paragrahvis sätestatut ei kohaldata ehitamisele, mille teostamiseks ei ole vaja esitada ehitusteatist ega saada ehitusluba, ning riigikaitselise ja julgeolekuasutuse ehitisega ning riigipiiri taristuga seotud füüsilisele taristule.

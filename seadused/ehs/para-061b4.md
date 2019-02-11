@@ -30,6 +30,6 @@
 
 (8) Tarbijakaitse ja Tehnilise Järelevalve Amet teeb vaidluse lahendamiseks otsuse kahe kuu jooksul kirjaliku avalduse saamisest arvates. Põhjendatud juhul võib Tarbijakaitse ja Tehnilise Järelevalve Amet pikendada vaidluse lahendamise aega mõistliku aja võrra.
 
-(9) Käesolevas paragrahvis sätestatut ei kohaldata füüsilisele taristule, mis ei ole sidevõrgu kasutuselevõtuks tehniliselt sobiv, ega riigikaitselisele ja julgeolekuasutuse ehitisega seotud füüsilisele taristule.
+(9) Käesolevas paragrahvis sätestatut ei kohaldata füüsilisele taristule, mis ei ole sidevõrgu kasutuselevõtuks tehniliselt sobiv, ega riigikaitselisele ja julgeolekuasutuse ehitisega ning riigipiiri taristuga seotud füüsilisele taristule.
 
 (10) Sideettevõtja, kes saab käesoleva paragrahvi alusel juurdepääsu võrguvaldaja füüsilise taristu miinimumteabele, kohustub võtma asjakohaseid meetmeid võrguvaldaja ärisaladuse kaitseks.

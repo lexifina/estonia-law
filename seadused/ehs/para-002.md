@@ -10,6 +10,6 @@
 
 (4) Käesolevas seadustikus ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seadustiku erisusi.
 
-(5) Käesolevat seadustikku kohaldatakse riigikaitselisele ja julgeolekuasutuse ehitisele, selle kavandamisele ning ehitamisele, kasutamisele ja korrashoiule niivõrd, kuivõrd see ei lähe vastuollu riigisaladuse ja salastatud välisteabe seadusega. Käesolevat seadustikku ei kohaldata Kaitseväe ja Kaitseliidu väljaõppe käigus ajutise ehitise ehitamisele.
+(5) Käesolevat seadustikku kohaldatakse riigikaitselisele ja julgeolekuasutuse ehitisele ning riigipiiri taristule, selle kavandamisele ning ehitamisele, kasutamisele ja korrashoiule niivõrd, kuivõrd see ei lähe vastuollu riigisaladuse ja salastatud välisteabe seadusega. Käesolevat seadustikku ei kohaldata Kaitseväe ja Kaitseliidu väljaõppe käigus ajutise ehitise ehitamisele.
 
 (6) Ehitamisega kaasneva keskkonnamõju hindamisele kohaldatakse keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse sätteid. Võimaluse korral ühitatakse keskkonnamõju hindamise menetlus käesolevas seadustikus sätestatud menetlusega. Sellisel juhul peavad olema täidetud mõlemale menetlusele kehtestatud nõuded.

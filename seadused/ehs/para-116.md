@@ -1,3 +1,3 @@
 # § 116. Ehitamise dokumenteerimine
 
-Nõuded riigikaitselise ja julgeolekuasutuse ehitise dokumenteerimisele kehtestab Vabariigi Valitsus määrusega.
+Nõuded riigikaitselise ja julgeolekuasutuse ehitise ning riigipiiri taristu dokumenteerimisele kehtestab Vabariigi Valitsus määrusega.
