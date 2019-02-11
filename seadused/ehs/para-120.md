@@ -19,3 +19,5 @@
 (3) Kaitseministeerium võib projekteerimistingimuste kooskõlastamise käigus esitada kõrvaltingimusena nõude projekteerimistingimuste alusel antava ehitusloa eelnõu täiendavaks kooskõlastamiseks.
 
 (4) Riigikaitselise ehitise töövõime kriteeriumid, piirangute ruumilise ulatuse ja andmed riigikaitselise ehitise töövõimet mõjutavate ehitiste kohta kehtestab Vabariigi Valitsus või tema volitusel valdkonna eest vastutav minister määrusega.
+
+(5) Käesolevas paragrahvis sätestatut ei kohaldata riigipiiri taristule.

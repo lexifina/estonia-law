@@ -1,3 +1,3 @@
 # § 117. Projekteerimistingimused
 
-Riigikaitselise või julgeolekuasutuse ehitise ehitusprojekti koostamiseks ei ole projekteerimistingimused nõutavad.
+Riigikaitselise ja julgeolekuasutuse ehitise ning riigipiiri taristu ehitusprojekti koostamiseks ei ole projekteerimistingimused nõutavad.

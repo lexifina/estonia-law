@@ -14,6 +14,6 @@
 
 (4) Tarbijakaitse ja Tehnilise Järelevalve Amet teeb vaidluse lahendamiseks otsuse kahe kuu jooksul kirjaliku avalduse saamisest arvates. Vajaduse korral määrab Tarbijakaitse ja Tehnilise Järelevalve Amet otsusega ehitamise ühise teostamise tingimused. Põhjendatud juhul võib Tarbijakaitse ja Tehnilise Järelevalve Amet pikendada vaidluse lahendamise aega mõistliku aja võrra.
 
-(5) Käesolevas paragrahvis sätestatut ei kohaldata ehitamisele, mille teostamiseks ei ole vaja esitada ehitusteatist ega saada ehitusluba, samuti riigikaitselise või julgeolekuasutuse ehitisega seotud füüsilisele taristule.
+(5) Käesolevas paragrahvis sätestatut ei kohaldata ehitamisele, mille teostamiseks ei ole vaja esitada ehitusteatist ega saada ehitusluba, samuti riigikaitselise ja julgeolekuasutuse ehitisega ning riigipiiri taristuga seotud füüsilisele taristule.
 
 (6) Käesoleva paragrahvi lõikeid 2–4 kohaldatakse juhul, kui võrguvaldaja ehitustegevust rahastatakse osaliselt või täielikult riigi või kohaliku omavalitsuse üksuse eelarvest.
