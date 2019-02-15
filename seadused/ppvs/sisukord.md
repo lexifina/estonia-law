@@ -34,6 +34,8 @@
 
 - 4. jagu Riigipiiri valvamise korraldamise andmekogu
 
+- 5. jagu Broneeringuinfo andmekogu
+
 4. peatükk VAHETU SUND
 
 5. peatükk POLITSEITEENISTUS

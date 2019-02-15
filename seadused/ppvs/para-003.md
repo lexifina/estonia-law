@@ -2,7 +2,7 @@
 
 (1) Politsei ülesanneteks on:
 
-- 1) karistusseadustiku 9., 12., 13., 16. ja 22. peatükis sätestatud süütegude ennetamine, kui see ülesanne ei ole seadusega antud muu korrakaitseorgani pädevusse, ning avaliku korra kaitse korrakaitseseaduses sätestatud alusel ja korras;
+- 1) karistusseadustiku 9., 12., 13., 16., 17., 21. ja 22. peatükis sätestatud süütegude ennetamine, kui see ülesanne ei ole seadusega antud muu korrakaitseorgani pädevusse, ning avaliku korra kaitse korrakaitseseaduses sätestatud alusel ja korras;
 
 - 2) dokumentide ja tegevuslubade väljastamine eriseadustes sätestatud alustel ja korras;
 
