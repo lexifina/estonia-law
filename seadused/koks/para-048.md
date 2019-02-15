@@ -2,9 +2,13 @@
 
 (1) Volikogu moodustab oma volituste ajaks vähemalt kolmeliikmelise revisjonikomisjoni.
 
-(2) Revisjonikomisjoni esimees ja liikmed valitakse volikogu liikmete hulgast.
+(2) Revisjonikomisjoni esimees, aseesimees ja liikmed valitakse volikogu liikmete hulgast. Revisjonikomisjoni esimehe ja aseesimehe valimisel kohaldatakse käesoleva seaduse § 47 lõikeid 1¹–1⁶.
 
 (2¹) [Kehtetu]
+
+(2²) Revisjonikomisjoni liige ei või täita sama valla või linna valitseva mõju all oleva äriühingu, sihtasutuse ega mittetulundusühingu tegevjuhi, juhataja, juhatuse liikme ega sama valla või linna ametiasutuse hallatava asutuse juhi või tema asetäitja ülesandeid.
+
+(2³) Kui revisjonikomisjoni liige ei esita kümne tööpäeva jooksul käesoleva paragrahvi lõikes 2² nimetatud asjaolu tekkimisest arvates teisele lepingupoolele avaldust valla või linna valitseva mõju all oleva äriühingu, sihtasutuse või mittetulundusühingu juhatusest või juhataja või tegevjuhi kohalt tagasiastumiseks või avaldust temaga valla või linna ametiasutuse hallatava asutuse juhi või juhi asetäitja ülesannete täitmiseks sõlmitud töö- või muu võlaõigusliku lepingu ülesütlemiseks, loetakse ta revisjonikomisjoni liikme kohalt tagasiastunuks. Avalduse esitamisest teavitab revisjonikomisjoni liige viivitamatult valla- või linnasekretäri.
 
 (3) Revisjonikomisjonil on õigus:
 

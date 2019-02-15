@@ -1,6 +1,6 @@
 # § 11. Toimingupiirangud
 
-(1) Ametiisikul on keelatud toimingu või otsuse tegemine, kui:
+(1) Ametiisikul on keelatud toimingu või otsuse tegemine, kui esineb vähemalt üks järgmistest asjaoludest:
 
 - 1) otsus või toiming tehakse ametiisiku enda või temaga seotud isiku suhtes;
 
