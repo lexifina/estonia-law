@@ -1,3 +1,3 @@
-# § 72¹.
+# § 72¹. Omavalitsusüksuste liidu ümberregistreerimine
 
 [Kehtetu]

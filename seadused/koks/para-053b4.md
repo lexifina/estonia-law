@@ -1,3 +1,3 @@
-# § 53⁴.
+# § 53⁴. Munitsipaalpolitsei relvad
 
 [Kehtetu]

@@ -1,3 +1,3 @@
-# § 64.
+# § 64. Lepingud riigiorganitega
 
 [Kehtetu]
