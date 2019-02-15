@@ -12,9 +12,9 @@
 
 (4²) Volikogu liikme võib saata teenistuslähetusse volikogu kehtestatud korras. Volikogu liikme lähetuskulud hüvitatakse avaliku teenistuse seaduses sätestatud tingimustel ja korras.
 
-(5) Volikogu liige ei tohi osa võtta volikogu sellise üksikakti arutamisest ja otsustamisest, mille suhtes talle laieneb toimingupiirang korruptsioonivastases seaduses sätestatu kohaselt.
+(5) Volikogu liige ei tohi osa võtta volikogu sellise üksikakti ettevalmistamisest, arutamisest ja otsustamisest, mille suhtes talle laieneb toimingupiirang korruptsioonivastases seaduses sätestatu kohaselt.
 
-(6) Käesoleva paragrahvi lõikes 5 sätestatud juhul on volikogu liige kohustatud enne küsimuse arutelu algust tegema avalduse enda mitteosalemise kohta antud päevakorrapunkti arutamisel. Vastav märge fikseeritakse volikogu istungi protokollis. Küsimuste arutamiseks ja otsustamiseks vajalik kvoorum on selle volikogu liikme võrra väiksem.
+(6) Käesoleva paragrahvi lõikes 5 sätestatud juhul on volikogu liige kohustatud enne küsimuse arutelu algust tegema avalduse enda mitteosalemise kohta antud päevakorrapunkti arutamisel. Vastav märge fikseeritakse protokollis. Küsimuste otsustamiseks vajalik kvoorum on selle volikogu liikme võrra väiksem.
 
 (6¹) Käesoleva paragrahvi lõikes 5 sätestatut ei kohaldata isikuvalimistele ega valitsuse liikme kinnitamisele või ametisse nimetamisele.
 
