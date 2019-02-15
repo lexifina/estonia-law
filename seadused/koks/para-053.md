@@ -1,3 +1,3 @@
-# § 53.
+# § 53. Volikogu tegutsemisvõimetuse tagajärjed
 
 [Kehtetu]

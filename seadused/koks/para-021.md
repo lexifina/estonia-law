@@ -1,3 +1,3 @@
-# § 21.
+# § 21. Asendusliikme volituste lõppemine
 
 [Kehtetu]
