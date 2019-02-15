@@ -1,3 +1,3 @@
-# § 9².
+# § 9². Välismaalase Eestisse sisenemine
 
 [Kehtetu]
