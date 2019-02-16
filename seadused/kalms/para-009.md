@@ -2,9 +2,11 @@
 
 (1) Surnu tuleb matta või tuhastada ilma põhjendamatu viivituseta. Matmine või ümbermatmine peab toimuma väärikalt, võimaluse korral surnu usulist ja kultuurilist kuuluvust arvestades.
 
-(2) Surnu maetakse surmatõendi alusel. Surnult sündinu maetakse arstliku surmateatise alusel. Välisriigis väljastatud surmatõend ei vaja legaliseerimist või apostilliga (välisriigis kasutamiseks ettenähtud dokumendi legaliseerimise standardvorm) kinnitamist. Põhjendatud juhul võib kalmistu haldaja nõuda välisriigis väljastatud surmatõendi tõlkimist.
+(1¹) Tuvastamata surnut ei tuhastata. Kuriteo tagajärjel surnu jäetakse tuhastamata prokuratuuri määruse alusel.
 
-(3) Tundmatu surnu matmise või tuhastamise korraldab kohalik omavalitsus, kelle territooriumilt tundmatu surnu leiti.
+(2) Surnu maetakse surmatõendi alusel. Surnult sündinu ja tuvastamata surnu maetakse surmateatise alusel. Välisriigis väljastatud surmatõend ei vaja legaliseerimist või apostilliga (välisriigis kasutamiseks ettenähtud dokumendi legaliseerimise standardvorm) kinnitamist. Põhjendatud juhul võib kalmistu haldaja nõuda välisriigis väljastatud surmatõendi tõlkimist.
+
+(3) Tundmatu surnu matmise korraldab kohalik omavalitsus, kelle territooriumilt tundmatu surnu leiti.
 
 (4) Omasteta surnu matmise või tuhastamise korraldab kohalik omavalitsus, kelle territooriumil asus omasteta surnu viimane rahvastikuregistris registreeritud elukoht.
 
