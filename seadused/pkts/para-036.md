@@ -14,6 +14,6 @@
 
 (4) Surmatõendi vormi kehtestab valdkonna eest vastutav minister määrusega.
 
-(4¹) Surma registreerimisel käesoleva seaduse § 31 lõike 1 alusel, võib esmase surmatõendi väljastada tervishoiuteenuse osutaja.
+(4¹) Surma registreerimisel käesoleva seaduse § 31 lõike 1 alusel väljastab esmase surmatõendi tervishoiuteenuse osutaja surma põhjuse tuvastamise seaduses ettenähtud tingimustel ja korras.
 
 (5) Surmatõendi väljastamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
