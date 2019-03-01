@@ -11,3 +11,5 @@
 (3) Kui haldur on võõrandanud käesoleva paragrahvi lõikes 1 nimetatud kinnisasja või õiguse pankrotimenetluses, peab haldur esitama avalduse märkuse kustutamiseks.
 
 (4) Käesoleva paragrahvi lõigetes 1–3 sätestatut kohaldatakse ka laevakinnistusraamatusse kantud laevade kohta.
+
+(5) Käesolevas paragrahvis sätestatut ei kohaldata pandikirjaseaduse § 33 alusel eraldunud pandikirjaportfelli kuuluvate tagatistega seotud asjaõiguste suhtes, välja arvatud eraldunud pandikirjaportfelli pankroti korral.
