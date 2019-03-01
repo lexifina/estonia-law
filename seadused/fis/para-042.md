@@ -4,6 +4,8 @@
 
 (1¹) Määratud väljamaksetega tööandja pensionifondi järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga, ning Inspektsioonile esitatud eelmise aasta fondi tehtud sissemaksete kogusumma.
 
+(1²) Pandikirjaseaduses sätestatud täiendava tegevusloaga krediidiasutuse järelevalvetasu lõppmakse suurendamisel võetakse aluseks selle isiku pandikirjaportfelli nimiväärtuse aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi või aruannete andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga.
+
 (2) Elukindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusandja Eesti filiaali vara aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud bilansi andmetel eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga, ning Inspektsioonile esitatud eelmise aasta brutokindlustusmaksete kogusumma.
 
 (3) Kahjukindlustusega tegeleva kindlustusandja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusandja Eesti filiaali Inspektsioonile esitatud eelmise aasta brutokindlustusmaksete kogusumma.

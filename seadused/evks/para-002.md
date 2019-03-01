@@ -10,7 +10,9 @@
 
 - 4) Eestis registreeritud investeerimisfondide osakud ja aktsiad, mis on kauplemisele võetud reguleeritud väärtpaberiturul või mitmepoolses kauplemissüsteemis;
 
-- 5) aktsiate ja registris registreerimisele kuuluvate avalikult emiteeritud või avalikult pakutavate väärtpaberite märkimisõigused.
+- 5) aktsiate ja registris registreerimisele kuuluvate avalikult emiteeritud või avalikult pakutavate väärtpaberite märkimisõigused;
+
+- 6) Eestis registreeritud ja Finantsinspektsioonilt täiendava tegevusloa saanud krediidiasutuse emiteeritud pandikirjad.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud väärtpaberitele võib registris registreerida teisi aktsiaid, märkimisõigusi, osasid, osakuid ja emiteeritud võlakohustusi ning muid seesuguseid õigusi ja kohustusi, kui seaduses ei ole sätestatud teisiti.
 

@@ -4,7 +4,7 @@
 
 - 1) tagamisele ja hüvitamisele kuuluvad hoiused;
 
-- 2) tagatud kohustused, sealhulgas pandikirjad ja finantsinstrumendid, mida kasutatakse riskide maandamiseks ning mis on tagatud sarnaselt pandikirjadega;
+- 2) tagatud kohustused, sealhulgas pandikirjad ja pandikirjaportfelli osaks olevad finantsinstrumendid, mida kasutatakse riskide maandamiseks ning mis on tagatud sarnaselt pandikirjadega;
 
 - 3) kohustused, mis on tekkinud seoses klientide vara hoidmisega, sealhulgas kohustused seoses investeerimisfondide nimel hoitava varaga;
 
@@ -22,7 +22,7 @@
 
 - 10) Tagatisfondi seaduse alusel tekkivad kohustused seoses hoiuste tagamise osafondi maksetega.
 
-(2) Kohustuste teisendamise meetme kohaldamine ei tohi mõjutada pandikirjadega tagatud vara. Pandikirjade tagatud kogumiga seotud tagatud vara peab jääma eraldatuks ja piisavalt rahastatuks.
+(2) Kohustuste teisendamise meetme kohaldamine ei tohi mõjutada pandikirjade tagatisvara. Pandikirjade tagatisvara peab jääma eraldatuks ja piisavalt rahastatuks.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 2 ja lõikes 2 sätestatu ei välista kohustuste teisendamise meetme kohaldamist tagatud kohustuse, sealhulgas pandiga tagatud kohustuse sellise osa suhtes, mis ületab tagatiseks oleva vara, pandi, pandiõiguse või tagatise väärtust.
 

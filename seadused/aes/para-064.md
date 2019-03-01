@@ -34,7 +34,7 @@ Registrikaardile kantakse:
 
 - 14) majandusaasta algus ja lõpp;
 
-- 15) pankrotiandmed vastavalt käesoleva seadustiku §-le 58;
+- 15) pankrotiandmed ja andmed tagatisvara halduri määramise kohta vastavalt käesoleva seadustiku §-le 58;
 
 - 16) märge ühingu ühinemise, jagunemise ja ümberkujundamise ning lõpetamise ja kustutamise kohta;
 

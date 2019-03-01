@@ -30,6 +30,8 @@
 
 (4³) Krediidiasutusel on õigus avaldada pangasaladust Riigi Infosüsteemi Ametile küberturvalisuse seaduses sätestatud riikliku järelevalve tegemisel.
 
+(4⁴) Tagatisvara halduril on õigus avaldada pangasaladust pandikirjaportfelli omandavale krediidiasutusele pandikirjaseaduse § 45 alusel pandikirjaportfelli tervikuna võõrandamise lepingu sõlmimiseks ja täitmiseks.
+
 (5) Kirjalikus või elektroonilises vormis või täitemenetluse seadustiku §-s 63¹ sätestatud elektroonilise arestimissüsteemi (edaspidi elektrooniline arestimissüsteem) kaudu esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladuse:
 
 - 1) kohtule kohtumenetlust reguleerivates seadustes ettenähtud juhtudel ja korras;
