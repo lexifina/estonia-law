@@ -1,3 +1,3 @@
-# § 254.
+# § 254. Asutaja vastutus
 
 [Kehtetu]

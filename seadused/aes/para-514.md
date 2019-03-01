@@ -1,3 +1,3 @@
-# § 514.
+# § 514. Käibemaksukohustuslaste registreerimine
 
 [Kehtetu]

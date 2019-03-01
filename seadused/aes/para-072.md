@@ -1,3 +1,3 @@
-# § 72.
+# § 72. Registripidaja vastutus
 
 [Kehtetu]

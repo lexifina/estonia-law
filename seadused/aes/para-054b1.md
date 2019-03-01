@@ -1,3 +1,3 @@
-# § 54¹.
+# § 54¹. Kandeavalduse läbivaatamise peatamine
 
 [Kehtetu]

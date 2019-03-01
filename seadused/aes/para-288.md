@@ -1,3 +1,3 @@
-# § 288.
+# § 288. Teadete avaldamine
 
 [Kehtetu]
