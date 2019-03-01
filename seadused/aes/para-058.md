@@ -1,4 +1,4 @@
-# § 58. Registrimenetlus pankroti, ärikeelu ja ettevõtluskeelu korral
+# § 58. Registrimenetlus pankroti, tagatisvara halduri määramise, ärikeelu ja ettevõtluskeelu korral
 
 (1) Äriregistrisse kantakse kohtulahendi alusel:
 
@@ -16,7 +16,9 @@
 
 - 7) kompromissi tühistamine ja väljakuulutatud pankrotimenetluse taastumine. Koos sellega tehakse registrisse märge, et ettevõtjat esindab pankrotihaldur;
 
-- 8) kompromissi lõppemine seoses selle tähtaja möödumisega ning pankrotihalduri vabastamine.
+- 8) kompromissi lõppemine seoses selle tähtaja möödumisega ning pankrotihalduri vabastamine;
+
+- 9) pandikirjaseaduse alusel tagatisvara halduri nimetamine koos tema nime ja isikukoodiga, samuti märge, et tema esindab krediidiasutust pandikirjaportfellide valitsemisel ja käsutamisel.
 
 (2) Äriregistrisse ei tehta kannet võlgniku ega tema esindusõigusliku isiku ärikeelu ja isikule määratud ettevõtluskeelu kohta.
 

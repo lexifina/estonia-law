@@ -60,4 +60,6 @@
 
 - 14) aruandlusteenuse osutaja korral 0,01–0,5 protsendiga ärituludest.
 
+(2¹) Pandikirjaseaduses sätestatud täiendava tegevusloaga krediidiasutuse järelevalvetasu mahuosa suurendatakse summa võrra, mis võrdub 0,001–0,02 protsendiga krediidiasutuse emiteeritud lunastamata pandikirjade kogu nimiväärtusest.
+
 (3) Vara käesoleva seaduse tähenduses on vastavalt õigusaktidele konsolideerimata bilansi vara kirjete summa kokku.

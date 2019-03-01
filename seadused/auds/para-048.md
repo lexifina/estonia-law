@@ -22,6 +22,8 @@
 
 - 8) rahapesu ja terrorismi rahastamise tõkestamise seaduse § 51 lõike 2 punkti 4 alusel;
 
+- 8¹) pandikirjaseaduse § 14 lõigetes 4–8 nimetatud juhtudel;
+
 - 9) muudele isikutele kliendi kirjalikul loal.
 
 (4) Kutsesaladuse hoidmise kohustuse rikkumiseks ei peeta info avaldamist:

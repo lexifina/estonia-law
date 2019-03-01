@@ -6,7 +6,9 @@
 
 - 1) krediidiasutuse tegevusloa lõppemisel käesoleva seaduse § 16 punktis 3 nimetatud alusel;
 
-- 2) kui see on krediidiasutuse lõpetamise asjaolusid arvestades või finantssüsteemi stabiilsuse tagamiseks vajalik ning kui Finantsinspektsioon on andnud krediidiasutusele loa jätkata mõnede käesoleva seaduse §-s 6 nimetatud tehingute ja toimingute tegemist täielikult või osaliselt ka pärast tegevusloa kehtivuse lõppemist.
+- 2) kui see on krediidiasutuse lõpetamise asjaolusid arvestades või finantssüsteemi stabiilsuse tagamiseks vajalik ning kui Finantsinspektsioon on andnud krediidiasutusele loa jätkata mõnede käesoleva seaduse §-s 6 nimetatud tehingute ja toimingute tegemist täielikult või osaliselt ka pärast tegevusloa kehtivuse lõppemist;
+
+- 3) pandikirjaseaduse alusel krediidiasutuse muust varast eraldunud pandikirjaportfellile.
 
 (1²) [Kehtetu]
 
