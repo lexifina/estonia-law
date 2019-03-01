@@ -1,3 +1,3 @@
-# § 90.
+# § 90. Raamatupidamise korraldamine
 
 [Kehtetu]
