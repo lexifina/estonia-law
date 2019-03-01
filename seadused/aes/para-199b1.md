@@ -1,3 +1,3 @@
-# § 199¹.
+# § 199¹. Väljamakse osanikule
 
 [Kehtetu]

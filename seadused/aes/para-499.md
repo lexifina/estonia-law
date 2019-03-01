@@ -1,3 +1,3 @@
-# § 499.
+# § 499. Võlausaldajate kaitse
 
 [Kehtetu]

@@ -1,3 +1,3 @@
-# § 523.
+# § 523. Aruandlus ja audiitor
 
 [Kehtetu]
