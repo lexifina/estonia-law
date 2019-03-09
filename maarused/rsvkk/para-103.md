@@ -10,4 +10,4 @@
 
 - 2) rakendama kõiki vajalikke meetmeid edastatava teabe kaitsmiseks avalikuks tuleku ning juurdepääsuõiguseta või teadmisvajaduseta isikute juurdepääsu eest.
 
-(4) Kui § 6 lõike 1 punktides 2–4 ja lõikes 3 nimetatud riigisaladuse või selle sisule vastava salastatud välisteabe operatiivne edastamata jätmine tooks kaasa jälitustoimingu nurjumise või seaks ohtu selles osalevad isikud, võib selle edastamise ja vastuvõtmise ajal viibida avalikus ruumis ning kasutada edastamiseks ja vastuvõtmiseks akrediteerimata süsteemi.
+(4) Kui § 6 lõike 1 punktides 2–5 ja lõikes 3 nimetatud riigisaladuse või selle sisule vastava salastatud välisteabe operatiivne edastamata jätmine tooks kaasa jälitustoimingu nurjumise või seaks ohtu selles osalevad isikud, võib selle edastamise ja vastuvõtmise ajal viibida avalikus ruumis ning kasutada edastamiseks ja vastuvõtmiseks akrediteerimata süsteemi.
