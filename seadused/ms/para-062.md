@@ -1,3 +1,3 @@
-# § 62.
+# § 62. Kinnisasja vahetamise kord
 
 [Kehtetu]
