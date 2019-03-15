@@ -1,3 +1,3 @@
-# § 36.
+# § 36. Halduskohtusse pöördumise õigus
 
 [Kehtetu]
