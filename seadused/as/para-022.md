@@ -1,3 +1,3 @@
-# § 22.
+# § 22. Ettevõttesisene saatedokument
 
 [Kehtetu]
