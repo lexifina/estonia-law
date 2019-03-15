@@ -1,3 +1,3 @@
-# § 11.
+# § 11. Dokumendi väljavahetamine
 
 [Kehtetu]
