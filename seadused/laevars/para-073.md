@@ -1,3 +1,3 @@
-# § 73.
+# § 73. Laevakinnistusregistri sisujuht
 
 [Kehtetu]
