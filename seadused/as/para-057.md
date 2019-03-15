@@ -1,3 +1,3 @@
-# § 57.
+# § 57. Tegutsemiskoha varjamine
 
 [Kehtetu]
