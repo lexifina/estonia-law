@@ -14,7 +14,7 @@
 
 - 1) tuvastab immuniseerimise ajutised ja püsivad vastunäidustused;
 
-- 2) dokumenteerib immuniseerimised tervishoiuteenuste korraldamise seaduse § 4² lõikes 2 ja §-s 59² ning käesoleva paragrahvi lõike 5 alusel kehtestatud määruses sätestatud nõuete kohaselt;
+- 2) dokumenteerib immuniseerimised tervishoiuteenuste korraldamise seaduse § 4² lõikes 3 ja §-s 59² ning käesoleva paragrahvi lõike 5 alusel kehtestatud määruses sätestatud nõuete kohaselt;
 
 - 3) esitab Terviseametile immuniseerimise aruanded käesoleva paragrahvi lõike 5 alusel kehtestatud määruses sätestatud nõuete kohaselt;
 

@@ -20,7 +20,7 @@
 
 (3) Tööandja ja füüsilisest isikust ettevõtja, kes tegutseb käesoleva paragrahvi lõikes 1 nimetatud valdkonnas ning osaleb tööprotsessides, kus on mis tahes nakkuse otsese või kaudse ülekandumise oht, peab läbima tervisekontrolli nakkushaiguste suhtes ning tal peab olema selle kohta tervisetõend.
 
-(4) Perearst või töötervishoiuarst teeb nakkushaiguste suhtes tervisekontrolli ning väljastab selle kohta tervisetõendi tervishoiuteenuste korraldamise seaduse § 4² lõike 2 kohaselt.
+(4) Perearst või töötervishoiuarst teeb nakkushaiguste suhtes tervisekontrolli ning väljastab selle kohta tervisetõendi tervishoiuteenuste korraldamise seaduse § 4² lõike 3 kohaselt.
 
 (5) Tööandjal on õigus nõuda tööle asujalt nakkushaiguste suhtes tervisekontrolli läbimist ning vastava tõendi esitamist, kui eelmise tõendi väljastamisest on möödunud rohkem kui kaks aastat või tervisekontrolli läbimine ning uue tõendi väljastamine on töö iseärasuste tõttu põhjendatud.
 

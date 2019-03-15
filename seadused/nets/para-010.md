@@ -2,6 +2,6 @@
 
 (1) [Kehtetu]
 
-(2) Immuniseerimiskavas määratakse nakkushaigused, mille vastu immuniseeritakse, immuniseeritavad vanuserühmad ja immuniseerimise tähtajad.
+(2) Immuniseerimiskavas määratakse nakkushaigused, mille vastu immuniseeritakse, immuniseeritavad vanuserühmad või riskirühmad ja immuniseerimise tähtajad.
 
 (3) Immuniseerimiskava kehtestatakse valdkonna eest vastutava ministri määrusega.

@@ -1,6 +1,6 @@
 # § 297. Riikliku järelevalve erimeetmed
 
-(1) Politsei- ja Piirivalveamet ning Kaitsepolitseiamet võib välismaalase Eestis ajutise viibimise, Eestis elamise, Eestis töötamise ja Eestist eemalviibimise asjaolude üle riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30–33 ja 45–53 sätestatud riikliku järelevalve erimeetmeid, arvestades käesolevas seaduses sätestatud erisusi.
+(1) Politsei- ja Piirivalveamet ning Kaitsepolitseiamet võib välismaalase Eestis ajutise viibimise, Eestis elamise, Eestis töötamise ja Eestist eemalviibimise asjaolude üle riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30–33 ja 45–53 sätestatud riikliku järelevalve erimeetmeid, arvestades käesolevas seaduses sätestatud erisusi. Kaitsepolitseiamet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada julgeolekuasutuste seaduses isikuandmete töötlemise kohta sätestatut.
 
 (2) Eesti Töötukassa võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 50 ja 51 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 

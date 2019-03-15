@@ -6,20 +6,18 @@
 
 - 2) süüteomenetluse andmestik;
 
-- 3) politsei ennetava tegevuse andmestik;
+- 3) korrakaitseliste ülesannetega seotud haldustegevuse andmestik;
 
-- 4) politsei reageeriva tegevuse andmestik;
+- 4) ennetava tegevuse andmestik;
 
-- 5) politsei arestimajade tegevuse andmestik;
+- 5) reageeriva tegevuse andmestik;
 
-- 6) tagaotsimise andmestik;
+- 6) arestimajade tegevuse andmestik;
 
-- 7) jälitusmenetluse andmestik;
+- 7) otsimise andmestik;
 
-- 8) korrakaitseliste ülesannetega seotud haldustegevuse andmestik.
+- 8) jälitusmenetluse andmestik.
 
-(2) Politsei andmekogusse kantavate andmete täpsem koosseis sätestatakse andmekogu pidamise põhimääruses.
+(2) Politsei andmekogus töödeldakse isikuandmeid ja eriliiki isikuandmeid isikuandmete kaitset reguleerivate õigusaktide tähenduses ning ulatuses, mis on vajalik andmekogu eesmärgi täitmiseks.
 
-(3) [Kehtetu]
-
-(4) Välisriigile võib käesoleva paragrahvi lõikes 1 nimetatud andmed saata Euroopa Liidu õigusest tuleneva kohustuse täitmiseks, rahvusvahelise konventsiooni, välislepingu või riigiasutuste koostöölepinguga ettenähtud juhtudel ja korras.
+(3) Välisriigile või rahvusvahelisele organisatsioonile võib käesoleva paragrahvi lõikes 1 nimetatud andmed saata Euroopa Liidu õigusest tuleneva kohustuse täitmiseks, rahvusvahelise konventsiooni, välislepingu või riigiasutuste koostöölepinguga ettenähtud juhtudel ja korras.
