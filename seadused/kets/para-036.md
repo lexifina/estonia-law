@@ -1,3 +1,3 @@
-# § 36.
+# § 36. Keskkonnatasu arvutuse kontrollimine
 
 [Kehtetu]
