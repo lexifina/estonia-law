@@ -1,3 +1,3 @@
-# § 73².
+# § 73². Riigiabi väärkasutamine
 
 [Kehtetu]
