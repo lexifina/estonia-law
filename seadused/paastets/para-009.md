@@ -1,6 +1,6 @@
 # § 9. Päästeteenistuja hindamine
 
-(1) Päästeteenistuja töötulemuste, läbitud täienduskoolituse tulemuslikkuse ja kutsesobivuse nõuetele vastavuse hindamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(1) Päästeteenistuja töötulemuste, läbitud täienduskoolituse tulemuslikkuse ja kutsesobivuse nõuetele vastavuse hindamise korra ning hindamise tulemuse säilitamise tähtaja kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) [Kehtetu]
 

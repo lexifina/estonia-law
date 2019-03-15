@@ -12,4 +12,4 @@
 
 - 2) taotlejaga sõlmitud lepingu täitmiseks või lepingu täitmise tagamiseks;
 
-- 3) teaduslikul eesmärgil, lähtudes isikuandmete kaitse seaduses sätestatud tingimustest.
+- 3) teaduslikul eesmärgil, lähtudes Euroopa Parlamendi ja nõukogu määruses (EL) 2016/679 sätestatud tingimustest.

@@ -6,7 +6,7 @@
 
 3. peatükk Jälitustoimingud, salajane koostöö ja päring sideettevõtjale
 
-4. peatükk Andmekogud
+4. peatükk Andmekogud ja isikuandmete töötlemine
 
 5. peatükk Esindamine
 

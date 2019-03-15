@@ -32,7 +32,9 @@
 
 - 15) rahapesu andmebürool rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud ülesannete täitmiseks;
 
-- 16) Politsei- ja Piirivalveametil relvaseaduses sätestatud taustakontrolli tegemiseks.
+- 16) Politsei- ja Piirivalveametil relvaseaduses sätestatud taustakontrolli tegemiseks;
+
+- 17) Politsei- ja Piirivalveametil politsei ja piirivalve seaduse §-s 7⁵⁹ nimetatud taustakontrolli tegemiseks.
 
 (2) Registri arhiivis asuvaid andmeid väljastatakse päringu alusel, milles on märgitud käesoleva seaduse § 15 lõikes 2 loetletud andmed ning viide andmete saamise õiguslikule alusele.
 

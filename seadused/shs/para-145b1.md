@@ -1,0 +1,13 @@
+# § 145¹. Sotsiaalteenuste ja -toetuste andmeregistri andmete säilitamine
+
+(1) Sotsiaalteenuste ja -toetuste andmeregistrisse kantud menetluste andmeid säilitatakse isikustatult viis aastat pärast menetluse lõpukuupäeva.
+
+(2) Pärast käesoleva paragrahvi lõikes 1 nimetatud säilitamise tähtaja möödumist kantakse andmed digitaalsesse arhiivi, kus neid säilitatakse isikustatult viis aastat.
+
+(3) Käesoleva seaduse § 15¹ lõike 4 alusel töödeldud ning sotsiaalteenuste ja -toetuste andmeregistrisse kantud andmeid säilitatakse isikute 27-aastaseks saamiseni.
+
+(4) Sotsiaalteenuste ja -toetuste andmeregistrisse kantud lapsendamise ning hoolduspere sooviavaldusi säilitatakse 50 aastat menetluse lõpukuupäevast arvates.
+
+(5) Pärast käesoleva paragrahvi lõigetes 2–4 nimetatud säilitamise tähtaega andmed anonüümitakse.
+
+(6) Alusandmed ja logid säilitatakse vastavalt sotsiaalteenuste ja -toetuste andmeregistri põhimääruses sätestatule.

@@ -14,7 +14,7 @@
 
 (4¹) Gaasiettevõtja, kellel ei ole kohustust oma raamatupidamise aastaaruannet avaldada, hoiab aruande ühe eksemplari oma tegevuskohas avalikkusele kättesaadavana.
 
-(4²) Gaasiettevõtja säilitab teabe gaasitehingute kohta vähemalt viis aastat ning esitab selle vajaduse korral Konkurentsiametile ja Euroopa Komisjonile. Teave sisaldab järgmisi andmeid:
+(4²) Gaasiettevõtja säilitab teabe gaasitehingute kohta viis aastat ning esitab selle vajaduse korral Konkurentsiametile ja Euroopa Komisjonile. Teave sisaldab järgmisi andmeid:
 
 - 1) tehingu tähtaeg ning tarne- ja arveldustingimused;
 
@@ -27,6 +27,8 @@
 - 5) müüja andmed;
 
 - 6) lõpetamata tarnelepingute üksikasjad.
+
+(4³) Käesoleva paragrahvi lõikes 4² nimetatud teave kustutatakse pärast viie aasta möödumist.
 
 (5) Gaasiettevõtja avaldab kooskõlastatud hinnad, piirmäärad, metoodikad, tüüptingimused ja teabe tarbija õiguste ning vaidluste lahendamise võimaluste kohta oma veebilehel ja annab nende kohta teavet isikule, kes seda küsib.
 

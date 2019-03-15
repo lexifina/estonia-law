@@ -1,6 +1,6 @@
 # § 12. Tehnilise järelevalve infosüsteem
 
-(1) Tehnilise järelevalve infosüsteem on andmekogu (edaspidi andmekogu), mille pidamise eesmärk on riikliku järelevalve hõlbustamine ja andmete kogumine ning kättesaadavaks tegemine käesolevast seadusest tulenevate nõuete järgimise soodustamiseks.
+(1) Tehnilise järelevalve infosüsteem on andmekogu (edaspidi andmekogu), mille pidamise eesmärk on seaduses sätestatud juhtudel riikliku järelevalve teostamise hõlbustamine ning seadmete ja nendega seotud protsesside ohutuse tagamine.
 
 (2) Andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 

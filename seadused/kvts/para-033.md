@@ -10,4 +10,4 @@
 
 - 4) otsustab kaitseväeteenistusest usulistel või kõlbelistel põhjustel keeldunud kutsealuse asendusteenistusse asumise ja asendusteenistusest vabastamise.
 
-(2) Kaitseressursside Ametil on õigus käesolevas seaduses sätestatud ülesannete täitmiseks töödelda kaitseväekohustuslase isikuandmeid isikuandmete kaitse seaduses sätestatud korras.
+(2) Kaitseressursside Amet võib töödelda kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku isikuandmeid, sealhulgas eriliiki isikuandmeid, et hinnata tema sobivust kaitseväeteenistusse või asendusteenistusse asumiseks ja teenistuse läbimiseks, asendusteenistuse korraldamiseks ning kaitseväekohustuse võtmiseks.

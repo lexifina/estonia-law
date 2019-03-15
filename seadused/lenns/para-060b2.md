@@ -2,7 +2,7 @@
 
 (1) Korrakaitseorgan võib riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 49, 50 ja 51 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
-(1¹) Kaitsepolitseiamet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 33, 34, 35, 35¹, 44, 45, 46, 47, 48, 49, 50, 51, 52 ja 53 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
+(1¹) Kaitsepolitseiamet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 33, 34, 35, 35¹, 44, 45, 46, 47, 48, 49, 50, 51, 52 ja 53 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras. Kaitsepolitseiamet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada julgeolekuasutuste seaduses isikuandmete töötlemise kohta sätestatut.
 
 (1²) [Kehtetu]
 

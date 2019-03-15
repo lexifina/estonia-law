@@ -8,4 +8,4 @@
 
 (4) Koolivälisele nõustamismeeskonnale soovituse andmiseks esitatavate andmete loetelu, taotluse esitamise ning koolivälise nõustamismeeskonna soovituse andmise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Koolivälise nõustamismeeskonna liikmel on õigus vanema nõusolekul töödelda soovituse andmiseks vajalikke õpilase isikuandmeid, sealhulgas delikaatseid isikuandmeid, üksnes soovituse andmiseks vajalikus mahus ja ulatuses.
+(5) Koolivälise nõustamismeeskonna liikmel on õigus töödelda soovituse andmiseks vajalikke õpilase isikuandmeid, sealhulgas eriliiki isikuandmeid, üksnes soovituse andmiseks vajalikus mahus ja ulatuses.

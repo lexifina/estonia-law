@@ -1,6 +1,6 @@
 # § 1. Kinnistusraamatuseaduse ülesanded
 
-(1) Kinnistusraamatuseadus sätestab kinnistusraamatu pidamise korra.
+(1) Kinnistusraamatuseadus sätestab kinnistusraamatu pidamise korra. Kinnistusraamat on andmekogu, mille eesmärk on koguda, säilitada ja avalikustada teavet kinnisomandi tekkimise, üleandmise ja kinnisasja asjaõigusega koormamise, samuti kinnisasja koormava asjaõiguse üleandmise, koormamise, selle sisu muutmise või lõpetamise kohta.
 
 (1¹) Käesolevas seaduses sätestamata küsimustes juhindutakse tsiviilkohtumenetluse seadustikus registriasjade lahendamise kohta sätestatust. Kinnistamisavaldusele kohaldatakse tsiviilkohtumenetluse seadustikus kandeavalduse kohta sätestatut käesolevas seaduses sätestatud erisusi arvestades.
 

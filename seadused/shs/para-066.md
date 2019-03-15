@@ -12,7 +12,7 @@ Sotsiaalse rehabilitatsiooni teenuse osutaja, kes osutab sotsiaalse rehabilitats
 
 - 5) tagama teenuse osutamise kohale juurdepääsu ehitusseadustiku § 11 lõike 4 alusel kehtestatud nõuete kohaselt;
 
-- 6) tagama delikaatsete isikuandmete töötlemise isikuandmete kaitse seadusega kehtestatud korras;
+- 6) [Kehtetu]
 
 - 7) olema kehtestanud asutusesisese kaebuste lahendamise korra;
 

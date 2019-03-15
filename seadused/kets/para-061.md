@@ -10,4 +10,4 @@
 
 - 3) [Kehtetu]
 
-(2) Keskkonnatasude arvestamise ja laekumise andmed pannakse avalikult kasutatavasse teabevõrku.
+(2) Deklareeritud keskkonnatasude statistika pannakse avalikult kasutatavasse teabevõrku.

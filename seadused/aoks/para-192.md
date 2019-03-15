@@ -10,6 +10,8 @@
 
 - 4) fluoritud kasvuhoonegaase sisaldavate toodete, seadmete ja süsteemide kohta koostatud aruanded.
 
+(1¹) FOKA registri eesmärk on käesoleva seaduse alusel kogutavate fluoritud kasvuhoonegaase ja osoonikihti kahandavaid aineid sisaldavate toodete, seadmete, süsteemide ja mahutite ning käitlemistoimingutega seotud andmete digitaalses keskkonnas haldamine. Andmete kogumise laiem eesmärk on tagada fluoritud kasvuhoonegaaside ja osoonikihti kahandavate ainete atmosfääri heidetavate koguste vähenemine.
+
 (2) FOKA registri asutab ning registri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) FOKA registri vastutav töötleja on Keskkonnaministeerium.

@@ -5,3 +5,5 @@
 (2) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (3) Tegevteenistusele kohaldatakse avaliku teenistuse seadust käesolevas seaduses sätestatud erisustega.
+
+(4) Käesolevat seadust kohaldatakse kaitseväekohustuse täitmise, kaitseväeteenistuse ja asendusteenistuse korraldamisega seotud tegevustes isikuandmete ja eriliiki isikuandmete töötlemisele ning andmesubjekti põhivabaduste ja -õiguste piiramisele.

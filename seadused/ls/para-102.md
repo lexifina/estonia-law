@@ -6,7 +6,7 @@
 
 (3) Liiklusmeditsiini komisjoni koosseisu kuulub vähemalt kolm arsti – silmaarst, neuroloog ja sisearst. Sisearsti võib komisjonis asendada perearst või töötervishoiuarst.
 
-(4) Mootorsõidukijuhi ja mootorsõiduki juhtimisõiguse taotleja tervisetõendi andmed edastab tõendi väljastanud tervishoiuteenuse osutaja Maanteeametile elektrooniliselt tervishoiuteenuste korraldamise seaduse § 59² lõike 2 punkti 1 alusel sätestatud tingimustel ja korras või esitab tervisetõendi taotleja tervisetõendi Maanteeametile paberil.
+(4) Mootorsõidukijuhi ja mootorsõiduki juhtimisõiguse taotleja tervisetõendi andmed edastab tõendi väljastanud tervishoiuteenuse osutaja Maanteeametile elektrooniliselt tervishoiuteenuste korraldamise seaduse § 59² lõike 2 alusel sätestatud tingimustel ja korras või esitab tervisetõendi taotleja tervisetõendi Maanteeametile paberil.
 
 (5) Käesoleva seaduse § 101 lõikes 2 nimetatud tervisekontrolli eest tasub juhtimisõiguse taotleja või mootorsõidukijuht. Tervisekontrolli eest võib tasuda tööandja.
 

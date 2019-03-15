@@ -1,8 +1,10 @@
 # § 39. Hasartmängu mängimise piirangutega isikute nimekiri
 
-(1) Hasartmängu mängimise piirangutega isikute nimekiri (edaspidi nimekiri) on andmekogu, mille asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+(1) Hasartmängu mängimise piirangutega isikute nimekiri (edaspidi nimekiri) on maksukorralduse seaduse § 17 lõike 1 alusel asutatud maksukohustuslaste registri alamregister. Nimekirja pidamise kord sätestatakse maksukohustuslaste registri põhimäärusega.
 
-(2) Nimekirja vastutav töötleja on Maksu- ja Tolliamet.
+(1¹) Nimekirja pidamise eesmärk on pakkuda isikutele võimalust piirata enda poolt hasartmängude mängimist, et vähendada isikule ja ühiskonnale hasartmängude mängimisega kaasneda võivaid negatiivseid sotsiaalseid ja majanduslikke tagajärgi.
+
+(2) [Kehtetu]
 
 (3) Nimekirja kantakse isik tema kirjaliku avalduse alusel tähtajatult, kuid avalduses märgib isik tähtaja, mille möödudes võib ta teha uue avalduse enda nimekirjast kustutamiseks. Nimekirja kandmise avalduses märgitud tähtaega arvestatakse avalduse esitamise kuupäevast alates ning see ei tohi olla kuuest kuust lühem ega kolmest aastast pikem.
 

@@ -1,11 +1,21 @@
 # § 10¹. Uute psühhoaktiivsete ainete varajase hoiatuse infosüsteem
 
-(1) Uute psühhoaktiivsete ainete varajase hoiatuse infosüsteem (edaspidi varajase hoiatuse infosüsteem) on andmekogu, mis on asutatud uusi psühhoaktiivseid aineid käsitleva teabe vahetamiseks ametkondade vahel, selliste ainetega seotud riskide hindamiseks ja kontrollmeetmete rakendamiseks.
+(1) Uute psühhoaktiivsete ainete varajase hoiatuse infosüsteemi (edaspidi varajase hoiatuse infosüsteem) peetakse uusi psühhoaktiivseid aineid käsitleva teabe jälgimiseks, nendega seotud riskide hindamiseks ja kontrollmeetmete rakendamiseks ning teabe vahetamiseks ametkondade vahel.
 
-(2) Varajase hoiatuse infosüsteemi asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega.
+(2) Varajase hoiatuse infosüsteemi asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega, milles sätestatakse:
 
-(3) Varajase hoiatuse infosüsteemi vastutav töötleja on Sotsiaalministeerium.
+- 1) andmekogu volitatud töötleja, kui volitatud töötleja on määratud, ning töötlejate ülesanded;
 
-(4) Varajase hoiatuse infosüsteemi volitatud töötleja on Sotsiaalministeerium või Sotsiaalministeeriumi hallatav riigi teadus- ja arendusasutus.
+- 2) andmekogusse kogutavate andmete täpsem koosseis ja andmekogusse kandmise kord;
 
-(5) Varajase hoiatuse infosüsteemi andmed ei ole avalikud. Infosüsteemile on juurdepääs käesoleva seaduse § 10² lõikes 1 nimetatud asutustel üksnes seadusega antud õiguse olemasolul seadusega kindlaks määratud ülesannete täitmiseks ning kooskõlas andmete töötlemise ja infosüsteemi kandmise eesmärgiga.
+- 3) andmetele juurdepääsu ja andmete väljastamise kord;
+
+- 4) andmeandjate loetelu ning nendelt saadavad andmed;
+
+- 5) muud korraldusküsimused.
+
+(3) Varajase hoiatuse infosüsteemi vastutav töötleja on Tervise Arengu Instituut.
+
+(4) [Kehtetu]
+
+(5) Varajase hoiatuse infosüsteemi andmed ei ole avalikud. Infosüsteemile on juurdepääs käesoleva seaduse §-s 10² nimetatud asutustel seadusega kindlaks määratud ülesannete täitmiseks ning kooskõlas andmete töötlemise ja infosüsteemi eesmärgiga.

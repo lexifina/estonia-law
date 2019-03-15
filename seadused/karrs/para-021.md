@@ -1,6 +1,6 @@
 # § 21. Registri ja registri arhiivi andmete väljastamine teadusliku ja statistilise töö eesmärgil
 
-(1) Registri ja registri arhiivi andmeid väljastatakse teadusliku või statistilise töö eesmärgil isikuandmete kaitse seaduse §-s 16 sätestatud tingimustel.
+(1) Registri ja registri arhiivi andmeid väljastatakse teadusliku või statistilise töö eesmärgil isikuandmete kaitse seaduse §-s 6 sätestatud tingimustel.
 
 (2) Registri andmete väljastamiseks käesoleva paragrahvi lõikes 1 nimetatud eesmärgil tuleb registri volitatud töötlejale esitada kirjalik taotlus, milles on märgitud:
 
@@ -14,4 +14,4 @@
 
 - 5) taotleja allkiri.
 
-(3) Kui isikuandmete kaitse seaduse § 16 kohaselt on nõutav Andmekaitse Inspektsiooni eelnev luba, lisatakse see registrile esitatava taotluse juurde.
+(3) Kui isikuandmete kaitse seaduse § 6 kohaselt on nõutav Andmekaitse Inspektsiooni eelnev luba, lisatakse see registrile esitatava taotluse juurde.

@@ -1,18 +1,6 @@
-# § 10². Varajase hoiatuse infosüsteemi kasutajad
+# § 10². Varajase hoiatuse infosüsteemile juurdepääs, andmete esitajad ja andmete esitamise kord
 
-(1) Varajase hoiatuse infosüsteemile on juurdepääs järgmistel asutustel:
-
-- 1) Ravimiamet;
-
-- 2) Maksu- ja Tolliamet;
-
-- 3) Justiitsministeerium või Justiitsministeeriumi hallatav riigiasutus;
-
-- 4) Politsei- ja Piirivalveamet;
-
-- 5) Terviseamet;
-
-- 6) Sotsiaalministeerium või Sotsiaalministeeriumi hallatav riigi teadus- ja arendusasutus.
+(1) [Kehtetu]
 
 (2) Ravimiamet esitab infosüsteemi andmeid uusi psühhoaktiivseid aineid sisaldavate ravimite kohta ja järelevalve käigus kogutud andmeid psühhoaktiivseid aineid sisaldavate ravimite võimaliku kuritarvitamise kohta. Ravimiametil on juurdepääs varajase hoiatuse infosüsteemis olevatele andmetele uue psühhoaktiivse aine käesoleva seaduse § 3¹ lõike 1 alusel kehtestatud nimekirja kandmise ettepaneku kaalumiseks ja tegemiseks.
 

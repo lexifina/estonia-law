@@ -1,6 +1,8 @@
 # § 49. Julgeolekukontrolli teostamine
 
-(1) Julgeolekukontrolli teostatakse julgeolekuasutuste seaduses sätestatud korras, arvestades käesolevas seaduses sätestatud erisusi.
+(1) Julgeolekukontrolli teostamisel ja isikuandmete töötlemisel, sealhulgas andmesubjekti õiguste piirangute kohaldamisel, lähtutakse julgeolekuasutuste seaduses sätestatust, arvestades käesolevas seaduses sätestatud erisusi.
+
+(1¹) Käesoleva seaduse § 32 lõigetes 1 ja 2 nimetatud asjaolude kontrollimisel on lubatud töödelda eriliiki isikuandmeid.
 
 (2) Julgeolekukontrolli käigus kogutud teabe läbivaatamiseks moodustatakse julgeolekuasutuses asjaomase ministri poolt julgeolekukontrolli teostava asutuse juhi ettepanekul vähemalt kolmeliikmeline komisjon.
 

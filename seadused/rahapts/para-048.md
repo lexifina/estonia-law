@@ -1,6 +1,6 @@
 # § 48. Isikuandmete kaitse
 
-(1) Kohustatud isik rakendab käesolevast seadusest tulenevate nõuete kohaldamisel kõiki isikuandmete kaitse reegleid.
+(1) Kohustatud isik rakendab käesolevast seadusest tulenevate nõuete kohaldamisel isikuandmete kaitse reegleid, kui käesolevas seaduses ei ole sätestatud teisiti.
 
 (2) Kohustatud isikul on lubatud käesoleva seaduse rakendamisel kogutud isikuandmeid töödelda üksnes rahapesu ja terrorismi rahastamise tõkestamise eesmärgil ning neid andmeid ei tohi täiendavalt töödelda viisil, mis ei vasta nimetatud eesmärgile, näiteks turunduslikel eesmärkidel.
 

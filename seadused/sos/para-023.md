@@ -1,8 +1,18 @@
 # § 23. Riigi toidu ja sööda käitlejate register
 
-(1) Riigi toidu ja sööda käitlejate register (edaspidi register) on Vabariigi Valitsuse poolt valdkonna eest vastutava ministri ettepanekul asutatud riiklik register, kus töödeldakse andmeid toidu ja sööda käitlejate kohta, kellel on tegevusluba või kes on esitanud majandustegevusteate toidu või sööda käitlemiseks, eesmärgiga pidada nende üle arvestust ning tagada tõhus ametlik kontroll.
+(1) Riigi toidu ja sööda käitlejate registri (edaspidi ka register) eesmärk on tõhusa ametliku kontrolli tagamiseks pidada arvestust:
 
-(2) Registri vastutav töötleja on Maaeluministeerium ning volitatud töötleja Veterinaar- ja Toiduamet.
+- 1) toidu ja sööda käitlejate kohta, kellel on tegevusluba;
+
+- 2) toidu ja sööda käitlejate kohta, kes on esitanud majandustegevusteate toidu või sööda käitlemiseks;
+
+- 3) ettevõtjate kohta, kes on esitanud majandustegevusteate toiduga kokkupuutuvate materjalide ja esemete valmistamiseks, töötlemiseks ja turustamiseks.
+
+(1¹) Registrisse kantakse isiku ja tema tegevuse kohta majandustegevuse seadustiku üldosa seaduse § 51 lõikes 1 nimetatud andmed.
+
+(1²) Registri asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+
+(2) Registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja määratakse registri põhimääruses.
 
 (3) Registrisse kantud andmete õigsuse eest vastutab nende esitaja. Registrisse kantud andmete muutumise korral esitatakse viivitamata avaldus andmete muutmiseks.
 

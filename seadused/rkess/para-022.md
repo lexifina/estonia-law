@@ -27,3 +27,5 @@
 - 10) hankimisel, käitlemisel või siirdamisel tekkinud vaidluste lahendamisele;
 
 - 11) impordisertifikaadi väljastamise taotlemiseks vajalike dokumentide loetelule, andmekoosseisule ning impordisertifikaadi vormile.
+
+(4) Hankija ja käitleja säilitavad rakkude, kudede ja elundite jälgitavuse tagamiseks vajalikke dokumente 30 aastat ning ohutust ja kvaliteeti kajastavaid dokumente kümme aastat pärast rakkude, kudede või elundite kliinilist kasutamist või hävitamist.

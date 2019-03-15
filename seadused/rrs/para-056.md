@@ -1,6 +1,6 @@
 # § 56. Andmesaaja kohustused
 
-(1) Andmesaaja on kohustatud kasutama andmeid üksnes taotletaval eesmärgil ning järgima käesoleva seaduse ja isikuandmete kaitse seadusega sätestatud ning talle andmete üleandmisel kehtestatud andmete kasutamise piirangutest tulenevaid tingimusi, samuti tagama, et andmed ei satu andmete töötlemise õigust mitteomavate isikute kätte.
+(1) Andmesaaja on kohustatud kasutama andmeid üksnes taotletaval eesmärgil ning järgima käesoleva seaduse ja Euroopa Parlamendi ja nõukogu määrusega (EL) 2016/679 sätestatud ning talle andmete üleandmisel kehtestatud andmete kasutamise piirangutest tulenevaid tingimusi, samuti tagama, et andmed ei satu andmete töötlemise õigust mitteomavate isikute kätte.
 
 (2) Andmesaaja on kohustatud teatama volitatud töötlejale viivitamata avastatud ebaõigetest andmetest.
 

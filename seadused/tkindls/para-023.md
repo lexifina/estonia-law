@@ -29,3 +29,5 @@
 (2¹) Käesoleva paragrahvi lõike 2 punktis 8¹ nimetatud EURESe võrgustiku liikmeks ja partneriks vastuvõtmise ning koostöö tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Töötukassal on oma eesmärgi saavutamiseks õigus saada vajalikke andmeid kõikidelt riigi- ja kohaliku omavalitsuse asutustelt ja nende peetavatest andmekogudest ning kindlustatutelt, tööandjatelt, tööotsijatelt, töötutelt ja hüvitise taotlejatelt, kui andmete saamist ei ole piiratud seadusega.
+
+(4) Töötukassal on oma eesmärgi saavutamiseks ja seaduses sätestatud ülesannete täitmiseks õigus anda haldusakte automatiseeritult isiku vahetu sekkumiseta, kui see on võimalik arvestades haldusakti andmise asjaolusid ja sisu.

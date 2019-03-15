@@ -33,3 +33,5 @@
 (3) Tegevväelase eesti keele oskust hinnatakse keeleseaduses või selle alusel antud õigusaktis sätestatud korras.
 
 (4) Tegevteenistusse võtmise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(5) Kaitsevägi ja Kaitseressursside Amet võivad töödelda tegevteenistusse asuda sooviva või tegevteenistuses oleva isiku andmeid, sealhulgas eriliiki isikuandmeid, et hinnata tema vastavust tegevväelasele esitatavatele nõuetele ning sobivust tegevteenistusse.

@@ -8,7 +8,7 @@
 
 - 1) ta ei ole veendunud, et andmeid kasutatakse üksnes teaduslikel eesmärkidel;
 
-- 2) soovitakse kasutada isikuandmeid, kuid täidetud ei ole isikuandmete kaitse seaduse §-s 16 sätestatud tingimused;
+- 2) soovitakse kasutada isikuandmeid, kuid täidetud ei ole isikuandmete kaitse seaduse §-s 6 sätestatud tingimused;
 
 - 3) kasutaja on varem rikkunud riikliku statistika tegijaga sõlmitud lepingu tingimusi ning riikliku statistika tegija hinnangul ei ole kasutaja rakendanud piisavaid meetmeid lepingu tingimuste rikkumise vältimiseks tulevikus.
 

@@ -8,7 +8,9 @@
 
 - 2) täidab ravikindlustuse seadusest, tervishoiuteenuste korraldamise seadusest ja muudest õigusaktidest tulenevaid ülesandeid;
 
-- 3) peab ravikindlustushüvitiste võimaldamiseks ja käesolevast seadusest ning ravikindlustuse seadusest tulenevate muude ülesannete täitmiseks ravikindlustuse andmekogu kooskõlas isikuandmete kaitse seaduse ja avaliku teabe seadusega;
+- 3) peab ravikindlustushüvitiste võimaldamiseks ja käesolevast seadusest, ravikindlustuse seadusest, tervishoiuteenuste korraldamise seadusest ning muudest õigusaktidest tulenevate muude ülesannete täitmiseks haigekassa andmekogu;
+
+- 3¹) teavitab isikuid haigekassa põhikirjas sätestatud korras elektrooniliselt või muul viisil ravikindlustuse seadusest või muudest õigusaktidest tulenevatest õigustest ja kohustustest;
 
 - 4) kontrollib haigekassa poolt osaliselt või täielikult tasutavate teenuste kvaliteeti ja põhjendatust;
 
@@ -21,6 +23,18 @@
 - 8) annab nõu tervishoiuteenuste korraldamise seaduses ning muude õigusaktidega seonduvates küsimustes.
 
 (2¹) Seadusega pandud ülesannete täitmiseks kasutab haigekassa Eesti rahvastikuregistri andmeid.
+
+(2²) Haigekassa töötajal, kes kontrollib osaliselt või täielikult tasustatavate teenuste kvaliteeti ja põhjendatust, on juurdepääsuõigus tervishoiuteenuste eest tasumise, lepingulise järelevalve, tervishoiuteenuste statistika ning haigekassa eelarve efektiivse ja otstarbeka kasutamise eesmärgil tervise infosüsteemis olevatele isikuandmetele.
+
+(2³) Käesoleva paragrahvi lõikes 2² nimetatud isikul on juurdepääsuõigus järgmistele tervise infosüsteemis olevatele andmetele:
+
+- 1) andmed andmete esitaja kohta;
+
+- 2) andmed ambulatoorse ja statsionaarse tervishoiuteenuse osutamise kohta;
+
+- 3) andmed ravimite kohta.
+
+(2⁴) Käesoleva paragrahvi lõikes 2³ nimetatud täpsemate andmete loetelu ja päringute perioodid kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Haigekassa võib oma eesmärgi saavutamiseks nõuda kõigilt isikutelt ja asutustelt asjakohaste dokumentide ja informatsiooni esitamist, kui seaduses ei ole ette nähtud teisiti.
 

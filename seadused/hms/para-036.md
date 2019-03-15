@@ -4,6 +4,8 @@
 
 - 1) millised õigused ja kohustused on menetlusosalisel haldusmenetluses;
 
+- 1¹) millised on haldusmenetluses töödeldavad isikuandmed ning andmesubjekti õigused;
+
 - 2) millise tähtaja jooksul haldusmenetlus eeldatavasti läbi viiakse ja millised on võimalused haldusmenetluse kiirendamiseks;
 
 - 3) millised taotlused, tõendid ja muud dokumendid tuleb haldusmenetluses esitada;

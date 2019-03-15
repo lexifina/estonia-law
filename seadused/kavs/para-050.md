@@ -10,4 +10,4 @@
 
 (5) Krediidiandja või -vahendaja töötaja ja juht, kes seoses oma töö- või ametikohustustega töötleb isikuandmeid, on kohustatud käesolevas seaduses sätestatud eesmärkidel seda tegema isikuandmete kaitse seaduses sätestatud tingimustel ning vastavalt krediidiandja või -vahendaja sise-eeskirjale.
 
-(6) Krediidiandja või -vahendaja töötaja, juht, aktsionär või osanik, kellel on juurdepääs kliendi isikuandmetele, on kohustatud hoidma saladuses talle teatavaks saanud isikuandmeid tähtajatult, kui isikuandmete kaitse seaduses ei ole sätestatud teisiti.
+(6) Krediidiandja või -vahendaja töötaja, juht, aktsionär või osanik, kellel on juurdepääs kliendi isikuandmetele, on kohustatud hoidma saladuses talle teatavaks saanud isikuandmeid tähtajatult, kui isikuandmete kaitse seaduses või Euroopa Parlamendi ja nõukogu määruses (EL) 2016/679 füüsiliste isikute kaitse kohta isikuandmete töötlemisel ja selliste andmete vaba liikumise ning direktiivi 95/46/EÜ kehtetuks tunnistamise kohta (isikuandmete kaitse üldmäärus) (ELT L 119, 04.05.2016, lk 1–88) või muus õigusaktis ei ole sätestatud teisiti.

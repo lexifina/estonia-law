@@ -17,3 +17,5 @@
 (6) Treeneri tööjõukulu toetuse taotluste menetlemisel on õigus kasutada käesoleva seaduse §-s 6¹ nimetatud spordi andmekogu andmeid ning kontrollida käesoleva paragrahvi lõikes 5 nimetatud isikuandmete õigsust rahvastikuregistri kaudu.
 
 (7) Treeneri tööjõukulu toetuse määramise tingimused, sealhulgas nõuded spordialaliidule, spordiklubile ja spordikoolile ning selle omaosalusele, treeningrühmale ning treenerile, ning toetuse suuruse, jaotamise, tagasimaksmise ja tagasinõudmise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(8) Treeneri tööjõukulu toetuse taotlemiseks esitatud käesoleva paragrahvi lõikes 5 sätestatud isikuandmeid säilitatakse kõige rohkem kolm aastat.

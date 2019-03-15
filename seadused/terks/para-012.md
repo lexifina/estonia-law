@@ -24,7 +24,7 @@
 
 - 4) kinnitab juhatuse ettepanekul haigekassa struktuuri käesoleva seaduse ja haigekassa põhikirjaga reguleerimata ulatuses;
 
-- 5) kehtestab juhatuse ettepanekul ravikindlustuse andmekogu pidamise põhimääruse;
+- 5) [Kehtetu]
 
 - 6) kinnitab juhatuse ettepanekul raamatupidamise sise-eeskirjad;
 

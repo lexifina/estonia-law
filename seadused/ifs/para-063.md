@@ -32,4 +32,4 @@
 
 (2) Osakuomanikul või aktsionäril või tema volitatud isikul on õigus tutvuda üksnes vastava osakuomaniku või aktsionäri kohta registrisse kantud andmetega.
 
-(3) Registripidaja on kohustatud tagama registrisse kantud andmete säilimise ning õigustatud isikutele ja asutustele taasesitamise vähemalt kümne aasta jooksul andmete registrisse kandmisest arvates.
+(3) Registripidaja on kohustatud tagama registrisse kantud andmete säilimise ning õigustatud isikutele ja asutustele taasesitamise kümne aasta jooksul andmete registrisse kandmisest arvates.

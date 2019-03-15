@@ -1,8 +1,8 @@
-# § 39. Saadete salvestustega tutvumise õigus ja vastulause esitamine
+# § 39. Saadete salvestistega tutvumise õigus ja vastulause esitamine
 
-(1) Käesoleva seaduse § 38 lõikes 2 nimetatud aja jooksul on igaühel võimalik saate salvestusega tutvuda.
+(1) Käesoleva seaduse § 38 lõikes 2 nimetatud aja jooksul on igaühel võimalik saate salvestisega tutvuda.
 
-(2) Vajaduse korral väljastab Rahvusringhääling avaldajale saate salvestuse koopia. Koopia tegemise kulud kannab avaldaja.
+(2) Vajaduse korral väljastab Rahvusringhääling avaldajale saate salvestise koopia. Koopia tegemise kulud kannab avaldaja.
 
 (3) Igaühel on õigus esitada 30 päeva jooksul saate edastamisest arvates vastulause Rahvusringhäälingu saates esitatud väidete kohta.
 

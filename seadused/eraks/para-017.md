@@ -14,6 +14,8 @@
 
 - 3) õppetöö läbiviimise koht ja aadress;
 
+- 3¹) õpilase isikuandmete töötlemise tingimused ja kord;
+
 - 4) õppemaksu suurus (summa) ja selle arvestamise meetod;
 
 - 5) õppemaksu tasumise kord ja tähtaeg;

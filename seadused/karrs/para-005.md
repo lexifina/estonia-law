@@ -8,9 +8,9 @@
 
 - 2) käesoleva seaduse § 20 lõike 1 punktis 9 nimetatud juhul isiku alaealisega seotud tööle või teenisusse võtmise otsustamisel seaduses sätestatud juhtudel;
 
-- 3) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku politseiteenistusse võtmise otsustamisel ning isiku Politsei- ja Piirivalveameti ametniku ametikohale nimetamisel ja töötajaga töölepingu sõlmimisel, kui see teenistuskoht ei ole politseiametniku ametikoht, kuid teenistuskohal teenistusülesannete täitmiseks on vajalik juurdepääs andmekogule, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, avaliku teabe seaduse § 35 lõike 1 punktides 5¹ ja 5² sätestatud teabele või Politsei- ja Piirivalveameti ametnike ja töötajate delikaatsetele isikuandmetele.
+- 3) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku politseiteenistusse võtmise otsustamisel ning isiku Politsei- ja Piirivalveameti ametniku ametikohale nimetamisel ja töötajaga töölepingu sõlmimisel, kui see teenistuskoht ei ole politseiametniku ametikoht, kuid teenistuskohal teenistusülesannete täitmiseks on vajalik juurdepääs andmekogule, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, avaliku teabe seaduse § 35 lõike 1 punktides 5¹ ja 5² sätestatud teabele või Politsei- ja Piirivalveameti ametnike ja töötajate eriliiki isikuandmetele;
 
-- 3¹) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku päästeteenistusse päästeametniku ametikohale, mille ametiülesannete hulka kuulub töö andmekoguga, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, või demineerimistöö tegemine või kus isikul on juurdepääs päästeteenistujate delikaatsetele isikuandmetele, võtmise otsustamisel.
+- 3¹) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku päästeteenistusse päästeametniku ametikohale, mille ametiülesannete hulka kuulub töö andmekoguga, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, või demineerimistöö tegemine või kus isikul on juurdepääs päästeteenistujate eriliiki isikuandmetele, võtmise otsustamisel;
 
 - 4) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku prokuröriteenistusse võtmise otsustamisel ning prokuröriteenistuses oleva isiku seaduse nõuetele vastavuse kontrollimisel;
 
@@ -19,6 +19,8 @@
 - 5¹) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku võtmisel avaliku teenistuse seaduses nimetatud ametiasutusse teenistusse avaliku teenistuse seaduse § 15 punktis 2 nimetatud nõudele vastavuse kontrollimisel;
 
 - 5²) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku võtmisel Kaitseväkke teenistusse või tööle või tegevväelase, ametniku või töötaja Kaitseväkke sobivuse hindamisel või Kaitseväele teenuse osutamisega seotud isiku Kaitseväe julgeolekualale lubamise otsustamisel Kaitseväe korralduse seaduse § 41³ lõike 1 punktides 6, 8 ja 9 nimetatud nõuetele vastavuse kontrollimisel;
+
+- 5³) käesoleva seaduse § 20 lõike 1 punktis 17 sätestatud taustakontrolli tegemiseks;
 
 - 6) käesoleva seaduse § 20 lõike 1 punktis 11 nimetatud seadustes sätestatud menetluste läbiviimisel;
 

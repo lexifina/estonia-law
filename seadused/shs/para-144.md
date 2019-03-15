@@ -36,6 +36,8 @@
 
 (2) Nende kohaliku omavalitsuse üksuse makstavate sotsiaaltoetuste kandmine sotsiaalteenuste ja -toetuste andmeregistrisse, mida makstakse isikutele sõltumata nende individuaalsest abivajadusest, toimetulekuvõimest või majanduslikust olukorrast, on vabatahtlik.
 
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud andmete kandmisel sotsiaalteenuste ja -toetuste andmeregistrisse lähtutakse käesoleva seaduse §-s 142¹ nimetatud andmekoosseisudest.
+
 (3) Sotsiaalse rehabilitatsiooni, erihooldusteenuste ja abivahendite andmed kantakse sotsiaalteenuste ja -toetuste andmeregistrisse juhul, kui neid rahastatakse kohaliku omavalitsuse eelarvest.
 
 (4) [Kehtetu]

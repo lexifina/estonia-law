@@ -14,4 +14,4 @@
 
 (7) Muuseumide andmekoguga liitumine ja andmekogu kasutamine on muuseumidele tasuta.
 
-(8) Muuseumil on õigus töödelda isikuandmeid, mis sisalduvad museaalis või seda kirjeldavates andmetes muuseumide andmekogus.
+(8) [Kehtetu]

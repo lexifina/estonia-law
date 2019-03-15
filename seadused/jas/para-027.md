@@ -18,6 +18,6 @@
 
 - 5) loa tähtaeg.
 
-(3) Isiku õiguse piiramise kodu, perekonna- või eraelu puutumatusele otsustab julgeolekuasutuse juht või tema poolt volitatud ametnik korraldusega. Korraldus kehtib selles märgitud tähtaja jooksul, kuid mitte kauem kui kaks kuud.
+(3) Isiku õiguse piiramise kodu, perekonna- või eraelu puutumatusele otsustab käesoleva seaduse § 26 lõike 3 punktides 2–4 ja 6 nimetatud toimingu korral julgeolekuasutuse juht või tema poolt volitatud ametnik. Otsus kehtib selles märgitud tähtaja jooksul, kuid mitte kauem kui kaks kuud.
 
 (4) Käesoleva seaduse § 25 lõike 3 punktis 2 ja § 26 lõike 3 punktis 4 nimetatud toimingud viiakse läbi kooskõlas elektroonilise side seaduse vastavate sätetega.

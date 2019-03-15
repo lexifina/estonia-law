@@ -22,7 +22,7 @@
 
 (4) Andmete esitamise kord sätestatakse võrgueeskirjas.
 
-(5) Andmevahetusplatvormi kaudu isikustatud andmete edastamiseks müüjale, kellega füüsilisest isikust tarbijal ei ole lepingut, peab olema füüsilisest isikust tarbija nõusolek. Nõusolek peab vastama isikuandmete kaitse seaduse §-s 12 sätestatud tingimustele.
+(5) Andmevahetusplatvormi kaudu isikustatud andmete edastamiseks müüjale, kellega füüsilisest isikust tarbijal ei ole lepingut, peab olema füüsilisest isikust tarbija nõusolek. Nõusolek peab vastama Euroopa Parlamendi ja nõukogu määruses (EL) 2016/679 füüsiliste isikute kaitse kohta isikuandmete töötlemisel ja selliste andmete vaba liikumise ning direktiivi 95/46/EÜ kehtetuks tunnistamise kohta (isikuandmete kaitse üldmäärus) (ELT L 119, 04.05.2016, lk 1–88) sätestatud tingimustele.
 
 (6) Andmevahetusplatvormile kantud andmeid säilitatakse kaksteist aastat ning seejärel kustutatakse.
 

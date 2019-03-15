@@ -1,6 +1,6 @@
 # § 16¹. Ohutu tööelu andmekogu
 
-(1) Ohutu tööelu andmekogu on riigi infosüsteemi kuuluv andmekogu, mille vastutav töötleja on Sotsiaalministeerium.
+(1) Ohutu tööelu andmekogu on riigi infosüsteemi kuuluv andmekogu, mille vastutav töötleja on Tööinspektsioon.
 
 (2) Ohutu tööelu andmekogu eesmärk on abistada tööandjat ohutu töökeskkonna loomiseks vajalike töötervishoiu ja tööohutusega seotud andmete töötlemisel.
 

@@ -2,6 +2,10 @@
 
 (1) Riigikontrollil on õigus tutvuda kogu oma ülesannete täitmiseks vajaliku teabega, sealhulgas juurdepääsupiiranguga teabega.
 
+(1¹) Riigikontroll töötleb isikuandmeid, sealhulgas eriliiki isikuandmeid, kui see on vajalik käesoleva seaduse §-des 6–7¹ sätestatud eesmärkide täitmiseks.
+
+(1²) Käesoleva seaduse §-s 6–7¹ sätestatud eesmärkide täitmiseks kasutatakse võimaluse korral eelkõige pseudonüümitud või samaväärsel andmekaitse tasemel töödeldavaid andmeid.
+
 (2) Kõik kontrollitavad on kohustatud väljastama Riigikontrollile vajalikku teavet ning võimaldama teha dokumentidest koopiaid, ärakirju ja väljavõtteid.
 
 (3) Mõjuvatel põhjustel on Riigikontrollil õigus ära võtta dokumente, samuti kinni pitseerida toimikuid ning dokumentide, raha ja materiaalsete väärtuste hoiukohti. Dokumentide äravõtmise kohta koostatakse protokoll, mille üks eksemplar koos koopiaga äravõetavast dokumendist jääb kontrollitavale.

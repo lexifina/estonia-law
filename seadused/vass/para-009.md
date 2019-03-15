@@ -36,7 +36,17 @@
 
 - 8) koordineerib rahvusvaheliste organisatsioonide korraldatavatel ja teistel tsiviilkriisiohjemissioonidel osalemist ning riiklike ekspertide lähetamist välisriikidesse ja rahvusvahelistesse organisatsioonidesse;
 
-- 9) registreerib Eestis asuvad valitsustevahelised rahvusvahelised organisatsioonid või muud rahvusvahelise kokkuleppega loodud institutsioonid.
+- 9) registreerib Eestis asuvad valitsustevahelised rahvusvahelised organisatsioonid või muud rahvusvahelise kokkuleppega loodud institutsioonid ning nende isikkoosseisu.
+
+(2¹) Käesoleva paragrahvi lõike 2 punktis 9 nimetatud ülesande täitmiseks loodud andmekogu eesmärk on välisriikide ja rahvusvaheliste organisatsioonide esinduste, rahvusvaheliste organisatsioonide ja rahvusvahelise kokkuleppega loodud institutsioonide ning nende isikkoosseisu kaitse, et tagada riike esindavate diplomaatiliste esinduste ülesannete tõhus täitmine. Nimetatud eesmärgil võib töödelda järgmisi isikuandmeid:
+
+- 1) diplomaatilise isikutunnistuse taotleja isikuandmed;
+
+- 2) esinduse töötaja perekonnaliikme isikuandmed;
+
+- 3) andmekogu kasutajate isikuandmed.
+
+(2²) Käesoleva paragrahvi lõike 2 punkti 9 alusel loodud andmekogu vastutav töötleja on Välisministeerium. Andmete säilitamise tähtaeg sätestatakse andmekogu põhimääruses.
 
 (3) Välislepingute sõlmimisel ja jõustamisel Välisministeerium:
 
@@ -83,6 +93,10 @@
 - 5) Eesti Vabariiki ning riigi sisepoliitilisi arenguid ja välispoliitilisi eesmärke tutvustava teabe vahendamine välisriikidesse ning välismaiseid massiteabevahendeid esindavate ajakirjanike akrediteerimine;
 
 - 6) muude välissuhtlemisküsimuste lahendamine, mis ei ole põhiseaduse, käesoleva seaduse ega teiste seadustega antud Riigikogu, Vabariigi Presidendi või Vabariigi Valitsuse otsustada.
+
+(7¹) Käesoleva paragrahvi lõike 7 punkti 3 alusel loodud andmekogu eesmärk on välissuhtlemise tagamine ning diplomaatilise passi kasutaja isikuandmete ja biomeetriliste andmete töötlemine, mis võimaldab arvestust pidada välja antud, kehtetuks tunnistatud ja kehtivuse kaotanud diplomaatiliste passide üle.
+
+(7²) Käesoleva paragrahvi lõike 7 punkti 3 alusel loodud andmekogu vastutav töötleja on Välisministeerium. Andmekogusse kantavaid andmeid säilitatakse viis aastat menetluse lõpukuupäevast arvates.
 
 (8) Valdkonna eest vastutav minister juhib Välisministeeriumi ning esindab Eesti Vabariiki välissuhtlemises käesoleva seaduse ja teiste õigusaktide ning rahvusvahelise õiguse üldtunnustatud põhimõtete, rahvusvahelise tava ja praktika kohaselt.
 

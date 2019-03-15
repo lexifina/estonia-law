@@ -10,4 +10,4 @@
 
 (5) Registripidaja võib võtta täitmiseks registritoimingute tegemiseks antud korraldusi ja päringuid, mis on registripidajale nõuetekohaselt edastatud kontohalduri poolt kirjalikult või kirjalikku taasesitamist võimaldavas vormis.
 
-(6) Kontohaldur on kohustatud säilitama kõigi temale registritoimingute ja päringute tegemiseks antud korralduste aluseks olevaid dokumente vähemalt kümne aasta jooksul, arvates korralduse andmisest temale.
+(6) Kontohaldur on kohustatud säilitama kõigi temale registritoimingute ja päringute tegemiseks antud korralduste aluseks olevaid dokumente kümme aastat, arvates korralduse andmisest temale.

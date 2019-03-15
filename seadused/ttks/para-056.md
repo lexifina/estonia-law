@@ -24,4 +24,4 @@
 
 - 11) hädaolukorra seaduse § 11 ja riigikaitseseaduse § 5 lõike 4 alusel tervishoiuvaldkonna varu moodustamise, hoidmise, kasutamise, kontrollimise, uuendamise, täiendamise ja aruandluse korra.
 
-(2) Sotsiaalministeeriumi või valdkonna eest vastutava ministri määratud asutus avaldab eelmise kalendriaasta tervishoiu statistilised andmed iga aasta kolmandas kvartalis veebipõhiselt.
+(2) Sotsiaalministeeriumi või valdkonna eest vastutava ministri määratud asutus avaldab statistilised andmed asutuse põhimääruses sätestatud korras.

@@ -22,7 +22,9 @@
 
 - 10) vajaduse korral relvaloa koopia.
 
-(2) Abipolitseiniku ankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust abipolitseinikuna politsei tegevuses osalemiseks. Lisaks tuleb ankeedis märkida abipolitseinikuks kandideeriva isiku sugulaste ja hõimlaste (vanemad, õde, vend, lapsed, abikaasa) andmed, samuti abieluga sarnanevas suhtes oleva elukaaslase ees- ja perekonnanimi, isikukood (isikukoodi puudumisel sünniaeg ja -koht) ning kontaktandmed. Abipolitseiniku ankeedi vormi kehtestab valdkonna eest vastutav minister määrusega.
+(1¹) Abipolitseiniku ankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust abipolitseinikuna politsei tegevuses osalemiseks. Lisaks tuleb ankeedis märkida abipolitseinikuks kandideeriva isiku sugulaste ja hõimlaste (vanemad, õde, vend, laps ja abikaasa) ning abieluga sarnanevas suhtes oleva elukaaslase ees- ja perekonnanimi, isikukood (isikukoodi puudumisel sünniaeg ja -koht), kontaktandmed ning töökoht. Isikuandmeid säilitatakse kümme aastat isiku abipolitseinikuks kandideerimisest või tema abipolitseiniku staatuse lõppemisest. Pärast säilitamise tähtaja möödumist andmed kustutatakse.
+
+(2) Abipolitseiniku ankeedi vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Politsei- ja Piirivalveameti peadirektor või tema volitatud ametnik peab ankeedis esitatud andmete õigsuse kontrollimiseks ning abipolitseinikuks astuda soovija kõlbeliste ja teiste isiksuseomaduste väljaselgitamiseks vestlema ankeedis märgitud isikuga ning vajaduse korral ja küsitletava isiku nõusolekul võtma temalt kirjaliku seletuse. Vajaduse korral võib vestlusse kaasata teisi asjasse puutuvaid Politsei- ja Piirivalveameti ametnikke või abipolitseiniku.
 

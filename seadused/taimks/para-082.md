@@ -1,6 +1,6 @@
 # § 82. Taimekaitsevahendite registrisse kantud andmete kaitse
 
-(1) Taimekaitsevahendite registrisse kantud andmed, välja arvatud ärisaladust sisaldavad andmed, on avalikud, arvestades isikuandmete kaitse seaduse ja avaliku teabe seaduse nõudeid.
+(1) Taimekaitsevahendite registrisse kantud andmed, välja arvatud ärisaladust sisaldavad andmed, on avalikud.
 
 (2) Ärisaladuseks ei saa olla:
 

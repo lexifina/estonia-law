@@ -2,6 +2,8 @@
 
 (1) 18–27-aastane (kaasa arvatud) vähemalt põhiharidusega naissoost Eesti kodanik, kes soovib asuda ajateenistusse (edaspidi ajateenistusse asuda sooviv naissoost isik), peab esitama Kaitseressursside Ametile kirjaliku taotluse ajateenistusse asumiseks.
 
+(1¹) Kaitseressursside Amet võib töödelda ajateenistusse asuda sooviva naissoost isiku isikuandmeid, sealhulgas eriliiki isikuandmeid, et hinnata tema vastavust ajateenistusse asumiseks esitatavatele nõuetele.
+
 (2) Kaitseväekohustuseta ajateenistusse asuda sooviv naissoost isik peab lisaks käesoleva paragrahvi lõikes 1 nimetatud taotlusele esitama kirjaliku taotluse kaitseväekohustuse võtmiseks.
 
 (3) Ettepaneku ajateenistusse võetavate naissoost isikute arvu, ajateenistusse asumise tähtaegade, ajateenistuse kestuse ja naissoost isikute arvulise jagunemise kohta ajateenijate väljaõppega tegelevate struktuuriüksuste vahel ülejärgmiseks aastaks esitab Kaitseväe juhataja valdkonna eest vastutavale ministrile 15. augustiks.

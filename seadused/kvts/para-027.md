@@ -19,3 +19,5 @@
 (5) Arstliku komisjoni tegevusega seotud kulu kaetakse riigieelarvest selle ametiasutuse kaudu, mille juures arstlik komisjon tegutseb.
 
 (6) Kaitseväe arstliku komisjoni, Kaitseressursside Ameti arstliku komisjoni ja Kaitseministeeriumi arstliku vaidekomisjoni käesoleva seaduse § 31 lõikes 1 nimetatud otsuse tegemise aluseks olevad diagnoosid edastatakse tervise infosüsteemi.
+
+(7) Arstlik komisjon ja käesoleva paragrahvi lõikes 4 sätestatud ametiasutus võib nimetatud lõikes sätestatud ülesannete täitmisel töödelda kaitseväekohustuslase ning kaitseväekohustust võtta sooviva isiku isikuandmeid, sealhulgas terviseandmeid.

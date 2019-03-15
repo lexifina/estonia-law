@@ -2,6 +2,8 @@
 
 (1) Kütuse käitlemise andmekogu on elektrooniline andmekogu, mille eesmärk on riiklike maksude kogumise tagamiseks, maksupettuste tõkestamiseks ja ebakvaliteetse kütuse ringluse siseturul vähem tõenäoliseks tegemise tagamiseks kütuse käitlemise kohta teabe kogumine ja töötlemine.
 
+(1¹) Kütuse käitlemise andmekogu on maksukorralduse seaduse § 17 lõike 1 alusel asutatud maksukohustuslaste registri alamregister. Andmekogu pidamise kord sätestatakse maksukohustuslaste registri põhimääruses.
+
 (2) Kütuse müügi tegevusluba omav isik kannab kütuse käitlemise andmekogusse temale kuuluva kütuse kohta järgmiste sündmuste ja toimingute andmed:
 
 - 1) kütuse võõrandamine, välja arvatud müük tanklast;
@@ -24,7 +26,7 @@
 
 (4) Andmed tarbimisse lubatud kütuse impordi ja ekspordi ning kütuse tarbimisse lubamise kohta kannab kütuse käitlemise andmekogusse Maksu- ja Tolliamet, võttes aluseks tolliseaduse §-s 13 nimetatud e-tolli andmekogu andmetöötlussüsteemi ning alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 45 lõike 14⁵ alusel asutatud siseriiklike aktsiisikauba saatedokumentide haldamise elektroonilise süsteemi (SADHES) andmed. Käesoleva seaduse § 2¹ lõikes 1 nimetatud isik kinnitab eelmises lauses nimetatud andmete õigsust kütuse käitlemise andmekogus. Käesoleva seaduse § 2¹ lõikes 1 nimetatud isik lisab andmekogusse käesoleva seaduse § 2³ lõikes 2 nimetatud andmed ning atmosfääriõhu kaitse seaduse § 123³ lõikes 2 ja lõikega 6 kehtestatud määruses kütuse tarnijate aruandlust puudutavad andmed.
 
-(5) Kütuse käitlemise andmekogu vastutav töötleja on Maksu- ja Tolliamet ning volitatud töötleja on valdkonna eest vastutava ministri määratud asutus.
+(5) [Kehtetu]
 
 (6) Kütuse käitlemise andmekogu andmed ei ole avalikud. Andmekogule on juurdepääs lisaks andmekogu vastutavale ja volitatud töötlejale järgmistel isikutel:
 
@@ -34,4 +36,4 @@
 
 - 3) vastavussertifikaadi ja vastavusdeklaratsiooni ning nende aluseks tehtud mõõtmise tulemusi kajastava dokumendi andmekogusse kandjal ja käesoleva seaduse § 9 lõikes 5² nimetatud isikul tema poolt või tema nimel sisestatud andmetele.
 
-(7) Kütuse käitlemise andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+(7) [Kehtetu]

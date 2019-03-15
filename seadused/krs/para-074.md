@@ -1,6 +1,6 @@
 # § 74. Kinnistusraamatu avalikkus
 
-(1) Igaüks võib registriosaga tutvuda ja saada sellest väljatrükke. Tutvumiseks piisab registriosa (kinnistu) numbri, aadressi või omaniku nime teadmisest.
+(1) Igaüks võib registriosaga tutvuda ja saada sellest väljatrükke.
 
 (2) Kinnistustoimikuga võib tutvuda ja sellest väljatrükke saada õigustatud huvi olemasolu korral. Kinnistu omanik, notar, kohtutäitur, kohus ja järelevalveõiguslik asutus ei pea kinnistustoimikuga tutvumiseks tõendama õigustatud huvi.
 

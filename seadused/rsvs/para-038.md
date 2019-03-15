@@ -2,7 +2,7 @@
 
 (1) Teabekandja, mille salastatus on kustunud, antakse kooskõlas arhiiviseadusega üle Rahvusarhiivile.
 
-(2) Rahvusarhiivile ei anta üle teabehankega või jälitustoiminguga kogutud teavet sisaldava kustunud salastatusega teabekandja delikaatseid isikuandmeid käsitlevat osa, kui isik, kelle suhtes jälitustoiming tehti või kelle perekonna- või eraelu puutumatust jälitustoiminguga riivati, nõuab delikaatseid isikuandmeid käsitleva teabe hävitamist ning seda teavet ei ole enam vaja avalike ülesannete täitmiseks. Sellisel juhul hävitatakse teabekandja delikaatseid isikuandmeid käsitlev osa viisil, mis teeb võimatuks selles sisaldunud teabe taastamise.
+(2) Rahvusarhiivile ei anta üle teabehankega või jälitustoiminguga kogutud teavet sisaldava kustunud salastatusega teabekandja eriliiki isikuandmeid käsitlevat osa, kui isik, kelle suhtes jälitustoiming tehti või kelle perekonna- või eraelu puutumatust jälitustoiminguga riivati, nõuab eriliiki isikuandmeid käsitleva teabe hävitamist ning seda teavet ei ole enam vaja avalike ülesannete täitmiseks. Sellisel juhul hävitatakse teabekandja eriliiki isikuandmeid käsitlev osa viisil, mis teeb võimatuks selles sisaldunud teabe taastamise.
 
 (3) Teabekandjate puhul, mille salastatus ei ole kustunud, võib hävitada üksnes:
 

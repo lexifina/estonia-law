@@ -47,3 +47,5 @@
 (5) Kui krediidiasutus on täitnud käesolevas seaduses riigitagatise rakendumiseks esitatud nõuded, makstakse laenusaaja poolt võlgnetav laenusumma krediidiasutusele välja ühe kuu jooksul käesolevas paragrahvis sätestatud taotluse ja kõikide nõuetekohaste dokumentide esitamise päevast arvates.
 
 (6) Kui laenusaaja kohustusele on rakendunud riigitagatis krediidiasutuse taotlusel vastavalt käesoleva seaduse § 21 lõikele 1, kuid isik esitab käesoleva paragrahvi lõikes 1¹ nimetatud taotluse Sotsiaalkindlustusametile, edastatakse isiku nõusolekul tema taotlus koos nõude aluseks olevate andmetega asjaomasele ametiasutusele.
+
+(7) Sotsiaalkindlustusamet ja Rahandusministeerium või valdkonna eest vastutava ministri määratud asutus säilitab riigitagatise rakendumisel saadud isikuandmeid kuni seitse aastat alates laenusaaja, tema käendaja või pantija poolt kogu riigi poolt krediidiasutusele tasutud summa ning käesoleva seaduse § 21 lõikes 3 ettenähtud intressi maksmisest või riigi poolt krediidiasutusele laenusaaja poolt võlgnetava laenusumma maksmisest § 22 lõigetes 1, 2 ja 3 sätestatud juhul. Pärast nimetatud tähtaja möödumist isikuandmed kustutatakse.

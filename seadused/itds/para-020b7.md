@@ -6,7 +6,29 @@
 
 (2) Isiku taotluse e-residendi digitaalse isikutunnistuse väljaandmiseks võib jätta läbi vaatamata, kui sama isiku suhtes on varem keeldutud e-residendi digitaalse isikutunnistuse väljaandmisest ning isik ei tõenda, et asjaolud on muutunud.
 
-(3) Menetlusosalisel ega muul isikul ei ole õigust tutvuda e-residendi digitaalse isikutunnistuse väljaandmise, kehtivuse peatamise või kehtetuks tunnistamise menetluse käigus ega pärast otsuse jõustumist asjassepuutuvate dokumentide või toimikuga.
+(3) Menetlusosalise ja muu isiku õigust tutvuda e-residendi digitaalse isikutunnistuse väljaandmise, kehtivuse peatamise või kehtetuks tunnistamise menetluse käigus ning pärast otsuse jõustumist asjassepuutuvate dokumentide või toimikuga võib piirata, kui see võib:
+
+- 1) takistada või kahjustada süüteo tõkestamist, avastamist, menetlemist või karistuse täideviimist;
+
+- 2) kahjustada teise isiku õigusi ja vabadusi;
+
+- 3) ohustada Eesti Vabariigi, teise Euroopa Liidu liikmesriigi, Schengeni konventsiooni liikmesriigi või Põhja-Atlandi Lepingu Organisatsiooni liikmesriigi julgeolekut;
+
+- 4) ohustada avaliku korra kaitset.
+
+(3¹) Käesoleva paragrahvi lõikes 3 nimetatud andmete avaldamise piirangut kohaldatakse menetlusosalise ja muu isiku järgmiste õiguste kohta:
+
+- 1) saada teada tema isikuandmete töötlemisest, sealhulgas sellest, milliseid isikuandmeid töödeldakse, samuti töötlemise viisi, meetodit, eesmärki, õiguslikku alust, ulatust või põhjust;
+
+- 2) saada teada tema isikuandmete vastuvõtjaid ja avaldatavate isikuandmete kategooriaid ning teavet, kas tema isikuandmed edastatakse välisriigile või rahvusvahelisele organisatsioonile;
+
+- 3) nõuda tema isikuandmete töötlemise piiramist;
+
+- 4) esitada vastuväiteid tema isikuandmete töötlemise kohta;
+
+- 5) saada teada tema isikuandmetega seotud rikkumisest.
+
+(3²) Käesoleva paragrahvi lõikes 3 nimetatud andmete avaldamise piirangut võib kohaldada ka andmete suhtes, mis on saadud välisriigilt või rahvusvaheliselt organisatsioonilt.
 
 (4) E-residendi digitaalse isikutunnistuse väljaandmisest keeldumise, kehtivuse peatamise või kehtetuks tunnistamise teates märgitakse haldusmenetluse seaduse § 55 lõikes 4 ja § 57 lõikes 1 sätestatud rekvisiidid ning käesoleva seaduse § 20⁶ lõikest 2 või 3 tulenev õiguslik alus.
 

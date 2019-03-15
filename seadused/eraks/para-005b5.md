@@ -10,6 +10,6 @@ Tegevusluba antakse isikule, kui ta vastab järgmistele nõuetele:
 
 - 4) erakooli direktor vastab lastekaitseseaduse §-s 20 sätestatud nõuetele;
 
-- 5) erakool on täitnud isikuandmete kaitse seadusest tulenevad delikaatsete isikuandmete töötlemise nõuded;
+- 5) erakool on täitnud Euroopa Parlamendi ja nõukogu määrusest (EL) 2016/679 füüsiliste isikute kaitse kohta isikuandmete töötlemisel ja selliste andmete vaba liikumise ning direktiivi 95/46/EÜ kehtetuks tunnistamise kohta (isikuandmete kaitse üldmäärus) (ELT L 119, 04.05.2016, lk 1–88) tulenevad eriliiki isikuandmete töötlemise nõuded;
 
 - 6) erakooli pidaja ja erakool vastavad käesoleva seadusega erakooli pidamisele kehtestatud nõuetele.

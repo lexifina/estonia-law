@@ -2,7 +2,7 @@
 
 (1) Lepingu lõpetamise aluseks vastutava töötleja algatusel on:
 
-- 1) isikuandmete kaitse seaduse, avaliku teabe seaduse või käesoleva seaduse korduv rikkumine või ühekordne rikkumine, kui volitatud töötleja eiras andmete kaitse nõuet või põhjustas andmete sattumise isikute kätte, kellel ei ole õigust neid andmeid omada, või võimaldas andmete ristkasutust, mis ei ole ette nähtud seaduses või selle alusel kehtestatud õigusaktis;
+- 1) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/679, avaliku teabe seaduse või käesoleva seaduse korduv rikkumine või ühekordne rikkumine, kui volitatud töötleja eiras andmete kaitse nõuet või põhjustas andmete sattumise isikute kätte, kellel ei ole õigust neid andmeid omada, või võimaldas andmete ristkasutust, mis ei ole ette nähtud seaduses või selle alusel kehtestatud õigusaktis;
 
 - 2) volitatud töötleja töötajate toimepandud arvuti- või andmetöötlusalased õigusrikkumised;
 

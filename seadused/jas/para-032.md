@@ -6,4 +6,6 @@
 
 (3) Julgeolekuasutuse ülesannete täitmisel saadud teavet võib edastada riigi osalusega äriühingule, kui see on vajalik selle ülesannete täitmiseks ning kui see ei kahjusta julgeolekuasutuse ülesannete täitmist.
 
-(4) Käesoleva paragrahvi lõigetes 1–3 nimetatud eesmärgil võib julgeolekuasutus, riigiasutus ja isik, kellele on teave edastatud, töödelda isikuandmeid sisaldavat teavet andmesubjekti nõusolekuta.
+(3¹) Julgeolekuasutuse ülesannete täitmisel saadud teabe võib edastada teisele isikule või asutusele, kui see on vajalik julgeolekuasutuse ülesannete täitmiseks. Välislepingust, Euroopa Liidu õigusaktist või muust õigusaktist tulenevate kohustuste täitmiseks võib julgeolekuasutuse ülesannete täitmisel saadud teabe edastada ka välisriigile või rahvusvahelisele organisatsioonile.
+
+(4) Käesoleva paragrahvi lõigete 1–3¹ alusel teavet saanud asutus või isik võib kohaldada isikuandmeid sisaldavat teavet töödeldes käesoleva seaduse § 21¹ lõikes 3 sätestatud andmesubjekti õiguste piiranguid.

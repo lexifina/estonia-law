@@ -10,7 +10,9 @@
 
 - 1) kande aluseks on jõustunud kohtulahend;
 
-- 2) parandatakse ebaõiget kannet.
+- 2) parandatakse ebaõiget kannet;
+
+- 3) volitatud töötleja on ekslikult jätnud registrikaardi avamata ja volitatud töötleja ei saa registrikaarti ise avada.
 
 (2²) Perekonnaseisuametniku tehtavale abieluvararegistri kandele kohaldatakse perekonnaseisutoimingute seaduse §-s 7 sätestatut käesolevas seaduses sätestatud erisustega.
 
