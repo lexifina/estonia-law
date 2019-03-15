@@ -2,7 +2,7 @@
 
 (1) Füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasa kindlustuskaitse tekib töötamise registrisse kandmisest arvestatava neljateistkümnepäevase ooteaja möödumisel.
 
-(2) Kui ravikindlustuse andmekogusse kindlustuskaitse algamise kande tegemiseks vajalikud dokumendid esitatakse haigekassale füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasa kehtiva kindlustuskaitse ajal, jätkub kindlustuskaitse uuel alusel ilma katkemiseta.
+(2) Kui haigekassa andmekogusse kindlustuskaitse algamise kande tegemiseks vajalikud dokumendid esitatakse haigekassale füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasa kehtiva kindlustuskaitse ajal, jätkub kindlustuskaitse uuel alusel ilma katkemiseta.
 
 (3) Füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasa kindlustuskaitse lõpeb kahe kuu möödumisel töötamise registrisse kantud füüsilisest isikust ettevõtja ettevõtte tegevuses osalemise lõppemise päevast või füüsilisest isikust ettevõtja kohta kustutamiskande tegemisest äriregistris.
 

@@ -24,6 +24,6 @@
 
 - 6) piiriülese tervishoiuteenuse hüvitis.
 
-(4¹) Rahaline ravikindlustushüvitis makstakse välja hüvitise saaja kontole, mille andmed on kantud ravikindlustuse andmekogusse, või hüvitise saaja kirjaliku avalduse alusel kolmanda isiku kontole. Ravikindlustuse andmekogus salvestatud konto andmeid saab kindlustatud isik muuta infosüsteemide andmevahetuskihi (edaspidi X-tee) liidese kaudu või kirjaliku avalduse alusel.
+(4¹) Rahaline ravikindlustushüvitis makstakse välja hüvitise saaja kontole, mille andmed on kantud haigekassa andmekogusse, või hüvitise saaja kirjaliku avalduse alusel kolmanda isiku kontole. Haigekassa andmekogus salvestatud konto andmeid saab kindlustatud isik muuta infosüsteemide andmevahetuskihi (edaspidi X-tee) liidese kaudu või kirjaliku avalduse alusel.
 
 (5) Kindlustatud isikul ei ole õigust nõuda mitterahaliste ravikindlustushüvitiste hulka kuuluvate teenuste või ravimite või meditsiiniseadmete saamiseks kulutatud raha või muud vara tagasi haigekassalt.
