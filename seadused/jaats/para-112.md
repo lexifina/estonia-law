@@ -1,3 +1,3 @@
-# § 112.
+# § 112. Asutusesisene teave
 
 [Kehtetu]
