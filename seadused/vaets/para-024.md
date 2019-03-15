@@ -1,3 +1,3 @@
-# § 24.
+# § 24. Registreerimistunnistus
 
 [Kehtetu]
