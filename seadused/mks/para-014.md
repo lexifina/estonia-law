@@ -4,7 +4,7 @@
 
 (2) Maksuhaldur selgitab vajaduse korral maksukohustuslasele tema õigusi ja kohustusi maksumenetluses.
 
-(3) Maksukohustuslasel on õigus tutvuda maksuhalduri poolt tema kohta kogutud andmetega ning teha neist koopiaid või väljavõtteid. Maksuhalduril on õigus andmete esitamisest keelduda, kui see ohustaks tõe väljaselgitamist kriminaalmenetluses.
+(3) Maksukohustuslasel on õigus tutvuda maksuhalduri poolt tema kohta kogutud andmetega ning teha neist koopiaid või väljavõtteid. Maksuhalduril on õigus andmete esitamisest keelduda andmesubjekti ja teiste isikute õiguste ja vabaduste kaitseks.
 
 (4) Maksuhaldur on kohustatud maksukohustuslase taotlusel väljastama talle kirjaliku tõendi või tegema elektrooniliselt kättesaadavaks andmed maksukohustuslase maksuvõlgade suuruse, samuti tema tasutud, temale tagastatud või tasaarvestatud maksusummade ja intressi kohta, mille sundtäitmise aegumistähtaeg (§ 132) ei ole möödunud.
 

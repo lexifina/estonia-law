@@ -26,9 +26,9 @@
 
 - 5) kas ja kui suures ulatuses on tootja saanud investeeringutoetust või käesoleva seaduse §-s 59 nimetatud toetust;
 
-- 6) päritolutunnistuse andmise aeg ning tunnistuse identifitseerimisnumber;
+- 6) päritolutunnistuse andmise aeg ning tunnistuse identifitseerimisnumber.
 
-- 7) muud asjakohased andmed.
+- 7) [Kehtetu]
 
 (5) Tõhusa koostootmise režiimil toodetud elektrienergia päritolutunnistusel esitatakse lisaks käesoleva paragrahvi lõikes 4 sätestatud andmetele ka järgmised andmed:
 

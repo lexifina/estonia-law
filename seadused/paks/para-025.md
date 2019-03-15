@@ -1,8 +1,8 @@
 # § 25. Pakendiregister
 
-(1) Pakendiregister on riigi infosüsteemi kuuluv andmekogu, kuhu kantakse ning kus hoitakse ja töödeldakse andmeid turule lastud pakendatud kauba pakendite, õhukese ja eriti õhukese plastkandekoti tarbimise, tekkinud pakendijäätmete, pakendi korduskasutuse, pakendijäätmete taaskasutamise ning taaskasutamise sihtarvude täitmise kohta.
+(1) Pakendiregister on andmekogu, kuhu kantakse ning kus hoitakse ja töödeldakse andmeid turule lastud pakendatud kauba pakendite, õhukese ja eriti õhukese plastkandekoti tarbimise, tekkinud pakendijäätmete, pakendi korduskasutuse, pakendijäätmete taaskasutamise ning taaskasutamise sihtarvude täitmise kohta käesolevast seadusest ja pakendiaktsiisi seadusest tulenevate ülesannete täitmiseks, Euroopa Komisjonile pakendijäätmete alase teabe esitamiseks ning järelevalve teostamiseks.
 
-(2) Pakendiregistri asutab ja selle põhimääruse kehtestab Vabariigi Valitsus avaliku teabe seaduses sätestatud korras.
+(2) Pakendiregistri asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
 (3) Pakendiregistrisse kantavad andmed, nende esitamise kord, juurdepääs registri andmetele ja arvestuse aluseks olevatele algdokumentidele ning rahvusvahelistest kohustustest tulenev andmete edastamise kord kehtestatakse käesoleva paragrahvi lõikes 2 nimetatud põhimäärusega.
 

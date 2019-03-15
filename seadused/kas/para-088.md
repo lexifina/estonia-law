@@ -12,7 +12,13 @@
 
 - 4) teavet kliendi kohustuste täitmise korrektsuse kohta krediidiasutuse ees.
 
-(3) Krediidiasutusel on õigus avaldada klienti puudutav pangasaladus kolmandatele isikutele, kui klient on andnud selleks kirjalikku taasesitamist võimaldavas vormis nõusoleku või kui pangasaladuse avaldamise kohustus või õigus tuleneb käesolevas paragrahvis sätestatust.
+(3) Krediidiasutusel on õigus avaldada klienti puudutav pangasaladus kolmandale isikule, kui:
+
+- 1) krediidiasutuse õigus või kohustus avaldada pangasaladust tuleneb käesolevas paragrahvis sätestatust või
+
+- 2) klient on andnud pangasaladuse avaldamiseks nõusoleku või
+
+- 3) pangasaladuse avaldamine on vajalik kliendi osalusel sõlmitud lepingu täitmiseks või kliendi taotluse alusel algatatud lepingu sõlmimisele eelnevate meetmete võtmiseks.
 
 (3¹) Krediidiasutusel on õigus avaldada teavet kliendisuhte loomise kohta Politsei- ja Piirivalveametile, kui ta kasutab isikusamasuse tuvastamiseks ja kontrollimiseks riiklikesse andmekogudesse, sealhulgas isikut tõendavate dokumentide andmekogusse, kantud andmeid.
 

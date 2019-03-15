@@ -38,6 +38,10 @@
 
 (4) Deklarantide deklaratsioonide elektroonilise esitamise, hoidmise, haldamise, kontrollimise ja avalikustamise võimaldamiseks asutab Vabariigi Valitsus määrusega registri, kehtestades registri põhimääruse.
 
+(4¹) Registri asutamise ja pidamise eesmärk on korruptsioonivastase seaduse alusel selleks kohustatud ametiisiku andmete töötlemine ametikohustuste täitmist mõjutada võivate huvide teadvustamise võimaldamiseks.
+
+(4²) Registri vastutav töötleja on Justiitsministeerium.
+
 (5) Registri põhimääruses määratakse pädevad asutused, kes esitavad registrile andmed deklarantide kohta ühe kuu jooksul deklarandi deklaratsiooni esitamise kohustuse algusest arvates ning teavitavad registrit viivituseta deklarandi deklaratsiooni esitamise kohustuse kehtetuks tunnistamisest ja deklarandi ametikohalt lahkumisest. Kui käesoleva paragrahvi lõike 1 punktides 3–15 nimetatud deklarant esitab deklaratsiooni registrile, on kohustuse kehtestajal pädeva asutuse õigused ja kohustused.
 
 (6) Registri pidajal on õigus saada käesoleva seaduse kohaldamiseks riigi andmekogust andmeid deklarandi ja tema deklareeritavate andmete kohta.

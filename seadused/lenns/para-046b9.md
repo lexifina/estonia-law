@@ -60,7 +60,7 @@
 
 (7) Kui kontrollitava suhtes kohaldatakse käesoleva paragrahvi lõikes 3 nimetatud meetmeid, nimetatakse kontrollitav võimaluse korral teisele ameti- või töökohale või vabastatakse teenistusest käesoleva seaduse alusel ja avaliku teenistuse seaduses sätestatud korras või lõpetatakse töösuhe käesoleva seaduse alusel ja töölepingu seaduses ettenähtud korras.
 
-(8) Kontrolli tegemiseks, välja arvatud käesoleva paragrahvi lõikes 6 nimetatud juhul, peab kontrollitav esitama isikuandmete ankeedi ja kirjaliku nõusoleku isikuandmete töötlemiseks järgmiselt:
+(8) Kontrolli tegemiseks, välja arvatud käesoleva paragrahvi lõikes 6 nimetatud juhul, peab kontrollitav esitama isikuandmete ankeedi järgmiselt:
 
 - 1) lennuvälja või kopteriväljaku käitajale või Lennuametile, kui taotletakse läbipääsuluba;
 
@@ -75,5 +75,9 @@
 (11) Kaitsepolitseiamet teavitab kirjalikult 15 päeva jooksul pärast dokumentide kättesaamist lennuvälja ja kopteriväljaku käitajat, lennuettevõtjat ning Lennuametit kontrolliga tuvastatud käesoleva paragrahvi lõigetes 4 ja 5 toodud asjaoludest.
 
 (12) Kui kontrolli läbiviimiseks tuleb Kaitsepolitseiametil teha järelepärimine rahvusvahelisele organisatsioonile, välisriigile või kohalikule omavalitsusele või haridusasutusele, võib kontrolli tulemustest teavitamise tähtaega pikendada kuni 45 päevani.
+
+(12¹) Kontrolli tegemisel võib Kaitsepolitseiamet kohaldada julgeolekuasutuste seaduses isikuandmete töötlemise kohta sätestatut.
+
+(12²) Kontrolli läbiviimiseks kogutud isikuandmeid säilitatakse kümme aastat pärast kontrolli läbiviimist või käesoleva paragrahvi lõikes 2 nimetatud ülesande täitmise aluseks oleva lepingu või dokumendi kehtivuse või kontrollitava töö- või teenistussuhte lõppemist. Pärast nimetatud tähtaja möödumist andmed kustutatakse.
 
 (13) Isikuandmete ankeedi vormi kehtestab valdkonna eest vastutav minister määrusega.

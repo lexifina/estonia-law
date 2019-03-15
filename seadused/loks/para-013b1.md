@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud andmete muudatusest ning koolitust ja eksamit läbiviiva personali muudatusest peab koolitusasutus teavitama kirjalikult Veterinaar- ja Toiduametit seitsme tööpäeva jooksul muudatuse toimumisest arvates.
 
-(5) Koolitusasutus edastab Veterinaar- ja Toiduametile eksami sooritanud isikute andmed kolme tööpäeva jooksul eksami toimumisest arvates.
+(5) Koolitusasutus edastab Veterinaar- ja Toiduametile eksami sooritanud isiku ees- ja perekonnanime ning isikukoodi või selle puudumise korral sünniaja kolme tööpäeva jooksul eksami toimumisest arvates.

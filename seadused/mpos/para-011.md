@@ -1,10 +1,12 @@
 # § 11. Mahepõllumajanduse register
 
-(1) Mahepõllumajanduse register (edaspidi register) on riigi infosüsteemi kuuluv Vabariigi Valitsuse asutatud andmekogu. Registri põhimääruse kehtestab Vabariigi Valitsus.
+(1) Mahepõllumajanduse registri (edaspidi register) asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja Põllumajandusamet.
+(2) Registri vastutav töötleja on Maaeluministeerium. Volitatud töötleja määratakse registri põhimääruses.
 
-(3) Registrisse kantakse andmed isikute ja nende käesoleva seaduse alusel tunnustatud ettevõtete kohta eesmärgiga pidada nende üle arvestust avalikkusele kättesaadaval viisil ning tagada tõhus järelevalve. Registrisse kantakse isiku nimi, registri- või isikukood, andmed tema elu- või asukoha ja tegevuskoha kohta ning tema kontaktandmed, isiku esindaja olemasolu korral tema nimi ja kontaktandmed ning andmed isiku käesoleva seaduse alusel tunnustatud ettevõtte kohta.
+(3) Registri eesmärk on mahepõllumajanduslike nõuete täitmise üle tõhusa järelevalve teostamiseks pidada arvestust isikute ja nende käesoleva seaduse alusel tunnustatud ettevõtete kohta.
+
+(3¹) Registrisse kantakse isiku nimi, registri- või isikukood, isikukoodi puudumise korral sünniaeg, andmed tema elu- või asukoha ja tegevuskoha kohta ning tema kontaktandmed, isiku esindaja olemasolu korral tema nimi ja kontaktandmed ning andmed isiku käesoleva seaduse alusel tunnustatud ettevõtte kohta.
 
 (4) Veterinaar- ja Toiduamet esitab andmed registri volitatud töötlejale viivitamata pärast ettevõtte tunnustamise otsuse või käesoleva seaduse §-de 8 ja 9 alusel otsuste tegemist.
 

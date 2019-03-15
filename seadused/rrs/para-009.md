@@ -34,6 +34,6 @@
 
 - 2) teistesse andmekogudesse kantud rahvastikuregistri subjekti andmeid.
 
-(4) Lisaks käesoleva paragrahvi lõikes 2 ettenähtud õigustele ja kohustustele laienevad vastutavale töötlejale isikuandmete kaitse seaduses ja avaliku teabe seaduses ettenähtud õigused ja kohustused, kui käesolevas seaduses ei ole sätestatud teisiti.
+(4) Lisaks käesoleva paragrahvi lõikes 2 ettenähtud õigustele ja kohustustele laienevad vastutavale töötlejale Euroopa Parlamendi ja nõukogu määruses (EL) 2016/679 ja avaliku teabe seaduses ettenähtud õigused ja kohustused, kui käesolevas seaduses ei ole sätestatud teisiti.
 
 (5) Valdkonna eest vastutav minister määrab vajaduse korral käskkirjaga käesoleva paragrahvi lõikes 2 nimetatud vastutava töötleja üksikute kohustuste täitmiseks vastutava ametniku.

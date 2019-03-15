@@ -15,3 +15,5 @@
 (3) Vaide esitamine ei peata otsuse või distsiplinaarkaristuse täideviimist, kui seda ei peata kohus või vaiet lahendav organ.
 
 (4) Kaitseressursside Ameti arstliku komisjoni otsuse peale vaide esitamisel peatub Kaitseressursside Ameti käesoleva seaduse § 37 lõike 4 alusel antud otsuse täitmine kuni vaide lahendamiseni Kaitseministeeriumi arstliku vaidekomisjoni poolt või kuni Kaitseressursside Ameti arstliku komisjoni uue otsuse tegemiseni.
+
+(5) Vaiet lahendav haldusorgan võib haldusakti või toimingu tegemise eesmärgil töödelda isikuandmeid, sealhulgas eriliiki isikuandmeid.

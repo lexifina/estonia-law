@@ -1,5 +1,25 @@
 # § 38. Sotsiaalkaitse infosüsteem
 
-(1) Sotsiaalkaitse infosüsteem (edaspidi infosüsteem) on riigi infosüsteemi kuuluv andmekogu, mida peetakse seadustest tulenevate Sotsiaalkindlustusameti avalike ülesannete täitmise eesmärgil, sealhulgas riiklike toetuste, pensionide, hüvitiste ning elatisabi pakkumise, määramise ja maksmise eesmärgil ning ohvriabi, puude raskusastme tuvastamise, abivahendi-, sotsiaalse rehabilitatsiooni ja erihoolekandeteenuse korraldamise eesmärgil.
+(1) Sotsiaalkaitse infosüsteemi (edaspidi infosüsteem) pidamise eesmärk on seadustest tulenevate Sotsiaalkindlustusameti avalike ülesannete täitmine, sealhulgas:
 
-(2) Infosüsteemi põhimääruse kehtestab Vabariigi Valitsus määrusega.
+- 1) riiklike toetuste, pensionide, hüvitiste ning elatisabi pakkumine, määramine ja maksmine;
+
+- 2) ohvriabi, puude raskusastme tuvastamise, abivahendi-, sotsiaalse rehabilitatsiooni ja erihoolekandeteenuse korraldamine;
+
+- 3) ülesannete analüüsimine ja statistika tegemine.
+
+(2) Infosüsteemi asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega, milles sätestatakse:
+
+- 1) volitatud töötleja;
+
+- 2) vastutava ja volitatud töötleja ülesanded;
+
+- 3) andmeandjad, kogutavate andmete täpsem koosseis ja nende infosüsteemi kandmise kord;
+
+- 4) andmetele juurdepääsu ja andmete väljastamise kord;
+
+- 5) andmete säilitamise liigid ning nende täpsem säilitamise kord;
+
+- 6) muud korraldusküsimused.
+
+(3) Infosüsteemi vastutav töötleja on Sotsiaalkindlustusamet.

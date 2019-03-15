@@ -32,7 +32,7 @@
 
 (13) Käesolevas paragrahvis nimetatud kulud kaetakse riigieelarvest Siseministeeriumi eelarve kaudu.
 
-(14) Käesolevas paragrahvis sätestatud hüvitiste ja kulude arvutamise, määramise ning maksmise korra ja ulatuse kehtestab valdkonna eest vastutav minister määrusega.
+(14) Käesolevas paragrahvis sätestatud hüvitiste ja kulude arvutamise, määramise ning maksmise korra ja ulatuse, samuti hüvitiste maksmiseks kogutud andmete säilitamise tähtaja kehtestab valdkonna eest vastutav minister määrusega.
 
 (15) Käesolevas paragrahvis sätestatut ei kohaldata, kui päästetööl osalenud vabatahtlik päästja oli vigastuse saamisel:
 

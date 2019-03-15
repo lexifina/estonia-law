@@ -20,7 +20,7 @@
 
 (4²) Terviseamet võib Eesti Haigekassa nõusolekul kinnitada nimistu piirsuuruse alammäärast väiksema nimistu, kui perearsti teeninduspiirkonna kohaliku omavalitsuse üksuses elab alaliselt vähem kui 1200 isikut.
 
-(4³) Terviseamet määrab perearsti nimistusse mitteregistreerunud isiku nimistusse, võrdleb nimistuid ja kinnitab muudetud nimistud ning teeb muudatuse isikule, perearstile ja Eesti Haigekassale teatavaks vastavalt vajadusele, kuid mitte harvem kui iga kvartali viimasele kuule järgneva kalendrikuu kahekümnendaks kuupäevaks. Nimistute võrdlemiseks on Terviseametil õigus saada andmeid ravikindlustuse seaduse § 15 lõike 1 alusel asutatud Ravikindlustuse andmekogust. Isiku määramist perearsti nimistusse arvestatakse määramisele järgneva kalendrikuu esimesest päevast.
+(4³) Terviseamet määrab perearsti nimistusse mitteregistreerunud isiku nimistusse, võrdleb nimistuid ja kinnitab muudetud nimistud ning teeb muudatuse isikule, perearstile ja Eesti Haigekassale teatavaks vastavalt vajadusele, kuid mitte harvem kui iga kvartali viimasele kuule järgneva kalendrikuu kahekümnendaks kuupäevaks. Nimistute võrdlemiseks on Terviseametil õigus saada andmeid Eesti Haigekassa andmekogust. Isiku määramist perearsti nimistusse arvestatakse määramisele järgneva kalendrikuu esimesest päevast.
 
 (4⁴) Terviseamet arvab isiku perearsti nimistust välja, kui nimistusse kantud isik ei ole Eesti rahvastikuregistri andmesubjektiks või kui ravikindlustamata isiku elukoht Eesti rahvastikuregistri andmetel ei asu Eesti Vabariigis. Terviseamet teavitab isikut nimistusse määramisest ja nimistust väljaarvamisest kirjalikult või elektrooniliselt seitsme tööpäeva jooksul otsuse tegemisest arvates. Kui dokument on vaja kätte toimetada rohkem kui sajale isikule või kui isiku elukoha andmed ei ole Terviseametile teada, avaldatakse otsus ametlikus väljaandes Ametlikud Teadaanded.
 
@@ -48,7 +48,7 @@
 
 - 8) selle füüsilisest isikust ettevõtja või äriühingu ärinimi, mille kaudu perearst üldarstiabi osutab.
 
-(4⁹) Üldarstiabi osutamise tegevusloa omaja esitab Terviseametile digitaalselt allkirjastatud teate, märkides perearsti nime ja tegevuskoha aadressi ning selle füüsilisest isikust ettevõtja või äriühingu ärinime, mille kaudu perearst üldarstiabi osutab, muudatuse jõustumise kuupäeva ja käesoleva seaduse § 4³ lõikes 1 nimetatud isikute koosseisu. Andmed edastatakse muudatuste korral viivitamata. Üldarstiabi osutamise tegevusloa omaja esitab Terviseametile Eesti teabevärava kaudu järgmised andmed:
+(4⁹) Üldarstiabi osutamise tegevusloa omaja esitab Terviseametile digitaalselt allkirjastatud teate, märkides perearsti nime ja tegevuskoha aadressi ning selle füüsilisest isikust ettevõtja või äriühingu ärinime, mille kaudu perearst üldarstiabi osutab, muudatuse jõustumise kuupäeva ja käesoleva seaduse § 4³ lõike 1 punktides 1–3 nimetatud isikute koosseisu. Andmed edastatakse muudatuste korral viivitamata. Üldarstiabi osutamise tegevusloa omaja esitab Terviseametile Eesti teabevärava kaudu järgmised andmed:
 
 - 1) perearstiga koos töötava tervishoiutöötaja nimi;
 

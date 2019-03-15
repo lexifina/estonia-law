@@ -1,9 +1,31 @@
-# § 4². Tervishoiuteenuse osutamise dokumenteerimine
+# § 4². Tervishoiuteenuse osutamise ja terviseandmete dokumenteerimine ning säilitamine
 
-(1) Tervishoiuteenuse osutamise dokumenteerimisel on kohustuslik kasutada riigi infosüsteemi klassifikaatoreid, loendeid, aadressiandmeid ja tervise infosüsteemi standardeid.
+(1) Tervishoiuteenuse osutamise dokumenteerimisel on kohustuslik järgida dokumenteerimise nõudeid, kasutada riigi infosüsteemis ettenähtud klassifikaatoreid, loendeid, aadressiandmeid ja tervise infosüsteemi standardeid.
 
-(1¹) Tervishoiuteenuse osutamist tõendavaid dokumente võib luua ja säilitada digitaalselt ning luua digitaalarhivaale, kui on tagatud nende terviklikkuse ja autentsuse säilimine ettenähtud säilitustähtaja jooksul ning need on korrastatud ja kirjeldatud arhiiviseaduse kohaselt.
+(2) Tervishoiuteenuse osutamist tõendavaid dokumente võib luua ja säilitada digitaalselt. Paberdokumendid, mis on digiteeritud, võib enne tähtaega hävitada, kui on tagatud nende terviklikkuse ja autentsuse säilimine ettenähtud säilitustähtaja jooksul.
 
-(1²) Tervishoiuteenuse osutaja võib tervishoiuteenuse osutamist tõendavad paberdokumendid digitaliseerida, kui on tagatud nende terviklikkus ja autentsus vastavalt paberdokumentide suhtes arhiiviseaduses ja isikuandmete kaitse seaduses sätestatud nõuetele. Tervishoiuteenuse osutamist tõendavad paberdokumendid, mis on digitaliseeritud, võib ennetähtaegselt hävitada avaliku arhiivi hindamisotsuse alusel.
+(3) Valdkonna eest vastutav minister kehtestab määrusega tervishoiuteenuste dokumenteerimise tingimused ja korra, milles esitatakse:
 
-(2) Valdkonna eest vastutav minister kehtestab määrusega tervishoiuteenuse osutamise dokumenteerimise ning nende dokumentide säilitamise tingimused ja korra.
+- 1) tervishoiuteenuse osutaja andmed;
+
+- 2) patsiendi üldised isikuandmed;
+
+- 3) patsiendi terviseandmed;
+
+- 4) muud teenuse osutamisega seotud andmed.
+
+(4) Käesoleva paragrahvi lõike 3 alusel kogutud andmetest säilitatakse ambulatoorse ning statsionaarse tervishoiuteenuse osutamist tõendavaid andmeid 30 aastat patsiendile osutatud teenuse andmete kinnitamisest.
+
+(5) Erinevalt käesoleva paragrahvi lõikes 4 nimetatud tähtajast säilitatakse järgmisi tervishoiuteenuse osutamist tõendavaid andmeid järgmiselt:
+
+- 1) õpilase tervisekaardi andmeid viis aastat kooli lõpetamisest või koolist lahkumisest, samuti kiirabikaardi andmeid ja saatekirja ning saatekirja vastust viis aastat andmete kinnitamisest;
+
+- 2) surmateatise ja surma põhjuse teatise andmeid kümme aastat andmete kinnitamisest;
+
+- 3) elupuhuse patomorfoloogilise uuringu tegemiseks võetud terviseandmeid sisaldav koeproov säilitatakse lähtuvalt tervisehoiuteenuse osutamise vajadusest, kuid mitte kauem kui 30 aastat andmete kinnitamisest;
+
+- 4) lahangu protokolli andmeid 30 aastat andmete kinnitamisest;
+
+- 5) verekaardi, transfusiooniprotokolli ja transfusioonijärgse reaktsiooni protokolli andmeid 30 aastat isiku surmast.
+
+(6) Digitaalselt säilitatavate andmete töötlemisel määratakse logide säilitamise tähtaeg käesoleva paragrahvi lõike 3 alusel sätestatud ministri määruses.

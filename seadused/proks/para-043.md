@@ -9,3 +9,5 @@
 (4) Prokuröride konkursikomisjon on otsustusvõimeline, kui istungist võtab osa vähemalt viis komisjoni liiget, sealhulgas esimees.
 
 (5) Prokuröride konkursikomisjoni asjaajamist korraldab Riigiprokuratuur.
+
+(6) Prokuröride konkursikomisjoni liikmed ei tohi avaldada nendele seoses konkursikomisjoni tegevusega teatavaks saanud asjaolusid ja andmeid, sealhulgas mistahes isikuandmeid. Saladuse hoidmise kohustus on tähtajatu.

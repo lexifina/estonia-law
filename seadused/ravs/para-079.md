@@ -1,6 +1,16 @@
 # § 79. Ravimiregister
 
-(1) Ravimiregister on valdkonna eest vastutava ministri asutatud Ravimiameti juures asuv riiklik register. Ravimiregistri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+(1) Ravimiregistri asutab ning selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega, milles sätestatakse:
+
+- 1) andmekogu volitatud töötleja, kui volitatud töötleja on määratud, ning töötlejate ülesanded;
+
+- 2) andmekogusse kogutavate andmete koosseis ja andmekogusse kandmise kord;
+
+- 3) andmetele juurdepääsu ja andmete väljastamise kord;
+
+- 4) andmeandjate loetelu ning nendelt saadavad andmed, kui andmeid saadakse teistest andmekogudest;
+
+- 5) muud korraldusküsimused.
 
 (2) Ravimiregistri pidamise eesmärk on:
 

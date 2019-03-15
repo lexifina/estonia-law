@@ -16,7 +16,13 @@
 
 - 7) teated eripüügi kohta;
 
-- 8) Keskkonnainspektsiooni keskkonnajärelevalve tööplaan.
+- 8) Keskkonnainspektsiooni keskkonnajärelevalve tööplaan;
+
+- 9) haldusmenetlused;
+
+- 10) nõuded;
+
+- 11) erimeetmete kohaldamise protokollid.
 
 (2) Õiguserikkumiste andmekogu andmekategooriad on:
 
@@ -24,11 +30,11 @@
 
 - 2) enne 2011. aasta 1. septembrit alustatud kriminaalasjad;
 
-- 3) enne 2013. aasta 1. maid koostatud ettekirjutused;
+- 3) enne 2014. aasta 1. jaanuari koostatud ettekirjutused;
 
 - 4) enne 2011. aasta 1. aprilli koostatud saastetasunõuded;
 
-- 5) andmed enne 2013. aasta 1. maid ebaseaduslikult püügile asetatud püügivahendite eemaldamise kohta.
+- 5) andmed enne 2014. aasta 1. jaanuari ebaseaduslikult püügile asetatud püügivahendite eemaldamise kohta.
 
 (3) Objekti kontrollimise andmekogu ja õiguserikkumiste andmekogu pidamise kord, sealhulgas andmekogusse kantavate andmete täpsem koosseis, andmete väljastamise kord ja säilitamise tähtaeg sätestatakse vastava andmekogu põhimääruses.
 

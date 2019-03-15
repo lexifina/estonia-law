@@ -19,3 +19,5 @@
 (9) [Kehtetu]
 
 (10) Tööõnnetuse ja kutsehaigestumise registreerimise, teatamise ja uurimise korra kehtestab Vabariigi Valitsus määrusega.
+
+(11) Tööõnnetuse ja kutsehaigestumise uurimise andmeid säilitatakse 55 aastat.

@@ -12,8 +12,8 @@
 
 (5¹) Makseasutus ja e-raha asutus kontrollivad oma agentide ja filiaalide tegevuse vastavust nõuetele ning teostavad selleks vähemalt üks kord aastas kohapealse kontrolli agendi või filiaali tegevuskohas.
 
-(6) Makseasutus ja e-raha asutus ning nende välisriigi filiaalid säilitavad käesolevas seaduses sätestatud andmed muutumatuna ja Finantsinspektsioonile kättesaadavana vähemalt viie aasta jooksul, kui Finantsinspektsioon ei ole kehtestanud teistsugust tähtaega või seaduses ei ole sätestatud pikemat tähtaega.
+(6) Makseasutus ja e-raha asutus ning nende välisriigi filiaalid säilitavad käesolevas seaduses sätestatud andmed muutumatuna ja Finantsinspektsioonile kättesaadavana viie aasta jooksul, kui Finantsinspektsioon ei ole kehtestanud teistsugust tähtaega või seaduses ei ole sätestatud pikemat tähtaega.
 
-(7) Makseasutus ja e-raha asutus ning nende välisriigi filiaalid säilitavad dokumente, milles sätestatakse teenuse osutamise lepingu kohased makseasutuse või e-raha asutuse ja kliendi õigused ja kohustused või tingimused, mille alusel kliendile teenust osutatakse, vähemalt nii kaua, kuni lepinguline või muu makseteenuse või e-raha teenuse osutamisega seotud õigussuhe kliendiga ei ole lõppenud, kui käesolevas seaduses ja muus õigusaktis ei ole sätestatud pikemat tähtaega.
+(7) Makseasutus ja e-raha asutus ning nende välisriigi filiaalid säilitavad dokumente, milles sätestatakse teenuse osutamise lepingu kohased makseasutuse või e-raha asutuse ja kliendi õigused ja kohustused või tingimused, mille alusel kliendile teenust osutatakse, nii kaua, kuni lepinguline või muu makseteenuse või e-raha teenuse osutamisega seotud õigussuhe kliendiga ei ole lõppenud, kui käesolevas seaduses ja muus õigusaktis ei ole sätestatud pikemat tähtaega.
 
 (8) Finantsinspektsioonil on õigus nõuda, et pärast makseasutusele või e-raha asutusele antud tegevusloa lõppemist peab ta säilitama andmeid käesoleva paragrahvi lõikes 6 sätestatud viieaastase tähtaja möödumiseni.

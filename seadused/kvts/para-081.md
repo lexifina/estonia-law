@@ -6,6 +6,8 @@
 
 (3) Kaitseressursside Amet kannab taotluse esitamise järel kaitseväekohustuseta isiku andmed kaitseväekohustuslaste registrisse kaitseväekohustust võtta sooviva isiku andmetena.
 
+(3¹) Kaitseressursside Amet võib töödelda kaitseväekohustust võtta sooviva isiku isikuandmeid, sealhulgas eriliiki isikuandmeid, et hinnata tema vastavust kaitseväekohustuslasele esitatavatele nõuetele.
+
 (4) Kaitseressursside Ameti otsusega ei tunnistata kaitseväekohustust võtta soovivat isikut kaitseväekohustuslaseks, kui:
 
 - 1) isikul puudub Eesti kodakondsus;

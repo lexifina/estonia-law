@@ -1,6 +1,6 @@
 # § 71. Kindlustustegevust puudutavate nõuete kohaldamine fondile
 
-(1) Fondile kohaldatakse kindlustustegevuse seaduse §-s 52, § 83 lõigetes 1 ja 3, § 96 lõigetes 1 ja 7, § 99 lõike 1 punktides 1–5, 7 ja 8 ning lõikes 2, § 106 lõigetes 2 ja 5, § 108 lõigetes 1 ja 2 ning §-des 129, 217–220, 253 ja 264 kindlustusandja kohta sätestatut.
+(1) Fondile kohaldatakse kindlustustegevuse seaduse §-s 52, § 83 lõigetes 1 ja 3, § 96 lõigetes 1 ja 7, § 99 lõike 1 punktides 1–5, 7 ja 8 ning lõikes 2, § 106 lõigetes 2 ja 5, § 108 lõigetes 1 ja 2 ning §-des 129, 217–220¹, 253 ja 264 kindlustusandja kohta sätestatut.
 
 (2) Fond peab regulaarselt hindama oma riske ja maksevõimet vastavalt kindlustustegevuse seaduse § 100 lõike 1 punktis 1 sätestatule ning võtma hindamise järeldusi arvesse oma tegevuse korraldamisel.
 

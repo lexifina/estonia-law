@@ -1,39 +1,25 @@
 # § 35. Töötuskindlustuse andmekogu
 
-(1) Töötuskindlustuse andmekogu (edaspidi andmekogu) on avalik-õigusliku isiku andmekogu avaliku teabe seaduse tähenduses, mida peab töötukassa.
+(1) Töötuskindlustuse andmekogu (edaspidi andmekogu) peetakse töötavate käesoleva seaduse § 3 lõike 2 punktis 5 nimetatud isikute, kindlustatute ja nende töötuskindlustusstaaži üle arvestuse pidamiseks, töötuskindlustushüvitise, koondamise ja tööandja maksejõuetuse korral hüvitise määramiseks ja maksmiseks ning statistika ja analüüside tegemiseks vajalike andmete tagamiseks.
 
-(2) Andmekogu sisaldab järgmisi andmeid:
+(2) Andmekogu vastutav töötleja on töötukassa.
 
-- 1) kindlustatute isikuandmed;
+(3) Andmekogu sisaldab ja selles töödeldakse järgmisi andmeid:
 
-- 2) kindlustatute kindlustusstaaž;
+- 1) kindlustatute isikuandmed – nimi, isikukood ja kontaktandmed;
 
-- 3) andmed hüvitiste määramise ja maksmise kohta.
+- 2) tööandja andmed – nimi ja registri- või isikukood;
 
-(3) Andmekogu pidamise, andmete töötlemise, kasutamise ja väljastamise kord sätestatakse töötuskindlustuse andmekogu põhimääruses, mille kehtestab Vabariigi Valitsus määrusega.
+- 3) andmed kindlustatute kindlustusstaaži kohta;
 
-(4) Andmekogu vastutav töötleja on töötukassa. Andmekogu pidamisele kohaldatakse isikuandmete kaitse seadust ja avaliku teabe seadust.
+- 4) andmed hüvitiste määramise ja maksmise kohta;
 
-(5) Maksu- ja Tolliamet esitab töötukassale käesoleva seaduse alusel hüvitise määramiseks ja maksmiseks vajalikud andmed, näidates ära käesoleva seaduse § 4 lõikes 2 nimetatud tööandja nime ja registri- või isikukoodi:
+- 5) andmeandjate loetelu ja nendelt saadavad andmed.
 
-- 1) kindlustatute ja käesoleva seaduse § 3 lõike 2 punktis 5 nimetatud isikute kohta (ees- ja perekonnanimi, isikukood);
+(4) Andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-- 2) käesoleva seaduse § 40 lõikes 1 nimetatud tasu suuruse kohta kalendrikuude kaupa;
+(5) Andmekogusse kantud andmeid säilitatakse nende andmekogusse kandmisest kuni kümme aastat pärast isiku surma. Andmed pseudonüümitakse kord aastas säilitustähtaja möödumise kalendriaasta lõpus.
 
-- 3) kindlustatult kinnipeetud ning Maksu- ja Tolliametile ülekantud töötuskindlustusmakse kohta kalendrikuude kaupa;
+(6) Andmekogusse kantud pseudonüümitud andmed säilitatakse 65 aastat, mille möödumisel andmed anonüümitakse kord aastas kalendriaasta lõpus.
 
-- 4) tööandja makstud töötuskindlustusmakse kohta kalendrikuude kaupa;
-
-- 5) käesoleva seaduse § 3 lõike 2 punktis 5 nimetatud isikute tasu suuruse kohta kalendrikuude kaupa;
-
-- 6) kindlustatu töö- või teenistussuhte, võlaõigusliku teenuse osutamise või muu kindlustuskaitset andva suhte kohta tööandjate kaupa;
-
-- 7) käesoleva seaduse § 3 lõike 2 punktis 5 nimetatud isikute töö- või teenistussuhte kohta tööandjate kaupa.
-
-(5¹) Käesoleva paragrahvi lõikes 5 nimetatud andmed esitab Maksu- ja Tolliamet töötukassale 15 tööpäeva jooksul nende andmete Maksu- ja Tolliametile laekumisest arvates.
-
-(6) Töötukassa töötleb tööturuteenuste ja -toetuste seaduse § 8 alusel asutatud töötuna ja tööotsijana arvel olevate isikute ning tööturuteenuste osutamise registri andmeid käesoleva seaduse alusel hüvitiste määramiseks.
-
-(7) [Kehtetu]
-
-(8) [Kehtetu]
+(7) Täpsemad säilitustähtajad ja säilitamise tingimused ning kord sätestatakse andmekogu põhimääruses.

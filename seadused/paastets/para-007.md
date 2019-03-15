@@ -12,6 +12,8 @@
 
 (4) Päästeteenistujate kutsesobivuse nõuded, sealhulgas füüsilise ettevalmistuse, hariduse- ja tervisenõuded, kehtestab valdkonna eest vastutav minister määrusega.
 
+(4¹) Tervisenõuetele vastavuse kontrollimise eesmärk on päästeasutusele pandud ülesannete täitmist takistavate tervisehäirete puudumise tuvastamine.
+
 (5) Päästeteenistuja haridus, füüsiline ettevalmistus ja tervis peavad võimaldama tal täita päästeteenistuja teenistus- või tööülesandeid.
 
 (6) Päästeteenistuja füüsilise ettevalmistuse nõuetes võib valdkonna eest vastutav minister määrusega kehtestada vanuse alusel erisusi, kui see on kooskõlas võrdse kohtlemise seaduse § 9 lõikega 2.

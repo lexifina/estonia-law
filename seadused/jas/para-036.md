@@ -1,6 +1,6 @@
 # § 36. Riigikogu julgeolekuasutuste järelevalve komisjon
 
-(1) Riigikogu julgeolekuasutuste järelevalve komisjon on Riigikogu erikomisjon, kes teostab järelevalvet täidesaatva riigivõimu asutuste üle julgeolekuasutuste ja jälitusametkondade tegevusega, sealhulgas põhiõiguste tagamisega ja julgeolekuasutuste ning jälitusametkondade töö tõhususega, samuti nende üle teostatava järelevalvega seonduvates küsimustes.
+(1) Riigikogu julgeolekuasutuste järelevalve komisjon on Riigikogu erikomisjon, kes teostab järelevalvet täidesaatva riigivõimu asutuste üle julgeolekuasutuste ja jälitusametkondade tegevusega, sealhulgas isikuandmete töötlemise nõuete täitmisega, põhiõiguste tagamisega ja julgeolekuasutuste ning jälitusametkondade töö tõhususega, samuti nende üle teostatava järelevalvega seonduvates küsimustes.
 
 (2) Peaminister ja asjaomane minister teavitavad komisjoni julgeolekuasutuste ja jälitusametkondade tegevusest ja järelevalvest nende tegevuse üle, sealhulgas esitavad vähemalt kord kuue kuu jooksul ülevaate nimetatud küsimustes.
 

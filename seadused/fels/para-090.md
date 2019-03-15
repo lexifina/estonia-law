@@ -6,7 +6,7 @@
 
 - 2) seda teavet on kolmanda riigi kriisilahendusasutusel või muul ametiasutusel vaja oma riigisisese õiguse kohaste kriisilahendusülesannete täitmiseks ja seda ei kasutata ühelgi teisel eesmärgil.
 
-(2) Kui teabevahetus puudutab isikuandmeid, kohaldatakse isikuandmete töötlemisel ja edastamisel kolmanda riigi ametiasutusele isikuandmete kaitse seadust.
+(2) Kui teabevahetus puudutab isikuandmeid, kohaldatakse isikuandmete töötlemisel ja kolmanda riigi ametiasutusele edastamisel isikuandmete kaitse seadust ning Euroopa Parlamendi ja nõukogu määrust (EL) 2016/679 füüsiliste isikute kaitse kohta isikuandmete töötlemisel ja selliste andmete vaba liikumise ning direktiivi 95/46/EÜ kehtetuks tunnistamise kohta (isikuandmete kaitse üldmäärus) (ELT L 119, 04.05.2016, lk 1–88).
 
 (3) Teisest lepinguriigist pärinevat konfidentsiaalset teavet võib Finantsinspektsioon või Rahandusministeerium avaldada asjaomasele kolmanda riigi kriisilahendusasutusele või muule ametiasutusele, kui on täidetud järgmised tingimused:
 

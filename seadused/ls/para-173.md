@@ -5,3 +5,5 @@
 (2) Liiklusregistri pidamise põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
 (3) Liiklusregistri vastutav töötleja on Maanteeamet (edaspidi registripidaja).
+
+(4) Liiklusregistri vastutaval töötlejal on õigus kasutada isikute kontaktandmeid Maanteeameti poolt osutatud avalike teenustega seotud küsitluste korraldamiseks ja isikutele Maanteeameti tegevustega seotud teavituste, näiteks juhiloa kehtivuse tähtaja lõppemine, sõiduki järgmise tehnonõuetele vastavuse kontrolli tähtaja saabumine ja muu selline, saatmiseks.

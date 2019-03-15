@@ -66,7 +66,7 @@
 
 - 4) andmetele juurdepääsu õiguslik alus ja andmete väljastamise aeg.
 
-(13) Andmekogus olevaid kandeid isiku kohta tuleb säilitada vähemalt viis aastat isiku viimasest õnnemängu mängukoha külastusest.
+(13) Andmekogus olevaid kandeid isiku kohta säilitatakse kuni viis aastat isiku viimasest õnnemängu mängukoha külastusest. Pärast nimetatud tähtaja möödumist andmed kustutatakse.
 
 (14) Õnnemängu või toto korraldaja peab tagama õnnemängu või toto mängukoha sisese ning välise videojärelevalve, et täita käesoleva seaduse § 33 lõikes 1 nimetatud kohustused. Salvestised tuleb säilitada vähemalt 14 päeva salvestamise hetkest arvates. Salvestistega võib tutvuda, neist väljavõtteid saada või nende kohta õnnemängukorraldajaga kokkulepitud andmeturvameetmetel ning arvutivõrgul põhineva andmevahetussüsteemi abil päringuid teha üksnes käesoleva paragrahvi lõike 11 punktides 1–6 nimetatud asutus.
 

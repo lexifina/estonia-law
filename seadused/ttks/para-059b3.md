@@ -2,32 +2,38 @@
 
 (1) Patsiendil on juurdepääs oma isikuandmetele tervise infosüsteemis. Patsiendi elu või tervise kaitseks võib tervishoiuteenuse osutaja andmete infosüsteemi edastamisel määrata kuni kuuekuulise tähtaja, mille jooksul saab patsient esmakordselt tutvuda isikuandmetega ainult tervishoiutöötaja vahendusel.
 
-(2) Tervishoiuteenuse osutajal ja käesoleva seaduse § 4³ lõike 1 punktis 2 nimetatud tervishoiuteenuse osutamisel osalejal on juurdepääs tervise infosüsteemis olevatele isikuandmetele tervishoiuteenuse osutamise lepingu sõlmimiseks ja täitmiseks.
+(2) Tervishoiuteenuse osutajal on juurdepääs tervise infosüsteemis olevatele isikuandmetele käesoleva seaduse § 4¹ lõigetes 1–1² sätestatud eesmärkidel ja korras.
 
-(3) Patsiendil on õigus keelata tervishoiuteenuse osutaja juurdepääs tervise infosüsteemis olevatele isikuandmetele.
+(2¹) Lisaks käesoleva paragrahvi lõikes 2 nimetatud isikule on tervise infosüsteemis olevatele isikuandmetele juurdepääs tervishoiuteenusel osalemiseks järgmistel isikutel:
+
+- 1) arstiõppe üliõpilasel, kes on läbinud õppekavas olevad neljanda kursuse kohustuslikud ained;
+
+- 2) füsioterapeudil;
+
+- 3) tegevusterapeudil;
+
+- 4) kliinilisel logopeedil;
+
+- 5) kliinilisel psühholoogil;
+
+- 6) optometristil;
+
+- 7) radioloogia tehnikul.
+
+(2²) Käesoleva paragrahvi lõikes 2¹ nimetatud isikute juurdepääsu ulatuse tervise infosüsteemis olevatele isikuandmetele määrab valdkonna eest vastutav minister määrusega.
+
+(3) Patsiendil on õigus keelata käesoleva paragrahvi lõigetes 2 ja 2¹ nimetatud isikute juurdepääs tervise infosüsteemis olevatele isikuandmetele.
 
 (4) Patsiendi väljendatud tahte alusel on tervishoiuteenuse osutajal kohustus kohe keelata juurdepääs tervise infosüsteemis olevatele patsiendi isikuandmetele.
 
-(5) Riikliku ekspertiisiasutuse kohtuarstlikul eksperdil on juurdepääs tervise infosüsteemis olevatele isikuandmetele isiku vigastuse tunnuste selgitamiseks kriminaalmenetluse seadustiku § 88 lõike 1 punkti 2 alusel ja surnu kohtuarstliku lahangu tegemiseks.
+(5) Riikliku ekspertiisiasutuse kohtuarsti eksperdil on juurdepääs tervise infosüsteemis olevatele isikuandmetele isiku ja surnu kohtuarstliku ekspertiisi tegemiseks.
 
-(5¹) Sotsiaalministeeriumi tervisestatistika andmete analüüsiga tegeleval ametnikul ja Sotsiaalministeeriumi hallatava asutuse tervisestatistikat tegeval töötajal on tervisepoliitika juhtimiseks ja rahvusvaheliste kohustuste täitmiseks vajalike ülevaadete, analüüside ja tervisestatistika tegemiseks juurdepääs järgmistele tervise infosüsteemis olevatele patsiendi isikuandmetele viisil, mis ei võimalda patsiendi tuvastamist:
+(5¹) [Kehtetu]
 
-- 1) andmed patsiendi isiku kohta;
-
-- 2) andmed tervishoiuteenuse osutaja kohta;
-
-- 3) andmed statsionaarse tervishoiuteenuse kohta;
-
-- 4) andmed ambulatoorse, sealhulgas päevaravi tervishoiuteenuse kohta;
-
-- 5) andmed diagnooside kohta;
-
-- 6) andmed patsiendi tervislikku seisundit kirjeldavate näitajate kohta;
-
-- 7) andmed ravimite kohta;
-
-- 8) andmed tehtud operatsioonide, analüüside, uuringute ja protseduuride kohta.
-
-(5²) Käesoleva paragrahvi lõikes 5¹ nimetatud andmete tagasikodeerimine ja patsiendi tuvastamiseks täiendavate andmete töötlemine on keelatud.
+(5²) [Kehtetu]
 
 (6) Muudel isikutel on juurdepääs tervise infosüsteemis olevatele isikuandmetele, kui see õigus tuleneb seadusest.
+
+(7) Lisaks käesoleva paragrahvi lõikes 6 sätestatule väljastatakse isikuandmeid üksnes andmesubjekti enda nõusolekul, ilma andmesubjekti nõusolekuta teadus- ja ajaloouuringu ning riikliku statistika vajadusteks või süüteo- või kohtumenetluses tõe väljaselgitamiseks.
+
+(8) Käesoleva paragrahvi lõikes 7 sätestatu, välja arvatud andmesubjekti nõusoleku alusel isikuandmete väljastamine, kehtib ka surnud andmesubjekti isikuandmete väljastamise kohta.

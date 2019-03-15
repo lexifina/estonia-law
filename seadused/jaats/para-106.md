@@ -12,4 +12,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud dokumendi vähemalt üks allkirjastatud originaaleksemplar jääb metallijäätmete kogujale.
 
-(3) Metallijäätmete koguja säilitab käesoleva paragrahvi lõikes 1 nimetatud dokumenti vähemalt viis aastat, tagades isikuandmete kaitse.
+(3) Metallijäätmete koguja säilitab käesoleva paragrahvi lõikes 1 nimetatud dokumenti viis aastat, tagades isikuandmete kaitse.

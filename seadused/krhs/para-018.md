@@ -6,6 +6,6 @@
 
 (3) Kriminaalhooldusabiliste nimekirja märgitakse kriminaalhooldusabilise ees- ja perekonnanimi, elukoht, telefon ja töökoht. Kui kriminaalhooldusabiline eelistab tegelemist kindla isikute rühmaga, tehakse selle kohta nimekirja märge.
 
-(4) Isik kustutatakse kriminaalhooldusabiliste nimekirjast, kui ta on rikkunud kriminaalhooldaja kohustusi või muul viisil osutunud sobimatuks kriminaalhooldusabilisena tegutsema või on korduvalt põhjendamatult keeldunud kriminaalhooldusülesannete täitmisest.
+(4) Isik kustutatakse kriminaalhooldusabiliste nimekirjast, kui ta on rikkunud kriminaalhooldaja kohustusi või muul viisil osutunud sobimatuks kriminaalhooldusabilisena tegutsema või on korduvalt põhjendamatult keeldunud kriminaalhooldusülesannete täitmisest või kui isik ei soovi enam kriminaalhooldusabilisena tegutseda.
 
 (5) [Kehtetu]

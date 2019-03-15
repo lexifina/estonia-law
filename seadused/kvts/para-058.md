@@ -9,3 +9,5 @@
 - 1) nõuda kutsealuselt seletust;
 
 - 2) teha päringu kutsealuse õppe- või töökohale ja kutsealuse viidatud usuorganisatsioonile.
+
+(4) Kaitseressursside Amet võib töödelda asendusteenistuja isikuandmeid, sealhulgas eriliiki isikuandmeid, et hinnata tema vastavust asendusteenistujale esitatavatele nõuetele ja korraldada asendusteenistust.

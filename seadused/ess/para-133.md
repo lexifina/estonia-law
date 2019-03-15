@@ -6,7 +6,7 @@
 
 (3) [Kehtetu]
 
-(4) Riiklikku järelevalvet ja haldusjärelevalvet käesolevas seaduses sätestatud isikuandmete töötlemise nõuete täitmise ja käesoleva seaduse §-s 103¹ sätestatud elektrooniliste kontaktandmete kasutamise üle teostab ning haldussundi rakendab Andmekaitse Inspektsioon isikuandmete kaitse seaduse 6. peatükis sätestatud korras.
+(4) Riiklikku järelevalvet ja haldusjärelevalvet käesolevas seaduses sätestatud isikuandmete töötlemise nõuete täitmise ja käesoleva seaduse §-s 103¹ sätestatud elektrooniliste kontaktandmete kasutamise üle teostab ning haldussundi rakendab Andmekaitse Inspektsioon isikuandmete kaitse seaduse 5. peatükis sätestatud korras.
 
 (5) Riiklikku ja haldusjärelevalvet käesoleva seaduse §-s 87² sätestatud sidevõrkude ja -teenuste turvalisuse ning terviklikkuse tagamise üle ning käesoleva seaduse § 87² lõike 6, § 100³ lõike 3, § 100⁴ lõike 2 ja § 100⁵ lõike 2 nõuete täitmise üle teostab Riigi Infosüsteemi Amet käesolevas seaduses ja küberturvalisuse seaduses sätestatud pädevuse piires.
 

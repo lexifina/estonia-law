@@ -1,6 +1,6 @@
 # § 26¹. Probleemtooteregister
 
-(1) Probleemtooteregister on riiklik register avaliku teabe seaduse tähenduses, kuhu koondatakse andmed probleemtoodete tootjate kohta ning kus hoitakse ja töödeldakse Eestis toodetud, Eestisse sisseveetud ja Eestist väljaveetud probleemtoodete ja probleemtoodetest tekkinud jäätmete taaskasutamise andmeid.
+(1) Probleemtooteregister on andmekogu, kuhu koondatakse andmed probleemtoodete tootjate kohta ning kuhu kogutakse ja kus hoitakse ja töödeldakse Eestis valmistatud, Eestis turule lastud ja Eestist väljaveetud probleemtoodete ning probleemtoodetest tekkinud jäätmete korduskasutamise, taaskasutamise ja kõrvaldamise andmeid ning mille eesmärk on pidada arvestust õigusaktides sätestatud taaskasutamise sihtarvude täitmise kohta ning registrisse kantud andmete alusel Euroopa Komisjonile jäätmealase teabe esitamine ja järelevalve.
 
 (1¹) Tootjad on kohustatud end registreerima probleemtooteregistris ja esitama registrisse andmeid.
 
@@ -10,7 +10,7 @@
 
 (1⁴) Elektri- ja elektroonikaseadme tootja, kelle tegevuskoht asub Eestis, kuid kes laseb elektri- ja elektroonikaseadmeid turule teises Euroopa Liidu liikmesriigis, registreeritakse selle Euroopa Liidu liikmesriigi asjaomases registris, kuhu ta seadmeid turule laseb.
 
-(2) Probleemtooteregistri asutab ja selle põhimääruse kehtestab Vabariigi Valitsus avaliku teabe seaduses sätestatud korras.
+(2) Probleemtooteregistri asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
 (3) Probleemtooteregistrisse kantavad andmed, nende esitamise kord, juurdepääs registri andmetele ja rahvusvahelistest kohustustest tulenev andmete edastamise kord kehtestatakse probleemtooteregistri põhimääruses.
 

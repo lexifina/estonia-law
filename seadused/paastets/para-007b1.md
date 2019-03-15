@@ -1,6 +1,6 @@
 # § 7¹. Erinõuded päästeteenistusse võtmisel
 
-(1) Päästeteenistusse päästeametniku ametikohale, kus ametiülesannete hulka kuulub töö andmekoguga, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, või demineerimistöö tegemine või kus isikul on juurdepääs päästeteenistujate delikaatsetele isikuandmetele, ei võeta isikut:
+(1) Päästeteenistusse päästeametniku ametikohale, kus ametiülesannete hulka kuulub töö andmekoguga, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, või demineerimistöö tegemine või kus isikul on juurdepääs päästeteenistujate eriliiki isikuandmetele, ei võeta isikut:
 
 - 1) keda on karistatud tahtlikult toimepandud kuriteo eest, olenemata karistusandmete kustutamisest;
 

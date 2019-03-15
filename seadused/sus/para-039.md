@@ -18,4 +18,18 @@
 
 - 8) andmed represseeritu tunnistuse, puudega isiku kaardi ja pensionitunnistuse väljastamise kohta.
 
-(2) Käesoleva paragrahvi lõikes 1 loetletud andmete kohustatud andjad ning infosüsteemis töödeldavate andmete täpsem loetelu sätestatakse käesoleva seaduse § 38 lõikes 2 nimetatud põhimääruses.
+(2) Infosüsteemi andmeid säilitatakse järgmiselt:
+
+- 1) riiklike pensionide määramise ja maksmise alusandmeid säilitatakse 75 aastat pärast isiku surma;
+
+- 2) riiklike toetuste, hüvitiste, elatisabi ja ohvriabi, abivahendi-, sotsiaalse rehabilitatsiooni ning erihoolekandeteenuse andmeid säilitatakse kümme aastat pärast vastava õiguse lõppemist;
+
+- 3) puude raskusastme tuvastamise ja otsuse andmeid, välja arvatud käesoleva paragrahvi punktis 4 sätestatud andmeid, säilitatakse kümme aastat pärast isiku surma;
+
+- 4) lapse puude raskusastme tuvastamise otsuse andmeid säilitatakse 60 aastat pärast lapse viimase puude raskusastme tuvastamise otsuse kestuse lõppemist;
+
+- 5) lapsinvaliidsuse tuvastamise andmeid ja lapseea invaliidsuse tuvastamise andmeid säilitatakse 50 aastat pärast lapsinvaliidsuse või lapseea invaliidsuse viimase ekspertiisiotsuse kestuse lõppemist;
+
+- 6) logid säilitatakse vastavalt infosüsteemi põhimääruses sätestatule.
+
+(3) Käesoleva paragrahvi lõike 2 punktides 1–5 sätestatud säilitustähtaegade möödumisel andmed anonüümitakse.

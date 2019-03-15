@@ -1,5 +1,17 @@
 # § 31. Teabe edastamine julgeolekuasutusele
 
-(1) Julgeolekuasutus võib oma ülesannete täitmiseks vajalike andmete saamiseks pöörduda riigi- või kohaliku omavalitsuse asutuse või avalik-õigusliku juriidilise isiku poole, kui nende andmete saamine ei ole võimalik üldiselt kättesaadavast allikast või oleks seotud liigsete kulutustega või isikut, kelle isikuandmeid edastatakse, rohkem koormavate abinõudega.
+(1) Julgeolekuasutusel on oma ülesannete täitmiseks õigus saada isikuandmeid ning muud teavet:
 
-(2) Julgeolekuasutusel on oma ülesannete täitmiseks õigus saada füüsiliselt või eraõiguslikult juriidiliselt isikult vajalikku teavet. Isikuandmete andmise kohustust ei ole, kui julgeolekuasutus ei põhjenda isikuandmete saamise vajadust või isikuandmete andmine ei ole lubatud.
+- 1) riigiasutuselt;
+
+- 2) kohaliku omavalitsuse üksuselt;
+
+- 3) avalik-õiguslikult juriidiliselt isikult;
+
+- 4) avalik-õigusliku ameti kandjalt;
+
+- 5) haldusülesannet täitvalt isikult avaliku võimu ülesannete täitmisel;
+
+- 6) füüsiliselt või eraõiguslikult juriidiliselt isikult.
+
+(2) Käesoleva paragrahvi lõikes 1 sätestatud juhul võib teavet andnud asutus ja isik kohaldada isikuandmeid sisaldavat teavet töödeldes käesoleva seaduse § 21¹ lõikes 3 sätestatud piiranguid.

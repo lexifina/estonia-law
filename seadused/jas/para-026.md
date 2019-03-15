@@ -6,7 +6,7 @@
 
 (3) Isiku õigust kodu, perekonna- või eraelu puutumatusele piiratakse:
 
-- 1) isikuandmete kogumisega;
+- 1) isikuandmete kogumise ja töötlemisega;
 
 - 2) varjatud jälgimisega;
 

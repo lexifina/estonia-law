@@ -33,3 +33,5 @@
 - 13) tagama erihoolekandeteenuse osutamise, teenuse osutamiseks vajalike ruumide ja maa-ala vastavuse rahvatervise seaduse alusel kehtestatud erihoolekandeteenuste tervisekaitsenõuetele, kui teenust osutatakse teenuseosutaja omandis või kasutuses oleval maa-alal või ruumides.
 
 (2) Erihoolekandeteenuse osutaja kogutavate ja säilitatavate dokumentide loetelu kehtestab valdkonna eest vastutav minister määrusega.
+
+(3) Erihoolekandeteenuse osutaja kogutud ja säilitatavate dokumentide andmeid säilitatakse kuni kümme aastat pärast teenuse osutamise lõppemist.

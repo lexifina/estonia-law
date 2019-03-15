@@ -30,4 +30,4 @@
 
 (4) Volitatud töötlejal on õigus nõuda vastutavalt töötlejalt kirjalikke korraldusi.
 
-(5) Volitatud töötlejale laienevad lisaks käesoleva paragrahvi lõigetes 2–4 sätestatud õigustele ja kohustustele avaliku teabe seaduses ja isikuandmete kaitse seaduses ettenähtud õigused ja kohustused, kui käesolevas seaduses ei ole sätestatud teisiti.
+(5) Volitatud töötlejale laienevad lisaks käesoleva paragrahvi lõigetes 2–4 sätestatud õigustele ja kohustustele avaliku teabe seaduses ja Euroopa Parlamendi ja nõukogu määruses (EL) 2016/679 ettenähtud õigused ja kohustused, kui käesolevas seaduses ei ole sätestatud teisiti.

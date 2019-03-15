@@ -10,6 +10,16 @@
 
 - 4) riikliku järelevalve teostamisel võetud alkohoolse joogi tootenäidise võrdlemine alkoholiregistris säilitatava tootenäidise või muu materjaliga.
 
-(2) Alkoholiregister asutatakse, selle pidamise põhimäärus kinnitatakse ja volitatud töötleja määratakse Vabariigi Valitsuse poolt avaliku teabe seaduses sätestatud korras.
+(1¹) Alkoholiregistri eesmärk on avaldada teavet Eestis toodetud ja Eestisse toimetatud alkoholi kohta ning võimaldada pidada arvestust ja teostada järelevalvet nimetatud alkoholi käitlemise üle.
 
-(3) Alkoholiregistri vastutav töötleja on Maaeluministeerium.
+(2) Alkoholiregistri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+
+(3) Alkoholiregistri vastutav töötleja on Maaeluministeerium ja volitatud töötleja määratakse alkoholiregistri põhimääruses.
+
+(4) Alkoholiregistrisse kantakse:
+
+- 1) taotleja, alkoholi tootja ja Eestisse toimetaja või vastuvõtja nimed ja kontaktandmed;
+
+- 2) andmed alkoholi nimetuse, liigi, etanoolisisalduse ja tarbijapakendi kohta ning muud asjakohased andmed;
+
+- 3) andmed ekspordiks, hulgimüügiks ja jaemüügiks suunatud veini partii numbrite, koguste ja saajate kohta ning muud asjakohased andmed.

@@ -1,10 +1,12 @@
 # § 15. Õigus saada registrist andmeid
 
-(1) Igaühel on õigus saada registrist andmeid, kui seadus ei sätesta teisiti.
+(1) Igaühel on õigus saada registrist andmeid enda ja juriidilise isiku kohta. Teise inimese kohta andmete küsimisel tuleb päringus kinnitada andmete küsimise õiguslikku alust või eesmärki.
 
 (2) Registri andmed väljastatakse päringu alusel, milles on märgitud:
 
 - 1) isik, kelle kohta andmeid soovitakse;
+
+- 1¹) andmete küsimise õigusliku aluse või eesmärgi kinnitus, kui andmeid taotletakse teise inimese kohta;
 
 - 2) taotleja nimi ja isikukood, isikukoodi puudumise korral sünniaeg;
 

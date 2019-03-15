@@ -4,7 +4,23 @@
 
 (1¹) Retseptikeskusesse kantud andmeid säilitatakse seitse aastat nende andmekogusse kandmise hetkest arvates.
 
-(2) Retseptikeskuse asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+(1²) Retseptikeskuses töödeldakse järgmisi andmeid:
+
+- 1) retsepti väljakirjutamise ja väljastamisega seotud andmed;
+
+- 2) meditsiiniseadme kaardi väljakirjutamise ja väljastamisega seotud andmed;
+
+- 3) kindlustuskaitse kehtivuse ja kaitsega seotud isikuandmed.
+
+(2) Retseptikeskuse asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega, milles sätestatakse:
+
+- 1) andmekogusse kogutavate andmete koosseis ja andmekogusse kandmise kord;
+
+- 2) andmetele juurdepääsu ja andmete väljastamise kord;
+
+- 3) andmeandjate loetelu ning nendelt saadavad andmed;
+
+- 4) muud korraldusküsimused.
 
 (3) Retseptikeskuse vastutav töötleja on Eesti Haigekassa. Vastutava töötleja ülesannete edasi volitamine ning volitatud töötleja nimetamine ei ole lubatud.
 

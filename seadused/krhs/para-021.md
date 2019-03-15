@@ -14,4 +14,8 @@
 
 (7) Kriminaalhooldusosakonna juhataja ja valdkonna eest vastutav minister võivad anda kriminaalhooldusühingule kriminaalhooldusülesannete täitmisel kohustuslikke juhiseid. Valdkonna eest vastutav minister võib kriminaalhooldusühinguga sõlmitud halduslepingu kriminaalhooldusülesannete mittenõuetekohasel täitmisel või kohustuslike juhiste järgimata jätmisel lõpetada halduslepingus sätestatud korras.
 
+(7¹) Kriminaalhooldusühingut ei loeta kriminaalhooldusega seotud ülesannete täitmisel õiguskaitseasutuseks isikuandmete kaitse seaduse § 13 lõike 2 tähenduses. Kriminaalhooldusühing on kriminaalhooldusega seotud isikuandmete töötlemisel andmete volitatud töötleja ja on kohustatud isikuandmete töötlemisel järgima vastutava töötleja juhiseid ning isikuandmete kaitse seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) 2016/679 füüsiliste isikute kaitse kohta isikuandmete töötlemisel ja selliste andmete vaba liikumise ning direktiivi 95/46/EÜ kehtetuks tunnistamise kohta (isikuandmete kaitse üldmäärus) (ELT L 119, 04.05.2016, lk 1–88) volitatud töötlejale kehtestatud nõudeid.
+
+(7²) Kriminaalhooldusühing ega selle liikmed ei tohi avaldada neile seoses kriminaalhooldusülesannete täitmisega teatavaks saanud asjaolusid ega andmeid, sealhulgas mistahes isikuandmeid ja isikute vahelisi suhteid puudutavaid andmeid. Saladuse hoidmise kohustus on tähtajatu.
+
 (8) Riik soodustab ja toetab eraühingute poolt kriminaalhoolduse teostamist ja nende liikmete väljaõpet.

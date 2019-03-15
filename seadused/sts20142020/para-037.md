@@ -9,3 +9,5 @@
 (4) Registri põhimääruse ja kasutamise korra kehtestab Vabariigi Valitsus määrusega.
 
 (5) Toetuse andmise ja kasutamise kohta registrisse kantud andmetel on õiguslik tähendus.
+
+(6) Registri vastutav ja volitatud töötleja määratakse registri põhimääruses.

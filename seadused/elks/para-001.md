@@ -14,4 +14,6 @@
 
 (5) Euroopa Liidu kodaniku perekonnaliikme suhtes kohaldatakse välismaalaste seaduse 2. peatüki 1. ja 2. jagu, arvestades käesolevas seaduses sätestatud erisusi.
 
+(5¹) Euroopa Liidu kodaniku perekonnaliikme suhtes kohaldatakse välismaalaste seaduse §-des 270–272 ja 279³ isikuandmete ning biomeetriliste andmete töötlemise, edastamise ja kogumise ning andmesubjekti õiguste piiramise kohta sätestatut.
+
 (6) Euroopa Liidu kodaniku suhtes kohaldatakse välismaalaste seaduses sätestatud välismaalase Eestisse kutsuja kohta sätestatut.

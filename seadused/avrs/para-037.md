@@ -22,6 +22,8 @@
 
 (9) Ebaõige kande parandab Notarite Koda omal algatusel või huvitatud isiku avalduse alusel.
 
+(9¹) Notarite Koda avab omal algatusel või huvitatud isiku avalduse alusel registrikaardi, kui registrikaart on jäänud volitatud töötleja poolt avamata ja volitatud töötleja ei saa seda ise avada.
+
 (10) [Kehtetu]
 
 (11) Abieluvararegistrisse kantud isikuandmete muutumise korral parandab kande Notarite Koda selle andmekogu andmete alusel, millesse need andmed on kantud põhiandmetena avaliku teabe seaduse tähenduses.

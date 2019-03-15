@@ -31,3 +31,5 @@
 (8) Käesoleva paragrahvi lõikes 6 sätestatud tingimustel rahuaja ametikohale nimetatud isik on kohustatud läbi tegema ametikohal nõutava sõjaväelise väljaõppe või omandama hariduse ühe aasta jooksul ametikohale nimetamise päevast arvates. Nõutava sõjaväelise väljaõppe läbi tegemata jätmisel või hariduse omandamata jätmisel viiakse tegevväelane endisele rahuaja ametikohale Kaitseväes või vabastatakse rahuaja ametikoha nõuetele mittevastavuse tõttu tegevteenistusest.
 
 (9) Määramata ajaga tegevteenistuses oleva kadeti ametikohale nimetamise käskkirjas näidatakse ära õppeasutuse nimetus, õpingute kestus ja õppekoha maksumus.
+
+(10) Kaitsevägi võib töödelda rahuaja ametikohale nimetatava isiku isikuandmeid, sealhulgas eriliiki isikuandmeid, et hinnata tema vastavust ametikoha nõuetele.

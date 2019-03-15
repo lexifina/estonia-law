@@ -26,6 +26,6 @@
 
 - 8) ruumide meditsiinitehnoloogia osa projekt, milles on andmed ruumide, sisseseade ja aparatuuri kohta;
 
-- 9) andmed andmekaitse järelevalve asutuses delikaatsete isikuandmete töötlemise registreerimise kohta;
+- 9) [Kehtetu]
 
 - 10) andmed tervise infosüsteemiga andmevahetuseks esitatavatele nõuetele vastamise kohta.

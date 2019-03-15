@@ -24,7 +24,7 @@
 
 (4) Registripidaja võib registri andmeid töödelda enda algatusel, kui ta avastab andmetes vea ja kui andmete töötlemine ei kahjustata kellegi õigusi. Registripidaja säilitab kõigi avastatud andmete töötlemise vigade ja enda tehtud paranduste andmeid.
 
-(5) Registripidaja on kohustatud säilitama temale kande tegemiseks esitatud andmeid ja dokumente kirjalikku taasesitamist võimaldavas vormis vähemalt kümme aastat vastava kande tegemisest arvates.
+(5) Registripidaja on kohustatud säilitama temale kande tegemiseks esitatud andmeid ja dokumente kirjalikku taasesitamist võimaldavas vormis kümme aastat vastava kande tegemisest arvates.
 
 (6) Registripidaja teeb registrikande ühe tööpäeva jooksul fondi osaku või aktsiaga tehtud tehingu arveldamisest arvates. Kui registripidamise ülesanne on antud edasi kolmandale isikule, kes ei korralda fondi osakute või aktsiate tehingute arveldamist, tuleb registrikanne teha ühe tööpäeva jooksul fondivalitsejalt sellekohase korralduse saamisest arvates.
 

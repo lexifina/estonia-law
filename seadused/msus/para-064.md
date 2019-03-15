@@ -12,4 +12,6 @@
 
 (2) Andmete registrisse kandja säilitab andmete registrisse kandmise aluseks olevad dokumendid iga ettevõtja kohta eraldi peetavas registritoimikus, välja arvatud teadete ja taotluste esitamisel Eesti teabevärava kaudu.
 
+(2¹) Andmete registrisse kandja säilitab isikuandmeid sisaldavaid andmete registrisse kandmise aluseks olevaid dokumente kuni kümme aastat alates loa kehtivuse lõppemisest ja seejärel kustutab need.
+
 (3) Registriandmete kehtetuks tunnistamisel kantakse registriandmete aluseks olnud dokumendid arhiivi, kus neid säilitatakse kümme aastat registriandmete kehtetuks tunnistamisest arvates. Arhiivi kantud registriandmetele tagab registripidaja juurdepääsu õigustatud huvi korral. Kehtetuks tunnistatud registriandmetele tagab registripidaja juurdepääsu registri veebilehelt ühe aasta jooksul nende kehtetuks tunnistamisest arvates.

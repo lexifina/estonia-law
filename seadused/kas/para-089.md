@@ -12,9 +12,11 @@
 
 (2¹) [Kehtetu]
 
-(2²) Isikuandmete kaitse seaduse § 12 kohaselt isikuandmete töötlemiseks vajalik nõusolek võib sisalduda ka tüüptingimustes.
+(2²) [Kehtetu]
 
-(2³) Tüüptingimusele, millega krediidiasutus või krediidiasutusega samasse konsolideerimisgruppi kuuluv finantseerimisasutus jätab endale õiguse käesoleva paragrahvi lõikes 2² nimetatud tüüptingimust muuta, kohaldatakse võlaõigusseaduse § 43 lõikes 2 sätestatut. Tüüptingimuse muutmist peetakse andmesubjekti suhtes ebamõistlikuks eelkõige juhul, kui muudatusega antakse krediidiasutusele või krediidiasutusega samasse konsolideerimisgruppi kuuluvale finantseerimisasutusele õigus töödelda isikuandmeid ulatuses, mida andmesubjekt ei võinud lepingu eesmärki arvestades mõistlikult oodata.
+(2³) [Kehtetu]
+
+(2⁴) Kui krediidiasutused kasutavad automatiseeritud otsuseid, sealhulgas profiilianalüüse, oma juriidiliste kohustuste või avalikes huvides oleva ülesande täitmiseks, siis on neil õigus Euroopa Parlamendi ja nõukogu määruse (EL) 2016/679 füüsiliste isikute kaitse kohta isikuandmete töötlemisel ja selliste andmete vaba liikumise ning direktiivi 95/46/EÜ kehtetuks tunnistamise kohta (isikuandmete kaitse üldmäärus) (ELT L 119, 04.05.2016, lk 1–88) artikli 13 lõike 2 punkti f ja artikli 14 lõike 2 punkti g kohaldamisel kirjeldada automatiseeritud otsuste, sealhulgas profiilianalüüsi kasutatavat loogikat üksnes üldistatud kujul ja ulatuses, mis ei sea ohtu vastava juriidilise kohustuse või avalikes huvides oleva ülesande sisulist täitmist.
 
 (3) Igal kliendil on õigus tutvuda kõikide käesoleva seaduse järgi kohustuslikule avaldamisele kuuluvate andmetega ja krediidiasutus on kohustatud kliendi nõudmisel need temale avaldama.
 

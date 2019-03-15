@@ -1,5 +1,7 @@
 # § 57. Sordiregistri asutamine ja selle tegevuse korraldamine
 
-(1) Sordiregister (edaspidi register) on riigi infosüsteemi kuuluv Vabariigi Valitsuse asutatud andmekogu. Registri põhimääruse kehtestab Vabariigi Valitsus.
+(1) Sordiregistri (edaspidi register) asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja on Põllumajandusamet.
+(2) Registri eesmärk on tagada sordi säilitamine, kaitsealuse sordi omaniku õiguste kaitse ja tõhus järelevalve käesolevas seaduses sätestatud nõuete täitmise üle.
+
+(3) Registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja määratakse registri põhimääruses.
