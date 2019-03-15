@@ -1,3 +1,3 @@
-# § 40.
+# § 40. Ühistupanga asutamiskoosoleku pädevus
 
 [Kehtetu]
