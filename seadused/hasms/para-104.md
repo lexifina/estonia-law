@@ -1,3 +1,3 @@
-# § 104.
+# § 104. Eurodes väljendatud summad
 
 [Kehtetu]
