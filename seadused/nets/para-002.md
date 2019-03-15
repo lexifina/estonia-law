@@ -18,4 +18,6 @@ Seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 8) seire – tervisealaste andmete, sealhulgas nakkushaiguste epidemioloogiliste uuringute ja nakatumise riskitegurite andmete süstemaatiline kogumine, analüüsimine, tõlgendamine ja levitamine nakkushaiguste leviku ennetamise ning tõrje eesmärgil;
 
-- 9) haiguspuhang – tavapärast haigestumise taset ületav ühise nakkusallika või levikufaktoriga seotud teatud ajavahemikus esinev nakkushaigusjuhtude arv.
+- 9) haiguspuhang – tavapärast haigestumise taset ületav ühise nakkusallika või levikufaktoriga seotud teatud ajavahemikus esinev nakkushaigusjuhtude arv;
+
+- 10) doonorivere säilitusproov – doonorivere proov, mis on võetud veredoosist.

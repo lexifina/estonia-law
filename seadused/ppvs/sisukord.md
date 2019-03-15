@@ -24,7 +24,9 @@
 
 2². peatükk PÄRING SIDEETTEVÕTJALE, JÄLITUSTOIMINGUD JA SALAJANE KOOSTÖÖ
 
-3. peatükk POLITSEI ANDMEKOGUD
+2³. peatükk ISIKU TAUSTAKONTROLL
+
+3. peatükk ANDMEKOGUD
 
 - 1. jagu Politsei andmekogu
 

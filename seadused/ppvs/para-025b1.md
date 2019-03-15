@@ -1,6 +1,6 @@
 # § 25¹. Riigipiiri valvamise korraldamise andmekogu
 
-(1) Valdkonna eest vastutav minister asutab andmekogu riigipiiri valvamise, piirirežiimi tagamise ning piiriolukorrast ülevaate saamise, sealhulgas piirirahu hoidmise eesmärgil, et avastada ebaseaduslikke piiriületusi, tuvastada objekte, planeerida riigipiiri valvamiseks vajalikku ressurssi ning tõkestada piiriülest kuritegevust. Andmekogus töödeldakse riigipiiri valvamisega seotud andmeid.
+(1) Valdkonna eest vastutav minister asutab andmekogu reageeriva ressursi planeerimiseks ja haldamiseks ning riigipiiri valvamise, piirirežiimi tagamise ning piiriolukorrast ülevaate saamise, sealhulgas piirirahu hoidmise eesmärgil, et avastada ebaseaduslikke piiriületusi, tuvastada objekte ning tõkestada piiriülest kuritegevust.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud andmekogusse kantakse:
 
@@ -10,7 +10,11 @@
 
 - 3) riigipiiri valvamise tehniliste seire- ja valveseadmete seireinfo;
 
-- 4) riigipiiri valvamist takistava või piirirahu häiriva tegevuse andmed.
+- 4) riigipiiri valvamist takistava või piirirahu häiriva tegevuse andmed;
+
+- 5) reageeriva ressursi andmed;
+
+- 6) reageeriva ressursi haldamisega seotud andmed.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 

@@ -4,7 +4,7 @@
 
 (2) Politsei teavitab muid asutusi nende pädevuses teadaolevast ohust või korrarikkumisest ning teeb ettepaneku pädevale haldusorganile rakendada riikliku järelevalve meetmeid, ohu tõrjet või selgitada välja korrarikkumine. Politseil on õigus saada pädevalt haldusorganilt teavet rakendatud meetmete kohta.
 
-(2¹) Käesoleva paragrahvi lõikes 2 sätestatud ülesande täitmisel on politseil õigus pädevale asutusele edastada vajalikus ulatuses isikuandmeid, sealhulgas delikaatseid isikuandmeid.
+(2¹) Käesoleva paragrahvi lõikes 2 sätestatud ülesande täitmisel on politseil õigus pädevale asutusele edastada vajalikus ulatuses isikuandmeid, sealhulgas eriliiki isikuandmeid.
 
 (3) Politseiametnik võib sundkasutusse võtta seadmeid ja abivahendeid, kui see on vältimatult vajalik otsingu- või päästetööks sise- ja territoriaalmeres, majandusvööndis, Peipsi, Lämmi- ja Pihkva järvel või muus piiriveekogus ning muud võimalused asja sundkasutamiseks puuduvad või oleksid ebamõistlikult koormavad.
 

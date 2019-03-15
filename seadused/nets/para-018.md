@@ -20,7 +20,7 @@
 
 (3) Nakkushaiguste rahvusvahelises tõrjes osalemisel on volitatud asutus Terviseamet, kes käitleb Haiguste Ennetamise ja Tõrje Euroopa Keskuse varajase teavitamise ja reageerimise süsteemi Eestis.
 
-(4) Terviseamet on Maailma Terviseorganisatsiooni ja Euroopa Komisjoni volitatud kontaktasutus bioloogiliste ohutegurite osas seoses rahvusvaheliste sanitaar-meditsiiniliste eeskirjade rakendamisega.
+(4) Terviseamet on Maailma Terviseorganisatsiooni ja Euroopa Komisjoni volitatud kontaktasutus bioloogiliste ohutegurite osas seoses rahvusvaheliste tervise-eeskirjade rakendamisega.
 
 (5) Terviseamet osaleb pädeva asutusena Maailma Terviseorganisatsiooni ning Haiguste Ennetamise ja Tõrje Euroopa Keskuse haigusspetsiifilises epidemioloogilises tegevuses, sealhulgas rahvusvahelistes haiguste tõrje programmides, täites nakkushaiguste asjakohastes uuringuvaldkondades riikliku referentlabori rolli.
 

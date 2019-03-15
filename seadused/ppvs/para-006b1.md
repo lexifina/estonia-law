@@ -6,7 +6,7 @@
 
 - 2) avaliku teabe seaduse § 35 lõike 1 punktides 5¹ ja 5² sätestatud teabele või
 
-- 3) Politsei- ja Piirivalveameti ametnike ja töötajate delikaatsetele isikuandmetele.
+- 3) Politsei- ja Piirivalveameti ametnike ja töötajate eriliiki isikuandmetele.
 
 (2) Politsei- ja Piirivalveameti struktuuriüksuse juhi ametikohal teenistuses olev ametnik peab vastama ametniku kutsesobivusnõuetele.
 

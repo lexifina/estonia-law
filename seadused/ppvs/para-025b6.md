@@ -12,4 +12,4 @@
 
 (2) Broneeringuinfo kolmandale riigile edastamise korral teavitatakse iga kord broneeringuinfo üksuse andmekaitseametnikku.
 
-(3) Broneeringuinfo edastamise korral isikuandmete kaitse seaduse § 50 lõike 2 alusel teavitatakse viivitamata Andmekaitse Inspektsiooni.
+(3) Broneeringuinfo edastamise korral isikuandmete kaitse seaduse § 46 lõike 2 alusel teavitatakse viivitamata Andmekaitse Inspektsiooni.

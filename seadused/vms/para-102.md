@@ -1,6 +1,6 @@
 # § 102. Viisaregister
 
-(1) Viisaregister on Vabariigi Valitsuse asutatud andmekogu. Andmekogu pidamise põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+(1) Viisaregistri asutab Vabariigi Valitsus ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Viisaregistri pidamise eesmärk on tagada avalik kord ja riigi julgeolek välismaalaste Eestis ajutise viibimise seaduslike aluste ja tingimuste andmete töötlemise kaudu.
 
@@ -13,3 +13,7 @@
 (6) Politsei- ja Piirivalveamet võib avalikul veebilehel võimaldada kontrollida viisa kehtivust, avaldamata seejuures välismaalase isikuandmeid.
 
 (7) Viisaregister on seotud Euroopa Liidu ühtse viisainfosüsteemiga vastavalt Euroopa Liidu õigusaktides sätestatule.
+
+(8) Andmekogu vastutav töötleja on Politsei- ja Piirivalveamet ning volitatud töötleja määratakse andmekogu põhimääruses.
+
+(9) Andmekogusse kantavate andmete koosseis ja nende säilitamise tähtaeg määratakse andmekogu põhimääruses.

@@ -13,3 +13,5 @@
 (3) Registri pidamise põhimääruse kinnitab Vabariigi Valitsus.
 
 (4) Registri kasutamise korra kehtestab valdkonna eest vastutav minister.
+
+(5) Registri vastutav ja volitatud töötleja määratakse registri põhimääruses.
