@@ -1,3 +1,3 @@
-# § 141⁶.
+# § 141⁶. Eurode arvestus
 
 [Kehtetu]
