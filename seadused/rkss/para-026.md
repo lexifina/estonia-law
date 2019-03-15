@@ -1,3 +1,3 @@
-# § 26.
+# § 26. Kriminaalkoodeksi muutmine
 
-[Käesolevast tekstist välja jäetud]
+[Käesolevast tekstist välja jäetud.]
