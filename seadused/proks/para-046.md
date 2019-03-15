@@ -1,3 +1,3 @@
-# § 46.
+# § 46. Abiprokuröri teenistusest vabastamine
 
 [Kehtetu]

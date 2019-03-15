@@ -1,3 +1,3 @@
-# § 23.
+# § 23. Lisatasu juhendamise eest
 
 [Kehtetu]
