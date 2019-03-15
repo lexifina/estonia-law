@@ -1,3 +1,3 @@
-# § 23.
+# § 23. Tähtaeg puuduste kõrvaldamiseks
 
 [Kehtetu]
