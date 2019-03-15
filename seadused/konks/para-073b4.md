@@ -1,3 +1,3 @@
-# § 73⁴.
+# § 73⁴. Menetlus
 
 [Kehtetu]
