@@ -1,3 +1,3 @@
-# § 22¹.
+# § 22¹. Väljasaatmislaager
 
 [Kehtetu]

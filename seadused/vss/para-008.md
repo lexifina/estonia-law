@@ -1,3 +1,3 @@
-# § 8.
+# § 8. Lahkumisettekirjutuse sundtäitmise tähtajad
 
 [Kehtetu]
