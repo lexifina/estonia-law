@@ -1,3 +1,3 @@
-# § 56.
+# § 56. Prokuröride atesteerimine
 
 [Kehtetu]

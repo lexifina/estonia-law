@@ -1,3 +1,3 @@
-# § 20.
+# § 20. Abiprokuröri õppeteenistus ja katseaeg
 
 [Kehtetu]
