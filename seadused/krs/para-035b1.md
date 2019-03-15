@@ -1,3 +1,3 @@
-# § 35¹.
+# § 35¹. Kohtu eelteade
 
 [Kehtetu]

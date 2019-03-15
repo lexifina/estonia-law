@@ -1,3 +1,3 @@
-# § 67.
+# § 67. Kinnistusregistriosa ümberkirjutamine
 
 [Kehtetu]

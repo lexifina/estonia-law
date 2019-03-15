@@ -1,3 +1,3 @@
-# § 69¹.
+# § 69¹. Vastulause kohtunikuabi otsuse peale
 
 [Kehtetu]

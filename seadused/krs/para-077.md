@@ -1,3 +1,3 @@
-# § 77.
+# § 77. Kinnistusraamatu hoidmine
 
 [Kehtetu]

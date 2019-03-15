@@ -1,3 +1,3 @@
-# § 61.
+# § 61. Kande parandamine enne allakirjutamist
 
 [Kehtetu]

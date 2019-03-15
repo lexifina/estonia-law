@@ -1,3 +1,3 @@
-# § 62.
+# § 62. Kande parandamine pärast allakirjutamist
 
 [Kehtetu]

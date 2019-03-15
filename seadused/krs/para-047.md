@@ -1,3 +1,3 @@
-# § 47.
+# § 47. Kinnistamisotsuse tegemine
 
 [Kehtetu]
