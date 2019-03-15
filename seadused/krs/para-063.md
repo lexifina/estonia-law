@@ -1,3 +1,3 @@
-# § 63.
+# § 63. Ebaõige kinnistamisotsus
 
 [Kehtetu]

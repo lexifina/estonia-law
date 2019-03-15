@@ -1,3 +1,3 @@
-# § 45.
+# § 45. Puudutatud isikud
 
 [Kehtetu]

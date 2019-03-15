@@ -1,3 +1,3 @@
-# § 21.
+# § 21. Hoonestusõiguse kandmine kinnistusraamatusse
 
 [Kehtetu]

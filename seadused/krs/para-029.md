@@ -1,3 +1,3 @@
-# § 29.
+# § 29. Märke õiguslik tagajärg
 
 [Kehtetu]

@@ -1,3 +1,3 @@
-# § 77².
+# § 77². Elektroonilise kinnistusraamatu pidamine ja paiknemine
 
 [Kehtetu]
