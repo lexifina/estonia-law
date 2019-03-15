@@ -1,8 +1,8 @@
 # § 52. Töövõimetusleht
 
-(1) Töövõimetusleht on kindlustatud isiku ajutist töövõimetust ja töö- või teenistuskohustuste täitmisest vabastatust tõendav dokument, mille kirjutab kindlustatud isikule välja teda raviv arst või hambaarst või teenust osutav ämmaemand elektroonilisel kujul ja mis edastatakse töövõimetuslehe lõpetamisel viivitamata X-tee liidese kaudu ravikindlustuse andmekogusse.
+(1) Töövõimetusleht on kindlustatud isiku ajutist töövõimetust ja töö- või teenistuskohustuste täitmisest vabastatust tõendav dokument, mille kirjutab kindlustatud isikule välja teda raviv arst või hambaarst või teenust osutav ämmaemand elektroonilisel kujul ja mis edastatakse töövõimetuslehe lõpetamisel viivitamata X-tee liidese kaudu haigekassa andmekogusse.
 
-(1¹) Töövõimetuslehe võib välja kirjutada paberil, kui tehnilistel põhjustel ei ole võimalik andmeid X-tee liidese kaudu ravikindlustuse andmekogusse edastada. Sellisel juhul edastab töövõimetuslehe väljakirjutaja töövõimetuslehe andmed ravikindlustuse andmekogusse X-tee liidese kaudu esimesel võimalusel.
+(1¹) Töövõimetuslehe võib välja kirjutada paberil, kui tehnilistel põhjustel ei ole võimalik andmeid X-tee liidese kaudu haigekassa andmekogusse edastada. Sellisel juhul edastab töövõimetuslehe väljakirjutaja töövõimetuslehe andmed haigekassa andmekogusse X-tee liidese kaudu esimesel võimalusel.
 
 (2) Töövõimetuslehe väljakirjutamise õigus on perearsti nimistu alusel tegutseval perearstil, tegevusluba omaval eriarstil, hambaarstil ja ämmaemandal ning eriarstiabi tegevusluba omava tervishoiuteenuse osutaja juures töötaval arstil (välja arvatud kiirabi osutamisel), hambaarstil ja ämmaemandal. Töövõimetuslehe väljakirjutaja vastutab ajutise töövõimetuse kindlustusjuhtumi õigesti määramise ja ajutise töövõimetuse põhjendatuse eest.
 

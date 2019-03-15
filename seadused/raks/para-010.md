@@ -1,8 +1,8 @@
 # § 10. Registrisse kantud füüsilisest isikust ettevõtja kindlustuskaitse kestus
 
-(1) Käesoleva seaduse § 5 lõikes 3 nimetatud isiku kindlustuskaitse tekib äriregistrisse või maksukohustuslaste registrisse kandmisest arvestatava neljateistkümnepäevase ooteaja möödumisel. Isiku ravikindlustuse andmekogusse kandmiseks vajalikud andmed on haigekassale kohustatud esitama Tartu Maakohtu registriosakonna keskandmebaasi pidaja või Maksu- ja Tolliamet seitsme kalendripäeva jooksul, alates äriregistrisse või maksukohustuslaste registrisse kandmisest.
+(1) Käesoleva seaduse § 5 lõikes 3 nimetatud isiku kindlustuskaitse tekib äriregistrisse või maksukohustuslaste registrisse kandmisest arvestatava neljateistkümnepäevase ooteaja möödumisel. Isiku haigekassa andmekogusse kandmiseks vajalikud andmed on haigekassale kohustatud esitama Tartu Maakohtu registriosakonna keskandmebaasi pidaja või Maksu- ja Tolliamet seitsme kalendripäeva jooksul, alates äriregistrisse või maksukohustuslaste registrisse kandmisest.
 
-(2) Kui ravikindlustuse andmekogusse kindlustuskaitse algamise kande tegemiseks vajalikud andmed esitatakse haigekassale isiku kehtiva kindlustuskaitse ajal, jätkub kindlustuskaitse uuel alusel ilma katkemiseta.
+(2) Kui haigekassa andmekogusse kindlustuskaitse algamise kande tegemiseks vajalikud andmed esitatakse haigekassale isiku kehtiva kindlustuskaitse ajal, jätkub kindlustuskaitse uuel alusel ilma katkemiseta.
 
 (3) Käesoleva seaduse § 5 lõikes 3 nimetatud isiku kindlustuskaitse lõpeb kahe kuu möödumisel kustutamiskande tegemisest äriregistris või maksukohustuslaste registris. Tartu Maakohtu registriosakonna keskandmebaasi pidaja ning Maksu- ja Tolliamet on kohustatud teatama haigekassale käesoleva seaduse § 5 lõikes 3 nimetatud isiku tegevuse lõpetamisest kümne kalendripäeva jooksul, arvates kustutamiskande tegemisest.
 
