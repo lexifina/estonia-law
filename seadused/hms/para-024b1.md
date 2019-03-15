@@ -1,3 +1,3 @@
-# § 24¹.
+# § 24¹. Kinnitamine tunnistusega (apostille)
 
 [Kehtetu]
