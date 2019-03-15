@@ -1,3 +1,3 @@
-# § 42.
+# § 42. Valdkonnaspetsiifiliselt reguleeritavad sideteenuse turud
 
 [Kehtetu]

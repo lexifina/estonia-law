@@ -1,3 +1,3 @@
-# § 83.
+# § 83. Universaalteenuse makse määr
 
 [Kehtetu]
