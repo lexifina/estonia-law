@@ -12,6 +12,8 @@
 
 - 5) ettevõtja andmed, kes taotleb puidukuivati või käesoleva seaduse § 45 lõikes 2 nimetatud ettevõtte nõuetele vastavaks tunnistamist;
 
-- 6) taimede paljundamise ja sordikaitse seaduse alusel esitatud andmed.
+- 6) taimede paljundamise ja sordikaitse seaduse alusel esitatud andmed;
+
+- 7) geneetiliselt muundatud organismide keskkonda viimise seaduse alusel esitatud andmed.
 
 (2) Käesoleva paragrahvi lõike 1 punktis 6 nimetatud andmed kultiveerimismaterjali tarnija kohta esitab Põllumajandusametile Keskkonnaamet.
