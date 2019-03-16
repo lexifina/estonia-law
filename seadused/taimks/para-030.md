@@ -10,6 +10,8 @@
 
 - 1) taimekaitseseaduse alusel majandustegevusteate esitanud ettevõtjad;
 
-- 2) taimede paljundamise ja sordikaitse seaduse alusel majandustegevusteate esitanud või tegevusloa saanud ettevõtjad.
+- 2) taimede paljundamise ja sordikaitse seaduse alusel majandustegevusteate esitanud või tegevusloa saanud ettevõtjad;
+
+- 3) geneetiliselt muundatud organismide keskkonda viimise seaduse alusel majandustegevusteate esitanud ettevõtjad.
 
 (5) Taimetervise registrile kohaldatakse majandustegevuse seadustiku üldosa seaduses registri kohta sätestatut, arvestades käesolevas seaduses sätestatud erisusi.

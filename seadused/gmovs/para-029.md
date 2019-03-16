@@ -14,6 +14,6 @@
 
 - 3) keskkonnariski hindamise teavet.
 
-(5) Koolituse läbimist tõendavate tunnistuste ja nende andmise aluseks olnud dokumentide andmeid säilitab Põllumajandusamet andmekogus kümme aastat geneetiliselt muundatud põllukultuuri käitlemiseks taotluse esitamise päevast arvates.
+(5) Põllumajandusamet säilitab koolituse läbimist tõendavate tunnistuste ja nende andmise aluseks olnud dokumentide andmeid taimetervise registris viis aastat tunnistuste kehtivuse lõppemise päevast arvates.
 
 (6) Käitleja peab käitlemise nõuete täitmise üle täpset arvestust. Käitlemisega ja sellest teavitamisega seotud dokumente säilitatakse vähemalt kümme aastat.

@@ -12,4 +12,4 @@
 
 (6) Geneetiliselt muundatud põllukultuuri käitlemine (edaspidi käitlemine) on käesoleva seaduse tähenduses Euroopa Liidu turustamisloa alusel geneetiliselt muundatud põllukultuuri kasvatamine, vedu või ladustamine.
 
-(7) Geneetiliselt muundatud põllukultuuri käitleja (edaspidi käitleja) on geneetiliselt muundatud põllukultuuride asukohtade ja käitlejate andmekogusse kantud füüsilisest isikust ettevõtja või juriidiline isik, kes käesoleva seaduse tähenduses kasvatab, veab või ladustab Euroopa Liidus turustamisloa alusel kasvatamiseks lubatud geneetiliselt muundatud põllukultuure.
+(7) Geneetiliselt muundatud põllukultuuri käitleja (edaspidi käitleja) on füüsilisest isikust ettevõtja või juriidiline isik, kes käesoleva seaduse tähenduses kasvatab, veab või ladustab Euroopa Liidus turustamisloa alusel kasvatamiseks lubatud geneetiliselt muundatud põllukultuure.
