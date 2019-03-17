@@ -1,6 +1,6 @@
 # § 83. Hääletamise kord
 
-(1) Üks minut enne hääletamist annab istungi juhataja sellest Riigikogu liikmetele märku Riigikogu ruumidesse edastatava signaaliga.
+(1) Kaks minutit enne hääletamist annab istungi juhataja sellest Riigikogu liikmetele märku Riigikogu ruumidesse edastatava signaaliga.
 
 (2) Enne hääletamist võib alatise komisjoni või fraktsiooni esimees või aseesimees nõuda kuni 10-minutist vaheaega.
 

@@ -4,7 +4,7 @@
 
 - 1) nõustada Riigikogu, tema organeid ja Riigikogu liikmeid õigusloome alal ning Riigikogu muude ülesannete täitmisel;
 
-- 2) teenindada Riigikogu, korraldada tema asjaajamist ning luua Riigikogule tema ülesannete täitmiseks vajalikud tingimused;
+- 2) teenindada Riigikogu, korraldada tema dokumendihaldust ning luua Riigikogule tema ülesannete täitmiseks vajalikud tingimused;
 
 - 3) osutada Riigikogule kaasabi suhtlemisel teiste riigiorganitega ja avalikkusega, samuti korraldada Riigikogu välissuhtlemist;
 

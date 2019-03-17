@@ -4,11 +4,11 @@
 
 (2) Istungi juhataja võib anda väljaspool järjekorda võimaluse esitada küsimusi ka kohapeal registreerunud Riigikogu liikmetele.
 
-(3) Küsimuse esitamiseks annab istungi juhataja aega ühe minuti.
+(3) Küsimuse esitamiseks annab istungi juhataja aega kaks minutit.
 
 (4) Küsimus peab olema lühike ja võimaldama lühikest vastust.
 
-(5) Vastamiseks annab istungi juhataja aega kaks minutit.
+(5) Vastamiseks annab istungi juhataja aega kolm minutit.
 
 (6) Pärast vastamist võib istungi juhataja anda küsijale võimaluse esitada täpsustavaid küsimusi.
 

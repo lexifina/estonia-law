@@ -1,6 +1,6 @@
-# § 117. Ametiisiku ametisse nimetamist või ametist vabastamist, nõukogu liikmete nimetamist, Riigikogu eri-, uurimis- või probleemkomisjoni liikmete või asendusliikmete vahetamist ning Riigikogu välisdelegatsioonide moodustamist käsitleva Riigikogu otsuse eelnõu menetlemise erisused
+# § 117. Ametiisiku ametisse nimetamist või ametist vabastamist, nõukogu liikmete nimetamist ning Riigikogu välisdelegatsioonide moodustamist käsitleva Riigikogu otsuse eelnõu menetlemise erisused
 
-(1) Ametiisiku ametisse nimetamist või ametist vabastamist, nõukogu liikmete nimetamist, Riigikogu eri-, uurimis- või probleemkomisjoni liikmete või asendusliikmete vahetamist ning Riigikogu välisdelegatsioonide moodustamist käsitlevat Riigikogu otsuse eelnõu arutatakse ühel lugemisel. Eelnõu menetlemine toimub käesoleva peatüki 2. ja 3. jao sätete kohaselt käesolevas paragrahvis ettenähtud erisustega.
+(1) Ametiisiku ametisse nimetamist või ametist vabastamist, nõukogu liikmete nimetamist ning Riigikogu välisdelegatsioonide moodustamist käsitlevat Riigikogu otsuse eelnõu arutatakse ühel lugemisel. Eelnõu menetlemine toimub käesoleva peatüki 2. ja 3. jao sätete kohaselt käesolevas paragrahvis ettenähtud erisustega.
 
 (2) Kui otsuse-eelnõu on esitanud organ, kelle ettepanekuõigus tuleneb Eesti Vabariigi põhiseadusest või seadusest, siis eelnõule muudatusettepanekuid ei esitata. Muudel juhtudel määrab Riigikogu juhatus muudatusettepanekute esitamise tähtaja eelnõu menetlusse võtmisel. Muudatusettepanekuid võivad esitada üksnes fraktsioonid.
 

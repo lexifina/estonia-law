@@ -6,7 +6,7 @@
 
 (3) Eelnõu võetakse teiseks lugemiseks päevakorda Vabariigi Valitsuse määratud ajal, kuid mitte varem kui ülejärgmisel päeval pärast eelnõu vastuvõtmise usaldusküsimusega sidumist.
 
-(4) Eelnõu teisel lugemisel esineb ettekandega Vabariigi Valitsuse esindaja.
+(4) Eelnõu teisel lugemisel esineb ettekandega Vabariigi Valitsuse esindaja. Riigikogu liige võib ettekandjale esitada kuni kaks suulist küsimust.
 
 (5) Eelnõu teisel lugemisel avatakse läbirääkimised, mille käigus esinevad sõnavõttudega oma arvamust avaldada soovivad Riigikogu liikmed, komisjonide ja fraktsioonide esindajad.
 
