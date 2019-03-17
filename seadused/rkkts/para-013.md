@@ -8,6 +8,8 @@
 
 - 2) määrab Riigikogu alatiste komisjonide liikmete arvu ning fraktsioonidele kuuluvate kohtade arvu alatises komisjonis, määrab alatisse komisjoni fraktsiooni mittekuuluva Riigikogu liikme ning kinnitab alatiste komisjonide koosseisud ja muudatused nendes, vajaduse korral kehtestab üldised juhised komisjonide töökorralduse ning tegevusvaldkondade kohta;
 
+- 2¹) määrab Riigikogu eri-, uurimis- ja probleemkomisjonide liikmete arvu, lähtudes käesoleva seaduse §-des 19–21 nimetatud otsuses sätestatust, ning kinnitab nimetatud komisjonide koosseisud ja muudatused nendes;
+
 - 3) registreerib Riigikogu fraktsioonid ning muudatused fraktsioonide koosseisus;
 
 - 4) võtab eelnõusid Riigikogu menetlusse ning määrab neile juhtivkomisjone;

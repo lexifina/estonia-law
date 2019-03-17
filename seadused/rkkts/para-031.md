@@ -8,6 +8,10 @@ Riigikogu komisjoni esimehe või aseesimehe volitused lõpevad:
 
 - 3) tema Riigikogu liikme volituste peatumisega Vabariigi Valitsuse liikmeks nimetamise korral;
 
+- 3¹) tema Riigikogu liikme volituste peatamisega seoses lapsehoolduse või ajutise töövõimetusega;
+
+- 3²) tema asumisega teise alatise komisjoni liikmeks;
+
 - 4) tema tagasiastumisega;
 
 - 5) tema tagasikutsumisega.

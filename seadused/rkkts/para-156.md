@@ -2,7 +2,7 @@
 
 (1) Vabariigi Valitsus võib esitada Riigikogule arutamiseks oma tegevuskava.
 
-(2) Riigikogu esimees määrab valitsuse esitatud tegevuskava läbivaatamiseks ning selle kohta ettekande koostamiseks juhtivkomisjoni.
+(2) Riigikogu juhatus määrab valitsuse esitatud tegevuskava läbivaatamiseks ning selle kohta ettekande koostamiseks juhtivkomisjoni.
 
 (3) Tegevuskava arutelu võetakse päevakorda juhtivkomisjoni ettepanekul.
 

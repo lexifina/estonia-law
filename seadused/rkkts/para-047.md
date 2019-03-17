@@ -10,7 +10,7 @@
 
 - kell 13.30–15.00 – Euroopa Liidu asjade komisjoni, eri-, uurimis- ja probleemkomisjonide töö
 
-- kell 15.00 algab Riigikogu istung, millel vastatakse arupärimistele. Pärast kõigile päevakorras olevatele arupärimistele vastamist järgneb Riigikogu liikmete vaba mikrofon, mis kestab kuni kõnesoovide ammendumiseni. Kui Riigikogu istungi päevakorda arupärimistele vastamist ei ole kavandatud, algab pärast täiskogu töönädala päevakorra kinnitamist Riigikogu liikmete vaba mikrofon, mis kestab kuni kõnesoovide ammendumiseni;
+- kell 15.00–24.00 – Riigikogu istung, mis algab täiskogu töönädala päevakorra kinnitamisega. Pärast päevakorra ammendumist järgneb Riigikogu liikmete vaba mikrofon, mis kestab kuni kõnesoovide ammendumiseni, kuid mitte kauem kui kella 24.00-ni;
 
 - 2) teisipäev:
 
@@ -24,9 +24,9 @@
 
 - kell 9.00–12.00 – fraktsioonide töö
 
-- kell 13.00–14.00 – infotund
+- kell 12.00–14.00 – infotund
 
-- kell 14.00 algab Riigikogu istung, mis kestab kuni päevakorra ammendumiseni Vabariigi Valitsuse poolt esitatud eelnõude osas, kuid mitte kauem kui neljapäevase istungi alguseni;
+- kell 14.00 algab Riigikogu istung, mis kestab kuni päevakorra ammendumiseni, kuid mitte kauem kui neljapäevase istungi alguseni;
 
 - 4) neljapäev:
 

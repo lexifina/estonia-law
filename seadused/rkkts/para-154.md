@@ -1,6 +1,8 @@
 # § 154. Vabariigi Valitsusele tehtavat ettepanekut sisaldava Riigikogu otsuse eelnõu ning Riigikogu avalduse, deklaratsiooni ja pöördumise eelnõu menetlemine
 
-(1) Fraktsioonid ja komisjonid võivad esitada Riigikogu otsuse eelnõusid, mis sisaldavad ettepanekuid Vabariigi Valitsusele. Riigikogu avalduse, deklaratsiooni ja pöördumise eelnõu võib esitada vähemalt viiendik Riigikogu koosseisust.
+(1) Fraktsioonid ja komisjonid võivad esitada Riigikogu otsuse eelnõusid, mis sisaldavad ettepanekuid Vabariigi Valitsusele.
+
+(1¹) Riigikogu avalduse, deklaratsiooni ja pöördumise eelnõu võib esitada vähemalt viiendik Riigikogu koosseisust.
 
 (2) Eelnõu antakse üle, vormistatakse ja võetakse menetlusse käesoleva seaduse §-des 91, 92 ja 93 ettenähtut järgides. Eelnõu menetlusse võtmisel määrab Riigikogu juhatus eelnõule muudatusettepanekute esitamise tähtaja ning juhtivkomisjoni. Muudatusettepanekuid võivad esitada üksnes fraktsioonid ja komisjonid.
 
