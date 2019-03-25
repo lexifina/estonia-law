@@ -17,3 +17,5 @@
 (8) Käesoleva paragrahvi lõikes 1 nimetatud kohustust ei rakendata oktaaniarvuga 98 bensiini ega kütuse puhul, mis on võetud kasutusele vedelkütusevaru seaduse § 5 lõikes 5 nimetatud vedelkütusevaru uuendamisel või § 7 lõikes 2 nimetatud korralduse alusel.
 
 (9) Käesoleva paragrahvi lõikes 1 nimetatud bensiini, diislikütuse ja biokütuse koguenergias peab alates 2019. aasta 1. jaanuarist olema teise põlvkonna biokütuse osakaal vähemalt 0,5 protsenti ja esimese põlvkonna biokütuse osakaal ei tohi olla üle 7 protsendi.
+
+(10) Käesoleva paragrahvi lõikes 1 nimetatud biokütuse koguenergia osakaalu tarbimisse lubatud bensiinis või diislikütuses võib tarnija osaliselt või täielikult täita käesoleva seaduse §-s 2⁴ nimetatud aruande esitamise aastal lõpptarbimisse antud biometaani koguenergia statistikaga. Tarnija võib sõlmida biometaani lõpptarbimisse andnud teise tarnija või muu isikuga kokkuleppe lõpptarbimisse antud biometaani koguenergia statistiliseks ülekandmiseks. Kokkuleppes märgitakse muu hulgas biometaani statistiliselt ülekantud koguenergia. Kokkulepe esitatakse Keskkonnaametile koos käesoleva seaduse § 2⁴ lõikes 1 nimetatud aruandega.
