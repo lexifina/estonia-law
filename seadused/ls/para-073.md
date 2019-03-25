@@ -8,6 +8,8 @@
 
 (4) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse või mittevastavuse kohta teeb otsuse Maanteeamet või käesoleva seaduse § 191 lõikes 1 nimetatud äriühing, kellega Maanteeamet on sõlminud halduslepingu.
 
+(4¹) Eestis kehtib liiklusregistris registreeritud mootorsõidukile ja selle haagisele teises Euroopa Liidu liikmesriigis tehtud tehnonõuetele vastavuse kontrolli tulemus, kui kontrolli on teinud käesoleva seaduse § 191 lõikes 1¹ nimetatud tehnonõuetele vastavust kontrolliv isik ja kui kontrolli tulemus on kantud liiklusregistrisse.
+
 (5) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrolli kulud hüvitab sõiduki omanik, valdaja või vastutav kasutaja käesoleva paragrahvi lõike 12¹ alusel kehtestatud piirmäärades. Käesoleva paragrahvi lõike 12¹ alusel piirmäärade kehtestamisel tuleb arvestada, et tehnonõuetele vastavuse kontrolliga tegelev äriühing suudaks katta osutatava teenusega seotud otsekulud, kapitalikulu ja proportsionaalse osa üldkuludest ning teeniks mõistlikku ärikasumit.
 
 (6) Tehnonõuetele vastavuse kontrollis tuvastatakse mootorsõiduki või selle haagise vastavus või mittevastavus kehtivatele tehnonõuetele ning vastavuse korral määratakse sõiduki järgmise kontrolli tähtaeg, mille möödumisel kaotab sõiduk kehtivatele tehnonõuetele vastavuse.

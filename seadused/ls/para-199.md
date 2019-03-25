@@ -18,13 +18,13 @@
 
 (1²) Käesoleva paragrahvi lõikes 1¹ sätestatu ei takista sõidukit kontrolliks välja valida ka juhuvaliku alusel või kui on põhjust arvata, et sõidukil võib esineda käesoleva seaduse § 73 lõikes 7¹ nimetatud oluline või ohtlik rike või puudus.
 
-(2) Statsionaarse automaatse liiklusjärelevalve süsteemi andmekogu on valdkonna eest vastutava ministri asutatud andmekogu, milles töödeldakse kohalikele teedele ja riigimaanteedele püsipaigaldatud liiklusjärelevalve süsteemidega kogutud liiklusalaste õigusrikkumiste andmeid eesmärgiga tagada tõhus liiklusjärelevalve.
+(2) Automaatse liiklusjärelevalve süsteemi andmekogu on valdkonna eest vastutava ministri asutatud andmekogu, milles töödeldakse kohalikele teedele ja riigimaanteedele paigaldatud statsionaarsete ja teisaldatavate liiklusjärelevalve süsteemidega kogutud liiklusalaste õigusrikkumiste andmeid, et tagada tõhus liiklusjärelevalve.
 
-(3) Statsionaarse automaatse liiklusjärelevalve süsteemi andmekogusse kantud andmetel on õiguslik tähendus.
+(3) Automaatse liiklusjärelevalve süsteemi andmekogusse kantud andmetel on õiguslik tähendus.
 
-(4) Statsionaarse automaatse liiklusjärelevalve süsteemi andmekogu vastutav töötleja on Maanteeamet.
+(4) Automaatse liiklusjärelevalve süsteemi andmekogu vastutav töötleja on Maanteeamet.
 
-(5) Statsionaarse automaatse liiklusjärelevalve süsteemi andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+(5) Automaatse liiklusjärelevalve süsteemi andmekogu pidamise põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Mõõtevahendi kasutamisel tuleb järgida mõõtemetoodikat ja tootja kasutusjuhendi nõudeid.
 
