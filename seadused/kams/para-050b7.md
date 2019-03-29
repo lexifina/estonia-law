@@ -1,6 +1,6 @@
 # § 50⁷. Paragrahvides 50–50⁶ nimetatud avalduse menetlemine
 
-(1) Kui käesoleva seaduse §-des 50–50⁶ nimetatud avalduse esitab volitatud esindaja, lisatakse avaldusele volikiri. Volikirja ei ole vaja lisada, kui selle toimingu sooritamiseks Patendiametile varem esitatud volikiri kehtib.
+(1) Kui käesoleva seaduse §-des 50–50⁶ nimetatud avalduse esitab ühine esindaja, lisatakse avaldusele volikiri. Volikirja ei ole vaja lisada, kui avaldusele on alla kirjutanud kõik esindatavad või kui selle toimingu sooritamiseks Patendiametile varem esitatud volikiri kehtib.
 
 (2) Kande tegemisest teatatakse kandeavalduse esitajale hiljemalt 20. tööpäeval nõuetekohase avalduse ja vajalike dokumentide saabumise kuupäevast arvates.
 

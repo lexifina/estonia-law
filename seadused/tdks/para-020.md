@@ -6,9 +6,9 @@
 
 - 2) tööstusdisainilahenduse reproduktsioon;
 
-- 3) riigilõivu tasumist tõendav dokument;
+- 3) [Kehtetu]
 
-- 4) volikiri, kui registreerimistaotlus esitatakse patendivoliniku kaudu või kui taotlejatel on ühine esindaja;
+- 4) volikiri, kui taotlejaid esindab nende enda hulgast määratud esindaja (edaspidi ühine esindaja) ja taotlusele ei ole alla kirjutanud kõik taotlejad;
 
 - 5) prioriteedinõuet tõendavad dokumendid, kui taotletakse prioriteeti.
 

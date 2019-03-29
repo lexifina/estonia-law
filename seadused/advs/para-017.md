@@ -14,4 +14,4 @@
 
 (7) Aukohtumenetluse täpsem kord määratakse advokatuuri kodukorras. Aukohtumenetluses kohaldatakse haldusmenetluse seaduses sätestatut ulatuses, mida käesolev seadus ja advokatuuri kodukord ei reguleeri.
 
-(8) Kui advokaadile on määratud distsiplinaarkaristusena pankrotihaldurina tegutsemise õiguse äravõtmine, saadab aukohus otsuse täitmiseks kojale.
+(8) Kui advokaadile on määratud distsiplinaarkaristusena pankrotihaldurina või patendivolinikuna tegutsemise õiguse äravõtmine, saadab aukohus otsuse täitmiseks kojale.

@@ -4,9 +4,9 @@
 
 - 1) kirjaliku avalduse;
 
-- 2) dokumendid, mis tõendavad käesoleva seaduse § 14 lõike 1 punktides 2, 3 ja 5 sätestatud nõuetele vastavust;
+- 2) dokumendid, mis tõendavad käesoleva seaduse § 14 lõike 1 punktides 2 ja 3 ning lõike 1 punktis 5 või lõikes 4 sätestatud nõuetele vastavust;
 
-- 3) patendivoliniku juures töötamise ajal tehtud toimingute aruande tema poolt taotletavas kutsetegevuse valdkonnas tehtud toimingute kohta.
+- 3) patendivoliniku juures või advokaadibüroos töötamise ajal tehtud toimingute aruande tema poolt taotletavas kutsetegevuse valdkonnas tehtud toimingute kohta.
 
 - 4) [Kehtetu]
 

@@ -4,6 +4,8 @@
 
 (1¹) Tarbijakaitse ja Tehnilise Järelevalve Amet tagab Euroopa Parlamendi ja nõukogu määruse (EL) 2018/302, mis käsitleb siseturul toimuvat põhjendamatut asukohapõhist tõkestust ja muul viisil diskrimineerimist kliendi kodakondsuse, elukoha või asukoha alusel ning millega muudetakse määrusi (EÜ) nr 2006/2004 ja (EL) 2017/2394 ning direktiivi 2009/22/EÜ (ELT L 60 I, 02.03.2018, lk 1–15), rakendamise ning teostab järelevalvet määruses sätestatud nõuete täitmise üle.
 
+(1²) Tarbijakaitse ja Tehnilise Järelevalve Amet teostab riiklikku järelevalvet Euroopa Parlamendi ja nõukogu määruses (EL) 2017/1128 võrgusisuteenuste piiriülese kaasaskantavuse kohta siseturul (ELT L 168, 30.06.2017, lk 1–11) sisalduvate tarbija õigusi puudutavate nõuete täitmise üle.
+
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule teostavad riiklikku järelevalvet ka järgmised korrakaitseorganid:
 
 - 1) Terviseamet tarbijale osutatava teenuse terviseohutuse nõuete täitmise üle;

@@ -1,19 +1,17 @@
-# § 71³. Ühenduse kaubamärgi taotluse või Ühenduse kaubamärgi muutmine siseriiklikuks taotluseks
+# § 71³. Euroopa Liidu kaubamärgi taotluse või Euroopa Liidu kaubamärgi muutmine riigisiseseks taotluseks
 
-(1) Ühenduse kaubamärgi taotluse või Ühenduse kaubamärgi muutmisel siseriiklikuks taotluseks vastavalt Ühenduse kaubamärgi määruse 3. osas sätestatule, loetakse siseriikliku taotluse esitamise kuupäevaks Ühenduse kaubamärgi taotluse esitamise kuupäev, prioriteedikuupäev või vanemusekuupäev.
+(1) Euroopa Liidu kaubamärgi taotluse või Euroopa Liidu kaubamärgi muutmisel riigisiseseks taotluseks vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1001 XI peatüki 3. jaos sätestatule loetakse riigisisese taotluse esitamise kuupäevaks Euroopa Liidu kaubamärgi taotluse esitamise kuupäev, prioriteedikuupäev või vanemusekuupäev.
 
-(2) Vanemusekuupäev loetakse taotluse esitamise kuupäevaks üksnes juhul, kui Ühenduse kaubamärgi vanemuse aluseks oli Eestis registreeritud siseriiklik või Madridi protokolli alusel Eestis kehtinud kaubamärk.
+(2) Vanemusekuupäev loetakse taotluse esitamise kuupäevaks üksnes juhul, kui Euroopa Liidu kaubamärgi vanemuse aluseks oli Eestis registreeritud riigisisene või Madridi protokolli alusel Eestis kehtinud kaubamärk.
 
-(3) Ühenduse kaubamärgi taotluse või Ühenduse kaubamärgi muutmisel siseriikliku kaubamärgi taotluseks Ühenduse kaubamärgi määruse artikli 108 alusel esitab taotleja kahe kuu jooksul Siseturu Ühtlustamise Ametist vastava taotluse Patendiametisse saabumise kuupäevast arvates:
+(3) Euroopa Liidu kaubamärgi taotluse või Euroopa Liidu kaubamärgi muutmisel riigisisese kaubamärgi taotluseks Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1001 artikli 139 alusel tasub taotleja riigilõivu ja esitab kahe kuu jooksul Euroopa Liidu Intellektuaalomandi Ametist vastava taotluse Patendiametisse saabumise kuupäevast arvates:
 
-- 1) muutmise taotluse ja sellega kaasnevate dokumentide tõlke eesti keelde;
+- 1) Nizza klassifikatsiooni järgi liigitatud kaupade ja teenuste loetelu tõlke eesti keelde;
 
-- 2) välisriigi isiku Eestis asuva tegutseva kaubandus- või tööstusettevõtte aadressi või volitatud patendivoliniku volikirja;
-
-- 3) kaubamärgi reproduktsiooni;
-
-- 4) andmed riigilõivu tasumise kohta.
+- 2) välisriigi isiku korral tema Euroopa Majanduspiirkonna lepingu osalisriigis asuva tegutseva kaubandus- või tööstusettevõtte aadressi või volitatud patendivoliniku andmed.
 
 (4) Patendiameti toimingud muutmise taotluse menetlemisel sätestatakse kaubamärgimääruses.
 
-(5) Patendiamet teeb ekspertiisi ja menetleb muutmise taotlusi käesoleva seaduse 4. peatükis sätestatu kohaselt, arvestades Ühenduse kaubamärgi määrusest tulenevaid erisusi.
+(5) Patendiamet teeb ekspertiisi ja menetleb muutmise taotlusi käesoleva seaduse 4. peatükis sätestatu kohaselt, arvestades Euroopa Parlamendi ja nõukogu määrusest (EL) 2017/1001 tulenevaid erisusi.
+
+(6) Käesolevas paragrahvis sätestatut kohaldatakse ka Euroopa Liidu kollektiivkaubamärgi taotluse või kollektiivkaubamärgi muutmisel riigisisese kollektiivkaubamärgi taotluseks.

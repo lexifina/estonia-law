@@ -6,7 +6,7 @@
 
 - 2) tööstusdisainilahenduse nimetus;
 
-- 3) füüsilisest isikust taotleja ees- ja perekonnanimi ning elukoha aadress, juriidilisest isikust taotleja nimi ning asukoha aadress;
+- 3) füüsilisest isikust taotleja ees- ja perekonnanimi ning elukoha aadress, juriidilisest isikust taotleja nimi ja asukoha aadress, samuti e-posti aadress, kui taotleja soovib saada Patendiametilt teateid elektrooniliselt;
 
 - 4) teave tööstusdisainilahenduse registreerimise taotlemise õiguse saamise kohta vastavalt käesoleva seaduse § 14 lõigetes 1 ja 2 sätestatule;
 
@@ -27,5 +27,7 @@
 - 11) taotlejaga kirjavahetuse pidamise aadress;
 
 - 12) taotleja, patendivoliniku või ühise esindaja allkiri.
+
+(1¹) Tööstusdisainilahenduse registreerimise avaldusele võib märkida taotleja telefoninumbri, füüsilisest isikust taotleja puhul isikukoodi ja juriidilisest isikust taotleja puhul registrikoodi.
 
 (2) Tööstusdisainilahenduse registreerimise avaldus võib sisaldada tööstusdisainilahenduste rahvusvahelise klassifikatsiooni klassi ja alaklassi numbrit, kuhu tööstusdisainilahendus kuulub.

@@ -8,7 +8,7 @@
 
 - 2¹) kutsekomisjon on teinud käesoleva seaduse § 18¹ lõikes 7 nimetatud ettepaneku;
 
-- 3) ei vasta käesoleva seaduse § 14 lõikes 1 sätestatud nõuetele;
+- 3) ei vasta käesoleva seaduse § 14 lõike 1 punktides 1–4, 6 ja 7 sätestatud nõuetele;
 
 - 4) esitab patendivoliniku kutsest loobumise avalduse.
 

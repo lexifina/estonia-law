@@ -2,8 +2,10 @@
 
 (1) Pärast registreeringu kohta teate avaldamist oma ametlikus väljaandes annab Patendiamet tööstusdisainilahenduse omanikule välja tööstusdisainilahenduse tunnistuse.
 
-(2) Tööstusdisainilahenduse omanike arvust sõltumata antakse välja ainult üks tööstusdisainilahenduse tunnistus.
+(1¹) Tööstusdisainilahenduse omaniku avalduse alusel väljastatakse talle elektroonilise tööstusdisainilahenduse tunnistuse ärakiri paberkandjal. Ärakiri antakse välja 20 tööpäeva jooksul avalduse esitamisest arvates, ent mitte enne nõutava riigilõivu tasumist.
 
-(3) Tööstusdisainilahenduse omaniku avalduse alusel võib talle välja anda tööstusdisainilahenduse tunnistuse duplikaadi. Duplikaadi väljastamise eest tasutakse riigilõiv.
+(2) [Kehtetu]
 
-(4) Tööstusdisainilahenduse tunnistuse vorminõuded ja selle väljaandmise kord kehtestatakse tööstusdisainilahenduse määrusega.
+(3) Tööstusdisainilahenduse omaniku avalduse alusel võib talle välja anda tööstusdisainilahenduse tunnistuse duplikaadi. Duplikaat antakse välja 20 tööpäeva jooksul avalduse esitamisest arvates, ent mitte enne nõutava riigilõivu tasumist.
+
+(4) Tööstusdisainilahenduse tunnistusel esitatavate andmete loetelu, selle väljaandmise kord ja vajaduse korral vorminõuded kehtestatakse tööstusdisainilahenduse määrusega.

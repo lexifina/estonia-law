@@ -1,6 +1,12 @@
 # § 3. Volituse kehtivus
 
-(1) Kui seadusega on ette nähtud, et patendivolinik võib esitada volikirja pärast toimingu tegemist, loetakse volituse andmise päevaks toimingu tegemise päev, sõltumata volikirja allakirjutamise päevast.
+(1) Patendivoliniku esindusõiguse sisu ja kestuse määrab kehtiv volitus.
+
+(1¹) Kui seadusega on ette nähtud, et patendivolinik võib esitada volikirja pärast toimingu tegemist, loetakse volituse andmise päevaks toimingu tegemise päev, sõltumata volikirja allakirjutamise päevast.
+
+(1²) Mitmele patendivolinikule antud ühe volikirja korral loetakse, et kõigil volikirjas nimetatud patendivolinikel on võrdse ulatusega iseseisev esindusõigus, kui volikirjas ei ole ette nähtud teisiti. Volikirjas sätestatud juhul ja tingimustel võib patendivolinik anda esindusõiguse edasi teisele sama äriühingu kaudu tegutsevale patendivolinikule.
+
+(1³) Patendivoliniku puhul, kes esindajana teeb toiminguid või osaleb menetluses Patendiametis või tööstusomandi apellatsioonikomisjonis, eeldatakse esindusõiguse olemasolu. Esindusõiguse olemasolus kahtlemise korral on Patendiametil või tööstusomandi apellatsioonikomisjonil õigus nõuda patendivolinikult volikirja esitamist.
 
 (2) Volitus lõpeb:
 

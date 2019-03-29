@@ -4,7 +4,7 @@
 
 (1¹) Kaubamärgi kontrollimisel § 10 lõike 1 punkti 4 suhtes arvestab Patendiamet ettevõtja tegevusaladena neid lõppenud aruandeaasta tegevusalasid ja uude aruandeaastasse kavandatud tegevusalasid, mis olid äriregistrile teatatud või majandusaasta aruandes näidatud enne taotluse esitamise kuupäeva, rahvusvahelise registreerimise kuupäeva või prioriteedikuupäeva.
 
-(2) Kui ekspertiisi tulemusena ilmneb kaubamärgi õiguskaitset välistav asjaolu, teatab Patendiamet sellest taotlejale ja annab vähemalt kahekuulise tähtaja selle asjaolu kõrvaldamiseks või selgituste andmiseks. Kui taotleja ei vasta tähtpäevaks, loetakse taotlus tagasivõetuks.
+(2) Kui ekspertiisi tulemusena ilmneb kaubamärgi õiguskaitset välistav asjaolu, teatab Patendiamet sellest taotlejale ja annab vähemalt kahekuulise tähtaja selle asjaolu kõrvaldamiseks või selgituste andmiseks. Kui taotleja ei vasta määratud tähtaja jooksul, loetakse taotlus osaliselt või täielikult tagasivõetuks.
 
 (3) Kui ekspertiisi käigus ilmneb, et kaubamärk sisaldab tähist, mis käesoleva seaduse § 9 lõike 3 kohaselt loetakse kaubamärgi mittekaitstavaks osaks, kuid see tähis ei põhjusta kahtlusi ainuõiguse ulatuse suhtes, ei märgi Patendiamet mittekaitstavat osa kaubamärgi registreerimise otsusesse.
 

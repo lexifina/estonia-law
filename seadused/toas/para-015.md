@@ -22,10 +22,10 @@
 
 (3) Menetlus- ja registritoiminguid kajastavad dokumendid, mille kohta tehakse kanne registrisse, on:
 
-- 1) Patendiameti poolt taotlejale väljastatud tähtaegade kehtestamisega seotud kirjalik teade, järelepärimine või otsus;
+- 1) Patendiameti poolt taotlejale väljastatud tähtaegade kehtestamisega seotud teade, järelepärimine või otsus;
 
-- 2) taotlejalt käesoleva lõike punktis 1 nimetatud Patendiameti kirjadele vastuseks saadud kirjalik teade, selgitus või avaldus;
+- 2) taotlejalt käesoleva lõike punktis 1 nimetatud Patendiameti kirjadele vastuseks saadud teade, selgitus või avaldus;
 
-- 3) taotleja algatusel esitatud taotluse menetluse käiku puudutav kirjalik avaldus;
+- 3) taotleja algatusel esitatud taotluse menetluse käiku puudutav avaldus;
 
 - 4) registreeringu andmete muutmisega, litsentsi või pandi registreerimisega, registreeringu kehtivuse pikendamise või õiguskaitse lõpetamisega seotud avaldus.
