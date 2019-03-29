@@ -42,4 +42,4 @@
 
 - 2) kui kaebus või vaidlustusavaldus ei kuulu apellatsioonikomisjoni pädevusse või ei ole esitatud tähtajaks ning apellatsioonikomisjoni esimees lükkab selle vastavalt käesoleva paragrahvi lõikele 3 tagasi.
 
-(6) [Kehtetu]
+(6)
