@@ -1,3 +1,3 @@
-# § 82.
+# § 82. Tööstusdisainilahenduse registreerimise vaidlustamine
 
 [Kehtetu]
