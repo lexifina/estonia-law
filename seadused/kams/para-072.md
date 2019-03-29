@@ -20,6 +20,6 @@
 
 (9) Kui enne 2004. aasta 1. maid kehtinud aegumistähtaeg ei ole käesoleva seaduse jõustumise ajaks möödunud ja käesolevas seaduses sätestatakse sellest erinev aegumistähtaeg, kohaldatakse pikemat aegumistähtaega.
 
-(10) Käesoleva seaduse Ühenduse kaubamärki käsitlevad sätted jõustuvad Eesti liitumisel Euroopa Liiduga.
+(10) Käesoleva seaduse Euroopa Liidu kaubamärki käsitlevad sätted jõustuvad Eesti liitumisel Euroopa Liiduga.
 
 (11) Kaubamärgiseaduse alusel kehtestatud õigusaktid kehtivad pärast käesoleva seaduse jõustumist niivõrd, kuivõrd need ei ole vastuolus käesoleva seadusega, ja seni, kuni need kas tunnistatakse kehtetuks või viiakse käesoleva seadusega vastavusse.

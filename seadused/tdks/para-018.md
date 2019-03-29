@@ -4,4 +4,4 @@
 
 (2) Varemkasutamisõigus võib üle minna teisele isikule ainult koos ettevõtte või selle osaga, millega varemkasutamisõiguse tekkimine on seotud.
 
-(3) Käesolevas seaduses käsitatakse mõistet «ettevõte või selle osa» äriseadustiku § 5 tähenduses.
+(3) [Kehtetu]

@@ -10,8 +10,10 @@
 
 - 1) riigi õigusabi osutamisega;
 
-- 2) tegutsemisega pankrotihaldurina.
+- 2) tegutsemisega pankrotihaldurina;
+
+- 3) tegutsemisega patendivolinikuna.
 
 (5) Aukohus algatab aukohtumenetluse, kui seda taotleb käesoleva paragrahvi lõike 4 alusel Justiitsministeerium või kui kohus on advokaati trahvinud või keelanud advokaadil teha menetluses avaldusi või kõrvaldanud advokaadi menetlusest või riigi õigusabi osutamisest. Aukohus ei pea aukohtumenetlust algatama, kui distsiplinaarsüütegu on aegunud või kui asja lahendamine ei ole aukohtu pädevuses.
 
-(6) Kohtutäiturite ja Pankrotihaldurite Koda (edaspidi koda) võib taotleda aukohtumenetluse algatamist, kui on tekkinud kahtlus, et advokaat on oma tegevuses pankrotihaldurina rikkunud koja organi otsust või head kutsetava või pannud toime käesoleva seaduse § 19 lõikes 1 nimetatud distsiplinaarsüüteo.
+(6) Kohtutäiturite ja Pankrotihaldurite Koda ning Patendivolinike Koda (edaspidi kumbki koda) võib taotleda aukohtumenetluse algatamist, kui on tekkinud kahtlus, et advokaat on oma tegevuses pankrotihaldurina või patendivolinikuna rikkunud koja organi otsust või head kutsetava või pannud toime käesoleva seaduse § 19 lõikes 1 nimetatud distsiplinaarsüüteo.

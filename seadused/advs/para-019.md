@@ -12,7 +12,9 @@
 
 - 4) advokatuurist väljaheitmine;
 
-- 5) pankrotihaldurina tegutsemise õiguse äravõtmine kuni viieks aastaks.
+- 5) pankrotihaldurina tegutsemise õiguse äravõtmine kuni viieks aastaks;
+
+- 6) patendivolinikuna tegutsemise õiguse äravõtmine kuni viieks aastaks.
 
 (3) Distsiplinaarkaristusena kutsetegevuse peatamise aja vältel on advokaadil keelatud õigusteenust osutada ja selle osutamist vahendada või korraldada. Käesolevas lõikes nimetatud keelu rikkumise korral heidetakse advokaat advokatuurist välja.
 

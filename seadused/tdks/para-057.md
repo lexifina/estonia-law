@@ -8,7 +8,7 @@
 
 (4) Pärast registreeringu andmete kande teate avaldamist on register avalik. Igaühel on õigus tutvuda registritoimikuga ja kirje andmetega, välja arvatud käesoleva paragrahvi lõikes 1 sätestatud piirangu korral.
 
-(5) Registritoimikuga tutvumiseks või registrist ärakirjade või väljatrükkide saamiseks esitatakse kirjalik avaldus. Iga registritoimikuga tutvumise eest, registritoimiku dokumendi ärakirja eest või registrist väljatrüki eest tasutakse riigilõiv. Taotlejale ja tööstusdisainilahenduse omanikule on oma tööstusdisainilahenduse registritoimikuga tutvumine tasuta.
+(5) Registritoimikuga tutvumiseks või registrist kirjaliku teabe, ärakirjade või väljatrükkide saamiseks esitatakse kirjalik avaldus ja tasutakse riigilõiv. Taotlejale ja tööstusdisainilahenduse omanikule on oma tööstusdisainilahenduse registritoimikuga tutvumine tasuta.
 
 (6) Prioriteeti tõendava dokumendi saamiseks, mis koosneb Patendiameti kinnitusest ja taotluse koopiast, esitab taotleja või tööstusdisainilahenduse omanik kirjaliku avalduse. Dokumendi väljastamise eest tasutakse riigilõiv.
 

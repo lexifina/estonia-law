@@ -6,7 +6,9 @@
 
 - 1) riigi õigusabi osutamisega või selle korraldamisega;
 
-- 2) pankrotihaldurina tegutsemisega.
+- 2) pankrotihaldurina tegutsemisega;
+
+- 3) patendivolinikuna tegutsemisega.
 
 (3) Aukohus edastab aukohtu otsused, mille peale on Justiitsministeeriumil õigus esitada käesoleva paragrahvi lõike 2 kohaselt protest, viivitamata Justiitsministeeriumile. Justiitsministeeriumil on õigus nõuda nimetatud aukohtumenetluse asjades tutvumiseks ka muid aukohtumenetluse dokumente.
 

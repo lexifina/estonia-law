@@ -4,7 +4,7 @@
 
 (2) Registreerimistaotluse ja tööstusdisainilahenduse ülemineku kande tegemise eest tasutakse riigilõiv.
 
-(3) Kui avalduse esitajaks on uus taotleja või uus tööstusdisainilahenduse omanik, lisatakse avaldusele tööstusdisainilahenduse üleminekut tõendav dokument või selle kinnitatud ärakiri.
+(3) Kui avalduse esitajaks on uus taotleja või uus tööstusdisainilahenduse omanik, lisatakse avaldusele tööstusdisainilahenduse üleminekut tõendav dokument.
 
 (4) Avaldus tuleb esitada ühe aasta jooksul tehingus määratud õiguste ülemineku päevast või õigusjärgluse tekkimise päevast arvates. Kui tööstusdisainilahendus läheb üle kohtuotsuse alusel, tuleb avaldus esitada ühe kuu jooksul kohtuotsuse jõustumise päevast arvates.
 

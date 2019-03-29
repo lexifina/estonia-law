@@ -6,10 +6,10 @@
 
 - 1) kaubamärgi registreerimise avaldus;
 
-- 2) volikiri või viide varem esitatud volikirjale, kui taotlejal on esindaja;
+- 2) volikiri, kui taotlejatel on ühine esindaja ja taotlusele ei ole alla kirjutanud kõik taotlejad;
 
-- 3) prioriteeti tõendavad dokumendid, kui taotletakse prioriteeti;
+- 3) prioriteeti tõendavad dokumendid, kui taotletakse prioriteeti.
 
-- 4) andmed riigilõivu tasumise kohta.
+- 4) [Kehtetu]
 
 (3) Kollektiivkaubamärgi või garantiimärgi registreerimise taotlusele kohaldatakse täiendavalt käesoleva seaduse 6. peatükis sätestatut.

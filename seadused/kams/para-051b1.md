@@ -6,8 +6,8 @@
 
 (3) Pärast kaubamärgi registreerimise otsuse kohta teate avaldamist on register avalik. Igaühel on õigus tutvuda registritoimikuga ja kirje andmetega.
 
-(4) Registritoimikuga tutvumiseks või registrist ärakirjade või väljatrükkide saamiseks esitatakse kirjalik avaldus koos andmetega iga toimiku, dokumendi ärakirja ja väljatrüki eest riigilõivu tasumise kohta. Taotlejale ja kaubamärgiomanikule on oma kaubamärgi registritoimikuga tutvumine tasuta.
+(4) Registritoimikuga tutvumiseks või registrist kirjaliku teabe, ärakirjade või väljatrükkide saamiseks esitatakse kirjalik avaldus ja tasutakse riigilõiv. Taotlejale ja kaubamärgiomanikule on oma kaubamärgi registritoimikuga tutvumine tasuta.
 
-(5) Prioriteeti tõendava dokumendi, mis koosneb Patendiameti kinnitusest ja taotluse koopiast, saamiseks esitab taotleja või kaubamärgiomanik kirjaliku avalduse koos andmetega riigilõivu tasumise kohta.
+(5) Patendiametilt sellise prioriteeti tõendava dokumendi saamiseks, mis koosneb Patendiameti kinnitusest ja taotluse koopiast, esitab taotleja või kaubamärgiomanik kirjaliku avalduse ja tasub riigilõivu.
 
 (6) Registriga tutvumise ja registrist teabe väljastamise kord kehtestatakse kaubamärgimäärusega.

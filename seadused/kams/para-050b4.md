@@ -2,4 +2,4 @@
 
 (1) Registreeringu jagamise kande tegemise aluseks on kaubamärgiomaniku kirjalik avaldus.
 
-(2) Avaldusele lisatakse andmed riigilõivu tasumise kohta.
+(2) Registreeringu jagamise kande tegemiseks tasutakse riigilõiv.

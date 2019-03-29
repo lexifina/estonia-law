@@ -6,8 +6,8 @@
 
 (3) Kui kontrollimise tulemusena selgub, et rahvusvaheline registreering ei ole vastuolus käesoleva seaduse § 4 või § 9 punkti 2 või 4, § 10 lõike 1 või 2 või § 19 nõuetega, avaldatakse pärast kuue kuu möödumist kuupäevast, millal Rahvusvaheline Büroo saatis Patendiametile rahvusvahelise registreeringu publikatsiooni koopia, rahvusvahelise registreerimise teade Patendiameti ametlikus väljaandes.
 
-(4) Tööstusdisainilahenduste rahvusvaheliste registreeringute, milles Eesti Vabariik on märgitud lepinguosaline, siseriikliku menetluse andmekogu asutab ja peab Patendiamet.
+(4) Tööstusdisainilahenduste rahvusvaheliste registreeringute, milles Eesti Vabariik on märgitud lepinguosaline, riigisisese menetluse andmekogu asutab ja peab Patendiamet.
 
-(5) Tööstusdisainilahenduste rahvusvaheliste registreeringute siseriikliku menetluse andmekogust väljastatakse käesoleva seaduse §57 lõikes 2 nimetatud andmeid.
+(5) Tööstusdisainilahenduste rahvusvaheliste registreeringute riigisisese menetluse andmekogust väljastatakse käesoleva seaduse § 57 lõikes 2 nimetatud andmeid.
 
-(6) Teabe väljastamise eest rahvusvaheliste registreeringute siseriikliku menetluse andmekogust tasutakse riigilõiv, välja arvatud teabe väljastamine järelevalveõiguslikule riigiasutusele või kohtule.
+(6) Teabe väljastamise eest rahvusvaheliste registreeringute riigisisese menetluse andmekogust tasutakse riigilõiv, välja arvatud teabe väljastamine järelevalveõiguslikule riigiasutusele või kohtule.
