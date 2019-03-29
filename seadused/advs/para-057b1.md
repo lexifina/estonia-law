@@ -1,3 +1,3 @@
-# § 57¹.
+# § 57¹. Advokaadi volitus
 
 [Kehtetu]
