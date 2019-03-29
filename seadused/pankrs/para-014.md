@@ -10,4 +10,4 @@
 
 - 4) võlausaldaja pankrotiavaldus põhineb nõudel, mille suhtes kehtib saneerimiskava või võlgade ümberkujundamise kava.
 
-(2) Pankrotiavalduse menetlusse võtmisest keeldumise määruse peale võib esitada määruskaebuse. Ringkonnakohtu määruse peale määruskaebuse kohta võib esitada määruskaebuse.
+(2) Pankrotiavalduse menetlusse võtmisest keeldumise määruse peale võib esitada määruskaebuse.

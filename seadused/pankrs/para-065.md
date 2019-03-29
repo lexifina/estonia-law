@@ -30,6 +30,8 @@
 
 (10) Valdkonna eest vastutav minister võib määrusega kehtestada ajutise halduri ja halduri tasu ning hüvitamisele kuuluvate kulutuste arvestamise täpse korra.
 
-(11) Kui kohus on kuulutanud pankroti välja käesoleva seaduse § 171 lõike 1¹ alusel ja võlgnikul ei ole pankrotimenetluse kulude katmiseks piisavalt vara, määrab kohus halduri tasu käesoleva seaduse § 23 lõigete 1–3 alusel. Halduri tasu ja kulutuste hüvitamiseks võib kohus määrata menetlusabi andmise. Menetlusabi taotluse võib esitada haldur.
+(11) Kui kohus on kuulutanud pankroti välja käesoleva seaduse § 171 lõike 1¹ alusel ja võlgnikul ei ole pankrotimenetluse kulude katmiseks piisavalt vara, määrab kohus halduri tasu käesoleva seaduse § 23 lõigete 1–3 alusel. Halduri tasu ja hüvitatavad kulutused mõistab kohus välja võlgnikult, kuid võib määrata nende hüvitamise riigi vahenditest. Riigi vahenditest ei hüvitata halduri tasu ja kulutusi suuremas summas kui 397 eurot, sealhulgas seaduses ettenähtud maksud, välja arvatud käibemaks.
+
+(11¹) Käesoleva paragrahvi lõikes 11 sätestatud riigi vahenditest halduri tasu hüvitamise piirmäära kohaldatakse ka juhul, kui pankrot kuulutatakse välja käesoleva seaduse § 15 lõikes 2 nimetatud olukorras.
 
 (12) Kui halduri tasu arvestamise aluseks olev pankrotivara puudub, selle maht on hoolimata halduri tegevusest väike, haldurit ei kinnitata võlausaldajate esimesel üldkoosolekul või haldur vabastatakse, välja arvatud juhul, kui halduri vabastamise põhjuseks on tema ülesannete täitmata jätmine või mittenõuetekohane täitmine, määrab kohus pankrotihalduri taotlusel pankrotihalduri tasu käesoleva seaduse § 23 lõigete 1–3 alusel.
