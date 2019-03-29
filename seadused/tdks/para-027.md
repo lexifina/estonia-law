@@ -1,3 +1,3 @@
-# § 27.
+# § 27. Registreerimistaotluse menetleja
 
 [Kehtetu]
