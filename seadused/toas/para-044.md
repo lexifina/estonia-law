@@ -1,14 +1,14 @@
-# § 44. Kaebusele ja vaidlustusavaldusele esitatavad nõuded
+# § 44. Kaebusele ja avaldusele esitatavad nõuded
 
 (1) Kaebuses peab sisalduma:
 
-- 1) kaebuse esitaja (edaspidi kaebaja) nimi ja aadress ning soovi korral muud kontaktandmed;
+- 1) kaebuse esitaja (edaspidi kaebaja) nimi ja aadress, samuti e-posti aadress, kui kaebaja soovib saada apellatsioonikomisjonilt teateid elektrooniliselt;
 
 - 2) kaebaja esindaja nimi, kui kaebajal on esindaja;
 
-- 3) andmed Patendiameti vaidlustatava otsuse kohta;
+- 3) andmed Patendiameti vaidlustatava otsuse, registritoimingu, registritoimingu tegemisest keeldumise või sellega viivitamise kohta;
 
-- 4) kaebaja põhjendus Patendiameti otsuse õigusvastaseks lugemise kohta;
+- 4) kaebaja põhjendus Patendiameti otsuse, registritoimingu, registritoimingu tegemisest keeldumise või sellega viivitamise õigusvastaseks lugemise kohta;
 
 - 5) kaebaja nõue;
 
@@ -16,26 +16,34 @@
 
 - 7) kaebaja või tema esindaja allkiri.
 
-(2) Vaidlustusavalduses peab sisalduma:
+(1¹) Kaebusele lisatakse:
 
-- 1) vaidlustusavalduse esitaja nimi ja aadress ning soovi korral muud kontaktandmed;
+- 1) volikiri, kui kaebus esitatakse ühise esindaja kaudu;
 
-- 2) vaidlustusavalduse esitaja esindaja nimi, kui tal on esindaja;
+- 2) tõendid, mis kinnitavad kaebuse aluseks olevaid asjaolusid.
+
+(2) Avalduses peab sisalduma:
+
+- 1) avalduse esitaja nimi ja aadress, samuti e-posti aadress, kui avalduse esitaja soovib saada apellatsioonikomisjonilt teateid elektrooniliselt;
+
+- 2) avalduse esitaja esindaja nimi, kui tal on esindaja;
 
 - 3) andmed vaidlustatava tööstusomandi eseme kohta;
 
-- 4) vaidlustusavalduse esitaja põhjendus õigusrikkumise kohta;
+- 3¹) viide avalduse aluseks olevale varasemale õigusele, kui avalduse esitaja tugineb avalduses varasemale õigusele;
 
-- 5) vaidlustusavalduse esitaja nõue;
+- 3²) viide avalduse õiguslikule alusele;
 
-- 6) vaidlustusavalduse lisade loetelu;
+- 4) [Kehtetu]
 
-- 7) vaidlustusavalduse esitaja või tema esindaja allkiri.
+- 5) avalduse esitaja nõue;
 
-(3) Kaebusele ja vaidlustusavaldusele lisatakse:
+- 6) avalduse lisade loetelu;
 
-- 1) andmed riigilõivu tasumise kohta;
+- 7) avalduse esitaja või tema esindaja allkiri.
 
-- 2) volikiri, kui kaebus või vaidlustusavaldus esitatakse esindaja kaudu;
+(2¹) Avalduses võib sisalduda avalduse esitaja nõude põhjendus.
 
-- 3) tõendid, mis kinnitavad kaebuse või vaidlustusavalduse aluseks olevaid asjaolusid.
+(3) Avaldusele lisatakse volikiri, kui avaldus esitatakse ühise esindaja kaudu.
+
+(4) Avaldusele võib lisada tõendid, mis kinnitavad avalduse aluseks olevaid asjaolusid.

@@ -1,9 +1,9 @@
-# § 45. Kaebuse ja vaidlustusavalduse registreerimine ning nendest teavitamine
+# § 45. Kaebuse ja avalduse registreerimine ning puuduste kõrvaldamine
 
-(1) Kaebusele, vaidlustusavaldusele ja hiljem apellatsioonikomisjoni saabunud dokumentidele tehakse apellatsioonikomisjoni saabumisel pealdis, milles sisaldub nende saabumise kuupäev ja kaebuse või vaidlustusavalduse järjekorranumber. Apellatsioonikomisjon teavitab viivitamata Patendiametit kaebuse või vaidlustusavalduse saabumisest.
+(1) [Kehtetu]
 
-(2) Apellatsioonikomisjoni esimees kontrollib 15 päeva jooksul kaebuse või vaidlustusavalduse andmete põhjal kaebuse või vaidlustusavalduse kuuluvust apellatsioonikomisjoni pädevusse, esitamise tähtajast kinnipidamist ning vastavust sisu- ja vorminõuetele.
+(2) Apellatsioonikomisjoni esimees kontrollib 15 päeva jooksul kaebuse või avalduse andmete põhjal kaebuse või avalduse kuuluvust apellatsioonikomisjoni pädevusse, esitamise tähtajast kinnipidamist ning vastavust sisu- ja vorminõuetele.
 
-(3) Kui apellatsioonikomisjoni esimees leiab, et kaebuses või vaidlustusavalduses on kõrvaldatavaid puudusi, teatatakse sellest viivitamata kaebajale või vaidlustusavalduse esitajale kirjalikult ning määratakse 15-päevane tähtaeg puuduste kõrvaldamiseks.
+(3) Kui apellatsioonikomisjoni esimees leiab, et kaebuses või avalduses on kõrvaldatavaid puudusi, teatatakse sellest viivitamata kaebajale või avalduse esitajale kirjalikult ning määratakse kuni ühe kuu pikkune mõistlik tähtaeg puuduste kõrvaldamiseks. Kõrvaldatavaks puuduseks käesoleva lõike tähenduses on muu hulgas riigilõivu tasumata jätmine ja esindaja puudumine, kui see on nõutav.
 
-(4) Kaebaja või vaidlustusavalduse esitaja põhjendatud kirjaliku avalduse alusel võib apellatsioonikomisjon pikendada kaebuse puuduste kõrvaldamise tähtaega.
+(4) Kaebaja või avalduse esitaja põhjendatud kirjaliku avalduse alusel võib apellatsioonikomisjoni esimees pikendada puuduste kõrvaldamise tähtaega.

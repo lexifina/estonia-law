@@ -1,7 +1,13 @@
-# § 64. Kollektiivkaubamärgi või garantiimärgi omaniku ainuõiguse tühistamise ning lõppenuks tunnistamise täiendavad alused
+# § 64. Kollektiivkaubamärgi ja sertifitseerimismärgi omaniku ainuõiguse tühiseks tunnistamise ning lõppenuks tunnistamise täiendavad alused
 
-(1) Kui põhikiri ei ole rakendatav ja kaubamärgiomanik ei kõrvalda põhikirja puudusi asjast huvitatud isiku hagi alusel kohtu poolt määratud tähtaja jooksul, tunnistatakse kollektiivkaubamärgi või garantiimärgi omaniku ainuõigus tühiseks.
+(1) Lisaks käesoleva seaduse §-s 52 sätestatud kaubamärgiomaniku ainuõiguse tühiseks tunnistamise alustele, arvestades § 63 lõikest 4 tulenevaid erisusi, tunnistatakse kollektiivkaubamärgi või sertifitseerimismärgi omaniku ainuõigus tühiseks, kui kollektiivkaubamärk või sertifitseerimismärk on registreeritud vastuolus § 62¹ lõikega 1, välja arvatud juhul, kui kaubamärgiomanik kõrvaldab vastuolu apellatsioonikomisjoni või kohtu poolt määratud tähtaja jooksul põhikirja muutmise teel.
 
-(2) Kui põhikiri ei ole rakendatav sellesse tehtud muudatuste või muutunud asjaolude tõttu ja kaubamärgiomanik ei kõrvalda põhikirja puudusi asjast huvitatud isiku hagi alusel kohtu poolt määratud tähtaja jooksul, tunnistatakse kollektiivkaubamärgi või garantiimärgi omaniku ainuõigus lõppenuks.
+(2) Lisaks käesoleva seaduse §-s 53 sätestatud kaubamärgiomaniku ainuõiguse lõppenuks tunnistamise alustele tunnistatakse kollektiivkaubamärgi või sertifitseerimismärgi omaniku ainuõigus lõppenuks, kui:
 
-(3) Kui kollektiivkaubamärgi või garantiimärgi omanik lubab kollektiivkaubamärgi või garantiimärgi kasutamist vastuolus seaduse või põhikirjaga ega kõrvalda puudusi kohtu poolt määratud tähtaja jooksul, tunnistatakse kollektiivkaubamärgi või garantiimärgi omaniku ainuõigus lõppenuks asjast huvitatud isiku hagi alusel.
+- 1) kaubamärgiomanik ei rakenda mõistlikke meetmeid, et takistada kollektiivkaubamärgi või sertifitseerimismärgi kasutamist vastuolus põhikirjaga;
+
+- 2) kollektiivkaubamärgi või sertifitseerimismärgi kasutamiseks õigustatud isikud on kasutanud kaubamärki viisil, mis võib eksitada avalikkust kaubamärgi olemuse või tähtsusega, eriti kui seda võidakse pidada millekski muuks kui kollektiivkaubamärgiks või sertifitseerimismärgiks;
+
+- 3) põhikirja muudatused on kantud registrisse vastuolus käesoleva seaduse § 62 lõikega 3, välja arvatud juhul, kui kaubamärgiomanik muudab apellatsioonikomisjoni või kohtu poolt määratud tähtaja jooksul põhikirja selliselt, et muudetud põhikiri vastab registrisse kandmise tingimustele;
+
+- 4) sertifitseerimismärgi omanik ei vasta enam käesoleva seaduse § 61¹ lõikes 2 sätestatud tingimustele.

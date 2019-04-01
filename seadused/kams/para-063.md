@@ -1,11 +1,11 @@
-# § 63. Kollektiivkaubamärgi ja garantiimärgi õiguskaitse erisused
+# § 63. Kollektiivkaubamärgi ja sertifitseerimismärgi õiguskaitse erisused
 
 (1) [Kehtetu]
 
-(2) Kollektiivkaubamärgi või garantiimärgi kasutamine selleks õigustamata isiku poolt on keelatud.
+(2) Kollektiivkaubamärgi või sertifitseerimismärgi kasutamine selleks õigustamata isiku poolt on keelatud.
 
-(3) Garantiimärki võib kasutada iga isik, kelle kaubal või teenusel on põhikirjas sätestatud tunnused ja kui ta maksab garantiimärgi omanikule tasu.
+(3) Kollektiivkaubamärki või sertifitseerimismärki võib kasutada iga isik, kellel on põhikirja kohaselt õigus seda kasutada.
 
-(4) Garantiimärk võib viidata sellega tähistatavate kaupade või teenuste geograafilisele päritolule.
+(4) Kollektiivkaubamärk või sertifitseerimismärk võib viidata sellega tähistatavate kaupade või teenuste geograafilisele päritolule. Sellise kollektiivkaubamärgi või sertifitseerimismärgi omanikul ei ole õigust keelata kolmandatel isikutel kasutada äritegevuses head äritava järgides kaupade või teenuste geograafilist päritolu näitavaid tähiseid.
 
-(5) Kollektiivkaubamärgi kasutamist vähemalt ühe kollektiivkaubamärgi omanikuks oleva ühenduse liikme poolt ja garantiimärgi kasutamist garantiimärgi omaniku loal vähemalt ühe isiku poolt, kelle kaubal või teenusel on põhikirjas sätestatud tunnused, loetakse kaubamärgi kasutamiseks käesoleva seaduse § 17 tähenduses.
+(5) Kollektiivkaubamärgi või sertifitseerimismärgi kasutamist iga selle kasutamiseks õigustatud isiku poolt loetakse kaubamärgi kasutamiseks käesoleva seaduse § 17 tähenduses.

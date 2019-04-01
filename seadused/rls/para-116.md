@@ -1,3 +1,3 @@
-# § 116. Kaebuse ja vaidlustusavalduse esitamine
+# § 116. Kaebuse ja avalduse esitamine
 
-Tööstusomandi apellatsioonikomisjonile kaebuse või vaidlustusavalduse esitamise eest tasutakse riigilõivu 160 eurot.
+Tööstusomandi apellatsioonikomisjonile kaebuse või avalduse esitamise eest tasutakse riigilõivu 160 eurot.

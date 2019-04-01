@@ -1,5 +1,7 @@
-# § 65. Kollektiivkaubamärgi ja garantiimärgi ainuõiguse kaitse erisused
+# § 65. Kollektiivkaubamärgi ja sertifitseerimismärgi ainuõiguse kaitse erisused
 
-(1) Kollektiivkaubamärgi või garantiimärgi kasutaja võib kaubamärgiõiguste kaitse hagi esitada ainult kaubamärgiomaniku nõusolekul. Kollektiivkaubamärgi või garantiimärgi kasutaja võib pärast kaubamärgiomanikule teate saatmist ainuõiguse rikkumise kohta hagi esitada ka kaubamärgiomaniku nõusolekuta, kui kaubamärgiomanik ei ole mõistliku aja jooksul ise hagi esitanud.
+(1) Kollektiivkaubamärgi või sertifitseerimismärgi kasutamiseks õigustatud isikul on õigus esitada ainuõiguse kaitse hagi ainult kaubamärgiomaniku nõusolekul.
 
-(2) Kollektiivkaubamärgi või garantiimärgi kasutajal on õigus kantud kahju eest hüvitise saamiseks astuda kaubamärgiomaniku hagi alusel algatatud protsessi.
+(2) Kollektiivkaubamärgi või sertifitseerimismärgi kasutamiseks õigustatud isikul on õigus talle tekitatud kahju hüvitamiseks ühineda kaubamärgiomaniku ainuõiguse kaitse hagi alusel algatatud kohtumenetlusega.
+
+(3) Kollektiivkaubamärgi või sertifitseerimismärgi omanikul on õigus nõuda kahju hüvitamist kaubamärgi kasutamiseks õigustatud isikute nimel, kes on kandnud kaubamärgi õigusvastase kasutamise tõttu kahju.

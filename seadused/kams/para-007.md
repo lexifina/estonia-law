@@ -2,7 +2,7 @@
 
 (1) Kohus tunnistab kaubamärgi üldtuntust kaubamärgiomaniku nõudel. Kaubamärgi üldtuntust tunnistatakse ainult juhul, kui see on seotud kaubamärgi õiguskaitsealase hagi või kaebuse menetlusega.
 
-(2) Patendiamet tunnistab kaubamärgi üldtuntust ainult seoses selle või muu kaubamärgi registreerimise menetlusega. Tööstusomandi apellatsioonikomisjon loeb kaubamärgi üldtuntuks ainult seoses Patendiameti otsuse peale esitatud kaebuse või kaubamärgi kaitstavusalase vaidlustusavalduse lahendamisega.
+(2) Patendiamet tunnistab kaubamärgi üldtuntust ainult seoses selle või muu kaubamärgi registreerimise menetlusega. Tööstusomandi apellatsioonikomisjon loeb kaubamärgi üldtuntuks ainult seoses Patendiameti otsuse peale esitatud kaebuse või kaubamärgi kaitstavusalase vaidlustusavalduse või kaubamärgiomaniku ainuõiguse tühiseks tunnistamise avalduse lahendamisega.
 
 (3) Üldtuntuse tunnistamisel arvestatakse muu hulgas kaubamärgi:
 

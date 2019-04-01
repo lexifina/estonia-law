@@ -1,6 +1,6 @@
 # § 37. Taotluse sisu- ja vorminõuete kontrollimine
 
-(1) Kui taotluse sisu- ja vorminõuete kontrollimise käigus selgub, et taotluses puudub mõni käesoleva seaduse §-s 28 nimetatud dokument või dokumendid ei vasta §-des 30–33 kehtestatud nõuetele või § 34 lõike 4 alusel kehtestatud nõuetele, teatab Patendiamet sellest taotlejale kirjalikult ja annab puuduste kõrvaldamiseks või selgituste andmiseks vähemalt kahekuulise tähtaja.
+(1) Kui taotluse sisu- ja vorminõuete kontrollimise käigus selgub, et taotluses puudub mõni käesoleva seaduse §-s 28 nimetatud dokument, taotluse andmed või dokumendid ei vasta §-des 30–33 kehtestatud nõuetele või § 31 lõike 1¹, § 31¹ lõike 2 või § 34 lõike 4 alusel kehtestatud nõuetele, teatab Patendiamet sellest taotlejale kirjalikult ja annab puuduste kõrvaldamiseks või selgituste andmiseks vähemalt kahekuulise tähtaja.
 
 (2) Kui taotleja oma vastuses käesoleva paragrahvi lõikes 1 nimetatud teatele puudusi ei kõrvalda, tehakse taotluse osalise või täieliku tagasilükkamise otsus.
 

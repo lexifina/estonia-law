@@ -2,7 +2,7 @@
 
 (1) Kaubamärgi õiguskaitse kehtivusaja pikendamise avalduse esitamise eest tasutakse riigilõivu 195 eurot.
 
-(2) Kollektiivkaubamärgi ja garantiimärgi õiguskaitse kehtivusaja pikendamise avalduse esitamise eest tasutakse riigilõivu 245 eurot.
+(2) Kollektiivkaubamärgi, sertifitseerimismärgi ja garantiimärgi õiguskaitse kehtivusaja pikendamise avalduse esitamise eest tasutakse riigilõivu 245 eurot.
 
 (3) Patenditaotluse, patendi ja Euroopa patendi jõushoidmise eest tasutakse riigilõivu:
 

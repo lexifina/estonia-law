@@ -6,7 +6,7 @@
 
 (3) Eelmärge kantakse andmebaasi taotleja, omaniku või muu isiku teate või avalduse alusel tööstusomandi seaduses või muus seaduses sätestatud õiguse kohta tulevikus tehtava kande tagamiseks. Eelmärge tehakse muu hulgas taotluse või registreeringu jagamise sooviavalduse saabumise kohta.
 
-(4) Vastuväitena kantakse andmebaasi taotlejalt, omanikult, apellatsioonikomisjonilt või kohtult saabunud teade kaebuse, vaidlustusavalduse, vaide või hagi esitamise kohta Patendiameti ja avalikkuse teavitamiseks kande võimalikust muutumisest registris.
+(4) Vastuväitena kantakse andmebaasi taotlejalt, omanikult, apellatsioonikomisjonilt või kohtult saabunud teade kaebuse, avalduse, vaide või hagi esitamise kohta Patendiameti ja avalikkuse teavitamiseks kande võimalikust muutumisest registris.
 
 (5) Keelumärge kantakse andmebaasi taotleja, omaniku, muu isiku või kohtu teate, avalduse, otsuse või määruse alusel tööstusomandi seaduses või muus seaduses sätestatud õiguse tagamiseks või õigusrikkumise vältimiseks. Keelumärge tehakse muu hulgas tööstusomandi seaduses sätestatud juhtudel autori nime avaldamise keelu korral, tööstusomandi eseme käsutamise piiramiseks või keelamiseks seoses litsentsi või pandi registreerimisega või omaniku pankrotiga seonduvalt, kui tööstusomandi ese kuulub pankrotivara hulka.
 

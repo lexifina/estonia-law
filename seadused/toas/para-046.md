@@ -1,5 +1,5 @@
-# § 46. Kaebuse või vaidlustusavalduse parandamine ja täiendamine
+# § 46. Kaebuse või avalduse parandamine ja täiendamine
 
-(1) Kaebuses või vaidlustusavalduses võib kaebaja või vaidlustusavalduse esitaja põhjendatud kirjaliku avaldusega teha lõppmenetluse alguseni parandusi ja täiendusi, mis ei laienda kaebuse või vaidlustusavalduse esitamise kuupäeval selles esitatud nõude alust ja sisu.
+(1) Kaebuses või avalduses võib kaebaja või avalduse esitaja põhjendatud kirjaliku avaldusega teha lõppmenetluse alguseni parandusi ja täiendusi, mis ei laienda kaebuse või avalduse esitamise kuupäeval selles esitatud nõude alust ja sisu.
 
-(2) Tööstusomandi seadustes sätestatud juhtudel võib taotleja või omanik piirata õiguskaitse ulatust ja nõuda kaebuse või vaidlustusavalduse menetlemist, lähtudes uuest õiguskaitse ulatusest.
+(2) Kui apellatsioonikomisjoni menetluse ajal piiratakse tööstusomandi eseme õiguskaitse ulatust, jätkab apellatsioonikomisjon kaebuse või avalduse menetlemist õiguskaitse piiratud ulatusest lähtudes.

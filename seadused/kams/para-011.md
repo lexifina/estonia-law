@@ -16,6 +16,10 @@
 
 - 7) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1001 alusel registreerimiseks esitatud kaubamärk, kui taotluse esitamise kuupäev, prioriteedikuupäev või Eesti registreeringu alusel omandatud vanemusekuupäev on varasem. Registreerimiseks esitatud kaubamärk on varasem kaubamärk ainult juhul, kui see registreeritakse.
 
+(1¹) Registreeritud päritolunimetus, geograafiline tähis või sordinimi on varasem õigus, kui taotlus päritolunimetuse, geograafilise tähise või sordi registreerimiseks on esitatud enne kaubamärgi registreerimise taotluse esitamise kuupäeva või prioriteedikuupäeva.
+
 (2) Muu varasema õiguse määramisel arvestatakse vastava õiguse Eestis omandamise kuupäeva.
+
+(2¹) Kaubamärgi kontrollimisel käesoleva seaduse § 10 lõike 1 punkti 4 suhtes arvestatakse ettevõtja tegevusaladena neid lõppenud aruandeaasta tegevusalasid ja uude aruandeaastasse kavandatud tegevusalasid, mis olid äriregistrile teatatud või majandusaasta aruandes näidatud enne taotluse esitamise kuupäeva, rahvusvahelise registreerimise kuupäeva või prioriteedikuupäeva.
 
 (3) Kui õigused kaubamärgile või muud õigused on tekkinud ühel ja samal kuupäeval, ei teki neil üksteise suhtes eelist.

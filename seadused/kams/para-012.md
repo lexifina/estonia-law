@@ -16,6 +16,6 @@
 
 (4) Kaupade ja teenuste liigitus Nizza klassifikatsiooni järgi ei oma tähendust kaupade ja teenuste samaliigilisuse määratlemisel.
 
-(5) Kaubamärk võib sisaldada mittekaitstavat osa, kui see ei vähenda kaubamärgi eristatavust ega riku teiste isikute õigusi.
+(5) [Kehtetu]
 
-(6) Kui registreeritud kaubamärgi mittekaitstav osa on kaubamärgi hilisema kasutamise käigus omandanud eristusvõime või omandanud üldtuntuse, võib taotleda registreeritud kaubamärgi uuesti registreerimist, et õiguskaitse hõlmaks kogu märki.
+(6) [Kehtetu]

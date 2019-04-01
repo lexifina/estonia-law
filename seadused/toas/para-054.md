@@ -1,9 +1,23 @@
 # § 54. Menetluse peatamine, jätkamine ja lõpetamine
 
-(1) Kaebuse või vaidlustusavalduse menetluse võib apellatsioonikomisjoni esimees oma ainuisikulise otsusega peatada tsiviilkohtumenetluse seadustikus menetluse peatamise kohta käivate sätete alusel, ühe menetlusosalise põhjendatud avalduse alusel või menetlusosaliste ühise avalduse alusel.
+(1) Apellatsioonikomisjoni esimees võib kaebuse või avalduse menetluse oma ainuisikulise otsusega peatada enda algatusel või menetlusosalise avalduse alusel tsiviilkohtumenetluse seadustikus sätestatud menetluse peatamise alustel või menetlusosaliste ühise avalduse alusel. Kui apellatsioonikomisjoni esimees jätab menetlusosalise avalduse menetluse peatamiseks rahuldamata, teeb ta selle kohta otsuse.
 
 (2) Menetluse peatamise tinginud asjaolude äralangemisel otsustab apellatsioonikomisjoni esimees menetluse jätkamise oma ainuisikulise otsusega.
 
-(3) Kui kaebuse või vaidlustusavalduse esitaja võtab kaebuse või vaidlustusavalduse tagasi, lõpetab apellatsioonikomisjoni esimees menetluse oma ainuisikulise otsusega. Menetluse lõpetamise otsuse ärakiri saadetakse Patendiametile ka siis, kui Patendiamet ei olnud menetlusosaline.
+(2¹) Menetluse peatamise korral katkeb kõigi menetlustähtaegade kulgemine ja peatamise lõppemisel algab tähtaja kulgemine täies ulatuses uuesti. Menetluse peatamise aja kestel tehtud menetlustoimingud on tühised.
+
+(3) Kaebuse või avalduse menetlus lõpetatakse apellatsioonikomisjoni esimehe ainuisikulise otsusega ning otsus saadetakse viivitamata kaebajale või avalduse esitajale, kui:
+
+- 1) kaebaja või avalduse esitaja võtab kaebuse või avalduse tagasi;
+
+- 2) menetlusosalised sõlmivad vaidluses kompromissi vastavalt käesoleva seaduse §-le 54²;
+
+- 3) vaidlustatud tööstusomandi ese on registrist kustutatud või selle taotlusest on loobutud;
+
+- 4) avalduse esitaja puudub või avalduse esitaja ja taotleja või omanik on üks ja sama isik;
+
+- 5) esineb käesoleva seaduse § 47 lõikes 3 või § 58 lõikes 5 nimetatud alus.
 
 (4) [Kehtetu]
+
+(5) Kui teine menetlusosaline teatab apellatsioonikomisjonile, et ta ei vaidle kaebusele või avaldusele vastu, või tunnustab menetluses enda vastu esitatud nõuet, rahuldatakse kaebus või avaldus otsust põhjendamata apellatsioonikomisjoni esimehe ainuisikulise otsusega.

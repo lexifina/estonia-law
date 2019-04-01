@@ -1,6 +1,6 @@
 # § 51¹. Registri avalikkus
 
-(1) Enne kaubamärgi registreerimise otsuse kohta teate avaldamist on lubatud registrist väljastada kaubamärgi reproduktsiooni, registreerimistaotluse numbrit, registreerimistaotluse esitamise kuupäeva, prioriteediandmeid, taotleja nime, taotleja esindaja nime, kaupade ja teenuste loetelu ning rahvusvahelise klassifikatsiooni klasside numbreid.
+(1) Enne kaubamärgi registreerimise otsuse kohta teate avaldamist on lubatud registrist väljastada kaubamärgi reproduktsiooni koos asjakohasel juhul kirjelduse ja üldtunnustatud värvikoodidega, registreerimistaotluse numbrit, registreerimistaotluse esitamise kuupäeva, prioriteediandmeid, taotleja nime, taotleja esindaja nime, kaupade ja teenuste loetelu ning rahvusvahelise klassifikatsiooni klasside numbreid.
 
 (2) Enne kaubamärgi registreerimise otsuse kohta teate avaldamist võib registritoimikuga tutvuda taotleja, isik, kellel on selleks taotleja kirjalik luba, või isik, kes tõendab, et taotleja on lubanud pärast kaubamärgi registreerimist süüdistada teda oma kaubamärgiomaniku ainuõiguse rikkumises.
 

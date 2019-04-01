@@ -4,4 +4,4 @@
 
 (2) Kasuliku mudeli registreerimise taotlemise õiguse ülemineku korral seaduse alusel kohaldatakse taotleja elukoha ja asukohamaa seadust.
 
-(3) Käesoleva paragrahvi 1. või 2. lõike kohase kasuliku mudeli registreerimise taotlemise õiguse ülemineku õiguslik alus ja autori andmed näidatakse ära registreerimistaotluses. Põhjendatud kahtluse korral on Patendiametil ja kohtul õigus nõuda kasuliku mudeli registreerimise taotlemise õigust ja leiutise autorsust tõendavaid dokumente.
+(3) Käesoleva paragrahvi 1. või 2. lõike kohase kasuliku mudeli registreerimise taotlemise õiguse ülemineku õiguslik alus ja autori andmed näidatakse ära registreerimistaotluses. Põhjendatud kahtluse korral on Patendiametil, apellatsioonikomisjonil ja kohtul õigus nõuda kasuliku mudeli registreerimise taotlemise õigust ja leiutise autorsust tõendavaid dokumente.

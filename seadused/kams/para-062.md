@@ -1,13 +1,15 @@
-# § 62. Kollektiivkaubamärgi või garantiimärgi põhikiri
+# § 62. Kollektiivkaubamärgi või sertifitseerimismärgi põhikiri
 
-(1) Kollektiivkaubamärgi või garantiimärgi registreerimise taotluses peab sisalduma kollektiivkaubamärgi või garantiimärgi põhikiri (edaspidi põhikiri).
+(1) Kollektiivkaubamärgi või sertifitseerimismärgi registreerimise taotluses peab sisalduma kollektiivkaubamärgi või sertifitseerimismärgi põhikiri (edaspidi põhikiri).
 
-(2) Kollektiivkaubamärk või garantiimärk registreeritakse juhul, kui puuduvad õiguskaitset välistavad asjaolud ja:
+(1¹) Kollektiivkaubamärgi puhul peab põhikiri sisaldama loetelu nendest ühenduse liikmetest, kelle kaupu või teenuseid kollektiivkaubamärgiga tähistatakse, ühenduse liikmeks astumise tingimusi ja korda ning kaubamärgi kasutamise tingimusi, sealhulgas karistusi. Sellise kollektiivkaubamärgi puhul, mis kaubanduses võib tähistada kaupade või teenuste geograafilist päritolu, peab põhikiri võimaldama igal isikul, kelle kaubad või teenused pärinevad vastavast geograafilisest piirkonnast, saada ühenduse liikmeks, kui ta täidab põhikirja muid tingimusi.
 
-- 1) põhikiri ei ole vastuolus avaliku korra ja heade tavadega;
+(1²) Sertifitseerimismärgi puhul peab põhikiri sisaldama nende isikute määratlust, kellel on lubatud sertifitseerimismärki kasutada, sertifitseerimismärgiga sertifitseeritavaid tunnuseid ning teavet selle kohta, kuidas sertifitseerimisasutus neid tunnuseid testib ja sertifitseerimismärgi kasutamist kontrollib, samuti sertifitseerimismärgi kasutamise tingimusi, sealhulgas karistusi.
 
-- 2) garantiimärgi puhul põhikiri sisaldab garantiimärgiga tähistatavate kaupade ja teenuste nõutavate ühiste tunnuste loetelu, mida saab kasutada kvaliteedikontrolli alusena;
+(1³) Põhikiri ei tohi olla vastuolus avaliku korra ja heade tavadega.
 
-- 3) kollektiivkaubamärgi puhul on põhikirjale lisatud ühenduse liikmete loetelu, kelle kaupu ja teenuseid kollektiivkaubamärgiga tähistatakse, ning põhikiri sisaldab ühenduse liikmeks astumise tingimusi ja korda.
+(1⁴) Täpsemad nõuded põhikirjale kehtestatakse kaubamärgimäärusega.
 
-(3) Põhikirja muutmine jõustub muudatuste registrisse kandmisel. Muudatus kantakse registrisse ainult juhul, kui põhikiri ei lähe käesoleva paragrahvi lõikes 2 sätestatud nõuetega vastuollu.
+(2) [Kehtetu]
+
+(3) Põhikirja muutmisel tuleb esitada Patendiametile muudetud põhikiri. Põhikirja muudatused jõustuvad nende registrisse kandmisel. Põhikirja muudatused kantakse registrisse ainult juhul, kui muudetud põhikirja puhul on täidetud käesoleva seaduse § 62¹ lõikes 1 sätestatud tingimused.

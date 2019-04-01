@@ -2,6 +2,8 @@
 
 (1) Kaubamärgi reproduktsioon peab andma kaubamärgist täieliku ja täpse ettekujutuse.
 
-(2) Ruumilise kaubamärgi reproduktsioonil võib esitada kaubamärgist ühe vaate või mitu vaadet.
+(1¹) Kaubamärgi liigid ja nõuded nende kujutamisele kehtestatakse kaubamärgimäärusega.
 
-(3) Patendiamet võib nõuda kaubamärgi sõnalise osa transliteratsiooni ja tõlget.
+(2) [Kehtetu]
+
+(3) [Kehtetu]

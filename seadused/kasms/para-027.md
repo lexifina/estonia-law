@@ -4,10 +4,6 @@
 
 (2) Taotleja võib esitada kaebuse apellatsioonikomisjonile kahe kuu jooksul Patendiameti otsuse kuupäevast arvates, tasudes riigilõivu.
 
-(3) Apellatsioonikomisjonil on oma otsusega õigus:
+(3) [Kehtetu]
 
-- 1) jätta kaebus rahuldamata või
-
-- 2) kohustada Patendiametit oma otsust tühistama ja apellatsioonikomisjoni otsuses toodud asjaolusid arvestades menetlust jätkama.
-
-(4) Kaebuse rahuldamisel makstakse riigilõiv tagasi.
+(4) [Kehtetu]
