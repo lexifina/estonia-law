@@ -1,6 +1,6 @@
 # § 60. Kohtumenetluse erisused kaubamärgiasjades
 
-(1) Kaubamärgi õiguskaitsega seotud kaebused ja hagid alluvad Patendiameti asukohajärgsele maakohtule.
+(1) Kaubamärgi õiguskaitse, kehtivuse ja õigusvastase kasutamisega seotud kaebusi ja hagisid, hagi tagamise ja esialgse õiguskaitse taotlusi ning muid käesolevas seaduses nimetatud kaebusi ja hagisid vaatab läbi Harju Maakohus.
 
 (2) [Kehtetu]
 

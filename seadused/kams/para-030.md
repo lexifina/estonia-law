@@ -8,7 +8,7 @@
 
 - 3) taotleja esindaja nimi, kui taotlejal on esindaja;
 
-- 4) välisriigi isiku Eestis asuva tegutseva kaubandus- või tööstusettevõtte aadress, kui sellel isikul ei ole esindajat;
+- 4) välisriigi isiku Euroopa Majanduspiirkonna lepingu osalisriigis asuva tegutseva kaubandus- või tööstusettevõtte aadress, kui sellel isikul ei ole esindajat;
 
 - 5) kaubamärgi reproduktsioon;
 
@@ -16,9 +16,13 @@
 
 - 7) prioriteedinõue, kui taotletakse prioriteeti;
 
-- 8) värvide loetelu, kui kaubamärgi reproduktsioon on värviline;
+- 8) [Kehtetu]
 
-- 9) sellekohane märge, kui märk on ruumiline;
+- 9) [Kehtetu]
+
+- 9¹) märge kaubamärgi liigi kohta;
+
+- 9²) viide üldtunnustatud värvikoodidele, kui kaubamärgi liik on värvimärk;
 
 - 10) taotleja või tema esindaja allkiri.
 

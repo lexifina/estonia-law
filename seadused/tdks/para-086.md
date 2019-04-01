@@ -1,6 +1,6 @@
 # § 86. Tööstusdisainilahendusalaste vaidluste lahendamise erisused
 
-(1) Käesolevas seaduses nimetatud kaebused ja hagid alluvad Patendiameti asukohajärgsele kohtule.
+(1) Tööstusdisainilahenduse õiguskaitse, kehtivuse ja õigusvastase kasutamisega seotud kaebusi ja hagisid, hagi tagamise ja esialgse õiguskaitse taotlusi ning muid käesolevas seaduses nimetatud kaebusi ja hagisid vaatab läbi Harju Maakohus.
 
 (1¹) [Kehtetu]
 
