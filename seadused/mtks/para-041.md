@@ -1,3 +1,3 @@
-# § 41.
+# § 41. Registri koosseis
 
-–
+[Kehtetu]
