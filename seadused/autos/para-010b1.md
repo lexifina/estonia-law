@@ -1,3 +1,3 @@
-# § 10¹.
+# § 10¹. Piraatkoopia
 
 [Kehtetu]

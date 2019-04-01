@@ -1,3 +1,3 @@
-# § 81⁶.
+# § 81⁶. Menetlus
 
 [Kehtetu]

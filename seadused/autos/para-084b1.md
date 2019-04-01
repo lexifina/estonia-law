@@ -1,3 +1,3 @@
-# § 84¹.
+# § 84¹. Teatud kaubaga kauplemise keeld
 
 [Kehtetu]
