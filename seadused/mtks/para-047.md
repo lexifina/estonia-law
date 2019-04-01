@@ -1,3 +1,3 @@
-# § 47.
+# § 47. Tunnistuse väljaandmine
 
 [Kehtetu]
