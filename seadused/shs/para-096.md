@@ -2,7 +2,7 @@
 
 (1) Toetatud elamise teenuse sisuks olevaid käesoleva seaduse § 94 lõikes 2 nimetatud tegevusi võib ellu viia toetatud elamise teenust saama õigustatud isiku kasutusse antud eluruumides või muudes nimetatud teenuse osutamiseks sobivates kohtades.
 
-(2) Hinnangu toetatud elamise teenuse osutamise kestuse ja tegevuste soovitusliku sageduse kohta kuus annab ning raske, sügava või püsiva kuluga psüühikahäire olemasolu, sealhulgas diagnoosi märgib psühhiaater või rehabilitatsiooniteenuse osutaja Sotsiaalkindlustusametile esitatavas kirjalikus hinnangus või rehabilitatsiooniplaanis.
+(2) Hinnangu toetatud elamise teenuse osutamise kestuse ja tegevuste soovitusliku sageduse kohta kuus annab Sotsiaalkindlustusamet.
 
 (3) Toetatud elamise teenuse raames isiku kasutusse antav eluruum peab vastama ehitusseadustiku § 11 lõike 4 ja elamuseaduse § 7 lõike 1 punkti 2 alusel kehtestatud nõuetele.
 

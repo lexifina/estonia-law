@@ -26,6 +26,10 @@
 
 (7) Kuni 2019. aasta 31. detsembrini võib erihoolekandeteenust osutada tegevusjuhendaja, kellel on põhiharidus, kes vastab § 86 lõikes 3 sätestatud nõudele ning kes on läbinud nimetatud paragrahvi lõike 7 alusel kehtestatud kava kohase koolituse.
 
+(7¹) Enne 2019. aasta 1. aprilli esitatud erihoolekandeteenuse saamise taotlusi, mille menetlustoimingutega ei ole 2019. aasta 1. aprilliks alustatud, menetleb Sotsiaalkindlustusamet 2019. aasta 1. aprillist kehtivatel tingimustel ja korras.
+
+(7²) Enne 2019. aasta 1. aprilli erihoolekandeteenuse järjekorda pandud isikute, välja arvatud kohtumääruse alusel ööpäevaringset erihooldusteenust saama suunatud isikute toetusvajadust hindab Sotsiaalkindlustusamet enne isikule suunamisotsuse väljastamist, kuid hiljemalt 2022. aasta 31. märtsil.
+
 (8) Alla 18-aastase isiku enne 2016. aasta 1. jaanuari esitatud rehabilitatsiooniteenuse saamise taotlus vaadatakse läbi ja rehabilitatsiooniteenuse osutamine otsustakse kuni 2015. aasta 31. detsembrini kehtinud sotsiaalhoolekande seaduse redaktsiooni kohaselt.
 
 (9) Alla 18-aastaselt isikult, kellele rehabilitatsiooniteenuse osutamise otsus oli tehtud hiljemalt 2015. aasta 31. detsembril ning käesoleva paragrahvi lõikes 8 sätestatud juhul võtab Sotsiaalkindlustusamet sotsiaalse rehabilitatsiooni teenuse eest tasu maksmise kohustuse üle, osutades sotsiaalse rehabilitatsiooni teenust kuni rehabilitatsiooniplaani kehtivuse lõppemiseni, kuid mitte kauem kui 2018. aasta 31. detsembrini. Kui käesolevas lõikes nimetatud isikul ei ole kehtivat rehabilitatsiooniplaani, määrab rehabilitatsioonimeeskond rehabilitatsiooniplaani koostamisel selle kehtivuse.

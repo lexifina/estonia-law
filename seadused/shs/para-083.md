@@ -12,7 +12,7 @@
 
 - 5) tagama, et temaga lepingulises suhtes olev teenust vahetult osutav isik vastab käesoleva seaduse §-s 86 sätestatud nõuetele;
 
-- 6) koostama erihoolekandeteenust saama suunatud isikule tegevusplaani;
+- 6) koostama erihoolekandeteenust saama suunatud isikule personaalse tegevusplaani, lähtudes teenusevajaduse hindamisel tuvastatud toetusvajadusest eri eluvaldkondades;
 
 - 7) erihoolekandeteenuse osutamise vältel aktiivselt tegelema isikuga, kaasates teda vastavalt tema võimetele ja vajadustele teenuse sisuna sätestatud tegevuste elluviimisse;
 

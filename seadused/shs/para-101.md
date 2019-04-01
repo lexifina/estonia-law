@@ -8,7 +8,7 @@
 
 - 3) 18-aastasel kuni riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud täisealisel isikul on tuvastatud töövõimetoetuse seaduse alusel puuduv töövõime;
 
-- 4) täisealise isiku rehabilitatsiooniplaanis on märgitud ööpäevaringse erihooldusteenuse vajadus;
+- 4) isiku toetusvajaduse hindamisel on tuvastatud ööpäevaringse erihooldusteenuse vajadus;
 
 - 5) täisealise isiku toimetulekut ei ole võimalik tagada muu käesolevas seaduses nimetatud sotsiaalteenusega;
 

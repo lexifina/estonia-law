@@ -18,7 +18,7 @@
 
 - 5) teenuse saamise eesmärk;
 
-- 6) soovitatavad tegevused eesmärgi saavutamiseks;
+- 6) [Kehtetu]
 
 - 7) teenuse osutamise soovituslik minimaalne sagedus;
 
