@@ -1,7 +1,9 @@
 # § 61. Mikrolülituse topoloogia alaste vaidluste lahendamise erisused
 
-(1) Käesolevas seaduses nimetatud kaebused ja hagid alluvad Patendiameti asukohajärgsele kohtule.
+(1) Mikrolülituse topoloogia õiguskaitse, kehtivuse ja õigusvastase kasutamisega seotud kaebusi ja hagisid, hagi tagamise ja esialgse õiguskaitse taotlusi ning muid käesolevas seaduses nimetatud kaebusi ja hagisid vaatab läbi Harju Maakohus.
 
-(1¹) Maailma Kaubandusorganisatsiooni asutamislepingu (RT II 1999, 22, 123) lisa 1C intellektuaalomandi õiguste kaubandusaspektide lepingu artikli 50 kohaste ajutiste meetmete rakendamine kuulub rikkumise toimumise koha järgse maakohtu alluvusse. Hagi tagamise taotlus vaadatakse läbi viivitamata.
+(1¹) [Kehtetu]
+
+(1²) Isikul, kelle vastu on esitatud hagi käesoleva seaduse § 60 alusel, on õigus esitada vastuhagi § 56 lõikes 2, § 57 lõikes 1 või 3 või § 58 lõikes 1 nimetatud nõudes.
 
 (2) Mikrolülituse topoloogiaga seotud vaidluse asjus jõustunud kohtulahendi ärakiri saadetakse viivitamatult Patendiametile.
