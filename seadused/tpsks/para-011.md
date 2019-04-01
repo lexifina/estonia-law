@@ -16,4 +16,6 @@
 
 - 6) seda on kirjeldatud rahvusvahelise organisatsiooni välja antud kataloogis.
 
+(2¹) Puuvilja- ja marjakultuuri puhul loetakse tuntud sordiks ka Eestis või teises liikmesriigis enne 2012. aasta 30. septembrit turustatud puuvilja- ja marjakultuuri sort, millel oli selleks kuupäevaks nõuetele vastav sordikirjeldus või mis oli selleks kuupäevaks registreeritud.
+
 (3) Sort, mille registreerimiseks, kaitse alla võtmiseks või sordilehte võtmiseks on esitatud taotlus, on tuntud registripidajale taotluse esitamise päevast alates, eeldades, et pärast taotluse esitamist sort registreeritakse, võetakse kaitse alla või sordilehte.

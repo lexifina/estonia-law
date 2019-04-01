@@ -1,6 +1,6 @@
 # § 248. Taimepassi ja fütosanitaarsertifikaadi väljastamine ning taimepassi väljastamise õiguse saamine
 
-(1) Taimepassi väljastamise eest tasutakse riigilõivu 5 eurot iga 100 taimepassi kohta.
+(1) Taimepassi, välja arvatud seemnekartuli kohta taimepassi väljastamise eest tasutakse riigilõivu 5 eurot iga 100 taimepassi kohta.
 
 (2) Taimede, taimsete saaduste ja muude objektide Eestist ühendusevälisesse riiki toimetaja tasub taimetervise kontrolli ja fütosanitaarsertifikaadi või reekspordi fütosanitaarsertifikaadi väljastamise eest riigilõivu:
 

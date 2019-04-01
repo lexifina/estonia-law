@@ -2,7 +2,9 @@
 
 (1) Seemne ja paljundusmaterjali sertifitseerimise korraldab seemne või paljundusmaterjali sordi omaniku, esindaja või säilitaja taotluse alusel Põllumajandusamet. Kultiveerimismaterjali sertifitseerimise korraldab kultiveerimismaterjali tootmise või turustamisega tegeleva tarnija taotluse alusel Keskkonnaamet.
 
-(2) Sertifitseeritakse sordilehte või EL põllu- või köögiviljakultuuride sordilehte võetud sordi seemet ja seemnekartulit, tuntud, sordiregistrisse kantud või kaitse alla võetud puuvilja- ja marjakultuuride sortide paljundusmaterjali ning kultiveerimismaterjali.
+(2) Sertifitseeritakse kultiveerimismaterjali, sordilehte või EL põllukultuuride või köögiviljakultuuride sordilehte võetud sordi seemet ja seemnekartulit ning sordilehte või EL puuvilja- ja marjakultuuride sordilehte võetud sordi paljundusmaterjali.
+
+(2¹) Sordilehte võetud põllu- või köögiviljakultuuri sordi seemet ning puuvilja- või marjakultuuri sordi paljundusmaterjali liigist, mille sorte ei võeta EL põllukultuuride, köögiviljakultuuride ega puuvilja- ja marjakultuuride sordilehte, sertifitseeritakse ja kontrollitakse Eestis.
 
 (3) Sordi sordilehest väljaarvamise korral sertifitseeritakse ja on lubatud turustada selle seemet ja seemnekartulit väljaarvamise aastast arvates kolmanda aasta 30. juunini.
 

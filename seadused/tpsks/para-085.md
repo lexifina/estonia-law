@@ -1,13 +1,15 @@
-# § 85. Volituse lõppemine
+# § 85. Seemneproovi võtmise tegevusloa taotlemine
 
-(1) Volitus lõpeb:
+(1) Seemneproovi võtmise tegevusloa taotluse lahendab tegevusloa andmisega või sellest keeldumisega Põllumajandusamet.
 
-- 1) volitusest loobumise korral;
+(2) Seemneproovi võtmise tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduse § 19 lõikes 2 sätestatud andmetele järgmised andmed:
 
-- 2) volituse tähtaja möödumisega;
+- 1) kehtiva seemneproovi võtja aluskoolituse läbimise tunnistuse number;
 
-- 3) volitatu surma korral;
+- 2) seemneproovi võtja nõuetele vastava isiku nimi ja kontaktandmed;
 
-- 4) volituse tagasivõtmise korral.
+- 3) teave selle kohta, kas soovitakse osutada seemneproovi võtmise teenust.
 
-(2) Põllumajandusamet võtab viivitamata tarvitusele meetmed haldusülesande täitmise tagamiseks, kui haldusleping lõpetatakse ühepoolselt või kui esineb muu põhjus, mis takistab isikul jätkata haldusülesande täitmist.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud andmed kantakse taimekaitseseaduse § 30 lõike 1 alusel asutatud taimetervise registrisse.
+
+(4) Seemneproovi võtmise tegevusloa taotluse lahendamise eest ei tasu isik riigilõivu.

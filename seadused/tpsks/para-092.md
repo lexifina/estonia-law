@@ -1,19 +1,3 @@
-# § 92. Volituse lõppemine, peatamine ja tagasivõtmine
+# § 92. Seemneproovi analüüsimise tegevusloa kontrolliese
 
-(1) Volitus lõpeb:
-
-- 1) volitusest loobumise korral;
-
-- 2) volituse tähtaja möödumisega;
-
-- 3) volitatu surma korral;
-
-- 4) volituse tagasivõtmise korral.
-
-(2) Seemneproovi võtjal on õigus volitusest loobuda, teatades sellest Põllumajandusametile posti teel lihtkirjaga vähemalt 30 päeva ette.
-
-(3) Kui seemneproovi võtja volitusega seotud tegevus ei ole nõuetekohane, on Põllumajandusametil õigus:
-
-- 1) võtta volitus tagasi ning lõpetada ühepoolselt haldusleping;
-
-- 2) peatada volitus ja anda seemneproovi võtjale tähtaeg puuduse kõrvaldamiseks. Kui tähtpäevaks puudust ei kõrvaldata või kui puudust ei ole võimalik kõrvaldada, võtab Põllumajandusamet volituse tagasi ja lõpetab ühepoolselt halduslepingu.
+Ettevõtjale antakse seemneproovi analüüsimise tegevusluba, kui tal on käesoleva seaduse nõuete kohane seemnekontrolli laboratoorium.

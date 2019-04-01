@@ -14,13 +14,19 @@
 
 - 3) sordilehest või EL põllu- või köögiviljakultuuride sordilehest väljaarvatud sordi seemne sertifitseerimiseks ja turustamiseks lubatud tähtajast on möödunud vähem kui kaks aastat;
 
-- 4) see sort on võetud nõukogu määruses (EÜ) nr 2100/94 sätestatud ühenduse sordikaitse alla;
+- 4) see sort on võetud nõukogu määruses (EÜ) nr 2100/94 ühenduse sordikaitse kohta (EÜT L 227, 01.09.1994, lk 1–30) sätestatud ühenduse sordikaitse alla;
 
 - 5) see sort on võetud riikliku sordikaitse alla;
 
 - 6) selle sordi kaitse alla võtmise taotluse menetlemine ei ole lõppenud.
 
-(5) Sorti hoitakse sordilehes kümme kalendriaastat.
+(5) Sorti hoitakse sordilehes järgmiselt:
+
+- 1) põllu- ja köögiviljakultuuri sorti kümme kalendriaastat sordilehte võtmise otsuse tegemise kuupäevast alates;
+
+- 2) puuvilja- ja marjakultuuri sorti kolmkümmend kalendriaastat sordilehte võtmise otsuse tegemise kuupäevast alates;
+
+- 3) geneetiliselt muundatud sorti sordis sisalduva geneetiliselt muundatud organismi kohta antud geneetiliselt muundatud organismide keskkonda viimise seaduses nimetatud turustamisloa või Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1829/2003 artikli 4 lõikes 2 või artikli 16 lõikes 2 nimetatud loa kehtivusaja lõpuni sordilehte võtmise otsuse tegemise kuupäevast alates.
 
 (6) Sordi sordilehte võtmise korra ning sordilehte võetavate taimeliikide loetelu kehtestab valdkonna eest vastutav minister.
 

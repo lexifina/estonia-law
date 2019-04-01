@@ -30,7 +30,7 @@
 
 - 8) tööturuteenuste ja -toetuste seaduse § 15 lõikes 2, § 16 lõikes 3, § 22 lõikes 2 ja § 23 lõikes 2 nimetatud halduslepingud;
 
-- 9) taimede paljundamise ja sordikaitse seaduse § 82 lõikes 1 ja § 90 lõikes 1 nimetatud halduslepingud;
+- 9) [Kehtetu]
 
 - 9¹) taimekaitseseaduse § 87⁴ lõikes 1 nimetatud haldusleping;
 

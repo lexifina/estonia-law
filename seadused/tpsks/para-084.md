@@ -1,15 +1,3 @@
-# § 84. Põldtunnustaja kohustused
+# § 84. Seemneproovi võtmise loakohustus
 
-Põldtunnustaja on kohustatud:
-
-- 1) täitma erapooletult temale volitusega pandud ülesanded;
-
-- 2) tagama põldtunnustamisakti ja muu dokumendi õiguspärase, nõuetekohase ja korrektse vormistamise;
-
-- 3) hoidma talle põldtunnustamisel teatavaks saanud äri- ja ametisaladust;
-
-- 4) tagama põldtunnustamisakti üleandmise Põllumajandusametile kümne tööpäeva jooksul, talivilja puhul viie tööpäeva jooksul põldtunnustamisest arvates;
-
-- 5) andma pärast volituse lõppemist käesoleva lõike punktis 4 nimetatud dokumendi üle Põllumajandusametile;
-
-- 6) esitama Põllumajandusametile tema nõudmisel kõik volitusega seotud tegevuse üle järelevalve tegemiseks vajalikud dokumendid.
+Seemne kvaliteedi määramiseks ning järelkontrolli põldkatseteks müügikonditsiooni viidud ja turustamiseks ettenähtud sertifitseeritavast seemnepartiist seemneproovi võtmiseks peab ettevõtjal olema seemneproovi võtmise tegevusluba.

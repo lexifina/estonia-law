@@ -1,8 +1,8 @@
-# § 95. Seemnete pakendaja loa- ja teatamiskohustus
+# § 95. Seemnete, välja arvatud metsapuude seemnete pakendaja teatamiskohustus
 
-(1) Metsapuude seemnete pakendamiseks peab olema tegevusluba.
+(1) [Kehtetu]
 
-(2) Käesoleva paragrahvi lõikes 1 nimetamata seemne pakendamiseks esitatakse enne tegevuse alustamist majandustegevusteade Põllumajandusametile.
+(2) Seemne pakendamiseks esitatakse enne tegevuse alustamist majandustegevusteade Põllumajandusametile.
 
 (3) Majandustegevusteates esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatule järgmised andmed:
 

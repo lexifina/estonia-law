@@ -1,6 +1,6 @@
 # § 134. Ühendusevälised riigid, millest võib puuvilja- ja marjakultuuri paljundusmaterjali importida
 
-(1) Käesoleva seaduse § 109 lõikes 3 nimetatud ühendusevälised riigid määrab kuni 2018. aasta 31. detsembrini Põllumajandusamet.
+(1) Käesoleva seaduse § 109 lõikes 3 nimetatud ühendusevälised riigid määrab juhul, kui see on ette nähtud Euroopa Komisjoni asjakohases otsuses, selles sätestatud tähtajani Põllumajandusamet.
 
 (2) Põllumajandusamet koostab nende ühenduseväliste riikide loetelu, millest on lubatud Eestisse toimetada teatud taimeliigi puuvilja- ja marjakultuuri paljundusmaterjali, ning avalikustab selle oma veebilehel.
 

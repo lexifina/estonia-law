@@ -14,4 +14,4 @@
 
 (3) Kui sort on registreeritud teises riigis, kuid sordi registreerimiskatsed on tehtud Eesti kliimatingimustest oluliselt erinevates tingimustes, võib registreerimiskatseid teha registripidaja määratud ulatuses.
 
-(4) Puuvilja- ja marjakultuuride tuntud sordi ning geneetiliste ressursside säilitamiseks ettenähtud sordi puhul ei tehta registreerimiskatseid, kui esitatud sordikirjelduse ja muude andmete alusel on võimalik tuvastada sordi nõuetekohasus.
+(4) Geneetiliste ressursside säilitamiseks ettenähtud sordi puhul ei tehta registreerimiskatseid, kui sordi nõuetekohasust on võimalik tuvastada esitatud sordikirjelduse ja muude andmete alusel.

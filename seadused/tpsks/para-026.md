@@ -12,7 +12,7 @@
 
 - 5) taotlejale on sordis sisalduva geneetiliselt muundatud organismi kohta antud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1829/2003 artikli 4 lõikes 2 või artikli 16 lõikes 2 nimetatud luba.
 
-(2) Heintaime sort muru kasvatamiseks ja köögiviljakultuuri sort võetakse sordilehte, kui see vastab käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõuetele.
+(2) Köögivilja-, puuvilja- ja marjakultuuri sort ning heintaime sort muru kasvatamiseks võetakse sordilehte, kui ta vastab käesoleva paragrahvi lõike 1 punktides 1 ja 3–5 sätestatud nõuetele.
 
 (3) Kui hübriidsordi saamiseks kasutatav koostisosa vastab käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõuetele, siis võetakse see sordilehte koostisosa sordinimega.
 

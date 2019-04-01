@@ -4,4 +4,4 @@
 
 (2) Kui registripidaja otsustab geneetiliste ressursside säilitamiseks ettenähtud sordi nõuetekohasuse või mittenõuetekohasuse sordikirjelduse ja muude andmete alusel, teeb ta otsuse 30 tööpäeva jooksul sordikirjelduse ja asjakohaste andmete saamisest arvates.
 
-(3) Kui registripidaja otsustab puuvilja- ja marjakultuuri tuntud sordi nõuetekohasuse või mittenõuetekohasuse sordikirjelduse alusel, teeb ta otsuse 30 tööpäeva jooksul sordikirjelduse saamisest arvates.
+(3) [Kehtetu]

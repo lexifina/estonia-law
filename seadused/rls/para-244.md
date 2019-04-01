@@ -16,10 +16,6 @@
 
 - 2) kõrreliste heintaimede puhul 16 eurot ühe proovi kohta ja lisaks 10 eurot iga järgmise seemneproovi võtmise eest samas ettevõttes sama proovivõtmise korra ajal.
 
-(3) Seemnepartiist sertifitseerimise eesmärgil võetud seemneproovi analüüsimise eest tasutakse riigilõivu:
-
-- 1) teraviljakultuuri liikide, õlikultuuri liikide, liblikõieliste heintaimede liikide, köögiviljakultuuri liikide, kaunviljade ja lillede puhul 60 eurot;
-
-- 2) kõrreliste heintaimede liikide puhul 24 eurot.
+(3) [Kehtetu]
 
 (4) Sertifitseeritud seemne idanevusnõuetele vastavuse kindlakstegemise eesmärgil võetud seemneproovi kordusanalüüsimise eest tasutakse riigilõivu 20 eurot.

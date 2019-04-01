@@ -1,11 +1,17 @@
-# § 89. Seemneproovi võtja volituse taotlemine
+# § 89. Seemneproovi võtmise nõuded
 
-(1) Seemneproovi võtja volituse saamiseks esitab taotleja Põllumajandusametile:
+(1) Seemneproovi võtja:
 
-- 1) avalduse volituse saamiseks;
+- 1) võtab proove rahvusvaheliselt kehtestatud metoodika kohaselt;
 
-- 2) eluloolised andmed ja töökäigu kirjelduse;
+- 2) täidab oma ülesandeid erapooletult ja nõuetekohaselt;
 
-- 3) seemneproovi võtja koolituse läbimist tõendava dokumendi koopia.
+- 3) koostab seemneproovi võtmise protokolli;
 
-(2) Põllumajandusamet vaatab käesoleva paragrahvi lõikes 1 nimetatud dokumendid läbi ja hindab taotleja vastavust seemneproovi võtjale esitatud nõuetele. Põllumajandusametil on õigus kontrollida volituse taotleja esitatud dokumentide õigsust ning vajaduse korral nõuda lisaandmeid ja -dokumente.
+- 4) sulgeb sertifitseeritava seemnepartii müügipakendi või konteineri turvakleebisega või plommiga;
+
+- 5) märgistab sertifitseeritud seemnepartii müügipakendi või konteineri Põllumajandusameti väljastatud või tootjal endal trükkida lubatud etiketiga;
+
+- 6) tagab tellimislehe, seemneproovi koti etikettide ja turvakleebiste õiguspärase, nõuetekohase ning täpse koostamise ja vormistamise.
+
+(2) Seemneproovi võtja võetud seemneproove analüüsitakse seemne kvaliteedi määramiseks eraõigusliku isiku või Eesti või Euroopa Majanduspiirkonna lepinguriigi riikliku akrediteerimisasutuse akrediteeritud seemnekontrolli laboratooriumis.

@@ -1,6 +1,6 @@
 # § 124. Nõuetele mittevastava seemne, paljundus- või kultiveerimismaterjali turustamine
 
-(1) Nõuetele mittevastava seemne, paljundus- või kultiveerimismaterjali turustamise ja importimise eest –
+(1) Nõuetele mittevastava seemne, paljundus- või kultiveerimismaterjali turustamise või importimise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 
