@@ -1,6 +1,6 @@
 # § 82. Erihoolekandeteenuse osutamise lõpetamise otsus
 
-(1) Saanud teabe, et isikule osutatav erihoolekandeteenus ei vasta tema vajadustele, on Sotsiaalkindlustusamet kohustatud kontrollima, kas isik vastab erihoolekandeteenust saama õigustatud isikule esitatavatele nõuetele ja kas osutatav teenus vastab isiku vajadustele. Sotsiaalkindlustusamet võib suunata isiku erihoolekandeteenuse vajaduse hindamiseks rehabilitatsiooniplaani koostamisele või rehabilitatsiooniplaani täiendamisele ja teenuse tulemuste hindamisele.
+(1) Kui Sotsiaalkindlustusametini on jõudnud teave, et isikule osutatav erihoolekandeteenus ei vasta tema vajadustele, on Sotsiaalkindlustusamet kohustatud kontrollima, kas isik vastab erihoolekandeteenust saama õigustatud isikule esitatavatele nõuetele, ja hindama, kas osutatav teenus vastab isiku vajadustele.
 
 (2) Kui isik ei vasta erihoolekandeteenust saama õigustatud isikule esitatavatele nõuetele, mis kehtisid teenust saama õigustatud isikule käesoleva seaduse § 70 lõikes 4 nimetatud otsuse tegemise ajal, või temale osutatav erihoolekandeteenus ei vasta tema vajadustele, tunnistab Sotsiaalkindlustusamet käesoleva seaduse § 70 lõikes 4 nimetatud otsuse kehtetuks (edaspidi erihoolekandeteenuse osutamise lõpetamise otsus), välja arvatud kohtumäärusega hoolekandeasutusse paigutatud isiku puhul.
 

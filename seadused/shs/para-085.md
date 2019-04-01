@@ -1,6 +1,6 @@
 # § 85. Tegevusplaan
 
-(1) Erihoolekandeteenuse osutaja peab suunamisotsuses esitatud eesmärgi saavutamiseks 30 päeva jooksul pärast isiku saabumist teenust saama koostama koos isikuga ja olemasolu korral koos isiku seadusliku esindajaga isikule tegevusplaani konkreetsete tegevuste elluviimiseks.
+(1) Erihoolekandeteenuse osutaja peab suunamisotsuses esitatud eesmärkide saavutamiseks 30 päeva jooksul pärast isiku saabumist teenust saama koostama koos isikuga ja olemasolu korral koos tema seadusliku esindajaga isikule personaalse tegevusplaani teenusevajaduse hindamisel tuvastatud toetusvajadusega seotud eluvaldkondades konkreetsete tegevuste elluviimiseks.
 
 (2) Tegevusplaan peab sisaldama:
 

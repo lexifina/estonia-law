@@ -2,7 +2,7 @@
 
 (1) [Kehtetu]
 
-(2) Hinnangu töötamise toetamise teenuse osutamise kestuse ja tegevuste soovitusliku sageduse kohta kuus annab ning raske, sügava või püsiva kuluga psüühikahäire olemasolu, sealhulgas diagnoosi märgib psühhiaater või rehabilitatsiooniteenuse osutaja Sotsiaalkindlustusametile esitatavas kirjalikus hinnangus või rehabilitatsiooniplaanis.
+(2) Hinnangu töötamise toetamise teenuse osutamise kestuse ja tegevuste soovitusliku sageduse kohta kuus annab Sotsiaalkindlustusamet.
 
 (3) Töötamise toetamise teenuse osutaja peab leidma teenust saama suunatud isikule sobiva töö vähemalt ühe aasta jooksul pärast isikule teenuse osutamise alustamist.
 
