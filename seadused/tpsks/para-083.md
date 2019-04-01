@@ -1,13 +1,5 @@
-# § 83. Põldtunnustaja õigused
+# § 83. Põldtunnustamise nõuded
 
-(1) Põldtunnustajal on vastavalt oma volituse ulatusele õigus:
+(1) Põldtunnustaja teeb põldtunnustamist käesolevas seaduses ja käesoleva seaduse alusel kehtestatud õigusaktides sätestatud korras.
 
-- 1) pääseda juurde põldtunnustamiseks vajalikule teabele ja dokumentidele;
-
-- 2) koostada põldtunnustamisakte;
-
-- 3) kasutada põldtunnustamise tegemiseks tehnilisi vahendeid;
-
-- 4) teha Põllumajandusametile ettepanek põldtunnustatava seemnepõllu järelkontrolli tegemiseks.
-
-(2) Põldtunnustajal on õigus volitusest loobuda, teatades sellest Põllumajandusametile posti teel lihtkirjaga vähemalt 30 päeva ette.
+(2) Põldtunnustaja annab seemnepõllu kohta selle tegelikule olukorrale vastava hinnangu ja vormistab selle kohta põldtunnustamise protokolli, mille annab Põllumajandusametile või põldtunnustamise tellijale üle kümne tööpäeva jooksul ning talivilja põldtunnustamise puhul viie tööpäeva jooksul põldtunnustamisest arvates.

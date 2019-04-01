@@ -1,3 +1,3 @@
-# § 86. Volituse peatamine ja tagasivõtmine
+# § 86. Seemneproovi võtmise tegevusloa kontrolliese
 
-Kui põldtunnustaja volitusega seotud tegevus ei ole nõuetekohane, peatab Põllumajandusamet volituse ja annab tähtaja puuduse kõrvaldamiseks. Kui tähtpäevaks puudust ei kõrvaldata, võtab Põllumajandusamet volituse tagasi ja lõpetab ühepoolselt halduslepingu.
+Ettevõtjale antakse seemneproovi võtmise tegevusluba, kui tema ise või tema ettevõttes tegutsev seemneproovi võtja nõuetele vastav isik, kellega tal on lepinguline suhe, on läbinud käesoleva seaduse § 88 kohase seemneproovi võtja koolituse, tal on selle kohta kehtiv tunnistus ning tal on seemneproovi võtmiseks sobivad tehnilised vahendid.

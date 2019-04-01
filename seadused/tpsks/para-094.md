@@ -1,5 +1,5 @@
 # § 94. Seemne ning paljundus- ja kultiveerimismaterjali pakendamine
 
-(1) Seemne, kaasa arvatud metsapuude seemne, ja seemnekartuli pakendamine käesoleva seaduse tähenduses on selle pakendamine müügipakendisse, müügipakendi sulgemine ja selle märgistamine.
+(1) Seemne, kaasa arvatud metsapuude seemne, sertifitseeritud puuvilja- ja marjakultuuri paljundusmaterjali ning seemnekartuli pakendamine käesoleva seaduse tähenduses on nende pakendamine müügipakendisse ning müügipakendi sulgemine ja selle märgistamine.
 
-(2) Aiakultuuri paljundusmaterjali ja kultiveerimismaterjali pakendamine käesoleva seaduse tähenduses on müügiks ettevalmistatud paljundusmaterjali ja metsapuude istutamiseks ettenähtud istutusmaterjali märgistamine.
+(2) Aiakultuuri paljundusmaterjali, välja arvatud sertifitseeritud puuvilja- ja marjakultuuri paljundusmaterjali, ja kultiveerimismaterjali pakendamine käesoleva seaduse tähenduses on müügiks ettevalmistatud paljundusmaterjali ja metsataimede müügipakendi märgistamine.

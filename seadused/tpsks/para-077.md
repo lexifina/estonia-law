@@ -1,12 +1,8 @@
 # § 77. Tootmise kohta arvestuse pidamine
 
-(1) Paljundus- või kultiveerimismaterjali tootmisega tegelev tarnija:
+(1) Paljundus- või kultiveerimismaterjali tootmisega tegelev tarnija peab selleks kasutatava maa-ala kohta veeseaduse alusel põlluraamatut ning hoone või rajatise kasutamise korral omab selle kasutuskava.
 
-- 1) peab tema kasutuses oleva paljundus- või kultiveerimismaterjali tootmiseks kasutatava maatüki kohta maakasutuskava või veeseaduses kehtestatud põlluraamatut;
-
-- 2) omab hoone või rajatise paljundus- või kultiveerimismaterjali tootmiseks kasutamise korral selle kasutuskava.
-
-(2) Maakasutuskava on paberkandjal või digitaalselt peetav andmete kogum, mis sisaldab kasutaja andmeid, maavalduse kaarti ning hooneid ja rajatisi kirjeldavaid andmeid nagu andmed pindala ja toodetavate taimekultuuride kohta. Digitaalseid andmeid peab vajaduse korral olema võimalik paberkandjal taasesitada.
+(2) Kasutuskava käesoleva seaduse tähenduses on paberkandjal või digitaalselt peetav ja säilitatav andmete kogum, mis sisaldab hoonet või rajatist paljundus- või kultiveerimismaterjali tootmiseks kasutava tarnija andmeid ja paljundus- või kultiveerimismaterjali tootmiseks kasutatava hoone või rajatise andmeid, nagu hoone või rajatise tüüp, pindala ja andmed selles toodetavate taimede liikide kohta.
 
 (3) Seemne tootja peab põlluraamatut.
 

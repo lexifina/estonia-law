@@ -26,4 +26,4 @@
 
 (2) Põllu- või köögiviljakultuuri seemne pakendamise nõuded kehtestab valdkonna eest vastutav minister.
 
-(3) Metsapuude seemne pakendamiskoha kohta esitatavad nõuded kehtestab valdkonna eest vastutav minister.
+(3) [Kehtetu]

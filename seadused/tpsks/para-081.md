@@ -1,11 +1,3 @@
-# § 81. Põldtunnustaja volituse taotlemine
+# § 81. Põldtunnustamise tegevusloa kõrvaltingimused
 
-(1) Põldtunnustaja volituse saamiseks esitab taotleja Põllumajandusametile:
-
-- 1) avalduse volituse saamiseks;
-
-- 2) eluloolised andmed ja töökäigu kirjelduse;
-
-- 3) haridust tõendava dokumendi koopia.
-
-(2) Põllumajandusamet vaatab käesoleva paragrahvi lõikes 1 nimetatud dokumendid läbi ja hindab taotleja vastavust põldtunnustajale esitatud nõuetele. Põllumajandusametil on õigus kontrollida taotleja esitatud dokumentide õigsust ning vajaduse korral nõuda lisaandmeid ja -dokumente.
+Põldtunnustamise tegevusloale lisatakse kõrvaltingimusena põldtunnustaja nimi, andmed selle taimeliigi grupi kohta, mille põldtunnustamiseks on tegevusluba antud, ja õigus osutada põldtunnustamise teenust, kui ettevõtja on seda põldtunnustamise tegevusloa taotluses taotlenud.

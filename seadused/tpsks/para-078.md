@@ -1,9 +1,5 @@
-# § 78. Volitatud põldtunnustaja
+# § 78. Põldtunnustamise loakohustus
 
-(1) Volitatud põldtunnustaja (edaspidi põldtunnustaja) on füüsiline isik, kellele on käesoleva seadusega sätestatud korras antud volitus teha põldtunnustamist.
+(1) Põldtunnustamiseks peab ettevõtjal olema põldtunnustamise tegevusluba.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud põldtunnustaja:
-
-- 1) teeb vajalikud toimingud Põllumajandusameti kehtestatud korras ja järelevalve all;
-
-- 2) kinnitab volituse saamiseks oma allkirjaga, et täidab talle antud juhiseid ega saa toimingute tegemisest kasu.
+(2) Põldtunnustamise tegevusluba annab ettevõtjale õiguse teha põldtunnustamist üksnes tegevusloas märgitud taimeliigi grupi puhul.

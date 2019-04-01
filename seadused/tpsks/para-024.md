@@ -1,11 +1,17 @@
 # § 24. Sordileht
 
-(1) Sordileht on nende sordilehte võtmisele kuuluvate põllu- ja köögiviljakultuuride liikide sortide loetelu, mille seemet ja paljundusmaterjali sertifitseeritakse ja võib turustada.
+(1) Sordileht on teravilja-, sööda-, õli- ja kiukultuuri ning peedi ja kartuli (edaspidi koos põllukultuur), köögivilja-, puuvilja- ja marjakultuuri liikide nõuetekohaseks tunnistatud sortide loetelu.
 
-(2) Eestis sertifitseeritakse ja võib turustada ka Euroopa Liidu ühtsesse põllukultuuride sordilehte või Euroopa Liidu ühtsesse köögiviljakultuuride sordilehte (edaspidi EL põllu- või köögiviljakultuuride sordileht) võetud liikide sortide seemet ja paljundusmaterjali.
+(2) Sordilehte võetakse ka Euroopa Liidu ühtsesse põllukultuuride sordilehte (edaspidi EL põllukultuuride sordileht), Euroopa Liidu ühtsesse köögiviljakultuuride sordilehte (edaspidi EL köögiviljakultuuride sordileht) või Euroopa Liidu puuvilja- ja marjakultuuride ühtsesse sordilehte (edaspidi EL puuvilja- ja marjakultuuride sordileht) võetud liikide sorte.
 
-(3) Sordilehte võetakse teravilja-, sööda-, õli-, kiu- ja köögiviljakultuuri ning peedi ja kartuli sort. Sordilehe koostab registripidaja.
+(3) Sordilehte võib võtta ka põllu-, köögivilja-, puuvilja- või marjakultuuri sordi liigist, mille sorte ei võeta EL põllukultuuride, köögiviljakultuuride ega puuvilja- ja marjakultuuride sordilehte.
 
-(4) Sordilehte võib võtta ka põllu- ja köögiviljakultuuri sordi liigist, mida EL põllu- või köögiviljakultuuride sordilehte ei võeta. Selline sertifitseerimisele kuuluva liigi sordi seeme sertifitseeritakse Eestis.
+(4) Sordilehe koostab registripidaja käesolevas paragrahvis nimetatud liigi nõuetekohaseks tunnistatud sortidest, mille sordilehte võtmist on sordi omanik või sordi säilitaja taotlenud.
 
-(5) [Kehtetu]
+(5) Sordilehte võetud sordi seemet ja paljundusmaterjali võib:
+
+- 1) toota, sealhulgas võib taotleda selle sertifitseerimist;
+
+- 2) turustada;
+
+- 3) importida.

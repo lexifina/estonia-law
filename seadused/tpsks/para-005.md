@@ -4,4 +4,4 @@
 
 (2) Kultiveerimismaterjal jagatakse algmaterjali päritolu ja kvaliteedi alusel kategooriatesse.
 
-(3) Kultiveerimismaterjali kategooriad ja algmaterjali nõuded kehtestab valdkonna eest vastutav minister.
+(3) Kultiveerimismaterjali kategooriad, kultiveerimismaterjali algmaterjalile ja kvaliteedile esitatavad nõuded ning algmaterjali üle arvestuse pidamise korra kehtestab valdkonna eest vastutav minister määrusega.

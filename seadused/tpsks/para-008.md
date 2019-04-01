@@ -4,10 +4,10 @@
 
 (2) Sordi registreerimiseks esitab taotleja sordiregistri volitatud töötlejale (edaspidi registripidaja) vormikohase taotluse. Taotluse esitaja vastutab taotluses esitatud andmete õigsuse eest.
 
-(2¹) Puuvilja- ja marjakultuuri tuntud sordi puhul esitatakse registripidajale sordikirjeldus.
+(2¹) [Kehtetu]
 
-(2²) Puuvilja- ja marjakultuuri tuntud sordi sordikirjelduse nõuded kehtestab valdkonna eest vastutav minister.
+(2²) [Kehtetu]
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud taotluse vormi, taotlusel esitatavad andmed, taotlusele lisatavate dokumentide loetelu ja sordi registreerimise taotlemise korra kehtestab valdkonna eest vastutav minister.
 
-(4) Koos sordi registreerimisega võib sordi omanik taotleda ka sordi kaitse alla või sordilehte võtmist.
+(4) Koos sordi registreerimisega võib sordi omanik taotleda ka sordi kaitse alla või sordilehte võtmist. Geneetiliste ressursside säilitamiseks ettenähtud sordi puhul võib sordi säilitaja koos sordi registreerimisega taotleda ka sordilehte võtmist.

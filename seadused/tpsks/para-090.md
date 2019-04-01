@@ -1,5 +1,3 @@
-# § 90. Seemneproovi võtja volituse andmine
+# § 90. Seemneproovi analüüsimise loakohustus
 
-(1) Seemneproovi võtja volituse annab ja haldusülesande täitmiseks halduslepingu sõlmib Põllumajandusamet.
-
-(2) Põllumajandusamet otsustab taotlejale volituse andmise või sellest keeldumise taotluse saamisest arvates 30 tööpäeva jooksul.
+Sertifitseeritava seemnepartii kvaliteedi määramiseks sellest võetud seemneproovi analüüsimiseks peab ettevõtjal olema seemneproovi analüüsimise tegevusluba.

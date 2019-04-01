@@ -1,9 +1,17 @@
-# § 79. Nõuded põldtunnustaja õiguste taotlejale
+# § 79. Põldtunnustamise tegevusloa taotlemine
 
-Põldtunnustaja õiguste taotleja:
+(1) Põldtunnustamise tegevusloa taotluse lahendab põldtunnustamise tegevusloa andmisega või sellest keeldumisega Põllumajandusamet.
 
-- 1) on põllumajandusharidusega;
+(2) Põldtunnustamise tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduse § 19 lõikes 2 sätestatud andmetele järgmised andmed:
 
-- 2) omab volitusega seotud ülesannete täitmiseks vajalikke vahendeid;
+- 1) kehtiva põldtunnustaja aluskoolituse läbimise tunnistuse number;
 
-- 3) on võimeline tegutsema erapooletult ja andma seemnepõllu kohta tegelikule olukorrale vastavaid hinnanguid.
+- 2) andmed selle taimeliigi grupi kohta, mille põldtunnustamist soovitakse teha;
+
+- 3) teave selle kohta, kas soovitakse osutada põldtunnustamise teenust;
+
+- 4) põldtunnustaja nõuetele vastava isiku nimi ja kontaktandmed ning tema allkirjastatud kinnitus, et ta tegutseb erapooletult, annab seemnepõllu kohta selle tegelikule olukorrale vastava hinnangu ning teeb põldtunnustamist käesolevas seaduses ja käesoleva seaduse alusel kehtestatud õigusaktides sätestatud korras.
+
+(3) Käesoleva paragrahvi lõikes 2 nimetatud andmed kantakse taimekaitseseaduse § 30 lõike 1 alusel asutatud taimetervise registrisse.
+
+(4) Põldtunnustamise tegevusloa taotluse lahendamise eest ei tasu isik riigilõivu.
