@@ -1,3 +1,3 @@
-# § 4.
+# § 4. Välislepingute rakendamine
 
 [Kehtetu]
