@@ -1,6 +1,8 @@
 # § 40. Apellatsioonikomisjoni moodustamine ja koosseis
 
-(1) Apellatsioonikomisjon moodustatakse Justiitsministeeriumi juures.
+(1) Apellatsioonikomisjon moodustatakse Patendiameti juures.
+
+(1¹) Käesoleva seaduse, tööstusomandi seaduste ja nende alusel kehtestatud määruste puhul loetakse, et viide Patendiametile ei hõlma apellatsioonikomisjoni, kui vastavas seaduses või määruses ei ole sätestatud teisiti.
 
 (2) Valdkonna eest vastutav minister kehtestab apellatsioonikomisjoni põhimääruse, millega sätestatakse:
 

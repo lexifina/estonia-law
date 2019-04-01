@@ -16,7 +16,7 @@
 
 - 1. jagu Üldsätted
 
-- 2. jagu Kaebus ja vaidlustusavaldus
+- 2. jagu Kaebus ja avaldus
 
 - 3. jagu Menetlus apellatsioonikomisjonis
 

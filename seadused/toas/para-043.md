@@ -1,7 +1,9 @@
-# § 43. Kaebuse või vaidlustusavalduse esitamine
+# § 43. Kaebuse või avalduse esitamine
 
-(1) Kirjalik kaebus või vaidlustusavaldus koos sellele lisatud dokumentidega adresseeritakse apellatsioonikomisjonile ja esitatakse vastavas tööstusomandi seaduses sätestatud tähtaegu arvestades.
+(1) Kaebus või avaldus koos sellele lisatud dokumentidega adresseeritakse apellatsioonikomisjonile ja esitatakse käesoleva seaduse § 40 lõike 2 alusel kehtestatud korras, arvestades vastavas tööstusomandi seaduses sätestatud tähtaegu.
 
-(2) Kaebuse või vaidlustusavalduse esitamisel pärast tähtaja möödumist võib apellatsioonikomisjoni esimees selle ennistada, kui on esitatud tähtaja ennistamise avaldus ja selgitused tähtaja möödumist tinginud mõjuvate põhjuste kohta.
+(1¹) Kaebuse või avalduse esitamisel tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
 
-(3) Apellatsioonikomisjonile esitatud avaldus või muu dokument jäetakse tähelepanuta, kui see sisaldab sündsusetuid või solvavaid väljendeid apellatsioonikomisjoni, Patendiameti või kolmanda isiku suhtes.
+(2) Kaebuse või avalduse esitamisel pärast tähtaja möödumist võib apellatsioonikomisjoni esimees kaebaja või avalduse esitaja kirjaliku avalduse alusel tähtaja ennistada, kui tähtaja möödalaskmine on tingitud mõjuvast põhjusest.
+
+(3) [Kehtetu]

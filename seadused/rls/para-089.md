@@ -6,7 +6,7 @@
 
 - 2) iga täiendava klassi kohta 45 eurot.
 
-(2) Kollektiivkaubamärgi ja garantiimärgi registreerimise taotluse esitamise eest tasutakse riigilõivu rahvusvahelises kaupade ja teenuste klassifikatsioonis toodud kaupade või teenuste klassi järgi:
+(2) Kollektiivkaubamärgi ja sertifitseerimismärgi registreerimise taotluse esitamise eest tasutakse riigilõivu rahvusvahelises kaupade ja teenuste klassifikatsioonis toodud kaupade või teenuste klassi järgi:
 
 - 1) ühe klassi kohta 195 eurot;
 

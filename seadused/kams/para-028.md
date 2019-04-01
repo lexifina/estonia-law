@@ -12,4 +12,4 @@
 
 - 4) [Kehtetu]
 
-(3) Kollektiivkaubamärgi või garantiimärgi registreerimise taotlusele kohaldatakse täiendavalt käesoleva seaduse 6. peatükis sätestatut.
+(3) Kollektiivkaubamärgi või sertifitseerimismärgi registreerimise taotlusele kohaldatakse täiendavalt käesoleva seaduse 6. peatükis sätestatut.

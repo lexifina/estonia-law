@@ -10,4 +10,6 @@
 
 (5) Iga isik võib kahtluse korral, et tema tegevus võib rikkuda patendiomaniku ainuõigust, esitada kohtusse hagi patendiomaniku vastu tunnistamaks, et patendi olemasolu ei takista tema majandus- või kutsetegevust.
 
-(6) Isikul, kelle vastu on esitatud hagi käesoleva seaduse § 53 alusel või alustatud väärteo või kuriteo menetlemist seoses patendiomaniku ainuõiguse väidetava rikkumisega, on õigus § 49 4. lõike kohaselt esitada patendiomaniku vastu kohtusse hagi patendi täielikuks või osaliseks tühistamiseks. Ainuõiguse väidetavat rikkumist menetlev kohus võib väidetava rikkuja nõudel patendi tühistamise hagi menetlemise ajaks peatada ainuõiguse rikkumise menetlemise. Kohus võib peatamise tingimusena nõuda tagatist võimaliku patendiomanikule tekitatud kahju hüvitamiseks, kui patent jääb jõusse.
+(6) Isikul, kelle vastu on esitatud hagi käesoleva seaduse § 53 alusel, on õigus esitada vastuhagi § 48 2. lõikes, § 49 1. lõikes või § 50 1. lõikes nimetatud nõudes.
+
+(7) Isikul, kelle suhtes on alustatud väärteo või kuriteo menetlemist seoses patendiomaniku ainuõiguse rikkumisega, on õigus esitada apellatsioonikomisjonile avaldus patendi täielikuks või osaliseks tühistamiseks. Kohus võib väidetava rikkuja nõudel patendi tühistamise avalduse menetlemise ajaks peatada väärteo või kuriteo menetlemise. Kohus võib peatamise tingimusena nõuda tagatist võimaliku patendiomanikule tekitatud kahju hüvitamiseks, kui patent jääb jõusse.

@@ -8,6 +8,6 @@
 
 (2) Kui ainuõigust rikub ettevõtja töötaja või esindaja, võib käesoleva paragrahvi lõikes 1 nimetatud hagi esitada ettevõtja vastu.
 
-(3) Litsentsisaajal on õigus esitada ainuõiguse kaitse hagi ainult kaubamärgiomaniku nõusolekul. Litsentsisaaja võib pärast kaubamärgiomanikule teate saatmist ainuõiguse rikkumise kohta hagi esitada ka kaubamärgiomaniku nõusolekuta, kui kaubamärgiomanik ei ole mõistliku aja jooksul ise hagi esitanud.
+(3) Litsentsisaajal on õigus esitada ainuõiguse kaitse hagi ainult kaubamärgiomaniku nõusolekul. Ainulitsentsisaaja võib pärast kaubamärgiomanikule teate saatmist ainuõiguse rikkumise kohta hagi esitada ka kaubamärgiomaniku nõusolekuta, kui kaubamärgiomanik ei ole mõistliku aja jooksul ise hagi esitanud.
 
-(4) Litsentsisaajal on õigus astuda kolmanda isikuna kaubamärgiomaniku hagi alusel algatatud kohtumenetlusse talle tekitatud kahju hüvitamise nõudes.
+(4) Litsentsisaajal on õigus talle tekitatud kahju hüvitamiseks ühineda kaubamärgiomaniku ainuõiguse kaitse hagi alusel algatatud kohtumenetlusega.

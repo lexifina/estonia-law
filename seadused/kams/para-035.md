@@ -4,7 +4,7 @@ Taotluse esitamise kuupäevaks loetakse kuupäev, millal Patendiametisse on esit
 
 - 1) kaubamärgi registreerimise eestikeelne sooviavaldus;
 
-- 2) kaubamärgi reproduktsioon;
+- 2) kaubamärgi reproduktsioon, mis vastab käesoleva seaduse §-s 6 sätestatud nõuetele;
 
 - 3) eestikeelne loetelu kaupadest ja teenustest, mille tähistamiseks kaubamärki soovitakse registreerida;
 

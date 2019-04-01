@@ -2,4 +2,6 @@
 
 (1) Apellatsioonikomisjoni otsus tehakse teatavaks otsuse avaldamisega apellatsioonikomisjoni veebilehel. Otsuse teatavakstegemise ajaks loetakse otsuse veebilehel avaldamise kuupäev.
 
-(2) Apellatsioonikomisjoni otsuse ärakiri saadetakse posti teel viivitamata menetlusosalistele. Patendiametile saadetakse otsuse ärakiri ka siis, kui Patendiamet ei olnud menetlusosaline.
+(2) Apellatsioonikomisjoni otsus saadetakse viivitamata menetlusosalistele.
+
+(3) Apellatsioonikomisjon võib pärast otsuse teatavakstegemist kahe kuu jooksul enda algatusel või menetlusosalise ettepanekul parandada otsuses ilmnenud aritmeetilised, keelelised või tehnilist laadi vead otsusele lisatava õiendiga, muutmata seejuures otsuse sisu.

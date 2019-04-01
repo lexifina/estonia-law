@@ -1,22 +1,28 @@
 # § 59. Apellatsioonikomisjoni otsuse tegemine
 
-(1) Apellatsioonikomisjoni otsuse tegemise juures menetlusosalised ei viibi.
+(1) Apellatsioonikomisjoni otsuse tegemise juures menetlusosalised ega kõrvalised isikud ei viibi ning arutelu käiku ei protokollita.
 
-(2) Apellatsioonikomisjoni otsus tehakse häälteenamusega. Hääletamisest keeldumine ei ole lubatud.
+(1¹) Apellatsioonikomisjon teeb otsused:
 
-(3) Apellatsioonikomisjoni otsus vormistatakse kirjalikult ja sellele kirjutavad alla kõik kaebust või vaidlustusavaldust menetlenud apellatsioonikomisjoni koosseisu liikmed. Otsus peab olema põhjendatud ning tuginema menetluse käigus kindlakstehtud asjaoludele. Hääletamisel eriarvamusele jäänud apellatsioonikomisjoni liikmel on õigus esitada allkirjade järel oma eriarvamuse lühike sisu.
+- 1) kolmeliikmelise koosseisu otsusena lõppmenetluses;
 
-(4) Apellatsioonikomisjoni otsuses peab sisalduma:
+- 2) käesoleva seadusega ettenähtud juhul apellatsioonikomisjoni esimehe ainuisikulise otsusena.
+
+(2) Apellatsioonikomisjoni koosseisu otsus tehakse häälteenamusega avalduse lahendamisel kolme kuu jooksul ning kaebuse lahendamisel kahe kuu jooksul lõppmenetluse alustamisest. Istungi toimumise korral teeb apellatsioonikomisjon otsuse kahe kuu jooksul istungi toimumisest arvates. Hääletamisest keeldumine ei ole lubatud.
+
+(3) Apellatsioonikomisjoni otsus vormistatakse kirjalikult. Kollegiaalsele otsusele kirjutavad alla kõik koosseisu liikmed. Hääletamisel eriarvamusele jäänud koosseisu liikmel on õigus lisada otsusele oma eriarvamus.
+
+(4) Kui käesolevas seaduses ei ole sätestatud teisiti, peab käesoleva paragrahvi lõikes 1¹ nimetatud otsuses, mis on käesoleva seaduse §-de 63–64¹ kohaselt vaidlustatav, sisalduma:
 
 - 1) apellatsioonikomisjoni nimi ja otsuse liik;
 
-- 2) kaebuse või vaidlustusavalduse sisu kokkuvõte;
+- 2) viide kaebusele või avaldusele ning selle esitanud isikule ja tema esindajale, kollegiaalse otsuse korral ka kaebuse või avalduse sisu kokkuvõte;
 
 - 3) esitatud tõendite ja põhjenduste kokkuvõte;
 
-- 4) kaebaja või vaidlustusavalduse esitaja nõue;
+- 4) kaebaja või avalduse esitaja nõue;
 
-- 5) viide otsuse tegemisel kohaldatud seadustele;
+- 5) viide otsuse õiguslikule alusele;
 
 - 6) otsuse põhjendus;
 
@@ -25,3 +31,5 @@
 - 8) selgitused otsuse vaidlustamise korra ja tähtaja kohta;
 
 - 9) otsuse tegemise aeg ja koht.
+
+(5) Apellatsioonikomisjoni koosseisu otsus peab olema põhjendatud ja tuginema menetluse käigus kindlakstehtud asjaoludele ning kogutud ja esitatud tõenditele. Apellatsioonikomisjon ei või teha otsust nõude kohta, mida ei ole esitatud.
