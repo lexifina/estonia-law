@@ -1,3 +1,3 @@
-# § 35².
+# § 35². Registri hoidmine ja säilitamine
 
 [Kehtetu]
