@@ -1,3 +1,3 @@
-# § 51.
+# § 51. Autorilepingu sõlmimine
 
 [Kehtetu]

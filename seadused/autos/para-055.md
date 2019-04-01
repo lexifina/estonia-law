@@ -1,3 +1,3 @@
-# § 55.
+# § 55. Autoritasu maksmine
 
 [Kehtetu]
