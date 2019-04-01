@@ -24,7 +24,7 @@
 
 (12) Kaebuse esitamisel tööstusomandi apellatsioonikomisjoni otsuse vaidlustamiseks tasutakse riigilõivu 300 eurot.
 
-(13) Avalduse esitamisel vahekohtu otsuse tühistamiseks tasutakse riigilõivu sama palju, kui oleks tulnud tasuda hagi esitamisel maakohtule, arvestades avalduse ulatust. Muu vahekohtumenetlusega seotud avalduse või taotluse kohtule esitamisel tasutakse riigilõivu 50 eurot.
+(13) Avalduse esitamisel vahekohtu otsuse tühistamiseks ja muu vahekohtumenetlusega seotud avalduse või taotluse kohtule esitamisel tasutakse riigilõivu 50 eurot.
 
 (14) Kohtumääruse peale määruskaebuse esitamisel tasutakse riigilõivu 50 eurot.
 
