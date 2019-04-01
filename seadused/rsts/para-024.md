@@ -1,6 +1,6 @@
 # § 24. Rahvaloenduse statistiline üksus ja andmeesitaja
 
-(1) Rahvaloenduse statistilised üksused on füüsiline isik ja leibkond.
+(1) Rahvaloenduse statistilised üksused on füüsiline isik, perekond ja leibkond.
 
 (2) Rahvaloendusega hõlmatakse:
 

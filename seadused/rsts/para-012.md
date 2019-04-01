@@ -16,7 +16,9 @@
 
 - 6) annab valdkonna eest vastutavale ministrile soovitusi ja avaldab arvamust statistikaalase õigusloome valdkonnas;
 
-- 7) avaldab arvamust Statistikaameti peadirektori ametikoha täitmiseks avalikku konkurssi läbiviivale komisjonile kandidaadi sobivuse kohta ning valdkonna eest vastutavale ministrile Statistikaameti peadirektori ametist vabastamise kohta.
+- 7) avaldab arvamust Statistikaameti peadirektori ametikoha täitmiseks avalikku konkurssi läbiviivale komisjonile kandidaadi sobivuse kohta;
+
+- 8) annab riikliku statistika tegijale andmehalduse koordineerimiseks soovitusi ja avaldab arvamust andmehalduse korralduse kohta.
 
 (3) Statistikanõukogul on õigus küsida oma ülesannete täitmiseks riikliku statistika tegijatelt ning teistelt asjaomastelt isikutelt ja asutustelt vajalikku teavet.
 
