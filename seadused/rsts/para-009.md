@@ -1,6 +1,6 @@
 # § 9. Statistikaamet
 
-(1) Statistikaamet on Rahandusministeeriumi valitsemisalas tegutsev valitsusasutus, mis teeb riiklikku statistikat ning teostab riiklikku järelevalvet käesolevas seaduses ettenähtud alustel ja ulatuses.
+(1) Statistikaamet on Rahandusministeeriumi valitsemisalas tegutsev valitsusasutus, mis teeb riiklikku statistikat, osutab andmejagamisteenust ning teostab riiklikku ja haldusjärelevalvet käesolevas seaduses ettenähtud alustel ja ulatuses.
 
 (2) Statistikaameti ülesanded on:
 
@@ -10,7 +10,9 @@
 
 - 3) koordineerida riikliku statistika tegemist;
 
-- 4) koordineerida klassifikaatorite süsteemi;
+- 4) koordineerida andmehaldust ja juhtida klassifikaatorite süsteemi;
+
+- 4¹) osutada andmejagamisteenust;
 
 - 5) tagada statistikanõukogu tehniline teenindamine;
 

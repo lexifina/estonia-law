@@ -2,6 +2,8 @@
 
 (1) Andmed, mis võimaldavad statistilise üksuse otsest või kaudset tuvastamist ja seeläbi üksikandmete avalikustamist, on konfidentsiaalsed andmed.
 
+(1¹) Konfidentsiaalseid andmeid ei ole lubatud kasutada ühelgi muul kui statistilisel ja teaduslikul eesmärgil.
+
 (2) Statistiline üksus käesoleva seaduse tähenduses on andmete alusel otseselt tuvastatav, kui andmed sisaldavad kas statistilise üksuse nime, aadressi või isiku- või registrikoodi.
 
 (3) Statistiline üksus käesoleva seaduse tähenduses on andmete alusel kaudselt tuvastatav, kui otsest tuvastamist võimaldavate tunnuste puudumisel on võimalik statistilist üksust tuvastada muude andmete alusel. Et otsustada, kas statistiline üksus on tuvastatav, võetakse arvesse kõik võimalused, mida kolmas isik võib eeldatavasti kasutada nimetatud statistilise üksuse tuvastamiseks.
