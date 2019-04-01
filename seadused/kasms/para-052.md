@@ -2,10 +2,10 @@
 
 (1) Kasuliku mudeli alaseid vaidlusi arutatakse seaduses sätestatud juhtudel apellatsioonikomisjonis ja kohtus.
 
-(2) Käesoleva seaduse §-de 45–48 ning § 51 1., 2., 4. ja 5. lõike kohased hagid ja avaldused ning § 49 kohased kaebused alluvad Patendiameti asukoha järgsele kohtule. Paragrahvi 50 ning § 51 3. lõike ja § 52¹ kohased hagid alluvad rikkumise toimumise koha järgsele maakohtule. Maailma kaubandusorganisatsiooni asutamislepingu lisa 1C intellektuaalomandi õiguste kaubandusaspektide lepingu artikli 50 kohaste ajutiste meetmete rakendamine kuulub rikkumise toimumise koha järgse maakohtu alluvusse.
+(2) Kasuliku mudeli õiguskaitse, kehtivuse ja õigusvastase kasutamisega seotud kaebusi ja hagisid, hagi tagamise ja esialgse õiguskaitse taotlusi ning muid käesolevas seaduses nimetatud kaebusi, avaldusi ja hagisid vaatab läbi Harju Maakohus.
 
 (3) Kohus arutab kasuliku mudeli alaseid vaidlusi tsiviilkohtumenetluse seadustikus sätestatud korras, arvestades käesolevas seaduses kehtestatud erisusi.
 
 (4) [Kehtetu]
 
-(5) Apellatsioonikomisjon arutab temale esitatud kaebusi käesoleva seaduse alusel apellatsioonikomisjoni põhimäärusega sätestatud korras.
+(5) Apellatsioonikomisjon arutab temale esitatud kaebusi ja avaldusi käesoleva seaduse alusel tööstusomandi õiguskorralduse aluste seaduses sätestatud korras.
