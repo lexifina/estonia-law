@@ -8,7 +8,7 @@
 
 - 3) otseliini rajaja on esitanud võrguettevõtjale andmed liini suurima lubatud talitluspinge, pikkuse, geograafiliste koordinaatide, paiknemise plaani ja muude põhiliste tehniliste näitajate kohta.
 
-(1¹) Liinivaldaja paigaldab õigusakti nõuete kohase mõõteseadme tema liini kaudu edastatud elektrienergia koguste kindlaksmääramiseks ning tagab käesoleva seaduse ja võrgueeskirja kohaselt mõõteandmete kogumise ja töötlemise.
+(1¹) Liinivaldaja paigaldab õigusakti nõuete kohase mõõteseadme tema liini kaudu edastatud elektrienergia koguste kindlaksmääramiseks ning tagab käesoleva seaduse ja elektrisüsteemi toimimise võrgueeskirja kohaselt mõõteandmete kogumise ja töötlemise.
 
 (1²) Otseliini võib rajada mujale kui käesoleva paragrahvi lõike 1 punktis 1 nimetatud alale üksnes juhul, kui on täidetud vähemalt üks järgmistest tingimustest:
 

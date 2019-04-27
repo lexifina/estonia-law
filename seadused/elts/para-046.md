@@ -2,7 +2,7 @@
 
 (1) Turuosalise bilanss selgitatakse iga kauplemisperioodi kohta.
 
-(2) Turuosaline peab tagama oma bilansi selgitamiseks vajalike andmete esitamise bilansi selgitajale käesolevas seaduses ja võrgueeskirjas sätestatud korras.
+(2) Turuosaline peab tagama oma bilansi selgitamiseks vajalike andmete esitamise bilansi selgitajale käesolevas seaduses ja elektrituru toimimise võrgueeskirjas sätestatud korras.
 
 (3) Bilansi selgitamiseks kasutatakse:
 
@@ -14,7 +14,7 @@
 
 (4) Bilansi selgitamise tulemusena tehakse kindlaks turuosalise avatud tarne suurus igal kauplemisperioodil.
 
-(5) Kombineeritult mõõtmist koos tüüpkoormusgraafikuga võib bilansi selgitamisel kasutada juhul, kui liitumispunkti faasi peakaitsme suurus ega faasi võimsus ei ületa võrgueeskirjas ettenähtud piirmäärasid.
+(5) Kombineeritult mõõtmist koos tüüpkoormusgraafikuga võib bilansi selgitamisel kasutada juhul, kui liitumispunkti faasi peakaitsme suurus ega faasi võimsus ei ületa elektrituru toimimise võrgueeskirjas ettenähtud piirmäärasid.
 
 (6) Kui turuosalise bilansi selgitamiseks ei või käesoleva paragrahvi lõike 5 kohaselt kasutada kombineeritult mõõtmist koos tüüpkoormusgraafikuga, kasutatakse turuosalise bilansi selgitamisel elektrienergia mõõtmist kauglugemisseadmega ja määratud tarneid.
 

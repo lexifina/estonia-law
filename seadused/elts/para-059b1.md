@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse §-des 59 ja 59⁴–59⁶ nimetatud toetuse saamiseks peavad olema täidetud järgmised tingimused:
 
-- 1) elektrienergia on toodetud käesoleva seaduse ja võrgueeskirja nõuete kohase tootmisseadmega;
+- 1) elektrienergia on toodetud käesoleva seaduse ja võrgueeskirja ning elektrisüsteemi toimimise võrgueeskirja nõuete kohase tootmisseadmega;
 
 - 2) tootja täidab käesoleva seaduse 4. peatükis ja §-s 58 sätestatud kohustusi;
 

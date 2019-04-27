@@ -36,7 +36,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 12) kauglugemisseade – mõõteseade, mis kauplemisperioodide kaupa salvestab elektrienergia koguste andmed ning võimaldab neid automaatselt edastada mõõteseadme juurde minemata;
 
-- 13) kauplemisperiood – võrgueeskirjas ettenähtud ajavahemik, mille lõikes on turuosaline kohustatud tagama oma bilansi;
+- 13) kauplemisperiood – elektrituru toimimise võrgueeskirjas ettenähtud ajavahemik, mille lõikes on turuosaline kohustatud tagama oma bilansi;
 
 - 14) liin – võrgu kindlaid punkte ühendav võrguosa;
 
@@ -46,7 +46,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 16) mõõteseade – elektrienergia arvesti ning selle juurde kuuluvad mõõtetrafod ja tariifilülitusseadmed;
 
-- 17) määratud tarne – turuosalisele temaga kauplemisperioodiks kokkulepitud sellise elektrienergiakoguse müümine, millest on bilansihaldurile ette teatatud käesolevas seaduses ja võrgueeskirjas sätestatud korras;
+- 17) määratud tarne – turuosalisele temaga kauplemisperioodiks kokkulepitud sellise elektrienergiakoguse müümine, millest on bilansihaldurile ette teatatud käesolevas seaduses ja elektrituru toimimise võrgueeskirjas sätestatud korras;
 
 - 18) müük – elektrienergia tasu eest või tasuta üleandmine teisele isikule;
 

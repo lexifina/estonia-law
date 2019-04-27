@@ -6,12 +6,12 @@
 
 (3) [Kehtetu]
 
-(4) Tarbijate ja elektriettevõtjate erinevate rühmade puhul kasutatavate mõõteseadmete suhtes kohaldatavad tehnilised nõuded sätestatakse võrgueeskirjas.
+(4) Tarbijate ja elektriettevõtjate erinevate rühmade puhul kasutatavate mõõteseadmete suhtes kohaldatavad tehnilised nõuded sätestatakse elektrisüsteemi toimimise võrgueeskirjas.
 
 (5) Võrguettevõtja tagab võrguteenuse kasutaja teavitamise mõõtmise tulemustest ja nende alusel teostatud võrguteenuste eest maksmisele kuuluva tasu arvestusest kooskõlas õigusakti ja asjakohase lepinguga. Võrguettevõtja tagab samuti müüja teavitamise mõõtmise tulemustest nende võrguettevõtja võrguga ühendatud võrguteenuste kasutajate osas, kellele see müüja elektrienergiat müüb.
 
-(6) Võrguettevõtja võib turuosalise või sellele turuosalisele elektrienergiat müüva müüja taotluse alusel või oma algatusel paigaldada oma teeninduspiirkonnas mõõtmiseks tehniliselt keerukama mõõteseadme, kui on turuosalisele ette nähtud käesolevas seaduses ja võrgueeskirjas, ning teostada mõõtmist selle mõõteseadme abil. Tehniliselt keerukama mõõteseadme paigaldamise taotluse esitanud isik tasub võrguettevõtjale selle mõõteseadme maksumuse ja selle paigaldamiseks tehtud kulutused ning mõõteandmete kogumiseks ja töötlemiseks tehtavad mõistlikud lisakulutused.
+(6) Võrguettevõtja võib turuosalise või sellele turuosalisele elektrienergiat müüva müüja taotluse alusel või oma algatusel paigaldada oma teeninduspiirkonnas mõõtmiseks tehniliselt keerukama mõõteseadme, kui on turuosalisele ette nähtud käesolevas seaduses ja elektrisüsteemi toimimise võrgueeskirjas, ning teostada mõõtmist selle mõõteseadme abil. Tehniliselt keerukama mõõteseadme paigaldamise taotluse esitanud isik tasub võrguettevõtjale selle mõõteseadme maksumuse ja selle paigaldamiseks tehtud kulutused ning mõõteandmete kogumiseks ja töötlemiseks tehtavad mõistlikud lisakulutused.
 
-(7) Võrgueeskirjas sätestatakse võrku antud ja sealt võetud elektrienergia koguste ning mõõteseadme ja liitumispunkti vahel elektrienergia kadude arvestamise kord juhuks, kui elektrienergia koguseid mõõdetakse mujal kui liitumispunktis.
+(7) Elektrisüsteemi toimimise võrgueeskirjas sätestatakse võrku antud ja sealt võetud elektrienergia koguste ning mõõteseadme ja liitumispunkti vahel elektrienergia kadude arvestamise kord juhuks, kui elektrienergia koguseid mõõdetakse mujal kui liitumispunktis.
 
 (8) Võrguettevõtja võib käesolevas paragrahvis ettenähtud kohustusi täita ise või osaliselt või täielikult volitada neid täitma kolmanda isiku.

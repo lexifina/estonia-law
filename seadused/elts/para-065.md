@@ -40,7 +40,7 @@
 
 (7) Võrguettevõtja avaldab oma veebilehel teabe võrguteenuste ja võrguteenuste hindade kohta ning selle kohta, kuidas tarbija pääseb ligi oma tarbimisandmetele.
 
-(8) Kui tarbija on selleks soovi avaldanud, esitab võrguettevõtja tarbijale tema tarbimisandmed võrgueeskirjas esitatud andmevahetuse vormi kohaselt.
+(8) Kui tarbija on selleks soovi avaldanud, esitab võrguettevõtja tarbijale tema tarbimisandmed elektrituru toimimise võrgueeskirjas esitatud andmevahetuse vormi kohaselt.
 
 (9) Jaotusvõrguettevõtja võib oma tegevuse lõpetada ainult juhul, kui ta on andnud käesolevast paragrahvist tulenevad kohustused üle teisele jaotusvõrguettevõtjale, võttes arvesse käesoleva seaduse § 91 lõikes 4² sätestatut.
 
