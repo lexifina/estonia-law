@@ -6,21 +6,21 @@
 
 (3) Võrguettevõtja, liinivaldaja ja avatud tarnija edastavad andmevahetusplatvormile järgmised andmed:
 
-- 1) turuosalise võrgueeskirjas sätestatud identifikaator;
+- 1) turuosalise elektrituru toimimise võrgueeskirjas sätestatud identifikaator;
 
-- 2) mõõtepunkti võrgueeskirjas sätestatud identifikaator;
+- 2) mõõtepunkti elektrituru toimimise võrgueeskirjas sätestatud identifikaator;
 
-- 3) võrgueeskirjas sätestatud andmed mõõtepunkti kohta;
+- 3) elektrituru toimimise võrgueeskirjas sätestatud andmed mõõtepunkti kohta;
 
 - 4) mõõteandmed või tarbimisandmed mõõtepunkti kaupa;
 
 - 5) info turuosalise võrgu- ja elektrilepingu kehtivusaja kohta;
 
-- 6) võrgueeskirjas sätestatud andmed mõõtepunkti avatud tarnija kohta;
+- 6) elektrituru toimimise võrgueeskirjas sätestatud andmed mõõtepunkti avatud tarnija kohta;
 
-- 7) muud võrgueeskirjas sätestatud andmed, mis on vajalikud käesoleva paragrahvi lõikes 1 sätestatud eesmärkide täitmiseks.
+- 7) muud elektrituru toimimise võrgueeskirjas sätestatud andmed, mis on vajalikud käesoleva paragrahvi lõikes 1 sätestatud eesmärkide täitmiseks.
 
-(4) Andmete esitamise kord sätestatakse võrgueeskirjas.
+(4) Andmete esitamise kord sätestatakse elektrituru toimimise võrgueeskirjas.
 
 (5) Andmevahetusplatvormi kaudu isikustatud andmete edastamiseks müüjale, kellega füüsilisest isikust tarbijal ei ole lepingut, peab olema füüsilisest isikust tarbija nõusolek. Nõusolek peab vastama Euroopa Parlamendi ja nõukogu määruses (EL) 2016/679 füüsiliste isikute kaitse kohta isikuandmete töötlemisel ja selliste andmete vaba liikumise ning direktiivi 95/46/EÜ kehtetuks tunnistamise kohta (isikuandmete kaitse üldmäärus) (ELT L 119, 04.05.2016, lk 1–88) sätestatud tingimustele.
 

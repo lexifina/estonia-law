@@ -14,4 +14,4 @@
 
 (7) Kui nendele turuosalistele, kellele müüja müüs elektrienergiat, kombineeritult mõõtmist koos tüüpkoormusgraafikuga kasutades arvutatud elektrienergia kogus kokku on käesoleva paragrahvi lõike 6 kohaselt tehtud arvutuse järgi suurem nimetatud turuosalistele kokku mõõdetud tegelikust elektrienergia kogusest, maksab võrguettevõtja vahekoguse eest tasu müüjale, ja kui väiksem, maksab müüja vahekoguse eest tasu võrguettevõtjale.
 
-(8) Käesoleva paragrahvi lõikes 7 nimetatud vahekoguse eest maksmisele kuuluvat tasu arvutades lähtutakse elektrienergia koguse arvutamise aluseks olnud ajavahemiku elektrienergia keskmisest hinnast, mille määramise alused ja kord nähakse ette võrgueeskirjas.
+(8) Käesoleva paragrahvi lõikes 7 nimetatud vahekoguse eest maksmisele kuuluvat tasu arvutades lähtutakse elektrienergia koguse arvutamise aluseks olnud ajavahemiku elektrienergia keskmisest hinnast, mille määramise alused ja kord nähakse ette elektrituru toimimise võrgueeskirjas.

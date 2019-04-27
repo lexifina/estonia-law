@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse §-s 38 nimetatud kohustuse täitmiseks süsteemihaldur:
 
-- 1) tagab süsteemi varustuskindluse kooskõlas võrgueeskirjaga;
+- 1) tagab süsteemi varustuskindluse kooskõlas elektrisüsteemi toimimise võrgueeskirjaga;
 
 - 2) koostab igal aastal tegevuskava varustuskindluse tagamiseks järgmisel aastal ja vajaduse korral täiendab seda;
 
@@ -18,9 +18,9 @@
 
 - 7) selgitab temale edastatud andmete alusel süsteemi bilansi ja bilansihalduri bilansi ning ostab reguleerimisvõimsust ja bilansienergiat ning müüb bilansienergiat eesmärgiga tagada elektrituru tõhus toimimine ja süsteemi bilansi hoidmiseks tehtud kulutuste õiglane jagamine bilansihaldurite vahel kooskõlas käesoleva seaduse ja selle alusel kehtestatud õigusaktidega ning bilansihalduritega sõlmitud lepingutega;
 
-- 8) kontrollib, kas bilansihaldur vastab käesolevas seaduses ja võrgueeskirjas sätestatud nõuetele;
+- 8) kontrollib, kas bilansihaldur vastab käesolevas seaduses ja elektrituru toimimise võrgueeskirjas sätestatud nõuetele;
 
-- 9) nõuab bilansihaldurilt pangagarantii esitamist kooskõlas käesoleva seaduse ja võrgueeskirjaga ning kontrollib garantii nõuetekohasust;
+- 9) nõuab bilansihaldurilt pangagarantii esitamist kooskõlas käesoleva seaduse ja elektrituru toimimise võrgueeskirjaga ning kontrollib garantii nõuetekohasust;
 
 - 10) sõlmib bilansihalduriga bilansilepingu;
 
@@ -30,7 +30,7 @@
 
 - 13) nõuab käesoleva seaduse §-s 20 nimetatud juhtudel bilansihaldurilt garantii suurendamist või lubab seda vähendada;
 
-- 14) teeb valdkonna eest vastutavale ministrile võrgueeskirja muutmise ettepanekuid;
+- 14) teeb valdkonna eest vastutavale ministrile käesoleva seaduse § 42 alusel kehtestatud määruste muutmise ettepanekuid;
 
 - 15) teeb avalikkusele korrapäraselt teatavaks süsteemi arengusuunad;
 
@@ -38,7 +38,7 @@
 
 - 16) väljastab elektrienergia importi kavandavale turuosalisele tema nõudel teate arvamusega selle kohta, kas kavandatavat importi võib süsteemi tehnilisi võimalusi arvestades lubada ja kas import ei ohusta varustuskindlust, ning esitab vajaduse korral süsteemi tehnilistest võimalustest lähtudes elektrienergia impordile kohaldatavad nõuded;
 
-- 17) täidab muid käesolevast seadusest või võrgueeskirjast tulenevaid ülesandeid.
+- 17) täidab muid käesolevast seadusest või käesoleva seaduse § 42 alusel kehtestatud määrustest tulenevaid ülesandeid.
 
 (2) Kui süsteemihaldur annab käesoleva seaduse § 40 lõikes 2 nimetatud korralduse tootjale või bilansihaldurile, kellel ei ole temaga sõlmitud asjaomast tootmisvõimsuse reguleerimislepingut, või vähendab või suurendab tootmist § 40 lõikes 2 nimetatud alustel ja see põhjustab tootjale või bilansihaldurile kulutusi, hüvitab ta pärast seda mõistliku aja jooksul need kulutused, mis on põhjendatud ja tõendatud ning mida ei oleks tekkinud, kui korraldus oleks jäetud andmata või kui ta ei oleks tootmist suurendanud või vähendanud.
 

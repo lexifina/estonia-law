@@ -6,4 +6,4 @@
 
 (3) Üldteenuse osutaja avaldab kalendrikuus üldteenuse korras müüdud elektrienergia hinna koos selle aluseks olevate andmete ja arvutuskäiguga oma veebilehel järgmise kuu üheksandaks kuupäevaks.
 
-(4) Üldteenuse korras tarbitud elektrienergia koguse tasaarvestuse, üldteenusega seotud andmevahetuse ja väiketarbijate teavitamise kord kehtestatakse võrgueeskirjas.
+(4) Üldteenuse korras tarbitud elektrienergia koguse tasaarvestuse, üldteenusega seotud andmevahetuse ja väiketarbijate teavitamise kord kehtestatakse elektrituru toimimise võrgueeskirjas.
