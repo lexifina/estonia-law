@@ -4,7 +4,7 @@
 
 (2) Politsei- ja Piirivalveameti peadirektori nimetab ametikohale viieks aastaks Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul, kuulates ära Riigikogu õiguskomisjoni arvamuse.
 
-(3) Politsei- ja Piirivalveameti peadirektoriks võib nimetada isiku, kellel on pikaajaline suure organisatsiooni juhtimise kogemus või pikaajaline juhtimiskogemus Siseministeeriumis, Justiitsministeeriumis, Kaitseministeeriumis, Politsei- ja Piirivalveametis, Kaitsepolitseiametis, Teabeametis, Päästeametis, Maksu- ja Tolliametis, prokuratuuris, vanglateenistuses või kohtus.
+(3) Politsei- ja Piirivalveameti peadirektoriks võib nimetada isiku, kellel on pikaajaline suure organisatsiooni juhtimise kogemus või pikaajaline juhtimiskogemus Siseministeeriumis, Justiitsministeeriumis, Kaitseministeeriumis, Politsei- ja Piirivalveametis, Kaitsepolitseiametis, Välisluureametis, Päästeametis, Maksu- ja Tolliametis, prokuratuuris, vanglateenistuses või kohtus.
 
 (4) Kaitsepolitseiameti peadirektori nimetab ametikohale viieks aastaks Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul, kuulates ära Riigikogu õiguskomisjoni ja Riigikogu julgeolekuasutuste järelevalve komisjoni arvamuse.
 
@@ -14,7 +14,7 @@
 
 (7) Politsei- ja Piirivalveameti peadirektori asetäitja ja prefekti nimetab ametikohale valdkonna eest vastutav minister Politsei- ja Piirivalveameti peadirektori ettepanekul. Sisekaitselise rakenduskõrgkooli politseiametnikke ettevalmistava struktuuriüksuse juhi nimetab ametikohale valdkonna eest vastutav minister Sisekaitseakadeemia rektori ettepanekul, kuulates ära Politsei- ja Piirivalveameti peadirektori arvamuse.
 
-(8) Politsei- ja Piirivalveameti peadirektori asetäitjaks või prefektiks võib nimetada isiku, kes on töötanud Kaitsepolitseiameti peadirektori asetäitjana, Politsei- ja Piirivalveameti büroo juhina, Siseministeeriumi valitsemisalas oleva valitsusasutuse juhi, juhi asetäitja, osakonna juhi või prefektina või valitsusasutuse kohaliku täidesaatva riigivõimu volitusi omava asutuse juhina või Siseministeeriumi kantsleri, asekantsleri või struktuuriüksuse juhina või vähemalt kolm aastat kohtuniku, prokuröri, Justiitsministeeriumi või Kaitseministeeriumi valitsemisalas oleva valitsusasutuse juhi või osakonna juhina.
+(8) Politsei- ja Piirivalveameti peadirektori asetäitjale ja prefektile esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (9) Politsei- ja Piirivalveameti büroo juhi nimetab ametikohale Politsei- ja Piirivalveameti peadirektor.
 

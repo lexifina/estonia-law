@@ -8,4 +8,4 @@
 
 (4) Politsei- ja Piirivalveameti pädevuses on politseile pandud ülesannete täitmine. Seadusega, määrusega, valdkonna eest vastutava ministri käskkirjaga ning Politsei- ja Piirivalveameti peadirektori käskkirjaga võib Politsei- ja Piirivalveameti ülesannete täitmise pädevuse määrata Politsei- ja Piirivalveameti struktuuriüksuse, sealhulgas prefektuuri territoriaalse või funktsionaalse struktuuriüksuse või arestimaja täpsusega.
 
-(5) Politsei- ja Piirivalveameti kriminaalpolitsei, riigipiiri valvamise ja teabeturbe korralduse struktuur, teenistuskohtade koosseis ja isikkoosseis on asutusesiseseks kasutamiseks mõeldud teave avaliku teabe seaduse tähenduses.
+(5) Politsei- ja Piirivalveameti kriminaalpolitsei, riigipiiri valvamise, objektide valvamise, isikute kaitsmise ja teabeturbe korralduse struktuur, teenistuskohtade koosseis ja isikkoosseis on asutusesiseseks kasutamiseks mõeldud teave avaliku teabe seaduse tähenduses.
