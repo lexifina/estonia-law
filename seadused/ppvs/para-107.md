@@ -1,9 +1,9 @@
 # § 107. Pensioni maksmine
 
-(1) Käesolevas seaduses sätestatud pensioni makstakse riigieelarve vahenditest Siseministeeriumi eelarve kaudu.
+(1) Käesolevas seaduses sätestatud pensioni makstakse riigieelarve vahenditest.
 
 (2) Väljateenitud aastate pensioni saavale isikule makstakse pension välja täies ulatuses, sõltumata saadava sissetuleku suurusest.
 
-(3) Väljateenitud aastate pensioni ei maksta kaitseväeteenistuses, politseiteenistuses või prokuröriteenistuses oleku ajal. Isikule, kes jätkab töötamist mõnel muul kutsealal või ametikohal, makstakse politseiametniku pensioni täies ulatuses, sõltumata sissetuleku suurusest.
+(3) [Kehtetu]
 
 (4) [Kehtetu]

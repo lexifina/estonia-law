@@ -38,4 +38,4 @@
 
 (9) Käesoleva paragrahvi lõigetes 1–4 nimetatud politseiametniku õigus väljateenitud aastate pensionile ei sõltu pensioniõigusliku ea saabumisele vahetult eelneva pideva politseiteenistuse staaži pikkusest.
 
-(10) Käesoleva seaduse § 107 lõike 3 esimeses lauses sätestatut ei kohaldata nende kaitseväeteenistuses või prokuröriteenistuses olevate isikute suhtes, kes on politseiteenistuse seaduse alusel omandanud õiguse politseiametniku pensionile.
+(10) [Kehtetu]

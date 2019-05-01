@@ -16,7 +16,7 @@
 
 - 7) süütegude menetlemine ja karistuste täideviimine seaduses sätestatud alustel ja korras;
 
-- 8) Vabariigi Presidendi ja tema perekonna, samuti seaduses sätestatud juhul ametist lahkunud presidendi, peaministri, välisriigi riigipeade, valitsusjuhtide, välisministrite ning Politsei- ja Piirivalveameti peadirektori poolt käesoleva paragrahvi lõike 3 alusel määratud isikute kaitsmine ning Vabariigi Valitsuse poolt käesoleva paragrahvi lõike 4 alusel või Politsei- ja Piirivalveameti peadirektori poolt käesoleva paragrahvi lõike 4² alusel määratud objektide valvamine;
+- 8) Vabariigi Presidendi ja tema perekonna, samuti seaduses sätestatud juhul ametist lahkunud presidendi, peaministri, välisriigi riigipeade, valitsusjuhtide, välisministrite ning Politsei- ja Piirivalveameti peadirektori või tema volitatud isiku poolt käesoleva paragrahvi lõike 3 alusel määratud isikute kaitsmine ning Vabariigi Valitsuse poolt käesoleva paragrahvi lõike 4 alusel või Politsei- ja Piirivalveameti peadirektori poolt käesoleva paragrahvi lõike 4² alusel määratud objektide valvamine;
 
 - 9) muude seadusest ja selle alusel antud õigusaktidest tulenevate ülesannete täitmine.
 
@@ -24,7 +24,7 @@
 
 (2) Isikute kaitse ja objektide valve korraldamise alused, teostamise viisid ning koostöö korra kehtestab Vabariigi Valitsus määrusega.
 
-(3) Politsei- ja Piirivalveameti peadirektor määrab vajaduse korral käskkirjaga kaitsealused isikud, nende kaitse teostamise viisid ja ajalise kestuse.
+(3) Politsei- ja Piirivalveameti peadirektor või tema volitatud isik määrab vajaduse korral kaitsealused isikud, nende kaitsmise viisid ja kestuse.
 
 (4) Politsei poolt valvatavate objektide loetelu kehtestab Vabariigi Valitsus määrusega. Vabariigi Valitsuse määratud valvatavate objektide valve teostamise viisid määrab valdkonna eest vastutav minister käskkirjaga.
 
