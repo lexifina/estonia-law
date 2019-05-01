@@ -44,7 +44,9 @@
 
 - 16) kaitseväeteenistuse seaduse alusel teenistusülesannete täitmise tõttu püsiva tervisekahjustuse saanud ja seetõttu tegevteenistusest vabastatud isikule makstavat täiendus- ja ümberõppekulu hüvitist;
 
-- 17) paragrahvi 49 lõikes 4¹ nimetatud isikule, kes täidab välisriigis §-s 11 nimetatud ühingu antud ülesannet, tehtud väljamakset, mis ei ületa § 13 lõike 3 punktis 1 sätestatud välislähetuse päevaraha maksuvaba piirmäära iga välisriigis viibitud päeva kohta.
+- 17) paragrahvi 49 lõikes 4¹ nimetatud isikule, kes täidab välisriigis §-s 11 nimetatud ühingu antud ülesannet, tehtud väljamakset, mis ei ületa § 13 lõike 3 punktis 1 sätestatud välislähetuse päevaraha maksuvaba piirmäära iga välisriigis viibitud päeva kohta;
+
+- 18) muinsuskaitseseaduse § 48 lõikes 2 sätestatud uuringu ja § 56 lõikes 3 sätestatud muinsuskaitselise järelevalve teostamise kulu hüvitist.
 
 (4) Lõike 3 punktis 3 sätestatud tulumaksuvabastus ei kehti järgmiste toetuste suhtes:
 

@@ -14,7 +14,9 @@
 
 - 2) et projekteerimistingimuste andmine ei oleks vastuolus õigusaktide, isikute õiguste või avaliku huviga;
 
-- 3) üldplaneeringus määratud tingimusi.
+- 3) üldplaneeringus määratud tingimusi;
+
+- 4) muinsuskaitse eritingimusi, kui need on nõutavad muinsuskaitseseaduse kohaselt.
 
 (4) Projekteerimistingimustega määratakse asjakohasel juhul hoone või olulise rajatise:
 

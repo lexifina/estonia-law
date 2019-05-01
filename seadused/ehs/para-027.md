@@ -14,7 +14,9 @@
 
 - 2) et projekteerimistingimuste andmine ei oleks vastuolus õigusaktide, isikute õiguste või avaliku huviga;
 
-- 3) üldplaneeringus määratud tingimusi.
+- 3) üldplaneeringus määratud tingimusi;
+
+- 4) detailplaneeringu muinsuskaitse eritingimusi, kui need on nõutavad muinsuskaitseseaduse kohaselt.
 
 (3) Käesoleva paragrahvi lõike 1 alusel ei anta projekteerimistingimusi detailplaneeringus kehtestatud planeeringulahenduse olemuslikuks muutmiseks, üldplaneeringut muutva detailplaneeringu täiendamiseks, avalikku veekogusse kaldaga püsivalt ühendatud või kaldaga funktsionaalselt seotud ehitistele lisatingimuste andmiseks ega riigi või kohaliku omavalitsuse eriplaneeringu täiendamiseks.
 
