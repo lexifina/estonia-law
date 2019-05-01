@@ -24,6 +24,6 @@
 
 (6) Kui käesoleva paragrahvi lõikes 5 sätestatud tegevused ei ole võimalikud, võõrandatakse asi tasu eest avalikul enampakkumisel, sõltumata museaali harilikust väärtusest.
 
-(7) Avalik enampakkumine viiakse läbi elektrooniliselt ja selle läbiviijaks riigivaraseaduse tähenduses on Kultuuriministeerium.
+(7) Avalik enampakkumine viiakse läbi elektrooniliselt ja selle läbiviijaks riigivaraseaduse tähenduses on Muinsuskaitseamet.
 
 (8) Kui võõrandamise kulud ületaksid riigivara valitseja hinnangul saadavat tulu või kui asja ei õnnestu võõrandada avalikul enampakkumisel, kantakse see maha ja hävitatakse riigivaraseaduse § 55 lõike 2 alusel riigivara valitseja kehtestatud riigivara kõlbmatuks tunnistamise, mahakandmise ja hävitamise korra kohaselt.

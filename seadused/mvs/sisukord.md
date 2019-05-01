@@ -10,7 +10,7 @@ IV. peatükk Tehissaared, rajatised ja seadmestik
 
 V. peatükk Merekeskkonna kaitse
 
-V¹. peatükk KULTUURIMÄLESTISTE KAITSE
+V¹. peatükk VEEALUSE KULTUURIPÄRANDI KAITSE
 
 VI. peatükk Õigusrežiimi tagamine
 

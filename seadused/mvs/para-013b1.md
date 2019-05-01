@@ -1,3 +1,3 @@
 # § 13¹. Õiguslikud alused
 
-Veealuste kultuurimälestiste kaitset teostatakse vastavuses Eesti Vabariigi välislepingutega, muinsuskaitseseadusega ja teiste Eesti õigusaktidega.
+Veealust kultuuripärandit, sealhulgas veealuseid kultuurimälestisi, arheoloogilisi leide ja leiukohti kaitstakse vastavuses Eesti Vabariigi välislepingute, muinsuskaitseseaduse ja teiste Eesti õigusaktidega.

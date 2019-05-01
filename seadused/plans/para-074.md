@@ -12,7 +12,7 @@
 
 (5) Üldplaneering on kohaliku omavalitsuse eriplaneeringu ja detailplaneeringu koostamise ja detailplaneeringu koostamise kohustuse puudumisel projekteerimistingimuste andmise alus.
 
-(6) Kui planeeritaval maa-alal asub muinsuskaitseala või selle kaitsevöönd, tuleb üldplaneeringu koostamisel arvestada Muinsuskaitseametiga kooskõlastatud üldplaneeringu muinsuskaitse eritingimusi. Muinsuskaitseameti nõusolekul ei pea eritingimusi koostama juhul, kui kavandatav tegevus ei muuda oluliselt väljakujunenud ruumilist olukorda või muinsuskaitseala säilimist ja vaadeldavust.
+(6) Kui planeeritaval maa-alal asub muinsuskaitseala või selle kaitsevöönd, arvestatakse üldplaneeringu koostamisel üldplaneeringu muinsuskaitse eritingimustega, lähtudes muinsuskaitseseaduses sätestatust.
 
 (7) Kui planeeringualal asub kemikaaliseaduse kohaselt ohtlik ettevõte või suurõnnetuse ohuga ettevõte, tuleb üldplaneeringu koostamisel arvestada kemikaaliseaduses sätestatud nõuetega.
 

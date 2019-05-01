@@ -14,7 +14,7 @@
 
 (7) Kui detailplaneeringu koostamisel on nõutav keskkonnamõju strateegiline hindamine, lähtutakse detailplaneeringu menetlemisel üldplaneeringu menetlemisele ettenähtud nõuetest.
 
-(8) Kui planeeritaval maa-alal asub muinsuskaitseala, kinnismälestis või nende kaitsevöönd, tuleb detailplaneering koostada, arvestades Muinsuskaitseametiga kooskõlastatud detailplaneeringu muinsuskaitse eritingimusi.
+(8) Kui planeeritaval maa-alal asub muinsuskaitseala, kinnismälestis või nende kaitsevöönd, arvestatakse detailplaneeringu koostamisel detailplaneeringu muinsuskaitse eritingimusi, lähtudes muinsuskaitseseaduses sätestatust.
 
 (9) Käesoleva paragrahvi lõikes 7 nimetatud detailplaneeringu koostamisel lähtutakse koostöö ja kaasamise tegemisel käesoleva seaduse §-s 127 sätestatust.
 

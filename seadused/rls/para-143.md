@@ -1,3 +1,3 @@
-# § 143. Muinsuskaitseseaduses sätestatud tegevusloa andmise ja kehtivusaja pikendamise taotluse läbivaatamine
+# § 143. Muinsuskaitseseaduses sätestatud pädevustunnistuse andmise ja pikendamise taotluse läbivaatamine
 
-Muinsuskaitseseaduse § 36 lõikes 1 sätestatud tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu 50 eurot.
+Muinsuskaitseseaduses sätestatud pädevustunnistuse andmise ja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu 50 eurot.
