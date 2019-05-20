@@ -1,10 +1,6 @@
 # § 16. Terviseohu hoiatuste paigutus
 
-(1) Terviseohu ühendhoiatused kantakse sigarettide ja suitsetamistubaka müügipakendile ja seda vahetult ümbritsevale rühmapakendile:
-
-- 1) kartongist pakendi kõige nähtavama pinna ülemisse serva muu sellele pinnale kantud teabega samas suunas ja teise hästi nähtava pinna ülemisse serva otse maksumärgi alla muu sellele pinnale kantud teabega samas suunas, kusjuures tootemarke või logosid ei paigutata terviseohu hoiatuste kohale;
-
-- 2) pehmest materjalist pakendi ülemisse serva otse maksumärgi alla, kuid mitte kaugemale kui 13 millimeetrit pakendi ülemisest servast, muu sellele pinnale kantud teabega samas suunas.
+(1) Terviseohu ühendhoiatus kantakse sigarettide ja suitsetamistubaka müügipakendi ja seda vahetult ümbritseva rühmapakendi kõige nähtavamale pinnale ning teisele hästi nähtavale pinnale pakendi ülaservaga paralleelselt pakendi ülemisse serva muu sellele pakendi pinnale kantud teabega samas suunas.
 
 (2) Terviseohu ühendhoiatus peab katma 65 protsenti pakendi vastavast välispinnast. Silindrikujulisel pakendil esitatakse kaks terviseohu ühendhoiatust, mis on teineteisest võrdsel kaugusel ja millest kumbki katab 65 protsenti pakendi vastavast kumerast pinnast.
 
