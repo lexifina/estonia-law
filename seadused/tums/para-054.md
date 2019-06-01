@@ -2,7 +2,7 @@
 
 (1) Paragrahvi 48 alusel maksustamisele kuuluvaid erisoodustusi tegev isik või asutus on kohustatud esitama maksustamisperioodile järgneva kalendrikuu 10. kuupäevaks Maksu- ja Tolliametile maksudeklaratsiooni kalendrikuu jooksul tehtud erisoodustuste kohta.
 
-(2) Residendist juriidiline isik ja §-s 53 nimetatud mitteresident on kohustatud esitama maksustamisperioodile järgneva kalendrikuu 10. kuupäevaks Maksu- ja Tolliametile maksudeklaratsiooni §-des 49–53 nimetatud kulude ja väljamaksete ning §-des 50, 50² ja 53 sätestatud maksukohustust mõjutavate asjaolude kohta eelmisel kalendrikuul. Eelmises lauses nimetatud isik, kes on registreeritud käibemaksukohustuslane käibemaksuseaduse tähenduses, välja arvatud käibemaksuseaduse §-s 21 nimetatud piiratud käibemaksukohustuslane, on kohustatud esitama deklaratsiooni, sõltumata eelmises lauses nimetatud kulude, väljamaksete või maksukohustust mõjutavate asjaolude esinemisest nimetatud maksustamisperioodil.
+(2) Residendist juriidiline isik ja §-s 53 nimetatud mitteresident on kohustatud esitama maksustamisperioodile järgneva kalendrikuu 10. kuupäevaks Maksu- ja Tolliametile maksudeklaratsiooni §-des 49–53 nimetatud kulude ja väljamaksete ning §-des 50, 50² ja 53 sätestatud maksukohustust mõjutavate asjaolude kohta eelmisel kalendrikuul.
 
 (2¹) Residendist krediidiasutus ja mitteresidendist krediidiasutuse Eesti filiaal on kohustatud esitama iga kvartali kolmanda kuu 10. kuupäevaks Maksu- ja Tolliametile maksudeklaratsiooni eelmise kvartali kasumi kohta.
 
