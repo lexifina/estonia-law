@@ -1,6 +1,6 @@
 # § 32. Ravimite valmistamine apteegis
 
-(1) Üldapteegil, mis asub või mille haruapteek asub enam kui 4000 elanikuga linnas asustusüksusena, on mittesteriilsete ravimite valmistamise kohustus. Veterinaarapteegil ravimite valmistamise õigus puudub.
+(1) Apteegiteenuse tegevusloa omajal on üldapteegis, mis asub 4000 või enama elanikuga linnas asustusüksusena, mittesteriilsete ravimite valmistamise kohustus. Veterinaarapteegis apteegiteenuse tegevusloa omajal ravimite valmistamise õigus puudub.
 
 (2) Apteegiteenuse tegevusloa omajal on, arvestades käesoleva paragrahvi lõikest 1 tulenevate erisustega, kohustus üldapteegis valmistada kas retsepti või tellimislehe alusel või oma struktuuriüksusele ekstemporaalseid ravimeid. Kui apteegil puudub steriilsete ravimite valmistamise õigus, peab apteeki ravimi tellima steriilsete ravimite valmistamise õigust omavast apteegist.
 
