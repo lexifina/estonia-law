@@ -8,4 +8,4 @@
 
 (4) Vahistatu lühiajalise kokkusaamise kestvus ja täpsem kord sätestatakse vangla sisekorraeeskirjades.
 
-(5) Vahistatule ei kohaldata käesoleva seaduse §-s 25 sätestatud pikaajalist kokkusaamist.
+(5) [Kehtetu]
