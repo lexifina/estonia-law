@@ -14,4 +14,6 @@ Kandidaadid Euroopa Liidu institutsioonidesse, komiteedesse ja asutustesse esita
 
 - 6) Euroopa Aatomienergiaühenduse teadus- ja tehnikakomitee liikme kandidaadi esitab haridus- ja teadusminister kooskõlastatult majandus- ja kommunikatsiooniministriga;
 
-- 7) Euroopa Aatomienergiaühenduse tarneagentuuri nõuandva komitee liikme kandidaadi esitab majandus- ja kommunikatsiooniminister kooskõlastatult välisministriga.
+- 7) Euroopa Aatomienergiaühenduse tarneagentuuri nõuandva komitee liikme kandidaadi esitab majandus- ja kommunikatsiooniminister kooskõlastatult välisministriga;
+
+- 8) Euroopa prokuröri kandidaadid esitab justiitsminister.
