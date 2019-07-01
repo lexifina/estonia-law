@@ -12,7 +12,7 @@
 
 (5) Abikaasa, isa, ema, vanaisa, vanaema, lapse, lapselapse, lapsendaja, lapsendatu, venna või õe parandamatult raske haiguse või surma või muu erakorralise perekondliku sündmuse korral võib vanglateenistuse ametnik anda kinnipeetavale loa kuni seitsmepäevaseks väljasõiduks. Erakorralise perekondliku sündmuse puhul võimaldatud lühiajalist väljasõitu ei arvestata käesoleva paragrahvi lõigetes 1, 2 ja 3 nimetatud väljasõitude hulka.
 
-(6) Käesoleva paragrahvi lõigetes1, 2, 3 ja 5 sätestatud lühiajalise väljasõidu luba ei anta eluaegset vangistust kandvale kinnipeetavale ning põgenemiskalduvustega kinnipeetavale.
+(6) Käesoleva paragrahvi lõigetes 1, 2, 3 ja 5 sätestatud lühiajalise väljasõidu luba ei anta eluaegset vangistust kinnises vanglas kandvale kinnipeetavale ning põgenemiskalduvustega kinnipeetavale.
 
 (7) Väljasõidukulud kannab kinnipeetav. Lühiajalise väljasõidu aeg arvestatakse karistuse kandmise aja hulka.
 
