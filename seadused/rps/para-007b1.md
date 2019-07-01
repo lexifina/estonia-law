@@ -12,7 +12,7 @@
 
 (6) Raamatupidamiskohustuslase või riigiraamatupidamiskohustuslase poolt algdokumendi edastamisel kasutatava e-aadressi täpse vormingu võib määrusega kehtestada valdkonna eest vastutav minister.
 
-(7) Kui kauba võõrandamisel või teenuse osutamisel esitatakse masintöödeldav arve (edaspidi e-arve) riigiraamatupidamiskohustuslasele, kohaliku omavalitsuse üksusele, avalik-õiguslikule juriidilisele isikule või raamatupidamiskohustuslasele, kelle üle eelnimetatutel on otseselt või kaudselt valitsev mõju, peab see vastama kas käesoleva paragrahvi lõike 10 alusel kehtestatud määruse nõuetele või e-arveldamise Euroopa standardile, mille kohta on avaldatud viide Euroopa Liidu Teatajas.
+(7) Kauba võõrandamisel või teenuse osutamisel riigiraamatupidamiskohustuslasele, kohaliku omavalitsuse üksusele, avalik-õiguslikule juriidilisele isikule või raamatupidamiskohustuslasele, kelle üle eelnimetatutel on otseselt või kaudselt valitsev mõju või kes on hankija riigihangete seaduse § 5 tähenduses, esitab raamatupidamiskohustuslane masintöödeldava arve (edaspidi e-arve). E-arve peab vastama kas käesoleva paragrahvi lõike 10 alusel kehtestatud määruse nõuetele või e-arveldamise Euroopa standardile, mille kohta on avaldatud viide Euroopa Liidu Teatajas.
 
 (8) Käesoleva paragrahvi lõigetes 3–7 nimetatud nõudeid ei pea kohaldama, kui:
 
