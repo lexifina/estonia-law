@@ -1,6 +1,6 @@
 # § 11. Tulumaksusoodustusega mittetulundusühingute, sihtasutuste ja usuliste ühenduste nimekiri
 
-(1) Tulumaksusoodustusega mittetulundusühingute, sihtasutuste ja usuliste ühenduste nimekirja (edaspidi nimekiri) kinnitab pärast asjatundjate komisjonilt soovituse küsimist Maksu- ja Tolliamet otsusega.
+(1) Tulumaksusoodustusega mittetulundusühingute, sihtasutuste ja usuliste ühenduste nimekirja (edaspidi nimekiri) kinnitab Maksu- ja Tolliamet otsusega.
 
 (2) Nimekirja kantakse mittetulundusühing, sihtasutus ja usuline ühendus (edaspidi ühing), kes vastab järgmistele nõuetele:
 
@@ -62,8 +62,8 @@
 
 - 3) keda lõpetatakse.
 
-(8) Nimekirja koostamise korra ja selleks esitatavate dokumentide loetelu, ühingu nimekirja kandmise ja sealt kustutamise korra ning asjatundjate komisjoni moodustamise korra, selle töökorralduse, samuti komisjoni liikmete nimetamise ja tagasikutsumise korra kehtestab valdkonna eest vastutav minister määrusega.
+(8) Nimekirja koostamise korra ja selleks esitatavate dokumentide loetelu ning ühingu nimekirja kandmise ja sealt kustutamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(9) Nimekirja kandmise taotlus esitatakse Maksu- ja Tolliametile 1. märtsiks või 1. septembriks. Maksu- ja Tolliamet teeb pärast asjatundjate komisjoni soovituse küsimist ühingule teatavaks otsuse nimekirja mittekandmise või nimekirjast kustutamise kohta vastavalt 1. maiks või 1. novembriks. Ühing kantakse nimekirja või kustutatakse nimekirjast vastavalt 1. juulist või 1. jaanuarist.
+(9) Nimekirja kandmise või sealt kustutamise taotlus esitatakse Maksu- ja Tolliametile. Maksu- ja Tolliamet teeb ühingule teatavaks otsuse nimekirja kandmise, kandmata jätmise või sealt kustutamise kohta 30 päeva jooksul taotluse esitamisest arvates. Ühing kantakse nimekirja või kustutatakse nimekirjast otsuse tegemisele järgneva kalendrikuu 1. kuupäeval.
 
 (10) Muus lepinguriigis asutatud ühingut käsitatakse tulumaksusoodustusega ühinguna, kui on tõendatud, et ta vastab lõikes 2 sätestatud tingimustele ning et ei esine lõike 4 punktides 1, 3–5, 7 ja 8 nimetatud asjaolusid.
