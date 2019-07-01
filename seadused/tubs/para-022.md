@@ -20,7 +20,9 @@
 
 - 5) aktsiisilaos;
 
-- 6) piiriülesel kaugmüügil.
+- 6) piiriülesel kaugmüügil;
+
+- 7) riigisisesel kaugmüügil.
 
 (3) Tubakatootega ning alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses alternatiivse tubakatootega kauplemine tükikaupa, avatud müügipakendist või lahtiselt kaalu järgi on keelatud, välja arvatud:
 
@@ -30,7 +32,17 @@
 
 - 3) vesipiibutubaka jaemüügil toitlustusettevõttes või avaliku ürituse müügikohas kohapeal tarbimiseks tingimusel, et vesipiibutubakas on pärit nõuetekohasest müügipakendist ja see pakend asub müügikohas.
 
-(4) Keelatud on kaubelda tubakatootega ja muu tootega, mis asuvad ühtses pakendis.
+(3¹) Tubakatoote või tubakatootega seonduva toote jaekaubanduse müügikohas kõnealuse toote nähtav väljapanek ja selle kaubamärgi esitlemine on keelatud, välja arvatud:
+
+- 1) tubakatoote või tubakatootega seonduva toote müügile spetsialiseerunud jaekaubanduse müügikohas tingimusel, et müüdavad tooted ja nende tähistamiseks kasutatavad kaubamärgid ei ole nähtavad väljaspool müügikohta;
+
+- 2) rahvusvahelisel liinil sõitval laeval;
+
+- 3) reisisadama ja lennujaama kinnisel territooriumil tegutsevas jaekaubanduse müügikohas;
+
+- 4) tubakatoote või tubakatootega seonduva toote jaekaubanduse müügikohas antav kaubanduslik teave kaubandustegevuse seaduse § 10 tähenduses sõnalisel kujul tubakatoote või tubakatootega seonduva toote nime ja kaubamärgi ning hinna kohta.
+
+(4) Keelatud on müügiks pakkuda ja müüa tubakatoodet ning tubakatootega seonduvat toodet, mis on muu tootega ühtsesse müügipakendisse pakendatud.
 
 (5) Sigarettide, sigarite ja sigarillode jaemüügil on keelatud rakendada võtteid, mille eesmärgipärane või võimalik tulem on sigarettide, sigarite või sigarillode maksimaalse jaehinna ületamine.
 

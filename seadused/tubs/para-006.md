@@ -20,7 +20,9 @@
 
 - 2) tubakatoote või sellega seonduva toote müügiks pakkumine ja müük jaekaubanduse korras (edaspidi tubakatoote või tubakatootega seonduva toote jaemüük);
 
-- 3) tubakatoote või sellega seonduva toote kaugmüük tarbijatele, mille puhul on tarbija toote jaemüüjalt tellimise ajal Eestis ning jaemüüja asukoht on teises liikmesriigis või kolmandas riigis (edaspidi piiriülene kaugmüük).
+- 3) tubakatoote või sellega seonduva toote kaugmüük tarbijatele, mille puhul on tarbija toote jaemüüjalt tellimise ajal Eestis ning jaemüüja asukoht on teises liikmesriigis või kolmandas riigis (edaspidi piiriülene kaugmüük);
+
+- 4) tubakatoote või tubakatootega seonduva toote müügiks pakkumine ja müük võlaõigusseaduse § 52 lõike 1 tähenduses ja lõikes 2 sätestatud viisil (edaspidi riigisisene kaugmüük).
 
 (3¹) Käesoleva paragrahvi lõike 3 punktis 3 nimetatud jaemüüja asukoht on liikmesriigis, kui ta on füüsiline isik ja tema tegevuskoht asub selles liikmesriigis või muudel juhtudel, kui jaemüüja põhikirjajärgne asukoht, juhatuse asukoht või tegevuskoht, sealhulgas filiaali, esinduse või mõne muu asutuse asukoht, on selles liikmesriigis.
 
