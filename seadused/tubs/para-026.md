@@ -1,15 +1,17 @@
-# § 26. Tubakatoote müügiedenduse keeld
+# § 26. Tubakatoote ja tubakatootega seonduva toote müügiedenduse keeld
 
-(1) Keelatud on tubakatoote müügi suurendamiseks avalikkusele suunatud tegevus, mis seisneb tarbijale tubakatoote või sellega seotud toote või teenuse tasuta või tubakatoote maksimaalsest võimalikust jaemüügihinnast oluliselt madalama hinnaga pakkumises või kingituste jagamises või müüki edendava tarbijavõistluse, -mängu või -loterii korraldamises (edaspidi müügiedendus).
+(1) Keelatud on tubakatoote või tubakatootega seonduva toote müügi suurendamiseks järgmine tegevus (edaspidi müügiedendus):
 
-(2) Müügiedenduseks käesoleva seaduse tähenduses ei loeta:
+- 1) kauba või teenuse müügiks pakkumisel, müügil või muu tegevuse tulemusena tubakatoote või tubakatootega seonduva toote tasuta või sigarettide maksimaalsest võimalikust jaemüügihinnast oluliselt madalama hinnaga saamise võimaldamine, samuti võidu, auhinna või muu hüvena;
 
-- 1) tubakatoote müügikohas antavat kaubanduslikku teavet kaubandustegevuse seaduse § 10 tähenduses, sealhulgas tubakatoote nimetust kaubamärgi kaudu ja teavet tubakatoote olulistest omadustest;
+- 2) tubakatoote või tubakatootega seonduva toote müügiks pakkumisel, müügil või muu tegevuse tulemusena kauba või teenuse tasuta või tavapärasest jaemüügihinnast madalama hinnaga saamise võimaldamine, samuti võidu, auhinna või muu hüvena;
 
-- 2) tubakatoote käitleja tegevuskoha tähistust, sealhulgas käitleja tegevuskoha tähistamist käitlejale kuuluvate või tema poolt kasutatavate kaubamärkidega;
+- 3) tubakatoote või tubakatootega seonduva toote müügihinna avaldamine selliselt, et tarbijale on samal ajal nähtav toote algne ja uus müügihind või allahindlusprotsent;
 
-- 3) tubakatoote hinnakujundust ja selle kohta teabe avalikustamist tubakatoote müügikohas;
+- 4) otseselt või kaudselt tubakatoote või tubakatootega seonduva tootega seostatava muu tegevuse käigus tarbijale pakutava võidu, auhinna või muu hüve võimaldamine.
 
-- 4) tubakatoote või sellega seotud informatsiooni edastamist tubakatoote käitlejatele suunatud erialases väljaandes või tubakatoote tutvustamist tubakatoote käitlejatele suunatud erialasel messil või näitusel või muul vastaval üritusel;
+(2) Müügiedenduse keeldu ei kohaldata:
 
-- 5) tubakatoodete kaubandusega seotud mis tahes kommunikatsiooni või tegevusi, mis toimuvad vaid erinevate tubakatoodete käitlejate vahel.
+- 1) tubakatoote või tubakatootega seonduva toote või sellega seotud informatsiooni edastamisele toote käitlejatele suunatud erialases väljaandes või toote tutvustamisele käitlejatele suunatud erialasel messil või näitusel või muul sellisel üritusel;
+
+- 2) tubakatoote või tubakatootega seonduva toote kaubandusega seotud mis tahes kommunikatsioonile või tegevusele, mis toimub vaid käitlejate vahel.
