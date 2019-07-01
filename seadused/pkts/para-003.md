@@ -12,7 +12,7 @@
 
 - 4) Siseministeerium.
 
-(3) Valla- ja linnavalitsus registreerib sünde ja surmi, väljastab esmaseid sünni- ja surmatõendeid ning teeb sünni registreerimisega seonduvaid nimeõiguslikke muudatusi.
+(3) Valla- ja linnavalitsused registreerivad sünde ja väljastavad esmaseid sünnitõendeid.
 
 (3¹) Kohaliku omavalitsuse üksuse poolt käesoleva seaduse kohaselt perekonnaseisutoimingu tegemise kui riikliku ülesande täitmise kulud hüvitatakse kohaliku omavalitsuse üksusele riigieelarvest, võttes aluseks eelarveaastale eelnenud aastal tehtud toimingute arvu ning vastava aasta riigieelarves sätestatud ühe toimingu keskmise arvutatud kulu.
 
