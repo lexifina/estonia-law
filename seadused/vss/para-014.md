@@ -4,7 +4,7 @@
 
 (2) Välismaalane, kelle suhtes on Schengeni konventsiooni liikmesriik teinud otsuse, millega kohustatakse välismaalast riigist lahkuma, ja see otsus on kehtiv ning vabatahtliku lahkumise tähtaeg on lõppenud, saadetakse Eestist välja lahkumisettekirjutust tegemata.
 
-(2¹) Välismaalane, kellele kohus on lisakaristusena mõistnud Eestist väljasaatmise, saadetakse Eestist välja ilma lahkumisettekirjutust tegemata.
+(2¹) Välismaalane, kellele kohus on lisakaristusena mõistnud väljasaatmise või kelle lahkumiskohustus on kohtulahendiga pööratud sundtäitmisele, saadetakse riigist välja ilma lahkumisettekirjutust tegemata.
 
 (3) [Kehtetu]
 

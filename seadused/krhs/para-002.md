@@ -6,7 +6,7 @@ Kriminaalhooldusalune on:
 
 - 2) süüdimõistetu, kelle vangistus on asendatud üldkasuliku tööga või narkomaanide sõltuvusraviga või osaliselt asendatud seksuaalkurjategijate kompleksraviga;
 
-- 3) isik, kelle suhtes on kriminaalmenetlus lõpetatud ning kellele on prokurör või kohus määranud üldkasuliku töö tegemise;
+- 3) isik, kelle suhtes on kriminaalmenetlus lõpetatud ning kellele on prokurör või kohus määranud üldkasuliku töö tegemise või kohustuse alluda karistusseadustiku § 75¹ lõikes 1 sätestatud alkoholi tarvitamise keelu täitmist kontrolliva elektroonilise seadme valvele;
 
 - 4) kahtlustatav või süüdistatav, kellel tõkendina kohaldatud vahistamine on asendatud elektroonilisele valvele allumise kohustusega;
 

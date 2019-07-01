@@ -18,4 +18,6 @@ Lahkumisettekirjutuse tegemisel või välismaalase kinnipidamisel hinnatakse vä
 
 - 8) välismaalane on kinni peetud Eesti välispiiri ebaseadusliku ületamise tõttu ning ta ei ole saanud luba või õigust Eestis viibida;
 
-- 9) välismaalane on loata lahkunud määratud elukohast või teisest Schengeni konventsiooni liikmesriigist.
+- 9) välismaalane on loata lahkunud määratud elukohast või teisest Schengeni konventsiooni liikmesriigist;
+
+- 10) välismaalase lahkumiskohustus on kohtulahendiga pööratud sundtäitmisele.
