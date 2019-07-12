@@ -56,4 +56,8 @@
 
 - 3) aktiivne siirdatav meditsiiniseade on meditsiiniseadme seaduse § 5 kohane aktiivne siirdatav meditsiiniseade;
 
-- 4) üksnes majandus- ja kutsetegevuse jaoks kättesaadavaks tehtud maanteevälised liikurmasinad on sisseehitatud jõuallikaga masinad, mille kasutamine nõuab töötamise käigus kas liikuvust või pidevat või vaheaegadega liikumist järjestikuste kindlate töökohtade vahel ning mis on tehtud turul kättesaadavaks üksnes majandus- ja kutsetegevuses kasutamiseks.
+- 4) üksnes majandus- ja kutsetegevuseks kättesaadavaks tehtud maanteevälised liikurmasinad on sisseehitatud jõuallika või välise jõuallika abil töötava ajamiga masinad, mille käitamine nõuab liikuvust või töö käigus pidevat või vaheaegadega liikumist mitme kindla töökoha vahel ning mis on tehtud kättesaadavaks üksnes majandus- ja kutsetegevuses kasutamiseks;
+
+- 5) kaablid on kõik kaablid ja juhtmed, mille nimipinge on väiksem kui 250 volti ja mis on elektri- või elektroonikaseadme ühenduseks elektrivõrguga või ühenduse pikenduseks või mis ühendavad omavahel kahte või enamat elektri- või elektroonikaseadet;
+
+- 6) varuosa on elektri- ja elektroonikaseadme üksikosa, millega saab asendada elektri- või elektroonikaseadme talitlemiseks kavandatud vajaliku osa, et taastuks või paraneks elektri- või elektroonikaseadme funktsionaalsus.

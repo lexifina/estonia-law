@@ -76,8 +76,8 @@
 
 - 3) üksnes majandus- ja kutsetegevuse jaoks kättesaadavaks tehtud maanteevälised liikurmasinad – terminit kasutatakse käesoleva seaduse § 27 lõike 6 punkti 4 tähenduses;
 
-- 4) meditsiiniseade – meditsiiniseadme seaduse § 3 kohane meditsiiniseade, mis on ühtlasi elektri- või elektroonikaseade;
+- 4) meditsiiniseade – meditsiiniseadme seaduse § 3 kohane meditsiiniseade ja § 4 kohane abiseade, mis on ühtlasi elektri- või elektroonikaseade;
 
-- 5) in vitro diagnostikameditsiiniseade – meditsiiniseadme seaduse § 6 kohane in vitro diagnostikameditsiiniseade;
+- 5) in vitro diagnostikameditsiiniseade – meditsiiniseadme seaduse § 6 kohane in vitro diagnostikameditsiiniseade ja § 4 kohane abiseade;
 
 - 6) aktiivne siirdatav meditsiiniseade – meditsiiniseadme seaduse § 5 kohane aktiivne siirdatav meditsiiniseade.
