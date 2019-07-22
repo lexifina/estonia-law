@@ -2,13 +2,13 @@
 
 (1) Euroopa Majanduspiirkonnas on keelatud järgmiste probleemtoodete turule laskmine:
 
-- 1) probleemtooted, mis sisaldavad keelustatud tööstuskemikaale Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 689/2008 ohtlike kemikaalide ekspordi ja impordi kohta (ELT L 204, 31.7.2008, lk 1–35) tähenduses;
+- 1) [Kehtetu]
 
 - 2) elavhõbedat või kaadmiumi sisaldavad patareid ja akud;
 
 - 3) kuuevalentse kroomi ühendeid, pliid ja selle ühendeid, elavhõbedat ja selle ühendeid või kaadmiumi ja selle ühendeid sisaldavad mootorsõidukid ja nende osad;
 
-- 4) kuuevalentse kroomi ühendeid, pliid ja selle ühendeid, elavhõbedat ja selle ühendeid, kaadmiumi ja selle ühendeid, polübroomitud difenüüleetrit või polübroomitud bifenüüle sisaldavad elektri- ja elektroonikaseadmed ja nende osad.
+- 4) kuuevalentset kroomi, pliid, elavhõbedat, kaadmiumi, polübroomitud difenüüleetreid, polübroomitud bifenüüle, bis(2-etüülheksüül)ftalaati, butüülbensüülftalaati, dibutüülftalaati või diisobutüülftalaati sisaldavad käesoleva seaduse § 25 lõike 3 punktis 4 ja lõikes 3¹ sätestatud elektri- ja elektroonikaseadmed, sealhulgas kaablid ja seadmete remondiks, korduskasutuseks, funktsioonide ajakohastamiseks või võimsuse suurendamiseks mõeldud varuosad.
 
 (1¹) Käesoleva paragrahvi lõikes 1 sätestatud keelust võib teha erandeid tingimusel, et sellise erandi tegemise võimalus tuleneb Euroopa Liidu õigusaktidest.
 
@@ -32,7 +32,9 @@
 
 - 9) seadmed, mis on projekteeritud üksnes teadus- ja arendustegevuse eesmärgil ja mis on kättesaadavad vaid ettevõtetevahelises süsteemis.
 
-- 10) seadmed, mis on vajalikud liikmesriikide esmatähtsate julgeolekuhuvide kaitsmiseks, sealhulgas sõjaliseks otstarbeks mõeldud relvad, laskemoon ja sõjavarustus.
+- 10) seadmed, mis on vajalikud liikmesriikide esmatähtsate julgeolekuhuvide kaitsmiseks, sealhulgas sõjaliseks otstarbeks mõeldud relvad, laskemoon ja sõjavarustus;
+
+- 11) vileorelid.
 
 (2) [Kehtetu]
 
