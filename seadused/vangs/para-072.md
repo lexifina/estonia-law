@@ -1,7 +1,11 @@
-# § 72. Hädaolukorra lahendamine vanglas
+# § 72. Vangla julgeolekut ja korda ohustava sündmuse lahendamine
 
-(1) Hädaolukorra lahendamist vanglas juhib vangla või Justiitsministeerium, kui hädaolukorra lahendamise plaan ei sätesta teisiti.
+(1) Kõikide vangla üldist julgeolekut või vangistuse täideviimist vahetult ohustavate sündmuste lahendamist juhib vangla või Justiitsministeerium.
 
-(2) Vanglas hädaolukorra lahendamisele kaasatud politseiametnikud, päästeametnikud ja tervishoiuteenuse osutajad alluvad hädaolukorra lahendamist juhtiva asutuse õiguspärastele korraldustele.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud sündmuse lahendamisse kaasatud politseiametnikud, päästeametnikud, tervishoiuteenuse osutajad ja muud isikud alluvad sündmuse lahendamist juhtiva asutuse õiguspärastele korraldustele.
 
-(3) Seoses hädaolukorra lahendamisega võib kinnipeetavale ja vahistatule lubada lühiajalist väljasõitu § 32 lõigetes 1–3 sätestatud tingimusi järgimata, kui see on vajalik vanglas viibivate kinnipeetavate ja vahistatute elu ja tervise kaitseks või kui vangla ehitisi on vajalik kasutada seoses hädaolukorra lahendamisega ja väljasõidu lubamisega ei kaasne suuremat kahju kui kaasneks kinnipeetavate ja vahistatute vanglas viibimisega.
+(3) Tingimusel, et väljasõidu lubamisega ei kaasne suuremat kahju, kui kaasneks kinnipeetavate ja vahistatute vanglas viibimisega, võib seoses käesoleva paragrahvi lõikes 1 nimetatud sündmuse lahendamisega lubada kinnipeetavale ja vahistatule lühiajalist väljasõitu käesoleva seaduse §-s 32 sätestatud tingimusi järgimata, kui:
+
+- 1) see on vajalik vanglas viibivate kinnipeetavate ja vahistatute elu ja tervise kaitseks või
+
+- 2) sündmuse lahendamiseks on vaja kasutada vangla ehitisi.

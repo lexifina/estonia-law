@@ -20,7 +20,7 @@
 
 (6) Tulirelva kasutamisele peab eelnema hoiatus relva kasutada või hoiatuslask. Eelneva hoiatuse või hoiatuslasuta on tulirelva kasutamine lubatud edasilükkamatul juhul, tõrjumaks vahetut ja otsest ohtu elule ja tervisele.
 
-(7) Massiliste korratuste puhul otsustatakse erivahendite ja teenistusrelvade kasutamine hädaolukorra lahendamist reguleerivate õigusaktide kohaselt.
+(7) [Kehtetu]
 
 (7¹) Pärast kinnipeetava suhtes vahetu sunni kasutamist kontrollib tervishoiutöötaja esimesel võimalusel kinnipeetava terviseseisundit. Vahetu sunni kasutamise asjaolud ja terviseseisundi kontrolli tulemused protokollitakse.
 
