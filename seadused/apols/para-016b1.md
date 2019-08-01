@@ -6,6 +6,14 @@
 
 - 2) kui isik keeldub alkoholijoobe kontrollimisest indikaatorvahendiga.
 
+(1¹) Abipolitseinik võib korrakaitseseaduse §-s 41 sätestatud meedet kohaldades indikaatorvahendi abil tuvastada narkootilise, psühhotroopse või muu joovastava aine esinemist isiku organismis. Abipolitseinik peab andma isiku viivitamata üle politseile:
+
+- 1) indikaatorvahendi positiivse näidu korral või
+
+- 2) kui isik keeldub narkootilise, psühhotroopse või muu joovastava aine organismis esinemise tuvastamisest indikaatorvahendiga.
+
+(1²) Abipolitseinik võib korrakaitseseaduse §-s 44 sätestatud meedet kohaldades keelata isiku viibimise teatud kohas, kohustada teda sellest kohast lahkuma või kohale teatud kaugusele lähenemisest hoiduma.
+
 (2) Abipolitseinik võib korrakaitseseaduse § 45 lõikes 1 sätestatud meedet kohaldada, kui ta kannab ohutusvesti kirjaga „ABIPOLITSEINIK”.
 
 (3) Abipolitseinik võib korrakaitseseaduse §-s 46 sätestatud meedet kohaldada, kui:
