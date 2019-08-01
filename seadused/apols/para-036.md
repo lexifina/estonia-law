@@ -1,3 +1,3 @@
-# § 36. Tulirelva kasutamisest teavitamine
+# § 36. Tulirelva ja elektrišokirelva kasutamisest teavitamine
 
-Abipolitseinik on kohustatud viivitamata teavitama politsei juhtimiskeskust tulirelva kasutamisest abipolitseiniku ülesande täitmisel.
+Abipolitseinik on kohustatud viivitamata teavitama politsei juhtimiskeskust tulirelva või elektrišokirelva kasutamisest abipolitseiniku ülesande täitmisel.

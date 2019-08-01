@@ -4,4 +4,4 @@ Abipolitseinik võib kasutada isiku suhtes gaasipihustit, kumminuia või telesko
 
 - 1) tõrjuda vahetu oht elule või kehalisele puutumatusele või
 
-- 2) tõkestada vahetult eelseisva või juba asetleidva esimese astme vägivaldse kuriteo toimepanemist.
+- 2) tõkestada vahetult eelseisva või juba asetleidva vägivaldse kuriteo toimepanemist.

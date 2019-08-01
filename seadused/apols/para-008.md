@@ -12,6 +12,8 @@
 
 (5¹) Kui abipolitseinikuks kandideerib isik, kes on olnud teenistuses politseiametnikuna, piirivalveametnikuna või julgeolekuasutuse ametnikuna, võib ta soovi korral läbida tulirelvaõppe või sooritada kohe käesoleva paragrahvi lõikes 5 nimetatud arvestuse.
 
+(5²) Abipolitseinik, kellel on abipolitseiniku ülesande täitmisel vajalik kanda elektrišokirelva, peab lisaks esmaõppele läbima elektrišokirelva õppe. Elektrišokirelva õpe kestab vähemalt 16 tundi ning lõpeb arvestusega. Arvestusel tuleb sooritada relva ja relva kasutamist reguleerivate õigusaktide tundmise eksam ning relva käsitsemise katse.
+
 (6) Abipolitseinik, kellel on abipolitseiniku ülesande täitmisel vajalik kanda tulirelva, peab lisaks käesoleva paragrahvi lõikes 4 nimetatud täiendusõppele ja arvestusele sooritama laskmisarvestuse vähemalt üks kord kalendriaastas.
 
 (7) Abipolitseiniku kandidaadi ja abipolitseiniku väljaõpet korraldab Politsei- ja Piirivalveamet. Väljaõpet võib läbi viia sellekohase loaga isik, Politsei- ja Piirivalveamet või sisekaitseline rakenduskõrgkool.

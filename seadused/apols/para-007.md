@@ -12,7 +12,7 @@
 
 - 5) abipolitseiniku ankeedi;
 
-- 6) kaks fotot mõõtmetega 4×5 cm;
+- 6) foto mõõtmetega 4×5 cm või annab nõusoleku kasutada tema isikut tõendavate dokumentide andmekogus olevat fotot;
 
 - 7) iseloomustuse tööandjalt või õppeasutuselt või soovituse politseiametnikult;
 
