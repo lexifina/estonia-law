@@ -18,7 +18,9 @@
 
 - 6) optometristil;
 
-- 7) radioloogia tehnikul.
+- 7) radioloogia tehnikul;
+
+- 8) käesoleva seaduse § 30 lõikes 3² nimetatud isikul.
 
 (2²) Käesoleva paragrahvi lõikes 2¹ nimetatud isikute juurdepääsu ulatuse tervise infosüsteemis olevatele isikuandmetele määrab valdkonna eest vastutav minister määrusega.
 
