@@ -1,8 +1,8 @@
 # § 19. Juhtorganid
 
-(1) Erakooli juhtorganid on nõukogu ja direktor, kõrgkoolil ja ülikoolil nõukogu ja rektor (edaspidi direktor).
+(1) Erakooli juhtorganid on nõukogu ja direktor.
 
-(2) Erakooli direktoriks võib valida või määrata isiku, kellel on erakooli juhtimiseks vajalik haridus, kogemused ning laitmatu reputatsioon. Erakooli direktori suhtes kohaldatakse sama liiki riigi- ja munitsipaalkooli direktori või avalik-õigusliku ülikooli rektori suhtes seadusega kehtestatud kvalifikatsiooninõudeid. Erakooli nõukogul on õigus kehtestada täiendavaid nõudeid.
+(2) Erakooli direktoriks võib valida või määrata isiku, kellel on erakooli juhtimiseks vajalik haridus, kogemused ning laitmatu reputatsioon. Erakooli direktori suhtes kohaldatakse sama liiki riigi- ja munitsipaalkooli direktori suhtes seadusega kehtestatud kvalifikatsiooninõudeid. Erakooli nõukogul on õigus kehtestada täiendavaid nõudeid.
 
 (3) Erakooli direktoriks ja erakooli pidaja juhtorganitesse on keelatud valida või määrata isikut:
 

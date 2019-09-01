@@ -2,4 +2,4 @@
 
 (1) Ülikoolis omandatakse kõrgharidus.
 
-(2) Ülikoolide õigusliku seisundi kehtestavad ülikooliseadus ja nende põhikirjad.
+(2) Ülikoolide õigusliku seisundi kehtestavad kõrgharidusseadus, ülikoolide seadused ja põhikirjad.

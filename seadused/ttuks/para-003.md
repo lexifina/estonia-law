@@ -1,3 +1,3 @@
 # § 3. Ülikooli juhtorganid
 
-Ülikooli juhtorganid on kuratoorium, nõukogu ja rektor.
+Ülikooli juhtorganid on nõukogu, senat ja rektor.

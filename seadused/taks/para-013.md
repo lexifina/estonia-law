@@ -11,3 +11,5 @@
 (5) Õppepuhkuse taotluses määrab töötaja, kas ta soovib võtta õppepuhkust õppes osalemiseks või tasemeõppe lõpetamiseks.
 
 (6) Puhkuste ajakavasse märkimata õppepuhkuse kasutamisest teatab töötaja tööandjale kirjalikku taasesitamist võimaldavas vormis vähemalt neliteist kalendripäeva ette.
+
+(7) Kõrgkooli eksternõppes osalejale antakse lisaks käesoleva paragrahvi lõikes 1 nimetatule õppepuhkust tasemeõppe lõpetamiseks käesoleva paragrahvi lõikes 4 nimetatud tingimustel ja käesolevas paragrahvis sätestatud korras.

@@ -18,6 +18,8 @@
 
 - 4⁴) isikute kaitse käesolevas seaduses sätestatud alustel ja korras;
 
+- 4⁵) riigikaitselise rakenduskõrgkooli tegevuse korraldamine;
+
 - 5) muude talle seadusega antud ülesannete täitmine.
 
 (1¹) Kaitsevägi kaasatakse vajaduse korral korrakaitseseaduse 5. peatükis politseile ettenähtud vahetu sunni kohaldamise õigusega:

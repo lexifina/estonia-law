@@ -4,7 +4,7 @@
 
 (2) Täiskasvanute koolitus jaguneb tasemeõppeks ja täienduskoolituseks.
 
-(3) Tasemeõppe korraldamist reguleerivad põhikooli- ja gümnaasiumiseadus, kutseõppeasutuse seadus, rakenduskõrgkooli seadus, ülikooliseadus ning erakooliseadus.
+(3) Tasemeõppe korraldamist reguleerivad põhikooli- ja gümnaasiumiseadus, kutseõppeasutuse seadus, kõrgharidusseadus ning erakooliseadus.
 
 (4) Täienduskoolitus on väljaspool tasemeõpet õppekava alusel toimuv eesmärgistatud ja organiseeritud õppetegevus.
 

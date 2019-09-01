@@ -22,4 +22,8 @@
 
 - 2) on teenistusest vanglaametnikuna või teenistusest Justiitsministeeriumis vabastatud seoses temal tuvastatud osalise või puuduva töövõimega või omal algatusel seoses vajadusega hooldada osalise või puuduva töövõimega perekonnaliiget.
 
+(2¹) Eksmatrikuleeritud isikule väljastatakse ettevalmistusteenistuse kulude teatis, mille alusel tuleb ettevalmistusteenistuse kulud hüvitada. Kulude hüvitamisest keeldumise korral käsitatakse kulude teatist täitedokumendina täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses.
+
+(2²) Ettevalmistusteenistuse kulude teatise alusel sissenõutavate kulude sundtäitmise aegumistähtaeg on kolm aastat. Aegumistähtaeg algab õppekulude täitedokumendi kättetoimetamisest arvates.
+
 (3) Ettevalmistusteenistuse kulude arvestamise ja hüvitamise korra kehtestab määrusega valdkonna eest vastutav minister kooskõlastatult valdkondade eest vastutavate ministritega.
