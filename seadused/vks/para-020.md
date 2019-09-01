@@ -30,7 +30,7 @@
 
 - 4) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine;
 
-- 5) bensiini käesoleva seaduse §-s 2¹ nimetatud nõudele vastavuse hindamine;
+- 5) kütuse käesoleva seaduse §-s 2¹ nimetatud nõudele vastavuse hindamine;
 
 - 6) kütusemahuti registreerimise kohustuse täitmise kontroll ning järelevalve käesoleva seaduse §-s 19³ nimetatud andmekogusse kantud andmete õigsuse üle.
 
