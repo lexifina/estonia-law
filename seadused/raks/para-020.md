@@ -1,3 +1,3 @@
-# § 20. Ravikinidlustuse andmekogu pidamise põhimäärus
+# § 20. Ravikindlustuse andmekogu pidamise põhimäärus
 
 [Kehtetu]
