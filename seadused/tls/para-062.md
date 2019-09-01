@@ -6,4 +6,4 @@
 
 (3) Lapsehoolduspuhkuse õigust ei ole, kui vanemalt on vanemaõigused ära võetud või kui laps elab hoolekandeasutuses.
 
-(4) Töötajal on lapsehoolduspuhkuse aja eest õigus saada vanemahüvitist ja lapsehooldustasu vastavalt perehüvitiste seadusele.
+(4) Töötajal on lapsehoolduspuhkuse aja eest õigus saada vanemahüvitist vastavalt perehüvitiste seadusele.
