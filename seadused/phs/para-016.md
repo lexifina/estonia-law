@@ -4,7 +4,7 @@
 
 - 1) lapsetoetus;
 
-- 2) lapsehooldustasu;
+- 2) [Kehtetu]
 
 - 3) üksikvanema lapse toetus;
 
