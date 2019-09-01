@@ -10,11 +10,15 @@
 
 - 1²) kohaliku omavalitsuse korralduse seaduse § 6¹ lõikes 3¹ nimetatud haldusleping;
 
-- 2) ülikooliseaduse § 50¹ lõikes 5 nimetatud haldusleping;
+- 2) [Kehtetu]
 
-- 2¹) ülikooliseaduse § 10 lõike 1 alusel sõlmitud haldusleping;
+- 2¹) [Kehtetu]
 
-- 3) erakooliseaduse § 22 lõigete 2¹ ja 2² alusel sõlmitud halduslepingud;
+- 2²) kõrgharidusseaduse § 37 lõike 5 alusel sõlmitud haldusleping;
+
+- 2³) kõrgharidusseaduse § 43 lõike 1 alusel sõlmitud haldusleping;
+
+- 3) erakooliseaduse § 22 lõike 2¹ alusel sõlmitud haldusleping;
 
 - 3¹) kohtute seaduse § 44 lõikes 4 nimetatud haldusleping;
 

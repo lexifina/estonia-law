@@ -24,9 +24,9 @@
 
 - 8) kutseõppeasutus ja gümnaasium, mis tegutsevad ühe asutusena;
 
-- 9) rakenduskõrgkool (edaspidi kõrgkool);
+- 9) rakenduskõrgkool, mis tegutseb kõrgharidusseaduse alusel;
 
-- 10) ülikool;
+- 10) ülikool, mis tegutseb kõrgharidusseaduse alusel.
 
 - 11) huvikool;
 

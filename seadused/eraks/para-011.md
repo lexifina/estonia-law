@@ -18,11 +18,11 @@
 
 (2) Erakooli õppekava kinnitab erakooli pidaja ning õppekava kantakse alus-, põhi- ja keskhariduse omandamist võimaldava õppetegevuse läbiviimiseks koolitusloa väljaandmisel Eesti Hariduse Infosüsteemi.
 
-(2¹) Kõrgharidustaseme õppe õppekava kinnitab erakooli pidaja ning õppekava kantakse pärast käesoleva seaduse § 5¹ lõikes 1 nimetatud õiguse saamist Eesti Vabariigi haridusseaduse § 36⁶ lõike 4 alusel asutatud Eesti Hariduse Infosüsteemi. Ühisõppekava avamisele kohaldatakse lisaks ülikooliseaduse §-des 22¹–22² ja 22⁴ sätestatut.
+(2¹) [Kehtetu]
 
 (2²) Kutseõppe õppekava kinnitab erakooli pidaja ning õppekava registreeritakse pärast kutseõppe läbiviimise õiguse saamist Eesti Hariduse Infosüsteemis. Kui kutseõppe õppekava avatakse õppekavarühmas, milles erakoolil on kutseõppe läbiviimise õigus, registreeritakse see Eesti Hariduse Infosüsteemis. Registreerimise käigus kontrollitakse õppekava vastavust õigusaktides asjaomasele õppekavale kehtestatud nõuetele. Nõuetele mittevastav õppekava jäetakse valdkonna eest vastutava ministri või tema volitatud isiku otsusega registreerimata. Otsus toimetatakse õppekava registreerimiseks esitanud koolile või kooli pidajale kätte tema soovi kohaselt kas posti teel või elektrooniliselt.
 
-(3) Erakooli õppekavas teeb muudatusi nõukogu, need kinnitab erakooli pidaja. Kümne tööpäeva jooksul nende kinnitamisest arvates esitatakse need Haridus- ja Teadusministeeriumile registreerimiseks. Kõrgharidustaseme õppe õppekava muudatusi Haridus- ja Teadusministeeriumile registreerimiseks ei esitata.
+(3) Erakooli õppekavas teeb muudatusi nõukogu, need kinnitab erakooli pidaja. Kümne tööpäeva jooksul nende kinnitamisest arvates esitatakse need Haridus- ja Teadusministeeriumile registreerimiseks.
 
 (4) Erakooli õppekava peab vastama:
 
@@ -34,7 +34,7 @@
 
 - 4) kutseõppeasutusel – kutseharidusstandardile ning kutse- või eriala riiklikule õppekavale, ühisõppekava korral ka kutseõppeasutuse seaduse § 33 nõuetele;
 
-- 5) kõrgkoolil ja ülikoolil – kõrgharidusstandardile, ühisõppekava korral ka ülikooliseaduse § 22¹ nõuetele;
+- 5) [Kehtetu]
 
 - 6) huvikoolil – huviharidusstandardile ja raamõppekavale, kui see on kehtestatud.
 

@@ -12,7 +12,7 @@
 
 (2³) [Kehtetu]
 
-(3) Kui erakool on tegevustoetust taotlenud ning tegevustoetuse eraldamine on riiklikult vajalik, kaetakse erakooli vastaval õppekaval kõrgharidustaseme õppe ja kutseõppe läbiviimise kulud tegevustoetuse mahus kutseõppeasutustele, riigi rakenduskõrgkoolidele ja avalik-õiguslikele ülikoolidele õigusaktidega kehtestatud alustel, tingimustel ja korras.
+(3) [Kehtetu]
 
 (4) Erakool võib saada sihtotstarbelist toetust riigi- ja kohaliku omavalitsuse eelarvest.
 
@@ -20,8 +20,8 @@
 
 (6) Õppemaksu suuruse määrab erakooli pidaja ning seda ei muudeta õppeaasta jooksul. Õppemaksu suurust võib tõsta kuni 10 protsenti kahe õppeaasta vahel, kui erakooli pidaja ja õpilase vaheline leping ei sätesta teisiti. Eraüldhariduskooli pidaja võib tõsta õppemaksu suurust üle 10 protsendi kahe õppeaasta vahel, kui eraüldhariduskooli pidaja ja õpilase või tema seadusliku esindaja vaheline leping ei sätesta teisiti.
 
-(6¹) Kui erakoolile eraldatakse tegevustoetust, on erakooli pidajal õigus nõuda üliõpilaselt, kes õpib õppekaval, millel õppe läbiviimise kulud kaetakse tegevustoetuse vahenditest, õppekulude osalist hüvitamist ülikooliseaduse §-s 13³ ja rakenduskõrgkooli seaduse § 27 lõigetes 5–15 sätestatud alustel ning erakooli pidajal ei ole nimetatud üliõpilaselt õigus nõuda õppemaksu.
+(6¹) [Kehtetu]
 
 (7) [Kehtetu]
 
-(8) Kui erakool on isikule andnud ülikooliseaduses või rakenduskõrgkooli seaduses sätestatud korras emeriitprofessori või emeriitdotsendi nimetuse, kaetakse selle isiku emeriitprofessori või emeriitdotsendi tasu erakooli pidaja kehtestatud tingimustel ja korras erakooli pidaja eelarvest.
+(8) [Kehtetu]

@@ -1,5 +1,5 @@
-# § 58. Haridus- ja teadustöötaja põhipuhkus
+# § 58. Haridustöötaja puhkus
 
-(1) Haridus- ja teadustöötaja iga-aastane puhkus on kuni 56 kalendripäeva (haridustöötaja põhipuhkus), kui töötaja ja tööandja ei ole leppinud kokku pikemas põhipuhkuses või kui seadus ei sätesta teisiti.
+(1) Haridustöötaja iga-aastane puhkus (haridustöötaja põhipuhkus) on kuni 56 kalendripäeva, kui töötaja ja tööandja ei ole leppinud kokku pikemas põhipuhkuses või kui seadus ei sätesta teisiti.
 
-(2) Vabariigi Valitsus kehtestab määrusega haridus- ja teadustöötajate ametikohtade loetelu, kus antakse kuni 56 kalendripäeva põhipuhkust, ja puhkuse kestuse ametikohtade kaupa.
+(2) Vabariigi Valitsus kehtestab määrusega loetelu haridustöötajate ametikohtadest, kus põhipuhkus on kuni 56 kalendripäeva, ning puhkuse kestuse ametikohtade kaupa.

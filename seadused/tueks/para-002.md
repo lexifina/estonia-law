@@ -2,7 +2,7 @@
 
 (1) Tartu Ülikool (edaspidi ülikool), asutatud 1632. aastal, on Eesti Vabariigi rahvusülikool.
 
-(2) Ülikool on avalik-õiguslik juriidiline isik, kes tegutseb käesoleva seaduse, ülikooliseaduse, oma põhikirja ja muude õigusaktide alusel.
+(2) Ülikool on avalik-õiguslik juriidiline isik, kes tegutseb käesoleva seaduse, kõrgharidusseaduse, oma põhikirja ja muude õigusaktide alusel.
 
 (3) Ülikool on universaalne integreeritud teadus-, arendus-, õppe- ja kultuuriasutus. Ülikooli eesmärk on edendada teadusi ja kultuuri, pakkuda teaduse ja tehnoloogia arengule tuginevaid kõrghariduse omandamise võimalusi kõrgharidustaseme kolmel astmel humanitaar-, sotsiaal-, arsti- ning loodusteaduste alal ning osutada õppe-, teadus- ja muul loometegevusel põhinevaid avalikke teenuseid.
 

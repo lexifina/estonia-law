@@ -26,10 +26,10 @@
 
 - 8) vaidluste lahendamise kord;
 
-- 9) erakooli kohustused üliõpilase õpingute jätkamise tagamise kohta, kui erakooli õigus viia läbi kõrgharidustaseme õpet tunnistatakse kehtetuks;
+- 9) [Kehtetu]
 
-- 10) ülikooli, kõrgkooli ja kutseõppeasutuse puhul auditoorse õppetöö läbiviimise aeg;
+- 10) kutseõppeasutuse puhul auditoorse õppetöö läbiviimise aeg;
 
-- 11) ühisõppekava korral ühisõppekava koostöölepingust tulenevad õppe läbiviimise erisused ja üliõpilasele kehtivad tagatised.
+- 11) ühisõppekava korral ühisõppekava koostöölepingust tulenevad õppe läbiviimise erisused.
 
 (5) Lepingu kohustusliku lisana vormistatakse käesoleva seaduse § 11 lõike 1 nõuetele vastav õppekava (v.a ainekavad).

@@ -22,12 +22,12 @@
 
 - 6) [Kehtetu]
 
-- 7) kõrgharidusstandardi kehtestamine;
+- 7) kõrgharidusstandardi kehtestamine.
 
-- 7¹) õpetajate koolituse raamnõuete kinnitamine;
+- 7¹) [Kehtetu]
 
 - 8) [Kehtetu]
 
 - 9) [Kehtetu]
 
-- 10) õppeasutustele kõrgharidustaseme õppe läbiviimise ning vastavate akadeemiliste kraadide ja diplomite väljastamise õiguse andmine.
+- 10) [Kehtetu]

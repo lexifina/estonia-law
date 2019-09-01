@@ -2,4 +2,4 @@
 
 (1) Rakenduskõrgkoolides omandatakse kõrgharidus.
 
-(2) Rakenduskõrgkoolide õigusliku seisundi kehtestavad rakenduskõrgkooli seadus ja nende põhikirjad (põhimäärused).
+(2) Rakenduskõrgkoolide õigusliku seisundi kehtestavad kõrgharidusseadus ja rakenduskõrgkoolide põhimäärused.

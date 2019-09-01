@@ -12,7 +12,7 @@
 
 (4) Kutseõppe läbiviimise õigus antakse ettevõtjale tähtajalise või tähtajatu tegevusloaga, mille alusel on tal õigus viia läbi tasemeõpet asjaomases õppekavarühmas.
 
-(5) Kõrgharidustaseme õppe läbiviimise ning vastavate akadeemiliste kraadide ja diplomite väljaandmise õigus on ettevõtjal, kellele vastavalt käesoleva seaduse §-le 5¹ on antud tegevusluba.
+(5) [Kehtetu]
 
 (6) Põhikooli ja gümnaasiumi tegevusloa esmakordsel taotlemisel väljastatakse tähtajaline tegevusluba kehtivusega kuni viis õppeaastat. Tähtajalise tegevusloa kehtimise ajal viiakse läbi riiklik järelevalve erakooli õppe- ja kasvatustegevuse üle. Kui riikliku järelevalve käigus ettekirjutusi ei tehta või ettekirjutused on tähtajaks täidetud, ei pea uue tegevusloa taotlusele lisama käesoleva seaduse § 5⁴ lõikes 2 nimetatud andmeid ja dokumente, välja arvatud § 5⁴ lõike 2 punktis 8² nimetatud arvamused, ning uus tegevusluba antakse tähtajatult, välja arvatud käesoleva paragrahvi lõikes 7 sätestatud juhul.
 

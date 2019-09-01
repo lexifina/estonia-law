@@ -2,7 +2,7 @@
 
 (1) Õppe- ja kasvatuskorralduse aluseks on õppekava ning erakooli nõukogu kehtestatud eeskirjad.
 
-(1¹) Kõrgharidustaseme õppe läbiviimisel on õppekorralduse üldnõuete aluseks vastavalt rakenduskõrgkooli seaduse ja ülikooliseaduse õppekorralduse üldnõudeid puudutavad sätted ning erakooli nõukogu kehtestatud eeskirjad.
+(1¹) [Kehtetu]
 
 (1²) Põhikoolis ja gümnaasiumis lähtutakse õppe ja kasvatuse korraldamisel põhikooli- ja gümnaasiumiseaduses sätestatust. Põhikooli- ja gümnaasiumiseaduse § 20 lõikes 1 sätestatud kohustust võimaldada õppekirjandust kasutada tasuta on põhikool või -gümnaasium kohustatud täitma riigieelarves selleks eraldatud toetuse ulatuses.
 

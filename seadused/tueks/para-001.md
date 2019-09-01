@@ -1,3 +1,3 @@
-# § 1. Seaduse ülesanne
+# § 1. Reguleerimisala
 
-Käesolev seadus määrab Tartu Ülikooli õigusliku seisundi suhetes riiklike institutsioonidega. Seadus sätestab ülikooli autonoomia, tegevuse aluste ja korralduse erisused teiste avalik-õiguslike ülikoolidega võrreldes.
+Käesolev seadus sätestab Tartu Ülikooli õigusliku seisundi, eesmärgi ja autonoomia piirid ning juhtimise, rahastamise ja tegevuse alused.
