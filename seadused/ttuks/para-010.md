@@ -1,8 +1,8 @@
 # § 10. Üleminekusätted
 
-(1) Ülikooliseaduse alusel moodustatud kuratooriumi volitused lõpevad 2014. aasta 31. detsembril.
+(1) Ülikooliseaduse alusel moodustatud nõukogu volitused lõpevad 2014. aasta 31. detsembril.
 
-(2) Käesoleva seaduse alusel moodustatava kuratooriumi esimese koosseisu kinnitab Vabariigi Valitsus korraldusega ning kuratooriumi esimese koosseisu volitused algavad 2015. aasta 1. jaanuaril. Eesti Teaduste Akadeemia ja Tallinna Tehnikaülikool esitavad haridus- ja teadusministrile loodava kuratooriumi koosseisu nimetatavad liikmed 2014. aasta 1. oktoobriks.
+(2) Käesoleva seaduse alusel moodustatava nõukogu esimese koosseisu kinnitab Vabariigi Valitsus korraldusega ning nõukogu esimese koosseisu volitused algavad 2015. aasta 1. jaanuaril. Eesti Teaduste Akadeemia ja Tallinna Tehnikaülikool esitavad haridus- ja teadusministrile loodava nõukogu koosseisu nimetatavad liikmed 2014. aasta 1. oktoobriks.
 
 (3) Ülikooliseaduse alusel moodustatud nõukogu volitused lõpevad 2014. aasta 31. detsembril.
 
