@@ -2,7 +2,7 @@
 
 (1) Peretoetusi taotleb last kasvatav vanem, eestkostja, hoolduspere vanem või:
 
-- 1) vanema asemel lapsehoolduspuhkust kasutav isik;
+- 1) [Kehtetu]
 
 - 2) last kasvatav vanema abikaasa;
 
