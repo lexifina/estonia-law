@@ -4,4 +4,4 @@
 
 (2) Kui avalduse esitaja on käesoleva paragrahvi lõikes 1 nimetatud tõendid või põhjendused apellatsioonikomisjonile esitanud või teatanud oma soovist neid mitte esitada, loetakse talle antud tähtaeg lõppenuks.
 
-(3) Kui avalduse esitaja ei esita varasema kaubamärgi kasutamise kohta tõendeid ega põhjenda kaubamärgi kasutamata jätmist käesoleva paragrahvi lõike 1 alusel antud tähtaja jooksul või kui esitatud tõendid või põhjendused on ilmselgelt asjakohatud või ebapiisavad, lükatakse avaldus varasemale kaubamärgile põhinevas osas apellatsioonikomisjoni esimehe ainuisikulise otsusega tagasi.
+(3) Kui avalduse esitaja ei esita varasema kaubamärgi kasutamise kohta tõendeid ega põhjenda kaubamärgi kasutamata jätmist käesoleva paragrahvi lõike 1 alusel antud tähtaja jooksul või kui esitatud tõendid või põhjendused on ilmselgelt asjakohatud või ebapiisavad, lükatakse avaldus varasemale kaubamärgile põhinevas osas apellatsioonikomisjoni koosseisu eesistuja ainuisikulise otsusega tagasi.
