@@ -1,8 +1,8 @@
 # § 57. Istung
 
-(1) Apellatsioonikomisjoni istungit juhib koosseisu eesistuja. Istung protokollitakse.
+(1) Apellatsioonikomisjoni istungit juhib apellatsioonikomisjoni koosseisu eesistuja. Istung protokollitakse.
 
-(1¹) Apellatsioonikomisjoni istung on avalik. Apellatsioonikomisjoni esimees võib kuulutada istungi kinniseks tsiviilkohtumenetluses ettenähtud menetluse kinniseks kuulutamise alustel.
+(1¹) Apellatsioonikomisjoni istung on avalik. Apellatsioonikomisjoni koosseisu eesistuja võib kuulutada istungi kinniseks tsiviilkohtumenetluses ettenähtud menetluse kinniseks kuulutamise alustel.
 
 (2) Istung koosneb:
 

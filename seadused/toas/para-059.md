@@ -6,7 +6,7 @@
 
 - 1) kolmeliikmelise koosseisu otsusena lõppmenetluses;
 
-- 2) käesoleva seadusega ettenähtud juhul apellatsioonikomisjoni esimehe ainuisikulise otsusena.
+- 2) käesoleva seadusega ettenähtud juhul apellatsioonikomisjoni esimehe või koosseisu eesistuja ainuisikulise otsusena.
 
 (2) Apellatsioonikomisjoni koosseisu otsus tehakse häälteenamusega avalduse lahendamisel kolme kuu jooksul ning kaebuse lahendamisel kahe kuu jooksul lõppmenetluse alustamisest. Istungi toimumise korral teeb apellatsioonikomisjon otsuse kahe kuu jooksul istungi toimumisest arvates. Hääletamisest keeldumine ei ole lubatud.
 

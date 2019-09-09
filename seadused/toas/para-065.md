@@ -21,3 +21,7 @@
 (8) Kui enne 2019. aasta 1. aprilli on alanud käesoleva seaduse § 9 lõikes 3, § 45 lõikes 3 või § 51 lõikes 3¹ sätestatud menetlustähtaeg, lähtutakse menetlustähtaja arvutamisel selle alguse hetkel kehtinud käesoleva seaduse redaktsioonist.
 
 (9) Enne 2019. aasta 1. aprilli tehtud apellatsioonikomisjoni otsuse puhul lähtutakse selle vaidlustamise ja jõustumise tähtaja arvutamisel otsuse tegemise ajal kehtinud seaduse redaktsioonist.
+
+(10) Kui enne 2019. aasta 9. septembrit esitatud kaebuse või vaidlustusavalduse lõppmenetlust ei ole nimetatud kuupäeva seisuga alustatud, määrab apellatsioonikomisjoni esimees sellele apellatsioonikomisjoni koosseisu eesistuja 2020. aasta 1. märtsiks. Apellatsioonikomisjoni koosseisu eesistuja määramise ajaks tehtud menetlustoimingud säilitavad kehtivuse ja neid ei korrata, välja arvatud ulatuses, milles apellatsioonikomisjoni koosseisu eesistuja peab seda vajalikuks.
+
+(11) Kui enne 2019. aasta 9. septembrit esitatud kaebuse või avalduse lõppmenetlust on nimetatud kuupäeva seisuga alustatud, jätkatakse selle läbivaatamist eelmenetluses. Apellatsioonikomisjoni esimees taastab eelmenetluse oma ainuisikulise otsusega ja määrab apellatsioonikomisjoni koosseisu eesistuja 2020. aasta 1. märtsiks. Eelmenetluse taastamise otsus vormistatakse resolutsioonina, mis sisaldab kuupäeva ja apellatsioonikomisjoni esimehe allkirja. Eelmenetluse taastamise ajaks tehtud menetlustoimingud säilitavad kehtivuse ja neid ei korrata, välja arvatud ulatuses, milles apellatsioonikomisjoni koosseisu eesistuja peab seda vajalikuks.
