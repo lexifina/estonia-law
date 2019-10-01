@@ -1,3 +1,3 @@
-# § 46.
+# § 46. Mittenõuetekohane toidutoore või toit
 
 [Kehtetu]

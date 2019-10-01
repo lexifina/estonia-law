@@ -1,3 +1,3 @@
-# § 4.
+# § 4. Toiduks kasutatav toidutoore
 
 [Kehtetu]
