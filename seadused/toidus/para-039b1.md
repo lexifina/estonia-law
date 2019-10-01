@@ -1,3 +1,3 @@
-# § 39¹.
+# § 39¹. Tervisemärgi kasutamine märgistusel
 
 [Kehtetu]

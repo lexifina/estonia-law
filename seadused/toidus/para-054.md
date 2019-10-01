@@ -1,3 +1,3 @@
-# § 54.
+# § 54. Juriidilise isiku haldusvastutus
 
-–
+[Kehtetu]
