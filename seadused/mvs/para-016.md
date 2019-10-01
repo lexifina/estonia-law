@@ -1,3 +1,3 @@
-# § 16.
+# § 16. Õiguserikkumiste käsitlemine
 
 [Kehtetu]
