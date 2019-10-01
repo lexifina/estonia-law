@@ -1,3 +1,3 @@
-# § 97.
+# § 97. Mesilaspere hõivamine
 
 [Kehtetu]

@@ -1,3 +1,3 @@
-# § 62¹.
+# § 62¹. Kande tegemine
 
 [Kehtetu]

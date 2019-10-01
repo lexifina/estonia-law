@@ -1,3 +1,3 @@
-# § 209.
+# § 209. Õiguse kasutusvalduse lõppemine
 
 [Kehtetu]

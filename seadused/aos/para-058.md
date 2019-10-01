@@ -1,3 +1,3 @@
-# § 58.
+# § 58. Asjaõiguse kehtivus
 
 [Kehtetu]

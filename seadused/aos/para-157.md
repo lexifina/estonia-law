@@ -1,3 +1,3 @@
-# § 157.
+# § 157. Jalg- ja talitee
 
 [Kehtetu]

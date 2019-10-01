@@ -1,3 +1,3 @@
-# § 81.
+# § 81. Omandiõiguse tõendamine
 
 [Kehtetu]

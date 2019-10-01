@@ -1,3 +1,3 @@
-# § 342.
+# § 342. Hüpoteegi püsimine
 
 [Kehtetu]

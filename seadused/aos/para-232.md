@@ -1,3 +1,3 @@
-# § 232.
+# § 232. Reaalkoormatise lõppemine
 
 [Kehtetu]

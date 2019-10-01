@@ -1,3 +1,3 @@
-# § 168.
+# § 168. Jahipidamine
 
 [Kehtetu]

@@ -1,3 +1,3 @@
-# § 310.
+# § 310. Kommertspandi registreerimine
 
-–
+[Kehtetu]

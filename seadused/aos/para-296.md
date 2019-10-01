@@ -1,3 +1,3 @@
-# § 296.
+# § 296. Pantimine pandimajas
 
 [Kehtetu]

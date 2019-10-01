@@ -1,3 +1,3 @@
-# § 261.
+# § 261. Ostueesõiguse teostamine
 
 [Kehtetu]

@@ -1,3 +1,3 @@
-# § 118.
+# § 118. Kinnisomandi tekkimine
 
 [Kehtetu]

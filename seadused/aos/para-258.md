@@ -1,3 +1,3 @@
-# § 258.
+# § 258. Ostueesõiguse lõppemine
 
 [Kehtetu]

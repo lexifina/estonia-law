@@ -1,3 +1,3 @@
-# § 109.
+# § 109. Omand võlakirjale
 
 [Kehtetu]

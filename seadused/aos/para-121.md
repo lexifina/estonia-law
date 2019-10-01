@@ -1,3 +1,3 @@
-# § 121.
+# § 121. Kinnisasja omandaja nõudeõigus
 
-–
+[Kehtetu]

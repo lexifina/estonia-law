@@ -1,3 +1,3 @@
-# § 125.
+# § 125. Kinnisomandi lõppemine
 
 [Kehtetu]

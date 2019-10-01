@@ -1,3 +1,3 @@
-# § 324.
+# § 324. Kodulooma kinnipidamine
 
 [Kehtetu]

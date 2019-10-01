@@ -1,3 +1,3 @@
-# § 152.
+# § 152. Ühine sein
 
-–
+[Kehtetu]
