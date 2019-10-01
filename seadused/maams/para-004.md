@@ -2,7 +2,7 @@
 
 (1) Maamaksu ei maksta:
 
-- 1) maalt, millel seadusega või seaduses sätestatud korras on majandustegevus keelatud;
+- 1) maalt, millel seadusega või seaduses sätestatud korras on majandustegevus keelatud, välja arvatud põhjaveehaarde sanitaarkaitsealalt;
 
 - 1¹) kaitsealade loodusreservaadi ja sihtkaitsevööndi maalt ning püsielupaikade sihtkaitsevööndi maalt;
 

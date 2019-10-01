@@ -26,9 +26,9 @@
 
 - 5) kaevandamise käigus tekkivate kaevandamisjäätmete kohta;
 
-- 6) veeseaduse §-des 3⁵–3⁷ sätestatud keskkonnaeesmärkide saavutamisele kavandatava kaevandamise tõttu avalduva mõju uuringute sisu kohta ja nende uuringute loetelu;
+- 6) veeseaduse § 31 lõikes 1 ning §-des 32, 34 ja 36 sätestatud keskkonnaeesmärkide saavutamisele kavandatava kaevandamise tõttu avalduva mõju uuringute sisu kohta ja nende uuringute loetelu;
 
-- 7) veeseaduse § 3¹² lõike 1 punktides 1, 3 ja 4 sätestatud tingimuste täitmise kohta.
+- 7) veeseaduse § 42 lõike 1 punktides 1, 3 ja 4 sätestatud tingimuste täitmise kohta.
 
 (4) Kaevandamisloa taotluse graafiline lisa koosneb taotletava mäeeraldise plaanist, geoloogilistest läbilõigetest ja korrastatud maa plaanist.
 

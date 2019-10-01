@@ -18,7 +18,7 @@
 
 - 7) andmed projekteeritud ning kavandatava või tegeliku käitlemisvõimsuse, sealhulgas hoiuruumide mahutavuse kohta;
 
-- 8) ettevõttes kasutatava vee analüüsi katseprotokollid veeseaduse § 13 lõike 2 alusel kehtestatud joogivee tavakontrolli käigus uuritavate näitajate kohta. Katseprotokollid peab olema väljastanud joogivee analüüsimiseks akrediteeritud laboratoorium;
+- 8) ettevõttes kasutatava vee analüüsi katseprotokollid veeseaduse § 85 lõike 2 alusel kehtestatud joogivee tavakontrolli käigus uuritavate näitajate kohta. Katseprotokollid peab olema väljastanud joogivee analüüsimiseks akrediteeritud laboratoorium;
 
 - 9) puhastamis- ja desinfitseerimisplaan, mis sisaldab andmeid seadmete ja ruumide puhastamiseks ning desinfitseerimiseks rakendatavate meetmete ja kasutatavate ainete kohta;
 

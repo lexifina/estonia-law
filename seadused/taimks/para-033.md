@@ -8,7 +8,7 @@
 
 - 3) tegema Põllumajandusametiga taimetervise hindamisel koostööd ja määrama ettevõttes taimetervise eest vastutava isiku;
 
-- 4) pidama kasutatava maavalduse kohta veeseaduse § 26¹ lõike 7 alusel kehtestatud põlluraamatut ning hoonete ja rajatiste kasutamise korral nende kasutuskava;
+- 4) pidama kasutatava maavalduse kohta veeseaduse § 155 lõikes 1 nimetatud põlluraamatut ning hoonete ja rajatiste kasutamise korral nende kasutuskava;
 
 - 5) märkima turustatava tarbekartuli pakendile või pakendamata tarbekartuli puhul kauba saatedokumendile tootja taimetervise registrinumbri;
 

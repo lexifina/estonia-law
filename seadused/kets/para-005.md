@@ -10,7 +10,7 @@
 
 - 3) keskkonnakompleksluba;
 
-- 4) vee erikasutusluba;
+- 4) veeluba;
 
 - 5) kalalaeva kalapüügiluba, kaluri kalapüügiluba, eripüügiluba, harrastuskalapüügiõiguse eest tasumist tõendav dokument ja kalastuskaart;
 
@@ -36,4 +36,6 @@
 
 - 3) loodusõnnetuse toimel või loodusõnnetuse tagajärgede likvideerimiseks.
 
-(7) Käesoleva paragrahvi lõikes 6 nimetatud juhtudel teeb keskkonnatasu maksmisest vabastamise otsuse valdkonna eest vastutav minister keskkonnatasu maksja põhjendatud taotluse alusel, kui käesolevas seaduses ei ole teisiti sätestatud.
+(6¹) Keskkonnatasu ei võeta, kui põhjavee ümberjuhtimine on vältimatu õiguslikul alusel ehitatud ehitise kaitseks, välja arvatud korrastamata kaevandus ja karjäär.
+
+(7) Käesoleva paragrahvi lõigetes 6 ja 6¹ nimetatud juhtudel teeb keskkonnatasu maksmisest vabastamise otsuse valdkonna eest vastutav minister keskkonnatasu maksja põhjendatud taotluse alusel, kui käesolev seadus ei sätesta teisiti.
