@@ -78,7 +78,9 @@
 
 - 34¹) ehitiste ehitamine käesoleva lõike punktides 1–34 nimetatud tegevusest, käitistest või ehitistest lähtuva süsinikdioksiidi kogumiseks maapõues säilitamise eesmärgil või kui maapõues säilitamiseks kogutava süsinikdioksiidi aastane kogumaht on vähemalt 1,5 megatonni käitise kohta;
 
-- 35) käesoleva lõike punktides 1–34¹ nimetatud tegevuse või käitise muutmine või ehitise laiendamine, kui tegevuse või käitise muutmine või ehitise laiendamine vastab käesolevas lõikes sätestatud võimalikele künnistele.
+- 35) käesoleva lõike punktides 1–34¹ nimetatud tegevuse või käitise muutmine või ehitise laiendamine, kui tegevuse või käitise muutmine või ehitise laiendamine vastab käesolevas lõikes sätestatud võimalikele künnistele;
+
+- 36) selline tegevus, mis eeldab veeloa või keskkonnakompleksloa taotluse menetluses veeseaduse §-de 39–42 alusel veekogumi hea seisundi saavutamise suhtes erandi kohaldamist.
 
 (2) Kui kavandatav tegevus ei kuulu käesoleva paragrahvi lõikes 1 nimetatute hulka, peab otsustaja andma eelhinnangu selle kohta, kas järgmiste valdkondade tegevusel on oluline keskkonnamõju:
 
