@@ -6,4 +6,4 @@
 
 (3) Üldgeoloogilist uurimistööd ja geoloogilist uuringut korraldab ja juhib selleks teadmisi, oskusi ja kogemusi (edaspidi kompetentsus) omav isik. Isiku kompetentsus peab võimaldama tal tunda oma tegevusvaldkonnaga seonduvaid riske, oskama neid tuvastada ja riskide realiseerumist ära hoida. Kompetentsuse eelduseks on erialase ettevalmistusega ja töökogemusega omandatud teadmised ja oskused.
 
-(4) Üldgeoloogilise uurimistöö loa või uuringuloa alusel võib hüdrogeoloogilisi töid teha isik, kellel on veeseaduse § 12³ punktide 1, 3 ja 5 kohane tegevusluba.
+(4) Üldgeoloogilise uurimistöö loa või uuringuloa alusel võib hüdrogeoloogilisi töid teha isik, kellel on veeseaduse § 208 punktide 1, 3 ja 5 kohane tegevusluba.

@@ -8,9 +8,11 @@
 
 - 3) linnas ja alevis ning aleviku ja küla selgelt piiritletaval kompaktse asustusega alal (edaspidi tiheasustusala) 50 meetrit, välja arvatud käesoleva lõike punktis 5 sätestatud juhul;
 
-- 4) üle kümne hektari suurusel järvel ja veehoidlal ning üle 25 ruutkilomeetri suuruse valgalaga jõel, ojal, maaparandussüsteemi eesvoolul 50 meetrit;
+- 4) üle kümne hektari suurusel järvel ja tehisjärvel ning üle 25 ruutkilomeetri suuruse valgalaga jõel, ojal, maaparandussüsteemi eesvoolul 50 meetrit;
 
-- 5) allikal ning kuni kümne hektari suurusel järvel ja veehoidlal ning kuni 25 ruutkilomeetri suuruse valgalaga jõel, ojal, maaparandussüsteemi eesvoolul 25 meetrit.
+- 5) allikal ning kuni kümne hektari suurusel järvel ja veehoidlal ning kuni 25 ruutkilomeetri suuruse valgalaga jõel ja ojal 25 meetrit;
+
+- 6) maaparandussüsteemil 10–25 ruutkilomeetri suuruse valgalaga avatud eesvoolul 25 meetrit.
 
 (2) Rannal ja järve või jõe kaldal metsamaal metsaseaduse § 3 lõike 2 tähenduses ulatub ehituskeeluvöönd ranna või kalda piiranguvööndi piirini.
 
@@ -64,7 +66,7 @@
 
 (5¹) Ehituskeeld ei laiene kehtestatud riigi eriplaneeringu alusel ehitatavale ehitisele.
 
-(6) Lautrit ja paadisilda tohib rannale või kaldale rajada, kui see ei ole vastuolus ranna ja kalda kaitse eesmärkidega ja veeseaduse § 8 lõikega 2.
+(6) Lautrit ja paadisilda tohib rannale või kaldale rajada, kui see ei ole vastuolus ranna ja kalda kaitse eesmärkidega.
 
 (7) Ehitamisele kaitsealal kohaldatakse käesolevas peatükis sätestatut, kui kaitse-eeskirjaga ei ole sätestatud teisiti.
 

@@ -18,7 +18,7 @@
 
 - 8) anda ehitusluba;
 
-- 9) rajada uut veekogu, mille pindala on suurem kui viis ruutmeetrit, kui selleks ei ole vaja anda vee erikasutusluba, ehitusluba ega esitada ehitusteatist;
+- 9) rajada uut veekogu, mille pindala on suurem kui viis ruutmeetrit, kui selleks ei ole vaja anda veeluba, ehitusluba ega esitada ehitusteatist;
 
 - 10) jahiulukeid lisasööta.
 

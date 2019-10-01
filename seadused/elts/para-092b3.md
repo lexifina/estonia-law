@@ -4,4 +4,4 @@
 
 (2) Pärast ehitusloa väljastamist kuni tuuleelektrijaama kavandatud otstarbel kasutamise alguseni tuleb hoonestustasu maksta kümme protsenti käesoleva paragrahvi lõikes 1 sätestatud tasumäärast. Hoonestustasu tuleb maksta täismääras alates tuuleelektrijaama kavandatud otstarbel kasutamise algusest. Kavandatud otstarbel kasutamise alguseks loetakse hetke, kui tuuleelektrijaam annab esmakordselt võrku elektrienergiat.
 
-(3) Hoonestustasu maksmisele kohaldatakse veeseaduse §-s 22¹⁸ sätestatut.
+(3) Hoonestustasu maksmisele kohaldatakse veeseaduse §-s 231 sätestatut.

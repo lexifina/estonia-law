@@ -6,7 +6,7 @@
 
 - 2) 100 korda käesoleva seaduse § 20 lõike 1 punktis 8 nimetatud saasteainete puhul.
 
-(1¹) Vee erikasutusloaga lubatud vooluhulga ületamisel ei rakendata kõrgendatud saastetasu määra, kui sellega ei kaasne saasteainete väljutamist veekogusse, põhjavette või pinnasesse lubatust suuremas koguses.
+(1¹) Veeloaga lubatud vooluhulga ületamisel ei rakendata kõrgendatud saastetasu määra, kui sellega ei kaasne saasteainete väljutamist veekogusse, põhjavette või pinnasesse lubatust suuremas koguses.
 
 (2) Üldlämmastikuks ümberarvestatud ülenormatiivse väetisekoguse kasutamise eest ja juhul, kui on eiratud veeseaduse alusel kehtestatud mineraalväetiste, sõnniku ning silomahla kasutamise nõudeid, tuleb maksta kogu väetisekoguse eest 10-kordse käesoleva seaduse § 20 lõike 1 punktis 3 sätestatud saastetasumäära järgi.
 

@@ -34,7 +34,7 @@
 
 (6) Valdkonna eest vastutav minister kehtestab määrusega:
 
-- 1) nõuded salvkaevu konstruktsiooni kohta;
+- 1) salvkaevu konstruktsiooni, rajamise, kasutusele võtmise, ümberehitamise ja lammutamise nõuded;
 
 - 2) nõuded puurkaevu ja -augu ehitusprojekti ja konstruktsiooni ning lammutamise ja ümberehitamise ehitusprojekti kohta;
 

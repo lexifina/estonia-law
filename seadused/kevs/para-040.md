@@ -4,7 +4,7 @@
 
 - 1) elupaiga ja liigi kahjustamise eest metsaseaduse § 67, kalapüügiseaduse § 73, looduskaitseseaduse § 77 ega jahiseaduse § 48 alusel;
 
-- 2) pinna- või põhjavee kahjustamise eest veeseaduse § 39¹ alusel ega vastavalt keskkonnatasude seaduse 4. peatükile;
+- 2) pinna- või põhjavee kahjustamise eest vastavalt keskkonnatasude seaduse 4. peatükile;
 
 - 3) pinnasesse saasteainete juhtimise eest maapõueseaduse § 112 alusel ega vastavalt keskkonnatasude seaduse 4. peatükile.
 

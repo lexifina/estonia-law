@@ -276,7 +276,7 @@
 
     - 2. jaotis Ravimiseaduse alusel tehtavad toimingud
 
-    - 3. jaotis Rahvatervise seaduse alusel tehtavad toimingud
+    - 3. jaotis Veeseaduse alusel tehtavad toimingud
 
     - 4. jaotis Nakkushaiguste ennetamise ja tõrje seaduse alusel tehtavad toimingud
 

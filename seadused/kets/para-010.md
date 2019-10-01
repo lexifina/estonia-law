@@ -39,3 +39,5 @@
 - 10) kaevandustest väljapumbatav vesi – 25,56 ja 77,84.
 
 (5) Vee erikasutusõiguse tasumäära kehtestamisel lähtutakse veekogust, põhjaveekihist, võetava vee defitsiitsusest ja kasutusviisist.
+
+(6) Ümberjuhitava vee erikasutusõiguse tasumäär on sõltuvalt tegevuse olemuslikust sarnasusest vastava vee erikasutusliigiga võrdne vee erikasutusõiguse tasumääraga, mis on kehtestatud käesoleva paragrahvi lõike 4 punktis 9 või 10 sätestatud alam- ja ülemmäärast lähtuvalt. Vee erikasutusliigi, mille tasumääraga võrdseks ümberjuhitava vee erikasutusõiguse tasumäär tunnistatakse, määrab olemasoleva teabe põhjal Keskkonnaamet.

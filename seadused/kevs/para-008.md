@@ -8,7 +8,7 @@
 
 - 2) jäätmeseaduse kohaselt jäätmeluba või ohtlike jäätmete käitluslitsentsi nõudvad tegevused ning tegevused, mille puhul on ette nähtud registreerimine;
 
-- 3) veeseaduse kohaselt vee erikasutusluba nõudvad tegevused;
+- 3) veeseaduse kohaselt veeluba nõudvad tegevused;
 
 - 4) kemikaaliseaduses sätestatud ohtlike kemikaalide, taimekaitseseaduses sätestatud taimekaitsevahendite ja biotsiidiseaduses sätestatud biotsiidide valmistamine, kasutamine, ladustamine, töötlemine, keskkonda viimine ja kohapeal teisaldamine;
 
