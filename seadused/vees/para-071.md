@@ -1,0 +1,11 @@
+# § 71. Mereala keskkonnaseisund ja mereala hea keskkonnaseisund
+
+(1) Mereala keskkonnaseisund on mereala keskkonna üldine seisund, mille määramisel võetakse arvesse sellesse merealasse kuuluvate mereökosüsteemide struktuuri, funktsiooni ja protsesse koos looduslike geomorfoloogiliste, geograafiliste, bioloogiliste, geoloogiliste ja klimaatiliste teguritega, samuti füüsikalisi, akustilisi ja keemilisi tingimusi, sealhulgas neid, mis tulenevad inimtegevusest merealal või sellest väljaspool.
+
+(2) Mereala hea keskkonnaseisund on seisund, mille korral mereala säilib ökoloogiliselt mitmekesise ja dünaamilisena, on looduslike tingimuste poolest puhas, terve ja produktiivne ning seda kasutatakse kestlikult, tagades sellega mereala võimalikud kasutusviisid ja tegevused praegu ja tulevikus, eelkõige kui:
+
+- 1) mereökosüsteemide struktuur, funktsioonid ja protsessid ning nendega seotud geomorfoloogilised, geograafilised, geoloogilised ja klimaatilised tegurid võimaldavad nendel ökosüsteemidel täielikult funktsioneerida ja säilitada vastupanuvõime inimtegevusest tingitud keskkonnamuutustele ning mereelustiku liigid ja elupaigad on kaitstud, inimtegevusest põhjustatud elustiku mitmekesisuse vähenemine on välistatud ja bioloogiliste komponentide toimimine on tasakaalus;
+
+- 2) mereökosüsteemide hüdromorfoloogilised, füüsikalised ja keemilised omadused, sealhulgas asjaomase piirkonna inimtegevusest tingitud omadused, toetavad neid ökosüsteeme käesoleva lõike punktis 1 kirjeldatud viisil ning inimtegevuse tagajärjel merekeskkonda juhitud või sattunud ained ja energia, sealhulgas müra, ei põhjusta merereostust ega saastatusest tulenevaid mõjusid.
+
+(3) Merereostus käesoleva seaduse tähenduses on inimtegevuse tagajärjel ainete, energia, radioaktiivse kiirguse, elektri- ja magnetvälja, müra, infra- ja ultraheli otsene või kaudne õhku või merekeskkonda juhtimine või sattumine sellisel määral, et sellel on või võib olla kahjulik mõju, näiteks oht inimese tervisele ja varale, kahju elustikule, merendustegevusele ja merendusteenuste kasutamisele, mereökosüsteemide või nendest otseselt sõltuvate vee- ja maismaaökosüsteemide kvaliteedile, sealhulgas elustiku mitmekesisuse vähenemine, hüvede vähenemine ja vee kvaliteedi halvenemine, mistõttu on häiritud merekeskkonna õiguspärane kestlik kasutamine.
