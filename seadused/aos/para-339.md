@@ -1,3 +1,3 @@
-# § 339.
+# § 339. Hüpoteegikandest tulenevad õigused
 
 [Kehtetu]

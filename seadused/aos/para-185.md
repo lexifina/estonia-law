@@ -1,3 +1,3 @@
-# § 185.
+# § 185. Reaalservituudi sisu selgitamine
 
 [Kehtetu]

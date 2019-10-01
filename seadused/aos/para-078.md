@@ -1,3 +1,3 @@
-# § 78.
+# § 78. Osa eraldamine kaasomandist
 
 [Kehtetu]

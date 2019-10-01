@@ -1,3 +1,3 @@
-# § 204.
+# § 204. Kasutusvalduse tekkimine õigusele
 
-–
+[Kehtetu]

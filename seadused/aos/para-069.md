@@ -1,3 +1,3 @@
-# § 69.
+# § 69. Omandi ese
 
 [Kehtetu]

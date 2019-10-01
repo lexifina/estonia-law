@@ -1,3 +1,3 @@
-# § 348.
+# § 348. Tasumise koht
 
 [Kehtetu]

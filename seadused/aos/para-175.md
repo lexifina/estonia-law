@@ -1,3 +1,3 @@
-# § 175.
+# § 175. Reaalservituudi lõpetamine kokkuleppel
 
 [Kehtetu]

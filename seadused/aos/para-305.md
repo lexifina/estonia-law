@@ -1,3 +1,3 @@
-# § 305.
+# § 305. Panditud eseme võõrandamine
 
 [Kehtetu]

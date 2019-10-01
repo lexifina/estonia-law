@@ -1,3 +1,3 @@
-# § 171.
+# § 171. Sundvõõrandamine
 
 [Kehtetu]

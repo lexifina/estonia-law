@@ -1,3 +1,3 @@
-# § 340.
+# § 340. Järjekoha määramine
 
-–
+[Kehtetu]

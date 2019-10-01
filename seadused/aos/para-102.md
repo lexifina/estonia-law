@@ -1,3 +1,3 @@
-# § 102.
+# § 102. Leiu erijuhud
 
 [Kehtetu]

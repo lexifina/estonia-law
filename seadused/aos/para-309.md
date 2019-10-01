@@ -1,3 +1,3 @@
-# § 309.
+# § 309. Kommertspant
 
 [Kehtetu]

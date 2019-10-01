@@ -1,3 +1,3 @@
-# § 320.
+# § 320. Kinnipidamisõiguse mõiste
 
-–
+[Kehtetu]

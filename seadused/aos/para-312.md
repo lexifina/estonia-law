@@ -1,3 +1,3 @@
-# § 312.
+# § 312. Kommertspandi esemeks oleva vara asendamine
 
-[Kehtetud]
+[Kehtetu]

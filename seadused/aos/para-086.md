@@ -1,3 +1,3 @@
-# § 86.
+# § 86. Vallasasja väljaandmise koht
 
-–
+[Kehtetu]
