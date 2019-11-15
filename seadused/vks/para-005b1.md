@@ -34,6 +34,8 @@
 
 - 2) kütuse vedajal, soetajal või vastuvõtjal tema nimele sisestatud sündmuste puhul;
 
-- 3) vastavussertifikaadi ja vastavusdeklaratsiooni ning nende aluseks tehtud mõõtmise tulemusi kajastava dokumendi andmekogusse kandjal ja käesoleva seaduse § 9 lõikes 5² nimetatud isikul tema poolt või tema nimel sisestatud andmetele.
+- 3) vastavussertifikaadi ja vastavusdeklaratsiooni ning nende aluseks tehtud mõõtmise tulemusi kajastava dokumendi andmekogusse kandjal ja käesoleva seaduse § 9 lõikes 5² nimetatud isikul tema poolt või tema nimel sisestatud andmetele;
+
+- 4) Majandus- ja Kommunikatsiooniministeeriumil, Keskkonnaministeeriumil, Keskkonnaametil ja Keskkonnaagentuuril käesoleva seaduse §-s 2¹ ning atmosfääriõhu kaitse seaduse §-s 123¹ sätestatud kohustuse täitmise hindamiseks vajalikele andmetele.
 
 (7) [Kehtetu]

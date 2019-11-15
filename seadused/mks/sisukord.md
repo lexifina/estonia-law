@@ -70,6 +70,16 @@
 
 14. peatükk VAIDEMENETLUS
 
+14¹. peatükk TOPELTMAKSUSTAMISE KAEBUSE LAHENDAMINE
+
+- 1. jagu Üldsätted ja kaebuse esitamine
+
+- 2. jagu Vastastikuse kokkuleppe menetlus
+
+- 3. jagu Vaidluse lahendamise menetlus komisjonis
+
+- 4. jagu Sõltumatute tunnustatud isikute nimekiri
+
 15. peatükk MAKSUÕIGUSRIKKUMISTE EEST KOHALDATAVAD KARISTUSED
 
 16. peatükk RAKENDUSSÄTTED

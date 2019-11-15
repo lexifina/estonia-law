@@ -1,6 +1,6 @@
 # § 49. Kohtuniku ametikitsendused
 
-(1) Kohtunik ei või väljaspool kohtunikuametit töötada mujal kui õppe- või teadustööl. Kohtunik peab oma ametivälisest töötamisest teatama kohtu esimehele. Ametivälised tööülesanded ei tohi kahjustada kohtuniku ametikohustuste täitmist ega kohtuniku sõltumatust õigusemõistmisel.
+(1) Kohtunik ei või väljaspool kohtunikuametit töötada mujal kui õppe- või teadustööl. Kohtunik võib täita ka muid kohtute seaduses sätestatud ülesandeid. Kohtunik peab oma ametivälisest töötamisest teatama kohtu esimehele. Ametivälised tööülesanded ei tohi kahjustada kohtuniku ametikohustuste täitmist ega kohtuniku sõltumatust õigusemõistmisel.
 
 (2) Kohtunik ei või olla:
 

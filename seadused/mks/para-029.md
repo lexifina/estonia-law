@@ -108,7 +108,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 45) Kultuuriministeeriumile või valdkonna eest vastutava ministri volitatud eraõiguslikule juriidilisele isikule spordiseaduse § 9¹ lõike 7 alusel ettenähtud ulatuses treeneri tööjõukulu määramise nõuetekohasuse kontrollimiseks;
 
-- 46) perioodi 2007–2013 struktuuritoetuse seaduse §-s 1 ja perioodi 2014–2020 struktuuritoetuse seaduse §-s 1 nimetatud fondide korraldusasutusele ning fondispetsiifiliste reeglite alusel toetuse andmisega tegelevatele isikutele ulatuses, mis on vajalik toetuse saamise nõuetekohasuse, sihipärase kasutamise ja kulude abikõlblikkuse kontrollimiseks;
+- 46) riigieelarve seaduse § 53¹ alusel kehtestatud riigisiseste toetusprogrammide elluviimisega seotud isikutele, perioodi 2007–2013 struktuuritoetuse seaduse §-s 1 ja perioodi 2014–2020 struktuuritoetuse seaduse §-s 1 nimetatud fondide korraldusasutusele ning fondispetsiifiliste reeglite alusel toetuse andmisega tegelevatele isikutele ulatuses, mis on vajalik toetuse saamise nõuetekohasuse, sihipärase kasutamise ja kulude abikõlblikkuse kontrollimiseks;
 
 - 47) vanglateenistuse ametnikule karistusseadustikus sätestatud ülesannete täitmiseks ning kinnipeetava ja kriminaalhooldusaluse kriminogeensete riskide hindamiseks;
 
@@ -118,7 +118,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 50) Maanteeametile teekasutustasu tasumisega seotud teabe väljastamiseks;
 
-- 51) Majandus- ja Kommunikatsiooniministeeriumile, Keskkonnaministeeriumile ja Keskkonnaametile vedelkütuse seaduse §-s 2¹ sätestatud kohustuse täitmise hindamiseks;
+- 51) Majandus- ja Kommunikatsiooniministeeriumile, Keskkonnaministeeriumile, Keskkonnaametile ja Keskkonnaagentuurile vedelkütuse seaduse §-s 2¹ ning atmosfääriõhu kaitse seaduse §-s 123¹ sätestatud kohustuse täitmise hindamiseks;
 
 - 52) Rahvusarhiivile arhiiviseaduses sätestatud ülesannete täitmiseks;
 
