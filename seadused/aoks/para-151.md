@@ -1,6 +1,6 @@
 # § 151. Heitkoguse loa kehtetuks tunnistamine
 
-(1) Lisaks keskkonnaseadustiku üldosa seaduse § 62 lõikes 1 sätestatud tingimustele tunnistab Keskkonnaministeerium loa kehtetuks, kui:
+(1) Lisaks keskkonnaseadustiku üldosa seaduse § 62 lõikes 1 sätestatud tingimustele tunnistab Keskkonnaamet loa kehtetuks, kui:
 
 - 1) tunnistatakse kehtetuks käitise õhusaasteluba või keskkonnakompleksluba;
 
@@ -14,4 +14,4 @@
 
 - 6) selgub, et esineb mõni muu asjaolu, mis käesoleva seaduse kohaselt on heitkoguse loa andmise keeldumise aluseks.
 
-(2) Teade heitkoguse loa kehtetuks tunnistamise kohta avaldatakse Keskkonnaministeeriumi veebilehel viie tööpäeva jooksul heitkoguse loa kehtetuks tunnistamisest arvates.
+(2) Teade heitkoguse loa kehtetuks tunnistamise kohta avaldatakse Keskkonnaameti veebilehel viie tööpäeva jooksul heitkoguse loa kehtetuks tunnistamisest arvates.

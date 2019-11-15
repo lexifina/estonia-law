@@ -1,6 +1,6 @@
 # § 147. Heitkoguse loa andmisest keeldumine
 
-Keskkonnaministeerium keeldub heitkoguse loa andmisest, kui:
+Keskkonnaamet keeldub heitkoguse loa andmisest, kui:
 
 - 1) heitkoguse loa taotleja ei tegutse käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusalal või tema käitis ei ületa selle tegevusala jaoks kehtestatud heitkoguse loa omamise läviväärtust;
 

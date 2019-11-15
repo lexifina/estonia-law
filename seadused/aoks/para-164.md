@@ -1,6 +1,6 @@
 # § 164. Elektri tootmise eest tasuta lubatud heitkoguse ühikute eraldamine
 
-(1) Elektri tootmise eest perioodil 2013–2019 tasuta eraldatavate lubatud heitkoguse ühikute eest tehtavate investeeringute riikliku kava (edaspidi investeeringute kava) koostamist ja kavasse arvatud investeeringute jaoks tasuta eraldatud lubatud heitkoguse ühikute kasutamist korraldab Keskkonnaministeerium.
+(1) Elektri tootmise eest perioodil 2013–2019 tasuta eraldatavate lubatud heitkoguse ühikute eest tehtavate investeeringute riikliku kava (edaspidi investeeringute kava) koostamist ja kavasse arvatud investeeringute jaoks tasuta eraldatud lubatud heitkoguse ühikute kasutamist korraldab Keskkonnaamet.
 
 (2) Investeeringute kavasse arvamist võib taotleda kasvuhoonegaaside lubatud heitkoguse ühikutega kauplemissüsteemi kuuluv käitis, mis on olnud tegev või asjakohast investeerimist alustanud enne 2008. aasta 31. detsembrit ning mille käitaja on:
 
@@ -12,7 +12,7 @@
 
 (4) Perioodil 2013–2019 elektri tootmise eest eraldatavate tasuta lubatud heitkoguse ühikute eelneva tõhususe võrdlusaluse kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Investeeringute kavasse investeeringute arvamise taotluste esitamise tähtaja, mis avaldatakse koos investeeringute kavasse arvamise taotluse vormiga Keskkonnaministeeriumi veebilehel, kuulutab välja valdkonna eest vastutav minister.
+(5) Investeeringute kavasse investeeringute arvamise taotluste esitamise tähtaja, mis avaldatakse koos investeeringute kavasse arvamise taotluse vormiga Keskkonnaameti veebilehel, kuulutab välja valdkonna eest vastutav minister.
 
 (6) Taotluse alusel investeeringute kavasse arvatav investeering peab:
 
@@ -32,6 +32,6 @@
 
 (7) Kui taotluses nimetatud investeering ei vasta käesoleva paragrahvi lõikes 6 nimetatud nõuetele, peab taotleja seda üksikasjalikult põhjendama.
 
-(8) Keskkonnaministeerium esitab investeeringute kava heakskiitmiseks Euroopa Komisjonile.
+(8) Keskkonnaamet esitab investeeringute kava heakskiitmiseks Euroopa Komisjonile.
 
 (9) Vabariigi Valitsus kinnitab Euroopa Komisjoni heakskiidetud investeeringute kava korraldusega.
