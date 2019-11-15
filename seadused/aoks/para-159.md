@@ -14,9 +14,9 @@
 
 - 3) tonnkilomeetrite absoluutarvu kasvu, mis ületab käesoleva seaduse § 158 lõikes 4 märgitud protsendimäära.
 
-(3) Keskkonnaministeerium esitab käesoleva seaduse § 158 lõike 3 ja käesoleva paragrahvi lõigetes 1 ja 2 sätestatud nõuete kohased taotlused Euroopa Komisjonile kuue kuu jooksul alates käesoleva seaduse § 158 lõike 3 kohase taotluse esitamise tähtajast.
+(3) Keskkonnaamet esitab käesoleva seaduse § 158 lõike 3 ja käesoleva paragrahvi lõigetes 1 ja 2 sätestatud nõuete kohased taotlused Euroopa Komisjonile kuue kuu jooksul alates käesoleva seaduse § 158 lõike 3 kohase taotluse esitamise tähtajast.
 
-(4) Kolme kuu jooksul pärast seda, kui Euroopa Komisjon on teinud otsuse selle kohta, millist võrdlusalust kasutatakse lubatud heitkoguse ühikute tasuta eraldamisel nendele õhusõiduki käitajatele, kelle taotlused Keskkonnaministeerium Euroopa Komisjonile esitas, arvutab ja avaldab Keskkonnaministeerium erireservist igale nimetatud õhusõiduki käitajale eraldatava tasuta lubatud heitkoguse ühikute üldhulga ja igal aastal eraldatavate tasuta lubatud heitkoguse ühikute hulga.
+(4) Kolme kuu jooksul pärast seda, kui Euroopa Komisjon on teinud otsuse selle kohta, millist võrdlusalust kasutatakse lubatud heitkoguse ühikute tasuta eraldamisel nendele õhusõiduki käitajatele, kelle taotlused Keskkonnaamet Euroopa Komisjonile esitas, arvutab ja avaldab Keskkonnaamet erireservist igale nimetatud õhusõiduki käitajale eraldatava tasuta lubatud heitkoguse ühikute üldhulga ja igal aastal eraldatavate tasuta lubatud heitkoguse ühikute hulga.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud üldkoguse arvutamiseks korrutatakse Euroopa Komisjoni otsuses esitatud võrdlusalus:
 

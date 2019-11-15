@@ -21,3 +21,5 @@
 (5) Kasvuhoonegaaside heitkoguse ühikutega kauplemise registri toimingute eest tasutakse riigilõivu riigilõivuseaduses sätestatud määra järgi.
 
 (6) Paikse saasteallika käitaja ja õhusõiduki käitaja on vabastatud riigilõivu tasumisest arveldus- ja kauplemiskonto avamise taotluse läbivaatamise ning arveldus- ja kauplemiskonto iga-aastase hooldamise eest.
+
+(7) Keskkonnaamet avaldab oma veebilehel ja esitab Euroopa Komisjonile 2019. aasta 30. septembriks ja sellest kuupäevast alates iga viie aasta järel käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusaladel Eestis tegutsevate paiksete heiteallikate käitajate loetelu.

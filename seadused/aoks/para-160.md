@@ -1,6 +1,6 @@
 # § 160. Paiksete heiteallikate ja õhusõiduki käitajate lubatud heitkoguse ühikute müük enampakkumisel
 
-(1) Riik paneb enampakkumisele kõik paiksete heiteallikate käitajate lubatud heitkoguse ühikud, mida vastavalt käesoleva seaduse §-le 164 ja komisjoni otsusele 2011/278/EL ei eraldata tasuta.
+(1) Riik paneb enampakkumisele kõik paiksete heiteallikate käitajate lubatud heitkoguse ühikud, mida ei eraldata komisjoni otsuse 2011/278/EL ja käesoleva seaduse § 164 järgi tasuta, ei tunnistata § 168 lõike 6 kohaselt kehtetuks ega lisata turustabiilsusreservi vastavalt Euroopa Parlamendi ja nõukogu otsusele (EL) 2015/1814, mis käsitleb ELi kasvuhoonegaaside heitkogustega kauplemise süsteemi turustabiilsusreservi loomist ja toimimist ning millega muudetakse direktiivi 2003/87/EÜ (ELT L 264, 09.10.2015, lk 1–5).
 
 (2) Riik paneb igal aastal enampakkumisele õhusõiduki käitajate lubatud heitkoguse ühikud, mille Euroopa Komisjon on riigile määranud Euroopa Liidu tõendatud summaarsest lennunduse heitkogusest aastal 2010.
 
