@@ -4,7 +4,7 @@
 
 (2) Rahvakohtunikukandidaatide nimekiri avaldatakse väljaandes Ametlikud Teadaanded vähemalt kaks kuud enne varem nimetatud rahvakohtunike volituste lõppemist. Nimekirja esitab avaldamiseks omavalitsusüksuse volikogu.
 
-(3) Avaldada tuleb rahvakohtunikukandidaadi nimi, töökoht ja amet või tegevusala.
+(3) Avaldada tuleb rahvakohtunikukandidaadi nimi, isikukood, töökoht ja amet või tegevusala.
 
 (4) Igaühel on õigus rahvakohtunikukandidaadi rahvakohtunikuks nimetamine vaidlustada maakohtu rahvakohtunike nimetamise komisjonis.
 

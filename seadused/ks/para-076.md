@@ -28,4 +28,4 @@
 
 (5) Kohtunikule, kes täidab Eesti Euroopa Liidu Nõukogu eesistumisega seonduvaid teenistusülesandeid Eesti Euroopa Liidu Nõukogu eesistumisperioodil, makstakse lisatasu.
 
-(6) Kohtunikul, kes täidab tööülesandeid rahvusvahelise institutsiooni juures või kes osaleb eksperdina rahvusvahelises koostööprogrammis, on õigus saada selle eest tasu.
+(6) Kohtunikul, kes täidab tööülesandeid rahvusvahelise institutsiooni juures või kes osaleb eksperdina rahvusvahelises koostööprogrammis või muus rahvusvahelises koostöövormis, on õigus saada selle eest tasu.

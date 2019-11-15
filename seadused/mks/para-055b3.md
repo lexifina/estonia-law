@@ -14,4 +14,4 @@
 
 (2) Kui käesolevast seadusest ei tulene teisiti, võib toiminguid teha suulise korralduse alusel.
 
-(3) Maksuhaldur kasutab maksusumma määramise, maksude tasumise õigsuse kontrollimise või õigusrikkumise tõkestamise eesmärgil kõiki tollieeskirjade rakendamiseks seadusega antud õigusi. Euroopa Liidu liikmesriikide vahelise kaubandusega, rahvusvaheliste postisaadetistega ja ühest liikmesriigist teise siirduvate isikutega seoses kasutab maksuhaldur nimetatud õigusi juhul, kui on alust arvata, et maksuseadust ei täideta.
+(3) Maksuhaldur kasutab maksusumma määramise, maksude tasumise õigsuse kontrollimise või õigusrikkumise tõkestamise eesmärgil kõiki tollieeskirjade rakendamiseks seadusega antud õigusi. Euroopa Liidu liikmesriikide (edaspidi liikmesriik) vahelise kaubandusega, rahvusvaheliste postisaadetistega ja ühest liikmesriigist teise siirduvate isikutega seoses kasutab maksuhaldur nimetatud õigusi juhul, kui on alust arvata, et maksuseadust ei täideta.

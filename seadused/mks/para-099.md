@@ -14,7 +14,7 @@
 
 - 6) üheks aastaks, arvates esitamata maksudeklaratsiooni esitamisest või esitatud maksudeklaratsiooni parandamisest, kui maksukohustuslane vähem kui aasta enne maksusumma määramise aegumistähtaja möödumist esitab maksudeklaratsiooni või parandab seda;
 
-- 7) alates välisriigi pädeva asutusega vastastikuse kokkuleppe menetluse alustamise päevast kuni menetluse tulemuste põhjal maksuotsuse kättetoimetamise päevani või kui vastastikuse kokkuleppe menetluse tulemusel ei avastatud maksukohustust muutvaid asjaolusid, siis sellekohase kirjaliku teate kättetoimetamise päevani.
+- 7) alates käesoleva seaduse 14¹. peatüki alusel esitatud kaebuse vastuvõtmise päevast või välisriigi pädeva asutusega mõne muu vastastikuse kokkuleppe menetluse alustamise päevast kuni vastavas asjas pädevate asutuste vastastikuse kokkuleppe või lõpliku otsuse rakendamiseni või menetluse lõpetamise teate kättetoimetamise päevani.
 
 (2) Kui maksuhaldur on maksukohustuslase taotluse alusel maksumenetluse alguse edasi lükanud, peatub maksusumma määramise aegumine alates päevast, kui maksumenetlusega oleks esialgu alustatud, kuni maksumenetlusega alustamise päevani.
 
