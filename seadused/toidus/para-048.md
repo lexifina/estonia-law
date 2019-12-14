@@ -4,6 +4,6 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud õigused on ka Euroopa Komisjoni eksperdil Euroopa Liidu õigusaktis sätestatud nõuete täitmise kontrollimisel Euroopa Liidu õigusaktis sätestatud tingimustel ja korras.
 
-(3) Mittenõuetekohase toidu avastamise korral kohaldab korrakaitseorgan Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 54 sätestatud meetmeid.
+(3) Mittenõuetekohase toidu ning mittenõuetekohaste toiduga kokkupuutumiseks ettenähtud materjalide ja esemete avastamise korral kohaldab korrakaitseorgan Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artiklis 138 sätestatud meetmeid.
 
-(4) Mittenõuetekohase toidu ühendusevälisest riigist Eestisse toimetamise korral kohaldab korrakaitseorgan Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 19 sätestatud meetmeid.
+(4) Mittenõuetekohase toidu ning mittenõuetekohaste toiduga kokkupuutumiseks ettenähtud materjalide ja esemete Eestisse toimetamise korral kohaldab korrakaitseorgan Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artiklites 66–69 sätestatud meetmeid.

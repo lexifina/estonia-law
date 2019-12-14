@@ -11,3 +11,5 @@
 - 2) [Kehtetu]
 
 - 3) Tarbijakaitse ja Tehnilise Järelevalve Amet.
+
+(4) Käesoleva seaduse §-des 53³, 53⁵ ja 53⁶ sätestatud väärtegude kohtuväline menetleja Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse §-s 61 nimetatud puu- ja köögivilja turustusstandarditele vastavuse osas on Põllumajandusamet.

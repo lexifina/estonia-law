@@ -8,7 +8,7 @@
 
 (4) Alkoholi ja vee käitlemise suhtes kohaldatakse käesolevat seadust niivõrd, kuivõrd alkoholi ja vee käitlemist ei ole reguleeritud muude õigusaktidega.
 
-(5) Euroopa Liidu õigusaktides, käesolevas seaduses ja selle alusel kehtestatavates õigusaktides ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades Euroopa Liidu õigusaktide ja käesoleva seaduse erisusi.
+(5) Euroopa Liidu õigusaktides ja käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625,mis käsitleb ametlikku kontrolli ja muid ametlikke toiminguid, mida tehakse eesmärgiga tagada toidu- ja söödaalaste õigusnormide ning loomatervise ja loomade heaolu, taimetervise- ja taimekaitsevahendite alaste õigusnormide kohaldamine, millega muudetakse Euroopa Parlamendi ja nõukogu määruseid (EÜ) nr 999/2001, (EÜ) nr 396/2005, (EÜ) nr 1069/2009, (EÜ) nr 1107/2009, (EL) nr 1151/2012, (EL) nr 652/2014, (EL) 2016/429 ja (EL) 2016/2031, nõukogu määruseid (EÜ) nr 1/2005 ja (EÜ) nr 1099/2009 ning nõukogu direktiive 98/58/EÜ, 1999/74/EÜ, 2007/43/EÜ, 2008/119/EÜ ja 2008/120/EÜ ning millega tunnistatakse kehtetuks Euroopa Parlamendi ja nõukogu määrused (EÜ) nr 854/2004 ja (EÜ) nr 882/2004, nõukogu direktiivid 89/608/EMÜ, 89/662/EMÜ, 90/425/EMÜ, 91/496/EMÜ, 96/23/EÜ, 96/93/EÜ ja 97/78/EÜ ja nõukogu otsus 92/438/EMÜ (ametliku kontrolli määrus) (ELT L 95, 07.04.2017, lk 1–142), muude Euroopa Liidu õigusaktide ja käesoleva seaduse erisusi.
 
 (5¹) Käesolevat seadust kohaldatakse välislepingus sätestatud juhtudel välislepingust tulenevate erisustega.
 

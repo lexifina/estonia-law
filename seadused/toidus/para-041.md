@@ -1,11 +1,15 @@
-# § 41. Toidu Eestisse toimetamine, import ja eksport
+# § 41. Toidu Eestisse toimetamine ja ekspordi tingimused
 
-(1) Toidu Eestisse toimetamine käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 ametlike kontrollide kohta, mida tehakse sööda- ja toidualaste õigusnormide ning loomatervishoidu ja loomade heaolu käsitlevate eeskirjade täitmise kontrollimise tagamiseks (ELT L 165, 30.04.2004, lk 1–141), artikli 2 lõikes 16 sätestatud tegevused.
+(1) Toidu Eestisse toimetamine käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 3 punktis 40 sätestatud tegevus.
 
-(2) Import käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artikli 2 lõikes 15 sätestatud tegevus.
+(1¹) Toidu Eestisse toimetamine ja eksport on lubatud riigipiiri seaduse alusel rahvusvaheliseks liikluseks avatud piiripunkti kaudu.
 
-(3) Eksport käesoleva seaduse tähenduses on eksport Euroopa Parlamendi ja nõukogu määruse (EL) nr 952/2013, millega kehtestatakse liidu tolliseadustik (ELT L 269, 10.10.2013, lk 1–101), tähenduses.
+(2) [Kehtetu]
 
-(3¹) Ametlik kontroll käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artikli 2 punktis 1 sätestatud tegevus, sealhulgas nii riikliku järelevalve teostamine kui ka muu haldusmenetluse läbiviimine, mille käigus kontrollitakse toidu ja toidu käitlemise nõuetekohasust.
+(3) [Kehtetu]
 
-(4) Käesolevas peatükis sätestatut, välja arvatud käesoleva seaduse § 43 lõiget 1, kohaldatakse üksnes loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi seaduse § 8 lõikes 1 nimetamata toidu suhtes.
+(3¹) [Kehtetu]
+
+(3²) Kui toidu Eestisse toimetamise korral peab Euroopa Liidu asjakohasest õigusaktist tulenevalt kontrollima selle nõuetekohasust piiripunktis või imporditava toidu ametliku kontrollimise kohas, on lubatud sellist toitu Eestisse toimetada üksnes Veterinaar- ja Toiduameti määratud piiripunkti või imporditava toidu ametliku kontrollimise koha kaudu.
+
+(4) Käesolevas peatükis sätestatud nõudeid ei kohaldata Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 47 lõike 2 punkti a alusel kehtestatud loetelus nimetatud toidu suhtes.
