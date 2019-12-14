@@ -2,15 +2,19 @@
 
 (1) Veterinaar- ja Toiduamet teeb eelmise kalendrikuu jooksul tehtud toidu järelevalve toimingute eest järelevalvetasu sissenõudmise otsuse iga kalendrikuu viiendaks kuupäevaks.
 
-(2) Järelevalvetasu sissenõudmise otsuse ärakiri väljastatakse kohustatud isikule allkirja vastu või saadetakse posti teel viie tööpäeva jooksul otsuse tegemisest arvates.
+(2) Järelevalvetasu sissenõudmise otsus toimetatakse kohustatud isikule kätte viie tööpäeva jooksul otsuse tegemise päevast arvates.
 
-(3) Kohustatud isik kannab järelevalvetasu üle otsuses näidatud pangakontole kümne kalendripäeva jooksul järelevalvetasu sissenõudmise otsuse saamisest arvates. Kohustatud isikul on õigus esitada Veterinaar- ja Toiduameti otsuse peale vaie haldusmenetluse seaduses sätestatud korras.
+(3) Kohustatud isik kannab järelevalvetasu üle otsuses näidatud pangakontole kümne tööpäeva jooksul järelevalvetasu sissenõudmise otsuse saamisest arvates. Kohustatud isikul on õigus esitada Veterinaar- ja Toiduameti otsuse peale vaie haldusmenetluse seaduses sätestatud korras.
 
-(4) Toidu importimise korral maksab kohustatud isik järelevalvetasu enne tollikäitlusviisi määramist Veterinaar- ja Toiduameti esitatud järelevalvetasu sissenõudmise otsuses toodud summas.
+(4) Toidu Eestisse toimetamise korral maksab kohustatud isik järelevalvetasu enne kauba tolliprotseduurile suunamist Veterinaar- ja Toiduameti esitatud järelevalvetasu sissenõudmise otsuses märgitud summas.
 
-(5) Toidu importimise korral võib Veterinaar- ja Toiduamet vabastada kohustatud isiku järelevalvetasu maksmisest enne tollikäitlusviisi määramist küllaldase garantii korral ja juhul, kui kohustatud isik on varem maksnud järelevalvetasu õiges suuruses ja õigel ajal.
+(5) Veterinaar- ja Toiduamet võib toidu Eestisse toimetamise korral vabastada kohustatud isiku järelevalvetasu maksmisest enne kauba tolliprotseduurile suunamist, kui on täidetud mõlemad järgmised tingimused:
 
-(6) Järelevalvetasu maksmise, sularahas vastuvõtmise ja maksmise kontrollimise korra kehtestab Vabariigi Valitsus.
+- 1) kohustatud isik on esitanud küllaldase garantii;
+
+- 2) kohustatud isik on varem maksnud järelevalvetasu õiges suuruses ja õigel ajal.
+
+(6) Järelevalvetasu maksmise, sularahas vastuvõtmise ja maksmise kontrollimise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Kohustatud isik maksab maksmata järelevalvetasu sissenõudmiseks tehtud ettekirjutuses määratud summa kümne tööpäeva jooksul ettekirjutuse saamisest arvates.
 

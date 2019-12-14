@@ -10,4 +10,4 @@
 
 (5) Enammakstud järelevalvetasu ei tagastata, kui ei ole võimalik kindlaks teha järelevalvetasu maksnud isikut või isikut, kelle eest on järelevalvetasu makstud, või kui isikul puudub tagasimakse saamise õigus.
 
-(6) Enammakstud järelevalvetasu tagastamise korra kehtestab Vabariigi Valitsus.
+(6) Enammakstud järelevalvetasu tagastamise korra kehtestab valdkonna eest vastutav minister määrusega.

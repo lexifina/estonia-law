@@ -1,3 +1,3 @@
-# § 24. Ametlik kontroll
+# § 24. Ametliku kontrolli ja muude ametlike toimingute tegemine
 
-Ametlikku kontrolli asjakohaste Euroopa Liidu õigusaktide, käesoleva seaduse ja selle alusel kehtestatud õigusaktidega sööda käitlemise kohta kehtestatud nõuete täitmise üle teostab Veterinaar- ja Toiduamet.
+Veterinaar- ja Toiduamet teeb ametlikku kontrolli nende nõuete täitmise üle, mis on kehtestatud asjakohaste Euroopa Liidu õigusaktidega, käesoleva seadusega ja selle alusel kehtestatud õigusaktidega sööda, sööda käitlemise ja söötmise kohta, ning teeb asjakohaseid muid ametlikke toiminguid.

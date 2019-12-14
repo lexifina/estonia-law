@@ -1,8 +1,8 @@
 # § 53. Referentlaboratooriumi volitamine
 
-(1) Riiklik referentlaboratoorium (edaspidi referentlaboratoorium) käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 33 sätestatud laboratoorium.
+(1) Riiklik referentlaboratoorium (edaspidi referentlaboratoorium) käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artiklis 100 sätestatud laboratoorium, kes täidab referentlaboratooriumi ülesandeid toidu valdkonnas.
 
-(2) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 32 viidatud iga ühenduse referentlaboratooriumi kohta volitatakse tegutsema referentlaboratoorium.
+(2) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 93 lõikes 1 viidatud iga Euroopa Liidu toidualase referentlaboratooriumi kohta volitatakse tegutsema referentlaboratoorium.
 
 (3) Referentlaboratooriumina tegutsemise volitus antakse 20 tööpäeva jooksul laboratooriumi kirjaliku taotluse saamisest arvates valdkonna eest vastutava ministri käskkirjaga, milles kirjeldatakse volituse ulatust.
 

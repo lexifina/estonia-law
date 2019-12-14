@@ -1,8 +1,8 @@
 # § 29. Meetmed mittenõuetekohase sööda avastamise korral
 
-(1) Mittenõuetekohase sööda avastamise korral kohaldab Veterinaar- ja Toiduamet Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 54 sätestatud meetmeid.
+(1) Mittenõuetekohase sööda avastamise korral kohaldab Veterinaar- ja Toiduamet Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artiklis 138 sätestatud meetmeid.
 
-(2) Mittenõuetekohase sööda ühendusevälisest riigist Eestisse toimetamise korral kohaldab Veterinaar- ja Toiduamet Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 19 sätestatud meetmeid.
+(2) Mittenõuetekohase sööda liiduvälisest riigist Eestisse toimetamise korral kohaldab Veterinaar- ja Toiduamet Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artiklis 66 sätestatud meetmeid.
 
 (3) Hävitamiseks ettenähtud sööta käideldakse kooskõlas jäätmeseaduses sätestatud nõuetega.
 
