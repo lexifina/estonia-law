@@ -6,7 +6,7 @@
 
 - 2) fondi investeerimispoliitika muutmise kord;
 
-- 3) vaidluste lahendamise kohtualluvus;
+- 3) kohaldatavad õigusaktid, kohtualluvus ja vaidluste lahendamise kord ning viide kohtuotsuste tunnustamise ja täitmise korrale;
 
 - 4) andmed fondivalitseja, depositooriumi, audiitorettevõtja ja nende kolmandate isikute kohta, kellele on fondi valitsemisega või vara hoidmisega seotud ülesanded edasi antud, samuti huvide konflikti maandamise ja vältimise kord;
 

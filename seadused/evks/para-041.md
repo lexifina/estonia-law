@@ -17,3 +17,5 @@
 (4) Kontrollitava juhatus on kohustatud määrama kompetentse esindaja, kelle juuresolekul kontrollimine toimub ning kes esitab kontrollijale tema ülesannete täitmiseks vajalikke dokumente ja muud teavet, kaasa arvatud vandeaudiitori aruanded kontrollitava aruannete kohta ja audiitori eriotstarbelised raportid, ning annab nende kohta vajalikke selgitusi.
 
 (5) Lepinguriigi kontohalduri puhul võib järelevalve teostaja volitada kohapealset kontrolli tegema lepinguriigi finantsjärelevalve asutust või tema nimetatud audiitorit või eksperti.
+
+(6) Pensioniregistripidaja kohapealse kontrolli aktile kohaldatakse väärtpaberituru seaduse §-s 232¹ sätestatut ning ekspertiisile ja erakorralisele audiitorkontrollile väärtpaberituru seaduse §-s 233 sätestatut.

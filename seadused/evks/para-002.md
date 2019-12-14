@@ -4,7 +4,7 @@
 
 - 1) Eesti Vabariigi, Eesti Vabariigi kohaliku omavalitsuse üksuse ja muu avalik-õigusliku juriidilise isiku emiteeritud võlakohustused;
 
-- 2) Eestis registreeritud eraõigusliku juriidilise isiku emiteeritud võlakohustused, mille avaliku pakkumise prospekt tuleb väärtpaberituru seaduse kohaselt Finantsinspektsioonis registreerida;
+- 2) Eestis registreeritud eraõigusliku juriidilise isiku emiteeritud võlakohustused, mille avaliku pakkumise prospekti on Finantsinspektsioon kinnitanud;
 
 - 3) Eestis registreeritud aktsiaseltsi aktsiad;
 

@@ -12,6 +12,8 @@
 
 - 2) jälgib emitendi, kelle väärtpabereid fondivalitseja kavatseb omandada või on omandanud, või tehingu vastaspoole, kellega tehakse tehing fondi arvel, finantsmajanduslikku olukorda.
 
+(2¹) Kui fondivalitseja valitsetaval fondil ei vasta väärtpaberistamisest tulenev riskipositsioon Euroopa Parlamendi ja nõukogu määruses (EL) 2017/2402, millega kehtestatakse väärtpaberistamise üldnormid ning luuakse lihtsa, läbipaistva ja standarditud väärtpaberistamise erinormid ning millega muudetakse direktiive 2009/65/EÜ, 2009/138/EÜ ja 2011/61/EL ning määrusi (EÜ) nr 1060/2009 ja (EL) nr 648/2012 (ELT L 347, 28.12.2017, lk 35–80), sätestatud nõuetele, tegutseb fondivalitseja selle fondi investorite huvides ning rakendab vajaduse korral parandusmeetmeid. Väärtpaberistamist mõistetakse Euroopa Parlamendi ja nõukogu määruse (EL) 2017/2402 artikli 2 punkti 1 tähenduses.
+
 (3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud kohustust ei kohaldata sellise fondi vara investeerimisel, mille puhul järgitakse vastavalt fondi tingimustele või põhikirjale või olemasolul prospektile suures osas aktsia- või võlakirjaindeksit.
 
 (4) Fondivalitseja tegutseb fondi ja fondi investorite parimates huvides.

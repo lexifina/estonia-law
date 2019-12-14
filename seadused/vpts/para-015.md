@@ -1,25 +1,19 @@
 # § 15. Prospekti avalikustamine
 
-(1) Kui käesoleva seaduse §-s 17 ei ole sätestatud teisiti, tuleb seoses väärtpaberite avaliku pakkumisega Eestis avalikustada selle kohta käesoleva seaduse nõuetele vastav prospekt.
+(1) Kui Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artiklis 1 või käesoleva seaduse § 14 lõikes 2 ei ole sätestatud teisiti, tuleb seoses väärtpaberite avaliku pakkumisega Eestis avalikustada selle kohta Euroopa Parlamendi ja nõukogu määruses (EL) 2017/1129 ja selle alamaktides sätestatud korras ning nendes kehtestatud nõuetele vastav prospekt, kui väärtpaberite avalik pakkumine on suurema kui 2 500 000-eurose koguväärtusega kõikide lepinguriikide kohta kokku väärtpaberite pakkumise üheaastase ajavahemiku jooksul.
 
-(2) Prospekt tuleb avalikustada hiljemalt väärtpaberite avaliku pakkumise väljakuulutamise päeval.
+(2) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artikli 8 lõikes 1 nimetatud isikud võivad samas artiklis nimetatud tingimustel otsustada väärtpaberite avalikul pakkumisel koostada samas artiklis nimetatud põhiprospekti.
 
-(3) Prospekti peab avalikustama, järgides komisjoni delegeeritud määruses (EL) 2016/301, millega täiendatakse Euroopa Parlamendi ja nõukogu direktiivi 2003/71/EÜ regulatiivsete tehniliste standarditega prospekti kinnitamise ja avaldamise ning reklaamide levitamise kohta ja muudetakse komisjoni määrust (EÜ) nr 809/2004 (ELT L 58, 04.03.2016, lk 13–20), sätestatud nõudeid, ühel järgmistest viisidest:
+(3) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artikli 14 lõikes 1 nimetatud isikud võivad samas artiklis nimetatud tingimustel otsustada väärtpaberite teiseste emissioonide avalikul pakkumisel koostada samas artiklis nimetatud lihtsustatud prospekti.
 
-- 1) vähemalt ühes üleriigilise levikuga päevalehes;
+(4) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artikli 15 lõikes 1 nimetatud isikud võivad samas artiklis nimetatud tingimustel otsustada väärtpaberite avalikul pakkumisel koostada samas artiklis nimetatud kasvuprospekti.
 
-- 2) tasuta trükisena, mis peab olema kättesaadav emitendi registrijärgses asukohas ja pakutavaid väärtpabereid edasimüüvate vahendajate, kaasa arvatud emitendi väärtpaberitelt tehtavate maksete vahendaja (edaspidi makseagent) tegevuskohas;
+(5) Inspektsioon teavitab prospekti või selle lisade kinnitamisest esimesel võimalusel, kuid mitte hiljem kui taotluse esitaja teavitamisele järgneva tööpäeva lõpuks Euroopa Väärtpaberiturujärelevalve Asutust, esitades talle ühtlasi:
 
-- 3) emitendi või käesoleva lõike punktis 2 nimetatud muu isiku veebilehel;
+- 1) prospekti ja selle lisade elektroonilise koopia ning Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artikli 21 lõikes 6 nimetatud andmete säilitamise mehhanismis Euroopa Väärtpaberiturujärelevalve Asutusele liigitamiseks vajalikud andmed ning
 
-- 4) emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutuse või muu prospekti registreerimise eest vastutava isiku või asutuse (edaspidi käesolevas osas väärtpaberiturujärelevalve asutus) veebilehel.
+- 2) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artiklis 47 nimetatud aruandeks vajalikud andmed.
 
-(3¹) Kui prospekt avalikustatakse käesoleva paragrahvi lõike 3 punktis 1 või 2 sätestatud viisil, tuleb see avalikustada ka emitendi või vajaduse korral pakutavaid väärtpabereid edasimüüvate finantsvahendajate, kaasa arvatud emitendi makseagendi veebilehel.
+(6) Kui väärtpaberid kuuluvad Eestis pakkumisse koguväärtusega 2 500 000–8 000 000 eurot väärtpaberite pakkumise üheaastase ajavahemiku jooksul, kehtestab valdkonna eest vastutav minister määrusega prospektile esitatavad täpsed nõuded.
 
-(4) Mitmest eraldi dokumendist koosneva või viidetena esitatud andmeid sisaldava prospekti puhul võib dokumente ja prospekti kuuluvat teavet avalikustada ja levitada eraldi tingimusel, et kõik nimetatud dokumendid tehakse avalikkusele tasuta kättesaadavaks käesoleva paragrahvi lõikes 3 sätestatu kohaselt. Igas dokumendis peab sisalduma märge selle kohta, kust võib saada muid dokumente, mis moodustavad ülejäänud osa prospektist.
-
-(5) Käesoleva seaduse § 14³ lõikes 2 sätestatu kohaselt kehtiva registreerimisdokumendi olemasolu korral võib väärtpaberite pakkumisel koostada ja avalikustada üksnes väärtpaberikirjelduse ja kokkuvõtte. Sellisel juhul peab väärtpaberikirjeldus sisaldama pärast registreerimisdokumendi või käesoleva seaduse § 23 kohase prospekti lisa inspektsioonis või emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutuses registreerimist ilmnenud investorite hinnanguid mõjutada võivaid olulisi sündmusi või asjaolusid, mis tavapäraselt tuleb esitada registreerimisdokumendis.
-
-(6) Prospekti ja prospekti lisade sisu ja vorm peavad avalikustatuna igal ajahetkel olema identsed inspektsioonis või emitendi päritolulepinguriigi väärtpaberiturujärelevalve asutuses registreeritud ja inspektsiooni veebilehel avalikustatud prospekti ja selle lisadega.
-
-(7) Prospekti asemel võib avalikustada käesoleva seaduse § 132¹ lõikes 1 nimetatud kauplemisprospekti või §-s 157 nimetatud noteerimisprospekti.
+(7) Käesoleva paragrahvi lõikes 6 nimetatud väärtpaberite pakkumise korral peab prospekti koostama ja selle avalikustama vastavalt Euroopa Parlamendi ja nõukogu määrusega (EL) 2017/1129 prospekti kohta kehtestatud nõuetele või käesoleva paragrahvi lõikes 6 nimetatud määrusega prospekti kohta kehtestatud nõuetele, arvestades Euroopa Parlamendi ja nõukogu määruses (EL) 2017/1129 prospekti kinnitamiseks ettenähtud korda. Käesoleva paragrahvi lõikes 6 nimetatud määrusega kehtestatud nõuetele vastava prospekti puhul ei rakendu Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artikli 24 lõikega 1 kehtestatud piiriülene prospekti tunnustamine.

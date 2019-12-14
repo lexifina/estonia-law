@@ -24,7 +24,7 @@
 
 - 11) [Kehtetu]
 
-- 12) isiku suhtes, kes kaupleb oma arvel finantsfutuuride, -optsioonide või muude tuletisväärtpaberite turgudel ning rahaturgudel üksnes tuletisväärtpaberite turgudel tehtud investeeringute kindlustamiseks või teeb tehinguid nimetatud turgudel osalejate arvel või kujundab neile hindu ja kelle tehingute täitmise tagavad samadel turgudel arveldust korraldavad isikud;
+- 12) [Kehtetu]
 
 - 13) pensionifondi osakute pakkumise ning seoses nendega tehtavate tehingute ja toimingute suhtes;
 
@@ -60,9 +60,9 @@
 
 (2) [Kehtetu]
 
-(3) Käesoleva paragrahvi lõike 1 punktis 12 sätestatud isikule ja isikule, kes ainsa investeerimisteenusena osutab investeerimisnõustamise teenust või edastab klientide korraldusi väärtpaberite omandamiseks või võõrandamiseks ja kellel puudub sellise investeerimisteenuse osutamisel õigus kliendi raha või väärtpabereid omandada ja vallata, kohaldatakse käesoleva seaduse § 93 lõike 1 punktis 1 sätestatud aktsiakapitali nõuet.
+(3) [Kehtetu]
 
-(4) Käesoleva paragrahvi lõike 1 punktis 12 sätestatud isikule kohaldatakse käesoleva seaduse § 64, 65, 65¹, 69, 70, 70¹ ja 236¹.
+(4) [Kehtetu]
 
 (4¹) Käesoleva paragrahvi lõike 1 punktis 15 sätestatut ei kohaldata järelturu korraldamisele, sealhulgas rahaliste ülekandeõigustega kauplemiseks kasutatava järelturu platvormi suhtes.
 

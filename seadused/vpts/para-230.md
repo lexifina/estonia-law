@@ -10,7 +10,7 @@
 
 - 4) Euroopa Parlamendi ja nõukogu määrus (EL) nr 1286/2014;
 
-- 5) turukuritarvituse määrus;
+- 5) Euroopa Parlamendi ja nõukogu määrus (EL) nr 596/2014;
 
 - 6) Euroopa Parlamendi ja nõukogu määrus (EL) nr 600/2014 finantsinstrumentide turgude kohta ning millega muudetakse määrust (EL) nr 648/2012 (ELT L 173, 12.06.2014, lk 84–148);
 
@@ -18,7 +18,11 @@
 
 - 8) Euroopa Parlamendi ja nõukogu määrus (EL) nr 2016/1011, mis käsitleb indekseid, mida kasutatakse võrdlusalustena finantsinstrumentide ja -lepingute puhul või investeerimisfondide tootluse mõõtmiseks, ning millega muudetakse direktiive 2008/48/EÜ ja 2014/17/EL ning määrust (EL) nr 596/2014 (ELT L 171, 29.06.2016, lk 1–65);
 
-- 9) Euroopa Parlamendi ja nõukogu määrus (EL) nr 575/2013.
+- 9) Euroopa Parlamendi ja nõukogu määrus (EL) nr 575/2013;
+
+- 10) Euroopa Parlamendi ja nõukogu määrus (EL) 2017/2402, millega kehtestatakse väärtpaberistamise üldnormid ning luuakse lihtsa, läbipaistva ja standarditud väärtpaberistamise erinormid ning millega muudetakse direktiive 2009/65/EÜ, 2009/138/EÜ ja 2011/61/EL ning määrusi (EÜ) nr 1060/2009 ja (EL) nr 648/2012 (ELT L 347, 28.12.2017, lk 35–80);
+
+- 11) Euroopa Parlamendi ja nõukogu määrus (EL) 2017/1129.
 
 (2) Inspektsioonil on õigus teostada järelevalvet väärtpaberituru kutselise osalisega samasse kontserni kuuluvate äriühingute tegevuse üle niivõrd, kuivõrd see on vajalik väärtpaberituru kutselise osalise kontrollimiseks.
 
@@ -26,7 +30,7 @@
 
 (4) Kõikides lepinguriikides informatsiooni tegeliku, tõhusa ja ühetaolise kättesaadavuse huvides jälgib inspektsioon informatsiooni edastamist ja avalikustamist käesoleva seaduse § 184 lõikes 1 nimetatud emitentide poolt, samuti nende emitentide aktsionäride või isikute poolt, kellele loetakse kuuluvaks emitendi väärtpaberitest tulenevad hääleõigused vastavalt käesoleva seaduse § 10 lõikele 3. Inspektsioonil on õigus avalikustada, et nimetatud isikud ei täida oma kohustusi.
 
-(4¹) Inspektsioon avalikustab oma veebilehel käesoleva seaduse 3., 3¹. ja 4. osas, Euroopa Parlamendi ja nõukogu määruses (EL) nr 600/2014, turukuritarvituse määruses ning Euroopa Parlamendi ja nõukogu määruses (EL) nr 1286/2014, mis käsitleb kombineeritud jae- ja kindlustuspõhiste investeerimistoodete (PRIIPid) põhiteabedokumente (ELT L 352, 09.12.2014, lk 1–23), sätestatud kohustuse rikkumisega seoses väärteoasjas tehtud lahendi või haldusakti viivitamata pärast selle teatavaks tegemist. Inspektsioon märgib vähemalt rikkumise liigi ja laadi, rikkumise eest vastutava isiku andmed, milleks on juriidilise isiku puhul ärinimi ja registrikood selle olemasolul, füüsilise isiku puhul ees- ja perekonnanimi ning isikukood või selle puudumisel sünniaeg, ning teabe lahendi või haldusakti vaidlustamise ja tühistamise kohta. Inspektsioon tagab, et kogu käesolevas lõikes nimetatud teave on tema veebilehel avalikult kättesaadav vähemalt viie aasta jooksul, kui seaduses ei ole sätestatud teisiti.
+(4¹) Inspektsioon avalikustab oma veebilehel käesoleva seaduse 3., 3¹. ja 4. osas, Euroopa Parlamendi ja nõukogu määrustes (EL) nr 600/2014, (EL) nr 596/2014, (EL) nr 1286/2014, (EL) 2017/1129, (EL) 2017/2402 ning Euroopa Parlamendi ja nõukogu määruses (EL) 2016/1011, mis käsitleb indekseid, mida kasutatakse võrdlusalustena finantsinstrumentide ja -lepingute puhul või investeerimisfondide tootluse mõõtmiseks, ning millega muudetakse direktiive 2008/48/EÜ ja 2014/17/EL ning määrust (EL) nr 596/2014 (ELT L 171, 29.06.2016, lk 1–65), sätestatud kohustuse rikkumisega seoses väärteoasjas tehtud lahendi või haldusakti viivitamata pärast selle teatavaks tegemist. Inspektsioon märgib vähemalt rikkumise liigi ja laadi, rikkumise eest vastutava isiku andmed, milleks on juriidilise isiku puhul ärinimi ja registrikood selle olemasolul, füüsilise isiku puhul ees- ja perekonnanimi ning isikukood või selle puudumisel sünniaeg, ning teabe lahendi või haldusakti vaidlustamise ja tühistamise kohta. Inspektsioon tagab, et kogu käesolevas lõikes nimetatud teave on tema veebilehel avalikult kättesaadav vähemalt viie aasta jooksul, kui seaduses ei ole sätestatud teisiti.
 
 (4²) Inspektsioonil on asjaolusid hinnates õigus lükata väärteoasjas tehtud lahendi või haldusakti avalikustamine edasi või jätta rikkuja isik seaduses sätestatud juhul isikuandmete kaitse tagamiseks avalikustamata, kuni on täidetud vähemalt üks järgmistest tingimustest:
 

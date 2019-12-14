@@ -1,3 +1,3 @@
-# § 45⁵. Väärtpaberite avaliku pakkumise registreerimise taotlemine
+# § 45⁵. Väärtpaberite prospekti ja selle lisa kinnitamise taotlemine
 
-Väärtpaberite, välja arvatud investeerimisfondide aktsiate ja osakute, avaliku pakkumise, kauplemis- või noteerimisprospekti registreerimise taotlemisel tasutakse menetlustasu 600 eurot.
+Väärtpaberite, välja arvatud investeerimisfondide esmase emissiooni aktsiad ja osakud, prospekti kinnitamise taotlemisel tasutakse menetlustasu 600 eurot ning prospekti lisa kinnitamise taotlemisel tasutakse menetlustasu 200 eurot.

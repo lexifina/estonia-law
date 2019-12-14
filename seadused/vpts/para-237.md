@@ -2,7 +2,7 @@
 
 (1) Inspektsioon peab nimekirja:
 
-- 1) inspektsiooni poolt registreeritud kehtivate avaliku pakkumise prospektide, kauplemisprospektide ja noteerimisprospektide kohta;
+- 1) inspektsiooni kinnitatud kehtivate prospektide kohta;
 
 - 2) inspektsiooni poolt kooskõlastatud ülevõtmispakkumiste kohta;
 
@@ -48,7 +48,7 @@
 
 (1⁴) [Kehtetu]
 
-(1⁵) Inspektsioon avaldab oma veebilehel avaliku pakkumise prospektide, kauplemisprospektide ja noteerimisprospektide registreerimise tunnistuste nimekirja ning nende lisade registreerimist käsitlevate tunnistuste nimekirja, olemasolu korral ka elektroonilise viite nimetatud dokumentidele, mis on avaldatud emitendi või reguleeritud turu veebilehel. Avaldatud nimekirja ajakohastatakse ja igat sissekannet hoitakse veebilehel vähemalt 12 kuud.
+(1⁵) Inspektsioon avaldab oma veebilehel informatsiooni kinnitatud prospektide kohta vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artikli 21 lõikes 5 sätestatule.
 
 (2) Käesolevas paragrahvis nimetatud andmed avalikustatakse vastavalt Finantsinspektsiooni seaduse § 53 lõikes 4 sätestatule.
 
