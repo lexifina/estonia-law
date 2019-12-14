@@ -1,6 +1,6 @@
 # § 82⁴. Huvide konflikti maandamine ja vältimine
 
-(1) Investeerimisühing kehtestab sise-eeskirjadega õiguslikud, tehnilised ja organisatsioonilised meetmed, et määrata, maandada või vältida investeerimisteenuse ning kõrvalteenuse osutamisel investeerimisühingusisest huvide konflikti, investeerimisühinguga kontrollsuhet omava isiku huvide konflikti, investeerimisühingu ja kliendi ning klientide omavaheliste huvide konflikti ja nende kahjulikku mõju klientide huvidele, ning rakendab neid meetmeid. Käesoleva lõike esimeses lauses sätestatut kohaldatakse ka rahalise või mitterahalise tasu või hüve saamisele seoses investeerimisteenuse ja kõrvalteenuse osutamisega ning investeerimisühingu juhtide ja töötajate tasustamisele.
+(1) Investeerimisühing kehtestab sise-eeskirjadega õiguslikud, tehnilised ja organisatsioonilised meetmed, et määrata ja maandada või vältida investeerimisteenuse ning kõrvalteenuse osutamisel investeerimisühingusisest huvide konflikti, investeerimisühinguga kontrollsuhet omava isiku huvide konflikti, investeerimisühingu ja kliendi ning klientide omavaheliste huvide konflikti ja nende kahjulikku mõju klientide huvidele, ning rakendab neid meetmeid. Käesoleva lõike esimeses lauses sätestatut kohaldatakse ka rahalise või mitterahalise tasu või hüve saamisele seoses investeerimisteenuse ja kõrvalteenuse osutamisega ning investeerimisühingu juhtide ja töötajate tasustamisele.
 
 (2) [Kehtetu]
 

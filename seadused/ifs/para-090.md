@@ -2,7 +2,7 @@
 
 (1) Fondivalitsejal tuleb valitsetava fondi kohta teha investorile kättesaadavaks lisaks fondi tingimustes, põhikirjas ja prospektis sätestatud teabele vähemalt järgmine teave:
 
-- 1) vaidluste lahendamise kohtualluvus;
+- 1) kohaldatavad õigusaktid, kohtualluvus ja vaidluste lahendamise kord ning viide kohtuotsuste tunnustamise ja täitmise korrale;
 
 - 2) audiitorettevõtja ärinimi, registrikood ja asukoht;
 

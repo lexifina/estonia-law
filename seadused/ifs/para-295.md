@@ -36,4 +36,4 @@
 
 (5) Kui depoolepingu pooled lepivad kokku käesoleva paragrahvi lõike 1 alusel esitatava teabe edastamise tervikuna või osaliselt elektroonilises vormis, tuleb depoolepingus ette näha teabe säilitamise tingimused.
 
-(6) Eurofondi depositooriumile kohalduv depoolepingus esitatavate andmete loetelu on sätestatud komisjoni delegeeritud määruse (EL) nr 231/2013 artiklis 2.
+(6) Eurofondi depositooriumile kohalduv depoolepingus esitatavate andmete loetelu on sätestatud komisjoni delegeeritud määruse (EL) nr 2016/438 artiklis 2.

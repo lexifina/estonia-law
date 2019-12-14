@@ -15,3 +15,5 @@
 (7) Pandiga tagatud nõude lõppemisel, samuti muudel õigusaktides sätestatud alustel, võib pantija nõuda pandipidajalt väärtpaberite ülekandmist pandikontolt pantija väärtpaberikontole.
 
 (8) Finantstagatise kokkuleppe alusel panditud väärtpaberite käsutamisele ei kohaldata käesoleva seaduse § 16 lõigetes 4 ja 6 sätestatut.
+
+(9) Nõudeõigus hoiukontol olevatele aktsiatele või osadele ei või olla asjaõigusseaduse §-s 314¹ sätestatud finantstagatise esemeks.

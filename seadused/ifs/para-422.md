@@ -20,6 +20,6 @@
 
 (2) Pärast seda, kui Finantsinspektsioon on saanud teabe, millele on lisatud fondivalitseja päritoluriigi finantsjärelevalve asutuse kirjalik ingliskeelne kinnitus, et fondivalitsejale on antud tegevusluba vastavalt Euroopa Parlamendi ja nõukogu direktiivis 2011/61/EL sätestatule, võib fondivalitseja alustada fondi pakkumist Eestis.
 
-(2¹) Fondi avalikku pakkumist võib alustada pärast Finantsinspektsiooni nõusoleku saamist.
+(2¹) [Kehtetu]
 
 (3) Fondivalitseja teavitab Finantsinspektsiooni viivitamata kirjalikult teabe muutmisest juhul, kui muudatuste tagajärjel fondi pakkumine Eestis lõpeks.

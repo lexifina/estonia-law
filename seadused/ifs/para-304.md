@@ -6,6 +6,6 @@
 
 (3) Käesolevas osas fondivalitseja kohta sätestatut kohaldatakse aktsiaseltsifondina asutatud tööandja pensionifondi suhtes käesoleva seaduse §-des 216–239 sätestatud ulatuses.
 
-(4) Euroopa riskikapitalifondi valitseja, Euroopa sotsiaalettevõtlusfondi valitseja ja Euroopa pikaajalise investeerimisfondi moodustamisel või asutamisel kohaldatakse fondivalitseja suhtes lisaks käesolevas seaduses sätestatule ka Euroopa Parlamendi ja nõukogu määrustes (EL) nr 345/2013, (EL) nr 346/2013 ja (EL) nr 2015/760 fondivalitseja kohta sätestatut.
+(4) Euroopa riskikapitalifondi valitseja, Euroopa sotsiaalettevõtlusfondi valitseja, rahaturufondi valitseja ja Euroopa pikaajalise investeerimisfondi moodustamisel või asutamisel kohaldatakse fondivalitseja suhtes lisaks käesolevas seaduses sätestatule ka Euroopa Parlamendi ja nõukogu määrustes (EL) nr 345/2013, (EL) nr 346/2013, (EL) 2015/760 ja (EL) 2017/1131 fondivalitseja kohta sätestatut.
 
-(5) Finantsinspektsioonil on õigus käesoleva paragrahvi lõikes 4 nimetatud isikute tegevuse Euroopa Parlamendi ja nõukogu määrustes (EL) nr 345/2013, (EL) nr 346/2013 ja (EL) nr 2015/760 sätestatud nõuetega kooskõlla viimiseks rakendada kõiki käesolevas seaduses nimetatud meetmeid, sealhulgas fondivalitsejale kohalduvaid vastutuse sätteid.
+(5) Finantsinspektsioonil on õigus käesoleva paragrahvi lõikes 4 nimetatud isikute tegevuse Euroopa Parlamendi ja nõukogu määrustes (EL) nr 345/2013, (EL) nr 346/2013, (EL) 2015/760 ja (EL) 2017/1131 sätestatud nõuetega kooskõlla viimiseks rakendada kõiki käesolevas seaduses nimetatud meetmeid, sealhulgas fondivalitsejale kohalduvaid vastutuse sätteid.

@@ -14,6 +14,8 @@
 
 - 5) pakutava intressi liik, vastavalt kas tegemist on fikseeritud või fikseerimata intressimäära või mõlemaga, ning fikseeritud ja fikseerimata intressimäära omaduste lühikirjeldus, sealhulgas teave kummagi intressimääraga seotud tagajärgede kohta tarbijale;
 
+- 5¹) võrdlusaluse ja selle halduri nimi ning võimalik mõju tarbijale, kui krediidileping viitab võrdlusalusele Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1011, mis käsitleb indekseid, mida kasutatakse võrdlusalustena finantsinstrumentide ja -lepingute puhul või investeerimisfondide tootluse mõõtmiseks, ning millega muudetakse direktiive 2008/48/EÜ ja 2014/17/EL ning määrust (EL) nr 596/2014 (ELT L 171, 29.06.2016, lk 1–65), artikli 3 lõike 1 punkti 3 tähenduses;
+
 - 6) teave välisriigi vääringu või vääringute kohta, sealhulgas selgitus välisriigi vääringus krediidilepingu sõlmimise võimalike tagajärgede kohta tarbijale, kui krediidiandja pakub lepingu sõlmimist välisriigi vääringus;
 
 - 7) tüüpiline näide, mis kajastab kasutusse võetavat krediidisummat või krediidi ülempiiri, krediidi kogukulu tarbijale, kõigi tarbija poolt krediidi tagasimaksmiseks ja krediidi kogukulu kandmiseks tehtavate maksete kogusummat ja krediidi kulukuse määra;

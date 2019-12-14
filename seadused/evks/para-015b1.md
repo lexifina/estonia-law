@@ -1,3 +1,3 @@
 # § 15¹. Väljamaksete tegemine
 
-Registris registreeritud kaubeldavatest väärtpaberitest ja väärtpaberiomanike nimekirja fikseerimise kuupäeva seisuga esindajakontol asuvatest väärtpaberitest tulenevad väljamaksed tuleb teha keskdepositooriumi vahendusel.
+Kui väärtpaber on kaubeldav või kui kasvõi üht väärtpaberit hoitakse väärtpaberiomanike nimekirja fikseerimise kuupäeva seisuga esindajakontol, tuleb kõik nimetatud väärtpaberist tulenevad väljamaksed kõikidele nimekirja fikseerimise kuupäeva seisuga väärtpaberiomanike nimekirja kantud väärtpaberiomanikele teha keskdepositooriumi vahendusel.
