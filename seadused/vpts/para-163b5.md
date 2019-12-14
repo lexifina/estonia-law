@@ -16,9 +16,9 @@
 
 - 5) emitendi kohta avalikustatavat teavet säilitatakse;
 
-- 6) emitent ning turukuritarvituse määruse artikli 3 lõike 1 punktides 25 ja 26 nimetatud isikud vastavad neile turukuritarvituse määruse alusel kohaldatavatele nõuetele;
+- 6) emitent ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 596/2014 artikli 3 lõike 1 punktides 25 ja 26 nimetatud isikud vastavad neile Euroopa Parlamendi ja nõukogu määruse (EL) nr 596/2014 alusel kohaldatavatele nõuetele;
 
-- 7) kasvuturu korraldaja rakendab turukuritarvituse määrusega ettenähtud süsteeme ja kontrolli turukuritarvituse ennetamiseks ja ärahoidmiseks kasvuturul.
+- 7) kasvuturu korraldaja rakendab Euroopa Parlamendi ja nõukogu määrusega (EL) nr 596/2014 ettenähtud süsteeme ja kontrolli turukuritarvituse ennetamiseks ja ärahoidmiseks kasvuturul.
 
 (4) Kasvuturu korraldaja taotlusel või juhul kui kasvuturg ei vasta käesoleva paragrahvi lõikes 3 sätestatule, tühistab inspektsioon mitmepoolse kauplemissüsteemi kasvuturuna registreerimise, võttes arvesse komisjoni delegeeritud määruse (EL) nr 2017/565 artiklis 79 sätestatut, ja teavitab sellest Euroopa Väärtpaberiturujärelevalve Asutust.
 
