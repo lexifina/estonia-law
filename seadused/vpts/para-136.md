@@ -12,7 +12,7 @@
 
 (1¹) Käesoleva paragrahvi lõikes 1 sätestatud juhul peatab või lõpetab korraldaja tehingute tegemise ka väärtpaberiga seotud või sellele viitavate, käesoleva seaduse § 2 lõikes 11 nimetatud tuletislepingutega, kui see on vajalik väärtpaberiga tehingute tegemise peatamise või lõpetamise eesmärgi saavutamiseks.
 
-(1²) Kui kauplemine peatatakse või lõpetatakse seoses turukuritarvituse kahtluse, ülevõtmispakkumise või turukuritarvituse määruse artiklis 7 või 17 sätestatu rikkumisega, sealhulgas teise lepinguriigi järelevalveasutuse nõudel, nõuab inspektsioon väärtpaberi ja käesoleva paragrahvi lõikes 1¹ nimetatud tuletislepingutega tehingute tegemise peatamist või lõpetamist ka muus kauplemiskohas ning süsteemse täitja poolt, kelle üle inspektsioon teostab järelevalvet.
+(1²) Kui kauplemine peatatakse või lõpetatakse seoses turukuritarvituse kahtluse, ülevõtmispakkumise või Euroopa Parlamendi ja nõukogu määruse (EL) nr 596/2014 artiklis 7 või 17 sätestatu rikkumisega, sealhulgas teise lepinguriigi järelevalveasutuse nõudel, nõuab inspektsioon väärtpaberi ja käesoleva paragrahvi lõikes 1¹ nimetatud tuletislepingutega tehingute tegemise peatamist või lõpetamist ka muus kauplemiskohas ning süsteemse täitja poolt, kelle üle inspektsioon teostab järelevalvet.
 
 (2) [Kehtetu]
 
@@ -28,6 +28,6 @@
 
 - 3) käesoleva paragrahvi lõikes 1 sätestatud peatamise või lõpetamise otsuse muutmiseks.
 
-(6) Inspektsioonil on õigus nõuda teise lepinguriigi väärtpaberiturujärelevalve asutuselt selles lepinguriigis tegutseval turul väärtpaberi ja käesoleva paragrahvi lõikes 1¹ nimetatud tuletislepingutega tehingute tegemise peatamist või lõpetamist, kui see on vajalik Eesti investorite huvide kaitseks, turu korra- või õiguspärase toimimise ohustamise vältimiseks või muu olulise õiguse kaitseks või ohu vältimiseks, sealhulgas juhul, kui inspektsioon saab lõikes 4 nimetatud teabe või kui kauplemine peatatakse või lõpetatakse seoses turukuritarvituse kahtluse, ülevõtmispakkumise või turukuritarvituse määruse artiklis 7 või 17 sätestatu rikkumisega ning kui ei esine lõikes 5 nimetatud asjaolusid.
+(6) Inspektsioonil on õigus nõuda teise lepinguriigi väärtpaberiturujärelevalve asutuselt selles lepinguriigis tegutseval turul väärtpaberi ja käesoleva paragrahvi lõikes 1¹ nimetatud tuletislepingutega tehingute tegemise peatamist või lõpetamist, kui see on vajalik Eesti investorite huvide kaitseks, turu korra- või õiguspärase toimimise ohustamise vältimiseks või muu olulise õiguse kaitseks või ohu vältimiseks, sealhulgas juhul, kui inspektsioon saab lõikes 4 nimetatud teabe või kui kauplemine peatatakse või lõpetatakse seoses turukuritarvituse kahtluse, ülevõtmispakkumise või Euroopa Parlamendi ja nõukogu määruse (EL) nr 596/2014 artiklis 7 või 17 sätestatu rikkumisega ning kui ei esine lõikes 5 nimetatud asjaolusid.
 
 (7) Kui inspektsioon teeb käesoleva paragrahvi lõigetes 1², 5 ja 6 nimetatud juhtudel väärtpaberi ja lõikes 1¹ nimetatud tuletislepingutega tehingute tegemise peatamise või lõpetamise ettekirjutuse või esitab korralduse või jätab selle esitamata või tühistab ettekirjutuse, teavitab ta selles lepinguriikide väärtpaberiturujärelevalve asutusi ja Euroopa Väärtpaberiturujärelevalve Asutust ning avalikustab vastava teabe oma veebilehel.
