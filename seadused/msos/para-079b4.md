@@ -18,7 +18,7 @@
 
 (5) Kui pärast 24 kuu möödumist kolmanda sadamasse sisenemise keelu kehtestamisest ei vasta laev käesoleva paragrahvi lõike 4 punktides 1–3 sätestatud kriteeriumidele, kehtestab Veeteede Amet laevale alalise sadamasse sisenemise keelu.
 
-(6) Veeteede Amet tunnistab sadamasse sisenemise keelu kehtetuks, kui laiendatud kontrolli tulemusel on Veeteede Amet veendunud, et laev vastab täielikult kehtivate rahvusvaheliste konventsioonide nõuetele. Veeteede Amet teavitab kirjalikult sadamasse sisenemise keelu kehtetuks tunnistamisest viivitamata reederit, laeva lipuriigi pädevat asutust, asjaomast klassifikatsiooniühingut ja turvalisusorganisatsiooni, Paris MOU liikmesriike, Euroopa Liidu liikmesriike, Euroopa Komisjoni ja Paris MOU sekretariaati ning sisestab andmed keelu kehtetuks tunnistamise kohta THETIS-esse.
+(6) Veeteede Amet tunnistab sadamasse sisenemise keelu kehtetuks, kui laiendatud kontrolli tulemusel on Veeteede Amet veendunud, et laev vastab täielikult kehtivate rahvusvaheliste konventsioonide nõuetele. Veeteede Amet teavitab kirjalikult sadamasse sisenemise keelu kehtetuks tunnistamisest viivitamata reederit, laeva lipuriigi pädevat asutust, asjaomast klassifikatsiooniühingut ja turvalisusorganisatsiooni, Paris MOU liikmesriike, Euroopa Liidu liikmesriike, Euroopa Komisjoni ja Paris MOU sekretariaati ning sisestab andmed keelu kehtetuks tunnistamise kohta laevakontrolli andmebaasi ja teabesüsteemi.
 
 (7) Kui reeder taotleb sadamasse sisenemise keelu kehtetuks tunnistamiseks laiendatud kontrolli läbiviimist välisriigis, kannab ta Veeteede Ameti järelevalveametniku lähetuskulud, mis arvestatakse avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korra kohaselt.
 
