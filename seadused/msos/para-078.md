@@ -40,7 +40,7 @@
 
 (3) Veeteede Ameti järelevalveametniku otsus keelata laeval sadamast väljuda peab sisaldama kinnipidamise aluse ja ettekirjutuse selle kohta, millised puudused on vaja kõrvaldada.
 
-(3¹) Kui kontrollimise käigus selgunud asjaoludest tulenevalt laev kinni peetakse, teavitab Veeteede Amet laeva kinnipidamisest viivitamata kirjalikult laeva lipuriigi pädevat asutust ja lisab teatele käesoleva seaduse § 76 lõike 6 alusel kehtestatud vormile vastava akti. Kui see ei ole võimalik, saadetakse teade koos aktiga selle riigi diplomaatilisele esindajale. Teates tuuakse ära kõik kinnipidamise tinginud asjaolud. Vajaduse korral teavitatakse ka laevale tunnistused väljastanud klassifikatsiooniühingut või laeva ülevaatuse teostajat.
+(3¹) Kui kontrollimise käigus selgunud asjaoludest tulenevalt laev kinni peetakse, teavitab Veeteede Amet laeva kinnipidamisest viivitamata kirjalikult laeva lipuriigi pädevat asutust ja lisab teatele käesoleva seaduse § 76 lõike 6 alusel kehtestatud määruses sätestatud andmeid sisaldava akti. Kui see ei ole võimalik, saadetakse teade koos aktiga selle riigi diplomaatilisele esindajale. Teates tuuakse ära kõik kinnipidamise tinginud asjaolud. Vajaduse korral teavitatakse ka laevale tunnistused väljastanud klassifikatsiooniühingut või laeva ülevaatuse teostajat.
 
 (4) Riikliku järelevalve asutusel on õigus keelata laeva ruumide, seadmete ja töövahendite kasutamine, kui nende seisund ohustab laevapere liikmete või reisijate elu või tervist.
 

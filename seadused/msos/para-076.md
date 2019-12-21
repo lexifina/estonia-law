@@ -24,7 +24,7 @@
 
 (5²) Veeteede Ametile Eesti merealadel teatavaks saanud meresõiduohutusalastest rikkumistest ja mittevastavustest teavitab Veeteede Amet laeva lipuriigi ja laeva sihtsadama riigi pädevat asutust, kui need on teada. Teised järelevalveasutused teavitavad sellistest juhtumitest Veeteede Ametit.
 
-(6) Välisriigi lippu kandvate laevade kontrollimise ja kinnipidamise korra ning laevakontrolli akti ja kinnipidamise akti vormid kehtestab valdkonna eest vastutav minister.
+(6) Välisriigi lippu kandva laeva kontrollimise korra ja laevakontrolli akti kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (6¹) Välisriigi lippu kandvaid laevu kontrolliva järelevalveametniku kvalifikatsiooninõuded kehtestab valdkonna eest vastutav minister.
 

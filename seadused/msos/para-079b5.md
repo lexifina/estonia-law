@@ -8,4 +8,4 @@
 
 (4) Kui Veeteede Ameti otsus ei rahulda reederit või tema esindajat, on tal õigus esitada kaebus halduskohtule.
 
-(5) Kui reederi esitatud vaide tulemusena tunnistatakse kehtetuks laeva kinnipidamise ettekirjutus või sadamasse sisenemise keelu otsus või muudetakse seda, siis teeb Veeteede Amet viivitamata asjakohase muudatuse THETIS-es ja teavitab sellest 24 tunni jooksul Euroopa Komisjoni.
+(5) Kui reederi esitatud vaide tulemusena tunnistatakse kehtetuks laeva kinnipidamise ettekirjutus või sadamasse sisenemise keelu otsus või muudetakse seda, teeb Veeteede Amet viivitamata asjakohase muudatuse laevakontrolli andmebaasis ja teabesüsteemis ning teavitab sellest 24 tunni jooksul Euroopa Komisjoni.

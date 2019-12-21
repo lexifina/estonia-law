@@ -24,6 +24,10 @@
 
 - 9) laeva lootsimisega seonduv teave;
 
+- 9¹) käesoleva seaduse § 31 lõikes 1 nimetatud reisilaeval viibivate isikute nimekiri;
+
+- 9²) käesoleva seaduse § 31 lõikes 5 nimetatud reisilaeval viibivate isikute arv ja teave isikute kohta, kes on teatanud vajadusest erihoolduse või -abi järele hädaolukorras;
+
 - 10) muu meretranspordiga seonduv teave.
 
 (4) [Kehtetu]
@@ -34,6 +38,6 @@
 
 (7) [Kehtetu]
 
-(8) Elektroonilisse mereinfosüsteemi kogutud andmeid säilitatakse kooskõlas nende kogumise eesmärkidega, kuid mitte kauem kui seitse aastat.
+(8) Elektroonilisse mereinfosüsteemi kogutud andmeid säilitatakse kooskõlas nende kogumise eesmärkidega õigusaktis sätestatud tähtaja lõpuni.
 
 (9) Elektroonilise mereinfosüsteemi asutab ja selle pidamise korra kehtestab valdkonna eest vastutav minister määrusega.

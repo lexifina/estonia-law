@@ -52,7 +52,7 @@
 
 (18) Käesoleva seaduse § 35³ lõike 1 punkti 5 ei kohaldata enne 2004. aasta 1. maid Eestis kasutusele võetud väikelaevale.
 
-(19) Nõukogu direktiivi 96/98/EÜ laevavarustuse kohta (ELT L 46, 17.02.1997, lk 25–26) lisas A loetletud varustuse turustamise ja paigaldamise üleminekutähtaegade osas tuleb lähtuda nõukogu direktiivis 96/98/EÜ ja selle muudatustes sätestatud tähtaegadest ja nõuetest.
+(19) [Kehtetu]
 
 (20) Käesoleva seaduse § 20 lõiget 5⁸ ei kohaldata isikule, kes on lõpetanud mereõppeasutuse või on õppima asunud mereõppeasutusse enne 2011. aasta 1. jaanuari.
 
