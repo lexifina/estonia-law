@@ -2,7 +2,7 @@
 
 1. peatükk ÜLDSÄTTED
 
-2. peatükk KONSULAARAMETNIK
+2. peatükk KONSULAARAMETNIK JA KONSULAARSEKRETÄR
 
 3. peatükk AUKONSUL
 

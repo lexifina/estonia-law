@@ -52,7 +52,7 @@
 
 (4) Maakonnakeskuse kohaliku omavalitsuse üksus registreerib sünde ja surmi, kinnitab abielude sõlmimist ja lahutamist, muudab ja parandab perekonnaseisuandmeid, teeb andmehõivekandeid perekonnaseisuaktide, kohtulahendite, rahvusvahelise kaitse andmise otsuste ja välisriigi perekonnaseisudokumentide alusel, annab väljavõtteid perekonnaseisuandmetest ja ärakirju perekonnaseisudokumentidest, teeb nimeõiguslikke muudatusi kajastavaid kandeid ning seaduses sätestatud juhtudel muid perekonnaseisutoiminguid. Maakonnakeskuse kohaliku omavalitsuse üksus juhendab vaimulikke perekonnaseisutoimingute tegemise küsimustes.
 
-(5) Konsulaarametnik teeb kandeid välisriigi perekonnaseisudokumentide alusel ja annab väljavõtteid perekonnaseisuandmetest.
+(5) Eesti välisesindus teeb kandeid välisriigi perekonnaseisudokumentide alusel ja annab väljavõtteid perekonnaseisuandmetest.
 
 (6) Siseministeerium juhendab perekonnaseisuasutusi perekonnaseisutoimingute tegemise küsimustes, muudab ja parandab perekonnaseisuandmeid, annab väljavõtteid ja ärakirju perekonnaseisudokumentidest, teeb andmehõivekandeid perekonnaseisudokumentide ja kohtulahendite alusel ning nimeõiguslikke muudatusi kajastavaid kandeid, säilitab Siseministeeriumile üleantud perekonnaseisudokumente, teeb surmakandeid käesoleva seaduse § 36¹ kohaselt ja seaduses sätestatud juhtudel muid perekonnaseisutoiminguid. Siseministeerium korraldab perekonnaseisuametnike koolitust ja eksamit ning lahendab perekonnaseisutoimingute tegemise kohta esitatud vaideid.
 

@@ -8,7 +8,7 @@
 
 - 3) konsulaarasutuse ülesandeid ja tegutsemise põhimõtteid;
 
-- 4) konsulaarametniku ja aukonsuli staatust ning nende õigusi ja kohustusi konsulaarteenuse ja konsulaarabi osutamisel.
+- 4) konsulaarametniku, konsulaarsekretäri ja aukonsuli staatust ning nende õigusi ja kohustusi konsulaarteenuse ja konsulaarabi osutamisel.
 
 (2) Välismaalane käesoleva seaduse tähenduses on isik, kellel on kehtiv Eesti elamisluba või elamisõigus Eestis ning kellele on välja antud Eesti välismaalase pass isikut tõendavate dokumentide seaduse alusel.
 
