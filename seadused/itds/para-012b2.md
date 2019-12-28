@@ -6,4 +6,4 @@
 
 (2) Eestis vanglas kinni peetava isiku dokumendi võib väljastamiseks üle anda vangla direktori volitatud vanglatöötajale.
 
-(3) Kui Eesti kodanik viibib välisriigis kinnipidamisasutuses või hoolekandeasutuses või kui tema terviseseisund püsivalt ei võimalda tal dokumendi kättesaamiseks isiklikult pöörduda Eesti konsulaarametniku poole, võib isik või tema seaduslik esindaja kirjalikult taotleda Eesti konsulaarametnikult taotlejale dokumendi väljastamist tema viibimis- või elukohas.
+(3) Kui Eesti kodanik viibib välisriigis kinnipidamisasutuses või hoolekandeasutuses või kui tema terviseseisund püsivalt ei võimalda tal dokumendi kättesaamiseks isiklikult pöörduda Eesti välisesindusse, võib isik või tema seaduslik esindaja kirjalikult taotleda Eesti välisesinduselt taotlejale dokumendi väljastamist tema viibimis- või elukohas.

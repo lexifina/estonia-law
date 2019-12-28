@@ -10,4 +10,6 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud koolituse ja eksami korra ning perekonnaseisuametniku tunnistusele kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Käesoleva paragrahvi lõikeid 2 ja 3 ei kohaldata perekonnaseisutoiminguid tegevale konsulaarametnikule ja notarile. Abielu sõlmimise ning lahutamise kinnitamise pädevuse saamiseks peab notar läbima atesteerimise perekonnaõiguse, nimeõiguse ja perekonnaseisutoimingute tegemise õiguslike aluste ning infotehnoloogilise korralduse tundmise kohta. Notari atesteerimise korraldab Notarite Koda Vabariigi Valitsuse kehtestatud korras.
+(5) Käesoleva paragrahvi lõikeid 2 ja 3 ei kohaldata perekonnaseisutoiminguid tegevale notarile. Abielu sõlmimise ning lahutamise kinnitamise pädevuse saamiseks peab notar läbima atesteerimise perekonnaõiguse, nimeõiguse ja perekonnaseisutoimingute tegemise õiguslike aluste ning infotehnoloogilise korralduse tundmise kohta. Notari atesteerimise korraldab Notarite Koda Vabariigi Valitsuse kehtestatud korras.
+
+(6) Käesoleva paragrahvi lõikeid 1, 2 ja 3 ei kohaldata perekonnaseisutoiminguid tegevale Eesti välisesindusele.
