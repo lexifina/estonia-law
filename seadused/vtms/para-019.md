@@ -16,6 +16,12 @@
 
 - 7) vaidlustada kohtuvälise menetleja või kohtu menetlustoiming või lahend käesolevas seadustikus sätestatud korras.
 
+(1¹) Alaealisel menetlusalusel isikul on väärteomenetluses kriminaalmenetluses alaealisele kahtlustatavale või süüdistatavale ettenähtud õigused:
+
+- 1) kui ta on vastavalt käesoleva seadustiku § 44 lõikele 1 kinni peetud;
+
+- 2) kohtumenetluses.
+
 (2) Menetlusalusel isikul on õigus kaitsjaga ühendust võtta alates tema kinnipidamisest või muu esimese menetlustoimingu tegemisest. Menetleja peab isiku kinnipidamisel või muu esimese menetlustoimingu tegemisel võimaldama menetlusalusel isikul kasutada temal olemasolevaid sidevahendeid kaitsjaga ühenduse võtmiseks. Kaitsja võib osaleda kaitstava menetlusaluse isiku suhtes läbiviidava menetlustoimingu tegemisel, kuid tema mitteilmumine ei peata menetlustoimingu tegemist.
 
 (3) Kaitsja osavõtt alates kohtumenetlusest on kohustuslik, kui menetlusalune isik on 14- kuni 18-aastane või ta ei ole psüühikahäire tõttu ise suuteline end esindama.

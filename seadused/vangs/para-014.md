@@ -2,6 +2,8 @@
 
 (1) Vanglasse saabumisel kuuluvad kinnipeetav ja tema isiklikud asjad läbiotsimisele. Kinnipeetava läbiotsimise viib läbi kinnipeetavaga samast soost vanglaametnik. Kinnipeetav on kohustatud läbima tervisekontrolli, mida teeb arst.
 
+(1¹) Alaealisest kahtlustatavast kinnipeetu tervisekontrolli eesmärk on hinnata eelkõige tema üldist vaimset ja füüsilist seisundit. Kontrolli järeldused tehakse teatavaks menetlejale. Kui ilmnevad uued asjaolud, tehakse täiendav kontroll.
+
 (2) Hiljemalt vanglasse saabumisele järgneval päeval kohtub kinnipeetav vanglateenistuse ametnikuga, kes selgitab kinnipeetavale tema õigusi ja kohustusi. Kinnipeetavale antakse kirjalik teave vangistuse täideviimist reguleerivate seaduste, vangla sisekorraeeskirjade ja kaebuste esitamise kohta.
 
 (3) Kinnipeetav paigutatakse vastuvõtuosakonda. Vastuvõtuosakonnas tehakse kindlaks kinnipeetava eluloolised andmed, määratletakse tema sotsiaalpsühholoogiline prognoos ja selgitatakse välja muud andmed, mis on vajalikud kinnipeetava individuaalse täitmiskava koostamiseks vastavalt käesoleva seaduse §-le 16.
