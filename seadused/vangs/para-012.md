@@ -18,4 +18,4 @@
 
 (4) Avavanglas arvestatakse käesoleva paragrahvi lõikes 1 sätestatut kinnipeetavate jaotamisel kohtlemisgruppidesse.
 
-(5) Käesoleva paragrahvi lõikes 1 nimetatud eraldihoidmise printsiipidest võib teha erandeid, kui see on vajalik seoses õppimise, töötamise või muu tegevusega.
+(5) Käesoleva paragrahvi lõikes 1 nimetatud eraldihoidmise printsiipidest võib teha erandeid, kui see on vajalik seoses õppimise, töötamise või muu tegevusega või kui alaealise eraldamine täiskasvanutest on vastuolus alaealise huvidega.
