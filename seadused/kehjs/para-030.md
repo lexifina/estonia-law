@@ -8,7 +8,7 @@
 
 (4) Kui mõjutatav riik pärast käesoleva paragrahvi lõikes 3 nimetatud teabe saamist teatab oma soovist osaleda keskkonnamõju hindamises, saadetakse mõjutatavale riigile, kui seda ei ole eelnevalt tehtud:
 
-- 1) tegevusloa taotlus;
+- 1) tegevusloa taotluse või käesoleva seaduse § 26¹ lõikes 1 nimetatud keskkonnamõju hindamise algatamise taotluse koopia;
 
 - 2) andmed otsustaja kohta, märkides, kelle poole on võimalik pöörduda küsimuste ja märkuste korral;
 
