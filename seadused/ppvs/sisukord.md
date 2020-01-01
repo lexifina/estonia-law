@@ -84,6 +84,8 @@
 
 - 1. jagu Üldsätted
 
+- 1¹. jagu Politseiametniku pensionikindlustus
+
 - 2. jagu Piirivalveteenistuse seaduse alusel teenivate piirivalveametnike üleminek politsei ja piirivalve seaduse järgsesse politseiteenistusse
 
 - 3. jagu Politseiteenistuse seaduse alusel teenivate politseiametnike üleminek politsei ja piirivalve seaduse järgsesse politseiteenistusse
