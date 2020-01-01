@@ -10,6 +10,8 @@
 
 (5) Puudega lapse toetust makstakse järgmistes suurustes:
 
-- 1) keskmise puudega lapsele – 270 protsenti sotsiaaltoetuste määrast;
+- 1) keskmise puudega lapsele – 540 protsenti sotsiaaltoetuste määrast;
 
-- 2) raske ja sügava puudega lapsele – 315 protsenti sotsiaaltoetuste määrast.
+- 2) raske puudega lapsele – 630 protsenti sotsiaaltoetuste määrast;
+
+- 3) sügava puudega lapsele – 945 protsenti sotsiaaltoetuste määrast.
