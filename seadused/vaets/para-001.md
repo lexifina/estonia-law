@@ -17,3 +17,5 @@
 (5) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (6) «EÜ VÄETIS» märgistusega väetisele ja selle käitlemisele kohaldatakse käesolevat seadust ning Euroopa Parlamendi ja EL Nõukogu määrust 2003/2003/EÜ väetiste kohta (ELT L 304, 21.11.2003, lk 1–194).
+
+(7) Kemikaali sisaldavale väetisele kohaldatakse käesoleva seaduse nõudeid, arvestades kemikaaliseaduses sätestatut.
