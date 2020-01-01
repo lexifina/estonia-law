@@ -1,4 +1,4 @@
-# § 114. Käesoleva seaduse §-de 100, 101 ja 106 rakendamine piirivalveteenistuse seaduse alusel teenistuses olnud ametnike suhtes
+# § 114. Käesoleva seaduse §-de 111¹–111³ rakendamine piirivalveteenistuse seaduse alusel teenistuses olnud ametnike suhtes
 
 (1) Käesolevas seaduses sätestatud väljateenitud aastate pensionile tekib 55-aastaselt õigus politseiametnikul:
 

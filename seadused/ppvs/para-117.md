@@ -1,4 +1,4 @@
-# § 117. Käesoleva seaduse §-de 100, 101, 102, 106 ja 107 rakendamine politseiteenistuse seaduse alusel teenistuses olnud ametnike suhtes
+# § 117. Käesoleva seaduse §-de 111¹–111³ rakendamine politseiteenistuse seaduse alusel teenistuses olnud ametnike suhtes
 
 (1) Käesolevas seaduses sätestatud väljateenitud aastate pensionile tekib 50-aastaselt õigus politseiametnikul:
 
