@@ -34,11 +34,11 @@
 
 - 4) juriidilisest isikust teenusepakkuja juhtorgani liikme ja prokuristi nimi, isikukood, selle puudumise korral sünniaeg, sünnikoht ning elukoha aadress, kui teenusepakkuja ei ole Eesti äriregistris registreeritud ettevõtja;
 
-- 5) käesoleva seaduse §-de 14 ja 15 kohaselt koostatud protseduurireeglid ja sisekontrollieeskirjad ning rahvusvahelise sanktsiooni seaduse §-s 6 loetletud erikohustustega isikute puhul rahvusvahelise sanktsiooni seaduse § 12 lõike 6 kohaselt koostatud protseduurireeglid ja nende täitmise kontrollimise kord;
+- 5) käesoleva seaduse §-de 14 ja 15 kohaselt koostatud protseduurireeglid ja sisekontrollieeskirjad ning rahvusvahelise sanktsiooni seaduse §-s 20 loetletud erikohustustega isikute puhul rahvusvahelise sanktsiooni seaduse § 23 kohaselt koostatud protseduurireeglid ja nende täitmise kontrollimise kord;
 
 - 6) käesoleva seaduse § 17 kohaselt määratud kontaktisiku nimi, isikukood, selle puudumise korral sünniaeg, sünnikoht, kodakondsus, elukoha aadress, ametikoht ja kontaktandmed;
 
-- 7) vastavalt rahvusvahelise sanktsiooni seaduse § 12 lõikele 6 ettevõtja määratud rahvusvahelise finantssanktsiooni rakendamise eest vastutava isiku nimi, isikukood, selle puudumise korral sünniaeg, sünnikoht, kodakondsus, elukoha aadress, ametikoht ja kontaktandmed;
+- 7) vastavalt rahvusvahelise sanktsiooni seaduse § 20 lõikele 3 ettevõtja määratud rahvusvahelise finantssanktsiooni rakendamise eest vastutava isiku nimi, isikukood, selle puudumise korral sünniaeg, sünnikoht, kodakondsus, elukoha aadress, ametikoht ja kontaktandmed;
 
 - 8) kui ettevõtja, tema juhtorgani liige, prokurist, tegelik kasusaaja või omanik on välisriigi kodanik, välisriigis asutatud teenusepakkuja või kui ettevõtja on välisriigi teenusepakkuja, siis tema päritoluriigi karistusregistri tõend või pädeva kohtu- või haldusorgani väljastatud samaväärne dokument, mis tõendab karistuse puudumist riigivõimuvastase või rahapesualase süüteo või muu tahtlikult toimepandud kuriteo eest, mille väljastamisest ei ole möödunud rohkem kui kolm kuud ning mis on notariaalselt või sellega võrdsustatud korras kinnitatud ja legaliseeritud või kinnitatud legaliseerimist asendava tunnistusega (apostilliga), kui välislepingust ei tulene teisiti.
 

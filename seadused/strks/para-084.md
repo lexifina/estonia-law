@@ -10,4 +10,4 @@
 
 - 4) Politsei- ja Piirivalveamet.
 
-(2) Kaitsepolitseiamet ning Maksu- ja Tolliamet teavitavad avastatud strateegilise kaubaga seotud õigusrikkumisest ning rahvusvahelise sanktsiooni rikkumisest viivitamata komisjoni.
+(2) Kaitsepolitseiamet ning Maksu- ja Tolliamet teavitavad avastatud strateegilise kaubaga seotud õigusrikkumisest ning rahvusvahelise või Vabariigi Valitsuse sanktsiooni rikkumisest viivitamata komisjoni.
