@@ -10,4 +10,4 @@
 
 (3) Kui käitleja soovib väetise valmistamisel kasutada senisest erinevat tooret või tootmistehnoloogiat või kui ilmnevad asjaolud, mis võivad mõjutada väetise koostise nõuetekohasust, teavitab väetise käitleja sellest viivitamata kirjalikult Põllumajandusametit, kes otsustab senisest erineva toorme või tootmistehnoloogia kasutamise lubamise või keelamise käitlejalt kirjaliku teate saamisest arvates 30 päeva jooksul.
 
-(4) «EÜ VÄETIS» märgistusega väetise käitlemise alustamisest teavitab käitleja Põllumajandusametit kirjalikult viie tööpäeva jooksul käitlemise alustamisest arvates.
+(4) [Kehtetu]
