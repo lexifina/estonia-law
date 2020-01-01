@@ -6,9 +6,15 @@
 
 - 1) tööstusheite seaduse kohaselt keskkonnakompleksluba eeldavate käitiste käitamine;
 
-- 2) jäätmeseaduse kohaselt jäätmeluba või ohtlike jäätmete käitluslitsentsi nõudvad tegevused ning tegevused, mille puhul on ette nähtud registreerimine;
+- 2) [Kehtetu]
 
-- 3) veeseaduse kohaselt veeluba nõudvad tegevused;
+- 2¹) keskkonnaseadustiku üldosa seaduse § 41 lõike 1 punktides 1 ja 3 nimetatud keskkonnaluba nõudvad tegevused;
+
+- 2²) veeseaduse § 195 lõikes 2 nimetatud registreeritud veekeskkonnariskiga tegevused;
+
+- 2³) jäätmeseaduse § 98⁷ lõikes 2 nimetatud registreeritud jäätmekäitleja tegevused.
+
+- 3) [Kehtetu]
 
 - 4) kemikaaliseaduses sätestatud ohtlike kemikaalide, taimekaitseseaduses sätestatud taimekaitsevahendite ja biotsiidiseaduses sätestatud biotsiidide valmistamine, kasutamine, ladustamine, töötlemine, keskkonda viimine ja kohapeal teisaldamine;
 

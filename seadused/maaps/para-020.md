@@ -4,7 +4,7 @@
 
 (2) Geoloogilise uuringu käigus:
 
-- 1) selgitatakse looduslike lasundite, sealhulgas maavara lasumistingimused, koostis ja tehnoloogilised omadused ning määratakse uuritavate looduslike lasundite, sealhulgas maavara võimalikud kasutusalad;
+- 1) selgitatakse looduslike lasundite, sealhulgas maavara levik, lasumistingimused, koostis ja tehnoloogilised omadused ning määratakse uuritavate looduslike lasundite, sealhulgas maavara võimalikud kasutusalad;
 
 - 2) hinnatakse uuringuruumi ja selle ümbruse hüdroloogilisi ja hüdrogeoloogilisi tingimusi, nende võimalikku muutumist kaevandamise käigus ning määratakse kaevandamise mõjupiirkonna ulatus;
 

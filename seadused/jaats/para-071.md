@@ -14,7 +14,7 @@
 
 - 4) korraldatud jäätmeveoga hõlmamata jäätmete käitlemise nõuded;
 
-- 5) elanikelt kodumajapidamises tekkivate ohtlike jäätmete kogumise ja ohtlike jäätmete käitluslitsentsi omavale ettevõtjale üleandmise korra;
+- 5) elanikelt kodumajapidamises tekkivate ohtlike jäätmete kogumise ja ohtlike jäätmete käitlemiseks keskkonnakaitseluba omavale ettevõtjale üleandmise korra;
 
 - 6) kohaliku omavalitsuse üksuse territooriumil tervishoiu- ja veterinaarteenuse osutaja jäätmete käitlemise korra;
 

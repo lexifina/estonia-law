@@ -8,14 +8,8 @@
 
 - 3) loa omajal puudub jäätmeseaduse § 73 lõike 2 punkti 8 kohaselt jäätmehoidla käitamiseks nõutav jäätmeluba või keskkonnakompleksluba.
 
-(2) Lisaks keskkonnaseadustiku üldosa seaduse § 62 lõike 2 punktis 1 sätestatule võib kaevandamisloa andja kaevandamisloa kehtetuks tunnistada, kui esineb vähemalt üks järgmistest põhjustest:
+(2) Lisaks keskkonnaseadustiku üldosa seaduse § 62 lõikes 2 sätestatule võib kaevandamisloa andja kaevandamisloa kehtetuks tunnistada juhul, kui loa omaja ei ole mõjuva põhjuseta viie aasta jooksul loa andmisest arvates alustanud loaga määratud mäeeraldise piires kaevandamist.
 
-- 1) loa omaja ei ole mõjuva põhjuseta viie aasta jooksul loa andmisest arvates alustanud loaga määratud mäeeraldise piires kaevandamist;
-
-- 2) loa omaja ei täida loas või õigusaktis sätestatud nõudeid ja loa kehtetuks tunnistamist nõuab oluline avalik huvi;
-
-- 3) loa omajale on määratud rohkem kui üks karistus kuriteo või rohkem kui kaks karistust väärteo eest kaevandamise või kaevandamisjäätmete käitlemise valdkonnas ja nende andmed ei ole karistusregistrist kustutatud.
-
-(3) Käesoleva paragrahvi lõike 2 punkti 3 rakendamisel arvestatakse iga loaga seotud rikkumisi eraldi.
+(3) [Kehtetu]
 
 (4) Kaevandamisloa andja teavitab loa kehtetuks tunnistamisest mäeeraldise asukoha kohaliku omavalitsuse üksust, Maa-ametit, Keskkonnaministeeriumi, Keskkonnainspektsiooni ja Tarbijakaitse ja Tehnilise Järelevalve Ametit.

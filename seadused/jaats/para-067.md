@@ -4,7 +4,7 @@
 
 (2) Kohaliku omavalitsuse volikogu võib riigihangete seaduse §-s 43 sätestatud korras korraldatud jäätmeveo riigihanke korraldamisega seonduvate ülesannete täitmiseks volitada teist kohaliku omavalitsuse üksust, mittetulundusühingut või sihtasutust, mille liige vastav kohaliku omavalitsuse üksus on ning mille liikmeteks saavad vastavalt põhikirjale olla ainult kohaliku omavalitsuse üksused või kohaliku omavalitsuse üksuste liit.
 
-(3) Kohaliku omavalitsuse üksus koostab korraldatud jäätmeveo teenuste kontsessioonilepingu sõlmimiseks riigihanke alusdokumendid, lähtudes riigihangete seaduse § 37 lõikes 1 sätestatust ning arvestades käesolevas lõikes toodud erisusi. Korraldatud jäätmeveo teenuste kontsessioonilepingu riigihanke alusdokumentides määratakse muu hulgas järgmised tingimused:
+(3) Kohaliku omavalitsuse üksus koostab korraldatud jäätmeveo teenuste kontsessioonilepingu sõlmimiseks riigihanke alusdokumendid, lähtudes riigihangete seaduse § 77 lõikes 4 sätestatust ning arvestades käesolevas lõikes toodud erisusi. Korraldatud jäätmeveo teenuste kontsessioonilepingu riigihanke alusdokumentides määratakse muu hulgas järgmised tingimused:
 
 - 1) veopiirkond;
 

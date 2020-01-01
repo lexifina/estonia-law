@@ -56,7 +56,7 @@
 
   - 1. jaotis Üldsätted
 
-  - 2. jaotis Heitkoguse luba
+  - 2. jaotis Kauplemissüsteemi loa andmine, loa kehtivuse peatamine ja taastamine ning kauplemissüsteemi loa sisu
 
   - 3. jaotis Lubatud heitkoguse ühikutega kauplemise kord ja lubatud heitkoguse ühikute eraldamine
 

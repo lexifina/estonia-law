@@ -1,29 +1,19 @@
 # § 81. Jäätmeloa sisu
 
-(1) Jäätmeloas sisalduvad järgmised andmed:
+(1) [Kehtetu]
 
-- 1) käesoleva seaduse § 73 lõikes 2 ja §-s 75 nimetatud tegevus, mille jaoks luba antakse;
+(2) Lisaks keskkonnaseadustiku üldosa seaduse § 53 lõikes 1 sätestatule märgitakse jäätmeloas:
 
-- 2) loa omaja ärinimi ja registrikood või nimi ja isikukood;
+- 1) käideldavate jäätmete liigid ja kogused tonnides kalendriaasta jooksul;
 
-- 3) tegevuskoha või -kohtade täpne asukoht, vajaduse korral geograafiliste koordinaatidega;
+- 2) lubatud jäätmekäitlustoimingud ja nende kirjeldus;
 
-- 4) loa omaja ning kontaktisiku aadress ja kontaktandmed.
+- 3) tegevuse kohta esitatavad tehnilised ja keskkonnanõuded;
 
-(2) Jäätmeloaga määratakse:
+- 4) tegevuse alustamise ja lõpetamise aeg;
 
-- 1) käideldavate, samuti käesoleva seaduse §-s 75 nimetatud tegevuste ja jäätmekäitluse tulemusena tekkivate jäätmete liigid ja kogused, sealhulgas lubatud piirkogused, mida võib viia keskkonda;
+- 5) käitlusvõimsused jäätmekäitluskohas või -kohtades jäätmekäitlustoimingute ja -tehnoloogiate kaupa tonnides kalendriaasta jooksul;
 
-- 2) lubatud jäätmekäitlustoimingud;
+- 6) jäätmekäitluskohas jäätmete ladustamise maksimaalne kogus tonnides ja kuupmeetrites, lähtudes käitluskoha tehnilistest ja ruumilistest võimalustest ning jäätmete ladustusviisist;
 
-- 3) tegevusele esitatavad tehnilised ja keskkonnanõuded;
-
-- 4) tegevuse alustamisel ja lõpetamisel rakendatavad tervise- ja keskkonnakaitsemeetmed, sealhulgas jäätmekäitluskohtade järelhooldus;
-
-- 5) keskkonnaseirenõuded;
-
-- 6) tegevuse juures rakendatavad ohutusmeetmed ja õnnetuste tagajärgede leevendamise meetmed;
-
-- 7) jäätmete kõrvaldamiskoht või -kohad, kuhu jäätmed veetakse, kui jäätmeluba antakse jäätmete veoks;
-
-- 8) tegevuse alustamise ja lõpetamise aeg.
+- 7) jäätmete ladustamise korral jäätmete taaskasutamisele või kõrvaldamisele suunamise eeldatav aeg.

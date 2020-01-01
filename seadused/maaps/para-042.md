@@ -8,7 +8,9 @@
 
 - 1) valmistada mäeeraldis ette maavara looduslikust seisundist eemaldamiseks;
 
-- 2) eemaldada mäeeraldise teenindusmaal väljaspool mäeeraldise piire kivimit või setendit üksnes mullakaitsenõuete täitmiseks ning kraavide, settebasseinide ja teede rajamiseks;
+- 2) eemaldada mäeeraldise teenindusmaal väljaspool mäeeraldise piire kivimit või setendit üksnes korrastamistingimuste täitmiseks korrastamisprojektis määratud ulatuses, mullakaitsenõuete täitmiseks ning kraavide, settebasseinide, teede ja muude kaevandamiseks vajalike tehnorajatiste rajamiseks kaevandamisprojektis määratud mahus;
+
+- 2¹) rajada allmaakaevandamisel mäeeraldise lamamisse ja lasumisse veekõrvalduse, ventilatsiooni, elektrivarustuse ja kaevandamise ohutuse tagamiseks selliseid tehnorajatisi, mis teenindusmaaga mittekattuval alal ei ulatu lasumis pinnakatte setenditeni;
 
 - 3) eemaldada mäeeraldise piires maavara ning maavarana arvele võtmata kivimit ja setendit looduslikust seisundist;
 

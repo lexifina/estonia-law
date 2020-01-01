@@ -26,8 +26,8 @@
 
 - 3) jäätmete keskkonda viimisel jäätmete kõrvaldamiskohtade kaupa.
 
-(6²) Kui veeloas on sätestatud kohustus korraldada heitvees sisalduvate saasteainete seiret harvemini kui üks kord kvartalis, arvutatakse saastetasu selle aruandekvartali kohta, mil seiret ei teostata, viimaste saastetasu arvutamise aluseks olnud seiretulemuste alusel.
+(6²) Kui veeloas on sätestatud kohustus korraldada suublasse juhitavas vees sisalduvate saasteainete seiret harvemini kui üks kord kvartalis, arvutatakse saastetasu selle aruandekvartali kohta, mil seiret ei teostata, viimaste saastetasu arvutamise aluseks olnud seiretulemuste alusel.
 
-(6³) Kui veeloa omanik ei täida aruandekvartalis veeloa alusel määratud heitvees sisalduvate saasteainete seirekohustust ning kui aruandekvartalis ei ole võetud proove § 33¹ lõike 6 kohaselt, võib Keskkonnaamet § 34¹ lõikes 1 sätestatud alusel tasumisele kuuluva summa määramisel võtta aluseks viimased saastetasu arvutamise aluseks olnud seiretulemused.
+(6³) Kui veeloa omanik ei täida aruandekvartalis veeloa alusel määratud suublasse juhitavas vees sisalduvate saasteainete seirekohustust ning kui aruandekvartalis ei ole võetud proove § 33¹ lõike 6 kohaselt, võib Keskkonnaamet § 34¹ lõikes 1 sätestatud alusel tasumisele kuuluva summa määramisel võtta aluseks viimased saastetasu arvutamise aluseks olnud seiretulemused.
 
 (7) [Kehtetu]

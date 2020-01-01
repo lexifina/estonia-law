@@ -4,13 +4,13 @@
 
 (2) Kinnisasja omanik võib käesoleva paragrahvi lõikes 1 nimetatud õiguse anda ka kinnisasja kasutamise õigust omavale füüsilisele isikule.
 
-(3) Käesoleva paragrahvi lõike 1 alusel võetud maavara ning maavarana arvele võtmata kivimit ja setendit on sama isiku teisele kinnisasjale lubatud transportida ainult Keskkonnaameti loal.
+(3) [Kehtetu]
 
-(4) Loa saamiseks esitab kinnisasja omanik või kinnisasja kasutamise õigust omav isik Keskkonnaametile enne transportimist taotluse. Taotluses tuleb märkida transporditava maavara või maavarana arvele võtmata kivimi, setendi, vedeliku või gaasi ligikaudne kogus ja kvaliteet, milleks seda soovitakse kasutada, kavandatava veo aeg ning marsruut. Kinnisasja kasutamise õigust omav isik lisab taotlusele käesoleva paragrahvi lõikes 1 nimetatud õiguse saamist tõendava dokumendi.
+(4) [Kehtetu]
 
-(5) Keskkonnaamet otsustab loa andmise 14 päeva jooksul taotluse saamisest arvates. Kui Keskkonnaamet vajab taotluse esitajalt täiendavaid andmeid, pikeneb loa andmise tähtaeg andmete saamiseks kuluva aja võrra.
+(5) [Kehtetu]
 
-(6) Keskkonnaamet keeldub loa andmisest, kui maavara või maavarana arvele võtmata kivimi, setendi, vedeliku või gaasi kasutusotstarve ei vasta käesoleva paragrahvi lõikes 1 sätestatule või selle eemaldamisega looduslikust seisundist kaasneb või võib kaasneda keskkonnaoht või oluline keskkonnahäiring.
+(6) [Kehtetu]
 
 (7) Käesoleva paragrahvi lõike 1 alusel võetud maavara kohta esitab kinnisasja omanik või kinnisasja kasutamise õigust omav isik keskkonnaregistri maardlate nimistu volitatud töötlejale võetud maavara hinnangulise koguse andmed maavaraliikide kaupa.
 

@@ -12,4 +12,4 @@
 
 (3) Käesoleva paragrahvi lõikes 1 sätestatut ei rakendata nafta, naftasaaduste, mineraalõli ning tahke kütuse ja muu orgaanilise aine termilise töötlemise vedelsaaduste merevette väljutamisel. Sel juhul arvestatakse saastetasu käesoleva seaduse § 27 alusel.
 
-(4) Kui ilmastikutingimustest tingituna langeb reoveepuhasti heitvee temperatuur alla 12 kraadi, on reovees sisalduva üldlämmastiku vähendamiseks loodud tehnoloogilised võimalused piiratud, mistõttu ei rakendata käesoleva paragrahvi lõikes 1 sätestatut üldlämmastiku saastetasu arvutamisel.
+(4) Kui ilmastikutingimustest tingituna langeb suublasse juhitava vee temperatuur alla 12 kraadi, on üldlämmastiku vähendamiseks loodud tehnoloogilised võimalused piiratud, mistõttu ei rakendata käesoleva paragrahvi lõikes 1 sätestatut üldlämmastiku saastetasu arvutamisel.

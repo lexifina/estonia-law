@@ -22,21 +22,25 @@
 
 5. peatükk JÄÄTMEHOOLDUSE ARENDAMISE RAHASTAMINE
 
-6. peatükk JÄÄTMELUBA
+6. peatükk JÄÄTMELUBA JA JÄÄTMEKÄITLEJA REGISTREERIMINE
 
-- 1. jagu Üldsätted
+- 1. jagu Jäätmeluba
 
 - 2. jagu Jäätmeloa andmine, muutmine, peatamine ja kehtetuks tunnistamine ning jäätmeloa sisu
 
-- 3. jagu Jäätmeluba metallijäätmete kogumiseks ja veoks
+- 3. jagu Jäätmeluba metallijäätmete taaskasutamiseks ja kõrvaldamiseks
 
-- 4. jagu Jäätmeluba prügila ja jäätmehoidla käitamiseks
+- 4. jagu Jäätmeluba prügila ja jäätmehoidla käitamiseks ning järelhoolduseks
 
 - 5. jagu Jäätmeluba jäätmete põletamiseks
 
 - 6. jagu Jäätmeluba kohaliku omavalitsuse üksuse korraldatud jäätmeveoks
 
-- 7. jagu Jäätmeluba maavara rikastamisjäätmete tekitamiseks
+- 7. jagu Jäätmeluba jäätmete tekitamiseks maavara kaevandamisel ja rikastamisel
+
+- 8. jagu Keskkonnakaitseluba jäätmete ladustamiseks ning jäätmeluba ohtlike jäätmete taaskasutamiseks ja kõrvaldamiseks
+
+- 9. jagu Jäätmekäitleja registreerimine
 
 7. peatükk OHTLIKE JÄÄTMETE KÄITLUSLITSENTS
 

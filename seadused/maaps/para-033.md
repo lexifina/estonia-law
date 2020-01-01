@@ -1,19 +1,17 @@
-# § 33. Üldgeoloogilise uurimistöö loa ja uuringuloa saamise õigus
+# § 33. Uuringuloa saamise õigus
 
-(1) Riigile kuuluva maapõue osa geoloogiliseks uuringuks on uuringuloa saamise eesõigus selle maapõue osa üldgeoloogilise uurimistöö loa omajal üldgeoloogilise uurimistöö loa kehtivusajal ja kuni aasta pärast nimetatud loa kehtivuse lõppemist.
+(1) [Kehtetu]
 
-(2) Loa andja menetleb käesoleva paragrahvi lõikes 1 nimetatud isiku taotlust eelisjärjekorras teiste isikute taotluste ees, kui see on esitatud käesoleva paragrahvi lõikes 1 nimetatud eesõiguse kehtimise ajal.
+(2) [Kehtetu]
 
-(3) Maapõue osa kohta, mille uurimiseks on uuringuluba antud, ei anta maavara otsinguks üldgeoloogilise uurimistöö luba ega uuringuluba teisele isikule.
+(3) Sama maapõue osa kohta ei anta uuringuluba teisele isikule.
 
-(4) Maapõue osa kohta, mille uurimiseks on maavara otsinguks üldgeoloogilise uurimistöö luba antud, ei anta uuringuluba teisele isikule.
+(3¹) Maapõue selle osa kohta, mille kasutamiseks on teine isik juba esitanud kaevandamisloa taotluse või mille kasutamiseks on kaevandamisluba teisele isikule juba antud, ei anta uuringuluba.
 
-(5) Maapõue osa kohta, mille uurimiseks on maavara otsinguks üldgeoloogilise uurimistöö luba antud, võib anda maavara otsinguks üldgeoloogilise uurimistöö loa teisele isikule juhul, kui see ei piira oluliselt varem antud loast tulenevate õiguste või kohustuste teostamist.
+(4) [Kehtetu]
 
-(6) Loa andja tagastab sama või osaliselt kattuva maapõue osa kohta esitatud teise isiku üldgeoloogilise uurimistöö loa või uuringuloa taotluse seda läbi vaatamata:
+(5) [Kehtetu]
 
-- 1) käesoleva paragrahvi lõikes 1 sätestatud juhul, kui see on esitatud sama maavara otsingu üldgeoloogiliseks uurimistööks või uuringuks;
+(6) Käesoleva paragrahvi lõigetes 3 ja 3¹ sätestatud juhul tagastab loa andja sama või osaliselt kattuva maapõue osa kohta esitatud teise isiku uuringuloa taotluse seda läbi vaatamata.
 
-- 2) käesoleva paragrahvi lõigetes 3 ja 4 nimetatud juhul.
-
-(7) Kui käesoleva paragrahvi lõikes 1 nimetamata juhul esitatakse 30 päeva jooksul esimesena esitatud üldgeoloogilise uurimistöö loa või uuringuloa taotlusest avalikkuse teavitamisest arvates samale riigile kuuluvale maapõue osale teine üldgeoloogilise uurimistöö loa taotlus maavara otsingu eesmärgil või uuringuloa taotlus, ja esitatud taotlusi ei saa üheaegselt rahuldada, selgitatakse välja isik, kelle taotlust loa andja edasi menetleb, üldgeoloogilise uurimistöö loa või uuringuloa saamise õiguse enampakkumisel vastavalt käesoleva seaduse §-le 34.
+(7) Kui 30 päeva jooksul esimesena esitatud uuringuloa taotlusest avalikkuse teavitamisest arvates esitatakse samale riigile kuuluvale maapõue osale teine uuringuloa taotlus ja esitatud taotlusi ei saa ühel ajal rahuldada, selgitatakse välja isik, kelle taotlust loa andja edasi menetleb, uuringuloa saamise õiguse enampakkumisel käesoleva seaduse § 34 kohaselt.

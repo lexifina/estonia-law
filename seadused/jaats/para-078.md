@@ -1,29 +1,31 @@
 # § 78. Jäätmeloa taotlus
 
-Jäätmeloa taotlus peab sisaldama:
+(1) Lisaks keskkonnaseadustiku üldosa seaduse § 42 lõikes 1 sätestatule märgitakse jäätmeloa taotluses:
 
-- 1) haldusmenetluse seaduse § 14 lõikes 3 nimetatud andmeid;
+- 1) käideldavate jäätmete liigid ja kogused tonnides kalendriaasta jooksul;
 
-- 2) andmeid loa taotleja tegevuskoha ja põhitegevuse kohta;
+- 2) käitlusprotsessi tulemusena tekkivate jäätmete ning nende edasise käitlemise või üleandmise kirjeldus;
 
-- 3) andmeid jäätmeliikide ja -koguste ning jäätmete kavandatava liikumise, kogumise ja veo ning ladestamise ja vahetu keskkonda viimise kohta kalendriaasta jooksul;
+- 3) jäätmekäitlustoimingute ja -tehnoloogia iseloomustus;
 
-- 4) selgitust taotleja poolt kavandatava jäätmekäitluse kohta, tehnilise varustuse kirjeldust koos vajalike skeemide või joonistega, kui luba taotletakse käesoleva seaduse § 73 lõikes 2 nimetatud tegevuseks;
+- 4) jäätmekäitluskoha tehniliste üksuste kirjeldus koos asukohaandmetega;
 
-- 5) selgitust taotleja tootmistegevuse kohta koos jäätmete moodustumisega seotud toorme ning tehnoloogiaprotsesside iseloomustusega, tehnoloogia ja keskkonnakaitse seisukohalt põhjendatud arvutusi tekkivate ja keskkonda viidavate jäätmete koguste hindamiseks, tehnilise varustuse kirjeldust koos vajalike skeemide või joonistega, kui luba taotletakse käesoleva seaduse §-s 75 nimetatud tegevuseks;
+- 5) jäätmekäitluskoha aastased käitlusmahud ja ülesseatud käitlusvõimsused jäätmekäitlustoimingute ja -tehnoloogiate kaupa tonnides aastas;
 
-- 6) jäätmete koostise ning jäätmekäitlustoimingute ja -tehnoloogia iseloomustust;
+- 6) jäätmekäitluskohas maksimaalne jäätmete ladustamise kogus tonnides ja kuupmeetrites ning ladustatud jäätmete paiknemise kaardistus;
 
-- 7) jäätmekäitluskohtade kirjeldust;
+- 7) jäätmekäitluskohas jäätmete ladustamise korral jäätmete eeldatav taaskasutamisele või kõrvaldamisele suunamise aeg;
 
-- 8) andmeid isikute kohta, kellele jäätmed kavatsetakse üle anda, sealhulgas andmed jäätmeid ladestavate isikute kohta;
+- 8) jäätmetekke vältimiseks ja jäätmekoguste vähendamiseks rakendatavate meetmete kirjeldus;
 
-- 9) tegevuse juures rakendatavate ohutusmeetmete ja õnnetuse tagajärgede leevendamise meetmete kirjeldust;
+- 9) tegevuse alustamisel ja lõpetamisel rakendatavate tervise- ja keskkonnakaitsemeetmete kirjeldus, sealhulgas jäätmekäitluskohtade järelhoolduse kava;
 
-- 10) ettepanekuid jäätmekäitluskoha või jäätmete tekkekoha omaseireks;
+- 10) jäätmekäitluses rakendatavate tehnoloogiaprotsesside ja tehnilise varustatuse võrdlus parima võimaliku tehnikaga.
 
-- 11) jäätmete tekitamisel jäätmetekke vältimiseks ja jäätmekoguste vähendamiseks rakendatavate meetmete kava;
+(2) Kui jäätmeluba taotletakse probleemtoodetest tekkivate jäätmete käitlemiseks, tuleb taotluses esitada käesoleva seaduse § 26 lõike 3 alusel kehtestatud määruses sätestatud taaskasutamise ja ringlussevõtu sihtarvude täitmist tõendavad andmed koos asjakohaste dokumentidega. Andmeid ei pea esitama probleemtoodetest tekkivate jäätmete veo, ümberpakkimise ja ladustamise korral.
 
-- 12) tegevuse alustamisel ja lõpetamisel rakendatavate tervise- ja keskkonnakaitse meetmete kava, sealhulgas jäätmekäitluskohtade järelhoolduse kava;
+(3) Kui jäätmeluba taotletakse ohtlike jäätmete käitlemiseks või prügila või jäätmehoidla käitamiseks, esitab taotleja loa andjale taotletava tegevuse tehnilise ja keskkonnanõuetekohase toimimise eest vastutava füüsilise isiku tööülesandeid ja vastutust kirjeldavad ning pädevust tõendavad dokumendid.
 
-- 13) ohtlike jäätmete käitluslitsentsi koopiat, kui luba taotletakse ohtlike jäätmete käitlemiseks majandus- või kutsetegevuses.
+(4) Nõuded käesoleva paragrahvi lõikes 3 nimetatud vastutava isiku asjakohase koolituse ja pädevuse kohta kehtestab valdkonna eest vastutav minister määrusega.
+
+(5) Ohtlike jäätmete käitluse eest vastutava isikuna võib tegutseda ka välisriigis kutseoskused omandanud isik, kui tema kvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Keskkonnaamet.

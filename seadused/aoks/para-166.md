@@ -1,6 +1,6 @@
 # § 166. Seirekava ja aruandlus
 
-(1) Käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusalal tegutsev paikse heiteallika käitaja esitab koos heitkoguse loa taotlusega Keskkonnaametile seirekava, mis on koostatud vastavalt Euroopa Komisjoni määrusele (EL) nr 601/2012.
+(1) [Kehtetu]
 
 (2) Kui õhusõiduki käitaja alustab tegevust käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusalal, esitab ta Keskkonnaametile seirekava vastavalt Euroopa Komisjoni määrusele (EL) nr 601/2012. Õhusõiduki käitajate tonnkilomeetrite andmete seire toimub vastavalt direktiivi 2003/87/EÜ IV lisale.
 

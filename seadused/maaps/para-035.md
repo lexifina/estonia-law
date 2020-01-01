@@ -2,7 +2,7 @@
 
 (1) Üldgeoloogilise uurimistöö loa või uuringuloa andmisest keeldutakse, kui esineb vähemalt üks järgmistest alustest:
 
-- 1) puudub riigivara valitseja nõusolek;
+- 1) uuringuloa andmisel puudub riigivara valitseja nõusolek;
 
 - 2) uuringuruum või selle teenindusala asub riigikaitselise ehitise maa-alal või selle piiranguvööndis ja kavandatav tegevus võib ohustada riigikaitselist ehitist või riigikaitselisele ehitisele määratud või kavandatud ülesannete täitmist või riigikaitselise ehitise töövõimet;
 
@@ -12,15 +12,15 @@
 
 - 5) üldgeoloogilist uurimistööd või geoloogilist uuringut soovitakse teha alal, kus see on keelatud;
 
-- 6) luba taotletakse maapõue osa kohta, mille kasutamiseks on teine isik juba esitanud kaevandamisloa taotluse või mille kasutamiseks on kaevandamisluba teisele isikule juba antud;
+- 6) [Kehtetu]
 
-- 7) üldgeoloogilise uurimistöö luba taotletakse maapõue osa kohta, mille kasutamiseks on teisele isikule juba antud maavara otsinguks üldgeoloogilise uurimistöö luba ja taotletava loa andmine piiraks oluliselt varem antud loast tulenevate õiguste või kohustuste teostamist;
+- 7) [Kehtetu]
 
 - 8) ilmneb, et loa taotleja on teadlikult esitanud taotluses valeandmeid või võltsitud dokumente;
 
 - 9) loa andmine on vastuolus riigi huviga;
 
-- 10) kohaliku omavalitsuse üksus ei ole nõus maavara otsinguks üldgeoloogilise uurimistöö loa või uuringuloa andmisega;
+- 10) kohaliku omavalitsuse üksus ei ole nõus uuringuloa andmisega;
 
 - 11) tööd taotletava üldgeoloogilise uurimistöö loa või uuringuloa alusel võivad oluliselt ebasoodsalt mõjutada kaitstavat loodusobjekti ja seda ebasoodsat mõju ei saa muul viisil vältida kui loa andmisest keeldumisega.
 
@@ -32,6 +32,6 @@
 
 - 3) taotletava üldgeoloogilise uurimistöö loa või uuringuloa alusel tehtavad tööd võivad oluliselt ebasoodsalt mõjutada kultuuriväärtusega asja, mis on võetud muinsuskaitseseaduse alusel ajutise kaitse alla, ja seda ebasoodsat mõju ei saa muul viisil vältida kui loa andmisest keeldumisega.
 
-(3) Kui kohaliku omavalitsuse üksus ei ole nõus maavara otsinguks üldgeoloogilise uurimistöö loa või uuringuloa andmisega, võib loa andja taotleja ettepanekul taotleda loa andmise nõusolekut Vabariigi Valitsuselt. Vabariigi Valitsus annab loa andmiseks nõusoleku, kui selleks on ülekaalukas riigi huvi.
+(3) Kui kohaliku omavalitsuse üksus ei ole nõus uuringuloa andmisega, võib loa andja taotleja ettepanekul taotleda loa andmise nõusolekut Vabariigi Valitsuselt. Vabariigi Valitsus annab loa andmiseks nõusoleku, kui selleks on ülekaalukas riigi huvi.
 
 (4) Loa andja võib keelduda käesoleva paragrahvi lõikes 3 sätestatud Vabariigi Valitsuse nõusoleku taotlemisest, kui valdkonna eest vastutava ministri hinnangul loa andmiseks riigi huvi ilmselgelt puudub.

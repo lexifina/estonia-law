@@ -12,7 +12,7 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud saastetasu maksmise kohustus asendatakse keskkonnakaitsemeetmete rahastamise kohustusega saasteainete või jäätmeliikide puhul, mille kogust vähendatakse kavandatud keskkonnakaitsemeetmetega vähemalt 15 protsenti.
 
-(2¹) Käesoleva paragrahvi lõike 1 punkti 4 rakendamise korral võib kõikide heitvees sisalduvate veeloaga normeeritud saasteainete eest saastetasu maksmise kohustuse asendada kuni 50 protsendi ulatuses keskkonnakaitsemeetmete rahastamise kohustusega.
+(2¹) Käesoleva paragrahvi lõike 1 punkti 4 rakendamise korral võib kõikide suublasse juhitavas vees sisalduvate veeloaga normeeritud saasteainete eest saastetasu maksmise kohustuse asendada kuni 50 protsendi ulatuses keskkonnakaitsemeetmete rahastamise kohustusega.
 
 (3) Saastetasu asendamise alus on saastetasu maksja ja valdkonna eest vastutava ministri vahel sõlmitud saastetasu asendamise leping (edaspidi leping).
 

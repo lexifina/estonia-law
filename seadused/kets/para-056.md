@@ -1,6 +1,6 @@
 # § 56. Keskkonnakaitse valdkonna toetamine
 
-(1) Keskkonnaministeerium korraldab käesoleva seaduse § 4 lõike 3 alusel keskkonnakaitse valdkonna toetusprogrammi (edaspidi keskkonnaprogramm) elluviimist talle selleks otstarbeks riigieelarvest eraldatud vahenditest riigi sihtasutuse kaudu, mille asutajaõiguste teostajaks on Keskkonnaministeerium (edaspidi sihtasutus). Keskkonnaprogrammi elluviimiseks eraldab Keskkonnaministeerium aastas summa, mille suurus vastab vähemalt eelmisel aastal vee erikasutusõiguse tasudest riigieelarvesse laekunud rahalisele mahule.
+(1) Keskkonnaministeerium korraldab käesoleva seaduse § 4 lõike 3 alusel keskkonnakaitse valdkonna toetusprogrammi (edaspidi keskkonnaprogramm) elluviimist talle selleks otstarbeks riigieelarvest eraldatud vahenditest riigi sihtasutuse kaudu, mille asutajaõiguste teostajaks on Keskkonnaministeerium (edaspidi sihtasutus). Keskkonnaprogrammi elluviimiseks eraldab Keskkonnaministeerium aastas summa, mille suurus vastab vähemalt riigieelarve koostamisele eelnenud aastal vee erikasutusõiguse tasudest riigieelarvesse laekunud rahalisele mahule.
 
 (1¹) Käesoleva paragrahvi lõikes 1 nimetatud sihtasutuse nõukogu liikmetest neli on Riigikogu liikmed, kes nimetatakse Riigikogu otsusega Riigikogu keskkonnakomisjoni ettepanekul. Valdkonna eest vastutav minister on sihtasutuse nõukogu liige oma ametikoha järgselt. Teised sihtasutuse nõukogu liikmed nimetab asutajaõiguste teostaja, sealhulgas kolm liiget valdkonna eest vastutava ministri ettepanekul.
 

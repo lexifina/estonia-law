@@ -1,6 +1,6 @@
 # § 119. Kaevise loata võõrandamine ja kasutamine väljaspool kinnisasja
 
-(1) Ehitamisel, maaparandushoiutöödel, maaparandussüsteemi ehitamisel või põllumajandustöödel üle jääva kaevise Keskkonnaameti loata võõrandamise või väljaspool kinnisasja kasutamise eest –
+(1) Ehitamisel ja maaparandussüsteemi ehitamisel üle jääva kaevise Keskkonnaameti loata võõrandamise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

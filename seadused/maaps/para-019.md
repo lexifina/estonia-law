@@ -6,7 +6,7 @@
 
 - 1) geoloogiline kaardistamine;
 
-- 2) maavara otsing;
+- 2) [Kehtetu]
 
 - 3) geofüüsikaline uuring;
 
@@ -20,6 +20,6 @@
 
 - 1) geoloogilise kaardistamise nõuded;
 
-- 2) nõuded maavara otsingu kohta;
+- 2) [Kehtetu]
 
 - 3) üldgeoloogilise uurimistöö aruande sisu, esitamise ja läbivaatamise nõuded.
