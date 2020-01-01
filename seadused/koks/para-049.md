@@ -14,7 +14,7 @@
 
 (4³) Vallavanema või linnapea ja valitsuse palgalise liikme põhipuhkuse kestus on 35 kalendripäeva ning neile kohaldatakse töölepingu seaduse §-des 54 ja 59–71 sätestatud puhkuseregulatsiooni.
 
-(4⁴) Vallavanema või linnapea ja valitsuse liikme võib saata teenistuslähetusse volikogu kehtestatud korras. Vallavanema või linnapea ja valitsuse liikme lähetuskulud hüvitatakse avaliku teenistuse seaduses sätestatud tingimustel ja korras.
+(4⁴) Vallavanema või linnapea ja valitsuse liikme võib saata teenistuslähetusse volikogu kehtestatud tingimustel ja korras. Vallavanema või linnapea ja valitsuse liikme lähetuskulud hüvitatakse avaliku teenistuse seaduses sätestatud tingimustel ja korras.
 
 (4⁵) Kui vallavanema, linnapea või valitsuse liikme ametikohustuste täitmine on püsivalt takistatud töövõime vähenemise tõttu, võib volikogu ta ametist vabastada. Ametikohustuste täitmine on töövõime vähenemise tõttu püsivalt takistatud, kui vallavanem, linnapea või valitsuse liige ei saa oma ametikohustusi täita töövõimetuslehe alusel üle nelja kuu järjest või üle viie kuu aasta jooksul.
 
