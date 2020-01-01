@@ -2,7 +2,7 @@
 
 (1) Lepinguriigi makseasutus või e-raha asutus, kes soovib Eestis asutada filiaali või osutada piiriüleseid teenuseid, teavitab sellest finantsjärelevalve asutust päritoluriigis. Koos teavitusega esitatakse vastavalt päritoluriigi õigusele Euroopa Parlamendi ja nõukogu direktiivi 2015/2366/EL artikli 28 lõikes 1 nimetatud andmed ja dokumendid.
 
-(2) Finantsinspektsioonil on õigus nõuda, et lepinguriigi makseasutus esitab temale käesoleva paragrahvi lõigetes 1, 7 ja 8 nimetatud võõrkeelsete andmete ja dokumentide vandetõlgi tehtud või notari kinnitatud eestikeelse tõlke.
+(2) Finantsinspektsioonil on õigus nõuda, et lepinguriigi makseasutus esitab temale käesoleva paragrahvi lõigetes 1, 7 ja 8 nimetatud võõrkeelsete andmete ja dokumentide vandetõlgi tehtud eestikeelse tõlke.
 
 (3) Kui päritoluriigi finantsjärelevalve asutus edastab käesoleva paragrahvi lõikes 1 nimetatud andmed ja dokumendid Finantsinspektsioonile, teavitab Finantsinspektsioon päritoluriigi finantsjärelevalve asutust nende kättesaamisest.
 

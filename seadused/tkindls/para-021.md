@@ -30,7 +30,7 @@
 
 - 2¹) tööandja maksejõuetuks tunnistamise korral käesoleva seaduse § 19 punkti 3 alusel ametlikult kinnitatud ärakiri pankrotiseaduse § 15 lõikes 4¹ või § 27 lõikes 4¹ nimetatud kohtumäärusest;
 
-- 3) tööandja maksejõuetuks tunnistamisel teises Euroopa Majanduspiirkonna lepinguriigis selle riigi pädeva asutuse otsuse ärakiri, mis on tõestatud otsuse tegemise riigi õiguse kohaselt, koos selle vandetõlgi tehtud või notari kinnitatud tõlkega eesti keelde.
+- 3) tööandja maksejõuetuks tunnistamisel teises Euroopa Majanduspiirkonna lepinguriigis selle riigi pädeva asutuse otsuse ärakiri, mis on tõestatud otsuse tegemise riigi õiguse kohaselt, koos selle vandetõlgi tehtud tõlkega eesti keelde.
 
 (3) Hüvitise avaldus loetakse vastuvõetuks päevast, millal töötukassale on saabunud avaldus koos nõuetekohaste dokumentidega.
 

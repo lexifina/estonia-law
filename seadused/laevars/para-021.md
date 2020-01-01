@@ -1,6 +1,6 @@
 # § 21. Teise riigi riigilipu kandmise loa taotlemine
 
-(1) Teise riigi riigilipu kandmise loa taotlemisel peab laeva omanik esitama järgmised eestikeelsed või vandetõlgi tehtud või notariaalselt kinnitatud eestikeelse tõlkega dokumendid:
+(1) Teise riigi riigilipu kandmise loa taotlemisel peab laeva omanik esitama järgmised eestikeelsed või vandetõlgi tehtud eestikeelse tõlkega dokumendid:
 
 - 1) laevaomaniku notariaalselt kinnitatud avaldus;
 

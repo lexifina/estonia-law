@@ -14,7 +14,7 @@
 
 - 6) lepinguriigis rakendatava investorikaitse skeemi kirjeldus.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud võõrkeelsed andmed ja dokumendid esitatakse koos vandetõlgi tehtud või notari kinnitatud eestikeelse tõlkega. Inspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada muus keeles.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud võõrkeelsed andmed ja dokumendid esitatakse koos vandetõlgi tehtud eestikeelse tõlkega. Inspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada muus keeles.
 
 (3) Inspektsioon teavitab käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide saamisest viivitamata lepinguriigi väärtpaberiturujärelevalve asutust.
 

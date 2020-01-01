@@ -2,7 +2,7 @@
 
 (1) Registripidajale esitatav avaldus ja avaldusele allakirjutamiseks antud volikiri peab olema notariaalselt kinnitatud.
 
-(2) Registripidajale esitatav allkirjanäidis peab olema notariaalselt kinnitatud ja võõrkeelse dokumendi eestikeelne tõlge peab olema vandetõlgi tehtud või notari kinnitatud. Ettevõtja või tema seadusjärgse esindaja allkirjanäidist ei pea esitama, kui sama isik on notari juuresolekul kirjutanud alla asjaomase kande tegemise avaldusele või seda sisaldavale asutamislepingule.
+(2) Registripidajale esitatav allkirjanäidis peab olema notariaalselt kinnitatud ja võõrkeelse dokumendi eestikeelne tõlge peab olema vandetõlgi tehtud. Ettevõtja või tema seadusjärgse esindaja allkirjanäidist ei pea esitama, kui sama isik on notari juuresolekul kirjutanud alla asjaomase kande tegemise avaldusele või seda sisaldavale asutamislepingule.
 
 (3) Notar peab tõestama:
 
