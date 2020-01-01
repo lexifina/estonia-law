@@ -6,11 +6,11 @@
 
 (3) [Kehtetu]
 
-(4) Nende söötade tariifse klassifikatsiooni, mille vabasse ringlusse suunamisel tasutakse ametliku kontrolli toimingute eest riigilõivu riigilõivuseaduse § 252 lõikes 3 sätestatud määrade järgi, määrab valdkonna eest vastutav minister.
+(4) [Kehtetu]
 
 (5) Veterinaar- ja Toiduamet on järelevalvekoostöö kontaktasutus Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 103 lõike 1 tähenduses.
 
-(6) Sööda käitleja tasub iga ettevõtte kohta, kus tegeletakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 5 lõikes 2 nimetatud tegevusega, riigilõivu ametlike kontrollide, sealhulgas järelevalvetoimingute tegemise eest riigilõivuseaduses sätestatud määra järgi. Riigilõivu ei pea tasuma sellise ettevõtte kohta, kus tegeletakse üksnes pakendatud sööda müügiga jaekaubanduse korras.
+(6) [Kehtetu]
 
 (7) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artiklis 115 nimetatud situatsiooniplaani koostamist koordineeriv asutus ning artikli 109 lõikes 2 nimetatud mitmeaastase kontrollikava eest vastutav asutus on Veterinaar- ja Toiduamet. Veterinaar- ja Toiduamet esitab mitmeaastase kontrollikava ning selle täitmise aruande Euroopa Komisjonile nimetatud määruse artikli 113 kohaselt.
 
