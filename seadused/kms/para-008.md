@@ -30,7 +30,9 @@
 
 - 12) kauba toimetamist Eestisse, kui see kaup oli toimetatud teise liikmesriiki ajutiselt kuni 24 kuuks eesmärgil, mis vastab imporditollimaksudest täieliku vabastusega ajutise impordi tolliprotseduuri rakendamise eesmärkidele;
 
-- 13) vallasasja toimetamist teisest liikmesriigist Eestisse, kui vallasasi oli Eestist toimetatud teise liikmesriiki ajutiselt tööks vallasasjaga.
+- 13) vallasasja toimetamist teisest liikmesriigist Eestisse, kui vallasasi oli Eestist toimetatud teise liikmesriiki ajutiselt tööks vallasasjaga;
+
+- 14) nõudmiseni varu toimetamist Eestisse.
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatud toimingu aluste äralangemise korral käsitatakse toimingut kauba ühendusesisese soetamisena vastavalt käesoleva paragrahvi lõikele 1 ning kaup loetakse ühendusesiseselt soetatuks aluse äralangemise päeval.
 
@@ -39,3 +41,7 @@
 - 1) käibemaks kauba ühendusesiseselt soetamiselt makstakse selles liikmesriigis, kuhu kaup toimetati, või
 
 - 2) ta oli edasimüüja kolmnurktehingus.
+
+(6) Kauba ühendusesisene soetamine on ka nõudmiseni varuna Eestisse toimetatud kauba soetamine.
+
+(7) Kui Eestisse toimetatud nõudmiseni varu ei võõrandata 12 kuu jooksul arvates kauba Eestisse saabumisest, loetakse see kaup ühendusesiseselt soetatuks 12 kuu möödumisele järgneval päeval vastavalt käesoleva paragrahvi lõikele 2, välja arvatud juhul, kui kaup on selle aja jooksul tagasi toimetatud liikmesriiki, kust kaup lähetati.

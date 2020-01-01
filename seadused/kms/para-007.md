@@ -6,7 +6,9 @@
 
 - 2) aktsiisikauba või uue transpordivahendi võõrandamine teise liikmesriigi isikule koos selle toimetamisega Eestist teise liikmesriiki;
 
-- 3) kauba toimetamine Eestist teise liikmesriiki oma seal toimuva ettevõtluse tarbeks, sealhulgas äriühingu ja tema teises liikmesriigis asuva püsiva tegevuskoha vaheline kauba üleandmine, välja arvatud käesoleva paragrahvi lõikes 2 nimetatud juhtudel.
+- 3) kauba toimetamine Eestist teise liikmesriiki oma seal toimuva ettevõtluse tarbeks, sealhulgas äriühingu ja tema teises liikmesriigis asuva püsiva tegevuskoha vaheline kauba üleandmine, välja arvatud käesoleva paragrahvi lõikes 2 nimetatud juhtudel;
+
+- 4) nõudmiseni varuna Eestist teise liikmesriiki toimetatud kauba võõrandamine.
 
 (2) Kauba ühendusesisese käibena ei käsitata:
 
@@ -30,8 +32,16 @@
 
 - 10) kauba toimetamist Eestist teise liikmesriiki, kui see kaup oli toimetatud Eestisse ajutiselt kuni 24 kuuks eesmärgil, mis vastab imporditollimaksudest täieliku vabastusega ajutise impordi tolliprotseduuri rakendamise eesmärkidele;
 
-- 11) vallasasja toimetamist Eestist teise liikmesriiki, kui see vallasasi oli toimetatud Eestisse ajutiselt tööks vallasasjaga.
+- 11) vallasasja toimetamist Eestist teise liikmesriiki, kui see vallasasi oli toimetatud Eestisse ajutiselt tööks vallasasjaga;
+
+- 12) nõudmiseni varu toimetamist Eestist teise liikmesriiki;
+
+- 13) nõudmiseni varu toimetamist Eestist teise liikmesriiki, kui seda ei võõrandatud 12 kuu jooksul arvates nõudmiseni varu teise liikmesriiki saabumisest ning kui see on nimetatud aja jooksul Eestisse tagasi toimetatud;
+
+- 14) nõudmiseni varu toimetamist Eestist teise liikmesriiki, kui selle soetaja asendatakse teise maksukohustuslasega 12 kuu jooksul arvates nõudmiseni varu teise liikmesriiki saabumisest.
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatud tehingu või toimingu aluse äralangemise korral käsitatakse tehingut kauba ühendusesisese käibena vastavalt käesoleva paragrahvi lõikele 1 ning kauba ühendusesisene käive loetakse tekkinuks aluse äralangemise päeval.
+
+(3¹) Kui Eestist teise liikmesriiki toimetatud nõudmiseni varu ei võõrandata 12 kuu jooksul arvates kauba teise liikmesriiki saabumisest, loetakse ühendusesisene käive tekkinuks 12 kuu möödumisele järgneval päeval vastavalt käesoleva paragrahvi lõike 1 punktile 3, välja arvatud sama paragrahvi lõike 2 punktis 13 ja lõikes 3 nimetatud juhtudel.
 
 (4) Kauba ühendusesisest käivet tõendatakse kauba võõrandamist ja kauba teise liikmesriiki toimetamist tõendavate dokumentidega.

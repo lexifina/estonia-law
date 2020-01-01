@@ -10,7 +10,9 @@
 
 - 4) pidama arvestust teisest liikmesriigist Eestisse temale toimetatud käesoleva seaduse § 8 lõike 3 punktis 3 nimetatud vallasasjade kohta nende identifitseerimist võimaldava täpsusega;
 
-- 5) pidama käesoleva seaduse § 11 lõikes 7 nimetatud korduskasutuspakendiga seotud tehingute arvestust ning säilitama korduskasutuspakendit puudutavat dokumentatsiooni vähemalt seitse aastat.
+- 5) pidama käesoleva seaduse § 11 lõikes 7 nimetatud korduskasutuspakendiga seotud tehingute arvestust ning säilitama korduskasutuspakendit puudutavat dokumentatsiooni vähemalt seitse aastat;
+
+- 6) pidama nõudmiseni varuga seotud tehingute ja toimingute arvestust, võttes arvesse käesoleva seaduse § 7 lõike 1 punktis 4 ja lõike 2 punktides 12–14 ning § 8 lõigetes 6 ja 7 sätestatut.
 
 (2) Maksukohustuslasena registreeritud investeeringukulla müüja on kohustatud pidama arvestust kõigi investeeringukullaga seotud tehingute ja investeeringukulla ostjate kohta ning säilitama iga tehingut käsitleva dokumentatsiooni viie aasta jooksul, alates tehingu toimumise päevast.
 
@@ -26,4 +28,4 @@
 
 (4) Maksukohustuslane või piiratud maksukohustuslane võib valida arvete säilitamise koha ja viisi tingimusel, et ta teeb arved või arvetel säilitatava informatsiooni maksuhalduri soovil ning juhul, kui arvel kajastatud tehingult või toimingult arvestatud käibemaksu summa kuulub tasumisele teises liikmesriigis, ka teise liikmesriigi pädeva asutuse soovil viivitamata kättesaadavaks.
 
-(5) Maksustatava ja maksuvaba käibe, arvestatud käibemaksu ning teiselt registreeritud maksukohustuslaselt saadud maksustatava käibe või ettevõtluses kasutatava käesoleva seaduse § 4 lõikes 2 nimetatud kauba või teenuse eest tasutava sisendkäibemaksu ning § 3 lõike 4 punktides 2–6 nimetatud saadud teenuse või soetatud kauba maksustatavalt väärtuselt arvestatud või imporditud kauba eest tasutud või tasumisele kuuluva sisendkäibemaksu kohta igapäevase arvestuse pidamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
+(5) Maksukohustuslase käibemaksu igapäevase arvestuse pidamise korra kehtestab valdkonna eest vastutav minister määrusega.

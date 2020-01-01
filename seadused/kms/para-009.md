@@ -23,3 +23,7 @@
 - 3) võõrandab võrgu kaudu edastatavat maagaasi või elektri-, soojus- või jahutusenergiat teise liikmesriigi edasimüüjale või muule isikule, kes Eestis seda kaupa ei kasuta.
 
 (3) Edasimüüja on käesoleva paragrahvi lõike 1 punkti 5 ja lõike 2 punkti 3 tähenduses ettevõtlusega tegelev isik, kes soetatud maagaasi või elektri-, soojus- või jahutusenergia peamiselt võõrandab ja kellel on nende kaupade oma tarbeks kasutamine väikese osatähtsusega.
+
+(4) Kui sama kaup võõrandatakse mitu korda järjest ja selle kauba toimetab maksukohustuslasest edasimüüja ühest liikmesriigist teise otse esimeselt kauba võõrandajalt tehingute ahela viimasele soetajale, käsitatakse tehingute ahelas kauba ühendusesisese käibena üksnes sellisele edasimüüjale kauba võõrandamist. Nimetatud edasimüüjal tekib kauba ühendusesisene soetus liikmesriigis, kuhu kaup toimetatakse. Sätet ei kohaldata käesoleva paragrahvi lõikes 5 nimetatud juhul.
+
+(5) Kui tehingute ahelas osalev edasimüüja, kes toimetab kauba ühest liikmesriigist teise tehingute ahela esimeselt võõrandajalt tehingute ahela viimasele soetajale, on kauba võõrandajale teatanud oma maksukohustuslasena registreerimise numbri kauba lähetamise liikmesriigis, käsitatakse tehingute ahelas kauba ühendusesisese käibena üksnes sellise edasimüüja poolt kauba võõrandamist. Nimetatud edasimüüjalt kauba soetajal tekib ühendusesisene soetus liikmesriigis, kuhu kaup toimetatakse.
