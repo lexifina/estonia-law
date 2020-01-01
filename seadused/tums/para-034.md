@@ -6,7 +6,7 @@ Ettevõtlustulust ei ole lubatud maha arvata:
 
 - 2) [Kehtetu]
 
-- 3) seaduse alusel määratud trahve ja sunniraha ning maksukorralduse seaduse alusel tasutud intresse;
+- 3) seaduse alusel määratud trahve ja sunniraha ning maksukorralduse seaduse alusel tasutud intresse, välja arvatud maksukorralduse seaduse § 111 alusel ajatatud maksuvõlalt tasutud intresse, kui maks ei ole määratud maksuotsusega;
 
 - 4) maksumaksjalt erikonfiskeeritud vara maksumust;
 
