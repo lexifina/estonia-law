@@ -18,6 +18,8 @@
 
 - 4) koostab kohtu kohtunike koolituskava eelnõu ja esitab selle kinnitamiseks kohtu kohtunike üldkogule, korraldab ja kontrollib selle täitmist ning esitab vähemalt kord aastas kohtu üldkogule ülevaate selle täitmisest;
 
+- 4¹) kinnitab kohtunike valvegraafiku;
+
 - 5) täidab muid seadusest ja kohtu kodukorrast tulenevaid ülesandeid.
 
 (4) Kohtu esimehe võib valdkonna eest vastutav minister enne tähtaja lõppemist vabastada:

@@ -29,3 +29,7 @@
 (5) Kohtunikule, kes täidab Eesti Euroopa Liidu Nõukogu eesistumisega seonduvaid teenistusülesandeid Eesti Euroopa Liidu Nõukogu eesistumisperioodil, makstakse lisatasu.
 
 (6) Kohtunikul, kes täidab tööülesandeid rahvusvahelise institutsiooni juures või kes osaleb eksperdina rahvusvahelises koostööprogrammis või muus rahvusvahelises koostöövormis, on õigus saada selle eest tasu.
+
+(7) Esimese astme kohtunikule makstakse lisatasu riigipühal ja nädalavahetusel valves oldud aja eest. Valveaja kestuseks loetakse kogu valveaja pikkus tundides. Lisatasu suurus ühe valveaja tunni eest on 10% kohtuniku töötunni tasust.
+
+(8) Valveaja eest makstava lisatasu arvestamise korra ja valveaja eest lisatasu maksmiseks ettenähtud kohtunike arvu kehtestab kooskõlastatult kohtute haldamise nõukojaga valdkonna eest vastutav minister määrusega.

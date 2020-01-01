@@ -22,8 +22,8 @@
 
 (1²) Kohtuniku teenistussuhe lõpeb tema surma korral.
 
-(1³) Ametist vabastamiseks käesoleva paragrahvi lõike 1 punktis 1 nimetatud alusel esitab kohtunik avalduse vähemalt kuus kuud enne soovitud vabastamise päeva. Kohtuniku avalduse alusel ja mõjuval põhjusel võib Riigikohtu esimees teha Vabariigi Presidendile või Riigikogule ettepaneku vabastada kohtunik ametist varem kui kuus kuud pärast avalduse esitamist.
+(1³) Ametist vabastamiseks käesoleva paragrahvi lõike 1 punktis 1 nimetatud alusel esitab kohtunik avalduse vähemalt kuus kuud enne soovitud vabastamise päeva. Kohtuniku avalduse alusel ja mõjuval põhjusel võib Riigikohtu esimees teha Vabariigi Presidendile või Riigikohtu üldkogule ettepaneku vabastada kohtunik ametist varem kui kuus kuud pärast avalduse esitamist.
 
 (2) Esimese ja teise astme kohtuniku vabastab ametist Vabariigi President Riigikohtu esimehe ettepanekul.
 
-(3) Riigikohtu esimehe vabastab ametist Riigikogu Vabariigi Presidendi ettepanekul, välja arvatud käesoleva seaduse § 27 lõikes 6 sätestatud juhul. Riigikohtu liikmed vabastab ametist Riigikogu Riigikohtu esimehe ettepanekul.
+(3) Riigikohtu esimehe vabastab ametist Riigikogu Vabariigi Presidendi ettepanekul, välja arvatud käesoleva seaduse § 27 lõikes 6 sätestatud juhul. Riigikohtu liikmed vabastab ametist Riigikogu Riigikohtu esimehe ettepanekul, välja arvatud käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud juhtudel, kui Riigikohtu liikmed vabastab ametist Riigikohtu üldkogu Riigikohtu esimehe ettepanekul.
