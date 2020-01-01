@@ -28,7 +28,9 @@
 
 - 12) [Kehtetu]
 
-- 13) rahvakohtunikule makstava tasu suuruse ja maksmise korra määramisel (§ 112 lõige 1).
+- 13) rahvakohtunikule makstava tasu suuruse ja maksmise korra määramisel (§ 112 lõige 1);
+
+- 14) kohtunikule valveaja eest makstava lisatasu arvestamise korra ja valveaja eest lisatasu maksmiseks ettenähtud kohtunike arvu määramisel (§ 76 lg 8).
 
 (2) Nõukoda annab eelneva seisukoha kohtute aastaeelarvete kujundamise ning muutmise põhimõtete kohta.
 
