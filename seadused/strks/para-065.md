@@ -6,7 +6,7 @@ Komisjon ei väljasta lõppkasutuse järelevalve dokumenti, kui:
 
 - 2) lõppkasutuse järelevalve dokumendi taotlemisel on teadvalt esitatud valeandmeid, võltsitud dokumente või komisjoni eest informatsiooni varjatud;
 
-- 3) taotleja või temaga seotud isik on lõppkasutuse järelevalve dokumendi väljastamise otsusele eelnenud viie aasta jooksul rikkunud rahvusvahelist sanktsiooni;
+- 3) taotleja või temaga seotud isik on lõppkasutuse järelevalve dokumendi väljastamise otsusele eelnenud viie aasta jooksul rikkunud rahvusvahelist või Vabariigi Valitsuse sanktsiooni;
 
 - 4) taotleja või temaga seotud isik on lõppkasutuse järelevalve dokumendi väljastamise otsusele eelnenud viie aasta jooksul rikkunud strateegilise kauba vedu või teenuseid käsitlevaid õigusakte või nende alusel tehtud ettekirjutusi;
 

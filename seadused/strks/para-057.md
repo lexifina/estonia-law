@@ -8,7 +8,7 @@ Komisjon otsustab sõjalise kauba registreeritud vahendaja andmekogust kustutami
 
 - 3) vahendaja ei täida strateegilise kauba vedu või teenuseid käsitlevaid õigusakte ega nende alusel tehtud ettekirjutusi;
 
-- 4) vahendaja rikub rahvusvahelist sanktsiooni;
+- 4) vahendaja rikub rahvusvahelist või Vabariigi Valitsuse sanktsiooni;
 
 - 5) juriidilisest isikust vahendaja lõpetatakse või füüsilisest isikust vahendaja sureb;
 

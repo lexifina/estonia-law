@@ -20,4 +20,4 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud aruande vormi kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Käesolevas paragrahvis sätestatut kohaldatakse ka kauba vedu, kaubaga seotud teenuse osutamist või tehingu tegemist käsitlevatele dokumentidele, kui sellise kauba veoks, kaubaga seotud teenuse osutamiseks või tehingu tegemiseks on väljastatud rahvusvahelise sanktsiooni seaduse § 10 lõike 2¹ alusel kaubaveoluba.
+(5) Käesolevas paragrahvis sätestatut kohaldatakse ka kauba vedu, kaubaga seotud teenuse osutamist või tehingu tegemist käsitlevatele dokumentidele, kui sellise kauba veoks, kaubaga seotud teenuse osutamiseks või tehingu tegemiseks on väljastatud rahvusvahelise sanktsiooni seaduse §-s 12 nimetatud kaubaveoluba.

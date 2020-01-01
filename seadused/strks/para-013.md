@@ -12,7 +12,7 @@
 
 - 4) kauba asukohariik ja asukoht, päritoluriik, lähteriik ja lõplik sihtriik ning nimetatud riikide ISO koodid;
 
-- 5) tollikäitlusviisi kood;
+- 5) tolliprotseduuri kood;
 
 - 6) kauba teekond lähteriigist kuni lõppkasutajani;
 

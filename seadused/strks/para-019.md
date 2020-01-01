@@ -22,7 +22,7 @@
 
 - 1) taotleja või temaga seotud isik on litsentsi andmise otsusele eelnenud viie aasta jooksul rikkunud strateegilise kauba vedu ning teenuse osutamist käsitlevaid õigusakte või ei ole täitnud nende alusel tehtud ettekirjutusi;
 
-- 2) taotleja või temaga seotud isik on litsentsi andmise otsusele eelnenud viie aasta jooksul rikkunud rahvusvahelist sanktsiooni;
+- 2) taotleja või temaga seotud isik on litsentsi andmise otsusele eelnenud viie aasta jooksul rikkunud rahvusvahelist või Vabariigi Valitsuse sanktsiooni;
 
 - 3) taotleja või temaga seotud isiku suhtes on alustatud strateegilise kaubaga, strateegilise kauba veo või teenuse osutamisega seotud süüteo menetlus;
 
@@ -38,7 +38,7 @@
 
 - 7²) taotleja ei ole täitnud teiste riikide isikute või ametiasutuste ees võetud lõppkasutuse või lõppkasutaja kohustusi või keeldub komisjonile asjakohase teabe esitamisest;
 
-- 7³) ei ole täidetud rahvusvahelist sanktsiooni kehtestavas või rakendavas õigusaktis ettenähtud tingimused;
+- 7³) ei ole täidetud rahvusvahelist või Vabariigi Valitsuse sanktsiooni kehtestavas või rakendavas õigusaktis ettenähtud tingimused;
 
 - 8) esinevad muud mõjuvad põhjused.
 
