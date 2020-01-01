@@ -131,3 +131,7 @@
 (59) Paragrahvi 35 alusel võib 2019. aasta ettevõtlustulu ületava kulude summa maha arvata kuni üheksa järgneva maksustamisperioodi ettevõtlustulust.
 
 (60) Paragrahvis 53 nimetatud mitteresident on kohustatud Maksu- ja Tolliametile deklareerima 2019. aasta 10. veebruariks esitatavas § 54 lõikes 2 nimetatud maksudeklaratsioonis püsiva tegevuskoha jaoks Eestisse toodud ja tagasi välja viimata vara 2018. aasta 31. detsembri seisuga.
+
+(61) Paragrahvides 49–52 sätestatud maksuarvestuselt §-s 52¹ sätestatud maksuarvestusele üleminekul või §-s 52¹ sätestatud maksuarvestuselt §-des 49–52 sätestatud maksuarvestusele üleminekul on residendist äriühing kohustatud deklareerima kõik §-des 49–52¹ sätestatud maksukohustuse suurust mõjutavad asjaolud.
+
+(62) Mitteresidendi, lepingulise investeerimisfondi fondivalitseja ja aktsiaseltsifondi 2019. aasta tulude deklareerimisel kohaldatakse kuni 2019. aasta 31. detsembrini kehtinud käesoleva seaduse § 44 lõikeid 3¹–5¹
