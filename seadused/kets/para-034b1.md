@@ -2,7 +2,7 @@
 
 (1) Lisaks maksukorralduse seaduse § 92 lõike 1 punktides 1 ja 2 sätestatule määrab Keskkonnaamet keskkonnatasu teatega tasumisele kuuluva summa:
 
-- 1) käesoleva seaduse § 9 lõikes 9 ja § 54 lõikes 2 sätestatud juhul;
+- 1) käesoleva seaduse § 9 lõikes 9 sätestatud juhul, välja arvatud pealmaakaevandamisel eemaldatava maavara katendi ja mäeeraldise teenindusmaalt looduslikust seisundist eemaldatava maavara ning maavarana arvele võtmata kivimi ja setendi võõrandamisel ning väljaspool mäeeraldist või mäeeraldise teenindusmaad tarbimisel, ja käesoleva seaduse § 54 lõikes 2 sätestatud juhul;
 
 - 2) [Kehtetu]
 

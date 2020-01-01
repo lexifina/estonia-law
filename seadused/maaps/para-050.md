@@ -1,8 +1,8 @@
 # § 50. Kaevandamisloa taotlus
 
-(1) Kaevandamisloa taotlus koosneb täidetud taotluse vormist, seletuskirjast ja graafilisest lisast.
+(1) Kaevandamisloa taotlus koosneb taotlusel esitatavatest andmetest, seletuskirjast ja graafilisest lisast.
 
-(2) Kaevandamisloa taotluse vormil märgitakse lisaks keskkonnaseadustiku üldosa seaduse § 42 lõike 1 punktis 4 nimetatud andmetele:
+(2) Kaevandamisloa taotlusel märgitakse lisaks keskkonnaseadustiku üldosa seaduse § 42 lõike 1 punktis 4 nimetatud andmetele:
 
 - 1) taotleja ja kaevandaja nimi ja isiku- või registrikood ning aadress ja kontaktandmed;
 
@@ -32,12 +32,12 @@
 
 (4) Kaevandamisloa taotluse graafiline lisa koosneb taotletava mäeeraldise plaanist, geoloogilistest läbilõigetest ja korrastatud maa plaanist.
 
-(5) Kaevandamisloa taotlusele lisatakse elektrooniliselt üldgeoloogilise uurimistöö aruanne või geoloogilise uuringu aruanne, kui see on olemas, milles esitatud ettepaneku alusel on tehtud otsus võtta arvele maavara, mille kaevandamiseks luba taotletakse.
+(5) Kaevandamisloa taotlusele lisatakse elektrooniliselt geoloogilise uuringu aruanne, kui see on olemas, milles esitatud ettepaneku alusel on tehtud otsus võtta arvele maavara, mille kaevandamiseks luba taotletakse.
 
 (6) Kui kaevandamise käigus tekib kaevandamisjäätmeid, mida ladustatakse mäeeraldise teenindusmaal, mis ei ole jäätmehoidla jäätmeseaduse § 35² tähenduses, tuleb taotlusele lisada kaevandamisjäätmekava. Jäätmekava koostamisel, esitamisel ja kinnitamisel lähtutakse jäätmeseaduse §-ga 42¹ kehtestatud nõuetest.
 
-(7) Kui kaevandamisluba taotletakse maavara otsinguks antud kehtiva üldgeoloogilise uurimistöö loa või uuringuloaga määratud uuringuruumi piires või vähem kui aasta möödumisel sellise loa kehtivuse lõppemisest ja taotleja ei ole selle loa omaja, peab kaevandamisloa taotleja esitama selle üldgeoloogilise uurimistöö loa või uuringuloa omaja nõusoleku.
+(7) Kui kaevandamisluba taotletakse kehtiva uuringuloaga määratud uuringuruumi piires või vähem kui aasta möödumisel loa kehtivuse lõppemisest ja taotleja ei ole selle loa omaja, peab kaevandamisloa taotleja esitama selle uuringuloa omaja nõusoleku.
 
 (8) Eraõigusliku isiku omandis oleva maavara korral, kui maavara ei kuulu kaevandamisloa taotlejale, tuleb kaevandamisloa taotluse menetluse käigus esitada kaevandamisloa andjale mäeeraldise ja mäeeraldise teenindusmaa asukoha kinnisasja omaniku nõusolek tema omandis oleva kinnisasja kasutamiseks.
 
-(9) Kaevandamisloa taotluse esitamise korra ning täpsustatud nõuded kaevandamisloa taotluse kohta kehtestab valdkonna eest vastutav minister määrusega.
+(9) [Kehtetu]

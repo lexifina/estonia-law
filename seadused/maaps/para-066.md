@@ -2,7 +2,7 @@
 
 (1) Lisaks keskkonnaseadustiku üldosa seaduse § 59 lõikes 1 sätestatule muudetakse kaevandamisluba, kui esineb vähemalt üks järgmistest põhjustest:
 
-- 1) loa omaja taotleb käesoleva seaduse § 56 lõike 1 punktis 1 või 2 nimetatud andmete muutmist;
+- 1) [Kehtetu]
 
 - 2) õnnetuse vältimiseks tuleb kasutada kaevandamisloaga määramata abinõusid;
 
@@ -26,7 +26,7 @@
 
 (3) Kaevandamisloa muutmine otsustatakse avatud menetluseta lisaks keskkonnaseadustiku üldosa seaduse § 59 lõikes 5 sätestatule:
 
-- 1) kui kaevandamisloa omaja taotleb käesoleva seaduse § 56 lõike 1 punktis 1 või 2 nimetatud andmete muutmist;
+- 1) [Kehtetu]
 
 - 2) käesoleva paragrahvi lõike 1 punktides 4 ja 5 sätestatud juhul või
 

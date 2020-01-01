@@ -26,12 +26,12 @@
 
 - 2) 1,5 korda, kui heitekoht asub linna, alevi või supelranna piirides või lähemal kui 200 meetrit kohaliku omavalitsuse otsusega määratud supelrannale või kui heitekoht on meri, piiriveekogu või lõheliste või karpkalaliste kudemis- või elupaigana kaitstav veekogu;
 
-- 3) 1,2 korda, kui heitvesi juhitakse merre süvamerelaskme kaudu.
+- 3) 1,2 korda, kui vett juhitakse merre süvamerelaskme kaudu.
 
 (2¹) Kui on võimalik rakendada samal ajal mitut käesoleva paragrahvi lõikes 2 nimetatud saastetasumäära suurendamise tegurit, siis rakendatakse neist kõige suuremat.
 
 (3) [Kehtetu]
 
-(4) Lisaks käesoleva paragrahvi lõikes 1 kehtestatud saastetasumääradele makstakse saastetasu, kui ärajuhitava heitvee pH on suurem kui 9,0 või väiksem kui 6,0 kuni 0,19 eurot igas kuupmeetris heitvees väärtust 9,0 ületava või väärtusest 6,0 väiksema pH ühikukümnendiku kohta.
+(4) Lisaks käesoleva paragrahvi lõikes 1 kehtestatud saastetasumääradele makstakse saastetasu, kui ärajuhitava vee pH on suurem kui 9,0 või väiksem kui 6,0 kuni 0,19 eurot igas kuupmeetris vees väärtust 9,0 ületava või väärtusest 6,0 väiksema pH ühikukümnendiku kohta.
 
-(5) Kui kõik saastetasu maksja väljalaskme heitvett iseloomustavad näitajad, välja arvatud käesoleva seaduse § 24 lõikes 4 sätestatud juhul üldlämmastik, on veeloaga määratud heitvee reostusnäitajate piirväärtustest väiksemad või nendega võrdsed ning vee erikasutaja on tähtpäevaks esitanud veeloa andjale veeseaduse § 195 lõikes 1 nimetatud aruande nõutud andmete ulatuses, vähendatakse käesoleva paragrahvi lõikes 1 kehtestatud saastetasumäärasid selle väljalaskme kohta kaks korda. Vähendamist ei kohaldata, kui veeloaga määratakse veeseaduse alusel kehtestatud piirväärtustest ajutiselt leebemad piirväärtused.
+(5) Kui väljalaskme kaudu suublasse juhitavat vett iseloomustavate näitajate väärtused, välja arvatud käesoleva seaduse § 24 lõikes 4 sätestatud juhul üldlämmastik, on veeloaga määratud reostusnäitajate piirväärtustest väiksemad või nendega võrdsed ja suublasse juhitavate saasteainete kogused vastavad veeloas sätestatule ning vee erikasutaja on tähtpäevaks esitanud veeloa andjale veeseaduse § 195 lõikes 1 nimetatud aruande nõutud andmete ulatuses, vähendatakse käesoleva paragrahvi lõikes 1 kehtestatud saastetasumäärasid selle väljalaskme või suublasse juhitavate saasteainete koguste kohta kaks korda. Vähendamist ei kohaldata, kui veeloaga määratakse veeseaduse alusel kehtestatud piirväärtustest ajutiselt leebemad piirväärtused.

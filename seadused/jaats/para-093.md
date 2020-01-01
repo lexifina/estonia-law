@@ -8,4 +8,4 @@ Lisaks käesoleva seaduse § 81 lõikes 2 sätestatule määratakse prügilaloag
 
 - 3) prügila kasutamist, keskkonnaseiret ning järelevalvet käsitlevad nõuded;
 
-- 4) loa taotleja kohustus vähemalt kord aastas loa andjale aru anda prügilasse vastuvõetud jäätmeliikide, nende koguste, keskkonnaseire tulemuste kohta ning loa andja teavitamise kord.
+- 4) loa taotleja kohustus vähemalt kord aastas määratud tähtpäevaks loa andjale aru anda prügilasse vastuvõetud jäätmeliikide, nende koguste ja keskkonnaseire tulemuste kohta ning loa andja teavitamise kord.

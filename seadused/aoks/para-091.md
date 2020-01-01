@@ -30,14 +30,6 @@
 
 (3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud andmed äkkheidete kestuse kohta esitatakse tegevuse korral, mis on nimetatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 166/2006, mis käsitleb Euroopa saasteainete heite- ja ülekanderegistri loomist ning millega muudetakse nõukogu direktiive 91/689/EMÜ ja 96/61/EÜ (ELT L 33, 04.02.2006, lk 1–17), I lisas.
 
-(4) Jäätmepõletus- või koospõletustehase õhusaasteloa taotlus peab lisaks käesoleva paragrahvi lõigetes 1 ja 2 nimetatud andmetele ja lisadele sisaldama järgmisi andmeid:
+(4) [Kehtetu]
 
-- 1) jäätmete põletamise aastane kogujõudlus;
-
-- 2) saasteainete sisalduse perioodilisel määramisel väljuvatest gaasidest proovivõtu ja mõõtmiste täpsustatud protseduurinõuded;
-
-- 3) põletatavate ohtlike jäätmete minimaalsed ja maksimaalsed massivood ajaühikus;
-
-- 4) ohtlike jäätmete minimaalne ja maksimaalne kütteväärtus.
-
-(5) Lubatud heitkoguste projekti sisu täpsustavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
+(5) [Kehtetu]

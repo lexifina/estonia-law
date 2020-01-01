@@ -1,12 +1,12 @@
 # § 28. Üldgeoloogilise uurimistöö loa ja uuringuloa taotlus
 
-(1) Üldgeoloogilise uurimistöö loa või uuringuloa taotlus koosneb täidetud taotluse vormist, seletuskirjast ja graafilisest lisast.
+(1) Üldgeoloogilise uurimistöö loa või uuringuloa taotlus koosneb taotlusel esitatavatest andmetest, seletuskirjast ja graafilisest lisast.
 
-(2) Üldgeoloogilise uurimistöö loa või uuringuloa taotluse vormil märgitakse:
+(2) Üldgeoloogilise uurimistöö loa või uuringuloa taotlusel märgitakse:
 
 - 1) loa taotleja ja üldgeoloogilise uurimistöö või geoloogilise uuringu teostaja ärinimi, registrikood ja aadress või nimi, isikukood ja aadress;
 
-- 2) andmed uuringuruumi ja uuringuruumi teenindusala kohta, maavara otsingu korral maavara oletatava koguse kohta;
+- 2) andmed uuringuruumi ja uuringuruumi teenindusala kohta, maavara otsingu ja uuringu korral maavara oletatava koguse kohta;
 
 - 3) kui uuringuruum asub maardlal, andmed maardla ja maavara kohta;
 
@@ -22,19 +22,19 @@
 
 - 4) lühikest ülevaadet uuringuruumi varasema uurituse kohta;
 
-- 5) maavara otsinguks tehtava üldgeoloogilise uurimistöö või geoloogilise uuringu korral andmeid uuritava maavara kohta;
+- 5) geoloogilise uuringu korral andmeid uuritava maavara kohta;
 
 - 6) andmeid kasutatavate uurimismeetodite kohta;
 
 - 7) andmeid üldgeoloogilise uurimistöö või geoloogilise uuringuga kaasneda võivate keskkonnahäiringute ja nende vähendamise meetmete kohta;
 
-- 8) põlevkivi, fosforiidi ja metallitoorme üldgeoloogilise uurimistööga või geoloogilise uuringuga kaasneva sotsiaal-majandusliku mõju analüüsi;
+- 8) põlevkivi, fosforiidi ja metallitoorme geoloogilise uuringuga kaasneva sotsiaal-majandusliku mõju analüüsi;
 
 - 9) töö ajakava;
 
-- 10) üldgeoloogilise uurimistöö loa või uuringuloa kättetoimetamise soovitavat viisi ja kättetoimetamiseks vajalikke kontaktandmeid;
+- 10) [Kehtetu]
 
-- 11) andmeid üldgeoloogilise uurimistöö või geoloogilise uuringu käigus tekkivate kaevandamisjäätmete kohta.
+- 11) andmeid geoloogilise uuringu käigus tekkivate kaevandamisjäätmete kohta.
 
 (4) Üldgeoloogilise uurimistöö loa või uuringuloa taotluse graafilisele lisale märgitakse:
 
@@ -44,6 +44,6 @@
 
 - 3) kehtivate uuringualade ja mäeeraldiste ning katastriüksuste piirid.
 
-(5) Kui üldgeoloogilise uurimistöö või geoloogilise uuringu käigus tekib kaevandamisjäätmeid ning jäätmeladustuskoht ei ole jäätmehoidla jäätmeseaduse § 35² tähenduses, tuleb üldgeoloogilise uurimistöö loa või uuringuloa taotlusele lisada kaevandamisjäätmekava. Jäätmekava koostamisel, esitamisel ja kinnitamisel lähtutakse jäätmeseaduse §-s 42¹ kehtestatud nõuetest.
+(5) Kui geoloogilise uuringu käigus tekib kaevandamisjäätmeid ning jäätmeladustuskoht ei ole jäätmehoidla jäätmeseaduse § 35² tähenduses, tuleb uuringuloa taotlusele lisada kaevandamisjäätmekava. Jäätmekava koostamisel, esitamisel ja kinnitamisel lähtutakse jäätmeseaduse §-s 42¹ kehtestatud nõuetest.
 
-(6) Üldgeoloogilise uurimistöö loa ja uuringuloa taotluse esitamise korra, taotluse vormi ning täpsustatud nõuded üldgeoloogilise uurimistöö loa ja uuringuloa taotluse kohta kehtestab valdkonna eest vastutav minister määrusega.
+(6) Üldgeoloogilise uurimistöö loa ja uuringuloa taotluse esitamise korra, taotluse andmekoosseisu ning täpsustatud nõuded üldgeoloogilise uurimistöö loa ja uuringuloa taotluse kohta kehtestab valdkonna eest vastutav minister määrusega.

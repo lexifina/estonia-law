@@ -16,15 +16,7 @@
 
 - 7) saasteainete heidete vähendamise tegevuskava koostamise ja rakendamise tingimused.
 
-(2) Jäätmepõletus- või koospõletustehase korral peab õhusaasteluba lisaks käesoleva paragrahvi lõikes 1 nimetatud andmetele sisaldama järgmisi andmeid:
-
-- 1) põletatavate jäätmete lubatud kogus tonnides või kilogrammides kalendriaasta ja ühe tunni kohta;
-
-- 2) saasteainete heite piirväärtused;
-
-- 3) saasteainete sisalduse perioodilise seire korral proovivõtu ja mõõtmise täpsustatud protseduurinõuded;
-
-- 4) puhastusseadmete ja mõõtmisseadmete tehniliselt vältimatute seisakute, häirete või rikete pikim kestus, mille vältel ei loeta saasteainete kohta tööstusheite seaduse või käesoleva seaduse § 105 lõike 3 alusel kehtestatud heite piirväärtusi ületatuks.
+(2) [Kehtetu]
 
 (3) Õhusaasteluba võib sisaldada käesolevas paragrahvis nimetamata, kuid käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud nõudeid või tööstusheite seaduses või selle alusel kehtestatud nõudeid.
 
@@ -32,6 +24,6 @@
 
 (5) Kui õhukvaliteedi piirkonna või linnastu kohta on koostatud käesoleva seaduse § 73 lõike 2 kohane õhukvaliteedi parandamise kava, arvestab õhusaasteloa või keskkonnakompleksloa andja heiteallika käitajale seiretingimuste määramisel selle kava nõuetega.
 
-(6) Õhusaasteloa lahutamatu osa on lubatud heitkoguste projekt. Lubatud heitkoguste projekti avalikustab õhusaasteloa või keskkonnakompleksloa andja oma veebilehel.
+(6) Õhusaasteloa lahutamatu osa on lubatud heitkoguste projekt. Lubatud heitkoguste projekti avalikustab õhusaasteloa või keskkonnakompleksloa andja keskkonnaotsuste infosüsteemis.
 
 (7) Käesoleva seaduse § 47 lõigete 1 ja 2 alusel kehtestatud õhukvaliteedi piir- või sihtväärtuse ületamise ohu korral võib õhusaasteloa või keskkonnakompleksloa andja loas sätestada täiendavad saasteaine pideva või pistelise seire nõuded.

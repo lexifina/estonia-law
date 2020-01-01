@@ -1,23 +1,25 @@
 # § 91. Prügila käitamiseks jäätmeloa taotlemine
 
-(1) Lisaks käesoleva seaduse §-s 78 nimetatud andmetele esitab prügila käitamiseks jäätmeloa (edaspidi prügilaloa) taotleja loa andjale:
+(1) Lisaks käesoleva seaduse §-s 78 nimetatud andmetele esitab prügila käitamiseks jäätmeloa (edaspidi prügilaluba) taotleja loa andjale:
 
-- 1) andmed ladestatavate jäätmete liikide ja koguste kohta;
+- 1) andmed ladestatavate jäätmete koguse kohta jäätmekoodide ja -liikide kaupa;
 
-- 2) andmed prügila kavandatud mahutavuse kohta;
+- 2) andmed prügila kavandatud mahutavuse kohta ruumala- ja massiühikutes;
 
 - 3) prügila asukoha kirjelduse, selle hüdrogeoloogilise ja geoloogilise iseloomustuse;
 
-- 4) taotleja kirjaliku tõenduse, et tal on tegutsemiseks vajaliku oskusega personal taotluses märgitud tegevusalal ning tema tegevus vastab keskkonnakaitse- ja tööohutusalastes õigusaktides kehtestatud nõuetele;
+- 4) Euroopa Majanduspiirkonnas asuva krediidi- või finantseerimisasutuse või kindlustusandja garantiid või finantstagatist tõendava dokumendi;
 
-- 5) kindlustuslepingu või loa andja aktsepteeritud Eesti või rahvusvahelise krediidi- või finantseerimisasutuse kirjaliku kinnituse rahalise tagatise olemasolu kohta;
+- 5) prügila töö korraldamisel õnnetuste vältimiseks ja nende kahjulike tagajärgede piiramiseks rakendatavate meetmete kirjeldused;
 
-- 6) taotleja maakasutuse õiguslikku alust tõendavad dokumendid;
+- 6) andmed kavandatava prügila liigi kohta;
 
-- 7) personali vastavat väljaõpet tõendavad dokumendid või nende kinnitatud koopiad;
+- 7) prügila sulgemise ja järelhoolduse kava;
 
-- 8) prügila töö korraldamisel rakendatavad meetmed õnnetuste vältimiseks ja nende kahjulike tagajärgede piiramiseks.
+- 8) käitamis-, seire- ja kontrollitoimingute kava;
 
-(1¹) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud kindlustusleping või rahaline tagatis peab kehtima kogu prügila kasutamise, sulgemise ja järelhoolduse ajal, et tagada käitaja suutlikkus täita oma ülesandeid.
+- 9) saastamise vältimiseks ja vähendamiseks kavandatavate meetmete kirjelduse.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud nõuet võib Keskkonnaameti nõusolekul mitte rakendada püsijäätmeprügila korral.
+(1¹) Käesoleva paragrahvi lõike 1 punktis 4 nimetatud krediidi- või finantseerimisasutuse või kindlustusandja garantii ja finantstagatis peavad kehtima kogu prügila kasutamise, sulgemise ja järelhoolduse ajal, et tagada käitaja suutlikkus täita oma ülesandeid.
+
+(2) Käesoleva paragrahvi lõike 1 punktis 4 nimetatud nõuet võib Keskkonnaameti nõusolekul mitte rakendada püsijäätmeprügila korral.

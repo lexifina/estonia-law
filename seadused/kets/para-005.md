@@ -6,21 +6,23 @@
 
 - 1) [Kehtetu]
 
-- 2) maavara kaevandamise luba ning kaevise või katendi ja mäeeraldise teenindusmaalt looduslikust seisundist eemaldatava maavara või maavarana arvele võtmata kivimi või setendi tarbimise või võõrandamise luba;
+- 1¹) keskkonnaseadustiku üldosa seaduse § 41 lõikes 1 nimetatud tegevusteks antav keskkonnaluba;
+
+- 2) kaevise tarbimise või võõrandamise luba;
 
 - 3) keskkonnakompleksluba;
 
-- 4) veeluba;
+- 4) [Kehtetu]
 
 - 5) kalalaeva kalapüügiluba, kaluri kalapüügiluba, eripüügiluba, harrastuskalapüügiõiguse eest tasumist tõendav dokument ja kalastuskaart;
 
-- 6) jahipidamisõiguse tasu maksmist tõendav dokument või elektrooniline kinnitus selle kohta;
+- 6) jahipidamisõiguse tasu maksmist tõendav dokument või elektrooniline kinnitus selle kohta.
 
-- 7) õhusaasteluba;
+- 7) [Kehtetu]
 
 - 8) [Kehtetu]
 
-- 9) jäätmeluba jäätmete kõrvaldamiseks või põletamiseks.
+- 9) [Kehtetu]
 
 (3) Keskkonnatasu maksmise kohustus ei laiene isikule, kelle keskkonnakasutuse ulatus ei nõua keskkonnaloa olemasolu.
 

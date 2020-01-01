@@ -1,5 +1,9 @@
-# § 98². Maavara rikastamisel jäätmete tekitamise loa andmisest keeldumine ja loa muutmine
+# § 98². Maavara kaevandamisel ja rikastamisel jäätmete tekitamise loa andmisest keeldumine ja loa muutmine
 
-(1) Maavara rikastamisel jäätmete tekitamise loa andmisest keeldutakse lisaks käesoleva seaduse §-s 83 sätestatule ka siis, kui on nõutav kaevandamisjäätmekava esitamine, kuid esitatud kava ei vasta nõuetele ning puudused ei ole selleks antud tähtaja jooksul kõrvaldatud.
+(1) Lisaks käesoleva seaduse § 83 lõikes 1 sätestatud juhtudele keeldub loa andja maavarade kaevandamisel ja rikastamisel jäätmete tekitamiseks jäätmeloa andmisest, kui:
 
-(2) Maavara rikastamisel jäätmete tekitamise luba muudetakse lisaks käesoleva seaduse §-s 84 sätestatule ka siis, kui kaevandamisjäätmekava muutmise või uue kava esitamise tõttu on vaja loa nõudeid muuta.
+- 1) ei ole esitatud kaevandamisjäätmekava või esitatud jäätmekava ei vasta nõuetele ning taotleja ei ole selle puudusi määratud tähtaja jooksul kõrvaldanud;
+
+- 2) kaevandamisjäätmekavast nähtub, et maavara kaevandamisel või rikastamisel jäätmeid ei teki.
+
+(2) Lisaks keskkonnaseadustiku üldosa seaduse § 59 lõikes 1 sätestatule muudab jäätmeloa andja maavara kaevandamisel või rikastamisel jäätmete tekitamiseks antud jäätmeluba juhul, kui kaevandamisjäätmekava muutmise või uue kava esitamise tõttu on vaja muuta loa nõudeid.

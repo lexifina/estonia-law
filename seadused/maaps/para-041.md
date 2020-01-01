@@ -14,4 +14,4 @@
 
 (7) Üldgeoloogilise uurimistöö loa või uuringuloa ümberregistreerimine tähendab loa omaja andmete ja vajaduse korral uuringu teostaja andmete muutmist. Ümberregistreerimise menetlus ei toimu avatud menetlusena.
 
-(8) Üldgeoloogilise uurimistöö loa või uuringuloa ümberregistreerimisel loetakse loa saaja suhtes siduvaks ka loa lisaks olev kaevandamisjäätmekava ja graafilised lisad.
+(8) Üldgeoloogilise uurimistöö loa või uuringuloa ümberregistreerimisel loetakse loa saaja suhtes siduvaks loa lisaks olevad graafilised lisad, uuringuloa puhul ka kaevandamisjäätmekava.

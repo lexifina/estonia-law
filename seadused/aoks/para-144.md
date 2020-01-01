@@ -1,11 +1,11 @@
-# § 144. Heitkoguse luba
+# § 144. Kauplemissüsteemi luba
 
-(1) Heitkoguse luba annab paikse heiteallika käitajale õiguse paisata käitisest või selle osast kasvuhoonegaase atmosfääri.
+(1) Paikse heiteallika käitaja õiguse käitisest või selle osast kasvuhoonegaaside atmosfääri paiskamiseks annab Keskkonnaamet keskkonnaseadustiku üldosa seaduse § 40 lõikes 1 nimetatud keskkonnaloa või keskkonnakompleksloa osana (edaspidi kauplemissüsteemi luba).
 
-(2) Käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusaladel tegutsevatele paiksete heiteallikate käitajatele on heitkoguse loa omamine kohustuslik.
+(2) Käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusaladel tegutsevatele paiksete heiteallikate käitajatele on kauplemissüsteemi loa omamine kohustuslik.
 
-(3) Heitkoguse loa annab Keskkonnaamet kauplemisperioodiks.
+(3) [Kehtetu]
 
-(4) Heitkoguse luba võib hõlmata ühe käitaja ühel tootmisterritooriumil asuvat üht või mitut käitist.
+(4) [Kehtetu]
 
 (5) [Kehtetu]

@@ -14,6 +14,6 @@
 
 (7) Keskkonnaamet võib pikendada käesoleva paragrahvi lõikes 6 sätestatud tähtaega, kui ilmnevad asjaolud, mis ei võimalda korrastamistingimuste esitamist selle tähtaja jooksul.
 
-(8) Keskkonnaamet saadab käesoleva paragrahvi lõikes 3 nimetatud nõusoleku kavandi ja korrastamisprojekti nende kohta arvamuse saamiseks maavarade komisjonile, kes esitab oma arvamuse kirjalikult kahe kuu jooksul nende saamisest arvates.
+(8) [Kehtetu]
 
 (9) Korrastamisprojekti sisu kohta esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.

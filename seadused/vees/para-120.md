@@ -4,4 +4,4 @@
 
 (2) Pärast kaevandatud maa korrastamise kohustuse täidetuks tunnistamist on maavara või maa-ainese kaevandamise tõttu tekkinud tehisveekogu veekaitsevööndis maavara ja maa-ainese kaevandamine ning geoloogilise uuringu tegemine lubatud, kui selleks on saadud nõusolek maavara kaevandamise või geoloogilise uuringu loa menetlemise käigus loa osana.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud nõusoleku andmisel arvestatakse käesoleva seaduse § 198 lõikes 5 ja § 199 lõikes 1 sätestatut ning kohaldatakse §-des 200–202 sätestatut.
+(3) [Kehtetu]

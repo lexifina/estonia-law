@@ -8,7 +8,7 @@
 
 - 3) loa andjal oleks olnud õigus jätta luba andmata hiljem muutunud asjaolude või keskkonnariski suuruse muutumise tõttu või hiljem muutunud õigusnormi alusel ning loa muutmist õigustab keskkonna ulatuslikuma kaitse vajadus või muu huvi, mis kaalub üles isiku usalduse loa kehtima jäämise vastu;
 
-- 4) kaevandamisjäätmekava muutmise või uue jäätmekava esitamise tõttu on vaja loale märgitud nõudeid muuta.
+- 4) kaevandamisjäätmekava muutmise või uue jäätmekava esitamise tõttu on vaja uuringuloale märgitud nõudeid muuta.
 
 (2) Üldgeoloogilise uurimistöö loa või uuringuloa andja võib luba muuta, kui esineb vähemalt üks järgmistest põhjustest:
 
@@ -18,9 +18,9 @@
 
 - 3) loa omaja on esitanud selleks põhjendatud taotluse.
 
-(3) Üldgeoloogilise uurimistöö loa ja uuringuloa muutmine otsustatakse avatud menetluseta järgmistel juhtudel:
+(3) Uuringuloa muutmine otsustatakse avatud menetluseta järgmistel juhtudel:
 
-- 1) üldgeoloogilise uurimistöö loa või uuringuloa muutmine ei mõjuta keskkonnariski suurust, loa muutmisel ei toimu keskkonnamõju hindamist ning puudub muu oluline avalik huvi avatud menetluse korraldamiseks;
+- 1) uuringuloa muutmine ei mõjuta keskkonnariski suurust, loa muutmisel ei hinnata keskkonnamõju ning puudub muu oluline avalik huvi avatud menetluse korraldamiseks;
 
 - 2) menetluse kiirem toimumine on vajalik keskkonnaohu vältimiseks või
 

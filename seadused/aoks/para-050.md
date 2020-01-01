@@ -1,6 +1,6 @@
 # § 50. Lämmastikoksiidide ja lenduvate orgaaniliste ühendite sisalduse määramine
 
-(1) Välisõhus osooni eeldusainete sisalduse mõõtmisel riigi tasandil tehtava seire käigus tuleb mõõta lämmastikoksiidide (NO ja NO2) ja asjakohaste lenduvate orgaaniliste ühendite sisaldust vähemalt ühes proovivõtukohas eesmärgiga analüüsida osooni eeldusainete sisalduse arengusuundi, kontrollida heitkoguste vähendamise strateegiate tõhusust ja andmete kooskõla õhukvaliteedi hindamise andmekogus ning aidata kindlaks teha heiteallikaid mõõdetud saasteainete sisalduse järgi, mõista osooni tekkimise ja osooni eeldusainete leviku protsesse ning fotokeemiliste reaktsioonide toimumist.
+(1) Välisõhus osooni eeldusainete sisalduse mõõtmisel riigi tasandil tehtava seire käigus tuleb mõõta lämmastikoksiidide (NO ja NO2) ja asjakohaste lenduvate orgaaniliste ühendite sisaldust vähemalt ühes proovivõtukohas eesmärgiga analüüsida osooni eeldusainete sisalduse arengusuundi, kontrollida heitkoguste vähendamise strateegiate tõhusust ja andmete kooskõla riikliku heiteinventuuriga ning aidata kindlaks teha heiteallikaid mõõdetud saasteainete sisalduse järgi, mõista osooni tekkimise ja osooni eeldusainete leviku protsesse ning fotokeemiliste reaktsioonide toimumist.
 
 (1¹) Osooni eeldusained käesoleva seaduse tähenduses on lämmastikoksiidid, mittemetaansed lenduvad orgaanilised ühendid, metaan ja süsinikoksiid.
 

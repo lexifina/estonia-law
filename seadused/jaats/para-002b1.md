@@ -14,4 +14,6 @@
 
 (3) Kriteeriumid peavad sisaldama saasteainete sisalduse piirväärtusi, kui see on vajalik, ja võtma arvesse asja võimalikku negatiivset mõju keskkonnale ja inimese tervisele.
 
-(4) Taaskasutamistoiming, mille järel jäätmed on lakanud olemast jäätmed, peab olema määratud taaskasutamistoimingut läbi viinud ettevõtja jäätmeloas või tööstusheite seaduse alusel antud keskkonnakompleksloas (edaspidi kompleksluba).
+(4) Taaskasutamistoiming, mille järel jäätmed on lakanud olemast jäätmed, peab olema määratud taaskasutamistoimingut läbi viinud ettevõtja keskkonnakaitseloas.
+
+(5) Keskkonnakaitseluba käesoleva seaduse tähenduses on jäätmeluba, keskkonnakompleksluba (edaspidi kompleksluba) ja jäätmekäitleja registreering.

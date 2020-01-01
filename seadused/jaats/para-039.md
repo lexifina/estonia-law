@@ -26,4 +26,4 @@
 
 - 10) valdkonna arengukava ja kohaliku omavalitsuse üksuse jäätmekava rakendamisest keskkonnale avalduva mõju kirjeldust.
 
-(4) Jäätmehoidla käitaja, üldgeoloogilise uurimistöö loa, geoloogilise uuringu loa või kaevandamisloa omanik, kelle tegevuse käigus jäätmed tekivad, või kui jäätmed tekivad maavara rikastamise käigus, siis maavara rikastaja, peab koostama käesoleva seaduse §-s 42¹ nimetatud kaevandamisjäätmekava kaevandamisjäätmete minimeerimiseks, töötlemiseks, taaskasutamiseks ja kõrvaldamiseks, võttes arvesse säästva arengu põhimõtet.
+(4) Jäätmehoidla käitaja, geoloogilise uuringu loa või kaevandamisloa omanik, kelle tegevuse käigus jäätmed tekivad, või kui jäätmed tekivad maavara rikastamise käigus, siis maavara rikastaja, peab koostama käesoleva seaduse §-s 42¹ nimetatud kaevandamisjäätmekava kaevandamisjäätmete minimeerimiseks, töötlemiseks, taaskasutamiseks ja kõrvaldamiseks, võttes arvesse säästva arengu põhimõtet.

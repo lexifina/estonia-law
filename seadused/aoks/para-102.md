@@ -4,6 +4,8 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud dokumendid peavad olema kättesaadavad loa andja ja Keskkonnainspektsiooni nõudmisel.
 
+(2¹) Seireandmete esitusviis peab võimaldama andmetöötlust.
+
 (3) Käitaja teatab loa andjale:
 
 - 1) seireandmed õhusaasteloas ettenähtud nõuete kohaselt;
@@ -12,4 +14,4 @@
 
 (4) Käitaja on kohustatud põhjendamatu viivituseta esitama loa andjale õhusaasteloa andmiseks, muutmiseks ja kehtetuks tunnistamiseks ning Keskkonnainspektsioonile keskkonnaalaseks kontrolliks nõutavad andmed.
 
-(5) Kui õhusaasteloaga on kehtestatud saasteaine pidevseire kohustus, edastab käitaja pidevseire andmed reaalajas õhukvaliteedi hindamise andmekogusse. Mõõtetulemused peavad olema tõendatult jälgitavad mõõteseaduse tähenduses.
+(5) Kui õhusaasteloaga on kehtestatud saasteaine välisõhu pidevseire kohustus, edastab käitaja pidevseire andmed reaalajas õhukvaliteedi juhtimissüsteemi, mis on leitav Keskkonnaministeeriumi veebilehel. Mõõtetulemused peavad olema tõendatult jälgitavad mõõteseaduse tähenduses.

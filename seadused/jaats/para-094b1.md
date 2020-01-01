@@ -1,29 +1,57 @@
 # § 94¹. Jäätmeluba jäätmehoidla käitamiseks
 
-(1) Jäätmehoidla käitamiseks loa andmisel kohaldatakse käesolevas jaos, välja arvatud § 91 lõike 1 punktis 8 ning § 93 punktis 1 sätestatut. Käesoleva seaduse § 1 lõigetes 3² ja 3³ nimetatud jäätmete ladestamiseks rajatava jäätmehoidla käitamise loa suhtes ei kohaldata ka käesoleva seaduse § 91 lõike 1 punktis 5 ja § 94 punktis 1 sätestatut.
+(1) Jäätmehoidla käitamiseks jäätmeloa andmisel kohaldatakse käesolevas jaos, välja arvatud § 91 lõike 1 punkt 7 ning § 93 punkt 1, sätestatut. Käesoleva seaduse § 1 lõigetes 3² ja 3⁴ nimetatud jäätmete ladestamiseks rajatava jäätmehoidla käitamiseks antud jäätmeloa suhtes ei kohaldata § 91 lõike 1 punktis 4 ja § 94 punktis 1 sätestatut.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 viidatud andmetele peab isik, kes taotleb jäätmeluba jäätmehoidla käitamiseks, esitama loa andjale:
+(2) Lisaks käesoleva seaduse §-s 78 sätestatule ja käesoleva paragrahvi lõikes 1 viidatud andmetele peab isik, kes taotleb jäätmeluba jäätmehoidla käitamiseks, esitama loa andjale:
 
 - 1) andmed jäätmehoidla võimalike alternatiivsete asukohtade kohta;
 
-- 2) kaevandamisjäätmekava.
+- 2) kaevandamisjäätmekava;
+
+- 3) andmed jäätmehoidla kavandatud mahutavuse kohta;
+
+- 4) jäätmehoidla asukoha kirjelduse, selle hüdrogeoloogilise ja geoloogilise iseloomustuse;
+
+- 5) jäätmehoidla kasutamisel, sulgemisel ja järelhooldusel käitaja kohustuste täitmise finantstagatise olemasolu kirjaliku tõenduse.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud loa taotluses ei pea esitama andmeid, mis on kirjas taotlusele lisatavas kaevandamisjäätmekavas.
 
-(4) Kui luba antakse A-kategooria jäätmehoidla käitamiseks ja loa andja on teadlik, et käitamisel võib tõenäoliselt olla keskkonda oluliselt kahjustav mõju ja sellest tulenev oht inimese tervisele Euroopa Liidu teises liikmesriigis, või kui seda taotleb liikmesriik, keda oht võib mõjutada, edastab loa andja loa taotluses esitatud teabe teisele liikmesriigile samal ajal, kui taotlus avalikustatakse riigisiseselt.
+(4) Kui luba antakse A-kategooria jäätmehoidla käitamiseks ja loa andja on teadlik, et käitamisega kaasneb keskkonnaoht teises riigis, või kui asjakohast teavet taotleb Euroopa Liidu liikmesriik, keda oht võib mõjutada, edastab loa andja loa taotluses esitatud teabe teisele liikmesriigile samal ajal, kui taotlus riigisiseselt avalikustatakse.
 
-(5) Jäätmehoidla käitamiseks antavale jäätmeloale märgitakse lisaks käesoleva paragrahvi lõikes 1 viidatud andmetele käesoleva seaduse § 35² lõike 4 alusel määratud jäätmehoidla kategooria.
+(5) Lisaks käesoleva seaduse § 81 lõikes 2 ja käesoleva paragrahvi lõikes 2 viidatud andmetele märgitakse jäätmehoidla käitamise jäätmeloas:
 
-(6) Jäätmehoidla käitamiseks jäätmeloa andmisest keeldutakse lisaks käesoleva paragrahvi lõikes 1 viidatud juhtudele ka siis, kui nõutav on kaevandamisjäätmekava esitamine, kuid esitatud jäätmekava ei vasta nõuetele ning puudusi selleks antud tähtaja jooksul ei kõrvaldata.
+- 1) jäätmehoidla kategooria käesoleva seaduse § 35² lõike 4 alusel;
 
-(7) Jäätmehoidla käitamiseks antud jäätmeluba muudetakse lisaks käesoleva seaduse § 84 lõikes 1 nimetatud juhtudele ka järgmistel juhtudel:
+- 2) jäätmehoidlasse ladestatavate jäätmete kogus jäätmeliikide kaupa;
+
+- 3) jäätmehoidla kasutamise, keskkonnaseire ja järelevalve nõuded;
+
+- 4) kohustus anda vähemalt kord aastas määratud tähtpäevaks loa andjale teavet jäätmehoidlas ladestatud jäätmeliikide, nende koguste ja keskkonnaseire tulemuste kohta.
+
+(6) Lisaks käesoleva seaduse § 83 lõikes 1 sätestatule keeldub loa andja jäätmehoidla käitamiseks jäätmeloa andmisest, kui:
+
+- 1) taotlejal puudub käesoleva seaduse § 91 lõike 1 punktis 4 nimetatud garantii;
+
+- 2) ei ole esitatud kaevandamisjäätmekava või esitatud jäätmekava ei vasta nõuetele ning taotleja ei ole selle puudusi määratud tähtaja jooksul kõrvaldanud;
+
+- 3) käesoleva seaduse § 78 lõikes 3 nimetatud dokumendid personali tehnilise ja kutsealase väljaõppe kohta ei kinnita jäätmehoidla personali oskusi, mis on vajalikud taotluses märgitud tegevusalal tegutsemiseks;
+
+- 4) jäätmehoidla käitamisel ei rakendata vajalikke meetmeid õnnetuste vältimiseks ega nende tagajärgede piiramiseks.
+
+(7) Lisaks keskkonnaseadustiku üldosa seaduse § 59 lõikes 1 nimetatud juhtudele muudetakse jäätmehoidla käitamiseks antud jäätmeluba, kui:
 
 - 1) jäätmehoidla töös või ladestatud jäätmetes on toimunud olulised muutused;
 
-- 2) käitaja esitatud või järelevalve käigus saadud teabe alusel on vajalik loale märgitud andmete muutmine;
+- 2) käitaja esitatud või järelevalve käigus saadud teabe alusel on vaja muuta loale märgitud andmeid;
 
-- 3) kaevandamisjäätmekava muutmise või uue jäätmekava esitamise tõttu on vaja loale märgitud nõudeid muuta;
+- 3) kaevandamisjäätmekava muutmise või uue jäätmekava esitamise tõttu on vaja muuta loale märgitud nõudeid;
 
-- 4) parima võimaliku tehnika põhimõtted on muutunud ulatuses, millest tingituna, ning arvestades käesoleva seaduse § 80 lõike 1 punkti 2, on vajalik loa tingimusi muuta.
+- 4) parima võimaliku tehnika põhimõtted on muutunud ulatuses, millest tingituna on vaja muuta loa tingimusi.
 
-(8) Jäätmehoidla käitamiseks antud jäätmeluba tunnistatakse kehtetuks lisaks käesoleva seaduse §-s 85 sätestatud juhtudele ka juhul, kui esinevad §-s 94 nimetatud asjaolud või kui nõutav on kaevandamisjäätmekava esitamine, kuid jäätmekava ei ole esitatud või ei vasta esitatud jäätmekava nõuetele ning puudusi selleks antud tähtaja jooksul ei kõrvaldata.
+(8) Lisaks keskkonnaseadustiku üldosa seaduse § 62 lõikes 1 sätestatud juhtudele tunnistatakse jäätmehoidla käitamiseks antud jäätmeluba kehtetuks, kui:
+
+- 1) loa omaja ei ole tähtaja jooksul esitanud jäätmearuannet eelmise kalendriaasta kohta;
+
+- 2) esinevad käesoleva paragrahvi lõikes 6 nimetatud asjaolud;
+
+- 3) ei ole esitatud kaevandamisjäätmekava või esitatud jäätmekava ei vasta nõuetele ning loa omaja ei ole selle puudusi määratud tähtaja jooksul kõrvaldanud.

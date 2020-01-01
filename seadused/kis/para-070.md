@@ -32,4 +32,4 @@
 
 (3¹) Kiirgustegevusloa taotlus koos lisadega esitatakse loa andjale keskkonnaotsuste infosüsteemi kaudu ja taotlus kinnitatakse digitaalallkirjaga.
 
-(4) Kiirgustegevusloa taotlusele esitatavad täpsustatud nõuded ja taotluse andmete nimistud kehtestab valdkonna eest vastutav minister määrusega.
+(4) Kiirgustegevusloa taotlusele esitatavad täpsustatud nõuded ja taotluse andmekoosseisu kehtestab valdkonna eest vastutav minister määrusega.

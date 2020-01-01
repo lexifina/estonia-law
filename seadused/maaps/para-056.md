@@ -1,10 +1,10 @@
 # § 56. Kaevandamisluba
 
-(1) Lisaks keskkonnaseadustiku üldosa seaduse § 53 lõike 1 punktides 1, 4 ja 5 sätestatule märgitakse kaevandamisloas:
+(1) Lisaks keskkonnaseadustiku üldosa seaduse § 53 lõike 1 punktides 1, 2, 4 ja 5 sätestatule märgitakse kaevandamisloas:
 
-- 1) kaevandaja nimi ja isikukood või registrikood;
+- 1) [Kehtetu]
 
-- 2) loa omaja ja kaevandaja aadress ja kontaktandmed;
+- 2) [Kehtetu]
 
 - 3) mäeeraldise asukoht ja maavara, sealhulgas kaevandatava maavara kogus;
 

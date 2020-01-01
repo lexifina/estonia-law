@@ -28,4 +28,4 @@
 
 (2¹) Kiirgustegevusluba ja selle andmise otsus vormistatakse keskkonnaotsuste infosüsteemi kaudu digitaalselt allkirjastatuna.
 
-(3) Kiirgustegevusloa andmete nimistud kehtestab valdkonna eest vastutav minister määrusega.
+(3) Kiirgustegevusloa andmekoosseisu kehtestab valdkonna eest vastutav minister määrusega.
