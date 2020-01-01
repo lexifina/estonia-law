@@ -20,4 +20,4 @@ Pärast kavandatava tegevuse keskkonnamõju hindamise algatamise otsuse tegemist
 
 - 9) asjaomaste asutuste loetelu koos menetlusse kaasamise põhjendusega;
 
-- 10) tegevusloa taotluse koopia.
+- 10) tegevusloa taotluse või käesoleva seaduse § 26¹ lõikes 1 nimetatud keskkonnamõju hindamise algatamise taotluse koopia.

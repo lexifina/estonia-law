@@ -8,7 +8,7 @@
 
 - 2) elektrooniliselt, liht- või tähtkirjaga keskkonnaseadustiku üldosa seaduse § 46 lõikes 1 nimetatud isikuid ja muid menetlusosalisi ning avalikkust teate avaldamisega Ametlikes Teadaannetes 14 päeva jooksul pärast asjakohase otsuse tegemist.
 
-(2) Projekteerimistingimuste, ehitusloa või ehitise kasutusloa andmise korral teavitatakse keskkonnamõju hindamise algatamata jätmisest riikliku ehitisregistri kaudu.
+(2) Ehitisregistris registreeritavate tegevuslubade andmise korral teavitatakse keskkonnamõju hindamise algatamata jätmisest ehitisregistri kaudu.
 
 (3) Kavandatava tegevuse keskkonnamõju hindamise algatamise või algatamata jätmise teade peab sisaldama vähemalt:
 

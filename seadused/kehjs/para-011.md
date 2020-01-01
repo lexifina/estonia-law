@@ -4,7 +4,7 @@
 
 (2) Otsustaja vaatab tegevusloa taotluse läbi ning teeb otsuse keskkonnamõju hindamise algatamise või algatamata jätmise kohta käesoleva seaduse § 6 lõikes 1 nimetatud tegevuse korral õigusaktis sätestatud tegevusloa taotluse menetlemise aja jooksul ning § 6 lõikes 2 nimetatud valdkondade tegevuse ja lõikes 2¹ viidatud tegevuse korral õigusaktis sätestatud tegevusloa taotluse menetlemise aja jooksul, kuid hiljemalt 90. päeval pärast § 6¹ lõikes 1 loetletud teabe saamist.
 
-(2¹) Kui kavandatava tegevuse keskkonnamõju hindamise algatamise või algatamata jätmise otsus tehakse käesoleva seaduse § 6 lõike 2 või 2¹ alusel, võib õigusaktis sätestatud tegevusloa taotluse menetlemise aega põhjendatud juhul pikendada maksimaalselt 30 päeva võrra, teavitades arendajat sellest kirjalikult.
+(2¹) Kui kavandatava tegevuse keskkonnamõju hindamise algatamise või algatamata jätmise otsus tehakse käesoleva seaduse § 6 lõike 2 või 2¹ alusel, võib õigusaktis sätestatud tegevusloa taotluse menetlemise aega ning käesoleva paragrahvi lõikes 2 nimetatud keskkonnamõju hindamise algatamise või algatamata jätmise otsuse tegemise tähtaega põhjendatud juhul pikendada, teavitades arendajat sellest kirjalikult.
 
 (2²) Enne käesoleva seaduse § 6 lõikes 2 nimetatud valdkondade tegevuse ja lõikes 2¹ viidatud tegevuse keskkonnamõju hindamise vajalikkuse üle otsustamist peab otsustaja küsima seisukohta kõigilt asjaomastelt asutustelt, esitades neile seisukoha võtmiseks eelhinnangu ning keskkonnamõju hindamise algatamise või algatamata jätmise otsuse eelnõu.
 

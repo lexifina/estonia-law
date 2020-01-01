@@ -1,6 +1,6 @@
 # § 22. Keskkonnamõju hindamise aruande nõuetele vastavuse kontrollimine
 
-(1) Arendaja esitab pärast keskkonnamõju hindamise aruande avalikku arutelu aruande otsustajale nõuetele vastavuse kontrollimiseks.
+(1) Arendaja esitab kuue kuu jooksul pärast keskkonnamõju hindamise aruande avalikku arutelu aruande otsustajale nõuetele vastavuse kontrollimiseks.
 
 (2) Otsustaja edastab keskkonnamõju hindamise aruande asjaomastele asutustele kooskõlastamiseks.
 
@@ -34,6 +34,6 @@
 
 - 3) keskkonnamõju hindamise aruandega ja käesoleva paragrahvi lõikes 6 nimetatud otsusega tutvumise aega ja kohta.
 
-(9) Kui otsustaja tuvastab, et keskkonnamõju hindamise aruanne ei vasta käesoleva paragrahvi lõike 5 kohaselt kontrollitavatele nõuetele, tuleb arendajal esitada otsustajale täiendatud aruanne nõuetele vastavuse kontrollimiseks.
+(9) Kui otsustaja tuvastab, et keskkonnamõju hindamise aruanne ei vasta käesoleva paragrahvi lõike 5 kohaselt kontrollitavatele nõuetele, tuleb arendajal esitada otsustajale otsustaja määratud tähtaja jooksul täiendatud aruanne nõuetele vastavuse kontrollimiseks.
 
 (10) Põhjendatud juhul võib otsustaja nõuda keskkonnamõju hindamise aruande täiendamist lisateabega, mida ei ole nõutud käesoleva seaduse § 18 lõike 3 kohaselt nõuetele vastavaks tunnistatud keskkonnamõju hindamise programmis.

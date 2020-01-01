@@ -40,11 +40,15 @@
 
 - 18) põhjavee võtmine vähemalt 10 miljonit kuupmeetrit aastas;
 
+- 18¹) põhjavee kunstlik täiendamine, kui põhjavett moodustatakse vähemalt 10 miljonit kuupmeetrit aastas;
+
 - 19) veejuhtme püstitamine, kui keskmine vooluhulk ületab 100 miljonit kuupmeetrit aastas või kui veehaardes oleva vee keskmine vooluhulk on üle 2000 miljoni kuupmeetri aastas ja veejuhtme kaudu ärajuhitava vee hulk ületab viit protsenti veehaarde aastasest keskmisest vooluhulgast;
 
 - 20) reoveepuhastusseadme püstitamine, kui selle võimsus on üle 150 000 inimekvivalendi;
 
 - 21) tundlikule suublale hüdroelektrijaama, tammi, paisu või veehoidla püstitamine või selle rekonstrueerimine;
+
+- 21¹) hüdroelektrijaama, tammi, paisu või veehoidla püstitamine või rekonstrueerimine, kui selle tulemusel uus või lisanduv kinnihoitav veekogus on üle 10 miljoni kuupmeetri;
 
 - 22) ohtlike jäätmete põletamine, keemiline töötlemine või ladestamine;
 
@@ -64,7 +68,7 @@
 
 - 29) [Kehtetu]
 
-- 30) kõrgepingeliini püstitamine, kui selle pinge on üle 220 kilovoldi ja pikkus üle 15 kilomeetri;
+- 30) kõrgepingeliini püstitamine, kui selle pinge on vähemalt 220 kilovolti ja pikkus üle 15 kilomeetri;
 
 - 31) üle 100 hektari suuruse pindalaga metsamaal või märgalal uue kuivendussüsteemi ehitamine;
 
@@ -86,7 +90,7 @@
 
 - 1) põllu-, metsa- ja kalamajandus ning maaparandus;
 
-- 2) maavara kaevandamine või kaevise rikastamine, maavara geoloogiline uuring, üldgeoloogiline uurimistöö või kaevandatud maa korrastamine;
+- 2) maavara kaevandamine, kaevise rikastamine või kaevandatud maa korrastamine;
 
 - 3) energeetika;
 
