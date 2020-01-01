@@ -18,6 +18,8 @@
 
 - 2⁶) annab valdkonna eest vastutavale ministrile arvamuse ravikindlustusega hõlmamata isikule osutatavate rahvatervise kaitsega seotud tervishoiuteenuste loetelu kehtestamise või selle muutmise kohta;
 
+- 2⁷) teeb valdkonna eest vastutavale ministrile ettepaneku arst-residendi tööjõukulu arvutamise ja baasasutusele hüvitamise aluste kehtestamiseks või muutmiseks;
+
 - 3) kinnitab juhatuse ettepanekul haigekassa eelarve, lähtudes riigieelarvest;
 
 - 3¹) otsustab juhatuse ettepanekul haigekassa eelmiste perioodide jaotamata kasumi kasutuselevõtu kooskõlas käesoleva seaduse §-ga 36¹;

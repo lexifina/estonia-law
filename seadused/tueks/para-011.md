@@ -1,6 +1,16 @@
 # § 11. Finantseerimine
 
-(1) Ülikooli koolitustegevust finantseeritakse riigieelarvest samadel alustel teiste avalik-õiguslike ülikoolidega, riigieelarvest riikliku residentuuritellimuse ulatuses, samuti õppekulude hüvitamisest ja ülikooli põhitegevusest tulenevate tasuliste teenuste osutamisest saadud vahenditest ning muudest allikatest.
+(1) Ülikooli koolitustegevust rahastatakse:
+
+- 1) riigieelarvest samadel alustel teiste avalik-õiguslike ülikoolidega;
+
+- 2) riigieelarvest residentuuritellimuse käesoleva seaduse § 7² lõikes 2 nimetatud tegevustega kaasnevate kulude ulatuses;
+
+- 3) õppekulude hüvitamisest saadud vahenditest;
+
+- 4) ülikooli põhitegevusest tulenevate tasuliste teenuste osutamisest saadud vahenditest;
+
+- 5) muudest allikatest.
 
 (1¹) Käesoleva seaduse § 2 lõikes 4 nimetatud ülesande täitmiseks loob ülikool Eesti kultuuri, eesti keele ja Eesti ajaloo õppe-, teadus- ja arendustegevusega tegelevad professuurid. Professuuride täpsem loetelu lepitakse kokku kõrgharidusseaduses sätestatud alustel avalik-õiguslikule ülikoolile toetuse eraldamiseks sõlmitavas halduslepingus.
 

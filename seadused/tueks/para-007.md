@@ -2,7 +2,9 @@
 
 (1) Arstiõppele ja hambaarstiõppele järgneb residentuur ühel arsti või hambaarsti erialal. Lisaks arsti või hambaarsti erialale võib residentuuris omandada eriala lisapädevuse, mis tähendab täiendavaid spetsiifilisi oskusi eriala raames.
 
-(2) Residentuur koosneb teoreetilisest ja praktilisest koolitusest. Residentuuri läbiviimise alus on residentuuri raamnõuded, mille kehtestab valdkonna eest vastutav minister määrusega, ning residentuuri programm, mille kinnitab senat ja mis kooskõlastatakse Sotsiaalministeeriumiga.
+(1¹) Residentuuri korraldamise alused on residentuuri raamnõuded ja korraldamise tingimused ning residentuuri programm. Residentuuri programmi kinnitab senat. Enne residentuuri programmi kinnitamist senatis kooskõlastab ülikool selle Sotsiaalministeeriumiga.
+
+(2) Residentuuri raamnõuded ja korraldamise tingimused kehtestab valdkonna eest vastutav minister määrusega.
 
 (2¹) Residentuuri programmi registreerimiseks esitab ülikool Eesti hariduse infosüsteemi kaudu taotluse. Haridus- ja Teadusministeerium kontrollib residentuuri programmi vastavust õigusaktidega kehtestatud nõuetele ja registreerib nõuetele vastava residentuuri programmi Eesti hariduse infosüsteemis.
 
@@ -10,7 +12,7 @@
 
 (4) Residentuuri korraldab ülikool.
 
-(5) Residentuuri teoreetiline koolitus toimub ülikoolis ja praktiline koolitus residentuuri baasasutustes. Residentuuri baasasutused ja residentuuri juhendajad residentuuri baasasutuses nimetab ülikool. Residentuuri läbiviimise korra kehtestab valdkonna eest vastutav minister määrusega. Residentuuri baasasutus sõlmib arst-residendiga määratud ajaks töölepingu residentuuri baasasutuses läbiviidava praktilise koolituse ajaks.
+(5) Residentuuri teoreetiline koolitus toimub ülikoolis ja ülikooli määratud residentuuri baasasutustes (edaspidi baasasutus). Residentuuri praktiline koolitus toimub ülikooli määratud baasasutustes.
 
 (6) Residentuuri lõpetanule annab ülikool vastaval arsti või hambaarsti erialal residentuuri lõpetamist tõendava tunnistuse. Ülikooli väljaantud residentuuri lõpetamist tõendavad tunnistused kantakse Eesti hariduse infosüsteemi.
 
