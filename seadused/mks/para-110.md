@@ -1,3 +1,3 @@
-# § 110.
+# § 110. Tasaarvestamise eeldused
 
 [Kehtetu]

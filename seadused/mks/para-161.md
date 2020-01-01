@@ -1,3 +1,3 @@
-# § 161.
+# § 161. Karistusest vabastamine
 
 [Kehtetu]
