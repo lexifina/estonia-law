@@ -54,9 +54,9 @@
 
 - 26) 100 protsenti kaevise või katendi tekkimise või keskkonnaregistrisse kandmata setendi, kivimi, vedeliku või gaasi lasundi või selle osa looduslikust seisundist eemaldamise asukoha kohaliku omavalitsuse üksuse eelarvesse, kui tasutakse maavaraga võrdväärseks määratud kaevise või katendi või muu ainese kaevandamisõiguse tasu käesoleva seaduse § 9 lõike 9 või § 30 lõike 1 punkti 1 kohaselt.
 
-(1¹) Kui aruandekvartalis kehtiv põlevkivi kaevandamisõiguse tasu on võrdne 0,29 euroga tonni kohta või sellest suurem, kohaldatakse selle aruandekvartali eest arvestatud põlevkivi kaevandamisõiguse tasu jaotamisel riigieelarve ja kohaliku omavalitsuse üksuste eelarvete vahel järgmiseid nõudeid:
+(1¹) Kui aruandekvartalis kehtiv põlevkivi kaevandamisõiguse tasu on võrdne 0,37 euroga tonni kohta või sellest suurem, kohaldatakse selle aruandekvartali eest arvestatud põlevkivi kaevandamisõiguse tasu jaotamisel riigieelarve ja kohaliku omavalitsuse üksuste eelarvete vahel järgmiseid nõudeid:
 
-- 1) põlevkivi kaevandamisõiguse tasust kantakse 0,24 eurot ühe kaevandatud tonni eest põlevkivi kaevandamisala asukoha kohaliku omavalitsuse üksuse eelarvesse ja 0,05 eurot ühe kaevandatud tonni eest põlevkivi mäeeraldiste asukoha kohaliku omavalitsuse üksuste eelarvetesse, jaotades selle kohaliku omavalitsuse üksuste vahel kohaliku omavalitsuse üksuse mäeeraldistega kattuva pindalaühiku arvestusliku väärtuse järgi;
+- 1) põlevkivi kaevandamisõiguse tasust kantakse 0,24 eurot ühe kaevandatud tonni eest põlevkivi kaevandamisala asukoha kohaliku omavalitsuse üksuse eelarvesse, 0,08 eurot ühe kaevandatud tonni eest põlevkivi termilise töötlemise, sealhulgas vedelkütuse või elektrienergia tootmine, käitise asukoha kohaliku omavalitsuse üksuse eelarvesse ja 0,05 eurot ühe kaevandatud tonni eest põlevkivi mäeeraldiste asukoha kohaliku omavalitsuse üksuste eelarvetesse, jaotades selle kohaliku omavalitsuse üksuste vahel kohaliku omavalitsuse üksuse mäeeraldistega kattuva pindalaühiku arvestusliku väärtuse järgi;
 
 - 2) käesoleva lõike punktis 1 sätestatud tasu eraldamiseks mäeeraldise asukoha kohaliku omavalitsuse üksusele jagatakse 0,05 eurot kaevandatud põlevkivi tonni eest mäeeraldisega kattuvate arvestuslike pindalaühikute väärtuste kogusummaga ja korrutatakse kohaliku omavalitsuse üksuse mäeeraldistega kattuva arvestusliku pindalaühiku väärtusega;
 
@@ -112,12 +112,14 @@
 
 - 6) 5 protsenti Paide linnale.
 
+(6¹) Põlevkivi lend- ja koldetuha tonni kõrvaldamise saastetasust kantakse 0,08 eurot ühe kõrvaldatud tonni eest kõrvaldamise asukoha kohaliku omavalitsuse üksuse eelarvesse.
+
 (7) Lisaks käesoleva paragrahvi lõike 1 punktis 1 ja lõikes 3 sätestatule kantakse riigieelarvesse:
 
-- 1) käesoleva paragrahvi lõike 1 punktides 2–25 ning lõigetes 4 ja 5 nimetatud tasu ületav osa;
+- 1) käesoleva paragrahvi lõike 1 punktides 2–25 ning lõigetes 4, 5 ja 6¹ nimetatud tasu ületav osa;
 
 - 2) kalapüügiõiguse tasu ja jahipidamisõiguse tasu;
 
-- 3) saastetasu.
+- 3) saastetasu, välja arvatud käesoleva paragrahvi lõikes 6¹ nimetatud tasu.
 
 (8) Keskkonnatasu andmete muutmise korral tehakse ümberarvestus tagasiulatuvalt ning kohaliku omavalitsuse üksustele eraldatavat keskkonnatasu korrigeeritakse ülekandmata või rohkem ülekantud eraldiste summaga.
