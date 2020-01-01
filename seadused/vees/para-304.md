@@ -1,3 +1,3 @@
-# § 304. Veeseaduse kehtetuks tunnistamine
+# § 304.
 
-Veeseadus (RT I 1994, 40, 655) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
