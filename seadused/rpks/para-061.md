@@ -14,4 +14,6 @@
 
 (1⁶) 2007. aasta 1. juulil tõstetakse pensioni baasosa 250 krooni ja rahvapensioni määra 150 krooni võrra.
 
+(1⁷) 2020. aasta 1. aprillil tõstetakse pärast indekseerimist täiendavalt pensioni baasosa 7 euro võrra.
+
 (2) Pensioni baasosa, aastahinde ja rahvapensioni määra väärtused järgmistel perioodidel leitakse käesoleva seaduse §-s 26 sätestatud korras.
