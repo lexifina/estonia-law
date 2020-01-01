@@ -1,5 +1,3 @@
 # § 39². Pensioni suurendamine rahvusvahelisel sõjalisel operatsioonil osalemise eest
 
-(1) Tegevteenistuspensioni suuruse arvutamisel või ümberarvutamisel suurendatakse igal rahvusvahelisel sõjalisel operatsioonil osalemise eest isiku tegevteenistuspensioni suuruse arvutamise aluseks olevast ametikoha palgaastmestiku keskmisest või pensioni arvestamise summast pensioniks arvutatavat protsenti ühe protsendi võrra, kusjuures pensioni ülemmäär on 75 protsenti ametikoha palgaastmestiku keskmisest või pensioni arvutamise summast.
-
-(2) Kui tegevteenistusest vabastatud isikule on määratud tegevteenistuspension ja ta on osalenud rahvusvahelisel sõjalisel operatsioonil, arvutatakse tema tegevteenistuspension ümber alates 2014. aasta 1. oktoobrist, kui isik esitab Sotsiaalkindlustusametile avalduse koos tema rahvusvahelisele sõjalisele operatsioonile lähetamist kinnitava Kaitseväe teatisega enne 2015. aasta 1. veebruari. Dokumentide hilisema esitamise korral arvutatakse tegevteenistuspension ümber alates avalduse esitamise kuule järgneva kuu esimesest kuupäevast.
+[Kehtetu]

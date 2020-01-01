@@ -10,4 +10,4 @@
 
 (5) Teenistusalase tagatise saamise õiguse kindlakstegemiseks tehtava uurimise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Käesoleva seaduse §-des 193–196, 198–201, 206, 207, 209 ja 210 ettenähtud teenistusalast tagatist taotlevate isikute üle peab arvestust Kaitsevägi.
+(6) Käesoleva seaduse §-des 193–196, 198–201, 209 ja 210 ettenähtud teenistusalast tagatist taotlevate isikute üle peab arvestust Kaitsevägi.

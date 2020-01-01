@@ -16,6 +16,6 @@
 
 (5) Töövõimetuspension määratakse ajaks, milleks Kaitseväe arstlik komisjon on kaitseväeteenistuses teenistusülesannete täitmise tõttu tervisekahjustuse saanud isiku tunnistanud püsivalt töövõimetuks.
 
-(6) Tegevteenistuses olnud isikule, kellel on töövõimetuks tunnistamise päevaks tegevteenistuspensioni määramiseks nõutav tegevteenistusstaaž, määratakse tema soovil töövõimetuspension tegevteenistuspensioni suuruses.
+(6) [Kehtetu]
 
-(7) Kui töövõimetuspensioni saav isik jõuab riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka, jätkatakse isikule tema soovil senise töövõimetuspensioni maksmist eluaeg. Määratud pensionile kohaldatakse käesoleva seaduse § 211 lõikeid 1 ja 5–7 ning § 212 lõikeid 1, 2 ja 4.
+(7) Kui töövõimetuspensioni saav isik jõuab riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka, jätkatakse isikule tema soovil senise töövõimetuspensioni maksmist eluaeg. Määratud pensionile kohaldatakse käesoleva seaduse § 211 lõikeid 1 ja 5–7 ning § 212 lõikeid 1 ja 2.

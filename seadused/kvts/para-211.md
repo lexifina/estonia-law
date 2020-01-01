@@ -4,7 +4,7 @@
 
 (2) Pension määratakse sellele pensioniliigile õiguse tekkimise päevast arvates, milleks on:
 
-- 1) tegevteenistuspensioni taotlemisel – käesoleva seaduse § 206 lõikes 1 sätestatud pensioniõigusliku vanuse ja tegevteenistusstaaži täitumisel tegevteenistusest vabastamise päev;
+- 1) [Kehtetu]
 
 - 2) töövõimetuspensioni taotlemisel – püsiva töövõimetuse määramise päev;
 
@@ -12,9 +12,9 @@
 
 (3) Kui kaitseväelane on teadmata kadunud ning Politsei- ja Piirivalveamet on tema suhtes algatanud teadmata kadunud isiku asukoha tuvastamise menetluse ning ei ole suutnud menetlusaluse isiku asukohta kindlaks teha 12 kuu jooksul, tekib toitjakaotuspensionile õigus 12 kuu möödumisel nimetatud menetluse algatamisest.
 
-(4) Isiku, kes on tegevteenistusest vabastatud enne, kui tal on täitunud käesoleva seaduse § 206 lõikes 1 sätestatud pensioniõiguslik vanus, tegevteenistuspensionile õiguse tekkimise päevaks on pensioniõigusliku vanuse täitumise päev.
+(4) [Kehtetu]
 
-(5) Tegevteenistuspension ja töövõimetuspension määratakse õiguse tekkest, kui pensioni määramiseks on taotlus esitatud kolme kuu jooksul sellele pensionile õiguse tekkimise päevast arvates. Kui toitjakaotuspensioni määramiseks on taotlus esitatud kuue kuu jooksul, määratakse pension sellele pensionile õiguse tekkimise päevast.
+(5) Töövõimetuspension määratakse sellele pensionile õiguse tekkimise päevast, kui taotlus pensioni määramiseks on esitatud kolme kuu jooksul sellest päevast arvates. Kui toitjakaotuspensioni määramiseks on taotlus esitatud kuue kuu jooksul, määratakse pension sellele pensionile õiguse tekkimise päevast.
 
 (6) Kui taotlus pensioni määramiseks on esitatud pärast käesoleva paragrahvi lõikes 5 sätestatud tähtaega, määratakse pension taotluse ja teiste pensioni määramiseks vajalike dokumentide esitamise päevast.
 
