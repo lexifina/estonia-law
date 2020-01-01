@@ -1,3 +1,3 @@
-# § 328.
+# § 328. Ehitusloa taotluse läbivaatamine
 
-–
+[Kehtetu]

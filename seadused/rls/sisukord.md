@@ -146,6 +146,8 @@
 
   - 4. jagu Maanteeameti toimingud
 
+    - 1. jaotis Teeseaduse alusel tehtavad toimingud
+
   - 5. jagu Veeteede Ameti toimingud
 
     - 1. jaotis Laeva lipuõiguse ja laevaregistrite seaduse alusel tehtavad toimingud

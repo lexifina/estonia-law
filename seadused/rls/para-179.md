@@ -1,3 +1,3 @@
-# § 179.
+# § 179. Pädevustunnistuse taotluse läbivaatamine
 
 [Kehtetu]
