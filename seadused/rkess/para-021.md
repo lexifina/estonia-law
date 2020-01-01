@@ -10,6 +10,6 @@
 
 - 4) tagama, et siiratavad rakud, koed ja elundid on kvaliteetsed ning et nende eesmärgipärane kasutamine on retsipiendile võimalikult ohutu.
 
-(2) Siirdaja peab elundite siirdamise üle arvestust ning esitab riiklikule siirdamisasutusele iga kalendriaasta 1. aprilliks eelmise kalendriaasta kohta aruande. Riiklik siirdamisasutus koostab ja avaldab koondaruande kalendriaasta 1. maiks.
+(2) Siirdaja peab elundite siirdamise üle arvestust ning esitab siirdamiskeskusele iga kalendriaasta 1. aprilliks eelmise kalendriaasta kohta aruande. Siirdamiskeskus koostab ja avaldab koondaruande kalendriaasta 1. maiks.
 
 (3) Valdkonna eest vastutav minister kehtestab määrusega elundite siirdamise aruande koostamise nõuded ja andmete koosseisu.
