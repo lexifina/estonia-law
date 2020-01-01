@@ -22,6 +22,18 @@
 
 - 3) teenus on ettevõtluse korras hüve osutamine või õiguse, sealhulgas väärtpaberi võõrandamine, mis käesoleva lõike punkti 1 kohaselt ei ole kaup, ning tasu eest majandustegevusest hoidumine, õiguse kasutamisest loobumine või olukorra talumine. Teenus on ka elektrooniliselt edastatav tarkvara ja teave ning vastavalt ostja tellimusele spetsiaalselt koostatud või kohandatud tarkvaraga või teabega andmekandja.
 
+(3¹) Nõudmiseni varu käesoleva seaduse tähenduses on kaup, mis toimetatakse teise liikmesriiki, arvestades kõiki järgmisi tingimusi:
+
+- 1) kaup toimetatakse maksukohustuslase poolt teise liikmesriiki, et võõrandada kaup seal 12 kuu jooksul saabumisest arvates selles teises liikmesriigis maksukohustuslasena registreeritud isikule vastavalt maksukohustuslaste vahel sõlmitud kokkuleppele;
+
+- 2) isik, kellele kaup võõrandamiseks toimetatakse, on registreeritud maksukohustuslasena liikmesriigis, kuhu kaup toimetatakse, ning see isik ja temale selles liikmesriigis väljastatud maksukohustuslasena registreerimise number on kaupa toimetavale maksukohustuslasele teada;
+
+- 3) maksukohustuslasel, kes kauba teise liikmesriiki toimetab, ei ole asukohta või püsivat tegevuskohta teises liikmesriigis, kuhu kaup toimetatakse;
+
+- 4) maksukohustuslane peab teise liikmesriiki toimetatud kauba kohta arvestust vastavalt käesoleva seaduse § 36 lõike 5 alusel kehtestatud korrale;
+
+- 5) maksukohustuslane esitab teise liikmesriiki toimetatud kauba soetaja andmed ühendusesisese käibe aruandes.
+
 (4) Elektrooniliselt osutatav teenus käesoleva seaduse tähenduses on:
 
 - 1) veebikeskkonna võõrandamine;
@@ -66,7 +78,7 @@ Kui teenuse osutaja ja teenuse saaja suhtlevad elektroonilisel teel, ei loeta te
 
 (9) Kaugmüük on kauba, välja arvatud uue transpordivahendi või paigaldatava või kokkupandava kauba võõrandamine ja toimetamine võõrandaja poolt või eest teise liikmesriiki seal maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule.
 
-(10) Investeeringukuld käesoleva seaduse tähenduses on kullakang või kullatahvel, mille puhta kulla sisaldus on vähemalt 995 tuhandikku kaaluosa, ning pärast 1800. aastat münditud ja ametliku maksevahendina käibel olev või käibel olnud kuldmünt, mille puhta kulla sisaldus on vähemalt 900 tuhandikku kaaluosa ja mida ei müüda numismaatilisel eesmärgil.
+(10) Investeeringukuld käesoleva seaduse tähenduses on kullaturgudel heakskiidetud kaaluga kullakang või kullatahvel, mille puhta kulla sisaldus on vähemalt 995 tuhandikku kaaluosa, ning pärast 1800. aastat münditud ja ametliku maksevahendina käibel olev või käibel olnud kuldmünt, mille puhta kulla sisaldus on vähemalt 900 tuhandikku kaaluosa ja mille müügihind ei ületa rohkem kui 80 protsendi võrra mündis sisalduva kulla hinda vabaturul.
 
 (11) Vahendamisteenuse osutamine on maksukohustuslase tegutsemine teise isiku nimel ja arvel. Teise isiku nimel ja arvel tegutsemiseks peavad olema täidetud vähemalt järgmised tingimused:
 

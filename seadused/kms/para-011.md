@@ -8,7 +8,7 @@
 
 - 3) omatarbe puhul kauba võõrandamine või teenuse osutamine või ettevõtte kauba kasutuselevõtmine maksukohustuslase enda, tema töötaja, teenistuja või juhtimis- või kontrollorgani liikme poolt või muul ettevõtlusega mitteseotud eesmärgil.
 
-(2) Kauba ühendusesisene käive on tekkinud või kaup on ühendusesiseselt soetatud kauba lähetamise või kättesaadavaks tegemise kuule järgneva kuu 15. kuupäeval või kauba eest arve väljastamise päeval, kui kauba arve väljastatakse enne kauba ostjale lähetamise või kättesaadavaks tegemise kuule järgneva kuu 15. kuupäeva, välja arvatud käesoleva seaduse § 7 lõikes 3 ja § 8 lõikes 4 sätestatud juhtudel.
+(2) Kauba ühendusesisene käive on tekkinud või kaup on ühendusesiseselt soetatud kauba lähetamise või kättesaadavaks tegemise kuule järgneva kuu 15. kuupäeval või kauba eest arve väljastamise päeval, kui kauba arve väljastatakse enne kauba ostjale lähetamise või kättesaadavaks tegemise kuule järgneva kuu 15. kuupäeva, välja arvatud käesoleva seaduse § 7 lõigetes 3 ja 3¹ ning § 8 lõigetes 4 ja 7 sätestatud juhtudel.
 
 (2¹) Üheotstarbelise vautšeriga seotud kauba või teenuse käive tekib vautšeri üleandmise päeval vautšeri väärtuse ulatuses või enne vautšeri üleandmist vautšeri eest osalise või täieliku makse laekumisel makstud osa ulatuses. Üheotstarbelise vautšeri üleandmisel teise isiku nimel tekib isikul, kelle nimel vautšer üle antakse, makstud osa ulatuses käive päeval, mil vautšeriga seotud kaup võõrandatakse või teenust osutatakse, või vautšeri eest osalise või täieliku makse laekumisel, kui see toimub enne vautšeriga seotud kauba võõrandamist või teenuse osutamist.
 

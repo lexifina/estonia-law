@@ -16,7 +16,7 @@
 
 - 1) eksporditav kaup, välja arvatud juhul, kui käesoleva seaduse § 16 kohaselt on selle kauba käive maksuvaba;
 
-- 2) kaup, mille võõrandamist ja teise liikmesriiki toimetamist või ilma võõrandamata teise liikmesriiki toimetamist käsitatakse kauba ühendusesisese käibena. Sätet ei kohaldata, kui käesoleva seaduse § 16 kohaselt on selle kauba käive maksuvaba või kui puudub kauba, välja arvatud uue transpordivahendi või aktsiisikauba, soetaja või oma kauba teise liikmesriiki toimetaja kehtiv teises liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreerimise number;
+- 2) kaup, mille võõrandamist ja teise liikmesriiki toimetamist või ilma võõrandamata teise liikmesriiki toimetamist käsitatakse kauba ühendusesisese käibena;
 
 - 3) rahvusvahelistes vetes sõitev merelaev, välja arvatud ettevõtlusega mitteseotud huvi- või lõbusõitudeks kasutatav merelaev, ja sellise merelaeva varustus, seadmed, varuosad, kütus ja muud varud ning reisijale kohapeal tarbimiseks võõrandatav kaup, välja arvatud liidu vetes sõitval merelaeval kaasamüüdav kaup;
 
@@ -43,6 +43,8 @@
 - 12) aktsiisilattu paigutatud ajutises aktsiisivabastuses olev aktsiisikaup, kui tehinguga ei kaasne kauba aktsiisilaost väljatoimetamist, välja arvatud aktsiisikauba toimetamine ühest aktsiisilaost teise;
 
 - 13) kaup, mis võõrandatakse Riigikogus ratifitseeritud välislepingus ettenähtud tingimusel rahvusvahelise sõjalise peakorteri kantiinis, kohvikus või messis.
+
+(3¹) Käesoleva paragrahvi lõike 3 punkti 2 ei kohaldata, kui käesoleva seaduse § 16 kohaselt on selle kauba käive maksuvaba või kui puudub kauba, välja arvatud uue transpordivahendi või aktsiisikauba soetaja või oma kauba teise liikmesriiki toimetaja kehtiv teises liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreerimise number või selle kauba käivet pole kajastatud ühendusesisese käibe aruandes vastavalt käesoleva seaduse §-le 28.
 
 (4) Käibemaksumäär on null protsenti järgmiste teenuste maksustatavast väärtusest:
 

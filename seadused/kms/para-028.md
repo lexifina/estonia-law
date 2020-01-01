@@ -2,7 +2,7 @@
 
 (1) Maksukohustuslane peab esitama ühendusesisese käibe aruande, kui:
 
-- 1) tal on maksustamisperioodi jooksul tekkinud kauba ühendusesisene käive või ta on maksustamisperioodi jooksul võõrandanud kaupa edasimüüjana kolmnurktehingus;
+- 1) tal on maksustamisperioodi jooksul tekkinud kauba ühendusesisene käive, ta on maksustamisperioodi jooksul võõrandanud kaupa edasimüüjana kolmnurktehingus või ta on toimetanud Eestist teise liikmesriiki nõudmiseni varu, sealhulgas juhul, kui nõudmiseni varu soetaja muutub või nõudmiseni varu on toimetatud Eestisse tagasi;
 
 - 2) ta on maksustamisperioodi jooksul osutanud teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele käesoleva seaduse § 10 lõike 4 punktis 9 nimetatud teenust, mis kuulub maksustamisele, välja arvatud nullprotsendise maksumääraga maksustamisele, teenuse saaja liikmesriigis.
 
