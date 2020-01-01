@@ -2,8 +2,8 @@
 
 (1) Mitteresidendist füüsilise isiku maksustamisperioodi tulust arvatakse maha töötuskindlustuse seaduse alusel kinnipeetud töötuskindlustusmaksed.
 
-(2) Eestis maksustatavat tulu saanud lepinguriigi residendist füüsiline isik võib teha 4. peatükis sätestatud mahaarvamisi oma Eestis maksustatavast tulust proportsionaalselt selle osakaaluga tema maksustamisperioodi maksustatavas tulus.
+(2) Eestis maksustatavat tulu saanud lepinguriigi residendist füüsiline isik võib teha oma Eestis maksustatavast tulust 4. peatükis sätestatud mahaarvamisi.
 
 (3) [Kehtetu]
 
-(4) Maksustatava tuluna käsitatakse isiku sellist tulu enne mahaarvamiste tegemist, mis on maksustatav riigis, kus tulu saadi, või isiku residendiriigis. Tuluosa arvestuse tõendamiseks esitab maksumaksja Maksu- ja Tolliametile oma residendiriigi maksuhalduri tõendi. Kui nimetatud tõendil ei ole näidatud isiku kogu maksustatav tulu, tuleb esitada ka tulu saamise riigi maksuhalduri tõend.
+(4) [Kehtetu]

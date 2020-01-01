@@ -2,7 +2,7 @@
 
 (1) Tulumaksu määr, välja arvatud lõigetes 2, 4 ja 5 ning § 43 lõikes 4 nimetatud juhtudel, on 20%.
 
-(1¹) Paragrahvi 1 lõigetes 2–4, 6 ja 7 nimetatud maksuobjekti puhul jagatakse maksustatav summa enne maksumääraga korrutamist arvuga 0,80, välja arvatud käesoleva paragrahvi lõikes 5 nimetatud juhul.
+(1¹) Paragrahvi 1 lõigetes 2–4 ja 6–8 nimetatud maksuobjekti puhul jagatakse maksustatav summa enne maksumääraga korrutamist arvuga 0,80, välja arvatud käesoleva paragrahvi lõikes 5 nimetatud juhul.
 
 (2) Paragrahvi 21 lõigetes 2 ja 3 nimetatud tulu puhul on tulumaksu määr 10%.
 

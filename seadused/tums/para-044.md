@@ -1,6 +1,6 @@
 # § 44. Tuludeklaratsioonid
 
-(1) Residendist füüsiline isik on kohustatud esitama Maksu- ja Tolliametile tuludeklaratsiooni maksustamisperioodi tulude kohta hiljemalt maksustamisperioodile järgneva aasta 31. märtsiks. Maksu- ja Tolliameti e-teenuse vahendusel on tuludeklaratsiooni võimalik esitada alates maksustamisperioodile järgneva aasta 15. veebruarist.
+(1) Residendist füüsiline isik on kohustatud esitama Maksu- ja Tolliametile tuludeklaratsiooni maksustamisperioodi tulude kohta hiljemalt maksustamisperioodile järgneva aasta 30. aprilliks. Maksu- ja Tolliameti e-teenuse vahendusel on tuludeklaratsiooni võimalik esitada alates maksustamisperioodile järgneva aasta 15. veebruarist.
 
 (1¹) Maksu- ja Tolliamet täidab tema käsutuses olevate andmete alusel tuludeklaratsiooni residendist füüsilise isiku maksustamisperioodi tulu ja sellest §-de 23, § 28 ning § 28¹ lõigete 1 ja 2 alusel tehtavate mahaarvamiste, samuti § 57¹ lõikes 5² nimetatud andmetega väärtpaberite võõrandamise kohta ja teeb eeltäidetud tuludeklaratsiooni maksumaksjale kättesaadavaks Maksu- ja Tolliameti e-teenuse vahendusel ning Maksu- ja Tolliameti teeninduskohas, alates maksustamisperioodile järgneva aasta 15. veebruarist. Maksumaksja on eeltäidetud tuludeklaratsiooni kasutamisel kohustatud kontrollima selles toodud andmete õigsust ning nende ebaõigsuse või puudulikkuse korral esitama parandatud ja täiendatud tuludeklaratsiooni.
 
@@ -16,13 +16,13 @@
 
 (3) Paragrahvi 36 lõikes 6 sätestatud juhul on füüsiline isik kohustatud esitama tuludeklaratsiooni ühe kuu jooksul, alates pankroti väljakuulutamisest.
 
-(3¹) Lepingulise investeerimisfondi fondivalitseja ja aktsiaseltsifond on kohustatud esitama § 31² kohaselt maksustatava kasu kohta Maksu- ja Tolliametile tuludeklaratsiooni kuu aja jooksul pärast kasu saamist. Kui lepinguline investeerimisfond või aktsiaseltsifond on saanud § 31³ või 31⁴ kohaselt maksustatavat tulu, millelt ei ole tulumaksu kinni peetud, on fondivalitseja või aktsiaseltsifond kohustatud esitama sellise tulu kohta Maksu- ja Tolliametile tuludeklaratsiooni tulu saamise kalendriaastale järgneva aasta 31. märtsiks.
+(3¹) [Kehtetu]
 
-(4) Mitteresident on kohustatud esitama kalendriaasta jooksul saadud § 29 lõigete 4 ja 5 kohaselt maksustatava kasu kohta Maksu- ja Tolliametile tuludeklaratsiooni hiljemalt järgmise aasta 31. märtsiks. Samaks kuupäevaks esitab tuludeklaratsiooni maksustamisperioodil väärtpabereid võõrandanud mitteresidendist füüsiline isik, kes soovib kasutada § 29 lõikes 4² sätestatud õigust. Kui võõrandati kinnisasi, esitatakse tuludeklaratsioon kuu aja jooksul pärast kasu saamist. Kui võõrandatud kinnisasja eest tasutakse ositi, esitatakse kuu aja jooksul pärast esimese osamakse saamist ka deklaratsioon kokkulepitud tehinguhinna kohta.
+(4) [Kehtetu]
 
-(5) Mitteresident, kes sai Eestis maksustamisele kuuluvat ettevõtlustulu (§ 29 lõige 3), on kohustatud esitama tuludeklaratsiooni maksustamisperioodi ettevõtlustulude kohta. Tuludeklaratsioon esitatakse Maksu- ja Tolliametile maksustamisperioodile järgneva kuue kuu jooksul. Ettevõtluse lõpetamise korral enne maksustamisperioodi lõppu tuleb tuludeklaratsioon esitada kahe kuu jooksul, arvates tegevuse lõpetamisest.
+(5) [Kehtetu]
 
-(5¹) Mitteresident, kes sai § 29 lõike 1, 2, 6, 7, 7¹, 9 või 10 alusel maksustatavat tulu, millelt ei ole § 41 alusel tulumaks kinni peetud, on kohustatud Maksu- ja Tolliametile esitama tuludeklaratsiooni maksustamisperioodi nimetatud tulude kohta hiljemalt maksustamisperioodile järgneva aasta 31. märtsiks.
+(5¹) [Kehtetu]
 
 (5²) Paragrahvi 31¹ lõikes 2 või 3 nimetatud mitteresident esitab nimetatud lõigetes lubatud mahaarvamiste kasutamiseks residendist füüsilise isiku tuludeklaratsiooni.
 
@@ -34,6 +34,16 @@
 
 - 3) [Kehtetu]
 
-(6¹) Füüsilisest isikust ettevõtja, § 22 lõikes 6 ja käesoleva paragrahvi lõikes 1³ nimetatud maksumaksja ning maksustamisperioodil väärtpabereid võõrandanud isik, kes soovivad kasutada § 39 lõikes 3 sätestatud õigust, ning füüsiline isik, kes tegi maksustamisperioodi jooksul §-s 17² nimetatud investeerimiskontole sissemakseid või sellelt väljamakseid, esitavad tuludeklaratsiooni, olenemata lõike 6 punktis 1 sätestatust.
+(6¹) Järgmised isikud esitavad tuludeklaratsiooni, olenemata lõike 6 punktis 1 sätestatust:
+
+- 1) füüsilisest isikust ettevõtja;
+
+- 2) isik, kes tegi maksustamisperioodi jooksul §-s 17² nimetatud investeerimiskontole sissemakseid või sellelt väljamakseid;
+
+- 3) paragrahvi 22 lõikes 6 ja käesoleva paragrahvi lõikes 1³ nimetatud isik;
+
+- 4) isik, kes soovib kasutada § 23 lõikes 4 sätestatud õigust;
+
+- 5) maksustamisperioodil väärtpabereid võõrandanud isik, kes soovib kasutada § 39 lõikes 3 sätestatud õigust.
 
 (7) Tuludeklaratsioonide ning nende lisade vormid ja täitmise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
