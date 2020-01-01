@@ -12,7 +12,7 @@
 
 - 5) filiaali asutamise korral käesoleva seaduse §-s 16 sätestatud nõuetele vastav äriplaan filiaalina lepinguriigis tegutsemise kohta, käesoleva seaduse §-le 50, välja arvatud lõike 3 punktid 9–13, vastavad filiaali sise-eeskirjad ning filiaalis rakendatav raamatupidamise sise-eeskiri.
 
-(2) Käesoleva paragrahvi lõigetes 1, 10 ja 11 nimetatud andmed ning dokumendid esitatakse eesti keeles. Finantsinspektsiooni nõudmisel esitatakse andmed ja dokumendid koos vandetõlgi tehtud või notari kinnitatud tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest, kus makseasutus või e-raha asutus soovib filiaali asutada.
+(2) Käesoleva paragrahvi lõigetes 1, 10 ja 11 nimetatud andmed ning dokumendid esitatakse eesti keeles. Finantsinspektsiooni nõudmisel esitatakse andmed ja dokumendid koos vandetõlgi tehtud tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest, kus makseasutus või e-raha asutus soovib filiaali asutada.
 
 (3) Finantsinspektsioon on kohustatud ühe kuu jooksul kõigi nõutud andmete ja dokumentide saamisest arvates:
 

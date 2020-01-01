@@ -12,4 +12,4 @@
 
 (4²) Käesoleva paragrahvi lõikes 4¹ nimetatud dokument peab olema legaliseeritud või tunnistusega (apostilliga) kinnitatud, kui välisleping ei sätesta teisiti.
 
-(5) Avaldusele lisatud võõrkeelsed dokumendid esitatakse koos vandetõlgi tehtud või notari kinnitatud tõlkega eesti keelde.
+(5) Avaldusele lisatud võõrkeelsed dokumendid esitatakse koos vandetõlgi tehtud tõlkega eesti keelde.

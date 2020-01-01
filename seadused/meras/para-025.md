@@ -12,4 +12,4 @@
 
 - 4) käesoleva seaduse § 15 lõike 1 punktis 14 nimetatud andmed filiaali juhtide kohta.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud andmed ja dokumendid esitatakse eesti keeles. Finantsinspektsiooni nõudmisel esitatakse andmed ja dokumendid koos vandetõlgi tehtud või notari kinnitatud tõlkega selle kolmanda riigi ametlikku keelde või ühte ametlikest keeltest, kus makseasutus või e-raha asutus soovib filiaali asutada.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud andmed ja dokumendid esitatakse eesti keeles. Finantsinspektsiooni nõudmisel esitatakse andmed ja dokumendid koos vandetõlgi tehtud tõlkega selle kolmanda riigi ametlikku keelde või ühte ametlikest keeltest, kus makseasutus või e-raha asutus soovib filiaali asutada.

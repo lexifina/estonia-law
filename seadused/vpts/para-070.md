@@ -6,7 +6,7 @@
 
 - 2) teave selle kohta, kas investeerimisühing kavatseb kasutada investeerimisagenti, ning agendi kasutamise korral agendi nimi, elu- või asukoht, isikukood või selle puudumise korral sünniaeg või registrikood.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud võõrkeelsed andmed ja dokumendid tuleb esitada koos vandetõlgi tehtud või notari kinnitatud eestikeelse tõlkega. Inspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada muus keeles.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud võõrkeelsed andmed ja dokumendid tuleb esitada koos vandetõlgi tehtud eestikeelse tõlkega. Inspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada muus keeles.
 
 (3) Lepinguriigi investeerimisühing võib alustada investeerimisteenuse piiriülest osutamist Eestis pärast seda, kui inspektsioon on saanud käesoleva paragrahvi lõikes 1 nimetatud andmed vastava lepinguriigi väärtpaberiturujärelevalve asutuselt.
 
