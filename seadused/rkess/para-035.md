@@ -10,7 +10,7 @@
 
 (5) Siirdaja teavitab põhjendamatu viivituseta ilmnenud raskest kõrvaltoimest ja raskest kõrvalekaldest hankijat või käitlejat, kes väljastas siirdajale retsipiendile siiratud rakud, koed või elundi.
 
-(6) Hankija või käitleja teavitab põhjendamatu viivituseta Ravimiametit ja riiklikku siirdamisasutust rakkude, kudede ja elundite käitlemisel või selle järel ilmnenud rasketest kõrvalekalletest ja raskest kõrvaltoimest.
+(6) Hankija või käitleja teavitab põhjendamatu viivituseta Ravimiametit ja siirdamiskeskust rakkude, kudede ja elundite käitlemisel või selle järel ilmnenud rasketest kõrvalekalletest ja raskest kõrvaltoimest.
 
 (7) Rakkude, kudede ja elundite hankijal või käitlejal peavad olema välja töötatud ja rakendatud toimingud, mis võimaldavad kohe pärast raske kõrvalekalde või raske kõrvaltoime selgumist hinnata rakkude, kudede või elundite tagasikutsumise vajadust ning võimaluse korral seda teha.
 

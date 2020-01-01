@@ -14,6 +14,6 @@
 
 (2) Hankija ja käitleja peavad rakkude ja kudede hankimise, käitlemise ja siirdamise üle arvestust ning esitavad Ravimiametile iga kalendriaasta 1. aprilliks eelmise kalendriaasta kohta aruande. Ravimiamet koostab ja avaldab koondaruande kalendriaasta 1. maiks.
 
-(3) Hankija ja käitleja peavad elundite hankimise, käitlemise ja siirdamise üle arvestust ning esitavad riiklikule siirdamisasutusele iga kalendriaasta 1. aprilliks eelmise kalendriaasta kohta aruande. Riiklik siirdamisasutus koostab ja avaldab koondaruande kalendriaasta 1. maiks.
+(3) Hankija ja käitleja peavad elundite hankimise, käitlemise ja siirdamise üle arvestust ning esitavad siirdamiskeskusele iga kalendriaasta 1. aprilliks eelmise kalendriaasta kohta aruande. Siirdamiskeskus koostab ja avaldab koondaruande kalendriaasta 1. maiks.
 
 (4) Valdkonna eest vastutav minister kehtestab määrusega rakkude, kudede ja elundite hankimise, käitlemise ja siirdamise aruande koostamise nõuded ja andmete koosseisu.

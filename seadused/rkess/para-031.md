@@ -2,7 +2,7 @@
 
 (1) Elundi siirdamise ooteleht (edaspidi ooteleht) on käesoleva seaduse tähenduses nimekiri isikutest ning nende terviseandmetest, kes ootavad meditsiinilistel näidustustel elundi siirdamist. Ootelehte peetakse üleriigiliselt siiratavate elundite põhiselt.
 
-(2) Ootelehe pidaja on riiklik siirdamisasutus.
+(2) Ootelehe pidaja on siirdamiskeskus.
 
 (3) Ootelehe pidaja kehtestab meditsiinilistest näidustustest lähtuvalt isikute ootelehele registreerimise tingimused ja korra, juhindudes käesoleva seaduse §-s 32 sätestatust.
 

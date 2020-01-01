@@ -6,4 +6,4 @@
 
 (3) Hankija, käitleja ja siirdaja peavad säilitama jälgitavuse tagamiseks vajalikku teavet vähemalt 30 aastat rakkude, kudede või elundi retsipiendile siirdamisest või hävitamisest.
 
-(4) Rakkude, kudede ja elundite jälgitavuse tagamiseks hankija, käitleja, siirdaja, riikliku siirdamisasutuse ja Ravimiameti vahel teabe edastamise nõuded sätestatakse käesoleva seaduse § 22 lõike 3 alusel kehtestatud rakkude, kudede ja elundite hankimise ja käitlemise eeskirjas.
+(4) Rakkude, kudede ja elundite jälgitavuse tagamiseks hankija, käitleja, siirdaja, siirdamiskeskuse ja Ravimiameti vahel teabe edastamise nõuded sätestatakse käesoleva seaduse § 22 lõike 3 alusel kehtestatud rakkude, kudede ja elundite hankimise ja käitlemise eeskirjas.
