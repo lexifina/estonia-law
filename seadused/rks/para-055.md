@@ -8,4 +8,4 @@
 
 (4) Riigikontrolli ametniku pension, välja arvatud jooksva aasta palga alusel arvutatud pension, indekseeritakse iga aasta 1. aprilliks riikliku pensionikindlustuse seaduse § 26 alusel Vabariigi Valitsuse määrusega kinnitatud pensioniindeksiga.
 
-(5) Riigikontrolli ametniku pension makstakse riigieelarvest Riigikontrolli eelarve kaudu.
+(5) Riigikontrolli ametniku pension makstakse riigieelarvest.
