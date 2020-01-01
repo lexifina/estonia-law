@@ -1,3 +1,3 @@
-# § 108.
+# § 108. Tasaarvestamine maksukohustuslase taotlusel
 
-–
+[Kehtetu]

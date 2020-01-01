@@ -1,3 +1,3 @@
-# § 145.
+# § 145. Vaide edastamine
 
 [Kehtetu]

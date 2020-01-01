@@ -1,3 +1,3 @@
-# § 44.
+# § 44. Maksuasja menetlusalluvus
 
 [Kehtetu]

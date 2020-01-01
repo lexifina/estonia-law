@@ -1,3 +1,3 @@
-# § 160.
+# § 160. Karistuse määramise aegumine
 
 [Kehtetu]
