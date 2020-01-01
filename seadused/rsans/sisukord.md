@@ -1,0 +1,15 @@
+# Sisukord
+
+1. peatükk Üldsätted
+
+2. peatükk Rahvusvahelise sanktsiooni riigisisene rakendamine
+
+3. peatükk Finantssanktsiooni rakendamise erisused
+
+4. peatükk Vabariigi Valitsuse sanktsioon
+
+5. peatükk Järelevalve korraldus
+
+6. peatükk Vastutus
+
+7. peatükk Rakendussätted
