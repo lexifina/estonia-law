@@ -1,21 +1,17 @@
-# § 244. Seemne sertifitseerimine ja pakendamine
+# § 244. Seemne ja seemnekartuli sertifitseerimine
 
-(1) Seemne sertifitseerimise eest tasutakse riigilõivu:
+(1) Põldtunnustamise eest tasutakse riigilõivu:
 
-- 1) teraviljakultuuri ja kaunvilja liikide seemnepõllu põldtunnustamise puhul 3 eurot hektari kohta;
+- 1) teraviljakultuuri liigi, õli- ja kiukultuuri liigi, põldoa ja -herne, peedi ning köögiviljakultuuri liigi puhul 14 eurot hektari kohta;
 
-- 2) õlikultuuri, heintaime ja lina liikide seemnepõllu põldtunnustamise puhul 3,5 eurot hektari kohta;
+- 2) söödakultuuri liigi, välja arvatud põldoa ja -herne puhul 7 eurot hektari kohta.
 
-- 3) avamaa köögiviljakultuuri seemnepõllu põldtunnustamise puhul 2,5 eurot 100 ruutmeetri kohta;
+(2) Seemneproovi võtmise eest tasutakse riigilõivu:
 
-- 4) katmikala köögiviljakultuuri seemnepõllu põldtunnustamise puhul 1 euro 100 ruutmeetri kohta.
+- 1) teraviljakultuuri liigi, õli- ja kiukultuuri liigi, põldoa ja -herne, peedi ning köögiviljakultuuri liigi puhul 100 eurot ühe proovi kohta ja lisaks 75 eurot iga järgmise seemneproovi võtmise eest samas ettevõttes sama proovivõtmise korra ajal;
 
-(2) Seemnete sertifitseerimise eesmärgil seemneproovi võtmise eest tasutakse riigilõivu:
+- 2) söödakultuuri liigi, välja arvatud põldoa ja -herne puhul 50 eurot ühe proovi kohta ja lisaks 35 eurot iga järgmise seemneproovi võtmise eest samas ettevõttes sama proovivõtmise korra ajal.
 
-- 1) teraviljakultuuri liikide, õli- ja kiukultuuri liikide, liblikõieliste heintaimede liikide, köögiviljakultuuri liikide, kaunviljade ja lillede puhul 40 eurot ühe proovi kohta ja lisaks 10 eurot iga järgmise seemneproovi võtmise eest samas ettevõttes sama proovivõtmise korra ajal;
+(3) Põldtunnustamise või proovivõtmise eest käesoleva paragrahvi lõigetes 1 ja 2 nimetamata liigi puhul või muul eesmärgil kui seemnete sertifitseerimiseks tasutakse riigilõivu käesoleva paragrahvi lõigetes 1 ja 2 nimetatud köögiviljakultuuri liigi kohta sätestatud määra kohaselt.
 
-- 2) kõrreliste heintaimede puhul 16 eurot ühe proovi kohta ja lisaks 10 eurot iga järgmise seemneproovi võtmise eest samas ettevõttes sama proovivõtmise korra ajal.
-
-(3) [Kehtetu]
-
-(4) Sertifitseeritud seemne idanevusnõuetele vastavuse kindlakstegemise eesmärgil võetud seemneproovi kordusanalüüsimise eest tasutakse riigilõivu 20 eurot.
+(4) Seemnekartuli kvaliteedi määramiseks mugulaproovi võtmise ja visuaalse analüüsimise eest tasutakse riigilõivu 55 eurot kuni viie mugulaproovi eest samas ettevõttes sama proovivõtmise ja analüüsimise korra ajal ning lisaks 10 eurot iga järgmise mugulaproovi eest samas ettevõttes sama proovivõtmise ja analüüsimise korra ajal.
