@@ -4,7 +4,7 @@
 
 (2) Ametipension ja toitjakaotuspension, välja arvatud jooksva aasta palga alusel arvutatud pension, indekseeritakse iga aasta 1. aprilliks riikliku pensionikindlustuse seaduse § 26 alusel Vabariigi Valitsuse määrusega kinnitatud pensioniindeksiga.
 
-(3) Ametipensioni ja toitjakaotuspensioni see osa, mis ületab riikliku pensionikindlustuse seaduse alusel arvutatava vanaduspensioni või toitjakaotuspensioni, makstakse riigieelarvest Riigikontrolli eelarve kaudu.
+(3) Ametipensioni ja toitjakaotuspensioni see osa, mis ületab riikliku pensionikindlustuse seaduse alusel arvutatava vanaduspensioni või toitjakaotuspensioni, makstakse riigieelarvest.
 
 (4) Ametipensioni ja toitjakaotuspensioni saamise ajal ei ole isikul õigust saada teisi riiklikke pensione. Ametipensioni ei suurendata avaliku teenistuse seaduse § 113 alusel. Kui isikul on õigus saada mitut liiki riiklikku pensioni, määratakse talle üks pension tema valikul.
 

@@ -8,4 +8,6 @@
 
 (4) Prokuröri töövõimetuspension ja prokuröri vanaduspension töövõimetuspensioni suuruses, välja arvatud jooksva aasta palgamäära alusel arvutatud pension, indekseeritakse iga aasta 1. aprilliks riikliku pensionikindlustuse seaduse § 26 alusel Vabariigi Valitsuse määrusega kinnitatud pensioniindeksiga.
 
-(5) Prokuröri töövõimetuspension makstakse riigieelarvest Justiitsministeeriumi eelarve kaudu.
+(5) Prokuröri töövõimetuspension makstakse riigieelarvest.
+
+(6) Prokuröri töövõimetuspensionile kohaldatakse riikliku pensionikindlustuse seaduse sätteid, arvestades käesoleva seaduse erisusi.

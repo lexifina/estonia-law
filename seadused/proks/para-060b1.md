@@ -14,4 +14,6 @@
 
 (5) Prokuröril on õigus valida, kas talle makstakse käesoleva seaduse alusel töövõimehüvitist või töövõimetoetuse seaduse alusel töövõimetoetust.
 
-(6) Prokuröri töövõimehüvitis makstakse riigieelarvest Justiitsministeeriumi eelarve kaudu.
+(6) Prokuröri töövõimehüvitis makstakse riigieelarvest.
+
+(7) Prokuröri töövõimehüvitisele kohaldatakse riikliku pensionikindlustuse seaduse sätteid, arvestades käesoleva seaduse erisusi.
