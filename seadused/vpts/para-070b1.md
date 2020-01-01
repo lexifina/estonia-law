@@ -28,7 +28,7 @@
 
 - 2) kinnitus, et investeerimisühingul on päritoluriigis kehtiv tegevusluba, tema tegevus on korrektne ja kooskõlas heade tavadega ning ta järgib rahvusvahelisi rahapesu ja terrorismi rahastamise tõkestamise standardeid.
 
-(5) Käesolevas paragrahvis nimetatud võõrkeelsed andmed ja dokumendid esitatakse koos vandetõlgi tehtud või notari kinnitatud eestikeelse tõlkega. Inspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada muus keeles.
+(5) Käesolevas paragrahvis nimetatud võõrkeelsed andmed ja dokumendid esitatakse koos vandetõlgi tehtud eestikeelse tõlkega. Inspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada muus keeles.
 
 (6) Loa taotlemisele, taotluse läbivaatamisele, loa andmisele ja kehtetuks tunnistamisele kohaldatakse käesoleva seaduse §-des 51–53, § 55 lõigetes 1–4¹ ning §-des 55¹, 56 ja 58 investeerimisühingu tegevusloa ning taotluse kohta sätestatut, kui käesolevast paragrahvist ei tulene teisiti.
 
