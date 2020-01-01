@@ -10,4 +10,6 @@ Tähtajalise elamisloa andmisest keeldutakse, kui:
 
 - 4) taotluse suhtes otsuse tegemise ajaks on sisserände piirarv täitunud või
 
-- 5) isik on võtnud kohustuse Eesti Vabariigist lahkuda, saanud rahvusvahelise abiprogrammi kaudu elamispinna välismaal või saanud Eestist lahkumiseks toetust.
+- 5) isik on võtnud kohustuse Eesti Vabariigist lahkuda, saanud rahvusvahelise abiprogrammi kaudu elamispinna välismaal või saanud Eestist lahkumiseks toetust;
+
+- 6) seda näeb ette rahvusvahelist sanktsiooni või Vabariigi Valitsuse sanktsiooni kehtestav õigusakt.
