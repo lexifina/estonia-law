@@ -1,6 +1,6 @@
-# § 39. Pensioni suuruse arvutamine
+# § 39. Pensioni suuruse arvutamine kaitseväeteenistuse seaduse jõustumisel
 
-(1) Pärast kaitseväeteenistuse seaduse jõustumist tegevteenistusest vabastatud isikul, kellel on õigus tegevteenistuspensionile, on õigus lisaks kaitseväeteenistuse seaduse § 206 lõikes 2 sätestatud pensioni suuruse arvutamise alustele valida tegevteenistuspensioni arvutamise aluseks seni kehtinud kaitseväeteenistuse seaduse alusel isiku lepingulises teenistuses oldud aja viimase viie aasta kõrgeima ametikoha auastmele vastava palgataseme keskmise ja pensioni määramise hetkel isikul olevale auastmele vastava auastmetasu summa.
+(1) Pärast kaitseväeteenistuse seaduse jõustumist tegevteenistusest vabastatud isikul, kellel on õigus tegevteenistuspensionile, on õigus lisaks käesoleva seaduse § 39³ lõikes 5 sätestatud pensioni suuruse arvutamise alustele valida tegevteenistuspensioni arvutamise aluseks seni kehtinud kaitseväeteenistuse seaduse alusel isiku lepingulises teenistuses oldud aja viimase viie aasta kõrgeima ametikoha auastmele vastava palgataseme keskmise ja pensioni määramise hetkel isikul olevale auastmele vastava auastmetasu summa.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud alusel tegevteenistuspensioni taotlemisel ei või tegevteenistuspensioni suuruse arvutamise aluseks võetavast ametikohal teenimisest olla tegevteenistuspensioni määramise taotluse esitamise ajaks möödunud rohkem kui viis aastat.
 
@@ -12,9 +12,9 @@
 
 - 2) lepingulisest teenistusest vabastamisele eelnenud viimase viie aasta kõrgeima ametikoha auastmele vastava palgataseme keskmise ja pensioni määramise hetkel isikul olevale auastmele vastava auastmetasu summa.
 
-(5) Käesoleva paragrahvi lõigetes 1 ja 4 viidatud ametikoha auastmele vastava palgataseme keskmise arvestamise aluseks on seni kehtinud kaitseväeteenistuse seaduse § 153 lõike 3 alusel kehtestatud Vabariigi Valitsuse määruse viimane redaktsioon.
+(5) Käesoleva paragrahvi lõigetes 1 ja 4 viidatud ametikoha auastmele vastava palgataseme keskmise arvestamise aluseks on varem kehtinud kaitseväeteenistuse seaduse (RT I 2000, 28, 167) § 153 lõike 3 alusel kehtestatud Vabariigi Valitsuse 2005. aasta 21. jaanuari määruse nr 12 „Kaadrikaitseväelaste teenistuse tasustamine” viimane redaktsioon, millele kohaldatakse koefitsienti 1,24.
 
-(6) Käesoleva paragrahvi lõigetes 1 ja 4 viidatud auastmetasu arvestamise aluseks on seni kehtinud kaitseväeteenistuse seaduse § 155 lõike 1 alusel kehtestatud Vabariigi Valitsuse määruse viimane redaktsioon.
+(6) Käesoleva paragrahvi lõigetes 1 ja 4 viidatud auastmetasu arvestamise aluseks on varem kehtinud kaitseväeteenistuse seaduse (RT I 2000, 28, 167) § 155 lõike 1 alusel kehtestatud Vabariigi Valitsuse 2005. aasta 21. jaanuari määruse nr 12 „Kaadrikaitseväelaste teenistuse tasustamine” viimane redaktsioon, millele kohaldatakse koefitsienti 1,24.
 
 (7) Käesolevas paragrahvis sätestatud tegevteenistuspensioni maksmisele kohaldatakse kaitseväeteenistuse seaduses sätestatut.
 
