@@ -1,6 +1,6 @@
 # § 35. Tagasipöördumistunnistuse andmise alus
 
-(1) Tagasipöördumistunnistus antakse välisriigis viibivale Eesti kodanikule, kelle reisidokument on muutunud kasutamiskõlbmatuks, hävinud või kaotsi läinud.
+(1) Tagasipöördumistunnistus antakse välisriigis viibivale Eesti kodanikule, kelle reisidokument on muutunud kasutamiskõlbmatuks, hävinud, kehtivuse kaotanud või kaotsi läinud.
 
 (2) Eesti kodaniku välisriigis sündinud alla üheaastasele lapsele antakse tagasipöördumistunnistus sünnitõendi või sünnitunnistuse alusel.
 
