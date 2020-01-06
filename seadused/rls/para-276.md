@@ -4,7 +4,7 @@
 
 (2) Piiripunktis esitatud ühekordse lühiajalise viisa taotluse läbivaatamise eest tasutakse riigilõivu 60 eurot.
 
-(3) Pikaajalise viisa taotluse läbivaatamise eest tasutakse riigilõivu 80 eurot.
+(3) Pikaajalise viisa taotluse läbivaatamise eest tasutakse riigilõivu 100 eurot.
 
 (3¹) Tähtajalise elamisloa kehtivusaja lõppemisest tuleneva Eestis viibimise õiguse pikaajalise viisana vormistamise taotluse läbivaatamise eest tasutakse riigilõivu 30 eurot.
 
