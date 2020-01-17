@@ -1,6 +1,6 @@
 # § 72³. Makseteenuse üleviimisele esitatud nõuete rikkumine
 
-(1) Võlaõigusseaduse §-des 711⁵ ja 721¹–721⁵ sätestatud makseteenuse üleviimisele esitatud nõuete rikkumise eest –
+(1) Võlaõigusseaduse §-des 711⁵, 721¹–721⁴ ja § 721⁵ lõikes 1 sätestatud makseteenuse üleviimisele esitatud nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

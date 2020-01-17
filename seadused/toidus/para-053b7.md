@@ -6,10 +6,10 @@
 
 (3) Käesoleva seaduse §-des 53¹–53⁶ sätestatud väärtegude kohtuväline menetleja on:
 
-- 1) Veterinaar- ja Toiduamet;
+- 1) Veterinaar- ja Toiduamet.
 
 - 2) [Kehtetu]
 
-- 3) Tarbijakaitse ja Tehnilise Järelevalve Amet.
+- 3) [Kehtetu]
 
 (4) Käesoleva seaduse §-des 53³, 53⁵ ja 53⁶ sätestatud väärtegude kohtuväline menetleja Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse §-s 61 nimetatud puu- ja köögivilja turustusstandarditele vastavuse osas on Põllumajandusamet.

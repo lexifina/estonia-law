@@ -1,4 +1,4 @@
-# § 48. Tarbijavaidluse lahendamise menetluse algus ja ettevalmistamine komisjoni istungiks
+# § 48. Tarbijavaidluse lahendamise menetluse algus ja ettevalmistamine vaidluse lahendamiseks
 
 (1) Vaidluse lahendamise menetlus algab tarbija esitatud avalduse menetlusse võtmisega.
 
@@ -22,4 +22,4 @@
 
 (8) Sekretariaat lõpetab menetluse ka juhul, kui menetluse käigus selgub käesoleva seaduse § 47 lõikes 1 toodud avalduse menetlusse võtmisest keeldumise alus.
 
-(9) Kui vaidluse läbivaatamise ettevalmistamise käigus pooled lahenduseni ei jõua, edastab sekretariaat tarbija avalduse koos selle juurde kuuluva materjaliga lahendamiseks komisjoni istungil.
+(9) Kui vaidluse läbivaatamise ettevalmistamise käigus pooled lahenduseni ei jõua, edastab sekretariaat tarbija avalduse koos selle juurde kuuluva materjaliga komisjoni esimehele.

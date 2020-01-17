@@ -18,7 +18,7 @@
 
 - 6) vaidluse suulise arutamise soovi korral tarbija sellekohane tahteavaldus.
 
-(4) Nõude esitamisel saab tarbija tugineda võlaõigusseaduse §-s 101 sätestatud õiguskaitsevahenditele.
+(4) Nõude esitamisel võib tarbija tugineda eelkõige võlaõigusseaduse §-s 101 sätestatud õiguskaitsevahenditele.
 
 (5) Avaldusele lisatakse tõendid, võimaluse korral tehingu tegemist tõendava dokumendi koopia ning kauplejale esitatud kaebuse ja saadud vastuse koopiad.
 

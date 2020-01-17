@@ -28,6 +28,10 @@
 
 (10) Komisjoni esimeeste nimekirja ja liikmete nimekirja võib vajaduse korral täiendada uute esimeeste ja liikmetega.
 
-(11) Iga vaidluse läbivaatamiseks kinnitab Tarbijakaitse ja Tehnilise Järelevalve Ameti peadirektor või tema volitatud ametiisik vähemalt kolmeliikmelise komisjoni koosseisu. Komisjoni koosseisus on esimees ja võrdne arv ettevõtjate ja tarbijate esindajaid.
+(11) Iga vaidluse lahendamiseks kinnitab Tarbijakaitse ja Tehnilise Järelevalve Amet käesoleva paragrahvi lõigetes 5 ja 7 nimetatud nimekirjadesse kantud isikute hulgast komisjoni koosseisu.
+
+(11¹) Komisjoni koosseisus on vähemalt kolm liiget: esimees ning võrdne arv ettevõtjate ja tarbijate esindajaid. Ettevõtlus- või kutseliidu esindaja määratakse komisjoni koosseisu sõltuvalt vaidlusega seotud kaupleja tegevusvaldkonnast. Tarbijate esindajana ei määrata komisjoni koosseisu vaidluse läbivaatamist ettevalmistanud ametnikku.
+
+(11²) Komisjoni koosseisu võib kinnitada üheliikmelisena, kui vaidluse lahendamise ettevalmistamise käigus kogutud teabe ja tõendite alusel on vaidluse asjaolud selged ning vaidlus on võimalik lahendada käesoleva seaduse § 51 lõike 2 kohases kirjalikus menetluses. Üheliikmeline komisjoni koosseis koosneb komisjoni esimehest.
 
 (12) Komisjoni esimehed ja liikmed ei või avaldada neile komisjoni menetluses teatavaks saanud andmeid, mille avaldamine on seadusega keelatud.

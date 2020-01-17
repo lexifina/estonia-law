@@ -14,6 +14,8 @@
 
 - 5) sõlmida koostöökokkuleppeid teiste järelevalveasutustega ning kohaliku omavalitsuse üksustega;
 
-- 6) nõuda maakohtu kaudu tarbijate kollektiivseid huve ebamõistlikult kahjustavate tüüptingimuste ja ebaausate kauplemisvõtete kasutamise keelamist ning tarbija õigusi rikkuva muu tegevuse lõpetamist.
+- 6) nõuda maakohtu kaudu tarbijate kollektiivseid huve ebamõistlikult kahjustavate tüüptingimuste ja ebaausate kauplemisvõtete kasutamise keelamist ning tarbija õigusi rikkuva muu tegevuse lõpetamist;
+
+- 7) teavitada avalikkust kaupleja või tootja tegevusest, mis rikub tarbija õigusi või kahjustab tarbija õigustatud huve, ning teavitada rikkumise tagajärjel kahju kannatanud tarbijaid hüvitise taotlemise võimalustest.
 
 (3) Tarbijakaitse ja Tehnilise Järelevalve Amet ei lahenda tarbija kaebust, mille sisuks on tarbija ja kaupleja vahelisest lepingust tuleneva tarbijavaidluse lahendamine. Tarbija ja kaupleja vahel sõlmitud lepingust tulenevat tarbijavaidlust lahendab Tarbijakaitse ja Tehnilise Järelevalve Ameti juures tegutsev tarbijavaidluste komisjon, lähtudes käesoleva seaduse 6. peatükis sätestatust.
