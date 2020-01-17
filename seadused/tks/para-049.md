@@ -1,3 +1,3 @@
-# § 49. Vaidluste liitmine
+# § 49. Avalduste liitmine
 
-Kui komisjoni menetluses on ühel ajal mitme tarbija esitatud avaldused sama kauplejaga seotud ühetaolise vaidluse lahendamiseks, võib need liita ühte menetlusse, kui nõuded on õiguslikult omavahel seotud ja ühine menetlemine võimaldab vaidlusi kiiremini lahendada.
+Komisjoni sekretariaat võib liita avaldused ühte menetlusse, kui nõuded samale kauplejale põhinevad sarnastel asjaoludel ja õiguslikel alustel ning ühine menetlemine võimaldab nende kiiremat lahendamist.

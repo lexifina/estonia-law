@@ -37,3 +37,11 @@
 (4) Majandus- ja Kommunikatsiooniministeeriumi pädevuses on riiklik järelevalve lennuettevõtja lennutegevusloa Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1008/2008 sätestatud nõuetele vastavuse üle.
 
 (5) Riiklikku järelevalvet käesoleva seaduse § 59¹ nõuete täitmise üle teostab Riigi Infosüsteemi Amet küberturvalisuse seaduses sätestatud pädevuse piires.
+
+(6) Tarbijakaitse ja Tehnilise Järelevalve Ameti pädevuses on riiklik järelevalve:
+
+- 1) Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1107/2006 sätestatud puudega ja liikumispuudega isikute õiguste järgimise üle Eesti territooriumil asuvates lennujaamades ja seoses sealt väljuvate ning sinna saabuvate lendudega;
+
+- 2) Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 261/2004 sätestatud lennureisist mahajätmise ning lendude tühistamise või pikaajalise hilinemise korral hüvitise ja abi andmise nõuete täitmise üle;
+
+- 3) Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1008/2008 kehtestatud lennuteenuse hinnakujunduse läbipaistvuse nõuete täitmise üle.

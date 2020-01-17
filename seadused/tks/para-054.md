@@ -1,6 +1,8 @@
-# § 54. Komisjoni istungi protokoll
+# § 54. Komisjoni istungi protokollimine
 
-(1) Istungi protokolli märgitakse järgmised andmed:
+(1) Poolte osavõtul toimuv istung protokollitakse. Poolte osavõtuta toimuva istungi protokollimise vajaduse otsustab komisjoni esimees.
+
+(1¹) Istungi protokolli märgitakse järgmised andmed:
 
 - 1) istungi toimumise kuupäev ja koht;
 

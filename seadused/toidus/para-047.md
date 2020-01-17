@@ -2,7 +2,7 @@
 
 (1) Veterinaar- ja Toiduamet teostab riiklikku ja haldusjärelevalvet kõigis käitlemisvaldkondades ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1935/2004 artikli 1 lõikes 2 nimetatud materjalide ja esemete üle.
 
-(2) Lisaks Veterinaar- ja Toiduametile teostab riiklikku järelevalvet teabe esitamise kohta kehtestatud nõuete täitmise ning esitatud teabe õigsuse üle jaekaubandusettevõttes Tarbijakaitse ja Tehnilise Järelevalve Amet.
+(2) [Kehtetu]
 
 (3) Veterinaar- ja Toiduamet teeb valla- või linnavalitsusega koostööd teabe edastamisel valla või linna territooriumil toimuva sellise avaliku ürituse kohta, kus käideldakse toitu.
 

@@ -60,7 +60,9 @@
 
 - 9) pärima õigustatud isikule või tema volitatud isikule, notarile ja notari määratud pärandvara inventuuri tegijale ning kohtu määratud pärandvara hooldajale, samuti välisriigi konsulaaresindusele seoses pärandvaraga ja sellega seotud andmetega vastavate kirjalike dokumentide esitamisel;
 
-- 10) korruptsioonivastase seaduse alusel huvide deklaratsiooni kontrollijale deklaratsioonis esitatud andmete õigsuse kontrollimiseks.
+- 10) korruptsioonivastase seaduse alusel huvide deklaratsiooni kontrollijale deklaratsioonis esitatud andmete õigsuse kontrollimiseks;
+
+- 11) Tarbijakaitse ja Tehnilise Järelevalve Ametile tarbijakaitseseaduses sätestatud ülesannete täitmiseks.
 
 (5¹) Krediidiasutus võib kirjalikus või kirjalikku taasesitamist võimaldavas vormis esitatud järelepärimise vastusena avaldada pangasaladuse järgmistele isikutele:
 

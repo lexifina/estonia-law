@@ -1,6 +1,6 @@
-# § 72¹. Maksekontoga seotud tasude võrreldavusele, makseteenuse üleviimisele ja põhimakseteenuse lepingu sõlmimisele esitatud nõuete rikkumine
+# § 72¹. Põhimakseteenuse lepingu sõlmimisele esitatud nõuete rikkumine
 
-(1) Võlaõigusseaduse §-des 710¹ ja 711⁴ sätestatud põhimakseteenuse lepingu sõlmimisele esitatud nõuete rikkumise eest –
+(1) Võlaõigusseaduse §-s 710¹ sätestatud põhimakseteenuse lepingu sõlmimisele esitatud nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

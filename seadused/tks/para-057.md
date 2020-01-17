@@ -1,6 +1,8 @@
 # § 57. Otsuse tegemine
 
-(1) Komisjon teeb otsuse pärast vaidluse arutamist istungil. Otsuse tegemise juures viibivad ainult komisjoni liikmed.
+(1) Komisjon teeb otsuse pärast vaidluse läbivaatamist. Otsuse tegemise juures viibivad ainult komisjoni liikmed.
+
+(1¹) Käesoleva seaduse § 41 lõikes 11² nimetatud üheliikmelise komisjoni otsuse teeb komisjoni esimees ja sellele ei kohaldata käesoleva paragrahvi lõikeid 4 ja 5.
 
 (2) Komisjoni otsus peab olema põhjendatud ning põhinema vaidluse asjaolude õiguslikul hinnangul. Otsuse tegemisel hindab komisjon kõiki tõendeid igakülgselt, täielikult ja objektiivselt.
 

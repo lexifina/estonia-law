@@ -2,7 +2,7 @@
 
 (1) Lennuametil on õigus teha lennuohutust, lennundusjulgestust, lennundustegevust ning õhuruumi kasutamist reguleerivate õigusaktide nõuete täitmise tagamiseks ettekirjutus.
 
-(2) Tarbijakaitse ja Tehnilise Järelevalve Ametil on õigus reisijate lennureisist mahajätmise, lendude tühistamise või pikaajalise hilinemise korral teha lennuettevõtjale ettekirjutus reisijatele hüvitise maksmise ja abi osutamise nõudega.
+(2) Tarbijakaitse ja Tehnilise Järelevalve Ametil on oma pädevuse piires õigus teha lennuettevõtjale või lennujaama haldajale ettekirjutus käesoleva seaduse § 60¹ lõikes 6 nimetatud Euroopa Liidu määrustes sätestatud nõuete rikkumise lõpetamiseks või kohustuste täitmiseks. Ettekirjutust ei ole võimalik teha tarbija ja vedaja vahelise veolepingust tuleneva vaidluse lahendamiseks.
 
 (3) Konkurentsiametil on õigus teha lennujaama haldajale ettekirjutus lennujaama haldaja rakendatavate tasumäärade või lennujaama haldaja muu tegevuse kooskõlla viimiseks käesoleva seaduse 8². peatükis sätestatud nõuetega.
 
