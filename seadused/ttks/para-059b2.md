@@ -10,7 +10,9 @@
 
 (1¹) Riikliku ekspertiisiasutuse kohtuarstlikul eksperdil on kohustus edastada tervise infosüsteemi andmeid surma põhjuse kohta, kui kohtuekspertiisi käigus selgub, et surm on saabunud haiguse või vigastuse tagajärjel.
 
-(1²) Patsiendil on õigus oma terviseseisundi hindamiseks edastada tervishoiuteenuse osutajale tervisedeklaratsioon tervise infosüsteemi kaudu käesoleva seaduse § 4² lõike 3 alusel kehtestatud tingimustel ja korras.
+(1²) Patsiendil on õigus edastada tervise infosüsteemi isikuandmeid teenuste pakkumiseks ja temaga ühenduse võtmiseks, samuti parema tervishoiuteenuse saamiseks ja terviseseisundi hindamiseks, sealhulgas tarkvaralahenduse kasutamiseks vastavalt käesoleva seaduse § 59¹ lõike 3 alusel kehtestatud tervise infosüsteemi põhimääruses sätestatule.
+
+(1³) Tervishoiuteenuse osutajal on õigus edastada tervise infosüsteemi isikuandmeid tarkvaralahenduse kasutamiseks vastavalt käesoleva seaduse § 59¹ lõike 3 alusel kehtestatud tervise infosüsteemi põhimääruses sätestatule.
 
 (2) Valdkonna eest vastutav minister kehtestab määrusega tervise infosüsteemi edastatavate dokumentide andmekoosseisud ning nende esitamise tingimused ja korra.
 
