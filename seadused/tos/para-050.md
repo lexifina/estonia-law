@@ -1,3 +1,3 @@
-# § 50.
+# § 50. Algärakirja vorm
 
 [Kehtetu]
