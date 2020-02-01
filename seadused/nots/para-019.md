@@ -1,3 +1,3 @@
-# § 19.
+# § 19. Ametikohustuste täitmisest eemalviibimine
 
 [Kehtetu]
