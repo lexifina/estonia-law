@@ -1,3 +1,3 @@
-# § 28⁴.
+# § 28⁴. Enampakkumise läbiviimine ja tõestamine
 
 [Kehtetu]

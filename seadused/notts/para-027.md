@@ -1,3 +1,3 @@
-# § 27.
+# § 27. Volituse tõestamine
 
 [Kehtetu]
