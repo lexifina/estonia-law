@@ -6,4 +6,6 @@
 
 (3) Ilmse vea võib notar parandada ka pärast notariaalakti või -märke koostamise lõpetamist tema poolt allkirjastatud ja kuupäevastatud õiendusega. Õienduse kirjutab notar notariaalakti või -märke lõppu pärast allkirju või dokumendi külge köidetud eraldi lehele.
 
+(3¹) Kaugtõestamise korral koostab notar käesoleva paragrahvi lõikes 3 nimetatud juhul õienduse eraldi failina või viitab muudatustele parandatud ärakirja notariaalmärkes.
+
 (4) Kui pärast notariaalakti või -märke valmimist ilmneb vajadus muudatuste või täienduste järele, koostab notar selle kohta eraldi notariaalakti.

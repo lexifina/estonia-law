@@ -11,3 +11,7 @@
 (5) Kui koostatakse mitu notariaalakti, mis täielikult või osaliselt üksteist kordavad, piisab nende korduva osa ühekordsest ettelugemisest ja käesoleva paragrahvi lõike 3 kohaselt läbivaatamiseks esitamisest.
 
 (6) Notar lisab oma allkirjale enda ametinimetuse ja pitsatijäljendi.
+
+(7) Kaugtõestamise puhul tehakse käesolevas seaduses nimetatud toimingud isiku ja tema tahte tuvastamist võimaldava videosilla vahendusel tõestamisviisist tulenevate erisustega ning toiming loetakse tehtuks notari juuresolekul. Notar ja tehingus osalejad allkirjastavad notariaalakti digitaalallkirjaga.
+
+(8) Kaugtõestamise korra ning kaugtõestamise teel tehtavate ametitoimingute ja tehingute nimekirja kehtestab valdkonna eest vastutav minister määrusega.

@@ -32,4 +32,6 @@
 
 - 11) ettevõtja taotlusel teate või taotluse edastamine majandushaldusasutusele majandustegevuse seadustiku üldosa seaduse § 9 lõike 3 alusel, majandushaldusasutuselt dokumentide või muu teabe vastuvõtmine majandustegevuse seadustiku üldosa seaduse § 9 lõike 4 alusel ning haldusakti ettevõtjale kättetoimetamine majandustegevuse seadustiku üldosa seaduse § 60 lõike 4 alusel;
 
-- 12) ettevõtja taotlusel andmete registrisse kandmine majandustegevuse seadustiku üldosa seaduse § 58 lõike 2 alusel.
+- 12) ettevõtja taotlusel andmete registrisse kandmine majandustegevuse seadustiku üldosa seaduse § 58 lõike 2 alusel;
+
+- 13) juriidilise isiku taotlusel tegeliku kasusaaja andmete esitamine.

@@ -6,6 +6,8 @@
 
 (3) Tõestamistoimingu vormid on notariaalne tõestamine (edaspidi tõestamine) ja notariaalne kinnitamine (edaspidi kinnitamine).
 
+(3¹) Tõestamistoimingu võib teha ka kaugtõestamise teel (edaspidi kaugtõestamine).
+
 (4) Notar kajastab tõestamistoimingu käigus isiklikult tajutud asjaolud notariaalaktis või -märkes.
 
 (4¹) Notariaalakt ja -märge on paberdokument, kui seadusest ei tulene teisiti.

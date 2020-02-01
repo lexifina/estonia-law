@@ -20,7 +20,7 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 9) notariaalselt kinnitatava avalduse projekti koostamine – 18,20 eurot;
 
-- 9¹) kohtu kinnistus- või registriosakonnale esitatava avalduse projekti koostamine, avalduse esitaja allkirja kinnitamine ja avaldusest digitaalse ärakirja väljastamine – 35,75 eurot. Kui avalduse esitajaid on mitu, lisandub tasule alates teisest isikust tema allkirja kinnitamise tasu 6,35 eurot;
+- 9¹) kohtu kinnistus- või registriosakonnale esitatava avalduse projekti koostamine, avalduse esitaja allkirja kinnitamine ja avaldusest digitaalse ärakirja väljastamine või juriidilise isiku taotlusel tegeliku kasusaaja andmete esitamine – 35,75 eurot. Kui avalduse esitajaid on mitu, lisandub tasule alates teisest isikust tema allkirja kinnitamise tasu 6,35 eurot;
 
 - 10) erastamisel korteriomandite kinnistamiseks esitatava kinnistamisavalduse tõestamine – 12,75 eurot ühe korteriomandi eseme kohta;
 
