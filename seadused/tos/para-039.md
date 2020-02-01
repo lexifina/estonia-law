@@ -2,6 +2,8 @@
 
 (1) Notar kinnitab allkirja üksnes juhul, kui allkiri on antud või omaks võetud tema juuresolekul. Allkirja omaksvõtmist kinnitab selle andja vastaval dokumendil notari juuresolekul antud omakäelise allkirjastatud märkusega.
 
+(1¹) Digitaalallkirja puhul, mis ei ole antud notari juuresolekul, kinnitab notar üksnes digitaalallkirja kehtivust.
+
 (2) Dokumenti, millel olevat allkirja kinnitatakse, kontrollib notar vaid selleks, et välja selgitada võimalik alus ametitoimingust keeldumiseks.
 
 (3) Notariaalmärkes märgib notar allkirja andnud või omaks võtnud isiku tuvastamiseks vajalikud andmed ning kas allkirja andmine või omaksvõtmine toimus tema juuresolekul.

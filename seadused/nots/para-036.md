@@ -10,4 +10,10 @@
 
 (5) Ametiteenuseid osutab notar oma tööpiirkonnas. Käesoleva seaduse § 32 lõike 3 punktides 3–5 nimetatud ametiteenuseid võib notar osutada ka väljaspool oma tööpiirkonda.
 
+(5¹) Ametitoiminguid on võimalik teha ka tõestamisseaduse § 1 lõikes 3¹ nimetatud kaugtõestamise teel.
+
+(5²) Kaugtõestamise teel tehtavate ametitoimingute nimekiri kehtestatakse tõestamisseaduse § 13 lõike 8 alusel.
+
 (6) Väljaspool Eestit on notari ametitegevus keelatud ning seda keeldu rikkudes tehtud ametitoimingud ning ametiteenuse osutamisena tehtud tõestamistoimingud on tühised.
+
+(7) Ametitoimingu tegemise korral tõestamisseaduse § 1 lõikes 3¹ nimetatud kaugtõestamise teel loetakse ametitoimingu tegemise kohaks Eesti.
