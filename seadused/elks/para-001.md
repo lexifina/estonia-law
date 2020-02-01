@@ -6,6 +6,10 @@
 
 (2) Käesolevat seadust kohaldatakse Euroopa Liidu ja Euroopa Majanduspiirkonna liikmesriigi kodaniku, kes ei ole Eesti kodanik, ja Šveitsi Konföderatsiooni kodaniku (edaspidi Euroopa Liidu kodanik) ning nende perekonnaliikmete suhtes, kui käesolevas seaduses ei sätestata teisiti.
 
+(2¹) Käesolevat seadust kohaldatakse Ühendkuningriigi kodaniku suhtes (edaspidi ka Euroopa Liidu kodanik), kellel on elamisõigus või kes omandab elamisõiguse Eestis 2021. aasta 31. märtsi seisuga, arvestades käesoleva seaduse §-s 14¹, § 41 lõikes 4 ja § 43 lõikes 1¹ sätestatud erisusi.
+
+(2²) Käesolevat seadust kohaldatakse käesoleva paragrahvi lõikes 2¹ nimetatud Ühendkuningriigi kodaniku perekonnaliikme suhtes, arvestades käesoleva seaduse § 48 lõikes 1¹ sätestatud erisusi.
+
 (3) Käesolevat seadust ei kohaldata riigikaitseseaduse alusel Eestis viibiva Euroopa Liidu kodaniku ja tema perekonnaliikme suhtes.
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
