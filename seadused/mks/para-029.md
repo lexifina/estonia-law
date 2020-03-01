@@ -106,7 +106,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 44) Lennuametile kohustuste täitmiseks seoses kokkuleppelise esindaja ja tuntud saatja süsteemi ning volitatud ettevõtja süsteemi ühiste turvanõuete tunnustamisega;
 
-- 45) Kultuuriministeeriumile või valdkonna eest vastutava ministri volitatud eraõiguslikule juriidilisele isikule spordiseaduse § 9¹ lõike 7 alusel ettenähtud ulatuses treeneri tööjõukulu määramise nõuetekohasuse kontrollimiseks;
+- 45) Kultuuriministeeriumile või valdkonna eest vastutava ministri volitatud eraõiguslikule juriidilisele isikule spordiseaduse § 9¹ lõike 7 alusel ettenähtud ulatuses treeneri tööjõukulu määramise nõuetekohasuse kontrollimiseks, spordiseaduse § 6¹ lõike 6 punktis 2 nimetatud isikute tööhõive andmete vastavuse kontrollimiseks ning sportlasega sõlmitud lepingu kohta spordiseaduse §-s 10¹ sätestatud sportlasestipendiumi ja §-s 10⁵ sätestatud sportlasetoetuse maksmise eelduste kontrollimiseks;
 
 - 46) riigieelarve seaduse § 53¹ alusel kehtestatud riigisiseste toetusprogrammide elluviimisega seotud isikutele, perioodi 2007–2013 struktuuritoetuse seaduse §-s 1 ja perioodi 2014–2020 struktuuritoetuse seaduse §-s 1 nimetatud fondide korraldusasutusele ning fondispetsiifiliste reeglite alusel toetuse andmisega tegelevatele isikutele ulatuses, mis on vajalik toetuse saamise nõuetekohasuse, sihipärase kasutamise ja kulude abikõlblikkuse kontrollimiseks;
 

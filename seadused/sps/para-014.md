@@ -1,8 +1,8 @@
-# § 14. Toetuse taotlemine
+# § 14. Olümpiavõitja riikliku toetuse taotlemine
 
-(1) Toetuse taotlus esitatakse Sotsiaalkindlustusametile.
+(1) Olümpiavõitja riikliku toetuse taotlus esitatakse Sotsiaalkindlustusametile.
 
-(2) Toetuse taotlemiseks esitatakse järgmised dokumendid:
+(2) Olümpiavõitja riikliku toetuse taotlemiseks esitatakse järgmised dokumendid:
 
 - 1) avaldus;
 
@@ -14,6 +14,6 @@
 
 (3) Sotsiaalkindlustusametisse esitatakse originaaldokumendid või ametlikult kinnitatud ärakirjad.
 
-(4) Toetuste taotlemise päevaks loetakse päev, millal Sotsiaalkindlustusamet võtab vastu toetuse taotluse.
+(4) Olümpiavõitja riiklike toetuste taotlemise päevaks loetakse päev, millal Sotsiaalkindlustusamet võtab vastu olümpiavõitja riikliku toetuse taotluse.
 
-(5) Kui toetuse taotlus on saadetud posti teel, loetakse taotlemise päevaks taotluse lähtekohas postitamise kuupäev.
+(5) Kui olümpiavõitja riikliku toetuse taotlus on saadetud posti teel, loetakse taotlemise päevaks taotluse lähtekohas postitamise kuupäev.

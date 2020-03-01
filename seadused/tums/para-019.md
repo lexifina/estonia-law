@@ -30,7 +30,7 @@
 
 - 10) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmääras ja korras spordiseaduse §-s 7 nimetatud isikule spordilähetusega ning loomeliidu poolt loovisikule tema loometööga seotud lähetusega seoses makstavat kulude hüvitist ning välislähetuse päevaraha;
 
-- 10¹) spordiseaduse § 9² alusel makstavat vabatahtliku spordikohtuniku tegevusega seotud kulude hüvitist;
+- 10¹) spordiseaduse § 9² alusel makstavat vabatahtliku spordikohtuniku tegevusega seotud kulude hüvitist ja spordiseaduse § 10⁵ alusel makstavat sportlasetoetust;
 
 - 11) elatist ega perehüvitiste seaduse alusel saadud elatisabi;
 
@@ -71,5 +71,7 @@
 - 1) stipendiumi makstakse § 11 lõike 2 punktis 3 nimetamata isikule;
 
 - 2) stipendium määratakse avaliku konkursi korras, mille kohta on avaldatud teade üleriigilise levikuga päevalehes, kohalikus ajalehes, stipendiumi maksja veebilehel või valdkondlikku teavet sisaldaval veebilehel.
+
+(6¹) Tulumaksuga ei maksustata sportlasestipendiumi, kui see on makstud spordiseaduse §-des 10¹ ja 10⁶ sätestatud alustel, piirmääras ja korras. Eelnimetatud piirmäära hulka arvatakse ka käesoleva paragrahvi lõikes 6 nimetatud isiku poolt sportlasele makstud stipendium.
 
 (7) Stipendium käesoleva seaduse tähenduses on tulevikku suunatud toetus, mida makstakse teadmiste või oskuste omandamise, võimete arendamise ning loomingulise või teadusliku tegevuse soodustamiseks. Stipendiumina ei käsitata väljamakset, millega tunnustatakse või tasustatakse mingit tegevust või mille tegemisega väljamakse tegija omandab õigused teosele.
