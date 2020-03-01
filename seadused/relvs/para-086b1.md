@@ -1,6 +1,6 @@
 # § 86¹. Laskeinstruktor
 
-(1) Laskeinstruktor on käesoleva seaduse mõistes laskevõistlust või laskeharjutust läbiviiv ja laskealast tegevust korraldav isik, kellele laskespordiorganisatsioon on väljastanud laskeinstruktori litsentsi. Laskespordiorganisatsioon on rahvusvahelise spordialaliidu tunnustatud, laskmisega seotud Eesti spordialaorganisatsioon.
+(1) Laskeinstruktor on käesoleva seaduse mõistes laskevõistlust või laskeharjutust läbiviiv ja laskealast tegevust korraldav isik, kellele laskespordiorganisatsioon on väljastanud laskeinstruktori litsentsi.
 
 (2) Laskeinstruktor on kohustatud:
 

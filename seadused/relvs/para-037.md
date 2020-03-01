@@ -8,7 +8,7 @@
 
 - 2) ärakirja juriidilise isiku otsusest juriidilise isiku relvade ja laskemoona eest vastutava isiku ja tema asendaja määramise kohta;
 
-- 3) õiendi, milles on vastutava isiku ja tema asendaja ees- ja perekonnanimi, isikukood, elukoht, ametikoht ja telefoninumber, andmed eksami sooritamise kohta;
+- 3) õiendi, milles on vastutava isiku ja tema asendaja ees- ja perekonnanimi, isikukood, elukoht, ametikoht ja telefoninumber;
 
 - 4) juriidilise isiku põhikirja (-määruse);
 

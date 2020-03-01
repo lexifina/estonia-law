@@ -6,6 +6,8 @@
 
 - 2) vastava spordialaga tegelemiseks;
 
+- 2¹) tegelemiseks spordialaga, kus on vaja kasutada piiratud käibega padrunisalvega tulirelva;
+
 - 3) turvalisuse tagamiseks (enese ja vara kaitseks);
 
 - 4) kutsealal tegutsemiseks;

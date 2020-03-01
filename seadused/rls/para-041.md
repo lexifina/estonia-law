@@ -2,7 +2,7 @@
 
 Riigilõivu tasumisest on vabastatud:
 
-- 1) laskespordiga tegelev spordiorganisatsioon, mis on Eestis registreeritud ja mille põhiülesanne on laskespordi edendamine, sporditulirelva ja selle laskemoona omamiseks, valdamiseks, edasitoimetamiseks ning veoks vajalike, käesoleva seaduse §-des 263–266 nimetatud toimingute eest;
+- 1) relvaseaduses sätestatud nõuetele vastav laskespordiorganisatsioon sporditulirelva ja selle laskemoona omamiseks, valdamiseks, edasitoimetamiseks ning veoks vajalike, käesoleva seaduse §-des 263–266 nimetatud toimingute eest;
 
 - 2) isik, keda seaduses sätestatud korras on autasustatud nimelise tulirelvaga, nimelisele tulirelvale relvaloa väljastamise eest;
 

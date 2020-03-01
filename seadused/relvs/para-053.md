@@ -1,6 +1,6 @@
 # § 53. Juriidilise isiku relvakandmisluba
 
-(1) Juriidilise isiku relvakandmisloa väljastab töötajale või laskespordiorganisatsiooni liikmele Politsei- ja Piirivalveamet juriidilise isiku avalduse alusel, kui töötajal või laskespordiorganisatsiooni liikmel on kehtiv relvaluba.
+(1) Juriidilise isiku relvakandmisloa väljastab töötajale või laskespordiklubi liikmele Politsei- ja Piirivalveamet juriidilise isiku avalduse alusel, kui töötajal või laskespordiklubi liikmel on kehtiv relvaluba.
 
 (2) Relvakandmisloa väljastamise avalduses märgitakse isiku ees- ja perekonnanimi, ametikoht, isikukood ja elukoht ning selle relva liik ja mark, mille kandmiseks luba taotletakse.
 
@@ -14,7 +14,7 @@
 
 (6¹) Relvakandmisloa kehtivuse peatamine ja kehtetuks tunnistamine toimub käesoleva seaduse §-s 43 kehtestatud alustel ja korras.
 
-(6²) Relvakandmisluba kaotab kehtivuse töötaja töösuhte lõppemisel või laskespordiorganisatsiooni liikme lahkumisel laskespordiorganisatsioonist, samuti juriidilise isiku lõppemisel või tema taotluse alusel. Sellisel juhul on isikul õigus vahetada relvakandmisluba relvaloa vastu.
+(6²) Relvakandmisluba kaotab kehtivuse töötaja töösuhte lõppemisel või laskespordiklubi liikme lahkumisel laskespordiklubist, samuti juriidilise isiku lõppemisel või tema taotluse alusel. Sellisel juhul on isikul õigus vahetada relvakandmisluba relvaloa vastu.
 
 (7) Relvakandmisloa vormi kehtestab valdkonna eest vastutav minister määrusega.
 

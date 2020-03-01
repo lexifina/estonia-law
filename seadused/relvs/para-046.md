@@ -6,7 +6,7 @@
 
 (2) Juriidiline isik peab hoidma relva tema poolt määratud hoiukohas.
 
-(3) Tulirelva hoidmiseks peab olema hoiukoht, mis on selleks kohandatud ja põranda, seina või ehituskonstruktsiooni külge statsionaarselt kinnitatud raudkapp (edaspidi relvakapp).
+(3) Tulirelva hoidmiseks peab olema hoiukoht, mis on selleks kohandatud ja põranda, seina või ehituskonstruktsiooni külge statsionaarselt kinnitatud kapp (edaspidi relvakapp).
 
 (4) Üle kaheksa tulirelva hoidmiseks peab olema hoiukoht, milleks on spetsiaalselt kohandatud ruum (edaspidi relvahoidla) või relvakapp üheksa või enama tulirelva hoidmiseks.
 
@@ -30,9 +30,9 @@
 
 (7) Teisi relvi hoitakse hoiukohas, mis asub relvakapis, lukustatavas sahtlis või laekas.
 
-(8) Relvakapp, lukustatav sahtel ega laegas ei ole nõutav ühe relva ja selle laskemoona puhul. Sel juhul tuleb relva ja selle laskemoona hoida hoiukohas, mis on kõrvalisele isikule raskesti avastatav ja kättesaadav.
+(8) Relvakapp, lukustatav sahtel ega laegas ei ole nõutav ühe relva ja selle laskemoona puhul. Sel juhul tuleb relva ja selle laskemoona hoida hoiukohas, mis on kõrvalisele isikule raskesti avastatav ja kättesaadav. Ühte piiratud käibega padrunisalvega tulirelva ja selle laskemoona tuleb hoida käesoleva paragrahvi lõigetes 3–6 sätestatud korras.
 
-(8¹) Akustilist relva tuleb hoida hoiukohas, mis on kõrvalisele isikule raskesti avastatav ja kättesaadav. Rohkem kui üht akustilist relva tuleb hoida käesoleva paragrahvi lõikes 3 sätestatud korras.
+(8¹) Akustilist relva tuleb hoida hoiukohas, mis on kõrvalisele isikule raskesti avastatav ja kättesaadav. Rohkem kui ühte akustilist relva ja vähemalt ühte piiratud käibega padrunisalvega akustilist relva tuleb hoida relvakapis.
 
 (9) Politsei- ja Piirivalveamet kontrollib vähemalt kaks korda aastas juriidilise isiku relvade ja laskemoona hoidmise nõuete täitmist. Kontrollimise tulemuse kohta koostatakse akt kahes eksemplaris, millest üks antakse kontrollitavale isikule ja teine lisatakse relvatoimikusse.
 

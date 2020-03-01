@@ -1,6 +1,6 @@
 # § 75. Relvade ja laskemoona arvestus nende valmistamisel ja müümisel
 
-(1) Tegevusloa alusel relvi, tulirelva osi või laskemoona valmistav või müüv isik on kohustatud pidama eraldi arvestust relvade, tulirelva oluliste osade, helisummutite, lasersihikute ning laskemoona valmistamise ja müümise kohta.
+(1) Tegevusloa alusel relvi, tulirelva osi või laskemoona valmistav või müüv isik on kohustatud pidama eraldi arvestust relvade, tulirelva oluliste osade, helisummutite, lasersihikute, piiratud käibega padrunisalvede ning laskemoona valmistamise ja müümise kohta.
 
 (2) Arvestust peetakse nööritud ja Politsei- ja Piirivalveameti pitseriga kinnitatud relvaraamatus ja laskemoonaraamatus. Relvaraamatu ja laskemoonaraamatu vormi kehtestab valdkonna eest vastutav minister määrusega.
 

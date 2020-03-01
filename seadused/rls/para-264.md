@@ -1,7 +1,7 @@
 # § 264. Relvaeksami vastuvõtmine
 
-(1) Relvaseaduse § 35 lõikes 5 sätestatud relvaeksami vastuvõtmise eest tasutakse riigilõivu 30 eurot. Kui isik ei soorita nimetatud eksamit, tasutakse uue eksami vastuvõtmise eest riigilõivu samas määras.
+(1) Relvaseaduse § 35 lõikes 5 sätestatud relvaeksami vastuvõtmise eest tasutakse riigilõivu 30 eurot. Kui isik ei soorita nimetatud eksamit või sooritab üksnes osa eksamist, tasutakse uue eksami sooritamise eest riigilõivu samas määras.
 
-(2) Kui relvaseaduse § 35 lõikes 5 sätestatud relvaeksami käigus sooritatakse üksnes teooriaeksam või relva käsitsemise katse, tasutakse riigilõivu 15 eurot.
+(2) Kui relvaeksami käigus sooritatakse relvaseaduse § 26 lõikest 2, § 35 lõikest 5 või 8 või § 41 lõikest 3¹ tulenevalt üksnes teooriaeksam või relva käsitsemise katse, tasutakse riigilõivu 15 eurot.
 
 (3) [Kehtetu]

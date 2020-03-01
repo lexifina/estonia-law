@@ -19,3 +19,5 @@
 (8) Juhul kui võõrandamisele kuuluvat relva ja laskemoona ei ole nende omanik või valdaja käesoleva paragrahvi lõikes 6 ettenähtud tingimustel võõrandanud, kuulub hoiule antud relv või laskemoon sundvõõrandamisele.
 
 (9) Laskekõlbmatuna üleantud relv ja laskemoon hävitatakse käesoleva seaduse §-s 83 kehtestatud korras.
+
+(10) Piiratud käibega padrunisalve käitlemisele kohaldatakse sama korda, mis on kehtestatud käesolevas paragrahvis relva käitlemise kohta.

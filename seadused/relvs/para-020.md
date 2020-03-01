@@ -32,9 +32,9 @@
 
 - 2) soomustläbiv laskemoon – tulirelva padrun, mille kuulil on soomustläbistav kõvasüdamik;
 
-- 3) lõhke-laskemoon – tulirelva padrun, mille kuul sisaldab laengut, mis kokkupõrkel takistusega lõhkeb (plahvatab);
+- 3) soomust läbistava toimega lõhkelaskemoon ja sellise laskemoona kuulid;
 
-- 4) süüte-laskemoon – tulirelva padrun, mille kuul sisaldab ainet, mis kokkupõrkel takistusega süttib põlema;
+- 4) soomust läbistava toimega süütelaskemoon ja sellise laskemoona kuulid;
 
 - 5) õõnsaotsalise kuuliga püstoli- ja revolvripadrun;
 

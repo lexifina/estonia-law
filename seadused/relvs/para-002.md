@@ -18,11 +18,11 @@
 
 - 5) lõhkematerjalile ja pürotehnilisele tootele lõhkematerjaliseadusega reguleeritud küsimustes, välja arvatud sõjalise otstarbega laskemoonale ja pürotehnilisele tootele ning lahingumoonale, kui käesolev seadus ei sätesta teisiti;
 
-- 5¹) seadeldisele, millel on padrunipesa ja mis on valmistatud üksnes paukpadrunite või pürotehnilise signaali andmiseks mõeldud laskemoonaga tulistamiseks;
+- 5¹) [Kehtetu]
 
 - 6) terariistale, mis on valmistatud kasutamiseks koduses majapidamises või olmes ja millel puuduvad käesoleva seaduse § 20 lõike 2 punktis 2 nimetatud eritunnused;
 
-- 7) riigi- ja munitsipaalmuuseumi relvakollektsioonile, välja arvatud käesoleva seaduse § 25 lõikes 10 sätestatud juhul;
+- 7) [Kehtetu]
 
 - 8) ametirelvadele, nende laskemoonale ning valitsusasutuse või Kaitseliidu valduses olevale lahingumoonale, kui käesolev seadus ei sätesta teisiti;
 
@@ -30,8 +30,8 @@
 
 - 10) ametirelvale ja selle laskemoonale, mida kannab relvastatud pardasaatja või teise riigi pädeva asutuse ametnik, kes on kaasatud politsei või tolli tegevusse välislepingu või Euroopa Liidu õigusakti alusel, välja arvatud käesoleva seaduse §-s 3¹ sätestatud juhul;
 
-- 11) riigi omandis olevale relvale ja laskemoonale, mida riiklik ekspertiisiasutus kasutab ekspertiiside tegemiseks, välja arvatud käesoleva seaduse §-s 10¹ sätestatud juhul.
+- 11) riigi omandis ja riikliku ekspertiisiasutuse valduses olevale relvale ja laskemoonale, mida riiklik ekspertiisiasutus kasutab ekspertiiside tegemiseks, välja arvatud käesoleva seaduse §-s 10¹ sätestatud juhul.
 
-(2) Käesoleva seaduse 8. ja 8¹. peatükki ei kohaldata teises riigis laskekõlbmatuks muudetud tulirelvale, mis on toodud Eestisse eesmärgiga seda siin püsivalt vallata.
+(2) [Kehtetu]
 
 (3) Käesolevas seaduses Euroopa Liidu ja Euroopa Liidu liikmesriikide kohta sätestatut kohaldatakse ka Euroopa Majanduspiirkonna lepinguriikide ja Šveitsi suhtes.

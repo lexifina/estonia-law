@@ -26,11 +26,13 @@
 
 - 9) allveerelv.
 
-(2) Piiramata tsiviilkäibega padrunikomponendid on kuulid, haavlid ja padrunikestad.
+(2) Piiramata tsiviilkäibega padrunikomponent on kuul, haavel või muu lendkeha ja padrunikest.
 
 (3) Piiramata tsiviilkäibega relvale ja laskemoonale laieneb käesolev seadus üksnes käesoleva paragrahvi lõigete 4–9 ning käesoleva seaduse § 10 lõike 1 ja § 28 lõike 2 osas.
 
 (4) Piiramata tsiviilkäibega relva ega selle laskemoona ei või soetada, omada, vallata, kanda, hoida ega edasi toimetada alla 18-aastane isik.
+
+(4¹) Käesoleva paragrahvi lõike 1 punktis 2¹ nimetatud relva kandmisele kohaldatakse käesoleva seaduse § 50 lõigetes 2–4 sätestatut.
 
 (5) Käesoleva paragrahvi lõike 1 punktides 2 ja 4–9 nimetatud relva võib vallata, kanda, hoida ja edasi toimetada vastavat spordiala harrastav vähemalt kümneaastane isik.
 

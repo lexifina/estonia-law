@@ -55,3 +55,31 @@
 - 2) võõrandama tulirelva olulise osa käesoleva seadusega kehtestatud korras või
 
 - 3) esitama taotluse käesoleva seaduse alusel tulirelva olulise osa laskekõlbmatuks muutmiseks või selle laskekõlbmatusnõuetele vastavuse tuvastamiseks.
+
+(22) Käesoleva seaduse § 43 lõike 3 punktis 9¹ sätestatut ei kohaldata isikule, kelle nimele on enne 2020. aasta 1. märtsi registreeritud piiratud käibega padrunisalvega relv.
+
+(23) Käesoleva seaduse § 43 lõike 3 punktis 9¹ sätestatut ei kohaldata isikule, kelle nimele on enne 2020. aasta 1. märtsi antud soetamisluba piiratud käibega padrunisalvega relvale.
+
+(24) Isikul, kelle nimele on enne 2020. aasta 1. märtsi registreeritud piiratud käibega padrunisalvega relv, on õigus seda relva omada ja vallata senistel tingimustel kuni relva võõrandamiseni.
+
+(25) Isik, kelle nimele on enne 2020. aasta 1. märtsi registreeritud käesoleva seaduse § 28 lõike 1 punktis 2 nimetatud otstarbega piiratud käibega padrunisalvega relv ja kes soovib soetada piiratud käibega padrunisalve, peab taotlema Politsei- ja Piirivalveametilt relvaloa vahetamist ja relva otstarbe muutmist käesoleva seaduse § 28 lõike 1 punktis 2¹ nimetatud otstarbeks. Relvaloa vahetamise korral riigilõivu ei tasuta.
+
+(26) Isik, kelle valduses on 2020. aasta 1. märtsil piiratud käibega padrunisalv, kuid kellel sellise padrunisalve käitlemise õigus puudub, peab selle üle andma Politsei- ja Piirivalveametile või võõrandama isikule, kellel on õigus käidelda piiratud käibega padrunisalve, hiljemalt 2020. aasta 31. augustil.
+
+(27) Isik, kellele on enne 2020. aasta 1. märtsi väljastatud tulirelvapass ja kes soovib selle alusel tulirelva teise riiki edasi toimetada, peab taotlema Politsei- ja Piirivalveametilt käesoleva seaduse § 12¹ kohase relva klassi määramist. Kui relva klassi määramisel on vaja muuta tulirelvapassi kandeid või väljastada uus pass, siis selle toimingu eest riigilõivu ei tasuta.
+
+(28) Isikul, kelle kollektsioneerimisloale on kantud relv või laskemoon, mille kollektsioneerimine pärast 2020. aasta 1. märtsi keelatakse, säilib õigus nende relvade ja laskemoona kollektsioneerimiseks senistel tingimustel kuni nende võõrandamiseni.
+
+(29) Laskespordiorganisatsioon peab tagama käesoleva seaduse § 87⁷ lõigetes 1–3 sätestatud nõuete täitmise hiljemalt 2020. aasta 31. augustil.
+
+(30) Laskespordiklubi peab tagama käesoleva seaduse § 87⁸ lõigetes 1, 2 ja 4 sätestatud nõuete täitmise hiljemalt 2020. aasta 31. augustil.
+
+(31) Isikul, kelle nimele on enne 2020. aasta 1. märtsi registreeritud vastava spordialaga tegelemise otstarbel relv, kuid kes ei kuulu laskespordiklubisse, säilib nimetatud otstarbel relva omamise õigus kuni relvaloa kehtivuse lõppemiseni.
+
+(32) Muuseum, kelle relvakollektsiooni kuulub käesoleva seaduse §-des 19, 20 ja 83³ nimetatud relv või laskemoon, peab hiljemalt 2021. aasta 1. märtsil liituma muuseumide andmekoguga muuseumiseaduse § 15 lõikes 6 sätestatud tingimustel ja korras.
+
+(33) Muuseum, kellel ei ole käesoleva seaduse alusel väljastatud kollektsioneerimisluba ja kes ei täida käesoleva paragrahvi lõikes 32 sätestatud kohustust tähtaegselt või kes ei soovi muuseumide andmekoguga liituda, peab relvad võõrandama või üle andma vastavat õigust omavale isikule või viivitamata esitama taotluse käesoleva seaduse alusel kollektsioneerimisloa väljastamiseks.
+
+(34) Muuseum, kes ei täida käesoleva paragrahvi lõikes 32 või 33 sätestatud tingimusi, peab tema valduses olevad käesoleva seaduse §-des 19, 20 ja 83³ nimetatud relvad andma üle Politsei- ja Piirivalveametile.
+
+(35) Muuseum peab määrama käesoleva seaduse §-s 27² sätestatud vastutava isiku hiljemalt 2021. aasta 1. märtsil.

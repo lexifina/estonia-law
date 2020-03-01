@@ -6,6 +6,8 @@
 
 - 2) vastava spordiala või jahindusega tegelemiseks;
 
+- 2¹) tegelemiseks spordialaga, kus on vaja kasutada piiratud käibega padrunisalvega tulirelva;
+
 - 3) õppetööks relvadega seonduvates õppeainetes;
 
 - 4) kollektsioneerimiseks;

@@ -2,7 +2,9 @@
 
 (1) Relvade või laskemoona müügi tegevusluba omav isik on kohustatud:
 
-- 1) nõudma relva ostjalt isikut tõendava dokumendi ja käesoleva seaduse või Kaitseliidu seaduse alusel väljastatud seda liiki relva soetamisloa esitamist, laskemoona ostjalt aga isikut tõendava dokumendi ja käesoleva seaduse või Kaitseliidu seaduse alusel väljastatud relvaloa esitamist;
+- 1) nõudma relva ostjalt isikut tõendava dokumendi ja käesoleva seaduse või Kaitseliidu seaduse alusel väljastatud seda liiki relva soetamisloa esitamist ning laskemoona või piiratud käibega padrunisalve ostjalt isikut tõendava dokumendi ja käesoleva seaduse või Kaitseliidu seaduse alusel väljastatud relvaloa esitamist;
+
+- 1¹) nõudma relva või laskemoona soetavalt välismaalaselt isikut tõendava dokumendi ja käesoleva seaduse § 30 lõikes 3 või 4 sätestatud dokumendi esitamist;
 
 - 2) nõudma komisjonimüügile antava relva puhul selle võõrandamisluba;
 
@@ -25,5 +27,7 @@
 - 3) teadvalt müüa defektset relva või laskemoona;
 
 - 4) müüa relva või padruneid, millel ei ole tüübikinnitust, välja arvatud komisjonimüügiks võetud relv.
+
+(2¹) Relvade ja laskemoona müügi tegevusluba omav isik võib keelduda terviklike padrunite või laskemoona komponentide omandamise tehingu lõpuleviimisest, mida ta peab tehingu olemuse või ulatuse tõttu põhjendatult kahtlaseks. Igast sellise tehingu tegemise katsest peab viivitamata teavitama Politsei- ja Piirivalveametit.
 
 (3) Nõuded relva ja laskemoona müügikohale kehtestab valdkonna eest vastutav minister määrusega.

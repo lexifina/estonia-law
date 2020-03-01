@@ -4,7 +4,7 @@
 
 (2) Soetamisloa või relvaloa saamiseks on taotleja kohustatud esitama:
 
-- 1) kirjaliku avalduse, näidates selles soetada soovitava relva otstarbe, margi või liigi või konkreetse relva ja ka selle omaniku, kui tegemist on paralleelrelvaloa taotlemisega;
+- 1) avalduse, näidates selles soetada soovitava relva otstarbe, margi või liigi või konkreetse relva ja ka selle omaniku, kui tegemist on paralleelrelvaloa taotlemisega;
 
 - 2) dokumendid, mis tõendavad tema vastavust käesoleva seaduse §-s 29 või 30 sätestatud nõuetele;
 
@@ -18,6 +18,8 @@
 
 (2¹) Enne soetamisloa või relvaloa taotluse esitamist peab taotleja tasuma riigilõivu.
 
+(2²) Kui taotleja esitab avalduse Politsei- ja Piirivalveametis, kus tema isikusamasus tuvastatakse, kinnitab ta elektroonilise avalduse puhul selles esitatud andmete õigsust elektroonilise märkega.
+
 (3) [Kehtetu]
 
 (4) Paralleelrelvaloa taotleja peab esitama ka relvaomaniku kirjaliku nõusoleku tema relva kasutamiseks paralleelrelvaloa alusel.
@@ -26,7 +28,7 @@
 
 (5¹) Relvaeksam sooritatakse eesti keeles. Kui isik ei valda eesti keelt, võib ta sooritada teooriaeksami tõlgi abil muus keeles, kusjuures tõlkimise kulud kannab eksamit sooritada soovinud isik.
 
-(5²) Enne relvaeksami sooritamist peab isik tasuma riigilõivu. Kui relvaeksami käigus sooritatakse üksnes teooriaeksam või relva käsitsemise katse, tasutakse riigilõiv selle relvaeksami osa eest.
+(5²) Enne relvaeksami sooritamist peab isik tasuma riigilõivu.
 
 (6) Relvaeksami nõuded ja läbiviimise korra ning soetamisloa ja relvaloa andmise korra kehtestab valdkonna eest vastutav minister määrusega.
 

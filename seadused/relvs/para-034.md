@@ -8,15 +8,37 @@
 
 - 3) kes on sooritanud käesoleva seaduse § 35 lõikes 5 sätestatud eksami.
 
-(1¹) Isik, kes taotleb relvaluba akustilisele relvale käesoleva seaduse § 28 lõike 1 punktis 6 sätestatud otstarbel, peab esitama Politsei- ja Piirivalveametile tõendi selle kohta, et ta on:
+(1¹) Isik, kes taotleb relvaluba akustilisele relvale käesoleva seaduse § 28 lõike 1 punktis 6 sätestatud otstarbel, peab lisaks käesoleva paragrahvi lõikes 1 nimetatule esitama Politsei- ja Piirivalveametile tõendi selle kohta, et ta on:
 
 - 1) sellise Eesti äriregistrisse või mittetulundusühingute ja sihtasutuste registrisse kantud äriühingu, mittetulundusühingu või sihtasutuse liige, kelle üks põhikirjalisi tegevusi on ajalooliste sündmuste taasetendamine, või
 
 - 2) etendusasutuste seaduse tähenduses sellise etendusasutuse töötaja või juriidilise isiku liige, kes on Eesti äriregistrisse või mittetulundusühingute ja sihtasutuste registrisse kantud äriühing, mittetulundusühing või sihtasutus, kelle üks põhikirjalisi tegevusi on korraldada avalikkusele mõeldud üritusi, kus võib olla vaja kasutada akustilist relva.
 
+(1²) Isik, kes taotleb relvaluba käesoleva seaduse § 28 lõike 1 punktis 2 sätestatud otstarbel, peab lisaks käesoleva paragrahvi lõikes 1 nimetatule tõendama, et ta on vastava spordialaga tegeleva laskespordiklubi liige.
+
+(1³) Isik, kes taotleb relvaluba käesoleva seaduse § 28 lõike 1 punktis 2¹ sätestatud otstarbel, peab lisaks käesoleva paragrahvi lõikes 1 nimetatule tõendama, et ta harjutab aktiivselt laskevõistlustel osalemiseks või osaleb laskevõistlustel, mida on tunnustanud laskespordiorganisatsioon või rahvusvaheline ametlikult tunnustatud laskespordiföderatsioon.
+
+(1⁴) Käesoleva paragrahvi lõikes 1³ nimetatud isik peab esitama Politsei- ja Piirivalveametile tõendi selle kohta, et:
+
+- 1) ta on taotlemisele eelnenud kahe aasta jooksul olnud laskespordiklubi liige vähemalt 12 kuud;
+
+- 2) ta on taotlemisele eelnenud 12 kuu jooksul vähemalt korra osalenud laskevõistlusel, mille on korraldanud laskespordiorganisatsioon, või laskevõistlusel, kuhu on laskespordiorganisatsioon korraldajana kaasatud;
+
+- 3) laskespordiklubi kinnitusel on piiratud käibega padrunisalvega sporditulirelv vajalik tema harrastatava laskespordiala jaoks.
+
 (2) Füüsilise isiku relvaluba annab selle omajale õiguse käidelda relvaloale kantud relva või sama liiki relva ja selle laskemoona ning helisummutit ja lasersihikut käesoleva seaduse ning selle alusel kehtestatud õigusaktidega sätestatud tingimustel ja korras. Relvaluba, millele on kantud vaid relva liik, annab selle omajale õiguse soetada relva kasutusse andmise üleandmise-vastuvõtmise akti alusel kasutusse võetud relva laskemoona.
 
-(2¹) Füüsilise isiku relvaloale kantakse isiku registreeritud relv ja temale lubatud relva liik tulenevalt käesoleva seaduse § 11 punktidest 1–5 ja § 12 lõike 1 punktidest 1–3.
+(2¹) Füüsilise isiku relvaloale kantakse:
+
+- 1) isiku andmed;
+
+- 2) isiku nimele registreeritud relva või tulirelva olulise osa mark, mudel, kaliiber ja markeering;
+
+- 3) relva või tulirelva olulise osa otstarve, lähtudes käesoleva seaduse § 28 lõike 1 punktides 1–6 sätestatust;
+
+- 4) isikule lubatud relva liik, lähtudes käesoleva seaduse § 11 punktis 1–4 või 8 ja § 12 lõikes 1 sätestatust;
+
+- 5) relva või tulirelva olulise osa hoiukoht.
 
 (3) Füüsilisele isikule kuuluva relva kohta võidakse väljastada mitu relvaluba. Relvaluba, mis on väljastatud füüsilisele isikule, kes ei ole relva omanik, nimetatakse paralleelrelvaloaks.
 
@@ -24,7 +46,13 @@
 
 (5) [Kehtetu]
 
-(6) Juriidilise isiku relvaluba annab selle omajale õiguse vastava laskemoona ja helisummuti soetamiseks, relva, helisummuti ja laskemoona hoidmiseks ja edasitoimetamiseks (veoks) ning õiguse anda relva ja laskemoona oma töötajale või relva, helisummutit ja laskemoona Eesti laskespordiorganisatsiooni (edaspidi laskespordiorganisatsioon) liikmele kandmiseks käesoleva seaduse ning selle alusel antud õigusaktidega kehtestatud korras ja tingimustel.
+(6) Juriidilise isiku relvaluba annab selle omajale käesoleva seaduse ja selle alusel antud õigusaktidega kehtestatud korras ja tingimustel õiguse:
+
+- 1) soetada vastav laskemoon, helisummuti ja piiratud käibega padrunisalv;
+
+- 2) hoida ja edasi toimetada (vedada) relva, helisummutit, laskemoona ja piiratud käibega padrunisalve;
+
+- 3) anda relva, helisummutit, laskemoona ja piiratud käibega padrunisalve oma töötajale, laskespordiklubi liikmele või käesoleva seaduse § 31 lõike 5¹ punktides 1 ja 2 nimetatud isikule kandmiseks ja edasi toimetamiseks.
 
 (7) Relvaloa kehtivusaeg on kuni viis aastat. Relvaloa kehtivusaeg ei saa olla pikem kui isikule väljastatud tervisetõendi kehtivusaeg. Paralleelrelvaloa kehtivus on piiratud relvaomaniku relvaloa kehtivusega ja paralleelrelvaluba kaotab kehtivuse relvaomaniku relvaloa kehtetuks tunnistamise korral või relvaomaniku taotluse puhul. Sellisel juhul on isikul õigus paralleelrelvaluba vahetada relvaloa vastu.
 

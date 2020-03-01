@@ -18,7 +18,17 @@
 
 - 4) D-osa jääb relvaomanikule ja annab õiguse sellele märgitud relva edasitoimetamiseks soetamiskohast prefektuuri ja hoiukohta ning relva hoidmiseks kuni relvaloa või relva Eestist väljaviimise eriloa saamiseni. Soetamisloa D-osa tagastatakse prefektuurile relvaloa või relva Eestist väljaviimise eriloa saamisel.
 
-(6) Loa igale osale kannab soetamisloa väljastaja andmed relva soetaja ja soetada lubatud relva liigi ja arvu kohta. Soetamisloa A-, B- ja D-osale kannab relva müüja andmed müüdud relva ja selle müüja kohta.
+(6) Loa igale osale kannab soetamisloa väljastaja järgmised andmed:
+
+- 1) relva soetaja andmed;
+
+- 2) relva liik vastavalt käesoleva seaduse §-le 11 ja § 12 lõikele 1;
+
+- 3) relva otstarve, lähtudes käesoleva seaduse § 28 lõike 1 punktis 1–6 või § 31 lõike 1 punktis 1–7 sätestatust;
+
+- 4) soetatavate relvade arv.
+
+(6¹) Soetamisloa A-, B- ja D-osale kannab relva müüja andmed müüdud relva ja selle müüja kohta.
 
 (7) Soetamisluba on kehtiv kolme kuu jooksul, arvates loa väljastamise päevast. Luba võidakse pikendada kolme kuu võrra, kui pikendamise taotlus on esitatud enne soetamisloa kehtivusaja lõppu. Soetamisloa kehtivusaja lõppemisel tuleb taotleda uus soetamisluba.
 

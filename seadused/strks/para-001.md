@@ -16,7 +16,7 @@
 
 - 5) Eestis kehtestatud nõuetele vastavalt demilitariseeritud sõjalisele kaubale sellekohase kinnituse alusel;
 
-- 6) relvaseaduse alusel kehtestatud nõuetele vastavalt laskekõlbmatuks muudetud tsiviil- ja teenistusrelvale, mille kohta on väljastatud relvaseaduse § 78² lõikes 2 nimetatud tunnistus, ning relvale, mis on toodud relvaseaduses sätestatud korras laskekõlbmatusnõuetele vastavuse tuvastamisele.
+- 6) relvaseaduse alusel kehtestatud nõuetele vastavalt laskekõlbmatuks muudetud tsiviil- ja teenistusrelvale, mille kohta on väljastatud relvaseaduse § 78² lõikes 2 nimetatud tõend, ning relvale, mis on toodud relvaseaduses sätestatud korras laskekõlbmatusnõuetele vastavuse tuvastamisele.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 4 sätestatud sõjaväerelvade käitlemise ja üleandmise ning lahingutehnika väljaveo ja sisseveo korra kehtestab valdkonna eest vastutav minister määrusega.
 
