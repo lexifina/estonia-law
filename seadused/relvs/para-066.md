@@ -10,7 +10,7 @@
 
 - 3) lasketiiru või laskepaiga kasutamine tasulise teenuse osutamiseks;
 
-- 4) relvade laenutamine lasketiirus teenusena;
+- 4) relvade laenutamine lasketiirus või laskepaigas teenusena;
 
 - 5) relvade või laskemoona hoidmine teenusena;
 

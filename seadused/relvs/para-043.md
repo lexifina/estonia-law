@@ -20,7 +20,9 @@
 
 - 7) juriidilise isiku aktsionäri või osaniku, nõukogu või juhatuse liikme või juriidilise isiku juhtimise üle valitsevat mõju omava muu isiku suhtes esineb käesoleva seaduse § 40 lõike 1 punktides 5‒8 nimetatud asjaolu;
 
-- 8) loa omaja ei osale kutsealusena Kaitseressursside Ameti arstlikus komisjonis terviseseisundi hindamisel, ei asu ajateenistusse või eirab õppekogunemisele ilmumise kohustust.
+- 8) loa omaja ei osale kutsealusena Kaitseressursside Ameti arstlikus komisjonis terviseseisundi hindamisel, ei asu ajateenistusse või eirab õppekogunemisele ilmumise kohustust;
+
+- 9) loa omaja ei vasta käesoleva seaduse § 29 lõikes 2–3 või § 31 lõike 1 punktis 2, 2¹ või 7 sätestatud nõudele.
 
 (1¹) Käesoleva paragrahvi lõike 1 punktides 1 ja 1¹ nimetatud karistatuse korral peatatakse soetamisloa või relvaloa kehtivus alates kuuest kuust kuni ühe aastani.
 
@@ -59,6 +61,12 @@
 - 8) juriidiline isik on lõppenud või asutus on likvideeritud;
 
 - 9) relvaomanik või -valdaja on vähemalt kaks korda viimase kolme aasta jooksul rikkunud käesoleva seaduse või selle alusel antud õigusakti nõudeid või on jätnud täitmata temale tehtud ettekirjutuse nõuded.
+
+- 9¹) isik, kelle relvaloale ei ole kantud käesoleva seaduse § 28 lõike 1 punktis 2¹, 5 või 6 nimetatud otstarvet, valdab piiratud käibega padrunisalve;
+
+- 9²) isik, kellele on väljastatud relvaluba käesoleva seaduse § 28 lõike 1 punkti 2 alusel, ei vasta enam § 34 lõikes 1² sätestatud tingimusele;
+
+- 9³) isik, kellele on väljastatud relvaluba käesoleva seaduse § 28 lõike 1 punkti 2¹ alusel, ei vasta enam § 34 lõikes 1² või 1³ sätestatud tingimustele.
 
 - 10) [Kehtetu]
 

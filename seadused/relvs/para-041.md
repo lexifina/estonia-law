@@ -1,6 +1,18 @@
 # § 41. Relvaloa ja relvakandmisloa vahetamine
 
-(1) Relvaluba vahetatakse selle omaja avalduse põhjal ja relvakandmisluba vahetatakse juriidilise isiku avalduse põhjal loa kehtivuse lõppemise, kõlbmatuks muutumise, relva või loa omaja andmete muutumise või loa või relva kaotsimineku või hävimise korral, samuti relvahoidla asukoha muutumise korral.
+(1) Relvaluba vahetatakse selle omaja avalduse põhjal ja relvakandmisluba vahetatakse juriidilise isiku avalduse põhjal järgmistel juhtudel:
+
+- 1) loa kehtivuse lõppemine;
+
+- 2) loa kõlbmatuks muutumine;
+
+- 3) relva andmete või relva otstarbe muutumine;
+
+- 4) loa omaja andmete muutumine;
+
+- 5) loa või relva kaotsiminek või hävimine;
+
+- 6) relva hoiukoha muutumine.
 
 (2) Paralleelrelvaloa kehtivuse lõppemise korral käesoleva seaduse § 34 lõikes 7 toodud alustel ja relvakandmisloa kehtivuse lõppemise korral käesoleva seaduse § 53 lõikes 6 toodud alustel on loa omanikul õigus vahetada luba uue relvaloa vastu kolme kuu jooksul alates loa kehtivuse lõppemise päevast.
 
@@ -12,7 +24,9 @@
 
 - 3) foto mõõtmetega 3×4 cm või anda nõusolek kasutada isikut tõendavate dokumentide andmekogus olevat fotot;
 
-- 4) seoses relvaloa või relvakandmisloa kehtivuse lõppemisega tervisetõend.
+- 4) seoses relvaloa või relvakandmisloa kehtivuse lõppemisega tervisetõend;
+
+- 5) dokumendid, mis tõendavad loa omaniku vastavust käesoleva seaduse § 29 lõikes 2–3, § 30 lõikes 2 või 5 või § 34 lõikes 1¹–1⁵ sätestatud nõudele.
 
 (3¹) Kui kehtivuse lõppemise tõttu vahetatakse relvaluba, millel on märgitud relva otstarbena üksnes turvalisuse tagamine (enese ja vara kaitseks), peab isik sooritama käesoleva seaduse § 35 lõikes 5 nimetatud tulirelva käsitsemise katse.
 

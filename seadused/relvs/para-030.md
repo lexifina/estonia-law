@@ -6,7 +6,11 @@
 
 (2¹) Välismaalasele, kes ei ole Euroopa Liidu liikmesriigi kodanik, väljastatakse Eesti relvaluba, kui tema suhtes puudub kahtlus, et ta võib ohustada Eesti Vabariigi turvalisust või julgeolekut.
 
-(3) Eestis seaduslikult viibiv välismaalane, keda ei ole nimetatud käesoleva paragrahvi lõikes 2 ning kes on vähemalt 18-aastane, võib Politsei- ja Piirivalveameti antud soetamisloa alusel soetada Eestist väljaviimiseks relva ja laskemoona tingimusel, et tal on alalise elukoha järgse riigi pädeva asutuse väljastatud luba seda liiki relva ja laskemoona soetamiseks ning ta kohustub soetatava relva ja laskemoona Eestist lahkumisel välja viima.
+(3) Välismaalane, keda ei ole nimetatud käesoleva paragrahvi lõikes 2 ning kes on vähemalt 18-aastane, võib Eestist alaliseks väljaviimiseks relva või laskemoona soetada ning soetatava relva või laskemoona Eestist lahkumisel välja viia järgmistel tingimustel:
+
+- 1) Euroopa Liidu liikmesriigi kodanik käesoleva seaduse § 62⁴ lõike 1 punktis 2 sätestatud loa alusel, kui tal on alalise elukoha järgse riigi pädeva asutuse väljastatud eelluba;
+
+- 2) välismaalane, kes ei ole Euroopa Liidu liikmesriigi kodanik, strateegilise kauba seaduse §-s 6 sätestatud eriloa alusel.
 
 (4) Eestis spordivõistlusel, õppusel või jahil viibiv välismaalane võib soetada laskemoona teda kutsunud isiku või asutuse kirjaliku taotluse alusel antud relva ajutise sisseveo loa esitamisel. Soetatava laskemoona ühekordne kogus ei tohi ületada käesoleva seaduse § 46 lõikes 5 nimetatud kogust.
 

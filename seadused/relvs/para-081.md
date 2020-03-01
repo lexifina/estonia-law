@@ -2,9 +2,9 @@
 
 (1) Relvade parandamise või ümbertegemise tegevusluba omav isik on kohustatud:
 
-- 1) nõudma relva parandamiseks toonud isikult isikut tõendava dokumendi ja relvaloa esitamist;
+- 1) nõudma relva parandamiseks toonud isikult isikut tõendava dokumendi ja relvaloa või kollektsioneerimisloa esitamist;
 
-- 2) nõudma relva ümbertegemiseks, laskekõlbmatuks muutmiseks või lammutamiseks toonud isikult isikut tõendava dokumendi ja relvaloa esitamist koos relva ümbertegemise, laskekõlbmatuks muutmise või lammutamise loaga ning laskekõlbmatusnõuetele vastavuse tuvastamiseks toonud isikult isikut tõendava dokumendi ning relva laskekõlbmatuks muutmise tehnilistele nõuetele vastavuse tuvastamise loa esitamist;
+- 2) nõudma relva ümbertegemiseks, laskekõlbmatuks muutmiseks või lammutamiseks toonud isikult isikut tõendava dokumendi ja relvaloa või kollektsioneerimisloa esitamist koos relva ümbertegemise, laskekõlbmatuks muutmise või lammutamise loaga ning laskekõlbmatusnõuetele vastavuse tuvastamiseks toonud isikult isikut tõendava dokumendi ja relva laskekõlbmatuks muutmise tehnilistele nõuetele vastavuse tuvastamise loa esitamist;
 
 - 3) teatama ümbertehtud või lammutatud relva ja selle omaniku või valdaja andmed Politsei- ja Piirivalveametile kolme tööpäeva jooksul relva ümbertegemisest või lammutamisest arvates;
 

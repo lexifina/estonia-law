@@ -24,7 +24,7 @@
 
 - 1) seda taotleb eriloa omaja;
 
-- 2) eriloa omajale käesoleva seaduse alusel väljastatud tegevusluba on kehtetuks tunnistatud;
+- 2) [Kehtetu]
 
 - 3) esineb mõni käesoleva seaduse § 60² lõikes 1 sätestatud asjaolu;
 
@@ -34,6 +34,6 @@
 
 - 1) eriloa omaja või temaga seotud isik ei täida eriloa nõudeid või käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud nõudeid või nende alusel tehtud ettekirjutusi;
 
-- 2) ilmneb mõni käesoleva seaduse § 60² lõike 2 punktides 1–3 sätestatud asjaolu.
+- 2) ilmneb käesoleva seaduse § 60² lõike 2 punktis 1 või 2 sätestatud asjaolu.
 
 (10) Eriloa kehtivusaja möödumisel tagastatakse see kolme tööpäeva jooksul Politsei- ja Piirivalveametile.

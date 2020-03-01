@@ -1,20 +1,32 @@
 # § 25. Relva- ja padrunikollektsioon
 
-(1) Relva- ja padrunikollektsioon (edaspidi kollektsioon) on ajaloo- või kultuuriväärtusega relvade ja padrunite korrastatud kogum, mida kasutatakse või mida on võimalik kasutada väljapanekuks või uurimistööks.
+(1) Relva- ja padrunikollektsioon (edaspidi kollektsioon) on relvade, tulirelva oluliste osade, piiratud käibega padrunisalvede või padrunite korrastatud kogum, mida säilitatakse ajaloolistel, kultuurilistel, teaduslikel, tehnilistel, hariduslikel või kultuuripärandiga seotud eesmärkidel.
 
-(2) Kollektsiooni võib asutada ja pidada vähemalt 18-aastane Eesti kodanik, välismaalane, kellel on Eesti elamisluba, või Eestis registreeritud juriidiline isik Politsei- ja Piirivalveameti antud relva- ja padrunikollektsioneerimisloa (edaspidi kollektsioneerimisluba) alusel.
+(2) Kollektsiooni võib asutada ja seda pidada vähemalt 18-aastane Eesti kodanik, välismaalane, kellel on Eesti elamisluba või kes elab Eestis elamisõiguse alusel, või Eestis registreeritud juriidiline isik Politsei- ja Piirivalveameti antud relva- ja padrunikollektsioneerimisloa (edaspidi kollektsioneerimisluba) alusel, kui see ei ohusta riigi julgeolekut ega avalikku korda.
 
-(3) Kollektsioneerida on lubatud kõiki tulirelvi, külmrelvi ja padruneid, samuti tulirelva olulisi osi, helisummutit, lasersihikut ning öösihikut, välja arvatud:
+(2¹) Kollektsioneerimisloa vormi kehtestab valdkonna eest vastutav minister määrusega.
 
-- 1) kasteet, kasteetnuga, teraspiits, samuti muu spetsiaalselt kehavigastuse tekitamiseks valmistatud ese;
+(3) Kollektsioneerida on lubatud kõiki relvi ja padruneid, samuti tulirelva olulisi osi ning kollektsioneeritava relva juurde kuuluvaid piiratud käibega padrunisalvi, helisummuteid, lasersihikuid ning öösihikuid, välja arvatud:
 
-- 2) relv, mille mõju põhineb elektrienergia, radioaktiivse kiirguse või bioloogilise faktori kasutamisel;
+- 1) üle 12,7 mm kaliibriga laskekõlblik vintraudne tulirelv või akustiline relv, mille mudeli tootmist alustati pärast 1945. aastat;
 
-- 3) lõhkelaskemoon, süütelaskemoon, eriohtlikkusega tulirelvade laskemoon ning närviparalüütilist, nahakahjustust tekitavat, üldmürgitava ja lämmatava toimega ainet sisaldav laskemoon;
+- 2) üle 20 mm kaliibriga laskekõlblik sileraudne tulirelv või akustiline relv, mille mudeli tootmist alustati pärast 1945. aastat;
 
-- 4) lahingumoon;
+- 3) relv, mille mõju põhineb elektrienergia, radioaktiivse kiirguse või bioloogilise faktori kasutamisel;
 
-- 5) üle 12,7 mm kaliibriga vintraudne tulirelv ja üle 12,7 mm kaliibriga vintraudse tulirelva laskemoon.
+- 4) lõhkelaskemoon, süütelaskemoon, eriohtlikkusega tulirelvade laskemoon ning närviparalüütilist, nahakahjustust tekitavat, üldmürgitava ja lämmatava toimega ainet sisaldav laskemoon;
+
+- 5) lahingumoon;
+
+- 6) üle 12,7 mm kaliibriga vintraudse tulirelva laskemoon, mille padrunimudeli tootmist alustati pärast 1945. aastat;
+
+- 7) üle 20 mm kaliibriga sileraudse tulirelva laskemoon, mille padrunimudeli tootmist alustati pärast 1945. aastat;
+
+- 8) kasteet, kasteetnuga, teraspiits, samuti muu spetsiaalselt kehavigastuse tekitamiseks valmistatud ese.
+
+(3¹) Kollektsioneeritavate padrunite arv ei tohi ületada 200 padrunit ühe padrunimudeli kohta, mille tootmist alustati pärast 1945. aastat.
+
+(3²) Kollektsiooni kuuluva relva- või padrunimudeli tootmise aega tõendab Politsei- ja Piirivalveameti nõudmisel kollektsioneerimisloa omanik.
 
 (4) Kollektsiooni kuuluvad relvad tuleb registreerida elu- või asukohajärgses prefektuuris käesoleva seaduse §-s 33 kehtestatud korras. Andmed registreeritud relvade kohta kantakse kollektsioneerimisloale.
 
@@ -22,10 +34,16 @@
 
 (6) Kollektsiooni kuuluvate relvade ja padrunite hoidmine, edasitoimetamine, võõrandamine ja vedu peab toimuma käesoleva seadusega kehtestatud tingimustel ja korras.
 
+(6¹) Kui kollektsiooni kuuluvad üksnes padrunid või relvad, välja arvatud tulirelvad, hoitakse neid relvakapis või relvahoidlas.
+
+(6²) Kollektsiooni kuuluva piiratud käibega padrunisalve võõrandamine peab toimuma käesoleva seadusega kehtestatud tingimustel ja korras.
+
 (7) Kollektsiooni kuuluvaid tulirelvi tuleb hoida relvahoidlas käesoleva seaduse §-s 46 sätestatud tingimustel ja korras.
 
 (8) Kollektsiooni kuuluvat relva ja padrunit võib eksponeerida relvahoidlas. Väljaspool relvahoidlat võib kollektsiooni kuuluvat relva ja padrunit eksponeerida Politsei- ja Piirivalveameti ühekordse loa alusel, milles määratakse tingimused relva ja padrunite eksponeerimiseks.
 
 (9) Eksponeeritavad relvad peavad asuma lukustatud või mehaaniliste vahenditega suletud vitriinides või olema kindlalt kinnitatud põranda, seina või muu ehituskonstruktsiooni külge. Eksponeeritavad padrunid peavad asuma lukustatud või mehaaniliste vahenditega suletud vitriinides.
 
-(10) Riigi- ja munitsipaalmuuseumi relvakollektsiooni pidamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(9¹) Kollektsiooni kuuluvat relva ja padrunit võib kasutada üksnes laskeinstruktori juuresolekul lasketiirus või laskepaigas Politsei- ja Piirivalveameti ühekordse loa alusel, milles määratakse tingimused relva ja padrunite kasutamiseks.
+
+(10) [Kehtetu]

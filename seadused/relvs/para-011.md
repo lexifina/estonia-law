@@ -2,7 +2,7 @@
 
 Relvad liigitatakse järgmiselt:
 
-- 1) tulirelv ‒ relv või seade, mis on ette nähtud või mida on võimalik kohandada püssirohugaaside, põlemisgaaside või plahvatusgaaside tulemusena tekkinud gaasisurve toimel suunatult välja laskma lendkeha;
+- 1) tulirelv ‒ relv või seade, mis on ette nähtud või mis on kohandatud püssirohugaaside, põlemisgaaside või plahvatusgaaside tulemusena tekkinud gaasisurve toimel suunatult välja laskma lendkeha;
 
 - 2) gaasirelv – relv, mis on ette nähtud elava objekti lühiajaliseks kahjustamiseks ärritava toimega gaasiga;
 
@@ -16,4 +16,6 @@ Relvad liigitatakse järgmiselt:
 
 - 7) hoiatus- ja signaalrelv – seade, millel on padrunipesa ja mis on valmistatud üksnes paukpadrunite või pürotehnilise signaali andmiseks mõeldud laskemoonaga tulistamiseks ning mida ei ole võimalik kohandada püssirohu toimel haavli, kuuli või lendkeha väljalaskmiseks;
 
-- 8) akustiline relv – spetsiaalselt üksnes paukpadrunite tulistamiseks ümberehitatud või kohandatud tulirelv, mida kasutatakse eelkõige teatrietendusel, fotosessioonil, filmi- või televisioonisalvestusel, ajalooliste sündmuste taasetendamisel, paraadil või spordisündmusel ning nendeks harjutamisel.
+- 8) akustiline relv – spetsiaalselt üksnes paukpadrunite tulistamiseks ümberehitatud või kohandatud tulirelv, sealhulgas automaattulirelv, mida kasutatakse eelkõige teatrietendusel, fotosessioonil, filmi- või televisioonisalvestusel, ajalooliste sündmuste taasetendamisel, paraadil või spordisündmusel ning nendeks harjutamisel;
+
+- 9) laskekõlbmatu relv – tulirelv või akustiline relv, mis on muudetud laskekõlbmatuks nii, et tulirelva kõik olulised osad on muudetud kasutuskõlbmatuks ning neid ei ole võimalik relva taas laskekõlblikuks muutmiseks eemaldada, asendada ega ümber ehitada.
