@@ -56,7 +56,7 @@
 
 - 18) tervislikku seisundit kajastavate registrite volitatud töötlejatega sõlmitavad halduslepingud;
 
-- 19) spordiseaduse § 6¹ lõike 1 alusel asutatud spordi andmekogu volitatud töötlejaga sõlmitav, § 9 lõike 2² alusel sõlmitav ja § 9¹ lõike 4 alusel sõlmitav haldusleping;
+- 19) spordiseaduse § 6¹ lõike 9 alusel sõlmitav, § 9 lõike 2² alusel sõlmitav, § 9¹ lõike 4 alusel sõlmitav ja § 11¹ lõike 2 alusel sõlmitav haldusleping;
 
 - 20) asendusteenistuse läbiviimiseks sõlmitud haldusleping;
 

@@ -1,7 +1,7 @@
-# § 16. Toetuse suuruse arvutamine
+# § 16. Olümpiavõitja riikliku toetuse suuruse arvutamine
 
-(1) Vanuse ja puuduva töövõime alusel makstava toetuse suuruseks on käesoleva seaduse §-s 13 sätestatud toetuse suurus.
+(1) Vanuse ja puuduva töövõime alusel makstava olümpiavõitja riikliku toetuse suuruseks on käesoleva seaduse §-s 13 sätestatud olümpiavõitja riikliku toetuse suurus.
 
-(2) Osalise töövõime alusel makstava toetuse suuruseks on pool käesoleva seaduse §-s 13 sätestatud toetuse suurusest.
+(2) Osalise töövõime alusel makstava olümpiavõitja riikliku toetuse suuruseks on pool käesoleva seaduse §-s 13 sätestatud olümpiavõitja riikliku toetuse suurusest.
 
-(3) Toetuse suurus arvutatakse toetuse määramise algtähtajal kehtinud toetuse suuruse alusel. Käesoleva seaduse §-s 13 sätestatud toetuse suuruse muutumise korral arvutatakse toetus ümber alates järgmise kalendriaasta 1. jaanuarist.
+(3) Olümpiavõitja riikliku toetuse suurus arvutatakse olümpiavõitja riikliku toetuse määramise algtähtajal kehtinud olümpiavõitja riikliku toetuse suuruse alusel. Käesoleva seaduse §-s 13 sätestatud olümpiavõitja riikliku toetuse suuruse muutumise korral arvutatakse olümpiavõitja riiklik toetus ümber alates järgmise kalendriaasta 1. jaanuarist.
