@@ -8,9 +8,9 @@
 
 - 3) pandimajateenuse osutamine;
 
-- 4) virtuaalvääringu raha vastu vahetamise teenuse pakkumine;
+- 4) virtuaalvääringu teenuse pakkumine;
 
-- 5) virtuaalvääringu rahakotiteenuse pakkumine;
+- 5) [Kehtetu]
 
 - 6) väärismetalli ja väärismetalltoodete, välja arvatud tootmise, teaduse ning meditsiini vajaduseks kasutatavad väärismetallid ja väärismetalltooted, või vääriskivide kokkuost või hulgimüük.
 
@@ -40,8 +40,18 @@
 
 - 7) vastavalt rahvusvahelise sanktsiooni seaduse § 20 lõikele 3 ettevõtja määratud rahvusvahelise finantssanktsiooni rakendamise eest vastutava isiku nimi, isikukood, selle puudumise korral sünniaeg, sünnikoht, kodakondsus, elukoha aadress, ametikoht ja kontaktandmed;
 
-- 8) kui ettevõtja, tema juhtorgani liige, prokurist, tegelik kasusaaja või omanik on välisriigi kodanik, välisriigis asutatud teenusepakkuja või kui ettevõtja on välisriigi teenusepakkuja, siis tema päritoluriigi karistusregistri tõend või pädeva kohtu- või haldusorgani väljastatud samaväärne dokument, mis tõendab karistuse puudumist riigivõimuvastase või rahapesualase süüteo või muu tahtlikult toimepandud kuriteo eest, mille väljastamisest ei ole möödunud rohkem kui kolm kuud ning mis on notariaalselt või sellega võrdsustatud korras kinnitatud ja legaliseeritud või kinnitatud legaliseerimist asendava tunnistusega (apostilliga), kui välislepingust ei tulene teisiti.
+- 8) kui ettevõtja, tema juhtorgani liige, prokurist, tegelik kasusaaja või omanik on välisriigi kodanik, välisriigis asutatud teenusepakkuja või kui ettevõtja on välisriigi teenusepakkuja, siis tema päritoluriigi karistusregistri tõend või pädeva kohtu- või haldusorgani väljastatud samaväärne dokument, mis tõendab karistuse puudumist riigivõimuvastase või rahapesualase süüteo või muu tahtlikult toimepandud kuriteo eest, mille väljastamisest ei ole möödunud rohkem kui kolm kuud ning mis on notariaalselt või sellega võrdsustatud korras kinnitatud ja legaliseeritud või kinnitatud legaliseerimist asendava tunnistusega (apostilliga), kui välislepingust ei tulene teisiti;
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud andmetele lisatakse käesoleva paragrahvi lõike 1 punktis 1 nimetatud tegevusala tegevusloa taotluse korral info selle kohta, millist finantsteenust osutama hakatakse.
+- 9) kui ettevõtja, tema juhtorgani liige, prokurist, tegelik kasusaaja või füüsilisest isikust omanik on välisriigi kodanik, siis kõikide kodakondsusjärgsete riikide kohta isikut tõendavate dokumentide koopiad ja käesoleva lõike punktis 8 nimetatud karistuse puudumist tõendavad dokumendid;
+
+- 10) ettevõtja juhtorgani liikme ja prokuristi kohta dokumendid, mis sisaldavad haridustaset, töö- ja ametikohtade täielikku loetelu ning juhtorgani liikme puhul ka vastutusvaldkonda, samuti dokumendid, mida taotleja peab oluliseks esitada, et tõendada juhtorgani liikme või prokuristi usaldusväärsust ning asjaolu, et taotlejal on korrektne ärialane maine;
+
+- 11) ettevõtja nimel peetavate maksekontode loetelu koos iga maksekonto kordumatu tunnuse ja kontopidaja nimega.
+
+(3¹) Kui käesoleva paragrahvi lõike 3 punktis 8 või 9 nimetatud riigi väljastatud dokumendid ei tõenda karistuse puudumist nõutavas ulatuses, lisatakse neile selle isiku vande all antud tunnistus, kelle karistuse puudumist tuleb tõendada.
+
+(4) Käesoleva paragrahvi lõikes 3 nimetatud andmetele lisatakse käesoleva paragrahvi lõike 1 punktis 1 või 4 nimetatud tegevusala tegevusloa taotluse korral info selle kohta, millist finantsteenust või virtuaalvääringu teenust osutama hakatakse.
 
 (5) Kui ettevõtja soovib tegevusluba kasutada ka tütarettevõtja tegevuseks, esitab ta tegevusloa taotluses lisaks majandustegevuse seadustiku üldosa seaduses sätestatule ka kõik käesoleva paragrahvi lõikes 3 ja vajaduse korral ka käesoleva paragrahvi lõikes 4 nimetatud andmed selle tütarettevõtja kohta.
+
+(6) Ettevõtja esitab käesoleva paragrahvi lõikes 1 nimetatud tegevusloaga seotud taotlused ja teated üksnes ühtse kontaktpunkti põhimõttel Eesti teabevärava või notari kaudu.
