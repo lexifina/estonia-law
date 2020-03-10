@@ -20,9 +20,9 @@
 
 - 9) usaldusfondide ja äriühingute teenuse pakkujad;
 
-- 10) virtuaalvääringu raha vastu vahetamise teenuse pakkujad;
+- 10) virtuaalvääringu teenuse pakkujad;
 
-- 11) virtuaalvääringu rahakotiteenuse pakkujad;
+- 11) [Kehtetu]
 
 - 12) väärtpaberite keskdepositoorium, kui ta korraldab väärtpaberikontode avamist ja osutab registritoimingutega seotud teenuseid ilma kontohalduri vahenduseta;
 
@@ -45,3 +45,5 @@
 (3) Käesolevat seadust kohaldatakse mittetulundusühingutele mittetulundusühingute seaduse tähenduses ja teistele juriidilistele isikutele, kellele kohaldatakse mittetulundusühingute seaduse sätteid, ning sihtasutustele sihtasutuste seaduse tähenduses, kui neile tasutakse või nad tasuvad sularahas üle 5000 euro või sellega võrdväärse summa muus vääringus, sõltumata sellest, kas tasutakse ühe maksena või mitme omavahel seotud maksena kuni üheaastase perioodi jooksul.
 
 (4) Käesolevat seadust kohaldatakse Eesti Pangale, kui ta kõrvaldab käibelt või vahetab ümber pangatähti või münte üle 10 000 euro väärtuses või sellega võrdväärse summa muus vääringus või kui talle tasutakse meenemüntide või teiste numismaatilis-bonistiliste toodete eest sularahas üle 10 000 euro või sellega võrdväärse summa muus vääringus, sõltumata sellest, kas tasutakse ühe maksena või mitme omavahel seotud maksena kuni üheaastase perioodi jooksul.
+
+(5) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud virtuaalvääringu teenuse pakkujatele kohaldatakse käesolevas seaduses finantseerimisasutuste kohta sätestatut.
