@@ -1,12 +1,20 @@
 # § 2¹. Tarbimisse lubatud biokütuse osakaal
 
-(1) Kütuse müüjal, kelle kohta on majandustegevuse registrisse kantud kütuse tarbimisse lubamise märge või kütuse maksuladustamise lõpetamise märge, ja kütuse impordi tegevusluba omaval isikul (edaspidi koos tarnija) peab tarbimisse lubatud bensiini, diislikütuse ja biokütuse koguenergias olema biokütuse koguenergia osakaal tarbimisse lubatud kütuses vähemalt 10 protsenti ja mitte vähem kui 6,4 protsenti tarbimisse lubatud kütuse igas liitris.
+(1) Kütuse müüjal, kelle kohta on majandustegevuse registrisse kantud kütuse tarbimisse lubamise märge või kütuse maksuladustamise lõpetamise märge, ja kütuse impordi tegevusluba omaval isikul (edaspidi koos tarnija) peab tarbimisse lubatud bensiini, diislikütuse, biokütuse ja maanteetranspordis kasutusse antud elektrienergia koguenergias biokütuse või lõpptarbimisse antud biometaani või elektrienergia koguenergia osakaal kalendriaasta kaalutud keskmise väärtusena olema kalendriaasta lõpuks vähemalt 10 protsenti.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud kohustuse täitmiseks arvesse võetav biokütus peab vastama atmosfääriõhu kaitse seaduse alusel sätestatud biokütuse säästlikkuse kriteeriumitele.
 
-(3) Jäätmetest ja jääkidest toodetud biokütuse ning toiduks mittekasutatavast tselluloosmaterjalist ja lignotselluloosist toodetud biokütuse energiasisaldus võetakse käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmiseks arvesse kahekordsena.
+(3) Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 IX lisas nimetatud toorainetest toodetud biokütuse energiasisaldus võetakse käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse kahekordsena.
 
-(4) Nende jäätmete ja jääkide loetelu, millest toodetud biokütuse osakaalu arvestatakse kahekordsena, kehtestab valdkonna eest vastutav minister määrusega.
+(4) [Kehtetu]
+
+(4¹) Lõpptarbimisse antud elektrienergia energiasisaldus võetakse käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse viiekordsena.
+
+(4²) Lõpptarbimisse antud elektrienergia osakaalu arvutamisel lähtutakse järgmistest põhimõtetest:
+
+- 1) kui lõpptarbimisse antud elektrienergia pärines võrgust elektrituruseaduse tähenduses, kujuneb lõpptarbimisse antud elektrienergia koguseks mõõtepunktis tarbitud elektrienergia kogus megadžaulides korrutatuna lõpptarbimisse andmise aastale eelnenud üle-eelmise aasta riigi taastuvast energiaallikast toodetud elektrienergia osakaaluga elektrienergia lõpptarbimisest protsentides;
+
+- 2) kui lõpptarbimisse antud elektrienergia pärines üksnes taastuvast energiaallikast elektrienergiat tootvast tootmisseadmest otseliini kaudu elektrituruseaduse tähenduses, on lõpptarbimisse antud elektrienergia kogus võrdne samas mõõtepunktis lõpptarbimisse antud elektrienergia kogusega.
 
 (5) Käesoleva paragrahvi lõikes 1 sätestatud biokütuse koguenergia kohustuslikku osakaalu võib Vabariigi Valitsus korraldusega vähendada, kui muu tegevuse tulemusena saavutatav taastuvast energiaallikast toodetud energia osakaal maantee- ja raudteetranspordis on käesoleva paragrahvi lõikes 1 nimetatud kohustusest eeldatavasti vähemalt 0,2 protsendi võrra suurem. Vähendamise ulatus ei tohi olla suurem kui muu tegevuse tulemusena saavutatud taastuvast energiaallikast toodetud energia osakaalu nimetatud kasv.
 
@@ -14,8 +22,16 @@
 
 (7) Kui tarbimisse lubatakse biokütus, mille energiasisaldus ei vasta käesoleva paragrahvi lõike 6 alusel kehtestatavas määruses sätestatule, esitab tarnija käesoleva seaduse § 2⁴ lõikes 1 nimetatud aruandes biokütuse energiasisalduse ja selle määramise aluseks oleva standardi nime.
 
-(8) Käesoleva paragrahvi lõikes 1 nimetatud kohustust ei rakendata oktaaniarvuga 98 bensiini ega kütuse puhul, mis on võetud kasutusele vedelkütusevaru seaduse § 5 lõikes 5 nimetatud vedelkütusevaru uuendamisel või § 7 lõikes 2 nimetatud korralduse alusel.
+(8) Käesoleva paragrahvi lõikes 1 nimetatud kohustust ja lõikes 9 nimetatud täiustatud biokütuse kohustusliku osakaalu nõuet ei rakendata:
 
-(9) Käesoleva paragrahvi lõikes 1 nimetatud bensiini, diislikütuse ja biokütuse koguenergias peab alates 2019. aasta 1. jaanuarist olema teise põlvkonna biokütuse osakaal vähemalt 0,5 protsenti ja esimese põlvkonna biokütuse osakaal ei tohi olla üle 7 protsendi.
+- 1) oktaaniarvuga 98 bensiini puhul;
 
-(10) Käesoleva paragrahvi lõikes 1 nimetatud biokütuse koguenergia osakaalu tarbimisse lubatud bensiinis või diislikütuses võib tarnija osaliselt või täielikult täita käesoleva seaduse §-s 2⁴ nimetatud aruande esitamise aastal lõpptarbimisse antud biometaani koguenergia statistikaga. Tarnija võib sõlmida biometaani lõpptarbimisse andnud teise tarnija või muu isikuga kokkuleppe lõpptarbimisse antud biometaani koguenergia statistiliseks ülekandmiseks. Kokkuleppes märgitakse muu hulgas biometaani statistiliselt ülekantud koguenergia. Kokkulepe esitatakse Keskkonnaametile koos käesoleva seaduse § 2⁴ lõikes 1 nimetatud aruandega.
+- 2) kütuse puhul, mis on võetud kasutusele vedelkütusevaru seaduse § 5 lõikes 5 nimetatud vedelkütusevaru uuendamisel;
+
+- 3) kütuse puhul, mis on tarbimisse lubatud vedelkütusevaru seaduse § 7 lõikes 2 nimetatud korralduse alusel;
+
+- 4) kütuse puhul, mis on tarbimisse lubatud hädaolukorra seaduse § 19 lõikes 1 nimetatud vedelkütusega varustamisest tingitud eriolukorra ajal.
+
+(9) Käesoleva paragrahvi lõikes 1 nimetatud bensiini, diislikütuse ja biokütuse koguenergias peab alates 2019. aasta 1. jaanuarist olema täiustatud biokütuse osakaal vähemalt 0,5 protsenti ja esimese põlvkonna biokütuse osakaal ei tohi olla üle 7 protsendi.
+
+(10) [Kehtetu]

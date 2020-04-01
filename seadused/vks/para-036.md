@@ -33,3 +33,9 @@
 - 4) kütuse vastavussertifikaadi või vastavusdeklaratsiooni number, väljaandja nimi ja väljaandmise kuupäev.
 
 (13) Käesoleva seaduse § 5¹ lõike 4 kolmandas lauses nimetatud andmed tuleb esmakordselt lisada 2019. aasta 1. augustil.
+
+(14) Maagaasiseaduse §-s 15 nimetatud süsteemihaldur käivitab käesoleva seaduse § 2⁶ lõikes 2 nimetatud digitaalse keskkonna hiljemalt 2020. aasta 1. oktoobril.
+
+(15) Tarnijatevaheline kokkulepe või tarnija ja biometaani või elektrienergia lõpptarbimisse andnud isiku vaheline kokkulepe, mis on sõlmitud enne käesoleva seaduse § 2⁶ lõikes 2 nimetatud digitaalse keskkonna käivitumist, võib olla sõlmitud kirjalikult väljaspool nimetatud digitaalset keskkonda. Sellisel juhul esitatakse kokkulepe koos käesoleva seaduse § 2⁴ lõikes 1 nimetatud aruandega Keskkonnaametile.
+
+(16) Käesoleva seaduse § 2¹ lõikes 9 nimetatud täiustatud biokütuse kohustusliku osakaalu nõuet võib tarnija 2020. aastal täita lisaks täiustatud biokütusele ka sellise biokütusega, mis on toodetud toorainest, mille Euroopa Liidu liikmesriigi riiklikult pädev asutus on enne 2015. aasta 9. septembrit määratlenud jäätmena, jäägina, toiduks mittekasutatava tselluloosmaterjalina või lignotselluloosmaterjalina ja millest toodeti biokütust olemasolevas käitises enne 2015. aasta 9. septembrit. Sellise biokütuse energiasisaldus võetakse käesoleva seaduse § 2¹ lõikes 1 nimetatud kohustuse täitmisel arvesse ühekordsena.

@@ -22,6 +22,8 @@
 
 - 9¹) biometaani lõpptarbimisse andmine on maagaasiseaduse §-s 10³ nimetatud päritolutunnistuse alusel biometaani maantee- või raudteetranspordis kasutusse andmine;
 
+- 9²) elektrienergia lõpptarbimisse andmine on elektrituruseaduse tähenduses taastuvast energiaallikast toodetud elektrienergia maanteetranspordis kasutusse andmine;
+
 - 10) biokütus on biokütus atmosfääriõhu kaitse seaduse tähenduses;
 
 - 11) biomass on biomass atmosfääriõhu kaitse seaduse tähenduses;
@@ -36,7 +38,7 @@
 
 - 16) esimese põlvkonna biokütus on biokütus, mida toodetakse teraviljast ja muust tärkliserikkast põllukultuurist, suhkru- ja õlikultuurist ning kultuurist, mida kasvatatakse põllumajandusmaal põhikultuurina peamiselt energia tootmiseks;
 
-- 17) teise põlvkonna biokütus on biokütus, mida toodetakse käesoleva seaduse § 2¹ lõike 4 alusel kehtestatud määruses loetletud jäätmetest ja jääkidest.
+- 17) täiustatud biokütus on biokütus, mida toodetakse Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 taastuvatest energiaallikatest toodetud energia kasutamise edendamise kohta (ELT L 328, 21.12.2018, lk 82–209) IX lisa A osas nimetatud toorainest.
 
 (2) [Kehtetu]
 
