@@ -10,6 +10,8 @@
 
 - 2) kütuse aktsiisilaost tarbimisse lubamisel, välja arvatud juhul, kui Euroopa Liidu liikmesriigist lähetatud kütus on ladustatud aktsiisilaos eraldi mahutis ja selle kütuse kohta on väljastatud vastavusdeklaratsioon;
 
+- 2¹) teisest liikmesriigist ajutises aktsiisivabastuses lähetatud kütuse tarbimisse lubamisel, kui selle võtab vastu aktsiisilaopidaja väljaspool aktsiisiladu;
+
 - 3) teises liikmesriigis tarbimisse lubatud kütuse Eestisse toimetamisel, välja arvatud juhul, kui kütust ladustatakse aktsiisilaos ajutises aktsiisivabastuses;
 
 - 4) kütuse tootja poolt jäätmetest toodetud kütuse kasutamisel või müümisel;
@@ -38,7 +40,7 @@
 
 - 3) isik, kes toimetab Eestisse teises liikmesriigis tarbimisse lubatud kütuse.
 
-(5³) Vastavussertifikaadi, vastavusdeklaratsiooni ja mõõdetud näitajate mõõtetulemusi kajastava dokumendi andmete andmekogusse kandmise korra ja andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
+(5³) [Kehtetu]
 
 (6) Kütuse vastavust kehtestatud nõuetele tuleb uuesti tõendada, kui kütuse vastavussertifikaadi või vastavusdeklaratsiooni väljastamisest on möödunud rohkem kui kuus kuud. Kui kütuse vastavus kehtestatud nõuetele on uuesti tõendatud, teeb aktsiisilao, vabatsoonis tegutseva lao, tollilao või ajutise ladustamise koha pidaja vastavussertifikaadi või -deklaratsiooni kohta märke kütuse käitlemise andmekogusse.
 
