@@ -24,7 +24,7 @@
 
 (3) Kohtus menetletavas asjas tasutud riigilõivu tagastamisel arvatakse tagastatavast summast maha asjas tehtud vajalikud kulutused.
 
-(4) Käesoleva seaduse § 252 lõike 5 kohaselt tasutud riigilõiv tagastatakse, kui aktsepteeritud tollideklaratsiooni alusel kaubale tolliprotseduuri ei rakendatud ning asjassepuutuv isik esitab tollideklaratsiooni kehtetuks tunnistamise taotluse tollialastes õigusaktides ette nähtud korras.
+(4) [Kehtetu]
 
 (5) Õnnemängu ja toto korraldamise tegevusloa andmise taotluse rahuldamata jätmise korral tagastatakse käesoleva seaduse § 260 punktides 1 ja 3 sätestatud määras tasutud riigilõivust 93 protsenti.
 
