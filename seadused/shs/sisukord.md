@@ -94,6 +94,8 @@
 
 - 11. jagu Sotsiaaltoetus sunniviisiliselt tuumakatastroofi tagajärgede likvideerimisele saadetud isikutele
 
+- 12. jagu Erakorralises olukorras rakendatavad rahalise toetamise meetmed
+
 4. peatükk Andmekogu
 
 5. peatükk Vaidemenetlus
