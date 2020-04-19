@@ -8,10 +8,10 @@
 
 - 3) isikul ei ole sõltuvust alkoholist, narkootilistest või psühhotroopsetest ainetest.
 
-(2) Lapsele teenust vahetult osutav isik peab vastama ühele järgmistest ettevalmistusnõuetest:
+(2) Lapsele teenust vahetult osutav isik peab vastama ühele järgmistest nõuetest:
 
-- 1) vähemalt keskharidus ning pedagoogiline, psühholoogia- või sotsiaaltööalane riiklikult tunnustatud kutse- või kõrgharidus;
+- 1) tal on vähemalt keskharidus ning pedagoogiline, psühholoogia- või sotsiaaltööalane riiklikult tunnustatud kutse- või kõrgharidus;
 
-- 2) vähemalt keskharidus ning läbitud käesoleva paragrahvi lõike 3 alusel kehtestatud sotsiaaltöö ja pedagoogika täienduskoolitus.
+- 2) tal on vähemalt keskharidus ning ta läbib aasta jooksul tööle asumisest arvates käesoleva paragrahvi lõike 3 alusel kehtestatud turvakoduteenust lapsele vahetult osutava isiku täienduskoolituse.
 
-(3) Sotsiaaltöö ja pedagoogika täienduskoolituse kava, sealhulgas täienduskoolituse täpsustatud mahu, ülesehituse ja sisu kehtestab valdkonna eest vastutav minister määrusega.
+(3) Turvakoduteenust lapsele vahetult osutava isiku täienduskoolituse kava, sealhulgas täienduskoolituse täpsustatud mahu, ülesehituse ja sisu kehtestab valdkonna eest vastutav minister määrusega.
