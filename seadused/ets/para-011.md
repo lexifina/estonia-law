@@ -8,11 +8,13 @@
 
 - 3) sihtotstarbelised annetused;
 
-- 4) sihtotstarbelised eraldised riigieelarvest.
+- 4) sihtotstarbelised eraldised riigieelarvest;
+
+- 5) eraldised muudest allikatest.
 
 (2) Omavahenditest arvatakse maha immateriaalne põhivara ja jooksva aruandeperioodi kahjum.
 
-(3) Omavahendite hulka võib asutajaõiguste teostaja loal täiendavalt arvata allutatud laenud ja muud sarnased kohustused (edaspidi allutatud laen), kui on täidetud järgmised tingimused:
+(3) Omavahendite hulka võib asutajaõiguste teostaja loal täiendavalt arvata allutatud ja sihtotstarbelised laenud ning muud sarnased kohustused (edaspidi koos allutatud laen), kui on täidetud järgmised tingimused:
 
 - 1) laenulepingu järgi on võetud allutatud laenu tagastamise tähtaeg või tagastamise periood vähemalt viis aastat ning laenu puhul, mille tagastamise tähtaega ei ole kokku lepitud, peab lepingus olema sätestatud kohustus teatada allutatud laenu tagasinõudmisest vähemalt viis aastat ette;
 
@@ -24,8 +26,8 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud omavahenditena võetakse arvesse ainult reaalselt laekunud laenusumma, kuid mitte suuremas kui 50 protsendi ulatuses lõigete 1 ja 2 alusel arvestatud omavahendite summast.
 
-(5) Allutatud laenu lepingu lõppemise või lõpetamise päevale eelneva viie aasta jooksul tuleb igal järgneval aastal täiendavate omavahendite hulka arvatud laenusummat vähendada 20 protsendi võrra laenu algsummast.
+(5) [Kehtetu]
 
-(6) Allutatud laenu, mille maksetähtajani on jäänud vähem kui üks aasta, ei saa arvata omavahendite hulka.
+(6) Allutatud laen, mille maksetähtpäevani on jäänud vähem kui viis aastat, arvatakse omavahendite hulka ulatuses, mille arvelt võetud kohustuste tähtpäev saabub enne laenutähtpäeva.
 
 (7) Eelisaktsiaid ja teisi käesolevas paragrahvis nimetamata finantsinstrumente võib sihtasutus omavahendite hulka arvata ainult asutajaõiguste teostaja igakordsel eelneval loal.

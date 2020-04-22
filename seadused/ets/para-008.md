@@ -1,6 +1,6 @@
 # § 8. Riiklik tagatis ja tagatislepingud
 
-(1) Tagatislepingust tulenev sihtasutuse vastutus laieneb üksnes võlgniku põhikohustusele ning sihtasutus täidab tagatislepingust tulenevad kohustused üksnes juhul, kui tagatise saaja ei saa nõuet võlgniku ja võlgniku kohustusi tagavate kolmandate isikute vastu võlgniku põhikohustuse ulatuses rahuldada. Võlgniku kohustusi tagavad kolmandad isikud ei omanda võlgniku kohustuse täitmisega nõudeõigust sihtasutuse vastu.
+(1) Tagatislepingust tulenev sihtasutuse vastutus kohaldub üksnes võlgniku põhikohustusele. Sihtasutus vastutab käendajana tagatise saaja ees vastavalt tagatislepingule. Kui tagatise saajal on õigus võlgniku kohustuse rikkumise korral esitada vastava kohustuse tasumise nõue sihtasutusele, teeb sihtasutus nõude täitmiseks õigeaegselt käenduskohustuse ettemakse, arvestades tagatislepingus sätestatud tingimusi. Eluaseme hüpoteeklaenu tagamise korral tehakse vastav ettemakse 24 kuu jooksul nõude saamisest arvates. Tagatise saaja arvestab ettemakse võlgniku kohustuse täitmiseks üksnes juhul, kui tagatise saaja ei saa nõuet võlgniku ja võlgniku kohustusi tagavate kolmandate isikute vastu rahuldada, ja ulatuses, milles ta ei saa seda teha. Võlgniku kohustusi tagavad kolmandad isikud ei omanda võlgniku kohustuse täitmisega nõudeõigust sihtasutuse vastu.
 
 (2) Võlgniku kohustuse täitmisel läheb võlausaldaja nõue täidetud ulatuses üle sihtasutusele.
 
@@ -34,4 +34,4 @@
 
 (5) Riikliku tagatise summa väljendatakse eurodes sõltumata sellest, kas võlgniku kohustus tekib eurodes või muus Eestis konverteeritavas valuutas, mida Euroopa Keskpank noteerib.
 
-(6) Riikliku tagatise saaja esitab tagatislepingust tuleneva nõude sihtasutuse vastu. Riiklikest tagatistest tulenevad sihtasutuse kohustused lähevad üle riigile, kui sihtasutuse vastava sihtfondi tehnilistest eraldistest ja omavahenditest ei piisa riikliku tagatise saaja nõude täielikuks rahuldamiseks.
+(6) Riikliku tagatise saaja esitab tagatislepingust tuleneva nõude sihtasutuse vastu. Riiklikest tagatistest tulenevad sihtasutuse kohustused lähevad üle riigile, kui sihtasutus ei täida või ei ole võimeline täitma riikliku tagatise saaja nõuet.
