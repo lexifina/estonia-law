@@ -134,4 +134,6 @@
 
 (61) Paragrahvides 49–52 sätestatud maksuarvestuselt §-s 52¹ sätestatud maksuarvestusele üleminekul või §-s 52¹ sätestatud maksuarvestuselt §-des 49–52 sätestatud maksuarvestusele üleminekul on residendist äriühing kohustatud deklareerima kõik §-des 49–52¹ sätestatud maksukohustuse suurust mõjutavad asjaolud.
 
-(62) Mitteresidendi, lepingulise investeerimisfondi fondivalitseja ja aktsiaseltsifondi 2019. aasta tulude deklareerimisel kohaldatakse kuni 2019. aasta 31. detsembrini kehtinud käesoleva seaduse § 44 lõikeid 3¹–5¹
+(62) Mitteresidendi, lepingulise investeerimisfondi fondivalitseja ja aktsiaseltsifondi 2019. aasta tulude deklareerimisel kohaldatakse kuni 2019. aasta 31. detsembrini kehtinud käesoleva seaduse § 44 lõikeid 3¹–5¹.
+
+(63) Tulumaksuga ei maksustata juriidilise isiku 2020. aasta 12. märtsist kuni 1. juulini Eesti riigi- või kohaliku omavalitsuse üksuse asutusele või hoolekandeasutusele või Eestis asuva haigla pidajale heategevuslikul eesmärgil tehtud kingitust ega annetust.

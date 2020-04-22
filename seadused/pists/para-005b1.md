@@ -1,0 +1,3 @@
+# § 5¹. Puude raskusastme kestuse pikendamine erakorralise olukorra ajal
+
+Hädaolukorra, eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal võib Sotsiaalkindlustusamet valdkonna eest vastutava ministri ettepanekul pikendada isiku puude raskusastme kestust, kui puude raskusastme tuvastamine on hädaolukorra, eriolukorra, erakorralise seisukorra või sõjaseisukorra tõttu objektiivsetel põhjustel oluliselt takistatud ja puude raskusastme kestuse pikendamine on vajalik puudega inimesele tema sotsiaalsete tagatiste säilimiseks kuni hädaolukorrast, eriolukorrast, erakorralisest seisukorrast või sõjaseisukorrast tingitud ümberkorralduse vajaduse äralangemiseni.

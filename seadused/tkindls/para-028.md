@@ -12,6 +12,8 @@
 
 - 2²) tähtajalise tööhõiveprogrammi heaks kiitmine;
 
+- 2³) töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi kasutamata vahendite tööturuteenuste ja -toetuste sihtkapitali ülekandmise kohta ettepaneku tegemine valdkonna eest vastutava ministri kaudu Vabariigi Valitsusele;
+
 - 3) töötukassa põhikirja kehtestamise ettepaneku tegemine valdkonna eest vastutava ministri kaudu Vabariigi Valitsusele;
 
 - 4) töötukassa rahaliste vahendite otstarbeka kasutamise kontrollimine;
