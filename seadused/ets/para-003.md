@@ -1,6 +1,6 @@
-# § 3. Ettevõtluse riikliku toetamise liigid
+# § 3. Ettevõtluse ja elamumajanduse riikliku toetamise liigid
 
-Ettevõtluse riikliku toetamise liigid käesoleva seaduse tähenduses on:
+Ettevõtluse ja elamumajanduse riikliku toetamise liigid käesoleva seaduse tähenduses on:
 
 - 1) toetused;
 
@@ -8,4 +8,4 @@ Ettevõtluse riikliku toetamise liigid käesoleva seaduse tähenduses on:
 
 - 3) laenud;
 
-- 4) investeeringud äriühingu omakapitali investeerimisfondi kaudu (edaspidi omakapitali investeeringud).
+- 4) ettevõtluse riiklikul toetamisel investeeringud äriühingu omakapitali investeerimisfondi kaudu (edaspidi omakapitali investeeringud).

@@ -1,6 +1,6 @@
 # § 5. Sihtgrupid
 
-(1) Ettevõtluse riikliku toetamise iga liigi puhul määratakse rahastamislepinguga või valdkonna eest vastutava ministri käskkirja või määrusega sihtgrupid, kes nimetatud toetust võivad saada.
+(1) Ettevõtluse ja elamumajanduse riikliku toetamise iga liigi puhul määratakse rahastamislepinguga või valdkonna eest vastutava ministri käskkirja või määrusega sihtgrupid, kes nimetatud toetust võivad saada.
 
 (2) [Kehtetu]
 

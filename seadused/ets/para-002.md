@@ -1,6 +1,6 @@
-# § 2. Ettevõtluse riikliku toetamise rahalised allikad
+# § 2. Ettevõtluse ja elamumajanduse riikliku toetamise rahalised allikad
 
-(1) Ettevõtlustoetuse allikateks on:
+(1) Toetuste allikateks on:
 
 - 1) eraldised riigieelarvest;
 
@@ -8,6 +8,6 @@
 
 - 3) muud vahendid.
 
-(2) Käesolevas seaduses ettevõtluse riiklikuks toetamiseks ettenähtud raha eraldatakse riigieelarves Majandus- ja Kommunikatsiooniministeeriumile.
+(2) Käesolevas seaduses ettevõtluse ja elamumajanduse riiklikuks toetamiseks ettenähtud raha eraldatakse riigieelarves Majandus- ja Kommunikatsiooniministeeriumile.
 
-(3) Riigieelarves ettevõtluse riiklikuks toetamiseks ettenähtud rahasummat ning poliitika põhialuseid, valdkonna arengukavasid ja programme arvestades otsustab valdkonna eest vastutav minister, millist liiki toetusi eelarveaastal antakse.
+(3) Riigieelarves ettevõtluse ja elamumajanduse riiklikuks toetamiseks ettenähtud rahasummat ning poliitika põhialuseid, valdkonna arengukavasid ja programme arvestades otsustab valdkonna eest vastutav minister, millist liiki toetusi eelarveaastal antakse.
