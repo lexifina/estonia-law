@@ -1,0 +1,5 @@
+# § 8¹. Töövõime hindamine erakorralise olukorra ajal
+
+(1) Kui see on vajalik käesolevas seaduses sätestatud sotsiaalsete tagatiste kindlustamiseks, võib töötukassa eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal ja sellele järgneva kuue kuu jooksul lugeda käesoleva seaduse § 6 lõikes 4 sätestatud nõude täidetuks, kui isik on käinud arsti vastuvõtul kaheteistkümne kuu jooksul enne töövõime hindamise taotluse esitamist.
+
+(2) Hädaolukorra, eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal võib töötukassa valdkonna eest vastutava ministri ettepanekul pikendada isiku osalise või puuduva töövõime kestust, kui töövõime hindamine on hädaolukorra, eriolukorra, erakorralise seisukorra või sõjaseisukorra tõttu objektiivsetel põhjustel oluliselt takistatud ning osalise ja puuduva töövõime kestuse pikendamine on vajalik vähenenud töövõimega inimesele tema sotsiaalsete tagatiste säilimiseks kuni hädaolukorrast, eriolukorrast, erakorralisest seisukorrast või sõjaseisukorrast tingitud ümberkorralduse vajaduse äralangemiseni.

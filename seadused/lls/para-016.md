@@ -22,6 +22,6 @@
 
 - 9) ei saa töövõimetoetust rohkem kui pool käesoleva seaduse § 18 lõikes 5 nimetatud loometoetuse suurusest.
 
-(3) Loometegevusest saadava sissetuleku hulka ei arvata loovisikule laekuvat loometegevusest saadavat sissetulekut, mille suurus ei ületa poolt käesoleva seaduse § 18 lõikes 5 nimetatud loometoetuse suurusest kuus ja tulumaksuseaduse § 19 lõikes 3 nimetatud tulumaksuga mittemaksustatavat tulu.
+(3) Loometegevusest saadava sissetuleku hulka ei arvata loovisikule laekuvat loometegevusest saadavat sissetulekut, mille suurus ei ületa poolt käesoleva seaduse § 18 lõikes 5 nimetatud loometoetuse suurusest kuus ja tulumaksuseaduse § 19 lõigetes 3, 5 ja 6 nimetatud tulumaksuga mittemaksustatavat tulu.
 
 (4) [Kehtetu]

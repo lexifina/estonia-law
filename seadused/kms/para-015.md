@@ -42,7 +42,9 @@
 
 - 12) aktsiisilattu paigutatud ajutises aktsiisivabastuses olev aktsiisikaup, kui tehinguga ei kaasne kauba aktsiisilaost väljatoimetamist, välja arvatud aktsiisikauba toimetamine ühest aktsiisilaost teise;
 
-- 13) kaup, mis võõrandatakse Riigikogus ratifitseeritud välislepingus ettenähtud tingimusel rahvusvahelise sõjalise peakorteri kantiinis, kohvikus või messis.
+- 13) kaup, mis võõrandatakse Riigikogus ratifitseeritud välislepingus ettenähtud tingimusel rahvusvahelise sõjalise peakorteri kantiinis, kohvikus või messis;
+
+- 14) kaup, mille import on maksuvaba tollimaksuvabastuse kohaldamiseks sätestatud tingimustel vastavalt nõukogu määruse (EÜ) nr 1186/2009, millega kehtestatakse ühenduse tollimaksuvabastuse süsteem (ELT L 324, 10.12.2009, lk 23–57), artikli 76 alusel kehtestatud komisjoni otsusele.
 
 (3¹) Käesoleva paragrahvi lõike 3 punkti 2 ei kohaldata, kui käesoleva seaduse § 16 kohaselt on selle kauba käive maksuvaba või kui puudub kauba, välja arvatud uue transpordivahendi või aktsiisikauba soetaja või oma kauba teise liikmesriiki toimetaja kehtiv teises liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreerimise number või selle kauba käivet pole kajastatud ühendusesisese käibe aruandes vastavalt käesoleva seaduse §-le 28.
 
