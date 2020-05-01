@@ -32,7 +32,9 @@
 
 (7) Kui tööealine isik taotleb samal ajal puude raskusastme tuvastamist ning töövõime hindamist, kasutatakse puude raskusastme tuvastamiseks töövõime hindamise käigus koostatud eksperdiarvamust (edaspidi eksperdiarvamus) ja töötukassa antud töövõime hindamise otsust.
 
-(8) Kui tööealine isik taotleb puude raskusastme tuvastamist ning töötukassa on tema töövõimet hinnanud puude raskusastme tuvastamise taotluse esitamisele eelneva kuue kuu jooksul, kasutatakse puude raskusastme tuvastamiseks eksperdiarvamust ja töötukassa antud töövõime hindamise otsust, välja arvatud töötukassa tuvastatud töövõimet välistava seisundi korral.
+(8) Kui tööealine isik taotleb puude raskusastme tuvastamist ning töötukassa on tema töövõimet hinnanud puude raskusastme tuvastamise taotluse esitamisele eelneva kuue kuu jooksul, kasutatakse puude raskusastme tuvastamiseks eksperdiarvamust ja töötukassa antud töövõime hindamise otsust.
+
+(8¹) Puudega lapse seisundi muutumise kohta info saamisel on Sotsiaalkindlustusametil kohustus lapse abivajadust uuesti hinnata. Kohustus teavitada Sotsiaalkindlustusametit puudega lapse seisundi muutumisest on igal isikul, kellel on vastav teave olemas.
 
 (9) Puude raskusastme tuvastamise tingimused ja korra ning puudega tööealise inimese toetuse tingimused kehtestab valdkonna eest vastutav minister määrusega.
 
