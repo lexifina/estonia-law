@@ -70,7 +70,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 27) kohtule ja Rahandusministeeriumile või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsemisala asutusele riigi õigusabi seaduses sätestatud ülesannete täitmiseks;
 
-- 28) loomeliidule loovisiku saadud tulu kontrollimiseks seoses vabakutselise loovisiku loometoetuse määramisega loovisikute ja loomeliitude seaduse kohaselt;
+- 28) loomeliidule ja Kultuuriministeeriumile loovisiku saadud tulu kontrollimiseks seoses vabakutselise loovisiku loometoetuse määramisega loovisikute ja loomeliitude seaduse kohaselt;
 
 - 29) vedelkütusevaru moodustamise ja haldamise eesmärgil asutatud riigi äriühingule kütuse müüjate turuosa määramiseks, varu kasutuselevõtu valmisoleku tagamiseks ning varumakse tasumise kontrollimiseks vedelkütusevaru seaduse alusel;
 

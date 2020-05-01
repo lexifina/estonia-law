@@ -4,11 +4,11 @@
 
 (2) Käibemaksumäär on 9 protsenti järgmiste kaupade ja teenuste maksustatavast väärtusest:
 
-- 1) raamat ja õppevahendina kasutatav töövihik, välja arvatud käesoleva seaduse § 16 lõike 1 punktis 6 nimetatud õppevahend;
+- 1) raamat ja õppekirjandus, nii füüsilisel kandjal kui ka elektrooniline, välja arvatud käesoleva seaduse § 16 lõike 1 punktis 6 nimetatud õppevahend;
 
 - 2) valdkonna eest vastutava ministri määrusega kehtestatud nimekirjas nimetatud ravim, rasestumisvastane vahend, sanitaar- ja hügieenitoode ning puudega isiku isiklikuks tarbeks mõeldud meditsiiniseade meditsiiniseadme seaduse tähenduses ja abivahend sotsiaalhoolekande seaduse tähenduses ja sellise abivahendi kasutada andmine puudega isikule;
 
-- 3) perioodiliselt väljaantav trükis, välja arvatud peamiselt reklaami või erakuulutusi avaldav või peamiselt erootilise või pornograafilise sisuga väljaanne.
+- 3) ajakirjandusväljaanne, nii füüsilisel kandjal kui ka elektrooniline, välja arvatud peamiselt reklaami või erakuulutusi avaldav või peamiselt erootilise või pornograafilise sisuga või video- või muusikasisuga väljaanne;
 
 - 4) majutus või majutus koos hommikusöögiga, välja arvatud selle teenusega kaasnev kaup või teenus.
 
