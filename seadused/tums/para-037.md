@@ -23,3 +23,5 @@
 (9) Metsa majandamisega seotud kuludeks lõike 8 tähenduses ei loeta tulumaksuga mittemaksustatava toetuse arvel tehtud kulusid.
 
 (10) Kasvava metsa raieõiguse ja raiutud metsamaterjali võõrandamisest saadud kasu võib edasi kanda kuni kolmele järgnevale maksustamisperioodile. Maksumaksjal on õigus vähendada edasikantud kasu sellel maksustamisperioodil tehtud lõikes 8 nimetatud kulu võrra.
+
+(11) Füüsiline isik võib talle kuuluvalt kinnisasjalt raiutud metsamaterjali ja seal kasvava metsa raieõiguse võõrandamisest saadud tulust ning Natura 2000 erametsamaa toetusest, millest on tehtud lõikes 8 nimetatud mahaarvamised, maksustamisperioodil täiendavalt maha arvata kuni 5000 eurot.

@@ -6,6 +6,10 @@
 
 - 2) hädaolukorra seaduse § 11 ja riigikaitseseaduse § 5 lõike 4 alusel tervishoiuvaldkonna varu moodustamist, hoidmist ja uuendamist;
 
+- 2¹) eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal Vabariigi Valitsuse määruse alusel Eesti Haigekassa kaudu isikutele ravikindlustuse seaduses sätestatust soodsamatel tingimustel hüvitiste maksmist eriolukorrast, erakorralisest seisukorrast või sõjaseisukorrast tulenevate toimetulekuraskuste ennetamiseks ja leevendamiseks riigieelarvega ettenähtud summa piires;
+
+- 2²) eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal Vabariigi Valitsuse määruse alusel Eesti Haigekassa kaudu tervishoiuteenuse osutajale või kiirabibrigaadi pidajale eritingimustel teenuste eest tasumist tervishoiuteenuste kvaliteedi ja kättesaadavuse tagamiseks riigieelarvega ettenähtud summa piires;
+
 - 3) tervishoiuteenuse kvaliteedi ekspertkomisjoni tegevust;
 
 - 4) riiklikke tervishoiuprogramme;
@@ -29,6 +33,10 @@
 - 12) kohtu poolt määratud psühhiaatrilise sundravi kohaldamist.
 
 (1¹) Sotsiaalhoolekande seaduses sätestatud ööpäevaringse erihooldusteenuse osutamise käigus osutatud iseseisvat õendusabi rahastatakse riigieelarvest Sotsiaalkindlustusameti kaudu ööpäevaringse erihooldusteenuse maksimaalse maksumuse hulgas.
+
+(1²) Eriolukorra, erakorralise seisukorra või sõjaseisukorraga seotud hüvitisi ja teenuste eest tasumist võib rakendada kuni vajaduse äralangemiseni, kuid mitte kauem kui 60 kalendripäeva pärast eriolukorra, erakorralise seisukorra või sõjaseisukorra lõppemist.
+
+(1³) Vabariigi Valitsus võib määrusega kehtestada käesoleva paragrahvi lõike 1 punktides 2¹ ja 2² nimetatud hüvitiste ning teenuste eest maksmise tingimused ja korra.
 
 (2) Riigieelarvest Justiitsministeeriumi kaudu rahastatakse:
 

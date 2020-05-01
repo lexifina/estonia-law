@@ -29,3 +29,9 @@
 (14) Tulumaksuseaduse § 61 lõikes 43 sätestatud juhul võib enne 2011. aasta 1. jaanuari tehtud erisoodustuselt ning sellelt tasutud tulumaksult makstud sotsiaalmaksu maha arvata käesoleva seaduse § 2 lõike 1 punkti 7 alusel tasutavast sotsiaalmaksust.
 
 (15) Käesoleva seaduse § 6 lõike 1 punktis 5 sätestatud osalise või puuduva töövõime tingimus loetakse täidetuks ka isikul, kellel on tuvastatud vähemalt 40-protsendiline püsiv töövõimetus riikliku pensionikindlustuse seaduse alusel.
+
+(16)
+
+(17) Käesoleva seaduse § 2 lõikes 2 ja § 6¹ lõikes 2 sätestatud kohustust tasuda sotsiaalmaksu kuumääralt ei kohaldata 2020. aasta märtsis, aprillis ja mais.
+
+(18) Käesoleva seaduse § 9 lõike 3 punkti 1 alusel määratud 2020. aasta esimese kvartali avansilise makse tasub Maksu- ja Tolliametile füüsilisest isikust ettevõtja nimel riik.
