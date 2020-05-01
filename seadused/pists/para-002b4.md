@@ -15,3 +15,7 @@
 - 3) lapsele kestusega kuus kuud, üks aasta, kaks aastat või kolm aastat, kuid mitte kauemaks kui 16-aastaseks saamiseni.
 
 (4) Kui tööealisel inimesel on tuvastatud puuduv töövõime töövõimetoetuse seaduse § 8 lõike 2 alusel kuni vanaduspensionieani, võib puude raskusastme tuvastada kuni vanaduspensionieani.
+
+(5) Kui lapsel on muutumatu või progresseeruv püsiv seisund, mis ei ole kompenseeritav ravi, ravimite, abivahendite või teenustega, võib raske või sügava puude raskusastme tuvastada kestusega kuni 16-aastaseks saamiseni.
+
+(6) Käesoleva paragrahvi lõikes 5 nimetatud muutumatu ja progresseeruva püsiva seisundiga laste puude raskusastme tuvastamise täpsustatud tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.

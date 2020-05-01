@@ -34,4 +34,8 @@
 
 - 4) kognitiivne või hariduslik seisund.
 
-(4) Käesoleva seaduse § 59 lõike 1 punktis 2 nimetatud lapse sotsiaalse rehabilitatsiooni teenuse vajaduse tuvastamise tingimused kehtestab valdkonna eest vastutav minister määrusega.
+(3¹) Käesoleva seaduse § 59 lõike 1 punktis 9 nimetatud isikul on sotsiaalse rehabilitatsiooni teenuse vajadus, kui ta vajab abi vähemalt ühe käesoleva paragrahvi lõikes 2 nimetatud sotsiaalse rehabilitatsiooni teenuse eesmärgi saavutamisel. Isiku sotsiaalse rehabilitatsiooni teenuse vajaduse määrab kindlaks tema ravimeeskond.
+
+(3²) Kui ravimeeskond on tuvastanud käesoleva seaduse § 59 lõike 1 punktis 9 nimetatud isiku sotsiaalse rehabilitatsiooni teenuse vajaduse, edastab ravimeeskond hinnangu Sotsiaalkindlustusametile tasu maksmise kohustuse ülevõtmise otsustamiseks.
+
+(4) Käesoleva seaduse § 59 lõike 1 punktis 2 nimetatud lapse ja punktis 9 nimetatud isiku sotsiaalse rehabilitatsiooni teenuse vajaduse tuvastamise tingimused kehtestab valdkonna eest vastutav minister määrusega.

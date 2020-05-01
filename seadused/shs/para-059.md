@@ -16,7 +16,9 @@
 
 - 7) päästeteenistuse seaduse §-s 19 sätestatud vanaduspensioni ootel oleva päästeteenistuja toetust saaval isikul, kellel on puue puuetega inimeste sotsiaaltoetuste seaduse § 2 tähenduses ning kellel on tuvastatud sotsiaalse rehabilitatsiooni teenuse vajadus;
 
-- 8) puuetega inimeste sotsiaaltoetuste seaduse §-s 2¹ nimetatud isikul.
+- 8) puuetega inimeste sotsiaaltoetuste seaduse §-s 2¹ nimetatud isikul;
+
+- 9) esmasesse psühhoosi haigestunud isikul, kellel ravimeeskond on tuvastanud sotsiaalse rehabilitatsiooni teenuse vajaduse käesoleva seaduse § 62 lõike 3¹ alusel.
 
 (2) Tööealine on käesoleva jaotise tähenduses isik, kes on 16-aastane kuni vanaduspensioniealine ega saa ennetähtaegset vanaduspensioni või vanaduspensioni ootel oleva päästeteenistuja toetust.
 
