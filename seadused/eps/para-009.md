@@ -38,7 +38,7 @@
 
 (6) Eesti Panga Nõukogu võtab vastu otsuseid ja teeb avaldusi. Eesti Panga Nõukogu otsuste elluviimise eest vastutab Eesti Panga president.
 
-(7) Eesti Panga Nõukogu on otsustusvõimeline, kui istungist võtab osa vähemalt viis liiget. Esimehe äraolekul juhatab istungit kohalolijate hulgast valitud nõukogu liige.
+(7) Eesti Panga Nõukogu on otsustusvõimeline, kui istungist võtab osa üle poole nõukogu liikmetest. Esimehe äraolekul juhatab istungit kohalolijate hulgast valitud nõukogu liige.
 
 (8) Käesoleva paragrahvi 2.lõike punktides 2, 5, 6 ja 8 nimetatud küsimustes saab otsuseid vastu võtta ainult nõukogu koosseisu häälteenamusega. Muud otsused võetakse vastu istungist osavõtvate nõukogu liikmete häälteenamusega. Häälte võrdse jaotumise korral on otsustav nõukogu esimehe hääl.
 
