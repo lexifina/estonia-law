@@ -24,6 +24,8 @@
 
 (1⁵) Lühiajaline Eestis töötamine hooajatöötajana on lubatud kuni 270 päeva 365 järjestikuse päeva jooksul.
 
+(1⁶) Kui see on majanduse ja tööturu vajadusi arvestades põhjendatud, võib Vabariigi Valitsus hädaolukorras või eriolukorras kehtestada määrusega käesoleva paragrahvi lõikes 1³ sätestatud välismaalase lühiajalise töötamise ajast pikema aja, kuid mitte pikema kui 730 päeva 913 järjestikuse päeva jooksul.
+
 (2) Ilma elamisloata töötamiseks võib välislepingus sätestatud tingimustel Eestis töötada välismaalane, kellel on seaduslik alus Eestis ajutiseks viibimiseks ja kelle töötamine on enne tööle asumist registreeritud Politsei- ja Piirivalveametis.
 
 (3) Tippspetsialist käesoleva paragrahvi lõike 1⁴ punkti 3 tähenduses on mis tahes valdkonnas erialast ettevalmistust omav välismaalane, kellele Eestis registreeritud tööandja kohustub maksma erialase töö eest tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 2 korrutisega.

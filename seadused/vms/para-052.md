@@ -14,7 +14,11 @@
 
 - 6) välismaalase suhtes kehtib Eesti kohaldatud sissesõidukeeld või Schengeni konventsiooni liikmesriigi kohaldatud ja Schengeni konventsiooni kohaselt Schengeni infosüsteemi kantud Schengeni sissesõidukeeld ja
 
-- 7) välismaalane võib kujutada ohtu Euroopa Liidu mis tahes liikmesriigi avalikule korrale, riigi julgeolekule, rahvusvahelistele suhetele või rahva tervisele.
+- 7) välismaalane võib kujutada ohtu Euroopa Liidu mis tahes liikmesriigi avalikule korrale, riigi julgeolekule, rahvusvahelistele suhetele või rahva tervisele;
+
+- 8) välismaalane esitab selleks isikliku sooviavalduse;
+
+- 9) välismaalase Eestis viibimise peamine eesmärk on töötamine ja tema tööleping või muu leping või tegevus, mille puhul võib eeldada tulu või muu varalise hüve saamist, lõpeb või on lõppenud.
 
 (2) Alus arvata, et välismaalase Schengeni konventsiooni liikmesriikide territooriumile saabumise väidetav eesmärk ei vasta tegelikule eesmärgile käesoleva paragrahvi lõike 1 punkti 3 mõistes, on eelkõige, kui:
 
