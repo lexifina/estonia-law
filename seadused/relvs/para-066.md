@@ -19,3 +19,5 @@
 (2) Käesoleva paragrahvi lõikes 1 nimetatud tegevusluba on nõutav ka isikul, kes omab mõne teise Euroopa Majanduspiirkonna lepinguriigi väljastatud tegevusluba.
 
 (3) Tegevusluba antakse üheks kuni viieks aastaks või ajutise kohustuse või ülesande täitmise ajaks, kui selleks kulub vähem kui üks aasta.
+
+(4) Tegevusluba, mille kehtivus lõpeb eriolukorra ajal, kehtib edasi eriolukorra ajal ja 60 päeva eriolukorra lõppemisest arvates.

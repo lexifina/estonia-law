@@ -37,3 +37,9 @@
 (10) Kohaliku omavalitsuse üksus on kohustatud koostama eelarve tekkepõhiselt hiljemalt ülejärgmise eelarveaasta kohta pärast seda, kui riigieelarve on koostatud tekkepõhiselt.
 
 (11) Käesoleva seaduse § 29 lõigete 10 ja 13 2019. aasta 1. jaanuaril jõustunud redaktsiooni kohaldatakse aruandeperioodide suhtes, mis algavad 2018. aasta 1. jaanuaril või hiljem.
+
+(12) Aastatel 2020 ja 2021 võib kohaliku omavalitsuse üksuse netovõlakoormus aruandeaasta lõpul ulatuda lõppenud aruandeaasta põhitegevuse tulude ja põhitegevuse kulude kümnekordse vaheni, kuid ei tohi ületada sama aruandeaasta põhitegevuse tulude kogusummat.
+
+(13) Kui käesoleva seaduse § 34 lõike 3 alusel arvutatud põhitegevuse tulude ja põhitegevuse kulude kümnekordne vahe on aastatel 2020 ja 2021 väiksem kui 80 protsenti vastava aruandeaasta põhitegevuse tuludest, võib kohaliku omavalitsuse üksuse netovõlakoormus ulatuda nendel aastatel kuni 80 protsendini vastava aruandeaasta põhitegevuse tuludest.
+
+(14) Käesoleva seaduse §-des 35¹ ja 35² sätestatud piiranguid aastatel 2020 ja 2021 ei rakendata.

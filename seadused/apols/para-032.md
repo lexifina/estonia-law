@@ -1,6 +1,6 @@
 # § 32. Abipolitseinikule lubatud relvad ja erivahendid
 
-(1) Abipolitseinikule lubatud erivahendid on Politsei- ja Piirivalveameti poolt väljastatud käerauad ja sidumisvahend.
+(1) Abipolitseinikule lubatud erivahendid on Politsei- ja Piirivalveameti väljastatud käerauad, sidumisvahend, tehniline tõke ja sõiduki sundpeatamise vahend.
 
 (2) Abipolitseinikule lubatud relvad on Politsei- ja Piirivalveameti poolt väljastatud gaasirelv, külmrelv, elektrišokirelv ja tulirelv.
 

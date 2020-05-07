@@ -15,3 +15,5 @@
 - 1) isik on korduvalt rikkunud asjakohase Euroopa Liidu õigusakti, käesoleva seaduse või selle alusel antud õigusaktiga kehtestatud taimekaitsevahendi pakendi, märgistuse, turustamise või kasutamise nõudeid;
 
 - 2) isik on korduvalt jätnud järelevalve ajal avastatud puudused ettekirjutuses määratud tähtajaks kõrvaldamata.
+
+(7) Isik, kelle taimekaitsetunnistuse kehtivus lõpeb Vabariigi Valitsuse 2020. aasta 12. märtsil väljakuulutatud eriolukorra ajal, võib turustada, osta ja kasutada kõiki taimekaitsevahendeid, välja arvatud väga mürgised taimekaitsevahendid, kuni 2020. aasta 30. novembrini.

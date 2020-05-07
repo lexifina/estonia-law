@@ -12,9 +12,9 @@
 
 - 2) kui isik keeldub narkootilise, psühhotroopse või muu joovastava aine organismis esinemise tuvastamisest indikaatorvahendiga.
 
-(1²) Abipolitseinik võib korrakaitseseaduse §-s 44 sätestatud meedet kohaldades keelata isiku viibimise teatud kohas, kohustada teda sellest kohast lahkuma või kohale teatud kaugusele lähenemisest hoiduma.
+(1²) Abipolitseinik võib korrakaitseseaduse §-s 44 sätestatud meedet kohaldades keelata isiku viibimise teatud kohas, kohustada teda sellest kohast lahkuma või kohale teatud kaugusele lähenemisest hoiduma. Kui abipolitseinik tegutseb käesoleva seaduse § 16 lõike 2 alusel, võib ta viibimiskeeldu kohaldada kuni üks tund.
 
-(2) Abipolitseinik võib korrakaitseseaduse § 45 lõikes 1 sätestatud meedet kohaldada, kui ta kannab ohutusvesti kirjaga „ABIPOLITSEINIK”.
+(2) Abipolitseinik võib korrakaitseseaduse § 45 lõigetes 1 ja 5 sätestatud meetmeid kohaldada, kui ta kannab ohutusvesti kirjaga ”ABIPOLITSEINIK”. Kui abipolitseinik tegutseb käesoleva seaduse § 16 lõike 1 alusel, võib ta korrakaitseseaduse § 45 lõike 5 kohaselt sõiduki sundpeatada politseiametniku korraldusel. Meetme kohaldamisel võib kasutada sõiduki sundpeatamise vahendit või muud abipolitseinikule lubatud erivahendit.
 
 (3) Abipolitseinik võib korrakaitseseaduse §-s 46 sätestatud meedet kohaldada, kui:
 
@@ -45,3 +45,5 @@
 (9) Abipolitseinik, kes politsei ülesandel teostab iseseisvalt järelevalvet avalikus kohas käitumise nõuete üle või täidab ülesannet avalikku korda ähvardava vahetu kõrgendatud ohu tõrjumiseks, võib korrakaitseseaduse §-s 49 sätestatud meedet kohaldades kontrollida valdaja nõusolekuta meeleliselt või tehnilise vahendi abil vallasasja, kui seda kannab kaasas isik, kelle suhtes võib seaduse alusel teostada turvakontrolli või kelle võib seaduse alusel läbi vaadata.
 
 (10) Abipolitseinik võib korrakaitseseaduse §-s 52 sätestatud meedet kohaldades võtta hoiule turvakontrolli või isiku läbivaatuse käigus tuvastatud vallasasja, millega isik võib ohustada ennast või teist isikut või mille valdamine on isikul seadusega keelatud. Abipolitseinik peab hoiulevõetud asja andma viivitamata üle politseile.
+
+(11) Abipolitseinik võib käesoleva seaduse § 16 lõigetes 1 ja 2 sätestatud korrakaitseseaduse § 32 lõike 4 ja § 45 lõike 5 erimeedet ja käesoleva seaduse § 16 lõikes 2 sätestatud korrakaitseseaduse § 44 erimeedet rakendada vaid eriolukorra või erakorralise seisukorra ajal.

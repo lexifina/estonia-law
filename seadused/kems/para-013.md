@@ -8,7 +8,7 @@
 
 (4) Ohutusnõuniku tunnistus kehtib viis aastat. Tunnistuse kehtivusaega pikendatakse järgmiseks viieks aastaks, kui tunnistuse omanik on aasta jooksul enne tunnistuse kehtivusaja lõppemist läbinud vastava täienduskoolituse ja edukalt sooritanud eksami.
 
-(5) Ohutusnõuniku eksami korraldab Maanteeamet, raudtee valdkonnas Tarbijakaitse ja Tehnilise Järelevalve Amet. Ohutusnõuniku eksami võib korraldada ka koolitusasutus, kui sellest on teavitatud pädevat asutust ja eksamikomisjoni tööst võtab osa vähemalt üks pädeva asutuse esindaja.
+(5) Ohutusnõuniku eksami korraldab ja ohutusnõuniku tunnistuse annab Maanteeamet, raudtee valdkonnas Tarbijakaitse ja Tehnilise Järelevalve Amet. Ohutusnõuniku eksami võib korraldada ka koolitusasutus, kui sellest on teavitatud pädevat asutust ja eksamikomisjoni tööst võtab osa vähemalt üks pädeva asutuse esindaja.
 
 (6) Ohutusnõuniku eksami vastuvõtmise ja ohutusnõuniku tunnistuse andmise eest tasutakse riigilõiv.
 
