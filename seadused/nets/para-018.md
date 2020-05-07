@@ -2,7 +2,7 @@
 
 (1) Nakkushaiguste ennetamise, seire ja tõrje valdkonnas on pädev asutus Terviseamet, kes:
 
-- 1) teeb epidemioloogilisi uuringuid haige nakatumise ja nakkushaiguste leviku asjaolude väljaselgitamiseks ning juhendab inimeste rühmaviisilise haigestumise korral tõrjemeetmete rakendamist;
+- 1) teeb epidemioloogilisi uuringuid haige nakatumise ja nakkushaiguste leviku asjaolude väljaselgitamiseks, võtab vajaduse korral ühendust nakkushaigete ja kontaktsete isikutega ning juhendab inimeste rühmaviisilise haigestumise korral tõrjemeetmete rakendamist;
 
 - 2) teavitab massiteabevahendite kaudu elanikkonda nakkushaiguse esinemisest ja haiguspuhangu tõrje meetmetest;
 

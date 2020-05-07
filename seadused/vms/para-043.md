@@ -28,6 +28,8 @@
 
 (3¹) Haldusakti või kohtulahendiga pandud kohustus Eestist lahkuda ei ole välismaalase Eestis ajutise viibimise seaduslik alus käesoleva paragrahvi lõike 1 punkti 5 tähenduses.
 
+(3²) Valdkonna eest vastutav minister või tema volitusel Politsei- ja Piirivalveameti peadirektor võib hädaolukorras või eriolukorras anda Eestis viibivale välismaalasele, kelle tagasipöördumine päritoluriiki on takistatud, seadusliku aluse Eestis viibimiseks käesoleva paragrahvi lõike 1 punkti 5 tähenduses.
+
 (4) Käesoleva paragrahvi lõike 1 punktis 8 sätestatud alus on välismaalase Eestis viibimise seaduslik alus järgneva 90 päeva jooksul elamisloa kehtivusaja lõppemise päevast arvates, kui välismaalase tähtajalise elamisloa kehtivusaeg lõppes tähtaja saabumisel.
 
 (5) Käesoleva paragrahvi lõike 1 punktis 8 sätestatud alus on välismaalase Eestis viibimise seaduslik alus järgneva 270 päeva jooksul käesoleva seaduse § 118 punkti 3 või § 181 lõike 1 punkti 6 alusel antud tähtajalise elamisloa kehtivusaja lõppemise päevast arvates, kui välismaalase elamisloa kehtivusaeg lõppes tähtaja saabumisel.

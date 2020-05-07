@@ -18,4 +18,6 @@
 
 - 7) on põhjendatud alus kahelda välismaalase esitatud täiendavate dokumentide ehtsuses või nende sisu õigsuses, tema avalduste usaldusväärsuses või tema kavatsuses lahkuda Eestist enne pikaajalise viisa kehtivusaja lõppu;
 
-- 8) välismaalane on esitanud selleks taotluse.
+- 8) välismaalane on esitanud selleks taotluse;
+
+- 9) välismaalase Eestis viibimise peamine eesmärk on töötamine ja tema tööleping või muu leping või tegevus, mille puhul võib eeldada tulu või muu varalise hüve saamist, lõpeb või on lõppenud.

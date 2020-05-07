@@ -27,3 +27,5 @@
 (6) Käesoleva paragrahvi lõikes 1 nimetatud valdkonnas töötava isiku tervisekontroll toimub töötervishoiu ja tööohutuse seaduses sätestatud alustel ja korras. Töötaja tervisekontrolli tegemisel arvestatakse vajaduse korral töötervishoiu ja tööohutuse seaduse § 8 lõike 3 alusel kehtestatud nõudeid.
 
 (7) Tööandjal on õigus saata töötaja vastavalt riskihindamise tulemustele täiendavale tervisekontrollile nakkushaiguste suhtes.
+
+(8) Kui eriolukorra, erakorralise seisukorra või sõjaseisukorra tõttu on takistatud tervisekontrolli tegemine ja selle kohta tervisetõendi väljastamine, peab käesoleva paragrahvi lõikes 1 nimetatud valdkonnas tegutsev tööandja nõudma tööle asujalt või töötajalt kirjalikku taasesitamist võimaldavas vormis kinnituse selle kohta, et tal ei ole tuvastatud nakkushaigust, talle teadaolevalt ta ei põe nakkushaigust ja tal ei ole nakkushaiguse sümptomeid, ning tagama, et tööle asuja või töötaja esitaks nakkushaiguste suhtes tervisekontrolli läbimise kohta kirjaliku tervisetõendi hiljemalt 90 kalendripäeva möödumisel eriolukorra, erakorralise seisukorra või sõjaseisukorra lõppemisest arvates.
