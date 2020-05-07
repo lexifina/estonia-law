@@ -2,6 +2,8 @@
 
 (1) Kasutuses olev taimekaitseseade, välja arvatud käsi- ja selgprits, peab olema läbinud korralise tehnilise kontrolli iga kolme aasta järel. Puhtimisseade ja udutaja peavad olema läbinud korralise tehnilise kontrolli iga viie aasta järel.
 
+(1¹) Taimekaitseseadet, mille tehnilise kontrolli kehtivus lõpeb Vabariigi Valitsuse 2020. aasta 12. märtsil väljakuulutatud eriolukorra ajal, võib edasi kasutada eriolukorra ajal ja 60 päeva jooksul eriolukorra lõppemisest arvates.
+
 (2) Käesoleva paragrahvi lõikes 1 nimetatud tehnilist kontrolli teeb selleks käesoleva seaduse alusel volitatud isik või Maaeluministeeriumi hallatav teadus- ja arendusasutus.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud tehnilise kontrolli tegemiseks vajalikku täienduskoolitust korraldab Maaeluministeeriumi hallatav teadus- ja arendusasutus, kes väljastab selle kohta tunnistuse.

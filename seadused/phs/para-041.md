@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud vanemahüvitise ja sünnitushüvitise vahet ei hüvitata perioodi eest, millal vanemale makstakse vanemahüvitist eelmise lapse kohta.
 
-(5) Vanemahüvitise ja sünnitushüvitise vahe hüvitatakse taotlejale üks kord koos vanemahüvitise väljamaksega.
+(5) Vanemahüvitise ja sünnitushüvitise vahe hüvitatakse taotlejale pärast vanemahüvitise määramist ühekordse väljamaksena.

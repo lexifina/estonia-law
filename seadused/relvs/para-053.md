@@ -16,6 +16,8 @@
 
 (6²) Relvakandmisluba kaotab kehtivuse töötaja töösuhte lõppemisel või laskespordiklubi liikme lahkumisel laskespordiklubist, samuti juriidilise isiku lõppemisel või tema taotluse alusel. Sellisel juhul on isikul õigus vahetada relvakandmisluba relvaloa vastu.
 
+(6³) Relvakandmisluba, mille kehtivus lõpeb eriolukorra ajal, kehtib edasi eriolukorra ajal ja 60 päeva eriolukorra lõppemisest arvates, hoolimata tervisetõendi kehtivuse lõppemisest.
+
 (7) Relvakandmisloa vormi kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Relvakandmisloa kehtivuse lõppemise, peatamise või kehtetuks tunnistamise korral peab relvakandmisloa omaja loa kehtivuse viimasel tööpäeval või kehtetuks tunnistamise või kehtivuse peatamise otsuse teatavakstegemisele järgneval tööpäeval tagastama relva ja laskemoona selle omanikule ning relvakandmisloa politseile. Juhul kui relva või laskemoona ei ole võimalik relva ja laskemoona omanikule tagastada, antakse need hoiule politseisse.

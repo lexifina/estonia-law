@@ -56,6 +56,8 @@
 
 (7) Relvaloa kehtivusaeg on kuni viis aastat. Relvaloa kehtivusaeg ei saa olla pikem kui isikule väljastatud tervisetõendi kehtivusaeg. Paralleelrelvaloa kehtivus on piiratud relvaomaniku relvaloa kehtivusega ja paralleelrelvaluba kaotab kehtivuse relvaomaniku relvaloa kehtetuks tunnistamise korral või relvaomaniku taotluse puhul. Sellisel juhul on isikul õigus paralleelrelvaluba vahetada relvaloa vastu.
 
+(7¹) Relvaluba ja paralleelrelvaluba, mille kehtivus lõpeb eriolukorra ajal, kehtib edasi eriolukorra ajal ja 60 päeva eriolukorra lõppemisest arvates, hoolimata tervisetõendi kehtivuse lõppemisest.
+
 (8) Relvaluba antakse välja lühemaks tähtajaks:
 
 - 1) kui taotleja seda soovib;

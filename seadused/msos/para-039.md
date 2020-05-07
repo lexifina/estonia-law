@@ -2,7 +2,7 @@
 
 (1) Väikelaeva juhil peavad olema asjakohased teadmised ja oskused.
 
-(2) Väikelaeva juhi teadmiste ja oskuste ning väikelaevajuhtide väljaõppe nõuded ja tunnistuste vormid kehtestab Vabariigi Valitsus. Väikelaevajuhi tunnistusele märgitakse lubatud sõidupiirkond lähtuvalt väikelaevajuhi väljaõppest. Sõidupiirkonnad on:
+(2) Väikelaeva juhi teadmiste, oskuste ja väljaõppe nõuded, tunnistuste vormid ja nende väljastamise korra kehtestab Vabariigi Valitsus määrusega. Väikelaevajuhi tunnistusele märgitakse lubatud sõidupiirkond lähtuvalt väikelaevajuhi väljaõppest. Sõidupiirkonnad on:
 
 - 1) meri ja siseveed;
 

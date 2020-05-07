@@ -10,7 +10,7 @@
 
 (1⁴) Abipolitseinik ei pea läbima perioodilist tervisekontrolli, kui tal on nii kehtiv mootorsõiduki juhtimisõigus kui ka kehtiv relvaluba või käesoleva paragrahvi lõikes 1 sätestatuga samaväärseks loetud tervisekontrolli läbimisel saadud kehtiv tervisetõend.
 
-(2) Tervisekontrolli korraldab ja tervisetõendi väljastab perearst, kaasates eriarste.
+(2) Tervisekontrolli korraldab ja tervisetõendi väljastab perearst või Politsei- ja Piirivalveametiga lepingulises suhtes olev töötervishoiuarst, kaasates eriarste.
 
 (3) Tervisekontroll tehakse abipolitseiniku ja abipolitseinikuks astuda soovija kulul.
 

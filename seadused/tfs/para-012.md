@@ -8,4 +8,6 @@
 
 (4) Nõukogu koosolek on kinnine, kui nõukogu ei otsusta teisiti. Juhataja osaleb nõukogu koosolekul, kui nõukogu esimees ei otsusta teisiti.
 
+(4¹) Nõukogu koosoleku võib läbi viia ka reaalajas toimuva kahesuunalise side abil või muul sellesarnasel elektroonilisel viisil, mis võimaldab nõukogu liikmetel eemal viibides koosolekul osaleda, koosoleku juhataja määratud ajal sõna võtta ja koosolekul nõukogu otsuseid vastu võtta. Fondi põhikirjaga nähakse ette elektroonilisel viisil peetaval koosolekul otsustamise ja hääletamise korraldamise täpsem kord, mis peab tagama otsustamise ja hääletamise turvalisuse ning usaldusväärsuse.
+
 (5) Nõukogu koosolekust teatamise ja koosoleku läbiviimise kord ning muud koosolekut puudutavad küsimused sätestatakse põhikirjas.

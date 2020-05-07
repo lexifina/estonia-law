@@ -4,6 +4,8 @@
 
 (2) Käesoleva seaduse § 3 lõikes 2 sätestatud ülesannet võib iseseisvalt täita abipolitseinik, kes on läbinud teise astme õppe ja sooritanud arvestuse. Teise astme õppe eelduseks on esimese astme õppe edukas läbimine ning politsei tegevuses osalemine vähemalt 100 tundi. Teise astme õpe kestab vähemalt 40 tundi ning õppes omandatakse iseseisvaks ülesande täitmiseks vajalikud teadmised ja oskused. Teise astme õpe lõpeb arvestusega.
 
+(2¹) Käesoleva paragrahvi lõikes 2 sätestatud eeldusest, et enne teise astme õpet osaletakse politsei tegevuses vähemalt 100 tundi, võib eriolukorra ja erakorralise seisukorra ajal Politsei- ja Piirivalveameti peadirektori korraldusel loobuda.
+
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud esimese ja teise astme õppe läbimise nõue ei laiene isikule, kes on olnud teenistuses politseiametnikuna või piirivalveametnikuna, julgeolekuasutuse ametnikule ja turvatöötaja kvalifikatsiooni omavale isikule, kes on läbinud turvatöötaja põhiõppe.
 
 (4) Abipolitseinik peab kvalifikatsiooni tagamiseks läbima täiendusõppe ja sooritama arvestuse vähemalt üks kord kalendriaastas.

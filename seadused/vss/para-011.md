@@ -6,7 +6,7 @@
 
 (3) [Kehtetu]
 
-(3¹) Välismaalasele, kellele keeldutakse elamisluba või elamisõigust andmast või pikendamast, kelle elamisluba tunnistatakse kehtetuks või kelle elamisõigus lõpetatakse, võib teha lahkumisettekirjutuse vastavalt elamisloa või elamisõiguse andmisest või pikendamisest keeldumise, elamisloa kehtetuks tunnistamise või elamisõiguse lõpetamise otsuses, kui välismaalasel ei ole kehtivat lahkumisettekirjutust.
+(3¹) Välismaalasele, kellele keeldutakse elamisluba, elamisõigust või pikaajalist viisat andmast või pikendamast, kelle elamisluba tunnistatakse kehtetuks, kelle elamisõigus lõpetatakse, kelle pikaajaline viisa tühistatakse või tunnistatakse kehtetuks või kelle viibimisaeg lõpetatakse ennetähtaegselt, võib teha lahkumisettekirjutuse vastavalt elamisloa, elamisõiguse või pikaajalise viisa andmisest või pikendamisest keeldumise, elamisloa kehtetuks tunnistamise, elamisõiguse lõpetamise, pikaajalise viisa tühistamise või kehtetuks tunnistamise või viibimisaja ennetähtaegse lõpetamise otsuses, kui välismaalasel ei ole kehtivat lahkumisettekirjutust.
 
 (3²) [Kehtetu]
 
@@ -16,7 +16,7 @@
 
 (6) [Kehtetu]
 
-(7) Käesoleva paragrahvi lõikes 3¹ nimetatud juhul loetakse ettekirjutus välismaalasele kätte toimetatuks seoses elamisloa või elamisõiguse andmisest või pikendamisest keeldumise, elamisloa kehtetuks tunnistamise või elamisõiguse lõpetamise otsuse teatavaks tegemisega.
+(7) Käesoleva paragrahvi lõikes 3¹nimetatud juhul loetakse ettekirjutus välismaalasele kättetoimetatuks elamisloa, elamisõiguse või pikaajalise viisa andmisest või pikendamisest keeldumise, elamisloa kehtetuks tunnistamise, elamisõiguse lõpetamise, pikaajalise viisa tühistamise või kehtetuks tunnistamise või viibimisaja ennetähtaegse lõpetamise otsuse teatavakstegemisega.
 
 (8) [Kehtetu]
 
