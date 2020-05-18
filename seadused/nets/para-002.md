@@ -1,6 +1,6 @@
 # § 2. Mõisted
 
-Seaduses kasutatakse mõisteid järgmises tähenduses:
+(1) Seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 1) nakkustekitaja – prioon, viirus, bakter, mikroskoopiline seen, algloom, ussnugiline ja lülijalgne, samuti nende komponendid ja toksiinid, mis on võimelised tekitama nakkushaigust;
 
@@ -21,3 +21,9 @@ Seaduses kasutatakse mõisteid järgmises tähenduses:
 - 9) haiguspuhang – tavapärast haigestumise taset ületav ühise nakkusallika või levikufaktoriga seotud teatud ajavahemikus esinev nakkushaigusjuhtude arv;
 
 - 10) doonorivere säilitusproov – doonorivere proov, mis on võetud veredoosist.
+
+(2) Uudne ohtlik nakkushaigus käesoleva seaduse tähenduses on nakkushaigus:
+
+- 1) millel on käesoleva paragrahvi lõike 1 punktis 3 sätestatud eriti ohtliku nakkushaiguse tunnused;
+
+- 2) millel puudub või ei ole kättesaadav efektiivne ravi või mille levik võib ületada haiglate ravivõimekust.
