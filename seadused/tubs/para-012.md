@@ -14,6 +14,10 @@
 
 (2) [Kehtetu]
 
+(2¹) Tubakatoote müügipakendile kantakse kordumatu tuvastamis- ja jälgimistunnus (edaspidi kordumatu tunnus), mis võimaldab tuvastada ja registreerida tubakatoote liikumise Euroopa Liidus. Kordumatut tunnust kandvale müügipakendile ei tule täiendavalt trükkida tootjapartii tähistust.
+
+(2²) Tubakatoote müügipakendile paigaldatakse võltsimiskindel turvaelement, mis koosneb vähemalt viit tüüpi autentimiselementidest, millest vähemalt üks on varjamatu, üks on poolvarjatud ja üks varjatud (edaspidi turvaelement).
+
 (3) Käesoleva paragrahvi lõiget 1 ei kohaldata sigarettide rühmapakendile, kui selleks on vaid läbipaistev ümbris.
 
 (4) Tubakatoote rühmapakendite paljususe korral kohaldatakse käesoleva paragrahvi lõiget 1 vaid müügipakendit vahetult ümbritsevale rühmapakendile.
