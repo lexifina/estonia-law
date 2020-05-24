@@ -18,4 +18,4 @@
 
 (4) Turujärelevalve nõukogu koosseisu ja töökorra kinnitab valdkonna eest vastutav minister käskkirjaga.
 
-(5) Turujärelevalveasutus esitab Majandus- ja Kommunikatsiooniministeeriumile viimase nõudmisel teavet määruse (EÜ) nr 764/2008 rakendamise kohta.
+(5) [Kehtetu]

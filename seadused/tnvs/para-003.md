@@ -12,4 +12,4 @@
 
 - 2) sellele tootele ei kohaldu EL ühtlustamise õigusaktist tulenevad nõuded.
 
-(5) Käesoleva seaduse § 5 lõike 8, § 10 ja 5. peatüki tähenduses on toode mis tahes toode, sealhulgas ka põllumajandus- ja kalandustoode.
+(5) Käesoleva seaduse § 5 lõike 8, §-de 10, 10² ja 10³ ning 5. peatüki tähenduses on toode mis tahes toode.
