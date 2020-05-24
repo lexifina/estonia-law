@@ -6,6 +6,6 @@
 
 (3) Põhikirjas võib ette näha, et osa võõrandamine on lubatud üksnes täiendava tingimuse täitmise korral, eelkõige, et osa võõrandamiseks on vajalik teiste osanike, juhatuse, nõukogu või muu isiku nõusolek. Sellisel juhul ei kohaldata osaühingule käesoleva paragrahvi 2. lõikes sätestatut. Põhikirjaga võib ette näha, et osa võõrandamisel ostueesõigus ei kehti. Käesoleva lõike esimeses lauses sätestatud tingimuseta tehtud tehing on tühine. Mõjuval põhjusel võib osanik esimeses lauses sätestatud isikult nõuda osa võõrandamiseks nõusoleku andmist.
 
-(4) Osa võõrandamise kohustustehing ja käsutustehing peavad olema notariaalselt tõestatud. Osa võõrandamise käsutustehingu tõestanud notar saadab lepingu tõestamisest alates kahe päeva jooksul äriregistri pidajale valdkonna eest vastutava ministri kehtestatud vormis teate osa võõrandamise kohta.
+(4) Osa võõrandamise käsutustehing peab olema notariaalselt tõestatud. Osa võõrandamise käsutustehingu tõestanud notar saadab lepingu tõestamisest alates kahe päeva jooksul äriregistri pidajale valdkonna eest vastutava ministri kehtestatud vormis teate osa võõrandamise kohta.
 
 (5) Käesoleva paragrahvi 4. lõikes sätestatut ei kohaldata Eesti väärtpaberite registris registreeritud osade võõrandamisel.
