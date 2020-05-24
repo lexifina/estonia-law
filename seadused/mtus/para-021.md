@@ -6,11 +6,13 @@
 
 (3) Kui üldkoosoleku kokkukutsumisel on rikutud seaduse või põhikirja nõudeid, ei ole üldkoosolek õigustatud otsuseid vastu võtma, välja arvatud siis, kui üldkoosolekul osalevad kõik mittetulundusühingu liikmed.
 
+(3¹) Üldkoosolekul koostatakse seal osalevate liikmete nimekiri, millesse kantakse üldkoosolekul osalevate liikmete nimed, häälte arv, osalemise viis, samuti liikme esindaja nimi. Nimekirjale kirjutavad alla koosoleku juhataja ja protokollija, samuti iga üldkoosolekul füüsiliselt kohal olev liige või liikme esindaja.
+
 (4) [Kehtetu]
 
 (5) Üldkoosolekul võib osaleda ja hääletada mittetulundusühingu liige. Mittetulundusühingu liikme esindaja võib üldkoosolekul osaleda ja hääletada, kui põhikirjaga ei ole ette nähtud teisiti. Esindajale peab olema antud kirjalik volikiri. Esindajate volikirjad või nende ärakirjad lisatakse üldkoosoleku protokollile.
 
-(6) Üldkoosolek protokollitakse. Protokolli kantakse üldkoosoleku toimumise aeg ja koht, üldkoosoleku päevakord, hääletustulemused ja vastuvõetud otsused ning muud üldkoosolekul tähtsust omavad asjaolud. Protokolli kantakse ka üldkoosoleku otsuse suhtes eriarvamusele jäänud liikme nõudel tema eriarvamuse sisu. Protokollile kirjutavad alla üldkoosoleku juhataja ja protokollija. Eriarvamusele kirjutab alla selle esitanud isik. Protokolli lahutamatuks lisaks on üldkoosolekust osavõtnute nimekiri koos igaühe allkirjaga ning üldkoosolekule esitatud kirjalikud ettepanekud ja avaldused.
+(6) Üldkoosolek protokollitakse. Protokolli kantakse üldkoosoleku toimumise aeg ja koht, liikmete arv, üldkoosoleku päevakord, hääletustulemused ja vastuvõetud otsused ning muud üldkoosolekul tähtsust omavad asjaolud. Protokolli kantakse ka üldkoosoleku otsuse suhtes eriarvamusele jäänud liikme nõudel tema eriarvamuse sisu. Protokollile kirjutavad alla üldkoosoleku juhataja ja protokollija. Eriarvamusele kirjutab alla selle esitanud isik. Protokolli lahutamatuks lisaks on ärakirjad üldkoosolekust osavõtnute nimekirjast, eriarvamustest ning üldkoosolekule esitatud kirjalikest ettepanekutest ja avaldustest.
 
 (7) Pärast 14 päeva möödumist üldkoosoleku lõppemisest peab protokoll olema liikmetele kättesaadav. Liikmel on õigus saada üldkoosoleku protokolli või selle osa ärakirja.
 

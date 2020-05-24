@@ -2,9 +2,9 @@
 
 (1) Korteriomanikel on õigus vastu võtta otsuseid korteriomanike üldkoosolekut kokku kutsumata.
 
-(2) Juhatus saadab käesoleva paragrahvi lõikes 1 nimetatud otsuse eelnõu kõigile korteriomanikele, määrates tähtaja, mille jooksul korteriomanik peab esitama selle kohta oma seisukoha. Kui korteriomanik ei teata nimetatud tähtaja jooksul, kas ta on otsuse poolt või vastu, loetakse, et ta hääletab otsuse vastu.
+(2) Juhatus saadab käesoleva paragrahvi lõikes 1 nimetatud otsuse eelnõu kirjalikku taasesitamist võimaldavas vormis kõigile korteriomanikele, määrates tähtaja, mille jooksul korteriomanik peab esitama selle kohta oma seisukoha kirjalikku taasesitamist võimaldavas vormis. Korteriomanikele seisukoha andmiseks antav tähtaeg peab olema vähemalt seitse päeva, kui põhikirjaga ei ole ette nähtud pikemat tähtaega. Kui seaduses või korteriühistu põhikirjas on ette nähtud häälte arv, mis on vajalik, et üldkoosolek oleks otsustusvõimeline, kohaldatakse seda ka otsuse tegemisele koosolekut kokku kutsumata.
 
-(3) Otsus on vastu võetud, kui selle poolt on antud üle poole korteriomanike häältest, kui põhikirjaga ei ole ette nähtud suurema häälteenamuse nõuet.
+(3) Otsus on vastu võetud, kui selle poolt on üle poole antud häältest, kui põhikirjaga ei ole ette nähtud suurema häälteenamuse nõuet.
 
 (4) Hääletustulemuste kohta koostab juhatus hääletusprotokolli ja saadab selle viivitamata korteriomanikele. Hääletusprotokolli kantakse:
 
@@ -18,7 +18,7 @@
 
 - 5) muud hääletamise suhtes olulise tähtsusega asjaolud.
 
-(5) Käesoleva paragrahvi lõikes 2 nimetatud korteriomanike seisukohad on hääletusprotokolli lahutamatu lisa.
+(5) Käesoleva paragrahvi lõikes 2 nimetatud korteriomanike seisukohtade ärakirjad on hääletusprotokolli lahutamatu lisa.
 
 (6) Kui kõik korteriomandid kuuluvad ühele isikule, võib otsuseid vastu võtta, järgimata käesoleva seaduse §-s 20 ja käesoleva paragrahvi lõigetes 1–5 sätestatut. Sel juhul tuleb otsus vormistada kirjalikult ja allkirjastada korteriomaniku poolt.
 

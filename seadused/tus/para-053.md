@@ -1,3 +1,3 @@
 # § 53. Otsuse tegemine üldkoosolekut kokku kutsumata
 
-Kui ühistul on üle 200 liikme või enamus liikmetest on ühistud, võib põhikirjaga ette näha otsuse tegemise üldkoosolekut kokku kutsumata. Sellisel juhul kohaldatakse vastavalt äriseadustiku sätteid osaühingu osanike otsuse tegemise kohta koosolekut kokku kutsumata. Äriseadustiku § 173 lõigetes 4¹ ja 4² sätestatud juhul võib hääletusprotokollile või kandeavaldusele alla kirjutada tulundusühistu liige, kes on kantud äriregistrisse.
+Liikmetel on õigus teha otsuseid üldkoosolekut kokku kutsumata, kui tulundusühistu põhikiri ei näe ette teisiti. Kui otsus tehakse koosolekut kokku kutsumata, kohaldatakse äriseadustiku sätteid, mis puudutavad osaühingu osanike otsuse vastuvõtmist koosolekut kokku kutsumata. Äriseadustiku § 173 lõigetes 4¹ ja 4² sätestatud juhul võib hääletusprotokollile või kandeavaldusele alla kirjutada tulundusühistu liige, kes on kantud äriregistrisse.

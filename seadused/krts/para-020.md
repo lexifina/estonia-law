@@ -1,6 +1,6 @@
 # § 20. Korteriomanike üldkoosolek
 
-(1) Käesoleva seaduse või korteriomanike kokkuleppe kohaselt häälteenamusega tehtavad otsused võetakse vastu korteriomanike üldkoosolekul. Korteriomanike üldkoosolekule kohaldatakse lisaks käesolevas seaduses sätestatule mittetulundusühingute seaduse § 19 lõike 1 punktides 1–5, §-des 20 ja 20¹, § 21 lõigetes 6–9, § 22 lõigetes 1 ja 1¹, § 23 lõigetes 1 ja 2 ning §-s 25 mittetulundusühingu liikmete üldkoosoleku kohta sätestatut.
+(1) Käesoleva seaduse või korteriomanike kokkuleppe kohaselt häälteenamusega tehtavad otsused võetakse vastu korteriomanike üldkoosolekul. Korteriomanike üldkoosolekule kohaldatakse lisaks käesolevas seaduses sätestatule mittetulundusühingute seaduse § 19 lõike 1 punktides 1–5, §-des 20 ja 20¹, § 21 lõikes 3¹ ja lõigetes 6–9, § 22 lõigetes 1 ja 1¹, § 23 lõigetes 1 ja 2 ning §-s 25 mittetulundusühingu liikmete üldkoosoleku kohta sätestatut.
 
 (2) Korteriomanike üldkoosolek on otsustusvõimeline, kui sellel osalevatele korteriomanikele kuulub üle poole häältest ja üle poole kaasomandi osadest, kui põhikirjaga ei ole ette nähtud teisiti.
 
