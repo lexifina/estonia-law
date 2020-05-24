@@ -8,7 +8,7 @@
 
 (1³) Koosolekult puuduvad nõukogu liikmed võivad osaleda hääletamisel, edastades oma hääle kirjalikku taasesitamist võimaldavas vormis.
 
-(2) Nõukogu võib teha otsuse koosolekut kokku kutsumata, kui otsuse poolt hääletavad kirjalikult kõik nõukogu liikmed, kui põhikirjaga ei ole ette nähtud teisiti.
+(2) Kui otsus tehakse käesoleva seaduse §-s 29¹ sätestatud korras, on otsus vastu võetud, kui selle poolt on üle poole nõukogu liikmetest, kui seaduses või põhikirjas ei ole ette nähtud suurema häälteenamuse nõuet.
 
 (3) Igal nõukogu liikmel on üks hääl. Nõukogu liikmel ei ole õigust hääletamisest keelduda ega erapooletuks jääda.
 

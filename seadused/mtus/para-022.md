@@ -6,7 +6,7 @@
 
 (2) [Kehtetu]
 
-(3) Üldkoosoleku otsus loetakse vastuvõetuks koosolekut kokku kutsumata, kui otsuse poolt hääletavad kirjalikult kõik mittetulundusühingu liikmed.
+(3) Kui üldkoosoleku otsus tehakse käesoleva seaduse §-s 22¹ sätestatud korras, on otsus vastu võetud, kui selle poolt on üle poole antud häältest, kui põhikirjaga ei ole ette nähtud suurema häälteenamuse nõuet.
 
 (4) Igal mittetulundusühingu liikmel on üks hääl. Liige ei või hääletada, kui otsustatakse tema vabastamist kohustusest või vastutusest, liikme ja mittetulundusühingu vahel tehingu tegemist või liikmega õigusvaidluse pidamist ning selles tehingus või õigusvaidluses mittetulundusühingu esindaja määramist või küsimusi, mis puudutavad liikme või tema esindaja juhatuse või muu organi liikmena tegutsemise kontrollimist või hindamist. Esindatuse määramisel selle liikme hääli ei arvestata.
 

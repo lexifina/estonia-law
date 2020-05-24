@@ -8,4 +8,4 @@
 
 (4) Osanike koosoleku korraldamise kulud kannab osaühing. Kui osanike koosolek kutsutakse kokku osanike nõudel või nad kutsuvad selle kokku ise, võib osanike koosoleku otsusega, mille poolt on antud vähemalt 2/3 koosolekul esindatud häältest, jätta kulud koosoleku kokkukutsumist taotlenud või kokku kutsunud osanike kanda.
 
-(5) Osaühingu põhikirjaga võib ette näha, et osanik võib hääletada osanike koosoleku päevakorras olevate punktide kohta koostatud otsuste eelnõusid, edastades oma hääle osaühingule enne osanike koosolekut posti teel kirjalikus vormis. Käesoleva seadustiku § 298² 2.–4. lõiget kohaldatakse vastavalt.
+(5) Osanik võib hääletada osanike koosoleku päevakorras olevate punktide kohta koostatud otsuste eelnõusid, edastades oma hääle osaühingule enne osanike koosolekut vähemalt kirjalikku taasesitamist võimaldavas vormis, kui põhikirjaga ei ole ette nähtud teisiti, tingimusel, et enne koosolekut hääletamisel on tagatud osanike tuvastamine ning hääletamise turvalisus ja usaldusväärsus. Käesoleva seadustiku § 298² 2. ja 3. lõiget kohaldatakse vastavalt.
