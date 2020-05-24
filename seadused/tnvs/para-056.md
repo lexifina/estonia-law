@@ -18,7 +18,7 @@
 
 (3) Turujärelevalveasutusel on õigus rakendada käesoleva paragrahvi lõikes 2 sätestatud meetmeid ka juhul, kui toode vastab käesoleva seaduse §-s 6 sätestatule, kuid turujärelevalveasutusel on tõendeid, et toode on ohtlik.
 
-(4) Turujärelevalveasutus võib keelata käesoleva seaduse § 5 lõikes 8 kirjeldatud toote Eestis turule laskmise või nõuda toote turult kõrvaldamist, selle muutmist või lisakatsetusi, järgides määruses (EÜ) nr 764/2008 sätestatud menetlust. Seda nõuet ei kohaldata määruse (EÜ) nr 764/2008 artiklis 3 viidatud alustel võetavate meetmete suhtes.
+(4) [Kehtetu]
 
 (5) Tõsise ohu korral on Maksu- ja Tolliametil kooskõlastatult asjaomase turujärelevalveasutusega õigus keelata toote vabasse ringlusse lubamine või eksport.
 

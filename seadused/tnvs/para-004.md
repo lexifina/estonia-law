@@ -8,6 +8,8 @@
 
 - 3) levitaja – turustusahelas osalev isik, sealhulgas kaupleja kaubandustegevuse seaduse § 2 punkti 1 tähenduses, kes teeb toote turul kättesaadavaks, välja arvatud tootja või importija;
 
+- 3¹) pädev asutus – harmoneerimata valdkonnas tootele kehtestatud nõude täitmise üle riiklikku järelevalvet teostav asutus vastavalt oma valdkonnale;
+
 - 4) standard – konsensuse alusel koostatud ja üldiseks ning korduvaks kasutamiseks standardiorganisatsiooni poolt vastuvõetud dokument, mis sisaldab tehnilist spetsifikatsiooni tegevuse või selle tulemuse kohta. Standardi järgimine on üldiselt vabatahtlik;
 
 - 5) standardiorganisatsioon – riiklikul, regionaalsel või rahvusvahelisel tasandil tunnustatud standardite koostamise, korraldamise ja vastuvõtmisega tegelev isik;
@@ -16,7 +18,7 @@
 
 - 7) tarbija – tarbijakaitseseaduse § 2 lõike 1 punktis 1 määratletud isik;
 
-- 8) tehniline norm – õigusaktis sätestatud toote, protsessi või teenuse suhtes kohaldatav tehniline spetsifikatsioon. Tehnilise normina käsitatakse ka õigusnormi, milles kehtestatud maksu tasumise kohustusega mõjutatakse toote tarbimist. Samuti käsitatakse tehnilise normina tehnilist eeskirja määruse (EÜ) nr 764/2008 tähenduses. Tehnilise normina ei käsitata riiklikku sotsiaalkindlustust reguleeriva õigusakti sätteid;
+- 8) tehniline norm – õigusaktis sätestatud toote, protsessi või teenuse suhtes kohaldatav tehniline spetsifikatsioon. Tehnilise normina käsitatakse ka õigusnormi, milles kehtestatud maksu tasumise kohustusega mõjutatakse toote tarbimist. Samuti käsitatakse tehnilise normina tehnilist eeskirja Euroopa Parlamendi ja nõukogu määruse (EL) 2019/515 tähenduses. Tehnilise normina ei käsitata riiklikku sotsiaalkindlustust reguleeriva õigusakti sätteid;
 
 - 9) tootja – isik, kes valmistab toote või kes laseb toote projekteerida või valmistada ja kes turustab seda toodet oma nime või kaubamärgi all. Tootjana käsitatakse ka importijat ja levitajat, kes laseb toote turule oma nime või kaubamärgi all või kes muudab juba turule lastud toodet viisil, mis võib mõjutada toote vastavust kohaldatavatele nõuetele;
 
