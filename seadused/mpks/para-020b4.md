@@ -12,8 +12,8 @@
 
 - 4) taotluse esitamise tähtpäev.
 
-(3) Regionaalprogrammi rakendamiseks annab toetust regionaalse abi andja käesolevas seaduses ja regionaalprogrammis sätestatud alustel ja korras.
+(3) Regionaalprogrammi rakendamiseks annab toetust Riigi Tugiteenuste Keskus käesolevas seaduses ja regionaalprogrammis sätestatud alustel ja korras.
 
-(4) Taotlejale, kelle tegevus on tegevuskavas heaks kiidetud, toetuse määramise või abi maksmise või taotleja taotluse rahuldamata jätmise otsuse ning abi andmisega seotud muu otsuse teeb regionaalse abi andja.
+(4) Taotlejale, kelle tegevus on tegevuskavas heaks kiidetud, toetuse määramise või abi maksmise või taotleja taotluse rahuldamata jätmise otsuse ning abi andmisega seotud muu otsuse teeb Riigi Tugiteenuste Keskus.
 
 (5) Regionaalprogrammi alusel toetuse andmisega seotud otsused tehakse teatavaks käesoleva seaduse § 16 lõikes 5 sätestatud korras.
