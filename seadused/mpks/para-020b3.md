@@ -1,6 +1,6 @@
 # § 20³. Regionaalprogrammi rakendamiseks antav toetus
 
-(1) Käesoleva seaduse alusel ja korras võib riik maapiirkonna tasakaalustatud arengu tagamiseks anda toetust regionaalse abi andja kaudu. Toetust võib anda regionaalprogrammi alusel vähese tähtsusega abina või muu toetusena, mida ei anta riigiabi ega vähese tähtsusega abina.
+(1) Käesoleva seaduse alusel ja korras võib riik maapiirkonna tasakaalustatud arengu tagamiseks anda toetust Riigi Tugiteenuste Keskuse kaudu. Toetust võib anda regionaalprogrammi alusel vähese tähtsusega abina või muu toetusena, mida ei anta riigiabi ega vähese tähtsusega abina.
 
 (2) Regionaalprogrammi kehtestab valdkonna eest vastutav minister käskkirjaga.
 
@@ -34,7 +34,7 @@
 
 - 14) toetuse saamisest ja kasutamisest teavitamise kord.
 
-(4) Regionaalprogramm avaldatakse Maaeluministeeriumi ja regionaalse abi andja veebilehel.
+(4) Regionaalprogramm avaldatakse Maaeluministeeriumi ja Riigi Tugiteenuste Keskuse veebilehel.
 
 (5) [Kehtetu]
 
