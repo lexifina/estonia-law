@@ -20,4 +20,4 @@
 
 (10) Sisetarbimise ja puhasimpordi hulka ei arvata rahvusvahelise laevasõiduga tegelevatele laevadele punkrivaruna tarnitud kütuse kogust.
 
-(11) Olenemata käesoleva paragrahvi lõigetes 2 ja 3 sätestatust, määratakse ajavahemikul 1. jaanuarist kuni 31. märtsini vastava kalendriaasta varu hoidmise kohustus üle-eelmise kalendriaasta andmete alusel.
+(11) Olenemata käesoleva paragrahvi lõigetes 2 ja 3 sätestatust, määratakse ajavahemikul 1. jaanuarist kuni 30. juunini vastava kalendriaasta varu hoidmise kohustus üle-eelmise kalendriaasta andmete alusel.
