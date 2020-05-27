@@ -12,6 +12,6 @@
 
 (1¹) Meditsiiniseadme kasutuselevõtt käesoleva seaduse tähenduses on meditsiiniseadme esmakordne Euroopa Majanduspiirkonna turul lõppkasutajale sihtotstarbekohaseks kasutamiseks kättesaadavaks tegemine.
 
-(2) Valdkonna eest vastutaval ministril on õigus põhjendatud taotluse korral lubada Eestis turule lasta ja kasutusele võtta üksikuid meditsiiniseadmeid, mille puhul pole tehtud vastavushindamist, kuid mille kasutamine on hädavajalik rahva tervise kaitse huvides.
+(2) Terviseametil on õigus põhjendatud taotluse korral lubada Eestis turule lasta ja kasutusele võtta üksikuid in vitro diagnostikameditsiiniseadmeid, mille puhul pole tehtud vastavushindamist, kuid mille kasutamine on hädavajalik rahva tervise kaitse huvides.
 
 (3) Eestis turule lastava, levitatava ja kasutusele võetava meditsiiniseadmega kaasnev minimaalne teave, mis tagab seadme ohutu ja sihtotstarbekohase kasutamise, esitatakse eesti keeles ja sobivas laadis, arvestades seadme potentsiaalse kasutaja teadmisi. Seadmega kaasnev ülejäänud teave võib olla esitatud mõnes muus potentsiaalsele kasutajale arusaadavas Euroopa Majanduspiirkonna liikmesriigi keeles. Meditsiiniseadme kasutusjuhendi tõlke korrektsuse tagab seadme Eestis turule laskja või levitaja.
