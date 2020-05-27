@@ -1,6 +1,6 @@
 # § 33. Riiklik järelevalve
 
-(1) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab riiklikku järelevalvet Terviseamet.
+(1) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides ning Euroopa Parlamendi ja nõukogu määrustes (EL) 2017/745 ja (EL) 2017/746 sätestatud nõuete täitmise üle teeb riiklikku järelevalvet Terviseamet.
 
 (2) Terviseameti pädevuses on riiklik järelevalve:
 
