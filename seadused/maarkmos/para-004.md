@@ -6,7 +6,7 @@
 
 - 2) kasutab maad sihtotstarbeliselt ja head põllumajandustava järgides;
 
-- 3) ei ole andnud maad teise isiku kasutusse;
+- 3) ei ole andnud maad teise isiku kasutusse, välja arvatud maareformi seaduse § 34¹ lõikes 6² sätestatud juhul;
 
 - 4) ei ole raiunud kasutusvaldusesse antud maal kasvavat metsa, välja arvatud maareformi seaduse § 34¹ lõikes 3¹ sätestatud erandi alusel;
 
