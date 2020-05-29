@@ -1,6 +1,6 @@
 # § 30. Kohad, kus suitsetamine on piiratud
 
-(1) Käesoleva seaduse §-s 29 nimetamata juhtudel otsustab ruumis või piiratud maa-alal suitsetamise lubamise vastavalt ruumi või piiratud maa-ala valdaja enda äranägemisel, arvestades käesoleva paragrahvi lõikeid 3 ja 4 ning käesoleva seaduse § 31.
+(1) Käesoleva seaduse §-s 29 nimetamata juhtudel otsustab ruumis või piiratud maa-alal suitsetamise lubamise või uudse suitsuvaba tubakatoote tarvitamise vastavalt ruumi või piiratud maa-ala valdaja enda äranägemisel, arvestades käesoleva paragrahvi lõiget 3 ning käesoleva seaduse § 31.
 
 (2) Järgmistes kohtades on suitsetamine lubatud üksnes suitsetamisruumis:
 
@@ -36,4 +36,4 @@
 
 (4) [Kehtetu]
 
-(5) Käesoleva paragrahvi lõikes 2 sätestatud piiranguid kohaldatakse ka elektroonilise sigareti tarvitamisele.
+(5) Käesoleva paragrahvi lõikes 2 sätestatud piiranguid kohaldatakse ka elektroonilise sigareti ja uudse suitsuvaba tubakatoote tarvitamisele.

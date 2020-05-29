@@ -33,3 +33,5 @@
 (5) Terviseamet võib nõuda ettevõtjalt lisateabe esitamist, näiteks ohutuse ja kvaliteediga seonduvate aspektide ning elektrooniliste sigarettide või nende täitepakendite või mõlemate mis tahes kahjuliku mõju kohta.
 
 (6) Kui Terviseamet on kindel või tal on põhjendatult alust arvata, et konkreetne elektrooniline sigaret või selle täitepakend või mõlemad või elektrooniliste sigarettide või täitepakendi tüüp või mõlemad võivad kujutada tõsist ohtu inimese tervisele, võib ta võtta asjakohaseid ajutisi meetmeid, teavitades sellest viivitamata Euroopa Komisjoni ning teiste liikmesriikide pädevaid asutusi. Euroopa Komisjon määrab pärast teavituse saamist, kas asjaomane ajutine meede on põhjendatud, ning teavitab seejärel Terviseametit, et see saaks vajaduse korral tagada asjakohaste järelmeetmete võtmise.
+
+(7) Käesoleva paragrahvi lõike 1 alusel esitatud andmed avaldatakse Terviseameti veebilehel. Andmeid avaldades arvestatakse toote koostisega seotud ärisaladuse kaitse vajadust.

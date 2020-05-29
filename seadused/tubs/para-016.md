@@ -1,4 +1,4 @@
-# § 16. Terviseohu hoiatuste paigutus
+# § 16. Suitsetatava tubakatoote terviseohu hoiatuste paigutus
 
 (1) Terviseohu ühendhoiatus kantakse sigarettide ja suitsetamistubaka müügipakendi ja seda vahetult ümbritseva rühmapakendi kõige nähtavamale pinnale ning teisele hästi nähtavale pinnale pakendi ülaservaga paralleelselt pakendi ülemisse serva muu sellele pakendi pinnale kantud teabega samas suunas.
 
@@ -22,7 +22,7 @@
 
 (9) Kui sigarite ja sigarillode müügipakendi või seda vahetult ümbritseva rühmapakendi kõige nähtavam pind on suurem kui 150 ruutsentimeetrit, peab terviseohu üldhoiatus või teksthoiatus katma 45 ruutsentimeetrit sellest pinnast.
 
-(10) Terviseohu üldhoiatus, terviseohu lisateave ja terviseohu ühendhoiatused peavad paiknema nii, et pakendi avamisel ei muutu tekst loetamatuks, arusaamatuks või moonutatuks ega ole varjatud või poolitatud maksumärgi, hinnasildi, turvaelemendi, pakkematerjali, ümbrise, kasti või muu esemega.
+(10) Terviseohu üldhoiatus, terviseohu lisateave ja terviseohu ühendhoiatused peavad paiknema nii, et pakendi avamisel ei muutu tekst loetamatuks, arusaamatuks või moonutatuks ega ole varjatud või poolitatud maksumärgi, kordumatu tunnuse, hinnasildi, turvaelemendi, pakkematerjali, ümbrise, kasti või muu esemega.
 
 (11) Terviseohu üldhoiatus ja terviseohu lisateave trükitakse:
 

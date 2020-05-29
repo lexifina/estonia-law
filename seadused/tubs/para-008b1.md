@@ -12,6 +12,6 @@
 
 - 4) ained, mis on inimese tervisele ohtlikud kuumutamata või kuumutatud kujul, välja arvatud nikotiin;
 
-- 5) maitse- ega lõhnaaineid, välja arvatud tubaka maitse ja lõhn.
+- 5) maitse- ega lõhnaaineid, välja arvatud tubaka ning mentooli maitse ja lõhn.
 
 (3) Elektroonilise sigareti nikotiini sisaldava ja nikotiinisisalduseta vedeliku tootmiseks kasutatakse ainult kõrge puhtusega koostisosi. Muud kui pakendil loetletud koostisosad esinevad vedelikus ainult mikrokogustena, kui nende vältimine tootmise ajal ei ole tehniliselt võimalik.
