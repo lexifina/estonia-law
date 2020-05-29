@@ -8,7 +8,7 @@
 
 - 3) [Kehtetu]
 
-- 4) filtri puudumine (filtrita sigarettide puhul siis, kui filtri puudumine ei kajastu tootemargis);
+- 4) filtri puudumine filtrita sigarettide puhul siis, kui filtri puudumine ei kajastu tootemargis;
 
 - 5) tootjapartii tähistus.
 
@@ -22,4 +22,4 @@
 
 (4) Tubakatoote rühmapakendite paljususe korral kohaldatakse käesoleva paragrahvi lõiget 1 vaid müügipakendit vahetult ümbritsevale rühmapakendile.
 
-(5) Käesoleva paragrahvi lõikes 1 nimetatud teabe võib sigari, sigarillo või suitsetamistubaka, välja arvatud sigarettideks keeratav suitsetamistubakas, müügipakendil ja rühmapakendil esitada kleebistel. Kleebise kasutamine on kohustuslik siis, kui eelnimetatud tubakatoote rühmapakendiks on vaid läbipaistev ümbris. Kleebis kinnitatakse nii, et seda ei ole võimalik pakendit kahjustamata eemaldada. Kleebisel esitatud tekst peab olema kulumiskindel.
+(5) Käesoleva paragrahvi lõikes 1 nimetatud teabe võib tubakatoote, välja arvatud sigaretid ja sigarettideks keeratav suitsetamistubakas, müügipakendil ja rühmapakendil esitada kleebistel. Kleebise kasutamine on kohustuslik siis, kui eelnimetatud tubakatoote rühmapakendiks on vaid läbipaistev ümbris. Kleebis kinnitatakse nii, et seda ei ole võimalik pakendit kahjustamata eemaldada. Kleebisel esitatud tekst peab olema kulumiskindel.

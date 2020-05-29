@@ -1,6 +1,6 @@
-# § 13. Tubakatoote terviseohu hoiatused
+# § 13. Suitsetatava tubakatoote terviseohu hoiatused
 
-(1) Tubakatoote terviseohu hoiatused jagunevad terviseohu üldhoiatusteks, terviseohu lisateabeks ja terviseohu ühendhoiatusteks.
+(1) Suitsetatava tubakatoote terviseohu hoiatused jagunevad terviseohu üldhoiatusteks, terviseohu lisateabeks ja terviseohu ühendhoiatusteks.
 
 (2) Terviseohu üldhoiatus on järgmine eestikeelne tekst:
 
