@@ -42,6 +42,10 @@
 
 - 8) üleeuroopaliselt harmoniseeritud 116-algusega lühinumbriga ühenduse tagamise edendamiseks.
 
+(2¹) Vabariigi Valitsus võib riigi julgeoleku tagamiseks kehtestada sideettevõtjale kohustuse teavitada sidevõrgus kasutatavast riist- ja tarkvarast. Teavitamise kohustuse ja teavitamise korra kehtestab ning asutuse, keda tuleb teavitada, määrab Vabariigi Valitsus määrusega.
+
+(2²) Vabariigi Valitsus võib riigi julgeoleku tagamiseks kehtestada sideettevõtjale kohustuse taotleda sidevõrgu riist- ja tarkvara kasutamiseks luba. Loa taotlemise kohustuse ja loa taotlemise korra kehtestab ning loa andja määrab Vabariigi Valitsus määrusega.
+
 (3) Sideettevõtja peab tegema oma veebilehel või veebilehe puudumisel muul mõistlikul viisil avalikult kättesaadavaks informatsiooni tema poolt lõppkasutajatele osutatavate sideteenuste kvaliteedi kohta ja erivajadustega lõppkasutajatele samaväärse juurdepääsu tagamiseks kasutusele võetud meetmete kohta.
 
 (4) Teenuse osutaja, kelle teenust tarbib vähemalt 10 000 lõppkasutajat, on hädaolukorra seaduse § 36 lõike 1 punktides 5–7 nimetatud elutähtsa teenuse osutaja vastava teenuse puhul.
