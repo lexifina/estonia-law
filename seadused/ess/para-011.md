@@ -34,6 +34,8 @@
 
 - 8) raadiosageduste ühiskasutamise nõuded.
 
+(4¹) Käesoleva seaduse § 87 lõigetes 2¹ ja 2² nimetatud juhul seab Tarbijakaitse ja Tehnilise Järelevalve Amet sagedusloa tingimuseks kohustuse kasutada sidevõrgus üksnes sellist riist- ja tarkvara, mille suhtes on teavitamiskohustus täidetud või mille kohta on antud kasutamise luba vastavalt eelnimetatud lõigetele.
+
 (5) [Kehtetu]
 
 (6) Raadiosageduste kasutamiseks vee- või õhusõiduki pardal annab Tarbijakaitse ja Tehnilise Järelevalve Amet rahvusvaheliselt tunnustatud vormile vastava vee- või õhusõiduki raadioloa kehtivusega kuni kolm aastat. Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
