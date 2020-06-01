@@ -4,6 +4,6 @@
 
 (2) Tuumamaterjali omav isik teavitab Keskkonnaametit igast tuumamaterjali koguse muudatusest viivitamata.
 
-(3) Tuumamaterjali arvestuse pidamiseks kasutatakse kiirgusallikaid iseloomustavate andmete nimistuid.
+(3) Tuumamaterjali arvestuse pidamiseks kasutatakse kiirgusallikaid iseloomustavate andmete loetelusid.
 
-(4) Tuumamaterjali arvestuse pidamiseks kasutatavate kiirgusallikaid iseloomustavate andmete nimistud kehtestab valdkonna eest vastutav minister määrusega.
+(4) Tuumamaterjali arvestuse pidamiseks kasutatavate kiirgusallikaid iseloomustavate andmete loetelud kehtestab valdkonna eest vastutav minister määrusega.

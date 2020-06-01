@@ -24,4 +24,4 @@
 
 (4) Kiirgustegevuse alustamine või tegutsemine kiirgustegevusluba nõudval kiirgustööl ilma kiirgustegevusloata on keelatud.
 
-(5) Radionukliidide väljaarvamistasemete tuletamise alused ja väljaarvamistasemed, millest väiksema väärtuse korral kiirgustegevusluba ei nõuta, kehtestab Vabariigi Valitsus määrusega.
+(5) Radionukliidide väljaarvamistasemete tuletamise alused ja väljaarvamistasemed, millega võrdse või millest väiksema väärtuse korral kiirgustegevusluba ei nõuta, kehtestab valdkonna eest vastutav minister määrusega.
