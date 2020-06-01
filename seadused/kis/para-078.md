@@ -1,10 +1,10 @@
-# § 78. Kiirgustegevuse muutmisest teatamise kohustus
+# § 78. Kiirgustegevuse muutmine
 
-(1) Kiirgustegevusloa omaja teatab eelnevalt loa andjale keskkonnaotsuste infosüsteemi kaudu, kui ta kavatseb:
+(1) Kiirgustegevusloa omaja esitab loa andjale keskkonnaotsuste infosüsteemi kaudu taotluse, kui ta kavatseb:
 
 - 1) kasutusele võtta uue või täiendava kiirgusallika;
 
-- 2) lõpetada kiirgustegevusloas märgitud kiirgusallika kasutamise;
+- 2) muuta kiirgustegevusloas märgitud kiirgusallika andmeid või lõpetada selle kasutamise;
 
 - 3) anda kiirgusallika üle teisele isikule või ladustada selle radioaktiivse jäätmena;
 
