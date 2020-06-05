@@ -16,12 +16,18 @@
 
 (2) Kaitseväel on õigus kaitseväeluure teostamiseks lisaks käesoleva paragrahvi lõikes 1 sätestatule:
 
-- 1) rahvusvahelise sõjalise operatsiooni piirkonnas isikuid küsitleda ja varjatult jälgida, kaasata isikut salajasse koostöösse ning teeselda eraõiguslikku juriidilist isikut, tema struktuuriüksust, organit või äriühingu filiaali ja kasutada variisikut;
+- 1) rahvusvahelise sõjalise operatsiooni piirkonnas isikuid küsitleda ja varjatult jälgida, kaasata isikut salajasse koostöösse, kasutada variandmeid ja konspiratsioonivõtteid, sealhulgas teeselda eraõiguslikku juriidilist isikut, tema struktuuriüksust või organit või äriühingu filiaali ning kasutada variisikut;
 
-- 2) väljaspool Eesti Vabariigi territooriumi tegutsemiseks isikuid küsitleda, kaasata isikut salajasse koostöösse ning teeselda eraõiguslikku juriidilist isikut, tema struktuuriüksust, organit või äriühingu filiaali ja kasutada variisikut;
+- 2) väljaspool Eesti Vabariigi territooriumi tegutsemiseks isikuid küsitleda, kaasata isikut salajasse koostöösse, kasutada variandmeid ja konspiratsioonivõtteid, sealhulgas teeselda eraõiguslikku juriidilist isikut, tema struktuuriüksust või organit või äriühingu filiaali ning kasutada variisikut;
 
 - 3) väljaspool Eesti Vabariigi territooriumi isikuid varjatult jälgida.
 
 (2¹) Käesoleva paragrahvi lõike 2 punktis 2 sätestatud juhul teabe töötlemisel ei koguta ega töödelda teavet Eesti kodaniku kohta, välja arvatud isiku kirjalikku taasesitamist võimaldavas vormis antud nõusolekul.
 
+(2²) Variandmete ja konspiratsioonivõtete kasutamise eesmärk on varjata andmesubjekti eest toimingu tegijaid, toimingu eesmärki, õiguste ja kohustuste ning kasutatava kinnis- ja vallasasja kuuluvust.
+
 (3) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 ning lõike 2 punktis 2 nimetatud viisil võivad teavet koguda üksnes Kaitseväe põhimääruses määratud Kaitseväe struktuuriüksused.
+
+(4) Kaitseväe õigused taustakontrolli teostamisel sätestatakse käesoleva seaduse §-s 41⁵.
+
+(5) Kaitseväe õigused julgeolekuala kaitsel sätestatakse käesoleva seaduse §-s 54¹.

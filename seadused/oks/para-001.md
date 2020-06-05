@@ -20,6 +20,8 @@
 
 (9) Õiguskantsler teostab järelevalvet põhiõiguste ja -vabaduste järgimise üle täidesaatva riigivõimu asutuste poolt varjatult isikuandmete ja nendega seonduva teabe kogumise, töötlemise, kasutamise ja järelevalve korraldamisel.
 
+(9¹) Käesoleva paragrahvi lõikes 9 sätestatud ülesande raames teostab õiguskantsler vähemalt iga kahe aasta tagant järelevalvet julgeolekuasutuste seaduse § 29 lõike 2 ja Kaitseväe korralduse seaduse § 40 lõike 2 alusel isiku toimingust teavitamata jätmise põhjendatuse üle.
+
 (10) Õiguskantsler täidab inimõiguste kaitse ja edendamise ülesandeid, lähtudes ÜRO Peaassamblee 1993. aasta 20. detsembri resolutsioonist nr 48/134 „Inimõiguste kaitse ja edendamise riiklike asutuste staatuse ja toimimise põhimõtted”.
 
 (11) Õiguskantsler täidab tulenevalt puuetega inimeste õiguste konventsiooni artikli 33 lõikest 2 konventsiooni rakendamise edendamise, kaitse ja seire ülesandeid.
