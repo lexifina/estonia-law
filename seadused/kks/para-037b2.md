@@ -10,18 +10,12 @@
 
 - 4) väljaspool Eesti Vabariigi territooriumi tegutsemiseks vajaliku teabe kogumiseks.
 
-(2) Teeseldava isiku või äriühingu filiaali asutab või soetab Kaitsevägi valdkonna eest vastutava ministri kirjalikul nõusolekul. Isiku või äriühingu filiaali teesklemise lõpetamisest teavitatakse valdkonna eest vastutavat ministrit.
+(2) Eraõigusliku juriidilise isiku, tema struktuuriüksuse või organi või äriühingu filiaali teesklemise otsustab Kaitseväe juhataja.
 
-(3) Valdkonna eest vastutav minister annab kirjaliku nõusoleku isiku või äriühingu filiaali teesklemiseks Kaitseväe juhataja põhjendatud taotlusel, milles märgitakse:
+(3) [Kehtetu]
 
-- 1) isiku teesklemise vajadus;
-
-- 2) teeseldava isiku liik;
-
-- 3) isiku teesklemise kulud;
-
-- 4) isiku teesklemise kestus, kui seda saab kindlaks määrata.
-
-(4) Struktuuriüksuse või organi teesklemise otsustab valdkonna eest vastutav minister käesoleva paragrahvi lõikes 3 nimetatud asjaolude alusel.
+(4) [Kehtetu]
 
 (5) Teeseldava isiku, struktuuriüksuse, organi või äriühingu filiaali nimel tehtud tehing loetakse Kaitseväe tehtud tehinguks.
+
+(6) Kaitseväe juhataja esitab iga kuue kuu järel valdkonna eest vastutavale ministrile teavet käesoleva paragrahvi lõikes 1 nimetatud eraõigusliku juriidilise isiku, tema struktuuriüksuse või organi või äriühingu filiaali tegevuse kohta.

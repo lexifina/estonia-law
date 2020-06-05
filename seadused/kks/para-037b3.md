@@ -10,7 +10,7 @@
 
 - 4) väljaspool Eesti Vabariigi territooriumi tegutsemiseks vajaliku teabe kogumiseks.
 
-(2) Variisik käesoleva seaduse tähenduses on tegevväelane, kes teenistussuhte varjamise või muudetud identiteedi abil aitab tagada teesklemise varjatust.
+(2) Variisik käesoleva seaduse tähenduses on tegevväelane, kes teenistussuhte varjamise või muudetud identiteedi abil aitab tagada tegevuse varjatust.
 
 (3) Kirjaliku loa variisiku kasutamiseks annab Kaitseväe põhimääruses määratud Kaitseväe struktuuriüksuse ülem.
 
