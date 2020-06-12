@@ -48,6 +48,8 @@
 
   - 3. jaotis Hääletamine hääletamissedelitega
 
+- 4. jagu Riigikogu kaugosalusega istung
+
 11. peatükk SEADUSEELNÕUDE JA RIIGIKOGU OTSUSTE EELNÕUDE MENETLEMISE KORD
 
 - 1. jagu Seaduse algatamine. Riigikogu otsuse eelnõu esitamine

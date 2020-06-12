@@ -20,6 +20,10 @@
 
 - 6) teeb Riigikogule ettepaneku Riigikogu erakorralise istungjärgu töö ajagraafiku kehtestamiseks;
 
+- 6¹) otsustab kaalukate põhjuste olemasolu korral Riigikogu kaugosalusega istungi läbiviimise;
+
+- 6²) kehtestab Riigikogu kaugosalusega istungi läbiviimise nõuded ja korra;
+
 - 7) valmistab ette Riigikogu täiskogu töönädala päevakorra ning käesolevast seadusest tulenevatel juhtudel võtab küsimusi päevakorda oma algatusel, annab Riigikogu külalistele loa poliitiliste avalduste esitamiseks ning määrab nende aja;
 
 - 8) kehtestab Riigikogu istungite stenografeerimise ja protokollimise korra;
