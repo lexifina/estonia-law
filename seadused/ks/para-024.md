@@ -14,7 +14,7 @@
 
 - 2) kui ta on süüliselt jätnud oma ülesanded olulisel määral täitmata;
 
-- 3) tema valimisel või nimetamisel rahvusvahelise kohtuinstitutsiooni kohtunikuks (§ 58¹).
+- 3) tema valimisel või nimetamisel rahvusvahelise kohtuinstitutsiooni kohtunikuks (§ 58¹) või Euroopa Prokuratuuri peaprokuröriks, Euroopa prokuröriks või Euroopa delegaatprokuröriks.
 
 (5) Käesoleva paragrahvi lõike 4 punktis 2 nimetatud juhul kuulab valdkonna eest vastutav minister ära kohtu üldkogu arvamuse.
 
