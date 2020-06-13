@@ -4,7 +4,7 @@
 
 (2) Kasvuhoonegaaside mahu aruanne peab sisaldama vähemalt järgmist:
 
-- 1) andmed iga tarnitud kütuse ja energia kogumahu, kasvuhoonegaaside heite mahukuse, päritolu ning ostukoha kohta;
+- 1) andmed iga tarnitud kütuse ja energia kogumahu ning kasvuhoonegaaside heite mahukuse kohta;
 
 - 2) andmed, millised on biokütuse elutsükli jooksul tekkivad kasvuhoonegaaside heitkogused energiaühiku kohta.
 

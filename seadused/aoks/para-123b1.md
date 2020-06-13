@@ -2,7 +2,7 @@
 
 (1) Tarnija vähendab kütuse elutsükli jooksul energiaühiku kohta tekkivate kasvuhoonegaaside heitkoguseid võrreldes kütuse alusstandardiga 2020. aasta 31. detsembriks vähemalt kuus protsenti.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud kohustuse täitmisel peab tarnija nimetatud kalendriaasta jooksul saavutama nõutud vähenemise igas kuus.
+(2) [Kehtetu]
 
 (3) Kui tarnija vähendab kütuse elutsükli jooksul energiaühiku kohta tekkivate kasvuhoonegaaside heitkoguseid biokütuste abil, peavad need vastama käesoleva seaduse § 120 lõike 1 alusel kehtestatud biokütuste säästlikkuse kriteeriumitele.
 
@@ -10,7 +10,7 @@
 
 (4) Kui tarnija vähendab kütuse elutsükli jooksul energiaühiku kohta tekkivate kasvuhoonegaaside heitkoguseid maanteetranspordis kasutatava elektrienergia abil, peab tarnija olema võimeline tarnitavat elektrit nõuetekohaselt mõõtma ja jälgima käesoleva seaduse § 123³ lõike 6 alusel kehtestatud meetodite kohaselt.
 
-(5) Tarnija käesoleva seaduse tähenduses on isik, kelle kohta on majandustegevuse registrisse kantud märge kütuse tarbimisse lubamiseks või kütuse maksuladustamise lõpetamiseks, või kütuse impordi tegevusluba omav isik.
+(5) Tarnija käesoleva seaduse tähenduses on isik, kelle kohta on majandustegevuse registrisse kantud märge kütuse tarbimisse lubamiseks või kütuse maksuladustamise lõpetamiseks, või kütuse impordi tegevusluba omav isik või juriidiline isik, kes teeb kättesaadavaks maanteesõidukites ja väljaspool teid kasutatavates liikurmasinates, siseveelaevades, põllu- ja metsamajandustraktorites ning väikelaevades, kui need ei ole merel, kasutatava elektrienergia, gaaskütuse või vesiniku.
 
 (6) Kütuse elutsükli jooksul tekkivad kasvuhoonegaaside heitkogused käesoleva seaduse tähenduses on kõik kütusega, sealhulgas kütusesegudega ning tarnitud energiaga, seotud süsinikdioksiidi (CO2), metaani (CH4) ja dilämmastikoksiidi (N2O) heidete netokogused. Nimetatud kasvuhoonegaaside heidete netokogused arvutatakse heidete tekkimise kohast sõltumata, arvestades kõiki kaevandamise või maaviljeluse etappe, sealhulgas maakasutuse muudatusi, samuti kütusesegude ning tarnitud energia transporti, jaotamist, töötlemist ja põletamist.
 

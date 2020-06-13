@@ -6,7 +6,7 @@
 
 - 1) müra piirväärtus – suurim lubatud müratase, mille ületamine põhjustab olulist keskkonnahäiringut ja mille ületamisel tuleb rakendada müra vähendamise abinõusid;
 
-- 2) müra sihtväärtus – suurim lubatud müratase uute planeeringutega aladel.
+- 2) müra sihtväärtus – suurim lubatud müratase uute üldplaneeringutega aladel.
 
 (3) Planeeringust huvitatud isik tagab, et müra sihtväärtust ei ületata.
 
