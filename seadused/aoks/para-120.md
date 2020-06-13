@@ -23,3 +23,9 @@
 (4) Vedel biokütus käesoleva seaduse tähenduses on energia saamiseks, sealhulgas elektri-, soojus- ja jahutusenergia, välja arvatud transpordi jaoks kasutatava energia saamiseks kasutatav vedelkütus, mis on toodetud biomassist.
 
 (5) Biomass käesoleva seaduse tähenduses on põllumajandusest (nii taimsetest kui ka loomsetest ainetest), metsatööstusest ja sellega seotud tootmisest, kalandusest ja vesiviljelusest saadav bioloogilise päritoluga toodete, jäätmete ja jääkide bioloogiliselt lagunev fraktsioon ning tööstus- ja olmejäätmete bioloogiliselt lagunev fraktsioon.
+
+(6) Gaaskütus käesoleva seaduse tähenduses on mootorimaagaas ja mootorivedelgaas alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses ning biometaan maagaasiseaduse tähenduses.
+
+(7) Elektrienergia käesoleva seaduse tähenduses on elektrienergia, mida kasutatakse maanteesõidukites ja väljaspool teid kasutatavates liikurmasinates, siseveelaevades, põllu- ja metsamajandustraktorites ning väikelaevades, kui need ei ole merel.
+
+(8) Vesinik käesoleva seaduse tähenduses on energia, mida kasutatakse maanteesõidukites ja väljaspool teid kasutatavates liikurmasinates, siseveelaevades, põllu- ja metsamajandustraktorites ning väikelaevades, kui need ei ole merel.
