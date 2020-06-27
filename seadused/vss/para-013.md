@@ -4,6 +4,6 @@
 
 (2) Kui on tõendatud, et välismaalasele on antud Eestis viibimiseks seaduslik alus, kaotab ettekirjutus kehtivuse.
 
-(3) Ettekirjutuse tegemise, ettekirjutuse täitmise tagamiseks tehtud otsuse või ettekirjutusega kohaldatud sissesõidukeelu või selle kehtivusaja muutmise otsuse peale võib välismaalane halduskohtumenetluse seadustikus sätestatud korras esitada halduskohtule kaebuse kümne päeva jooksul ettekirjutuse või otsuse teatavaks tegemise päevast arvates.
+(3) Ettekirjutuse tegemise, ettekirjutuse täitmise tagamiseks tehtud otsuse või ettekirjutusega kohaldatud sissesõidukeelu või selle kehtivusaja muutmise otsuse peale võib välismaalane halduskohtumenetluse seadustikus sätestatud korras esitada halduskohtule kaebuse kümne päeva jooksul ettekirjutuse või otsuse teatavaks tegemise päevast arvates. Nimetatud ettekirjutust ega selles sisalduvaid otsuseid ei saa vaidlustada vaidemenetluse korras, välja arvatud juhul, kui välismaalaste seaduse alusel vaidlustatakse käesoleva seaduse § 11 lõikes 3¹ nimetatud otsust.
 
 (4) Käesoleva seaduse § 11 lõikes 3¹ nimetatud otsust ei saa vaidlustada vaidemenetluse korras, kui ettekirjutus ja ettekirjutusega kohaldatud sissesõidukeeld on tehtud hädaolukorras või eriolukorras.

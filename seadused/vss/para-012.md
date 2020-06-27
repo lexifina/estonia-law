@@ -1,6 +1,6 @@
 # § 12. Ettekirjutuse tegemine alaealisele
 
-(1) Kui välismaalasega, kellele tehakse ettekirjutus, viibib Eestis koos alaealine või piiratud teovõimega täisealine välismaalane, kellel puudub viibimisalus, pannakse sama ettekirjutusega tema vanemale, eestkostjale või muule vastutavale täisealisele isikule kohustus korraldada ettekirjutuse täitmine ka alaealise või piiratud teovõimega täisealise välismaalase suhtes.
+(1) Alaealisele või piiratud teovõimega täisealisele välismaalasele tehtud ettekirjutuse täitmise korraldab temaga Eestis koos viibiv vanem, eestkostja või muu vastutav täisealine isik.
 
 (2) Eeldatakse, et alaealise või piiratud teovõimega täisealise välismaalasega Eestis koos viibival vanemal, eestkostjal või muul vastutaval täisealisel isikul on isikuhooldusõigus. Politsei- ja Piirivalveameti või Kaitsepolitseiameti nõudmisel on vanem, eestkostja või muu vastutav täisealine isik kohustatud tõendama isikuhooldusõiguse olemasolu.
 

@@ -8,6 +8,8 @@
 
 (4) Sissesõidukeelu võib humaansetel kaalutlustel jätta kohaldamata.
 
+(4¹) Politsei- ja Piirivalveamet või Kaitsepolitseiamet võib lahkumisettekirjutuses piirata välismaalase suhtes kohaldatud sissesõidukeelu kehtivust Eesti Vabariigi territooriumiga, kui välismaalasel on seaduslik alus Schengeni konventsiooni liikmesriigis elamiseks või ajutiseks viibimiseks.
+
 (5) [Kehtetu]
 
 (6) [Kehtetu]

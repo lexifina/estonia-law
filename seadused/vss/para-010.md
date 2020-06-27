@@ -10,6 +10,8 @@
 
 - 3) ilmumine Politsei- ja Piirivalveametisse ettekirjutuse täitmist tagavate asjaolude selgitamisele;
 
+- 3¹) ilmumine nõustamisele;
+
 - 4) Politsei- ja Piirivalveameti teavitamine oma elukohavahetusest või elukohast pikemast eemalviibimisest;
 
 - 5) Politsei- ja Piirivalveameti teavitamine perekonnaseisu muutumisest;

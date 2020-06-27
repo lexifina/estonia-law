@@ -6,4 +6,4 @@
 
 (3) Väljasaadetav on kohustatud hoolitsema oma riietuse puhastuse, korrashoiu ja reeglipärase vahetuse eest.
 
-(4) Väljasaadetaval võimaldatakse rahuldada usulisi vajadusi, kui selleks on kinnipidamiskeskuses võimalused ja see ei ole vastuolus sisekorraeeskirjas sätestatuga.
+(4) Väljasaadetaval võimaldatakse rahuldada usulisi vajadusi, kui see ei ole vastuolus sisekorraeeskirjas sätestatuga.
