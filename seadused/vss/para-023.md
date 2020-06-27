@@ -8,6 +8,6 @@
 
 (3) [Kehtetu]
 
-(4) Kui väljasaadetava kinnipidamine kinnipidamiskeskuses ei ole turvalisuse või tervisekaitse kaalutlustel või muul põhjusel võimalik või on oluliselt raskendatud, võib väljasaadetavat majutada politsei arestimajas või kinnipidamiskeskuse juhataja või tema poolt määratud ametniku otsusel järelevalve all väljaspool kinnipidamiskeskust.
+(4) Politsei- ja Piirivalveamet võib väljasaadetava paigutada politsei arestimajja või teise kinnipidamiskohta, kui väljasaadetava kinnipidamine kinnipidamiskeskuses ei ole võimalik kinnipeetavate arvu ettenägematu kasvu tõttu või see on vajalik turvalisuse või tervisekaitse kaalutlustel.
 
-(5) Käesoleva paragrahvi lõikes 4 sätestatud juhul tagatakse väljasaadetavale tema kinnipidamisel vähemalt käesoleva seaduse §-des 26⁵, 26⁷, 26⁹ ja 26¹⁰ sätestatud teenused.
+(5) Käesoleva paragrahvi lõikes 4 sätestatud juhul kohaldatakse väljasaadetava kinnipidamisele käesoleva seaduse § 19 lõigetes 1²–1⁴ ning § 26⁵ lõigetes 7 ja 8 sätestatut.

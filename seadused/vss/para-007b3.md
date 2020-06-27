@@ -10,4 +10,4 @@
 
 (5) Sundtäitmise toimingu protokolli ei koostata, kui välismaalasele ei ole käesoleva seaduse § 7² lõike 2 kohaselt määratud vabatahtliku lahkumise tähtaega või välismaalasele määratud vabatahtliku lahkumise tähtaega on lühendatud käesoleva seaduse § 7² lõike 6 alusel.
 
-(6) Sundtäitmise toimingu protokolli peale ei saa välismaalane esitada kaebust halduskohtule.
+(6) [Kehtetu]

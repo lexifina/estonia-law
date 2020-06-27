@@ -12,7 +12,7 @@ Lahkumisettekirjutuse tegemisel või välismaalase kinnipidamisel hinnatakse vä
 
 - 5) välismaalane ei ole järginud tema suhtes lahkumisettekirjutuse täitmise tagamiseks kohaldatud järelevalvemeetmeid;
 
-- 6) välismaalane on Politsei- ja Piirivalveametile või Kaitsepolitseiametile teada andnud, et ta ei täida lahkumiskohustust;
+- 6) välismaalane on Politsei- ja Piirivalveametile või Kaitsepolitseiametile teada andnud või haldusorgan järeldab tema hoiakutest ja käitumisest, et ta ei soovi lahkumiskohustust täita;
 
 - 7) välismaalane on sisenenud Eestisse tema suhtes kohaldatud sissesõidukeelu kehtivusaja jooksul;
 

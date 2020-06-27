@@ -4,7 +4,7 @@
 
 (2) Kaitsepolitseiamet teostab käesoleva paragrahvi lõikes 1 sätestatu kohaselt riiklikku järelevalvet julgeolekuasutuste seadusest tulenevate ülesannete täitmisel kuriteo tõkestamiseks.
 
-(3) Politsei- ja Piirivalveamet ning Kaitsepolitseiamet võivad käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduses sätestatud erimeetmeid, arvestades käesolevas seaduses sätestatud erisusi. Kaitsepolitseiamet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada julgeolekuasutuste seaduses isikuandmete töötlemise kohta sätestatut.
+(3) Politsei- ja Piirivalveamet ning Kaitsepolitseiamet võivad käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 44, 45, 50 ja 51 nimetatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alustel ja korras.
 
 (4) Korrakaitseseaduse §-des 50 ja 51 sätestatud riikliku järelevalve erimeetmeid võib kohaldada üksnes juhul, kui on põhjendatult alust arvata, et ilma nimetatud meetmeid kohaldamata ei ole välismaalase lahkumiskohustuse täitmine tulemuslik.
 
