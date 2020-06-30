@@ -6,4 +6,4 @@
 
 (2) Kohtunik ei või keelduda asja arutamisest teises sama maakohtu kohtumajas.
 
-(3) Kui kohtunik arutab asja kohtumajas, mis ei ole tema alaline teenistuskoht, hüvitatakse talle sõidu- ja majutuskulud. Samuti hüvitatakse kohtunikule muud lähetuskulud Vabariigi Valitsuse määratud alustel ja korras.
+(3) Kui kohtunik arutab asja kohtumajas, mis ei ole tema alaline teenistuskoht, hüvitatakse talle sõidu- ja majutuskulud, samuti muud lähetuskulud avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud tingimustel ja korras.

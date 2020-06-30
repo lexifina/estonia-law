@@ -1,9 +1,9 @@
 # § 15. Kinnistusosakond
 
-(1) Tartu Maakohtus on kinnistusosakond. Kinnistusosakonnal on piirkondlikud talitused.
+(1) Tartu Maakohtus on kinnistusosakond.
 
 (2) Kinnistusosakonnas peetakse kinnistusraamatut, laevakinnistusraamatut.
 
 (3) [Kehtetu]
 
-(4) Kinnistusosakonna koosseisu kuuluvad kohtunikuabid ja muud kohtuteenistujad. Kohtudirektor võib määrata kinnistusosakonna juhataja ja kinnistusosakonna piirkondlike talituste juhatajad. Kinnistusosakonna juhataja ja kinnistusosakonna piirkondliku talituse juhataja määratakse kohtunikuabide seast. Kui kohtudirektor kinnistusosakonna juhatajat ei määra, peab ta määrama kinnistusosakonna piirkondliku talituse juhataja.
+(4) Kinnistusosakonna koosseisu kuuluvad kohtunikuabid ja muud kohtuteenistujad. Kohtudirektor määrab kinnistusosakonna kohtunikuabide seast kinnistusosakonna juhataja.

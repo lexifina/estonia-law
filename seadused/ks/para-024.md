@@ -8,6 +8,8 @@
 
 (3¹) Tallinna Ringkonnakohtu esimees annab riigi peaprokuröri taotluse alusel nõusoleku kriminaalmenetluse seadustiku § 382² lõikes 1 nimetatud menetlustoimingute tegemiseks Riigikogu liikme suhtes enne süüdistusakti koostamiseks nõusoleku saamist.
 
+(3²) Ringkonnakohtute esimehed otsustavad kohtuasja teise kohtusse lahendamiseks suunamise käesoleva seaduse §-s 45¹ sätestatud korras ning maakohtu ja ringkonnakohtu kohtuniku halduskohtu koosseisu ajutise kaasamise §-s 45² sätestatud korras.
+
 (4) Kohtu esimehe võib valdkonna eest vastutav minister kooskõlastatult Riigikohtu üldkoguga teenistusest enne tähtaja lõppemist vabastada:
 
 - 1) tema enda soovil;
