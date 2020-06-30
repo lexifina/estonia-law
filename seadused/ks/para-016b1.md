@@ -4,4 +4,4 @@
 
 (2) Maksekäsuosakonnas menetletakse maksekäsu kiirmenetluse avaldusi.
 
-(3) Maksekäsuosakonna juhataja on kohtudirektori määratud kohtunikuabi. Maksekäsuosakonna koosseisu kuuluvad kohtunikuabid ja muud kohtuteenistujad.
+(3) Maksekäsuosakonna koosseisu kuuluvad kohtunikuabid ja muud kohtuteenistujad. Kohtudirektor määrab maksekäsuosakonna kohtunikuabide seast maksekäsuosakonna juhataja.

@@ -22,6 +22,6 @@
 
 (4) Valdkonna eest vastutav minister võib otsustada, et mitmel justiitsasutusel on üks kohtudirektor.
 
-(4¹) Maakohtul, mille struktuuriüksusteks on kinnistusosakond ja registriosakond, võib olla täiendavalt ka üksnes kinnistusosakonna ja registriosakonna tegevusvaldkonna eest vastutav kohtudirektor.
+(4¹) Maakohtul, mille struktuuriüksuseks on käesolevas seaduses nimetatud osakond, võib olla ka üksnes vastava osakonna tegevusvaldkonna eest vastutav kohtudirektor.
 
 (5) Esimese ja teise astme kohtu kohtudirektori põhipalk ja muutuvpalk määratakse avaliku teenistuse seaduse § 63 lõike 2 alusel valdkonna eest vastutava ministri kehtestatud palgajuhendis.
