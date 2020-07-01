@@ -2,6 +2,8 @@
 
 (1) Käesoleva seaduse tähenduses on kindlustatu töötaja, ametnik, võlaõigusliku lepingu alusel teenust osutav füüsiline isik, riiklik lepitaja, valla- või linnavalitsuse liige, osavalla- või linnaosavanem, pikaajalisse välislähetusse saadetud ametnikuga kaasasolev mittetöötav abikaasa ja Eesti Vabariigi välisesinduses töötava teenistujaga kaasasolev mittetöötav abikaasa, kui nad on maksnud töötuskindlustusmakseid käesolevas seaduses sätestatud alustel ja korras.
 
+(1¹) Töötaja, kes on tulumaksuseaduse § 13 lõikes 5 või 6 nimetatud laeva laevapere liige, on kindlustatu, kui ta on Euroopa Majanduspiirkonna lepinguriigi või Šveitsi Konföderatsiooni kodanik või nendes riikides seaduslikult elav isik või isik, kellele kohaldatakse Eesti Vabariigi sõlmitud välislepingut, mis käsitleb töötushüvitisi.
+
 (2) Käesoleva seaduse mõttes ei ole kindlustatu isik, kes on:
 
 - 1) füüsilisest isikust ettevõtja;

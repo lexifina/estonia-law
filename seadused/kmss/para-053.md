@@ -1,19 +1,19 @@
 # § 53. Lastimiskoht
 
-(1) Saatja peab õigeaegselt nimetama sobiva lastimiskoha. Kui ta seda ei tee, siis on vedajal pärast seisuaja (§ 54 lõige 1) möödumist käesoleva seaduse § 52 lõikes 3 nimetatud õigused.
+(1) Reisiprahtija peab õigeaegselt nimetama sobiva lastimiskoha. Kui ta seda ei tee, siis on prahileandjal pärast seisuaja (§ 54 lõige 1) möödumist käesoleva seaduse § 52 lõikes 3 nimetatud õigused.
 
-(2) Vedaja peab tooma laeva saatja poolt nimetatud lastimiskohale ja tagama, et laev on lastimisvalmis.
+(2) Prahileandja peab tooma laeva reisiprahtija poolt nimetatud lastimiskohale ja tagama, et laev on lastimisvalmis.
 
-(3) Vedaja võib tuua laeva saatja poolt nimetatud lastimiskoha asemel muu sobiva lastimiskoha juurde, kui:
+(3) Prahileandja võib tuua laeva reisiprahtija poolt nimetatud lastimiskoha asemel muu sobiva lastimiskoha juurde, kui:
 
-- 1) saatja nimetatud lastimiskoht pole laeva lastimiseks sobiv;
+- 1) reisiprahtija nimetatud lastimiskoht pole laeva lastimiseks sobiv;
 
-- 2) saatja ei ole nimetanud lastimiskohta õigeaegselt;
+- 2) reisiprahtija ei ole nimetanud lastimiskohta õigeaegselt;
 
-- 3) kaubal on mitu saatjat, kes nimetavad erinevad lastimiskohad;
+- 3) [Kehtetu]
 
-- 4) laeva ohutus või lastimiskohas kehtivad eeskirjad ei võimalda saatja nimetatud lastimiskoha kasutamist.
+- 4) laeva ohutus või lastimiskohas kehtivad eeskirjad ei võimalda reisiprahtija nimetatud lastimiskoha kasutamist.
 
-(4) Saatja võib nõuda, et laev viidaks tema kulul muule lastimiskohale. See ei kehti liiniveo puhul.
+(4) Reisiprahtija võib nõuda, et laev viidaks tema kulul muule lastimiskohale.
 
-(5) Liiniveo puhul nimetab lastimiskoha vedaja. Vedaja peab määratud lastimiskohast eelnevalt saatjale teatama, kui tegemist ei ole tavalise lastimiskohaga või liini regulaarse lastimiskohaga.
+(5) [Kehtetu]
