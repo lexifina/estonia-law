@@ -94,6 +94,10 @@
 
     - 7. jaotis Atmosfääriõhu kaitse seaduse alusel tehtavad toimingud
 
+    - 8. jaotis Maapõueseaduse alusel tehtavad toimingud
+
+    - 9. jaotis Keskkonnaseadustiku üldosa seaduse alusel tehtavad toimingud
+
   - 4. jagu Maa-ameti toimingud
 
     - 1. jaotis Maakatastriseaduse alusel tehtavad toimingud
