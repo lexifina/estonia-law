@@ -1,6 +1,6 @@
 # § 64. Hoone energiatõhususele esitatavad nõuded
 
-(1) Hoone välispiirded ja olulise energiatarbega tehnosüsteemid peavad tagama tarbitava energiahulga vastavuse asukoha klimaatilistele tingimustele ning hoone kasutamise otstarbele.
+(1) Hoone välispiirded ja hoone energiatõhusust oluliselt mõjutavad tehnosüsteemid peavad tagama tarbitava energiahulga vastavuse asukoha klimaatilistele tingimustele ning hoone kasutamise otstarbele.
 
 (2) Hoone energiatõhususe suurendamiseks tuleb rakendada meetmeid, arvestades järgmisi tingimusi:
 
@@ -8,7 +8,7 @@
 
 - 2) tuleb kaaluda erinevaid võimalusi ja eelistada kuluefektiivseid lahendusi;
 
-- 3) olulise energiatarbega tehnosüsteemi rekonstrueerimisel tuleb tagada selle töö optimaalsus.
+- 3) hoone energiatõhusust oluliselt mõjutava tehnosüsteemi rekonstrueerimisel tuleb tagada selle töö optimaalsus.
 
 (3) Tehnosüsteemi töö optimaalsus eeldab süsteemi ja seadmete õiget valikut, paigaldamist, seadistamist ja kontrollimist ning vajaduse korral ka aruka mõõtesüsteemi kasutusele võtmist.
 

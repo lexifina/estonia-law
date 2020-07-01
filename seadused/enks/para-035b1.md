@@ -1,0 +1,5 @@
+# § 35¹. Pikaajalise rekonstrueerimise strateegia esitamine
+
+(1) Energiasäästu koordinaator koostab ja esitab Euroopa Komisjonile käesoleva seaduse § 4 kohase pikaajalise rekonstrueerimise strateegia esmakordselt hiljemalt 2020. aasta 1. juuliks, seejärel riikliku energia- ja kliimakava osana 2029. aasta 1. jaanuariks ning seejärel iga kümne aasta järel.
+
+(2) Riikliku energia- ja kliimakava ajakohastamisel Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1999, milles käsitletakse energialiidu ja kliimameetmete juhtimist ning millega muudetakse Euroopa Parlamendi ja nõukogu määrusi (EÜ) nr 663/2009 ja (EÜ) nr 715/2009, Euroopa Parlamendi ja nõukogu direktiive 94/22/EÜ, 98/70/EÜ, 2009/31/EÜ, 2009/73/EÜ, 2010/31/EL, 2012/27/EL ja 2013/30/EL ning nõukogu direktiive 2009/119/EÜ ja (EL) 2015/652 ning tunnistatakse kehtetuks Euroopa Parlamendi ja nõukogu määrus (EL) nr 525/2013 (ELT L 328, 21.12.2018, lk 1–77), artikli 14 alusel võib energiasäästu koordinaator pikaajalist rekonstrueerimise strateegiat ajakohastada.
