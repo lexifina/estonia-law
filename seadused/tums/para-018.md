@@ -6,7 +6,7 @@
 
 (1²) Lõiget 1¹ ei kohaldata sellise tehingu või tehingute ahela puhul, millel puudub majanduslik sisu ja mille peamine eesmärk või üks peamisi eesmärke on maksueelise saamine.
 
-(1³) Tulumaksuga maksustatakse kõik dividendid ja muud kasumieraldised, mis residendist füüsiline isik saab residendist äriühingult rahalises või mitterahalises vormis, kui need on § 50¹ alusel maksustatavad dividendi maksva äriühingu tasemel või dividendi maksmise aluseks olevat kasumit jaotanud äriühingu tasemel ja kui need ei ole maksustatavad § 50 lõike 1 alusel.
+(1³) Tulumaksuga maksustatakse kõik dividendid ja muud kasumieraldised, mis residendist füüsiline isik saab residendist äriühingult rahalises või mitterahalises vormis, kui need on § 50¹ alusel maksustatavad dividendi maksva äriühingu tasemel või dividendi maksmise aluseks olevat kasumit jaotanud äriühingu tasemel ja kui need ei ole maksustatavad § 50 lõike 1 alusel või kui need on makstud kasumist, mis teeniti §-s 52¹ sätestatud korra rakendamisel.
 
 (2) Dividend on väljamakse, mida tehakse juriidilise isiku pädeva organi otsuse alusel puhaskasumist või eelmiste majandusaastate jaotamata kasumist ning mille aluseks on dividendi saaja osalus juriidilises isikus (aktsiate või osade omamine, täis- või usaldusühingu osanikuks või tulundusühistu liikmeks olemine või muud osaluse vormid vastavalt äriühingu asukohamaa seadustele).
 

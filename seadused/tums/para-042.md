@@ -25,3 +25,5 @@
 (7) Residendist füüsilisele isikule makstud § 41 punktis 1 nimetatud summadest arvatakse enne kinnipeetava tulumaksu arvutamist maha tema eest tasutud täiendava kogumispensioni kindlustusmaksed ja vabatahtliku pensionifondi osakute soetamiseks makstud summad § 13 lõike 3 punktis 15 sätestatud ulatuses. Arvestust peetakse summeeritult kalendriaasta algusest.
 
 (8) Kui maksumaksja kohta on tulumaksu kinnipidamisel arvestatud maksuvaba tulu suuremas kui § 42 lõikes 1 toodud valemi kohaselt arvutatud summas, on Maksu- ja Tolliametil õigus teavitada tulumaksu kinnipidajat.
+
+(9) Paragrahvi 13 lõikes 5 või 6 nimetatud maksustatavale tulule ei kohaldata lõiget 1.

@@ -7,3 +7,5 @@
 (2) [Kehtetu]
 
 (3) [Kehtetu]
+
+(4) Paragrahvi 13 lõike 5 või 6 alusel maksustatud tasust ei ole lubatud teha §-des 23–28¹ sätestatud mahaarvamisi.
