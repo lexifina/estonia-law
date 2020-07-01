@@ -2,7 +2,7 @@
 
 (1) Kui kohtumenetlusaegse elatisabi nõude võlgnik ei ole riigile üleläinud nõuet rahuldanud, võib Sotsiaalkindlustusamet elatisnõude tasaarvestada või nõuda võla sisse pärast elatist maksma kohustava kohtulahendi jõustumist sotsiaalseadustiku üldosa seaduses sätestatud korras.
 
-(2) Riigile üleläinud elatisnõude sissenõudmist korraldab ja võlausaldaja õigusi teostab Riigi Tugiteenuste Keskus.
+(2) Riigile üleläinud elatisnõude sissenõudmist korraldab ja võlausaldaja õigusi teostab Maksu- ja Tolliamet.
 
 (3) Täitemenetlusaegse elatisabi maksmisega riigile üleläinud nõude kohta teeb Sotsiaalkindlustusamet riigi nimel avalduse elatisasjas algatatud täitemenetlusega ühinemiseks või välisriigist laekuva elatise vahendamise korral riigi nõude mahaarvamiseks käesoleva seaduse § 60 lõike 3 alusel.
 
