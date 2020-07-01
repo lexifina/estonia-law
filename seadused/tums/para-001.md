@@ -6,6 +6,8 @@
 
 (3) Paragrahvides 49–52 ja 54¹ ja 54⁵ sätestatud tulumaksuga maksustatakse residendist juriidilise isiku ja riigitulundusasutuse kasum selle jaotamisel, sõltumata kasumi jaotamise viisist ja vormist, tehtud kingitused, annetused ja vastuvõtukulud, ettevõtlusega ja põhikirjalise eesmärgiga mitteseotud kulud ja väljamaksed ning püsivasse tegevuskohta väljaviidav vara.
 
+(3¹) Paragrahvis 52¹ sätestatud tingimustel maksustatakse tulumaksuga residendist äriühingu kaupade või reisijate rahvusvahelisest meritsi veost saadud tulu.
+
 (4) Paragrahvis 53 sätestatud tulumaksuga maksustatakse mitteresidendist juriidilise isiku Eestis asuvale püsivale tegevuskohale omistatud kasum selle väljaviimisel, sõltumata kasumi väljaviimise viisist ja vormist, mitteresidendi püsiva tegevuskoha kaudu või arvel tehtud erisoodustused, kingitused, annetused ja vastuvõtukulud ning ettevõtlusega mitteseotud kulud ja väljamaksed. Kasumi väljaviimisena käsitatakse ka mitteresidendist juriidilise isiku püsiva tegevuskoha majandustegevuse üleviimist teise riiki.
 
 (5) Ettevõtluskontole laekunud tulu maksustatakse vastavalt ettevõtlustulu lihtsustatud maksustamise seadusele.

@@ -14,4 +14,6 @@
 
 - 3) füüsilisest isikust tööandja, kes teeb kindlustatule käesoleva seaduse § 40 lõikes 1 nimetatud väljamakseid;
 
-- 4) tulumaksuseaduse tähenduses Eestis püsivat tegevuskohta omav või Eestis tööandjana tegutsev mitteresident, kes teeb kindlustatule käesoleva seaduse § 40 lõikes 1 nimetatud väljamakseid.
+- 4) tulumaksuseaduse tähenduses Eestis püsivat tegevuskohta omav või Eestis tööandjana tegutsev mitteresident, kes teeb kindlustatule käesoleva seaduse § 40 lõikes 1 nimetatud väljamakseid;
+
+- 5) reeder meretöö seaduse tähenduses.

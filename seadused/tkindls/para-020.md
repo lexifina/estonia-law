@@ -15,3 +15,5 @@
 (4) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud alusel makstakse töötajale hüvitist kuni töötaja ühe kuu puhkusetasu ulatuses, kuid mitte rohkem kui üks Eesti keskmine brutokuupalk tööandja maksejõuetuks tunnistamisele eelnenud kvartalis Statistikaameti avaldatud andmete alusel.
 
 (5) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud alusel makstakse töötajale hüvitist kuni töötaja kahe kuu keskmise brutotöötasu ulatuses, kuid kokku mitte rohkem kui üks Eesti keskmine brutokuupalk tööandja maksejõuetuks tunnistamisele eelnenud kvartalis Statistikaameti avaldatud andmete alusel.
+
+(6) Kui töötaja oli käesoleva seaduse § 3 lõikes 1¹ nimetatud isik ja tema töötasult maksti töötuskindlustusmakset sotsiaalmaksuseaduse § 2 lõike 4 punktis 8 nimetatud summalt, arvutatakse käesoleva paragrahvi lõigetes 3–5 nimetatud hüvitis tööandja maksejõuetuse korral sellest töötasust, millelt töötuskindlustusmakset maksti.

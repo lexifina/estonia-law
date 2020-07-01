@@ -1,19 +1,25 @@
-# § 21. Teise riigi riigilipu kandmise loa taotlemine
+# § 21. Teise riigi riigilipu kandmise loa taotlemine ja väljastamine
 
-(1) Teise riigi riigilipu kandmise loa taotlemisel peab laeva omanik esitama järgmised eestikeelsed või vandetõlgi tehtud eestikeelse tõlkega dokumendid:
+(1) Teise riigi riigilipu kandmise loa taotlemisel peab laeva omanik esitama Veeteede Ametile järgmised eesti- või ingliskeelsed või ametliku või kinnitatud eesti- või ingliskeelse tõlkega dokumendid:
 
-- 1) laevaomaniku notariaalselt kinnitatud avaldus;
+- 1) laevaomaniku notariaalselt kinnitatud või digitaalallkirjastatud avaldus;
 
 - 2) laeva kirjalik prahileping;
 
 - 3) välismaa laevaregistri nõusolek paralleelseks registreerimiseks;
 
-- 4) merelaevatunnistus ja liputunnistus, kui see on väljastatud.
+- 4) liputunnistus, kui see on väljastatud.
 
 - 5) [Kehtetu]
 
-(1¹) Enne avalduse esitamist peab laeva omanik tasuma riigilõivu.
+(1¹) [Kehtetu]
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud luba jõustub alates märke tegemisest laevakinnistusraamatusse.
+(1²) Veeteede Amet väljastab teise riigi riigilipu kandmise loa viie tööpäeva jooksul nõuetekohase avalduse esitamisest arvates.
 
-(3) Märge tehakse laeva omaniku notariaalselt kinnitatud avalduse alusel, millele on lisatud valdkonna eest vastutava ministri väljastatud luba ning andmed riigilõivu tasumise kohta. Enne avalduse esitamist peab laeva omanik tasuma riigilõivu.
+(1³) Teise riigi riigilipu kandmise luba väljastatakse eesti ja inglise keeles.
+
+(1⁴) Veeteede Amet edastab teise riigi riigilipu kandmise loa hiljemalt loa andmisele järgneval tööpäeval laevakinnistusraamatu pidajale. Laevakinnistusraamatu pidaja teeb teise riigi riigilipu kandmise loa alusel laevakinnistusraamatusse laeva lipuõiguse märke.
+
+(2) Teise riigi riigilipu kandmise luba jõustub alates laeva lipuõiguse märke tegemisest laevakinnistusraamatusse.
+
+(3) Enne teise riigi riigilipu kandmise loa taotlemist peab laeva omanik laeva lipuõiguse märke tegemise eest tasuma riigilõivu.

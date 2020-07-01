@@ -1,3 +1,7 @@
-# § 97. Rakendusmäärused
+# § 97. Esimese ja teise laevapereta prahitud laevade registri eesmärk, vastutav töötleja ning registri põhimäärus
 
-Valdkonna eest vastutav minister kinnitab laevapereta prahitud laevade registri vormi ja pidamise korra.
+(1) Esimese ja teise laevapereta prahitud laevade registri eesmärk on koguda, säilitada ja avalikustada teavet ning pidada arvestust ja teostada järelevalvet nende laevade üle, mis käesoleva seaduse § 24 lõike 2 järgi on saanud õiguse kanda Eesti riigilippu.
+
+(2) Esimese ja teise laevapereta prahitud laevade registri vastutav töötleja on Veeteede Amet.
+
+(3) Esimese laevapereta prahitud laevade registri ja teise laevapereta prahitud laevade registri asutab ja nende põhimäärused kehtestab valdkonna eest vastutav minister määrusega.

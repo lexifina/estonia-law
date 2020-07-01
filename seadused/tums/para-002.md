@@ -4,7 +4,7 @@
 
 (2) Paragrahvi 1 lõikes 2 nimetatud tulumaksu maksjad on füüsilisest isikust tööandja, residendist juriidiline isik, Eestis püsivat tegevuskohta omav mitteresident, Eestis tööandjana tegutsev mitteresident, Eesti riigiasutus ja Eesti kohaliku omavalitsuse üksuse asutus, kes teevad maksustatavaid erisoodustusi.
 
-(3) Paragrahvi 1 lõigetes 3 ja 6–8 nimetatud tulumaksu maksja on residendist juriidiline isik. Käesolevas seaduses residendist äriühingu kohta sätestatut kohaldatakse ka riigitulundusasutusele.
+(3) Paragrahvi 1 lõigetes 3, 3¹ ja 6‒8 nimetatud tulumaksu maksja on residendist juriidiline isik. Käesolevas seaduses residendist äriühingu kohta sätestatut kohaldatakse ka riigitulundusasutusele.
 
 (4) Paragrahvi 1 lõigetes 4 ja 6–8 nimetatud tulumaksu maksja on mitteresidendist juriidiline isik, kellel on Eestis püsiv tegevuskoht (§ 7).
 

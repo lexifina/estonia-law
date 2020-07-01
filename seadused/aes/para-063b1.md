@@ -4,6 +4,8 @@
 
 (2) Kui äriühingu juhatus või seda asendav organ asub välisriigis, peab äriühing määrama käesoleva paragrahvi 1. lõikes nimetatud kontaktisiku. Kontaktisikuks võib sellisel juhul määrata üksnes notari, advokaadi, advokaadibüroo, vandeaudiitori, audiitorettevõtja, mitteresidendi maksuesindaja maksukorralduse seaduse tähenduses või rahapesu ja terrorismi tõkestamise seaduse §-s 8 nimetatud usaldusfondide ja äriühingute teenuse pakkuja. Kontaktisiku aadress loetakse sellisel juhul äriühingu aadressiks.
 
+(2¹) Laeva lipuõiguse ja laevaregistrite seaduse § 2 lõikes 2¹ nimetatud äriühingu kontaktisikuks võib lisaks käesoleva paragrahvi 2. lõikes nimetatud isikutele määrata vastutava isiku laeva lipuõiguse ja laevaregistrite seaduse tähenduses.
+
 (3) Kui äriühingu juhatuse või seda asendava organi liikmel, osanikul, aktsionäril või prokuristil on elukoht Eestis, võib käesoleva paragrahvi 2. lõikes nimetatud kontaktisikuks määrata ühe samas lõikes nimetatud isikutest.
 
 (4) Kui vähemalt poolte välismaa äriühingu filiaali juhatajate elukoht ei ole Eestis, mõnes teises Euroopa Majanduspiirkonna liikmesriigis või Šveitsi Konföderatsioonis, peab välismaa äriühing nimetama käesoleva paragrahvi 1. lõikes nimetatud isiku.

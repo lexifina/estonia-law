@@ -6,8 +6,14 @@
 
 - 1¹) on iseenda eest maksnud või kelle eest on makstud sotsiaalmaksu lepingu sõlmimisele eelneval kalendriaastal vähemalt kaheteistkümnekordselt eelarveaastaks riigieelarvega kehtestatud kuumääralt arvutatuna käesoleva seaduse § 5 lõike 2 punktis 1, 2, 4, 5 või 5¹ või lõikes 3 või 3¹ sätestatud alusel või
 
+- 1²) on lepingu sõlmimise kuule eelneva kaheteistkümne kuu jooksul töötanud laevapere liikmena vähemalt ühe meretöölepingu või muu lepingu alusel või
+
 - 2) saab pensioni välisriigist, kui välislepinguga ei ole ette nähtud teisiti.
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõuetele vastav isik saab sõlmida lõikes 1 nimetatud lepingu oma ülalpeetava kasuks, kes on Eesti alaline elanik või Eestis tähtajalise elamisloa või elamisõiguse alusel elav isik.
+
+(2¹) Käesoleva paragrahvi lõike 1 punktis 1² nimetatud isik esitab haigekassale lepingu sõlmimiseks koopia meretöölepingust või muust dokumendist, mis tõendab, et isik on töötanud samas punktis nimetatud ajavahemikul laevapere liikmena. Haigekassa nõudel tuleb võõrkeelsele lepingule või seda asendavale dokumendile lisada vandetõlgi seaduse § 2 lõikes 1 nimetatud isiku kinnitatud tõlge eesti keelde, mille kulud kannab isik. Meretöölepingu või muu dokumendi või selle tõlke võib haigekassaga kokkuleppel esitada haigekassa nõutavas mahus.
+
+(2²) Kui haigekassal tekib kahtlus, et käesoleva paragrahvi lõike 1 punktis 1² nimetatud isiku esitatud muust dokumendist ei nähtu lepingu sõlmimise alust, esitab haigekassa dokumendi arvamuse andmiseks Veeteede Ametile. Veeteede Amet annab arvamuse seitsme kalendripäeva jooksul haigekassalt dokumendi saamisest arvates.
 
 (3) Haigekassal on motiveeritult õigus keelduda käesoleva paragrahvi lõikes 1 nimetatud lepingu sõlmimisest, kui isik ei ole nõuetekohaselt täitnud varasemaid haigekassaga sõlmitud lepinguid või ravikindlustust reguleerivate õigusaktide sätteid või kui ta on teadvalt esitanud haigekassale valeandmeid.

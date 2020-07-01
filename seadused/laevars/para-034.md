@@ -1,5 +1,7 @@
-# § 34. Laevapereta prahitud laevade register
+# § 34. Esimene ja teine laevapereta prahitud laevade register
 
-(1) Laevapereta prahitud laevade registrit peab Veeteede Amet.
+(1) Veeteede Amet peab esimest laevapereta prahitud laevade registrit ja teist laevapereta prahitud laevade registrit.
 
-(2) Laevapereta prahitud laevade registrisse kantakse merelaev, mis käesoleva seaduse § 24 lõike 2 järgi võib kanda Eesti riigilippu.
+(2) Esimesse laevapereta prahitud laevade registrisse kantakse prahtija soovil laev, mis vastab käesoleva seaduse § 24 lõikes 2 nimetatud tingimustele ja mille vastutaval isikul on tegevuskoht Eestis, kusjuures tegevuskohaks ei loeta laeva ennast.
+
+(3) Teise laevapereta prahitud laevade registrisse kantakse prahtija soovil laev, mis vastab käesoleva seaduse § 24 lõikes 2 nimetatud tingimustele.
