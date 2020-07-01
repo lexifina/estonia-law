@@ -77,3 +77,15 @@
 - 1) isik on viibinud töötamise eesmärgil välisriigis vähemalt 183 päeval 12 järjestikuse kalendrikuu jooksul;
 
 - 2) välisriigis on nimetatud tulu olnud isiku maksustatav tulu ning see on dokumentaalselt tõendatud ja tõendil on näidatud tulumaksu summa (ka juhul, kui summa on null).
+
+(5) Laevapere liikmele makstud tasu maksustatakse § 4 lõikes 6 nimetatud määraga, kui tasu on saadud töötamise eest laeval:
+
+- 1) mille kogumahutavus on vähemalt 500 ning mida kasutatakse kaupade või reisijate rahvusvahelisel meritsi veol § 52¹ lõike 5 tähenduses, välja arvatud Euroopa Majanduspiirkonnas regulaarreise tegeval reisilaeval, ja
+
+- 2) mis kannab lepinguriigi lippu.
+
+(6) Laevapere liikmele makstud tasu maksustatakse § 4 lõikes 6 nimetatud määraga, kui tasu on saadud töötamise eest § 52¹ lõikes 11 nimetatud laeval, mille kogumahutavus on vähemalt 500 ja mis kannab lepinguriigi lippu, tingimusel et rohkem kui 50% laeva tööajast sisustab meritsi vedu.
+
+(7) Riigiabi Euroopa Liidu toimimise lepingu artikli 107 lõike 1 tähenduses on laevapere liikme tasult arvutatud tulumaks. Riigiabi andmisel juhindutakse Euroopa Komisjoni meretranspordialase riigiabi suunistest (edaspidi merendusabi suunised) ja Euroopa Komisjoni asjakohasest riigiabi andmist lubavast otsusest. Riigiabi saaja on § 40 lõikes 1 nimetatud isik, kes vastab lõikes 5 ning § 52¹ lõike 3 punktides 4 ja 5 sätestatud tingimustele.
+
+(8) Majandus- ja Kommunikatsiooniministeerium või tema volitatud asutus arvutab Maksu- ja Tolliameti edastatud vajalikest andmetest lähtudes riigiabi suuruse ning kannab andmed konkurentsiseaduse §-s 49² sätestatud riigiabi ja vähese tähtsusega abi registrisse, samuti teostab järelevalvet käesoleva paragrahvi lõikes 7 nimetatud riigiabi reeglitele vastavuse üle.
