@@ -1,0 +1,3 @@
+# § 63². Üleminekusäte vanemahüvitise arvutamisel laste järjestikuse sünni korral
+
+Kui vanemahüvitise saajal, kelle lapse sünni vahe eelmise lapse sünniga on lühem kui kolm aastat ning käesoleva seaduse §-de 37–40 alusel arvutatud ühe kalendrikuu keskmine tulu on väiksem kui talle eelmisel korral määratud hüvitise arvutamise aluseks olnud tulu või see on sellega võrdne, arvutab Sotsiaalkindlustusamet vanemahüvitise ümber edasiulatuvalt alates 2020. aasta 1. juulist vastavalt käesoleva seaduse 2020. aasta 1. juulil jõustunud § 41 lõikele 1. Vanemahüvitis arvutatakse ümber ja makstakse välja Sotsiaalkindlustusameti toiminguga hiljemalt 2020. aasta 30. novembriks.
