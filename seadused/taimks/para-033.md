@@ -2,7 +2,7 @@
 
 (1) Taimetervise registrisse kantud isik on kohustatud:
 
-- 1) pidama arvestust toodetud, ostetud, ladustatud, pakendatud, ühendusevälisest riigist või teisest liikmesriigist Eestisse toimetatud ja turustatud ning Eestist ühendusevälisesse riiki toimetatud taimede, taimsete saaduste ja muude objektide üle, säilitades nende saatedokumente ning päritolu ja taimetervisenõuete kohasust kinnitavaid dokumente vähemalt üks aasta nende koostamisest arvates;
+- 1) täitma käesolevas seaduses ja selle alusel antud õigusaktides ning Euroopa Parlamendi ja nõukogu määruses (EL) 2016/2031 sätestatud asjakohaseid nõudeid;
 
 - 2) võimaldama Põllumajandusametile juurdepääsu kontrollitavale objektile;
 
@@ -14,8 +14,10 @@
 
 - 6) uuendama tarbekartuli tootmisel igal aastal 20 protsenti istutusmaterjalist sertifitseeritud paljundusmaterjaliga;
 
-- 7) teavitama Põllumajandusametit Euroopa Liidu liikmesriikidest toodavast tarbekartulist ja taimsest paljundusmaterjalist;
+- 7) teavitama Põllumajandusametit Euroopa Liidu liikmesriikidest toodavast tarbekartulist ja taimsest paljundusmaterjalist.
 
-- 8) esitama igal aastal hiljemalt 15. jaanuariks registri volitatud töötlejale andmed tootmises kasutatavate pindalade suuruse ja tootmiskohtade ning kasvatatavate kultuuride kohta.
+- 8) [Kehtetu]
 
-(2) Käesoleva paragrahvi lõike 1 punktis 4 nimetatud kasutuskava on paberkandjal säilitatav andmete kogum, mis sisaldab kasutaja andmeid, maavalduse kaarti ning rajatise andmeid nagu tüüp, pindala ja kasvatatavad kultuurid.
+(2) [Kehtetu]
+
+(3) Käesoleva paragrahvi lõiget 1 ei kohaldata taimede paljundamise ja sordikaitse seaduse §-de 78, 84, 90 ja 95 ega geneetiliselt muundatud organismide keskkonda viimise seaduse § 28³ alusel taimetervise registrisse kantud ettevõtja, välja arvatud taimepassiga varustatava taimeliigi seemnete pakendaja suhtes.

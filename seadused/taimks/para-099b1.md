@@ -1,6 +1,6 @@
 # § 99¹. Taimekaitsevahendi pakendamise ja märgistamise nõuete rikkumine
 
-(1) Taimekaitsevahendi pakendamise või märgistamise nõuete rikkumise eest, kui sellega on põhjustatud oht inimese elule ja tervisele või oluline kahju keskkonnale, –
+(1) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides ning Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1107/2009 taimekaitsevahendi pakendamise või märgistamise kohta kehtestatud nõuete rikkumisega inimese või looma tervise või keskkonna ohustamise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

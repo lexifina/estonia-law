@@ -1,3 +1,3 @@
 # § 247. Taimetervise registri toimingud
 
-Taimetervise registri kande eest tasutakse riigilõivu 32 eurot.
+Taimekaitseseaduse § 31 lõike 1 alusel majandustegevusteate esitamise eest tasutakse riigilõivu 32 eurot.

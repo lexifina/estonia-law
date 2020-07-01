@@ -2,13 +2,13 @@
 
 (1) Korrakaitseorgan võib võtta vallasasja läbivaatusel isiku kulul proove. Kui läbi vaadatud vallasasja ei ole võimalik pärast läbivaatust tavapäraselt kasutada, ei hüvitata isikule vallasasja või vallasasja tavapäraseks kasutamiseks taastamise maksumust.
 
-(2) Taimekaitsevahendite analüüse tehakse rahvusvaheliste nõuete kohaselt akrediteeritud laboratooriumis. Ohtlike taimekahjustajate analüüse tegev laboratoorium peab kasutama rahvusvaheliselt tunnustatud analüüsimeetodeid.
+(2) [Kehtetu]
 
-(3) Taimedest, taimsetest saadustest ja muudest objektidest ning taimekaitsevahenditest võetavate proovide kogused ja nende võtmise korra kehtestab valdkonna eest vastutav minister.
+(3) [Kehtetu]
 
-(4) Korrakaitseorganid koguvad, süstematiseerivad ja säilitavad ohtlike taimekahjustajate esinemise, vallandumise ning levikuga seonduvat teavet taimetervise seireprogrammide käigus.
+(4) Põllumajandusamet kogub, süstematiseerib ning säilitab Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artiklites 19, 22–24 ja 34 sätestatud uuringute tegemise käigus teavet ohtlike taimekahjustajate ja kahjustajavabas piirkonnas taimekahjustajate esinemise, vallandumise ja leviku kohta (edaspidi taimetervise seire). Põllumajandusamet teavitab taimetervise seire tulemusest Euroopa Komisjoni, teiste liikmesriikide pädevaid asutusi ja Maaeluministeeriumi kirjalikult Euroopa Liidu õigusaktides sätestatud korras.
 
-(5) Taimetervise seireprogrammide kava koostab ja seiret korraldab Põllumajandusamet.
+(5) Põllumajandusamet koostab Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artiklis 23 nimetatud mitmeaastased uuringukavad ja sama määruse artiklis 25 nimetatud situatsiooniplaanid ning täidab teisi nimetatud artiklite kohaselt liikmesriigile antud ülesandeid.
 
 (6) Riikliku järelevalve teostamise ajal peab Põllumajandusameti ametnik kandma ametiriietust.
 

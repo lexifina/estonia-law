@@ -1,8 +1,8 @@
 # § 76. Muu seeme ning paljundus- ja kultiveerimismaterjal
 
-(1) Muu seeme käesoleva seaduse tähenduses on sertifitseeritava taimeliigi turustada lubatud nõuetekohane standard- või tarbeseeme või sertifitseerimisele mittekuuluva taimeliigi nõuetekohane seeme.
+(1) Muu seeme käesoleva seaduse tähenduses on sertifitseeritava taimeliigi turustada lubatud nõuetekohane standard- või tarbeseeme, geneetiliste ressursside säilitamiseks ettenähtud sordi seeme või sertifitseerimisele mittekuuluva taimeliigi nõuetekohane seeme.
 
-(2) Muu paljundus- ja kultiveerimismaterjal käesoleva seaduse tähenduses on sertifitseeritava taimeliigi sertifitseerimata ja sertifitseerimisele mittekuuluva taimeliigi nõuetekohane paljundus- ja kultiveerimismaterjal.
+(2) Muu paljundus- ja kultiveerimismaterjal käesoleva seaduse tähenduses on sertifitseeritava taimeliigi sertifitseerimata ja sertifitseerimisele mittekuuluva taimeliigi nõuetekohane paljundus- ja kultiveerimismaterjal ning geneetiliste ressursside säilitamiseks ettenähtud sordi paljundusmaterjal.
 
 (3) Muu seemne vastavuse kvaliteedinõuetele tagab tootja või turustaja. Muu paljundus- ja kultiveerimismaterjali vastavuse kvaliteedinõuetele tagab tarnija.
 

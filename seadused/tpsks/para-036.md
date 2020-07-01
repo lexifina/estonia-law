@@ -10,7 +10,7 @@
 
 (2) Väikeses mahus võib ettevõtja teatud taimeliigi kaitsealuse sordi, välja arvatud hübriidsordi ja sünteetilise sordi seemet ja paljundusmaterjali kasvatada põllumajandussaaduse saamiseks ja seda sel eesmärgil toota kasutamiseks oma ettevõttes ilma litsentsilepingut sõlmimata ja litsentsitasu maksmata.
 
-(3) Väikses mahus kasvatamine käesoleva seaduse tähenduses on kaitsealuse sordi seemne ja paljundusmaterjali kasvatamine, kui põllukultuuri kasvatamiseks kasutatavat haritavat maad on kuni 10 hektarit, sealhulgas võib kartuli kasvatamiseks kasutatavat haritavat maad olla kuni 1 hektar. Väikeses mahus kasvatamiseks kasutatava haritava maa hulka ei loeta rohumaad, mis on kasutuses või mis on rajatud kavandatuna kasutamiseks kauem kui viis aastat.
+(3) Väikeses mahus kasvatamine käesoleva seaduse tähenduses on kaitsealuse sordi seemne ja paljundusmaterjali kasvatamine, kui põllukultuuri kasvatamiseks kasutatavat haritavat maad on kuni 92 tonni teravilja tootmiseks või kuni 185 tonni kartuli tootmiseks. Väikeses mahus kasvatamiseks kasutatava haritava maa hulka ei loeta rohumaad, mis on kasutuses või mis on rajatud kavandatuna kasutamiseks kauem kui viis aastat.
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud taimeliikide loetelu kehtestab valdkonna eest vastutav minister.
 
