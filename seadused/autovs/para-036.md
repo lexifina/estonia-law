@@ -14,17 +14,25 @@
 
 - 1) mille suurim lubatud kiirus ei ületa 45 kilomeetrit tunnis;
 
-- 2) mida kasutavad Kaitsevägi, päästeasutus ja riikliku järelevalve teostaja või mille kasutamine on nende kontrolli all;
+- 2) mida kasutavad päästeasutus, kiirabibrigaadi pidaja ja riikliku järelevalve teostaja oma ametiülesannete täitmiseks või mille kasutus on nende kontrolli all;
 
 - 3) mis läbib tehnilise arendamise, remondi või hoolduse eesmärgil teekatsetusi ning on uus või ümberehitatud sõiduk, mida pole veel kasutusse võetud;
 
-- 4) mida kasutatakse hädaolukorra ohu kõrvaldamiseks või hädaolukorra, erakorralise seisukorra või päästeseaduse tähenduses päästesündmuse lahendamiseks;
+- 4) mida kasutatakse hädaolukorra ohu kõrvaldamiseks või hädaolukorra, erakorralise seisukorra või päästeseaduse tähenduses päästesündmuse lahendamiseks, sealhulgas sõidukit, mida kasutatakse mitteärilisel humanitaarabi veol;
 
-- 5) mida kasutatakse õppesõidul või ametikoolitusel;
+- 5) mida kasutatakse õppesõidul, sõidueksamil või ameti- või täienduskoolituse sõiduõppeks või ameti- või täienduskoolitusest tuleneva eksami sooritamiseks;
 
-- 6) mida kasutatakse mitteäriliseks sõitjate- ja veoseveoks isiklikul eesmärgil või
+- 6) mida kasutatakse mitteäriliseks sõitjate- ja veoseveoks;
 
-- 7) millega veetakse materjali või seadmeid, mida juht kasutab oma tööks, tingimusel et sõidukijuhtimine ei ole juhi põhitegevusala.
+- 7) millega veetakse materjali, seadmeid või masinaid, mida juht kasutab oma tööks, tingimusel et sõidukijuhtimine ei ole juhi põhitegevusala;
+
+- 8) mille hooldamisega ta tegeleb ja mille juhtimiseks nõutakse D-kategooria või D1-alamkategooria juhtimisõigust ja kui nimetatud sõiduki juhtimine ei ole juhi põhitegevusala ning ta viib reisijateta sõiduki vedaja sõidukite hoiukohast läheduses asuvasse hooldus- või remondikohta või sealt ära;
+
+- 9) ameti- või täienduskoolituse õppepraktika käigus, tingimusel et juhil on vastava kategooria juhtimisõigus ja juhiga on kaasas nõutava kategooria juhtimisõigusega lektor või kehtiva ameti- või täienduskoolituse läbimist tõendava dokumendiga isik;
+
+- 10) väljaspool Eesti territooriumi haldusjaotuse seaduse tähenduses asulana käsitletavat linna juhile või tema äriühingule kuuluva või juhi või tema äriühingu kasutuses oleva ettevõtte varustamiseks, tingimusel et tegu ei ole tasulise autoveoga ja sõidukijuhtimine ei ole juhi põhitegevusala, või
+
+- 11) mida kasutab põllumajandus-, aiandus-, metsandus-, loomakasvatus- või kalandusettevõtja kaubaveoks oma äritegevuses kuni 50 kilomeetri raadiuses ettevõtte asukohast, tingimusel et sõidukijuhtimine ei ole juhi põhitegevusala.
 
 (5) Autojuhil peab olema ameti- või täienduskoolituse läbimist tõendav Maanteeameti antud pädevustunnistus või Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni pädeva asutuse tunnustatud sellekohane dokument või vastav kirje juhiloal. Käesolevat lõiget ei kohaldata autojuhile, kes töötab sellise välisriigi vedaja juures, kes ei ole Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni vedaja.
 

@@ -1,6 +1,6 @@
 # § 40. Ohtlikku veost vedava autojuhi põhi-, eri- ja täienduskoolituse läbimise nõuded
 
-(1) Ohtlikku veost vedava autojuhi ADR-i kohasele põhi-, eri- ja täienduskoolitusele võetakse vastu isik, kelle alaline elukoht Euroopa Parlamendi ja nõukogu määruse (EL) nr 165/2014 artikli 26 kohaselt on Eestis või kes töötab vedaja või äriregistrisse või mittetulundusühingute ja sihtasutuste registrisse kantud isiku juures töölepingu või võlaõigusliku lepingu alusel ning kellel on kehtiv B-, C1- või C-kategooria mootorsõiduki juhiluba, kaasa arvatud esmane juhiluba, olnud vähemalt kaks aastat.
+(1) Ohtlikku veost vedava autojuhi ADR-i kohasele põhi-, eri- ja täienduskoolitusele võetakse vastu isik, kelle alaline elukoht Euroopa Parlamendi ja nõukogu direktiivi 2006/126/EÜ artikli 12 kohaselt on Eestis või kes töötab vedaja või äriregistrisse või mittetulundusühingute ja sihtasutuste registrisse kantud isiku juures töölepingu või võlaõigusliku lepingu alusel ning kellel on kehtiv B-, C1- või C-kategooria mootorsõiduki juhiluba, kaasa arvatud esmane juhiluba, olnud vähemalt kaks aastat.
 
 (2) Ohtlikku veost vedav autojuht peab pärast käesoleva seaduse § 39 lõikes 1 või 2 nimetatud koolituse läbimist sooritama Maanteeameti korraldatud eksami. Erikoolituse eksamit saab sooritada pärast ADR-i kohase põhikoolituse eksami sooritamist.
 

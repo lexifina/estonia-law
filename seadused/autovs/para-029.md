@@ -12,7 +12,7 @@
 
 - 5) oma kulul korraldataval sõitjateveol dokumendid, mis tõendavad, et oma kulul korraldatav sõitjatevedu vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1073/2009 artikli 2 lõike 5 nõuetele, ja sertifikaat, kui need dokumendid on nõutavad;
 
-- 6) autojuhi ameti- või täienduskoolituse läbimist tõendav dokument, kui sellekohase koolituse läbimine on nõutav;
+- 6) autojuhi ameti- või täienduskoolituse läbimist tõendav dokument, kui sellekohase koolituse läbimine on käesoleva seaduse § 36 kohaselt nõutav;
 
 - 7) ohtliku veose autoveol käesoleva seaduse § 35 lõikes 10 nimetatud dokumendid;
 

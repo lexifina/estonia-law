@@ -6,7 +6,7 @@
 
 - 2) käesoleva seaduse § 36 lõike 7 alusel kehtestatud nõuetele vastav õppekava;
 
-- 3) koolituse läbiviimiseks sobiv õpperuum ja sisustus või nende kasutamise võimalus;
+- 3) [Kehtetu]
 
 - 4) õppekavas ettenähtud õppeainete andmiseks vajalikud õppevahendid ning tarvikud.
 
@@ -18,8 +18,8 @@
 
 - 2) käesoleva seaduse § 39 lõike 6 alusel kehtestatud nõuetele vastav õppekava;
 
-- 3) õppekavas ettenähtud õppeainete andmiseks vajalikud õppevahendid ning tarvikud, vahendid esmaabi praktiliseks õpetamiseks ja autojuhi ADR-i kohastes kirjalikes juhistes sõiduki meeskonna liikmetele ettenähtud kaitsevahendid;
+- 3) õppekavas ettenähtud õppeainete andmiseks vajalikud õppevahendid ning tarvikud, vahendid esmaabi praktiliseks õpetamiseks ja autojuhi ADR-i kohastes kirjalikes juhistes sõiduki meeskonna liikmetele ettenähtud kaitsevahendid.
 
-- 4) koolituse läbiviimiseks sobiv õpperuum ja sisustus või nende kasutamise võimalus.
+- 4) [Kehtetu]
 
 (4) Autojuhi ameti- või täienduskoolituse või ohtlikku veost vedava autojuhi koolituse korraldaja peab avalikustama oma veebilehel koolituse õppekava, lektorite nimed koos nende kompetentsust tõendava kvalifikatsiooni ja õpi- või töökogemuse kirjeldusega ning koolituse läbiviimiseks antud tegevusloa andmed.
