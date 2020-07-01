@@ -2,6 +2,10 @@
 
 (1) Tulumaksuga maksustatakse tulu, mida mitteresidendist füüsiline isik sai Eestis töötamisest (§ 13 lõiked 1 ja 1¹), kui väljamakse tegija on Eesti riigi- või kohaliku omavalitsuse üksuse asutus, resident, Eestis tööandjana tegutsev mitteresident või mitteresident Eestis asuva püsiva tegevuskoha (§ 7) kaudu või arvel või kui isik on viibinud töötamise eesmärgil Eestis vähemalt 183 päeval 12 järjestikuse kalendrikuu jooksul. Kui nimetatud võlaõigusliku lepingu alusel tasu saav mitteresident on kantud Eestis äriregistrisse füüsilisest isikust ettevõtjana ja tasu on tema ettevõtlustulu, maksustatakse see lõike 3 alusel.
 
+(1¹) Tulumaksuga maksustatakse tasu, mida mitteresidendist füüsiline isik sai töötamise eest rahvusvahelisi vedusid tegeval õhusõidukil või kaupade või reisijate rahvusvahelist meritsi vedu tegeval laeval, kui isiku tööandja või sellise õhusõiduki või laeva käitaja on lõikes 1 nimetatud isik.
+
+(1²) Mitteresidendist laevapere liikmele makstud tasu maksustatakse § 4 lõikes 6 nimetatud määraga, kui tasu on saadud töötamise eest § 13 lõikes 5 või 6 nimetatud tingimustele vastaval laeval.
+
 (2) Tulumaksuga maksustatakse tulu, mida mitteresident sai residendist juriidilise isiku juhtimis- või kontrollorgani liikme (§ 9) või mitteresidendi Eestis asuva püsiva tegevuskoha juhtorgani liikme ametiülesannete täitmise eest.
 
 (3) Tulumaksuga maksustatakse tulu, mida mitteresident sai Eestis toimunud ettevõtlusest (§ 14). Kui mitteresidendiks on madala maksumääraga territooriumil asuv juriidiline isik (§ 10), siis maksustatakse tulumaksuga kõik tema poolt Eesti residendile teenuse osutamisest saadud tulud, sõltumata sellest, kus toimus teenuse osutamine või kasutamine.
@@ -44,7 +48,7 @@
 
 (7) Tulumaksuga maksustatakse intress, mida mitteresident sai seoses osalusega lepingulises investeerimisfondis või muus varakogumis, mille varast intressi maksmise ajal või mõnel perioodil sellele eelnenud kahe aasta jooksul moodustasid otse või kaudselt üle 50% Eestis asuvad kinnisasjad või ehitised kui vallasasjad ja milles mitteresidendil oli intressi saamise ajal vähemalt 10-protsendine osalus. Tulumaksuga ei maksustata intressi, mille aluseks olev investeerimisfondi tulu on 5¹. peatüki sätete kohaselt tulumaksuga maksustatud või § 31² lõike 2 kohaselt tulumaksust vabastatud.
 
-(7¹) Tulumaksuga maksustatakse dividend (§ 18 lõige 2) või muu kasumieraldis, mida mitteresidendist füüsiline isik sai residendist äriühingult, kui see on § 50¹ alusel maksustatav dividendi maksva äriühingu tasemel või dividendi maksmise aluseks olevat kasumit jaotanud äriühingu tasemel ja kui see ei ole maksustatav § 50 lõike 1 alusel.
+(7¹) Tulumaksuga maksustatakse dividend (§ 18 lõige 2) või muu kasumieraldis, mida mitteresidendist füüsiline isik sai residendist äriühingult, kui see on § 50¹ alusel maksustatav dividendi maksva äriühingu tasemel või dividendi maksmise aluseks olevat kasumit jaotanud äriühingu tasemel ja kui see ei ole maksustatav § 50 lõike 1 alusel või kui see on makstud kasumist, mis teeniti §-s 52¹ sätestatud korra rakendamisel.
 
 (8) [Kehtetu]
 

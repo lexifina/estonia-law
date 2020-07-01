@@ -2,9 +2,9 @@
 
 Tulumaks peetakse kinni:
 
-- 1) residendist füüsilisele isikule makstavalt tulumaksuga maksustamisele kuuluvalt palgalt ja muudelt tasudelt (§ 13 lõige 1), juriidilise isiku juhtimis- ja kontrollorgani liikme tasudelt (§ 13 lõige 2), arvestades §-s 42 lubatud mahaarvamist;
+- 1) residendist füüsilisele isikule makstavalt tulumaksuga maksustamisele kuuluvalt palgalt ja muudelt tasudelt (§ 13 lõiked 1, 5 ja 6), juriidilise isiku juhtimis- ja kontrollorgani liikme tasudelt (§ 13 lõige 2), arvestades §-s 42 lubatud mahaarvamist;
 
-- 2) mitteresidendile makstavalt palgalt ja muudelt tasudelt (§ 29 lõige 1) ning juriidilise isiku juhtimis- ja kontrollorgani liikme tasudelt (§ 29 lõige 2), arvestades § 42 lõikes 5 nimetatud mahaarvamist;
+- 2) mitteresidendile makstavalt palgalt ja muudelt tasudelt (§ 29 lõiked 1 ja 1¹) ning juriidilise isiku juhtimis- ja kontrollorgani liikme tasudelt (§ 29 lõige 2), arvestades § 42 lõikes 5 nimetatud mahaarvamist;
 
 - 3) füüsilisele isikule töövõtu-, käsundus- või muu võlaõigusliku lepingu alusel makstud töö- või teenustasult (§ 13 lõige 1¹, § 29 lõige 1);
 
@@ -18,7 +18,7 @@ Tulumaks peetakse kinni:
 
 - 7¹) lepingulisele investeerimisfondile või aktsiaseltsifondile makstavalt renditulult (§ 31³);
 
-- 7²) füüsilisele isikule makstud dividendilt või muult kasumieraldiselt, kui see on § 50¹ alusel maksustatav dividendi maksva äriühingu tasemel või dividendi maksmise aluseks olevat kasumit jaotanud äriühingu tasemel ja kui see ei ole maksustatav § 50 lõike 1 alusel (§ 18 lõige 1³ ja § 29 lõige 7¹);
+- 7²) füüsilisele isikule makstud dividendilt või muult kasumieraldiselt, kui see on § 50¹ alusel maksustatav dividendi maksva äriühingu tasemel või dividendi maksmise aluseks olevat kasumit jaotanud äriühingu tasemel ja kui see ei ole maksustatav § 50 lõike 1 alusel või kui see on makstud kasumist, mis teeniti §-s 52¹ sätestatud korra rakendamisel (§ 18 lõige 1³ ja § 29 lõige 7¹);
 
 - 8) mitteresidendile makstavalt litsentsitasult (§ 29 lõike 6 punkt 4);
 
