@@ -6,8 +6,8 @@
 
 (3) Järelevalvet Eesti kaitstavasse piirkonda mesilasperede toimetamise taimetervisenõuete täitmise üle teostab Veterinaar- ja Toiduamet.
 
-(4) Taimekaitsevahendi ühendusevälisest riigist Eestisse toimetamisel vabasse ringlusesse lubamise tolliprotseduuriga kontrollib Maksu- ja Tolliamet, kas taimekaitsevahend on kantud taimekaitsevahendite registrisse.
+(4) Taimekaitsevahendi liiduvälisest riigist Eestisse toimetamisel vabasse ringlusesse lubamise tolliprotseduuriga kontrollib Maksu- ja Tolliamet, kas taimekaitsevahend on kantud taimekaitsevahendite registrisse.
 
-(5) Taimepassidega varustatavaid taimi tootvate, turustavate ja ühendusevälisest riigist Eestisse toimetavate isikute ja nende tegevuse vastavuse üle käesolevas seaduses sätestatud nõuetele teostatakse järelevalvet korraliselt kord aastas.
+(5) [Kehtetu]
 
 (6) Haldusjärelevalvet käesoleva seaduse § 87⁴ lõike 1 kohaselt sõlmitud halduslepingu täitmise üle teostab Põllumajandusamet.

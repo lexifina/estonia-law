@@ -1,3 +1,13 @@
 # § 2¹. Pädev asutus
 
-Pädev asutus Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 taimekaitsevahendite turulelaskmise ja nõukogu direktiivide 79/117/EMÜ ja 91/414/EMÜ kehtetuks tunnistamise kohta (ELT L 309, 24.11.2009, lk 1–50) artikli 3 punkti 30 tähenduses on Põllumajandusamet, kui käesolevas seaduses ei ole sätestatud teisiti.
+(1) Kui käesolevas seaduses ei ole sätestatud teisiti, on Põllumajandusamet pädev asutus:
+
+- 1) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artikli 2 punkti 6 tähenduses;
+
+- 2) rahvusvahelise taimekaitsekonventsiooni IV artikli punkti 1 tähenduses;
+
+- 3) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 3 punkti 3 alapunkti a tähenduses, tehes ametlikku kontrolli sama määruse artikli 1 lõike 2 punktides g ja h nimetatud valdkondades;
+
+- 4) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artikli 3 punkti 30 tähenduses.
+
+(2) Põllumajandusamet täidab Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artiklis 26, artikli 32 lõikes 4 ja artikli 35 lõikes 1 sätestatud ülesanded.

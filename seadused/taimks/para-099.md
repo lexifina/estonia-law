@@ -1,6 +1,6 @@
 # § 99. Taimekaitsevahendi turustamise ja kasutamise nõuete rikkumine
 
-(1) Turule mittelubatud taimekaitsevahendi valmistamise ning müügi eesmärgil valdamise, kaasa arvatud müügiks või muul viisil tasuta või tasu eest üleandmiseks pakkumise, samuti müümise, levitamise või muul viisil üleandmise ning kasutamise nõuete rikkumise eest, kui sellega on põhjustatud oht inimese elule ja tervisele või oluline kahju keskkonnale, –
+(1) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides ning Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1107/2009 taimekaitsevahendi turulelaskmise, turustamise või kasutamise kohta kehtestatud nõuete rikkumisega inimese või looma tervise või keskkonna ohustamise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

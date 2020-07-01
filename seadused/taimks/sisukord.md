@@ -4,23 +4,23 @@
 
 2. peatükk TAIMETERVIS
 
-- 1. jagu Taim, taimne saadus ja ohtlik taimekahjustaja
+- 1. jagu Mõisted
 
 - 2. jagu Taimetervise kaitse korraldus
 
 - 3. jagu Taimetervise kaitse erijuhud
 
-- 4. jagu Fütosanitaarsertifikaat ja taimepass
+- 4. jagu Taime, taimse saaduse ja muu objekti toimetamine Eestist liiduvälisesse riiki ning nende vedamine Eestis
 
-- 5. jagu Taimetervise register ja teatamiskohustus
+- 5. jagu Taimetervise register ning teatamis- ja loakohustus
 
-- 6. jagu Taimetervise kaitse korraldus kauba ühendusevälisest riigist Eestisse toimetamise ja Eestist ühendusevälisesse riiki toimetamise korral
+- 6. jagu Taimetervise kaitse korraldus taime, taimse saaduse ja muu objekti liiduvälisest riigist Eestisse toimetamise korral
 
 - 6¹. jagu Taimetervise järelevalve tasu
 
-- 7. jagu Puidu töötlemine ja märgistamine
+- 7. jagu Taimetervise kaitse korraldus puidust pakkematerjali ning puidu ja muu objekti töötlemise ja märgistamise ning puidust pakkematerjali parandamise korral
 
-  - 1. jaotis Puidu kuivatamine ja vastavusmärgiga märgistamine
+  - 1. jaotis Puidust pakkematerjali ning puidu ja muu objekti töötlemine ja märgistamine ning puidust pakkematerjali parandamine
 
   - 2. jaotis Puidumärgiga märgistamine
 
@@ -35,6 +35,8 @@
 - 4. jagu Taimekaitsevahendite register
 
 4. peatükk TAIMEKAITSESEADMED
+
+4¹. peatükk AMETLIK KONTROLL
 
 5. peatükk RIIKLIK JA HALDUSJÄRELEVALVE
 

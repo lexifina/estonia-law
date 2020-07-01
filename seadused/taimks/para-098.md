@@ -1,6 +1,6 @@
-# § 98. Teatamiskohustuse täitmata jätmine
+# § 98. Ohtlikust taimekahjustajast teatamata jätmine
 
-(1) Teatamiskohustuse täitmata jätmise eest –
+(1) Ohtlikust taimekahjustajast või selle esinemise kahtlusest teatamata jätmise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

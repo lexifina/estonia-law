@@ -1,3 +1,3 @@
 # § 22. Taimepass
 
-Taimepass on Euroopa Liidu sisesel taimede, taimsete saaduste ja muude objektide liikumisel kasutatav taimetervisenõuete kohasust tõendav dokument või ametlik märgistus.
+Taimepass käesoleva seaduse tähenduses on taimepass Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artikli 78 tähenduses.

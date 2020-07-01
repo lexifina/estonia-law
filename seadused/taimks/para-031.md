@@ -1,51 +1,31 @@
 # § 31. Teatamiskohustus
 
-(1) Majandustegevusteate peab enne tegevuse alustamist esitama järgmiste taimede, taimsete saaduste või muude objektide tootmisel, ladustamisel, pakendamisel või turustamisel:
+(1) Majandustegevusteate esitavad Põllumajandusametile enne tegevuse alustamist:
 
-- 1) lillesibulad, mugulsibulad ja muud varreteisendid;
+- 1) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artikli 65 lõike 1 punktides a, c, d ja e nimetatud ettevõtja;
 
-- 2) viljapuude, köögiviljade, marja- ja dekoratiivkultuuride istutus- ning paljundusmaterjal;
+- 2) ettevõtja, kes turustab taimi, taimseid saadusi või muid objekte, mis peavad Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 kohaselt olema varustatud taimepassiga;
 
-- 3) seemnekartul;
+- 3) ettevõtja, kes toodab, ladustab või pakendab turustamise eesmärgil taimi, taimseid saadusi või muid objekte, mis peavad Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 kohaselt olema varustatud taimepassiga;
 
-- 4) tarbekartul;
+- 4) ettevõtja, kes kasvatab kartulit rohkem kui ühel hektaril;
 
-- 5) söödapeedi ja suhkrupeedi istutamiseks ettenähtud taimed;
+- 5) ettevõtja, kes tegeleb taimede paljundamise ja sordikaitse seaduse § 5 lõikes 1 nimetatud kultiveerimismaterjali tootmise ja turustamisega, sealhulgas lõppkasutajale turustamisega.
 
-- 6) tsitrusviljad lehtede ja viljavartega;
+(2) Majandustegevusteadet ei pea esitama käesoleva paragrahvi lõikes 1 nimetatud ettevõtja:
 
-- 7) kastani ja plaatani toorpuit ja puukoor.
+- 1) kellel peab olema taimepassi väljaandmise tegevusluba;
 
-(2) Teatamiskohustus enne tegevuse alustamist on ka ettevõtjal, kes soovib:
+- 2) kellel peab olema puidust pakkematerjali ning puidu või muu objekti vastavusmärgiga märgistamise tegevusluba.
 
-- 1) toota taimi, taimseid saadusi ja muid objekte ning toimetada neid Eestist väljaspool Euroopa Liidu tolliterritooriumi asuvatesse riikidesse ja territooriumidele (edaspidi ühenduseväline riik);
+(3) Lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele esitatakse majandustegevusteates järgmised andmed:
 
-- 2) toimetada taimi, taimseid saadusi ja muid objekte Eestist ühendusevälisesse riiki;
+- 1) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artikli 66 lõikes 2 nimetatud andmed;
 
-- 3) tegeleda käesoleva seaduse § 41 lõike 2 alusel kehtestatud loetelus nimetatud taimede, taimsete saaduste või muude objektide ühendusevälisest riigist Eestisse toimetamisega või
-
-- 4) tegeleda okaspuu ja kastani toorpuidu toimetamisega Euroopa Liidu liikmesriigi kaitstavasse piirkonda.
-
-(3) Teatamiskohustust käesoleva seaduse alusel ei ole ettevõtjal, kes:
-
-- 1) turustab omatoodetud taimi, taimseid saadusi või muid objekte, välja arvatud kartul ning käesoleva seaduse § 26 lõike 3 alusel taimepassiga varustatavad taimed, taimsed saadused ja muud objektid, üksnes taimetervise registrisse kantud isikule;
-
-- 2) turustab omatoodetud taimi, taimseid saadusi või muid objekte, välja arvatud kartul ning käesoleva seaduse § 26 lõike 3 alusel taimepassiga varustatavad taimed, taimsed saadused ja muud objektid, üksnes jaemüügi korras Eesti Vabariigi territooriumil otse lõpptarbijale;
-
-- 3) kasutab omatoodetud taimi, taimseid saadusi või muid objekte ise;
-
-- 4) kasvatab kartulit kuni ühel hektaril muul eesmärgil kui turustamine;
-
-- 5) turustab taimetervise registrisse kantud isikult saadud taimi ja taimseid saadusi, välja arvatud kartul ning käesoleva seaduse § 26 lõike 3 alusel taimepassiga varustatavad taimed ja taimsed saadused, jaemüügi korras Eesti Vabariigi territooriumil otse lõpptarbijale või
-
-- 6) tegeleb seemne, paljundus- või kultiveerimismaterjali paljundamise, tootmise, säilitamise, töötlemise, turustamise või importimisega ning kellel on teatamiskohustus taimede paljundamise ja sordikaitse seaduse alusel.
-
-(4) Majandustegevusteates esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele järgmised andmed:
-
-- 1) selle taime, taimse saaduse või muu objekti nimetus, mille tootmise, ladustamise, pakendamise, turustamise või ühendusevälisest riigist Eestisse või Eestist ühendusevälisesse riiki või Euroopa Liidu liikmesriigi kaitstavasse piirkonda toimetamisega isik tegeleb;
-
-- 2) tootmisüksuse pindala;
+- 2) andmed tootmisüksuse asukoha ja pindala kohta;
 
 - 3) taimetervise eest vastutava isiku andmed.
 
-(5) Majandustegevusteade esitatakse Põllumajandusametile. Käesoleva paragrahvi lõikes 4 nimetatud andmed kantakse käesoleva seaduse § 30 lõike 1 alusel asutatud taimetervise registrisse.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud andmed kantakse käesoleva seaduse § 30 lõike 1 alusel asutatud taimetervise registrisse.
+
+(5) Käesoleva paragrahvi lõikes 3 nimetatud andmete taimetervise registrisse kandmise eest tasub ettevõtja riigilõivu riigilõivuseaduses sätestatud määras. Riigilõivu ei tasuta käesoleva paragrahvi lõikes 3 nimetatud andmete muutumise, samuti majandustegevusest loobumise, majandustegevusest ajutise loobumise ja majandustegevusega jätkamise teatega esitatavate andmete taimetervise registrisse kandmise eest.
