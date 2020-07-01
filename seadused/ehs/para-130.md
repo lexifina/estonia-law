@@ -26,7 +26,7 @@
 
 - 4) ehitise kaitsevööndi ja seal tegutsemise nõuete täitmise kontrollimine;
 
-- 5) hoone energiatõhususe, energiamärgiste ja energiaauditi suhtes kehtestatud nõuete täitmise kontrollimine;
+- 5) hoone energiatõhususe, energiamärgiste, energiaauditi ja olemasolevate mitteelamute laadimistaristu ning käesoleva seaduse § 69⁴ lõikes 1 sätestatud mitteelamu kütte- või jahutussüsteemi energiatõhususe suurendamiseks automaatikasüsteemi paigaldamise nõuete täitmise kontrollimine;
 
 - 5¹) huvipiirkonna määramise nõude täitmise kontrollimine;
 
@@ -34,13 +34,15 @@
 
 - 7) kasutuses oleva ehitise või selle osa, kus osutatakse avalikkusele suunatud teenust, puudega inimeste erivajadustest tulenevatele nõuetele vastavuse kontrollimine.
 
-(4) Tarbijakaitse ja Tehnilise Järelevalve Amet kontrollib juhuvalikut kasutades statistiliselt olulise protsendi ulatuses aasta jooksul antud energiamärgiste nõuetele vastavust. Kontrollimine hõlmab:
+(4) Tarbijakaitse ja Tehnilise Järelevalve Amet kontrollib juhuvaliku alusel aasta jooksul antud energiamärgiste nõuetele vastavust. Kontrollitud energiamärgiste hulk peab olema piisavalt suur, et aasta jooksul antud energiamärgiste nõuetele vastavuse hinnang põhineks esinduslikul valimil.
+
+(4¹) Tarbijakaitse ja Tehnilise Järelevalve Ameti läbi viidav energiamärgiste kontroll hõlmab:
 
 - 1) hoone energiamärgise andmise aluseks olnud sisendandmete ja märgisele kantud tulemuste kehtivuse kontrolli;
 
-- 2) sisendandmete ja energiamärgisele kantud tulemuste, sealhulgas energiatõhususe parandamiseks esitatud soovituste asjakohasuse kontrolli, või
+- 2) sisendandmete ja energiamärgisele kantud tulemuste ja soovituste asjakohasuse kontrolli;
 
-- 3) hoone energiamärgise andmise aluseks olnud sisendandmete täielikku kontrolli ja märgisele kantud tulemuste, sealhulgas energiavajaduse vähendamiseks esitatud soovituste asjakohasuse täielikku kontrolli, ning võimaluse korral hoone külastust, et kontrollida energiamärgisele kantud andmete ja asjaomase hoone vastavust.
+- 3) hoone energiamärgise andmise aluseks olnud sisendandmete täielikku kontrolli ja märgisele kantud tulemuste ja soovituste asjakohasuse täielikku kontrolli ning võimaluse korral hoone külastust, et kontrollida märgisele kantud andmete ja asjaomase hoone vastavust.
 
 (5) Keskkonnainspektsioon teostab riiklikku järelevalvet ehitiste keskkonna- ja looduskaitselise kasutamise, kiirgusohutuse, puurkaevude või -aukude ja salvkaevude sanitaarkaitsealade ja hooldusalade, ehitisele esitatavate keskkonnakaitse- ja loodusressursside kasutamisega seotud nõuete üle kaitsealal, hoiualal, kaitstava looduse üksikobjekti piiranguvööndis ja püsielupaigas ning ranna või kalda ehituskeeluvööndis.
 

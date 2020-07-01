@@ -44,6 +44,12 @@
 
 (2⁵) Alla 50 kW elektrilise võimsusega tootmisseadmega toodetud elektrienergia eest võib tootja saada käesoleva paragrahvi lõikes 2 nimetatud toetust juhul, kui elektrienergiat toodetakse hiljemalt 2020. aasta 31. detsembril ning asjakohase tootmisseadme rajamiseks ei ole tootja saanud riigilt investeeringutoetust.
 
+(2⁶) Käesoleva paragrahvi lõikes 2⁵ nimetatud toetus on riigiabi komisjoni määruse (EL) nr 651/2014 ELi aluslepingu artiklite 107 ja 108 kohaldamise kohta, millega teatavat liiki abi tunnistatakse siseturuga kokkusobivaks (ELT L 187, 26.06.2014, lk 1–78), artikli 43 tähenduses ning selle andmisel järgitakse samas määruses ja konkurentsiseaduse §-s 34² sätestatut.
+
+(2⁷) Käesoleva paragrahvi lõikes 2⁵ nimetatud toetuse saajal ei tohi toetuse väljamaksmise ajal olla täitmata komisjoni määruse (EL) nr 651/2014 artikli 1 lõike 4 punktis a nimetatud Euroopa Komisjoni korraldust ebaseaduslikuks ja siseturuga kokkusobimatuks tunnistatud riigiabi tagasimaksmise kohta ning ta ei tohi olla raskustes olev ettevõtja sama määruse artikli 2 punkti 18 tähenduses.
+
+(2⁸) Süsteemihaldur esitab riigiabi ja vähese tähtsusega abi registrile andmed käesoleva paragrahvi lõikes 2⁵ nimetatud toetust saanud isikule antud riigiabi kohta vastavalt konkurentsiseaduse § 49² lõikele 3 ning säilitab riigiabi andmisega seotud dokumente 10 aastat käesoleva paragrahvi lõike 2⁵ alusel viimase toetuse andmisest arvates.
+
 (3) Konkurentsiamet võib kooskõlastada tootja taotluse alusel käesoleva paragrahvi lõike 2 punktides 1–3 nimetatud toetuse määrast erineva määra, kui elektrienergia on toodetud tõhusa koostootmise režiimil taastuvast energiaallikast või turbast. Uue toetuse määra kooskõlastamisel esitab Majandus- ja Kommunikatsiooniministeerium Euroopa Komisjonile eraldi riigiabi teatise vastavalt konkurentsiseaduse §-le 34¹. Konkurentsiameti uut kooskõlastatud toetuse määra hakkab põhivõrguettevõtja rakendama pärast Euroopa Komisjoni lubavat otsust.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud toetuse määra kooskõlastamisel võetakse arvesse, et toetus koos elektrienergia turuhinnaga peab võimaldama tootjal:
