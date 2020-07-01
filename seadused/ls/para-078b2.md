@@ -4,7 +4,7 @@
 
 - 1) taotleb tüübikinnituse kehtetuks tunnistamist;
 
-- 2) on tüübikinnituse andmise või tüübikinnitusele vastavuse järelevalve käigus esitanud valeandmeid või võltsinud katsetulemusi;
+- 2) on tüübikinnituse andmise, valmistaja parandusmeetme või piirava meetme kohaldamisel või tüübikinnitusele vastavuse järelevalve või turujärelevalve käigus esitanud valeandmeid või võltsinud katsetulemusi;
 
 - 3) on käesoleva seaduse § 78 lõike 5 alusel kehtestatud nõuete kohaselt või Euroopa Parlamendi ja nõukogu määruse (EL) nr 168/2013 kohaselt kasutuses sõiduki või selle mootori tüübikinnitusele jätkuva vastavuse kontrollimisel võltsinud katsetulemusi;
 

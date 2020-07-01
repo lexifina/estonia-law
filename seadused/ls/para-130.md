@@ -40,7 +40,7 @@
 
 - 5) survegaasi, vedelgaasi või elektri jõul liikuvat sõidukit kasutatakse veoseveol ettevõtte asukohast kuni 50 kilomeetri raadiuses ning sõiduki lubatud suurim täismass koos haagise või poolhaagisega ei ületa 7500 kilogrammi;
 
-- 6) sõidukit kasutatakse ainult õppesõidul juhiloa ja kutsetunnistuse saamise eesmärgil;
+- 6) sõidukit kasutatakse õppesõidul, sõidueksamil või ameti- või täienduskoolituse sõiduõppeks või ameti- või täienduskoolitusest tuleneva eksami sooritamiseks;
 
 - 7) sõidukiks on põllu- või metsamajanduslik traktor, mida kasutatakse põllu- ja metsamajandustöödeks ettevõtte asukohast kuni 100 kilomeetri raadiuses;
 
