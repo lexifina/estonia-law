@@ -14,7 +14,7 @@
 
 - 4) töötamise alustamine – töölepingu alusel tööle asumine ja äriühingu või füüsilisest isikust ettevõtja majandushuvides tasu saamata tööle asumine kuupäeva täpsusega, võlaõigusliku lepingu alusel tööle asumine lepingu jõustumise kuupäeva täpsusega ning avalikus teenistuses ametniku ametikohale asumine kuupäeva täpsusega;
 
-- 5) töötamise peatumine – tööd tegeva isiku viibimine lapsehoolduspuhkusel, aja- ja asendusteenistuses või poolte kokkuleppel antaval tasustamata puhkusel;
+- 5) töötamise peatumine – tööd tegeva isiku viibimine lapsehoolduspuhkusel, isapuhkusel, aja- ja asendusteenistuses või poolte kokkuleppel antaval tasustamata puhkusel;
 
 - 6) töötamise lõpetamine – töölepingu alusel töötamise ja äriühingu või füüsilisest isikust ettevõtja majandushuvides tasu saamata töötamise lõpetamine kuupäeva täpsusega, võlaõigusliku lepingu alusel töötamise lõpetamine lepingu lõppemise kuupäeva täpsusega ja ametniku avalikust teenistusest vabastamine kuupäeva täpsusega ning tööd tegeva isiku maksukohustuse üleminek teise riiki kuupäeva täpsusega.
 
