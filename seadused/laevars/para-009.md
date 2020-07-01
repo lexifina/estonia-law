@@ -1,6 +1,6 @@
-# § 9. Lipudokumendi liigid ja sisu
+# § 9. Lipudokumendi liigid, lipudokumendi sisu ja Eesti riigilipu heiskamine
 
-(1) Lipudokumendid on merelaevatunnistus, liputunnistus, siseveelaevatunnistus, laevapilet ja ajutine liputunnistus.
+(1) Lipudokumendid on merelaevatunnistus, liputunnistus, siseveelaevatunnistus, laevapilet, laevapereta prahitud laeva liputunnistus ja ajutine liputunnistus.
 
 (2) Lipudokument tõendab, et laeval on lubatud kanda Eesti riigilippu.
 

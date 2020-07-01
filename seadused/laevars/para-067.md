@@ -2,7 +2,7 @@
 
 Laevaregistri laevakinnistusregistriosa teisse jakku „Laeva omanik” kantakse:
 
-- 1) laeva omaniku andmed, välismaise laevaomaniku puhul ka esindaja andmed;
+- 1) laeva omaniku andmed;
 
 - 2) kui laev on ühises omandis – omanike nimed, see, kas laev on ühis- või kaasomandis, kaasomandi korral kaasomanike osade suurus;
 

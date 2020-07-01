@@ -44,6 +44,10 @@
 
 (4) Kui residendist juriidilise isiku ja temaga seotud isiku vahel tehtud tehingu hind on erinev nimetatud tehingu turuväärtusest, maksustatakse tulumaksuga summa, mille maksumaksja oleks tuluna saanud, või summa, mille maksumaksja oleks kuluna kandmata jätnud, kui siirdehind oleks vastanud tehingu turuväärtusele.
 
+(4¹) Lõikeid 4 ja 4²‒8 kohaldatakse ka juriidilise isiku koosseisu kuuluvate majandusüksuste vahelistele tehingutele, kui neist vähemalt ühe tulu maksustatakse § 52¹ alusel.
+
+(4²) Vara üleandmise korral juriidilise isiku koosseisu kuuluvast majandusüksusest, mille kasum maksustatakse §-de 49–52 alusel, majandusüksusesse, mille tulu maksustatakse § 52¹ alusel, loetakse vara esimese majandusüksuse ettevõtlusest väljaviiduks ja ettevõtjal tekib maksukohustus vara turuväärtusest lähtuvalt. Maksukohustus tekib täies ulatuses ka juhul, kui varaga tehtavast tegevusest saadud tulule kohaldatakse § 52¹ vaid osaliselt.
+
 (5) Lõiget 4 ei kohaldata siirdehinna ja tehingu turuväärtuse vahele, kui juriidiline isik on sellelt tulumaksu tasunud või sellelt on § 41 kohaselt tulumaks kinni peetud.
 
 (6) Lõikes 4 nimetatud tehingute turuväärtuse määramise meetodid kehtestab valdkonna eest vastutav minister määrusega.

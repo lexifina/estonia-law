@@ -1,3 +1,3 @@
 # § 29. Laeva kutsung
 
-Laeva kutsungi annab laevale raadiotehniliste seadmete registreerimisel Tarbijakaitse ja Tehnilise Järelevalve Amet.
+Laeva kutsung antakse laevale laeva raadioloa väljastamisel.

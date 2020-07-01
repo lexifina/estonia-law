@@ -4,10 +4,12 @@
 
 - 1) allprahtimine on lubatud prahilepinguga;
 
-- 2) allprahtija vastab käesoleva seaduse §-s 1 nimetatud tingimustele;
+- 2) allprahtija vastab käesoleva seaduse § 1 lõikes 1 või § 2 lõigetes 1‒2² nimetatud tingimustele;
 
-- 3) allprahtimine lõpeb enne kui prahtimine;
+- 3) allprahileping lõpeb hiljemalt prahilepingu lõppemisel;
 
-- 4) allprahtimine kantakse laevapereta prahitud laevade registrisse.
+- 4) allprahtimine kantakse esimesse või teise laevapereta prahitud laevade registrisse.
 
 (2) Allprahilepingu lõppemisel peab allprahtija tagastama lipudokumendi prahtijale.
+
+(3) Käesolevas seaduses sätestatut kohaldatakse ka järgnevate allprahtimiste korral.

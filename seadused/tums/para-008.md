@@ -23,3 +23,5 @@
 (2) Seotud isikute vahelise tehingu hinna (edaspidi siirdehind) erinevus omavahel mitteseotud isikute vaheliste sarnaste tehingute väärtusest (edaspidi tehingu turuväärtus) maksustatakse § 14, 50 või 53 alusel, kui tegemist ei ole erisoodustusega (§ 48).
 
 (3) Lõike 2 kohaldamisel käsitatakse seotud isikutena ka mitteresidenti ja tema Eestis asuvat püsivat tegevuskohta ning Eesti residenti ja tema välisriigis asuvat püsivat tegevuskohta.
+
+(4) Lõike 2 kohaldamisel käsitatakse seotud isikute vaheliste tehingutena ka tehinguid juriidilise isiku koosseisu kuuluvate majandusüksuste vahel, kui neist vähemalt ühe tulu maksustatakse § 52¹ alusel.

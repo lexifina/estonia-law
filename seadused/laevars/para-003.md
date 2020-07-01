@@ -1,5 +1,5 @@
 # § 3. Eesti laeva kapten
 
-(1) Merelaeval, mille kohta on väljastatud lipudokument, võib kapteniks olla ainult Eesti kodanik või Euroopa Liidu liikmesriigi või Euroopa Majanduspiirkonna lepingu osalisriigi kodanik.
+(1) Eesti riigilippu kandva kohalikku rannasõitu või Eesti sadamast regulaarreise tegeva merelaeva kapteniks võib olla ainult Eesti kodanik või lepinguriigi kodanik.
 
-(2) Merelaeval, mille kohta on väljastatud lipudokument, võib kapteniks olla ka käesoleva paragrahvi lõikes 1 nimetamata riigi kodanik, kui see riik annab Eesti kodanikele riikidevahelise lepinguga samasuguse õiguse.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud Eesti riigilippu kandva merelaeva kapteniks võib olla ka lõikes 1 nimetamata riigi kodanik, kui see riik annab Eesti kodanikele riikidevahelise lepinguga samasuguse õiguse.

@@ -1,3 +1,7 @@
-# § 93. Laevapereta prahitud laevade registrisse kantavad andmed
+# § 93. Esimesse ja teise laevapereta prahitud laevade registrisse kantavad andmed ning laevatoimikusse võetavad dokumendid
 
-Laevapereta prahitud laevade registrisse kantakse käesoleva seaduse § 92 lõike 1 punktides 1 kuni 7 nimetatud andmed, kutsungsignaal, kui see on antud, ning laeva omaniku ja prahtija nimi, isikukood või selle puudumisel sünniaeg, juriidilise isiku puhul registrikood või registreerimisnumber, kui isik kuulub registrisse kandmisele ning elu- või asukoht.
+(1) Esimesse ja teise laevapereta prahitud laevade registrisse kantakse laeva ja laeva omaniku, laeva prahtija ning vastutava isiku andmed.
+
+(2) Laevapereta prahitud laeva laevatoimikusse võetakse dokumendid või nende koopiad, mis on registrikande aluseks või millele kandes viidatakse, ja muud laeva registreerimisega seotud dokumendid ning kirjavahetus või nende koopiad, samuti kehtetud lipudokumendid.
+
+(3) Esimesse ja teise laevapereta prahitud laevade registrisse kantavad andmed ning laevapereta prahitud laeva laevatoimikusse võetavad dokumendid sätestatakse esimese ja teise laevapereta prahitud laevade registri põhimääruses.

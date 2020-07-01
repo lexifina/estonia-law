@@ -14,7 +14,9 @@
 
 - 6) Rahvusvahelise Mereorganisatsiooni (IMO) registrinumber, kui see nähtub mõõdukirjast või muust vastavast dokumendist, ametliku mõõtmise tulemus ja masinate võimsus;
 
-- 7) omaniku või kaasomanike andmed ja kaasomandi osade suurus, käesoleva seaduse §-s 4¹ nimetatud juhul ka omaniku esindaja andmed (esitatud andmed, sealhulgas käesoleva seaduse §-s 4¹ nimetatud esindaja korral tema volitusi ja vastavust Eestis reederile kehtestatud nõuetele tõendavad andmed ning nõusolek esindajaks asumise kohta, tuleb tõendada, riigi puhul ka andmed riigivara valitseja ja volitatud asutuse kohta, kui viimane on määratud);
+- 7) omaniku või ühiste omanike andmed ja ühise omandi osade suurus ning riigi laeva puhul andmed riigivara valitseja ja volitatud asutuse kohta, kui viimane on määratud;
+
+- 7¹) vastutava isiku olemasolul tema andmed ja kontaktandmed, vastutava isiku volitust tõendav dokument koos käesoleva seaduse § 4² lõikes 2 nimetatud tunnistuse numbri või kinnitusega, kirjalik kinnitus isiku Eestis tegevuskoha omamise kohta, välja arvatud juhul, kui merelaeva omanikul, sealhulgas ühisel omanikul, on Eestis tegevuskoht, ja vastutava isiku digitaalallkirjastatud või notariaalselt kinnitatud nõusolek tema kandmiseks laevakinnistusraamatusse vastutava isikuna, välja arvatud juhul, kui vastutava isiku ülesandeid täidab laeva omanik ise;
 
 - 8) omandi saamise õiguslik alus, mis tuleb tõendada;
 

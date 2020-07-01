@@ -1,13 +1,15 @@
 # § 25. Laeva nimi
 
-(1) Laeval peab olema nimi või muu tähis. Nime annab laeva omanik. Laeva nimi peab selgelt erinema teiste Eestis registreeritud laevade nimedest. Laeva nimi ei või olla vastuolus heade kommetega.
+(1) Laeval peab olema nimi. Nime annab laevale laeva omanik või prahtija. Laeva nimi peab selgelt erinema Eestis registreeritud teiste laevade nimedest, välja arvatud juhul, kui laev kantakse Eesti laevapereta prahitud laevade registrisse ja kui prahtija esitab kirjalikku taasesitamist võimaldavas vormis kinnituse, et laeva algregistririik või prahtimisleping ei võimalda laeva nime muuta. Laeva nimi ei või olla vastuolus heade kommetega.
 
 (2) Laeva nimes ei tohi kasutada sõna „Eesti” ega selle võõrkeelseid vasteid. Laeva nimi peab olema kirjutatud eesti-ladina tähestikus.
 
 (3) Laeva registreerija võib laeva registrissekandmisest motiveeritult keelduda, kui laeva nimi ei vasta seaduse nõuetele. Keeldumise korral antakse laeva omanikule tähtaeg laeva nime kooskõlla viimiseks seaduse nõuetega.
 
-(4) Laeva nime võib muuta, kui laev läheb vähemalt pooles osas üle uuele omanikule või kui ilmnevad muud kaalukad põhjused. Loa laeva nime muutmiseks annab laeva registreerija.
+(4) [Kehtetu]
 
 (5) Laeva nimi kantakse laevale valdkonna eest vastutava ministri kinnitatud korras.
 
-(6) Eestis registreeritud laevanimede nimekirja peab Veeteede Amet, kellega laevaomanik või laevapereta prahtija kooskõlastab laevale antava või muudetava nime. Veeteede Amet ei kooskõlasta nime, mis ei erine selgelt varem registreeritud nimest.
+(6) Eestis registreeritud laevanimede nimekirja peab Veeteede Amet. Laeva omanik või prahtija kooskõlastab Veeteede Ametiga laevale antava või muudetava nime. Veeteede Amet ei kooskõlasta laeva nime, mis ei vasta käesoleva paragrahvi lõikes 1 nimetatud tingimustele.
+
+(7) Laeva omanik või prahtija võib esitada Veeteede Ametile avalduse laeva nime enda nimel hoidmiseks, kui ta soovib laeva selle nimega Eesti laevaregistris registreerida. Laeva nimi tuleb enne kooskõlastada Veeteede Ametiga. Laeva nime hoitakse laeva omaniku või prahtija nimel kolm aastat nime kooskõlastamise päevast arvates. Veeteede Amet väljastab sellekohase tunnistuse. Enne laeva nime hoidmise ja sellekohase tunnistuse väljastamise avalduse esitamist peab laeva omanik või prahtija tasuma Veeteede Ametile 250 eurot.

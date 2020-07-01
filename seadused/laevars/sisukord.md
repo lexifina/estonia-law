@@ -26,9 +26,9 @@
 
   - 4. jagu Laevakinnistusraamatu sisu
 
-- 8. peatükk
+- 8. peatükk VÄIKELAEVAREGISTER
 
-- 9. peatükk LAEVAPERETA PRAHITUD LAEVADE REGISTER
+- 9. peatükk ESIMENE JA TEINE LAEVAPERETA PRAHITUD LAEVADE REGISTER
 
 2¹. osa VASTUTUS
 
