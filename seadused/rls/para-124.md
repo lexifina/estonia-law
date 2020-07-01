@@ -1,9 +1,11 @@
-# § 124. Keskkonnakompleksloa taotluse läbivaatamine
+# § 124. Keskkonnakompleksloa andmise ja muutmise taotluse läbivaatamine
 
-Keskkonnakompleksloa esmataotluse läbivaatamise eest tasutakse riigilõivu järgmiselt:
+(1) Keskkonnakompleksloa taotluse läbivaatamise eest tasutakse riigilõivu:
 
-- 1) 1030 eurot, kui taotleja on samal ajal A-kategooria suurõnnetuse ohuga ettevõte kemikaaliseaduse tähenduses;
+- 1) 1640 eurot, kui taotleja on samal ajal A-kategooria suurõnnetuse ohuga ettevõte kemikaaliseaduse tähenduses;
 
-- 2) 900 eurot, kui taotleja on samal ajal B-kategooria suurõnnetuse ohuga ettevõte kemikaaliseaduse tähenduses;
+- 2) 1520 eurot, kui taotleja on samal ajal B-kategooria suurõnnetuse ohuga ettevõte kemikaaliseaduse tähenduses;
 
-- 3) käesoleva paragrahvi punktides 1 ja 2 nimetamata juhul 700 eurot.
+- 3) käesoleva paragrahvi punktides 1 ja 2 nimetamata juhul 1240 eurot.
+
+(2) Keskkonnakompleksloa muutmise taotluse läbivaatamise eest tasutakse riigilõivu 620 eurot.
