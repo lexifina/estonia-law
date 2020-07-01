@@ -1,3 +1,3 @@
-# § 15.
+# § 15. Töölepingute kollektiivne ülesütlemine
 
-–
+[Kehtetu]
