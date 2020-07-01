@@ -4,7 +4,7 @@
 
 - 1) välismaalase suhtes esineb viibimisaja ennetähtaegse lõpetamise aluseks olev asjaolu;
 
-- 2) viibimisaja pikendamise taotlus ei ole esitatud tähtaegselt;
+- 2) viibimisaja pikendamise taotlus ei ole esitatud tähtaegselt ja selle tähtaega ei ennistata;
 
 - 3) viibimisaja pikendamise taotlemisel on esitatud valeandmeid menetluses tähtsust omavate asjaolude kohta või võltsitud dokumente;
 

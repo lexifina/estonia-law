@@ -8,7 +8,7 @@
 
 - 3) viisa andmise otsustamisel kooskõlastuse andmise korra ja tähtajad;
 
-- 4) viisa taotlemiseks ja omamiseks nõutavate kulude kandmiseks piisavate rahaliste vahendite määra ja tervisekindlustuslepingu kindlustussumma määra;
+- 4) viisa taotlemiseks ja omamiseks nõutavate kulude kandmiseks piisavate rahaliste vahendite määra;
 
 - 5) viisa andmist või viibimisaja pikendamist taotleva välismaalase daktüloskopeerimise korra;
 
@@ -28,7 +28,7 @@
 
 (3) Valdkonna eest vastutav minister kehtestab määrusega:
 
-- 1) viibimisaja pikendamise taotluse vormi ja selle täitmise nõuded ning taotluse esitamise tähtajad;
+- 1) viibimisaja pikendamise taotluse esitamise tähtajad;
 
 - 2) viisa andmise kooskõlastamiseks pädevate asutuste loetelu;
 
@@ -40,4 +40,6 @@
 
 (4) Valdkonna eest vastutav minister võib kehtestada määrusega Schengeni konventsiooni liikmesriigi pädeva asutuse poolt antud ühtse viisa alase teabevahetuse korraldamiseks pädevate asutuste loetelu.
 
-(5) Valdkonna eest vastutav minister kehtestab määrusega pikaajalise viisa taotluse vormi ja täitmise nõuded ning taotluse esitamise tähtajad.
+(5) Pikaajalise viisa taotluse esitamise tähtajad kehtestab valdkonna eest vastutav minister määrusega.
+
+(6) Valdkonna eest vastutav minister võib kehtestada määrusega asukohast sõltumatu töötaja määratlusele vastavuse hindamise tingimused ja korra, selleks esitatavate andmete ja tõendite loetelu ning nende esitamise nõuded.

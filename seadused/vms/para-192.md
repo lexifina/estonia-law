@@ -8,7 +8,7 @@
 
 - 3) välismaalasel on piisavad rahalised vahendid ettevõtluseks Eestis.
 
-(2) Välismaalasel, kellel on osalus äriühingus, peab olema vähemalt 65 000 eurot kapitali, mis on investeeritud äritegevusse Eestis.
+(2) Välismaalasel, kellel on osalus äriühingus, peab olema vähemalt 65 000 eurot investeeritud Eesti äriühingu osakapitali, mille eest on soetatud ja Eestis põhivarana arvele võetud kinnisvara, masinaid või seadmeid.
 
 (2¹) Käesoleva paragrahvi lõikes 2 nimetatud investeeringu suuruse nõuet ei kohaldata järgmistel juhtudel:
 
@@ -20,7 +20,7 @@
 
 (3¹) Käesoleva paragrahvi lõikes 3 nimetatud investeeringu suuruse nõuet ei kohaldata iduettevõttele.
 
-(4) Ettevõtluseks tähtajalise elamisloa andmise ja pikendamise tingimusena loetakse investeeritud kapitali hulka ettevõtte omakapital, allutatud laen ja arvele võetud põhivara suurus.
+(4) [Kehtetu]
 
 (5) Välismaalane peab esitama äriplaani kirjelduse, mille põhjal on võimalik hinnata, et talle elamisloa andmine vastab ettevõtluseks antava elamisloa andmise eesmärgile, ning tõendama lisaks teistele menetluses tähtsust omavatele asjaoludele, et tema suhtes ei esine asjaolusid, mis välistaksid tema nimetamist juhtorgani liikmeks, prokuristiks või olulise osaluse omandamist või keelaks olla tegelik kasusaaja.
 

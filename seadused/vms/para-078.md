@@ -20,4 +20,8 @@
 
 - 8) välismaalane on esitanud selleks taotluse;
 
-- 9) välismaalase Eestis viibimise peamine eesmärk on töötamine ja tema tööleping või muu leping või tegevus, mille puhul võib eeldada tulu või muu varalise hüve saamist, lõpeb või on lõppenud.
+- 9) välismaalase Eestis viibimise peamine eesmärk on töötamine ja tema tööleping või muu leping või tegevus, mille puhul võib eeldada tulu või muu varalise hüve saamist, lõpeb või on lõppenud;
+
+- 10) on põhjendatud alus kahelda selle tööandja, õppeasutuse, praktika võimaldaja või muu isiku usaldusväärsuses, kelle juurde välismaalane tuleb;
+
+- 11) esineb viisa andmisest või viisaga määratud viibimisaja pikendamisest keeldumise aluseks olev asjaolu.

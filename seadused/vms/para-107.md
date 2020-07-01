@@ -1,4 +1,4 @@
-# § 107. Välismaalasele makstava töötasu suurus
+# § 107. Makstavale töötasule esitatavad nõuded
 
 (1) Tööandja on kohustatud maksma välismaalasele, kelle lühiajaline Eestis töötamine on registreeritud, tasu, mille suurus on vähemalt võrdne Statistikaameti viimati avaldatud Eesti aasta keskmise brutokuupalgaga.
 
@@ -39,5 +39,7 @@
 (2¹) [Kehtetu]
 
 (3) Välismaalasele makstava tasu suurus peab kuni lühiajalise töötamise lõpuni vastama lühiajalise töötamise registreerimise taotlemise ajal Statistikaameti viimati avaldatud andmetele.
+
+(3¹) Erisusena käesoleva paragrahvi lõikes 1 sätestatust võib välismaalasele, kelle lühiajaline töötamine on käesoleva seaduse § 106 lõike 13 alusel registreeritud ettevõtjasiseselt üleviidud töötaja töötamisena, maksta käesolevas seaduses sätestatud töötasu ka väljaspool Euroopa Liidu liikmesriiki paiknev äriühing, kellega välismaalasel on sõlmitud tööleping.
 
 (4) Maksu- ja Tolliamet esitab Politsei- ja Piirivalveameti päringu peale andmed välismaalasele makstud tasu kohta.

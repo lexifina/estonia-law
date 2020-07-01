@@ -12,6 +12,6 @@
 
 - 5) vabatahtlikuks teenistuseks Haridus- ja Teadusministeeriumi tunnustatud noorteprojekti või -programmi raames;
 
-- 6) õppimiseks välislepingu alusel asutatud õppeasutuses.
+- 6) õppimiseks välislepingu alusel asutatud õppeasutuses või Välisministeeriumi toetatud koolitusasutuses.
 
 (2) Tähtajaline elamisluba õppimiseks antakse käesoleva paragrahvi lõikes 1 nimetatud õppeasutuse õppekava täiskoormusega läbimiseks kõrgharidusseaduse § 14 tähenduses.

@@ -12,4 +12,6 @@
 
 - 4) tööandja või kasutajaettevõtja või vastuvõttev üksus ei ole täitnud seaduses sätestatud teavitamiskohustust;
 
+- 4¹) algatatud on tööandja või kasutajaettevõtja likvideerimine, kohus on võtnud tööandja või kasutajaettevõtja suhtes esitatud pankrotiavalduse menetlusse ja otsustanud ajutise halduri nimetamise, välja on kuulutatud tööandja või kasutajaettevõtja pankrot, tööandja või kasutajaettevõtja suhtes esitatud pankrotiavalduse menetlus lõpeb raugemisega pankrotti välja kuulutamata või tööandjal või kasutajaettevõtjal puudub tegelik majandustegevus;
+
 - 5) muul põhjusel on põhjendatult alust kahelda tööandja või kasutajaettevõtja või vastuvõtva üksuse usaldusväärsuses.

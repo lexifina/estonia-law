@@ -4,7 +4,7 @@ Viibimisaja pikendamisest keeldutakse, kui:
 
 - 1) välismaalase suhtes esineb viisa andmisest keeldumise aluseks olev asjaolu;
 
-- 2) viibimisaja pikendamise taotlus ei ole esitatud tähtaegselt;
+- 2) [Kehtetu]
 
 - 3) viibimisaja pikendamise taotlemisel on esitatud valeandmeid menetluses tähtsust omavate asjaolude kohta või võltsitud dokumente;
 
