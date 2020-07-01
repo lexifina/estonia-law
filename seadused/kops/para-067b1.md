@@ -1,4 +1,4 @@
-# § 67¹. Maksete tasumise kohustuse ajutine peatamine ja vähendamine
+# § 67¹. Maksete tasumise kohustuse ajutine peatamine ja vähendamine aastatel 2009–2011
 
 (1) 2009. aasta 1. juunist kuni 2010. aasta 31. detsembrini makstud käesoleva seaduse § 7 lõikes 1 nimetatud tasudelt makset ega käesoleva seaduse §-s 10 sätestatud täiendavat sissemakset ei tasuta.
 
