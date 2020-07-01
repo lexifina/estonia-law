@@ -4,6 +4,8 @@
 
 - 1) töötajale rahas makstud töötasult ja muudelt tasudelt;
 
+- 1¹) laevapere liikmele, kes töötab Eesti riigilippu kandval laeval või kellele kohaldatakse Eesti õigust vastavalt Euroopa Parlamendi ja nõukogu määrusele (EÜ) nr 883/2004 sotsiaalkindlustussüsteemide koordineerimise kohta (ELT L 166, 30.04.2004, lk 1–123) või Eesti Vabariigi sõlmitud sotsiaalkindlustusalast välislepingut, makstud töötasult ja muudelt tasudelt;
+
 - 2) [Kehtetu]
 
 - 3) ametnikule makstud palgalt ja muudelt tasudelt. Ametnik käesoleva seaduse tähenduses on ka avaliku teenistuse seaduse § 2 lõikes 3 nimetatud isik;
@@ -56,7 +58,9 @@
 
 - 6) töötaja või ametniku puhul, kes saab pensioni Eesti riigilt või tulenevalt sotsiaalkindlustuslepingust või sotsiaalkindlustussüsteemide koordineerimise alasest Euroopa Liidu õigusaktist (edaspidi riikliku pensioni saaja) või kellel vastavalt töövõimetoetuse seadusele on tuvastatud osaline või puuduv töövõime (edaspidi osalise või puuduva töövõimega isik);
 
-- 7) kohaliku omavalitsuse volikogu liikme puhul.
+- 7) kohaliku omavalitsuse volikogu liikme puhul;
+
+- 8) laevapere liikme puhul kuni 750 eurolt iga töötatud kuu kohta, kui tasu on saadud töötamise eest tulumaksuseaduse § 13 lõikes 5 või 6 nimetatud tingimustele vastaval laeval. Laevapere liikme töösuhte algamise või lõppemise kuul või töölepingu seaduse §-s 19 nimetatud juhul arvutatakse tasu proportsionaalselt töötatud päevade arvule.
 
 (5) Füüsilisest isikust ettevõtja maksab sotsiaalmaksu aastas vähemalt käesoleva seaduse §-s 2¹ nimetatud kuumäära 12-kordselt summalt, välja arvatud järgmistel juhtudel:
 
