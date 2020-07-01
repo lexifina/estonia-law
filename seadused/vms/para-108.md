@@ -26,7 +26,7 @@
 
 - 2) tööandjal või kasutajaettevõtjal on maksuvõlgnevusi ja need ei ole ajatatud;
 
-- 3) tööandja või kasutajaettevõtja suhtes on algatatud pankrotimenetlus või likvideerimine, välja on kuulutatud ettevõtte pankrot või tööandjal või kasutajaettevõtjal puudub tegelik majandustegevus;
+- 3) algatatud on tööandja või kasutajaettevõtja likvideerimine, kohus on võtnud tööandja või kasutajaettevõtja suhtes esitatud pankrotiavalduse menetlusse ja otsustanud ajutise halduri nimetamise, välja on kuulutatud tööandja või kasutajaettevõtja pankrot, tööandja või kasutajaettevõtja suhtes esitatud pankrotiavalduse menetlus lõpeb raugemisega pankrotti välja kuulutamata või tööandjal või kasutajaettevõtjal puudub tegelik majandustegevus;
 
 - 4) juriidilisest isikust tööandja või kasutajaettevõtja juhtorgani liikme, täisühingu osaniku või usaldusühingu täisosaniku või füüsilisest isikust tööandja või kasutajaettevõtja suhtes on kehtestatud ärikeeld;
 

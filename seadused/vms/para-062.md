@@ -6,14 +6,10 @@
 
 - 1) tal on kehtiv reisidokument;
 
-- 2) on tõendatud tema kavandatava Eestis viibimise eesmärk ja põhjus ning need on kooskõlas välismaalase Eestis ajutist viibimist reguleerivates õigusaktides sätestatuga;
+- 2) tema Eesti pikaajalise viisa taotlemise eesmärk on põhjendatud;
 
-- 3) on tõendatud, et tema majutus- ja viibimiskulud on Eestis viibimise ajal kaetud;
+- 3) tal on piisavad rahalised vahendid, et katta majutus- ja viibimiskulud Eestis viibimise ajal ning pöörduda tagasi oma päritoluriiki või transiidiriiki;
 
-- 4) ta tõendab kavatsust lahkuda Eestist hiljemalt viibimisaja lõppemisel;
-
-- 5) on tõendatud, et tema kulud tagasipöördumiseks oma päritolumaale või Eestist lahkumiseks mõnda teise riiki, kuhu tal on õiguslik alus siseneda, on kaetud, ja
-
-- 6) tal on kehtiv tervisekindlustusleping, mis tagab tema haigusest või vigastusest tingitud ravikulude tasumise viisa kehtivusajal, mitmekordse viisa puhul esimese kavandatud viibimisaja lõppemiseni.
+- 4) tal on kehtiv tervisekindlustusleping, mis tagab tema haigusest või vigastusest tingitud ravikulude tasumise viisa kehtivusajal, mitmekordse viisa puhul esimese kavandatud viibimisaja lõppemiseni.
 
 (3) Tervisekindlustuslepingut ei pea pikaajalise viisa puhul olema, kui välismaalane on ravikindlustuse seaduse kohaselt kohustusliku ravikindlustusega kindlustatud isik või välismaalase ravikulud tasub muu riik või rahvusvaheline organisatsioon või välislepingus sätestatud juhul.

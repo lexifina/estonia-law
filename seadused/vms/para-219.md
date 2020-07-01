@@ -1,6 +1,6 @@
 # § 219. Tähtajalise elamisloa taotluse läbi vaatamata jätmine
 
-Tähtajalise elamisloa taotlus loetakse ilmselgelt põhjendamatuks ja see jäetakse läbi vaatamata, kui:
+(1) Tähtajalise elamisloa taotlus loetakse ilmselgelt põhjendamatuks ja see jäetakse läbi vaatamata, kui:
 
 - 1) välismaalasele on keeldutud käesoleva seaduse alusel elamisluba andmast ja välismaalane ei ole esitanud uusi olulisi tõendeid asjaolude kohta, mis ei olnud välismaalasele eelmise taotluse menetlemise ajal teada;
 
@@ -13,3 +13,5 @@ Tähtajalise elamisloa taotlus loetakse ilmselgelt põhjendamatuks ja see jäeta
 - 5) ilmneb haldusmenetluse seaduses sätestatud taotluse läbivaatamata jätmise alus või
 
 - 6) välismaalase puhul ei ole nõutav tähtajalise elamisloa olemasolu Eestis.
+
+(2) Tähtajalise elamisloa taotluse võib jätta läbi vaatamata, kui Politsei- ja Piirivalveamet on käesoleva seaduse § 40² lõike 1 alusel andnud hinnangu välismaalase kutsuja ebausaldusväärsuse kohta.

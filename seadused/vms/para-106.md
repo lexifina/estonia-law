@@ -44,7 +44,7 @@
 
 (7) Välismaalase lühiajalise Eestis töötamise võib registreerida ka juhul, kui tegemist on renditööga kasutajaettevõtja juures töölepingu seaduse § 6 lõike 5 tähenduses, välja arvatud käesoleva paragrahvi lõikes 13 nimetatud alusel.
 
-(8) Renditöö võib registreerida lühiajalise töötamisena, kui Eestis registreeritud tööandja tegutseb renditöö vahendajana ning tööandjal on deposiidis vahendid vähemalt kümne protsendi ulatuses töötasufondist.
+(8) Renditöö võib registreerida lühiajalise töötamisena, kui Eestis registreeritud tööandja tegutseb renditöö vahendajana ning tööandjal on deposiidis vahendid vähemalt kümne protsendi ulatuses välismaalase töötasufondist.
 
 (9) Deposiidikonto peab olema avatud Eestis registreeritud krediidiasutuses krediidiasutuste seaduse tähenduses ning deposiidis peab olema vahendeid käesoleva paragrahvi lõikes 8 kehtestatud määras kogu lühiajalise töötamise aja jooksul.
 

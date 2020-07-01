@@ -10,6 +10,8 @@
 
 (2) Välismaalasele makstava tasu suurus peab vastama tähtajalise elamisloa taotluse menetlusse võtmise hetkel Statistikaameti poolt viimati avaldatud andmetele ning seda korrigeeritakse tähtajalise elamisloa pikendamisel või uue esmase tähtajalise elamisloa taotlemisel.
 
+(2¹) Erisusena käesoleva paragrahvi lõikes 1 sätestatust võib välismaalasele, kellele on antud elamisluba töötamiseks ettevõtjasiseselt üleviidud töötajana käesoleva seaduse § 190¹⁴ alusel, maksta käesolevas seaduses sätestatud töötasu ka väljaspool Euroopa Liidu liikmesriiki paiknev äriühing, kellega välismaalasel on sõlmitud tööleping.
+
 (3) Maksu- ja Tolliamet esitab Politsei- ja Piirivalveameti päringu peale andmed välismaalasele makstud tasu kohta.
 
 (4) Tähtajalise elamisloa töötamiseks andmise korral peab välismaalase töötasu võimaldama tema toimetulekut Eestis.

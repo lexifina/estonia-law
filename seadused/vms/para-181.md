@@ -36,7 +36,9 @@
 
 - 3) tippspetsialistina, kui välismaalasel on selleks erialane ettevalmistus.
 
-- 4) töötamiseks käesoleva paragrahvi lõike 8 alusel antud Vabariigi Valitsuse korralduses nimetatud valdkonnas.
+- 4) töötamiseks käesoleva paragrahvi lõike 8 alusel antud Vabariigi Valitsuse korralduses nimetatud valdkonnas;
+
+- 5) töötamiseks ettevõtjasiseselt üleviidud töötajana käesoleva seaduse § 190¹⁴ alusel.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud Eestis registrisse kantud eraõigusliku juriidilise isiku juhtimis- või järelevalvefunktsiooni täitmise eesmärgil võib anda tähtajalise elamisloa töötamiseks täisühingu ja usaldusühingu osanikule, osaühingu, aktsiaseltsi, sihtasutuse ja tulundusühingu juhatuse või nõukogu liikmele, mittetulundusühingu juhatuse liikmele, prokuristile, likvideerijale, pankrotihaldurile, audiitorile, revidendile, revisjonikomisjoni liikmele ja välismaa äriühingu filiaali juhatajale.
 
