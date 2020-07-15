@@ -12,7 +12,7 @@
 
 - 4) sihtasutus, mille üheks asutajaks on riik või mille asutajatest rohkem kui pool on käesoleva lõike punktis 2 või 3 nimetatud hankijad või mille nõukogu liikmetest rohkem kui poole määravad punktides 1–3 nimetatud hankijad;
 
-- 5) eraõiguslik juriidiline isik, mida põhiliselt rahastavad või mille juhtimis- või järelevalveorgani liikmetest rohkem kui poole määravad või mille juhtimist muul viisil kontrollivad koos või eraldi käesoleva lõike punktides 1–3 nimetatud hankijad või mõne muu Euroopa Majanduspiirkonna lepinguriigi vastavad isikud ja mis on asutatud eesmärgiga täita põhi- või kõrvaltegevusena ülesannet avalikes huvides, millel ei ole tööstuslikku ega ärilist iseloomu.
+- 5) eraõiguslik juriidiline isik, mis on asutatud eesmärgiga täita põhi- või kõrvaltegevusena ülesannet avalikes huvides, millel ei ole tööstuslikku ega ärilist iseloomu ja mida põhiliselt rahastavad või mille juhtimis- või järelevalveorgani liikmetest rohkem kui poole määravad või mille juhtimist muul viisil kontrollivad koos või eraldi käesoleva lõike punktides 1–4 nimetatud hankijad või mõne muu Euroopa Majanduspiirkonna lepinguriigi hankijad või teised käesolevas punktis nimetatud tunnustele vastavad eraõiguslikud juriidilised isikud.
 
 (3) Võrgustikusektori hankija on tegutsemisel võrgustikusektoris:
 

@@ -1,6 +1,16 @@
 # § 45. Teabevahetus
 
-(1) Kogu riigihankega seotud teabevahetus hankija ja ettevõtja vahel, sealhulgas riigihanke alusdokumentide kättesaadavaks tegemine ning pakkumuse, taotluse ja selgituste esitamine, toimub elektrooniliselt, kui käesolevas seaduses ei ole sätestatud teisiti.
+(1) Kui käesolevas seaduses ei ole sätestatud teisiti, toimub kogu riigihankega seotud teabevahetus hankija ja ettevõtja vahel, sealhulgas riigihanke alusdokumentide kättesaadavaks tegemine ning pakkumuse, taotluse ja selgituste esitamine, elektrooniliselt, kui riigihanke eeldatav maksumus on vähemalt võrdne:
+
+- 1) käesoleva seaduse § 14 lõikes 1 sätestatud lihthanke piirmääraga või
+
+- 2) käesoleva seaduse § 14 lõikes 2 sätestatud vastava riigihanke piirmääraga, kui käesolev seadus selle riigihanke kohta lihthanke piirmäära ei kehtesta.
+
+(1¹) Raamlepingu või dünaamilise hankesüsteemi alusel hankelepingu sõlmimisel kohaldatakse käesoleva paragrahvi lõiget 1 juhul, kui hankelepingu eeldatav maksumus on vähemalt võrdne:
+
+- 1) käesoleva seaduse § 14 lõikes 1 sätestatud lihthanke piirmääraga või
+
+- 2) käesoleva seaduse § 14 lõikes 2 sätestatud vastava riigihanke piirmääraga, kui käesolev seadus selle riigihanke kohta lihthanke piirmäära ei kehtesta.
 
 (2) Teabevahetus ei pea toimuma elektrooniliselt niisuguse teabe osa kohta, mille puhul:
 
@@ -42,6 +52,18 @@
 
 (6) Riigihanke alustamiseks registrile teate esitamisel märgib hankija, kas riigihanke eeldatav maksumus on võrdne rahvusvahelise piirmääraga või ületab seda või kas ta soovib teate vabatahtlikku edastamist Euroopa Liidu Väljaannete Talitusele. Väljakuulutamiseta läbirääkimistega hankemenetluse korral või muul juhul, kui hankija leiab, et riigihanke alustamiseks registrile teate esitamine ei ole käesoleva seaduse alusel nõutav, märgib hankija nimetatud teabe vabatahtlikus teates või hankelepingu sõlmimise teates.
 
-(7) Hankija tagab teabevahetuses andmete tervikluse ning pakkumuse ja taotluse konfidentsiaalsuse. Hankija tutvub pakkumuste või taotluste sisuga alles pärast nende esitamise tähtaja saabumist.
+(7) Hankija tagab teabevahetuses andmete tervikluse ning pakkumuse ja taotluse konfidentsiaalsuse.
+
+(7¹) Hankija tutvub pakkumuste või taotluste sisuga alles pärast nende esitamise tähtpäeva saabumist, kui riigihanke eeldatav maksumus on vähemalt võrdne:
+
+- 1) käesoleva seaduse § 14 lõikes 1 sätestatud lihthanke piirmääraga või
+
+- 2) käesoleva seaduse § 14 lõikes 2 sätestatud vastava riigihanke piirmääraga, kui käesolev seadus selle riigihanke kohta lihthanke piirmäära ei kehtesta.
+
+(7²) Raamlepingu või dünaamilise hankesüsteemi alusel hankelepingu sõlmimisel kohaldatakse käesoleva paragrahvi lõiget 7¹ juhul, kui hankelepingu eeldatav maksumus on vähemalt võrdne:
+
+- 1) käesoleva seaduse § 14 lõikes 1 sätestatud lihthanke piirmääraga või
+
+- 2) käesoleva seaduse § 14 lõikes 2 sätestatud vastava riigihanke piirmääraga, kui käesolev seadus selle riigihanke kohta lihthanke piirmäära ei kehtesta.
 
 (8) Nõuded elektroonilise teabevahetuse seadmele kehtestab valdkonna eest vastutav minister määrusega.
