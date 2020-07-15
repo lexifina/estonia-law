@@ -52,7 +52,13 @@
 
 (6) Kui hankelepingu esemeks on maanteesõiduk, peavad riigihanke alusdokumendid sisaldama tingimusi, mis arvestavad sõiduki kogu kasutusiga hõlmavate energia- ja keskkonnamõjudega.
 
-(7) Täpsemad tingimused maanteesõiduki hankimisel arvessevõetavate sõiduki kogu kasutusiga hõlmavate energia- ja keskkonnamõjude kohta kehtestab valdkonna eest vastutav minister määrusega.
+(6¹) Kui hankelepingu esemeks olevale mööblile, puhastustootele ja -teenusele, kontori IT-seadmele või koopia- ja joonestuspaberile on kehtestatud keskkonnahoidlikud kriteeriumid, peavad riigihanke alusdokumendid sisaldama tingimusi, mis arvestavad kogu kasutusiga hõlmavate energia- ja keskkonnamõjudega.
+
+(7) [Kehtetu]
+
+(7¹) Käesoleva paragrahvi lõigetes 6 ja 6¹ nimetatud keskkonnahoidlikud kriteeriumid ja tingimused kehtestab valdkonna eest vastutav minister määrusega.
+
+(7²) Käesoleva paragrahvi lõikes 7¹ nimetatud määrusega kehtestatakse kriteeriumid ja tingimused, kui neid ei ole kehtestatud energiamajanduse korralduse seaduse alusel.
 
 (8) Kui teabevahetus hankija ja ettevõtja vahel ei toimu elektrooniliselt, peavad riigihanke alusdokumendid sisaldama lisaks käesoleva paragrahvi lõikes 4 sätestatule järgmisi andmeid:
 

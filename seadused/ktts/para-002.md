@@ -20,7 +20,7 @@
 
 - 2) ehitustöö seisneb avaliku otstarbega hoone püstitamises, laiendamises või ümberehitamises;
 
-- 3) ehitustööde hankelepingu või kontsessioonilepingu hind koos käibemaksuga on võrdne riigihangete seaduse § 14 lõike 2 punktis 3 nimetatud ehitustööde riigihanke kolmekordse piirmääraga või ületab seda.
+- 3) ehitustööde hankelepingu või kontsessioonilepingu hind on vähemalt võrdne riigihangete seaduse § 14 lõike 2 punktis 2 nimetatud ehitustööde riigihanke viiekordse piirmääraga.
 
 (2¹) Kunstiteose tellimise kohustust ei ole, kui:
 
@@ -28,7 +28,7 @@
 
 - 2) ehitatakse ehitise tehnosüsteem või selle osa;
 
-- 3) ehitustööde hankelepingu või kontsessioonilepingu hind koos käibemaksuga ilma tehnosüsteemi ehitamise kuludeta on väiksem käesoleva paragrahvi lõike 2 punktis 3 nimetatud piirmäärast või
+- 3) ehitustööde hankelepingu või kontsessioonilepingu hind ilma tehnosüsteemi ehitamise kuludeta on väiksem käesoleva paragrahvi lõike 2 punktis 3 nimetatud piirmäärast või
 
 - 4) ehituse kogumaksumus finantseeritakse välisprojektist või -programmist ja kunstiteose tellimine ei ole abikõlblik;
 

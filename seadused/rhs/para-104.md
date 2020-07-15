@@ -16,7 +16,7 @@
 
 (3) Riigihangetes, mille eeldatav maksumus on võrdne rahvusvahelise piirmääraga või ületab seda, esitatakse hankepass Euroopa Komisjoni kehtestatud standardvormil.
 
-(4) Kui pakkuja või taotleja soovib tõendada enda vastavust majanduslikule ja finantsseisundile esitatud nõuetele teiste ettevõtjate vahendite alusel, peab pakkuja või taotleja esitama hankepassi ka selle isiku kohta, kelle vahenditele ta tugineb.
+(4) Kui pakkuja või taotleja soovib tõendada enda vastavust majanduslikule ja finantsseisundile või tehnilisele ja kutsealasele pädevusele esitatud nõuetele teiste ettevõtjate vahendite alusel, peab pakkuja või taotleja esitama hankepassi ka selle isiku kohta, kelle vahenditele ta tugineb.
 
 (5) Pakkuja või taotleja võib ühes riigihankes esitatud hankepassi teises riigihankes uuesti esitada, kui ta kinnitab, et selles esitatud andmed on õiged.
 

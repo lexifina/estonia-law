@@ -26,7 +26,9 @@
 
 - 2) hankija sätestab pakkumuste esitamiseks mõistliku tähtaja, arvestades hankelepingu eseme keerukust ja pakkumuste esitamiseks vajalikku aega;
 
-- 3) pakkumused esitatakse kirjalikku taasesitamist võimaldavas vormis ja need avatakse pärast käesoleva lõike punktis 2 nimetatud tähtaega;
+- 3) pakkumused esitatakse kirjalikku taasesitamist võimaldavas vormis;
+
+- 3¹) pakkumused avatakse pärast pakkumuste esitamise tähtaega, kui hankelepingu eeldatav maksumus on vähemalt võrdne käesoleva seaduse § 14 lõikes 1 sätestatud lihthanke piirmääraga või lõikes 2 sätestatud vastava riigihanke piirmääraga, kui käesolev seadus selle riigihanke kohta lihthanke piirmäära ei kehtesta;
 
 - 4) hankija sõlmib hankelepingu pakkujaga, kes on riigihanke alusdokumentide tingimuste kohaselt esitanud majanduslikult soodsaima pakkumuse.
 
