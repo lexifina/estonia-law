@@ -1,7 +1,5 @@
-# § 25. Lõhkematerjali ja teenistusrelva kasutamine
+# § 25. Lõhkematerjali käitlemine ja nõuded lõhkamiskohale
 
-(1) Päästeameti päästeametnik võib demineerimistööl plahvatuse või ohtliku aine levitamise tõkestamiseks ja lahingumoona hävitamiseks või demineerimistööalase õppetöö läbiviimisel kanda ja kasutada tulirelva ja lõhkematerjali.
+(1) Päästeameti ametnik võib demineerimistööl plahvatuse või ohtliku aine levitamise tõkestamiseks ja lahingumoona hävitamiseks või demineerimistööalase õppetöö tegemisel käidelda lõhkematerjali.
 
-(2) Päästeameti poolt lõhkematerjali käitlemise korra kehtestab valdkonna eest vastutav minister määrusega.
-
-(3) Lõhkematerjali lõhkamiskohad määrab Vabariigi Valitsus korraldusega.
+(2) Päästeameti poolt lõhkematerjali käitlemise korra ja nõuded lõhkamiskohale kehtestab valdkonna eest vastutav minister määrusega.

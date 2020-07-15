@@ -1,6 +1,6 @@
 # § 24. Teenistus- ja tsiviilrelvade register
 
-(1) Piiratud tsiviilkäibes olevad relvad, kõik relva- ja padrunikollektsiooni kuuluvad relvad ning laskekõlbmatud relvad ja teenistusrelvad kantakse teenistus- ja tsiviilrelvade registrisse, mille eesmärk on koguda ja säilitada teavet Eestisse saabunud ning Eestis asuvate tsiviilkäibes lubatud teenistus- ja tsiviilrelvade, relva- ja padrunikollektsioonide, laskekõlbmatute relvade ning nende omanike ja valdajate kohta, samuti tüübikinnituse saanud relva- ja padrunimudelite ning nende modifikatsioonide kohta.
+(1) Piiratud tsiviilkäibes olevad relvad, kõik relva- ja padrunikollektsiooni kuuluvad relvad, välja arvatud muuseumi relvakollektsiooni kuuluvad relvad, ning laskekõlbmatud relvad ja teenistusrelvad kantakse teenistus- ja tsiviilrelvade registrisse, mille eesmärk on koguda ja säilitada teavet Eestisse saabunud ning Eestis asuvate tsiviilkäibes lubatud teenistus- ja tsiviilrelvade, relva- ja padrunikollektsioonide, laskekõlbmatute relvade ning nende omanike ja valdajate kohta, samuti tüübikinnituse saanud relva- ja padrunimudelite ning nende modifikatsioonide kohta.
 
 (1¹) Teenistus- ja tsiviilrelvade registrisse kantakse käesoleva seaduse §-des 26, 32 ja 34 sätestatud loa taotlemise andmed, mis võimaldavad luba elektrooniliselt menetleda.
 

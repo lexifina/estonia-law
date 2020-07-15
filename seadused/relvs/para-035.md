@@ -34,7 +34,7 @@
 
 (7) Käesoleva paragrahvi lõike 2 punktis 3 ja lõikes 5 sätestatud nõuded ei laiene:
 
-- 1) politseiametnikule, vanglaametnikule ja tegevväelasele, kellel on teenistus- või sõjaväerelva kandmise õigus ja kes vastab politsei-, vangla- või tegevteenistusse asumisel esitatavatele tervisenõuetele;
+- 1) politseiametnikule, vanglaametnikule, demineerija kutsega Päästeameti ametnikule ja tegevväelasele, kellel on teenistus- või sõjaväerelva kandmise õigus ja kes vastab politsei-, vangla-, pääste- või tegevteenistusse asumisel esitatavatele tervisenõuetele;
 
 - 2) abipolitseinikule, kellele on antud abipolitseiniku seaduse §-s 12 sätestatud alusel ja korras tulirelva kandmise õigus ning kes vastab abipolitseinikuks asumisel esitatavatele tervisenõuetele;
 

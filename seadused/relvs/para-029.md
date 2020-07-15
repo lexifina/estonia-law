@@ -8,7 +8,7 @@
 
 (1¹) Rohkem kui kaheksa üksnes turvalisuse tagamise otstarbel soetatud tulirelva omamise korral kohaldatakse nendele relvadele ka käesoleva seaduse § 25 lõikes 7 kollektsioneerimise kohta sätestatut.
 
-(2) Sporditulirelv on rahvusvaheliselt tunnustatud, laskmisega seotud spordiala harrastamiseks ettenähtud tulirelv.
+(2) Sporditulirelv on rahvusvaheliselt tunnustatud, laskmisega seotud spordiala harrastamiseks ettenähtud tulirelv. Sporditulirelva võib isik soetada, omada ja vallata tingimusel, et ta on vastava spordialaga tegeleva laskespordiklubi liige.
 
 (2¹) Pneumo-, külm- ja heitrelva võib isik vastava spordialaga tegelemiseks soetada, omada ja vallata tingimusel, et ta on selle spordialaga tegeleva spordiklubi või muu mittetulundusühingu liige, mille üheks põhikirjaliseks tegevuseks on vastava spordialaga tegelemine.
 
