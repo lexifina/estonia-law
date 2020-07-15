@@ -16,6 +16,8 @@
 
 (3¹) Käesoleva paragrahvi lõigetes 1–3 nimetatud ülesannete täitmisel kasutavad koordineeriv asutus ja pädevad asutused ennekõike siseturu infosüsteemi, mida reguleerib Euroopa Parlamendi ja nõukogu määrus (EL) nr 1024/2012, mis käsitleb siseturu infosüsteemi kaudu tehtavat halduskoostööd ning millega tunnistatakse kehtetuks komisjoni otsus 2008/49/EÜ (ELT L 316, 14.11.2012, lk 1–11) (IMI määrus) (edaspidi siseturu infosüsteem).
 
+(3²) Pädeval asutusel on kohustus käesoleva paragrahvi lõike 3 punktis 3 nimetatud dokumendid esitada taotlejale kahe kuu jooksul alates välisriigi pädeva asutuse nõudmisest.
+
 (4) Tugikeskus on isik, asutus või organ, kes annab koostöös pädevate asutuste ja teiste tugikeskustega taotlejatele, välisriigi tugikeskustele ja vajaduse korral muudele isikutele teavet välisriigi kutsekvalifikatsioonide tunnustamise kohta Eestis, sealhulgas reguleeritud ametikohta või kutseala reguleerivate õigusaktide kohta, ning vajaduse korral aitab taotlejatel kasutada käesoleva seadusega neile antud õigusi. Käesoleva seaduse tähenduses on tugikeskused Haridus- ja Teadusministeerium ning lepingu alusel riigi sihtasutus, mis täidab Eestis akadeemilise tunnustamise infokeskuse (ENIC/NARIC keskus) ülesandeid.
 
 (5) [Kehtetu]

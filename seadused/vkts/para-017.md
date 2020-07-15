@@ -14,6 +14,8 @@
 
 (2²) Kui taotleja on välisriigi pädevale asutusele esitanud Euroopa kutsekaardi taotluse ja välisriigi pädev asutus on selle edastanud Eesti pädevale asutusele, asendab edastatud taotlus käesoleva paragrahvi lõigetes 1 ja 2 nimetatud taotlust ja dokumente.
 
+(2³) Pädeval asutusel on kohustus pöörduda välisriigi pädeva asutuse poole, kui taotlejal ei ole võimalik esitada käesoleva paragrahvi lõike 2 punktis 2 nimetatud dokumente.
+
 (3) Põhjendatud kahtluse korral on pädeval asutusel õigus nõuda välisriigi pädevalt asutuselt kinnitust selles välisriigis välja antud kutsekvalifikatsiooni tõendavate dokumentide õigsuse kohta.
 
 (4) Kui kutsekvalifikatsiooni tõendav dokument kajastab osaliselt või täielikult välisriigis läbitud koolitust, on pädeval asutusel põhjendatud kahtluse korral õigus pöörduda dokumendi väljastanud välisriigi pädeva asutuse poole, et kontrollida, kas:
