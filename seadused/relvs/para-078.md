@@ -2,7 +2,7 @@
 
 (1) Relva laskekõlbmatuks muutmine toimub tulirelva olulise osa mehaanilise töötlemise teel, mille tulemusena relv kaotab lasu sooritamise võime.
 
-(2) Relva võib laskekõlbmatuks muuta relva parandamise või ümbertegemise tegevusluba omav isik ainult käesoleva seaduse §-s 80 nimetatud relva laskekõlbmatuks muutmise loa alusel.
+(2) Tulirelva, sealhulgas käesoleva seaduse § 83³ lõike 1 punktis 1 sätestatud relva ja akustilise relva, võib laskekõlbmatuks muuta relva parandamise või ümbertegemise tegevusluba omav isik ainult §-s 80 nimetatud relva laskekõlbmatuks muutmise loa alusel.
 
 (2¹) Relv muudetakse laskekõlbmatuks Euroopa Komisjoni rakendusmääruse I lisas sätestatu kohaselt.
 

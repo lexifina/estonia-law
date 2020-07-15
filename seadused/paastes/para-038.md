@@ -12,7 +12,7 @@
 
 - 2) siseneda päästetööks valdusesse ja vaadata valdus läbi korrakaitseseaduses ettenähtud alusel ja korras, arvestades käesoleva seaduse §-des 13¹ ja 13² sätestatud erisusi;
 
-- 3) kasutada päästesündmuse käigus vahetut sundi korrakaitseseaduses ettenähtud alusel ja korras, arvestades käesoleva seaduse §-s 24¹ sätestatud erisusi.
+- 3) kasutada päästesündmuse käigus füüsilist jõudu korrakaitseseaduses sätestatud alusel ja korras.
 
 (5) Vabatahtlik päästja võib osaleda iseseisvalt ennetustööl pärast esimese astme väljaõppe läbimist.
 
@@ -24,6 +24,6 @@
 
 - 2) siseneda päästetööks valdusesse ja vaadata valdus läbi korrakaitseseaduses ettenähtud alusel ja korras, arvestades käesoleva seaduse §-des 13¹ ja 13² sätestatud erisusi;
 
-- 3) kasutada päästesündmuse käigus vahetut sundi korrakaitseseaduses ettenähtud alusel ja korras, arvestades käesoleva seaduse §-s 24¹ sätestatud erisusi.
+- 3) kasutada päästesündmuse käigus füüsilist jõudu korrakaitseseaduses sätestatud alusel ja korras.
 
-(8) Nõuded vabatahtliku päästja väljaõppele ning arvestuse sooritamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(8) Vabatahtliku päästja väljaõppe ja arvestuse läbiviimise korra kehtestab valdkonna eest vastutav minister määrusega.

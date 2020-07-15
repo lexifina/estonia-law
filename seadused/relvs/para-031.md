@@ -16,7 +16,9 @@
 
 - 6) tegevusloaga lubatud relvade müügiks, valmistamiseks, hoidmiseks, ümbertegemiseks või parandamiseks;
 
-- 7) ajaloolise või kultuurilise sündmuse etendamiseks.
+- 7) ajaloolise või kultuurilise sündmuse etendamiseks;
+
+- 8) lasketiirus või laskepaigas laenutamiseks.
 
 (2) Käesoleva seadusega juriidilisele isikule antud õigused ja temale pandud kohustused laienevad füüsilisest isikust ettevõtjale ning riigi- ja kohaliku omavalitsuse asutusele.
 

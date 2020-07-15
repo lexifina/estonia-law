@@ -18,7 +18,7 @@
 
 (2) B-klassi relvad on:
 
-- 1) käsitsi ümberlaetav mitmelasuline püstol;
+- 1) poolautomaatne või käsitsi ümberlaetav mitmelasuline püstol;
 
 - 2) kesktulepadrunit kasutav ühelasuline püstol;
 

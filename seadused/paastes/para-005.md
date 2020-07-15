@@ -10,7 +10,9 @@
 
 - 3) järelevalve tuleohutuse seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle ning teistes seadustes tuleohutuse tagamiseks ettenähtud nõuete täitmise üle;
 
-- 4) päästesündmuse ennetamine (edaspidi ennetustöö);
+- 3¹) tulekahju tekkepõhjuse väljaselgitamine Päästeameti määratud juhtudel, lähtudes asutuse strateegilistest eesmärkidest ja ülesannetest;
+
+- 4) ennetustöö;
 
 - 5) [Kehtetu]
 
@@ -24,7 +26,9 @@
 
 (1¹) Häirekeskuse ülesanded on:
 
-- 1) hädaabinumbrile 112 saabunud hädaabikõne või muul viisil saabunud teabe vastuvõtmine ja töötlemine, ohuhinnangu ning väljasõidukorralduse andmine Päästeametile ja kiirabi osutajale päästetööks, demineerimistööks ja kiirabi osutamiseks ning teabe edastamine Politsei- ja Piirivalveametile (edaspidi hädaabiteate menetlemine);
+- 1) hädaabinumbrile 112 saabunud hädaabikõne või muul viisil saabunud teabe vastuvõtmine ja töötlemine, ohu hindamine ning väljasõidukorralduse andmine Päästeametile ja kiirabi osutajale päästetööks, demineerimistööks ja kiirabi osutamiseks ning teabe edastamine Politsei- ja Piirivalveametile (edaspidi hädaabiteate menetlemine);
+
+- 1¹) abi- ja infoteadete menetlemine, sealhulgas kriisiinfo teenuse osutamine riigiasutustele ja kohaliku omavalitsuse üksustele, arvestades Häirekeskuse pädevust ja volitusi;
 
 - 2) muude seadusest ja selle alusel antud õigusaktidest tulenevate ülesannete täitmine.
 

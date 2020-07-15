@@ -83,3 +83,5 @@
 (34) Muuseum, kes ei täida käesoleva paragrahvi lõikes 32 või 33 sätestatud tingimusi, peab tema valduses olevad käesoleva seaduse §-des 19, 20 ja 83³ nimetatud relvad andma üle Politsei- ja Piirivalveametile.
 
 (35) Muuseum peab määrama käesoleva seaduse §-s 27² sätestatud vastutava isiku hiljemalt 2021. aasta 1. märtsil.
+
+(36) Käesoleva seaduse § 78 lõike 2 ja § 87¹ lõike 3 2020. aasta 15. juulil jõustunud redaktsiooni rakendatakse tagasiulatuvalt 2018. aasta 1. juulist.
