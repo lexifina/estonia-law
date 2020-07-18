@@ -1,8 +1,8 @@
 # § 39. Toetuse taotlemise ja andmisega seotud andmete avalikustamine
 
-(1) Enne taotluse rahuldamise või rahuldamata jätmise otsuse jõustumist või investeeringute kava kinnitamist võivad korraldusasutus, rakendusasutus ja rakendusüksus taotlejate ja taotluste kohta avaldada ainult statistilisi ülevaateid, kui käesolevast paragrahvist ei tulene teisiti.
+(1) Enne taotluse rahuldamise või rahuldamata jätmise otsuse jõustumist või investeeringute kava kinnitamist võib taotlejate ja taotluste kohta avaldada ainult statistilisi ülevaateid, kui käesolevast paragrahvist ei tulene teisiti.
 
-(2) Erandina käesoleva paragrahvi lõikest 1 võivad korraldusasutus, rakendusasutus ja rakendusüksus avalikustada, välja arvatud, kui muu seaduse alusel on andmed määratavad piiratud juurdepääsuga teabeks, järgmised andmed:
+(2) Erandina käesoleva paragrahvi lõikest 1 võib avalikustada järgmised andmed, kui need ei ole muu seaduse alusel määratud piiratud juurdepääsuga teabeks:
 
 - 1) avaliku teabe seaduse §-s 5 nimetatud teabevaldaja taotlusega seotud andmed;
 

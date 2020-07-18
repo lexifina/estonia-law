@@ -12,4 +12,4 @@
 
 - 4) täidab muid korraldusasutuse ülesandeid, mis on käesoleva seadusega ja selle alusel antud õigusaktidega pandud rakendusasutusele.
 
-(3) Rakendusasutus esitab korraldusasutusele ja sertifitseerimisasutusele nende ülesannete täitmiseks vajaliku teabe nende nõutud ajaks ja viisil. Põhjendatud juhul ja kui see on teabe saamise eesmärgist tulenevalt võimalik, võib teabe esitamise tähtaega pikendada korraldusasutuse ja sertifitseerimisasutuse nõusolekul.
+(3) Rakendusasutus esitab Rahandusministeeriumile, korraldusasutusele ja sertifitseerimisasutusele nende ülesannete täitmiseks vajaliku teabe nende nõutud ajaks ja viisil. Põhjendatud juhul ja kui see on teabe saamise eesmärgist tulenevalt võimalik, võib teabe esitamise tähtaega pikendada teavet nõudnud asutuse nõusolekul.

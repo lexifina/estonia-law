@@ -10,4 +10,4 @@
 
 (5) Kui toetuse saajal on toetuse andmise tingimuste õigusakti kohaselt kohustus anda riigihanke korraldamine kompetentsikeskusele, sõlmib ta kompetentsikeskusega hanke korraldamise lepingu, juhindudes lepingu sõlmimisel käesoleva seaduse § 27 lõikes 2 nimetatud raamlepingust või -kokkuleppest.
 
-(6) Kui toetuse saaja või partner ei pea järgima riigihangete seadust ja teenuse, asja või ehitustöö eeldatav maksumus on ilma käibemaksuta võrdne 5000 euroga või sellest suurem, peab ta järgima riigihangete seaduse §-s 3 sätestatud põhimõtteid.
+(6) Kui toetuse saaja või partner ei pea järgima riigihangete seadust ja teenuse, asja või ehitustöö eeldatav maksumus on ilma käibemaksuta võrdne 20 000 euroga või sellest suurem, peab ta järgima riigihangete seaduse §-s 3 sätestatud põhimõtteid.
