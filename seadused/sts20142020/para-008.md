@@ -26,4 +26,4 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud lepingu täitmise üle teeb haldusjärelevalvet rakendusasutus.
 
-(5) Rakendusüksus esitab korraldusasutusele, rakendusasutusele ja sertifitseerimisasutusele nende ülesannete täitmiseks vajaliku teabe nende nõutud ajaks ja viisil. Põhjendatud juhul ja kui see on teabe saamise eesmärgist tulenevalt võimalik, võib teabe esitamise tähtaega pikendada korraldusasutuse, rakendusasutuse ja sertifitseerimisasutuse nõusolekul.
+(5) Rakendusüksus esitab Rahandusministeeriumile, korraldusasutusele, rakendusasutusele ja sertifitseerimisasutusele nende ülesannete täitmiseks vajaliku teabe nende nõutud ajaks ja viisil. Põhjendatud juhul ja kui see on teabe saamise eesmärgist tulenevalt võimalik, võib teabe esitamise tähtaega pikendada teavet nõudnud asutuse nõusolekul.

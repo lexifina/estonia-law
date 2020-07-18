@@ -18,4 +18,4 @@
 
 (4) Toetuse andmise tingimuste määruses taotluse rahuldamise ja rahuldamata jätmise ning taotluse rahuldamise otsuse muutmise otsuse tegemisele kohaldatavad nõuded ja tingimused kehtestab Vabariigi Valitsus määrusega.
 
-(5) Kui taotluse rahuldamise otsus on tühine haldusmenetluse seaduse tähenduses või tunnistatakse kehtetuks käesoleva paragrahvi lõike 2 alusel, maksab toetuse saaja saadud toetuse tagasi käesoleva seaduse §-des 48 ja 49 sätestatud tingimustel ja korras.
+(5) Kui taotluse rahuldamise otsus on tühine haldusmenetluse seaduse tähenduses või tunnistatakse kehtetuks käesoleva paragrahvi lõike 3 alusel, maksab toetuse saaja saadud toetuse tagasi käesoleva seaduse §-des 48 ja 49 sätestatud tingimustel ja korras.

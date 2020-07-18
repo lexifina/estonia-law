@@ -36,4 +36,6 @@
 
 (5) Vabariigi Valitsus kehtestab määrusega Euroopa Liidu toetuse ja välisabi tagasinõudmise ning tagasimaksmise tingimused ja korra.
 
+(5¹) Käesoleva paragrahvi lõike 4 alusel kehtestatud määruse alusel antud toetuse suhtes lõike 5 alusel antud määruse kohaselt tehtud tagasinõude otsus on täitedokument täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses. Kui tagasimaksmisele kuuluvat toetust ei maksta tagasi tähtaja jooksul ja seda ei ole võimalik selle aja jooksul tasaarvestada samale isikule väljamaksmisele kuuluva toetusega, võib tagasinõude otsuse teinud asutus anda otsuse sundtäitmisele täitemenetluse seadustikus sätestatud korras.
+
 (6) Vabariigi Valitsus või tema volitatud minister võib määrusega asutada Euroopa Liidu toetuse või välisabi vahendamisega seotud ülesannete täitmiseks andmekogu ja kehtestada selle põhimääruse.
