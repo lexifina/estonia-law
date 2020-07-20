@@ -34,6 +34,10 @@
 
 (9) Krediidiasutus on vaba otsustama, keda teenindada või keda mitte, kui seaduses ei ole sätestatud teisiti.
 
+(9¹) Krediidiasutus peab põhjendama isikule makseteenuse lepingu sõlmimisest keeldumist või lepingu ülesütlemist käesoleva paragrahvi lõikes 2 nimetatud viisil, sealhulgas tuleb isikule anda teavet keeldumist või ülesütlemist puudutava kaebuse esitamise õiguse kohta, välja arvatud juhul, kui keeldumise põhjuste avalikustamine on vastuolus rahapesu ja terrorismi rahastamise tõkestamise seaduses või mõnes muus seaduses sätestatuga, või olukorras, kus info avalikustamine võib kahjustada krediidiasutuse teabevahetust õiguskaitse- ja julgeolekuasutustega või koostööd välisriigi või rahvusvahelise organisatsiooniga.
+
+(9²) Käesoleva paragrahvi lõikes 9¹ nimetatud kohustuse rikkumine ei mõjuta keeldumise või ülesütlemise kehtivust, kuid kahjustatud poolele tuleb hüvitada õigusvastaselt tekitatud kahju.
+
 (10) Krediidiasutus, kes tegeleb e-raha väljastamisega, on kohustatud järgima makseasutuste ja e-raha asutuste seaduse § 6 lõigetes 3, 4 ja 6 ning §-s 63 sätestatut.
 
 (11) [Kehtetu]

@@ -12,7 +12,7 @@
 
 - 5) kõrgemalt juhtkonnalt loa saamine ärisuhte loomiseks või selle jätkamiseks;
 
-- 6) ärisuhte seire tõhustamine, suurendades kohaldatavate kontrollimeetmete arvu ja tihedust ning valides tehingute näitajad, mida täiendavalt kontrollitakse.
+- 6) ärisuhte seire tõhustamine, suurendades kohaldatavate kontrollimeetmete arvu ja tihedust ning valides tehingute näitajad või tehingumustrid, mida täiendavalt kontrollitakse.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule võib kohustatud isik nõuda kliendilt makse tegemist kliendi nimel olevalt kontolt Euroopa Majanduspiirkonna lepinguriigi või Euroopa Parlamendi ja nõukogu direktiivi (EL) 2015/849 nõuetega võrdväärseid nõudeid rakendava kolmanda riigi krediidiasutusest.
 

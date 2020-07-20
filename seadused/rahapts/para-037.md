@@ -14,7 +14,9 @@
 
 - 5) kliendiks oleval või temaga seotud äriühingul on variaktsionärid või esitajaaktsiad;
 
-- 6) kliendiks oleva äriühingu omandistruktuur näib äriühingu tegevust silmas pidades ebatavaline või liiga keeruline.
+- 6) kliendiks oleva äriühingu omandistruktuur näib äriühingu tegevust silmas pidades ebatavaline või liiga keeruline;
+
+- 7) kliendiks on kolmanda riigi kodanik, kes taotleb Eestis elamisõigust või kodakondsust kapitalisiirete, vara või riigivõlakirjade ostmise või Eestis tegutsevatesse äriühingutesse investeerimise eest.
 
 (3) Käesoleva paragrahvi lõike 1 kohaselt suuremale riskile viitavate asjaolude hindamisel arvestatakse toote, teenuse, tehingu või edastamiskanaliga seotud riski suurendava asjaoluna olukorda, kus on tegemist eeskätt:
 
@@ -26,7 +28,13 @@
 
 - 4) ärisuhte või tehinguga, mis luuakse või algatatakse viisil, mille puhul ei viibita kliendi, tema esindaja või tehingu poolega samas kohas ja ei kohaldata kaitseabinõuna käesoleva seaduse § 31 rakendamist;
 
-- 5) uute toodete ja uute äritavadega, sealhulgas uue edastamismehhanismi või uue või areneva tehnoloogia kasutamine nii uute kui ka olemasolevate toodete puhul.
+- 5) uute toodete ja uute äritavadega, sealhulgas uue edastamismehhanismi või uue või areneva tehnoloogia kasutamine nii uute kui ka olemasolevate toodete puhul;
+
+- 6) tehinguga, mille esemeks on nafta, relvad, väärismetall, väärismetalltooted või tubakatooted;
+
+- 7) tehinguga, mille esemeks on kultuuriväärtused või muud arheoloogilise, ajaloolise, kultuurilise või usulise tähtsusega või haruldase teadusliku väärtusega esemed;
+
+- 8) tehinguga, mille esemeks on elevandiluu või kaitstud liigid.
 
 (4) Käesoleva paragrahvi lõike 1 kohaselt suuremale riskile viitavate asjaolude hindamisel arvestatakse geograafilist riski suurendava asjaoluna eeskätt olukorda, kus klient, tehingus osalev isik või tehing ise on seotud riigiga või jurisdiktsiooniga:
 

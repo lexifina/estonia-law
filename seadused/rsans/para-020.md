@@ -6,7 +6,7 @@
 
 - 2) finantseerimisasutus rahapesu ja terrorismi rahastamise tõkestamise seaduse tähenduses, välja arvatud Euroopa Keskpank ja Euroopa Majanduspiirkonna lepinguriikide keskpangad;
 
-- 3) virtuaalvääringu raha vastu vahetamise teenuse pakkuja ja virtuaalvääringu rahakotiteenuse pakkuja rahapesu ja terrorismi rahastamise tõkestamise seaduse tähenduses;
+- 3) virtuaalvääringu teenuse pakkuja rahapesu ja terrorismi rahastamise tõkestamise seaduse tähenduses;
 
 - 4) kontohalduri staatusega isik väärtpaberite registri pidamise seaduse tähenduses ja väärtpaberite keskdepositoorium, kui ta korraldab väärtpaberikontode avamist ning osutab registritoimingutega seotud teenuseid ilma kontohalduri vahenduseta;
 

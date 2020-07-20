@@ -10,7 +10,7 @@
 
 - 3) järelevalvet kohustatud isikute üle seaduse täitmisel;
 
-- 4) juriidilistele isikutele nende tegelike kasusaajate andmete kogumise ja avaldamisega kaasnevaid kohustusi;
+- 4) tegelike kasusaajate andmete kogumise ja avaldamisega kaasnevaid kohustusi;
 
 - 5) maksekontode omanike andmete kogumise ja avaldamisega kaasnevaid kohustusi;
 

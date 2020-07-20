@@ -14,6 +14,6 @@
 
 (7) Finantsinspektsioon teatab käesoleva paragrahvi kohaselt rakendatud meetmetest välisriigi makseasutusele või e-raha asutusele. Finantsinspektsiooni rakendatud meetmete kohta võib esitada kaebuse välisriigi makseasutuse või e-raha asutuse filiaali kaudu selle asukoha järgsele kohtule.
 
-(8) Finantsinspektsioon võib makseasutuse või e-raha asutuse klientide, võlausaldajate ja avaliku huvi kaitse eesmärgil rakendada lepinguriigi makseasutuse või e-raha asutuse suhtes seaduses sätestatud meetmeid, nendest eelnevalt teavitamata. Sellisel juhul teavitatakse päritoluriigi finantsjärelevalve asutust, Euroopa Pangandusjärelevalve Asutust ja Euroopa Komisjoni viivitamata pärast meetmete rakendamist.
+(8) Finantsinspektsioon võib makseasutuse või e-raha asutuse klientide, võlausaldajate ja avaliku huvi kaitse eesmärgil, sealhulgas rahapesu ja terrorismi rahastamise tõkestamise seaduse olulise rikkumise korral, rakendada lepinguriigi makseasutuse või e-raha asutuse suhtes seaduses sätestatud meetmeid nendest eelnevalt teavitamata. Sellisel juhul teavitatakse päritoluriigi finantsjärelevalve asutust, Euroopa Pangandusjärelevalve Asutust ja Euroopa Komisjoni viivitamata pärast meetmete rakendamist. Meetmeid rakendatakse kuni nende kohaldamise vajadus on ära langenud.
 
 (9) [Kehtetu]

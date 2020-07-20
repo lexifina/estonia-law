@@ -1,6 +1,6 @@
 # § 93. Ebaseaduslik teavitamine rahapesu andmebüroole edastatud andmetest
 
-(1) Kohustatud isiku, tema juhatuse liikme, kontaktisiku või töötaja või järelevalveasutuse töötaja poolt isiku, tema esindaja või isiku tegeliku kasusaaja ebaseadusliku teavitamise eest tema kohta rahapesu andmebüroole edastatud teatest või andmetest või tema kohta rahapesu andmebüroo tehtud ettekirjutusest või kriminaalmenetluse alustamisest –
+(1) Kohustatud isiku, tema juhatuse liikme, kontaktisiku või töötaja või järelevalveasutuse töötaja poolt isiku, tema esindaja või isiku tegeliku kasusaaja või avalikkuse ebaseadusliku teavitamise eest tema kohta rahapesu andmebüroole edastatud teatest või andmetest või tema kohta rahapesu andmebüroo tehtud ettekirjutusest või kriminaalmenetluse alustamisest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.
 

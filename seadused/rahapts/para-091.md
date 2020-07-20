@@ -1,4 +1,4 @@
-# § 91. Korrespondentpanganduse nõuete rikkumine
+# § 91. Korrespondentsuhtluse nõuete rikkumine
 
 (1) Korrespondentsuhte loomise eest käesolevas seaduses sätestatud nõudeid rikkudes –
 

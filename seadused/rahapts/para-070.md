@@ -4,7 +4,7 @@
 
 - 1) finantseerimisasutusena tegutsemine;
 
-- 2) usaldusfondide ja äriühingute teenuse osutamine;
+- 2) usaldushalduse ja äriühingute teenuse osutamine;
 
 - 3) pandimajateenuse osutamine;
 

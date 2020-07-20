@@ -20,7 +20,7 @@
 
 - 7) vandeaudiitorite võrgustikku kuulumisel sisemise kvaliteedikontrolli läbiviijaile;
 
-- 8) rahapesu ja terrorismi rahastamise tõkestamise seaduse § 51 lõike 2 punkti 4 alusel;
+- 8) rahapesu ja terrorismi rahastamise tõkestamise seaduse § 16 lõike 2 või § 51 lõike 2 punkti 4 alusel;
 
 - 8¹) pandikirjaseaduse § 14 lõigetes 4–8 nimetatud juhtudel;
 

@@ -10,7 +10,7 @@
 
 - 2) vara suhtes on kahtlus, et seda kasutatakse terrorismi rahastamiseks.
 
-(4) Täite- või pankrotimenetluses on keelatud arestida või võõrandada vara, mille suhtes kehtib rahapesu andmebüroo poolt käesolevas paragrahvis sätestatud korras kehtestatud piirang.
+(4) Täite- või pankrotimenetluses on keelatud võõrandada vara, mille suhtes kehtib rahapesu andmebüroo poolt käesolevas paragrahvis sätestatud korras kehtestatud piirang või mis on nimetatud piirangu kehtivuse ajal arestitud kriminaalmenetluse seadustikus sätestatud korras.
 
 (5) Kui vara on arestitud kriminaalmenetluse seadustikus sätestatud korras, on rahapesu andmebüroo kohustatud vara käsutamise piirangud pärast vara arestimise kohtumääruse jõustumist viivitamata lõpetama.
 

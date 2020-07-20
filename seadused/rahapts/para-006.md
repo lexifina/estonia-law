@@ -30,4 +30,4 @@
 
 - 11) muu finantseerimisasutus krediidiasutuste seaduse tähenduses;
 
-- 12) käesoleva lõike punktides 1–8 nimetatud teenust pakkuv välisriigi teenusepakkuja Eesti äriregistrisse kantud filiaal.
+- 12) käesoleva lõike punktides 1–11 nimetatud isikust välisriigi teenusepakkuja Eesti äriregistrisse kantud filiaal.

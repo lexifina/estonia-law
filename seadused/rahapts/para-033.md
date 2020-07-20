@@ -10,4 +10,4 @@
 
 - 2) kohustatud isikule laekuvad ärisuhte raames maksed ainult konto kaudu, mis asub Eestis äriregistrisse kantud krediidiasutuses või välisriigi krediidiasutuse filiaalis või krediidiasutuses, mis on asutatud või mille tegevuskoht on Euroopa Majanduspiirkonna lepinguriigis või riigis, kus kohaldatakse Euroopa Parlamendi ja nõukogu direktiivi (EL) 2015/849 nõuetega võrdväärseid nõudeid;
 
-- 3) ärisuhtes tehtavate tehingute sissetulevate või väljaminevate maksete koguväärtus aastas ei ületa 15 000 eurot.
+- 3) tehingute sissetulevate või väljaminevate maksete koguväärtusele on kehtestatud piirmäär.

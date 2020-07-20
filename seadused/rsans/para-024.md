@@ -10,6 +10,6 @@
 
 - 4) äriühingu asutamiseks, tegevuseks või juhtimiseks vajalike vahendite hankimisega või
 
-- 5) usaldusfondi, äriühingu, sihtasutuse või muu juriidilise isiku staatust mitteomava isikute ühenduse asutamise, tegevuse või juhtimisega.
+- 5) äriühingu, sihtasutuse, usaldushalduse või juriidilise isiku staatust mitteomava isikute ühenduse asutamise, tegevuse või juhtimisega.
 
 (2) Käesoleva seaduse § 21 lõigetes 1 ja 4 sätestatud teavitamiskohustust ei kohaldata õigusteenuse osutaja suhtes, kui ta hindab kliendi õiguslikku olukorda, kaitseb või esindab klienti kohtu-, vaide- või muus sellises menetluses, sealhulgas nõustab klienti menetluse alustamises või vältimises, olenemata sellest, kas teave on saadud enne menetlust, menetluse kestel või pärast menetlust.

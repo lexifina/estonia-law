@@ -34,4 +34,4 @@
 
 - 12) ettevõtja taotlusel andmete registrisse kandmine majandustegevuse seadustiku üldosa seaduse § 58 lõike 2 alusel;
 
-- 13) juriidilise isiku taotlusel tegeliku kasusaaja andmete esitamine.
+- 13) juriidilise isiku või usaldushalduri taotlusel tegeliku kasusaaja andmete esitamine.
