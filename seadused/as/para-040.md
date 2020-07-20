@@ -30,7 +30,7 @@
 
 (1¹) Alkohoolse joogi jaemüük on lubatud käesoleva paragrahvi lõike 1 punktides 1 ja 7 osundatud müügikohtades alates kella 10.00 kuni 22.00. Piirangut ei kohaldata rahvusvaheliseks liikluseks avatud lennujaama ainult reisijatele ette nähtud alal asuvas müügikohas ja rahvusvahelisi reise teostava vee- või õhusõiduki pardal.
 
-(1²) Alkohoolsed joogid tuleb kaupluses paigutada teistest kaupadest eraldi. Alkohoolseid jooke ei tohi paigutada nii, et tarbija puutuks kaupluse külastamisel nendega vältimatult kokku, ning alkohoolsete jookide väljapanek ei tohi olla märgatavalt nähtav ülejäänud müügisaalist, välja arvatud juhul, kui nende nõuete täitmine ei ole müügisaali suurusest tulenevalt mõistlikult teostatav.
+(1²) Alkohoolsed joogid tuleb kaupluses paigutada teistest kaupadest eraldi. Alkohoolseid jooke ei tohi paigutada nii, et tarbija puutuks kaupluse külastamisel nendega vältimatult kokku, ning nende väljapanek ei tohi olla märgatavalt nähtav ülejäänud müügisaalist, välja arvatud müügisaali see ala, kus asub kassaaparaat ja mis ei ole tarbijale ligipääsetav.
 
 (1³) Alkohoolsete jookide väljapanek ei tohi olla märgatavalt nähtav väljastpoolt müügikohta.
 
