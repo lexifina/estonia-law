@@ -83,3 +83,11 @@
 (17) Tööandja on kohustatud välismaalase lühiajalise Eestis töötamise registreerima, kui välismaalase Eestis töötamine on seotud teises Schengeni konventsiooni liikmesriigis registreeritud ettevõtte asumisega Eestisse seoses teenuste osutamisega ning välismaalasel on selle liikmesriigi pädeva asutuse antud viisa või elamisluba ja tal on nimetatud liikmesriigis töötamise õigus.
 
 (18) Välismaalase teenuse osutamise eesmärgil lühiajalise Eestis töötamise registreerimisel ei kohaldata käesoleva paragrahvi lõikes 1¹ sätestatut.
+
+(19) Eestis registreeritud ettevõtja on kasutajaettevõtja käesoleva seaduse tähenduses ning tal on käesolevas seaduses sätestatud kasutajaettevõtja õigused ja kohustused, kui ta vahetult võimaldab Eestis töötada välismaalasel:
+
+- 1) kelle Eestis töötamine on seotud teises Schengeni konventsiooni liikmesriigis registreeritud ettevõtte asumisega Eestisse seoses teenuste osutamisega;
+
+- 2) kellel on nimetatud liikmesriigi pädeva asutuse antud viisa või elamisluba ja
+
+- 3) kellel on nimetatud liikmesriigis töötamise õigus.
