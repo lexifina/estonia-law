@@ -43,3 +43,9 @@
 (13) Kui käesoleva seaduse § 34 lõike 3 alusel arvutatud põhitegevuse tulude ja põhitegevuse kulude kümnekordne vahe on aastatel 2020 ja 2021 väiksem kui 80 protsenti vastava aruandeaasta põhitegevuse tuludest, võib kohaliku omavalitsuse üksuse netovõlakoormus ulatuda nendel aastatel kuni 80 protsendini vastava aruandeaasta põhitegevuse tuludest.
 
 (14) Käesoleva seaduse §-des 35¹ ja 35² sätestatud piiranguid aastatel 2020 ja 2021 ei rakendata.
+
+(15) 2020. aastal esitab linna- või vallavalitsus eelarve eelnõu ja seletuskirja volikogule hiljemalt 15. detsembriks.
+
+(16) 2020. aastal esitab kohaliku omavalitsuse üksus Rahandusministeeriumile andmed eelarvestrateegia kohta hiljemalt 15. detsembriks.
+
+(17) 2020. aastal võib valla- või linnavalitsus täita käesoleva seaduse § 22 lõike 2 punktis 2 sätestatut osaliselt, põhjendades seda eelarve eelnõu seletuskirjas.

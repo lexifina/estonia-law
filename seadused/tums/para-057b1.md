@@ -29,3 +29,5 @@
 (5³) Residendist krediidi- või finantseerimisasutus, mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaal ja kindlustusandja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni füüsilistele isikutele makstud § 40 lõike 2 punktis 4 nimetatud intressi ja kindlustushüvitise kohta, millelt ei ole tulumaksu kinni peetud.
 
 (6) Lõigetes 1–5³ nimetatud deklaratsioonid ja andmed esitatakse kalendriaastale järgneva aasta 1. veebruariks. Lõikes 3 nimetatud deklaratsioon kingituste, annetuste ja muude tulude kasutamise kohta esitatakse kalendriaastale järgneva aasta 1. juuliks. Deklaratsioonide vormid ja esitamise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
+
+(7) Põllumajanduse Registrite ja Informatsiooni Amet on kohustatud kalendriaastale järgneva aasta 1. veebruariks esitama Maksu- ja Tolliametile deklaratsiooni kalendriaastal füüsilistele isikutele tasutud Natura 2000 erametsamaa toetuste kohta.
