@@ -1,3 +1,3 @@
-# § 38. Karistusseadustiku muutmine
+# § 38.
 
-Karistusseadustikus tehakse järgmised muudatused:
+-
