@@ -26,8 +26,8 @@
 
 (7) Krediidiasutustele ei kohaldata äriseadustiku § 281 lõike 1 punktides 1, 2 ja 4 sätestatut.
 
-(8) Käesoleva paragrahvi lõikes 1 nimetatud isikute ja krediidiasutuse juriidilisest isikust aktsionäride ning krediidiasutusega samasse konsolideerimisgruppi kuuluva äriühingu selliste aktsionäride suhtes, kellele kuulub rohkem kui kümme protsenti äriühingu aktsiakapitalist, võetud krediidiasutuse riskipositsioonide suhe omavahenditesse ei tohi ületada viit protsenti.
+(8) [Kehtetu]
 
-(9) Käesoleva paragrahvi lõikes 8 nimetatud piirmäär ei kehti krediidiasutuse emaettevõtja, emaettevõtja teise tütarettevõtja ja krediidiasutuse tütarettevõtja suhtes tingimusel, et need ettevõtjad kuuluvad koos krediidiasutusega lepinguriigi finantsjärelevalve asutuse või Euroopa Liidu õigusaktides kehtestatud nõuetega samaväärset konsolideeritud järelevalvet teostava kolmanda riigi finantsjärelevalve asutuse konsolideeritud järelevalve alla.
+(9) [Kehtetu]
 
-(10) Krediidiasutus on kohustatud viivitamata teavitama Finantsinspektsiooni, kui ta ületab käesoleva paragrahvi lõikes 8 sätestatud piirmäära.
+(10) [Kehtetu]

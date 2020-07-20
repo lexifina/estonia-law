@@ -16,4 +16,4 @@
 
 (3) Kui riikliku taustaga isik ei täida enam talle antud olulisi avalikke ülesandeid, peab kohustatud isik vähemalt 12 kuu jooksul võtma arvesse riske, mis on kõnealuse isikuga jätkuvalt seotud, ning rakendama asjakohaseid ja riskitundlikkusest lähtuvaid meetmeid seni, kuni on kindel, et riikliku taustaga isikutele omaseid riske kõnealuse isiku puhul enam ei esine.
 
-(4) Kohustatud isik võib käesolevas paragrahvis sätestatud hoolsusmeetmed jätta kohaldamata kohaliku riikliku taustaga isiku, tema pereliikme või tema lähedaseks kaastöötajaks peetava isiku suhtes, kui puuduvad muud tavapärasest kõrgemale riskile viitavad asjaolud.
+(4) [Kehtetu]

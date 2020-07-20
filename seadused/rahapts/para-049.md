@@ -2,9 +2,11 @@
 
 (1) Kui kohustatud isik tuvastab majandus- või kutsetegevuse, ametitoimingu või ametiteenuse osutamise käigus tegevuse või asjaolud, mille tunnused osutavad kuritegelikust tegevusest saadud tulu kasutamisele, terrorismi rahastamisele või sellega seotud kuritegude toimepanemisele või sellise tegevuse katsele või mille puhul tal on kahtlus või ta teab, et tegemist on rahapesu või terrorismi rahastamisega või sellega seotud kuritegude toimepanemisega, on ta kohustatud sellest viivitamata, kuid hiljemalt kaks tööpäeva pärast tegevuse või asjaolude tuvastamist või kahtluse tekkimist, teatama rahapesu andmebüroole.
 
-(2) Käesoleva paragrahvi lõiget 1 kohaldatakse ka juhul, kui ärisuhte loomine, tehing, toiming või teenuse osutamine jääb teostamata, ja käesoleva seaduse §-des 42 ja 43 nimetatud asjaolude esinemise korral.
+(2) Käesoleva paragrahvi lõiget 1 kohaldatakse ka juhul, kui ärisuhte loomine, tehing, toiming või teenuse osutamine jääb teostamata, ning selle kohaldamist kaalutakse käesoleva seaduse §-des 42 ja 43 nimetatud asjaolude esinemise korral.
 
 (3) Kohustatud isik, välja arvatud krediidiasutus, teatab rahapesu andmebüroole viivitamata, kuid hiljemalt kaks tööpäeva pärast tehingu tegemist, igast teatavaks saanud tehingust, kus rahaline kohustus suurusega üle 32 000 euro või sellega võrdväärne summa muus vääringus täidetakse sularahas, sõltumata sellest, kas tehing tehakse ühe maksena või mitme omavahel seotud maksena kuni üheaastase perioodi jooksul. Krediidiasutus teatab rahapesu andmebüroole viivitamata, kuid hiljemalt kaks tööpäeva pärast tehingu tegemist, igast valuutavahetuse tehingust sularahas summas üle 32 000 euro, kui krediidiasutusel ei ole tehingus osaleva isikuga ärisuhet.
+
+(3¹) Audiitor, kellele kutsetegevuse käigus saab teatavaks informatsioon tehingust, millest teine kohustatud isik oleks käesoleva paragrahvi lõike 3 kohaselt pidanud teavitama rahapesu andmebürood, teatab sellest rahapesu andmebüroole hiljemalt kaks tööpäeva pärast nimetatud informatsiooni saamist.
 
 (4) Kohustatud isik esitab rahapesu andmebüroole vastavalt tema päringule viivitamata kogu olemasoleva teabe, mida rahapesu andmebüroo küsib.
 

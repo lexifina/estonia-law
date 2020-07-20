@@ -1,6 +1,6 @@
 # § 24. Teise isiku kogutud andmetele tuginemine ja hoolsusmeetmete kohaldamise edasiandmine
 
-(1) Kohustatud isik võib käesoleva seaduse § 20 lõike 1 punktides 1–4 sätestatud ühe või mitme kohustuse osalisel või täielikul täitmisel tugineda teise isiku kogutud andmetele ja dokumentidele, kui on täidetud kõik järgmised tingimused:
+(1) Kohustatud isik võib käesoleva seaduse § 20 lõikes 1 sätestatud ühe või mitme kohustuse osalisel või täielikul täitmisel tugineda teise isiku kogutud andmetele ja dokumentidele, kui on täidetud kõik järgmised tingimused:
 
 - 1) kohustatud isik kogub teiselt isikult vähemalt teavet, et teada, kes on ärisuhet loov või tehingut tegev isik, tema esindaja ja tegelik kasusaaja ning mis on ärisuhte või tehingu eesmärk ja olemus;
 
@@ -10,7 +10,7 @@
 
 - 4) kohustatud isik võtab piisavaid meetmeid, et tagada käesoleva lõike punktis 3 sätestatud tingimuste täitmine.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule võib kohustatud isik käesoleva seaduse § 20 lõike 1 punktide 1–4 rakendamisega seotud tegevuse ka edasi anda:
+(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule võib kohustatud isik käesoleva seaduse § 20 lõike 1 punktide 1–5 rakendamisega seotud tegevuse ka edasi anda:
 
 - 1) teisele kohustatud isikule;
 

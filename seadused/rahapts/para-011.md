@@ -8,7 +8,9 @@
 
 - 3) määratakse muu hulgas sektorid, valdkonnad, tehingumahud ja -liigid, kus rahapesu ja terrorismi rahastamise risk on väiksem ning kus on võimalik rakendada lihtsustatud hoolsusmeetmeid;
 
-- 4) antakse juhiseid ministeeriumidele ning nende valitsemisala asutustele vahendite eraldamiseks ja prioriteetide seadmiseks rahapesuga võitlemisel ning terrorismi rahastamise tõkestamisel.
+- 4) antakse juhiseid ministeeriumidele ning nende valitsemisala asutustele vahendite eraldamiseks ja prioriteetide seadmiseks rahapesuga võitlemisel ning terrorismi rahastamise tõkestamisel;
+
+- 5) antakse ülevaade rahapesu ja terrorismi rahastamise tõkestamise korra institutsioonilisest struktuurist ning menetlustest, samuti selleks eraldatud inimressurssidest ja rahalistest vahenditest.
 
 (2) Käesoleva paragrahvi lõike 1 rakendamisel võetakse arvesse ja kogutakse asjakohane teave, statistika ja analüüsid, mis on avaldatud või ministeeriumidele või nende valitsemisala asutustele kättesaadavad, sealhulgas rahvusvaheliste organisatsioonide ja Euroopa Komisjoni asjakohased riskihinnangud, raportid ning soovitused, järgides seejuures andmekaitsenõudeid.
 

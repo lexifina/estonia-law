@@ -10,7 +10,7 @@
 
 - 4) andmete säilitamise ja nende kättesaadavaks tegemise korda;
 
-- 5) juhendit, kuidas tulemuslikult kindlaks teha, kas tegemist on riikliku taustaga isikuga või kohaliku riikliku taustaga isikuga või isikuga, kelle suhtes rakendatakse rahvusvahelisi sanktsioone, või isikuga, kelle elu- või asukoht on suure riskiga kolmandas riigis või riigis, mis vastab käesoleva seaduse § 37 lõikes 4 nimetatud tingimustele;
+- 5) juhendit, kuidas tulemuslikult kindlaks teha, kas tegemist on riikliku taustaga isikuga või isikuga, kelle suhtes rakendatakse rahvusvahelisi sanktsioone, või isikuga, kelle elu- või asukoht on suure riskiga kolmandas riigis või riigis, mis vastab käesoleva seaduse § 37 lõikes 4 nimetatud tingimustele;
 
 - 6) uute ja olemasolevate tehnoloogiatega ning teenuste ja toodetega, sealhulgas uute või ebatraditsiooniliste müügikanalite ning uute või arenevate tehnoloogiatega kaasnevate riskide tuvastamise ja juhtimise korda.
 

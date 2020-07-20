@@ -32,7 +32,7 @@
 
 7. peatükk Järelevalve korraldus
 
-8. peatükk Tegevusluba
+8. peatükk Tegevusluba ja teenuse osutamise keeld
 
 9. peatükk Juriidilise isiku ja maksekonto tegeliku kasusaaja andmed
 

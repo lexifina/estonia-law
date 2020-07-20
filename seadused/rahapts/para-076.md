@@ -12,4 +12,6 @@
 
 - 3) reguleeritud turul noteeritud äriühingule;
 
-- 4) sihtasutuste seaduses sätestatud sihtasutusele, kelle majandustegevuse eesmärk on põhikirjas määratud soodustatud isikute või isikute ringi huvides vara hoidmine või kogumine ja kellel puudub muu majandustegevus.
+- 4) sihtasutuste seaduses sätestatud sihtasutusele, kelle majandustegevuse eesmärk on põhikirjas määratud soodustatud isikute või isikute ringi huvides vara hoidmine või kogumine ja kellel puudub muu majandustegevus;
+
+- 5) filiaalile.

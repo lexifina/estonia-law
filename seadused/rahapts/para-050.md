@@ -1,6 +1,6 @@
 # § 50. Teatamiskohustuse täitmise koht ja vorm
 
-(1) Teade esitatakse selle Euroopa Majanduspiirkonna lepinguriigi rahapesu andmebüroole, kelle territooriumil kohustatud isik on asutatud, asub või teenust osutab.
+(1) Teade esitatakse selle Euroopa Majanduspiirkonna lepinguriigi rahapesu andmebüroole, kelle territooriumil kohustatud isik on asutatud.
 
 (2) Teade esitatakse rahapesu andmebüroo veebivormi või X-tee teenuse kaudu.
 

@@ -26,13 +26,13 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 10¹) virtuaalvääringu vahetamise teenus on teenus, mille raames vahetab isik virtuaalvääringut raha vastu või raha virtuaalvääringu vastu või üht virtuaalvääringut teise vastu;
 
-- 11) riikliku taustaga isik on füüsiline isik, kes täidab või on täitnud avaliku võimu olulisi ülesandeid, sealhulgas riigipea, valitsusjuht, minister ning ase- või abiminister, parlamendiliige või parlamendiga sarnase seadusandliku organi liige, erakonna juhtorgani liige, ülemkohtu ja riigikohtu liige, riigikontrolli ja keskpanga nõukogu liige, suursaadik, asjur ja kaitsejõudude kõrgem ohvitser, riigiäriühingu juhatuse ja haldus- või järelevalveorgani liige, rahvusvahelise organisatsiooni juht, juhi asetäitja ja juhtorgani liige või samaväärseid ülesandeid täitev isik, kes ei ole kesk- või alamastme ametniku staatuses;
+- 11) [Kehtetu]
 
-- 12) kohalik riikliku taustaga isik on käesoleva paragrahvi punktis 11 nimetatud isik, kes täidab või on täitnud avaliku võimu olulisi ülesandeid Eestis, teises Euroopa Majanduspiirkonna lepinguriigis või Euroopa Liidu institutsiooni juures;
+- 12) [Kehtetu]
 
-- 13) pereliige on riikliku taustaga isiku või kohaliku riikliku taustaga isiku abikaasa või abikaasaga samaväärseks peetav isik, riikliku taustaga isiku või kohaliku riikliku taustaga isiku laps ja lapse abikaasa või abikaasaga samaväärseks peetav isik ning riikliku taustaga isiku või kohaliku riikliku taustaga isiku vanem;
+- 13) [Kehtetu]
 
-- 14) lähedaseks kaastöötajaks peetav isik on füüsiline isik, kelle kohta on teada, et ta on juriidilise isiku või õigusliku üksuse tegelik kasusaaja või ühine omanik koos riikliku taustaga isiku või kohaliku riikliku taustaga isikuga või tal on lähedased ärisuhted riikliku taustaga isiku või kohaliku riikliku taustaga isikuga, ning füüsiline isik, kes on sellise juriidilise isiku või õigusliku üksuse ainus kasusaav omanik, mis on teadaolevalt tegelikult asutatud riikliku taustaga isiku või kohaliku riikliku taustaga isiku kasuks;
+- 14) [Kehtetu]
 
 - 15) kohustatud isiku kõrgem juhtkond on juht või töötaja, kellel on piisavalt teadmisi kohustatud isiku riskidest seoses rahapesuga ja terrorismi rahastamisega ning piisav volitus riske mõjutavate otsuste tegemiseks, kuid kes ei pea olema juhatuse liige;
 

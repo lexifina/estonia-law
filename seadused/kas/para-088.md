@@ -46,6 +46,8 @@
 
 - 3) julgeolekuasutusele julgeolekuasutuste seaduses sätestatud ülesannete täitmiseks ning riigisaladuse ja salastatud välisteabe seaduses nimetatud julgeolekukontrolli teostamiseks;
 
+- 3¹) rahapesu andmebüroole rahapesu ja terrorismi rahastamise tõkestamise seaduse §-s 81 sätestatud ulatuses;
+
 - 4) Maksu- ja Tolliametile vastavalt maksukorralduse seaduses sätestatule, sealhulgas alustatud väärteomenetluses põhistatud määruse alusel või riikliku järelevalve teostamisel hasartmänguseaduses sätestatud ülesannete täitmiseks;
 
 - 5) kohtutäiturile täitemenetluse seadustikus sätestatud ülesannete täitmiseks;
@@ -70,7 +72,9 @@
 
 - 2) krediidiasutusega samasse konsolideerimisgruppi kuuluvale finantseerimisasutusele või teisele krediidiasutusele, kes vajab andmeid kliendi maksekohustuste täitmise ajaloo kohta krediidiriski kapitalinõuete arvutamiseks ja vastutustundliku laenamise põhimõtte rakendamiseks;
 
-- 3) krediidiasutusega samasse konsolideerimisgruppi kuuluvale ettevõtjale, kes vajab pangasaladuseks olevaid andmeid rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud hoolsusmeetmete kohaldamiseks, ning teisele isikule rahapesu ja terrorismi rahastamise tõkestamise seaduse § 51 rakendamiseks vajalikus ulatuses.
+- 3) krediidiasutusega samasse konsolideerimisgruppi kuuluvale ettevõtjale, kes vajab pangasaladuseks olevaid andmeid rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud hoolsusmeetmete kohaldamiseks, ning teisele isikule rahapesu ja terrorismi rahastamise tõkestamise seaduse § 51 rakendamiseks vajalikus ulatuses;
+
+- 4) rahapesu ja terrorismi rahastamise tõkestamise seaduses nimetatud kohustatud isikutele sama seaduse §-s 16 sätestatud alustel ja korras.
 
 (5²) Käesoleva paragrahvi lõike 5¹ punktis 2 nimetatud isikutele on lubatud edastada kliendi kohustuse rikkumisega seotud andmeid, kui rikkumise lõppemisest ei ole möödunud rohkem kui seitse aastat, ja kliendi kohustuse rikkumisega seotud isikuandmeid, kui rikkumise lõppemisest ei ole möödunud rohkem kui viis aastat.
 
@@ -96,7 +100,9 @@
 
 - 1) järelepärimises märgitud kliendi maksekonto suhtes esindusõigust omava isiku kohta;
 
-- 2) kliendi kohta, kelle maksekonto suhtes järelepärimises märgitud isik esindusõigust omab.
+- 2) kliendi kohta, kelle maksekonto suhtes järelepärimises märgitud isik esindusõigust omab;
+
+- 3) käesoleva lõike punktides 1 ja 2 nimetatud kliendi tegeliku kasusaaja kohta.
 
 (6³) Käesoleva paragrahvi lõikes 5 nimetatud järelepärimises, mis on esitatud elektroonilise arestimissüsteemi kaudu, tuleb märkida:
 

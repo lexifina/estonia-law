@@ -18,6 +18,6 @@
 
 - 3) selle avalikku ülesannet täitva asutuse juhil, mille nimel, ülesandel või järelevalve all deklarant ametiisiku kohustusi täidab või kes eraldab deklarandi tegevuseks avalikke vahendeid, või tema volitatud ametiisikul;
 
-- 4) krediidiasutusel ja finantseerimisasutusel rahapesu ja terrorismi rahastamise tõkestamise seadusest tulenevate kohustuste täitmiseks.
+- 4) krediidiasutusel ja finantseerimisasutusel ning notaril rahapesu ja terrorismi rahastamise tõkestamise seadusest tulenevate kohustuste täitmiseks.
 
 (5) Deklaratsiooni hoitakse seitse aastat deklaratsiooni esitamisest arvates. Seejärel deklaratsioon hävitatakse registri põhimäärusega sätestatud korras.

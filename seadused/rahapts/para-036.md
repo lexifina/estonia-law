@@ -6,7 +6,7 @@
 
 - 1) isikusamasuse tuvastamisel või esitatud teabe kontrollimisel on tekkinud kahtlus esitatud andmete tõelevastavuses või dokumentide ehtsuses või tegeliku kasusaaja tuvastamises;
 
-- 2) majandus- või kutsetegevuses tehtavas tehingus või ametitoimingus osalev isik, ametiteenust kasutav isik või klient on riikliku taustaga isik, välja arvatud kohalik riikliku taustaga isik, tema pereliige või lähedane kaastöötaja;
+- 2) majandus- või kutsetegevuses tehtavas tehingus või ametitoimingus osalev isik, ametiteenust kasutav isik või klient on riikliku taustaga isik, välja arvatud käesoleva seaduse § 38 lõikes 5 nimetatud juhul;
 
 - 3) majandus- või kutsetegevuses tehtavas tehingus või ametitoimingus osalev isik, ametiteenust kasutav isik või klient on pärit suure riskiga kolmandast riigist või tema elu- või asukoht või makse saaja makseteenuse pakkuja asukoht on suure riskiga kolmandas riigis;
 

@@ -1,6 +1,6 @@
-# § 40. Korrespondentsuhe kolmanda riigi krediidiasutusega
+# § 40. Korrespondentasutuse kohustused
 
-(1) Krediidiasutus või finantseerimisasutus võtab piiriülese korrespondentsuhte korral kolmanda riigi respondentasutusega lisaks käesoleva seaduse § 20 lõikes 1 sätestatule kasutusele järgmised hoolsusmeetmed:
+(1) Krediidiasutus või finantseerimisasutus võtab piiriülese korrespondentsuhte korral kolmanda riigi respondentasutusega või kõrgema rahapesu- või terrorismi rahastamise riskiga respondentasutusega lisaks käesoleva seaduse § 20 lõikes 1 sätestatule kasutusele järgmised hoolsusmeetmed:
 
 - 1) piisava teabe kogumine respondentasutuse kohta, et täielikult mõista respondentasutuse tegevuse olemust ja teha avalikult kättesaadava teabe põhjal otsus asjaomase asutuse maine ning järelevalve kvaliteedi üle, sealhulgas uurides, kas asutuse suhtes on algatatud menetlusi seoses rahapesu ja terrorismi rahastamise tõkestamise õigusaktide rikkumisega;
 

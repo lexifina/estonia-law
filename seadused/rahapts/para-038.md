@@ -19,3 +19,5 @@
 (3) Kohustatud isik peab hoolsusmeetmete tugevdatud korras kohaldamisel tavapärasest sagedamini kohaldama ärisuhte seiret, sealhulgas hiljemalt kuus kuud pärast ärisuhte loomist hindama uuesti kliendi riskiprofiili.
 
 (4) Krediidi- ja finantseerimisasutus võtab hoolsusmeetme valikul lisaks käesolevas paragrahvis sätestatule arvesse Euroopa järelevalveasutuste suuniseid riskifaktorite kohta.
+
+(5) Riikliku taustaga isiku, tema pereliikme või tema lähedaseks kaastöötajaks peetava isiku puhul kohaldatakse lisaks käesolevas paragrahvis sätestatule ka käesoleva seaduse §-s 41 sätestatud meetmeid. Kui eelnimetatud isiku suhtes esineb käesoleva seaduse § 34 lõike 3 punktis 1 nimetatud väiksemat riski iseloomustav asjaolu, on eelnimetatud meetmete võtmine nõutav vaid siis, kui ühtlasi esineb ka mõni suuremale riskile viitav asjaolu.

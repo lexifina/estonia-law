@@ -12,6 +12,6 @@
 
 - 4) finantstooteid või -teenuseid, mis pakuvad asjakohaselt kindlaksmääratud ja piiratud teenuseid teatavatele kliendirühmadele, et suurendada finantsteenuste kättesaadavust;
 
-- 5) tooteid, mille puhul juhitakse rahapesu ja terrorismi rahastamise riski muude teguritega, nagu rahalised piirmäärad lisaks käesoleva seaduse § 33 lõike 3 punktis 3 sätestatule või läbipaistvust tõstvad meetmed;
+- 5) tooteid, mille puhul juhitakse rahapesu ja terrorismi rahastamise riski muude teguritega, nagu rahalised piirmäärad või läbipaistvust tõstvad meetmed;
 
 - 6) maksekontoga seotud põhimakseteenuseid.
