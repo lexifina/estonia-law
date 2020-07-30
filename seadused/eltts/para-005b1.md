@@ -1,4 +1,4 @@
-# § 5¹. Andmete ja dokumentide esitamine
+# § 5¹. Andmete ja dokumentide esitamine ning andmete avaldamine
 
 (1) Lähetatud töötaja tööandja esitab Tööinspektsioonile lähetuse kohta järgmised andmed:
 
@@ -6,7 +6,7 @@
 
 - 2) lähetatud töötaja tööandjat esindava kontaktisiku nimi ja sidevahendite andmed;
 
-- 3) lähetatud töötajate arv, nende nimed ja isikukoodid või sünnikuupäevad;
+- 3) lähetatud töötajate arv, nende nimed, isikukoodid või sünnikuupäevad ja isikut tõendavate dokumentide numbrid;
 
 - 4) lähetuse eeldatav kestvus ning kavandatav algus- ja lõppkuupäev;
 
@@ -16,10 +16,12 @@
 
 - 7) info selle kohta, millisel tegevusalal lähetatud töötaja Eestis töötama hakkab ja lähetatud töötaja töö tegemise koha aadress.
 
-(2) Lähetatud töötaja tööandja esitab Tööinspektsioonile käesoleva paragrahvi lõikes 1 nimetatud andmed e-posti teel enne lähetatud töötaja Eestis töö tegemise alustamist.
+(2) Andmete esitamise eest vastutav isik esitab Tööinspektsioonile käesoleva paragrahvi lõikes 1 nimetatud andmed kirjalikku taasesitamist võimaldavas vormis enne, kui lähetatud töötaja alustab Eestis töö tegemist, ning teatab andmete muutumisest enne muudatuse jõustumist.
 
 (3) Lähetatud töötaja tööandja esitab Tööinspektsiooni nõudmisel Tööinspektsioonile dokumendid, mis on vajalikud riikliku või haldusjärelevalve teostamiseks.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud dokumendiks võib olla tööleping, tööajakava, väljavõte töötasu maksmise kohta või muu dokument, mille alusel saab tõendada lähetatud töötaja suhtes kohaldatavate töötingimuste täitmist.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud dokumendiks võib olla tööleping, Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 987/2009, milles sätestatakse määruse (EÜ) nr 883/2004 (sotsiaalkindlustussüsteemide koordineerimise kohta) rakendamise kord (ELT L 284, 30.10.2009, lk 1−42), artikli 19 lõike 2 alusel väljastatud tõend, tööajakava, väljavõte töötasu maksmise kohta või muu dokument, mille alusel saab tõendada lähetatud töötaja suhtes kohaldatavate töötingimuste täitmist.
 
-(5) Lähetatud töötaja tööandja esitab dokumendid Tööinspektsioonile viivitamata. Käesoleva paragrahvi lõikes 4 nimetatud dokumente on Tööinspektsioonil õigus nõuda ka raamatupidamise seaduse § 12 lõikes 1 märgitud aja jooksul pärast töötaja lähetusperioodi lõppemist.
+(5) Lähetatud töötaja tööandja esitab dokumendid Tööinspektsioonile viivitamata. Käesoleva paragrahvi lõikes 4 nimetatud dokumente on Tööinspektsioonil õigus nõuda ka kolm aastat pärast töötaja lähetusperioodi lõppemist.
+
+(6) Tööinspektsioon avaldab käesoleva paragrahvi lõikes 1 nimetatud andmed Maksu- ja Tolliametile maksuseadustega pandud ülesannete täitmise tagamiseks.

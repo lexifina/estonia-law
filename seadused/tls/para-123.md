@@ -1,6 +1,6 @@
 # § 123. Individuaalset ületunnitööd tegevate töötajate üle arvestuse pidamata jätmine
 
-(1) Individuaalset ületunnitööd tegevate töötajate üle arvestuse pidamata jätmise eest tööandja poolt vastavalt käesoleva seaduse § 46 lõikele 5 –
+(1) Käesoleva seaduse § 46 lõikes 5 sätestatud individuaalset ületunnitööd tegevate töötajate üle arvestuse pidamata jätmise eest tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli vastava kohustuse täitmine delegeeritud, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

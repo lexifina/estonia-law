@@ -1,6 +1,6 @@
 # § 128. Informeerimise ja konsulteerimise kohustuse täitmata jätmine töölepingute kollektiivsel ülesütlemisel
 
-(1) Informeerimise ja konsulteerimise kohustuse täitmata jätmise eest tööandja poolt töölepingute kollektiivsel ülesütlemisel –
+(1) Töölepingute kollektiivsel ülesütlemisel informeerimise ja konsulteerimise kohustuse täitmata jätmise eest tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli vastava kohustuse täitmine delegeeritud, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

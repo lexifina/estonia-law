@@ -1,6 +1,6 @@
-# § 117. Tööandja poolt andmete esitamata jätmine
+# § 117. Töötajale töölepingu andmete esitamata jätmine
 
-(1) Andmete esitamata jätmise eest tööandja poolt vastavalt käesoleva seaduse § 5 lõikele 1 –
+(1) Käesoleva seaduse § 5 lõikes 1 nimetatud andmete esitamata jätmise eest tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli vastava kohustuse täitmine delegeeritud, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

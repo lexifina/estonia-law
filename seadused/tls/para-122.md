@@ -1,6 +1,6 @@
 # § 122. Töö tegemise aja piirangu järgimata jätmine
 
-(1) Töö tegemise aja piirangu järgimata jätmise eest tööandja poolt vastavalt käesoleva seaduse § 46 lõigetele 1–3 –
+(1) Käesoleva seaduse § 46 lõigetes 1–3 sätestatud töö tegemise aja piirangu järgimata jätmise eest tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli vastava kohustuse täitmine delegeeritud, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

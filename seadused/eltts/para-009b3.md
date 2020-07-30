@@ -1,6 +1,6 @@
 # § 9³. Andmete esitamata jätmine
 
-(1) Isikut, kes on käesoleva seaduse § 5¹ lõigetes 1 ja 2 märgitud kohustused jätnud täitmata, –
+(1) Käesoleva seaduse § 5¹ lõigetes 1 ja 2 sätestatud kohustuste täitmata jätmise eest tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli vastavate kohustuste täitmine delegeeritud, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

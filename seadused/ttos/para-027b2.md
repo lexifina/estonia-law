@@ -1,6 +1,6 @@
 # § 27². Töövahendile kehtestatud töötervishoiu ja tööohutuse nõuete rikkumine
 
-(1) Käesoleva seaduse § 5 lõigetega 2 ja 3 ning lõike 4 alusel töövahendile kehtestatud töötervishoiu ja tööohutuse nõuete rikkumise eest tööandja poolt, kui sellega kaasnes oht töötaja tervisele või elule, –
+(1) Käesoleva seaduse § 5 lõigetes 2 ja 3 ning lõike 4 alusel töövahendile kehtestatud töötervishoiu ja tööohutuse nõuete rikkumise eest, kui sellega kaasnes oht töötaja tervisele või elule, tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli vastavate nõuete täitmise tagamise kohustus delegeeritud, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
