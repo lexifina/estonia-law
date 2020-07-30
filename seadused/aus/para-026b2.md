@@ -1,6 +1,6 @@
 # § 26². Ametiühingu valitud esindaja tegevuse takistamine
 
-(1) Ametiühingu valitud esindaja takistamise eest tutvumast töötajate töökorralduse või tingimustega kohas, kus töötab ametiühingu liige, –
+(1) Kohas, kus töötab ametiühingu liige, ametiühingu valitud esindajal töötajate töökorralduse või -tingimustega tutvuda takistamise eest tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli käesolevas seaduses sätestatud tööandja kohustuse täitmise tagamine delegeeritud, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

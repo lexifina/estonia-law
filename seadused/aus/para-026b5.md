@@ -1,6 +1,6 @@
 # § 26⁵. Ametiühingu seadusliku tegevuse takistamine
 
-(1) Ametiühingu seadusliku tegevuse takistamise eest –
+(1) Ametiühingu seadusliku tegevuse takistamise eest tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli käesolevas seaduses sätestatud tööandja kohustuse täitmise tagamine delegeeritud, –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

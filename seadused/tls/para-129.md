@@ -1,6 +1,6 @@
 # § 129. Informeerimise ja konsulteerimise kohustuse täitmata jätmine ettevõtte üleminekul
 
-(1) Informeerimise ja konsulteerimise kohustuse täitmata jätmise eest tööandja poolt ettevõtte üleminekul –
+(1) Ettevõtte üleminekul informeerimise ja konsulteerimise kohustuse täitmata jätmise eest tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli vastava kohustuse täitmine delegeeritud, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

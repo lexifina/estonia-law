@@ -1,6 +1,6 @@
-# § 120. Tööandja teavitamiskohustuse täitmata jätmine
+# § 120. Teavitamiskohustuse täitmata jätmine tähtajatu töölepingu, täistööajaga ja osalise tööajaga töötamise võimalusest
 
-(1) Teavitamiskohustuse täitmata jätmise eest tööandja poolt käesoleva seaduse § 28 lõike 2 punktide 9–10 kohaselt –
+(1) Käesoleva seaduse § 28 lõike 2 punktide 9–10 kohase teavitamiskohustuse täitmata jätmise eest tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli vastava kohustuse täitmine delegeeritud, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

@@ -1,6 +1,6 @@
 # § 126. Igapäevase puhkeaja võimaldamata jätmine
 
-(1) Igapäevase puhkeaja võimaldamata jätmise eest tööandja poolt –
+(1) Igapäevase puhkeaja võimaldamata jätmise eest tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli nimetatud puhkeaja võimaldamise kohustuse täitmine delegeeritud, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

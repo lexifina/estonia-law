@@ -1,6 +1,6 @@
 # § 121. Alaealise suhtes summeeritud tööaja kohaldamine tööaja piirangut ületades
 
-(1) Alaealise suhtes summeeritud tööaja kohaldamise eest tööandja poolt tööaja piirangut ületades –
+(1) Alaealise suhtes tööaja piirangut ületades summeeritud tööaja kohaldamise eest tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli vastava kohustuse täitmine delegeeritud, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

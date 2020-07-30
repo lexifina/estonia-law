@@ -6,13 +6,17 @@
 
 - 2) puhkeaeg;
 
-- 3) töötasu miinimum ja ületunnitöö hüvitamine;
+- 3) töötasu ja ületunnitöö hüvitamine;
 
 - 4) põhipuhkuse kestus;
 
 - 5) võrdne kohtlemine ja võrdsed võimalused;
 
-- 6) renditöö tingimused.
+- 6) renditöö tingimused;
+
+- 7) töölähetusega kaasnevate kulude hüvitamine.
+
+(1¹) Tööandja tagab, et lähetatud autoveosektori töötajale kohaldatakse Eestis kehtestatud töötasu alammäära.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud töötingimustele kohaldatakse lähetatud töötajale töötervishoiu ja tööohutuse seadust. Lähetatud töötajale kohaldatakse töötervishoiu ja tööohutuse seadust ka siis, kui see on talle vähem soodne kui välisriigi seaduse sätted.
 
@@ -25,5 +29,17 @@
 (5) Käesoleva paragrahvi lõikes 3 nimetatud erandit ei kohaldata, kui töö, mida lähetatud töötaja teeb, on seotud hoonete ehitamise, remondi, hooldamise, muutmise või lammutamisega seonduvate ehitustöödega, kaasa arvatud kaevetööd, pinnaeemaldustööd, tegelikud ehitustööd, valmiselementide koostamis- ja lammutustööd, ühendamis- või paigaldustööd, muutmis-, renoveerimis-, remondi-, lahtivõtmis-, lammutus-, hooldus-, värvimis- ja puhastustööd ning parandustööd.
 
 (6) Käesoleva paragrahvi lõike 1 punkti 3 kohaldamisel loetakse lähetusega seotud, rahas makstud hüvitised töötasu osaks, välja arvatud juhul, kui need on makstud lähetuse vältel tehtud sõidu-, majutus- ja toitlustuskulude katteks.
+
+(6¹) Kui töösuhtele kohaldatavates töötingimustes ei ole kindlaks määratud, kas lähetusega seotud hüvitist makstakse, või selle maksmise korral ei ole kindlaks määratud, milline osa sellest makstakse lähetusest tulenevate tegelike kulude hüvitamiseks ja milline osa on töötasu, loetakse, et kogu lähetusega seotud hüvitis makstakse lähetusest tulenevate tegelike kulude katteks.
+
+(6²) Kui kasutajaettevõtja lähetab käesoleva seaduse § 2 lõike 1 punktis 3 nimetatud tööandja töötaja teenuse osutamiseks Eestist välisriiki, loetakse töötaja tööandja poolt välisriiki lähetatuks. Kasutajaettevõtja teatab tööandjale sellisest lähetusest mõistliku aja ette.
+
+(6³) Teenuse osutamiseks käesoleva paragrahvi lõike 6² tähenduses loetakse teenuse osutamist:
+
+- 1) kasutajaettevõtja ja välisriigis tegutseva tellija vahel sõlmitud lepingu alusel;
+
+- 2) kasutajaettevõtja välisriigi filiaalis või kasutajaettevõtjaga samasse kontserni kuuluvas välisriigi äriühingus;
+
+- 3) kui kasutajaettevõtja on ajutist tööjõudu vahendav juriidiline isik või füüsilisest isikust ettevõtja, kes lähetab töötaja Eestist välisriiki.
 
 (7) [Kehtetu]

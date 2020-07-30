@@ -9,3 +9,5 @@
 (4) Kui järelevalve teostamise käigus tuvastab Tööinspektsioon, et võib esineda lähetamisega seotud asjaolude rikkumine, esitab Tööinspektsioon viivitamata vastavale välisriigile temale teadaoleva asjakohase teabe.
 
 (5) Käesoleva seaduse alusel vastutuse rakendamisel on tõendiks ka välisriigi pädeva asutuse kogutud tõendid.
+
+(6) Kui informatsioon lähetatud töötajatele kohaldatavate töötingimuste kohta ei ole kergesti kättesaadaval viisil avaldatud, võetakse seda menetlemisel arvesse karistuse proportsionaalsuse tagamiseks vajalikul määral.

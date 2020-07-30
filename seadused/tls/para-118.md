@@ -1,6 +1,6 @@
 # § 118. Alaealisega töölepingu sõlmimine talle vastunäidustatud tööde tegemiseks või tema lubamine sellisele tööle
 
-(1) Alaealisega töölepingu sõlmimise või alaealise tööle lubamise eest tööandja poolt käesoleva seaduse §-s 7 sätestatud nõudeid rikkudes –
+(1) Käesoleva seaduse §-s 7 sätestatud nõudeid rikkudes alaealisega töölepingu sõlmimise või alaealise tööle lubamise eest tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli vastava kohustuse täitmine delegeeritud, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 
