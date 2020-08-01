@@ -12,7 +12,7 @@
 
 - 5) isikute ja transpordivahendite piiripunkti sisenemise, selles paiknemise ja sellest väljumise ning kaupade piiripunkti sisseveo, selles paiknemise ja sellest väljaveo kord.
 
-(2) Piirirežiimiga võidakse piirata riigipiiri valvamist takistavat või piirirahu häirivat tegevust nagu tulirelvade ja lõhkematerjalide kasutamine, töötamine piiririba vahetus läheduses, jahipidamine ja kalapüük, kariloomade karjatamine, valgustuse ja lahtise tule kasutamine.
+(2) Piirirežiimiga võidakse piirata riigipiiri valvamist takistavat või piirirahu häirivat tegevust nagu tulirelvade ja lõhkematerjalide kasutamine, töötamine piiririba vahetus läheduses, jahipidamine ja kalapüük, kariloomade karjatamine, valgustuse ja lahtise tule kasutamine ning mehitamata õhusõiduki käitamine.
 
 (3) Piirirežiimist tulenevad õigused, kohustused ning piirangud, kui need ei ole sätestatud seaduse või välislepinguga, kehtestab Vabariigi Valitsus või tema poolt volitatud ametkond, kui seadusega ei sätestata teisiti.
 

@@ -1,13 +1,15 @@
 # § 6. Piiririba
 
-(1) Piiririba on maismaal kuni 10 meetri laiune riigipiiriga paralleelselt kulgev maa-ala piirijoonest sisemaa poole. Looduslikul piirijoonel on piiriribaks maa-ala piirijõe, -oja või -tee sisemaa suunalisi lookeid ühendava sirge lähtejooneni ning sellega paralleelselt kulgev kuni 10 meetri laiune maariba sisemaa poole.
+(1) Piiririba moodustab välispiiril riigipiirist, piirijõe või -oja kaldast või piiriteest sisemaa poole asuv maa-ala, kus on lubatud üksnes tegevus, mis on seotud piirimärgi ja piiririba korrashoidmise ja kontrollimisega ning riigipiiri valvamise või riigipiiri ületava kommunikatsiooni remontimise ja hooldamisega.
 
-(2) Linnas või muus asulas kehtestatakse piiririba vastavalt vajadusele.
+(2) [Kehtetu]
 
-(3) Piiririba konkreetne laius ja hooldamise kord kehtestatakse riikidevaheliste lepingutega.
+(2¹) Narva jõe kaldal piiririba ei ole.
 
-(3¹) Piiririba kujunduse ja selle elementide kirjelduse välispiiri maismaaosal ja piiriveekogudel kehtestab Vabariigi Valitsus määrusega, võttes arvesse sõlmitud välislepinguid.
+(3) Piiririba laiuse määrab Vabariigi Valitsus määrusega, arvestades piiririba kujundust ja selle elementide rajamise vajadust, taristu ohutuseks vajaliku maa-ala suurust ning looduslikke tingimusi.
 
-(4) Piiririba maa-ala on riigi omand.
+(3¹) Piiririba kujunduse ja selle elementide kirjelduse välispiiri maismaaosal kehtestab Vabariigi Valitsus määrusega, võttes arvesse sõlmitud välislepinguid.
 
-(5) Piiriribal on keelatud igasugune tegevus, mis ei ole seotud piirimärkide ja piiririba korrashoidmise ja kontrollimise ning riigipiiri valvamisega või sisepiiri ületamisega.
+(4) [Kehtetu]
+
+(5) Piiriribal asuva kommunikatsiooni remontimine ja hooldamine tuleb kooskõlastada Politsei- ja Piirivalveametiga vähemalt 48 tundi enne tööde tegemist või erakorralisel juhul esimesel võimalusel.

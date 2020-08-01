@@ -6,4 +6,4 @@
 
 (3) Riigipiiri valvamisel osaleb politsei õhuruumi valvamises.
 
-(4) Riigipiiri valvamiseks võib politsei liikuda takistamatult jalgsi ja sõidukitega riigipiiri ja piiriveekogudega piirnevatel või sinna viivatel ajutistel ja erateedel, kallasradadel ning eramaadel ilma omaniku või valdaja nõusolekuta.
+(4) Riigipiiri valvamiseks võib politsei omaniku või valdaja nõusolekuta liikuda takistamatult jalgsi ja sõidukitega riigipiiri ja piiriveekogudega piirnevatel või sinna viivatel ajutistel ja erateedel, kallasradadel ja eramaal ning ajutiselt paigaldada loetletud objektidele käesoleva seaduse § 9⁵ lõikes 1 nimetatud tehnilisi, sealhulgas elektroonilisi seadmeid.
