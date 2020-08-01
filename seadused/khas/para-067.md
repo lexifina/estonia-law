@@ -1,3 +1,3 @@
-# § 67. Ülikooliseaduse kehtetuks tunnistamine
+# § 67.
 
-Ülikooliseadus tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]

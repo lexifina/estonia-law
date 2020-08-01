@@ -1,3 +1,3 @@
-# § 51. Eesti Vabariigi haridusseaduse muutmine
+# § 51.
 
-Eesti Vabariigi haridusseaduses tehakse järgmised muudatused:
+–
