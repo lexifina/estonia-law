@@ -32,6 +32,8 @@ Registrikaardile kantakse:
 
 - 13) märge osade registreerimise kohta Eesti väärtpaberite registris või märge aktsiaraamatu pidaja kohta;
 
+- 13¹) märge osa võõrandamise ja pantimise käsutustehingu vorminõudest loobumise kohta;
+
 - 14) majandusaasta algus ja lõpp;
 
 - 15) pankrotiandmed ja andmed tagatisvara halduri määramise kohta vastavalt käesoleva seadustiku §-le 58;
