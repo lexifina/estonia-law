@@ -10,9 +10,9 @@
 
 (4) Töötuskindlustushüvitise suurus ühe kalendripäeva eest on alljärgnev protsent käesoleva paragrahvi lõigete 1–3 alusel leitud ühe kalendripäeva töötasust:
 
-- 1) 50% esimesest kuni 100. kalendripäevani;
+- 1) 60% esimesest kuni 100. kalendripäevani;
 
-- 2) 40% 101-st kuni 360. kalendripäevani.
+- 2) 40% 101. kalendripäevast kuni töötuskindlustushüvitise perioodi lõpuni.
 
 (5) Kui käesoleva paragrahvi alusel arvutatud kindlustatu töötuskindlustushüvitise suurus ühe kalendripäeva eest on väiksem kui 50 protsenti eelmise kalendriaasta töölepingu seaduse § 29 lõike 5 alusel kehtestatud kuu töötasu alammäära alusel arvutatud kalendripäeva töötasu alammäärast, võrdub ühe kalendripäeva töötuskindlustushüvitise suurus 50 protsendiga viimatinimetatust. Kalendripäeva töötasu alammäära arvutamisel jagatakse kuu töötasu alammäär arvuga 30.
 
