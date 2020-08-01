@@ -2,9 +2,9 @@
 
 (1) Tegevusloa taotluse esitab taotleja Haridus- ja Teadusministeeriumile Eesti Hariduse Infosüsteemi.
 
-(2) Tegevusloa taotluse lahendab Haridus- ja Teadusministeerium. Tegevusloa kontrolliesemesse kuuluvate nõuete täitmise tuvastab käesoleva paragrahvi lõikes 4 nimetatud andmete ja dokumentide alusel Keeleinspektsioon eelhaldusaktiga.
+(2) Tegevusloa taotluse lahendab Haridus- ja Teadusministeerium. Tegevusloa kontrolliesemesse kuuluvate nõuete täitmise tuvastab käesoleva paragrahvi lõikes 4 nimetatud andmete ja dokumentide alusel Keeleamet eelhaldusaktiga.
 
-(3) Keeleinspektsioon tuvastab 30 päeva jooksul eelhaldusaktiga käesoleva seaduse §-s 28² nimetatud tegevusloa kontrolliesemesse kuuluvate nõuete täitmise käesoleva paragrahvi lõikes 4 nimetatud andmete ja dokumentide alusel.
+(3) Keeleamet tuvastab 30 päeva jooksul eelhaldusaktiga käesoleva seaduse §-s 28² nimetatud tegevusloa kontrolliesemesse kuuluvate nõuete täitmise käesoleva paragrahvi lõikes 4 nimetatud andmete ja dokumentide alusel.
 
 (4) Tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatule järgmised dokumendid:
 
@@ -14,4 +14,4 @@
 
 (5) Haridus- ja Teadusministeerium vaatab tegevusloa taotluse läbi kolme kuu jooksul käesoleva paragrahvi lõikes 4 nimetatud andmete ja dokumentide esitamisest arvates. Taotluse lahendamise tähtaeg hakkab kulgema arvates kõigi nõutavate andmete ja dokumentide esitamisest.
 
-(6) Käesoleva paragrahvi lõigetes 3 ja 5 nimetatud tähtaegade kulgemine peatub, kui Keeleinspektsioon annab taotlejale tähtaja puuduste kõrvaldamiseks. Tähtaegade kulgemine jätkub pärast puuduste kõrvaldamise tähtpäeva saabumist.
+(6) Käesoleva paragrahvi lõigetes 3 ja 5 nimetatud tähtaegade kulgemine peatub, kui Keeleamet annab taotlejale tähtaja puuduste kõrvaldamiseks. Tähtaegade kulgemine jätkub pärast puuduste kõrvaldamise tähtpäeva saabumist.

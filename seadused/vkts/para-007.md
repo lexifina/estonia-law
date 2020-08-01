@@ -18,6 +18,6 @@
 
 (3²) Pädeval asutusel on kohustus käesoleva paragrahvi lõike 3 punktis 3 nimetatud dokumendid esitada taotlejale kahe kuu jooksul alates välisriigi pädeva asutuse nõudmisest.
 
-(4) Tugikeskus on isik, asutus või organ, kes annab koostöös pädevate asutuste ja teiste tugikeskustega taotlejatele, välisriigi tugikeskustele ja vajaduse korral muudele isikutele teavet välisriigi kutsekvalifikatsioonide tunnustamise kohta Eestis, sealhulgas reguleeritud ametikohta või kutseala reguleerivate õigusaktide kohta, ning vajaduse korral aitab taotlejatel kasutada käesoleva seadusega neile antud õigusi. Käesoleva seaduse tähenduses on tugikeskused Haridus- ja Teadusministeerium ning lepingu alusel riigi sihtasutus, mis täidab Eestis akadeemilise tunnustamise infokeskuse (ENIC/NARIC keskus) ülesandeid.
+(4) Tugikeskus on isik, asutus või organ, kes annab koostöös pädevate asutuste ja teiste tugikeskustega taotlejatele, välisriigi tugikeskustele ja vajaduse korral muudele isikutele teavet välisriigi kutsekvalifikatsioonide tunnustamise kohta Eestis, sealhulgas reguleeritud ametikohta või kutseala reguleerivate õigusaktide kohta, ning vajaduse korral aitab taotlejatel kasutada käesoleva seadusega neile antud õigusi. Käesoleva seaduse tähenduses on tugikeskus Haridus- ja Noorteamet, mis täidab Eestis akadeemilise tunnustamise infokeskuse (ENIC/NARIC keskus) ülesandeid.
 
 (5) [Kehtetu]

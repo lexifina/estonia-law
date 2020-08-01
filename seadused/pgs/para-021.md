@@ -12,6 +12,6 @@
 
 (6) Käesoleva paragrahvi lõikes 5 sätestatud keele- ja kultuuriõppeks võimaluste loomise tingimused ja korra kehtestab Vabariigi Valitsus.
 
-(7) Käesoleva paragrahvi lõikes 5 sätestatud keele- ja kultuuriõppeks võimaluste loomise koordineerimist, sealhulgas keele- ja kultuuriõppeks vajalike materjalide hankimist, korraldab Haridus- ja Teadusministeerium.
+(7) Käesoleva paragrahvi lõikes 5 sätestatud keele- ja kultuuriõppeks võimaluste loomise koordineerimist, sealhulgas keele- ja kultuuriõppeks vajalike materjalide hankimist, korraldab Haridus- ja Noorteamet.
 
-(8) Keele- ja kultuuriõppeks vajalike materjalide hankimise korraldamiseks võib valdkonna eest vastutav minister sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(8) [Kehtetu]

@@ -16,7 +16,7 @@
 
 (2) Eesti hariduse infosüsteemi vastutav töötleja on Haridus- ja Teadusministeerium ning volitatud töötleja määratakse andmekogu põhimääruses.
 
-(2¹) Eesti hariduse infosüsteemi volitatud töötleja ülesandeid võib halduslepingu alusel täita eraõiguslik juriidiline isik vastutava töötleja poolt ettenähtud ulatuses.
+(2¹) [Kehtetu]
 
 (2²) Eesti hariduse infosüsteemis töödeldakse andmeid:
 
@@ -42,6 +42,6 @@
 
 (4) Eesti hariduse infosüsteemi asutab ning selle põhimääruse, sealhulgas andmete koosseisu ja säilitamise tähtaja, kehtestab Vabariigi Valitsus määrusega.
 
-(4¹) Valdkonna eest vastutav minister võib käesoleva paragrahvi lõike 4 alusel asutatud andmekogu põhimääruses sätestatud riigikutseõppeasutuste õppekavadele ja erakutseõppeasutuste ning munitsipaalomandis olevate kutseõppeasutuste kutsehariduse õppekavadele hinnangu andmiseks sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(4¹) [Kehtetu]
 
 (5) Eesti hariduse infosüsteemi alamregistriks olevale õppekavade ja koolituslubade alamregistrile kohaldatakse majandustegevuse seadustiku üldosa seaduses registri kohta sätestatut, arvestades käesolevas seaduses sätestatud erisusi.

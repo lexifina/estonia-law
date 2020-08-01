@@ -6,9 +6,9 @@
 
 (3) Õppekirjandusele esitatavad nõuded, õppekirjanduse retsenseerimisele ja retsensentidele esitatavad miinimumnõuded ning riigi poolt tagatava minimaalse õppekirjanduse liigid klassiti ja õppeaineti kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Õppekirjanduse väljaandja teeb riiklikule õppekavale vastava õppekirjanduse kättesaadavaks ka digitaalses vormis Haridus- ja Teadusministeeriumi peetavas portaalis Haridus- ja Teadusministeeriumi ning õppekirjanduse väljaandja vahel kokku lepitud tingimustel ja korras.
+(4) Õppekirjanduse väljaandja teeb riiklikule õppekavale vastava õppekirjanduse kättesaadavaks ka digitaalses vormis Haridus- ja Noorteameti peetavas portaalis Haridus- ja Teadusministeeriumi ning õppekirjanduse väljaandja vahel kokku lepitud tingimustel ja korras.
 
-(5) Valdkonna eest vastutav minister võib digitaalse õppekirjanduse portaali pidamiseks sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(5) [Kehtetu]
 
 (6) Õppekirjanduse väljaandja kannab valdkonna eest vastutava ministri määruses kehtestatud nõuetele vastava õppekirjanduse andmed hariduse infosüsteemi õppekirjanduse alamregistrisse.
 

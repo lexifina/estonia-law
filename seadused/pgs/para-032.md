@@ -18,9 +18,9 @@
 
 (2) Testide andmekogu asutab ning selle põhimääruse, sealhulgas andmete koosseisu ja säilitamise tähtaja, kehtestab Vabariigi Valitsus määrusega.
 
-(3) Testide andmekogu vastutav töötleja on Haridus- ja Teadusministeerium ning volitatud töötleja määratakse andmekogu põhimääruses.
+(3) Testide andmekogu vastutav töötleja on Haridus- ja Noorteamet ning volitatud töötleja määratakse andmekogu põhimääruses.
 
-(4) Testide andmekogu volitatud töötleja ülesandeid võib halduslepingu alusel täita eraõiguslik juriidiline isik vastutava töötleja poolt ettenähtud ulatuses.
+(4) [Kehtetu]
 
 (5) Testide andmekogusse kogutakse järgmisi andmeid:
 

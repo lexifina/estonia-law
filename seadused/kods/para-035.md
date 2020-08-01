@@ -28,8 +28,8 @@
 
 (10) Kodakondsuse taotleja eesti keele ning kodakondsuse seaduse ja Eesti Vabariigi põhiseaduse tundmise eksami sooritamise ulatuse ja viisi määramise või nimetatud eksamite sooritamisest vabastamise tingimused ja korra kehtestab Vabariigi Valitsus.
 
-(10¹) Käesoleva paragrahvi 6.–9. lõikes nimetatud eksperdikomisjoni teenindamise korraldab Haridus- ja Teadusministeerium.
+(10¹) Käesoleva paragrahvi 6.–9. lõikes nimetatud eksperdikomisjoni teenindamise korraldab Haridus- ja Noorteamet.
 
-(10²) Valdkonna eest vastutav minister võib käesoleva paragrahvi 6.–9. lõikes nimetatud eksperdikomisjoni teenindamise korraldamiseks sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(10²) [Kehtetu]
 
 (11) Käesoleva paragrahvi 6.–9. lõikes nimetatud eksperdikomisjoni moodustab ja selle töökorralduse kehtestab käskkirjaga valdkonna eest vastutav minister kooskõlastatult valdkonna eest vastutava ministriga.

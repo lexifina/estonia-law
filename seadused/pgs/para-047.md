@@ -1,8 +1,8 @@
 # § 47. Soovituse andmine õppe ja kasvatuse korraldamiseks ning tugiteenuste rakendamiseks
 
-(1) Haridus- ja Teadusministeerium korraldab soovituste andmise õppe ja kasvatuse korraldamiseks ning tugiteenuste rakendamiseks.
+(1) Haridus- ja Noorteamet korraldab soovituste andmise õppe ja kasvatuse korraldamiseks ning tugiteenuste rakendamiseks.
 
-(2) Valdkonna eest vastutav minister võib käesoleva paragrahvi lõikes 1 nimetatud ülesande täitmiseks sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teeb järelevalvet Haridus- ja Teadusministeerium.
+(2) [Kehtetu]
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud soovituse andja (edaspidi kooliväline nõustamismeeskond) peab soovituse andmisel kaasama haridus-, sotsiaal- ja tervishoiuvaldkonna spetsialistid.
 
