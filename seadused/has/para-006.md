@@ -45,3 +45,5 @@
 - 19) [Kehtetu]
 
 - 20) kehtestab riigiharidusasutuste (välja arvatud ülikoolide) ühiselamute ja õpilaskodude kasutusse andmise tingimused ja korra.
+
+(3) Haridus- ja Teadusministeeriumi valitsemisalas täidab õigusaktidest tulenevaid riigikooli pidaja rakenduslikke ülesandeid Haridus- ja Noorteamet, kui ameti põhimääruses on nende ülesannete täitmine sätestatud.

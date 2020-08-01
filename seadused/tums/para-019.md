@@ -64,7 +64,9 @@
 
 - 3) mida maksab üliõpilasele riigi või kohaliku omavalitsuse teadus- ja arendusasutus või avalik-õigusliku juriidilise isikuna või sellise isiku asutusena tegutsev teadus- ja arendusasutus seoses tema õppe- ja teadustööga;
 
-- 4) mida maksab välisriigi valitsus või välisriigi kohaliku omavalitsuse üksus või rahvusvaheline või valitsustevaheline organisatsioon.
+- 4) mida maksab välisriigi valitsus või välisriigi kohaliku omavalitsuse üksus või rahvusvaheline või valitsustevaheline organisatsioon;
+
+- 5) mida maksab Haridus- ja Noorteamet.
 
 (6) Tulumaksuga ei maksustata stipendiumi, mida maksab § 11 lõikes 1 sätestatud nimekirja kantud või § 11 lõikes 10 nimetatud isik, kui on täidetud järgmised tingimused:
 

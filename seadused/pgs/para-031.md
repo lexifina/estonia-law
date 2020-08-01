@@ -4,9 +4,9 @@
 
 (2) Gümnaasiumi lõpueksamid on riigieksamid ja gümnaasiumi koolieksam. Gümnaasiumi lõpueksamite ettevalmistamise ja läbiviimise ning eksamitööde koostamise, hindamise ja säilitamise tingimused ja korra kehtestab valdkonna eest vastutav minister.
 
-(2¹) Riigieksamite ettevalmistamist ja läbiviimist, eksamitööde koostamist, hindamist ja säilitamist ning riigieksamitunnistuste väljastamist korraldab Haridus- ja Teadusministeerium.
+(2¹) Riigieksamite ettevalmistamist ja läbiviimist, eksamitööde koostamist, hindamist ja säilitamist ning riigieksamitunnistuste väljastamist korraldab Haridus- ja Noorteamet.
 
-(2²) Riigieksamite ettevalmistamiseks, läbiviimise korraldamiseks, eksamitööde koostamiseks, hindamiseks ja säilitamiseks ning riigieksamitunnistuste väljastamiseks võib valdkonna eest vastutav minister sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(2²) [Kehtetu]
 
 (3) Riigieksamite ettevalmistamisel lähtutakse gümnaasiumi riiklikus õppekavas määratletud kõigile õpilastele kohustuslikest õpitulemustest.
 
@@ -30,4 +30,4 @@
 
 (11) Gümnaasiumi lõputunnistuse ja riigieksamitunnistuse statuudi ja vormi kehtestab Vabariigi Valitsus.
 
-(12) Keskhariduse omandanud isik tasub sama õppeaine riigieksami korduvaks sooritamiseks registreerimise eest riigilõivu. Kui riigieksamite läbiviimise korraldamine on käesoleva paragrahvi lõike 2² alusel sõlmitud halduslepinguga üle antud riigi sihtasutusele, riigilõivu ei võeta, kuid sihtasutusel on õigus võtta riigieksami korduvaks sooritamiseks registreerimise eest tasu, mille suurus ei ületa riigilõivuseaduse alusel selleks võetava riigilõivu määra.
+(12) Keskhariduse omandanud isik tasub sama õppeaine riigieksami korduvaks sooritamiseks registreerimise eest riigilõivu.

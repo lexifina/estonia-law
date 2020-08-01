@@ -4,9 +4,9 @@
 
 (2) Põhikooli lõpueksamid on põhikooli ühtsete ülesannetega eksamid (edaspidi ühtne põhikooli lõpueksam) ja kooli kinnitatud materjalidega põhikooli koolieksamid (edaspidi põhikooli koolieksamid). Põhikooli lõpueksamite ettevalmistamise ja läbiviimise ning eksamitööde koostamise, hindamise ja säilitamise tingimused ja korra kehtestab valdkonna eest vastutav minister.
 
-(2¹) Ühtsete põhikooli lõpueksamite ettevalmistamist ja läbiviimist ning eksamitööde koostamist, hindamist ja säilitamist korraldab Haridus- ja Teadusministeerium.
+(2¹) Ühtsete põhikooli lõpueksamite ettevalmistamist ja läbiviimist ning eksamitööde koostamist, hindamist ja säilitamist korraldab Haridus- ja Noorteamet.
 
-(2²) Ühtsete põhikooli lõpueksamite ettevalmistamiseks, läbiviimise korraldamiseks ning eksamitööde koostamise, hindamise ja säilitamise korraldamiseks võib valdkonna eest vastutav minister sõlmida riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(2²) [Kehtetu]
 
 (3) Põhikooli lõpetamiseks põhikooli riikliku õppekava järgi sooritatakse ühtsed põhikooli lõpueksamid või põhikooli riiklikus õppekavas sätestatud juhtudel põhikooli koolieksam järgmistes ainetes:
 

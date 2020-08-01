@@ -44,4 +44,4 @@
 
 (5) Valdkonna eest vastutav minister kehtestab noorte- ja projektlaagri juhataja ja kasvataja kvalifikatsiooninõuded ning neile vastavuse tõendamise korra.
 
-(6) Noorte- ja projektlaagri juhataja ja kasvatajana võib töötada ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Eesti Noorsootöö Keskus.
+(6) Noorte- ja projektlaagri juhataja ja kasvatajana võib töötada ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Haridus- ja Noorteamet.

@@ -12,9 +12,9 @@
 
 (2) Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmist hinnatakse eksamil, mis toimub eesti keeles. Eksami läbiviimise korra kehtestab Vabariigi Valitsus.
 
-(2¹) Eksamid valmistab ette, eksamimaterjalide koostamist koordineerib, eksamid korraldab ja tunnistused väljastab Haridus- ja Teadusministeerium.
+(2¹) Eksamite koostamist koordineerib, eksamid korraldab ja tunnistused väljastab Haridus- ja Noorteamet.
 
-(2²) Valdkonna eest vastutav minister võib sõlmida eksamite ettevalmistamiseks, eksamimaterjalide koostamise koordineerimiseks, eksamite korraldamiseks ja tunnistuste väljastamiseks riigi sihtasutusega halduslepingu. Halduslepingu täitmise üle teostab järelevalvet Haridus- ja Teadusministeerium.
+(2²) [Kehtetu]
 
 (3) Eksami sooritanud isikule antakse vastav tunnistus.
 
@@ -24,9 +24,9 @@
 
 (6) Testide andmekogu põhimääruse, sealhulgas andmete koosseisu, nende säilitamise tähtajad ja juurdepääsuõigused, kehtestab Vabariigi Valitsus määrusega.
 
-(7) Testide andmekogu vastutav töötleja on Haridus- ja Teadusministeerium ning volitatud töötleja määratakse andmekogu põhimääruses.
+(7) Testide andmekogu vastutav töötleja on Haridus- ja Noorteamet ning volitatud töötleja määratakse andmekogu põhimääruses.
 
-(7¹) Testide andmekogu volitatud töötleja ülesandeid võib halduslepingu alusel täita eraõiguslik juriidiline isik vastutava töötleja poolt ettenähtud ulatuses.
+(7¹) [Kehtetu]
 
 (8) Eksamite ja tunnistuste andmekogus olevatele andmetele on juurdepääsuõigus eksamite ja tunnistuste andmekogusse kantud isikul teda puudutavate andmete osas, samuti teistel isikutel seaduse või välislepinguga ettenähtud ülesannete täitmiseks.
 

@@ -1,6 +1,6 @@
-# § 31. Inspektsiooni õigused ja kohustused
+# § 31. Ameti õigused ja kohustused
 
-(1) Inspektsioonil on riikliku ja haldusjärelevalve teostamisel õigus:
+(1) Ametil on riikliku ja haldusjärelevalve teostamisel õigus:
 
 - 1) teha tasemeeksameid korraldava asutuse juhile ettepanek tunnistada avaliku teenistuja, töötaja või füüsilisest isikust ettevõtja eesti keele tasemetunnistus või enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistus kehtetuks käesoleva seaduse § 28 lõikes 5 kirjeldatud juhul;
 
@@ -12,4 +12,4 @@
 
 - 5) tutvuda tasemeeksamiks ettevalmistamisele suunatud eesti keele täienduskoolituse korraldusega ning viibida selle koolituse läbiviimise juures.
 
-(2) Inspektsiooni ametiisik on kohustatud oma tööülesannete täitmisel esitama ametitõendi.
+(2) Ameti ametiisik on kohustatud oma tööülesannete täitmisel esitama ametitõendi.

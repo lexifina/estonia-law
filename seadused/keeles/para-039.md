@@ -8,4 +8,4 @@
 
 - 3) kõrgtaseme keeleoskuse tunnistus eesti keele C1-taseme tunnistusele.
 
-(2) Enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistust arvestatakse keeleoskusnõude täitmist tõendava dokumendina isiku puhul, kelle keeleoskus on tööandja hinnangul piisav vastaval töö- või ametikohal töötamiseks. Tööandjal on kahtluse korral õigus pöörduda inspektsiooni poole hinnangu saamiseks isiku keeleoskuse piisavuse kohta.
+(2) Enne 1999. aasta 1. juulit välja antud tööalase keeleoskuse kategooriatunnistust arvestatakse keeleoskusnõude täitmist tõendava dokumendina isiku puhul, kelle keeleoskus on tööandja hinnangul piisav vastaval töö- või ametikohal töötamiseks. Tööandjal on kahtluse korral õigus pöörduda ameti poole hinnangu saamiseks isiku keeleoskuse piisavuse kohta.
