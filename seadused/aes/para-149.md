@@ -9,3 +9,5 @@
 (4) Osa võõrandamise käsutustehing peab olema notariaalselt tõestatud. Osa võõrandamise käsutustehingu tõestanud notar saadab lepingu tõestamisest alates kahe päeva jooksul äriregistri pidajale valdkonna eest vastutava ministri kehtestatud vormis teate osa võõrandamise kohta.
 
 (5) Käesoleva paragrahvi 4. lõikes sätestatut ei kohaldata Eesti väärtpaberite registris registreeritud osade võõrandamisel.
+
+(6) Kui osaühingu osakapital on vähemalt 10 000 eurot ja täielikult sisse makstud, võib põhikirjaga loobuda käesoleva paragrahvi 4. lõikes sätestatud vorminõudest ja näha ette, et osa võõrandamise käsutustehing tehakse vähemalt kirjalikku taasesitamist võimaldavas vormis. Põhikirja sellise kinnitamise või muutmise otsuse poolt, millega loobutakse käesoleva paragrahvi 4. lõikes sätestatud vorminõudest või see taastatakse, peavad olema kõik osaühingu osanikud.

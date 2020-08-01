@@ -1,8 +1,8 @@
 # § 148. Osa
 
-(1) Osa väikseim nimiväärtus on üks euro.
+(1) Osa väikseim nimiväärtus on üks sent.
 
-(2) Kui osa nimiväärtus on suurem kui üks euro, peab see olema ühe euro täiskordne.
+(2) Kui osa nimiväärtus on suurem kui üks sent, peab see olema ühe sendi täiskordne.
 
 (3) Osad võivad olla ühesuguse või erineva nimiväärtusega. Osadest võivad põhikirja kohaselt tuleneda erinevad õigused. Ühesuguste õigustega osad moodustavad osade ühe liigi.
 
