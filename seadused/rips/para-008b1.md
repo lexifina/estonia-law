@@ -1,13 +1,3 @@
 # § 8¹. Sõidukite maanteepiiripunkti sisenemise korraldamine
 
-(1) Sõidukite maanteepiiripunkti sisenemise korraldamine on riigipiiri ületada soovivate sõidukite ootejärjekorda võtmise, ootejärjekorras ootamise, piiriületuse ooteala kasutamise ja maanteepiiripunkti suunamise korraldamine.
-
-(2) Kui see on vajalik liiklusohutuse tagamiseks, looduskeskkonda kahjustava mõju vähendamiseks, sõidukite maanteepiiripunkti sisenemise korraldamiseks ja avaliku korra tagamiseks, suunab politsei riigipiiri ületada sooviva sõiduki piiriületuse ootealale, kasutades selleks vajaduse korral liikluskorraldusvahendeid. Ootealale ei suunata sõidukit, mis ei ole mootorsõiduk liiklusseaduse tähenduses, ega kindlal marsruudil liikuvat liiniveo bussi ühistranspordiseaduse tähenduses.
-
-(3) Politsei võib sõiduki lubada maanteepiiripunkti ilma ootejärjekorras kohta võtmata, ootejärjekorras ootamata ja piiriületuse ooteala läbimata, kui see on vajalik avaliku korra, riigi julgeoleku või rahva tervise kaitse kaalutlustel või kui selleks on teenistuslik vajadus või see tuleneb seadusest, välislepingust või rahvusvahelisest tavast või selleks on muu avalik huvi. Sellisel juhul sõiduki piiriületuse ooteala kasutamise ega piiriületuse ootejärjekorras koha võtmise eest tasu ei võeta. Käesolevas lõikes sätestatud ülesannet ei tohi üle anda kohalikule omavalitsusele ega eraõiguslikule juriidilisele isikule.
-
-(4) Piiriületuse ooteala teenuse pakkuja kehtestab sõidukite piiriületuse ootejärjekorras ootamise ja maanteepiiripunkti suunamise korraldamiseks piiriületuse ooteala kasutamise eeskirja, milles sätestatakse ootealale sisenemise, sealt väljumise ja ootealal viibimise kord. Kui piiriületuse ooteala teenuse pakkuja on kohalik omavalitsus või eraõiguslik juriidiline isik, kehtestab ta ooteala kasutamise eeskirja pärast Siseministeeriumilt selleks kooskõlastuse saamist. Ooteala kasutamise eeskirja järgimine on ootealal viibivale isikule ja sõidukile kohustuslik.
-
-(5) Piiriületuse ooteala peab olema tähistatud piiriületuse ootealana ja sellel peab olema püsikatend, mis on projekteeritud, ehitatud ja tähistatud kooskõlas vastava koormusega avalikult kasutatavale parkimisalale ettenähtud nõuetega.
-
-(6) Kui valdkonna eest vastutav minister annab piiriületuse ooteala teenuse korraldamise ülesande halduslepinguga üle kohalikule omavalitsusele või eraõiguslikule juriidilisele isikule, määratakse nõuded pakutavale teenusele kindlaks halduslepingus. Piiriületuse ooteala teenuse pakkuja võib ootealal pakkuda ka muid teenuseid, mille kasutamine ei ole sõiduki ega piiri ületada sooviva isiku jaoks kohustuslik, ja võtta nende eest täiendavat tasu.
+[Kehtetu]

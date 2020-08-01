@@ -1,11 +1,13 @@
 # § 14¹. Laevaluba
 
-(1) Välisriigi laeva, millel on tuumaseade, tuumarelv või mille lastiks on radioaktiivsed ained või muu riiklikul mitteärilisel eesmärgil kasutatava välisriigi laeva sisenemiseks sisemerre peab välisriik taotlema Välisministeeriumilt diplomaatiliste kanalite kaudu laevaluba vähemalt 14 kalendripäeva enne kavandatavat sisenemist.
+(1) Kui välisriigi laeval on tuumaseade või -relv või selle lastiks on radioaktiivsed ained, või see on muu riiklikul mitteärilisel eesmärgil kasutatav laev, mida ei kasutata mereuuringute tegemiseks, peab välisriik laeva sisenemiseks sisemerre taotlema Välisministeeriumilt diplomaatiliste kanalite kaudu laevaloa vähemalt 14 kalendripäeva enne kavandatavat sisenemist.
+
+(1¹) Kui välisriigi laeva soovitakse kasutada mereuuringute tegemiseks veeseaduse tähenduses, peab välisriik, välisriigi kodanik või juriidiline isik või rahvusvaheline organisatsioon laeva sisenemiseks sisemerre taotlema Keskkonnaministeeriumilt laevaloa vähemalt 14 kalendripäeva enne kavandatavat sisenemist.
 
 (2) Laevaloa taotlemise ja andmise korra ning laevaloa taotluse vormi kehtestab Vabariigi Valitsus.
 
 (3) Laevaluba ei pea taotlema laev, mis tegeleb inimelude päästmise või merereostuse likvideerimisega.
 
-(4) Välisministeerium või välisesindus teatab välisriigile laevaloa taotlemise kohta tehtud otsusest seitse kalendripäeva enne kavandatavat sisenemist.
+(4) Välisministeerium, Keskkonnaministeerium või välisesindus teatab välisriigile laevaloa taotlemise kohta tehtud otsusest seitse kalendripäeva enne kavandatavat sisenemist.
 
 (5) Välisriigi sõjalaeva Eesti territoriaal- või sisevetesse sisenemise suhtes kohaldatakse riigikaitseseadust.
