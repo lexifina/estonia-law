@@ -14,7 +14,9 @@
 
 - 3) poolte kokkuleppel.
 
-(3) Kindlustatul, kellele on makstud töötutoetust tööturuteenuste ja -toetuste seaduse alusel, on õigus töötuskindlustushüvitisele juhul, kui ta on pärast töötutoetuse maksmise lõpetamist töötanud, olnud avalikus teenistuses või osutanud teenust võlaõigusliku lepingu alusel ja ta vastab muudele käesolevas seaduses sätestatud töötuskindlustushüvitise saamise tingimustele.
+(2¹) Kindlustatul ei teki õigust töötuskindlustushüvitisele tööturuteenuste ja -toetuste seaduse §-s 4² sätestatud ajutise töötamise alusel.
+
+(3) Kindlustatul, kellele on makstud töötutoetust tööturuteenuste ja -toetuste seaduse alusel, on õigus töötuskindlustushüvitisele juhul, kui ta on pärast töötutoetuse maksmise lõpetamist töötanud, olnud avalikus teenistuses või osutanud teenust võlaõigusliku lepingu alusel, välja arvatud tööturuteenuste ja -toetuste seaduse §-s 4² nimetatud ajutine töötamine, ja ta vastab muudele käesolevas seaduses sätestatud töötuskindlustushüvitise saamise tingimustele.
 
 (4) Kindlustatul, kelle viimane töö- või teenistussuhe öeldi üles koondamise tõttu või kes ütles töölepingu üles töölepingu seaduse § 37 lõike 5 alusel ning kes vastab käesoleva paragrahvi lõikes 1 sätestatule, on õigus töötuskindlustushüvitisele:
 

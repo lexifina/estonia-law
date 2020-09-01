@@ -2,7 +2,7 @@
 
 (1) Töötuskindlustushüvitise maksmine lõpetatakse enne käesoleva seaduse § 8 lõike 1 punktides 1–3 nimetatud perioodi lõppemist:
 
-- 1) töötuna arveloleku lõpetamise päevale järgnevast päevast arvates, kui kindlustatu töötuna arvelolek lõpetatakse tööturuteenuste ja -toetuste seaduse § 7 lõike 1 punktide 1, 3, 4 ja 7–9 alusel;
+- 1) töötuna arveloleku lõpetamise päevale järgnevast päevast arvates, kui kindlustatu töötuna arvelolek lõpetatakse tööturuteenuste ja -toetuste seaduse § 7 lõike 1 punktide 1, 3 ja 7–12 alusel;
 
 - 2) hüvitise saamise õigust mõjutavate asjaolude tekkimise päevale järgnevast päevast arvates, kui kindlustatu keeldub mõjuva põhjuseta tööturuteenuste ja -toetuste seaduse §-s 10 sätestatud individuaalse tööotsimiskava täitmisest või sama seaduse § 12 lõigetes 3 ja 4 sätestatud sobivast tööst;
 

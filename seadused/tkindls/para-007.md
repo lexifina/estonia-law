@@ -16,7 +16,9 @@
 
 (2²) Töötuskindlustusstaažina ei arvestata perioodi, millal isik kasutas rasedus- ja sünnituspuhkust, lapsendaja puhkust, lapsehoolduspuhkust, poolte kokkuleppel antavat tasustamata puhkust, oli ajutiselt töövõimetu ravikindlustuse seaduse tähenduses või viibis aja- või asendusteenistuses, välja arvatud periood, millal isikul tekib töötuskindlustusstaaž käesoleva paragrahvi lõike 1 või 2 kohaselt.
 
-(3) Kindlustusstaaži arvestus lõpetatakse ja kindlustusstaaž loetakse nulliks päevast, mil kindlustatule määratakse töötuskindlustushüvitis käesoleva seaduse alusel. Kindlustatu tööle asumisel algab kindlustusstaaži arvestus uuesti.
+(2³) Töötuskindlustusstaažina ei arvestata perioodi, millal isik töötas ajutiselt tööturuteenuste ja -toetuste seaduse § 4² tähenduses.
+
+(3) Kindlustusstaaži arvestus lõpetatakse ja kindlustusstaaž loetakse nulliks päevast, mil kindlustatule määratakse töötuskindlustushüvitis käesoleva seaduse alusel. Kindlustatu tööle asumisel, välja arvatud ajutine töötamine tööturuteenuste ja -toetuste seaduse § 4² tähenduses, algab kindlustusstaaži arvestus uuesti.
 
 (4) Kindlustusstaaži arvestamisel võetakse aluseks töötuskindlustuse andmekogu andmed, mis:
 
