@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi lõike 1 rakendamisel määrab kohustatud isik vähemalt selle, millistele tunnustele vastavate isikutega ta soovib ärisuhteid vältida ning milliste puhul ta kohaldab tugevdatud hoolsusmeetmeid, sealhulgas hindab kohustatud isik selliste isikutega kaasnevaid riske ning määrab nende riskide maandamiseks asjakohased meetmed.
 
-(4) Krediidiasutuse või finantseerimisasutuse juhatus määrab käesoleva paragrahvi lõike 1 rakendamisel ka selle, kas ärisuhteid kavatsetakse luua Euroopa Majanduspiirkonna välisest riigist pärit isikutega või e-residentidega.
+(4) Krediidiasutuse või finantseerimisasutuse juhatus määrab käesoleva paragrahvi lõike 1 rakendamisel ka selle, kas ärisuhteid kavatsetakse luua Euroopa Majanduspiirkonna välisest riigist pärit isikutega.
