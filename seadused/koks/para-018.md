@@ -14,7 +14,7 @@
 
 - 5) valimisega Vabariigi Presidendiks või Euroopa Parlamendi liikmeks, nimetamisega riigisekretäriks, riigikontrolöriks, õiguskantsleriks, kohtunikuks või prokuröriks;
 
-- 6) nimetamisega sama valla või linna kohaliku omavalitsuse ametnikuks või töötamisega sama valla või linna ametiasutuses töölepingu alusel;
+- 6) nimetamisega sama valla või linna kohaliku omavalitsuse ametnikuks;
 
 - 7) [Kehtetu]
 
