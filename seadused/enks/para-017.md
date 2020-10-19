@@ -1,6 +1,6 @@
 # § 17. Poliitikameetmete liigid
 
-Poliitikameetmete liigid üldise energiatõhususkohustuse täitmisel võivad olla muu hulgas järgmised:
+Poliitikameetmete liigid üldise energiasäästukohustuse täitmisel võivad olla muu hulgas järgmised:
 
 - 1) saastetasud saasteainete heitmisel välisõhku ja aktsiisid, millel on energia lõpptarbimist vähendav mõju;
 
