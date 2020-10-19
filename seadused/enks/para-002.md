@@ -16,6 +16,10 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 7) energia lõpptarbimine – kogu energia, mis tarnitakse tööstus-, transpordi-, teenindus- ja põllumajandussektorile ning kodumajapidamistele, välja arvatud tarned energia muundamise sektorile ja energiatööstusele;
 
+- 7¹) energiaostu riskirühm – sotsiaalhoolekande seaduse tähenduses üksi elav isik või perekond, kelle viimase kuue kuu jooksul saadud igakuine sissetulek pereliikme kohta ei ületa töötasu alammäära;
+
+- 7²) energiaostuvõimetu isik – sotsiaalhoolekande seaduse tähenduses üksi elav isik või perekond, kes on viimase kuue kuu jooksul saanud vähemalt ühel korral toimetulekutoetust ning kelle eelmise kuu sissetulek pereliikme kohta ei ületa töötasu alammäära;
+
 - 8) energiasääst – säästetud energia hulk, mis määratakse, mõõtes või hinnates tarbimist enne ja pärast energiatõhususe parandamise meetme rakendamist olukorras, kus on tagatud võrdsed välistingimused, mis võivad mõjutada energiatarbimist;
 
 - 9) energiatarnija – füüsiline või juriidiline isik, sealhulgas jaotusvõrguettevõtja, kes vastutab energia transpordi eest lõpptarbijale või tarbijapaigaldiseni;
@@ -42,7 +46,11 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 20) koostootmine – soojusenergia ja elektrienergia või mehaanilise energia samaaegne tootmine ühes protsessis;
 
-- 21) lõpptarbija – füüsiline või juriidiline isik, kes kasutab energiat oma vajadusteks. Kütte, jahutuse ja sooja tarbevee lõpptarbijaks kortermajades on ühistud või ühisused, kui energia müüki ei ole korraldatud teisiti;
+- 20¹) lõppkasutaja – füüsiline või juriidiline isik, kes ostab kütet, jahutust ja sooja tarbevett isiklikuks lõpptarbimiseks, või kesksest allikast kütte, jahutuse ja sooja tarbeveega varustatava korteri või hoone elanikust või kasutajast füüsiline või juriidiline isik, kellel ei ole lepingut energiatarnijaga;
+
+- 21) lõpptarbija – füüsiline või juriidiline isik, kes ostab energiat energiatarnijaga sõlmitud lepingu alusel;
+
+- 21¹) mitmeotstarbeline hoone – rohkem kui ühe ehitise kasutusotstarbega elamu või mitteelamu, milles elab või mida kasutab lisaks lõpptarbijale lõppkasutaja;
 
 - 22) nutiarvesti – elektrooniline süsteem, mis on võimeline mõõtma energia tarbimist, andes kohtloetavast arvestist rohkem teavet, ning edastama ja vastu võtma andmeid elektroonilist sidevahendit kasutades;
 
@@ -62,6 +70,6 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 30) üksikmeede – meede, mis aitab parandada energiatõhususe kontrollitavat ja mõõdetavat või hinnatavat paranemist ning mida rakendatakse poliitikameetme tulemusena;
 
-- 31) üldine energiatõhususkohustus – käesolevas seaduses sätestatud kohustus energiasäästu saavutamiseks või energiatõhususe parandamiseks energia tootmisel, ülekandel ja jaotamisel ning energia lõpptarbija juures;
+- 31) üldine energiasäästukohustus – käesolevas seaduses sätestatud kohustus energiasäästu saavutamiseks või energiatõhususe parandamiseks energia tootmisel, ülekandel ja jaotamisel ning energia lõpptarbija juures;
 
 - 32) ülekandevõrguettevõtja – põhivõrguettevõtja elektrituruseaduse tähenduses ja süsteemihaldur maagaasiseaduse tähenduses.

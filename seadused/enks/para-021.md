@@ -1,8 +1,8 @@
-# § 21. Energiatõhususkohustuse jaotuskava
+# § 21. Energiasäästukohustuse jaotuskava
 
-(1) Käesoleva seaduse § 16 lõikes 2 sätestatud energiatõhususkohustuse jaotuskavas määratakse:
+(1) Käesoleva seaduse § 16 lõikes 2 sätestatud energiasäästukohustuse jaotuskavas määratakse:
 
-- 1) üldine energiatõhususkohustus ajavahemikul 2014. aasta 1. jaanuarist kuni 2020. aasta 31. detsembrini;
+- 1) üldine energiasäästukohustus ajavahemikul 2014. aasta 1. jaanuarist kuni 2020. aasta 31. detsembrini;
 
 - 2) poliitikameetmete rakendamise vaheperioodid kuni 2020. aasta 31. detsembrini;
 
@@ -16,8 +16,14 @@
 
 - 7) kõikide poliitikameetmete summaarne energiasääst.
 
-(2) Energiatõhususkohustuse täitmiseks nõutav energiasääst määratakse lõpptarbitava energia säästuna.
+(2) Energiasäästukohustuse täitmiseks nõutav energiasääst määratakse lõpptarbitava energia säästuna.
 
-(3) Esimeses energiatõhususkohustuse jaotuskavas tuleb määrata kaks poliitikameetmete rakendamise vaheperioodi.
+(3) Esimeses energiasäästukohustuse jaotuskavas tuleb määrata kaks poliitikameetmete rakendamise vaheperioodi.
 
 (4) Poliitikameetmete kavandatav energiasääst esitatakse kõikide tulevaste vaheperioodide kohta.
+
+(5) Energiasäästukohustuse jaotuskavas võib ette näha:
+
+- 1) kuidas poliitikameetmete rakendamisel määrata kindlaks energiaostuvõimetud isikud ja energiaostu riskirühma kuuluvad isikud või nendele suunatud teenuste pakkujad;
+
+- 2) kui suures ulatuses toetada poliitikameetmest energiaostuvõimetuid isikuid ja energiaostu riskirühma kuuluvaid isikuid või nendele suunatud teenuste pakkujaid.

@@ -1,8 +1,8 @@
 # § 23. Nõuded poliitikameetmetele
 
-(1) Üldise energiatõhususkohustuse täitmiseks rakendatav poliitikameede peab vastama järgmistele nõuetele:
+(1) Üldise energiasäästukohustuse täitmiseks rakendatav poliitikameede peab vastama järgmistele nõuetele:
 
-- 1) poliitikameede peab kaasa aitama üldise energiatõhususkohustuse täitmisele;
+- 1) poliitikameede peab kaasa aitama üldise energiasäästukohustuse täitmisele;
 
 - 2) iga volitatud isiku, osaleva isiku või avaliku sektori rakendusasutuse kohustused on määratud poliitikameetme aluseks olevates õigusaktides või muudes dokumentides;
 
@@ -16,4 +16,4 @@
 
 - 7) peab olema tagatud poliitikameetme tulemuslikkuse seire ja ette nähtud asjakohased võimalused poliitikameetme muutmiseks juhul, kui poliitikameetme rakendamise tulemusena ei saavutatud algselt kavandatud energiasäästu.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 6 sätestatut kohaldatakse vaid käesoleva seaduse § 17 punktides 3 ja 4 nimetatud poliitikameetmete puhul.
+(2) Käesoleva paragrahvi lõike 1 punktis 6 sätestatut kohaldatakse vaid käesoleva seaduse § 17 punktis 4 nimetatud poliitikameetmete puhul.
