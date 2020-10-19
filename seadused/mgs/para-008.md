@@ -4,7 +4,7 @@
 
 (2) Gaasiettevõtja peab raamatupidamise sise-eeskirjas kehtestama põhimõtted, mille kohaselt peetakse arvestust gaasi ülekande, jaotamise, müügi ja nende tegevustega mitteseotud tegevusalade kohta nii, nagu oleksid kohustatud seda tegema nendel tegevusaladel eraldi tegutsevad ettevõtjad.
 
-(2¹) Gaasiettevõtja peab oma raamatupidamises pidama gaasi müügi arvestust eraldi kodutarbijate ja vabatarbijate kohta.
+(2¹) [Kehtetu]
 
 (2²) Gaasiettevõtja peab kehtestama oma raamatupidamiseeskirjad varade ja kohustuste ning tulude ja kulude jaotamise osas, mida järgitakse käesoleva paragrahvi lõikes 2 nimetatud tegevusalade arvestuses.
 

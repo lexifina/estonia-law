@@ -1,6 +1,6 @@
 # § 3. Riiklik energiatõhususe eesmärk ja tegevuskava
 
-(1) Majandus- ja Kommunikatsiooniministeerium (edaspidi energiasäästu koordinaator) seab riikliku energiatõhususe eesmärgi ja koostab riikliku energiatõhususe tegevuskava.
+(1) Majandus- ja Kommunikatsiooniministeerium (edaspidi energiasäästu koordinaator) seab riikliku energiatõhususe eesmärgi aastani 2020 ja koostab riikliku energiatõhususe tegevuskava.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetud eesmärgi seadmisel võetakse aluseks energia lõpptarbimine, lisaks arvestatakse:
 

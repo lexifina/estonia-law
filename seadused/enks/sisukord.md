@@ -8,17 +8,17 @@
 
 4. peatükk Energia tootmise ja tarnimise tõhususe parandamine
 
-5. peatükk Nõuded energiatarbimise mõõtmisele ja teabe esitamisele lõpptarbijapoolse energiatõhususe parandamiseks
+5. peatükk Nõuded energiatarbimise mõõtmisele ja teabe esitamisele energiatõhususe parandamiseks
 
-6. peatükk Energiatõhususkohustus
+6. peatükk Energiasäästukohustus
 
-- 1. jagu Üldine energiatõhususkohustus
+- 1. jagu Üldine energiasäästukohustus
 
 - 2. jagu Suure energiaettevõtte teabe andmise kohustus
 
-- 3. jagu Energiatõhususkohustuse jaotuskava
+- 3. jagu Energiasäästukohustuse jaotuskava
 
-- 4. jagu Energiatõhususkohustuse täitmine poliitikameetmete abil
+- 4. jagu Energiasäästukohustuse täitmine poliitikameetmete abil
 
 7. peatükk Energiaauditid ja energiajuhtimissüsteemid
 

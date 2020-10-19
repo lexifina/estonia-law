@@ -2,7 +2,7 @@
 
 Energiateenuste turu edendamiseks ning väikese ja keskmise suurusega ettevõtjate juurdepääsu soodustamiseks sellele turule rakendab energiasäästu koordinaator vajaduse korral järgmisi meetmeid:
 
-- 1) levitab teavet, mis käsitleb energiateenuslepinguid ja tingimusi, mis peaksid sellistes lepingutes olema, et tagada energiasääst ja lõpptarbija õigused;
+- 1) levitab teavet, mis käsitleb energiateenuslepinguid ja tingimusi, mis peaksid sellistes lepingutes olema, et tagada energiasääst ja lõpptarbija ning lõppkasutaja õigused;
 
 - 2) levitab teavet, mis käsitleb energiateenuste projektide toetamiseks mõeldud finantsinstrumente, stiimuleid, toetusi ja laene;
 
