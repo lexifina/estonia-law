@@ -1,11 +1,3 @@
-# § 211. Raudteeveeremi kasutuselevõtmise lubamine
+# § 211. Allsüsteemi kasutuselevõtmise loa, raudteeveeremi turule laskmise loa ning raudteeveeremi tüübiloa taotluse läbivaatamine
 
-Raudteeveeremi kasutuselevõtmise lubamise taotluse läbivaatamise eest tasutakse riigilõivu järgmiselt:
-
-- 1) raudteeveeremi esmaseks kasutusele võtmiseks, kui raudteeveerem vastab koostalitluse tehnilistele kirjeldustele, 4160 eurot;
-
-- 2) raudteeveeremi täiendavaks kasutusele võtmiseks, kui raudteeveerem vastab koostalitluse tehnilistele kirjeldustele, 4160 eurot;
-
-- 3) raudteeveeremi esmaseks kasutusele võtmiseks, kui raudteeveerem ei vasta koostalitluse tehnilistele kirjeldustele, 4160 eurot;
-
-- 4) raudteeveeremi täiendavaks kasutusele võtmiseks, kui raudteeveerem ei vasta koostalitluse tehnilistele kirjeldustele, 4160 eurot.
+Allsüsteemi kasutuselevõtmise loa, raudteeveeremi turule laskmise loa või raudteeveeremi tüübiloa taotluse läbivaatamise eest tasutakse riigilõivu 4160 eurot.

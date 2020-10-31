@@ -1,4 +1,4 @@
-# § 210. Registreerimistunnistuse ja registreerimismärgi väljastamine
+# § 210. Registreerimistunnistuse väljastamine
 
 (1) Raudtee registrisse kandmisel raudteele registreerimistunnistuse väljastamise eest tasutakse riigilõivu 64 eurot.
 
