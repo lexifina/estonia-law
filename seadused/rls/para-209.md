@@ -1,19 +1,9 @@
 # § 209. Riikliku raudteeliiklusregistri kanded
 
-(1) Raudteerajatise raudteeliiklusregistrisse kandmise eest tasutakse riigilõivu:
+(1) Raudteerajatise raudteeliiklusregistrisse kandmise eest tasutakse riigilõivu 80 eurot. Kui nimetatud toimingut taotletakse elektrooniliselt Tarbijakaitse ja Tehnilise Järelevalve Ameti e-teenuste infosüsteemi kaudu, tasutakse riigilõivu 68 eurot.
 
-- 1) avalikuks kasutamiseks määratud raudteel asuva raudteerajatise eest 80 eurot;
+(2) Raudteeveeremi raudteeliiklusregistrisse kandmise eest tasutakse riigilõivu 320 eurot. Kui nimetatud toimingut taotletakse elektrooniliselt Tarbijakaitse ja Tehnilise Järelevalve Ameti e-teenuste infosüsteemi kaudu, tasutakse riigilõivu 272 eurot.
 
-- 2) mitteavalikul raudteel asuva raudteerajatise eest 80 eurot.
+(3) Raudteerajatise registrikande muutmise eest tasutakse riigilõivu 32 eurot. Kui nimetatud toimingut taotletakse elektrooniliselt Tarbijakaitse ja Tehnilise Järelevalve Ameti e-teenuste infosüsteemi kaudu, tasutakse riigilõivu 28 eurot.
 
-(2) Raudteeveeremi raudteeliiklusregistrisse kandmise eest tasutakse riigilõivu:
-
-- 1) veduri puhul 320 eurot;
-
-- 2) vaguni puhul 320 eurot;
-
-- 3) muu raudteeveeremi puhul 320 eurot.
-
-(3) Raudteerajatise registrikande muutmise eest tasutakse riigilõivu 32 eurot.
-
-(4) Raudteeveeremi registrikande muutmise eest tasutakse riigilõivu 80 eurot.
+(4) Raudteeveeremi registrikande muutmise eest tasutakse riigilõivu 80 eurot. Kui nimetatud toimingut taotletakse elektrooniliselt Tarbijakaitse ja Tehnilise Järelevalve Ameti e-teenuste infosüsteemi kaudu, tasutakse riigilõivu 68 eurot.

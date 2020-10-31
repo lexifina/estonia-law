@@ -1,3 +1,3 @@
 # § 90. Kasutusteatis ja kasutusluba
 
-Raudteerajatise kasutamiseks esitatakse ehitusteatis Tarbijakaitse ja Tehnilise Järelevalve Ametile, kes annab ka kasutusloa.
+Raudteerajatise kasutamiseks esitatakse Tarbijakaitse ja Tehnilise Järelevalve Ametile kasutusteatis või annab Tarbijakaitse ja Tehnilise Järelevalve Amet kasutusloa.

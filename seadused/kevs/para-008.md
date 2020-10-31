@@ -18,7 +18,7 @@
 
 - 4) kemikaaliseaduses sätestatud ohtlike kemikaalide, taimekaitseseaduses sätestatud taimekaitsevahendite ja biotsiidiseaduses sätestatud biotsiidide valmistamine, kasutamine, ladustamine, töötlemine, keskkonda viimine ja kohapeal teisaldamine;
 
-- 5) ohtlike kaupade vedu maanteel, raudteel, siseveekogudel, merel või õhus nii, nagu on ette nähtud ohtlike veoste rahvusvahelise autoveo kokkuleppega, raudteeseaduse § 66 lõikes 2, meresõiduohutuse seaduse § 42 lõikes 1 või lennundusseaduse §-s 54 sätestatud nõuetes;
+- 5) ohtlike kaupade vedu maanteel, raudteel, siseveekogudel, merel või õhus nii, nagu on ette nähtud ohtlike veoste rahvusvahelise autoveo kokkuleppega, raudteeseaduse § 111 lõikes 2, meresõiduohutuse seaduse § 42 lõikes 1 või lennundusseaduse §-s 54 sätestatud nõuetes;
 
 - 6) geneetiliselt muundatud mikroorganismide suletud keskkonnas kasutamine geneetiliselt muundatud mikroorganismide suletud keskkonnas kasutamise seaduse tähenduses;
 
