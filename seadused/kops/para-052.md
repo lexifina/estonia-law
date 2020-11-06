@@ -1,4 +1,4 @@
-# § 52. Teave pensionilepingu ja pärast lepingu sõlmimist omandatud osakute kohta
+# § 52. Teave pensionilepingu ning pärast lepingu sõlmimist omandatud osakute ja pensioni investeerimiskontole laekunud maksete kohta
 
 (1) Kindlustusandja on kohustatud kord aastas teavitama kindlustusvõtjat vähemalt järgmistest andmetest:
 
@@ -6,7 +6,7 @@
 
 - 2) pensionilepingu alusel võetud tasud;
 
-- 3) perioodi jooksul kindlustusvõtjale määratud pensionilepingute kasum ja käesoleva seaduse § 45 lõike 8 kohaselt jaotatud kasumi osa;
+- 3) perioodi jooksul kindlustusvõtjale määratud pensionilepingute kasum;
 
 - 4) pensionilepingu tagastusväärtus.
 
@@ -28,7 +28,7 @@
 
 - 4) kindlustusvõtja kontaktandmed;
 
-- 5) kindlustatud isiku nimi, kui sõlmitakse kindlustatud isikuga ühine pensionileping;
+- 5) [Kehtetu]
 
 - 5¹) viide sellele, kas tegemist on investeerimisriskiga pensionilepinguga või mitte;
 
@@ -36,7 +36,11 @@
 
 - 7) nende osakute arv, mille tagasivõtmist taotletakse;
 
-- 7¹) lepingu maksimaalne kestus, kui pensionileping sõlmitakse tähtajalisena;
+- 7¹) lepingu tähtaeg, kui pensionileping sõlmitakse tähtajalisena;
+
+- 7²) kindlustusvõtja selle pensioni investeerimiskonto number, millel olevat summat ta soovib kasutada kindlustusmakse tasumiseks;
+
+- 7³) kindlustusvõtja sellel pensioni investeerimiskontol oleva summa suurus, mida ta soovib kasutada kindlustusmakse tasumiseks;
 
 - 8) pensionilepingu number ja viitenumber;
 
@@ -50,9 +54,9 @@
 
 - 1) osakute koguväärtus 31. detsembri seisuga;
 
-- 2) teave käesoleva seaduse § 52¹ lõikes 1 sätestatud õiguste kohta;
+- 2) teave käesoleva seaduse § 52¹ lõikes 1 sätestatud õiguste kohta.
 
-- 3) käesoleva seaduse § 52¹ lõikes 4 sätestatud tähtaeg, mille jooksul kindlustusvõtja saab oma õigusi kasutada.
+- 3) [Kehtetu]
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud teave peab vastama käesoleva seaduse § 50 lõikes 3 sätestatud tingimustele.
 

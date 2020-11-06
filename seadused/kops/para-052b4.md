@@ -1,34 +1,46 @@
-# § 52⁴. Fondipensioni avaldus ja ühekordse väljamakse avaldus
+# § 52⁴. Fondipensioni avaldus, ühekordse väljamakse avaldus ja raha väljavõtmise avaldus
 
-(1) Fondipensioni kokkuleppimiseks esitab osakuomanik kontohaldurile või registripidajale vormikohase fondipensioni avalduse.
+(1) Fondipensioni kokkuleppimiseks esitab isik kontohaldurile või registripidajale vormikohase fondipensioni avalduse.
 
 (2) Fondipensioni avalduses märgitakse:
 
-- 1) osakuomaniku nimi;
+- 1) isiku nimi;
 
-- 2) osakuomaniku isikukood;
+- 2) isiku isikukood;
 
-- 3) osakuomaniku kontaktandmed;
+- 3) isiku kontaktandmed;
 
-- 4) osakuomaniku pangakonto number ning vajaduse korral selle krediidiasutuse ärinimi, aadress ja muud pangaülekande tegemiseks vajalikud andmed, kus pangakonto on avatud;
+- 4) isiku pangakonto number ning vajaduse korral selle krediidiasutuse ärinimi, aadress ja muud pangaülekande tegemiseks vajalikud andmed, kus pangakonto on avatud;
 
-- 5) fondipensioni arvestuslik kestus aastates;
+- 5) fondipensioni tähtaeg;
 
-- 6) osakute arv, mille tagasivõtmist osakuomanik taotleb;
+- 6) [Kehtetu]
 
 - 7) perioodiliste väljamaksete tegemise sagedus;
 
 - 8) avalduse esitamise kuupäev;
 
-- 9) osakuomaniku allkiri.
+- 9) isiku allkiri.
 
-(3) Fondipensioni lõpetamiseks esitab osakuomanik kontohaldurile või registripidajale avalduse, millel märgitakse käesoleva paragrahvi lõike 2 punktides 1–4, 8 ja 9 nimetatud andmed.
+(3) Fondipensioni lõpetamiseks esitab isik kontohaldurile või registripidajale avalduse, millel märgitakse käesoleva paragrahvi lõike 2 punktides 1–4, 8 ja 9 nimetatud andmed.
 
-(4) Käesoleva seaduse §-s 43 sätestatud ühekordse väljamakse saamiseks esitab osakuomanik kontohaldurile või registripidajale ühekordse väljamakse avalduse, kus märgitakse käesoleva paragrahvi lõike 2 punktides 1–4, 6, 8 ja 9 nimetatud andmed.
+(4) Käesoleva seaduse §-s 43 sätestatud ühekordse väljamakse saamiseks esitab isik kontohaldurile või registripidajale ühekordse väljamakse avalduse, kus märgitakse käesoleva paragrahvi lõike 2 punktides 1–4, 8 ja 9 nimetatud andmed.
 
-(5) Fondipensioni avalduse, selle lõpetamise avalduse ja ühekordse väljamakse avalduse suhtes kohaldatakse käesoleva seaduse § 16 lõigetes 1–4 ja 6 sätestatut ning käesoleva paragrahvi lõigetes 2–4 nimetatud andmed esitatakse avaldustel registripidaja ette antud vormil.
+(4¹) Käesoleva seaduse §-s 43¹ sätestatud väljamakse saamiseks esitab isik kontohaldurile või registripidajale raha väljavõtmise avalduse, kus märgitakse käesoleva paragrahvi lõike 2 punktides 1–4, 8 ja 9 nimetatud andmed.
 
-(6) Registripidaja keeldub fondipensioni lõpetamise avalduse vastuvõtmisest, kui avaldus ei vasta käesolevas paragrahvis kehtestatud nõuetele. Registripidaja keeldub ühekordse väljamakse avalduse või fondipensioni avalduse vastuvõtmisest, kui:
+(4²) Raha väljavõtmise avalduse esitamisega annab avalduse esitaja registripidajale õiguse kontrollida krediidiasutusest tema avaldusel märgitud isiku nime ja pangakonto numbri õigsust.
+
+(4³) Valdkonna eest vastutav minister võib kehtestada määrusega täpsustavaid nõudeid raha väljavõtmise avalduse vormile isiku teavitamiseks sellise avalduse esitamisega kaasnevatest tagajärgedest.
+
+(5) Fondipensioni avalduse, fondipensioni lõpetamise avalduse ja ühekordse väljamakse avalduse esitamise suhtes kohaldatakse käesoleva seaduse § 16 lõikeid 1–4, 6 ja 7 ning raha väljavõtmise avalduse esitamise suhtes § 14 lõikeid 2–3 ja 5¹ ning § 16 lõikeid 1–7. Käesoleva paragrahvi lõigetes 2–4¹ nimetatud andmed esitatakse avaldusel registripidaja ette antud vormil.
+
+(5¹) Piiratud teovõimega isiku eest raha väljavõtmise avalduse esitamisel, samuti nooremale kui 18-aastasele isikule sellise avalduse esitamiseks seadusliku esindaja kirjaliku nõusoleku andmisel peab seaduslikul esindajal olema perekonnaseaduse § 131 lõikes 1 või § 188 lõike 1 punktis 8 sätestatud kohtu nõusolek.
+
+(5²) Kuni avalduse esitamise kuu viimase kuupäevani võib isik oma fondipensioni avaldust muuta, esitades selleks uue, käesoleva paragrahvi lõikes 2 nimetatud fondipensioni avalduse.
+
+(5³) Kuni fondipensioni avalduse, fondipensioni lõpetamise avalduse või ühekordse väljamakse avalduse esitamise kuu viimase kuupäevani võib isik oma avalduse tagasi võtta. Käesoleva seaduse § 52⁵ lõikes 5 nimetatud raha väljavõtmise avalduse, mis on esitatud hiljemalt 31. märtsil, võib isik tagasi võtta kuni 31. juulini, avalduse, mis on esitatud hiljemalt 31. juulil, võib isik tagasi võtta kuni 30. novembrini ja avalduse, mis on esitatud hiljemalt 30. novembril, võib isik tagasi võtta kuni 31. märtsini. Selleks esitab isik registripidaja ette antud vormil kontohaldurile või registripidajale fondipensioni avalduse, fondipensioni lõpetamise avalduse, ühekordse väljamakse avalduse või raha väljavõtmise avalduse tagasivõtmise avalduse. Fondipensioni avalduse, fondipensioni lõpetamise avalduse ja ühekordse väljamakse avalduse tagasivõtmise avalduse esitamise suhtes kohaldatakse käesoleva seaduse § 16 lõikeid 1–4, 6, 7 ja 8 ning raha väljavõtmise avalduse tagasivõtmise avalduse esitamise suhtes § 14 lõikeid 2–3 ning § 16 lõikeid 1–7 ja 8.
+
+(6) Registripidaja keeldub fondipensioni lõpetamise avalduse vastuvõtmisest, kui avaldus ei vasta käesolevas paragrahvis kehtestatud nõuetele. Registripidaja keeldub raha väljavõtmise avalduse, ühekordse väljamakse avalduse või fondipensioni avalduse vastuvõtmisest, kui:
 
 - 1) registripidajale esitatud või kontohalduri kaudu edastatud avaldus ei vasta käesolevas paragrahvis kehtestatud nõuetele;
 
@@ -36,7 +48,7 @@
 
 - 3) avalduses toodud andmed ei vasta tegelikkusele või on vastuolulised;
 
-- 4) avalduse täitmine ei ole kooskõlas käesoleva seaduse §-s 42, 43 või 52³ sätestatuga.
+- 4) avalduse on esitanud isik, kellel ei ole avalduse esitamiseks õigust.
 
 (7) Avalduse vastuvõtmisest keeldumisest ja selle põhjustest teavitab registripidaja viivitamata avalduse esitajat või kontohaldurit, edastades infosüsteemi kaudu vastava elektroonilise veateate. Kontohaldur edastab veateate viivitamata avalduse esitanud isikule.
 

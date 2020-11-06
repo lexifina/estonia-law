@@ -6,13 +6,15 @@
 
 - 1. jagu Kohustusliku kogumispensioni makse
 
-- 2. jagu Valikuavalduse esitamine ja pensionikonto avamine
+- 2. jagu Valikuavalduse esitamine ning pensionikonto ja pensioni investeerimiskonto avamine
 
-- 3. jagu Pensionifondi osakute omandamine
+- 3. jagu Pensionifondi osakute omandamine ja pensioni investeerimiskontole sissemaksete tegemine
 
-- 4. jagu Pensionifondi osakute vahetamine
+- 4. jagu Pensionifondide ja pensioni investeerimiskontode vahetamine
 
-- 5. jagu Pensionifondi osakute pärimine ja päritud osakute kasutamine
+- 4¹. jagu Makse tasumine ja tasumisest vabastamine
+
+- 5. jagu Kohustusliku kogumispensioni vara pärimine ja päritud vara kasutamine
 
 - 6. jagu Pensionifondi osakuomanikele tekitatud kahju hüvitamine
 
@@ -24,7 +26,7 @@
 
   - 2. jaotis Väljamaksed pensionilepingu alusel
 
-  - 3. jaotis Väljamaksed pensionifondist
+  - 3. jaotis Väljamaksed pensionifondist ja pensioni investeerimiskontolt
 
 3. peatükk TÄIENDAV KOGUMISPENSION
 

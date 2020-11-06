@@ -11,3 +11,5 @@
 (5) Samaaegselt osakute kandmisega pensionikontodele Eesti väärtpaberite keskregistris kannab registripidaja pensionikontodele kantud osakute puhasväärtusele vastava summa uue pensionifondi pangakontole depositooriumis.
 
 (6) Osakute kustutamise korral ei kohaldata tagasivõtmistasu.
+
+(7) Uute pensionifondi osakute väljalaskmist ei toimu käesoleva seaduse § 37 lõigetes 2¹ ja 8 sätestatud juhtudel ning registripidaja kannab osakuomanikele vastava osa jaotamisele kuuluvast rahast nende pensioni investeerimiskontodele, arvestades käesoleva paragrahvi lõikes 2 sätestatud tähtaega.

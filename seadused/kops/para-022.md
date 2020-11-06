@@ -2,7 +2,7 @@
 
 (1) Pensionifondi osakute väljalaskmist korraldab registripidaja vastavalt õigusaktidele, pensionifondi tingimustele ning registripidaja poolt pensionifondivalitseja ja pensionifondi depositooriumiga sõlmitud lepingule.
 
-(2) Esimesel võimalusel, kuid hiljemalt järgneval tööpäeval pärast käesoleva seaduse § 18 punktis 1 nimetatud vahendite laekumist ning nõutavate andmete saamist registripidaja:
+(2) Esimesel võimalusel, kuid hiljemalt järgneval tööpäeval pärast käesoleva seaduse § 18 lõike 1 punktis 1 nimetatud vahendite laekumist ning nõutavate andmete saamist registripidaja:
 
 - 1) kannab iga isiku pensionikontole tema kohta laekunud summa suurusele ja ühe osaku puhasväärtusele vastava arvu isiku poolt valitud pensionifondi osakuid;
 

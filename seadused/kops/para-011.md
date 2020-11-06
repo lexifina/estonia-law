@@ -20,7 +20,15 @@
 
 - 2) käesoleva paragrahvi lõike 1 punktis 5 nimetatud tõendi vormi.
 
-(2) Kui füüsilisest isikust ettevõtja on käesoleva seaduse kohaselt kohustatud tasuma makset, on Maksu- ja Tolliamet kohustatud arvutama füüsilise isiku tuludeklaratsiooni ning maksukohustuslaste registri andmete alusel makse summa sotsiaalmaksuseaduse § 2 lõike 1 punktis 5 nimetatud tulult käesoleva seaduse §-s 9 sätestatud määras ning väljastama füüsilisest isikust ettevõtjale maksuteate tasumisele kuuluva makse summa kohta hiljemalt sotsiaalmaksuga maksustamise perioodile järgneva aasta 1. septembriks. Maksuteadet ei väljastata elektrooniliselt esitatud deklaratsiooni puhul. Maksuhaldur avaldab maksuarvestuse Maksu- ja Tolliameti e-teenuse keskkonnas „e-maksuamet/e-toll” ning teavitab kohustuste tekkimise tähtpäevast ja võimalusest tutvuda maksuarvestusega keskkonnas „e-maksuamet/e-toll”.
+(2) Kui füüsilisest isikust ettevõtja on käesoleva seaduse kohaselt kohustatud tasuma makset, on Maksu- ja Tolliamet kohustatud arvutama füüsilise isiku tuludeklaratsiooni, maksukohustuslaste registri ja pensioniregistri andmete alusel makse suuruse ning väljastama füüsilisest isikust ettevõtjale maksuteate tasumisele kuuluva makse suuruse kohta hiljemalt sotsiaalmaksuga maksustamise perioodile järgneva aasta 1. septembril. Maksuteadet ei väljastata elektrooniliselt esitatud deklaratsiooni puhul. Maksuhaldur avaldab maksuarvestuse Maksu- ja Tolliameti e-teenuse keskkonnas „e-maksuamet/e-toll” ning teavitab kohustuste tekkimise tähtpäevast ja võimalusest tutvuda maksuarvestusega keskkonnas „e-maksuamet/e-toll”.
+
+(2¹) Maksu- ja Tolliamet arvutab tasumisele kuuluva makse suuruse käesoleva seaduse §-s 9 sätestatud määras füüsilisest isikust ettevõtja sotsiaalmaksuseaduse § 2 lõike 1 punktis 5 nimetatud tulult järgmiselt:
+
+- 1) ühelt kolmandikult tulult, kui füüsilisest isikust ettevõtja oli kohustatud makset tasuma makse tasumise perioodi neljal kuul;
+
+- 2) kahelt kolmandikult tulult, kui füüsilisest isikust ettevõtja oli kohustatud makset tasuma makse tasumise perioodi kaheksal kuul;
+
+- 3) kogu tulult, kui füüsilisest isikust ettevõtja oli kohustatud makset tasuma tervel makse tasumise perioodil.
 
 (3) Füüsilisest isikust ettevõtja on kohustatud tasuma käesoleva paragrahvi lõikes 2 nimetatud tasumisele kuuluva makse summa Maksu- ja Tolliameti pangakontole sotsiaalmaksuga maksustamise perioodile järgneva aasta 1. oktoobriks.
 

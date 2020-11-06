@@ -8,7 +8,7 @@
 
 - 2) pensionilepingule vastavad pensionimaksete suurused, mida on vähendatud vastavalt käesoleva paragrahvi lõikes 3 sätestatule;
 
-- 3) kindlustusvõtja ja kogumispensionide seaduse §-s 47 sätestatud juhul kindlustatud isiku vanus;
+- 3) kindlustusvõtja ja kindlustatud isikuga pensionilepingu puhul kindlustatud isiku vanus;
 
 - 4) pensionimaksete tegemise sagedus;
 

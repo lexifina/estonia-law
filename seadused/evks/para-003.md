@@ -14,6 +14,6 @@
 
 (3) Pensioniregistrisse kantakse käesoleva seaduse § 5¹ lõikes 4 nimetatud andmed.
 
-(4) Pensioniregistri põhiandmed avaliku teabe seaduse § 43⁶ lõike 1 tähenduses on andmed pensionikontode, nendele kantud pensionifondi osakute ja osakutega tehtud toimingute kohta.
+(4) Pensioniregistri põhiandmed avaliku teabe seaduse § 43⁶ lõike 1 tähenduses on andmed pensionikontode, nendele kantud pensionifondi osakute ja osakutega tehtud toimingute ning pensioni investeerimiskontole kantud summade kohta.
 
 (5) Registrisse ja pensioniregistrisse kantavate andmete koosseisu kehtestab valdkonna eest vastutav minister määrusega.

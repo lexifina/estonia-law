@@ -1,13 +1,15 @@
-# § 26. Pensionifondi osakute vahetamise kord
+# § 26. Vahetustehingu tulemus ja tehingu tegemise kord
 
-(1) Pensionifondi osakute vahetamise korral toimub ühe pensionifondi osakute tagasivõtmine ja teise pensionifondi osakute väljalaskmine.
+(1) Vahetustehingu tulemusel:
 
-(2) Vahetamise tulemusel omandab isik pensionifondi osakute tagasivõtmishinna eest vastava arvu teise pensionifondi osakuid, tasudes viimaste eest sama päeva puhasväärtuse ulatuses.
+- 1) omandab isik pensionifondi osakute tagasivõtmisel saadud summa või pensioni investeerimiskontol olnud summa eest vastava arvu valitud pensionifondi osakuid, tasudes viimaste eest sama päeva puhasväärtuse ulatuses või
 
-(3) Pensionifondi osakute vahetamise korraldab registripidaja koos pensionifondi depositooriumiga.
+- 2) laekub isiku pensioni investeerimiskontole pensionifondi osakute tagasivõtmisel saadud summa või summa, mis vahetamise käigus isiku teiselt pensioni investeerimiskontolt üle kantakse.
 
-(4) Kui pensionifondi, mille osakuid osakuomanik soovib vahetada, osakute tagasivõtmine on käesoleva seaduse § 23 lõikes 2 sätestatud asjaoludel keelatud, korraldab registripidaja vahetamise esimesel võimalusel pärast takistavate asjaolude äralangemist.
+(2) Vahetustehingud, millega kaasneb pensionifondi osakute omandamine või tagasivõtmine, korraldab registripidaja koos pensionifondi depositooriumiga. Vahetustehingud, millega kaasnevad pensioni investeerimiskontoga seotud kanded, korraldab registripidaja koos krediidiasutusega, kus pensioni investeerimiskonto avatud on.
 
-(5) Kui käesoleva seaduse § 24 lõikes 3 sätestatud pensionifondi osakute vahetamise päeval pensionifondi, mille osakuid osakuomanik soovib talle kuuluvate osakute eest omandada, osakute väljalaskmine on käesoleva seaduse § 23 lõikes 2 sätestatud asjaoludel keelatud, keeldub registripidaja pensionifondi osakute vahetamisest ja teavitab sellest viivitamata avalduse esitajat või kontohaldurit. Kontohaldur teavitab osakute vahetamisest keeldumisest viivitamata avalduse esitanud isikut.
+(3) Kui selle pensionifondi osakute tagasivõtmine on käesoleva seaduse § 23 lõike 2 alusel keelatud, mille osakute tagasivõtmist osakuomanik vahetamisel soovib, korraldab registripidaja vahetamise esimesel võimalusel pärast takistavate asjaolude äralangemist, arvestades § 24 lõikes 5 sätestatud vahetustehingu tähtpäeva.
 
-(6) Pensionifondi osakute vahetamise täpsemad tingimused ja kord kehtestatakse käesoleva seaduse § 12 lõike 3 alusel kehtestatava kohustusliku pensionifondi osakute korraga.
+(4) Kui käesoleva seaduse § 24 lõikes 5 sätestatud pensionifondi osakute vahetamise päeval on selle pensionifondi, mille osakuid avalduse esitanud isik soovib omandada, osakute väljalaskmine § 23 lõike 2 alusel keelatud, keeldub registripidaja tehingu tegemisest ja teavitab sellest viivitamata avalduse esitajat või kontohaldurit. Kontohaldur teavitab vahetamisest keeldumisest viivitamata avalduse esitanud isikut.
+
+(5) Vahetustehingute täpsemad tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.

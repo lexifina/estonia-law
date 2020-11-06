@@ -20,7 +20,7 @@
 
 (7) Teise isiku nimel esindusõiguseta esitatud avaldus on kehtiv, kui isik, kelle nimel esindusõiguseta isik valikuavalduse esitas, seda ei vaidlusta 30 päeva jooksul, arvates päevast, millal isik sai teada või pidi teada saama valikuavalduse esitamisest.
 
-(7¹) Kontohaldur kohaldab valikuavalduse esitamise eest võetavat tasu ühetaoliselt ja samas suuruses, sõltumata sellest, millise kohustusliku pensionifondi suhtes on valikuavaldus esitatud.
+(7¹) Kontohaldur kohaldab valikuavalduse esitamise eest võetavat tasu ühetaoliselt ja samas suuruses, sõltumata sellest, kas valikuavaldus on esitatud kohustusliku pensionifondi või pensioni investeerimiskonto suhtes või millise kohustusliku pensionifondi suhtes on valikuavaldus esitatud.
 
 (8) Registripidajale või kontohaldurile esitatud valikuavaldust ei saa tagasi võtta.
 

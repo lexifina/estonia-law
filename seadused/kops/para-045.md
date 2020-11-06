@@ -1,37 +1,23 @@
-# § 45. Pensionilepingu ja selle sõlmimise üldtingimused
+# § 45. Pensionileping ja selle sõlmimise üldtingimused
 
-(1) Pensionilepinguga kaetakse kindlustusriskidest üksnes kindlustustegevuse seaduses sätestatud üleelamisrisk. Muude kindlustusriskide katmine ei ole lubatud.
+(1) Pensionileping on käesoleva seaduse § 40 lõikes 1 nimetatud isiku ja kindlustusandja vahel sõlmitud kohustusliku kogumispensioni kindlustusleping, mille alusel kindlustusandja kohustub tegema lepingus kokkulepitud tingimustel ja korras lepingu sõlminud isikule (edaspidi kindlustusvõtja) pensionimakseid ning kindlustusvõtja kohustub tasuma kindlustusandjale kindlustusmakse.
 
-(2) Üleelamisriski arvestamisel on kindlustusandja kohustatud pensionilepingute sõlmimisel kasutama ühes vanuses meeste ja naiste puhul sama väärtusega oodatavat eluiga kirjeldavaid suremusnäitajaid. Muudatusi kasutatavates suremusnäitajates võib kohaldada üksnes pensionilepingute suhtes, mis sõlmitakse pärast suremusnäitajates muudatuste tegemist, samuti pensionilepingute kasumi suhtes, mille võrra suurendatakse pensionimakseid.
+(2) Pensionilepinguga kaetakse kindlustusriskidest üksnes kindlustustegevuse seaduses sätestatud üleelamisrisk. Muude kindlustusriskide katmine ei ole lubatud.
 
-(3) [Kehtetu]
+(3) Pensionilepingu alusel tehakse pensionimakseid kindlustusvõtja surmani (edaspidi eluaegne pensionileping) või lepingus kokkulepitud tähtpäevani (edaspidi tähtajalisena sõlmitud pensionileping).
 
-(3¹) Pensionilepingu garanteeritud intressimäär ei või olla negatiivne.
+(4) Üleelamisriski arvestamisel on kindlustusandja kohustatud pensionilepingute sõlmimisel kasutama ühevanuseliste meeste ja naiste puhul sama väärtusega oodatavat eluiga kirjeldavaid suremusnäitajaid.
 
-(4) Pensionilepingu kindlustusvõtja võib olla üksnes füüsiline isik, kellel on käesoleva seaduse § 40 lõike 1 alusel õigus kohustuslikule kogumispensionile.
+(5) Pensionilepingu kindlustusvõtja võib olla üksnes füüsiline isik, kellel on käesoleva seaduse § 40 lõike 1 alusel õigus kohustuslikule kogumispensionile.
 
-(5) Pensionilepingu pensionimaksete puhul peavad olema täidetud järgmised tingimused:
+(6) Kui kindlustusvõtja ei ole määranud teisiti, võetakse pensionilepingu sõlmimisel tagasi kõik kindlustusvõtjale kuuluvad pensionifondide osakud ning tehakse neile vastava summa ja kindlustusvõtja kõigil pensioni investeerimiskontodel oleva summa eest tehakse ühekordne kindlustusmakse isiku valitud kindlustusandjale. Osakutele vastav summa saadakse tagasivõetavate osakute arvu ja nende puhasväärtuse korrutamisel. Osakute tagasivõtmise ning neile vastava summa ja pensioni investeerimiskontodel oleva raha kandmise pensionifondist kindlustusandjale korraldab registripidaja.
 
-- 1) pensionimakseid tehakse üksnes kindlustusvõtjale;
+(7) Pensionilepingu sõlmimise õigus on annuiteedi tegevusluba omaval Eestis asutatud kindlustusandjal ja Euroopa Majanduspiirkonna lepinguriigis asutatud kindlustusandja Eesti filiaalil, kes on Tagatisfondi seaduses ettenähtud pensionilepingute osafondi osaline ning kellel on registripidajaga kehtiv väärtpaberite registri pidamise seaduse § 37¹ lõikes 1 nimetatud leping.
 
-- 2) pensionimaksed on võrdse suurusega ning need võivad erineda üksnes tulenevalt kindlustusandja poolt jaotatavast pensionilepingute kasumist;
+(8) Pensionimakse suuruse arvutamisel kasutatakse ühel päeval tehtud pensionilepingute pakkumustes samu oodatavat eluiga kirjeldavaid suremusnäitajaid ja kindlustusandja võetavaid tasusid ning garanteeritud intressimääraga pensionilepingu puhul sama garanteeritud aastaintressi määra.
 
-- 3) pensionimakseid tehakse pensionilepingu alusel perioodiliselt, vähemalt kord kolme kuu tagant kuni kindlustusvõtja surmani, kaasa arvatud perioodi eest, millal kindlustusvõtja suri;
+(9) Pensionimakseid tehakse kindlustusvõtja ja kindlustusandja kokkulepitud kuupäeval, mis peab jääma ajavahemikku kalendrikuu 10. kuupäevast kuni 15. kuupäevani.
 
-- 4) esimene pensionimakse tehakse pensionilepingu esimesel pensioniaastal;
+(10) Pensionilepingust tulenevad varalised õigused ei või olla tagatiseks või muul viisil koormatud.
 
-- 5) pensionimakseid tehakse kindlustusvõtja ja kindlustusandja kokkulepitud kuupäeval, mis peab jääma ajavahemikku kalendrikuu 10. kuupäevast kuni 15. kuupäevani.
-
-(6) Pensioniaasta on üheaastane periood, mille arvestus pensionilepingu puhul algab pensionilepingu sõlmimisest.
-
-(7) Pensionimakse suuruse arvutamisel kasutatakse ühel päeval tehtud pensionilepingute pakkumustes sama garanteeritud aastaintressi määra ning samu oodatavat eluiga kirjeldavaid suremusnäitajaid ja kindlustusandja võetavaid tasusid.
-
-(8) Kindlustusandja on kohustatud vähemalt 50% iga majandusaasta pensionilepingute kasumist jaotama pensionilepingute kindlustusvõtjatele ja soodustatud isikutele, suurendades kasumi tekkimisele järgneval majandusaastal kõiki tulevasi pensionimakseid. Kindlustusvõtjatele ja soodustatud isikutele kasumi jaotamisel võetakse aluseks iga pensionilepingu osakaal pensionilepingute kasumi tekkimises.
-
-(8¹) Kui pensionilepingu tulevased pensionimaksed suureneksid jaotatud kasumi arvel vähem kui 5% võrra, võib kindlustusandja jaotatud kasumi vastavalt kindlustusvõtjale või soodustatud isikule koos pensionilepingu järgse järgmise pensionimaksega välja maksta.
-
-(9) Pensionilepingust tulenevad varalised õigused ei või olla tagatiseks või muul viisil koormatud ega kuulu abikaasade ühisvarasse.
-
-(10) Pensionilepingu suhtes kohaldatakse võlaõigusseaduse sätteid, arvestades käesolevast seadusest tulenevaid erisusi.
-
-(11) Pensionilepinguid sõlmiv kindlustusandja on kohustatud pakkuma vähemalt käesoleva paragrahvi lõigetes 1–10 kehtestatud tingimustele vastavat pensionilepingut. Nimetatud tingimustest kõrvale kalduv tingimus on tühine, välja arvatud juhul, kui selline tingimus lepiti kokku käesoleva seaduse § 46 alusel.
+(11) Pensionilepingu suhtes kohaldatakse võlaõigusseaduse sätteid, arvestades käesolevast seadusest tulenevaid erisusi.
