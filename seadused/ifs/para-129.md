@@ -1,6 +1,6 @@
 # § 129. Nõuded konservatiivse pensionifondi vara investeerimisel
 
-(1) Konservatiivse pensionifondina käsitatakse pensionifondi, mille varast investeeritakse tingimuste või prospekti kohaselt kokku vähemalt 90 protsenti:
+(1) Konservatiivse pensionifondina käsitatakse pensionifondi, mille varast investeeritakse tingimuste või prospekti kohaselt kokku vähemalt 80 protsenti:
 
 - 1) krediidiasutuste hoiustesse;
 
@@ -23,6 +23,14 @@
 - 4) mille on taganud vähemalt reitinguagentuuri investeerimisjärgu krediidireitingut omav lepinguriik või OECD liikmesriik.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 4 nimetatud fondi puhul tuleb arvesse võtta fondi tingimusi ja põhikirja või muud vastavat dokumenti ning hinnata piisava regulaarsusega, kui palju nimetatud fondi vara reaalselt nõuetele vastavatesse krediidiasutuste hoiustesse, võlakirjadesse, tuletisinstrumentidesse või rahaturuinstrumentidesse investeeritakse.
+
+(3¹) Konservatiivse pensionifondi investeeringud aktsiatesse, aktsiafondidesse ja muudesse aktsiatega sarnastesse instrumentidesse võetakse arvesse täies ulatuses ning need ei või ületada kokku 10 protsenti pensionifondi vara väärtusest. Käesolevas lõikes sätestatud investeeringud koos investeeringutega teistesse käesoleva paragrahvi lõikes 1 nimetamata instrumentidesse ei või ületada 20 protsenti konservatiivse pensionifondi varast.
+
+(3²) Aktsiatega sarnastesse instrumentidesse tehtud investeeringutena käsitatakse käesoleva paragrahvi tähenduses investeeringuid väärtpaberitesse, hoiustesse või muudesse instrumentidesse, mille hind või millest saadav tulu sõltub osaliselt või täielikult aktsia või muu sellise instrumendi hinnast või selle muutusest. Käesoleva lõike esimeses lauses nimetatud instrumentidena ei käsitata krediidiasutuste seaduse § 89¹ lõikes 2 nimetatud investeerimishoiust ega võlaväärtpaberit, mille põhiosa on garanteeritud.
+
+(3³) Aktsiafondidesse tehtud investeeringutena käsitatakse käesoleva paragrahvi tähenduses investeeringuid fondidesse, mille varast oluline osa paigutatakse otse või teiste fondide kaudu aktsiatesse või muudesse sellistesse instrumentidesse ja see on üks osa sellise fondi tavapärasest investeerimispoliitikast.
+
+(3⁴) Käesoleva paragrahvi lõike 3¹ esimeses lauses sätestatud piiranguid ei kohaldata, kui pensionifondi vara investeeritakse selliste äriühingute aktsiatesse või fondide osakutesse või aktsiatesse, mille vara paigutatakse peamiselt kinnisasjadesse.
 
 (4) Fondivalitseja määrab oma riskijuhtimise reeglites need reitinguagentuurid, kelle antud krediidireitinguid ta jälgib ning konservatiivse pensionifondi investeeringute ja riskide juhtimiseks kasutab, ning põhimõtted, kuidas arvestatakse reitinguagentuuride antud erinevaid krediidireitinguid.
 

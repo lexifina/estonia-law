@@ -1,6 +1,6 @@
-# § 29. Osakute ülekandmine pärija pensionikontole
+# § 29. Kohustusliku kogumispensioni vara ülekandmine pärijale
 
-(1) Pärija võib kanda pärandvara hulka kuuluvad osakud oma pensionikontole, kui ta:
+(1) Päritud kohustusliku kogumispensioni vara ülekandmist võib taotleda pärija, kui ta:
 
 - 1) on kohustatud isik käesoleva seaduse tähenduses;
 

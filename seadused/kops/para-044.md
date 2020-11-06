@@ -1,5 +1,5 @@
-# § 44. Osakute tagasivõtmine kohustatud isiku tööleasumisel Euroopa ühenduste institutsiooni
+# § 44. Osakute tagasivõtmine ja pensioni investeerimiskontolt raha kandmine kohustatud isiku tööleasumisel Euroopa ühenduste institutsiooni
 
-(1) Kohustatud isikul, kes vastab käesoleva seaduse § 10¹ lõikes 1 nimetatud nõukogu määruses sätestatud tingimustele, on õigus kõigi talle kuuluvate pensionifondi osakute tagasivõtmisele ja osakute koguväärtuse kandmisele Euroopa ühenduste institutsioonide pensioniskeemi vastavalt riikliku pensionikindlustuse seaduse § 12 lõike 2¹ alusel kehtestatud korrale.
+(1) Kohustatud isikul, kes vastab tingimustele, mis on sätestatud nõukogu määruses (EMÜ, Euratom, ESTÜ) nr 259/68, millega kehtestatakse Euroopa ühenduste ametnike personalieeskirjad ja Euroopa ühenduste muude teenistujate teenistustingimused ning komisjoni ametnike suhtes ajutiselt kohaldatavad erimeetmed (EÜT L 56, 04.03.1968, lk 1–7), on õigus kõigi talle kuuluvate pensionifondi osakute tagasivõtmisele ning osakute koguväärtuse ja kogu pensioni investeerimiskontol oleva raha, sealhulgas pensioni investeerimiskonto kaudu soetatud finantsvara võõrandamisest ja finantsvara soetamisel sõlmitud lepingu lõppemisest kontole laekunud raha kandmisele Euroopa ühenduste institutsioonide pensioniskeemi vastavalt riikliku pensionikindlustuse seaduse § 12 lõike 2¹ alusel kehtestatud korrale.
 
-(2) Kõik kulud, mis on seotud käesoleva paragrahvi lõikes 1 sätestatud osakute tagasivõtmise ja ülekande tegemisega, kannab kohustatud isik.
+(2) Kõik kulud, mis on seotud käesoleva paragrahvi lõikes 1 sätestatud osakute tagasivõtmise ja finantsvara võõrandamise, sealhulgas finantsvara soetamisel sõlmitud lepingu ülesütlemisega ning ülekannete tegemisega, kannab kohustatud isik.

@@ -16,7 +16,7 @@
 
 - 4) andmed isiku hooldajaks vormistamise kohta;
 
-- 5) andmed enne 1983. aasta 1. jaanuari sündinud isiku kohustusliku kogumispensioniga liitumise kohta;
+- 5) andmed selle kohta, kas isik on kohustatud isik, sealhulgas andmed käesoleva seaduse §-s 27³ nimetatud avalduse esitamise kohta, samuti andmed selle kohta, kui isik on § 43¹ alusel raha välja võtnud ja lõpetanud maksete tegemise;
 
 - 6) andmed isikule riikliku pensioni määramise ja maksmise kohta.
 
@@ -28,11 +28,13 @@
 
 (6) [Kehtetu]
 
-(7) Täiendavate sissemaksete õigus tekib alates lapse sünnist. Lapse sünnikuul ja kolmeaastaseks saamise kuul arvutatakse täiendava sissemakse suurus proportsionaalselt nende päevade arvuga, mille eest on vanemal õigus täiendavale sissemaksele.
+(7) Täiendavate sissemaksete saamise õigus tekib alates lapse sünnist. Kui vanemast saab kohustatud isik pärast lapse sündi, tekib õigus täiendavatele sissemaksetele vanema kohustatud isikuks saamisest arvates. Lapse sünnikuul või vanema kohustatud isikuks saamise kuul ja lapse kolmeaastaseks saamise kuul arvutatakse täiendava sissemakse suurus proportsionaalselt nende päevade arvuga, mille eest on vanemal õigus täiendavale sissemaksele.
 
 (8) Täiendava sissemakse tasumise periood on üks kalendrikuu ning täiendav sissemakse tehakse igas kuus eelmise kalendrikuu eest. Täiendavaid sissemakseid tehakse tagantjärele käesoleva paragrahvi lõikes 3 nimetatud avalduse esitamisele eelnenud kalendrikuude eest, kuid kõige rohkem avalduse esitamisele eelnenud kuue kalendrikuu eest.
 
 (9) Kui vanemad ei jõua täiendavate sissemaksete saamise õiguse kasutamises kokkuleppele ning vaidlus lahendatakse kohtus, tehakse täiendavaid sissemakseid ka nende kalendrikuude eest, mille ulatuses oli käesoleva paragrahvi lõikes 1 nimetatud vanemal täiendavate sissemaksete õigus, kuid tagasiulatuvalt kõige rohkem kohtusse pöördumisele eelnenud kuue kalendrikuu eest. Käesoleva paragrahvi lõikes 3 nimetatud avaldus tuleb Sotsiaalkindlustusametile esitada kuue kuu jooksul asjakohase kohtuotsuse jõustumisest arvates.
+
+(9¹) Kui vanem esitab käesoleva seaduse §-s 27³ nimetatud makse tasumisest vabastamise avalduse või §-s 43¹ nimetatud raha väljavõtmise avalduse, lõpetatakse tema eest täiendavate sissemaksete tegemine kalendrikuust, mil vanem ei ole enam kohustatud isik.
 
 (10) Kui vanemad soovivad täiendavate sissemaksete õigust kasutada kordamööda, esitab täiendavate sissemaksete uus taotleja Sotsiaalkindlustusametile käesoleva paragrahvi lõikes 3 nimetatud avalduse, millel on selle vanema nõusolek, kelle eest tehti seni täiendavaid sissemakseid.
 
@@ -40,8 +42,8 @@
 
 (12) Täiendava sissemakse eest omandab vanem käesoleva seaduse § 19 lõikes 3 sätestatud pensionifondi osakuid.
 
-(13) Käesolevas paragrahvis sätestatut ning käesoleva seaduse §-des 17, 19 ja 21 kohustatud isiku suhtes sätestatut kohaldatakse ka kuni kolmeaastast Eestis elavat last kasvatava tulumaksuseaduse § 6 lõikes 1 sätestatud residendist vanema suhtes, kes ei ole veel kohustatud isik käesoleva seaduse tähenduses.
+(13) Käesolevas paragrahvis sätestatut ning käesoleva seaduse §-des 17, 19 ja 21 kohustatud isiku suhtes sätestatut kohaldatakse ka 1983. aasta 1. jaanuaril või hiljem sündinud ning kuni kolmeaastast Eestis elavat last kasvatava tulumaksuseaduse § 6 lõikes 1 nimetatud residendist vanema suhtes, kes ei ole veel kohustatud isik käesoleva seaduse tähenduses ja kes ei ole esitanud käesoleva seaduse §-s 27³ nimetatud makse tasumisest vabastamise avaldust ega §-s 43¹ nimetatud raha väljavõtmise avaldust.
 
-(14) Sotsiaalkindlustusamet saadab täiendavate sissemaksete tegemise alustamise kohta teavituse selle vanema e-posti aadressile või edastab teate sotsiaalseadustiku üldosa seaduse § 27 lõike 1 punktides 2 ja 3 nimetatud viisil, kes ei esitanud käesoleva paragrahvi lõike 3 alusel avaldust täiendavate sissemaksete tegemiseks. Kui täiendavate sissemaksete tegemise lõpetamise avaldus esitatakse käesoleva paragrahvi lõike 11 alusel, siis saadetakse teavitus samal viisil vanemale, kelle eest tehti seni täiendavaid sissemakseid.
+(14) Sotsiaalkindlustusamet saadab täiendavate sissemaksete tegemise alustamise kohta teavituse selle vanema e-posti aadressile või edastab teate sotsiaalseadustiku üldosa seaduse § 27 lõike 1 punktides 2 ja 3 nimetatud viisil, kes ei esitanud käesoleva paragrahvi lõike 3 alusel avaldust täiendavate sissemaksete tegemiseks. Kui täiendavate sissemaksete tegemine lõpetatakse käesoleva paragrahvi lõike 9¹ alusel või täiendavate sissemaksete tegemise lõpetamise avaldus esitatakse lõike 11 alusel, saadetakse teavitus samal viisil vanemale, kelle eest tehti seni täiendavaid sissemakseid.
 
 (15) Sotsiaalkindlustusamet kohaldab käesolevas paragrahvis ettenähtud sotsiaalkaitsele sotsiaalseadustiku üldosa seaduse sätteid.

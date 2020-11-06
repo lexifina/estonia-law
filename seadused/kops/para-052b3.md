@@ -1,75 +1,29 @@
 # § 52³. Fondipensioni kokkuleppimine ja väljamaksete tegemise tingimused
 
-(1) Fondipensioni kokkuleppimisel määrab osakuomanik selle arvestusliku kestuse aastates, mis ei või olla lühem fondipensioni minimaalsest arvestuslikust kestusest aastates. Fondipensioni arvestuslikku kestust arvestatakse vastavalt valitud väljamaksete sagedusele kuudes, kvartalites või pensioniaastates.
+(1) Osakuomanik võib kohustusliku kogumispensioni saamiseks kasutada fondipensioni, mille alusel tehakse osakuomanikule perioodilisi väljamakseid pensionifondist kuni fondipensioni lõppemiseni.
 
-(2) Fondipensioni arvestuslik kestus väheneb fondipensioni kokkuleppimisest valitud sagedusele vastava perioodi möödumisel vastavalt ühe kuu, kvartali või pensioniaasta võrra. Pensioniaasta on üheaastane periood, mille arvestus algab fondipensioni puhul fondipensioni avalduse esitamise kuule järgneva kuu 1. kuupäeval.
+(2) Fondipension hõlmab kõiki pensionifonde, mille osakuid osakuomanik omab. Arvesse ei võeta osakuid, mille tagasivõtmine on investeerimisfondide seaduse alusel keelatud.
 
-(3) Kui fondipension lepitakse kokku käesoleva seaduse § 42 lõike 3 alusel, on fondipensioni minimaalne arvestuslik kestus:
+(3) Fondipensioni tähtaeg arvutatakse fondipensioni kokkuleppimisel osakuomaniku vanusele vastavate üle-eelmise kalendriaasta kohta Eesti Statistikaameti avaldatud meeste ja naiste keskmiselt elada jäänud aastate alusel.
 
-- 1) kaksteist pensioniaastat, kui osakuomanik on 60-aastane;
+(4) Osakuomanik võib määrata fondipensionile käesoleva paragrahvi lõikes 3 sätestatust lühema või pikema tähtaja.
 
-- 2) üksteist pensioniaastat, kui osakuomanik on 61–62-aastane;
+(5) Fondipensioni kokkuleppimisel määrab osakuomanik väljamaksete sageduse, mille kohaselt tehakse väljamakseid kas kord kuus, kvartalis või pensioniaastas. Kui väljamaksete sagedus on kord kvartalis või kord pensioniaastas, tehakse väljamakse valitud sagedusele vastaval viimasel kuul.
 
-- 3) kümme pensioniaastat, kui osakuomanik on 63–64-aastane;
+(6) Pensioniaasta on üheaastane periood, mille arvestus algab fondipensioni puhul fondipensioni avalduse esitamise kuule järgneva kuu 1. kuupäeval.
 
-- 4) üheksa pensioniaastat, kui osakuomanik on 65–66-aastane;
+(7) Osakuomanikule fondipensioni väljamakse tegemisel võetakse ettenähtud arv osakuid tagasi ning neile vastava summa eest tehakse väljamakse. Osakutele vastav summa saadakse tagasivõetavate osakute arvu ja nende puhasväärtuse korrutamisel. Osakute tagasivõtmise ja osakuomanikule väljamakse tegemise korraldab registripidaja.
 
-- 5) kaheksa pensioniaastat, kui osakuomanik on 67–68-aastane;
+(8) Fondipensioni väljamaksete aluseks olev osakute arv leitakse iga kord enne väljamakse tegemist, jagades osakuomanikule kuuluvate osakute arvu vastavalt valitud väljamaksete sagedusele fondipensioni kestusega kuudes, kvartalites või pensioniaastates.
 
-- 6) seitse pensioniaastat, kui osakuomanik on 69–70-aastane;
+(9) Kui osakuomanikul on mitme pensionifondi osakuid, jaotatakse väljamakse tegemisel tagasivõtmisele kuuluv osakute arv eri pensionifondide vahel vastavalt igas pensionifondis osakuomanikule kuuluvate osakute arvu osakaalule, määrates nii osakud, mis võetakse väljamakse tegemisel tagasi igas pensionifondis.
 
-- 7) kuus pensioniaastat, kui osakuomanik on 71–72-aastane;
+(10) Fondipension lõpeb ja väljamaksete tegemine lõpetatakse:
 
-- 8) viis pensioniaastat, kui osakuomanik on 73–74-aastane;
+- 1) osakuomanikule kuuluvate viimaste osakute tagasivõtmise ja neile vastava väljamakse tegemisega;
 
-- 9) neli pensioniaastat, kui osakuomanik on 75–76-aastane;
+- 2) osakuomaniku surma korral;
 
-- 10) kolm pensioniaastat, kui osakuomanik on 77–78-aastane;
+- 3) fondipensioni lõpetamiseks avalduse esitamisel osakuomaniku poolt või
 
-- 11) kaks pensioniaastat, kui osakuomanik on 79-aastane või vanem.
-
-(4) Kui fondipension lepitakse kokku täiendavateks väljamakseteks käesoleva seaduse § 42 lõike 4 alusel, on fondipensioni minimaalne arvestuslik kestus:
-
-- 1) viis pensioniaastat, kui osakuomanik on 60–64-aastane;
-
-- 2) neli pensioniaastat, kui osakuomanik on 65–69-aastane;
-
-- 3) kolm pensioniaastat, kui osakuomanik on 70–74-aastane;
-
-- 4) kaks pensioniaastat, kui osakuomanik on 75-aastane või vanem.
-
-(5) Fondipensioni kokkuleppimisel määrab osakuomanik väljamaksete sageduse, mille kohaselt tehakse väljamakseid kas kord kuus, kord kvartalis või kord pensioniaastas. Kui väljamaksete sagedus on kord kvartalis või kord pensioniaastas, tehakse väljamakse valitud sagedusele vastaval viimasel kuul.
-
-(6) Fondipensioni väljamaksete aluseks olev osakute arv leitakse iga kord enne väljamakse tegemist. Osakuomanikule tehakse väljamakseid vastavalt osakute piirmäärale.
-
-(7) Osakute piirmäär on suurim käesoleva lõike punktide 1 ja 2, 1 ja 3 või 1 ja 4 kohaselt leitud osakute arvust:
-
-- 1) osakuomanikule kuuluvate osakute arvu jagamisel valitud väljamaksete sagedusele vastavas arvestuses fondipensioni arvestusliku kestusega saadud osakute arv;
-
-- 2) veerandi rahvapensioni määra jagamisel osaku puhasväärtusega saadud osakute arv, kui fondipensioni väljamakseid tehakse kord kuus;
-
-- 3) kolmveerandi rahvapensioni määra jagamisel osaku puhasväärtusega saadud osakute arv, kui fondipensioni väljamakseid tehakse kord kvartalis;
-
-- 4) kolmekordse rahvapensioni määra jagamisel osaku puhasväärtusega saadud osakute arv, kui fondipensioni väljamakseid tehakse kord pensioniaastas.
-
-(8) Kui osakuomanikul on mitme pensionifondi osakuid, võetakse käesoleva paragrahvi lõike 7 punktides 2–4 nimetatud osaku puhasväärtuseks erinevates pensionifondides osakuomanikule kuuluvate osakute arvuga kaalutud osakute puhasväärtuste aritmeetiline keskmine.
-
-(9) Osakuomanikul on õigus fondipensioni kokkuleppimisel määrata, et väljamaksete aluseks olev osakute arv leitakse üksnes käesoleva paragrahvi lõike 7 punkti 1 alusel.
-
-(10) Kui osakuomanikul on mitme pensionifondi osakuid, jaotatakse osakute piirmäär või käesoleva paragrahvi lõikes 9 nimetatud osakute arv erinevate pensionifondide vahel vastavalt igas pensionifondis osakuomanikule kuuluvate osakute arvu osakaalule, määrates nii osakud, mis võetakse väljamakse tegemisel tagasi igas pensionifondis.
-
-(11) [Kehtetu]
-
-(12) Fondipension lõpeb ja väljamaksete tegemine lõpetatakse:
-
-- 1) [Kehtetu]
-
-- 2) osakuomanikule kuuluvate viimaste osakute tagasivõtmise ja neile vastava väljamakse tegemisega;
-
-- 3) osakuomaniku surma korral;
-
-- 4) fondipensioni lõpetamiseks avalduse esitamisel osakuomaniku poolt;
-
-- 5) olukorras, kus kõigi osakuomanikule kuuluvate pensionifondide osakute tagasivõtmine on investeerimisfondide seaduse § 173 alusel peatatud või
-
-- 6) 1. aprillil, kui käesoleva seaduse § 52⁵ lõikes 6 nimetatud osakuomanikule kuuluvate osakute koguväärtus on võrdne 50-kordse rahvapensioni määraga või on sellest suurem.
+- 4) olukorras, kus kõigi osakuomanikule kuuluvate pensionifondide osakute tagasivõtmine on investeerimisfondide seaduse § 173 alusel peatatud.

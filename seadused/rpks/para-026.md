@@ -30,4 +30,4 @@
 
 - 3) pensioni aastahinne korrutatakse läbi käesoleva paragrahvi lõike 6 alusel kinnitatud indeksiga, mille kasvuosa on eelnevalt läbi korrutatud koefitsiendiga 0,9.
 
-(8) Vabariigi Valitsus koostab iga viie aasta järel analüüsi käesolevas seaduses sätestatud riiklike pensionide arvutamise aluste mõjust pensionikindlustussüsteemi finantsilisele ja sotsiaalsele jätkusuutlikkusele ning esitab Riigikogule vajaduse korral ettepaneku käesoleva paragrahvi lõigetes 1 ja 7 sätestatud riikliku pensioni indeksi arvutamise metoodika ja indeksi kohaldamise tingimuste muutmiseks.
+(8) [Kehtetu]

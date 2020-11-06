@@ -14,13 +14,13 @@
 
 (6) Pensionifondi osaku puhasväärtus määratakse kindlaks igal osaku väljalaskmise ja tagasivõtmise päeval, kuid vähemalt iga seitsme päeva järel. Vabatahtliku pensionifondi osaku puhasväärtus määratakse täpsusega vähemalt neli kohta pärast koma ja kohustusliku pensionifondi osakul vähemalt viis kohta pärast koma.
 
-(7) Kohustusliku pensionifondi osak ei kuulu abikaasade ühisvarasse.
+(7) [Kehtetu]
 
 (8) Pensionifondi osakud registreeritakse vastavalt väärtpaberite registri pidamise seaduses sätestatule.
 
 (9) Pensioniregistrisse kantud andmetega on õigus tutvuda ja neist väljavõtteid saada ka Tagatisfondi määratud isikul Tagatisfondi seaduse § 92 lõike 1 alusel.
 
-(10) Pensionifondi osakute vahetamisel ja väljamaksete tegemisel lähtutakse kogumispensionide seaduse §-des 23–27, 30, 31, 40–52⁵ ja 55–60 sätestatust.
+(10) Pensionifondi osakute vahetamisel ja väljamaksete tegemisel lähtutakse kogumispensionide seaduse §-des 23–27, 31, 40–52⁵ ja 55–60 sätestatust.
 
 (11) Kohustusliku pensionifondi osakuomaniku pärandvara pankroti korral on pankrotihalduril õigus nõuda kohustusliku pensionifondi osakute tagasivõtmist.
 

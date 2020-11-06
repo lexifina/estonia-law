@@ -14,6 +14,12 @@
 
 - 3) pensionifondi osakute omandamise ja kannete tegemise alus;
 
-- 4) pensionikonto omaja pangakonto number ning vajaduse korral selle krediidiasutuse ärinimi, aadress ja muud pangaülekande tegemiseks vajalikud andmed, kus pangakonto on avatud;
+- 3¹) pensionikonto omaja pensioni investeerimiskonto number ning selle avanud krediidiasutuse ärinimi ja aadress, kui pensioni investeerimiskonto on avatud;
+
+- 3²) selle pensioni investeerimiskonto number ja selle avanud krediidiasutus, kuhu laekuvad pensionikonto omaja kohustusliku kogumispensioni maksed;
+
+- 3³) pensioni investeerimiskontole kantud summad ning kannete tegemise aeg ja alus;
+
+- 4) pensionikonto omaja arveldusteks kasutatava pangakonto number ning vajaduse korral selle krediidiasutuse ärinimi, aadress ja muud pangaülekande tegemiseks vajalikud andmed, kus pangakonto on avatud;
 
 - 5) isiku valik temale teatiste edastamise viisi kohta.

@@ -4,7 +4,7 @@
 
 (2) Kohustusliku pensionifondi prospektide olulise muutmise suhtes ei kohaldata käesoleva seaduse § 78 lõigetes 4–6 sätestatut.
 
-(3) Kohustusliku pensionifondi prospektide olulised muudatused jõustuvad kogumispensionide seaduse § 24 lõikes 3 sätestatud osakute vahetamise kuupäeval, kuid mitte enne 100 kalendripäeva möödumist vastava teate avaldamisest.
+(3) Kohustusliku pensionifondi prospektide olulised muudatused jõustuvad kogumispensionide seaduse § 24 lõike 5 esimeses lauses sätestatud osakute vahetamise kuupäeval, kuid mitte enne 100 kalendripäeva möödumist vastava teate avaldamisest.
 
 (4) Tööandja pensionifondi prospektide muutmise kooskõlastab fondivalitseja sellesse fondi sissemakseid tegeva tööandjaga.
 

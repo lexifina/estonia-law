@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse §-s 38 sätestatud fondi tingimuste olulise muutmise regulatsiooni kohaldatakse pensionifondidele, arvestades kogumispensionide seaduses osakute vahetamisele ja tagasivõtmisele kehtestatud erisusi, kohustusliku pensionifondi tingimuste olulise muutmise suhtes ei kohaldata käesoleva seaduse § 38 lõigetes 4 ja 5 sätestatut.
 
-(4) Kohustusliku pensionifondi tingimuste muutmisel tuleb Finantsinspektsioonile lisaks käesoleva seaduse § 37 lõikes 2 sätestatule esitada kogumispensionide seaduse § 22 lõikes 1 ja § 52⁵ lõikes 3 nimetatud lepingute muudatused ja muudetud tekst, kui pensionifondi tingimuste muutmisega kaasneb nende lepingute muutmine.
+(4) Kohustusliku pensionifondi tingimuste muutmisel tuleb Finantsinspektsioonile lisaks käesoleva seaduse § 37 lõikes 2 sätestatule esitada kogumispensionide seaduse § 22 lõikes 1 ja § 52⁵ lõikes 2 nimetatud lepingute muudatused ja muudetud tekst, kui pensionifondi tingimuste muutmisega kaasneb nende lepingute muutmine.
 
 (5) Tööandja pensionifondi tingimuste muudatuse kooskõlastab fondivalitseja sellesse fondi sissemakseid tegeva tööandjaga.
 

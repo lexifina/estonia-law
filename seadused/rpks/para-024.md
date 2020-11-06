@@ -14,7 +14,9 @@
 
 - 1¹) vanemale, vanema abikaasale, eestkostjale või hoolduspere vanemale iga lapse kohta, kes on sündinud enne 2013. aasta 1. jaanuari ning keda ta on kasvatanud vähemalt kaheksa aastat, ühe pensioni aastahinde suuruses;
 
-- 2) vanemale, vanema abikaasale, eestkostjale või hoolduspere vanemale, kes on sündinud enne 1983. aasta 1. jaanuari ja kes ei ole kohustatud isik kogumispensionide seaduse tähenduses, iga lapse kohta, kes on sündinud 2013. aasta 1. jaanuaril või hiljem ning keda ta on kasvatanud vähemalt kaheksa aastat, kolme pensioni aastahinde suuruses.
+- 2) vanemale, vanema abikaasale, eestkostjale või hoolduspere vanemale, kes on sündinud enne 1983. aasta 1. jaanuari ja kes ei ole kohustatud isik kogumispensionide seaduse tähenduses, iga lapse kohta, kes on sündinud ajavahemikus 2013. aasta 1. jaanuarist kuni 2021. aasta 31. augustini ning keda ta on kasvatanud vähemalt kaheksa aastat, kolme pensioni aastahinde suuruses;
+
+- 3) vanemale, vanema abikaasale, eestkostjale või hoolduspere vanemale, kes ei ole lapse esimesel kolmel eluaastal kohustatud isik kogumispensionide seaduse tähenduses, iga lapse kohta, kes on sündinud 2021. aasta 1. septembril või hiljem ning keda ta on kasvatanud vähemalt kaheksa aastat, kolme pensioni aastahinde suuruses.
 
 (2) [Kehtetu]
 
@@ -24,7 +26,9 @@
 
 (5) Käesoleva paragrahvi lõike 1¹ punktis 1 nimetatud pensionilisa ei maksta, kui sama lapse kohta on arvestatud käesoleva seaduse § 28 lõike 2 punkti 12 alusel pensioniõiguslikku staaži.
 
-(6) Käesoleva paragrahvi lõike 1¹ punktis 2 nimetatud pensionilisa ei maksta, kui sama lapse kohta on tehtud kogumispensionide seaduse §-s 10 sätestatud täiendavaid sissemakseid 36 kuu eest. Kui täiendavaid sissemakseid on tehtud vähem kui 36 kuu eest, makstakse käesoleva paragrahvi lõike 1¹ punktis 2 nimetatud pensionilisa proportsionaalselt nende kuude arvu järgi, mille eest ei ole täiendavaid sissemakseid tehtud.
+(6) Käesoleva paragrahvi lõike 1¹ punktides 2 ja 3 nimetatud pensionilisa ei maksta, kui sama lapse kohta on tehtud kogumispensionide seaduse §-s 10 sätestatud täiendavaid sissemakseid 36 kuu eest. Kui täiendavaid sissemakseid on tehtud vähem kui 36 kuu eest, makstakse käesoleva paragrahvi lõike 1¹ punktides 2 ja 3 nimetatud pensionilisa proportsionaalselt nende kuude arvu järgi, mille eest ei ole täiendavaid sissemakseid tehtud.
+
+(6¹) Käesoleva paragrahvi lõike 6 teises lauses sätestatud pensionilisale on õigus isikul, kellel puudus lapse kolmeaastaseks saamiseni õigus kogumispensionide seaduse §-s 10 sätestatud täiendavatele sissemaksetele proportsionaalselt nende kuude arvu järgi, millal ta ei olnud kohustatud isik ja mille eest ei ole täiendavaid sissemakseid sama lapse kohta tehtud.
 
 (7) Kui sama lapse suhtes on õigus taotleda pensionilisa mitmel käesoleva paragrahvi lõikes 1¹ nimetatud isikul, lepivad need isikud kokku, kes õigust pensionilisale kasutab. Kokkulepet väljendab kirjalik nõusolek pensionilisa saamise õiguse kasutamisest loobumise kohta teise isiku kasuks.
 

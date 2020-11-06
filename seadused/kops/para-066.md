@@ -36,4 +36,4 @@
 
 (9) Käesoleva paragrahvi lõikes 4 nimetatud isiku eest tehakse käesoleva seaduse § 66¹ lõikes 2 nimetatud täiendavaid sissemakseid kohustuslikku pensionifondi käesoleva seaduse § 66¹ lõikes 2 nimetatud hüvitise maksmise perioodil hüvitise määramisest arvates, kuid mitte enne valikuavalduse esitamise aastale järgneva aasta 1. jaanuari tingimusel, et valikuavaldus on esitatud ja valikuavalduses märgitud andmed on registripidajale laekunud 31. oktoobriks.
 
-(10) Käesolevas seaduse §-des 10¹ ja 44 sätestatud õigused laienevad kõigile pensionivahendite ülekandmise taotlustele, mis on esitatud pärast 2004. aasta 1. maid.
+(10) Käesolevas seaduse §-s 44 sätestatud õigused laienevad kõigile pensionivahendite ülekandmise taotlustele, mis on esitatud pärast 2004. aasta 1. maid.
