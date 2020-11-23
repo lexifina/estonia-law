@@ -23,3 +23,5 @@
 (11) Politseiametniku üleviimisel käesoleva paragrahvi lõigete 9 ja 10 alusel jätkub tema politseiteenistuse staaži arvestus ning tal säilib õigus politseiametniku väljateenitud aastate pensionile vastavalt politsei ja piirivalve seaduse §-le 111¹, kui ta on pensioniõiguse tekkimise ajal ametikohal rahapesu andmebüroos Rahandusministeeriumi valitsemisalas või politseiteenistuses.
 
 (12) Käesoleva paragrahvi lõikes 11 nimetatud politseiametniku õigus väljateenitud aastate pensionile ei sõltu pensioniõigusliku ea saabumisele vahetult eelneva pideva politseiteenistuse staaži pikkusest ega politseiteenistusest pensionile jäämisest.
+
+(13) PPA RAB-i Rahandusministeeriumi valisemisala valitsusasutuseks muutmisega seotud haldusaktid annab ning tehingud ja toimingud, sealhulgas ametnike ja politseiametnike üleviimisega seotud toimingud, teeb rahandusminister või rahandusministri volitatud isik.
