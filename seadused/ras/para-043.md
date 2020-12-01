@@ -12,8 +12,10 @@
 
 - 4) hooned, milles asuvad universaalse postiteenuse osutamise juurdepääsupunktid ning eelnimetatud hoonete osad;
 
-- 5) olemasoleval või kavandataval selgelt piiritletaval tiheasustusega või kompaktse asustusega alal (edaspidi unikaalaadressi nõudega ala) asuvad maaüksused;
+- 5) aadressiandmete süsteemi infosüsteemi (edaspidi ADS-i infosüsteem) vastutava töötleja määratud unikaalaadressi nõudega aladel (edaspidi unikaalaadressi nõudega ala) asuvad maaüksused;
 
 - 6) maaüksused, mille koha-aadress sisaldab aadressikoha nime;
 
 - 7) korterid ja muud aadressi alusel eristamist vajavad hooneosad.
+
+(3) ADS-i infosüsteemi vastutaval töötlejal on õigus määrata unikaalaadressi nõudega alasid, lähtudes käesoleva seaduse § 48 lõikes 1 sätestatud leitavuse põhimõttest ning arvestades olemasolevate ja planeeritavate hoonete maastikul paiknemise tihedust või piirkonna kultuurilist eripära.

@@ -8,4 +8,6 @@
 
 (2) Kinnistamisavalduses eriomandi eseme tähistamiseks kasutatavad numbrid või muud tähised peavad kokku langema hoonejaotusplaanil kasutatavate tähistega.
 
+(2¹) Kui korteriomandite esemeks oleval hooneosal on hooneosa koha-aadress ruumiandmete seaduse tähenduses, tuleb kinnistamisavalduses märkida, millise loodava korteriomandiga on hooneosa koha-aadress seotud. Kui korteriomandi eriomandi esemeks on eluruum, peab kinnistamisavalduses olema märgitud igale eluruumile vastav hooneosa koha-aadress.
+
 (3) Hoonejaotusplaani aluseks olevale plaanile ja selle ehitisregistrisse kandmise korrale esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.

@@ -1,6 +1,6 @@
 # § 58. Aadressiandmete süsteemi kehtestamine
 
-(1) Aadressiandmete süsteemi kehtestab Vabariigi Valitsus määrusega.
+(1) Aadressiandmete süsteemi kehtestab Vabariigi Valitsus määrusega. Vabariigi Valitsus võib aadressiandmete süsteemi kehtestamise õiguse anda asjaomasele ministrile.
 
 (2) Aadressiandmete süsteemi koosseisu kuulub ADS-i infosüsteem.
 
