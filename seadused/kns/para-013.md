@@ -16,6 +16,10 @@
 
 (4¹) Isiku nime ei või pühendusnimeks määrata selle isiku eluajal. Viie aasta jooksul isiku surmast arvates võib pühendusnime määrata vaid valdkonna eest vastutava ministri nõusolekul. Valdkonna eest vastutav minister annab nõusoleku või keeldub selle andmisest pärast kohanimenõukogult arvamuse saamist.
 
+(4²) Isikunime ei või pühendusnimeks määrata, kui isik on tegutsenud Eesti Vabariigi loomise, põhiseadusliku korra püsimise või Eesti iseseisvuse taastamise vastu.
+
+(4³) Valdkonna eest vastutav minister teeb kohanimemäärajale ettepaneku viia käesoleva paragrahvi lõikes 4² nimetatud pühendusnimed pärast kohanimenõukogult vastava ettepaneku saamist viivitamata seadusega kooskõlla.
+
 (5) Kohanimeks ei või määrata numbrit ega muud mittesõnalist tähist. Pärast käesoleva seaduse jõustumist ei või numbrit ega muud mittesõnalist tähist määrata ka hargtäiendiks.
 
 (6) Kohanime määramisel tuleb välistada:
