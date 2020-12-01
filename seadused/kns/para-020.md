@@ -1,3 +1,5 @@
 # § 20. Kohanimenõukogu ja selle koosseis
 
-Vabariigi Valitsus moodustab 11–15-liikmelise kohanimenõukogu, nimetab valdkonna eest vastutava ministri ettepanekul kohanimenõukogu esimehe ja liikmed ning kinnitab kohanimenõukogu põhimääruse.
+(1) Kohanimenõukogu moodustab ja selle liikmed nimetab valdkonna eest vastutav minister.
+
+(2) Kohanimenõukogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
