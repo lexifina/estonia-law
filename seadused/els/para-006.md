@@ -16,6 +16,8 @@
 
 - 6) 9. mai – Euroopa päev;
 
+- 6¹) 1. juuni – lastekaitsepäev;
+
 - 7) 4. juuni – Eesti lipu päev;
 
 - 8) 14. juuni – leinapäev (lipp heisatakse leinalipuna);
@@ -28,7 +30,9 @@
 
 - 12) 1. september – teadmistepäev;
 
-- 12¹) oktoobrikuu kolmas laupäev – hõimupäev;
+- 12¹) septembrikuu teine pühapäev – vanavanemate päev;
+
+- 12²) oktoobrikuu kolmas laupäev – hõimupäev;
 
 - 13) novembrikuu teine pühapäev – isadepäev;
 
