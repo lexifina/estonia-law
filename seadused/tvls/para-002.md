@@ -2,7 +2,7 @@
 
 (1) Käesolevat seadust kohaldatakse töövaidluskomisjonis järgmiste töövaidluste lahendamisele:
 
-- 1) töötaja ja Eestis registreeritud või Eestis filiaali kaudu tegutseva välisriigi tööandja vahelisest töösuhtest ning töösuhte ettevalmistamisest tulenev töövaidlus (individuaalne töövaidlus);
+- 1) töötaja ja Eestis registreeritud, Eestis filiaali kaudu tegutseva või mitteresidendist tööandjana registreeritud tööandja vahelisest töösuhtest ning töösuhte ettevalmistamisest tulenev töövaidlus (individuaalne töövaidlus);
 
 - 2) Eestisse lähetatud töötajate töötingimuste seaduse §-st 7 tulenev Eestisse lähetatud töötaja ja tema tööandja vaheline töövaidlus (individuaalne töövaidlus);
 

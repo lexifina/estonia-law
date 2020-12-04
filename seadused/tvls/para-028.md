@@ -2,7 +2,7 @@
 
 (1) Avaldaja võib avalduse vastaspoole nõusolekuta tagasi võtta kuni avalduse menetlusse võtmiseni.
 
-(2) Vastaspoole nõusolekul võib avalduse tagasi võtta kuni töövaidluskomisjoni otsuse jõustumiseni.
+(2) Vastaspoole nõusolekul võib avalduse tagasi võtta kuni töövaidluskomisjoni otsuse jõustumiseni. Kui vastaspool ei esita põhjendatud vastuväidet kümne kalendripäeva jooksul alates avalduse kättetoimetamisest, loetakse, et ta on nõusoleku andnud.
 
 (3) Avalduse tagasivõtmine tehakse töövaidluskomisjonile teatavaks kirjalikult või istungil suuliselt protokollituna. Kui käesoleva paragrahvi lõike 2 alusel esitatud tagasivõtmise avaldus esitatakse kirjalikult või kui vastaspool puudub istungilt, toimetatakse tagasivõtmise avaldus vastaspoolele kätte kirjalikult.
 

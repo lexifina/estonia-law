@@ -26,4 +26,4 @@
 
 (6) Hindamisel ametikohale esitatud nõuetele mittevastavaks tunnistamise korral vabastatakse töövaidluskomisjoni juhataja ametikohalt avaliku teenistuse seaduse § 95 alusel.
 
-(7) Töövaidluskomisjoni juhatajale ei kohaldata avaliku teenistuse seaduse § 16 lõikeid 2–5, §-e 21–24, 30, 33, 45, 46, 52–54, 57, 61, 63, 67, 91 ja 98.
+(7) Töövaidluskomisjoni juhatajale ei kohaldata avaliku teenistuse seaduse § 16 lõikeid 2–5, §-e 21 ja 22, § 23 lõike 2 punkte 2–7, §-e 24, 30, 33, 45, 46, 52–54, 57, 61, 63, 67, 91 ja 98.

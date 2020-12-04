@@ -2,7 +2,7 @@
 
 (1) Töövaidluskomisjoni istungit juhatab töövaidluskomisjoni juhataja, kes teatab istungi avamisel, millist töövaidlusasja arutatakse, vaidluse olemuse ja vastavad õigusnormid.
 
-(2) Istungi alguses teeb töövaidluskomisjoni juhataja kindlaks:
+(2) Enne töövaidlusasja sisulist arutamist teeb töövaidluskomisjoni juhataja kindlaks:
 
 - 1) kes kutsutud isikutest on istungile ilmunud ja nende isikusamasuse;
 
@@ -20,6 +20,6 @@
 
 (6) Isik, kelle vastu nõuded on esitatud, kas tunnistab neid või vaidleb nendele vastu.
 
-(7) Istungil toimub poolte selgituste ja tunnistajate ärakuulamine, dokumentide ja muude tõenditega tutvumine ning nende hindamine ja poolte lõppseisukohtade ärakuulamine.
+(7) Sisulisel arutamisel toimub poolte selgituste ja tunnistajate ärakuulamine, dokumentide ja muude tõenditega tutvumine ning nende hindamine ja poolte lõppseisukohtade ärakuulamine.
 
 (8) Pärast töövaidlusasja sisulist arutamist teatab töövaidluskomisjoni juhataja pooltele otsuse teatavakstegemise kuupäeva, kellaaja ja viisi.

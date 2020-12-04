@@ -23,3 +23,13 @@
 (3) Avaldusele lisatakse dokumentaalsed tõendid, mille loetelu märgitakse avalduses.
 
 (4) Kui avalduse esitab esindaja, lisatakse avaldusele volikiri.
+
+(5) Mitu avaldajat võivad esitada ühisavalduse sama vastaspoole vastu või mitme vastaspoole vastu, kui:
+
+- 1) vaidluse esemeks on mitme isiku ühine õigus;
+
+- 2) mitu isikut on õigustatud või kohustatud samast alusest;
+
+- 3) vaidluse esemeks on samalaadsed ja olemuslikult samalaadsest alusest tekkinud nõuded või kohustused.
+
+(6) Iga avaldaja ja vastustaja osaleb menetluses teise poole suhtes iseseisvalt. Avaldaja ja vastustaja toimingust ei tulene kaasavaldajale või -vastustajale õiguslikke tagajärgi.
