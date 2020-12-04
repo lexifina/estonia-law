@@ -10,7 +10,9 @@ Riiklikud tähtpäevad on:
 
 - 3) maikuu teine pühapäev – emadepäev;
 
-- 3¹) 4. juuni – Eesti lipu päev;
+- 3¹) 1. juuni – lastekaitsepäev;
+
+- 3²) 4. juuni – Eesti lipu päev;
 
 - 4) 14. juuni – leinapäev;
 
