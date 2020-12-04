@@ -6,6 +6,8 @@
 
 (3) Tööandja vabastab kaasistujaks nimetatud isiku istungil osalemise ajaks tööülesannete täitmisest. Kaasistujaks nimetatud isiku nõudmisel väljastab töövaidluskomisjoni juhataja kinnituse kaasistuja istungil osalemise kohta.
 
-(4) Kaasistujale makstakse töövaidluskomisjoni istungil osalemise aja eest tasu Tööinspektsiooni eelarvest. Tasu istungil osalemise aja eest on kõrgemate riigiteenijate ametipalkade seaduse § 2 lõikes 1 nimetatud kõrgeima palgamäära, §-s 2¹ nimetatud kõrgeima palgamäära indeksi ja 0,078 korrutis. Tasu makstakse vastavalt istungi kestusele, arvestades, et ühele tunnile vastab 1/8 käesolevas lõikes sätestatud tasu alusel arvutatud päevatasust.
+(4) Kaasistujale makstakse töövaidluskomisjoni istungil osalemise aja eest tasu Tööinspektsiooni eelarvest. Tasu istungil osalemise ühe tunni eest on võrdne töölepingu seaduse § 29 lõike 5 alusel kehtestatud tunnitasu alammääraga.
+
+(4¹) Kaasistujale arvestatakse toimiku materjalidega tutvumiseks ja muu töövaidlusega seotud asjaajamise jaoks töövaidlusasja kohta pool tundi tasustatud tööaega lisaks istungil osaletud ajale.
 
 (5) Kaasistujale hüvitatakse töövaidluskomisjoni istungil osalemisega seotud kulud Tööinspektsiooni eelarvest tulumaksuseaduse § 13 lõike 3 punktide 1 ja 2 alusel töötaja kohta sätestatud ulatuses ja korras.

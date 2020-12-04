@@ -4,7 +4,7 @@ Töövaidluskomisjoni juhataja lõpetab töövaidlusasja menetluse määrusega, 
 
 - 1) esineb käesoleva seaduse § 27 lõikes 2 sätestatud avalduse menetlusse võtmisest keeldumise alus;
 
-- 2) avaldaja võtab avalduse tagasi;
+- 2) avaldaja loobub nõudest;
 
 - 3) avaldaja ei ilmu töövaidluskomisjoni istungile ega ole esitanud põhjendatud taotlust töövaidlusasja arutamise edasilükkamiseks;
 
