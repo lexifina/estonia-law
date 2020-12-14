@@ -6,13 +6,15 @@
 
 (3) Andmekogusse kantakse:
 
-- 1) isiku esitatud selgitustaotluse, teabenõude ja kaebuse menetlemise andmestik;
+- 1) dokumendiregister ja järelevalvemenetluste andmestik;
 
-- 2) haldusmenetluse andmestik;
+- 2) [Kehtetu]
 
 - 3) väärteomenetluse andmestik;
 
-- 4) toote ohutuse alase teate andmestik.
+- 4) toote ohutuse alase teate andmestik;
+
+- 5) pakettreiside ja seotud reisikorraldusteenuste kogumüügi aruande ning tagatiste andmestik.
 
 (4) Andmekogusse kantavate andmete täpne koosseis sätestatakse andmekogu pidamise põhimääruses.
 
