@@ -2,7 +2,7 @@
 
 (1) Sööt märgistatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 767/2009 nõuete kohaselt.
 
-(2) Erisööda märgistamise nõuded kehtestab valdkonna eest vastutav minister.
+(2) [Kehtetu]
 
 (3) Lemmikloomale ettenähtud segasööda märgistusel võib segasöödas sisalduva söödamaterjali nimetuse asendada selle söödamaterjali rühma nimetusega.
 
