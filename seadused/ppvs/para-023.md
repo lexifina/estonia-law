@@ -10,4 +10,4 @@
 
 (5) Käesoleva seaduse § 22 lõike 1 punktis 5 nimetatud andmeid esitavad Politsei- ja Piirivalveamet, Kaitsepolitseiamet, prokuratuur ning Maksu- ja Tolliamet.
 
-(6) Käesoleva seaduse § 22 lõike 1 punktis 6 nimetatud andmeid esitavad Politsei- ja Piirivalveamet, Välisministeerium ning Maanteeamet.
+(6) Käesoleva seaduse § 22 lõike 1 punktis 6 nimetatud andmeid esitavad Politsei- ja Piirivalveamet, Välisministeerium ning Transpordiamet.
