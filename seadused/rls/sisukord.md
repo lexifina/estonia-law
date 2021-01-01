@@ -144,7 +144,7 @@
 
     - 7. jaotis Riigilõivu tasumine
 
-  - 3. jagu Lennuameti toimingud
+  - 3. jagu Transpordiameti toimingud lennunduse valdkonnas
 
     - 1. jaotis Lennundusseaduse alusel tehtavad toimingud
 
@@ -152,7 +152,7 @@
 
     - 1. jaotis Teeseaduse alusel tehtavad toimingud
 
-  - 5. jagu Veeteede Ameti toimingud
+  - 5. jagu Transpordiameti toimingud merenduse valdkonnas
 
     - 1. jaotis Laeva lipuõiguse ja laevaregistrite seaduse alusel tehtavad toimingud
 
@@ -161,6 +161,8 @@
     - 3. jaotis Sadamaseaduse alusel tehtavad toimingud
 
     - 4. jaotis Kaubandusliku meresõidu seaduse alusel tehtavad toimingud
+
+    - 5. jaotis Liiklusseaduse alusel tehtavad toimingud
 
   - 6. jagu Tarbijakaitse ja Tehnilise Järelevalve Ameti toimingud
 
@@ -188,7 +190,7 @@
 
     - 10. jaotis Atmosfääriõhu kaitse seaduse alusel tehtavad toimingud
 
-  - 7. jagu Maanteeameti toimingud
+  - 7. jagu Transpordiameti toimingud maismaatranspordi valdkonnas
 
   - 8. jagu Nimemärgiste riikliku registri toimingud
 
@@ -204,7 +206,7 @@
 
     - 1. jaotis Toiduseaduse ja veterinaarkorralduse seaduse alusel tehtavad toimingud
 
-  - 2. jagu Põllumajandusameti toimingud
+  - 2. jagu Põllumajandus- ja Toiduameti toimingud
 
     - 1. jaotis Taimede paljundamise ja sordikaitse seaduse alusel tehtavad toimingud
 
@@ -214,19 +216,15 @@
 
     - 4. jaotis Maaparandusseaduse alusel tehtavad toimingud
 
-  - 3. jagu Veterinaar- ja Toiduameti ning Põllumajandusameti toimingud
+    - 5. jaotis Söödaseaduse alusel tehtavad toimingud
 
-    - 1. jaotis Söödaseaduse alusel tehtavad toimingud
+    - 6. jaotis Mahepõllumajanduse seaduse alusel tehtavad toimingud
 
-    - 2. jaotis Mahepõllumajanduse seaduse alusel tehtavad toimingud
+    - 7. jaotis Toiduseaduse ja veterinaarkorralduse seaduse alusel tehtavad toimingud
 
-  - 4. jagu Veterinaar- ja Toiduameti toimingud
+    - 8. jaotis Loomakaitseseaduse alusel tehtavad toimingud
 
-    - 1. jaotis Toiduseaduse ja veterinaarkorralduse seaduse alusel tehtavad toimingud
-
-    - 2. jaotis Loomakaitseseaduse alusel tehtavad toimingud
-
-    - 3. jaotis Alkoholiseaduse alusel tehtavad toimingud
+    - 9. jaotis Alkoholiseaduse alusel tehtavad toimingud
 
 - 10. peatükk Rahandusministeeriumi valitsemisala toimingud
 
