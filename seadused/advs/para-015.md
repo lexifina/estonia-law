@@ -4,9 +4,9 @@
 
 (1¹) Aukohus võib lahendada lepitusmenetluse korras kliendilepingust, sealhulgas tarbijaga sõlmitud kliendilepingust, tulenevaid vaidlusi advokatuuri kodukorras sätestatud alustel ja korras. Lepitusmenetluse alused ja täpsem kord kehtestatakse kodukorras ja juhatuse kinnitatud töökorras.
 
-(2) Aukohus moodustatakse seitsmeliikmelisena neljaks aastaks.
+(2) Aukohus moodustatakse vähemalt seitsmeliikmelisena neljaks aastaks.
 
-(3) Aukohtusse kuulub neli advokatuuri üldkogu valitud vandeadvokaati, kaks kohtunike täiskogu valitud kohtunikku ja Tartu Ülikooli õigusteaduskonna nõukogu määratud õigusteadlane.
+(3) Aukohtusse kuulub vähemalt neli advokatuuri üldkogu valitud vandeadvokaati, kaks kohtunike täiskogu valitud kohtunikku ja vähemalt üks õiguse õppesuunal vähemalt riiklikult tunnustatud magistrikraadi andva kõrgkooli poolt määratud õigusteadlane.
 
 (4) Aukohtu liige ei või kuuluda juhatusse, kutsesobivuskomisjoni ega revisjonikomisjoni.
 

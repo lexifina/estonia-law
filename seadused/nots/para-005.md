@@ -1,6 +1,6 @@
 # § 5. Haldusjärelevalve ametipidamise üle
 
-(1) Haldusjärelevalvet notari ametipidamise üle teostab Justiitsministeerium. Justiitsministeerium võib haldusjärelevalve teostamisele kaasata Notarite Koja.
+(1) Haldusjärelevalvet notari ametipidamise üle teostavad Justiitsministeerium ja Notarite Koda.
 
 (2) Justiitsministeerium võib haldusjärelevalve rahapesu ja terrorismi rahastamise tõkestamise seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle, aga ka haldusjärelevalve muudes üksikküsimustes delegeerida Notarite Kojale. Justiitsministeerium võib delegeeritud haldusjärelevalve valdkonnas anda juhendeid haldusjärelevalve teostamiseks ning muuta neis valdkondades Notarite Koja poolt vastu võetud otsuseid.
 

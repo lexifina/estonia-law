@@ -1,3 +1,3 @@
 # § 4. Distsiplinaarkaristuse määramise õigus
 
-Notarile distsiplinaarkaristuse määramise õigus on valdkonna eest vastutaval ministril.
+Notarile distsiplinaarkaristuse määramise õigus on Justiitsministeeriumil ja Notarite Koja aukohtul (edaspidi aukohus). Käesoleva seaduse § 3 lõike 1 punktis 3 sätestatud distsiplinaarkaristuse määramise õigus on üksnes valdkonna eest vastutaval ministril.
