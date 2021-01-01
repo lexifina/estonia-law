@@ -6,4 +6,4 @@
 
 (3) Maaparandusühistu sundlõpetatakse, kui maaparandussüsteemi kasutusotstarve käesoleva seaduse kohaselt lõpeb.
 
-(4) Käesoleva paragrahvi lõikes 3 sätestatud alusel maaparandusühistu sundlõpetamise algatamiseks saadab Põllumajandusamet maaparandussüsteemi kasutusotstarbe lõppenuks lugemise otsuse registripidajale.
+(4) Käesoleva paragrahvi lõikes 3 sätestatud alusel maaparandusühistu sundlõpetamise algatamiseks saadab Põllumajandus- ja Toiduamet maaparandussüsteemi kasutusotstarbe lõppenuks lugemise otsuse registripidajale.

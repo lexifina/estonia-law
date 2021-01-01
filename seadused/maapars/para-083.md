@@ -4,7 +4,7 @@
 
 (2) Maaparandusseiret korraldavad:
 
-- 1) Põllumajandusamet – maa kuivendusseisundi ja maaparanduse keskkonnamõju puhul;
+- 1) Põllumajandus- ja Toiduamet – maa kuivendusseisundi ja maaparanduse keskkonnamõju puhul;
 
 - 2) Põllumajandusuuringute Keskus – maa lubjatarbe ja maakasutuse keskkonnamõju puhul.
 

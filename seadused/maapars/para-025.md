@@ -34,4 +34,4 @@
 
 (5) Väikesüsteemi ehitusluba kehtib kolm aastat.
 
-(6) Kui väikesüsteemi ehitamisega on alustatud, on Põllumajandusametil õigus väikesüsteemi omaniku põhjendatud taotluse korral pikendada ehitusloa kehtivust kahe aasta võrra.
+(6) Kui väikesüsteemi ehitamisega on alustatud, on Põllumajandus- ja Toiduametil õigus väikesüsteemi omaniku põhjendatud taotluse korral pikendada ehitusloa kehtivust kahe aasta võrra.

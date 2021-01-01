@@ -1,6 +1,6 @@
 # § 15. Projekteerimistingimuste kehtetuks tunnistamine
 
-(1) Põllumajandusamet tunnistab projekteerimistingimused kehtetuks, kui:
+(1) Põllumajandus- ja Toiduamet tunnistab projekteerimistingimused kehtetuks, kui:
 
 - 1) kinnisasjale, kuhu maaparandussüsteemi kavandatakse, on kehtestatud ehituskeeld või piirangud, mis välistavad maaparandussüsteemi ehitamise;
 
@@ -8,4 +8,4 @@
 
 - 3) projekteerimistingimuste taotleja on esitanud teadvalt valeandmeid, mis mõjutasid projekteerimistingimuste andmise otsustamist.
 
-(2) Põllumajandusamet tunnistab projekteerimistingimused kehtetuks kümne päeva jooksul projekteerimistingimuste kehtetuks tunnistamise aluseks olevast asjaolust teadasaamisest arvates.
+(2) Põllumajandus- ja Toiduamet tunnistab projekteerimistingimused kehtetuks kümne päeva jooksul projekteerimistingimuste kehtetuks tunnistamise aluseks olevast asjaolust teadasaamisest arvates.

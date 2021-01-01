@@ -4,7 +4,7 @@
 
 (2) Maaparandusalal tegutsevate ettevõtjate registri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Maaparandusalal tegutsevate ettevõtjate registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja Põllumajandusamet.
+(3) Maaparandusalal tegutsevate ettevõtjate registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja Põllumajandus- ja Toiduamet.
 
 (4) Maaparandusalal tegutsevate ettevõtjate registri pidamise eesmärk on anda avalikkusele teavet maaparandusalal tegutsevate ettevõtjate kohta ning võimaldada pidada arvestust ja teostada järelevalvet nende majandustegevuse üle.
 

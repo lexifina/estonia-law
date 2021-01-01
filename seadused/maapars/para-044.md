@@ -4,8 +4,8 @@
 
 (2) Maaparandussüsteemi omanik ei tohi maaparandushoiutööd tehes takistada veevoolu maaparandussüsteemis ega kahjustada keskkonnaseisundit, maaparandussüsteemi või selle toimimist.
 
-(3) Maaparandussüsteemi kahjustanud isik peab sellest viivitamata teavitama maaparandussüsteemi omanikku, Põllumajandusametit ja Keskkonnaametit ning kõrvaldama tekitatud kahjustuse.
+(3) Maaparandussüsteemi kahjustanud isik peab sellest viivitamata teavitama maaparandussüsteemi omanikku, Põllumajandus- ja Toiduametit ja Keskkonnaametit ning kõrvaldama tekitatud kahjustuse.
 
-(4) Maaparandussüsteemi omanik või maaparandusühistu peab veeseaduse alusel kehtestatud õigusaktis määratud pinnaveekogumiga kattuva eesvoolu sängist maaparandushoiu käigus sette eemaldamisest teavitama Põllumajandusametit ja Keskkonnaametit vähemalt viis päeva enne töö alustamist.
+(4) Maaparandussüsteemi omanik või maaparandusühistu peab veeseaduse alusel kehtestatud õigusaktis määratud pinnaveekogumiga kattuva eesvoolu sängist maaparandushoiu käigus sette eemaldamisest teavitama Põllumajandus- ja Toiduametit ja Keskkonnaametit vähemalt viis päeva enne töö alustamist.
 
 (5) Maaparandushoiutööde nõuded kehtestab valdkonna eest vastutav minister määrusega.

@@ -16,6 +16,6 @@
 
 (3) Ehitusdokumentidest peab nähtuma ehitamise eest vastutanud isik.
 
-(4) Ehitusdokumendid antakse üle Põllumajandusametile. Eelistada tuleb dokumentide elektroonilist üleandmist.
+(4) Ehitusdokumendid antakse üle Põllumajandus- ja Toiduametile. Eelistada tuleb dokumentide elektroonilist üleandmist.
 
 (5) Ehitamise dokumenteerimise ja ehitusdokumentide täpsemad nõuded ning ehitusdokumentide säilitamise ja üleandmise nõuded kehtestab valdkonna eest vastutav minister määrusega.

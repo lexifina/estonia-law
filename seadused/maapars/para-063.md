@@ -1,8 +1,8 @@
 # § 63. Maaparandusühistu asutamise ettevalmistamine
 
-(1) Maaparandusühistu asutamiseks korraldavad selle asutamisest huvitatud maaparandussüsteemi omanikud (edaspidi algatajad) maaparandusühistu asutamise eelse ettevalmistava koosoleku (edaspidi ettevalmistav koosolek), taotledes selleks Põllumajandusametilt maaparandusühistu asutamiseks vajalikud dokumendid.
+(1) Maaparandusühistu asutamiseks korraldavad selle asutamisest huvitatud maaparandussüsteemi omanikud (edaspidi algatajad) maaparandusühistu asutamise eelse ettevalmistava koosoleku (edaspidi ettevalmistav koosolek), taotledes selleks Põllumajandus- ja Toiduametilt maaparandusühistu asutamiseks vajalikud dokumendid.
 
-(2) Algatajad taotlevad Põllumajandusametilt järgmised dokumendid:
+(2) Algatajad taotlevad Põllumajandus- ja Toiduametilt järgmised dokumendid:
 
 - 1) maaparandusühistu tegevuspiirkonna kaart, millele märgitakse valgala piir, maaparandussüsteemi maa-ala ja ühiseesvoolu ning muude maaparandussüsteemi ehitiste paiknemine (edaspidi maaparandusühistu tegevuspiirkonna kaart);
 

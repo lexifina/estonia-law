@@ -22,7 +22,7 @@
 
 (3) Mõõdistamisjoonise võib koostada ettevõtja, kes tegutseb käesoleva seaduse § 35 lõike 2 punktis 1, 2 või 4 nimetatud maaparandusalal, või isik, kes vastab käesoleva seaduse § 36 lõigetes 2 ja 5 sätestatud nõuetele või kellel on maakorraldustööde tegevuslitsents.
 
-(4) Põllumajandusamet kinnitab mõõdistamisjoonise, mis vastab käesoleva paragrahvi lõikes 1 sätestatud nõuetele ja mille on koostanud lõikes 3 nimetatud isik.
+(4) Põllumajandus- ja Toiduamet kinnitab mõõdistamisjoonise, mis vastab käesoleva paragrahvi lõikes 1 sätestatud nõuetele ja mille on koostanud lõikes 3 nimetatud isik.
 
 (5) Mõõdistamisjoonist ei kinnitata, kui:
 
