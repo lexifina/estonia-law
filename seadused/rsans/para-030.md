@@ -1,6 +1,8 @@
 # § 30. Järelevalveasutused
 
-(1) Finantssanktsiooni kohaldamise riiklikku järelevalvet teeb rahapesu andmebüroo, kui seaduses ei nähta ette teisiti.
+(1) Finantssanktsiooni kohaldamise riiklikku järelevalvet teeb Rahapesu Andmebüroo, kui seaduses ei nähta ette teisiti.
+
+(1¹) Finantsinspektsioon teostab finantssanktsioonide kohaldamise järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle nende krediidiasutuste ning finantseerimisasutuste poolt, kelle üle ta teeb järelevalvet seaduse alusel, arvestades käesolevas seaduses sätestatud erisusi.
 
 (2) Käesoleva seaduse § 25 lõike 1 punktides 1–3 ja 7–11 nimetatud registripidajate poolt finantssanktsiooni kohaldamise üle tehakse järelevalvet teenistusliku järelevalve korras.
 

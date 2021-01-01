@@ -24,4 +24,4 @@
 
 (5) Kohustatud isiku üle järelevalvet tegev pädev järelevalveasutus võib otsustada kohustatud isiku, välja arvatud Finantsinspektsiooni järelevalve alla kuuluva kohustatud isiku taotlusel ja kooskõlas riikliku riskihinnanguga, et dokumenteeritud riskihinnangu koostamine ei ole kohustuslik, kui kohustatud isiku tegevusele omased valdkonna konkreetsed riskid on selged ja arusaadavad või kui pädeva järelevalveasutuse koostatud või riikliku riskihinnanguga on selle valdkonna riskid, riskiisu ja riskijuhtimise mudel määratud ning kohustatud isik rakendab neid.
 
-(6) Käesolevas paragrahvis sätestatud kohustusi ei kohaldata notaritele, audiitoritele ega käesoleva seaduse § 2 lõigetes 3 ja 4 nimetatud kohustatud isikutele.
+(6) Käesolevas paragrahvis sätestatud kohustusi ei kohaldata käesoleva seaduse § 2 lõigetes 3 ja 4 nimetatud kohustatud isikutele.

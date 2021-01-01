@@ -19,3 +19,5 @@
 - 6) [Kehtetu]
 
 (3) Rahandusministeeriumi valitsemisalas on Riigi Tugiteenuste Keskus.
+
+(4) Rahandusministeeriumi valitsemisalas on Rahapesu Andmebüroo.
