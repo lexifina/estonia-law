@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse §-des 261²–261⁵ sätestatud väärtegude kohtuväline menetleja on:
 
-- 1) väärteo toimepanemise korral riigiteel ka Maanteeamet;
+- 1) väärteo toimepanemise korral riigiteel ka Transpordiamet;
 
 - 2) väärteo toimepanemise korral kohaliku omavalitsuse teel ka valla- või linnavalitsus.
 

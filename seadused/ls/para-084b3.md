@@ -1,6 +1,6 @@
 # § 84³. Riiklik järelevalve alarmsõidukijuhi koolituse korraldamise üle
 
-(1) Riiklikku järelevalvet teatamiskohustusega alarmsõidukijuhi koolituse korraldamise üle teostab Maanteeamet.
+(1) Riiklikku järelevalvet teatamiskohustusega alarmsõidukijuhi koolituse korraldamise üle teostab Transpordiamet.
 
 (2) Riiklikku järelevalvet teostaval ametnikul on õigus nõuda koolitajalt ja koolitust vahetult läbiviivalt isikult asjakohaste dokumentide, andmete ja selgituste esitamist ning tutvuda koolituse korraldusega, samuti viibida koolituse läbiviimise juures.
 

@@ -4,11 +4,11 @@
 
 (2) Kui teekasutustasu on tasumata, on juhil sõidu alustamine keelatud.
 
-(3) Maanteeamet võimaldab teekasutustasu tasumise ööpäev läbi. Maanteeamet võib teekasutustasu tasumise korraldamise ülesande üle anda eraõiguslikule juriidilisele isikule Maanteeameti, Maksu- ja Tolliameti ning eraõigusliku juriidilise isiku vahel sõlmitud halduslepinguga.
+(3) Transpordiamet võimaldab teekasutustasu tasumise ööpäev läbi. Transpordiamet võib teekasutustasu tasumise korraldamise ülesande üle anda eraõiguslikule juriidilisele isikule Transpordiameti, Maksu- ja Tolliameti ning eraõigusliku juriidilise isiku vahel sõlmitud halduslepinguga.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud haldusülesande täitmise üle teostab haldusjärelevalvet Maanteeamet. Maanteeamet rakendab viivitamata meetmeid haldusülesande täitmise tagamiseks, kui haldusleping lõpetatakse ühepoolselt või kui esineb muu põhjus, mis takistab haldusülesande täitmise jätkamist.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud haldusülesande täitmise üle teostab haldusjärelevalvet Transpordiamet. Transpordiamet rakendab viivitamata meetmeid haldusülesande täitmise tagamiseks, kui haldusleping lõpetatakse ühepoolselt või kui esineb muu põhjus, mis takistab haldusülesande täitmise jätkamist.
 
-(5) Kui Maanteeamet on teekasutustasu tasumise võimaluste korraldamise ülesande üle andnud eraõiguslikule juriidilisele isikule, võib halduslepingus kokku leppida, et ülesande täitja lisab teekasutustasule ülesande täitmisega seotud põhjendatud kulud ja mõistliku ärikasumi (edaspidi teenustasu). Teenustasu suurus määratakse kindlaks halduslepingus.
+(5) Kui Transpordiamet on teekasutustasu tasumise võimaluste korraldamise ülesande üle andnud eraõiguslikule juriidilisele isikule, võib halduslepingus kokku leppida, et ülesande täitja lisab teekasutustasule ülesande täitmisega seotud põhjendatud kulud ja mõistliku ärikasumi (edaspidi teenustasu). Teenustasu suurus määratakse kindlaks halduslepingus.
 
 (6) Teekasutustasu tasuja maksab teekasutustasu Maksu- ja Tolliametile või käesoleva paragrahvi lõikes 3 nimetatud eraõiguslikule juriidilisele isikule, kes omakorda kannab kogutud teekasutustasu Maksu- ja Tolliametile.
 

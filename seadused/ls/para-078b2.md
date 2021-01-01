@@ -1,6 +1,6 @@
 # § 78². Tüübikinnituse ja üksiksõiduki kinnituse kehtetuks tunnistamine
 
-(1) Maanteeamet võib tüübikinnituse kehtetuks tunnistada, kui valmistaja:
+(1) Transpordiamet võib tüübikinnituse kehtetuks tunnistada, kui valmistaja:
 
 - 1) taotleb tüübikinnituse kehtetuks tunnistamist;
 
@@ -18,4 +18,4 @@
 
 - 8) on täitmata jätnud käesoleva seaduse § 78 lõike 1⁴ alusel kehtestatud kõrvaltingimuse.
 
-(2) Maanteeamet võib üksiksõiduki kinnituse kehtetuks tunnistada, kui üksiksõiduki kinnituse andmise käigus on esitatud valeandmeid või võltsitud katsetulemusi.
+(2) Transpordiamet võib üksiksõiduki kinnituse kehtetuks tunnistada, kui üksiksõiduki kinnituse andmise käigus on esitatud valeandmeid või võltsitud katsetulemusi.

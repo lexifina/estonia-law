@@ -14,7 +14,7 @@
 
 (6) Eestisse ajutiseks kasutamiseks toodud mootorsõiduk ja selle haagis registreeritakse tollideklaratsioonis märgitud tähtajani.
 
-(7) Mootorsõiduki ja selle haagise registreerimise toimingu või sellest keeldumise otsuse ning nendega seonduvad registritoimingud teeb Maanteeamet. Registreerimisel väljastatakse mootorsõidukile ja selle haagisele registreerimismärk ja -tunnistus.
+(7) Mootorsõiduki ja selle haagise registreerimise toimingu või sellest keeldumise otsuse ning nendega seonduvad registritoimingud teeb Transpordiamet. Registreerimisel väljastatakse mootorsõidukile ja selle haagisele registreerimismärk ja -tunnistus.
 
 (8) Trollibussi ja selle haagise registreerib ja nende üle peab arvestust nende omanik.
 
@@ -28,4 +28,4 @@
 
 (13) Mootorsõiduki ja selle haagise registreerimise tingimused ja korra, sealhulgas registreerimisel nõutavate andmete ja dokumentide loetelu, registreerimiseelse tehnonõuetele vastavuse kontrolli läbiviimise korra, registreerimistunnistuse vormi ning nõuded riiklike registreerimismärkide valmistamisele ja sõiduki tunnusmärkidele kehtestab valdkonna eest vastutav minister määrusega.
 
-(14) Registreerimismärgi väljastamise, Maanteeameti spetsialisti kohalekutsumise ning mootorsõiduki ja selle haagisega seotud registrikannete tegemise eest liiklusregistris tuleb tasuda riigilõivu.
+(14) Registreerimismärgi väljastamise, Transpordiameti spetsialisti kohalekutsumise ning mootorsõiduki ja selle haagisega seotud registrikannete tegemise eest liiklusregistris tuleb tasuda riigilõivu.

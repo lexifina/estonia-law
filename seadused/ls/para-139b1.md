@@ -1,6 +1,6 @@
 # § 139¹. Riiklik järelevalve sõidumeeriku paigaldamise, remondi ja kontrolli üle
 
-(1) Riiklikku järelevalvet sõidumeeriku paigaldamise, remondi ja kontrolli nõuete täitmise üle teostab Maanteeamet.
+(1) Riiklikku järelevalvet sõidumeeriku paigaldamise, remondi ja kontrolli nõuete täitmise üle teostab Transpordiamet.
 
 (2) Riikliku järelevalve teostamisel on seda läbiviival ametnikul õigus nõuda ettevõtja õigustatud isikult ja töid vahetult läbiviivalt isikult asjakohaste dokumentide, andmete ja selgituste esitamist ning viibida sõidumeeriku paigaldamise, remontimise ja kontrollimise juures.
 

@@ -6,9 +6,9 @@
 
 (3) Kui maastikusõiduki omanik on füüsiline isik, kes ei ole Eesti kodanik ega seaduses ettenähtud korras Eestis registreeritud juriidiline isik, kantakse liiklusregistrisse vastutava kasutajana maastikusõiduki omaniku Eestis registreeritud juriidilisest isikust või Eestis alaliselt elavast Eesti kodakondsusega või elamisluba omavast füüsilisest isikust esindaja.
 
-(4) Enne maastikusõiduki registreerimist tuleb maastikusõidukile teostada registreerimiseelne tehnonõuetele vastavuse kontroll. Tehnonõuetele vastavuse kontrolli läbiviimiseks vajaliku tehnilise ekspertiisi teeb Maanteeamet. Ekspertiisi tegemisele võib Maanteeamet kaasata eksperte. Ekspertiis ja selle juurde kuuluvad toimingud teostatakse sõiduki või toote valmistaja, tema ametliku esindaja või sissetooja kulul.
+(4) Enne maastikusõiduki registreerimist tuleb maastikusõidukile teostada registreerimiseelne tehnonõuetele vastavuse kontroll. Tehnonõuetele vastavuse kontrolli läbiviimiseks vajaliku tehnilise ekspertiisi teeb Transpordiamet. Ekspertiisi tegemisele võib Transpordiamet kaasata eksperte. Ekspertiis ja selle juurde kuuluvad toimingud teostatakse sõiduki või toote valmistaja, tema ametliku esindaja või sissetooja kulul.
 
-(5) Maastikusõidukeid registreerib ning nende registreerimismärke ja -tunnistusi väljastab Maanteeamet.
+(5) Maastikusõidukeid registreerib ning nende registreerimismärke ja -tunnistusi väljastab Transpordiamet.
 
 (6) Registreerimisele kuuluvate maastikusõidukite loetelu kehtestab valdkonna eest vastutav minister määrusega.
 

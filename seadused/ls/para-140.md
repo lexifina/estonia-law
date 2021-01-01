@@ -6,7 +6,7 @@
 
 (3) Tehnonõuetele vastavuse kontrollimisel tuvastatakse trammi ja selle haagise vastavus või mittevastavus kehtivatele tehnonõuetele ja määratakse sõiduki järgmise tehnonõuetele vastavuse kontrollimise tähtaeg, mille möödumisel sõiduk kaotab kehtivatele tehnonõuetele vastavuse.
 
-(4) Trammi ja selle haagiste tehnonõuetele vastavuse kontrolli korraldab ja selle nõuetekohast läbiviimist ning kvaliteeti kontrollib Maanteeamet.
+(4) Trammi ja selle haagiste tehnonõuetele vastavuse kontrolli korraldab ja selle nõuetekohast läbiviimist ning kvaliteeti kontrollib Transpordiamet.
 
 (5) Tehnonõuded trammile ja selle haagisele ning nõuded nende varustusele kehtestab valdkonna eest vastutav minister määrusega.
 

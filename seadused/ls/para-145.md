@@ -1,6 +1,6 @@
 # § 145. Nõuded trammi juhtimisele
 
-(1) Trammi juhtimisõiguse annab Maanteeamet.
+(1) Trammi juhtimisõiguse annab Transpordiamet.
 
 (2) Trammi juhtimisel peab trammijuhil kaasas olema juhiluba ja trammi registreerimistunnistus.
 

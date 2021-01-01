@@ -12,21 +12,21 @@
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule peab trolli tehnonõuetele vastavuse kontrollija omama nõuetekohast elektriohutusalast ettevalmistust.
 
-(3) Maanteeamet võib lubada C-kategooria mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollijal tegutseda ka D-kategooria mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollijana.
+(3) Transpordiamet võib lubada C-kategooria mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollijal tegutseda ka D-kategooria mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollijana.
 
-(4) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija peab olema läbinud Maanteeameti korraldatud väljaõppe ja praktika ning sooritanud sellekohase eksami.
+(4) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija peab olema läbinud Transpordiameti korraldatud väljaõppe ja praktika ning sooritanud sellekohase eksami.
 
-(5) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija peab olema atesteeritud. Atesteerimist korraldab ja atesteerimistunnistuse väljastab Maanteeamet.
+(5) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija peab olema atesteeritud. Atesteerimist korraldab ja atesteerimistunnistuse väljastab Transpordiamet.
 
 (6) Atesteerimistunnistus kehtib kolm aastat.
 
-(7) Pärast atesteerimist peab mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija osalema Maanteeameti korraldataval erialasel täiendusväljaõppel.
+(7) Pärast atesteerimist peab mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija osalema Transpordiameti korraldataval erialasel täiendusväljaõppel.
 
-(8) Maanteeamet võib atesteerimistunnistuse kehtivuse peatada kuni selle kehtivuse lõpuni ning keelduda uue atesteerimistunnistuse väljastamisest kolme aasta jooksul alates atesteerimistunnistuse kehtivuse peatamisest, kui tunnistuse omaja on rikkunud mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrolli reguleerivaid õigusakte.
+(8) Transpordiamet võib atesteerimistunnistuse kehtivuse peatada kuni selle kehtivuse lõpuni ning keelduda uue atesteerimistunnistuse väljastamisest kolme aasta jooksul alates atesteerimistunnistuse kehtivuse peatamisest, kui tunnistuse omaja on rikkunud mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrolli reguleerivaid õigusakte.
 
-(9) Kui Maanteeamet on rakendanud käesoleva paragrahvi lõikes 8 nimetatud meetmeid pikemaks perioodiks kui üks aasta, peab tunnistuse omaja tunnistuse kehtivuse taastamiseks läbima käesoleva paragrahvi lõikes 4 nimetatud väljaõppe ja praktika ning sooritama sellekohase eksami.
+(9) Kui Transpordiamet on rakendanud käesoleva paragrahvi lõikes 8 nimetatud meetmeid pikemaks perioodiks kui üks aasta, peab tunnistuse omaja tunnistuse kehtivuse taastamiseks läbima käesoleva paragrahvi lõikes 4 nimetatud väljaõppe ja praktika ning sooritama sellekohase eksami.
 
-(9¹) Kui Maanteeamet on rakendanud käesoleva paragrahvi lõikes 8 nimetatud meetmeid lühemaks perioodiks kui üks aasta, võib Maanteeamet tunnistuse omajalt nõuda selle kehtivuse taastamiseks käesoleva paragrahvi lõikes 4 nimetatud eksami sooritamist.
+(9¹) Kui Transpordiamet on rakendanud käesoleva paragrahvi lõikes 8 nimetatud meetmeid lühemaks perioodiks kui üks aasta, võib Transpordiamet tunnistuse omajalt nõuda selle kehtivuse taastamiseks käesoleva paragrahvi lõikes 4 nimetatud eksami sooritamist.
 
 (9²) Kui atesteerimistunnistuse kehtivuse lõppemisest on möödunud rohkem kui viis aastat, peab mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija läbima käesoleva paragrahvi lõikes 4 nimetatud väljaõppe ja praktika ning sooritama sellekohase eksami.
 
@@ -34,4 +34,4 @@
 
 (11) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollija eksamineerimise ja atesteerimise eest tuleb tasuda riigilõivu.
 
-(12) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollijana ning trolli tehnonõuetele vastavuse kontrollijana võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Maanteeamet.
+(12) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrollijana ning trolli tehnonõuetele vastavuse kontrollijana võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Transpordiamet.

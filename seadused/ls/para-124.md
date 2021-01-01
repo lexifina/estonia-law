@@ -12,11 +12,11 @@
 
 (3¹) Kui kümneaastase kehtivusajaga juhiloale on kantud C-, D-kategooria ja C1-, D1-alamkategooria mootorsõiduki või CE-, DE-kategooria ja C1E-, D1E-alamkategooria autorongi juhtimisõigus kehtivusajaga viis aastat, peatub C-, D-kategooria ja C1-, D1-alamkategooria mootorsõiduki või CE-, DE-kategooria ja C1E-, D1E-alamkategooria autorongi juhtimisõigus juhiloale märgitud kehtivusaja lõppedes.
 
-(4) Maanteeamet peatab mootorsõiduki juhtimisõiguse, kui mootorsõidukijuhi terviseseisund ei vasta käesoleva seaduse § 101 lõike 10 alusel kehtestatud tervisenõuetele.
+(4) Transpordiamet peatab mootorsõiduki juhtimisõiguse, kui mootorsõidukijuhi terviseseisund ei vasta käesoleva seaduse § 101 lõike 10 alusel kehtestatud tervisenõuetele.
 
 (4¹) Kohus peatab mootorsõiduki juhtimisõiguse täitemenetluse seadustiku § 177² lõike 1 punkti 2 alusel. Juhtimisõigus loetakse peatunuks kohtumääruse jõustumisest arvates.
 
-(4²) Maanteeamet peatab mootorsõiduki juhtimise õiguse, kui halduskohus on kaitseväeteenistuse seaduse § 33¹ lõikes 5 või § 71¹ lõikes 5 sätestatud taotluse alusel andnud loa mootorsõiduki juhtimise õigus peatada. Maanteeamet lähtub otsuse tegemisel Kaitseressursside Ameti, Kaitseväe või halduskohtu poolt isiku ärakuulamisel kogutud andmetest, kui lisaandmete saamine ei ole vajalik.
+(4²) Transpordiamet peatab mootorsõiduki juhtimise õiguse, kui halduskohus on kaitseväeteenistuse seaduse § 33¹ lõikes 5 või § 71¹ lõikes 5 sätestatud taotluse alusel andnud loa mootorsõiduki juhtimise õigus peatada. Transpordiamet lähtub otsuse tegemisel Kaitseressursside Ameti, Kaitseväe või halduskohtu poolt isiku ärakuulamisel kogutud andmetest, kui lisaandmete saamine ei ole vajalik.
 
 (5) Juhtimisõiguse peatamise otsuses märgitakse:
 
@@ -32,6 +32,6 @@
 
 (6) Käesoleva paragrahvi lõikes 3 nimetatud juhtudel peatub mootorsõiduki juhtimisõigus juhiloa või tervisetõendi kehtivuse lõpupäevale või järgmise tervisekontrolli läbimise tähtpäevale järgneval päeval.
 
-(7) Käesoleva paragrahvi lõikes 4 sätestatud juhul vormistab Maanteeamet juhtimisõiguse peatamise otsuse kahes eksemplaris, millest üks antakse kohe pärast otsuse allkirjastamist isikule kätte allkirja vastu otsuse teisel eksemplaril või saadetakse tähtkirjaga rahvastikuregistris registreeritud elukoha aadressile või muule teada olevale elukoha aadressile. Mootorsõiduki juhtimisõigus peatub otsuse isikule kättetoimetamise hetkel.
+(7) Käesoleva paragrahvi lõikes 4 sätestatud juhul vormistab Transpordiamet juhtimisõiguse peatamise otsuse kahes eksemplaris, millest üks antakse kohe pärast otsuse allkirjastamist isikule kätte allkirja vastu otsuse teisel eksemplaril või saadetakse tähtkirjaga rahvastikuregistris registreeritud elukoha aadressile või muule teada olevale elukoha aadressile. Mootorsõiduki juhtimisõigus peatub otsuse isikule kättetoimetamise hetkel.
 
-(8) Käesoleva paragrahvi lõikes 4² nimetatud otsuse toimetab Maanteeamet kätte posti teel väljastusteatega tähtkirjaga isiku rahvastikuregistris märgitud aadressil, muul Maanteeametile teadaoleval aadressil või isiku elektronposti aadressil või annab isikule kätte allkirja vastu teatisel. Maanteeamet võib otsuse avaldada väljaandes Ametlikud Teadaanded, kui otsust ei ole muul viisil võimalik kätte toimetada. Otsus loetakse avalikult kättetoimetatuks, kui on möödunud kümme päeva selle Ametlikes Teadaannetes ilmumise päevast või kui isik kinnitab Ametlike Teadaannete infosüsteemis teate kättesaamist.
+(8) Käesoleva paragrahvi lõikes 4² nimetatud otsuse toimetab Transpordiamet kätte posti teel väljastusteatega tähtkirjaga isiku rahvastikuregistris märgitud aadressil, muul Transpordiametile teadaoleval aadressil või isiku elektronposti aadressil või annab isikule kätte allkirja vastu teatisel. Transpordiamet võib otsuse avaldada väljaandes Ametlikud Teadaanded, kui otsust ei ole muul viisil võimalik kätte toimetada. Otsus loetakse avalikult kättetoimetatuks, kui on möödunud kümme päeva selle Ametlikes Teadaannetes ilmumise päevast või kui isik kinnitab Ametlike Teadaannete infosüsteemis teate kättesaamist.

@@ -16,7 +16,7 @@
 
 (5) Riiklikku järelevalvet teostava ametiisiku kontrollikaarti võib taotleda käesoleva seaduse §-des 139 ja 139¹ nimetatud korrakaitseorgan. Kontrollikaart väljastatakse korrakaitseorgani nimele.
 
-(6) Kaardi valmistamist korraldab, kaardi taotleja nõuetele vastavust hindab ning kaardi väljastab ja tunnistab kehtetuks Maanteeamet.
+(6) Kaardi valmistamist korraldab, kaardi taotleja nõuetele vastavust hindab ning kaardi väljastab ja tunnistab kehtetuks Transpordiamet.
 
 (7) Digitaalse sõidumeerikuga mootorsõiduki juhikaardi, ettevõttekaardi, töökojakaardi ja kontrollikaardi taotlemise ja väljastamise korra kehtestab valdkonna eest vastutav minister määrusega.
 

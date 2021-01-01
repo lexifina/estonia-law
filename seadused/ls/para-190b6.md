@@ -1,6 +1,6 @@
 # § 190⁶. Teekasutustasu tagastamine
 
-(1) Teekasutustasu tasuma kohustatud isikul on võimalik taotleda Maanteeametilt teekasutustasu tagastamist kasutamata perioodi või käesoleva paragrahvi lõike 2 punktis 4 nimetatud eesmärgil sõiduki kasutamise perioodi eest 90 päeva määra või 365 päeva määra tasumise korral.
+(1) Teekasutustasu tasuma kohustatud isikul on võimalik taotleda Transpordiametilt teekasutustasu tagastamist kasutamata perioodi või käesoleva paragrahvi lõike 2 punktis 4 nimetatud eesmärgil sõiduki kasutamise perioodi eest 90 päeva määra või 365 päeva määra tasumise korral.
 
 (2) Teekasutustasu tagastamist on võimalik taotleda veoauto ja selle haagise eest järgmistel juhtudel:
 

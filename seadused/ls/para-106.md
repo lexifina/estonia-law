@@ -12,7 +12,7 @@
 
 - 5) ei ole korduvalt karistatud käesoleva seaduse 15. peatükis sätestatud väärtegude eest, välja arvatud käesoleva lõike punktis 3 nimetatud rikkumised.
 
-(1¹) Auto ja mootorratta juhtimise õigust ei anta ning esmast juhiluba ei väljastata isikule, kellele nimetatud õiguse või loa andmisest keeldumist lubab halduskohus kaitseväeteenistuse seaduse § 33¹ lõikes 5 või § 71¹ lõikes 5 nimetatud taotluse alusel. Maanteeamet lõpetab nimetatud keelu, kui keeldumise asjaolud on ära langenud ja Kaitseressursside Amet või Kaitsevägi on sellest Maanteeametit teavitanud ning halduskohtu määrusest ei tulene teisiti.
+(1¹) Auto ja mootorratta juhtimise õigust ei anta ning esmast juhiluba ei väljastata isikule, kellele nimetatud õiguse või loa andmisest keeldumist lubab halduskohus kaitseväeteenistuse seaduse § 33¹ lõikes 5 või § 71¹ lõikes 5 nimetatud taotluse alusel. Transpordiamet lõpetab nimetatud keelu, kui keeldumise asjaolud on ära langenud ja Kaitseressursside Amet või Kaitsevägi on sellest Transpordiametit teavitanud ning halduskohtu määrusest ei tulene teisiti.
 
 (2) Pärast eksamitulemuste vormistamist ja kuni esmase juhiloa saamiseni, kuid mitte kauem kui kümme tööpäeva pärast sellekohase eksami sooritamist, tõendatakse juhtimisõiguse saanud isiku õigust juhtida mootorsõidukit liiklusregistri andmete alusel.
 

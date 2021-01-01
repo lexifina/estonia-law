@@ -2,7 +2,7 @@
 
 (1) Tehnonõuetele vastavuse kontrolli haldusjärelevalve on tegevus, mille eesmärgiks on tuvastada tehnonõuetele vastavuse kontrollimise punkti ning mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrolli läbiviimise ja selle kvaliteedi vastavust õigusaktides sätestatud nõuetele ning kontrollida käesoleva seaduse § 191 lõikes 1 nimetatud halduslepingust tulenevate kohustuste täitmist.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud haldusjärelevalvet teostavad Maanteeameti volitatud ametiisikud.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud haldusjärelevalvet teostavad Transpordiameti volitatud ametiisikud.
 
 (3) Haldusjärelevalve teostaja peab oma tööülesannete täitmisel esitama ametitõendi. Haldusjärelevalve teostaja peab tagama talle teatavaks saanud informatsiooni konfidentsiaalsuse, kui õigusaktides ei ole ette nähtud selle avaldamist.
 

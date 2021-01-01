@@ -4,9 +4,9 @@
 
 (2) Liikluses kasutatav mootorsõiduk ja selle haagis peavad olema läbinud tähtaegselt tehnonõuetele vastavuse kontrolli. Tehnonõuetele vastavuse kontrolli ei pea olema läbinud üksnes saarel kasutatav mootorsõiduk ja selle haagis, välja arvatud püsiasustusega väikesaarte seaduse tähenduses suursaarel kasutatav mootorsõiduk ja selle haagis. Tehnonõuetele vastavuse kontrolli tulemusi tõendatakse liiklusregistri andmetega. Tehnonõuetele vastavuse kontrolli tulemusi võib tõendada ka registreerimistunnistusega või liiklusregistri andmete tõendatud väljatrükiga.
 
-(3) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrolli korraldab ning selle nõuetekohase läbiviimise ja kvaliteedi üle teostab haldusjärelevalvet Maanteeamet.
+(3) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse kontrolli korraldab ning selle nõuetekohase läbiviimise ja kvaliteedi üle teostab haldusjärelevalvet Transpordiamet.
 
-(4) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse või mittevastavuse kohta teeb otsuse Maanteeamet või käesoleva seaduse § 191 lõikes 1 nimetatud äriühing, kellega Maanteeamet on sõlminud halduslepingu.
+(4) Mootorsõiduki ja selle haagise tehnonõuetele vastavuse või mittevastavuse kohta teeb otsuse Transpordiamet või käesoleva seaduse § 191 lõikes 1 nimetatud äriühing, kellega Transpordiamet on sõlminud halduslepingu.
 
 (4¹) Eestis kehtib liiklusregistris registreeritud mootorsõidukile ja selle haagisele teises Euroopa Liidu liikmesriigis tehtud tehnonõuetele vastavuse kontrolli tulemus, kui kontrolli on teinud käesoleva seaduse § 191 lõikes 1¹ nimetatud tehnonõuetele vastavust kontrolliv isik ja kui kontrolli tulemus on kantud liiklusregistrisse.
 
@@ -28,7 +28,7 @@
 
 (7³) Kui mootorsõiduki või selle haagise tehnonõuetele vastavuse kontrollis tuvastatakse ohtlik rike või puudus, on sõiduki liikluses kasutamine keelatud kuni rikke või puuduse kõrvaldamiseni. Pärast ohtliku rikke või puuduse kõrvaldamist tuleb mootorsõiduk või selle haagis esitada tehnonõuetele vastavuse kontrolli. Sellist mootorsõidukit või selle haagist võib liikluses kasutada ainult käesoleva paragrahvi lõikes 7⁴ sätestatud korras.
 
-(7⁴) Lisaks käesoleva paragrahvi lõikes 7² sätestatule võib kehtivatele tehnonõuetele mittevastavat mootorsõidukit või selle haagist liikluses erandkorras kasutada juhul, kui sellel ei esine ohtlikku riket ega puudust, mis välistaks sõiduki kasutamise liikluses. Sellisel juhul on mootorsõiduki või selle haagisega lubatud sõita ettevaatlikult, ohu iseloomu arvestades, üksnes mööda lühimat teed lähimasse remondikohta, tehnonõuetele vastavuse kontrolli punkti, Maanteeameti teenindusbüroosse või parkimiskohta.
+(7⁴) Lisaks käesoleva paragrahvi lõikes 7² sätestatule võib kehtivatele tehnonõuetele mittevastavat mootorsõidukit või selle haagist liikluses erandkorras kasutada juhul, kui sellel ei esine ohtlikku riket ega puudust, mis välistaks sõiduki kasutamise liikluses. Sellisel juhul on mootorsõiduki või selle haagisega lubatud sõita ettevaatlikult, ohu iseloomu arvestades, üksnes mööda lühimat teed lähimasse remondikohta, tehnonõuetele vastavuse kontrolli punkti, Transpordiameti teenindusbüroosse või parkimiskohta.
 
 (7⁵) Käesoleva paragrahvi lõikes 7² nimetatud perioodi jooksul ei ole mootorsõidukit ega selle haagist lubatud kasutada sõitjateveoks ühistranspordiseaduse tähenduses ega veoseveoks autoveoseaduse tähenduses.
 
