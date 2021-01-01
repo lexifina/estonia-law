@@ -22,7 +22,7 @@
 
 - 10) korruptsioonivastase seaduse alusel huvide deklaratsiooni üle kontrolli teostajal deklaratsioonis esitatud andmete õigsuse kontrollimiseks;
 
-- 11) rahapesu andmebürool ja Kaitsepolitseiametil rahapesu ja terrorismi tõkestamise seaduses ja rahvusvahelise sanktsiooni seaduses sätestatud ülesannete täitmiseks;
+- 11) Rahapesu Andmebürool ja Kaitsepolitseiametil rahapesu ja terrorismi tõkestamise seaduses ja rahvusvahelise sanktsiooni seaduses sätestatud ülesannete täitmiseks;
 
 - 12) krediidiasutusel;
 

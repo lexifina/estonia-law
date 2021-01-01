@@ -18,7 +18,7 @@
 
 - 5) rakendaks muid Euroopa Komisjoni poolt Euroopa Parlamendi ja nõukogu direktiivi (EL) 2015/849 artikli 45 lõike 7 alusel kehtestatud regulatiivsetes tehnilistes standardites ette nähtud meetmeid.
 
-(5) Kontserni sees jagatakse teavet rahapesu andmebüroole edastatud kahtluse kohta, välja arvatud juhul, kui rahapesu andmebüroo on andnud teistsuguse korralduse.
+(5) Kontserni sees jagatakse teavet Rahapesu Andmebüroole edastatud kahtluse kohta, välja arvatud juhul, kui Rahapesu Andmebüroo on andnud teistsuguse korralduse.
 
 (6) E-raha asutus ja makseteenuse pakkuja, kes tegutseb Eestis muus vormis kui filiaalina ja kelle peakontor asub teises Euroopa Liidu liikmesriigis, määrab pädeva järelevalveasutuse korraldusel vastavalt Euroopa Komisjoni poolt Euroopa Parlamendi ja nõukogu direktiivi (EL) 2015/849 artikli 45 lõike 9 alusel kehtestatud regulatiivsetele tehnilistele standarditele Eestis keskse kontaktpunkti, mille ülesanne on tagada e-raha asutuse või makseteenuse pakkuja nimel vastavus käesoleva seaduse nõuetega, ning esitab pädeva järelevalveasutuse taotlusel oma tegevuse kohta dokumente ja teavet.
 

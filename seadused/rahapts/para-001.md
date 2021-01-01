@@ -6,7 +6,7 @@
 
 - 1) rahapesu ja terrorismi rahastamisega seotud riskide hindamise, juhtimise ja maandamise põhimõtteid;
 
-- 2) rahapesu andmebüroo tegevuse aluseid;
+- 2) Rahapesu Andmebüroo tegevuse aluseid;
 
 - 3) järelevalvet kohustatud isikute üle seaduse täitmisel;
 

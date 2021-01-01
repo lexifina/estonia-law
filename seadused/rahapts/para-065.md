@@ -1,6 +1,6 @@
 # § 65. Riikliku järelevalve meetmete ja sunniraha kohaldamine
 
-(1) Politsei- ja Piirivalveamet ning rahapesu andmebüroo võivad käesolevas seaduses sätestatud riikliku järelevalve tegemiseks kohaldada korrakaitseseaduse §-des 30–32, 35, 50 ja 51 sätestatud riikliku järelevalve erimeetmeid, arvestades käesolevas seaduses ja Finantsinspektsiooni seaduses sätestatud erisusi.
+(1) Rahapesu Andmebüroo võib käesolevas seaduses sätestatud riikliku järelevalve tegemiseks kohaldada korrakaitseseaduse §-des 30–32, 35, 50 ja 51 sätestatud riikliku järelevalve erimeetmeid, arvestades käesolevas seaduses sätestatud erisusi.
 
 (2) Kui kohustatud isik on krediidiasutus või finantseerimisasutus, on sunniraha ülemmäär haldusakti täitmata jätmise või ebakohase täitmise korral:
 

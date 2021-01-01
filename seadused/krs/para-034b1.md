@@ -36,7 +36,7 @@
 
 - 2) kohtutäitur taotleb kande tegemist oma seadusest tulenevate ülesannete täitmisel;
 
-- 3) rahapesu andmebüroo taotleb kande tegemist oma seadusest tulenevate ülesannete täitmisel;
+- 3) Rahapesu Andmebüroo taotleb kande tegemist oma seadusest tulenevate ülesannete täitmisel;
 
 - 4) notar taotleb vastuväite kandmist kinnistusraamatusse pärast pärimistunnistuse kehtetuks tunnistamist;
 

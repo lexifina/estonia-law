@@ -14,7 +14,7 @@
 
 - 4) uurimisasutusele seoses kriminaalmenetlusega;
 
-- 5) rahapesu andmebüroole tema ülesannete täitmiseks rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud alustel;
+- 5) Rahapesu Andmebüroole tema ülesannete täitmiseks rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud alustel;
 
 - 6) kliendi emaettevõttele audiitorteenuse osutajale;
 

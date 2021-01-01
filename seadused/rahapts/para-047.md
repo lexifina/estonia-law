@@ -8,11 +8,11 @@
 
 - 2) dokument on kohustatud isikule riigi elektroonilises andmekogus kättesaadav kogu käesoleva paragrahvi lõikes 1 nimetatud perioodi jooksul.
 
-(2) Kohustatud isik peab säilitama käesoleva paragrahvi lõikes 1 nimetatud aja jooksul ka käesolevast seadusest tulenevate kohustuste täitmisega seotud kogu kirjavahetuse ning kõik ärisuhte seire või juhuti tehingute tegemise käigus kogutud andmed ja dokumendid, samuti andmed kahtlaste või ebatavaliste tehingute või asjaolude kohta, millest rahapesu andmebürood ei teavitatud.
+(2) Kohustatud isik peab säilitama käesoleva paragrahvi lõikes 1 nimetatud aja jooksul ka käesolevast seadusest tulenevate kohustuste täitmisega seotud kogu kirjavahetuse ning kõik ärisuhte seire või juhuti tehingute tegemise käigus kogutud andmed ja dokumendid, samuti andmed kahtlaste või ebatavaliste tehingute või asjaolude kohta, millest Rahapesu Andmebürood ei teavitatud.
 
 (3) Kohustatud isik peab säilitama tehingu kohta koostatud dokumente mis tahes teabekandjal ning käesoleva seaduse §-s 49 nimetatud teatamiskohustuse aluseks olevaid dokumente ja andmeid vähemalt viis aastat pärast tehingu tegemist või teatamiskohustuse täitmist.
 
-(4) Kohustatud isik peab säilitama käesoleva paragrahvi lõigetes 1, 2 ja 3 nimetatud dokumente ja andmeid viisil, mis võimaldab ammendavalt ja viivitamata vastata rahapesu andmebüroo või vastavalt õigusaktidele teiste järelevalveasutuste, uurimisasutuste või kohtu päringutele, muu hulgas selle kohta, kas kohustatud isikul on või on eelmise viie aasta jooksul olnud ärisuhe päringus nimetatud isikuga ning milline on või oli selle suhte olemus.
+(4) Kohustatud isik peab säilitama käesoleva paragrahvi lõigetes 1, 2 ja 3 nimetatud dokumente ja andmeid viisil, mis võimaldab ammendavalt ja viivitamata vastata Rahapesu Andmebüroo või vastavalt õigusaktidele teiste järelevalveasutuste, uurimisasutuste või kohtu päringutele, muu hulgas selle kohta, kas kohustatud isikul on või on eelmise viie aasta jooksul olnud ärisuhe päringus nimetatud isikuga ning milline on või oli selle suhte olemus.
 
 (5) Kui kohustatud isik teeb isikusamasuse tuvastamiseks päringu riigi infosüsteemi kuuluvasse andmekogusse, siis loetakse käesolevas paragrahvis sätestatud kohustused täidetuks, kui teave elektroonilise päringu tegemise kohta nimetatud registrisse on taasesitatav viie aasta jooksul pärast ärisuhte lõppemist või tehingu tegemist.
 

@@ -30,7 +30,7 @@
 
 - 14) Haridus- ja Teadusministeeriumil välisriigi kutsekvalifikatsiooni tunnustamise seaduses sätestatud hoiatusmehhanismi rakendamiseks;
 
-- 15) rahapesu andmebürool rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud ülesannete täitmiseks;
+- 15) Rahapesu Andmebürool rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud ülesannete täitmiseks;
 
 - 16) Politsei- ja Piirivalveametil relvaseaduses sätestatud taustakontrolli tegemiseks;
 
