@@ -1,6 +1,6 @@
 # § 31². Taimepassi väljaandmise tegevusloa taotlemine
 
-(1) Taimepassi väljaandmise tegevusloa taotluse lahendab loa andmisega või sellest keeldumisega Põllumajandusamet.
+(1) Taimepassi väljaandmise tegevusloa taotluse lahendab loa andmisega või sellest keeldumisega Põllumajandus- ja Toiduamet.
 
 (2) Taimepassi väljaandmise tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduse § 19 lõikes 2 sätestatud andmetele järgmised andmed ja dokumendid:
 

@@ -1,6 +1,6 @@
 # § 31⁷. Vastavusmärgiga märgistamise tegevusloa taotlemine
 
-(1) Vastavusmärgiga märgistamise tegevusloa taotluse lahendab loa andmisega või sellest keeldumisega Põllumajandusamet.
+(1) Vastavusmärgiga märgistamise tegevusloa taotluse lahendab loa andmisega või sellest keeldumisega Põllumajandus- ja Toiduamet.
 
 (2) Vastavusmärgiga märgistamise tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduse § 19 lõikes 2 sätestatud andmetele järgmised andmed ja dokumendid:
 

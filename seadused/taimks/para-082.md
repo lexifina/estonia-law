@@ -20,8 +20,8 @@
 
 - 8) mürgituse korral antava esmaabi ja ravi meetodid.
 
-(2¹) Põllumajandusamet avalikustab oma veebilehel teabe taimekaitsevahendi loa ja kehtetuks tunnistatud taimekaitsevahendi loa kohta, arvestades Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artiklis 57 sätestatud nõudeid.
+(2¹) Põllumajandus- ja Toiduamet avalikustab oma veebilehel teabe taimekaitsevahendi loa ja kehtetuks tunnistatud taimekaitsevahendi loa kohta, arvestades Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artiklis 57 sätestatud nõudeid.
 
-(3) Põllumajandusamet koostab ja avaldab Eestis turule lastud taimekaitsevahendite ning nende kasutamise tingimuste loetelu jooksvalt oma veebilehel.
+(3) Põllumajandus- ja Toiduamet koostab ja avaldab Eestis turule lastud taimekaitsevahendite ning nende kasutamise tingimuste loetelu jooksvalt oma veebilehel.
 
-(4) Isik, kelle taimekaitsevahend on turule lubatud, on kohustatud ärisaladuse avalikustamisest teavitama Põllumajandusametit.
+(4) Isik, kelle taimekaitsevahend on turule lubatud, on kohustatud ärisaladuse avalikustamisest teavitama Põllumajandus- ja Toiduametit.
