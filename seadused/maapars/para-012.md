@@ -1,6 +1,6 @@
 # § 12. Maaparandussüsteemi projekteerimistingimuste taotlemine
 
-(1) Maaparandussüsteemi ehitusprojekti koostamiseks taotletakse Põllumajandusametilt maaparandussüsteemi projekteerimistingimusi (edaspidi projekteerimistingimused).
+(1) Maaparandussüsteemi ehitusprojekti koostamiseks taotletakse Põllumajandus- ja Toiduametilt maaparandussüsteemi projekteerimistingimusi (edaspidi projekteerimistingimused).
 
 (2) Projekteerimistingimuste taotluses märgitakse eelkõige:
 

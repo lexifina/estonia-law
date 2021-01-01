@@ -10,7 +10,7 @@
 
 (5) Maaparandusühistu põhiliikme pärandi vastu võtnud pärija maaparandusühistu põhiliikmeks saamise päevaks loetakse pärandi avanemise päev.
 
-(6) Maaparandusühistu liikme liikmesus lõpeb päeval, millal Põllumajandusamet teeb tema kinnisasjal paikneva maaparandussüsteemi osa kohta maaparandussüsteemi kasutusotstarbe lõppenuks lugemise otsuse.
+(6) Maaparandusühistu liikme liikmesus lõpeb päeval, millal Põllumajandus- ja Toiduamet teeb tema kinnisasjal paikneva maaparandussüsteemi osa kohta maaparandussüsteemi kasutusotstarbe lõppenuks lugemise otsuse.
 
 (7) Maaparandusühistu liige teatab maaparandusühistule oma elu- või asukoha aadressi ning telefoninumbri ja elektronposti aadressi selle olemasolul.
 

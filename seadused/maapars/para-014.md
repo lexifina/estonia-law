@@ -1,6 +1,6 @@
 # § 14. Projekteerimistingimuste andmisest keeldumine
 
-(1) Põllumajandusamet keeldub projekteerimistingimuste andmisest, kui:
+(1) Põllumajandus- ja Toiduamet keeldub projekteerimistingimuste andmisest, kui:
 
 - 1) kavandatav maaparandussüsteem ei vasta nõuetele;
 
@@ -14,4 +14,4 @@
 
 - 6) projekteerimistingimuste taotleja on esitanud teadvalt valeandmeid, mis mõjutavad projekteerimistingimuste andmise otsustamist.
 
-(2) Põllumajandusamet teeb projekteerimistingimuste andmisest keeldumise otsuse 30 päeva jooksul nõuetekohase taotluse saamisest arvates.
+(2) Põllumajandus- ja Toiduamet teeb projekteerimistingimuste andmisest keeldumise otsuse 30 päeva jooksul nõuetekohase taotluse saamisest arvates.

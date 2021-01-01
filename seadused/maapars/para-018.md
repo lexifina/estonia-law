@@ -18,7 +18,7 @@
 
 - 3) seda nõuab projekteerimistingimuste taotleja;
 
-- 4) Põllumajandusametil on põhjendatud kahtlus ehitusprojekti nõuetekohasuse suhtes.
+- 4) Põllumajandus- ja Toiduametil on põhjendatud kahtlus ehitusprojekti nõuetekohasuse suhtes.
 
 (3) Ehitusprojekti ekspertiisi tegemise kulud kannab ehitusprojekti tellija.
 

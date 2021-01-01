@@ -6,6 +6,6 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud ehitusprojektist või mõõdistamisjooniselt peavad nähtuma maaparandussüsteemide registrisse kandmiseks vajalikud andmed.
 
-(4) Põllumajandusamet kaasab kasutusloa menetlusse asutuse, kelle seadusest tulenev pädevus on seotud kasutusloa esemega, ja vajaduse korral asutuse või isiku, kelle huve maaparandussüsteem võib mõjutada.
+(4) Põllumajandus- ja Toiduamet kaasab kasutusloa menetlusse asutuse, kelle seadusest tulenev pädevus on seotud kasutusloa esemega, ja vajaduse korral asutuse või isiku, kelle huve maaparandussüsteem võib mõjutada.
 
 (5) Käesoleva paragrahvi lõikes 1 nimetatud maaparandussüsteem kantakse maaparandussüsteemide registrisse 2022. aasta 1. jaanuariks.

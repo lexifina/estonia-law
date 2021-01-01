@@ -1,6 +1,6 @@
 # § 34. Maaparandussüsteemi kasutusloa ja väikesüsteemi kasutusloa andmisest keeldumine
 
-(1) Põllumajandusamet keeldub maaparandussüsteemi kasutusloa andmisest, kui:
+(1) Põllumajandus- ja Toiduamet keeldub maaparandussüsteemi kasutusloa andmisest, kui:
 
 - 1) maaparandussüsteem ei vasta nõuetele;
 
@@ -8,7 +8,7 @@
 
 - 3) on algatatud ehitamise aluseks olnud ehitusloa kehtetuks tunnistamine.
 
-(2) Põllumajandusamet keeldub väikesüsteemi kasutusloa andmisest, kui:
+(2) Põllumajandus- ja Toiduamet keeldub väikesüsteemi kasutusloa andmisest, kui:
 
 - 1) väikesüsteem ei vasta nõuetele;
 

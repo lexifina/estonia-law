@@ -4,4 +4,4 @@
 
 (2) Maaparandusühistu tegevuspiirkonna kaart ja õiend esitatakse registripidajale elektrooniliselt äriseadustiku § 67 lõike 4 punkti 1 alusel kehtestatud korras.
 
-(3) Pärast maaparandusühistu kandmist maaparandusühistute registrisse teavitab registripidaja kande tegemisest Põllumajandusametit, kes edastab maaparandusühistu tegevuspiirkonna andmed kitsenduste kaardile kandmiseks.
+(3) Pärast maaparandusühistu kandmist maaparandusühistute registrisse teavitab registripidaja kande tegemisest Põllumajandus- ja Toiduametit, kes edastab maaparandusühistu tegevuspiirkonna andmed kitsenduste kaardile kandmiseks.
