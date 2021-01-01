@@ -4,7 +4,7 @@
 
 (2) Teeregistri asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
-(3) Teeregistri vastutav töötleja on Maanteeamet.
+(3) Teeregistri vastutav töötleja on Transpordiamet.
 
 (4) Teeregistri andmed on:
 
