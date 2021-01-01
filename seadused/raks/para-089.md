@@ -53,3 +53,5 @@
 (24) Kuni 2017. aasta 31. detsembrini kindlustatud isiku ambulatoorseks raviks vajalike ja ravimite loetellu kantud ravimite ostmiseks põhjendatult ning tõendatult tasutud summade hüvitamisel kohaldab haigekassa täiendava ravimihüvitise suuruse arvutamisel ja menetlemisel käesoleva seaduse redaktsiooni, mis kehtis kuni 2017. aasta 31. detsembrini.
 
 (25) Enne 2018. aasta 1. jaanuari ravikindlustuse seaduse § 43 lõike 3 alusel esitatud taotluste menetlemisele kohaldab haigekassa 2018. aasta 1. jaanuaril jõustunud käesoleva seaduse redaktsiooni.
+
+(25¹) Isiku suhtes, kellel on õigus töövõimetushüvitisele käesoleva seaduse § 56 lõike 1 kohaselt ning kelle töövõimetuslehel märgitud töö- või teenistuskohustustest või majandus- või kutsetegevusest vabastus algas enne 2021. aasta 1. jaanuari, kohaldatakse käesoleva seaduse kuni 2020. aasta 31. detsembrini kehtinud redaktsiooni.
