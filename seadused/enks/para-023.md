@@ -2,7 +2,7 @@
 
 (1) Üldise energiasäästukohustuse täitmiseks rakendatav poliitikameede peab vastama järgmistele nõuetele:
 
-- 1) poliitikameede peab kaasa aitama üldise energiasäästukohustuse täitmisele;
+- 1) poliitikameede peab aitama kaasa üldise energiasäästukohustuse täitmisele ja tagama energiasäästu saavutamise lõpptarbija juures;
 
 - 2) iga volitatud isiku, osaleva isiku või avaliku sektori rakendusasutuse kohustused on määratud poliitikameetme aluseks olevates õigusaktides või muudes dokumentides;
 
