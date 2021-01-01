@@ -16,6 +16,8 @@
 
 - 3²) Euroopa Liidu struktuuritoetusest füüsilisele isikule makstavat toetust kinnistule vee- ja kanalisatsioonitorustiku ehitamiseks või kogumismahuti paigaldamiseks;
 
+- 3³) riigieelarve seaduse ja atmosfääriõhu kaitse seaduse alusel füüsilisele isikule makstavat toetust lasterikka pere elamistingimuste parendamiseks ja väikeelamu energiatõhususe suurendamiseks;
+
 - 4) rahvusvahelisi ja riiklikke kultuuri- ja teaduspreemiaid ning Vabariigi Valitsuse poolt antavaid haridus- ja spordipreemiaid;
 
 - 5) [Kehtetu]
