@@ -1,12 +1,12 @@
 # § 50. Turujärelevalves osalevate asutuste pädevus
 
-(1) Toodetele õigusaktidega kehtestatud nõuete täitmise üle teevad riiklikku järelevalvet turujärelevalveasutused. Turujärelevalveasutused käesoleva seaduse tähenduses on Tarbijakaitse ja Tehnilise Järelevalve Amet, Terviseamet, Veeteede Amet, Põllumajandusamet, Keskkonnainspektsioon ja Maanteeamet.
+(1) Toodetele õigusaktidega kehtestatud nõuete täitmise üle teevad riiklikku järelevalvet turujärelevalveasutused. Turujärelevalveasutused käesoleva seaduse tähenduses on Tarbijakaitse ja Tehnilise Järelevalve Amet, Terviseamet, Transpordiamet, Põllumajandus- ja Toiduamet ning Keskkonnaamet.
 
 (2) [Kehtetu]
 
 (3) Terviseamet teeb riiklikku järelevalvet toodete terviseohutuse nõuete täitmise üle.
 
-(4) Veeteede Amet teeb riiklikku järelevalvet veesõidukitele kehtestatud nõuete täitmise üle.
+(4) Transpordiamet teeb riiklikku järelevalvet nende nõuete täitmise üle, mis on kehtestatud sõidukile ning selle osale, süsteemile, varustusele või eraldi seadmestikule ja veesõidukile, välja arvatud veesõiduk ja sõiduk ning selle osa, süsteem, varustus või eraldi seadmestik, mis on konstrueeritud ja valmistatud kasutamiseks relvajõududes.
 
 (5) Tarbijakaitse ja Tehnilise Järelevalve Amet teeb riiklikku järelevalvet järgmistele toodetele kehtestatud nõuete täitmise üle:
 
@@ -40,12 +40,12 @@
 
 - 13) muud tooted, mille üle järelevalve tegemine on tema pädevusse antud seaduse või käesoleva seaduse alusel kehtestatud õigusaktiga.
 
-(6) Põllumajandusamet teeb riiklikku järelevalvet «EÜ väetis» märgistusega väetistele kehtestatud nõuete täitmise üle.
+(6) Põllumajandus- ja Toiduamet teeb riiklikku järelevalvet «EÜ väetis» märgistusega väetistele kehtestatud nõuete täitmise üle.
 
-(7) Keskkonnainspektsioon teeb riiklikku järelevalvet probleemtoodetele ning muudele keskkonda ohustada võivatele toodetele kehtestatud nõuete täitmise üle.
+(7) Keskkonnaamet teeb riiklikku järelevalvet probleemtoodetele ning muudele keskkonda ohustada võivatele toodetele kehtestatud nõuete täitmise üle.
 
 (8) [Kehtetu]
 
-(8¹) Maanteeamet teeb riiklikku järelevalvet sõidukile ning selle osale, süsteemile, varustusele või eraldi seadmestikule kehtestatud nõuete täitmise üle, välja arvatud sõidukile ning selle osale, süsteemile, varustusele või eraldi seadmestikule, mis on konstrueeritud ja valmistatud kasutamiseks relvajõududes.
+(8¹) [Kehtetu]
 
 (9) Maksu- ja Tolliamet kontrollib imporditavate toodete ohutust ja nõuetele vastavust, tehes selleks koostööd asjaomase turujärelevalveasutusega.
