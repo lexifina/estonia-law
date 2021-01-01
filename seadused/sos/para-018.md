@@ -1,6 +1,6 @@
 # § 18. Teatamiskohustus
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 9 lõike 2 punktis a nimetatud tegevusalal tegutsemiseks peab esitama majandustegevusteate Veterinaar- ja Toiduametile.
+(1) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 9 lõike 2 punktis a nimetatud tegevusalal tegutsemiseks peab esitama majandustegevusteate Põllumajandus- ja Toiduametile.
 
 (2) Valdkonna eest vastutav minister kehtestab nende tegevusalade ja käitlemisel kasutatavate ainete täpsustatud loetelu, mille puhul peab sööda käitleja esitama majandustegevusteate.
 

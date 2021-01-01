@@ -14,7 +14,7 @@
 
 (7) Loomne proteiin käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 999/2001 IV lisa I peatüki punkti b alapunktides i–v ja II peatüki punkti a alapunktides i–iii nimetatud toode.
 
-(8) Töödeldud loomset proteiini, dikaltsiumfosfaati, trikaltsiumfosfaati või veretooteid sisaldava sööda tootmise ja söötmisega võib tegelda Veterinaar- ja Toiduameti loal. Veterinaar- ja Toiduamet keeldub loa andmisest, kui ettevõttes ei suudeta tagada Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 999/2001 sätestatud nõuete täitmist.
+(8) Töödeldud loomset proteiini, dikaltsiumfosfaati, trikaltsiumfosfaati või veretooteid sisaldava sööda tootmise ja söötmisega võib tegelda Põllumajandus- ja Toiduameti loal. Põllumajandus- ja Toiduamet keeldub loa andmisest, kui ettevõttes ei suudeta tagada Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 999/2001 sätestatud nõuete täitmist.
 
 (9) Käesoleva paragrahvi lõikes 8 nimetatud loa taotluse sisu- ja vorminõuded ning taotluse menetlemise korra kehtestab valdkonna eest vastutav minister.
 

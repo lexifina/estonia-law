@@ -10,7 +10,7 @@
 
 (4) [Kehtetu]
 
-(5) Kui käesoleva paragrahvi lõikes 2 viidatud loetelus nimetamata sööda (edaspidi mitteloomne sööt) liiduvälisest riigist Eestisse toimetamise korral peab Euroopa Liidu asjakohasest õigusaktist tulenevalt kontrollima selle nõuetekohasust piiripunktis või imporditava mitteloomse sööda ametliku kontrollimise kohas, on lubatud sellist sööta liiduvälisest riigist Eestisse toimetada üksnes Veterinaar- ja Toiduameti määratud piiripunkti või ametliku kontrollimise koha kaudu ning sellise sööda liiduvälisest riigist Eestisse toimetamisest teavitatakse Veterinaar- ja Toiduametit vähemalt üks tööpäev enne sööda esitamist ametlikuks kontrollimiseks.
+(5) Kui käesoleva paragrahvi lõikes 2 viidatud loetelus nimetamata sööda (edaspidi mitteloomne sööt) liiduvälisest riigist Eestisse toimetamise korral peab Euroopa Liidu asjakohasest õigusaktist tulenevalt kontrollima selle nõuetekohasust piiripunktis või imporditava mitteloomse sööda ametliku kontrollimise kohas, on lubatud sellist sööta liiduvälisest riigist Eestisse toimetada üksnes Põllumajandus- ja Toiduameti määratud piiripunkti või ametliku kontrollimise koha kaudu ning sellise sööda liiduvälisest riigist Eestisse toimetamisest teavitatakse Põllumajandus- ja Toiduametit vähemalt üks tööpäev enne sööda esitamist ametlikuks kontrollimiseks.
 
 (6) [Kehtetu]
 
