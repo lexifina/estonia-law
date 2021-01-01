@@ -1,6 +1,6 @@
 # § 101. Märgistamise nõuded
 
-(1) Sertifitseeritud seemne, puuvilja- ja marjakultuuri paljundusmaterjali ja seemnekartuli müügipakend ning paljundus- või kultiveerimismaterjali partii varustatakse Põllumajandusameti või Keskkonnaameti väljastatud sertifitseerimist tõendava dokumendiga. Taimepassiga varustatava taimeliigi paljundusmaterjali partii puhul kajastatakse sertifitseerimist tõendaval dokumendil Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 VII lisa C osas nimetatud andmed.
+(1) Sertifitseeritud seemne, puuvilja- ja marjakultuuri paljundusmaterjali ja seemnekartuli müügipakend ning paljundus- või kultiveerimismaterjali partii varustatakse Põllumajandus- ja Toiduameti või Keskkonnaameti väljastatud sertifitseerimist tõendava dokumendiga. Taimepassiga varustatava taimeliigi paljundusmaterjali partii puhul kajastatakse sertifitseerimist tõendaval dokumendil Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 VII lisa C osas nimetatud andmed.
 
 (2) Põllu- ja köögiviljakultuuri seemne ning puuvilja- ja marjakultuuri paljundusmaterjali puhul võib tootja või tarnija etiketil nõutava teabe trükkida etiketile või müügipakendile selleks ettenähtud korras.
 

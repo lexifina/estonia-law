@@ -14,4 +14,4 @@
 
 (6) Valdkonna eest vastutav minister võib täpsemate nõuete kehtestamiseks anda määrusi, et rakendada Euroopa Komisjoni otsuseid, millega lubatakse turustada käesoleva seaduse ja selle alusel kehtestatud õigusakti nõuetele mittevastavat seemet ja seemnekartulit.
 
-(7) Kui seemet ja seemnekartulit võib käesoleva paragrahvi lõike 6 kohaselt turustada üksnes pädeva asutuse loal, otsustab turustamise loa andmise või sellest keeldumise Põllumajandusamet.
+(7) Kui seemet ja seemnekartulit võib käesoleva paragrahvi lõike 6 kohaselt turustada üksnes pädeva asutuse loal, otsustab turustamise loa andmise või sellest keeldumise Põllumajandus- ja Toiduamet.

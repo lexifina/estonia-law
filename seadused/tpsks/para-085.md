@@ -1,6 +1,6 @@
 # § 85. Seemneproovi võtmise tegevusloa taotlemine
 
-(1) Seemneproovi võtmise tegevusloa taotluse lahendab tegevusloa andmisega või sellest keeldumisega Põllumajandusamet.
+(1) Seemneproovi võtmise tegevusloa taotluse lahendab tegevusloa andmisega või sellest keeldumisega Põllumajandus- ja Toiduamet.
 
 (2) Seemneproovi võtmise tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduse § 19 lõikes 2 sätestatud andmetele järgmised andmed:
 

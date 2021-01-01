@@ -1,6 +1,6 @@
 # § 66. Tegevusloa taotlemine
 
-(1) Taimeliigi mikropaljundamise tegevusloa taotluse lahendab paljundusmaterjali puhul Põllumajandusamet ja metsapuude taimede puhul Keskkonnaamet.
+(1) Taimeliigi mikropaljundamise tegevusloa taotluse lahendab paljundusmaterjali puhul Põllumajandus- ja Toiduamet ja metsapuude taimede puhul Keskkonnaamet.
 
 (2) Tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele järgmised andmed:
 

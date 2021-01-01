@@ -1,6 +1,6 @@
 # § 82. Põldtunnustaja koolitus
 
-(1) Põldtunnustaja koolitust korraldab Põllumajandusamet.
+(1) Põldtunnustaja koolitust korraldab Põllumajandus- ja Toiduamet.
 
 (2) Põldtunnustaja koolitus koosneb aluskoolitusest ja täienduskoolitusest.
 

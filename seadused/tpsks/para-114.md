@@ -2,7 +2,7 @@
 
 (1) Riiklikku ja haldusjärelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle teostavad:
 
-- 1) seemne ja paljundusmaterjali puhul Põllumajandusamet;
+- 1) seemne ja paljundusmaterjali puhul Põllumajandus- ja Toiduamet;
 
 - 2) kultiveerimismaterjali puhul Keskkonnaamet;
 

@@ -2,7 +2,7 @@
 
 (1) Paljundus- ja kultiveerimismaterjali tarnija käesoleva seaduse tähenduses on isik, kes tegeleb paljundus- või kultiveerimismaterjali paljundamise, tootmise, säilitamise, töötlemise, turustamise või importimisega.
 
-(2) Paljundus- ja kultiveerimismaterjali tarnija esitab enne tegevuse alustamist majandustegevusteate Põllumajandusametile.
+(2) Paljundus- ja kultiveerimismaterjali tarnija esitab enne tegevuse alustamist majandustegevusteate Põllumajandus- ja Toiduametile.
 
 (3) Paljundusmaterjali tarnija ei pea esitama majandustegevusteadet:
 
