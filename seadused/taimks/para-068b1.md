@@ -1,6 +1,6 @@
 # § 68¹. Teadus- ja arendustegevuseks loa andmine
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artiklis 54 nimetatud teadus- või arendustegevuseks loa saamiseks esitab isik Põllumajandusametile kirjaliku taotluse, milles märgib järgmised andmed:
+(1) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artiklis 54 nimetatud teadus- või arendustegevuseks loa saamiseks esitab isik Põllumajandus- ja Toiduametile kirjaliku taotluse, milles märgib järgmised andmed:
 
 - 1) taotleja nimi, asukoht ja aadress, isiku- või registrikood ning sidevahendite numbrid;
 
@@ -12,4 +12,4 @@
 
 - 5) taimekaitsevahendi kasutamise eesmärk ja koht.
 
-(2) Põllumajandusamet otsustab käesoleva paragrahvi lõikes 1 nimetatud loa andmise või sellest keeldumise Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artikli 54 lõikes 1 sätestatud juhtudel 20 tööpäeva jooksul taotluse saamisest arvates.
+(2) Põllumajandus- ja Toiduamet otsustab käesoleva paragrahvi lõikes 1 nimetatud loa andmise või sellest keeldumise Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artikli 54 lõikes 1 sätestatud juhtudel 20 tööpäeva jooksul taotluse saamisest arvates.

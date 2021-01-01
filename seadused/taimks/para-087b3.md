@@ -1,6 +1,6 @@
 # § 87³. Taimekaitseseadme tehnilise kontrolli tegemiseks volituse taotlemine
 
-Taimekaitseseadme tehnilise kontrolli tegemiseks volituse saamiseks esitab isik Põllumajandusametile:
+Taimekaitseseadme tehnilise kontrolli tegemiseks volituse saamiseks esitab isik Põllumajandus- ja Toiduametile:
 
 - 1) avalduse;
 
