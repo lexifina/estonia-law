@@ -1,13 +1,13 @@
 # § 5¹. Maamaksu infosüsteem
 
-(1) Maamaksu infosüsteem on Vabariigi Valitsuse asutatav andmekogu, mida peetakse maamaksu arvestamiseks.
+(1) Maamaksu infosüsteem on maksukorralduse seaduse § 17 lõike 1 alusel asutatud maksukohustuslaste registrisse kuuluv andmekogu. Andmekogu pidamise kord sätestatakse maksukohustuslaste registri põhimääruses.
 
-(2) Andmekogu põhimääruse kehtestab Vabariigi Valitsus määrusega.
+(2) [Kehtetu]
 
-(3) Maamaksu infosüsteemi kogutakse maamaksu arvestamiseks vajalikke andmeid teistest andmekogudest ja luuakse keskkond kohaliku omavalitsuse üksustele andmekogu põhimääruses määratud maamaksu alusandmete sisestamiseks ja muutmiseks.
+(3) Maamaksu infosüsteem on elektrooniline andmekogu, mille eesmärk on maamaksu arvestamiseks vajaliku teabe kogumine ja töötlemine.
 
-(3¹) Kohaliku omavalitsuse üksus esitab Maksu- ja Tolliametile maamaksu infosüsteemi kaudu maamaksu arvutamiseks vajalikud alusandmed maksustamisaasta 1. veebruariks.
+(3¹) Kohaliku omavalitsuse üksus esitab Maksu- ja Tolliametile maamaksu infosüsteemi maamaksu arvutamiseks vajalikud alusandmed maksustamisaasta 1. veebruariks.
 
 (3²) Kohaliku omavalitsuse üksus on kohustatud kontrollima maamaksu infosüsteemis olevate andmete õigsust ja vajaduse korral andmed parandama või neid täiendama.
 
-(4) Andmekogu vastutav töötleja on Rahandusministeerium ning volitatud töötleja Maa-amet.
+(4) [Kehtetu]
