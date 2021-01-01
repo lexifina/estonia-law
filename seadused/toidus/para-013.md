@@ -4,4 +4,4 @@
 
 (2) Toiduks kasutatavat geneetiliselt muundatud organismi ja geneetiliselt muundatud toitu Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1829/2003 geneetiliselt muundatud toidu ja sööda kohta (ELT L 268, 18.10.2003, lk 1–23) tähenduses võib turule viia üksnes nimetatud määruse nõuete kohaselt.
 
-(3) Pädev asutus Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1829/2003 artikli 5 lõike 2 tähenduses on Veterinaar- ja Toiduamet.
+(3) Pädev asutus Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1829/2003 artikli 5 lõike 2 tähenduses on Põllumajandus- ja Toiduamet.

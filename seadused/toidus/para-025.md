@@ -2,7 +2,7 @@
 
 (1) Ettevõtte tehnilised tingimused ja töökorraldus peavad võimaldama järgida käesolevas seaduses ja teistes õigusaktides sätestatud nõudeid.
 
-(2) Kui ilmnevad asjaolud, mis toovad kaasa või võivad kaasa tuua nende tingimuste muutumise määral, mille tagajärjel ei ole tagatud toidu ohutus, peab käitleja viivitamata sellest teatama Veterinaar- ja Toiduametile.
+(2) Kui ilmnevad asjaolud, mis toovad kaasa või võivad kaasa tuua nende tingimuste muutumise määral, mille tagajärjel ei ole tagatud toidu ohutus, peab käitleja viivitamata sellest teatama Põllumajandus- ja Toiduametile.
 
 (3) Käesoleva seaduse § 8 lõike 1 punktis 8 või 9 nimetatud ettevõtte mittenõuetekohase loomse toidu ladustamiseks kasutatav hoone ja ruum peavad vastama järgmistele nõuetele:
 

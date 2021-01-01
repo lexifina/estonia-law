@@ -1,6 +1,6 @@
 # § 9. Tegevusloa taotlemine
 
-(1) Tegevusloa taotluse lahendab Veterinaar- ja Toiduamet.
+(1) Tegevusloa taotluse lahendab Põllumajandus- ja Toiduamet.
 
 (2) Tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses nimetatud andmetele järgmised andmed ja dokumendid:
 
