@@ -1,6 +1,6 @@
 # § 123¹. Kütuse elutsükli jooksul tekkivate kasvuhoonegaaside heitkoguste vähendamise osakaal
 
-(1) Tarnija vähendab kütuse elutsükli jooksul energiaühiku kohta tekkivate kasvuhoonegaaside heitkoguseid võrreldes kütuse alusstandardiga 2020. aasta 31. detsembriks vähemalt kuus protsenti.
+(1) Tarnija peab vähendama kütuse elutsükli jooksul energiaühiku kohta tekkivate kasvuhoonegaaside heitkoguseid võrreldes kütuse alusstandardiga kalendriaasta jooksul vähemalt kuus protsenti.
 
 (2) [Kehtetu]
 
