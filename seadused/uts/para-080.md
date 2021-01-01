@@ -1,16 +1,16 @@
 # § 80. Riikliku järelevalve teostaja pädevus
 
-(1) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides, Euroopa Liidu määrustes, välislepingutes, avaliku teenindamise lepingus ning halduslepingus sätestatud nõuete täitmise üle teostavad riiklikku järelevalvet valla- ja linnavalitsus, Maanteeamet, Majandus- ja Kommunikatsiooniministeerium, Politsei- ja Piirivalveamet ning Tarbijakaitse ja Tehnilise Järelevalve Amet.
+(1) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides, Euroopa Liidu määrustes, välislepingutes, avaliku teenindamise lepingus ning halduslepingus sätestatud nõuete täitmise üle teostavad riiklikku järelevalvet valla- ja linnavalitsus, Transpordiamet, Majandus- ja Kommunikatsiooniministeerium, Politsei- ja Piirivalveamet ning Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (2) Valla- ja linnavalitsus teostab järelevalvet valla- või linnaliiniloa, taksoveoloa, sõidukikaardi ja teenindajakaardi ning tema sõlmitud avaliku teenindamise lepingu ja halduslepingu ning käesoleva seaduse § 1 lõike 8¹ alusel kehtestatud nõuete täitmise üle.
 
 (3) [Kehtetu]
 
-(4) Maanteeamet teostab järelevalvet:
+(4) Transpordiamet teostab järelevalvet:
 
 - 1) kaugliiniloa ja maakonnaliiniloa nõuete täitmise üle;
 
-- 2) Majandus- ja Kommunikatsiooniministeeriumi antud rahvusvahelise liiniloa nõuete täitmise üle;
+- 2) rahvusvahelise liiniloa nõuete täitmise üle;
 
 - 3) bussiliikluses kaug- ja maakonnaliiniveol sõlmitud avaliku teenindamise lepingu nõuete täitmise üle;
 

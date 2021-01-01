@@ -18,7 +18,7 @@
 
 (6) [Kehtetu]
 
-(6¹) Eestis kohaldatakse nende Rahvusvahelise Mereorganisatsiooni (International Maritime Organization – IMO) (edaspidi IMO) konventsioonide alusel, millega Eesti Vabariik on ühinenud, välja antud resolutsioone ja ringkirju. Veeteede Amet avaldab nimetatud resolutsioonid ja ringkirjad Veeteede Ameti veebilehel ja Veeteede Ameti Teatajas. Pärast avaldamist on nimetatud resolutsioonid ja ringkirjad juhindumiseks kohustuslikud.
+(6¹) Eestis kohaldatakse nende Rahvusvahelise Mereorganisatsiooni (International Maritime Organization – IMO) (edaspidi IMO) konventsioonide alusel, millega Eesti Vabariik on ühinenud, välja antud resolutsioone ja ringkirju. Transpordiamet avaldab nimetatud resolutsioonid ja ringkirjad oma veebilehel. Pärast avaldamist on nimetatud resolutsioonid ja ringkirjad juhindumiseks kohustuslikud.
 
 (7) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 

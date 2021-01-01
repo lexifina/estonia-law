@@ -12,6 +12,6 @@
 
 - 2) T2-kategooria pürotehnilise tootega ilutulestiku korraldamisel – Päästeametit;
 
-- 3) lennuvälja lähiümbruses ilutulestiku korraldamisel, kasutades pürotehnilist toodet lennukõrgusega üle 45 meetri, – Lennuametit.
+- 3) lennuvälja lähiümbruses ilutulestiku korraldamisel, kasutades pürotehnilist toodet lennukõrgusega üle 45 meetri, – Transpordiametit.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud ilutulestiku korraldamiseks tuleb koostada kavandatava ilutulestiku korraldamist kajastav kirjeldus.

@@ -10,7 +10,7 @@
 
 (2) Ohtlikuma lõhketöö loa taotlemisel tuleb tasuda riigilõiv.
 
-(3) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab kavandatavast lõhketööst, selle ohualast, planeeritavast ajast ja eesmärgist kohaliku omavalitsuse üksust. Kui lõhketöö toimub merel, tuleb teavitada Veeteede Ametit. Kui lõhketöö ohuala jääb lennuvälja lähiümbrusesse, tuleb teavitada Lennuametit. Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab asjakohasel juhul ka muud riigiasutust, kelle pädevusse kuuluvat valdkonda kavandatav lõhketöö võib puudutada.
+(3) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab kavandatavast lõhketööst, selle ohualast, planeeritavast ajast ja eesmärgist kohaliku omavalitsuse üksust. Kui lõhketöö toimub merel või kui lõhketöö ohuala jääb lennuvälja lähiümbrusesse, tuleb teavitada Transpordiametit. Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab asjakohasel juhul ka muud riigiasutust, kelle pädevusse kuuluvat valdkonda kavandatav lõhketöö võib puudutada.
 
 (4) Tarbijakaitse ja Tehnilise Järelevalve Amet kaasab loa menetlusse kavandatava lõhketöö ohualasse jääva ehitise omaniku või tema esindaja ja võimaldab tal avaldada arvamust kavandatava lõhketöö kohta viie tööpäeva jooksul teate saamise päevast arvates.
 
@@ -22,7 +22,7 @@
 
 - 2) kavandatava lõhketöö ohu ja riskide vähendamiseks rakendatavad abinõud ei ole piisavad.
 
-(7) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab loa andmisest Politsei- ja Piirivalveametit, Kaitsepolitseiametit, kohaliku omavalitsuse üksust, vastuväite esitanud ehitise omanikku ning vajaduse korral Lennuametit või Veeteede Ametit.
+(7) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab loa andmisest Politsei- ja Piirivalveametit, Kaitsepolitseiametit, kohaliku omavalitsuse üksust, vastuväite esitanud ehitise omanikku ning vajaduse korral Transpordiametit.
 
 (8) Ohtlikuma lõhketöö luba antakse kehtivusega kuni üks aasta või ühekordse lõhketöö tegemise ajaks. Loa kehtivuse tähtaega võib pikendada aasta kaupa, kui lõhketöö ohuala piirid ja lõhketöö projekt ei ole muutunud. Loa kehtivuse pikendamiseks tuleb esitada taotlus Tarbijakaitse ja Tehnilise Järelevalve Ametile ja tasuda riigilõiv.
 

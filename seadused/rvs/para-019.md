@@ -2,7 +2,7 @@
 
 (1) Riigivara kasutamiseks andmise otsustab riigivara valitseja.
 
-(1¹) Avalikult kasutatava riigitee ja selle teenindamiseks vajaliku maa kasutamiseks andmise tehnovõrgu või -rajatise või muu ehitise ehitamiseks otsustab Majandus- ja Kommunikatsiooniministeerium või tema volitusel Maanteeamet.
+(1¹) Avalikult kasutatava riigitee ja selle teenindamiseks vajaliku maa kasutamiseks andmise tehnovõrgu või -rajatise või muu ehitise ehitamiseks otsustab Majandus- ja Kommunikatsiooniministeerium või tema volitusel Transpordiamet.
 
 (2) Üksnes Vabariigi Valitsuse nõusolekul võib valdkonna eest vastutav minister või riigisekretär otsustada kinnisasja kasutamiseks andmise järgmistel juhtudel:
 

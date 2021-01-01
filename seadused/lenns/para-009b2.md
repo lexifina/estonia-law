@@ -8,7 +8,7 @@
 
 - 3) hooldusprogrammi järgsete hooldustöödega;
 
-- 4) kehtivate lennukõlblikkuseeskirjade, milleks on muu hulgas tootjariigi või konstrueerijariigi pädeva asutuse välja antud lennukõlblikkusdirektiivid ja lennukõlblikkust mõjutavad käitamisdirektiivid ning Lennuameti peadirektori üldkorralduslikud ettekirjutused, täitmisega;
+- 4) kehtivate lennukõlblikkuseeskirjade, milleks on muu hulgas tootjariigi või konstrueerijariigi pädeva asutuse välja antud lennukõlblikkusdirektiivid ja lennukõlblikkust mõjutavad käitamisdirektiivid ning Transpordiameti üldkorralduslikud ettekirjutused, täitmisega;
 
 - 5) muudatus- ja remonditööde tegemisega vastavalt mitte-EASA õhusõiduki tehnilisele normdokumentatsioonile, milleks on muu hulgas lennukõlblikkuseeskirjad ning mitte-EASA õhusõiduki või komponendi tüübikonstruktsiooni eest vastutaja välja antud dokumentatsioon;
 

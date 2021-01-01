@@ -4,7 +4,7 @@
 
 (2) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab riigi elektroonilise side võrke haldavat isikut ning Politsei- ja Piirivalveametit Eesti veesõidukile väljastatud kutsungist, selektiivkutsungist ja raadiosaateseadme koodist (Maritime Mobile System Identification – MMSI) ühe tööpäeva jooksul veesõiduki kohta vastavate andmete saamisest arvates.
 
-(3) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab Veeteede Ametit väljastatud veesõiduki raadioloa tingimustest ja navigatsiooniseadmetele eraldatud raadiosaateseadme koodist (MMSI) ühe tööpäeva jooksul nimetatud loa väljastamisest arvates vastava sissekande tegemiseks Rahvusvahelise Telekommunikatsiooni Liidu MARS (Maritime mobile Access and Retrieval System) andmebaasi.
+(3) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab Transpordiametit väljastatud veesõiduki raadioloa tingimustest ja navigatsiooniseadmetele eraldatud raadiosaateseadme koodist (MMSI) ühe tööpäeva jooksul nimetatud loa väljastamisest arvates vastava sissekande tegemiseks Rahvusvahelise Telekommunikatsiooni Liidu MARS (Maritime mobile Access and Retrieval System) andmebaasi.
 
 (3¹) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab Rahvusvahelist Telekommunikatsiooni Liitu otsingu- ja päästetöid teostavale õhusõidukile (Search and Rescue aircraft – SAR aircraft) väljastatud raadioloa tingimustest ja raadiosaateseadme koodist (MMSI) ühe tööpäeva jooksul nimetatud loa väljastamisest arvates.
 

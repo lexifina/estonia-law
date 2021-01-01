@@ -4,9 +4,9 @@
 
 (2) Mootorsõidukijuhi sõidueksamile registreerimise ja eksami vastuvõtmise eest tasutakse riigilõivu:
 
-- 1) Maanteeameti valduses oleva mootorratta või B-kategooria auto kasutamisel 40 eurot;
+- 1) Transpordiameti valduses oleva mootorratta või B-kategooria auto kasutamisel 40 eurot;
 
-- 2) Maanteeameti valduses oleva veoauto, autobussi või nende autorongi kasutamisel 67 eurot;
+- 2) Transpordiameti valduses oleva veoauto, autobussi või nende autorongi kasutamisel 67 eurot;
 
 - 3) muu eksamisõidukile kehtestatud nõuetele vastava sõiduki kasutamisel 26 eurot.
 
@@ -14,6 +14,6 @@
 
 (4) Mopeedijuhi sõidueksamile registreerimise ja eksami vastuvõtmise eest tasutakse riigilõivu:
 
-- 1) Maanteeameti valduses oleva mopeedi kasutamisel 20 eurot;
+- 1) Transpordiameti valduses oleva mopeedi kasutamisel 20 eurot;
 
 - 2) muu mopeedi kasutamisel 6 eurot.

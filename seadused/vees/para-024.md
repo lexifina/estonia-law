@@ -20,7 +20,7 @@
 
 (3) Loodusõnnetuse korral on kahjustuspiirkonnas lubatud veekogu avalikult kasutada.
 
-(4) Inimese tervise ja turvalisuse tagamiseks võib kohaliku omavalitsuse üksus oma haldusterritooriumi piirides ajutiselt piirata avalikult kasutatava veekogu või selle osa avalikku kasutamist, olles piiramise enne kirjalikult kooskõlastanud Keskkonnaametiga ning lisaks ka Veeteede Ametiga, kui piiratakse veesporti või veel liikumist.
+(4) Inimese tervise ja turvalisuse tagamiseks võib kohaliku omavalitsuse üksus oma haldusterritooriumi piirides ajutiselt piirata avalikult kasutatava veekogu või selle osa avalikku kasutamist, olles piiramise enne kirjalikult kooskõlastanud Keskkonnaametiga ning lisaks ka Transpordiametiga, kui piiratakse veesporti või veel liikumist.
 
 (5) Kohaliku omavalitsuse üksus avaldab avalikult kasutatava veekogu avaliku kasutamise ajutise piiramise teate kohalikus või maakonna ajalehes ja võimaluse korral ka muudes kohalikes massiteabevahendites vähemalt nädal enne ajutise piirangu kehtestamist.
 

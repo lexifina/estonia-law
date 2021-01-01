@@ -4,7 +4,7 @@
 
 - 1) veoauto registrimassile, telgede arvule ja veotelje vedrustuse tüübile. Sõiduki registreerimistunnistusel veoauto registrimassi kohta märke puudumise korral toimub maksustamine vastavalt veoauto täismassile, telgede arvule ja veotelje vedrustuse tüübile;
 
-- 2) autorongi registrimassile või täismassile, võttes aluseks käesoleva lõike punktis 1 nimetatud veoauto näitajad, autorongi koosseisus üheaegselt kasutatavate haagiste telgede arvu ja nimetatud haagiste suurima massi, mille veoauto omanik või kasutaja on avaldanud Maanteeametile ning Maanteeameti kaudu Maksu- ja Tolliametile järelevalve teostamiseks.
+- 2) autorongi registrimassile või täismassile, võttes aluseks käesoleva lõike punktis 1 nimetatud veoauto näitajad, autorongi koosseisus üheaegselt kasutatavate haagiste telgede arvu ja nimetatud haagiste suurima massi, mille veoauto omanik või kasutaja on avaldanud Transpordiametile ning Transpordiameti kaudu Maksu- ja Tolliametile järelevalve teostamiseks.
 
 (1¹) Autorongi, mille koosseisus kasutatakse üheaegselt mitut haagist, maksumäär leitakse lähtuvalt veoauto ja haagiste summaarsest suurimast massist ja telgede arvust.
 

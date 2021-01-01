@@ -6,7 +6,7 @@
 
 (3) Liiniloa andja kontrollib taotleja ajatamata maksuvõla puudumist. Liiniloa andja teeb otsuse liiniloa andmise või selle andmisest keeldumise kohta posti teel või elektrooniliselt taotlejale teatavaks 30 päeva jooksul pärast kõigi käesoleva seaduse § 46 lõikes 3 nimetatud dokumentide esitamist. Kui liiniloa taotluse menetlemiseks on vaja koguda lisaandmeid, võib taotluse läbivaatamise tähtaega pikendada kuni 30 päeva võrra. Tähtaja pikendamisest teatatakse taotlejale posti teel või elektrooniliselt.
 
-(4) Rahvusvaheliste liinide, mille alg- või lõpp-punkt või vahepeatus asub väljaspool Euroopa Liidu liikmesriike, liiniloa annab Majandus- ja Kommunikatsiooniministeerium 15 päeva jooksul pärast liiniloa saamist kõigi asjaomaste riikide pädevatelt ametiasutustelt.
+(4) Rahvusvaheliste liinide, mille alg- või lõpp-punkt või vahepeatus asub väljaspool Euroopa Liidu liikmesriike, liiniloa annab liiniloa andja 15 päeva jooksul pärast liiniloa saamist kõigi asjaomaste riikide pädevatelt ametiasutustelt.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud rahvusvahelise liiniloa vormi kehtestab valdkonna eest vastutav minister määrusega, lähtudes välislepingu sätetest.
 

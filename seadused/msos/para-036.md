@@ -20,17 +20,17 @@
 
 (4) Väikelaeva varustuse nõuete täitmist kontrollitakse pistelise kontrolli käigus.
 
-(5) Tehnilist ülevaatust teostatakse järgmiselt:
+(5) Tehnilist ülevaatust tehakse järgmiselt:
 
-- 1) väikelaeva tehnilise ülevaatuse teeb Veeteede Amet või käesoleva seaduse kohaselt tunnustatud väikelaevade tehnilise ülevaatuse teostaja;
+- 1) väikelaeva tehnilist ülevaatust teeb Transpordiamet või käesoleva seaduse kohaselt tunnustatud väikelaevade tehnilise ülevaatuse teostaja;
 
-- 2) väikelaeva registreerimiseelset ülevaatust teevad Maanteeamet ja Veeteede Amet. Esmakordselt registrisse kantava väikelaeva registreerimiseelset ülevaatust võib lisaks Maanteeametile ja Veeteede Ametile teostada Maanteeametiga vastava lepingu sõlminud väikelaeva tootja või tootja volitatud esindaja toote nõuetele vastavuse seaduse mõistes (edaspidi tootja või tootja volitatud esindaja) või nende poolt tunnustatud levitaja või importija toote nõuetele vastavuse seaduse mõistes (edaspidi levitaja või importija) või käesoleva seaduse kohaselt tunnustatud väikelaevade tehnilise ülevaatuse teostaja;
+- 2) väikelaeva registreerimiseelset ülevaatust teeb Transpordiamet;
 
-- 3) kui Maanteeameti või Maanteeametiga vastava lepingu sõlminud väikelaeva tootja või tootja volitatud esindaja või levitaja või importija tehtaval väikelaeva registreerimiseelsel ülevaatusel ei ole võimalik esitatavatest dokumentidest tuvastada kõiki registrisse kantavaid andmeid, teeb registreerimiseelse ülevaatuse Veeteede Amet;
+- 3) esmakordselt registrisse kantava väikelaeva registreerimiseelset ülevaatust võib lisaks Transpordiametile teha Transpordiametiga vastava lepingu sõlminud väikelaeva tootja või tootja volitatud esindaja toote nõuetele vastavuse seaduse tähenduses (edaspidi tootja või tootja volitatud esindaja) või nende poolt tunnustatud levitaja või importija toote nõuetele vastavuse seaduse tähenduses (edaspidi levitaja või importija) või käesoleva seaduse kohaselt tunnustatud väikelaevade tehnilise ülevaatuse teostaja;
 
-- 4) jeti registreerimiseelse ülevaatuse teeb Maanteeamet või Maanteeametiga vastava lepingu sõlminud jeti tootja või tootja volitatud esindaja või levitaja või importija.
+- 4) jeti registreerimiseelset ülevaatust teeb Transpordiamet või Transpordiametiga vastava lepingu sõlminud jeti tootja või tootja volitatud esindaja või levitaja või importija.
 
-(6) Tehnilise ülevaatuse kohta koostab ülevaatuse teostaja kontrollakti või tehniliste andmete ankeedi. Registreerimiseelse ülevaatuse korral kantakse tehnilise ülevaatuse andmed asjaomasesse registrisse. Käesoleva paragrahvi lõike 5 punktis 3 sätestatud juhul väljastab Veeteede Amet kontrollakti.
+(6) Tehnilise ülevaatuse kohta koostab ülevaatuse teostaja kontrollakti või tehniliste andmete ankeedi. Registreerimiseelse ülevaatuse korral kantakse tehnilise ülevaatuse andmed asjaomasesse registrisse. Käesoleva paragrahvi lõike 5 punktis 3 sätestatud juhul väljastab Transpordiamet kontrollakti.
 
 (7) Sellise väikelaeva tehniline ülevaatus, millega korraldatakse tasu eest vabaajareise, tehakse:
 
@@ -44,4 +44,4 @@
 
 (10) Väikelaeva ja jeti tehnilise ülevaatuse korra ning väikelaeva ja jeti tehnilise ülevaatuse kontrollaktile kantavate andmete loetelu kehtestab valdkonna eest vastutav minister.
 
-(11) Tasu eest vabaajareiside korraldamiseks kasutatava väikelaeva tehnilise ülevaatuse, väikelaeva konstruktsioonilise ümberehituse järgse tehnilise ülevaatuse, enda tarbeks ehitatud väikelaeva tehnilise ülevaatuse, väikelaevaks ümberregistreeritava laeva tehnilise ülevaatuse, omaniku soovil väikelaeva tehnilise ülevaatuse ja enne väikelaeva registreerimist Veeteede Ametis tehtava täiendava tehnilise ülevaatuse eest tuleb tasuda riigilõiv kümne tööpäeva jooksul pärast ülevaatuse toimumist. Enne riigilõivu tasumist ei väljasta Veeteede Amet kontrollakti ega ankeeti laeva tehniliste andmete kohta.
+(11) Tasu eest vabaajareiside korraldamiseks kasutatava väikelaeva tehnilise ülevaatuse, väikelaeva konstruktsioonilise ümberehituse järgse tehnilise ülevaatuse, enda tarbeks ehitatud väikelaeva tehnilise ülevaatuse, väikelaevaks ümberregistreeritava laeva tehnilise ülevaatuse, omaniku soovil väikelaeva tehnilise ülevaatuse ja enne väikelaeva registreerimist Transpordiametis tehtava täiendava tehnilise ülevaatuse eest tuleb tasuda riigilõiv kümne tööpäeva jooksul pärast ülevaatuse toimumist. Enne riigilõivu tasumist ei väljasta Transpordiamet kontrollakti ega ankeeti laeva tehniliste andmete kohta.
