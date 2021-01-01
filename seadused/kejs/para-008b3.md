@@ -1,3 +1,3 @@
-# § 8³. Keskkonnainspektsiooni andmekogude põhimäärused
+# § 8³. Keskkonnaameti andmekogude põhimäärused
 
 Objekti kontrollimise andmekogu ja õiguserikkumiste andmekogu asutab ning nende andmekogude põhimäärused kehtestab valdkonna eest vastutav minister määrusega.
