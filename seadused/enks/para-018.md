@@ -16,4 +16,6 @@
 
 - 6) poliitikameetmete rakendamise tulemuslikkuse seire korraldamise alused;
 
+- 6¹) üldise energiasäästukohustuse mahu arvutamise meetodid ja üldise energiasäästukohustuse täitmise aruandlus vastavalt Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2002 V lisale;
+
 - 7) seaduses ettenähtud muud nõuded.

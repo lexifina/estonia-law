@@ -21,3 +21,15 @@
 (7) Käesoleva paragrahvi lõikes 1 nimetatud riikliku energiatõhususe tegevuskava osaks on käesoleva seaduse § 4 lõikes 1 nimetatud riiklik hoonete rekonstrueerimise strateegia.
 
 (8) Käesoleva paragrahvi lõikes 1 nimetatud riiklikule energiatõhususe tegevuskavale ei kohaldata riigieelarve seaduses strateegiadokumendile sätestatud nõudeid ning keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduses planeerimisdokumendile sätestatud nõudeid.
+
+(9) Vabariigi Valitsus seab riikliku energiatõhususe eesmärgi aastani 2030 ja kehtestab lõimitud riikliku energia- ja kliimakava, mille koostab energiasäästu koordinaator kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1999, milles käsitletakse energialiidu ja kliimameetmete juhtimist ning millega muudetakse Euroopa Parlamendi ja nõukogu määrusi (EÜ) nr 663/2009 ja (EÜ) nr 715/2009, Euroopa Parlamendi ja nõukogu direktiive 94/22/EÜ, 98/70/EÜ, 2009/31/EÜ, 2009/73/EÜ, 2010/31/EL, 2012/27/EL ja 2013/30/EL ning nõukogu direktiive 2009/119/EÜ ja (EL) 2015/652 ning tunnistatakse kehtetuks Euroopa Parlamendi ja nõukogu määrus (EL) nr 525/2013 (ELT L 328, 21.12.2018, lk 1–77), artiklites 3, 4 ja 6–12 sätestatud nõuetega.
+
+(10) Käesoleva paragrahvi lõikes 9 nimetatud eesmärk võib olla püstitatud primaar- või lõppenergia:
+
+- 1) tarbimise kohta;
+
+- 2) säästu kohta;
+
+- 3) energiamahukuse kohta.
+
+(11) Käesoleva paragrahvi lõikes 9 nimetud eesmärgi seadmisel arvestatakse Euroopa Parlamendi ja nõukogu direktiivi 2012/27/EL artikli 3 lõikes 1 nimetatud eesmärki.

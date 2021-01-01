@@ -12,6 +12,6 @@ Energiateenuste turu edendamiseks ning väikese ja keskmise suurusega ettevõtja
 
 - 5) toetab avalikku sektorit energiateenuste hankimisel, töötades välja energiatõhususe lepingute sõlmimiseks näidislepinguid, mis hõlmavad vähemalt Euroopa Parlamendi ja nõukogu direktiivi 2012/27/EL XIII lisas loetletud elemente;
 
-- 6) esitab Euroopa Komisjonile käesoleva seaduse § 3 lõikes 1 nimetatud riikliku energiatõhususe tegevuskava ühe osana ülevaate, milles käsitletakse energiateenuste turu praegust ja tulevast arengut;
+- 6) [Kehtetu]
 
 - 7) toetab energiateenuste turu nõuetekohast toimimist, järgides põhimõtet, et turuosaliste juurdepääs energiateenuste turule põhineb läbipaistvatel ja mittediskrimineerivatel kriteeriumidel.
