@@ -10,7 +10,9 @@
 
 - 2) kohtutäituri seaduse § 97 lõikes 6 nimetatud ettepaneku alusel;
 
-- 3) kui talle on kohaldatud distsiplinaarkaristusena pankrotihaldurina tegutsemise keeld.
+- 3) kui talle on kohaldatud distsiplinaarkaristusena pankrotihaldurina tegutsemise keeld;
+
+- 4) kui kutsekogu liige jätab määratud tähtpäevaks koja liikmemaksu juhatuse hoiatusest hoolimata mõjuva põhjuseta tasumata.
 
 (4) Kojast väljaarvamisel kaotab isik õiguse tegutseda haldurina.
 
