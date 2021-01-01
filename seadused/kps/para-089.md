@@ -1,6 +1,6 @@
 # § 89. Menetlus
 
-(1) Käesolevas seaduses sätestatud väärtegude kohtuväline menetleja on Keskkonnainspektsioon.
+(1) Käesolevas seaduses sätestatud väärtegude kohtuväline menetleja on Keskkonnaamet.
 
 (2) Käesoleva seaduse §-des 74, 75, 78–82, 84 ja 85 nimetatud väärteo kohtuväline menetleja on ka politseiasutus.
 

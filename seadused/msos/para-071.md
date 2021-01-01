@@ -2,13 +2,13 @@
 
 (1) Väga raske laevaõnnetuse ohutusjuurdluse korraldab Majandus- ja Kommunikatsiooniministeeriumi struktuuriüksus Ohutusjuurdluse Keskus. Muu laevaõnnetuse ja ohtliku juhtumi korral viib Ohutusjuurdluse Keskus läbi hindamise ja otsustab, kas algatada ohutusjuurdlus või mitte, võttes arvesse laevaõnnetuse või ohtliku juhtumi raskusastet, sellega seotud laeva ja lasti tüüpi ning seda, kas ohutusjuurdluse tulemused aitaksid vältida õnnetusi ja ohtlikke juhtumeid tulevikus.
 
-(1¹) Kui Ohutusjuurdluse Keskus otsustab raske laevaõnnetuse ohutusjuurdlust mitte algatada, nimetab ta selle otsuse põhjused ning teavitab otsusest esimesel võimalusel Veeteede Ametit ja Euroopa laevaõnnetuste andmebaasi kaudu Euroopa Komisjoni. Muu laevaõnnetuse või ohtliku juhtumi ohutusjuurdluse algatamisest või mittealgatamisest teavitatakse esimesel võimalusel Veeteede Ametit.
+(1¹) Kui Ohutusjuurdluse Keskus otsustab raske laevaõnnetuse ohutusjuurdlust mitte algatada, nimetab ta selle otsuse põhjused ning teavitab otsusest esimesel võimalusel Transpordiametit ja Euroopa laevaõnnetuste andmebaasi kaudu Euroopa Komisjoni. Muu laevaõnnetuse või ohtliku juhtumi ohutusjuurdluse algatamisest või mittealgatamisest teavitatakse esimesel võimalusel Transpordiametit.
 
 (2) [Kehtetu]
 
 (2¹) Ohutusjuurdlus algatatakse viivitamata, kuid hiljemalt kaks kuud pärast laevaõnnetuse või ohtliku juhtumi toimumist.
 
-(3) Laevaõnnetuse korral, mille puhul viiakse läbi laevapere liikmega juhtunud tööõnnetuse uurimine, esitab Tööinspektsioon uurimise aruande Veeteede Ametile ja Ohutusjuurdluse Keskusele. Laevaõnnetuse korral, mille puhul viiakse läbi keskkonnareostusest või selle ohu tekkimisest tingitud uurimine, esitab Keskkonnainspektsioon uurimise aruande või kokkuvõtte Veeteede Ametile ja Ohutusjuurdluse Keskusele.
+(3) Laevaõnnetuse korral, mille puhul viiakse läbi laevapere liikmega juhtunud tööõnnetuse uurimine, esitab Tööinspektsioon uurimise aruande Transpordiametile ja Ohutusjuurdluse Keskusele. Laevaõnnetuse korral, mille puhul viiakse läbi keskkonnareostusest või selle ohu tekkimisest tingitud uurimine, esitab Keskkonnaamet uurimise aruande või kokkuvõtte Transpordiametile ja Ohutusjuurdluse Keskusele.
 
 (3¹) [Kehtetu]
 

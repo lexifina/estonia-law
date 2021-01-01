@@ -8,4 +8,4 @@ Kaitstava loodusobjekti valitsemine on:
 
 - 3) kaitse-eeskirjast ja kaitsekorralduskavast tuleneva tegevuse korraldamine;
 
-- 4) käesoleva seaduse ja kaitse-eeskirjaga sätestatud nõuete täitmise jälgimine ning Keskkonnainspektsiooni teavitamine avastatud õigusrikkumistest.
+- 4) käesoleva seaduse ja kaitse-eeskirjaga sätestatud nõuete täitmise jälgimine.

@@ -12,4 +12,4 @@
 
 (6) Isik, kelle vahetu tööülesanne on ohtliku lasti käitlemine, peab olema läbinud selleks vajaliku väljaõppe ja omama koolituse läbimist tõendavat dokumenti.
 
-(7) Sadama pidaja või sadamaoperaator peab korraldama käesoleva paragrahvi lõigetes 5 ja 6 nimetatud isikutele vähemalt iga viie aasta järel koolitusi Keskkonnainspektsiooni ja Veeteede Ameti poolt heaks kiidetud programmi alusel.
+(7) Sadama pidaja või sadamaoperaator peab korraldama käesoleva paragrahvi lõigetes 5 ja 6 nimetatud isikutele vähemalt iga viie aasta järel koolitusi Keskkonnaameti ja Transpordiameti poolt heaks kiidetud programmi alusel.

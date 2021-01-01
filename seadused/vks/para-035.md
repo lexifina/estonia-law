@@ -10,6 +10,6 @@
 
 - 4) [Kehtetu]
 
-- 5) Keskkonnainspektsioon.
+- 5) Keskkonnaamet.
 
 (2) Kohtuväline menetleja või kohus võib kohaldada käesoleva seaduse §-des 31 ja 32 sätestatud väärteo toimepanemise vahetuks objektiks olnud eseme või aine konfiskeerimist vastavalt karistusseadustiku §-le 83.

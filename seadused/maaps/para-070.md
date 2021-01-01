@@ -4,4 +4,4 @@
 
 (2) Kaevandamisloa kehtivuse peatamine otsustatakse avatud menetluseta.
 
-(3) Kaevandamisloa andja teavitab loa peatamisest mäeeraldise asukoha kohaliku omavalitsuse üksust, Maa-ametit, Keskkonnaministeeriumi, Keskkonnainspektsiooni ja Tarbijakaitse ja Tehnilise Järelevalve Ametit.
+(3) Kaevandamisloa andja teavitab loa peatamisest mäeeraldise asukoha kohaliku omavalitsuse üksust, Maa-ametit, Keskkonnaministeeriumi ja Tarbijakaitse ja Tehnilise Järelevalve Ametit.

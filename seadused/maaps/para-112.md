@@ -26,4 +26,4 @@
 
 (5) Keskkonnakahju hüvitab keskkonda kahjustanud isik.
 
-(6) Keskkonnakahju nõuab sisse Keskkonnainspektsioon. Kahjuhüvitis kantakse riigieelarvesse.
+(6) Keskkonnakahju nõuab sisse Keskkonnaamet. Kahjuhüvitis kantakse riigieelarvesse.

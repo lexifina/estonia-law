@@ -30,6 +30,6 @@
 
 (3) Dispergent käesoleva seaduse tähenduses on pindaktiivsete ainete segu, mida kasutatakse naftasaaduste keskkonda sattumise korral orgaanilise lahusti koosseisus naftasaaduste vees lahustamise tõhustamiseks, et vähendada naftasaaduste ja vee vahelise piirpinna pinevust.
 
-(4) Keskkonnaamet registreerib veekeskkonnariskiga tegevuse, välja arvatud käesoleva paragrahvi lõike 2 punktis 1 nimetatud tegevuse, mille registreerib Keskkonnainspektsioon.
+(4) Keskkonnaamet registreerib veekeskkonnariskiga tegevuse.
 
 (5) Keskkonnaamet võib nõuda veeloa taotlemist käesoleva paragrahvi lõike 2 punktis 12 nimetatud veekeskkonnariskiga tegevuseks, kui tegevusel võib olla pinna- ja põhjavee omadustele oluline ebasoodne mõju.

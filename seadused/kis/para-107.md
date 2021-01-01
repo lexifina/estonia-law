@@ -14,7 +14,7 @@
 
 - 5) kiirgusteabe vahetamine Euroopa Komisjoni ja Rahvusvahelise Aatomienergia Agentuuriga.
 
-(3) Sekkumisel võib Keskkonnaamet riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 50 ja 51 sätestatud riikliku järelevalve erimeetmeid korrakaitse seaduses sätestatud alustel ja korras.
+(3) [Kehtetu]
 
 (4) Sekkumises osalev radioaktiivsete jäätmete käitleja on juriidiline isik, kellel on kiirgustegevusluba radioaktiivsete jäätmete ladustuskoha haldamiseks ja radioaktiivse aine veoks ning võimekus radioaktiivselt saastatud alalt saaste eemaldamiseks.
 

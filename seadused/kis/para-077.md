@@ -10,4 +10,4 @@
 
 - 2) loa omaja ei ole korduvalt suutnud tagada kiirgusohutuse põhimõtete, kohustuste ja loas sätestatud tingimuste täitmist, millega on kaasnenud olulise kiirgusohu tekkimine;
 
-- 3) loa omaja, selle esindajad või töötajad on sihipäraselt ja pahatahtlikult takistanud Keskkonnainspektsiooni ja selle esindajaid loa omaja tegevuse kontrollimisel.
+- 3) loa omaja, selle esindajad või töötajad on sihipäraselt ja pahatahtlikult takistanud Keskkonnaametit ja selle esindajaid loa omaja tegevuse kontrollimisel.

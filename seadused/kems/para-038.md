@@ -2,7 +2,7 @@
 
 (1) Riiklikku järelevalvet ainele, segule, neid sisaldavale tootele ning nende käitlemisele käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete ning Euroopa Liidu asjakohaste õigusaktide nõuete täitmise üle teevad vastavalt oma pädevusele käesolevas paragrahvis nimetatud asutused.
 
-(2) Keskkonnainspektsiooni pädevuses on järelevalve tegemine:
+(2) Keskkonnaameti pädevuses on järelevalve tegemine:
 
 - 1) REACH-määrusega kehtestatud ainete registreeringu ja autoriseeringu nõude, kemikaali ohutuskaardi ja selles esitatud kokkupuutestsenaariumide järgimise ning keskkonnaohtlikkuse seisukohast esitatud piirangute järgimise üle;
 

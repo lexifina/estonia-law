@@ -1,8 +1,8 @@
 # § 71. Lõhnaaine esinemise vähendamise kava heakskiitmine, aruandlus ja kontroll
 
-(1) Käitaja esitab lõhnaaine esinemise vähendamise kava Keskkonnaametile heakskiitmiseks kümne päeva jooksul Keskkonnainspektsiooni poolt kava koostamiseks määratud tähtajast arvates.
+(1) Käitaja esitab lõhnaaine esinemise vähendamise kava Keskkonnaametile heakskiitmiseks kümne päeva jooksul kava koostamiseks määratud tähtajast arvates.
 
-(2) Keskkonnaamet edastab käitaja lõhnaaine esinemise vähendamise kava arvamuse avaldamiseks Keskkonnainspektsioonile ja kohaliku omavalitsuse üksusele.
+(2) Keskkonnaamet edastab käitaja lõhnaaine esinemise vähendamise kava arvamuse avaldamiseks kohaliku omavalitsuse üksusele.
 
 (3) Lõhnaaine esinemise vähendamise kava heakskiitmisel võib Keskkonnaamet seada käitajale täiendavaid tingimusi lõhnaaine esinemise vähendamise abinõude rakendamiseks või määrata käitajale ajutiselt õhusaasteloast või keskkonnakompleksloast erinevaid tingimusi.
 
@@ -20,4 +20,4 @@
 
 (6) Käitaja esitab Keskkonnaametile lõhnaaine esinemise vähendamise kava rakendamise aruande vastavalt kavas määratud tähtajale vähemalt üks kord aastas.
 
-(7) Lõhnaaine esinemise vähendamise kava täitmist kontrollib Keskkonnainspektsioon koostöös Keskkonnaametiga.
+(7) Lõhnaaine esinemise vähendamise kava täitmist kontrollib Keskkonnaamet.
