@@ -1,6 +1,6 @@
 # § 21. Teatamiskohustus
 
-(1) Väetise käitlemiseks peab esitama majandustegevusteate Põllumajandusametile.
+(1) Väetise käitlemiseks peab esitama majandustegevusteate Põllumajandus- ja Toiduametile.
 
 (2) Lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele märgitakse teates:
 
