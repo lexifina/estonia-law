@@ -8,4 +8,4 @@
 
 - 3) korraldusloa kehtetuks tunnistamist tinginud asjaolud koos viitega käesoleva seaduse § 30 sellele lõikele ja punktile, mille alusel korraldusluba kehtetuks tunnistatakse.
 
-(2) Maksu- ja Tolliamet teatab tegevusloa kehtetuks tunnistamisest Politsei- ja Piirivalveametile.
+(2) Maksu- ja Tolliamet teatab korraldusloa kehtetuks tunnistamisest Politsei- ja Piirivalveametile ning Rahapesu Andmebüroole.

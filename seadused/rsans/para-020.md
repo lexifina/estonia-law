@@ -14,4 +14,4 @@
 
 (2) Kui erikohustustega isikul on rohkem kui üks juhatuse liige, määrab erikohustustega isik juhatuse liikme, kes vastutab erikohustustega isiku käesoleva seaduse §-des 21, 22 ja 23 sätestatud kohustuste ning käesoleva seaduse alusel kehtestatud õigusaktide ja juhendite täitmise eest.
 
-(3) Erikohustustega isik määrab käesolevas seaduses sätestatud ülesannete täitmise, sealhulgas finantssanktsiooni kohaldamise eest vastutava isiku ja edastab tema kontaktandmed rahapesu andmebüroole.
+(3) Erikohustustega isik määrab käesolevas seaduses sätestatud ülesannete täitmise, sealhulgas finantssanktsiooni kohaldamise eest vastutava isiku ja edastab tema kontaktandmed Rahapesu Andmebüroole.
