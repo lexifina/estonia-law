@@ -1,10 +1,14 @@
 # § 29. Maksustamisele kuuluv mitteresidendi tulu
 
-(1) Tulumaksuga maksustatakse tulu, mida mitteresidendist füüsiline isik sai Eestis töötamisest (§ 13 lõiked 1 ja 1¹), kui väljamakse tegija on Eesti riigi- või kohaliku omavalitsuse üksuse asutus, resident, Eestis tööandjana tegutsev mitteresident või mitteresident Eestis asuva püsiva tegevuskoha (§ 7) kaudu või arvel või kui isik on viibinud töötamise eesmärgil Eestis vähemalt 183 päeval 12 järjestikuse kalendrikuu jooksul. Kui nimetatud võlaõigusliku lepingu alusel tasu saav mitteresident on kantud Eestis äriregistrisse füüsilisest isikust ettevõtjana ja tasu on tema ettevõtlustulu, maksustatakse see lõike 3 alusel.
+(1) Tulumaksuga maksustatakse tulu, mida mitteresidendist füüsiline isik sai Eestis töötamisest (§ 13 lõiked 1 ja 1¹), kui isiku tööandja on Eesti riigi- või kohaliku omavalitsuse üksuse asutus, resident, Eestis tööandjana tegutsev mitteresident või mitteresident Eestis asuva püsiva tegevuskoha (§ 7) kaudu või arvel või kui isik on viibinud töötamise eesmärgil Eestis vähemalt 183 päeval 12 järjestikuse kalendrikuu jooksul. Kui võlaõigusliku lepingu alusel tasu saav mitteresident on kantud Eestis äriregistrisse füüsilisest isikust ettevõtjana ja tasu on tema ettevõtlustulu, maksustatakse see lõike 3 alusel.
 
 (1¹) Tulumaksuga maksustatakse tasu, mida mitteresidendist füüsiline isik sai töötamise eest rahvusvahelisi vedusid tegeval õhusõidukil või kaupade või reisijate rahvusvahelist meritsi vedu tegeval laeval, kui isiku tööandja või sellise õhusõiduki või laeva käitaja on lõikes 1 nimetatud isik.
 
 (1²) Mitteresidendist laevapere liikmele makstud tasu maksustatakse § 4 lõikes 6 nimetatud määraga, kui tasu on saadud töötamise eest § 13 lõikes 5 või 6 nimetatud tingimustele vastaval laeval.
+
+(1³) Kui mitteresidendist füüsiline isik täidab Eestis tööülesandeid renditööna kasutajaettevõtja juures, kes on Eesti riigi- või kohaliku omavalitsuse üksuse asutus, resident, Eestis tööandjana tegutsev mitteresident või mitteresident oma Eestis asuva püsiva tegevuskoha kaudu, käsitatakse isiku tööandjana käesoleva paragrahvi lõike 1 tähenduses kasutajaettevõtjat.
+
+(1⁴) Tulumaksuga maksustatakse Eestisse lähetatud töötajate töötingimuste seaduse § 5² alusel mitteresidendile makstud tasu.
 
 (2) Tulumaksuga maksustatakse tulu, mida mitteresident sai residendist juriidilise isiku juhtimis- või kontrollorgani liikme (§ 9) või mitteresidendi Eestis asuva püsiva tegevuskoha juhtorgani liikme ametiülesannete täitmise eest.
 
@@ -52,7 +56,7 @@
 
 (8) [Kehtetu]
 
-(9) Tulumaksuga maksustatakse §-s 19 sätestatud tingimustel Eesti riigi, kohaliku omavalitsuse üksuse, residendi või mitteresidendi poolt Eestis asuva püsiva tegevuskoha kaudu või arvel mitteresidendile makstud pensionid ja stipendiumid, kultuuri-, spordi- ja teaduspreemiad, toetused, abirahad, hasartmänguvõidud ning perehüvitiste seaduse alusel makstud hüvitised. Tulumaksuga maksustatakse §-des 20–21 sätestatud tingimustel mitteresidendile Eesti Haigekassa, Eesti Töötukassa või residendist kindlustusseltsi poolt või mitteresidendist kindlustusseltsi Eestis asuva püsiva tegevuskoha kaudu või arvel makstud kindlustushüvitised ning Eestis registreeritud pensionifondist tehtud väljamaksed.
+(9) Tulumaksuga maksustatakse §-s 19 sätestatud tingimustel Eesti riigi, kohaliku omavalitsuse üksuse, residendi või mitteresidendi poolt Eestis asuva püsiva tegevuskoha kaudu või arvel mitteresidendile makstud pensionid ja stipendiumid, kultuuri-, spordi- ja teaduspreemiad, toetused, abirahad, hasartmänguvõidud ning perehüvitiste seaduse alusel makstud hüvitised. Tulumaksuga maksustatakse käesoleva seaduse §-des 20–21 sätestatud tingimustel mitteresidendile Eesti Haigekassa, Eesti Töötukassa või residendist kindlustusseltsi poolt või mitteresidendist kindlustusseltsi Eestis asuva püsiva tegevuskoha kaudu või arvel makstud kindlustushüvitised ning Eestis registreeritud pensionifondist ja pensioni investeerimiskontolt tehtud väljamaksed, samuti Sotsiaalkindlustusameti poolt kogumispensionide seaduse § 72⁴ lõike 5 alusel tehtavad väljamaksed.
 
 (10) Tulumaksuga maksustatakse mitteresidendist kunstnikule või sportlasele seoses tema esinemisega Eestis või seoses tema teoste esitamisega Eestis makstud tasu. Tulumaksuga maksustatakse ka mitteresidendist kolmandale isikule makstud tasu residendist või mitteresidendist kunstniku või sportlase Eestis toimunud tegevuse eest.
 
