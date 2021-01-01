@@ -1,21 +1,17 @@
-# § 31. Jalgratturi, tasakaaluliikuri juhi, pisimopeedi- ja mopeedijuhi kohustused
+# § 31. Jalgratturi, kergliikurijuhi, pisimopeedijuhi ja mopeedijuhi üldkohustused
 
-(1) Teel jalgrattaga, tasakaaluliikuriga ja pisimopeediga sõitmisel peab alla 16-aastane juht kandma kinnirihmatud jalgratturikiivrit.
+(1) Jalgrattur, kergliikurijuht, pisimopeedijuht ja mopeedijuht ei tohi:
 
-(2) Jalgratta ja pisimopeediga võib sõita jalgrattarajal või jalgrattateel või võimalikult sõidutee parema ääre lähedal, välja arvatud käesoleva seaduse § 48 lõike 1 kohase manöövri ajal. Jalgrattaga võib sõita ka jalgratta- ja jalgteel ning teepeenral, kui see on selleks kõlblik, ohustamata jalakäijat.
+- 1) lasta vedada enda juhitavat sõidukit, välja arvatud kolme- ja neljarattalist mopeedi, looma või teise sõidukiga;
 
-(3) Tasakaaluliikuriga võib sõita kõnniteel, jalgteel, jalgratta- ja jalgteel, jalgrattateel ja jalgrattarajal. Ülekäigurajal sõiduteed ületades ei tohi tasakaaluliikuri juht ohustada sõiduteed ületavat jalakäijat. Tasakaaluliikuri juht ei tohi kõnniteel, jalgteel ning jalgratta- ja jalgteel sõites jalakäijat ohustada ega takistada, jalakäija vahetus läheduses tohib tasakaaluliikuriga sõita jalakäija tavakiirusega.
+- 2) vedada esemeid, mis takistavad juhtimist või tekitavad ohtu teistele liiklejatele;
 
-(4) Mopeediga võib sõita sõiduteel, jalgrattarajal või jalgrattateel.
+- 3) vedada järelhaagist, mis ei ole valmistatud vedamiseks jalgratta, kergliikuri või pisimopeediga;
 
-(5) Jalgrattaga jalgratta- ja jalgteel sõites ei tohi ohustada jalakäijat. Ülekäigurajal sõiduteed ületades ei tohi jalgrattur ohustada sõiduteed ületavat jalakäijat. Käesoleva seaduse § 32 lõike 1 punktis 1 nimetatud jalgrattur ei tohi kõnniteel sõites jalakäijat ohustada ega takistada, jalakäija vahetus läheduses tohib jalgrattaga sõita jalakäija tavakiirusega.
+- 4) sõidutada sõitjat, kes ei istu sõitjale ettenähtud istmel või ei kanna kinnirihmatud nõuetekohast kiivrit, või kui sõiduk ei ole sõitjate vedamiseks ette nähtud.
 
-(6) Kui teel on omaette jalgrattatee ja tee reguleerimata lõikumiskoht, välja arvatud parkla, õueala, puhkekoha ja teega külgneva ala juurdesõidutee lõikumiskoht, peavad jalgrattur, tasakaaluliikuri juht, pisimopeedi- ja mopeedijuht andma teed teel liiklejale, kui teeandmise kohustus pole liikluskorraldusvahenditega seatud teisiti.
+(2) Jalgrattur, juhtrauaga kergliikuri juht ja pisimopeedijuht peavad sõites hoidma juhtrauast kinni vähemalt ühe käega. Mopeedijuht peab sõites juhtrauast kinni hoidma kahe käega, välja arvatud käega hoiatusmärguandmise ajal, kui juhtrauast võib kinni hoida ühe käega.
 
-(7) Kui teel on omaette jalgratta- ja jalgtee ja tee reguleerimata lõikumiskoht, välja arvatud parkla, õueala, puhkekoha ja teega külgneva ala juurdesõidutee lõikumiskoht, peavad jalgrattur ja tasakaaluliikuri juht andma teed teel liiklejale, kui teeandmise kohustus pole liikluskorraldusvahenditega seatud teisiti.
+(3) Teel jalgrattaga, kergliikuriga ja pisimopeediga sõites peab alla 16-aastane juht kandma kinnirihmatud jalgratturikiivrit.
 
-(8) Jalgratturid, pisimopeedi- ja mopeedijuhid võivad mööduda seisvast või aeglaselt liikuvast sõidukist paremalt, kui selleks on piisavalt ruumi ja selle sõiduki juht ei ole andnud märku parempöördeks.
-
-(9) Sõiduteega lõikumise kohale mööda jalgratta- ja jalgteed lähenev jalgrattur ja tasakaaluliikuri juht ning mööda jalgrattateed lähenev jalgrattur, tasakaaluliikuri juht, pisimopeedi- ja mopeedijuht peavad vähendama kiirust. Jalgrattur, tasakaaluliikuri juht, pisimopeedi- ja mopeedijuht peavad sõidutee ületama jalakäija tavakiirusega.
-
-(10) Jalgrattur ja tasakaaluliikuri juht ei tohi põhjendamatult takistada robotliikurit.
+(4) Kui kergliikurile ei ole selle ehituslikke iseärasusi arvestades võimalik paigaldada käesoleva seaduse § 87 lõike 3 kohaselt nõutud tulesid, peab kergliikurijuht pimeda ajal või halva nähtavuse korral jalgteel, kõnniteel, jalgrattateel ning jalgratta- ja jalgteel liikudes kasutama valgusallikat. Sõiduteel liikumine on pimeda ajal või halva nähtavuse korral ilma käesoleva seaduse § 87 lõike 3 kohaste tuledeta keelatud.

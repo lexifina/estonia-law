@@ -4,7 +4,7 @@
 
 (2) Nähes teel või tee ääres last või seisvat bussi, millel on lasterühma tunnusmärk ja põlevad ohutuled, peab juht olema eriti tähelepanelik ja sõitma kiirusega, mis võimaldab ohtu vältida.
 
-(3) Asulavälisel teel sõitjate juhuveol, mille eesmärgiks on laste vedu, kasutatavas bussis võib alla 18-aastaseid istuvaid lapsi vedada vastavalt istekohtade arvule ning seisvate laste vedu on keelatud.
+(3) Asulavälisel teel laste juhuveol kasutatavas bussis võib alla 18-aastaseid istuvaid lapsi vedada üksnes turvavööga varustatud istekohtadel ning seisvate laste vedu on keelatud.
 
 (4) Sõitjateveol, mille eesmärgiks on laste vedu, kasutataval bussil peab esi- ja tagaosas olema lasterühma tunnusmärk ning peatuse ajal peavad põlema ohutuled. Bussijuht ja laste saatja peavad tagama laste bussi sisenemise ja bussist väljumise ning sõidutee ületamise ohutuse.
 

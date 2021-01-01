@@ -1,23 +1,55 @@
-# § 32. Piirangud jalgratturi, tasakaaluliikuri juhi, pisimopeedi- ja mopeedijuhi liiklemisele
+# § 32. Jalgratta, kergliikuri, pisimopeedi ja mopeedi asukoht teel
 
-(1) Jalgrattur, tasakaaluliikuri juht, pisimopeedi- ja mopeedijuht ei tohi:
+(1) Jalgratta ja pisimopeediga tohib sõita:
 
-- 1) sõita kõnniteel, välja arvatud tasakaaluliikuri juht, alla 13-aastane jalgrattur ja tema kuni kaks saatjat ning väikelast rattatoolis sõidutav jalgrattur ja jalgrattur kui sõiduteel sõitmine tee seisukorra tõttu on oluliselt raskendatud;
+- 1) jalgrattarajal;
 
-- 2) sõita juhtrauast kahe käega kinni hoidmata, välja arvatud käega hoiatusmärguandmise ajal. Jalgrattur ei tohi sõita käega juhtrauast kinni hoidmata;
+- 2) jalgrattateel;
 
-- 3) lasta vedada tema juhitavat sõidukit (välja arvatud kolme- ja neljarattalist mopeedi) looma või teise sõidukiga;
+- 3) jalgratta- ja jalgteel;
 
-- 4) vedada esemeid, mis takistavad juhtimist või tekitavad ohtu teistele liiklejatele;
+- 4) sõiduteel selle parema ääre lähedal, välja arvatud käesoleva seaduse § 48 lõike 1 kohase vasak- või tagasipöörde ajal;
 
-- 5) vedada haagist, mis ei ole valmistatud jalgrattaga, tasakaaluliikuri, pisimopeedi või mopeediga vedamiseks;
+- 5) teepeenral.
 
-- 6) sõidutada sõitjat, kes ei istu sõitjale ettenähtud istmel või ei kanna kinnirihmatud nõuetekohast kiivrit;
+(2) Kui jalgrattaga sõiduteel, teepeenral või jalgrattarajal sõitmine on selle seisukorra või liiklusolude tõttu oluliselt raskendatud ja puudub ka käesoleva paragrahvi lõike 1 punktis 2 või 3 nimetatud tee, tohib jalgrattaga sõita jalgteel ja kõnniteel.
 
-- 7) kolonnis sõitmisel tekitada ohtu teistele liiklejatele.
+(3) Lisaks käesoleva paragrahvi lõikes 2 sätestatule tohib jalgteel ja kõnniteel sõita:
 
-(2) Pisimopeedi- ja mopeedijuht ei tohi sõita ülekäigurajal.
+- 1) liikumispuudega jalgrattur;
 
-(3) Mopeedijuht ei tohi sõita kiiremini kui 45 kilomeetrit tunnis, pisimopeedijuht kiiremini kui 25 kilomeetrit tunnis ning tasakaaluliikuri juht kiiremini kui 20 kilomeetrit tunnis.
+- 2) pisimopeedi liikumispuudega juht;
 
-(4) Jalgrattur ja tasakaaluliikuri juht jalgratta- ja jalgteel ning jalgrattur, tasakaaluliikuri juht, pisimopeedi- või mopeedijuht jalgrattateel peavad andma teed trammi- või bussipeatuses seisvale ühissõidukile minevale või sellelt tulevale jalakäijale.
+- 3) alla 13-aastane jalgrattur üksi või koos kuni kahe jalgratturist saatjaga;
+
+- 4) väikelast selleks ettenähtud istmel või järelhaagises sõidutav jalgrattur;
+
+- 5) jalgratta või pisimopeediga tööülesandeid täitev politseiametnik, abipolitseinik ja kiirabitöötaja.
+
+(4) Kergliikuriga tohib sõita:
+
+- 1) jalgrattarajal;
+
+- 2) jalgrattateel;
+
+- 3) jalgratta- ja jalgteel;
+
+- 4) jalgteel;
+
+- 5) kõnniteel.
+
+(5) Kui käesoleva paragrahvi lõikes 4 nimetatud tee või teeosa puudub või selle seisukorra või liiklusolude tõttu on seal sõitmine oluliselt raskendatud, tohib kergliikuriga sõita sõidutee parema ääre lähedal või teepeenral.
+
+(6) Kaherattalise mopeediga tohib sõita:
+
+- 1) sõiduteel;
+
+- 2) jalgrattarajal;
+
+- 3) jalgrattateel.
+
+(7) Kolme- ja neljarattalise mopeediga tohib sõita sõiduteel.
+
+(8) Jalgrattur, kergliikurijuht ja pisimopeedijuht peavad vahetus läheduses olevast jalakäijast möödumisel sõitma kiirusega, mis ei erine oluliselt jalakäija kiirusest ja mis võimaldab jalakäijast ohutult mööduda. Tööülesandeid täitev politseiametnik, abipolitseinik ja kiirabitöötaja peavad jalakäijast mööduma ohutult.
+
+(9) Jalgrattur, kergliikurijuht, pisimopeedijuht ja mopeedijuht võivad mööduda seisvast või aeglaselt liikuvast sõidukist paremalt, kui selleks on piisavalt ruumi ja selle sõiduki juht ei ole andnud märku parempöördeks.

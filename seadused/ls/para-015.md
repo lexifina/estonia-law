@@ -24,9 +24,9 @@
 
 - 10) liikurmasinal 40 kilomeetrit tunnis;
 
-- 11) pisimopeedil 25 kilomeetrit tunnis;
+- 11) kergliikuril ja pisimopeedil 25 kilomeetrit tunnis;
 
-- 12) tasakaaluliikuril 20 kilomeetrit tunnis;
+- 12) [Kehtetu]
 
 - 12¹) robotliikuril kuus kilomeetrit tunnis;
 
@@ -34,7 +34,7 @@
 
 (2) Olenevalt liiklus- ja teeoludest, ohutusest ja sõiduki kategooriast võib käesoleva paragrahvi lõike 4 alusel:
 
-- 1) Maanteeamet suurendada asulavälisel teel suurimat lubatud sõidukiirust 120 kilomeetrini tunnis;
+- 1) Transpordiamet suurendada asulavälisel teel suurimat lubatud sõidukiirust 120 kilomeetrini tunnis;
 
 - 2) kohalik omavalitsus suurendada asulasisesel teel suurimat lubatud sõidukiirust 90 kilomeetrini tunnis.
 

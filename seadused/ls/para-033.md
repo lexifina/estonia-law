@@ -26,7 +26,7 @@
 
 - 10) juhtrauaga mootorratta ja mopeedi juhtimisel hoidma juhtrauast kinni kahe käega, välja arvatud käega hoiatusmärguandmise ajal, kandma peas kinnirihmatud motokiivrit ja mitte sõidutama sõitjat, kes pole viimast nõuet täitnud;
 
-- 11) mootorratta, maastikusõiduki, traktori, mopeedi, pisimopeedi, tasakaaluliikuri või jalgrattaga teel sõitma nii, et kõik rattad toetuksid pidevalt teepinnale.
+- 11) mootorratta, maastikusõiduki, traktori, mopeedi, pisimopeedi, kergliikuri või jalgrattaga teel sõitma nii, et kõik rattad toetuksid pidevalt teepinnale.
 
 (3) Sõidukis, millel on turvavööd, peab juht olema sõidu ajal turvavööga nõuetekohaselt kinnitatud.
 

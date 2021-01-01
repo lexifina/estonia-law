@@ -16,7 +16,7 @@
 
 - 3. jagu Sõitja liiklusreeglid
 
-- 4. jagu Jalgratturi, tasakaaluliikuri, pisimopeedi- ja mopeedijuhi liiklusreeglid
+- 4. jagu Jalgratturi, kergliikurijuhi, pisimopeedijuhi ja mopeedijuhi liiklusreeglid
 
 - 5. jagu Juhi liiklusreeglid
 
@@ -48,7 +48,7 @@
 
 6. peatükk TRAMM JA TRAMMI JUHTIMINE
 
-7. peatükk JALGRATTUR JA PISIMOPEEDIJUHT
+7. peatükk JALGRATTUR, KERGLIIKURIJUHT JA PISIMOPEEDIJUHT
 
 7¹. peatükk NÕUDED ROBOTLIIKURILE JA ROBOTLIIKURI LIIKLUSREEGLID
 
