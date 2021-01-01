@@ -4,7 +4,7 @@
 
 (2) Riiklikku järelevalvet alkoholi käitlemisega seonduvate nõuete, välja arvatud toiduohutuse ning alkoholi määratlemise, kirjeldamise ja müügiks esitlemise nõuetele vastavus, täitmise üle teostab Maksu- ja Tolliamet.
 
-(3) Riiklikku järelevalvet toiduohutuse, alkoholi määratlemise, kirjeldamise ja müügiks esitlemise ning riikliku alkoholiregistri toimimisega seonduvate nõuete täitmise üle teostab Veterinaar- ja Toiduamet.
+(3) Riiklikku järelevalvet toiduohutuse, alkoholi määratlemise, kirjeldamise ja müügiks esitlemise ning riikliku alkoholiregistri toimimisega seonduvate nõuete täitmise üle teostab Põllumajandus- ja Toiduamet.
 
 (4) Riiklikku järelevalvet alkohoolse joogi jaemüügiga seonduvate nõuete täitmise ning alkohoolse joogi tarbimise piirangute järgimise üle teostab oma haldusterritooriumil valla- või linnavalitsus.
 

@@ -8,7 +8,7 @@
 
 - 2) Terviseamet käesoleva seaduse 2. peatükis sätestatud nõuete järgimise üle meditsiiniseadme reklaamis ning 2. peatükis ja §-s 22 sätestatud nõuete järgimise üle tervishoiuteenuse reklaamis;
 
-- 3) Põllumajandusamet käesoleva seaduse 2. peatükis ja §-s 26 sätestatud nõuete järgimise üle taimekaitsevahendi reklaamis;
+- 3) Põllumajandus- ja Toiduamet käesoleva seaduse 2. peatükis ja §-s 26 sätestatud nõuete järgimise üle taimekaitsevahendi reklaamis;
 
 - 4) valla- või linnavalitsus oma haldusterritooriumil välireklaami üle.
 

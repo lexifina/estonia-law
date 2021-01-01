@@ -16,4 +16,4 @@
 
 (7) Kaluri poolt kalapüügile kaasavõetavate isikute arv ei ole piiratud.
 
-(8) Kaluri kalapüügiloa annab Veterinaar- ja Toiduamet.
+(8) Kaluri kalapüügiloa annab Põllumajandus- ja Toiduamet.

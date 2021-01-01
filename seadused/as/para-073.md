@@ -8,6 +8,6 @@ Käesolevas peatükis sätestatud väärtegude kohtuväline menetleja on:
 
 - 3) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
-- 4) Veterinaar- ja Toiduamet;
+- 4) Põllumajandus- ja Toiduamet;
 
 - 5) valla- või linnavalitsus.

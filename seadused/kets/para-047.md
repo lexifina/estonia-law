@@ -1,6 +1,6 @@
 # § 47. Keskkonnatasu tagastamine
 
-(1) Keskkonnaamet või Veterinaar- ja Toiduamet teeb otsuse keskkonnatasu tagastamise avalduse kohta 20 tööpäeva jooksul avalduse saamise päevast arvates.
+(1) Keskkonnaamet või Põllumajandus- ja Toiduamet teeb otsuse keskkonnatasu tagastamise avalduse kohta 20 tööpäeva jooksul avalduse saamise päevast arvates.
 
 (2) Keskkonnaloa andja teeb avaldusega nõustumise korral avaldajale ettepaneku arvestada tagastamisele kuuluv keskkonnatasu maha tasaarvelduse korras järgnevate perioodide keskkonnatasudest.
 

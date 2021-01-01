@@ -10,7 +10,7 @@
 
 (5) Volitatud laboratooriumina tegutsemiseks volituse andmise taotluse sisunõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab valdkonna eest vastutav minister.
 
-(6) Volitatud laboratoorium teavitab põllumajandustoote analüüsimise tulemustest viivitamata Veterinaar- ja Toiduametit, kui analüüsitulemused viitavad võimalikule hügieeninõuete rikkumisele.
+(6) Volitatud laboratoorium teavitab põllumajandustoote analüüsimise tulemustest viivitamata Põllumajandus- ja Toiduametit, kui analüüsitulemused viitavad võimalikule hügieeninõuete rikkumisele.
 
 (7) Volitatud laboratoorium säilitab katseprotokollide algandmeid digitaalselt vähemalt kaks aastat.
 

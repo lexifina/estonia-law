@@ -8,7 +8,7 @@
 
 - 2) Terviseamet käesoleva seaduse 2. peatükis sätestatud nõuete rikkumise korral meditsiiniseadme reklaami osas ning 2. peatükis ja §-s 22 sätestatud nõuete rikkumise korral tervishoiuteenuse reklaami osas;
 
-- 3) Põllumajandusamet käesoleva seaduse 2. peatükis ja §-s 26 sätestatud nõuete rikkumise korral taimekaitsevahendi reklaami osas;
+- 3) Põllumajandus- ja Toiduamet käesoleva seaduse 2. peatükis ja §-s 26 sätestatud nõuete rikkumise korral taimekaitsevahendi reklaami osas;
 
 - 4) Finantsinspektsioon käesoleva seaduse 2. peatükis ja §-s 29 sätestatud nõuete rikkumise korral Finantsinspektsiooni seaduses nimetatud finantsjärelevalve subjektide poolt klientidele osutatavate finantsteenuste reklaami osas;
 
