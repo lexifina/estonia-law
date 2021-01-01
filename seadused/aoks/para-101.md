@@ -18,7 +18,7 @@
 
 - 7) teavitama õhusaasteloa või keskkonnakompleksloa andjat olulisest keskkonnahäiringust, mis kaasneb käitaja tegevusega, olenemata sellest, kas õhusaasteloas või keskkonnakompleksloas sätestatud nõuded on järgitud;
 
-- 8) andma Keskkonnainspektsioonile igakülgset abi käesolevas lõikes sätestatud nõuetele vastavuse hindamisel, võimaldades kontrolli tegemist proovide võtmiseks või muu asjakohase teabe kogumiseks.
+- 8) andma Keskkonnaametile igakülgset abi käesolevas lõikes sätestatud nõuetele vastavuse hindamisel, võimaldades kontrolli tegemist proovide võtmiseks või muu asjakohase teabe kogumiseks.
 
 (2) Käesoleva paragrahvi lõike 1 punktides 4 ja 5 sätestatud saasteainete püüdeseadme efektiivsuse, heiteallikast väljuvate gaaside koostise ja saasteainete heitkoguste suuruse kontrollimise sagedus ning täpsem kord määratakse vajaduse korral õhusaasteloas või keskkonnakompleksloas.
 

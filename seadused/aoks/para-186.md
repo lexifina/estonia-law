@@ -4,4 +4,4 @@
 
 (2) Osoonikihti kahandavaid aineid sisaldavate või nendel ainetel põhinevate toodete, seadmete või mahutite käitlemisega tegeleva isiku pädevusnõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Keskkonnainspektsioon kontrollib üheaegselt seadme kontrollimisega käesoleva paragrahvi lõikes 1 nimetatud isiku pädevust tõendava dokumendi olemasolu.
+(3) Keskkonnaamet kontrollib üheaegselt seadme kontrollimisega käesoleva paragrahvi lõikes 1 nimetatud isiku pädevust tõendava dokumendi olemasolu.
