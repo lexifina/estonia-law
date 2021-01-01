@@ -8,8 +8,8 @@ Riiklikku järelevalvet biotsiididele ja biotsiidi sisaldavatele toodetele ning 
 
 - 3) Tööinspektsioon – biotsiidi kasutamisele kehtestatud nõuete täitmise üle töötervishoiu- ja tööohutuse seadusega reguleeritud valdkonnas;
 
-- 4) Keskkonnainspektsioon – biotsiidi kasutamisele kehtestatud nõuete täitmise üle keskkonnaohtlikkuse seisukohast oma valdkonna järelevalve objektidel;
+- 4) Keskkonnaamet – biotsiidi kasutamisele kehtestatud nõuete täitmise üle keskkonnaohtlikkuse seisukohast oma valdkonna järelevalve objektidel;
 
-- 5) Veterinaar- ja Toiduamet – biotsiidi kasutamisele kehtestatud nõuete täitmise üle loomatervise ning sööda- ja toiduohutuse seisukohast oma valdkonna järelevalve objektidel;
+- 5) Põllumajandus- ja Toiduamet – biotsiidi kasutamisele kehtestatud nõuete täitmise üle loomatervise ning sööda- ja toiduohutuse seisukohast oma valdkonna järelevalve objektidel;
 
 - 6) Maksu- ja Tolliamet – biotsiidide kättesaadavaks tegemisele kehtestatud nõuete täitmist ühenduse turule sisenemisel Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 765/2008 artiklite 27–29 kohaselt.
