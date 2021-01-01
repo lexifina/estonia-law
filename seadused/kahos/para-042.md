@@ -1,3 +1,3 @@
-# § 42. Asjaõigusseaduse muutmine
+# § 42.
 
-Asjaõigusseaduses tehakse järgmised muudatused:
+–
