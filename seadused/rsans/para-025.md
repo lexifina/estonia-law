@@ -28,6 +28,6 @@
 
 (2) Registripidaja keeldub tegemast finantssanktsiooni rikkuvat kannet.
 
-(3) Registripidaja määrab isiku, kes korraldab oma pädevuse piires finantssanktsiooni rakendamist, ja edastab tema kontaktandmed rahapesu andmebüroole.
+(3) Registripidaja määrab isiku, kes korraldab oma pädevuse piires finantssanktsiooni rakendamist, ja edastab tema kontaktandmed Rahapesu Andmebüroole.
 
-(4) Registripidaja teavitab rahapesu andmebürood finantssanktsiooni subjekti või finantssanktsiooni rikkuva tehingu või toimingu tuvastamisest, kasutades selleks käesoleva seaduse § 21 lõike 5 alusel kehtestatud vormi.
+(4) Registripidaja teavitab Rahapesu Andmebürood finantssanktsiooni subjekti või finantssanktsiooni rikkuva tehingu või toimingu tuvastamisest, kasutades selleks käesoleva seaduse § 21 lõike 5 alusel kehtestatud vormi.
