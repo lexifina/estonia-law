@@ -44,11 +44,17 @@
 
 - 3) hoone energiamärgise andmise aluseks olnud sisendandmete täielikku kontrolli ja märgisele kantud tulemuste ja soovituste asjakohasuse täielikku kontrolli ning võimaluse korral hoone külastust, et kontrollida märgisele kantud andmete ja asjaomase hoone vastavust.
 
-(5) Keskkonnainspektsioon teostab riiklikku järelevalvet ehitiste keskkonna- ja looduskaitselise kasutamise, kiirgusohutuse, puurkaevude või -aukude ja salvkaevude sanitaarkaitsealade ja hooldusalade, ehitisele esitatavate keskkonnakaitse- ja loodusressursside kasutamisega seotud nõuete üle kaitsealal, hoiualal, kaitstava looduse üksikobjekti piiranguvööndis ja püsielupaigas ning ranna või kalda ehituskeeluvööndis.
+(5) Keskkonnaamet teostab riiklikku järelevalvet ehitiste keskkonna- ja looduskaitselise kasutamise, kiirgusohutuse, puurkaevude või -aukude ja salvkaevude sanitaarkaitsealade ja hooldusalade, ehitisele esitatavate keskkonnakaitse- ja loodusressursside kasutamisega seotud nõuete üle kaitsealal, hoiualal, kaitstava looduse üksikobjekti piiranguvööndis ja püsielupaigas ning ranna või kalda ehituskeeluvööndis.
 
-(6) Lennuamet teostab riiklikku järelevalvet lennundusseaduses sätestatud ulatuses lennuvälja ja kopteriväljaku lähiümbruses oleva või muul juhul lennuohutusega seonduva ehitise üle.
+(6) Transpordiamet teostab riiklikku järelevalvet:
 
-(7) Maanteeamet teostab riiklikku järelevalvet avalikult kasutatava tee ehitamise, kohaliku omavalitsuse teede seisundinõuete ja riigiteede kaitsevööndi, kasutamise ja kaitsenõuete täitmise ning tee-ehitamisega seotud ettevõtjale ning pädevale isikule esitatud nõuete täitmise üle.
+- 1) avalikult kasutatava tee ehitamise, kohaliku omavalitsuse tee seisundinõuete täitmise, riigitee kaitsevööndi nõuete, kasutamisnõuete ja kaitsenõuete täitmise ning tee-ehitamisega seotud ettevõtjale ja pädevale isikule esitatud nõuete täitmise üle;
+
+- 2) lennundusseaduses sätestatud ulatuses lennuvälja ja kopteriväljaku lähiümbruses oleva või muul juhul lennuohutusega seonduva ehitise üle;
+
+- 3) meresõiduohutuse ja sisevetel sõidu ohutusega seonduvate nõuete täitmise üle.
+
+(7) [Kehtetu]
 
 (8) Politseiametnik teostab riiklikku järelevalvet riigitee ja kohalik tee kasutamise ja kaitsmise ning seisundinõuete üle, kui nõuete rikkumine on tuvastatud politseilise tegevuse käigus.
 
@@ -58,6 +64,6 @@
 
 (11) Terviseamet teostab riiklikku järelevalvet ehitist puudutavate terviseohutuse nõuete täitmise üle.
 
-(12) Veeteede Amet teostab riiklikku järelevalvet meresõiduohutuse ja sisevetel sõidu ohutusega seonduvate nõuete täitmise üle.
+(12) [Kehtetu]
 
-(13) Veterinaar- ja Toiduamet teostab riiklikku järelevalvet loomade pidamiseks kasutatavate ehitiste üle.
+(13) Põllumajandus- ja Toiduamet teostab riiklikku järelevalvet loomade pidamiseks kasutatavate ehitiste üle.

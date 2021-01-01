@@ -6,18 +6,18 @@ Käesoleva seadustiku §-des 134–140 sätestatud väärtegude kohtuväline men
 
 - 2) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
-- 3) Keskkonnainspektsioon;
+- 3) Keskkonnaamet;
 
-- 4) Lennuamet;
+- 4) Transpordiamet;
 
 - 5) Muinsuskaitseamet;
 
 - 6) Päästeamet;
 
-- 7) Veeteede Amet;
+- 7) [Kehtetu]
 
 - 8) Terviseamet;
 
-- 9) Veterinaar- ja Toiduamet;
+- 9) Põllumajandus- ja Toiduamet.
 
-- 10) Maanteeamet.
+- 10) [Kehtetu]
