@@ -1,6 +1,6 @@
 # § 58². Lootsi kutsetunnistuse tingimuste muutmine
 
-(1) Lootsimispiirkonna või muu kutsetunnistuse tingimuse muutmiseks tuleb esitada Veeteede Ametile asjakohane taotlus.
+(1) Lootsimispiirkonna või muu kutsetunnistuse tingimuse muutmiseks tuleb esitada Transpordiametile asjakohane taotlus.
 
 (2) Lootsimispiirkonna muutmiseks peab loots praktiseerima uues piirkonnas selle piirkonna asjaomase lootsi juhendamisel vähemalt kümnel korral ning sooritama kvalifikatsioonieksami. Kui lootsina tegutsemise viimase 12 kuu jooksul ei ole lootsi süül toimunud laevaõnnetust, ohtlikku juhtumit ega ole rikutud lootsimisega seotud meresõiduohutuse nõudeid, sooritatakse kvalifikatsioonieksam lihtsustatud korras.
 

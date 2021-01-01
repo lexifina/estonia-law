@@ -1,12 +1,12 @@
 # § 47. Navigatsiooniteave ja veetee haldamine
 
-(1) Navigatsioonitingimusi iseloomustava informatsiooni hankimist ja töötlemist ning selle alusel navigatsiooniteabe koostamist, väljaandmist ja veeliiklejatele edastamist korraldab Veeteede Amet.
+(1) Navigatsioonitingimusi iseloomustava informatsiooni hankimist ja töötlemist ning selle alusel navigatsiooniteabe koostamist, väljaandmist ja veeliiklejatele edastamist korraldab Transpordiamet.
 
 (2) Veeliiklejaile raadio teel navigatsioonihoiatuste edastamise tagab Riigi Infokommunikatsiooni Sihtasutus.
 
-(3) Üldkasutatava veetee ja sisevete hüdrograafilist mõõdistamist korraldab Veeteede Amet.
+(3) Üldkasutatava veetee ja sisevete hüdrograafilist mõõdistamist korraldab Transpordiamet.
 
-(4) Üldkasutataval veeteel korraldab navigatsioonimärgistuse ja laevateede projekteerimist, rajamist ning haldamist Veeteede Amet. Laevatee paiknemisest, selle parameetritest ja märgistusest ning nende muutustest teavitab veeliiklejaid Veeteede Amet.
+(4) Üldkasutataval veeteel korraldab navigatsioonimärgistuse ja laevateede projekteerimist, rajamist ning haldamist Transpordiamet. Laevatee paiknemisest, selle parameetritest ja märgistusest ning nende muutustest teavitab veeliiklejaid Transpordiamet.
 
 (5) Hüdrograafiliste mõõdistustööde tegemise korra kehtestab valdkonna eest vastutav minister.
 

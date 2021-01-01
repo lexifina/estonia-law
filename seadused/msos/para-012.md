@@ -4,11 +4,11 @@
 
 (2) Tehniline järelevalve seisneb käesoleva seaduse §-s 13 nimetatud tehnilises ülevaatuses ja pistelises kontrollimises.
 
-(3) Eestis registreeritud laeva tehnilist järelevalvet teostab Veeteede Amet. Lisaks Veeteede Ametile teostab tehnilist järelevalvet laevale kogumahutavusega 500 või enam, välja arvatud riigihaldusülesandeid täitvale laevale ja siseveelaevale, volitatud klassifikatsiooniühing.
+(3) Eestis registreeritud laeva tehnilist järelevalvet teostab Transpordiamet. Lisaks Transpordiametile teostab tehnilist järelevalvet laevale kogumahutavusega 500 või enam, välja arvatud riigihaldusülesandeid täitvale laevale ja siseveelaevale, volitatud klassifikatsiooniühing.
 
 (3¹) Volitatud klassifikatsiooniühingutele esitatavad nõuded ja volitatud klassifikatsiooniühingute üle järelevalve teostamise korra kehtestab valdkonna eest vastutav minister.
 
-(4) Eestis registreeritud laeva tehnilise ülevaatuse teostab Veeteede Amet. Laevale, millele volitatud klassifikatsiooniühing väljastab kõik meresõiduohutust tõendavad tunnistused ning millele Veeteede Amet on väljastanud meresõiduohutuse korraldamise tunnistuse, ei teosta Veeteede Amet merekõlblikkuse tunnistuse või reisijateveo tunnistuse väljastamiseks vajalikku tehnilist ülevaatust.
+(4) Eestis registreeritud laeva tehnilise ülevaatuse teostab Transpordiamet. Laevale, millele volitatud klassifikatsiooniühing väljastab kõik meresõiduohutust tõendavad tunnistused ning millele Transpordiamet on väljastanud meresõiduohutuse korraldamise tunnistuse, ei teosta Transpordiamet merekõlblikkuse tunnistuse või reisijateveo tunnistuse väljastamiseks vajalikku tehnilist ülevaatust.
 
 (5) Alla 12-meetrise kogupikkusega laevale, välja arvatud reisilaevale, lootsilaevale ja sadamateenuseid osutavale laevale, kohaldatakse väikelaevale kehtestatud tehnilisi nõudeid.
 

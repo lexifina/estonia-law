@@ -14,12 +14,12 @@
 
 - 6) aktiga tutvunud isiku allkiri.
 
-(2) Mittevastavuse kõrvaldamiseks määrab Veeteede Amet kooskõlastatult reederiga mittevastavuse kõrvaldamise meetmed ning tähtaja. Mittevastavuse kõrvaldamise maksimaalne tähtaeg on kolm kuud. Reeder vastutab mittevastavuse kõrvaldamiseks vajalike meetmete rakendamise eest.
+(2) Mittevastavuse kõrvaldamiseks määrab Transpordiamet kooskõlastatult reederiga mittevastavuse kõrvaldamise meetmed ning tähtaja. Mittevastavuse kõrvaldamise maksimaalne tähtaeg on kolm kuud. Reeder vastutab mittevastavuse kõrvaldamiseks vajalike meetmete rakendamise eest.
 
-(3) Kui mittevastavuse kõrvaldamise meetmeid ei määrata auditeerimise käigus reederi kooskõlastuse puudumise tõttu, esitab reeder mittevastavuse kõrvaldamiseks võetavad meetmed Veeteede Ametile kooskõlastamiseks viie tööpäeva jooksul mittevastavuse akti reederile üleandmisest arvates.
+(3) Kui mittevastavuse kõrvaldamise meetmeid ei määrata auditeerimise käigus reederi kooskõlastuse puudumise tõttu, esitab reeder mittevastavuse kõrvaldamiseks võetavad meetmed Transpordiametile kooskõlastamiseks viie tööpäeva jooksul mittevastavuse akti reederile üleandmisest arvates.
 
 (4) Olulise mittevastavuse avastamisel peab reeder või laeva kapten viivitamata rakendama meetmeid, et kõrvaldada olulise mittevastavuse põhjused või vähendada neid tasemeni, mis lubaks juhtumi klassifitseerimist mittevastavusena.
 
-(5) Kui oluline mittevastavus on kõrvaldatud, tuleb reederil esitada Veeteede Ametile taotlus uueks auditeerimiseks. Auditeerimine viiakse läbi samas mahus kui algselt teostatud auditeerimine.
+(5) Kui oluline mittevastavus on kõrvaldatud, tuleb reederil esitada Transpordiametile taotlus uueks auditeerimiseks. Auditeerimine viiakse läbi samas mahus kui algselt teostatud auditeerimine.
 
-(6) Mittevastavuse aktis määratud tähtaja jooksul peab reeder esitama Veeteede Ametile aruande mittevastavuse kõrvaldamiseks võetud meetmete rakendamise kohta.
+(6) Mittevastavuse aktis määratud tähtaja jooksul peab reeder esitama Transpordiametile aruande mittevastavuse kõrvaldamiseks võetud meetmete rakendamise kohta.

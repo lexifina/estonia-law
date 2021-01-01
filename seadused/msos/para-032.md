@@ -1,10 +1,10 @@
 # § 32. Reisijateveo tunnistus
 
-(1) Eesti riigilippu kandval reisilaeval peab olema Veeteede Ameti poolt väljastatud reisijateveo tunnistus, mis tõendab, et Veeteede Amet on teinud laeva tehnilise ülevaatuse käesoleva seaduse § 13 lõike 2 kohaselt ja laev on tunnistatud käesoleva seaduse kohaselt kõlblikuks reisijateveoks ning et laev vastab ka teistele käesolevas seaduses sätestatud nõuetele.
+(1) Eesti riigilippu kandval reisilaeval peab olema Transpordiameti poolt väljastatud reisijateveo tunnistus, mis tõendab, et Transpordiamet on teinud laeva tehnilise ülevaatuse käesoleva seaduse § 13 lõike 2 kohaselt ja laev on tunnistatud käesoleva seaduse kohaselt kõlblikuks reisijateveoks ning et laev vastab ka teistele käesolevas seaduses sätestatud nõuetele.
 
 (2) Reisijateveo tunnistuse vormi kehtestab valdkonna eest vastutav minister.
 
-(3) Kui Veeteede Amet kooskõlas käesoleva seaduse § 3 lõigetes 1 ja 2 sätestatuga väljastab rahvusvahelises konventsioonis inimelude ohutusest merel ettenähtud reisilaeva ohutuse tunnistuse või kohalikus rannasõidus sõitvale reisilaevale reisilaeva ohutuse tunnistuse, ei väljasta ta selle laeva kohta reisijateveo tunnistust.
+(3) Kui Transpordiamet kooskõlas käesoleva seaduse § 3 lõigetes 1 ja 2 sätestatuga väljastab rahvusvahelises konventsioonis inimelude ohutusest merel ettenähtud reisilaeva ohutuse tunnistuse või kohalikus rannasõidus sõitvale reisilaevale reisilaeva ohutuse tunnistuse, ei väljasta ta selle laeva kohta reisijateveo tunnistust.
 
 (3¹) Reisijateveo tunnistust ei väljastata § 12 lõike 4 teises lauses nimetatud laevale.
 

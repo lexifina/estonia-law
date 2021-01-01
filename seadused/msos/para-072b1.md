@@ -10,7 +10,7 @@
 
 - 4) koostab ettekande, milles kirjeldab laevaõnnetuse ja päästetööde või ohtliku juhtumi asjaolusid, ning annab oma esialgse arvamuse laevaõnnetuse või ohtliku juhtumi põhjuste kohta.
 
-(2) Laeva või laevapere saabumisel Eesti sadamasse esitab kapten kolme tööpäeva jooksul Veeteede Ametile ja Ohutusjuurdluse Keskusele käesoleva paragrahvi lõikes 1 loetletud dokumendid. Käesoleva paragrahvi lõike 1 punktis 3 nimetatud väljavõtted esitatakse võimaluse korral koos originaaldokumentidega, mis pärast kontrollimist tagastatakse. Ohutusjuurdluse läbiviimise kiirendamiseks võib dokumendid saata posti teel või edastada faksiga või elektrooniliselt.
+(2) Laeva või laevapere saabumisel Eesti sadamasse esitab kapten kolme tööpäeva jooksul Transpordiametile ja Ohutusjuurdluse Keskusele käesoleva paragrahvi lõikes 1 loetletud dokumendid. Käesoleva paragrahvi lõike 1 punktis 3 nimetatud väljavõtted esitatakse võimaluse korral koos originaaldokumentidega, mis pärast kontrollimist tagastatakse. Ohutusjuurdluse läbiviimise kiirendamiseks võib dokumendid saata posti teel või edastada faksiga või elektrooniliselt.
 
 (3) Laevaõnnetuses või ohtlikus juhtumis osalenud laeva kapten peab viie tööpäeva jooksul sellekohasest nõudmisest arvates esitama Ohutusjuurdluse Keskusele asjakohased dokumendid vastavalt käesoleva seaduse § 71 lõike 11 alusel kehtestatud korrale. Dokumentide esitamise vajalikkuse üle otsustab Ohutusjuurdluse Keskus.
 
@@ -20,4 +20,4 @@
 
 (6) [Kehtetu]
 
-(7) Käesolevas paragrahvis sätestatut kohaldatakse ka Veeteede Ameti korraldatava juurdluse puhul.
+(7) Käesolevas paragrahvis sätestatut kohaldatakse ka Transpordiameti korraldatava juurdluse puhul.

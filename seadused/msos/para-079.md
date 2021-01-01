@@ -1,10 +1,10 @@
 # § 79. Riikliku järelevalve asutuse ettekirjutused
 
-(1) Veeteede Ameti järelevalveametnik või muu riiklikku järelevalvet teostav ametiisik teeb laeva tehnilise ülevaatuse või kontrollimise käigus avastatud puuduste kõrvaldamiseks ettekirjutusi.
+(1) Transpordiameti järelevalveametnik või muu riiklikku järelevalvet teostav ametiisik teeb laeva tehnilise ülevaatuse või kontrollimise käigus avastatud puuduste kõrvaldamiseks ettekirjutusi.
 
-(2) Veeteede Ameti järelevalveametnik märgib puuduse ja selle kõrvaldamise tähtaja laevakontrolli akti. Laeva kinnipidamise korral märgitakse laevakontrolli akti ka viited seaduse või muu õigusakti sättele, mida rikuti.
+(2) Transpordiameti järelevalveametnik märgib puuduse ja selle kõrvaldamise tähtaja laevakontrolli akti. Laeva kinnipidamise korral märgitakse laevakontrolli akti ka viited seaduse või muu õigusakti sättele, mida rikuti.
 
-(3) Rahvusvaheliste konventsioonide ning käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete rikkumise lõpetamiseks, edasiste rikkumiste ärahoidmiseks ja rikkumisega tekitatud tagajärgede kõrvaldamiseks teeb Veeteede Ameti järelevalveametnik või muu riiklikku järelevalvet teostav ametiisik ettekirjutuse, milles:
+(3) Rahvusvaheliste konventsioonide ning käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete rikkumise lõpetamiseks, edasiste rikkumiste ärahoidmiseks ja rikkumisega tekitatud tagajärgede kõrvaldamiseks teeb Transpordiameti järelevalveametnik või muu riiklikku järelevalvet teostav ametiisik ettekirjutuse, milles:
 
 - 1) juhib tähelepanu õigusrikkumisele ja kohustab selle lõpetama;
 

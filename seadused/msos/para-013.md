@@ -1,6 +1,6 @@
 # § 13. Tehniliste ülevaatuste korraldamine ja liigitamine
 
-(1) Laeva tehniline ülevaatus korraldatakse rahvusvaheliste konventsioonide ning käesoleva seadusega kehtestatud ulatuses ja tähtaegadel. Ajaloolise laeva tehnilisel ülevaatusel võib Veeteede Amet teha mööndusi, kui on tagatud laeva ohutus.
+(1) Laeva tehniline ülevaatus korraldatakse rahvusvaheliste konventsioonide ning käesoleva seadusega kehtestatud ulatuses ja tähtaegadel. Ajaloolise laeva tehnilisel ülevaatusel võib Transpordiamet teha mööndusi, kui on tagatud laeva ohutus.
 
 (2) Reisilaevade tehnilised ülevaatused liigitatakse järgmiselt:
 
@@ -22,7 +22,7 @@
 
 - 4) lisaülevaatus, mis tehakse iga kord, kui laeva on suures ulatuses moderniseeritud või ümber ehitatud, kui on vahetunud reeder või laeva lipp või kui laev on viidud teise klassifikatsiooniühingu järelevalve alla.
 
-(2²) Eesti sadamatesse saabuvate ja neist väljuvate rahvusvahelisi regulaarreise tegevate või väljaspool kohalikku rannasõidupiirkonda riigisiseseid regulaarreise tegevate reisiparvlaevade ja kiirreisilaevade külastusriigipoolne lisaülevaatus viiakse läbi Veeteede Ameti ning külastusriigi ja lipuriigi pädevate asutuste koostöös.
+(2²) Eesti sadamatesse saabuvate ja neist väljuvate rahvusvahelisi regulaarreise tegevate või väljaspool kohalikku rannasõidupiirkonda riigisiseseid regulaarreise tegevate reisiparvlaevade ja kiirreisilaevade külastusriigipoolne lisaülevaatus viiakse läbi Transpordiameti ning külastusriigi ja lipuriigi pädevate asutuste koostöös.
 
 (3) Reisiparvlaeva ja kiirreisilaeva külastusriigipoolse lisaülevaatuse tegemise ja kontrollimise korra ning lisaülevaatuse akti kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
@@ -42,10 +42,10 @@
 
 (5) Laevale, mida on viimase 12 kuu jooksul laeva kontrollimiste käigus välisriigis kaks korda kinni peetud, tuleb korraldada hiljemalt ühe kuu möödudes viimasest kinnipidamisest täielik või osaline lisaülevaatus, mis ei pea hõlmama dokiülevaatust.
 
-(6) Reeder tagab laeva tähtaegse esitamise tehnilisele ülevaatusele. Taotluse laeva tehnilise ülevaatuse korraldamiseks Eesti sadamas või dokis esitab reeder Veeteede Ametile vähemalt viis tööpäeva ning tehnilise ülevaatuse korraldamiseks välisriigi sadamas või dokis vähemalt kaks nädalat enne soovitud ülevaatust.
+(6) Reeder tagab laeva tähtaegse esitamise tehnilisele ülevaatusele. Taotluse laeva tehnilise ülevaatuse korraldamiseks Eesti sadamas või dokis esitab reeder Transpordiametile vähemalt viis tööpäeva ning tehnilise ülevaatuse korraldamiseks välisriigi sadamas või dokis vähemalt kaks nädalat enne soovitud ülevaatust.
 
-(7) Ülevaatustevahelisel ajal on reeder kohustatud teatama Veeteede Ametile ja laeva tehnilist järelevalvet teostavale klassifikatsiooniühingule avastatud vigastustest või riketest, mis avaldavad mõju laeva merekõlblikkusele või sisevetel sõidukõlblikkusele. Kui selline vigastus või rike avastatakse välisriigi sadamas, on reeder kohustatud sellest teatama ka välisriigi pädevale asutusele.
+(7) Ülevaatustevahelisel ajal on reeder kohustatud teatama Transpordiametile ja laeva tehnilist järelevalvet teostavale klassifikatsiooniühingule avastatud vigastustest või riketest, mis avaldavad mõju laeva merekõlblikkusele või sisevetel sõidukõlblikkusele. Kui selline vigastus või rike avastatakse välisriigi sadamas, on reeder kohustatud sellest teatama ka välisriigi pädevale asutusele.
 
-(8) Eesti riigilippu kandva laeva tehniline ülevaatus tehakse Eesti sadamas. Kui reeder taotleb välisriigi sadamas viibiva laeva tehnilist ülevaatust, kannab ta Veeteede Ameti järelevalveametniku lähetuskulud vastavalt avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korrale.
+(8) Eesti riigilippu kandva laeva tehniline ülevaatus tehakse Eesti sadamas. Kui reeder taotleb välisriigi sadamas viibiva laeva tehnilist ülevaatust, kannab ta Transpordiameti järelevalveametniku lähetuskulud vastavalt avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korrale.
 
-(9) Laeva tehnilise ülevaatuse eest tasub reeder riigilõivu kümne tööpäeva jooksul ülevaatuse toimumise päevast arvates. Enne riigilõivu tasumist ei väljasta Veeteede Amet Eestis registrisse kandmiseks vajalikku ankeeti laeva peamiste tehniliste andmete kohta ega merekõlblikkuse või sõidukõlblikkuse tunnistust.
+(9) Laeva tehnilise ülevaatuse eest tasub reeder riigilõivu kümne tööpäeva jooksul ülevaatuse toimumise päevast arvates. Enne riigilõivu tasumist ei väljasta Transpordiamet Eestis registrisse kandmiseks vajalikku ankeeti laeva peamiste tehniliste andmete kohta ega merekõlblikkuse või sõidukõlblikkuse tunnistust.

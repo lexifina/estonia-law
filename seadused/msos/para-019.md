@@ -2,9 +2,9 @@
 
 (1) Laev projekteeritakse, ehitatakse ja seadistatakse rahvusvaheliste konventsioonide nõuete ning klassifikatsiooniühingute reeglite alusel.
 
-(2) Veeteede Amet teostab riiklikku järelevalvet laevade projekteerimise, ehitamise ja seadistamise üle.
+(2) Transpordiamet teostab riiklikku järelevalvet laevade projekteerimise, ehitamise ja seadistamise üle.
 
-(3) Veeteede Amet tunnustab volitatud klassifikatsiooniühingu pädevust teostada järelevalvet laevade projekteerimise, ehitamise ja seadistamise üle, kui see vastab rahvusvaheliste konventsioonide ja käesoleva seaduse nõuetele.
+(3) Transpordiamet tunnustab volitatud klassifikatsiooniühingu pädevust teostada järelevalvet laevade projekteerimise, ehitamise ja seadistamise üle, kui see vastab rahvusvaheliste konventsioonide ja käesoleva seaduse nõuetele.
 
 (4) [Kehtetu]
 
@@ -12,7 +12,7 @@
 
 (6) Klassifitseerimata laevade seadistamise ja varustamise nõuded ning ohutusnõuded kehtestab valdkonna eest vastutav minister.
 
-(6¹) Veeteede Amet võib klassifitseerimata laevade puhul käesoleva seaduse 3., 4., 5., 7. ja 10. peatüki sätted jätta kohaldamata või kohaldada osaliselt, kui on tagatud laeva ohutus. Sellisel juhul arvestab Veeteede Amet laeva püstuvust, konstruktsiooni, sõidupiirkonda ja sõidupiirkonna hüdrometeoroloogilist eripära.
+(6¹) Transpordiamet võib klassifitseerimata laevade puhul käesoleva seaduse 3., 4., 5., 7. ja 10. peatüki sätted jätta kohaldamata või kohaldada osaliselt, kui on tagatud laeva ohutus. Sellisel juhul arvestab Transpordiamet laeva püstuvust, konstruktsiooni, sõidupiirkonda ja sõidupiirkonna hüdrometeoroloogilist eripära.
 
 (6²) Käesoleva paragrahvi lõike 6 alusel kehtestatud nõudeid rakendatakse klassifitseeritud laevade varustusele niivõrd, kuivõrd varustusele esitatavad nõuded ei ole sätestatud rahvusvahelistes konventsioonides ega klassifikatsiooniühingu reeglites.
 

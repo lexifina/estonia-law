@@ -6,4 +6,4 @@
 
 (3) Veeteetasu tasub reeder või laevaagent.
 
-(4) Veeteetasu laekub riigieelarvesse. Veeteetasu arvestab ja makseteatiseid väljastab Veeteede Amet.
+(4) Veeteetasu laekub riigieelarvesse. Veeteetasu arvestab ja makseteatiseid väljastab Transpordiamet.

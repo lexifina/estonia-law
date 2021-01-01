@@ -4,7 +4,7 @@
 
 (2) Lootsina võib töötada isik, kellel on 3000-se ja suurema kogumahutavusega laeva kapteni või vanemtüürimehe meresõidudiplom või väiksema kui 3000-se kogumahutavusega laeva kapteni meresõidudiplom.
 
-(2¹) Loots peab vastama lootsile esitatavatele kvalifikatsiooninõuetele. Isiku vastavust lootsi kvalifikatsiooniastmele esitatavatele kvalifikatsiooninõuetele tõendab Veeteede Ameti väljastatud lootsi kutsetunnistus.
+(2¹) Loots peab vastama lootsile esitatavatele kvalifikatsiooninõuetele. Isiku vastavust lootsi kvalifikatsiooniastmele esitatavatele kvalifikatsiooninõuetele tõendab Transpordiameti väljastatud lootsi kutsetunnistus.
 
 (2²) Lootsi kvalifikatsiooniastmed jagunevad järgmiselt:
 

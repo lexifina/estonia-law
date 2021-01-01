@@ -28,11 +28,11 @@ Käesoleva seaduse tähenduses on:
 
 - 11) laevatatavad siseveed (edaspidi siseveed) – Narva jõgi, Peipsi järv, Lämmijärv, Pihkva järv, Emajõgi, Võrtsjärv ja Väike-Emajõgi Võrtsjärvest kuni Jõgeveste sillani, Pärnu jõgi suudmest kuni Reiu jõe suudmeni, Sauga jõgi suudmest kuni Vana-Pärnu jalakäijate sillani, Reiu jõgi suudmest kuni raudtee sillani, Nasva jõgi suudmest kuni 58°13,9'N laiuskraadini, Kasari jõgi suudmest kuni Kloostri sillani, Tuudi jõgi suudmest kuni Kirikuküla sillani, Pirita jõgi suudmest kuni ristlõikeni laiuskraadil 59°27,864'N ja Purtse jõgi suudmest kuni 59°26,059'N laiuskraadini;
 
-- 12) volitatud klassifikatsiooniühing – laeva tehnilist järelevalvet teostav ühing, kes juhindub oma tegevuses Eestis kehtivatest õigusaktidest, rahvusvahelistest konventsioonidest ja enda kehtestatud reeglitest ning kellega Veeteede Amet on sõlminud lepingu Eesti riigilippu kandvate laevade tehnilise järelevalve teostamiseks ja neile tunnistuste väljastamiseks;
+- 12) volitatud klassifikatsiooniühing – laeva tehnilist järelevalvet teostav ühing, kes juhindub oma tegevuses Eestis kehtivatest õigusaktidest, rahvusvahelistest konventsioonidest ja enda kehtestatud reeglitest ning kellega Transpordiamet on sõlminud lepingu Eesti riigilippu kandvate laevade tehnilise järelevalve teostamiseks ja neile tunnistuste väljastamiseks;
 
 - 13) klassifitseeritud laev – laev, mis kuulub klassifikatsiooniühingu järelevalve alla;
 
-- 14) klassifitseerimata laev – laev, mis kuulub Veeteede Ameti järelevalve alla;
+- 14) klassifitseerimata laev – laev, mis kuulub Transpordiameti järelevalve alla;
 
 - 15) kohalik rannasõit – meresõit rannikulähedastes vetes kuni 20 meremiili kaugusel kaldast, kuid mitte väljaspool Eesti merealasid;
 
@@ -40,7 +40,7 @@ Käesoleva seaduse tähenduses on:
 
 - 17) laevaagent – juriidiline või füüsiline isik, kes esindab reederit;
 
-- 18) volitatud turvalisusorganisatsioon – laeva turvalisuse plaani väljatöötav või kooskõlastav, laeva turvalisuse riskianalüüsi tegev või turvaülevaatust teostav ettevõtja, kes juhindub oma tegevuses Eestis kehtivatest õigusaktidest ja rahvusvahelistest konventsioonidest ning kes vastab rahvusvahelise konventsiooni inimelude ohutusest merel ja selle konventsiooni alusel kehtestatud «Rahvusvahelise laeva ja sadamarajatiste turvalisuse koodeksi» nõuetele ning kellega juhul, kui ettevõtja soovib kooskõlastada Eesti riigilippu kandvate laevade turvalisuse plaane või teostada nimetatud laevade turvaülevaatust, on Veeteede Amet sõlminud lepingu Eesti riigilippu kandvate laevade turvalisuse plaanide kooskõlastamiseks või nimetatud laevade turvaülevaatuste teostamiseks ja neile tunnistuste väljastamiseks;
+- 18) volitatud turvalisusorganisatsioon – laeva turvalisuse plaani väljatöötav või kooskõlastav, laeva turvalisuse riskianalüüsi tegev või turvaülevaatust teostav ettevõtja, kes juhindub oma tegevuses Eestis kehtivatest õigusaktidest ja rahvusvahelistest konventsioonidest ning kes vastab rahvusvahelise konventsiooni inimelude ohutusest merel ja selle konventsiooni alusel kehtestatud «Rahvusvahelise laeva ja sadamarajatiste turvalisuse koodeksi» nõuetele ning kellega juhul, kui ettevõtja soovib kooskõlastada Eesti riigilippu kandvate laevade turvalisuse plaane või teostada nimetatud laevade turvaülevaatust, on Transpordiamet sõlminud lepingu Eesti riigilippu kandvate laevade turvalisuse plaanide kooskõlastamiseks või nimetatud laevade turvaülevaatuste teostamiseks ja neile tunnistuste väljastamiseks;
 
 - 19) regulaarreis – merereis avalikustatud reisigraafiku alusel või nii korrapäraselt või sageli, et avaldub tema ilmne regulaarsus;
 
@@ -70,7 +70,7 @@ Käesoleva seaduse tähenduses on:
 
 - 32) majandustegevus – veesõiduki kasutamine tulu saamise eesmärgil;
 
-- 33) navigatsiooniteave – Veeteede Ameti väljaantav informatsioon navigatsioonitingimuste ja nende muutuste kohta veeteel. Navigatsiooniteabe hulka kuuluvad navigatsioonikaardid ja navigatsioonialased väljaanded, nagu lootsiraamatud, navigatsioonimärkide nimekirjad, teadaanded meremeestele ning navigatsioonihoiatused ja muud navigeerimiseks vajalikud väljaanded;
+- 33) navigatsiooniteave – Transpordiameti väljaantav informatsioon navigatsioonitingimuste ja nende muutuste kohta veeteel. Navigatsiooniteabe hulka kuuluvad navigatsioonikaardid ja navigatsioonialased väljaanded, nagu lootsiraamatud, navigatsioonimärkide nimekirjad, teadaanded meremeestele ning navigatsioonihoiatused ja muud navigeerimiseks vajalikud väljaanded;
 
 - 34) pikkus (arvestuslik pikkus) (L – length, meetrites) – 96 protsenti teoreetilise veeliini kogupikkusest, kui ei ole sätestatud teisiti. Teoreetiline veeliin paikneb joonel, mis asub 85 protsenti minimaalseima parda kõrgusest mõõdetuna kiilu ülemisest servast. Kui pikkus vöörtäävi esiservast kuni rooli palleri teljeni, mõõdetuna mööda sama veeliini, on suurem, arvestatakse pikkuseks viimane. Laevadel, mis on konstrueeritud kiilukaldega, peab veeliin olema paralleelne teoreetilise veeliiniga;
 
