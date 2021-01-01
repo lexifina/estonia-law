@@ -1,15 +1,11 @@
 # § 48. Hääletamistulemuste kindlakstegemisel hääletamissedelite arvestamine
 
-(1) Hääletamistulemusi kindlaks tehes arvestatakse neid hääletamissedeleid, mis välisesindus on riigi valimisteenistusele saatnud hiljemalt neljandaks päevaks enne rahvahääletuse päeva.
+(1) Välisesindus edastab laekunud hääletamissedelitega ümbrikud riigi valimisteenistusele. Kui hääletaja on hääletajate nimekirja andmetel juba hääletanud või on hääletanud mitu korda, siis jätab välisesindus hääletaja kõik hääletamissedelid arvestamata ning hääletamissedelitega ümbrikke riigi valimisteenistusele ei edastata.
 
-(2) Kui riigi valimisteenistus on alaliselt välisriigis elavate hääletajate hääletamissedelitega ümbrikud kätte saanud, kontrollib ta, kas alaliselt välisriigis elav hääletaja ei ole hääletanud mitu korda ja kas Eestis hääletanud alaliselt välisriigis elav hääletaja on kantud välisriigis alaliselt elavate hääletajate nimekirja.
+(2) Hääletamistulemusi kindlaks tehes arvestatakse neid hääletamissedeleid, mis välisesindus on riigi valimisteenistusele saatnud hiljemalt neljandal päeval enne rahvahääletuse päeva.
 
-(3) Kui alaliselt välisriigis elav hääletaja on hääletanud hääletamissedeliga mitu korda või kui ta ei ole kantud välisriigis alaliselt elavate hääletajate nimekirja, jätab riigi valimisteenistus kõik hääletaja hääletamissedeliga ümbrikud arvestamata. Kui hääletaja on hääletanud nii elektrooniliselt kui ka hääletamissedeliga, arvestatakse hääletaja hääletamissedelit. Kui hääletaja on hääletanud mitu korda hääletamissedeliga ja elektrooniliselt, jäetakse kõik hääletaja hääletamissedeliga ümbrikud ja elektrooniliselt antud hääl arvestamata.
+(3) Välisriigis hääletanute hääletamistulemused teeb kindlaks Tallinna linna häältelugemiskomisjon.
 
-(4) Alaliselt välisriigis elavate hääletajate hääletamistulemused teeb kindlaks Tallinna linna häältelugemiskomisjon.
+(4) Riigi valimisteenistus edastab välisriigis hääletanute hääletamissedelid käesoleva paragrahvi lõikes 3 nimetatud häältelugemiskomisjonile hiljemalt teisel päeval enne rahvahääletuse päeva.
 
-(5) Riigi valimisteenistus edastab alaliselt välisriigis elavate hääletajate hääletamissedelid käesoleva paragrahvi lõikes 4 sätestatud häältelugemiskomisjonile hiljemalt teisel päeval enne rahvahääletuse päeva.
-
-(6) Ümbrikud alaliselt välisriigis elavate hääletajate hääletamissedelitega avatakse rahvahääletuse päeval hääletamistulemuste kindlakstegemiseks.
-
-(7) Riigi valimisteenistus edastab ajutiselt välisriigis viibivate hääletajate hääletamissedelitega ümbrikud valla- ja linnasekretäride kaudu hiljemalt rahvahääletuse päevale eelneval päeval jaoskonnakomisjonidele, kus sedeleid arvestatakse hääletamistulemuste kindlakstegemisel käesoleva seaduse § 41 lõigete 4–7 kohaselt.
+(5) Ümbrikud välisriigis hääletanute hääletamissedelitega avatakse rahvahääletuse päeval hääletamistulemuste kindlakstegemiseks.

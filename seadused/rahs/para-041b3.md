@@ -1,6 +1,6 @@
 # § 41³. Elektroonilise hääletamise kord
 
-(1) Hääletaja saab käesoleva seaduse § 31 lõike 2 punktis 3 ettenähtud päevadel hääletada elektrooniliselt Riigikogu valimise seaduse § 48² lõikes 1 sätestatud süsteemi kasutades.
+(1) Hääletaja saab käesoleva seaduse § 31 lõike 2 punktis 4 ettenähtud päevadel hääletada elektrooniliselt Riigikogu valimise seaduse § 48² lõikes 1 sätestatud süsteemi kasutades.
 
 (2) Elektroonilise hääletamise süsteemis tuvastatakse valija isik elektrooniliselt Riigikogu valimise seaduse § 48² lõike 3 punktis 1 sätestatud otsuses kirjeldatud korras.
 

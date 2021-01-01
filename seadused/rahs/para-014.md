@@ -4,6 +4,8 @@
 
 - 1) tagada rahvahääletuse seadusekohane korraldamine, korraldada elektrooniline hääletamine ja teha kindlaks elektroonilise hääletamise tulemus;
 
+- 1¹) tagada hääletamise korraldamisel hääletajate nimekirja kasutamine elektrooniliselt;
+
 - 2) valvata hääletamise korraldajate tegevuse järele;
 
 - 3) korraldada seadustest tulenevate ülesannete täitmiseks vajalike tehniliste lahenduste arendus ja haldus;
@@ -22,7 +24,7 @@
 
 - 5) tagab rahvahääletuse korraldamiseks vajaliku inventari ja teenuste olemasolu;
 
-- 5¹) kehtestab valimisvahendite ja väljaspool elukohta hääletanud hääletajate hääletamissedelitega ümbrike jaoskonnakomisjonidele edastamise korra ning jaotuspiirkonnad;
+- 5¹) kehtestab valimisvahendite jaoskonnakomisjonidele edastamise korra ning jaotuspiirkonnad;
 
 - 5²) kehtestab valimisvahendite kasutamise ja säilitamise korra;
 

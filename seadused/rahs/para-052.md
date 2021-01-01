@@ -1,15 +1,13 @@
-# § 52. Alaliselt välisriigis elavate hääletajate hääletamistulemuste kindlakstegemine
+# § 52. Välisriigis hääletanute hääletamistulemuste kindlakstegemine
 
 (1) Häälte lugemist korraldab ja hääletamissedeli kehtivuse üle otsustab Tallinna linna häältelugemiskomisjon.
 
-(2) Alaliselt välisriigis elavate hääletajate häälte lugemist alustab häältelugemiskomisjon rahvahääletuse päeval varemalt kell 18.00. Ümbrike avamise juures peab viibima vähemalt kolm häältelugemiskomisjoni liiget, sealhulgas Tallinna linna valimiskomisjoni esimees.
+(2) Välisriigis hääletanute häälte lugemist alustab häältelugemiskomisjon rahvahääletuse päeval kell 20.00. Ümbrike avamise juures peab viibima vähemalt kolm häältelugemiskomisjoni liiget.
 
-(3) Alaliselt välisriigis elavate hääletajate hääletamissedeleid sisaldavad sisemised ümbrikud avatakse ning hääletamissedelite välisküljele pannakse pitsati jäljend.
+(3) Välisriigis hääletanute hääletamissedeleid sisaldavad sisemised ümbrikud avatakse ja hääletamissedelite välisküljele pannakse jaoskonnakomisjoni pitsati jäljend.
 
-(4) Häältelugemiskomisjon teeb hääletamissedelite alusel kindlaks hääletamisest osavõtnud alaliselt välisriigis elavate hääletajate arvu, kehtetuks tunnistatud hääletamissedelite arvu ning rahvahääletusele pandud küsimusele jaatavalt vastanud isikute ning eitavalt vastanud isikute arvu. Hääletamissedeli kehtetuks tunnistamisel järgitakse käesoleva seaduse § 50 lõigetes 8 ja 9 ettenähtut.
+(4) Häältelugemiskomisjon teeb hääletamissedelite alusel kindlaks välisriigis hääletanute arvu, kehtetuks tunnistatud hääletamissedelite arvu ning rahvahääletusele pandud küsimusele jaatavalt vastanud isikute ja eitavalt vastanud isikute arvu. Hääletamissedeli kehtetuks tunnistamisel järgitakse käesoleva seaduse § 50 lõigetes 7 ja 8 ettenähtut.
 
-(5) Alaliselt välisriigis elavate hääletajate hääletamistulemusi ei avaldata enne kella 20.00.
+(5) Välisriigis hääletanute hääletamistulemuste kindlakstegemise kohta koostatakse protokoll, millele kirjutab alla Tallinna linna valimiskomisjoni esimees. Protokolli märgitakse selle koostamise kuupäev ja kellaaeg.
 
-(6) Alaliselt välisriigis elavate hääletajate hääletamistulemuste kindlakstegemise kohta koostatakse vormikohane protokoll, millele kirjutab alla Tallinna linna valimiskomisjoni esimees. Protokolli märgitakse selle koostamise kuupäev ja kellaaeg.
-
-(7) Alaliselt välisriigis elavate hääletajate hääletamistulemused tehakse kindlaks avalikult. Häälte lugemise juures viibiv isik peab täitma häältelugemiskomisjoni liikme suulisi korraldusi. Häälte lugemise juures viibiv isik ei või häälte lugemise ruumi kaasa võtta sidevahendeid ega lahkuda sealt enne kella 20.00.
+(6) Välisriigis hääletanute hääletamistulemused tehakse kindlaks avalikult. Häälte lugemise juures viibiv isik peab täitma häältelugemiskomisjoni liikme suulisi korraldusi.

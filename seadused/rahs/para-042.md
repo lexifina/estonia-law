@@ -6,36 +6,26 @@
 
 (3) Hääletamist korraldab välisesinduse juht või tema määratud ametnik. Lõikes 2 ettenähtud juhul korraldab hääletamist aukonsul või tema määratud isik. Hääletamise korraldajal peab olema hääletamisõigus § 2 kohaselt.
 
-(4) Välisriigis alaliselt elavate hääletajate nimekirja edastamise välisesindustele korraldab rahvastikuregistri vastutav töötleja. Hääletajate nimekirja kantakse järgmised andmed:
+(4) [Kehtetu]
 
-- 1) ees- ja perekonnanimi;
+(5) Välisriigis alaliselt elavale hääletajale ja rahvastikuregistri andmete alusel ajutiselt välisriigis viibivale hääletajale saadetakse elektrooniline rahvahääletuse teabeleht Eesti teabeväravas registreeritud või rahvastikuregistrisse kantud e-posti aadressil hiljemalt 60. päeval enne rahvahääletuse päeva.
 
-- 2) isikukood;
+(6) Rahvahääletuse teabelehele kantakse:
 
-- 3) elukoha aadressiandmed, kui need on teada.
+- 1) teave hääletamisõiguse tingimuste kohta;
 
-(5) Välisriigis alaliselt elavale hääletajale ja rahvastikuregistri andmete alusel ajutiselt välisriigis viibivale hääletajale saadetakse elektrooniline hääletajakaart hiljemalt 60. päeval enne rahvahääletuse päeva. Hääletajakaardi saamiseks esitab hääletaja avalduse käesoleva seaduse § 22 lõikes 2¹ sätestatud korras.
+- 2) välisesinduse aadress;
 
-(6) Hääletajakaardile kantakse:
+- 3) kirja teel hääletamise taotluse esitamise, kirja teel hääletamise ja välisesinduses hääletamise kord;
 
-- 1) hääletaja ees- ja perekonnanimi;
+- 4) kirja teel hääletamise taotluse välisesindusele laekumise tähtpäev;
 
-- 2) hääletaja sünniaasta;
+- 5) kirja teel saadetava hääletamissedeli välisesindusele laekumise tähtpäev;
 
-- 3) hääletaja elukoha aadress;
+- 6) välisesinduses hääletamise aeg;
 
-- 4) välisesinduse aadress;
+- 7) elektroonilise hääletamise aeg;
 
-- 5) kirja teel hääletamise taotluse esitamise, kirja teel hääletamise ja välisesinduses hääletamise kord;
+- 8) rahvahääletusele pandud küsimus või rahvahääletusele pandud seaduseelnõu pealkiri ja Riigi Teatajas avaldamise märge;
 
-- 6) kirja teel hääletamise taotluse välisesindusele laekumise tähtpäev;
-
-- 7) kirja teel saadetava hääletamissedeli välisesindusele laekumise tähtpäev;
-
-- 8) välisesinduses hääletamise aeg;
-
-- 9) elektroonilise hääletamise aeg;
-
-- 10) rahvahääletusele pandud küsimus või rahvahääletusele pandud seaduseelnõu pealkiri;
-
-- 11) muu teave hääletamise kohta.
+- 9) muu teave hääletamise kohta.

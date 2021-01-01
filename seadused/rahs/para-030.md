@@ -6,4 +6,4 @@
 
 (3) Riigi valimisteenistus korraldab hääletamissedelite valmistamise ning jaoskonnakomisjonidele kättetoimetamise.
 
-(4) Pärast hääletamissedelite kättesaamist tähistab jaoskonnakomisjon sedelid oma pitsati jäljendiga. Välisriigis ja laeval kasutatavad hääletamissedelid tähistab pitsatijäljendiga riigi valimisteenistus.
+(4) Pärast hääletamissedelite kättesaamist tähistab jaoskonnakomisjon sedelid oma pitsati jäljendiga. Välisriigis kasutatavad hääletamissedelid tähistab pitsatijäljendiga riigi valimisteenistus.
