@@ -4,7 +4,7 @@
 
 (2) Keskkonnaamet otsustab taotleja veekeskkonnariskiga tegevuse registreerimise või sellest keeldumise 30 päeva jooksul nõuetele vastava taotluse saamisest arvates. Kui taotlust ei vaadata läbi tähtaja jooksul, ei loeta tähtaja möödumisel taotleja veekeskkonnariskiga tegevust vaikimisi registreerituks.
 
-(3) Käesoleva seaduse § 196 lõike 2 punktis 1 sätestatud veekeskkonnariskiga tegevuse registreerimise otsustab Keskkonnainspektsioon viivitamata.
+(3) Käesoleva seaduse § 196 lõike 2 punktis 1 sätestatud veekeskkonnariskiga tegevuse registreerimise otsustab Keskkonnaamet viivitamata.
 
 (4) Taotleja veekeskkonnariskiga tegevus registreeritakse taotluse kohaselt kindlaks tähtajaks või tähtajatult. Keskkonnaamet võib registreeringu tähtaega piirata käesoleva paragrahvi lõikes 5 sätestatud juhul.
 

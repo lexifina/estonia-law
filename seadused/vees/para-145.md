@@ -16,6 +16,6 @@
 
 - 2) kahju on suur, kui muutused on pöördumatud või kahjustuseelse seisundi taastumine võtab aega rohkem kui viis aastat või kui merre on heidetud hinnanguliselt 2000 tonni või rohkem saasteaineid.
 
-(7) Saasteainete laevalt merre heitmisega või merel toimuva muu keelatud tegevusega tekitatud keskkonnakahju tuvastab Keskkonnainspektsioon. Keskkonnainspektsioonil on õigus nõuda kahju tekitajalt keskkonnakahjuga või kahju ohuga seotud ning muid kahju tuvastamiseks vajalikke andmeid.
+(7) Saasteainete laevalt merre heitmisega või merel toimuva muu keelatud tegevusega tekitatud keskkonnakahju tuvastab Keskkonnaamet. Keskkonnaametil on õigus nõuda kahju tekitajalt keskkonnakahjuga või kahju ohuga seotud ning muid kahju tuvastamiseks vajalikke andmeid.
 
 (8) Nende liikide ja liigirühmade nimekirja, millele avalduva ebasoodsa mõju tagajärge peetakse veele, looma- või taimeliikide isenditele või nende osadele tekitatud kahjuks käesoleva seaduse § 144 lõike 1 tähenduses, kehtestab valdkonna eest vastutav minister määrusega.

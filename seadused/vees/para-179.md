@@ -10,8 +10,8 @@
 
 (3) Kaadamise keeldu ja tuhastamise keeldu ei kohaldata keskkonnaohu olukorras, mille puhul puudub muu mõistlik lahendus. Sellisel juhul tuleb võimaluse piires vältida keskkonnale kaadamise või tuhastamisega tekitatavat kahju, võttes arvesse aega, mille kestel on vaja rakendada meetmeid nimetatud ohu kõrvaldamiseks.
 
-(4) Käesoleva paragrahvi lõikes 3 sätestatud erandite rakendamise vajadusest peab isik viivitamata ja võimaluse korral eelnevalt teavitama Keskkonnainspektsiooni.
+(4) Käesoleva paragrahvi lõikes 3 sätestatud erandite rakendamise vajadusest peab isik viivitamata ja võimaluse korral eelnevalt teavitama Keskkonnaametit.
 
-(5) Käesoleva paragrahvi lõigetes 1 ja 3 sätestatud erandite rakendamisel esitab isik Keskkonnainspektsioonile viivitamata teabe asjaoludest, mis on erandite rakendamise tinginud, ning kaadamise või tuhastamise täpsed andmed.
+(5) Käesoleva paragrahvi lõigetes 1 ja 3 sätestatud erandite rakendamisel esitab isik Keskkonnaametile viivitamata teabe asjaoludest, mis on erandite rakendamise tinginud, ning kaadamise või tuhastamise täpsed andmed.
 
-(6) Keskkonnainspektsioon teavitab käesoleva paragrahvi lõigetes 1 ja 3 sätestatud erandite rakendamise juhtumitest viivitamata Keskkonnaministeeriumi. Keskkonnaministeerium korraldab võimaluse korral kaadamise või tuhastamise eelneva kooskõlastamise nende riikide pädevate asutustega, keda kaadamine või tuhastamine mõjutab või võib mõjutada, või nende ning Rahvusvahelise Mereorganisatsiooni viivitamatu teavitamise juba aset leidnud kaadamisest või tuhastamisest.
+(6) Keskkonnaamet teavitab käesoleva paragrahvi lõigetes 1 ja 3 sätestatud erandite rakendamise juhtumitest viivitamata Keskkonnaministeeriumi. Keskkonnaministeerium korraldab võimaluse korral kaadamise või tuhastamise eelneva kooskõlastamise nende riikide pädevate asutustega, keda kaadamine või tuhastamine mõjutab või võib mõjutada, või nende ning Rahvusvahelise Mereorganisatsiooni viivitamatu teavitamise juba aset leidnud kaadamisest või tuhastamisest.
