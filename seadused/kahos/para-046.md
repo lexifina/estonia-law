@@ -1,3 +1,0 @@
-# § 46. Elektrituruseaduse muutmine
-
-Elektrituruseaduses tehakse järgmised muudatused:
