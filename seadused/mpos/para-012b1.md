@@ -14,6 +14,6 @@
 
 (4) Arvestust peetakse ettevõttesse toidu valmistamiseks toodud mahepõllumajanduslike toodete üle. Käesoleva paragrahvi lõike 2 ning lõike 3 punktide 1 ja 2 kohase teabe esitamise korral peetakse arvestust ka iga toidu ja selles kasutatud mahepõllumajanduslike koostisosade üle.
 
-(5) Toitlustusettevõttes mahepõllumajanduslike koostisosade toidus kasutamisest loobumise korral lõpetatakse viivitamata mahepõllumajandusele ja mahepõllumajanduslike koostisosade kasutamisele viitava teabe esitamine, sealhulgas mahepõllumajanduslike toodete kasutamisele viitava märgi kasutamine, ning teavitatakse sellest Veterinaar- ja Toiduametit.
+(5) Toitlustusettevõttes mahepõllumajanduslike koostisosade toidus kasutamisest loobumise korral lõpetatakse viivitamata mahepõllumajandusele ja mahepõllumajanduslike koostisosade kasutamisele viitava teabe esitamine, sealhulgas mahepõllumajanduslike toodete kasutamisele viitava märgi kasutamine, ning teavitatakse sellest Põllumajandus- ja Toiduametit.
 
 (6) Toitlustusettevõttes mahepõllumajandusliku toidu ja mahepõllumajanduslikke koostisosi sisaldava toidu valmistamise täpsemad nõuded ning toitlustusettevõttesse toodud mahepõllumajanduslike toodete ja mahepõllumajanduslike koostisosade toidus kasutamise kohta teabe esitamise ja arvestuse pidamise täpsemad nõuded kehtestab valdkonna eest vastutav minister määrusega.

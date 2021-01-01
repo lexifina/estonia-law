@@ -4,4 +4,4 @@
 
 (2) Tunnustatud ei pea olema nõukogu määruse (EÜ) nr 834/2007 artikli 28 lõikes 2 nimetatud isiku ettevõte juhul, kui ettevõttes tegeletakse üksnes müügipakendis toodete müügiga.
 
-(3) Tunnustamine käesoleva seaduse tähenduses on menetlus, mille käigus Põllumajandusamet või Veterinaar- ja Toiduamet hindab ettevõtte vastavust mahepõllumajanduse nõuetele.
+(3) Tunnustamine käesoleva seaduse tähenduses on menetlus, mille käigus Põllumajandus- ja Toiduamet hindab ettevõtte vastavust mahepõllumajanduse nõuetele.
