@@ -6,6 +6,6 @@
 
 - 2) jälgima, et õhusõiduki pardal on ettenähtud dokumendid ning sissekanded nendesse on tehtud vastavalt kehtestatud eeskirjadele;
 
-- 3) teatama kõigist õhusõiduki lennukõlblikkust ohustavatest asjaoludest Lennuametile.
+- 3) teatama kõigist õhusõiduki lennukõlblikkust ohustavatest asjaoludest Transpordiametile.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule vastutab õhusõiduki kapten julgestusotstarbelise läbiotsimise tulemuste kirjaliku fikseerimise ning andmete õigsuse eest.

@@ -32,6 +32,6 @@
 
 (7) Käesoleva paragrahvi lõike 5 punktides 2–4 nimetatud lennuohutust mõjutava terviseseisundi kahtluse korral toimetab politsei isiku lähima statsionaarse tervishoiuteenuse osutamise tegevusloaga tervishoiuteenuse osutaja juurde.
 
-(8) Lennuohutust mõjutava terviseseisundi meditsiinilise tuvastamise kulud tasub Lennuamet.
+(8) Lennuohutust mõjutava terviseseisundi meditsiinilise tuvastamise kulud tasub Transpordiamet.
 
 (9) Kui isikul on tuvastatud lennuohutust mõjutav terviseseisund, peab ta tuvastamiskulutused hüvitama.

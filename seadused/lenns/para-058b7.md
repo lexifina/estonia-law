@@ -8,7 +8,7 @@
 
 (4) Langevarjuhüpete korraldamiseks peab olema tegevusluba.
 
-(5) Tegevusloa taotluse vaatab läbi Lennuamet.
+(5) Tegevusloa taotluse vaatab läbi Transpordiamet.
 
 (6) Langevarjuhüppeid korraldada sooviv isik esitab tegevusloa taotluses lisaks majandustegevuse seadustiku üldosa seaduses sätestatule langevarjundustegevuse käsiraamatu.
 

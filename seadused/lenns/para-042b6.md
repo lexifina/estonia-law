@@ -1,6 +1,6 @@
 # § 42⁶. Operatiiv-teenistuslik lennutegevus
 
-(1) Riigiasutus, kelle tegevusvaldkond on reageerimiskohustuslik ja operatiiv-teenistuslik lennutegevus tsiviillennunduses, korraldab oma lennundustegevust vastavalt käesolevale seadusele ja lennundustegevuse protseduurireegleid sätestavatele käsiraamatutele, mis on eelnevalt kooskõlastatud Lennuametiga.
+(1) Riigiasutus, kelle tegevusvaldkond on reageerimiskohustuslik ja operatiiv-teenistuslik lennutegevus tsiviillennunduses, korraldab oma lennundustegevust vastavalt käesolevale seadusele ja lennundustegevuse protseduurireegleid sätestavatele käsiraamatutele, mis on eelnevalt kooskõlastatud Transpordiametiga.
 
 (2) Operatiiv-teenistuslikus eristaatuses lennule võib lennuliiklusteenindusüksus anda eelisõiguse teiste lendude suhtes, kui see ei mõjuta lennuohutust.
 

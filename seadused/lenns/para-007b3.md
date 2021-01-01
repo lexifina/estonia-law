@@ -2,7 +2,7 @@
 
 (1) Eesti õhuruumi tsiviil- ja riigikaitselistel lendudel kasutamise tagamiseks moodustab Vabariigi Valitsus Majandus- ja Kommunikatsiooniministeeriumi juures õhuruumi kasutamise korraldamise komisjoni.
 
-(2) Komisjoni kuuluvad Majandus- ja Kommunikatsiooniministeeriumi, Kaitseministeeriumi, Siseministeeriumi, kaitseväe ja Lennuameti esindajad. Komisjon võib oma ülesannete täitmisele kaasata ka teiste ametiasutuste esindajaid ning muid spetsialiste.
+(2) Komisjoni kuuluvad Majandus- ja Kommunikatsiooniministeeriumi, Kaitseministeeriumi, Siseministeeriumi, kaitseväe ja Transpordiameti esindajad. Komisjon võib oma ülesannete täitmisele kaasata ka teiste ametiasutuste esindajaid ning muid spetsialiste.
 
 (3) Komisjon jälgib õhuruumi kasutamise põhimõtete rakendamist Eestis ning teeb ettepanekud nende põhimõtete rakendamiseks.
 

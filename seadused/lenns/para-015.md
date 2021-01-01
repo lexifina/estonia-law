@@ -6,4 +6,4 @@
 
 (3) Mootoriga õhusõiduki keskkonnakõlblikkusele vastavust tunnistab sertifikaat, milles sisalduvad andmed õhusõiduki kohta, sertifitseerimise aluseks olevad normid ning mürataseme ja mootorite emissiooni arvulised näitajad.
 
-(4) Mootoriga õhusõiduki keskkonnakõlblikkussertifikaadi väljastab Lennuamet.
+(4) Mootoriga õhusõiduki keskkonnakõlblikkussertifikaadi väljastab Transpordiamet.

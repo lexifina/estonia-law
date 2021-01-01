@@ -1,6 +1,6 @@
 # § 60³. Ettekirjutus ja sunniraha määr
 
-(1) Lennuametil on õigus teha lennuohutust, lennundusjulgestust, lennundustegevust ning õhuruumi kasutamist reguleerivate õigusaktide nõuete täitmise tagamiseks ettekirjutus.
+(1) Transpordiametil on õigus teha lennuohutust, lennundusjulgestust, lennundustegevust ning õhuruumi kasutamist reguleerivate õigusaktide nõuete täitmise tagamiseks ettekirjutus.
 
 (2) Tarbijakaitse ja Tehnilise Järelevalve Ametil on oma pädevuse piires õigus teha lennuettevõtjale või lennujaama haldajale ettekirjutus käesoleva seaduse § 60¹ lõikes 6 nimetatud Euroopa Liidu määrustes sätestatud nõuete rikkumise lõpetamiseks või kohustuste täitmiseks. Ettekirjutust ei ole võimalik teha tarbija ja vedaja vahelise veolepingust tuleneva vaidluse lahendamiseks.
 

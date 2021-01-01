@@ -2,9 +2,9 @@
 
 (1) Lennundusjulgestusalase koolituse kava peab sisaldama julgestusalaste teadmiste ja oskuste omandamiseks vajalikke teemasid.
 
-(2) Koolituskava ja selles tehtavad muudatused peab heaks kiitma Lennuamet. Koolituskava peab uuendama lennundusjulgestusnõuete või julgestusmeetmeid kohaldava ettevõtja tegevuse muutumise korral või muudel asjakohastel juhtudel.
+(2) Koolituskava ja selles tehtavad muudatused peab heaks kiitma Transpordiamet. Koolituskava peab uuendama lennundusjulgestusnõuete või julgestusmeetmeid kohaldava ettevõtja tegevuse muutumise korral või muudel asjakohastel juhtudel.
 
-(3) Isik, kes taotleb koolituskava või selle muudatuste heakskiitmist, esitab Lennuametile koolituskava, milles tuleb kajastada vähemalt:
+(3) Isik, kes taotleb koolituskava või selle muudatuste heakskiitmist, esitab Transpordiametile koolituskava, milles tuleb kajastada vähemalt:
 
 - 1) koolituse pealkiri, teema või valdkond;
 
@@ -26,8 +26,8 @@
 
 - 10) tulemuste fikseerimise põhimõtted.
 
-(4) Lennuamet teeb koolituskava heakskiitmise või sellest keeldumise otsuse 30 päeva jooksul taotluse esitamisest arvates, või kui taotluses esineb puudusi, siis puuduste kõrvaldamisest arvates.
+(4) Transpordiamet teeb koolituskava heakskiitmise või sellest keeldumise otsuse 30 päeva jooksul taotluse esitamisest arvates, või kui taotluses esineb puudusi, siis puuduste kõrvaldamisest arvates.
 
-(5) Lennuameti tehtud heakskiitmise otsus kehtib tähtajatult.
+(5) Transpordiameti tehtud heakskiitmise otsus kehtib tähtajatult.
 
-(6) Lennuamet keeldub koolituskava heaks kiitmast, kui koolituskava ei sisalda teadmiste ja oskuste omandamiseks vajalikke teemasid.
+(6) Transpordiamet keeldub koolituskava heaks kiitmast, kui koolituskava ei sisalda teadmiste ja oskuste omandamiseks vajalikke teemasid.

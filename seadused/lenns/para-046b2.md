@@ -18,7 +18,7 @@
 
 (7) Päästeamet teostab tsiviillennunduses päästeseaduses sätestatud alusel ja korras pommiähvarduste ja -kahtluste korral otsimis- ja demineerimistöid ning tagab ohuolukordade tekkimisel teabevahetuse ja häireteeninduse.
 
-(8) Lisaks muudele käesolevas peatükis sätestatud ülesannetele täidab Lennuamet järgmisi lennundusjulgestusalaseid ülesandeid:
+(8) Lisaks muudele käesolevas peatükis sätestatud ülesannetele täidab Transpordiamet järgmisi lennundusjulgestusalaseid ülesandeid:
 
 - 1) juhendab isikuid julgestuskäsiraamatute ning lennundusjulgestusalaste menetluste ja meetmete väljatöötamisel;
 

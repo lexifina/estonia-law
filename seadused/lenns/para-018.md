@@ -6,7 +6,7 @@
 
 - 2) õhusõidukil on Eestis väljaantud lennuluba, lennukõlblikkussertifikaat või mõne teise riigi pädeva asutuse väljaantud ja Eestis tunnustatud lennukõlblikkussertifikaat;
 
-- 3) õhusõiduki tüüp on sertifitseeritud Eestis tunnustatud lennukõlblikkusnõuete alusel või Lennuameti poolt tunnustatud.
+- 3) õhusõiduki tüüp on sertifitseeritud Eestis tunnustatud lennukõlblikkusnõuete alusel või Transpordiameti poolt tunnustatud.
 
 (2) Õhusõiduk, millel puudub kehtiv lennukõlblikkussertifikaat või lennuluba, kantakse õhusõidukite registrisse ajutiselt kuni kolmeks kuuks, kuni käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud nõuded on täidetud.
 

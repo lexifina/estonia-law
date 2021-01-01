@@ -1,6 +1,6 @@
 # § 8. EASA õhusõiduki tootja- ja hooldusorganisatsioon ning selle sertifikaat
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008 artikli 4 lõikes 1 nimetatud Euroopa Lennundusohutusameti (European Aviation Safety Agency – EASA) pädevusse kuuluva õhusõiduki (edaspidi EASA õhusõiduk) tootja- või hooldusorganisatsioon on EASA õhusõiduki või selle komponendi valmistamiseks või hooldamiseks sertifitseeritud organisatsioon, millel on Lennuameti välja antud sertifikaadiga lubatud tööde tegemiseks vajalikud talitused, seadmed, rajatised, varustus ning piisavate teadmiste, oskuste ja kogemustega personal ja kvaliteedisüsteem.
+(1) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008 artikli 4 lõikes 1 nimetatud Euroopa Lennundusohutusameti (European Aviation Safety Agency – EASA) pädevusse kuuluva õhusõiduki (edaspidi EASA õhusõiduk) tootja- või hooldusorganisatsioon on EASA õhusõiduki või selle komponendi valmistamiseks või hooldamiseks sertifitseeritud organisatsioon, millel on Transpordiameti välja antud sertifikaadiga lubatud tööde tegemiseks vajalikud talitused, seadmed, rajatised, varustus ning piisavate teadmiste, oskuste ja kogemustega personal ja kvaliteedisüsteem.
 
 (2) EASA õhusõiduki tootja- või hooldusorganisatsiooni sertifikaadi väljaandmise, muutmise, peatamise ja kehtetuks tunnistamise korra kehtestab valdkonna eest vastutav minister.
 

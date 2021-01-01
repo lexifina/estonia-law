@@ -4,9 +4,9 @@
 
 (2) Rahvusvahelises lennuliikluses osaleva lennumeeskonna liikme ja rahvusvahelist lennuliiklusteenust osutava lennujuhi ning lennujuhi õpilase lennunduse erialakeele oskustase inglise keeles peab vastama vähemalt 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisas 1 sätestatud keeleoskusskaala 4. tasemele.
 
-(3) Lennunduse erialakeele oskustaseme määramiseks kasutatavad testid peavad olema Lennuametiga kooskõlastatud.
+(3) Lennunduse erialakeele oskustaseme määramiseks kasutatavad testid peavad olema Transpordiametiga kooskõlastatud.
 
-(4) Lennuamet tunnustab Rahvusvahelise Tsiviillennunduse Organisatsiooni liikmesriigi lennundusvõimu järelevalve all sooritatud erialakeele oskustaseme testi tulemusi.
+(4) Transpordiamet tunnustab Rahvusvahelise Tsiviillennunduse Organisatsiooni liikmesriigi lennundusvõimu järelevalve all sooritatud erialakeele oskustaseme testi tulemusi.
 
 (5) Keeleoskusskaala 4. taseme tõendamiseks sooritatud tasemetesti läbinule kehtib erialakeele oskustase kolm aastat.
 

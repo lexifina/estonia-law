@@ -2,9 +2,9 @@
 
 (1) Lennumeteoroloogiateenus on õhusõiduki käitaja, lennumeeskonnaliikme, lennuliiklusteenindusüksuse, lennuotsingu ja lennupäästeteenistuse, lennuvälja ja kopteriväljaku ning teiste lennundustegevusega seotud isikute varustamine lennumeteoroloogiateabega, mis on vajalik nende ülesannete täitmiseks.
 
-(2) Lennuamet on riiklik lennumeteoroloogia ametkond, kes korraldab lennumeteoroloogiateenuse osutamist.
+(2) Transpordiamet on riiklik lennumeteoroloogia ametkond, kes korraldab lennumeteoroloogiateenuse osutamist.
 
-(3) Lennumeteoroloogiateenuse osutaja peab kooskõlastama lennumeteoroloogiateenuse liigid ja mahud ning lennumeteoroloogiateenuse osutajate vahelised infovahetuse protseduurid Lennuametiga.
+(3) Lennumeteoroloogiateenuse osutaja peab kooskõlastama lennumeteoroloogiateenuse liigid ja mahud ning lennumeteoroloogiateenuse osutajate vahelised infovahetuse protseduurid Transpordiametiga.
 
 (4) Lennumeteoroloogiateenust võivad osutada:
 

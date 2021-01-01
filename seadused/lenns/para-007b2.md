@@ -1,6 +1,6 @@
 # § 7². Eesti õhuruumi kasutamine riigikaitseks ja kaitselennundus
 
-(1) Eesti õhuruumi kasutamist riigikaitselistel eesmärkidel korraldab kaitsevägi koostöös Lennuametiga. Lennuliikluse teenindamise riigikaitselistel lendudel ja nendeks harjutamisel tagab kaitsevägi koostöös sertifitseeritud lennuliiklusteenistust omavate ettevõtjatega.
+(1) Eesti õhuruumi kasutamist riigikaitselistel eesmärkidel korraldab kaitsevägi koostöös Transpordiametiga. Lennuliikluse teenindamise riigikaitselistel lendudel ja nendeks harjutamisel tagab kaitsevägi koostöös sertifitseeritud lennuliiklusteenistust omavate ettevõtjatega.
 
 (2) Eesti õhuruumi kasutamise korra Eesti õhuruumi puutumatuse tagamisel ja kaitsmisel ning selleks valmistumisel, samuti tsiviillennunduse ja kaitselennunduse koostöö korra Eesti õhuruumi kasutamisel kehtestab Vabariigi Valitsus.
 
