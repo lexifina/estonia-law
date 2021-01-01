@@ -2,7 +2,7 @@
 
 (1) Söödajärelevalve tasu (edaspidi järelevalvetasu) on teatamis- või loakohustusega ja selle kohustuse täitnud ettevõtja ettevõtte, sööda, sööda käitlemise ja söötmise nõuetekohasuse ametliku kontrolli ja muude ametlike toimingute (edaspidi söödajärelevalve toiming) tegemise eest käesoleva seaduse alusel kehtestatud määras tasutav summa.
 
-(2) Järelevalvetasu laekub Rahandusministeeriumi riigikassa kontsernikonto koosseisus olevale Veterinaar- ja Toiduameti arvelduskontole.
+(2) Järelevalvetasu laekub Rahandusministeeriumi riigikassa kontsernikonto koosseisus olevale Põllumajandus- ja Toiduameti arvelduskontole.
 
 (3) Järelevalvetasu makstakse söödajärelevalve toimingu tegemise eest, välja arvatud veterinaarkorralduse seaduse §-s 4 nimetatud sööda järelevalvetoimingu tegemise eest.
 

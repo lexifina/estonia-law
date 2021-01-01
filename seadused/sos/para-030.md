@@ -4,6 +4,6 @@
 
 (2) Ametliku kontrolli või muude ametlike toimingute käigus söödast proovide võtmise korra kehtestab valdkonna eest vastutav minister.
 
-(3) Söödapartiid, millest on ametliku kontrolli või muude ametlike toimingute käigus võetud proov, on lubatud kasutada või üle anda pärast Veterinaar- ja Toiduametilt sellekohase loa saamist.
+(3) Söödapartiid, millest on ametliku kontrolli või muude ametlike toimingute käigus võetud proov, on lubatud kasutada või üle anda pärast Põllumajandus- ja Toiduametilt sellekohase loa saamist.
 
 (4) Sööda käitleja võib esitada taotluse, et lisaks käesoleva paragrahvi lõikes 1 nimetatud proovile võetakse käitleja kulul samadel tingimustel lisaproov, mis jääb tema käsutusse.
