@@ -1,6 +1,6 @@
 # § 28. Kandidaaditeenistuse lõppemine
 
-(1) Kandidaaditeenistuse lõpetab valdkonna eest vastutav minister Notarite Koja ettepanekul.
+(1) Kandidaaditeenistuse lõpetab Notarite Koda.
 
 (2) Kandidaaditeenistus lõpetatakse järgmistel alustel:
 
@@ -8,11 +8,13 @@
 
 - 1¹) notarikandidaadi ja Notarite Koja kokkuleppel;
 
+- 1²) kui notarikandidaat jätab mõjuva põhjuseta käesoleva seaduse § 12¹ lõikes 4 nimetatud vestlusele kahel korral ilmumata või ei soorita vestlust teisel katsel;
+
 - 2) seoses notarikandidaadi tunnistamisega sobimatuks notarina töötamiseks;
 
-- 3) kui notarikandidaat pärast notarieksami sooritamist mõjuva põhjuseta ei taotle konkursi alusel täidetavat notari ametikohta;
+- 3) kui notarikandidaat ei osale notari ametikoha täitmise eksamil pärast ametikoha täitmise konkursil osalemise soovi avaldamist;
 
-- 3¹) kümne aasta möödumisel kandidaaditeenistuse peatumisest;
+- 3¹) [Kehtetu]
 
 - 4) kui notarikandidaadile on määratud distsiplinaarkaristuseks kandidaaditeenistuse lõpetamine.
 
