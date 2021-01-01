@@ -1,6 +1,6 @@
 # § 93¹. Laevapereta prahitud laeva registreerimine ja laevapereta prahitud laeva ajutine liputunnistus
 
-(1) Kui registripidaja nõuab prahtijalt käesoleva seaduse § 92 lõike 1² alusel § 36 lõikes 2 nimetatud vorminõuetele vastavate dokumentide esitamist ning prahtijal puudub võimalus need kohe esitada, võib Veeteede Amet § 92 lõikes 1 nimetatud avalduse alusel registreerida laeva esimeses laevapereta prahitud laevade registris või § 92 lõikes 1¹ nimetatud avalduse alusel registreerida laeva teises laevapereta prahitud laevade registris ning väljastada laevale laevapereta prahitud laeva ajutise liputunnistuse kehtivusajaga kolm kuud.
+(1) Kui registripidaja nõuab prahtijalt käesoleva seaduse § 92 lõike 1² alusel § 36 lõikes 2 nimetatud vorminõuetele vastavate dokumentide esitamist ning prahtijal puudub võimalus need kohe esitada, võib Transpordiamet § 92 lõikes 1 nimetatud avalduse alusel registreerida laeva esimeses laevapereta prahitud laevade registris või § 92 lõikes 1¹ nimetatud avalduse alusel registreerida laeva teises laevapereta prahitud laevade registris ning väljastada laevale laevapereta prahitud laeva ajutise liputunnistuse kehtivusajaga kolm kuud.
 
 (2) Laevapereta prahitud laeva ajutine liputunnistus kehtib käesoleva paragrahvi lõikes 1 nimetatud kehtivusaja lõpuni või kuni laevapereta prahitud laeva liputunnistuse väljastamiseni, kui see väljastatakse enne laevapereta prahitud laeva ajutise liputunnistuse kehtivusaja lõppu.
 

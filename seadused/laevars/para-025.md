@@ -10,6 +10,6 @@
 
 (5) Laeva nimi kantakse laevale valdkonna eest vastutava ministri kinnitatud korras.
 
-(6) Eestis registreeritud laevanimede nimekirja peab Veeteede Amet. Laeva omanik või prahtija kooskõlastab Veeteede Ametiga laevale antava või muudetava nime. Veeteede Amet ei kooskõlasta laeva nime, mis ei vasta käesoleva paragrahvi lõikes 1 nimetatud tingimustele.
+(6) Eestis registreeritud laevanimede nimekirja peab Transpordiamet. Laeva omanik või prahtija kooskõlastab Transpordiametiga laevale antava või muudetava nime. Transpordiamet ei kooskõlasta laeva nime, mis ei vasta käesoleva paragrahvi lõikes 1 nimetatud tingimustele.
 
-(7) Laeva omanik või prahtija võib esitada Veeteede Ametile avalduse laeva nime enda nimel hoidmiseks, kui ta soovib laeva selle nimega Eesti laevaregistris registreerida. Laeva nimi tuleb enne kooskõlastada Veeteede Ametiga. Laeva nime hoitakse laeva omaniku või prahtija nimel kolm aastat nime kooskõlastamise päevast arvates. Veeteede Amet väljastab sellekohase tunnistuse. Enne laeva nime hoidmise ja sellekohase tunnistuse väljastamise avalduse esitamist peab laeva omanik või prahtija tasuma Veeteede Ametile 250 eurot.
+(7) Laeva omanik või prahtija võib esitada Transpordiametile avalduse laeva nime enda nimel hoidmiseks, kui ta soovib laeva selle nimega Eesti laevaregistris registreerida. Laeva nimi tuleb enne kooskõlastada Transpordiametiga. Laeva nime hoitakse laeva omaniku või prahtija nimel kolm aastat nime kooskõlastamise päevast arvates. Transpordiamet väljastab sellekohase tunnistuse. Enne laeva nime hoidmise ja sellekohase tunnistuse väljastamise avalduse esitamist peab laeva omanik või prahtija tasuma Transpordiametile 250 eurot.

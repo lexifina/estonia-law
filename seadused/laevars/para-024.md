@@ -2,7 +2,7 @@
 
 (1) Laev, millele ei laiene käesoleva seaduse §-st 1 või 2 tulenev õigus, võib kanda Eesti riigilippu välislepingu alusel.
 
-(2) Vähemalt 12-meetrise üldpikkusega merelaev võib laeva prahtija taotlusel Veeteede Ameti väljastatud laevapereta prahitud laeva liputunnistuse alusel kanda Eesti riigilippu, kui:
+(2) Vähemalt 12-meetrise üldpikkusega merelaev võib laeva prahtija taotlusel Transpordiameti väljastatud laevapereta prahitud laeva liputunnistuse alusel kanda Eesti riigilippu, kui:
 
 - 1) laeva prahtija kuulub käesoleva seaduse § 1 lõikes 1 või § 2 lõigetes 1‒2² loetletud isikute ringi;
 

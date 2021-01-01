@@ -4,7 +4,7 @@
 
 (2) Vastutav isik vastab käesoleva paragrahvi lõikes 1 nimetatud tingimustele, kui:
 
-- 1) tal on Veeteede Ameti väljastatud kehtiv meresõiduohutuse seaduse § 6 lõikes 1² nimetatud vastavuse tunnistus (DOC) või
+- 1) tal on Transpordiameti väljastatud kehtiv meresõiduohutuse seaduse § 6 lõikes 1² nimetatud vastavuse tunnistus (DOC) või
 
 - 2) ta esitab enda kirjaliku kinnituse tingimustele vastavuse kohta, kui käesoleva lõike punktis 1 nimetatud tunnistuse olemasolu ei ole 1974. aasta rahvusvahelise konventsiooni inimelude ohutusest merel kohaselt nõutav.
 
@@ -28,4 +28,4 @@
 
 (7) Vastutava isiku määramist tõendatakse notariaalselt kinnitatud volikirjaga. Käesoleva seaduse tähenduses loetakse digitaalallkirjastatud volikiri võrdseks notariaalselt kinnitatud volikirjaga.
 
-(8) Veeteede Ameti väljastatud teade loetakse käesoleva seaduse §-des 1 ja 2 nimetatud isikule kättetoimetatuks, kui see on edastatud vastutavale isikule.
+(8) Transpordiameti väljastatud teade loetakse käesoleva seaduse §-des 1 ja 2 nimetatud isikule kättetoimetatuks, kui see on edastatud vastutavale isikule.

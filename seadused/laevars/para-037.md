@@ -4,4 +4,4 @@
 
 (2) Laevakinnistusraamatu pidamisel asub kinnistusregistri asemele laevakinnistusregister, kinnistuspäeviku asemele laevakinnistuspäevik ja kinnistustoimiku asemele laevatoimik.
 
-(3) Elektroonilise laevakinnistusraamatu pidamisel on Veeteede Ametil samasugused õigused ja kohustused kui riigi maakatastri pidajal.
+(3) Elektroonilise laevakinnistusraamatu pidamisel on Transpordiametil samasugused õigused ja kohustused kui riigi maakatastri pidajal.

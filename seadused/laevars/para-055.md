@@ -10,7 +10,7 @@
 
 (5) Kui merelaev on kaotanud õiguse kanda Eesti riigilippu, kuid käesoleva paragrahvi lõikes 4 nimetatud nõusolekut ei ole saadud, tuleb laevaregistrisse teha märge, mille järgi see laev on kaotanud õiguse kanda Eesti riigilippu. Märge on võrdne laeva kustutamisega laevakinnistusraamatust, välja arvatud osas, mis puudutab piiratud asjaõigusi.
 
-(6) Kui laevakinnistusraamatusse ei ole 30 aasta jooksul laeva kohta tehtud ühtegi kannet ja pärast Veeteede Ameti seisukoha ärakuulamist võib eeldada, et laeva ei ole enam olemas või teda ei kasutata enam laevana, kustutab kohus laeva laevakinnistusraamatust juhul, kui laev ei ole koormatud piiratud asjaõigusega.
+(6) Kui laevakinnistusraamatusse ei ole 30 aasta jooksul laeva kohta tehtud ühtegi kannet ja pärast Transpordiameti seisukoha ärakuulamist võib eeldada, et laeva ei ole enam olemas või teda ei kasutata enam laevana, kustutab kohus laeva laevakinnistusraamatust juhul, kui laev ei ole koormatud piiratud asjaõigusega.
 
 (7) Laeva kustutamiseks laevakinnistusraamatust peab omanik esitama:
 

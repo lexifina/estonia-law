@@ -6,7 +6,7 @@
 
 (3) Kui käesoleva seaduse § 20 lõike 1 järgi on lubatud merelaeval kanda mõne muu riigi lippu, tuleb laevakinnistusraamatusse kanda märge, et laeval ei ole selle loa kehtivuse jooksul lubatud kanda Eesti riigilippu. Loa kehtetuks tunnistamisel tuleb märkida, et laeval on taas lubatud kanda Eesti riigilippu.
 
-(4) Ehitatava laeva puhul tuleb laevakinnistusraamatusse kanda viide käesoleva seaduse § 44 lõikes 2 nimetatud ja Veeteede Ameti poolt vastavalt käesoleva seaduse § 32 lõikele 4 väljastatud dokumendile.
+(4) Ehitatava laeva puhul tuleb laevakinnistusraamatusse kanda viide käesoleva seaduse § 44 lõikes 2 nimetatud ja Transpordiameti poolt vastavalt käesoleva seaduse § 32 lõikele 4 väljastatud dokumendile.
 
 (5) Laevakinnistusraamatusse kantakse isiku nimi koos Eesti isikukoodiga, selle puudumisel kantakse välismaine isikukood või seda asendav muu tunnus ning sünniaeg (päev, kuu, aasta). Juriidilise isiku nimi kantakse laevakinnistusraamatusse koos registrikoodi või registreerimisnumbriga, kui isik kuulub registrisse kandmisele.
 
