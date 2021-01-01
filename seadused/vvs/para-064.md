@@ -4,8 +4,6 @@
 
 (2) Maaeluministeeriumi valitsemisalas on järgmised ametid:
 
-- 1) Põllumajandusamet;
+- 1) Põllumajandus- ja Toiduamet;
 
-- 2) Põllumajanduse Registrite ja Informatsiooni Amet;
-
-- 3) Veterinaar- ja Toiduamet.
+- 2) Põllumajanduse Registrite ja Informatsiooni Amet.

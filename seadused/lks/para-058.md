@@ -16,7 +16,7 @@
 
 (2²) Käesoleva paragrahvi lõike 2¹ punktis 1 nimetatud juhtudel tohib looma loodusest loata eemaldada ametiülesandeid täitev isik. Kui looma loodusest eemaldamise viis erineb jahiseadusega lubatud viisidest, annab selleks nõusoleku Keskkonnaamet.
 
-(2³) Jahiulukite tehiskeskkonda viimine kooskõlastatakse Veterinaar- ja Toiduametiga.
+(2³) Jahiulukite tehiskeskkonda viimine kooskõlastatakse Põllumajandus- ja Toiduametiga.
 
 (2⁴) Käesoleva paragrahvi lõike 2¹ punktides 3 ja 4 nimetatud eesmärkidel tohib jahiuluki loodusest eemaldada, kui jahiulukite tehiskeskkonnas hoidmise koht on Keskkonnaametis registreeritud.
 

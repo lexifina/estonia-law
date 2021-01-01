@@ -2,7 +2,7 @@
 
 (1) Eraomandis oleval veekogul, mis ei ole määratud avalikult kasutatavaks, võib kala püüda, arvestades käesoleva seaduse § 9 lõike 1 ja § 11 lõigete 1–3 ja 5 alusel püügivahendite, püügiaja ja püüda lubatud kalaliikide kohta kehtestatud piiranguid ning järgides keskkonnaseadustiku üldosa seaduse § 37 lõikes 7 sätestatut.
 
-(2) Kalapüügiks kutselise kalapüügi vahendiga eraomandis oleval veekogul, mis ei ole määratud avalikult kasutatavaks, peab veekogu omanik taotlema kutselise kalapüügi luba, mille annab Veterinaar- ja Toiduamet tasuta kuni üheks kalendriaastaks käesoleva seaduse §-s 42 sätestatud kutselise kalapüügiloa andmise tingimusi arvestamata.
+(2) Kalapüügiks kutselise kalapüügi vahendiga eraomandis oleval veekogul, mis ei ole määratud avalikult kasutatavaks, peab veekogu omanik taotlema kutselise kalapüügi luba, mille annab Põllumajandus- ja Toiduamet tasuta kuni üheks kalendriaastaks käesoleva seaduse §-s 42 sätestatud kutselise kalapüügiloa andmise tingimusi arvestamata.
 
 (3) Mitme kinnisasja piires asuval eraomandis oleval veekogul, mis ei ole määratud avalikult kasutatavaks, korraldavad nende kinnisasjade omanikud kalapüüki kokkuleppel.
 

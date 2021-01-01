@@ -1,6 +1,6 @@
 # § 28³. Teatamiskohustus
 
-(1) Geneetiliselt muundatud põllukultuuri kasvatamiseks, ladustamiseks ja veoks esitab käitleja Põllumajandusametile majandustegevusteate.
+(1) Geneetiliselt muundatud põllukultuuri kasvatamiseks, ladustamiseks ja veoks esitab käitleja Põllumajandus- ja Toiduametile majandustegevusteate.
 
 (2) Lisaks majandustegevuse seadustiku üldosa seaduses sätestatule märgib käitleja majandustegevusteates järgmised andmed:
 
