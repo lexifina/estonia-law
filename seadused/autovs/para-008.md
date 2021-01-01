@@ -24,7 +24,7 @@
 
 - 2) välisriigis toime pandud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 1 punktis b nimetatud raske õigusrikkumise eest.
 
-(5) Käesoleva paragrahvi lõikes 4 sätestatud alusel teeb otsuse Majandus- ja Kommunikatsiooniministeerium või tema volitusel Maanteeamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
+(5) Käesoleva paragrahvi lõikes 4 sätestatud alusel teeb otsuse Majandus- ja Kommunikatsiooniministeerium või tema volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
 
 (6) Veokorraldusjuhi hea maine nõudele vastavuse hindamisel võetakse arvesse käesoleva paragrahvi lõikes 3 või 4 nimetatud õigusrikkumise karistusandmeid, mis ei ole karistusregistri seaduse kohaselt sellest registrist kustutatud, või asjaolu, et nimetatud rikkumise toimepanemisel välisriigis ei ole välisriigis tehtud otsuse jõustumisest möödunud karistusregistri seaduse §-s 24 sätestatud karistusandmete kustutamise tähtaeg.
 

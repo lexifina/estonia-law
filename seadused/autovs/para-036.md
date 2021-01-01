@@ -34,7 +34,7 @@
 
 - 11) mida kasutab põllumajandus-, aiandus-, metsandus-, loomakasvatus- või kalandusettevõtja kaubaveoks oma äritegevuses kuni 50 kilomeetri raadiuses ettevõtte asukohast, tingimusel et sõidukijuhtimine ei ole juhi põhitegevusala.
 
-(5) Autojuhil peab olema ameti- või täienduskoolituse läbimist tõendav Maanteeameti antud pädevustunnistus või Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni pädeva asutuse tunnustatud sellekohane dokument või vastav kirje juhiloal. Käesolevat lõiget ei kohaldata autojuhile, kes töötab sellise välisriigi vedaja juures, kes ei ole Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni vedaja.
+(5) Autojuhil peab olema ameti- või täienduskoolituse läbimist tõendav Transpordiameti antud pädevustunnistus või Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni pädeva asutuse tunnustatud sellekohane dokument või vastav kirje juhiloal. Käesolevat lõiget ei kohaldata autojuhile, kes töötab sellise välisriigi vedaja juures, kes ei ole Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni vedaja.
 
 (6) Autojuhi ameti- või täienduskoolituse läbimist tõendatakse liiklusregistri andmete, käesoleva paragrahvi lõikes 5 nimetatud dokumendi või Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1072/2009 artiklis 5 nimetatud juhitunnistuse alusel.
 

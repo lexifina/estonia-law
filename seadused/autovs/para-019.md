@@ -40,4 +40,4 @@
 
 - 2) autojuht, kellele juhitunnistus taotleti, ei vasta enam vähemalt ühele käesoleva seaduse § 10 lõikes 2 sätestatud nõudele.
 
-(10) Käesoleva paragrahvi lõigetes 1–9 sätestatud alustel teeb otsuse Majandus- ja Kommunikatsiooniministeerium või tema volitusel Maanteeamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
+(10) Käesoleva paragrahvi lõigetes 1–9 sätestatud alustel teeb otsuse Majandus- ja Kommunikatsiooniministeerium või tema volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.

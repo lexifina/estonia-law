@@ -1,6 +1,6 @@
 # § 38. Ameti- ja täienduskoolituse läbimist tõendava dokumendi andmine, andmisest keeldumine ja kehtetuks tunnistamine
 
-(1) Pädevustunnistuse annab või vastava kirje kannab juhiloale Maanteeamet.
+(1) Pädevustunnistuse annab või vastava kirje kannab juhiloale Transpordiamet.
 
 (2) Pädevustunnistuse või juhiloal oleva vastava kirje kehtivusaeg on viis aastat kuupäevast, millal isik on:
 
