@@ -4,7 +4,7 @@ Majandus- ja Kommunikatsiooniministeerium kavandab ja viib ellu merenduse arengu
 
 (1) [Kehtetu]
 
-(2) Veeteede Ameti pädevusse kuulub:
+(2) Transpordiameti pädevusse kuulub:
 
 - 1) [Kehtetu]
 
