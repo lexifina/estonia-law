@@ -20,7 +20,9 @@
 
 - 3) kellele on Kaitseliidu seaduse alusel väljastatud relvaluba tulirelvale, millele sobib kinnitamiseks piiratud käibega padrunisalv;
 
-- 4) kellele on käesoleva seaduse § 66 lõike 1 punkti 1, 1¹, 2, 4 või 5 või § 83³³ alusel väljastatud tegevusluba.
+- 4) kellele on käesoleva seaduse § 66 lõike 1 punkti 1, 1¹, 2, 4 või 5 või § 83³³ alusel väljastatud tegevusluba;
+
+- 5) kes on riigikaitses osalev isik ja kelle relvaloale kantud relva andmetele on tehtud märge piiratud käibega padrunisalve soetamise, omamise ja valdamise õiguse kohta.
 
 (8) Piiratud käibega padrunisalveks ei peeta padrunisalve, mis on ette nähtud relvadele, mida hakati tootma enne 1946. aastat, ja mis ei sobi kinnitamiseks relvatüübile, mida hakati tootma pärast 1945. aastat.
 

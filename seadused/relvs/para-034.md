@@ -26,6 +26,14 @@
 
 - 3) laskespordiklubi kinnitusel on piiratud käibega padrunisalvega sporditulirelv vajalik tema harrastatava laskespordiala jaoks.
 
+(1⁵) Riigikaitses osalev isik, kes taotleb relvaluba ning soovib soetada, omada ja vallata käesoleva seaduse § 28 lõike 1 punktides 1–3 sätestatud otstarbega relval piiratud käibega padrunisalve, peab lisaks käesoleva paragrahvi lõikes 1 nimetatule esitama Politsei- ja Piirivalveametile:
+
+- 1) Kaitseväe ametitõendi või Kaitseliidu liikmetõendi;
+
+- 2) esindusorganisatsiooni kinnituse organisatsiooni liikmeks olemise kohta;
+
+- 3) Kaitseväe tõendi, mis tõendab isiku määramist sõjaaja ametikohale.
+
 (2) Füüsilise isiku relvaluba annab selle omajale õiguse käidelda relvaloale kantud relva või sama liiki relva ja selle laskemoona ning helisummutit ja lasersihikut käesoleva seaduse ning selle alusel kehtestatud õigusaktidega sätestatud tingimustel ja korras. Relvaluba, millele on kantud vaid relva liik, annab selle omajale õiguse soetada relva kasutusse andmise üleandmise-vastuvõtmise akti alusel kasutusse võetud relva laskemoona.
 
 (2¹) Füüsilise isiku relvaloale kantakse:
@@ -39,6 +47,8 @@
 - 4) isikule lubatud relva liik, lähtudes käesoleva seaduse § 11 punktis 1–4 või 8 ja § 12 lõikes 1 sätestatust;
 
 - 5) relva või tulirelva olulise osa hoiukoht.
+
+(2²) Riigikaitses osaleva isiku relvaloale kantud relva andmetele tehakse märge piiratud käibega padrunisalve soetamise, omamise ja valdamise õiguse kohta.
 
 (3) Füüsilisele isikule kuuluva relva kohta võidakse väljastada mitu relvaluba. Relvaluba, mis on väljastatud füüsilisele isikule, kes ei ole relva omanik, nimetatakse paralleelrelvaloaks.
 

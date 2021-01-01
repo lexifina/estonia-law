@@ -66,7 +66,11 @@
 
 - 9²) isik, kellele on väljastatud relvaluba käesoleva seaduse § 28 lõike 1 punkti 2 alusel, ei vasta enam § 34 lõikes 1² sätestatud tingimusele;
 
-- 9³) isik, kellele on väljastatud relvaluba käesoleva seaduse § 28 lõike 1 punkti 2¹ alusel, ei vasta enam § 34 lõikes 1² või 1³ sätestatud tingimustele.
+- 9³) isik, kellele on väljastatud relvaluba käesoleva seaduse § 28 lõike 1 punkti 2¹ alusel, ei vasta enam § 34 lõikes 1² või 1³ sätestatud tingimustele;
+
+- 9⁴) riigikaitses osalev isik, kelle relvaloale kantud relva andmetele ei ole tehtud märget piiratud käibega padrunisalve soetamise, omamise ja valdamise õiguse kohta, valdab piiratud käibega padrunisalve;
+
+- 9⁵) riigikaitses osalev isik, kelle relvaloale kantud relva andmetele on tehtud märge piiratud käibega padrunisalve soetamise, omamise ja valdamise õiguse kohta, ei vasta enam käesoleva seaduse § 34 lõikes 1⁵ sätestatud tingimustele.
 
 - 10) [Kehtetu]
 
