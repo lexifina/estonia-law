@@ -34,7 +34,7 @@
 
 - 1) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
-- 2) Maanteeamet teede ehituse valdkonnas ja liiklusohutuse auditi tegevusalal;
+- 2) Transpordiamet teede ehituse valdkonnas ja liiklusohutuse auditi tegevusalal;
 
 - 3) Päästeamet käesoleva paragrahvi lõike 2 punktides 9 ja 10 nimetatud tegevusaladel.
 

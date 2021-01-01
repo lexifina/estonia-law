@@ -10,7 +10,7 @@
 
 (5) Avalikult kasutatav tee on riigitee, kohalik tee ja avalikuks kasutamiseks määratud eratee. Avalikult kasutatavat teed võib kasutada igaüks õigusaktides sätestatud piiranguid järgides.
 
-(6) Riigitee on riigile kuuluv tee, mille osas omaniku ülesandeid täidab Maanteeamet.
+(6) Riigitee on riigile kuuluv tee, mille osas omaniku ülesandeid täidab Transpordiamet.
 
 (7) Kohalik tee on tee, mille osas omaniku ülesandeid täidab kohaliku omavalitsuse üksus. Kohalik tee võib olla avalikuks kasutamiseks määratud eratee, kohaliku omavalitsuse üksusele kuuluv tee või kohaliku omavalitsuse volikogu otsuse kohaselt kohaliku omavalitsuse hallatav kohaliku liikluse korraldamiseks vajalik muu tee.
 
