@@ -6,12 +6,12 @@
 
 - 1) Tööinspektsioon;
 
-- 2) Keskkonnainspektsioon;
+- 2) Keskkonnaamet;
 
 - 3) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
 - 4) Terviseamet;
 
-- 5) Veterinaar- ja Toiduamet.
+- 5) Põllumajandus- ja Toiduamet.
 
 - 6) [Kehtetu]
