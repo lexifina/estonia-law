@@ -22,6 +22,8 @@
 
 - 2) maksu kinnipidajal on välisriigi maksuhalduri tõend, et väljamakse saaja on selle tulu osas välisriigis maksukohustuslane.
 
+(3²) Mitteresident, kes on andnud oma töötajad rendile Eesti kasutajaettevõtjale (§ 29 lõige 1³), on kohustatud kinni pidama tulumaksu Eestis töö tegemise eest makstavalt töötasult (§ 13 lõiked 1 ja 1¹).
+
 (4) Tulumaksu kinnipidaja on kohustatud kandma kinnipeetud tulumaksu üle Maksu- ja Tolliameti pangakontole hiljemalt väljamakse tegemise kuule järgneva kuu 10. kuupäevaks.
 
 (5) Tulumaksu kinnipidaja on kohustatud esitama lõikes 4 nimetatud tähtpäevaks Maksu- ja Tolliametile maksudeklaratsiooni. Eesti resident ja riigi- või kohaliku omavalitsuse üksuse asutus esitab deklaratsiooni elektrooniliselt, kui sellel näidatakse rohkem kui viis väljamakse saajat. Deklaratsiooni vormi ja täitmise korra kehtestab valdkonna eest vastutav minister määrusega. Deklaratsioonis näidatud residendist füüsilisele isikule tehtud väljamakselt kalendriaasta jooksul kinni peetud tulumaksu summat ei vähendata pärast kalendriaastale järgneva aasta 15. veebruari. Tulumaksu kinnipidaja esitab käesoleva lõike esimeses lauses nimetatud maksudeklaratsiooni töölepingu alusel töötavate töötajate või teenistussuhtes olevate ametnike kohta, kelle töötamine ei ole töötamise registri andmetel peatatud.

@@ -1,6 +1,6 @@
 # § 13. Palgatulu
 
-(1) Tulumaksuga maksustatakse kõik rahalised tasud, mida makstakse töötajale või ametnikule, sealhulgas palk, lisatasu, juurdemakse, puhkusetasu, töölepingu ülesütlemisel või teenistusest vabastamisel ettenähtud hüvitis, kohtu või töövaidluskomisjoni väljamõistetud hüvitis või viivis, haigushüvitis ning riigieelarvest hüvitatav puhkusetasu. Seoses tööõnnetuse või kutsehaigusega makstav hüvitis maksustatakse tulumaksuga juhul, kui seda ei maksta kindlustushüvitisena. Ametnik käesoleva seaduse tähenduses on ka avaliku teenistuse seaduse § 2 lõikes 3 nimetatud isik. Tööandja makstud tasuna käsitatakse ka Eestisse lähetatud töötajate töötingimuste seaduse § 5² alusel tööandjalt teenuse tellinud isiku makstud tasu.
+(1) Tulumaksuga maksustatakse kõik töö eest saadud rahalised tasud ja töö- või teenistussuhtest tulenevad muud väljamaksed, sealhulgas töötasu, palk, lisatasu, puhkusetasu, töölepingu ülesütlemise või teenistusest vabastamise korral ettenähtud hüvitis, kohtu või töövaidluskomisjoni väljamõistetud hüvitis või viivis, haigushüvitis ning riigieelarvest hüvitatav puhkusetasu. Tööõnnetusest või kutsehaigusest tingitud tervisekahjustuse korral makstav kahjuhüvitis maksustatakse tulumaksuga juhul, kui seda ei maksta kindlustushüvitisena.
 
 (1¹) Tulumaksuga maksustatakse töövõtu-, käsundus- või muu võlaõigusliku lepingu alusel makstud töö- või teenustasu.
 
@@ -71,6 +71,8 @@
 - 17) kaitseväeteenistuse seaduse alusel rahvusvahelises sõjalises operatsioonis osalenud tegevväelasele ja teenistusülesannete täitmise tõttu püsiva tervisekahjustuse saanud tegevväelasele makstavat täiendus- ja ümberõppekulu hüvitist;
 
 - 18) Kaitseliidu liikmele teenistuskohustuse täitmisel isikliku sõiduauto kasutamise eest Kaitseliidu seaduse § 67 lõike 2 alusel makstavat hüvitist.
+
+(3¹) Ametnik käesoleva seaduse tähenduses on ka avaliku teenistuse seaduse § 2 lõikes 3 nimetatud isik.
 
 (4) Kui isik saab välisriigis töötamise eest lõigetes 1, 1¹ või 2 nimetatud tulu või erisoodustust (§ 48), ei maksustata seda Eestis tulumaksuga, kui on täidetud kõik alljärgnevad tingimused:
 
