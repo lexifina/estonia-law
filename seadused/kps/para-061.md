@@ -14,7 +14,7 @@
 
 (7) Enne esmamüüki toimuva kala üleandmise, ladustamise või transportimise andmed esitatakse nõukogu määruse (EÜ) nr 1224/2009 artiklite 66–68 kohaselt.
 
-(8) Merel kalalaeva kalapüügiloa alusel kala püüdva 12-meetrise kogupikkusega või pikema kalalaeva kapten või kapteni esindaja esitab elektrooniliste vahendite kaudu kalapüügiga seotud andmed Veterinaar- ja Toiduametile nõukogu määruses (EÜ) nr 1224/2009 ja komisjoni rakendusmääruses (EÜ) nr 404/2011 kehtestatud korras.
+(8) Merel kalalaeva kalapüügiloa alusel kala püüdva 12-meetrise kogupikkusega või pikema kalalaeva kapten või kapteni esindaja esitab elektrooniliste vahendite kaudu kalapüügiga seotud andmed Põllumajandus- ja Toiduametile nõukogu määruses (EÜ) nr 1224/2009 ja komisjoni rakendusmääruses (EÜ) nr 404/2011 kehtestatud korras.
 
 (9) Käesoleva paragrahvi lõigetes 1 ja 3–7 nimetatud andmete esitamise korra, viisi ja tähtajad, andmete saaja ja vajaduse korral ka esitaja kehtestab Vabariigi Valitsus määrusega.
 
@@ -24,10 +24,10 @@
 
 (12) Harrastuskalapüügi andmete esitamise korra, vormi ning tähtaja kehtestab valdkonna eest vastutav minister määrusega.
 
-(13) Merel kala püüdva, vastuvõtva, transportiva või töötleva kalalaeva kapten teavitab Keskkonnainspektsiooni laeva sadamasse tulekust ning pardal olevast kalakogusest.
+(13) Merel kala püüdva, vastuvõtva, transportiva või töötleva kalalaeva kapten teavitab Keskkonnaametit laeva sadamasse tulekust ning pardal olevast kalakogusest.
 
 (14) Käesoleva paragrahvi lõikes 13 nimetatud teate esitamise aja, korra ning edastatavate andmete nimistu kehtestab valdkonna eest vastutav minister määrusega.
 
-(15) Käesoleva paragrahvi lõigetes 1 ja 3–8 nimetatud andmete arvestust korraldab Veterinaar- ja Toiduamet ning lõigetes 2 ja 3 nimetatud andmete arvestust korraldab Keskkonnaministeerium.
+(15) Käesoleva paragrahvi lõigetes 1 ja 3–8 nimetatud andmete arvestust korraldab Põllumajandus- ja Toiduamet ning lõigetes 2 ja 3 nimetatud andmete arvestust korraldab Keskkonnaministeerium.
 
 (16) Komisjoni rakendusmääruse (EÜ) nr 404/2011 artikli 49 lõikes 3 nimetatud ümberarvestustegurid kehtestab valdkonna eest vastutav minister määrusega.
