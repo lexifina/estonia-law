@@ -10,7 +10,7 @@
 
 - 2) viibimise, elamise ja töötamise piirangute korral Politsei- ja Piirivalveamet;
 
-- 3) finantssanktsiooni korral rahapesu andmebüroo;
+- 3) finantssanktsiooni korral Rahapesu Andmebüroo;
 
 - 4) kauba sisse- ja väljaveo keelu korral Maksu- ja Tolliamet;
 
