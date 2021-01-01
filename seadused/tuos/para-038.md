@@ -8,13 +8,13 @@
 
 - 3) Tarbijakaitse ja Tehnilise Järelevalve Amet – raudteetranspordi ja allmaarajatiste tuleohutusnõuete alal ning plahvatusohutsooni kohta kehtestatud nõuete üle;
 
-- 4) Lennuamet – tsiviillennunduse tuleohutusnõuete alal;
+- 4) Transpordiamet – tsiviillennunduse ja veesõidukite, sealhulgas ujuvdokkide tuleohutusnõuete alal;
 
-- 5) Veeteede Amet – veesõidukite (sealhulgas ujuvdokkide) tuleohutusnõuete alal;
+- 5) [Kehtetu]
 
 - 6) Kaitseministeerium – kaitseväe ja Kaitseliidu harjutusväljadel;
 
-- 7) Keskkonnainspektsioon – metsa- ja muu taimestikuga kaetud alade tuleohutusnõuete alal.
+- 7) Keskkonnaamet – metsa- ja muu taimestikuga kaetud alade tuleohutusnõuete alal.
 
 (2) Päästeamet teostab riiklikku järelevalvet käesoleva paragrahvi lõike 1 punktides 3–6 nimetatud ja muudes seadustes või nende alusel kehtestatud õigusaktides sätestatud tuleohutusnõuete täitmise üle ainult edasilükkamatutel juhtudel.
 
