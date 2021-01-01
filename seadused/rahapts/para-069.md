@@ -1,11 +1,11 @@
-# § 69. Järelevalve rahapesu andmebüroo tegevuse üle
+# § 69. Järelevalve Rahapesu Andmebüroo tegevuse üle
 
-(1) Kontrolli rahapesu andmebüroos registreeritud andmete töötlemise seaduslikkuse üle teeb Andmekaitse Inspektsioon.
+(1) Kontrolli Rahapesu Andmebüroos registreeritud andmete töötlemise seaduslikkuse üle teeb Andmekaitse Inspektsioon.
 
-(2) Rahapesu andmebüroo isikuandmete töötlemise protsessi hindamiseks on Andmekaitse Inspektsioonil õigus tutvuda rahapesu andmebüroo juhendite ja protseduuridega ning saada kirjalikke ja suulisi selgitusi. Andmesubjekti kaebuse lahendamise käigus on Andmekaitse Inspektsioonil õigus saada rahapesu andmebüroolt andmeid kaebuse lahendamiseks vajalikus ulatuses.
+(2) Rahapesu Andmebüroo isikuandmete töötlemise protsessi hindamiseks on Andmekaitse Inspektsioonil õigus tutvuda Rahapesu Andmebüroo juhendite ja protseduuridega ning saada kirjalikke ja suulisi selgitusi. Andmesubjekti kaebuse lahendamise käigus on Andmekaitse Inspektsioonil õigus saada Rahapesu Andmebüroolt andmeid kaebuse lahendamiseks vajalikus ulatuses.
 
-(3) Teenistuslikku järelevalvet rahapesu andmebüroo tegevuse seaduslikkuse üle teeb Politsei- ja Piirivalveamet.
+(3) Teenistuslikku järelevalvet Rahapesu Andmebüroo tegevuse seaduslikkuse üle teeb valdkonna eest vastutav minister.
 
-(4) Politsei- ja Piirivalveameti peadirektoril ning tema volitatud ametnikul on õigus rahapesu andmebüroos registreeritud andmetega tutvuda teenistusliku järelevalve tegemiseks vajalikus ulatuses.
+(4) Teenistuslikku järelevalvet ei tehta Rahapesu Andmebüroole käesolevas seaduses ning rahvusvahelise sanktsiooni seaduses pandud ülesannete täitmise ja nimetatud õigusaktides sätestatud õiguste teostamise ning nende õiguste teostamisega seonduva Rahapesu Andmebüroo sisemiste korralduste, juhiste ja aktide koostamise ning kinnitamise, samuti Rahapesu Andmebüroo ametnike teenistussuhetega seotud otsuste osas.
 
-(5) Teenistuslikku järelevalvet tegeva ametniku suhtes kohaldatakse rahapesu andmebüroo ametniku kohta käesoleva seaduse § 60 lõigetes 1–5 ja §-s 61 sätestatut.
+(5) [Kehtetu]
