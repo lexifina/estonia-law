@@ -20,7 +20,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 7) Rahandusministeeriumile konkurentsiseaduse 6. peatükis sätestatud ülesannete täitmiseks;
 
-- 8) rahapesu andmebüroole rahapesu või terrorismi rahastamise või nendega seotud kuritegude vältimiseks, avastamiseks ja uurimiseks;
+- 8) Rahapesu Andmebüroole rahapesu või terrorismi rahastamise või nendega seotud kuritegude vältimiseks, avastamiseks ja uurimiseks;
 
 - 9) Riigikontrollile riigikontrolli seaduses sätestatud ülesannete täitmiseks;
 
@@ -94,9 +94,9 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 38) Haridus- ja Teadusministeeriumile või tema hallatavale riigiasutusele või tema volitatud riigi asutatud sihtasutusele õppetoetuste ja õppelaenu seaduse alusel õppetoetuste eraldamise korraldamiseks;
 
-- 39) Keskkonnainspektsioonile nende ülesannete täitmiseks, mis on sätestatud naftareostusest põhjustatud kahju korral kehtiva tsiviilvastutuse 1969. aasta rahvusvahelise konventsiooni ja naftareostusest põhjustatud kahju kompenseerimise rahvusvahelise fondi asutamise 1971. aasta rahvusvahelise konventsiooni muutmise 1992. aasta protokollidega ühinemise seaduse §-s 5;
+- 39) Keskkonnaametile nende ülesannete täitmiseks, mis on sätestatud naftareostusest põhjustatud kahju korral kehtiva tsiviilvastutuse 1969. aasta rahvusvahelise konventsiooni ja naftareostusest põhjustatud kahju kompenseerimise rahvusvahelise fondi asutamise 1971. aasta rahvusvahelise konventsiooni muutmise 1992. aasta protokollidega ühinemise seaduse §-s 5;
 
-- 40) Keskkonnainspektsioonile ohtlike ja kahjulike ainete merevedude alase vastutuse ja kahjude hüvitamise 1996. aasta konventsiooni ja selle 2010. aasta protokolli kohase vastuvõetud maksustatava lasti kohta;
+- 40) Keskkonnaametile ohtlike ja kahjulike ainete merevedude alase vastutuse ja kahjude hüvitamise 1996. aasta konventsiooni ja selle 2010. aasta protokolli kohase vastuvõetud maksustatava lasti kohta;
 
 - 41) kindlustusandjale liikluskindlustuse seaduse alusel hüvitise määramiseks;
 
@@ -104,7 +104,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 43) pärijale, testamenditäitjale ja pärandi hooldajale käesolevast seadusest ja maksuseadusest tulenevate õiguste ja kohustuste täitmiseks;
 
-- 44) Lennuametile kohustuste täitmiseks seoses kokkuleppelise esindaja ja tuntud saatja süsteemi ning volitatud ettevõtja süsteemi ühiste turvanõuete tunnustamisega;
+- 44) Transpordiametile kohustuste täitmiseks seoses kokkuleppelise esindaja ja tuntud saatja süsteemi ning volitatud ettevõtja süsteemi ühiste turvanõuete tunnustamisega ja teekasutustasu tasumisega seotud teabe väljastamiseks;
 
 - 45) Kultuuriministeeriumile või valdkonna eest vastutava ministri volitatud eraõiguslikule juriidilisele isikule spordiseaduse § 9¹ lõike 7 alusel ettenähtud ulatuses treeneri tööjõukulu määramise nõuetekohasuse kontrollimiseks, spordiseaduse § 6¹ lõike 6 punktis 2 nimetatud isikute tööhõive andmete vastavuse kontrollimiseks ning sportlasega sõlmitud lepingu kohta spordiseaduse §-s 10¹ sätestatud sportlasestipendiumi ja §-s 10⁵ sätestatud sportlasetoetuse maksmise eelduste kontrollimiseks;
 
@@ -116,7 +116,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 49) Rahandusministeeriumile riigi osalusega äriühingu ja sihtasutuse juhatuse, nõukogu ning auditi komitee liikmete palgapoliitika analüüsimiseks;
 
-- 50) Maanteeametile teekasutustasu tasumisega seotud teabe väljastamiseks;
+- 50) [Kehtetu]
 
 - 51) Majandus- ja Kommunikatsiooniministeeriumile, Keskkonnaministeeriumile, Keskkonnaametile ja Keskkonnaagentuurile vedelkütuse seaduse §-s 2¹ ning atmosfääriõhu kaitse seaduse §-s 123¹ sätestatud kohustuse täitmise hindamiseks;
 
