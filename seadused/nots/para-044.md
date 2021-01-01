@@ -12,9 +12,9 @@
 
 - 4) korraldada kandidaaditeenistust;
 
-- 4¹) korraldada Notarite Koja lepitus- ja vahekohtu tegevust;
+- 4¹) korraldada Notarite Koja vahekohtu tegevust;
 
-- 5) osutada valdkonna eest vastutavale ministrile kaasabi käesoleva seaduse §-s 5 nimetatud haldusjärelevalve teostamisel;
+- 5) teostada käesoleva seaduse §-s 5 nimetatud haldusjärelevalvet ja osutada Justiitsministeeriumile kaasabi haldusjärelevalve teostamisel;
 
 - 6) hallata ja arendada Notarite Koja peetavaid infosüsteeme;
 
@@ -26,9 +26,11 @@
 
 - 2) koostab soovitusi notarite ametialase praktika ühtlustamiseks;
 
-- 2¹) koostab soovituslikud lepitus- ning vahekohtukokkuleppe näidistekstid ja menetlusreeglid Notarite Koja lepitus- ja vahekohtu vahenduseta läbiviidava lepitus- ja vahekohtumenetluse reguleerimiseks niivõrd, kuivõrd seadus ei sätesta kohustuslikke menetlusnorme;
+- 2¹) koostab soovituslikud lepitus- ning vahekohtukokkuleppe näidistekstid ja menetlusreeglid Notarite Koja vahekohtu vahenduseta läbiviidava lepitus- ja vahekohtumenetluse reguleerimiseks niivõrd, kuivõrd seadus ei sätesta kohustuslikke menetlusnorme;
 
-- 3) nõuab notaritelt kirjalikke selgitusi nende suhtes esitatud kaebuste kohta, vajadusel teeb valdkonna eest vastutavale ministrile ettepaneku distsiplinaarmenetluse algatamiseks;
+- 2²) korraldab notarite, notarikandidaatide ja notari asendajate täiendusõpet;
+
+- 3) nõuab notaritelt kirjalikke selgitusi nende suhtes esitatud kaebuste kohta, vajaduse korral algatab distsiplinaarmenetluse;
 
 - 3¹) teostab järelevalvet notarite poolt rahapesu ja terrorismi rahastamise tõkestamise seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle;
 
