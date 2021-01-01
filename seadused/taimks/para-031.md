@@ -1,6 +1,6 @@
 # § 31. Teatamiskohustus
 
-(1) Majandustegevusteate esitavad Põllumajandusametile enne tegevuse alustamist:
+(1) Majandustegevusteate esitavad Põllumajandus- ja Toiduametile enne tegevuse alustamist:
 
 - 1) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artikli 65 lõike 1 punktides a, c, d ja e nimetatud ettevõtja;
 

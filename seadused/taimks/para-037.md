@@ -10,6 +10,6 @@
 
 (5) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud taime, taimset saadust ja muud objekti on lubatud liiduvälisest riigist Eestisse toimetada Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 59 lõike 1 alusel määratud piiripunkti kaudu.
 
-(6) Kui käesoleva paragrahvi lõikes 3 nimetatud taim, taimne saadus ja muu objekt toimetatakse liiduvälisest riigist Eestisse nädalavahetusel, rahvuspühal või riigipühal sellise piiripunkti kaudu, milles Põllumajandusamet teeb kontrolli väljakutsel, teatab kaubasaaja või tema esindaja sellest Põllumajandusametile hiljemalt asjaomasele nädalavahetusele, rahvuspühale või riigipühale vahetult eelneval tööpäeval.
+(6) Kui käesoleva paragrahvi lõikes 3 nimetatud taim, taimne saadus ja muu objekt toimetatakse liiduvälisest riigist Eestisse nädalavahetusel, rahvuspühal või riigipühal sellise piiripunkti kaudu, milles Põllumajandus- ja Toiduamet teeb kontrolli väljakutsel, teatab kaubasaaja või tema esindaja sellest Põllumajandus- ja Toiduametile hiljemalt asjaomasele nädalavahetusele, rahvuspühale või riigipühale vahetult eelneval tööpäeval.
 
-(7) Tolliametnik võib vormistada kaubasaadetise vabasse ringlusse, kui Põllumajandusamet on teinud selle kohta lubava märke saatedokumendile või elektroonilisse tolliinfosüsteemi.
+(7) Tolliametnik võib vormistada kaubasaadetise vabasse ringlusse, kui Põllumajandus- ja Toiduamet on teinud selle kohta lubava märke saatedokumendile või elektroonilisse tolliinfosüsteemi.

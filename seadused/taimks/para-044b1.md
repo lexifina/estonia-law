@@ -14,6 +14,6 @@
 
 - 1) järelevalvetoimingut tegeva ametniku keskmine palk ning sellelt makstav sotsiaal- ja töötuskindlustusmakse;
 
-- 2) Põllumajandusameti ametisõidukite kasutamise keskmine kulu ühe järelevalvetoimingu tegemise kohta;
+- 2) Põllumajandus- ja Toiduameti ametisõidukite kasutamise keskmine kulu ühe järelevalvetoimingu tegemise kohta;
 
 - 3) järelevalvetoimingut tegeva ametniku keskmine ajakulu ühe järelevalvetoimingu tegemise kohta.

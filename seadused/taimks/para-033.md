@@ -4,9 +4,9 @@
 
 - 1) täitma käesolevas seaduses ja selle alusel antud õigusaktides ning Euroopa Parlamendi ja nõukogu määruses (EL) 2016/2031 sätestatud asjakohaseid nõudeid;
 
-- 2) võimaldama Põllumajandusametile juurdepääsu kontrollitavale objektile;
+- 2) võimaldama Põllumajandus- ja Toiduametile juurdepääsu kontrollitavale objektile;
 
-- 3) tegema Põllumajandusametiga taimetervise hindamisel koostööd ja määrama ettevõttes taimetervise eest vastutava isiku;
+- 3) tegema Põllumajandus- ja Toiduametiga taimetervise hindamisel koostööd ja määrama ettevõttes taimetervise eest vastutava isiku;
 
 - 4) pidama kasutatava maavalduse kohta veeseaduse § 155 lõikes 1 nimetatud põlluraamatut ning hoonete ja rajatiste kasutamise korral nende kasutuskava;
 
@@ -14,7 +14,7 @@
 
 - 6) uuendama tarbekartuli tootmisel igal aastal 20 protsenti istutusmaterjalist sertifitseeritud paljundusmaterjaliga;
 
-- 7) teavitama Põllumajandusametit Euroopa Liidu liikmesriikidest toodavast tarbekartulist ja taimsest paljundusmaterjalist.
+- 7) teavitama Põllumajandus- ja Toiduametit Euroopa Liidu liikmesriikidest toodavast tarbekartulist ja taimsest paljundusmaterjalist.
 
 - 8) [Kehtetu]
 

@@ -1,6 +1,6 @@
 # § 31⁵. Taimepassi väljaandja täienduskoolitus
 
-(1) Taimepassi väljaandja täienduskoolitust korraldab Põllumajandusamet.
+(1) Taimepassi väljaandja täienduskoolitust korraldab Põllumajandus- ja Toiduamet.
 
 (2) Taimepassi väljaandja täienduskoolitus hõlmab Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artikli 89 lõike 1 punktis a nimetatud teoreetilist osa.
 
