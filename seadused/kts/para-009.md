@@ -1,6 +1,6 @@
 # § 9. Vastutus
 
-(1) Kohtutäitur vastutab oma ametitegevuse käigus süüliselt tekitatud kahju eest riigivastutuse seaduses sätestatud alustel ja ulatuses. Kohtutäitur vastutab ka tema büroo töötajate poolt süüliselt tekitatud kahju eest.
+(1) Kohtutäitur vastutab oma ametitegevuse käigus süüliselt tekitatud kahju eest riigivastutuse seaduses sätestatud alustel ja ulatuses. Kohtutäitur vastutab ka tema büroo töötajate poolt süüliselt tekitatud kahju eest. Kohtutäitur vastutab ka politseiametniku poolt täitemenetluse seadustiku §-de 71¹ ja 71² alusel tegutsedes süüliselt tekitatud kahju eest.
 
 (2) Käesoleva seaduse §-s 96 nimetatud väljaõppel viibiva kohtutäituri poolt süüliselt tekitatud kahju eest vastutab koda.
 

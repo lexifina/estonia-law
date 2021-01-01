@@ -10,6 +10,8 @@
 
 (2³) Dokumendi kasutaja õiguste ja huvide kaitseks võib dokumendi väljastaja nõuda dokumendi väljastamiseks taotleja isiklikku ilmumist või dokumendi väljastamist käesoleva seaduse §-s 12² sätestatud viisil.
 
+(2⁴) Käesoleva seaduse § 2 lõike 2 punktides 1–8 sätestatud dokumenti ei või väljastada Välisministeeriumi kaudu, volitatud esindajale ega posti teel, kui isik on kuulutatud tagaotsitavaks või talle on kriminaalmenetluses kohaldatud tõkendina elukohast lahkumise keeldu või kautsjonit.
+
 (3) Alla 15-aastane või piiratud teovõimega täisealine isik ei pea dokumendi kättesaamiseks isiklikult dokumendi väljastaja asukohta ilmuma. Dokumendi kasutaja õiguste ja huvide kaitseks võib dokumendi väljastaja nõuda selle väljastamiseks alla 15-aastase või piiratud teovõimega täisealise isiku isiklikku ilmumist.
 
 (4) Dokumendi väljastamisel alla 15-aastase või piiratud teovõimega täisealise isiku seaduslikule esindajale kontrollib dokumendi väljastaja seadusliku esindaja isikusamasust. Alla 15-aastase või piiratud teovõimega täisealise isiku isikusamasust kontrollitakse tema seadusliku esindaja ütluste alusel.
