@@ -22,7 +22,7 @@
 
 - 3) valla- või linnaliinil valla- ja linnavolikogu määrusega.
 
-(4) Käesoleva paragrahvi lõike 2 punkti 3 kohase kõrgeima hinna piires kehtestab sõidukilomeetri hinna või piletihinna sõitjateveol bussi-, laeva-, väikelaeva- ja parvlaeva- ning lennuliikluses maakonnaliinidel ja kaugliinidel piirkondliku ühistranspordikeskuse ettepanekul Maanteeameti peadirektor käskkirjaga, arvestades seaduses sätestatud nõudeid ja riigieelarvest eraldatud vahendite mahtu.
+(4) Käesoleva paragrahvi lõike 2 punkti 3 kohase kõrgeima hinna piires kehtestab sõidukilomeetri hinna või piletihinna sõitjateveol bussi-, laeva-, väikelaeva- ja parvlaeva- ning lennuliikluses maakonnaliinidel ja kaugliinidel piirkondliku ühistranspordikeskuse ettepanekul Transpordiameti peadirektor käskkirjaga, arvestades seaduses sätestatud nõudeid ja riigieelarvest eraldatud vahendite mahtu.
 
 (5) Kui ühenduse tegevusloa alusel kuni üheksa istekohaga sõiduautoga sõitjateveol ei lepita sõidu hinnas kokku enne sõidu alustamist, kujuneb hind võlaõigusseaduse § 28 lõike 2 alusel.
 

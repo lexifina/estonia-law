@@ -4,7 +4,7 @@
 
 - 1) töötab välja ja viib ellu ühistranspordipoliitikat;
 
-- 2) annab liinilubasid bussiveoks rahvusvahelisel kaugliinil ja kinnitab rahvusvaheliste kaugliinide sõiduplaane või paneb Maanteeametile ülesande seda teha;
+- 2) annab liinilubasid bussiveoks rahvusvahelisel kaugliinil ja kinnitab rahvusvaheliste kaugliinide sõiduplaane või paneb Transpordiametile ülesande seda teha;
 
 - 3) korraldab järelevalvet tema sõlmitud avaliku teenindamise lepingute, halduslepingute ja käesolevast seadusest tulenevate kohustuste täitmise üle.
 

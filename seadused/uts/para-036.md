@@ -18,6 +18,6 @@
 
 - 3) valla- või linnaliinil valla- ja linnavolikogu määrusega.
 
-(4) Avaliku teenindamise lepingu alusel teostataval liiniveol võib lisaks käesolevas paragrahvis nimetatud sõidusoodustustele kehtestada sõidusoodustusi ja suurendada sõidusoodustuse määra ka mõnele teisele üldiste tunnuste alusel kindlaks määratud sõitjate grupile, kui seda nõuab avalik huvi ning soodustuse kehtestamiseks on mõistlik ja asjakohane põhjus. Maakonna- või kaugliinil valla- või linnavolikogu kehtestatavad sõidusoodustused tuleb kooskõlastada Maanteeametiga.
+(4) Avaliku teenindamise lepingu alusel teostataval liiniveol võib lisaks käesolevas paragrahvis nimetatud sõidusoodustustele kehtestada sõidusoodustusi ja suurendada sõidusoodustuse määra ka mõnele teisele üldiste tunnuste alusel kindlaks määratud sõitjate grupile, kui seda nõuab avalik huvi ning soodustuse kehtestamiseks on mõistlik ja asjakohane põhjus. Maakonna- või kaugliinil valla- või linnavolikogu kehtestatavad sõidusoodustused tuleb kooskõlastada Transpordiametiga.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud sõidusoodustusi võivad kehtestada valla- või linnavolikogu või tema volitusel valla- või linnavalitsus, valdkonna eest vastutav minister või Vabariigi Valitsus määrusega.
