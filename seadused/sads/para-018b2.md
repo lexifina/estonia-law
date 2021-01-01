@@ -1,3 +1,3 @@
 # § 18². Tegevusloa taotlemine
 
-Tegevusloa taotluse lahendab Veeteede Amet.
+Tegevusloa taotluse lahendab Transpordiamet.

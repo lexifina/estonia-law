@@ -2,7 +2,7 @@
 
 Akvatooriumi määramisest keeldutakse, kui:
 
-- 1) puudub Veeteede Ameti kooskõlastus;
+- 1) puudub Transpordiameti kooskõlastus;
 
 - 2) Vabariigi Valitsuse määratava akvatooriumi korral puudub valla- või linnavolikogu kooskõlastus või sadama asukohta ei ole määratud kehtivas üld- või detailplaneeringus;
 

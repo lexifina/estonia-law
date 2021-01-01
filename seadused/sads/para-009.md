@@ -2,9 +2,9 @@
 
 (1) Akvatooriumi piire muudab ja akvatooriumi määramise tunnistab kehtetuks akvatooriumi määraja.
 
-(2) Kui akvatooriumi määrab Vabariigi Valitsus, siis võib akvatooriumi piiride muutmist või akvatooriumi määramise kehtetuks tunnistamist taotleda sadama pidaja, Veeteede Amet ja valla- või linnavolikogu. Taotlus esitatakse Majandus- ja Kommunikatsiooniministeeriumile.
+(2) Kui akvatooriumi määrab Vabariigi Valitsus, siis võib akvatooriumi piiride muutmist või akvatooriumi määramise kehtetuks tunnistamist taotleda sadama pidaja, Transpordiamet ja valla- või linnavolikogu. Taotlus esitatakse Majandus- ja Kommunikatsiooniministeeriumile.
 
-(3) Valla- või linnavolikogu määratud akvatooriumi piiride muutmist või akvatooriumi määramise kehtetuks tunnistamist võib taotleda sadama pidaja, Veeteede Amet ja valla- või linnavalitsus. Taotlus esitatakse valla- või linnavalitsusele. Kui taotleja on valla- või linnavalitsus, esitatakse taotlus valla- või linnavolikogule.
+(3) Valla- või linnavolikogu määratud akvatooriumi piiride muutmist või akvatooriumi määramise kehtetuks tunnistamist võib taotleda sadama pidaja, Transpordiamet ja valla- või linnavalitsus. Taotlus esitatakse valla- või linnavalitsusele. Kui taotleja on valla- või linnavalitsus, esitatakse taotlus valla- või linnavolikogule.
 
 (4) Määratud akvatooriumi piirid vaadatakse üle, kui olemasoleva akvatooriumi kõrvale taotletakse teise akvatooriumi määramist ning taotletava akvatooriumi piiripunktid piirnevad või kattuvad olemasoleva akvatooriumi piiripunktidega või olemasoleval ja rajataval sadamal on ühine sissesõidutee.
 
