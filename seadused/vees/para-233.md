@@ -4,7 +4,7 @@
 
 (2) Maksustatava lasti vastuvõtja on isik, kes on maksustatava lasti pärast selle meritsi vedamist tegelikult vastu võtnud kui terminali operaator, sadamas või terminalis asuva hoiutanki operaator või seal asuva lao pidaja.
 
-(3) Maksustatava lasti vastuvõtja on kohustatud esitama Keskkonnainspektsioonile iga aasta 1. veebruariks järgmised andmed:
+(3) Maksustatava lasti vastuvõtja on kohustatud esitama Keskkonnaametile iga aasta 1. veebruariks järgmised andmed:
 
 - 1) nimi, registrikood ja aadress;
 

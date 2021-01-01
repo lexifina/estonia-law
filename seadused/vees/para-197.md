@@ -8,4 +8,4 @@
 
 (4) Kui kavandatakse mitut veekeskkonnariskiga tegevust ja need tegevused on omavahel ruumiliselt või tehnoloogiliselt seotud, märgitakse need tegevused ühes taotluses.
 
-(5) Käesoleva seaduse § 196 lõike 2 punktis 1 nimetatud veekeskkonnariskiga tegevuse registreerimist ei ole vaja taotleda, vaid Keskkonnainspektsiooni tuleb teavitada dispergentide kasutamise kavatsusest sidevahendite kaudu.
+(5) Käesoleva seaduse § 196 lõike 2 punktis 1 nimetatud veekeskkonnariskiga tegevuse registreerimist ei ole vaja taotleda, vaid Keskkonnaametit tuleb teavitada dispergentide kasutamise kavatsusest sidevahendite kaudu.

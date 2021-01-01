@@ -1,6 +1,6 @@
 # § 269. Maksustatava lasti kohta andmete esitamata jätmine
 
-(1) Käesoleva seaduse § 233 lõikes 3 nimetatud andmete Keskkonnainspektsioonile esitamata jätmise eest –
+(1) Käesoleva seaduse § 233 lõikes 3 nimetatud andmete Keskkonnaametile esitamata jätmise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
