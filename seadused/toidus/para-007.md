@@ -1,6 +1,6 @@
 # § 7. Teatamiskohustus
 
-(1) Veterinaar- ja Toiduametile tuleb esitada majandustegevusteade:
+(1) Põllumajandus- ja Toiduametile tuleb esitada majandustegevusteade:
 
 - 1) toidu käitlemiseks Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 artikli 6 lõikes 2 sätestatud ettevõttes;
 

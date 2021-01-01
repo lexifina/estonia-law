@@ -10,6 +10,6 @@
 
 (3¹) [Kehtetu]
 
-(3²) Kui toidu Eestisse toimetamise korral peab Euroopa Liidu asjakohasest õigusaktist tulenevalt kontrollima selle nõuetekohasust piiripunktis või imporditava toidu ametliku kontrollimise kohas, on lubatud sellist toitu Eestisse toimetada üksnes Veterinaar- ja Toiduameti määratud piiripunkti või imporditava toidu ametliku kontrollimise koha kaudu.
+(3²) Kui toidu Eestisse toimetamise korral peab Euroopa Liidu asjakohasest õigusaktist tulenevalt kontrollima selle nõuetekohasust piiripunktis või imporditava toidu ametliku kontrollimise kohas, on lubatud sellist toitu Eestisse toimetada üksnes Põllumajandus- ja Toiduameti määratud piiripunkti või imporditava toidu ametliku kontrollimise koha kaudu.
 
 (4) Käesolevas peatükis sätestatud nõudeid ei kohaldata Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 47 lõike 2 punkti a alusel kehtestatud loetelus nimetatud toidu suhtes.

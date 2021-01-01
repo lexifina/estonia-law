@@ -6,12 +6,12 @@
 
 (2) [Kehtetu]
 
-(3) Volitatud laboratooriumina tegutsemiseks volituse andmise otsuse teeb 20 tööpäeva jooksul laboratooriumi kirjaliku taotluse saamisest arvates Veterinaar- ja Toiduamet. Volitatud laboratooriumina tegutsemiseks volituse andmise otsuses märgitakse antud volituse ulatus.
+(3) Volitatud laboratooriumina tegutsemiseks volituse andmise otsuse teeb 20 tööpäeva jooksul laboratooriumi kirjaliku taotluse saamisest arvates Põllumajandus- ja Toiduamet. Volitatud laboratooriumina tegutsemiseks volituse andmise otsuses märgitakse antud volituse ulatus.
 
 (4) Volitatud laboratooriumina tegutsemiseks volituse andmise taotluse sisunõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab valdkonna eest vastutav minister.
 
-(5) Veterinaar- ja Toiduamet võib keelduda volitatud laboratooriumina tegutsemiseks volituse andmisest, kui laboratoorium ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 37 lõigetes 4 ja 5 sätestatud nõuetele.
+(5) Põllumajandus- ja Toiduamet võib keelduda volitatud laboratooriumina tegutsemiseks volituse andmisest, kui laboratoorium ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 37 lõigetes 4 ja 5 sätestatud nõuetele.
 
-(5¹) Veterinaar- ja Toiduamet tunnistab volituse kehtetuks Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 39 lõikes 2 sätestatud juhtudel.
+(5¹) Põllumajandus- ja Toiduamet tunnistab volituse kehtetuks Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 39 lõikes 2 sätestatud juhtudel.
 
 (6) Laboratooriumile esmakordse volituse andmise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.

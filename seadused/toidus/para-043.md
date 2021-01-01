@@ -6,4 +6,4 @@
 
 (3) [Kehtetu]
 
-(4) Eesti päritolu toidu eksportimise korral väljastab Veterinaar- ja Toiduamet toidu nõuetekohasust tõendava dokumendi, kui sellise dokumendi esitamist nõutakse väljaspool Euroopa Liidu tolliterritooriumi asuvas riigis.
+(4) Eesti päritolu toidu eksportimise korral väljastab Põllumajandus- ja Toiduamet toidu nõuetekohasust tõendava dokumendi, kui sellise dokumendi esitamist nõutakse väljaspool Euroopa Liidu tolliterritooriumi asuvas riigis.
