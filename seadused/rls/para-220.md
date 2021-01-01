@@ -1,6 +1,6 @@
 # § 220. Registriandmete muutmine
 
-(1) Registrisse kantud andmete muutmise eest seoses sõiduki, väikelaeva või alla 12-meetrise kogupikkusega laeva omaniku vahetumisega tasutakse riigilõivu 61 eurot. Kui nimetatud toimingut taotletakse elektrooniliselt Maanteeameti e-teenuste infosüsteemi (edaspidi e-teenuste infosüsteem) kaudu, tasutakse riigilõivu 48 eurot.
+(1) Registrisse kantud andmete muutmise eest seoses sõiduki omaniku vahetumisega tasutakse riigilõivu 61 eurot. Kui nimetatud toimingut taotletakse elektrooniliselt Transpordiameti e-teenuste infosüsteemi (edaspidi e-teenuste infosüsteem) kaudu, tasutakse riigilõivu 48 eurot.
 
 (2) Mopeedi registriandmete muudatuste vormistamise eest tasutakse riigilõivu 10 eurot. Kui nimetatud toimingut taotletakse elektrooniliselt e-teenuste infosüsteemi kaudu, tasutakse riigilõivu 8 eurot.
 

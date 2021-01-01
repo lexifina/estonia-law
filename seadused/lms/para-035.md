@@ -14,7 +14,7 @@
 
 - 4) õnnetuse vältimiseks rakendatavad abinõud.
 
-(4) Kui on alust arvata, et ilutulestik läbib lennuvälja lähiümbruse lähenemis- või tõususektorit, tuleb ilutulestiku korraldamine kooskõlastada Lennuametiga. Lennuamet kooskõlastab taotluse või jätab selle kooskõlastamata kolme tööpäeva jooksul taotluse laekumise päevast arvates.
+(4) Kui on alust arvata, et ilutulestik läbib lennuvälja lähiümbruse lähenemis- või tõususektorit, tuleb ilutulestiku korraldamine kooskõlastada Transpordiametiga. Transpordiamet kooskõlastab taotluse või jätab selle kooskõlastamata kolme tööpäeva jooksul taotluse laekumise päevast arvates.
 
 (5) Loa andmisest võib keelduda, kui:
 

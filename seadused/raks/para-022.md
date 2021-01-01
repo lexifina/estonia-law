@@ -14,6 +14,6 @@
 
 (2¹) Käesoleva paragrahvi lõike 1 punktis 1² nimetatud isik esitab haigekassale lepingu sõlmimiseks koopia meretöölepingust või muust dokumendist, mis tõendab, et isik on töötanud samas punktis nimetatud ajavahemikul laevapere liikmena. Haigekassa nõudel tuleb võõrkeelsele lepingule või seda asendavale dokumendile lisada vandetõlgi seaduse § 2 lõikes 1 nimetatud isiku kinnitatud tõlge eesti keelde, mille kulud kannab isik. Meretöölepingu või muu dokumendi või selle tõlke võib haigekassaga kokkuleppel esitada haigekassa nõutavas mahus.
 
-(2²) Kui haigekassal tekib kahtlus, et käesoleva paragrahvi lõike 1 punktis 1² nimetatud isiku esitatud muust dokumendist ei nähtu lepingu sõlmimise alust, esitab haigekassa dokumendi arvamuse andmiseks Veeteede Ametile. Veeteede Amet annab arvamuse seitsme kalendripäeva jooksul haigekassalt dokumendi saamisest arvates.
+(2²) Kui haigekassal tekib kahtlus, et käesoleva paragrahvi lõike 1 punktis 1² nimetatud isiku esitatud muust dokumendist ei nähtu lepingu sõlmimise alust, esitab haigekassa dokumendi arvamuse andmiseks Transpordiametile. Transpordiamet annab arvamuse seitsme kalendripäeva jooksul haigekassalt dokumendi saamisest arvates.
 
 (3) Haigekassal on motiveeritult õigus keelduda käesoleva paragrahvi lõikes 1 nimetatud lepingu sõlmimisest, kui isik ei ole nõuetekohaselt täitnud varasemaid haigekassaga sõlmitud lepinguid või ravikindlustust reguleerivate õigusaktide sätteid või kui ta on teadvalt esitanud haigekassale valeandmeid.

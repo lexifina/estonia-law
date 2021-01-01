@@ -2,7 +2,7 @@
 
 (1) Veeloa annab Keskkonnaamet, välja arvatud käesoleva seaduse § 177 lõikes 6 nimetatud juhul.
 
-(2) Veeloa andja kooskõlastab enne loa andmist veeloas määratava kaadamiskoha Veeteede Ametiga.
+(2) Veeloa andja kooskõlastab enne loa andmist veeloas määratava kaadamiskoha Transpordiametiga.
 
 (3) Veeloa andmise menetlus pikeneb põhjaveevaru hindamisele ja kehtestamisele kuluva aja võrra, kuid mitte rohkem kui 24 kuud.
 

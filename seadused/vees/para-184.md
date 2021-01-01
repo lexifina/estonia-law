@@ -14,4 +14,4 @@
 
 (2) Kohaliku omavalitsuse üksuse käesoleva paragrahvi lõike 1 kohane korraldus tehakse teatavaks kohalikus või üleriigilises ajalehes ja kohaliku omavalitsuse üksuse veebilehel.
 
-(3) Käesoleva paragrahvi lõike 1 kohaste korralduste tähistamiseks vajalikud veesõidukite liiklust reguleerivad signaalmärgid paigaldab korralduse andja. Signaalmärkide paigaldamine kooskõlastatakse Veeteede Ametiga.
+(3) Käesoleva paragrahvi lõike 1 kohaste korralduste tähistamiseks vajalikud veesõidukite liiklust reguleerivad signaalmärgid paigaldab korralduse andja. Signaalmärkide paigaldamine kooskõlastatakse Transpordiametiga.

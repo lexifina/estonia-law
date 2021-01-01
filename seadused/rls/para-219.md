@@ -8,7 +8,7 @@
 
 (4) Transiitmärgi väljastamise eest tasutakse riigilõivu 60 eurot.
 
-(5) Mootorsõiduki (välja arvatud mootorratta) ja selle haagise, väikelaeva või alla 12-meetrise kogupikkusega laeva teisaldatava registreerimismärgi kirjega „PROOV” väljastamise eest tasutakse riigilõivu 205 eurot.
+(5) Mootorsõiduki (välja arvatud mootorratta) ja selle haagise teisaldatava registreerimismärgi kirjega „PROOV” väljastamise eest tasutakse riigilõivu 205 eurot.
 
 (6) Kui käesoleva paragrahvi lõikes 1 nimetatud registreerimismärgid on valmistatud üksikkorras omaniku avalduse alusel, tasutakse nende esmaväljastamise eest riigilõivu 470 eurot. Omaniku avalduse alusel samast seeriast järjestikuste registreerimismärkide tellimisel korraga rohkem kui kümnele autole tasutakse riigilõivu 135 eurot iga registreerimismärgi väljastamise eest.
 

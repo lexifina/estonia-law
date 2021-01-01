@@ -6,9 +6,9 @@
 
 - 1) [Kehtetu]
 
-- 2) Lennuamet;
+- 2) [Kehtetu]
 
-- 3) Maanteeamet;
+- 3) Transpordiamet;
 
 - 4) [Kehtetu]
 
@@ -18,7 +18,7 @@
 
 - 7) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
-- 8) Veeteede Amet;
+- 8) [Kehtetu]
 
 - 9) [Kehtetu]
 

@@ -1,8 +1,8 @@
 # § 35². Väikelaeva, alla 12-meetrise kogupikkusega laeva ja jeti registreerimisnumber, registreerimistunnistus ning teisaldatav registreerimismärk
 
-(1) Väikelaeva, alla 12-meetrise kogupikkusega laeva ja jeti registreerimise kohta väljastab Maanteeamet registreerimistunnistuse ja annab registreerimisnumbri.
+(1) Väikelaeva, alla 12-meetrise kogupikkusega laeva ja jeti registreerimise kohta väljastab Transpordiamet registreerimistunnistuse ja annab registreerimisnumbri.
 
-(2) Vajaduse korral väljastab Maanteeamet teisaldatava registreerimismärgi. Teisaldatava registreerimismärgi võib väljastada väikelaevu ja alla 12-meetrise kogupikkusega laevu valmistavale või uute väikelaevade ja alla 12-meetrise kogupikkusega laevade hulgi- ja jaemüügi õigusega ettevõtjale.
+(2) Vajaduse korral väljastab Transpordiamet teisaldatava registreerimismärgi. Teisaldatava registreerimismärgi võib väljastada väikelaevu ja alla 12-meetrise kogupikkusega laevu valmistavale või uute väikelaevade ja alla 12-meetrise kogupikkusega laevade hulgi- ja jaemüügi õigusega ettevõtjale.
 
 (3) Teisaldatavat registreerimismärki tohib kasutada ainult Eestisse müügiks toodud või Eestis valmistatud väikelaeva ja alla 12-meetrise kogupikkusega laeva müügieelsel proovi- või katsesõidul.
 

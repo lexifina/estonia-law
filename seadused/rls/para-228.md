@@ -1,3 +1,3 @@
-# § 228. Maanteeameti spetsialisti kohalekutsumine
+# § 228. Transpordiameti spetsialisti kohalekutsumine
 
-Ratastraktori, liikurmasina, nende haagiste ja väikelaeva kontrollimiseks Maanteeameti spetsialisti kohalekutsumise korral Eesti piires tasutakse riigilõivu 40 eurot iga ratastraktori, liikurmasina ja nende haagise või väikelaeva kontrollimise eest.
+Ratastraktori, liikurmasina ja nende haagiste kontrollimiseks Transpordiameti spetsialisti kohalekutsumise korral Eesti piires tasutakse riigilõivu 40 eurot iga ratastraktori, liikurmasina ja nende haagise kontrollimise eest.

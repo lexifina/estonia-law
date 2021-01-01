@@ -4,4 +4,4 @@
 
 (2) Kinnisasja omandaja on riik või kohaliku omavalitsuse üksus.
 
-(3) Menetluse läbiviija on riigi huvi korral asjaomane ministeerium, Maanteeamet, Riigi Kaitseinvesteeringute Keskus või Maa-amet ja kohaliku huvi korral valla- või linnavalitsus.
+(3) Menetluse läbiviija on riigi huvi korral asjaomane ministeerium, Transpordiamet, Riigi Kaitseinvesteeringute Keskus või Maa-amet ja kohaliku huvi korral valla- või linnavalitsus.
