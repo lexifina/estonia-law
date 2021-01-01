@@ -2,7 +2,7 @@
 
 (1) [Kehtetu]
 
-(2) Seemne pakendamiseks esitatakse enne tegevuse alustamist majandustegevusteade Põllumajandusametile.
+(2) Seemne pakendamiseks esitatakse enne tegevuse alustamist majandustegevusteade Põllumajandus- ja Toiduametile.
 
 (3) Majandustegevusteates esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatule järgmised andmed:
 

@@ -1,3 +1,3 @@
 # § 116. Ametiriietus
 
-Riikliku järelevalve teostamise ajal kannab Põllumajandusameti ametnik ametiriietust.
+Riikliku järelevalve teostamise ajal kannab Põllumajandus- ja Toiduameti ametnik ametiriietust.

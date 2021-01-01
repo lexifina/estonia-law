@@ -1,6 +1,6 @@
 # § 118. Proovide võtmine ja analüüsimine
 
-(1) Põllumajandusametil ja Keskkonnaametil on nii riikliku järelevalve kui ka muu menetluse käigus õigus võtta tootja või tarnija kulul proove seemnest ning paljundus- ja kultiveerimismaterjalist käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise kontrollimiseks.
+(1) Põllumajandus- ja Toiduametil ja Keskkonnaametil on nii riikliku järelevalve kui ka muu menetluse käigus õigus võtta tootja või tarnija kulul proove seemnest ning paljundus- ja kultiveerimismaterjalist käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise kontrollimiseks.
 
 (2) Sertifitseerimise käigus võetud paljundusmaterjalil taimekahjustaja esinemise määramisega seotud analüüsikulud, välja arvatud seemnekartuli viirushaiguste määramisega seotud analüüsikulud, tasub sertifitseerimise taotleja.
 

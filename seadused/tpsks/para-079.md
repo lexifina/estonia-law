@@ -1,6 +1,6 @@
 # § 79. Põldtunnustamise tegevusloa taotlemine
 
-(1) Põldtunnustamise tegevusloa taotluse lahendab põldtunnustamise tegevusloa andmisega või sellest keeldumisega Põllumajandusamet.
+(1) Põldtunnustamise tegevusloa taotluse lahendab põldtunnustamise tegevusloa andmisega või sellest keeldumisega Põllumajandus- ja Toiduamet.
 
 (2) Põldtunnustamise tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduse § 19 lõikes 2 sätestatud andmetele järgmised andmed:
 

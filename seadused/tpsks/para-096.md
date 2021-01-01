@@ -12,15 +12,15 @@
 
 (1²) Kui isik soovib kasutada automaatset proovivõtmisseadet, peab tal olema ISTA akrediteeritud laboratooriumi nõuetekohaseks tunnistatud automaatne proovivõtmisseade ja seda tõendav dokument, samuti automaatse proovivõtmise tehnoloogiline skeem ning määratud seadme nõuetekohasuse ja selle kasutamise eest vastutav isik. Isik peab automaatse proovivõtmisseadme kasutamise ja hooldamise üle arvestust pidama.
 
-(1³) Automaatse proovivõtmisseadme kasutamiseks peab isik hiljemalt seitse päeva enne kasutamise alustamist esitama teate koos käesoleva paragrahvi lõikes 1² nimetatud dokumentide ja andmetega Põllumajandusametile, näidates ära taimeliigi või -liikide grupi, mille puhul automaatset proovivõtmisseadet kasutatakse.
+(1³) Automaatse proovivõtmisseadme kasutamiseks peab isik hiljemalt seitse päeva enne kasutamise alustamist esitama teate koos käesoleva paragrahvi lõikes 1² nimetatud dokumentide ja andmetega Põllumajandus- ja Toiduametile, näidates ära taimeliigi või -liikide grupi, mille puhul automaatset proovivõtmisseadet kasutatakse.
 
 (1⁴) Kui isik soovib etikette trükkida, peavad tal olema nõuetekohase etiketi trükkimiseks vajalik seade ja vahendid ning määratud etiketi trükkimise eest vastutav isik. Isik peab etikettide trükkimise üle arvestust pidama.
 
-(1⁵) Etikettide trükkimiseks peab isik hiljemalt seitse päeva enne trükkimise alustamist esitama teate koos käesoleva paragrahvi lõikes 1⁴ nimetatud andmetega Põllumajandusametile, näidates ära taimeliigi või -liikide grupi ning kategooria, mille seemne pakendamiseks etikette trükkima hakatakse.
+(1⁵) Etikettide trükkimiseks peab isik hiljemalt seitse päeva enne trükkimise alustamist esitama teate koos käesoleva paragrahvi lõikes 1⁴ nimetatud andmetega Põllumajandus- ja Toiduametile, näidates ära taimeliigi või -liikide grupi ning kategooria, mille seemne pakendamiseks etikette trükkima hakatakse.
 
 (1⁶) Köögiviljakultuuride standardseemne, säilitussordi seemne, säilitussordi standardseemne ja eritingimustes kasvatamiseks aretatud sordi seemne pakendamise eest vastutav isik:
 
-- 1) teavitab hiljemalt seitse päeva enne seemnete müügipakendisse pakendamise alustamist või lõpetamist Põllumajandusametit pakendamise alustamise ja lõpetamise kuupäevadest;
+- 1) teavitab hiljemalt seitse päeva enne seemnete müügipakendisse pakendamise alustamist või lõpetamist Põllumajandus- ja Toiduametit pakendamise alustamise ja lõpetamise kuupäevadest;
 
 - 2) võtab seemneproovi igast müügipakendisse pakendatud standardseemne, säilitussordi seemne, säilitussordi standardseemne ja eritingimustes kasvatamiseks aretatud sordi seemne partiist ning säilitab neid proove vähemalt kaks aastat.
 

@@ -1,6 +1,6 @@
 # § 91. Seemneproovi analüüsimise tegevusloa taotlemine
 
-(1) Seemneproovi analüüsimise tegevusloa taotluse lahendab tegevusloa andmisega või sellest keeldumisega Põllumajandusamet.
+(1) Seemneproovi analüüsimise tegevusloa taotluse lahendab tegevusloa andmisega või sellest keeldumisega Põllumajandus- ja Toiduamet.
 
 (2) Seemneproovi analüüsimise tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduse § 19 lõikes 2 sätestatud andmetele järgmised andmed ja dokumendid:
 

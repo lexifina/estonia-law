@@ -10,7 +10,7 @@
 
 - 4) sulgeb sertifitseeritava seemnepartii müügipakendi või konteineri turvakleebisega või plommiga;
 
-- 5) märgistab sertifitseeritud seemnepartii müügipakendi või konteineri Põllumajandusameti väljastatud või tootjal endal trükkida lubatud etiketiga;
+- 5) märgistab sertifitseeritud seemnepartii müügipakendi või konteineri Põllumajandus- ja Toiduameti väljastatud või tootjal endal trükkida lubatud etiketiga;
 
 - 6) tagab tellimislehe, seemneproovi koti etikettide ja turvakleebiste õiguspärase, nõuetekohase ning täpse koostamise ja vormistamise.
 
