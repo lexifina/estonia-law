@@ -8,7 +8,7 @@
 
 (4) Põllumajanduslooma religioossel eesmärgil tapmiseks peab usulisel ühendusel olema põllumajanduslooma religioossel eesmärgil tapmise luba.
 
-(5) Põllumajanduslooma religioossel eesmärgil tapmise loa saamiseks esitab usuline ühendus Veterinaar- ja Toiduametile kirjaliku taotluse, mis sisaldab järgmisi andmeid:
+(5) Põllumajanduslooma religioossel eesmärgil tapmise loa saamiseks esitab usuline ühendus Põllumajandus- ja Toiduametile kirjaliku taotluse, mis sisaldab järgmisi andmeid:
 
 - 1) tappa kavatsetavate põllumajandusloomade liik ja arv ning põhjendus loomaliigi valiku ja loomade arvu kohta;
 
@@ -18,9 +18,9 @@
 
 - 4) usulise ühenduse liikmete tarbeks liha kasutamise viisi kirjeldus.
 
-(6) Veterinaar- ja Toiduamet otsustab põllumajanduslooma religioossel eesmärgil tapmise loa andmise või loa andmisest keeldumise 20 tööpäeva jooksul käesoleva paragrahvi lõikes 5 nimetatud taotluse saamisest arvates.
+(6) Põllumajandus- ja Toiduamet otsustab põllumajanduslooma religioossel eesmärgil tapmise loa andmise või loa andmisest keeldumise 20 tööpäeva jooksul käesoleva paragrahvi lõikes 5 nimetatud taotluse saamisest arvates.
 
-(7) Veterinaar- ja Toiduamet võib põllumajanduslooma religioossel eesmärgil tapmise loa andmisest keelduda, kui:
+(7) Põllumajandus- ja Toiduamet võib põllumajanduslooma religioossel eesmärgil tapmise loa andmisest keelduda, kui:
 
 - 1) taotleja ei vasta käesolevas paragrahvis sätestatud nõuetele;
 

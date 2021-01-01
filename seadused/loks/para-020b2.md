@@ -1,6 +1,6 @@
 # § 20². Loomade vedaja ja pikki vedusid teostava loomade vedaja tegevusloa taotlemine
 
-(1) Tegevusloa taotluse lahendab tegevusloa andmise või andmisest keeldumisega Veterinaar- ja Toiduamet.
+(1) Tegevusloa taotluse lahendab tegevusloa andmise või andmisest keeldumisega Põllumajandus- ja Toiduamet.
 
 (2) Tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduse § 19 lõikes 2 sätestatule järgmised andmed ja dokumendid:
 

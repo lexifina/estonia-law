@@ -1,6 +1,6 @@
 # § 40. Katseloomade kasvatamiseks, katseloomadega varustamiseks ja katseloomade kasutamiseks tegevusloa taotlemine
 
-(1) Tegevusloa taotluse lahendab tegevusloa andmisega või andmisest keeldumisega Veterinaar- ja Toiduamet.
+(1) Tegevusloa taotluse lahendab tegevusloa andmisega või andmisest keeldumisega Põllumajandus- ja Toiduamet.
 
 (2) Tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatule järgmised andmed ja dokumendid:
 
