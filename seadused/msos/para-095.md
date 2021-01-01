@@ -14,7 +14,7 @@
 
 (7) Käesoleva seaduse § 20 lõiget 5³ ei rakendata isikute suhtes, kes on lõpetanud mereõppeasutuse või on asunud õppima mereõppeasutuses enne 2005. aasta 1. juulit.
 
-(8) Veeteede Amet on pädev asutus ja täidab administratsiooni kohustusi laevade ja laevapere liikmete osas järgmiste IMO konventsioonide mõistes, millega Eesti Vabariik on ühinenud:
+(8) Transpordiamet on pädev asutus ja täidab administratsiooni kohustusi laevade ja laevapere liikmete osas järgmiste IMO konventsioonide mõistes, millega Eesti Vabariik on ühinenud:
 
 - 1) rahvusvaheline konventsioon inimelude ohutusest merel;
 
@@ -32,7 +32,7 @@
 
 - 8) rahvusvaheline konventsioon ohututest konteineritest.
 
-(9) Veeteede Amet on Euroopa Parlamendi ja EL Nõukogu määruse 725/2004/EÜ laevade ja sadamarajatiste turvalisuse tõstmise kohta (EMP-s kohaldatav tekst) (ELT L 129, 29.04.2004, lk 6–91) mõistes pädev asutus (competent authority for maritime security) ja informatsiooni vahendav asutus (focal point for maritime security) ning täidab administratsiooni kohustusi laevade osas, välja arvatud turvatasemete kehtestamine.
+(9) Transpordiamet on Euroopa Parlamendi ja EL Nõukogu määruse 725/2004/EÜ laevade ja sadamarajatiste turvalisuse tõstmise kohta (EMP-s kohaldatav tekst) (ELT L 129, 29.04.2004, lk 6–91) mõistes pädev asutus (competent authority for maritime security) ja informatsiooni vahendav asutus (focal point for maritime security) ning täidab administratsiooni kohustusi laevade osas, välja arvatud turvatasemete kehtestamine.
 
 (10) [Kehtetu]
 

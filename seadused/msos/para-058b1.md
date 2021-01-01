@@ -18,7 +18,7 @@
 
 (5) Avamerelootsi kutset võib taotleda isik, kes on töötanud kaptenina või vanemtüürimehena laeval kogumahutavusega 3000 ja enam vähemalt kuus aastat või merelootsina vähemalt kuus aastat ja omab vanemmerelootsi kutset.
 
-(6) Lootsi kutse saamiseks või kvalifikatsiooniastme tõstmiseks tuleb sooritada kvalifikatsioonieksam, millel kontrollitakse lootsikandidaadi või lootsi teadmisi ja oskusi. Kvalifikatsioonieksami korraldab Veeteede Amet.
+(6) Lootsi kutse saamiseks või kvalifikatsiooniastme tõstmiseks tuleb sooritada kvalifikatsioonieksam, millel kontrollitakse lootsikandidaadi või lootsi teadmisi ja oskusi. Kvalifikatsioonieksami korraldab Transpordiamet.
 
 (7) Lootsi kvalifikatsiooninõuetele vastavust tõendav lootsi kutsetunnistus kehtib viis aastat. Kutsetunnistusele kantakse lootsimispiirkonnad, sadamad, lootsimise piirangud ja tunnistuse kehtivusaeg. Lootsimispiirkonnad sõltuvad lootsi ettevalmistuse tasemest.
 

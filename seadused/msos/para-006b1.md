@@ -22,4 +22,4 @@
 
 - 3) laevakontrolli ajal on laeval avastatud olulisi mittevastavusi.
 
-(4) Lisaauditi mahu ja tähtaja määrab Veeteede Amet, konsulteerides eelnevalt reederiga. Lisaauditi maht ja suunitlus sõltub asjaoludest. Veeteede Amet teavitab reederit lisaauditi vajadusest.
+(4) Lisaauditi mahu ja tähtaja määrab Transpordiamet, konsulteerides eelnevalt reederiga. Lisaauditi maht ja suunitlus sõltub asjaoludest. Transpordiamet teavitab reederit lisaauditi vajadusest.

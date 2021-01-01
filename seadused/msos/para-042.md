@@ -16,9 +16,9 @@
 
 (2) Ohtlikku lasti ei pakuta vedamiseks ega võeta laeva pardale enne, kui kaptenile või reederile on esitatud ohtliku lasti ja iga ohtliku osalasti kohta deklaratsioon (edaspidi ohtliku lasti deklaratsioon) paberil või muus kirjalikku taasesitamist võimaldavas vormis. Ohtliku lasti deklaratsiooni esitamise kohustus on lastisaatjal või tema volitatud esindajal.
 
-(2¹) Kui rahvusvahelise laevade põhjustatava merereostuse vältimise konventsiooni II lisa reegli 16 kohaselt on kemikaalitankeri lossimisel nõutud lastioperatsioonide ülevaatus, peab ülevaatuse läbi viima käesoleva seaduse kohaselt tunnustatud kemikaalitankerite lastimisoperatsioonide ülevaataja või Veeteede Ameti järelevalveametnik.
+(2¹) Kui rahvusvahelise laevade põhjustatava merereostuse vältimise konventsiooni II lisa reegli 16 kohaselt on kemikaalitankeri lossimisel nõutud lastioperatsioonide ülevaatus, peab ülevaatuse läbi viima käesoleva seaduse kohaselt tunnustatud kemikaalitankerite lastimisoperatsioonide ülevaataja või Transpordiameti järelevalveametnik.
 
-(2²) Veeteede Ameti järelevalveametniku poolt läbiviidud kemikaalitankeri lastioperatsioonide ülevaatuse eest tasub reeder riigilõivu kümne tööpäeva jooksul pärast ülevaatuse toimumist.
+(2²) Transpordiameti järelevalveametniku poolt läbiviidud kemikaalitankeri lastioperatsioonide ülevaatuse eest tasub reeder riigilõivu kümne tööpäeva jooksul pärast ülevaatuse toimumist.
 
 (2³) Ohtlikku lasti vedav laev, mis tuleb väljaspool Euroopa Liitu asuvast sadamast, peab omama lastisaatja väljastatud ohtliku lasti deklaratsiooni või sellele vastavat teavet.
 
@@ -26,9 +26,9 @@
 
 (4) Lasti saatja või tema volitatud esindaja vastutab lasti ohtlikkuse kohta käiva teabe õigsuse ja edastamise eest.
 
-(5) Eesti sadamast lahkuva ohtliku lastiga laeva, välja arvatud kohalikus rannasõidus sõitva laeva, reeder, kapten või laevaagent peab enne lahkumist esitama Veeteede Ametile käesoleva paragrahvi lõike 9 alusel kehtestatud korras teabe laeva ja ohtliku lasti kohta.
+(5) Eesti sadamast lahkuva ohtliku lastiga laeva, välja arvatud kohalikus rannasõidus sõitva laeva, reeder, kapten või laevaagent peab enne lahkumist esitama Transpordiametile käesoleva paragrahvi lõike 9 alusel kehtestatud korras teabe laeva ja ohtliku lasti kohta.
 
-(6) Kui väljastpoolt Euroopa Liidu liikmesriigi sadamat saabuva ohtliku lastiga laeva sihtsadam või ankruala asub Eestis, peab reeder või kapten või laevaagent enne lahkumissadamast väljumist või kohe pärast sihtsadama või ankruala selgumist esitama Veeteede Ametile käesoleva paragrahvi lõike 9 alusel kehtestatud korras teabe laeva ja ohtliku lasti kohta.
+(6) Kui väljastpoolt Euroopa Liidu liikmesriigi sadamat saabuva ohtliku lastiga laeva sihtsadam või ankruala asub Eestis, peab reeder või kapten või laevaagent enne lahkumissadamast väljumist või kohe pärast sihtsadama või ankruala selgumist esitama Transpordiametile käesoleva paragrahvi lõike 9 alusel kehtestatud korras teabe laeva ja ohtliku lasti kohta.
 
 (7) [Kehtetu]
 
@@ -36,10 +36,10 @@
 
 (9) Ohtlikust lastist teavitamise korra ja esitatavate andmete loetelu kehtestab valdkonna eest vastutav minister.
 
-(10) Laeva kapten on kohustatud teavitama Veeteede Ametit Eesti veeteedel ohtliku lastiga toimunud õnnetusest. Eesti merealadest väljaspool on Eesti riigilippu kandva laeva kapten kohustatud teavitama vastava riigi pädevat asutust ja Veeteede Ametit.
+(10) Laeva kapten on kohustatud teavitama Transpordiametit Eesti veeteedel ohtliku lastiga toimunud õnnetusest. Eesti merealadest väljaspool on Eesti riigilippu kandva laeva kapten kohustatud teavitama vastava riigi pädevat asutust ja Transpordiametit.
 
-(10¹) Laevaõnnetuse või ohtliku juhtumi toimumisel peab reeder, kapten või laeval veetava ohtliku lasti omanik esitama Veeteede Ametile viimase nõudmisel ohtliku lasti deklaratsiooni või sellele vastava teabe.
+(10¹) Laevaõnnetuse või ohtliku juhtumi toimumisel peab reeder, kapten või laeval veetava ohtliku lasti omanik esitama Transpordiametile viimase nõudmisel ohtliku lasti deklaratsiooni või sellele vastava teabe.
 
-(11) Veeteede Amet võtab vastu teabe laevadega saabuva ja lahkuva ohtliku lasti kohta, töötleb ja analüüsib teavet ohtliku lasti kohta, teeb vastavaid kokkuvõtteid, vastutab teabe säilimise eest ja edastab teabe ohtliku lasti kohta käesoleva paragrahvi lõike 12 alusel kehtestatud korra kohaselt.
+(11) Transpordiamet võtab vastu teabe laevadega saabuva ja lahkuva ohtliku lasti kohta, töötleb ja analüüsib teavet ohtliku lasti kohta, teeb vastavaid kokkuvõtteid, vastutab teabe säilimise eest ja edastab teabe ohtliku lasti kohta käesoleva paragrahvi lõike 12 alusel kehtestatud korra kohaselt.
 
 (12) Huvitatud isikutele ohtliku lasti kohta käiva teabe edastamise korra kehtestab valdkonna eest vastutav minister.

@@ -6,8 +6,8 @@
 
 (3) [Kehtetu]
 
-(4) Navigatsioonimärgi lähedusse või mõjupiirkonda on keelatud paigaldada tulesid, mis segavad navigatsioonimärgi eristamist. Veeteede Ameti ettekirjutusel või sadamakapteni nõudmisel tuleb segavad tuled eemaldada.
+(4) Navigatsioonimärgi lähedusse või mõjupiirkonda on keelatud paigaldada tulesid, mis segavad navigatsioonimärgi eristamist. Transpordiameti ettekirjutusel või sadamakapteni nõudmisel tuleb segavad tuled eemaldada.
 
-(5) Silla, õhuliini, veealuse kaabli, torujuhtme või muu sellise rajatise on selle omanik kohustatud veeteel tähistama Veeteede Ameti nõudmisel.
+(5) Silla, õhuliini, veealuse kaabli, torujuhtme või muu sellise rajatise on selle omanik kohustatud veeteel tähistama Transpordiameti nõudmisel.
 
-(6) Veeteede Ametil on õigus kinnisasja omaniku või valdaja nõusolekuta navigatsioonimärgi mõjupiirkonnas kasvavat taimestikku piirata või seda eemaldada, kui see takistab navigatsioonimärgi nähtavust. Veeteede Amet teavitab eelnevalt kinnisasja omanikku või valdajat taimestiku piiramise või eemaldamise vajadusest.
+(6) Transpordiametil on õigus kinnisasja omaniku või valdaja nõusolekuta navigatsioonimärgi mõjupiirkonnas kasvavat taimestikku piirata või seda eemaldada, kui see takistab navigatsioonimärgi nähtavust. Transpordiamet teavitab eelnevalt kinnisasja omanikku või valdajat taimestiku piiramise või eemaldamise vajadusest.

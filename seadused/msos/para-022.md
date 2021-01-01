@@ -4,6 +4,6 @@
 
 (2) Ohutu mehitatuse tunnistuse vormi kehtestab valdkonna eest vastutav minister.
 
-(3) Laeva ohutu mehitatuse tunnistuse väljastab Veeteede Amet.
+(3) Laeva ohutu mehitatuse tunnistuse väljastab Transpordiamet.
 
-(4) Veeteede Amet tunnistab ohutu mehitatuse tunnistuse kehtetuks, kui laeva tehniliste seadmete seisund ei taga ohutust laevapere miinimumkoosseisuga.
+(4) Transpordiamet tunnistab ohutu mehitatuse tunnistuse kehtetuks, kui laeva tehniliste seadmete seisund ei taga ohutust laevapere miinimumkoosseisuga.

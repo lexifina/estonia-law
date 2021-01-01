@@ -2,9 +2,9 @@
 
 (1) Laevaliikluse korraldamise süsteemi eesmärk on laevaliikluse ohutuse suurendamine ning keskkonnariskide vähendamine üldkasutataval veeteel.
 
-(2) Veeteede Amet korraldab käesoleva paragrahvi lõikes 1 nimetatud süsteemi tööd.
+(2) Transpordiamet korraldab käesoleva paragrahvi lõikes 1 nimetatud süsteemi tööd.
 
-(2¹) Veeteede Amet salvestab laevaliikluse korraldamise käigus kogutud informatsiooni. Kogutud informatsiooni säilitatakse vähemalt 30 päeva.
+(2¹) Transpordiamet salvestab laevaliikluse korraldamise käigus kogutud informatsiooni. Kogutud informatsiooni säilitatakse vähemalt 30 päeva.
 
 (2²) Laevaliikluse korraldamise süsteemi tööpiirkond jaguneb laevaliiklusteeninduse piirkonnaks ja Soome lahe laevaettekannete süsteemi piirkonnaks.
 
@@ -18,10 +18,10 @@
 
 (4¹) Laevaliikluse korraldamise süsteemi operaatorite kvalifikatsiooniastmed on operaator ja vanemoperaator.
 
-(4²) Veeteede Amet väljastab laevaliikluse korraldamise süsteemi operaatori kutsetunnistuse ja teenistusraamatu. Tunnistuse ja teenistusraamatu väljastamise eelduseks on läbitud kutsekoolitus ja edukalt sooritatud laevaliikluse korraldamise süsteemi operaatori kvalifikatsioonieksam. Andmed koolituse kohta ning eksamitulemused märgib teenistusraamatusse Veeteede Amet koolitaja andmete alusel.
+(4²) Transpordiamet väljastab laevaliikluse korraldamise süsteemi operaatori kutsetunnistuse ja teenistusraamatu. Tunnistuse ja teenistusraamatu väljastamise eelduseks on läbitud kutsekoolitus ja edukalt sooritatud laevaliikluse korraldamise süsteemi operaatori kvalifikatsioonieksam. Andmed koolituse kohta ning eksamitulemused märgib teenistusraamatusse Transpordiamet koolitaja andmete alusel.
 
 (5) Laevaliikluse korraldamise süsteemi operaatori koolitus- ja kvalifikatsiooninõuded, kutsetunnistuse vormi ja väljastamise korra ning operaatori atesteerimise korra kehtestab valdkonna eest vastutav minister.
 
-(6) Laevaliikluse korraldamise süsteemi operaatori kvalifikatsioonieksami korraldab ja operaatori kutsetunnistuse väljastab Veeteede Amet.
+(6) Laevaliikluse korraldamise süsteemi operaatori kvalifikatsioonieksami korraldab ja operaatori kutsetunnistuse väljastab Transpordiamet.
 
 (7) Laevaliikluse korraldamise süsteemi operaatori ja vanemoperaatori kutsetunnistuse, teenistusraamatu või teenistusraamatu kinnituslehe väljastamise eest tuleb tasuda riigilõivu.

@@ -18,7 +18,7 @@
 
 - 8) käesoleva seaduse § 55 lõike 2 alusel kehtestatud lootsimise korras määratud ankrualale saabuvad ja sealt lahkuvad laevad.
 
-(1¹) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud sadamateenuste osutamisega seotud laeva reeder peab vabastuse saamiseks teatama Veeteede Ametile ja käesoleva seaduse § 56 lõikes 1 nimetatud lootsiteenuse osutajale laeva nime, IMO numbri, lipuriigi ja kogumahutavuse vähemalt viis tööpäeva enne nimetatud laevaga sadamateenuse osutamise alustamist sadamas.
+(1¹) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud sadamateenuste osutamisega seotud laeva reeder peab vabastuse saamiseks teatama Transpordiametile ja käesoleva seaduse § 56 lõikes 1 nimetatud lootsiteenuse osutajale laeva nime, IMO numbri, lipuriigi ja kogumahutavuse vähemalt viis tööpäeva enne nimetatud laevaga sadamateenuse osutamise alustamist sadamas.
 
 (2) Eesti riigilippu kandev laev kogumahutavusega alla 20 000 on kohustusliku lootsimise piirkonnas lootsimisest vabastatud, välja arvatud sadamasse sissesõidul ja sadamast väljasõidul ning sadama akvatooriumil.
 

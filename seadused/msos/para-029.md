@@ -1,6 +1,6 @@
 # § 29. Meremeeste register
 
-(1) Meremeeste registrit peab Veeteede Amet.
+(1) Meremeeste registrit peab Transpordiamet.
 
 (2) Meremeeste registri asutamise, pidamise ja likvideerimise korra kehtestab valdkonna eest vastutav minister.
 
