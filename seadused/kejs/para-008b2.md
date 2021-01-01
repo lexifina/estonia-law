@@ -16,7 +16,7 @@
 
 - 7) teated eripüügi kohta;
 
-- 8) Keskkonnainspektsiooni keskkonnajärelevalve tööplaan;
+- 8) Keskkonnaameti keskkonnajärelevalve tööplaan;
 
 - 9) haldusmenetlused;
 
