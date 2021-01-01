@@ -1,3 +1,3 @@
 # § 91. Kalapüügiseaduse muutmine
 
-Kalapüügiseaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
