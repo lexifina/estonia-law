@@ -16,7 +16,7 @@
 
 - 2) asjaomaseid asutusi;
 
-- 3) Keskkonnainspektsiooni;
+- 3) Keskkonnaametit, kui otsustajaks ei ole Keskkonnaamet;
 
 - 4) kavandatava tegevusega eeldatavalt oluliselt mõjutatava kaitstava loodusobjekti valitsejat;
 
