@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse §-s 4 sätestatud eesmärkide saavutamiseks täidab Rahvusringhääling järgmisi avalikke ülesandeid:
 
-- 1) toodab vähemalt kahte teleprogrammi ja nelja ööpäevaringset raadioprogrammi. Programmid peavad olema avalikkusele üldkasutatavate vahenditega kättesaadavad. Teleprogrammide originaalsaated peavad Rahvusringhäälingu võimaluste piires olema maksimaalselt kättesaadavad vaegkuuljatele;
+- 1) toodab vähemalt kahte teleprogrammi ja nelja ööpäevaringset raadioprogrammi. Programmid peavad olema avalikkusele üldkasutatavate vahenditega kättesaadavad. Teleprogrammide originaalsaated peavad Rahvusringhäälingu võimaluste piires olema maksimaalselt kättesaadavad kuulmispuudega inimestele;
 
 - 2) teeb elektroonilise side võrkude kaudu mõistlikus mahus kättesaadavaks käesoleva lõike punktis 1 nimetatud programmid ning saadete arhiivi;
 
