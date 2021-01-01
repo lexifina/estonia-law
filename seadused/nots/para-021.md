@@ -1,8 +1,8 @@
 # § 21. Notari asendaja
 
-(1) Notari asendajaks võib olla teine notar, endine notar või piisava praktilise kogemusega notarikandidaat.
+(1) Notari asendajaks võib olla teine notar, endine notar või piisava praktilise kogemusega notarikandidaat, kes on sooritanud käesoleva seaduse § 25 lõikes 2¹ nimetatud notarikandidaadi arvestuse.
 
-(2) Notari taotlusel võidakse nimetada notari asendajaks ka mõni teine Euroopa Liidu liikmesriigi kodanik, kes vastab notarile esitatavatele nõuetele (välja arvatud kandidaaditeenistuse läbimine ja notarieksami sooritamine) ning on sooritanud notari asendaja eksami. Eksamikomisjoni koosseisu ja töökorra kinnitab valdkonna eest vastutav minister.
+(2) Notari taotlusel võidakse nimetada notari asendajaks ka mõni teine Euroopa Liidu liikmesriigi kodanik, kes vastab notarile esitatavatele nõuetele (välja arvatud kandidaaditeenistuse läbimine ja notarikandidaadi hindamise sooritamine) ning on sooritanud notari asendaja eksami. Eksamikomisjoni koosseisu ja töökorra kinnitab Notarite Koda.
 
 (2¹) Käesoleva paragrahvi lõikes 2 nimetatud juhul kontrollitakse enne notari asendajaks taotleja eksamile lubamist taotleja usaldusväärsust vastavalt kohtute seaduse §-le 117¹.
 

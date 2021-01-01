@@ -18,6 +18,8 @@
 
 - 7) revisjonikomisjoni valimine;
 
+- 7¹) eksamikomisjoni valimine;
+
 - 8) aukohtu valimine;
 
 - 9) audiitori määramine.

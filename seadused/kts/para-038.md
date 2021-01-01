@@ -8,7 +8,9 @@
 
 - 3) üle 12 800-eurose hagi hinna korral on tasu 278 eurot.
 
-(2) Kui hagi tagamise määrus käsitleb mitterahalist nõuet või kui hagi hind on määramata või kui hagi on hinnata, samuti hagi tagamise tühistamise määruse või kohtuotsuse täitmise korral on kohtutäituri põhitasu 92 eurot.
+(1¹) Kui hagi tagamise määrus käsitleb laeva arestimist, on kohtutäituri põhitasu 600 eurot.
+
+(2) Kui hagi tagamise määrus käsitleb mitterahalist nõuet või kui hagi hind on määramata või kui hagi on hinnata, samuti hagi tagamise tühistamise määruse või kohtuotsuse täitmise korral on kohtutäituri põhitasu 100 eurot.
 
 (3) Kui hagi tagamise määrus käsitleb nii rahalist nõuet kui ka mitterahalist nõuet, liidetakse käesoleva paragrahvi lõigetes 1 ja 2 ettenähtud tasumäärad.
 

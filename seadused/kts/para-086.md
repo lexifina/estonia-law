@@ -22,9 +22,9 @@
 
 - 2) valib kaks kohtutäiturit revisjonikomisjoni töös osalemiseks;
 
-- 3) valib kolm kohtutäiturit aukohtu töös osalemiseks;
+- 3) valib neli kohtutäiturit aukohtu töös osalemiseks;
 
-- 4) valib kaks kohtutäiturit ja kaks kohtutäiturite asendusliiget eksamikomisjoni töös osalemiseks;
+- 4) valib kolm kohtutäiturit ja kaks kohtutäiturite asendusliiget eksamikomisjoni töös osalemiseks;
 
 - 5) kehtestab kohtutäiturite liikmemaksu suuruse;
 
@@ -40,9 +40,9 @@
 
 - 2) valib kaks pankrotihaldurit revisjonikomisjoni töös osalemiseks;
 
-- 3) valib kolm pankrotihaldurit aukohtu töös osalemiseks;
+- 3) valib neli pankrotihaldurit aukohtu töös osalemiseks;
 
-- 4) valib kaks pankrotihaldurit ja kaks pankrotihaldurite asendusliiget eksamikomisjoni töös osalemiseks;
+- 4) valib kolm pankrotihaldurit ja kaks pankrotihaldurite asendusliiget eksamikomisjoni töös osalemiseks;
 
 - 5) kehtestab pankrotihaldurite liikmemaksu suuruse;
 

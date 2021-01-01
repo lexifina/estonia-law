@@ -20,6 +20,10 @@
 
 - 1¹) kui notari suhtes on välja kuulutatud pankrot või kui pankrotimenetlus on lõpetatud raugemise tõttu;
 
+- 1²) kui notaril jäävad käesoleva seaduse §-s 7¹ nimetatud eksam ja hindamisvestlus sooritamata;
+
+- 1³) kui notar jätab mõjuva põhjuseta käesoleva seaduse § 12¹ lõikes 4 nimetatud vestlusele kahel korral ilmumata või ei soorita vestlust teisel katsel;
+
 - 2) raske ametialase üleastumise korral;
 
 - 3) [Kehtetu]

@@ -6,7 +6,7 @@
 
 (1²) Käesoleva paragrahvi lõikes 1 nimetatud dokumendid salvestab notar ka digitaalsesse notariaalarhiivi notarite elektroonilises infosüsteemis.
 
-(2) Notar annab ametist lahkumisel või teise tööpiirkonda üleminekul käesoleva paragrahvi lõike 1 kohaselt riigile kuuluvad dokumendid üle tööpiirkonnajärgsele riigi arhiivile. Notari surma või raske haiguse korral teeb seda Notarite Koja esindaja. Dokumente võib üle anda ametisoleku ajal.
+(2) Notar annab ametist lahkumisel või teise tööpiirkonda üleminekul käesoleva paragrahvi lõike 1 kohaselt riigile kuuluvad dokumendid üle tööpiirkonnajärgsele riigi arhiivile. Notari surma või raske haiguse korral teeb seda Notarite Koja esindaja. Dokumente võib üle anda ametisoleku ajal. Digitaalset notariaalarhiivi riigi arhiivile üle ei anta.
 
 (3) Valdkonna eest vastutava ministri korraldusel võib notari dokumentide ülevõtmise teha kohustuslikuks ajutiselt täitmata notari ametikohale nimetatud notari asendajale. Valdkonna eest vastutava ministri korraldusel võib teisele samas tööpiirkonnas ametit pidavale notarile teha kohustuslikuks notari dokumentide ülevõtmise, mis on vajalikud alustatud toimingute lõpuleviimiseks.
 

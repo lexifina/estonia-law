@@ -1,7 +1,7 @@
-# § 27. Notarieksam
+# § 27. Notarikandidaadi hindamine
 
-(1) Väljaõppeprogrammi edukalt täitnud notarikandidaat peab sooritama notarieksami. Eksamikomisjoni koosseisu ja töökorra kinnitab valdkonna eest vastutav minister.
+(1) Väljaõppeprogrammi edukalt täitnud notarikandidaati hinnatakse Notarite Koja sätestatud tingimustel ja korras. Notarikandidaadi hindamise korraldab eksamikomisjon. Hindamise eesmärk on selgitada välja kandidaaditeenistuse käigus teadmiste ja oskuste omandamine ning notarina töötamise eeldused.
 
-(2) Notarikandidaat esitab enne notarieksamit Notarite Kojale aruande väljaõppe kohta.
+(2) Notarikandidaat esitab enne hindamist Notarite Kojale aruande väljaõppe kohta.
 
-(3) Notarikandidaati juhendav notar esitab enne notarieksamit Notarite Kojale arvamuse notarikandidaadi sobivuse kohta notarina töötamiseks.
+(3) Notarikandidaati juhendav notar esitab enne hindamist Notarite Kojale arvamuse notarikandidaadi notarina töötamise sobivuse kohta.

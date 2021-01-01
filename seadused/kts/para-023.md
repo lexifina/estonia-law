@@ -6,7 +6,7 @@
 
 (3) Kohtutäituri büroo töötaja on pädev kohtutäituri nimel ja vastutusel toimetama kätte dokumente ning abistama kohtutäiturit ametitegevuses. Kohtutäituri abi on pädev tegema kohtutäituri nimel ja vastutusel kõiki ametitoiminguid, mida kohtutäitur ei pea käesoleva seaduse § 7 lõike 1 kohaselt tegema isiklikult.
 
-(4) Kohtutäituri abi, kes on kohtutäituri abina töötanud vähemalt ühe aasta, võib käesolevas seaduses ettenähtud juhtudel ja korras asendada kohtutäiturit.
+(4) Kohtutäituri abi, kes on kohtutäituri abina asunud tööle enne kolme aasta möödumist tema kohtutäituri ametist vabastamisest käesoleva seaduse § 21 lõike 1 alusel või on vaheaegadeta töötanud kohtutäituri abina vähemalt ühe aasta, võib käesolevas seaduses ettenähtud juhtudel ja korras asendada kohtutäiturit.
 
 (5) Kohtutäitur, kes on ametis olnud üle kahe aasta, peab tagama, et tema büroos töötab vähemalt üks kohtutäituri abi. Ametikogu juhatus võib kohtutäituri mõjuval põhjusel nimetatud kohustuse täitmisest tähtajaliselt vabastada.
 
