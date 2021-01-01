@@ -10,7 +10,7 @@
 
 (5) Karistusseadustiku § 261 lõigetes 1 ja 3 ning §-s 262 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet ning valla- või linnavalitsus.
 
-(6) Karistusseadustiku §-s 270 ettenähtud väärtegude kohtuväline menetleja on Veeteede Amet.
+(6) Karistusseadustiku §-s 270 ettenähtud väärtegude kohtuväline menetleja on Transpordiamet.
 
 (7) Karistusseadustiku § 277 lõigetes 1 ja 1¹ ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet, Kaitsepolitseiamet, Maksu- ja Tolliamet ning Päästeamet.
 
@@ -24,11 +24,11 @@
 
 (12) Karistusseadustiku § 339 lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet ning Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
-(13) Karistusseadustiku §-s 352 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet, Keskkonnainspektsioon ning Päästeamet.
+(13) Karistusseadustiku §-s 352 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet, Keskkonnaamet ning Päästeamet.
 
-(14) Karistusseadustiku § 353 lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on Keskkonnainspektsioon ning liiklusnõuete osas Politsei- ja Piirivalveamet.
+(14) Karistusseadustiku § 353 lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on Keskkonnaamet ning liiklusnõuete osas Politsei- ja Piirivalveamet.
 
-(15) Karistusseadustiku §-des 362 ja 366 ettenähtud väärtegude kohtuväline menetleja on Keskkonnainspektsioon.
+(15) Karistusseadustiku §-des 362 ja 366 ettenähtud väärtegude kohtuväline menetleja on Keskkonnaamet.
 
 (16) Karistusseadustiku § 372 lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet ning korrakaitseorgan.
 
