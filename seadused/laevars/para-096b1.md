@@ -8,7 +8,7 @@
 
 - 2) laevapereta prahitud laeva on 24 kuu jooksul kontrollimise käigus vähemalt kahel korral kinni peetud sadamariigi kontrolli poolt;
 
-- 3) arestitud või sadamariigi kontrolli või Veeteede Ameti järelevalveametniku poolt kinnipeetud laevapereta prahitud laev on ilma loata sadamast lahkunud;
+- 3) arestitud või sadamariigi kontrolli või Transpordiameti järelevalveametniku poolt kinnipeetud laevapereta prahitud laev on ilma loata sadamast lahkunud;
 
 - 4) laevapereta prahitud laeva omanikku või prahtijat on karistatud teo eest, mis on Eesti karistusseadustiku kohaselt esimese astme kuritegu;
 
@@ -26,6 +26,6 @@
 
 (4) Prahtija peab pärast laeva esimesest või teisest laevapereta prahitud laevade registrist kustutamist talle väljastatud ajutise liputunnistuse või laevapereta prahitud laeva liputunnistuse registripidajale viivitamata tagastama.
 
-(5) Prahtija taotlusel väljastab Veeteede Amet käesoleva seaduse § 96 lõikes 4 nimetatud tunnistuse.
+(5) Prahtija taotlusel väljastab Transpordiamet käesoleva seaduse § 96 lõikes 4 nimetatud tunnistuse.
 
 (6) Kui laev kustutatakse teisest laevapereta prahitud laevade registrist registripidaja algatusel, ei tagastata prahtijale juba tasutud registritasu.

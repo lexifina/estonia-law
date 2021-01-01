@@ -1,3 +1,3 @@
-# § 91. Veeteede Ameti pädevus
+# § 91. Transpordiameti pädevus
 
-Kõik esimese ja teise laevapereta prahitud laevade registri pidamisega seotud toimingud tehakse Veeteede Ameti otsuse alusel.
+Kõik esimese ja teise laevapereta prahitud laevade registri pidamisega seotud toimingud tehakse Transpordiameti otsuse alusel.

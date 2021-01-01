@@ -6,7 +6,7 @@
 
 (3) Laeva kustutamiseks esimesest või teisest laevapereta prahitud laevade registrist prahtija algatusel peab prahtija esitama kirjaliku avalduse ja tagastama laevapereta prahitud laeva ajutise liputunnistuse või laevapereta prahitud laeva liputunnistuse. Laeva kustutamiseks esimesest või teisest laevapereta prahitud laevade registrist tuleb tasuda riigilõivu.
 
-(4) Prahtija taotlusel väljastab Veeteede Amet eesti- ja ingliskeelse tunnistuse välismaa laeva kustutamise kohta laevapereta prahitud laevade registrist.
+(4) Prahtija taotlusel väljastab Transpordiamet eesti- ja ingliskeelse tunnistuse välismaa laeva kustutamise kohta laevapereta prahitud laevade registrist.
 
 (5) Laevapereta prahitud laeva registrist kustutamise tunnistust ei väljastata enne registriosa sulgemist ja liputunnistuse registripidajale tagastamist või väljaantud liputunnistuse hävimise kinnitamist või kadumise põhistamist.
 

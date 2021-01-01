@@ -4,4 +4,4 @@
 
 (2) Ehitatava laeva kinnistamist võib taotleda ka isik, kes täitedokumendi alusel võib nõuda laeva realiseerimist või laevahüpoteegi kinnistamist.
 
-(3) Käesolevas paragrahvis nimetatud kinnistamise eelduseks olevad dokumendid esitatakse laevakinnistusraamatu pidajale elektrooniliselt, posti teel või Veeteede Ameti kaudu.
+(3) Käesolevas paragrahvis nimetatud kinnistamise eelduseks olevad dokumendid esitatakse laevakinnistusraamatu pidajale elektrooniliselt, posti teel või Transpordiameti kaudu.

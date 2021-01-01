@@ -1,3 +1,3 @@
-# § 60. Veeteede Ameti informeerimine
+# § 60. Transpordiameti informeerimine
 
-Kohus informeerib viivitamata Veeteede Ametit igast laeva kinnistamisest või kustutamisest.
+Kohus informeerib viivitamata Transpordiametit igast laeva kinnistamisest või kustutamisest.

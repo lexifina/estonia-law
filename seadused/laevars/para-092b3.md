@@ -6,4 +6,4 @@
 
 (3) Teises laevapereta prahitud laevade registris registreeritud laeva eest registritasu tasumata jätmisel ei jätkata laevale registriteenuse osutamist ega pikendata laeva registreeringut ja registripidaja võib laeva teisest laevapereta prahitud laevade registrist kustutada.
 
-(4) Registritasu laekub riigieelarvesse. Registritasu makseteatise väljastab Veeteede Amet.
+(4) Registritasu laekub riigieelarvesse. Registritasu makseteatise väljastab Transpordiamet.
