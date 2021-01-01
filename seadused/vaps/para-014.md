@@ -14,4 +14,4 @@
 
 - 6) inimese immuunpuudulikkuse (AIDS-i) viirusega nakatunud meditsiinitöötajatel, kes on saanud nakkuse oma töökohustuste täitmisel, olenemata vanusest ja pensionistaažist;
 
-- 7) linnasisestel regulaarliinidel töötavatel autobussi- (v.a mikrobuss), trammi- ja trollijuhtidel rohkem kui 40 000 elanikuga linnades 5 aastat enne riikliku pensionikindlustuse seaduse § 7 lõikes 1 või 2 sätestatud vanusesse jõudmist, kui nad on töötanud sellel kutsealal vähemalt 25 aastat.
+- 7) linnasisestel regulaarliinidel töötavatel autobussi- (v.a mikrobuss), trammi- ja trollijuhtidel rohkem kui 40 000 elanikuga linnades 5 aastat enne riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanusesse jõudmist, kui nad on töötanud sellel kutsealal vähemalt 25 aastat.
