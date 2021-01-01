@@ -18,6 +18,6 @@
 
 (3) Osafondi arvel ei hüvitata investeeringut, mille omanikul on sama investeerimisasutuse ees sissenõutavaks muutunud kohustusi, nende kohustuste ulatuses.
 
-(4) Osafondi arvel ei hüvitata investeeringut, mis on konfiskeeritud rahapesu või terrorismi rahastamise kohtuasjas süüdimõistva otsusega. Kui investeeringu käsutamine on piiratud rahapesu andmebüroo ettekirjutusega või investeering on arestitud kriminaalmenetluses rahapesu või terrorismi rahastamise kohtuasjas, peatub selle hüvitamine kuni ettekirjutuse kehtetuks tunnistamiseni või otsuse jõustumiseni.
+(4) Osafondi arvel ei hüvitata investeeringut, mis on konfiskeeritud rahapesu või terrorismi rahastamise kohtuasjas süüdimõistva otsusega. Kui investeeringu käsutamine on piiratud Rahapesu Andmebüroo ettekirjutusega või investeering on arestitud kriminaalmenetluses rahapesu või terrorismi rahastamise kohtuasjas, peatub selle hüvitamine kuni ettekirjutuse kehtetuks tunnistamiseni või otsuse jõustumiseni.
 
 (5) [Kehtetu]

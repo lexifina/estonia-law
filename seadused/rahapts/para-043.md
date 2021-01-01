@@ -8,4 +8,4 @@
 
 - 2) [Kehtetu]
 
-(3) Kui käesoleva paragrahvi lõikes 1 või 2 kirjeldatud tingimustel oleks tehingu tegemata jätmine võimatu või kui tehingu tegemata jätmine või ärisuhte lõpetamine võib takistada kahtlasest tehingust kasusaajate tabamiseks tehtavaid jõupingutusi, võib kohustatud isik tehingu siiski teha või ärisuhtega jätkata, teavitades rahapesu andmebürood kohe pärast tehingu tegemist või ärisuhte jätkamise otsustamist käesoleva seaduse §-s 49 sätestatud korras.
+(3) Kui käesoleva paragrahvi lõikes 1 või 2 kirjeldatud tingimustel oleks tehingu tegemata jätmine võimatu või kui tehingu tegemata jätmine või ärisuhte lõpetamine võib takistada kahtlasest tehingust kasusaajate tabamiseks tehtavaid jõupingutusi, võib kohustatud isik tehingu siiski teha või ärisuhtega jätkata, teavitades Rahapesu Andmebürood kohe pärast tehingu tegemist või ärisuhte jätkamise otsustamist käesoleva seaduse §-s 49 sätestatud korras.

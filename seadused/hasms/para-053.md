@@ -28,4 +28,4 @@
 
 - 5) teabe kõikidest panuse tegemise, hasartmängukorraldaja kontole panuste tegemiseks tehtud maksetega seonduva arvepidamise või võitude väljamaksmisega tekkivatest kuludest, mis jäävad mängija kanda või mis kuuluvad tasaarveldamisele mängija saadud võidust või hasartmängukorraldaja kontole panuste tegemiseks tehtud maksetest.
 
-(3) Käesoleva paragrahvi lõike 1 punktides 2–4 nimetatud andmeid tuleb säilitada vähemalt viis aastat viisil, mis võimaldab nende esitamist Maksu- ja Tolliameti, politsei või rahapesu andmebüroo päringule vastates.
+(3) Käesoleva paragrahvi lõike 1 punktides 2–4 nimetatud andmeid tuleb säilitada vähemalt viis aastat viisil, mis võimaldab nende esitamist Maksu- ja Tolliameti, politsei või Rahapesu Andmebüroo päringule vastates.

@@ -28,7 +28,7 @@
 
 5. peatükk Tegevus rahapesu ja terrorismi rahastamise kahtluse korral
 
-6. peatükk Rahapesu andmebüroo
+6. peatükk Rahapesu Andmebüroo
 
 7. peatükk Järelevalve korraldus
 

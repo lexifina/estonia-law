@@ -1,6 +1,6 @@
 # § 52¹. Teavitaja kaitse
 
-(1) Rahapesu andmebüroo ja Finantsinspektsioon tagavad käesoleva seaduse rikkumisest teatamise fakti, samuti käesoleva seaduse §-s 49 nimetatud teatamise fakti konfidentsiaalsuse ja selle võib avaldada üksnes teate esitanud füüsilise isiku kirjalikul nõusolekul.
+(1) Rahapesu Andmebüroo ja Finantsinspektsioon tagavad käesoleva seaduse rikkumisest teatamise fakti, samuti käesoleva seaduse §-s 49 nimetatud teatamise fakti konfidentsiaalsuse ja selle võib avaldada üksnes teate esitanud füüsilise isiku kirjalikul nõusolekul.
 
 (2) Teatamise fakti võib avaldada prokuratuurile ja uurimisasutusele, kui esineb kahtlus, et teate esitanud isik on rikkunud teatamiskohustust või pannud toime kuriteo.
 

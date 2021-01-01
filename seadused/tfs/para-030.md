@@ -32,7 +32,7 @@
 
 - 2) krediidiasutuse emiteeritud võlaväärtpaberitest, võlatunnistustest ja lihtvekslitest.
 
-(4) Osafondi arvel ei hüvitata hoiust, mis on konfiskeeritud rahapesu või terrorismi rahastamise kohtuasjas süüdimõistva otsusega. Kui hoiuse käsutamine on piiratud rahapesu andmebüroo ettekirjutusega või hoius on arestitud kriminaalmenetluses rahapesu või terrorismi rahastamise asjas, peatub hoiuse hüvitamine kuni ettekirjutuse kehtetuks tunnistamiseni või kohtuotsuse jõustumiseni.
+(4) Osafondi arvel ei hüvitata hoiust, mis on konfiskeeritud rahapesu või terrorismi rahastamise kohtuasjas süüdimõistva otsusega. Kui hoiuse käsutamine on piiratud Rahapesu Andmebüroo ettekirjutusega või hoius on arestitud kriminaalmenetluses rahapesu või terrorismi rahastamise asjas, peatub hoiuse hüvitamine kuni ettekirjutuse kehtetuks tunnistamiseni või kohtuotsuse jõustumiseni.
 
 (5) [Kehtetu]
 

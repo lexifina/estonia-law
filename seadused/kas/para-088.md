@@ -28,7 +28,7 @@
 
 (4²) Krediidiasutusel on õigus avaldada ja ta on kohustatud seoses oma seadusest tulenevate ülesannete täitmisega avaldama pangasaladust sisaldavaid andmeid:
 
-- 1) rahapesu andmebüroole ja Kaitsepolitseiametile rahapesu ja terrorismi rahastamise tõkestamise seaduses ja rahvusvahelise sanktsiooni seaduses ettenähtud juhtudel ja ulatuses;
+- 1) Rahapesu Andmebüroole ja Kaitsepolitseiametile rahapesu ja terrorismi rahastamise tõkestamise seaduses ja rahvusvahelise sanktsiooni seaduses ettenähtud juhtudel ja ulatuses;
 
 - 2) Maksu- ja Tolliametile maksukorralduse seaduses, maksualase teabevahetuse seaduses ja ettevõtlustulu lihtsustatud maksustamise seaduses sätestatud juhtudel ja ulatuses;
 
@@ -46,7 +46,7 @@
 
 - 3) julgeolekuasutusele julgeolekuasutuste seaduses sätestatud ülesannete täitmiseks ning riigisaladuse ja salastatud välisteabe seaduses nimetatud julgeolekukontrolli teostamiseks;
 
-- 3¹) rahapesu andmebüroole rahapesu ja terrorismi rahastamise tõkestamise seaduse §-s 81 sätestatud ulatuses;
+- 3¹) Rahapesu Andmebüroole rahapesu ja terrorismi rahastamise tõkestamise seaduse §-s 81 sätestatud ulatuses;
 
 - 4) Maksu- ja Tolliametile vastavalt maksukorralduse seaduses sätestatule, sealhulgas alustatud väärteomenetluses põhistatud määruse alusel või riikliku järelevalve teostamisel hasartmänguseaduses sätestatud ülesannete täitmiseks;
 

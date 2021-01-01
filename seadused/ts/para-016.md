@@ -8,6 +8,6 @@
 
 (4) Reisijate nimekirjade töötlussüsteemi andmekogu vastutav töötleja võib avaldada andmekogu andmeid teise riigi tolliasutusele liidu õigusakti või välislepingu alusel toimuva tolli- või maksualase koostöö raames.
 
-(5) Reisijate nimekirjade töötlussüsteemi andmekogu andmed ei ole avalikud. Andmekogule on juurdepääs Maksu- ja Tolliametil, Politsei- ja Piirivalveametil, Kaitsepolitseiametil ning Välisluureametil.
+(5) Reisijate nimekirjade töötlussüsteemi andmekogu andmed ei ole avalikud. Andmekogule on juurdepääs Maksu- ja Tolliametil, Politsei- ja Piirivalveametil, Rahapesu Andmebürool, Kaitsepolitseiametil ning Välisluureametil.
 
 (6) Reisijate nimekirjade töötlussüsteemi andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.

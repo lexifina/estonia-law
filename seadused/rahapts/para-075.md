@@ -1,6 +1,6 @@
 # § 75. Tegevusloa kehtetuks tunnistamine
 
-Lisaks majandustegevuse seadustiku üldosa seaduse § 37 lõikes 1 sätestatule tunnistab rahapesu andmebüroo käesoleva seaduse § 70 lõikes 1 nimetatud tegevusloa kehtetuks, kui:
+Lisaks majandustegevuse seadustiku üldosa seaduse § 37 lõikes 1 sätestatule tunnistab Rahapesu Andmebüroo käesoleva seaduse § 70 lõikes 1 nimetatud tegevusloa kehtetuks, kui:
 
 - 1) ettevõtjale on andnud tegevusloa Finantsinspektsioon;
 

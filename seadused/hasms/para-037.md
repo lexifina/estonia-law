@@ -50,7 +50,7 @@
 
 - 4) Maksu- ja Tolliamet seoses maksuasja menetlemisega;
 
-- 5) rahapesu andmebüroo;
+- 5) Rahapesu Andmebüroo;
 
 - 6) julgeolekuasutus julgeolekuasutuste seaduses sätestatud ülesannete täitmiseks;
 

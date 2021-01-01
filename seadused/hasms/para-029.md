@@ -16,4 +16,4 @@
 
 - 7) puudub valla- või linnavalitsuse nõusolek õnnemängu, toto või osavusmängu mängukoha avamiseks.
 
-(2) Korraldusloa andmisest võib keelduda, kui korraldusluba taotletakse kaughasartmängu korraldamiseks ja kaughasartmängu korraldamisel kasutatavat tarkvara sisaldav server asub väljaspool Eestit, arvutikuritegevusvastase konventsiooniga ühinenud riike ja riike, mille pädevad asutused on sõlminud Maksu- ja Tolliameti ning rahapesu andmebürooga koostöökokkuleppe hasartmängude järelevalvega seotud informatsiooni vahetamise kohta.
+(2) Korraldusloa andmisest võib keelduda, kui korraldusluba taotletakse kaughasartmängu korraldamiseks ja kaughasartmängu korraldamisel kasutatavat tarkvara sisaldav server asub väljaspool Eestit, arvutikuritegevusvastase konventsiooniga ühinenud riike ja riike, mille pädevad asutused on sõlminud Maksu- ja Tolliameti ning Rahapesu Andmebürooga koostöökokkuleppe hasartmängude järelevalvega seotud informatsiooni vahetamise kohta.

@@ -16,4 +16,4 @@
 
 - 4) andmed arvelduskontode kohta, mida kasutatakse maksete vahendamiseks korraldaja ning mängijate vahel.
 
-- 5) tõendid serveri asukohariigi hasartmängujärelevalve teostaja ja rahapesu tõkestamisega tegeleva asutuse õigusliku aluse ja võimaluste kohta teha koostööd Maksu- ja Tolliameti ning rahapesu andmebürooga, kui server ei asu Eestis ega arvutikuritegevusvastase konventsiooniga ühinenud riigis ning Maksu- ja Tolliametil ja rahapesu andmebürool puudub koostöökokkulepe serveri asukohariigi pädevate asutustega hasartmängude järelevalvega seotud informatsiooni vahetamise kohta.
+- 5) tõendid serveri asukohariigi hasartmängujärelevalve teostaja ja rahapesu tõkestamisega tegeleva asutuse õigusliku aluse ja võimaluste kohta teha koostööd Maksu- ja Tolliameti ning Rahapesu Andmebürooga, kui server ei asu Eestis ega arvutikuritegevusvastase konventsiooniga ühinenud riigis ning Maksu- ja Tolliametil ja Rahapesu Andmebürool puudub koostöökokkulepe serveri asukohariigi pädevate asutustega hasartmängude järelevalvega seotud informatsiooni vahetamise kohta.
