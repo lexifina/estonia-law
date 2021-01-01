@@ -1,12 +1,12 @@
 # § 23. Hääletajate nimekiri
 
-(1) Rahvastikuregistri vastutav töötleja korraldab rahvastikuregistri andmete alusel iga jaoskonna hääletajate nimekirja koostamise ja trükkimise ning selle jaoskonnakomisjonidele kättetoimetamise hiljemalt seitsmendaks päevaks enne rahvahääletuse päeva. Hääletajate elektroonilised nimekirjad edastatakse riigi valimisteenistusele hiljemalt 13. päevaks enne rahvahääletuse päeva.
+(1) Rahvastikuregistri vastutav töötleja korraldab rahvastikuregistri andmete alusel hääletajate nimekirja koostamise ja edastab hääletajate nimekirja riigi valimisteenistusele hiljemalt 25. päeval enne rahvahääletuse päeva.
 
-(2) Hääletajate nimekirja koostamise aluseks on § 21 lõikes 3 ettenähtud andmed rahvahääletuse päevale eelneva 30. päeva seisuga. Hääletajate nimekirja koostamisel võetakse arvesse ka § 21 lõike 3 punktides 1–5 nimetatud andmetes pärast rahvahääletuse päevale eelnevat 30. päeva tehtud muudatused. Elukoha ja viibimiskoha aadressiandmetes pärast rahvahääletuse päevale eelnevat 30. päeva tehtud muudatusi arvesse ei võeta.
+(2) Hääletajate nimekirja pidamise aluseks on käesoleva seaduse § 21 lõikes 3 ettenähtud andmed rahvahääletuse päevale eelneva 30. päeva seisuga. Hääletajate nimekirja pidamisel võetakse arvesse ka § 21 lõike 3 punktides 1–5 nimetatud andmetes pärast rahvahääletuse päevale eelnevat 30. päeva tehtud muudatused. Elukoha ja viibimiskoha aadressiandmetes pärast rahvahääletuse päevale eelnevat 30. päeva tehtud muudatusi arvesse ei võeta.
 
-(3) Hääletajate nimekirja ei kanta isikut, kelle on karistusregistri andmetel kohus süüdi mõistnud kuriteos ja kes rahvahääletuse päevale eelneva 30. päeva seisuga kannab rahvahääletuse päevani vanglakaristust.
+(3) Hääletajate nimekirja ei kanta andmeid isiku kohta, kelle kohus on karistusregistri andmetel süüdi mõistnud kuriteos ja kes rahvahääletuse päevale eelneva 30. päeva seisuga kannab rahvahääletuse päevani vanglakaristust.
 
-(4) Hääletaja kantakse selle jaoskonna hääletajate nimekirja, mille territooriumil asub tema rahvastikuregistrisse kantud elukoht 30. päeval enne rahvahääletuse päeva. Kui rahvastikuregistrisse ei ole kantud hääletaja elukoha aadressi ja on olemas viibimiskoha aadress, kantakse hääletaja selle hääletusjaoskonna hääletajate nimekirja, mille territooriumil asub tema rahvastikuregistrisse kantud viibimiskoht 30. päeval enne hääletuspäeva. Kui hääletaja elukoha andmed on kantud rahvastikuregistrisse valla või linna, Tallinnas linnaosa täpsusega, kantakse hääletaja käesoleva seaduse § 17 lõike 2 punkti 4 alusel määratud jaoskonna hääletajate nimekirja.
+(4) Hääletaja kohta kantakse hääletajate nimekirja tema rahvastikuregistrisse kantud elukoha aadress rahvahääletuse päevale eelneva 30. päeva seisuga. Kui rahvastikuregistrisse ei ole kantud hääletaja elukoha aadressi ja on olemas viibimiskoha aadress, kantakse hääletajate nimekirja tema viibimiskoha aadress. Kui hääletaja elukoha andmed on kantud rahvastikuregistrisse valla või linna, Tallinnas linnaosa täpsusega, kantakse hääletajate nimekirja tema elukoha andmed valla või linna, Tallinnas linnaosa täpsusega.
 
 (5) Hääletajate nimekirja kantakse hääletaja kohta järgmised andmed:
 
@@ -14,10 +14,6 @@
 
 - 2) isikukood;
 
-- 3) elu- või viibimiskoha aadress.
+- 3) elu- või viibimiskoha aadress;
 
-(6) Hääletajad kantakse hääletajate nimekirja nende perekonnanimede tähestikulises järjekorras.
-
-(7) Hääletajate nimekirja koostaja kirjutab nimekirjale alla hiljemalt seitsmendal päeval enne rahvahääletuse päeva ning jaoskonnakomisjoni esimees rahvahääletuse päeval pärast hääletamise lõppemist. Elektrooniliselt hääletanud hääletajate nimekirjale kirjutab pärast hääletamise lõppemist alla riigi valimisteenistuse juht.
-
-(8) [Kehtetu]
+- 4) märge hääletajale hääletamissedeli väljastamise kohta ning andmed hääletamise aja ja koha kohta.

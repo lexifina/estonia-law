@@ -4,10 +4,12 @@
 
 (2) Eelhääletamine toimub:
 
-- 1) kümnendast kuni seitsmenda päevani enne rahvahääletuse päeva riigi valimisteenistuse määratud jaoskonnas. Hääletamine algab kell 12.00 ja lõpeb kell 20.00;
+- 1) kuuendast kuni kolmanda päevani enne rahvahääletuse päeva käesoleva seaduse § 17 lõike 2 punkti 3 alusel määratud jaoskonnas. Hääletamine algab kell 12.00 ja lõpeb kell 20.00;
 
-- 2) kuuendast päevast kuni neljanda päevani enne rahvahääletuse päeva kõigis jaoskondades. Hääletamine algab kell 12.00 ja lõpeb kell 20.00. Hääletamine hääletaja asukohas, kinnipidamiskohas, haiglas ja ööpäevases hoolekandeasutuses korraldatakse ajavahemikus kella 9.00-st kuni 20.00-ni;
+- 2) teisest kuni esimese päevani enne rahvahääletuse päeva kõigis jaoskondades. Hääletamine algab kell 12.00 ja lõpeb kell 20.00;
 
-- 3) kümnendast päevast kuni neljanda päevani enne rahvahääletuse päeva elektrooniliselt. Hääletamine algab kümnendal päeval enne rahvahääletuse päeva kell 9.00 ja kestab ööpäevaringselt kuni hääletamise lõpuni neljandal päeval enne rahvahääletuse päeva kell 18.00.
+- 3) kuuendast kuni kolmanda päevani enne rahvahääletuse päeva kinnipidamiskohas, haiglas ja ööpäevases hoolekandeasutuses ajavahemikus kella 9.00-st kuni 20.00-ni;
 
-(3) Kodus hääletamine korraldatakse käesolevas seaduses ettenähtud juhtudel rahvahääletuse päeval.
+- 4) kuuendast kuni esimese päevani enne rahvahääletuse päeva elektrooniliselt. Hääletamine algab kuuendal päeval enne rahvahääletuse päeva kell 9.00 ja kestab ööpäevaringselt kuni rahvahääletuse päevale eelneva päeva kella 20.00-ni.
+
+(3) Kodus hääletamine korraldatakse käesolevas seaduses ettenähtud juhtudel teisel ja esimesel päeval enne rahvahääletuse päeva ning rahvahääletuse päeval ajavahemikus kella 9.00-st kuni 20.00-ni.

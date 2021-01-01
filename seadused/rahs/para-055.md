@@ -6,6 +6,6 @@
 
 (3) [Kehtetu]
 
-(4) Hääletajate arvestusega seotud kulud kaetakse riigieelarvest Siseministeeriumi eelarves selleks eraldi ettenähtud rahast või Vabariigi Valitsuse eraldatud summast.
+(4) Rahvastikuregistri hääletajate arvestusega seotud kulud kaetakse riigieelarvest Siseministeeriumi eelarves selleks eraldi ettenähtud rahast või Vabariigi Valitsuse eraldatud summast.
 
 (5) Välisriigis hääletamise korraldamisega seotud kulud kaetakse riigieelarvest Välisministeeriumi eelarves selleks ettenähtud rahast.

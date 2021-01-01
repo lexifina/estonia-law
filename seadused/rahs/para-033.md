@@ -6,6 +6,6 @@
 
 (3) Eelhääletamist korraldavad vähemalt kolm jaoskonnakomisjoni liiget.
 
-(4) Jaoskonnakomisjoni liige märgib hääletanud isiku kohta hääletajate nimekirja hääletamise kuupäeva.
+(4) [Kehtetu]
 
 (5) Jaoskonnakomisjon hoiab hääletamiskasti ja hääletamisdokumente eelhääletamise päevadel ja sellele järgnevatel päevadel selliselt, et neile pääsevad ligi üksnes jaoskonnakomisjoni liikmed.

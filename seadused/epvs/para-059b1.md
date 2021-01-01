@@ -12,7 +12,7 @@
 
 (4) Elektrooniliste häälte lugemiseks kasutavad Vabariigi Valimiskomisjoni liikmed ja riigi valimisteenistus Riigikogu valimise seaduse § 48³ lõikes 3 sätestatud ligipääsuvahendeid, mis tagavad juurdepääsu häälte avamise võtmele.
 
-(5) Riigi valimisteenistus teeb iga valimisjaoskonna ja alaliselt välisriigis hääletanud valijate kohta kindlaks:
+(5) Riigi valimisteenistus teeb iga valla ja linna ning alaliselt välisriigis elavate valijate kohta kindlaks:
 
 - 1) elektroonilisest hääletamisest osavõtnud valijate arvu;
 
@@ -24,7 +24,7 @@
 
 (6) Elektrooniline hääl, mis ei sisalda kandidaadi registreerimisnumbrit või ei ole Vabariigi Valimiskomisjoni kehtestatud vormi kohane, on kehtetu.
 
-(7) Elektrooniliselt antud häälte lugemine on avalik käesoleva seaduse § 57 lõikes 13 sätestatud piiranguid arvestades. Häälte lugemise juures viibivad isikud peavad täitma riigi valimisteenistuse juhi määratud isikute suulisi korraldusi.
+(7) Elektrooniliselt antud häälte lugemine on avalik. Häälte lugemise juures viibivad isikud peavad täitma riigi valimisteenistuse juhi määratud isikute suulisi korraldusi.
 
 (8) Riigi valimisteenistus sisestab hääletamistulemused valimiste infosüsteemi viivitamata.
 

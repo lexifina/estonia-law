@@ -2,13 +2,13 @@
 
 (1) Kui hääletaja soovib hääletada kirja teel, saadab ta sellekohase taotluse oma asukohariigi Eesti välisesindusele. Kui hääletaja asukohariigis Eesti välisesindust ei ole, saadab hääletaja taotluse lähimale Eesti välisesindusele.
 
-(2) Hääletaja, kes on kantud alaliselt välisriigis elavate hääletajate nimekirja:
+(2) Hääletaja, kes on kantud hääletajate nimekirja:
 
 - 1) lisab taotlusele isikut tõendava dokumendi isikuandmete lehekülje koopia;
 
 - 2) märgib taotluses välisriigis oleva elukoha aadressi.
 
-(3) Hääletaja, keda ei ole alaliselt välisriigis elavate hääletajate nimekirjas:
+(3) Hääletaja, keda ei ole hääletajate nimekirjas:
 
 - 1) lisab taotlusele koopiad dokumentidest, mis tõendavad tema isikut ja seda, et tal on hääletamisõigus § 2 kohaselt;
 

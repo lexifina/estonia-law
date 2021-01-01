@@ -1,8 +1,8 @@
 # § 27. Hääletamisruum
 
-(1) Jaoskonnas korraldatakse hääletamine valla- või linnavalitsuse määratud hääletamisruumis. Hääletamiseks rahvahääletuse päeval ja eelhääletamise päevadel võib määrata eri hääletamisruumid.
+(1) Jaoskonnas korraldatakse hääletamine valla- või linnavalitsuse määratud hääletamisruumis või hääletamisruumides. Hääletamiseks rahvahääletuse päeval ja eelhääletamise päevadel võib määrata eri hääletamisruumid.
 
-(2) Hääletamisruumis on hääletamissedelite väljaandmise kohad, hääletamiskabiinid ja hääletamiskast. Jaoskonnas, kus korraldatakse väljaspool elukohajärgset jaoskonda hääletamist, on eelhääletamise ajal hääletamisruumis eraldi hääletamiskabiin ja eraldi hääletamiskast väljaspool elukohajärgset jaoskonda hääletajatele.
+(2) Hääletamisruumis on hääletamissedelite väljaandmise kohad, hääletamiskabiinid ja hääletamiskast.
 
 (3) Hääletajal võimaldatakse hääletamisruumis tutvuda rahvahääletusele pandud seaduseelnõuga.
 
