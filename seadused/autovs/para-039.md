@@ -10,7 +10,7 @@
 
 - 3) veab radioaktiivset materjali.
 
-(3) Autojuhi ADR-i kohase põhi-, eri- või täienduskoolituse läbimist tõendab Maanteeameti antud ADR-i koolitustunnistus.
+(3) Autojuhi ADR-i kohase põhi-, eri- või täienduskoolituse läbimist tõendab Transpordiameti antud ADR-i koolitustunnistus.
 
 (4) Välisriigi, mis on ADR-i liikmesriik, vedaja juures töötava autojuhi ADR-i kohase põhi-, eri- või täienduskoolituse läbimist tõendavaks dokumendiks on ADR-i liikmesriigi pädeva asutuse antud ADR-i koolitustunnistus.
 

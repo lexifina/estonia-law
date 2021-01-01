@@ -1,6 +1,6 @@
 # § 41. Autojuhi ADR-i koolitustunnistuse andmine, andmisest keeldumine ja kehtetuks tunnistamine
 
-(1) Autojuhi ADR-i koolitustunnistuse annab Maanteeamet.
+(1) Autojuhi ADR-i koolitustunnistuse annab Transpordiamet.
 
 (2) Autojuhi ADR-i koolitustunnistuse kehtivusaeg on viis aastat, kui ADR-i nõuetes ei ole sätestatud teisiti.
 

@@ -8,7 +8,7 @@
 
 - 3) erialase kvalifikatsiooni ja töökogemusega lektori allkirjastatud kirjalik nõusolek koolituse tegemiseks.
 
-(2) Veoseveo veokorraldusjuhi koolituse korraldamise tegevusloa taotluse lahendab Majandus- ja Kommunikatsiooniministeerium või tema volitusel Maanteeamet.
+(2) Veoseveo veokorraldusjuhi koolituse korraldamise tegevusloa taotluse lahendab Majandus- ja Kommunikatsiooniministeerium või tema volitusel Transpordiamet.
 
 (3) Veoseveo veokorraldusjuhi koolituse korraldamise tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduse § 19 lõike 2 punktides 1–4 sätestatule järgmised andmed ja dokumendid:
 

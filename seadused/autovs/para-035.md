@@ -10,9 +10,9 @@
 
 (5) Kui ADR-i nõuetes on kohustuslik, siis sellise ohtliku veose autoveol kasutatav auto ja selle haagis peavad olema läbinud ADR-i sõiduki tehnonõuetele vastavuse kontrolli ja neil peab olema asjakohane ohtliku veose autoveole lubamise tunnistus.
 
-(6) Liiklusregistris registreeritud auto ja selle haagise ADR-i sõiduki tehnonõuetele vastavuse kontrolli korraldab ja selle nõuetekohast läbiviimist ning kvaliteeti kontrollib Maanteeamet.
+(6) Liiklusregistris registreeritud auto ja selle haagise ADR-i sõiduki tehnonõuetele vastavuse kontrolli korraldab ja selle nõuetekohast läbiviimist ning kvaliteeti kontrollib Transpordiamet.
 
-(7) Liiklusregistris registreeritud auto ja selle haagise ADR-i sõiduki täiendavatele nõuetele vastavuse või mittevastavuse kohta teeb otsuse Maanteeamet või liiklusseaduse § 191 lõikes 1 nimetatud äriühing, kui ülesande täitmine on talle halduslepinguga üle antud. Nõuetele vastavuse kontroll toimub sõiduki omaniku, valdaja või vastutava kasutaja kulul.
+(7) Liiklusregistris registreeritud auto ja selle haagise ADR-i sõiduki täiendavatele nõuetele vastavuse või mittevastavuse kohta teeb otsuse Transpordiamet või liiklusseaduse § 191 lõikes 1 nimetatud äriühing, kui ülesande täitmine on talle halduslepinguga üle antud. Nõuetele vastavuse kontroll toimub sõiduki omaniku, valdaja või vastutava kasutaja kulul.
 
 (8) Ohtliku veose autoveol võib autos viibida ainult meeskonna liige, kes on käesoleva paragrahvi lõike 17 alusel kehtestatud nõuete kohaselt varustatud ning kellel on kaasas isikut tõendav dokument, kui ADR-i nõuetes ei ole sätestatud teisiti.
 

@@ -1,6 +1,6 @@
 # § 44. Autojuhi koolituse korraldamise tegevusloa taotlemine
 
-(1) Koolituse korraldamise tegevusloa taotluse lahendab Maanteeamet.
+(1) Koolituse korraldamise tegevusloa taotluse lahendab Transpordiamet.
 
 (2) Autojuhi koolituse korraldamise tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduse § 19 lõike 2 punktides 1–4 sätestatule järgmised andmed ja dokumendid:
 
