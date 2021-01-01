@@ -8,7 +8,7 @@
 
 (4) Kui ühenduse tegevusloa taotlejale on enne käesoleva seaduse jõustumist antud ühistranspordiluba, mille kehtetuks tunnistamisest ei ole möödunud kahte aastat ja kehtetuks tunnistamise põhjus on õigusaktidega kehtestatud nõuete rikkumine, keeldutakse taotlejale ühenduse tegevusloa andmisest.
 
-(5) Vedaja, kellele on enne käesoleva seaduse jõustumist antud liiniluba, peab kuue kuu jooksul käesoleva seaduse jõustumisest arvates esitama ja avaldama veotingimused, millega ta seda liini teenindab. Nimetatud kohustuse täitmise üle teostab käesoleva seaduse 12. peatüki alusel riiklikku järelevalvet valla- ja linnaliini puhul valla- ja linnavalitsus, maakonnaliini ning kaugliini puhul Maanteeamet.
+(5) Vedaja, kellele on enne käesoleva seaduse jõustumist antud liiniluba, peab kuue kuu jooksul käesoleva seaduse jõustumisest arvates esitama ja avaldama veotingimused, millega ta seda liini teenindab. Nimetatud kohustuse täitmise üle teostab käesoleva seaduse 12. peatüki alusel riiklikku järelevalvet valla- ja linnaliini puhul valla- ja linnavalitsus, maakonnaliini ning kaugliini puhul Transpordiamet.
 
 (6) Käesoleva seaduse § 48 lõike 3 punktide 2 ja 3 alusel liiniloa andmisel või liiniloa alusel teenindatava kommertsliini sõiduplaani kinnitamisel või sellest keeldumisel arvestatakse käesoleva paragrahvi lõikes 5 nimetatud liiniloa kohta esitatud veotingimusi alates 30. päevast pärast nende esitamist.
 

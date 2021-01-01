@@ -1,6 +1,6 @@
-# § 16. Maanteeameti ülesanded
+# § 16. Transpordiameti ülesanded
 
-(1) Maanteeamet:
+(1) Transpordiamet:
 
 - 1) koordineerib maakondade ja üleriigilise ühistranspordi arengut;
 
@@ -20,4 +20,4 @@
 
 - 9) nõustab valla- ja linnavalitsust ning piirkondlikku ühistranspordikeskust ühistranspordi avaliku teenindamise lepingu koostamise, rakendamise ja liinivõrgu kujundamise teemal.
 
-(2) Maanteeamet võib omavalitsusüksusega kokku leppida omavalitsusüksuse eelarvest avaliku teenindamise lepingu alusel teenindatava kaugliini toetamise ulatuses ja tingimustes.
+(2) Transpordiamet võib omavalitsusüksusega kokku leppida omavalitsusüksuse eelarvest avaliku teenindamise lepingu alusel teenindatava kaugliini toetamise ulatuses ja tingimustes.
