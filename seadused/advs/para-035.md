@@ -30,4 +30,4 @@
 
 (6) Advokatuuri liikmesuse ja advokaadi kutsetegevuse peatamise, samuti advokatuuri liikmesuse ja advokaadi kutsetegevuse õiguse taastamise teate avaldab juhatus väljaandes Ametlikud Teadaanded.
 
-(7) Advokaat, kelle liikmesus või kutsetegevus on peatatud, maksab liikmemaksu üks kümnendik liikmemaksu määrast. Juhatus võib põhjendatud juhtudel isiku avalduse alusel isiku liikmemaksu maksmise kohustusest vabastada.
+(7) Advokaat, kelle liikmesus või kutsetegevus on peatatud, maksab liikmemaksu üldkogu kehtestatud määras.

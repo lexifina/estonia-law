@@ -11,3 +11,5 @@
 - 4) annetustest;
 
 - 5) muudest laekumistest.
+
+(2) Justiitsministeeriumi, koja koosoleku või revisjonikomisjoni nõudel määrab juhatus koja majandustegevuse või majandustegevuse aastaaruande audiitorkontrolli. Audiitorkontrolli teostab koja koosoleku nimetatud audiitor.

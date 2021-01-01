@@ -4,4 +4,4 @@
 
 (2) Tõestamistoiming, mille notar tegi väljaspool Eesti Vabariigi territooriumi, on tühine.
 
-(3) Kaugtõestamise puhul loetakse tõestamistoimingu tegemise kohaks Eesti.
+(3) Kaugtõestamise puhul loetakse tõestamistoimingu tegemise kohaks tõestava notari büroo.

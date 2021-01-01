@@ -12,6 +12,8 @@ Ameti- ja kutsekogu juhatuse ülesanded on sõltuvalt nende ameti- või kutseteg
 
 - 5) teostada haldusjärelevalvet ameti- ja kutsekindlustuse olemasolu üle;
 
+- 5¹) teostada haldusjärelevalvet kohtutäituri ametitegevuse üle;
+
 - 6) koostada hea ameti- või hea kutsetava eelnõu;
 
 - 7) nimetada kohtutäiturile seaduses sätestatud juhtudel asendaja;

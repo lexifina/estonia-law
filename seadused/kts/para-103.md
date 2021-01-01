@@ -1,6 +1,6 @@
 # § 103. Aukohtu otsus
 
-(1) Aukohtu määratavad distsiplinaarkaristused on noomitus ja rahatrahv 64–6400 eurot, mis laekub vastavalt ametikogu või kutsekogu eelarveosasse. Koja aukohus võib rahatrahvi määramise otsuses ette näha, et trahv tasutakse kindlaksmääratud tähtpäevadel osade kaupa ühe aasta jooksul.
+(1) Aukohtu määratavad distsiplinaarkaristused on noomitus ja rahatrahv 64–16 000 eurot, mis laekub vastavalt ametikogu või kutsekogu eelarveosasse. Koja aukohus võib rahatrahvi määramise otsuses ette näha, et trahv tasutakse kindlaksmääratud tähtpäevadel osade kaupa ühe aasta jooksul.
 
 (1¹) Aukohtu otsus distsiplinaarkaristusena määratud rahatrahvi kohta on täitedokumendiks täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses.
 
