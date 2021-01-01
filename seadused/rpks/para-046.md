@@ -15,3 +15,5 @@
 - 3) kolme ja enama ülalpeetava puhul 75 protsenti pensionist.
 
 (5) Kui käesoleva paragrahvi lõigete 3 ja 4 alusel makstav pension ületab isikule määratud, ümberarvutatud ja indekseeritud pensioni suuruse, makstakse pensioni määratud, ümberarvutatud ja indekseeritud suuruses.
+
+(6) Kui isikule makstakse käesoleva seaduse § 25¹ alusel vanaduspensioni, mille suurus on 50 protsenti talle määratud vanaduspensionist, või kui pensioni maksmine on peatatud, määrab Sotsiaalkindlustusamet käesoleva paragrahvi lõigetes 3 ja 4 nimetatud pensionärile vanaduspensioni, mille suurus on 100 protsenti talle arvutatud vanaduspensionist.

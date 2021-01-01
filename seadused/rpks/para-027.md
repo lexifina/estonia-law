@@ -10,4 +10,4 @@
 
 (3) Pensioniõigusliku staaži tõendamiseks vajalike dokumentide loetelu, nõuded dokumentidele ja pensioniõigusliku staaži perioodide arvestamise erisused kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Pensionistaaži arvestamise korra kehtestab Vabariigi Valitsus.
+(4) Pensionistaaži arvestamise korra kehtestab valdkonna eest vastutav minister määrusega.

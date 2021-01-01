@@ -1,6 +1,6 @@
 # § 25. Riikliku pensioni ümberarvutamine
 
-(1) Määratud riiklik pension arvutatakse ümber:
+(1) Riiklik pension arvutatakse ümber:
 
 - 1) sotsiaalkaitse infosüsteemi kantud eelmise aasta isikustatud sotsiaalmaksu andmete alusel – kord aastas alates 1. aprillist;
 

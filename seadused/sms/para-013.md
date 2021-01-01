@@ -30,7 +30,7 @@
 
 (15) Käesoleva seaduse § 6 lõike 1 punktis 5 sätestatud osalise või puuduva töövõime tingimus loetakse täidetuks ka isikul, kellel on tuvastatud vähemalt 40-protsendiline püsiv töövõimetus riikliku pensionikindlustuse seaduse alusel.
 
-(16)
+(16) Käesolevas seaduses sätestatud riikliku pensioni saaja on ka isik, kellele määratud vanaduspensioni maksmine on peatatud riikliku pensionikindlustuse seaduse § 25¹ alusel.
 
 (17) Käesoleva seaduse § 2 lõikes 2 ja § 6¹ lõikes 2 sätestatud kohustust tasuda sotsiaalmaksu kuumääralt ei kohaldata 2020. aasta märtsis, aprillis ja mais.
 

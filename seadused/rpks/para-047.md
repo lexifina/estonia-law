@@ -10,6 +10,8 @@
 
 (2) Riiklikust pensionist tasaarvestatav osa arvutatakse pensionärile maksmiseks ettenähtud pensionist, lähtudes riikliku pensioni üldsummast.
 
+(2¹) Kui isikule makstakse käesoleva seaduse § 25¹ alusel vanaduspensioni, mille suurus on 50 protsenti talle määratud vanaduspensionist, või kui pensioni maksmine on peatatud, määrab Sotsiaalkindlustusamet isikule vanaduspensioni, mille suurus on 100 protsenti, ning tasaarvestatav osa arvutatakse vanaduspensionist, mille suurus on 100 protsenti talle arvutatud vanaduspensionist.
+
 (3) Täitemenetluse seadustiku alusel täitmisele kuuluvate lahendite alusel võib tasaarvestada kuni 50 protsenti riiklikust pensionist, kuid pensionärile säilitatakse seejuures vähemalt 50 protsenti rahvapensioni määrast.
 
 (4) Sotsiaalkindlustusameti otsuse alusel võib riiklikust pensionist tasaarvestada kuni 20 protsenti lisaks tasaarvestamisele, mida tehakse käesoleva paragrahvi lõike 3 alusel, kuid pensionärile säilitatakse seejuures vähemalt 50 protsenti rahvapensioni määrast.

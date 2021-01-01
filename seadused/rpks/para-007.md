@@ -1,10 +1,6 @@
 # § 7. Õigus vanaduspensionile
 
-(1) Õigus vanaduspensionile on isikul:
-
-- 1) kes on saanud 65-aastaseks ja
-
-- 2) kellel on 15 aastat Eestis omandatud käesoleva seaduse §-s 27 sätestatud pensionistaaži.
+(1) Õigus vanaduspensionile on isikul, kes on saanud 65-aastaseks ja kellel on vähemalt 15-aastane Eestis omandatud käesoleva seaduse 8. peatükis sätestatud pensionistaaž.
 
 (1¹) Vanaduspensioniea järkjärguliseks tõstmiseks tekib õigus vanaduspensionile enne käesoleva paragrahvi lõike 1 punktis 1 sätestatud ea saabumist 1953.–1960. aastal sündinud isikutel alljärgnevalt sätestatud vanuses:
 

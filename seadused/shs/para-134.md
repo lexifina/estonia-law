@@ -22,7 +22,9 @@
 
 - 7) kohaliku omavalitsuse üksus leiab, et toimetulekutoetuse taotleja või tema perekonna kasutuses või omandis olev vara, selle üürimine, rentimine või müümine tagab temale või perekonnale toimetulekuks piisavad elatusvahendid;
 
-- 8) toetuse taotleja või toetust taotleva perekonna liige ei ole kohaliku omavalitsuse üksuse hinnangul muul viisil püüdnud enda ja oma perekonna materiaalset olukorda parandada.
+- 8) toetuse taotleja või toetust taotleva perekonna liige ei ole kohaliku omavalitsuse üksuse hinnangul muul viisil püüdnud enda ja oma perekonna materiaalset olukorda parandada;
+
+- 9) isikule on määratud vanaduspension, aga isik on esitanud avalduse riikliku pensionikindlustuse seaduse § 25¹ alusel pensioni suuruse vähendamiseks või pensioni maksmise peatamiseks.
 
 (5) Kohaliku omavalitsuse üksus ei või jätta toimetulekutoetust määramata käesoleva paragrahvi lõike 4 punktis 7 nimetatud põhjendusel, kui toimetulekutoetuse taotleja või tema perekonna kasutuses või omandis on ainult üks aastaringselt elamiseks kasutatav eluruum ning elamiseks, õppimiseks ja töötamiseks hädavajalikud esemed.
 

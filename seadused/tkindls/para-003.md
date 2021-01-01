@@ -14,7 +14,7 @@
 
 - 4) Vabariigi President, Riigikogu liige, Vabariigi Valitsuse liige, riigikontrolör, õiguskantsler, kohtunik ja kohaliku omavalitsuse üksuse volikogu liige;
 
-- 5) jõudnud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka (edaspidi vanaduspensioniiga) või kellele on määratud riikliku pensionikindlustuse seaduse §-s 9 sätestatud ennetähtaegne vanaduspension;
+- 5) jõudnud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka (edaspidi vanaduspensioniiga) või kellele on määratud sama seaduse alusel ennetähtaegne või paindlik vanaduspension;
 
 - 6) teenuse osutaja või kauba müüja ettevõtlustulu lihtsustatud maksustamise seaduse tähenduses.
 
