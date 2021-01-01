@@ -20,4 +20,4 @@
 
 (4¹) Kui saastetasu maksja on kõrvaldanud lepingu täitmises esinenud puudused, on tal õigus esitada käsitletava kvartali kohta uus keskkonnatasu deklaratsioon, milles on arvesse võetud saastetasu asendamine.
 
-(5) Saastetasu maksja on kohustatud võimaldama Keskkonnaametil või Keskkonnainspektsioonil tutvuda lepinguga seotud originaaldokumentidega, tagama neile juurdepääsu keskkonnakaitsemeetmete rakendamise paika ning lubama neil teha seal lepingu täitmise kontrollimiseks vajalikke mõõtmisi ja võtta proove.
+(5) Saastetasu maksja on kohustatud võimaldama Keskkonnaametil tutvuda lepinguga seotud originaaldokumentidega, tagama talle juurdepääsu keskkonnakaitsemeetmete rakendamise paika ning lubama tal teha seal lepingu täitmise kontrollimiseks vajalikke mõõtmisi ja võtta proove.

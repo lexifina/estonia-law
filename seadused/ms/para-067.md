@@ -58,4 +58,4 @@
 
 (11) Metsa kahjustamisel kaitseala loodusreservaadis ja sihtkaitsevööndis korrutatakse keskkonnale tekitatud kahju arvutamisel kahju arvestamise määr koefitsiendiga 5,0 ning kaitstava loodusobjekti piiranguvööndis ja hoiualal 3,0.
 
-(12) Keskkonnakahju hüvitise nõuab sisse Keskkonnainspektsioon. Kahju hüvitis kantakse riigieelarvesse.
+(12) Keskkonnakahju hüvitise nõuab sisse Keskkonnaamet. Kahju hüvitis kantakse riigieelarvesse.

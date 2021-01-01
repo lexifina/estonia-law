@@ -1,10 +1,10 @@
 # § 70. Lõhnaaine esinemise vähendamise kava ja selle koostamine
 
-(1) Kui Keskkonnainspektsioon tuvastab käesoleva seaduse § 68 lõike 1 alusel kehtestatud lõhnaaine esinemise häiringutaseme ületamise, teavitab Keskkonnainspektsioon sellest Keskkonnaametit ja määrab lõhnaaine esinemise häiringutaseme ületamise põhjustanud heiteallika käitajale tähtaja lõhnaaine esinemise vähendamise kava koostamiseks.
+(1) Kui Keskkonnaamet tuvastab käesoleva seaduse § 68 lõike 1 alusel kehtestatud lõhnaaine esinemise häiringutaseme ületamise, määrab ta ületamise põhjustanud heiteallika käitajale tähtaja lõhnaaine esinemise vähendamise kava koostamiseks.
 
-(2) Kui Keskkonnainspektsiooni tuvastatud lõhnaaine esinemise häiringutaseme ületamine on põhjustatud mitme käitise koosmõjust, võib lõhnaaine esinemise vähendamise meetmete rakendamist ja lõhnaaine esinemise vähendamise kava koostamist nõuda igalt käitajalt eraldi või käitajatelt ühiselt.
+(2) Kui Keskkonnaameti tuvastatud lõhnaaine esinemise häiringutaseme ületamine on põhjustatud mitme käitise koosmõjust, võib lõhnaaine esinemise vähendamise meetmete rakendamist ja lõhnaaine esinemise vähendamise kava koostamist nõuda igalt käitajalt eraldi või käitajatelt ühiselt.
 
-(3) Kui käesoleva paragrahvi lõikes 2 nimetatud juhul nõutakse lõhnaaine esinemise vähendamise kava koostamist igalt käitajalt eraldi, määrab Keskkonnainspektsioon kõigile käitajatele ühise kavade koostamise tähtaja.
+(3) Kui käesoleva paragrahvi lõikes 2 nimetatud juhul nõutakse lõhnaaine esinemise vähendamise kava koostamist igalt käitajalt eraldi, määrab Keskkonnaamet kõigile käitajatele ühise kavade koostamise tähtaja.
 
 (4) Lõhnaaine esinemise vähendamise kava peab sisaldama:
 

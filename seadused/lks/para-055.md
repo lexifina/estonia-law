@@ -22,7 +22,7 @@
 
 (3¹) Valdkonna eest vastutav minister kehtestab määrusega nõukogu määruse (EÜ) nr 338/97 looduslike looma- ja taimeliikide kaitse kohta nendega kauplemise reguleerimise teel (EÜT L 61, 03.03.1997, lk 1–69) lisade A–D alusel nende loomaliikide nimekirja, kelle elusate isendite surmamine on lubatud.
 
-(4) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul tuleb looma surmamisest kirjalikult teatada Keskkonnaametile või Keskkonnainspektsioonile ühe tööpäeva jooksul.
+(4) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul tuleb looma surmamisest kirjalikult teatada Keskkonnaametile ühe tööpäeva jooksul.
 
 (5) Käesoleva paragrahvi lõikes 1, lõike 2 punktis 2 ja lõike 3 punktides 2–5 nimetatud juhtudel surmatakse loom Keskkonnaameti loa alusel.
 

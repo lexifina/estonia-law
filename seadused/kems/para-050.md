@@ -4,7 +4,7 @@
 
 - 1) Tööinspektsioon;
 
-- 2) Keskkonnainspektsioon;
+- 2) Keskkonnaamet;
 
 - 3) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 

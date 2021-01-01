@@ -8,4 +8,4 @@
 
 - 2) Politsei- ja Piirivalveamet.
 
-(3) Käesoleva seaduse §-s 66² sätestatud väärteo kohtuväline menetleja on Keskkonnainspektsioon.
+(3) Käesoleva seaduse §-s 66² sätestatud väärteo kohtuväline menetleja on Keskkonnaamet.

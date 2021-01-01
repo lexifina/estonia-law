@@ -1,3 +1,3 @@
 # § 114. Vahetu sunni kasutamine
 
-Keskkonnainspektsioonil on lubatud kasutada füüsilist jõudu korrakaitseseaduses sätestatud alusel ja korras.
+Keskkonnaametil on lubatud kasutada füüsilist jõudu korrakaitseseaduses sätestatud alusel ja korras.

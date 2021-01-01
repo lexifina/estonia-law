@@ -30,4 +30,4 @@
 
 (6) Kalavaru kahjustamise korral käesoleva seaduse §-s 71 nimetatud rikkumise toimepanemisel on kahjuhüvitis kalaliigi isendi või kilogrammi kohta käesoleva paragrahvi lõike 3 või 5 alusel määratud viiekordne määr. Kalavaru kahjustamise korral eriti suures ulatuses on kahju hüvitamise määr kalaliigi isendi või kilogrammi kohta käesoleva paragrahvi lõike 3 või 5 alusel määratud kümnekordne määr. Kalavaru kahjustamiseks eriti suures ulatuses loetakse püüki elektri, mürk- ja narkootilise aine, tulirelva ning lõhkelaenguga või muul kalade asjatut hukkumist põhjustaval viisil.
 
-(7) Kala- ja veetaimevarule tekitatud kahju hüvitise nõuab sisse Keskkonnainspektsioon. Hüvitis kantakse riigieelarvesse.
+(7) Kala- ja veetaimevarule tekitatud kahju hüvitise nõuab sisse Keskkonnaamet. Hüvitis kantakse riigieelarvesse.

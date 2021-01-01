@@ -1,6 +1,6 @@
 # § 201. Registreeringu muutmine
 
-(1) Keskkonnaamet või Keskkonnainspektsioon muudab registreeringut:
+(1) Keskkonnaamet muudab registreeringut:
 
 - 1) registreeringu omaja taotluse alusel;
 

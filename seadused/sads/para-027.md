@@ -16,12 +16,12 @@
 
 - 3) käesoleva seaduse § 29 lõikes 1 nimetatud laevaheitmetest ja lastijäätmetest teavitamise ning üleandmise kohustusest vabastatud laev.
 
-(3) Teatise koopia tuleb kirjalikku taasesitamist võimaldavas vormis säilitada laevas vähemalt kuni lahkumiseni järgmisest sissesõidusadamast ja sadamas vähemalt 30 kalendripäeva. Vastava taotluse korral tuleb teatise koopia esitada Veeteede Ametile ja Keskkonnainspektsioonile.
+(3) Teatise koopia tuleb kirjalikku taasesitamist võimaldavas vormis säilitada laevas vähemalt kuni lahkumiseni järgmisest sissesõidusadamast ja sadamas vähemalt 30 kalendripäeva. Vastava taotluse korral tuleb teatise koopia esitada Transpordiametile ja Keskkonnaametile.
 
-(4) Arvestades käesoleva paragrahvi lõikes 2 ning käesoleva seaduse § 29 lõigetes 1 ja 2 toodud erandeid, on sadama pidaja kohustatud viivitamata teavitama Keskkonnainspektsiooni, kui laev ei esita teatist või ei anna üle laevaheitmeid ja lastijäätmeid või kui laeval avastatakse muid laevaheitmete ja lastijäätmete üleandmise nõuete rikkumisi või tekib kahtlus, et nimetatud nõudeid rikutakse. Keskkonnainspektsioon edastab asjaomase teabe Veeteede Ametile.
+(4) Arvestades käesoleva paragrahvi lõikes 2 ning käesoleva seaduse § 29 lõigetes 1 ja 2 toodud erandeid, on sadama pidaja kohustatud viivitamata teavitama Keskkonnaametit, kui laev ei esita teatist või ei anna üle laevaheitmeid ja lastijäätmeid või kui laeval avastatakse muid laevaheitmete ja lastijäätmete üleandmise nõuete rikkumisi või tekib kahtlus, et nimetatud nõudeid rikutakse. Keskkonnaamet edastab asjaomase teabe Transpordiametile.
 
-(4¹) Kui Veeteede Amet saab teada laevaheitmete ja lastijäätmete üleandmise nõuete rikkumisest või rikkumise kahtlus tekib pärast laeva sadamast lahkumist, teavitab ta sellest laeva sihtsadama asukohariigi pädevat asutust või mereadministratsiooni.
+(4¹) Kui Transpordiamet saab teada laevaheitmete ja lastijäätmete üleandmise nõuete rikkumisest või rikkumise kahtlus tekib pärast laeva sadamast lahkumist, teavitab ta sellest laeva sihtsadama asukohariigi pädevat asutust või mereadministratsiooni.
 
-(5) Sadama pidaja korraldab laevadelt vastu võetud laevaheitmete ja lastijäätmete arvestust teatiste ning teiste laevaheitmete ja lastijäätmete vastuvõttu tõendavate dokumentide alusel laevade ning laevaheitmete ja lastijäätmete liikide kaupa. Sadama pidaja esitab elektroonilise mereinfosüsteemi kaudu Keskkonnainspektsioonile ja Veeteede Ametile käesoleva paragrahvi lõike 6 alusel kehtestatud vormi kohase laevaheitmete vastuvõtmise akti laevalt vastu võetud lastijäätmete ja laevaheitmete kohta või selles aktis sisalduvad andmed.
+(5) Sadama pidaja korraldab laevadelt vastu võetud laevaheitmete ja lastijäätmete arvestust teatiste ning teiste laevaheitmete ja lastijäätmete vastuvõttu tõendavate dokumentide alusel laevade ning laevaheitmete ja lastijäätmete liikide kaupa. Sadama pidaja esitab elektroonilise mereinfosüsteemi kaudu Keskkonnaametile ja Transpordiametile käesoleva paragrahvi lõike 6 alusel kehtestatud vormi kohase laevaheitmete vastuvõtmise akti laevalt vastu võetud lastijäätmete ja laevaheitmete kohta või selles aktis sisalduvad andmed.
 
 (6) Sissesõidusadamale esitatava teatise vormi ning laevaheitmete vastuvõtmise akti vormi kehtestab valdkonna eest vastutav minister määrusega.

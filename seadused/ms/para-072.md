@@ -4,6 +4,6 @@
 
 (2) Käesoleva seaduse §-des 68–70 sätestatud väärtegude kohtuväline menetleja on:
 
-- 1) Keskkonnainspektsioon;
+- 1) Keskkonnaamet;
 
 - 2) politseiasutus.

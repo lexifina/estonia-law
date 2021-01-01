@@ -2,7 +2,7 @@
 
 (1) Sadam peab olema varustatud reostuse lokaliseerimiseks ja likvideerimiseks vajalike tehniliste vahenditega, arvestades sadama suurust, osutatavaid sadamateenuseid, käideldavaid kaupu ja sadama asukohta.
 
-(2) Sadama pidaja korraldab reostuse avastamist ja likvideerimist akvatooriumil, informeerides reostuse avastamisest viivitamata Keskkonnainspektsiooni, Häirekeskust, Politsei- ja Piirivalveametit ning Veeteede Ametit.
+(2) Sadama pidaja korraldab reostuse avastamist ja likvideerimist akvatooriumil, informeerides reostuse avastamisest viivitamata Keskkonnaametit, Häirekeskust, Politsei- ja Piirivalveametit ning Transpordiametit.
 
 (3) Sadama pidaja peab koostama akvatooriumilt reostuse avastamise ja likvideerimise kohta sadama reostustõrje plaani.
 

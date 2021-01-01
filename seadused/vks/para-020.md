@@ -8,7 +8,7 @@
 
 - 3) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
-- 4) Keskkonnainspektsioon.
+- 4) Keskkonnaamet.
 
 (2) Konkurentsiameti pädevusse kuulub:
 
@@ -42,4 +42,4 @@
 
 - 3) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine.
 
-(5) Keskkonnainspektsiooni pädevusse kuuluvad kütusemahuti registreerimise kohustuse täitmise kontroll ning järelevalve käesoleva seaduse §-s 2⁴ nimetatud aruande esitamise kohustuse täitmise ja aruande käesolevas seaduses sätestatud nõuetele vastavuse üle.
+(5) Keskkonnaameti pädevusse kuuluvad kütusemahuti registreerimise kohustuse täitmise kontroll ning järelevalve käesoleva seaduse §-s 2⁴ nimetatud aruande esitamise kohustuse täitmise ja aruande käesolevas seaduses sätestatud nõuetele vastavuse üle.

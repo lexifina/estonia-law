@@ -36,6 +36,6 @@
 
 (10) Kui sadama pidajal ei ole võimalik korraldada laevaheitmete ja lastijäätmete vastuvõttu vastuvõtuseadmete ebapiisavuse tõttu, väljastab sadama pidaja laevale teatise ebapiisavate vastuvõtuseadmete kohta.
 
-(11) Sadama vastuvõtuseadmete väidetavatest puudustest peab laeva kapten kirjalikult teavitama Keskkonnainspektsiooni ja välisriigis lisaks sadama asukohariigi pädevat asutust.
+(11) Sadama vastuvõtuseadmete väidetavatest puudustest peab laeva kapten kirjalikult teavitama Keskkonnaametit ja välisriigis lisaks sadama asukohariigi pädevat asutust.
 
 (12) Laevaheitmete ja lastijäätmete vastuvõtmise ja üleandmise korralduslikud nõuded ning teatise vormi sadama vastuvõtuseadmete puudustest teavitamiseks kehtestab valdkonna eest vastutav minister määrusega.
