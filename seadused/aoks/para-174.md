@@ -18,10 +18,10 @@
 
 - 2) maa kasutamise, maakasutuse muutmise ja metsandusega seotud projektitegevuses.
 
-(5) Ajavahemikul 2008–2020 võib käesoleva seaduse § 155 lõike 1 alusel kehtestatud Vabariigi Valitsuse määruses nimetatud tegevusalal tegutsev paikse heiteallika käitaja kasutada oma kohustuste täitmiseks tõendatud heitkoguse vähendamise ühikuid ja heitkoguse vähendamise ühikuid maksimaalselt 11 protsendi ulatuses talle kauplemisperioodil 2008–2012 tasuta eraldatud lubatud heitkoguse ühikute hulgast.
+(5) [Kehtetu]
 
-(6) Käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusalal tegutsev õhusõiduki käitaja võib kauplemisperioodil 2013–2020 kasutada tõendatud heitkoguse vähendamise ühikuid ja heitkoguse vähendamise ühikuid maksimaalselt 1,5 protsendi ulatuses oma tõendatud kasvuhoonegaaside heitkogusest samal kauplemisperioodil.
+(6) [Kehtetu]
 
-(7) Kauplemissüsteemi siseneja võib kauplemisperioodil 2013–2020 kasutada tõendatud heitkoguse vähendamise ühikuid ja heitkoguse vähendamise ühikuid maksimaalselt 4,5 protsendi ulatuses oma tõendatud kasvuhoonegaaside heitkogusest samal kauplemisperioodil.
+(7) [Kehtetu]
 
 (8) Keskkonnaministeerium kiidab heaks üksnes projektitegevused, mille kõikide projektiosaliste registrijärgne asukoht asub selliseid projekte käsitleva rahvusvahelise lepingu sõlminud riigis, või riigis või osariigi või piirkonna taseme haldusüksuses, mille kauplemissüsteem on seotud Euroopa Liidu kauplemissüsteemiga.
