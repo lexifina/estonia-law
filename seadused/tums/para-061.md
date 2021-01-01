@@ -139,3 +139,5 @@
 (63) Tulumaksuga ei maksustata juriidilise isiku 2020. aasta 12. märtsist kuni 1. juulini Eesti riigi- või kohaliku omavalitsuse üksuse asutusele või hoolekandeasutusele või Eestis asuva haigla pidajale heategevuslikul eesmärgil tehtud kingitust ega annetust.
 
 (64) Paragrahvi 41 punkti 6 kohaldatakse tagasiulatuvalt 2020. aasta 1. jaanuarist.
+
+(65) Kindlustusvõtja puhul, kes on täiendava kogumispensioni kindlustuslepingu sõlminud, ja isiku puhul, kes omandas vabatahtliku pensionifondi osakuid esmakordselt enne 2021. aasta 1. jaanuari, on § 21 lõigetes 2, 3 ja 4 nimetatud iga 55 aastat, arvestades kogumispensionide seaduse § 72⁷.

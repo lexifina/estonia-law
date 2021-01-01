@@ -10,7 +10,7 @@
 
 - 3) füüsilisest isikust ettevõtja poolt sotsiaalmaksuseaduse § 2 lõike 1 punktis 5 ja §-s 6¹ sätestatud juhtudel – makstud sotsiaalmaks.
 
-(2¹) Lisaks käesoleva paragrahvi lõikes 2 sätestatule võetakse riikliku pensionikindlustuse osana pensionikindlustatu kindlustusosaku arvutamisel arvesse ka summad, mis on laekunud pensionikindlustatu kohta riikliku pensionikindlustuse vahenditesse vastavalt nõukogu määrusele (EMÜ, Euratom, ESTÜ) nr 259/68, millega kehtestatakse Euroopa ühenduste ametnike personalieeskirjad ja Euroopa ühenduste muude teenistujate teenistustingimused ning komisjoni ametnike suhtes ajutiselt kohaldatavad erimeetmed (EÜT L 56, 4.03.1968, lk 1–7) (edaspidi nõukogu määrus). Eelnimetatud summade laekumist ja nende üle arvestuse pidamist reguleeriva korra kehtestab Vabariigi Valitsus määrusega.
+(2¹) Pensionikindlustatu kindlustusosaku ja solidaarosaku arvutamisel võetakse arvesse summad, mis on laekunud pensionikindlustatu kohta riikliku pensionikindlustuse vahenditesse vastavalt nõukogu määrusele (EMÜ, Euratom, ESTÜ) nr 259/68, millega kehtestatakse Euroopa ühenduste ametnike personalieeskirjad ja Euroopa ühenduste muude teenistujate teenistustingimused ning komisjoni ametnike suhtes ajutiselt kohaldatavad erimeetmed (EÜT L 56, 04.03.1968, lk 1–7). Eelnimetatud summade laekumist ja nende üle arvestuse pidamist reguleeriva korra kehtestab Vabariigi Valitsus määrusega.
 
 (3) Käesolevas seaduses käsitletav sotsiaalmaksu pensionikindlustuse osa määr on 20 protsenti.
 

@@ -28,6 +28,6 @@ Tulumaks peetakse kinni:
 
 - 11) madala maksumääraga territooriumil asuvale juriidilisele isikule (§ 10) Eesti residendile osutatud teenuste eest makstavalt tasult (§ 29 lõige 3);
 
-- 12) füüsilisele isikule tehtavatelt § 21 lõigetes 2 ja 3 loetletud väljamaksetelt;
+- 12) füüsilisele isikule tehtavatelt § 20¹ lõikes 4 ning § 21 lõigetes 2 ja 3 loetletud väljamaksetelt;
 
 - 13) residendist füüsilisele isikule tehtavalt eelmistes punktides nimetamata maksustatava tulu, välja arvatud §-s 15 nimetatud tulu, väljamakselt.
