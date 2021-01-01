@@ -1,3 +1,3 @@
-# § 19. Veterinaarkorralduse seaduse muutmine
+# § 19.
 
-Veterinaarkorralduse seaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]

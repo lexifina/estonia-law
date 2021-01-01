@@ -1,12 +1,12 @@
 # § 11. Aretusprogrammi heakskiitmine
 
-(1) Veterinaar- ja Toiduamet teeb aretusprogrammi heakskiitmise või heakskiitmisest keeldumise otsuse 60 päeva jooksul taotluse saamisest arvates.
+(1) Põllumajandus- ja Toiduamet teeb aretusprogrammi heakskiitmise või heakskiitmisest keeldumise otsuse 60 päeva jooksul taotluse saamisest arvates.
 
-(2) Veterinaar- ja Toiduamet teeb veiste, sigade, lammaste, kitsede ja hobuslaste aretusprogrammi heakskiitmisest keeldumise otsuse, kui aretusprogramm ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1012 artiklis 8 sätestatud nõuetele.
+(2) Põllumajandus- ja Toiduamet teeb veiste, sigade, lammaste, kitsede ja hobuslaste aretusprogrammi heakskiitmisest keeldumise otsuse, kui aretusprogramm ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1012 artiklis 8 sätestatud nõuetele.
 
-(3) Veterinaar- ja Toiduamet teeb ohustatud tõugu põllumajanduslindude aretusprogrammi heakskiitmisest keeldumise otsuse, kui aretusprogramm ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1012 artikli 8 lõikes 3 sätestatud nõuetele või ei sisalda käesoleva seaduse § 9 lõikes 4 sätestatud osasid.
+(3) Põllumajandus- ja Toiduamet teeb ohustatud tõugu põllumajanduslindude aretusprogrammi heakskiitmisest keeldumise otsuse, kui aretusprogramm ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1012 artikli 8 lõikes 3 sätestatud nõuetele või ei sisalda käesoleva seaduse § 9 lõikes 4 sätestatud osasid.
 
-(4) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1012 artikli 19 lõikes 2, I lisa 3. osa lõikes 1 ja II lisa 1. osa III peatüki lõikes 2 sätestatud juhul ja tingimustel võib Veterinaar- ja Toiduamet kiita heaks erisustega aretusprogrammi.
+(4) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1012 artikli 19 lõikes 2, I lisa 3. osa lõikes 1 ja II lisa 1. osa III peatüki lõikes 2 sätestatud juhul ja tingimustel võib Põllumajandus- ja Toiduamet kiita heaks erisustega aretusprogrammi.
 
 (5) Aretusprogrammi heakskiitmise otsuse kohta kantakse loomatauditõrje seaduse § 11 lõike 3 alusel asutatud põllumajandusloomade registrisse järgmised andmed:
 
@@ -26,4 +26,4 @@
 
 - 8) aretusprogrammi heakskiitmise peatamise otsuse kehtima hakkamise ja kehtivuse lõppemise kuupäev.
 
-(6) Aretusühing, kes tegeleb ohustatud tõugu loomade aretusega, esitab iga aasta 30. juuniks Veterinaar- ja Toiduametile analüüsi aretusprogrammi täitmise kohta eelmisel aastal.
+(6) Aretusühing, kes tegeleb ohustatud tõugu loomade aretusega, esitab iga aasta 30. juuniks Põllumajandus- ja Toiduametile analüüsi aretusprogrammi täitmise kohta eelmisel aastal.
