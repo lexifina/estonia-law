@@ -36,7 +36,11 @@
 
 - 3) liikluskorraldusvahendiga lubatud kiirusest.
 
-(6) Käesoleva paragrahvi lõike 5 punktis 2 nimetatud kiiruspiirangu tunnusmärk peab olema paigaldatud sõiduki tagaosale tagaliiklejale nähtavale kohale, kui sõiduki, välja arvatud tasakaaluliikuri, pisimopeedi või mopeedi, suurim kiirus peab olema väiksem käesoleva seaduse § 15 lõike 1 punktis 1 nimetatud kiirusest. Mootorsõidukil või autorongil, välja arvatud mopeedil, mis ei tohi või ei saa sõita kiiremini kui 40 kilomeetrit tunnis, peab olema taga vasakul äärel või keskel aeglase sõiduki tunnusmärk.
+(6) Aeglase sõiduki tunnusmärk tuleb paigutada järgmiste sõidukite taha vasakule äärele või keskele:
+
+- 1) auto, traktor, liikurmasin, autorong ja masinrong, mis ei saa või ei tohi sõita kiiremini kui 40 kilomeetrit tunnis;
+
+- 2) neljarattaline mopeed.
 
 (7) Juht ei tohi:
 

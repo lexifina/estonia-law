@@ -2,7 +2,7 @@
 
 (1) Jalgratta juhtimisõiguse annavad ning juhilube väljastavad ja nende kohta peavad arvestust käesoleva seaduse § 150 lõikes 1 nimetatud asutused. Jalgratta juhtimisõigus annab 14- ja 15-aastasele isikule õiguse pisimopeedi juhtimiseks.
 
-(2) Maanteeamet korraldab jalgrattajuhilubade blankettide trükkimist ja väljastamist käesoleva seaduse § 150 lõikes 1 nimetatud asutustele.
+(2) Transpordiamet korraldab jalgrattajuhilubade blankettide trükkimist ja väljastamist käesoleva seaduse § 150 lõikes 1 nimetatud asutustele.
 
 (3) Jalgratta juhtimisõigust võib taotleda isik, kes vastab käesoleva seaduse § 148 lõike 4 alusel kehtestatud jalgratturi kvalifikatsiooni nõuetele.
 

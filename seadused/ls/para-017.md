@@ -10,9 +10,11 @@
 
 (5) Mitterööbassõiduki juht peab andma teed:
 
-- 1) sõiduteelt ära sõites jalakäijale, tasakaaluliikuri juhile, robotliikurile, jalgratturile ning mopeedi- ja pisimopeedijuhile, kui teeandmise kohustus ei ole liikluskorraldusvahenditega reguleeritud teisiti;
+- 1) sõiduteelt ära sõites jalakäijale, kergliikurijuhile, robotliikurile, jalgratturile ning mopeedi- ja pisimopeedijuhile, kui teeandmise kohustus ei ole liikluskorraldusvahenditega reguleeritud teisiti;
 
-- 2) jalakäijale, jalgratturile, tasakaaluliikuri juhile, robotliikurile ning mopeedi- ja pisimopeedijuhile, kes ületab sõiduteed, millele juht pöörab, kui teeandmise kohustus ei ole liikluskorraldusvahenditega reguleeritud teisiti;
+- 2) jalakäijale, jalgratturile, kergliikurijuhile, robotliikurile ning mopeedi- ja pisimopeedijuhile, kes ületab sõiduteed, millele juht pöörab, kui teeandmise kohustus ei ole liikluskorraldusvahenditega reguleeritud teisiti;
+
+- 2¹) ülekäigurada ületavale jalakäijale;
 
 - 3) vasakule või tagasi pöörates vastutulevale liiklejale ja temast möödasõidul olevale juhile, kui liikluskorraldusvahendid ei määra teisiti;
 

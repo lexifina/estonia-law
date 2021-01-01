@@ -32,7 +32,7 @@
 
 - 5) käesoleva seaduse § 151² lõikes 1 sätestatud nõuetele vastav kasutaja või juht ei ole tuvastatav.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 5 sätestatu ei kehti jalgratta suhtes.
+(3) Käesoleva paragrahvi lõike 2 punktis 5 sätestatu ei kehti jalgratta, kergliikuri ega pisimopeedi suhtes.
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud valvega hoiukoha asukoha kehtestab kohalik omavalitsus.
 

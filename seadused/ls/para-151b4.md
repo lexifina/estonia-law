@@ -1,6 +1,6 @@
 # § 151⁴. Sõidutee ületamine
 
-(1) Robotliikuriga tohib sõiduteed ületada kohtades, mis on lubatud sõidutee ületamiseks jalakäijale.
+(1) Robotliikuriga tohib sõiduteed ületada kohas, mis on lubatud sõidutee ületamiseks jalakäijale. Robotliikuriga sõiduteed ületades ei ole robotliikuril sõidukijuhi suhtes eesõigust, välja arvatud juhul, kui robotliikur ületab ülekäigurajal või ülekäigukohal sõiduteed, millele sõidukijuht pöörab.
 
 (2) Enne sõidutee ületamist peab robotliikur või selle juht analüüsima sõidutee ületamise ohutust ja tagama, et sõidutee ületamine on võimalik ohutult lõpetada, jäämata seisma sõiduteele.
 

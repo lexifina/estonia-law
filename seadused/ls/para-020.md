@@ -16,6 +16,10 @@
 
 - 4) ohutussaarel ja eraldusribal, kus seda lubab asjakohane liikluskorraldusvahend.
 
+(4¹) Kaherattalist jalgratast, kaherattalist pisimopeedi, kaherattalist mopeedi ja kaherattalist külghaagiseta mootorratast võib käesoleva paragrahvi lõikes 4 nimetatud juhtudel peatada ja parkida liikluskorraldusvahendiga määratud korra kohaselt kõrvuti kahes reas.
+
+(4²) Asulas tohib jalgratast, kergliikurit ja pisimopeedi peatada ja parkida ka kõnniteel, jättes jalakäijale kõnniteel vabaks vähemalt 1,5 meetri laiuse käiguriba.
+
 (5) Käesoleva paragrahvi lõikes 4 nimetamata mootorsõidukit ei tohi lõike 4 punktides 1–3 nimetatud kohtades parkida ühelgi viisil.
 
 (6) Kõnniteel võib juht peatada sõiduki ka veose laadimiseks, kuid mitte lähemal kui 15 meetrit ühissõidukite peatuskohast ning jättes jalakäijale vabaks vähemalt 1,5 meetri laiuse käiguriba.

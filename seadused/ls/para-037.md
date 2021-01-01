@@ -2,7 +2,7 @@
 
 (1) Ühissõidukirajal võib sõita ühistranspordiseaduse kohast liinivedu teostava ühissõidukiga, sõitjat vedava ühistranspordiseaduse § 64 lõike 2 nõuetele vastava taksoga ja sõitjat vedava bussiga.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule võib ühissõidukirajal sõita eritalituse sõidukiga, kui täidetakse tööülesandeid, täiselektrilise veoajamiga elektrisõidukiga ning muu sõidukiga, kui seda lubab asjakohane liikluskorraldusvahend.
+(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule võib ühissõidukirajal sõita eritalituse sõidukiga, kui täidetakse tööülesandeid, täiselektrilise veoajamiga mootorsõidukiga ning muu sõidukiga, kui seda lubab asjakohane liikluskorraldusvahend.
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetamata sõiduki juhile on keelatud ühissõidukiraja kasutamine, välja arvatud järgmistel juhtudel ja korras:
 

@@ -64,7 +64,7 @@
 
 (16) Mootorsõiduki või selle haagise registrikande peatamist kohaldatakse ka liiklusregistris registreeritud sõiduki suhtes, mille tehnonõuetele vastavuse kehtivusest on möödunud kaks aastat ja enne 2014. aasta 1. oktoobrit sõlmitud liikluskindlustuse lepingu järgi ei ole viimase kahe aasta jooksul poliisi väljastatud.
 
-(17) Alates 2015. aasta 1. aprillist võib mootorsõidukijuhi ja mootorsõiduki juhtimisõiguse taotleja esitada Maanteeametile § 102 lõikes 4 nimetatud paberil tervisetõendi ainult juhul, kui objektiivsetel põhjustel ei olnud tervisetõendit võimalik koostada või väljastada elektrooniliselt tervise infosüsteemi vahendusel.
+(17) Alates 2015. aasta 1. aprillist võib mootorsõidukijuhi ja mootorsõiduki juhtimisõiguse taotleja esitada Transpordiametile § 102 lõikes 4 nimetatud paberil tervisetõendi ainult juhul, kui objektiivsetel põhjustel ei olnud tervisetõendit võimalik koostada või väljastada elektrooniliselt tervise infosüsteemi vahendusel.
 
 (18) A-kategooria mootorsõiduki juhtimisõigusega isik võib 2016. aasta 1. jaanuarini juhtida B1-kategooria autot.
 
@@ -73,6 +73,8 @@
 (20) Nõukogu määruse (EMÜ) nr 3821/85 autovedudel kasutatavate sõidumeerikute kohta I lisa kohast mehaanilist sõidumeerikut või IB lisa kohast digitaalset sõidumeerikut võib autoveol kasutada, kui Euroopa Parlamendi ja nõukogu määrusest (EL) nr 165/2014 ei tulene teisiti.
 
 (21) Käesoleva seaduse tähenduses loetakse mopeediks ka selline kahe- või kolmerattaline mootorsõiduk, mis on valmistatud enne 2003. aasta 9. novembrit ja mille valmistajakiirus ei ületa 50 kilomeetrit tunnis ja mille sisepõlemismootori töömaht ei ületa 50 kuupsentimeetrit või mille elektrimootori suurim püsi-nimivõimsus ei ületa nelja kilovatti.
+
+(21¹) Kergliikuriks loetakse ka enne 2021. aasta 1. jaanuari turul kättesaadavaks tehtud ühe inimese vedamiseks ettenähtud istekohata elektri jõul liikuvat sõidukit, mille valmistajakiirus ei ole suurem kui 25 kilomeetrit tunnis või mis ainult mootori jõul ei saa liikuda kiiremini kui 25 kilomeetrit tunnis.
 
 (22) Teekasutustasu tasumise kohustust kohaldatakse alates 2018. aasta 1. jaanuarist.
 
