@@ -26,7 +26,7 @@
 
 - 6) töötutoetust saav isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 7 alusel;
 
-- 6¹) isik, kes on töötuna arvele võetud tööturuteenuste ja -toetuste seaduse § 6 alusel, kui tema eest ei maksta sotsiaalmaksu käesoleva lõike punkti 6 või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel;
+- 6¹) isik, kes on töötuna arvele võetud tööturuteenuste ja -toetuste seaduse § 6 alusel, kui tema eest ei maksta sotsiaalmaksu käesoleva lõike punkti 6 või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
 
 - 7) tuumakatastroofi, tuumakatsetuse või aatomielektrijaama avarii tagajärgede likvideerimisest osavõtnud mittetöötav isik, kes ei ole riikliku pensioni saaja ega osalise või puuduva töövõimega isik;
 
@@ -36,7 +36,7 @@
 
 - 10) üks Eestis elav vanem, eestkostja või hoolduspere vanem, kes kasvatab Eestis seitset või enamat alla 19-aastast Eestis elavat last;
 
-- 11) tööturuteenuste ja -toetuste seaduse §-s 13 sätestatud vähemalt 80 tundi kestvas tööturukoolituses, §-s 15 sätestatud tööpraktikas või §-s 17 sätestatud tööharjutuses osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6, 6¹ või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel;
+- 11) tööturuteenuste ja -toetuste seaduse §-s 13 sätestatud vähemalt 80 tundi kestvas tööturukoolituses, §-s 15 sätestatud tööpraktikas või §-s 17 sätestatud tööharjutuses osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6, 6¹ või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
 
 - 12) [Kehtetu]
 

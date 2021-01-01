@@ -1,3 +1,5 @@
 # § 68. Seaduse jõustumine
 
-Käesolev seadus jõustub 2002. aasta 1. jaanuaril.
+(1) Käesolev seadus jõustub 2002. aasta 1. jaanuaril.
+
+(2) Käesoleva seaduse § 7¹ kehtib kuni 2029. aasta 31. detsembrini.

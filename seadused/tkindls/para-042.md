@@ -2,7 +2,7 @@
 
 (1) Tööandja on kohustatud:
 
-- 1) arvestama ja kinni pidama käesoleva seaduse § 40 lõike 1 punktides 1 ja 3 nimetatud summadelt kindlustatu töötuskindlustusmakseid iga kindlustatu kohta. Kindlustatu töötuskindlustusmaksete arvestamise ja kinnipidamise kohustus lõpeb kindlustatu vanaduspensioniikka jõudmise või ennetähtaegse vanaduspensioni määramise kuu viimasel kuupäeval;
+- 1) arvestama ja kinni pidama käesoleva seaduse § 40 lõike 1 punktides 1 ja 3 nimetatud summadelt kindlustatu töötuskindlustusmakseid iga kindlustatu kohta. Kindlustatu töötuskindlustusmaksete arvestamise ja kinnipidamise kohustus lõpeb kindlustatu vanaduspensioniikka jõudmise või ennetähtaegse või paindliku vanaduspensioni määramise kuu viimasel kuupäeval;
 
 - 2) maksma käesoleva seaduse § 40 lõike 1 punktides 1–3 nimetatud summadelt tööandja töötuskindlustusmakseid;
 

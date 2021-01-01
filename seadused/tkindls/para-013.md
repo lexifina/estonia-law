@@ -10,7 +10,9 @@
 
 - 4) teises Euroopa Majanduspiirkonna lepinguriigis või Šveitsi Konföderatsioonis tööotsingu perioodi lõppkuupäevast arvates, kui kindlustatu ei naase Eestisse enne tööotsinguteks lubatud perioodi lõppu;
 
-- 5) avalduse esitamise päevast arvates, kui kindlustatu esitab sellekohase kirjaliku avalduse.
+- 5) avalduse esitamise päevast arvates, kui kindlustatu esitab sellekohase kirjaliku avalduse;
+
+- 6) riikliku pensionikindlustuse seaduse alusel paindliku vanaduspensioni määramise päevast arvates.
 
 (2) [Kehtetu]
 

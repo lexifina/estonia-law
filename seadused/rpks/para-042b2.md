@@ -2,7 +2,7 @@
 
 (1) Isikule, kellel tekib õigus pensionile käesoleva seaduse alusel, määratakse ja makstakse pension välisriiki, arvestades järgmisi erisusi:
 
-- 1) ennetähtaegne vanaduspension ja soodustingimustel vanaduspension määratakse ja makstakse välisriiki isikule, kes on jõudnud vanaduspensioniikka;
+- 1) paindlik vanaduspension ja soodustingimustel vanaduspension määratakse ja makstakse välisriiki isikule, kes on jõudnud vanaduspensioniikka;
 
 - 2) välisriiki ei määrata ega maksta rahvapensioni ega töövõime vähenemisega seotud pensione;
 
