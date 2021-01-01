@@ -10,7 +10,9 @@
 
 - 4) demonstreerimine või näitusel väljapaneku eesmärgil osalemine;
 
-- 5) relva parandamine teenusepakkuja juures.
+- 5) relva parandamine teenusepakkuja juures;
+
+- 6) riigikaitses osalemiseks harjutamine.
 
 (2) Tulirelvapassi alusel võib füüsiline isik relva Euroopa Liidus edasi toimetada järgmiselt:
 
@@ -23,3 +25,5 @@
 (4) Relva ja laskemoona ajutiselt Eestisse toimetamise eelluba väljastatakse taotlejale tema taotluse ja kutse või muu sellise tõendusmaterjali alusel, millega ta tõendab õigust osaleda käesoleva paragrahvi lõike 1 punktides 1–6 nimetatud tegevuses. Relv peab olema eelloal märgitud tähtajaks Eestist välja toimetatud.
 
 (5) Relva ja laskemoona ajutiselt Eestist väljatoimetamise luba väljastatakse taotlejale, kellele on käesoleva seaduse alusel väljastatud relvaluba või relvakandmisluba, tema taotluse, sihtriigi pädeva asutuse väljastatud eelloa ja relva omaniku nõusoleku alusel, kui isik ei ole relva omanik. Relv peab olema loal märgitud tähtajaks Eestisse toimetatud.
+
+(6) Riigikaitses osalev isik, kelle relvaloale kantud relva andmetele on tehtud märge piiratud käibega padrunisalve soetamise, omamise ja valdamise õiguse kohta, võib piiratud käibega padrunisalve Euroopa Liidus edasi toimetada vaid eelloa või loa alusel.

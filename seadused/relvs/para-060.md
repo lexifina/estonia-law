@@ -20,6 +20,8 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud juhul peab isikul olema käesoleva seaduse § 59 lõikes 4 nimetatud eriluba. Relv ja selle oluline osa peavad olema loal märgitud tähtaja lõpuks Eestist välja veetud või Eestisse sisse veetud.
 
+(5¹) Riigikaitses osalev isik, kelle relvaloale kantud relva andmetele on tehtud märge piiratud käibega padrunisalve soetamise, omamise ja valdamise õiguse kohta, võib piiratud käibega padrunisalve Eestist välja vedada või Eestisse sisse vedada käesoleva seaduse § 59 lõikes 4 nimetatud eriloa alusel.
+
 (6) Füüsiline või juriidiline isik võib oma nimele registreeritud relva või käesoleva seaduse § 30 lõikes 3 sätestatud soetamisloa alusel soetatud relva, mis ei ole strateegiliseks kaubaks olev relv või tsiviilkäibes keelatud relv, selle olulise osa ning laskemoona Eestist ajutiselt välja vedada, kui tal on käesoleva seaduse § 59 lõikes 4 nimetatud eriluba. Eriloa väljastamisel võib konsulteerida strateegilise kauba komisjoniga.
 
 (7) Diplomaatilise või konsulaaresinduse töötaja, kes on välisriigi kodanik, ning välisriigi ametliku delegatsiooni või diplomaatilise tava kohaselt sellega võrdsustatud delegatsiooni koosseisu kuuluv välisriigi kodanik ja teda saatev isik võivad kodakondsusjärgses riigis registreeritud relva, selle olulise osa ning relva juurde kuuluva laskemoona Eestisse sisse ja Eestist välja vedada Välisministeeriumi taotlusel antava käesoleva seaduse § 59 lõikes 4 nimetatud eriloa alusel.
