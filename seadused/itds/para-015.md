@@ -28,6 +28,8 @@
 
 - 8) Euroopa tagasisaatmise reisidokumendi.
 
+(4¹) Kohtul on õigus tunnistada täitemenetluse seadustiku § 177² lõike 1¹ alusel kehtetuks käesoleva paragrahvi lõike 4 punktides 2–7 nimetatud dokumendid ning käesoleva paragrahvi lõike 5 punktis 1 nimetatud diplomaatiline pass.
+
 (5) Välisministeerium:
 
 - 1) annab välja ja tunnistab kehtetuks diplomaatilise passi, tagasipöördumistunnistuse ja tagasipöördumise loa;
