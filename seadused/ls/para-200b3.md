@@ -1,6 +1,6 @@
 # § 200³. Piiriülene andmevahetus liiklusnõuete rikkumise korral
 
-(1) Eestis on Euroopa Liidu liikmesriikide vahelise liiklusohutusega seotud liiklusnõuete rikkumisega seotud sõidukite riiklike registreerimisandmete vahetuse pädevaks asutuseks Maanteeamet.
+(1) Eestis on Euroopa Liidu liikmesriikide vahelise liiklusohutusega seotud liiklusnõuete rikkumisega seotud sõidukite riiklike registreerimisandmete vahetuse pädevaks asutuseks Transpordiamet.
 
 (2) Käesolevas paragrahvis sätestatud andmevahetust kohaldatakse teise Euroopa Liidu liikmesriigi sõidukiga toimepandud järgmiste liiklusohutusega seotud liiklusnõuete rikkumiste korral vastavalt õigusrikkumise toimumise Euroopa Liidu liikmesriigi õigusaktides sätestatule:
 
@@ -20,10 +20,10 @@
 
 - 8) mobiiltelefoni või muu sidevahendi keelatud kasutamine juhtimise ajal.
 
-(3) Maanteeametil on õigus teise Euroopa Liidu liikmesriigi sõidukite riiklike registreerimisandmete vahetamiseks määratud pädeva asutuse poolt esitatud päringu töötlemiseks edastada päringu esitanud pädevale asutusele üksnes käesoleva paragrahvi lõike 6 alusel kehtestatud ulatuses ja korras sõiduki andmeid, sõiduki omaniku või vastutava kasutaja või kasutaja rahvastikuregistrisse kantud andmeid või juriidilise isiku äriregistrisse kantud andmeid.
+(3) Transpordiametil on õigus teise Euroopa Liidu liikmesriigi sõidukite riiklike registreerimisandmete vahetamiseks määratud pädeva asutuse poolt esitatud päringu töötlemiseks edastada päringu esitanud pädevale asutusele üksnes käesoleva paragrahvi lõike 6 alusel kehtestatud ulatuses ja korras sõiduki andmeid, sõiduki omaniku või vastutava kasutaja või kasutaja rahvastikuregistrisse kantud andmeid või juriidilise isiku äriregistrisse kantud andmeid.
 
-(4) Maanteeametil on õigus saada andmeid teises Euroopa Liidu liikmesriigis registreeritud sõiduki, selle omaniku või vastutava kasutaja või kasutaja kohta selle liikmesriigi sõidukite riiklike registreerimisandmete vahetamiseks määratud pädevalt asutuselt.
+(4) Transpordiametil on õigus saada andmeid teises Euroopa Liidu liikmesriigis registreeritud sõiduki, selle omaniku või vastutava kasutaja või kasutaja kohta selle liikmesriigi sõidukite riiklike registreerimisandmete vahetamiseks määratud pädevalt asutuselt.
 
-(5) Maanteeameti või teise Euroopa Liidu liikmesriigi sõidukite riiklike registreerimisandmete vahetamiseks määratud pädeva asutuse esitatud päringu vastust säilitatakse üks aasta päringu esitamise kuupäevast arvates, pärast mida päringu andmed kustutatakse.
+(5) Transpordiameti või teise Euroopa Liidu liikmesriigi sõidukite riiklike registreerimisandmete vahetamiseks määratud pädeva asutuse esitatud päringu vastust säilitatakse üks aasta päringu esitamise kuupäevast arvates, pärast mida päringu andmed kustutatakse.
 
 (6) Euroopa Liidu liikmesriikide vahelise liiklusohutusega seotud liiklusnõuete rikkumistega seotud andmete vahetamise korra ja andmete vahetamiseks vajalike andmete loetelu ning aruandluse korra kehtestab valdkonna eest vastutav minister määrusega.

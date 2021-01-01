@@ -2,7 +2,7 @@
 
 (1) Teekasutustasu andmekogusse kogutakse teekasutustasuga seotud andmed, et pidada arvestust teekasutustasu tasumise üle ning lihtsustada teekasutustasu tasumist ja riiklikku järelevalvet selle üle.
 
-(2) Teekasutustasu andmekogu vastutav töötleja on Maanteeamet.
+(2) Teekasutustasu andmekogu vastutav töötleja on Transpordiamet.
 
 (3) Teekasutustasu tasumise kohustuse täitmist tõendavatel andmetel on õiguslik tähendus.
 

@@ -1,6 +1,6 @@
 # § 110. Mootorsõiduki juhtimine eksamisõidul
 
-(1) Mootorsõiduki juhtimise aluseks eksamisõidul on Maanteeameti poolt eksamineeritava nimele vormistatud sõidueksami kaart.
+(1) Mootorsõiduki juhtimise aluseks eksamisõidul on Transpordiameti poolt eksamineeritava nimele vormistatud sõidueksami kaart.
 
 (2) Sõidueksami kaart vormistatakse pärast liiklusteooriaeksami sooritamist, kuid enne sõidueksamit. Sõidueksami kaart võib olla paberil või elektrooniline.
 

@@ -12,9 +12,9 @@
 
 - 5) ei tohi olla karistatud tahtlikult sooritatud kuriteo eest, arvestades karistusregistri seaduse §-s 24 nimetatud karistusandmete kustutamise tähtaegu;
 
-- 6) olema läbinud Maanteeameti poolt korraldatava eksamineerijakoolituse;
+- 6) olema läbinud Transpordiameti poolt korraldatava eksamineerijakoolituse;
 
-- 7) omama Maanteeameti väljastatud kehtivat mootorsõidukijuhi eksamineerija tunnistust.
+- 7) omama Transpordiameti väljastatud kehtivat mootorsõidukijuhi eksamineerija tunnistust.
 
 (2) Juhiloa omamise aja hulka arvestatakse esmase juhiloa omamise aeg. Eksamineerija tunnistust ei anta esmase juhiloa omajale.
 
@@ -38,4 +38,4 @@
 
 (5) Mootorsõidukijuhi eksamineerija kvalifikatsiooni nõuded ning koolituse ja mootorsõidukijuhi eksamineerija tunnistuse väljastamise ja kehtetuks tunnistamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Mootorsõidukijuhi eksamineerijana võib töötada ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Maanteeamet.
+(6) Mootorsõidukijuhi eksamineerijana võib töötada ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Transpordiamet.

@@ -2,7 +2,7 @@
 
 (1) Maastikusõiduk ja selle varustus peavad vastama õigusaktidega kehtestatud tehnonõuetele. Maastikusõiduk peab olema nõuetekohaselt varustatud.
 
-(2) Maastikusõiduki registreerimise eelset tehnonõuetele vastavuse kontrolli korraldab ja selle nõuetekohast läbiviimist ning kvaliteeti kontrollib Maanteeamet.
+(2) Maastikusõiduki registreerimise eelset tehnonõuetele vastavuse kontrolli korraldab ja selle nõuetekohast läbiviimist ning kvaliteeti kontrollib Transpordiamet.
 
 (3) Tehnonõuded maastikusõidukile ja nõuded selle varustusele kehtestab valdkonna eest vastutav minister määrusega.
 

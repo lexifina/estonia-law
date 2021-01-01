@@ -4,7 +4,7 @@
 
 - 1) Haridus- ja Teadusministeerium;
 
-- 2) Maanteeamet käesoleva seaduse § 118 lõikes 1 sätestatud nõuete täitmise üle.
+- 2) Transpordiamet käesoleva seaduse § 118 lõikes 1 sätestatud nõuete täitmise üle.
 
 (2) Riikliku ja haldusjärelevalve teostamisel on ametnikul õigus nõuda koolituseks õigustatud isikult ja seda vahetult läbiviivalt isikult asjakohaste dokumentide, andmete ja selgituste esitamist, tutvuda koolituse korraldusega, aga samuti viibida koolituse läbiviimise juures.
 

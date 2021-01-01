@@ -1,6 +1,6 @@
 # § 126. Mootorsõiduki juhtimisõiguse kehtetuks tunnistamine
 
-(1) Mootorsõiduki juhtimisõigus tunnistatakse kehtetuks, kui isik on juhtimisõiguse saanud pettuse teel või kui talle on juhiluba välja antud võltsitud või valeandmeid sisaldava dokumendi alusel. Juhtimisõiguse kehtetuks tunnistamise otsuse teeb Maanteeamet.
+(1) Mootorsõiduki juhtimisõigus tunnistatakse kehtetuks, kui isik on juhtimisõiguse saanud pettuse teel või kui talle on juhiluba välja antud võltsitud või valeandmeid sisaldava dokumendi alusel. Juhtimisõiguse kehtetuks tunnistamise otsuse teeb Transpordiamet.
 
 (2) Juhtimisõiguse kehtetuks tunnistamise otsuses märgitakse:
 
@@ -16,4 +16,4 @@
 
 (3) Mootorsõiduki juhtimisõiguse kehtetuks tunnistamine jõustub pärast isikule otsuse teatavaks tegemist.
 
-(4) Maanteeamet vormistab juhtimisõiguse kehtetuks tunnistamise otsuse kahes eksemplaris, millest üks antakse kohe pärast otsuse allkirjastamist isikule kätte allkirja vastu otsuse teisel eksemplaril või saadetakse tähtkirjaga rahvastikuregistris registreeritud elukoha aadressile või muule teada olevale elukoha aadressile.
+(4) Transpordiamet vormistab juhtimisõiguse kehtetuks tunnistamise otsuse kahes eksemplaris, millest üks antakse kohe pärast otsuse allkirjastamist isikule kätte allkirja vastu otsuse teisel eksemplaril või saadetakse tähtkirjaga rahvastikuregistris registreeritud elukoha aadressile või muule teada olevale elukoha aadressile.

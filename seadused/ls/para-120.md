@@ -1,6 +1,6 @@
 # § 120. Mootorsõidukijuhi õpetamise õigust tõendav tunnistus
 
-(1) Mootorsõidukijuhi õpetamise õiguse andmise kohta väljastab Maanteeamet tunnistuse viieks aastaks isikule, kes taotleb tunnistuse väljastamist ja vastab käesoleva seaduse §-s 118 sätestatud nõuetele.
+(1) Mootorsõidukijuhi õpetamise õiguse andmise kohta väljastab Transpordiamet tunnistuse viieks aastaks isikule, kes taotleb tunnistuse väljastamist ja vastab käesoleva seaduse §-s 118 sätestatud nõuetele.
 
 (2) Mootorsõidukijuhi õpetamise õigust tõendav tunnistus tunnistatakse kehtetuks, kui:
 

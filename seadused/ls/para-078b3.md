@@ -1,8 +1,8 @@
 # § 78³. Riiklik järelevalve tüübikinnitusele vastavuse üle
 
-(1) Järelevalve tüübikinnitusele vastavuse üle on tegevus, mille eesmärk on kontrollida sõiduki või toote vastavust Maanteeameti poolt sõidukile või tootele antud tüübikinnitusega kinnitatud andmetele, samuti valmistaja võimet tagada sõiduki või toote vastavus tüübikinnitusega kinnitatud andmetele.
+(1) Järelevalve tüübikinnitusele vastavuse üle on tegevus, mille eesmärk on kontrollida sõiduki või toote vastavust Transpordiameti poolt sõidukile või tootele antud tüübikinnitusega kinnitatud andmetele, samuti valmistaja võimet tagada sõiduki või toote vastavus tüübikinnitusega kinnitatud andmetele.
 
-(2) Järelevalvet tüübikinnitusele vastavuse üle teostab Maanteeamet.
+(2) Järelevalvet tüübikinnitusele vastavuse üle teostab Transpordiamet.
 
 (3) Sõiduki või toote tüübikinnituse nõuetele vastavust tõendab valmistaja, tema ametlik esindaja või sissetooja.
 
@@ -12,6 +12,6 @@
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud ettekirjutuse täitmata jätmisel on asendustäitmise ja sunniraha seaduses sätestatud korras rakendatava sunniraha ülemmäär 6400 eurot.
 
-(7) Maanteeamet võib käesolevas paragrahvis sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 49, 50, 51 ja 52 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
+(7) Transpordiamet võib käesolevas paragrahvis sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 49, 50, 51 ja 52 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
 (8) Tüübikinnitusele vastavuse riikliku järelevalve eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.

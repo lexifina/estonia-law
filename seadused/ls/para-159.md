@@ -8,9 +8,9 @@
 
 - 3) maastikusõiduk on koostatud varuosadest.
 
-(2) Registriandmete muutmiseks peab maastikusõiduki omanik, tema esindaja või muu õigustatud isik esitama Maanteeametile nõuetekohase taotluse viie tööpäeva jooksul arvates andmete muutumisest.
+(2) Registriandmete muutmiseks peab maastikusõiduki omanik, tema esindaja või muu õigustatud isik esitama Transpordiametile nõuetekohase taotluse viie tööpäeva jooksul arvates andmete muutumisest.
 
-(3) Kui muutuvad sõiduki andmed, peab registriandmete muutmiseks esitama maastikusõiduki kontrollimiseks Maanteeametile.
+(3) Kui muutuvad sõiduki andmed, peab registriandmete muutmiseks esitama maastikusõiduki kontrollimiseks Transpordiametile.
 
 (4) Maastikusõiduk kustutatakse registrist:
 

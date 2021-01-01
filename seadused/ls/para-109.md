@@ -8,7 +8,7 @@
 
 - 2) juhendajal ei ole kehtivat karistust mootorsõiduki joobeseisundis või alkoholi piirmäära ületavas seisundis juhtimise eest ega liiklusnõuete sellise rikkumise eest, mille eest käesolev seadus näeb ette mootorsõiduki juhtimisõiguse äravõtmise või mille eest juhtimisõigus on ära võetud, arvestades karistusregistri seaduse §-s 24 nimetatud karistusandmete kustutamise tähtaegu;
 
-- 3) juhendaja on saanud Maanteeametilt õiguse juhendamiseks, vastab käesoleva lõike punktides 1 ja 2 nimetatud tingimustele ning juhendamise õigust tõendatakse liiklusregistri andmete alusel;
+- 3) juhendaja on saanud Transpordiametilt õiguse juhendamiseks, vastab käesoleva lõike punktides 1 ja 2 nimetatud tingimustele ning juhendamise õigust tõendatakse liiklusregistri andmete alusel;
 
 - 4) juhendaja võib juhendada sõidupraktikat üksnes isikul, kelle nimi on märgitud juhendaja tunnistusele või kantud liiklusregistrisse.
 
@@ -16,7 +16,7 @@
 
 (3) Juhendajaks võib olla ka mootorsõidukijuhi õpetaja tunnistust omav isik.
 
-(3¹) Juhendajal peab olema kehtiv juhendaja tunnistus. Juhendaja tunnistuse väljastab Maanteeamet kehtivusega 12 kuud.
+(3¹) Juhendajal peab olema kehtiv juhendaja tunnistus. Juhendaja tunnistuse väljastab Transpordiamet kehtivusega 12 kuud.
 
 (4) Juhendaja tunnistust ei anta esmase juhiloa omajale.
 

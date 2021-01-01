@@ -6,7 +6,7 @@
 
 (3) Mootorsõidukijuhi kvalifikatsiooni omandamiseks peab juhtimisõiguse taotleja läbima käesoleva paragrahvi lõike 6 alusel kehtestatud ettevalmistuse ning lõike 8 alusel kehtestatud nõuete kohase esmaabikoolituse ja sooritama edukalt lõike 7 alusel kehtestatud korras liiklusteooria- ja sõidueksami. Liiklusteooria eksamit ei ole vaja sooritada käesoleva seaduse § 107 lõigetes 2 ja 3 nimetatud juhtudel, kus üleminekul madalama kategooria mootorratta juhtimiselt kõrgema kategooria mootorratta juhtimisele antakse juhtimisõigus pärast edukat sõidueksami sooritamist.
 
-(4) Liiklusteooria- ja sõidueksamite läbiviimist korraldab ja kinnitab eksamitulemused ning annab mootorsõiduki juhtimisõiguse Maanteeamet.
+(4) Liiklusteooria- ja sõidueksamite läbiviimist korraldab ja kinnitab eksamitulemused ning annab mootorsõiduki juhtimisõiguse Transpordiamet.
 
 (5) Mootorsõidukijuhi teadmiste, oskuste ja käitumise liiklusalased kvalifikatsiooninõuded kehtestab valdkonna eest vastutav minister määrusega.
 

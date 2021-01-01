@@ -8,7 +8,7 @@
 
 (4) Igal isikul on õigus juurde pääseda liiklusõnnetuste andmekogus sisalduvatele statistiliselt töödeldud isikustamata andmetele.
 
-(5) Liiklusõnnetuste andmekogu vastutav töötleja on Maanteeamet.
+(5) Liiklusõnnetuste andmekogu vastutav töötleja on Transpordiamet.
 
 (6) Liiklusõnnetuste andmekogusse esitavad andmed liiklusõnnetuste asjaolude, liiklusõnnetuses osalenud sõidukijuhi ning sõiduki kohta Politsei- ja Piirivalveamet ja Liikluskindlustuse fond. Lisaks esitab Politsei- ja Piirivalveamet liiklusõnnetuste andmekogusse andmeid liiklusõnnetuses osalenud liiklejate ning hukkunu või vigastatu kohta.
 

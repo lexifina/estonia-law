@@ -22,9 +22,9 @@
 
 (7) Tervisekontrolli teostaja võib määrata vajaduse korral juhtimisõiguse eritingimuse, lähtudes mootorsõidukijuhi ja juhtimisõiguse taotleja terviseseisundist. Juhtimisõiguse eritingimus on terviseseisundist lähtuv mootorsõiduki juhtimise lubamine määratud erinõude või piiranguga.
 
-(8) Mootorsõidukijuhi järgmise tervisekontrolli läbimise tähtpäeva saabumisel peatub mootorsõidukijuhi juhtimisõigus, kui talle ei ole tervise infosüsteemi vahendusel väljastatud või kui ta ise ei esita hiljemalt nimetatud tähtpäeval Maanteeametile uut kehtivat tervisetõendit.
+(8) Mootorsõidukijuhi järgmise tervisekontrolli läbimise tähtpäeva saabumisel peatub mootorsõidukijuhi juhtimisõigus, kui talle ei ole tervise infosüsteemi vahendusel väljastatud või kui ta ise ei esita hiljemalt nimetatud tähtpäeval Transpordiametile uut kehtivat tervisetõendit.
 
-(9) 30 päeva enne järgmise tervisekontrolli läbimise tähtpäeva saabumist saadab Maanteeamet mootorsõidukijuhi esitatud mobiiltelefoni numbril või e-posti aadressil teate selle kohta, et tema juhtimisõigus peatub järgmise tervisekontrolli läbimise tähtpäeval, kui talle ei ole tervise infosüsteemi vahendusel väljastatud või kui ta ise ei esita hiljemalt nimetatud tähtpäeval Maanteeametile uut tervisetõendit vastavalt käesoleva seaduse § 102 lõikes 4 nimetatud korrale.
+(9) 30 päeva enne järgmise tervisekontrolli läbimise tähtpäeva saabumist saadab Transpordiamet mootorsõidukijuhi esitatud mobiiltelefoni numbril või e-posti aadressil teate selle kohta, et tema juhtimisõigus peatub järgmise tervisekontrolli läbimise tähtpäeval, kui talle ei ole tervise infosüsteemi vahendusel väljastatud või kui ta ise ei esita hiljemalt nimetatud tähtpäeval Transpordiametile uut tervisetõendit vastavalt käesoleva seaduse § 102 lõikes 4 nimetatud korrale.
 
 (9¹) Käesoleva seaduse § 30 lõike 2 punktis 3 ja § 33 lõike 6 punktis 3 nimetatud arsti otsuse vormi kehtestab valdkonna eest vastutav minister määrusega
 

@@ -22,7 +22,7 @@
 
 (3) Automaatse liiklusjärelevalve süsteemi andmekogusse kantud andmetel on õiguslik tähendus.
 
-(4) Automaatse liiklusjärelevalve süsteemi andmekogu vastutav töötleja on Maanteeamet.
+(4) Automaatse liiklusjärelevalve süsteemi andmekogu vastutav töötleja on Transpordiamet.
 
 (5) Automaatse liiklusjärelevalve süsteemi andmekogu pidamise põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
