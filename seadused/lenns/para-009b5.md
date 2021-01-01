@@ -2,7 +2,7 @@
 
 (1) Mitte-EASA õhusõiduki muudatus- ja remonditöö tehakse tehnilise normdokumentatsiooni järgi.
 
-(2) Kui mitte-EASA õhusõidukil puudub kavandatava muudatus- ja remonditöö tehniline normdokumentatsioon, võib kasutada Lennuameti kooskõlastatud dokumentatsiooni.
+(2) Kui mitte-EASA õhusõidukil puudub kavandatava muudatus- ja remonditöö tehniline normdokumentatsioon, võib kasutada Transpordiameti kooskõlastatud dokumentatsiooni.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud dokumentatsioon peab sisaldama järgmist:
 
@@ -16,4 +16,4 @@
 
 - 5) vajaduse korral lisatööde loetelu.
 
-(4) Lennuamet ei kooskõlasta õhusõiduki muudatus- ja remonditöö dokumentatsiooni, kui muudatus- ja remonditöö tulemusena ei ole tagatud mitte-EASA õhusõiduki jätkuv lennukõlblikkus.
+(4) Transpordiamet ei kooskõlasta õhusõiduki muudatus- ja remonditöö dokumentatsiooni, kui muudatus- ja remonditöö tulemusena ei ole tagatud mitte-EASA õhusõiduki jätkuv lennukõlblikkus.

@@ -1,8 +1,8 @@
 # § 60¹. Riiklik järelevalve
 
-(1) Lennuohutust, lennundusjulgestust, lennundustegevust ning õhuruumi kasutamist reguleerivate õigusaktide täitmise üle teostavad riiklikku ja haldusjärelevalvet Lennuamet ning teised seadusega nimetatud riiklikku järelevalvet teostavad asutused.
+(1) Lennuohutust, lennundusjulgestust, lennundustegevust ning õhuruumi kasutamist reguleerivate õigusaktide täitmise üle teostavad riiklikku ja haldusjärelevalvet Transpordiamet ning teised seadusega nimetatud riiklikku järelevalvet teostavad asutused.
 
-(2) Lennuameti pädevuses on riiklik järelevalve:
+(2) Transpordiameti pädevuses on riiklik järelevalve:
 
 - 1) juriidiliste ja füüsiliste isikute lennutegevuse üle;
 

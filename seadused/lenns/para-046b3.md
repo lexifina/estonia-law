@@ -14,11 +14,11 @@
 
 - 6) informeerib kohe kinnipidamisõigust omavat asutust isikust, kes ebaseaduslikult siseneb või püüab siseneda lennuvälja või kopteriväljaku kinnisele või julgestuspiirangu alale, samuti isikust, kes rikub lennundusjulgestusalaseid nõudeid;
 
-- 7) teatab viivitamata Lennuametile kõikidest talle teada olevatest lennundusjulgestusalastest probleemidest ja rikkumistest;
+- 7) teatab viivitamata Transpordiametile kõikidest talle teada olevatest lennundusjulgestusalastest probleemidest ja rikkumistest;
 
-- 8) esitab lennuvälja või kopteriväljaku projekteerimise, olemasolevate tsiviillennunduse ehitiste laiendamise või rekonstrueerimisega seotud dokumentide projektid Lennuametile kooskõlastamiseks.
+- 8) esitab lennuvälja või kopteriväljaku projekteerimise, olemasolevate tsiviillennunduse ehitiste laiendamise või rekonstrueerimisega seotud dokumentide projektid Transpordiametile kooskõlastamiseks.
 
-(2) Õhusõidukit pardavarudega varustav või õhusõiduki salongi või lennuvälja või kopteriväljaku julgestuspiiranguala puhastamisega tegelev ettevõtja kooskõlastab kasutatavad julgestusmeetmed lennuettevõtja ja Lennuametiga.
+(2) Õhusõidukit pardavarudega varustav või õhusõiduki salongi või lennuvälja või kopteriväljaku julgestuspiiranguala puhastamisega tegelev ettevõtja kooskõlastab kasutatavad julgestusmeetmed lennuettevõtja ja Transpordiametiga.
 
 (3) Lisaks käesoleva paragrahvi lõikes 1 esitatule lennuvälja või kopteriväljaku käitaja:
 
@@ -52,7 +52,7 @@
 
 - 15) tagab registreeritud pagasi kaitse lubamatu juurdepääsu eest alates julgestusotstarbelise läbivaatuse teostamisest või vedaja nõustumisest vedada kuni selle õhusõiduki lahkumiseni, millele pagas laaditakse;
 
-- 16) määrab lennundusjulgestuse eest vastutava pädeva töötaja ning teavitab sellest Lennuametit.
+- 16) määrab lennundusjulgestuse eest vastutava pädeva töötaja ning teavitab sellest Transpordiametit.
 
 (4) Lisaks käesoleva paragrahvi lõikes 1 esitatule lennuettevõtja:
 
@@ -74,7 +74,7 @@
 
 - 9) [Kehtetu]
 
-- 10) määrab lennundusjulgestuse eest vastutava pädeva töötaja ning teavitab sellest Lennuametit.
+- 10) määrab lennundusjulgestuse eest vastutava pädeva töötaja ning teavitab sellest Transpordiametit.
 
 (5) Lisaks käesoleva paragrahvi lõikes 1 esitatule aeronavigatsiooniteenuse osutaja:
 
@@ -92,4 +92,4 @@
 
 - 7) tagab oma töötaja usaldusväärsuse kontrollimise enne lennujaama läbipääsuloa väljastamist;
 
-- 8) määrab lennundusjulgestuse eest vastutava pädeva töötaja ning teavitab sellest Lennuametit.
+- 8) määrab lennundusjulgestuse eest vastutava pädeva töötaja ning teavitab sellest Transpordiametit.

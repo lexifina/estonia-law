@@ -20,17 +20,17 @@
 
 (5) Vahetu mõjuta ohutusjuhtum on iga juhtum, mis ei ole oma iseloomult lennuõnnetus, tõsine lennuintsident või lennuintsident, kuid mis võib teatud kokkulangevuste korral selleks muutuda.
 
-(5¹) Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 6 lõike 3 mõistes on pädevad asutused Lennuamet ja Ohutusjuurdluse Keskus.
+(5¹) Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 6 lõike 3 mõistes on pädevad asutused Transpordiamet ja Ohutusjuurdluse Keskus.
 
-(5²) Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 4 lõikes 6 nimetatud isikud teatavad kõikidest lennuohutust mõjutavatest juhtumitest Lennuametile. Lennuõnnetusest ja tõsisest lennuintsidendist teatatakse lisaks Lennuametile ka Ohutusjuurdluse Keskusele.
+(5²) Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 4 lõikes 6 nimetatud isikud teatavad kõikidest lennuohutust mõjutavatest juhtumitest Transpordiametile. Lennuõnnetusest ja tõsisest lennuintsidendist teatatakse lisaks Transpordiametile ka Ohutusjuurdluse Keskusele.
 
-(5³) Lennuohutust mõjutavast juhtumist teatanud isik koostab juhtumi kohta ettekande ning esitab selle Lennuametile Euroopa teatamisportaali kaudu või Lennuameti eelneval heakskiidul organisatsiooni teatamissüsteemi kaudu. Ettekanne koostatakse vormingus, mis ühildub Euroopa ohutusjuhtumite keskandmebaasi (European Coordination Centre for Accident and Incident Reporting Systems – ECCAIRS) tarkvara ning taksonoomilise süsteemiga (Aviation Data Reporting Program – ADREP).
+(5³) Lennuohutust mõjutavast juhtumist teatanud isik koostab juhtumi kohta ettekande ning esitab selle Transpordiametile Euroopa teatamisportaali kaudu või Transpordiameti eelneval heakskiidul organisatsiooni teatamissüsteemi kaudu. Ettekanne koostatakse vormingus, mis ühildub Euroopa ohutusjuhtumite keskandmebaasi (European Coordination Centre for Accident and Incident Reporting Systems – ECCAIRS) tarkvara ning taksonoomilise süsteemiga (Aviation Data Reporting Program – ADREP).
 
-(5⁴) Lennuamet on Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 6 lõike 3 mõistes teabeedastuse kontaktpunkt ning edastab teabe lennuohutust mõjutavate juhtumite kohta Euroopa kesksesse andmekogusse (European Central Repository).
+(5⁴) Transpordiamet on Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 6 lõike 3 mõistes teabeedastuse kontaktpunkt ning edastab teabe lennuohutust mõjutavate juhtumite kohta Euroopa kesksesse andmekogusse (European Central Repository).
 
-(5⁵) Juhtumitest, mida ei käsitleta Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 rakendusmäärustes või mille kohta on teavet kogutud Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 5 kohase vabatahtliku teatamise süsteemi kaudu, tuleb teatada Lennuametile nimetatud määruses sätestatud teatamise nõuete kohaselt.
+(5⁵) Juhtumitest, mida ei käsitleta Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 rakendusmäärustes või mille kohta on teavet kogutud Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 5 kohase vabatahtliku teatamise süsteemi kaudu, tuleb teatada Transpordiametile nimetatud määruses sätestatud teatamise nõuete kohaselt.
 
-(5⁶) Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 16 lõigete 6, 9 ja 11 rakendamise eest vastutav asutus on Lennuamet.
+(5⁶) Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 16 lõigete 6, 9 ja 11 rakendamise eest vastutav asutus on Transpordiamet.
 
 (5⁷) Eestis kohaldatakse ka Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008 II lisas nimetatud õhusõidukite käitajatele Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 nõudeid.
 

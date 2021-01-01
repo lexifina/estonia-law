@@ -14,7 +14,7 @@
 
 (2) Õhusõiduki omanik või tema poolt kirjalikult volitatud isik on kohustatud registri vastutavale töötlejale viivitamata teatama registrisse kantud andmete muutumisest.
 
-(3) Õhusõiduki omaniku vahetumise korral peab õhusõiduki uus omanik sellest Lennuametile teatama kümne päeva jooksul. Teatele peavad olema lisatud uue omaniku omandiõigust ning käesoleva seaduse § 18 lõikes 1 esitatud nõuetele vastavust tõendavad dokumendid.
+(3) Õhusõiduki omaniku vahetumise korral peab õhusõiduki uus omanik sellest Transpordiametile teatama kümne päeva jooksul. Teatele peavad olema lisatud uue omaniku omandiõigust ning käesoleva seaduse § 18 lõikes 1 esitatud nõuetele vastavust tõendavad dokumendid.
 
 (4) Õhusõiduki omandiõiguse üleminekut tõendavad kokkulepped esitatakse registri vastutavale töötlejale registrikannete tegemiseks kirjalikult. Õhusõiduki omandiõigust või koormatisi tõendavad võõrkeelsed dokumendid esitatakse registri volitatud töötlejale registrikannete tegemiseks koos eestikeelsete tõlgetega vajalikus mahus ja juhul, kui registri volitatud töötleja peab seda registrikannete õigsuse tagamisel vajalikuks.
 

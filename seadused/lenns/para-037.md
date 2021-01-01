@@ -4,9 +4,9 @@
 
 (2) Aeronavigatsiooniteenuse osutaja sertifitseerimise tingimused ja korra kehtestab valdkonna eest vastutav minister.
 
-(3) Aeronavigatsiooniteenuse osutajaid sertifitseerib ja sertifikaate väljastab Lennuamet.
+(3) Aeronavigatsiooniteenuse osutajaid sertifitseerib ja sertifikaate väljastab Transpordiamet.
 
-(4) Lennujuhtimis- ja raadionavigatsiooniseadmeid sertifitseerib ja sertifikaate väljastab Lennuamet.
+(4) Lennujuhtimis- ja raadionavigatsiooniseadmeid sertifitseerib ja sertifikaate väljastab Transpordiamet.
 
 (5) Lennujuhtimis- ja raadionavigatsiooniseadmete sertifitseerimise ja sertifikaatide väljaandmise korra kehtestab valdkonna eest vastutav minister.
 

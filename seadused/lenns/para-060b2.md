@@ -6,9 +6,9 @@
 
 (1²) [Kehtetu]
 
-(1³) Lennuamet võib riikliku ja haldusjärelevalve käigus teha järelevalve erimeetmena Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 300/2008 II lisa kohaseid teste.
+(1³) Transpordiamet võib riikliku ja haldusjärelevalve käigus teha järelevalve erimeetmena Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 300/2008 II lisa kohaseid teste.
 
-(1⁴) Käesoleva paragrahvi lõikes 1³ nimetatud teste võib teha Lennuameti lennundusjulgestusalast järelevalvet teostav ametnik ja testide tegemisel võib osaleda Lennuameti volitatud isik.
+(1⁴) Käesoleva paragrahvi lõikes 1³ nimetatud teste võib teha Transpordiameti lennundusjulgestusalast järelevalvet teostav ametnik ja testide tegemisel võib osaleda Transpordiameti volitatud isik.
 
 (2) Korrakaitseorganil on õigus:
 
@@ -18,10 +18,10 @@
 
 - 3) [Kehtetu]
 
-(3) Ehitisele kehtestatud lennuohutusnõuete järgimise riikliku järelevalve korral peab Lennuamet informeerima kohalikku omavalitsust selle tulemustest.
+(3) Ehitisele kehtestatud lennuohutusnõuete järgimise riikliku järelevalve korral peab Transpordiamet informeerima kohalikku omavalitsust selle tulemustest.
 
 (4) [Kehtetu]
 
-(4¹) Lennuamet koostab ja kinnitab riikliku tsiviillennundusjulgestuse järelevalve programmi, milles sisalduv teave on juurdepääsupiiranguga teave avaliku teabe seaduse tähenduses, ning ajakohastab seda.
+(4¹) Transpordiamet koostab ja kinnitab riikliku tsiviillennundusjulgestuse järelevalve programmi, milles sisalduv teave on juurdepääsupiiranguga teave avaliku teabe seaduse tähenduses, ning ajakohastab seda.
 
 (5) Kaitsepolitseiametil on lubatud kasutada vahetut sundi korrakaitseseaduses sätestatud alusel ja korras.

@@ -4,9 +4,9 @@
 
 - 1) Eestis registreeritud lennuettevõtja juures töötavale õhusõiduki meeskonnaliikmele, kes on Eesti kodanik või Eestis elamisluba või elamisõigust omav välismaalane, kes täidab oma tööülesandeid õhusõiduki pardal ja kellel on seetõttu vaja ületada riigipiiri lihtsustatud korras;
 
-- 2) järelevalvet ja kontrolli teostavale Lennuameti ametnikule.
+- 2) järelevalvet ja kontrolli teostavale Transpordiameti ametnikule.
 
-(2) Õhusõiduki meeskonnaliikme sertifikaadi annab välja Lennuamet. Õhusõiduki meeskonnaliikme sertifikaati ei anta välja või õhusõiduki meeskonnaliikme sertifikaat tunnistatakse kehtetuks, kui selle taotleja:
+(2) Õhusõiduki meeskonnaliikme sertifikaadi annab välja Transpordiamet. Õhusõiduki meeskonnaliikme sertifikaati ei anta välja või õhusõiduki meeskonnaliikme sertifikaat tunnistatakse kehtetuks, kui selle taotleja:
 
 - 1) ei vasta käesoleva paragrahvi lõikes 1 nimetatud nõuetele;
 

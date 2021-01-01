@@ -62,17 +62,17 @@
 
 (8) Kontrolli tegemiseks, välja arvatud käesoleva paragrahvi lõikes 6 nimetatud juhul, peab kontrollitav esitama isikuandmete ankeedi järgmiselt:
 
-- 1) lennuvälja või kopteriväljaku käitajale või Lennuametile, kui taotletakse läbipääsuluba;
+- 1) lennuvälja või kopteriväljaku käitajale või Transpordiametile, kui taotletakse läbipääsuluba;
 
 - 2) lennuettevõtjale, kui taotletakse meeskonnaliikme tunnistust;
 
-- 3) Lennuametile kõikidel muudel käesoleva paragrahvi lõikes 2 nimetatud juhtudel.
+- 3) Transpordiametile kõikidel muudel käesoleva paragrahvi lõikes 2 nimetatud juhtudel.
 
 (9) Isikuandmete ankeedis esitab kontrollitav oma isikuandmed, andmed perekondlike sidemete, hariduskäigu ja tööalase tegevuse kohta ning muud andmed, mis võimaldavad kontrollida käesoleva paragrahvi lõigetes 4 ja 5 nimetatud asjaolude esinemist. Võimaluse korral esitab kontrollitav koos isikuandmete ankeediga selles toodud elu- ja töökohaandmeid ning hariduskäiku kinnitavad dokumendid ning karistusandmed või ametliku kinnituse nende puudumise kohta kõigist taotluses märgitud elukohariikidest, välja arvatud Eestist.
 
-(10) Lennuvälja ja kopteriväljaku käitaja, lennuettevõtja ning Lennuamet edastavad kontrollitava esitatud dokumendid kontrolli tegemiseks Kaitsepolitseiametile.
+(10) Lennuvälja ja kopteriväljaku käitaja, lennuettevõtja ning Transpordiamet edastavad kontrollitava esitatud dokumendid kontrolli tegemiseks Kaitsepolitseiametile.
 
-(11) Kaitsepolitseiamet teavitab kirjalikult 15 päeva jooksul pärast dokumentide kättesaamist lennuvälja ja kopteriväljaku käitajat, lennuettevõtjat ning Lennuametit kontrolliga tuvastatud käesoleva paragrahvi lõigetes 4 ja 5 toodud asjaoludest.
+(11) Kaitsepolitseiamet teavitab kirjalikult 15 päeva jooksul pärast dokumentide kättesaamist lennuvälja ja kopteriväljaku käitajat, lennuettevõtjat ning Transpordiametit kontrolliga tuvastatud käesoleva paragrahvi lõigetes 4 ja 5 toodud asjaoludest.
 
 (12) Kui kontrolli läbiviimiseks tuleb Kaitsepolitseiametil teha järelepärimine rahvusvahelisele organisatsioonile, välisriigile või kohalikule omavalitsusele või haridusasutusele, võib kontrolli tulemustest teavitamise tähtaega pikendada kuni 45 päevani.
 

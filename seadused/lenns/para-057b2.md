@@ -28,8 +28,8 @@
 
 (5) Aeronavigatsiooniteabe koostaja vastutab teabe terviklikkuse, õigsuse, täpsuse, puutumatuse ja õigeaegse edastamise eest AIS-ile.
 
-(6) Käesoleva paragrahvi lõikes 5 nimetatud kohustuste täitmiseks sõlmivad aeronavigatsiooniteabe koostaja, AIS ja Lennuamet kokkuleppe teabe edastamise tingimuste kohta.
+(6) Käesoleva paragrahvi lõikes 5 nimetatud kohustuste täitmiseks sõlmivad aeronavigatsiooniteabe koostaja, AIS ja Transpordiamet kokkuleppe teabe edastamise tingimuste kohta.
 
-(7) Aeronavigatsiooniteabe koostaja peab määrama käesoleva paragrahvi lõikes 5 nimetatud kohustuste täitmise eest vastutava isiku ning teatama AIS-ile ja Lennuametile isiku nime, ametikoha ja kontaktandmed.
+(7) Aeronavigatsiooniteabe koostaja peab määrama käesoleva paragrahvi lõikes 5 nimetatud kohustuste täitmise eest vastutava isiku ning teatama AIS-ile ja Transpordiametile isiku nime, ametikoha ja kontaktandmed.
 
 (8) Aeronavigatsiooniteabe edastamise ja avaldamise korra, sealhulgas teabe edastamise liigid ning teabe edastamise ja kehtivuse tähtajad ning aeronavigatsioonimõõdistuste nõuded, kehtestab valdkonna eest vastutav minister määrusega.

@@ -4,9 +4,9 @@
 
 - 1) õhusõiduki käitajal on nimekiri pilootidest, kellel on õigus tutvustuslendu teha;
 
-- 2) õhusõiduki käitaja on esitanud tutvustuslennu tegemise nõuded ja Lennuamet on need heaks kiitnud.
+- 2) õhusõiduki käitaja on esitanud tutvustuslennu tegemise nõuded ja Transpordiamet on need heaks kiitnud.
 
-(2) Lennuamet ei kiida heaks käitaja esitatud tutvustuslennu tegemise nõudeid, kui need:
+(2) Transpordiamet ei kiida heaks käitaja esitatud tutvustuslennu tegemise nõudeid, kui need:
 
 - 1) ei vasta tutvustuslennu eesmärkidele ning kehtivatele nõuetele;
 
@@ -14,6 +14,6 @@
 
 - 3) ei taga lennuohutust.
 
-(3) Kui Lennuamet tuvastab, et käitaja on rikkunud õigusaktides sätestatud või tema enda kehtestatud tutvustuslennu tegemise nõudeid, võib Lennuamet heakskiidu tagasi võtta.
+(3) Kui Transpordiamet tuvastab, et käitaja on rikkunud õigusaktides sätestatud või tema enda kehtestatud tutvustuslennu tegemise nõudeid, võib Transpordiamet heakskiidu tagasi võtta.
 
-(4) Lennuamet annab heakskiidu käitaja esitatud tutvustuslennu tegemise nõuetele või keeldub selle andmisest 30 päeva jooksul vastava avalduse laekumisest arvates.
+(4) Transpordiamet annab heakskiidu käitaja esitatud tutvustuslennu tegemise nõuetele või keeldub selle andmisest 30 päeva jooksul vastava avalduse laekumisest arvates.

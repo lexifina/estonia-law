@@ -12,7 +12,7 @@
 
 - 3) omab kvaliteedijuhtimissüsteemi, mis katab kogu lennuprotseduuride väljatöötamise valdkonna.
 
-(4) Sertifikaadi taotluse lahendab Lennuamet sertifikaadi andmise või andmisest keeldumisega 45 päeva jooksul taotluse esitamisest arvates.
+(4) Sertifikaadi taotluse lahendab Transpordiamet sertifikaadi andmise või andmisest keeldumisega 45 päeva jooksul taotluse esitamisest arvates.
 
 (5) Sertifikaadi kehtivuse pikendamise taotlus tuleb esitada vähemalt 45 päeva enne sertifikaadi kehtivuse lõppemist. Taotlusele tuleb lisada käesoleva paragrahvi lõikes 3 sätestatud nõuete täitmist tõendavad dokumendid.
 

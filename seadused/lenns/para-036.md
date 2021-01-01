@@ -4,7 +4,7 @@
 
 (2) Lennuväljade ja kopteriväljakute sertifitseerimise korra kehtestab valdkonna eest vastutav minister.
 
-(3) Lennuvälju ja kopteriväljakuid sertifitseerib ja sertifikaate väljastab Lennuamet.
+(3) Lennuvälju ja kopteriväljakuid sertifitseerib ja sertifikaate väljastab Transpordiamet.
 
 (4) Lennuvälja ja kopteriväljaku sertifikaadi esmase taotluse ja muutmise taotluse läbivaatamise, käitamistingimuste muutmise ning sertifikaadi kehtivuse lõppemisel uue sertifikaadi väljaandmise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
 
