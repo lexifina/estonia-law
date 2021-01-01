@@ -36,7 +36,7 @@
 
 - 6) ehitatakse perekodu või asenduskodu hoonet.
 
-(3) Kunstiteoste hind ilma käibemaksuta peab kokku olema vähemalt 1/100 järgmisest hinnast, kuid mitte üle 65 000 euro:
+(3) Kunstiteoste hind ilma käibemaksuta peab kokku olema vähemalt 1/100 järgmisest hinnast, kuid mitte üle 110 000 euro:
 
 - 1) käesoleva paragrahvi lõike 2 punktis 1 nimetatud ehitustööde hankelepingu või kontsessioonilepingu hinnast;
 
