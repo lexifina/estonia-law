@@ -8,7 +8,7 @@
 
 (4) Sadamakapten koordineerib ja kontrollib vastavalt õigusaktidele ja sadama eeskirjale veesõidukitega veetava ohtliku lasti üle arvestuse pidamist sadamas.
 
-(5) Sadamakapten peab teavitama Veeteede Ametit laevast:
+(5) Sadamakapten peab teavitama Transpordiametit laevast:
 
 - 1) mida ei lubata sadamasse;
 

@@ -4,7 +4,7 @@
 
 (2) Sadama pidaja peab tagama navigatsiooniteabes avaldatud sügavused akvatooriumil ja sissesõiduteel ning sügavuste mõõdistamise vastavalt meresõiduohutuse seaduse alusel kehtestatud korrale.
 
-(3) Sadama pidaja korraldab sissesõidutee, akvatooriumi ja sildumiseks vajalike sadamaehitiste haldamist ning hooldamist, jälgib navigatsiooniteabes avaldatud andmete õigsust, vastutab enda esitatud andmete õigsuse eest ning tagab muutunud andmete viivituseta edastamise Veeteede Ametile navigatsiooniteabes avaldamiseks.
+(3) Sadama pidaja korraldab sissesõidutee, akvatooriumi ja sildumiseks vajalike sadamaehitiste haldamist ning hooldamist, jälgib navigatsiooniteabes avaldatud andmete õigsust, vastutab enda esitatud andmete õigsuse eest ning tagab muutunud andmete viivituseta edastamise Transpordiametile navigatsiooniteabes avaldamiseks.
 
 (4) Ühise sissesõidutee puhul korraldavad sadama pidajad sissesõidutee haldamist ja hooldamist ühiselt.
 

@@ -8,11 +8,11 @@
 
 (4) Sadamarajatise turvaplaani koostab sadamarajatise turvaülem või turvaettevõtja.
 
-(5) Veeteede Amet võib lubada mitme sadamarajatise kohta koostada ühise turvaplaani.
+(5) Transpordiamet võib lubada mitme sadamarajatise kohta koostada ühise turvaplaani.
 
-(6) Sadama ja sadamarajatise turvaplaanid ning nendes tehtud muudatused tuleb esitada kooskõlastamiseks Veeteede Ametile enne nende rakendamist. Sadamarajatise turvaplaan tuleb enne Veeteede Ametile esitamist kooskõlastada sadama pidajaga.
+(6) Sadama ja sadamarajatise turvaplaanid ning nendes tehtud muudatused tuleb esitada kooskõlastamiseks Transpordiametile enne nende rakendamist. Sadamarajatise turvaplaan tuleb enne Transpordiametile esitamist kooskõlastada sadama pidajaga.
 
-(7) Turvaplaanis esinevate puuduste korral tuleb need Veeteede Ameti määratud tähtaja jooksul kõrvaldada.
+(7) Turvaplaanis esinevate puuduste korral tuleb need Transpordiameti määratud tähtaja jooksul kõrvaldada.
 
 (8) Sadama ja sadamarajatise turvaplaanid tuleb ajakohastada vastavalt muudatustele sadama ja sadamarajatise turvalisuse riskianalüüsis ning seoses muudatustega turvaplaaniga seotud turvatoimingutes, -meetmetes, -varustuses või andmetes.
 
@@ -52,6 +52,6 @@
 
 (13) Sadama ja sadamarajatise turvaplaanides kajastatavate teemade täpsustatud loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
-(14) Sadama ja sadamarajatise turvaplaanide ning nendes tehtud muudatuste läbivaatamise eest tuleb tasuda riigilõivu. Riigilõiv tuleb tasuda kümne tööpäeva jooksul pärast turvaplaani või selle muudatuste läbivaatamist. Enne riigilõivu tasumist ei väljasta Veeteede Amet turvaplaani või selle muudatuste kooskõlastust.
+(14) Sadama ja sadamarajatise turvaplaanide ning nendes tehtud muudatuste läbivaatamise eest tuleb tasuda riigilõivu. Riigilõiv tuleb tasuda kümne tööpäeva jooksul pärast turvaplaani või selle muudatuste läbivaatamist. Enne riigilõivu tasumist ei väljasta Transpordiamet turvaplaani või selle muudatuste kooskõlastust.
 
 (15) Riigilõivu ei võeta sadama või sadamarajatise turvaplaani kontaktandmete lisamise ja nende muutmise eest, turvaekspertgrupi andmete muutmise ning turvaplaanile dokumentide lisamise ja nende muutmise eest, kui need dokumendid on eelnevalt teine järelevalveasutus kinnitanud või kui õigusaktidest tulenevalt ei nõuta nende dokumentide eelnevat kooskõlastamist.

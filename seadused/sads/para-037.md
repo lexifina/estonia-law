@@ -4,6 +4,6 @@
 
 (2) Sadam peab olema kantud sadamaregistrisse. Taotluse sadama registreerimiseks sadamaregistris esitab sadama pidaja.
 
-(3) Sadamaregistri vastutav töötleja on Majandus- ja Kommunikatsiooniministeerium ning volitatud töötleja on Veeteede Amet. Sadamaregistrit peetakse elektrooniliselt.
+(3) Sadamaregistri vastutav töötleja on Majandus- ja Kommunikatsiooniministeerium ning volitatud töötleja on Transpordiamet. Sadamaregistrit peetakse elektrooniliselt.
 
 (4) Sadamaregistri pidamise põhimääruse ja käesoleva seaduse § 38 lõikes 1 loetletud registrisse kantavate andmete täpsustatud koosseisu kehtestab Vabariigi Valitsus määrusega.
