@@ -8,7 +8,7 @@
 
 (4) Käesoleva seaduse §-s 43¹ nimetatud väljamakse tegemisel ei võeta arvesse osakuid, mille tagasivõtmine on investeerimisfondide seaduse alusel keelatud.
 
-(5) Kui osakuomanik omandab pensionifondi osakuid pärast käesoleva seaduse §-s 43¹ sätestatud väljamakset ja tal ei ole tekkinud õigust ega kohustust tasuda makset või talle kuulub osakuid, mille tagasivõtmine oli investeerimisfondide seaduse alusel keelatud, kuid mille tagasivõtmise piirangud on ära langenud, korraldab registripidaja nende osakute tagasivõtmise käesoleva paragrahvi lõikes 3 sätestatu kohaselt ja teeb osakuomanikule väljamakse järgmisel § 43¹ lõikes 2 sätestatud väljamakse tähtpäeval.
+(5) Kui osakuomaniku pensionikontole laekub raha pärast käesoleva seaduse §-s 43¹ sätestatud väljamakset ja tal ei ole tekkinud õigust ega kohustust tasuda makset või talle kuulub osakuid, mille tagasivõtmine oli investeerimisfondide seaduse alusel keelatud, kuid mille tagasivõtmise piirangud on ära langenud, teeb registripidaja osakuomanikule väljamakse esimesel võimalusel, kuid mitte hiljem kui järgmisel § 43¹ lõikes 2 sätestatud väljamakse tähtpäeval, korraldades vajaduse korral osakute tagasivõtmise.
 
 (6) Fondipensioni väljamakse ja ühekordse väljamakse puhul korraldab registripidaja pensionifondi osakute tagasivõtmise vastavalt fondipensioni või ühekordse väljamakse avaldusele selle esitamisele järgneva kuu, kvartali viimase kuu või pensioniaasta viimase kuu 15. kuupäevast kuni 20. kuupäevani, lähtudes õigusaktidest, pensionifondi tingimustest ning registripidaja, pensionifondivalitseja ja pensionifondi depositooriumi vahel sõlmitud kolmepoolsest lepingust.
 

@@ -2,7 +2,7 @@
 
 (1) Makse tasumise või tasumisest vabastamise avalduse esitamise õigus tekib isikul tema 18-aastaseks saamisega, kui käesolevas paragrahvis ning käesoleva seaduse §-des 27¹ ja 27² ei ole sätestatud teisiti.
 
-(2) Seadusliku esindaja kirjalikul nõusolekul võib makse tasumisest vabastamise avalduse esitada ka vähemalt 16-aastane isik. Nooremale kui 18-aastasele isikule makse tasumisest vabastamise avalduse esitamiseks seadusliku esindaja kirjaliku nõusoleku andmisel peab seaduslikul esindajal olema perekonnaseaduse § 131 lõikes 1 või § 188 lõike 1 punktis 11 sätestatud kohtu nõusolek.
+(2) Seadusliku esindaja kirjalikul nõusolekul võib makse tasumise või tasumisest vabastamise avalduse esitada ka vähemalt 16-aastane isik. Nooremale kui 18-aastasele isikule makse tasumisest vabastamise avalduse esitamiseks seadusliku esindaja kirjaliku nõusoleku andmisel peab seaduslikul esindajal olema perekonnaseaduse § 131 lõikes 1 või § 188 lõike 1 punktis 11 sätestatud kohtu nõusolek.
 
 (3) Makse tasumise või tasumisest vabastamise avaldusel märgitakse järgmised andmed:
 

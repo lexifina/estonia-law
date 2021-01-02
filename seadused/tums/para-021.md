@@ -1,6 +1,6 @@
 # § 21. Täiendav kogumispension
 
-(1) Tulumaksuga maksustatakse täiendava kogumispensioni kindlustuslepingu alusel või vabatahtliku pensionifondi poolt osakuomanikule või tema pärijale tehtavad väljamaksed, arvestades lõigetes 2–7 toodud erisusi. Samuti maksustatakse tulumaksuga § 28 lõikes 1¹ sätestatu kohane täiendava kogumispensioni tagamise eesmärgil moodustatud eraldise negatiivne muutus.
+(1) Tulumaksuga maksustatakse täiendava kogumispensioni kindlustuslepingu kindlustusvõtjale ja kindlustatud isikule ning vabatahtlikust pensionifondist osakuomanikule tehtavad väljamaksed, arvestades lõigetes 2–7 toodud erisusi. Tulumaksuga maksustatakse § 28 lõikes 1¹ sätestatu kohane täiendava kogumispensioni tagamise eesmärgil moodustatud eraldise negatiivne muutus ning täiendava kogumispensioni kindlustuslepingu soodustatud isikule ja teistele esimeses lauses nimetatud isikute pärijatele tehtavad väljamaksed.
 
 (1¹) Väljamaksena ei käsitata üles öeldud täiendava kogumispensioni kindlustuslepingu tagastusväärtust kogumispensionide seaduse § 63 lõikes 5² sätestatud juhul, lõppenud täiendava kogumispensioni kindlustuslepingu kindlustuspensioni sama paragrahvi lõikes 5³ sätestatud juhul ega vabatahtliku pensionifondi osakute tagasivõtmist osakute vahetamisel või kogumispensionide seaduse § 64 kohaselt täiendava kogumispensioni kindlustuslepingu sõlmimisel.
 
@@ -30,7 +30,7 @@
 
 - 2) kindlustuspensioni, mida makstakse pärast kindlustusvõtja kogumispensionide seaduse § 63 lõikes 3 sätestatud ikka jõudmist käesoleva paragrahvi lõikes 2 nimetatud kindlustuslepingu alusel perioodiliselt vähemalt üks kord kolme kuu jooksul kuni tema surmani;
 
-- 3) kindlustuspensioni, mida makstakse, ja vabatahtliku pensionifondi väljamakseid, mida tehakse pärast kindlustusvõtja või osakuomaniku kogumispensionide seaduse § 63 lõikes 3 sätestatud ikka jõudmist käesoleva paragrahvi lõikes 2 nimetatud kindlustuslepingu alusel või vabatahtlikust pensionifondist perioodiliselt vähemalt üks kord kolme kuu jooksul ja vähemalt kuni kindlustuslepingu sõlmimisel või vabatahtlikust pensionifondist tehtavate väljamaksete kokkuleppimisel tema vanusele vastanud üle-eelmise kalendriaasta kohta Statistikaameti avaldatud meeste ja naiste keskmiselt elada jäänud aastate alusel arvutatud tähtajani.
+- 3) kindlustuspensioni, mida makstakse, ja vabatahtliku pensionifondi väljamakseid, mida tehakse pärast kindlustusvõtja või osakuomaniku kogumispensionide seaduse § 63 lõikes 3 sätestatud ikka jõudmist käesoleva paragrahvi lõikes 2 nimetatud kindlustuslepingu alusel või vabatahtlikust pensionifondist perioodiliselt vähemalt üks kord kolme kuu jooksul ja vähemalt kuni kindlustuspensioni maksmise alguses või vabatahtlikust pensionifondist tehtavate väljamaksete kokkuleppimise ajal tema vanusele vastanud üle-eelmise kalendriaasta kohta Statistikaameti avaldatud, täisaastateks ümardatud, meeste ja naiste keskmiselt elada jäänud aastate alusel arvutatud tähtajani.
 
 (5) Täiendava kogumispensioni kindlustuslepingu alusel makstud surmajuhtumi kindlustuse hüvitisi ei maksustata tulumaksuga.
 

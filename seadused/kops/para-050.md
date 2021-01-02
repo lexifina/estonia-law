@@ -22,6 +22,8 @@
 
 - 10) selgitama isikule tema õigust kindlustusandja pakkumusega mitte nõustuda, samuti teavitama õigusest sõlmitud pensionilepingust taganeda 14 päeva jooksul lepingu sõlmimisest arvates;
 
+- 10¹) teavitama isikut kindlustusandja õigusest käesoleva seaduse § 49 lõikes 9¹ sätestatud korras taganeda sõlmitud pensionilepingust, mille kindlustusmakse tasumiseks soovitakse kasutada pensioni investeerimiskontol olevat raha;
+
 - 11) esitama pädeva järelevalveasutuse kontaktandmed, millel isik võib esitada kaebuse kindlustusandja tegevuse peale;
 
 - 12) nõustama isikut muudes pensionilepinguga seotud küsimustes.

@@ -30,7 +30,7 @@
 
 (1²) Tähtajalisena sõlmitud pensionilepingu poliisil peab lisaks käesoleva paragrahvi lõikes 1 sätestatule olema märgitud lepingu tähtaeg.
 
-(2) Pensionilepingu kindlustusmakse ning pensionimaksed poliisil ja lepingupoolte allkirjastatud pakkumusel võivad erineda osas, mis tuleneb pensionilepingu sõlmimise ja käesoleva seaduse § 49 lõikes 10 sätestatud osakute tagasivõtmise vahelisel ajal toimunud osakute arvu või väärtuse muutusest.
+(2) Pensionilepingu kindlustusmakse ning pensionimaksed poliisil ja lepingupoolte allkirjastatud pakkumusel võivad erineda osas, mis tuleneb pensionilepingu sõlmimise ja käesoleva seaduse § 49 lõikes 10 sätestatud osakute tagasivõtmise vahelisel ajal toimunud osakute arvu või väärtuse muutusest. Kui kindlustusmakse tasumiseks kasutatakse kindlustusvõtja pensioni investeerimiskontol olevat raha, võib kindlustusmakse erinevus tuleneda ka pensioni investeerimiskontol oleva summa muutumisest kindlustusmakse tasumise hetkeks.
 
 (3) Kui kindlustusandjale laekunud kindlustusmakse on suurem, kui pakkumuses märgitud, on kindlustusandja kohustatud vastavalt suurendama ka pensionilepingu pensionimakseid.
 
