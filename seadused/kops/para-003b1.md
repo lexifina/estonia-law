@@ -12,7 +12,7 @@
 
 (6) Pensioni investeerimiskontol olev raha ja selle eest soetatud finantsvara ei või olla tagatiseks või muul viisil koormatud.
 
-(7) Pensioni investeerimiskonto haldamise ning finantsvara soetamise ja võõrandamise kulud ning finantsvara soetamisel sõlmitud lepingu lõppemisega seotud kulud kaetakse pensioni investeerimiskontol oleva raha või soetatud finantsvara arvelt. Kui isiku samas krediidiasutuses avatud pensioni investeerimiskontodel ei ole raha ning isikul puudub pensioni investeerimiskontol oleva raha eest soetatud finantsvara, mida saaks kasutada kulude katmiseks, kaetakse kulud isiku samas krediidiasutuses oleval muul pangakontol oleva raha arvelt.
+(7) Pensioni investeerimiskonto avamise ja haldamisega seotud tasud ning tasud, mis kaasnevad finantsvara soetamise ja võõrandamisega, samuti finantsvara soetamisel sõlmitud lepingu lõppemisel makstavad tasud, makstakse pensioni investeerimiskontol olevast rahast või soetatud finantsvara arvelt. Kui isiku samas krediidiasutuses avatud pensioni investeerimiskontodel ei ole raha ning isikul puudub pensioni investeerimiskontol oleva raha eest soetatud finantsvara, mida saaks kasutada kulude katmiseks, kaetakse kulud isiku samas krediidiasutuses oleval muul pangakontol oleva raha arvelt.
 
 (8) Käesoleva paragrahvi lõikes 5 sätestatud nõude täitmise tagab pensioni investeerimiskonto avanud krediidiasutus. Pensioni investeerimiskontol olnud raha eest sõlmitud tulumaksuseaduse § 17¹ lõike 2 punktis 5 nimetatud investeerimisriskiga elukindlustuslepingu puhul tagab käesoleva paragrahvi lõikes 5 sätestatud nõude täitmise selle kindlustuslepingu sõlminud kindlustusandja.
 
@@ -20,4 +20,4 @@
 
 (10) Kui ilmneb käesoleva paragrahvi lõikes 8 või 9 sätestatud nõude rikkumine, on vastavalt krediidiasutuse või lõike 8 teises lauses sätestatud juhul kindlustusandja kohustus taastada rikkumise-eelne olukord.
 
-(11) Käesoleva paragrahvi lõikes 3 nimetatud investeeringute ja lõikes 5 nimetatud finantsvaraga seotud tehingute tegemiseks on lubatud kasutada ka isikule samas krediidiasutuses avatud muud kontot, mis on seotud tema pensioni investeerimiskontoga ja mille suhtes kohaldatakse lõigetes 2–10 sätestatud nõudeid.
+(11) Käesoleva paragrahvi lõikes 3 nimetatud investeeringute ja lõikes 5 nimetatud finantsvaraga seotud tehingute tegemiseks on lubatud kasutada ka isikule krediidiasutuse poolt avatud muud kontot, mis on seotud tema samas krediidiasutuses avatud pensioni investeerimiskontoga ja mille suhtes kohaldatakse lõigetes 2–10 sätestatud nõudeid.

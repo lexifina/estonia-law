@@ -1,6 +1,6 @@
 # § 20¹. Kohustuslik kogumispension
 
-(1) Tulumaksuga maksustatakse kohustusliku kogumispensioni kindlustuslepingu (edaspidi pensionileping) alusel ning kohustuslikust pensionifondist osakuomanikule ja pensioni investeerimiskontolt seda kasutavale isikule või nende pärijatele tehtavad väljamaksed, arvestades lõigetes 2–4 sätestatud erisusi.
+(1) Tulumaksuga maksustatakse kohustusliku kogumispensioni kindlustuslepingu (edaspidi pensionileping) kindlustusvõtjale ja kindlustatud isikule ning kohustuslikust pensionifondist osakuomanikule ja pensioni investeerimiskontolt seda kasutavale isikule tehtavad väljamaksed, arvestades lõigetes 2–4 sätestatud erisusi. Tulumaksuga maksustatakse pensionilepingu soodustatud isikule ja teistele esimeses lauses nimetatud isikute pärijatele tehtavad väljamaksed.
 
 (2) Väljamaksena ei käsitata:
 
@@ -24,4 +24,4 @@
 
 (4) Lõikes 3 nimetamata väljamaksed kindlustusvõtjale, osakuomanikule ja pensioni investeerimiskontolt seda kasutavale isikule, samuti kogumispensionide seaduse § 72⁴ lõike 5 alusel tehtavad väljamaksed maksustatakse käesoleva seaduse § 4 lõikes 2 sätestatud määraga, kui väljamakse saaja on riikliku pensionikindlustuse seaduses sätestatud vanaduspensionieas või tal on sellesse ikka jõudmiseni jäänud kuni viis aastat.
 
-(5) Pensioni investeerimiskonto väljamaksena ei käsitata soetatud finantsvaralt nimetatud kontole laekunud maksustatud tulu arvel tehtud väljamakset.
+(5) [Kehtetu]

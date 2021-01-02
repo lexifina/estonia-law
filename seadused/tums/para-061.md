@@ -96,7 +96,7 @@
 
 (44¹) Kuni 2016. aasta 30. juunini loetakse käesoleva seaduse § 26 lõikes 2 nimetatud koolituskulude hulka ka riigi või kohaliku omavalitsuse üksuse haridusasutuses, avalik-õiguslikus ülikoolis või asjaomase õppekava alusel õppe läbiviimiseks tegevusluba omavas erakoolis täienduskoolituses osalemise eest tasutud dokumentaalselt tõendatud kulud, kui õppija osales eelnimetatud täienduskoolituse läbiviija täienduskoolituses, mille õppekava eesmärk on tasemeõppe õppekavas sisalduva või kutsestandardis kirjeldatud kutse-, ameti- või erialase kompetentsi saavutamine või keeleõpe.
 
-(45) Isikul, kellel on riikliku pensionikindlustuse seaduse alusel tuvastatud töövõime kaotus alates 40%-st, loetakse käesoleva seaduse § 48 lõikes 5⁴ sätestatud osalise või puuduva töövõime tingimus täidetuks. Isikul, kellel on tuvastatud täielik töövõimetus riikliku pensionikindlustuse seaduse alusel, loetakse käesoleva seaduse § 21 lõike 2 punktis 2 ja lõike 3 punktis 2, § 21 lõikes 4 ning § 61 lõigetes 10 ja 11 sätestatud puuduva töövõime tingimus täidetuks.
+(45) Isikul, kellel on riikliku pensionikindlustuse seaduse alusel tuvastatud töövõime kaotus alates 40%-st, loetakse käesoleva seaduse § 48 lõikes 5⁴ sätestatud osalise või puuduva töövõime tingimus täidetuks. Isikul, kellel on tuvastatud täielik töövõimetus riikliku pensionikindlustuse seaduse alusel, loetakse käesoleva seaduse § 20¹ lõike 3 punktis 1 ja § 21 lõike 4 punktis 1 ning § 61 lõigetes 10 ja 11 sätestatud puuduva töövõime tingimus täidetuks.
 
 (46) Paragrahvi 40 lõikes 5 nimetatud tööaja määr näidatakse esimest korda 2015. aasta detsembrikuu eest esitatavas deklaratsioonis.
 
@@ -138,6 +138,6 @@
 
 (63) Tulumaksuga ei maksustata juriidilise isiku 2020. aasta 12. märtsist kuni 1. juulini Eesti riigi- või kohaliku omavalitsuse üksuse asutusele või hoolekandeasutusele või Eestis asuva haigla pidajale heategevuslikul eesmärgil tehtud kingitust ega annetust.
 
-(64) Paragrahvi 41 punkti 6 kohaldatakse tagasiulatuvalt 2020. aasta 1. jaanuarist.
+(64) Paragrahvi 41 punktis 6 Natura 2000 erametsamaa toetuse kohta sätestatut kohaldatakse tagasiulatuvalt 2020. aasta 1. jaanuarist.
 
 (65) Kindlustusvõtja puhul, kes on täiendava kogumispensioni kindlustuslepingu sõlminud, ja isiku puhul, kes omandas vabatahtliku pensionifondi osakuid esmakordselt enne 2021. aasta 1. jaanuari, on § 21 lõigetes 2, 3 ja 4 nimetatud iga 55 aastat, arvestades kogumispensionide seaduse § 72⁷.

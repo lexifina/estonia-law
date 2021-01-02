@@ -4,7 +4,7 @@
 
 (2) Konservatiivse pensionifondi osaku tagasivõtmistasu määr ei või olla suurem kui 0,05 protsenti ja teiste kohustuslike pensionifondide puhul 0,1 protsenti osaku puhasväärtusest.
 
-(3) Tagasivõtmistasu ei ole lubatud võtta kohustusliku pensionifondi osakuomanikult, kes on riikliku pensionikindlustuse seaduses sätestatud vanaduspensionieas või kellel sellesse ikka jõudmiseni on jäänud viis aastat või vähem.
+(3) Tagasivõtmistasu ei ole lubatud võtta kohustusliku pensionifondi osakuomanikult, kellele on määratud puuduv töövõime või kes on riikliku pensionikindlustuse seaduses sätestatud vanaduspensionieas või kellel sellesse ikka jõudmiseni on jäänud viis aastat või vähem.
 
 (3¹) Kohustusliku pensionifondi baasvalitsemistasu määr ei või moodustada 365-päevase aasta arvestuses pensionifondi vara väärtusest kokku rohkem kui 1,2 protsenti.
 

@@ -40,7 +40,7 @@
 
 - 7²) kindlustusvõtja selle pensioni investeerimiskonto number, millel olevat summat ta soovib kasutada kindlustusmakse tasumiseks;
 
-- 7³) kindlustusvõtja sellel pensioni investeerimiskontol oleva summa suurus, mida ta soovib kasutada kindlustusmakse tasumiseks;
+- 7³) viide sellele, kas kindlustusvõtja soovib kindlustusmakse tasumiseks kasutada kogu oma pensioni investeerimiskontodel olevat raha või osa sellest;
 
 - 8) pensionilepingu number ja viitenumber;
 

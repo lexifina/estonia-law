@@ -4,7 +4,7 @@
 
 (2) Fondipension hõlmab kõiki pensionifonde, mille osakuid osakuomanik omab. Arvesse ei võeta osakuid, mille tagasivõtmine on investeerimisfondide seaduse alusel keelatud.
 
-(3) Fondipensioni tähtaeg arvutatakse fondipensioni kokkuleppimisel osakuomaniku vanusele vastavate üle-eelmise kalendriaasta kohta Eesti Statistikaameti avaldatud meeste ja naiste keskmiselt elada jäänud aastate alusel.
+(3) Fondipensioni tähtaeg määratakse pensioniaastates ja arvutatakse fondipensioni kokkuleppimisel osakuomaniku vanusele vastavate üle-eelmise kalendriaasta kohta Eesti Statistikaameti avaldatud, täisaastateks ümardatud, meeste ja naiste keskmiselt elada jäänud aastate alusel.
 
 (4) Osakuomanik võib määrata fondipensionile käesoleva paragrahvi lõikes 3 sätestatust lühema või pikema tähtaja.
 

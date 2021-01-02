@@ -1,6 +1,6 @@
 # § 43. Ühekordne väljamakse isikule, kellel on õigus kohustuslikule kogumispensionile
 
-(1) Käesoleva seaduse § 40 lõikes 1 nimetatud isikul on pensionifondist ühekordse väljamakse saamiseks õigus nõuda kõigi osakute tagasivõtmist ning neile vastava summa korraga väljamaksmist, samuti oma pensioni investeerimiskontol oleva summa või sellest osa korraga väljamaksmist.
+(1) Käesoleva seaduse § 40 lõigetes 1 ja 1¹ nimetatud isikul on ühekordse väljamakse saamiseks õigus nõuda kõigi temale kuuluvate pensionifondi osakute tagasivõtmist ning neile vastava summa ja kogu tema pensioni investeerimiskontol oleva summa korraga väljamaksmist.
 
 (2) Kui osakuomanik omandab pärast kõigi osakute tagasivõtmiseks ühekordse väljamakse avalduse esitamist, kuid enne ühekordse väljamakse tegemist täiendavalt osakuid, võetakse kõik osakuomanikule kuuluvad osakud tagasi ja tehakse talle ühekordne väljamakse.
 
