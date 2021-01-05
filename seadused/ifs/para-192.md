@@ -2,7 +2,7 @@
 
 (1) Käesolevas jaotises peetakse fondi pankrotiavalduse, pankrotimenetluse ja pankrotimenetluse organite all silmas ka lepingulise fondi maksejõuetuks kuulutamise avaldust, maksejõuetusmenetlust ja maksejõuetusmenetluse organeid.
 
-(2) Kui avalduse esitas fondi võlausaldaja, peab kohus eelistungi, kuhu kutsutakse Finantsinspektsioon, fondivalitseja ja likvideerija esitatud avalduse korral likvideerija. Finantsinspektsioonile edastatakse avalduse ärakiri koos pankrotiseaduse § 16 lõikes 2 nimetatud teatega.
+(2) Kui avalduse esitas fondi võlausaldaja, peab kohus eelistungi, kuhu kutsutakse Finantsinspektsioon, fondivalitseja ja likvideerija esitatud avalduse korral likvideerija. Finantsinspektsioonile edastatakse avalduse ärakiri koos pankrotiseaduse § 15 lõikes 1 nimetatud kutsega.
 
 (3) Lisaks pankrotiseaduse § 25 lõikes 2 nimetatud isikutele kutsub kohus kohtuistungile, kus vaadatakse läbi pankrotiavaldus, ka Finantsinspektsiooni. Finantsinspektsiooni esindaja annab kohtuistungil arvamuse fondi suhtes esitatud pankrotiavalduse kohta.
 
