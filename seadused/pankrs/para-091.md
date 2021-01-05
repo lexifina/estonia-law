@@ -1,6 +1,6 @@
 # § 91. Ärikeeld
 
-(1) Füüsilisest isikust võlgnik ei tohi tema pankroti väljakuulutamisest kuni pankrotimenetluse lõpuni kohtu loata olla ettevõtja, juriidilise isiku juhtorgani liige, juriidilise isiku likvideerija ega prokurist.
+(1) Kohus võib füüsilisest isikust võlgnikul keelata kuni pankrotimenetluse lõpuni olla ettevõtja, juriidilise isiku juhtorgani liige, juriidilise isiku likvideerija või prokurist.
 
 (2) Kohus võib juriidilisest isikust võlgniku pankroti korral määrata, kes käesoleva seaduse § 19 lõigetes 1 ja 3 nimetatud isikutest ei või pankrotimenetluse lõpuni olla ettevõtja, juriidilise isiku juhtorgani liige, juriidilise isiku likvideerija ega prokurist.
 
