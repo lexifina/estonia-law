@@ -30,7 +30,7 @@
 
 - 4) saada riigi- ja kohaliku omavalitsuse asutuselt ning krediidiasutuselt, samuti muult isikult teavet ja dokumente, mis on vajalikud võlgniku varalise seisundi väljaselgitamiseks.
 
-(4) Kui võlgnik on raamatupidamiskohustuslane, on ta kohustatud ajutise halduri nõudmisel esitama talle eelmise majandusaasta aruande koos ülevaatega võlgniku finantsseisundi, majandustulemuste ja rahavoogude kohta ajutise halduri nimetamise päeva seisuga. Aruanne tuleb esitada mitte hiljem kui viis päeva enne kohtuistungit, kus vaadatakse läbi pankrotiavaldus. Käesolevas lõikes nimetatud aruanne ja arvamus esitatakse kohtule kohtu poolt nimetatud tähtpäevaks, tähtpäeva määramisel arvestab kohus käesoleva seaduse § 27 lõigetes 1 ja 2 nimetatud tähtaegu.
+(4) Kui võlgnik on raamatupidamiskohustuslane, on ta kohustatud ajutise halduri nõudmisel esitama talle eelmise majandusaasta aruande koos ülevaatega võlgniku finantsseisundi, majandustulemuste ja rahavoogude kohta ajutise halduri nimetamise päeva seisuga. Aruanne tuleb esitada mitte hiljem kui viis päeva enne kohtuistungit, kus vaadatakse läbi pankrotiavaldus. Käesolevas lõikes nimetatud aruanne ja arvamus esitatakse kohtule ja pankrotiavalduse kirjalikul läbivaatamisel ajutisele haldurile kohtu poolt nimetatud tähtpäevaks, tähtpäeva määramisel arvestab kohus käesoleva seaduse § 27 lõigetes 1 ja 2 nimetatud tähtaegu.
 
 (5) Ajutine haldur esitab käesoleva paragrahvi lõikes 2 nimetatud ülesannete täitmise kohta kohtule kirjaliku aruande ja arvamuse võlgniku maksejõuetuse tekkimise põhjuste kohta. Arvamuses märgib ajutine haldur, kas maksejõuetuse põhjuseks on kuriteo tunnustega tegu, raske juhtimisviga või muu asjaolu.
 

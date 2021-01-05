@@ -6,7 +6,7 @@
 
 (3) Kuni nõuete kaitsmiseni määrab iga võlausaldaja häälte arvu haldur tema käsutuses olevate dokumentide alusel. Võlausaldaja peab tema häälte arvu määramise aluseks olevad dokumendid esitama haldurile hiljemalt kolm tööpäeva enne üldkoosolekut.
 
-(4) Kui üldkoosolekul osalenud võlausaldaja ei nõustu talle halduri poolt määratud häälte arvuga või kui talle määratud häälte arvu vaidlustab teine võlausaldaja, määrab häälte arvu üldkoosolekul osalev kohtunik, tehes selle kohta määruse. Määruse peale võib esitada määruskaebuse.
+(4) Kui üldkoosolekul osalenud võlausaldaja ei nõustu talle halduri poolt määratud häälte arvuga või kui talle määratud häälte arvu vaidlustab teine võlausaldaja, määrab häälte arvu üldkoosolekul osalev kohtunik, tehes selle kohta määruse. Üldkoosolekul osalev kohtunik teeb vastava määruse samal koosolekul või kui see pole võimalik, hiljemalt järgmisel tööpäeval. Määruse peale võib esitada määruskaebuse. Ringkonnakohus lahendab määruskaebuse 15 tööpäeva jooksul selle saamisest arvates.
 
 (5) [Kehtetu]
 

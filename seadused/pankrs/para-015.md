@@ -1,6 +1,6 @@
 # § 15. Ajutise halduri nimetamine
 
-(1) Võtnud pankrotiavalduse menetlusse, otsustab kohus kümne päeva jooksul ajutise halduri nimetamise, tehes selle kohta määruse. Kui ajutise halduri nimetamine tuleb otsustada eelistungil, otsustab kohus kümne päeva jooksul pankrotiavalduse saamisest istungi toimumise aja ja edastab kutsed. Sellisel juhul otsustab kohus ajutise halduri nimetamise 20 päeva jooksul pankrotiavalduse saamisest.
+(1) Võtnud pankrotiavalduse menetlusse, otsustab kohus kümne päeva jooksul ajutise halduri nimetamise, tehes selle kohta määruse. Kui ajutise halduri nimetamine otsustatakse eelistungil, otsustab kohus kümne päeva jooksul pankrotiavalduse saamisest istungi toimumise aja ja edastab kutsed. Sellisel juhul otsustab kohus ajutise halduri nimetamise 20 päeva jooksul pankrotiavalduse saamisest.
 
 (2) Kui pankrotiavalduse on esitanud füüsilisest isikust võlgnik, võib kohus võlgniku varalist olukorda arvestades jätta ajutise halduri nimetamata ja 10 päeva jooksul pankrotiavalduse saamisest pankroti välja kuulutada.
 
