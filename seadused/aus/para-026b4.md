@@ -2,4 +2,4 @@
 
 Ametiühingu valitud esindaja poolt seaduse või kollektiivlepinguga määratud ajal töörahu kindlustamata jätmise eest –
 
-karistatakse rahatrahviga kuni 100 trahviühikut.
+karistatakse rahatrahviga kuni 300 trahviühikut.
