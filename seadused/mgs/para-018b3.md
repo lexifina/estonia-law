@@ -10,11 +10,21 @@
 
 - 4) ühenduse kasutajatelt võetakse tasu;
 
-- 5) tähtajaline erand ei kahjusta konkurentsi, gaasi siseturu tõhusat toimimist ega reguleeritud võrgu toimimist, millega ühendus on liidetud.
+- 5) tähtajaline erand ei kahjusta konkurentsi, gaasi siseturu tõhusat toimimist, Euroopa Liidu gaasivarustuse kindlust ega reguleeritud võrgu toimimist, millega ühendus on liidetud.
 
 (2) Tähtajalise erandi taotlemisel olemasoleva võimsuse olulise suurendamise korral kehtivad käesoleva paragrahvi lõikes 1 nimetatud tingimused ning võimsuse suurendamine peab võimaldama uute tarneallikate kasutamist.
 
 (3) Tähtajalise erandi tegemisel kaalutakse iga juhtumi korral eraldi, kas on vaja kehtestada erandi kestuse ja ühendusele mittediskrimineeriva juurdepääsu tagamise osas täiendavad tingimused. Kõnealuste tingimuste üle otsustamisel võetakse arvesse eelkõige ehitatavat lisavõimsust ja olemasoleva võimsuse muutmist, projekti tähtaega ja liikmesriigis valitsevaid gaasituru tingimusi.
+
+(3¹) Enne käesoleva seaduse § 18² lõikes 1 nimetatud erandi andmist konsulteerib Konkurentsiamet:
+
+- 1) selle Euroopa Liidu liikmesriigi reguleeriva asutusega, kelle gaasituru toimimist ühendus mõjutab, ning
+
+- 2) kolmanda riigi asjakohase asutusega, kui erand antakse Eesti Vabariigi ja kolmanda riigi vahelise ülekandevõrgu rajamiseks või muutmiseks.
+
+(3²) Käesoleva paragrahvi lõikes 3¹ nimetatud konsultatsioonidega selgitab Konkurentsiamet välja võimalused rakendada gaasiühenduse suhtes käesolevas seaduses sätestatud nõudeid.
+
+(3³) Konkurentsiamet annab käesoleva paragrahvi lõike 3¹ punktis 2 nimetatud asutusele vastamiseks aega vähemalt kolm kuud teate kättesaamisest arvates.
 
 (4) Kui käesoleva seaduse § 18² lõikes 1 nimetatud ühendus asub rohkem kui ühe liikmesriigi territooriumil, võib Konkurentsiamet kahe kuu jooksul alates asjakohase liikmesriigi reguleerivalt asutuselt käesoleva paragrahvi lõikes 1 nimetatud eranditaotluse saamisest edastada asjakohase liikmesriigi reguleerivale asutusele oma nõuandva arvamuse.
 

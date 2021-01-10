@@ -28,6 +28,10 @@
 
 (4²) Konkurentsiamet avalikustab võrguteenuse hinna arvutamise ühtse metoodika ning lähtub sellest võrguteenuste hinna kooskõlastamisel.
 
-(5) Konkurentsiamet menetleb käesoleva paragrahvi lõikes 4 sätestatud hinnataotlust käesoleva seaduse § 10 lõigetes 5 ja 6 sätestatud korras. Kui hinnataotluse esemeks on võrguteenuse hinna muutmine võrguettevõtjale muutunud ostetava gaasi ülekande- või jaotamisteenuse hinna tõttu, teeb Konkurentsiamet võrguteenuse hinna kooskõlastamise kohta otsuse kümne tööpäeva jooksul alates nõuetekohase taotluse esitamisest.
+(5) Konkurentsiamet teeb käesoleva paragrahvi lõikes 4 sätestatud kooskõlastamise otsuse 30 päeva jooksul alates nõuetekohase taotluse esitamisest. Töömahuka kooskõlastamistaotluse menetlemisel võib Konkurentsiamet seda tähtaega pikendada 60 päevani, teatades tähtaja pikendamisest taotluse esitajale enne esialgse tähtaja möödumist.
+
+(5¹) Kui taotluse esemeks on võrguteenuse hinna muutmine võrguettevõtjale muutunud ostetava gaasi ülekande- või jaotamisteenuse hinna tõttu, teeb Konkurentsiamet võrguteenuse hinna kooskõlastamise kohta otsuse kümne tööpäeva jooksul alates nõuetekohase taotluse esitamisest.
+
+(5²) Käesoleva paragrahvi lõigetes 5 ja 5¹ nimetatud taotluse menetlemise tähtaeg peatub, kui Konkurentsiametile ei ole esitatud tema nõutud teavet, mis on vajalik taotluse kooskõlastamise otsustamiseks.
 
 (6) Ülekandeteenust osutav võrguettevõtja avalikustab võrguteenuse kooskõlastatud hinnad oma veebilehel ning teavitab tarbijat ja jaotusvõrguettevõtjat uutest hindadest vähemalt kolm kuud ette. Jaotusvõrguettevõtja avalikustab võrguteenuse kooskõlastatud hinnad oma veebilehel ja teavitab tarbijat uutest hindadest vähemalt kaks kuud ette.

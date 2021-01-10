@@ -32,7 +32,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 15) gaasihoidla on gaasiettevõtja omandis või halduses olev rajatis, mida kasutatakse gaasi hoiustamiseks, kaasa arvatud veeldatud gaasi hoiustamiseks kasutatav veeldatud gaasi terminali osa. Gaasihoidla hulka ei arvata veeldatud gaasi tootmistegevuseks kasutatavat terminali osa ning süsteemihalduri ülesannete täitmiseks kasutatavat rajatise osa;
 
-- 16) gaasi ülekandevõrk on üle 16-baarise töörõhuga gaasitorustike ja nendega kohakindlalt seotud ehitiste ning ülekandesüsteemi toimimiseks, haldamiseks ja arendamiseks vajalike juhtimis-, kaitse-, side- ja mõõtesüsteemide talitluslik kogum, mis on vajalik gaasi ülekandeks ning ühenduste loomiseks teiste riikide võrkudega või gaasi transiidiks;
+- 16) gaasi ülekandevõrk on üle 16-baarise töörõhuga gaasitorustike ja nendega kohakindlalt seotud ehitiste ning ülekandesüsteemi toimimiseks, haldamiseks ja arendamiseks vajalike juhtimis-, kaitse-, side- ja mõõtesüsteemide talitluslik kogum, mis on vajalik gaasi ülekandeks ning ühenduste loomiseks ülekande või transiidi eesmärgil Eesti või mõne teise Euroopa Liidu liikmesriigi või kolmanda riigi võrguga Eesti või mõne teise Euroopa Liidu liikmesriigi territooriumi välispiiri või territoriaalmere välispiirini;
 
 - 17) hoidlatevõrgu haldur on isik, kes täidab gaasi hoiustamise ülesannet ja vastutab gaasihoidla nõuetekohase kasutamise eest;
 
