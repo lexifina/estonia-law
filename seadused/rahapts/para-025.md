@@ -8,6 +8,18 @@
 
 (2) Krediidiasutusel ja finantseerimisasutusel on keelatud sõlmida lepingut või teha otsust anonüümse konto, hoiuraamatu või hoiulaeka avamise kohta. Keeldu rikkuv tehing on tühine.
 
+(2¹) Saajale makseteenuse pakkuja ei võta vastu anonüümse ettemaksekaardiga tehtavat makset, kui täidetud ei ole kõik järgmised tingimused:
+
+- 1) ettemaksekaart ei ole uuesti laetav ja sellel elektrooniliselt hoitava rahasumma suurus ei saa ületada 150 eurot;
+
+- 2) ettemaksekaarti kasutatakse üksnes kaupade või teenuste ostmiseks;
+
+- 3) ettemaksekaarti ei ole võimalik rahastada anonüümse e-rahaga;
+
+- 4) ettemaksekaardi väljastaja jälgib piisavalt tehinguid või ärisuhet, et oleks võimalik teha kindlaks ebatavalisi või kahtlasi tehinguid;
+
+- 5) makse suurus on mitte üle 50 euro.
+
 (3) Eesti Pank kohaldab käesoleva seaduse § 20 lõike 1 punktides 1–5 nimetatud hoolsusmeetmeid.
 
 (4) Eesti Pank kohaldab käesoleva seaduse § 20 lõike 1 punktides 1–5 nimetatud hoolsusmeetmeid alati, kui on kahtlus isikusamasuse tuvastamise ja esitatud teabe kontrollimise või asjakohaste andmete ajakohastamise käigus varem kogutud dokumentide või andmete piisavuses või tõelevastavuses, ning rahapesu või terrorismi rahastamise kahtluse korral.
