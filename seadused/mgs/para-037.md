@@ -104,4 +104,12 @@
 
 - 6) koordineerida ülekoormuse juhtimise reeglite väljatöötamist.
 
+(5¹) Käesoleva seaduse § 18² lõikes 1 nimetatud erandi andmisel teeb Konkurentsiamet koostööd teise riigi asjakohase asutusega, et kohaldada Eestis asuva gaasiühenduse suhtes käesolevas seaduses sätestatud nõudeid.
+
 (6) Konkurentsiamet teeb oma ülesannete täitmiseks koostööd süsteemihalduri, turuosaliste ja vajaduse korral teiste Euroopa Liidu liikmesriikide asjaomaste ametiasutustega.
+
+(7) Kui piiriüleste vaidluste korral jääb gaasiühendus lisaks Eestile veel ühe või enama Euroopa Liidu liikmesriigi jurisdiktsiooni, konsulteerib Konkurentsiamet vaidluse lahendamisel kõigi vaidlusesse kaasatud liikmesriikide asjaomaste ametiasutustega, et tagada Euroopa Parlamendi ja nõukogu direktiivides (EL) 2019/692 ja 2009/73/EÜ sätestatud põhimõtete kohaldamine.
+
+(8) Kui tootmisetapi torustik saab alguse kolmandast riigist ja on ühendatud lisaks Eestile veel vähemalt ühe Euroopa Liidu liikmesriigi gaasivõrguga, konsulteerib Konkurentsiamet tootmisetapi torustikku puudutavale vaidlusele lahendust otsides teiste torustiku asukoha liikmesriikide asjaomaste ametiasutustega.
+
+(9) Kui käesoleva paragrahvi lõikes 8 nimetatud juhul asub tootmisetapi torustiku gaasi tootmise kohale järgnev esimene ühenduspunkt Eestis, konsulteerib Konkurentsiamet vaidlust lahendades selle kolmanda riigi asjaomase ametiasutusega, kust tootmisetapi torustik alguse saab, et tagada torustiku suhtes Euroopa Parlamendi ja nõukogu direktiivides (EL) 2019/692 ja 2009/73/EÜ sätestatud põhimõtete kohaldamine.
