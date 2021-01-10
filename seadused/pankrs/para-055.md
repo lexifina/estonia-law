@@ -33,3 +33,7 @@
 (3³) Kui võlgniku maksejõuetuse põhjuseks on raske juhtimisviga, on haldur kohustatud esitama kahju hüvitamise nõude raskes juhtimisveas süüdi oleva isiku vastu kohe, kui nõude esitamiseks on piisav alus.
 
 (4) Lisaks halduri seaduses sätestatud õigustele on halduril ka käesoleva seaduse § 22 lõikes 3 nimetatud ajutise halduri õigused.
+
+(5) Kui võlgniku vara hulka kuulub loom, tagab haldur looma pidamise kohta sätestatud nõuete täitmise.
+
+(6) Loomakaitseseaduse § 64 lõikes 1 sätestatu rakendamise korral teeb haldur Põllumajandus- ja Toiduametiga koostööd, et tagada loomakaitseseaduse § 64 lõike 3 alusel tehtud ettekirjutuse tähtaegne täitmine ja vajaduse korral sama seaduse kohase asendustäitmise sujuv rakendamine.
