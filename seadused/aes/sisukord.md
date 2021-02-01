@@ -74,7 +74,7 @@ VII. osa AKTSIASELTS
 
   - 1. jagu Asutamine aktsiate märkimiseta
 
-  - 2. jagu
+  - 2. jagu Aktsiaseltsi asutamine aktsiate märkimisega
 
 - 26. peatükk AKTSIONÄR JA AKTSIASELTS
 
