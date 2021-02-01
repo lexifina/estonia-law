@@ -4,6 +4,8 @@
 
 (2) Kui pankrotiavalduse on esitanud füüsilisest isikust võlgnik, võib kohus võlgniku varalist olukorda arvestades jätta ajutise halduri nimetamata ja 10 päeva jooksul pankrotiavalduse saamisest pankroti välja kuulutada.
 
+(2¹) Kui pankrotiavalduse on esitanud võlgniku pärija, testamenditäitja või pärandi hooldaja, võib kohus pärandvara väärtust arvestades jätta ajutise halduri nimetamata ja kümne päeva jooksul pankrotiavalduse saamisest pankroti välja kuulutada või lõpetada menetluse pankrotti välja kuulutamata raugemise tõttu. Kui on läbi viidud pärandi inventuur ja koostatud pärandvara nimekiri, eeldatakse, et ajutist haldurit ei ole vaja määrata.
+
 (3) Kohus jätab võlausaldaja pankrotiavalduse alusel ajutise halduri nimetamata, kui:
 
 - 1) võlgnik vaidleb nõudele põhjendatult vastu ja kohus leiab, et vaidlus nõude üle tuleb lahendada väljaspool pankrotimenetlust;

@@ -20,6 +20,8 @@
 
 - 5¹) [Kehtetu]
 
+- 5²) koostab seaduses ettenähtud tähtaja jooksul halduri tasu ja menetluskulude kalkulatsiooni;
+
 - 6) täidab muid seadusest tulenevaid kohustusi.
 
 (3¹) Halduril on õigus dokumendi ärakirja taotlenud isikult saada hüvitist dokumendi ärakirja tegemise eest.

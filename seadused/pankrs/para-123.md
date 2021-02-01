@@ -16,4 +16,4 @@
 
 - 3) osavõttu pankrotimenetlusest võlausaldajana, kui müügihind on tasutud võlgnikule enne pankroti väljakuulutamist.
 
-(6) Vara välistamise või hüvitise nõude aegumistähtaeg on üks aasta pankrotiteate ilmumisest arvates, kui aga nõudeõigus tekkis hiljem, siis üks aasta selle tekkimisest arvates.
+(6) [Kehtetu]

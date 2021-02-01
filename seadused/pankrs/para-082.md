@@ -10,6 +10,8 @@
 
 (5) [Kehtetu]
 
-(6) Kui võlausaldaja nõue on kaitstud, on tema häälte arv võrdeline kaitstud nõude suurusega.
+(6) Kui võlausaldaja nõue on kaitstud, on tema häälte arv võrdeline kaitstud ja rahuldamata nõude suurusega.
 
 (7) Kui võlausaldaja häälte arv on määratud käesoleva paragrahvi lõigetes 3 ja 4 sätestatud korras, ei takista see uute asjaolude ilmnemisel teisel koosolekul teistsuguse häälte arvu määramist.
+
+(8) Kui võlausaldaja on juriidilisest isikust võlgniku osanik või aktsionär, osaniku või aktsionäri tütarettevõtja või on võlausaldaja saanud nõude loovutamise teel võlgniku osanikult või aktsionärilt või osaniku või aktsionäri tütarettevõtjalt kolme aasta jooksul enne ajutise halduri nimetamist, ei ole tal hääleõigust.

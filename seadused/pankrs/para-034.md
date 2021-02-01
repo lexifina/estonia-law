@@ -1,6 +1,6 @@
 # § 34. Võlausaldajate teavitamine
 
-(1) Haldur teavitab teadaolevaid võlausaldajaid pankrotimäärusest ning võlausaldajate esimese üldkoosoleku ajast ja kohast. Teates märgitakse nõude tähtaegselt esitamata jätmise tagajärjed. Kui haldurile on teada isikud, kellel on kohustusi võlgniku suhtes, saadab haldur teate võlgniku pankroti väljakuulutamise kohta ka neile.
+(1) Haldur teavitab teadaolevaid võlausaldajaid pankrotimäärusest ning võlausaldajate esimese üldkoosoleku ajast ja kohast. Pankrotimäärusest teavitatakse ka käesoleva seaduse § 44 lõikes 4 nimetatud teadaolevaid isikuid. Teates märgitakse nõude tähtaegselt esitamata jätmise tagajärjed. Kui haldurile on teada isikud, kellel on kohustusi võlgniku suhtes, saadab haldur teate võlgniku pankroti väljakuulutamise kohta ka neile.
 
 (2) Kui käesoleva paragrahvi lõikes 1 nimetatud isikuid on rohkem kui 50, piisab pankrotiteate avaldamisest.
 

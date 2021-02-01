@@ -10,4 +10,4 @@
 
 (5) Kui määruskaebuse läbi vaadanud kohus tühistab halduri nimetamise määruse, ei mõjuta see halduri poolt või tema suhtes tehtud õigustoimingute kehtivust.
 
-(6) Määruse peale, millega kohus on halduri käesoleva paragrahvi lõikes 2 nimetatud alusel vabastanud, võib haldur esitada määruskaebuse.
+(6) Määruse peale, millega kohus on halduri käesoleva paragrahvi lõikes 2 nimetatud alusel vabastanud, võib haldur esitada määruskaebuse. Ringkonnakohus lahendab määruskaebuse põhjendatud määrusega.
