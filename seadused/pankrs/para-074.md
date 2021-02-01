@@ -15,3 +15,5 @@
 (6) Haldur edastab Tartu Maakohtu registriosakonnale viivitamata pankrotitoimkonna liikmete nimekirja ja selle muudatused.
 
 (7) Võlausaldajate üldkoosoleku otsusel võib jätta pankrotitoimkonna moodustamata. Pankrotitoimkonna ülesandeid täidab sel juhul võlausaldajate üldkoosolek.
+
+(8) Pankrotitoimkonna moodustamise, liikmete arvu, liikmete valimise ja vabastamise otsustamiseks peab poolt hääletama vähemalt pool kohalviibivatest võlausaldajatest, kelle nõuded moodustavad vähemalt kaks kolmandikku kohalviibivate võlausaldajate nõuete summast. Kui võlausaldaja nõuet ei ole pankrotitoimkonna liikme valimise ajaks veel tunnustatud, arvestatakse võlausaldaja nõude suurust vastavalt käesoleva seaduse § 82 lõike 3 või 4 alusel nõude suhtes määratud häälte arvule.

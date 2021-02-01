@@ -4,6 +4,8 @@
 
 (1¹) Kohus võib oma kohustusi nõuetekohaselt täitnud võlgniku asjaolusid arvestades vabastada pankrotimenetluses täitmata jäänud kohustustest ka enne viie aasta möödumist menetluse algatamisest, kuid mitte enne kolme aasta möödumist menetluse algatamisest, eelkõige kui võlgnik on oma kohustusi menetluse ajal nõuetekohaselt täitnud ja rahuldanud võlausaldajate nõudeid arvestatavas ulatuses.
 
+(1²) Kui võlgnik sureb pankrotimenetluses täitmata jäänud kohustustest vabastamise menetluse ajal, otsustab kohus tema pankrotimenetluses täitmata jäänud kohustustest vabastamise, tehes selle kohta määruse. Kohus võib võlgniku tema surma korral vabastada pankrotimenetluses täitmata jäänud kohustustest, kui menetluse algatamisest on möödunud vähemalt kaks aastat.
+
 (2) Kohus keeldub võlgnikku kohustustest vabastamast, kui:
 
 - 1) võlgnik on mõistetud süüdi pankrotikuriteos;

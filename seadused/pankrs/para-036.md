@@ -11,3 +11,5 @@
 (5) Kui võlgnik on enne pankroti väljakuulutamist käsutanud oma tulevikus tekkivaid nõudeid, muutub käsutus pankroti väljakuulutamisega tühiseks pärast pankroti väljakuulutamist tekkinud nõuete osas.
 
 (6) Füüsilisest isikust võlgnik võib pankrotivara käsutada halduri nõusolekul. Halduri nõusolekuta tehtud käsutustehing on tühine.
+
+(7) Käesoleva paragrahvi lõikes 6 sätestatut kohaldatakse ka võlgniku pärijale.

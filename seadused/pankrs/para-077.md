@@ -12,7 +12,7 @@ Võlausaldajate üldkoosoleku pädevuses on:
 
 - 5) pankrotivara müügiga seonduva otsustamine seaduses sätestatud ulatuses;
 
-- 6) nõuete kaitsmine;
+- 6) [Kehtetu]
 
 - 7) halduri tegevuse peale esitatud kaebuste lahendamine;
 

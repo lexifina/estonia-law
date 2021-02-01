@@ -4,6 +4,6 @@
 
 (2) Kui kohus on määranud pankrotiavalduse läbivaatamise kohtuistungil ja võlgnik ei ilmu kohtuistungile, võib kohus pankrotiavalduse läbi vaadata võlgniku osavõtuta või kohaldada võlgniku sundtoomist.
 
-(3) Pankrotimenetluses ei või teha tagaseljaotsust.
+(3) [Kehtetu]
 
 (4) Pankrotiavalduse läbi vaatamata jätmise määruse peale võib esitada määruskaebuse.

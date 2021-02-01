@@ -1,12 +1,12 @@
 # § 70. Haldusjärelevalve halduri tegevuse üle
 
-(1) Haldurite tegevuse üle teostavad seaduses sätestatud ulatuses haldusjärelevalvet Justiitsministeerium ja koda.
+(1) Haldurite tegevuse üle teostavad seaduses sätestatud ulatuses haldusjärelevalvet Justiitsministeerium ja koja kutsekogu juhatus.
 
-(2) Justiitsministeerium ja koda teostavad haldusjärelevalvet halduri tegevuse üle Justiitsministeeriumile või kojale teatavaks saanud teabe alusel, mis annab alust arvata, et haldur on oma kohustusi rikkunud.
+(2) Justiitsministeerium ja koja kutsekogu juhatus teostavad haldusjärelevalvet halduri tegevuse üle Justiitsministeeriumile või koja kutsekogu juhatusele teatavaks saanud teabe alusel, mis annab alust arvata, et haldur on oma kohustusi rikkunud.
 
-(3) Justiitsministeeriumil ja kojal on halduri tegevuse üle haldusjärelevalve teostamisel õigus kontrollida halduri kutsetegevuse nõuetekohasust ja seaduslikkust. Haldusjärelevalve teostamisse võib kaasata audiitori.
+(3) Justiitsministeeriumil ja koja kutsekogu juhatusel on halduri tegevuse üle haldusjärelevalve teostamisel õigus kontrollida halduri kutsetegevuse nõuetekohasust ja seaduslikkust. Haldusjärelevalve teostamisse võib kaasata audiitori või muu eksperdi. Koja kutsekogu juhatus võib järelevalve teostamisse kaasata teisi koja töötajaid.
 
-(4) Haldusjärelevalve teostamisel ilmnenud halduri kohustuste rikkumisest teatavad Justiitsministeerium ja koda kohtule ning pankrotitoimkonnale.
+(4) Haldusjärelevalve teostamisel ilmnenud halduri kohustuste rikkumisest teatavad Justiitsministeerium ja koja kutsekogu juhatus kohtule ning pankrotitoimkonnale.
 
 (5) Justiitsministeeriumil on haldusjärelevalve teostamiseks õigus:
 
@@ -22,4 +22,10 @@
 
 - 6) saada võlgniku pangakontode väljavõtteid perioodi kohta, millal halduril oli võlgniku pangakonto kasutamise õigus;
 
-- 7) tutvuda likvideerimismenetluse dokumentidega ja likvideeritava äriühingu pangakontode väljavõtetega likvideerimismenetluse perioodi kohta.
+- 7) tutvuda likvideerimismenetluse dokumentidega ja likvideeritava äriühingu pangakontode väljavõtetega likvideerimismenetluse perioodi kohta;
+
+- 8) esitada haldurile arvamusi, soovitusi ja ettekirjutusi;
+
+- 9) pöörduda kohtusse haldurile trahvi määramiseks, halduri vabastamiseks, haldurile tegutsemiskeelu määramiseks või halduri tasu vähendamiseks.
+
+(6) Koja kutsekogu juhatusel on haldusjärelevalve teostamiseks käesoleva paragrahvi lõike 5 punktides 1–7 nimetatud õigused.

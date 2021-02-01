@@ -4,6 +4,8 @@
 
 - 1) pankrotimenetluse ajal halduri poolt oma ülesannete täitmisel tehtud tehingutest ja muudest toimingutest tekkinud kohustused;
 
+- 1¹) pärandvara pankrotimenetluse ajal halduri poolt pankrotivara valitsemise kulud;
+
 - 2) võlgniku poolt täitmata lepingutest tulenevad kohustused, kui haldur on jätkanud kohustuse täitmist või teatanud, et kavatseb nõuda lepingu täitmist;
 
 - 3) võlgniku majandustegevuse jätkamisega seotud maksud;

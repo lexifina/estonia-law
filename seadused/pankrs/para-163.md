@@ -6,9 +6,9 @@
 
 (3) Kümne päeva jooksul pärast vastuväidete esitamise tähtaja möödumist otsustab kohus lõpparuande kinnitamise ja pankrotimenetluse lõpetamise, tehes selle kohta määruse. Kohus võib vastuväidete ärakuulamiseks pidada istungi.
 
-(4) Pankrotimenetluse lõpetamise määruses märgib kohus, millises ulatuses on igal võlausaldajal tunnustatud nõude osa eest jäänud raha saamata, samuti, millistele nõuetele esitas võlgnik vastuväite.
+(4) Pankrotimenetluse lõpetamise määruses märgib kohus, millises ulatuses on igal võlausaldajal tunnustatud nõude osa eest jäänud raha saamata, samuti, milliste nõuete kohta kehtib võlgniku vastuväide.
 
-(5) Pankrotimenetluse lõpetamise määruses märgib kohus, kas võlgniku maksejõuetuse tekkimise põhjuseks on kuriteo tunnustega tegu, raske juhtimisviga või muu asjaolu. Kui võlgniku maksejõuetuse tekkimise põhjuseks on kuriteo tunnustega tegu, teatab kohus sellest prokurörile või politseile kriminaalmenetluse alustamise otsustamiseks. Kui võlgniku maksejõuetuse tekkimise põhjuseks on raske juhtimisviga, on haldur kohustatud esitama kahju hüvitamise nõude raskes juhtimisveas süüdi oleva isiku vastu, kui seda nõuet ei ole juba esitatud.
+(5) Pankrotimenetluse lõpetamise määruses märgib kohus, kas võlgniku maksejõuetuse tekkimise põhjuseks on kuriteo tunnustega tegu, raske juhtimisviga või muu asjaolu. Kui võlgniku maksejõuetuse tekkimise põhjuseks on kuriteo tunnustega tegu, teatab kohus sellest prokurörile või politseile kriminaalmenetluse alustamise otsustamiseks. Teates ei tohi tugineda teabele, mille kasutamine tõendina oleks käesoleva seaduse § 85 lõikes 4 sätestatu kohaselt välistatud. Kui võlgniku maksejõuetuse tekkimise põhjuseks on raske juhtimisviga, on haldur kohustatud esitama kahju hüvitamise nõude raskes juhtimisveas süüdi oleva isiku vastu, kui seda nõuet ei ole juba esitatud.
 
 (6) Kohus jätab lõpparuande kinnitamata ja tagastab selle määrusega haldurile pankrotimenetluse jätkamiseks, kui lõpparuandest ilmneb, et pankrotimenetluses on rikutud võlgniku või võlausaldajate õigusi.
 
