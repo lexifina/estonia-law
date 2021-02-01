@@ -26,6 +26,6 @@
 
 (4) Tööjaotusplaan kinnitatakse üheks kalendriaastaks. Üldkogu võib tööaasta kestel tööjaotusplaani muuta üksnes mõjuval põhjusel.
 
-(4¹) Kohtute haldamise nõukoda kehtestab kohtunike tööjaotusplaani koostamise täpsemad alused, sealhulgas kohtunike spetsialiseerumise põhimõtted. Tööjaotusplaaniga tuleb tagada kohtunike spetsialiseerumine alaealistega seotud asjadele. Kohtud lähtuvad tööjaotusplaani kinnitades käesolevast seadusest ja kohtute haldamise nõukoja kehtestatud alustest.
+(4¹) Kohtute haldamise nõukoda kehtestab kohtunike tööjaotusplaani koostamise täpsemad alused, sealhulgas kohtunike spetsialiseerumise põhimõtted. Tööjaotusplaaniga tuleb tagada kohtunike spetsialiseerumine alaealistega seotud asjadele ja maksejõuetusasjadele. Kohtud lähtuvad tööjaotusplaani kinnitades käesolevast seadusest ja kohtute haldamise nõukoja kehtestatud alustest.
 
 (5) Igaüks võib tööjaotusplaaniga tutvuda kohtu kantseleis.

@@ -16,4 +16,4 @@
 
 (5) Pärandaja võib testamendis või pärimislepingus panna kohustuse täitmise mõnele pärijale või annakusaajale, kuid ei või muuta käesoleva paragrahvi lõigetes 1–3 sätestatud kohustuste täitmise korda.
 
-(6) Kui pärandvarast ei jätku kõigi käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud nõuete rahuldamiseks ja pärija ei ole nõus nende rahuldamisega oma vara arvel, on pärandvara hooldaja või pärija kohustatud viivitamata esitama avalduse pärandvara pankroti väljakuulutamiseks.
+(6) Kui pärandvarast ei jätku kõigi käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud nõuete rahuldamiseks ja pärija ei ole nõus nende rahuldamisega oma vara arvel, on testamenditäitja, pärandvara hooldaja või pärija kohustatud viivitamata esitama avalduse pärandvara pankroti väljakuulutamiseks.
