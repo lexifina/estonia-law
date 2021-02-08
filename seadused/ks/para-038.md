@@ -2,7 +2,9 @@
 
 (1) Kohtunike täiskogusse kuuluvad kõik Eesti kohtunikud.
 
-(2) Kohtunike täiskogu koguneb igal aastal veebruari teisel reedel. Erakorralise kohtunike täiskogu võib kokku kutsuda valdkonna eest vastutav minister või Riigikohtu esimees.
+(2) Kohtunike täiskogu koguneb igal aastal veebruari teisel reedel, kui Riigikohtu esimees ei kutsu täiskogu mõjuval põhjusel kokku muuks ajaks. Erakorralise kohtunike täiskogu võib kokku kutsuda valdkonna eest vastutav minister või Riigikohtu esimees.
+
+(2¹) Kohtunike täiskogu võib toimuda ka osaliselt või täielikult elektrooniliste vahendite abil.
 
 (3) Kohtunike täiskogu:
 
@@ -26,8 +28,12 @@
 
 (4) Kohtunike täiskogu juhataja on Riigikohtu esimees, kui kohtunike täiskogu ei otsusta teisiti.
 
+(4¹) Kohtunike täiskogul võivad hääletamine ja valimised toimuda hääletamissedeliga, elektrooniliselt, kirjalikult või muul kohtunike täiskogu kodukorras sätestatud viisil.
+
 (5) Kohtunike täiskogu kodukord kehtestatakse täiskogul osalevate kohtunike häälteenamusega.
 
 (6) Kohtunike täiskogu tehnilise teenindamise tagab Riigikohus.
 
 (7) [Kehtetu]
+
+(8) Kui kohtunike täiskogu valitud omavalitsusorgani kohtunikust liikme ametiaeg lõpeb tähtaja möödumise tõttu enne järgmise täiskogu toimumist, loetakse tema ametiaeg pikenenuks uue liikme valimiseni täiskogu poolt.
