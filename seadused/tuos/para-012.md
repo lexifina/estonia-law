@@ -6,7 +6,7 @@
 
 - 2) elekterkeevitustöö;
 
-- 3) põlevvedelikuga metalli lõikamine;
+- 3) [Kehtetu]
 
 - 4) ketaslõikuriga metalli lõikamine;
 

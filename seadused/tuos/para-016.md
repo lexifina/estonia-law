@@ -1,15 +1,31 @@
 # § 16. Metsa- ja muu taimestikuga kaetud ala tuleohutusnõuded ning tuleohtlik aeg
 
-(1) Päästeamet määrab tuleohtliku aja ja piirkonna, kus metsa- ja muu taimestikuga ning turbapinnasega alal on keelatud:
+(1) Päästeamet määrab tuleohtliku aja ja piirkonna, kus Päästeamet võib metsa- ja muu taimestikuga ning turbapinnasega alal keelata:
 
-- 1) küttekoldevälise tule tegemine, välja arvatud selleks ettevalmistatud kohas;
+- 1) küttekoldevälise tule tegemise;
 
-- 2) kuluheina ja roostiku põletamine;
+- 2) grillseadme kasutamise;
 
-- 3) muu tegevus, mis võib põhjustada tulekahju.
+- 3) suitsetamise;
 
-(2) Päästeamet määrab suure tuleohuga aja ja piirkonna, kus on metsas keelatud küttekoldevälise tule tegemine, grillseadme kasutamine, suitsetamine või võõras metsas viibimine.
+- 4) muu tegevuse, mis võib põhjustada tulekahju;
 
-(3) Tuleohtliku ning suure tuleohuga aja alguse ja lõpu määramise korralduse teeb Päästeamet avalikult teatavaks ning see jõustub väljaandes Ametlikud Teadaanded avaldamisele järgneval päeval.
+- 5) viibimise, kui see võib ohustada inimese elu ja tervist.
 
-(4) Kui käesoleva paragrahvi lõike 1 kohaselt ei ole määratud tuleohtlikku aega ja piirkonda, siis kuluheina põletamine on lubatud ainult kaitstavatel loodusobjektidel. Valdkonna eest vastutav minister võib kehtestada määrusega kaitstavate loodusobjektide tuleohutusnõuded.
+(2) [Kehtetu]
+
+(3) Tuleohtliku aja alguse ja lõpu määramise korralduse teeb Päästeamet avalikult teatavaks ning see jõustub väljaandes Ametlikud Teadaanded avaldamisele järgneval päeval.
+
+(4) Metsa- ja muu taimestikuga kaetud alal on kuluheina ja roostiku põletamine aasta ringi keelatud.
+
+(5) Maastikku võib kontrollitult aasta ringi põletada:
+
+- 1) kaitstaval loodusobjektil kaitstava loodusobjekti valitseja nõusolekul, et saavutada kaitse-eesmärk;
+
+- 2) Kaitseväe või Kaitseliidu harjutusväljal, et tagada väljaõppeks sobilikud maastikutingimused.
+
+(6) Kui kaitstav loodusobjekt asub Kaitseväe või Kaitseliidu harjutusvälja selles kohas, kus soovitakse maastikku mistahes ulatuses kontrollitult põletada, peab selleks olema kaitstava loodusobjekti valitseja nõusolek. Kaitseala valitseja ei anna põletamiseks nõusolekut, kui see võib kahjustada kaitstava loodusobjekti kaitse-eesmärgi saavutamist või kaitstava loodusobjekti seisundit. Nõusoleku andmisest ei või keelduda, kui põletamata jätmine ohustab otseselt inimese elu või tervist või põletamine on vajalik, et hoida ära vara oluline kahjustamine, ning kumbagi eesmärki ei ole võimalik saavutada teisiti.
+
+(7) Maastiku kontrollitud põletamisel tuleb tagada pidev järelevalve ja tõkestada tule levimine väljapoole kontrollitud põletamise ala.
+
+(8) Maastiku kontrollitud põletamise nõuded ja korra kehtestab valdkonna eest vastutav minister määrusega.

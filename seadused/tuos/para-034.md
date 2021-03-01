@@ -2,11 +2,11 @@
 
 (1) Vastutav spetsialist on füüsiline isik, kes:
 
-- 1) on pädev juhtima ja kontrollima automaatse tulekahjusignalisatsiooni- ja automaatse tulekustutussüsteemi projekteerimist, ehitamist ning nende hooldamist, tulekustuti hooldamist ning tuletõrje voolikusüsteemi kontrollimist ja hooldamist;
+- 1) on pädev juhtima ja kontrollima tulekustutussüsteemi, tulekahjusignalisatsioonisüsteemi ja suitsueemaldussüsteemi projekteerimist, ehitamist ning nende hooldamist, tulekustuti hooldamist ning tuletõrje voolikusüsteemi kontrollimist ja hooldamist;
 
 - 2) on käesoleva seaduse §-s 33 nimetatud isikuga lepingulises suhtes, et oleks tagatud käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete järgimine.
 
-(2) Vastutaval spetsialistil peab olema automaatse tulekahjusignalisatsiooni- ja automaatse tulekustutussüsteemi projekteerimiseks, ehitamiseks ja hooldamiseks omistatud kutse kutseseaduse tähenduses, mille kohaselt isik korraldab ressursside jagamist ja teiste tööd ning vastutab selle töö eest.
+(2) Vastutaval spetsialistil peab olema tulekustutussüsteemi, tulekahjusignalisatsioonisüsteemi ja suitsueemaldussüsteemi projekteerimiseks, ehitamiseks ja hooldamiseks pädevus vastavalt kutsestandardile, mille kohaselt isik korraldab ressursside jagamist ja teiste tööd ning vastutab selle töö eest.
 
 (3) Vastutaval spetsialistil peab olema tulekustuti hooldamiseks ning tuletõrje voolikusüsteemi kontrollimiseks ja hooldamiseks erialane ettevalmistus ning vähemalt kolmeaastane töökogemus selles valdkonnas.
 

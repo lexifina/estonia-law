@@ -10,7 +10,7 @@
 
 - 2) kaitstava loodusobjekti piires kahjustatakse ebaseaduslikult pinnast;
 
-- 3) kaitstava loodusobjekti piires põhjustatakse puit- või rohttaimestiku põlemist;
+- 3) kaitstava loodusobjekti piires põhjustatakse puit- või rohttaimestiku põlemist, välja arvatud maastiku kontrollitud põletamise korral;
 
 - 4) kaitstava loodusobjekti ala risustatakse või saastatakse ebaseaduslikult;
 

@@ -1,11 +1,9 @@
-# § 24. Tuletõrje veevõtukohale esitatavad nõuded
+# § 24. Veevõtukohale esitatavad nõuded
 
-(1) Tuletõrje veevõtukoht on aastaringselt kasutatav tuletõrjehüdrant või muu rajatis veemahuti, loodusliku või tehisveekogu juures, mille kaudu saab auto- või mootorpumpade abil kustutusvett.
+(1) Tagatud peab olema aastaringne juurdepääs veevõtukohale ja võimalus seda kasutada.
 
-(2) Tuletõrje veevõtukohale peab olema tagatud:
+(2) Veevõtukohas peab olema tagatud ehitise kaitseks vajalik vee vooluhulk.
 
-- 1) aastaringne juurdepääs ning kasutamise valmidus;
+(3) Veevõtukoha korrashoiu tagab veevõtukoha valdaja, välja arvatud juhul, kui veevõtukoha korrashoiu tagamine on kokku lepitud või korraldatud teisiti. Kui veevõtukoht tagab rohkem kui ühe ehitise puhul käesoleva seaduse § 23 lõikes 2 nimetatud nõude täitmise, tagavad veevõtukoha korrashoiu nende ehitiste omanikud ühiselt.
 
-- 2) tulekahju kustutamiseks vajalik veekogus või vooluhulk;
-
-- 3) tähistatus vastavalt tehnilisele normile või õigusaktile.
+(4) Veevõtukoha rajamise, katsetamise, kasutamise, korrashoiu, tähistamise ja teabevahetuse nõuded, tingimused ning korra kehtestab valdkonna eest vastutav minister määrusega.

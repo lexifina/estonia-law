@@ -4,7 +4,7 @@
 
 2. peatükk TULEOHUTUSE TAGAMINE
 
-- 1. jagu Isiku kohustused
+- 1. jagu Isiku kohustused ja tuleohutusteenus
 
 - 2. jagu Tuleohutusnõuded
 
@@ -22,7 +22,7 @@
 
   - 7. jaotis Avaliku ürituse tuleohutusnõuded
 
-  - 8. jaotis Tuletõrje veevarustuse tuleohutusnõuded
+  - 8. jaotis Tuletõrje veevõtukohale esitatavad nõuded
 
   - 9. jaotis Muud tuleohutusnõuded
 
@@ -32,7 +32,7 @@
 
   - 1. jaotis Tuleohutuspaigaldise paigaldamisele ja korrashoiule esitatavad nõuded
 
-  - 2. jaotis Tulekahjuteate edastamine Häirekeskusesse
+  - 2. jaotis Automaatne tulekahjusignalisatsioonisüsteem ja tulekahjuteate edastamine
 
 3. peatükk RIIKLIKU JÄRELEVALVE TEOSTAJAD JA RAKENDATAVAD MEETMED
 

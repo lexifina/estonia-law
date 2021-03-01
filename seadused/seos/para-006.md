@@ -14,6 +14,8 @@
 
 - 5) ettenähtud juhtudel on määratud seadme kasutamise nõuete täitmist korraldav isik (edaspidi kasutamise järelevaataja);
 
-- 6) ettenähtud juhul on tehtud audit, mille järeldusotsuse kohaselt on seade tehniliselt korras ja seadme ettenähtud otstarbel ja viisil kasutamine on ohutu.
+- 6) ettenähtud juhul on tehtud audit või gaasipaigaldise kontroll, mille järeldusotsuse kohaselt on seade tehniliselt korras ja seadme ettenähtud otstarbel ja viisil kasutamine on ohutu.
 
-(3) Valdkonna eest vastutav minister võib kehtestada määrusega seadme korrashoiule esitatavad nõuded.
+(2¹) Hoone, kus kasutatakse gaasikütteseadet või gaasiveesoojendit, peab olema varustatud vingugaasianduriga.
+
+(3) Valdkonna eest vastutav minister võib kehtestada määrusega seadme korrashoiule, kasutamisele ja käesoleva paragrahvi lõikes 2¹ nimetatud juhul vingugaasianduri paigaldamisele esitatavad nõuded.

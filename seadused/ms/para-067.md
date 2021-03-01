@@ -12,7 +12,7 @@
 
 - 4) kahjustatakse pinnast;
 
-- 5) põhjustatakse metsa põlemist;
+- 5) põhjustatakse metsa põlemist, välja arvatud maastiku kontrollitud põletamise korral;
 
 - 6) risustatakse metsa;
 
@@ -24,7 +24,7 @@
 
 (4) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud juhtudel arvestatakse kahju 3200 eurot iga hektari kohta, mis ületab raiuda lubatud ala.
 
-(5) Kui metsakultuuri või looduslikku uuendust, mille kõrgus on alla 0,6 meetri, või puid või põõsaid on hävitatud või kahjustatud nende mehhaanilise vigastamise, kasvutingimuste ebasoodsaks muutmise või põlengu põhjustamise teel, kusjuures:
+(5) Kui metsakultuuri või looduslikku uuendust, mille kõrgus on alla 0,6 meetri, või puid või põõsaid on hävitatud või kahjustatud nende mehhaanilise vigastamise, kasvutingimuste ebasoodsaks muutmise või põlengu põhjustamise teel, välja arvatud maastiku kontrollitud põletamise korral, kusjuures:
 
 - 1) puudel või põõsastel on kahjustatud enam kui 30 protsenti (kuusel enam kui 10 protsenti) puu tüve ümbermõõdust nii, et koore vigastused on vähemalt puiduni, või on kahjustatud või kahjustuse tagajärjel hävinud üle poole puu või põõsa võrast või juurestikust või on hävinud puu ladvaosa, arvestatakse kahju vastavalt käesoleva seaduse lisas 2 sätestatud määradele;
 
