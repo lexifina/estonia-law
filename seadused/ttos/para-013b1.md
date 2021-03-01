@@ -42,4 +42,4 @@
 
 (10) Käesoleva paragrahvi lõike 1 punktis 9 nimetatud töö laadi põhise tervisekontrolli täpsustavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(11) Töötervishoiuteenuse osutaja säilitab tervisekontrolli kaarte ja terviseuuringute tulemusi 30 aastat tervisekontrolli otsuse tegemisest arvates. Tööandja säilitab tervisekontrolli otsuseid 10 aastat pärast töötajaga töösuhte lõpetamist.
+(11) Töötervishoiuteenuse osutaja säilitab tervisekontrolli andmeid 30 aastat tervisekontrolli tegemisest arvates. Tööandja säilitab tervisekontrolli andmeid kümme aastat töötajaga töösuhte lõpetamisest arvates.

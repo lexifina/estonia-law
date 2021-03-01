@@ -10,7 +10,7 @@
 
 (5) Kutsehaiguse diagnoosib töötervishoiuarst, kes teeb kindlaks töötaja terviseseisundi ning kogub andmed töötaja praeguste ja varasemate tööolude ning töö laadi kohta. Selleks nõuab töötervishoiuarst:
 
-- 1) tööandjalt (tööandjatelt) töötaja eelnevate tervisekontrollide otsused ja käesoleva seaduse § 13 lõike 1 punktis 3 nimetatud töökeskkonna riskianalüüsi tulemused. Kui töötamine hõlmab perioodi enne käesoleva seaduse jõustumist, nõuab ta tööandjalt seletuskirja töötaja tööolude ja töö laadi kohta;
+- 1) tööandjalt (tööandjatelt) töötaja eelnevate tervisekontrollide otsused ja töökeskkonna riskianalüüsi tulemused. Kui töötamine hõlmab perioodi enne käesoleva seaduse jõustumist, nõuab ta tööandjalt seletuskirja töötaja tööolude ja töö laadi kohta;
 
 - 2) töötajalt väljavõtte tervisekaardist.
 

@@ -1,39 +1,45 @@
 # § 24¹. Töökeskkonna andmekogu
 
-(1) Töökeskkonna andmekogu on riigi infosüsteemi kuuluv andmekogu, mille vastutav töötleja on Tööinspektsioon.
+(1) Töökeskkonna andmekogu eesmärk on edendada tööohutust, võimaldades Tööinspektsioonil töödelda töötervishoiu ja tööohutusega seotud andmeid ettevõtete töökeskkonna hindamiseks, ennetus- ja järelevalvetegevuse planeerimiseks ja teostamiseks ning töövaidluste ja lepituste menetlemiseks. Tööandjatel ja töötajatel võimaldab andmekogu töötervishoiu ja tööohutusega seotud õigusi kasutada ja kohustusi täita.
 
-(2) Töökeskkonna andmekogu eesmärk on Tööinspektsiooni riikliku ja haldusjärelevalve teostamisega seotud andmete ja kliendiportaali kaudu edastatud andmete töötlemine.
+(2) Andmekogu vastutav töötleja on Tööinspektsioon.
 
-(3) [Kehtetu]
+(3) Andmekogus töödeldakse järgmisi andmeid:
 
-(4) Tööinspektsioon võimaldab Eesti Haigekassale juurdepääsu andmekogus registreeritud tööõnnetuse ja kutsehaigestumise raportitele.
+- 1) füüsilise isiku ja ettevõtte üldandmed;
 
-(5) Andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+- 2) andmed ettevõtte töökeskkonna kohta;
 
-(6) Andmekogus töödeldakse järgmisi andmeid:
+- 3) andmed Tööinspektsiooni järelevalvetegevuse ja -toimingute kohta;
 
-- 1) tööandja üldandmed;
+- 4) andmed kohtuvälise menetleja poolt läbiviidud väärteomenetluste kohta;
 
-- 2) riikliku järelevalve andmed;
+- 5) andmed töökeskkonnas juhtunud õnnetuste, tööõnnetuste, kutsehaigestumiste ja tööst põhjustatud haigestumiste kohta;
 
-- 3) tööõnnetuse, kutsehaigestumise ja tööst põhjustatud haigestumise andmed;
+- 6) andmed töövaidlusasjade lahendamise ja lepitusmenetluste kohta.
 
-- 4) taotletud nõusolekute andmed;
+(4) Andmekogusse kantud andmeid säilitatakse nende andmekogusse kandmisest arvates järgmiselt:
 
-- 5) tööandja teatiste andmed;
+- 1) järelevalveandmeid kuni kümme aastat;
 
-- 6) töövaidlusasjade andmed.
+- 2) väärteomenetluse andmeid viis aastat;
 
-(7) Andmekogusse kantavate andmete koosseis ja andmeandjad sätestatakse andmekogu pidamise põhimääruses.
+- 3) õnnetuse, tööõnnetuse, kutsehaigestumise ja tööst põhjustatud haigestumise andmeid kuni 55 aastat;
 
-(8) Andmeid säilitatakse arvates nende andmekogusse kandmisest järgmiselt:
+- 4) töövaidluse andmeid kuni 55 aastat;
 
-- 1) taotletud nõusoleku andmeid viis aastat;
+- 5) riskianalüüsi andmeid kuni 55 aastat.
 
-- 2) riikliku järelevalve, tööandja teatise ning tööst põhjustatud haigestumise andmeid kümme aastat;
+(5) Töökeskkonna andmekogu asutab ja põhimääruse kehtestab valdkonna eest vastutav minister määrusega, milles sätestatakse:
 
-- 3) tööõnnetuse ja kutsehaigestumise uurimise andmeid 55 aastat;
+- 1) volitatud töötlejad ja nende ülesanded;
 
-- 4) töövaidluse andmeid töövaidluse lahendamise seaduse §-s 11 sätestatud tingimustel ja korras, kuid mitte kauem kui viis aastat;
+- 2) andmeandjad, kogutavate andmete täpsem koosseis ja nende andmekogusse kandmise kord;
 
-- 5) töövaidluskomisjoni jõustunud otsust ja kompromissi kinnitamise määrust kümme aastat.
+- 3) andmetele juurdepääsu ja andmete väljastamise kord;
+
+- 4) andmete säilitamise täpsem kord;
+
+- 5) muud korraldusküsimused.
+
+(6) Töökeskkonna andmekogu andmed ei ole avalikud.

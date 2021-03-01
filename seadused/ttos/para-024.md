@@ -2,7 +2,7 @@
 
 (1) Tööandja uurib kõiki tööõnnetusi ja kutsehaigestumisi. Tööõnnetuse ja kutsehaigestumise uurimise eesmärk on välja selgitada tööõnnetuse ja kutsehaigestumise asjaolud ja põhjused ning kindlaks määrata abinõud samalaadse juhtumi kordumise vältimiseks. Uurimises osaleb hääleõigusega töökeskkonnavolinik, tema puudumisel muu töötajate esindaja. Kui tööandjal puuduvad vajalikud teadmised, peab ta uurimisse kaasama pädeva eksperdi.
 
-(2) Kui tööõnnetus on toimunud füüsilisest isikust ettevõtjaga käesoleva seaduse § 12 lõikes 8 sätestatud olukorras, teeb kõik käesolevas peatükis sätestatud tööõnnetusega seotud toimingud töid korraldav ettevõtja.
+(2) Kui tööõnnetus on toimunud teenuseosutajaga käesoleva seaduse § 12 lõikes 6 sätestatud olukorras, teeb kõik käesolevas peatükis sätestatud tööõnnetusega seotud toimingud töid korraldav isik või tema puudumise korral tööandja.
 
 (3) Tööandja registreerib kõik tööõnnetused ja kutsehaigestumised ning teeb sellekohased andmed, sealhulgas uurimise tulemused, teatavaks kannatanule, töökeskkonnaspetsialistile, töökeskkonnanõukogule, töökeskkonnavolinikule ja teistele töötajate esindajatele.
 
