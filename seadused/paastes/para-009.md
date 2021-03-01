@@ -2,9 +2,15 @@
 
 (1) Päästeinfosüsteem on riigi infosüsteemi kuuluv andmekogu, kus töödeldakse:
 
-- 1) päästesündmuse lahendamisega seotud toimingute ja menetluste andmeid, et Päästeameti ülesandeid tõhusalt ja kiirelt täita, ning järelevalve- ja kooskõlastamismenetluste andmeid;
+- 1) päästesündmuse lahendamisega seotud toimingute ja menetluste andmeid, et Päästeameti ülesandeid tõhusalt ja kiirelt täita;
 
-- 2) päästesündmuse käigus hukkunu ja vigastatu andmeid, koolitamise ja teavitamise käigus kogutud andmeid ning eluaseme valdaja tuleohutusnõustamisel isiku nõusolekul kontrollitud objekti ja objekti valdaja kohta kogutud andmeid, sealhulgas terviseandmeid, et kujundada turvaline elukeskkond ja seda hoida, ennetada ohtusid ning planeerida Päästeameti tegevust.
+- 2) päästesündmuse käigus hukkunu ja vigastatu andmeid, et selgitada välja päästesündmuse asjaolud ennetustöö ja järelevalve planeerimiseks;
+
+- 3) järelevalve- ja kooskõlastamismenetluste andmeid ohutusnõuete täitmise kontrollimiseks ja järelevalve korraldamiseks;
+
+- 4) ennetustöö, koolitamise ja teavitamise käigus kogutud andmeid ning eluaseme valdaja ohutusnõustamisel isiku nõusolekul kontrollitud objekti ja objekti valdaja kohta kogutud andmeid, sealhulgas terviseandmeid, et kujundada turvaline elukeskkond ja seda hoida, ennetada ohtusid ning planeerida Päästeameti tegevust;
+
+- 5) tehnosüsteemide, sealhulgas küttesüsteemide, ja andmeandjate andmeid ning tuleohutuse seaduse § 2 lõikes 1¹ sätestatud tuleohutusteenuse osutamisega seotud andmeid, et tagada tuleohutusnõuete täitmine.
 
 (2) Päästeinfosüsteemi kantakse:
 
@@ -20,7 +26,13 @@
 
 - 6) eluaseme valdaja tuleohutusnõustamise ja tehtud ennetustöö andmed;
 
-- 7) objekti valdaja andmed.
+- 7) objekti valdaja andmed;
+
+- 8) tehnosüsteemi andmed;
+
+- 9) käesoleva paragrahvi lõike 1 punktis 5 sätestatud tuleohutusteenuse osutamisega seotud andmed;
+
+- 10) andmeandja andmed.
 
 (3) Päästeinfosüsteemi asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 

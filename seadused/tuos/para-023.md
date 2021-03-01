@@ -1,13 +1,9 @@
-# § 23. Tuletõrje veevarustus
+# § 23. Tuletõrje veevõtukoht
 
-(1) Tuletõrje veevarustus (edaspidi veevarustus) on tehniliste vahendite ja rajatiste kogum, mis tagab kustutusvee saamise ja andmise tulekahju puhkemisel. Veevarustuse all käsitatakse:
+(1) Tuletõrje veevõtukoht (edaspidi veevõtukoht) on veeallika juures olev aasta ringi kasutatav rajatis, mille kaudu võetakse vett pääste- ja demineerimistöödeks ning veekahuri täitmiseks.
 
-- 1) ühisveevärk koos tuletõrjehüdrantidega;
+(2) Ehitisel peab olema nõuetele vastav veevõtukoht, välja arvatud juhul, kui tulekahju avastamine ja selle kustutamine ehitises on tagatud muu tehnilise lahendusega.
 
-- 2) tehisveekogud ja tuletõrjeveereservuaarid;
+(3) Veevõtukoha olemasolu tagab ehitise omanik, välja arvatud juhul, kui veevõtukoha rajamine on kokku lepitud või korraldatud teisiti. Kui veevõtukoht tagab rohkem kui ühe ehitise puhul käesoleva paragrahvi lõikes 2 nimetatud nõude täitmise, tagavad veevõtukoha olemasolu nende ehitiste omanikud ühiselt.
 
-- 3) looduslikud veekogud.
-
-(2) Ehitisel peab olema tulekahju kustutamiseks vajalik veevarustus.
-
-(3) Valdkonna eest vastutav minister võib kehtestada määrusega nõuded tuletõrje veevarustusele.
+(4) Veevõtukohast võib käesoleva paragrahvi lõikes 1 nimetatud tegevuste jaoks vett võtta valdaja loata.

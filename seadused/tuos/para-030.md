@@ -4,13 +4,15 @@
 
 - 1) autonoomne tulekahjusignalisatsiooniandur;
 
-- 2) autonoomne tulekahjusignalisatsioonisüsteem;
+- 1¹) autonoomne vingugaasiandur;
+
+- 2) [Kehtetu]
 
 - 3) automaatne tulekahjusignalisatsioonisüsteem;
 
-- 4) automaatne tulekustutussüsteem;
+- 4) tulekustutussüsteem;
 
-- 5) turvavalgustus;
+- 5) evakuatsioonivalgustus;
 
 - 6) piksekaitse;
 

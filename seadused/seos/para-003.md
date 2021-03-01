@@ -22,4 +22,6 @@
 
 (6) Fluidum on gaas, vedelik või aur puhta faasina või nende segu, milles võib sisalduda ka tahke aine osakesi.
 
-(7) Seadmetöö on seadme projekteerimine, valmistamine, ehitamine, paigaldamine, demonteerimine, seadistamine, katsetamine ja remontimine ning asjakohasel juhul ka täitmine ja ladustamine ning muu selline töö, mis mõjutab seadme omadusi ja mis ei ole seadme kasutamine.
+(7) Seadmetöö on seadme projekteerimine, valmistamine, ehitamine, paigaldamine, demonteerimine, seadistamine, katsetamine, kontroll ja remontimine ning asjakohasel juhul ka täitmine ja ladustamine ning muu selline töö, mis mõjutab seadme omadusi ja mis ei ole seadme kasutamine.
+
+(8) Gaasipaigaldise kontroll on gaasipaigaldise tehnilise korrasoleku kontrollimine gaasitööd tegeva isiku poolt.

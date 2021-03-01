@@ -1,6 +1,6 @@
 # § 14. Tuletööd tegev isik
 
-(1) Tuletööd võib majandustegevusena osutada isik, kellel on kutsetunnistus või kes on läbinud tuletööde tegemise koolituse ja kellel on tuletöötunnistus.
+(1) Tuletööd võib majandustegevusena osutada isik, kes on läbinud tuletööde tegemise koolituse ja kellel on tuletöötunnistus.
 
 (2) Füüsiline isik võib ohutust tagades teha enda tarbeks oma valduses oleval piiratud või tähistatud kinnisasjal, ehitises või ruumis tuletööd ilma tuletöötunnistust omamata.
 

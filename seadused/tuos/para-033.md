@@ -2,12 +2,12 @@
 
 (1) Majandustegevusteate peab esitama järgmistel tegevusaladel tegutsemiseks:
 
-- 1) tulekustuti hooldamine;
+- 1) tulekustutussüsteemi, tulekahjusignalisatsioonisüsteemi või suitsueemaldussüsteemi projekteerimine;
 
-- 2) tuletõrje voolikusüsteemi kontrollimine ja hooldamine;
+- 2) tulekustutussüsteemi, tulekahjusignalisatsioonisüsteemi või suitsueemaldussüsteemi ehitamine ja hooldamine;
 
-- 3) automaatse tulekahjusignalisatsioonisüsteemi projekteerimine, ehitamine ja hooldamine;
-
-- 4) automaatse tulekustutussüsteemi projekteerimine, ehitamine ja hooldamine.
+- 3) tuletõrje voolikusüsteemi või tulekustuti kontrollimine ja hooldamine.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud tegevusaladel tegutseva isiku vastutav spetsialist peab vastama käesoleva seaduse §-s 34 sätestatud nõuetele.
+
+(3) Majandustegevusteade loetakse esitatuks, kui majandustegevuse registris on olemas vastutava spetsialisti kinnitus oma õigussuhte kohta ettevõtjaga.

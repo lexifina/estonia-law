@@ -1,6 +1,6 @@
 # § 8. Küttesüsteemi projekteerimine, paigaldamine, kontrollimine, hooldamine ja kasutamine
 
-(1) Küttesüsteem tuleb projekteerida ja paigaldada ning seda tuleb kontrollida ja hooldada vastavalt tehnilisele normile ja tootja juhisele ning ohutusnõuetes ettenähtule selliselt, et küttesüsteem täidaks oma otstarvet ja oleks välistatud tulekahju tekkimine ning plahvatuse või muu õnnetuse toimumine.
+(1) Küttesüsteem tuleb projekteerida ja paigaldada ning seda tuleb kontrollida ja hooldada vastavalt tehnilisele normile ja tootja juhisele ning ohutusnõuetes ettenähtule selliselt, et küttesüsteem täidaks oma otstarvet ja oleks välistatud tulekahju tekkimine ning plahvatuse või muu õnnetuse toimumine. Eeldatakse, et küttesüsteemi tuleohutusnõuded on täidetud, kui selle projekteerimisel, paigaldamisel, kontrollimisel ja hooldamisel on lähtutud Eesti standardist EVS 812:3 või muust samaväärsest dokumendist.
 
 (2) Küttesüsteemi paigaldamisel ja projekteerimisel ei tohi suitsu juhtimiseks kasutada ventilatsioonilõõri.
 
