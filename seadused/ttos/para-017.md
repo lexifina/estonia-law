@@ -1,6 +1,6 @@
 # § 17. Töökeskkonnavolinik
 
-(1) Töökeskkonnavolinik on töötajate valitud esindaja töötervishoiu ja tööohutuse küsimustes ning tema volitused kehtivad kuni neli aastat.
+(1) Töökeskkonnavolinik on töötajate valitud esindaja töötervishoiu ja tööohutuse küsimustes ning tema volituste kehtivusaja otsustab töötajate koosolek.
 
 (1¹) Ettevõtte üleminekul kehtivad töökeskkonnavoliniku volitused nende lõppemiseni, kuid mitte kauem kui üks aasta üleminekust arvates.
 
@@ -10,7 +10,7 @@
 
 (3) Ettevõttes, mis koosneb mitmest territoriaalselt eraldatud struktuuriüksusest või kus töötatakse vahetustega ja kus struktuuriüksuses või vahetuses töötab korraga üle kümne töötaja, valivad töötajad igasse struktuuriüksusse või vahetusse ühe töökeskkonnavoliniku.
 
-(4) Tööandja korraldab töökeskkonnavolinike valimisteks ettevõtte, ettevõtte struktuuriüksuse või vahetuse töötajate koosoleku, milles on töötajatel võimalik osaleda kas otse või lihtkirjalikult volitatud isiku kaudu. Valimised loetakse toimunuks, kui neis on osalenud vähemalt 50 protsenti ettevõtte, ettevõtte struktuuriüksuse või vahetuse töötajatest. Valimiste kord sätestatakse kollektiivlepingus või muus tööandja ja töötajate vahelises kirjalikus kokkuleppes. Tööandja teeb valitud töökeskkonnavolinike nimed ja ametid Tööinspektsioonile teatavaks Tööinspektsiooni kliendiportaali kaudu või kirjalikku taasesitamist võimaldavas vormis kümne päeva jooksul valimistest arvates.
+(4) Tööandja korraldab töökeskkonnavolinike valimisteks ettevõtte, ettevõtte struktuuriüksuse või vahetuse töötajate koosoleku, milles on töötajatel võimalik osaleda kas otse või lihtkirjalikult volitatud isiku kaudu. Valimised loetakse toimunuks, kui neis on osalenud vähemalt 50 protsenti ettevõtte, ettevõtte struktuuriüksuse või vahetuse töötajatest. Valimiste kord sätestatakse kollektiivlepingus või muus tööandja ja töötajate vahelises kirjalikus kokkuleppes. Tööandja teeb valitud töökeskkonnavolinike nimed ja ametid Tööinspektsioonile teatavaks töökeskkonna andmekogu kaudu või kirjalikku taasesitamist võimaldavas vormis kümne päeva jooksul valimistest arvates.
 
 (5) Töökeskkonnavoliniku kohustused on:
 
@@ -30,7 +30,7 @@
 
 - 1) nõuda tööandjalt ettenähtud töötervishoiu ja tööohutuse abinõude rakendamist, töötajate varustamist töökorras isikukaitsevahenditega ning teha ettepanekuid ohuallika kõrvaldamiseks ja töökeskkonna parandamiseks;
 
-- 2) pääseda ettevõttes kõigisse tema ülesannete täitmiseks vajalikesse töökohtadesse, saada tööandjalt oma kohustuste täitmiseks vajalikku teavet käesoleva seaduse § 13 lõike 1 punktides 3 ja 4 ning § 24 lõikes 3 nimetatud andmete ja dokumentide kohta ning teavet Tööinspektsiooni ettekirjutusest tööandjale;
+- 2) pääseda ettevõttes kõigisse tema ülesannete täitmiseks vajalikesse töökohtadesse, saada tööandjalt oma kohustuste täitmiseks vajalikku teavet käesoleva seaduse § 13⁴ lõigetes 1–3 ning § 24 lõikes 3 nimetatud andmete ja dokumentide kohta ning teavet Tööinspektsiooni ettekirjutusest tööandjale;
 
 - 3) pöörduda Tööinspektsiooni;
 

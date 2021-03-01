@@ -1,19 +1,19 @@
-# § 12. Üldsätted
+# § 12. Töötervishoiu ja tööohutuse üldised nõuded
 
 (1) Tööandja tagab töötervishoiu ja tööohutuse nõuete täitmise igas tööga seotud olukorras. Kui tööülesandeid täidetakse renditööna, tagab kasutajaettevõtja töötervishoiu ja tööohutuse nõuete täitmise kasutajaettevõtja juures.
 
 (2) Tööandja ei tohi lubada tööle asuda töötajal, kellel puuduvad vajalikud erialateadmised ja oskused ning töötervishoiu- ja tööohutusalased teadmised.
 
-(3) Kui töökohal töötavad samal ajal vähemalt kahe tööandja töötajad ja üks tööandja korraldab töid, vastutab see tööandja töötervishoiu- ja tööohutusalase ühistegevuse eest.
+(3) Tööandja ja töötajad on kohustatud ohutu töökeskkonna nimel tegema koostööd. Tööandja konsulteerib töötajate või töötajate esindajaga küsimustes, mis puudutavad töökeskkonna parandamise abinõude kavandamist, juhendamise ja väljaõppe ning tervisekontrolli korraldamist, päästetööde ja esmaabi korraldust ning uue tehnoloogia ja uute töövahendite valikut ja rakendamist. Tööandja arvestab võimaluse korral tehtud ettepanekuid ja kaasab töötajad kavandatu elluviimisesse.
 
-(3¹) Kui töökohal töötavad samal ajal vähemalt kahe tööandja töötajad ja puudub tööandja, kes korraldab töid, sõlmivad tööandjad kirjaliku kokkuleppe töötervishoiu- ja tööohutusalase ühistegevuse ning tööandjate vastutuse kohta. Kui kokkulepet ei ole sõlmitud, vastutavad tööandjad kahju tekkimise korral solidaarselt.
+(4) Teenuseosutaja tagab igas tööolukorras temale kuuluvate töövahendite, isikukaitsevahendite ja muude seadmete korrasoleku ja nõuetekohase kasutamise.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud ühistegevus tähendab, et selles osalevad tööandjad kooskõlastavad oma tegevuse ohtlike olukordade vältimiseks ning teavitavad üksteist ja oma töötajaid või töökeskkonnavolinikke ohtudest, mis ühisel töökohal töötamisega võivad kaasneda, ning tagavad, et nende tegevus ei ohusta teisi töötajaid.
+(5) Kui töökohal töötavad samal ajal vähemalt kahe tööandja töötajad, kooskõlastavad tööandjad oma tegevuse ohtlike olukordade vältimiseks. Tööandjad teavitavad üksteist ja oma töötajaid või töökeskkonnavolinikke ühisel töökohal esinevatest ohtudest ja nende vältimise abinõudest ning päästetööde ja esmaabi korraldusest.
 
-(5) Tööandja ja töötajad on kohustatud ohutu töökeskkonna nimel tegema koostööd. Selleks konsulteerib tööandja eelnevalt töötajatega või töökeskkonnavoliniku ja muu töötajate esindajaga kõigis küsimustes, mis puudutavad töökeskkonna parandamise abinõude kavandamist, tervisekontrolli korraldamist, esmaabi andmise, päästetööde tegemise ja töötajate evakueerimise eest vastutavate töötajate määramist, töötervishoiu- ja tööohutusalase juhendamise ja väljaõppe kavandamist ja korraldamist ning uue tehnoloogia ja töövahendite valikut ja rakendamist. Tööandja arvestab võimaluse korral tehtud ettepanekuid ning kaasab töötajad kavandatu elluviimisesse.
+(6) Kui lisaks ühe või mitme tööandja töötajatele töötab töökohal teenuseosutaja, teavitab tööandja teenuseosutajat vajaduse korral käesoleva paragrahvi lõikes 5 nimetatud asjaoludest.
 
-(6) Tööandja teavitab oma ettevõtte tegevusega seotud ohtudest ja nendest hoidumise abinõudest teist tööandjat, kelle töötajad täidavad tööülesandeid tema ettevõttes ning kes omakorda peab teavitama oma töötajaid enne tööülesannete täitmisele asumist sellel töökohal esinevatest ohtudest ja juhendama, kuidas neist hoiduda. Samuti tuleb teatavaks teha päästetööde ja esmaabi andmisega seotud abinõud ning nende eest vastutavad töötajad.
+(7) Käesoleva paragrahvi lõigetes 5 ja 6 nimetatud juhul võivad tööandjad sõlmida kokkuleppe lõikes 5 nimetatud kohustuse täitmise kohta või määrata töid korraldava isiku, kes kohustusi täidab. Kui tööandjad kokkulepet ei sõlmi ja töid korraldavat isikut ei määra, vastutavad nad lõikes 5 nimetatud kohustuse täitmata jätmise korral solidaarselt.
 
-(7) Füüsilisest isikust ettevõtja tagab igas tööolukorras temale kuuluvate töövahendite, isikukaitsevahendite ja muude seadmete korrasoleku ja nõuetekohase kasutamise.
+(8) Käesoleva paragrahvi lõikes 6 nimetatud juhul teavitab teenuseosutaja töid korraldavat isikut või tema puudumise korral tööandjat oma tegevusega seotud ohtudest ja tagab, et tema tegevus ei ohusta töötajaid.
 
-(8) Kui füüsilisest isikust ettevõtja töötab töökohal samal ajal koos ühe või mitme tööandja töötajatega, peab ta teavitama töid korraldavat tööandjat või tema puudumisel teisi tööandjaid oma tegevusega seotud ohtudest ja tagama, et tema tegevus ei ohusta teisi töötajaid. Töid korraldav tööandja või tema puudumisel teised tööandjad peavad füüsilisest isikust ettevõtjat teavitama käesoleva paragrahvi lõikes 6 sätestatust.
+(9) Teenuseosutajad, kes töötavad ühes töökeskkonnas, teavitavad üksteist oma tegevusega seotud ohtudest ja tagavad, et nende tegevus ei ohusta töötegijaid.

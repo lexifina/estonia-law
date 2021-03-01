@@ -2,7 +2,7 @@
 
 (1) Alaealistele ja puudega töötajatele peab tööandja looma sobivad töö- ja olmetingimused.
 
-(2) Tööandja rakendab abinõusid alaealise töötaja terviseriskide vältimiseks käesoleva seaduse § 13 lõike 1 punktis 3 nimetatud riskianalüüsi tulemuste alusel. Alaealise töötaja riske tuleb hinnata enne alaealise tööle asumist ja juhul, kui töötingimustes on toimunud oluline muudatus. Riskide hindamisel pööratakse tähelepanu järgmistele seikadele:
+(2) Tööandja rakendab riskianalüüsist lähtuvaid abinõusid alaealise töötaja terviseriskide vältimiseks. Alaealise töötaja riske tuleb hinnata enne alaealise tööle asumist ja juhul, kui töötingimustes on toimunud oluline muudatus. Riskide hindamisel pööratakse tähelepanu järgmistele seikadele:
 
 - 1) tööruumi ja -koha kujundus ja sisustus;
 
