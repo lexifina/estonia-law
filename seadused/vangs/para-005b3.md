@@ -40,6 +40,8 @@
 
 - 19) digitaalsed dokumendid, mis koostatakse ja edastatakse käesolevas seaduses, kriminaalhooldusseaduses või muus seaduses või nende alusel kehtestatud õigusaktides sätestatud ülesannete täitmise käigus.
 
+(1¹) Käesoleva paragrahvi lõike 1 punkti 5 ei kohaldata kainenema toimetatud joobeseisundis isiku, sundtoomisele allutatud või kuni 48 tunniks kinni peetud isiku suhtes.
+
 (2) Andmekogusse kantakse andmed alusdokumentide, teistest andmekogudest saadud teabe, isikutelt ja asutustelt saadud teabe või vanglateenistuse tegevuse käigus saadud teabe alusel.
 
 (3) Käesoleva paragrahvi lõikes 1 sätestatud andmekogusse kantavate andmete saamiseks on vanglateenistusel õigus esitada päringuid ning saada andmeid teistest riigi, kohaliku omavalitsuse üksuse või muu avalik-õigusliku isiku või avalikke ülesandeid täitva eraõigusliku isiku andmekogudest või ristkasutuse korras teistest andmekogudest.

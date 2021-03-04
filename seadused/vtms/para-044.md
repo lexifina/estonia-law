@@ -12,7 +12,7 @@
 
 (2) Isiku kinnipidamise korral:
 
-- 1) toimetatakse ta Politsei- ja Piirivalveametisse või käesoleva seadustiku § 45 kohaselt isiku kinnipidamiseks pädeva kohtuvälise menetleja ametiruumi või politsei arestimajja;
+- 1) toimetatakse ta Politsei- ja Piirivalveametisse või käesoleva seadustiku § 45 kohaselt isiku kinnipidamiseks pädeva kohtuvälise menetleja ametiruumi või politsei arestimajja või vanglasse;
 
 - 2) võetakse temalt viivitamata ütlused väärteo toimepanemise kohta ning koostatakse isiku kinnipidamise protokoll või väärteoprotokoll;
 

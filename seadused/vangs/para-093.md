@@ -17,3 +17,5 @@
 (7¹) Vahistatule ei kohaldata käesoleva seaduse §-s 22 sätestatud soodustusi.
 
 (8) Vahistatule antakse tema taotluse alusel käesoleva seaduse §-s 18¹ sätestatud õiend, kui vahistatul ei ole muud kehtivat isikut tõendavat dokumenti.
+
+(9) Vanglasse toimetatud kriminaalmenetluse seadustiku § 217 kohaselt kahtlustatavana kinnipeetu suhtes ei kohaldata käesoleva paragrahvi lõikeid 2 ja 8, § 98 ning § 104 lõikeid 2 ja 3.

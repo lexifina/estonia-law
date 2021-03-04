@@ -8,9 +8,13 @@
 
 - 3) kinnipeetavaid ja vahistatuid;
 
-- 4) isikuid, keda nende endise ametialase tegevuse tõttu ähvardab kättemaksuoht.
+- 4) isikuid, keda nende endise ametialase tegevuse tõttu ähvardab kättemaksuoht;
 
 - 5) [Kehtetu]
+
+- 6) arestialuseid;
+
+- 7) kainenema toimetatud joobeseisundis isikuid.
 
 (2) Erandkorras võib vanglateenistus paigutada kinnipeetavaid eraldi ka käesoleva paragrahvi lõikes 1 nimetamata tunnuste alusel.
 

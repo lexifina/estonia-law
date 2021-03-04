@@ -40,10 +40,10 @@
 
 (4) Kinnipidamisel on õigus kasutada vahetut sundi nii kaua, kui see on eesmärgi saavutamiseks vältimatu.
 
-(5) Isikut võib kinni pidada kuni kinnipidamise kohaldamise aluse äralangemiseni, kuid mitte kauem kui 48 tundi. Isiku kinnipidamisel arestimajas kohaldatakse vangistusseaduse 4. ja 7. peatükis sätestatut.
+(5) Isikut võib kinni pidada kuni kinnipidamise kohaldamise aluse äralangemiseni, kuid mitte kauem kui 48 tundi. Isiku kinnipidamisel arestimajas või vanglas kohaldatakse vangistusseaduse 4. ja 7. peatükis sätestatut.
 
 (6) Isiku kinnipidamise dokumenteerimise korra kehtestab Vabariigi Valitsus määrusega.
 
 (7) Massilise korratuse käigus on protokollimine kohustuslik, kui kinnipidamine kestab kauem kui kolm tundi, samuti juhul, kui seda nõuab kinnipeetud isik.
 
-(8) Massilise korratuse käigus kinnipeetud isiku kinnipidamisel väljaspool arestimaja tagatakse isikule inimväärsed tingimused ning võimaluse korral tagatakse ajutise kinnipidamisruumi videojälgitavus koos salvestamisega.
+(8) Massilise korratuse käigus kinnipeetud isiku kinnipidamisel väljaspool arestimaja või vanglat tagatakse isikule inimväärsed tingimused ning võimaluse korral tagatakse ajutise kinnipidamisruumi videojälgitavus koos salvestamisega.

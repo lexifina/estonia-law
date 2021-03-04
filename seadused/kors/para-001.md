@@ -22,4 +22,4 @@
 
 - 2) haldusorgani poolt isikule tema taotlusel soodustava haldusaktiga antava toetuse andmise menetluses.
 
-(9) Käesolevat seadust ei kohaldata vanglateenistuse tegevusele kinnipeetava ja vahistatu suhtes vangistuse ja eelvangistuse täideviimise korraldamisel ning Politsei- ja Piirivalveameti tegevusele arestialuse suhtes aresti täideviimisel ja vahistatu viibimisel arestimajas.
+(9) Käesolevat seadust ei kohaldata vanglateenistuse tegevusele arestialuse suhtes aresti täideviimisel, kinnipeetava ja vahistatu suhtes vangistuse ja eelvangistuse täideviimise korraldamisel ning Politsei- ja Piirivalveameti tegevusele arestialuse suhtes aresti täideviimisel ja vahistatu viibimisel arestimajas.
