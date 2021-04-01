@@ -128,6 +128,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 55) riigikaitseseaduse § 53 lõikes 1 ja hädaolukorra seaduse § 26 lõikes 1 nimetatud isikule riigikaitselise sundtöökohustuse või eriolukorra töökohustuse määramise otsustamiseks;
 
-- 56) Majandus- ja Kommunikatsiooniministeeriumile või tema volitatud asutusele sotsiaalmaksuseaduse § 6² lõikes 3 ning tulumaksuseaduse § 13 lõikes 8 ja § 52¹ lõikes 21 sätestatud ülesannete täitmiseks.
+- 56) Majandus- ja Kommunikatsiooniministeeriumile või tema volitatud asutusele sotsiaalmaksuseaduse § 6² lõikes 3 ning tulumaksuseaduse § 13 lõikes 8 ja § 52¹ lõikes 21 sätestatud ülesannete täitmiseks;
 
-- 57) Majandus- ja Kommunikatsiooniministeeriumile alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses ning vedelkütuse erimärgistamise seaduses sätestatud riigiabi andmisega seonduvate ülesannete täitmiseks.
+- 57) Majandus- ja Kommunikatsiooniministeeriumile alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses ning vedelkütuse erimärgistamise seaduses sätestatud riigiabi andmisega seonduvate ülesannete täitmiseks;
+
+- 58) autoriõiguse seaduse § 27 lõikes 12 nimetatud tasu kogujale sama seaduse § 27 lõikes 1 nimetatud isikute impordi- ja ekspordiandmete kohta sama seaduse §-s 26 nimetatud tasu maksmise üle järelevalve teostamiseks.

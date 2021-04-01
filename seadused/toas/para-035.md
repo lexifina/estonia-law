@@ -4,7 +4,7 @@
 
 - 1) tööstusomandi seaduste või rahvusvaheliste kokkulepete alusel taotluste vastuvõtmine ja menetlemine, sealhulgas ekspertiisi tegemine tööstusomandi seaduste või rahvusvaheliste kokkulepetega ettenähtud juhtudel, tööstusomandi esemele õiguskaitse andmise otsuste tegemine, tööstusomandi registrite pidamine, ametlike väljaannete ja kaitsedokumentide väljaandmine;
 
-- 2) muude seaduse või rahvusvahelise kokkuleppega pandud kohustuste täitmine tööstusomandi õiguskaitse valdkonnas.
+- 2) muude seaduse või rahvusvahelise kokkuleppega pandud kohustuste täitmine intellektuaalse omandi valdkonnas.
 
 (2) Rahvusvahelistest kokkulepetest tulenevalt Patendiamet:
 
