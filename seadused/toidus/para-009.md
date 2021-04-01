@@ -6,11 +6,11 @@
 
 - 1) nende toidugruppide loetelu, mille käitlemiseks tegevusluba taotletakse;
 
-- 2) ettevõtte asendiplaan koos vee ja kanalisatsiooni välisvõrkude plaaniga;
+- 2) [Kehtetu]
 
 - 3) ruumide plaan koos seadmete ja sisseseade paigutuse ning vee ja kanalisatsiooni sisevõrkude plaaniga. Veevõrgu plaanil näidatakse nummerdatult kõik veevõtukohad. Ruumide plaanil näidatakse ära toidu, pakkematerjalide, jäätmete ning töötajate liikumisteed;
 
-- 4) andmed käitlemisruumides kasutatud viimistlusmaterjalide kohta;
+- 4) [Kehtetu]
 
 - 5) reguleeritava temperatuuri või õhu suhtelise niiskusega või reguleeritava temperatuuri ja õhu suhtelise niiskusega ruumide asjakohase reguleeritava parameetri arvväärtused;
 

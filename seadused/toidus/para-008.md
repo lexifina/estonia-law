@@ -1,20 +1,24 @@
 # § 8. Loakohustus
 
-(1) Ettevõtjal peab olema tegevusluba toidu käitlemiseks järgmistes ettevõtetes:
+(1) Ettevõtjal peab olema tegevusluba toidu käitlemiseks järgmistes ettevõtetes või asutustes:
 
 - 1) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 artikli 6 lõike 3 punktide b ja c kohane ettevõte;
 
-- 2) ettevõte, kus loomsete esmatoodete käitlemise käigus ei muutu nende esialgne kuju ja esialgsed omadused, välja arvatud ettevõte, kus toimub nimetatud toodete esmatootmine ja tootja teeb sellega seotud toiminguid Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 tähenduses või kus tegeletakse toidu vedamisega;
+- 1¹) ettevõte, kus tegeletakse jaekaubandusega (edaspidi jaekaubandusettevõte) ja käideldakse loomset toitu, mida tarnitakse sama ettevõtja jaekaubandusettevõttesse või üksnes teisele jaekaubandusega tegelevale ettevõtjale, välja arvatud juhul, kui tarnimine on käesoleva seaduse § 26 lõike 3 alusel kehtestatud nõuete kohaselt marginaalne, kohaliku ulatusega ja piiratud;
 
-- 3) ettevõte, kus mitteloomsete esmatoodete käitlemise käigus muutuvad nende esialgne kuju ja esialgsed omadused, välja arvatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 lisa II peatükis III nimetatud ettevõtted;
+- 1²) koolieelne lasteasutus, põhikool, gümnaasium, tervishoiu- ja hoolekandeasutus, kinnipidamisasutus ning Kaitsevägi, kus tegeletakse toitlustamisega;
 
-- 4) ettevõte, kus toimub toidu töötlemine, sealhulgas valmistamine, või pakendamine, välja arvatud mitteloomsete esmatoodete pakendamine ning välja arvatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 lisa II peatükis III nimetatud ettevõtted;
+- 2) [Kehtetu]
 
-- 5) ettevõte, kus käideldakse loomset toitu ja seda turustatakse teisele käitlejale ning mis on nimetatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 lisa II peatükis III;
+- 3) [Kehtetu]
 
-- 6) ettevõte, kus ladustatakse toitu, mida tuleb toidu ohutuse tagamiseks hoida toatemperatuurist erineval temperatuuril;
+- 4) [Kehtetu]
 
-- 7) ettevõte, kus tegeletakse jaekaubandusega ja käideldakse toitu, mida tuleb toidu ohutuse tagamiseks hoida toatemperatuurist erineval temperatuuril, välja arvatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 lisa II peatükis III nimetatud ettevõtted;
+- 5) [Kehtetu]
+
+- 6) [Kehtetu]
+
+- 7) [Kehtetu]
 
 - 8) ettevõte, kus tegeletakse väljaspool Euroopa Liidu territoriaalvett rahvusvahelisi vedusid teostava laeva Euroopa Liidu õigusaktides sätestatud nõuetele mittevastava loomse toiduga (edaspidi mittenõuetekohane loomne toit) varustamisega;
 
