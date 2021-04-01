@@ -4,7 +4,7 @@
 
 (2) Õigus rahalise toetamise meetmele on sotsiaalseadustiku üldosa seaduse § 3 lõikes 1 nimetatud ja eriolukorrast, erakorralisest seisukorrast või sõjaseisukorrast eriliselt puudutatud inimestel, kelle toimetulek võib olla eriolukorrast, erakorralisest seisukorrast või sõjaseisukorrast tulenevalt oluliselt halvenenud.
 
-(3) Rahalise toetamise meetmeid võib rakendada Vabariigi Valitsuse volitatud asutus või isik käesoleva paragrahvi lõikes 1 nimetatud määruses toodud tingimustel.
+(3) Rahalise toetamise meetmeid võib rakendada Vabariigi Valitsuse volitatud asutus või isik käesoleva paragrahvi lõikes 1 nimetatud määruses toodud tingimustel ja korras.
 
 (4) Rahalise toetamise meetme ühekordne maksumus ei tohi olla väiksem kui 5 eurot ning suurem kui kümnekordne toimetulekupiir.
 
