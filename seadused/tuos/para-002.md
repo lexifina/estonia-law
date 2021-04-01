@@ -8,7 +8,7 @@
 
 - 2) ehitise tuleohutusnõuete auditi tegemine;
 
-- 3) ehitusprojekti tuleohutuse osa koostamine, kui ehitusprojektile tuleb ehitusseadustiku § 14 lõike 4 punkti 1 alusel kehtestatud nõuete kohaselt teha ekspertiis;
+- 3) ehitusprojekti tuleohutuse osa koostamine või kooskõlastamine, kui ehitusprojektile tuleb ehitusseadustiku § 14 lõike 4 punkti 1 alusel kehtestatud nõuete kohaselt teha ekspertiis;
 
 - 4) enesekontrolli tuleohutusaruande koostamine;
 

@@ -20,6 +20,8 @@
 
 (10) Kohtutäituri otsuse peale kaebuse ja notari ametitoimingu tegemise taotluse esitamisel või käesoleva paragrahvi lõigetes 7 ja 8 nimetamata pankrotimenetlusega seotud avalduse või kaebuse esitamisel hagita menetluses, sealhulgas võlausaldaja avalduse esitamisel, ajutise halduri tasu ning kulutuste ja pankrotimenetluse kulude katteks deposiiti tasutud summa tagasinõudmiseks tasutakse riigilõivu 15 eurot.
 
+(10¹) Avalduse esitamisel täitemenetluse lõpetamiseks nõude täitmise aegumise tõttu tasutakse riigilõivu 30 eurot.
+
 (11) Avalduse esitamisel juriidilise isiku erikontrolli läbiviimiseks ja läbiviija määramiseks, samuti avalduse esitamisel äriühingu osanikele ja aktsionäridele hagita menetluses hüvitise suuruse määramiseks tasutakse riigilõivu 300 eurot.
 
 (12) Kaebuse esitamisel tööstusomandi apellatsioonikomisjoni otsuse vaidlustamiseks tasutakse riigilõivu 300 eurot.
