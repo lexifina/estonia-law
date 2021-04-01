@@ -4,7 +4,7 @@
 
 - 1) büroohoones pindalaga üle 750 m²;
 
-- 2) tööstus- ja tootmishoones pindalaga üle 1000 m²;
+- 2) tööstus- ja laohoones pindalaga üle 1000 m²;
 
 - 3) garaažis pindalaga üle 1000 m².
 

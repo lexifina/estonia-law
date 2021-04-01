@@ -24,6 +24,8 @@
 
 - 11) notari tasu maksmisest vabastamise taotluse läbivaatamine ja selles asjas määruskaebuse esitamine;
 
+- 11¹) nõude täitmise aegumise tõttu täitemenetluse lõpetamise avalduse läbivaatamine juhul, kui võlgnik on enne kohtule avalduse esitamist pöördunud avaldusega kohtutäituri poole täitemenetluse seadustiku §-s 48¹ sätestatud korras täitemenetluse lõpetamiseks ja kohtutäitur on jätnud täitemenetluse lõpetamata;
+
 - 12) kehavigastuse või muu terviserikkega, samuti toitja surmaga tekitatud kahju hüvitamise hagi või kaebuse läbivaatamine;
 
 - 13) [Kehtetu]
