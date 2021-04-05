@@ -12,7 +12,7 @@
 
 (2) [Kehtetu]
 
-(2¹) Residendist maksumaksja, kes oli maksustamisperioodi viimase päeva seisuga abielus, võib oma tuludeklaratsioonis maha arvata residendist abikaasa eest §-s 23⁴ sätestatud täiendava maksuvaba tulu ning teha §-des 25 ja 26 sätestatud mahaarvamisi, arvestades §-s 28² sätestatud piiranguid. Käesolevas lõikes sätestatud mahaarvamisi võivad kasutada ka abikaasad, kellest üks on resident ja teine on § 31¹ lõikes 2 või 3 nimetatud mitteresident või kes mõlemad on lepinguriigi residendid, kelle maksustatav tulu Eestis vastab § 31¹ lõikes 2 või 3 sätestatud tingimustele.
+(2¹) Residendist maksumaksja, kes oli maksustamisperioodi viimase päeva seisuga abielus, võib oma tuludeklaratsioonis maha arvata residendist abikaasa eest §-s 23⁴ sätestatud täiendava maksuvaba tulu ning teha §-des 25 ja 26 sätestatud mahaarvamisi, arvestades §-s 28² sätestatud piiranguid. Käesolevas lõikes sätestatud mahaarvamisi võivad kasutada ka abikaasad, kellest üks on resident ja teine on lepinguriigi resident või kes mõlemad on lepinguriigi residendid.
 
 (3) Paragrahvi 36 lõikes 6 sätestatud juhul on füüsiline isik kohustatud esitama tuludeklaratsiooni ühe kuu jooksul, alates pankroti väljakuulutamisest.
 
