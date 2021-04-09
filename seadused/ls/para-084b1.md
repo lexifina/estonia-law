@@ -12,6 +12,8 @@
 
 (6) Alarmsõidukijuhi koolitusele võetakse vastu isik, kellel on vastava kategooria mootorsõiduki kehtiv juhiluba, kaasa arvatud esmane juhiluba, olnud vähemalt kaks aastat ja alarmsõidukijuhi tervisenõuetele vastav kehtiv tervisetõend.
 
+(6¹) C-kategooria mootorsõiduki alarmsõidukijuhi koolitusele võetakse vastu isik, kellel on vastava kategooria mootorsõiduki kehtiv juhiluba ja alarmsõidukijuhi tervisenõuetele vastav kehtiv tervisetõend.
+
 (7) Alarmsõidukijuht peab läbima alarmsõidukijuhi täienduskoolituse vähemalt iga viie aasta järel.
 
 (8) Alarmsõidukijuhi koolituse korra, pädevusnõuded, koolituse õppekava, koolitustunnistuse vormi ja liiklusregistrisse kantavad andmed kehtestab valdkonna eest vastutav minister määrusega.

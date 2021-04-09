@@ -2,6 +2,8 @@
 
 (1) Käesoleva seaduse §-des 201–261⁹ sätestatud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet.
 
+(1¹) Käesoleva seaduse §-s 261¹⁰ sätestatud väärteo kohtuväline menetleja on Transpordiamet.
+
 (2) Käesoleva seaduse §-des 241 ja 261 sätestatud väärteo kohtuväline menetleja on ka valla- või linnavalitsus.
 
 (3) Käesoleva seaduse §-des 261²–261⁵ sätestatud väärtegude kohtuväline menetleja on:

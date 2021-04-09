@@ -1,6 +1,6 @@
-# § 208. Tehnonõuetele vastavuse kontrolli mitteläbinud mootorsõidukit, autorongi, masinrongi või trammi juhtima lubamine
+# § 208. Tehnonõuetele ja erisüsteemi tehnonõuetele vastavuse kontrolli mitteläbinud mootorsõidukit, autorongi, masinrongi või trammi juhtima lubamine
 
-(1) Tehnonõuetele vastavuse kontrolli mitteläbinud mootorsõidukit, samuti autorongi või masinrongi, mille koosseisus on tehnonõuetele vastavuse kontrolli mitteläbinud haagis, või trammi juhtima lubamise eest sõiduki omaniku, valdaja, tehnonõuetele vastavuse või käitamise eest vastutava isiku poolt –
+(1) Tehnonõuetele või erisüsteemi tehnonõuetele vastavuse kontrolli mitteläbinud mootorsõidukit, samuti autorongi või masinrongi, mille koosseisus on tehnonõuetele või erisüsteemi tehnonõuetele vastavuse kontrolli mitteläbinud haagis, või trammi juhtima lubamise eest sõiduki omaniku, valdaja või tehnonõuetele vastavuse või käitamise eest vastutava isiku poolt –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

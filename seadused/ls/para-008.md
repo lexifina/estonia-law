@@ -8,7 +8,7 @@
 
 - 1) kaitseväe ja Kaitseliidu reguleerija kaitseväe ja Kaitseliidu sõidukite kolonni liikluses osalemise korral;
 
-- 2) päästeteenistuja ja päästetöödele kaasatud isik päästetöödel;
+- 2) päästeteenistuja ja vabatahtlik päästja;
 
 - 3) looduskaitsetöötaja kaitsealal looduskaitseseaduse tähenduses, hoiualal, püsielupaigas või kaitstava loodusobjekti piiranguvööndis ning selleni viivatel teedel;
 

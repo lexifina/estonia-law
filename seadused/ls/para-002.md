@@ -202,7 +202,7 @@ Käesoleva seaduse tähenduses:
 
 - 93) vastutav kasutaja on Eesti kodakondsusega või Eestis elamisloa või -õiguse saanud Eestis alalist elukohta omav füüsiline isik või Eestis registreeritud juriidiline isik, kes kasutab sõidukit kasutuslepingu või omandireservatsiooniga müügilepingu alusel ning kes on kantud mootorsõiduki eest vastutava kasutajana liiklusregistrisse. Vastutavaks kasutajaks loetakse ka käesolevas punktis nimetatud tingimustele mittevastava sõiduki omaniku poolt määratud esindaja;
 
-- 94) veoauto on veose veoks ettenähtud auto;
+- 94) veoauto on veose veoks, sõidukite haakes vedamiseks või eritööde tegemiseks ettenähtud auto;
 
 - 95) õppesõiduväljak on selleks kohandatud ja muuks liikluseks suletud kattega tee või maa-ala;
 
