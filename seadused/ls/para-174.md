@@ -14,7 +14,7 @@
 
 - 6) juhtide ametikoolituse andmebaasist.
 
-(2) Sõidukite andmebaasis peetakse arvestust Eestis registreeritud mootorsõidukite, haagiste ja käesoleva seaduse §-s 158 nimetatud maastikusõidukite ning nende omanike ja vastutavate kasutajate, samuti sõidukite tehnonõuetele vastavuse kontrolli andmete, sõidukite kasutamisele ja käsutamisele seatud piirangute, kohtutäiturile üleandmise märgete ning registerpantide üle.
+(2) Sõidukite andmebaasis peetakse arvestust Eestis registreeritud mootorsõidukite, haagiste ja käesoleva seaduse §-s 158 nimetatud maastikusõidukite ning nende omanike ja vastutavate kasutajate, samuti sõidukite ja erisüsteemi tehnonõuetele vastavuse kontrolli andmete, sõidukite kasutamisele ja käsutamisele seatud piirangute, kohtutäiturile üleandmise märgete ning registerpantide üle.
 
 (2¹) Sõidukite andmebaasis peetakse arvestust ka Eestis registreeritud mootorsõiduki ja selle haagise üle, mis on ajutiselt kustutatud või mille registrikanne on peatatud.
 

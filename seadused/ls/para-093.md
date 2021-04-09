@@ -12,7 +12,7 @@
 
 - 4) BE – autorong, mis koosneb B-kategooria autost ning haagisest või poolhaagisest, kui haagise või poolhaagise lubatud täismass ei ületa 3500 kilogrammi;
 
-- 5) C – auto, mis ei kuulu D-kategooriasse ega D1-alamkategooriasse ja mille täismass on üle 3500 kilogrammi ning mis on kavandatud ja valmistatud vedama lisaks juhile veel kuni kaheksat sõitjat; sama auto koos kerghaagisega;
+- 5) C – auto, mis ei kuulu D-kategooriasse ega D1-alamkategooriasse ja mille täismass on üle 3500 kilogrammi ning mis on kavandatud ja valmistatud vedama lisaks juhile veel kuni kaheksat sõitjat; sama auto koos kerghaagisega või sama alarmsõiduk koos haagisega, mille täismass on kuni 3500 kilogrammi;
 
 - 6) CE – autorong, mis koosneb C-kategooria autost ja selle haagisest või poolhaagisest, mille lubatud täismass ületab 750 kilogrammi;
 

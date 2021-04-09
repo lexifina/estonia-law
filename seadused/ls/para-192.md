@@ -6,9 +6,9 @@
 
 - 2) äriühingu juhatuse või nõukogu liikmeid ei ole karistatud kuriteo eest, arvestades karistusregistri seaduse §-s 24 nimetatud karistusandmete kustutamise tähtaegu;
 
-- 3) äriühing ei ole oluliselt rikkunud temaga sõlmitud sõidukite tehnonõuetele vastavuse kontrollimiseks sõlmitud halduslepinguid ja teda ei ole kuulutatud pankrotis olevaks või tema suhtes ei ole algatatud likvideerimismenetlust ja puuduvad muud asjaolud, mis võiksid põhjustada tema püsiva maksejõuetuse või tegevuse lõpetamise;
+- 3) äriühing ei ole oluliselt rikkunud temaga sõlmitud sõidukite tehnonõuetele vastavuse kontrollimiseks sõlmitud halduslepinguid ja tema suhtes ei ole pankrotti välja kuulutatud ega ole algatatud likvideerimismenetlust ja puuduvad muud asjaolud, mis võiksid põhjustada tema püsiva maksejõuetuse või tegevuse lõpetamise;
 
-- 4) äriühingul ei ole võlgnevusi riiklike ega kohalike maksude, lõivude, trahvide või sundkindlustuse maksete osas;
+- 4) äriühingul ei ole ajatamata võlgnevusi riiklike ega kohalike maksude, lõivude, trahvide või sundkindlustuse maksete osas;
 
 - 5) äriühingul on käesoleva paragrahvi lõike 4 alusel kehtestatud nõuetele vastavad ruumid ja territoorium;
 

@@ -1,6 +1,6 @@
-# § 207. Tehnonõuetele vastavuse kontrolli mitteläbinud mootorsõiduki, autorongi, masinrongi või trammi juhtimine
+# § 207. Tehnonõuetele ja erisüsteemi tehnonõuetele vastavuse kontrolli mitteläbinud mootorsõiduki, autorongi, masinrongi või trammi juhtimine
 
-(1) Tehnonõuetele vastavuse kontrolli mitteläbinud mootorsõiduki, samuti autorongi või masinrongi, mille koosseisus on tehnonõuetele vastavuse kontrolli mitteläbinud haagis, või trammi juhtimise eest –
+(1) Tehnonõuetele või erisüsteemi tehnonõuetele vastavuse kontrolli mitteläbinud mootorsõiduki, samuti autorongi või masinrongi, mille koosseisus on tehnonõuetele või erisüsteemi tehnonõuetele vastavuse kontrolli mitteläbinud haagis, või trammi juhtimise eest –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

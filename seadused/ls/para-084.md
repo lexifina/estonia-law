@@ -10,6 +10,8 @@
 
 (2) Alarmsõiduki juht, kelle sõidukil on sisse lülitatud sinine vilkur või sinine märgutuli koos erilise helisignaaliga või helisignaalita, võib avaliku võimu ülesannete täitmisel kõrvale kalduda käesoleva seaduse 2. peatükis sätestatud nõuetest, välja arvatud §-des 69 ja 70 sätestatud nõuded.
 
+(2¹) Alarmsõiduki sõitjast politseiametnik, abipolitseinik, päästeteenistuja ja vabatahtlik päästja, kelle kasutataval sõidukil on sisse lülitatud sinine vilkur või sinine märgutuli koos erilise helisignaaliga või helisignaalita, võivad avaliku võimu ülesannete täitmisel kõrvale kalduda sõitjatele käesoleva seaduse 2. peatükis sätestatud nõuetest.
+
 (3) Jälitussõiduki juht võib ametiülesannete täitmisel erisignaale kasutamata kõrvale kalduda käesoleva seaduse 2. peatükis sätestatud nõuetest, välja arvatud §-des 69 ja 70 sätestatud nõuded.
 
 (4) Hooldussõiduki juht, kelle sõidukil on sisse lülitatud kollane vilkur, võib tööülesannete täitmisel kõrvale kalduda käesoleva seaduse § 14 lõikes 1, §-s 20, §-s 45 ja § 48 lõikes 6 sätestatud nõuetest ning liiklusmärkide, välja arvatud eesõigusmärgid ja kiirust piiravad märgid, ja teemärgiste nõuetest.
