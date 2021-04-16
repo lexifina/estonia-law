@@ -20,7 +20,7 @@
 
 - 3) detergendimäärusega detergendi turule laskmisele esitatud nõuete täitmise üle jaemüügis;
 
-- 4) nõukogu määruse (EL) nr 98/2013 kohaselt piiranguga lõhkeaine lähteaine turustamise nõuete täitmise üle jaemüügis;
+- 4) Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1148 kohaselt piiranguga lõhkeaine lähteaine turustamise nõuete täitmise üle jaemüügis;
 
 - 5) ohtliku ettevõtte ja suurõnnetuse ohuga ettevõtte käitamisloa kontrolliesemesse kuuluvate nõuete ning vastutuskindlustuse nõude täitmise üle;
 
