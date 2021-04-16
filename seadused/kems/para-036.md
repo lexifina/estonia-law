@@ -1,3 +1,3 @@
 # § 36. Politsei- ja Piirivalveameti pädevus
 
-Politsei- ja Piirivalveameti pädevuses on nõukogu määruse (EL) nr 98/2013 artikli 9 lõikes 2 nimetatud riikliku kontaktpunkti ülesannete täitmine.
+Politsei- ja Piirivalveameti pädevuses on Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1148 artikli 9 lõikes 3 nimetatud riikliku kontaktpunkti ülesannete täitmine.

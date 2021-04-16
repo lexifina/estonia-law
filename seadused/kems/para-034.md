@@ -6,7 +6,7 @@ Päästeamet on pädev asutus, kelle ülesanded kemikaalide valdkonnas on:
 
 - 2) selgitada ohtlikelt ettevõtetelt ja suurõnnetuse ohuga ettevõtetelt saadava teabe põhjal välja doominoefekti põhjustada võivad käitised või käitiste rühmad ning teavitada sellest vastavasse rühma kuuluvaid ettevõtteid;
 
-- 3) koostada A-kategooria suurõnnetuse ohuga ettevõttele ettevõtteväline hädaolukorra lahendamise plaan;
+- 3) koostada A-kategooria suurõnnetuse ohuga ettevõttele ettevõtteväline hädaolukorra lahendamise plaan ja tagada avalikkuse teavitamine, et igaühel oleks võimalus avaldada aegsasti arvamust plaani koostamise või selles oluliste muudatuste tegemise kohta;
 
 - 4) osaleda oma pädevuse piires rahvusvahelises koostöös ning vahetada teavet teiste riikide pädevate asutuste ja rahvusvaheliste organisatsioonidega;
 

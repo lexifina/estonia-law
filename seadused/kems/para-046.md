@@ -1,6 +1,6 @@
 # § 46. Lõhkeaine lähteainega tehtud kahtlustäratavast tehingust, kaotsiminekust ja vargusest teatamata jätmine
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 98/2013 II lisas nimetatud ainega või seguga, samuti ka piiranguga lõhkeaine lähteainega tehtud kahtlustäratavast tehingust, kaotsiminekust või vargusest teatamata jätmise eest –
+(1) Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1148 I ja II lisas reguleeritud lõhkeaine lähteainega tehtud kahtlustäratavast tehingust, kaotsiminekust või vargusest teatamata jätmise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
