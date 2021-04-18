@@ -2,7 +2,7 @@
 
 (1) Loometoetuse saamiseks esitab vabakutseline loovisik kirjaliku taotluse loomeliidu juhatusele, nimetades taotluses teised loomeliidud, mille liikmeks ta on. Kui isik kuulub mitmesse loomeliitu, esitab ta vastava taotluse igale loomeliidule eraldi. Vabakutseline loovisik saab loometoetust taotleda ainult nendest loomeliitudest, millele on tema pealt toetust arvestatud.
 
-(2) Vabakutselisele loovisikule, kes kuulub samal ajal mitmesse loomeliitu ja kelle pealt arvestatav toetus on käesoleva seaduse § 12 lõike 1¹ alusel jaotatud mitme loomeliidu vahel, maksavad loometoetust need loomeliidud võrdsetes osades. Erinevatest loomeliitudest ühele loovisikule makstava loometoetuse kogusumma ei tohi ületada käesoleva paragrahvi lõikes 5 sätestatud summat.
+(2) Vabakutselisele loovisikule, kes kuulub samal ajal mitmesse loomeliitu ja kelle pealt arvestatav toetus on käesoleva seaduse § 12 lõike 1¹ alusel jaotatud mitme loomeliidu vahel, maksavad loometoetust need loomeliidud võrdsetes osades. Kui loomeliidul on loometoetuseks eraldatud summa lõppenud, maksavad teised loomeliidud loovisikule käesoleva paragrahvi lõikes 5 sätestatud loometoetust võrdsetes osades. Erinevatest loomeliitudest ühele loovisikule makstava loometoetuse kogusumma ei tohi ületada käesoleva paragrahvi lõikes 5 sätestatud summat.
 
 (3) Loomeliit otsustab toetuse määramise kuni 45 tööpäeva jooksul taotluse esitamisest arvates.
 

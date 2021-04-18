@@ -26,6 +26,10 @@
 
 (6) Toetuse kasutamise kohta peab loomeliit eraldi arvestust. Eraldatud toetuse kasutamise aruanne esitatakse toetuslepingus sätestatud tähtajaks.
 
-(7) Valdkonna eest vastutaval ministril on õigus jätta reservi viis protsenti loomeliitudele riigieelarvest eraldatavast summast käesoleva seaduse § 19 lõigetes 4 ja 5 sätestatud kohustuse täitmiseks.
+(7) Valdkonna eest vastutaval ministril on õigus jätta reservi viis protsenti loomeliitudele riigieelarvest eraldatavast summast käesoleva seaduse § 19 lõigetes 2 ja 5 sätestatud kohustuse täitmiseks.
+
+(7¹) Käesoleva paragrahvi lõikes 7 nimetatud reservi võib erandjuhul suurendada riigieelarvest või Vabariigi Valitsuse selleks täiendavalt eraldatud summast juhul, kui käesoleva seaduse § 12 lõike 1 alusel eelarveaastaks eraldatud summast loometoetuste maksmiseks ei piisa.
+
+(7²) Käesoleva paragrahvi lõikes 7¹ nimetatud täiendavat summat kasutatakse lisaks käesoleva seaduse § 19 lõigetes 2 ja 5 sätestatud loometoetuse maksmisele ka loomeliitu kuuluvale vabakutselisele loovisikule loometoetuse maksmiseks juhul, kui loomeliidul on selleks raha lõppenud. Kui loomeliidul lõpeb loometoetuse maksmiseks eraldatud raha, eraldab Kultuuriministeerium loomeliidule sihtotstarbeliselt täiendavat toetust loomeliidu taotluse alusel.
 
 (8) Käesoleva paragrahvi lõikes 2 nimetatud taotluse ja lõikes 6 nimetatud aruande vormi kehtestab valdkonna eest vastutav minister käskkirjaga.
