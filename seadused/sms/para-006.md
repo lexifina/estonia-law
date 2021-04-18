@@ -52,9 +52,9 @@
 
 - 2) hooldab puudega last ja kellele valla- või linnavalitsus maksab toetust puudega lapse hooldamise eest ning kes ei tööta ega ole riikliku pensioni saaja ega osalise või puuduva töövõimega isik.
 
-(1²) Loomeliit maksab sotsiaalmaksu vabakutselise loovisiku eest, kellele loomeliit maksab loometoetust loovisikute ja loomeliitude seaduse §-de 18 ja 19 alusel.
+(1²) Loomeliit maksab sotsiaalmaksu vabakutselise loovisiku eest, kellele loomeliit maksab loometoetust loovisikute ja loomeliitude seaduse § 18 alusel. Kultuuriministeerium maksab sotsiaalmaksu vabakutselise loovisiku eest, kellele Kultuuriministeerium maksab loometoetust loovisikute ja loomeliitude seaduse § 19 alusel.
 
-(2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud käesoleva paragrahvi lõigetes 2¹, 2² ja 2⁴ nimetatud juhtudel.
+(2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud käesoleva paragrahvi lõigetes 2¹, 2², 2⁴ ja 2⁵ nimetatud juhtudel.
 
 (2¹) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud isiku eest makstav sotsiaalmaks arvutatakse perehüvitiste seaduse § 21 lõikes 3 nimetatud toetuse summalt. Kui käesoleva seaduse §-s 2¹ nimetatud kuumäär on suurem kui käesolevas lõikes nimetatud toetus, makstakse sotsiaalmaksu kuumääralt.
 
@@ -64,10 +64,12 @@
 
 (2⁴) Käesoleva paragrahvi lõike 1 punktis 14 nimetatud isiku eest makstav sotsiaalmaks arvutatakse igaks aastaks riigieelarvega kehtestatud doktoranditoetuse suuruselt.
 
+(2⁵) Kui loomeliit maksab loovisikule loometoetust loovisikute ja loomeliitude seaduse § 18 lõikes 2 sätetatud korras, arvutatakse sotsiaalmaks makstavalt loometoetuse summalt.
+
 (3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud isikule makstud käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tasu osalt, mis ületab käesoleva seaduse §-s 2¹ nimetatud kuumäära, maksab sotsiaalmaksu käesoleva paragrahvi lõike 1 punktis 5 nimetatud äriühing, mittetulundusühing, sihtasutus või füüsilisest isikust ettevõtja. Kui käesoleva paragrahvi lõike 1 punktis 5 nimetatud isik on töösuhtes mitme samas punktis nimetatud äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtjaga, maksab avalik-õiguslik juriidiline isik sotsiaalmaksu tööandja eest, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt. Kui isik ei ole esitanud maksuvaba tulu arvestamise avaldust ühelegi tööandjale, valib ta kirjaliku avaldusega ühe tööandja, kelle eest avalik-õiguslik juriidiline isik maksab sotsiaalmaksu.
 
 (3¹) Käesoleva paragrahvi lõike 1 punktis 6¹ nimetatud isiku eest makstakse sotsiaalmaksu alates 31. päevast tema töötuna arvele võtmisest arvates.
 
-(4) Käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud sotsiaalmaksu maksab asutus või avalik-õiguslik juriidiline isik, millele nähakse riigi-, valla või linna eelarves ette vastavad kulud. Käesoleva paragrahvi lõikes 1² nimetatud sotsiaalmaksu maksab loomeliit, kes maksab loometoetust loovisikute ja loomeliitude seaduse alusel. Sotsiaalmaksu maksmise korra kehtestab valdkonna eest vastutav minister.
+(4) Käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud sotsiaalmaksu maksab asutus või avalik-õiguslik juriidiline isik, millele nähakse riigi-, valla või linna eelarves ette vastavad kulud. Käesoleva paragrahvi lõikes 1² nimetatud sotsiaalmaksu maksab loomeliit või Kultuuriministeerium, kes maksab loometoetust loovisikute ja loomeliitude seaduse alusel. Sotsiaalmaksu maksmise korra kehtestab valdkonna eest vastutav minister.
 
 (5) Sotsiaalkindlustusamet kohaldab käesolevas paragrahvis sätestatud sotsiaalkaitsele sotsiaalseadustiku üldosa seaduse sätteid.
