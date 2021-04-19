@@ -18,7 +18,11 @@
 
 - 7) muu toimingu tegemiseks kohustava lahendi täitmine.
 
-(2) Kohtutäituri põhitasu käesoleva paragrahvi lõike 1 punktides 1–3 ja 7 nimetatud toimingu eest on 140 eurot ja kohtutäituri tasu ettemaks 92 eurot.
+(1¹) Kohtutäituri põhitasu käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud toimingu eest on 250 eurot ja kohtutäituri tasu ettemaks 92 eurot.
+
+(1²) Kohtutäituri põhitasu käesoleva paragrahvi lõike 1 punktis 3 nimetatud toimingu eest on 200 eurot ja kohtutäituri tasu ettemaks 92 eurot.
+
+(2) Kohtutäituri põhitasu käesoleva paragrahvi lõike 1 punktis 7 nimetatud toimingu eest on 140 eurot ja kohtutäituri tasu ettemaks 92 eurot.
 
 (3) Kaasomanikevahelise enampakkumise korral on kohtutäituri põhitasu 450 eurot. Tasu maksab parima pakkumise teinud kaasomanik.
 

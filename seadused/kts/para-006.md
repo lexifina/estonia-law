@@ -10,6 +10,8 @@
 
 - 4) seaduses ettenähtud juhtudel ja korras kohtu või haldusorgani taotlusel enampakkumise (edaspidi ametlik enampakkumine) läbiviimisel väljaspool täitemenetlust;
 
-- 5) välisriigist laekuva elatise vahendamisel perehüvitiste seaduse alusel.
+- 5) välisriigist laekuva elatise vahendamisel perehüvitiste seaduse alusel;
+
+- 6) võlgniku täitemenetlusliku profiili koostamisel.
 
 (2) Kohtutäitur võib keelduda ametitoimingu tegemisest ainult seaduses ettenähtud alustel ja korras.
