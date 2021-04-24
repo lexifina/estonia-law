@@ -16,6 +16,8 @@
 
 - 6) riigikontrolör või keskpanga nõukogu või juhatuse liige;
 
+- 6¹) õiguskantsler;
+
 - 7) suursaadik, saadik või asjur;
 
 - 8) kaitsejõudude kõrgem ohvitser;
