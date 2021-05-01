@@ -8,7 +8,7 @@
 
 - 3) viibida alasti, kui see oluliselt häirib teisel isikul koha sihipärast kasutamist. Kohaliku omavalitsuse üksusel on õigus määrata oma territooriumil kindlaks kohad, kus alasti viibimist ei loeta, sõltumata asjaoludest, teisi isikuid häirivaks;
 
-- 4) pakkuda isikut häirival viisil talle kaupa või teenust või häirival viisil kerjata;
+- 4) pakkuda isikut häirival viisil talle kaupa või teenust või häirival viisil kerjata või müüa kaupa või osutada teenust viisil, mis ülemäära häirib tegevuskoha läheduses viibivaid inimesi;
 
 - 5) tarbida alkoholi ühissõidukipeatuses, teeliikluses osalevas avalikus kasutuses olevas ühissõidukis, koolieelse lasteasutuse, lasteaia-algkooli, põhikooli, gümnaasiumi, kutseõppeasutuse, huvialakooli, noortelaagri, tervishoiuteenuse osutaja ning hoolekandeasutuse ehitises ja territooriumil või selle osas õppe- ja kasvatustegevuse või tervishoiuteenuse osutamise ajal, samuti lastele suunatud avalikul kogunemisel;
 
@@ -20,7 +20,7 @@
 
 (2) Avalikus kohas on alkoholi või toidugruppi mittekuuluva joovet tekitava aine tarbimine keelatud. Alkoholi tarbimine avalikus kohas on lubatud järgmistel juhtudel:
 
-- 1) alkoholiseaduse § 40 lõike 1 punktides 2, 3–6, 9 ja 10 nimetatud kohtades ning nende müügikoha hooajalisel laiendusel kaubandustegevuse seaduse § 14 lõike 2 tähenduses;
+- 1) alkoholiseaduse § 40 lõike 1 punktides 2, 3–6, 9 ja 10 nimetatud kohtades;
 
 - 2) avalikul üritusel või selle piiritletud alal, kus kohalik omavalitsus on lubanud alkoholi jaemüüki kohapeal tarbimiseks;
 
