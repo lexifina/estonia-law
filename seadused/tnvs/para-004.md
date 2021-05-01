@@ -6,7 +6,7 @@
 
 - 2) kõrvaldamine – mis tahes meede, mille eesmärk on turustusahelas oleva toote turul kättesaadavaks tegemise vältimine;
 
-- 3) levitaja – turustusahelas osalev isik, sealhulgas kaupleja kaubandustegevuse seaduse § 2 punkti 1 tähenduses, kes teeb toote turul kättesaadavaks, välja arvatud tootja või importija;
+- 3) levitaja – turustusahelas osalev isik, kes teeb toote turul kättesaadavaks, välja arvatud tootja või importija;
 
 - 3¹) pädev asutus – harmoneerimata valdkonnas tootele kehtestatud nõude täitmise üle riiklikku järelevalvet teostav asutus vastavalt oma valdkonnale;
 

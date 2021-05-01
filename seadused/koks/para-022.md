@@ -98,6 +98,8 @@
 
 - 36⁶) jäätmeliikide, millele kohaldatakse korraldatud jäätmevedu, vedamissageduse ja -aja, jäätmeveo piirkondade ja jäätmeveo teenustasu suuruse määramise korra kehtestamine;
 
+- 36⁷) avalikult kasutataval maa-alal kaubanduse korraldamise nõuete ja korra kehtestamine;
+
 - 37) muud seadusega volikogu ainupädevusse antud küsimused.
 
 (2) Õigusaktiga kohaliku omavalitsuse, kohaliku omavalitsuse üksuse või kohaliku omavalitsuse organi pädevusse antud küsimused otsustab omavalitsusüksuse nimel volikogu, kes võib nende küsimuste lahendamise volitada valla- või linnavalitsusele või volikogu poolt määratud osavalla või linnaosa esinduskogule, ametiasutusele, asutuse struktuuriüksusele või ametnikule.

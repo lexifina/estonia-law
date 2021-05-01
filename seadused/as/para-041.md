@@ -22,7 +22,7 @@
 
 - 4) lastele suunatud ürituse toimumise paigas selle ürituse toimumise ajal.
 
-(3) Alkohoolse joogi jaemüük kioskist või tänava- või turukaubanduse korras on keelatud. Nimetatud keelu järgimise tagamiseks on kioskis või tänava- või turukaubanduse müügikohas keelatud hoida või ladustada alkoholi, sõltumata selle alkoholi kuuluvusest või hoidmise või ladustamise eesmärgist.
+(3) Alkohoolse joogi jaemüük müügisaalita müügikohas on keelatud. Nimetatud keelu järgimise tagamiseks on müügisaalita müügikohas keelatud hoida või ladustada alkoholi, sõltumata selle alkoholi kuuluvusest või hoidmise või ladustamise eesmärgist.
 
 (4) Kui alkohoolse joogi jaemüügi korral on õigusaktiga kehtestatud kitsendused alkohoolse joogi sortimendi suhtes, on alkohoolse joogi müügikohas keelatud hoida või ladustada lubatud sortimendi hulka mittekuuluvat alkohoolset jooki, sõltumata selle alkohoolse joogi kuuluvusest või hoidmise või ladustamise eesmärgist.
 

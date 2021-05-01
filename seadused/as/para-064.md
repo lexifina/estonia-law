@@ -1,6 +1,6 @@
-# § 64. Alkoholi hoidmine või ladustamine kioskis või tänava- või turukaubanduse müügikohas
+# § 64. Alkoholi hoidmine või ladustamine müügisaalita müügikohas
 
-(1) Alkoholi hoidmise või ladustamise eest kioskis või tänava- või turukaubanduse müügikohas –
+(1) Alkoholi hoidmise või ladustamise eest müügisaalita müügikohas –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

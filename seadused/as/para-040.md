@@ -2,7 +2,7 @@
 
 (1) Alkohoolse joogi jaemüük on lubatud:
 
-- 1) kaupluses;
+- 1) müügisaaliga müügikohas, mis on jaekaubandusega tegeleva kaupleja valduses ning kus pakutakse ja müüakse kaupa (edaspidi kauplus);
 
 - 2) toitlustusettevõttes;
 
@@ -16,7 +16,7 @@
 
 - 6) reisirongi restoranvagunis;
 
-- 7) rändkaupluses;
+- 7) müügikohtadest moodustuval marsruudil liikuvas kauba jaemüügiks kohandatud sõidukis;
 
 - 8) avalikul üritusel;
 

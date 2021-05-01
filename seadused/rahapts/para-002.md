@@ -12,7 +12,7 @@
 
 - 4¹) isikud, kes vahendavad kinnisasja kasutustehinguid, kui tehinguga kokku lepitav kasutustasu on vähemalt 10 000 eurot kuus;
 
-- 5) kauplejad kaubandustegevuse seaduse tähenduses, kui neile tasutakse või nad tasuvad sularahas üle 10 000 euro või sellega võrdväärse summa muus vääringus, sõltumata sellest, kas rahaline kohustus täidetakse tehingus ühe maksena või mitme omavahel seotud maksena kuni üheaastase perioodi jooksul, kui seaduses ei ole sätestatud teisiti;
+- 5) kauplejad, kui neile tasutakse või nad tasuvad sularahas üle 10 000 euro või sellega võrdväärse summa muus vääringus, sõltumata sellest, kas rahaline kohustus täidetakse tehingus ühe maksena või mitme omavahel seotud maksena kuni üheaastase perioodi jooksul, kui seaduses ei ole sätestatud teisiti;
 
 - 6) isikud, kes tegelevad väärismetalli, väärismetalltoodete, välja arvatud tootmise, teaduse ja meditsiini vajadusteks kasutatavad väärismetallid ja väärismetalltooted, või vääriskivide kokkuostu või hulgimüügiga;
 
