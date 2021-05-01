@@ -8,7 +8,7 @@
 
 (4) Majandushaldusasutus võib ka omal algatusel oma pädevuse piires teostada Eestis teenust osutava teises lepinguriigis asutatud teenuseosutaja üle riiklikku järelevalvet, eelkõige kontrollida teenuste direktiivi artiklite 16 või 17 kohaste nõuete täitmist.
 
-(5) Teenuste direktiivi artikli 28 lõike 2 kohase koostööpunkti (edaspidi koostööpunkt) ja käesoleva paragrahvi lõikes 9 nimetatud määruse artikli 6 lõike 1 kohase siseturu infosüsteemi riikliku koordinaatori ülesandeid täidab Majandus- ja Kommunikatsiooniministeerium. Koostööpunkt aitab lepinguriikide pädevatel asutusel vajaduse korral määrata järelevalvet teostavat majandushaldusasutust ning edastab lepinguriikidelt saabunud järelevalve taotlused ja käesoleva seaduse § 73 lõike 5 kohased taotlused majandushaldusasutusele.
+(5) Teenuste direktiivi artikli 28 lõike 2 kohase koostööpunkti (edaspidi koostööpunkt) ja käesoleva paragrahvi lõikes 9 nimetatud määruse artikli 6 lõike 1 kohase siseturu infosüsteemi riikliku koordinaatori ülesandeid täidab Tarbijakaitse ja Tehnilise Järelevalve Amet. Koostööpunkt aitab lepinguriikide pädevatel asutusel vajaduse korral määrata järelevalvet teostavat majandushaldusasutust ning edastab lepinguriikidelt saabunud järelevalve taotlused ja käesoleva seaduse § 73 lõike 5 kohased taotlused majandushaldusasutusele.
 
 (6) Majandushaldusasutus võib esitada lepinguriigi pädevale asutusele või koostööpunktile taotluse järelevalve toestamiseks selles lepinguriigis asutatud teenuseosutaja üle, kui tal on kahtlus, et teenuseosutaja ei täida asutamiskoha lepinguriigi nõudeid.
 
