@@ -14,7 +14,7 @@
 
 - 2) müügiautomaadist;
 
-- 3) tänava- ja turukaubanduses kaubandustegevuse seaduse § 17 tähenduses;
+- 3) müügisaalita müügikohas, välja arvatud müügikohtadest moodustuval marsruudil liikuvas kauba jaemüügiks kohandatud sõidukis ja kioskis, mis on kaupleja müügisaalita tegevuskoht eraldiseisva ehitisena või ehitise osana;
 
 - 4) apteegis;
 
@@ -40,7 +40,7 @@
 
 - 3) reisisadama ja lennujaama kinnisel territooriumil tegutsevas jaekaubanduse müügikohas;
 
-- 4) tubakatoote või tubakatootega seonduva toote jaekaubanduse müügikohas antav kaubanduslik teave kaubandustegevuse seaduse § 10 tähenduses sõnalisel kujul tubakatoote või tubakatootega seonduva toote nime ja kaubamärgi ning hinna kohta.
+- 4) tubakatoote või tubakatootega seonduva toote nimi ja kaubamärk ning hind sõnalisel kujul.
 
 (4) Keelatud on müügiks pakkuda ja müüa tubakatoodet ning tubakatootega seonduvat toodet, mis on muu tootega ühtsesse müügipakendisse pakendatud.
 
