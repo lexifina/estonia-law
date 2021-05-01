@@ -1,6 +1,6 @@
 # § 23. Ettevõtja kaasaaitamiskohustus
 
-(1) Ettevõtja, kes teostab tubakatoote jaemüüki kaupluses, rändkaupluses, kioskis või avaliku ürituse müügikohas, peab:
+(1) Jaemüügikohas, välja arvatud toitlustusettevõttes, tubakatoodete müüki teostav ettevõtja peab:
 
 - 1) võtma tubakatoote tarbimise leviku vähendamise ideed edendava riigi- või kohaliku omavalitsuse asutuse, mittetulundusühingu või sihtasutuse esindajalt vastu Sotsiaalministeeriumiga kooskõlastatud trükised, mis on ette nähtud tasuta levitamiseks tubakatoote tarbimise leviku vähendamise eesmärgil;
 

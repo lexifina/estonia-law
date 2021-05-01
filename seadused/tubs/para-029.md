@@ -10,11 +10,11 @@
 
 - 4) ettevõtte tootmis- ja laoruumis;
 
-- 5) kaupluse ja rändkaupluse müügisaalis;
+- 5) müügikoha müügisaalis;
 
 - 6) toitlustusettevõttes, välja arvatud käesoleva seaduse § 31 lõikes 1 sätestatud ruumis;
 
-- 7) ettevõttes, kus pakutakse kaubandustegevuse seaduse § 3 lõike 2 punktis 4 nimetatud teenuseid või muid teenuseid, klientidele avatud ruumis (välja arvatud majutusettevõttes);
+- 7) ettevõttes, kus pakutakse ja osutatakse kliendile teenust, välja arvatud majutusettevõttes;
 
 - 8) sportimiseks ettenähtud ruumis;
 
