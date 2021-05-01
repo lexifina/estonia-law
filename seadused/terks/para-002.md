@@ -20,7 +20,9 @@
 
 - 7) annab nõu ravikindlustusega seonduvates küsimustes;
 
-- 8) annab nõu tervishoiuteenuste korraldamise seaduses ning muude õigusaktidega seonduvates küsimustes.
+- 8) annab nõu tervishoiuteenuste korraldamise seaduses ning muude õigusaktidega seonduvates küsimustes;
+
+- 9) osaleb tervishoiuteenuste osutamise kvaliteeti, kättesaadavust ja efektiivsust arendavates tegevustes ja projektides ning tervisesüsteemi ja tervise infosüsteemi arendustegevuses ja haldamises koostöös Sotsiaalministeeriumiga.
 
 (2¹) Seadusega pandud ülesannete täitmiseks kasutab haigekassa Eesti rahvastikuregistri andmeid.
 

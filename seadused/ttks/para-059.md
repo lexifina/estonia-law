@@ -2,13 +2,17 @@
 
 (1) Hädaolukorraks valmistumiseks kehtestab valdkonna eest vastutav minister valmisoleku tasemed ja nende sisu hädaolukorra ohu korral ja hädaolukorra ajal.
 
-(2) Hädaolukorraks valmistumisel ja hädaolukorra ohu korral Terviseamet:
+(2) Hädaolukorraks valmistumisel, hädaolukorra ohu korral ja hädaolukorra lahendamisel Terviseamet:
 
-- 1) annab tervishoiuteenuse osutajatele täpseid ülesandeid hädaolukorraks valmistumiseks;
+- 1) määrab kindlaks tervishoiuteenuse osutajate ülesanded hädaolukorraks valmistumisel ning ülesannete jaotuse hädaolukorra ohu korral ja hädaolukorra ajal;
 
-- 2) koostab ja esitab Sotsiaalministeeriumile kord aastas käesoleva seaduse § 17 lõikes 1¹ ja § 22 lõikes 4¹ nimetatud tervishoiuteenuse osutajate kriisireguleerimise võimekuse hindamiseks ülevaate hädaolukorra lahendamiseks kasutusele võetavatest ja vajalikest ressurssidest ning küsib selleks vajalikke andmeid tervishoiuteenuse osutajatelt;
+- 2) koostab ja esitab Sotsiaalministeeriumile üks kord aastas käesoleva seaduse § 17 lõikes 1¹ ja § 22 lõikes 4¹ nimetatud tervishoiuteenuse osutajate kriisireguleerimise võimekuse hindamiseks ülevaate hädaolukorra lahendamiseks kasutusele võetavatest ja vajalikest ressurssidest ning küsib selleks vajalikke andmeid tervishoiuteenuse osutajatelt;
 
-- 3) annab tervishoiuteenuse osutajatele hädaolukorra ohu korral haldusakte tervishoiuteenuste osutamise ajutiseks ümberkorraldamiseks, lähtudes käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemetest.
+- 3) annab tervishoiuteenuse osutajatele haldusakte, lähtudes käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemetest ja arvestades lõike 4 alusel kehtestatud haldusakte;
+
+- 4) annab haldusakte vastavalt käesoleva paragrahvi lõikele 6;
+
+- 5) otsustab tervishoiuteenuse osutaja tegevusvaru ümberjagamise.
 
 (3) Hädaolukorraks valmistumisel ja hädaolukorra ohu korral kiirabibrigaadi pidaja ja haiglavõrgu haigla pidaja:
 
@@ -28,17 +32,11 @@
 
 (6) Terviseametil on õigus anda tervishoiualase hädaolukorra lahendamiseks haldusakte tervishoiuteenuse osutajatele ja teistele eraõiguslikele juriidilistele isikutele nende tegevuse ajutiseks ümberkorraldamiseks ning piiramiseks, kui see on vältimatult vajalik.
 
-(7) Hädaolukorra lahendamisel Terviseamet:
-
-- 1) annab haldusakte tervishoiuteenuse osutajale, lähtudes käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemetest ja arvestades lõike 4 alusel kehtestatud haldusakte;
-
-- 2) annab haldusakte vastavalt käesoleva paragrahvi lõikele 6;
-
-- 3) otsustab tervishoiuteenuse osutaja tegevusvaru ümberjagamise.
+(7) [Kehtetu]
 
 (8) Hädaolukorra lahendamisel kiirabibrigaadi pidaja ja haiglavõrgu haigla pidaja:
 
-- 1) osutavad tervishoiuteenust, lähtudes käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemetest ja käesoleva paragrahvi lõike 4 alusel kehtestatud haldusaktidest, Terviseameti ja hädaolukorra meditsiinijuhi haldusaktidest ning käesoleva seaduse ja hädaolukorra seaduse alusel koostatud plaanidest;
+- 1) osutavad tervishoiuteenust, lähtudes käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemetest ja käesoleva paragrahvi lõike 4 alusel kehtestatud haldusaktidest, Terviseameti haldusaktidest ning käesoleva seaduse ja hädaolukorra seaduse alusel koostatud plaanidest;
 
 - 2) teavitavad hädaolukorra meditsiinijuhti või Terviseametit täiendava personali ning täiendavate meditsiiniseadmete ja ravimite vajadusest;
 
@@ -50,7 +48,7 @@
 
 (9) Hädaolukorra ohu korral ja hädaolukorra lahendamisel üldarstiabi osutaja:
 
-- 1) korraldab üldarstiabi osutamise ümber käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemete ja käesoleva paragrahvi lõike 4 alusel kehtestatud haldusaktide kohaselt või Terviseameti ja hädaolukorra meditsiinijuhi haldusaktide kohaselt;
+- 1) korraldab üldarstiabi osutamise ümber käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemete ja käesoleva paragrahvi lõike 4 alusel kehtestatud haldusaktide kohaselt või Terviseameti haldusaktide kohaselt;
 
 - 2) teavitab õigeaegselt oma patsiente tervishoiuteenuste osutamise ümberkorraldusest;
 

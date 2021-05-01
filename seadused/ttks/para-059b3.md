@@ -28,7 +28,7 @@
 
 (4) Patsiendi väljendatud tahte alusel on tervishoiuteenuse osutajal kohustus kohe keelata juurdepääs tervise infosüsteemis olevatele patsiendi isikuandmetele.
 
-(5) Riikliku ekspertiisiasutuse kohtuarsti eksperdil on juurdepääs tervise infosüsteemis olevatele isikuandmetele isiku ja surnu kohtuarstliku ekspertiisi tegemiseks.
+(5) Riikliku ekspertiisiasutuse kohtuarsti eksperdil ja riiklikult tunnustatud või riikliku ekspertiisiasutuse või tema lepingupartneri kohtupsühhiaatria eksperdil on juurdepääs tervise infosüsteemis olevatele isikuandmetele isiku ja surnu kohtuarstliku ekspertiisi ning kohtupsühhiaatria ekspertiisi tegemiseks.
 
 (5¹) [Kehtetu]
 
@@ -36,6 +36,6 @@
 
 (6) Muudel isikutel on juurdepääs tervise infosüsteemis olevatele isikuandmetele, kui see õigus tuleneb seadusest.
 
-(7) Lisaks käesoleva paragrahvi lõikes 6 sätestatule väljastatakse isikuandmeid üksnes andmesubjekti enda nõusolekul, ilma andmesubjekti nõusolekuta teadus- ja ajaloouuringu ning riikliku statistika vajadusteks või süüteo- või kohtumenetluses tõe väljaselgitamiseks.
+(7) Lisaks käesoleva paragrahvi lõikes 6 sätestatule väljastatakse isikuandmeid üksnes andmesubjekti enda nõusolekul, ilma andmesubjekti nõusolekuta teadus- ja ajaloouuringu ning riikliku statistika vajadusteks või süüteo- või kohtumenetluses tõe väljaselgitamiseks, Terviseametile ja Andmekaitse Inspektsioonile nende ülesannete täitmise tagamiseks ning muul juhul, kui tervise infosüsteemist andmete väljastamine või edastamine on seaduses sätestatud.
 
 (8) Käesoleva paragrahvi lõikes 7 sätestatu, välja arvatud andmesubjekti nõusoleku alusel isikuandmete väljastamine, kehtib ka surnud andmesubjekti isikuandmete väljastamise kohta.

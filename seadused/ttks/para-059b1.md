@@ -2,11 +2,11 @@
 
 (1) Tervise infosüsteemis töödeldakse tervishoiuvaldkonnaga seotud andmeid tervishoiuteenuse osutamise lepingu sõlmimiseks ja täitmiseks, tervishoiuteenuste kvaliteedi ja patsiendi õiguste tagamiseks ning rahva tervise kaitseks, sealhulgas terviseseisundit kajastavate registrite pidamiseks, tervisestatistika tegemiseks ja tervishoiu juhtimiseks.
 
-(2) Tervise infosüsteemi vastutav töötleja on Sotsiaalministeerium.
+(2) Tervise infosüsteemi kaasvastutavad töötlejad on Sotsiaalministeerium ja Eesti Haigekassa.
 
 (3) Tervise infosüsteemi asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega, milles sätestatakse:
 
-- 1) infosüsteemi volitatud töötleja, kui volitatud töötleja on määratud, ning töötlejate ülesanded;
+- 1) infosüsteemi kaasvastutavate töötlejate ning volitatud töötleja ülesanded;
 
 - 2) infosüsteemi kogutavate andmete koosseis ja edastamise kord;
 
@@ -28,7 +28,7 @@
 
 - 2) patsiendi muud andmed – töökoha, õppeasutuse, perearsti ja ravikindlustuse andmed ning tahteavalduse, eestkostja või esindaja andmed;
 
-- 3) patsienti puudutavad meditsiinilised andmed – raviprotsessi ja terviseseisundit kirjeldavad andmed;
+- 3) patsienti puudutavad meditsiinilised andmed – raviprotsessi ja terviseseisundit kirjeldavad andmed ning kutsed;
 
 - 4) dokumendi koostaja andmed – nimi, registreerimistõendi number, tegevusluba, eriala ja kontaktandmed;
 
@@ -38,11 +38,13 @@
 
 (5) Tervise infosüsteemis säilitatakse andmeid nende infosüsteemi vastuvõtmisest alates tähtajatult, arvestades järgmisi erisusi:
 
-- 1) kiirabikaardi ning ravijärjekorra ja digiregistratuuriga seotud andmeid viis aastat;
+- 1) kiirabikaardi ning ravijärjekorra ja digiregistratuuriga seotud andmeid ja kutseid viis aastat;
 
 - 2) meditsiinilisi ülesvõtteid 30 aastat, välja arvatud hambaraviga seotud ülesvõtted, mida säilitatakse 15 aastat;
 
 - 3) surmateatise ja surma põhjuse teatise andmeid kümme aastat;
+
+- 3¹) vastavustõendeid kaks aastat, kui infosüsteemi põhimääruses ei ole sätestatud lühemat tähtaega;
 
 - 4) logisid vastavalt infosüsteemi põhimääruses sätestatule.
 
