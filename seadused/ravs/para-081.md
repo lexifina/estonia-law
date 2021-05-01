@@ -16,13 +16,15 @@
 
 - 1) andmekogusse kogutavate andmete koosseis ja andmekogusse kandmise kord;
 
+- 1¹) andmekogu volitatud töötleja, kui volitatud töötleja on määratud, ning töötlejate ülesanded;
+
 - 2) andmetele juurdepääsu ja andmete väljastamise kord;
 
 - 3) andmeandjate loetelu ning nendelt saadavad andmed;
 
 - 4) muud korraldusküsimused.
 
-(3) Retseptikeskuse vastutav töötleja on Eesti Haigekassa. Vastutava töötleja ülesannete edasi volitamine ning volitatud töötleja nimetamine ei ole lubatud.
+(3) Retseptikeskuse vastutav töötleja on Eesti Haigekassa.
 
 (4) Retseptikeskusesse andmete esitajad on:
 

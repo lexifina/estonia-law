@@ -1,6 +1,6 @@
 # § 12². Tööandja makstav haigushüvitis
 
-(1) Tööandja maksab töötajale hüvitist haigestumise või vigastuse teise kuni viienda kalendripäeva eest 70% töölepingu seaduse § 29 lõikes 8 sätestatud korras arvutatud töötaja keskmisest töötasust (edaspidi haigushüvitis).
+(1) Tööandja maksab töötajale hüvitist haiguse, vigastuse või karantiini korral teise kuni viienda kalendripäeva eest 70% töölepingu seaduse § 29 lõikes 8 sätestatud korras arvutatud töötaja keskmisest töötasust (edaspidi haigushüvitis).
 
 (2) Tööandja ei maksa haigushüvitist:
 
