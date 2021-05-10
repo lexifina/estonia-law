@@ -18,6 +18,10 @@
 
 (2¹) Kui kohustatud isik loob ärisuhte kliendiga, kelle tegelike kasusaajate info tuleb Euroopa Liidu liikmesriigi seaduse kohaselt sellele riigile esitada või seal registreerida, peab ta käesoleva paragrahvi lõike 1 punkti 3 rakendamisel saama asjakohase registreerimistõendi või registri väljavõtte.
 
+(2²) Kui kohustatud isikule saavad käesoleva paragrahvi lõike 1 punkti 3 rakendamisel teatavaks andmed, mis erinevad käesoleva seaduse § 78 kohaselt avaldatutest, annab kohustatud isik erinevusest mõistliku aja jooksul teada äriregistri pidajale, välja arvatud § 49 lõikes 1 nimetatud juhul. Käesoleva lõike kohaselt esitatavale teatele lisatakse andmed või dokumendid, millest erinevus nähtub.
+
+(2³) Käesoleva paragrahvi lõikes 2² nimetatud kohustust ei ole kliendi majandusaasta aruande auditit või ülevaatust teostaval audiitoril, kui klient kõrvaldab erinevuse auditi arvamuse või ülevaatuse kokkuvõtte allkirjastamise ajaks.
+
 (3) Ärisuhte väliselt juhuti tehtava tehingu puhul kogub kohustatud isik käesoleva paragrahvi lõike 1 punkti 4 rakendamise asemel teavet tehingus kasutatud vara päritolu kohta.
 
 (4) Kohustatud isik kogub teavet kliendi rikkuse päritolu kohta, kui see on asjakohane.
