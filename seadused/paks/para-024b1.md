@@ -1,15 +1,25 @@
-# § 24¹. Pakendiregistrisse esitatavate andmete audiitorkontroll
+# § 24¹. Pakendiettevõtja ja taaskasutusorganisatsiooni finantsjuhtimise ning pakendiregistrisse esitatavate andmete audiitorkontroll
 
-(1) Pakendiregistrisse esitatavate andmete audiitorkontrolli (edaspidi audiitorkontroll) eesmärk on anda hinnang kalendriaasta jooksul pakendiregistrisse esitatud andmete õigsuse kohta.
+(1) Pakendiettevõtja ja taaskasutusorganisatsiooni finantsjuhtimise ning pakendiregistrisse esitatavate andmete audiitorkontrolli (edaspidi audiitorkontroll) eesmärk on anda hinnang:
 
-(2) Pakendiregistrisse esitatavaid andmeid kontrollib vandeaudiitor audiitortegevuse seaduse tähenduses vastavuses audiitortegevusele kehtestatud nõuetele käesoleva paragrahvi lõikes 1 märgitud ulatuses.
+- 1) käesoleva seaduse § 12¹ lõikes 1 sätestatud kohustuste rahastamiseks piisavate rahaliste vahendite olemasolu kohta;
 
-(3) Pakendiettevõtja, kes käesoleva seaduse §-st 24 tulenevalt esitab andmed pakendiregistrisse ning laseb turule pakendatud kaupa pakendimassiga rohkem kui viis tonni aastas, ja taaskasutusorganisatsioon korraldavad pakendiregistrisse esitatavate andmete kontrollimise piiratud kindlustandva töövõtuna audiitortegevuse seaduse tähenduses.
+- 2) käesoleva seaduse § 17⁴ lõike 1 punkti 4² kohaselt pakendiettevõtjale jäätmekäitluse teenustasu arvutamise nõuete täitmise kohta;
 
-(4) Pakendiettevõtja, kes käesoleva seaduse §-st 24 tulenevalt esitab andmed pakendiregistrisse ning laseb turule pakendatud kaupa pakendimassiga viis tonni või vähem aastas, on vabastatud pakendiregistrisse esitatavate andmete audiitorkontrollist.
+- 3) pakendiregistrisse esitatud andmete õigsuse kohta;
 
-(5) Pakendiettevõtja, kes laseb turule pakendatud kaupa ja on oma kohustused vastavalt käesoleva seaduse § 16 lõikele 2 üle andnud taaskasutusorganisatsioonile, korraldab pakendiregistrisse esitatavate andmete kontrollimise piiratud kindlustandva töövõtuna. Sõltumatu vandeaudiitori kindlustandva töövõtu aruanne esitatakse taaskasutusorganisatsioonile.
+- 4) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1013/2006 kohaselt jäätmesaadetise kohta kogutud andmete õigsuse kohta.
+
+(2) Audiitorkontrolli teostab vandeaudiitor audiitortegevuse seaduse tähenduses käesoleva paragrahvi lõikes 1 märgitud ulatuses.
+
+(3) Pakendiettevõtja, kes laseb turule pakendatud kaupa pakendimassiga rohkem kui kakskümmend tonni aastas, ja taaskasutusorganisatsioon korraldavad audiitorkontrolli piiratud kindlustandva töövõtuna audiitortegevuse seaduse tähenduses.
+
+(3¹) Pakendiettevõtja, kelle audiitorkontrolli aruande kokkuvõte esitatakse modifitseerimata, on vabastatud kolmel järgneval kalendriaastal audiitorkontrolli korraldamisest.
+
+(4) [Kehtetu]
+
+(5) Pakendiettevõtja esitab sõltumatu vandeaudiitori kindlustandva töövõtu kokkuvõtte pakendiregistrile. Kui pakendiettevõtja on kohustused üle andnud taaskasutusorganisatsioonile, siis edastab pakendiettevõtja sõltumatu vandeaudiitori kindlustandva töövõtu kokkuvõtte taaskasutusorganisatsioonile, kes esitab selle pakendiregistrile.
 
 (6) Taaskasutusorganisatsiooni pakendiregistrisse esitatavate andmete kontrollimisel võetakse arvesse kohustused üle andnud pakendiettevõtja vandeaudiitori kokkuvõtet.
 
-(7) Sõltumatu vandeaudiitori kokkuvõte peab olema väljastatud enne eelmise kalendriaasta andmete pakendiregistrisse esitamise tähtaega.
+(7) [Kehtetu]

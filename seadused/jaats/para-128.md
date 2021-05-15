@@ -6,7 +6,7 @@
 
 (3) [Kehtetu]
 
-(4) Kui saastajat ei ole kindlaks tehtud ühe aasta jooksul jäätmete keskkonda viimise asjas süüteomenetluse alustamisest arvates, samuti juhul, kui jäätmete ja saastuse likvideerimisega ei ole võimalik keskkonnakaitselistest kaalutlustest lähtuvalt viivitada, korraldab jäätmete käitlemise ja saastuse likvideerimise keskkonnajärelevalve asutuse või kohaliku omavalitsuse üksuse või kohaliku omavalitsuse asutuse ettekirjutuse alusel maa omanik, kellele kuuluval maal jäätmed või saastus asub.
+(4) Kui süüteo- või haldusmenetluses on selgunud, et saastajat ei ole võimalik kindlaks teha, samuti juhul, kui jäätmete ja saastuse likvideerimisega ei ole võimalik keskkonnakaitselistest kaalutlustest lähtuvalt viivitada, korraldab jäätmete käitlemise ja saastuse likvideerimise keskkonnajärelevalve asutuse või kohaliku omavalitsuse üksuse või kohaliku omavalitsuse asutuse ettekirjutuse alusel maa omanik, kellele kuuluval maal jäätmed või saastus on.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud juhul on maareformi seaduse § 31 lõikes 2 nimetatud maa suhtes enne selle kooskõlas maareformi seadusega riigi omandisse jätmist, munitsipaalomandisse andmist, tagastamist või erastamist jäätmete käitlemise ja saastuse likvideerimise korraldamise kohustus Keskkonnaametil.
 

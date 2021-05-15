@@ -38,12 +38,26 @@
 
 - 1) kõigile vastavat liiki probleemtoodete tootjatele juurdepääsu tootjate ühenduse teenustele;
 
-- 2) kohustused lepinguga üle andnud või tootjate ühendusega liitunud tootjalt tasu kogumise võrdsetel tingimustel ja teenuste pakkumise neile, lähtudes üksnes nende turuosast seda tüüpi probleemtoodete turul;
+- 2) kohustused üle andnud tootjate võrdse kohtlemise;
 
-- 3) jäätmete käitlemisega seotud teenuse ostmise konkurentsi alusel;
+- 3) jäätmete käitlemisega seotud teenuse ostmise konkurentsi alusel ja teenuse pakkuja valimise korra avalikustamise tootjate ühenduse veebilehel;
 
-- 4) jäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavuse Keskkonnaministeeriumile ja järelevalve õigust omavale isikule.
+- 4) jäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavuse Keskkonnaministeeriumile ja järelevalve õigust omavale isikule;
 
-(4¹) Tootjate ühendus peab tagama, et tootja nõudmisel on tootjale jäätmekäitluse tasu arvutamisel arvesse võetud toodete keskmist eluiga ning kui palju on tootja toote valmistamisel arvestanud käesoleva seaduse § 21 lõigetes 1 ja 2 ning § 24 lõigetes 1 ja 3 sätestatud nõudeid.
+- 5) oma veebilehel tootjate poolt tehtud sissemaksete suuruse avalikustamise turule lastud probleemtootemassi tonni kohta;
+
+- 6) probleemtoodetest tekkinud jäätmete taaskasutamise korraldamise kolme aasta jooksul alates nende kogumisest ja taaskasutuse sihtarvude täitmise.
+
+(4¹) Tootjale jäätmekäitluse teenustasu arvutamisel võetakse arvesse:
+
+- 1) toote vastupidavust;
+
+- 2) parandatavust;
+
+- 3) korduskasutatavust;
+
+- 4) ringlussevõetavust;
+
+- 5) ohtlike ainete olemasolu, lähtudes seejuures toote olelusringil põhinevast käsitlusviisist ja sellest, kui palju on tootja toote valmistamisel arvestanud käesoleva seaduse § 21 lõigetes 1 ja 2 ning § 24 lõigetes 1 ja 3 sätestatud nõudeid.
 
 (5) Turustaja käesoleva seaduse tähenduses on tarneahelas osalev füüsiline või juriidiline isik, kes teeb probleemtoote turul kättesaadavaks. Turustaja võib olla samal ajal ka tootja käesoleva paragrahvi lõigete 1¹–1⁷ tähenduses.

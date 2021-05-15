@@ -13,3 +13,5 @@
 (5) Kui jäätmevaldaja annab jäätmed üle jäätmete käitluseks selleks õigust mitteomavale isikule, vastutab jäätmete käitluse eest jäätmevaldaja.
 
 (6) Jäätmete vedamisel ei lähe vastutus jäätmete käitlemise eest üle jäätmevedajale, kui ta ei ole jäätmevaldaja.
+
+(7) Jäätmeid võib ladustada enne taaskasutamist kuni kolm aastat ja enne kõrvaldamist ühe aasta.

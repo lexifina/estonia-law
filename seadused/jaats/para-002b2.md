@@ -1,6 +1,6 @@
 # § 2². Kõrvalsaadus
 
-(1) Asja, mis on saadud sellise tootmisprotsessi tulemusena, mille esmane eesmärk ei olnud selle asja tootmine, võib pidada kõrvalsaaduseks, mitte aga jäätmeteks, juhul kui on täidetud järgmised tingimused:
+(1) Asja, mis on saadud sellise tootmisprotsessi tulemusena, mille esmane eesmärk ei olnud selle asja tootmine, ei peeta jäätmeteks, vaid asi loetakse kõrvalsaaduseks, kui on üheaegselt täidetud järgmised tingimused:
 
 - 1) asja edasine kasutamine on kindel;
 
@@ -10,4 +10,4 @@
 
 - 4) asi vastab selle konkreetsel kasutamisel toote-, keskkonna- ja tervisekaitsenõuetele ning asja kasutamine ei avalda negatiivset mõju keskkonnale ega inimese tervisele.
 
-(2) Valdkonna eest vastutaval ministril on õigus kehtestada määrusi käesoleva paragrahvi lõikes 1 nimetatud tingimuste täpsustamiseks seoses tootmisprotsessis tekkinud konkreetsete asjade määratlemisega kõrvalsaadustena.
+(2) Kui Euroopa Parlamendi ja nõukogu direktiivi 2008/98/EÜ artikli 5 lõike 2 alusel ei ole seoses tootmisprotsessis tekkinud teatava asja määratlemisega kõrvalsaadusena kehtestatud üksikasjalikke kriteeriume, mis tagavad käesoleva paragrahvi lõikes 1 nimetatud tingimuste ühetaolise kohaldamise, võib valdkonna eest vastutav minister kehtestada määrusega kriteeriumid käesoleva paragrahvi lõikes 1 nimetatud tingimuste täpsustamiseks teatavate asjade kõrvalsaadusena määratlemise kohta.

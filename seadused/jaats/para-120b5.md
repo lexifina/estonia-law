@@ -1,9 +1,9 @@
-# § 120⁵. Rahvusvaheliselt kontrollitavate jäätmete vedu üle riigipiiri asjakohase loata ja teatiseta ning loa nõudeid rikkudes
+# § 120⁵. Jäätmete riikidevahelise veo nõuete rikkumine
 
-(1) Ohtlike ja muude rahvusvaheliselt kontrollitavate jäätmete üle riigipiiri veo eest asjakohase loata, teatiseta või loa nõudeid rikkudes –
+(1) Jäätmete riikidevahelise veo nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
 (2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 
-karistatakse rahatrahviga kuni 32 000 eurot.
+karistatakse rahatrahviga kuni 400 000 eurot.

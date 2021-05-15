@@ -2,9 +2,9 @@
 
 (1) Tegevusloa saamiseks peab isik:
 
-- 1) suutma üleriigiliselt täita käesoleva seaduse § 16 lõikes 1, § 20 lõikes 2 ja §-s 36 sätestatud kohustusi;
+- 1) suutma üleriigiliselt täita käesoleva seaduse § 12¹ lõikes 1, § 20 lõikes 2 ja §-s 36 sätestatud kohustusi;
 
-- 2) omama tegevuskava käesoleva seaduse § 16 lõikes 1 ja §-s 24 sätestatud pakendiettevõtjate kohustuste täitmise kohta;
+- 2) omama tegevuskava käesoleva seaduse § 12¹ lõikes 1 ja §-s 24 sätestatud pakendiettevõtjate kohustuste täitmise kohta;
 
 - 3) suutma täita käesoleva seaduse § 17¹ lõikes 1 ja §-s 17⁴ sätestatud kohustusi.
 
@@ -18,7 +18,7 @@
 
 - 4) strateegia, kuidas kaasatakse teisi pakendiettevõtjaid taaskasutusorganisatsiooni;
 
-- 5) taaskasutusorganisatsiooni ja pakendiettevõtja vahel sõlmitava lepingu näidis, kusjuures leping peab sisaldama pakendiettevõtja käesoleva seaduse § 16 lõikes 1 sätestatud kohustuste taaskasutusorganisatsioonile üleandmise tagamist, kohustuste täitmise tagamist taaskasutusorganisatsiooni poolt ja kulude hüvitamist, sealhulgas märget, kuidas arvutatakse pakendiettevõtja makstavat tasu;
+- 5) taaskasutusorganisatsiooni ja pakendiettevõtja vahel sõlmitava lepingu näidis, kusjuures leping peab sisaldama pakendiettevõtja käesoleva seaduse § 12¹ lõikes 1 sätestatud kohustuste taaskasutusorganisatsioonile üleandmise tagamist, kohustuste täitmise tagamist taaskasutusorganisatsiooni poolt ja kulude hüvitamist, sealhulgas märget, kuidas arvutatakse pakendiettevõtja makstavat tasu;
 
 - 6) meediaplaan lõppkasutaja ja tarbija teavitamiseks pakendi ja pakendijäätmete tagastamise võimalustest ning kogumis- ja taaskasutussüsteemist.
 

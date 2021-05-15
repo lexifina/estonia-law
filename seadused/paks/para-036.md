@@ -14,6 +14,10 @@
 
 - 2) pakendijäätmete kogumassist ringlussevõetuna vähemalt 55 ja mitte rohkem kui 80 protsenti kalendriaastas.
 
+(2¹) Hiljemalt 2025. aasta 31. detsembriks tuleb pakendijäätmete kogumassist vähemalt 65 protsenti ringlusse võtta.
+
+(2²) Hiljemalt 2030. aasta 31. detsembriks tuleb pakendijäätmete kogumassist vähemalt 70 protsenti ringlusse võtta.
+
 (3) Et tagada käesoleva paragrahvi lõikes 2 kehtestatud taaskasutamise sihtarvude täitmine, peab pakendiettevõtja alates 2009. aasta 1. jaanuarist taaskasutama pakendimaterjali liike kalendriaastas vähemalt järgmises ulatuses:
 
 - 1) 70 protsenti klaasijäätmete kogumassist ringlussevõetuna;
@@ -26,4 +30,32 @@
 
 - 5) 45 protsenti puidujäätmete kogumassist, kusjuures 20 protsenti kogumassist ringlussevõetuna.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetamata muu pakendimaterjal tuleb taaskasutada võimalikult suures koguses vastavalt olemasolevatele tehnilistele võimalustele ja majanduslikule põhjendatusele.
+(3¹) Et tagada käesoleva paragrahvi lõikes 2¹ kehtestatud sihtarvu täitmine, peab pakendiettevõtja hiljemalt 2025. aasta 31. detsembriks ringlusse võtma eri liiki pakendimaterjale kalendriaastas vähemalt järgmises ulatuses:
+
+- 1) plast – 50 protsenti;
+
+- 2) puit – 25 protsenti;
+
+- 3) mustmetall – 70 protsenti;
+
+- 4) alumiinium – 50 protsenti;
+
+- 5) klaas – 70 protsenti;
+
+- 6) paber ja kartong – 75 protsenti.
+
+(3²) Et tagada käesoleva paragrahvi lõikes 2² kehtestatud sihtarvu täitmine, peab pakendiettevõtja hiljemalt 2030. aasta 31. detsembriks ringlusse võtma eri liiki pakendimaterjale kalendriaastas vähemalt järgmises ulatuses:
+
+- 1) plast – 55 protsenti;
+
+- 2) puit – 30 protsenti;
+
+- 3) mustmetall – 80 protsenti;
+
+- 4) alumiinium – 60 protsenti;
+
+- 5) klaas – 75 protsenti;
+
+- 6) paber ja kartong – 85 protsenti.
+
+(4) Käesoleva paragrahvi lõigetes 3–3² nimetamata muu pakendimaterjal tuleb taaskasutada võimalikult suures koguses vastavalt olemasolevatele tehnilistele võimalustele ja majanduslikule põhjendatusele.

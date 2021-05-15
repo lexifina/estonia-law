@@ -20,4 +20,4 @@
 
 - 5) metalli- ja pliiakujäätmete ladustajal;
 
-- 6) isikul, kellel on Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1221/2009 organisatsioonide vabatahtliku osalemise kohta ühenduse keskkonnajuhtimis- ja -auditeerimissüsteemis (EMAS) ning millega tunnistatakse kehtetuks määrus (EÜ) nr 761/2001 ning komisjoni otsused 2001/681/EÜ ja 2006/193/EÜ (ELT L 342, 22.12.2009, lk 1–45) sätestatud nõuetele vastav keskkonnajuhtimis- ja keskkonnaauditeerimissüsteem.
+- 6) isikul, kellel on Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1221/2009 sätestatud nõuetele vastav keskkonnajuhtimis- ja -auditeerimissüsteem.

@@ -16,7 +16,9 @@
 
 - 3) metallpakend.
 
-(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud õlut ja vähese etanoolisisaldusega alkohoolset jooki mõistetakse alkoholiseaduse tähenduses, siidrit ja perryt alkoholiseaduse § 4 lõike 2 alusel kehtestatud nõuete tähenduses ning karastusjooki pakendiaktsiisi seaduse tähenduses.
+(3¹) Tagatisraha võib rakendada lisaks käesoleva paragrahvi lõigetes 2 ja 3 sätestatule ka kange ja lahja alkohoolse joogi ning siirupi ühekorra- ja korduskasutuspakendile.
+
+(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud õlut ja vähese etanoolisisaldusega alkohoolset jooki mõistetakse alkoholiseaduse tähenduses, siidrit ja perryt alkoholiseaduse § 4 lõike 2 alusel kehtestatud nõuete tähenduses ning karastusjooki pakendiaktsiisi seaduse tähenduses. Käesoleva paragrahvi lõikes 3¹ nimetatud kanget ja lahjat alkohoolset jooki mõistetakse alkoholiseaduse tähenduses ning siirupit mõistetakse kui mahlakontsentraati või suhkru- või muust siirupist valmistatud jooki.
 
 (4¹) Pakendiettevõtja ei lisa tagatisraha:
 

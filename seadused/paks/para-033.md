@@ -1,12 +1,12 @@
 # § 33. Menetlus
 
-(1) Käesoleva seaduse §-des 28–30 nimetatud väärtegude menetlemisel kohaldatakse karistusseadustiku üldosa ja väärteomenetluse seadustiku sätteid.
+(1) [Kehtetu]
 
-(2) Käesoleva seaduse §-des 29–30 nimetatud väärtegude kohtuväline menetleja on Keskkonnaamet.
+(2) Käesoleva seaduse §-des 29–30¹ nimetatud väärtegude kohtuväline menetleja on Keskkonnaamet.
 
-(3) Käesoleva seaduse §-s 28 nimetatud väärteo kohtuväline menetleja on Põllumajandus- ja Toiduamet.
+(3) [Kehtetu]
 
-(4) Käesoleva seaduse §-des 29 ja 30 nimetatud väärtegude kohtuväline menetleja on ka Maksu- ja Tolliamet.
+(4) Käesoleva seaduse §-des 29–30¹ nimetatud väärtegude kohtuväline menetleja on ka Maksu- ja Tolliamet.
 
 (5) Käesoleva seaduse §-s 30 nimetatud väärteo kohtuväline menetleja on ka Tarbijakaitse ja Tehnilise Järelevalve Amet.
 

@@ -4,7 +4,7 @@
 
 (2) Pakendiettevõtja, kes müüb pakendatud kaupa lõppkasutajale või tarbijale, on kohustatud lõppkasutajalt või tarbijalt tasuta tagasi võtma müüdud kauba müügipakendi ja -pakendijäätmed. Tagasivõtmise nõue hõlmab vaid pakendit, mille tüüp, kuju ja suurus vastavad selles müügikohas müüdava kauba pakendile ja selle kauba müüja poolt üleantava kauba pakendile.
 
-(2¹) Pakendiettevõtja, kes müüb pakendatud kaupa lõppkasutajale või tarbijale, informeerib pakendi tagasivõtmise kohast müügikohas nähtavale kohale seatud arusaadava kirjaliku teatega. Kui pakendiettevõtja, kes müüb pakendatud kaupa, ei ole müügipakendi ja -pakendijäätmete tagasivõtmist korraldanud lepingu alusel taaskasutusorganisatsiooni kaudu, on ta kohustatud müügipakendi ja -pakendijäätmed vastu võtma müügikohas või müügikoha vahetus läheduses asuvas selleks otstarbeks kohandatud punktis.
+(2¹) Pakendiettevõtja, kes müüb pakendatud kaupa lõppkasutajale või tarbijale, informeerib pakendi tagasivõtmise kohast müügikohas nähtavale kohale seatud arusaadava kirjaliku teatega ning annab infot jäätmetekke ja prügistamise vältimise kohta. Kui pakendiettevõtja, kes müüb pakendatud kaupa, ei ole müügipakendi ja -pakendijäätmete tagasivõtmist korraldanud lepingu alusel taaskasutusorganisatsiooni kaudu, on ta kohustatud müügipakendi ja -pakendijäätmed vastu võtma müügikohas või müügikoha vahetus läheduses asuvas selleks otstarbeks kohandatud punktis.
 
 (2²) Pakendiettevõtja, kes laseb turule pakendatud kaupa, on kohustatud pakendiettevõtjalt, kes müüb pakendatud kaupa lõppkasutajale või tarbijale, tasuta tagasi võtma enda poolt turule lastud kauba pakendi ja pakendijäätmed.
 
@@ -19,6 +19,10 @@
 (4³) Pakendatud kauba müüja, kelle müügikoha suurus on 200 ruutmeetrit või üle 200 ruutmeetri, peab sellise pakendi tagasivõtmise, millele on kehtestatud tagatisraha, korraldama müügikohas või selle teenindusmaal müügikoha kauplemisajal.
 
 (4⁴) Pakendatud kauba müüja, kelle müügikoha suurus on alla 200 ruutmeetri, võib sellise pakendi tagasivõtmise, millele on kehtestatud tagatisraha, korraldada väljaspool oma müügikoha teenindusmaa piire, kuid müügikoha kauplemisajal ja ainult kohaliku omavalitsuse organi nõusolekul. Sealjuures tuleb arvestada, et alal, mille asustustihedus on alla 500 elaniku ühel ruutkilomeetril, oleks vähemalt üks pakendi tagasivõtmise koht kohaliku omavalitsuse territooriumil paiknevates asulates.
+
+(4⁵) Käesoleva paragrahvi lõigetes 4³ ja 4⁴ kehtestatud kohustus loetakse pakendatud kauba müüja poolt täidetuks, kui kaks või enam müügikohta on üksteise vahetus läheduses ning pakendatud kauba müüjad on kokku leppinud kehtestatud tagatisrahaga pakendite tagasivõtmise korraldamise ühiselt ühe pakendatud kauba müüja müügikohas või teenindusmaal või mujal müügikoha vahetus läheduses.
+
+(4⁶) Käesoleva paragrahvi lõikes 4⁵ nimetatud ühiselt tegutsevad pakendatud kauba müüjad vastutavad solidaarselt kehtestatud tagatisrahaga pakendite tagasivõtmise koha toimimise eest.
 
 (5) Pakendiettevõtja on kohustatud vältima liigiti kogutud või pakendimaterjalide kaupa sorteeritud tagasivõetava pakendi ja pakendijäätmete segunemist teiste jäätmete või pakendimaterjalidega.
 

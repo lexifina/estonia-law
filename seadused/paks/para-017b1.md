@@ -20,4 +20,8 @@
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud kogumiskohtade asukoht, kogumiskonteinerite miinimumarv ja miinimummaht iga kogumiskoha kohta ning nende tühjendamissagedus lepitakse kokku taaskasutusorganisatsiooni ja kohaliku omavalitsuse organi vahel. Kohaliku omavalitsuse organiga kokkuleppel võib pakendijäätmete kogumist korraldada ka nende tekkekohal kogumisena. Sel juhul võib kohaliku omavalitsuse organi nõusolekul vähendada pakendijäätmete kogumiskohtade tihedust ning kogumiseks ettenähtud konteinerite arvu ja mahtu.
 
+(4¹) Kohaliku omavalitsuse üksus võib korraldada ületäitunud avalike pakendijäätmete konteinerite ja sinna ümber kogunenud pakendijäätmete käitlemist.
+
+(4²) Kohaliku omavalitsuse üksus peab enne käesoleva paragrahvi lõikes 4¹ nimetatud tegevuse alustamist andma taaskasutusorganisatsioonile võimaluse oma kohustused täita. Kui taaskasutusorganisatsioon oma kohustusi ei täida, korraldab kohaliku omavalitsuse üksus pakendijäätmete käitlemise ja esitab arve käesoleva paragrahvi lõikes 4¹ nimetatud tegevuse eest taaskasutusorganisatsioonile.
+
 (5) Tagatisrahata pakendi jäätmete kogumisel peab taaskasutusorganisatsioon kindlustama, et igas kogumiskohas oleks tagatud kõigi pakendimaterjali liikide kogumine.

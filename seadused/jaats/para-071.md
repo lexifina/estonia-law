@@ -6,6 +6,8 @@
 
 - 1) jäätmekäitluse ja jäätmete hoidmise korralduse ning sellega seotud tehnilised nõuded, nagu kogumismahutite tüüp, materjal, suurus, mahutite alus ja paiknemine, ühiste kogumismahutite kasutamine;
 
+- 1¹) käesoleva seaduse § 36 lõike 5 alusel kehtestatud olmejäätmete liigiti kogumise korra;
+
 - 2) jäätmetest inimeste tervisele ja keskkonnale tuleneda võiva ohu vältimise, või kui see ei ole võimalik, siis vähendamise meetmed, sealhulgas olmejäätmete regulaarne äravedu tiheasustusalalt vähemalt üks kord nelja nädala jooksul ja hajaasustusalalt vähemalt üks kord 12 nädala jooksul. Tiheasustusalalt, kus biojäätmete kompostimine on jäätmetekke kohas tagatud, võib olmejäätmeid regulaarselt ära vedada üks kord 12 nädala jooksul;
 
 - 2¹) biojäätmete kompostimise nõuded kompostimise tagamiseks käesoleva paragrahvi lõike 2 punkti 2 kohaselt;
@@ -18,15 +20,15 @@
 
 - 6) kohaliku omavalitsuse üksuse territooriumil tervishoiu- ja veterinaarteenuse osutaja jäätmete käitlemise korra;
 
-- 7) korraldatud jäätmeveoga hõlmamata ehitus- ja lammutusprahi käitlemise nõuded;
+- 7) ehitus- ja lammutusjäätmete, sealhulgas tekkekohal liigiti kogutud puidu, betooni, telliste, plaatide, keraamika, kivide, metalli, klaasi, plasti ja kipsi kogumiskohad ning käitlemise nõuded;
 
-- 8) jäätmete kogumiskoha või -kohad, kuhu tuleb korraldatud jäätmeveoga hõlmatud jäätmed nende edasivedamiseks toimetada;
+- 8) jäätmete kogumiskoha või -kohad, kuhu tuleb korraldatud jäätmeveoga hõlmatud jäätmed nende edasivedamiseks toimetada, sealhulgas annab teavet korduskasutuseks ettevalmistamise kohtadest;
 
 - 9) järelevalve korralduse jäätmekäitluse üle kohaliku omavalitsuse üksuse territooriumil;
 
 - 10) kohaliku omavalitsuse üksuse territooriumil asuvate jäätmekäitluskohtade, välja arvatud prügila järelhoolduse nõuded;
 
-- 11) jäätmete liigiti kogumise ja sortimise arendamise nõuded koos tähtaegadega jäätmeliikide kaupa;
+- 11) jäätmete liigiti kogumise arendamise nõuded koos liigiti kogumise tähtaegadega jäätmeliikide kaupa ja käesoleva seaduse § 31 lõike 6 alusel ettenähtud erandid;
 
 - 12) jäätmete kogumise korraldus hajaasustusalal;
 

@@ -2,7 +2,7 @@
 
 (1) Pakend peab täitma oma otstarvet võimalikult väikese mahu ja massi juures, tagama vajaliku ohutus- ja hügieenitaseme, olema sobiv pakendatavale kaubale ja vastuvõetav tarbijale.
 
-(2) Pakend peab olema kavandatud, valmistatud ja müüdud nii, et oleks võimalik selle korduskasutus või pakendijäätmete taaskasutus, sealhulgas ringlussevõtt, välistades pakendijäätmete või nende töötlemisel tekkivate jäätmete kõrvaldamisel ebasoovitava mõju keskkonnale.
+(2) Pakend peab olema kavandatud, valmistatud ja müüdud nii, et oleks võimalik selle korduskasutus või pakendijäätmete taaskasutus, sealhulgas ringlussevõtt jäätmeseaduse §-s 22¹ nimetatud jäätmehierarhiat järgides, ning välistatud pakendijäätmete või nende töötlemisel tekkivate jäätmete kõrvaldamisel negatiivne mõju keskkonnale.
 
 (3) Pakend peab olema valmistatud nii, et pakendimaterjalis ja pakendi muudes koostisosades olevate ohtlike ainete sisaldus ja kahjulik toime oleks viidud tasemele, mis minimeeriks nende olemasolu heitmetes, tuhas või nõrgvees, kui pakend või tema käitlemise jäägid põletatakse või ladestatakse prügilasse.
 
@@ -23,3 +23,5 @@
 - 3) pakend, mille jäätmeid taaskasutamise eesmärgil kompostitakse, peab olema bioloogiliselt lagunev, kuid see ei tohi takistada pakendijäätmete eraldi kogumist, kompostimist või nende käitlemiseks ettenähtud muid toiminguid;
 
 - 4) biolagunev pakend peab olema valmistatud nii, et suurem osa selle jäätmete füüsikalisel, keemilisel, termilisel või bioloogilisel lagunemisel tekkivast kompostist laguneks süsinikdioksiidiks, biomassiks ja veeks.
+
+(6) Oksüdantide toimel lagunevat plastpakendit ei loeta biolagunevaks pakendiks.

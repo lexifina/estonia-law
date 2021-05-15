@@ -1,6 +1,6 @@
 # § 34. Prügila
 
-(1) Prügila on jäätmekäitluskoht, kus jäätmed ladestatakse maa peale või maa alla, kaasa arvatud jäätmekäitluskoht, kuhu jäätmetekitaja ladestab jäätmed tekkekohal (käitisesisene prügila), ja jäätmekäitluskoht, mida kasutatakse püsivalt jäätmete vaheladustamiseks vähemalt aasta vältel.
+(1) Prügila on jäätmekäitluskoht, kus jäätmed ladestatakse maa peale või maa alla, kaasa arvatud jäätmekäitluskoht, kuhu jäätmetekitaja ladestab jäätmed tekkekohal (käitisesisene prügila), ja jäätmekäitluskoht, mida kasutatakse püsivalt jäätmete ladustamiseks kauem kui aasta vältel.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud jäätmeladestuskoht loetakse prügilaks järelhoolduse lõpuni.
 

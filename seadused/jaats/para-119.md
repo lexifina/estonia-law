@@ -4,7 +4,9 @@
 
 (2) Järelevalve teostamisel käesoleva seaduse §-s 27 sätestatud nõuete täitmise üle arvestatakse Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 765/2008 sätestatud erisusi.
 
-(3) Järelevalvet ei teostata ohtlike jäätmete tekkimise üle kodumajapidamises.
+(2¹) Järelevalvet käesoleva seaduse §-s 29¹ sätestatud nõuete järgimise üle teostab kohaliku omavalitsuse üksus või asutus.
+
+(3) [Kehtetu]
 
 (4) Kohaliku omavalitsuse üksus teostab oma haldusterritooriumil pidevat järelevalvet jäätmehoolduseeskirja täitmise üle.
 
@@ -18,4 +20,8 @@
 
 (9) Järelevalvet käesoleva seaduse § 27², § 27³ lõike 1, § 27⁴ ja § 27⁶ nõuete täitmise üle teostab Päästeamet.
 
+(9¹) Järelevalvet käesoleva seaduse § 21¹ lõike 1 nõuete täitmise üle teostatakse kemikaaliseaduse 4. peatüki 2. jaos sätestatu kohaselt.
+
 (10) Järelevalvet jäätmeluba omava isiku, Keskkonnaametis registreeritud isiku ning ohtlike jäätmete tekitaja jäätmealase tegevuse üle teostatakse regulaarselt.
+
+(11) Kohaliku omavalitsuse üksus või asutus on kohustatud teostama järelevalvet oma haldusterritooriumil probleemtoodete või nendest tekkinud jäätmete tagasivõtmise ja kogumise üle.
