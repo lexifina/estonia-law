@@ -1,6 +1,6 @@
 # § 23. Pakendi märgistamine
 
-(1) Pakendiettevõtja, kes laseb turule pakendatud kaupa, kannab pakendile, millele on kehtestatud tagatisraha, või pakendi etiketile tagatisraha märgi. Pakendiettevõtja, kes on oma kohustused vastavalt käesoleva seaduse § 16 lõikele 2 üle andnud taaskasutusorganisatsioonile, kannab pakendile või etiketile tagatisraha märgile lisaks taaskasutusorganisatsioonis registreeritud ribakoodi. Pakendiettevõtja, kes ei ole oma kohustusi taaskasutusorganisatsioonile üle andnud, ei tohi kasutada taaskasutusorganisatsioonis registreeritud ribakoodi.
+(1) Pakendiettevõtja, kes laseb turule pakendatud kaupa, kannab pakendile, millele on kehtestatud tagatisraha, või pakendi etiketile tagatisraha märgi. Pakendiettevõtja, kes on oma kohustused vastavalt käesoleva seaduse § 12¹ lõikele 2 üle andnud taaskasutusorganisatsioonile, kannab pakendile või etiketile tagatisraha märgile lisaks taaskasutusorganisatsioonis registreeritud ribakoodi. Pakendiettevõtja, kes ei ole oma kohustusi taaskasutusorganisatsioonile üle andnud, ei tohi kasutada taaskasutusorganisatsioonis registreeritud ribakoodi.
 
 (2) Kui pakendil, millele on kehtestatud tagatisraha, puudub tagatisraha märk või ribakood või see ei ole pakendil või etiketil selgelt nähtav ja loetav või on füüsiliselt vigastatud, kuulub pakend tagasivõtmisele käesoleva seaduse §-s 20 sätestatud korras ning selle pakendi eest tagatisraha ei tagastata.
 
@@ -8,7 +8,7 @@
 
 (3) Pakendi ja pakendijäätmete kogumise, korduskasutuse ja taaskasutuse lihtsustamiseks võib pakendiettevõtja kanda pakendile või etiketile:
 
-- 1) märgi, mis näitab pakendiettevõtja kohustuste üleandmist vastavalt käesoleva seaduse § 16 lõikele 2;
+- 1) märgi, mis näitab pakendiettevõtja kohustuste üleandmist vastavalt käesoleva seaduse § 12¹ lõikele 2;
 
 - 2) pakendimaterjali iseloomustava märgistuse vastavalt Euroopa Komisjoni otsusele 97/129/EÜ, millega vastavalt Euroopa Parlamendi ja EL Nõukogu direktiivile 94/62/EÜ pakendite ja pakendijäätmete kohta kehtestatakse pakendimaterjalide identifitseerimissüsteem (ELT L 050, 20.02.1997, lk 28–31), ja informatsiooni vastava pakendi looduses lagunemise aja kohta;
 

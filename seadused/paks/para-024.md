@@ -30,7 +30,7 @@
 
 - 5) tolli aktsepteeritud tollideklaratsioonid ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1013/2006 kohased saatedokumendid pakendi, pakendatud kauba ning pakendijäätmete sisse- ja väljaveo kohta.
 
-(4) Pakendiettevõtja, kes laseb turule pakendatud kaupa ega ole kohustusi üle andnud taaskasutusorganisatsioonile, on kohustatud kalendriaasta kohta esitama pakendiregistrisse kandmiseks järgmised audiitori kontrollitud andmed pakendi ja pakendimaterjali liikide kaupa, sealhulgas eraldi pakendiaktsiisi seaduses sätestatud pakendite osas:
+(4) Pakendiettevõtja, kes laseb turule pakendatud kaupa ega ole kohustusi üle andnud taaskasutusorganisatsioonile, on kohustatud kalendriaasta kohta esitama pakendiregistrisse kandmiseks järgmised kontrollitud andmed pakendi ja pakendimaterjali liikide kaupa, sealhulgas eraldi pakendiaktsiisi seaduses sätestatud pakendite osas:
 
 - 1) korduskasutuspakendi mass;
 
@@ -38,6 +38,8 @@
 
 - 3) andmed pakendijäätmete taaskasutamise kohta.
 
-(5) Pakendiettevõtja, kes on oma kohustused vastavalt käesoleva seaduse § 16 lõikele 2 üle andnud taaskasutusorganisatsioonile, esitab käesoleva paragrahvi lõike 4 punktides 1 ja 2 nimetatud andmed kalendriaasta kohta taaskasutusorganisatsioonile.
+(5) Pakendiettevõtja, kes on oma kohustused vastavalt käesoleva seaduse § 12¹ lõikele 2 üle andnud taaskasutusorganisatsioonile, esitab käesoleva paragrahvi lõike 4 punktides 1 ja 2 nimetatud andmed kalendriaasta kohta taaskasutusorganisatsioonile.
 
 (6) Taaskasutusorganisatsioon esitab kalendriaasta kohta pakendiregistrisse kandmiseks käesoleva paragrahvi lõike 4 punktides 1 ja 2 nimetatud andmed iga temale kohustused üle andnud pakendiettevõtja kohta ja punktis 3 nimetatud andmed koondandmetena.
+
+(7) Pakendijäätmeid taaskasutav ettevõtja ja pakendijäätmete taaskasutamist vahendav ettevõtja koostavad kalendriaasta kohta pakendiregistrisse pakendijäätmete taaskasutamise tõendi iga temaga lepingu sõlminud pakendiettevõtja või taaskasutusorganisatsiooni või pakendijäätmete taaskasutamist vahendava ettevõtja kohta.

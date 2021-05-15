@@ -6,6 +6,6 @@
 
 (3) Kui see on tehniliselt teostatav, kogutakse vanaõli eraldi.
 
-(4) Kui see on tehniliselt võimalik ja majanduslikult otstarbekas, tuleb vältida erinevate omadustega vanaõli liikide segamist omavahel, samuti tuleb vältida vanaõli segamist muud liiki jäätmete või ainetega, kui selline segamine takistab vanaõli töötlemist.
+(4) Erinevate omadustega vanaõli liike ei segata omavahel ega muud liiki jäätmete või ainetega, kui selline segamine takistab vanaõli regenereerimist või muid ringlussevõtutoiminguid.
 
-(5) Vanaõli taaskasutamisel tuleb eelistada vanaõli regenereerimist, kui see on tehniliselt teostatav, majanduslikult otstarbekas ning kui muud taaskasutamistoimingud ei taga paremat keskkonnaalast üldtulemust, arvesse võttes käesoleva seaduse § 22¹ lõikes 2 sätestatut.
+(5) Vanaõli taaskasutamisel tuleb eelistada vanaõli regenereerimist või muid ringlussevõtutoiminguid, mis annavad samaväärseid või paremaid keskkonnaalaseid üldtulemusi kui regeneerimine, võttes arvesse käesoleva seaduse § 22¹ lõikes 2 sätestatut.

@@ -6,11 +6,13 @@
 
 (3) Jäätmehoolduses tuleb kasutada parimat võimalikku tehnikat nagu see on määratletud tööstusheite seaduse §-s 8.
 
-(4) Valdkonna eest vastutaval ministril on õigus anda käesoleva paragrahvi lõigetes 1–3 sätestatu rakendamiseks määrusi, mis kehtestavad käitlusnõuded:
+(3¹) Jäätmehoolduses tuleb tekkinud jäätmetest eemaldada ohtlikud ained ja esemed, et hõlbustada jäätmete taaskasutamist ja töötlemist, kui see annab käesoleva seaduse § 22¹ lõike 1 kohaselt parima keskkonnaalase tulemuse.
+
+(4) Valdkonna eest vastutaval ministril on õigus anda käesoleva paragrahvi lõigetes 1–3¹ sätestatu rakendamiseks määrusi, mis kehtestavad käitlusnõuded:
 
 - 1) [Kehtetu]
 
-- 2) polüklooritud bifenüüle ja polüklooritud terfenüüle sisaldavatele jäätmetele;
+- 2) püsivaid orgaanilisi saasteaineid sisaldavatele jäätmetele;
 
 - 3) asbesti sisaldavatele jäätmetele;
 
@@ -24,7 +26,7 @@
 
 - 8) kasutatud patareidele ja akudele;
 
-- 9) ehitus- ja lammutusprahile;
+- 9) ehitus- ja lammutusjäätmetele;
 
 - 10) vanarehvidele;
 
@@ -48,8 +50,8 @@
 
 - 19) vanaõlile.
 
-(4¹) Püsivaid orgaanilisi saasteaineid sisaldavate jäätmete käitlemisel võetakse arvesse jäätmekäitlust reguleerivaid sätteid, mis sisalduvad Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 850/2004 püsivate orgaaniliste saasteainete kohta ning millega muudetakse direktiivi 79/117/EMÜ (ELT L 158, 30.4.2004, lk 7–49) artiklis 7.
+(4¹) Püsivaid orgaanilisi saasteaineid sisaldavate jäätmete käitlemisel võetakse muu hulgas arvesse jäätmekäitlust reguleerivaid sätteid, mis sisalduvad Euroopa Parlamendi ja nõukogu määruses (EL) 2019/1021 püsivate orgaaniliste saasteainete kohta (ELT L 169, 25.06.2019, lk 45–77).
 
-(4²) Elavhõbedat sisaldavate jäätmete käitlemisel juhindutakse muu hulgas Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1102/2008 metallilise elavhõbeda ning teatavate elavhõbedaühendite ja -segude ekspordi keelustamise ja metallilise elavhõbeda ohutu ladustamise kohta sätestatud keeldudest ja ladustamistingimustest (ELT L 304, 14.11.2008, lk 75–79).
+(4²) Elavhõbedat sisaldavate jäätmete käitlemisel juhindutakse muu hulgas Euroopa Parlamendi ja nõukogu määrusest (EL) 2017/852 elavhõbeda kohta ja millega tunnistatakse kehtetuks määrus (EÜ) nr 1102/2008 (ELT L 137, 24.05.2017, lk 1–21).
 
 (5) [Kehtetu]

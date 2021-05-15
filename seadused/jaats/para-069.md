@@ -14,6 +14,8 @@
 
 (4²) Käesoleva paragrahvi lõikes 4 sätestatud tähtaja määramiseks peab kohaliku omavalitsuse üksus eelnevalt kohapeal kontrollima, et jäätmevaldaja korraldatud jäätmeveoga liitumisest vabastamise asjaolud on tõesed ja vabastamist võimaldavad.
 
+(4³) Kui kohaliku omavalitsuse üksus on pakendijäätmete tekkekohal kogumise korraldanud käesoleva seaduse § 31 lõike 5 või § 66 lõike 2 kohaselt ning jäätmevaldajalt kogutakse pakendijäätmete tekkekohal kogumise teenuse tasuna rohkem kui 0,30 eurot kogumiskorra kohta, ei ole jäätmevaldajal kohustust selle teenusega korraldatud jäätmeveo korras liituda.
+
 (5) Käesoleva paragrahvi lõikes 4 nimetatud jäätmevaldaja esitab järgmise aasta 20. jaanuariks kohaliku omavalitsuse üksusele kirjaliku kinnituse, et kinnistul ei ole aasta kestel elatud või kinnistut ei ole kasutatud.
 
 (5¹) Jäätmevaldaja, kes ei esita käesoleva paragrahvi lõikes 5 nimetatud tähtajaks kinnitust, loetakse korraldatud jäätmeveoga liitunuks 21. jaanuarist arvates.

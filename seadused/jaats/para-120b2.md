@@ -1,9 +1,9 @@
-# § 120². Jäätmete käitlemine registreerimistõendita
+# § 120². Jäätmete käitlemine registreeringuta ja registreeringu nõudeid rikkudes
 
-(1) Jäätmete käitlemise eest registreerimistõendita, kui registreerimistõend on nõutav, –
+(1) Jäätmete käitlemise eest registreeringuta või registreeringu nõudeid rikkudes –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 
 (2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 
-karistatakse rahatrahviga kuni 3200 eurot.
+karistatakse rahatrahviga kuni 200 000 eurot.

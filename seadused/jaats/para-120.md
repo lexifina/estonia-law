@@ -1,9 +1,9 @@
-# § 120. Jäätmete tekke vältimise ja jäätmehoolduse nõuete rikkumine
+# § 120. Jäätmete tekke vältimise, jäätmehoolduse ja jäätmealase arvestuse pidamise nõuete rikkumine
 
-(1) Jäätmete tekke vältimise või jäätmehoolduse nõuete rikkumise või jäätmete ladestamise eest väljaspool jäätmekäitluskohta –
+(1) Jäätmete tekke vältimise või jäätmehoolduse nõuete, sealhulgas jäätmete üleandmise kohustuse või üleandmise nõuete, või jäätmealase arvestuse pidamise nõuete rikkumise eest –
 
-karistatakse rahatrahviga kuni 300 trahviühikut.
+karistatakse rahatrahviga kuni 200 trahviühikut.
 
 (2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 
-karistatakse rahatrahviga kuni 3200 eurot.
+karistatakse rahatrahviga kuni 100 000 eurot.

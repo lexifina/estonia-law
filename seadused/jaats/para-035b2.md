@@ -1,6 +1,6 @@
 # § 35². Jäätmehoidla
 
-(1) Jäätmehoidlaks loetakse iga ehitist või ala, mida kasutatakse tahkel, vedelal, lahuse või suspensiooni kujul olevate kaevandamisjäätmete kogumiseks või ladestamiseks:
+(1) Jäätmehoidlaks loetakse iga ehitist või ala, mida kasutatakse tahkel, vedelal, lahuse või suspensiooni kujul olevate kaevandamisjäätmete kogumiseks või ladustamiseks:
 
 - 1) määramata ajaks A-kategooria jäätmehoidlates ja käesoleva seaduse §-s 42¹ nimetatud kaevandamisjäätmekavas kirjeldatud ohtlike jäätmete hoidlates;
 
