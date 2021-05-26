@@ -76,8 +76,8 @@
 
 - 3) üksnes majandus- ja kutsetegevuse jaoks kättesaadavaks tehtud maanteevälised liikurmasinad – terminit kasutatakse käesoleva seaduse § 27 lõike 6 punkti 4 tähenduses;
 
-- 4) meditsiiniseade – meditsiiniseadme seaduse § 3 kohane meditsiiniseade ja § 4 kohane abiseade, mis on ühtlasi elektri- või elektroonikaseade;
+- 4) meditsiiniseade – Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745, milles käsitletakse meditsiiniseadmeid, millega muudetakse direktiivi 2001/83/EÜ, määrust (EÜ) nr 178/2002 ja määrust (EÜ) nr 1223/2009 ning millega tunnistatakse kehtetuks nõukogu direktiivid 90/385/EMÜ ja 93/42/EMÜ (ELT L 117, 05.05.2017, lk 1–175), artikli 2 punktide 1 ja 2 tähenduses meditsiiniseade ja meditsiiniseadme abiseade, mis on ühtlasi elektri- või elektroonikaseade;
 
-- 5) in vitro diagnostikameditsiiniseade – meditsiiniseadme seaduse § 6 kohane in vitro diagnostikameditsiiniseade ja § 4 kohane abiseade;
+- 5) in vitro diagnostikameditsiiniseade – in vitro diagnostikameditsiiniseade ja selle abiseade meditsiiniseadme seaduse §-de 6 ja 6¹ tähenduses;
 
-- 6) aktiivne siirdatav meditsiiniseade – meditsiiniseadme seaduse § 5 kohane aktiivne siirdatav meditsiiniseade.
+- 6) aktiivne siirdatav meditsiiniseade – aktiivne siirdatav meditsiiniseade Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745 artikli 2 punktide 4 ja 5 tähenduses.

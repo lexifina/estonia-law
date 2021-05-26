@@ -288,6 +288,8 @@
 
     - 6. jaotis Kemikaaliseaduse alusel tehtavad toimingud
 
+    - 7. jaotis Meditsiiniseadme seaduse alusel tehtavad toimingud
+
 - 13. peatükk Välisministeeriumi valitsemisala toimingud
 
   - 1. jagu Välisministeeriumi toimingud

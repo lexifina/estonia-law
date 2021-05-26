@@ -12,7 +12,7 @@
 
 - 2) ravim, mille suhtes kohaldatakse ravimiseadust ja asjakohaseid Euroopa Liidu õigusakte;
 
-- 3) meditsiiniseade, mille suhtes kohaldatakse meditsiiniseadme seadust;
+- 3) meditsiiniseade, mille suhtes kohaldatakse meditsiiniseadme seadust ja asjakohaseid Euroopa Liidu õigusakte;
 
 - 4) kosmeetikatoode, mille suhtes kohaldatakse rahvatervise seadust;
 

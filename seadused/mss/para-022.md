@@ -1,10 +1,12 @@
 # § 22. Meditsiiniseadme kliinilise uuringu tegemise õiguse taotlemine, uuringu tegemiseks loa andmine ja loa andmisest keeldumine ning kliinilise uuringu peatamine ja lõpetamine
 
-(1) Meditsiiniseadme tootja või tema volitatud esindaja peab inimtervishoius kasutatava meditsiiniseadme kliinilise uuringu tegemiseks saama kooskõlastuse kliiniliste uuringute meditsiinieetika komiteelt ravimiseaduses sätestatud tingimustel ja korras, arvestades käesolevas seaduses sätestatud erisusi.
+(1) Meditsiiniseadme kliinilise uuringu sponsor peab inimtervishoius kasutatava meditsiiniseadme kliinilise uuringu tegemiseks saama arvamuse kliiniliste uuringute meditsiinieetika komiteelt ravimiseaduses sätestatud tingimustel ja korras, arvestades käesolevas seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) 2017/745 sätestatud erisusi.
 
-(2) Loa meditsiiniseadme kliinilise uuringu tegemiseks annab Terviseamet. Luba ainult veterinaarmeditsiinis kasutatava meditsiiniseadme kliinilise uuringu tegemiseks antakse loomakaitseseaduse kohaselt.
+(2) Loa meditsiiniseadme kliinilise uuringu tegemiseks annab Terviseamet.
 
-(3) Meditsiiniseadme kliinilise uuringu tegemiseks esitab meditsiiniseadme tootja või tema volitatud esindaja Terviseametile taotluse:
+(2¹) Meditsiiniseadme kliinilise uuringu luba taotlev meditsiiniseadme kliinilise uuringu sponsor on kohustatud enne taotluse esitamist tasuma taotluse läbivaatamise eest riigilõivu riigilõivuseaduses sätestatud määras.
+
+(3) Meditsiiniseadme kliinilise uuringu tegemiseks esitab meditsiiniseadme kliinilise uuringu sponsor Terviseametile taotluse:
 
 - 1) vähemalt 60 päeva enne planeeritava uuringu algust, kui on tegemist siirdatava meditsiiniseadmega, aktiivse siirdatava meditsiiniseadmega, III klassi meditsiiniseadmega või II a ja II b klassi pikaajaliseks kasutamiseks mõeldud invasiivse meditsiiniseadmega;
 
@@ -41,3 +43,5 @@
 (11) CE-märgisega meditsiiniseadme suhtes ei kohaldata käesoleva paragrahvi lõikeid 2–6, välja arvatud juhul, kui kliiniline uuring tehakse seadme sihtotstarbekohast kasutust arvestamata.
 
 (12) Meditsiiniseadme kliinilise uuringu taotluses esitatud andmed on konfidentsiaalsed.
+
+(13) Meditsiiniseadme kliinilise uuringu tegemiseks esitatavate andmete ja dokumentide loetelu ning uuringu tegemiseks taotluse esitamise, uuringu alustamise, uuringuplaani muudatuste tegemise, uuringu tegemisega seotud andmete säilitamise ning uuringu lõpetamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
