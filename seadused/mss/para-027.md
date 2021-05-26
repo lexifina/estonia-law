@@ -10,11 +10,11 @@
 
 (3) Tervishoiuteenuse osutaja teavitab viivitamatult Terviseametit ja tootjat või tema volitatud esindajat käesoleva paragrahvi lõikes 1 nimetatud asjaoludest. Ohujuhtumist teavitatakse ka siis, kui see ilmneb olukorras, kus meditsiiniseade koos teiste meditsiiniseadmetega moodustab patsiendiga ühenduses oleva süsteemi, kusjuures iga seade eraldi võetuna või teistsugustes kombinatsioonides talitledes ei põhjustaks ohujuhtumit.
 
-(4) Tootja või tema volitatud esindaja teavitab viivitamatult Terviseametit meditsiiniseadme kliinilisel uuringul ilmnenud ohujuhtumitest.
+(4) Meditsiiniseadme kliinilise uuringu sponsor teavitab viivitamata Terviseametit meditsiiniseadme kliinilisel uuringul ilmnenud ohujuhtumitest.
 
-(5) Terviseamet selgitab ohujuhtumi põhjuseks olnud asjaolud, tehes võimalusel koostööd tootjaga. Ohujuhtumi põhjuseid võib välja selgitada ka tootja. Kui ohujuhtumi põhjuseks olnud asjaolusid uurib tootja, teavitab viimane uurimise käigust ja tulemustest kirjalikult Terviseametit ja teavitatud asutust, kui viimane oli kaasatud ohujuhtumi põhjustanud meditsiiniseadme vastavushindamisse.
+(5) Meditsiiniseadme, välja arvatud in vitro diagnostikameditsiiniseadme ohujuhtumi uurimisel tuleb täita Euroopa Parlamendi ja nõukogu määrusest (EL) 2017/745 tulenevaid nõudeid. In vitro diagnostikameditsiiniseadme ohujuhtumi korral selgitab Terviseamet välja ohujuhtumi põhjuseks olnud asjaolud, tehes võimaluse korral koostööd tootjaga. In vitro diagnostikameditsiinseadme ohujuhtumi põhjuse võib välja selgitada ka tootja. Kui in vitro diagnostikameditsiiniseadme ohujuhtumi põhjuseks olnud asjaolusid uurib tootja, teavitab ta uurimise käigust ja tulemustest kirjalikult Terviseametit, samuti teavitatud asutust, kui teavitatud asutus oli kaasatud ohujuhtumi põhjustanud seadme vastavushindamisse.
 
-(6) Terviseamet tagab, et kõik ohujuhtumiga seotud isikud on ohujuhtumi uurimise tulemustest teadlikud.
+(6) Terviseamet tagab, et kõik in vitro diagnostikameditsiiniseadme ohujuhtumiga seotud isikud on ohujuhtumi uurimise tulemustest teadlikud.
 
 (7) Ohujuhtumist teavitanud osapooled tagavad ohujuhtumi menetlemisel teatavaks saanud patsiendi või tavakasutaja isikuandmete ja ettevõtte ärisaladuse kaitse.
 

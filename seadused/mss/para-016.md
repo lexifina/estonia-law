@@ -1,16 +1,8 @@
 # § 16. Nõuded meditsiiniseadme turule laskmisele ja kasutuselevõtule
 
-(1) Meditsiiniseadme võib turule lasta või kasutusele võtta üksnes siis, kui:
+(1) In vitro diagnostikameditsiiniseadme võib turule lasta või kasutusele võtta üksnes siis, kui see vastab käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele või Euroopa Parlamendi ja nõukogu määruse (EL) 2017/746 nõuetele.
 
-- 1) see vastab käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele;
-
-- 2) sellele on antud kliiniline hinnang ning vajaduse korral tehtud kliiniline uuring;
-
-- 3) sellele on tehtud vastavushindamine;
-
-- 4) see on varustatud nõuetekohase teabega, mis on vajalik tootja kindlakstegemiseks ja seadme ohutuks ning sihtotstarbekohaseks kasutamiseks.
-
-(1¹) Meditsiiniseadme kasutuselevõtt käesoleva seaduse tähenduses on meditsiiniseadme esmakordne Euroopa Majanduspiirkonna turul lõppkasutajale sihtotstarbekohaseks kasutamiseks kättesaadavaks tegemine.
+(1¹) [Kehtetu]
 
 (2) Terviseametil on õigus põhjendatud taotluse korral lubada Eestis turule lasta ja kasutusele võtta üksikuid in vitro diagnostikameditsiiniseadmeid, mille puhul pole tehtud vastavushindamist, kuid mille kasutamine on hädavajalik rahva tervise kaitse huvides.
 

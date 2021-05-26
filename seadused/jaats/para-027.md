@@ -56,7 +56,7 @@
 
 - 2) suur paigaldis on suuremõõtmeline kombinatsioon mitut liiki aparaatidest ja vajaduse korral muudest seadmetest, mille on kokku pannud ja paigaldanud spetsialistid ja mida kavatsetakse alaliselt kasutada varem määratud kindlas asukohas ning mille spetsialistid ka demonteerivad;
 
-- 3) aktiivne siirdatav meditsiiniseade on meditsiiniseadme seaduse § 5 kohane aktiivne siirdatav meditsiiniseade;
+- 3) aktiivne siirdatav meditsiiniseade on aktiivne siirdatav meditsiiniseade Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745 artikli 2 punktide 4 ja 5 tähenduses;
 
 - 4) üksnes majandus- ja kutsetegevuseks kättesaadavaks tehtud maanteevälised liikurmasinad on sisseehitatud jõuallika või välise jõuallika abil töötava ajamiga masinad, mille käitamine nõuab liikuvust või töö käigus pidevat või vaheaegadega liikumist mitme kindla töökoha vahel ning mis on tehtud kättesaadavaks üksnes majandus- ja kutsetegevuses kasutamiseks;
 

@@ -1,6 +1,6 @@
 # § 35. Meditsiiniseadme nõuetele vastavuse kontrollimine
 
-(1) Terviseametil on riikliku järelevalve käigus õigus võtta õiglase tasu eest meditsiiniseadme tootjalt või isikult, kes lasi meditsiiniseadme turule, vajalik kogus turule lastud meditsiiniseadmeid või nende osi nõuetele vastavuse kontrollimiseks ja põhjendatud juhtudel tellida meditsiiniseadmete või nende osade nõuetele vastavuse kontrollimiseks hindamisteenust.
+(1) Terviseametil on riikliku järelevalve käigus õigus võtta õiglase tasu eest in vitro diagnostikameditsiiniseadme tootjalt või isikult, kes lasi in vitro diagnostikameditsiiniseadme turule, vajalik kogus turule lastud in vitro diagnostikameditsiiniseadmeid või nende osi nõuetele vastavuse kontrollimiseks ning põhjendatud juhtudel tellida in vitro diagnostikameditsiiniseadmete või nende osade nõuetele vastavuse kontrollimiseks hindamisteenust.
 
 (2) Terviseametil on õigus põhjendatud kahtluse korral keelata rahva tervise huvides meditsiiniseadme turustamine tähtajaks, mis on vajalik meditsiiniseadme nõuetele vastavuse lõplikuks kontrollimiseks.
 

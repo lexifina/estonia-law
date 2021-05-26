@@ -1,5 +1,3 @@
-# § 11. Meditsiiniseadme kasutaja
+# § 11. Meditsiiniseadme professionaalne kasutaja
 
-(1) Meditsiiniseadme tavakasutaja on isik, kes kasutab meditsiiniseadet tervishoiutöötaja järelevalveta.
-
-(2) Meditsiiniseadme professionaalne kasutaja on isik, kes kasutab meditsiiniseadet tõenduspõhiselt tervishoiuteenuse osutamisel, samuti õppe-, teadus- või uurimistöös.
+Meditsiiniseadme professionaalne kasutaja käesoleva seaduse tähenduses on isik, kes kasutab meditsiiniseadet tõenduspõhise tervishoiuteenuse osutamisel, samuti õppe-, teadus- või uurimistöös.
