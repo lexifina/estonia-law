@@ -26,7 +26,7 @@
 
 - 4) tubakatootele, mida toodetakse või ladustatakse aktsiisilaos välisriiki võõrandamise eesmärgil.
 
-(5¹) Käesolevas seaduses elektroonilisele sigaretile ja selle täitepakendile sätestatud nõudeid ei kohaldata nendele toodetele, mille suhtes kohaldatakse ravimiseaduses sätestatud loakohustust või meditsiiniseadme seaduses sätestatud nõudeid.
+(5¹) Käesolevas seaduses elektroonilisele sigaretile ja selle täitepakendile sätestatud nõudeid ei kohaldata nendele toodetele, mille suhtes kohaldatakse ravimiseaduses sätestatud loakohustust või meditsiiniseadme seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) 2017/745, milles käsitletakse meditsiiniseadmeid, millega muudetakse direktiivi 2001/83/EÜ, määrust (EÜ) nr 178/2002 ja määrust (EÜ) nr 1223/2009 ning millega tunnistatakse kehtetuks nõukogu direktiivid 90/385/EMÜ ja 93/42/EMÜ (ELT L 117, 05.05.2017, lk 1–175), sätestatud nõudeid.
 
 (5²) Käesoleva paragrahvi lõike 4 punkte 2–4 ning lõike 5 punkte 1 ja 4 kohaldatakse ka tubakatootega seonduvale tootele.
 
