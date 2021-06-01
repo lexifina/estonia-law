@@ -1,22 +1,26 @@
 # § 20. Laevapere erialane ettevalmistamine
 
-(1) Laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise, sealhulgas meresõidudiplomi, kutsetunnistuse ja kinnituslehe väljastamise korra, väljastatavate dokumentide vormid ning meresõidudiplomi, kutsetunnistuse ja teiste laevapere liikmetele väljastatavate tunnistuste tunnustamise korra kehtestab Vabariigi Valitsus.
+(1) Laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise, sealhulgas meresõidudiplomi, kutsetunnistuse ja kinnituslehe väljastamise korra, väljastatavatele dokumentidele kantavate andmete loetelu ning meresõidudiplomi, kutsetunnistuse ja teiste laevapere liikmetele väljastatavate tunnistuste tunnustamise korra kehtestab Vabariigi Valitsus.
 
-(2) Siseveelaeva laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomite ja kutsetunnistuste vormid kehtestab valdkonna eest vastutav minister.
+(2) Siseveelaeva laevapere liikmete koolitus- ja kvalifikatsiooninõuded, diplomeerimise korra ning diplomitele ja kutsetunnistustele kantavate andmete loetelu kehtestab valdkonna eest vastutav minister.
 
 (3) Mereõppeasutus peab omama meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni nõuetele vastavat auditeeritud kvaliteedisüsteemi.
 
-(3¹) Kvaliteedisüsteem loetakse nõuetekohaseks, kui selle loomisel on juhindutud Rahvusvahelise Standardiorganisatsiooni (International Organization for Standardization – ISO) või muu standardiorganisatsiooni kvaliteedisüsteemi käsitlevatest standarditest või meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni nõuetest.
+(3¹) Kvaliteedisüsteemi nõuetele vastavust eeldatakse, kui selle loomisel on juhindutud standardist EVS-EN ISO 9001 ning meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni ja õigusaktide nõuetest ning kvaliteedisüsteem on asjakohaselt sertifitseeritud. Kvaliteedisüsteemi auditeerimismeeskonna juhil või kaasataval eksperdil peab olema laevaohvitseri kvalifikatsioon ning ta peab tundma valdkonna õigusakte.
 
 (3²) Kvaliteedisüsteemi kasutusala peab sisaldama laevapere liikmete tasemeõppe (kutse- ja kõrgharidus) ning täienduskoolituse valdkonda, mille eesmärgiks on meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis ning rahvusvahelises konventsioonis inimelude ohutusest merel sätestatud kvalifikatsiooni omistamine või nimetatud konventsioonides sätestatud teadmiste ja oskuste omandamine või hindamine.
 
 (3³) Kvaliteedisüsteemi ei pea omama mereõppeasutus, mis tegeleb laevapere liikmete tasemeõppega (kutse- ja kõrgharidus) ning täienduskoolitusega, mille eesmärgiks on meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis ning rahvusvahelises konventsioonis inimelude ohutusest merel sätestamata kvalifikatsiooni omistamine või nimetatud konventsioonides sätestamata teadmiste ja oskuste omandamine.
 
-(4) Mereõppeasutus esitab Transpordiametile käesoleva seaduse § 7 punktis 8 nimetatud tegevuseks tegevusloa saanud isiku läbiviidud kvaliteedisüsteemi välisauditi aruande ühe kuu jooksul välisauditi läbiviimisest arvates, kui auditeerijaks ei ole Transpordiamet. Kvaliteedisüsteemi esmane sõltumatu välisaudit peab olema läbi viidud kolme kuu jooksul koolitustegevuse algusest või teadmiste ja oskuste hindamisest arvates.
+(4) Mereõppeasutus esitab Transpordiametile kvaliteedisüsteemi välisauditi aruande ühe kuu jooksul välisauditi tegemisest arvates. Kvaliteedisüsteemi esmane sõltumatu välisaudit peab olema läbi viidud kolme kuu jooksul koolitustegevuse algusest või teadmiste ja oskuste hindamisest arvates.
 
-(5) Transpordiamet teostab mereõppeasutuse tunnustamist ja järelevalvet väljaõppe vastavuse üle käesoleva seaduse ning meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni nõuetele.
+(5) [Kehtetu]
 
-(5¹) Transpordiamet väljastab meresõidudiplomi või kutsetunnistuse isikule, kes on läbinud koolituse käesoleva seaduse § 7 punktis 11 nimetatud tegevuseks tegevusloa saanud mereõppeasutuses või sellise välisriigi mereõppeasutuses, mille meremeeste väljaõppe korraldus on IMO poolt tunnustatud, arvestades käesoleva paragrahvi lõikes 5³ sätestatut.
+(5¹) Transpordiamet väljastab meresõidudiplomi või kutsetunnistuse:
+
+- 1) isikule, kes on läbinud käesoleva paragrahvi lõike 1 alusel kehtestatud õigusakti kohase koolituse ja meresõidupraktika ning omandanud asjakohase kutse Eestis tegutsevas või tegutsenud mereõppeasutuses;
+
+- 2) Eesti kodanikule või Eestis elamisluba või elamisõigust omavale välismaalasele või kodakondsuseta isikule, kes on läbinud käesoleva paragrahvi lõike 1 alusel kehtestatud õigusakti kohase koolituse ja meresõidupraktika ning omandanud asjakohase kutse välisriigis, mille meremeeste väljaõppe korraldus on IMO poolt tunnustatud, tegutsevas või tegutsenud mereõppeasutuses.
 
 (5²) Mereõppeasutuse õppurite tasemeõppe (kutse- ja kõrgharidus) ning täienduskoolituse õppekava läbimise eksami vastuvõtmiseks moodustab mereõppeasutus eksamikomisjoni.
 
@@ -38,7 +42,7 @@
 
 - 8) 3000 kW ja suurema peamasinate efektiivse koguvõimsusega mootorlaeva vanemmehaaniku meresõidudiplom.
 
-(5⁴) Käesoleva paragrahvi lõikes 5³ sätestatud nõudeid kohaldatakse ka välisriigi mereõppeasutuse lõpetanud isikule.
+(5⁴) [Kehtetu]
 
 (5⁵) Päästetööde paadijuhtide ja -meeskonna väljaõppe ning atesteerimise nõuded kehtestab valdkonna eest vastutav minister.
 
@@ -50,9 +54,11 @@
 
 - 3) mereväe õppeasutuse lõpetanule meresõidudiplomi või kutsetunnistuse väljastamisel;
 
+- 3¹) välisriigis väljastatud meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelisele konventsioonile vastava meresõidudiplomi vahetamisel samaväärse Eesti meresõidudiplomi vastu;
+
 - 4) muudel seaduses ja meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud juhtudel.
 
-(5⁷) Transpordiamet võib reederi motiveeritud kirjaliku taotluse alusel Eesti meresõidudiplomi või kutsetunnistuse omanikule, välja arvatud raadiosidespetsialistile, väljastada kuni kuueks kuuks soodustusloa töötamiseks konkreetsel laeval diplomile või tunnistusele vastava ametikohaga võrreldes ühe astme võrra kõrgemal ametikohal. Kaptenina või vanemtüürimehena töötamiseks väljastatakse soodustusluba ainult vääramatu jõu olukorras ja võimalikult lühikeseks ajaks.
+(5⁷) Transpordiamet võib reederi motiveeritud kirjaliku taotluse alusel Eesti meresõidudiplomi või kutsetunnistuse omanikule, välja arvatud raadiosidespetsialistile, väljastada kuni kuueks kuuks soodustusloa töötamiseks konkreetsel laeval diplomile või tunnistusele vastava ametikohaga võrreldes ühe astme võrra kõrgemal ametikohal. Kaptenina või vanemmehaanikuna töötamiseks väljastatakse soodustusluba ainult vääramatu jõu olukorras ja võimalikult lühikeseks ajaks.
 
 (5⁸) Meresõidudiplomi või kutsetunnistuse taotleja peab omama kutsekvalifikatsiooni vastavat taset ning keskharidust järgmiste meresõidudiplomite ja kutsetunnistuste saamiseks:
 

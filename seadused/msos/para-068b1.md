@@ -1,6 +1,6 @@
 # § 68¹. Lootsitasu maksmise erijuhud
 
-(1) Puksiirkoosseisu lootsimisel märgitakse lootsikviitungile iga puksiirkoosseisu kuuluva laeva kogumahutavus eraldi, lootsimistasu arvestatakse lähtuvalt laevade kogumahutavuste summast.
+(1) Puksiirkoosseisu lootsimisel märgitakse lootsikviitungile iga puksiirkoosseisu kuuluva veesõiduki kogumahutavus eraldi, lootsimistasu arvestatakse lähtuvalt puksiirkoosseisu kuuluvate veesõidukite kogumahutavuste summast.
 
 (2) Regulaarreise tegeva reisilaeva, ro-ro-tüüpi kaubalaeva, konteineriveolaeva ja autoveolaeva reeder tasub lootsitasu 50 protsenti tasumäärast.
 

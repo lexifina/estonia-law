@@ -14,10 +14,12 @@
 
 - 1) füüsilise isiku poolt väljaspool tema majandus- või kutsetegevust isiklikuks tarbeks paigaldatud või ehitatud sildumisrajatisele käesolevat seadust ei kohaldata;
 
-- 2) väikesadamale, kus ei osutata tasulisi sadamateenuseid, ei kohaldata käesoleva seaduse peatükke 2, 3 ja 6, kui käesolevas seaduses ei ole sätestatud teisiti;
+- 2) väikesadamale, kus ei osutata tasulisi sadamateenuseid, ei kohaldata käesoleva seaduse 2. peatükki, välja arvatud § 4 lõikes 5 sissesõidutee kohta sätestatu ja § 4 lõige 8, ning 3. ja 6. peatükki, kui käesolevas seaduses ei ole sätestatud teisiti;
 
 - 3) riigikaitse ülesannetega sadamale ei kohaldata käesoleva seaduse peatükke 2–5, 7 ja 9, välja arvatud § 30 lõiget 3;
 
-- 4) riigihaldusülesannetega sadamale ei kohaldata käesoleva seaduse peatükki 3, § 25 lõikeid 2–12 ja § 26–29.
+- 4) riigihaldusülesannetega sadamale ei kohaldata käesoleva seaduse peatükki 3, § 25 lõikeid 2–12 ja § 26–29;
+
+- 5) alaliseks või ajutiseks riigikaitseobjektiks määratud sadamale kohaldatakse käesolevat seadust riigikaitseseadusest tulenevate erisustega.
 
 (3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.

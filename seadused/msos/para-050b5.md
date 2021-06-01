@@ -1,6 +1,6 @@
 # § 50⁵. Veeteetasu määrad
 
-(1) Veeteetasu arvestatakse laeva kogumahutavuse (GT) järgi, korrutades laeva kogumahutavuse ühikuhinnaga.
+(1) Veeteetasu arvestatakse laeva kogumahutavuse (GT) järgi, korrutades laeva kogumahutavuse ühikuhinnaga. Pukseerimise puhul lähtutakse kogumahutavuse arvestamisel puksiirkoosseisu kuuluva vedurlaeva ja pukseeritavate veesõidukite kogumahutavuste summast.
 
 (2) Merematkelaeva ühikuhind on 0,12 eurot.
 

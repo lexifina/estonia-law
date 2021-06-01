@@ -1,11 +1,11 @@
 # § 41. Sadama sadamaregistrist kustutamine
 
-Sadam kustutatakse sadamaregistrist:
+Sadam kustutatakse sadamaregistrist järgmistel juhtudel:
 
-- 1) sadama pidaja vastavasisulise taotluse alusel;
+- 1) [Kehtetu]
 
 - 2) juriidilisest isikust sadama pidaja lõpetamisel ilma õigusjärgluseta;
 
-- 3) akvatooriumi määramise kehtetuks tunnistamise korral või
+- 3) [Kehtetu]
 
-- 4) kui sadamas ei ole viie aasta jooksul sadamateenuseid osutatud.
+- 4) kui sadamas lõpetatakse sadamateenuste osutamine.

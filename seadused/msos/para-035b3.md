@@ -10,7 +10,7 @@
 
 - 4) väikelaeval või jetil puudub CE-vastavusmärk;
 
-- 5) väikelaeval puudub nõuetekohane vastavusdeklaratsioon;
+- 5) väikelaeval või jetil puudub nõuetekohane vastavusdeklaratsioon;
 
 - 6) väikelaev, alla 12-meetrise kogupikkusega laev või jett on kuulutatud politsei poolt tagaotsitavaks;
 
@@ -18,7 +18,7 @@
 
 - 8) enda tarbeks ehitatud väikelaeval puudub Transpordiameti väljastatud käesoleva seaduse § 36 lõikes 6 nimetatud kontrollakt või
 
-- 9) enne 2004. aasta 1. maid kasutusele võetud väikelaeval puuduvad nõuetekohased dokumendid ja ehitaja paigaldatud plaat või puudub Transpordiameti väljastatud käesoleva seaduse § 36 lõikes 6 nimetatud kontrollakt.
+- 9) väikelaeval puuduvad nõuetekohased dokumendid ja ehitaja paigaldatud plaat või puudub Transpordiameti väljastatud käesoleva seaduse § 36 lõikes 6 nimetatud kontrollakt.
 
 (2) Enda tarbeks ehitatud väikelaeva ei tohi lasta turule viie aasta jooksul selle ehitamisest arvates.
 

@@ -14,7 +14,7 @@
 
 - 6) andmed sadama ehitiste, ujuvkaide ja sadamarajatiste kohta;
 
-- 7) andmed sadama hüdrotehniliste rajatiste kohta;
+- 7) andmed sadama ja sadamarajatise turvasüsteemi kohta;
 
 - 8) andmed sadama tehniliste vahendite kohta;
 

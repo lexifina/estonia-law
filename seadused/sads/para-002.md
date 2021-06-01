@@ -30,13 +30,13 @@ Käesoleva seaduse tähenduses on:
 
 - 14) turvaintsident – vahejuhtum, tegu või asjaolu, mis võib ohustada laeva, laeva ja sadama vahelise liidese või sadama ja sadamarajatise turvalisust;
 
-- 15) sadama sissesõidutee (edaspidi sissesõidutee) – veetee osa, mis võimaldab veesõidukil sadamasse siseneda ja sadamast väljuda ning kus selleks on vajalik korraldada veeliiklust. Sissesõiduteena käsitatakse ka sadamate ühist sissesõiduteed ja sissesõiduteed, mis läbib teise sadama akvatooriumit;
+- 15) sadama sissesõidutee (edaspidi sissesõidutee) – laevatee osa, mis võimaldab veesõidukil sadamasse siseneda ja sadamast väljuda ning kus selleks on vajalik korraldada veeliiklust. Sissesõiduteena käsitatakse ka sadamate ühist sissesõiduteed ja sissesõiduteed, mis läbib teise sadama akvatooriumit;
 
 - 16) riigikaitse ülesannetega sadam – sadam, mis on ette nähtud üksnes sõjalaevade ja mereväe abilaevade sildumiseks ja teenindamiseks;
 
 - 17) riigihaldusülesannetega sadam – sadam, mis on ette nähtud üksnes riigihaldusülesandeid täitvate laevade sildumiseks ja teenindamiseks;
 
-- 18) väikesadam – sadam või sadama osa, kus osutatakse sadamateenuseid alla 24-meetrise kogupikkusega veesõidukitele;
+- 18) väikesadam – sadam või sadama osa, kus osutatakse sadamateenuseid 24-meetrise ja väiksema kogupikkusega veesõidukitele;
 
 - 19) laevaheitmed – kõik jäätmed, välja arvatud lastijäätmed, sealhulgas reovesi, prügi, pilsivesi, masinaruumist või veomahutist pärit naftasaadusi ja õli sisaldavad jäätmed ning jäätmed, mis tekivad veesõiduki töö käigus ja kuuluvad rahvusvahelise konventsiooni merereostuse vältimiseks laevadelt (edaspidi MARPOL) 73/78 I, IV, V ja VI lisa kohaldamisalasse, ning lastiga seotud jäätmed, mis on määratletud MARPOL 73/78 V lisa rakendamise juhistes;
 

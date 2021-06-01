@@ -2,7 +2,7 @@
 
 (1) Transpordiameti järelevalveametnik või muu riiklikku järelevalvet teostav ametiisik teeb laeva tehnilise ülevaatuse või kontrollimise käigus avastatud puuduste kõrvaldamiseks ettekirjutusi.
 
-(2) Transpordiameti järelevalveametnik märgib puuduse ja selle kõrvaldamise tähtaja laevakontrolli akti. Laeva kinnipidamise korral märgitakse laevakontrolli akti ka viited seaduse või muu õigusakti sättele, mida rikuti.
+(2) [Kehtetu]
 
 (3) Rahvusvaheliste konventsioonide ning käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete rikkumise lõpetamiseks, edasiste rikkumiste ärahoidmiseks ja rikkumisega tekitatud tagajärgede kõrvaldamiseks teeb Transpordiameti järelevalveametnik või muu riiklikku järelevalvet teostav ametiisik ettekirjutuse, milles:
 
@@ -26,4 +26,4 @@
 
 (5) Käesoleva paragrahvi lõikes 3 sätestatud ettekirjutuse täitmata jätmise korral võib riiklikku järelevalvet teostav ametiisik rakendada asendustäitmist või sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär füüsilisele isikule on 1000 eurot ning juriidilisele isikule 3200 eurot.
 
-(6) Eesti riigilippu kandva laeva laevakontrolli akti vormi kehtestab valdkonna eest vastutav minister.
+(6) [Kehtetu]

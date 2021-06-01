@@ -1,10 +1,10 @@
 # § 21. Laeva mehitamise üldnõuded
 
-(1) Laev peab olema mehitatud spetsialistidega, kes vastavad laevapere liikmete kohta kehtestatud kvalifikatsiooninõuetele, omavad nõuetekohaseid diplomeid ja kutsetunnistusi ning on kantud munsterrolli.
+(1) Reeder peab tagama, et laev on mehitatud spetsialistidega, kes vastavad laevapere liikme kohta kehtestatud kvalifikatsiooninõuetele, omavad nõuetekohaseid diplomeid ja kutsetunnistusi ning on kantud munsterrolli.
 
-(2) Laevapere liikmena võib vastaval ametikohal töötada isik, kes on saanud nõuetekohase väljaõppe ning kellele on õigusaktis nõutud juhul väljastatud vastav meresõidudiplom, kutsetunnistus või muu tunnistus. Alla 12-meetrise kogupikkusega laeva võib juhtida isik, kellel on väikelaevajuhi tunnistus või muu laevajuhi meresõidudiplom või kutsetunnistus.
+(2) Laevapere liikmena võib asjaomasel ametikohal töötada isik, kes on saanud nõuetekohase väljaõppe ning kellele on õigusaktis nõutud juhul väljastatud asjaomane meresõidudiplom, kutsetunnistus või muu tunnistus. Alla 12-meetrise kogupikkusega laeva, välja arvatud reisilaeva, juhtimiseks piisab väikelaevajuhi tunnistusest.
 
-(3) Laeva juhtkonna liikme meresõidudiplomi ja kutsetunnistuse juurde kuulub Transpordiameti väljastatud kinnitusleht, mis annab õiguse töötada kinnituslehel märgitud ametikohal.
+(3) Laeva juhtkonna liikme meresõidudiplomi ja kutsetunnistuse juurde kuulub Transpordiameti väljastatud kinnitusleht, mis annab õiguse töötada kinnituslehel märgitud ametikohal. Kinnituslehte ei nõuta kohalikku rannasõitu tegeval alla 200-se kogumahutavusega laeval, välja arvatud reisilaeval, töötavalt laeva juhtkonna liikmelt.
 
 (4) Miinimumkoosseis on vähim arv spetsialiste, keda on vaja laeva ohutuks kasutamiseks.
 
@@ -12,7 +12,7 @@
 
 (5¹) Siseveelaevade miinimumkoosseisu määramise nõuded kehtestab valdkonna eest vastutav minister.
 
-(6) Reisilaeva miinimumkoosseis peab hädaolukorras tagama reisijate ohutuse ja evakueerimise. Reeder esitab miinimumkoosseisu kehtestamiseks Transpordiametile häireplaani ning korraldab laeval Transpordiameti järelevalveametnike osavõtul õppuse.
+(6) Reisilaeva miinimumkoosseis peab tagama laeval viibivate isikute ohutuse ja vajaduse korral evakueerimise.
 
 (7) Laevasõitu oluliselt ohustava teo eest võib laeva juhtkonna liikme meresõidudiplomi või kutsetunnistuse kinnituslehe kehtivuse peatada või kehtetuks tunnistada.
 

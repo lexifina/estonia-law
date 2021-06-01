@@ -2,9 +2,9 @@
 
 (1) Väikelaeva, alla 12-meetrise kogupikkusega laeva ja jeti registreerimise kohta väljastab Transpordiamet registreerimistunnistuse ja annab registreerimisnumbri.
 
-(2) Vajaduse korral väljastab Transpordiamet teisaldatava registreerimismärgi. Teisaldatava registreerimismärgi võib väljastada väikelaevu ja alla 12-meetrise kogupikkusega laevu valmistavale või uute väikelaevade ja alla 12-meetrise kogupikkusega laevade hulgi- ja jaemüügi õigusega ettevõtjale.
+(2) Vajaduse korral väljastab Transpordiamet teisaldatava registreerimismärgi. Teisaldatava registreerimismärgi võib väljastada väikelaevu, alla 12-meetrise kogupikkusega laevu ja jette valmistavale või uute väikelaevade, alla 12-meetrise kogupikkusega laevade ning jettide hulgi- ja jaemüügi õigusega ettevõtjale.
 
-(3) Teisaldatavat registreerimismärki tohib kasutada ainult Eestisse müügiks toodud või Eestis valmistatud väikelaeva ja alla 12-meetrise kogupikkusega laeva müügieelsel proovi- või katsesõidul.
+(3) Teisaldatavat registreerimismärki tohib kasutada ainult Eestisse müügiks toodud või Eestis valmistatud väikelaeva, alla 12-meetrise kogupikkusega laeva ja jeti müügieelsel proovi- või katsesõidul.
 
 (4) Registreerimisnumber ja teisaldatav registreerimismärk peavad olema nõuetekohaselt paigaldatud.
 

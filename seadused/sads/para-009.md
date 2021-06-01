@@ -2,7 +2,7 @@
 
 (1) Akvatooriumi piire muudab ja akvatooriumi määramise tunnistab kehtetuks akvatooriumi määraja.
 
-(2) Kui akvatooriumi määrab Vabariigi Valitsus, siis võib akvatooriumi piiride muutmist või akvatooriumi määramise kehtetuks tunnistamist taotleda sadama pidaja, Transpordiamet ja valla- või linnavolikogu. Taotlus esitatakse Majandus- ja Kommunikatsiooniministeeriumile.
+(2) Kui akvatooriumi määrab valdkonna eest vastutav minister, siis võib akvatooriumi piiride muutmist või akvatooriumi määramise kehtetuks tunnistamist taotleda sadama pidaja, Transpordiamet ja valla- või linnavolikogu.
 
 (3) Valla- või linnavolikogu määratud akvatooriumi piiride muutmist või akvatooriumi määramise kehtetuks tunnistamist võib taotleda sadama pidaja, Transpordiamet ja valla- või linnavalitsus. Taotlus esitatakse valla- või linnavalitsusele. Kui taotleja on valla- või linnavalitsus, esitatakse taotlus valla- või linnavolikogule.
 
@@ -26,7 +26,7 @@
 
 - 3) akvatoorium või sadamasisese veeliikluse korraldus ei taga läbipääsu akvatooriumist, kui see on ainuvõimalik tee piirnevasse või ühise sissesõiduteega sadamasse või kui ilma veesõidukit ohtu seadmata või kahjustamata ei ole võimalik jõuda piirnevasse või ühise sissesõiduteega sadamasse;
 
-- 4) akvatooriumi kaldapiiripunktid asuvad väljaspool sadama pidaja omandis oleva või muul õiguslikul alusel kasutatava kinnistu või riigi omandis oleva maaüksuse puhul sadama pidaja valduses oleva maaüksuse piire ja puudub piirneva kinnistu või maatüki omaniku notariaalselt kinnitatud nõusolek;
+- 4) akvatooriumi kaldapiiripunktid asuvad väljaspool sadama pidaja omandis oleva või muul õiguslikul alusel kasutatava kinnistu või riigi omandis oleva maaüksuse puhul sadama pidaja valduses oleva maaüksuse piire ja puudub piirneva kinnistu või maatüki omaniku notariaalselt kinnitatud või digitaalselt allkirjastatud nõusolek;
 
 - 5) ühise akvatooriumi korral puudub käesoleva seaduse § 6 lõikes 4 nimetatud kokkulepe ja ühise akvatooriumi kasutamise kord või
 
@@ -36,8 +36,8 @@
 
 - 1) esineb käesoleva paragrahvi lõike 6 punktis 1, 2, 3, 5 või 6 loetletud asjaolu, kuid akvatooriumi piiride muutmine ei ole võimalik;
 
-- 2) sadamas ei ole viie aasta jooksul sadamateenuseid osutatud;
+- 2) väikesadamas lõpetatakse tasulise sadamateenuse osutamine;
 
 - 3) esineb põhjendatud avalik huvi akvatooriumi määramise kehtetuks tunnistamiseks.
 
-(8) Akvatooriumi määramise kehtetuks tunnistamisel kustutatakse sadam sadamaregistrist.
+(8) [Kehtetu]

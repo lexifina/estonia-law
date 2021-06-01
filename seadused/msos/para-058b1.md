@@ -6,30 +6,26 @@
 
 - 2) valdama eesti keelt B2- või sellele vastaval tasemel ja inglise keelt tööülesannete täitmiseks vajalikul tasemel;
 
-- 3) olema läbinud vähemalt piirangutega raadioside operaatori (ROC) kursuse ning radari ja automaatradarmärkuri (ARPA) kasutamise kursuse ning omama vastavaid tunnistusi;
+- 3) olema läbinud vähemalt piirangutega raadiosideoperaatori kursuse ning radarnavigatsiooni ja automaatradarmärkuri (ARPA) ning elektronkaartide kuva- ja informatsioonisüsteemi (ECDIS) kasutamise kursuse ning omama vastavaid tunnistusi;
 
 - 4) vastama käesoleva seaduse § 26 lõike 7 alusel kehtestatud laevajuhi tervisenõuetele.
 
 (2) Lootsikandidaat võib taotleda sadamalootsi või merelootsi kutset, kui ta on läbinud lootsimise praktika, mis seisneb osalemises vähemalt 150 lootsimises, millest vähemalt 75 on praktilised lootsimised merelootsi või vanemmerelootsi juhendamisel sadama akvatooriumil või vastavas lootsimispiirkonnas.
 
-(3) Sadamaloots võib taotleda merelootsi kutset, kui ta on omandanud küllaldase kogemuse praktilises laevade lootsimises merelootsi või vanemmerelootsi juhendamisel vastavas lootsimispiirkonnas.
+(3) Sadamaloots võib taotleda merelootsi kutset, kui ta on osalenud vähemalt 75 praktilises lootsimises merelootsi või vanemmerelootsi juhendamisel vastavas lootsimispiirkonnas.
 
-(4) Mereloots võib taotleda vanemmerelootsi kutset, kui ta on töötanud lootsimispiirkonnas merelootsina vähemalt viis aastat või teostanud vähemalt 1800 lootsimist ning selle aja kestel ei ole tema süül esinenud laevaõnnetust, ohtlikku juhtumit ega lootsimisega seotud meresõiduohutuse nõuete rikkumist.
+(4) Mereloots võib taotleda vanemmerelootsi kutset, kui ta on töötanud lootsimispiirkonnas merelootsina vähemalt nelja aasta jooksul ja teostanud vähemalt 1000 lootsimist, millest vähemalt kümme on praktilised lootsimised vanemmerelootsi juhendamisel.
 
 (5) Avamerelootsi kutset võib taotleda isik, kes on töötanud kaptenina või vanemtüürimehena laeval kogumahutavusega 3000 ja enam vähemalt kuus aastat või merelootsina vähemalt kuus aastat ja omab vanemmerelootsi kutset.
 
+(5¹) Lootsikandidaat või loots võib taotleda käesoleva paragrahvi lõikes 2, 3, 4 või 5 nimetatud lootsi kutset, kui viimase 12 kuu jooksul enne vastava taotluse esitamist ei ole lootsikandidaadi või lootsi tegevuse või tegevusetuse tõttu toimunud lootsimisega seotud meresõiduohutuse nõuete rikkumist, ohtlikku juhtumit ega laevaõnnetust, millega käesoleva seaduse § 62 lõike 3 kohaselt tekib lootsi või lootsikandidaadi vastutus.
+
 (6) Lootsi kutse saamiseks või kvalifikatsiooniastme tõstmiseks tuleb sooritada kvalifikatsioonieksam, millel kontrollitakse lootsikandidaadi või lootsi teadmisi ja oskusi. Kvalifikatsioonieksami korraldab Transpordiamet.
 
-(7) Lootsi kvalifikatsiooninõuetele vastavust tõendav lootsi kutsetunnistus kehtib viis aastat. Kutsetunnistusele kantakse lootsimispiirkonnad, sadamad, lootsimise piirangud ja tunnistuse kehtivusaeg. Lootsimispiirkonnad sõltuvad lootsi ettevalmistuse tasemest.
+(7) Lootsi kvalifikatsiooninõuetele vastavust tõendav kutsetunnistus kehtib viis aastat. Kutsetunnistusele lisatakse tingimused, milleks on lootsimispiirkonnad, sadamad ja muud lootsi ettevalmistuse tasemest sõltuvad lootsimise piirangud.
 
-(8) Valdkonna eest vastutav minister kehtestab:
+(7¹) Merelootsi kutsetunnistuse esmakordsel väljaandmisel kantakse tunnistusele piirang lootsida mitte suuremat kui 25 000-se kogumahutavusega kemikaali-, veeldatud gaasi või naftatankerit ning mitte suuremat kui 50 000-se kogumahutavusega muud laeva.
 
-- 1) lootsi kvalifikatsiooniastme taotlemise ja kutsetunnistuse väljaandmise, muutmise, kehtivusaja pikendamise, kehtivuse peatamise ning kehtetuks tunnistamise korra;
-
-- 2) lootsikandidaadi ja lootsi eksamineerimise korra;
-
-- 3) lootsieriala õppekava;
-
-- 4) kutsetunnistuse vormi.
+(8) Lootsi kvalifikatsiooniastme taotlemise, lootsi kutsetunnistuse väljaandmise ja lootsikandidaadi ja lootsi eksamineerimise korra ning eksamiküsimuste teemade loetelu ja kutsetunnistusele kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (9) Lootsi kvalifikatsioonieksami vastuvõtmise eest ja lootsi kutsetunnistuse väljaandmise eest tuleb tasuda riigilõivu.

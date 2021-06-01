@@ -1,6 +1,6 @@
 # § 5. Akvatooriumi määramine
 
-(1) Akvatooriumi määrab Vabariigi Valitsus. Akvatooriumi määramisel kehtestab Vabariigi Valitsus korraldusega akvatooriumi piirid.
+(1) Akvatooriumi määrab valdkonna eest vastutav minister. Akvatooriumi määramisel kehtestab valdkonna eest vastutav minister käskkirjaga akvatooriumi piirid.
 
 (2) Kohalikule omavalitsusüksusele kuuluval laevatataval siseveekogul asuva sadama akvatooriumi määrab kohaliku omavalitsusüksuse volikogu. Akvatooriumi määramisel kehtestab volikogu otsusega akvatooriumi piirid.
 

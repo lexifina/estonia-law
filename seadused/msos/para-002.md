@@ -4,13 +4,17 @@ Käesoleva seaduse tähenduses on:
 
 - 1) veesõiduk – ujuvvahend, mis on mõeldud veekogul liiklemiseks, sealhulgas teisaldatav ujuvvahend;
 
+- 1¹) teisaldatav ujuvvahend – ujuvvahend, millel puuduvad käiturid, mis võimaldaksid sellel iseseisvalt liigelda;
+
 - 2) laev – veesõiduk, mida kasutatakse majandustegevuseks, riigihaldusülesannete täitmiseks või kutsekoolituseks, välja arvatud käesoleva paragrahvi punktis 3 nimetatud väikelaev. Laevana käsitatakse ka üle 24-meetrise kogupikkusega veesõidukit, mida kasutatakse vaba aja veetmiseks;
 
-- 3) väikelaev – veesõiduk kogupikkusega 2,5–24 meetrit (näiteks paat, purjejaht, kaater ja muu selline), mida kasutatakse vaba aja veetmiseks või sportimiseks. Väikelaevana käsitatakse ka 2,5–24-meetrise kogupikkusega veesõidukit, millega korraldatakse tasu eest vabaajareise või mida renditakse vabaajareisideks või sportimiseks või kasutatakse väikelaevajuhtide koolituseks või esitletakse müügi eesmärgil, kui see veesõiduk ei vea üle 12 reisija (edaspidi väikelaev, millega korraldatakse tasu eest vabaajareise). Väikelaevana ei käsitata võistlusspordiks ja treeninguteks kasutatavat spordialaliidu poolt vastavalt märgistatud veesõidukit (näiteks jett, purjelaud, purjejaht, võistlusjaht ja muu selline), primitiivse konstruktsiooniga veesõidukit (näiteks ruhi, ruup, süst, kanuu, vesijalgratas ja muu selline) ning erikonstruktsiooniga veesõidukit;
+- 3) väikelaev – veesõiduk kogupikkusega 2,5–24 meetrit (näiteks paat, purjejaht ja kaater), mida kasutatakse vaba aja veetmiseks. Väikelaevana käsitatakse ka 2,5–24-meetrise kogupikkusega veesõidukit, millega korraldatakse tasu eest vabaajareise või mida renditakse vabaajareisideks, kui see veesõiduk ei vea üle 12 reisija (edaspidi väikelaev, millega korraldatakse tasu eest vabaajareise), ning veesõidukit, mida kasutatakse väikelaevajuhtide koolituseks. Väikelaevana ei käsitata võistlusspordiks ja treeninguks kasutatavat spordialaliidu märgistatud veesõidukit (näiteks jett, purjelaud ja võistluspurjekas) ning primitiivse konstruktsiooniga veesõidukit (näiteks ruhi, ruup, süst, kanuu ja vesijalgratas);
 
 - 4) reisiparvlaev – merereise tegev sõidukite peale- ja mahasõitmise vahenditega reisilaev;
 
-- 5) kiirreisilaev – majandustegevuseks kasutatav kiirlaev, mille mõiste on toodud 1974. aasta rahvusvahelises konventsioonis inimelude ohutusest merel ning selle konventsiooni kehtivates protokollides ja hilisemates muudatustes (edaspidi rahvusvaheline konventsioon inimelude ohutusest merel) ning mis veab üle 12 reisija;
+- 5) kiirreisilaev – majandustegevuseks kasutatav kiirlaev, mis on määratletud 1974. aasta rahvusvahelises konventsioonis inimelude ohutusest merel ning selle konventsiooni kehtivates protokollides ja hilisemates muudatustes (edaspidi rahvusvaheline konventsioon inimelude ohutusest merel) ning mis veab üle 12 reisija, välja arvatud kohalikus rannasõidus sõitev käesoleva seaduse § 19 lõike 6 alusel kehtestatud õigusaktis nimetatud B-, C- või D-klassi reisilaev, mille teoreetilisele veeliinile vastav veeväljasurve on alla 500 kuupmeetri ning suurim kiirus on alla 20 sõlme;
+
+- 5¹) õppelaev – laevapere liikmete väljaõppeks ja meresõidupraktika sooritamiseks kasutatav ning vastavalt seadistatud ja mehitatud laev;
 
 - 6) erikonstruktsiooniga veesõiduk – veesõiduk kogupikkusega kuni 24 meetrit, mis oma omadustelt ei täida muude käesoleva paragrahvi punktides 3, 7 ja 8 nimetatud veesõidukite nõudeid ning kriteeriume, sealhulgas kaugjuhitav veesõiduk ning eksperimentaalveesõiduk (näiteks veesuusarobot, surfjett ja muu selline);
 
@@ -26,21 +30,21 @@ Käesoleva seaduse tähenduses on:
 
 - 10¹) laevatee – veetee osa, mis on veeliikluseks sobivaim ning navigatsiooniteabes avaldatud ja vajaduse korral looduses tähistatud;
 
-- 11) laevatatavad siseveed (edaspidi siseveed) – Narva jõgi, Peipsi järv, Lämmijärv, Pihkva järv, Emajõgi, Võrtsjärv ja Väike-Emajõgi Võrtsjärvest kuni Jõgeveste sillani, Pärnu jõgi suudmest kuni Reiu jõe suudmeni, Sauga jõgi suudmest kuni Vana-Pärnu jalakäijate sillani, Reiu jõgi suudmest kuni raudtee sillani, Nasva jõgi suudmest kuni 58°13,9'N laiuskraadini, Kasari jõgi suudmest kuni Kloostri sillani, Tuudi jõgi suudmest kuni Kirikuküla sillani, Pirita jõgi suudmest kuni ristlõikeni laiuskraadil 59°27,864'N ja Purtse jõgi suudmest kuni 59°26,059'N laiuskraadini;
+- 11) [Kehtetu]
 
-- 12) volitatud klassifikatsiooniühing – laeva tehnilist järelevalvet teostav ühing, kes juhindub oma tegevuses Eestis kehtivatest õigusaktidest, rahvusvahelistest konventsioonidest ja enda kehtestatud reeglitest ning kellega Transpordiamet on sõlminud lepingu Eesti riigilippu kandvate laevade tehnilise järelevalve teostamiseks ja neile tunnistuste väljastamiseks;
+- 12) volitatud klassifikatsiooniühing – juriidiline isik, kellega Transpordiamet on Eesti riigilippu kandvale laevale ja reederile seaduses nimetatud dokumendi väljastamiseks ning nende suhtes toimingu tegemiseks seaduses sätestatud volituste ulatuses sõlminud halduslepingu ja kes juhindub oma tegevuses Eestis kehtivatest õigusaktidest, rahvusvahelistest konventsioonidest ja enda kehtestatud reeglitest;
 
-- 13) klassifitseeritud laev – laev, mis kuulub klassifikatsiooniühingu järelevalve alla;
+- 13) [Kehtetu]
 
-- 14) klassifitseerimata laev – laev, mis kuulub Transpordiameti järelevalve alla;
+- 14) [Kehtetu]
 
 - 15) kohalik rannasõit – meresõit rannikulähedastes vetes kuni 20 meremiili kaugusel kaldast, kuid mitte väljaspool Eesti merealasid;
 
-- 16) ohtlik last – pakitult või mahtlastina veetav kemikaal või kemikaali sisaldav toode, materjal või valmistoode, mis sadamas käitlemisel või mereveol või sisevetel vedamisel võib ohustada inimese elu või kahjustada tema tervist või vara või keskkonda;
+- 16) ohtlik last – pakitult või mahtlastina veetav kemikaal või kemikaali sisaldav toode, materjal või valmistoode, mis sadamas käitlemisel või mereveol või laevatatavatel sisevetel vedamisel võib ohustada inimese elu või kahjustada tema tervist või vara või keskkonda;
 
 - 17) laevaagent – juriidiline või füüsiline isik, kes esindab reederit;
 
-- 18) volitatud turvalisusorganisatsioon – laeva turvalisuse plaani väljatöötav või kooskõlastav, laeva turvalisuse riskianalüüsi tegev või turvaülevaatust teostav ettevõtja, kes juhindub oma tegevuses Eestis kehtivatest õigusaktidest ja rahvusvahelistest konventsioonidest ning kes vastab rahvusvahelise konventsiooni inimelude ohutusest merel ja selle konventsiooni alusel kehtestatud «Rahvusvahelise laeva ja sadamarajatiste turvalisuse koodeksi» nõuetele ning kellega juhul, kui ettevõtja soovib kooskõlastada Eesti riigilippu kandvate laevade turvalisuse plaane või teostada nimetatud laevade turvaülevaatust, on Transpordiamet sõlminud lepingu Eesti riigilippu kandvate laevade turvalisuse plaanide kooskõlastamiseks või nimetatud laevade turvaülevaatuste teostamiseks ja neile tunnistuste väljastamiseks;
+- 18) volitatud turvalisusorganisatsioon – laeva turvaplaani väljatöötav või kooskõlastav, laeva turvalisuse riskianalüüsi tegev või turvaülevaatust teostav ettevõtja, kes juhindub oma tegevuses Eestis kehtivatest õigusaktidest ja rahvusvahelistest konventsioonidest ning kes vastab rahvusvahelise konventsiooni inimelude ohutusest merel ja selle konventsiooni alusel kehtestatud «Rahvusvahelise laeva ja sadamarajatiste turvalisuse koodeksi» nõuetele ning kellega juhul, kui ettevõtja soovib kooskõlastada Eesti riigilippu kandvate laevade turvaplaane või teostada nimetatud laevade turvaülevaatust, on Transpordiamet sõlminud lepingu Eesti riigilippu kandvate laevade turvaplaanide kooskõlastamiseks või nimetatud laevade turvaülevaatuste teostamiseks ja neile tunnistuste väljastamiseks;
 
 - 19) regulaarreis – merereis avalikustatud reisigraafiku alusel või nii korrapäraselt või sageli, et avaldub tema ilmne regulaarsus;
 
@@ -50,15 +54,17 @@ Käesoleva seaduse tähenduses on:
 
 - 22) lähisõit – meresõit Läänemerel, sisenemiseta Kieli kanalisse ja jäädes Kattegati väinas Skageni neeme paralleelist lõuna poole;
 
-- 23) sõidupiirkond – laeva või väikelaeva lubatud kaugenemine sadamast, varjumispaigast või kaldast, mis piirangu korral määratakse meremiilides, sisevetel kilomeetrites ja mille määramisel arvestatakse laeva või väikelaeva konstruktsiooni, seadmeid, püstuvuse näitajaid, ohutusvarustust ning varusid;
+- 23) sõidupiirkond – laeva või väikelaeva lubatud kaugenemine sadamast, varjumispaigast või kaldast, mis piirangu korral määratakse meremiilides, laevatatavatel sisevetel kilomeetrites ja mille määramisel arvestatakse laeva või väikelaeva konstruktsiooni, seadmeid, püstuvuse näitajaid, ohutusvarustust ning varusid;
 
 - 24) kogupikkus ehk üldpikkus (LOA – length over all, meetrites) – vahekaugus laeva kõige ahtri- ja vööripoolsemate punktide vahel, kus vöör hõlmab kere veekindlaid konstruktsioone, pakki ja umbreelingut, kuid mitte pukspriiti ja kaitsereelingut, ning ahter hõlmab kere veekindlaid konstruktsioone, ahtripeeglit, puppi, traali rampi ja umbreelingut, kuid mitte kaitsereelingut, käiturit, roolilehte, tuukritreppi ja platvormi;
 
-- 25) ajalooline laev – laev, mille vanus ületab reisilaeval 35 aastat ja muul laeval 40 aastat ning millel ei ole tehtud olulisi ümberehitusi ja millel valdavalt on säilitatud ehitusaegsed materjalid, või sellise laeva või laevatüübi koopia, mille ehitamisel on kasutatud originaaliga sarnaseid ehitusmaterjale;
+- 25) ajalooline laev – enne 1965. aastat projekteeritud laev, mis on valdavalt ehitatud algupärastest materjalidest ja millel ei ole tehtud olulisi ümberehitusi, või sellise laeva või laevatüübi koopia, mille ehitamisel on kasutatud originaaliga sarnaseid ehitusmaterjale ning millega on võimalik edasi anda ajaloolisi meresõiduoskusi ja -tavasid. Ajaloolise laevana käsitatakse ka enne 1965. aastat projekteeritud laeva, mis ei vasta esimeses lauses loetletud kriteeriumidele, kuid mis on meresõidukultuuri ja -ajaloo säilitamise seisukohalt tähtis;
 
 - 26) eripiirkond – piiritletud veeala, mis on määratud mingiks tegevuseks või kus rakendatakse piiranguid või keelustatakse teatud tegevus;
 
 - 27) varjumispaik – merehätta sattumist vältida püüdva või merehädas oleva laeva varjumiseks määratud sadam, sadama osa, kai, ankruala või muu kaitstud piirkond;
+
+- 27¹) ankruala – navigatsiooniteabes avaldatud piirkond, mis on määratud laeva ankrus seismiseks;
 
 - 28) mereõppeasutus – laevapere liikmete tasemeõpet (kutse- ja kõrgharidus) ning täienduskoolitust korraldav ja teadmisi ning oskusi hindav isik;
 

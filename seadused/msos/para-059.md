@@ -10,6 +10,6 @@
 
 (5) Kapteni ja lootsi koostöösse sekkumine on keelatud.
 
-(6) Loots ja lootsitava laeva kapten suhtlevad omavahel inglise keeles, kui loots ja kapten ei ole kokku leppinud teisiti. Kui loots annab lootsitava laeva kapteni nõusolekul laeva juhtimiseks vajalikke juhiseid otse täitjale või puksiiri või muu lootsitava laeva juhtimises osaleva laeva kaptenile, peab ta juhised andma või dubleerima neid inglise keeles, kui loots ja lootsitava laeva kapten ei ole kokku leppinud teisiti.
+(6) Loots ja lootsitava laeva kapten suhtlevad omavahel inglise keeles, kui loots ja kapten ei ole kokku leppinud teisiti. Kui loots annab lootsitava laeva kapteni nõusolekul laeva juhtimiseks vajalikke juhiseid otse täitjale või vedurlaeva või muu lootsitava laeva juhtimises osaleva laeva kaptenile, peab ta juhised andma või dubleerima neid inglise keeles, kui loots ja lootsitava laeva kapten ei ole kokku leppinud teisiti.
 
 (7) Laeva sisenemisel laevaliiklusteeninduse piirkonnas asuvasse kohustusliku lootsimise piirkonda ja väljumisel laevaliiklusteeninduse piirkonnas asuvast sadamast peab kapten laevaliikluse korraldamise süsteemi operaatorile teatama lootsitasõidu loa omaja nime, reisilaeval ka vanemtüürimehe nime. Informatsiooni võib saata laevaliikluse korraldamise süsteemi operaatorile ka eelnevalt elektrooniliselt.

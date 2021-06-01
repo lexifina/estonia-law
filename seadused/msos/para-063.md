@@ -6,7 +6,7 @@ Lootsil on õigus:
 
 - 2) kasutada laeva side- ja navigatsioonivahendeid;
 
-- 3) kontrollida lootsikviitungi täitmise õigsust;
+- 3) [Kehtetu]
 
 - 4) tasuta toitlustamisele ja majutamisele laeval;
 
