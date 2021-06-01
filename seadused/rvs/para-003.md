@@ -28,7 +28,7 @@
 
 (2) Riigile kuuluvale maaüksusele, mida ei ole kinnistatud, ehitisele ja selle mõttelisele või reaalosale kuni ehitise aluse ja selle teenindamiseks vajaliku maatüki kandmiseni kinnistusraamatusse, samuti riigile kuuluvale laevale, mida ei ole laeva lipuõiguse ja laevaregistrite seaduse alusel kinnistatud, kohaldatakse kinnisasja sätteid.
 
-(3) Käesolevas seaduses vallasasja kohta sätestatut kohaldatakse ka varaliselt hinnatavale õigusele.
+(3) Käesolevas seaduses vallasasja kohta sätestatut kohaldatakse ka varaliselt hinnatavale õigusele, välja arvatud riigi tarkvarale, kui see antakse avalikkusele tasuta kasutamiseks käesoleva seaduse 3. peatüki 2. jaos sätestatud korras.
 
 (4) Käesolevas seaduses väärtpaberite kohta sätestatut kohaldatakse ka osaühingu osa ja lepingulise fondi osaku või lepingulise fondi rahaliselt hinnatavate õiguste ja kohustuste suhtes, kui seaduses ei ole sätestatud teisiti. Lepingulises fondis osalemisele kohaldatakse käesolevas seaduses riigi eraõiguslikus juriidilises isikus aktsionäri või osanikuna osalemise kohta sätestatut.
 
