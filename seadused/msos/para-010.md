@@ -1,3 +1,7 @@
-# § 10. Tegevusloa kontrolliese
+# § 10. Teatamiskohustus
 
-Ettevõtjale antakse tegevusluba, kui ta vastab käesolevas seaduses ning rahvusvahelistes meresõiduohutust reguleerivates konventsioonides sätestatud nõuetele.
+Ettevõtja peab esitama Transpordiametile majandustegevusteate järgmistel tegevusaladel tegutsemiseks:
+
+- 1) kemikaalitankerite lastioperatsioonide ülevaatus;
+
+- 2) laevade agenteerimine.

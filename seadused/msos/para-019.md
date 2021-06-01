@@ -1,21 +1,27 @@
-# § 19. Laeva projekteerimise, ehitamise ja seadistamise nõuded
+# § 19. Laeva projekteerimise, ehitamise, seadistamise ja remontimise nõuded
 
-(1) Laev projekteeritakse, ehitatakse ja seadistatakse rahvusvaheliste konventsioonide nõuete ning klassifikatsiooniühingute reeglite alusel.
+(1) Laev projekteeritakse, ehitatakse, seadistatakse ja remonditakse käesoleva seaduse ja rahvusvaheliste konventsioonide nõuete ning klassifikatsiooniühingute reeglite alusel.
 
-(2) Transpordiamet teostab riiklikku järelevalvet laevade projekteerimise, ehitamise ja seadistamise üle.
+(2) Transpordiamet teostab riiklikku järelevalvet ja volitatud klassifikatsiooniühing teostab järelevalvet laevade projekteerimise, ehitamise, seadistamise ja remontimise üle.
 
-(3) Transpordiamet tunnustab volitatud klassifikatsiooniühingu pädevust teostada järelevalvet laevade projekteerimise, ehitamise ja seadistamise üle, kui see vastab rahvusvaheliste konventsioonide ja käesoleva seaduse nõuetele.
+(3) Transpordiamet võib käesoleva seaduse 3., 4., 5., 7. ja 10. peatüki sätted jätta kohaldamata või kohaldada neid osaliselt, kui on tagatud laeva ohutus. Erandi tegemisel arvestab Transpordiamet laeva püstuvust, konstruktsiooni, sõidupiirkonda ja sõidupiirkonna hüdrometeoroloogilist eripära.
 
-(4) [Kehtetu]
+(4) 24-meetrise või suurema pikkusega kalalaeva sõidupiirkonnad ning vastavuse tunnistusele, vabastuse tunnistusele ja varustuse nimekirja kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Kalalaevade ohutusnõuded, sõidupiirkonnad ning vastavuse tunnistuse, vabastuse tunnistuse ja varustuse nimekirja vormid kehtestab valdkonna eest vastutav minister.
+(5) Valdkonna eest vastutav minister kehtestab määrusega ohutusnõuded:
 
-(6) Klassifitseerimata laevade seadistamise ja varustamise nõuded ning ohutusnõuded kehtestab valdkonna eest vastutav minister.
+- 1) 12-meetrise ja suurema kogupikkusega kalalaevale;
 
-(6¹) Transpordiamet võib klassifitseerimata laevade puhul käesoleva seaduse 3., 4., 5., 7. ja 10. peatüki sätted jätta kohaldamata või kohaldada osaliselt, kui on tagatud laeva ohutus. Sellisel juhul arvestab Transpordiamet laeva püstuvust, konstruktsiooni, sõidupiirkonda ja sõidupiirkonna hüdrometeoroloogilist eripära.
+- 2) alla 24-meetrise pikkusega reisilaevale;
 
-(6²) Käesoleva paragrahvi lõike 6 alusel kehtestatud nõudeid rakendatakse klassifitseeritud laevade varustusele niivõrd, kuivõrd varustusele esitatavad nõuded ei ole sätestatud rahvusvahelistes konventsioonides ega klassifikatsiooniühingu reeglites.
+- 3) alla 500-se kogumahutavusega kaubalaevale;
 
-(7) Sõja- ja piirivalvelaevade ning muude riigihaldusülesandeid täitvate laevade seadistamise ja varustamise nõuded side- ja navigatsioonivahendite osas kehtestab Vabariigi Valitsus.
+- 4) käesoleva lõike punktides 1–3 nimetamata laevale niivõrd, kuivõrd need ei ole sätestatud käesoleva paragrahvi lõigete 4 ja 6 alusel kehtestatud või muus õigusaktis või rahvusvahelises konventsioonis.
 
-(8) Käesoleva paragrahvi lõiget 5 kohaldatakse ka välisriigi lippu kandvale Eesti territoriaal- ja sisemerel ning sisevetel kala püüdvale ja püütud kala Eesti sadamas lossivale kalalaevale.
+(6) Kohalikku rannasõitu tegeva reisilaeva ohutusnõuded, reisilaevade klassid, sõidupiirkonnad ja ohutuse tunnistusele kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
+
+(7) Sõjalaeva ja enne 2011. aasta 1. jaanuari soetatud politseiasutuse laeva side- ja navigatsioonivahenditega seadistamise ja varustamise nõuded kehtestab Vabariigi Valitsus määrusega.
+
+(8) Käesoleva paragrahvi lõiget 4 ja lõike 5 punkti 1 kohaldatakse ka välisriigi lippu kandvale Eesti territoriaal- ja sisemerel ning sisevetel kala püüdvale ja püütud kala Eesti sadamas lossivale kalalaevale.
+
+(9) Käesoleva paragrahvi lõiget 6 kohaldatakse ka välisriigi lippu kandvale laevale.

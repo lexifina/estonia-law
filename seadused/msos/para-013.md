@@ -8,9 +8,9 @@
 
 - 2) täisülevaatus, mis tehakse üks kord 12 kuu jooksul seoses tunnistuste väljastamisega või nende kehtivuse kinnitamisega ja mis hõlmab ka laeva veealuse osa ülevaatust. Üks kord viie aasta jooksul tehakse täisülevaatuse käigus ka laeva veealuse osa dokiülevaatus, kui volitatud klassifikatsiooniühingu eeskirjad ja normid ei nõua dokiülevaatust sagedamini. Üle kümne aasta vanustel laevadel tehakse vähemalt kaks dokiülevaatust igas viieaastases ajavahemikus, kusjuures ülevaatustevaheline aeg ei või ületada 36 kuud, kui volitatud klassifikatsiooniühingu eeskirjad ja normid ei nõua dokiülevaatust sagedamini;
 
-- 3) täielik või osaline lisaülevaatus, mis tehakse sõltuvalt asjaoludest kas pärast laevaõnnetust, laeva ümberehitamist, laeva kasutusviisi muutmist või enne laeva kandmist Eestis registreerimist või kui selleks tekib vajadus;
+- 3) täielik või osaline lisaülevaatus, mis tehakse sõltuvalt asjaoludest kas pärast laevaõnnetust, laeva ümberehitamist, laeva kasutusviisi muutmist või enne laeva Eestis registreerimist või kui selleks tekib vajadus;
 
-- 4) reisiparvlaeva ja kiirreisilaeva külastusriigi poolne lisaülevaatus.
+- 4) reisiparvlaeva ja kiirreisilaeva külastusriigipoolne lisaülevaatus.
 
 (2¹) Käesoleva paragrahvi lõike 2 punktis 4 nimetatud lisaülevaatus jaguneb järgmiselt:
 
@@ -22,7 +22,7 @@
 
 - 4) lisaülevaatus, mis tehakse iga kord, kui laeva on suures ulatuses moderniseeritud või ümber ehitatud, kui on vahetunud reeder või laeva lipp või kui laev on viidud teise klassifikatsiooniühingu järelevalve alla.
 
-(2²) Eesti sadamatesse saabuvate ja neist väljuvate rahvusvahelisi regulaarreise tegevate või väljaspool kohalikku rannasõidupiirkonda riigisiseseid regulaarreise tegevate reisiparvlaevade ja kiirreisilaevade külastusriigipoolne lisaülevaatus viiakse läbi Transpordiameti ning külastusriigi ja lipuriigi pädevate asutuste koostöös.
+(2²) Eesti sadamatesse saabuvate ja neist väljuvate rahvusvahelisi regulaarreise tegevate või väljaspool kohalikku rannasõitu riigisiseseid regulaarreise tegevate reisiparvlaevade ja kiirreisilaevade külastusriigipoolne lisaülevaatus viiakse läbi Transpordiameti ning külastusriigi ja lipuriigi pädevate asutuste koostöös.
 
 (3) Reisiparvlaeva ja kiirreisilaeva külastusriigipoolse lisaülevaatuse tegemise ja kontrollimise korra ning lisaülevaatuse akti kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
@@ -38,7 +38,7 @@
 
 - 5) vähemalt kaks laeva veealuse osa ülevaatust, mis tehakse igas viieaastases ajavahemikus, kusjuures ülevaatustevaheline aeg ei või ületada 36 kuud, kui volitatud klassifikatsiooniühingu eeskirjad ja normid ei nõua ülevaatust sagedamini. Üks kord viie aasta jooksul tehakse täisülevaatuse käigus ka laeva veealuse osa dokiülevaatus, kui volitatud klassifikatsiooniühingu eeskirjad ja normid ei nõua dokiülevaatust sagedamini. Üle kümne aasta vanustel laevadel tehakse vähemalt kaks dokiülevaatust igas viieaastases ajavahemikus, kusjuures ülevaatustevaheline aeg ei või ületada 36 kuud, kui volitatud klassifikatsiooniühingu eeskirjad ja normid ei nõua dokiülevaatust sagedamini;
 
-- 6) täielik või osaline lisaülevaatus sõltuvalt asjaoludest kas pärast laevaõnnetust, laeva ümberehitamist, laeva kasutusviisi muutmist või enne laeva kandmist Eestis registreerimist või kui selleks tekib vajadus.
+- 6) täielik või osaline lisaülevaatus sõltuvalt asjaoludest kas pärast laevaõnnetust, laeva ümberehitamist, laeva kasutusviisi muutmist või enne laeva Eestis registreerimist või kui selleks tekib vajadus.
 
 (5) Laevale, mida on viimase 12 kuu jooksul laeva kontrollimiste käigus välisriigis kaks korda kinni peetud, tuleb korraldada hiljemalt ühe kuu möödudes viimasest kinnipidamisest täielik või osaline lisaülevaatus, mis ei pea hõlmama dokiülevaatust.
 

@@ -1,6 +1,6 @@
 # § 58. Lootsile esitatavad nõuded ja lootsi kvalifikatsiooniastmed
 
-(1) Loots on laevaliikluse piirkonna olusid tundev isik, kes annab kaptenile nõu laeva navigeerimiseks. Loots ei või olla lootsitava laeva laevapere liige.
+(1) Loots on laevaliikluse piirkonna olusid tundev isik, kes annab kaptenile nõu laeva navigeerimiseks. Loots ei või olla lootsitava laeva laevapere liige ega teenindatava sadama kapten.
 
 (2) Lootsina võib töötada isik, kellel on 3000-se ja suurema kogumahutavusega laeva kapteni või vanemtüürimehe meresõidudiplom või väiksema kui 3000-se kogumahutavusega laeva kapteni meresõidudiplom.
 
@@ -10,7 +10,7 @@
 
 - 1) sadamaloots – laevade lootsimine sadama akvatooriumil;
 
-- 2) mereloots – laevade lootsimine lootsimispiirkonna ulatuses sõltuvalt lootsi kutsetunnistusele kantud piirangutest;
+- 2) mereloots – laevade lootsimine lootsimispiirkonna ulatuses sõltuvalt kutsetunnistusele kantud piirangutest, kuid mitte suuremate kui 100 000-se kogumahutavusega laevade lootsimine;
 
 - 3) vanemmereloots – laevade lootsimine lootsimispiirkonna ulatuses ilma piiranguteta;
 

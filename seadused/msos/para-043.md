@@ -10,7 +10,7 @@
 
 (5) Transpordiamet tunnustab volitatud klassifikatsiooniühingu määratud minimaalset vabaparrast ja Eesti riigilippu kandvale laevale kantud volitatud klassifikatsiooniühingu vabaparda tähist, kui need vastavad rahvusvaheliste konventsioonide ja käesoleva seaduse nõuetele.
 
-(6) Alla 24-meetrise pikkusega laeva minimaalse vabaparda määramise nõuded kehtestab valdkonna eest vastutav minister.
+(6) Alla 24-meetrise pikkusega laeva minimaalse vabaparda määramise nõuded ning tekklaeva pikkusega 15 meetrit ja enam, tekklaeva pikkusega alla 15 meetri ja tekita laeva vabapardamärgi tunnistusele kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (6¹) Käesoleva paragrahvi lõike 6 alusel kehtestatud nõudeid kohaldatakse Eesti riigilippu kandvale laevale.
 

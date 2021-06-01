@@ -10,4 +10,4 @@
 
 (5) Merematkeleping on mere-reisijaveoleping, mille kohaselt merematke organiseerija kohustub korraldama kindla programmiga kollektiivse huvireisi laeval (merematke) ja osutama reisijaile asjakohaseid teenuseid.
 
-(6) Regulaarse reisijateveo või regulaarse merematke korraldamisega võib tegeleda ainult reeder, keda tunnustatud klassifikatsiooniühing on tunnistanud vastavaks rahvusvahelise ohutu juhtimise koodeksi nõuetele ja kes on kindlustanud oma vastutuse reisijale tekitatud kahju eest käesolevas seaduses sätestatud vastutuse piirmäärade ulatuses, arvestades reisijate arvu, mida reisijateveol kasutatav laev võib pardale võtta.
+(6) Regulaarse reisijateveo või regulaarse merematke korraldamisega võib tegeleda ainult reeder, kes on kindlustanud oma vastutuse reisijale tekitatud kahju eest käesolevas seaduses sätestatud vastutuse piirmäärade ulatuses, arvestades reisijate arvu, mida reisijateveol kasutatav laev võib pardale võtta.

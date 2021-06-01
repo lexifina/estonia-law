@@ -6,15 +6,17 @@
 
 (1²) Käesolevas seaduses sätestatud tunnustatud arsti tegevuse üle teostab järelevalvet Terviseamet tervishoiuteenuste korraldamise seaduses sätestatud korras.
 
-(1³) Volitatud klassifikatsiooniühingu ning volitatud turvalisusorganisatsiooni tegevuse üle teostab riiklikku järelevalvet Transpordiamet.
+(1³) [Kehtetu]
 
-(2) Transpordiameti pädevuses on riiklik järelevalve laevade tehnilise seisukorra, ohutuse ja turvalisuse üle, deklareeritud sügavuste, navigatsioonimärgistuse ja muude rajatiste navigatsiooniteabele vastavuse üle ning Transpordiametilt tegevusloa saanud ettevõtja tegevuse üle kõigil loakohustusega tegevusaladel. Transpordiameti, politseiasutuse ning muu seaduses sätestatud järelevalveasutuse järelevalveametniku pädevuses on riiklik järelevalve väikelaevade ja jettide üle.
+(1⁴) Riiklikku järelevalvet mereõppeasutuse väljaõppe vastavuse üle käesoleva seaduse ning meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni nõuetele teostab Transpordiamet.
 
-(2¹) Transpordiamet teostab riiklikku järelevalvet laevaremondi üle klassifitseerimata laevadel.
+(2) Transpordiameti pädevuses on riiklik järelevalve laevade tehnilise seisukorra, ohutuse ja turvalisuse üle, deklareeritud sügavuste, navigatsioonimärgistuse ja muude rajatiste navigatsiooniteabele vastavuse üle, Transpordiametilt tegevusloa saanud ettevõtja tegevuse üle kõigil loakohustusega tegevusaladel ning lootsiteenuse nõuetele vastavuse üle. Transpordiameti, politseiasutuse ning muu seaduses sätestatud järelevalveasutuse järelevalveametniku pädevuses on riiklik järelevalve väikelaevade, alla 12-meetrise kogupikkusega laevade ja jettide üle.
 
-(2²) Käesoleva seaduse §-des 35¹, 35⁶, 37, 39 ja 39¹ ning § 45 lõikes 4 väikelaevale ja jetile sätestatud nõuete ning §-s 35⁴ sätestatud väikelaeva ohutusnõuete täitmise üle teostab riiklikku järelevalvet politseiametnik.
+(2¹) [Kehtetu]
 
-(3) Transpordiameti järelevalveametniku ametitõendi vormi kehtestab valdkonna eest vastutav minister. Järelevalveametniku ametitõendi väljastab Transpordiamet.
+(2²) Käesoleva seaduse §-des 35¹, 35⁶, 37, 39 ja 39¹ ning § 45 lõikes 4 väikelaevale, alla 12-meetrise kogupikkusega laevale ja jetile sätestatud nõuete ning §-s 35⁴ sätestatud väikelaeva ohutusnõuete ja alla 12-meetrise kogupikkusega laevale kohalduvate varustuse nõuete täitmise üle teostab riiklikku järelevalvet politseiametnik.
+
+(3) [Kehtetu]
 
 (4) Riiklikku järelevalvet teostavale ametiisikule tuleb kontrollimiseks võimaldada vaba pääs sadamasse, laevaehitus- ja laevaremondiettevõttesse ning mereõppeasutusse ja muusse käesoleva seaduse §-s 7 nimetatud tegevusvaldkonnas tooteid valmistavasse või teenuseid osutavasse ettevõttesse ning laevale, väikelaevale ja laevaruumidesse.
 
@@ -30,11 +32,11 @@
 
 (6²) Välisriigi lippu kandval laeval turvalisusega seotud nõuete täitmise üle järelevalvet teostava järelevalveametniku kvalifikatsioon peab vastama käesoleva paragrahvi lõike 6¹ alusel kehtestatud kvalifikatsiooninõuetele.
 
-(7) Transpordiameti järelevalveametniku ametipalga määraks on riigiteenistujate ühtse palgaastmestiku kõrgeima astme palgamäär.
+(7) [Kehtetu]
 
 (8) Transpordiameti järelevalveametnik kannab vormi- ja tööriietust. Transpordiameti järelevalveametnikele vormi- ja tööriietuse andmise ja selle kandmise korra kehtestab Transpordiamet.
 
-(9) Transpordiameti järelevalveametniku vormiriietuse kirjelduse ja eraldusmärgid kehtestab Vabariigi Valitsus.
+(9) [Kehtetu]
 
 (10) [Kehtetu]
 

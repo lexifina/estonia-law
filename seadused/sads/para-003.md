@@ -10,6 +10,8 @@
 
 - 4) veeliikluse korraldamine akvatooriumil ja sissesõiduteel;
 
-- 5) veesõidukite pukseerimine ja jäämurdmine akvatooriumil.
+- 5) veesõidukite pukseerimine ja jäämurdmine akvatooriumil;
+
+- 6) veesõiduki punkerdamine.
 
 (2) Sadamateenusena käsitatakse ka neid käesoleva paragrahvi lõikes 1 nimetatud tegevusi, mida ei osutata teistele isikutele.

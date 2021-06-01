@@ -2,7 +2,9 @@
 
 (1) Kohustusliku lootsimise piirkonnas on lootsimisest vabastatud:
 
-- 1) riigihaldusülesandeid täitvad Eesti riigilippu kandvad laevad, laevad sadamateenuse osutamisel ning sadama akvatooriumilt väljuvad välisriigi lippu kandvad süvenduslaevastiku laevad;
+- 1) riigihaldusülesandeid täitev Eesti riigilippu kandev laev ja riigile teenust osutav laev;
+
+- 1¹) sadamateenust osutav laev, arvestades käesoleva paragrahvi lõikes 6 sätestatud erisust, ja Eesti riigilippu kandev süvenduslaevastiku laev;
 
 - 2) kõik väikelaevad ja laevad kogumahutavusega alla 500;
 
@@ -18,7 +20,7 @@
 
 - 8) käesoleva seaduse § 55 lõike 2 alusel kehtestatud lootsimise korras määratud ankrualale saabuvad ja sealt lahkuvad laevad.
 
-(1¹) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud sadamateenuste osutamisega seotud laeva reeder peab vabastuse saamiseks teatama Transpordiametile ja käesoleva seaduse § 56 lõikes 1 nimetatud lootsiteenuse osutajale laeva nime, IMO numbri, lipuriigi ja kogumahutavuse vähemalt viis tööpäeva enne nimetatud laevaga sadamateenuse osutamise alustamist sadamas.
+(1¹) Käesoleva paragrahvi lõike 1 punktis 1¹ nimetatud sadamateenuste osutamisega seotud laeva reeder peab vabastuse saamiseks teatama Transpordiametile ja käesoleva seaduse § 56 lõikes 1 nimetatud lootsiteenuse osutajale laeva nime, IMO numbri, lipuriigi ja kogumahutavuse vähemalt viis tööpäeva enne nimetatud laevaga sadamateenuse osutamise alustamist sadamas.
 
 (2) Eesti riigilippu kandev laev kogumahutavusega alla 20 000 on kohustusliku lootsimise piirkonnas lootsimisest vabastatud, välja arvatud sadamasse sissesõidul ja sadamast väljasõidul ning sadama akvatooriumil.
 
@@ -26,6 +28,8 @@
 
 (4) [Kehtetu]
 
-(5) Kohustuslikust lootsimisest on vabastatud riigile teenust osutav jäämurdja, riigile teenust osutav välisriigi lippu kandev laev ja pärast vähemalt kümmet lootsimist süvendustööde ajal sadama akvatooriumilt väljuv välisriigi lippu kandev süvenduslaevastiku laev.
+(5) Kohustuslikust lootsimisest vabastatakse süvendustööde ajal sadama akvatooriumile sisenev ja sealt väljuv välisriigi lippu kandev süvenduslaevastiku laev pärast vähemalt kümmet lootsimist.
 
-(6) Kohustuslikust lootsimisest ei vabastata kemikaalitankereid, veeldatud gaasi tankereid ja üle 3000-se kogumahutavusega naftatankereid.
+(6) Kohustuslikust lootsimisest ei vabastata 500-se või suurema kogumahutavusega kemikaalitankerit ja veeldatud gaasi tankerit ning üle 3000-se kogumahutavusega naftatankerit, välja arvatud punkrilaeva sadamateenuse osutamisel sadamas või ankrualal, mida võib kohustuslikust lootsimisest vabastada käesoleva seaduse §-s 57¹ sätestatud korras.
+
+(7) Puksiirkoosseisule lootsimisest vabastuse kohaldamisel lähtutakse puksiirkoosseisu kuuluva vedurlaeva ja pukseeritavate veesõidukite kogumahutavuste summast ja vedurlaeva lipust.

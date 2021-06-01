@@ -2,32 +2,34 @@
 
 Ettevõtjal peab olema tegevusluba järgmistel tegevusaladel tegutsemiseks:
 
-- 1) laevaehitus ja -remont ning laevade ümberehitus;
+- 1) [Kehtetu]
 
-- 2) laevaseadmete, -mehhanismide ja -süsteemide valmistamine, kontrollimine, remontimine ning katsetamine;
+- 2) [Kehtetu]
 
 - 3) laeva veealuse osa tuukriülevaatus ja veealune remontimine;
 
-- 4) laeva raadiosideseadmete, navigatsiooni-, pääste- ja tuletõrjevahendite ning tulekaitsekonstruktsioonide valmistamine, remontimine, kontrollimine ja katsetamine ning raadiosideseadmete kaldahooldus;
+- 4) laeva raadiosideseadmete remontimine, kontrollimine ja kaldahooldus;
 
-- 5) laevade tehnilise dokumentatsiooni väljatöötamine ja laevade katsetamine;
+- 4¹) laeva päästevahendite remontimine, kontrollimine ja katsetamine;
 
-- 6) kemikaalitankerite lastioperatsioonide ülevaatus;
+- 5) [Kehtetu]
 
-- 7) hüdrograafiline mõõdistamine;
+- 6) [Kehtetu]
 
-- 8) mereõppeasutuse kvaliteedisüsteemi auditeerimine;
+- 7) [Kehtetu]
 
-- 9) väikelaevade ehitamine, remontimine, katsetamine ja tehniline ülevaatus;
+- 8) [Kehtetu]
+
+- 9) väikelaeva ehitamine;
 
 - 10) väikelaevajuhtide väljaõppe korraldamine;
 
-- 11) tasemeõppe (kutse- ja kõrgharidus) ning täienduskoolituse korraldamine laevapere liikmetele;
+- 11) käesoleva seaduse 5. peatüki kohane laevapere liikme erialane ettevalmistamine, välja arvatud laevakoka koolitus;
 
 - 12) jetijuhtide väljaõppe korraldamine;
 
-- 13) laevade turvavarustuse paigaldamine ja hooldus;
+- 13) [Kehtetu]
 
-- 14) reederi ning laeva, sadama ja sadamarajatise turvaülema väljaõppe korraldamine;
+- 14) reederi turvaülema väljaõppe korraldamine.
 
-- 15) laevade agenteerimine.
+- 15) [Kehtetu]

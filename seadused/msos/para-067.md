@@ -1,7 +1,7 @@
 # § 67. Lootsikviitung
 
-(1) Laevale saabunud loots on kohustatud esitama kaptenile täitmiseks lootsikviitungi, mille kapten täidab ja kinnitab oma allkirjaga.
+(1) Laevale saabunud loots vormistab lootsikviitungi, millele kantakse lootsimise andmed.
 
-(2) Lootsikviitungi vormi kehtestab valdkonna eest vastutav minister.
+(2) Lootsikviitungile kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) [Kehtetu]

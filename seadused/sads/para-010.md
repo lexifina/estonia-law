@@ -4,9 +4,9 @@
 
 (2) Sadamakapten peab olema atesteeritud. Sadamakapteniks võib olla vähemalt keskharidust omav Eesti kodanik või Euroopa Liidu liikmesriigi või Euroopa Majanduspiirkonna lepingu osalisriigi kodanik, kellel on selleks tööks vajalikud teadmised.
 
-(3) Sadamakapteni atesteerimise aluseks on Transpordiameti peadirektorile sadama pidaja esitatud taotlus, milles märgitakse sadamakapteni kandidaadi nimi, kavandatav tööleasumise aeg ja vastutuspiirkond.
+(3) Sadamakapteni atesteerimise aluseks on Transpordiametile sadama pidaja esitatud taotlus, milles märgitakse sadamakapteni kandidaadi nimi, isikukood, kvalifikatsioon ja sadama nimi.
 
-(4) Sadamakapten peab valdama eesti keelt vähemalt B2- või sellele vastaval tasemel. Sadamakapten peab oskama lisaks inglise keelt tööülesannete täitmiseks vajalikul tasemel.
+(4) Sadamakapten peab valdama eesti keelt vähemalt B2-tasemel. Sadamakapten peab oskama lisaks inglise keelt tööülesannete täitmiseks vajalikul tasemel.
 
 (5) Sadamakapten peab lisaks käesoleva paragrahvi lõigetes 2 ja 4 sätestatule vastama järgmistele nõuetele:
 

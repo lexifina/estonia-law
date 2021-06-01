@@ -4,6 +4,6 @@
 
 (2) Vastutuskindlustuse või muu rahalise tagatise tõend antakse tähtajaks, mis ei saa olla pikem kui selle väljastamise aluseks oleva vastutuskindlustuslepingu või muu rahalise tagatise lepingu kehtivusaeg.
 
-(3) Vastutuskindlustuse või muu rahalise tagatise tõendi taotlemise, andmise, kehtetuks tunnistamise ja hoidmise korra ning tõendi vormi kehtestab valdkonna eest vastutav minister määrusega.
+(3) Vastutuskindlustuse või muu rahalise tagatise tõendi taotlemise, andmise, kehtetuks tunnistamise ja hoidmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Vastutuskindlustuse või muu rahalise tagatise tõendi taotluse läbivaatamise eest tuleb tasuda riigilõivu.

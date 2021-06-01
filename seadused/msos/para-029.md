@@ -1,25 +1,11 @@
 # § 29. Meremeeste register
 
-(1) Meremeeste registrit peab Transpordiamet.
+(1) Meremeeste registri eesmärk on laevapere liikmete, lootside, laevaliikluse korraldamise süsteemi ja raadioside operaatorite kvalifikatsiooni tõendavate dokumentide ning lootsitasõidu lubade taotlemise ja nende väljastamise aluseks olevate andmete ning tehtud otsuste elektrooniline talletamine, süstematiseerimine ja asjaomaste asutuste vahel vahetamine ning nende andmete alusel järelevalve teostamine.
 
-(2) Meremeeste registri asutamise, pidamise ja likvideerimise korra kehtestab valdkonna eest vastutav minister.
+(2) Meremeeste registri vastutav töötleja on Transpordiamet.
 
-(3) Meremeeste registrisse kantakse meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni kohaselt meremehe kohta järgmised andmed:
+(3) Vastutav töötleja võib meremeeste registri pidamise eesmärgi täitmiseks töödelda muu seaduse alusel teistesse andmekogudesse kogutud isikuandmeid, sealhulgas põhjendatud juhul terviseandmeid ja biomeetrilisi andmeid, või ise võtta isikult biomeetrilisi andmeid ja neid töödelda. Biomeetrilised andmed käesoleva seaduse tähenduses on näokujutis, allkiri ja allkirjakujutis.
 
-- 1) ees- ja perekonnanimi, isikukood või sünniaeg, kodakondsus ning kontaktaadress ja -telefon;
+(4) Meremeeste registrisse kantavate andmete täpsem koosseis ja nende säilitamise tähtaeg sätestatakse meremeeste registri põhimääruses.
 
-- 2) andmed eriharidust tõendavate diplomite ja tunnistuste kohta;
-
-- 3) andmed täienduskoolitust ja tasemekoolitust tõendavate diplomite ja tunnistuste kohta;
-
-- 4) andmed meresõidudiplomi või kutsetunnistuse ning kinnituslehe ja soodustusloa kohta;
-
-- 5) teenistusraamatu või meresõidutunnistuse andmed;
-
-- 6) munsterdamise andmed;
-
-- 7) tervisetõendi andmed.
-
-(4) Meremees esitab meremeeste registrile dokumentaalselt tõendatud andmed laevale munsterdamise ja laevalt mahamunsterdamise kohta, mis võetakse aluseks meresõidupraktika arvestamisel.
-
-(5) [Kehtetu]
+(5) Meremeeste registri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.

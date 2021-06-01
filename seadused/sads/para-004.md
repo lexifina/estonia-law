@@ -1,10 +1,10 @@
 # § 4. Akvatoorium ja sissesõidutee
 
-(1) Sadamal peab olema akvatoorium, et võimaldada ohutu veeliikluse korraldamist sadamateenuse osutamisel.
+(1) Sadamale peab olema määratud akvatoorium.
 
 (2) Sadama pidaja peab tagama navigatsiooniteabes avaldatud sügavused akvatooriumil ja sissesõiduteel ning sügavuste mõõdistamise vastavalt meresõiduohutuse seaduse alusel kehtestatud korrale.
 
-(3) Sadama pidaja korraldab sissesõidutee, akvatooriumi ja sildumiseks vajalike sadamaehitiste haldamist ning hooldamist, jälgib navigatsiooniteabes avaldatud andmete õigsust, vastutab enda esitatud andmete õigsuse eest ning tagab muutunud andmete viivituseta edastamise Transpordiametile navigatsiooniteabes avaldamiseks.
+(3) Sadama pidaja korraldab sissesõidutee, akvatooriumi ja sildumiseks vajalike sadamaehitiste haldamist ning hooldamist, sadama navigatsioonimärgistuse rajamist, paigaldamist, hooldamist, muutmist ja eemaldamist, jälgib navigatsiooniteabes avaldatud andmete õigsust, vastutab enda esitatud andmete õigsuse eest ning tagab muutunud andmete viivituseta edastamise Transpordiametile navigatsiooniteabes avaldamiseks.
 
 (4) Ühise sissesõidutee puhul korraldavad sadama pidajad sissesõidutee haldamist ja hooldamist ühiselt.
 
@@ -14,4 +14,4 @@
 
 (7) Ühise akvatooriumiga sadamate puhul peavad sadama pidajad kokku leppima akvatooriumi kasutamise korra, mis tuleb lisada iga asjaomase sadama eeskirjale.
 
-(8) Sadama pidaja peab tagama sadama navigatsioonimärgistuse kavandamise, rajamise, rekonstrueerimise, paigaldamise, tühistamise ja eemaldamise, järelevalve ja märgistusest teavitamise vastavuse meresõiduohutuse seaduse alusel kehtestatud korrale.
+(8) Sadama pidaja peab tagama sadama navigatsioonimärgistuse rajamise, paigaldamise, muutmise, eemaldamise ja märgistusest teavitamise vastavuse meresõiduohutuse seaduse alusel kehtestatud korrale.

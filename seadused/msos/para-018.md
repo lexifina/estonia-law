@@ -1,12 +1,12 @@
-# § 18. Meresõiduohutust tõendavate tunnistuste ja sõidukõlblikkuse tunnistuse kehtetuks tunnistamine ning tunnistuste kehtivuse kaotamine
+# § 18. Meresõiduohutust tõendava tunnistuse, merekõlblikkuse tunnistuse, sõidukõlblikkuse tunnistuse, reisijateveo tunnistuse, siseveelaeva reisijateveo tunnistuse ja ajaloolise laeva tunnistuse kehtetuks tunnistamine ning tunnistuse kehtivuse kaotamine
 
-(1) Transpordiamet tunnistab meresõiduohutust tõendava tunnistuse või sõidukõlblikkuse tunnistuse kehtetuks:
+(1) Transpordiamet tunnistab meresõiduohutust tõendava tunnistuse, merekõlblikkuse tunnistuse, sõidukõlblikkuse tunnistuse, reisijateveo tunnistuse, siseveelaeva reisijateveo tunnistuse ja ajaloolise laeva tunnistuse kehtetuks:
 
-- 1) laeva või selle seadmete konstruktsiooni sellise muudatuse korral, mis kahjustab laeva merekõlblikkust või sisevetel sõidukõlblikkust;
+- 1) laeva või selle seadmete konstruktsiooni sellise muudatuse korral, mis kahjustab laeva merekõlblikkust, sisevetel sõidukõlblikkust või reisijateveoks kõlblikkust;
 
-- 2) kui laev või selle seade on vigastatud selliselt, et kahjustab laeva merekõlblikkust või sisevetel sõidukõlblikkust, ning kui vigastus ei ole kõrvaldatud Transpordiameti või volitatud klassifikatsiooniühingu ettekirjutatud viisil.
+- 2) laeva või selle seadme sellise vigastuse korral, mis kahjustab laeva merekõlblikkust, sisevetel sõidukõlblikkust või reisijateveoks kõlblikkust, ning vigastust ei ole kõrvaldatud Transpordiameti või volitatud klassifikatsiooniühingu ettekirjutatud viisil.
 
-(2) Laeva meresõiduohutust tõendav tunnistus või sõidukõlblikkuse tunnistus kaotab kehtivuse:
+(2) Laeva meresõiduohutust tõendav tunnistus, merekõlblikkuse tunnistus, sõidukõlblikkuse tunnistus, reisijateveo tunnistus, siseveelaeva reisijateveo tunnistus ja ajaloolise laeva tunnistus kaotab kehtivuse:
 
 - 1) laeva madalikule sõidu või põhjapuute korral, välja arvatud juhul, kui põhjapuute võimalus on sätestatud sadama tavades või eeskirjas;
 

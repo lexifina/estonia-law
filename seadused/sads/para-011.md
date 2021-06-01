@@ -10,8 +10,8 @@
 
 (5) Sadamakapten peab teavitama Transpordiametit laevast:
 
-- 1) mida ei lubata sadamasse;
+- 1) [Kehtetu]
 
-- 2) mis on sadamast välja saadetud turvalisusega seotud põhjustel;
+- 2) [Kehtetu]
 
 - 3) mis on sadamas ja millel on ilmseid nõuetest kõrvalekaldeid, mis võivad ohustada laeva ohutut juhtimist või mis on põhjendamatu oht merekeskkonnale.

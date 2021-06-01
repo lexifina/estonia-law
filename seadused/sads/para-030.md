@@ -1,12 +1,20 @@
 # § 30. Reostuse kõrvaldamine akvatooriumil
 
-(1) Sadam peab olema varustatud reostuse lokaliseerimiseks ja likvideerimiseks vajalike tehniliste vahenditega, arvestades sadama suurust, osutatavaid sadamateenuseid, käideldavaid kaupu ja sadama asukohta.
+(1) Sadamas tuleb tagada reostuse viivitamatu lokaliseerimine ja likvideerimine asjakohaste tehniliste vahenditega, arvestades sadama suurust, osutatavaid sadamateenuseid, käideldavaid kaupu ja sadama asukohta.
 
-(2) Sadama pidaja korraldab reostuse avastamist ja likvideerimist akvatooriumil, informeerides reostuse avastamisest viivitamata Keskkonnaametit, Häirekeskust, Politsei- ja Piirivalveametit ning Transpordiametit.
+(2) Sadama pidaja koostöös sadamaoperaatoriga korraldab sadamas reostuse avastamise ja likvideerimise. Sadama pidaja teavitab viivitamata Häirekeskust reostusjuhtumist. Häirekeskus edastab teabe Keskkonnaametile, Politsei- ja Piirivalveametile ning Transpordiametile.
 
 (3) Sadama pidaja peab koostama akvatooriumilt reostuse avastamise ja likvideerimise kohta sadama reostustõrje plaani.
 
-(4) Sadama reostustõrje plaan peab sisaldama tegevuste kirjeldust akvatooriumi reostuse korral ja reostuse ohjamiseks kasutatavate tehniliste vahendite nimekirja koos nende sadamas paiknemise skeemiga.
+(4) Sadama reostustõrje plaanis peavad olema kirjeldatud vähemalt:
+
+- 1) tegevused reostuse korral;
+
+- 2) reostuse lokaliseerimiseks ja likvideerimiseks kasutatavate tehniliste vahendite nimekiri koos nende sadamas paiknemise skeemiga;
+
+- 3) sadama pidaja kohustused reostuse avastamisel ja likvideerimisel;
+
+- 4) sadamaoperaatori kohustused reostuse avastamisel ja likvideerimisel oma tegevusalal.
 
 (5) Sadama reostustõrje plaan esitatakse kooskõlastamiseks Keskkonnaministeeriumile iga viie aasta järel ning kohe, kui sadamateenuste osutamisel toimub olulisi muudatusi.
 

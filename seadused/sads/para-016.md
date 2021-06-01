@@ -48,10 +48,10 @@
 
 - 13) sadama ja sadamarajatise turvaplaani ajakohastamise korraldus.
 
-(12) Käesoleva seaduse § 13 lõikes 2 nimetatud laevu teenindava sadamarajatise turvaplaan ei pea lähtuvalt riskianalüüsi tulemustest sisaldama kõiki käesoleva paragrahvi lõikes 11 loetletud elemente.
+(12) [Kehtetu]
 
 (13) Sadama ja sadamarajatise turvaplaanides kajastatavate teemade täpsustatud loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
-(14) Sadama ja sadamarajatise turvaplaanide ning nendes tehtud muudatuste läbivaatamise eest tuleb tasuda riigilõivu. Riigilõiv tuleb tasuda kümne tööpäeva jooksul pärast turvaplaani või selle muudatuste läbivaatamist. Enne riigilõivu tasumist ei väljasta Transpordiamet turvaplaani või selle muudatuste kooskõlastust.
+(14) Sadama ja sadamarajatise turvaplaanide ning nendes tehtud muudatuste läbivaatamise eest tuleb tasuda riigilõivu.
 
 (15) Riigilõivu ei võeta sadama või sadamarajatise turvaplaani kontaktandmete lisamise ja nende muutmise eest, turvaekspertgrupi andmete muutmise ning turvaplaanile dokumentide lisamise ja nende muutmise eest, kui need dokumendid on eelnevalt teine järelevalveasutus kinnitanud või kui õigusaktidest tulenevalt ei nõuta nende dokumentide eelnevat kooskõlastamist.

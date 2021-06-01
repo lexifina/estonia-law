@@ -1,6 +1,6 @@
-# § 86. Navigatsioonimärkide ja signaalmärkide kooskõlastamata paigaldamine ja ümberpaigutamine ning navigatsioonimärkide kavandamise, rajamise, paigaldamise, muutmise ja märgistusest teavitamise nõuete ja korra rikkumine
+# § 86. Navigatsioonimärkide ja signaalmärkide loata paigaldamine ja ümberpaigutamine ning navigatsioonimärkide rajamise, paigaldamise ja muutmise ning märgistusest teavitamise nõuete ja korra rikkumine
 
-(1) Navigatsioonimärkide ja laevaliiklust reguleerivate signaalmärkide Transpordiametiga kooskõlastamata paigaldamise või ümberpaigutamise või navigatsioonimärkide kavandamise, rajamise, paigaldamise, muutmise või märgistusest teavitamise nõuete või korra rikkumise eest –
+(1) Navigatsioonimärkide või laevaliiklust reguleerivate signaalmärkide Transpordiameti loata paigaldamise või ümberpaigutamise või navigatsioonimärkide rajamise, paigaldamise või muutmise või märgistusest teavitamise nõuete või korra rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

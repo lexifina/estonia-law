@@ -2,11 +2,11 @@
 
 (1) Laeva ning selle pardal olevate inimeste ja lasti ohutuse tagamiseks peab laeva lastima ja lossima ning ballastima nii, et selle püstuvus ja ujuvus on laeva tunnistustes ja dokumentides märgitud nõuete piirides.
 
-(2) Eesti riigilippu kandval laeval, mille kogumahutavus on 20 ja enam, peab olema Transpordiameti kinnitatud püstuvuse informatsioon.
+(2) Eesti riigilippu kandval laeval, mille kogumahutavus on 20 ja enam, peab olema Transpordiameti või volitatud klassifikatsiooniühingu kinnitatud püstuvuse informatsioon.
 
-(3) Last tuleb paigutada ja kinnitada reederi väljatöötatud ning Transpordiameti kooskõlastatud juhendi kohaselt. Juhendit ei nõuta tahke või vedela mahtlasti veol. Välisriigi lippu kandval laeval peab olema selle riigi pädeva asutuse poolt kooskõlastatud lasti paigutamise ja kinnitamise juhend.
+(3) Last tuleb paigutada ja kinnitada reederi väljatöötatud ning Transpordiameti või volitatud klassifikatsiooniühingu kooskõlastatud juhendi kohaselt. Juhendit ei nõuta tahke või vedela mahtlasti veol. Välisriigi lippu kandval laeval peab olema selle riigi pädeva asutuse või pädeva klassifikatsiooniühingu poolt kooskõlastatud lasti paigutamise ja kinnitamise juhend.
 
-(4) Transpordiamet tunnustab volitatud klassifikatsiooniühingu kinnitatud püstuvuse informatsiooni ning kooskõlastatud lasti paigutamise ja kinnitamise juhendit, kui see vastab rahvusvaheliste konventsioonide ja käesoleva seaduse nõuetele.
+(4) Transpordiamet tunnustab Euroopa Liidu liikmesriigi ja rahvusvahelise konventsiooni osalisriigi pädeva asutuse ning nimetatud riikide pädeva klassifikatsiooniühingu kinnitatud püstuvuse informatsiooni ning kooskõlastatud lasti paigutamise ja kinnitamise juhendit.
 
 (4¹) Transpordiameti järelevalveametnikul on õigus avada laevale laaditavat konteinerit või maanteeveokit, et kontrollida selle sees lasti kinnitust, sealhulgas käesoleva seaduse §-s 42 nimetatud ohtliku lasti paigutust ja kinnitust, ning peatada kuni puuduste kõrvaldamiseni konteineri või maanteeveoki laadimine laevale, kui lasti pakend on kahjustatud, last on ebapiisavalt kinnitatud või kui avastatud puudused ohustavad meresõitu.
 

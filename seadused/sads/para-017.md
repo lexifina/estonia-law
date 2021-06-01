@@ -1,13 +1,13 @@
-# § 17. Turvaõppus
+# § 17. Turvaõppus ja turvaharjutus
 
-(1) Sadama turvaõppusi korraldab sadama pidaja ning sadamarajatise turvaõppusi sadamarajatise valdaja.
+(1) Sadama turvaõppuse ja turvaharjutuse korraldab sadama pidaja ning sadamarajatise turvaõppuse ja turvaharjutuse korraldab sadamarajatise valdaja.
 
-(2) Turvaõppuse eesmärk on kontrollida turvaplaani rakendamist.
+(2) Turvaõppuse ja turvaharjutuse eesmärk on kontrollida turvaplaani rakendamist.
 
-(3) Sadamas ja sadamarajatises korraldatavad turvaõppused peavad sisaldama harjutusi, mis on seotud selles sadamas käideldavate ohtlike ainetega.
+(3) Sadamas ja sadamarajatises korraldatava turvaõppuse üheks osaks peab olema vastavas sadamas ja sadamarajatises ohtlike ainete käitlemine.
 
-(4) Sadamarajatises korraldatakse sadamarajatise turvaplaani üksikute osade katsetamiseks õppusi vähemalt iga kolme kuu järel.
+(4) Sadamas ja sadamarajatises korraldatakse sadama ja sadamarajatise turvaplaani üksikute osade katsetamiseks turvaõppus vähemalt iga kolme kuu järel.
 
-(5) Turvaõppusi, milles osalevad sadamarajatiste turvaülemad koos sadamas selles valdkonnas riiklikku järelevalvet teostavate ametiisikutega ja sadamate ning võimaluse korral laevade turvaülemad, korraldatakse sadamas ja sadamarajatistes vähemalt üks kord kalendriaastas.
+(5) Turvaharjutust, milles osalevad sadamarajatiste turvaülemad koos sadamas selles valdkonnas riiklikku järelevalvet teostavate ametiisikutega ja sadamate ning võimaluse korral laevade turvaülemad, korraldatakse sadamas ja sadamarajatistes vähemalt üks kord kalendriaastas ning turvaharjutuste korraldamise vaheline aeg ei tohi olla rohkem kui 18 kuud.
 
-(6) Sadama ja sadamarajatise turvaõppuste läbiviimise korra kehtestab valdkonna eest vastutav minister määrusega.
+(6) Sadama ja sadamarajatise turvaõppuse ja turvaharjutuse läbiviimise korra kehtestab valdkonna eest vastutav minister määrusega.

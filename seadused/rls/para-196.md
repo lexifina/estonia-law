@@ -1,3 +1,3 @@
-# § 196. Sadamarajatise turvatunnistuse väljastamine ja tunnistusele märke tegemine
+# § 196. Sadamarajatise esmase, korralise ja täisülevaatuse tegemine
 
-Sadamarajatise turvatunnistuse väljastamise või tunnistusele märke tegemise eest tasutakse riigilõivu 130 eurot.
+Sadamarajatise esmase, korralise ja täisülevaatuse tegemise eest tasutakse riigilõivu 130 eurot.

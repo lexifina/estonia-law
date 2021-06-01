@@ -30,7 +30,15 @@
 
 - 7) rahvusvaheline konventsioon kahjulike kattumisvastaste süsteemide kontrolli kohta laevadel;
 
-- 8) rahvusvaheline konventsioon ohututest konteineritest.
+- 8) rahvusvaheline konventsioon ohututest konteineritest;
+
+- 9) ballastvee konventsioon;
+
+- 10) Hongkongi laevade ohutu ja keskkonnahoidliku ringlussevõtu rahvusvaheline konventsioon;
+
+- 11) Nairobi rahvusvahelise laevavrakkide eemaldamise 2007. aasta konventsioon;
+
+- 12) 1996. aasta rahvusvahelise konventsiooni vastutusest ja kahju hüvitamisest ohtlike ja kahjulike ainete mereveol (HNS-konventsiooni) 2010. aasta protokoll.
 
 (9) Transpordiamet on Euroopa Parlamendi ja EL Nõukogu määruse 725/2004/EÜ laevade ja sadamarajatiste turvalisuse tõstmise kohta (EMP-s kohaldatav tekst) (ELT L 129, 29.04.2004, lk 6–91) mõistes pädev asutus (competent authority for maritime security) ja informatsiooni vahendav asutus (focal point for maritime security) ning täidab administratsiooni kohustusi laevade osas, välja arvatud turvatasemete kehtestamine.
 
@@ -46,11 +54,11 @@
 
 (15) Enne 2011. aasta 1. jaanuari soetatud politseiasutuse laevadele ja nende laevapere liikmetele laienevad üksnes käesoleva seaduse § 19 lõige 7, § 20 lõige 1, välja arvatud «Meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis, 1978» (edaspidi meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvaheline konventsioon) sätestatud laeva juhtkonna liikmete kvalifikatsiooni omistamise osas, § 20 lõige 2, § 21 lõiked 1 ja 2, välja arvatud meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikmete kvalifikatsiooni osas, ning 11. peatükk, välja arvatud § 45 lõige 4.
 
-(16) Käesoleva seaduse § 35³ lõike 1 punkti 3 ei kohaldata enne 2000. aasta 1. jaanuari Eestis kasutusele võetud väikelaevale.
+(16) Käesoleva seaduse § 35³ lõike 1 punkte 3 ja 5 ei kohaldata kasutusele võetud väikelaevale, millele ei kohaldu Euroopa Parlamendi ja nõukogu direktiivi 2013/53/EL väikelaevade ja jettide kohta ning direktiivi 94/25/EÜ kehtetuks tunnistamise kohta (ELT L 354, 28.12.2013, lk 90–131) nõuded.
 
-(17) Käesoleva seaduse § 35³ lõike 1 punkti 4 ei kohaldata enne 2004. aasta 1. maid Eestis kasutusele võetud väikelaevale ja enne 2005. aasta 31. detsembrit valmistatud jetile.
+(17) Käesoleva seaduse § 35³ lõike 1 punkti 4 ei kohaldata kasutusele võetud väikelaevale, millele ei kohaldu Euroopa Parlamendi ja nõukogu direktiivi 2013/53/EL nõuded, ja enne 2005. aasta 31. detsembrit valmistatud jetile.
 
-(18) Käesoleva seaduse § 35³ lõike 1 punkti 5 ei kohaldata enne 2004. aasta 1. maid Eestis kasutusele võetud väikelaevale.
+(18) [Kehtetu]
 
 (19) [Kehtetu]
 

@@ -20,15 +20,11 @@
 
 (4) Väikelaeva varustuse nõuete täitmist kontrollitakse pistelise kontrolli käigus.
 
-(5) Tehnilist ülevaatust tehakse järgmiselt:
+(5) Väikelaeva tehnilise ülevaatuse teeb Transpordiamet.
 
-- 1) väikelaeva tehnilist ülevaatust teeb Transpordiamet või käesoleva seaduse kohaselt tunnustatud väikelaevade tehnilise ülevaatuse teostaja;
+(5¹) Väikelaeva registreerimiseelset ülevaatust teeb Transpordiamet. Esmakordselt registrisse kantava väikelaeva registreerimiseelset ülevaatust võib lisaks Transpordiametile teha Transpordiametiga asjaomase lepingu sõlminud väikelaeva tootja või tootja volitatud esindaja toote nõuetele vastavuse seaduse tähenduses (edaspidi tootja või tootja volitatud esindaja) või nende tunnustatud levitaja või importija toote nõuetele vastavuse seaduse tähenduses (edaspidi levitaja või importija).
 
-- 2) väikelaeva registreerimiseelset ülevaatust teeb Transpordiamet;
-
-- 3) esmakordselt registrisse kantava väikelaeva registreerimiseelset ülevaatust võib lisaks Transpordiametile teha Transpordiametiga vastava lepingu sõlminud väikelaeva tootja või tootja volitatud esindaja toote nõuetele vastavuse seaduse tähenduses (edaspidi tootja või tootja volitatud esindaja) või nende poolt tunnustatud levitaja või importija toote nõuetele vastavuse seaduse tähenduses (edaspidi levitaja või importija) või käesoleva seaduse kohaselt tunnustatud väikelaevade tehnilise ülevaatuse teostaja;
-
-- 4) jeti registreerimiseelset ülevaatust teeb Transpordiamet või Transpordiametiga vastava lepingu sõlminud jeti tootja või tootja volitatud esindaja või levitaja või importija.
+(5²) Jeti registreerimiseelse ülevaatuse teeb Transpordiamet või Transpordiametiga asjaomase lepingu sõlminud jeti tootja või tootja volitatud esindaja või levitaja või importija.
 
 (6) Tehnilise ülevaatuse kohta koostab ülevaatuse teostaja kontrollakti või tehniliste andmete ankeedi. Registreerimiseelse ülevaatuse korral kantakse tehnilise ülevaatuse andmed asjaomasesse registrisse. Käesoleva paragrahvi lõike 5 punktis 3 sätestatud juhul väljastab Transpordiamet kontrollakti.
 
@@ -40,8 +36,8 @@
 
 (8) Tehniline ülevaatus tehakse Eestis. Kui väikelaeva omanik taotleb välisriigis asuva väikelaeva tehnilist ülevaatust, kannab ta eksperdi või järelevalveametniku lähetuskulud, mis on arvestatud vastavalt avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korrale.
 
-(9) Käesolevat paragrahvi kohaldatakse pistelise kontrolli osas Eesti merealadel ja sisevetes ka välisriigi lippu kandvale väikelaevale.
+(9) Käesolevat paragrahvi kohaldatakse pistelise kontrolli osas Eesti territoriaal- ja sisemerel ning sisevetes ka välisriigi lippu kandvale väikelaevale.
 
 (10) Väikelaeva ja jeti tehnilise ülevaatuse korra ning väikelaeva ja jeti tehnilise ülevaatuse kontrollaktile kantavate andmete loetelu kehtestab valdkonna eest vastutav minister.
 
-(11) Tasu eest vabaajareiside korraldamiseks kasutatava väikelaeva tehnilise ülevaatuse, väikelaeva konstruktsioonilise ümberehituse järgse tehnilise ülevaatuse, enda tarbeks ehitatud väikelaeva tehnilise ülevaatuse, väikelaevaks ümberregistreeritava laeva tehnilise ülevaatuse, omaniku soovil väikelaeva tehnilise ülevaatuse ja enne väikelaeva registreerimist Transpordiametis tehtava täiendava tehnilise ülevaatuse eest tuleb tasuda riigilõiv kümne tööpäeva jooksul pärast ülevaatuse toimumist. Enne riigilõivu tasumist ei väljasta Transpordiamet kontrollakti ega ankeeti laeva tehniliste andmete kohta.
+(11) Tasu eest vabaajareiside korraldamiseks kasutatava väikelaeva tehnilise ülevaatuse, väikelaeva konstruktsioonilise ümberehituse järgse tehnilise ülevaatuse, enda tarbeks ehitatud väikelaeva tehnilise ülevaatuse, väikelaevaks ümberregistreeritava laeva tehnilise ülevaatuse, omaniku soovil väikelaeva tehnilise ülevaatuse, enne väikelaeva registreerimist Transpordiametis tehtava täiendava tehnilise ülevaatuse ning jeti tehnilise ülevaatuse eest tuleb tasuda riigilõivu kümne tööpäeva jooksul pärast ülevaatuse toimumist. Enne riigilõivu tasumist ei väljasta Transpordiamet kontrollakti ega ankeeti laeva või jeti tehniliste andmete kohta.

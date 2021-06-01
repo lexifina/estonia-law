@@ -2,9 +2,9 @@
 
 (1) 400-se ja enama kogumahutavusega laeva kattumisvastane süsteem peab vastama laevade kahjulike kattumisvastaste süsteemide kontrolli rahvusvahelise konventsiooni (edaspidi AFS-konventsioon) nõuetele.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud laevadele väljastatakse pärast laeva ülevaatust AFS-konventsiooni nõuete täitmise kohta kattumisvastase süsteemi rahvusvaheline tunnistus. Klassifitseerimata laevadele väljastab kattumisvastase süsteemi tunnistuse Transpordiamet ja klassifitseeritud laevadele väljastab kattumisvastase süsteemi rahvusvahelise tunnistuse volitatud klassifikatsiooniühing.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud laevale väljastatakse pärast laeva ülevaatust AFS-konventsiooni nõuete täitmise kohta kattumisvastase süsteemi rahvusvaheline tunnistus. Tunnistuse väljastab Transpordiamet või volitatud klassifikatsiooniühing.
 
-(3) Rahvusvahelises meresõidus sõitval vähemalt 24 meetri pikkusel ning alla 400-se kogumahutavusega laeval, mis kannab AFS-konventsiooni osalisriigi lippu, peab olema reederi või reederi esindaja allkirjastatud kattumisvastase süsteemi deklaratsioon, millele on lisatud asjakohased dokumendid.
+(3) Vähemalt 24-meetrise kogupikkusega ning alla 400-se kogumahutavusega laeval, mis kannab AFS-konventsiooni osalisriigi lippu, peab olema reederi või reederi esindaja allkirjastatud kattumisvastase süsteemi deklaratsioon, millele on lisatud asjakohased dokumendid.
 
 (4) Käesoleva paragrahvi lõikeid 1–3 ei kohaldata kinnis- ja ujuvplatvormidele, ujuvmahutitele ning ujuvladustamis- ja mahalaadimisüksustele.
 

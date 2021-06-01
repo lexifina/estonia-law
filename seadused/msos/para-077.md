@@ -40,7 +40,7 @@
 
 - 10) laevapere liikmete, siseveelaevajuhtide, väikelaevajuhtide ja jetijuhtide ettevalmistamine;
 
-- 11) isiku tegevus loakohustusega tegevusaladel;
+- 11) isiku tegevus loakohustusega ja teavitamiskohustusega tegevusaladel;
 
 - 12) laeva vastavus turvalisuse nõuetele;
 

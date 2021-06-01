@@ -8,7 +8,7 @@
 
 (2²) Laevaliikluse korraldamise süsteemi tööpiirkond jaguneb laevaliiklusteeninduse piirkonnaks ja Soome lahe laevaettekannete süsteemi piirkonnaks.
 
-(2³) Laevaliiklusteeninduse piirkond on Eesti mereala osa, kus osutatakse laevaliiklusteenuseid, lähtudes IMO ja Rahvusvahelise Tuletornide ja Meremärkide Administratsioonide Assotsiatsiooni (IALA) nõuetest ja soovitustest.
+(2³) Laevaliiklusteeninduse piirkond on Eesti mereala osa, kus osutatakse laevaliiklusteenuseid, lähtudes IMO ja Rahvusvahelise Tuletornide ja Meremärkide Administratsioonide Assotsiatsiooni (IALA) nõuetest ja soovitustest. Laevaliiklusteenused on infoteenus, navigatsiooniabiteenus ja liikluse organiseerimise teenus.
 
 (2⁴) Soome lahe laevaettekannete süsteemi piirkond on mereala osa, kus kehtib rahvusvahelise konventsiooni inimelude ohutusest merel ja IMO kinnitatud kokkulepete kohane laevaettekannete süsteem.
 
@@ -20,7 +20,7 @@
 
 (4²) Transpordiamet väljastab laevaliikluse korraldamise süsteemi operaatori kutsetunnistuse ja teenistusraamatu. Tunnistuse ja teenistusraamatu väljastamise eelduseks on läbitud kutsekoolitus ja edukalt sooritatud laevaliikluse korraldamise süsteemi operaatori kvalifikatsioonieksam. Andmed koolituse kohta ning eksamitulemused märgib teenistusraamatusse Transpordiamet koolitaja andmete alusel.
 
-(5) Laevaliikluse korraldamise süsteemi operaatori koolitus- ja kvalifikatsiooninõuded, kutsetunnistuse vormi ja väljastamise korra ning operaatori atesteerimise korra kehtestab valdkonna eest vastutav minister.
+(5) Laevaliikluse korraldamise süsteemi operaatori koolitus- ja kvalifikatsiooninõuded, kutsetunnistusele kantavate andmete loetelu ja kutsetunnistuse väljastamise korra ning operaatori atesteerimise korra kehtestab valdkonna eest vastutav minister.
 
 (6) Laevaliikluse korraldamise süsteemi operaatori kvalifikatsioonieksami korraldab ja operaatori kutsetunnistuse väljastab Transpordiamet.
 

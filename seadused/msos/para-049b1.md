@@ -1,3 +1,3 @@
 # § 49¹. Hüdrometeoroloogiline teenindamine
 
-Eesti Meteoroloogia ja Hüdroloogia Instituut on kohustatud koostama Eesti merealade ning sisevete ilmateated, ilmaprognoosid, tormihoiatused ning jääprognoosid ja jääkaardid ning edastama tasuta nimetatud teabe Transpordiametile ning avaldamiseks Riigi Infokommunikatsiooni Sihtasutusele ja Eesti Raadiole.
+Keskkonnaagentuur koostab Eesti merealade ja sisevete ilmateated, ilmaprognoosid, tormihoiatused ning jääprognoosid ja jääkaardid ning edastab nimetatud teabe tasuta Transpordiametile ning avaldamiseks Riigi Infokommunikatsiooni Sihtasutusele ja Eesti Rahvusringhäälingule.

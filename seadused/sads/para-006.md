@@ -22,4 +22,4 @@
 
 - 6) omandi- või kasutusõigust tõendavad dokumendid sadama maa-ala kinnistu või maatüki kohta;
 
-- 7) piirneva kinnistu või maatüki omaniku notariaalselt kinnitatud nõusoleku, kui taotletava akvatooriumi kaldapiiripunktid asuvad väljaspool taotleja omandis oleva või muul õiguslikul alusel kasutatava kinnistu või riigi omandis oleva maaüksuse puhul taotleja valduses oleva maaüksuse piire.
+- 7) piirneva kinnistu või maatüki omaniku notariaalselt kinnitatud või digitaalselt allkirjastatud nõusoleku, kui taotletava akvatooriumi kaldapiiripunktid asuvad väljaspool taotleja omandis oleva või muul õiguslikul alusel kasutatava kinnistu või riigi omandis oleva maaüksuse puhul taotleja valduses oleva maaüksuse piire.

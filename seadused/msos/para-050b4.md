@@ -16,7 +16,7 @@
 
 (1³) [Kehtetu]
 
-(2) Transpordiamet esitab reederile või laevaagendile tasumisele kuuluva veeteetasu kohta makseteatise, mis koostatakse laeva ülddeklaratsiooni või lootsikviitungi alusel. Regulaarreise tegeva laeva puhul esitatakse makseteatis kalendrikuu kohta järgneva kuu 5. kuupäevaks, muude laevade puhul esitatakse makseteatis 30 päeva jooksul laeva sadamasse või sadama reidile saabumise päevast arvates.
+(2) Transpordiamet esitab reederile või laevaagendile tasumisele kuuluva veeteetasu kohta makseteatise. Regulaarreise tegeva laeva puhul esitatakse makseteatis kalendrikuu kohta järgneva kuu 5. kuupäevaks, muude laevade puhul esitatakse makseteatis 30 päeva jooksul laeva sadamasse või sadama reidile saabumise päevast arvates.
 
 (2¹) Regulaarreise tegeva laeva puhul, mis külastab Eesti sadamat viis või enam korda kuus, koostatakse veeteetasu makseteatis mitte rohkem kui viie külastuskorra kohta ühes kuus. Enam kui viie maksmisele kuuluva külastuskorra eest koostatakse veeteetasu makseteatised järgnevatel kuudel mitte enam kui viie külastuskorra eest kuus. Kalendriaasta viimase kuu eest koostatakse veeteetasu makseteatis kõigi tasumisele kuuluvate külastuskordade eest.
 

@@ -10,16 +10,16 @@
 
 (5) Volitatud turvalisusorganisatsioon, kellega Transpordiamet on sõlminud halduslepingu, võib läbi viia laeva turvaülevaatuse, kooskõlastada laeva turvaplaani ja väljastada laeva turvatunnistuse.
 
-(5¹) Haldusülesande täitmise üle teostab riiklikku järelevalvet Transpordiamet. Transpordiamet võtab viivitamata tarvitusele meetmed haldusülesande täitmise tagamiseks, kui haldusleping lõpetatakse ühepoolselt või kui esineb muu põhjus, mis takistab volitatud turvalisusorganisatsioonil jätkata haldusülesande täitmist.
+(5¹) Haldusülesande täitmise üle teostab haldusjärelevalvet Transpordiamet. Transpordiamet võtab viivitamata tarvitusele meetmed haldusülesande täitmise tagamiseks, kui haldusleping lõpetatakse ühepoolselt või kui esineb muu põhjus, mis takistab volitatud turvalisusorganisatsioonil jätkata haldusülesande täitmist.
 
 (6) Transpordiamet tunnustab rahvusvahelise konventsiooni inimelude ohutusest merel ja käesoleva seaduse nõuetele vastavaid volitatud turvalisusorganisatsiooni ja Euroopa Liidu liikmesriigi väljastatud turvatunnistusi.
 
 (7) Laeval peab olema rahvusvahelise konventsiooni inimelude ohutusest merel ja selle konventsiooni alusel kehtestatud «Rahvusvahelise laeva ja sadamarajatiste turvalisuse koodeksi» ja käesoleva seadusega ettenähtud turvatunnistuse originaal.
 
-(8) Laeva turvaülevaatuse läbiviimise korra ja laeva turvalisuse tunnistuse vormi kehtestab valdkonna eest vastutav minister.
+(8) Laeva turvaülevaatuse tegemise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (8¹) Kui reeder taotleb laeva turvaülevaatust välisriigi sadamas, kannab ta Transpordiameti järelevalveametnike lähetuskulud, mis on arvestatud vastavalt avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korrale.
 
 (9) Käesoleva paragrahvi lõikes 2 nimetatud ülevaatuse ja kontrollimise käigus saadud või loodud andmed ja teave ning turvalisuse riskianalüüsid ja turvaplaanid ei ole avalikud.
 
-(10) Laeva turvaülevaatuse eest ning turvaplaani ja selle muudatuste läbivaatamise eest tasub reeder riigilõivu kümne tööpäeva jooksul pärast ülevaatuse või läbivaatamise toimumist.
+(10) Laeva turvatunnistuse ja ajutise turvatunnistuse väljastamise eest tuleb tasuda riigilõivu. Laeva turvaülevaatuse ning turvaplaani ja selle muudatuste läbivaatamise eest tasub reeder riigilõivu kümne tööpäeva jooksul pärast ülevaatust või turvaplaani ja selle muudatuste läbivaatamist.

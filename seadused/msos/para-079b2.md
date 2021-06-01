@@ -14,7 +14,7 @@
 
 - 6) laev ei vasta rahvusvaheliste kokkulepetega kehtestatud piirkondlikele püstuvusnõuetele, kui nimetatud nõuded on kohaldatavad;
 
-- 7) kontrollimise või külastusriigi poolse lisaülevaatuse käigus on ilmnenud puudusi, mis on ohtlikud reisiparvlaevale, kiirreisilaevale või laevapere liikmetele ja reisijatele;
+- 7) kontrollimise või külastusriigipoolse lisaülevaatuse käigus on ilmnenud puudusi, mis on ohtlikud reisiparvlaevale, kiirreisilaevale või laevapere liikmetele ja reisijatele;
 
 - 8) laev ei vasta ohutusnõuetele, ohtliku lasti veo nõuetele või laevaliikluse korraldamise süsteemi nõuetele;
 
