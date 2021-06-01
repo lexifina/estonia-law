@@ -24,4 +24,6 @@
 
 - 6) käesoleva seaduse § 20 lõike 1 punktis 11 nimetatud seadustes sätestatud menetluste läbiviimisel;
 
+- 6¹) käesoleva seaduse § 20 lõike 1 punktis 13 nimetatud seadustes sätestatud menetluste läbiviimisel;
+
 - 7) käesoleva seaduse § 20 lõike 1 punktis 16 nimetatud seaduses sätestatud taustakontrolli tegemiseks.
