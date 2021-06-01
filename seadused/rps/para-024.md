@@ -34,8 +34,20 @@
 
 - 2) aktsiate või osade eest makstud tasu suurus ja nende omandamise või tagatiseks võtmise põhjus.
 
-(6) Suurettevõtja, kes on audiitortegevuse seaduse §-s 13 nimetatud avaliku huvi üksus ja kelle töötajate arv bilansipäeva seisuga on suurem kui 500, peab muu hulgas tegevusaruandes kirjeldama oma ärimudelit, oma tegevusega kaasnevaid keskkonna- ja sotsiaalseid mõjusid, inimressursi juhtimist, inimõiguste järgimist ning korruptsioonivastast võitlust käsitlevat riskijuhtimist ja selleks rakendatavat poliitikat ja selle tulemusi, tuues välja olulised mitterahalised tulemusnäitajad.
+(6) Suurettevõtja, kes on audiitortegevuse seaduse §-s 13 nimetatud avaliku huvi üksus ja kelle töötajate arv bilansipäeva seisuga on suurem kui 500, peab raamatupidamiskohustuslase arengust, tulemustest, seisundist ja tegevuse mõjust ülevaate saamiseks esitama tegevusaruandes vajalikus ulatuses informatsiooni oma tegevusega kaasnevate keskkonna- ja sotsiaalsete mõjude ning inimressursi juhtimise, inimõiguste järgimise ja korruptsioonivastast võitlust käsitlevate küsimuste kohta, lisades asjakohasel juhul täiendavaid selgitusi või viidates raamatupidamise aastaaruandes kajastatud informatsioonile.
 
-(7) Kui käesoleva paragrahvi lõikes 6 nimetatud raamatupidamiskohustuslase tegevusega kaasnevate keskkonna- ja sotsiaalsete mõjude, inimressursi juhtimise ja inimõiguste järgimise ning korruptsioonivastaste võitlusega seonduv poliitika on kirjeldatud raamatupidamiskohustuslase rakendatavas ühingujuhtimise tavas või muus raamistikus, tuleb tegevusaruandes esitada viide asjakohasele raamistiku sättele.
+(6¹) Käesoleva paragrahvi lõikes 6 nimetatud kohustuse raames peab raamatupidamiskohustuslane tegevusaruandes muu hulgas kirjeldama oma:
+
+- 1) ärimudelit;
+
+- 2) käesoleva paragrahvi lõikes 6 nimetatud mõjude ja küsimuste suhtes rakendatavat poliitikat ning selle tulemusi, sealhulgas rakendatavate hoolsuskohustuse standardite täitmist;
+
+- 3) käesoleva paragrahvi lõikes 6 nimetatud mõjude ja küsimustega seonduvaid peamisi riske ja riskide juhtimist, sealhulgas ärisuhteid, pakutavaid ja müüdavaid kaupu ning pakutavaid ja osutatavaid teenuseid, mille olemusest või ulatusest tulenevalt on tõenäoline, et nende tegevustega kaasneb negatiivne keskkonna- või sotsiaalne mõju või muu negatiivne mõju lõikes 6 nimetatud küsimustes;
+
+- 4) peamisi mitterahalisi tulemusnäitajaid.
+
+(7) Kui käesoleva paragrahvi lõike 6¹ punktis 2 nimetatud poliitika on kirjeldatud raamatupidamiskohustuslase rakendatavas ühingujuhtimise tavas või muus raamistikus, tuleb tegevusaruandes esitada viide asjakohasele raamistiku sättele.
+
+(7¹) Kui käesoleva paragrahvi lõigetes 6 ja 6¹ nimetatud informatsiooni esitamisel kasutatakse Euroopa Liidu või rahvusvahelist raamistikku, tuleb tegevusaruandes esitada viide vastavale raamistikule.
 
 (8) Kui käesoleva paragrahvi lõikes 6 nimetatud raamatupidamiskohustuslasel puudub tema tegevusega kaasnevaid keskkonna- ja sotsiaalseid mõjusid ning inimressursi juhtimist ja inimõiguste järgimist ning korruptsioonivastast võitlust käsitlev poliitika või kui aruandeaastal välja töötatud poliitikat rakendatud ei ole, tuleb tegevusaruandes esitada argumenteeritud selgitus selle kohta, miks neid põhimõtteid välja töötatud ei ole või miks raamatupidamiskohustuslane välja töötatud poliitikat ei rakenda.
