@@ -6,6 +6,10 @@
 
 3. peatükk RIIGIVARA KASUTAMISEKS ANDMINE
 
+- 1. jagu Riigivara kasutamiseks andmine üldkorras
+
+- 2. jagu Riigi tarkvara avalikkusele tasuta kasutamiseks andmine ja riigi tarkvara kasutamine riigivara valitsejate vahel
+
 4. peatükk RIIGIVARA VÕÕRANDAMINE
 
 - 1. jagu Üldsätted
