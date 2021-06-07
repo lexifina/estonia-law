@@ -4,6 +4,10 @@
 
 (1¹) Isal tekib isa täiendava vanemahüvitise saamise õigus 30 päeva enne arsti või ämmaemanda määratud eeldatavat lapse sünnikuupäeva.
 
+(1²) Kui laps sünnib surnult ja lapse isa ei ole kasutanud isa täiendava vanemahüvitise saamise õigust käesoleva paragrahvi lõike 1¹ kohaselt, on isal õigus isa täiendavale vanemahüvitisele alates lapse sünni päevast järjestikku kasutamata päevade ulatuses.
+
+(1³) Lapse emal, kellel ei olnud õigust sünnitushüvitisele ravikindlustuse seaduse alusel, tekib lapse surnult sündimise korral õigus vanemahüvitisele alates lapse sünni päevast järjestikku 30 kalendripäeva.
+
 (2) Vanemahüvitis määratakse vanemahüvitise saamise õiguse tekkimise päevast 435 päevaks. Kui lapse emal ei olnud õigust sünnitushüvitisele või lapsendamishüvitisele või kui vanemahüvitise taotleja on lapsendaja, eestkostja või hoolduspere vanem, määratakse hüvitis 545 päevaks. Hüvitist võib kasutada kuni lapse kolmeaastaseks saamiseni.
 
 (3) Kui vanemahüvitise taotleja on lapsendaja, eestkostja või hoolduspere vanem ning käesoleva paragrahvi lõikes 2 nimetatud päevad on taotlemise hetkel lapse kohta osaliselt kasutatud, on taotlejal õigus vanemahüvitisele selle lapse kohta kasutamata päevade ulatuses.
