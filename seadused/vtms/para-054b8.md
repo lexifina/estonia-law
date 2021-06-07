@@ -22,6 +22,8 @@
 
 (6) Lühimenetluses määratav mõjutustrahv ei ole süüteo eest kohaldatav karistus, seda ei kanta karistusregistrisse ja sellele ei või tugineda süüteo korduvuse arvestamisel ega muude süüteo eest ette nähtud õigusjärelmite kohaldamisel.
 
+(6¹) Kohtuväline menetleja võib vabastada väärteo tunnustega teo toimepannud isiku temale määratud mõjutustrahvi tasumisest, kui isik nõustub kinni pidama seaduses sätestatud mõjutusmeetme tingimustest. Mõjutusmeetmest loobumise või selle tingimuste eiramise korral tasub isik mõjutustrahvi, nagu on sätestatud käesolevas peatükis.
+
 (7) Lühimenetluse kohaldamisel teeb kohtuväline menetleja järgmised toimingud:
 
 - 1) selgitab lühimenetlusele allutatud isikule käesoleva paragrahvi lõikes 8 nimetatud õigusi;

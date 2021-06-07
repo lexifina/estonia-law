@@ -11,3 +11,7 @@
 - 3) käesoleva seaduse §-s 206, § 241 lõikes 1, § 242 lõikes 1 ja § 259 lõikes 1 sätestatud väärtegude korral määratakse mõjutustrahv suurusega 20 eurot;
 
 - 4) käesoleva seaduse § 227 lõikes 1 sätestatud väärteo korral määratakse mõjutustrahv, mille suurus eurodes saadakse lubatud suurimat sõidukiirust ületatud kilomeetrite arvu korrutamisel arvuga 3.
+
+(3) Kohtuväline menetleja võib käesoleva paragrahvi lõikes 1 sätestatud väärteokoosseisu korral kohaldada mõjutusmeedet.
+
+(4) Käesoleva seaduse § 227 lõikes 1 sätestatud väärteo korral võib mõjutusmeetmena määrata 45-minutilise rahunemispeatuse, mille vältel on sõiduki juht koos sõidukiga kohustatud viibima kohtuvälise menetleja määratud asukohas.
