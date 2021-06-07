@@ -18,9 +18,9 @@
 
 - 8) väärteo toimepanemist kinnitavad tõendid või tõendiallikad;
 
-- 9) mõjutustrahvi määramise alus;
+- 9) mõjutustrahvi ja vajaduse korral seaduses sätestatud mõjutusmeetme määramise alus;
 
-- 10) mõjutustrahvi määr.
+- 10) mõjutustrahvi määr ja vajaduse korral seaduses sätestatud mõjutusmeetme tingimused.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatud andmetele märgitakse lühimenetluse otsuses:
 
@@ -33,6 +33,14 @@
 - 4) teave selle kohta, et lühimenetlusele allutatud isikul või tema esindajal on 15 päeva jooksul lühimenetluse otsuse kättesaamisest arvates õigus see vaidlustada, esitades kaebuse kohtuvälisele menetlejale, samuti teave, et kaebuse esitamisel lühimenetluse otsus ei jõustu, vaid väärteomenetlus uuendatakse kiir- või üldmenetluse korras, ning teave, et uuendatud menetluses ei ole kohtuvälisele menetlejale lühimenetluse otsuses märgitud väärteo kvalifikatsioon ega mõjutustrahvi määr siduvad;
 
 - 5) teave selle kohta, et lühimenetlusele allutatud isiku nõusolekul talle lühimenetluse otsuse elektrooniline edastamine ei muuda käesoleva lõike punktides 2 ja 4 sätestatud tähtaegu.
+
+(2¹) Lisaks käesoleva paragrahvi lõigetes 1 ja 2 sätestatule märgitakse seaduses sätestatud mõjutusmeetme kohaldamisel lühimenetluse otsuses:
+
+- 1) teave selle kohta, et lühimenetlusele allutatud isik vabastatakse mõjutustrahvi tasumisest, kui ta on kinni pidanud lühimenetluse otsuses märgitud mõjutusmeetme tingimustest;
+
+- 2) teave selle kohta, et mõjutusmeetmest loobumise või selle tingimuste eiramise korral peab lühimenetlusele allutatud isik tasuma mõjutustrahvi 15 päeva jooksul otsuses märgitud mõjutusmeetmest loobumisest või selle tingimuste eiramisest arvates ning pärast selle tähtaja möödumist muutub mõjutustrahv sundtäidetavaks;
+
+- 3) teave selle kohta, et kui isik, kes vabastati mõjutustrahvi tasumisest, on kinni pidanud otsuses märgitud mõjutusmeetme tingimustest, on temal või tema esindajal õigus 15 päeva jooksul lühimenetluse otsuse kättesaamisest arvates nõuda kohtuväliselt menetlejalt tõendite vormistamist ja edastamist taotluse esitajale ning vaidlustada lühimenetluse otsus, esitades kaebuse maakohtule.
 
 (3) Lühimenetlusele allutatud isikule selgitatakse lühimenetluse otsuse kätteandmisel, et otsuse kaebetähtaeg algab selle kätteandmise kuupäevast.
 

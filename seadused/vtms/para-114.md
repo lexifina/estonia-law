@@ -4,7 +4,9 @@
 
 - 1) käesoleva seadustiku § 55 lõike 2 kohaselt kiirmenetluses tehtud otsus;
 
-- 2) käesoleva seadustiku § 73 lõike 1 kohaselt üldmenetluses tehtud otsus.
+- 2) käesoleva seadustiku § 73 lõike 1 kohaselt üldmenetluses tehtud otsus;
+
+- 3) käesoleva seadustiku § 54⁹ lõike 1 kohaselt lühimenetluses tehtud otsus, kui sellega vabastati lühimenetlusele allutatud isik mõjutustrahvi tasumisest ja isik on kinni pidanud lühimenetluse otsuses märgitud mõjutusmeetme tingimustest.
 
 (2) Kaebust ei saa esitada käesoleva seadustiku § 54 kohaselt tehtud hoiatamisotsuse peale või § 54² kohaselt tehtud trahviteate peale.
 
