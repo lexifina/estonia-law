@@ -1,6 +1,6 @@
 # § 22. Sünnitoetus
 
-(1) Sünnitoetuse saamise õigus on ühel vanematest lapse sünni korral.
+(1) Sünnitoetuse saamise õigus on ühel vanematest lapse sünni korral, sealhulgas lapse surnult sündimise korral.
 
 (2) Õigus sünnitoetusele tekib lapse sündimise päeval.
 
@@ -10,4 +10,4 @@
 
 (5) Kolmikute või suurema arvu mitmike sünni korral on sünnitoetuse suurus 1000 eurot iga sündinud lapse kohta.
 
-(6) Sünnitoetust ei maksta surnult sündinud lapse kohta.
+(6) [Kehtetu]

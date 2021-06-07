@@ -9,3 +9,5 @@
 (4) [Kehtetu]
 
 (5) Käesoleva seaduse § 135 tunnistatakse kehtetuks 2013. aasta 1. jaanuarist.
+
+(6) Käesoleva seaduse § 60 lõige 1¹ kehtib kuni 2022. aasta 31. märtsini.

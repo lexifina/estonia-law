@@ -14,6 +14,8 @@
 
 (1⁴) Kui käesoleva paragrahvi lõikes 1³ nimetatud isikul puudub isapuhkuse kasutamise õigus, kontrollib Sotsiaalkindlustusamet, et lõike 1³ punktis 1 nimetatud tingimus on täidetud.
 
+(1⁵) Kui laps sünnib surnult ja lapse isa kasutab isa täiendavat vanemahüvitist käesoleva seaduse § 34 lõike 1¹ või 1² kohaselt, siis Sotsiaalkindlustusamet määrab ja maksab isa täiendava vanemahüvitise pärast seda, kui on saanud tervishoiuteenuse osutaja kinnitatud andmed lapse surmakuupäeva kohta ja edastanud vajaduse korral isapuhkuse kasutamise perioodi kohta andmed töötamise registrisse.
+
 (2) Vanemahüvitise hilisemal taotlemisel määratakse hüvitis tagantjärele, kuid kõige rohkem taotluse esitamise kuule eelnenud kuue kalendrikuu eest.
 
 (3) Vanemahüvitise maksmise kalendrikuu on kuu, mille eest hüvitist makstakse. Hüvitis makstakse välja igas kuus eelmise kalendrikuu eest.

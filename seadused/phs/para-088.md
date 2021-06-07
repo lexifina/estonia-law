@@ -9,3 +9,5 @@
 (4) Käesoleva seaduse § 64, § 70 punkt 1 ja § 73 punkt 2 jõustuvad 2018. aasta 1. jaanuaril.
 
 (5) Käesoleva seaduse § 73 punkt 3 jõustub 2019. aasta 1. jaanuaril.
+
+(6) Käesoleva seaduse § 34 lõiked 1² ja 1³ ning § 44 lõige 1⁵ kehtivad kuni 2022. aasta 31. märtsini.
