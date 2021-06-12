@@ -24,4 +24,4 @@
 
 (4) Kui kriisilahendusmeetmeid või -õigusi on vaja rakendada kolmandas riigis asuva vara või kolmanda riigi õigusega reguleeritud aktsiate, muude omandiõiguse instrumentide, varaliste õiguste või kohustuste suhtes ja on tõenäoline, et Finantsinspektsiooni otsus ei ole objektiivsete asjaolude tõttu täidetav, võib Finantsinspektsioon vastu võtta kriisilahendusmenetluse algatamise otsuse kõrvaltingimusega.
 
-(5) Finantsinspektsiooni otsus kriisilahendusmenetluse algatamise kohta kehtib arvates selle avalikustamisest käesoleva seaduse § 50 lõikes 2 ette nähtud korras ja see tuleb viivitamata täita. Otsuse täitmist ei saa peatada, ajatada ega muuta kriisilahendusmeetmete või -õiguste rakendamise viisi ja korda ning kriitiliste funktsioonide toimimise korraldust.
+(5) Finantsinspektsiooni otsus kriisilahendusmenetluse algatamise kohta kehtib arvates selle avalikustamisest käesoleva seaduse § 50 lõikes 3 ette nähtud korras ja see tuleb viivitamata täita. Otsuse täitmist ei saa peatada, ajatada ega muuta kriisilahendusmeetmete või -õiguste rakendamise viisi ja korda ning kriitiliste funktsioonide toimimise korraldust.

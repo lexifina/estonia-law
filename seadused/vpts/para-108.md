@@ -8,4 +8,8 @@
 
 (4) Valdkonna eest vastutav minister võib oma määrusega kehtestada välisriigi investeerimisühingu filiaalile aruannete sisu, koostamise metoodika ning esitamise korra.
 
-(5) Inspektsioonil on õigus nõuda täiendavalt aruandeid ja andmeid, mis on vajalikud järelevalve teostamiseks käesolevas seaduses sätestatud ulatuses, samuti andmeid ja aruandeid investeerimisühingu osutatavate teenuste kohta, mis on vajalikud inspektsiooni ülesannete täitmiseks Euroopa Parlamendi ja nõukogu määruse 1095/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Väärtpaberiturujärelevalve) (ELT L 331, 15.12.2010, lk 84–119), alusel.
+(5) Inspektsioonil on õigus nõuda täiendavalt või sagedamini aruandeid ja andmeid, mis on vajalikud järelevalve teostamiseks käesolevas seaduses sätestatud ulatuses, samuti andmeid ja aruandeid investeerimisühingu osutatavate teenuste kohta, mis on vajalikud inspektsiooni ülesannete täitmiseks Euroopa Parlamendi ja nõukogu määruse 1095/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Väärtpaberiturujärelevalve) (ELT L 331, 15.12.2010, lk 84–119), alusel.
+
+(6) Inspektsioon küsib täiendavat või sagedasemat teavet võimalusel nii, et arvestab juba varem saadud teabega. Inspektsioon ei nõua käesoleva paragrahvi lõike 5 alusel lisateabe esitamist, kui ta on selle teabe varem saanud muus vormis, kuid teabel on samaväärne kvaliteet ja usaldusväärsus.
+
+(7) Investeerimisühingu emaettevõtja suhtes, kes on finantsvaldusettevõtja või segafinantsvaldusettevõtja, juhul kui inspektsioon teostab investeerimisühingu üle järelevalvet konsolideeritud alusel, kohaldatakse krediidiasutuste seaduse §-s 91¹ sätestatud finantsvaldusettevõtja ja segafinantsvaldusettevõtja aruandluse regulatsiooni. Investeerimisühingut käsitatakse krediidiasutusena krediidiasutuste seaduse § 91¹ tähenduses.

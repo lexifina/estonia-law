@@ -2,7 +2,7 @@
 
 (1) Inspektsiooni poolt finantsjärelevalve teostamiseks läbiviidav menetlus ei ole avalik.
 
-(2) Finantsjärelevalve käigus finantsjärelevalve subjektilt või muudelt isikutelt või asutustelt saadud teave, sealhulgas andmed, dokumendid ja muu teave, finantsjärelevalve käigus koostatud õiendid, aktid, ettekirjutused ja muud finantsjärelevalve tulemusi kajastavad dokumendid iga liiki andmekandjal on konfidentsiaalsed.
+(2) Finantsjärelevalve käigus finantsjärelevalve subjektilt või muudelt isikutelt või asutustelt saadud teave, sealhulgas andmed, dokumendid ja muu teave, finantsjärelevalve käigus koostatud õiendid, aktid, ettekirjutused ja muud finantsjärelevalve tulemusi kajastavad dokumendid iga liiki andmekandjal on konfidentsiaalsed. Teavet säilitatakse tähtajatult. Inspektsioon võib otsustada teabe hävitada, kui see ei ole enam vajalik Inspektsiooni eesmärkide täitmiseks, kuid mitte varem kui kümne aasta möödumisel teabe saamisest.
 
 (3) Teave ei ole konfidentsiaalne, kui see on avalikustatud käesoleva seaduse § 2 lõikes 1 nimetatud seadustes või nende alusel antud õigusaktides ettenähtud korras või kui avalikustatava teabe põhjal ei ole võimalik kindlaks teha andmeid konkreetse isiku kohta.
 
@@ -37,6 +37,22 @@
 (4²) Inspektsioonil on õigus lubada välisriigi finantsjärelevalve asutusele, välisriigi muule pädevale asutusele või isikule edastatud konfidentsiaalset teavet avaldada käesoleva paragrahvi lõigetes 4 ja 5 sätestatud alustel.
 
 (4³) Käesoleva seaduse § 47 lõikes 1 nimetatud koostöö käigus saadud teavet võib avaldada käesoleva paragrahvi lõigetes 4 ja 5 sätestatud juhtudel, kui välisriigi finantsjärelevalve asutuse, välisriigi muu pädeva asutuse või isikuga on sõlmitud sellekohane kokkulepe.
+
+(4⁴) Inspektsioonil on õigus avaldada teavet Rahvusvahelisele Valuutafondile ja Maailmapangale finantssektori hindamisprogrammiga seotud ülesannete täitmiseks, Rahvusvaheliste Arvelduste Pangale kvantitatiivse mõju-uuringu jaoks ja finantsstabiilsuse nõukogule tema analüüsi- ja jälgimisülesannete täitmiseks, kui Inspektsioonile on esitatud sellesisuline taotlus. Inspektsioon võib edastada teavet koondandmetena või anonüümituna, muul kujul võib Inspektsioon teavet avaldada vaid Inspektsiooni ruumides. Teabe avaldamise taotlus peab vastama järgmistele tingimustele:
+
+- 1) teabe küsimine on põhjendatud konkreetsete ülesannete täitmisega, mis tulenevad taotleva organisatsiooni põhikirjajärgsest pädevusest;
+
+- 2) taotlus on teabe olemuse, ulatuse ja vormi ning selle avaldamise või edastamise vahendite osas piisavalt täpne;
+
+- 3) teave on vajalik põhjenduses viidatud konkreetse ülesande täitmiseks ja seda ei kasutata muuks otstarbeks kui taotleva organi põhikirjajärgseteks ülesanneteks;
+
+- 4) teave edastatakse või avaldatakse üksnes isikutele, kes on otseselt seotud konkreetse ülesande täitmisega;
+
+- 5) teabele juurdepääsu omavate isikute suhtes kohaldatakse käesolevas seaduses sätestatuga samaväärset teabe saladuses hoidmise kohustust.
+
+(4⁵) Käesoleva paragrahvi lõikes 2 nimetatud konfidentsiaalse teabe ja finantsjärelevalve tulemusi kajastavate dokumentide avaldamine Riigikontrollile on lubatud, kui Riigikontroll vajab teavet, et viia läbi Riigikontrolli seaduse § 6 lõike 2 punkti 1, 2 või 4 kohane audit või hinnata Riigikontrolli seaduse § 6 lõike 2 punkti 3 kohaselt Inspektsiooni juhtimise tulemuslikkust.
+
+(4⁶) Teise lepinguriigi pädevalt järelevalveasutuselt või Euroopa Keskpangalt saadud teavet võib avaldada Riigikontrollile üksnes teabe edastanud asutuse selgesõnalisel nõusolekul ja üksnes eesmärkidel, millega see asutus on nõustunud.
 
 (5) Inspektsioonil on õigus täielikult või osaliselt avalikustada väärteoasjas tehtud lahend või haldusakt või -leping, kui see on ette nähtud käesoleva seaduse § 2 lõikes 1 nimetatud seaduses või kui see on vajalik investorite, finantsjärelevalve subjektide klientide või avalikkuse kaitseks või finantsturu õigus- või korrapärase toimimise tagamiseks. Kogu nimetatud teave on veebilehel kättesaadav vähemalt viis aastat, kui seaduses ei ole sätestatud teisiti.
 

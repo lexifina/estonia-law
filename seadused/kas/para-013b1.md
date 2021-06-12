@@ -34,7 +34,9 @@
 
 - 16) andmed äriühingute kohta, milles taotleja või tema juhi osalus on suurem kui 20 protsenti, kusjuures need andmed peavad sisaldama aktsia- või osakapitali suurust, tegevusalade loetelu ning taotleja ja iga juhi osaluse suurust;
 
-- 17) dokument, millega taotleja võtab kohustuse tasuda Tagatisfondi seaduses ettenähtud hoiuste tagamise osafondi ühekordne osamakse ning investorikaitse osafondi ühekordne osamakse, kui käesoleva seaduse §-s 13² sätestatud äriplaanis kavandatakse investeerimisteenuste osutamist.
+- 17) dokument, millega taotleja võtab kohustuse tasuda Tagatisfondi seaduses ettenähtud hoiuste tagamise osafondi ühekordne osamakse ning investorikaitse osafondi ühekordne osamakse, kui käesoleva seaduse §-s 13² sätestatud äriplaanis kavandatakse investeerimisteenuste osutamist;
+
+- 18) taotleja konsolideerimisgrupi struktuuri kirjeldus koos andmetega sinna kuuluvate äriühingute osaluste suuruste kohta, sealhulgas andmed konsolideerimisgruppi kuuluvate emaettevõtjate, finantsvaldusettevõtjate ja segafinantsvaldusettevõtjate kohta.
 
 (1¹) Krediidiasutuse ühinguleping või põhikiri peab kindlaks määrama, et krediidiasutuse registrijärgne asukoht ja peakontor on Eestis.
 

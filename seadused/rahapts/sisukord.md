@@ -34,7 +34,7 @@
 
 8. peatükk Tegevusluba ja teenuse osutamise keeld
 
-9. peatükk Juriidilise isiku, usaldushalduse ja maksekonto tegeliku kasusaaja andmed
+9. peatükk Juriidilise isiku ja maksekonto tegeliku kasusaaja andmed
 
 10. peatükk Vastutus
 

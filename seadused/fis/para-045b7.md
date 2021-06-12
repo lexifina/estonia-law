@@ -6,4 +6,4 @@
 
 (3) Välisriigi fondi osakute või aktsiate avaliku pakkumise registreerimise taotlemisel tasutakse menetlustasu 600 eurot.
 
-(4) Investeerimisfondide seaduse §-s 453 sätestatud väikefondi valitseja registreerimisel tasutakse menetlustasu 200 eurot.
+(4) Investeerimisfondide seaduse §-s 453 sätestatud väikefondi valitseja registreerimisel tasutakse menetlustasu 1000 eurot.

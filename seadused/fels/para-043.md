@@ -8,7 +8,7 @@
 
 - 3) viivise või ajas suureneva leppetrahvi arvestamine krediidiasutuse vastu suunatud nõudelt.
 
-(2) Kui Finantsinspektsioon ei ole kriisilahendusmenetluse algatamise otsuses sätestanud teisiti, peatuvad Eestis käesoleva seaduse §-s 50 nimetatud teate avaldamisest arvates kuni teate avaldamisele järgneva tööpäeva keskööni kriisilahendusmenetluses oleva krediidiasutuse sõlmitud lepingutest tulenevad:
+(2) Finantsinspektsioonil on õigus kriisilahendusmenetluse algatamise otsusega peatada Eestis käesoleva seaduse §-s 50 nimetatud teate avaldamisest kuni avaldamispäevale järgneva tööpäeva keskööni kriisilahendusmenetluses oleva krediidiasutuse sõlmitud lepingutest tulenevad:
 
 - 1) krediidiasutuse makse- või ülekandekohustused, samuti kõnealuse lepingu teise poole makse- või ülekandekohustused;
 
@@ -16,9 +16,17 @@
 
 - 3) ülesütlemisõigused kõigi lepingupoolte suhtes juhul, kui täidetakse makse-, üleandmis- ja ülekandekohustusi ning tagatise andmise kohustust.
 
+(2¹) Käesoleva paragrahvi lõikes 2 sätestatud lepingutest tulenevate õiguste ja kohustuste peatumist ei käsitata nende lepingute rikkumisena.
+
+(2²) Käesoleva paragrahvi lõikes 2 sätestatu kehtib ühetaoliselt kõigi konsolideerimisgruppi kuuluvate isikute suhtes tulenevalt sellest, kelle suhtes kriisilahendusmeedet rakendatakse.
+
 (3) Käesoleva paragrahvi lõikes 2 sätestatut ei kohaldata:
 
-- 1) lepingute suhtes, mis on sõlmitud makse- ja arveldussüsteemide ning nende korraldajatega vastavalt Euroopa Parlamendi ja nõukogu direktiivile 98/26/EÜ, või kesksete vastaspoolte ja keskpankadega sõlmitud lepingute suhtes;
+- 1) makse- või ülekandekohustustele, mis tulenevad Euroopa Parlamendi ja nõukogu direktiivi 98/26/EÜ kohaselt määratud süsteemi või süsteemikorraldaja korrapärasest toimimisest;
+
+- 1¹) Euroopa Parlamendi ja nõukogu määruse (EL) nr 648/2012 artikli 14 kohaselt tegevusloa saanud või sama määruse artikli 25 kohaselt Euroopa Väärtpaberiturujärelevalve Asutuse poolt tunnustatud kesksetele vastaspooltele;
+
+- 1²) keskpankadele vara suhtes, mille krediidiasutus on keskpangale pantinud või tagatiseks andnud;
 
 - 2) hüvitatavate ja tagatud hoiuste suhtes;
 
@@ -33,6 +41,8 @@
 - 3) kriisilahendusmenetluses oleva krediidiasutuse suhtes on kasutatud või võidakse kasutada üleandmisõigust ning kõnealuse lepinguga seotud tütarettevõtja vara ja kohustused on üle antud ja saaja poolt vastu võetud või võidakse üle anda ja saaja poolt vastu võtta.
 
 (4¹) Käesoleva paragrahvi lõikes 4 sätestatut kohaldatakse juhul, kui Finantsinspektsioon pakub muul viisil piisava kaitse vastavatele lepingulistele kohustustele.
+
+(4²) Finantsinspektsioon määrab käesoleva paragrahvi lõikes 4 nimetatud õiguse kasutamise ulatuse vastavalt iga üksikjuhtumi asjaoludele, hinnates hoolikalt, kas peatamist on sobilik kohaldada ka krediidiasutuste seaduse § 131 lõike 1 punktis 3 nimetatud hoiuste suhtes.
 
 (5) Isik, kelle suhtes kohaldatakse käesoleva paragrahvi lõike 2 punktis 3 sätestatut, võib kasutada lepingust tulenevat ülesütlemisõigust enne käesoleva paragrahvi lõikes 2 nimetatud ajavahemiku lõppu, kui ta saab Finantsinspektsioonilt teate, et lepinguga hõlmatud õigusi ja kohustusi ei anta üle teisele ettevõtjale või ei hinnata alla ega teisendata kohustuste ja nõudeõiguste teisendamise meetme rakendamisel.
 

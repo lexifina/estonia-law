@@ -12,6 +12,10 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 2¹) nõuda investeerimisühingu juhatuse liikmete või aktsiaemitendi juhtide tulemustasude vähendamist, nende maksmise peatamist või tehtud maksete tagastamist vastavalt käesoleva seaduse § 79¹ lõikes 3 sätestatule või kui esineb käesoleva seaduse § 135² lõikes 7 sätestatud alus;
 
+- 2²) nõuda investeerimisühingu juhi tagasikutsumist või tema volituste ajutist peatamist;
+
+- 2³) nõuda investeerimisühingu vandeaudiitori vahetamist, kui ta ei täida käesoleva seaduse §-s 113 sätestatud teavitamiskohustust;
+
 - 3) nõuda emitendilt või muult isikult teabe viivitamatut avalikustamist, kui sellise teabe avalikustamise kohustus tuleneb õigusaktist, ja emitendi või muu isiku avalikustatud või levitatud vale- või eksitava teabe kohta parandusteate avalikustamist;
 
 - 3¹) nõuda käesoleva seaduse § 184 lõikes 1 nimetatud emitendilt, selle emitendi juhtidelt, aktsionäridelt ja isikutelt, kellele kuuluvad emitendi väärtpaberitest tulenevad hääleõigused vastavalt käesoleva seaduse § 10 lõikele 3, korraldatud teabe või muu teabe ja dokumentide avalikustamist inspektsiooni poolt määratud vahendite abil ning inspektsiooni poolt määratud tähtaja jooksul;

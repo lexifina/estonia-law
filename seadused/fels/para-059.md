@@ -22,6 +22,8 @@
 
 - 6) võõrandamine on läbipaistev.
 
+(4¹) Krediidiasutuse vara või aktsiate või muude omandiõigust tõendavate instrumentide võõrandamisel saadav hüvitis peab olema otseselt kriisilahendusmenetluses oleva krediidiasutuse enda ja tema vara või aktsiate või vastavate instrumentide algsete omanike huvides, võttes arvesse käesoleva seaduse § 55 lõikes 6 sätestatut.
+
 (5) Käesoleva paragrahvi lõikes 2 sätestatut ei kohaldata, kui Finantsinspektsioon leiab, et võõrandamine turutingimustel seaks ohtu ühe või mitme kriisilahendamise eesmärgi saavutamise ja eelkõige juhul, kui:
 
 - 1) kriisilahendusmenetluses oleva krediidiasutuse maksejõuetusega kaasneks oluline oht finantsstabiilsusele;

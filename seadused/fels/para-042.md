@@ -8,7 +8,7 @@
 
 - 3) kohustuste ja nõudeõiguste teisendamist;
 
-- 4) emiteeritud võlainstrumentide ja muude kõlblike kohustuste täitmise tähtaja muutmist või sellistelt instrumentidelt ja muudelt kõlblikelt kohustustelt makstava intressi summa või kohustuse täitmise tähtpäeva muutmist, millest alates tuleb hakata intressi maksma, maksete ajutiselt peatamist, välja arvatud tagatud kohustuste puhul;
+- 4) emiteeritud võlainstrumentide ja muude teisendatavate kohustuste täitmise tähtaja muutmist või sellistelt instrumentidelt ja muudelt teisendatavatelt kohustustelt makstava intressi summa või kohustuse täitmise tähtpäeva muutmist, millest alates tuleb hakata intressi maksma, maksete ajutiselt peatamist, välja arvatud tagatud kohustuste puhul;
 
 - 5) tuletisinstrumentide lepingute lõpetamist käesoleva seaduse § 76 rakendamiseks;
 
@@ -20,11 +20,11 @@
 
 (2) Finantsinspektsioonil on käesoleva paragrahvi lõike 1 punktis 3 sätestatud kohustuste ja nõudeõiguste teisendamisel õigus nõuda kriisilahendusmenetluses oleva krediidiasutuse:
 
-- 1) kõlblike kohustuste põhiosa või maksmisele kuuluva jäägi vähendamist kuni nullini;
+- 1) teisendatavate kohustuste põhiosa või maksmisele kuuluva jäägi vähendamist kuni nullini;
 
 - 2) emiteeritud võlainstrumentide, välja arvatud tagatud kohustuste tühistamist;
 
-- 3) kõlblike kohustuste teisendamist selle krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku või sildasutuse, kellele kriisilahendusmenetluses oleva krediidiasutuse vara, õigused või kohustused üle antakse, lihtaktsiateks või muudeks omandiõiguse instrumentideks.
+- 3) teisendatavate kohustuste teisendamist selle krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku või sildasutuse, kellele kriisilahendusmenetluses oleva krediidiasutuse vara, õigused või kohustused üle antakse, lihtaktsiateks või muudeks omandiõiguse instrumentideks.
 
 (3) Finantsinspektsioonil on õigus viia läbi olulise osaluse omandaja hindamine ilma krediidiasutuste seaduse §-s 30¹ sätestatud menetlustähtaegu kohaldamata.
 

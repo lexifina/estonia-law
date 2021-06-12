@@ -6,7 +6,7 @@
 
 (3) Finantsinspektsioon otsustab moratooriumi lõpetamise ja annab nõusoleku krediidiasutuse tegevuse jätkamiseks, kui:
 
-- 1) moratooriumihalduri aruande kohaselt on krediidiasutuse makseraskused kõrvaldatud ja klientide ja võlausaldajate varalised huvid kaitstud ja
+- 1) moratooriumihalduri aruande kohaselt on krediidiasutuse raskused kõrvaldatud ja klientide ja võlausaldajate varalised huvid kaitstud ja
 
 - 2) Finantsinspektsiooni arvamuse kohaselt ei esine käesoleva seaduse §-s 17 loetletud asjaolusid.
 

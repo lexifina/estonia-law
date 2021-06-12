@@ -4,20 +4,80 @@
 
 - 1) käesoleva seaduse § 17 lõikes 7 sätestatud kriteeriume, eelkõige krediidiasutuse suurust, äri- ja rahastamismudelit ning riskiprofiili;
 
-- 2) konsolideerimisgrupi kohta käesoleva seaduse § 18 kohaselt kehtestatud miinimumnõuet.
+- 2) käesoleva seaduse § 18 lõikes 2 nimetatud miinimumnõuet konsolideerimisgrupi tasandil.
 
-(2) Finantsinspektsioon teeb kõik endast oleneva, et jõuda koostöös teise lepinguriigi kriisilahendusasutusega ühisotsusele konsolideerimisgruppi kuuluva tütarettevõtjast krediidiasutuse omavahendite ja kõlblike kohustuste miinimumnõude määramises.
+(2) Krediidiasutus, kes on kriisilahendussubjekti või kolmanda riigi ettevõtja tütarettevõtja, kuid ei ole ise kriisilahendussubjekt, täidab miinimumnõuet individuaalsel alusel.
 
-(3) Kui Finantsinspektsioon on konsolideerimisgrupi tütarettevõtja kriisilahendusasutus, esitab ta ettepaneku ühisotsuse kohta konsolideerimisgrupi kriisilahendusasutusele.
+(3) Individuaalse miinimumnõude täitmisest vabastatud krediidiasutust ei arvestata konsolideeritud konsolideerimisgrupi omavahendite ja kõlblike kohustuste miinimumnõude kehtestamisel konsolideerimisgrupi koosseisu.
 
-(4) Finantsinspektsioon teeb kõik endast oleneva, et jõuda teise asjaomase lepinguriigi kriisilahendusasutusega ühisotsusele konsolideerimisgruppi kuuluva tütarettevõtja miinimumnõude määramisel nelja kuu jooksul nimetatud ettepaneku edastamisest või selle saamisest arvates.
+(4) Finantsinspektsiooni finantskriisi lahendamise funktsiooni täitja võib pärast finantsjärelevalve funktsiooni täitjaga konsulteerimist otsustada kohaldada käesolevas paragrahvis sätestatud nõuet krediidiasutuse või muu konsolideerimisgruppi kuuluva ettevõtja suhtes, kes on kriisilahendussubjekti tütarettevõtja, kuid ei ole ise kriisilahendussubjekt.
 
-(5) Kui Finantsinspektsioon on konsolideerimisgrupi tütarettevõtja kriisilahendusasutus ja kui ta ei jõua nelja kuu jooksul teise lepinguriigi kriisilahendusasutusega ühisotsusele miinimumnõude määramisel, võtab Finantsinspektsioon ise vastu otsuse miinimumnõude määramise kohta.
+(5) Erandina käesoleva paragrahvi lõikest 2 täidab Euroopa Liidus tegutsev emaettevõtja, kes ei ole ise kriisilahendussubjekt, kuid on kolmanda riigi ettevõtja tütarettevõtja, miinimumnõudeid konsolideeritud alusel.
 
-(6) Kui teise lepinguriigi kriisilahendusasutus on käesoleva paragrahvi lõikes 5 nimetatud tähtaja jooksul teavitanud Euroopa Pangandusjärelevalve Asutust ühisotsuse saavutamisega seotud erimeelsustest, lükkab Finantsinspektsioon, kui ta on konsolideerimisgrupi tütarettevõtja kriisilahendusasutus, otsuse tegemise edasi ja ootab ära Euroopa Pangandusjärelevalve Asutuse otsuse ning teeb seejärel oma otsuse kooskõlas Euroopa Pangandusjärelevalve Asutuse otsusega miinimumnõude määramise kohta. Kui Euroopa Pangandusjärelevalve Asutus ei ole ühe kuu jooksul arvates teise lepinguriigi kriisilahendusasutuse teavitusest otsust teinud, teeb Finantsinspektsioon oma otsuse.
+(6) Käesoleva seaduse § 8¹ lõike 3 kohaselt tuvastatud kriisilahenduse konsolideerimisgrupi puhul järgivad krediidiasutus, kes on keskasutusega püsivalt seotud, kuid ei ole ise kriisilahendussubjekt, keskasutus, kes ei ole ise kriisilahendussubjekt, ja kriisilahendussubjekt, kelle suhtes ei kohaldata § 18 lõikes 2² nimetatud nõuet, § 17³ lõigetes 1 ja 2 nimetatud nõuet individuaalsel alusel.
 
-(7) Kui Finantsinspektsioon on konsolideerimisgrupi kriisilahendusasutus, ei ole tal õigust esitada kaebust teise lepinguriigi kriisilahendusasutuse miinimumnõude määramist käsitleva otsuse peale Euroopa Pangandusjärelevalve Asutusele, kui teise lepinguriigi kriisilahendusasutuse kehtestatud miinimumnõue erineb ühe või väiksema protsendi võrra konsolideerimisgrupi miinimumnõude suurusest.
+(7) Miinimumnõue, mida kohaldatakse käesolevas paragrahvis nimetatud krediidiasutuse suhtes, määratakse kindlaks vastavalt käesoleva seaduse §-le 18 ja § 81 lõikele 6, kui see on kohaldatav, ning vastavate sätestatud miinimumnõuete alusel.
 
-(8) Kui Finantsinspektsioon on konsolideerimisgrupi tütarettevõtja kriisilahendusasutus, esitab ta ühisotsuse või käesoleva paragrahvi lõikes 5 nimetatud otsuse koos vajalike põhjendustega tütarettevõtjale.
+(8) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud ettevõtja täidab miinimumnõude ühe või mitme järgmise instrumendiga:
 
-(9) Käesolevas paragrahvis nimetatud ühisotsus või käesoleva paragrahvi lõikes 5 nimetatud otsus tuleb regulaarselt üle vaadata ja vajaduse korral ajakohastada.
+- 1) kohustustega, mis on emiteeritud kriisilahendussubjekti jaoks ja mille see on ostnud kas otse või kaudselt sama kriisilahenduse konsolideerimisgrupi ettevõtjate kaudu, kes ostsid kohustused käesoleva paragrahvi kohaldamisalasse kuuluvalt ettevõtjalt, või mis on emiteeritud samasse kriisilahenduse konsolideerimisgruppi mittekuuluva olemasoleva aktsionäri jaoks ja mille see on ostnud, tingimusel et allahindamise ja teisendamise õiguse kasutamine vastavalt käesoleva seaduse §-dele 56–58 ei mõjuta kriisilahendussubjekti kontrolli tütarettevõtja üle;
+
+- 2) kohustustega, mis vastavad Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 72a nimetatud kõlblikkuskriteeriumidele, välja arvatud nimetatud määruse artikli 72b lõike 2 punktid b, c, k, l ja m ning lõiked 3–5;
+
+- 3) kohustustega, millest tulenevad nõuded rahuldatakse tavapärases maksejõuetusmenetluses pärast kohustusi, mis ei vasta käesoleva lõike punktis 1 nimetatud tingimusele ega ole kõlblikud omavahendite nõude täitmiseks;
+
+- 4) kohustustega, mille suhtes kohaldatakse vastavalt käesoleva seaduse §-dele 56–58 allahindamise ja teisendamise õigust viisil, mis on kooskõlas kriisilahenduse konsolideerimisgrupi kriisilahendusstrateegiaga, eelkõige mõjutamata kriisilahendussubjekti kontrolli tütarettevõtja üle;
+
+- 5) kohustustega, mille omandamist ei rahasta otse ega kaudselt käesoleva paragrahvi kohaldamisalasse kuuluv ettevõtja;
+
+- 6) kohustustega, mida reguleerivad sätted ei osuta otse ega kaudselt sellele, et käesoleva paragrahvi kohaldamisalasse kuuluv ettevõtja võib kohustusi tagasi kutsuda, lunastada, tagasi maksta või tagasi osta muul juhul kui ettevõtja maksejõuetuse või likvideerimise korral, ning ettevõtja ei osuta sellele ka ühelgi muul viisil;
+
+- 7) kohustustega, mida reguleerivate sätetega ei anta omanikule õigust kiirendada intresside või põhisumma tulevasi kavakohaseid makseid, välja arvatud käesoleva paragrahvi kohaldamisalasse kuuluva ettevõtja maksejõuetuse või likvideerimise korral;
+
+- 8) kohustustega, millelt tehtavate intressi- või dividendimaksete suurust ei muudeta käesoleva paragrahvi kohaldamisalasse kuuluva ettevõtja krediidikvaliteedi alusel;
+
+- 9) esimese taseme põhiomavahenditega;
+
+- 10) muude omavahenditega, mis on emiteeritud samasse kriisilahenduse konsolideerimisgruppi kuuluvate ettevõtjate jaoks ja mille need on ostnud või mis on emiteeritud samasse kriisilahenduse konsolideerimisgruppi mittekuuluvate ettevõtjate jaoks ning mille need on ostnud tingimusel, et allahindamise või teisendamise õiguse kasutamine vastavalt käesoleva seaduse §-dele 56–58 ei mõjuta kriisilahendussubjekti kontrolli tütarettevõtja üle.
+
+(9) Kui nii tütarettevõtja kui ka kriisilahendussubjekt on asutatud Eestis ning nad kuuluvad samasse kriisilahenduse konsolideerimisgruppi, võib Finantsinspektsioon loobuda miinimumnõude kohaldamisest sellise tütarettevõtja suhtes, kes ei ole kriisilahendussubjekt, kui on täidetud kõik järgmised tingimused:
+
+- 1) kriisilahendussubjekt täidab käesoleva seaduse § 18 lõikes 2 nimetatud miinimumnõuet konsolideeritud alusel;
+
+- 2) puuduvad olemasolevad või oodatavad olulised praktilised või õiguslikud takistused omavahendite kiirele ülekandmisele või kohustuste tagasimaksmisele kriisilahendussubjektilt tütarettevõtjale, kelle suhtes on toimunud käesoleva seaduse § 56 lõike 1 kohane kindlakstegemine, eelkõige juhul, kui kriisilahendussubjekti suhtes on võetud kriisilahendusmeede;
+
+- 3) kriisilahendussubjekt tõendab Finantsinspektsiooni finantskriisi lahendamise funktsiooni täitjale seda rahuldaval viisil, et tütarettevõtja juhtimine vastab usaldatavusnõuetele, ja on Finantsinspektsiooni finantsjärelevalvet teostava üksuse nõusolekul kinnitanud, et ta tagab tütarettevõtja võetud siduvate kohustuste täitmise, või ei ole tütarettevõtjaga seonduvad riskid märkimisväärse tähtsusega;
+
+- 4) kriisilahendussubjekti riskide hindamise, mõõtmise ja kontrollimise protseduurid hõlmavad ka tütarettevõtjat;
+
+- 5) kriisilahendussubjektile kuulub enam kui 50 protsenti tütarettevõtja aktsiate või osadega seotud hääleõigusest või kriisilahendussubjektil on õigus määrata ametisse või vabastada ametist enamik tütarettevõtja juhtorgani liikmetest.
+
+(10) Kui nii tütarettevõtja kui ka selle emaettevõtja on asutatud Eestis ning nad kuuluvad samasse kriisilahenduse konsolideerimisgruppi, võib Finantsinspektsioon loobuda miinimumnõude kohaldamisest sellise tütarettevõtja suhtes, kes ei ole kriisilahendussubjekt, kui on täidetud kõik järgmised tingimused:
+
+- 1) emaettevõtja täidab käesoleva seaduse miinimumnõude konsolideeritud alusel emaettevõtja asukoha järgses lepinguriigis;
+
+- 2) puuduvad olemasolevad või oodatavad olulised praktilised või õiguslikud takistused omavahendite kiirele ülekandmisele või kohustuste tagasimaksmisele emaettevõtjalt tütarettevõtjale, kelle suhtes on käesoleva seaduse § 56 lõike 1 alusel tehtud kindlaks, et esinevad allahindamise või teisendamise alused, eelkõige juhul, kui emaettevõtja suhtes on võetud kasutusele kriisilahendusmeede või nendest alustest tulenevalt on kasutatud § 56 lõikes 1 nimetatud õigust;
+
+- 3) emaettevõtja tõendab Finantsinspektsioonile seda rahuldaval viisil, et tütarettevõtja juhtimine vastab usaldatavusnõuetele, ja on järelevalveasutuse nõusolekul kinnitanud, et ta tagab tütarettevõtja võetud siduvate kohustuste täitmise, või ei ole tütarettevõtjaga seonduvad riskid märkimisväärse tähtsusega;
+
+- 4) emaettevõtja riskide hindamise, mõõtmise ja kontrollimise protseduurid hõlmavad ka tütarettevõtjat;
+
+- 5) emaettevõtjale kuulub enam kui 50 protsenti tütarettevõtja aktsiate või osadega seotud hääleõigusest või emaettevõtjal on õigus määrata enamik tütarettevõtja juhtorgani liikmetest või nad tagasi kutsuda.
+
+(11) Kui käesoleva paragrahvi lõike 9 punktides 1 ja 2 sätestatud tingimused on täidetud, võib Finantsinspektsioon lubada tütarettevõtjal käesoleva seaduse miinimumnõude täielikult või osaliselt täita kriisilahendussubjekti antava garantiiga, mis vastab järgmistele tingimustele:
+
+- 1) garantii antakse summas, mis on vähemalt samaväärne nõude summaga, mis sellega asendatakse;
+
+- 2) garantii aktiveeritakse juhul, kui tütarettevõtja ei suuda tähtaja jooksul oma võlgasid tagasi maksta või muid kohustusi täita või tütarettevõtja suhtes on käesoleva seaduse § 56 lõike 1 alusel tehtud kindlaks, et esinevad allahindamise või teisendamise alused, olenevalt sellest, kumb toimub varem;
+
+- 3) garantii on tagatud asjaõigusseaduse §-s 314¹ määratletud finantstagatiskokkuleppe kaudu vähemalt 50 protsendi ulatuses selle summast;
+
+- 4) garantii tagatis vastab Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 197 sätestatud nõuetele ning see on pärast asjakohaselt konservatiivsete väärtuskärbete tegemist piisav, et katta käesoleva lõike punktis 3 nimetatud tagatud summa;
+
+- 5) garantii tagatis on koormamata ja seda ei kasutata muu garantii tagatisena;
+
+- 6) tagatisel on tegelik lõpptähtaeg, mis vastab Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 72c lõikes 1 nimetatud lõpptähtaja tingimustele;
+
+- 7) puuduvad õiguslikud, regulatiivsed või rakenduslikud takistused tagatise ülekandmisel kriisilahendussubjektilt asjaomasele tütarettevõtjale, sealhulgas juhul, kui kriisilahendussubjekti suhtes on võetud kriisilahendusmeede.
+
+(12) Käesoleva paragrahvi lõike 11 punkti 7 kohaldamisel esitab kriisilahendussubjekt Finantsinspektsiooni nõudmisel sõltumatu kirjaliku ja põhjendatud õigusliku arvamuse või tõendab muul rahuldaval viisil, et puuduvad õiguslikud, regulatiivsed või rakenduslikud takistused tagatise ülekandmisel kriisilahendussubjektilt asjaomasele tütarettevõtjale.

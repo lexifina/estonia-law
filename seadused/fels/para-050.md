@@ -4,7 +4,7 @@
 
 - 1) kriisilahendusmenetluses olevat krediidiasutust;
 
-- 2) finantsjärelevalve asutusi, kes teostavad järelevalvet kriisilahendusmenetluses oleva krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku üle, sealhulgas nende liikmesriikide finantsjärelevalve asutusi, kus asub krediidiasutuse filiaal;
+- 2) finantsjärelevalve asutusi, kes teostavad järelevalvet kriisilahendusmenetluses oleva krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku üle, sealhulgas nende lepinguriikide finantsjärelevalve asutusi, kus asub krediidiasutuse filiaal;
 
 - 3) Eesti Panka;
 

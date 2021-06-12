@@ -4,7 +4,7 @@
 
 - 1) tagama igale hoiustajale võimaluse tutvuda oma hoiuse kohta olemasolevate raamatupidamisandmetega ning saada hoiuse saldo kohta teade;
 
-- 2) esitama Fondile andmed hoiustajate ja nende kõlblike hoiuste saldode kohta, tuues eraldi välja andmed käesoleva seaduse § 25 lõikes 1 ning §-s 29 nimetatud hoiustajate ja nende kõlblike hoiuste saldode kohta.
+- 2) esitama Fondile andmed käesoleva seaduse § 25 lõikes 1 ning §-s 29 nimetatud hoiustajate, nende kõlblike hoiuste saldode ning sissenõutavaks muutunud kohustuste kohta iga hoiustaja, hoiuse ja kohustuse kohta eraldi.
 
 (1¹) Notar või kohtutäitur on kohustatud esitama haldurile ühe tööpäeva jooksul hoiuste peatamise päevast arvates andmed käesoleva seaduse § 25 lõikes 3¹ nimetatud kolmandate isikute ja nende hoiuste kohta.
 

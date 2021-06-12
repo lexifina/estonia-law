@@ -1,6 +1,6 @@
 # § 111. Moratooriumi mõiste
 
-(1) Moratoorium on makseraskustes oleva Eesti krediidiasutuse ja tema lepinguriigis asutatud filiaali või kolmanda riigi krediidiasutuse Eestis asutatud filiaali (edaspidi käesolevas peatükis krediidiasutus) tegevuse osaline või täielik peatamine eesmärgiga selgitada välja makseraskuste põhjused ja iseloom ning võimalused maksevõime taastamiseks ja kaitsta võlausaldajate varalisi huve.
+(1) Moratoorium on Eesti krediidiasutuse või kolmanda riigi krediidiasutuse Eestis asutatud filiaali (edaspidi käesolevas peatükis krediidiasutus) tegevuse osaline või täielik peatamine, et selgitada välja raskuste põhjused ja iseloom, kui krediidiasutus on raskustes või võib edaspidi sattuda raskustesse, eesmärgiga kaitsta hoiustajate ja muude võlausaldajate huve.
 
 (2) Õigus otsustada moratooriumi kehtestamine Eesti krediidiasutuse ja tema lepinguriigis asutatud filiaali suhtes on üksnes Finantsinspektsioonil.
 

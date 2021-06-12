@@ -2,7 +2,7 @@
 
 (1) Moratooriumihaldur on kohustatud kõigi krediidiasutuse hoiustajate, teiste klientide ja võlausaldajate huvidest lähtuvalt tegutsema majanduslikult kõige otstarbekamal viisil.
 
-(2) Moratooriumi ajal võib moratooriumihaldur makseraskuste kõrvaldamise eesmärgil müüa krediidiasutuse vara kõige suuremat kasu andval viisil ja paigutada laekunud summad krediidiasutustesse või madala riskiga rahaturuinstrumentidesse. Moratooriumihaldur võib teha tehinguid ja toiminguid võlausaldajate huvides suuremate kahjude ärahoidmise eesmärgil.
+(2) Moratooriumi ajal võib moratooriumihaldur raskuste kõrvaldamise eesmärgil müüa krediidiasutuse vara kõige suuremat kasu andval viisil ja paigutada laekunud summad krediidiasutustesse või madala riskiga rahaturuinstrumentidesse. Moratooriumihaldur võib teha tehinguid ja toiminguid võlausaldajate huvides suuremate kahjude ärahoidmise eesmärgil.
 
 (3) Moratooriumi ajal krediidiasutus ei täida enne moratooriumi kehtestamist võetud rahalisi ja muid varalisi kohustusi. Eeltoodut ei kohaldata käesoleva paragrahvi lõikes 4 sätestatud juhul või kui käesoleva seaduse § 112 lõike 3 kohaselt on kehtestatud teisiti.
 
@@ -14,7 +14,7 @@
 
 - 3) asjaõigusseaduse §-s 314¹ nimetatud finantstagatise kokkuleppest tulenevate õiguste teostamiseks või kohustuste täitmiseks antud maksekäsundite täitmine, kui maksekäsund finantstagatise eseme käsutamiseks anti enne moratooriumi kehtestamist või käesoleva paragrahvi lõikes 11 nimetatud ajal.
 
-(5) Moratooriumi ajal ei teostata krediidiasutuses sundtäitmisi ega krediidiasutuse vara arestimist.
+(5) Moratooriumi ajal ei teostata krediidiasutuses sundtäitmisi ega krediidiasutuse vara arestimist, välja arvatud kriminaalmenetluse seadustiku alusel vara arestimine.
 
 (6) Kohus keeldub määrusega moratooriumi ajal krediidiasutuse vastu esitatud avaldust menetlusse võtmast ja tagastab selle. Moratooriumi lõpuni peatab kohus kohtumenetluse, milles krediidiasutus on kostjaks.
 

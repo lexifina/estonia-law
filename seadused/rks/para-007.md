@@ -2,7 +2,7 @@
 
 (1) Riigikontroll teostab majanduskontrolli järgmiste asutuste ja isikute üle:
 
-- 1) Riigikogu Kantselei, Vabariigi Presidendi Kantselei, kohtud, Eesti Pank, Riigikantselei ja Õiguskantsleri Kantselei;
+- 1) Riigikogu Kantselei, Vabariigi Presidendi Kantselei, kohtud, Eesti Pank, Finantsinspektsioon, Riigikantselei ja Õiguskantsleri Kantselei;
 
 - 2) valitsusasutused ning nende hallatavad riigiasutused;
 
@@ -31,3 +31,5 @@
 (3) Riigikontroll kontrollib teiste isikute valdusesse antud riigivara kasutamist ja säilimist. Riiklikke toetusi ja sihtotstarbelisi eraldisi saavate isikute puhul on Riigikontrollil õigus teha menetlustoiminguid, et selgitada toetuse või eraldise saamise tingimuseks olevate asjaolude paikapidavust ning toetuse või eraldise kasutamise õiguspärasust.
 
 (4) Riigikontroll kontrollib riigi ja kohalike omavalitsuse üksuste vahendusel eraldatud Euroopa Liidu vahendite kasutamist ja selliste vahenditega seoses Euroopa Liidu ees võetud kohustuste täitmist. Euroopa Liidu vahendite lõppkasutajate ja Euroopa Liidu ees kohustusi omavate isikute suhtes on Riigikontrollil õigus teha menetlustoiminguid, selgitamaks Euroopa Liidu vahendite saamise tingimuseks olevate asjaolude paikapidavust ning vahendite kasutamise ja kohustuste täitmise õiguspärasust.
+
+(5) Käesoleva seaduse § 6 lõike 2 punktis 3 sätestatud auditi käigus hindab Riigikontroll üksnes Finantsinspektsiooni juhtimise tulemuslikkust.

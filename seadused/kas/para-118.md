@@ -4,7 +4,7 @@
 
 (2) Kohtule tuleb koos avaldusega esitada tõendid käesoleva seaduse §-s 17 sätestatud asjaolude kohta.
 
-(3) Krediidiasutuse sundlikvideerimise otsustab kohus viivitamatult, kuid mitte hiljem kui kolme tööpäeva jooksul vastava avalduse esitamisest arvates.
+(3) Krediidiasutuse sundlikvideerimise otsustab kohus viivitamatult, kuid mitte hiljem kui kahe tööpäeva jooksul vastava avalduse esitamisest arvates.
 
 (4) [Kehtetu]
 

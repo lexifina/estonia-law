@@ -2,6 +2,8 @@
 
 (1) Investeerimisühingu juhatuse või nõukogu liikmeks (edaspidi käesolevas peatükis juht) võib valida või määrata isiku, kellel on investeerimisühingu juhtimiseks vajalikud teadmised, haridus, oskused, kogemused, kutsealane sobivus, laitmatu ärialane maine ja piisavalt aega oma tööülesannete täitmiseks ning kes sobitub oma teadmiste, kogemuste ja oskuste poolest juhtide koosseisu.
 
+(1¹) Võtmeisik on investeerimisühingu finantsjuht, vastavuskontrolli, riskikontrolli või siseauditi üksuse juht, kes ei ole investeerimisühingu juht. Lisaks käesolevas seaduses töötaja kohta sätestatule kohaldatakse võtmeisikule käesoleva paragrahvi lõikeid 1 ja 2.
+
 (2) Käesoleva paragrahvi lõikes 1 nimetatud ärialane maine ei ole laitmatu muu hulgas, kui:
 
 - 1) isiku tegevus või tegevusetus on kaasa toonud investeerimisühingu või muu finantsjärelevalve alla kuuluva isiku pankroti või tegevusloa kehtetuks tunnistamise finantsjärelevalve asutuse algatusel;

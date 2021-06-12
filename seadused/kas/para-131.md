@@ -14,11 +14,11 @@
 
 - 5) tähtaegselt esitamata, kuid tunnustatud muud nõuded;
 
-- 5¹) muud tagamata nõuded, mis tulenevad võlainstrumentidest, mille lepinguline lõpptähtaeg on vähemalt üks aasta arvates nende emiteerimisest, mis ei sisalda tuletisinstrumentide tunnuseid ega ole ise tuletisinstrumendid ning mille emiteerimisega seotud lepingulises dokumentatsioonis ja prospektis selle olemasolu korral on selgelt osutatud nõude rahuldamisjärgule;
+- 5¹) muud tagamata nõuded, mis tulenevad võlainstrumentidest, mille lepinguline lõpptähtaeg on vähemalt üks aasta arvates nende emiteerimisest, ja mis ei sisalda tuletisinstrumentide tunnuseid ega ole ise tuletisinstrumendid ning mille emiteerimisega seotud lepingulises dokumentatsioonis ja asjakohasel juhul prospektis on selgelt osutatud nõude madalamale rahuldamisjärgule;
 
-- 6) allutatud laenud, mis ei ole arvatud Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklites 26–88 nimetatud omavahendite koosseisu.
+- 6) kapitaliinstrumendid ja allutatud kohustused, mis ei ole arvatud Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklites 26–88 nimetatud omavahendite koosseisu.
 
-(1¹) Käesoleva paragrahvi lõike 1 punkti 5¹ kohaldamisel ei käsitata võlainstrumente tuletisinstrumente sisaldavate võlainstrumentidena üksnes juhul, kui:
+(1¹) Käesoleva paragrahvi tähenduses on võlainstrumendid võlakirjad ja muud liiki võõrandatavad võlainstrumendid ning instrumendid, mille alusel tekib võlg või tunnustatakse võla olemasolu. Käesoleva paragrahvi lõike 1 punkti 5¹ kohaldamisel ei käsitata võlainstrumente tuletisinstrumente sisaldavate võlainstrumentidena üksnes juhul, kui:
 
 - 1) võlainstrument on muutuva intressimääraga, mis tuleneb Euriborist või muust üldtunnustatud baasintressimäärast, või
 
@@ -26,4 +26,4 @@
 
 (1²) Käesoleva paragrahvi lõike 1 punktis 5¹ nimetatud nõuded on krediidiasutuse pankrotimenetluses kõrgema rahuldamisjärguga kui nõuded, mis tulenevad finantskriisi ennetamise ja lahendamise seaduse § 74 lõikes 1 nimetatud instrumentidest.
 
-(2) Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklites 26–88 sätestatud omavahenditest tulenevad tunnustatud nõuded rahuldatakse pärast tähtaegselt esitamata, kuid tunnustatud nõuete rahuldamist.
+(2) Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklites 26–88 sätestatud omavahenditest tulenevad nõuded rahuldatakse pärast käesoleva paragrahvi lõikes 1 nimetatud nõuete rahuldamist. Kui nõuet kajastatakse omavahendite koosseisus vaid osaliselt, käsitatakse seda käesoleva lõike kohaldamisel kogusummas omavahenditest tuleneva nõudena.

@@ -1,8 +1,8 @@
 # § 49. Konkurentsikeeld ning majanduslike huvide deklareerimine
 
-(1) Krediidiasutuse nõukogu liige ei või olla teise krediidiasutuse nõukogu, juhatuse või revisjonikomisjoni liige või audiitor, välja arvatud juhul, kui tegemist on samasse konsolideerimisgruppi kuuluvate äriühingutega või kui krediidiasutused ei ole käsitatavad konkureerivatena nende tegutsemise tõttu erinevatel turgudel.
+(1) [Kehtetu]
 
-(1¹) Krediidiasutuse nõukogu liige võib olla muu äriühingu nõukogu või juhatuse liige, kui see on kooskõlas juhi kohustuste ja pädevusega, proportsionaalne krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega ning kui nõukogu liige ei ole enamal kui:
+(1¹) Krediidiasutuse juht võib olla muu äriühingu, sealhulgas sidusettevõtja nõukogu või juhatuse liige, kui see on kooskõlas juhi kohustuste ja pädevusega, krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega ning ei too kaasa huvide konflikti. Kui krediidiasutus on järelevalve alla kuuluv oluline üksus Euroopa Keskpanga määruse nr 468/2014, millega kehtestatakse raamistik Euroopa Keskpanga ja riiklike pädevate asutuste vaheliseks ning riiklike määratud asutustega tehtavaks koostööks ühtse järelevalvemehhanismi raames (ühtse järelevalvemehhanismi raammäärus) (ELT L 141, 14.05.2014, lk 1–50), artikli 2 punkti 16 tähenduses, ei või juht olla enamal kui:
 
 - 1) ühel juhatuse liikme ametikohal ja kahel nõukogu liikme ametikohal või
 
@@ -16,7 +16,7 @@
 
 - 3) juhi ametikohad äriühingutes, milles krediidiasutus omab olulist osalust.
 
-(1³) Käesoleva paragrahvi lõikes 1¹ nimetatud piirangud ei laiene nõukogu liikmele järgmistel juhtudel:
+(1³) Käesoleva paragrahvi lõikes 1¹ nimetatud piirangud ei laiene juhtidele järgmistel juhtudel:
 
 - 1) lepinguriigi esindamiseks juhi ametikohale määramine;
 
@@ -28,12 +28,12 @@
 
 (2) Krediidiasutuse juhatuse liige ei või olla:
 
-- 1) teise äriühingu juhatuse ega nõukogu liige, välja arvatud juhul, kui tegemist on samasse konsolideerimisgruppi kuuluvate äriühingutega;
+- 1) [Kehtetu]
 
 - 2) teise äriühingu prokurist, audiitor, revisjonikomisjoni liige ega revident.
 
-(3) Krediidiasutuse juhatuse liige ei või olla töölepingulistes suhetes teiste isikutega. Krediidiasutuse juhatuse liikmel on keelatud sõlmida teiste isikutega lepinguid, mille kohaselt on tema ülesandeks investeerimine, laenu- ja investeerimisprojektide koostamine või vahendamine või muu sarnane tegevus. Käesolevas lõikes sätestatut ei kohaldata pedagoogilise ega teadustegevuse suhtes.
+(3) Krediidiasutuse juhatuse liikmel on keelatud sõlmida teiste isikutega lepinguid, mille kohaselt on tema ülesandeks investeerimine, laenu- ja investeerimisprojektide koostamine või vahendamine või muu sarnane tegevus. Käesolevas lõikes sätestatut ei kohaldata pedagoogilise ega teadustegevuse suhtes.
 
-(4) Krediidiasutus peab tagama oma juhtide, siseauditi üksuse juhi, välisriigis asuva tütarettevõtjast krediidiasutuse juhtide ning välisriigis asuva krediidiasutuse filiaali juhataja majanduslike huvide ja varaliste kohustuste kirjaliku deklareerimise krediidiasutusele. Deklaratsioon esitatakse enne vastavale ametikohale asumist ning vähemalt üks kord aastas vastava teabe uuenemisel. Majanduslikest huvidest ja varalistest kohustustest krediidiasutusele tekkivad riskid peavad olema maandatud.
+(4) Krediidiasutus peab tagama oma juhtide, võtmeisikute, välisriigis asuva tütarettevõtjast krediidiasutuse juhtide ning välisriigis asuva krediidiasutuse filiaali juhataja majanduslike huvide ja varaliste kohustuste kirjaliku deklareerimise krediidiasutusele. Deklaratsioon esitatakse enne vastavale ametikohale asumist ning vähemalt üks kord aastas vastava teabe uuenemisel. Majanduslikest huvidest ja varalistest kohustustest krediidiasutusele tekkivad riskid peavad olema maandatud.
 
 (5) Käesoleva seaduse § 57¹ lõikes 3 nimetatud krediidiasutuse töötajad on kohustatud esitama majanduslike huvide deklaratsiooni vastavalt krediidiasutuses kehtestatud sise-eeskirjadele. Krediidiasutuse juhatuse nõudmisel peavad deklaratsiooni esitama ka käesoleva lõike esimeses lauses nimetamata töötajad, kui see on proportsionaalne krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega ning vajalik, lähtudes krediidiasutuse organisatsioonilisest ülesehitusest, osutatavatest teenustest ja riskijuhtimise korraldusest.

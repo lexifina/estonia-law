@@ -14,6 +14,8 @@
 
 (2¹) Kontrolliaruanne ei või sisaldada isikuandmeid, välja arvatud juhul, kui see puudutab kontrolliaruandes sisalduvaid tähelepanekuid, hinnanguid ja ettepanekuid või kui see puudutab isikut, kes tegutseb käesoleva seaduse §-s 7 nimetatud asutuse või isiku nimel.
 
+(2²) Kontrolliaruanne võib sisaldada Finantsinspektsioonilt auditi käigus saadud andmeid ainult kokkuvõtetena või sellisel koondkujul, et üksikuid finantsjärelevalve subjekte ei ole võimalik tuvastada ning et ei avaldata ka spetsiifilist järelevalve strateegiat või muud mitte avalikku informatsiooni Finantsinspektsiooni kohta.
+
 (3) Kontrolliaruandele kirjutab alla kontrollimise üle järelevalvet teostanud peakontrolör või Riigikontrolli tööplaanis ettenähtud juhtudel riigikontrolör. Kui kontrolliaruandele allakirjutav peakontrolör ei ole avaliku sektori vandeaudiitor audiitortegevuse seaduse tähenduses, peab riigieelarve seaduse § 77 lõikes 2 sätestatud kindlustandvate kutsetegevusalaste ülesannete täitmisel kontrolliaruandele alla kirjutama ka avaliku sektori vandeaudiitor audiitortegevuse seaduse tähenduses.
 
 (4) Enne allkirjastamist tutvustatakse kontrolliaruannet asjassepuutuvale ministrile või valla- või linnavalitsusele, samuti teistele isikutele ja organitele, kelle suhtes see sisaldab hinnanguid või ettepanekuid. Aruande saanud isikud ja organid on kohustatud esitama Riigikontrollile kirjalikult oma arvamuse neid puudutavate ettepanekute kohta, samuti teavitama rakendatavatest abinõudest Riigikontrolli tema antud mõistliku tähtaja jooksul.

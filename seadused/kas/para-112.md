@@ -8,7 +8,7 @@
 
 - 3) [Kehtetu]
 
-- 4) see on Finantsinspektsiooni hinnangul vajalik, et kaitsta võlausaldajate varalisi huve, või esinevad muud asjaolud, mis mõjutavad või võivad oluliselt mõjutada krediidiasutuse finantsseisundit või majandustegevuse jätkuvust.
+- 4) see on Finantsinspektsiooni hinnangul vajalik, et kaitsta võlausaldajate varalisi huve, või esinevad muud asjaolud, mis mõjutavad või võivad oluliselt mõjutada krediidiasutuse finantsseisundit või tegevuse jätkuvust.
 
 (1¹) Finantsinspektsioon võib käesoleva paragrahvi lõikes 1 nimetatud asjaolude ilmnemisel krediidiasutusele moratooriumi kehtestada ka pärast seda, kui krediidiasutusele on antud käesoleva seaduse § 117 lõikes 3 sätestatud vabatahtliku lõpetamise luba.
 

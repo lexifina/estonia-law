@@ -1,6 +1,6 @@
 # § 81. Kriisilahenduskolleegiumid ja nende juhtimine
 
-(1) Kui Finantsinspektsioon on konsolideerimisgrupi kriisilahendusasutus, peab ta moodustama kriisilahenduskolleegiumi, et tõhustada eelkõige käesoleva seaduse §-des 18, 30, 33, 35, 84 ja 85 nimetatud ülesannete täitmist ning vajaduse korral kooskõlastada kriisilahendusalast tegevust ja koostööd asjaomaste kolmandate riikide kriisilahendusasutustega.
+(1) Kui Finantsinspektsioon on konsolideerimisgrupi kriisilahendusasutus, peab ta moodustama kriisilahenduskolleegiumi, et tõhustada eelkõige käesoleva seaduse §-des 17–19, 28, 30, 33, 35, 84 ja 85 nimetatud ülesannete täitmist ning vajaduse korral kooskõlastada kriisilahendusalast tegevust ja koostööd asjaomaste kolmandate riikide kriisilahendusasutustega.
 
 (2) Lisaks Finantsinspektsioonile on kriisilahenduskolleegiumi liikmeteks:
 

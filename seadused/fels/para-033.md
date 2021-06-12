@@ -4,7 +4,9 @@
 
 (2) Kui Finantsinspektsioon on konsolideerimisgrupi kriisilahendusasutus, hindab ta konsolideerimisgrupi kriisilahenduskõlblikkust vastavalt käesoleva paragrahvi lõikes 1 sätestatule koos nende lepinguriikide kriisilahendusasutustega, kus asuvad konsolideerimisgrupi tütarettevõtjad, ning konsulteerib sealjuures teiste lepinguriikide kriisilahendusasutustega, kus asub oluline filiaal, kui see on filiaali puhul vajalik, ja nende lepinguriikide finantsjärelevalve asutustega. Konsolideerimisgrupi kriisilahenduskõlblikkuse hinnang võetakse vastu käesoleva seaduse 9. peatükis sätestatud kriisilahenduskolleegiumi menetluse osana.
 
-(3) Finantsinspektsioon hindab kriisilahenduskõlblikkust samal ajal, kui ta koostab ja ajakohastab krediidiasutuse või konsolideerimisgrupi kriisilahenduskava.
+(2¹) Kui kriisilahenduse konsolideerimisgrupp koosneb mitmest kriisilahenduse konsolideerimisgrupist, tuleb käesoleva paragrahvi lõikes 2 nimetatud kriisilahenduskõlblikkust hinnata iga allkonsolideerimisgrupi kohta eraldi.
+
+(3) Finantsinspektsiooni finantskriisi lahendamise funktsiooni täitja hindab kriisilahenduskõlblikkust samal ajal, kui ta koostab ja ajakohastab krediidiasutuse või konsolideerimisgrupi kriisilahenduskava.
 
 (4) Krediidiasutuse või konsolideerimisgrupi kriisilahenduskõlblikkuse hinnangu koostamisel hinnatakse vähemalt järgmisi asjaolusid:
 
@@ -64,12 +66,14 @@
 
 - 28) kas krediidiasutuse kriisilahendusmenetlusel võib olla oluline mõju makse- ja arveldussüsteemide toimimisele.
 
-(5) Krediidiasutus või konsolideerimisgrupp loetakse kriisilahenduskõlblikuks, kui Finantsinspektsioon on veendunud, et:
+(5) Krediidiasutus, allkonsolideerimisgrupp või konsolideerimisgrupp loetakse kriisilahenduskõlblikuks, kui Finantsinspektsioon on veendunud, et:
 
 - 1) krediidiasutuse lõpetamine ja likvideerimine on võimalik ja teostatav krediidiasutuste seaduse 11. peatükis ja pankrotiseaduses sätestatud korras või konsolideerimisgruppi kuuluvate üksuste lõpetamine ja likvideerimine on võimalik ja teostatav teiste lepinguriikide tavapärases maksejõuetusmenetluses ette nähtud korras või
 
-- 2) kriisilahendusmenetluses on krediidiasutuse või konsolideerimisgrupi suhtes võimalik rakendada kriisilahendusmeetmeid või -õigusi, mis tagavad krediidiasutuse kriitiliste funktsioonide täitmise jätkuvuse ja väldivad nii palju kui võimalik olulisi negatiivseid tagajärgi Eesti, teiste lepinguriikide või Euroopa Liidu finantssüsteemile, sealhulgas ka laiemat finantsilist ebastabiilsust või kogu süsteemi haaravate sündmuste korral.
+- 2) kriisilahendusmenetluses on krediidiasutuse või konsolideerimisgrupi suhtes võimalik rakendada kriisilahendusmeetmeid või -õigusi, mis tagavad krediidiasutuse kriitiliste funktsioonide täitmise jätkuvuse ning väldivad nii palju kui võimalik olulisi negatiivseid tagajärgi Eesti ja teiste lepinguriikide konsolideerimisgruppi kuuluvale ettevõtjale või filiaalile ning Eesti ja teiste lepinguriikide või Euroopa Liidu finantssüsteemile, sealhulgas laiemat finantsilist ebastabiilsust tekitavate või kogu süsteemi haaravate sündmuste korral.
 
-(6) Kui Finantsinspektsiooni hinnangul ei ole krediidiasutus või konsolideerimisgrupp kriisilahenduskõlblik, teavitab ta sellest viivitamata Euroopa Pangandusjärelevalve Asutust.
+(5¹) Käesoleva paragrahvi lõikes 5 nimetatud kriisilahenduskõlblikkuse hindamisel võtab Finantsinspektsioon arvesse ka laiemat finantsilist ebastabiilsust kogu finantssüsteemi haaravate sündmuste korral, lähtudes eesmärgist tagada konsolideerimisgrupi ettevõtjate kriitiliste funktsioonide täitmise jätkuvus sellega, et nimetatud funktsioone saab õigel ajal kergesti eraldada või muul viisil nende täitmist tagada.
 
-(7) Konsolideerimisgrupi kriisilahenduskõlblikkuse hinnangut võetakse arvesse käesoleva seaduse 9. peatükis sätestatud kriisilahenduskolleegiumi otsustes.
+(6) Kui Finantsinspektsiooni hinnangul ei ole krediidiasutus, allkonsolideerimisgrupp või konsolideerimisgrupp kriisilahenduskõlblik, teavitab ta sellest viivitamata Euroopa Pangandusjärelevalve Asutust.
+
+(7) Allkonsolideerimisgrupi ja konsolideerimisgrupi kriisilahenduskõlblikkuse kohta antud hinnangut võetakse arvesse käesoleva seaduse 9. peatükis sätestatud kriisilahenduskolleegiumi otsustes.

@@ -24,7 +24,7 @@
 
 - 7) krediidiasutuse siseauditi üksuse juhi ametisse nimetamine ja vabastamine ning siseauditi üksuse juhi ettepanekul siseauditi üksuse töötajate ametisse nimetamine ja vabastamine;
 
-- 8) krediidiasutuse eelarve ja investeeringute kava kinnitamine;
+- 8) krediidiasutuse sisemise kapitali ja likviidsuse piisavuse hindamisest lähtuvate peamiste finantsnäitajate, sealhulgas tulude, kulude, kasumi ja rahavoogude prognooside kinnitamine konsolideeritud alusel;
 
 - 9) välisriigis filiaalide asutamise ja sulgemise otsustamine;
 
@@ -42,4 +42,4 @@
 
 (4¹) Käesoleva paragrahvi lõike 4 punktides 1–4 ja 10 sätestatud põhimõtteid tuleb regulaarselt läbi vaadata ja vajaduse korral ajakohastada.
 
-(5) Krediidiasutustele ei kohaldata äriseadustiku § 317 lõikes 1 sätestatut.
+(5) Krediidiasutustele ei kohaldata äriseadustiku § 317 lõikes 1 ja lõike 7 kolmandas lauses sätestatut.

@@ -1,14 +1,32 @@
 # § 17. Omavahendite ja kõlblike kohustuste minimaalse taseme nõue
 
-(1) Krediidiasutus peab igal ajal täitma käesolevas seaduses sätestatud omavahendite ja kõlblike kohustuste minimaalse taseme nõuet (edaspidi käesolevas jaos miinimumnõue).
+(1) Krediidiasutus peab igal ajal täitma omavahendite ja kõlblike kohustuste minimaalse taseme nõuet (edaspidi käesolevas jaos miinimumnõue).
 
-(2) Miinimumnõue väljendab krediidiasutuse nõutavat omavahendite ja kõlblike kohustuste summa osakaalu krediidiasutuse kõikide kohustuste ja omavahendite summast. Kõikide kohustuse hulka arvatakse ka tuletisinstrumentidest tulenevad kohustused, mis on täielikult kaetud vastaspoole tasaarvestuse õigustega.
+(2) Miinimumnõue arvutatakse omavahendite ja kõlblike kohustuste summana ning seda väljendatakse protsentides:
+
+- 1) koguriskipositsioonist, mis on arvutatud vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 92 lõikele 3;
+
+- 2) koguriskipositsiooni näitajast, mis on arvutatud vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklitele 429 ja 429a.
+
+(2¹) Kohustused arvatakse kriisilahendussubjekti omavahendite ja kõlblike kohustuste hulka üksnes siis, kui need vastavad Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklites 72a, 72b, välja arvatud lõike 2 punkt d, ja artiklis 72c sätestatud tingimustele.
+
+(2²) Erandina käesoleva paragrahvi lõikest 2¹ käsitatakse käesoleva seaduse tähenduses kõlblike kohustustena ka Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 92a või 92b nimetatud nõuetele vastavaid kohustusi, mis on määratletud nimetatud määruse artiklis 72k ning kindlaks määratud kooskõlas sama määruse II osa I jaotise 5.a peatükiga.
 
 (3) Hüpoteekkrediidiga tegelevad krediidiasutused, kes rahastavad ennast pandikirjade väljastamise kaudu ja kellel ei ole õigust hoiuste kaasamiseks, vabastab Finantsinspektsioon miinimumnõude täitmise kohustusest, kui:
 
 - 1) selliste krediidiasutuste suhtes kohaldatakse tavapärast maksejõuetusmenetlust või käesolevas seaduses sätestatud aktsiate ja varade võõrandamise, sildasutuse loomise või vara eraldamise meedet;
 
 - 2) käesoleva lõike punktis 1 nimetatud menetluse kohaselt kannavad kriisilahenduse eesmärkide täitmiseks kahju krediidiasutuse võlausaldajad, sealhulgas pandikirjade omanikud.
+
+(3¹) Kohustused, mis tulenevad tuletisinstrumendi tunnustega võlainstrumentidest, sealhulgas struktureeritud väärtpaberid, ning vastavad käesoleva paragrahvi lõikes 2¹ nimetatud tingimustele, välja arvatud Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 72a lõike 2 punkti l puhul, arvatakse omavahendite ja kõlblike kohustuste summa hulka ainult juhul, kui on täidetud üks järgmistest tingimustest:
+
+- 1) võlainstrumendist tuleneva kohustuse põhisumma on emiteerimise ajal teada, see on fikseeritud või suurenev ja seda ei mõjuta tuletisinstrumendi tunnus ning võlainstrumendist ja tuletisinstrumendi tunnusest tuleneva kohustuse kogusuurust saab igapäevaselt hinnata kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklitega 104 ja 105, lähtudes krediidiriskita võrdväärse instrumendi aktiivsest ja likviidsest kahesuunalisest turust;
+
+- 2) võlainstrument sisaldab lepingulist tingimust, milles täpsustatakse, et nõude väärtus emitendi maksejõuetuse ja emitendi kriisilahenduse korral on fikseeritud või suurenev ning see ei ole suurem algselt makstud kohustuse summast.
+
+(3²) Käesoleva paragrahvi lõikes 3¹ nimetatud võlainstrumentide, sealhulgas nende tuletisinstrumendi tunnuste suhtes ei kohaldata tasaarvestuse kokkulepet ja nende instrumentide väärtuse hindamisel ei kohaldata käesoleva seaduse § 76 lõikes 3 sätestatut.
+
+(3³) Käesoleva paragrahvi lõikes 3¹ nimetatud kohustused arvatakse omavahendite ja kõlblike kohustuste summa hulka ainult kohustuste selles osas, mis vastab sama lõike punktis 1 nimetatud põhisummale või punktis 2 nimetatud fikseeritud või suurenevale summale.
 
 (4) Kohustused, sealhulgas allutatud kohustused, mida ei kaasata täiendavate esimese taseme omavahendite või teise taseme omavahendite koosseisu, loetakse kõlblikuks ja need arvatakse omavahendite ja kõlblike kohustuste summa hulka, kui on täidetud kõik järgmised tingimused:
 
@@ -23,6 +41,20 @@
 - 5) kohustus ei tulene tuletisinstrumendist;
 
 - 6) kohustus ei tulene hoiusest, mis makstakse välja pankrotimenetluses esimeses järgus vastavalt krediidiasutuste seaduse § 131 lõikele 1.
+
+(4¹) Kõlblikud kohustused on käesoleva seaduse § 71 lõikes 1 nimetatud teisendatavad kohustused, mis vastavad käesoleva paragrahvi lõikes 4 või käesoleva seaduse § 19 lõike 8 punktis 1 sätestatud tingimustele, olenevalt sellest, kumb säte on kohaldatav, ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 72a lõike 1 punktis b sätestatud teise taseme omavahendite instrumentide tingimustele.
+
+(4²) Allutatud kõlblikud instrumendid on instrumendid, mis vastavad kõigile Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 72a nimetatud tingimustele, välja arvatud nimetatud määruse artikli 72b lõigetes 3–5 sätestatud juhtudel.
+
+(4³) Kui Euroopa Liidus asutatud tütarettevõtjast krediidiasutus emiteerib kohustusi olemasolevale aktsionärile, kes ei kuulu samasse kriisilahenduse konsolideerimisgruppi, arvatakse need kohustused kriisilahendussubjekti omavahendite ja kõlblike kohustuste summa hulka, kui on täidetud kõik järgmised tingimused:
+
+- 1) kohustused emiteeritakse kooskõlas käesoleva seaduse § 19 lõike 8 punktiga 1;
+
+- 2) selliste kohustuste allahindamise või teisendamise õiguse kasutamine kooskõlas käesoleva seaduse §-dega 56 ja 58 ei mõjuta kriisilahendussubjekti kontrolli tütarettevõtja üle;
+
+- 3) selliste kohustuste summa ei ületa kriisilahendussubjekti jaoks emiteeritud ja tema poolt kas otse või kaudselt teiste samasse kriisilahenduse konsolideerimisgruppi kuuluvate ettevõtjate kaudu ostetud kohustuste ning kooskõlas käesoleva seaduse § 19 lõike 8 punkti 2 kohaselt emiteeritud omavahendite summat;
+
+- 4) selliste kohustuste summa ei ületa käesoleva seaduse § 19 lõigete 2 ja 4–6 kohaselt nõutavat miinimumnõude taset.
 
 (5) Kui käesoleva paragrahvi lõike 4 punktis 4 nimetatud kohustus annab selle omanikule õiguse ennetähtaegsele tagasimaksmisele, on asjaomase kohustuse maksetähtaeg esimesel kuupäeval, millal selline õigus tekib.
 
@@ -42,10 +74,30 @@
 
 - 6) krediidiasutuse võimaliku maksejõuetuse mõju finantsstabiilsusele, sealhulgas seotust muude finantssüsteemi osalistega.
 
-(8) Valdkonna eest vastutav minister võib määrusega täiendavalt kehtestada kriteeriumid, mille põhjal omavahendite ja kõlblike kohustuste miinimumnõue määratakse.
+(7¹) Kui kriisilahenduskava näeb ette krediidiasutuse likvideerimise tavapärases maksejõuetusmenetluses, hindab Finantsinspektsioon, kas on asjakohane piirata miinimumnõuet summani, mis on piisav kahjumi katmiseks vastavalt käesoleva seaduse § 17² lõike 2 punktile 1. Finantsinspektsioon hindab piirangut eelkõige seoses võimaliku mõjuga finantsstabiilsusele ja ülekandumise riskile finantssüsteemis.
+
+(7²) Miinimumnõude puhul ei võeta arvesse kohustusi, mille puhul krediidiasutus ei lisa lepingulistesse sätetesse käesoleva seaduse § 22 lõike 1 punktis 1 või 2 nimetatud tingimust või mille puhul ei ole nimetatud tingimused kohaldatavad.
+
+(8) Valdkonna eest vastutav minister võib kehtestada määrusega täpsemad omavahendite ja kõlblike kohustuste miinimumnõude arvutamise alused.
 
 (9) Finantsinspektsioon teavitab Euroopa Pangandusjärelevalve Asutust miinimumnõude kehtestamisest ja selle võimalikust asendamisest kohustuste ja nõudeõiguste teisendamise lepinguga.
+
+(9¹) Finantsinspektsioon esitab krediidiasutusele omavahendite ja kõlblike kohustuste miinimumnõude kehtestamise otsuse põhjendused koos asjakohaste hinnangutega. Krediidiasutuste seaduse § 104² lõikes 1 nimetatud täiendavate omavahendite nõude taseme muutumisel vaatab Finantsinspektsioon omavahendite ja kõlblike kohustuste miinimumnõude otsuse läbi põhjendamatu viivituseta.
 
 (10) Tasaarvestuskokkulepe on käesoleva seaduse tähenduses kokkulepe, mille puhul mitu nõuet või kohustust saab teisendada üheks netonõudeks, sealhulgas lepingu lõpetamisel toimuv tasaarvestus, mille puhul täitmist tingiva juhtumi toimumisel poolte kohustusi kiirendatakse, nii et need tuleb kohe täita, või need lõpetatakse, ning kummalgi juhul teisendatakse kohustused üheks netonõudeks või asendatakse ühe netonõudega. Tasaarvestuskokkulepe hõlmab ka lõpetamisel toimuvat tasaarvestust käsitlevaid tingimusi, mis on määratletud Euroopa Parlamendi ja nõukogu direktiivi 2002/47/EÜ finantstagatiskokkulepete kohta (EÜT L 168, 27.06.2002, lk 43–50) artikli 2 lõike 1 punkti n alapunktis i, ja tasaarvestust, mis on määratletud Euroopa Parlamendi ja nõukogu direktiivi 98/26/EÜ arvelduse lõplikkuse kohta makse- ja väärtpaberiarveldussüsteemides (EÜT L 166, 11.06.1998, lk 45–50), viimati muudetud direktiiviga 2010/78/EL (ELT L 331, 15.12.2010, lk 120–161), artikli 2 punktis k.
 
 (11) Vastastikune tasaarvestuskokkulepe on käesoleva seaduse tähenduses kokkulepe, mille puhul kaks või enam nõuet või kohustust kriisilahendusmenetluses oleva krediidiasutuse ja vastaspoole vahel võib teineteisega tasaarvestada.
+
+(12) Omavahendite ja kõlblike kohustuste miinimumnõude täitmata jätmise korral võib Finantsinspektsioon kohaldada muu hulgas järgmist:
+
+- 1) õigust võtta kriisilahenduskõlblikkust pärssivate asjaolude suhtes meetmeid või kõrvaldada need pärssivad asjaolud kooskõlas käesoleva seaduse §-ga 30 või 34;
+
+- 2) krediidiasutuste seaduse §-s 86⁵⁰ nimetatud esimese taseme põhiomavahendite koosseisu kuuluvate instrumentide jaotamise piirangute kohta sätestatut;
+
+- 3) õigust teha ettekirjutuse krediidiasutuste seaduse § 104 alusel;
+
+- 4) käesoleva seaduse §-s 36 sätestatud varajase sekkumise meetmeid.
+
+(13) Omavahendite ja kõlblike kohustuste miinimumnõude täitmata jätmise korral võib Finantsinspektsioon kooskõlas käesoleva seaduse §-ga 39 või 39¹ hinnata, kas krediidiasutus on maksejõuetu või tõenäoliselt muutub maksejõuetuks.
+
+(14) Finantsinspektsioon konsulteerib Eesti Pangaga käesoleva paragrahvi lõikes 12 või 13 nimetatud õiguste kasutamisel.

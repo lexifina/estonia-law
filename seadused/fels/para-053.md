@@ -8,7 +8,7 @@
 
 (2) Esialgsel hindamisel arvestatakse kõikvõimalikke kahjumeid koos asjakohaste põhjendustega.
 
-(3) Esialgse hindamise tulemused on põhjendatud alus kriisilahendusmenetluse algatamise otsuse tegemisel, samuti erihalduri määramisel või kapitaliinstrumentide allahindamise või teisendamise õiguse rakendamisel.
+(3) Esialgse hindamise tulemused on põhjendatud alus kriisilahendusmenetluse algatamise otsuse tegemisel, samuti erihalduri määramisel või kapitaliinstrumentide ja kõlblike kohustuste allahindamise või teisendamise õiguse rakendamisel.
 
 (4) Kui hindamine ei vasta kõigile käesoleva seaduse §-s 52 sätestatud nõuetele, peetakse seda esialgseks seni, kuni sõltumatu isik viib läbi hindamise, mis vastab kõigile käesoleva seaduse §-s 52 sätestatud nõuetele (edaspidi lõplik järelhindamine). Lõplik järelhindamine viiakse läbi mõistliku aja jooksul. Lõplik järelhindamine võidakse läbi viia käesoleva seaduse §-s 54 sätestatud aktsionäride ja võlausaldajate nõutud hindamisest eraldi või sellega koos ning sama sõltumatu isiku poolt, kuid lõplik järelhindamine peab toimuma eraldiseisvalt.
 

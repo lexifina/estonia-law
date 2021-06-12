@@ -10,7 +10,7 @@
 
 - 4) krediidiasutuse kriitiliste funktsioonide, põhiäriliinide ja vara väärtuse määramise ning turustatavuse protsessi üksikasjalik kirjeldus;
 
-- 5) selgitus, kuidas on võimalik kriitilised funktsioonid ja põhiäriliinid vajalikul määral õiguslikult ja majanduslikult teistest funktsioonidest eraldada, et tagada krediidiasutuse maksejõuetuse korral tema tegevuse jätkumine;
+- 5) kriitiliste funktsioonide ja põhiäriliinide õiguslikult ja majanduslikult teistest funktsioonidest eraldamise võimaluste kohta, et tagada krediidiasutuse maksejõuetuse korral tema tegevuse jätkumine;
 
 - 6) kava iga olulise aspekti elluviimise prognoositav ajakava;
 
@@ -38,13 +38,19 @@
 
 - 18) analüüs, kuidas ja millal võib krediidiasutus kavas käsitletavate tingimuste korral taotleda Eesti Panga vahendeid, välja arvatud käesoleva paragrahvi lõikes 3 sätestatud vahendeid, ning määrata kindlaks eeldatavalt tagatisena kvalifitseeruv vara.
 
+(1¹) Käesoleva paragrahvi lõike 1 punktides 15 ja 16 nimetatud miinimumnõude täitmise tähtaegade määramisel arvestatakse krediidiasutuste seaduse §-s 104³ nimetatud täiendavate omavahendite suunise täitmiseks ette nähtud tähtajaga.
+
+(1²) Kriisilahendusmeetmete ja -õiguste, sealhulgas kohustuste teisendamise rakendamise järel kohaldatakse miinimumnõude täitmisele asjakohast üleminekuperioodi, mis võetakse arvesse käesoleva paragrahvi lõike 1 punktides 15 ja 16 nimetatud miinimumnõude täitmise tähtaegade määramisel.
+
 (2) Konsolideerimisgrupi kriisilahenduskavas:
 
 - 1) esitatakse käesoleva paragrahvi lõikes 1 sätestatud teave konsolideerimisgrupi kohta ja vajaduse korral ka konsolideerimisgrupi tütarettevõtjate kohta;
 
-- 2) määratakse kindlaks käesoleva paragrahvi lõikes 4 nimetatud stsenaariumide rakendamiseks kriisilahendusmeetmed ja -õigused, mida on võimalik kohaldada kõigi konsolideerimisgruppi kuuluvate isikute suhtes, sealhulgas ka kolmandates riikides asutatud isikute suhtes, kui käesoleva seaduse 9. peatüki 2. jaos sätestatud nõuded on täidetud;
+- 2) määratakse kindlaks käesoleva paragrahvi lõikes 5 nimetatud stsenaariumide rakendamiseks kriisilahendusmeetmed ja -õigused, sealhulgas kolmandas riigis asutatud isiku suhtes, kui käesoleva seaduse 9. peatüki 2. jaos sätestatud nõuded on täidetud ja kui seda nõuet on võimalik kohaldada kõigi konsolideerimisgruppi kuuluvate kriisilahendussubjektide suhtes;
 
-- 3) analüüsitakse, millisel määral oleks kriisilahendusmeetmeid ja -õigusi võimalik koordineeritult rakendada Euroopa Liidus asuvate konsolideerimisgruppi kuuluvate üksuste suhtes, sealhulgas meetmeid ja õigusi, mis võimaldaksid konsolideerimisgrupi kui terviku või konsolideerimisgrupi eri üksuste või teatavate konsolideerimisgrupi üksuste eraldi tegevusalade müümist kolmandale isikule;
+- 2¹) märgitakse käesoleva lõike punktis 2 nimetatud kriisilahendusmeetmete ja -õiguste mõju teistele konsolideerimisgruppi kuuluvatele üksustele;
+
+- 3) analüüsitakse, millisel määral oleks kriisilahendusmeetmeid ja -õigusi, sealhulgas meetmeid ja õigusi, mis võimaldaksid konsolideerimisgrupi kui terviku või konsolideerimisgrupi eri üksuste või teatavate konsolideerimisgrupi üksuste eraldi tegevusalade müümist kolmandale isikule, võimalik koordineeritult rakendada Euroopa Liidus asuvate konsolideerimisgruppi kuuluvate üksuste suhtes;
 
 - 4) selgitatakse välja koordineeritud kriisilahendust pärssivad asjaolud, ja kui konsolideerimisgrupis on kolmandates riikides asutatud üksusi, määratakse kindlaks nende kolmandate riikide asjaomaste ametiasutustega tehtava koostöö ja koordineerimise kord ning selle mõju Euroopa Liidus toimuvale kriisilahendusmenetlusele;
 
@@ -52,15 +58,19 @@
 
 - 6) määratakse kindlaks, kuidas konsolideerimisgrupi kriisilahendusmeetmeid või -õigusi rahastatakse, võttes arvesse käesoleva paragrahvi lõikes 3 sätestatut, ning kui on vaja kasutada Tagatisfondi või teise lepinguriigi kriisilahendusfondi vahendeid, nähakse ette põhimõtted rahastamisalase vastutuse jagamiseks lepinguriikide vahel;
 
-- 7) sätestatakse kõik täiendavad meetmed, mida Finantsinspektsioon kavatseb rakendada konsolideerimisgrupi kriisilahenduseks;
+- 7) sätestatakse kõik täiendavad meetmed, sealhulgas need, mida Finantsinspektsioon kavatseb rakendada konsolideerimisgrupi kriisilahenduseks iga konsolideerimisgruppi kuuluva isiku ja allkonsolideerimisgrupi kaupa;
+
+- 7¹) määratakse kindlaks kriisilahendusmeetmed ning hinnatakse meetmete mõju iga kriisilahenduse konsolideerimisgrupi kriisilahendussubjekti ja muu konsolideerimisgrupi ettevõtja jaoks, kui konsolideerimisgrupp koosneb mitmest kriisilahenduse konsolideerimisgrupist;
 
 - 8) kirjeldatakse üksikasjalikult kõiki olulisi kriisilahenduskõlblikkuse takistusi, ning kui see on vajalik ja proportsionaalne, kirjeldatakse asjakohaseid meetmeid, et kõrvaldada takistavad asjaolud kooskõlas käesoleva seaduse §-s 34 sätestatuga.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 6 nimetatud rahastamise vastutuse jagamise põhimõtted tuleb kehtestada tasakaalustatud ja õiglaste kriteeriumide alusel, võttes seejuures arvesse eelkõige Tagatisfondi seaduse §-s 73²¹ sätestatut ja kõigi asjaomaste lepinguriikide finantsstabiilsusele avalduvat mõju.
 
+(3¹) Konsolideerimisgrupi kriisilahenduskavas määratakse iga konsolideerimisgrupi puhul kindlaks kriisilahendussubjektid ja kriisilahenduse konsolideerimisgrupp.
+
 (4) Kriisilahenduskava või konsolideerimisgrupi kriisilahenduskava koostamisel ei tohi eeldada Eesti Panga erakorralise likviidsusabi ega sellise likviidsusabi kasutamist, mida antakse mittestandardse tagatise taseme, struktuuri või intressimääraga, ega erakorralise avaliku finantstoetuse kasutamist, välja arvatud kriisilahendusfondi vahendite kasutamist.
 
-(5) Kriisilahenduskava või konsolideerimisgrupi kriisilahenduskava koostamisel tuleb arvesse võtta asjakohaseid stsenaariume, sealhulgas asjaolu, et maksejõuetus võib puudutada üksnes konkreetset krediidiasutust või konsolideerimisgruppi või maksejõuetusega võib kaasneda laiem finantsiline ebastabiilsus.
+(5) Kriisilahenduskava või konsolideerimisgrupi kriisilahenduskava koostamisel võetakse arvesse asjakohased stsenaariumid, sealhulgas asjaolu, et maksejõuetus võib puudutada üksnes konkreetset krediidiasutust või konsolideerimisgruppi või maksejõuetusega võib kaasneda laiem finantsiline ebastabiilsus või see võib hõlmata kogu süsteemi.
 
 (6) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud teave avaldatakse krediidiasutusele või konsolideerimisgrupi emaettevõtjale.
 
