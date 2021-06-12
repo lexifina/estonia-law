@@ -4,4 +4,6 @@
 
 (2) Inspektsioon tegutseb finantsjärelevalve teostamisel ja kriisilahendusülesannete täitmisel riigi nimel.
 
-(3) Inspektsioon on finantsjärelevalve teostamisel sõltumatu.
+(3) Inspektsioon on finantsjärelevalve teostamisel ja kriisilahendusülesannete täitmisel sõltumatu.
+
+(4) Inspektsioon tagab vajalikus ulatuses finantsjärelevalve ja kriisilahendusülesannete funktsiooni omavahelise sõltumatuse.

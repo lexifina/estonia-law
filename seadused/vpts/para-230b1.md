@@ -12,11 +12,15 @@
 
 (2) Inspektsioon teostab konsolideeritud järelevalvet, kui
 
-- 1) Eesti investeerimisühing on emaettevõtja;
+- 1) Eesti investeerimisühing on Eestis või lepinguriigis emaettevõtjana tegutsev investeerimisühing vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktile 28 või 29 ja ükski selle tütarettevõtja ei ole krediidiasutus ning inspektsioon teostab selle investeerimisühingu üle järelevalvet individuaalsel alusel;
 
-- 2) Eestis ja mõnes teises lepinguriigis registreeritud investeerimisühingute emaettevõtja on Eestis registreeritud finantsvaldusettevõtja käesoleva seaduse või krediidiasutuste seaduse tähenduses.
+- 2) Eesti investeerimisühingu emaettevõtja on Eestis registreeritud emaettevõtjana tegutsev finantsvaldusettevõtja või segafinantsvaldusettevõtja vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktile 30 või 32 ja ükski tütarettevõtja ei ole krediidiasutus ning inspektsioon teostab selle investeerimisühingu üle järelevalvet individuaalsel alusel;
 
-(3) Kui ükski tütarettevõtjast investeerimisühing ei asu lepinguriigis, kus asub tema konsolideerimisgrupi emaettevõtja, teostab konsolideeritud järelevalvet selle lepinguriigi väärtpaberiturujärelevalve asutus, kes andis välja tegevusloa kõige suurema bilansimahuga tütarettevõtjast investeerimisühingule, kui selle lepinguriigi väärtpaberiturujärelevalve asutusega ei ole teisiti kokku lepitud.
+- 3) Eestis ja mõnes teises lepinguriigis registreeritud investeerimisühingute emaettevõtja on Eestis emaettevõtjana tegutsev finantsvaldusettevõtja või segafinantsvaldusettevõtja vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktile 30 või 32 ning ükski tütarettevõtja ei ole krediidiasutus ning Eesti investeerimisühing on konsolideerimisgruppi kuuluvatest investeerimisühingutest suurima bilansimahuga;
+
+- 4) konsolideerimine on nõutud Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 18 lõike 3 või 6 alusel ja konsolideerimisgruppi ei kuulu ühtegi krediidiasutust ning Eesti investeerimisühing on konsolideerimisgruppi kuuluvatest investeerimisühingutest suurima bilansimahuga.
+
+(3) Kui ükski tütarettevõtjast investeerimisühing ei asu lepinguriigis, kus asub tema konsolideerimisgrupi emaettevõtja, teostab konsolideeritud järelevalvet selle lepinguriigi väärtpaberiturujärelevalve asutus, kes andis välja tegevusloa kõige suurema bilansimahuga tütarettevõtjast investeerimisühingule, kui selle lepinguriigi väärtpaberiturujärelevalve asutusega ei ole teisiti kokku lepitud. Suurema bilansimahu arvutamiseks liidetakse kõikide samasse konsolideerimisgruppi kuuluvate ja sama väärtpaberiturujärelevalve asutuse väljastatud tegevusloa alusel tegutsevate investeerimisühingute bilansimahud.
 
 (4) Kui investeerimisühingu, kelle emaettevõtja on kolmanda riigi investeerimisühing, konsolideerimisgrupi üle ei teosta konsolideeritud finantsjärelevalvet lepinguriigi väärtpaberiturujärelevalve asutus ja kui inspektsiooni ning teiste asjassepuutuvate lepinguriikide väärtpaberiturujärelevalve asutuste ühisel hinnangul ei ole kolmanda riigi järelevalveasutuse teostatav finantsjärelevalve investeerimisühingu konsolideerimisgrupi üle samaväärne Euroopa Liidu õigusaktides kehtestatud nõuetele vastava konsolideeritud järelevalvega, teostab finantsjärelevalvet investeerimisühingu konsolideerimisgrupi üle vastavalt omavahelisele kokkuleppele inspektsioon või mõne teise asjassepuutuva lepinguriigi väärtpaberiturujärelevalve asutus. Ühise hinnangu andmisel konsulteeritakse Euroopa Väärtpaberiturujärelevalve Asutusega.
 
@@ -28,4 +32,4 @@
 
 (8) Kui investeerimisühing kuulub finantskonglomeraati krediidiasutuste seaduse § 110¹ tähenduses, teostatakse täiendavat järelevalvet investeerimisühingu kui finantskonglomeraadi üksuse üle vastavalt krediidiasutuste seaduse 9¹. peatükis sätestatule.
 
-(9) Kui investeerimisühingu emaettevõtja on finants- või segavaldusettevõtja Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punkti 20 või 21 tähenduses, teostatakse investeerimisühingu kui krediidiasutuse konsolideerimisgruppi kuuluva ettevõtja üle konsolideeritud järelevalvet vastavalt krediidiasutuste seaduse §-s 97 sätestatule.
+(9) [Kehtetu]

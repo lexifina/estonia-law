@@ -1,6 +1,6 @@
 # § 60. Nõuded siseauditi üksuse töötajatele ja revisjonikomisjoni liikmetele
 
-(1) Krediidiasutuse siseauditi üksuse juhiks ja revisjonikomisjoni esimeheks võib olla isik, kellel on laitmatu ärialane reputatsioon, kõrgharidus, sisekontrolli juhtimiseks vajalikud teadmised ja kogemused, ning tema suhtes kohaldatakse käesoleva seaduse § 48 lõikes 6 sätestatut. Krediidiasutuse siseauditi üksuse juhile kohaldatakse audiitortegevuse seaduses atesteeritud siseaudiitorile sätestatud nõudeid ja tegevuse õiguslikke aluseid.
+(1) Krediidiasutuse siseauditi üksuse juhiks või revisjonikomisjoni esimeheks võib olla isik, kellel lisaks käesolevas seaduses võtmeisiku kohta sätestatule on kõrgharidus ning siseauditi üksuse või revisjonikomisjoni juhtimiseks vajalikud teadmised ja kogemused. Krediidiasutuse siseauditi üksuse juhile kohaldatakse audiitortegevuse seaduses atesteeritud siseaudiitorile sätestatud nõudeid ja tegevuse õiguslikke aluseid.
 
 (2) Krediidiasutuse siseauditi üksuse töötaja ja revisjonikomisjoni liige peab olema teovõimeline füüsiline isik, kellel on laitmatu ärialane reputatsioon, sisekontrolli tööks vajalik haridus, teadmised ning kutsealane sobivus.
 

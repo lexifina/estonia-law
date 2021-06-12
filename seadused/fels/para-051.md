@@ -10,4 +10,8 @@
 
 (2) Käesolevas paragrahvis sätestatu ei takista Finantsinspektsioonil edastada nimetatud informatsiooni Rahandusministeeriumile, Eesti Pangale, Tagatisfondile, ajutisele erihaldurile, erihaldurile, moratooriumihaldurile, pankrotihaldurile, audiitoritele, võimalikele kriisilahendusmenetluses oleva krediidiasutuse aktsiate omandajatele, teiste lepinguriikide kriisilahendusasutustele, keskpankadele, ministeeriumidele, kriisilahendusfondidele ja Euroopa Pangandusjärelevalve Asutusele või kolmandate riikide kriisilahendusasutustele.
 
+(2¹) Käesolevas paragrahvis sätestatu ei takista Finantsinspektsioonil edastada nimetatud informatsiooni Riigikontrollile, kui Riigikontroll vajab teavet, et hinnata Finantsinspektsiooni juhtimise tulemuslikkust finantskriisi ennetamise või lahendamise meetmete kohaldamisel.
+
+(2²) Teise lepinguriigi pädevalt kriisilahendusasutuselt või Ühtselt Kriisilahendusnõukogult saadud teavet võib avaldada Riigikontrollile üksnes teabe edastanud asutuse selgesõnalisel nõusolekul ja üksnes eesmärkidel, millega see asutus on nõustunud.
+
 (3) Kui Finantsinspektsiooni seaduse § 5¹ lõike 4 alusel kehtestatud sise-eeskirju teabevahetuse kohta on rikutud, hindab Finantsinspektsioon koostöös Eesti Pangaga rikkumise mõju finants-, rahandus- ja majanduspoliitikaga seonduvatele avalikele huvidele, füüsiliste ja juriidiliste isikute majanduslikele huvidele ning kontrollidele, uurimisele või audiitorkontrollile. Teabe avaldamise mõju hindamine hõlmab finantsseisundi taastamise ja kriisilahenduskavade ning kriisilahenduskõlblikkuse hindamise tulemuste avaldamise mõju eraldi hindamist.

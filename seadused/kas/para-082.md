@@ -26,7 +26,7 @@
 
 - 4¹) tururiski tuvastamiseks, hindamiseks ja juhtimiseks, sealhulgas võimaliku likviidsuspuudujäägi käsitlemiseks lühikese riskipositsiooni tähtpäeva saabumisel enne pika riskipositsiooni tähtpäeva;
 
-- 5) operatsiooniriski, sealhulgas väikese esinemistõenäosusega suure potentsiaalse kahjuga juhtumite juhtimiseks ja kontrollimiseks;
+- 5) operatsiooniriski, sealhulgas tegevuse edasiandmisest tulenevate riskide ning väikese esinemistõenäosusega suure potentsiaalse kahjuga juhtumite juhtimiseks ja kontrollimiseks;
 
 - 6) likviidsuse ja finantseerimise juhtimiseks ja kontrollimiseks ning likviidsusriski tuvastamiseks, mõõtmiseks, juhtimiseks ja jälgimiseks, et tagada pidev likviidsuse planeerimine ning alternatiivsed finantseerimisallikad.
 

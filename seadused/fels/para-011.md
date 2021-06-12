@@ -62,6 +62,8 @@
 
 - 5) korda, mis tagab emaettevõtja, tütarettevõtjate ning vajaduse korral oluliste filiaalide, finantsvaldusettevõtjate, segafinantsvaldusettevõtjate ja segavaldusettevõtjate tasandil võetavate meetmete koordineerituse ja sidususe.
 
+(2¹) Krediidiasutuse finantsseisundi taastamise kava peab olema praktiliselt teostatav ja tagama krediidiasutuse jätkusuutliku toimimise.
+
 (3) Finantsseisundi taastamise kavas ei või finantsseisundi säilitamiseks või taastamiseks ette näha erakorralise avaliku finantstoetuse kasutamist.
 
 (4) Valdkonna eest vastutav minister võib määrusega kehtestada täpsemad tingimused finantsseisundi taastamise kava sisu ja selle koostamise kohta.

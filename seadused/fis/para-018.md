@@ -46,9 +46,9 @@
 
 - 8) esitab nõukogule teadmiseks käesoleva seaduse § 49 lõikes 2 nimetatud ettepanekud ja ülevaated;
 
-- 9) kinnitab Inspektsiooni siseauditi tegemise korra;
+- 9) [Kehtetu]
 
-- 10) kaasab vajadusel eksperte finantsjärelevalve teostamiseks;
+- 10) kaasab vajaduse korral eksperte finantsjärelevalve teostamiseks ja finantskriisi lahendamiseks;
 
 - 11) moodustab töögruppe ja komisjone Inspektsiooni ülesannete täitmiseks;
 

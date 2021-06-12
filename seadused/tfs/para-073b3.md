@@ -1,6 +1,6 @@
 # § 73³. Toetussumma ulatus
 
-(1) Toetussumma leitakse pensionilepingutele vastavate tehniliste eraldiste ja kindlustusportfellile vastava kattevara vahena.
+(1) Toetussumma leitakse pensionilepingutele vastavate tehniliste eraldiste ja kindlustusportfellile vastava kattevara vahena proportsionaalselt Eestis asuvale filiaalile.
 
 (2) Tehniliste eraldiste suuruse leidmisel võetakse aluseks:
 

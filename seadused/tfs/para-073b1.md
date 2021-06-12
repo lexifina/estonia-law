@@ -2,7 +2,7 @@
 
 (1) Pensionileping käesoleva seaduse tähenduses on kogumispensionide seaduse 2. peatüki 8. jaos kehtestatud kohustusliku kogumispensioni kindlustusleping.
 
-(2) Pensionilepingute osafondi (edaspidi käesolevas peatükis osafond) arvel tagatakse pensionilepingute järgsete kohustuste täitmise jätkumine käesolevas seaduses sätestatud ulatuses, toetades kindlustusandja ja Euroopa Majanduspiirkonna lepinguriigi, välja arvatud Eesti (edaspidi käesolevas peatükis lepinguriik) kindlustusandja Eesti filiaali (edaspidi käesolevas peatükis filiaal) pensionilepingute kindlustusportfelli üleandmist.
+(2) Pensionilepingute osafondi (edaspidi käesolevas peatükis osafond) arvel tagatakse pensionilepingute järgsete kohustuste täitmise jätkumine käesolevas seaduses sätestatud ulatuses, toetades kindlustusandja ja Euroopa Majanduspiirkonna lepinguriigi, välja arvatud Eesti (edaspidi käesolevas peatükis lepinguriik) kindlustusandja Eesti filiaali (edaspidi käesolevas peatükis filiaal) pensionilepingute kindlustusportfelli üleandmist proportsionaalselt filiaali suurusega.
 
 (3) Inspektsioon selgitab välja, kas kindlustusandja või filiaali pensionilepingute kindlustusportfelli üleandmist on vajalik osafondi arvel toetada ning teeb Fondi nõukogule vastava ettepaneku.
 

@@ -16,6 +16,10 @@
 
 - 5) kutsub tagasi juhatuse liikmed;
 
+- 5¹) kinnitab juhatuse ettepanekul Inspektsiooni siseaudiitori ja temaga töölepingu sõlmimise või selle lõpetamise;
+
+- 5²) kinnitab juhatuse ettepanekul Inspektsiooni siseauditi tegemise korra;
+
 - 6) otsustab juhatuse esimehe ja liikmetega ametilepingu sõlmimise, muutmise ja lõpetamise;
 
 - 7) kinnitab juhatuse esimehele ja liikmetele makstava ametitasu ja lisatasu suuruse ning nendele kohaldatavad sotsiaalsed garantiid;

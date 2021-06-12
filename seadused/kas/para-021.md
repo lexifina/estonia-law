@@ -35,3 +35,21 @@
 (6) Loa andmise või motiveeritud otsuse sellest keeldumise kohta teeb Finantsinspektsioon kahe kuu jooksul, arvates käesoleva paragrahvi lõikes 2 nimetatud taotluse ja kõigi andmete ning dokumentide saamisest.
 
 (7) Otsus tehakse taotlejale viivitamata teatavaks.
+
+(8) Kolmanda riigi krediidiasutuse filiaal esitab Finantsinspektsioonile kord aastas järgmise teabe:
+
+- 1) teave likviidse vara kohta, millele filiaalil on juurdepääs;
+
+- 2) filiaali käsutuses olevad omavahendid;
+
+- 3) filiaali hoiustajate jaoks kehtiv hoiuste tagamise kord;
+
+- 4) riskijuhtimise kord;
+
+- 5) juhtimiskorraldus, kaasa arvatud filiaali tegevuses võtmekohtadel olevate isikute andmed;
+
+- 6) filiaali hõlmavad finantsseisundi taastamise kavad.
+
+(9) Käesoleva paragrahvi lõikes 8 sätestatud teave esitatakse kord aastas 1. maiks.
+
+(10) Lisaks käesoleva paragrahvi lõikes 8 sätestatule võib Finantsinspektsioon nõuda täiendava teabe esitamist, mis on vajalik kolmanda riigi krediidiasutuse filiaali tegevuse jälgimiseks.

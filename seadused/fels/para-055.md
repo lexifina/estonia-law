@@ -10,9 +10,9 @@
 
 - 4) kohustuste ja nõudeõiguste teisendamine.
 
-(2) Kui käesoleva paragrahvi lõikes 1 nimetatud meetme rakendamise tulemusena kannavad võlausaldajad kahjusid või nende nõudeid teisendatakse, peab Finantsinspektsioon rakendama kapitaliinstrumentide allahindamise ja teisendamise õigust vastavalt käesoleva peatüki 2. jaos sätestatule koos nimetatud kriisilahendusmeetme rakendamisega või vahetult enne seda.
+(2) Kui käesoleva paragrahvi lõikes 1 nimetatud meetme rakendamise tulemusena kannavad võlausaldajad kahjusid või nende nõudeid teisendatakse, peab Finantsinspektsioon rakendama kapitaliinstrumentide ja kõlblike kohustuste allahindamise ja teisendamise õigust vastavalt käesoleva peatüki 2. jaos sätestatule koos nimetatud kriisilahendusmeetme rakendamisega või vahetult enne seda.
 
-(3) Kui krediidiasutus vastab kriisilahendusmenetluse algatamise tingimustele ja Finantsinspektsioon otsustab tema suhtes algatada kriisilahendusmenetluse, peab Finantsinspektsioon kohaldama kapitaliinstrumentide allahindamist või teisendamist kooskõlas käesoleva peatüki 2. jaos sätestatuga.
+(3) Kui krediidiasutus vastab kriisilahendusmenetluse algatamise tingimustele ja Finantsinspektsioon otsustab tema suhtes algatada kriisilahendusmenetluse, peab Finantsinspektsioon kohaldama kapitaliinstrumentide ja kõlblike kohustuste allahindamist või teisendamist kooskõlas käesoleva peatüki 2. jaos sätestatuga.
 
 (4) Finantsinspektsioon võib kriisilahendusmeetmeid rakendada koos või eraldi, välja arvatud vara eraldamise meedet, mida võib rakendada üksnes koos mõne teise kriisilahendusmeetme rakendamisega.
 
@@ -36,7 +36,7 @@
 
 (8) Erakorralist avalikku finantstoetust võib taotleda vastavalt käesoleva seaduse §-s 79 sätestatule, kui on esinenud süsteemse finantskriisi ilminguid ja kui on täidetud järgmised tingimused:
 
-- 1) krediidiasutuse aktsionärid või võlausaldajad on kahjumi katmiseks või kapitali taastamiseks panustanud summa kohustuste või kapitaliinstrumentide allahindamiseks, teisendamiseks või muul viisil vähemalt 8 protsendi ulatuses kõikidest kohustustest ja omavahenditest;
+- 1) krediidiasutuse aktsionärid või võlausaldajad on kahjumi katmiseks või kapitali taastamiseks panustanud summa kohustuste või kapitaliinstrumentide ja kõlblike kohustuste allahindamiseks, teisendamiseks või muul viisil vähemalt 8 protsendi ulatuses teisendatavatest kohustustest ja omavahenditest;
 
 - 2) see on tingimuslik enne lõpliku heakskiidu saamist vastavalt Euroopa Liidu riigiabi reeglitele.
 

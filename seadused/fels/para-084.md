@@ -26,7 +26,7 @@
 
 (7) Finantsinspektsioon lepib konsolideerimisgrupi kriisilahendusskeemi kokku koostöös teiste lepinguriikide kriisilahendusasutustega.
 
-(8) Kui Finantsinspektsioon ei nõustu konsolideerimisgrupi kriisilahendusasutuse pakutud kriisilahendusskeemiga või on seisukohal, et finantsstabiilsuse huvides on asjakohasem rakendada iseseisvalt muid meetmeid, kui on ette nähtud kriisilahendusskeemis, peab Finantsinspektsioon koos põhjendustega teavitama nendest asjaoludest konsolideerimisgrupi kriisilahendusasutust ja konsolideerimisgrupiga seotud teisi kriisilahendusasutusi. Mittenõustumisel tuleb arvesse võtta kriisilahendusplaanis kokkulepitut, potentsiaalset mõju teiste asjaomaste lepinguriikide finantsstabiilsusele ja samuti Finantsinspektsiooni rakendatavate meetmete mõju konsolideerimisgruppi kuuluvatele teistele isikutele.
+(8) Kui Finantsinspektsioon ei nõustu konsolideerimisgrupi kriisilahendusasutuse pakutud kriisilahendusskeemiga või on seisukohal, et finantsstabiilsuse huvides on asjakohasem rakendada iseseisvalt muid meetmeid, kui on ette nähtud kriisilahendusskeemis, peab Finantsinspektsioon koos põhjendustega teavitama nendest asjaoludest konsolideerimisgrupi kriisilahendusasutust ja konsolideerimisgrupiga seotud teisi kriisilahendusasutusi. Mittenõustumisel tuleb arvesse võtta kriisilahenduskavas kokkulepitut, potentsiaalset mõju teiste asjaomaste lepinguriikide finantsstabiilsusele ja samuti Finantsinspektsiooni rakendatavate meetmete mõju konsolideerimisgruppi kuuluvatele teistele isikutele.
 
 (9) Käesoleva paragrahvi lõikes 7 nimetatud otsust või lõikes 8 sätestatud ühise otsuse puudumise korral Finantsinspektsiooni tehtud otsust käsitatakse lõplikuna teiste lepinguriikide kriisilahendusasutuste suhtes.
 

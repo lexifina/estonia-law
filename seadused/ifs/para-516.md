@@ -19,3 +19,5 @@
 (9) Käesoleva seaduse §-s 65¹ sätestatud valitsemistasu määra vähendav kordaja arvutatakse esimest korda vara väärtuse 2020. aasta 3. jaanuari seisuga ja valitsemistasu määra vähendamist rakendatakse alates sama aasta 1. veebruarist.
 
 (10) Kuni käesoleva paragrahvi lõikes 9 sätestatud valitsemistasu määra vähendamiseni rakendatakse käesoleva seaduse kuni 2019. aasta 1. jaanuarini kehtinud § 65 lõike 8 alusel kehtestatud õigusaktis sätestatud valitsemistasu määra vähendamise korda.
+
+(11) Fondivalitseja on kohustatud fondi dokumendid viima käesoleva seaduse 2021. aasta 12. mail vastuvõetud redaktsiooni § 73 lõikes 10 sätestatud nõuetega kooskõlla hiljemalt 12 kuu jooksul käesoleva seaduse jõustumisest arvates.

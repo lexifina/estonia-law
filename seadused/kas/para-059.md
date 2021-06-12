@@ -12,7 +12,7 @@
 
 (4²) Siseauditi üksus või muu samaväärne sõltumatu osapool peab kontrollima ja hindama vähemalt üks kord aastas operatsiooniriski juhtimise korralduse toimimise ning operatsiooniriski standardmeetodi kasutamise korral regulaarselt äriliinide kaardistamise protsessi vastavust käesoleva seaduse ja selle alusel antud õigusaktide nõuetele.
 
-(4³) Siseauditi üksus peab vähemalt üks kord aastas kontrollima ja hindama krediidiasutuse juhatuse liikmete ja töötajate tasustamise põhimõtete vastavust käesolevas seaduses sätestatud nõuetele, välja arvatud juhul, kui krediidiasutuses on moodustatud töötasukomitee.
+(4³) Siseauditi üksus peab vähemalt üks kord aastas kontrollima ja hindama krediidiasutuse juhtide ja töötajate tasustamise põhimõtete vastavust käesolevas seaduses sätestatud nõuetele, välja arvatud juhul, kui krediidiasutuses on moodustatud töötasukomitee.
 
 (5) Siseauditi üksus analüüsib krediidiasutuse ja selle töötajate tegevuses avastatud puudusi, ülesannete täitmata jätmise ja volituste ületamise juhtumeid, teeb ettepanekuid puuduste kõrvaldamiseks ja vigade vältimise abinõude kohta, koostab oma tegevusest perioodilisi ülevaateid, mis esitatakse krediidiasutuse põhikirjas ettenähtud korras krediidiasutuse nõukogule ning juhatusele.
 

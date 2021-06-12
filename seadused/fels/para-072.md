@@ -18,8 +18,10 @@
 
 - 3) vajadust säilitada piisavad vahendid kriisilahendusmenetluse rahastamiseks.
 
-(3) Finantsinspektsioon võib käesoleva paragrahvi lõike 1 kohaldamisel välistada kohustuse puhul täielikult allahindamise või piirata kohustuse suhtes kohaldatava allahindamise ulatust.
+(3) Finantsinspektsioon võib käesoleva paragrahvi lõike 1 kohaldamisel välistada kohustuse puhul osaliselt või täielikult allahindamise või piirata kohustuse suhtes kohaldatava allahindamise ulatust.
 
-(4) Finantsinspektsioon võib käesoleva paragrahvi lõike 1 kohaldamisel suurendada muude kõlblike kohustuste suhtes kohaldatava allahindamise või teisendamise määra, arvestades põhimõtet, et ükski võlausaldaja ei kata kahjumit suuremas osas, kui oleks katnud krediidiasutuse lõpetamisel ja likvideerimisel pankrotimenetluses.
+(4) Finantsinspektsioon võib käesoleva paragrahvi lõike 1 kohaldamisel suurendada muude teisendatavate kohustuste suhtes kohaldatava allahindamise või teisendamise määra, arvestades, et ükski võlausaldaja ei kata kahjumit suuremas osas, kui ta oleks katnud krediidiasutuse lõpetamisel ja likvideerimisel tavapärases pankrotimenetluses.
+
+(4¹) Finantsinspektsioon hindab põhjalikult, kas sellised kohustused krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku suhtes, kes kuulub samasse kriisilahenduse konsolideerimisgruppi ja ei ole ise kriisilahendussubjekt, mis on välistatud käesoleva paragrahvi lõike 4 alusel, tuleks osaliselt või täielikult välistada kohustuste teisendamise kohaldamisalast, eesmärgiga tagada kriisilahendusstrateegia asjakohane rakendamine.
 
 (5) Finantsinspektsioon teavitab Euroopa Komisjoni oma kavatsusest rakendada käesoleva paragrahvi lõikes 1 sätestatud erandeid.

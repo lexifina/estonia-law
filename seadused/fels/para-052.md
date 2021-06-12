@@ -1,18 +1,18 @@
 # § 52. Varalise seisundi hindamise eesmärk ja tingimused
 
-(1) Enne kriislahendusmeetme või kapitaliinstrumentide allahindamise või teisendamise õiguse rakendamist viiakse läbi krediidiasutuse, tema tütarettevõtjast finantseerimisasutuse või samasse konsolideerimisgruppi kuuluva finantsvaldusettevõtja, segafinantsvaldusettevõtja või segavaldusettevõtja varalise seisundi hindamine (edaspidi käesolevas paragrahvis hindamine).
+(1) Enne kriislahendusmeetme või kapitaliinstrumentide ja kõlblike kohustuste allahindamise või teisendamise õiguse rakendamist viiakse läbi krediidiasutuse, tema tütarettevõtjast finantseerimisasutuse või samasse konsolideerimisgruppi kuuluva finantsvaldusettevõtja, segafinantsvaldusettevõtja või segavaldusettevõtja varalise seisundi hindamine (edaspidi käesolevas paragrahvis hindamine).
 
 (2) Hindamise eesmärk on käesoleva seaduse §-s 39 sätestatud kriisilahenduse tingimustele vastava krediidiasutuse või käesoleva paragrahvi lõikes 1 nimetatud temaga samasse konsolideerimisgruppi kuuluva isiku vara ja kohustuste väärtuse kindlakstegemine. Finantsinspektsioon määrab varalise seisundi hindamiseks sõltumatu eksperdi.
 
 (3) Hindamine viiakse läbi, et otsustada:
 
-- 1) kas kriisilahendusmenetluseks vajalikud tingimused või kapitaliinstrumentide allahindamise või teisendamise tingimused on täidetud;
+- 1) kas kriisilahendusmenetluseks vajalikud tingimused või kapitaliinstrumentide ja kõlblike kohustuste allahindamise või teisendamise tingimused on täidetud;
 
 - 2) sobivaima kriisilahendusmeetme või -õiguse rakendamise üle;
 
-- 3) aktsiate tühistamise või nende väärtuse alandamise ulatus ja kapitaliinstrumentide allahindamise või teisendamise ulatus, kui rakendatakse kapitaliinstrumentide allahindamise või teisendamise õigust;
+- 3) aktsiate tühistamise või nende väärtuse alandamise ulatus ja kapitaliinstrumentide ja kõlblike kohustuste allahindamise või teisendamise ulatus, kui rakendatakse kapitaliinstrumentide ja kõlblike kohustuste allahindamise või teisendamise õigust;
 
-- 4) kõlblike kohustuste allahindamise või teisendamise ulatus, kui rakendatakse kohustuste ja nõudeõiguste teisendamise meedet;
+- 4) teisendatavate kohustuste allahindamise või teisendamise ulatus, kui rakendatakse kohustuste ja nõudeõiguste teisendamise meedet;
 
 - 5) vara, õiguste, kohustuste või aktsiate üleandmine või aktsionäridele makstav hüvitis, kui rakendatakse sildasutuse loomise või varade eraldamise meedet;
 

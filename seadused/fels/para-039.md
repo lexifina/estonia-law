@@ -2,9 +2,9 @@
 
 (1) Finantsinspektsioon võib krediidiasutuse suhtes kriisilahendusmeetmeid või -õigusi rakendada üksnes siis, kui on täidetud kõik järgmised tingimused:
 
-- 1) järelevalve käigus saadud informatsiooni põhjal on Finantsinspektsiooni hinnangul tõenäoline, et krediidiasutus on muutunud või võib muutuda tulevikus maksejõuetuks;
+- 1) järelevalve käigus saadud informatsiooni põhjal on Finantsinspektsiooni hinnangul tõenäoline, et krediidiasutus on maksejõuetu või tõenäoliselt muutub maksejõuetuks;
 
-- 2) arvestades nii ajakriteeriumi kui ka muid olulisi asjaolusid, ei aita ükski muu meede või õigus, sealhulgas eraõiguslikud ja järelevalvemeetmed, krediidiasutuse maksejõuetust mõistliku aja jooksul ära hoida;
+- 2) arvestades nii ajakriteeriumi kui ka muid olulisi asjaolusid, ei aita ükski muu meede või õigus, sealhulgas eraõiguslik ja järelevalvemeede ega ka kapitaliinstrumentide või kõlblike kohustuste allahindamine või teisendamine, krediidiasutuse maksejõuetust mõistliku aja jooksul ära hoida;
 
 - 3) meede või õigus on avaliku huvi seisukohast vajalik.
 
@@ -36,8 +36,14 @@
 
 (6) Finantsinspektsioon võib finantsvaldusettevõtja, segafinantsvaldusettevõtja ja segavaldusettevõtja suhtes kriisilahendusmeetmeid või -õigusi rakendada üksnes siis, kui on täidetud kõik käesoleva paragrahvi lõikes 1 sätestatud tingimused nii finantsvaldusettevõtja, segafinantsvaldusettevõtja või segavaldusettevõtja enda kui ka tema tütarettevõtjast krediidiasutuse puhul. Kui nimetatud krediidiasutus on asutatud kolmandas riigis, peab olema selle riigi pädev asutus määranud, et kriisilahenduse eesmärgid on selle riigi õiguse kohaselt täidetud.
 
-(7) Kui segavaldusettevõtjal on otsene või kaudne osalus tütarettevõtjast krediidiasutuses finantsvaldusettevõtja kui vahendaja kaudu, peab Finantsinspektsioon konsolideerimisgrupi kriisilahenduse eesmärgil kriisilahendusmeetmeid või -õigusi rakendama selle finantsvaldusettevõtja, mitte segavaldusettevõtja suhtes.
+(7) Kui segavaldusettevõtjal on otsene või kaudne osalus tütarettevõtjast krediidiasutuses finantsvaldusettevõtja kui vahendaja kaudu ja kriisilahenduskava järgi on finantsvaldusettevõtja kriisilahendussubjekt, peab Finantsinspektsioon konsolideerimisgrupi kriisilahenduse eesmärgil kriisilahendusmeetmeid või -õigusi rakendama selle finantsvaldusettevõtja, mitte segavaldusettevõtja suhtes.
 
-(8) Kui finantsvaldusettevõtja, segafinantsvaldusettevõtja ja segavaldusettevõtja puhul ei ole täidetud käesoleva paragrahvi lõikes 1 sätestatud kriisilahendusmenetluse algatamise tingimused, võib Finantsinspektsioon nende suhtes siiski rakendada kriisilahendusmeetmeid või -õigusi, kui nende tütarettevõtjast krediidiasutuse puhul on täidetud käesoleva paragrahvi lõigetes 1, 2 ja 4 sätestatu ning nende finantsseis ohustab krediidiasutust või konsolideerimisgruppi tervikuna.
+(8) Kui finantsvaldusettevõtja, segafinantsvaldusettevõtja ega segavaldusettevõtja puhul ei ole käesoleva paragrahvi lõikes 1 sätestatud kriisilahendusmenetluse algatamise tingimusi täidetud, võib Finantsinspektsioon nende suhtes siiski rakendada kriisilahendusmeetmeid või -õigusi, kui:
+
+- 1) finantsvaldusettevõtja, segafinantsvaldusettevõtja või segavaldusettevõtja on kriisilahendussubjekt;
+
+- 2) üks või mitu segavaldusettevõtja tütarettevõtjat, kes on krediidiasutused, kuid ei ole kriisilahendussubjektid, vastavad käesoleva paragrahvi lõikes 1 sätestatud tingimustele;
+
+- 3) käesoleva lõike punktis 2 nimetatud tütarettevõtja varad ja kohustused on sellised, et tütarettevõtja maksejõuetus ohustab kriisilahenduse konsolideerimisgruppi tervikuna ning kriisilahendusmeetme rakendamine sellise ettevõtja puhul on vajalik tütarettevõtjast krediidiasutuse kriisilahenduseks või asjakohase kriisilahenduse konsolideerimisgrupi kui terviku kriisilahenduseks.
 
 (9) Kui vastavalt käesoleva paragrahvi lõikes 6 või 8 sätestatule hinnatakse, kas kriisilahenduse eesmärgid on finantsvaldusettevõtja, segafinantsvaldusettevõtja ja segavaldusettevõtja tütarettevõtjast krediidiasutuse puhul täidetud, võib Finantsinspektsioon leppida selle välisriigi, kus on asutatud nimetatud finantsvaldusettevõtja, segafinantsvaldusettevõtja või segavaldusettevõtja, kriisilahendusasutusega kokku, et sellisel juhul ei arvestata konsolideerimisgrupisiseseid kapitali ega kahjumi ülekandmise võimalusi, kaasa arvatud võimalikku kapitaliinstrumentide allahindamist või teisendamist.

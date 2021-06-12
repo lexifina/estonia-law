@@ -26,4 +26,6 @@
 
 (4) Finantskonglomeraadi koordinaatori ettepanekul kehtestavad asjasse puutuvad finantsjärelevalve asutused koostöökorra, milles võib muu hulgas täpsustada käesoleva seaduse §-s 110⁷ sätestatud finantskonglomeraadi koordinaatori ülesandeid.
 
+(4¹) Finantskonglomeraadi koordinaator ja käesoleva seaduse § 13⁴ lõikes 1 nimetatud asutus, kes teostab järelevalvet konsolideerimisgrupi üle, kuhu kuulub emaettevõtjana tegutsev segafinantsvaldusettevõtja, sõlmivad järelevalvealaseks koostööks kirjaliku koostöökorra.
+
 (5) Finantskonglomeraadi koordinaatori määramine ei mõjuta Finantsinspektsiooni teostatava järelevalvega seotud õigusi ja kohustusi.

@@ -28,7 +28,7 @@
 
 (5) Moratooriumihaldur saab krediidiasutuse arvel tasu, mis vastab tema ülesannetele. Moratooriumihalduri tasu määrab Finantsinspektsioon. Moratooriumihalduri abilistele, sealhulgas ekspertidele, audiitoritele ja krediidiasutuse töötajatele võib maksta tasu, mis vastab nende ülesannetele ja kvalifikatsioonile.
 
-(6) Moratooriumihaldur peab välja selgitama, kas krediidiasutus suudab makseraskused kõrvaldada ja oma tegevust jätkata.
+(6) Moratooriumihaldur peab välja selgitama, kas krediidiasutus suudab raskused kõrvaldada ja oma tegevust jätkata.
 
 (7) Moratooriumihaldur esitab Finantsinspektsioonile 30 päeva jooksul pärast ametisse määramist Finantsinspektsiooni nõutud vormis kirjaliku aruande krediidiasutuse finantsseisundi kohta.
 

@@ -1,8 +1,8 @@
 # § 76. Tegeliku kasusaaja andmete hoidmise kohustus
 
-(1) Eraõiguslik juriidiline isik kogub ja hoiab andmeid oma tegeliku kasusaaja kohta, sealhulgas teavet tema omandiõiguse või kontrolli tegemise viiside kohta. Tegeliku kasusaaja andmeid hoiab eraõigusliku juriidilise isiku juhatus tegelike kasusaajate andmekogus.
+(1) Eraõiguslik juriidiline isik kogub ja hoiab andmeid oma tegeliku kasusaaja kohta, sealhulgas teavet tema omandiõiguse või kontrolli tegemise viiside kohta. Tegeliku kasusaaja andmeid hoiab eraõigusliku juriidilise isiku juhatus äriregistri juures.
 
-(1¹) Usaldushaldur, kelle elukoht või registrijärgne asukoht on Eestis, on kohustatud koguma ja hoidma äriregistri juures teavet kõigi käesoleva seaduse § 9 lõike 6 punktides 1–5 nimetatud isikute kohta.
+(1¹) [Kehtetu]
 
 (2) Eraõigusliku juriidilise isiku osanikud, aktsionärid või liikmed peavad käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmise võimaldamiseks andma juriidilise isiku juhatusele kogu neile teadaoleva teabe tegeliku kasusaaja kohta, sealhulgas teabe tema omandiõiguse või kontrolli tegemise viiside kohta.
 

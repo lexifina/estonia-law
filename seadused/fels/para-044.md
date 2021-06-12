@@ -1,10 +1,10 @@
 # § 44. Lepinguliste kohustuste täitmine
 
-(1) Kriisiennetusmeetme või -õiguse rakendamise ega kriisilahendusmenetluse algatamise otsuse tegemise fakti ei käsitata krediidiasutuse poolt sõlmitud lepingu alusel täitmist tingiva juhtumina Euroopa Parlamendi ja nõukogu direktiivi 2002/47/EÜ tähenduses ega maksejõuetusmenetlusena Euroopa Parlamendi ja nõukogu direktiivi 98/26/EÜ tähenduses. Kriisilahendusmenetluses ei kohaldata asjaõigusseaduse §-des 314³ ja 319² sätestatut.
+(1) Kriisiennetusmeetme või -õiguse rakendamise, teatud kohustuste peatamise ega kriisilahendusmenetluse algatamise otsuse tegemise fakti ei käsitata krediidiasutuse sõlmitud lepingu alusel täitmist tingiva juhtumina Euroopa Parlamendi ja nõukogu direktiivi 2002/47/EÜ tähenduses ega maksejõuetusmenetlusena Euroopa Parlamendi ja nõukogu direktiivi 98/26/EÜ tähenduses. Kriisilahendusmenetluses ei kohaldata asjaõigusseaduse §-des 314³ ja 319² sätestatut.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatut kohaldatakse ka krediidiasutuse tütarettevõtja sõlmitud sellise lepingu suhtes, mis sisaldab kohustusi, mida tagab või toetab muul viisil emaettevõtja või konsolideerimisgrupi ettevõtja, või konsolideerimisgrupi ettevõtja sõlmitud sellise lepingu suhtes, mis sisaldab samaaegse makseviivituse sätteid.
 
-(3) Kui kriisilahendusmenetluses olev krediidiasutus jätkab lepingust tulenevate kohustuste täitmist, sealhulgas makse- ja ülekandekohustuste täitmist, ning tagatise andmist, ei ole kriisiennetusmeetme rakendamise või kriisilahendusmenetluse algatamise otsus ega selle kohaldamisega vahetult seotud mis tahes sündmus aluseks, et:
+(3) Kui kriisilahendusmenetluses olev krediidiasutus jätkab lepingust tulenevate kohustuste täitmist, sealhulgas makse- ja ülekandekohustuste täitmist, ning tagatise andmist, ei ole kriisiennetusmeetme rakendamise, teatud kohustuste peatamise või kriisilahendusmenetluse algatamise otsus ega selle kohaldamisega vahetult seotud mis tahes sündmus aluseks, et:
 
 - 1) kasutada lõpetamise, peatamise, muutmise või tasaarvestuse õigust või lõpetamisel toimuva tasaarvestuse õigust, sealhulgas seoses tütarettevõtja sõlmitavate lepingutega, mille kohaseid kohustusi tagab või toetab muul viisil konsolideerimisgrupi ettevõtja ja mis sisaldavad vastastikuste kohustuste täitmata jätmise sätet;
 

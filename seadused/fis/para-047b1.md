@@ -26,6 +26,8 @@
 
 (4⁵) Inspektsioon annab teada või selgitab teise lepinguriigi pädevale asutusele tema taotluse alusel, kuidas Inspektsioon on järelevalve käigus arvesse võtnud eelnimetatud liikmesriigi pädeva asutuse esitatud teavet ja tuvastatud asjaolusid.
 
+(4⁶) Inspektsioon teeb kolmanda riigi krediidiasutuse Eesti filiaali üle järelevalve teostamisel koostööd selle kolmanda riigi konsolideerimisgruppi kuuluva krediidiasutuse järelevalveasutusega, et tagada kogu Euroopa Liidus toimiv järelevalve kolmanda riigi konsolideerimisgrupi tegevuse üle ja kolmanda riigi konsolideerimisgrupile kohaldatavate Euroopa Liidu õigusaktide nõuete täitmine ning hoida ära kahjulik mõju Euroopa Liidu finantsstabiilsusele.
+
 (5) Inspektsioon teavitab teise lepinguriigi finantsjärelevalve asutust, kui tal on põhjendatud kahtlus, et tema järelevalve alla mittekuuluv isik on teise lepinguriigi territooriumil rikkunud käesolevas seaduse § 2 lõikes 1 nimetatud õigusakti.
 
 (6) Inspektsioon algatab järelevalvemenetluse teise lepinguriigi finantsjärelevalve asutuselt niisuguse teabe saamisel, mis viitab, et finantsjärelevalve subjekt on rikkunud käesoleva seaduse § 2 lõikes 1 nimetatud õigusakti. Inspektsioon teavitab teabe esitanud teise lepinguriigi finantsjärelevalve asutust järelevalvemenetluse tulemusest ning võimaluse korral ka olulistest vahetulemustest.
@@ -45,3 +47,5 @@
 - 2) sama määruse artikli 7 lõikes 3 sätestatud valikuõiguse kasutamisest liikmesriigis kasu saavate emaettevõtjana tegutseva krediidiasutuse ja investeerimisühingu kolmandas riigis asuvate tütarettevõtjate käsutuses olevate omavahendite protsentuaalne osakaal kõigis emaettevõtja omavahendites konsolideeritud alusel;
 
 - 3) sama määruse artikli 7 lõikes 3 sätestatud valikuõiguse kasutamisest liikmesriigis kasu saavate emaettevõtjana tegutseva krediidiasutuse ja investeerimisühingu kolmandas riigis asuvate tütarettevõtjate käsutuses olevate omavahendite protsentuaalne osakaal kõigis kõnealuse määruse artikli 92 kohaselt nõutavates omavahendites konsolideeritud alusel.
+
+(10) Kui Inspektsioon ei ole krediidiasutuste seaduse § 13⁴ lõikes 1 nimetatud emaettevõtjana tegutseva finantsvaldusettevõtja, lepinguriigis emaettevõtjana tegutseva segafinantsvaldusettevõtja, Euroopa Liidus emaettevõtjana tegutseva finantsvaldusettevõtja ega Euroopa Liidus emaettevõtjana tegutseva segafinantsvaldusettevõtja üle järelevalvet teostav asutus, sõlmib ta asjaomase järelevalvet teostava asutusega koostöökokkuleppe. Koostöökokkuleppe alusel konsulteerivad järelevalveasutused finantsvaldusettevõtja või segafinantsvaldusettevõtja heakskiitmise või heakskiitmise nõude erisuse kohta ühisotsuse tegemiseks või järelevalvemeetmete võtmiseks kahe kuu jooksul vastava otsuse tegemiseks Inspektsioonilt hinnangu saamisest arvates, kui Inspektsioon on konsolideeritud järelevalvet teostav järelevalveasutus.

@@ -10,9 +10,9 @@
 
 (3¹) Krediidiasutuse veebilehel peavad olema kättesaadavad:
 
-- 1) vähemalt viimase viie aasta majandusaasta aruanded;
+- 1) vähemalt viimase viie aasta krediidiasutuse majandusaasta aruanded;
 
-- 2) vähemalt viimase kolme aasta raamatupidamise vahearuanded;
+- 2) vähemalt viimase kolme aasta krediidiasutuse raamatupidamise vahearuanded;
 
 - 3) krediidiasutuse juhatuse valimise kord ning juhtorganite koosseisu mitmekesisuse põhimõtted, sealhulgas nõuded krediidiasutuse juhtidele;
 

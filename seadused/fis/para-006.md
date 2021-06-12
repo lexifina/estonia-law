@@ -26,6 +26,8 @@
 
 - 7³) hallata finantsteenuste kättesaadavuse ja nende teenustega seotud tasude võrreldavuse tagamiseks vajalikke andmeid;
 
+- 7⁴) oma pädevuse piires ja kehtiva Finantsinspektsiooni strateegia alusel soodustada finantstehnoloogia arengut;
+
 - 8) täita muid seadusest tulenevaid ülesandeid, mis on vajalikud finantsjärelevalve eesmärgi saavutamiseks.
 
 (1¹) Inspektsioon analüüsib ja jälgib finantskriisi lahendamise funktsiooni täitmiseks pidevalt finantsseisundi taastamise kava ning finantskriisi ennetamise ja lahendamise seaduses ning selle alusel antud õigusaktides sätestatud muude kohustuste järgimist subjektide poolt.

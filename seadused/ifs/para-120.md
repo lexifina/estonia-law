@@ -1,6 +1,6 @@
 # § 120. Muu avaliku fondi varade investeerimise ja riskide hajutamise nõuded
 
-(1) Muu avaliku fondi, mis ei ole eurofond ega pensionifond (edaspidi muu avalik fond), vara investeerimisele, riskide hajutamisele ja muudele fondi varaga tehtavatele tehingutele kohaldatakse käesolevas peatükis eurofondi suhtes sätestatut, kui käesolevas paragrahvis ei ole sätestatud teisiti.
+(1) Muu avaliku fondi, mis ei ole eurofond ega pensionifond (edaspidi muu avalik fond), vara investeerimisele, riskide hajutamisele ja muudele fondi varaga tehtavatele tehingutele kohaldatakse käesolevas peatükis eurofondi suhtes sätestatut, kui käesolevas jaos ei ole sätestatud teisiti.
 
 (2) Muu avaliku fondi vara võib investeerida lisaks käesoleva seaduse §-s 103 sätestatule:
 
@@ -20,4 +20,4 @@
 
 (8) Muu avaliku fondi tuletisinstrumentide kogu avatud riskipositsioon ei või ületada fondi vara puhasväärtust rohkem kui kaks korda.
 
-(9) Muule avalikule fondile, mille osakute või aktsiate tagasivõtmise tingimused ja investeerimispoliitika vastab käesoleva seaduse § 286 lõikes 4 sätestatule, ei kohaldata käesoleva seaduse §-des 115–117 ja 120 sätestatud riskide hajutamiseks ette nähtud piiranguid 24 kuu jooksul pärast fondi tingimuste kooskõlastamist või äriregistrisse kandmist.
+(9) Muule avalikule fondile, mille osakute või aktsiate tagasivõtmise tingimused ja investeerimispoliitika vastab käesoleva seaduse § 286 lõikes 4 sätestatule, ei kohaldata käesoleva seaduse §-des 115–117 ja käesolevas paragrahvis sätestatud riskide hajutamiseks ette nähtud piiranguid 24 kuu jooksul pärast fondi tingimuste kooskõlastamist või äriregistrisse kandmist.

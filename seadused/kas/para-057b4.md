@@ -2,7 +2,7 @@
 
 (1) Krediidiasutuses moodustatakse krediidiasutuse nõukogu liikmetest töötasukomitee, mille ülesanne on hinnata tasustamise põhimõtete rakendamist krediidiasutuses ning tasustamisega seotud otsuste mõju riskijuhtimise, omavahendite ja likviidsuse kohta sätestatud nõuete täitmisele. Töötasukomitee:
 
-- 1) teostab järelevalvet juhatuse liikmete ja töötajate tasustamise üle;
+- 1) teostab järelevalvet juhtide ja töötajate tasustamise üle;
 
 - 2) hindab vähemalt üks kord aastas tasustamise põhimõtete rakendamist ja teeb vajaduse korral ettepaneku tasustamise põhimõtete ajakohastamiseks;
 

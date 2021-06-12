@@ -1,5 +1,5 @@
 # § 58. Inspektsiooni vastutus
 
-(1) Inspektsiooni vastutus finantsjärelevalve teostamisel rikutud õiguste ja tekitatud kahju eest, samuti rikutud õiguste taastamise ja tekitatud kahju hüvitamise alused ja kord sätestatakse seadusega.
+(1) Vastutus finantsjärelevalve teostamisel ja kriisilahendusülesannete täitmisel rikutud õiguste ja tekitatud kahju eest ning rikutud õiguste taastamine ja tekitatud kahju hüvitamine toimub riigivastutuse seaduses sätestatud alustel ja korras.
 
-(2) Finantsjärelevalve teostamisega mitteseotud kahju eest vastutab Inspektsioon eraõiguse sätete kohaselt oma eelarves ettenähtud vahendite piires. Inspektsiooni eelarves ettenähtud vahendite ebapiisavuse korral hüvitab kahju Eesti Pank.
+(2) Finantsjärelevalve teostamisega ja kriisilahendusülesannete täitmisega mitteseotud kahju eest vastutab Inspektsioon eraõiguse sätete kohaselt. Inspektsiooni eelarves ettenähtud vahendite ebapiisavuse korral hüvitab kahju Eesti Pank. Inspektsioon tagastab Eesti Panga makstud hüvitise summa Eesti Pangale kahju hüvitamisele järgneva kahe eelarveaasta eelarve vahenditest.

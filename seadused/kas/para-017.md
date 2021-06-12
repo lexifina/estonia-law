@@ -20,7 +20,7 @@
 
 - 9) krediidiasutus ei ole võimeline täitma endale võetud kohustusi või tema tegevus muul põhjusel kahjustab oluliselt hoiustajate ja teiste klientide huve, raharinglust või raha- ja kapitalituru korrapärast toimimist;
 
-- 10) krediidiasutuse omavahendite suurus ei vasta käesolevas seaduses või selle alusel antud õigusaktides sätestatud nõuetele;
+- 10) krediidiasutuse omavahendite suurus ei vasta käesolevas seaduses või selle alusel antud õigusaktides sätestatud nõuetele või krediidiasutus ei täida Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013, välja arvatud selle määruse artiklites 92a ja 92b, kehtestatud usaldatavusnõudeid;
 
 - 11) ilmneb, et krediidiasutus on valinud tegevusloa taotlemise ja registreerimise kohaks Eesti eesmärgiga hoida kõrvale teises lepinguriigis, kus ta peamiselt tegutseb, krediidiasutuse tegevusele kehtestatud rangemate nõuete täitmisest;
 

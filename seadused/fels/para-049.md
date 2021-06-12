@@ -4,7 +4,7 @@
 
 (2) Kui Finantsinspektsiooni hinnangul on kriisilahendusmeetmete ja -õiguste kasutamise tingimused vastavalt käesoleva seaduse § 39 lõike 1 punktidele 1 ja 2 täidetud, teavitab Finantsinspektsioon viivitamata sellest:
 
-- 1) finantsjärelevalve asutusi, kes teostavad järelevalvet kriisilahendusmenetluses oleva krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku üle, sealhulgas nende liikmesriikide finantsjärelevalve asutusi, kus asub krediidiasutuse filiaal;
+- 1) finantsjärelevalve asutusi, kes teostavad järelevalvet kriisilahendusmenetluses oleva krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku üle, sealhulgas nende lepinguriikide finantsjärelevalve asutusi, kus asub krediidiasutuse filiaal;
 
 - 2) Eesti Panka;
 

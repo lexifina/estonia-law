@@ -4,11 +4,11 @@
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud juhul võib kriisilahendusfondi vahendite arvelt:
 
-- 1) katta kahju, mida ei ole kaetud kõlblike kohustustega, ja taastada kriisilahendusmenetluses oleva krediidiasutuse vara netoväärtuse nullini vastavalt käesoleva seaduse § 73 lõike 1 punktis 1 sätestatule või
+- 1) katta kahju, mida ei ole kaetud teisendatavate kohustustega, ja taastada kriisilahendusmenetluses oleva krediidiasutuse vara netoväärtuse nullini vastavalt käesoleva seaduse § 73 lõike 1 punktis 1 sätestatule või
 
 - 2) omandada kriisilahendusmenetluses oleva krediidiasutuse aktsiaid või muid kapitaliinstrumente eesmärgiga rekapitaliseerida see krediidiasutus vastavalt käesoleva seaduse § 73 lõike 1 punktis 2 sätestatule.
 
-(3) Kui käesolevas paragrahvis ei ole sätestatud teisiti, võib kriisilahendusfondi vahendeid kasutada üksnes juhul, kui kriisilahendusmenetluses oleva krediidiasutuse aktsionärid või kapitaliinstrumentide või muude kõlblike kohustuste omanikud on eelnevalt kandnud kahjusid allahindamise või teisendamise tõttu või muul juhul vähemalt 8 protsendi ulatuses krediidiasutuse varadest, mis on hinnatud vastavalt käesoleva seaduse 5. peatükis sätestatule.
+(3) Kui käesolevas paragrahvis ei ole sätestatud teisiti, võib kriisilahendusfondi vahendeid kasutada üksnes juhul, kui kriisilahendusmenetluses oleva krediidiasutuse aktsionärid või kapitaliinstrumentide või muude teisendatavate kohustuste omanikud on eelnevalt kandnud kahjusid allahindamise või teisendamise tõttu või muul juhul vähemalt 8 protsendi ulatuses krediidiasutuse varadest, mis on hinnatud vastavalt käesoleva seaduse 5. peatükis sätestatule.
 
 (4) Kriisilahendusfondi vahendeid võib kasutada kuni 5 protsendi ulatuses kriisilahendusmenetluses oleva krediidiasutuse varadest, mis on hinnatud vastavalt käesoleva seaduse 5. peatükis sätestatule.
 

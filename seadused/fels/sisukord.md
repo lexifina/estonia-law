@@ -32,7 +32,7 @@
 
 - 1. jagu Üldsätted
 
-- 2. jagu Kapitaliinstrumentide allahindamine ja teisendamine
+- 2. jagu Kapitaliinstrumentide ja kõlblike kohustuste allahindamine ja teisendamine
 
 - 3. jagu Vara ja aktsiate võõrandamine
 

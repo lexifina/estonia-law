@@ -4,7 +4,7 @@
 
 (2) Käesoleva seaduse § 43 lõike 1 punktides 3 ja 6 nimetatud investeerimisteenuseid osutavad investeerimisühingud peavad järgima krediidiasutuste seaduse 7. peatüki 2¹. jaos sätestatut.
 
-(3) Eesti Pank võib otsustada mitte kohaldada krediidiasutuste seaduse §-des 86⁴⁵ ja 86⁴⁶ sätestatud puhvreid vastavalt Euroopa Komisjoni 2003. aasta 6. mai soovitusele nr 2003/361/EÜ määratletud väikese ja keskmise suurusega investeerimisühingutele, kui see ei ohusta finantssüsteemi stabiilsust. Sel juhul peab Eesti Pank teavitama erandi rakendamisest Euroopa Komisjoni, Euroopa Süsteemsete Riskide Nõukogu, Euroopa Pangandusjärelevalve Asutust ja vajaduse korral asjaomaste lepinguriikide pädevaid asutusi ning esitama vastavad põhjendused.
+(3) Eesti Pank võib otsustada mitte kohaldada krediidiasutuste seaduse §-des 86⁴⁵ ja 86⁴⁶ sätestatud puhvreid vastavalt Euroopa Komisjoni 2003. aasta 6. mai soovitusele nr 2003/361/EÜ määratletud väikese ja keskmise suurusega investeerimisühingutele, kui see ei ohusta finantssüsteemi stabiilsust. Sel juhul peab Eesti Pank teavitama erandi rakendamisest Euroopa Süsteemsete Riskide Nõukogu ja esitama vastavad põhjendused.
 
 (4) Investeerimisühingu omavahendid peavad igal hetkel olema võrdsed käesoleva seaduse §-s 93 sätestatud algkapitali minimaalsuurusega või seda ületama.
 
