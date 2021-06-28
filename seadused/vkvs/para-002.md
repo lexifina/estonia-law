@@ -6,9 +6,9 @@
 
 - 2) reaktiivkütus;
 
-- 3) diislikütus;
+- 3) diislikütus.
 
-- 4) raske kütteõli.
+- 4) [Kehtetu]
 
 (2) Käesolevas seaduses nimetatud energiatoodetele kohalduvad nõukogu määrusega (EMÜ) nr 2658/87 tariifi- ja statistikanomenklatuuri ning ühise tollitariifistiku kohta (EÜT L 256, 07.09.1987, lk 1–675) 2012. aasta 1. jaanuari seisuga kehtestatud kombineeritud nomenklatuuri kaubakoodid (edaspidi KN kood) järgmiselt:
 
