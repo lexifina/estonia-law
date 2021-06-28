@@ -4,7 +4,7 @@
 
 - 1) [Kehtetu]
 
-- 2) hädaolukorra seaduse § 11 ja riigikaitseseaduse § 5 lõike 4 alusel tervishoiuvaldkonna varu moodustamist, hoidmist ja uuendamist;
+- 2) hädaolukorra seaduse § 18¹ lõikes 1 sätestatud riigi tegevusvarusse kuuluva tervishoiuvaldkonna varu ja riigikaitseseaduse § 5 lõikes 4 sätestatud tervishoiuvaldkonna riigi varu moodustamist, haldamist ja uuendamist;
 
 - 2¹) eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal Vabariigi Valitsuse määruse alusel Eesti Haigekassa kaudu isikutele ravikindlustuse seaduses sätestatust soodsamatel tingimustel hüvitiste maksmist eriolukorrast, erakorralisest seisukorrast või sõjaseisukorrast tulenevate toimetulekuraskuste ennetamiseks ja leevendamiseks riigieelarvega ettenähtud summa piires;
 

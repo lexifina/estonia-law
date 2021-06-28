@@ -22,6 +22,6 @@
 
 - 10) [Kehtetu]
 
-- 11) hädaolukorra seaduse § 11 ja riigikaitseseaduse § 5 lõike 4 alusel tervishoiuvaldkonna varu moodustamise, hoidmise, kasutamise, kontrollimise, uuendamise, täiendamise ja aruandluse korra.
+- 11) hädaolukorra seaduse § 18¹ lõikes 1 sätestatud riigi tegevusvarusse kuuluva tervishoiuvaldkonna varu ja riigikaitseseaduse § 5 lõikes 4 sätestatud tervishoiuvaldkonna riigi varu moodustamise, hoidmise, kasutamise, kontrollimise, uuendamise, täiendamise ja aruandluse korra.
 
 (2) Sotsiaalministeeriumi või valdkonna eest vastutava ministri määratud asutus avaldab statistilised andmed asutuse põhimääruses sätestatud korras.
