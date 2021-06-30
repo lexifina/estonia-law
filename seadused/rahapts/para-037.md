@@ -46,4 +46,4 @@
 
 - 4) mis rahastab või toetab terrorismi või mille territooriumil tegutsevad Euroopa Liidu või ÜRO poolt kindlaks määratud terroristlikud organisatsioonid.
 
-(5) Krediidiasutus ja finantseerimisasutus võtab tugevdatud hoolsusmeetme valikul lisaks käesoleva paragrahvi lõigetele 2–4 arvesse Euroopa järelevalveasutuste asjakohaseid suuniseid riskifaktorite kohta.
+(5) Krediidiasutus ja finantseerimisasutus võtab tugevdatud hoolsusmeetme valikul lisaks käesoleva paragrahvi lõigetele 2–4 arvesse Euroopa Pangandusjärelevalve Asutuse asjakohaseid suuniseid riskifaktorite kohta.
