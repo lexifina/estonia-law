@@ -1,6 +1,6 @@
 # § 35. Krediidi- ja finantseerimisasutuse poolt lihtsustatud hoolsusmeetmete kohaldamise erisused
 
-(1) Krediidiasutus ja finantseerimisasutus arvestab väiksemat riski iseloomustavate asjaolude tuvastamisel ja lihtsustatud hoolsusmeetmete valikul Euroopa järelevalveasutuste suuniseid riskitegurite kohta.
+(1) Krediidiasutus ja finantseerimisasutus arvestab väiksemat riski iseloomustavate asjaolude tuvastamisel ja lihtsustatud hoolsusmeetmete valikul Euroopa Pangandusjärelevalve Asutuse suuniseid riskitegurite kohta.
 
 (2) Käesoleva seaduse § 34 lõike 1 kohaselt väiksemale riskile viitavate asjaolude hindamisel võib toote, teenuse, tehingu või edastamiskanaliga seotud riske vähendavateks asjaoludeks lugeda vähemalt järgmisi asjaolusid:
 

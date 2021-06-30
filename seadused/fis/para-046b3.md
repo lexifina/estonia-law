@@ -25,3 +25,15 @@
 (5) Inspektsioon edastab Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutusele teabe, mida Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutus vajab Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/97, mis käsitleb kindlustustoodete turustamist (uuesti sõnastatud) (ELT L 26, 02.02.2016, lk 19–59), artikli 3 lõikes 4 sätestatud kohustuse täitmiseks.
 
 (6) Inspektsioon teavitab kindlustustegevuse seaduse § 224 lõikes 1² viidatud kohustuse rikkumisega seoses väärteoasjas tehtud lahendist või haldusaktist Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutust ning esitab teabe lahendi avalikustamise või kindlustustegevuse seaduse § 224 lõike 1⁵ alusel avalikustamata jätmise kohta.
+
+(7) Inspektsioon teavitab Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutust ja teise lepinguriigi finantsjärelevalve asutust, kui:
+
+- 1) tegevusluba taotleva kindlustusandja tegevuskavast ilmneb, et osa kindlustusandja kavandatavast tegevusest näeb ette kindlustustegevuse teises lepinguriigis ning selline tegevus on lepinguriigi kindlustusturu seisukohast tõenäoliselt oluline;
+
+- 2) sellise Eesti kindlustusandja finantsolukord, kes tegeleb teises lepinguriigis kindlustustegevusega, on Inspektsiooni hinnangul halvenenud või ilmnenud on muud riskid ning nendel asjaoludel võib olla piiriülene mõju.
+
+(8) Kui Inspektsioonil on tõsine ja põhjendatud kahtlus seoses teise lepinguriigi kindlustusandja tegevusega Eestis, eelkõige kui on oht kindlustuse klientide kaitse tagamisele, võib ta erinevalt kindlustustegevuse seaduse § 237 lõigetes 4 ja 5 sätestatust teavitada teise lepinguriigi finantsjärelevalve asutust kohe oma kahtlusest.
+
+(9) Käesoleva paragrahvi lõigete 7 ja 8 alusel esitatud teavitused peavad olema piisavalt põhjalikud, et võimaldada nende sisu nõuetekohast hindamist.
+
+(10) Kui Inspektsioon ja teise lepinguriigi finantsjärelevalve asutus ei jõua käesoleva paragrahvi lõikes 8 sätestatud kahtluse korral võetavates meetmetes kokkuleppele, võib Inspektsioon pöörduda abi saamiseks Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutuse poole.
