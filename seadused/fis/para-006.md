@@ -48,6 +48,8 @@
 
 - 7) täita Euroopa Parlamendi ja nõukogu määrusest (EL) nr 806/2014, millega kehtestatakse ühtsed eeskirjad ja ühtne menetlus krediidiasutuste ja teatavate investeerimisühingute kriisilahenduseks ühtse kriisilahenduskorra ja ühtse kriisilahendusfondi raames ning millega muudetakse määrust (EL) nr 1093/2010 (ELT L 225, 30.07.2014, lk 1–90), tulenevaid ülesandeid.
 
+(1³) Inspektsioon võib avaldada hoiatusteateid käesolevas seaduses sätestatud korras.
+
 (2) Inspektsioonil on oma ülesannete täitmisel kõik käesolevas seaduses ning käesoleva seaduse §-s 2 nimetatud seadustes ja nende alusel antud õigusaktides sätestatud õigused.
 
 (3) Finantsinspektsioon kohaldab finantsjärelevalve- ja kriisilahendusmenetluses haldusmenetluse seaduse sätteid, arvestades käesolevast seadusest ning käesoleva seaduse §-s 2 ja käesoleva paragrahvi lõike 1 punktis 7 nimetatud seadustest tulenevaid erisusi.
