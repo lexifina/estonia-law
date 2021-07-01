@@ -26,6 +26,10 @@
 
 - 12) koordineerib Euroopa Liidu asjades Eesti seisukohtade kujundamist, pidades silmas käesoleva seaduse § 49 lõike 1 punktides 3²–3⁴ sätestatut;
 
-- 13) juhib riigi julgeolekuolukorra analüüsimist ja hindamist ning riigikaitse planeerimist, koordineerib täidesaatva riigivõimu asutuste tegevust riigikaitse arendamisel ja korraldamisel ning korraldab psühholoogilist kaitset.
+- 13) juhib riigi julgeolekuolukorra analüüsimist ja hindamist ning riigikaitse planeerimist, koordineerib täidesaatva riigivõimu asutuste tegevust riigikaitse arendamisel ja korraldamisel ning korraldab psühholoogilist kaitset;
+
+- 14) töötab välja riigi kriisireguleerimispoliitika ja koordineerib selle elluviimist;
+
+- 15) valmistab ette oma ülesannete täitmiseks vajalike õigusaktide eelnõud.
 
 (2) Oma ülesannete täitmiseks on Riigikantseleil õigus saada ministeeriumidelt, teistelt valitsusasutustelt ja kohaliku omavalitsuse asutustelt asjasse puutuvaid dokumente ja selgitusi.
