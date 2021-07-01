@@ -12,7 +12,7 @@
 
 (2) Tulumaksuga maksustatakse tulu, mida mitteresident sai residendist juriidilise isiku juhtimis- või kontrollorgani liikme (§ 9) või mitteresidendi Eestis asuva püsiva tegevuskoha juhtorgani liikme ametiülesannete täitmise eest.
 
-(3) Tulumaksuga maksustatakse tulu, mida mitteresident sai Eestis toimunud ettevõtlusest (§ 14). Kui mitteresidendiks on madala maksumääraga territooriumil asuv juriidiline isik (§ 10), siis maksustatakse tulumaksuga kõik tema poolt Eesti residendile teenuse osutamisest saadud tulud, sõltumata sellest, kus toimus teenuse osutamine või kasutamine.
+(3) Tulumaksuga maksustatakse tulu, mida mitteresident sai Eestis toimunud ettevõtlusest (§ 14). Kui mitteresidendiks on maksualast koostööd mittetegevas jurisdiktsioonis asuv juriidiline isik (§ 10¹), siis maksustatakse tulumaksuga kõik tema poolt Eesti residendile teenuse osutamisest saadud tulud, sõltumata sellest, kus toimus teenuse osutamine või kasutamine.
 
 (4) Tulumaksuga maksustatakse kasu, mida mitteresident sai vara võõrandamisest (§ 15 lõige 1), kui
 
@@ -64,4 +64,4 @@
 
 (12) Usaldusfondi ja lõikes 11 nimetatud juriidilise isiku saadud lõike 4 punktides 5 ja 6 nimetatud kasu maksustatakse mitteresidendist osaniku kasuna proportsionaalselt tema osaga usaldusfondis või osaluse või hääleõigusega lõikes 11 nimetatud juriidilises isikus, olenemata tema kaudse osaluse suurusest lõike 4 punktis 5 nimetatud äriühingus, investeerimisfondis või muus varakogumis, kui usaldusfondil või lõikes 11 nimetatud juriidilisel isikul oli lõike 4 punktis 5 või 6 nimetatud tehingu tegemise ajal selles vähemalt 10-protsendine osalus.
 
-(13) Kui lõikes 11 nimetatud ühenduse või juriidilise isiku osanikud või liikmed või varakogumi kaasomanikud ei ole teada või kui ei ole tõendatud nende residentsus, siis omistatakse tulu ühendusele, juriidilisele isikule või varakogumile ning sellele tehtavatelt väljamaksetelt tulumaksu kinnipidamisel ja tasumisel ning tulu deklareerimisel kohaldatakse mitteresidendi kohta käivaid sätteid. Kui juriidilise isiku staatuseta ühendus või varakogum asub madala maksumääraga territooriumil, kohaldatakse tulumaksu kinnipidamisel madala maksumääraga territooriumil asuva juriidilise isiku kohta käivaid sätteid.
+(13) Kui lõikes 11 nimetatud ühenduse või juriidilise isiku osanikud või liikmed või varakogumi kaasomanikud ei ole teada või kui ei ole tõendatud nende residentsus, siis omistatakse tulu ühendusele, juriidilisele isikule või varakogumile ning sellele tehtavatelt väljamaksetelt tulumaksu kinnipidamisel ja tasumisel ning tulu deklareerimisel kohaldatakse mitteresidendi kohta käivaid sätteid. Kui juriidilise isiku staatuseta ühendus või varakogum asub maksualast koostööd mittetegevas jurisdiktsioonis, kohaldatakse tulumaksu kinnipidamisel maksualast koostööd mittetegevas jurisdiktsioonis asuva juriidilise isiku kohta käivaid sätteid.

@@ -26,7 +26,7 @@ Tulumaks peetakse kinni:
 
 - 10) mitteresidendile Eestis osutatud teenuste eest makstavalt tasult (§ 29 lõige 3);
 
-- 11) madala maksumääraga territooriumil asuvale juriidilisele isikule (§ 10) Eesti residendile osutatud teenuste eest makstavalt tasult (§ 29 lõige 3);
+- 11) maksualast koostööd mittetegevas jurisdiktsioonis asuvale juriidilisele isikule (§ 10¹) Eesti residendile osutatud teenuste eest makstavalt tasult (§ 29 lõige 3);
 
 - 12) füüsilisele isikule tehtavatelt § 20¹ lõikes 4 ning § 21 lõigetes 2 ja 3 loetletud väljamaksetelt;
 
