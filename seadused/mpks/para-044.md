@@ -1,7 +1,3 @@
-# § 44. Põllumajandusliku riigiabi tagasinõudmine Euroopa Komisjoni ja Euroopa Kohtu otsuse alusel
+# § 44. Ebaseadusliku ja väärkasutatud riigiabi tagasinõudmine
 
-(1) Kui Euroopa Komisjon või Euroopa Kohus on edastanud otsuse, mille kohaselt peab riigiabi saaja ebaseadusliku või väärkasutatud põllumajandusliku riigiabi tagasi maksma, edastab valdkonna eest vastutav minister nimetatud otsuse ebaseadusliku või väärkasutatud riigiabi andjale. Riigiabi andja nõuab riigiabi saajalt Euroopa Komisjoni või Euroopa Kohtu otsuse alusel riigiabi tagasi koos intressidega.
-
-(2) Ebaseaduslikuks riigiabiks loetakse nõukogu määruse (EL) 2015/1589 artikli 1 punktis f nimetatud abi.
-
-(3) Riigiabi väärkasutamiseks loetakse nõukogu määruse (EL) 2015/1589 artikli 1 punktis g sätestatud tegevus.
+Põllumajanduslik riigiabi ning käesoleva seaduse alusel ja korras antud muu riigiabi, mille on riigiabi andja, Euroopa Komisjon või Euroopa Liidu Kohus tunnistanud ebaseaduslikuks või väärkasutatud riigiabiks nõukogu määruse (EL) 2015/1589 tähenduses, nõutakse tagasi konkurentsiseaduse §-s 42 sätestatud alusel ja korras ning sellisel juhul tagasinõudmise suhtes käesoleva seaduse §-e 42 ja 43 ei kohaldata.

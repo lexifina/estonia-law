@@ -13,3 +13,7 @@
 (6) Käesoleva seaduse § 33 lõiked 4² ja 4³ kehtivad 2012. aasta 31. detsembrini.
 
 (7) Käesoleva seaduse §-des 78⁸–78¹² sätestatut kohaldatakse tsiviilasja suhtes, mis on kohtumenetlusse võetud pärast nimetatud paragrahvide jõustumist.
+
+(8) Käesoleva seaduse § 42 lõikeid 4, 5 ja 9 rakendatakse tagasiulatuvalt kõigil ebaseaduslikult antud või väärkasutatud riigiabi tuvastamise juhtudel.
+
+(9) Käesoleva seaduse § 42 lõikeid 6–8 ja 10 rakendatakse ebaseaduslikult antud või väärkasutatud riigiabi tuvastamise juhtudel, kui riigiabi on antud alates 2021. aasta 1. juulist.

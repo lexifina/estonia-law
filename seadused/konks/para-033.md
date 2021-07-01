@@ -8,7 +8,7 @@
 
 (4) [Kehtetu]
 
-(4¹) Vähese tähtsusega abi andmise korral on abi andja enne vähese tähtsusega abi andmise otsuse tegemist kohustatud abi saajat teavitama kavandatavast vähese tähtsusega abi andmisest ning komisjoni määruses (EL) nr 1407/2013 või (EL) nr 360/2012 sätestatud üldpõhimõtetest. Kui vähese tähtsusega abi antakse abikava raames, piisab, kui abi andja sätestab komisjoni määruses (EL) nr 1407/2013 või (EL) nr 360/2012 sätestatud üldpõhimõtted abikavas.
+(4¹) Vähese tähtsusega abi andmise korral on abi andja enne vähese tähtsusega abi andmise otsuse tegemist kohustatud abi saajat teavitama kavandatavast vähese tähtsusega abi andmisest ning komisjoni määruses (EL) nr 1407/2013 või (EL) nr 360/2012 sätestatud üldpõhimõtetest. Kui vähese tähtsusega abi antakse abikava raames, peab abi andja viitama vastavale Euroopa Komisjoni määrusele ja sätestama abikavas muud komisjoni määruses (EL) nr 1407/2013 või (EL) nr 360/2012 sätestatud üldpõhimõtted.
 
 (4²) [Kehtetu]
 
