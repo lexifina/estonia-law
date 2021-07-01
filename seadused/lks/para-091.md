@@ -45,3 +45,5 @@
 (19) Käesoleva seaduse § 26 lõike 2 punktis 6 nimetatud rahvuspargis kehtivad Puhatu, Agusalu, Muraka ja Selisoo looduskaitseala, Kurtna, Smolnitsa, Jõuga, Struuga ja Mäetaguse maastikukaitseala, Narva jõe ülemjooksu hoiuala ning Iisaku parkmetsa piirid ja kaitsekord kuni rahvuspargi kaitse-eeskirja jõustumiseni, kuid mitte kauem kui 2021. aasta 1. jaanuarini.
 
 (20) Eriolukorra ajal, kui seda õigustab tegelik vajadus ja tavapäraseid saatmise võimalusi ei ole otstarbekas või ei saa kasutada, võib käesoleva seaduse §-des 9, 11², 24 ja 58¹ nimetatud teate, dokumendi või otsuse edastada isikule lihtkirjaga.
+
+(21) Enne 2021. aasta 1. juulit välja antud tegevusload mingi ja kähriku tehistingimustes pidamiseks kehtivad kuni 2025. aasta 31. detsembrini.
