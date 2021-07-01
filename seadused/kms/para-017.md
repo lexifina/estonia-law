@@ -18,9 +18,11 @@
 
 - 8) reisija isiklikus pagasis liiduvälisest riigist Eestisse toimetatud käesoleva paragrahvi lõike 1 punktis 7 nimetamata mittekaubanduslikku laadi kaup 300 euro väärtuses ning lennu- ja meretranspordi, välja arvatud eraviisiline lõbulend või eraviisiline lõbusõit merel, kasutamise korral 430 euro väärtuses. Kui kauba või kaupade koguväärtus ületab nimetatud piirnormi, kuulub käibemaksuga maksustamisele piirnormi ületava kauba väärtus tervikuna;
 
-- 9) kaubasaadetis väärtusega kuni 22 eurot, välja arvatud alkohol, tubakatooted, parfüüm ja tualettvesi ning käesoleva lõike punktides 7, 8 ja 10 sätestatud juhud;
+- 9) [Kehtetu]
 
-- 10) ühelt füüsiliselt isikult teisele füüsilisele isikule saadetud kuni 500 grammi kohvi või 200 grammi kohviekstrakti või -essentsi ja 100 grammi teed või 40 grammi tee-ekstrakti või -essentsi ühe kuni 45 euro väärtusega saadetise kohta.
+- 10) ühelt füüsiliselt isikult teisele füüsilisele isikule saadetud kuni 500 grammi kohvi või 200 grammi kohviekstrakti või -essentsi ja 100 grammi teed või 40 grammi tee-ekstrakti või -essentsi ühe kuni 45 euro väärtusega saadetise kohta;
+
+- 11) kaup, mis maksustatakse Eestis või teises liikmesriigis ühendusevälisest riigist imporditud kauba kaugmüügi erikorra alusel tingimusel, et maksuhaldurile on hiljemalt impordideklaratsiooni esitamisel esitatud maksukohustuslase, teise liikmesriigi maksukohustuslase, ettevõtlusega tegeleva ühendusevälise riigi isiku või nende eest tegutseva vahendaja erikorra rakendamiseks antud maksukohustuslasena registreerimise number.
 
 (2) Nõukogu määruses (EÜ) nr 1186/2009, millega kehtestatakse ühenduse tollimaksuvabastuse süsteem (ELT L 324, 10.12.2009, lk 23–57), välja arvatud artiklites 23, 24, 42, 44–52, 57 ja 58 ning artikli 67 lõike 1 punktis a ja artikli 68 lõike 1 punktis a, nimetatud kaupade ja tolliseadustiku 6. jaotise 2. peatükis nimetatud tollisoodustusega kaupade importi ei maksustata käibemaksuga tollimaksuvabastuse kohaldamiseks sätestatud tingimustel. Tolliseadustiku 6. jaotise 2. peatüki 1. jaos nimetatud tollisoodustusega kaupade importi ei maksustata käibemaksuga juhul, kui kauba on reimportinud selle kauba eksportinud isik. Käesolevas lõikes nimetatud kaupade importi ei maksustata käibemaksuga ka käesoleva seaduse § 6 lõikes 4 nimetatud impordi puhul, kui see on kooskõlas tollimaksuvabastuse kohaldamise nõuetega.
 
