@@ -14,7 +14,7 @@
 
 - 4) Eestis paigaldatava või kokkupandava kauba soetamist teise liikmesriigi maksukohustuslaselt;
 
-- 5) kauba toimetamist Eestisse kaugmüügiks;
+- 5) kauba ühendusesisest kaugmüüki teisest liikmesriigist Eestisse;
 
 - 6) kauba, välja arvatud uue transpordivahendi soetamist füüsilise isiku poolt isiklikuks otstarbeks;
 

@@ -20,7 +20,7 @@
 
 - 4) teises liikmesriigis paigaldatava või kokkupandava kauba võõrandamist;
 
-- 5) kauba kaugmüüki Eestist teise liikmesriiki;
+- 5) kauba ühendusesisest kaugmüüki Eestist teise liikmesriiki;
 
 - 6) kauba, sealhulgas pardal tarbitava ja kaasamüüdava kauba toimetamist käesoleva seaduse § 15 lõike 3 punktis 3 või 4 nimetatud vee- või õhusõidukile;
 

@@ -52,7 +52,7 @@
 
 - 8) elektrooniline kaugõpe ning muud eelnimetatud teenustega sarnanevad teenused.
 
-Kui teenuse osutaja ja teenuse saaja suhtlevad elektroonilisel teel, ei loeta teenust seetõttu elektrooniliselt osutatavaks teenuseks.
+- Kui teenuse osutaja ja teenuse saaja suhtlevad elektroonilisel teel, ei loeta teenust seetõttu elektrooniliselt osutatavaks teenuseks.
 
 (5) Võõrandamine on kauba valduse üleandmine koos kauba juhusliku hävimise riisikoga ja õigusega kasutada kaupa ning sellega seotud majanduslikke hüvesid omanikuna, sõltumata kauba asjaõiguslikust staatusest. Võõrandamine käesoleva seaduse tähenduses on ka kauba üleandmine komisjonilepingu alusel ning kauba üleandmine niisuguse tehingu alusel, milles on sätestatud kauba omandiõiguse üleminek kauba lepingujärgsele kasutajale lepingu lõppemise korral.
 
@@ -76,7 +76,9 @@ Kui teenuse osutaja ja teenuse saaja suhtlevad elektroonilisel teel, ei loeta te
 
 - 4) soetaja kolmnurktehingus maksab käibemaksu kauba kolmnurktehinguga soetamiselt.
 
-(9) Kaugmüük on kauba, välja arvatud uue transpordivahendi või paigaldatava või kokkupandava kauba võõrandamine ja toimetamine võõrandaja poolt või eest teise liikmesriiki seal maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule.
+(9) Ühendusesisene kaugmüük on kauba, välja arvatud uue transpordivahendi või paigaldatava või kokkupandava kauba võõrandamine ja toimetamine võõrandaja poolt või eest teise liikmesriiki seal maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule. Ühendusesisese kaugmüügiga on tegemist ka juhul, kui kauba võõrandaja sekkub kaudselt käesolevas lõikes nimetatud kauba toimetamisse teise liikmesriiki seal maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule.
+
+(9¹) Ühendusevälisest riigist imporditud kauba kaugmüük on kauba, välja arvatud uue transpordivahendi või paigaldatava või kokkupandava kauba võõrandamine ja toimetamine võõrandaja poolt või eest ühendusevälisest riigist ühenduses asuvale maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule. Ühendusevälisest riigist imporditud kauba kaugmüügiga on tegemist ka juhul, kui kauba võõrandaja sekkub kaudselt käesolevas lõikes nimetatud kauba toimetamisse ühendusevälisest riigist ühenduses asuvale maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule.
 
 (10) Investeeringukuld käesoleva seaduse tähenduses on kullaturgudel heakskiidetud kaaluga kullakang või kullatahvel, mille puhta kulla sisaldus on vähemalt 995 tuhandikku kaaluosa, ning pärast 1800. aastat münditud ja ametliku maksevahendina käibel olev või käibel olnud kuldmünt, mille puhta kulla sisaldus on vähemalt 900 tuhandikku kaaluosa ja mille müügihind ei ületa rohkem kui 80 protsendi võrra mündis sisalduva kulla hinda vabaturul.
 

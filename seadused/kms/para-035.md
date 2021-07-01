@@ -48,4 +48,4 @@
 
 (12) [Kehtetu]
 
-(13) Elektroonilise side teenuse ja elektrooniliselt osutatava teenuse käibemaksuga maksustamise erikorda rakendavale teise liikmesriigi maksukohustuslasele või ettevõtlusega tegelevale ühendusevälise riigi isikule tagastatakse tema ettevõtluses kasutatava kauba importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaks, arvestades käesoleva paragrahvi lõigetes 1 ja 2 sätestatud tingimusi, välja arvatud lõike 2 punktis 4 sätestatud tingimust.
+(13) Teenuse, ühendusesisese kaugmüügi ja kauba internetipõhise kauplemiskoha kaudu võõrandamise käibemaksuga maksustamise erikorda rakendavale teise liikmesriigi maksukohustuslasele või ettevõtlusega tegelevale ühendusevälise riigi isikule tagastatakse tema ettevõtluses kasutatava kauba importimisel või soetamisel või teenuse saamisel Eestis tasutud käibemaks, arvestades käesoleva paragrahvi lõigetes 1 ja 2 sätestatud tingimusi, välja arvatud lõike 2 punktis 4 sätestatud tingimust.

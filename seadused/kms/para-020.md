@@ -18,13 +18,13 @@
 
 (5) Maksuhaldur teeb registreerimist käsitleva otsuse isikule teatavaks hiljemalt otsuse tegemise päevale järgneval tööpäeval.
 
-(6) Ettevõtlusega tegelev teise liikmesriigi isik, kellel puudub Eestis püsiv tegevuskoht, võib end maksukohustuslasena registreerides määrata maksukorralduse seaduses nimetatud maksuesindaja, kelle maksuhaldur on heaks kiitnud. Ettevõtlusega tegeleval ühendusevälise riigi isikul, kellel puudub püsiv tegevuskoht Eestis, tuleb end maksukohustuslasena registreerides määrata maksukorralduse seaduses nimetatud maksuesindaja, kelle maksuhaldur on heaks kiitnud. Sätet ei kohaldata käesoleva seaduse § 43 lõikes 21 nimetatud juhul.
+(6) Ettevõtlusega tegelev teise liikmesriigi isik, kellel puudub Eestis püsiv tegevuskoht, võib end maksukohustuslasena registreerides määrata maksukorralduse seaduses nimetatud maksuesindaja, kelle maksuhaldur on heaks kiitnud. Ettevõtlusega tegeleval ühendusevälise riigi isikul, kellel puudub püsiv tegevuskoht Eestis, tuleb end maksukohustuslasena registreerides määrata maksukorralduse seaduses nimetatud maksuesindaja, kelle maksuhaldur on heaks kiitnud. Sätet ei kohaldata käesoleva seaduse § 43 lõikes 22 nimetatud juhul.
 
 (7) Registreerimise avalduse esitamisel peab füüsiline isik, samuti juriidilise isiku või riigi-, valla- või linnaasutuse esindaja tõendama oma isiku. Volitatud isik peab täiendavalt esitama volitust tõendava dokumendi.
 
-(8) Kui ettevõtlusega tegelev teise liikmesriigi isik kaugmüügi korras võõrandab kauba Eesti isikule (välja arvatud aktsiisikauba kaugmüük) ja soovib, et enne registreerimiskohustuse tekkimist maksustataks tema kaugmüük Eestis ning et ta saaks end maksukohustuslasena registreerida käesoleva paragrahvi lõike 2 alusel, peab ta esitama oma asukohariigi pädeva ametiasutuse kirjaliku kinnituse, et see ametiasutus on registreerimisest teadlik.
+(8) [Kehtetu]
 
-(9) Kui maksukohustuslane teostab kaugmüüki teise liikmesriigi isikule (välja arvatud aktsiisikauba kaugmüük) ja soovib, et enne vastavas liikmesriigis kehtestatud kaugmüügi piirmäära ületamist maksustataks tema kaugmüüki selles liikmesriigis ning et ta saaks end registreerida selle liikmesriigi maksukohustuslasena, peab ta oma soovist maksuhaldurit kirjalikult teavitama 30 päeva enne maksukohustuse üleminekut teise liikmesriiki. Maksuhaldur väljastab kirjaliku kinnituse, et on teadlik isiku soovist hakata teises liikmesriigis teostatava kaugmüügi eest maksu maksma selles teises liikmesriigis.
+(9) [Kehtetu]
 
 (10) Kui maksuhalduril on andmeid, et isikul on tekkinud registreerimiskohustus, kuid ta ei ole registreerimisavaldust tähtaegselt esitanud, registreerib maksuhaldur isiku omal algatusel registreerimiskohustuse tekkimise päeva seisuga. Maksuhaldur teeb isikule tema registreerimist käsitleva otsuse teatavaks kolme tööpäeva jooksul, arvates otsuse tegemise päevast.
 

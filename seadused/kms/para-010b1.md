@@ -1,29 +1,35 @@
-# § 10¹. Isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena, osutatava elektroonilise side teenuse ja elektrooniliselt osutatava teenuse käibe tekkimise koht
+# § 10¹. Ühendusesisese kaugmüügi ja isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena, osutatava elektroonilise side teenuse ja elektrooniliselt osutatava teenuse käibe tekkimise koht
 
-(1) Teenuse käibe tekkimise koht on Eesti, kui elektroonilise side teenust või elektrooniliselt osutatavat teenust osutatakse Eestis asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena.
+(1) Ühendusesisese kaugmüügi käibe tekkimise koht on Eesti, kui kaup võõrandatakse ja toimetatakse teisest liikmesriigist võõrandaja poolt või eest Eestisse maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud käibe tekkimise koht ei ole Eesti juhul, kui on täidetud järgmised tingimused:
+(2) Teenuse käibe tekkimise koht on Eesti, kui elektroonilise side teenust või elektrooniliselt osutatavat teenust osutatakse Eestis asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena.
 
-- 1) teenust osutab ainult ühes liikmesriigis, välja arvatud Eestis, asukohta või püsivat tegevuskohta omav välisriigi isik;
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud käibe tekkimise koht ei ole Eesti, kui on täidetud kõik järgmised tingimused:
 
-- 2) teenust osutatakse muus liikmesriigis kui teenuse osutaja asukoha või püsiva tegevuskoha liikmesriigis asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
+- 1) kauba võõrandab või teenust osutab ainult ühes liikmesriigis, välja arvatud Eestis, asukohta või püsivat tegevuskohta omav välisriigi isik;
 
-- 3) käesolevas lõikes nimetatud tingimustele vastava teenuse käive ei ületanud eelmisel kalendriaastal ega ületa jooksval kalendriaastal 10 000 eurot;
+- 2) kaup võõrandatakse ja toimetatakse mujale liikmesriiki kui kauba võõrandaja asukoha või püsiva tegevuskoha liikmesriik või teenust osutatakse muus liikmesriigis kui teenuse osutaja asukoha või püsiva tegevuskoha liikmesriik asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
 
-- 4) käesoleva lõike punktis 1 nimetatud isik ei ole punktis 3 nimetatud käibe tekkimise kohana määratlenud liikmesriiki, kus on teenuse saaja asu- või elukoht.
+- 3) käesolevas lõikes nimetatud tingimustele vastava kauba ja teenuse käive kokku ei ületanud eelmisel kalendriaastal ega ületa jooksval kalendriaastal 10 000 eurot;
 
-(3) Kui teise liikmesriigi isiku käesoleva paragrahvi lõike 2 punktis 3 nimetatud käive ületab kalendriaastal 10 000 eurot, kohaldatakse käesoleva paragrahvi lõiget 1 nimetatud suuruses käibe tekkimise päevast alates.
+- 4) käesoleva lõike punktis 1 nimetatud isik ei ole punktis 3 nimetatud käibe tekkimise kohana määratlenud liikmesriiki, kus on teenuse saaja asu- või elukoht või kuhu kaubad toimetatakse.
 
-(4) Teenuse käibe tekkimise koht ei ole Eesti, kui elektroonilise side teenust või elektrooniliselt osutatavat teenust osutatakse teises liikmesriigis asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena.
+(4) Kui teise liikmesriigi isiku käesoleva paragrahvi lõikes 3 nimetatud kauba ja teenuse käive kokku ületab kalendriaastal 10 000 eurot, kohaldatakse lõiget 1 või 2 nimetatud suuruses käibe tekkimise päevast alates.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud käibe tekkimise koht on Eesti juhul, kui on täidetud järgmised tingimused:
+(5) Ühendusesisese kaugmüügi käibe tekkimise koht ei ole Eesti, kui kaup võõrandatakse ja toimetatakse Eestist võõrandaja poolt või eest teise liikmesriiki seal maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule.
 
-- 1) teenuse osutaja ei oma asukohta või püsivat tegevuskohta mujal liikmesriigis peale Eesti;
+(6) Teenuse käibe tekkimise koht ei ole Eesti, kui elektroonilise side teenust või elektrooniliselt osutatavat teenust osutatakse teises liikmesriigis asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena.
 
-- 2) teenust osutatakse teises liikmesriigis asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
+(7) Käesoleva paragrahvi lõigetes 5 ja 6 nimetatud käibe tekkimise koht on Eesti, kui on täidetud kõik järgmised tingimused:
 
-- 3) käesolevas lõikes nimetatud teenuste käive ei ületanud eelmisel kalendriaastal ega ületa jooksval kalendriaastal 10 000 eurot.
+- 1) kauba võõrandajal või teenuse osutajal ei ole asukohta või püsivat tegevuskohta mujal liikmesriigis peale Eesti;
 
-(6) Käesoleva paragrahvi lõikes 5 nimetatud tingimuste täitmisel võib teenuse osutaja määrata teenuse käibe tekkimise koha lõike 4 alusel vähemalt kaheks kalendriaastaks.
+- 2) kaup võõrandatakse ja toimetatakse teise liikmesriiki või teenust osutatakse teises liikmesriigis asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
 
-(7) Kui isiku käesoleva paragrahvi lõike 5 punktis 3 nimetatud käive ületab kalendriaastal 10 000 eurot, kohaldatakse käesoleva paragrahvi lõiget 4 nimetatud suuruses käibe tekkimise päevast alates.
+- 3) käesolevas lõikes nimetatud tingimustele vastava kauba ja teenuse käive kokku ei ületanud eelmisel kalendriaastal ega ületa jooksval kalendriaastal 10 000 eurot.
+
+(8) Käesoleva paragrahvi lõikes 7 nimetatud tingimuste täitmisel võib kauba võõrandaja või teenuse osutaja määrata kauba või teenuse käibe tekkimise koha lõigete 5 ja 6 alusel vähemalt kaheks kalendriaastaks.
+
+(9) Kui isiku käesoleva paragrahvi lõikes 7 nimetatud kauba ja teenuse käive kokku ületab jooksval kalendriaastal 10 000 eurot, kohaldatakse lõiget 5 ja 6 nimetatud suuruses käibe tekkimise päevast alates.
+
+(10) Käesolevat paragrahvi ei kohaldata kasutatud kauba, originaalkunstiteose ning kollektsiooni- ja antiikeseme edasimüügi käibemaksuga maksustamise erikorra või avalikul enampakkumisel müüdud kasutatud kauba, originaalkunstiteose, kollektsiooni- ja antiikeseme müügi käibemaksuga maksustamise erikorra alusel maksustatud kauba ühendusesisesel kaugmüügil.
