@@ -8,7 +8,7 @@
 
 (4) [Kehtetu]
 
-(4¹) Lõpptarbimisse antud elektrienergia energiasisaldus võetakse käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse viiekordsena.
+(4¹) Lõpptarbimisse antud elektrienergia energiasisaldus võetakse käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse neljakordsena.
 
 (4²) Lõpptarbimisse antud elektrienergia osakaalu arvutamisel lähtutakse järgmistest põhimõtetest:
 
