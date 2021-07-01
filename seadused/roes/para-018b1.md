@@ -12,4 +12,4 @@
 
 - 4) statistilise ülevaate saamine riigi õigusabi teenuse osutamisest.
 
-(2) Riigi õigusabi infosüsteemi vastutav töötleja on Eesti Advokatuur. Riigi õigusabi infosüsteemi põhimääruse kehtestab Eesti Advokatuuri juhatus.
+(2) Riigi õigusabi infosüsteemi põhimääruse kehtestab valdkonna eest vastutav minister.
