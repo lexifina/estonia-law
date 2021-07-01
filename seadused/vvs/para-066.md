@@ -1,6 +1,6 @@
 # § 66. Siseministeeriumi valitsemisala
 
-(1) Siseministeeriumi valitsemisalas on riigi sisejulgeoleku, avaliku korra, piirivalve, pääste, hädaabiteadete ning kodakondsuse ja rändega seotud tegevuste korraldamine, kriisireguleerimise ja kodanikuühiskonna arengu kavandamine ja koordineerimine, rahvastiku toimingutega ja usuliste ühendustega seotud küsimused ning vastavate õigusaktide eelnõude koostamine.
+(1) Siseministeeriumi valitsemisalas on riigi sisejulgeoleku, avaliku korra, piirivalve, pääste, hädaabiteadete ning kodakondsuse ja rändega seotud tegevuste korraldamine, kodanikuühiskonna arengu kavandamine ja koordineerimine, rahvastiku toimingutega ja usuliste ühendustega seotud küsimused ning vastavate õigusaktide eelnõude koostamine.
 
 (2) Siseministeeriumi valitsemisalas on järgmised ametid ja inspektsioonid:
 
