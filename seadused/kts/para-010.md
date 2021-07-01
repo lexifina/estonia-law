@@ -4,7 +4,7 @@
 
 - 1) kindlustusjuhtumiks on kindlustusperioodi jooksul toimunud kohtutäituri kohustuse rikkumine, mille tõttu tekkinud kahju on kohtutäitur kohustatud käesoleva seaduse alusel hüvitama;
 
-- 2) kindlustussumma alampiir ühe kindlustusjuhtumi kohta on vähemalt 63 910 eurot ning kõigi kindlustusperioodil toimunud kindlustusjuhtumite kohta väljamakstavate kindlustushüvitiste ülempiir vähemalt 191 700 eurot;
+- 2) kindlustussumma alampiir ühe kindlustusjuhtumi kohta on vähemalt 200 000 eurot ning kõigi kindlustusperioodil toimunud kindlustusjuhtumite kohta väljamakstavate kindlustushüvitiste ülempiir vähemalt 600 000 eurot;
 
 - 3) kui kindlustusleping on sõlmitud omavastutusega, hüvitab kindlustusandja kogu tekitatud kahju, kuid mitte üle kindlustussumma, ja nõuab omavastutuse summa tagasi kindlustusvõtjalt.
 
