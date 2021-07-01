@@ -10,9 +10,9 @@
 
 (4¹) Püsivast tegevuskohast väljaviidud kasumit, mille aluseks on püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel saadud dividend, ei maksustata lõikes 4 sätestatud tulumaksuga, kui dividendi saajale kuulus dividendi saamise ajal vähemalt 10% dividendi maksnud äriühingu aktsiatest, osadest või häältest ja kui:
 
-- 1) dividend saadi lepinguriigi või Šveitsi Konföderatsiooni residendist ja tulumaksukohustuslasest äriühingult (välja arvatud madala maksumääraga territooriumil asuv äriühing);
+- 1) dividend saadi lepinguriigi või Šveitsi Konföderatsiooni residendist ja tulumaksukohustuslasest äriühingult (välja arvatud maksualast koostööd mittetegevas jurisdiktsioonis asuv äriühing);
 
-- 2) dividend saadi punktis 1 nimetamata välisriigi äriühingult (välja arvatud madala maksumääraga territooriumil asuv äriühing) ja dividendilt on tulumaks kinni peetud või selle aluseks olev kasumiosa on tulumaksuga maksustatud.
+- 2) dividend saadi punktis 1 nimetamata välisriigi äriühingult (välja arvatud maksualast koostööd mittetegevas jurisdiktsioonis asuv äriühing) ja dividendilt on tulumaks kinni peetud või selle aluseks olev kasumiosa on tulumaksuga maksustatud.
 
 (4²) Lõike 4¹ punktis 2 nimetatud juhul võetakse arvesse ainult tulumaks, mille tasumine oli seaduse või välislepingu alusel kohustuslik. Lõike 4¹ kohaldamisel lähtutakse § 50 lõikest 1³.
 

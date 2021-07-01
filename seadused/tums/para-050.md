@@ -4,11 +4,11 @@
 
 (1¹) Dividendi ei maksustata lõikes 1 sätestatud tulumaksuga, kui:
 
-- 1) dividendi maksev residendist äriühing on saanud väljamakse aluseks oleva dividendi lepinguriigi või Šveitsi Konföderatsiooni residendist ja tulumaksukohustuslasest äriühingult (välja arvatud madala maksumääraga territooriumil asuv äriühing) ja talle kuulus dividendi saamise ajal vähemalt 10% nimetatud äriühingu aktsiatest, osadest või häältest;
+- 1) dividendi maksev residendist äriühing on saanud väljamakse aluseks oleva dividendi lepinguriigi või Šveitsi Konföderatsiooni residendist ja tulumaksukohustuslasest äriühingult (välja arvatud maksualast koostööd mittetegevas jurisdiktsioonis asuv äriühing) ja talle kuulus dividendi saamise ajal vähemalt 10% nimetatud äriühingu aktsiatest, osadest või häältest;
 
 - 2) dividendi makstakse residendist äriühingu lepinguriigis või Šveitsi Konföderatsioonis asuvale püsivale tegevuskohale omistatud kasumi arvel;
 
-- 3) dividendi maksev äriühing on saanud väljamakse aluseks oleva dividendi punktis 1 nimetamata välisriigi äriühingult (välja arvatud madala maksumääraga territooriumil asuv äriühing) ja talle kuulus dividendi saamise ajal vähemalt 10% nimetatud äriühingu aktsiatest, osadest või häältest ning dividendilt on tulumaks kinni peetud või selle aluseks olev kasumiosa on tulumaksuga maksustatud;
+- 3) dividendi maksev äriühing on saanud väljamakse aluseks oleva dividendi punktis 1 nimetamata välisriigi äriühingult (välja arvatud maksualast koostööd mittetegevas jurisdiktsioonis asuv äriühing) ja talle kuulus dividendi saamise ajal vähemalt 10% nimetatud äriühingu aktsiatest, osadest või häältest ning dividendilt on tulumaks kinni peetud või selle aluseks olev kasumiosa on tulumaksuga maksustatud;
 
 - 4) dividendi makstakse residendist äriühingu välisriigis asuvale püsivale tegevuskohale omistatud kasumi arvel ja see kasum on tulumaksuga maksustatud;
 
