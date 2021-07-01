@@ -21,3 +21,5 @@
 (10) Käesoleva seaduse § 36 lõiked 6 ja 7 kehtivad kuni 2013. aasta 11. juulini.
 
 (11) Käesoleva seaduse alusel enne 2019. aasta 1. jaanuari antud katseloomade kasvatamise, katseloomadega varustamise ja katseloomade kasutamise tegevusload kehtivad nendes märgitud tähtaja lõpuni.
+
+(12) Käesoleva seaduse §-s 4¹ sätestatud keeldu kohaldatakse loomapidajate suhtes alates 2026. aasta 1. jaanuarist.
