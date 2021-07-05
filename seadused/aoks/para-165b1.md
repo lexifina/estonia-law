@@ -18,26 +18,18 @@
 
 (4) Moderniseerimisfondist ei toetata energiatootmisüksusi, mis kasutavad tahkeid fossiilkütuseid.
 
-(5) Moderniseerimisfondist vahendite taotlemise, andmise ja kasutamise täpsustatud tingimused ning korra kehtestab Vabariigi Valitsus määrusega.
+(5) Moderniseerimisfondi vahendite kasutamise ja aruandluse üldtingimused kehtestab Vabariigi Valitsus määrusega.
 
-(6) Käesoleva paragrahvi lõikes 5 nimetatud määruses sätestatakse:
+(5¹) Moderniseerimisfondi vahendite kasutamise jaotus ja vahendite kasutamise eest vastutavad ministrid määratakse riigi eelarvestrateegias.
 
-- 1) taotlejale ja taotlusele esitatavad nõuded;
+(5²) Riigi eelarvestrateegias määratud meetmete elluviimiseks võib vahendite kasutamise eest vastutav minister kehtestada määrusega vastava meetme rakendamise tingimused ja korra.
 
-- 2) toetatavate projektide valimise kord;
+(6) [Kehtetu]
 
-- 3) toetuse andmise tingimused ja kord;
-
-- 4) toetuse kasutamise aruandluse kord;
-
-- 5) järelevalve teostaja ja järelevalve teostamise kord;
-
-- 6) toetuse tagasimaksmise tingimused ja kord;
-
-- 7) riigiabi reeglite kohaldamine.
-
-(7) Keskkonnaministeerium esitab kõik käesoleva paragrahvi lõikes 5 nimetatud määruse alusel välja valitud projektid hindamiseks ja kinnitamiseks Euroopa Investeerimispangale ning investeerimiskomiteele.
+(7) Keskkonnaministeerium esitab käesoleva paragrahvi lõike 5¹ kohaselt määratud moderniseerimisfondi vahendite kasutamise jaotuse hindamiseks ja kinnitamiseks Euroopa Investeerimispangale ning investeerimiskomiteele vastavalt komisjoni rakendusmäärusele (EL) 2020/1001, millega kehtestatakse Euroopa Parlamendi ja nõukogu direktiivi 2003/87/EÜ üksikasjalikud rakenduseeskirjad seoses moderniseerimisfondi tegevusega, millega toetatakse investeeringuid teatavate liikmesriikide energiasüsteemide moderniseerimiseks ja energiatõhususe suurendamiseks (ELT L 221, 10.07.2020, lk 107–221).
 
 (8) Investeerimiskomitee käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu direktiivi 2003/87/EÜ artikli 10d lõike 5 alusel loodud komitee.
 
 (9) Keskkonnaministeerium avalikustab igal aastal oma veebilehel Eestis moderniseerimisfondist rahastatavate projektide aruande, mis sisaldab teavet elluviidud projektide kohta ning hinnangut projektide tulemusel saavutatud energiatõhususe ja energiasüsteemi moderniseerimise lisandväärtuse kohta.
+
+(10) Moderniseerimisfondist saadavate vahendite kasutamiseks võib vahendite kasutaja sõlmida halduslepingu riigi osalusega eraõigusliku juriidilise isikuga halduskoostöö seaduses sätestatud tingimustel ja korras, kohaldamata nimetatud seaduse § 6 lõiget 2. Halduslepinguga võib muu hulgas isikutele üle anda toetuste andmise ülesande ning kõigi selle ülesande täitmiseks vajalike toimingute tegemise õiguse.

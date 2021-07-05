@@ -4,7 +4,7 @@
 
 - 1) käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusala;
 
-- 2) seirekava, mis on koostatud Euroopa Komisjoni määruse (EL) nr 601/2012 järgi.
+- 2) seirekava, mis on koostatud komisjoni rakendusmääruse (EL) 2018/2066 järgi.
 
 (2) Keskkonnaamet keeldub kauplemissüsteemi loa andmisest, kui:
 

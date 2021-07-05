@@ -32,9 +32,9 @@
 
 (5) Käesoleva paragrahvi lõikes 3 nimetatud projekt peab vastama järgmistele tingimustele:
 
-- 1) töötlemiseelses etapis tekkivate kasvuhoonegaaside heite vähendamise ja võrdlusaluste heitkoguste üle tuleb teha seiret, mille kohta tuleb esitada aruanded ja neid tõendada kooskõlas standardiga ISO 14064;
+- 1) töötlemiseelses etapis tekkivate kasvuhoonegaaside heite vähendamise ja võrdlusaluste heitkoguste üle tuleb teha seiret, mille kohta tuleb esitada aruanded ja neid tõendada kooskõlas standardisarjaga ISO 14064;
 
-- 2) esitatud tulemused peavad vastama komisjoni määrustes (EL) nr 600/2012, milles käsitletakse kasvuhoonegaaside heite- ja tonnkilomeetriaruannete tõendamist ja tõendajate akrediteerimist vastavalt Euroopa Parlamendi ja nõukogu direktiivile 2003/87/EÜ (ELT L 181, 12.07.2012, lk 1–29), ja (EL) nr 601/2012 Euroopa Parlamendi ja nõukogu direktiivi 2003/87/EÜ kohase kasvuhoonegaaside heite seire ja aruandluse kohta (ELT L 181, 12.07.2012, lk 30–104) sätestatud usaldatavustasemele;
+- 2) esitatud tulemused peavad vastama komisjoni rakendusmääruses (EL) 2018/2066, mis käsitleb Euroopa Parlamendi ja nõukogu direktiivi 2003/87/EÜ kohast kasvuhoonegaaside heite seiret ja aruandlust ning millega muudetakse komisjoni määrust (EL) nr 601/2012 (ELT L 334, 31.12.2018, lk 1–93), ja komisjoni rakendusmääruses (EL) 2018/2067, milles käsitletakse andmete tõendamist ja tõendajate akrediteerimist vastavalt Euroopa Parlamendi ja nõukogu direktiivile 2003/87/EÜ (ELT L 334, 31.12.2018, lk 94–134), sätestatud usaldatavustasemele;
 
 - 3) töötlemiseelses etapis tekkivate kasvuhoonegaaside heite vähendamise meetodeid peab tõendama standardi ISO 14064-3 järgi;
 
