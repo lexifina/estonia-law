@@ -1,8 +1,8 @@
 # § 161. Enampakkumisel saadud tulu kasutamine
 
-(1) Enampakkumisel saadud tulu laekub riigieelarvesse ning seda kasutatakse kooskõlas riigi eelarvestrateegiaga. Igal aastal kajastatakse riigieelarves selle aasta enampakkumise tulude ja kulude maht. Riigi eelarvestrateegias märgitakse enampakkumisest saadud tulu kasutamise kavandatud jaotus, määratakse kliimapoliitikaga seotud meetmete sihtotstarve ning tulu kasutamise eest vastutavad ministrid. Enampakkumise tulust kaetakse kauplemissüsteemi Eestiga seotud enampakkumise halduskulud.
+(1) Enampakkumisel saadud tulu laekub riigieelarvesse ning seda kasutatakse kooskõlas riigi eelarvestrateegiaga. Igal aastal kajastatakse riigieelarves selle aasta enampakkumise tulude ja neist tehtavate kulude maht. Riigi eelarvestrateegias märgitakse enampakkumisest saadud tulu kasutamise kavandatud jaotus, määratakse kliimapoliitikaga seotud meetmete sihtotstarve ning tulu kasutamise eest vastutavad ministrid. Enampakkumise tulust kaetakse kauplemissüsteemi Eestiga seotud enampakkumise halduskulud.
 
-(2) Kauplemisperioodi 2021–2030 enampakkumisel saadud tulu kasutamise ja aruandluse üldtingimused kehtestab Vabariigi Valitsus määrusega.
+(2) Enampakkumisel saadud tulu kasutamise ja aruandluse üldtingimused kehtestab Vabariigi Valitsus määrusega.
 
 (3) Käesoleva paragrahvi lõike 1 kohaselt riigi eelarvestrateegias määratud meetmete elluviimiseks võib tulu kasutamise eest vastutav minister kehtestada määrusega enampakkumisest saadud tulu kasutamise tingimused ja korra.
 

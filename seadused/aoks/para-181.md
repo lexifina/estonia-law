@@ -1,6 +1,6 @@
-# § 181. Jagatud kohustuse otsuse kohasest kauplemisest saadud vahendite kasutamise tingimused ja kord ning taotleja kohustused
+# § 181. Euroopa Parlamendi ja nõukogu otsuse 406/2009/EÜ ning Euroopa Parlamendi ja nõukogu määruse (EL) 2018/842 kohasest kauplemisest saadud vahendite kasutamise tingimused ja kord ning taotleja kohustused
 
-(1) Käesoleva seaduse § 180 lõikes 2 nimetatud määruses sätestatakse jagatud kohustuse otsuse kohasest kauplemisest saadud vahenditest toetuse andmiseks järgmised andmed:
+(1) Käesoleva seaduse § 180 lõikes 2 nimetatud määruses sätestatakse Euroopa Parlamendi ja nõukogu otsuse 406/2009/EÜ ning Euroopa Parlamendi ja nõukogu määruse (EL) 2018/842 kohasest kauplemisest saadud vahenditest toetuse andmiseks järgmised andmed:
 
 - 1) toetuse andmise eesmärk ja toetatavad meetmed;
 

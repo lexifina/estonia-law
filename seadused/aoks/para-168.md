@@ -13,3 +13,5 @@
 (6) Isiku kirjaliku taotluse alusel tunnistab Keskkonnaamet isiku omandis olevad heitkoguse ühikud kehtetuks kümne päeva jooksul nõude saamisest.
 
 (7) Alates 2013. aasta 1. jaanuarist eraldatud lubatud heitkoguse ühikud kehtivad tähtajatult.
+
+(8) Alates 2021. aasta 1. jaanuarist eraldatud lubatud heitkoguse ühikute kohta tehakse kauplemise registris märge, mis näitab, millisel kümneaastasel ajavahemikul alates 2021. aasta 1. jaanuarist need välja anti, ja need kehtivad alates kõnealuse ajavahemiku esimesest aastast tekitatud heitkoguste suhtes.
