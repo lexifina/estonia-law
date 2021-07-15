@@ -38,6 +38,8 @@
 
 - 5. jagu Broneeringuinfo andmekogu
 
+- 6. jagu Automaatse biomeetrilise isikutuvastuse süsteemi andmekogu
+
 4. peatükk VAHETU SUND
 
 5. peatükk POLITSEITEENISTUS
