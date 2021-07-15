@@ -1,6 +1,6 @@
 # § 11⁶. Dokumendi taotlejalt biomeetriliste andmete võtmine
 
-(1) Dokumendi taotluse esitamisega annab taotleja või tema seaduslik esindaja nõusoleku taotleja daktüloskopeerimiseks ja näokujutise võtmiseks ning nende andmete töötlemiseks.
+(1) Dokumendi taotluse esitamisel on taotleja või tema seaduslik esindaja kohustatud võimaldama taotleja daktüloskopeerimist ja näokujutise võtmist ning nende andmete töötlemist.
 
 (2) Kui isikule väljastatakse dokument isikliku taotluseta, on taotleja kohustatud võimaldama daktüloskopeerimist ja näokujutise võtmist ning nende andmete töötlemist.
 
