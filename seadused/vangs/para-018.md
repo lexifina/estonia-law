@@ -4,9 +4,9 @@
 
 (2) Kinnipeetava signaleetilisi fotosid hoitakse kinnipeetava isiklikus toimikus. Üks komplekt signaleetilisi fotosid saadetakse isiku vahistamist taotlenud uurimisasutusele kriminaalasjale lisamiseks.
 
-(3) Kinnipeetava sõrmejäljed võetakse kahele sõrmejälgede kaardile, millest ühte hoitakse kinnipeetava isiklikus toimikus ning teine edastatakse Eesti Kohtuekspertiisi Instituudile. Kinnipeetava daktüloskopeerimisel saadud andmed kantakse riiklikusse sõrmejälgede registrisse.
+(3) Kinnipeetava daktüloskopeerimisel saadud biomeetrilised andmed kantakse andmekogusse ABIS ning andmed isiku ja daktüloskoopiaandmete võtmise kohta riiklikusse sõrmejälgede registrisse.
 
-(4) Vanglas daktüloskopeerimise ja sõrmejälgede kaardi edasisaatmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(4) Vanglas daktüloskopeerimise ja daktüloskopeerimisel saadud andmete edastamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (5) Kinnipeetavalt võetud DNA-proovi analüüsil saadud andmed kantakse riiklikusse DNA-registrisse.
 

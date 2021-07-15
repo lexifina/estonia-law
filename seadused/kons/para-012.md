@@ -12,6 +12,10 @@
 
 - 3) teenuse osutaja isikuandmed.
 
+(3¹) Isiku tuvastamisel ja isikusamasuse kontrollimisel isikut tõendavate dokumentide seaduse § 15⁵ tähenduses võib töödelda isiku identiteediandmeid, mis on kantud konsulaarametniku ametitoimingute andmekogusse.
+
 (4) Konsulaarametniku ametitoimingute andmekogu vastutav töötleja on Välisministeerium.
 
 (5) Konsulaarametniku ametitoimingute andmekogus sisalduvate andmete säilitamise tähtaeg sätestatakse andmekogu põhimääruses.
+
+(6) Isiku tuvastamise või isikusamasuse kontrollimise eesmärgil töödeldavad biomeetrilised andmed kustutatakse andmekogust viivitamata pärast võrdlusuuringu tegemist.

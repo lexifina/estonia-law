@@ -6,6 +6,8 @@
 
 (3) Andmekogu pidamise eesmärgi täitmiseks töödeldakse Euroopa Liidu õigusaktis, välislepingus, seaduses ja määruses sätestatud ülesannete täitmise käigus sissesõidukeelu kohaldamise, sissesõidukeelu kehtivusaja muutmise ja sissesõidukeelu peatamise andmeid ning vastavate menetluste käigus antud haldusaktide ja sooritatud toimingute andmeid.
 
+(3¹) Isiku tuvastamisel ja isikusamasuse kontrollimisel isikut tõendavate dokumentide seaduse § 15⁵ tähenduses võib töödelda isiku identiteediandmeid, mis on kantud andmekogusse.
+
 (4) Andmekogus, sealhulgas menetlustoimikus töödeldavad andmed ei ole avalikud, kui käesolev seadus ei sätesta teisiti.
 
 (5) Sissesõidukeelu andmed edastatakse Schengeni infosüsteemi vastavalt Euroopa Liidu õigusaktides sätestatule.
@@ -25,3 +27,5 @@
 (10) Andmekogu vastutav töötleja on Politsei- ja Piirivalveamet ning volitatud töötleja määratakse andmekogu põhimääruses.
 
 (11) Andmekogusse kantavate andmete koosseis ja nende säilitamise tähtaeg määratakse andmekogu põhimääruses.
+
+(12) Isiku tuvastamise või isikusamasuse kontrollimise eesmärgil töödeldavad biomeetrilised andmed kustutatakse andmekogust viivitamata pärast võrdlusuuringu tegemist.
