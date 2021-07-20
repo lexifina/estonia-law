@@ -8,6 +8,8 @@
 
 - 1¹) Vabariigi Valitsuse liikme volituste täitmise ajaks kuni Vabariigi Valitsuse liikme volituste lõppemiseni;
 
+- 1²) kui ta töötab sama valla või linna ametiasutuses töölepingu alusel;
+
 - 2) kui volikogu liikme suhtes on kohaldatud tõkendina vahi alla võtmist kestusega üle kolme kuu;
 
 - 3) tema avalduse alusel selles näidatud tähtajaks, mis ei või olla lühem kui kolm kuud;
@@ -26,4 +28,4 @@
 
 - 3) käesoleva paragrahvi 2. lõike punktis 3 sätestatud juhul vastava avalduse;
 
-- 4) vastava teate pärast käesoleva paragrahvi 2. lõike punktis 4 sätestatud asjaolu teatavaks saamist.
+- 4) vastava teate pärast käesoleva paragrahvi 2. lõike punktides 1¹, 1², 4 ja 5 sätestatud asjaolu teatavaks saamist.
