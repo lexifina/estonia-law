@@ -8,6 +8,8 @@
 
 (4) Kui täiendava kindlustusmakse tasumiseks kasutatakse pensioni investeerimiskontol olevat raha, laseb kindlustusvõtja talle pensioni investeerimiskonto avanud krediidiasutusel kanda sellelt kontolt vastava summa kindlustusandja määratud tähtpäevaks viimase pangakontole.
 
+(4¹) Kui pensionilepingu sõlmimisel kasutati kindlustusmakse tasumiseks kõiki kindlustusvõtjale kuulunud pensionifondide osakuid ja tema kõigil pensioni investeerimiskontodel olnud summasid ning kindlustusvõtja pensionikontole laekub raha, korraldab registripidaja ühe kuu jooksul selle raha kandmise kindlustusandjale kindlustusvõtja viimati sõlmitud pensionilepingu täiendava kindlustusmaksena. Käesolevas lõikes sätestatut ei kohaldata kindlustusvõtja surma korral.
+
 (5) Täiendava kindlustusmakse tasumisega muudetakse pensionilepingut ja kindlustusandja arvutab uue pensionimakse suuruse.
 
 (6) Käesolevas paragrahvis sätestatud õigust tasuda pensionilepingu täiendav kindlustusmakse kohaldatakse ka garantiiperioodiga pensionilepingu soodustatud isiku suhtes, kellel on kindlustusvõtja surma järel tekkinud õigus pensionimaksetele sellest pensionilepingust. Soodustatud isiku soovil korraldab garantiiperioodiga pensionilepingu sõlminud kindlustusandja soodustatud isikule väljamaksmisele kuuluva summa kandmise tema pensionilepingu täiendava kindlustusmaksena selle lepingu sõlminud kindlustusandjale.
