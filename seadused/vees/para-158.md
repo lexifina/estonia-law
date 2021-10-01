@@ -2,7 +2,7 @@
 
 (1) Väetise laotamine lennukilt on keelatud.
 
-(2) Väetise ja taimekaitsevahendi kasutamine ning vee kvaliteeti halvendada võiv muu tegevus on keelatud allikate ja karstilehtrite ümbruses kümne meetri ulatuses veepiirist või karstilehtrite servast.
+(2) Väetise ja taimekaitsevahendi kasutamine ning vee kvaliteeti halvendada võiv muu tegevus on keelatud allikatel, karstivormidel ja karstijärvikutel ning nende ümbruses kümne meetri ulatuses allika veepiirist, karstivormi servast või karstijärviku kõrgeima veetaseme piirist.
 
 (3) Mineraalväetist ei tohi laotada juhul, kui maapind on külmunud, lumega kaetud, perioodiliselt üle ujutatud või veega küllastunud.
 

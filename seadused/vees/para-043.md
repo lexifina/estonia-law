@@ -7,3 +7,5 @@
 (3) Veemajanduskomisjoni põhimääruse kehtestab valdkonna eest vastutav minister käskkirjaga.
 
 (4) Veemajanduskava sisu nõuded kehtestab valdkonna eest vastutav minister määrusega.
+
+(5) Veemajanduskava kehtestab valdkonna eest vastutav minister käskkirjaga.

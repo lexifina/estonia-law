@@ -6,9 +6,11 @@
 
 - 1) dispergentide kasutamine saastatuse likvideerimiseks või saasteainete leviku takistamiseks veekogus;
 
-- 2) muu veekogu kui mere süvendamine või sellise veekogu põhja 5–100-kuupmeetrise mahuga süvenduspinnase paigutamine;
+- 2) veekogu, välja arvatud meri, süvendamine 5–100 kuupmeetrit või sellise veekogu põhja samas mahus süvenduspinnase paigutamine;
 
-- 3) mere süvendamine või merepõhja 50–100-kuupmeetrise mahuga süvenduspinnase paigutamine;
+- 3) mere süvendamine 50–100 kuupmeetrit või merepõhja samas mahus süvenduspinnase paigutamine;
+
+- 3¹) veekogust, välja arvatud meri, korrashoiu eesmärgil sette eemaldamine mahuga alates viiest kuupmeetrist;
 
 - 4) tee või raudtee koosseisu kuuluva silla või truubi ehitamine avalikult kasutataval veekogul või avalikul veekogul;
 

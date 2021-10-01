@@ -16,6 +16,8 @@
 
 (4) Riiklikku keskkonnaseirejaamade nimistusse kuuluva põhjaveeseire salvkaevu, puurkaevu ja puuraugu hooldusala on viis meetrit, kui seda salvkaevu, puurkaevu või puurauku kasutatakse ainult seire eesmärgil.
 
+(4¹) Veeloaga nõutava põhjavee omaseire puurkaevu ja puuraugu hooldusala on viis meetrit, kui seda puurkaevu või puurauku kasutatakse ainult seire eesmärgil ja sealt ei kavandata veevõttu muuks otstarbeks.
+
 (5) Hooldusalal on põhjavee saastumise vältimiseks keelatud tegevus, mis võib ohustada põhjaveekihi vee omadusi, sealhulgas:
 
 - 1) väetise ja taimekaitsevahendi hoidmine ja kasutamine;

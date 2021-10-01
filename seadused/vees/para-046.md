@@ -7,3 +7,5 @@
 (3) Meetmeprogrammi koostamist korraldab Keskkonnaministeerium, arvestades käesoleva seaduse §-des 48 ja 49 sätestatut.
 
 (4) Meetmeprogrammi sisu nõuded kehtestab valdkonna eest vastutav minister määrusega.
+
+(5) Meetmeprogrammi kehtestab valdkonna eest vastutav minister käskkirjaga.

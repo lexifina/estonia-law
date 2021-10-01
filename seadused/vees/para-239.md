@@ -8,7 +8,7 @@
 
 - 2) katselaboreid metoodiliselt juhendama;
 
-- 3) hindama katselaborite kasutatud analüüsimeetodite vastavust käesoleva seaduse § 236 lõike 7 alusel kehtestatud analüüsi referentmeetoditele;
+- 3) hindama katselaborite kasutatud analüüsimeetodite vastavust käesoleva seaduse § 236 lõike 7 alusel kehtestatud analüüsi referentsmeetoditele;
 
 - 4) korraldama katselaborite võrdluskatseid ja hindama nende tulemusi;
 

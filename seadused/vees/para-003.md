@@ -1,16 +1,16 @@
 # § 3. Veekogu
 
-(1) Veekogu on püsiv või ajutine voolava, aeglaselt liikuva või seisva veega täidetud süvend, nagu jõgi, oja, paisjärv, allikas, peakraav, kanal, järv või meri. Veekogu on ka maaparandussüsteemi eesvool maaparandusseaduse tähenduses.
+(1) Veekogu on püsiv või ajutine voolava, aeglaselt liikuva või seisva veega täidetud süvend, nagu jõgi, oja, peakraav, sealhulgas nendel asuv paisjärv, kanal, paadikanal, allikas, järv, sealhulgas tehisjärv, või meri.
 
-(2) Veekoguks peetakse kanalit, mille kaudu juhitakse vett joogiveehaardesse või mille valgala pindala on kümme ruutkilomeetrit ja rohkem.
+(2) [Kehtetu]
 
-(3) Veekoguks peetakse ka tehisjärve veepeegli pindalaga üks hektar ja rohkem.
+(3) [Kehtetu]
 
-(4) Käesoleva seaduse tähenduses ei peeta veekoguks:
+(4) Veekoguks ei peeta:
 
 - 1) reoveepuhasti biotiiki;
 
-- 2) veejuhet ja kraavi, mille kaudu heit-, sademe- ning kaevandusvett juhitakse veekogusse;
+- 2) veejuhet ja kraavi, mis on rajatud heit-, sademe-, kaevandus- ja karjäärivee ning turbatootmisala vee juhtimiseks veekogusse, ning kuivenduskraavi, mille kaudu juhitakse vett maaparandussüsteemi eesvoolu;
 
 - 3) märgalapuhastit;
 
@@ -18,6 +18,8 @@
 
 - 5) sademevee kogumise süsteemi;
 
-- 6) maavara või maa-ainese kaevandamise tõttu tekkinud tehisveekogu veepeegli pindalaga alla ühe hektari;
+- 6) kaevandus- ja karjäärivee ning turbatootmisala vee settebasseini;
 
-- 7) muid inimese kindlal eesmärgil rajatud püsivalt või ajutiselt veega täidetud eelnimetatud rajatistega sarnaseid ehitisi, nagu paadikanal.
+- 7) väljavooluta tehisjärve veepeegli pindalaga alla ühe hektari;
+
+- 8) muid kindlal eesmärgil rajatud püsivalt või ajutiselt veega täidetud ehitisi.
