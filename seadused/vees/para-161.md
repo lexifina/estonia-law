@@ -4,7 +4,9 @@
 
 (2) Väljaspool nitraaditundlikku ala on maisile, kõrrelistele heintaimedele ja kõrrelisterohkele rohumaale, milles on liblikõielisi kuni 25 protsenti, lubatud anda käesoleva paragrahvi lõike 11 alusel kehtestatud lämmastikukogused sõnnikulämmastikuga. Sõnnik tuleb laotada enne 15. augustit ja mitmes jaos. Erandit ei kohaldata turvasmuldadele.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud juhul peab põllumajandustootja pidama põllupõhist arvestust lämmastiku ja fosfori mulda viimise ja mullast väljaviimise kohta.
+(3) [Kehtetu]
+
+(3¹) Käesoleva paragrahvi lõikes 2 nimetatud juhul peab põllumajandustootja pidama põllupõhist arvestust lämmastiku ja fosfori mulda viimise ja mullast väljaviimise kohta.
 
 (4) Lämmastiku ja fosfori mulda viimise ja mullast väljaviimise üle arvestuse pidamise nõuded ja korra kehtestab valdkonna eest vastutav minister määrusega.
 

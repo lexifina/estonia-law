@@ -8,6 +8,6 @@
 
 (4) Tahe- ja sügavallapanusõnniku ladustamine auna on keelatud 1. novembrist kuni 31. detsembrini.
 
-(5) Sõnnikuaun peab paiknema tasasel maal, vähemalt 50 meetri kaugusel veekogust, kaevust ja karstilehtrist. Sõnnikuauna ei tohi rajada maaparandussüsteemi drenaažitoru kohale, kaitsmata põhjaveega, liigniiskele ega üleujutatavale alale.
+(5) Sõnnikuaun peab paiknema tasasel maal, vähemalt 50 meetri kaugusel veekogust, kaevust ning karstivormist ja karstijärvikust. Sõnnikuauna ei tohi rajada maaparandussüsteemi drenaažitoru kohale, kaitsmata põhjaveega, liigniiskele ega üleujutatavale alale.
 
 (6) Käesoleva paragrahvi lõikes 3 nimetatud teatise andmekoosseisu ja teatise esitamise korra kehtestab valdkonna eest vastutav minister määrusega.

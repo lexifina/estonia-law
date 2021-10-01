@@ -22,8 +22,10 @@
 
 (6) Merestrateegia sisu ja koostamise nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(7) Mereala hindamise, mereala hea keskkonnaseisundi määratluse ja selle saavutamise keskkonnaalased sihid ning nendega seotud indikaatorid kehtestab valdkonna eest vastutav minister määrusega.
+(7) Mereala hindamise, mereala hea keskkonnaseisundi määratluse ning nendega seotud indikaatorid kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Seireprogrammi mereala keskkonnaseisundi pidevaks hindamiseks kehtestab valdkonna eest vastutav minister käskkirjaga.
 
 (9) Hea keskkonnaseisundi saavutamiseks või säilitamiseks koostatud mereala meetmekava kehtestab valdkonna eest vastutav minister käskkirjaga.
+
+(10) Mereala keskkonnaalased sihid ja nendega seotud indikaatorid kehtestab valdkonna eest vastutav minister käskkirjaga.

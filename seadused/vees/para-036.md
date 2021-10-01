@@ -2,7 +2,7 @@
 
 (1) Kaitset vajav ala on:
 
-- 1) nitraaditundlik ala, sealhulgas kaitsmata põhjaveega pae- ja karstialad pinnakatte paksusega kuni kaks meetrit ning kaitset vajavad olulised allikad ja karstilehtrid (edaspidi olulised allikad ja karstilehtrid);
+- 1) nitraaditundlik ala, sealhulgas kaitsmata põhjaveega pae- ja karstiala pinnakatte paksusega kuni kaks meetrit, ning kaitset vajavad olulised allika- ja karstialad (edaspidi olulised allika- ja karstialad);
 
 - 2) majanduslikult oluliste vees kasvatatavate liikide kaitseks määratud ala;
 

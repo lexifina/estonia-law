@@ -6,9 +6,9 @@
 
 - 1) Läänemerel, Peipsi, Lämmi- ja Pihkva järvel ning Võrtsjärvel – 20 meetrit;
 
-- 2) teistel järvedel, jõgedel, ojadel, allikatel, kanalitel, peakraavidel ja maaparandussüsteemide avatud eesvooludel – kümme meetrit, välja arvatud käesoleva lõike punktis 3 nimetatud juhtudel;
+- 2) teistel järvedel, jõgedel, ojadel, allikatel, kanalitel, peakraavidel ja maaparandussüsteemide avatud eesvooludena kasutatavatel vooluveekogudel – kümme meetrit, välja arvatud käesoleva lõike punktis 3 nimetatud juhtudel;
 
-- 3) peakraavidel ja maaparandussüsteemide avatud eesvooludel valgalaga alla kümne ruutkilomeetri – üks meeter.
+- 3) peakraavidel ja maaparandussüsteemide avatud eesvooludena kasutatavatel kraavidel valgalaga alla kümne ruutkilomeetri – üks meeter.
 
 (3) Veekaitsevööndi ulatuse arvestamise lähtejoon on ruumiandmete seaduse kohaselt Eesti topograafia andmekogu põhikaardile kantud veekogu veepiir.
 

@@ -4,7 +4,7 @@
 
 (2) Kanalisatsiooniehitise kuja peab sõltuvalt reoveepuhasti projekteeritud koormusest, reovee puhastamise ja reoveesette töötlemise viisist ning reoveepumplasse juhitava reovee vooluhulgast olema vähemalt viis meetrit, kuid mitte üle 500 meetri.
 
-(3) Omapuhastiks oleva imbsüsteemi ja joogiveesalvkaevu vaheline kaugus sõltub lisaks käesoleva paragrahvi lõikes 2 sätestatule ka pinnasest ja selle omadustest ning maapinna kaldest.
+(3) Omapuhastiks oleva imbsüsteemi ja joogivee otstarbeks mittekasutatava salvkaevu vaheline kaugus sõltub lisaks käesoleva paragrahvi lõikes 2 sätestatule ka pinnasest ja selle omadustest ning maapinna kaldest.
 
 (4) Kanalisatsiooniehitise kuja ulatust arvestatakse kanalisatsiooniehitise hoone välisseinast või rajatise või seadme välispiirjoonest. Kuja ulatuse määramisel ei arvestata kanalisatsiooniehitise torustikku.
 

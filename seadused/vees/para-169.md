@@ -22,12 +22,14 @@
 
 (5) Muu veekogu kui mere ääres peab piki veekogu kallast olema igale loomühikule tagatud vähemalt viis meetrit kaldariba.
 
-(6) Kui karja suurus on kümme loomühikut või enam, on karjatamist kavandav isik kohustatud üks kord vegetatsiooniperioodi jooksul teavitama Keskkonnaametit kavandatavast tegevusest, esitades Keskkonnaametile teatise infosüsteemi kaudu vähemalt 14 päeva enne karjatamise alustamist.
+(5¹) Käesoleva paragrahvi lõigetes 3–5 sätestatud nõudeid kohaldatakse hoiualal või muul kaitstaval loodusobjektil, kui kaitsekorralduskavaga või kaitse-eeskirjaga ei ole määratud teisiti.
 
-(7) Kui Keskkonnaamet ei teata teatise esitajale 14 päeva jooksul pärast teatise saamist vajadusest teatises esitatud andmeid muuta või kontrollida, võib alustada karjatamist veekaitsevööndis.
+(6) [Kehtetu]
 
-(8) Kui karjatamise käigus ilmneb, et käesoleva paragrahvi lõigetes 1–6 ning käesoleva seaduse §-s 170 sätestatud karjatamise nõuded ei ole täidetud, võib Keskkonnaamet seada karjatamisele lisatingimusi või karjatamise ära keelata.
+(7) [Kehtetu]
 
-(9) Isik, kes karjatab loomi alla kümne loomühiku, peab täitma käesoleva paragrahvi lõigetes 1–5 ja käesoleva seaduse §-s 170 sätestatud nõudeid ning talle võib kohaldada käesoleva paragrahvi lõiget 8.
+(8) [Kehtetu]
 
-(10) Käesoleva paragrahvi lõikes 6 nimetatud teatise andmekoosseisu ja teatise esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(9) [Kehtetu]
+
+(10) [Kehtetu]

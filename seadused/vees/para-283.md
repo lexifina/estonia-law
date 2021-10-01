@@ -6,4 +6,4 @@
 
 (3) Tarbijakaitse ja Tehnilise Järelevalve Amet kontrollib ehitise vastavust kehtestatud nõuetele ja teeb vajaduse korral hoonestusloa taotlejale ettekirjutuse ehitisega seotud puuduste kõrvaldamiseks.
 
-(4) Tarbijakaitse ja Tehnilise Järelevalve Amet keeldub hoonestusloa andmisest käesoleva seaduse §-s 221 sätestatud alustel ja juhul, kui hoonestusloa taotleja ei vii ehitist kehtestatud nõuetega kooskõlla ettekirjutuses määratud tähtpäevaks. Hoonestusloa andmisest keeldumise korral rakendatakse ehitise suhtes ehitusseadustiku § 131 lõike 3 punktis 1 sätestatut.
+(4) Tarbijakaitse ja Tehnilise Järelevalve Amet keeldub hoonestusloa andmisest käesoleva seaduse §-s 221 sätestatud alustel ja juhul, kui hoonestusloa taotleja ei vii ehitist kehtestatud nõuetega kooskõlla ettekirjutuses määratud tähtpäevaks. Hoonestusloa andmisest keeldumise korral rakendatakse ehitise suhtes ehitusseadustiku § 132 lõike 3 punktis 1 sätestatut.
