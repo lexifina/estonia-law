@@ -1,6 +1,10 @@
 # § 103. Elektroonilise töötlemise erandid
 
-(1) Möödapääsmatu vajaduse korral võib piiratud tasemel salastatud teabe operatiivseks edastamiseks või vastuvõtmiseks töödelda teavet avalikus ruumis, kui kasutatakse avalikus ruumis töötlemiseks ette nähtud akrediteeritud süsteemi.
+(1) Piiratud tasemel salastatud teavet võib töödelda avalikus ruumis:
+
+- 1) möödapääsmatu vajaduse korral teabe operatiivseks edastamiseks või vastuvõtmiseks, kui kasutatakse avalikus ruumis töötlemiseks ette nähtud akrediteeritud süsteemi;
+
+- 2) muu vajaduse korral teabe edastamiseks või vastuvõtmiseks üksnes juhul, kui kasutatakse avalikus ruumis töötlemiseks ette nähtud akrediteeritud süsteemi osaks olevat mobiiltelefoni.
 
 (2) Kui konfidentsiaalsel või kõrgemal tasemel salastatud riigisaladuse või konfidentsiaalsel või salajasel tasemel salastatud välisteabe operatiivne edastamine on vajalik riigi julgeolekut, põhiseaduslikku korda või isikute elu, tervist või vara ähvardava vahetu ohu ennetamiseks või tõrjumiseks, võib seda edastada ja vastu võtta, kui kasutatakse vähemalt piiratud tasemel salastatud teabe töötlemiseks akrediteeritud süsteemi. Teabe edastaja ja vastuvõtja peavad iga kord sellest viivitamata teavitama oma töötleva üksuse riigisaladuse kaitset korraldavat isikut.
 
