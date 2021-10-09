@@ -8,9 +8,9 @@
 
 (3¹) Loa piiratud tasemel salastatud teabe elektrooniliseks töötlemiseks avalikus ruumis annab Välisluureamet töötlussüsteemi akrediteerimise käigus.
 
-(4) Töötlusseadme, milles töötlemiseks lubatud kõrgeim teabe salastatuse tase on piiratud, võib viia väljapoole sisemist turvakeskkonda, kui:
+(4) Töötlusseadmele, milles töötlemiseks lubatud kõrgeim teabe salastatuse tase on piiratud, ei kohaldata 5. peatüki 7. jagu ning selle võib viia väljapoole sisemist turvakeskkonda, kui:
 
-- 1) salastatud teave on krüpteeritud nõuetele vastavate krüptovahenditega;
+- 1) salastatud teave on krüpteeritud nõuetele vastavate krüptomaterjalidega või kaitstud volitamata juurdepääsu eest muu Välisluureameti lubatud meetodiga;
 
 - 2) töötlusseadmel ei ole märgistust, mis viitaks töödeldava salastatud teabe salastatuse tasemele.
 
