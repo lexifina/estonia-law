@@ -4,7 +4,7 @@
 
 - 1) maareformi seaduse alusel;
 
-- 2) kui omandaja on Eesti riik, Eesti kohaliku omavalitsuse üksus või muu Eestis loodud avalik-õiguslik juriidiline isik;
+- 2) kui omandaja on Eesti riik, Eesti kohaliku omavalitsuse üksus, muu Eestis loodud avalik-õiguslik juriidiline isik või maapiirkonna ettevõtluse toetamiseks asutatud riigi sihtasutus;
 
 - 3) kui kaasomanik omandab kinnisasja mõttelise osa teiselt kaasomanikult;
 
