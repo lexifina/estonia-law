@@ -14,9 +14,9 @@ Euroopa Parlamendi liikmeks ei või olla:
 
 - 6) tegevväelane;
 
-- 7) vallavanem või linnapea;
+- 7) vallavanem või linnapea, valla- või linnavalitsuse liige;
 
-- 8) valla- või linnavolikogu liige;
+- 8) [Kehtetu]
 
 - 9) Euroopa Ühenduste Komisjoni liige;
 

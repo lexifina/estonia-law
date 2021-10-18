@@ -4,9 +4,9 @@
 
 (2) Volikogu liige juhindub seadusest, valla või linna õigusaktidest ning valla- või linnaelanike vajadustest ja huvidest.
 
-(3) Volikogul on õigus maksta oma liikmetele tasu volikogu tööst osavõtu eest ja hüvitust volikogu ülesannete täitmisel tehtud kulutuste eest esitatud dokumentide alusel volikogu kehtestatud määras ja korras. Kui volikogu liige on oma volituste ajal Riigikogu liige, ei maksta talle volikogu tööst osavõtu eest tasu.
+(3) Volikogul on õigus maksta oma liikmetele tasu volikogu tööst osavõtu eest ja hüvitust volikogu ülesannete täitmisel tehtud kulutuste eest esitatud dokumentide alusel volikogu kehtestatud määras ja korras. Kui volikogu liige on oma volituste ajal Euroopa Parlamendi või Riigikogu liige, ei maksta talle volikogu tööst osavõtu eest tasu.
 
-(4) Volikogu esimehe või ühe volikogu aseesimehe ametikoht võib volikogu otsusel olla palgaline. Volikogu palgalisele esimehele või palgalisele aseesimehele ei või maksta sellist lisatasu, hüvitist või toetust ega tema suhtes rakendada selliseid soodustusi, mida volikogu ei ole otsustanud. Kui volikogu esimees või aseesimees on oma volituste ajal Riigikogu liige, ei maksta talle volikogu esimehe või aseesimehe ülesannete täitmise eest töötasu.
+(4) Volikogu esimehe või ühe volikogu aseesimehe ametikoht võib volikogu otsusel olla palgaline. Volikogu palgalisele esimehele või palgalisele aseesimehele ei või maksta sellist lisatasu, hüvitist või toetust ega tema suhtes rakendada selliseid soodustusi, mida volikogu ei ole otsustanud. Kui volikogu esimees või aseesimees on oma volituste ajal Euroopa Parlamendi või Riigikogu liige, ei maksta talle volikogu esimehe või aseesimehe ülesannete täitmise eest töötasu.
 
 (4¹) Volikogu palgalise esimehe või palgalise aseesimehe põhipuhkuse kestus on 35 kalendripäeva ning neile kohaldatakse töölepingu seaduse §-des 54 ja 59–71 sätestatud puhkuseregulatsiooni.
 
