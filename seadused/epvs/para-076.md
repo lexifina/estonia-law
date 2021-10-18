@@ -14,6 +14,6 @@
 
 - 6) kui ta kordushääletamise tulemusel ei osutu valituks Vabariigi Valimiskomisjoni käesoleva seaduse § 72 lõikes 2 märgitud otsuse jõustumisel.
 
-(2) Euroopa Parlamendi liikme asumisest käesoleva seaduse § 75 punktis 2, 4, 5, 6, 7 või 8 loetletud ametisse või käesoleva paragrahvi lõike 1 punktides 3–6 nimetatud asjaoludest või nende teatavakssaamisest teavitab Vabariigi Valimiskomisjon viivitamata Euroopa Parlamenti. Euroopa Parlamendi liikme tagasiastumisel esitab liige avalduse Euroopa Parlamendi esimehele.
+(2) Euroopa Parlamendi liikme asumisest käesoleva seaduse § 75 punktis 2, 4, 5, 6 või 7 loetletud ametisse või käesoleva paragrahvi lõike 1 punktides 3–6 nimetatud asjaoludest või nende teatavakssaamisest teavitab Vabariigi Valimiskomisjon viivitamata Euroopa Parlamenti. Euroopa Parlamendi liikme tagasiastumisel esitab liige avalduse Euroopa Parlamendi esimehele.
 
 (3) Euroopa Parlamendi liikme volituste ennetähtaegsel lõppemisel asub tema asemele asendusliige. Liikme asendamine vormistatakse Vabariigi Valimiskomisjoni otsusega, mis edastatakse Euroopa Parlamendile.
