@@ -200,6 +200,10 @@
 
     - 1. jaotis Ehitusseaduse alusel tehtavad toimingud
 
+  - 10. jagu Riigi Infosüsteemi Ameti toimingud
+
+    - 1. jaotis E-identimise ja e-tehingute usaldusteenuste seaduse alusel tehtavad toimingud
+
 - 9. peatükk Maaeluministeeriumi valitsemisala toimingud
 
   - 1. jagu Valdkonna eest vastutava ministri toimingud

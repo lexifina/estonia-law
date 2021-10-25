@@ -30,6 +30,8 @@
 
 - 9) karjääridiplomaadile ja põhjendatud vajaduse korral karjääridiplomaadi kandidaadile;
 
+- 9¹) Välisministeeriumi mittediplomaatilisel ametikohal töötavale ametnikule ja Välisministeeriumi töötajale, kui selleks on põhjendatud vajadus;
+
 - 10) Eesti Panga presidendile;
 
 - 11) kaitseväe juhatajale;

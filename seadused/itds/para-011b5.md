@@ -2,7 +2,11 @@
 
 (1) Kui Eestis viibiva isiku terviseseisund püsivalt ei võimalda tal dokumendi väljaandmise taotluse esitamiseks isiklikult Politsei- ja Piirivalveametisse pöörduda ja isiklik pöördumine on nõutav, võib Politsei- ja Piirivalveamet võtta taotluse vastu, taotleja isiku tuvastada või kontrollida taotleja isikusamasust ja võtta temalt biomeetrilised andmed tema elukohas või viibimiskohas Eestis.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud taotlejalt võib tema elukohas või viibimiskohas Eestis dokumendi taotluse vastu võtta juhul, kui dokumendi taotlus on põhjendatud, isiku reisi eesmärk on ravi saamine ja dokumendi olemasolu on välisriiki reisimiseks vajalik.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud toiminguid võib Politsei- ja Piirivalveamet reisidokumendi taotlemisel teha järgmistel juhtudel:
+
+- 1) reisidokumendi taotlus esitatakse koos isikutunnistuse või elamisloakaardi taotlusega;
+
+- 2) reisidokumendi taotlus on põhjendatud, isiku reisi eesmärk on ravi saamine ja dokumendi olemasolu on välisriiki reisimiseks vajalik.
 
 (3) Isikult tema elukohas või viibimiskohas taotluse vastuvõtmiseks esitab taotleja või tema seaduslik esindaja Politsei- ja Piirivalveametile kirjaliku sooviavalduse ja lisab sellele käesoleva paragrahvi lõigetes 1 ja 2 nimetatud asjaolusid tõendavad dokumendid.
 
@@ -12,7 +16,7 @@
 
 (6) Isikult tema kinnipidamiskohas Eestis dokumendi taotluse vastuvõtmiseks esitab vangla direktor kinnituse, mis tõendab vanglas kinni peetava isiku vajadust ületada riigipiiri.
 
-(7) Valdkonna eest vastutav minister kehtestab määrusega vanuse alampiiri, millest nooremat isikut ei daktüloskopeerita reisidokumendi, kolmanda riigi kodaniku elamisloa või elamisõiguse taotluse esitamisel ning elamisloakaardi taotlemisel ja millest noorema isiku suhtes ei kohaldata biomeetriliste andmetega dokumendi taotlemisel isikliku ilmumise nõuet.
+(7) Valdkonna eest vastutav minister kehtestab määrusega vanuse alampiiri, millest nooremat isikut ei daktüloskopeerita isikutunnistuse, reisidokumendi, kolmanda riigi kodaniku elamisloa või elamisõiguse taotluse esitamisel ning elamisloakaardi taotlemisel ja millest noorema isiku suhtes ei kohaldata biomeetriliste andmetega dokumendi taotlemisel isikliku ilmumise nõuet.
 
 (7¹) [Kehtetu]
 
