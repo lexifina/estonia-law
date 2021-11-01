@@ -2,7 +2,7 @@
 
 (1) Riiklikku järelevalvet (edaspidi järelevalve) käesolevast seadusest tulenevate nõuete täitmise üle teostavad Keskkonnaamet ja kohaliku omavalitsuse üksus või asutus.
 
-(2) Järelevalve teostamisel käesoleva seaduse §-s 27 sätestatud nõuete täitmise üle arvestatakse Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 765/2008 sätestatud erisusi.
+(2) Järelevalve teostamisel käesoleva seaduse §-s 27 sätestatud nõuete täitmise üle arvestatakse Euroopa Parlamendi ja nõukogu määruses (EL) 2019/1020 sätestatud erisusi.
 
 (2¹) Järelevalvet käesoleva seaduse §-s 29¹ sätestatud nõuete järgimise üle teostab kohaliku omavalitsuse üksus või asutus.
 

@@ -16,4 +16,4 @@
 
 (4) Levitaja tagab, et sel ajal, kui toode on tema vastutusel, ei ohusta selle ladustamise või transpordi tingimused toote nõuetele vastavust.
 
-(5) Levitaja, kes arvab või kellel on põhjust uskuda, et toode, mille ta on turul kättesaadavaks teinud, ei vasta asjaomastele EL ühtlustamise õigusaktidest tulenevatele nõuetele, tagab, et toote vastavusse viimiseks rakendatakse parandusmeetmeid, vajaduse korral kõrvaldatakse toode turult või nõutakse see tarbijatelt tagasi.
+(5) Levitaja, kes arvab või kellel on põhjust uskuda, et toode, mille ta on turul kättesaadavaks teinud, ei vasta asjaomastele EL ühtlustamise õigusaktidest tulenevatele nõuetele, tagab, et toote vastavusse viimiseks rakendatakse parandusmeetmeid, vajaduse korral kõrvaldatakse toode turult või nõutakse see lõppkasutajatelt tagasi.

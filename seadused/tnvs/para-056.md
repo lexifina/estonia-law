@@ -14,7 +14,7 @@
 
 - 5) nõuda ohtliku toote viivitamatut turult kõrvaldamist ja korraldada kõrvaldamine;
 
-- 6) nõuda koos ettevõtjatega ohtliku toote tagasinõudmist tarbijatelt ja vajaduse korral selle hävitamist ning koordineerida ja korraldada nimetatud tegevusi. Toote tarbijalt tagasinõudmist tuleb rakendada juhul, kui muudest meetmetest ei piisa.
+- 6) nõuda koos ettevõtjatega ohtliku toote tagasinõudmist lõppkasutajatelt ja vajaduse korral selle hävitamist ning koordineerida ja korraldada nimetatud tegevusi. Toote lõppkasutajalt tagasinõudmist tuleb rakendada juhul, kui muudest meetmetest ei piisa.
 
 (3) Turujärelevalveasutusel on õigus rakendada käesoleva paragrahvi lõikes 2 sätestatud meetmeid ka juhul, kui toode vastab käesoleva seaduse §-s 6 sätestatule, kuid turujärelevalveasutusel on tõendeid, et toode on ohtlik.
 
@@ -25,3 +25,7 @@
 (6) Turujärelevalveasutus järgib turujärelevalve meetme rakendamisel EL ühtlustamise õigusaktist tulenevaid asjakohaseid protseduurireegleid.
 
 (7) Turujärelevalveasutusel on õigus võtta ettevõtjalt turule lastud toote näidis tasuta selle ohutuse või nõuetele vastavuse kontrollimiseks, vajaduse korral tellida toote ohutuse või nõuetele vastavuse kindlakstegemiseks ekspertiis. Ekspertiisi kulud kannab turujärelevalveasutus. Kui tuvastatakse, et toode ei ole ohutu või ei vasta nõuetele, hüvitab ettevõtja ekspertiisi dokumentaalselt tõendatud kulud.
+
+(8) Turujärelevalveasutusel on õigus kirjaliku või elektroonilise päringuga nõuda elektroonilise side ettevõtjalt elektroonilise side seaduse § 111¹ lõike 3 punktis 3 nimetatud andmeid veebilehe omaniku kindlakstegemiseks, kui see on vajalik ohu tõrjumiseks või korrarikkumise kõrvaldamiseks.
+
+(9) Turujärelevalveasutusel on õigus teha kontrolltehinguid käesoleva seaduse §-s 56¹ sätestatud korras ning nõuda veebiliidesele juurdepääsu piiramist, teabe kõrvaldamist või hoiatuse lisamist käesoleva seaduse §-s 56² sätestatud korras.

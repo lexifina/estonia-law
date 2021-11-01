@@ -16,8 +16,8 @@
 
 (3) Importija tagab, et sel ajal, kui toode on tema vastutusel, ei ohusta selle ladustamise või transpordi tingimused toote nõuetele vastavust.
 
-(4) Kui seda peetakse sobivaks, arvestades toote põhjustatud riske, teeb importija tarbijate tervise ja ohutuse kaitsmiseks turustatavate toodetega pisteliselt katseid, uurib kaebusi, nõuetele mittevastavaid tooteid ja toodete tagasinõudmisi ning vajaduse korral registreerib need ja teavitab levitajaid sellisest jälgimisest.
+(4) Kui seda peetakse sobivaks, arvestades toote põhjustatud riske, teeb importija lõppkasutajate tervise ja ohutuse kaitsmiseks turustatavate toodetega pisteliselt katseid, uurib kaebusi, nõuetele mittevastavaid tooteid ja toodete tagasinõudmisi ning vajaduse korral registreerib need ja teavitab levitajaid sellisest jälgimisest.
 
-(5) Importija hoiab käesoleva seaduse § 14 lõikes 3 sätestatud aja jooksul turujärelevalveasutuse jaoks kättesaadavana EÜ vastavusdeklaratsiooni koopiat ning tagab, et tehniline dokumentatsioon on turujärelevalveasutusele nõudmise korral kättesaadav.
+(5) Importija hoiab käesoleva seaduse § 14 lõikes 3 sätestatud aja jooksul turujärelevalveasutuse jaoks kättesaadavana EL vastavusdeklaratsiooni koopiat ning tagab, et tehniline dokumentatsioon on turujärelevalveasutusele nõudmise korral kättesaadav.
 
 (6) Lisaks käesolevas paragrahvis sätestatule kohaldatakse importijale ka käesoleva seaduse § 14 lõigetes 6–8 sätestatud nõudeid.

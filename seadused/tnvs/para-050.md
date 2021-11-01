@@ -6,7 +6,25 @@
 
 (3) Terviseamet teeb riiklikku järelevalvet toodete terviseohutuse nõuete täitmise üle.
 
-(4) Transpordiamet teeb riiklikku järelevalvet nende nõuete täitmise üle, mis on kehtestatud sõidukile ning selle osale, süsteemile, varustusele või eraldi seadmestikule ja veesõidukile, välja arvatud veesõiduk ja sõiduk ning selle osa, süsteem, varustus või eraldi seadmestik, mis on konstrueeritud ja valmistatud kasutamiseks relvajõududes.
+(4) Transpordiamet teeb riiklikku järelevalvet nende nõuete täitmise üle, mis on kehtestatud järgmistele toodetele:
+
+- 1) veesõiduk meresõiduohutuse seaduse tähenduses;
+
+- 2) auto liiklusseaduse tähenduses;
+
+- 3) mootorratas liiklusseaduse tähenduses;
+
+- 4) mopeed liiklusseaduse tähenduses;
+
+- 5) traktor liiklusseaduse tähenduses;
+
+- 6) pisimopeed liiklusseaduse tähenduses;
+
+- 7) vahetatav pukseeritav seadeldis liiklusseaduse tähenduses;
+
+- 8) käesoleva lõike punktides 2 ja 5 nimetatud sõiduki haagis;
+
+- 9) käesoleva lõike punktides 2–8 nimetatud sõiduki osa, süsteem, eraldi seadmestik, tarvik, lisaseade ja varustus.
 
 (5) Tarbijakaitse ja Tehnilise Järelevalve Amet teeb riiklikku järelevalvet järgmistele toodetele kehtestatud nõuete täitmise üle:
 
@@ -34,7 +52,7 @@
 
 - 12) surveseadmed, sealhulgas surveanumad, torustikud, ohutus- ja lisaseadised, ohtliku vedeliku anumad ja aerosooliballoonid;
 
-- 12¹) tarbijale mõeldud tooted;
+- 12¹) tarbijale mõeldud tooted, sealhulgas komisjoni delegeeritud määruse (EL) 2019/945 mehitamata õhusõidukite süsteemide ja mehitamata õhusõidukite süsteemide kolmandate riikide käitajate kohta (ELT L 152, 11.06.2019, lk 1–40) tähenduses avatud kategooria mehitamata õhusõiduki süsteemid;
 
 - 12²) isikukaitsevahendid;
 

@@ -4,7 +4,7 @@
 
 - 1) haldab akrediteerimissüsteemi, akrediteerib ning hindab ja tõendab mõõtjate erialast pädevust;
 
-- 2) korraldab laboritevahelisi võrdluskatseid;
+- 2) [Kehtetu]
 
 - 3) käsitleb erapooletult ja võrdse kohtlemise põhimõttel kõiki erialase pädevuse hindamise ja akrediteerimise taotlusi;
 
@@ -16,4 +16,4 @@
 
 - 7) nõustab valitsusasutusi akrediteerimisega seonduvates küsimustes.
 
-(2) Kui käesoleva seaduse alusel tegevusloa saanud vastavushindamisasutuse kontrollimise tulemusel on vastavushindamisasutus kohustatud rakendama parandusmeetmeid, esitab akrediteerimisasutus pärast meetmete rakendamist kontrolli kokkuvõtlikud tulemused tegevusloa andnud käesoleva seaduse § 30 lõikes 1¹ nimetatud asutusele. Samuti teavitab akrediteerimisasutus viivitamata tegevusloa andnud asutust akrediteeringu kehtivuse peatamisest või kehtetuks tunnistamisest ning vastavushindamisasutuse tegevuse kohta esitatud kaebustest ja nende lahendamiseks rakendatud abinõudest.
+(2) Kui käesoleva seaduse alusel tegevusloa saanud vastavushindamisasutuse hindamise tulemusel on vastavushindamisasutus kohustatud rakendama parandusmeetmeid, esitab akrediteerimisasutus pärast meetmete rakendamist hindamise kokkuvõtlikud tulemused tegevusloa andnud käesoleva seaduse § 30 lõikes 1¹ nimetatud asutusele. Samuti teavitab akrediteerimisasutus viivitamata tegevusloa andnud asutust akrediteeringu kehtivuse peatamisest või kehtetuks tunnistamisest ning vastavushindamisasutuse tegevuse kohta esitatud kaebustest ja nende lahendamiseks rakendatud abinõudest.

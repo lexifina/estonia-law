@@ -12,4 +12,4 @@ Riiklikku järelevalvet biotsiididele ja biotsiidi sisaldavatele toodetele ning 
 
 - 5) Põllumajandus- ja Toiduamet – biotsiidi kasutamisele kehtestatud nõuete täitmise üle loomatervise ning sööda- ja toiduohutuse seisukohast oma valdkonna järelevalve objektidel;
 
-- 6) Maksu- ja Tolliamet – biotsiidide kättesaadavaks tegemisele kehtestatud nõuete täitmist ühenduse turule sisenemisel Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 765/2008 artiklite 27–29 kohaselt.
+- 6) Maksu- ja Tolliamet – biotsiidide kättesaadavaks tegemisele kehtestatud nõuete täitmist ühenduse turule sisenemisel Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1020 turujärelevalve ja toodete vastavuse kohta ning millega muudetakse direktiivi 2004/42/EÜ ja määruseid (EÜ) nr 765/2008 ja (EL) nr 305/2011 (ELT L 169, 25.06.2019, lk 1–44), VII peatükis sätestatu kohaselt.
