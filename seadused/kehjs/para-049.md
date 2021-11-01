@@ -1,6 +1,6 @@
 # § 49. Tõendaja akrediteerimine
 
-(1) Tõendajat akrediteerib sihtasutus Eesti Akrediteerimiskeskus või rahvusvaheliselt tunnustatud akrediteerimisasutus.
+(1) Tõendajat akrediteerib Eesti riiklik akrediteerimisasutus või rahvusvaheliselt tunnustatud akrediteerimisasutus.
 
 (1¹) Valdkonna eest vastutav minister võib tõendaja akrediteerimise ja tõendajate poolt tehtavate toimingute järelevalve ülesande volitada halduslepinguga täitmiseks käesoleva paragrahvi lõikes 1 nimetatud eraõiguslikule juriidilisele isikule. Halduslepingu sõlmib valdkonna eest vastutav minister halduskoostöö seaduses sätestatud korras.
 
