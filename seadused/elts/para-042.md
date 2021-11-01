@@ -2,7 +2,7 @@
 
 (1) Võrgueeskirjas nähakse ette:
 
-- 1)
+- 1) [Kehtetu]
 
 - 2) varustuskindlusest tulenevad tehnilised nõuded elektripaigaldisele;
 
