@@ -28,7 +28,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 9¹) import – elektrienergia sissevedu väljastpoolt Euroopa Majanduspiirkonda või Šveitsi Konföderatsiooni eesmärgiga müüa või tarbida elektrienergiat Eestis;
 
-- 9²) investeeringutoetus – tootmisseadme või selle osa rajamise või ümberehitamisega seotud kulutuste katmiseks väljastatav rahaline abi;
+- 9²) investeeringutoetus – tootmisseadme või selle osa rajamise või ümberehitamisega seotud kulutuste katmiseks väljastatav rahaline abi, käendus või finantsgarantii;
 
 - 10) jaotamine – elektrienergia edastamine jaotusvõrgu kaudu;
 

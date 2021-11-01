@@ -49,3 +49,5 @@
 - 3) käesoleva paragrahvi lõikes 5 sätestatud elektrienergia koguse saavutamise prognoos jooksva kalendriaasta kohta, võttes aluseks eelmistel kuudel tuuleenergiast tegelikult toodetud elektrienergia koguse;
 
 - 4) käesoleva paragrahvi lõikes 3 nimetatud andmete loetelu ja nende esitamise kord.
+
+(8) Kui käesoleva seaduse § 59⁴ lõike 5, § 59⁵ lõike 1 või § 59⁶ lõike 1 alusel välja kuulutatud vähempakkumise võitnud tootja võõrandab oma vähempakkumises kasutatud tootmisseadme pärast § 59⁴ lõikes 11, § 59⁵ lõikes 5 või § 59⁶ lõikes 8 nimetatud korralduse vastuvõtmist, läheb toetuse saamise õigus üle tootmisseadme uuele elektrienergia tootjast omanikule. Tootmisseadme uus omanik teavitab vähempakkumise läbiviijat tootmisseadme omandamisest 14 päeva jooksul pärast tootmisseadme omandamist.
