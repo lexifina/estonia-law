@@ -2,9 +2,9 @@
 
 (1) Tootja tagab toote turule laskmisel, et see on projekteeritud ja toodetud kooskõlas asjaomases õigusaktis sätestatud nõuetega.
 
-(2) Enne toote turule laskmist koostab tootja toote kohta nõutud tehnilise dokumentatsiooni ja teeb või laseb teha asjakohase vastavushindamise. Kui vastavushindamisega on tõendatud toote vastavus nõuetele, koostab tootja käesoleva seaduse §-s 19 sätestatud EÜ vastavusdeklaratsiooni ning kinnitab tootele vastavusmärgise.
+(2) Enne toote turule laskmist koostab tootja toote kohta nõutud tehnilise dokumentatsiooni ja teeb või laseb teha asjakohase vastavushindamise. Kui vastavushindamisega on tõendatud toote vastavus nõuetele, koostab tootja käesoleva seaduse §-s 19 sätestatud EL vastavusdeklaratsiooni ning kinnitab tootele vastavusmärgise.
 
-(3) Tootja säilitab tehnilist dokumentatsiooni ja EÜ vastavusdeklaratsiooni vähemalt kümme aastat pärast toote turule laskmist, kui õigusaktis ei ole sätestatud teisiti.
+(3) Tootja säilitab tehnilist dokumentatsiooni ja EL vastavusdeklaratsiooni vähemalt kümme aastat pärast toote turule laskmist, kui õigusaktis ei ole sätestatud teisiti.
 
 (4) Tootja tagab menetlused seeriatoodangu nõuetele vastavuse säilimiseks. Arvesse võetakse muudatusi toote disainis või omadustes ja muudatusi harmoneeritud standardites või tehnilistes spetsifikatsioonides, mille põhjal toote vastavust kinnitatakse.
 
@@ -14,4 +14,4 @@
 
 (7) Tootja tagab, et tootega on kaasas juhised ja ohutusteave, mis on potentsiaalsele lõppkasutajale arusaadavas Euroopa Majanduspiirkonna lepinguriigi ametlikus keeles. Tarbijale turul kättesaadavaks tehtava tootega on kaasas vähemalt eestikeelsed juhised ja ohutusteave.
 
-(8) Kui tootja arvab või tal on põhjust uskuda, et toode, mille ta on turule lasknud, ei vasta EL ühtlustamise õigusaktides sätestatud nõuetele, rakendab ta viivitamata vajalikud abinõud toote vastavusse viimiseks, toote tarbijalt tagasinõudmiseks või turult kõrvaldamiseks.
+(8) Kui tootja arvab või tal on põhjust uskuda, et toode, mille ta on turule lasknud, ei vasta EL ühtlustamise õigusaktides sätestatud nõuetele, rakendab ta viivitamata vajalikud abinõud toote vastavusse viimiseks, toote lõppkasutajalt tagasinõudmiseks või turult kõrvaldamiseks.

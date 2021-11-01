@@ -4,7 +4,7 @@
 
 (2) Volitus võimaldab volitatud esindajal teha vähemalt järgmist:
 
-- 1) hoida EÜ vastavusdeklaratsiooni ja tehnilise dokumentatsiooni järelevalveasutusele kättesaadavana käesoleva seaduse § 14 lõikes 3 sätestatud aja jooksul;
+- 1) hoida EL vastavusdeklaratsiooni ja tehnilise dokumentatsiooni järelevalveasutusele kättesaadavana käesoleva seaduse § 14 lõikes 3 sätestatud aja jooksul;
 
 - 2) esitada turujärelevalveasutuse nõudmisel talle toote vastavust tõendav kogu teave ja dokumentatsioon;
 

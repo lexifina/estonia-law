@@ -1,6 +1,6 @@
 # § 3. Toode
 
-(1) Toode käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 765/2008, millega sätestatakse akrediteerimise ja turujärelevalve nõuded seoses toodete turustamisega ja tunnistatakse kehtetuks määrus (EMÜ) nr 339/93 (ELT L 218, 13.8.2008, lk 30–47) (edaspidi määrus (EÜ) nr 765/2008), artikli 15 punktis 4 määratletud asi, millele kohaldub EL ühtlustamise õigusakt.
+(1) Toode käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1020 turujärelevalve ja toodete vastavuse kohta ning millega muudetakse direktiivi 2004/42/EÜ ja määruseid (EÜ) nr 765/2008 ja (EL) nr 305/2011 (ELT L 169, 25.06.2019, lk 1–44), kohaldamisalasse jääv toode.
 
 (2) Käesoleva seaduse tähenduses on toode muu hulgas ka vallasasi, mis on mõeldud tarbijale või mida tarbija võib eeldatavalt mõistlikul viisil kasutada ka juhul, kui see ei ole tarbijale ette nähtud, samuti teenuse osutamise korral tarbijale kättesaadavaks tehtud toode, mida tasu eest või tasuta pakutakse või tehakse kättesaadavaks majandus- või kutsetegevuse käigus, sõltumata sellest, kas toode on uus, kasutatud või parendatud.
 

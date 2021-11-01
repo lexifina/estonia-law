@@ -2,7 +2,7 @@
 
 (1) Toote ohutust tuleb eeldada, kui toode vastab:
 
-- 1) sellele kohalduva EL ühtlustamise õigusakti nõuetele sellest õigusaktist tulenevate nõuete osas või
+- 1) sellele kohalduva EL ühtlustamise õigusakti nõuetele sellest õigusaktist tulenevate nõuete osas ja mõni teine Euroopa Liidu turujärelevalveasutus ei ole pidanud toodet nõuetele mittevastavaks või
 
 - 2) selle Euroopa Majanduspiirkonna lepinguriigi tervisekaitse- ja ohutusnõuetele, kus toode on turule lastud, kui seda valdkonda ei ole reguleeritud toodet või tooteliiki käsitlevate EL ühtlustamise õigusaktidega ning juhul, kui need nõuded on kooskõlas Euroopa Liidu toimimise lepinguga.
 
