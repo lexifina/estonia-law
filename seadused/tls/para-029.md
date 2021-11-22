@@ -10,6 +10,8 @@
 
 (5) Vabariigi Valitsus kehtestab määrusega kindlale ajaühikule vastava töötasu alammäära.
 
+(5¹) Vabariigi Valitsus lähtub töötasu alammäära kehtestamisel tööandjate keskliidu ja ametiühingute keskliidu vahel sõlmitud kollektiivlepingust.
+
 (6) Vabariigi Valitsuse kehtestatud alammäärast madalamat töötasu ei või töötajale maksta.
 
 (7) [Kehtetu]

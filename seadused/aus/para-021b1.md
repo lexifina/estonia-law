@@ -12,4 +12,6 @@
 
 - 4) tööandja juures töötava üle 500 ametiühingu liikme esindamise korral vähemalt 40 tundi töönädalas.
 
+(2¹) Kahe või enama usaldusisiku korral tagab tööandja usaldusisikutele ülesannete täitmiseks aja kahele usaldusisikule ettenähtud ulatuses. Usaldusisikud lepivad kokku aja omavahelise jaotamise.
+
 (3) Ametiühing teatab tööandjale ametiühingu usaldusisiku ülesannete täitmiseks ette nähtud aja andmiseks tööandja juures töötavate ametiühingu liikmete arvu.
