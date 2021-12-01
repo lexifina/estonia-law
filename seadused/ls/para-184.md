@@ -32,7 +32,7 @@
 
 (9) [Kehtetu]
 
-(9¹) Sõidukite riiklike registreerimisandmete vahetamiseks määratud Euroopa Liidu liikmesriigi pädeval asutusel on õigus juurde pääseda sõidukiga seotud andmetele ja sõiduki omaniku, vastutava kasutaja või kasutaja andmetele. Juurdepääsu võimaldamise eesmärgiks on käesoleva seaduse § 200³ lõikes 2 nimetatud liiklusohutusega seotud liiklusnõuete rikkumiste menetlemise ja piiriülese teabevahetuse hõlbustamine.
+(9¹) Sõidukite riiklike registreerimisandmete vahetamiseks määratud Euroopa Liidu liikmesriigi pädeval asutusel on õigus juurde pääseda sõidukiga seotud andmetele ja sõiduki omaniku, vastutava kasutaja või kasutaja andmetele. Juurdepääsu võimaldamise eesmärgiks on käesoleva seaduse § 200³ lõikes 2 nimetatud rikkumiste menetlemise ja piiriülese teabevahetuse hõlbustamine.
 
 (9²) Igal isikul on õigus saada käesoleva seaduse § 200³ lõikes 3 nimetatud päringu korral teavet, millised tema isikuandmed edastati käesoleva paragrahvi lõike 9¹ alusel sõidukite riiklike registreerimisandmete vahetamiseks määratud Euroopa Liidu liikmesriigi pädevale asutusele. Teabe andmisel teatatakse isikule ka päringu kuupäev ja päringu esitaja andmed.
 
