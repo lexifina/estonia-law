@@ -6,6 +6,6 @@
 
 (3) Koos tegevusloa taotlusega esitatakse ka vähemalt üks käesoleva seaduse § 10 kohane aretusprogrammi heakskiitmise taotlus.
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud andmed kantakse loomatauditõrje seaduse § 11 lõike 3 alusel asutatud põllumajandusloomade registrisse.
+(4) Käesoleva paragrahvi lõikes 2 nimetatud andmed kantakse põllumajandusloomade registrisse.
 
 (5) Taotleja ei tasu käesoleva seaduse §-s 5 nimetatud tegevusloa taotluse lahendamise eest riigilõivu.

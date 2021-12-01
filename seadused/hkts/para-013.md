@@ -38,7 +38,7 @@
 
 - 9¹) taimekaitseseaduse § 87⁴ lõikes 1 nimetatud haldusleping;
 
-- 10) veterinaarkorralduse seaduse § 13 lõikes 4 nimetatud haldusleping;
+- 10) veterinaarseaduse § 78 lõikes 3 nimetatud haldusleping;
 
 - 11) [Kehtetu]
 

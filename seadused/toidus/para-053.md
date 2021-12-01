@@ -1,4 +1,4 @@
-# § 53. Referentlaboratooriumi volitamine
+# § 53. Referentlaboratoorium
 
 (1) Riiklik referentlaboratoorium (edaspidi referentlaboratoorium) käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artiklis 100 sätestatud laboratoorium, kes täidab referentlaboratooriumi ülesandeid toidu valdkonnas.
 
@@ -15,3 +15,7 @@
 (7) Referentlaboratooriumina tegutsemiseks volituse andmise taotluse sisunõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab valdkonna eest vastutav minister.
 
 (8) Referentlaboratooriumina tegutsemiseks esmakordse volituse andmise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
+
+(9) Valdkonna eest vastutav minister või tema volitatud isik võib sõlmida teises Euroopa Majanduspiirkonna lepinguriigis asuva laboratooriumiga tsiviilõigusliku lepingu referentlaboratooriumi ülesannete täitmiseks Eestis toiduvaldkonnas.
+
+(10) Referentlaboratooriumi ülesannete täitmiseks tsiviilõigusliku lepingu sõlmimise otsustamisel ja lepingu tingimuste määramisel lähtutakse Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artiklites 100 ja 101 sätestatust ning muudest tähtsust omavatest asjaoludest.

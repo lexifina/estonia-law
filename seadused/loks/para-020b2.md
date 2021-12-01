@@ -14,6 +14,6 @@
 
 (3) Pikki vedusid teostava loomade vedaja tegevusloa taotluses esitatakse lisaks käesoleva paragrahvi lõikes 2 nimetatud andmetele ja dokumentidele ka nõukogu määruse (EÜ) nr 1/2005 artikli 11 lõike 1 punktis b nimetatud dokumendid ning artikli 11 lõikes 2 sätestatud juhul andmed kasutatavate navigatsioonisüsteemide kohta.
 
-(4) Käesolevas paragrahvis nimetatud andmed kantakse loomatauditõrje seaduse § 11 lõike 3 alusel asutatud põllumajandusloomade registrisse.
+(4) Käesolevas paragrahvis nimetatud andmed kantakse põllumajandusloomade registrisse.
 
 (5) Käesoleva seaduse § 20¹ lõikes 1 nimetatud tegevusloa taotluse lahendamise eest ei tasu ettevõtja riigilõivu.

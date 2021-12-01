@@ -20,7 +20,7 @@
 
 - 2) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 artikli 1 lõike 2 punkti c või Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 853/2004, millega sätestatakse loomset päritolu toidu hügieeni erieeskirjad (ELT L 139, 30.04.2004, lk 55–205), artikli 1 lõike 3 punkti c kohaselt ei kohaldata ettevõtte suhtes nimetatud määrustes kehtestatud nõudeid;
 
-- 3) ettevõtte loomakasvatushoone või -rajatis või loomade pidamiseks piiritletud ala on registreeritud põllumajandusloomade registris loomatauditõrje seaduse alusel;
+- 3) loomapidamisettevõte on registreeritud põllumajandusloomade registris;
 
 - 4) ettevõtjal on ravimite käitlemise tegevusluba.
 

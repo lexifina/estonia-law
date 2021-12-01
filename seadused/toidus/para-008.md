@@ -20,9 +20,9 @@
 
 - 7) [Kehtetu]
 
-- 8) ettevõte, kus tegeletakse väljaspool Euroopa Liidu territoriaalvett rahvusvahelisi vedusid teostava laeva Euroopa Liidu õigusaktides sätestatud nõuetele mittevastava loomse toiduga (edaspidi mittenõuetekohane loomne toit) varustamisega;
+- 8) [Kehtetu]
 
-- 9) ettevõte, kus tegeletakse mittenõuetekohase loomse toidu ladustamisega vabatsoonis või tollilaos.
+- 9) komisjoni delegeeritud määruse (EL) 2019/2124, millega täiendatakse Euroopa Parlamendi ja nõukogu määrust (EL) 2017/625 looma- ja kaubasaadetiste ametliku kontrolli eeskirjadega, mida kohaldatakse läbi liidu toimuva transiidi, ümberlaadimise ja edasiveo korral, ning millega muudetakse komisjoni määruseid (EÜ) nr 798/2008, (EÜ) nr 1251/2008, (EÜ) nr 119/2009, (EL) nr 206/2010, (EL) nr 605/2010, (EL) nr 142/2011, (EL) nr 28/2012, komisjoni rakendusmäärust (EL) 2016/759 ja komisjoni otsust 2007/777/EÜ (ELT L 321, 12.12.2019, lk 73–98), artikli 23 lõike 1 kohane ettevõte, kus tegeletakse loomse toidu ladustamisega.
 
 (2) Tegevusluba annab ettevõtjale õiguse majandustegevuse alustamiseks ja teostamiseks tegevusloas märgitud ettevõttes või ettevõtte osas.
 

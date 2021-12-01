@@ -208,7 +208,7 @@
 
   - 1. jagu Valdkonna eest vastutava ministri toimingud
 
-    - 1. jaotis Toiduseaduse ja veterinaarkorralduse seaduse alusel tehtavad toimingud
+    - 1. jaotis Toiduseaduse ja veterinaarseaduse alusel tehtavad toimingud
 
   - 2. jagu Põllumajandus- ja Toiduameti toimingud
 
@@ -224,7 +224,7 @@
 
     - 6. jaotis Mahepõllumajanduse seaduse alusel tehtavad toimingud
 
-    - 7. jaotis Toiduseaduse ja veterinaarkorralduse seaduse alusel tehtavad toimingud
+    - 7. jaotis Toiduseaduse ja veterinaarseaduse alusel tehtavad toimingud
 
     - 8. jaotis Loomakaitseseaduse alusel tehtavad toimingud
 

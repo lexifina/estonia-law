@@ -6,7 +6,7 @@
 
 (2) [Kehtetu]
 
-(3) Volitatud laboratooriumina tegutsemiseks volituse andmise otsuse teeb 20 tööpäeva jooksul laboratooriumi kirjaliku taotluse saamisest arvates Põllumajandus- ja Toiduamet. Volitatud laboratooriumina tegutsemiseks volituse andmise otsuses märgitakse antud volituse ulatus.
+(3) Volitatud laboratooriumina tegutsemiseks volituse andmise otsuse teeb 30 tööpäeva jooksul laboratooriumi kirjaliku taotluse saamisest arvates Põllumajandus- ja Toiduamet. Volitatud laboratooriumina tegutsemiseks volituse andmise otsuses märgitakse antud volituse ulatus.
 
 (4) Volitatud laboratooriumina tegutsemiseks volituse andmise taotluse sisunõuded, taotlusele lisatavate dokumentide loetelu ning taotluse menetlemise korra kehtestab valdkonna eest vastutav minister.
 

@@ -4,7 +4,7 @@
 
 (1¹) Sööta on lubatud liiduvälisest riigist Eestisse toimetada riigipiiri seaduse alusel rahvusvaheliseks liikluseks avatud piiripunkti kaudu.
 
-(2) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 47 lõike 2 punkti a alusel kehtestatud loetelus nimetatud sööta võib liiduvälisest riigist Eestisse toimetada loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi seaduses sätestatud alustel ja korras.
+(2) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artikli 47 lõike 2 punkti a alusel kehtestatud loetelus nimetatud sööta võib liiduvälisest riigist Eestisse toimetada veterinaarseaduses sätestatud alustel ja korras.
 
 (3) [Kehtetu]
 

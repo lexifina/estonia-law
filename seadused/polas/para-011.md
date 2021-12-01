@@ -8,7 +8,7 @@
 
 (4) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1012 artikli 19 lõikes 2, I lisa 3. osa lõikes 1 ja II lisa 1. osa III peatüki lõikes 2 sätestatud juhul ja tingimustel võib Põllumajandus- ja Toiduamet kiita heaks erisustega aretusprogrammi.
 
-(5) Aretusprogrammi heakskiitmise otsuse kohta kantakse loomatauditõrje seaduse § 11 lõike 3 alusel asutatud põllumajandusloomade registrisse järgmised andmed:
+(5) Aretusprogrammi heakskiitmise otsuse kohta kantakse põllumajandusloomade registrisse järgmised andmed:
 
 - 1) otsuse tegemise kuupäev ja number;
 

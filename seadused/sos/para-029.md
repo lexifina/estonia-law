@@ -1,6 +1,12 @@
 # § 29. Meetmed mittenõuetekohase sööda avastamise korral
 
-(1) Mittenõuetekohase sööda avastamise korral kohaldab Põllumajandus- ja Toiduamet Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artiklis 138 sätestatud meetmeid.
+(1) Põllumajandus- ja Toiduamet kohaldab Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artiklis 138 sätestatud meetmeid järgmiste rikkumiste tuvastamise korral:
+
+- 1) mittenõuetekohane sööt;
+
+- 2) sööda mittenõuetekohane käitlemine;
+
+- 3) sööda mittenõuetekohane söötmine.
 
 (2) Mittenõuetekohase sööda liiduvälisest riigist Eestisse toimetamise korral kohaldab Põllumajandus- ja Toiduamet Euroopa Parlamendi ja nõukogu määruse (EL) 2017/625 artiklis 66 sätestatud meetmeid.
 
