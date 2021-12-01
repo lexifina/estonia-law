@@ -1,0 +1,17 @@
+# § 15. Kutsetegevuse loa taotlemine muus välisriigis veterinaararsti kvalifikatsiooni omandamise korral
+
+(1) Käesoleva seaduse §-s 14 nimetamata välisriigis veterinaararsti kvalifikatsiooni omandanud isik esitab kutsetegevuse loa saamiseks Põllumajandus- ja Toiduametile lisaks § 13 lõikes 1 nimetatud dokumentidele ja andmetele ka veterinaararsti kvalifikatsiooni tõendava dokumendi väljastanud õppeasutuse loomaarstiõppe õppekava.
+
+(2) Põllumajandus- ja Toiduamet annab kutsetegevuse loa taotlejale kinnituse taotluse kättesaamise kohta kolme tööpäeva jooksul käesoleva paragrahvi lõikes 1 nimetatud dokumentide ja andmete saamisest arvates ning esitab nõuetekohased dokumendid ja andmed Eesti Maaülikoolile hinnangu saamiseks kolme tööpäeva jooksul nende saamisest arvates.
+
+(3) Eesti Maaülikool annab hinnangu selle kohta, kas kutsetegevuse loa taotleja läbitud õppekava vastab Eesti asjakohasele õppekavale, ning teeb vajaduse korral ettepaneku täiendusõppe kohta, võttes arvesse isiku töökogemust ja läbitud täiendusõppeid, 40 tööpäeva jooksul käesoleva paragrahvi lõikes 1 viidatud dokumentide ja andmete saamisest arvates.
+
+(4) Kui Eesti Maaülikooli antud hinnangu alusel ei erine kutsetegevuse loa taotleja läbitud õppekava oluliselt Eesti loomaarstiõppe õppekavast, menetleb Põllumajandus- ja Toiduamet taotlust käesolevas seaduses sätestatud korras.
+
+(5) Kui Eesti Maaülikooli antud hinnangu alusel erineb kutsetegevuse loa taotleja läbitud õppekava oluliselt Eesti loomaarstiõppe õppekavast ja taotleja peab läbima asjakohase täiendusõppe, on tal võimalik teha hinnangu saamisele järgneva 60 tööpäeva jooksul Eesti Maaülikooli koostatud ja korraldatud sobivustest oma teadmiste tõendamiseks või läbida vajalikus mahus loomaarstiõppe õppekava tingimustele vastav täiendusõpe koos lõpuhindamisega Eesti Maaülikoolis tasulise õppe raames vastavalt õppekorraldusele. Sobivustestiga kontrollitakse ja hinnatakse kutsetegevuse loa taotleja kutse-, eri- ja ametiteadmisi ning oskusi ja vilumust.
+
+(6) Veterinaararsti sobivustesti koostamise, korraldamise ja hindamise ning sobivustesti tulemustest teatamise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(7) Kui käesoleva seaduse §-s 14 nimetamata välisriigis omandatud kvalifikatsiooniga isiku kvalifikatsiooni on varem tunnustanud teine liikmesriik, Euroopa Majanduspiirkonna lepinguriik või Šveits ja isikul on selles riigis kolmeaastane töökogemus veterinaararstina, otsustab Põllumajandus- ja Toiduamet kutsetegevuse loa andmise käesolevas seaduses sätestatud korras, arvestades välisriigi kutsekvalifikatsiooni tunnustamise seaduses sätestatut. Kutsetegevuse loa taotlemiseks esitab isik lisaks käesoleva seaduse § 13 lõikes 1 nimetatud dokumentidele ja andmetele dokumendi, mis tõendab tema töökogemust ja õigust osutada veterinaarteenust liikmesriigis, Euroopa Majanduspiirkonna lepinguriigis või Šveitsis.
+
+(8) Kui veterinaararsti kutsealal on Euroopa Parlamendi ja nõukogu direktiivi 2005/36/EÜ artikli 4a lõike 7 alusel Euroopa Komisjoni rakendusmäärusega kasutusele võetud Euroopa kutsekaart ning liikmesriigi, Euroopa Majanduspiirkonna lepinguriigi või Šveitsi pädev asutus on Eesti pädevale asutusele edastanud taotluse isiku Eestis töötamiseks, kohaldatakse käesoleva paragrahvi lõikes 7 nimetatud juhul Euroopa kutsekaardi taotlemisele ja taotluse menetlemisele välisriigi kutsekvalifikatsiooni tunnustamise seaduse §-e 21¹, 21⁴ ja 21⁵.
