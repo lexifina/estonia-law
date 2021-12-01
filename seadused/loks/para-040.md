@@ -20,6 +20,6 @@
 
 - 8) andmed jäätmekäitluse korraldamise kohta.
 
-(3) Käesolevas paragrahvis nimetatud andmed kantakse loomatauditõrje seaduse § 11 lõike 3 alusel asutatud põllumajandusloomade registrisse.
+(3) Käesolevas paragrahvis nimetatud andmed kantakse põllumajandusloomade registrisse.
 
 (4) Katseloomade kasvatamiseks, katseloomadega varustamiseks ja katseloomade kasutamiseks tegevusluba taotlev ettevõtja on kohustatud enne taotluse esitamist tasuma taotluse lahendamise eest riigilõivu riigilõivuseaduses sätestatud määras.

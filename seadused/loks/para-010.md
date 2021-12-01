@@ -20,7 +20,7 @@
 
 - 9) selgrootute, muttide ja näriliste hävitamine vara või tervise kaitseks;
 
-- 10) loomatauditõrje seaduses ettenähtud loomade kontrolltapmine ja hukkamine loomataudi leviku tõkestamiseks;
+- 10) veterinaarseaduses ettenähtud loomade kontrolltapmine ja hukkamine loomataudi leviku tõkestamiseks;
 
 - 11) looma hukkamine enesekaitseks;
 

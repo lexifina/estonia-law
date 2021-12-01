@@ -10,9 +10,13 @@
 
 (5) Sööda kasutamise korral turustamisotstarbelise loomse toidu saamiseks peetava looma söötmiseks täidetakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 III lisa nõudeid.
 
-(6) Loomset proteiini ning seda sisaldavat sööta käideldakse ja kasutatakse Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 999/2001, millega sätestatakse teatavate transmissiivsete spongioossete entsefalopaatiate vältimise, kontrolli ja likvideerimise eeskirjad (EÜT L 147, 31.05.2001, lk 1–40), ning Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1069/2009, milles sätestatakse muuks otstarbeks kui inimtoiduks ettenähtud loomsete kõrvalsaaduste ja nendest saadud toodete tervise-eeskirjad ning tunnistatakse kehtetuks määrus (EÜ) nr 1774/2002 (ELT L 300, 14.11.2009, lk 1–33), sätestatud nõuete kohaselt.
+(5¹) Loomseid kõrvalsaadusi käideldakse söödaks, sealhulgas söödamaterjaliks, lemmikloomatoiduks ja karusloomade söödaks, veterinaarseaduses sätestatud alustel ja korras.
 
-(7) Loomne proteiin käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 999/2001 IV lisa I peatüki punkti b alapunktides i–v ja II peatüki punkti a alapunktides i–iii nimetatud toode.
+(5²) Loomne kõrvalsaadus käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1069/2009, milles sätestatakse muuks otstarbeks kui inimtoiduks ettenähtud loomsete kõrvalsaaduste ja nendest saadud toodete tervise-eeskirjad ning tunnistatakse kehtetuks määrus (EÜ) nr 1774/2002 (ELT L 300, 14.11.2009, lk 1–33), artikli 3 punktis 1 sätestatud saadus.
+
+(6) Loomset proteiini ning seda sisaldavat sööta käideldakse ja kasutatakse Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 999/2001, millega sätestatakse teatavate transmissiivsete spongioossete entsefalopaatiate vältimise, kontrolli ja likvideerimise eeskirjad (EÜT L 147, 31.05.2001, lk 1–40), sätestatud nõuete kohaselt.
+
+(7) Loomne proteiin käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 999/2001 IV lisa I peatüki punkti b alapunktides i–iv ja II peatüki punkti a alapunktides i–iii nimetatud toode ning mäletsejalistelt saadud kollageen ja želatiin.
 
 (8) Töödeldud loomset proteiini, dikaltsiumfosfaati, trikaltsiumfosfaati või veretooteid sisaldava sööda tootmise ja söötmisega võib tegelda Põllumajandus- ja Toiduameti loal. Põllumajandus- ja Toiduamet keeldub loa andmisest, kui ettevõttes ei suudeta tagada Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 999/2001 sätestatud nõuete täitmist.
 

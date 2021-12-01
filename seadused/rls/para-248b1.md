@@ -12,6 +12,6 @@ Ekspordi fütosanitaarsertifikaadi, reekspordi fütosanitaarsertifikaadi ja eksp
 
 - 5) kuni 25 000 kilogrammi kakao- ja kohviubade kohta 25 eurot ning iga järgmise 1000 kilogrammi kohta 1 euro;
 
-- 6) kuni 100 kuupmeetri turba kohta 20 eurot ja iga järgmise 100 kuupmeetri kohta 10 eurot;
+- 6) kuni 100 kuupmeetri turba kohta 10 eurot ja üle 100 kuupmeetri turba kohta 17 eurot;
 
 - 7) muude taimede, taimsete saaduste ja muude objektide kohta 40 eurot iga kaubasaadetise kohta.

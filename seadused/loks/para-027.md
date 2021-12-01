@@ -1,6 +1,6 @@
 # § 27. Loomade avalik näitamine
 
-(1) Loomi on lubatud avalikult näidata loomaaias, samuti loomanäitusel, -võistlusel, -laadal, -oksjonil või loomade kokkutoomisega seotud muul avalikul üritusel vastavalt loomatauditõrje seadusele.
+(1) Loomi on lubatud avalikult näidata loomaaias, samuti loomanäitusel, -võistlusel, -laadal, -oksjonil või loomade kokkutoomisega seotud muul avalikul üritusel vastavalt veterinaarseadusele.
 
 (2) Tehistingimustes kasvatatud kalu ja loomadega kaupleva isiku loomi võib avalikult näidata ärilisel eesmärgil, kui on tagatud loomade heaolu ja on täidetud nende pidamise nõuded. Eelnimetatud tingimustel võib akvaariumikalu demonstreerida ka ruumide sisekujunduses.
 

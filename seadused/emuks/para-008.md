@@ -20,4 +20,4 @@
 
 (5) Ülikooli tegevust rahastatakse riigieelarvest samadel alustel teiste avalik-õiguslike ülikoolidega, samuti õppekulude hüvitamisest ja ülikooli põhitegevusest tulenevate tasuliste teenuste osutamisest saadud vahenditest ning muudest allikatest.
 
-(6) Loomaarstiõppe kliinilise õppe korraldamisega seotud tegevuskulud kaetakse lisafinantseeringuna veterinaarkorralduse seaduses sätestatud alustel ja korras.
+(6) Loomaarstiõppe kliinilise õppe korraldamisega seotud tegevuskulud kaetakse lisafinantseeringuna veterinaarseaduses sätestatud alustel ja korras.
