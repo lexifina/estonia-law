@@ -36,6 +36,8 @@
 
 (10) Käesolevat seadust ei kohaldata makseasutusele ja e-raha asutusele, kui makseasutuste ja e-raha asutuste seaduses ei ole sätestatud teisiti.
 
+(10¹) Käesolevat seadust ei kohaldata välisriigi krediidiasutuse või eriotstarbelise ettevõtja nõudele, mille ta on omandanud eesmärgiga moodustada pandikirja tagatisvara.
+
 (11) Käesolevas seaduses krediidi andmise või krediidi vahendamise kohta sätestatut ei kohaldata:
 
 - 1) võlaõigusseaduse § 403 lõikes 3 nimetatud krediidilepingutele ja krediidivahenduslepingutele;

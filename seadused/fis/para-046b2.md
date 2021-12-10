@@ -8,6 +8,8 @@
 
 - 3) kolmanda riigi konsolideerimisgrupist, millesse kuuluva krediidiasutuse Eesti filiaal on saanud tegevusloa.
 
+(1¹) Inspektsioon teavitab Euroopa Pangandusjärelevalve Asutust pandikirjade emitentidest vastavalt pandikirjaseaduse §-le 58.
+
 (2) Inspektsioon edastab Euroopa Pangandusjärelevalve Asutusele kord aastas Eestis tegevusloa saanud krediidiasutuste ja investeerimisühingute juhatuste liikmete ning töötajate tasustamist käsitleva ja avalikustamisele kuuluva teabe vastavalt krediidiasutuste seaduses ja väärtpaberituru seaduses sätestatule.
 
 (3) Kui Inspektsioon tuvastab kontrolli käigus, et krediidiasutus võib omada süsteemset riski Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Pangandusjärelevalve), muudetakse otsust nr 716/2009/EÜ ning tunnistatakse kehtetuks komisjoni otsus 2009/78/EÜ (ELT L 331, 15.12.2010, lk 12–47), tähenduses, teavitab Inspektsioon viivitamata kontrolli tulemustest Euroopa Pangandusjärelevalve Asutust.
@@ -37,3 +39,5 @@
 (8) Inspektsioon teavitab pärast makseasutuste ja e-raha asutuste seaduse § 63⁶ lõikes 1 nimetatud teate saamist viivitamata Euroopa Pangandusjärelevalve Asutust ja Euroopa Keskpanka olulisest operatsiooni- või turvaintsidendist.
 
 (9) Inspektsioon edastab Euroopa Pangandusjärelevalve Asutusele ja Euroopa Keskpangale koondkujul vastavalt makseasutuste ja e-raha asutuste seaduse § 63⁶ lõikele 3 saadud statistilised andmed.
+
+(10) Inspektsioon edastab Euroopa Pangandusjärelevalve Asutusele info kõigi pandikirja emitentidele määratud karistuste ja nende suhtes krediidiasutuste seaduse § 104 lõike 1 alusel tehtud ettekirjutuste ning § 104¹ lõike 1 alusel rakendatud sunniraha kohta, sealhulgas otsuste vaidlustamiste ja nende tulemuste kohta. Finantsinspektsioon peab teavitama üksikasjalikult teisi asjaomaseid finantsjärelevalveasutusi kriminaalkaristust mõistvatest jõustunud kohtuotsustest.

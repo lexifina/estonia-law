@@ -6,6 +6,8 @@
 
 (3) Piiratud asjaõiguse uue omaniku kohta kande tegemise eest tasutakse riigilõivu 50 protsenti täismäärast.
 
+(3¹) Piiratud asjaõiguse uue omaniku kande tegemise eest pandikirjade tagatisvara moodustamiseks loovutatud nõude tagatise üleandmisel tasutakse riigilõivu 18 eurot.
+
 (4) Kinnistusraamatusse kantud piiratud asjaõiguse sisu muutmise eest tasutakse riigilõivu 50 protsenti täismäärast.
 
 (5) Kinnistusraamatusse kantud piiratud asjaõiguse kohta tehtud kande kustutamise eest tasutakse riigilõivu 25 protsenti täismäärast, välja arvatud käesoleva paragrahvi lõikes 6 sätestatud juhul.

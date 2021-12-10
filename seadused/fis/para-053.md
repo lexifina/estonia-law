@@ -44,6 +44,8 @@
 
 - 9) teavituste vastuvõtmise ja töötlemise statistika isikustamata kujul.
 
+(3²) Inspektsioon avaldab oma veebilehel lingid, mille kaudu käesoleva seaduse § 2 lõikes 1 nimetatud õigusaktid on Riigi Teatajast kättesaadavad.
+
 (4) Inspektsioon avalikustab oma veebilehel valdkonna eest vastutava ministri kehtestatud korras ja ulatuses andmed:
 
 - 1) Eesti finantsjärelevalve subjektide, nende välisriigis asuvate filiaalide, tütarettevõtjate, esinduste ning nende poolt välisriigis piiriüleste teenuste osutamise kohta;

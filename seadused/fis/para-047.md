@@ -30,6 +30,12 @@
 
 - 2) käesoleva seaduse § 47⁸ lõike 4 punktides 1, 4 ja 6 nimetatud teabe ning finantskonglomeraadi stressitesti tulemused, kui Inspektsioon on finantskonglomeraadi koordinaator.
 
+(1⁷) Inspektsioon teeb koostööd teise lepinguriigi finantsjärelevalveasutusega, Euroopa Pangandusjärelevalve Asutusega ja Euroopa Väärtpaberiturujärelevalve Asutusega pandikirju emiteeriva krediidiasutuse üle järelevalve teostamiseks. Rahvusvahelise koostöö raames edastab Inspektsioon:
+
+- 1) käesolevas lõikes nimetatud isikute põhjendatud taotlusel mistahes asjakohase teabe, kui see on vajalik pandikirju emiteeriva krediidiasutuse üle järelevalve teostamiseks;
+
+- 2) käesolevas lõikes nimetatud isikutele omal algatusel mistahes olulise teabe pandikirju emiteeriva krediidiasutuse ja tema pandikirjaportfelli kohta, kui Inspektsioonil on alust arvata, et see võib oluliselt mõjutada teises lepinguriigis pandikirjade emiteerimise hindamist.
+
 (2) Inspektsioonil on õigus käesoleva paragrahvi lõikes 1 nimetatud koostöösubjektidele edastada, neilt saada ja nendega vahetada oma ülesannete täitmiseks vajalikku konfidentsiaalset teavet käesolevas seaduses sätestatud korras. Isikuandmete edastamisel välisriiki ei kohaldata isikuandmete kaitse seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) 2016/679 füüsiliste isikute kaitse kohta isikuandmete töötlemisel ja selliste andmete vaba liikumise ning direktiivi 95/46/EÜ kehtetuks tunnistamise kohta (isikuandmete kaitse üldmäärus) (ELT L 119, 04.05.2016, lk 1–88) sätestatut, kui isikuandmete edastamisel järgitakse käesoleva seaduse § 54 lõigetes 4¹ ja 4² sätestatud tingimusi.
 
 (2¹) Kui Inspektsiooni taotlust teabe saamiseks, järelevalvemenetluse algatamiseks või muu sellise toimingu tegemiseks, samuti Inspektsiooni töötajate kohalolekuks teise lepinguriigi finantsjärelevalve asutuse korraldatavas menetluses ei täideta mõistliku aja jooksul või taotlus lükatakse tagasi, võib Inspektsioon teavitada sellisest tagasilükkamisest või täitmata jätmisest mõistliku aja jooksul asjaomast Euroopa järelevalveasutust.
