@@ -35,3 +35,5 @@
 - 12) kõiki võlausaldajaid kahjustavate õigustoimingute kehtetuks või tagasivõidetavaks tunnistamist käsitlev kord.
 
 (6) Käesoleva paragrahvi lõike 5 punkti 12 ei kohaldata, kui nimetatud õigustoimingust kasu saanud isik tõendab, et selle õigustoimingu suhtes kohaldatakse muu lepinguriigi kui krediidiasutuse päritoluriigi õigust ja selle õiguse kohaselt ei ole alust õigustoimingu vaidlustamiseks.
+
+(7) Likvideerimismenetluse käigus ei saa kehtetuks tunnistada või tagasi võita nõuete loovutamise tehinguid, mille krediidiasutus on teinud eesmärgiga moodustada pandikirjade tagatisvara kooskõlas pandikirjaseaduse §-s 31¹ sätestatuga, juhul kui nõude loovutamise tehing on tehtud enne sundlõpetamist ette nägeva kohtumääruse jõustumist või vabatahtliku lõpetamise otsuse vastuvõtmist.

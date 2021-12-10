@@ -14,7 +14,7 @@
 
 (3) Finantsinspektsioonil on õigus rakendada Euroopa Parlamendi ja nõukogu määruse (EL) nr 1286/2014 artiklis 24 sätestatud meetmeid. Finantsinspektsioon avalikustab nimetatud artikli kohaste meetmete alusel tehtud otsuse kohta teate oma veebilehel vastavalt määruse artiklile 29.
 
-(4) Finantsinspektsioon avalikustab oma veebilehel käesolevas seaduses, finantskriisi ennetamise ja lahendamise seaduses või Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 sätestatud kohustuse rikkumise eest väärteoasjas jõustunud lahendi või haldusakti viivitamata pärast selle jõustumist. Veebilehel märgitakse vähemalt rikkumise liik ja laad, rikkumise eest vastutava isiku andmed ning teave lahendi vaidlustamise ja kehtetuks tunnistamise kohta. Kogu nimetatud teave on veebilehel kättesaadav vähemalt viis aastat, kui seaduses ei ole sätestatud teisiti.
+(4) Finantsinspektsioon avalikustab oma veebilehel käesolevas seaduses, finantskriisi ennetamise ja lahendamise seaduses, pandikirjaseaduses või Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 sätestatud kohustuse rikkumise eest väärteoasjas jõustunud lahendi või haldusakti viivitamata pärast selle jõustumist. Veebilehel märgitakse vähemalt rikkumise liik ja laad, rikkumise eest vastutava isiku andmed ning teave lahendi vaidlustamise ja kehtetuks tunnistamise kohta. Kogu nimetatud teave on veebilehel kättesaadav vähemalt viis aastat, kui seaduses ei ole sätestatud teisiti.
 
 (5) Finantsinspektsioonil on asjaolusid hinnates õigus lükata väärteoasjas tehtud lahendi või haldusakti avalikustamine edasi või jätta rikkuja isik seaduses sätestatud juhul isikuandmete kaitse tagamiseks avalikustamata, kui on täidetud vähemalt üks järgmistest tingimustest:
 
