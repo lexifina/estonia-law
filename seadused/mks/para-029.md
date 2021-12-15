@@ -44,6 +44,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 18) Tööinspektsioonile riikliku järelevalve teostamiseks tööalaste õigusaktide täitmise üle;
 
+- 18¹) Sotsiaalministeeriumile tööandjat puudutavate töötamise registri andmete kohta tööaja kokkulepete analüüsimiseks ja kujundamiseks;
+
 - 19) [Kehtetu]
 
 - 20) Majandus- ja Kommunikatsiooniministeeriumile, dumpingunõukogule ja Vabariigi Valitsusele dumpinguvastase uurimismenetluse läbiviimiseks ning dumpinguvastaste meetmete rakendamise otsustamiseks;
@@ -132,4 +134,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 57) Majandus- ja Kommunikatsiooniministeeriumile alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses ning vedelkütuse erimärgistamise seaduses sätestatud riigiabi andmisega seonduvate ülesannete täitmiseks;
 
-- 58) autoriõiguse seaduse § 27 lõikes 12 nimetatud tasu kogujale sama seaduse § 27 lõikes 1 nimetatud isikute impordi- ja ekspordiandmete kohta sama seaduse §-s 26 nimetatud tasu maksmise üle järelevalve teostamiseks.
+- 58) autoriõiguse seaduse § 27 lõikes 12 nimetatud tasu kogujale sama seaduse § 27 lõikes 1 nimetatud isikute impordi- ja ekspordiandmete kohta sama seaduse §-s 26 nimetatud tasu maksmise üle järelevalve teostamiseks;
+
+- 59) Terviseametile isiku üldandmete, tööandja ja ametikoha andmete kohta ravimiseaduse ja tervishoiuteenuste korraldamise seaduse alusel tervishoiutöötaja ja tervishoiuteenuse osutamisel osaleva isiku andmete kandmiseks Terviseameti registritesse, tervishoiuteenuse osutamise aluseks oleva tegevusloa nõuete kontrollimiseks ja tegevusloa andmiseks ning samade andmete kohta nakkushaiguste ennetamise ja tõrje seaduse alusel nakkushaiguse epideemilise leviku korral haiguse leviku ennetamiseks, seireks ja tõrjeks;
+
+- 60) isiku üldandmete, tööandja ja ametikoha andmete kohta tervise infosüsteemi vastutavale ja volitatud töötlejale tervishoiuteenuste korraldamise seaduses sätestatud ülesannete täitmiseks ning tervise infosüsteemi kasutajatele seaduses sätestatud ülesannete täitmiseks, arvestades eriseaduste alusel tervise infosüsteemi andmete töötlemiseks antud ulatust ja eesmärki.
