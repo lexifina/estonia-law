@@ -48,6 +48,8 @@
 
 (7) Lubatud heitkoguse ühikutega kauplemisest saadavate vahendite kasutamiseks võib vahendite kasutaja sõlmida halduslepingu riigi osalusega eraõigusliku juriidilise isikuga halduskoostöö seaduses sätestatud tingimustel ja korras, kohaldamata nimetatud seaduse § 6 lõiget 2. Halduslepinguga võib muu hulgas isikutele üle anda toetuste andmise ülesande ning kõigi selle ülesande täitmiseks vajalike toimingute sooritamise õiguse.
 
+(7¹) Käesoleva paragrahvi lõikes 3 nimetatud enampakkumisest saadud tulu kasutamise tingimustes ja korras võib ette näha, et toetuste taotlemise menetlusega ja toetuste andmise korraldamisega seotud ülesandeid täidab kohaliku omavalitsuse üksus ning nende haldusülesannete kulude katmiseks võib saadud tulu kasutada.
+
 (8) Käesoleva paragrahvi lõikes 7 nimetatud halduslepingu täitmise üle teostab järelevalvet halduslepingu sõlminud vahendite kasutaja.
 
 (9) Kui haldusleping lõpetatakse ühepoolselt või esineb muu põhjus, mis takistab käesoleva paragrahvi lõikes 7 nimetatud halduslepingu alusel haldusülesande saanud isikul jätkata haldusülesande täitmist, korraldab haldusülesande edasise täitmise vahendite kasutaja, kes on sõlminud asjaomase halduslepingu.
