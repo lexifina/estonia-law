@@ -32,7 +32,9 @@
 
 - 2) Maksu- ja Tolliametile maksukorralduse seaduses, maksualase teabevahetuse seaduses ja ettevõtlustulu lihtsustatud maksustamise seaduses sätestatud juhtudel ja ulatuses;
 
-- 3) Politsei- ja Piirivalveametile isikut tõendavate dokumentide seaduse § 20⁸ lõikes 3 sätestatud juhtudel ja ulatuses.
+- 3) Politsei- ja Piirivalveametile isikut tõendavate dokumentide seaduse § 20⁸ lõikes 3 sätestatud juhtudel ja ulatuses;
+
+- 4) väärtpaberituru seaduse §-s 188 ja väärtpaberite registri pidamise seaduse § 6 lõikes 9² nimetatud isikutele nende sätetega kehtestatud teabe edastamise kohustuse täitmiseks.
 
 (4³) Krediidiasutusel on õigus avaldada pangasaladust Riigi Infosüsteemi Ametile küberturvalisuse seaduses sätestatud riikliku järelevalve tegemisel.
 

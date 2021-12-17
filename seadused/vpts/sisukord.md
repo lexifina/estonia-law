@@ -4,11 +4,13 @@
 
 - 1. peatükk ÜLDSÄTTED
 
-2. osa VÄÄRTPABERITE PAKKUMINE
+2. osa VÄÄRTPABERITE PAKKUMINE JA ÜHISRAHASTUSPAKKUMINE
 
 - 2. peatükk ÜLDSÄTTED
 
 - 3. peatükk AVALIKU PAKKUMISE PROSPEKT
+
+- 3¹. peatükk INVESTEERIMISE PÕHITEABEDOKUMENT
 
 - 4. peatükk PAKKUMISE VÄLJAKUULUTAMINE JA LÄBIVIIMINE
 
@@ -95,6 +97,8 @@
     - 1. jaotis Aktsiaosalustega seotud teave
 
     - 2. jaotis Teave väärtpaberiomanikele
+
+    - 3. jaotis Teises lepinguriigis registreeritud aktsiate omanikega seonduv teave
 
 - 21. peatükk TURUKURITARVITUSE KEELAMINE
 

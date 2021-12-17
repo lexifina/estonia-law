@@ -22,7 +22,13 @@
 
 - 10) Euroopa Parlamendi ja nõukogu määrus (EL) 2017/2402, millega kehtestatakse väärtpaberistamise üldnormid ning luuakse lihtsa, läbipaistva ja standarditud väärtpaberistamise erinormid ning millega muudetakse direktiive 2009/65/EÜ, 2009/138/EÜ ja 2011/61/EL ning määrusi (EÜ) nr 1060/2009 ja (EL) nr 648/2012 (ELT L 347, 28.12.2017, lk 35–80);
 
-- 11) Euroopa Parlamendi ja nõukogu määrus (EL) 2017/1129.
+- 11) Euroopa Parlamendi ja nõukogu määrus (EL) 2017/1129;
+
+- 12) Euroopa Parlamendi ja nõukogu määrus (EL) 2019/2088, mis käsitleb jätkusuutlikkust käsitleva teabe avalikustamist finantsteenuste sektoris (ELT L 317, 09.12.2019, lk 1–16);
+
+- 13) Euroopa Parlamendi ja nõukogu määrus (EL) 2020/852, millega kehtestatakse kestlike investeeringute hõlbustamise raamistik ja muudetakse määrust (EL) 2019/2088 (ELT L 198, 22.06.2020, lk 13–43);
+
+- 14) Euroopa Parlamendi ja nõukogu määrus (EL) 2020/1503.
 
 (2) Inspektsioonil on õigus teostada järelevalvet väärtpaberituru kutselise osalisega samasse kontserni kuuluvate äriühingute tegevuse üle niivõrd, kuivõrd see on vajalik väärtpaberituru kutselise osalise kontrollimiseks.
 
