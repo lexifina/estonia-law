@@ -20,6 +20,8 @@
 
 (5²) Makseasutuse järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või vastava makseasutuse Eesti filiaali poolt Inspektsioonile eelmise aasta kohta esitatud aruannetes kajastatud täidetud või algatatud maksetehingute kogusumma.
 
+(5³) Ühisrahastusteenuse osutaja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku vahendusel kaasatud summad, mis on kajastatud Inspektsioonile eelmise aasta kohta esitatud aruannetes.
+
 (6) Lõpetamise korral võetakse aluseks likvideerimisbilanss.
 
 (7) Järelevalvetasu ettemakse arvutamisel käesoleva paragrahvi lõigetes 1 ja 2 sätestatud alustel lähtutakse üksnes sellise kvartalilõpu seisu andmetest, kui rahastamiskohustuslasel oli vastavaks tegevuseks Finantsinspektsiooni väljastatud kehtiv tegevusluba.

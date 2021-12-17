@@ -1,0 +1,11 @@
+# § 28¹. Hüvitamiskohustus ühisrahastuspakkumise korral
+
+(1) Kui Euroopa Parlamendi ja nõukogu määruse (EL) 2020/1503 artikli 23 lõikes 2 nimetatud investeerimise põhiteabedokument ning asjakohasel juhul selle tõlge sisaldab ühisrahastusprojekti väärtuse hindamise seisukohalt olulist teavet, mis osutub tegelikkusest erinevaks, siis hüvitab projektiomanik investorile põhjustatud kahju, mis tuleneb erinevusest tegelikkuse ja investeerimise põhiteabedokumendis esitatud teabe vahel, kui projektiomanik teadis või oleks pidanud teadma sellest erinevusest.
+
+(2) Kui Euroopa Parlamendi ja nõukogu määruse (EL) 2020/1503 artikli 24 lõikes 1 nimetatud platvormi tasandi investeerimise põhiteabedokument ning asjakohasel juhul selle tõlge sisaldab individuaalse laenuportfelli valitsemise teenuse kohta teavet, mis osutub tegelikkusest erinevaks, siis hüvitab ühisrahastusteenuse osutaja investoritele põhjustatud kahju, mis tuleneb erinevusest tegelikkuse ja platvormi tasandi investeerimise põhiteabedokumendis esitatud teabe vahel, kui ühisrahastusteenuse osutaja teadis või oleks pidanud teadma sellest erinevusest.
+
+(3) Projektiomanik või ühisrahastusteenuse osutaja ei ole käesoleva paragrahvi lõike 1 või 2 alusel kohustatud kahju hüvitama, kui kahju kannatanu ühisrahastusprojekti investeerimise ajal teadis või oleks pidanud teadma investeerimise põhiteabedokumendi mittetäielikkusest või selles sisalduvast valeteabest. Sama kehtib juhul, kui kogenud investorist kannatanu oleks pidanud ühisrahastusprojekti investeerimisel oma tegevuses tavapärase hoolsuse korral aru saama, et investeerimise põhiteabedokument sisaldab valeteavet või et see ei ole täielik, välja arvatud juhul, kui kahju on tekitatud tahtlikult.
+
+(4) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatu kehtib ka investeerimise põhiteabedokumendi mittetäielikkuse ja asjakohaste faktide väljajätmise korral, kui investeerimise põhiteabedokumendi mittetäielikkus tuleneb teabe varjamisest vastavalt projektiomaniku või ühisrahastusteenuse osutaja poolt.
+
+(5) Käesoleva paragrahvi lõikes 1 või 2 sätestatud kahju hüvitamise kohustus lasub vastavalt projektiomanikul või ühisrahastusteenuse osutajal ka juhul, kui investeerimise põhiteabedokumendis on märgitud teabe saamise allikaks kolmas isik.

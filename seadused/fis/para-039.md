@@ -10,7 +10,9 @@
 
 - 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse, krediidiandja, fondivalitseja ja määratud väljamaksetega tööandja pensionifondi korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsia-, osa- või algkapitali summast;
 
-- 5) pensionifondi fondivalitseja korral õigusakti kohaselt nõutavast algkapitali minimaalsest summast.
+- 5) pensionifondi fondivalitseja korral õigusakti kohaselt nõutavast algkapitali minimaalsest summast;
+
+- 6) ühisrahastusteenuse osutaja korral Euroopa Parlamendi ja nõukogu määruse (EL) 2020/1503, mis käsitleb ettevõtjatele Euroopa ühisrahastusteenuse osutajaid ning millega muudetakse määrust (EL) 2017/1129 ja direktiivi (EL) 2019/1937 (ELT L 347, 20.10.2020, lk 1–49), artikli 11 lõike 1 punktis a nimetatud summast.
 
 (2) Järelevalvetasu mahuosa on summa, mis võrdub:
 
@@ -21,6 +23,8 @@
 - 1²) krediidivahendaja või välisriigi krediidivahendaja Eesti filiaali korral 0,01–1 protsendiga krediidivahendaja või vastava Eesti filiaali tarbijatele vahendatud tarbimiskrediidi summast;
 
 - 2) investeerimisühingu või välisriigi investeerimisühingu Eesti filiaali korral 0,15 kuni 0,75 protsendiga investeerimisühingu või vastava Eesti filiaali varast;
+
+- 2¹) ühisrahastusteenuse osutaja korral 0,001–0,1 protsendiga teenuseosutaja vahendusel kaasatud summadest;
 
 - 3) [Kehtetu]
 

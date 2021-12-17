@@ -14,7 +14,7 @@
 
 - 5) isik, kes omab fondivalitsejas olulist osalust.
 
-(3) Finantsinspektsioon teostab järelevalvet käesoleva paragrahvi lõikes 2 nimetatud isikute tegevuse vastavuse üle käesolevas seaduses, kogumispensionide seaduses, väärtpaberituru seaduses, Tagatisfondi seaduses, rahapesu ja terrorismi rahastamise tõkestamise seaduses, rahvusvahelise sanktsiooni seaduses ja nende alusel antud õigusaktides ning Euroopa Liidu määrustes sätestatud nõuetele.
+(3) Finantsinspektsioon teostab järelevalvet käesoleva paragrahvi lõikes 2 nimetatud isikute tegevuse vastavuse üle käesolevas seaduses, kogumispensionide seaduses, väärtpaberituru seaduses, Tagatisfondi seaduses, rahapesu ja terrorismi rahastamise tõkestamise seaduses, rahvusvahelise sanktsiooni seaduses ja nende alusel antud õigusaktides ning Euroopa Liidu määrustes sätestatud nõuetele. Finantsinspektsioonil on Euroopa Liidu määrustes sätestatud nõuete kohase täitmise üle järelevalve teostamisel kõik käesolevas seaduses ja Finantsinspektsiooni seaduses sätestatud õigused.
 
 (4) Järelevalve teostamisel eeldatakse üldjuhul, et fondi investorite üldkoosolekul tehtud otsus on kooskõlas fondi investorite huvidega.
 

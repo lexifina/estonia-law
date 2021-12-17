@@ -2,7 +2,7 @@
 
 (1) Järelevalvetasu koosneb kapitaliosast ja mahuosast.
 
-(2) Investeerimisühing, väärtpaberite keskdepositoorium ja pensioniregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja, kindlustusandja, krediidiasutus, makseasutus, e-raha asutus, krediidiandja, fondivalitseja ja määratud väljamaksetega tööandja pensionifond maksavad järelevalvetasu kapitali- ja mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5–8 sätestatud juhtudel. Makseasutus ja e-raha asutus, kelle suhtes kohaldatakse makseasutuste ja e-raha asutuste seaduse § 11 lõigetes 1–3 või § 12 lõikes 1 sätestatud erandit, ning aruandlusteenuse osutaja maksavad üksnes järelevalvetasu mahuosa.
+(2) Investeerimisühing, väärtpaberite keskdepositoorium ja pensioniregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja, kindlustusandja, krediidiasutus, makseasutus, e-raha asutus, krediidiandja, fondivalitseja, määratud väljamaksetega tööandaja pensionifond ja ühisrahastusteenuse osutaja maksavad järelevalvetasu kapitali- ja mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5–8 sätestatud juhtudel. Makseasutus ja e-raha asutus, kelle suhtes kohaldatakse makseasutuste ja e-raha asutuste seaduse § 11 lõigetes 1–3 või § 12 lõikes 1 sätestatud erandit, ning aruandlusteenuse osutaja maksavad üksnes järelevalvetasu mahuosa.
 
 (3) Kindlustusmaakler, krediidivahendaja ja välisriigi äriühingu Eesti filiaal, kes tegutseb investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, krediidiandja, krediidivahendaja, makseasutuse, e-raha asutuse või fondivalitseja tegevusalal, välisriigi fondivalitseja, kes valitseb Eestis moodustatud või asutatud eurofonde või alternatiivfonde piiriüleselt, ning atmosfääriõhu kaitse seaduse § 162 lõike 1 alusel enampakkumisel otsepakkumiste esitamiseks luba taotlenud isik maksab üksnes järelevalvetasu mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5–8 sätestatud juhtudel.
 
@@ -31,6 +31,10 @@
 - 5) e-raha asutusena tegutsev äriühing, kes ei ole krediidiasutus, maksab järelevalvetasu e-raha asutusena;
 
 - 6) äriühing, kellel on makseasutuse ja krediidiandja või krediidivahendaja tegevusluba, maksab järelevalvetasu selle järelevalvesubjektina, kelle järelevalvetasu on suurem;
+
+- 6¹) äriühing, kellel on ühisrahastusteenuse osutaja, investeerimisühingu, e-raha asutuse või makseasutuse tegevusluba, maksab järelevalvetasu selle järelevalvesubjektina, kelle järelevalvetasu on suurem;
+
+- 6²) ühisrahastusteenuse osutaja, kes ei ole krediidiandja või krediidivahendaja, maksab järelevalvetasu ühisrahastusteenuse osutajana;
 
 - 7) aruandlusteenuse osutajana tegutsev investeerimisühing või turu korraldaja maksab järelevalvetasu vastavalt kas investeerimisühingu või turu korraldajana.
 

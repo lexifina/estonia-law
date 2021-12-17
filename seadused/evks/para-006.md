@@ -20,7 +20,7 @@
 
 (9¹) Esindajakonto omaja on kohustatud registris väärtpaberile seatud ostueesõiguse või pandimärke kajastama ka esindajakonto omaja sisemises arvepidamises ja tagama sellekohase teabe kättesaadavuse kliendile.
 
-(9²) Esindajakonto omaja peab reguleeritud väärtpaberiturul kauplemisele võetud aktsiate emitendi või tema määratud kolmanda isiku taotlusel esitama talle viivitamata käesoleva seaduse § 5 lõike 4 punktides 1–4 ja 7–10 nimetatud andmed aktsionäride kohta, kellel on vastavas emitendis üle 0,5 protsendi aktsiatega määratud häältest, juhul kui esindajakonto omaja on aktsiaid omandanud vastava aktsionäri või tema esindaja esitatud käsundi kohaselt. Krediidiasutusest esindajakonto omaja poolt teabe esitamisel ei kohaldata krediidiasutuste seaduses pangasaladuse kohta sätestatut.
+(9²) Esindajakonto omaja peab reguleeritud väärtpaberiturul kauplemisele võetud aktsiate emitendi või tema määratud kolmanda isiku taotlusel esitama talle viivitamata käesoleva seaduse § 5 lõike 4 punktides 1–4 ja 7–10 nimetatud andmed aktsionäride kohta, kellel on vastavas emitendis üle 0,5 protsendi aktsiatega määratud häältest, juhul kui esindajakonto omaja on aktsiaid omandanud vastava aktsionäri või tema esindaja esitatud käsundi kohaselt.
 
 (9³) Esindajakonto omaja soovil võib käesoleva paragrahvi lõikes 9² nimetatud teabe aktsionäride kohta esitada aktsiate emitendile või tema määratud kolmandale isikule registripidaja kontohalduri vahendusel.
 

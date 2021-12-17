@@ -32,7 +32,9 @@
 
 - 15) elektrituruseaduse tähenduses põhivõrguettevõtja ja maagaasiseaduse tähenduses süsteemihalduri suhtes vastavalt maagaasiseaduses, elektrituruseaduses, Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 714/2009 võrkudele juurdepääsu tingimuste kohta piiriüleses elektrikaubanduses ning millega tunnistatakse kehtetuks määrus (EÜ) nr 1228/2003 (ELT L 211, 14.08.2009, lk 15–35), Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 715/2009 maagaasi ülekandevõrkudele juurdepääsu tingimuste kohta ning millega tunnistatakse kehtetuks määrus (EÜ) nr 1775/2005 (ELT L 211, 14.08.2009, lk 36–54) või nende alusel kehtestatud õigusaktides sätestatud ülesannete täitmisel ning nende nimel käesolevas punktis nimetatud õigusaktidega sätestatud ülesandeid täitva isiku suhtes, samuti elektrituruseaduse ja maagaasiseaduse tähenduses süsteemi- või bilansihalduri suhtes, kelle ülesandeks on tagada bilanss, juhul kui käesolevas punktis nimetatud ülesannete täitmine eeldab investeerimisteenuse osutamist seoses kaubatuletisinstrumentidega;
 
-- 16) väärtpaberite keskdepositooriumi suhtes Euroopa Parlamendi ja nõukogu määruse (EL) nr 909/2014 artikli 2 lõike 1 punkti 1 või 2 tähenduses, kellel on vastav tegevusluba artiklis 73 sätestatud tingimustel.
+- 16) väärtpaberite keskdepositooriumi suhtes Euroopa Parlamendi ja nõukogu määruse (EL) nr 909/2014 artikli 2 lõike 1 punkti 1 või 2 tähenduses, kellel on vastav tegevusluba artiklis 73 sätestatud tingimustel;
+
+- 17) Euroopa Parlamendi ja nõukogu määruse (EL) 2020/1503 artikli 2 lõike 1 punktis e nimetatud ühisrahastusteenuse osutajate suhtes.
 
 (1¹) Käesoleva paragrahvi lõike 1 punktis 4 sätestatud erandit ei kohaldata isiku suhtes, kes:
 

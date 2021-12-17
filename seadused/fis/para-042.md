@@ -20,6 +20,8 @@
 
 (5²) Makseasutuse järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku või vastava makseasutuse Eesti filiaali poolt Inspektsioonile eelmise aasta kohta esitatud aruannetes kajastatud täidetud või algatatud maksetehingute kogusumma.
 
+(5³) Ühisrahastusteenuse osutaja järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks selle isiku vahendusel kaasatud summad, mis on kajastatud Inspektsioonile eelmise aasta kohta esitatud aruannetes.
+
 (6) Rahastamiskohustuse tekkimisel kalendriaasta kestel võetakse järgneva eelarveaasta järelevalvetasu mahuosa lõppmakse arvutamisel aluseks käesoleva paragrahvi lõigetes 1–3 sätestatud vara, tarbimiskrediidi jääk 31. detsembri seisuga või brutokindlustusmaksete, määratud väljamaksetega tööandja pensionifondi tehtud sissemaksete või maksetehingute kogusumma, arvestades käesoleva seaduse §-s 44¹ sätestatut.
 
 (7) Lõpetamise korral võetakse aluseks likvideerimisbilanss.
