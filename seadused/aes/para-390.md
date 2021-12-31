@@ -12,6 +12,6 @@
 
 (2) Filiaal kustutatakse äriregistrist kohtumääruse alusel selleks seadusega õigustatud isiku või asutuse, samuti muu huvitatud isiku nõudel, kui filiaali tegevuse eesmärk või tegevus on vastuolus seaduse, põhiseadusliku korra või heade kommetega või võlausaldaja taotlusel, kes tõendab, et ei saa oma nõuet, mis tuleneb äriühingu tegutsemisest Eestis, rahuldada äriühingu Eestis oleva vara arvel, samuti muul seaduses sätestatud alusel.
 
-(3) Pärast filiaali registrist kustutamist võib välismaa äriühing Eestis ettevõtjana tegevust jätkata ainult siis, kui ta laseb registrisse kanda uue filiaali. Filiaali kustutamisel registrist võlausaldaja taotlusel võib uue filiaali registrisse kanda ainult siis, kui võlausaldaja nõue on rahuldatud või kui esitatakse võlausaldaja kirjalik nõusolek filiaal registrisse kanda.
+(3) [Kehtetu]
 
-(4) Enne filiaali registrist kustutamist tuleb teostada filiaali likvideerimine, millele kohaldatakse käesoleva seadustiku §-des 369–372, 374–377, 378 1. ja 2. lõikes ja 381–383 sätestatut. Pärast kõigi võlausaldajate nõuete rahuldamist ja raha deponeerimist koostavad likvideerijad lõppbilansi, mis lisatakse filiaali registrist kustutamise avaldusele.
+(4) Välismaa äriühing võib otsustada, et enne filiaali kustutamist viiakse läbi likvideerimine. Filiaali likvideerimisele kohaldatakse tsiviilseadustiku üldosa seaduses juriidilise isiku likvideerimise kohta sätestatut. Likvideerijate äriregistrisse kandmisele kohaldatakse vastavalt käesoleva seadustiku §-s 208 sätestatut.

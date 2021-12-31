@@ -24,6 +24,14 @@
 
 - 8) muud seaduses sätestatud andmed.
 
+(1¹) Filiaali olemasolu korral kantakse äriregistrisse Euroopa Liidu äriregistrite sidestamise süsteemi kaudu saabunud järgmised andmed:
+
+- 1) filiaali kordumatu tunnus Euroopa Liidu äriregistrite sidestamise süsteemis;
+
+- 2) filiaali registrisse kandmise ja registrist kustutamise kuupäev;
+
+- 3) filiaali aadress.
+
 (2) Käesoleva paragrahvi esimese lõike punktis 3¹ nimetatud kande kustutamiseks esitatavale avaldusele tuleb juurde lisada:
 
 - 1) krediidiasutuse või makseasutuse teatis osakapitali sissemaksmise kohta;

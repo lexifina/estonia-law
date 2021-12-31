@@ -10,7 +10,7 @@
 
 - 3) filiaali juhataja volitusi tõendav volikiri või juhataja määramise otsuse ärakiri;
 
-- 4) äriühingu põhikirja või ühingulepingu asukohamaa seaduste kohaselt tõestatud ärakiri, kui põhikirja või ühingulepingu registrile esitamine on nõutav ka ühingu asukohamaal;
+- 4) [Kehtetu]
 
 - 4¹) teave filiaali kavandatud põhitegevusala kohta;
 
