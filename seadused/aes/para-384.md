@@ -1,6 +1,6 @@
 # § 384. Välismaa äriühingu filiaal
 
-(1) Kui välismaa äriühing tahab oma nimel Eestis püsivalt pakkuda kaupu või teenuseid, peab ta äriregistrisse kandma filiaali.
+(1) Välismaa äriühing võib kanda äriregistrisse filiaali.
 
 (2) Filiaal ei ole juriidiline isik. Äriühing vastutab filiaali tegevusest tulenevate kohustuste eest.
 

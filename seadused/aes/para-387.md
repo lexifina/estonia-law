@@ -1,8 +1,8 @@
 # § 387. Äriregistrisse kantavad andmed
 
-Äriregistrisse kantakse:
+(1) Äriregistrisse kantakse:
 
-- 1) filiaali ja äriühingu ärinimed;
+- 1) filiaali nimi, mis koosneb välismaa äriühingu ärinimest ja täiendist ˮEesti filiaalˮ, ning välismaa äriühingu ärinimi;
 
 - 2) filiaali ja äriühingu asukohad ja aadressid;
 
@@ -31,3 +31,5 @@
 - 12) äriühingu majandusaasta algus ja lõpp ning kas ühing peab majandusaasta aruande avaldama;
 
 - 13) muud seaduses sätestatud andmed.
+
+(2) Filiaali juhataja peab hoidma filiaali ja välismaa äriühingu andmed registris ajakohased.
