@@ -35,3 +35,5 @@
 (14) Käesoleva seaduse § 35 redaktsiooni, mis jõustub 2017. aasta 1. jaanuaril, kohaldatakse aruandeperioodidele, mis algavad 2017. aasta 1. jaanuaril või hiljem, ja nende kohta koostatud aruannetele.
 
 (15) Toimkonna juhendid ja üldeeskiri tuleb viia käesoleva seaduse § 3 punktide 1−5 2016. aasta 1. jaanuaril jõustunud redaktsiooniga kooskõlla 2017. aasta 1. jaanuariks.
+
+(16) Käesoleva seaduse § 14¹ lõike 6 ja § 44 muudatused, mis jõustuvad 2021. aasta 31. detsembril, kohalduvad pärast muudatuste jõustumist algavale majandusaastale.

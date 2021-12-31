@@ -18,6 +18,6 @@
 
 (5¹) Riigi või kohaliku omavalitsuse asutus või muu avalikke ülesandeid täitev isik võib andmete esitamisega kaasneva halduskoormuse vähendamise eesmärgil võimaldada raamatupidamiskohustuslasel esitada majandusaasta aruandes ning sellega koos esitatavates dokumentides avaliku sektori andmebaasides ristkasutatavaid andmeid.
 
-(6) Käesoleva paragrahvi lõiget 3 ei kohaldata riigi, riigiraamatupidamiskohustuslase, kohaliku omavalitsuse üksuse, Eestis registreeritud avalik-õigusliku juriidilise isiku ja füüsilisest isikust ettevõtja majandusaasta aruandele ning välismaa äriühingu aruandele, mille esitab filiaali juhataja registrile avaldamiseks.
+(6) Käesoleva paragrahvi lõiget 3 ei kohaldata riigi, riigiraamatupidamiskohustuslase, kohaliku omavalitsuse üksuse, Eestis registreeritud avalik-õigusliku juriidilise isiku ja füüsilisest isikust ettevõtja majandusaasta aruandele, filiaali aruandele ning välismaa äriühingu aruandele, mille esitab filiaali juhataja registrile avaldamiseks.
 
 (7) Käesoleva paragrahvi lõikest 3 ei pea lähtuma raamatupidamiskohustuslane, kes korraldab oma raamatupidamist käesoleva seaduse § 17 lõike 1 punktis 2 nimetatud rahvusvaheliste finantsaruandluse standardite alusel või kelle peamine ja püsiv tegevus on krediidiasutuste seaduse tähenduses finantsteenuste osutamine või kes koostab konsolideerimisgrupi majandusaasta aruande.
