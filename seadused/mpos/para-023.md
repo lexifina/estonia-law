@@ -9,3 +9,5 @@
 (4) Enne 2009. aasta 1. märtsi väljastatud tunnustamise otsus kehtib kuni selle kehtetuks tunnistamiseni või ettevõtte nõuetekohasuse kontrollimise tulemusena selle asendamiseni nõukogu määruse (EÜ) nr 834/2007 artikli 29 ja komisjoni määruse (EÜ) nr 889/2008 XII lisa kohase tunnustamise otsusega 2009. aasta jooksul.
 
 (5) Käesoleva seaduse alusel tunnustatud toitlustusettevõte, mille tunnustamise otsus kehtib 2013. aasta 30. juuni seisuga, loetakse alates 2013. aasta 1. juulist toitlustusettevõtteks, millest on teavitatud käesoleva seaduse § 4¹ kohaselt.
+
+(6) Euroopa Parlamendi ja nõukogu määruse (EL) 2018/848 artikli 35 lõikes 8 nimetatud isiku ettevõte, mis vastab selles artiklis sätestatud tingimustele ja on käesoleva seaduse alusel tunnustatud ning mille tunnustamise otsus kehtib 2022. aasta 1. jaanuari seisuga, loetakse alates sellest kuupäevast ettevõtteks, millest on teavitatud käesoleva seaduse § 4² kohaselt.

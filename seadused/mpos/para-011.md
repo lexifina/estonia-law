@@ -4,12 +4,12 @@
 
 (2) Registri vastutav töötleja on Maaeluministeerium. Volitatud töötleja määratakse registri põhimääruses.
 
-(3) Registri eesmärk on mahepõllumajanduslike nõuete täitmise üle tõhusa järelevalve teostamiseks pidada arvestust isikute ja nende käesoleva seaduse alusel tunnustatud ettevõtete kohta.
+(3) Registri eesmärk on mahepõllumajanduslike nõuete täitmise üle tõhusa järelevalve teostamiseks pidada arvestust isikute ja nende ettevõtete kohta, mis on käesoleva seaduse alusel tunnustatud või millest on käesoleva seaduse kohaselt teavitatud.
 
-(3¹) Registrisse kantakse isiku nimi, registri- või isikukood, isikukoodi puudumise korral sünniaeg, andmed tema elu- või asukoha ja tegevuskoha kohta ning tema kontaktandmed, isiku esindaja olemasolu korral tema nimi ja kontaktandmed ning andmed isiku käesoleva seaduse alusel tunnustatud ettevõtte kohta.
+(3¹) Registrisse kantakse isiku nimi, registri- või isikukood, isikukoodi puudumise korral sünniaeg, andmed tema elu- või asukoha ja tegevuskoha kohta ning tema kontaktandmed, isiku esindaja olemasolu korral tema nimi ja kontaktandmed ning andmed isiku käesoleva seaduse alusel tunnustatud ettevõtte kohta või ettevõtte kohta, millest on käesoleva seaduse kohaselt teavitatud.
 
 (4) [Kehtetu]
 
 (5) Isik, kelle kohta on andmed registrisse kantud, tasub järelevalvetoimingute eest riigilõivu.
 
-(6) Komisjoni määruse (EÜ) nr 889/2008 artiklis 93 nimetatud teabe edastab Euroopa Komisjonile Põllumajandus- ja Toiduamet.
+(6) Euroopa Parlamendi ja nõukogu määruse (EL) 2018/848 artiklis 51 nimetatud teabe edastab Euroopa Komisjonile Statistikaamet.

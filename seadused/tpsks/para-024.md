@@ -15,3 +15,13 @@
 - 2) turustada;
 
 - 3) importida.
+
+(6) Euroopa Parlamendi ja nõukogu määruse (EL) 2018/848, mis käsitleb mahepõllumajanduslikku tootmist ja mahepõllumajanduslike toodete märgistamist ning millega tunnistatakse kehtetuks nõukogu määrus (EÜ) nr 834/2007 (ELT L 150, 14.06.2018, lk 1–92), alusel nõuetekohaseks tunnistatud ja sordilehte kantud mahepõllumajanduslikku heterogeenset paljundusmaterjali ja seemet võib:
+
+- 1) toota;
+
+- 2) turustada;
+
+- 3) importida.
+
+(7) Andmed käesoleva paragrahvi lõikes 6 nimetatud paljundusmaterjali ja seemne kohta avaldatakse sordilehes.
