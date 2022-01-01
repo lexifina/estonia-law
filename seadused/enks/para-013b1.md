@@ -22,4 +22,4 @@
 
 (4) Lõpptarbija poolt lõppkasutajale esitatud arve, mis pole koostatud arvestil põhineva tarbija tegeliku tarbimise või küttekulujaoturi näidu alusel, peab sisaldama teavet selle kohta, kuidas arvel esitatud summa arvutati, ning käesoleva paragrahvi lõike 3 punktides 5 ja 6 sätestatud teavet.
 
-(5) Lõpptarbija peab kaugloetava arvesti või küttekulujaoturi olemasolul lõppkasutajale esitama käesoleva paragrahvi lõikes 3 nimetatud andmed vähemalt üks kord kvartalis, kui lõppkasutaja on seda nõudnud või kui ta on valinud elektroonilise arve. Muudel juhtudel esitatakse nimetatud andmed vähemalt kaks korda aastas.
+(5) Kaugloetava arvesti või küttekulujaoturi olemasolul peab lõpptarbija lõppkasutajale esitama käesoleva paragrahvi lõikes 3 nimetatud andmed vähemalt üks kord kuus. Muudel juhtudel esitatakse nimetatud andmed vähemalt kaks korda aastas.
