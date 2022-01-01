@@ -15,3 +15,5 @@
 (3) Vastutavale kasutajale laienevad käesoleva paragrahvi lõikes 2 sätestatud kohustused seoses tema kasutuses oleva mootorsõidukiga.
 
 (4) Mootorsõiduki omanik ja vastutav kasutaja peavad tagama, et läbisõidumõõdiku näitu ei muudeta eesmärgiga anda mootorsõiduki läbisõidust vale ettekujutus.
+
+(5) Kui mootorsõiduk või selle haagis ei vasta tüübikinnituse nõuetele, selle tüübikinnitus on antud ebaõigete andmete alusel või sellel esineb projekteerimis- või tootmisviga, peab mootorsõiduki või selle haagise omanik või vastutav kasutaja võimaldama valmistajal rakendada parandusmeetmeid, et viia mootorsõiduk või selle haagis nõuetega vastavusse või tagada selle ohutus.
