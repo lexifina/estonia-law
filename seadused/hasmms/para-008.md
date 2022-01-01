@@ -8,4 +8,6 @@
 
 (4) Enne käesoleva seaduse jõustumist antud korraldusloa alusel korraldatava arvloterii hasartmängumaksu määr on kuni 2009. aasta 31. detsembrini 10 protsenti arvloterii loteriipiletite müügist saadud summast.
 
-(5) Käesoleva seaduse § 7 lõiget 9 kohaldatakse ka enne 2018. aasta 1. septembrit kehtivast halduslepingust tulenevate ülesannete üleandmise korral.
+(5) [Kehtetu]
+
+(6) Käesoleva seaduse enne 2022. aasta 1. jaanuari kehtinud redaktsiooni § 7 lõike 2 punktides 2–5 nimetatud sihtotstarbeks ettenähtud ja laekunud vahendeid võib kasutada kuni nende vahendite lõppemiseni.
