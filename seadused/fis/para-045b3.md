@@ -2,7 +2,7 @@
 
 (1) Krediidiasutuse tegevusloa, samuti riigis, mis ei ole Euroopa Majanduspiirkonna lepinguriik (edaspidi kolmas riik), registreeritud krediidiasutuse filiaali asutamiseks Eestis loa taotlemisel tasutakse menetlustasu 1500 eurot.
 
-(2) Kindlustusandja, investeerimisühingu, reguleeritud väärtpaberituru korraldaja, aruandlusteenuse osutaja, väärtpaberiarveldussüsteemi korraldaja, makseasutuse, e-raha asutuse, fondivalitseja, krediidiandja või -vahendaja või ühisrahastusteenuse osutaja tegevusloa taotlemisel tasutakse menetlustasu 1000 eurot.
+(2) Kindlustusandja, investeerimisühingu, reguleeritud väärtpaberituru korraldaja, erandi alusel tegutseva aruandlusteenuse osutaja, väärtpaberiarveldussüsteemi korraldaja, makseasutuse, e-raha asutuse, fondivalitseja, krediidiandja või -vahendaja või ühisrahastusteenuse osutaja tegevusloa taotlemisel tasutakse menetlustasu 1000 eurot.
 
 (3) Kolmandas riigis registreeritud kindlustusandja, investeerimisühingu, makseasutuse, e-raha asutuse, fondivalitseja või krediidiandja või -vahendaja filiaali asutamiseks Eestis, samuti kolmandas riigis registreeritud kindlustusandja, investeerimisühingu, makseasutuse, e-raha asutuse, fondivalitseja või krediidiandja või -vahendaja Eestis piiriüleselt teenuse osutamiseks loa taotlemisel tasutakse menetlustasu 1000 eurot.
 
