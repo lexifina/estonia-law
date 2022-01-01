@@ -1,6 +1,6 @@
 # § 54³. Trahviteate kättetoimetamine
 
-(1) Füüsilisele isikule saadetakse trahviteade posti teel tähtkirjaga isiku rahvastikuregistris märgitud aadressil või muul menetlejale teada oleval aadressil käesoleva seaduse § 41 lõike 3 kohaselt või elektrooniliselt käesoleva seaduse § 41 lõike 4 kohaselt.
+(1) Füüsilisele isikule saadetakse trahviteade posti teel tähtkirjaga isiku rahvastikuregistris märgitud aadressil või muul menetlejale teada oleval aadressil käesoleva seaduse § 41 lõike 3 kohaselt või elektrooniliselt käesoleva seaduse § 41 lõike 4 kohaselt. Kui elektrooniliselt saadetud trahviteate kättesaamist ei kinnitata 15 päeva jooksul alates selle saatmisest, saadetakse trahviteade väljastusteatega tähtkirjana.
 
 (2) Kui mootorsõiduki eest vastutav isik ei ela registrisse kantud aadressil ja tema tegelik viibimiskoht ei ole teada ning trahviteadet ei ole muul viisil võimalik kätte toimetada, võib kohtuväline menetleja trahviteate avaldada ametlikus väljaandes Ametlikud Teadaanded.
 
