@@ -10,6 +10,6 @@
 
 (4) Strateegiaid ja protseduure tuleb regulaarselt ajakohastada, et tagada nende jätkuv proportsionaalsus krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega.
 
-(5) Krediidiasutus esitab Finantsinspektsioonile kord aastas ülevaate sisemise kapitali ja likviidsuse adekvaatsuse hindamise protsessist. Ülevaade koostatakse finantsandmete alusel majandusaasta lõpu seisuga ning see esitatakse hiljemalt neli kuud pärast majandusaasta lõppemist.
+(5) Krediidiasutus esitab Finantsinspektsioonile kord aastas ülevaate sisemise kapitali ja likviidsuse adekvaatsuse hindamise protsessist. Ülevaade koostatakse finantsandmete alusel majandusaasta lõpu seisuga ning see esitatakse hiljemalt kolm kuud pärast majandusaasta lõppemist.
 
 (6) Finantsinspektsioon võib kehtestada käesoleva paragrahvi lõikes 5 sätestatust erineva ülevaate esitamise sageduse ja kuupäeva, millise seisuga finantsandmete alusel tuleb ülevaade koostada.
