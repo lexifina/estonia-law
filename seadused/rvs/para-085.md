@@ -16,11 +16,11 @@
 
 - 7) punktides 1–4 nimetatud äriühingu ja sihtasutuse nõukogu liikme tagasikutsumisel nõukogust ei maksta talle hüvitist;
 
-- 8) kui punktides 1–4 nimetatud äriühingu ja sihtasutuse puhul käesoleva seaduse § 84 lõike 2 punktis 1 või 2 nimetatud kohustust ei täideta, võib tasu määranud isik või organ otsustada peatada tasu maksmise nõukogu esimehele või vähendada tasu proportsionaalselt perioodiga, mille jooksul nimetatud kohustust ei täidetud;
+- 8) kui punktides 3 ja 4 nimetatud sihtasutuse puhul käesoleva seaduse § 84 lõike 2 punktis 1 või 2 nimetatud kohustust ei täideta, võib tasu määranud isik otsustada peatada tasu maksmise nõukogu esimehele või vähendada tasu proportsionaalselt perioodiga, mille jooksul nimetatud kohustust ei ole täidetud;
 
 - 9) [Kehtetu]
 
-(1¹) Käesoleva paragrahvi lõike 1 punkti 8 kohase tasu maksmise peatamise aluseks on tasu määranud isiku või organi kirjalik teade äriühingu või sihtasutuse juhatusele, milles näidatakse ära periood, mille eest nõukogu esimehele tasu ei maksta. Ettepaneku nõukogu esimehele tasu maksmise peatamiseks või tasu vähendamiseks võib osaluse valitsejale või asutajaõiguste teostajale teha ka valdkonna eest vastutav minister.
+(1¹) Käesoleva paragrahvi lõike 1 punkti 8 kohase tasu maksmise peatamise aluseks on tasu määranud isiku kirjalik teade sihtasutuse juhatusele, milles näidatakse ära periood, mille eest nõukogu esimehele tasu ei maksta. Ettepaneku nõukogu esimehele tasu maksmise peatamiseks või tasu vähendamiseks võib asutajaõiguste teostajale teha ka valdkonna eest vastutav minister.
 
 (1²) Riigi osalusega äriühingu nõukogu liikmetele makstava tasu suuruse otsustamisel lähtub osaluse valitseja nimetamiskomitee ettepanekust.
 

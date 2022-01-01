@@ -6,7 +6,11 @@
 
 (3) Riigi poolt vallasasja hõivamise korraldajaks on riigivara valitseja, kes on õigustatud vallasasja hõivama.
 
-(4) Riigipoolne vara pärimise korraldaja Eestis läbiviidava pärimismenetluse korral on Rahandusministeerium. Kui pärimismenetlus viiakse läbi välisriigis, on riigipoolne vara pärimise korraldaja Välisministeerium. Riigi päritud kinnisvara valitseja määrab Vabariigi Valitsus.
+(4) Riigi poolt vara pärimisel on pärimise korraldaja ja riigivara valitseja pärast vara omandamist:
+
+- 1) Rahandusministeerium, kui pärimismenetlus viiakse läbi Eestis;
+
+- 2) Välisministeerium, kui pärimismenetlus viiakse läbi välisriigis.
 
 (5) Kui õigusaktides ei ole sätestatud teisiti, on kriminaalasjas kohtuotsuse või -määrusega, väärteoasjas kohtuvälise menetleja otsuse või määrusega või kohtuotsuse või -määrusega konfiskeeritud vara (edaspidi konfiskeeritud vara) valitseja:
 

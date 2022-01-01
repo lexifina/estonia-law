@@ -6,9 +6,9 @@
 
 - 2) ministeeriumi seisukoht, kelle valitsemisalasse kuuluvad küsimused, millega eraõiguslik isik, kellele vara üle antakse, tegeleb või tegelema hakkab;
 
-- 3) äriühingu nelja aasta äriplaan koos nelja aasta finantsplaaniga;
+- 3) äriühingu äriplaan koos finantsplaaniga, mis hõlmavad vähemalt järgmist nelja aastat;
 
-- 4) sihtasutusele ja mittetulundusühingule seatavate eesmärkide saavutamise tegevuskava koos nelja aasta finantsplaaniga;
+- 4) sihtasutusele ja mittetulundusühingule seatavate eesmärkide saavutamise tegevuskava koos vähemalt järgmise nelja aasta finantsplaaniga;
 
 - 5) äriühingu aktsia- või osakapitali suurendamisel aktsia- või osakapitali suurendamise põhjus ning sellekohased finants- ja tasuvusarvutused;
 

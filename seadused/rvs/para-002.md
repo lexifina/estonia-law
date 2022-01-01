@@ -18,4 +18,8 @@
 
 (8) Käesolevat seadust ei kohaldata riigi osalemisele välislepingute alusel moodustatud finantsinstitutsioonides ja välisriigi eraõiguslikes juriidilistes isikutes, kui riigi osalemine tuleneb Euroopa Liidu õigusaktist või välislepingust.
 
-(9) Riigi osalusega äriühingu puhul, mille väärtpaberid on noteeritud reguleeritud väärtpaberiturul või mille väärtpaberite noteerimiseks on esitatud avaldus, ei kohaldata käesoleva seaduse sätteid, mis ei ole kooskõlas reguleeritud väärtpaberiturul kehtivate äriühingu juhtimise, teabe avalikustamise ja erikontrolli tegemise nõuetega.
+(9) Käesoleva seaduse sätteid, mis ei ole kooskõlas reguleeritud väärtpaberiturul kehtivate äriühingu juhtimise, teabe avalikustamise ja erikontrolli tegemise nõuetega, ei kohaldata:
+
+- 1) riigi osalusega äriühingu või tema konsolideerimisgruppi kuuluva tütarettevõtja suhtes, mille väärtpaberid on noteeritud reguleeritud väärtpaberiturul või mille väärtpaberite noteerimiseks on esitatud avaldus;
+
+- 2) käesoleva lõike punktis 1 nimetatud äriühingu konsolideerimisgruppi kuuluva tütarettevõtja suhtes.

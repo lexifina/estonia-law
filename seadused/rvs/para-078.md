@@ -38,6 +38,6 @@
 
 - 2) selle ministeeriumi seisukoht, kelle valitsemisalasse kuuluvad küsimused, millega sihtasutus või mittetulundusühing, kellele vara üle antakse, tegeleb või tegelema hakkab;
 
-- 3) sihtasutuse nõukogu või mittetulundusühingu pädeva organi kinnitatud järgmise nelja aasta strateegia, investeeringute kava ja finantsprognoosid, millele lisatakse kasumiaruanne, bilanss ja rahavoogude aruanne majandusaasta lõpu seisuga;
+- 3) sihtasutuse või mittetulundusühingu asutamisel selle kavandatav strateegia või sihtasutuse nõukogu või mittetulundusühingu pädeva organi kinnitatud jooksva ja vähemalt järgmise nelja aasta strateegia, investeeringute kava ning finantsplaan, mis sisaldab kasumiaruannet, bilanssi ja rahavoogude aruannet eelneva majandusaasta lõpu seisuga;
 
 - 4) sihtasutuse sihtkapitali suurendamisel sihtkapitali suurendamise põhjus ning sellekohased finants- ja tasuvusarvutused.

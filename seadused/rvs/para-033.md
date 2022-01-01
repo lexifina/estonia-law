@@ -12,6 +12,8 @@
 
 - 3) vara on vajalik mittetulundusühingule või sihtasutusele tema põhikirjas sätestatud pääste-, haridus-, teadus-, kultuuri-, keele- või noorsootööga seotud ülesande täitmiseks või tervishoiu- või sotsiaalteenuse osutamiseks või muul avalikul eesmärgil;
 
+- 3¹) vara on vajalik kohaliku omavalitsuse üksusele, avalik-õiguslikule juriidilisele isikule või eraõiguslikule juriidilisele isikule hädaolukorra, eriolukorra, kõrgendatud kaitsevalmiduse, erakorralise seisukorra või sõjaseisukorra ajal tema ülesannete täitmiseks või muul avalikul eesmärgil;
+
 - 4) [Kehtetu]
 
 - 5) vallasasi on vajalik rahvusvahelises koostöös osalemiseks või arengukoostööprojekti elluviimiseks;
@@ -36,4 +38,8 @@
 
 (9) Valdkonna eest vastutav minister võib otsustada, et käesoleva paragrahvi lõikes 3 nimetatud hüvitist ei tule maksta, kui riigilt omandatud kinnisasi võõrandatakse riigi äriühingule, riigi sihtasutusele, riigi mittetulundusühingule või avalik-õiguslikule juriidilisele isikule, või koormatakse hoonestusõigusega nimetatud isikute kasuks eesmärgi või ülesande täitmiseks, milleks riik kinnisasja käesoleva paragrahvi lõike 1 punktis 1, 1², 2 või 3 nimetatud isikule võõrandas.
 
-(10) Vabariigi Valitsus võib kinnisasja või piiratud asjaõiguse tasuta või alla hariliku väärtuse võõrandamise nõusoleku andmisel otsustada, et käesoleva paragrahvi lõikes 3 nimetatud hüvitist ei tule tasuda, kui koos varaga antakse üle avaliku ülesande täitmise kohustus ning hüvitise tasumine oleks vastuolus riigilt omandatud kinnisasja omandamise aluseks olnud kokkulepetega.
+(10) Vabariigi Valitsus võib kinnisasja või piiratud asjaõiguse tasuta või alla hariliku väärtuse võõrandamise nõusoleku andmisel otsustada, et käesoleva paragrahvi lõikes 3 nimetatud hüvitist ei tule tasuda, kui:
+
+- 1) koos varaga antakse üle avaliku ülesande täitmise kohustus ning hüvitise tasumine oleks vastuolus riigilt omandatud kinnisasja omandamise aluseks olnud kokkulepetega;
+
+- 2) riigilt omandatud kinnisasja võõrandab või koormab hoonestusõigusega käesoleva paragrahvi lõike 1 punktis 1, 2 või 3 nimetatud isik, kellelt riik on selle varem tasuta või alla hariliku väärtuse omandanud.

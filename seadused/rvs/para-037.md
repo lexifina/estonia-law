@@ -22,7 +22,9 @@
 
 (4) Vabariigi Valitsuse nõusolekut ei pea taotlema, kui:
 
-- 1) võõrandatav riigi osalus äriühingus on väiksem kui 10 protsenti äriühingu aktsia- või osakapitalist ja selle osaluse suurus nimiväärtuses on väiksem kui 1 000 000 eurot;
+- 1) võõrandatav riigi osalus äriühingus on väiksem kui 10 protsenti äriühingu aktsia- või osakapitalist ja selle osaluse suurus nimiväärtuses koos ülekursiga on väiksem kui 1 000 000 eurot;
+
+- 1¹) võõrandatav riigi osalus äriühingus on omandatud Vabariigi Valitsuse volituseta;
 
 - 2) riigivara antakse üle mitterahalise sissemaksena riigi äriühingule kalendriaasta jooksul kokku harilikus väärtuses, mis ei ületa 10 protsenti aktsia- või osakapitalist nimiväärtuses ja selle harilik väärtus on alla 30 000 euro;
 

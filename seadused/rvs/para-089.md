@@ -12,7 +12,7 @@
 
 - 5) nõukogu peab kehtestama nõukogu töökorra;
 
-- 6) nõukogu peab järgima käesoleva seaduse § 88 lõike 3 alusel valdkonna eest vastutava ministri kehtestatud nõudeid riigi äriühingu ja riigi asutatud sihtasutuse nõukogu koosoleku protokolli koostamise ja protokolli kantavate andmete kohta, samuti § 84 lõike 2 punktides 1 ja 2 nimetatud andmete esitamise kohta, kui need on kehtestatud;
+- 6) nõukogu peab järgima käesoleva paragrahvi lõike 3 alusel kehtestatud nõudeid, kui need on kehtestatud;
 
 - 7) nõukogu koosoleku protokolli peavad allkirjastama kõik koosolekust osavõtnud nõukogu liikmed;
 
@@ -23,3 +23,5 @@
 - 10) nõukogu peab enne majandusaasta aruande heakskiitmist ära kuulama raamatupidamise aastaaruannet auditeerinud vandeaudiitori.
 
 (2) [Kehtetu]
+
+(3) Valdkonna eest vastutav minister võib määrusega kehtestada nõuded riigi asutatud sihtasutuse nõukogu koosoleku protokolli kantavate andmete ja protokolli vormi, samuti käesoleva seaduse § 84 lõike 2 punktides 1 ja 2 nimetatud andmete esitamise kohta.

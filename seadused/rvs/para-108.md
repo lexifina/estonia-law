@@ -17,3 +17,7 @@
 (8) Riigieelarve seaduse tähenduses keskvalitsusse kuuluva riigi osalusega äriühingu ja riigi asutatud sihtasutuse osaluse valitseja või asutajaõiguste teostaja peab hoolitsema, et eelnimetatud äriühingu ja sihtasutuse põhikirjad viiakse käesoleva seaduse § 75 lõikega 3¹ või § 79 lõikega 2 kooskõlla 2014. aasta 1. maiks.
 
 (9) Osaluse valitsejad ja asutajaõiguste teostajad viivad riigi osalusega äriühingute ja riigi asutatud sihtasutuste põhikirjad käesoleva seaduse 2017. aasta 1. juulil jõustuva redaktsiooniga vastavusse hiljemalt 2017. aasta 20. septembriks.
+
+(10) Osaluse valitsejad ja asutajaõiguste teostajad viivad riigi osalusega äriühingute ja riigi asutatud sihtasutuste põhikirjad käesoleva seaduse 2022. aasta 1. jaanuaril jõustunud redaktsiooniga vastavusse hiljemalt 2022. aasta 30. juuniks.
+
+(11) Käesoleva seaduse § 8 lõikes 1¹ nimetatud osaluspoliitika põhimõtted kinnitatakse esimest korda hiljemalt 2024. aastal.

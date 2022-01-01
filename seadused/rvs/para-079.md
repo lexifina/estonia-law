@@ -18,8 +18,12 @@
 
 - 8) riigi sihtasutus ei või anda laenu, tagada kolmandate isikute kohustusi, sõlmida krediidi- või finantseerimisasutustega hoiulepinguid ega paigutada oma rahalisi vahendeid finantsvarasse, sealhulgas väärtpaberitesse, välja arvatud juhul, kui selline õigus tuleneb põhikirjast.
 
-(2) Riigieelarve seaduse tähenduses keskvalitsusse kuuluva riigi asutatud sihtasutuse asutajaõiguste teostaja peab oma asutajaõiguste teostamisel hoolitsema, et nimetatud sihtasutuse põhikirjas on sätestatud järgmised erisused:
+(2) Riigi asutatud sihtasutuse asutajaõiguste teostaja peab oma asutajaõiguste teostamisel hoolitsema, et:
 
-- 1) sihtasutuse kõikide tulude ja kulude kohta koostatakse tasakaalus eelarve, mis peab vastama sihtasutuse finantsplaanile, riigieelarve seaduse §-s 6 esitatud eelarvepositsiooni reeglitele, §-s 10 esitatud netovõlakoormuse reeglile ning § 11 alusel kehtestatud piirangutele;
+- 1) riigieelarve seaduse tähenduses keskvalitsuse allsektorisse kuuluva sihtasutuse põhikirjas on sätestatud, et kõigi tulude ja kulude kohta koostatakse tasakaalus eelarve, mis peab vastama sihtasutuse finantsplaanile, riigieelarve seaduse §-s 6 esitatud eelarvepositsiooni reeglitele, §-s 10 esitatud netovõlakoormuse reeglile ning § 11 alusel kehtestatud piirangutele;
 
-- 2) sihtasutus koostab ja esitab igal aastal riigieelarve seaduse §-s 12 sätestatud nõuetele vastavalt finantsplaani, mis on aluseks sihtasutuse eelarve koostamisel.
+- 2) sihtasutuse põhikirjas on sätestatud, et sihtasutus koostab ja esitab igal aastal riigieelarve seaduse §-s 12 sätestatud nõuetele vastavalt nõukogu kinnitatud finantsplaani, mis on sihtasutuse eelarve koostamise aluseks.
+
+(3) Kui riigi sihtasutus vastab audiitortegevuse seaduse § 99 lõikes 1 sätestatud tingimustele, peab asutajaõiguste teostaja oma asutajaõiguste teostamisel hoolitsema, et sihtasutuse põhikirjas on sätestatud kohustus rakendada sihtasutuse juhtimisel jätkusuutliku ja vastutustundliku tegevuse põhimõtteid ning kirjeldada nende järgimist majandusaasta aruandes.
+
+(4) Kui riigi sihtasutus vastab riigihangete seaduse § 12 tähenduses riigi kontrollitava juriidilise isiku tunnustele, peab asutajaõiguste teostaja oma asutajaõiguste teostamisel hoolitsema, et sihtasutuse põhikirjas on sätestatud tema kohustus korraldada oma arvestusteenuseid Riigi Tugiteenuste Keskuse kaudu. Muul viisil võib selline riigi sihtasutus korraldada arvestusteenuseid üksnes kokkuleppel Rahandusministeeriumiga.
