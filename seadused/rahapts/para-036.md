@@ -10,7 +10,7 @@
 
 - 3) majandus- või kutsetegevuses tehtavas tehingus või ametitoimingus osalev isik, ametiteenust kasutav isik või klient on pärit suure riskiga kolmandast riigist või tema elu- või asukoht või makse saaja makseteenuse pakkuja asukoht on suure riskiga kolmandas riigis;
 
-- 4) klient või tehingus osalev isik või ametiteenust kasutav isik on pärit sellisest riigist või territooriumilt või tema elu- või asukoht või makse saaja makseteenuse pakkuja asukoht on riigis või territooriumil, kus usaldusväärsete allikate, nagu vastastikuste hindamiste, aruannete või avaldatud järelaruannete kohaselt ei ole kehtestatud rahapesu ja terrorismi rahastamise tõkestamise tõhusaid süsteeme, mis on kooskõlas rahapesu tõkestamise nõukoja soovitustega, või mida loetakse madala maksumääraga territooriumiks.
+- 4) klient või tehingus osalev isik või ametiteenust kasutav isik on pärit sellisest riigist või territooriumilt või tema elu- või asukoht või makse saaja makseteenuse pakkuja asukoht on riigis või territooriumil, kus usaldusväärsete allikate, nagu vastastikuste hindamiste, aruannete või avaldatud järelaruannete kohaselt ei ole kehtestatud rahapesu ja terrorismi rahastamise tõkestamise tõhusaid süsteeme, mis on kooskõlas rahapesu tõkestamise nõukoja soovitustega, või mis on kantud maksualast koostööd mittetegevate jurisdiktsioonide Euroopa Liidu loetellu.
 
 (3) Kohustatud isik kohaldab hoolsusmeetmeid tugevdatud korras ka siis, kui käesoleva seaduse § 20 lõike 6 alusel ning §-dele 11, 13 ja 37 tuginedes koostatud riskihinnangus on tuvastatud, et selle majandus- või kutsetegevuse, valdkonna või asjaolude korral on tegemist tavapärasest suurema rahapesu või terrorismi rahastamise riskiga olukorraga.
 

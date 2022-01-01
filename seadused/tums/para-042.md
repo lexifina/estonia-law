@@ -1,6 +1,6 @@
 # § 42. Tulumaksu kinnipidamisel tehtavad mahaarvamised
 
-(1) Residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse maksumaksja kirjaliku avalduse alusel igas kalendrikuus enne kinnipeetava tulumaksu arvutamist maha summa, mis on arvutatud järgmise valemi kohaselt: 500 – 500 / 900 × (väljamakse – 1200). Nimetatud summa ei või olla väiksem kui null ja suurem kui 500. Maksumaksja võib oma avalduses ette näha väiksema summa mahaarvamise.
+(1) Lepinguriigi residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse maksumaksja kirjaliku avalduse alusel igas kalendrikuus enne kinnipeetava tulumaksu arvutamist maha summa, mis on arvutatud järgmise valemi kohaselt: 500 – 500 / 900 × (väljamakse – 1200). Nimetatud summa ei või olla väiksem kui null ja suurem kui 500. Maksumaksja võib oma avalduses ette näha väiksema summa mahaarvamise.
 
 (1¹) [Kehtetu]
 

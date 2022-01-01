@@ -18,7 +18,7 @@
 
 - 8) kindlustushüvitised ja väljamaksed pensionifondist (§-d 20, 20¹ ja 21);
 
-- 9) madala maksumääraga territooriumil asuva juriidilise isiku tulu (§ 22).
+- 9) maksualast koostööd mittetegevas jurisdiktsioonis asuva juriidilise isiku tulu (§ 22).
 
 (2) Füüsilise isiku maksustatava tulu hulka ei kuulu §-de 48–53 alusel maksustatavad erisoodustused, kingitused ja annetused, dividendid või muud kasumieraldised, välja arvatud § 50¹ alusel maksustatavad dividendid ja kasumieraldised ning dividendid ja muud kasumieraldised, mis on makstud kasumist, mis teeniti §-s 52¹ sätestatud korra rakendamisel.
 
