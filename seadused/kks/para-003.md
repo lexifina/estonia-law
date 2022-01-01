@@ -36,7 +36,7 @@
 
 - 2) päästesündmuse lahendamisse päästeseaduses sätestatud korras;
 
-- 3) politsei ja piirivalve seaduse § 3 lõike 1 punktides 1, 4–6 ja 8 ning hädaolukorra seaduse § 16 lõikes 3 sätestatud politsei ülesannete täitmisse.
+- 3) politsei ja piirivalve seaduse § 3 lõike 1 punktides 1, 4–6 ja 8 ning hädaolukorra seaduse § 16 lõikes 3 sätestatud ülesannete täitmisse.
 
 (2) Kaitseväge võib käesoleva paragrahvi lõigetes 1¹ ja 1² nimetatud ülesannetesse täitmisse kaasata üksnes juhul, kui asjaomane asutus ei saa õigel ajal või üldse mitte seda ülesannet täita ja puuduvad muud vahendid ülesande täitmiseks.
 
