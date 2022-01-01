@@ -1,7 +1,7 @@
 # § 63. Äriregistri kande muutmine
 
-(1) Füüsilisest isikust ettevõtja, täisühingu või usaldusühingu kohta äriregistrisse kantud andmete muutmise või täiendamise eest tasutakse riigilõivu 4 eurot.
+(1) Füüsilisest isikust ettevõtja, täisühingu või usaldusühingu kohta äriregistrisse kantud andmete muutmise või täiendamise eest tasutakse riigilõivu 10 eurot.
 
-(2) Osaühingu, aktsiaseltsi, tulundusühistu või välismaa äriühingu filiaali kohta äriregistrisse muudatuse kandmise eest tasutakse riigilõivu 18 eurot.
+(2) Osaühingu, aktsiaseltsi, tulundusühistu või välismaa äriühingu filiaali kohta äriregistrisse muudatuse kandmise eest tasutakse riigilõivu 25 eurot.
 
-(3) Hooneühistu kohta registrisse kantud andmete muutmise või täiendamise eest tasutakse riigilõivu 7 eurot.
+(3) Hooneühistu kohta registrisse kantud andmete muutmise või täiendamise eest tasutakse riigilõivu 10 eurot.

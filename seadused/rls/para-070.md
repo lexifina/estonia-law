@@ -6,7 +6,7 @@
 
 (3) Pandisumma vähendamise registrisse kandmise eest tasutakse riigilõivu 0,2 protsenti taotletavast pandisummast, kuid mitte alla 32 euro ja mitte üle 2560 euro.
 
-(4) Kommertspandi kustutamise eest tasutakse riigilõivu 7 eurot.
+(4) Kommertspandi kustutamise eest tasutakse riigilõivu 10 eurot.
 
 (5) Muude kommertspandi andmete muutmise või täiendamise eest tasutakse riigilõivu 32 eurot.
 
