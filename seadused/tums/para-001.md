@@ -16,4 +16,4 @@
 
 (7) Paragrahvi 53 lõikes 8 ja §-s 54³ sätestatud tingimustel maksustatakse tulumaksuga mitteresidendist äriühingu Eestis asuva püsiva tegevuskoha või residendist äriühingu välismaise kontrollitava äriühingu kasum.
 
-(8) Paragrahvi 53 lõikes 9 ja §-s 54⁷ sätestatud tingimustel maksustatakse tulumaksuga mitteresidendist äriühingu Eestis asuva püsiva tegevuskoha või residendist äriühingu maksustamise ebakõla põhjustanud summa.
+(8) Paragrahvi 53 lõikes 9 ning §-des 54⁷ ja 54⁸ sätestatud tingimustel maksustatakse tulumaksuga mitteresidendist äriühingu Eestis asuva püsiva tegevuskoha või residendist äriühingu maksustamise ebakõla põhjustanud summa.

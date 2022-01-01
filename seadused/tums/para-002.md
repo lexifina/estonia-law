@@ -8,4 +8,4 @@
 
 (4) Paragrahvi 1 lõigetes 4 ja 6–8 nimetatud tulumaksu maksja on mitteresidendist juriidiline isik, kellel on Eestis püsiv tegevuskoht (§ 7).
 
-(5) Tulumaksu maksja ei ole usaldusfond investeerimisfondide seaduse § 8 tähenduses.
+(5) Tulumaksu maksja ei ole usaldusfond investeerimisfondide seaduse § 8 tähenduses, välja arvatud §-s 54⁸ nimetatud tulu korral.
