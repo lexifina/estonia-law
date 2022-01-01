@@ -18,6 +18,8 @@
 
 - 3) postiteenuse kasutaja õiguste kaitse.
 
+(2¹) Ettevõtja maksab järelevalvetasu konkurentsiseaduses sätestatud alustel ja korras.
+
 (3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
 (4) [Kehtetu]

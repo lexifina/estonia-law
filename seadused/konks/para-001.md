@@ -4,6 +4,8 @@
 
 (2) Käesolevat seadust kohaldatakse ka juhul, kui konkurentsi kahjustamisele suunatud tegevus või tegevusetus toimub väljaspool Eesti territooriumi, kuid kahjustab konkurentsi Eesti territooriumil.
 
+(2¹) Käesoleva seaduse 7¹. peatükk sätestab eriseadustega reguleeritud turgudel tegutsevatele ettevõtjatele järelevalvetasu maksmise kohustuse.
+
 (3) Käesolev seadus ei reguleeri suhteid tööjõuturul.
 
 (3¹) Käesolevas seaduses ettenähtud tsiviilkohtumenetlusele kohaldatakse tsiviilkohtumenetluse seadustiku sätteid, arvestades käesoleva seaduse erisusi.
