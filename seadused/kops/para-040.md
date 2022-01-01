@@ -8,4 +8,4 @@
 
 (3) Käesoleva paragrahvi lõikes 1 nimetamata juhtudel on isikul õigus taotleda väljamakset pensionifondist ja pensioni investeerimiskontolt käesoleva seaduse §-s 43¹ sätestatud tingimustel ja korras.
 
-(4) Käesoleva paragrahvi lõikes 1¹ sätestatud õiguse tuvastamiseks ja tulumaksuseaduse § 20¹ lõike 3 punkti 1 kohaldamiseks väljamaksete tegemisel on registripidajal õigus koguda ja töödelda sotsiaalkaitse infosüsteemi andmeid töövõimetuspensionäride kohta, kellele on avatud pensionikonto käesoleva seaduse § 17 alusel. Puuduva töövõimega isikute kohta vahetab registripidaja andmeid Töötukassaga.
+(4) Käesoleva paragrahvi lõikes 1¹ sätestatud õiguse tuvastamiseks ja tulumaksuseaduse § 20¹ lõike 3 punkti 1 kohaldamiseks väljamaksete tegemisel on registripidajal õigus saada Sotsiaalkindlustusametilt andmeid töövõimetuspensionäride kohta, kellele on avatud pensionikonto käesoleva seaduse § 17 alusel, ja Eesti Töötukassalt (edaspidi töötukassa) andmeid isikute kohta, kellel on tuvastatud osaline või puuduv töövõime.
