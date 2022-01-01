@@ -90,7 +90,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 35) notarile, kui see on vajalik pärimisseaduses sätestatud ülesannete täitmiseks;
 
-- 36) ajutisele pankrotihaldurile või pankrotihaldurile ulatuses, mis on vajalik pankrotiseaduses sätestatud ülesannete täitmiseks;
+- 36) ajutisele pankrotihaldurile, pankrotihaldurile ja Konkurentsiameti maksejõuetuse teenistusele ulatuses, mis on vajalik pankrotiseaduses sätestatud ülesannete täitmiseks;
 
 - 37) notari ja kohtutäituri kohta valdkonna eest vastutavale ministrile notarite ja kohtutäiturite ametitegevuse korraldamiseks ja järelevalve teostamiseks;
 
