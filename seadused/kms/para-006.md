@@ -14,6 +14,6 @@
 
 - 2) vahetult järgneb kauba toimetamine ühendusevälisesse riiki, mis on liidu tolliterritooriumi osa, ja kaup on kuni selle Eestist väljatoimetamiseni tolli järelevalve all.
 
-(3) Kauba import toimub Eestis, kui käesoleva paragrahvi lõikes 1 nimetatud tolliprotseduurile suunamine toimub Eestis.
+(3) Kauba import toimub Eestis, kui käesoleva paragrahvi lõikes 1 nimetatud tolliprotseduurile suunamine toimub Eestis või kui muul juhul on tekkinud tollivõlg ja kaup on toimetatud Eestisse.
 
 (4) Eestis toimuv kauba import on ka liidu tollistaatusega kauba toimetamine Eestisse ühendusevälisest riigist, mis on liidu tolliterritooriumi osa.
