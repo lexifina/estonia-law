@@ -1,15 +1,17 @@
 # § 60. Halduskohtumenetluse toimingud
 
-(1) Halduskohtule kaebuse esitamisel tasutakse riigilõivu 15 eurot.
+(1) Halduskohtule kaebuse esitamisel tasutakse riigilõivu 20 eurot.
 
-(2) Halduskohtule kahju hüvitamiseks või alusetu rikastumise teel saadu tagastamiseks kaebuse esitamisel tasutakse riigilõivu kolm protsenti summast, mille väljamõistmist taotletakse, või vara väärtusest, mille tagastamiseks kohustamist taotletakse, kuid mitte alla 15 euro ja mitte üle 750 euro.
+(2) Halduskohtule kahju hüvitamiseks või alusetu rikastumise teel saadu tagastamiseks kaebuse esitamisel tasutakse riigilõivu kolm protsenti summast, mille väljamõistmist taotletakse, või vara väärtusest, mille tagastamiseks kohustamist taotletakse, kuid mitte alla 20 euro ja mitte üle 1050 euro.
 
-(3) Kaebuse esitamisel rahalise hüvitise maksmiseks või kahju hüvitamiseks, kui nõutava hüvitise summa jäetakse kaebuses märkimata ning taotletakse õiglast hüvitist kohtu äranägemisel, tasutakse riigilõivu 250 eurot.
+(3) Kaebuse esitamisel rahalise hüvitise maksmiseks või kahju hüvitamiseks, kui nõutava hüvitise summa jäetakse kaebuses märkimata ning taotletakse õiglast hüvitist kohtu äranägemisel, tasutakse riigilõivu 350 eurot.
 
-(4) Kaebuse esitamisel maksuhalduri või muu asutuse tegevuse peale maksusumma, sunniraha või muu makse määramisel ja sanktsiooni rakendamisel või nende sissenõudmisel või tagamisel tasutakse riigilõivu kolm protsenti vaidlustatavast summast, kuid mitte alla 15 euro ja mitte üle 750 euro.
+(4) Kaebuse esitamisel maksuhalduri või muu asutuse tegevuse peale maksusumma, sunniraha või muu makse määramisel ja sanktsiooni rakendamisel või nende sissenõudmisel või tagamisel tasutakse riigilõivu kolm protsenti vaidlustatavast summast, kuid mitte alla 20 euro ja mitte üle 1050 euro.
 
 (5) Halduskohtule hankeasjas kaebuse esitamisel tasutakse riigilõivu käesoleva seaduse §-s 258 sätestatud määras.
 
-(6) Halduskohtule esialgse õiguskaitse taotluse esitamisel tasutakse riigilõivu 15 eurot.
+(6) Halduskohtule esialgse õiguskaitse taotluse esitamisel tasutakse riigilõivu 20 eurot.
 
 (7) Halduskohtu otsuse peale apellatsioonkaebuse esitamisel tasutakse riigilõivu sama palju, kui tuleb tasuda kaebuse esialgsel esitamisel halduskohtule, arvestades apellatsioonkaebuse ulatust.
+
+(8) Riigikohtule kassatsioonkaebuse ja teistmisavalduse esitamisel tasutakse riigilõivu 50 eurot.
