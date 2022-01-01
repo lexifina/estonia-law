@@ -14,7 +14,9 @@
 
 - 6) pidama nõudmiseni varuga seotud tehingute ja toimingute arvestust, võttes arvesse käesoleva seaduse § 7 lõike 1 punktis 4 ja lõike 2 punktides 12–14 ning § 8 lõigetes 6 ja 7 sätestatut;
 
-- 7) pidama arvestust oma internetipõhise kauplemiskoha kaudu võimaldatud kauba võõrandamise ja teenuse osutamise kohta maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule ning erandina käesoleva lõike punktist 1 säilitama neid andmeid kümme aastat alates käibe toimumise aasta lõpust.
+- 7) pidama arvestust oma internetipõhise kauplemiskoha kaudu võimaldatud kauba võõrandamise ja teenuse osutamise kohta maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule ning erandina käesoleva lõike punktist 1 säilitama neid andmeid kümme aastat alates käibe toimumise aasta lõpust;
+
+- 8) pidama käesoleva seaduse §-s 29¹ nimetatud osaliselt või täielikult tasumata arvetega seotud arvestust.
 
 (2) Maksukohustuslasena registreeritud investeeringukulla müüja on kohustatud pidama arvestust kõigi investeeringukullaga seotud tehingute ja investeeringukulla ostjate kohta ning säilitama iga tehingut käsitleva dokumentatsiooni viie aasta jooksul, alates tehingu toimumise päevast.
 
