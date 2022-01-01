@@ -16,7 +16,9 @@
 
 - 6) soolise võrdõiguslikkuse ja võrdse kohtlemise volinik – viieks aastaks;
 
-- 7) Konkurentsiameti peadirektor – viieks aastaks.
+- 7) Konkurentsiameti peadirektor – viieks aastaks;
+
+- 8) Konkurentsiameti maksejõuetuse teenistuse juhataja – viieks aastaks.
 
 (3) Kui käesoleva paragrahvi lõike 2 punkti 2 alusel määratud ajaks ametikohale nimetatud ametnik nimetatakse samale ametikohale määratud ajaks järjest rohkem kui kaks korda või kui tema teenistustähtaega pikendatakse rohkem kui üks kord viie aasta jooksul, loetakse ametnik ametikohale nimetatuks määramata ajaks. Isiku nimetamist samale ametikohale loetakse järjestikuseks, kui ametikohalt vabastamise ja ametikohale nimetamise vaheline aeg ei ületa 60 kalendripäeva.
 

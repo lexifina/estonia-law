@@ -60,7 +60,7 @@
 
 - 5¹) Kohtutäiturite ja Pankrotihaldurite Kojale Euroopa Parlamendi ja nõukogu määruse (EL) nr 655/2014, millega luuakse pangakontode Euroopa arestimismääruse menetlus, et hõlbustada võlgade piiriülest sissenõudmist tsiviil- ja kaubandusasjades (ELT L 189, 27.06.2014, lk 59–92), artiklis 14 sätestatud teabeasutuse ülesannete täitmiseks;
 
-- 6) ajutisele haldurile ja pankrotihaldurile pankrotiseaduses sätestatud ülesannete täitmiseks;
+- 6) ajutisele haldurile, pankrotihaldurile ja Konkurentsiameti maksejõuetuse teenistusele pankrotiseaduses sätestatud ülesannete täitmiseks;
 
 - 7) Riigikontrollile Riigikontrolli seaduses sätestatud ülesannete täitmiseks;
 
