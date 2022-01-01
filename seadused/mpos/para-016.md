@@ -4,8 +4,8 @@
 
 (2) Mahepõllumajandusliku toote kavandatavast importimisest teatab importija Põllumajandus- ja Toiduametile ette vähemalt 24 tundi.
 
-(3) Kauba vabastamiseks tollijärelevalve alt esitab importija tolliametnikule koos kaubasaadetise saatedokumentidega nõukogu määruse (EÜ) nr 834/2007 artikli 32 kohase toote puhul ärakirja sama määruse artiklis 29 nimetatud tõendavast dokumendist.
+(3) [Kehtetu]
 
-(4) Kauba vabastamiseks tollijärelevalve alt esitab importija tolliametnikule koos kaubasaadetise saatedokumentidega nõukogu määruse (EÜ) nr 834/2007 artikli 33 kohase toote puhul artikli 33 lõike 1 punktis d nimetatud ning Põllumajandus- ja Toiduameti poolt kinnitatud kontrollsertifikaadi.
+(4) Kauba vabastamiseks tollijärelevalve alt esitab importija tolliametnikule koos kaubasaadetise saatedokumentidega Euroopa Parlamendi ja nõukogu määruse (EL) 2018/848 artikli 45 lõike 1 punkti b kohase toote puhul sama artikli lõike 4 alusel vastu võetud rakendusakti kohase ning Põllumajandus- ja Toiduameti kinnitatud kontrollsertifikaadi.
 
-(5) Komisjoni määruse (EÜ) nr 1235/2008, millega sätestatakse nõukogu määruse (EÜ) nr 834/2007 üksikasjalikud rakenduseeskirjad mahepõllumajanduslike toodete kolmandatest riikidest importimise korra kohta (ELT L 334, 12.12.2008, lk 25–52), artikli 2 lõikes 6 nimetatud asjaomane asutus on Põllumajandus- ja Toiduamet.
+(5) Euroopa Parlamendi ja nõukogu määruse (EL) 2018/848 artikli 48 lõike 4 alusel kehtestatud õigusaktis nimetatud asjaomane asutus on Põllumajandus- ja Toiduamet.

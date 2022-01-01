@@ -1,8 +1,8 @@
 # § 12¹. Toitlustusettevõttes mahepõllumajandusliku toidu ja mahepõllumajanduslikke koostisosi sisaldava toidu valmistamine ning mahepõllumajanduslike koostisosade kasutamise kohta teabe esitamine ja arvestuse pidamine
 
-(1) Toitlustusettevõttes mahepõllumajandusliku toidu valmistamisel täidetakse nõukogu määruse (EÜ) nr 834/2007 artiklites 6, 9 ja 10 sätestatud nõudeid.
+(1) Toitlustusettevõttes mahepõllumajandusliku toidu valmistamisel täidetakse Euroopa Parlamendi ja nõukogu määruse (EL) 2018/848 artiklites 7 ja 11 sätestatud nõudeid.
 
-(2) Toitlustusettevõttes, kus valmistatakse toitu, mille põllumajanduslikest koostisosadest vähemalt 95 protsenti on mahepõllumajanduslikud ja mis vastab nõukogu määruse (EÜ) nr 834/2007 artikli 19 nõuetele, võib mahepõllumajandusele viitava teabe esitada toidu nimetuses.
+(2) Toitlustusettevõttes, kus valmistatakse toitu, mille põllumajanduslikest koostisosadest vähemalt 95 protsenti on mahepõllumajanduslikud ja mis vastab Euroopa Parlamendi ja nõukogu määruse (EL) 2018/848 artikli 16 nõuetele, võib mahepõllumajandusele viitava teabe esitada toidu nimetuses.
 
 (3) Toitlustusettevõttes võib teabe mahepõllumajanduslike koostisosade toidus kasutamise kohta esitada järgmiselt:
 
