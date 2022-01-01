@@ -14,6 +14,8 @@
 
 - 5¹) ümberkruntimist läbi viima õigustatud isik – maakorralduse osalise ja piiratud asjaõiguse omaja ümberkruntimiskavale antud allkirja õigsuse kinnitamisel;
 
+- 5²) Maa-amet – maakorralduse käigus kinnisasja omaniku ja piiratud asjaõiguse omaja tahteavaldusele antud allkirja õigsuse kinnitamisel;
+
 - 6) vandetõlk – dokumendi tõlke ja ärakirja õigsuse kinnitamisel;
 
 - 7) vangladirektor – kinnipeetava ja vahistatu allkirja õigsuse ning kinnipeetava taotlusel dokumendi ärakirja ja väljavõtte õigsuse kinnitamisel.

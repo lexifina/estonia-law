@@ -12,7 +12,9 @@
 
 - 5) tehnovõrgu ja -rajatise ehitamiseks;
 
-- 6) avaliku õppe- ja kasvatus- ning ravi- ja hoolekandeasutuse rajamiseks või laiendamiseks;
+- 6) avaliku kasvatus- ning ravi- ja hoolekandeasutuse rajamiseks või laiendamiseks;
+
+- 6¹) arhiivinduse, haridus-, teadus-, keele- või noorsootööga seotud avaliku ülesande täitmiseks;
 
 - 7) riigitee, kohaliku tee, avaliku raudtee taristu ja teenindusrajatise ning avaliku väljaku ehitamiseks;
 
@@ -41,6 +43,8 @@
 - 19) riigikaitseliseks vajaduseks;
 
 - 20) kehtestatud detailplaneeringu või riigi või kohaliku omavalitsuse eriplaneeringu terviklahenduse elluviimiseks avalikes huvides, kui eesmärk ei ole saavutatav kinnisasja omandamata;
+
+- 20¹) käesolevas lõikes nimetatud eesmärgil kasutusel oleva ehitise või objekti omandamiseks;
 
 - 21) muul seaduses sätestatud juhul.
 

@@ -6,7 +6,7 @@
 
 (3) Kinnisasja omandamise otsustaja võib käesoleva paragrahvi lõikes 2 nimetatud viisil omandatud kinnisasja võõrandada otsustuskorras, kui see on vajalik teise kinnisasja terviklikkuse ja otstarbeka kasutamise tagamiseks.
 
-(4) Kinnisasja omandamise menetluses tuleb kinnisasja omanikuga saavutada kinnisasja omandamise kokkulepe kolme kuu jooksul käesoleva seaduse § 26 lõikes 2 nimetatud pakkumuse tegemisest arvates. Põhjendatud juhul võib menetluse läbiviija nimetatud tähtaega pikendada.
+(4) Kinnisasja omandamise menetluses tuleb kinnisasja omanikuga saavutada kinnisasja omandamise kokkulepe menetluse läbiviija määratud tähtaja jooksul, mis arvestab menetlustoimingute keerukust.
 
 (5) Kui kinnisasja omanik ei esita käesoleva seaduse § 26 lõike 2 alusel määratud tähtajaks pakkumuse kohta nõusolekut, otsustab kinnisasja omandaja sundvõõrandamise.
 

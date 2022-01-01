@@ -26,9 +26,9 @@
 
 - 12) maa, millele seatakse kasutusvaldus vastavalt käesoleva seaduse §-le 34¹;
 
-- 13) maa, mis antakse välisriigi omandisse, valdusse või kasutusse või mille üleandmises on valitsusdelegatsioonid kirjalikult kokku leppinud;
+- 13) maa, mis antakse välisriigi omandisse, valdusse või kasutusse või mille üleandmises on valitsusdelegatsioonid kirjalikult kokku leppinud.
 
-- 14) riigi omandis oleva maaga piirnev käesoleva seaduse § 31² 1. lõikes nimetatud maa.
+- 14) [Kehtetu]
 
 (2) Maa, mida ei tagastata, erastata ega anta munitsipaalomandisse või mis ei ole jäetud riigi omandisse käesoleva paragrahvi 1. lõike alusel, on samuti riigi omandis.
 

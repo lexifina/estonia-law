@@ -40,4 +40,6 @@
 
 (14) Plaani- ja kaardimaterjali alusel moodustatud katastriüksuse piiride looduses tähistamine, samuti looduses piirimärkidega tähistatud piiri taastamine toimub katastrimõõdistamise teel katastriüksuse plaani või piiriprotokolli alusel. Katastripidaja poolt kinnitatud katastrikaardi väljavõtte alusel plaani- ja kaardimaterjali alusel moodustatud katastriüksuse piiride looduses tähistamisel või looduses piirimärkidega tähistatud piiride taastamisel arvestatakse käesoleva paragrahvi 12. lõikes sätestatud lubatud veaga.
 
-(15) Kui kaardimaterjalil maaüksuse piiride määrajaks on kohalik omavalitsus või riik, tasub maareformi seaduse alusel maa omandamiseks õigustatud isik maaüksuse piiride määramise eest 100 eurot. Kui maa tagastatakse või erastatakse mitme katastriüksusena, tasutakse iga täiendava katastriüksuse eest lisaks 33 eurot.
+(15) Kui kaardimaterjalil maaüksuse piiride määrajaks on kohalik omavalitsus või riik, tasub maareformi seaduse alusel maa erastaja või tagastamise õigustatud subjekt maaüksuse piiride määramise eest 100 eurot. Kui maa tagastatakse või erastatakse mitme katastriüksusena, tasutakse iga täiendava katastriüksuse eest lisaks 33 eurot.
+
+(16) Kui maareformi käigus viiakse läbi maakorraldusseaduse § 30¹ alusel lihtne maakorraldustoiming, mille käigus tehakse kinnisasjale reformimata maast juurdelõige, kantakse kinnisasja piiride muudatus maakatastrisse Maa-ameti otsuse ja maakorralduse osalise avalduse alusel. Kinnistusraamatus uuendatakse kinnisasja andmed automaatselt elektroonilise andmevahetuse käigus.

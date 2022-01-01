@@ -6,4 +6,4 @@
 
 (3) [Kehtetu]
 
-(4) Käesoleva paragrahvi 2. lõikes sätestatut ei kohaldata, kui kaasomanik võõrandab kinnisasja mõttelise osa alanejale sugulasele või vanemale.
+(4) Käesoleva paragrahvi 2. lõikes sätestatut ei kohaldata, kui kaasomanik võõrandab kinnisasja mõttelise osa alanejale sugulasele või vanemale või kui kinnisasja mõtteline osa omandatakse avalikes huvides, sealhulgas sundvõõrandatakse.

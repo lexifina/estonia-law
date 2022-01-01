@@ -4,7 +4,7 @@
 
 (1¹) Elamu-, korteri-, garaaži-, suvila- või aiandusühistu liikmete ühiskasutuses olevaks maaks loetakse nimetatud ühistu maakasutusõiguse piiridesse jääv maa, mida ühistu liikmed kasutavad ühiselt ja mis ei ole määratud ühistu liikme ehitise juurde kuuluva krundina või selle teenindamiseks vajaliku maana.
 
-(1²) Kinnisasjaga liitmiseks sobiva iseseisva kasutusvõimaluseta maa erastamise korra kehtestab Vabariigi Valitsus määrusega.
+(1²) [Kehtetu]
 
 (1³) Kui era-, munitsipaal- või riigi omandis oleva kinnisasjaga piirneval maal ei ole võimalik moodustada iseseisvalt kasutatavat kinnisasja (edaspidi kinnisasjaga liitmiseks sobiv maa) ning planeeringu ja maakorralduse nõuetest tulenevalt on otstarbekas see maa liita piirneva kinnisasjaga, on piirneva kinnisasja omanikul õigus taotleda selle maa omandamist liitmiseks oma kinnisasjaga. Kinnisasjaga liitmiseks sobiva maa omandamine toimub käesoleva seaduse VI¹ osas sätestatud alustel.
 
