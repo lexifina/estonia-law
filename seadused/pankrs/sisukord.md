@@ -40,4 +40,10 @@
 
 12. peatükk KOMPROMISS
 
+12¹. peatükk MAKSEJÕUETUSE TEENISTUS
+
+- 1. jagu Maksejõuetuse teenistuse pädevus, moodustamine, koosseis ja eelarve
+
+- 2. jagu Järelevalve võlgniku ja võlgniku lähikondse tegevuse üle
+
 13. peatükk SEADUSE RAKENDAMINE

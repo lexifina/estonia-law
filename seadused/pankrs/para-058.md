@@ -2,6 +2,8 @@
 
 (1) Kutsekogu juhatus võib halduri taotlusel tema erialase enesetäiendamise korral või muul mõjuval põhjusel peatada isiku haldurina tegutsemise õiguse kuni kolmeks aastaks. Ajal, kui haldurina tegutsemise õigus on peatatud, ei laiene isikule käesoleva seaduse §-s 64 sätestatud kutsekindlustuse nõue.
 
+(1¹) Kui haldur asub ametisse maksejõuetuse teenistuse juhatajana, peatatakse halduri avalduse alusel tema haldurina tegutsemise õigus viieks aastaks. Kui haldur asub ametisse maksejõuetuse teenistuse ametniku või töötajana, peatatakse halduri avalduse alusel tema haldurina tegutsemise õigus ametis oleku või töölepingu kehtivuse ajaks.
+
 (2) Kutsekogu juhatus lõpetab haldurina tegutsemise õiguse isiku kirjaliku avalduse alusel.
 
 (3) Kutsekogu juhatus arvab isiku kojast välja:

@@ -1,6 +1,6 @@
 # § 74. Pankrotitoimkonna moodustamine ja selle liikmed
 
-(1) Pankrotitoimkonna liikmeks võib olla teovõimeline füüsiline isik, kes on sõltumatu haldurist. Pankrotitoimkonna liikmeks ei või olla halduri lähikondne, samuti käesoleva seaduse § 57 lõikes 6 nimetatud isik.
+(1) Pankrotitoimkonna liikmeks võib olla teovõimeline füüsiline isik, kes on sõltumatu haldurist. Pankrotitoimkonna liikmeks ei või olla halduri lähikondne, samuti käesoleva seaduse § 57 lõikes 6 nimetatud isik ega maksejõuetuse teenistuse juhataja, ametnik ja töötaja.
 
 (1¹) Pankrotitoimkonna liikmete arvu otsustab võlausaldajate üldkoosolek. Pankrotitoimkonnas peab olema vähemalt kolm liiget ega tohi olla rohkem kui seitse liiget.
 
