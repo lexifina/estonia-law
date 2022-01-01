@@ -34,6 +34,8 @@
 
 - 14) liikluskindlustuse registri volitatud töötleja liikluskindlustuse registrisse kantud liikluskindlustuse ja sõidukikindlustuse kindlustusjuhtumite tõttu hävinud mootorsõidukite ning haagiste andmete kohta;
 
+- 14¹) mootorsõiduki või selle haagise valmistaja, tema ametlik esindaja või sissetooja valmistaja parandusmeetmete ja nende rakendamise kohta;
+
 - 15) muud asutused ja isikud seadusest tulenevatel alustel.
 
 (2) Käesolevas seaduses ettenähtud ülesannete täitmiseks on registripidajal õigus esitada päringuid ja saada andmeid karistusregistrist, rahvastikuregistrist, isikut tõendavate dokumentide andmekogust ja teistest riigi või kohaliku omavalitsuse andmekogudest.
