@@ -26,7 +26,7 @@
 
 (4) Tulumaksuga ei maksustata:
 
-- 1) väljamakseid isikule, kellel on tuvastatud puuduv töövõime;
+- 1) väljamakseid isikule, kellel on tuvastatud puuduv töövõime või kellel oli puuduv töövõime vahetult enne vanaduspensioniiga;
 
 - 2) kindlustuspensioni, mida makstakse pärast kindlustusvõtja kogumispensionide seaduse § 63 lõikes 3 sätestatud ikka jõudmist käesoleva paragrahvi lõikes 2 nimetatud kindlustuslepingu alusel perioodiliselt vähemalt üks kord kolme kuu jooksul kuni tema surmani;
 
