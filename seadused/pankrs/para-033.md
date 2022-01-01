@@ -4,6 +4,8 @@
 
 (2) Pankrotiteates märgitakse pankroti välja kuulutanud kohtu nimi, otsuse tegemise kuupäev ja kellaaeg, andmed võlgniku ja halduri kohta, ettepanek võlausaldajatele oma nõuete esitamiseks ja nõuete esitamise tähtaeg ning võlausaldajate esimese üldkoosoleku toimumise aeg ja koht. Pankrotiteates tuleb märkida nõude tähtaegselt esitamata jätmise tagajärjed.
 
+(2¹) Kui pankrotimenetlus viiakse läbi avaliku uurimisena, märgitakse see pankrotiteates. Sellisel juhul võlausaldajate esimese üldkoosoleku toimumise aega ja kohta ei märgita.
+
 (3) Pankrotiteates märgitakse, et võlgnikule võlgnevate kohustuste täitmist võib vastu võtta üksnes haldur.
 
 (4) Kui kõrgemalseisev kohus on tühistanud määruse, millega pankrot jäeti välja kuulutamata, ja teeb pankrotimääruse, avaldab ta pankrotiteate. Muust määrusest avaldab kõrgemalseisev kohus teate väljaandes Avalikud Teadaanded.

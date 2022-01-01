@@ -10,6 +10,8 @@
 
 - 4) pärandvara pankrotimenetluses pärimisseaduse § 142 lõike 1 punktis 3 nimetatud nõuded ja sundosa nõuded.
 
+(1¹) Käesoleva seaduse § 192⁷ lõikes 1 nimetatud kulud makstakse välja võrdeliselt koos käesoleva paragrahvi lõike 1 punktis 2 või 3 nimetatud nõudega.
+
 (2) Pandiga tagatud nõue rahuldatakse esimeses järgus pandieseme müügist saadud raha ulatuses, millest on maha arvatud käesoleva seaduse § 146 lõikes 1 nimetatud väljamaksed võrdeliselt pandieseme müügist saadud rahasumma suhtega pankrotivara müügist laekunud raha kogusummasse, ent mitte enam kui ühe kümnendiku ulatuses pandieseme müügist saadud rahasummast. Lisaks võib haldur pandieseme müügist saadud raha arvel hüvitada kõik selle pandieseme haldamise ja müügiga seotud otsesed kulud.
 
 (2¹) Pandieseme müügist saadud rahaks loetakse ka raha, mille kohtutäitur kannab pankrotivara hulka käesoleva seaduse § 17 lõike 4 või täitemenetluse seadustiku § 51¹ lõike 2 alusel. Pandieseme müügist saadud rahasummast mitte enama kui ühe kümnendiku mahaarvamisel käesoleva paragrahvi lõikes 2 sätestatu kohaselt arvestatakse ka käesoleva seaduse § 17 lõikes 4 või täitemenetluse seadustiku § 51¹ lõikes 2 nimetatud kulutusi, välja arvatud selle pandieseme haldamise ja müügiga seotud otsesed kulud.

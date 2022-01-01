@@ -1,14 +1,14 @@
 # § 70. Haldusjärelevalve halduri tegevuse üle
 
-(1) Haldurite tegevuse üle teostavad seaduses sätestatud ulatuses haldusjärelevalvet Justiitsministeerium ja koja kutsekogu juhatus.
+(1) Haldurite tegevuse üle teostavad seaduses sätestatud ulatuses haldusjärelevalvet maksejõuetuse teenistus ja koja kutsekogu juhatus.
 
-(2) Justiitsministeerium ja koja kutsekogu juhatus teostavad haldusjärelevalvet halduri tegevuse üle Justiitsministeeriumile või koja kutsekogu juhatusele teatavaks saanud teabe alusel, mis annab alust arvata, et haldur on oma kohustusi rikkunud.
+(2) Maksejõuetuse teenistus ja koja kutsekogu juhatus teostavad haldusjärelevalvet halduri tegevuse üle maksejõuetuse teenistusele või koja kutsekogu juhatusele teatavaks saanud teabe alusel, mis annab alust arvata, et haldur on oma kohustusi rikkunud.
 
-(3) Justiitsministeeriumil ja koja kutsekogu juhatusel on halduri tegevuse üle haldusjärelevalve teostamisel õigus kontrollida halduri kutsetegevuse nõuetekohasust ja seaduslikkust. Haldusjärelevalve teostamisse võib kaasata audiitori või muu eksperdi. Koja kutsekogu juhatus võib järelevalve teostamisse kaasata teisi koja töötajaid.
+(3) Maksejõuetuse teenistusel ja koja kutsekogu juhatusel on halduri tegevuse üle haldusjärelevalve teostamisel õigus kontrollida halduri kutsetegevuse nõuetekohasust ja seaduslikkust. Maksejõuetuse teenistus teostab järelevalvet ka pankrotimenetluse kulude otstarbekuse üle. Haldusjärelevalve teostamisse võib kaasata audiitori või muu eksperdi. Koja kutsekogu juhatus võib järelevalve teostamisse kaasata teisi koja töötajaid.
 
-(4) Haldusjärelevalve teostamisel ilmnenud halduri kohustuste rikkumisest teatavad Justiitsministeerium ja koja kutsekogu juhatus kohtule ning pankrotitoimkonnale.
+(4) Haldusjärelevalve teostamisel ilmnenud halduri kohustuste rikkumisest teatavad maksejõuetuse teenistus ja koja kutsekogu juhatus kohtule ning pankrotitoimkonnale.
 
-(5) Justiitsministeeriumil on haldusjärelevalve teostamiseks õigus:
+(5) Maksejõuetuse teenistusel on haldusjärelevalve teostamiseks õigus:
 
 - 1) saada haldurilt, võlgnikult, pankrotitoimkonnalt ning riigi- ja kohaliku omavalitsuse asutuselt vajalikku teavet ja dokumente;
 
@@ -29,3 +29,5 @@
 - 9) pöörduda kohtusse haldurile trahvi määramiseks, halduri vabastamiseks, haldurile tegutsemiskeelu määramiseks või halduri tasu vähendamiseks.
 
 (6) Koja kutsekogu juhatusel on haldusjärelevalve teostamiseks käesoleva paragrahvi lõike 5 punktides 1–7 nimetatud õigused.
+
+(7) Ettekirjutuse täitmata jätmise korral võib maksejõuetuse teenistus määrata adressaadile asendustäitmise ja sunniraha seaduses sätestatud korras sunniraha, mille ülemmäär on 9600 eurot. Sunniraha nõutakse riigieelarvesse.

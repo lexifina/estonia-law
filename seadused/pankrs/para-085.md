@@ -1,6 +1,6 @@
 # § 85. Teabe andmise kohustus
 
-(1) Võlgnik peab kohtule, haldurile ja pankrotitoimkonnale andma teavet, mida nad vajavad seoses pankrotimenetlusega, eelkõige oma vara, sealhulgas kohustuste ning majandus- või kutsetegevuse kohta. Võlgnik on kohustatud esitama haldurile pankroti väljakuulutamise päeva seisuga bilansi koos vara, sealhulgas kohustuste nimekirjaga.
+(1) Võlgnik peab kohtule, haldurile, pankrotitoimkonnale ja maksejõuetuse teenistusele andma teavet, mida nad vajavad seoses pankrotimenetlusega, eelkõige oma vara, sealhulgas kohustuste ning majandus- või kutsetegevuse kohta. Võlgnik on kohustatud esitama haldurile pankroti väljakuulutamise päeva seisuga bilansi koos vara, sealhulgas kohustuste nimekirjaga.
 
 (1¹) Võlgnik peab käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitma viivitamata pärast vastava nõude saamist.
 

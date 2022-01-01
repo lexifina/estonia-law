@@ -4,7 +4,7 @@
 
 (2) Kohus võib lõpetada menetluse pankrotti välja kuulutamata raugemise tõttu olenemata võlgniku maksejõuetusest ka siis, kui võlgniku vara koosneb peamiselt tagasivõitmise nõuetest ja nõuetest kolmandate isikute vastu ning nende nõuete rahuldamine on vähetõenäoline.
 
-(3) Kohus ei lõpeta menetlust raugemise tõttu käesoleva paragrahvi lõikes 1 või 2 sätestatud alusel, kui võlgnik, võlausaldaja või kolmas isik maksab pankrotimenetluse kulude katteks deposiidina selleks ettenähtud kontole kohtu määratud summa.
+(3) Kohus ei lõpeta menetlust raugemise tõttu käesoleva paragrahvi lõikes 1 või 2 sätestatud alusel, kui võlgnik, võlausaldaja või kolmas isik maksab pankrotimenetluse kulude katteks deposiidina selleks ettenähtud kontole kohtu määratud summa või kui kohus rahuldab maksejõuetuse teenistuse avalduse juriidilisest isikust võlgniku pankrotimenetluse läbiviimiseks avaliku uurimisena.
 
 (4) Kohus avaldab teate menetluse lõpetamise kohta raugemise tõttu väljaandes Ametlikud Teadaanded.
 

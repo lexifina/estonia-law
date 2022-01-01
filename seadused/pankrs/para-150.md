@@ -12,7 +12,9 @@
 
 - 5) ajutise halduri ja halduri tehtud vajalikud kulutused oma ülesannete täitmiseks;
 
-- 6) käesoleva seaduse § 11 või § 30 alusel deposiidina makstud summa.
+- 6) käesoleva seaduse § 11 või § 30 alusel deposiidina makstud summa;
+
+- 7) käesoleva seaduse § 192⁷ lõikes 2 nimetatud kulutused.
 
 (2) Kui pankrotiavaldus rahuldatakse, samuti kui pankrotimenetlus lõpetatakse kompromissiga, tasutakse pankrotimenetluse kulud pankrotivarast.
 
