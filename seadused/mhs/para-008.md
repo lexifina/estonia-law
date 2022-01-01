@@ -2,7 +2,7 @@
 
 (1) Erakorraline hindamine on hindamise objekti maksumuse kindlaksmääramine tehingu teostamiseks või muul eesmärgil.
 
-(2) Maa erakorralise hindamise korra kehtestab Vabariigi Valitsus määrusega.
+(2) Erakorralise hindamise korra, sealhulgas kasvava metsa hindamise metoodika, kehtestab Vabariigi Valitsus määrusega.
 
 (3) [Kehtetu]
 
