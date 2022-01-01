@@ -14,7 +14,7 @@
 
 (4) Kindlustusmaakleri järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või vastava välisriigi kindlustusmaakleri Eesti filiaali Inspektsioonile esitatud eelmise aasta vahendustasude kogusumma.
 
-(5) Väärtpaberite keskdepositooriumi ja pensioniregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja, aruandlusteenuse osutaja ja makseasutuse, kellele kohaldatakse makseasutuste ja e-raha asutuste seaduse § 11 lõikes 3 nimetatud erandit või kes osutab sama seaduse § 3 lõike 1 punktis 5 nimetatud makseteenust, järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku eelmise aasta kasumiaruandes kajastatud äritulu.
+(5) Väärtpaberite keskdepositooriumi ja pensioniregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja, erandi alusel tegutseva aruandlusteenuse osutaja ja makseasutuse, kellele kohaldatakse makseasutuste ja e-raha asutuste seaduse § 11 lõikes 3 nimetatud erandit või kes osutab sama seaduse § 3 lõike 1 punktis 5 nimetatud makseteenust, järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku eelmise aasta kasumiaruandes kajastatud äritulu.
 
 (5¹) Krediidivahendaja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku või vastava krediidivahendaja Eesti filiaali Inspektsioonile esitatud eelmise aasta raamatupidamise aastaaruandes kajastatud tarbijatele vahendatud tarbimiskrediidi kogusumma.
 

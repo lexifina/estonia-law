@@ -20,7 +20,7 @@
 
 (7) Inspektsioon teavitab avalikustatud väärteoasjas tehtud lahendist või haldusaktist või -lepingust, selle vaidlustamisest, tühistamisest ja selle avalikustamata jätmise otsusest ning finantsjärelevalve teostamisega puutumust omavas kriminaalasjas tehtud lõplikust lahendist Euroopa Väärtpaberiturujärelevalve Asutust ja esitab talle kord aastas asjaomase koondteabe.
 
-(8) Inspektsioon teavitab Euroopa Väärtpaberiturujärelevalve Asutust aruandlusteenuse osutajale tegevusloa andmisest.
+(8) Inspektsioon teavitab Euroopa Väärtpaberiturujärelevalve Asutust erandi alusel tegutsevale aruandlusteenuse osutajale tegevusloa andmisest.
 
 (9) Inspektsioon teavitab Euroopa Väärtpaberiturujärelevalve Asutust igast kaubatuletisinstrumendis hoitava positsiooni või riskide vähendamise meetmete rakendamise nõudest või ettepanekust ja isiku suhtes kaubatuletisinstrumendis positsiooni võtmise suhtes kehtestatud piirangust vähemalt 24 tundi enne meetmete kavandatud jõustumist. Eriolukorras võib Inspektsioon esitada teavituse vähem kui 24 tundi enne meetmete kavandatud jõustumist, kui seda ei ole võimalik teha esimeses lauses nimetatud tähtajal.
 
