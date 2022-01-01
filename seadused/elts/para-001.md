@@ -4,6 +4,8 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud tegevuses järgitakse koostöö, võrdse kohtlemise ja läbipaistvuse põhimõtet.
 
+(2¹) Elektriettevõtja maksab järelevalvetasu konkurentsiseaduses sätestatud alustel ja korras.
+
 (3) Elektriettevõtja soodustab tarbija tegevust, mille eesmärk on elektrienergiat säästa.
 
 (4) Käesolevas seaduses käsitletud haldusmenetlusele kohaldatakse haldusmenetluse seadust, arvestades käesolevast seadusest tulenevaid erisusi.

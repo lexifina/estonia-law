@@ -14,6 +14,8 @@
 
 7. peatükk KÕLVATU KONKURENTS
 
+7¹. peatükk JÄRELEVALVETASU
+
 8. peatükk RIIKLIK JA HALDUSJÄRELEVALVE
 
 9. peatükk VASTUTUS

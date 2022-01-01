@@ -22,4 +22,6 @@
 
 - 5) alaliseks või ajutiseks riigikaitseobjektiks määratud sadamale kohaldatakse käesolevat seadust riigikaitseseadusest tulenevate erisustega.
 
+(2¹) Ettevõtja maksab järelevalvetasu konkurentsiseaduses sätestatud alustel ja korras.
+
 (3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
