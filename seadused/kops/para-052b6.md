@@ -4,11 +4,13 @@
 
 (2) Väljamakse tehakse pensioni investeerimiskontol oleva summa ulatuses. Pensioni investeerimiskonto kaudu soetatud finantsvara ulatuses väljamakse saamiseks on isik kohustatud finantsvara võõrandama, sealhulgas finantsvara soetamisel sõlmitud lepingud lõpetama.
 
-(2¹) Enne käesoleva seaduse § 52⁴ lõikes 4 nimetatud ühekordse väljamakse avalduse esitamist teavitab isik talle pensioni investeerimiskonto avanud krediidiasutust soovist taotleda kogumispensioni saamiseks ühekordne väljamakse.
+(2¹) Enne käesoleva seaduse § 52⁴ lõike 4 esimeses lauses nimetatud ühekordse väljamakse avalduse esitamist teavitab isik talle pensioni investeerimiskonto avanud krediidiasutust soovist taotleda kogumispensioni saamiseks ühekordne väljamakse.
 
-(3) Käesoleva seaduse §-s 43 sätestatud ühekordse väljamakse tegemisel kannab registripidaja isikule kogu tema pensioni investeerimiskontol oleva summa. Ühekordne väljamakse tehakse § 52⁵ lõikes 6 nimetatud ajavahemikus.
+(3) Käesoleva seaduse §-s 43 sätestatud ühekordse väljamakse tegemisel kannab registripidaja isikule kogu tema pensioni investeerimiskontol oleva summa, kui isik ei ole määranud teisiti. Ühekordne väljamakse tehakse § 52⁵ lõikes 6 nimetatud ajavahemikus.
 
-(4) Kui pärast ühekordset väljamakset laekub isiku pensioni investeerimiskontole raha või jääb isikule pensioni investeerimiskonto kaudu soetatud finantsvara, on tal õigus taotleda uut ühekordset väljamakset või kasutada teisi käesoleva seaduse § 40 lõikes 2 sätestatud võimalusi pärast nimetatud finantsvara võõrandamist, sealhulgas finantsvara soetamisel sõlmitud lepingute lõppemist ja vastava raha pensioni investeerimiskontole laekumist.
+(3¹) Käesoleva seaduse §-s 43 sätestatud osalise väljamakse pensioni investeerimiskontolt korraldab isikule registripidaja viie tööpäeva jooksul pensioni investeerimiskonto avanud krediidiasutuselt vastava summa ja § 52⁴ lõike 4 kolmandas lauses sätestatud andmete saamisest arvates vastavalt õigusaktidele ja registripidaja poolt isikule pensioni investeerimiskonto avanud krediidiasutusega sõlmitud lepingule.
+
+(4) [Kehtetu]
 
 (5) Käesoleva seaduse §-s 43¹ sätestatud väljamakset on isikul õigus taotleda üksnes juhul, kui ta on kogu pensioni investeerimiskonto kaudu soetatud finantsvara võõrandanud, sealhulgas finantsvara soetamisel sõlmitud lepingud lõpetanud ja vastav raha on pensioni investeerimiskontole laekunud.
 
