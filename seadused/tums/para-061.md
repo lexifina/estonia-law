@@ -18,9 +18,9 @@
 
 (9) Enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni kindlustuslepingu alusel kindlustusandja poolt tehtud väljamaksed maksustatakse käesoleva seaduse § 4 lõikes 1 sätestatud tulumaksu määraga, arvestades lõigetes 10–12 sätestatud erisusi.
 
-(10) Enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni kindlustuslepingu alusel kindlustusandja poolt kindlustusvõtjale pärast kindlustusvõtja 55-aastaseks saamist või kindlustusvõtja puuduva töövõime korral või kindlustusandja likvideerimisel tehtavad väljamaksed maksustatakse tulumaksu määraga 10%.
+(10) Enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni kindlustuslepingu alusel kindlustusandja poolt kindlustusvõtjale pärast kindlustusvõtja 55-aastaseks saamist või kindlustusandja likvideerimisel tehtavad väljamaksed maksustatakse tulumaksu määraga 10%.
 
-(11) Enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni kindlustuslepingu alusel kindlustusvõtjale perioodiliselt pärast tema 55-aastaseks saamist või puuduva töövõime tuvastamist makstavat kindlustuspensioni ei maksustata tulumaksuga tingimusel, et kindlustuslepingu kohaselt tehakse vastavaid väljamakseid võrdsete või suurenevate summadena vähemalt üks kord kolme kuu jooksul kuni kindlustusvõtja surmani.
+(11) Enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni kindlustuslepingu alusel kindlustusvõtjale pärast tema 55-aastaseks saamist kuni tema surmani perioodiliselt vähemalt üks kord kolme kuu jooksul makstavat kindlustuspensioni ja kindlustusvõtjale, kellel on tuvastatud puuduv töövõime või kellel oli puuduv töövõime vahetult enne vanaduspensioniiga, tehtavaid väljamakseid ei maksustata tulumaksuga.
 
 (12) Enne 2002. aasta 1. maid sõlmitud täiendava kogumispensioni kindlustuslepingu alusel väljamakstud surmajuhtumi kindlustuse hüvitised maksustatakse käesoleva seaduse § 4 lõikes 1 sätestatud tulumaksu määraga sõltumata § 20 lõikes 5 ja § 21 lõikes 5 sätestatust.
 
