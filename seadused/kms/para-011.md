@@ -20,6 +20,6 @@
 
 (6) Kauba importimisel käesoleva seaduse § 6 lõike 1 punktides 1 ja 2 nimetatud juhtudel on importimise ajaks päev, mil kaup vabastatakse tolliseadustiku tähenduses, käesoleva seaduse § 6 lõike 1 punktis 3 nimetatud juhtudel tollivõla tekkimise päev ja käesoleva seaduse § 6 lõikes 4 nimetatud juhul päev, mil kaup toimetati Eestisse.
 
-(7) Sellise korduskasutuspakendi, millele on pakendiseaduse alusel määratud tagatisraha ja mis ei ole arvatud kauba maksustatava väärtuse hulka ning mis on maksukohustuslasest tootjale kalendriaasta jooksul tagastamata, käive loetakse tekkinuks 31. detsembril. Käibe suurus võrdub kalendriaasta jooksul tagastamata korduskasutuspakendite tagatisraha summaga.
+(7) Sellise korduskasutuspakendi, millele on pakendiseaduse alusel määratud tagatisraha ja mis ei ole arvatud kauba maksustatava väärtuse hulka ning mis on maksukohustuslasele kalendriaasta jooksul tagastamata, käive loetakse tekkinuks 31. detsembril. Käibe suurus võrdub kalendriaasta jooksul tagastamata korduskasutuspakendite tagatisraha summaga.
 
 (8) Käesoleva seaduse § 4 lõigetes 1² ja 1³ nimetatud juhtudel loetakse internetipõhist kauplemiskohta omava isiku poolt kaup soetatuks ja käive tekkinuks kauba eest tasumisel või tasumiskohustuse kinnituse või makse autoriseerimise teate saamisel.

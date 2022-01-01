@@ -22,9 +22,11 @@
 
 - 4) peamiselt rahvusvahelisi lende korraldava lennuettevõtja kasutatav õhusõiduk ning selle varustus, seadmed, varuosad, kütus ja muud varud ning reisijale kohapeal tarbimiseks võõrandatav kaup, välja arvatud ühendusesisesel lennul õhusõidukis kaasamüüdav kaup;
 
-- 5) kaup, mis võõrandatakse ja toimetatakse teise liikmesriiki diplomaatilisele esindajale, konsulaarametnikule (välja arvatud aukonsul), erimissiooni või Välisministeeriumi tunnustatud rahvusvahelise organisatsiooni esindajale või esindusele, rahvusvahelise organisatsiooni peakorterile, diplomaatilisele esindusele, konsulaarasutusele, erimissioonile või liidu institutsioonile;
+- 5) kaup, mis võõrandatakse ja toimetatakse teise liikmesriiki diplomaatilisele esindajale, konsulaarametnikule (välja arvatud aukonsul), erimissiooni või Välisministeeriumi tunnustatud rahvusvahelise organisatsiooni esindajale või esindusele, rahvusvahelise organisatsiooni peakorterile, diplomaatilisele esindusele, konsulaarasutusele, erimissioonile või liidu institutsioonile või liidu õiguse alusel asutatud ametile või asutusele;
 
-- 5¹) kaup, mis võõrandatakse Eestis asuvale liidu institutsioonile tingimusel, et kauba kogumaksumus käibemaksuta on arve kohaselt vähemalt 53 eurot, välja arvatud kommunaalmaksete ja kütuse puhul vedelkütuse seaduse tähenduses;
+- 5¹) kaup, mis võõrandatakse Eestis asuvale liidu institutsioonile või liidu õiguse alusel asutatud ametile või asutusele tingimusel, et kauba kogumaksumus käibemaksuta on arve kohaselt vähemalt 53 eurot, välja arvatud kommunaalmaksete ja kütuse puhul vedelkütuse seaduse tähenduses;
+
+- 5²) kaup, mis võõrandatakse Euroopa Komisjonile või liidu õiguse alusel asutatud ametile või asutusele talle liidu õigusega antud ülesannete täitmise korral COVID-19 pandeemiale reageerimiseks, välja arvatud juhul, kui nimetatud kaup soetatakse tasu eest edasimüügiks;
 
 - 6) kaup, mis võõrandatakse ja toimetatakse teise liikmesriiki, mis on Põhja-Atlandi Lepingu Organisatsiooni (edaspidi NATO) liikmesriik, mis tahes muu NATO liikmesriigi relvajõudude või nendega kaasas oleva tsiviilkoosseisu ametikohustuste täitmiseks, kui need relvajõud osalevad ühises kaitsetegevuses, või rahvusvahelisele sõjalisele peakorterile;
 
@@ -78,19 +80,21 @@
 
 - 13) käesoleva seaduse § 10 lõike 2 punktis 3 nimetatud reisijateveo teenus, kaasa arvatud reisijate isikliku pagasi ja isikliku transpordivahendi vedu, kui Eestis osutatav reisijateveo teenus on rahvusvahelise reisi osa;
 
-- 14) teenus, mida osutatakse välisriigis asuvale käesoleva paragrahvi lõike 3 punktis 5 või 6 nimetatud isikule, esindusele, asutusele, erimissioonile, liidu institutsioonile, relvajõududele või peakorterile;
+- 14) teenus, mida osutatakse välisriigis asuvale käesoleva paragrahvi lõike 3 punktis 5 või 6 nimetatud isikule, esindusele, asutusele, erimissioonile, liidu institutsioonile või liidu õiguse alusel asutatud ametile või asutusele, relvajõududele või peakorterile;
 
 - 14¹) teenus, mida osutatakse Eestis asuvale rahvusvahelisele sõjalisele peakorterile, kui maksusoodustus on ette nähtud Riigikogus ratifitseeritud välislepingus, või käesoleva paragrahvi lõike 3 punktis 6¹ nimetatud relvajõududele ja nendega kaasas olevale tsiviilkoosseisule ametikohustuste täitmiseks;
 
-- 14²) teenus, mida osutatakse Eestis asuvale liidu institutsioonile tingimusel, et teenuse kogumaksumus käibemaksuta on arve kohaselt vähemalt 53 eurot, välja arvatud kommunaalmaksete ja sideteenuste puhul;
+- 14²) teenus, mida osutatakse Eestis asuvale liidu institutsioonile või liidu õiguse alusel asutatud ametile või asutusele tingimusel, et teenuse kogumaksumus käibemaksuta on arve kohaselt vähemalt 53 eurot, välja arvatud kommunaalmaksete ja sideteenuste puhul;
 
-- 15) teenus, mida osutab Riigikogus ratifitseeritud välislepingus ettenähtud tingimusel rahvusvahelise sõjalise peakorteri kantiin, kohvik või mess.
+- 15) teenus, mida osutab Riigikogus ratifitseeritud välislepingus ettenähtud tingimusel rahvusvahelise sõjalise peakorteri kantiin, kohvik või mess;
+
+- 16) teenus, mida osutatakse Euroopa Komisjonile või liidu õiguse alusel asutatud ametile või asutusele talle liidu õigusega antud ülesannete täitmise korral COVID-19 pandeemiale reageerimiseks, välja arvatud juhul, kui nimetatud teenus saadakse selle tasu eest edasi osutamiseks.
 
 (5) Nullprotsendise käibemaksumääraga maksustatava teenuse osutamist tõendatakse teenuse osutamise kohta sõlmitud lepinguga, tellimiskirjaga, arvega või teenuse osutamist tõendava muu dokumendiga. Maksuhalduril on õigus nõuda teenuse osutamist tõendavaid lisadokumente.
 
-(5¹) Käesoleva paragrahvi lõike 3 punktides 5–6¹ ning lõike 4 punktides 14–14² nimetatud juhtudel on nullprotsendise käibemaksumääraga maksustatavat käivet tõendav dokument nõukogu rakendusmäärusega (EL) nr 282/2011, millega sätestatakse ühist käibemaksusüsteemi käsitleva direktiivi 2006/112/EÜ rakendusmeetmed (ELT L 77, 23.03.2011, lk 1–22), kehtestatud käibemaksuvabastustõend.
+(5¹) Käesoleva paragrahvi lõike 3 punktides 5–6¹ ning lõike 4 punktides 14–14² ja 16 nimetatud juhtudel on nullprotsendise käibemaksumääraga maksustatavat käivet tõendav dokument nõukogu rakendusmäärusega (EL) nr 282/2011, millega sätestatakse ühist käibemaksusüsteemi käsitleva direktiivi 2006/112/EÜ rakendusmeetmed (ELT L 77, 23.03.2011, lk 1–22), kehtestatud käibemaksuvabastustõend.
 
-(5²) Käesoleva paragrahvi lõike 3 punktides 5¹ ja 6¹ ning lõike 4 punktides 14¹ ja 14² nimetatud juhtudel kinnitab Eestis asuva liidu institutsiooni ja ühises kaitsetegevuses osaleva NATO liikmesriigi relvajõudude ja nendega kaasas oleva tsiviilkoosseisu ning rahvusvahelise sõjalise peakorteri õigust nullprotsendise käibemaksumääraga kauba soetamiseks või teenuse saamiseks käesoleva paragrahvi lõikes 5¹ nimetatud käibemaksuvabastustõendil valdkonna eest vastutav minister või tema volitatud ametnik.
+(5²) Käesoleva paragrahvi lõike 3 punktides 5¹, 5² ja 6¹ ning lõike 4 punktides 14¹, 14² ja 16 nimetatud juhtudel kinnitab Eestis asuva liidu institutsiooni või liidu õiguse alusel asutatud ameti või asutuse ja ühises kaitsetegevuses osaleva NATO liikmesriigi relvajõudude ja nendega kaasas oleva tsiviilkoosseisu ning rahvusvahelise sõjalise peakorteri õigust nullprotsendise käibemaksumääraga kauba soetamiseks või teenuse saamiseks käesoleva paragrahvi lõikes 5¹ nimetatud käibemaksuvabastustõendil valdkonna eest vastutav minister või tema volitatud ametnik.
 
 (6) Sõltumata käesoleva paragrahvi lõike 3 punktis 1 sätestatust, kohaldatakse nullprotsendilise käibemaksumäära asemel maksuvabastust järgmistel juhtudel:
 
@@ -101,3 +105,5 @@
 (6¹) Sõltumata käesoleva paragrahvi lõike 4 punktis 1 sätestatust, kohaldatakse nullprotsendise käibemaksumäära asemel maksuvabastust teenusele, mille käibe tekkimise koht on teine liikmesriik, kui maksukohustuslane kasutab teenuse osutamisel oma teises liikmesriigis maksukohustuslasena registreerimise numbrit.
 
 (7) [Kehtetu]
+
+(8) Kui käesoleva paragrahvi lõike 3 punktis 5² või lõike 4 punktis 16 sätestatud nullprotsendise käibemaksumäära kohaldamise tingimused enam ei kehti, teavitab Euroopa Komisjon, amet või asutus, kes nullprotsendise käibemaksumääraga maksustatud kaupa või teenust soetas, sellest maksuhaldurit ning tasub käibemaksu nimetatud kauba või teenuse eest nullprotsendise käibemaksumääraga maksustamise tingimuste äralangemisel käesoleva seaduse § 39 lõike 3 alusel kehtestatud korras ja tingimustel.

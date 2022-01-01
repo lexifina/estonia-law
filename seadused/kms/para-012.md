@@ -28,7 +28,7 @@
 
 (10) Faktooringuteenuse maksustatav väärtus on lepingutasu ja arvete käitlemise tasu.
 
-(11) Kauba käibe maksustatava väärtuse hulka ei arvata käesoleva seaduse § 11 lõikes 7 nimetatud korduskasutuspakendi maksumust juhul, kui maksukohustuslasest tootja ei võõranda korduskasutuspakendit.
+(11) Kauba käibe maksustatava väärtuse hulka ei arvata käesoleva seaduse § 11 lõikes 7 nimetatud korduskasutuspakendi maksumust juhul, kui maksukohustuslane ei võõranda korduskasutuspakendit.
 
 (12) Kauba maksustatava väärtuse hulka ei arvata pakendiseaduse alusel pakendile määratud tagatisraha.
 

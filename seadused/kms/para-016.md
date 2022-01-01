@@ -2,7 +2,7 @@
 
 (1) Käibemaksuga ei maksustata järgmiste sotsiaalset laadi kaupade ja teenuste käivet:
 
-- 1) universaalne postiteenus postiseaduse tähenduses ja riikliku pensionikindlustuse seadusega ettenähtud korras riiklike pensionide, abirahade, toetuste ja hüvitiste posti vahendusel väljamaksmine;
+- 1) universaalne postiteenus postiseaduse tähenduses ja riikliku pensionikindlustuse seadusega ning töövõimetoetuse seadusega ettenähtud korras riiklike pensionide, abirahade, toetuste ja hüvitiste posti vahendusel väljamaksmine;
 
 - 2) tervishoiuteenus tervishoiuteenuste korraldamise seaduse tähenduses ning valdkonna eest vastutava ministri määrusega kinnitatud nimekirjas nimetatud inimpäritolu elund või kude, inimveri või inimverest valmistatud verepreparaat ja rinnapiim;
 

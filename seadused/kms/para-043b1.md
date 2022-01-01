@@ -12,9 +12,9 @@
 
 - 4) maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust, kuid kelle püsiv tegevuskoht asub Eestis ja kes võimaldab internetipõhise kauplemiskoha kaudu ühendusevälisest riigist imporditud kauba kaugmüüki;
 
-- 5) käesoleva lõike punktides 1–4 nimetatud maksukohustuslane ja ettevõtlusega tegelev ühendusevälise riigi isik, kellel puudub ühenduses asukoht või püsiv tegevuskoht, kes teostab ühendusevälisest riigist imporditud kauba kaugmüüki või võimaldab internetipõhise kauplemiskoha kaudu ühendusevälisest riigist imporditud kauba kaugmüüki ja keda esindab vahendaja;
+- 5) käesoleva lõike punktides 1–4 nimetatud maksukohustuslane ja ettevõtlusega tegelev ühendusevälise riigi isik, kellel puudub ühenduses asukoht või püsiv tegevuskoht, või teise liikmesriigi maksukohustuslane, kes teostab ühendusevälisest riigist imporditud kauba kaugmüüki või võimaldab internetipõhise kauplemiskoha kaudu ühendusevälisest riigist imporditud kauba kaugmüüki ja keda esindab vahendaja;
 
-- 6) ettevõtlusega tegelev ühendusevälise riigi isik, kellel puudub ühenduses asukoht või püsiv tegevuskoht, kelle asukohariigiga on liit sõlminud käibemaksuga seotud halduskoostööd, pettuste vastast võitlust ja nõuete sissenõudmist käsitleva vastastikuse abi lepingu ja kes teostab oma asukohariigist kaupade kaugmüüki.
+- 6) ettevõtlusega tegelev ühendusevälise riigi isik, kellel puudub ühenduses asukoht või püsiv tegevuskoht, kelle asukohariigiga on liit sõlminud käibemaksuga seotud halduskoostööd, pettusevastast võitlust ja nõuete sissenõudmist käsitleva vastastikuse abi lepingu ja kes teostab oma asukohariigist kaupade kaugmüüki.
 
 (3) Vahendaja käesoleva paragrahvi tähenduses on maksukohustuslane, kelle ettevõtte asukoht on Eestis ja kelle on erikorda rakendav isik määranud isikuks, kes tema eest ja nimel on kohustatud täitma erikorras sätestatud kohustusi. Vahendajana on õigus tegutseda isikul, kes on maksevõimeline ja laitmatu mainega ning kellel ei ole maksuvõlga.
 
