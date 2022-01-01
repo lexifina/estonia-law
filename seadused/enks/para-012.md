@@ -20,4 +20,4 @@
 
 - 7) energiatarbimise võrdlus sarnase lõpptarbijaga või lõpptarbijate keskmisega.
 
-(4) Energiatarnija peab kaugloetava arvesti olemasolul lõpptarbijale esitama käesoleva paragrahvi lõikes 3 nimetatud andmed vähemalt üks kord kvartalis, kui lõpptarbija on seda nõudnud või kui ta on valinud elektroonilise arve. Muudel juhtudel esitatakse nimetatud andmed vähemalt kaks korda aastas.
+(4) Kaugloetava arvesti olemasolul peab energiatarnija lõpptarbijale esitama käesoleva paragrahvi lõikes 3 nimetatud andmed vähemalt üks kord kuus. Muul juhul esitatakse nimetatud andmed vähemalt kaks korda aastas.
