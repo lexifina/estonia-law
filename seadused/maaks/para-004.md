@@ -10,7 +10,7 @@
 
 - 3) teha kinnisasjade omanikele ettepanekuid kinnisasjade vahelise piiri muutmiseks vastavalt algatatud maakorraldustoimingutele;
 
-- 4) otstarbeka maakorralduse läbiviimiseks teha ettepanekuid riigi reservmaast juurdelõike tegemiseks korraldatavale kinnisasjale;
+- 4) otstarbeka maakorralduse läbiviimiseks teha ettepanekuid riigi reservmaast või maareformi seaduse § 31 lõikes 2 nimetatud maast juurdelõike tegemiseks korraldatavale kinnisasjale;
 
 - 5) kinnitada maakorralduskavast tehtavaid väljavõtteid.
 

@@ -14,7 +14,7 @@
 
 - 5) kaasata maareformi käigus tekkinud probleemide lahendamisse ministeeriumide ja teiste riigiasutuste asjatundjaid ning vastava ala teadlasi ja praktikuid;
 
-- 6) kui kohaliku omavalitsuse üksus ei täida tähtaegselt talle maareformi läbiviimisel õigusaktiga antud ülesannet, võtta ülesande täitmise õigus üle Maa-ametile.
+- 6) kui kohaliku omavalitsuse üksus ei täida tähtaegselt talle maareformi läbiviimisel õigusaktiga, sealhulgas käesoleva lõike punktis 3 nimetatud ettekirjutusega, antud ülesannet, võtta ülesande täitmise õigus üle Maa-ametile.
 
 (3) Käesoleva seaduse §-s 2 sätestatud eesmärgi saavutamiseks ning §-s 3 sätestatud ülesannete täitmiseks võib Maa-amet korraldada erastatava, munitsipaalomandisse antava ja riigi omandisse jäetava maa väljaselgitamist ning esitada dokumente maa kandmiseks maakatastrisse ja kinnistusraamatusse.
 

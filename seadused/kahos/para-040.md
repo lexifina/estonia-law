@@ -18,6 +18,8 @@
 
 (5) Asjaõigusseaduse § 158¹ lõikes 1 sätestatud tehnovõrgu või -rajatise talumise kohustuse eest määratakse kinnisasja omanikule makstav sundvalduse tasu kinnisasja omaniku ja tehnovõrgu või -rajatise omaniku kokkuleppe alusel. Kui nimetatud kokkulepet ei ole saavutatud, määrab sundvalduse seadja perioodilise sundvalduse tasu, mille suurus ei ületa samadel tingimustel tehnovõrgu või -rajatise vahetu seadusjärgse talumiskohustuse eest makstavat tasu. Lisaks võib sundvalduse seadja määrata põhjendatud juhul ühekordse hüvitise käesoleva seaduse § 39 lõikes 6 nimetatud alusel.
 
+(5¹) Kui kinnisasja omanik ja tehnovõrgu või -rajatise omanik on saavutanud sundvalduse seadmises ja selle tasus kokkuleppe, ei ole sundvalduse seadmise menetlus vajalik ning sundvalduse seadja teeb sundvalduse otsuse poolte kokkuleppe alusel.
+
 (6) Tasu maksmise ja põhjendatud juhul varalise kahju hüvitamise kohustus on asjaõigusseaduse § 158¹ lõikes 1 sätestatud tehnovõrgu või -rajatise omanikul.
 
 (7) Asjaõigusseaduse § 158¹ lõikes 1¹ nimetatud isik on kohustatud sundvalduse ruumilise ulatuse andmed esitama masinloetaval kujul maakatastri pidajale seitsme päeva jooksul sundvalduse seadmise otsuse jõustumisest arvates.

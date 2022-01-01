@@ -18,17 +18,17 @@
 
 (5) Maa erastamine toimub ostja kulul. Erastamiskulude koosseisu ja nende määramise alused kehtestab Vabariigi Valitsus. Maa ostu-müügi-, asjaõigus- ja hüpoteegi seadmise lepingud sõlmib riigi nimel erastamise korraldaja. Maa erastamisel võib ostu-müügi- ja asjaõiguslepingu sõlmida lihtkirjalikus vormis. Kui maa erastatakse järelmaksuga, sõlmitakse maa ostu-müügi-, asjaõigus- ja hüpoteegi seadmise leping notariaalselt tõestatud vormis. Notari tasu tasub ostja. Maa ostu-müügi-, asjaõigus- ja hüpoteegi seadmise leping tuleb sõlmida kolme kuu jooksul maa erastamise otsuse jõustumise või enampakkumise tulemuste kinnitamise päevast arvates. Maa piiratud või avaliku enampakkumise võitja, vaba põllumajandus- ja vaba metsamaa erastamise õigust omav isik või maa ostueesõigusega erastamise õigust omav isik, kes mõjuva põhjuseta ei sõlmi maa ostu-müügilepingut nimetatud tähtaja jooksul, kaotab maa erastamise õiguse. Sellisel juhul jäetakse ehitise teenindamiseks vajalik maa riigi omandisse ja ehitise omaniku kasuks seatakse hoonestusõigus Vabariigi Valitsuse kehtestatud korras.
 
-(5¹) Maa müügi- ja hüpoteegi seadmise lepingute kohustuslikeks tingimusteks on vastavalt asjaoludele:
+(5¹) Maa müügilepingu kohustuslikud tingimused on:
 
-- 1) ostja kinnitus selle kohta, et vastavat maatükki erastades ei ületa ta käesolevas seaduses sätestatud maa erastamise piirmäärasid;
+- 1) ostja kinnitus selle kohta, et seda maatükki erastades vastab ta sooduskoefitsiendi rakendamiseks, maa väljaostuvõla kustutamiseks või müügihinna vähendamiseks vajalikele tingimustele ega ületa käesolevas seaduses sätestatud maa erastamise piirmäärasid;
 
-- 2) järelmaksu kasutamise korral poolte kokkulepe, mis näeb ette kinnisasja igakordse omaniku kohustuse alluda kohesele sundtäitmisele hüpoteegiga tagatud maa väljaostuvõla tasumise nõude rahuldamiseks. Vastav märge kantakse kinnistusraamatusse;
+- 2) [Kehtetu]
 
-- 3) ostja kohustus tasuda erastamise korraldaja eriarvele rahas kolmekordne seadusliku müügihinna ning ostu-müügilepingus fikseeritud müügihinna vahe, kui pärast maa ostu-müügilepingu sõlmimist selgub, et ostja ei vastanud väljaostuvõla kustutamiseks või müügihinna vähendamiseks vajalikele tingimustele;
+- 3) ostja kohustus tasuda erastamise korraldaja eriarvele rahas kolmekordne seadusliku müügihinna ning ostu-müügilepingus fikseeritud müügihinna vahe, kui pärast maa ostu-müügilepingu sõlmimist selgub, et ostja ei vastanud sooduskoefitsiendi rakendamiseks, väljaostuvõla kustutamiseks või müügihinna vähendamiseks vajalikele tingimustele.
 
-- 4) ostja kohustus vältida hüpoteegiga koormatud kinnisasja väärtuse vähenemist ja hüpoteegipidaja õiguste muul viisil kahjustamist ning ilma hüpoteegipidaja loata mitte raiuda kasvavat metsa maal, millele erastamisel tekkinud nõuete täitmise tagamiseks on seatud Eesti Vabariigi kasuks hüpoteek. Samuti kohustus loa taotlemiseks esitada hüpoteegipidajale või tema volitatud esindajale metsaseaduses sätestatud metsamajandamiskava;
+- 4) [Kehtetu]
 
-- 5) vähemalt 1270 euro suurune leppetrahv käesoleva lõike punktis 4 nimetatud kohustuste mittekohase täitmise eest.
+- 5) [Kehtetu]
 
 - 6) [kehtetu]
 
@@ -36,6 +36,6 @@
 
 (5²) Ostja on kohustatud tasuma erastamise korraldaja erastamise eriarvele rahas kolmekordse müügihinnaga võrdse summa, kui pärast maa ostu-müügilepingu sõlmimist selgub, et ostja ületas vastava maatüki erastamisega käesolevas seaduses sätestatud maa erastamise piirmäära.
 
-(5³) Maa erastamisel täidab hüpoteegipidaja ülesandeid Eesti Vabariigi kasuks seatud hüpoteegi osas Rahandusministeerium või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsemisala asutus. Hüpoteegipidajal on õigus anda nõusolek maa erastamise või tagastamise käigus Eesti Vabariigi kasuks hüpoteegiga koormatud kinnistu võõrandamisel kinnistu väljaostuvõla ülekandmiseks kinnistu omandajale. Hüpoeegipidajal on õigus käesoleva paragrahvi 5¹. lõike punktis 4 sätestatud loa andmisest keelduda, kui raie tulemusena langeks kinnisasja väärtus alla 1,2-kordse hüpoteegiga tagatud nõude määra. Hüpoteegi seadmisel ei või kokku leppida asjaõigusseaduse § 332 1. lõikes sätestatud nõude mittekehtimise suhtes. Hüpoteegiga koormatud kinnisasja väärtuse vähenemisel alla seaduses sätestatud määra on hüpoteegipidajal õigus nõuda lisatagatist, samuti on hüpoteegipidajal erastamise käigus tekkinud nõude täitmise tagamiseks õigus koormata hüpoteegiga kinnisasja, mis ei olnud erastamismenetluse objektiks.
+(5³) [Kehtetu]
 
 (6) Maa erastatakse Vabariigi Valitsuse kehtestatud korras.

@@ -24,7 +24,7 @@
 
 (5) Puudutatud isiku nõusolek peab olema notariaalselt kinnitatud.
 
-(5¹) Puudutatud isiku notariaalselt kinnitatud nõusolek loetakse võrdseks digitaalallkirjastatud nõusolekuga.
+(5¹) Puudutatud isiku notariaalselt kinnitatud nõusolek loetakse võrdseks digitaalallkirjastatud või notariaadiseaduse § 53 lõike 1 punkti 5² alusel kinnitatud nõusolekuga.
 
 (5²) Puudutatud isiku nõusolek peab sisaldama § 34 lõikes 6 sätestatud andmeid.
 
@@ -42,6 +42,8 @@
 
 - 5) annakusaaja taotleb eelmärke kandmist kinnistusraamatusse kinnisasjaõiguse üleandmise tagamiseks ja kinnistamisavaldusele on lisatud vastavasisuline annakusaaja tunnistus;
 
-- 6) maakatastri pidaja taotleb kande tegemist, muutmist või kustutamist ümberkruntimiskava kinnitamise või katastrikande muutmise või parandamise otsuse alusel.
+- 6) maakatastri pidaja taotleb kande tegemist, muutmist või kustutamist ümberkruntimiskava kinnitamise või katastrikande muutmise või parandamise otsuse alusel;
+
+- 7) kinnisasja avalikes huvides omandamise menetluse läbiviija taotleb kinnisasja omandi üleandmise kande tegemist ja piiratud asjaõiguse või märke kustutamist sundvõõrandamise otsuse alusel või piiratud asjaõiguse või märke sundkustutamist kinnisasja omandamise otsuse alusel.
 
 (8) Puudutatud isiku nõusolekut võib asendada jõustunud või viivitamata täitmisele kuuluv kohtulahend, millega on tuvastatud nõusoleku andmise kohustus.

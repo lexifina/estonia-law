@@ -16,7 +16,7 @@
 
 (8) Kui maamõõtjal ei õnnestu puudutatud kinnisasja omanikule piiride kättenäitamise kutset kätte toimetada või kui puudub vastava isiku aadress või kui isik ei ela teadaoleval aadressil ja tema tegelik viibimiskoht ei ole teada ning teadet ei ole muul viisil võimalik kätte toimetada või kinnisasja omanik ei ole teada, märgib maamõõtja selle piiriprotokolli.
 
-(9) Korteriomandi omanikku võib teavitada piiride kättenäitamisest korteriühistu kaudu. Kui kutse on korteriühistule kätte toimetatud, loetakse kutse kätte toimetatuks korteriomandi omanikule.
+(9) Korteriomandi omanikku võib teavitada piiride kättenäitamisest ja piiride kindlakstegemisest korteriühistu kaudu. Kui kutse on korteriühistule kätte toimetatud, loetakse kutse kätte toimetatuks korteriomandi omanikule.
 
 (10) Maakorraldusseaduse §-s 15 sätestatud kinnisasja piiri kindlakstegemise korral määrab katastripidaja katastriüksuse andmed käesoleva seaduse § 16 lõike 7 alusel.
 

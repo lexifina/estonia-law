@@ -4,7 +4,7 @@
 
 (2) Kui korteriomandi omanikuna kantakse kinnistusraamatusse käesoleva seaduse § 21⁴ 6. lõike punktides 1, 2 või 3 nimetatud isik, siis ei koormata korteriomandit avalik-õigusliku reaalkoormatisega.
 
-(3) Kui korteriomandi omanikuna kantakse kinnistusraamatusse käesoleva seaduse § 21⁴ 6. lõike punktides 4 või 5 nimetatud isik, kuulub maa mõttelise osa hind, milleks on maa maksustamishind, tervikuna tasumisele enne korteriomandi kinnistamist.
+(3) Kui korteriomandi omanikuna kantakse kinnistusraamatusse käesoleva seaduse § 21⁴ 6. lõike punktides 4 või 5 nimetatud isik, kuulub maa mõttelise osa hind, milleks on 2001. aasta maa maksustamishind, tervikuna tasumisele enne korteriomandi kinnistamist.
 
 (4) Endiste korteriühingute liikmete korterite tagastamise ja kompenseerimise seaduse § 3 1. lõike alusel tagastatud või omandisse antud eluruumi korteriomandi registriosa avamisel koormatakse korteriomand avalik-õigusliku reaalkoormatisega käesoleva paragrahvi 1. lõikes sätestatud alustel.
 
@@ -12,4 +12,4 @@
 
 (6) Korteriomandi erastamisel kantakse käesoleva paragrahvi 1. lõikes sätestatud avalik-õiguslik reaalkoormatis riigi kasuks kinnistusraamatusse kohustatud subjekti ja korteriomandi erastanud isiku vahel sõlmitud notariaalselt tõestatud ostu-müügilepingu ja asjaõiguslepingu alusel.
 
-(7) Reaalkoormatis kustutatakse korteriomaniku ühepoolse notariaalselt tõestatud avalduse alusel, kui korteriomanik on tasunud kogu reaalkoormatise rahalise väärtuse. Reaalkoormatise kustutamisel on riigi kui puudutatud isiku esindajaks Rahandusministeeriumi valitsusasutus.
+(7) Reaalkoormatis kustutatakse korteriomaniku ühepoolse notariaalselt tõestatud avalduse alusel, kui korteriomanik on tasunud kogu reaalkoormatise rahalise väärtuse. Reaalkoormatise kustutamisel on riigi kui puudutatud isiku esindajaks Maa-amet. Puudutatud isiku nõusolek võib olla digitaalallkirjastatud.

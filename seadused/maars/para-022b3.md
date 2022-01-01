@@ -1,8 +1,8 @@
 # § 22³. Erastatava maa eest tasumine
 
-(1) Ostueesõigusega erastatava maa müügihinnaks on maa maksustamishind. Maa ostueesõigusega erastamisel enne 2002. aasta 1. jaanuari esitatud avalduse alusel on maa müügihinnaks 1993. aasta maa maksustamishind või 1996. aasta maa maksustamishind, kui viimane on madalam kui 1993. aasta maa maksustamishind. Vaba metsamaa, samuti metsamaa katastriüksuse koosseisu arvatud põllumajandusmaa ja sihtotstarbeta maa müügihinnaks ning enampakkumisega erastatava maa alghinnaks on maa erastamise avalduse esitamise ajal kehtinud maa maksustamishind. Metsamaa erastamisel lisatakse maa müügihinnale või enampakkumisega erastatava maa alghinnale kasvava metsa maksumus.
+(1) Ostueesõigusega erastatava maa müügihinnaks on 2001. aasta maa maksustamishind. Maa ostueesõigusega erastamisel enne 2002. aasta 1. jaanuari esitatud avalduse alusel on maa müügihinnaks 1993. aasta maa maksustamishind või 1996. aasta maa maksustamishind, kui viimane on madalam kui 1993. aasta maa maksustamishind. Vaba metsamaa, samuti metsamaa katastriüksuse koosseisu arvatud põllumajandusmaa ja sihtotstarbeta maa müügihinnaks ning enampakkumisega erastatava maa alghinnaks on maa erastamise avalduse esitamise ajal kehtinud maa maksustamishind. Metsamaa erastamisel lisatakse maa müügihinnale või enampakkumisega erastatava maa alghinnale kasvava metsa maksumus.
 
-(2) Elamu, suvila ja aiamaja krundi või teenindamiseks vajaliku maa, sealhulgas elamu, suvila ja aiamaja püstitamiseks antud maa või väljaspool linna elamu juurde maa ostueesõigusega erastamisel Eesti alalisele elanikule korrutatakse erastatava maa müügihind kuni 2 ha ulatuses koefitsiendiga 0,5. Üks isik saab sooduskoefitsiendiga erastada maad ühe elamu ja ühe suvila või aiamaja juurde. Põllumajandusmaa ostueesõigusega erastamisel äriregistrisse kantud füüsilisest isikust ettevõtjale, kes tegeleb erastatava maa asukohajärgse kohaliku omavalitsuse haldusterritooriumil põllumajandusliku tootmisega, korrutatakse erastatava põllumajandusmaa müügihind koefitsiendiga 0,5. Kui eelmises lauses nimetatud isik erastab põllumajandusmaad elamu juurde ja erastatava maa kogupindala on suurem kui 2 ha, siis maa müügihinna määramiseks korrutatakse esmalt erastatava maa hulka kuuluva põllumajandusmaa müügihind koefitsiendiga 0,5 ja järgnevalt lahutatakse kogu müügihinnast ühe hektari maa keskmine müügihind.
+(2) Elamu, suvila ja aiamaja krundi või teenindamiseks vajaliku maa, sealhulgas elamu, suvila ja aiamaja püstitamiseks antud maa või väljaspool linna elamu juurde maa erastamisel Eesti alalisele elanikule korrutatakse erastatava maa müügihind kuni 2 ha ulatuses koefitsiendiga 0,5. Üks isik saab sooduskoefitsiendiga erastada maad ühe elamu ja ühe suvila või aiamaja juurde. Põllumajandusmaa ostueesõigusega erastamisel äriregistrisse kantud füüsilisest isikust ettevõtjale, kes tegeleb erastatava maa asukohajärgse kohaliku omavalitsuse haldusterritooriumil põllumajandusliku tootmisega, korrutatakse erastatava põllumajandusmaa müügihind koefitsiendiga 0,5. Kui eelmises lauses nimetatud isik erastab põllumajandusmaad elamu juurde ja erastatava maa kogupindala on suurem kui 2 ha, siis maa müügihinna määramiseks korrutatakse esmalt erastatava maa hulka kuuluva põllumajandusmaa müügihind koefitsiendiga 0,5 ja järgnevalt lahutatakse kogu müügihinnast ühe hektari maa keskmine müügihind.
 
 (3) Maa erastamisel võib ostja kuni poole müügihinnast tasuda erastamisväärtpaberites, kui käesoleva paragrahvi 4., 5., 6. ja 6¹. lõikest ei tulene teisiti. Erastamisväärtpaberites võib maa eest tasuda seaduses sätestatud tähtaja jooksul.
 
@@ -30,15 +30,15 @@
 
 (7) Maa erastamisel on ostjal õigus müügihinna tasumisel kasutada järelmaksu:
 
-- 1) kuni 5 aastat, kui maa müügihind on 1590 kuni 19 170 eurot;
+- 1) kuni 5 aastat, kui maa müügihind on 1800 kuni 19 170 eurot;
 
 - 2) kuni 10 aastat, kui maa müügihind on 19 171 kuni 319 550 eurot;
 
 - 3) kuni 15 aastat, kui maa müügihind on üle 319 550 eurot;
 
-- 4) käesoleva paragrahvi 4. lõikes sätestatud maa erastamisel kuni 50 aastat arvestusega, et tasumisele kuuluv summa intresse arvestamata ei oleks väiksem kui 127 eurot aastas.
+- 4) käesoleva paragrahvi 4. lõikes sätestatud maa erastamisel kuni 50 aastat arvestusega, et tasumisele kuuluv summa intresse arvestamata ei oleks väiksem kui 360 eurot aastas.
 
-(8) Vähemalt 10 protsenti ostuhinnast tasutakse enne müügilepingu sõlmimist. Võla tasumine tagatakse hüpoteegiga. Järelmaksu korral maksab ostja aastas tasumisele kuuluvalt summalt intressi 10 protsenti aastas ja käesoleva paragrahvi 4. lõikes sätestatud juhul 5 protsenti aastas. Maksmisega viivitamise korral maksab ostja tähtaegselt tasumata summalt viivist 0,05 protsenti iga tasumisega viivitatud päeva eest. Intressid ja viivised tasutakse rahas.
+(8) Vähemalt 10 protsenti ostuhinnast tasutakse enne müügilepingu sõlmimist. Võla tasumine tagatakse hüpoteegiga.
 
 (9) Isiku poolt ostueesõigusega või piiratud enampakkumisel või vaba põllumajandus- või metsamaana erastatava või erastatud maa müügihinda võib vähendada või väljaostuvõlga kustutada maaomaniku või maa erastaja iga pärast 1996. aasta 7. juunit sündinud lapse kohta kuni 1600 euro ulatuses, sõltumata ostu-müügilepingu sõlmimise ajast. Kui müügihinna tasumata osa on väiksem kui 1600 eurot või müügihind on täielikult tasutud (ka ettemaksuna), on eelmises lauses nimetatud isikul õigus nõuda enammakstud summa tagastamist, sõltumata maa ostu-müügilepingu sõlmimise ajast. Käesolevas lõikes sätestatud soodustuste rakendamise korra kehtestab Vabariigi Valitsus.
 
@@ -46,4 +46,18 @@
 
 (11) Kui isikul on erastatud või erastatava maa eest tasumisel õigus saada soodustust nii käesoleva paragrahvi lõike 9 kui ka lõike 10 alusel, rakendatakse mõlemat soodustust.
 
-(12) Käesoleva paragrahvi 9. või 10. lõike alusel soodustuse saamiseks esitatakse maa müügihinna vähendamiseks taotlus erastamise korraldajale ja enammakstud summa tagastamiseks või väljaostuvõla kustutamiseks taotlus Rahandusministeeriumile või valdkonna eest vastutava ministri volitusel Rahandusministeeriumi valitsemisala asutusele.
+(12) Käesoleva paragrahvi 9. või 10. lõike alusel soodustuse saamiseks esitatakse maa müügihinna vähendamiseks, enammakstud summa tagastamiseks või väljaostuvõla kustutamiseks taotlus erastamise korraldajale.
+
+(13) Käesoleva paragrahvi 9. ja 10. lõikes sätestatud soodustuste rakendamise otsustab erastamise korraldaja. Otsus peab vastavalt asjaoludele sisaldama järgmist:
+
+- 1) müügihinna vähendamist või väljaostuvõla kustutamist või enammakstud summa tagastamist taotlenud isiku ja müügilepingu objekti andmed;
+
+- 2) soodustuse rakendamise õiguslik alus;
+
+- 3) summa, mille ulatuses müügihinda või väljaostuvõlga vähendatakse, või enammakstud summa, mis tagastatakse;
+
+- 4) väljaostuvõla tekkimise või tasutud summa tagastamise aluseks oleva maa müügilepingu andmed;
+
+- 5) missuguseks tähtpäevaks ja missuguses ulatuses tasumisele kuuluv summa kustutatakse, kui maa omandamiseks on sõlmitud müügileping ja koostatud maksegraafik väljaostuvõla tasumiseks;
+
+- 6) soodustuste summast kasutamata jääv osa.

@@ -1,4 +1,4 @@
-# § 31. Seaduse kohaldamine maareformi läbiviimisel
+# § 31. Ümberkruntimine maareformi läbiviimisel
 
 (1) Kui krunditakse ümber reformimata maa, arvestatakse maakorralduse läbiviimisel käesolevas seaduses sätestatut kooskõlas maareformi seadusega ja selle alusel antud rakendusaktidega ning käesolevas paragrahvis sätestatud erisusi.
 
