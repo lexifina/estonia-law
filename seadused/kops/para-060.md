@@ -1,8 +1,8 @@
 # § 60. Väljamaksed vabatahtlikust pensionifondist
 
-(1) Vabatahtlikust pensionifondist tehakse osakuomanikule väljamakseid pensionifondi tingimustes sätestatud korras.
+(1) Vabatahtlikust pensionifondist tehakse osakuomanikule väljamakseid käesolevas jaos ja pensionifondi tingimustes sätestatud korras.
 
-(2) Vabatahtliku pensionifondi tingimustega võib sätestada, millisest vanusest alates on osakuomanikul õigus väljamaksetele vabatahtlikust pensionifondist, samuti selle, kas osakuomanikul on õigus väljamaksetele osalise või puuduva töövõime korral.
+(2) Vabatahtliku pensionifondi tingimustega võib sätestada, millisest vanusest alates on osakuomanikul õigus väljamaksetele vabatahtlikust pensionifondist, samuti selle, kas osakuomanikul on õigus väljamaksetele osalise või puuduva töövõime korral. Õigus käesoleva seaduse §-s 60¹ sätestatud täiendava fondipensioni väljamaksetele tekib, kui osakuomanikul on riikliku pensionikindlustuse seaduses sätestatud vanaduspensioniikka jõudmiseni jäänud viis aastat, samuti siis, kui osakuomanikul on tuvastatud puuduv töövõime.
 
 (3) Vabatahtlikust pensionifondist tehakse osakuomanikule väljamakseid investeerimisfondide seaduse §-s 56 nimetatud osakute tagasivõtmishinnaga, arvestades sama seaduse §-s 59 sätestatut.
 
