@@ -12,7 +12,7 @@
 
 - 4) kollektsioneerimiseks;
 
-- 5) turvateenuse osutamiseks.
+- 5) turvateenuse osutamiseks;
 
 - 6) tegevusloaga lubatud relvade müügiks, valmistamiseks, hoidmiseks, ümbertegemiseks või parandamiseks;
 
