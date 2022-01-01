@@ -1,6 +1,6 @@
 # § 236⁶. Järelevalve Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1011 nõuete täitmise üle
 
-Euroopa Parlamendi ja nõukogu määruses (EL) 2016/1011 sätestatud nõuete täitmise üle järelevalve teostamisel on inspektsioonil õigus:
+Euroopa Parlamendi ja nõukogu määruses (EL) 2016/1011 sätestatud nõuete täitmise üle järelevalve teostamisel, välja arvatud juhul, kui sama määruse artikli 40 lõike 1 kohaselt on pädev asutus Euroopa Väärtpaberiturujärelevalve Asutus, on inspektsioonil õigus:
 
 - 1) küsida või nõuda teavet igalt isikult, kes on seotud Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1011 tähenduses võrdlusaluse väljaandmise ning selle jaoks sisendandmete esitamisega, sealhulgas teenuse osutajalt, kellele tööülesanded, teenused või toimingud antakse võrdlusaluse väljaandmisel edasi Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1011 artikli 10 kohaselt, ja tema käsundiandjalt ning vajaduse korral niisugune isik teabe saamiseks kohale kutsuda ja teda küsitleda;
 

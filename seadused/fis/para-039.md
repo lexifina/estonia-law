@@ -62,7 +62,7 @@
 
 - 13) atmosfääriõhu kaitse seaduse § 162 lõike 1 alusel enampakkumisel otsepakkumiste esitamiseks loa taotlenud isiku korral 0,01–0,5 protsendiga isiku tehtud otsepakkumiste mahust;
 
-- 14) aruandlusteenuse osutaja korral 0,01–0,5 protsendiga ärituludest.
+- 14) erandi alusel tegutseva aruandlusteenuse osutaja korral 0,01–0,5 protsendiga ärituludest.
 
 (2¹) Pandikirjaseaduses sätestatud täiendava tegevusloaga krediidiasutuse järelevalvetasu mahuosa suurendatakse summa võrra, mis võrdub 0,001–0,02 protsendiga krediidiasutuse emiteeritud lunastamata pandikirjade kogu nimiväärtusest.
 
