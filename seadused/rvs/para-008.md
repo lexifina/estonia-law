@@ -2,6 +2,8 @@
 
 (1) Riigivara valitseja on kohustatud riigivara valitsema eesmärgipäraselt, otstarbekalt, säästlikult ja heaperemehelikult.
 
+(1¹) Käesoleva paragrahvi lõikes 1 nimetatud kohustuse järgimiseks äriühingutes osalemisel kinnitab Vabariigi Valitsus osaluspoliitika põhimõtted, mida uuendatakse vähemalt igal viiendal aastal.
+
 (2) Ühtse terviku moodustava riigivara hulka kuuluval asjal või õigusel on üks riigivara valitseja.
 
 (3) [Kehtetu]

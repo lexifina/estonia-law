@@ -8,15 +8,19 @@
 
 - 3) riigi osalusega sellise äriühingu põhikirjas, milles riik ei ole ainuaktsionär ega ainuosanik, on sätestatud, et osaluse valitsejal on õigus teha valimise ja tagasikutsumise ettepanek vähemalt riigi osaluse proportsioonile vastava arvu nõukogu liikmete osas;
 
+- 3¹) riigi osalusega sellise äriühingu põhikirjas, milles riigil on vähemalt otsustusõigus, on sätestatud, et nõukogu esimehe valib üldkoosolek;
+
 - 4) riigi osalusega sellise äriühingu põhikirjas, milles riigil ei ole otsustusõigust, on äriseadustiku § 319 lõikest 2 lähtudes sätestatud, et nõukogu liikmetest osa valib ja kutsub tagasi osaluse valitseja, kui see on otstarbekas.
 
 (1¹) Osaluse valitseja peab lähtuma nimetamiskomitee ettepanekust riigi osalusega äriühingu nõukogu:
 
-- 1) liikme valimiseks ja tagasikutsumiseks;
+- 1) nende nõukogu liikmete valimiseks ja tagasikutsumiseks, kelle sellekohase otsuse või ettepaneku tegemise õigus on riigil;
 
 - 2) koosseisu suuruse ja liikmete volituste kestuse kohta.
 
 (1²) Osaluse valitsejal on õigus põhjendatud juhtudel mitte nõustuda nimetamiskomitee ettepanekuga. Nõukogu liikme valimise ja tagasikutsumise ettepanekuga mittenõustumisel teeb nimetamiskomitee osaluse valitsejale uue ettepaneku 15 tööpäeva jooksul mittenõustumisest teada saamisest arvates.
+
+(1³) Käesoleva paragrahvi lõikeid 1¹ ja 1² ning käesoleva seaduse § 85 lõiget 1² ei kohaldata riigi osalusega äriühingu suhtes, mille väärtpaberid on noteeritud reguleeritud väärtpaberiturul ning mille üldkoosoleku otsusega on moodustatud nõukogu liikmete nimetamisega seotud ettepanekute tegemiseks eraldiseisev nimetamiskomitee, mille vähemalt üheks liikmeks on käesoleva seaduse §-s 80¹ nimetatud nimetamiskomitee liige.
 
 (2) [Kehtetu]
 

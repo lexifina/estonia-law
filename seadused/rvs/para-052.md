@@ -16,9 +16,9 @@
 
 - 7) väljavõte kinnistusraamatust või registrist, kus vallasasi on registreeritud, kui mitterahaliseks sissemakseks on kinnisasi või registreerimisele kuuluv vallasasi;
 
-- 8) sihtasutuse või mittetulundusühingu põhikiri ja asutamisleping või asutamisotsus;
+- 8) sihtasutuse või mittetulundusühingu põhikiri;
 
-- 9) äriühingu põhikiri ja asutamisleping või asutamisotsus, samuti äriühingu aktsia- või osakapitali suurendamise otsuse eelnõu.
+- 9) äriühingu põhikiri ja aktsia- või osakapitali suurendamise otsuse eelnõu.
 
 (2) Riigivara üleandmise ettepanekule lisatakse järgmised käesoleva paragrahvi lõikes 1 nimetatud dokumendid:
 

@@ -1,10 +1,10 @@
 # § 76. Vabariigi Valitsuse pädevus
 
-(1) Üksnes Vabariigi Valitsuse volituse alusel võib minister kui asutajaõiguste teostaja seaduses sätestatud korras oma pädevuse piires otsustada sellise riigi osalusega äriühingu asutamise ja osaleda sellises äriühingus, milles riik omandab vähemalt vähemusotsustusõigust andva osaluse või osaluse nimiväärtuses vähemalt 1 000 000 eurot.
+(1) Üksnes Vabariigi Valitsuse volituse alusel võib minister kui asutajaõiguste teostaja seaduses sätestatud korras oma pädevuse piires otsustada sellise riigi osalusega äriühingu asutamise ja osaleda sellises äriühingus, milles riik omandab vähemalt 10 protsendi suuruse osaluse või osaluse nimiväärtuses koos ülekursiga vähemalt 1 000 000 eurot.
 
 (2) Riigi osalusega äriühingu asutamise või äriühingus osaluse omandamise otsuses tuleb muu hulgas käesoleva seaduse § 10 lõikes 2 sätestatust lähtuvalt määratleda riigi osalemise eesmärk äriühingus.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud äriühingu osaluse valitseja võib üksnes Vabariigi Valitsuse volituse alusel teha otsuseid või hääletada üldkoosolekul järgmistes küsimustes:
+(3) Kui riik on omandanud osaluse äriühingus Vabariigi Valitsuse volituse alusel, võib käesoleva paragrahvi lõikes 1 nimetatud äriühingu osaluse valitseja üksnes Vabariigi Valitsuse volituse alusel teha otsuseid või hääletada üldkoosolekul järgmistes küsimustes:
 
 - 1) äriühingu lõpetamine;
 
@@ -26,17 +26,17 @@
 
 (6) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud otsuste tegemiseks esitab äriühingu aktsiate või osa valitseja Vabariigi Valitsusele järgmised dokumendid, kui need ei ole kohtute registriosakonna keskandmebaasi andmeid kasutades kättesaadavad:
 
-- 1) äriühingu põhikiri ja asutamisleping või asutamisotsus;
+- 1) äriühingu põhikiri või selle projekt ja asutamislepingu või -otsuse projekt;
 
 - 2) teise eraõiguslikust juriidilisest isikust asutaja olemasolu korral tema eelmise majandusaasta auditeeritud aruanne.
 
-(7) Käesoleva paragrahvi lõike 3 punktides 2, 3 ja 5 nimetatud otsuste tegemiseks esitab äriühingu aktsiate või osa valitseja Vabariigi Valitsusele lisaks käesoleva paragrahvi lõikes 6 sätestatule järgmised andmed:
+(7) Käesoleva paragrahvi lõikes 2 ning lõike 3 punktides 2, 3 ja 5 nimetatud otsuste tegemiseks esitab äriühingu aktsiate või osa valitseja Vabariigi Valitsusele lisaks käesoleva paragrahvi lõikes 6 sätestatule järgmised andmed:
 
 - 1) äriühingus osalemise eesmärk ja seos valdkonna arengukavaga ning viide konkreetsele strateegilisele eesmärgile või meetmele;
 
 - 2) selle ministeeriumi seisukoht, kelle valitsemisalasse kuuluvad küsimused, millega äriühing, kellele vara üle antakse, tegeleb või tegelema hakkab;
 
-- 3) äriühingu nõukogu kinnitatud järgmise nelja aasta strateegia, investeeringute kava ja finantsprognoosid, mis sisaldavad kasumiaruannet, bilanssi ja rahavoogude aruannet eelneva majandusaasta lõpu seisuga;
+- 3) asutatava äriühingu äriplaan või äriühingu nõukogu kinnitatud jooksva ja vähemalt järgmise nelja aasta strateegia, investeeringute kava ning finantsplaan, mis sisaldab kasumiaruannet, bilanssi ja rahavoogude aruannet eelneva majandusaasta lõpu seisuga;
 
 - 4) käesoleva paragrahvi lõike 3 punktis 5 nimetatud juhul aktsia- või osakapitali suurendamise põhjus ning sellekohased finants- ja tasuvusarvutused.
 

@@ -10,6 +10,10 @@
 
 (5) Äriühingu asutamisel ja äriühingu aktsionäride üldkoosolekul või osanike koosolekul esindab riiki osalust valitseva ministeeriumi minister. Kui aktsiate või osa valitseja on riigitulundusasutus, on käesoleva seaduse kohaldamisel ministri õigustes riigitulundusasutuse nõukogu, keda esindab volituse alusel nõukogu esimees.
 
-(6) Kui riigi osalus äriühingus ei anna vähemusotsustusõigust, võib osalust valitseva ministeeriumi minister volitada aktsionäride üldkoosolekul või osanike koosolekul osalema ministeeriumi ametnikku.
+(6) Osalust valitseva ministeeriumi minister võib volitada aktsionäride üldkoosolekul või osanike koosolekul osalema:
+
+- 1) ministeeriumi kantslerit või asekantslerit, kui tegemist on riigi osalusega äriühinguga, mille väärtpaberid on noteeritud reguleeritud väärtpaberiturul ja riigi osalus annab vähemalt vähemusotsustusõiguse;
+
+- 2) ministeeriumi ametnikku, kui riigi osalus äriühingus ei anna vähemusotsustusõigust.
 
 (7) Hooneühistu liikmesuse teostamisele kohaldatakse käesoleva paragrahvi lõigetes 1, 2 ja 5 sätestatut.

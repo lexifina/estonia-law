@@ -10,7 +10,9 @@
 
 - 4) reservina säilitamiseks.
 
-(2) Kui äriühingus osaluse valitsemise põhieesmärgiks on õigusakti, põhikirja või halduslepinguga sätestatud avalikust huvist lähtuva funktsiooni täitmine, näiteks tegevusalal tegutsemine, on eesmärgiks ka tulu saamine kaupade müügi või teenuste osutamise teel tasu eest, mis tagab mõistliku kasumi.
+(2) Äriühingus osaluse valitsemise põhieesmärgiks on reeglina õigusakti, põhikirja või halduslepinguga sätestatud avalikust huvist lähtuva funktsiooni täitmine, näiteks tegevusalal tegutsemine, millega peab kaasnema ka tulu saamise eesmärk kaupade müügi või teenuste osutamise teel tasu eest, mis tagab mõistliku kasumi.
+
+(2¹) Ainult tulu saamise eesmärgil äriühingus osaluse valitsemise otsustab Vabariigi Valitsus vähemalt igal viiendal aastal uuesti.
 
 (3) Riik omandab vara õigusakti ja tehingu alusel, kui see on vajalik käesoleva paragrahvi lõikes 1 nimetatud eesmärgil või kui riigile vara omandamise kohustus tuleneb seadustest.
 

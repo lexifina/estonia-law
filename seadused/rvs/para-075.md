@@ -1,6 +1,6 @@
 # § 75. Aktsiate ja osa omandamine ning nõuded põhikirjale
 
-(1) Riigi osalusega äriühingu asutamisel, samuti osaluse omandamisel äriühingus, milles riik ei osale, ei või riigi osalus olla väiksem vähemusotsustusõigust andvast osalusest.
+(1) Riigi osalusega äriühingu asutamisel, samuti osaluse omandamisel äriühingus, milles riik ei osale, ei või riigi osalus olla väiksem kui 10 protsenti äriühingu aktsia- või osakapitalist.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatut ei kohaldata:
 
@@ -21,6 +21,8 @@
 - 1) äriühingu kõikide tulude ja kulude kohta koostatakse tasakaalus eelarve, mis peab vastama äriühingu finantsplaanile, riigieelarve seaduse §-s 6 esitatud eelarvepositsiooni reeglitele, §-s 10 esitatud netovõlakoormuse reeglile ning § 11 alusel kehtestatud piirangutele;
 
 - 2) äriühing koostab ja esitab igal aastal riigieelarve seaduse §-s 12 sätestatud nõuetele vastavalt finantsplaani, mis on aluseks äriühingu eelarve koostamisel.
+
+(3²) Käesoleva paragrahvi lõiget 3¹ kohaldatakse riigi osalusega äriühingu tütarettevõtjale, kui see kuulub riigieelarve seaduse tähenduses keskvalitsuse allsektorisse.
 
 (4) Põhjendatud juhtudel peab osaluse valitseja riigi osalusega äriühingu asutamisel, samuti osaluse omandamisel äriühingus, milles riik ei osalenud, hoolitsema, et äriühingu põhikirjas on sätestatud järgmised erisused:
 

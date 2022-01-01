@@ -14,13 +14,17 @@
 
 - 6) punktis 1 nimetatud äriühingu tütarettevõtjal peab mõnede otsuste tegemiseks olema emaettevõtja üldkoosoleku või nõukogu nõusolek, kui üldkoosolek on nii otsustanud;
 
-- 7) punktis 1 nimetatud äriühingus peab üldkoosolek kehtestama nõukogu töökorra;
+- 7) punktis 1 nimetatud äriühingus peab üldkoosolek kehtestama nõukogu töökorra ja nõukogu liikmele nõukogu töös osalemisega kaasnevate kulude katmise korra;
 
-- 8) punktis 1 nimetatud äriühingu nõukogu peab järgima käesoleva paragrahvi lõikes 3 valdkonna eest vastutava ministri kehtestatud nõudeid riigi äriühingu ja riigi asutatud sihtasutuse nõukogu koosoleku protokolli koostamise ja protokolli kantavate andmete kohta, samuti käesoleva seaduse § 84 lõike 2 punktides 1 ja 2 nimetatud andmete esitamise kohta, kui need on kehtestatud;
+- 7¹) punktis 1 nimetatud äriühingus peab üldkoosolek kehtestama äriühingule omaniku ootused, millega määratakse strateegilised ja finantseesmärgid ning mida uuendatakse vähemalt igal kolmandal aastal;
 
-- 9) punktis 1 nimetatud äriühingu teise aktsionäri või osaniku õigus saada informatsiooni nõukogu päevakorra kohta ning tutvuda nõukogu koosoleku protokolliga;
+- 7²) punktis 1 nimetatud äriühingu nõukogu peab kinnitama strateegia, sealhulgas finantsplaani ja aastaeelarve, lähtudes käesoleva lõike punktis 7¹ nimetatud omaniku ootustest;
 
-- 10) punktis 1 nimetatud äriühingu kohustus on rakendada äriühingu juhtimisel hea ühingujuhtimise tava ning kirjeldada selle järgimist ühingujuhtimise aruandena majandusaasta aruande koosseisus;
+- 8) [Kehtetu]
+
+- 9) [Kehtetu]
+
+- 10) punktis 1 nimetatud äriühingu kohustus rakendada äriühingu juhtimisel hea ühingujuhtimise tava ning jätkusuutliku ja vastutustundliku tegevuse põhimõtteid, samuti kirjeldada nende järgimist majandusaasta aruandes;
 
 - 11) punktis 1 nimetatud äriühing võib toetusi maksta ja annetusi teha üksnes teadus- ja arendustegevuse eesmärgil oma tegevusvaldkonnas, kui see aitab kaasa äriühingu tegevus- ja finantseesmärkide saavutamisele ning põhikiri sisaldab toetuste maksmise korra, sealhulgas toetuste maksmise ja annetuste tegemise põhimõtteid, maksmise tingimusi, piirsummasid või -määrasid majandusaasta kohta ning otsuste tegemise korra.
 
@@ -32,4 +36,4 @@
 
 - 3) äriühingu veebilehel märgitakse toetuse saaja nimi või nimetus, toetuse summa ja põhjendus, kuidas see toetus aitab kaasa äriühingu tegevus- ja finantseesmärkide saavutamisele.
 
-(3) Valdkonna eest vastutav minister võib kehtestada nõuded riigi äriühingu ja riigi asutatud sihtasutuse nõukogu koosoleku protokolli kantavate andmete ja vormi, samuti käesoleva seaduse § 84 lõike 2 punktides 1 ja 2 nimetatud andmete esitamise kohta.
+(3) [Kehtetu]
