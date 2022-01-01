@@ -1,6 +1,6 @@
 # § 2¹. Tarbimisse lubatud biokütuse osakaal
 
-(1) Kütuse müüjal, kelle kohta on majandustegevuse registrisse kantud kütuse tarbimisse lubamise märge või kütuse maksuladustamise lõpetamise märge, ja kütuse impordi tegevusluba omaval isikul (edaspidi koos tarnija) peab tarbimisse lubatud bensiini, diislikütuse, biokütuse ja maanteetranspordis kasutusse antud elektrienergia koguenergias biokütuse või lõpptarbimisse antud biometaani või elektrienergia koguenergia osakaal kalendriaasta kaalutud keskmise väärtusena olema kalendriaasta lõpuks vähemalt 10 protsenti.
+(1) Kütuse müüjal, kelle kohta on majandustegevuse registrisse kantud kütuse tarbimisse lubamise märge või kütuse maksuladustamise lõpetamise märge, ja kütuse impordi tegevusluba omaval isikul (edaspidi koos tarnija) peab tarbimisse lubatud bensiini, diislikütuse, biokütuse ja maanteetranspordis kasutusse antud elektrienergia koguenergias biokütuse või lõpptarbimisse antud biometaani või elektrienergia koguenergia osakaal kalendriaasta kaalutud keskmise väärtusena olema kalendriaasta lõpuks vähemalt 7,5 protsenti.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud kohustuse täitmiseks arvesse võetav biokütus peab vastama atmosfääriõhu kaitse seaduse alusel sätestatud biokütuse säästlikkuse kriteeriumitele.
 
@@ -32,6 +32,6 @@
 
 - 4) kütuse puhul, mis on tarbimisse lubatud hädaolukorra seaduse § 19 lõikes 1 nimetatud vedelkütusega varustamisest tingitud eriolukorra ajal.
 
-(9) Käesoleva paragrahvi lõikes 1 nimetatud bensiini, diislikütuse ja biokütuse koguenergias peab alates 2019. aasta 1. jaanuarist olema täiustatud biokütuse osakaal vähemalt 0,5 protsenti ja esimese põlvkonna biokütuse osakaal ei tohi olla üle 7 protsendi.
+(9) Käesoleva paragrahvi lõikes 1 nimetatud bensiini, diislikütuse ja biokütuse koguenergias peab täiustatud biokütuse osakaal olema vähemalt 0,5 protsenti. Esimese põlvkonna biokütuse koguenergia osakaalu, mis ületab 4,5 protsenti kütuse koguenergiast, käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse ei võeta.
 
 (10) [Kehtetu]
