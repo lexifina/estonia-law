@@ -1,6 +1,6 @@
 # § 14. Autori õigus saada autoritasu
 
-(1) Autoril on õigus saada tasu teose kasutamise eest teiste isikute poolt (autoritasu), välja arvatud käesoleva seadusega ettenähtud juhud.
+(1) Autoril on õigus saada kohast ja proportsionaalset tasu teose kasutamise eest teiste isikute poolt (autoritasu), välja arvatud käesoleva seadusega ettenähtud juhud.
 
 (2) Autoritasu, sealhulgas rendi suurus ning selle kogumise ja väljamaksmise kord, määratakse kindlaks autori ja teose kasutaja vahelise kokkuleppega (lepinguga) või autori volitusel autoreid esindava kollektiivse esindamise organisatsiooni või muu isiku ja teose kasutaja vahelise kokkuleppega käesoleva seaduse IX peatükis sätestatud erisusi arvestades.
 

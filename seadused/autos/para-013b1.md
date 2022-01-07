@@ -6,7 +6,7 @@
 
 (3) Käesoleva paragrahvi 2. lõikes ettenähtud kord kehtib ka juhul, kui teost kavatsetakse avalikult esitada tehnilise vahendi (plaadi-, kasseti- või CD-mängija jms) vahendusel üldsusele avatud kohas.
 
-(4) Teose edastamine raadio, televisiooni või satelliidi kaudu või taasedastamine kaabellevivõrgu kaudu võib toimuda ainult juhul, kui teost edastav või taasedastav isik on saanud autorilt, tema õigusjärglaselt või autorit esindavalt kollektiivse esindamise organisatsioonilt eelnevalt loa (litsentsi) teose edastamiseks või taasedastamiseks.
+(4) Teose edastamine raadio, televisiooni või satelliidi kaudu või taasedastamine kaabellevivõrgu kaudu või muul viisil võib toimuda ainult juhul, kui teost edastav või taasedastav isik on saanud autorilt, tema õigusjärglaselt või autorit esindavalt kollektiivse esindamise organisatsioonilt eelnevalt loa (litsentsi) teose edastamiseks või taasedastamiseks.
 
 (5) Käesoleva paragrahvi 2. lõikes ettenähtud kord kehtib ka juhul, kui 4. lõikes nimetatud viisil edastatud või taasedastatud teost kavatsetakse avalikult esitada raadio, televisiooni, satelliidi või kaabellevivõrgu vahendusel üldsusele avatud kohas või teha üldsusele kättesaadavaks sellisel viisil, et isikud saavad teoseid kasutada nende poolt individuaalselt valitud kohas ja ajal.
 

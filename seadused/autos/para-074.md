@@ -10,7 +10,9 @@
 
 - 4) filmi esmasalvestuse tootja suhtes – filmi esmakordsest jäädvustamisest arvates. Kui selle tähtaja jooksul toimub filmi õiguspärane avaldamine või õiguspärane üldsusele suunamine, kehtivad esmasalvestuse tootja õigused 50 aastat pärast sellist avaldamist või üldsusele suunamist, olenevalt sellest, milline neist oli varajasem.
 
-(2) Tähtaja kulgemine algab 1. jaanuarist, mis järgneb aastale, millal toimusid käesoleva paragrahvi 1. lõikes nimetatud teod.
+(1¹) Ajakirjandusväljaande kirjastaja õigused kehtivad kaks aastat ajakirjandusväljaande avaldamisest arvates.
+
+(2) Tähtaeg hakkab kulgema 1. jaanuarist, mis järgneb aastale, millal toimusid käesoleva paragrahvi 1. ja 1¹. lõikes nimetatud teod.
 
 (3) Käesolevas paragrahvis ettenähtud tähtajaks lähevad autoriõigusega kaasnevad varalised õigused üle pärimise teel.
 
