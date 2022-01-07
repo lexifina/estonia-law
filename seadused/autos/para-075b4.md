@@ -14,4 +14,4 @@
 
 (5) Avalikku laenutamist ei loeta väljavõtte tegemiseks ega andmebaasi või selle olulise osa taaskasutamiseks.
 
-(6) Andmebaasi tegija võib käesoleva paragrahvi 2. lõikes sätestatud õiguse üle anda (loovutada) või anda loa (litsentsi) selle õiguse kasutamiseks. Nimetatud juhtudele kohaldatakse käesoleva seaduse VII peatüki sätteid.
+(6) Andmebaasi tegija võib käesoleva paragrahvi 2. lõikes sätestatud õiguse üle anda (loovutada) või anda loa (litsentsi) selle õiguse kasutamiseks. Andmebaasi kasutamisele kohaldatakse käesoleva seaduse VII peatüki sätteid.

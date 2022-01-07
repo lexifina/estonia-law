@@ -5,3 +5,5 @@
 (2) Autoriõigus kollektiivsele teosele kuulub isikule, kelle initsiatiivil ja juhtimisel selline teos loodi ja kelle nime või nimetuse all see välja anti, kui lepinguga pole ette nähtud teisiti.
 
 (3) Kollektiivsesse teosesse võetud teoste (kaastööde) autoritele kuulub autoriõigus oma teosele ning nad võivad oma teoseid kasutada iseseisvalt, kui lepinguga ei ole kindlaks määratud teisiti. Kaastööde autoreid ei loeta ühisteks autoriteks.
+
+(4) Käesoleva paragrahvi sätteid kohaldatakse ajakirjandusväljaande kirjastajale, arvestades käesoleva seaduse §-s 73² sätestatud erisusi.

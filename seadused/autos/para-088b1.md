@@ -10,6 +10,14 @@
 
 (3²) Käesoleva seaduse §-de 27⁷ ja 27⁸ kohaldamisel liidetakse 2014. aasta 29. oktoobrist kuni 31. detsembrini kogutud teave orbteose staatuse osalise või täieliku tühistamise kohta 2015. aasta jooksul kogutud vastavale teabele ning tasu suurus määratakse ja tasu makstakse välja 2015. aasta jooksul kogutud teabe menetlemise käigus.
 
+(3³) Käesoleva seaduse §-st 49¹ tulenevaid nõudeid kohaldatakse alates 2022. aasta 7. juunist.
+
+(3⁴) Käesoleva seaduse § 73² 2. lõikest tulenevaid õigusi ei kohaldata ajakirjandusväljaannetele, mis avaldati esmakordselt enne 2019. aasta 6. juunit.
+
+(3⁵) Internetipõhise kõrvalteenuse pakkumiseks sõlmitud lepingu puhul, mis kehtib 2021. aasta 7. juunil, kohaldatakse käesoleva seaduse § 73 4.–8. lõiget alates 2023. aasta 7. juunist, kui kõnealuse lepingu kehtivus lõpeb pärast seda kuupäeva.
+
+(3⁶) Otseedastuse tehnilise protsessi vahendusel toimuvaks üldsusele edastamiseks sõlmitud lepingu puhul, mis kehtib 2021. aasta 7. juunil, kohaldatakse käesoleva seaduse § 10⁴ alates 2025. aasta 7. juunist, kui kõnealuse lepingu kehtivus lõpeb pärast seda kuupäeva.
+
 (4) Käesoleva seaduse § 74¹ ei kohaldata Berni kirjandus- ja kunstiteoste kaitse konventsiooni ja Maailma Kaubandusorganisatsiooni liikmesriikide suhtes.
 
 (5) Käesoleva seaduse § 67 2. lõike punktide 1-3 ja 7 ning teisi käesoleva seaduse nimetatud paragrahvist tulenevaid sätteid kohaldatakse isikute suhtes, kes on Maailma Kaubandusorganisatsiooni liikmesriigi kodanikud.

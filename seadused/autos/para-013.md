@@ -18,7 +18,7 @@
 
 - 8) teost üldsusele näidata (õigus teose eksponeerimisele). Teose eksponeerimine tähendab teose või tema koopia näitamist kas vahetult või filmi, slaidi, televisiooni või mis tahes muu tehnilise vahendi või protsessi abil;
 
-- 9) edastada teos raadio, televisiooni ja satelliidi kaudu ning taasedastada kaabellevivõrgu kaudu, samuti suunata teos üldsusele muude tehnikavahendite vahendusel, välja arvatud käesoleva paragrahvi punktis 9¹ nimetatud viisil (õigus teose edastamisele);
+- 9) edastada teos raadio, televisiooni ja satelliidi kaudu ning taasedastada kaabellevivõrgu kaudu või muul viisil, samuti suunata teos üldsusele muude tehnikavahendite vahendusel, välja arvatud käesoleva lõike punktis 9¹ nimetatud viisil (õigus teose edastamisele);
 
 - 9¹) teha teos üldsusele kättesaadavaks sellisel viisil, et isikud saavad teoseid kasutada nende poolt individuaalselt valitud kohas ja ajal (õigus teose üldsusele kättesaadavaks tegemisele);
 

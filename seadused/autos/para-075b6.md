@@ -8,4 +8,6 @@
 
 - 3) väljavõtte tegemine või taaskasutamine toimub avaliku julgeoleku, haldustegevuse või õigusemõistmise käigus ulatuses, mis vastab ühiskondliku julgeoleku kaitse, haldusfunktsioonide teostamise ja õigusemõistmise eesmärkidele;
 
-- 4) väljavõtte tegemine või taaskasutamine toimub käesoleva seaduse § 25³ 1. lõikes nimetatud juhul.
+- 4) väljavõtte tegemine või taaskasutamine toimub käesoleva seaduse § 25³ 1. lõikes nimetatud juhul;
+
+- 5) väljavõtte tegemine või taaskasutamine toimub käesoleva seaduse § 19 1. lõike punktis 3², §-des 19¹ ja 19², § 20 1. lõike punktis 2 ning §-s 57⁴ nimetatud juhtudel.
