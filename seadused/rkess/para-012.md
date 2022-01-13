@@ -14,7 +14,7 @@
 
 - 4) doonori isikuandmete registreerimise ja kaitse kohta;
 
-- 5) annetatud rakkude, kudede või elundi siirdamise eesmärgi ja võimalike kasutegurite kohta;
+- 5) annetatud rakkude, kudede või elundi siirdamise, uudse ravimi tootmise või haiglaerandi ravimi valmistamise eesmärgi ja võimalike kasutegurite kohta;
 
 - 6) doonori elu ja tervise kaitseks rakendatavate ohutusabinõude kohta.
 

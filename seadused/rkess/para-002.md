@@ -1,8 +1,8 @@
 # § 2. Mõisted
 
-(1) Rakkude, kudede ja elundite hankimine käesoleva seaduse tähenduses on protsess, mille käigus tehakse annetatud rakud, koed ja elundid kättesaadavaks käitlemiseks ning siirdamiseks. Rakkude, kudede ja elundite hankimise protsess on eelkõige doonori valimine, rakkude, kudede ja elundite eemaldamine ning hangitud rakkude, kudede ja elundite kodeerimine, pakendamine, märgistamine ning väljastamine käitlejale või siirdajale.
+(1) Rakkude, kudede ja elundite hankimine käesoleva seaduse tähenduses on protsess, mille käigus tehakse annetatud rakud, koed ja elundid kättesaadavaks käitlemiseks, siirdamiseks, uudse ravimi tootmiseks või haiglaerandi ravimi valmistamiseks. Rakkude, kudede ja elundite hankimise protsess on eelkõige doonori valimine, rakkude, kudede ja elundite eemaldamine ning hangitud rakkude, kudede ja elundite kodeerimine, pakendamine, märgistamine ja väljastamine käitlejale, siirdajale, uudse ravimi tootjale või haiglaerandi ravimi valmistajale.
 
-(2) Rakkude, kudede ja elundite käitlemine käesoleva seaduse tähenduses on rakkude, kudede ja elundite kirjeldamine, kodeerimine, märgistamine, uurimine, säilitamine ja töötlemine ning käideldud rakkude, kudede ja elundite pakendamine, märgistamine, ladustamine, vabastamine ja väljastamine siirdajale.
+(2) Rakkude, kudede ja elundite käitlemine käesoleva seaduse tähenduses on rakkude, kudede ja elundite kirjeldamine, kodeerimine, märgistamine, uurimine, säilitamine ja töötlemine ning käideldud rakkude, kudede ja elundite pakendamine, märgistamine, ladustamine, vabastamine ja väljastamine siirdajale, uudse ravimi tootjale või haiglaerandi ravimi valmistajale.
 
 (3) Rakkude, kudede ja elundite siirdamine käesoleva seaduse tähenduses on doonorilt eemaldatud rakkude, kudede või elundi raviotstarbeline ülekandmine.
 
@@ -12,9 +12,9 @@
 
 (6) Elund käesoleva seaduse tähenduses on inimkeha eripärane osa, mille moodustavad erinevad koed ja mis säilitab inimkehast eemaldamisel oma struktuuri, vaskularisatsiooni ja võime täita olulisel määral iseseisvalt füsioloogilisi funktsioone. Elundiks loetakse ka elundi osa, kui selle toimimist kasutatakse inimkehas oleva tervikliku elundiga samal eesmärgil ning see säilitab inimkehast eemaldamisel oma struktuuri ja vaskularisatsiooni.
 
-(7) Annetamine on rakkude, kudede või elundite vabatahtlik loovutamine siirdamiseks.
+(7) Annetamine on rakkude, kudede või elundite vabatahtlik loovutamine siirdamiseks, uudse ravimi tootmiseks või haiglaerandi ravimi valmistamiseks.
 
-(8) Doonor on inimene, kellelt eemaldatakse rakud, koed või elund siirdamiseks.
+(8) Doonor on inimene, kellelt eemaldatakse rakud, koed või elund siirdamiseks, uudse ravimi tootmiseks või haiglaerandi ravimi valmistamiseks.
 
 (9) Retsipient on inimene, kellele siiratakse doonorilt eemaldatud rakud, koed või elund.
 

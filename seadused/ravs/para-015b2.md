@@ -1,0 +1,3 @@
+# § 15². Konfidentsiaalsusnõue
+
+Ravimiamet, ravimite müügilubade komisjoni ja veterinaarravimite müügilubade komisjoni liikmed, müügiloa taotluse menetlemisse kaasatud koosseisuvälised eksperdid, eetikakomitee liikmed ja eetikakomitee töösse kaasatud isikud tagavad ravimi kliinilise uuringu loa, haiglaerandi ravimi valmistamise ja kasutamise loa ning müügiloa taotluse ja nimetatud lubade tingimuste muudatuste menetlemisega seoses saadud teabe konfidentsiaalsuse ning välistavad selle kättesaadavuse kolmandatele isikutele. Teave avalikustatakse Ravimiameti peadirektori otsusel, kui see on vajalik inimese või looma elu või tervise või keskkonna kaitseks.
