@@ -30,7 +30,7 @@
 
 - 14) andmed navigatsiooniperioodi kohta;
 
-- 15) andmed sadamas laevaheitmete ja lastijäätmete vastuvõtmise kohta;
+- 15) andmed sadamas laevajäätmete vastuvõtmise kohta;
 
 - 16) andmed keskkonnamõju hindamise teostamise kohta ning selle tulemused;
 

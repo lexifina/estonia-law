@@ -1,8 +1,8 @@
 # § 42. Riiklik järelevalve
 
-(1) Riiklikku järelevalvet laevadelt ja muudelt veesõidukitelt laevaheitmete ja lastijäätmete vastuvõtmise üle sadamas, sadama laevaheitmete ja lastijäätmete vastuvõtmise ja käitlemise kava ning reostustõrje plaani väljatöötamise ja rakendamise üle, kaasa arvatud järelevalvet nõukogu määruse (EÜ) nr 41/2007/EÜ, millega määratakse 2007. aastaks kindlaks teatavate kalavarude ja kalavarurühmade püügivõimalused ning tingimused, mida kohaldatakse ühenduse vetes ning ühenduse kalalaevade suhtes püügipiirangutega vetes (ELT L 15, 20.01.2007, lk 1–213), kohaste laevade, mille puhul on kinnitust leidnud tegelemine ebaseadusliku kalapüügiga, sadamas toidu, kütuse ja muude teenustega varustamise nõuete täitmise üle teostab Keskkonnaamet.
+(1) Riiklikku järelevalvet laevadelt ja muudelt veesõidukitelt laevajäätmete vastuvõtmise üle sadamas, sadama laevajäätmete vastuvõtmise ja käitlemise kava ning reostustõrje plaani väljatöötamise ja rakendamise üle, kaasa arvatud järelevalvet nõukogu määruse (EÜ) nr 41/2007/EÜ, millega määratakse 2007. aastaks kindlaks teatavate kalavarude ja kalavarurühmade püügivõimalused ning tingimused, mida kohaldatakse ühenduse vetes ning ühenduse kalalaevade suhtes püügipiirangutega vetes (ELT L 15, 20.01.2007, lk 1–213), kohaste laevade, mille puhul on kinnitust leidnud tegelemine ebaseadusliku kalapüügiga, sadamas toidu, kütuse ja muude teenustega varustamise nõuete täitmise üle teostab Keskkonnaamet.
 
-(2) Riiklikku järelevalvet laevadelt ja muudelt veesõidukitelt laevaheitmete ja lastijäätmete üleandmise üle teostavad Keskkonnaamet ja Transpordiamet.
+(2) Riiklikku järelevalvet laevadelt ja muudelt veesõidukitelt laevajäätmete üleandmise üle teostavad Keskkonnaamet ja Transpordiamet, arvestades muu hulgas Euroopa Parlamendi ja nõukogu direktiivi (EL) 2019/883 artikli 11 lõike 2 alusel kehtestatud Euroopa Komisjoni rakendusmääruses sätestatut.
 
 (3) Riiklikku järelevalvet teiste käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Transpordiamet.
 

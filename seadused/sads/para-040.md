@@ -8,4 +8,4 @@
 
 (4) Sadama registreerimise eest tuleb tasuda riigilõivu. Registrikande muutmise eest tasutakse riigilõivu, välja arvatud sadama sadamaregistrist kustutamise eest, sadama pidaja tehtud registrikande muutmise eest ning käesoleva seaduse § 1 lõike 2 punktis 2 nimetatud väikesadama registreerimise eest.
 
-(5) Sadama registreerimistaotluse vormi kehtestab valdkonna eest vastutav minister määrusega.
+(5) Sadama registreerimistaotlusel kajastatavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
