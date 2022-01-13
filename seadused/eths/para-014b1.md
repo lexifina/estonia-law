@@ -38,7 +38,7 @@
 
 (10) Kohaliku omavalitsuse üksuse finantsjuhtimise seaduse alusel algatatud raske finantsolukorra ohu kõrvaldamise menetlus lõppeb selle eelarveaasta algusest, millal hakkab kehtima ühinemise käigus moodustunud kohaliku omavalitsuse üksuse eelarve.
 
-(11) Haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu algatab moodustunud kohaliku omavalitsuse üksuse üldplaneeringu ühe aasta jooksul kohaliku omavalitsuse üksuse volikogu valimiste tulemuste väljakuulutamise päevast arvates ning kehtestab üldplaneeringu kolme aasta jooksul selle algatamisest arvates.
+(11) Haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu algatab moodustunud kohaliku omavalitsuse üksuse üldplaneeringu ühe aasta jooksul kohaliku omavalitsuse üksuse volikogu valimiste tulemuste väljakuulutamise päevast arvates ning kehtestab üldplaneeringu nelja ja poole aasta jooksul selle algatamisest arvates.
 
 (11¹) Kui ühinenud kohaliku omavalitsuse üksuse maa-ala kohta on algatatud alates 2015. aasta 1. juulist üldplaneeringu koostamine, ühendatakse ühinenud kohaliku omavalitsuse üksuse üldplaneeringu menetlus haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse üldplaneeringu menetlusega.
 

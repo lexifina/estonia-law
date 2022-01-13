@@ -16,4 +16,6 @@
 
 (8) Kohaliku omavalitsuse eriplaneering on ehitusprojekti koostamise alus.
 
+(8¹) Kohaliku omavalitsuse eriplaneeringuga võib teha ettepaneku maakonnaplaneeringu muutmiseks.
+
 (9) Kohaliku omavalitsuse eriplaneeringu koostamise vältel avalikustatakse see koos olulisemate lisade, eelkõige uuringute, kooskõlastuste, arvamuste ja muu ajakohase teabega kohaliku omavalitsuse eriplaneeringu koostamise korraldaja veebilehel.

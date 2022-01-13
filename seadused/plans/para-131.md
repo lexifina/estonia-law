@@ -2,7 +2,17 @@
 
 (1) Planeeringu koostamise korraldaja on kohustatud oma kulul välja ehitama detailplaneeringukohased avalikuks kasutamiseks ette nähtud tee ja sellega seonduvad rajatised, haljastuse, välisvalgustuse ning tehnorajatised, kui planeeringu koostamise korraldaja ja detailplaneeringust huvitatud isik ei ole kokku leppinud teisiti.
 
-(2) Planeeringu koostamise korraldaja võib detailplaneeringust huvitatud isikuga sõlmida halduslepingu, millega huvitatud isik võtab kohustuse käesoleva paragrahvi lõikes 1 nimetatud detailplaneeringukohaste rajatiste väljaehitamiseks või väljaehitamisega seotud kulude täielikuks või osaliseks kandmiseks.
+(2) Planeeringu koostamise korraldaja võib detailplaneeringust huvitatud isikuga sõlmida halduslepingu, millega huvitatud isik võtab kohustuse käesoleva paragrahvi lõikes 1 nimetatud detailplaneeringukohaste ja planeeringulahenduse elluviimiseks otseselt vajalike ning sellega funktsionaalselt seotud rajatiste väljaehitamiseks või väljaehitamisega seotud kulude täielikuks või osaliseks kandmiseks. Haldusleping avalikustatakse kohaliku omavalitsuse veebilehel.
+
+(2¹) Detailplaneeringu koostamisest huvitatud isikute võrdse kohtlemise ning rajatiste väljaehitamiseks kantavate kulude ja planeeringuga kavandatu omavahelise proportsionaalsuse tagamiseks kehtestab kohaliku omavalitsuse üksus käesoleva paragrahvi lõikes 2 nimetatud rajatiste väljaehitamiseks ja väljaehitamisega seotud kulude kandmises kokkuleppimiseks korra, milles määratakse vähemalt:
+
+- 1) millistel juhtudel võib nõuda rajatiste väljaehitamist;
+
+- 2) millistel juhtudel võib nõuda rajatiste väljaehitamisega seotud kulude täielikku ja millal osalist kandmist;
+
+- 3) rajatiste väljaehitamise rahastamisega seotud kulude tasumise kord ja tähtajad;
+
+- 4) rajatiste väljaehitamise rahastamisega seotud kulude arvutamise kord.
 
 (3) Planeeringu koostamise korraldaja peab tagama, et planeeringualalt oleks juurdepääs avalikult kasutatavale teele ning et muid avalikes huvides olevaid tehnorajatisi oleks võimalik nende otstarbe kohaselt kasutada. Sealhulgas peab olema tagatud ühendus ühisveevärgi ja -kanalisatsiooniga, kui planeeringuala jääb ühisveevärgi ja -kanalisatsiooni arendamise piirkonda.
 

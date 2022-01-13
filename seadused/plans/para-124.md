@@ -10,7 +10,7 @@
 
 (5) Detailplaneeringu koostamisel, kui planeering on aluseks keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse § 6 lõike 1 kohasele tegevusele, on kohustuslik keskkonnamõju strateegiline hindamine.
 
-(6) Detailplaneeringu koostamisel, mis eeldatavalt avaldab Natura 2000 võrgustiku alale mõju, ja käesoleva seaduse § 125 lõike 1 punktis 4 ja §-s 142 nimetatud detailplaneeringu koostamisel tuleb anda eelhinnang ja kaaluda keskkonnamõju strateegilist hindamist, lähtudes keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse § 33 lõigetes 4 ja 5 sätestatud kriteeriumidest ning § 33 lõike 6 kohaste asjaomaste asutuste seisukohtadest.
+(6) Käesoleva seaduse § 125 lõike 1 punktis 4 ja §-s 142 nimetatud detailplaneeringu ning keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse § 33 lõike 2 punktis 4 nimetatud detailplaneeringu koostamisel tuleb anda eelhinnang ja kaaluda keskkonnamõju strateegilist hindamist, lähtudes sama seaduse § 33 lõigetes 4 ja 5 sätestatud kriteeriumidest ning § 33 lõike 6 kohaste asjaomaste asutuste seisukohtadest.
 
 (7) Kui detailplaneeringu koostamisel on nõutav keskkonnamõju strateegiline hindamine, lähtutakse detailplaneeringu menetlemisel üldplaneeringu menetlemisele ettenähtud nõuetest.
 

@@ -23,3 +23,5 @@
 (6) Teade maakonnaplaneeringu ja keskkonnamõju strateegilise hindamise algatamisest avaldatakse Ametlikes Teadaannetes ja maakonnaplaneeringu koostamise korraldaja veebilehel 14 päeva jooksul algatamisest arvates. Maakonnaplaneeringu ja keskkonnamõju strateegilise hindamise algatamise teade peab sisaldama käesoleva paragrahvi lõikes 4 nimetatud teavet.
 
 (7) Maakonnaplaneeringu ja keskkonnamõju strateegilise hindamise algatamisest teavitatakse käesoleva seaduse § 57 lõigetes 1 ja 2 nimetatud isikuid ja asutusi 30 päeva jooksul maakonnaplaneeringu ja keskkonnamõju strateegilise hindamise algatamisest arvates.
+
+(8) Maakonnaplaneeringu teemaplaneeringu keskkonnamõju strateegilise hindamise algatamata jätmisest ja selle põhjustest teavitatakse, lähtudes käesoleva paragrahvi lõigetes 5–7 sätestatud nõuetest.

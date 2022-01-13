@@ -6,4 +6,8 @@
 
 (3) Riigi eriplaneeringu eelvaliku tegemisse võib kaasata isiku, kelle huve planeering võib puudutada. Kui riigi eriplaneeringu koostamise korraldaja kaasab käesolevas lõikes nimetatud isiku, kohaldatakse tema suhtes käesoleva paragrahvi lõikes 2 nimetatud isiku ja asutuse suhtes sätestatut.
 
-(4) Käesoleva paragrahvi lõigetes 1–3 nimetatud isik ja asutus teatab riigi eriplaneeringu koostamise korraldajale temale käesolevas seaduses ettenähtud teadete edastamise viisi ja selleks vajalikud kontaktandmed. Kui isik teadete edastamise viisi ei teata, edastab riigi eriplaneeringu koostamise korraldaja käesolevas seaduses nimetatud teated posti teel füüsilisele isikule rahvastikuregistrisse kantud elukoha aadressil ja juriidilisele isikule vastavasse registrisse kantud aadressil.
+(4) Käesoleva paragrahvi lõigetes 1–3 nimetatud isikud ja asutused teatavad riigi eriplaneeringu koostamise korraldajale neile käesolevas seaduses ettenähtud teadete edastamise viisi ja selleks vajalikud kontaktandmed. Kui isikud või asutused teadete edastamise viisi ei teata, edastab riigi eriplaneeringu koostamise korraldaja käesolevas seaduses nimetatud teated posti teel või elektrooniliselt. Kui teated edastatakse posti teel, võib need kätte toimetada lihtkirjaga, tähtkirjaga või väljastusteatega tähtkirjaga.
+
+(5) Korteriomanditeks jagatud kinnisomandi puhul loetakse käesolevas seaduses nimetatud teated kinnisasja omanikule edastatuks ka juhul, kui teade on edastatud korteriühistule. Korteriühistu juhatus on kohustatud edastama saadud teate kõigile korteriomanikele.
+
+(6) Riigi eriplaneeringu asukoha eelvaliku tegemise vältel avalikustatakse planeering koos olulisemate lisade, eelkõige uuringute, kooskõlastuste, arvamuste ja muu ajakohase teabega riigi eriplaneeringu koostamise korraldaja veebilehel.

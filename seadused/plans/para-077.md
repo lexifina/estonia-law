@@ -26,4 +26,6 @@
 
 (7) Üldplaneeringu ja keskkonnamõju strateegilise hindamise algatamisest teavitatakse käesoleva seaduse § 76 lõigetes 1 ja 2 nimetatud isikuid ja asutusi 30 päeva jooksul üldplaneeringu ja keskkonnamõju strateegilise hindamise algatamisest arvates.
 
+(7¹) Üldplaneeringu teemaplaneeringu keskkonnamõju strateegilise hindamise algatamata jätmisest ja selle põhjustest teavitatakse, lähtudes käesoleva paragrahvi lõigetes 5–7 sätestatud nõuetest.
+
 (8) Kui üldplaneeringu algatamisel on teada või planeeringu koostamise käigus selgub, et üldplaneering võib kaasa tuua kinnisasja või selle osa avalikes huvides omandamise, sealhulgas sundvõõrandamise, või selle suhtes sundvalduse seadmise vajaduse, teatab planeeringu koostamise korraldaja üldplaneeringu algatamisest kinnisasja omanikule seitsme päeva jooksul planeeringu algatamise otsuse tegemisest või avalikes huvides omandamise, sealhulgas sundvõõrandamise, või sundvalduse seadmise vajaduse ilmnemise päevast arvates.

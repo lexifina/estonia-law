@@ -16,7 +16,7 @@
 
 - 6) planeeringu koostamise korraldaja eelarves puuduvad vahendid planeeringu koostamise, koostamise tellimise ja mõjude hindamisega kaasnevate kulude kandmiseks ja planeeringu koostamisest huvitatud isik selliseid kulusid ei kanna.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 1 sätestatut ei kohaldata käesoleva seaduse §-s 142 sätestatud üldplaneeringut muutva detailplaneeringu puhul.
+(3) Käesoleva paragrahvi lõike 2 punktis 1 sätestatut ei kohaldata juhul, kui detailplaneering algatatakse käesoleva seaduse §-s 142 sätestatud alusel üldplaneeringut muutva detailplaneeringuna.
 
 (4) Detailplaneering algatatakse või jäetakse algatamata 30 päeva jooksul selle algatamise taotluse saamisest arvates. Mõjuval põhjusel, eelkõige planeeringuala suurusest, uuringute läbiviimise vajadusest, halduslepingu või planeeringu koostamise tellimise kulude kandmiseks sõlmitava lepingu eelduseks olevate asjaolude selgitamisest või kaasatavate ja koostöötegijate suurest hulgast tingitud põhjusel, võib nimetatud tähtaega pikendada 90 päevani.
 
@@ -33,5 +33,7 @@
 (7) Teade detailplaneeringu algatamisest avaldatakse 14 päeva jooksul selle algatamisest arvates Ametlikes Teadaannetes ja detailplaneeringu koostamise korraldaja veebilehel. Detailplaneeringu algatamise teade peab sisaldama käesoleva paragrahvi lõikes 5 nimetatud teavet.
 
 (8) Detailplaneeringu algatamisest teavitatakse käesoleva seaduse § 127 lõigetes 1 ja 2 nimetatud isikuid ja asutusi 30 päeva jooksul selle algatamisest arvates.
+
+(8¹) Käesoleva seaduse § 124 lõikes 6 ja § 142 lõikes 6 nimetatud detailplaneeringu keskkonnamõju strateegilise hindamise algatamata jätmisest ja selle põhjustest teavitatakse, lähtudes käesoleva paragrahvi lõigetes 6–8 sätestatud nõuetest.
 
 (9) Kui detailplaneeringu algatamisel on teada või planeeringu koostamise käigus selgub, et detailplaneering võib kaasa tuua kinnisasja või selle osa avalikes huvides omandamise, sealhulgas sundvõõrandamise, või selle suhtes sundvalduse seadmise vajaduse, teatab planeeringu koostamise korraldaja detailplaneeringu algatamisest kinnisasja omanikule seitsme päeva jooksul planeeringu algatamise otsuse tegemisest või avalikes huvides omandamise, sealhulgas sundvõõrandamise, või sundvalduse seadmise vajaduse ilmnemise päevast arvates.

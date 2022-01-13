@@ -14,6 +14,8 @@
 
 (3) Kohaliku omavalitsuse eriplaneering ja keskkonnamõju strateegiline hindamine algatatakse või jäetakse algatamata 30 päeva jooksul kohaliku omavalitsuse eriplaneeringu algatamise taotluse saamisest arvates. Mõjuval põhjusel, eelkõige planeeringuala suurusest, uuringute läbiviimise vajadusest, planeeringu koostamise tellimise kulude kandmiseks sõlmitava lepingu eelduseks olevate asjaolude selgitamisest või kaasatavate ja koostöötegijate suurest hulgast tingitud põhjustel, võib nimetatud tähtaega pikendada 90 päevani.
 
+(3¹) Planeeringu koostamise korraldaja teavitab olulise ruumilise mõjuga ehitiste nimekirja kohase tuulepargi rajamiseks kohaliku omavalitsuse eriplaneeringu algatamise taotluse saamisel avalikkust esitatud taotluse sisust ja võimalusest esitada samasisuline taotlus, kui võib eeldada mitme isiku huvi taotluse menetlemise vastu. Teade avaldatakse valla- või linnalehes, samuti maakonnalehes või üleriigilise levikuga ajalehes, mille on kohaliku omavalitsuse üksus määranud valla või linna ametlike teadete avaldamise kohaks, ning planeeringu koostamise korraldaja veebilehel. Täiendava taotluse võib esitada 30 päeva jooksul teate avaldamisest arvates.
+
 (4) Kohaliku omavalitsuse eriplaneeringu ja keskkonnamõju strateegilise hindamise algatamise otsuses märgitakse:
 
 - 1) algatamisel teadaoleva planeeringuala asukoht ja selle suurus, sealhulgas planeeringuala piir;
