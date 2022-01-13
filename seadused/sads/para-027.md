@@ -1,6 +1,6 @@
-# § 27. Laevaheitmetest ja lastijäätmetest teavitamine ning laevaheitmete ja lastijäätmete üle arvestuse pidamine
+# § 27. Laevajäätmetest teavitamine ja laevajäätmete üle arvestuse pidamine
 
-(1) Laeva kapten peab koostama ja esitama elektroonilise mereinfosüsteemi kaudu sissesõidusadamale käesoleva paragrahvi lõike 6 alusel kehtestatud vormi kohase teatise sadamas üleantavate ning laevale jäävate laevaheitmete ja lastijäätmete liigi ja koguse kohta:
+(1) Kui laeva kogumahutavus on 300 või enam, esitab kapten või laevaagent elektroonilise mereinfosüsteemi kaudu sissesõidusadamale jäätmete eelteatise sadamas üleantavate ning laevale jäävate laevajäätmete liigi ja koguse kohta (edaspidi eelteatis):
 
 - 1) vähemalt 24 tundi enne sadamasse saabumist, kui sissesõidusadam on teada;
 
@@ -8,20 +8,20 @@
 
 - 3) hiljemalt lahkumisel eelmisest sissesõidusadamast, kui reis järgmisesse sadamasse kestab alla 24 tunni.
 
-(2) Teatist ei pea esitama järgmiste laevade kohta:
+(2) Eelteatist ei pea esitama:
 
-- 1) kalalaev, mis püüab kala Eesti majandusvööndis;
+- 1) kalalaev, ajalooline laev ja vaba aja veetmiseks kasutatav veesõiduk, mille pikkus on alla 45 meetri;
 
-- 2) väikelaev;
+- 2) sõja- ja piirivalvelaev ning muu riigihaldusülesannet täitev laev;
 
-- 3) käesoleva seaduse § 29 lõikes 1 nimetatud laevaheitmetest ja lastijäätmetest teavitamise ning üleandmise kohustusest vabastatud laev.
+- 3) käesoleva seaduse §-s 29 nimetatud vabastustõendit omav laev.
 
-(3) Teatise koopia tuleb kirjalikku taasesitamist võimaldavas vormis säilitada laevas vähemalt kuni lahkumiseni järgmisest sissesõidusadamast ja sadamas vähemalt 30 kalendripäeva. Vastava taotluse korral tuleb teatise koopia esitada Transpordiametile ja Keskkonnaametile.
+(3) Eelteatist säilitatakse kirjalikku taasesitamist võimaldavas vormis laeva pardal vähemalt järgmisest sissesõidusadamast väljumiseni.
 
-(4) Arvestades käesoleva paragrahvi lõikes 2 ning käesoleva seaduse § 29 lõigetes 1 ja 2 toodud erandeid, on sadama pidaja kohustatud viivitamata teavitama Keskkonnaametit, kui laev ei esita teatist või ei anna üle laevaheitmeid ja lastijäätmeid või kui laeval avastatakse muid laevaheitmete ja lastijäätmete üleandmise nõuete rikkumisi või tekib kahtlus, et nimetatud nõudeid rikutakse. Keskkonnaamet edastab asjaomase teabe Transpordiametile.
+(4) Sadama pidaja teavitab viivitamata elektroonilise mereinfosüsteemi kaudu Keskkonnaametit ja Transpordiametit, kui käesoleva paragrahvi lõikes 2 nimetamata laev ei esita eelteatist või ei anna üle laevajäätmeid või kui laeval avastatakse muid laevajäätmete üleandmise nõuete rikkumisi või tekib kahtlus, et nimetatud nõudeid rikutakse.
 
-(4¹) Kui Transpordiamet saab teada laevaheitmete ja lastijäätmete üleandmise nõuete rikkumisest või rikkumise kahtlus tekib pärast laeva sadamast lahkumist, teavitab ta sellest laeva sihtsadama asukohariigi pädevat asutust või mereadministratsiooni.
+(5) Sadama pidaja korraldab laevadelt vastu võetud laevajäätmete arvestust eelteatiste ning teiste laevajäätmete vastuvõttu tõendavate dokumentide alusel laevade ja laevajäätmete liikide kaupa.
 
-(5) Sadama pidaja korraldab laevadelt vastu võetud laevaheitmete ja lastijäätmete arvestust teatiste ning teiste laevaheitmete ja lastijäätmete vastuvõttu tõendavate dokumentide alusel laevade ning laevaheitmete ja lastijäätmete liikide kaupa. Sadama pidaja esitab elektroonilise mereinfosüsteemi kaudu Keskkonnaametile ja Transpordiametile käesoleva paragrahvi lõike 6 alusel kehtestatud vormi kohase laevaheitmete vastuvõtmise akti laevalt vastu võetud lastijäätmete ja laevaheitmete kohta või selles aktis sisalduvad andmed.
+(6) Sadama pidaja määratud isik või jäätmete vastuvõtja esitab viivituseta elektroonilise mereinfosüsteemi kaudu laeva kaptenile laevajäätmete üleandmise akti üleantud laevajäätmete kohta. Akt või sellel sisalduvad andmed on kättesaadavad Keskkonnaametile ja Transpordiametile elektroonilise mereinfosüsteemi kaudu.
 
-(6) Sissesõidusadamale esitatava teatise vormi ning laevaheitmete vastuvõtmise akti vormi kehtestab valdkonna eest vastutav minister määrusega.
+(7) Laevajäätmete üleandmise akti säilitatakse kirjalikku taasesitamist võimaldavas vormis laeva pardal vähemalt kaks aastat.

@@ -38,9 +38,9 @@ Käesoleva seaduse tähenduses on:
 
 - 18) väikesadam – sadam või sadama osa, kus osutatakse sadamateenuseid 24-meetrise ja väiksema kogupikkusega veesõidukitele;
 
-- 19) laevaheitmed – kõik jäätmed, välja arvatud lastijäätmed, sealhulgas reovesi, prügi, pilsivesi, masinaruumist või veomahutist pärit naftasaadusi ja õli sisaldavad jäätmed ning jäätmed, mis tekivad veesõiduki töö käigus ja kuuluvad rahvusvahelise konventsiooni merereostuse vältimiseks laevadelt (edaspidi MARPOL) 73/78 I, IV, V ja VI lisa kohaldamisalasse, ning lastiga seotud jäätmed, mis on määratletud MARPOL 73/78 V lisa rakendamise juhistes;
+- 19) laevajäätmed – kõik jäätmed, mis tekivad veesõiduki töö käigus või lastimis-, lossimis- ja koristustööde ajal, sealhulgas lastijäätmed, ja mis kuuluvad rahvusvahelise laevade põhjustatava merereostuse vältimise konventsiooni (edaspidi MARPOL) I, II, IV, V ja VI lisa kohaldamisalasse, ning kutselisel kalapüügil püügivahendiga passiivselt püütud jäätmed;
 
-- 20) lastijäätmed – veesõiduki pardal lastiruumides või mahutites oleva lasti jäägid, mis jäävad järele pärast lastimis-, lossimis- ja koristustööde lõpetamist, sealhulgas lastimise ja lossimise ülejäägid;
+- 20) lastijäätmed – pärast lastimist, lossimist ja koristustööde lõpetamist veesõiduki tekile, lastiruumi või -mahutisse jäänud lasti jäägid, sealhulgas lastimise ja lossimise ülejäägid, välja arvatud lastitolm, mis jääb tekile pärast pühkimist, või laeva välispindadel olev tolm;
 
 - 21) prügi – MARPOL V lisas määratletud veesõiduki tavapärase tegevuse käigus tekkivad mis tahes liiki toidu-, olme- ja muud jäätmed, millest on vaja pidevalt või perioodiliselt vabaneda, välja arvatud toorkala ja selle osad ning ained, mis on määratletud või nimetatud MARPOL-i teistes lisades;
 
@@ -48,4 +48,4 @@ Käesoleva seaduse tähenduses on:
 
 - 23) lastiga seotud jäätmed – veesõiduki pardal lasti kinnitamise või käitlemise tulemusel jäätmeteks muutunud mis tahes materjalid, seahulgas näiteks pakkimispuit, tõstealused, vooderdus- ja pakkematerjalid, vineer, paber, papp, terastrossid ja -tropid ning muu selline;
 
-- 24) sadama vastuvõtuseadmed – paiksed, ankurdatud või liikuvad seadmed, millega saab vastu võtta laevaheitmeid ja lastijäätmeid.
+- 24) sadama vastuvõtuseadmed – paiksed, ankurdatud või liikuvad seadmed, millega saab vastu võtta laevajäätmeid.

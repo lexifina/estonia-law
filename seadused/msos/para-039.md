@@ -40,4 +40,6 @@
 
 (7¹) Väikelaeva raadiosideoperaatori tunnistuse väljastab Transpordiamet.
 
+(7²) Väikelaeva raadiosideoperaatori teadmiste ja oskuste ning väljaõppe nõuded, eksamineerimise, tunnistuse taotlemise ja väljastamise korra ning tunnistuse kirjelduse kehtestab valdkonna eest vastutav minister määrusega.
+
 (8) Väikelaevajuhi tunnistuse ja väikelaeva raadiosideoperaatori tunnistuse väljastamise taotluse läbivaatamise eest tuleb tasuda riigilõivu.

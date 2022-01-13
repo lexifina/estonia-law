@@ -32,4 +32,4 @@
 
 - 10) Päästeameti ja muu abi andva või järelevalvet teostava asutuse väljakutsumise kord.
 
-(7) Sadama eeskirja vormi kehtestab valdkonna eest vastutav minister määrusega.
+(7) Sadama eeskirjas kajastatavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.

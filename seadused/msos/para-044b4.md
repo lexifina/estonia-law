@@ -18,6 +18,6 @@
 
 (7) Vabastus peab olema kantud laeva ballastvee käitlemise plaani ja ballastvee raamatusse.
 
-(8) Käesoleva paragrahvi lõikes 2 nimetatud taotluses esitatavate andmete ja dokumentide loetelu ning taotluse menetlemise korra kehtestab Vabariigi Valitsus määrusega.
+(8) Käesoleva paragrahvi lõikes 2 nimetatud taotluses esitatavate andmete ja dokumentide loetelu, taotluse menetlemise korra ning vabastuse tunnistusele kantavate andmete loetelu kehtestab Vabariigi Valitsus määrusega.
 
 (9) Käesoleva paragrahvi lõikes 2 nimetatud taotluse läbivaatamise eest tuleb tasuda riigilõivu.

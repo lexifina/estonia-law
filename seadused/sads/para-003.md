@@ -12,6 +12,8 @@
 
 - 5) veesõidukite pukseerimine ja jäämurdmine akvatooriumil;
 
-- 6) veesõiduki punkerdamine.
+- 6) veesõiduki punkerdamine;
+
+- 7) laevajäätmete vastuvõtmine.
 
 (2) Sadamateenusena käsitatakse ka neid käesoleva paragrahvi lõikes 1 nimetatud tegevusi, mida ei osutata teistele isikutele.

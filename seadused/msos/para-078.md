@@ -24,7 +24,7 @@
 
 - 10) merel pukseerimiseks puudub pukseerimisarvutus, kui see on nõutud, või ei täideta muid pukseerimise nõudeid;
 
-- 11) rikutakse keskkonnaohutusnõudeid, sealhulgas laevaheitmete ja lastijäätmete üleandmise nõudeid;
+- 11) rikutakse keskkonnaohutusnõudeid, sealhulgas laevajäätmete üleandmise nõudeid;
 
 - 12) laeval on avastatud turvalisuse nõuete olulisi rikkumisi.
 

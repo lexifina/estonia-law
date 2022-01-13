@@ -12,7 +12,7 @@
 
 - 3) turvateave;
 
-- 4) teave laevaheitmete ja lastijäätmete kohta;
+- 4) teave laevajäätmete kohta;
 
 - 5) jäämurdja tellimisega seonduv teave;
 

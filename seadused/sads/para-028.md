@@ -1,11 +1,11 @@
-# § 28. Tasu laevaheitmete ja lastijäätmete vastuvõtmise eest
+# § 28. Laevajäätmete vastuvõtmise tasu
 
-(1) Sadama pidaja on kohustatud sadamatasu hulka arvestatud laevaheitmete vastuvõtmise tasu arvelt või eraldi kindlaks määratud jäätmetasu eest, sõltumata üleantavast kogusest ja sadama vastuvõtuseadmete tegelikust kasutamisest, vastu võtma laeva, välja arvatud kalalaeva ja väikelaeva, pilsivee, reovee, prügi, naftat ja naftasaadusi ning õli sisaldavad jäätmed ning muud laevaheitmed, välja arvatud lastijäätmed.
+(1) Sadama pidaja on üleantavast kogusest ja sadama vastuvõtuseadmete tegelikust kasutamisest sõltumata kohustatud sadamatasu hulka arvestatud või eraldi kindlaks määratud laevajäätmete vastuvõtmise tasu (edaspidi jäätmetasu) eest vastu võtma laevajäätmed, välja arvatud lastijäätmed ja heitgaaside puhastussüsteemide tekitatud jäätmed.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud tasu võib sadama pidaja diferentseerida lähtuvalt laeva kasutusalast, tüübist ja suurusest ning vähendada seda, kui kapten tõendab, et laevas tekkivad laevaheitmete kogused on laeva keskkonnaalasest haldamisest, ehitusest, seadmetest ja käitusest tulenevalt tavalisest väiksemad.
+(2) Jäätmetasu peab katma käesoleva paragrahvi lõikes 1 nimetatud laevajäätmete vastuvõtuseadmete käitamise ja haldamisega seotud otsesed ja kaudsed kulud.
 
-(3) Lastijäätmete vastuvõtmise eest tasub jäätmete äraandja või vastuvõtuseadmete kasutaja.
+(3) Kui käesoleva paragrahvi lõikes 1 nimetatud üleantavate laevajäätmete maht ületab eelteatises nimetatud maksimaalset ladustamismahtu, tasub jäätmete äraandja või vastuvõtuseadmete kasutaja maksimaalset ladustamismahtu ületavate ja üleantavate laevajäätmete eest jäätmetasu nende liigi ja koguse alusel.
 
-(4) Kui käesoleva paragrahvi lõikes 1 nimetatud tasu ei kata kõiki laevalt laevaheitmete vastuvõtmisega seotud kulusid, võib kulude katmata osa katta laeva poolt tegelikult üle antud laevaheitmete liigi ja koguse põhjal võetava lisatasuga, mille määrad kehtestatakse kulupõhiselt.
+(4) Lastijäätmete ja heitgaaside puhastussüsteemide tekitatud jäätmete üleandmise eest tasub jäätmete äraandja või vastuvõtuseadmete kasutaja tegelikult üleantud liigi ja koguse alusel.
 
-(5) Laevaheitmete vastuvõtmise eest võetavad tasud ja nende arvutamise alused peavad olema sadama kasutajate jaoks arusaadavad ja avalikustatud.
+(5) Jäätmetasu suuruse määramise alused kehtestab valdkonna eest vastutav minister määrusega.
