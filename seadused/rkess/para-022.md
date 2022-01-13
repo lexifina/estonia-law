@@ -20,7 +20,7 @@
 
 - 7) biovalvsusele ja tagasikutsumisele;
 
-- 8) hankija, käitleja ja siirdaja vahelisele teabevahetusele;
+- 8) hankija, käitleja, siirdaja, uudse ravimi tootja ja haiglaerandi ravimi valmistaja vahelisele teabevahetusele;
 
 - 9) jälgitavusele;
 

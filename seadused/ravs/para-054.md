@@ -10,6 +10,8 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud kohustus on pädeval isikul nii Euroopa Majanduspiirkonna liikmesriigis kui ühendusevälises riigis toodetud ravimite suhtes.
 
+(2¹) Haiglaerandi loa omaja määratud pädeva isiku kohustus on tagada, et iga haiglaerandi ravimi partii on valmistatud ja kontrollitud ravimialaste õigusaktide, uudsete ravimite heade tootmistavade ja haiglaerandi loaga kehtestatud tingimuste kohaselt ning vastab loa andmise aluseks olevatele andmetele.
+
 (3) Kliinilise uuringu ravimi korral on ravimite tootmise tegevusloa omaja määratud pädeva isiku kohustus:
 
 - 1) tagada, et iga Eestis toodetud ravimipartii oleks toodetud ning kontrollitud ravimialaste õigusaktide ja tegevusloa kohaselt ning vastaks kliinilise uuringu taotlusele ja lisadokumentatsioonile;

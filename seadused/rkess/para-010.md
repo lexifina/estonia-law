@@ -1,6 +1,6 @@
 # § 10. Doonori valimine
 
-(1) Doonoriks võib olla isik, kelle arst on lähtudes isiku terviseseisundist ja käesolevas seaduses sätestatud nõuetest tunnistanud meditsiiniliselt sobivaks rakkude, kudede või elundi annetamiseks teisele isikule siirdamise eesmärgil.
+(1) Doonoriks võib olla isik, kelle arst on isiku terviseseisundist ja käesolevas seaduses sätestatud nõuetest lähtudes tunnistanud meditsiiniliselt sobivaks, et annetada rakud, koed või elund teisele isikule siirdamiseks, uudse ravimi tootmiseks või haiglaerandi ravimi valmistamiseks.
 
 (2) Raku-, koe- ja elundidoonori valimise kriteeriumid ning rakkude, kudede või elundi annetamist välistavate asjaolude loetelu kehtestab valdkonna eest vastutav minister määrusega.
 

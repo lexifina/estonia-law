@@ -6,6 +6,8 @@
 
 - 1. jagu Ravimite tootmine
 
+- 1¹. jagu Haiglaerandi ravimi valmistamine ja kasutamine
+
 - 2. jagu Ravimiameti eriluba nõudva kauba sisse- ja väljavedu ning turustamisluba
 
 - 3. jagu Ravimite hulgimüük ja vahendamine
