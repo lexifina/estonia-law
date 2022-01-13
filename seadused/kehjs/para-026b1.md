@@ -8,6 +8,8 @@
 
 (4) Otsustaja algatab keskkonnamõju hindamise 30 päeva jooksul keskkonnamõju hindamise algatamise taotluse saamisest arvates.
 
-(5) Keskkonnamõju hindamise algatamise taotlus peab sisaldama kogu arendajale teadaolevat teavet kavandatava tegevuse kohta.
+(5) Keskkonnamõju hindamise algatamise taotlus peab sisaldama kogu arendajal olemas olevat teavet kavandatava tegevuse kohta, sealhulgas selle kehtivale planeeringule vastavuse kohta.
 
-(6) Kui otsustajale teadaoleva teabe alusel on kavandatav tegevus ilmselgelt perspektiivitu, tagastab otsustaja keskkonnamõju hindamise algatamise taotluse.
+(6) Kui otsustajale olemasoleva teabe kohaselt on kavandatav tegevus ilmselgelt perspektiivitu, sealhulgas ei ole kooskõlas selle asukohaga seotud kitsenduste või kehtiva planeeringuga, tagastab otsustaja keskkonnamõju hindamise algatamise taotluse.
+
+(7) Käesoleva paragrahvi lõikes 1 sätestatud keskkonnamõju hindamine ei asenda seaduses ettenähtud tegevuslube ega planeeringuid, mis on vajalikud kavandatavaks tegevuseks.
