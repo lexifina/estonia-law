@@ -22,6 +22,8 @@
 
 - 10) kallasrajale avaliku juurdepääsu tagamine;
 
+- 10¹) kallasraja puudumise korral vähima vajaliku teeninduspiirkonna määramine;
+
 - 11) kuritegevuse riski vähendavate tingimuste määramine;
 
 - 12) müra-, vibratsiooni-, saasteriski- ja insolatsioonitingimusi ning muid keskkonnatingimusi tagavate nõuete seadmine;

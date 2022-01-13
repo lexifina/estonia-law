@@ -43,3 +43,5 @@
 - 12) energeetika-, gaasi- ja sidevõrgustiku rajamiseks sobivate alade määratlemine;
 
 - 13) muud käesolevas lõikes nimetatud ülesannetega seonduvad ülesanded.
+
+(3) Üleriigilises planeeringus lahendatavate ülesannete otsustamisel lähtutakse riigi ruumilistest vajadustest ja planeeringu eesmärgist.

@@ -22,6 +22,6 @@
 
 (8) Kohaliku omavalitsuse eriplaneeringu avaliku väljapaneku ajal tagatakse kohaliku omavalitsuse eriplaneeringu koostamise korraldaja tööaja jooksul isikute juurdepääs kõigile kohaliku omavalitsuse eriplaneeringu koostamise korraldaja käsutuses olevatele kohaliku omavalitsuse eriplaneeringuga seotud materjalidele ja informatsioonile.
 
-(9) Käesoleva seaduse § 120 lõikes 3 nimetatud juhul uue avaliku väljapaneku korraldamisel võib avalikul väljapanekul esitada arvamusi vaid detailplaneeringu muudatuste kohta, mis on põhilahenduse muutmiseks planeeringusse tehtud pärast planeeringu eelmise avaliku väljapaneku korraldamist.
+(9) Käesoleva seaduse § 120 lõikes 3 nimetatud juhul uue avaliku väljapaneku korraldamisel võib avalikul väljapanekul esitada arvamusi vaid kohaliku omavalitsuse eriplaneeringu muudatuste kohta, mis on põhilahenduse muutmiseks planeeringusse tehtud pärast planeeringu eelmise avaliku väljapaneku korraldamist.
 
 (10) Kohaliku omavalitsuse eriplaneeringu avaliku väljapaneku ajal kirjalikult arvamusi esitanud isikutele teatab kohaliku omavalitsuse eriplaneeringu koostamise korraldaja oma põhjendatud seisukoha arvamuste kohta ning avaliku arutelu toimumise aja ja koha 30 päeva jooksul pärast avaliku väljapaneku lõppemist.

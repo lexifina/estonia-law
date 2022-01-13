@@ -2,6 +2,6 @@
 
 (1) Planeerimisel peab võimaluse korral soodustama varem kasutuses olnud või ebapiisavalt kasutatud alade otstarbekamat kasutamist.
 
-(2) Asustuse planeerimisel peab tasakaalustatult käsitlema ehitatud keskkonda ja rohealasid, arvestades olemasolevat keskkonda ning asukohast tulenevaid asjaolusid.
+(2) Asustuse planeerimisel peab tasakaalustatult käsitlema ehitatud keskkonda ja looduskeskkonda, arvestades olemasolevast keskkonnast ning asukohast tulenevaid asjaolusid.
 
-(3) Planeerimisel tuleb võimaluse korral eelistada keskkonnasäästlikke ja energiatõhusaid lahendusi.
+(3) Planeerimisel tuleb võimaluse korral eelistada keskkonnasäästlikke ja energiatõhusaid lahendusi ning soodustada taastuvenergia kasutamist.

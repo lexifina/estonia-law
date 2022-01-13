@@ -1,6 +1,6 @@
 # § 139. Detailplaneeringu kehtestamine
 
-(1) Detailplaneeringu kehtestab valla- või linnavalitsus. Detailplaneeringu koostamisel käesoleva seaduse § 130 lõikes 2 nimetatud juhul kehtestab selle kohaliku omavalitsuse volikogu.
+(1) Detailplaneeringu kehtestab kohaliku omavalitsuse üksus. Detailplaneeringu koostamisel käesoleva seaduse § 130 lõikes 2 nimetatud juhul kehtestab selle kohaliku omavalitsuse volikogu.
 
 (2) Detailplaneeringu kehtestamise või kehtestamata jätmise otsus tehakse hiljemalt kolme aasta möödumisel detailplaneeringu algatamisest arvates.
 

@@ -2,7 +2,7 @@
 
 (1) Pärast käesoleva seaduse § 40 lõike 2 kohaste muudatuste tegemist riigi eriplaneeringu asukoha eelvaliku otsuse eelnõus ja keskkonnamõju strateegilise hindamise esimese etapi aruandes teeb Vabariigi Valitsus riigi eriplaneeringu asukoha eelvaliku ning keskkonnamõju strateegilise hindamise esimese etapi aruande vastuvõtmise otsuse.
 
-(2) Asukoha eelvaliku otsuse vastuvõtmisega kinnitab riigi eriplaneeringu koostamise korraldaja, et valitud asukoht on kõige sobivam riigi eriplaneeringuga kavandatava ehitise püstitamiseks ning et ehitise asukoht, püstitamise üldised tingimused, asukoha eelvaliku tegemine, asukoha eelvaliku otsus ja keskkonnamõju strateegilise hindamise esimese etapi aruanne vastavad õigusaktidele ning keskkonnamõju strateegilise hindamise esimese etapi aruandes sisalduv teave on piisav erinevate kaalutud asukohtade vahel valiku tegemiseks.
+(2) Asukoha eelvaliku otsuse vastuvõtmisega kinnitab Vabariigi Valitsus, et valitud asukoht on kõige sobivam riigi eriplaneeringuga kavandatava ehitise püstitamiseks ning et ehitise asukoht, püstitamise üldised tingimused, asukoha eelvaliku tegemine, asukoha eelvaliku otsus ja keskkonnamõju strateegilise hindamise esimese etapi aruanne vastavad õigusaktidele ning keskkonnamõju strateegilise hindamise esimese etapi aruandes sisalduv teave on piisav erinevate kaalutud asukohtade vahel valiku tegemiseks.
 
 (3) Asukoha eelvaliku vastuvõtmise otsusega võib kehtestada planeeringualal või selle osal ajutise planeerimis- ja ehituskeelu, lähtudes käesoleva seaduse §-s 42 sätestatust.
 

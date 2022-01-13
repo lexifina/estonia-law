@@ -6,7 +6,7 @@
 
 (3) Planeeringu seletuskirjas esitatakse planeeringuala ja selle mõjuala analüüsil põhinevad järeldused ja ruumilise arengu eesmärgid, nende saavutamiseks valitud planeeringulahenduse kirjeldus ning valiku põhjendused.
 
-(4) Planeeringu juurde kuuluvad lisad, mis sisaldavad teavet planeeringu algatamise taotluse ning planeerimismenetluse käigus tehtud menetlustoimingute ja koostöö kohta, planeeringu elluviimiseks vajalike tegevuste ja vajaduse korral nende järjekorra kohta ning muud planeeringuga seotud ja säilitamist vajavat teavet. Kui planeerimismenetluses viiakse läbi keskkonnamõju strateegiline hindamine, siis on keskkonnamõju strateegilise hindamise aruanne planeeringu juurde kuuluv lisa.
+(4) Planeeringu juurde kuuluvad lisad, mis sisaldavad teavet planeeringu algatamise taotluse ning planeerimismenetluse käigus tehtud menetlustoimingute ja koostöö kohta, planeeringu elluviimiseks vajalike tegevuste ja vajaduse korral nende järjekorra kohta ning muud planeeringuga seotud ja säilitamist vajavat teavet. Kui planeerimismenetluses viiakse läbi keskkonnamõju strateegiline hindamine, siis on keskkonnamõju strateegilise hindamise aruanne planeeringu juurde kuuluv lisa. Kui planeerimismenetluses sõlmitakse käesoleva seaduse § 130 või 131 alusel haldusleping või § 4 lõike 2¹ kohane leping, loetakse nimetatud lepingud planeeringu juurde kuuluvateks lisadeks.
 
 (5) Ehitusprojekti koostamise aluseks oleva planeeringu kehtestamise otsusega võib sätestada planeeringu elluviimiseks vajalikud tegevused ja vajaduse korral nende järjekorra. Planeeringu elluviimiseks vajalikud tegevused ja nende järjekord lisatakse hiljemalt planeeringu vastuvõtmise otsusele.
 

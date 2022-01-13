@@ -20,9 +20,9 @@
 
 - 9) korduva üleujutusega ala piiri määramine mererannal ja kõrgveepiiri märkimine suurte üleujutusaladega siseveekogul;
 
-- 10) rohevõrgustiku toimimist tagavate tingimuste täpsustamine ning sellest tekkivate kitsenduste määramine;
+- 10) rohevõrgustiku asukoha ja toimimist tagavate tingimuste täpsustamine ning nendest tekkivate kitsenduste määramine;
 
-- 11) kallasrajale avaliku juurdepääsu tingimuste määramine;
+- 11) kallasrajale avaliku juurdepääsu tingimuste määramine ja ülekaaluka huvi korral kallasraja sulgemise otsustamine ning sellest möödapääsu võimaldamine vastavalt keskkonnaseadustiku üldosa seaduses ettenähtule;
 
 - 12) ranna ja kalda ehituskeelu vööndi suurendamine ja vähendamine;
 
@@ -47,6 +47,8 @@
 - 22) müra normtasemete kategooriate määramine;
 
 - 23) liikluskorralduse üldiste põhimõtete määramine;
+
+- 23¹) kuritegevuse riske vähendavate tingimuste määramine;
 
 - 24) krundi minimaalsuuruse määramine;
 

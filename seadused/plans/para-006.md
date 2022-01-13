@@ -32,6 +32,6 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 15) planeeringulahendus on planeeringuala kohta koostatav terviklik ruumilahendus, mis elluviimisel võimaldab planeeringuga kavandatud maa ja ehitiste sihtotstarbelist kasutamist planeeringuga määratud maakasutus- ja ehitustingimustest kinnipidamisel;
 
-- 16) roheala on loodusliku või inimtekkelise päritoluga taimkattega ala;
+- 16) roheala on loodusliku või inimtekkelise päritoluga taimkattega ala linnas kui asustusüksuses, alevis ja alevikus ning küla tiheasustusega alal;
 
-- 17) roheline võrgustik on eri tüüpi ökosüsteemide ja maastike säilimist tagav ning asustuse ja majandustegevuse mõjusid tasakaalustav looduslikest ja poollooduslikest kooslustest koosnev süsteem, mis koosneb tuumikaladest ja neid ühendavatest rohekoridoridest.
+- 17) rohevõrgustik on eri tüüpi ökosüsteemide ja maastike säilimist tagav ning asustuse ja majandustegevuse mõjusid tasakaalustav looduslikest ja poollooduslikest kooslustest koosnev süsteem, mis koosneb tugialast ja tugialasid ühendavatest rohekoridoridest.

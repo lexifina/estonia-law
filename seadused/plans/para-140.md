@@ -12,7 +12,7 @@
 
 (4) Kui kooskõlastaja või arvamuse andja ei ole 30 päeva jooksul detailplaneeringu kehtetuks tunnistamise otsuse eelnõu saamisest arvates kooskõlastamisest keeldunud või arvamust avaldanud ega ole taotlenud tähtaja pikendamist, loetakse otsuse eelnõu kooskõlastaja poolt vaikimisi kooskõlastatuks või eeldatakse, et arvamuse andja ei soovi selle kohta arvamust avaldada, kui seadus ei sätesta teisiti.
 
-(5) Detailplaneeringu osalisest kehtetuks tunnistamisest teavitatakse käesoleva seaduse § 127 lõigetes 1 ja 2 nimetatud isikuid ja asutusi ning teavitatakse ajalehes lähtudes käesoleva seaduse § 139 lõigetes 3 ja 5 sätestatud nõuetest.
+(5) Detailplaneeringu kehtetuks tunnistamisest teavitatakse käesoleva seaduse § 127 lõigetes 1 ja 2 nimetatud isikuid ja asutusi ning teavitatakse ajalehes lähtudes käesoleva seaduse § 139 lõigetes 3 ja 5 sätestatud nõuetest.
 
 (6) Detailplaneeringu tunnistab kehtetuks kohaliku omavalitsuse volikogu.
 
