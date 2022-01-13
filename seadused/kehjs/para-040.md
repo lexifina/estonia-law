@@ -50,4 +50,8 @@
 
 - 17) asutuste ja isikute ettepanekuid, vastuväiteid ja küsimusi ning ülevaadet nende arvestamisest või arvestamata jätmise põhjendustest.
 
+(4¹) Riigi ja kohaliku omavalitsuse eriplaneeringu asukoha eelvaliku koostamisel koostatakse keskkonnamõju strateegilise hindamise esimese etapi aruanne, mis on keskkonnamõju strateegilise hindamise aruande koostamise alus.
+
+(4²) Keskkonnamõju strateegilise hindamise esimese etapi aruanne peab lisaks käesoleva paragrahvi lõikes 4 nimetatule sisaldama lähteandmeid riigi ja kohaliku omavalitsuse eriplaneeringu keskkonnamõju strateegilise hindamise aruande koostamiseks.
+
 (5) Keskkonnamõju strateegilise hindamise aruande koostamise käigus täiendavate asjaolude ilmnemise korral võib aruandes põhjendatud juhul kõrvale kalduda käesoleva seaduse § 39 lõike 3 kohaselt nõuetele vastavaks tunnistatud keskkonnamõju strateegilise hindamise programmist. Sellekohased põhjendused tuleb esitada keskkonnamõju strateegilise hindamise aruandes ning juhul, kui strateegilise planeerimisdokumendi koostamise korraldaja või asjaomane asutus, kes annab aruandele omapoolse seisukoha, ei nõustu programmist kõrvalekaldumisega, tuleb aruannet vastavalt programmile täiendada.

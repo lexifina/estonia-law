@@ -16,7 +16,7 @@
 
 - 2) koostatakse maakonnaplaneering või üldplaneering teemaplaneeringuna;
 
-- 3) koostatakse detailplaneering planeerimisseaduse § 142 lõike 1 punktis 1 või 3 sätestatud juhul;
+- 3) koostatakse detailplaneering planeerimisseaduse § 142 lõike 1 punktides 1–3 sätestatud juhul;
 
 - 4) koostatakse detailplaneering, millega kavandatakse käesoleva seaduse § 6 lõikes 2 nimetatud valdkonda kuuluvat ja § 6 lõike 4 alusel kehtestatud määruses nimetatud tegevust.
 

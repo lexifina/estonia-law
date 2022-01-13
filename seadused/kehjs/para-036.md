@@ -20,6 +20,6 @@
 
 - 8) sisaldab andmeid strateegilise planeerimisdokumendi koostaja kohta ning programmi koostanud juhteksperdi nime, sealhulgas juhteksperdi käesoleva seaduse § 34 lõike 4 punkti 6 kohast allkirjastatud kinnitust, ja eksperdirühma koosseisu, nimetades, milliseid valdkondi ja millist mõju hakkab iga eksperdirühma kuuluv isik hindama;
 
-- 9) kirjeldab käesoleva seaduse § 36¹ kohaseid asjaomaste asutuste esitatud seisukohti.
+- 9) kirjeldab käesoleva seaduse § 36¹ kohaseid asjaomaste asutuste või planeerimisseaduse § 18 lõikes 1, § 35 lõikes 1, § 61 lõikes 1, § 81 lõikes 1 ja § 103 lõikes 1 nimetatud isikute ja asutuste esitatud seisukohti.
 
 (3) [Kehtetu]

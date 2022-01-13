@@ -64,7 +64,7 @@
 
 (7¹) Keskkonnaministeeriumi veebilehel avaldatakse informatsioon litsentsitud juhtekspertide kohta, sealhulgas teave litsentsi kehtetuks tunnistamise kohta.
 
-(8) Litsentsi kehtivuse pikendamiseks esitab isik vabas vormis kirjaliku taotluse Keskkonnaministeeriumile hiljemalt kolm kuud enne litsentsi kehtivusaja lõppemist. Litsentsi kehtivust pikendatakse, kui taotleja on litsentsi kehtivusaja jooksul vähemalt neljal korral juhteksperdina osalenud keskkonnamõju hindamises või detailplaneeringu keskkonnamõju strateegilises hindamises.
+(8) Litsentsi kehtivuse pikendamiseks esitab isik vabas vormis kirjaliku taotluse Keskkonnaministeeriumile hiljemalt kolm kuud enne litsentsi kehtivusaja lõppemist. Litsentsi kehtivust pikendatakse, kui taotleja on litsentsi kehtivusaja jooksul vähemalt neljal korral juhteksperdina osalenud keskkonnamõju hindamises või detailplaneeringu või riigi või kohaliku omavalitsuse eriplaneeringu detailse lahenduse keskkonnamõju strateegilises hindamises.
 
 (8¹) Kui juhteksperdi litsentsi kehtivuse ajal on laekunud tema tegevuse kohta pretensioone, on keskkonnamõju hindamise litsentsi komisjonil õigus nõuda taotlejalt keskkonnamõju hindamise alase eksami sooritamist.
 

@@ -20,7 +20,7 @@
 
 - 6) on esitanud strateegilise planeerimisdokumendi koostamise korraldajale allkirjastatud kinnituse selle kohta, et ta vastab käesoleva lõike punktides 1–5 esitatud nõuetele, tunneb keskkonnamõju strateegilise hindamise põhimõtteid, protseduuri ja hindamisega seonduvaid õigusakte ning on keskkonnamõju strateegilisel hindamisel erapooletu ja objektiivne.
 
-(5) Detailplaneeringu elluviimisega kaasnevat keskkonnamõju võib hinnata või hindamist juhtida käesoleva seaduse § 14 lõike 1 kohane juhtekspert.
+(5) Riigi ja kohaliku omavalitsuse eriplaneeringu detailse lahenduse ning detailplaneeringu elluviimisega kaasnevat keskkonnamõju võib hinnata või selle hindamist juhtida käesoleva seaduse § 14 lõike 1 kohane juhtekspert.
 
 (6) Kui juhteksperdi kvalifikatsioon ei ole teatud keskkonnamõju strateegiliseks hindamiseks piisav, peab juhtekspert keskkonnamõju strateegilisse hindamisse kaasama eriala spetsialiste.
 
