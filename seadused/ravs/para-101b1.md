@@ -25,3 +25,11 @@
 (6) Pärast ettevõtte üldist kontrollimist annab Ravimiamet inspekteeritud ettevõttele 90 päeva jooksul sertifikaadi Euroopa Majanduspiirkonna headele tootmis- või turustamistavadele vastavuse kohta, kui seda kinnitab kontrollimise tulemus. Ravimiamet kannab sertifikaadi Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ artikli 111 lõikes 6 nimetatud andmebaasi.
 
 (7) Ravimiamet võib teostada riiklikku järelevalvet ravimi tootja ning inimtervishoius kasutatava ravimi toimeaine ja abiaine tootja, importija ja turustaja üle, kes asub Euroopa Majanduspiirkonnas või sellest väljaspool, seoses ravimi müügiloaga või kahtluse korral, et ei täideta Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ alusel kehtestatud Euroopa Komisjoni juhiste kohaseid nõudeid. Riikliku järelevalve saab algatada ka liikmesriigi, Euroopa Komisjoni, Euroopa Liidu Nõukogu või Euroopa Ravimiameti taotlusel.
+
+(8) Ravimiamet hindab ravimi kliinilise uuringu käigus ilmnenud uuritava ravimi võimalikke seniteadmata tõsiseid kõrvaltoimeid koostöös Euroopa Ravimiametiga ja teiste liikmesriikide pädevate asutustega ning hindab veterinaarravimi kliinilise uuringu käigus ilmnenud kõrvalnähte ja kõrvaltoimeid.
+
+(9) Ravimiamet korraldab inspektsioone ravimi kliinilise uuringu nõuete ning uuritavate ravimite tootmis- ja impordinõuete täitmise üle vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) nr 536/2014.
+
+(10) Ravimiamet inspekteerib korrapäraselt käesoleva seaduse § 16 lõikes 5 nimetatud toiminguid kliinilises uuringus uuritava ravimi käitlemisel ning käitlemistoimingute vastavust § 16 lõike 10 alusel kehtestatud nõuetele.
+
+(11) Ravimiamet teeb järelevalvet ja vajaduse korral inspektsioone veterinaarravimi kliinilise uuringu nõuete täitmise üle.

@@ -66,6 +66,10 @@
 
 5. peatükk RAVIMI KLIINILINE UURING
 
+- 1. jagu Inimtervishoius kasutatava ravimi kliiniline uuring
+
+- 2. jagu Veterinaarravimi kliiniline uuring
+
 6. peatükk RIIKLIK JA HALDUSJÄRELEVALVE
 
 7. peatükk VASTUTUS
