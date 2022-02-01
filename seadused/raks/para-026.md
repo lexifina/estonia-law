@@ -11,3 +11,5 @@
 (5) [Kehtetu]
 
 (6) [Kehtetu]
+
+(7) Haigekassal on tagasinõudeõigus teadusuuringu sponsori suhtes, kui kindlustatud isiku ravikindlustushüvitise saamise vajadus on tekkinud seoses osalemisega teadusuuringus, välja arvatud juhul, kui tegemist on ravimi või meditsiiniseadme kliinilise uuringuga ja uuringu sponsor on vastavalt ravimiseaduse § 99⁷ lõikele 3 erialase hindamise tasust vabastatud.

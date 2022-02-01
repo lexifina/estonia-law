@@ -8,7 +8,9 @@
 
 - 3) keelustada ravimi reklaam ning kohustada müügiloa hoidjat ja reklaami avalikustajat avaldama Ravimiameti poolt kindlaksmääratud tekstiga õienduse;
 
-- 4) peatada ja lõpetada ravimi kliiniline uuring;
+- 4) peatada ja lõpetada ravimi kliiniline uuring ning nõuda sponsorilt uuringu tingimuste muutmist;
+
+- 4¹) peatada ja lõpetada veterinaarravimi kliiniline uuring ning nõuda sponsorilt uuringu tingimuste muutmist;
 
 - 5) kohustada ravimi müügiloa hoidjat või hulgimüüjat teavitama avalikkust või tervishoiutöötajaid ravimiga seotud ohtudest;
 

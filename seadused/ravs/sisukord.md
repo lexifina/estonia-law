@@ -8,6 +8,8 @@
 
 - 1¹. jagu Haiglaerandi ravimi valmistamine ja kasutamine
 
+- 1². jagu Radiofarmatseutilise preparaadi valmistamine
+
 - 2. jagu Ravimiameti eriluba nõudva kauba sisse- ja väljavedu ning turustamisluba
 
 - 3. jagu Ravimite hulgimüük ja vahendamine
@@ -64,7 +66,7 @@
 
 - 2. jagu Ravimi väljakirjutamise ja müügi mõjutamine kingitustega
 
-5. peatükk RAVIMI KLIINILINE UURING
+5. peatükk KLIINILINE UURING
 
 - 1. jagu Inimtervishoius kasutatava ravimi kliiniline uuring
 

@@ -1,6 +1,16 @@
 # § 22. Meditsiiniseadme kliinilise uuringu tegemise õiguse taotlemine, uuringu tegemiseks loa andmine ja loa andmisest keeldumine ning kliinilise uuringu peatamine ja lõpetamine
 
-(1) Meditsiiniseadme kliinilise uuringu sponsor peab inimtervishoius kasutatava meditsiiniseadme kliinilise uuringu tegemiseks saama arvamuse kliiniliste uuringute meditsiinieetika komiteelt ravimiseaduses sätestatud tingimustel ja korras, arvestades käesolevas seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) 2017/745 sätestatud erisusi.
+(1) Meditsiiniseadme kliinilise uuringu sponsor peab meditsiiniseadme kliinilise uuringu ja uuringu olulise muudatuse tegemiseks saama arvamuse eetikakomiteelt, arvestades käesolevas seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) 2017/745 sätestatud nõudeid.
+
+(1¹) Meditsiiniseadme kliinilise uuringu sponsor tasub eetikakomiteele meditsiiniseadme kliinilise uuringu taotluse ja uuringu olulisest muudatusest teavitamisel eetilise arvamuse andmise eest.
+
+(1²) Käesoleva paragrahvi lõikes 1¹ nimetatud tasu suuruse määrab eetikakomitee, lähtudes järgmistest tingimustest:
+
+- 1) tasu ei tohi olla suurem kui 3000 eurot;
+
+- 2) tasu suurus on määratud, lähtudes arvamuse andmisega kaasnevatest kuludest;
+
+- 3) tasu suurus on tehtud avalikult kättesaadavaks.
 
 (2) Loa meditsiiniseadme kliinilise uuringu tegemiseks annab Terviseamet.
 
@@ -11,6 +21,8 @@
 - 1) vähemalt 60 päeva enne planeeritava uuringu algust, kui on tegemist siirdatava meditsiiniseadmega, aktiivse siirdatava meditsiiniseadmega, III klassi meditsiiniseadmega või II a ja II b klassi pikaajaliseks kasutamiseks mõeldud invasiivse meditsiiniseadmega;
 
 - 2) vähemalt kümme päeva enne planeeritava uuringu algust, kui on tegemist käesoleva lõike punktis 1 nimetamata meditsiiniseadmega.
+
+(3¹) Meditsiiniseadme kliinilise uuringu sponsor peab koos meditsiiniseadme kliinilise uuringu taotlusega ja uuringu olulisest muudatusest teavitamise korral esitama Terviseametile ka eetikakomitee arvamuse.
 
 (4) Terviseamet otsustab meditsiiniseadme kliinilise uuringu tegemiseks loa andmise või sellest keeldumise, arvestades inimeste tervise või avaliku korraga seotud kaalutlusi:
 
@@ -45,3 +57,5 @@
 (12) Meditsiiniseadme kliinilise uuringu taotluses esitatud andmed on konfidentsiaalsed.
 
 (13) Meditsiiniseadme kliinilise uuringu tegemiseks esitatavate andmete ja dokumentide loetelu ning uuringu tegemiseks taotluse esitamise, uuringu alustamise, uuringuplaani muudatuste tegemise, uuringu tegemisega seotud andmete säilitamise ning uuringu lõpetamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(14) Meditsiiniseadme kliinilise uuringu taotlustoimikut hindavad ja selle nõuetekohasust kinnitavad isikud esitavad Terviseametile iga aasta 31. maiks huvide deklaratsiooni, milles kinnitavad, et neil puudub huvide konflikt ning finants- või muud huvid, mis võiksid mõjutada nende erapooletust.

@@ -20,7 +20,7 @@
 
 (7) Kui mittesekkuva ohutusuuringu on kooskõlastanud Euroopa Ravimiameti ravimiohutuse riskihindamise komitee, edastab müügiloa hoidja enne uuringu alustamist Eestis uuringu plaani Ravimiametile.
 
-(8) Enne mittesekkuva ohutusuuringu alustamist Eestis on vajalik kliiniliste uuringute meditsiinieetika komitee kooskõlastus käesoleva seaduse § 93 kohaselt, välja arvatud veterinaarravimi uuringu puhul.
+(8) Enne mittesekkuva ohutusuuringu alustamist Eestis on vajalik kliiniliste uuringute eetikakomitee hinnang käesoleva seaduse § 99² kohaselt, välja arvatud veterinaarravimi uuringu puhul.
 
 (9) Mittesekkuv ohutusuuring teostatakse kooskõlas Euroopa Parlamendi ja nõukogu direktiiviga 2001/83/EÜ ning ravimiohutuse heade tavadega.
 
