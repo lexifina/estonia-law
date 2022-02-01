@@ -4,6 +4,8 @@
 
 (2) Raadiosageduste kasutamise õiguse üleandmiseks esitavad sagedusloa omanik ja isik, kellele raadiosageduse kasutamise õigus soovitakse üle anda, Tarbijakaitse ja Tehnilise Järelevalve Ametile sagedusloaga antud raadiosageduste kasutamise õiguse üleandmise taotluse.
 
+(2¹) Raadiosageduste kasutamise õiguse üleandmine käesoleva paragrahvi tähenduses on igasugune sagedusloa üleminek ühelt isikult teisele, sealjuures ettevõtjate ühinemise korral.
+
 (3) Käesoleva paragrahvi lõikes 2 nimetatud taotluse menetlemisel juhindub Tarbijakaitse ja Tehnilise Järelevalve Amet käesoleva seaduse §-dest 13 ja 14.
 
 (4) Raadiosageduste kasutamise õiguse kasutuslepingu alusel kasutamiseks andmise korral peab kasutuslepingu alusel kasutamiseks andja selle eelnevalt kooskõlastama Tarbijakaitse ja Tehnilise Järelevalve Ametiga.

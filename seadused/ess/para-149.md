@@ -16,7 +16,7 @@
 
 (8) Tarbijakaitse ja Tehnilise Järelevalve Amet lahendab vaidluse, tehes lahendi käesoleva paragrahvi lõikes 1 nimetatud avalduse rahuldamise või rahuldamata jätmise kohta. Lahend tehakse Tarbijakaitse ja Tehnilise Järelevalve Ameti peadirektori otsuse või ettekirjutusena. Lahend tehakse ettekirjutusena, kui avalduse lahendamisega kaasneb käitumisjuhise andmine ühele vaidluse osapoolele. Tarbijakaitse ja Tehnilise Järelevalve Amet edastab nimetatud lahendi viivitamata vaidluse osapooltele.
 
-(9) Kui Tarbijakaitse ja Tehnilise Järelevalve Amet teeb piiriülese vaidluse lahendamise käigus sideettevõtjale ettekirjutuse, arvestab ta võimalikult suures ulatuses Euroopa Sideameti arvamust.
+(9) Kui Tarbijakaitse ja Tehnilise Järelevalve Amet teeb piiriülese vaidluse lahendamise käigus sideettevõtjale ettekirjutuse, arvestab ta võimalikult suures ulatuses Euroopa Sideameti arvamust. Nimetatud ettekirjutus tehakse ühe kuu jooksul pärast Euroopa Sideameti arvamuse saamist.
 
 (10) Avaldaja soovil võib Tarbijakaitse ja Tehnilise Järelevalve Amet võtta vaidlusest osa lepitajana, tegemata käesoleva paragrahvi lõikes 8 nimetatud siduva iseloomuga lahendit. Sellisel juhul peab avaldaja märkima lõikes 1 nimetatud avalduses, et ta soovib Tarbijakaitse ja Tehnilise Järelevalve Ameti osavõttu vaidlusest lepitajana.
 

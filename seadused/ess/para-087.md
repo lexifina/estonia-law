@@ -30,7 +30,7 @@
 
 - 2) numbriinfokataloogis ja numbriinfoteenistuses klientide kohta teabe avaldamiseks,
 
-- 3) riigisiseste hädaabinumbritega ja Euroopa ühtse hädaabinumbriga «112» ühenduse tagamiseks ning hädaabinumbrile helistaja asukoha tuvastamiseks,
+- 3) hädaabinumbriga 112 ühenduse tagamiseks ja hädaabinumbril 112 ühendust võtnud isiku asukoha tuvastamiseks,
 
 - 4) avaliku korra ja riigi julgeoleku tagamiseks,
 
@@ -42,12 +42,14 @@
 
 - 8) üleeuroopaliselt harmoniseeritud 116-algusega lühinumbriga ühenduse tagamise edendamiseks.
 
-(2¹) Vabariigi Valitsus võib riigi julgeoleku tagamiseks kehtestada sideettevõtjale kohustuse teavitada sidevõrgus kasutatavast riist- ja tarkvarast. Teavitamise kohustuse ja teavitamise korra kehtestab ning asutuse, keda tuleb teavitada, määrab Vabariigi Valitsus määrusega.
+(2¹) [Kehtetu]
 
-(2²) Vabariigi Valitsus võib riigi julgeoleku tagamiseks kehtestada sideettevõtjale kohustuse taotleda sidevõrgu riist- ja tarkvara kasutamiseks luba. Loa taotlemise kohustuse ja loa taotlemise korra kehtestab ning loa andja määrab Vabariigi Valitsus määrusega.
+(2²) [Kehtetu]
 
-(3) Sideettevõtja peab tegema oma veebilehel või veebilehe puudumisel muul mõistlikul viisil avalikult kättesaadavaks informatsiooni tema poolt lõppkasutajatele osutatavate sideteenuste kvaliteedi kohta ja erivajadustega lõppkasutajatele samaväärse juurdepääsu tagamiseks kasutusele võetud meetmete kohta.
+(3) Sideettevõtja peab tegema oma veebilehel või veebilehe puudumisel muul mõistlikul viisil avalikult kättesaadavaks informatsiooni tema poolt lõppkasutajatele osutatavate sideteenuste kvaliteedi kohta ja erivajadusega inimestele samaväärse juurdepääsu tagamiseks kasutusele võetud meetmete kohta.
 
 (4) Teenuse osutaja, kelle teenust tarbib vähemalt 10 000 lõppkasutajat, on hädaolukorra seaduse § 36 lõike 1 punktides 5–7 nimetatud elutähtsa teenuse osutaja vastava teenuse puhul.
 
 (5) Multipleksimisteenuse osutaja ja sideettevõtja, kes osutab kaabelleviteenust, on üldhuviteenuse osutaja majandustegevuse seadustiku üldosa seaduse tähenduses.
+
+(6) Kui internetiühenduse teenuse või isikutevahelise side teenuse osutaja esitab tarbijale arve tarbitud sideteenuse aja või andmemahu eest, tagab ta tarbijale mõistliku võimaluse teenuse kasutamise andmemahu jälgimiseks ja teavitab tarbijat kasutatud andmemahust enne sideteenuse lepingus kokkulepitud andmemahu täitumist.

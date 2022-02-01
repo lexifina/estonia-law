@@ -2,7 +2,7 @@
 
 (1) Tarbijakaitse ja Tehnilise Järelevalve Amet koostab märkimisväärse turujõuga ettevõtjaks tunnistamise otsuse kavandi, mis sisaldab:
 
-- 1) käesoleva seaduse § 44 lõikes 6 nimetatud aruannet;
+- 1) käesoleva seaduse § 44¹ lõikes 1 nimetatud aruannet;
 
 - 2) käesoleva seaduse § 45 lõikes 7 nimetatud ettepanekut;
 

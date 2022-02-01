@@ -1,6 +1,6 @@
 # § 36. Numbriloa andmisest, muutmisest ja pikendamisest keeldumine
 
-Tarbijakaitse ja Tehnilise Järelevalve Amet keeldub numbriloa andmisest, muutmisest või pikendamisest, kui:
+(1) Tarbijakaitse ja Tehnilise Järelevalve Amet keeldub numbriloa andmisest, muutmisest või pikendamisest, kui:
 
 - 1) riigilõiv on tasumata;
 
@@ -14,6 +14,10 @@ Tarbijakaitse ja Tehnilise Järelevalve Amet keeldub numbriloa andmisest, muutmi
 
 - 6) numeratsiooni kasutamine on ebaefektiivne;
 
+- 6¹) numeratsioon on ammendumas;
+
 - 7) isik ei taga käesoleva seaduse § 32 lõikes 1¹ numbriloa omanikule sätestatud kohustust või
 
 - 8) numeratsioon plaanitakse efektiivselt kasutusele võtta hiljem kui kuus kuud pärast numbriloa taotlemist.
+
+(2) Käesoleva paragrahvi lõike 1 punkti 6¹ ei kohaldata sideettevõtjale.

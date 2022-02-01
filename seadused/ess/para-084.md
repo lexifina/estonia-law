@@ -4,7 +4,7 @@
 
 (2) Rahastamiskohustus tekib käesoleva paragrahvi lõikes 1 nimetatud isikul hetkest, kui nimetatud isik esitas või oleks pidanud esitama käesoleva seaduse § 4 lõikes 1 nimetatud teate.
 
-(3) Rahastamiskohustus lõpeb käesoleva paragrahvi lõikes 1 nimetatud isikul hetkest, kui see isik esitas käesoleva seaduse §-s 5 nimetatud teate tegevuse lõpetamise kohta.
+(3) Rahastamiskohustus lõpeb käesoleva paragrahvi lõikes 1 nimetatud isikul hetkest, kui see isik esitas majandustegevuse seadustiku üldosa seaduse §-s 34 nimetatud teate tegevuse lõpetamise kohta.
 
 (4) Kui rahastamiskohustus tekib või lõpeb enne kalendrikuu 15. kuupäeva, loetakse rahastamiskohustus tekkinuks või lõppenuks kalendrikuu algusest.
 

@@ -6,7 +6,7 @@
 
 - 1) võrguelementidele ja nendega seotud vahenditele, eelkõige kliendiliinile ja kliendiliini kaudu teenuste osutamiseks vajalikele vahenditele ning teenustele,
 
-- 2) infrastruktuurile ja liinirajatistele, sealhulgas hoonetele, mastidele ja kaablikanalisatsioonile,
+- 2) taristule ja liinirajatistele, sealhulgas hoonetele, mastidele ja kaablikanalisatsioonile,
 
 - 3) asjasse puutuvatele tarkvarasüsteemidele või andmekogudele, sealhulgas tugisüsteemidele,
 

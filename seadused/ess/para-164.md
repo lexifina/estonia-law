@@ -1,6 +1,6 @@
-# § 164. Numbri liikuvuse nõuete rikkumine
+# § 164. Numbri liikuvuse ja internetiühenduse teenuse osutaja vahetamise nõuete rikkumine
 
-(1) Numbri liikuvuse nõuete rikkumise eest –
+(1) Numbri liikuvuse ja internetiühenduse teenuse osutaja vahetamise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

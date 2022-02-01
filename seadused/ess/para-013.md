@@ -6,7 +6,7 @@
 
 - 2) kaheksa kuu jooksul sellekohase taotluse saamisest arvates, kui raadiosageduste kasutamine vajab rahvusvahelist koordineerimist või
 
-- 3) käesoleva seaduse § 9 lõikes 4 nimetatud korras või §-s 19 sätestatud korras.
+- 3) käesoleva seaduse § 9¹ lõikes 1 nimetatud korras või §-s 19 sätestatud korras.
 
 (2) Kui raadiosageduste või orbitaalpositsioonide kasutamist käsitlevad rahvusvahelised kokkulepped sätestavad käesoleva paragrahvi lõikest 1 erinevad tähtajad, kohaldatakse nimetatud kokkulepetes määratud tähtaegu.
 

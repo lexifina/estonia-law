@@ -6,11 +6,13 @@
 
 - 2) taotleja tegevus võib ohustada inimeste tervist või keskkonda,
 
+- 2¹) taotleja või tema juhtimis- või järelevalveorgani liikme tegevus võib ohustada riigi julgeolekut;
+
 - 3) puudub vaba raadiosageduskanal,
 
 - 4) raadiosageduste kasutamine ei ole kooskõlas Eesti raadiosagedusplaaniga või raadiosageduste kasutamist reguleerivate õigusaktidega,
 
-- 5) raadiosageduste kasutamine ei ole kooskõlas rahvusvahelisest lepingust tulenevate tingimustega,
+- 5) raadiosageduste kasutamine ei ole kooskõlas rahvusvahelisest lepingust või Euroopa Liidu õigusest tulenevate tingimustega,
 
 - 6) raadiosageduste kasutamine võib tekitada raadiohäireid,
 

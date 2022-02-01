@@ -1,4 +1,4 @@
-# § 89. Numbri liikuvuse nõue
+# § 89. Numbri liikuvuse nõue ja internetiühenduse teenuse osutaja vahetamine
 
 (1) Kliendil on õigus säilitada temale sideettevõtja kasutada antud Eesti numeratsiooniplaani kuuluv number sideettevõtja vahetamise või kliendi ühenduspunkti geograafilise asukoha muutumise korral.
 
@@ -21,3 +21,9 @@
 (6) Numbri liikuvuse tagamiseks vajalikud nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) [Kehtetu]
+
+(8) Kui klient ütleb sideteenuse lepingu üles, peab sideettevõtja vähemalt ühe kuu jooksul lepingu ülesütlemisest arvates säilitama kliendile kasutada antud numbri, et viia see üle teise sideettevõtja juurde, välja arvatud juhul, kui klient on nimetatud õigusest loobunud.
+
+(9) Kui see on tehniliselt teostatav, on kliendil õigus vahetada internetiühenduse teenuse osutajat selliselt, et on tagatud internetiühenduse teenuse katkematus.
+
+(10) Internetiühenduse teenuse osutaja vahetamise nõuded kehtestab valdkonna eest vastutav minister määrusega.

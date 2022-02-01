@@ -1,6 +1,6 @@
 # § 45. Märkimisväärse turujõuga ettevõtja
 
-(1) Tarbijakaitse ja Tehnilise Järelevalve Amet määrab kindlaks ühe või mitu märkimisväärse turujõuga ettevõtjat kooskõlas käesoleva paragrahvi sätetega, kui ta on käesoleva seaduse §-s 44 sätestatud turuanalüüsi käigus tuvastanud, et vastaval sideteenuse turul ei toimi konkurents ja ettevõtja vastab käesoleva paragrahvi lõikes 2 sätestatud tunnustele.
+(1) Tarbijakaitse ja Tehnilise Järelevalve Amet määrab kindlaks ühe või mitu märkimisväärse turujõuga ettevõtjat kooskõlas käesoleva paragrahvi sätetega, kui ta on käesoleva seaduse §-des 44 ja 44¹ sätestatud turuanalüüsi käigus tuvastanud, et vastaval sideteenuse turul ei toimi konkurents ja ettevõtja vastab käesoleva paragrahvi lõikes 2 sätestatud tunnustele.
 
 (2) Tarbijakaitse ja Tehnilise Järelevalve Amet tunnistab konkreetsel sideteenuse turul ja selle teenuse osutamise piirkonnas märkimisväärse turujõuga ettevõtjaks sideettevõtja, kes omab eraldi või ühiselt koos teiste ettevõtjatega märkimisväärset turujõudu, mis võimaldab tal tegutseda märkimisväärsel määral sõltumatult konkurentidest, lepingupartneritest ja lõppkasutajatest.
 

@@ -20,7 +20,7 @@
 
 (4) Sideettevõtja ei tohi sideteenuse osutamist piirata, kui lõppkasutaja kõrvaldab enne sideteenuse osutamise piiramist piiramise aluseks olnud asjaolu ning sideettevõtja on sellest teadlik.
 
-(5) Sideteenuse osutamise piiramisel tuleb säilitada tasuta ühenduse loomine riigisiseste hädaabinumbritega ja Euroopa ühtse hädaabinumbriga «112».
+(5) Sideteenuse osutamise piiramisel tuleb säilitada tasuta ühenduse loomine hädaabinumbriga 112.
 
 (6) Sideettevõtja ei või piirata sideteenuse osutamist, kui lõppkasutaja vaidlustab osutatud sideteenuse tasu suuruse kirjalikult enne maksetähtpäeva saabumist ning tasub osutatud sideteenuste eest õigeaegselt osas, milles ta tasu ei vaidlusta. Kui lõppkasutaja on vaidlustanud sideteenuse tasu alusetult, on sideettevõtjal õigus nõuda lõppkasutajalt viivist määraga 0,15 protsenti päevas ajavahemiku eest, arvates vaidlustatud summa maksetähtpäevast kuni selle tegeliku tasumiseni.
 

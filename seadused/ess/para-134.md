@@ -38,9 +38,9 @@
 
 - 2) tagatakse sideettevõtjate võrdne ja mittediskrimineeriv kohtlemine;
 
-- 3) edendatakse infrastruktuuripõhist konkurentsi;
+- 3) edendatakse taristupõhist konkurentsi;
 
-- 4) soodustatakse sidevõrkudesse ja muudesse elektroonilise side infrastruktuuri objektidesse investeerimist, toetatakse uuendusi ning kaitstakse investeeringuid;
+- 4) soodustatakse sidevõrkudesse ja muudesse elektroonilise side taristu objektidesse investeerimist, toetatakse uuendusi ning kaitstakse investeeringuid;
 
 - 5) arvestatakse valitsevat konkurentsi ja lõppkasutajate paiknemise eripära teenustele juurdepääsul;
 
