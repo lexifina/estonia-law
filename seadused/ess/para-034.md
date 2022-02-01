@@ -4,7 +4,7 @@
 
 - 1) taotleja nimi, elu- või asukoht, sünniaeg või registri- või isikukood ja sidevahendite numbrid;
 
-- 2) taotletava numeratsiooni planeeritav kasutusotstarve;
+- 2) taotletava numeratsiooni planeeritav kasutusotstarve ja -piirkond riikide kaupa;
 
 - 3) numbrite arv ja lühinumbri puhul konkreetne taotletav lühinumber või lühinumbri pikkus;
 

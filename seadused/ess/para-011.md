@@ -1,14 +1,20 @@
 # § 11. Raadiosageduste kasutamine sagedusloa alusel
 
-(1) Raadiosageduste kasutamine on lubatud sagedusloa alusel, kui käesolevas seaduses ei ole sätestatud teisiti.
+(1) [Kehtetu]
 
-(1¹) Raadiosageduste kasutamist reguleeritakse sageduslubadega järgmistel eesmärkidel:
+(1¹) Raadiosageduste kasutamist reguleeritakse sageduslubadega, kui see on vajalik:
 
 - 1) raadiohäirete vältimiseks;
 
 - 2) sideteenuse tehnilise kvaliteedi tagamiseks;
 
 - 3) raadiosageduste efektiivse kasutamise tagamiseks;
+
+- 3¹) raadiosageduste spetsiifiliste omadustega arvestamiseks;
+
+- 3²) raadiosageduste ühiskasutuse võimaldamiseks;
+
+- 3³) riigi julgeoleku tagamiseks;
 
 - 4) käesoleva seaduse § 8 lõikes 2 sätestatud põhimõtete järgimiseks.
 
@@ -34,11 +40,11 @@
 
 - 8) raadiosageduste ühiskasutamise nõuded.
 
-(4¹) Käesoleva seaduse § 87 lõigetes 2¹ ja 2² nimetatud juhul seab Tarbijakaitse ja Tehnilise Järelevalve Amet sagedusloa tingimuseks kohustuse kasutada sidevõrgus üksnes sellist riist- ja tarkvara, mille suhtes on teavitamiskohustus täidetud või mille kohta on antud kasutamise luba vastavalt eelnimetatud lõigetele.
+(4¹) Tarbijakaitse ja Tehnilise Järelevalve Amet seab sagedusloa tingimuseks kohustuse kasutada sidevõrgus üksnes sellist riist- ja tarkvara, mille suhtes on käesoleva seaduse §-s 87³ või selle alusel kehtestatud õigusaktis sätestatud teavitamiskohustus täidetud või mille kohta on antud kasutusluba.
 
 (5) [Kehtetu]
 
-(6) Raadiosageduste kasutamiseks vee- või õhusõiduki pardal annab Tarbijakaitse ja Tehnilise Järelevalve Amet rahvusvaheliselt tunnustatud vormile vastava vee- või õhusõiduki raadioloa kehtivusega kuni kolm aastat. Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
+(6) Raadiosageduste kasutamiseks vee- või õhusõiduki pardal annab Tarbijakaitse ja Tehnilise Järelevalve Amet vee- või õhusõiduki omanikule rahvusvaheliselt tunnustatud vormile vastava vee- või õhusõiduki raadioloa kehtivusega kuni kolm aastat. Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
 
 (7) Raadiosageduste kasutamiseks amatöörraadioside otstarbeks annab Tarbijakaitse ja Tehnilise Järelevalve Amet raadiosageduste kasutajale rahvusvaheliselt tunnustatud vormile vastava amatöörraadiojaama tööloa kehtivusega kuni viis aastat. Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
 

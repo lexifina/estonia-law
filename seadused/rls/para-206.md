@@ -40,15 +40,19 @@
 
 - 4) üheteistkümnes ja enamas maakonnas paikneva raadiovõrgu eest lisa 3 punktis 2 sätestatud määra seitsmekordses suuruses.
 
+(5¹) Sagedusloa andmise või kehtivusaja pikendamise eest ühe privaatse liikuva maaside lairiba raadiovõrgu kohta tasutakse riigilõivu 800 eurot.
+
 (6) Vee- või õhusõiduki raadioloa kuni kolmeks aastaks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/3 osa lisas 3 sätestatud määrast iga aasta kohta.
 
 (7) Sagedusloa andmise või kehtivusaja pikendamise eest 12,5 kHz või väiksema kanalisammu puhul tasutakse riigilõivu 50 protsenti käesoleva paragrahvi lõigete 2 ja 4 ning lisa 3 punkti 1 alusel arvutatud riigilõivumäärast.
 
-(8) Sagedusloa, välja arvatud vee- ja õhusõiduki raadioluba ning amatöörraadiojaama tööluba, kuni 31 kalendripäevaks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/6 osa lisas 3 sätestatud määrast.
+(7¹) Sagedusloa, välja arvatud vee- ja õhusõiduki raadioluba, amatöörraadiojaama tööluba ning käesoleva paragrahvi lõigetes 5 ja 5¹ sätestatud võrkude sagedusload, kuni seitsmeks kalendripäevaks andmise eest tasutakse riigilõivu 20 eurot.
+
+(8) Sagedusloa, välja arvatud vee- ja õhusõiduki raadioluba ning amatöörraadiojaama tööluba, 8–31 kalendripäevaks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/6 osa lisas 3 sätestatud määrast.
 
 (9) Vee- või õhusõiduki raadioloa kuni 31 kalendripäevaks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/12 osa lisas 3 sätestatud määrast.
 
-(10) Sagedusloa, välja arvatud vee- ja õhusõiduki raadioluba ning amatöörraadiojaama tööluba, 32 kalendripäevaks kuni 11 kuuks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/12 osa lisas 3 sätestatud määrast iga kuu kohta.
+(10) Sagedusloa, välja arvatud vee- ja õhusõiduki raadioluba ning amatöörraadiojaama tööluba, 32 kalendripäevast kuni 11 kuuks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/12 osa lisas 3 sätestatud määrast iga kuu kohta.
 
 (11) Vee- või õhusõiduki raadioloa 32 kalendripäevaks kuni 11 kuuks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/24 osa lisas 3 sätestatud määrast iga kuu kohta.
 

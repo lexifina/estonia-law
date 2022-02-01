@@ -8,6 +8,6 @@
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatud teavitamine ei ole vajalik, kui:
 
-- 1) raadioliidesed vastavad täielikult Euroopa Parlamendi ja nõukogu otsuse 676/2002/EÜ, Euroopa Ühenduse raadiospektripoliitika reguleeriva raamistiku kohta (EÜT L 108, 24.04.2002, lk 1–6), alusel vastuvõetud Euroopa Komisjoni otsustele raadiosageduse ühtlustatud kasutamise kohta;
+- 1) raadioliidesed vastavad täielikult Euroopa Parlamendi ja nõukogu otsuse 676/2002/EÜ alusel vastuvõetud Euroopa Komisjoni otsustele raadiosageduse ühtlustatud kasutamise kohta;
 
 - 2) raadioliidesed vastavad Euroopa Komisjoni õigusakti kohaselt raadioseadmele, mida võib kogu Euroopa Liidus piiranguteta kasutusele võtta ja kasutada.

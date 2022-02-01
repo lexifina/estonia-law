@@ -7,3 +7,9 @@
 - 1) osutama televisiooni- või raadioteenuse osutajale õiglastel, mõistlikel ja mittediskrimineerivatel tingimustel tehnilisi teenuseid, mis võimaldavad dekodeerimisvahenditega varustatud vaatajatel ja kuulajatel vastu võtta televisiooni- või raadioteenuse osutaja digitaalselt edastatavaid teenuseid;
 
 - 2) pidama oma raamatupidamises eraldi arvestust tegevuse kohta tingimusjuurdepääsu teenuse osutajana.
+
+(3) Kui Tarbijakaitse ja Tehnilise Järelevalve Amet leiab käesoleva seaduse §-de 44–44² alusel läbiviidud turuanalüüsi tulemusena, et sideettevõtjal ei ole asjaomasel turul märkimisväärset turujõudu, võib Tarbijakaitse ja Tehnilise Järelevalve Amet sideettevõtjale käesoleva paragrahvi lõikega 2 kehtestatud kohustusi muuta või nendest vabastada, kui see ei kahjusta:
+
+- 1) lõppkasutaja juurdepääsu käesoleva seaduse § 90 kohaselt määratletud teenusele ja
+
+- 2) konkurentsi turul, mis on seotud meediateenuse jaemüügi ning tingimusjuurdepääsu süsteemiga.

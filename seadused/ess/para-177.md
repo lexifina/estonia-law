@@ -1,6 +1,6 @@
-# § 177. Sideteenuse osutamise piiramise ajal riigisiseste hädaabinumbritega ja Euroopa ühtse hädaabinumbriga «112» ühenduse loomise võimaldamata jätmine
+# § 177. Sideteenuse osutamise piiramise ajal hädaabinumbriga 112 ühenduse loomise võimaldamata jätmine
 
-(1) Sideteenuse osutamise piiramise ajal riigisiseste hädaabinumbritega või Euroopa ühtse hädaabinumbriga «112» ühenduse loomise võimaldamata jätmise eest –
+(1) Sideteenuse osutamise piiramise ajal hädaabinumbriga 112 ühenduse loomise võimaldamata jätmise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

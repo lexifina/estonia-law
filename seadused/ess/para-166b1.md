@@ -1,6 +1,6 @@
 # § 166¹. Juurdepääsu ja sidumisega seotud kohustuse rikkumine
 
-(1) Võrguteenuseid pakkuva sideettevõtja poolt käesoleva seaduse § 63 lõigete 1–3 alusel kehtestatud kohustuse rikkumise eest –
+(1) Võrguteenuseid pakkuva sideettevõtja poolt käesoleva seaduse §-de 63–63² alusel kehtestatud kohustuse rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

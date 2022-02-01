@@ -6,11 +6,13 @@
 
 (3) Enne käesoleva paragrahvi lõikes 1 nimetatud kolmekuulise tähtaja lõppemist võib Tarbijakaitse ja Tehnilise Järelevalve Amet lõikes 1 sätestatud Euroopa Komisjoni teavituses esitatud põhjuseid ning Euroopa Sideameti arvamust võimalikult suures ulatuses arvesse võttes otsuse eelnõu muuta, tagasi võtta või selle juurde jääda.
 
-(4) Kui Tarbijakaitse ja Tehnilise Järelevalve Amet muudab otsuse eelnõus sätestatud kohustusi või jääb nende juurde, võib Euroopa Komisjon ühe kuu jooksul pärast käesoleva paragrahvi lõikes 1 sätestatud kolmekuulise tähtaja lõppemist esitada soovituse, et Tarbijakaitse ja Tehnilise Järelevalve Amet muudaks oma otsuse eelnõu või võtaks selle tagasi. Euroopa Komisjon võib teha ka otsuse lõikes 1 nimetatud teavituses esitatud seisukohtade tagasivõtmise kohta.
+(4) Euroopa Komisjon võib ühe kuu jooksul pärast käesoleva paragrahvi lõikes 1 sätestatud kolmekuulise tähtaja lõppemist esitada soovituse, et Tarbijakaitse ja Tehnilise Järelevalve Amet muudaks oma otsuse eelnõu või võtaks selle tagasi. Euroopa Komisjon võib teha ka otsuse lõikes 1 nimetatud teavituses esitatud seisukohtade tagasivõtmise kohta.
 
 (5) Tarbijakaitse ja Tehnilise Järelevalve Amet edastab Euroopa Komisjonile ja Euroopa Sideametile lõplikud meetmed ühe kuu jooksul alates Euroopa Komisjonilt käesoleva paragrahvi lõikes 4 nimetatud soovituse või otsuse saamisest. Nimetatud ühekuulist tähtaega võib pikendada riigisisese konsultatsiooni läbiviimiseks vastavalt käesoleva seaduse §-le 47.
 
 (6) Kui Tarbijakaitse ja Tehnilise Järelevalve Amet otsustab Euroopa Komisjoni soovituse alusel otsuse eelnõu mitte muuta või tagasi võtta, esitab ta Euroopa Komisjonile oma põhjendused.
+
+(6¹) Kui Euroopa Komisjon otsustab ühe kuu jooksul pärast käesoleva paragrahvi lõikes 1 nimetatud kolmekuulise tähtaja lõppemist, et Tarbijakaitse ja Tehnilise Järelevalve Amet peab käesoleva seaduse § 56¹ lõigetes 4 ja 5 sätestatud otsuse eelnõu tagasi võtma, võtab Tarbijakaitse ja Tehnilise Järelevalve Amet otsuse eelnõu tagasi või muudab seda kuue kuu jooksul alates Euroopa Komisjoni vastava otsuse tegemisest. Otsuse eelnõu muutmise korral lähtub Tarbijakaitse ja Tehnilise Järelevalve Amet käesoleva seaduse §-s 47 ning § 48 lõigetes 1, 2 ja 4 sätestatust.
 
 (7) Tarbijakaitse ja Tehnilise Järelevalve Amet võib mis tahes menetluse etapis otsuse eelnõu tagasi võtta.
 

@@ -4,7 +4,7 @@
 
 (2) Tarbijakaitse ja Tehnilise Järelevalve Amet edastab Konkurentsiametile viivitamata järgmise teabe:
 
-- 1) käesoleva seaduse §-s 44 sätestatud turuanalüüsi tulemused, sealhulgas turgude piiritlemise analüüsi tulemused;
+- 1) käesoleva seaduse §-des 44 ja 44¹ sätestatud turuanalüüsi tulemused, sealhulgas turgude piiritlemise analüüsi tulemused;
 
 - 2) käesoleva seaduse §-s 49 sätestatud märkimisväärse turujõuga ettevõtjaks tunnistamise otsus või selle kehtetuks tunnistamise otsus;
 

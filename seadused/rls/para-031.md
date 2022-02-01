@@ -2,7 +2,7 @@
 
 (1) Riigilõivu ei võeta toimingute eest, mis on seotud:
 
-- 1) üleeuroopaliselt harmoniseeritud 116-algusega lühinumbri, riigisisese hädaabinumbri 110, Euroopa ühtse hädaabinumbri 112 ja vältimatu psühholoogilise abi kohustusliku lühinumbri numbriloaga;
+- 1) üleeuroopaliselt harmoniseeritud 116-algusega lühinumbri, hädaabinumbri 112, abi- ja infoteenuse numbri 1247, üleriigilise avalikes huvides kasutatava teenuse lühinumbri 110 ja vältimatu psühholoogilise abi kohustusliku lühinumbri numbriloaga;
 
 - 2) keskkonnaseireks kasutatava raadiosageduse sagedusloaga;
 

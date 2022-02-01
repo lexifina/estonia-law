@@ -1,6 +1,6 @@
 # § 55. Märkimisväärse turujõuga ettevõtja kohustus tagada funktsioonipõhine eraldamine
 
-(1) Kui Tarbijakaitse ja Tehnilise Järelevalve Amet jõuab käeoleva seaduse §-de 43–44 alusel läbiviidud turuanalüüsi käigus seisukohale, et §-de 51–53 alusel kehtestatud asjakohaste kohustustega ei ole suudetud saavutada tõhusat konkurentsi ning et teatud juurdepääsutoodete turgudega seoses on hulgimüügi pakkumisel tuvastatud märkimisväärsed ja püsivad konkurentsiprobleemid või turutõrked, võib Tarbijakaitse ja Tehnilise Järelevalve Amet erandmeetmena kehtestada vertikaalselt integreeritud ettevõtjatele kohustuse anda asjaomaste juurdepääsutoodete hulgimüügi pakkumisega seotud tegevused üle sõltumatule majandusüksusele.
+(1) Kui Tarbijakaitse ja Tehnilise Järelevalve Amet jõuab käesoleva seaduse §-de 43–44² alusel läbiviidud turuanalüüsi käigus seisukohale, et §-de 51–53 alusel kehtestatud asjakohaste kohustustega ei ole suudetud saavutada tõhusat konkurentsi ning et teatud juurdepääsutoodete turgudega seoses on hulgimüügi pakkumisel tuvastatud märkimisväärsed ja püsivad konkurentsiprobleemid või turutõrked, võib Tarbijakaitse ja Tehnilise Järelevalve Amet erandmeetmena kehtestada vertikaalselt integreeritud ettevõtjatele kohustuse anda asjaomaste juurdepääsutoodete hulgimüügi pakkumisega seotud tegevused üle sõltumatule majandusüksusele.
 
 (2) Sõltumatu majandusüksus peab kõikidele ettevõtjatele, sealhulgas emaettevõtja teistele majandusüksustele, pakkuma juurdepääsutooteid ja -teenuseid samade tähtaegade ja tingimustega, sealhulgas samade hindade ja sama teenuse tasemega, ning kasutama samu süsteeme ja protsesse.
 
@@ -8,7 +8,7 @@
 
 - 1) käesoleva paragrahvi lõikes 1 nimetatud seisukohta kinnitavaid tõendeid;
 
-- 2) põhjendatud hinnangut, mille kohaselt on tõhusa ja püsiva infrastruktuuripõhise konkurentsi võimalus mõistliku aja jooksul väike või olematu;
+- 2) põhjendatud hinnangut, mille kohaselt on tõhusa ja püsiva taristupõhise konkurentsi võimalus mõistliku aja jooksul väike või olematu;
 
 - 3) analüüsi, mis käsitleb funktsioonipõhise eraldamise kohustuse kehtestamise mõju prognoosi Tarbijakaitse ja Tehnilise Järelevalve Ameti ja ettevõtja tegevusele, eelkõige mis puudutab eraldatud ettevõtja tööjõudu ning elektroonilise side sektorit tervikuna;
 

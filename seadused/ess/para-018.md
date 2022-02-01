@@ -10,7 +10,7 @@
 
 - 2) sagedusloa omanik on oluliselt või korduvalt rikkunud sagedusloa tingimusi,
 
-- 3) pärast sagedusloa andmist selgub, et enne loa andmist esinesid käesoleva seaduse § 14 lõike 1 punktides 1–9 sätestatud sagedusloa andmisest keeldumise alused,
+- 3) pärast sagedusloa andmist selgub, et esinevad käesoleva seaduse § 14 lõike 1 punktides 1–9 sätestatud sagedusloa andmisest keeldumise alused,
 
 - 4) raadiosageduste kasutamine on peatatud vastavalt käesoleva paragrahvi lõikele 1 ja raadiosageduste kasutaja ei ole kõrvaldanud peatamise aluseks olevat asjaolu ühe kuu jooksul peatamise otsuse tegemise päevast arvates, kui Tarbijakaitse ja Tehnilise Järelevalve Amet ei ole määranud pikemat tähtaega või
 
