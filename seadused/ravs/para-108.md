@@ -1,6 +1,6 @@
-# § 108. Ravimi kliinilise uuringu ja § 87 lõikes 2 nimetatud uuringu teostamise nõuete rikkumine
+# § 108. Ravimi kliinilise uuringu nõuete rikkumine
 
-(1) Ravimi kliinilise uuringu teostamise nõuete ning käesoleva seaduse § 87 lõikes 2 nimetatud uuringu teostamise nõuete rikkumise eest –
+(1) Ravimi kliinilise uuringu nõuete, sealhulgas Euroopa Parlamendi ja nõukogu määruse (EL) nr 536/2014 artiklis 81 nimetatud andmebaasi kaudu avalikustamiseks mõeldud andmete esitamist reguleerivate sätete või uuringus osaleja ohutust reguleerivate sätete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

@@ -8,7 +8,7 @@
 
 (4) Ravimite tootmise tegevusluba ei ole vajalik, kui käesoleva paragrahvi lõikes 2 nimetatud toiminguid teostatakse üld-, haigla- või veterinaarapteegi tegevusloa (edaspidi apteegiteenuse osutamise tegevusluba) omaja poolt kas ainult arstiretsepti alusel ravimite ekstemporaalsel ja seeriaviisilisel valmistamisel või ravimi väljastamiseks mõeldud pakenditesse jaendamisel (edaspidi jaendamine).
 
-(5) Kliinilise uuringu ravimi tootmiseks ei ole ravimite tootmise tegevusloa olemasolu vajalik, kui pakendamine, märgistamine, ümberpakendamine või ümbermärgistamine toimub haiglaapteegis ning ravimit kasutatakse üksnes selle haiglaapteegi moodustanud haiglapidaja haiglas.
+(5) Ravimi tootmise tegevusluba ei ole nõutav kliinilises uuringus uuritava inimtervishoius kasutatava ravimi ümberpakendamisel, ümbermärgistamisel ning ekstemporaalsel ja seeriaviisilisel valmistamisel, kui seda teeb apteegiteenuse tegevusloa omaja ning ravimit kasutatakse kliinilises uuringus üksnes Eestis.
 
 (6) Ravimite Euroopa Majanduspiirkonna välisest riigist (edaspidi ühenduseväline riik) Eestisse importimisel võib ravimeid väljastamiseks vabastada ainult ravimite tootmise tegevusloa omaja. Nimetatud nõuet ei kohaldata käesoleva seaduse § 21 lõigete 1, 7 ja 8 alusel toimuval ravimite sisseveol.
 
@@ -21,3 +21,5 @@
 (8) Kooskõlas käesoleva paragrahvi lõikes 7² nimetatud tavadega kehtestab valdkonna eest vastutav minister määrusega ravimite tootmise eeskirja, sealhulgas ruumidele, sisseseadele, tehnilisele varustusele, personalile ja töökorraldusele esitatavad nõuded. Nimetatud eeskirja ei kohaldata droogide tootmisel.
 
 (9) Ravimitootja, eksportija või ühendusevälise riigi pädeva asutuse taotluse alusel väljastab Ravimiamet taotluse saabumisest alates 30 päeva jooksul tõendi selle kohta, et ravimitootjale on Eestis väljastatud ravimite tootmise tegevusluba. Kui eksporditava ravimpreparaadi kohta on Eestis kehtiv müügiluba, lisab Ravimiamet tõendile ka kinnitatud ravimi omaduste kokkuvõtte. Kui eksporditava ravimpreparaadi kohta ei ole Eestis kehtivat müügiluba, on ravimitootja kohustatud Ravimiametile esitama selle puudumist põhjendava selgituse.
+
+(10) Kliinilises uuringus uuritava ravimi ümbermärgistamise, ümberpakendamise ning ekstemporaalse ja seeriaviisilise valmistamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.

@@ -18,6 +18,6 @@
 
 - 5) määratav tervishoiuteenus on seotud kindlustatud isiku suurte valudega või püsivate valude tekkimise ohuga.
 
-(5) Kindlustatud isikul ei ole õigust saada ravikindlustushüvitist, kui ravikindlustushüvitiste saamise vajadus on tekkinud seoses osalemisega teadusuuringus, sealhulgas kliinilises ravimiuuringus.
+(5) Kindlustatud isikul ei ole õigust saada ravikindlustushüvitist, kui ravikindlustushüvitiste saamise vajadus on tekkinud seoses osalemisega teadusuuringus, välja arvatud ravimi või meditsiiniseadme kliinilises uuringus või haiglaerandi ravimi kasutamisel.
 
 (6) Ravikindlustushüvitise saamise õigus aegub kolme aasta jooksul alates õiguse tekkimisest, kui käesolevas seaduses ei ole sätestatud teisiti.
