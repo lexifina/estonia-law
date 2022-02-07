@@ -18,7 +18,9 @@
 
 - 8) krediidiperiood ja tootmisriski korral ka tootmisperiood;
 
-- 9) viide, et kindlustuslepingust tulenevate kindlustusandja kohustuste täitmine on riigi poolt tagatud käesoleva seaduse alusel.
+- 9) viide, et kindlustuslepingust tulenevate kindlustusandja kohustuste täitmine on riigi poolt tagatud käesoleva seaduse alusel;
+
+- 10) käesoleva seaduse § 9 lõikes 3¹ sätestatud juhul tagatisevõtjast erineva kindlustatud isiku nimi ja registrikood.
 
 (2) Kindlustuslepinguga võib ette näha tagatisevõtjale eksporditehingust tekkiva kahju hüvitamise poliitilise riski realiseerumisel kuni 100 protsendi ulatuses ja kommertsriski realiseerumisel kuni 95 protsendi ulatuses.
 

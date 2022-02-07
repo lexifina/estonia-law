@@ -1,6 +1,6 @@
 # § 12. Eksporditagatise andmise piirangud
 
-(1) Kindlustusandja poolt käesoleva seaduse alusel sõlmitud ja eksporditagatistega seotud samaaegselt kehtivate kindlustuslepingute järgsete kohustuste summa ei tohi ühelgi hetkel ületada 191 734 946 eurot.
+(1) Kindlustusandja poolt käesoleva seaduse alusel sõlmitud ja eksporditagatistega seotud samaaegselt kehtivate kindlustuslepingute järgsete kohustuste summa ei tohi ühelgi hetkel ületada 400 000 000 eurot.
 
 (2) Ühe eraõigusliku võlgnikuga sõlmitavate eksporditagatistega seotud samaaegselt kehtivate kindlustuslepingute järgsete kohustuste kogusumma ei tohi ületada 10 protsenti käesoleva paragrahvi lõikes 1 nimetatud kindlustuslepingute järgsete kohustuste summast. Käesolevas lõikes nimetatud piirangut ei kohaldata võlgnikule, kelleks on krediidiasutus või krediidiasutuse konsolideerimisgruppi kuuluv ning riikliku finantsjärelevalve asutuse kontrollile alluv kehtivat tegevusluba omav finantseerimisasutus.
 
