@@ -2,7 +2,7 @@
 
 (1) Seaduses sätestatud juhtudel võib kohtuväline menetleja mootorsõidukiga toime pandud liiklusväärteo puhul määrata hoiatustrahvi mootorsõiduki registrijärgsele omanikule, või kui registrisse on kantud vastutav kasutaja, vastutavale kasutajale (edaspidi mootorsõiduki eest vastutav isik), kui
 
-- 1) väärteomenetluse ajendiks on automaatse liiklusjärelevalveseadmega edastatud teave liiklusnõuete rikkumise kohta, mille alusel on visuaalselt tuvastatav mootorsõiduki registreerimismärk ning rikkumise tuvastamise aeg ja koht või
+- 1) väärteomenetluse ajendiks on automaatse liiklusjärelevalve süsteemiga edastatud teave liiklusnõuete rikkumise kohta, mille alusel on visuaalselt tuvastatav mootorsõiduki registreerimismärk ning rikkumise tuvastamise aeg ja koht või
 
 - 2) teo avastanud järelevalvet teostaval ametnikul ei olnud võimalik kohe tuvastada mootorsõiduki juhti ning rikkumine jäädvustati fotol, filmil või muul teabesalvestisel, millelt on visuaalselt tuvastatav mootorsõiduki registreerimismärk ning rikkumise tuvastamise aeg ja koht.
 
@@ -10,7 +10,7 @@
 
 (3) Mootorsõiduki eest vastutavale isikule määratav hoiatustrahv ei ole süüteo eest kohaldatav karistus, seda ei kanta karistusregistrisse ning sellele ei või tugineda süüteo korduvuse arvestamisel ega muude süüteo eest ette nähtud õigusjärelmite kohaldamisel.
 
-(4) Hoiatustrahvi maksimaalmäär on 190 eurot. Hoiatustrahvi määrad konkreetsete väärtegude eest kehtestatakse liiklusseaduses.
+(4) Hoiatustrahvi maksimaalmäär on 300 eurot. Hoiatustrahvi määrad konkreetsete väärtegude eest kehtestatakse liiklusseaduses.
 
 (5) Vähetähtsa liiklusväärteo puhul võib kohtuväline menetleja jätta hoiatustrahvi määramata ja piirduda mootorsõiduki eest vastutava isiku kirjaliku hoiatamisega, kui ta leiab, et mootorsõiduki eest vastutava isiku hoiatamine teda trahvimata on piisav.
 
