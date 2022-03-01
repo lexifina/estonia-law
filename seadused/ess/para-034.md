@@ -1,6 +1,6 @@
 # § 34. Numbriloa taotlemine ja menetlemine
 
-(1) Numbriloa saamiseks esitab isik Tarbijakaitse ja Tehnilise Järelevalve Ametile vormikohase taotluse, mis sisaldab vähemalt järgmisi andmeid:
+(1) Numbriloa saamiseks esitab isik Tarbijakaitse ja Tehnilise Järelevalve Ametile elektrooniliselt Tarbijakaitse ja Tehnilise Järelevalve Infosüsteemi kaudu vormikohase taotluse. Kui taotluse esitamine sel viisil ei ole võimalik, esitatakse taotlus kirjalikult Tarbijakaitse ja Tehnilise Järelevalve Ametile. Taotlus sisaldab vähemalt järgmisi andmeid:
 
 - 1) taotleja nimi, elu- või asukoht, sünniaeg või registri- või isikukood ja sidevahendite numbrid;
 
@@ -16,6 +16,6 @@
 
 (4) Tarbijakaitse ja Tehnilise Järelevalve Amet annab numeratsiooni kasutajale numbriloa 10 tööpäeva jooksul käesoleva paragrahvi lõikele 1 vastava taotluse saamisest arvates, kui numeratsiooni kasutaja on tasunud riigilõivu.
 
-(5) Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab numbriloa andmise otsuse majandustegevuse registris 10 tööpäeva jooksul numbriloa andmisest arvates, välja arvatud seaduses sätestatud juhul, ning väljastab selle numbriloa taotleja soovil ka kirjalikult.
+(5) Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab numbriloa andmise otsuse Tarbijakaitse ja Tehnilise Järelevalve Infosüsteemis 10 tööpäeva jooksul numbriloa andmisest arvates, välja arvatud seaduses sätestatud juhul.
 
 (6) Tarbijakaitse ja Tehnilise Järelevalve Ameti otsus numbriloa andmisest keeldumise kohta toimetatakse taotlejale kätte kolme tööpäeva jooksul pärast otsuse tegemist.

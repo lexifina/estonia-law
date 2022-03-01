@@ -36,12 +36,12 @@
 
 (5) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab sagedusloa taotlejat ühe nädala jooksul, alates taotluse saamisest, taotluses esinevatest puudustest ning määrab tähtaja puuduste kõrvaldamiseks.
 
-(6) Enne sagedusloa andmist teavitab Tarbijakaitse ja Tehnilise Järelevalve Amet kirjalikult või taotleja nõusolekul elektrooniliselt sagedusloa taotlejat käesoleva seaduse § 11 lõike 4 alusel kehtestatud piirangutest koos nende rakendamise põhjendustega ja tasumisele kuuluva riigilõivu suurusest.
+(6) Enne sagedusloa andmist teavitab Tarbijakaitse ja Tehnilise Järelevalve Amet sagedusloa taotlejat käesoleva seaduse § 11 lõike 4 alusel kehtestatud piirangutest koos nende rakendamise põhjendustega ja tasumisele kuuluva riigilõivu suurusest.
 
 (7) Sagedusloa saamiseks on taotleja kohustatud tasuma riigilõivu viie tööpäeva jooksul pärast käesoleva paragrahvi lõikes 6 sätestatud teavitamist. Sagedusloa andmine otsustatakse pärast riigilõivu laekumist.
 
 (8) Sagedusloa omaniku kirjalikul nõudmisel väljastab Tarbijakaitse ja Tehnilise Järelevalve Amet kolme tööpäeva jooksul vastava taotluse saamise päevast arvates taotlejale kirjaliku kinnituse temale sagedusloaga antud õigustest ja kohustustest raadiosageduste kasutamisel.
 
-(9) Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab sagedusloa andmise otsuse ja sagedusloa tingimused majandustegevuse registris 10 tööpäeva jooksul sagedusloa andmisest arvates, välja arvatud seaduses sätestatud juhul.
+(9) Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab sagedusloa andmise otsuse ja sagedusloa tingimused Tarbijakaitse ja Tehnilise Järelevalve Infosüsteemis 10 tööpäeva jooksul sagedusloa andmisest arvates, välja arvatud seaduses sätestatud juhul.
 
-(10) Majandustegevuse registris ei avalikustata amatöörraadiojaama ning füüsilise isiku vee- või õhusõiduki sagedusloa andmise otsust ja sagedusloa tingimusi.
+(10) Tarbijakaitse ja Tehnilise Järelevalve Infosüsteemis ei avalikustata amatöörraadiojaama ning füüsilise isiku vee- või õhusõiduki sagedusloa andmise otsust ja sagedusloa tingimusi.

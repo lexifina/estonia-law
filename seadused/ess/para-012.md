@@ -1,6 +1,6 @@
 # § 12. Sagedusloa taotlemine
 
-(1) Sagedusloa saamiseks esitab isik Tarbijakaitse ja Tehnilise Järelevalve Ametile vormikohase taotluse, mis sisaldab vähemalt järgmisi andmeid:
+(1) Sagedusloa saamiseks esitab isik Tarbijakaitse ja Tehnilise Järelevalve Ametile elektrooniliselt Tarbijakaitse ja Tehnilise Järelevalve Infosüsteemi kaudu vormikohase taotluse. Kui taotluse esitamine sel viisil ei ole võimalik, esitatakse taotlus kirjalikult Tarbijakaitse ja Tehnilise Järelevalve Ametile. Taotlus sisaldab vähemalt järgmisi andmeid:
 
 - 1) taotleja nimi, elu- või asukoht, sünniaeg või registri- või isikukood, sidevahendite numbrid ja e-posti aadress;
 
