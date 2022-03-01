@@ -2,7 +2,7 @@
 
 Kirjalikus hoiatamismenetluses kohaldatakse hoiatustrahvi järgmiselt:
 
-- 1) suurima lubatud sõidukiiruse ületamise korral määratakse hoiatustrahv, mille suurus eurodes saadakse lubatud sõidukiirust ületanud kilomeetrite arvu korrutamisel arvuga 3;
+- 1) suurima lubatud sõidukiiruse ületamise korral määratakse hoiatustrahv, mille suurus eurodes saadakse lubatud sõidukiirust ületanud kilomeetrite arvu korrutamisel arvuga 5;
 
 - 2) sõiduki parkimise eest selleks keelatud kohas või liikluskorraldusvahendiga ettenähtud parkimiskorda või -viisi rikkudes või ristmikul seismisega teiste liiklejate võimaliku takistamise või ühissõidukiraja lubamatu kasutamise eest määratakse hoiatustrahv suurusega 20 eurot;
 

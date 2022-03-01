@@ -20,7 +20,7 @@
 
 - 1) käesolevast seadusest tulenevad rahalised kohustused, sealhulgas asendustäitmise kulud, sunniraha ja tõlgi, eksperdi või kolmanda isiku kohustuste täitmise kulud, mille aluseks olev haldusakt on maksukohustuslasele teatavaks tehtud;
 
-- 2) otsusega, mille täitmisele pööraja on väärteomenetluse seadustiku § 202 lõike 1 kohaselt Maksu- ja Tolliamet, määratud rahatrahvid ning muud nimetatud otsusest tulenevad menetluskulud;
+- 2) otsusega, mille täitmisele pööraja on väärteomenetluse seadustiku § 54¹⁰ lõike 2¹ või § 202 lõike 1 kohaselt Maksu- ja Tolliamet, määratud mõjutustrahvi või rahatrahvi ning muud sellest otsusest tulenevad menetluskulud;
 
 - 3) kriminaalmenetluses jõustunud kohtulahendist tulenevad kohustused, mille sissenõudjaks on Maksu- ja Tolliamet;
 
