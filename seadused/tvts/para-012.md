@@ -22,7 +22,7 @@
 
 - 10) hooldab abivajavat raske või sügava puudega pereliiget või puudega isikut sotsiaalhoolekande seaduse § 26 alusel;
 
-- 11) saab loomeliidu poolt määratud loometoetust;
+- 11) saab loomeliidu või Kultuuriministeeriumi määratud loometoetust;
 
 - 12) on paigutatud nõusolekuta hoolekandeasutusse ööpäevaringset erihooldusteenust saama;
 

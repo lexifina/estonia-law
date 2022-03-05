@@ -4,7 +4,7 @@
 
 (2) Kui toetuse maksmise lõpetamise aluseks on teadlik valeandmete esitamine, kaotab vabakutseline loovisik kolmeks aastaks loometoetuse taotlemise õiguse.
 
-(3) Vabakutseline loovisik on kohustatud tagastama valeandmete esitamise tulemusena saadud loometoetuse.
+(3) Kui loometoetuse maksmine lõpetatakse käesoleva paragrahvi lõikes 1 nimetatud alustel, on vabakutseline loovisik kohustatud alusetult makstud loometoetuse tagastama.
 
 (4) Loomeliidul on õigus katkestada käesoleva seaduse §-s 18 sätestatud loometoetuse maksmine, kui loomeliidul lõppevad käesoleva seaduse § 12 lõike 1 kohaselt eraldatud vahendid, ja keelduda uute taotluste rahuldamisest.
 

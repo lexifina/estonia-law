@@ -1,6 +1,6 @@
-# § 16. Loometoetuse taotlemise tingimused
+# § 16. Loometoetuse taotlemise ja maksmise tingimused
 
-(1) Vabakutselisel loovisikul, kes ei saa loometegevusest sissetulekut, on õigus saada loomeliidu kaudu vabakutselise loovisiku loometoetust.
+(1) [Kehtetu]
 
 (2) Vabakutselise loovisiku loometoetust on õigus saada vabakutselisel loovisikul, kes vastab järgmistele tunnustele:
 
@@ -8,7 +8,7 @@
 
 - 2) [Kehtetu]
 
-- 3) ei ole saanud tulu võlaõigusliku lepingu alusel vähemalt loometoetuse taotlemisele eelnenud kuul;
+- 3) ei ole saanud loometoetuse taotlemisele eelnenud kuul ega saa loometoetuse maksmise perioodil igas kuus tulumaksuga maksustatavat tulu rohkem kui pool käesoleva seaduse § 18 lõikes 5 nimetatud loometoetuse suurusest;
 
 - 4) ei õpi õppeasutuses statsionaarses õppes või täiskoormusega õppes;
 
@@ -22,6 +22,6 @@
 
 - 9) ei saa töövõimetoetust rohkem kui pool käesoleva seaduse § 18 lõikes 5 nimetatud loometoetuse suurusest.
 
-(3) Loometegevusest saadava sissetuleku hulka ei arvata loovisikule laekuvat loometegevusest saadavat sissetulekut, mille suurus ei ületa poolt käesoleva seaduse § 18 lõikes 5 nimetatud loometoetuse suurusest kuus ja tulumaksuseaduse § 19 lõigetes 3, 5 ja 6 nimetatud tulumaksuga mittemaksustatavat tulu.
+(3) [Kehtetu]
 
 (4) [Kehtetu]
