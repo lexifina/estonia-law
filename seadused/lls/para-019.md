@@ -4,7 +4,7 @@
 
 (2) Kultuuriministeerium teeb otsuse loometoetuse määramise kohta 45 tööpäeva jooksul taotluse esitamisest arvates. Vajaduse korral kaasab Kultuuriministeerium vastava loomeala loomeliidu.
 
-(3) Kultuuriministeerium keeldub toetuse maksmisest, kui taotleja ei vasta käesoleva seaduse §-s 3 nimetatud tunnustele või ta ei ole kolm viimast aastat vastaval loomealal loonud ja tema teoseid ei ole selles ajavahemikus avaldatud või üldsusele suunatud autoriõiguse seaduse §-de 9 ja 10 tähenduses.
+(3) Kultuuriministeerium keeldub toetuse maksmisest, kui taotleja ei vasta käesoleva seaduse §-s 3 nimetatud tunnustele või ta ei ole kolm viimast aastat vastaval loomealal loonud ja tema teoseid ei ole selles ajavahemikus avaldatud või üldsusele suunatud autoriõiguse seaduse §-de 9 ja 10 tähenduses. Kui vabakutseline loovisik on viimase kolme aasta jooksul olnud lapsehoolduspuhkusel või saanud vanemahüvitist või viibinud ajateenistuses, pikendatakse kolmeaastast perioodi vanemahüvitise saamise või lapsehoolduspuhkusel või ajateenistuses viibimise perioodi võrra.
 
 (4) [Kehtetu]
 
