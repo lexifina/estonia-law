@@ -1,4 +1,4 @@
-# § 11. Reklaam meediateenuses
+# § 11. Reklaam meediateenuses ja videojagamisplatvormil
 
 (1) Meediateenuse osutamisel edastatavas reklaamis ja otsepakkumises on keelatud:
 
@@ -6,6 +6,8 @@
 
 - 2) televisiooniteenuses kasutada selle isiku häält või kujutist, kes esineb saatejuhi või kommentaatorina poliitilisi sündmusi ja probleeme käsitlevas saates või diktorina uudistesaates.
 
-(2) Lisaks käesolevas seaduses sätestatule kohaldatakse reklaamile ja otsepakkumisele meediateenuses meediateenuste seadusega otsepakkumise ja teiste äriteadete kohta sätestatud nõudeid.
+(1¹) Käesoleva paragrahvi lõike 1 punktis 1 sätestatut kohaldatakse ka videojagamisplatvormi pidaja turustatavale, müüdavale või korraldatavale reklaamile.
 
-(3) Otsepakkumist ja teisi äriteateid meediateenuses käsitatakse meediateenuste seaduse tähenduses.
+(2) Lisaks käesolevas seaduses sätestatule kohaldatakse reklaamile ja otsepakkumisele meediateenuses ning videojagamisplatvormi pidaja turustatavale, müüdavale või korraldatavale reklaamile meediateenuste seadusega otsepakkumise ja teiste äriteadete kohta sätestatud nõudeid.
+
+(3) Otsepakkumist ja teisi äriteateid meediateenuses ja videojagamisplatvormil käsitatakse meediateenuste seaduse tähenduses.

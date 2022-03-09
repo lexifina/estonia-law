@@ -1,3 +1,3 @@
-# § 37. Televisiooni- ja raadioteenuse osutamise ajutine tegevusluba
+# § 37. Ajutine televisiooni- ja raadioluba
 
-Televisiooni- ja raadioteenuse osutamise ajutine tegevusluba (edaspidi ajutine tegevusluba) antakse juhul, kui on täidetud käesoleva seaduse §-s 32 nimetatud tingimused, kuni üheks kuuks programmi edastamiseks, mis on ajutise iseloomuga ning mille edastamise eesmärk on kajastada konkreetset sündmust.
+Ajutine televisiooni- või raadioluba antakse juhul, kui on täidetud käesoleva seaduse §-s 32 nimetatud tingimused, kuni kolmeks kuuks programmi edastamiseks, mis on ajutise iseloomuga ja mille edastamise eesmärk on kajastada konkreetset sündmust.

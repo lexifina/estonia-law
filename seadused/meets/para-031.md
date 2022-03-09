@@ -1,18 +1,18 @@
 # § 31. Tootepaigutus
 
-(1) Tootepaigutus on igasugune audiovisuaalse äriteate vorm, mis seisneb saates tasu või muu samalaadse hüvitise eest toote, teenuse või selle kaubamärgi kaasamises või sellele osutamises.
+(1) Tootepaigutus on igasugune audiovisuaalse äriteate vorm, mis seisneb saates või kasutaja loodud videos tasu või muu samalaadse hüvitise eest toote, teenuse või selle kaubamärgi kaasamises või sellele osutamises.
 
-(2) Tootepaigutus on keelatud, välja arvatud käesolevas paragrahvis nimetatud juhtudel.
+(2) Tootepaigutus on keelatud:
 
-(3) Tootepaigutus on lubatud:
+- 1) uudiste- ja poliitikasaates;
 
-- 1) kino- ja telefilmis ja telesarjas;
+- 2) tarbijaküsimusi käsitlevas saates;
 
-- 2) spordisaates;
+- 3) usulise sisuga saates;
 
-- 3) meelelahutussaates;
+- 4) lastesaates.
 
-- 4) juhul, kui selle eest ei võeta tasu, vaid pakutakse tasuta kaupu ja teenuseid eesmärgiga lisada neid saatesse nagu saate tootmiseks vajalikke rekvisiite ja auhindu.
+(3) [Kehtetu]
 
 (4) Tootepaigutust sisaldav saade peab vastama järgmistele nõuetele:
 
@@ -24,11 +24,11 @@
 
 - 4) vaataja selge ja arusaadava teavitamise eesmärgil tuleb tootepaigutust sisaldav saade märgistada saate alguses ja lõpus ning pärast iga reklaamipausi vastava teksti või eneseregulatsiooni korras kokkulepitud ühtse sümboliga.
 
-(5) Tootepaigutus lastesaates on keelatud.
+(5) [Kehtetu]
 
 (6) Tootepaigutus on keelatud järgmiste toodete puhul:
 
-- 1) tubakatooted ja sigaretid või selliste ettevõtjate kaubad, kelle põhitegevuseks on sigarettide ja muude tubakatoodete tootmine ja müük;
+- 1) sigaretid ja muud tubakatooted ning tubakatootega seonduvad tooted või selliste ettevõtjate kaubad, kelle põhitegevuseks on sigarettide ja muude tubakatoodete või tubakatootega seonduvate toodete tootmine ja müük;
 
 - 2) retseptiravimid või arsti määratavad raviteenused.
 

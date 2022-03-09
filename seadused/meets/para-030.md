@@ -1,6 +1,6 @@
 # § 30. Sponsorlus
 
-(1) Sponsorlus käesoleva seaduse tähenduses on meediateenuse osutamises või saate tootmises mitteosaleva juriidilise või füüsilise isiku igasugune osalemine meediateenuse või saate rahastamises eesmärgiga edendada oma mainet või tutvustada oma nime, kaubamärki, tegevust või tooteid.
+(1) Sponsorlus käesoleva seaduse tähenduses on meediateenuse osutamises või videojagamisplatvormi pidamises või saate või kasutaja loodud video tootmises mitteosaleva juriidilise või füüsilise isiku igasugune osalemine meediateenuse, videojagamisplatvormi, saate või kasutaja loodud video rahastamises eesmärgiga edendada oma mainet või tutvustada oma nime, kaubamärki, tegevust või tooteid.
 
 (2) Sponsorteave on meediateenuse osutaja edastatud teave sponsorluse kohta meediateenustes.
 
@@ -18,9 +18,9 @@
 
 (5) Spondeeritud saade tuleb selgelt eristada muust programmist, kasutades saate seisukohalt sobival viisil sponsori nime, logo või muud sümbolit, nagu viidet sponsori toodetele või teenustele või eristavat märgistust saate alguses, lõpus või selle kestel.
 
-(6) Sponsorteated tuleb programmis vaataja jaoks selgelt arusaadavalt eristada äriteate teistest vormidest.
+(6) Sponsorteave tuleb programmis vaataja jaoks selgelt arusaadavalt eristada äriteate teistest vormidest.
 
-(7) Meediateenust või saadet ei tohi spondeerida ettevõtjad, kelle põhitegevuseks on sigarettide ja muude tubakatoodete tootmine ja müük.
+(7) Meediateenust või saadet ei tohi spondeerida ettevõtjad, kelle põhitegevuseks on sigarettide ja muude tubakatoodete ning tubakatootega seonduvate toodete tootmine ja müük.
 
 (8) Ettevõtja, kelle tegevuse hulka kuulub ravimite valmistamine või müük ja raviteenuste osutamine, võib spondeeritud audiovisuaalmeedia teenuses või saates reklaamida ettevõtja nime või mainet, kuid ei tohi reklaamida retseptiravimeid ega arsti määratavaid raviteenuseid.
 
