@@ -1,6 +1,6 @@
 # § 57. Alaealiste kaitse nõuete rikkumine
 
-(1) Käesoleva seaduse §-s 19 sätestatud nõuete rikkumise eest –
+(1) Käesoleva seaduse §-des 19 ja 19¹ sätestatud nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

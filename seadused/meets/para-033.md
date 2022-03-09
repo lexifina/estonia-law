@@ -1,9 +1,13 @@
-# § 33. Vaba juurdepääsuga televisiooniteenuse osutamise tegevusluba
+# § 33. Televisiooniloa liigid ja andmise tingimused
 
-(1) Vaba juurdepääsuga televisiooniteenuse osutamise tegevusluba antakse kuni kümneks aastaks, kui on täidetud käesoleva seaduse §-s 32 nimetatud tingimused ja § 40 lõike 4 alusel kehtestatud tegevusloa kõrvaltingimused ning taotleja osutus valikmenetluses parimaks pakkujaks.
+(1) Televisiooniteenuse osutamiseks antakse välja järgmisi tegevuslubasid:
 
-(2) Vaba juurdepääsuga televisiooniteenuse osutamiseks antakse välja järgmisi tegevuslubasid:
+- 1) regionaalne televisiooniluba ühe või mitme maakonna levipiirkonnas, kus elab kuni 50 protsenti Eesti elanikkonnast;
 
-- 1) vaba juurdepääsuga regionaalne televisiooniteenuse osutamise tegevusluba ühe või mitme maakonna levipiirkonnas, kus elab kuni 50 protsenti Eesti elanikkonnast;
+- 2) üleriigiline televisiooniluba levipiirkonnas, kus elab üle 50 protsendi Eesti elanikkonnast;
 
-- 2) vaba juurdepääsuga üleriigiline televisiooniteenuse osutamise tegevusluba levipiirkonnas, kus elab üle 50 protsendi Eesti elanikkonnast.
+- 3) rahvusvaheline televisiooniluba välisriigile suunatud teleprogrammi edastamiseks.
+
+(2) Regionaalne ja üleriigiline televisiooniluba antakse kuni kümneks aastaks, kui on täidetud käesoleva seaduse §-s 32 nimetatud tingimused ja § 40 lõike 6 alusel kehtestatud kõrvaltingimused.
+
+(3) Rahvusvaheline televisiooniluba antakse kuni viieks aastaks, kui on täidetud käesoleva seaduse §-s 32 nimetatud tingimused ning Tarbijakaitse ja Tehnilise Järelevalve Amet on enne pidanud nõu teleprogrammi sihtriigi asjaomase asutusega, kas kavandatava teleprogrammi sisu vastab sihtriigis kehtivatele nõuetele, eelkõige telereklaami ja alaealiste kaitse seisukohast.

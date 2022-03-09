@@ -1,6 +1,6 @@
 # § 58. Äriteadetele kehtestatud nõuete rikkumine
 
-(1) Käesoleva seaduse § 26 lõikes 2 ja §-des 28–31 sätestatud nõuete rikkumise eest –
+(1) Käesoleva seaduse § 26 lõikes 2 ja §-des 28–31¹ sätestatud nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

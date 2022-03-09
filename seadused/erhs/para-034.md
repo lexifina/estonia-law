@@ -4,7 +4,7 @@
 
 (2) [Kehtetu]
 
-(3) Tarbijakaitse ja Tehnilise Järelevalve Amet teeb järelevalvet meediateenuste seaduse §-des 8, 9, 16, 17, 19–21, 23–25, 29–31, 49 ja 50 ning käesoleva seaduse §-des 11 ja 38 sätestatud nõuete täitmise üle.
+(3) Tarbijakaitse ja Tehnilise Järelevalve Amet teeb järelevalvet meediateenuste seaduse §-des 8, 9, 16–19, 20, 21, 23–26, 29–31, 49 ja 50 ning käesoleva seaduse §-des 11 ja 38 sätestatud nõuete täitmise üle.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud järelevalve tegemise õigus on Tarbijakaitse ja Tehnilise Järelevalve Ameti ametiisikul meediateenuste seaduse kohaselt.
 

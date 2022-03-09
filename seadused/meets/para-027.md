@@ -1,5 +1,5 @@
-# § 27. Tegevusjuhend audiovisuaalsete äriteadete edastamiseks lastesaadetes
+# § 27. Tegevusjuhend audiovisuaalsete äriteadete edastamiseks lastesaadetes ja lastele suunatud kasutaja loodud videotes
 
-(1) Meediateenuse valdkonnas tegutsevad isikud võivad kehtestada eneseregulatsiooni korras tegevusjuhendi lastesaadetes või nende ajal edastatavate ebasobivate audiovisuaalsete äriteadete kohta, kus tutvustatakse toite ja jooke, mis sisaldavad toitaineid ja toitainelise või füsioloogilise mõjuga aineid, eelkõige rasvu, transrasvhappeid, soola, naatriumi ja suhkrut, mille liigne tarbimine toidus ei ole lastele soovitav.
+(1) Meediateenuste ja videojagamise valdkonnas tegutsevad isikud võivad kehtestada eneseregulatsiooni korras tegevusjuhendi lastesaadetes või lastele suunatud kasutaja loodud videotes või nende ajal edastatavate ebasobivate audiovisuaalsete äriteadete kohta, kus tutvustatakse toite ja jooke, mis sisaldavad toitaineid ja toitainelise või füsioloogilise mõjuga aineid, eelkõige rasvu, transrasvhappeid, soola, naatriumi ja suhkrut, mille liigne tarbimine toiduga ei ole lastele soovitatav.
 
-(2) Valdkonna eest vastutav minister kehtestab määrusega käesoleva paragrahvi lõikes 1 nimetatud tegevusjuhendi juhul, kui meediateenuse valdkonnas tegutsevad isikud ei ole seda eneseregulatsiooni korras kehtestanud.
+(2) Kui meediateenuste ja videojagamise valdkonnas tegutsevad isikud ei ole käesoleva paragrahvi lõikes 1 nimetatud tegevusjuhendit eneseregulatsiooni korras kehtestanud või see ei ole osutunud piisavalt tõhusaks, kehtestab nõuded lastesaadetes või lastele suunatud kasutaja loodud videotes või nende ajal edastatavatele toite ja jooke tutvustavatele audiovisuaalsetele äriteadetele valdkonna eest vastutav minister määrusega.

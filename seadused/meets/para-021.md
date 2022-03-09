@@ -2,6 +2,8 @@
 
 (1) Televisiooni- ja raadioteenuse osutaja tagab edastatud programmi salvestamise.
 
-(2) Salvestisi säilitatakse vähemalt 20 päeva jooksul pärast programmi edastamist.
+(2) Regionaalse või üleriigilise televisiooni- või raadioloa omanik ning ajutise televisiooni- või raadioloa omanik säilitab salvestisi vähemalt 30 päeva pärast programmi edastamist.
+
+(2¹) Rahvusvahelise televisiooni- või raadioloa omanik säilitab salvestisi vähemalt 90 päeva pärast programmi edastamist.
 
 (3) Kohus võib oma menetluses olevates asjades määrata konkreetse salvestise säilitamiseks pikema tähtaja.

@@ -1,11 +1,11 @@
-# § 35. Raadioteenuse osutamise tegevusluba
+# § 35. Raadioloa liigid ja andmise tingimused
 
-(1) Raadioteenuse osutamise tegevusluba antakse kuni viieks aastaks, kui on täidetud käesoleva seaduse §-s 32 nimetatud tingimused ja § 40 lõike 4 alusel kehtestatud tegevusloa kõrvaltingimused ning taotleja osutus valikmenetluses parimaks pakkujaks.
+(1) Raadioteenuse osutamiseks antakse välja järgmisi tegevuslubasid:
 
-(2) Raadioteenuse osutamiseks antakse välja järgmisi tegevuslubasid:
+- 1) regionaalne raadioluba ühe või mitme maakonna levipiirkonnas, kus elab kuni 50 protsenti Eesti elanikkonnast;
 
-- 1) regionaalne raadioteenuse osutamise tegevusluba ühe või mitme maakonna levipiirkonnas, kus elab kuni 50 protsenti Eesti elanikkonnast;
+- 2) üleriigiline raadioluba levipiirkonnas, kus elab üle 50 protsendi Eesti elanikkonnast;
 
-- 2) üleriigiline raadioteenuse osutamise tegevusluba levipiirkonnas, kus elab üle 50 protsendi Eesti elanikkonnast;
+- 3) rahvusvaheline raadioluba välisriigile suunatud raadioprogrammi edastamiseks.
 
-- 3) rahvusvaheline raadioteenuse osutamise tegevusluba välisriigile suunatud raadioprogrammi edastamiseks.
+(2) Raadioluba antakse kuni seitsmeks aastaks, kui on täidetud käesoleva seaduse §-s 32 nimetatud tingimused ja § 40 lõike 4 alusel kehtestatud kõrvaltingimused ning taotleja osutus valikmenetluses parimaks pakkujaks.

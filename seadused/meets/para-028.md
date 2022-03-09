@@ -6,11 +6,13 @@
 
 (3) Tele- ja raadioreklaam ning otsepakkumine peavad olema kergelt äratuntavad ja eristatavad saadetest ning saate muust osast visuaalse või helilise tähise või paigutuse abil, arvestades reklaamitehnikast tulenevate võimaluste kasutamist.
 
-(4) Televisiooniteenuse osutaja edastab telereklaami ja otsepakkumist lõikude plokkidena kahjustamata saadete terviklikkust, võttes arvesse saate loomulikke pause, kestust ja vormi ning õiguste valdajate õigusi. Erandjuhul on lubatud üksikud reklaami- ja otsepakkumise lõigud, välja arvatud spordiülekannetes.
+(4) Televisiooniteenuse osutaja edastab telereklaami ja otsepakkumist lõikude plokkidena kahjustamata saadete terviklikkust, võttes arvesse saate loomulikke pause, kestust ja vormi ning õiguste valdajate õigusi. Üksikud reklaami- ja otsepakkumise lõigud on lubatud spordiülekannetes või juhul, kui neid edastatakse käesoleva paragrahvi lõigetes 5–7 sätestatud tingimustel.
 
 (5) Uudistesaateid, kino- ja telefilme, välja arvatud telesarju ja dokumentaalfilme, võib telereklaamiks või otsepakkumiseks katkestada üks kord iga vähemalt 30-minutilise programmiaja kohta.
 
-(6) Lastesaadet võib tele- ja raadioreklaamiks või otsepakkumiseks katkestada üks kord iga vähemalt 30-minutilise programmiaja kohta juhul, kui saade kestab kauem kui 30 minutit.
+(6) Lastesaadet võib tele- ja raadioreklaamiks katkestada üks kord iga vähemalt 30-minutilise programmiaja kohta juhul, kui saade kestab kauem kui 30 minutit.
+
+(6¹) Otsepakkumine lastesaates on keelatud.
 
 (7) Usutalitust sisaldava saate ajal ei tohi edastada tele- ja raadioreklaami ega otsepakkumist.
 
