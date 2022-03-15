@@ -8,7 +8,7 @@
 
 - 3) finantssanktsiooni rikkumise riski kindlakstegemise ja selle tuvastamise korral toimimise kohta;
 
-- 4) käesoleva seaduse § 21 lõikes 2 sätestatud lisateabe kogumise kohta;
+- 4) käesoleva seaduse alusel kohaldatavate hoolsusmeetmete kohta;
 
 - 5) käesoleva seaduse § 21 lõigetes 1 ja 4 sätestatud teatamiskohustuse täitmise kohta;
 
@@ -17,3 +17,5 @@
 (2) Protseduurireeglite täitmise kontrollimiseks kehtestab erikohustustega isik sisekontrollieeskirja, mis kirjeldab muu hulgas sisekontrolli sagedust, protseduuri ning tulemuste säilitamise korda.
 
 (3) Erikohustustega isik korraldab protseduurireeglite ja sisekontrollieeskirja täitmise ning rakendamise erikohustustega isiku töötajate poolt.
+
+(4) Valdkonna eest vastutav minister võib määrusega kehtestada täpsemad nõuded krediidi- ja finantseerimisasutuste protseduurireeglite, sisekontrollieeskirja ja nende rakendamise kohta.

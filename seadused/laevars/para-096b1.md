@@ -12,6 +12,8 @@
 
 - 4) laevapereta prahitud laeva omanikku või prahtijat on karistatud teo eest, mis on Eesti karistusseadustiku kohaselt esimese astme kuritegu;
 
+- 4¹) laevapereta prahitud laeva omanik või prahtija on finantssanktsiooni subjekt rahvusvahelise sanktsiooni seaduse tähenduses või kui laeva registreering esimeses või teises laevapereta prahitud laevade registris rikub muul viisil rahvusvahelist sanktsiooni;
+
 - 5) laev on registreeritud esimeses või teises laevapereta prahitud laevade registris võltsitud või valeandmeid sisaldava dokumendi alusel;
 
 - 6) registrisse kantud omanik ei ole registripidajale tähtajaks esitanud käesoleva seaduse § 95 lõikes 3 nimetatud tõendeid;

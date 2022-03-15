@@ -12,6 +12,12 @@
 
 - 5) laevakinnistusraamat;
 
+- 5¹) esimene laevapereta prahitud laevade register;
+
+- 5²) teine laevapereta prahitud laevade register;
+
+- 5³) tegelike kasusaajate andmekogu;
+
 - 6) mittetulundusühingute ja sihtasutuste register;
 
 - 7) patendiregister;

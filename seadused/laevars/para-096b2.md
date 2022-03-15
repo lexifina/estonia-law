@@ -6,7 +6,7 @@
 
 (3) Kui avalduse esitaja ei tasu laeva teise laevapereta prahitud laevade registrisse registreerimise eest registritasu, jätab registripidaja avalduse läbi vaatamata.
 
-(4) Kui laev ei läbi käesoleva seaduse § 92¹ alusel tehtud lisaülevaatust, jätab registripidaja laeva registreerimise avalduse rahuldamata.
+(4) Kui laev ei läbi käesoleva seaduse § 92¹ alusel tehtud lisaülevaatust või esineb rahvusvahelise sanktsiooni seaduse § 25 lõikes 2 sätestatud alus, jätab registripidaja laeva registreerimise avalduse rahuldamata.
 
 (5) Kui esineb mõni käesoleva seaduse § 96¹ lõike 2 punktides 2–4 sätestatud alustest, võib registripidaja jätta laeva registreerimise avalduse rahuldamata.
 

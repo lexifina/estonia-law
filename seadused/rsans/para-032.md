@@ -1,6 +1,6 @@
-# § 32. Rahapesu Andmebüroo või Finantsinspektsiooni ettekirjutus
+# § 32. Rahapesu Andmebüroo ettekirjutus
 
-(1) Rahapesu Andmebüroo või Finantsinspektsioon võib teha ettekirjutuse käesoleva seaduse § 20 lõikes 2 ettenähtud vastutava juhatuse liikme ja § 20 lõikes 3 ettenähtud vastutava isiku määramiseks ning käesoleva seaduse §-s 23 sätestatud nõuetele vastavate protseduurireeglite ja sisekontrolli eeskirja kehtestamiseks.
+(1) Rahapesu Andmebüroo võib teha ettekirjutuse käesoleva seaduse § 20 lõikes 2 ettenähtud vastutava juhatuse liikme ja § 20 lõikes 3 ettenähtud vastutava isiku määramiseks ning käesoleva seaduse §-s 23 sätestatud nõuetele vastavate protseduurireeglite ja sisekontrolli eeskirja kehtestamiseks.
 
 (2) Finantssanktsiooni rikkumise kahtluse korral võib Rahapesu Andmebüroo rikkumise kahtlusega tehingu või toimingu ettekirjutusega peatada või kohustada võtma finantssanktsiooni kohaldamiseks vajalikke meetmeid.
 
@@ -8,7 +8,7 @@
 
 (4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud ettekirjutuse võib kehtestada maksimaalselt kuni selle aluseks oleva rahvusvahelise sanktsiooni kehtivusaja lõppemiseni.
 
-(5) Rahapesu Andmebüroo või Finantsinspektsioon teeb ettekirjutuse puudutatud isikule teatavaks kahe tööpäeva jooksul, teavitades teda ettekirjutuse:
+(5) Rahapesu Andmebüroo teeb ettekirjutuse puudutatud isikule teatavaks kahe tööpäeva jooksul, teavitades teda ettekirjutuse:
 
 - 1) õiguslikust alusest;
 
