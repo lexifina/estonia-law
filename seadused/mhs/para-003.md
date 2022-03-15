@@ -4,6 +4,6 @@
 
 (2) Hindamise eesmärgiks on maa hariliku väärtuse leidmine.
 
-(3) Hindamisel kasutatakse turuväärtuse (tehingute võrdlemise), puhastulu ja kulumeetodit ning nende meetodite kombinatsioone.
+(3) Hindamisel kasutatakse võrdlus-, tulu- ja kulumeetodit ning nende meetodite kombinatsioone.
 
 (4) Maa hindamine jaguneb korraliseks, erakorraliseks ja õigusvastaselt võõrandatud maa hindamiseks.
