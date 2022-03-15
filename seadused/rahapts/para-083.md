@@ -1,6 +1,6 @@
-# § 83. Anonüümse konto või hoiuraamatu või -laeka avamine
+# § 83. Anonüümse konto või hoiuraamatu või -laeka või virtuaalvääringu rahakoti avamine
 
-(1) Käesolevas seaduses sätestatud anonüümse konto või hoiuraamatu või -laeka avamise otsuse tegemise või sellekohase lepingu sõlmimise eest, kui kohustatud isik oli krediidi- või finantseerimisasutus, –
+(1) Käesolevas seaduses sätestatud anonüümse konto või hoiuraamatu või -laeka või virtuaalvääringu rahakoti avamise otsuse tegemise või sellekohase lepingu sõlmimise eest, kui kohustatud isik oli krediidi- või finantseerimisasutus või virtuaalvääringu teenuse pakkuja, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

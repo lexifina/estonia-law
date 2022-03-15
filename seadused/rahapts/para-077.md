@@ -8,7 +8,7 @@
 
 (1¹) [Kehtetu]
 
-(1²) Käesoleva seaduse § 9 lõikes 4¹ nimetatud juhul ja kui kontserni emaettevõtja pole kantud Eesti äriregistrisse, esitab äriühing ühes tegeliku kasusaaja andmetega ka kontserni emaettevõtja nime, registrikoodi ja riigi nime, kus kontserni emaettevõtja on registreeritud.
+(1²) [Kehtetu]
 
 (2) Lähtudes käesoleva seaduse § 9 lõikest 7, esitab mittetulundusühing äriregistri infosüsteemi kaudu tegelike kasusaajate andmekogusse oma tegeliku kasusaaja kohta järgmised andmed:
 
@@ -30,7 +30,7 @@
 
 (3³) Usaldushaldur esitab äriregistri infosüsteemi kaudu tegelike kasusaajate andmekogusse kõigi käesoleva seaduse § 9 lõike 6 punktides 1–5 nimetatud isikute kohta nime, isiku- või registrikoodi ja isiku- või registrikoodi riigi, isikukoodi puudumise korral sünniaja ja -koha ning elukohariigi.
 
-(3⁴) Usaldushaldur esitab äriregistri infosüsteemi kaudu tegelike kasusaajate andmekogusse ka usaldushalduse täieliku nime, selle loomise kuupäeva ja riigi nime, mille õiguse alusel on usaldushaldus loodud.
+(3⁴) Usaldushaldur esitab äriregistri infosüsteemi kaudu tegelike kasusaajate andmekogusse ka usaldushalduse täieliku nime, selle loomise kuupäeva, selle riigi nime, mille õiguse alusel on usaldushaldus loodud, oma aadressi, telefoninumbri ja elektronposti aadressi.
 
 (4) Äriühing, mittetulundusühing või sihtasutus peab tegeliku kasusaaja andmed esitama koos äriregistrisse kandmise avaldusega.
 

@@ -6,4 +6,4 @@
 
 (3) Rahapesu Andmebüroo kulud kaetakse riigieelarvest. Rahapesu Andmebürool on oma eelarve, mille kinnitab ja mida muudab rahandusminister Rahapesu Andmebüroo juhi ettepanekul seaduses sätestatud korras. Rahapesu Andmebüroo eelarvest kinnipidamist kontrollib rahandusminister.
 
-(4) Rahapesu Andmebüroo teenistuskohtade koosseis ja isikkoosseis on asutusesiseseks kasutamiseks mõeldud teave avaliku teabe seaduse tähenduses.
+(4) Rahapesu Andmebüroo teenistus- ja töökohtade koosseis ning isikkoosseis on asutusesiseseks kasutamiseks mõeldud teave avaliku teabe seaduse tähenduses.

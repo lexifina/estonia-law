@@ -5,3 +5,5 @@
 (2) Tegelike kasusaajate andmekogu vastutav töötleja on Rahandusministeerium. Volitatud töötlejad on Registrite ja Infosüsteemide Keskus ning Tartu Maakohtu registriosakond (edaspidi registriosakond).
 
 (3) Tegelike kasusaajate andmekogus säilitatakse käesoleva seaduse § 77 kohaselt esitatud andmeid ja § 77² kohaselt tehtud märgete infot.
+
+(4) Tegelike kasusaajate andmekogu andmetel on informatiivne tähendus.

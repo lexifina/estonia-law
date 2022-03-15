@@ -6,7 +6,9 @@
 
 - 2) isikukood, selle puudumise korral sünniaeg ning elu- või asukoht;
 
-- 3) teave esindusõiguse ja selle ulatuse tuvastamise ja kontrollimise kohta, ning kui esindusõigus ei tulene seadusest, siis esindusõiguse aluseks oleva dokumendi nimetus, väljaandmise kuupäev ja väljaandja nimi või nimetus.
+- 3) teave esindusõiguse ja selle ulatuse tuvastamise ja kontrollimise kohta, ning kui esindusõigus ei tulene seadusest, siis esindusõiguse aluseks oleva dokumendi nimetus, väljaandmise kuupäev ja väljaandja nimi või nimetus;
+
+- 4) sidevahendite andmed.
 
 (2) Kohustatud isik veendub käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud andmete õigsuses, kasutades selleks usaldusväärsest ja sõltumatust allikast pärit teavet.
 

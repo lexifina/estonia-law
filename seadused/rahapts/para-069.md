@@ -6,6 +6,6 @@
 
 (3) Teenistuslikku järelevalvet Rahapesu Andmebüroo tegevuse seaduslikkuse üle teeb valdkonna eest vastutav minister.
 
-(4) Teenistuslikku järelevalvet ei tehta Rahapesu Andmebüroole käesolevas seaduses ning rahvusvahelise sanktsiooni seaduses pandud ülesannete täitmise ja nimetatud õigusaktides sätestatud õiguste teostamise ning nende õiguste teostamisega seonduva Rahapesu Andmebüroo sisemiste korralduste, juhiste ja aktide koostamise ning kinnitamise, samuti Rahapesu Andmebüroo ametnike teenistussuhetega seotud otsuste osas.
+(4) Teenistuslikku järelevalvet ei tehta Rahapesu Andmebüroole käesolevas seaduses ning rahvusvahelise sanktsiooni seaduses pandud ülesannete täitmise ja nimetatud õigusaktides sätestatud õiguste teostamise ning nende õiguste teostamisega seonduva Rahapesu Andmebüroo sisemiste korralduste, juhiste ja aktide koostamise ning kinnitamise, samuti Rahapesu Andmebüroo ametnike teenistussuhetega ja töötajate töösuhetega seotud otsuste osas.
 
 (5) [Kehtetu]

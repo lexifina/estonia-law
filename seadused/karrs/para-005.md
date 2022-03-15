@@ -12,6 +12,8 @@
 
 - 3¹) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku päästeteenistusse päästeametniku ametikohale, mille ametiülesannete hulka kuulub töö andmekoguga, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, või demineerimistöö tegemine või kus isikul on juurdepääs päästeteenistujate eriliiki isikuandmetele, võtmise otsustamisel;
 
+- 3²) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku Rahapesu Andmebüroo ametikohale nimetamisel või temaga töölepingu sõlmimisel;
+
 - 4) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku prokuröriteenistusse võtmise otsustamisel ning prokuröriteenistuses oleva isiku seaduse nõuetele vastavuse kontrollimisel;
 
 - 5) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku võtmisel vanglateenistusse või vanglasse tööle, samuti vanglaametniku erialale õppima asuva isiku ning vanglateenistuses oleva, vanglas töötava või vanglaametniku erialal õppiva isiku seaduse nõuetele vastavuse kontrollimisel;
