@@ -12,6 +12,6 @@
 
 - 3) see ohustaks tõe väljaselgitamist kriminaalmenetluses.
 
-(4) Rahapesu Andmebüroo haldusaktile kirjutab alla Rahapesu Andmebüroo juht, juhi asetäitja või juhi volitatud ametnik. Kui alla kirjutab volitatud ametnik, märgitakse allkirja juurde allkirjastamisõigust andva dokumendi number ja väljaandmise kuupäev ning koht, kus on võimalik nimetatud dokumendiga tutvuda.
+(4) Rahapesu Andmebüroo haldusaktile kirjutab alla Rahapesu Andmebüroo juht, juhi asetäitja või juhi volitatud ametnik või töötaja. Kui alla kirjutab volitatud ametnik või töötaja, märgitakse allkirja juurde allkirjastamisõigust andva dokumendi number ja väljaandmise kuupäev ning koht, kus on võimalik nimetatud dokumendiga tutvuda.
 
 (5) Kaebus Rahapesu Andmebüroo haldusakti või toimingu peale esitatakse halduskohtule. Rahapesu Andmebüroo esitab käesoleva paragrahvi lõikes 2 nimetatud ettekirjutuse vaidlustamisel halduskohtule ettekirjutuse tegemist põhistavaid faktilisi asjaolusid kajastava eraldi dokumendi, kehtestades sellele asjakohased piirangud.
