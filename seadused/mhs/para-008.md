@@ -8,4 +8,4 @@
 
 (4) Erakorraline hindamine toimub tellija kulul.
 
-(5) Maakorralduse läbiviimisel kasutatakse alusena harilikku väärtust või suhtelist väärtust, kusjuures viimasel juhul kasutatakse võrdluse elementidena maa kvaliteeti ja asukohta. Muude maa väärtust oluliselt mõjutavate tegurite olemasolul võetakse need arvesse. Maakorralduse läbiviimisel maareformi käigus kasutatakse alusena maa maksustamishinda.
+(5) [Kehtetu]
