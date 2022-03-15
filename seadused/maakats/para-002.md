@@ -6,7 +6,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 2) maaregister – katastriüksuste kohta registreeritavate ja peetavate andmete kogu;
 
-- 3) katastri kaardid (edaspidi kaardid) – katastri koosseisu kuuluvad kaardid registrisse kantava informatsiooni (piiride, kitsendusi põhjustavate objektide paiknemise, maa kvaliteedi andmete jne) graafiliseks esitamiseks. Kaartideks on katastrikaart (§ 11), kitsenduste kaart (§ 12), katastri kõlvikukaart (§ 13¹) ning maa kvaliteedi ja hindamise kaart (§ 14);
+- 3) katastri kaardid (edaspidi kaardid) – katastri koosseisu kuuluvad kaardid registrisse kantava informatsiooni (piiride, kitsendusi põhjustavate objektide paiknemise, maa kvaliteedi andmete jne) graafiliseks esitamiseks. Kaartideks on katastrikaart (§ 11), kitsenduste kaart (§ 12), katastri kõlvikukaart (§ 13¹), maa väärtuse kaart (§ 13²) ning maa kvaliteedi ja hindamise kaart (§ 14);
 
 - 3¹) maamõõtja – isik, kellel on õigus teostada katastrimõõdistamist;
 
