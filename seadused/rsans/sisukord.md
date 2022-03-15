@@ -4,7 +4,7 @@
 
 2. peatükk Rahvusvahelise sanktsiooni riigisisene rakendamine
 
-3. peatükk Finantssanktsiooni rakendamise erisused
+3. peatükk Finantssanktsiooni rakendamise ja kohaldamise erisused
 
 4. peatükk Vabariigi Valitsuse sanktsioon
 
