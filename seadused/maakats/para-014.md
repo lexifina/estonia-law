@@ -1,7 +1,9 @@
 # § 14. Maa kvaliteedi ja hindamise kaart
 
-(1) Maa kvaliteedi ja hindamise kaardile kantakse vabariigi maismaad iseloomustavad maa kvaliteedi või väärtuse näitajad, mis on aluseks maa maksustamishinna määramisel.
+(1) Maa kvaliteedi kaardile kantakse maismaa mulla viljakust kajastavad andmed.
 
-(2) Maa kvaliteedi ja hindamise kaardil piiritletakse ja iseloomustatakse maa-alad, kus maa kasutamine ja majanduslik tegevus on reguleeritud seadusjärgse kitsenduse või planeeringuga, kui sellest sõltub maksustamishind.
+(1¹) Maa hindamise kaart kajastab 2001. aasta maa korralise hindamise tulemusi.
+
+(2) [Kehtetu]
 
 (3) Maa kvaliteedi ja hindamise kaart koostatakse Vabariigi Valitsuse poolt kehtestatud korras.

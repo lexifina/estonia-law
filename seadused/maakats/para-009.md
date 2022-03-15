@@ -32,7 +32,7 @@
 
 - 13) [Kehtetu]
 
-- 14) maksustamishind;
+- 14) maa maksustamishind;
 
 - 15) [Kehtetu]
 
@@ -40,7 +40,7 @@
 
 - 17) katastripidaja märge.
 
-(2¹) Maa korralise ja erakorralise hindamise läbiviimiseks ning maa väärtust kajastavate andmete töötlemiseks moodustatakse tehingute andmebaas.
+(2¹) Maa korralise ja erakorralise hindamise alusandmete kogumiseks ning maa väärtust kajastavate andmete töötlemiseks moodustatakse tehingute andmebaas.
 
 (2²) Tehingute andmebaas sisaldab kinnisasjade ja ehitiste kui vallasasjade või nende osade võõrandamise tehingute kohta järgmisi andmeid:
 
@@ -80,4 +80,4 @@
 
 (4¹) Tehingute andmebaasi kande tegemine, sealhulgas muutmine ja kustutamine toimub tehingu õiendi või muude õigusaktides sätestatud dokumentide alusel.
 
-(5) Maaregistri juurde kuuluvad katastrikaart, kitsenduste kaart, katastri kõlvikukaart ning maa kvaliteedi ja hindamise kaart.
+(5) Maaregistri juurde kuuluvad katastrikaart, kitsenduste kaart, katastri kõlvikukaart, maa väärtuse kaart ning maa kvaliteedi ja hindamise kaart.
