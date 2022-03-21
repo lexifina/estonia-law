@@ -110,7 +110,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 45) Kultuuriministeeriumile või valdkonna eest vastutava ministri volitatud eraõiguslikule juriidilisele isikule spordiseaduse § 9¹ lõike 7 alusel ettenähtud ulatuses treeneri tööjõukulu määramise nõuetekohasuse kontrollimiseks, spordiseaduse § 6¹ lõike 6 punktis 2 nimetatud isikute tööhõive andmete vastavuse kontrollimiseks ning sportlasega sõlmitud lepingu kohta spordiseaduse §-s 10¹ sätestatud sportlasestipendiumi ja §-s 10⁵ sätestatud sportlasetoetuse maksmise eelduste kontrollimiseks;
 
-- 46) riigieelarve seaduse § 53¹ alusel kehtestatud riigisiseste toetusprogrammide elluviimisega seotud isikutele, perioodi 2007–2013 struktuuritoetuse seaduse §-s 1 ja perioodi 2014–2020 struktuuritoetuse seaduse §-s 1 nimetatud fondide korraldusasutusele ning fondispetsiifiliste reeglite alusel toetuse andmisega tegelevatele isikutele ulatuses, mis on vajalik toetuse saamise nõuetekohasuse, sihipärase kasutamise ja kulude abikõlblikkuse kontrollimiseks;
+- 46) riigieelarve seaduse § 53¹ alusel kehtestatud riigisiseste toetusprogrammide ja välissuhtlemisseaduse § 8 lõike 4 alusel kehtestatud toetusmeetmete elluviimisega seotud isikutele ning perioodi 2014–2020 struktuuritoetuse seaduse §-s 1 ja perioodi 2021–2027 Euroopa Liidu ühtekuuluvus- ja siseturvalisuspoliitika fondide rakendamise seaduse §-s 1 nimetatud fondide korraldusasutusele ning toetuse andmisega tegelevatele isikutele ulatuses, mis on vajalik toetuse saamise nõuetekohasuse, sihipärase kasutamise ja kulude abikõlblikkuse kontrollimiseks;
 
 - 47) vanglateenistuse ametnikule karistusseadustikus sätestatud ülesannete täitmiseks ning kinnipeetava ja kriminaalhooldusaluse kriminogeensete riskide hindamiseks;
 
@@ -124,11 +124,11 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 52) Rahvusarhiivile arhiiviseaduses sätestatud ülesannete täitmiseks;
 
-- 53) Kaitseressursside Ametile kaitseväeteenistuse seaduses sätestatud kutsealuse ja asendusteenistuja kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve korraldamiseks ning riigikaitseliste sundkoormiste seaduse alusel riigikaitselise sundkoormise määramiseks ja teatavaks tegemiseks ning riigikaitseseaduses sätestatud riigikaitselise töökohustuse nõuete kontrollimiseks;
+- 53) Kaitseressursside Ametile kaitseväeteenistuse seaduses sätestatud kutsealuse ja asendusteenistuja kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve korraldamiseks ning riigikaitseseaduses sätestatud riigikaitseülesande määramiseks ja täitmise tagamiseks, riigikaitseseaduses sätestatud asja sundkasutusse võtmise ja sundvõõrandamise otsustamiseks, teatavaks tegemiseks ja täitmise tagamiseks ning riigikaitseseaduses sätestatud riigikaitselise töökohustuse nõuete täitmise kontrollimiseks;
 
 - 54) Kaitseväele kaitseväeteenistuse seaduses ja riigikaitseseaduses nimetatud reservis oleva isiku kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve korraldamiseks ning Kaitseväe korralduse seaduses sätestatud kaitseväeluure teostamiseks;
 
-- 55) riigikaitseseaduse § 53 lõikes 1 ja hädaolukorra seaduse § 26 lõikes 1 nimetatud isikule riigikaitselise sundtöökohustuse või eriolukorra töökohustuse määramise otsustamiseks;
+- 55) riigikaitseseaduse § 51¹ lõikes 1 ja hädaolukorra seaduse § 26 lõikes 1 nimetatud isikule või asutusele ühekordse töökohustuse või eriolukorra töökohustuse panemise otsustamiseks;
 
 - 56) Majandus- ja Kommunikatsiooniministeeriumile või tema volitatud asutusele sotsiaalmaksuseaduse § 6² lõikes 3 ning tulumaksuseaduse § 13 lõikes 8 ja § 52¹ lõikes 21 sätestatud ülesannete täitmiseks;
 
