@@ -15,3 +15,7 @@
 - 1) üle antakse vallasasi, mille harilik väärtus on alla 30 000 euro;
 
 - 2) riigivara antakse üle ühe riigivara valitseja valitsemisala piires.
+
+(7) Käesoleva seaduse § 11 lõigetes 3 ja 4 nimetatud riigivara valitsemise üleandmine ja ajutisse kasutusse võtmine otsustatakse hädaolukorra, kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni või demobilisatsiooni ajal riigivara valitseja või volitatud asutuse ja riigivara üleandmist või ajutisse kasutusse võtmist taotleva täidesaatva riigivõimu asutuse omavahelisel kokkuleppel.
+
+(8) Käesoleva seaduse § 11 lõigetes 3 ja 4 nimetatud riigivara valitsemise üleandmise ning ajutiseks kasutuseks võtmise, tagastamise ja kulude hüvitamise korra kehtestab Vabariigi Valitsus määrusega.

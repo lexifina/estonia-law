@@ -8,7 +8,7 @@
 
 (4) Käesolevat seadust ei kohaldata Kaitseväele ja Kaitseliidule ning riigikaitseseaduse alusel Eestis viibiva välisriigi relvajõududele.
 
-(5) Käesolevat seadust ei kohaldata autoveole, mida tehakse riigikaitseliste sundkoormiste seaduse alusel määratud veokohustuse täitmiseks.
+(5) Käesolevat seadust ei kohaldata autoveole, mida tehakse riigikaitseseaduse alusel riigikaitseülesande või töökohustuse täitmiseks.
 
 (6) Käesolevat seadust ei kohaldata välisesinduse auto või autorongiga autoveo korraldamisele.
 
