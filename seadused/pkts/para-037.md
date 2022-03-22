@@ -6,7 +6,7 @@
 
 - 1) pärast abielu sõlmimist kantava perekonnanime;
 
-- 2) eelmise abielu lõppemise korral selle aluse;
+- 2) [Kehtetu]
 
 - 3) [Kehtetu]
 

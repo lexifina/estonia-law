@@ -10,4 +10,4 @@
 
 (3) Koopia valdkonna eest vastutava ministri või tema volitatud isiku haldusaktist edastatakse vaimuliku koguduse asukohajärgsele maakonnakeskuse kohaliku omavalitsuse üksusele ja taotluse esitajale.
 
-(4) Valdkonna eest vastutavalt ministrilt või tema volitatud isikult abielu sõlmimise kinnitamise õiguse saanud vaimulikule väljastab valdkonna eest vastutav minister või tema volitatud isik suure riigivapi kujutisega nimelise pitsati. Valdkonna eest vastutavalt ministrilt või tema volitatud isikult õiguse saanud vaimuliku allkirja ja pitseri näidis edastatakse Välisministeeriumile ja vaimuliku koguduse asukohajärgsele maakonnakeskuse kohaliku omavalitsuse üksusele.
+(4) Valdkonna eest vastutavalt ministrilt või tema volitatud isikult abielu sõlmimise kinnitamise õiguse saanud vaimulikule väljastab valdkonna eest vastutav minister või tema volitatud isik väikese riigivapi kujutisega nimelise pitsati. Valdkonna eest vastutavalt ministrilt või tema volitatud isikult õiguse saanud vaimuliku allkirja ja pitseri näidis edastatakse Välisministeeriumile ja vaimuliku koguduse asukohajärgsele maakonnakeskuse kohaliku omavalitsuse üksusele.

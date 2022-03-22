@@ -1,6 +1,6 @@
-# § 27. Isaduse omaksvõtu ja omaksvõtuks nõusoleku andmise avalduses esitatavad lisaandmed
+# § 27. Pärast lapse sünni registreerimist isaduse omaksvõtu ja omaksvõtuks nõusoleku andmise avalduses esitatavad lisaandmed
 
-Kui isaduse omaksvõtt toimub pärast lapse sünni registreerimist, siis esitatakse isaduse omaksvõtu ja omaksvõtuks nõusoleku andmise avaldus perekonnaseisuasutusele isiklikult kohapeal ning avalduses märgitakse lisaks käesoleva seaduse § 9 lõikes 5 nimetatutele järgmised andmed:
+Kui isadus võetakse omaks pärast lapse sünni registreerimist, märgitakse isaduse omaksvõtu ja omaksvõtuks nõusoleku andmise avalduses lisaks käesoleva seaduse § 9 lõikes 5 nimetatutele järgmised andmed:
 
 - 1) lapse isikunimi, isikukood ja kodakondsus;
 

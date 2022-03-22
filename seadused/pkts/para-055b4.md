@@ -1,7 +1,9 @@
-# § 55⁴. Korduvate perekonnaseisuaktide kehtivuse lõppemine
+# § 55⁴. Perekonnaseisuakti andmete kohta tehtud kannete kehtivuse lõppemine
 
-(1) Kui ilmneb, et enne 1995. aasta 1. jaanuari tehtud abielulahutuse kohtuotsuse alusel on Eestis koostatud kaks abielulahutuse akti, tehakse mõlema akti rahvastikuregistri kandesse märge korduvuse kohta ja sellega lõpeb korduva akti kehtivus.
+(1) Kui rahvastikuregistrisse on kantud enne 1995. aasta 1. jaanuari tehtud abielulahutuse kohtuotsuse alusel andmed kahe abielulahutuse akti kohta, tehakse rahvastikuregistri kannetesse korduvuse märge ja sellega lõpeb ajaliselt hilisema akti kohta tehtud kande kehtivus.
 
-(2) Kui ilmneb, et enne 1995. aasta 1. jaanuari on perekonnasündmuse kohta Eestis koostatud kaks perekonnaseisuakti, mille andmetes ei ole olulist erinevust, tehakse mõlema akti rahvastikuregistri kandesse märge korduvuse kohta ja sellega lõpeb korduva akti kehtivus.
+(2) Kui rahvastikuregistrisse on kantud andmed nii abielulahutuse kui ka ühe abikaasa surma kohta ning abikaasa surmaaeg on abielulahutuse kuupäevast varasem, tehakse abielulahutuse kandesse märge abikaasa surma kohta ja sellega lõpeb abielulahutuse kande kehtivus.
 
-(3) Vajaduse korral muudetakse märke tegemise käigus korduva perekonnaseisuakti andmete alusel esmaselt aktilt rahvastikuregistrisse kantud andmeid.
+(3) Kui rahvastikuregistrisse on kantud andmed sama perekonnasündmuse kohta erinevatelt perekonnaseisudokumentidelt, mille andmetes ei ole olulisi erinevusi, tehakse hiljem koostatud dokumendi alusel tehtud rahvastikuregistri kandesse korduvuse märge ja sellega lõpeb ajaliselt hilisema akti kohta tehtud kande kehtivus.
+
+(4) Vajaduse korral muudetakse märke tegemise käigus kehtivuse kaotava kande alusel kehtima jääva rahvastikuregistri kande andmeid.

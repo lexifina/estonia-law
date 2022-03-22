@@ -4,7 +4,7 @@
 
 (2) Rahvastikuregistrisse kantud elukoha aadressil on õiguslik tähendus rahvastikuregistrisse kantud elukoha aadressi kehtivuse alguse kuupäevast arvates. Elukoha aadressi kehtivuse alguse kuupäev on:
 
-- 1) käesoleva seaduse § 70 lõike 1 punktides 1 ja 6 sätestatud juhtudel elukohateate kohaliku omavalitsuse üksusesse saabumise kuupäev, välja arvatud juhul, kui käesoleva seaduse § 69 lõigete 2, 3 ja 5 kohaselt on elukohateates märgitud elukoha aadressi kehtivuse alguse kuupäev;
+- 1) käesoleva seaduse § 70 lõike 1 punktides 1 ja 6 sätestatud juhtudel elukohateate kohaliku omavalitsuse üksusesse või konsulaarseaduses sätestatud korras isiku teate Eesti välisesindusse saabumise kuupäev;
 
 - 2) käesoleva seaduse § 70 lõike 1 punktides 2 ja 3 sätestatud juhtudel kande tegemise kuupäev;
 

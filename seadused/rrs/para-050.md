@@ -1,6 +1,6 @@
 # § 50. Rahvastikuregistri andmetele juurdepääsu otsustamine
 
-(1) Juurdepääsu võimaldamine otsustatakse haldusaktiga, milles sätestatakse järgmised tingimused:
+(1) Juurdepääsu võimaldamine otsustatakse haldusaktiga, milles sätestatakse käesoleva seaduse §-s 48 sätestatud juurdepääsu viisist ja väljastatavatest andmetest olenevalt järgmised tingimused:
 
 - 1) saadud andmete kasutamise eesmärk, kaasa arvatud andmete teise andmekogusse kandmise ja kolmandatele isikutele edastamise õigus;
 
@@ -21,6 +21,8 @@
 - 9) juurdepääsu lõpetamise tingimused.
 
 (2) Juurdepääsu rahvastikuregistri andmetele otsustab vastutav töötleja, kui käesolevas seaduses või käesoleva paragrahvi lõikes 1 nimetatud haldusaktis ei ole sätestatud teisiti.
+
+(2¹) Kohaliku omavalitsuse üksuse ametnikule antakse rahvastikuregistri andmetele juurdepääs käesoleva seaduse § 40 lõike 3 punkti 4 või 5 alusel isikukoodi andmiseks ning kohaliku omavalitsuse üksuse läbiviidava käesoleva seaduse 9.–14. peatükis nimetatud haldusmenetluse käigus rahvastikuregistri andmete muutmiseks. Juurdepääs antakse pärast seda, kui vastutav töötleja on kontrollinud, et ametnikul on menetluse läbiviimiseks ja rahvastikuregistri kasutamiseks vajalikud oskused ja teadmised. Mõjuval põhjusel võib juurdepääsu anda oskusi ja teadmisi kontrollimata.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud haldusakt tehakse teatavaks rahvastikuregistri andmetele juurdepääsu menetlemise infosüsteemis.
 

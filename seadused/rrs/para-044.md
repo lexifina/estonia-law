@@ -8,6 +8,6 @@ Rahvastikuregistri andmetele juurdepääsu õigus on käesolevas peatükis säte
 
 - 3) füüsilisel ja juriidilisel isikul õigustatud huvi korral;
 
-- 4) välisriigi asutusel ja isikul, kui see õigus on sätestatud välissuhtlemisseaduse alusel sõlmitud kokkuleppes või tagatakse vastutava töötleja otsuse alusel õigustatud huvi korral;
+- 4) välisriigi asutusel ja isikul, kui see õigus on sätestatud välissuhtlemisseaduse alusel sõlmitud kokkuleppes või tagatakse vastutava töötleja otsuse alusel õigustatud huvi korral.
 
-- 5) andmesaajal isiku otsest või kaudset tuvastamist mittevõimaldaval kujul.
+- 5) [Kehtetu]

@@ -14,4 +14,6 @@
 
 - 2) andmetele juurdepääsu võimaldamisega võib tekitada kahju isikule, kelle andmetele juurdepääsu taotletakse, või
 
-- 3) juurdepääsu soovitakse käesoleva seaduse § 21 lõike 1 punktides 7 ja 8 sätestatud andmetele uuringute või reklaami eesmärgil.
+- 3) juurdepääsu soovitakse käesoleva seaduse § 21 lõike 1 punktides 7 ja 8 sätestatud andmetele reklaami eesmärgil;
+
+- 4) juurdepääsu soovitakse käesoleva seaduse § 21 lõike 1 punktides 7 ja 8 sätestatud andmetele uuringute eesmärgil ja õigustatud huvi aluseks ei ole teenuse osutamine avaliku ülesande täitjale.
