@@ -1,6 +1,6 @@
 # § 3. Perekonnaseisuasutus
 
-(1) Perekonnaseisuasutus registreerib sünde ja surmi, kinnitab abielude sõlmimist ja lahutamist ning teeb rahvastikuregistrisse sellest tulenevaid perekonna- ja nimeõiguslikke muudatusi kajastavaid kandeid, muudab ja parandab rahvastikuregistrisse kantud andmeid ning väljastab perekonnaseisuandmetest rahvastikuregistri väljavõtteid (edaspidi perekonnaseisutoimingud).
+(1) Perekonnaseisuasutus registreerib sünde ja surmi, kinnitab abielude sõlmimist ja lahutamist ning teeb rahvastikuregistrisse perekonna- ja nimeõiguslikke muudatusi kajastavaid kandeid, muudab ja parandab rahvastikuregistrisse kantud andmeid ning väljastab perekonnaseisuandmetest rahvastikuregistri väljavõtteid (edaspidi perekonnaseisutoimingud).
 
 (2) Perekonnaseisuasutused on:
 
@@ -54,7 +54,7 @@
 
 (5) Eesti välisesindus teeb kandeid välisriigi perekonnaseisudokumentide alusel ja annab väljavõtteid perekonnaseisuandmetest.
 
-(6) Siseministeerium juhendab perekonnaseisuasutusi perekonnaseisutoimingute tegemise küsimustes, muudab ja parandab perekonnaseisuandmeid, annab väljavõtteid ja ärakirju perekonnaseisudokumentidest, teeb andmehõivekandeid perekonnaseisudokumentide ja kohtulahendite alusel ning nimeõiguslikke muudatusi kajastavaid kandeid, säilitab Siseministeeriumile üleantud perekonnaseisudokumente, teeb surmakandeid käesoleva seaduse § 36¹ kohaselt ja seaduses sätestatud juhtudel muid perekonnaseisutoiminguid. Siseministeerium korraldab perekonnaseisuametnike koolitust ja eksamit ning lahendab perekonnaseisutoimingute tegemise kohta esitatud vaideid.
+(6) Siseministeerium juhendab perekonnaseisuasutusi perekonnaseisutoimingute tegemise küsimustes, muudab ja parandab perekonnaseisuandmeid, annab perekonnaseisudokumentidest väljavõtteid ja ärakirju, teeb perekonnaseisudokumentide ja kohtulahendite alusel andmehõivekandeid ning nimeõiguslikke muudatusi kajastavaid kandeid, säilitab Siseministeeriumile üleantud perekonnaseisudokumente, teeb perekonnaseisukandeid käesoleva seaduse § 36¹ ja § 7 lõike 4¹ kohaselt ning seaduses sätestatud juhtudel muid perekonnaseisutoiminguid. Siseministeerium korraldab perekonnaseisuametnike koolitust ja eksamit ning lahendab perekonnaseisutoimingute tegemise kohta esitatud vaideid.
 
 (7) Kiriku, koguduse või koguduste liidu vaimulik täidab abielu sõlmimisega seonduvaid perekonnaseisuasutuse ülesandeid, kui valdkonna eest vastutav minister on talle käesoleva seaduse § 17 kohaselt vastava õiguse andnud.
 

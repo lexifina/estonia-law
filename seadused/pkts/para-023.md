@@ -12,4 +12,4 @@
 
 (6) Avalduse esitamise korral käesoleva paragrahvi lõikes 3 sätestatud viisil täidetakse käesoleva paragrahvi lõikes 5, § 26 lõikes 3 ja § 29 lõikes 2 sätestatud perekonnaseisuametniku selgitamiskohustus turvalise veebikeskkonna vahendusel kirjalikult. Avalduse esitaja on kohustatud kirjalikult kinnitama, et on aru saanud talle esitatud selgitustest.
 
-(7) Käesoleva paragrahvi lõikes 6 nimetatud avalduse esitaja kinnitatavad selgituste tekstid kehtestab valdkonna eest vastutav minister määrusega.
+(7) [Kehtetu]

@@ -20,4 +20,4 @@
 
 (2) Kui rahvastikuregistris puuduvad isiku elukoha andmed, loetakse viibimiskoha andmed seaduses sätestatud juhtudel elukoha andmeteks.
 
-(3) Isiku viibimiskoha aadressina rahvastikuregistrisse kantud aadressi ei saa samal ajal kanda rahvastikuregistrisse isiku elukoha andmete, kontaktandmete ega lisa-aadressina.
+(3) Isiku viibimiskoha aadressina rahvastikuregistrisse kantud aadressi ei saa samal ajal kanda rahvastikuregistrisse isiku elukoha andmete ega lisa-aadressina.

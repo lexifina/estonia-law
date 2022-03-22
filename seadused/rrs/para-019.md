@@ -1,7 +1,7 @@
 # § 19. Rahvastikuregistri kasutamise peatamine
 
-(1) Kui rahvastikuregistri kasutamine ohustab või võib ohustada riigi julgeolekut sõjaseisukorras, erakorralises seisukorras, eriolukorras või hädaolukorras, võib Vabariigi Valitsuse korraldusega või vastutava töötleja otsusega osaliselt või täielikult rahvastikuregistri kasutamise peatada.
+(1) Hädaolukorra, eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal võib rahvastikuregistri, selle toimimise või rahvastikuregistri andmete turvalisusele tekkinud ohu tõttu Vabariigi Valitsuse korraldusega või vastutava töötleja otsusega rahvastikuregistri kasutamise osaliselt või täielikult peatada.
 
 (2) Vastutav töötleja on kohustatud võtma käesoleva paragrahvi lõikes 1 sätestatud juhul kasutusele abinõud rahvastikuregistri andmete säilitamiseks ja kaitsmiseks või hävitamiseks.
 
-(3) Vabariigi Valitsus kehtestab määrusega rahvastikuregistri andmete säilitamise, kaitsmise, kasutamise peatamise ja hävitamise korra hädaolukorras.
+(3) [Kehtetu]

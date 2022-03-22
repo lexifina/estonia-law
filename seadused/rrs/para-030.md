@@ -6,6 +6,6 @@
 
 (3) Käesoleva seaduse § 29 lõikes 2 nimetatud välisriigis väljaantud dokument edastatakse volitatud töötlejale kolme tööpäeva jooksul dokumendi kasutamisest arvates.
 
-(4) Kohaliku omavalitsuse üksuse määrus valimisjaoskondade moodustamise kohta antakse käesoleva seaduse § 50 lõikes 1 nimetatud haldusaktis kokkulepitud viisil üle hiljemalt 50. päeval enne valimispäeva või rahvahääletuse päeva.
+(4) [Kehtetu]
 
 (5) Põhjendatud vajaduse korral võib andmeandja kokkuleppel vastutava töötlejaga anda andmed ka muul tähtajal.

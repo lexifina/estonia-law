@@ -6,4 +6,4 @@
 
 (3) Kui pärast surma registreerimist on vaja parandada või muuta surmateatise alusel rahvastikuregistrisse kantud andmeid, edastab tervishoiuteenuse osutaja surmateatise andmed uuesti.
 
-(4) Surmakandest väljatrükki ei tehta.
+(4) [Kehtetu]

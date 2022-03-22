@@ -6,9 +6,9 @@
 
 (3) Korduva tõendi väljastab maakonnakeskuse kohaliku omavalitsuse üksus või konsulaarametnik isiku esitatud perekonnasündmuse tõendi väljastamise avalduse alusel.
 
-(4) Tõendeid võib väljastada nii elektrooniliselt kui ka paberil. Tõendil peab olema märge „Kinnitatud väljavõte”.
+(4) Tõend väljastatakse kas elektrooniliselt või paberil. Tõendil peab olema märge „Kinnitatud väljavõte”.
 
-(5) Elektrooniline tõend kinnitatakse digitaaltempli või perekonnaseisuametniku digitaalallkirjaga. Paberil väljastatud tõendi kinnitab perekonnaseisuametnik allkirjaga ja perekonnaseisuasutuse pitseriga.
+(5) Elektrooniline tõend kinnitatakse digitaaltempli või perekonnaseisuametniku digitaalallkirjaga. Paberil väljastatud tõendi kinnitab perekonnaseisuametnik allkirjaga ja väikese riigivapi pitseriga.
 
 (6) Esmane tõend vormistatakse eesti keeles. Võõrkeelne tõend väljastatakse korduva tõendina.
 
