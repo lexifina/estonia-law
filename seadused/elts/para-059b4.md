@@ -48,7 +48,7 @@
 
 (6) Vähempakkumisel võib osaleda lisaks Eesti juriidilisele isikule ka Euroopa Majanduspiirkonna riigist pärit juriidiline isik, kui tema asukohariigi õigusega lubatakse Eesti juriidilisel isikul osaleda nimetatud riigis samasugusel vähempakkumisel.
 
-(7) Vähempakkumisele ei saa esitada taastuvast energiaallikast toodetavat elektrienergiat, millega panustatakse vähempakkumisele eelnenud kuni 12 kuu jooksul käesoleva paragrahvi lõikes 2 nimetatud korralduses sätestatud taastuvast energiaallikast elektrienergia tootmise eesmärgi saavutamisse, ega sellise tootmisseadmega toodetud elektrienergiat, millega toodetud elektrienergia eest on tootja vähempakkumise väljakuulutamise ajaks saanud käesoleva paragrahvi või käesoleva seaduse § 59, 59⁵ või 59⁶ alusel toetust kokku 12 aasta jooksul.
+(7) Vähempakkumisele ei saa esitada taastuvast energiaallikast toodetavat elektrienergiat, millega panustatakse vähempakkumisele eelnenud kuni 12 kuu jooksul käesoleva paragrahvi lõikes 1 sätestatud eesmärgi saavutamisse, ega sellise tootmisseadmega toodetud elektrienergiat, millega toodetud elektrienergia eest on tootja vähempakkumise väljakuulutamise ajaks saanud käesoleva paragrahvi või käesoleva seaduse § 59, 59⁵ või 59⁶ alusel toetust kokku 12 aasta jooksul.
 
 (8) Kui vähempakkumisel osaletakse tootmisseadmega, mille eest on makstud riigipoolset investeeringutoetust, tuleb tegevustoetuse perioodile vastav proportsionaalne investeeringutoetus käesolevas paragrahvis nimetatud toetuse määrast maha arvestada.
 

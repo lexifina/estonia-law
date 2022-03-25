@@ -2,7 +2,7 @@
 
 (1) Ettevõtjale antakse tegevusluba, kui ta vastab käesoleva seaduse §-s 15 sätestatud nõuetele.
 
-(2) Jaotusvõrgu kaudu võrguteenuse osutamiseks antakse tegevusluba ettevõtjale, kui ta lisaks käesoleva seaduse §-s 15 ja § 18 lõigetes 1–7 sätestatule vastab järgmistele nõuetele:
+(2) Jaotusvõrgu kaudu võrguteenuse osutamiseks antakse tegevusluba ettevõtjale, kui ta lisaks käesoleva seaduse §-s 15 ja § 18 lõigetes 1–1⁴ ja 4–7 sätestatule vastab järgmistele nõuetele:
 
 - 1) ettevõtja organisatsioon on taotletava tegevuse ulatuse ja laadiga kooskõlas;
 

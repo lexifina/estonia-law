@@ -52,6 +52,8 @@
 
 (7) Kodutarbija gaasi müügileping võib sisaldada ka võrguteenuse osutamise lepingu sätteid, mis käsitlevad müüdava gaasi jaotamiseks vajalikku võrguteenuse osutamist.
 
-(8) Müüja peab võimaldama lõpetada gaasi müügilepingu seoses müüja vahetamisega neljateistkümne päeva jooksul alates tarbija taotluse esitamisest tingimusel, et lõpetatavast lepingust tulenevad kohustused on täidetud. Uus müügileping jõustub kalendrikuu vahetusel.
+(8) Müüja peab võimaldama lõpetada tähtajatu gaasi müügilepingu seoses müüja vahetamisega neljateistkümne päeva jooksul alates tarbija taotluse esitamisest tingimusel, et lõpetatavast lepingust tulenevad kohustused on täidetud. Uus müügileping jõustub kalendrikuu vahetusel.
 
 (9) Võrguettevõtja või müüja edastab tarbijale vähemalt 30 päeva enne lepingutingimuste, sealhulgas hindade ja tariifide muutmist sellekohase teate. Teates nimetatakse kavandatav muudatus, selle tegemise alus ja muudatuse jõustumise aeg ning esitatakse teave selle kohta, et tarbijal on õigus leping üles öelda, kui ta muudatusega ei nõustu.
+
+(10) Müüja võib nõuda tähtajalise lepingu ennetähtaegse lõpetamise tasu tingimusel, et tasu on tarbijaga sõlmitud lepingus ette nähtud ja tasust on tarbijat enne lepingu sõlmimist selgelt teavitatud. Ennetähtaegse lõpetamise tasu peab olema põhjendatud.

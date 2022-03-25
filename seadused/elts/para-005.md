@@ -1,3 +1,3 @@
 # § 5. Turuosalised
 
-Turuosalised on elektriettevõtja, tarbija, bilansihaldur ja elektribörsi korraldaja.
+Turuosalised on elektriettevõtja, tarbija, energiakogukond, bilansihaldur ja elektribörsi korraldaja.

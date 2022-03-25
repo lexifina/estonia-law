@@ -44,7 +44,7 @@
 
 (4) Valdkonna eest vastutav minister kehtestab määrusega elektrituru toimimise võrgueeskirja, millega sätestatakse:
 
-- 1) müüja vahetamise nõuded ja kord;
+- 1) müüja ja agregaatori vahetamise nõuded ja kord;
 
 - 2) turuosalistevahelise andmevahetuse nõuded;
 
@@ -54,4 +54,8 @@
 
 - 5) elektrienergia müügi tingimused avatud tarne ahela katkemise korral;
 
-- 6) üldteenuse hinna tasaarvestuse, üldteenusega seotud andmevahetuse ja väiketarbijate teavitamise kord.
+- 6) üldteenuse hinna tasaarvestuse, üldteenusega seotud andmevahetuse ja väiketarbijate teavitamise kord;
+
+- 7) andmed, mida müüja peab edastama usaldusmärgisega ja süsteemihalduri loodud võrdlemisvahendi käitajale;
+
+- 8) võrguettevõtjale kuuluva laadimispunkti, laadimispunktide kogumi ja energiasalvestusüksuse müümise enampakkumise kord.

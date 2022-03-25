@@ -14,4 +14,4 @@
 
 - 5) elektrienergia müügil, kui jaotusvõrguettevõtja osutab turuosalisele ainult käesoleva seaduse § 44 lõike 4¹ kohaselt avatud tarne teenust või § 76¹ kohaselt üldteenust;
 
-- 6) elektrienergia müügil, kui elektrienergia on tarbijale edastatud otseliini kaudu ja toodetud kokku alla 200 kW netovõimsusega tootmisseadmete abil.
+- 6) elektrienergia müügil, kui elektrienergia on tarbijale edastatud otseliini kaudu ja toodetud kokku alla 1 MW netovõimsusega tootmisseadme abil.

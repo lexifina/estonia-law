@@ -4,7 +4,7 @@
 
 - 1) ehitab põhivõrgu ja osutab selle kaudu võrguteenust põhivõrguettevõtja;
 
-- 2) ehitatakse otseliin ning seda kasutatakse vastavuses käesoleva seaduse §-ga 61 ja asjakohase tegevusloaga;
+- 2) ehitatakse otseliin ning seda kasutatakse vastavuses käesoleva seaduse §-ga 61 ja asjakohase tegevusloaga, kui tegevusluba on käesoleva seaduse kohaselt nõutud;
 
 - 3) ehitatakse riigipiiri ületav alalisvooluliin ja seda kasutatakse vastavuses käesoleva seaduse §-ga 61 ja asjakohase tegevusloaga;
 

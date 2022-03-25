@@ -1,6 +1,6 @@
 # § 15. Nõuded tegutsemisvormile ja kapitalile
 
-(1) Elektriettevõtja on Euroopa Majanduspiirkonnas registreeritud juriidiline isik.
+(1) Juriidilisest isikust elektriettevõtja on Euroopa Majanduspiirkonnas registreeritud isik.
 
 (2) Võrguettevõtja ja riigipiiri ületavat alalisvooluliini kasutava liinivaldaja aktsia- või osakapital on vähemalt 127 800 eurot.
 
@@ -8,9 +8,9 @@
 
 (4) Käesoleva paragrahvi lõiget 1 ei kohaldata otseliini kasutavale liinivaldajale.
 
-(5) Käesoleva paragrahvi lõikeid 1 ja 3 ei kohaldata tootjale ja müüjale, kes toodab ja müüb temale kuuluvate kokku kuni 200 kW netovõimsusega tootmisseadmete abil toodetud elektrienergiat.
+(5) Käesoleva paragrahvi lõikeid 1 ja 3 ei kohaldata tootjale ja müüjale, kes toodab ja müüb temale kuuluvate kokku kuni 1 MW netovõimsusega tootmisseadme abil toodetud elektrienergiat.
 
-(5¹) Käesoleva paragrahvi lõikeid 1 ja 3 ei kohaldata elektrienergia müügil tarbija poolt, kui elektrienergia on tarbijale edastatud otseliini kaudu ja toodetud kokku kuni 200 kW netovõimsusega tootmisseadmete abil.
+(5¹) Käesoleva paragrahvi lõikeid 1 ja 3 ei kohaldata elektrienergia müügil tarbija poolt, kui elektrienergia on tarbijale edastatud otseliini kaudu ja toodetud kokku kuni 1 MW netovõimsusega tootmisseadme abil.
 
 (6) Käesoleva paragrahvi lõikeid 1–3 ei kohaldata:
 

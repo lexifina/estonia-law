@@ -14,7 +14,7 @@
 
 (3) Elektrilepingu ülesütlemisest peab tarbijale vähemalt 30 päeva ette teatama. Teates nimetatakse lepingu ülesütlemise alus ning lepingu lõppemise kuupäev.
 
-(4) Füüsilisest isikust tarbijale edastatakse käesoleva paragrahvi lõikes 3 nimetatud teade tähtsaadetisena.
+(4) Füüsilisest isikust tarbijale edastatakse käesoleva paragrahvi lõikes 3 nimetatud teade kirjalikult tarbija antud kontaktaadressil.
 
 (4¹) Müüja võib elektrilepingu üles öelda enne kokkulepitud tähtpäeva või käesoleva paragrahvi lõikes 3 nimetatud etteteatamistähtaja lõppu, kui lepingujärgne tarbimiskoht on võõrandatud ning tarbijal puudub selle kasutamiseks seaduslik alus.
 

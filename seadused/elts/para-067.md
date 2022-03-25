@@ -1,6 +1,6 @@
 # § 67. Mõõtmine
 
-(1) Võrguettevõtja tagab tema võrku siseneva ja sealt väljuva elektrienergia koguse kindlaksmääramise, mõõteandmete kogumise ja nende töötlemise õigusaktis sätestatud tehniliste nõuete kohaste mõõteseadmete abil ning kooskõlas õigusakti ja võrguteenuse osutamise lepinguga (mõõtmine).
+(1) Võrguettevõtja tagab tema võrku siseneva ja sealt väljuva ning salvestatud elektrienergia koguse kindlaksmääramise, mõõteandmete kogumise ja nende töötlemise õigusaktis sätestatud tehniliste nõuete kohaste mõõteseadmete abil ning kooskõlas õigusakti ja võrguteenuse osutamise lepinguga (mõõtmine).
 
 (2) Kui turuosalise bilanssi ei või selgitada käesoleva seaduse § 46 lõike 5 kohaselt kombineeritult mõõtmist koos tüüpkoormusgraafikuga kasutades, kasutatakse mõõtmiseks kauglugemisseadet.
 
