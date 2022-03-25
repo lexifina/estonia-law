@@ -1,6 +1,6 @@
 # § 66. Võrgu arenduskohustus
 
-(1) Võrguettevõtja arendab võrku oma teeninduspiirkonnas viisil, mis tagab võimaluse järjepidevalt osutada õigusakti ja tegevusloa tingimuste kohast võrguteenust võrguga ühendatud tarbijatele, tootjatele, liinivaldajatele ja teistele võrguettevõtjatele, arvestades nende põhjendatud vajadusi, ning ühendada võrguga oma teeninduspiirkonnas asuva turuosalise nõuetekohane elektripaigaldis. Võrku arendades järgib võrguettevõtja varustuskindluse tagamise, tõhususe ning turgude integreerimise vajadust, arvestades neis valdkondades tehtavate uurimuste tulemusi.
+(1) Võrguettevõtja arendab võrku oma teeninduspiirkonnas viisil, mis tagab võimaluse järjepidevalt osutada õigusakti ja tegevusloa tingimuste kohast võrguteenust võrguga ühendatud tarbijatele, energiakogukondadele, tootjatele, liinivaldajatele ja teistele võrguettevõtjatele, arvestades nende põhjendatud vajadusi, ning ühendada võrguga oma teeninduspiirkonnas asuva turuosalise nõuetekohane elektripaigaldis. Võrku arendades järgib võrguettevõtja varustuskindluse tagamise, tõhususe ning turgude integreerimise vajadust, arvestades neis valdkondades tehtavate uurimuste tulemusi.
 
 (2) Jaotusvõrguettevõtja esitab iga aasta 15. aprilliks kirjalikult Konkurentsiametile ja põhivõrguettevõtjale võimalikult täpse hinnangu selle kohta, missugune on tarbimisvõimsuse eeldatav kogunõudlus tema teeninduspiirkonnas aasta kaupa hinnangu esitamisest alates seitsme aasta jooksul. Jaotusvõrguettevõtja nimetab seejuures eeldused, millele tema hinnang tugineb.
 
@@ -13,3 +13,45 @@
 (6) Jaotusvõrguettevõtja ja põhivõrguettevõtja esitavad Konkurentsiameti seisukoha kohta oma kirjaliku arvamuse seisukoha saamisest alates 30 päeva jooksul.
 
 (7) Konkurentsiamet otsustab käesoleva paragrahvi lõikes 6 nimetatud arvamustes toodud põhjendatud seisukohti arvestades, kas ja missuguseid üldabinõusid peab võrguettevõtja oma võrgus tervikuna edaspidi rakendama, et tagada võrguteenuste osutamine vastavuses võrguteenuste kasutajate põhjendatud vajadustega. Vajaduse korral teeb Konkurentsiamet võrguettevõtjale asjakohase ettekirjutuse või muudab tema tegevusloa tingimusi.
+
+(8) Võrgu arendamine ja võrgus paindlikkusteenuste kasutamine peab tuginema läbipaistvale võrgu kümneaastasele arengukavale, mille võrguettevõtja koostab vähemalt iga kahe aasta järel.
+
+(9) Jaotusvõrguettevõtja esitab võrgu arengukavas:
+
+- 1) vajalikud keskmise ja pikaajalise tähtajaga paindlikkusteenused;
+
+- 2) kavandatavad investeeringud järgmiseks viieks kuni kümneks aastaks;
+
+- 3) uue põlvkonna tootmisvõimsuste ja uute koormuste, sealhulgas elektrisõidukite laadimispunkti, võrku ühendamise võimalus;
+
+- 4) muud vahendid, mida jaotusvõrguettevõtja kasutab võrgu laiendamise alternatiivina.
+
+(10) Jaotusvõrguettevõtja konsulteerib võrgu arengukava koostamisel võrguühenduse kasutajate ja põhivõrguettevõtjaga, avaldab oma veebilehel koos võrgu arengukavaga konsultatsiooni tulemused ning esitab võrgu arengukava Konkurentsiametile. Konkurentsiamet võib taotleda võrgu arengukava muutmist.
+
+(11) Võrguühenduse kasutaja on füüsiline või juriidiline isik, kes müüb elektrienergiat põhi- või jaotusvõrku või kellele müüakse põhi- või jaotusvõrgust elektrienergiat.
+
+(12) Põhivõrguettevõtja esitab võrgu arengukavas:
+
+- 1) peamised ülekandetaristu osad, mis tuleb järgmise kümne aasta jooksul ehitada või ajakohastada;
+
+- 2) loetelu investeeringutest, mille kohta on otsus juba tehtud või mis tuleb teha järgmise kolme aasta jooksul;
+
+- 3) investeerimisprojektide ajakava;
+
+- 4) võrgu laiendamise asemel kasutatavad paindlikkusteenused;
+
+- 5) eeldatava tarbimise;
+
+- 6) võimalused teiste riikidega kauplemiseks;
+
+- 7) Euroopa Liidu ja piirkondlike võrkude investeerimiskavad vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) 2019/943 artiklile 48;
+
+- 8) vajalikud tugiteenused.
+
+(13) Põhivõrguettevõtja konsulteerib võrgu arengukava koostamisel sidusrühmadega, avaldab arengukava oma veebilehel ja esitab võrgu arengukava Konkurentsiametile.
+
+(14) Konkurentsiamet konsulteerib võrgu arengukava üle vaadates kõikide võrguühenduse kasutajatega ja võib taotleda võrgu arengukava muutmist. Konkurentsiamet avaldab võrgu kümneaastase arengukava konsultatsiooni tulemused ja vajalikud investeerimisvajadused oma veebilehel ning jälgib arengukava rakendamist.
+
+(15) Põhivõrguettevõtja teeb koostööd piirkondliku koordineerimiskeskusega ja võtab arvesse keskuse antud soovitusi tema ülesannete paremaks täitmiseks.
+
+(16) Põhivõrguettevõtja juhib elektrivooge põhivõrgus, võttes arvesse elektrikaubandust teiste võrku ühendatud ülekande- ja jaotusvõrkudega, mis on omavahel ühendatud.

@@ -16,7 +16,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud loakohustus puudub järgmistel juhtudel:
 
-- 1) elektrienergia tootmisel kuni 200 kW netovõimsusega tootmisseadme abil;
+- 1) elektrienergia tootmisel kuni 1 MW netovõimsusega tootmisseadme abil;
 
 - 2) elektrienergia edastamisel käesoleva seaduse § 15 lõike 6 punkti 1 või 2 kohaselt või suletud jaotusvõrgu kaudu;
 
@@ -28,7 +28,7 @@
 
 - 6) elektrienergia tootmisel käesoleva seaduse § 16 lõike 3 kohaselt;
 
-- 7) elektrienergia edastamisel otseliini kaudu, kui otseliin on ühendatud kuni 500 kW netovõimsusega tootmisseadmega.
+- 7) elektrienergia edastamisel otseliini kaudu, kui otseliin on ühendatud kuni 1 MW netovõimsusega tootmisseadmega.
 
 (3) Tuumaenergiat kasutava tootmisseadme abil võib elektrienergiat toota Riigikogu otsuse alusel.
 

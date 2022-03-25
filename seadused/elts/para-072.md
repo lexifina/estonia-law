@@ -56,7 +56,7 @@
 
 (13) Hinna sisse arvatavate kulude puhul võetakse arvesse põhjendatud investeeringuid ja kulutusi energiasäästu saavutamiseks lõpptarbija juures kuni ühe protsendi ulatuses viimase kolme aasta keskmisest müügitulust, kui on täidetud järgmised tingimused:
 
-- 1) investeeringute ja kulutuste tulemusena saavutatakse energiasääst energiamajanduse korralduse seaduse § 3 punkti 21 kohase lõpptarbija juures;
+- 1) investeeringute ja kulutuste tulemusena saavutatakse energiasääst energiamajanduse korralduse seaduse § 2 punkti 21 kohase lõpptarbija juures;
 
 - 2) saavutatavat energiasäästu on varem hinnatud vastavalt energiamajanduse korralduse seaduse § 18 lõike 1 alusel kehtestatud määrusele;
 

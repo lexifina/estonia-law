@@ -8,7 +8,7 @@
 
 - 3) kavandab ja juhib tootmist süsteemis ning elektrienergia ülekannet põhivõrgus ja tarbimist, arvestades süsteemi tehnilisi võimalusi;
 
-- 3¹) koostab ja pärast Konkurentsiametiga kooskõlastamist avaldab oma veebilehel süsteemi tunnisisese reguleerimise põhimõtted, piiriüleste võimsuste jaotuskava ning ülekoormuse juhtimise põhimõtted, lähtudes Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 714/2009 ning komisjoni määruses (EL) 2015/1222 sätestatud ülekoormuse juhtimise põhimõtetest;
+- 3¹) koostab ja pärast Konkurentsiametiga kooskõlastamist avaldab oma veebilehel süsteemi tunnisisese reguleerimise põhimõtted, piiriüleste võimsuste jaotuskava ning ülekoormuse juhtimise põhimõtted, lähtudes Euroopa Parlamendi ja nõukogu määruses (EL) 2019/943 ning komisjoni määruses (EL) 2015/1222 sätestatud ülekoormuse juhtimise põhimõtetest;
 
 - 4) korraldab koostööd naabersüsteemidega reaalajas, arvestades nende süsteemide tehnilisi võimalusi;
 
@@ -38,6 +38,10 @@
 
 - 16) väljastab elektrienergia importi kavandavale turuosalisele tema nõudel teate arvamusega selle kohta, kas kavandatavat importi võib süsteemi tehnilisi võimalusi arvestades lubada ja kas import ei ohusta varustuskindlust, ning esitab vajaduse korral süsteemi tehnilistest võimalustest lähtudes elektrienergia impordile kohaldatavad nõuded;
 
+- 16¹) osaleb Euroopa ressursside piisavuse hindamisel vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) 2019/943 IV peatükile;
+
+- 16²) koostab riikliku ressursside piisavuse hinnangu vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) 2019/943 artiklile 24;
+
 - 17) täidab muid käesolevast seadusest või käesoleva seaduse § 42 alusel kehtestatud määrustest tulenevaid ülesandeid.
 
 (2) Kui süsteemihaldur annab käesoleva seaduse § 40 lõikes 2 nimetatud korralduse tootjale või bilansihaldurile, kellel ei ole temaga sõlmitud asjaomast tootmisvõimsuse reguleerimislepingut, või vähendab või suurendab tootmist § 40 lõikes 2 nimetatud alustel ja see põhjustab tootjale või bilansihaldurile kulutusi, hüvitab ta pärast seda mõistliku aja jooksul need kulutused, mis on põhjendatud ja tõendatud ning mida ei oleks tekkinud, kui korraldus oleks jäetud andmata või kui ta ei oleks tootmist suurendanud või vähendanud.
@@ -66,16 +70,18 @@
 
 - 6) võrgu talitluskindlust;
 
-- 7) eeldatavat elektrienergia varustuskindluse olukorda ajavahemikuks 5–15 aastat alates aruande esitamise kuupäevast;
+- 7) eeldatavat elektrienergia varustuskindluse olukorda 10 aastaks alates aruande esitamise kuupäevast;
 
 - 8) põhivõrguettevõtja ja talle teadaolevaid naaberriikide asjaomaseid investeerimiskavasid järgmiseks viieks kalendriaastaks piiriüleste võrkudevaheliste ühenduste rajamise kohta, arvestades seejuures ärisaladuse hoidmise vajadust.
 
 (8) Käesoleva paragrahvi lõike 7 punktis 8 nimetatud investeerimiskavas käsitletakse:
 
-- 1) Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 714/2009 sätestatud ülekoormuse juhtimise põhimõtteid;
+- 1) Euroopa Parlamendi ja nõukogu määruses (EL) 2019/943 sätestatud ülekoormuse juhtimise põhimõtteid;
 
 - 2) olemasolevaid ja kavandatavaid ülekandeliine;
 
-- 3) eeldatavaid elektrienergia tootmise, edastamise, piiriülese elektrikaubanduse ja tarbimise mudeleid, mis võimaldavad koormuse juhtimise meetmete rakendamist;
+- 3) eeldatavaid elektrienergia tootmise, salvestamise, edastamise, piiriülese elektrikaubanduse ja tarbimise mudeleid, mis võimaldavad koormuse juhtimise meetmete rakendamist;
 
 - 4) piirkondliku, riikliku ja Euroopa tasandi säästva arengu eesmärke, sealhulgas nende projektide puhul, mis on Euroopa Parlamendi ja nõukogu otsuse nr 1229/2003/EÜ üleeuroopaliste energiavõrkude suuniste kehtestamise ja otsuse nr 1254/96/EÜ kehtetuks tunnistamise kohta (ELT L 176, 15.07.2003, lk 11–28) lisas 1 sätestatud esmatähtsate projektide osad.
+
+(9) Süsteemihaldur loob vajaduse korral käesoleva seaduse § 82¹ lõikes 3 sätestatud nõuetele vastava võrdlemisvahendi ja käitab seda.

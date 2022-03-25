@@ -26,6 +26,8 @@
 
 6¹. peatükk LIITUMISTASU MAKSMISE TOETUS
 
+6². peatükk VÕRGUETTEVÕTJA KÕRVALTEGEVUSALAD
+
 7. peatükk MÜÜK
 
 8. peatükk LEPINGUD

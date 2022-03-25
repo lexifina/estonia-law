@@ -1,8 +1,8 @@
 # § 80¹. Nimetamiskomitee
 
-(1) Vabariigi Valitsus moodustab riigi osalusega äriühingute nõukogu liikmete nimetamisega seotud ettepanekute tegemiseks nimetamiskomitee.
+(1) Vabariigi Valitsus moodustab riigi osalusega või muudes seadustes nimetatud juhtudel äriühingute nõukogu liikmete nimetamisega seotud ettepanekute tegemiseks nimetamiskomitee.
 
-(2) Nimetamiskomitee ülesanne on äriühingu spetsiifikat arvestades teha riigi osalusega äriühingu osaluse valitsejale ettepanek:
+(2) Nimetamiskomitee ülesanne on äriühingu spetsiifikat arvestades teha riigi osalusega või muudes seadustes nimetatud juhtudel äriühingu osaluse valitsejale ettepanek:
 
 - 1) nõukogu liikme, sealhulgas nõukogu esimehe kandidaadi valimise ja nõukogu liikme tagasikutsumise kohta;
 

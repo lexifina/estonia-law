@@ -1,12 +1,12 @@
 # § 87. Lepingutingimused
 
-(1) Kirjalikus või kirjalikku taasesitamist võimaldavas või elektroonilises vormis sõlmitud liitumislepingus, võrgulepingus ja elektrilepingus esitatakse järgmised andmed:
+(1) Kirjalikus või kirjalikku taasesitamist võimaldavas või elektroonilises vormis sõlmitud liitumislepingus, võrgulepingus, elektrilepingus ja agregeerimislepingus esitatakse järgmised andmed:
 
-- 1) võrgulepingu ja liitumislepingu puhul võrguettevõtja ning elektrilepingu puhul võrguettevõtja või müüja nimi ja äriregistrikood ning aadress ja muud kontaktandmed;
+- 1) võrgulepingu ja liitumislepingu puhul võrguettevõtja, elektrilepingu puhul võrguettevõtja või müüja ning agregeerimislepingu puhul agregaatori nimi, äriregistri- või isikukood, aadress ja e-posti aadress;
 
-- 2) võrgulepingu ja liitumislepingu alusel osutatavate teenuste kirjeldus või elektrilepingu alusel müüdava elektrienergia põhinäitajad;
+- 2) võrgulepingu, liitumislepingu ja agregeerimislepingu alusel osutatavate teenuste kirjeldus või elektrilepingu alusel müüdava elektrienergia põhinäitajad;
 
-- 3) võrgulepingu ja liitumislepingu alusel osutatavate teenuste kvaliteedi põhinäitajad või viide kättesaadavale dokumendile, milles on põhinäitajad esitatud;
+- 3) võrgulepingu, liitumislepingu ja agregeerimislepingu alusel osutatavate teenuste kvaliteedi põhinäitajad või viide kättesaadavale dokumendile, milles on põhinäitajad esitatud;
 
 - 4) võrguga ühendamiseks või tarbimis- või tootmistingimuste muutmiseks sõlmitud liitumislepingu alusel võrguga esmakordse ühendamise aeg;
 
@@ -26,4 +26,6 @@
 
 - 10) võrgulepingu ja elektrilepingu puhul lepingu tähtaeg.
 
-(2) Kui elektrileping ei ole sõlmitud kirjalikus või kirjalikku taasesitamist võimaldavas või elektroonilises vormis, esitab jaotusvõrguettevõtja või müüja käesoleva paragrahvi lõikes 1 nimetatud andmed käesoleva seaduse § 86 alusel väljastatavas kinnituskirjas.
+(2) Kui elektrileping ei ole sõlmitud kirjalikus või kirjalikku taasesitamist võimaldavas või elektroonilises vormis, esitab jaotusvõrguettevõtja või müüja käesoleva paragrahvi lõikes 1 nimetatud andmed käesoleva seaduse § 86 alusel väljastatavas kinnituskirjas. Füüsilisest isikust tarbijale esitatakse käesoleva paragrahvi lõikes 1 nimetatud andmed võlaõigusseaduses sätestatud korras.
+
+(3) Elektrilepingu ja agregeerimislepingu sõlmimise eest kodutarbijalt ja äriühingult, kus töötab vähem kui 50 inimest ning mille aastakäive ja aastane bilansimaht ei ületa 10 miljonit eurot, tasu ei tohi küsida.

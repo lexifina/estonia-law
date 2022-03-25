@@ -1,6 +1,6 @@
 # § 65. Võrguteenuse osutamine
 
-(1) Võrguettevõtja osutab oma teeninduspiirkonnas tarbijale, tootjale, liinivaldajale või teisele võrguettevõtjale järgmisi võrguteenuseid:
+(1) Võrguettevõtja osutab oma teeninduspiirkonnas tarbijale, energiakogukonnale, tootjale, liinivaldajale või teisele võrguettevõtjale järgmisi võrguteenuseid:
 
 - 1) asjakohase taotluse alusel ühendab liitumispunktis võrguga tema teeninduspiirkonnas asuva nõuetekohase elektripaigaldise;
 
@@ -15,6 +15,8 @@
 - 6) tagab mõõteandmete kogumise ja töötlemise;
 
 - 7) osutab käesoleva lõike punktides 1–6 nimetatud võrguteenustega otseselt seotud lisateenuseid.
+
+(1¹) Jaotusvõrguettevõtja teeb koostööd energiakogukonnaga, et hõlbustada kogukonna omatoodetud elektrienergia tarbimiseks andmist kogukonna liikmetele.
 
 (2) Võrguettevõtja järgib võrguteenust osutades turuosaliste võrdse kohtlemise põhimõtet.
 
@@ -31,6 +33,8 @@
 - 4¹) tootmisseadme liitumiseks või tarbimis- ja tootmistingimuste muutmiseks puudub võrguettevõtja teeninduspiirkonnas asuvas üliväikeses eraldatud võrgus võrguteenuse osutamiseks vajalik tarbimisnõudlus;
 
 - 5) selline õigus tuleneb käesolevas seaduses sätestatud muust alusest.
+
+(3¹) Põhivõrguettevõtja ei tohi keelduda uue elektritootmisüksuse ega energiasalvestusüksuse võrku ühendamisest põhjendusega, et tulevikus võib ilmneda kasutada oleva ülekandevõime piiratus Euroopa Parlamendi ja nõukogu määruse (EL) 2019/943 artikli 2 punkti 4 tähenduses.
 
 (4) Võrguettevõtja põhjendab võrguteenuse osutamisest keeldumist. Keeldumist põhjendades tuleb viidata keeldumise õiguslikule alusele. Käesoleva paragrahvi lõike 3 punktis 4 või 4¹ sätestatud alusel keeldumisest teatab võrguettevõtja Konkurentsiametile.
 

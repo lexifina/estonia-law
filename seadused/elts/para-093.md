@@ -10,17 +10,21 @@
 
 (4¹) Käesoleva seaduse §-s 21² sätestatud nõuete üle teeb järelevalvet Päästeamet.
 
-(5) Liitumislepingust, võrgulepingust või elektrilepingust tuleneva vaidluse korral, mida pooled ei ole suutnud lahendada kokkuleppe teel, on tarbijal õigus esitada kaebus tarbijavaidluste komisjonile, mõnele teisele sellekohaseid vaidlusi lahendavale isikule või institutsioonile või kohtule.
+(5) Liitumislepingust, võrgulepingust, elektrilepingust või agregeerimislepingust tuleneva vaidluse korral, mida pooled ei ole suutnud lahendada kokkuleppe teel, on tarbijal õigus esitada kaebus tarbijavaidluste komisjonile, mõnele teisele sellekohaseid vaidlusi lahendavale isikule või institutsioonile või kohtule.
 
 (6) Lisaks käesoleva paragrahvi lõikes 1 sätestatule täidab Konkurentsiamet järgmisi riikliku järelevalvega seotud ülesandeid:
 
-- 1) kontrollib Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 714/2009 ning selle alusel kehtestatud komisjoni määrustes sätestatud tingimuste täitmist;
+- 1) kontrollib Euroopa Parlamendi ja nõukogu määruses (EL) 2019/943 ning selle alusel kehtestatud komisjoni määrustes sätestatud tingimuste täitmist;
 
 - 1¹) kontrollib Euroopa Parlamendi ja nõukogu määruse (EL) nr 1227/2011 täitmist;
 
 - 2) jälgib tootmisvõimsustesse investeerimist ning teeb varustuskindlust arvestades süsteemihaldurile vajaduse korral kohustuseks korraldada käesoleva seaduse § 4 lõikes 4¹ nimetatud konkurss;
 
 - 3) jälgib ja kontrollib käesoleva seaduse § 4 lõikes 4¹ sätestatud konkursi läbiviimist;
+
+- 3¹) kooskõlastab käesoleva seaduse § 66² lõikes 1 ja § 66³ lõikes 2 nimetatud riigihanke tingimused;
+
+- 3²) kontrollib perioodiliselt võrdlemisvahendi vastavust käesoleva seaduse § 82¹ lõikes 3 esitatud nõuetele;
 
 - 4) lahendab turuosaliste vahelisi vaidlusi käesolevas seaduses sätestatud korras;
 
@@ -44,7 +48,7 @@
 
 - 14) kontrollib võrguettevõtja võetavat edastamistasu elektrienergia transiidi eest ning liitumistasu ja tingimuste muutmise tasu, lähtudes käesoleva seaduse §-dest 71–73;
 
-- 15) annab käesoleva seaduse § 39 lõikes 7 nimetatud süsteemihalduri koostatud aruandele hinnangu oma aastaaruandes, arvestades seda, kas süsteemihalduri aruanne on kooskõlas Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 714/2009 artikli 8 lõike 3 punktis b nimetatud ühenduseülese võrgu arengukavaga, ning vajaduse korral annab soovitusi süsteemihalduri investeerimiskava muutmiseks;
+- 15) annab käesoleva seaduse § 39 lõikes 7 nimetatud süsteemihalduri koostatud aruandele hinnangu oma aastaaruandes, arvestades seda, kas süsteemihalduri aruanne on kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) 2019/943 artikli 30 lõike 1 punktis b nimetatud ühenduseülese võrgu arengukavaga, ning vajaduse korral annab soovitusi süsteemihalduri investeerimiskava muutmiseks;
 
 - 16) jälgib Euroopa Liidu liikmesriikide ja kolmandate riikide põhivõrguettevõtjate vahelist tehnilist koostööd;
 
@@ -60,7 +64,13 @@
 
 - 22) kontrollib, et ei esineks lepingulist piiravat tegevust, sealhulgas keeldu osta määratud tarnet mitme müüja käest samal ajal;
 
+- 22¹) jälgib, et omatoodetud elektrienergia tarbimisele ja energiakogukondade arendamisele ei seataks turuosaliste poolt takistusi ega piiranguid;
+
+- 22²) töötab välja käesoleva seaduse § 21⁴ lõikes 3 nimetatud tarbimiskajas osalemise tingimused;
+
 - 23) kontrollib, et tarbijatele on tagatud kiire juurdepääs nende tarbimisandmetele ilma lisatasu nõudmata;
+
+- 23¹) jälgib ja hindab põhivõrguettevõtja ja jaotusvõrguettevõtja tulemuslikkust Euroopa Parlamendi ja nõukogu määruse (EL) nr 347/2013 üleeuroopalise energiataristu suuniste kohta ja millega tunnistatakse kehtetuks otsus nr 1364/2006/EÜ ning muudetakse määrusi (EÜ) nr 713/2009, (EÜ) nr 714/2009 ja (EÜ) nr 715/2009 (ELT L 115, 25.04.2013, lk 39–75) artikli 2 punktis 7 määratletud nutivõrgu arendamisel, millega edendatakse energiatõhusust ja taastuvate energiaallikate lõimimist, ning avaldab oma veebilehel iga kahe aasta järel hindamise tulemuste kohta aruande koos soovitustega;
 
 - 24) teeb, ilma et see piiraks tema iseseisvust ja eripädevust, oma ülesannete täitmiseks koostööd põhivõrguettevõtjaga ning vajaduse korral teiste asjaomaste ametiasutustega. Mis tahes heakskiit, mille Konkurentsiamet annab käesoleva seaduse kohaselt, ei piira tema volituste kasutamist tulevikus;
 
@@ -97,3 +107,5 @@
 - 7) süsteemihalduri ja võrguettevõtjate kohustuste täitmine;
 
 - 8) konkurentsi olukord elektriturul.
+
+(11) Kui käesolevas seaduses sätestatud suletud jaotusvõrku, energiakogukonda ja aktiivseid võrguteenuse kasutajaid puudutavates võlaõiguslikes küsimustes kokkuleppele ei jõuta, lahendatakse need tsiviilkohtumenetluse seadustikus või tarbijakaitseseaduses sätestatud korras.

@@ -11,3 +11,11 @@
 (5) Käesoleva seaduse § 64 lõiget 1 kohaldatakse vaid juhul, kui võrk on rajatud enne 2003. aasta 1. juulit.
 
 (6) Pärast käesoleva seaduse § 22¹ kohase majandustegevusteate esitamist muutub elektrienergia müügiks väljastatud tegevusluba kehtetuks.
+
+(7) Käesoleva seaduse § 39 lõikes 9 nimetatud võrdlemisvahendi loob süsteemihaldur 2023. aasta 1. septembriks, kui aasta jooksul pärast käesoleva lõike jõustumist ei ole ükski turul tegutsev võrdlemisvahend saanud Konkurentsiameti väljastatavat usaldusmärgist.
+
+(8) Käesoleva seaduse § 74¹⁵ lõikes 3 nimetatud avaliku konsultatsiooni peab jaotusvõrguettevõtja korraldama hiljemalt 2022. aasta 1. augustil.
+
+(9) Käesoleva seaduse § 74¹⁶ lõikes 2 nimetatud avaliku enampakkumise peab võrguettevõtja korraldama hiljemalt 2022. aasta 1. augustil.
+
+(10) Käesoleva seaduse § 74¹⁶ lõikeid 6 ja 7 ei kohaldata täielikult integreeritud võrgukomponentide ja akuga energiasalvestusüksuste suhtes, mille jaotusvõrguettevõtja ühendas võrku hiljemalt 2021. aasta 4. juulil ja põhivõrguettevõtja 2026. aasta 31. detsembril.

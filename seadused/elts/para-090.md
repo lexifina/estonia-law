@@ -4,7 +4,7 @@
 
 (2) Enne käesoleva paragrahvi lõikes 1 käsitletud põhjusel võrguühenduse katkestamist edastatakse tarbijale tarbimiskoha aadressil või lepingus nimetatud aadressil asjakohane teade. Teates nimetatakse võrguühenduse katkestamise põhjus, kavandatud katkestamise aeg ning tarbija õigusi ja vaidluste lahendamise võimalusi käsitlev teave.
 
-(3) Füüsilisest isikust tarbijale edastatakse käesoleva paragrahvi lõikes 2 nimetatud teade tähtsaadetisena.
+(3) Füüsilisest isikust tarbijale edastatakse käesoleva paragrahvi lõikes 2 nimetatud teade kirjalikult tarbija antud kontaktaadressil.
 
 (4) Võrguühenduse võib katkestada, kui tarbija ei ole katkestamise aluseks olnud asjaolu käesoleva paragrahvi lõikes 2 nimetatud teate saatmisest arvates 15 päeva jooksul kõrvaldanud ning sellest võrguettevõtjale teatanud.
 
@@ -26,7 +26,7 @@
 
 - 3) kasutab elektripaigaldisi, mis ei ole nõuetekohased, on ohtlikud, häirivad kogu võrgu toimimist või ohustavad varustuskindlust.
 
-(10) Võrguühenduse katkestamine käesolevas paragrahvis nimetatud alustel ei vabasta tarbijat liitumislepingus, elektrilepingus ega võrgulepingus ettenähtud tasude maksmise kohustusest.
+(10) Võrguühenduse katkestamine käesolevas paragrahvis nimetatud alustel ei vabasta tarbijat liitumislepingus, elektrilepingus, võrgulepingus ega agregeerimislepingus ettenähtud tasude maksmise kohustusest.
 
 (11) Võrguettevõtjal on õigus nõuda tarbijalt käesolevas paragrahvis nimetatud abinõude rakendamiseks tehtud põhjendatud kulutuste hüvitamist.
 

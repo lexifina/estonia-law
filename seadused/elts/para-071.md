@@ -18,7 +18,7 @@
 
 (3) Võrgutasude kehtestamisel aluseks võetud kriteeriumid peavad olema läbipaistvad ja järgima võrdse kohtlemise põhimõtet.
 
-(4) Võrgutasu hinda kujundades järgib võrguettevõtja Euroopa Parlamendi ja nõukogu määrust (EÜ) nr 714/2009 ning Euroopa Parlamendi ja nõukogu direktiivi 2012/27/EL, milles käsitletakse energiatõhusust, muudetakse direktiive 2009/125/EÜ ja 2010/30/EL ning tunnistatakse kehtetuks direktiivid 2004/8/EÜ ja 2006/32/EÜ (ELT L 315, 14.11.2012, lk 1–56), XI lisas esitatud nõudeid, arvestab varustuskindluse ja tõhususe tagamise ning turgude integreerimise vajadust, samuti selles valdkonnas tehtavate uuringute tulemusi.
+(4) Võrgutasu hinda kujundades järgib võrguettevõtja Euroopa Parlamendi ja nõukogu määrust (EL) 2019/943 ning Euroopa Parlamendi ja nõukogu direktiivi 2012/27/EL, milles käsitletakse energiatõhusust, muudetakse direktiive 2009/125/EÜ ja 2010/30/EL ning tunnistatakse kehtetuks direktiivid 2004/8/EÜ ja 2006/32/EÜ (ELT L 315, 14.11.2012, lk 1–56), XI lisas esitatud nõudeid, arvestab varustuskindluse ja tõhususe tagamise ning turgude integreerimise vajadust, samuti selles valdkonnas tehtavate uuringute tulemusi.
 
 (5) Võrgutasud tuleb kujundada selliselt, et järjepidevalt oleks tagatud:
 
@@ -38,4 +38,8 @@
 
 (7) Erinevatel võrguettevõtjatel võivad olla erinevad võrgutasud.
 
-(8) Põhivõrguettevõtja võrgutasu peab võimaldama põhivõrguettevõtjal hallata ja seadusest tulenevate kohustuste täitmiseks arendada käesoleva seaduse §-s 42¹ nimetatud andmevahetusplatvormi.
+(8) Põhivõrguettevõtja võrgutasu peab võimaldama põhivõrguettevõtjal hallata ja seadusest tulenevate kohustuste täitmiseks arendada käesoleva seaduse §-s 42¹ nimetatud andmevahetusplatvormi ning § 82¹ lõikes 3 sätestatud nõuetele vastavat võrdlusvahendit.
+
+(9) Käesoleva seaduse §-s 66² nimetatud paindlikkusteenuste kasutamise ja koordineerimisega seotud kulud ning §-s 66³ nimetatud tugiteenuste kasutamisega seotud põhjendatud kulud lisatakse võrguettevõtja tegevuskuludesse ning nendega arvestatakse võrgutasude kujundamisel.
+
+(10) Salvestusperioodi vältel salvestatud elektrienergia elektrivõrku tagastamise eest käesoleva paragrahvi lõike 1 punkti 4 kohast edastamistasu ei rakendata.

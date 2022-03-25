@@ -1,6 +1,6 @@
 # § 26¹. Põhivõrguettevõtja ja riigipiiri ületava alalisvooluliini valdaja nõuetekohasuse hindamine
 
-(1) Konkurentsiamet hindab põhivõrguettevõtja vastavust käesoleva seaduse §-s 18¹ sätestatud nõuetele, järgides käesolevat paragrahvi ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 714/2009, mis käsitleb piiriüleses elektrikaubanduses võrkudele juurdepääsu tingimusi ning millega tunnistatakse kehtetuks määrus (EÜ) nr 1228/2003 (ELT L 211, 14.08.2009, lk 15–35), artiklit 3.
+(1) Konkurentsiamet hindab põhivõrguettevõtja vastavust käesoleva seaduse §-s 18¹ sätestatud nõuetele, järgides käesolevat paragrahvi ning Euroopa Parlamendi ja nõukogu määruse (EL) 2019/943 artiklit 51.
 
 (2) Konkurentsiamet algatab põhivõrguettevõtja nõuetekohasuse hindamise, kui isik taotleb käesoleva seaduse § 22 lõike 1 punktis 3 nimetatud tegevusluba.
 

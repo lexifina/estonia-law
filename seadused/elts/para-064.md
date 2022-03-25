@@ -12,8 +12,12 @@
 
 (1⁵) Käesoleva paragrahvi lõigetes 1, 1³ ja 1⁴ nimetatud võrgu omanik tagab oma võrguga liitunud tarbijatele elektrienergia edastamise tarbijaga kokkulepitud tehnilistel tingimustel kuni selle võrgu andmiseni asjakohase tegevusloaga võrguettevõtja kasutusse. Võrgu omanik võib võrguühenduse katkestada vaid käesoleva seaduse §-s 90 esitatud korras.
 
+(1⁶) Kui isik on pärast 2022. aasta 1. aprilli ühendanud elektri tarbimiseks või tootmiseks oma elektripaigaldise teise elektripaigaldisega, mis ei ole jaotusvõrguettevõtja võrk, kohustub isik jaotusvõrguettevõtja võrguteenuse kasutamiseks taotlema võrguühenduse loomist.
+
 (2) Kui omanik võrgu võõrandab, teeb ta selle Konkurentsiametile viivitamata teatavaks. Teates esitatakse võõrandaja ja omandaja nimed, isikukoodid või äriregistrikoodid ja kontaktandmed ning andmed, mis võimaldavad määratleda võõrandatud võrku.
 
 (3) Konkurentsiamet võib asjakohase taotluse alusel vabastada käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisest sellise võrgu omaniku, kelle võrk asub mõne võrguettevõtja teeninduspiirkonnas ega ole vajalik elektrienergia edastamiseks tarbijatele.
 
 (4) Käesolevas paragrahvis sätestatut ei kohaldata suletud jaotusvõrgu suhtes.
+
+(5) Käesoleva paragrahvi lõikeid 1–1⁵ ei kohaldata energiakogukonna suhtes.
