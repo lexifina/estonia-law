@@ -20,6 +20,16 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud teave esitatakse nii investeerimisteenuse kui ka kõrvalteenuse kohta ja see peab hõlmama nõustamistasu, kliendile soovitatud või turustatud väärtpaberi maksumust ja viise, kuidas klient saab teenuse eest tasuda, ning mis tahes kolmandate isikute makseid. Teave kõigi kulude ja tasude kohta, sealhulgas seoses teenuse ning väärtpaberiga, mida ei ole põhjustanud tururiski realiseerumine, esitatakse koondatult või kliendi nõudel loeteluna, et klient võiks mõista kogukulu ja selle kumulatiivset mõju investeeringu tootlusele. Kui see on asjakohane, esitatakse nimetatud teave kliendile vähemalt kord aastas investeeringu kestuse ajal.
 
+(2¹) Kui väärtpaberi ostmise või müümise kokkulepe sõlmitakse sidevahendi abil, mis ei võimalda eelnevalt anda teavet kulude ja tasude kohta, võib investeerimisühing esitada nimetatud teabe viivitamata pärast tehingu sõlmimist, kui on täidetud järgmised tingimused:
+
+- 1) klient annab nõusoleku saada teavet põhjendamatu viivituseta pärast tehingu sõlmimist;
+
+- 2) investeerimisühing annab kliendile võimaluse lükata tehingu tegemine teabe saamiseni edasi;
+
+- 3) avaldatav teave vastab käesoleva seaduse § 86 lõikes 2 nimetatud nõuetele;
+
+- 4) investeerimisühing annab kliendile võimaluse saada enne tehingu sõlmimist teavet telefoni teel.
+
 (3) Kui investeerimisühing osutab investeerimisteenust teise teenuse või tootega samas paketis või paketi või lepingu tingimusena, teavitab investeerimisühing klienti, kas paketti kuuluvaid teenuseid on võimalik osutada või tooteid osta eraldi, ning esitab teabe paketi iga osaga seotud kulude ja tasude kohta. Kui tavakliendile pakutava paketi või lepinguga seotud riskid tõenäoliselt erinevad sellisesse paketti kuuluvate teenuste või toodetega seotud riskidest, kirjeldab investeerimisühing sellise paketi või lepingu vastavaid teenuseid ja tooteid ning seda, kuidas nende paketina pakkumine mõjutab nendega seotud riske.
 
 (4) Investeerimisühing teavitab klienti piisava ajavaruga enne investeerimisnõustamist sellest, kas:

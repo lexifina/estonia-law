@@ -33,3 +33,17 @@
 (11) Investeerimisühing kehtestab ja avaldab klientidele käesoleva paragrahvi lõike 1 punktis 2 nimetatud analüüsi kvaliteedi hindamise kriteeriumide määramise korra, selgitades muu hulgas, kuivõrd võib analüüsimaksete kontolt rahastatud kolmanda isiku analüüsidest kliendi portfellile kasu olla, võttes vajaduse korral arvesse eri tüüpi väärtpaberiportfellidele rakendatavaid investeerimisstrateegiaid ja investeerimisühingu meetodeid analüüsiga seotud kulude õiglaseks jaotamiseks erinevate klientide väärtpaberiportfellide vahel.
 
 (12) Investeerimisühing määrab kindlaks eraldi tasu väärtpaberiga seotud korralduse täitmise teenuse osutamise eest, milles kajastab üksnes korralduse täitmisega seotud kulud. Investeerimisühingu poolt lepinguriigi investeerimisühingule antud tasu hüve või osutatud teenuse eest või lepinguriigi investeerimisühingult saadud tasu hüve või teenuse eest määratakse kindlaks eraldi, sealjuures ei tohi sellise hüve andmine, teenuse osutamine ega tasu nende eest sõltuda korralduse täitmise tasu maksmise tasemest ega olla sellest mõjutatud.
+
+(13) Erandina võib investeerimisühing, kes osutab kliendile väärtpaberiportfelli valitsemise või muid investeerimis- või kõrvalteenuseid, tellida kolmandalt isikult analüüse ilma käesoleva paragrahvi lõigetes 1–12 sätestatud nõudeid arvestamata, kui on täidetud järgmised tingimused:
+
+- 1) investeerimisühing ja analüüsi koostaja on enne korralduste täitmist või analüüside koostamist sõlminud lepingu, milles on kindlaks määratud, milline osa korralduste täitmise ja analüüside eest makstud kombineeritud tasudest või ühismaksetest on analüüsiga seostatav;
+
+- 2) investeerimisühing teavitab klienti analüüse koostavale kolmandale isikule korralduste täitmise ja analüüside eest tehtud ühismaksetest;
+
+- 3) analüüsid, mille eest makstakse kombineeritud tasu või tehakse ühismakse, puudutavad emitente, kelle turukapitalisatsioon analüüsi koostamisele eelnenud 36 kuu jooksul ei ületa ühte miljardit eurot, lähtudes aastalõpunoteeringutest majandusaastatel, mil nad on või olid noteeritud, või omakapitalist majandusaastatel, mil nad ei ole või neid ei olnud noteeritud.
+
+(14) Analüüs käesoleva paragrahvi tähenduses on uurimismaterjal või teenus:
+
+- 1) mis on seotud ühe või mitme väärtpaberi või muu varaga või väärtpaberi emitentide või potentsiaalsete emitentidega või mis on tihedalt seotud konkreetse tööstusharu või turuga, nii et see annab teavet selle tööstusharu või turu väärtpaberite, varade või emitentide kohta;
+
+- 2) milles otseselt või kaudselt soovitatakse investeerimisstrateegiat ning milles esitatakse põhjendatud arvamus väärtpaberi või vara praeguse või tulevase väärtuse või hinna kohta või mis sisaldab analüüsi ja algupäraseid seisukohti ning uue või olemasoleva teabe põhjal tehtud järeldusi, mida võidakse kasutada investeerimisstrateegia kujundamisel ning mis võib olla asjakohane ja anda lisaväärtust otsustele, mille investeerimisühing teeb analüüsi eest maksvate klientide nimel.
