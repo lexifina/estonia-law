@@ -58,7 +58,7 @@
 
 - 3) isik ei kasuta algoritmipõhist välkkauplemistehnikat;
 
-- 4) isik teavitab igal aastal inspektsiooni erandi kasutamisest ja nõudmisel põhistab käesoleva paragrahvi lõike 1 punktis 9 nimetatud tegevuse või teenuse käsitamist kõrvaltegevusena.
+- 4) isik põhjendab inspektsiooni nõudmisel käesoleva paragrahvi lõike 1 punktis 9 nimetatud tegevuse või teenuse käsitamist kõrvaltegevusena.
 
 (2) [Kehtetu]
 

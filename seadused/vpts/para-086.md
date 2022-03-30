@@ -19,3 +19,11 @@
 - 4) investeerimisühingu juhatuse liikmete ülesannete kohta investeerimisühingus;
 
 - 5) osutatavate investeerimisteenuste ja kõrvalteenuste kohta.
+
+(6) Investeerimisühing esitab kliendile või potentsiaalsele kliendile kogu käesolevas seaduses esitamiseks nõutava teabe elektrooniliselt. Klient või potentsiaalne klient, kes ei ole kutseline investor, võib nõuda teabe tasuta esitamist paberil.
+
+(7) Investeerimisühing, kes annab klientidele edaspidi teavet üksnes elektroonilisel teabekandjal, peab kliente, kes ei ole kutselised investorid ja kes on seni saanud teavet paberil, teavitama sellisest muutusest vähemalt kaheksa nädalat ette. Seejuures on investeerimisühing kohustatud eelnimetatud kliente teavitama:
+
+- 1) nende õigusest saada edaspidi teavet paberil, juhul kui nad seda soovivad;
+
+- 2) sellest, et kui nad teavitamisest kaheksa nädala jooksul ei avalda soovi saada teavet paberil, hakatakse seda automaatselt saatma elektrooniliselt.

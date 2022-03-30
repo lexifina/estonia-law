@@ -6,6 +6,8 @@
 
 (2¹) Kliendile sõltumatu investeerimisnõustamise teenuse osutamiseks hindab investeerimisühing piisaval määral turul kättesaadavaid eri tüüpi ja eri isikute emiteeritud või pakutavaid väärtpabereid, piirdumata seejuures üksnes investeerimisühingu ning temaga märkimisväärses seoses või muus, sealhulgas lepingulises õigussuhtes oleva isiku emiteeritud või pakutavate väärtpaberitega.
 
+(2²) Kui investeerimisühing osutab investeerimisnõustamise või väärtpaberiportfelli valitsemise teenuseid, mis sisaldavad ühe väärtpaberi müümise ja teise ostmise või olemasoleva väärtpaberi muutmise õiguse kasutamise teenust (edaspidi väärtpaberi vahetamine), hangib investeerimisühing vajalikku teavet kliendi investeeringu kohta ja analüüsib väärtpaberi vahetamise kulu ja tulu. Investeerimisnõustamise korral annab investeerimisühing kliendile sealjuures teada, kas väärtpaberi vahetamisest saadav tulu on suurem kui kulu.
+
 (3) Muude investeerimisteenuste kui investeerimisnõustamise ja väärtpaberiportfelli valitsemise teenuse osutamise korral on investeerimisühing kohustatud asjakohasuse hindamiseks kindlaks tegema, kas kliendil on vajalikud teadmised ja kogemused investeerimisvaldkonnas, mis on seotud konkreetse toote või osutatava või kliendi poolt nõutava investeerimisteenuse liigiga.
 
 (4) [Kehtetu]
