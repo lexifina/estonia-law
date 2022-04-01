@@ -2,9 +2,9 @@
 
 (1) Tööandja ei või töölepingut üles öelda põhjusel, et:
 
-- 1) töötaja on rase või töötajal on õigus saada rasedus- ja sünnituspuhkust;
+- 1) töötaja on rase või töötajal on õigus saada emapuhkust;
 
-- 2) töötaja täidab olulisi perekondlikke kohustusi;
+- 2) töötaja täidab olulisi perekondlikke kohustusi, sealhulgas kasutab käesoleva seaduse §-des 60–65¹ sätestatud puhkust või on ravikindlustuse seaduses sätestatud hoolduslehel;
 
 - 3) töötaja ei tule lühiajaliselt toime tööülesannete täitmisega terviseseisundi tõttu;
 
@@ -12,8 +12,16 @@
 
 - 5) täistööajaga töötaja ei soovi jätkata töötamist osalise tööajaga või osalise tööajaga töötaja ei soovi jätkata töötamist täistööajaga;
 
-- 6) töötaja on aja-, asendus- või reservteenistuses.
+- 6) töötaja on aja-, asendus- või reservteenistuses;
 
-(2) Kui tööandja ütleb üles töölepingu töötajaga, kes on rase või kasvatab alla kolmeaastast last, loetakse, et tööleping on üles öeldud käesoleva paragrahvi lõike 1 punktis 1 või 2 nimetatud põhjusel, kui tööandja ei tõenda, et ta ütles töölepingu üles käesolevas seaduses lubatud alusel.
+- 7) töötaja taotles soolise võrdõiguslikkuse seaduses sätestatud paindlikke töötingimusi.
+
+(2) Kui tööandja ei tõenda, et ta ütles töölepingu üles käesolevas seaduses sätestatud lubatud alusel, loetakse tööleping ülesöelduks käesoleva paragrahvi lõike 1 punktis 1 või 2 nimetatud põhjusel järgmistel juhtudel:
+
+- 1) töötaja on rase või kasvatab alla kolmeaastast last;
+
+- 2) töötaja on aasta jooksul enne töösuhte ülesütlemist taotlenud või kasutanud käesoleva seaduse §-des 60, 61 ja 63–65¹ sätestatud puhkust;
+
+- 3) töötaja on aasta jooksul enne töösuhte ülesütlemist olnud ravikindlustuse seaduses sätestatud hoolduslehel.
 
 (3) Kui tööandja ütleb üles töölepingu töötajate esindajaga tema volituste ajal või aasta jooksul arvates volituste lõppemisest, loetakse, et tööleping on üles öeldud käesoleva paragrahvi lõike 1 punktis 4 nimetatud põhjusel, kui tööandja ei tõenda, et ta ütles töölepingu üles käesolevas seaduses lubatud alusel.
