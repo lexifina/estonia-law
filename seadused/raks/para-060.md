@@ -26,4 +26,4 @@
 
 (5) Käesoleva paragrahvi lõikes 4 loetletud juhtudel tekib kindlustatud isikul õigus saada hüvitist alates päevast, millal ta katkestab puhkuse ja asub või on kohustatud asuma täitma töö- või teenistuskohustusi.
 
-(6) Kindlustatud isikul, kellel on õigus saada sünnitus- või lapsendamishüvitist, ei ole õigust saada sama aja eest haigus- või hooldushüvitist. Kindlustatud isikul, kellel on õigus saada haigushüvitist, ei ole õigust saada sama aja eest hooldushüvitist.
+(6) Kindlustatud isikul, kellel on õigus saada haigushüvitist, ei ole õigust saada sama aja eest hooldushüvitist.

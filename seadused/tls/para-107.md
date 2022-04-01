@@ -4,4 +4,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud juhul lõpetab kohus või töövaidluskomisjon tööandja või töötaja taotlusel töölepingu alates ajast, kui see oleks lõppenud ülesütlemise kehtivuse korral.
 
-(3) Kohus või töövaidluskomisjon ei rahulda käesoleva paragrahvi lõikes 2 sätestatud tööandja taotlust, kui töötaja on ülesütlemise ajal rase või töötajal on õigus saada rasedus- ja sünnituspuhkust või töötaja on valitud töötajate esindajaks, välja arvatud juhul, kui mõlemapoolseid huve arvestades ei ole see mõistlikult võimalik.
+(3) Kohus või töövaidluskomisjon ei rahulda käesoleva paragrahvi lõikes 2 sätestatud tööandja taotlust, kui töötaja on ülesütlemise ajal rase või töötajal on õigus saada emapuhkust või töötaja on valitud töötajate esindajaks, välja arvatud juhul, kui mõlemapoolseid huve arvestades ei ole see mõistlikult võimalik.

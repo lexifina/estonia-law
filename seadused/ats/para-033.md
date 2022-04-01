@@ -18,7 +18,7 @@
 
 (7) Kui saatvas ametiasutuses on ajal, kui ametnik oli üle viidud, toimunud struktuurilised ümberkorraldused, mis puudutavad üleviidud ametniku ametikohta, tagab saatev ametiasutus üleviimise tähtaja lõppedes ametnikule vähemalt samaväärse ametikoha ja põhipalga, mida maksti senisel ametikohal saatvas ametiasutuses tema tähtajalise üleviimiseni, või kui põhipalk on tõusnud, siis sellise põhipalga.
 
-(8) Tähtaja kulgemine peatub ajaks, kui ametnik viibib rasedus- ja sünnituspuhkusel, lapsendaja puhkusel või lapsehoolduspuhkusel.
+(8) Tähtaja kulgemine peatub ajaks, kui ametnik viibib emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel.
 
 (9) Vastuvõtva ametiasutuse ametisse nimetamise õigust omav isik kohaldab ametniku tähtajalise üleviimise korral:
 

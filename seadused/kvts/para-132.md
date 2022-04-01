@@ -10,7 +10,7 @@
 
 (5) Käesoleva seaduse § 131 lõike 1 punktis 6 sätestatud alusel tegevteenistussuhte peatumise erisused sätestatakse rahvusvahelisel tsiviilmissioonil osalemise seaduses.
 
-(6) Lapsehoolduspuhkusel tegevväelane on kohustatud teatama oma teenistuse jätkamise soovist kirjalikku taasesitamist võimaldavas vormis vähemalt 14 päeva ette.
+(6) Vanemapuhkusel viibiv tegevväelane on kohustatud teatama oma teenistuse jätkamise soovist kirjalikku taasesitamist võimaldavas vormis vähemalt 30 päeva ette.
 
 (7) Tegevväelasele, kelle teenistussuhe on peatatud käesoleva seaduse § 131 lõike 1 punkti 3 alusel, ei laiene käesolevas seaduses tegevväelasele ettenähtud õigused ja kohustused, kui seaduses ei ole sätestatud teisiti, ning tegevväelane on kohustatud teatama oma teenistuse jätkamise soovist kirjalikku taasesitamist võimaldavas vormis vähemalt 14 päeva ette.
 

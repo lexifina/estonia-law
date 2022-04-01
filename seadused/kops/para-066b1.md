@@ -4,7 +4,7 @@
 
 (2) Kohustatud isikule, kes saab käesoleva paragrahvi lõikes 1 nimetatud lapse kasvatamise eest vanemahüvitist (edaspidi hüvitis) perehüvitiste seaduse alusel, eraldatakse riigieelarvest kohustuslikku pensionifondi sissemaksete tegemiseks täiendavalt 1% hüvitise summast iga sündinud lapse kohta.
 
-(3) Kui kohustatud isikul tekib käesoleva paragrahvi lõikes 1 nimetatud lapse kasvatamise ajal õigus vanemahüvitisele perehüvitiste seaduse § 33 lõike 8 alusel ning talle jätkatakse vanemahüvitise maksmist seoses teise lapse kasvatamisega, tehakse käesoleva paragrahvi lõikes 1 nimetatud lapse kohta täiendavaid sissemakseid käesoleva paragrahvi lõikes 2 sätestatud määras kuni vanemahüvitisele õiguse lõppemiseni seoses selle lapse kasvatamisega, kuid teise lapse kasvatamise eest määratud vanemahüvitise suurusest.
+(3) Kui kohustatud isikul tekib käesoleva paragrahvi lõikes 1 nimetatud lapse kasvatamise ajal õigus vanemahüvitisele perehüvitiste seaduse § 34 lõike 10 alusel ning talle jätkatakse vanemahüvitise maksmist seoses teise lapse kasvatamisega, tehakse käesoleva paragrahvi lõikes 1 nimetatud lapse kohta täiendavaid sissemakseid käesoleva paragrahvi lõikes 2 sätestatud määras kuni vanemahüvitisele õiguse lõppemiseni seoses selle lapse kasvatamisega, kuid teise lapse kasvatamise eest määratud vanemahüvitise suurusest.
 
 (4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud täiendavaid sissemakseid pensionifondi tehakse kohustatud isiku eest hüvitise maksmise perioodil hüvitise määramisest arvates.
 

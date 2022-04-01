@@ -1,11 +1,13 @@
-# § 40. Vanemahüvitise suuruse arvutamise erisused
+# § 40. Vanemahüvitise ülempiir
 
-(1) Kui käesoleva seaduse § 37 lõigete 1–4 või käesoleva paragrahvi lõigete 3 ja 4 alusel arvutatud ühe kalendrikuu keskmine tulu on vanemahüvitise taotlejal väiksem kui Vabariigi Valitsuse kehtestatud töötasu alammäär, võrdub ühe kalendrikuu hüvitise suurus töötasu alammääraga.
+(1) Ühe kalendrikuu vanemahüvitise ülempiir (edaspidi käesolevas peatükis hüvitise ülempiir) on lapse sünni aastast ja lapsendaja vanemahüvitise korral vanemahüvitisele õiguse tekkimise aastast arvates üle-eelmise kalendriaasta Eesti keskmise sotsiaalmaksuga maksustatava ühe kalendrikuu tulu kolmekordne suurus.
 
-(2) Kui rasedus- ja sünnituspuhkuse või sünnitushüvitise saamise õigust omav ema ei kasuta õigust rasedus- ja sünnituspuhkusele või sünnitushüvitisele, arvutatakse vanemahüvitise suurus esimese 70 päeva eest käesoleva seaduse § 37 lõigete 1–4 või käesoleva paragrahvi lõigete 3 ja 4 alusel, kuid vanemahüvitist ei maksta ühes kalendrikuus rohkem kui töötasu alammääras.
+(2) Eesti keskmise sotsiaalmaksuga maksustatava ühe kalendrikuu tulu suuruse arvutamiseks korrutatakse riikliku pensionikindlustuse seaduse § 13 lõike 3 alusel Vabariigi Valitsuse kinnitatud eelmise kalendriaasta isikustatud sotsiaalmaksu pensionikindlustuse osa keskmine suurus viiega ja saadud tulemus jagatakse 12-ga. Eesti keskmise sotsiaalmaksuga maksustatava ühe kalendrikuu tulu suuruse arvutamisel ümardatakse summa ühe sendi täpsusega.
 
-(3) Käesoleva seaduse § 37 lõikes 4 nimetatud töövõimetuslehe alusel ajutiselt töölt vabastatud päevade hulka ei arvata perioodi, millal töötajal või ametnikul oli töö- või teenistustingimusi ajutiselt kergendatud või töötaja oli terviseseisundile vastava töö puudumisel tööülesannete täitmisest ajutiselt keeldunud või ametnikul oli avaliku võimu teostamise õigus peatatud.
+(3) Ühe kalendripäeva hüvitise ülempiiri arvutamiseks jagatakse ühe kalendrikuu hüvitise ülempiir 30-ga.
 
-(4) Käesoleva paragrahvi lõikes 3 sätestatud juhtudel jagatakse vanemahüvitise arvestusperioodi eest ravikindlustuse seaduse alusel makstud ajutise töövõimetuse hüvitis käesoleva seaduse § 37 lõike 4 alusel arvutatud kalendrikuude arvuga. Saadud jagatis arvatakse käesoleva seaduse § 37 lõikes 1 nimetatud ühe kalendrikuu keskmise tulu hulka.
+(4) Sotsiaalkindlustusamet arvutab järgmise kalendriaasta ühe kalendrikuu hüvitise ülempiiri ja avaldab selle oma veebilehel hiljemalt jooksva aasta 1. maiks.
 
-(5) Kui vanemahüvitise taotleja on arvestusperioodil töötanud teises Euroopa Majanduspiirkonna lepinguriigis või Šveitsi Konföderatsioonis ning tal puudus arvestusperioodil ja selle lõpust kuni sünnituslehe alguspäevani Eestis sotsiaalmaksuga maksustatud tulu või tal ei ole õigust sünnitushüvitisele, võrdub ühe kalendrikuu hüvitis töötasu alammääraga.
+(5) Käesolevat paragrahvi ei kohaldata ema vanemahüvitisele, välja arvatud käesoleva seaduse §-s 43 sätestatud juhul.
+
+(6) Käesolevat paragrahvi ei kohaldata ema vanemahüvitisele, kui selle arvutamisel lähtutakse käesoleva seaduse § 39 lõigetest 6¹–6³ ning ema on olnud vanemahüvitise arvestusperioodi jooksul Eesti Töötukassas töötuna arvel 183 kalendripäeva või rohkem.

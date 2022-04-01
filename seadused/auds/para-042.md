@@ -14,7 +14,7 @@
 
 (6) Käesolevas paragrahvis vandeaudiitori kohta sätestatut ei kohaldata:
 
-- 1) rasedus-, sünnitus- või lapsehoolduspuhkusel viibijale;
+- 1) emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel viibijale;
 
 - 2) üle nelja kuu töövõimetuslehel viibijale;
 

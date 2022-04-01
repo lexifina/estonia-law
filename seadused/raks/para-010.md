@@ -10,4 +10,4 @@
 
 (5) Pärast peatamist ettevõtluse jätkamisel isiku poolt on Tartu Maakohtu registriosakonna keskandmebaasi pidaja ning Maksu- ja Tolliamet kohustatud esitama haigekassale ettevõtluse jätkamise andmed kümne kalendripäeva jooksul. Andmete saamisel jätkub kindlustuskaitse ilma ooteajata.
 
-(6) Käesoleva paragrahvi lõike 4 sätteid ei kohaldata ettevõtluse peatamise korral ajaks, millal kindlustatud isikul oli õigus saada ajutise töövõimetuse hüvitist.
+(6) Käesoleva paragrahvi lõike 4 sätteid ei kohaldata ettevõtluse peatamise korral ajaks, millal kindlustatud isikul oli õigus saada ajutise töövõimetuse hüvitist, ema vanemahüvitist või lapsendaja vanemahüvitist perehüvitiste seaduse alusel.

@@ -55,3 +55,5 @@
 (25) Enne 2018. aasta 1. jaanuari ravikindlustuse seaduse § 43 lõike 3 alusel esitatud taotluste menetlemisele kohaldab haigekassa 2018. aasta 1. jaanuaril jõustunud käesoleva seaduse redaktsiooni.
 
 (25¹) Isiku suhtes, kellel on õigus töövõimetushüvitisele käesoleva seaduse § 56 lõike 1 kohaselt ning kelle töövõimetuslehel märgitud töö- või teenistuskohustustest või majandus- või kutsetegevusest vabastus algas enne 2021. aasta 1. jaanuari, kohaldatakse käesoleva seaduse kuni 2020. aasta 31. detsembrini kehtinud redaktsiooni.
+
+(26) Isikule, kellel tekkis õigus sünnitushüvitisele või lapsendamishüvitisele enne 2022. aasta 1. aprilli, makstakse sünnitushüvitist või lapsendamishüvitist käesoleva seaduse kuni 2022. aasta 31. märtsini kehtinud redaktsiooni alusel.

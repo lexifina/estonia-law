@@ -22,6 +22,6 @@
 
 (3) Kui käesoleva paragrahvi lõike 2 punkti 2 alusel määratud ajaks ametikohale nimetatud ametnik nimetatakse samale ametikohale määratud ajaks järjest rohkem kui kaks korda või kui tema teenistustähtaega pikendatakse rohkem kui üks kord viie aasta jooksul, loetakse ametnik ametikohale nimetatuks määramata ajaks. Isiku nimetamist samale ametikohale loetakse järjestikuseks, kui ametikohalt vabastamise ja ametikohale nimetamise vaheline aeg ei ületa 60 kalendripäeva.
 
-(4) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud tähtaja kulgemine peatub ajaks, kui ametnik viibib rasedus- ja sünnituspuhkusel, lapsendaja puhkusel või lapsehoolduspuhkusel.
+(4) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud tähtaja kulgemine peatub ajaks, kui ametnik viibib emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel.
 
 (5) Ametnikku ei nimetata käesoleva paragrahvi lõike 2 punktides 5 ja 7 nimetatud ametikohale rohkem kui kaheks ametiajaks järjest.

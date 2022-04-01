@@ -1,6 +1,6 @@
-# § 18. Raseda ning rasedus- ja sünnituspuhkuse õigusega töötaja töötingimused
+# § 18. Raseda ning emapuhkuse õigusega töötaja töötingimused
 
-(1) Rasedal ja töötajal, kellel on õigus rasedus- ja sünnituspuhkusele, on õigus nõuda tööandjalt ajutiselt terviseseisundile vastavat tööd, kui töötaja terviseseisund ei võimalda töölepingus ettenähtud tööülesandeid täita kokkulepitud tingimustel.
+(1) Rasedal ja töötajal, kellel on õigus emapuhkusele, on õigus nõuda tööandjalt ajutiselt terviseseisundile vastavat tööd, kui töötaja terviseseisund ei võimalda töölepingus ettenähtud tööülesandeid täita kokkulepitud tingimustel.
 
 (2) Kui tööandjal ei ole võimalik töötajale tema terviseseisundile vastavat tööd anda, võib töötaja tööülesannete täitmisest ajutiselt keelduda.
 
@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud juhtudel makstakse töötajale hüvitist ravikindlustusseaduses ettenähtud tingimustel ja korras.
 
-(5) Rasedus- ja sünnituspuhkuse lõppemisel on naisel õigus kasutada paranenud töötingimusi, millele tal oleks tekkinud õigus äraoleku ajal.
+(5) Emapuhkuse lõppemisel on naisel õigus kasutada paranenud töötingimusi, millele tal oleks tekkinud õigus äraoleku ajal.

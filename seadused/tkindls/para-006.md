@@ -24,4 +24,4 @@
 
 - 2) kui töösuhe selle tööandjaga või ametniku teenistusstaaž kestis üle kümne aasta – 60 kalendripäeva möödumisel arvates töö- või teenistussuhte lõppemisest.
 
-(5) Kindlustatul, kes kasutas käesoleva paragrahvi lõike 1 punktis 2 nimetatud 36 kuu jooksul rasedus- ja sünnituspuhkust, lapsendaja puhkust või lapsehoolduspuhkust, pikendatakse 36-kuulist perioodi puhkusel oldud aja võrra, kui sama aja kohta puuduvad töötuskindlustuse andmekogus andmed töötuskindlustusstaaži kohta.
+(5) Kindlustatul, kes kasutas käesoleva paragrahvi lõike 1 punktis 2 nimetatud 36 kuu jooksul emapuhkust, isapuhkust, lapsendajapuhkust või vanemapuhkust, pikendatakse 36-kuulist perioodi puhkusel oldud aja võrra, kui sama aja kohta puuduvad töötuskindlustuse andmekogus andmed töötuskindlustusstaaži kohta.

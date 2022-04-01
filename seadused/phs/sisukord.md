@@ -18,15 +18,11 @@
 
 - 1. jagu Vanemahüvitise eesmärk ja õigus vanemahüvitisele
 
-- 2. jagu Teatamiskohustus
+- 2. jagu Vanemahüvitise suuruse arvutamine, vanemahüvitise määr ja vanemahüvitise arvutamise erisused
 
-- 3. jagu Vanemahüvitise suuruse arvutamine, vanemahüvitise määr ja selle arvutamise erisused
+- 3. jagu Vanemahüvitise ümberarvutamine
 
-- 4. jagu Vanemahüvitise ümberarvutamine
-
-- 5. jagu Vanemahüvitise määramine, maksmine ja saaja vahetamine
-
-- 6. jagu Vanemahüvitise tagasinõudmine
+- 4. jagu Vanemahüvitise määramine ja maksmine, isikute teatamiskohustus ning vanemahüvitise tagasinõudmine
 
 4. peatükk Elatisabi
 

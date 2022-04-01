@@ -10,4 +10,4 @@
 
 (4) Käesoleva paragrahvi lõike 3 alusel peatunud kindlustuskaitse jätkub järgmisel päeval pärast Maksu- ja Tolliametilt deklareeritud või ettevõtlustulu maksu maksja makstud või deklareeritud ja ettevõtlustulu maksu maksja makstud sotsiaalmaksu miinimumkohustuse täitmist tõendavate andmete saamist.
 
-(5) Käesoleva paragrahvi lõiget 3 ei kohaldata ajavahemikus, millal kindlustatud isikul on õigus saada ajutise töövõimetuse hüvitist.
+(5) Käesoleva paragrahvi lõiget 3 ei kohaldata ajavahemikus, millal kindlustatud isikul on õigus saada ajutise töövõimetuse hüvitist, ema vanemahüvitist või lapsendaja vanemahüvitist perehüvitiste seaduse alusel.
