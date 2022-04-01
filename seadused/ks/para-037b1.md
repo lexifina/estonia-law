@@ -6,7 +6,7 @@
 
 - 2) osalise töövõimega.
 
-(2) Kohtu esimees võib kohtunikul lubada töötada osalise töökoormusega kuni üks aasta ka käesoleva paragrahvi lõikes 1 nimetamata juhul. Enne kohtuniku töökoormuse vähendamise otsustamist kuulab kohtu esimees ära kohtu üldkogu arvamuse.
+(2) Kohtu esimees võib kohtunikul lubada töötada osalise töökoormusega kuni üks aasta ka käesoleva paragrahvi lõikes 1 nimetamata juhul. Nimetatud üheaastast tähtaega võib pikendada kohtuniku põhjendatud taotluse alusel korraga ühe aasta võrra. Enne kohtuniku töökoormuse vähendamise otsustamist kuulab kohtu esimees ära kohtu üldkogu arvamuse.
 
 (3) Taotlus osalise töökoormusega töötamiseks esitatakse kohtu esimehele vähemalt kaks nädalat enne soovitavat osalise töökoormusega töötamise algust. Taotluses märgitakse osalise töökoormusega töötamise põhjus ja aeg. Taotlusele lisatakse dokumendid, mis kinnitavad taotluse aluseks olevaid asjaolusid.
 
