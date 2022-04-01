@@ -32,7 +32,7 @@
 
 (7) Tegevusloa ärakiri tunnistatakse kehtetuks ka juhul, kui tegevusloa ärakirja andja tuvastab, et vedaja on tegevusloa ärakirjale kantud registreerimisnumbriga auto võõrandanud või et auto kasutusleping on lõppenud.
 
-(8) Tegevusloa ärakirja võib kehtetuks tunnistada ka juhul, kui käesoleva seaduse § 31 lõikes 3 sätestatud nõude kohaselt ei ole tagatud auto ja selle haagise õige kasutamine, tehniline korrasolek ja nõuetekohane hoidmine.
+(8) Tegevusloa ärakirja võib kehtetuks tunnistada või selle kehtivuse kindlaksmääratud ajaks peatada ka juhul, kui käesoleva seaduse § 31 lõikes 3 sätestatud nõude kohaselt ei ole tagatud auto või selle haagise õige kasutamine, tehniline korrasolek või nõuetekohane hoidmine.
 
 (9) Lisaks Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1072/2009 artikli 7 lõikes 2 ja artikli 12 lõikes 2 sätestatud alustele tunnistatakse juhitunnistus kehtetuks, kui:
 

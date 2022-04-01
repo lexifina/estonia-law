@@ -4,6 +4,8 @@
 
 - 1) taotleja selle asukoha aadress Eestis, kus taotleja hoiab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 5 punktis a nimetatud dokumente, kui see aadress ei lange kokku taotleja asukoha aadressiga äriregistris või mittetulundusühingute ja sihtasutuste registris;
 
+- 1¹) taotleja tegevjuhi nimi, ning kui tegevjuht ja veokorraldusjuht ei ole sama isik, siis tegevjuhi isikukood või isikukoodi puudumise korral sünniaeg ning kontaktandmetena telefoninumber ja elektronposti aadress;
+
 - 2) veokorraldusjuhiks määratud isiku nimi ja isikukood või selle puudumise korral sünniaeg ning kontaktandmetena telefoninumber ja elektronposti aadress;
 
 - 3) isiku veokorraldusjuhiks määramist kinnitav dokument, millele on kantud või lisatud veokorraldusjuhi allkirjastatud kirjalik nõusolek veokorraldusjuhiks määramise kohta, välja arvatud juhul, kui veokorraldusjuht on füüsilisest isikust ettevõtja ise või äriühingu või mittetulundusühingute ja sihtasutuste registrisse kantud isiku juhatuse liige, kelle esindusõigust ei ole äriregistri või mittetulundusühingute ja sihtasutuste registri andmetel piiratud;
@@ -12,7 +14,7 @@
 
 - 5) kui isik on veokorraldusjuhiks määratud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 4 kohaselt töölepingu või võlaõigusliku lepingu alusel, peavad käesoleva lõike punktis 3 nimetatud veokorraldusjuhiks määramist kinnitavale dokumendile olema kantud või lisatud andmed sõlmitud lepingu liigi, osapoolte, sõlmimise kuupäeva ja kehtivusaja kohta;
 
-- 6) kirjalik kinnitus, et taotleja vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 5 punktis c sätestatud nõuetele.
+- 6) kirjalik kinnitus, et taotleja vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 5 lõike 1 punktis f sätestatud nõuetele.
 
 (2) Tegevusloa ärakirja taotlemiseks esitatakse tegevusloa ärakirja andjale järgmised andmed ja dokumendid:
 
@@ -22,7 +24,7 @@
 
 - 3) selle auto registreerimisnumber, mille kohta tegevusloa ärakirja taotletakse;
 
-- 4) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 7 lõikes 1 või 2 sätestatud dokumendid, kui taotleja finantssuutlikkust tõendavad andmed ei ole äriregistrist elektrooniliselt kättesaadavad;
+- 4) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 7 lõikes 1, 2 või 2a sätestatud dokumendid, kui taotleja finantssuutlikkust tõendavad andmed ei ole äriregistrist elektrooniliselt kättesaadavad;
 
 - 5) auto registreerimistunnistus või selle ärakiri, kui tegevusloa ärakirja taotletakse mõne teise Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni ametlikus registris registreeritud auto kohta;
 

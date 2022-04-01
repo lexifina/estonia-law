@@ -6,6 +6,8 @@
 
 - 2) juriidilisest isikust taotleja puhul nimi ja registrikood, asutamisel oleva juriidilise isiku puhul registrikoodi asemel juriidilise isiku asutamist tõendava dokumendi, eelkõige asutamislepingu või asutamisotsuse või vähemalt ühe neist notariaalselt tõestatud koopia, füüsilisest isikust ettevõtja puhul nimi ja registrikood;
 
+- 2¹) taotleja tegevjuhi nimi, ning kui tegevjuht ja veokorraldusjuht ei ole sama isik, siis isikukood või isikukoodi puudumise korral sünniaeg ning kontaktandmetena telefoninumber ja elektronposti aadress;
+
 - 3) kui taotleja soovib, et talle antava loa kehtivusaega piirataks võrreldes käesolevas seaduses ettenähtuga, siis loa soovitud kehtivusaeg;
 
 - 4) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artiklis 7 nimetatud finantssuutlikkust iseloomustavad dokumendid;

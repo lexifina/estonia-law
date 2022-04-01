@@ -14,6 +14,8 @@
 
 (2) Veokorraldusjuhi karistuste arvestamisel võetakse lisaks käesoleva paragrahvi lõikes 1 sätestatule arvesse ka välisriigist saadud karistusandmeid Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 1 punktis b nimetatud raskete rikkumiste kohta. Nimetatud juhul on veokorraldusjuhi hea maine nõue täidetud ka juhul, kui veokorraldusjuhti on karistatud välisriigis toimepandud õigusrikkumise eest, kuid selle kohta tehtud otsuse täitmisest on möödunud karistusregistri seaduse §-s 24 sätestatud karistusandmete kustutamise tähtaeg.
 
+(2¹) Kui veokorraldusjuhti on karistatud käesoleva paragrahvi lõikes 1 nimetatud õigusrikkumise eest, võib tema mainet pidada heaks, kui Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 2 kohase menetluse tulemusel tehakse otsus, et hea maine kaotamine oleks ebaproportsionaalne, ning selle otsuse põhjendused kantakse liiklusjärelevalve infosüsteemi.
+
 (3) Veokorraldusjuht peab olema ametialaselt pädev. Veokorraldusjuhti peetakse ametialaselt pädevaks, kui ta on omandanud vajalikud teadmised sõitjateveo korraldusest ja läbinud sõitjateveo veokorraldusjuhi koolituse, sooritanud kirjaliku lõpueksami ning tal on sellekohane ametipädevuse tunnistus. Veokorraldusjuhi koolitusele võetakse vastu Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 8 lõikes 2 sätestatud nõuetele vastav isik.
 
 (4) Veokorraldusjuhi koolituskursust ei pea läbima isik, kes on vähemalt viis aastat olnud vedaja juures riigisisese sõitjateveo korraldaja ja on sooritanud käesoleva paragrahvi lõikes 3 nimetatud veokorraldusjuhi koolituskursuse kirjaliku lõpueksami.

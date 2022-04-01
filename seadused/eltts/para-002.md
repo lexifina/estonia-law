@@ -20,6 +20,6 @@
 
 (2) Käesolevat seadust ei kohaldata merekaubaveo ettevõtjate laevapere liikme suhtes.
 
-(2¹) Käesoleva seaduse § 2 lõikeid 1¹ ja 1², § 5 lõike 1 punkte 3 ja 7 ning lõikeid 6¹–6³, § 5³ ja § 8 lõiget 6 ei kohaldata autoveosektori suhtes.
+(2¹) [Kehtetu]
 
 (3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.

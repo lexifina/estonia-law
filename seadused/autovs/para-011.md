@@ -1,12 +1,14 @@
 # § 11. Nõuded oma kulul korraldatavale autoveole
 
-(1) Käesoleva peatüki sätteid kohaldatakse oma kulul korraldatavale veoseveole auto või autorongiga, mille suurim lubatud täismass ületab 3500 kilogrammi ja mille valmistajakiirus ületab 40 kilomeetrit tunnis, ning oma kulul korraldatavale sõitjateveole bussiga.
+(1) [Kehtetu]
 
-(2) Oma kulul korraldatav veosevedu peab vastama Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1072/2009 artikli 1 lõike 5 punktis d sätestatud nõuetele, kui välislepingus ei ole sätestatud teisiti.
+(2) Oma kulul korraldatav rahvusvaheline veosevedu peab vastama Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1072/2009 artikli 1 lõike 5 punktis d sätestatud nõuetele, kui välislepingus ei ole sätestatud teisiti.
 
-(3) Oma kulul korraldatav sõitjatevedu peab vastama Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1073/2009 artikli 2 lõikes 5 sätestatud nõuetele, kui välislepingus ei ole sätestatud teisiti.
+(2¹) Oma kulul korraldatav riigisisene veosevedu auto või autorongiga, mille suurim lubatud täismass ületab 3500 kilogrammi ja mille valmistajakiirus ületab 40 kilomeetrit tunnis, peab vastama Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1072/2009 artikli 1 lõike 5 punktis d sätestatud nõuetele.
 
-(4) Ettevõtja on kohustatud tõendama, et tema oma kulul korraldatav veosevedu vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1072/2009 artikli 1 lõike 5 punktis d sätestatud nõuetele ning oma kulul korraldatav sõitjatevedu vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1073/2009 artikli 2 lõikes 5 sätestatud nõuetele. Kui nimetatud nõuetele vastavust ei tõendata, loetakse vedu tasuliseks autoveoks.
+(3) Oma kulul korraldatav sõitjatevedu bussiga peab vastama Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1073/2009 artikli 2 lõikes 5 sätestatud nõuetele, kui välislepingus ei ole sätestatud teisiti.
+
+(4) Ettevõtja on kohustatud tõendama, et tema oma kulul korraldatav veosevedu vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1072/2009 artikli 1 lõike 5 punktis d sätestatud nõuetele ning oma kulul korraldatav sõitjatevedu bussiga vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1073/2009 artikli 2 lõikes 5 sätestatud nõuetele. Kui nimetatud nõuetele vastavust ei tõendata, loetakse vedu tasuliseks autoveoks.
 
 (5) Oma kulul autovedu korraldav ettevõtja on kohustatud tagama, et tema juures töölepingu või võlaõigusliku lepingu alusel autovedu teostav autojuht:
 

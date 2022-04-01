@@ -2,7 +2,7 @@
 
 (1) Veokorraldusjuht peab vastama Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artiklis 4 ja käesolevas paragrahvis sätestatud nõuetele.
 
-(2) Veokorraldusjuht vastutab vedaja juures Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 1 punktides a ja b nimetatud valdkondlike nõuete täitmise eest.
+(2) Veokorraldusjuht vastutab vedaja juures Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 1 punktides a ja b nimetatud valdkondlike nõuete täitmise eest riigisisesel ja rahvusvahelisel veoseveol ning kabotaažveol.
 
 (3) Veokorraldusjuhil peab olema hea maine. Veokorraldusjuhi mainet peetakse heaks, kui teda ei ole karistatud:
 
@@ -27,6 +27,8 @@
 (5) Käesoleva paragrahvi lõikes 4 sätestatud alusel teeb otsuse Majandus- ja Kommunikatsiooniministeerium või tema volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
 
 (6) Veokorraldusjuhi hea maine nõudele vastavuse hindamisel võetakse arvesse käesoleva paragrahvi lõikes 3 või 4 nimetatud õigusrikkumise karistusandmeid, mis ei ole karistusregistri seaduse kohaselt sellest registrist kustutatud, või asjaolu, et nimetatud rikkumise toimepanemisel välisriigis ei ole välisriigis tehtud otsuse jõustumisest möödunud karistusregistri seaduse §-s 24 sätestatud karistusandmete kustutamise tähtaeg.
+
+(6¹) Kui veokorraldusjuhti on karistatud käesoleva paragrahvi lõikes 4 nimetatud õigusrikkumise eest, võib tema mainet pidada heaks, kui Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 2 kohase menetluse tulemusel tehakse otsus, et hea maine kaotamine oleks ebaproportsionaalne, ning selle otsuse põhjendused kantakse liiklusjärelevalve infosüsteemi.
 
 (7) Veokorraldusjuht peab olema ametialaselt pädev. Veokorraldusjuhti peetakse ametialaselt pädevaks, kui ta on omandanud vajalikud teadmised autoveo korraldusest, läbinud veoseveo veokorraldusjuhi koolituse ja sooritanud kirjaliku lõpueksami ning tal on sellekohane ametipädevuse tunnistus. Veokorraldusjuhi koolitusele võetakse vastu Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 8 lõikes 2 sätestatud nõuetele vastav isik.
 
