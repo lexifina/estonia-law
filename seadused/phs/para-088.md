@@ -13,3 +13,7 @@
 (6) Käesoleva seaduse § 34 lõiked 1² ja 1³ ning § 44 lõige 1⁵ kehtivad kuni 2022. aasta 31. märtsini.
 
 (7) Käesoleva seaduse § 37 lõiked 4¹–4³ ja § 63⁵ kehtivad kuni 2022. aasta 31. märtsini.
+
+(8) Käesoleva seaduse § 39 lõiked 6¹–6³ ja § 63⁶ kehtivad kuni 2026. aasta 31. detsembrini.
+
+(9) Käesoleva seaduse § 40 lõige 6 kehtib kuni 2024. aasta 9. aprillini.
