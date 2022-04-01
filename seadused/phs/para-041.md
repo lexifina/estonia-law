@@ -1,11 +1,9 @@
-# § 41. Vanemahüvitise arvutamine laste järjestikuse sünni korral
+# § 41. Vanemahüvitise määr
 
-(1) Kui vanemahüvitise taotlejal, kelle lapse sünni vahe eelmise lapse sünniga on lühem kui kolm aastat, on käesoleva seaduse §-de 37–40 alusel arvutatud ühe kalendrikuu keskmine tulu väiksem kui talle eelmisel korral määratud hüvitise arvutamise aluseks olnud tulu või see on sellega võrdne, arvutatakse hüvitise suurus varasemast tulust.
+(1) Ühe kalendrikuu vanemahüvitise määr (edaspidi käesolevas peatükis hüvitise määr) on eelmise kalendriaasta 1. jaanuaril kehtinud töötasu alammäär. Ühe kalendrikuu hüvitise määr kehtestatakse igaks eelarveaastaks riigieelarvega.
 
-(2) Sünnitushüvitist saama õigustatud isikule, kelle vanemahüvitis on arvutatud käesoleva paragrahvi lõike 1 alusel, hüvitatakse alates lapse sünnist vanemahüvitise ja sünnitushüvitise vahe, mis loetakse vanemahüvitiseks.
+(2) Ühe kalendripäeva hüvitise määra arvutamiseks jagatakse ühe kalendrikuu hüvitise määr 30-ga.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud vanemahüvitise ja sünnitushüvitise vahe arvutamisel jagatakse isikule määratud ühe kalendrikuu vanemahüvitise summa 30-ga. Saadud jagatisest lahutatakse ühe kalendripäeva kohta määratud sünnitushüvitis. Saadud vahe korrutatakse kalendripäevade arvuga lapse sünni päevast kuni ravikindlustuse seaduses sätestatud sünnitushüvitise maksmise perioodi lõpupäevani.
+(3) Kui vanemahüvitise taotleja ei saanud arvestusperioodil sotsiaalmaksuga maksustatavat tulu, võrdub ühe kalendripäeva vanemahüvitise suurus ühe kalendripäeva hüvitise määraga.
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud vanemahüvitise ja sünnitushüvitise vahet ei hüvitata perioodi eest, millal vanemale makstakse vanemahüvitist eelmise lapse kohta.
-
-(5) Vanemahüvitise ja sünnitushüvitise vahe hüvitatakse taotlejale pärast vanemahüvitise määramist ühekordse väljamaksena.
+(4) [Kehtetu]

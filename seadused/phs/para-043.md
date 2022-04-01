@@ -1,9 +1,5 @@
-# § 43. Vanemahüvitise ümberarvutamine kalendriaasta vahetumisel või korduval taotlemisel
+# § 43. Vanemahüvitise arvutamine laste järjestikuse sünni korral
 
-(1) Iga kalendriaasta 1. jaanuaril arvutatakse käesoleva seaduse § 37 lõike 5 alusel määratud hüvitis ümber, kui hüvitise suurus on väiksem kui Vabariigi Valitsuse kehtestatud töötasu alammäär. Hüvitist makstakse töötasu alammääras.
+(1) Kui vanemahüvitise taotlejal, kelle lapse sünni vahe eelmise lapse sünniga on lühem kui kolm aastat, on käesoleva seaduse §-de 39–42 alusel arvutatud ühe kalendrikuu keskmine tulu väiksem kui talle eelmisel korral määratud vanemahüvitise arvutamise aluseks olnud tulu või sellega võrdne, arvutatakse vanemahüvitise suurus varasemast tulust.
 
-(2) Iga kalendriaasta 1. jaanuaril arvutatakse käesoleva seaduse § 40 lõike 1, 2 või 5 alusel määratud vanemahüvitis ümber, arvestades Vabariigi Valitsuse kehtestatud töötasu alammäära.
-
-(3) Kui hüvitis on määratud hüvitise ülempiiri suuruses või hüvitise määras, seda kalendriaasta vahetumisel ümber ei arvutata.
-
-(4) Kui vanemahüvitist taotleb sama lapse kohta korduvalt sama isik, siis tema hüvitise suurust ümber ei arvutata.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud juhul rakendatakse ema vanemahüvitisele hüvitise ülempiiri.

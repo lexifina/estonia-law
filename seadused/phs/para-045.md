@@ -1,11 +1,9 @@
-# § 45. Vanemahüvitise saaja vahetamine ning vanemahüvitise maksmise peatamine ja jätkamine
+# § 45. Vanemahüvitise ümberarvutamine kalendriaasta vahetumisel või korduval taotlemisel
 
-(1) Vanemahüvitise saaja vahetamise korral arvutatakse uue taotleja hüvitise suurus tema tulust käesoleva seaduse §-de 37–40 alusel, välja arvatud juhul, kui vanemahüvitis on määratud § 41 lõike 1 alusel.
+(1) Iga kalendriaasta 1. jaanuaril arvutatakse käesoleva seaduse § 42 alusel määratud ühe kalendripäeva vanemahüvitis ümber, kui see on väiksem ühe kalendripäeva vanemahüvitisest, mis on arvutatud töölepingu seaduse § 29 lõike 5 alusel määrusega kehtestatud töötasu alammäära järgi. Ühe kalendripäeva eest makstakse vanemahüvitist, mille suurus on töötasu alammäära ja arvu 30 jagatis.
 
-(2) Vanemahüvitise saaja vahetamise korral rakendatakse uuele taotlejale käesoleva seaduse § 34 lõigetes 1 ja 1¹ sätestatud hüvitise saamise õiguse tekkimise päeval kehtinud hüvitise määra, töötasu alammäära ning hüvitise ülempiiri.
+(2) Ühe kalendripäeva vanemahüvitist, mille suurus on määratud ühe kalendripäeva hüvitise ülempiiri suuruses või ühe kalendripäeva hüvitise määra suuruses, kalendriaasta vahetumisel ümber ei arvutata.
 
-(3) Vanemahüvitise saaja vahetamise korral määratakse vanemahüvitis uuele taotlejale taotluse esitamise kuule järgneva kuu esimesest kuupäevast.
+(3) Kui vanemahüvitist taotleb sama lapse eest korduvalt sama isik, ei arvutata tema ühe kalendripäeva vanemahüvitise suurust ümber, välja arvatud käesoleva paragrahvi lõikes 1 sätestatud juhul.
 
-(4) Pärast lapse 70 päeva vanuseks saamist võib vanemahüvitise saaja esitada Sotsiaalkindlustusametile taotluse vanemahüvitise maksmise peatamiseks või jätkamiseks, arvestades käesoleva seaduse § 34 lõikes 2 nimetatud perioode. Sotsiaalkindlustusamet teatab vanemahüvitise saajale käesoleva seaduse § 34 lõikes 2 nimetatud kasutatud ja kasutamata päevade arvu ning peatab vanemahüvitise maksmise või jätkab vanemahüvitise maksmist.
-
-(5) Vanemahüvitise maksmise jätkamisel vanemahüvitise suurust ümber ei arvutata, välja arvatud käesoleva seaduse §-s 43 sätestatud juhtudel.
+(4) Kui emale on määratud ema vanemahüvitis üle hüvitise ülempiiri, kohaldatakse emale jagatava vanemahüvitise määramisel hüvitise ülempiiri.
