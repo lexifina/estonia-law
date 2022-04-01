@@ -12,7 +12,7 @@
 
 (6) Kui kahjustatud isik oli kindlustusjuhtumi toimumise ajal ajateenistuses, võetakse netotulu arvutamisel aluseks kahjustatud isiku ajateenistuse algusele vahetult eelnenud 12 kalendrikuu jooksul sotsiaalmaksuga maksustatud tulu.
 
-(7) Kui kahjustatud isik oli kindlustusjuhtumi toimumise ajal lapsehoolduspuhkusel, võetakse netotulu arvutamisel aluseks kahjustatud isiku lapsehoolduspuhkuse algusele vahetult eelnenud 12 kalendrikuu jooksul sotsiaalmaksuga maksustatud tulu.
+(7) Kui kahjustatud isik oli kindlustusjuhtumi toimumise ajal vanemapuhkusel, võetakse netotulu arvutamisel aluseks kahjustatud isiku vanemapuhkuse algusele vahetult eelnenud 12 kalendrikuu jooksul sotsiaalmaksuga maksustatud tulu.
 
 (8) Kui käesoleva paragrahvi lõigete 1–7 alusel arvutatud netotulu on väiksem kui Vabariigi Valitsuse kehtestatud töötasu alammäära ja arvu 30 jagatis, loetakse kahjustatud isiku sotsiaalmaksuga maksustatavaks tuluks Vabariigi Valitsuse kehtestatud töötasu alammäära ja arvu 30 jagatis.
 

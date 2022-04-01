@@ -50,7 +50,7 @@
 
 - 2) töötaja või ametniku puhul, kellele on töölepingu seaduse § 43 lõike 4 või 6 alusel kehtestatud lühendatud tööaeg sellel kuul;
 
-- 3) töötaja või ametniku puhul, kes kasvatab vanema või eestkostjana alla kolmeaastast last või kolme või enamat alla 19-aastast last;
+- 3) töötaja või ametniku puhul, kes kasvatab vanemana, vanema abikaasana, lapsendajana, eestkostjana, hoolduspere vanemana või vanema asemel vanemapuhkust kasutava isikuna alla kolmeaastast last või kolme või enamat alla 19-aastast last;
 
 - 4) töötaja või ametniku puhul, keda on nimetatud ravikindlustuse seaduse § 5 lõike 4 punktis 5;
 
