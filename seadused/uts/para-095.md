@@ -12,4 +12,6 @@
 
 - 4) Transpordiamet käesoleva seaduse §-des 85–88 sätestatu menetlemisel;
 
-- 5) Tarbijakaitse ja Tehnilise Järelevalve Amet käesoleva seaduse §-des 86, 89, 90 ja 92–94 sätestatu menetlemisel.
+- 5) Tarbijakaitse ja Tehnilise Järelevalve Amet käesoleva seaduse §-des 86, 89, 90 ja 92–94 sätestatu menetlemisel;
+
+- 6) Tööinspektsioon käesoleva seaduse §-s 87 sätestatu menetlemisel.

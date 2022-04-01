@@ -138,4 +138,6 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 59) Terviseametile isiku üldandmete, tööandja ja ametikoha andmete kohta ravimiseaduse ja tervishoiuteenuste korraldamise seaduse alusel tervishoiutöötaja ja tervishoiuteenuse osutamisel osaleva isiku andmete kandmiseks Terviseameti registritesse, tervishoiuteenuse osutamise aluseks oleva tegevusloa nõuete kontrollimiseks ja tegevusloa andmiseks ning samade andmete kohta nakkushaiguste ennetamise ja tõrje seaduse alusel nakkushaiguse epideemilise leviku korral haiguse leviku ennetamiseks, seireks ja tõrjeks;
 
-- 60) isiku üldandmete, tööandja ja ametikoha andmete kohta tervise infosüsteemi vastutavale ja volitatud töötlejale tervishoiuteenuste korraldamise seaduses sätestatud ülesannete täitmiseks ning tervise infosüsteemi kasutajatele seaduses sätestatud ülesannete täitmiseks, arvestades eriseaduste alusel tervise infosüsteemi andmete töötlemiseks antud ulatust ja eesmärki.
+- 60) isiku üldandmete, tööandja ja ametikoha andmete kohta tervise infosüsteemi vastutavale ja volitatud töötlejale tervishoiuteenuste korraldamise seaduses sätestatud ülesannete täitmiseks ning tervise infosüsteemi kasutajatele seaduses sätestatud ülesannete täitmiseks, arvestades eriseaduste alusel tervise infosüsteemi andmete töötlemiseks antud ulatust ja eesmärki;
+
+- 61) vedaja juures tööd tegevate isikute kohta Majandus- ja Kommunikatsiooniministeeriumile või tema volitatud asutusele autoveoseaduse § 48 lõikes 1¹ ja ühistranspordiseaduse § 77 lõikes 3 sätestatud ülesande täitmiseks.

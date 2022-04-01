@@ -16,7 +16,11 @@
 
 - 7) töölähetusega kaasnevate kulude hüvitamine.
 
-(1¹) Tööandja tagab, et lähetatud autoveosektori töötajale kohaldatakse Eestis kehtestatud töötasu alammäära.
+(1¹) [Kehtetu]
+
+(1²) Tööandja juhendab käesoleva seaduse § 2 lõike 1 punktis 1 sätestatud tingimustele vastavat Eestisse lähetatud sõidukijuhti käesolevast seadusest tulenevate sõidukijuhi lähetamise erisuste arvestamisel.
+
+(1³) Veose saatja, ekspedeerija ning veoseveo tellimisel osalev pea- ja alltöövõtja tagavad, et tellitud veoteenuse teostamisel järgitakse käesoleva seaduse §-des 2¹ ja 5¹ sätestatud nõudeid, mis käsitlevad § 2 lõike 1 punktis 1 sätestatud tingimustele vastavat Eestisse lähetatud sõidukijuhti.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud töötingimustele kohaldatakse lähetatud töötajale töötervishoiu ja tööohutuse seadust. Lähetatud töötajale kohaldatakse töötervishoiu ja tööohutuse seadust ka siis, kui see on talle vähem soodne kui välisriigi seaduse sätted.
 

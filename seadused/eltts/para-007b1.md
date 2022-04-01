@@ -8,7 +8,7 @@
 
 (2) Tööinspektsioon on sissenõudjaks välisriigi poolt Eesti Vabariigile esitatud taotluse korral töötajate lähetamise suhtes kohaldatavate nõuete täitmata jätmise eest rahalise haldusmeetme määramise otsuse täitmiseks esitamisel.
 
-(3) Rahalisest haldusmeetmest piiriülese teavitamise ning selle täitmisele esitamisega seotud andmevahetus toimub siseturu infosüsteemi, mida reguleerib Euroopa Parlamendi ja nõukogu määrus (EL) nr 1024/2012, mis käsitleb siseturu infosüsteemi kaudu tehtavat halduskoostööd ning millega tunnistatakse kehtetuks komisjoni otsus 2008/49/EÜ (IMI määrus) (ELT L 316, 14.11.2012, lk 1–11) (edaspidi siseturu infosüsteem), kaudu ühtse vormi alusel.
+(3) Rahalisest haldusmeetmest piiriülese teavitamise ning selle täitmisele esitamisega seotud andmevahetus toimub siseturu infosüsteemi kaudu ühtse vormi alusel.
 
 (4) Tööinspektsioon võib keelduda välisriigi piiriülese teavitamise ja täitmisele esitamise taotluse vastuvõtmisest, kui:
 

@@ -8,10 +8,10 @@
 
 (4) Vedajale antud tegevusluba ja tegevusloa ärakiri ei kehti vedaja tütarettevõtja suhtes.
 
-(5) Veose saatja või ekspedeerija peab veoseveo tellimisel kontrollima, et veoseveo korraldajal, kellega veoleping sõlmitakse, on:
+(5) Veose saatja, ekspedeerija või veoseveo tellimisel osalev pea- või alltöövõtja, tema juhatuse liige või muu esindaja, kellele oli käesolevas lõikes nimetatud kohustus delegeeritud, peab veoseveo tellimisel kontrollima, et veoseveo korraldajal on:
 
 - 1) käesoleva paragrahvi lõikes 1 nimetatud tegevusluba või
 
 - 2) õigus veoseveo tegevusalal tegutseda, kui tegemist ei ole Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni vedajaga.
 
-(6) Käesoleva paragrahvi lõikes 5 sätestatud nõude täitmiseks on veose saatjal või ekspedeerijal õigus nõuda veoseveo korraldajalt vajalike dokumentide esitamist, kui asjakohased andmed ei ole avalikust registrist elektrooniliselt kättesaadavad.
+(6) Käesoleva paragrahvi lõikes 5 sätestatud nõude täitmiseks on veose saatjal, ekspedeerijal või veoseveo tellimisel osaleval pea- või alltöövõtjal õigus nõuda veoseveo korraldajalt vajalike dokumentide esitamist, kui asjakohased andmed ei ole avalikust registrist elektrooniliselt kättesaadavad.

@@ -14,7 +14,7 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud kirjalikku nõusolekut asendab mootorsõiduki kasutusleping, kui mootorsõiduki omanik ja kasutuseleandja on Eesti äriregistrisse kantud juriidiline isik, kelle põhikirjaliseks tegevuseks on mootorsõidukite rentimine, liisimine või üürimine. Kasutusleping peab sisaldama käesoleva seaduse § 89 lõikes 1 nimetatud andmeid.
 
-(6) Veoseveol peavad juhil lisaks käesolevas paragrahvis nimetatud dokumentidele olema kaasas veose saatedokumendid, mis võivad olla ka elektroonsed.
+(6) [Kehtetu]
 
 (6¹) Kui alarmsõidukijuhil on kaasas isikut tõendav dokument, ei ole käesoleva seaduse §-s 84¹ nimetatud koolitustunnistuse kaasaskandmine kohustuslik, kui koolitustunnistuse andmed on kantud liiklusregistrisse. Kui alarmsõidukijuhi koolitustunnistuse andmed ei ole kantud liiklusregistrisse, peab juhil olema vastav koolitustunnistus kaasas.
 

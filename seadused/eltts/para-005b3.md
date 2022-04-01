@@ -10,6 +10,8 @@
 
 (3) Kui tööandja asendab ühe lähetatud töötaja teise samas kohas sama tööülesannet täitva lähetatud töötajaga, liidetakse töötajate lähetuste kestused.
 
+(3¹) Käesoleva seaduse § 2 lõike 1 punktis 1 sätestatud tingimustele vastava Eestisse lähetatud sõidukijuhi lähetamine lõppeb, kui sõidukijuht lahkub rahvusvahelise veose- või sõitjateveo käigus Eesti territooriumilt. Sõidukijuhi lähetusperioode ei liideta.
+
 (4) Et välja selgitada, kas tegemist on sama tööülesande täitmisega samas kohas käesoleva paragrahvi lõike 3 tähenduses, võetakse muu hulgas arvesse osutatava teenuse või tehtava töö laadi ning asjakohasel juhul töö tegemise aadressi.
 
 (5) Kasutajaettevõtja teavitab käesoleva seaduse § 2 lõike 1 punktis 3 nimetatud tööandjat töötingimustest, mida pikaajalises lähetuses viibivale töötajale kohaldatakse.

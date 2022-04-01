@@ -20,7 +20,7 @@
 
 (10) Ohtliku veose autoveol peavad autojuhil kaasas olema:
 
-- 1) veose saatedokumendid, mille veose kirjelduse osast selgub veose ADR-i nõuete kohane nimetus, ÜRO number, ohumärgise number ja pakendigrupp, kui ADR-i nõuetes ei ole sätestatud teisiti;
+- 1) veodokument, mille veose kirjelduse osast selgub veose ADR-i nõuete kohane nimetus, ÜRO number, ohumärgise number ja pakendigrupp, kui ADR-i nõuetes ei ole sätestatud teisiti;
 
 - 2) ADR-i kohased õnnetusjuhtumi ja hädapeatumise korral tegutsemise kirjalikud juhised;
 
@@ -28,7 +28,7 @@
 
 - 4) ohtliku veose autoveole lubamise tunnistus, kui selle olemasolu on nõutav.
 
-(11) Veose elektrooniliste saatedokumentide kasutamisel peab veose saatja olema veebikeskkonnas autenditud või peavad saatedokumendid olema digitaalselt allkirjastatud ning nende kasutamisel peab autojuht riikliku järelevalve teostajale tagama saatedokumentide elektroonilise kättesaadavuse.
+(11) Elektroonilise veodokumendi kasutamisel peab veose saatja olema veebikeskkonnas autenditud või peab veodokument olema digitaalselt allkirjastatud ning nende kasutamisel peab autojuht riikliku järelevalve teostajale tagama veodokumendi elektroonilise kättesaadavuse.
 
 (12) Valdkonna eest vastutav minister võib ühineda või sõlmida ADR-i artikli 4 lõike 3 kohase kahe- või mitmepoolse erikokkuleppe, milles nähakse ette, et:
 

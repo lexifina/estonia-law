@@ -6,7 +6,7 @@
 
 (3) Veose saatja peab veose vedamiskindlalt paigutama, kinnitama ja katma, arvestades liiklusseaduse § 34 lõigetes 6, 8, 11, 12 ja 13¹ sätestatud ning lõike 16 alusel kehtestatud nõudeid.
 
-(4) Veose saatja vastutab, et tema paigutatud veose tegelik mass ja mõõtmed vastaksid veose saatedokumentides märgitule, ning tagab, et veosega mootorsõiduki, selle haagise või autorongi tegelik mass ja mõõtmed vastaksid liiklusseaduse §-ga 80 ja selle alusel kehtestatud nõuetele.
+(4) Veose saatja vastutab, et tema paigutatud veose tegelik mass ja mõõtmed vastaksid veodokumendis märgitule, ning tagab, et veosega mootorsõiduki, selle haagise või autorongi tegelik mass ja mõõtmed vastaksid liiklusseaduse §-ga 80 ja selle alusel kehtestatud nõuetele.
 
 (5) Käesoleva paragrahvi lõiget 3 ei kohaldata veose saatjale, kui veolepingu kohaselt paigutab, kinnitab või katab veose veoseveo korraldaja.
 
