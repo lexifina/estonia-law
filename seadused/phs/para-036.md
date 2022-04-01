@@ -1,13 +1,9 @@
-# § 36. Sotsiaalmaksu maksja teatamiskohustus
+# § 36. Isa vanemahüvitis
 
-(1) Sotsiaalmaksu maksja on kohustatud andma vanemahüvitise saaja nõudel talle tõendi sotsiaalmaksuga maksustatava tulu väljamaksmise kohta või edastama selle Sotsiaalkindlustusametile:
+(1) Isa vanemahüvitise saamise õigus on lapse isal. Kui lapse isa on surnud, ei täida perekonnaseadusest tulenevat kohustust last kasvatada ja tema eest hoolitseda või esitab Sotsiaalkindlustusametile kirjaliku teate isa vanemahüvitisest loobumise kohta, on isa vanemahüvitise saamise õigus ema abikaasal või registreeritud elukaaslasel.
 
-- 1) esimesel hüvitise maksmise kalendrikuul hüvitise saamise õiguse tekkimisele eelnenud kalendrikuude eest saadud tulu kohta;
+(2) Isal tekib isa vanemahüvitise saamise õigus 30 päeva enne arsti või ämmaemanda määratud lapse eeldatavat sünnikuupäeva. Isa vanemahüvitist on õigus saada 30 kalendripäeva.
 
-- 2) pärast hüvitise saamise õiguse lõppemist saadud tulu kohta, kui hüvitise maksmise kalendrikuul on tulu saadud perioodi eest, mis järgneb hüvitise saamise õiguse lõppemisele;
+(3) Isikul, kellel on õigus saada isapuhkust, on õigus isa vanemahüvitisele üksnes isapuhkuse kasutamise perioodil, kui isapuhkuse andmed on kantud töötamise registrisse.
 
-- 3) pärast vanemahüvitise maksmise peatamist saadud tulu kohta, kui vanemahüvitise maksmise jätkamise kalendrikuul on tulu saadud selle perioodi eest, kui vanemahüvitise maksmine oli peatatud.
-
-(1¹) Sotsiaalmaksu maksja esitab käesolevas paragrahvis loetletud andmed vanemahüvitise saaja kohta Sotsiaalkindlustusametile elektrooniliselt.
-
-(2) Käesoleva paragrahvi lõikes 1 nimetatud Sotsiaalkindlustusametile edastatava sotsiaalmaksu maksja tõendi andmekoosseisu kehtestab valdkonna eest vastutav minister määrusega.
+(4) Isa vanemahüvitist võib maksta iga lapse kohta kuni lapse kolmeaastaseks saamiseni. Vanemahüvitist ei maksta samal ajal kahe või enama lapse eest. Mitmike sünni puhul makstakse isale täiendavat vanemahüvitist käesoleva paragrahvi lõikes 2 sätestatud ulatuses.

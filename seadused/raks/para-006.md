@@ -8,4 +8,4 @@
 
 (4) Käesoleva seaduse § 5 lõike 2 punktides 1 ja 2 nimetatud isikute kindlustuskaitse peatub kahe kuu möödumisel töötamise registrisse kantud töötamise peatumise alguskuupäevast, välja arvatud poolte kokkuleppel antava tasustamata puhkuse korral, kui isiku eest makstakse sotsiaalmaksu vastavalt sotsiaalmaksuseadusele, ja jätkub töötamise registrisse kantud töötamise peatumise lõppkuupäevale järgnevast päevast.
 
-(5) Käesoleva paragrahvi lõiget 4 ei kohaldata ajavahemikus, millal kindlustatud isikul on õigus saada ajutise töövõimetuse hüvitist.
+(5) Käesoleva paragrahvi lõiget 4 ei kohaldata ajavahemikus, millal kindlustatud isikul on õigus saada ajutise töövõimetuse hüvitist, ema vanemahüvitist või lapsendaja vanemahüvitist perehüvitiste seaduse alusel.

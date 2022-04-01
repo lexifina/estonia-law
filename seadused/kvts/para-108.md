@@ -6,4 +6,4 @@
 
 (3) Puhkusele lubamata jätmise või puhkuse katkestamise tõttu kasutamata jäänud puhkuse osa antakse vahetult puhkuse kasutamist takistava asjaolu äralangemisel või poolte kokkuleppel muul ajal.
 
-(4) Puhkusele lubamisest ei või keelduda ja puhkust katkestada, kui tegevväelane on lubatud rasedus- ja sünnituspuhkusele, isa-, lapsendaja-, lapsehooldus- või õppepuhkusele või käesoleva seaduse § 107 alusel antud erakorralisele puhkusele.
+(4) Puhkusele lubamisest ei või keelduda ega puhkust katkestada, kui tegevväelane on lubatud emapuhkusele, isapuhkusele, lapsendajapuhkusele, vanemapuhkusele või õppepuhkusele või käesoleva seaduse § 107 alusel antud erakorralisele puhkusele.

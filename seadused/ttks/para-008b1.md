@@ -12,6 +12,6 @@
 
 (6) Pikaajalise asendamise korral asendab perearsti tervishoiutöötaja, kellel on perearsti kvalifikatsioon, või peremeditsiini residentuuris õppiv arst-resident.
 
-(7) Pikaajaline asendamine võib kesta kuni üks aasta, erialase enesetäiendamisega seotud koolituse korral kuni kaks aastat ja lapsehoolduspuhkuse korral lapsehoolduspuhkuse lõppemiseni.
+(7) Pikaajaline asendamine võib kesta kuni üks aasta, erialase enesetäiendamisega seotud koolituse korral kuni kaks aastat ja vanemapuhkuse korral vanemapuhkuse lõppemiseni.
 
 (8) Perearsti asendaja on kohustatud viivitamatult kirjalikku taasesitamist võimaldavas vormis teavitama perearsti ja Terviseametit perearsti asendamise ennetähtaegsest või erakorralisest lõppemisest.

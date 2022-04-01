@@ -24,6 +24,6 @@
 
 (4) Käesoleva paragrahvi lõike 1 punktis 6 sätestatud alusel võimaldatud tegevteenistuse peatumise kestus ei või ületada kolme aastat. Tegevväelase tegevteenistussuhte võib peatada rahvusvahelisel tsiviilmissioonil osalemise ajaks, kui eelmisest samalaadsest tegevteenistussuhte peatumisest on möödunud peatatud ajast kaks korda pikem aeg.
 
-(5) Tegevteenistussuhte peatumine ei või ületada tegevteenistusse võtmise käskkirjas ettenähtud tegevteenistuse lõpptähtaega, välja arvatud juhul, kui tegevväelane on rasedus- ja sünnituspuhkusel, lapsehooldus- või lapsendajapuhkusel. Rasedus- ja sünnituspuhkusel, lapsehooldus- või lapsendajapuhkusel viibiva tegevväelase määratud ajaga tegevteenistuse lõpptähtaeg lükkub puhkusel viibitud aja võrra edasi.
+(5) Tegevteenistussuhte peatumine ei või ületada tegevteenistusse võtmise käskkirjas ettenähtud tegevteenistuse lõpptähtpäeva, välja arvatud juhul, kui tegevväelane on emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel. Emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel viibiva tegevväelase määratud ajaga tegevteenistuse lõpptähtpäev lükkub puhkusel viibitud aja võrra edasi.
 
 (6) Tegevteenistussuhte peatumise ajal tegevväelasele palka ei maksta, kui seaduses ei ole sätestatud teisiti.

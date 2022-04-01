@@ -2,7 +2,9 @@
 
 (1) Konkursikomisjon peatab otsusega kohtunikuabi ettevalmistuskava täitmise:
 
-- 1) rasedus- ja sünnituspuhkuse ajaks ning ajaks, kui kohtunikuabi ettevalmistuskava täitjal on õigus olla lapsehoolduspuhkusel, kuid mitte kauemaks, kui lapse kolmeaastaseks saamiseni;
+- 1) emapuhkuse ja isapuhkuse ajaks ning ajaks, kui kohtunikuabi ettevalmistuskava täitjal on õigus olla vanemapuhkusel, kuid mitte kauemaks kui lapse kolmeaastaseks saamiseni;
+
+- 1¹) lapsendajapuhkusel viibimise ajaks;
 
 - 2) aja- või asendusteenistuses viibimise ajaks;
 

@@ -14,6 +14,6 @@ Välisesinduse diplomaatiliselt ametikohalt tagasikutsumise aluseks võib olla:
 
 - 6) diplomaadi üleviimine teisele ametikohale;
 
-- 7) diplomaadi lapsehoolduspuhkusele jäämine;
+- 7) diplomaadi vanemapuhkusele jäämine;
 
 - 8) diplomaadi teenistusest vabastamine.

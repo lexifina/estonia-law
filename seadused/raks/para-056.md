@@ -12,4 +12,4 @@
 
 (2) Kui haigushüvitise maksmise kohustuse aluseks on töötaja terviseseisundile vastava töö andmine töölepingu seaduse § 18 lõike 1 alusel või ametniku teenistustingimuste ajutine kergendamine avaliku teenistuse seaduse § 48 lõike 1 alusel, siis arvutatakse hüvitist esimesest päevast, millal töötaja asus tegema terviseseisundile vastavat tööd või ametnik asus teenistusse kergendatud teenistustingimuste alusel.
 
-(3) Õigus saada hooldushüvitist, sünnitushüvitist ja lapsendamishüvitist tekib töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse esimesest päevast alates.
+(3) Õigus saada hooldushüvitist tekib töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse esimesest päevast alates.

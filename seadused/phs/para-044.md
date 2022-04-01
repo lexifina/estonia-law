@@ -1,23 +1,23 @@
-# § 44. Vanemahüvitise määramine ja maksmine
+# § 44. Vanemahüvitise ümberarvutamine
 
-(1) Vanemahüvitis määratakse käesoleva seaduse § 34 lõikes 1 sätestatud hüvitise saamise õiguse tekkimise päevast, kui hüvitise taotlemiseks vajalikud dokumendid on esitatud kuue kuu jooksul hüvitise saamise õiguse tekkimise päevast arvates.
+(1) Kui vanemahüvitise saaja saab vanemahüvitise maksmise kalendrikuul sotsiaalmaksuga maksustatavat tulu, mis on suurem kui pool hüvitise ülempiirist, sealhulgas teisest Euroopa Majanduspiirkonna lepinguriigist või Šveitsi Konföderatsioonist, välja arvatud füüsilisest isikust ettevõtja ettevõtlustulu, (edaspidi tulu) vähendatakse vanemahüvitist.
 
-(1¹) Vanemahüvitist ei või määrata lühemaks perioodiks kui üks kalendrikuu, välja arvatud vanemahüvitise määramise algus- ja lõpukuul ning isa täiendava vanemahüvitise puhul.
+(2) Vanemahüvitise vähendamiseks korrutatakse ühe kalendripäeva hüvitise määr nende päevade arvuga, mille eest vanemahüvitis on arvutatud.
 
-(1²) Isa täiendav vanemahüvitis määratakse ja makstakse ühes osas või osade kaupa vastavalt isiku soovile.
+(3) Vanemahüvitisest lahutatakse poolt hüvitise ülempiiri ületav tuluosa, mis on jagatud kahega. Saadud tulemus ei või olla väiksem kui käesoleva paragrahvi lõikes 2 sätestatud hüvitise määra alusel arvutatud vanemahüvitis.
 
-(1³) Kui isa esitab taotluse isa täiendava vanemahüvitise määramiseks ja maksmiseks enne lapse sündi, määratakse ja makstakse isa täiendav vanemahüvitis viie tööpäeva jooksul, kui on täidetud järgmised tingimused:
+(4) Kui sotsiaalmaksu maksja süü tõttu makstakse vanemahüvitise maksmise kalendrikuul vanemahüvitise saajale õigel ajal maksmata jäänud sotsiaalmaksuga maksustatavat tulu, on Sotsiaalkindlustusametil õigus vanemahüvitise saaja esitatud tõendite alusel lugeda sotsiaalmaksuga maksustatav tulu väljamakstuks sellel kalendrikuul, millal sotsiaalmaksu maksja oleks pidanud selle tulu tegelikult välja maksma.
 
-- 1) lapse andmed on esitatud rahvastikuregistrisse;
+(5) Käesoleva paragrahvi lõikes 1 sätestatud vanemahüvitise vähendamist ei rakendata järgmise tulu suhtes:
 
-- 2) Sotsiaalkindlustusamet on edastanud isapuhkuse kasutamise perioodi kohta andmed töötamise registrisse.
+- 1) esimesel vanemahüvitise maksmise kalendrikuul vanemahüvitise saamise õiguse tekkimise kuule eelnenud kalendrikuude eest saadud tulu;
 
-(1⁴) Kui käesoleva paragrahvi lõikes 1³ nimetatud isikul puudub isapuhkuse kasutamise õigus, kontrollib Sotsiaalkindlustusamet, et lõike 1³ punktis 1 nimetatud tingimus on täidetud.
+- 2) pärast vanemahüvitise saamise õiguse lõppemist saadud tulu, kui vanemahüvitise maksmise kalendrikuul on tulu saadud selle perioodi eest, mis järgneb vanemahüvitise saamise õiguse lõppemisele;
 
-(1⁵) Kui laps sünnib surnult ja lapse isa kasutab isa täiendavat vanemahüvitist käesoleva seaduse § 34 lõike 1¹ või 1² kohaselt, siis Sotsiaalkindlustusamet määrab ja maksab isa täiendava vanemahüvitise pärast seda, kui on saanud tervishoiuteenuse osutaja kinnitatud andmed lapse surmakuupäeva kohta ja edastanud vajaduse korral isapuhkuse kasutamise perioodi kohta andmed töötamise registrisse.
+- 3) töötuskindlustuse seaduse alusel tööandja maksejõuetuse korral makstav hüvitis, kui see makstakse välja vanemahüvitise maksmise kalendrikuul;
 
-(2) Vanemahüvitise hilisemal taotlemisel määratakse hüvitis tagantjärele, kuid kõige rohkem taotluse esitamise kuule eelnenud kuue kalendrikuu eest.
+- 4) enne vanemahüvitise saamise õiguse tekkimist saamata jäänud tulu, mis makstakse välja vanemahüvitise maksmise kalendrikuul, kui hilisem maksmine toimus sotsiaalmaksu maksja süül;
 
-(3) Vanemahüvitise maksmise kalendrikuu on kuu, mille eest hüvitist makstakse. Hüvitis makstakse välja igas kuus eelmise kalendrikuu eest.
+- 5) tulu, mille isik teenis ajavahemikul vanemahüvitise maksmise peatamisest kuni selle jätkamiseni.
 
-(4) Kui isiku suhtes on jõustunud kohtuotsus vangistusega karistamise kohta ning vangistus on pööratud täitmisele, peatatakse vanemahüvitise maksmine karistuse kandmise ajaks.
+(6) Käesolevas paragrahvis sätestatut ei kohaldata ema vanemahüvitise ja isa vanemahüvitise maksmisel.

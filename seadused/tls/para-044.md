@@ -8,7 +8,7 @@
 
 (4) Tööandja võib töötajalt vastavalt hea usu põhimõttele nõuda ületunnitöö tegemist tööandja ettevõtte või tegevusega seotud ettenägematute asjaolude tõttu, eelkõige kahju tekkimise ärahoidmiseks.
 
-(5) Käesoleva paragrahvi lõikes 4 sätestatud ületunnitöö tegemist ei saa nõuda alaealiselt, rasedalt ja töötajalt, kellel on õigus rasedus- ja sünnituspuhkusele.
+(5) Käesoleva paragrahvi lõikes 4 sätestatud ületunnitöö tegemist ei saa nõuda alaealiselt, rasedalt ja töötajalt, kellel on õigus emapuhkusele.
 
 (6) Tööandja hüvitab ületunnitöö vaba ajaga ületunnitöö ajaga võrdses ulatuses, kui ei ole kokku lepitud ületunnitöö hüvitamist rahas.
 

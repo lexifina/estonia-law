@@ -14,7 +14,7 @@
 
 - 2) käesoleva paragrahvi lõike 1 punktis 2 sätestatud juhul iga kalendrikuu eest, millal kindlustatule maksti tasu, millelt on kinni peetud töötuskindlustusmakse.
 
-(2²) Töötuskindlustusstaažina ei arvestata perioodi, millal isik kasutas rasedus- ja sünnituspuhkust, lapsendaja puhkust, lapsehoolduspuhkust, poolte kokkuleppel antavat tasustamata puhkust, oli ajutiselt töövõimetu ravikindlustuse seaduse tähenduses või viibis aja- või asendusteenistuses, välja arvatud periood, millal isikul tekib töötuskindlustusstaaž käesoleva paragrahvi lõike 1 või 2 kohaselt.
+(2²) Töötuskindlustusstaažina ei arvestata perioodi, millal isik kasutas emapuhkust, isapuhkust, lapsendajapuhkust või vanemapuhkust, poolte kokkuleppel antavat tasustamata puhkust, oli ajutiselt töövõimetu ravikindlustuse seaduse tähenduses või viibis aja- või asendusteenistuses, välja arvatud periood, millal isikul tekib töötuskindlustusstaaž käesoleva paragrahvi lõike 1 või 2 kohaselt.
 
 (2³) Töötuskindlustusstaažina ei arvestata perioodi, millal isik töötas ajutiselt tööturuteenuste ja -toetuste seaduse § 4² tähenduses.
 

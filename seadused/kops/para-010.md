@@ -2,7 +2,7 @@
 
 (1) Kohustatud isikule, kes on kuni kolmeaastast Eestis elavat last kasvatav vanem, vanema abikaasa, eestkostja või hoolduspere vanem sotsiaalhoolekande seaduse § 45⁵ lõike 2 tähenduses (edaspidi käesolevas paragrahvis vanem), eraldatakse riigieelarvest kohustuslikku pensionifondi (edaspidi käesolevas peatükis pensionifond) sissemaksete tegemiseks täiendavalt 4% Eesti keskmisest sotsiaalmaksuga maksustatavast ühe kalendrikuu tulust (edaspidi täiendav sissemakse) iga kuni kolmeaastase lapse kohta. Täiendavat sissemakset pensionifondi tehakse korraga ühe vanema eest.
 
-(2) Eesti keskmise sotsiaalmaksuga maksustatava ühe kalendrikuu tulu arvutab Sotsiaalkindlustusamet vastavalt perehüvitiste seaduse §-le 38.
+(2) Eesti keskmise sotsiaalmaksuga maksustatava ühe kalendrikuu tulu arvutab Sotsiaalkindlustusamet vastavalt perehüvitiste seaduse § 40 lõikele 2.
 
 (2¹) Sotsiaalkindlustusamet kontrollib sotsiaalkaitse infosüsteemi kantud andmete alusel käesolevas paragrahvis sätestatud isikute vastavust täiendavate sissemaksete saamise tingimustele ja teavitab isikuid täiendavate sissemaksete saamise õiguse tekkimisest. Sotsiaalkindlustusamet saadab isikutele sellekohase teavituse isikute e-posti aadressidele või sotsiaalseadustiku üldosa seaduse § 27 lõike 1 punktides 2 ja 3 nimetatud viisil.
 

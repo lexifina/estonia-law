@@ -14,6 +14,6 @@ Välisesindusest tagasikutsumise aluseks võib olla:
 
 - 6) haldusteenistuja üleviimine teisele teenistuskohale;
 
-- 7) haldusteenistuja lapsehoolduspuhkusele jäämine;
+- 7) haldusteenistuja vanemapuhkusele jäämine;
 
 - 8) haldusteenistuja Välisministeeriumi teenistusest vabastamine.

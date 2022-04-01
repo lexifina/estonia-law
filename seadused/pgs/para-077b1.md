@@ -12,7 +12,7 @@
 
 - 4) valdab eesti keelt keeleseaduses sätestatud keeleoskustasemel C1.
 
-(3) Kõrghariduse tasemel toimuva koolituse lõpetamise aastal rasedus- ja sünnituspuhkusel viibiva isiku, ajateenistusse kutsutud kaitseväekohustuslase või välisriigis logopeedi-, eripedagoogi-, koolipsühholoogi- või sotsiaalpedagoogipraktikal viibinud isiku õigus taotleda tugispetsialisti lähtetoetust pikeneb vastavalt rasedus- ja sünnituspuhkuse ning lapsehoolduspuhkuse aja, aja- või asendusteenistuses viibimise aja või logopeedi-, eripedagoogi-, koolipsühholoogi- või sotsiaalpedagoogipraktika kestuse võrra.
+(3) Kõrghariduse tasemel toimuva koolituse lõpetamise aastal emapuhkusel, isapuhkusel, vanemapuhkusel või lapsendajapuhkusel viibiva isiku, ajateenistusse kutsutud kaitseväekohustuslase või välisriigis logopeedi-, eripedagoogi-, koolipsühholoogi- või sotsiaalpedagoogipraktikal viibinud isiku õigus taotleda tugispetsialisti lähtetoetust pikeneb vastavalt emapuhkuse, isapuhkuse, vanemapuhkuse või lapsendajapuhkuse aja, aja- või asendusteenistuses viibimise aja või logopeedi-, eripedagoogi-, koolipsühholoogi- või sotsiaalpedagoogipraktika kestuse võrra.
 
 (4) Tugispetsialisti lähtetoetuse suurus sätestatakse iga-aastases riigieelarve seaduses.
 

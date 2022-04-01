@@ -20,4 +20,4 @@
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud juhtudel hüvitatakse tegevväelasele tehtud töö vaba aja andmisega või rahas, arvestades täidetud ülesande keerukust ja ülesande täitmiseks kulunud aega. Hüvitamise ulatuse ja korra kehtestab Kaitseväe juhataja.
 
-(4) Käesolevat paragrahvi ei kohaldata tegevväelasele, kes on rase või kellel on õigus rasedus- ja sünnituspuhkusele.
+(4) Käesolevat paragrahvi ei kohaldata tegevväelasele, kes on rase või kellel on õigus emapuhkusele.

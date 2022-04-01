@@ -12,9 +12,9 @@
 
 - 5) kindlustatud isikult elundi või vereloome tüvirakkude eemaldamine teisele isikule raviotstarbeliseks ülekandmiseks, mille puhul raviv arst on määranud, et kindlustatud isik ei ole selle tõttu ajutiselt võimeline töötama oma töö- või ametikohal või jätkama oma ülesannete täitmist või majandus- või kutsetegevust.
 
-(2) Kindlustusjuhtum, mille puhul makstakse kindlustatud isikule sünnitushüvitist, on kindlustatud isiku rasedus- ja sünnituspuhkus. Sünnitushüvitist makstakse käesoleva seaduse § 5 lõike 2 punktides 4, 5 ja 5¹ ning lõigetes 3 ja 3¹ nimetatud isikutele ilma rasedus- ja sünnituspuhkuseta.
+(2) [Kehtetu]
 
-(3) Kindlustusjuhtum, mille puhul makstakse kindlustatud isikule lapsendamishüvitist, on kindlustatud isiku lapsendamispuhkus. Lapsendamishüvitist makstakse käesoleva seaduse § 5 lõike 2 punktides 4, 5 ja 5¹ ning lõigetes 3 ja 3¹ nimetatud isikutele ilma lapsendamispuhkuseta.
+(3) [Kehtetu]
 
 (4) Kindlustusjuhtum, mille esinemisel makstakse kindlustatud isikule hooldushüvitist, on:
 

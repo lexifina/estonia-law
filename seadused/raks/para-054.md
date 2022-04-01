@@ -10,9 +10,9 @@
 
 - 3) [Kehtetu]
 
-- 4) 100 protsenti rasedus- ja sünnituspuhkuse korral;
+- 4) [Kehtetu]
 
-- 5) 100 protsenti lapsendamispuhkuse korral;
+- 5) [Kehtetu]
 
 - 6) 100 protsenti kutsehaigusest tingitud või tööõnnetuse tagajärjel tekkinud haigestumise või vigastuse korral;
 

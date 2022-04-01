@@ -8,7 +8,7 @@
 
 (4) Summeeritud tööaja arvestuse korral on ületunnitöö arvestusperioodi tööaega ületav teenistusülesannete täitmine.
 
-(5) Ületunnitöö tegemist ei tohi nõuda ametnikult, kes on rase või kellel on õigus rasedus- ja sünnituspuhkusele. Ületunnitöö nõudmisel peab ametiasutus arvestama muid olulisi asjaolusid, mis võiksid takistada ületunnitöö tegemist, sealhulgas asjaolu, et ametnik kasvatab alla kolmeaastast või puudega alaealist last.
+(5) Ületunnitöö tegemist ei tohi nõuda ametnikult, kes on rase või kellel on õigus emapuhkusele. Ületunnitöö nõudmisel peab ametiasutus arvestama muid olulisi asjaolusid, mis võiksid takistada ületunnitöö tegemist, sealhulgas asjaolu, et ametnik kasvatab alla kolmeaastast või puudega alaealist last.
 
 (6) Ametiasutus hüvitab ületunnitöö, makstes ametnikule 1,5-kordset põhipalka või võimaldades ametniku taotlusel talle täiendavat vaba aega ületunnitööga võrdses ulatuses.
 

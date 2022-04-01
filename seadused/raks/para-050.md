@@ -10,8 +10,8 @@
 
 - 1) haigushüvitis;
 
-- 2) sünnitushüvitis;
+- 2) [Kehtetu]
 
-- 3) lapsendamishüvitis;
+- 3) [Kehtetu]
 
 - 4) hooldushüvitis.

@@ -24,6 +24,6 @@
 
 (7) Notari taotlusel ametisoleku peatamise korral kauemaks kui üheks aastaks notari ametikohta ei säilitata ning dokumentide üleandmisele kohaldatakse käesoleva seaduse § 16. Peatamise lõppemisel peab notar kandideerima notari ametikoha täitmise konkursil käesoleva seaduse §-des 7, 8 ja 10 sätestatud korras.
 
-(8) Notari enam kui ühekuuliseks ametikohustuste täitmisest eemalviibimiseks, välja arvatud haiguse, raseduse ja sünnituse ning lapsehoolduspuhkuse korral, kui ametisolekut ei peatata, on nõutav Notarite Koja luba.
+(8) Notari enam kui ühekuuliseks ametikohustuste täitmisest eemalviibimiseks, välja arvatud haiguse, emapuhkuse, isapuhkuse, lapsendajapuhkuse ja vanemapuhkuse korral, kui ametisolekut ei peatata, on nõutav Notarite Koja luba.
 
 (9) Käesoleva paragrahvi lõigetes 2 ja 6 nimetatud juhul on notar kohustatud tagama pooleliolevate ametitoimingute nõuetekohase lõpetamise ning võimaluse tutvuda tema poolt säilitatavate dokumentidega ning saada nende ärakirju.

@@ -1,6 +1,6 @@
 # § 20. Notari asendamine
 
-(1) Notarite Koda nimetab notarile asendaja käesoleva seaduse § 18 lõike 3 punktides 2–4 ja lõikes 8 sätestatud juhtudel ning kui notar viibib ametikohustuste täitmisest eemal rasedus-, sünnitus- ja lapsehoolduspuhkuse tõttu ning tema ametitegevust ei peatata.
+(1) Notarite Koda nimetab notarile asendaja käesoleva seaduse § 18 lõike 3 punktides 2–4 ja lõikes 8 sätestatud juhtudel ning kui notar viibib ametikohustuste täitmisest eemal emapuhkuse, isapuhkuse, lapsendajapuhkuse või vanemapuhkuse tõttu ning tema ametitegevust ei peatata.
 
 (2) Notari taotlusel võib Notarite Koda nimetada notarile alalise asendaja kalendriaastaks. Notari asendajal on lisaks notari asendamisele õigus samaaegselt notariga teha tõestamisseaduse §-s 38 nimetatud kinnitamistoiminguid.
 

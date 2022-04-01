@@ -10,4 +10,4 @@
 
 (5) Füüsilisest isikust ettevõtja tegevuse jätkamise kohta andmete saamisest arvates jätkub füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasa kindlustuskaitse ilma ooteajata.
 
-(6) Käesoleva paragrahvi lõiget 4 ei kohaldata füüsilisest isikust ettevõtja tegevuse peatamise korral ajaks, millal tema abikaasal on õigus saada ajutise töövõimetuse hüvitist.
+(6) Käesoleva paragrahvi lõiget 4 ei kohaldata füüsilisest isikust ettevõtja tegevuse peatamise korral ajaks, millal tema abikaasal on õigus saada ajutise töövõimetuse hüvitist, ema vanemahüvitist või lapsendaja vanemahüvitist perehüvitiste seaduse alusel.

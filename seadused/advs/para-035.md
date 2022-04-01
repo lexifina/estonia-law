@@ -24,7 +24,7 @@
 
 (4) Kui advokatuuri liikmesuse või kutsetegevuse peatamise alus on ära langenud, taastab juhatus liikmesuse või kutsetegevuse õiguse. Vajaduse korral taastab juhatus advokatuuri liikmesuse aukohtumenetluse läbiviimiseks.
 
-(4¹) Liikmesuse peatamine ei vabasta isikut käesoleva seaduse §-s 34¹ sätestatud täiendusõppe kohustusest, välja arvatud isiku astumise korral avalikku teenistusse, valimisel Riigikogu või Euroopa Parlamendi liikmeks või Vabariigi Presidendiks või nimetamisel Vabariigi Valitsuse või Euroopa Komisjoni liikmeks. Lisaks on täiendusõppe kohustusest vabastatud isik, kelle liikmesus on peatatud tervise tõttu või rasedus- ja sünnituspuhkuse ning lapsehoolduspuhkuse ajaks.
+(4¹) Liikmesuse peatamine ei vabasta isikut käesoleva seaduse §-s 34¹ sätestatud täiendusõppe kohustusest, välja arvatud isiku astumise korral avalikku teenistusse, valimisel Riigikogu või Euroopa Parlamendi liikmeks või Vabariigi Presidendiks või nimetamisel Vabariigi Valitsuse või Euroopa Komisjoni liikmeks. Lisaks on täiendusõppe kohustusest vabastatud isik, kelle liikmesus on peatatud tervise tõttu või emapuhkuse, isapuhkuse, lapsendajapuhkuse või vanemapuhkuse ajaks.
 
 (5) Advokaadi kutsetegevuse võib oma otsusega peatada aukohus käesoleva seaduse § 17 lõikes 6 sätestatu alusel.
 
