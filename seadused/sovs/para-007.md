@@ -13,3 +13,5 @@
 (2) Tööandja on kohustatud taotluse esitamisest 15 tööpäeva jooksul andma kirjaliku seletuse oma tegevuse kohta isikule, kes leiab, et teda on käesoleva seaduse § 6 lõikes 2 nimetatud alusel diskrimineeritud.
 
 (3) Töötajal on õigus nõuda tööandjalt selgitust palga arvutamise aluste kohta ja saada muud vajalikku teavet, mille põhjal saab otsustada käesoleva seaduse § 6 lõike 2 punktis 3 nimetatud diskrimineerimise esinemise üle.
+
+(4) Tööandja on kohustatud taotluse esitamisest 15 tööpäeva jooksul andma seletuse isikule, kelle käesoleva seaduse § 11 lõike 3 alusel esitatud taotluse rahuldamisest on keeldutud või paindlikud töötingimused on edasi lükatud.
