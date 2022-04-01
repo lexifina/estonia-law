@@ -6,7 +6,7 @@
 
 - 2) naiste ja meeste võrdne kohtlemine on otsese ja kaudse soolise diskrimineerimise puudumine;
 
-- 3) otsene sooline diskrimineerimine leiab aset, kui ühte isikut koheldakse tema soo tõttu halvemini, kui koheldakse, on koheldud või koheldaks teist isikut samalaadses olukorras. Otsene sooline diskrimineerimine on ka isiku ebasoodsam kohtlemine seoses raseduse ja sünnitamisega, lapsevanemaks olemise, perekondlike kohustuste täitmise või muude soolise kuuluvusega seotud asjaoludega, samuti sooline ja seksuaalne ahistamine ning ahistamise tõrjumisest või ahistamisele alistumisest põhjustatud ebasoodsam kohtlemine;
+- 3) otsene sooline diskrimineerimine leiab aset, kui ühte isikut koheldakse tema soo tõttu halvemini, kui koheldakse, on koheldud või koheldaks teist isikut samalaadses olukorras. Otsene sooline diskrimineerimine on ka isiku ebasoodsam kohtlemine seoses raseduse ja sünnitamisega, lapsevanemaks olemise, perekondlike kohustuste täitmise, sealhulgas märkimisväärset hooldamist või tõsise terviseprobleemi tõttu tuge vajava isiku hooldamise, või muude soolise kuuluvusega seotud asjaoludega, samuti sooline ja seksuaalne ahistamine ning ahistamise tõrjumisest või ahistamisele alistumisest põhjustatud ebasoodsam kohtlemine;
 
 - 4) kaudne sooline diskrimineerimine leiab aset, kui väliselt neutraalne säte, kriteerium, tava või tegevus seab ühest soost isikud, võrreldes teisest soost isikutega, ebasoodsamasse olukorda, välja arvatud juhul, kui kõnealusel sättel, kriteeriumil, taval või tegevusel on objektiivselt põhjendatav õigustatud eesmärk ning selle eesmärgi saavutamise vahendid on asjakohased ja vajalikud;
 

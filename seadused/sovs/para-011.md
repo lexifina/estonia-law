@@ -15,3 +15,5 @@
 - 6) andma regulaarselt töötajatele ja/või nende esindajatele asjakohast teavet meeste ja naiste võrdse kohtlemise kohta organisatsioonis ning võrdõiguslikkuse edendamiseks kasutusele võetud meetmetest.
 
 (2) Tööandja peab koguma soopõhiseid tööalaseid statistilisi andmeid, mis vajadusel võimaldavad asjaomastel institutsioonidel jälgida ja hinnata võrdse kohtlemise põhimõtte järgimist töösuhetes. Andmete kogumise korra ja andmete loetelu kehtestab Vabariigi Valitsus määrusega.
+
+(3) Töötajal on õigus taotleda tööandjalt töö- ja pereelu ühitamise võimalusi, sealhulgas paindlikke töötingimusi, millele tööandja peab mõistliku aja jooksul reageerima.
