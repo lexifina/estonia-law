@@ -30,6 +30,8 @@
 
 - 5¹) huvipiirkonna määramise nõude täitmise kontrollimine;
 
+- 5²) väikese levialaga raadiosagedusi kasutavale juurdepääsupunktile juurdepääsu õiguse andmise nõuete kontrollimine;
+
 - 6) ettevõtjale ja pädevale isikule esitatud nõuete täitmise kontrollimine;
 
 - 7) kasutuses oleva ehitise või selle osa, kus osutatakse avalikkusele suunatud teenust, puudega inimeste erivajadustest tulenevatele nõuetele vastavuse kontrollimine.
