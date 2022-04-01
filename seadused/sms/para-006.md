@@ -2,9 +2,9 @@
 
 (1) Riik või avalik-õiguslik juriidiline isik maksab sotsiaalmaksu järgmiste isikute eest:
 
-- 1) üks Eestis elav ning alla 3-aastast Eestis elavat last kasvatav vanem, eestkostja või hoolduspere vanem või isik, kes kasutab vanema asemel lapsehoolduspuhkust ning kes kasvatab Eestis alla 3-aastast last;
+- 1) üks Eestis elav ja alla kolmeaastast Eestis elavat last kasvatav vanem, vanema abikaasa, lapsendaja, eestkostja või hoolduspere vanem, kellele makstakse ema vanemahüvitist, jagatavat vanemahüvitist või lapsendaja vanemahüvitist perehüvitiste seaduse alusel, arvestades käesoleva paragrahvi lõigetes 2⁶ ja 2⁷ sätestatut;
 
-- 1¹) üks Eestis elav mittetöötav vanem, kes kasvatab kolme või enamat alla 19-aastast Eestis elavat last, kellest vähemalt üks on alla 8-aastane;
+- 1¹) üks Eestis elav mittetöötav vanem, vanema abikaasa, lapsendaja, eestkostja või hoolduspere vanem, kes kasvatab kolme või enamat alla 19-aastast Eestis elavat või välismaal õppimise tõttu perest eemal viibivat last, kellest vähemalt üks on alla 8-aastane, ja kellele makstakse perehüvitiste seaduse § 21 alusel lasterikka pere toetust, või toetuse mittemaksmisel isik, kes on esitanud Sotsiaalkindlustusametile taotluse, et riik maksaks tema eest sotsiaalmaksu;
 
 - 2) välisteenistuse seaduse § 67 ja avaliku teenistuse seaduse § 46 alusel abikaasatasu saav isik;
 
@@ -34,7 +34,7 @@
 
 - 9) sotsiaalhoolekande seaduse § 140 alusel määratud sotsiaaltoetust saav isik;
 
-- 10) üks Eestis elav vanem, eestkostja või hoolduspere vanem, kes kasvatab Eestis seitset või enamat alla 19-aastast Eestis elavat last;
+- 10) üks Eestis elav vanem, vanema abikaasa, lapsendaja, eestkostja või hoolduspere vanem, kes kasvatab seitset või enamat alla 19-aastast Eestis elavat või välismaal õppimise tõttu perest eemal viibivat last ja kellele makstakse perehüvitiste seaduse § 21 alusel lasterikka pere toetust, või toetuse mittemaksmisel isik, kes on esitanud Sotsiaalkindlustusametile taotluse, et riik maksaks tema eest sotsiaalmaksu;
 
 - 11) tööturuteenuste ja -toetuste seaduse §-s 13 sätestatud vähemalt 80 tundi kestvas tööturukoolituses, §-s 15 sätestatud tööpraktikas või §-s 17 sätestatud tööharjutuses osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6, 6¹ või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
 
@@ -54,9 +54,9 @@
 
 (1²) Loomeliit maksab sotsiaalmaksu vabakutselise loovisiku eest, kellele loomeliit maksab loometoetust loovisikute ja loomeliitude seaduse § 18 alusel. Kultuuriministeerium maksab sotsiaalmaksu vabakutselise loovisiku eest, kellele Kultuuriministeerium maksab loometoetust loovisikute ja loomeliitude seaduse § 19 alusel.
 
-(2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud käesoleva paragrahvi lõigetes 2¹, 2², 2⁴ ja 2⁵ nimetatud juhtudel.
+(2) Sotsiaalmaksu maksmise erijuhtudel makstakse sotsiaalmaksu käesoleva seaduse §-s 2¹ nimetatud kuumääralt, välja arvatud käesoleva paragrahvi lõigetes 2², 2⁴ ja 2⁵ nimetatud juhtudel.
 
-(2¹) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud isiku eest makstav sotsiaalmaks arvutatakse perehüvitiste seaduse § 21 lõikes 3 nimetatud toetuse summalt. Kui käesoleva seaduse §-s 2¹ nimetatud kuumäär on suurem kui käesolevas lõikes nimetatud toetus, makstakse sotsiaalmaksu kuumääralt.
+(2¹) [Kehtetu]
 
 (2²) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud isiku eest makstav sotsiaalmaks arvutatakse samas punktis nimetatud abikaasatasu summalt.
 
@@ -66,9 +66,19 @@
 
 (2⁵) Kui loomeliit maksab loovisikule loometoetust loovisikute ja loomeliitude seaduse § 18 lõikes 2 sätetatud korras, arvutatakse sotsiaalmaks makstavalt loometoetuse summalt.
 
+(2⁶) Kui ühel kalendrikuul saavad vanemahüvitist samal ajal mõlemad vanemad perehüvitiste seaduse § 34 lõike 3 alusel, makstakse sotsiaalmaksu selle isiku eest, kellel on õigus ema vanemahüvitisele. Jagatava vanemahüvitise või lapsendaja vanemahüvitise samaaegse saamise korral makstakse sotsiaalmaksu isiku eest, kes on vanemapuhkusel või lapsendajapuhkusel töölepingu seaduse alusel. Kui mõlemad isikud on samaaegselt vanemapuhkusel või lapsendajapuhkusel, jätkatakse sotsiaalmaksu maksmist isiku eest, kelle eest viimati sotsiaalmaksu maksti. Kui kumbki isik ei ole vanemapuhkusel, jätkatakse sotsiaalmaksu maksmist selle isiku eest, kelle eest viimati sotsiaalmaksu maksti.
+
+(2⁷) Vanemahüvitise maksmise lõpetamisel makstakse sotsiaalmaksu isiku eest, kes on vanemapuhkusel töölepingu seaduse alusel. Kui kumbki isikutest ei ole vanemapuhkusel, jätkatakse sotsiaalmaksu maksmist isiku eest, kelle eest riik viimati sotsiaalmaksu maksis või kes on esitanud Sotsiaalkindlustusametile taotluse, et riik maksaks tema eest sotsiaalmaksu.
+
+(2⁸) Perehüvitiste esmase maksmise üleminekul teisele Euroopa Majanduspiirkonna lepinguriigile (edaspidi lepinguriik) või Šveitsi Konföderatsioonile vastavalt Euroopa Parlamendi ja nõukogu määrusele (EÜ) nr 883/2004 sotsiaalkindlustussüsteemide koordineerimise kohta (ELT L 166, 30.04.2004, lk 1–123) makstakse käesoleva paragrahvi lõike 1 punktide 1, 1¹ ja 10 alusel sotsiaalmaksu selle Eestis elava ja Eestis elavaid lapsi kasvatava vanema eest, kes ei ole kindlustatud teises lepinguriigis ega Šveitsi Konföderatsioonis.
+
 (3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud isikule makstud käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tasu osalt, mis ületab käesoleva seaduse §-s 2¹ nimetatud kuumäära, maksab sotsiaalmaksu käesoleva paragrahvi lõike 1 punktis 5 nimetatud äriühing, mittetulundusühing, sihtasutus või füüsilisest isikust ettevõtja. Kui käesoleva paragrahvi lõike 1 punktis 5 nimetatud isik on töösuhtes mitme samas punktis nimetatud äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtjaga, maksab avalik-õiguslik juriidiline isik sotsiaalmaksu tööandja eest, kes tulumaksu kinnipidamisel arvestab maksuvaba tulu tulumaksuseaduse § 42 lõigete 1 ja 2 kohaselt. Kui isik ei ole esitanud maksuvaba tulu arvestamise avaldust ühelegi tööandjale, valib ta kirjaliku avaldusega ühe tööandja, kelle eest avalik-õiguslik juriidiline isik maksab sotsiaalmaksu.
 
 (3¹) Käesoleva paragrahvi lõike 1 punktis 6¹ nimetatud isiku eest makstakse sotsiaalmaksu alates 31. päevast tema töötuna arvele võtmisest arvates.
+
+(3²) Kui isik vastab samal ajal mitmele käesoleva paragrahvi lõike 1 punktides 1–3³ ja 6–15 või lõikes 1¹ või 1² sätestatud tingimusele, makstakse tema eest sotsiaalmaksu ühekordselt käesoleva paragrahvi lõikes 2 sätestatud summalt, arvestades lõigetes 2², 2⁴ ja 2⁵ sätestatud erisusi.
+
+(3³) Sotsiaalmaksu makstakse käesoleva paragrahvi lõike 1 punktide 1, 1¹ ja 10 ning seejärel 8 alusel vaid ühe last või lapsi kasvatava isiku eest käesolevas lõikes sätestatud punktide järjekorras.
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud sotsiaalmaksu maksab asutus või avalik-õiguslik juriidiline isik, millele nähakse riigi-, valla või linna eelarves ette vastavad kulud. Käesoleva paragrahvi lõikes 1² nimetatud sotsiaalmaksu maksab loomeliit või Kultuuriministeerium, kes maksab loometoetust loovisikute ja loomeliitude seaduse alusel. Sotsiaalmaksu maksmise korra kehtestab valdkonna eest vastutav minister.
 
