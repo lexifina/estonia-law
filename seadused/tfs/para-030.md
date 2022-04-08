@@ -34,6 +34,8 @@
 
 (4) Osafondi arvel ei hüvitata hoiust, mis on konfiskeeritud rahapesu või terrorismi rahastamise kohtuasjas süüdimõistva otsusega. Kui hoiuse käsutamine on piiratud Rahapesu Andmebüroo ettekirjutusega või hoius on arestitud kriminaalmenetluses rahapesu või terrorismi rahastamise asjas, peatub hoiuse hüvitamine kuni ettekirjutuse kehtetuks tunnistamiseni või kohtuotsuse jõustumiseni.
 
+(4¹) Osafondi arvel ei hüvitata hoiust, mis kuulub hoiuse hüvitamise päeva seisuga rahvusvahelise sanktsiooni all olevale isikule, kui käesoleva seaduse § 41 lõike 2¹ kohaselt ei ole otsustatud teisiti. Rahvusvahelise sanktsiooni all olevaks isikuks loetakse ka isikut, kelles omab olulist osalust või kelle üle omab kontrolli rahvusvahelise sanktsiooni all olev isik.
+
 (5) [Kehtetu]
 
 (6) [Kehtetu]

@@ -32,7 +32,9 @@
 
 - 15) lepinguriigi finantsjärelevalve asutuse poolt Finantsinspektsioonile esitatud teabe kohaselt on krediidiasutus rikkunud lepinguriigi õigusaktides sätestatud või käesoleva seaduse § 20¹ lõike 6 või § 20⁴ lõike 6 kohaseid lepinguriigi finantsjärelevalve asutuse esitatud tingimusi;
 
-- 16) krediidiasutus ei ole täitnud Finantsinspektsiooni ettekirjutust ja selle tagajärjel on krediidiasutuse juhiks määratud või on jätkuvalt krediidiasutuse juhtorgani liikmeks isik, kes ei vasta käesolevas seaduses sätestatud nõuetele.
+- 16) krediidiasutus ei ole täitnud Finantsinspektsiooni ettekirjutust ja selle tagajärjel on krediidiasutuse juhiks määratud või on jätkuvalt krediidiasutuse juhtorgani liikmeks isik, kes ei vasta käesolevas seaduses sätestatud nõuetele;
+
+- 17) krediidiasutus kasutab tegevusluba ainult Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punkti 1 alapunktis b nimetatud tegevuseks ja tema koguvara keskmine maht on viiel järjestikusel aastal väiksem, kui on nimetatud artiklis sätestatud.
 
 (2) Enne käesoleva paragrahvi lõike 1 alusel tegevusloa kehtetuks tunnistamise otsustamist võib Finantsinspektsioon teha krediidiasutusele ettekirjutuse, andes tähtaja kehtetuks tunnistamise aluseks olevate puuduste kõrvaldamiseks.
 

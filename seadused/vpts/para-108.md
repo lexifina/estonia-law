@@ -1,6 +1,6 @@
 # § 108. Aruanded
 
-(1) Investeerimisühing koostab ja esitab inspektsioonile aruanded seadusega ettenähtud ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 alusel kehtestatud korras.
+(1) Investeerimisühing koostab ja esitab inspektsioonile aruanded seadusega ettenähtud ning Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 alusel kehtestatud korras.
 
 (2) Kui investeerimisühing kuulub konsolideerimisgruppi, siis tema emaettevõtja, kelle üle inspektsioon teostab konsolideeritud järelevalvet, koostab ja esitab inspektsioonile konsolideeritud aruandlust.
 

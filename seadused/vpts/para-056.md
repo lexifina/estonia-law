@@ -2,7 +2,7 @@
 
 (1) Inspektsioon keeldub tegevusloa andmisest, kui:
 
-- 1) tegevusloa taotlemisel esitatud andmed või dokumendid ei vasta käesolevas seaduses, Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013, nende alusel kehtestatud õigusaktides või Euroopa Parlamendi ja nõukogu direktiivi 2014/65/EL artikli 7 lõike 4 alusel antud komisjoni delegeeritud määruses sätestatud nõuetele või need on ebaõiged, eksitavad või mittetäielikud;
+- 1) tegevusloa taotlemisel esitatud andmed või dokumendid ei vasta käesolevas seaduses, Euroopa Parlamendi ja nõukogu määruses (EL) 2019/2033, nende alusel kehtestatud õigusaktides või Euroopa Parlamendi ja nõukogu direktiivi 2014/65/EL artikli 7 lõike 4 alusel antud komisjoni delegeeritud määruses sätestatud nõuetele või need on ebaõiged, eksitavad või mittetäielikud;
 
 - 2) taotleja ei esita tähtajaks loa taotlemisel ettenähtud või inspektsiooni nõutud muid andmeid, dokumente või teavet või keeldub neid esitamast;
 

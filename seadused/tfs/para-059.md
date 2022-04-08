@@ -1,6 +1,6 @@
 # § 59. Hüvitise väljamaksmine
 
-(1) Hüvitis makstakse välja rahas ülekandega investori teatatud pangakontole. Maksmine toimub nõukogu otsusega määratud ühe või mitme Eesti krediidiasutuse kaudu.
+(1) Hüvitis makstakse nõukogu otsusega määratud ühe või mitme Eesti krediidiasutuse kaudu investori teatatud pangakontole või väljamakset teostavas krediidiasutuses avatud kontole.
 
 (2) Fond avab hüvitiste väljamaksmiseks käesoleva paragrahvi lõikes 1 nimetatud krediidiasutuses vastava konto ja esitab krediidiasutusele andmed väljamakstavate hüvitiste kohta hiljemalt kolm tööpäeva enne hüvitiste väljamaksmise algust vastavalt käesoleva seaduse § 60 lõikes 1 sätestatule.
 

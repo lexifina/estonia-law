@@ -28,7 +28,15 @@
 
 - 13) Euroopa Parlamendi ja nõukogu määrus (EL) 2020/852, millega kehtestatakse kestlike investeeringute hõlbustamise raamistik ja muudetakse määrust (EL) 2019/2088 (ELT L 198, 22.06.2020, lk 13–43);
 
-- 14) Euroopa Parlamendi ja nõukogu määrus (EL) 2020/1503.
+- 14) Euroopa Parlamendi ja nõukogu määrus (EL) 2020/1503;
+
+- 15) Euroopa Parlamendi ja nõukogu määrus (EL) 2019/2033.
+
+(1¹) Inspektsioon kohustab investeerimisühingut võtma võimalikult vara vajalikke meetmeid, muu hulgas tagamaks, et klientide vara hoitakse vastavalt käesoleva seaduse §-le 88 nõuetekohaselt lahus, kui:
+
+- 1) investeerimisühing ei täida õigusaktides, sealhulgas Euroopa Parlamendi ja nõukogu määruses (EL) 2019/2033, sätestatud nõudeid;
+
+- 2) on tõendeid, et investeerimisühing tõenäoliselt rikub käesoleva lõike punktis 1 nimetatud nõudeid järgmise 12 kuu jooksul vastava asjaolu ilmnemisest arvates.
 
 (2) Inspektsioonil on õigus teostada järelevalvet väärtpaberituru kutselise osalisega samasse kontserni kuuluvate äriühingute tegevuse üle niivõrd, kuivõrd see on vajalik väärtpaberituru kutselise osalise kontrollimiseks.
 
@@ -36,7 +44,7 @@
 
 (4) Kõikides lepinguriikides informatsiooni tegeliku, tõhusa ja ühetaolise kättesaadavuse huvides jälgib inspektsioon informatsiooni edastamist ja avalikustamist käesoleva seaduse § 184 lõikes 1 nimetatud emitentide poolt, samuti nende emitentide aktsionäride või isikute poolt, kellele loetakse kuuluvaks emitendi väärtpaberitest tulenevad hääleõigused vastavalt käesoleva seaduse § 10 lõikele 3. Inspektsioonil on õigus avalikustada, et nimetatud isikud ei täida oma kohustusi.
 
-(4¹) Inspektsioon avalikustab oma veebilehel käesoleva seaduse 3., 3¹. ja 4. osas, Euroopa Parlamendi ja nõukogu määrustes (EL) nr 600/2014, (EL) nr 596/2014, (EL) nr 1286/2014, (EL) 2017/1129, (EL) 2017/2402 ning Euroopa Parlamendi ja nõukogu määruses (EL) 2016/1011, mis käsitleb indekseid, mida kasutatakse võrdlusalustena finantsinstrumentide ja -lepingute puhul või investeerimisfondide tootluse mõõtmiseks, ning millega muudetakse direktiive 2008/48/EÜ ja 2014/17/EL ning määrust (EL) nr 596/2014 (ELT L 171, 29.06.2016, lk 1–65), sätestatud kohustuse rikkumisega seoses väärteoasjas tehtud lahendi või haldusakti viivitamata pärast selle teatavaks tegemist. Inspektsioon märgib vähemalt rikkumise liigi ja laadi, rikkumise eest vastutava isiku andmed, milleks on juriidilise isiku puhul ärinimi ja registrikood selle olemasolul, füüsilise isiku puhul ees- ja perekonnanimi ning isikukood või selle puudumisel sünniaeg, ning teabe lahendi või haldusakti vaidlustamise ja tühistamise kohta. Inspektsioon tagab, et kogu käesolevas lõikes nimetatud teave on tema veebilehel avalikult kättesaadav vähemalt viie aasta jooksul, kui seaduses ei ole sätestatud teisiti.
+(4¹) Inspektsioon avalikustab oma veebilehel käesoleva seaduse 3., 3¹. ja 4. osas, Euroopa Parlamendi ja nõukogu määrustes (EL) nr 600/2014, (EL) nr 596/2014, (EL) nr 1286/2014, (EL) 2017/1129 ja (EL) 2017/2402 ning Euroopa Parlamendi ja nõukogu määruses (EL) 2016/1011 või Euroopa Parlamendi ja nõukogu määruses (EL) 2019/2033 sätestatud kohustuse rikkumisega seoses tehtud väärteoasja lahendi või haldusakti viivitamata pärast selle teatavaks tegemist. Inspektsioon märgib vähemalt rikkumise liigi ja laadi, rikkumise eest vastutava isiku andmed, milleks on juriidilise isiku puhul ärinimi ja registrikood selle olemasolul, füüsilise isiku puhul ees- ja perekonnanimi ning isikukood või selle puudumisel sünniaeg, ning teabe lahendi või haldusakti vaidlustamise ja tühistamise kohta. Inspektsioon tagab, et kogu käesolevas lõikes nimetatud teave on tema veebilehel avalikult kättesaadav vähemalt viie aasta jooksul, kui seaduses ei ole sätestatud teisiti.
 
 (4²) Inspektsioonil on asjaolusid hinnates õigus lükata väärteoasjas tehtud lahendi või haldusakti avalikustamine edasi või jätta rikkuja isik seaduses sätestatud juhul isikuandmete kaitse tagamiseks avalikustamata, kuni on täidetud vähemalt üks järgmistest tingimustest:
 
@@ -48,6 +56,22 @@
 
 (4³) Inspektsioonil on õigus jätta väärteoasjas tehtud lahend või haldusakt avalikustamata, kui tema hinnangul ei ole ühelgi käesoleva paragrahvi lõikes 4² nimetatud viisil võimalik vältida finantssüsteemi stabiilsuse ohustamist või saavutada väärteoasjas tehtud lahendi või haldusakti avalikustamise proportsionaalsust väheoluliste meetmete rakendamisel.
 
-(5) Inspektsioon jälgib ja hindab pidevalt, kas investeerimisühingus rakendatavad eeskirjad, protseduurid, strateegiad, juhtimise korraldus ja aruandlussüsteem ning sisekontrollisüsteemid tagavad riskide usaldusväärse juhtimise ja kõikide võetud riskide piisava katmise omavahenditega. Nimetatud hinnang antakse vähemalt kord aastas.
+(5) Inspektsioon vaatab asjakohasel juhul ja vajalikul määral üle kokkulepped, strateegiad, protsessid ja mehhanismid, mida investeerimisühing kasutab käesoleva seaduse ja Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 järgimiseks, ning hindab usaldusväärse juhtimise ja riskide maandamise seisukohast järgmist:
+
+- 1) käesoleva seaduse § 82² lõikes 3 nimetatud riskid;
+
+- 2) investeerimisühingu riskipositsioonide geograafiline paiknemine;
+
+- 3) investeerimisühingu ärimudel;
+
+- 4) süsteemse riski hinnang;
+
+- 5) investeerimisühingu võrgu- ja infosüsteemide turvariskid;
+
+- 6) investeerimisühingu avatus kauplemisportfellivälisest tegevusest tulenevale intressiriskile;
+
+- 7) investeerimisühingu juhtimiskorraldus ja juhtide pädevus.
+
+(5¹) Inspektsioon määrab kindlaks käesoleva paragrahvi lõikes 5 nimetatud ülevaatamise ja hindamise sageduse ja intensiivsuse, võttes arvesse investeerimisühingu suurust, tegevuse laadi, ulatust ja keerukust, süsteemset olulisust ja proportsionaalsuse põhimõtet. Ülevaatamisel ja hindamisel võtab inspektsioon muu hulgas arvesse, kas investeerimisühingul on sõlmitud kutsekindlustus.
 
 (6) Inspektsioon kontrollib regulaarselt investeerimisühingu, reguleeritud turu korraldaja ja erandi alusel tegutseva aruandlusteenuse osutaja vastavust käesoleva seaduse § 48 lõikes 4 sätestatule. Inspektsioon peab oma ülesandeid ja võimalusi arvestades kavandama võimalusel vähemalt üheks aastaks ette järelevalvelisi protseduure (järelevalvekava) käesoleva lõike esimeses lauses nimetatud isiku, tema teises lepinguriigis asuva tütarettevõtja ja filiaali suhtes, kui see on asjakohane ja proportsionaalne, arvestades isiku tegevuse laadi, ulatust ja keerukust.

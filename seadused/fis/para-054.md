@@ -14,7 +14,7 @@
 
 - 2) halduskohtule finantsjärelevalve teostamisega seotud asjades;
 
-- 3) Euroopa järelevalveasutuse, Euroopa Süsteemsete Riskide Nõukogu, Euroopa Keskpankade Süsteemi kuuluva keskpanga, Euroopa Keskpanga, maksesüsteemide üle järelevalvet teostava asutuse ja Eesti Panga töötajale ning Rahandusministeeriumi ametnikule, kui see on vajalik tema töö- või teenistusülesande täitmiseks, tingimusel, et ta on seaduse alusel kohustatud hoidma äri- või ametisaladust;
+- 3) Euroopa järelevalveasutuse, Euroopa Komisjoni, Euroopa Süsteemsete Riskide Nõukogu, Euroopa Keskpankade Süsteemi kuuluva keskpanga, Euroopa Keskpanga, maksesüsteemide üle järelevalvet teostava asutuse ja Eesti Panga töötajale ning Rahandusministeeriumi ametnikule, kui see on vajalik tema töö- või teenistusülesande täitmiseks, tingimusel, et ta on seaduse alusel kohustatud hoidma äri- või ametisaladust;
 
 - 4) kohtule ja finantsjärelevalve subjekti likvideerijale, ajutisele haldurile või pankrotihaldurile finantsjärelevalve subjekti likvideerimis- või pankrotimenetluses, samuti krediidiasutuse moratooriumihaldurile või kindlustusseltsi erirežiimihaldurile nende ülesannete täitmiseks vajalikus ulatuses;
 

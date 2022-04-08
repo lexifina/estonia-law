@@ -2,6 +2,8 @@
 
 (1) Kui taotleja ei ole tegevusloa taotlemisel esitanud kõiki käesoleva seaduse §-s 54 nimetatud andmeid ja dokumente või need ei ole täielikud või nõuetekohaselt vormistatud, nõuab inspektsioon taotlejalt puuduste kõrvaldamist.
 
+(1¹) Kui tegevusloa taotluse menetlemise ajal tehakse käesoleva seaduse § 54 lõikes 1 nimetatud andmetes või dokumentides muudatusi, esitab taotleja viivitamata inspektsioonile vastavad andmed või dokumendid uuendatud kujul. Kui muudatus on oluline, võib inspektsioon lugeda menetlustähtaja alguseks uuendatud andmete või dokumentide kättesaamise aja. Sellisel juhul peab inspektsioon teatama taotlejale uue menetlustähtaja.
+
 (2) Kui käesoleva seaduse §-s 54 nimetatud andmete ja dokumentide põhjal ei ole võimalik veenduda, kas tegevusloa taotlejal on investeerimisteenuste osutamiseks piisavad võimalused ja ta vastab seadusega või selle alusel investeerimisühingule sätestatud nõuetele, võib inspektsioon nõuda täiendavate andmete ja dokumentide esitamist.
 
 (3) Taotleja esitatud andmete kontrollimiseks võib inspektsioon teostada kohapealset kontrolli, määrata ekspertiisi ja erakorralist audiitorkontrolli, teostada päringuid riigi andmekogudest, saada suulisi selgitusi taotleja juhtidelt ja audiitorilt, nende esindajatelt ning põhjendatud vajaduse korral kolmandatelt isikutelt esitatud dokumentide sisu ja tegevusloa andmise otsustamisel tähtsust omavate asjaolude kohta.

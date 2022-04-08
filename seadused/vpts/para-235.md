@@ -8,7 +8,7 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 1²) keelata, piirata või ajutiselt peatada väärtpaberi või investeerimishoiuse turustamine või muu finantstegevus või -tava Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 artiklites 40–42 sätestatud korras ja tingimustel;
 
-- 2) keelata osaliselt või täielikult kasumist tehtavad väljamaksed;
+- 2) keelata osaliselt või täielikult kasumist tehtavad väljamaksed, muu hulgas piirata investeerimisühingu väljamakseid või intressimakseid aktsionäridele, osanikele või täiendavatesse esimese taseme omavahenditesse kuuluvate instrumentide omanikele või need keelata, kui piiramine või keelustamine ei too kaasa käesolevas seaduses sätestatud kohustuste täitmata jätmist;
 
 - 2¹) nõuda investeerimisühingu juhatuse liikmete või aktsiaemitendi juhtide tulemustasude vähendamist, nende maksmise peatamist või tehtud maksete tagastamist vastavalt käesoleva seaduse § 79¹ lõikes 3 sätestatule või kui esineb käesoleva seaduse § 135² lõikes 7 sätestatud alus;
 
@@ -26,9 +26,9 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 5¹) nõuda investeerimisühingu ja aktsiaemitendi tasustamise põhimõtete muutmist;
 
-- 6) teha väärtpaberituru kutselise osalise nõukogule ettepanek juhatuse liikme tagasikutsumiseks;
+- 6) teha väärtpaberituru kutselise osalise nõukogule ettepanek juhatuse liikme tagasikutsumiseks või nõuda juhatuse liikme volituste ajutist peatamist;
 
-- 7) teha ettepanek väärtpaberituru kutselise osalise aktsionäride üldkoosolekule nõukogu liikme tagasikutsumiseks;
+- 7) teha ettepanek väärtpaberituru kutselise osalise aktsionäride üldkoosolekule nõukogu liikme tagasikutsumiseks või nõuda nõukogu liikme volituste ajutist peatamist;
 
 - 7¹) nõuda investeerimisühingult või reguleeritud turu korraldajalt kauplemiskohas väärtpaberiga kauplemise peatamist või lõpetamist;
 
@@ -46,4 +46,22 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 7⁸) ajutiselt piirata investeerimisühingul osalise või kliendina kauplemiskohas osaleda;
 
-- 8) esitada muid nõudmisi väärtpaberituru kutselise osalise tegevust reguleerivate õigusaktide täitmiseks.
+- 8) esitada muid nõudmisi väärtpaberituru kutselise osalise tegevust reguleerivate õigusaktide täitmiseks;
+
+- 9) nõuda, et investeerimisühingul oleks lisaks Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 artiklis 11 nõutule rohkem omavahendeid, või kohandada nõutavaid omavahendeid ja likviidset vara asjaomase investeerimisühingu äritegevuse olulise muutuse korral;
+
+- 10) nõuda, et investeerimisühing esitaks ühe aasta jooksul käesolevas seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) 2019/2033 sätestatud nõuete kohase kava, millega nähakse ette, kuidas taastatakse järelevalvenõuetele vastavus;
+
+- 11) nõuda, et investeerimisühing kohaldaks spetsiifilist eraldiste tegemise korda või varade käsitlemist omavahendite nõuetest tulenevalt;
+
+- 12) nõuda investeerimisühingu tegevuse, toodete ja süsteemidega seotud riskide vähendamist, sealhulgas tegevuse edasiandmise puhul;
+
+- 13) nõuda, et investeerimisühing kehtestaks käesoleva seaduse §-s 79³ sätestatud tulemustasule piirangu, mis vastab teatavale protsendile netosissetulekust, kui tulemustasu ei ole kooskõlas tugeva kapitalibaasi säilitamisega;
+
+- 14) nõuda, et investeerimisühing kasutaks puhaskasumit omavahendite tugevdamiseks;
+
+- 15) nõuda käesolevas seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) 2019/2033 sätestatud nõuetega võrreldes täiendavat või sagedasemat aruandlust, sealhulgas kapitali- ja likviidsuspositsioonide kohta;
+
+- 16) nõuda likviidsuse erinõuete kehtestamist vastavalt käesoleva seaduse §-s 236¹³ sätestatud tingimustele;
+
+- 17) nõuda, et investeerimisühing vähendaks ohte võrgu- ja infosüsteemide turvalisusele, et tagada investeerimisühingute protsesside, andmete ja vara konfidentsiaalsus, terviklikkus ja kättesaadavus.

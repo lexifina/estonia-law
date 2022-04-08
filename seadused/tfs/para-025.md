@@ -4,7 +4,13 @@
 
 (2) Kõlblikud hoiused hüvitatakse koos hoiuste peatamise päevaks kogunenud intressiga, kuid mitte rohkem kui 100 000 euro suuruses summas iga hoiustaja kohta ühes krediidiasutuses, kui käesolevas peatükis ei ole sätestatud teisiti.
 
-(2¹) Kui füüsilise isiku kõlblik hoius sisaldab vahendeid, mis on saadud isiklikuks kasutamiseks krediidiandjate ja -vahendajate seaduse § 5 lõikes 4 sätestatud elamukinnisvara võõrandamisest, tagatakse ja hüvitatakse eelnimetatud vahendid koos hoiuste peatamise päevaks kogunenud intressiga kuni 70 000 euro suuruses summas lisaks käesoleva paragrahvi lõikes 2 sätestatule. Eelnimetatud vahendid on tagatud kuue kuu jooksul elamukinnisvara võõrandamisest arvates.
+(2¹) Füüsilise isiku kõlblik hoius tagatakse ja hüvitatakse koos hoiuste peatamise päevaks kogunenud intressiga kuni 100 000 euro suuruses summas lisaks käesoleva paragrahvi lõikes 2 sätestatule, kui hoiustaja kontot on hoiuste peatamise päevale eelneva kuue kuu jooksul krediteeritud rahaliste vahenditega, mis on saadud isiklikuks kasutamiseks seoses:
+
+- 1) krediidiandjate ja -vahendajate seaduse § 5 lõikes 4 sätestatud elamukinnisvara võõrandamisega;
+
+- 2) abiellumisega või abielu lahutamisega, töö- või ametilepingu ennetähtaegse lõpetamisega tööandja algatusel või koondamisega, vanaduspensionile, sealhulgas kogumispensionile jäämisega või invaliidistumisega või lähedase inimese surmaga;
+
+- 3) kindlustushüvitisena, ohvriabi seaduse või riigivastutuse seaduse alusel õiguse mõistmisel tekitatud kahju hüvitamiseks määratud hüvitisena või kriminaal- või väärteomenetluses kannatanule määratud hüvitisena.
 
 (2²) Kõlbliku hoiuse osa, mis ei ületa käesoleva paragrahvi lõigetes 2 ja 2¹ sätestatud hoiuste hüvitamise piirmäära, käsitatakse edaspidi käesolevas seaduses tagatud hoiusena.
 

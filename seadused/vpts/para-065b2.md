@@ -8,7 +8,7 @@
 
 (4) Kolmanda riigi investeerimisühing võib Eestis investeerimisteenust piiriüleselt osutada üksnes asjatundlikule kliendile või võrdsele vastaspoolele.
 
-(5) Kolmanda riigi investeerimisühingule ei kohaldata käesolevas jaos sätestatut, kui klient pöördub omal initsiatiivil investeerimisteenuse või kõrvalteenuse saamiseks selles kolmandas riigis asutatud investeerimisühingu poole, välja arvatud juhul, kui investeerimisühing turustab kliendile muid investeerimisteenuseid või -tooteid.
+(5) Kolmanda riigi investeerimisühingule ei kohaldata käesolevas jaos sätestatut, kui klient pöördub omal initsiatiivil investeerimisteenuse või kõrvalteenuse saamiseks selles kolmandas riigis asutatud investeerimisühingu poole. Käesoleva lõike esimeses lauses sätestatut ei kohaldata juhul, kui investeerimisühing ise otse turustab investeerimisteenuseid või kõrvalteenuseid või muid investeerimisteenuseid või -tooteid, mille vastu ei ole klient huvi väljendanud, sealhulgas ka juhul, kui investeerimisühingu nimel osutab eelnimetatud teenuseid või turustab tooteid kolmas isik või investeerimisühinguga seotud isik, välja arvatud juhul, kui tegemist on grupisiseste tehingutega.
 
 (6) Välisriigi investeerimisühingule, kes soovib Eestis investeerimisteenust ja kõrvalteenust osutada päritoluriigis asuva investeerimisagendi vahendusel, kohaldatakse käesolevas jaos teenuse piiriülese osutamise kohta sätestatut.
 

@@ -22,7 +22,7 @@
 
 - 1²) krediidivahendaja või välisriigi krediidivahendaja Eesti filiaali korral 0,01–1 protsendiga krediidivahendaja või vastava Eesti filiaali tarbijatele vahendatud tarbimiskrediidi summast;
 
-- 2) investeerimisühingu või välisriigi investeerimisühingu Eesti filiaali korral 0,15 kuni 0,75 protsendiga investeerimisühingu või vastava Eesti filiaali varast;
+- 2) investeerimisühingu või välisriigi investeerimisühingu Eesti filiaali korral 0,05 kuni 0,3 protsendiga investeerimisühingu või vastava Eesti filiaali varast;
 
 - 2¹) ühisrahastusteenuse osutaja korral 0,001–0,1 protsendiga teenuseosutaja vahendusel kaasatud summadest;
 
@@ -65,5 +65,7 @@
 - 14) erandi alusel tegutseva aruandlusteenuse osutaja korral 0,01–0,5 protsendiga ärituludest.
 
 (2¹) Pandikirjaseaduses sätestatud täiendava tegevusloaga krediidiasutuse järelevalvetasu mahuosa suurendatakse summa võrra, mis võrdub 0,001–0,02 protsendiga krediidiasutuse emiteeritud lunastamata pandikirjade kogu nimiväärtusest.
+
+(2²) Investeerimisühingu bilansi vara kirjete hulka ei arvata investeerimisühingu klientidele kuuluvat vara, mida investeerimisühing haldab oma nimel, kuid kliendi huvides, ja kajastab oma bilansis.
 
 (3) Vara käesoleva seaduse tähenduses on vastavalt õigusaktidele konsolideerimata bilansi vara kirjete summa kokku.

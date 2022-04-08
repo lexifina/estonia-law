@@ -14,13 +14,13 @@
 
 - 2) Euroopa Liidu õigusaktides liikmesriigile jäetud riigisiseste valikute sätestamise Eesti vastavates õigusaktides;
 
-- 3) järelevalvetegevuses kasutatavad meetodid ja üldkriteeriumid vastavalt Euroopa Pangandusjärelevalve Komitee juhistele, sealhulgas kriteeriumid krediidiasutuse järelevalves proportsionaalsuse põhimõtte kohaldamiseks, ning kindlustustegevuse järelevalves kasutatavad meetodid ja üldkriteeriumid, sealhulgas meetmed kindlustusandja stressitesti ja tundlikkuse analüüsi tegemiseks;
+- 3) üldkriteeriumid ja meetodid, mida Inspektsioon kasutab järelevalvealasel läbivaatamisel ja hindamisel ning kindlustustegevuse järelevalves, sealhulgas meetmed kindlustusandja stressitesti ja tundlikkuse analüüsi läbiviimiseks;
 
 - 4) teabe üldiste nõuete kohta, mida lepinguriigi kindlustusandja ja kindlustusvahendaja peavad Eestis kindlustustegevusega tegelemiseks ning kindlustuse turustamiseks järgima;
 
 - 5) veebilehe link Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/97 artikli 3 lõikes 4 nimetatud registrile;
 
-- 6) statistilised koondandmed vastavalt komisjoni delegeeritud määruse (EL) nr 2015/35 artiklile 316;
+- 6) statistilised koondandmed vastavalt komisjoni delegeeritud määruse (EL) nr 2015/35 artiklile 316, Euroopa Parlamendi ja nõukogu määrusele (EL) 2019/2033, väärtpaberituru seadusele, sealhulgas selle § 235 punkti 9 kohaselt sätestatud täiendavate omavahendite nõude ja 25. peatüki sätete alusel määratud karistuste arvu ja laadi kohta, ning statistilised koondandmed, mis puudutavad krediidiasutuste usaldatavusnõudeid;
 
 - 7) muu teabe, mille avalikustamine Inspektsiooni veebilehel on ette nähtud käesoleva seaduse § 2 lõikes 1 nimetatud seadustes.
 

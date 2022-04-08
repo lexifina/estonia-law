@@ -2,6 +2,10 @@
 
 (1) Inspektsioon võib nõuda välisriigi investeerimisühingult, kelle filiaal on registreeritud Eestis või kes osutab Eestis piiriüleseid teenuseid, lisaandmeid ja -dokumente, mis on vajalikud tema üle järelevalve teostamiseks käesolevas seaduses sätestatud ulatuses, samuti andmeid, mis on vajalikud statistika kogumise eesmärgil, kuid mitte suuremas mahus, kui seda esitavad Eesti investeerimisühingud. Inspektsioonil on õigus ettekirjutusega nõuda käesoleva seaduse § 79¹ lõigetes 2 ja 4, § 85 lõikes 1, §-des 85², 85⁴–87⁶ ja 89¹ ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 artiklites 14–26 sätestatud ja nende täpsustamiseks või nende alusel kehtestatud õigusaktides sätestatud kohustuste täitmist või täitmise takistuste kõrvaldamist seoses välisriigi investeerimisühingu või filiaali poolt Eesti territooriumi piires või Eestis elavatele või asuvatele isikutele osutatud investeerimisteenusega.
 
+(1¹) Inspektsioon võib järelevalve eesmärgil, kui see on Eesti finantssüsteemi stabiilsuse seisukohast asjakohane, või käesoleva seaduse §-s 236⁹ nimetatud ülesande täitmiseks teostada kohapealset kontrolli ja uurida Eestis asuvate teises lepinguriigis asutatud investeerimisühingute filiaalide tegevust ning nõuda filiaalilt teavet tema tegevuse kohta, teavitades sellest eelnevalt lepinguriigi väärtpaberiturujärelevalve asutust. Pärast kontrolli teostamist ja uurimise lõppu edastab inspektsioon vastavale järelevalveasutusele saadud teabe ja tuvastatud asjaolud, mis on asjaomase investeerimisühingu riskihindamise seisukohast olulised.
+
+(1²) Teise lepinguriigi väärtpaberiturujärelevalve asutus võib pärast inspektsioonile teatamist iseseisvalt või vahendajate kaudu kohapeal kontrollida käesoleva seaduse § 236² lõikes 4 nimetatud teavet vastava lepinguriigi Eesti filiaali kohta. Samuti võib lepinguriigi väärtpaberiturujärelevalve asutus iseseisvalt või vahendajate kaudu kohapeal kontrollida segavaldusettevõtjatelt ja nende tütarettevõtjatelt saadud teavet.
+
 (2) Investeerimisühing, kelle filiaal on registreeritud Eestis või kes osutab Eestis piiriüleseid investeerimisteenuseid ja kelle tegevusloa on välisriigi väärtpaberiturujärelevalve asutus peatanud või kehtetuks tunnistanud, ei või Eestis tegutseda ega teenuseid osutada.
 
 (3) Inspektsioon võib välisriigi investeerimisühingult või lepinguriigi reguleeritud turu korraldajalt, kes on Eestis registreerinud filiaali, või välisriigi investeerimisühingult või lepinguriigi turu korraldajalt, kes osutab Eestis piiriüleseid teenuseid, nõuda nende suhtes rakendatavates seadustes või nende seaduste alusel antud õigusaktides sätestatud nõuete rikkumise lõpetamist.
@@ -23,3 +27,5 @@
 - 1) selles lepinguriigis korraldatava kauplemiskoha toimingud on Eesti väärtpaberituru toimimise ja investorite kaitse seisukohast olulise tähtsusega;
 
 - 2) Eestis korraldatava kauplemiskoha toimingud on selle lepinguriigi väärtpaberituru toimimise ja sealse investorite kaitse seisukohast olulise tähtsusega.
+
+(11) Inspektsioon võib Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 artikli 23 lõike 1 punktis c nimetatud tingimuse hindamiseks taotleda kliiriva liikme lepinguriigi järelevalveasutuselt teavet tagatise mudeli ja parameetrite kohta, mida kasutatakse asjaomase investeerimisühingu võimendustagatise nõude arvutamiseks.

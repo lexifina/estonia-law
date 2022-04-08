@@ -66,6 +66,16 @@
 
 (9) Kui Inspektsioon teostab konsolideeritud järelevalvet, siis teavitab ta kohe asjasse puutuvat teise lepinguriigi finantsjärelevalve asutust, asjaomast Euroopa järelevalveasutust, Euroopa Süsteemsete Riskide Nõukogu, Euroopa Keskpankade Süsteemi keskpankasid ja muude seda laadi ülesannetega organeid, kui teave on asjakohane ja kui Inspektsioonil on põhjendatud kahtlus, et krediidiasutuse konsolideerimisgruppi kuuluv ettevõtja või üksus on sattunud raskustesse ning see võib vahetult ohustada mõne lepinguriigi finantssüsteemi stabiilsust või makse- ja arveldussüsteemide toimimist või finantssektori likviidsust.
 
+(9¹) Lisaks käesoleva paragrahvi lõikes 9 sätestatule konsulteerib Inspektsioon teiste asjakohaste väärtpaberiturujärelevalve asutustega enne sellise otsuse tegemist, mis võib olla nende ülesannete täitmise seisukohast oluline, järgmistes küsimustes:
+
+- 1) investeerimisühingu konsolideerimisgruppi kuuluva investeerimisühingu aktsionäride koosseisus või organisatsioonilises või juhtimisstruktuuris tehtavad muudatused, milleks on vaja asjakohaste väärtpaberiturujärelevalve asutuste heakskiitu või luba;
+
+- 2) asjakohaste väärtpaberiturujärelevalve asutuste poolt investeerimisühingutele määratud karistused või muud nende võetud erakorralised meetmed;
+
+- 3) väärtpaberituru seaduse § 236¹¹ alusel kehtestatud täiendavate omavahendite nõue.
+
+(9²) Enne karistuse määramist või muu meetme võtmist vastavalt käesoleva paragrahvi lõike 9¹ punktile 2, konsulteerib Inspektsioon konsolideerimisgrupi järelevalve teostajaga, välja arvatud juhul, kui tegemist on kiireloomulise olukorraga või kui konsulteerimine võiks kahjustada Inspektsiooni otsuse tulemuslikkust. Konsulteerimata jätmise korral teavitab Inspektsioon viivitamata vastavast otsusest teisi asjakohaseid väärtpaberiturujärelevalve asutusi.
+
 (10) Enne käesoleva paragrahvi lõikes 8 nimetatud teavitamist võib Inspektsioon rakendada erandkorras mis tahes meetmeid, et kaitsta hoiustajate, investorite ja muude selliste isikute huve. Euroopa Komisjoni, Euroopa Pangandusjärelevalve Asutust ja teiste asjaomaste lepinguriikide pädevaid ametiasutusi teavitatakse sellistest meetmetest kohe.
 
 (11) Kui Inspektsioon teostab konsolideeritud järelevalvet, peab ta lisaks käesoleva paragrahvi lõikes 9 sätestatule ja arvestades järelevalvelise tegevuse mõju teise lepinguriigi finantsstabiilsusele:

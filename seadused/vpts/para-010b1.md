@@ -1,3 +1,3 @@
 # § 10¹. Muud seaduses kasutatavad terminid
 
-Käesolevas seaduses määratlemata termineid kasutatakse Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013, mis käsitleb krediidiasutuste suhtes kohaldatavaid usaldatavusnõudeid ja millega muudetakse määrust (EL) nr 648/2012 (ELT L 176, 27.06.2013, lk 1–337) tähenduses.
+Käesolevas seaduses määratlemata termineid kasutatakse Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 krediidiasutuste ja investeerimisühingute suhtes kohaldatavate usaldatavusnõuete kohta ja määruse (EL) nr 648/2012 muutmise kohta (ELT L 176, 27.06.2013, lk 1–337), Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 ning Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033, mis käsitleb investeerimisühingute suhtes kohaldatavaid usaldatavusnõudeid ning millega muudetakse määrusi (EL) nr 1093/2010, (EL) nr 575/2013, (EL) nr 600/2014 ja (EL) nr 806/2014 (ELT L 314, 05.12.2019, lk 1–63), tähenduses.
