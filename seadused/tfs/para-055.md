@@ -12,6 +12,16 @@
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule võib Inspektsioon oma otsusega lugeda hüvitamispäeva saabunuks, kui investeerimisasutus ei ole tagastanud investoritele neile kuuluvaid väärtpabereid või raha ning on ilmnenud asjaolud, mis viitavad investeerimisasutuse maksejõuetusele.
 
+(2¹) Hoolimata käesoleva paragrahvi lõigetes 1 ja 2 sätestatust ei ole Fond kohustatud käesolevas seaduses sätestatud tingimustel ja korras investeeringut hüvitama, kui investeerimisasutus ei ole võimeline täitma endale võetud kohustusi tema või temaga otseselt või kaudselt seotud isikute suhtes rakendatavate rahvusvaheliste sanktsioonide tõttu, kui:
+
+- 1) investeerimisasutuse tegevusluba tunnistatakse kehtetuks;
+
+- 2) keelatakse teatud tehingute või toimingute tegemine või piiratakse nende mahtu;
+
+- 3) investeerimisasutuse suhtes algatatakse kriisilahendusmenetlus.
+
+(2²) Käesoleva paragrahvi lõike 2¹ punktides 1 ja 3 nimetatud juhul on Fond kohustatud investeeringu hüvitama peale rahvusvahelise sanktsiooni õigusjõu või kriisilahendusmenetluse lõppemist. Käesoleva paragrahvi lõike 2¹ punkti 2 korral peab lisaks rahvusvahelise sanktsiooni õigusjõu lõppemisele eksisteerima ka lõikes 1 või 2 nimetatud alus.
+
 (3) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud tegevusloa või loa kehtetuks tunnistamise otsusest, samuti lõikes 2 nimetatud otsusest teavitab Inspektsioon viivitamata Fondi ja investeerimisasutust. Käesoleva paragrahvi lõike 1 punktides 1 ja 4 nimetatud asjaoludest teavitab Inspektsioon viivitamata Fondi.
 
 (4) Juhul kui muul asutusel või isikul on käesoleva paragrahvi lõikes 1 nimetatud sündmuste või toimingute kohta informatsioon enne Inspektsiooni, teavitab ta sellest viivitamata Fondi ja Inspektsiooni.

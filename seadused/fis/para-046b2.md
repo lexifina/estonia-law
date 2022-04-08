@@ -16,6 +16,8 @@
 
 (3¹) Inspektsioon teavitab Euroopa Pangandusjärelevalve Asutust, kui likviidsusriski realiseerumine võib põhjustada krediidiasutuse, investeerimisühingu või finantssüsteemi süsteemse ebastabiilsuse.
 
+(3²) Inspektsioon esitab Euroopa Pangandusjärelevalve Asutuse pädevate asutuste vahelisse kesksesse andmebaasi teabe finantsjärelevalve subjekti suhtes tehtud avalikustatud väärteoasja lahendi või haldusakti või -lepingu kohta ning selle vaidlustamise, tühistamise ja avalikustamata jätmise otsuse kohta.
+
 (4) Inspektsioon teavitab Euroopa Pangandusjärelevalve Asutust, kui lepinguriigi finantsjärelevalve asutus on keeldunud koostööst, sealhulgas teabe vahetamisest, või ei ole vastavale taotlusele vastanud mõistliku aja jooksul.
 
 (5) Inspektsioon võib esitada taotluse ja paluda abi Euroopa Pangandusjärelevalve Asutuselt vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010 artiklile 19, kui:
@@ -41,3 +43,11 @@
 (9) Inspektsioon edastab Euroopa Pangandusjärelevalve Asutusele ja Euroopa Keskpangale koondkujul vastavalt makseasutuste ja e-raha asutuste seaduse § 63⁶ lõikele 3 saadud statistilised andmed.
 
 (10) Inspektsioon edastab Euroopa Pangandusjärelevalve Asutusele info kõigi pandikirja emitentidele määratud karistuste ja nende suhtes krediidiasutuste seaduse § 104 lõike 1 alusel tehtud ettekirjutuste ning § 104¹ lõike 1 alusel rakendatud sunniraha kohta, sealhulgas otsuste vaidlustamiste ja nende tulemuste kohta. Finantsinspektsioon peab teavitama üksikasjalikult teisi asjaomaseid finantsjärelevalveasutusi kriminaalkaristust mõistvatest jõustunud kohtuotsustest.
+
+(11) Inspektsioon teavitab Euroopa Pangandusjärelevalve Asutust:
+
+- 1) väärtpaberituru seaduse § 230 lõikes 5 nimetatud ülevaatamise ja hindamise protsessist;
+
+- 2) väärtpaberituru seaduse §-des 235, 236¹¹ ja 236¹² nimetatud otsuste tegemise metoodikast;
+
+- 3) väärtpaberituru seaduse 25. peatükis nimetatud väärtegude karistuste määradest.

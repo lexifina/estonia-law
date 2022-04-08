@@ -12,7 +12,7 @@
 
 (6) Tavaklient võib taotleda enda käsitamist asjatundliku kliendina, kui tema hinnangul on tal piisavad kogemused, teadmised ja asjatundlikkus ise investeerimisotsuste tegemiseks ja nendega seotud riskide adekvaatseks hindamiseks. Investeerimisühing on kohustatud eelnimetatud asjaolusid hindama ning hindamisel peab investeerimisühing võtma arvesse kavandatud tehingute või teenuste laadi.
 
-(7) Investeerimisühing võib kliendi asjatundlikkust, kogemusi ja teadmisi hinnata krediidiasutuste ja teiste finantsjärelevalve alla kuuluvate finantseerimisasutuste juhtidele esitatavate nõuete alusel. Äriühingu puhul, kes ei ole käesoleva seaduse tähenduses suurettevõtja, hinnatakse vastavalt käesolevas paragrahvis sätestatule tehingute tegemiseks vajalikku esindusõigust omavat isikut.
+(7) Investeerimisühing võib kliendi asjatundlikkust, kogemusi ja teadmisi hinnata krediidiasutuste, investeerimisühingute ja teiste finantsjärelevalve alla kuuluvate finantseerimisasutuste juhtidele esitatavate nõuete alusel. Äriühingu puhul, kes ei ole käesoleva seaduse tähenduses suurettevõtja, hinnatakse vastavalt käesolevas paragrahvis sätestatule tehingute tegemiseks vajalikku esindusõigust omavat isikut.
 
 (8) Käesoleva paragrahvi lõigetes 6 ja 7 nimetatud hindamise käigus peab olema täidetud vähemalt kaks järgmistest tingimustest:
 

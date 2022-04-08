@@ -16,7 +16,7 @@
 
 - 6) investeerimisühing ei ole ettenähtud tähtpäevaks või ulatuses täitnud inspektsiooni ettekirjutust;
 
-- 7) investeerimisühingu omavahendite suurus ei vasta käesoleva seaduse või selle alusel antud õigusakti nõuetele;
+- 7) investeerimisühingu omavahendite suurus ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 või käesoleva seaduse või selle alusel antud õigusakti nõuetele;
 
 - 8) investeerimisühing ei ole võimeline täitma endale võetud kohustusi või muul põhjusel kahjustab tema tegevus oluliselt investorite või teiste klientide huve või väärtpaberituru korrapärast toimimist;
 

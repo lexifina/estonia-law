@@ -1,6 +1,6 @@
 # § 47⁴. Ühisotsustusmenetlus olulise tähtsusega filiaali määratlemisel
 
-(1) Inspektsioon teeb kõik endast oleneva, et jõuda koostöös teise lepinguriigi finantsjärelevalve asutusega ühisotsusele krediidiasutuse filiaali olulise tähtsuse määratlemisel Eestis või teises lepinguriigis.
+(1) Inspektsioon teeb kõik endast oleneva, et jõuda koostöös teise lepinguriigi finantsjärelevalve asutusega ühisotsusele krediidiasutuse või Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 95 nimetatud investeerimisühingu filiaali (edaspidi käesolevas paragrahvis krediidiasutuse filiaal) olulise tähtsuse määratlemisel Eestis või teises lepinguriigis.
 
 (2) Kui Eestis tegevusloa saanud krediidiasutuse teises lepinguriigis asutatud filiaal tunnistatakse olulise tähtsusega filiaaliks vastavalt Euroopa Parlamendi ja nõukogu direktiivi 2013/36/EL, mis käsitleb krediidiasutuste tegevuse alustamise tingimusi ning krediidiasutuste ja investeerimisühingute usaldatavusnõuete täitmise järelevalvet, millega muudetakse direktiivi 2002/87/EÜ ning millega tunnistatakse kehtetuks direktiivid 2006/48/EÜ ja 2006/49/EÜ (ELT L 176, 27.06.2013, lk 338–436), artiklile 51, esitab Inspektsioon selle lepinguriigi finantsjärelevalve asutusele filiaali tegevuse üle finantsjärelevalve teostamiseks vajalikku informatsiooni, sealhulgas asjakohaste riskihinnangute, rakendatud haldussunnimeetmete ja meetmete kohta, mis on seotud likviidsusriskidega, selle lepinguriigi vääringus.
 

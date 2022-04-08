@@ -12,6 +12,12 @@
 
 (2²) Erandina käesoleva paragrahvi lõikest 2¹ käsitatakse käesoleva seaduse tähenduses kõlblike kohustustena ka Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 92a või 92b nimetatud nõuetele vastavaid kohustusi, mis on määratletud nimetatud määruse artiklis 72k ning kindlaks määratud kooskõlas sama määruse II osa I jaotise 5.a peatükiga.
 
+(2³) Investeerimisühingute puhul käsitatakse käesolevas seaduses individuaalselt kohalduvate omavahendite nõuetega seonduvaid viiteid järgmiselt:
+
+- 1) käesolevas seaduses sisalduvaid koguomavahendite suhtarvu nõudega seonduvaid viiteid tuleb vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 92 lõike 1 punktile c käsitada viitena Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033, mis käsitleb investeerimisühingute suhtes kohaldatavaid usaldatavusnõudeid ning millega muudetakse määrusi (EL) nr 1093/2010, (EL) nr 575/2013, (EL) nr 600/2014 ja (EL) nr 806/2014 (ELT L 314, 05.12.2019, lk 1–63), artikli 11 lõikele 1;
+
+- 2) käesolevas seaduses sisalduvad koguriskipositsiooniga seonduvad viited Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 92 lõikele 3 on viited Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 artikli 11 lõike 1 alusel kohaldatavale nõudele, mis on korrutatud 12,5-ga.
+
 (3) Hüpoteekkrediidiga tegelevad krediidiasutused, kes rahastavad ennast pandikirjade väljastamise kaudu ja kellel ei ole õigust hoiuste kaasamiseks, vabastab Finantsinspektsioon miinimumnõude täitmise kohustusest, kui:
 
 - 1) selliste krediidiasutuste suhtes kohaldatakse tavapärast maksejõuetusmenetlust või käesolevas seaduses sätestatud aktsiate ja varade võõrandamise, sildasutuse loomise või vara eraldamise meedet;
@@ -83,6 +89,8 @@
 (9) Finantsinspektsioon teavitab Euroopa Pangandusjärelevalve Asutust miinimumnõude kehtestamisest ja selle võimalikust asendamisest kohustuste ja nõudeõiguste teisendamise lepinguga.
 
 (9¹) Finantsinspektsioon esitab krediidiasutusele omavahendite ja kõlblike kohustuste miinimumnõude kehtestamise otsuse põhjendused koos asjakohaste hinnangutega. Krediidiasutuste seaduse § 104² lõikes 1 nimetatud täiendavate omavahendite nõude taseme muutumisel vaatab Finantsinspektsioon omavahendite ja kõlblike kohustuste miinimumnõude otsuse läbi põhjendamatu viivituseta.
+
+(9²) Investeerimisühingute puhul käsitatakse käesolevas seaduses olevaid täiendavate omavahendite nõuetega seonduvaid viiteid krediidiasutuste seaduse §-le 104² viidetena väärtpaberituru seaduse § 235 punktile 9.
 
 (10) Tasaarvestuskokkulepe on käesoleva seaduse tähenduses kokkulepe, mille puhul mitu nõuet või kohustust saab teisendada üheks netonõudeks, sealhulgas lepingu lõpetamisel toimuv tasaarvestus, mille puhul täitmist tingiva juhtumi toimumisel poolte kohustusi kiirendatakse, nii et need tuleb kohe täita, või need lõpetatakse, ning kummalgi juhul teisendatakse kohustused üheks netonõudeks või asendatakse ühe netonõudega. Tasaarvestuskokkulepe hõlmab ka lõpetamisel toimuvat tasaarvestust käsitlevaid tingimusi, mis on määratletud Euroopa Parlamendi ja nõukogu direktiivi 2002/47/EÜ finantstagatiskokkulepete kohta (EÜT L 168, 27.06.2002, lk 43–50) artikli 2 lõike 1 punkti n alapunktis i, ja tasaarvestust, mis on määratletud Euroopa Parlamendi ja nõukogu direktiivi 98/26/EÜ arvelduse lõplikkuse kohta makse- ja väärtpaberiarveldussüsteemides (EÜT L 166, 11.06.1998, lk 45–50), viimati muudetud direktiiviga 2010/78/EL (ELT L 331, 15.12.2010, lk 120–161), artikli 2 punktis k.
 

@@ -1,6 +1,6 @@
 # § 88. Kliendi varade hoidmise ja kaitse üldnõuded
 
-(1) Investeerimisühing on kohustatud talle usaldatud kliendi vara hoidma lahus enda ja investeerimisühingu teiste klientide varast, välja arvatud juhul, kui klient ja investeerimisühing on kirjalikult ja selgesõnaliselt kokku leppinud teisiti. Kliendi kirjalikus vormis ning selgesõnaliselt väljendatud nõusolek on muu hulgas vajalik kliendi väärtpaberite hoidmiseks esindajakontol.
+(1) Investeerimisühing on kohustatud talle usaldatud kliendi vara hoidma lahus enda ja investeerimisühingu teiste klientide varast, välja arvatud juhul, kui klient ja investeerimisühing on püsival andmekandjal taasesitamist võimaldavas vormis kokku leppinud teisiti. Kliendi püsival andmekandjal taasesitamist võimaldav nõusolek on muu hulgas vajalik kliendi väärtpaberite hoidmiseks esindajakontol.
 
 (2) Investeerimisühing on kohustatud võtma tarvitusele piisavad abinõud kliendile kuuluva vara ja kliendi õiguste kaitseks ning tagama kliendi vara hoidmise ja investeerimise vastavalt kokkulepitud tingimustele.
 

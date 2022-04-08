@@ -32,6 +32,8 @@
 
 - 1) iga kalendriaasta 31. detsembri seisuga nende äriühingute arvust, kes makseasutuste ja e-raha asutuste seaduse § 12 lõike 1 kohaselt väljastavad e-raha, ning nende väljastatud ja kasutuses olevast e-raha kogusummast;
 
+- 1¹) iga kalendriaasta 31. detsembri seisuga nende äriühingute arvust, kes osutavad makseteenuseid makseasutuste ja e-raha asutuse seaduse § 11 lõigete 1 ja 2 alusel, ning nende tehtud maksetehingute kogusummast;
+
 - 2) kolmanda riigi e-raha asutuse Eestis asutatavale filiaalile tegevusloa andmisest.
 
 (5) Inspektsioon teavitab Euroopa Komisjoni selle nõudmisel:

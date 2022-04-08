@@ -12,6 +12,6 @@
 
 (4) Käesoleva paragrahvi kohaldamisel käsitatakse kolmanda riigi konsolideerimisgrupi Euroopa Liidus asuvate varade koguväärtust järgmiste varade summana:
 
-- 1) kolmanda riigi konsolideerimisgrupi kõigi Euroopa Liidus asuvate finantsinstitutsioonide vara koguväärtus konsolideeritud bilansi alusel või nende individuaalsete bilansside alusel, kui bilansid ei ole konsolideeritud, ja
+- 1) kolmanda riigi konsolideerimisgrupi kõigi Euroopa Liidus asuvate finantsinstitutsioonide, sealhulgas investeerimisühingute vara koguväärtus konsolideeritud bilansi alusel või nende individuaalsete bilansside alusel, kui bilansid ei ole konsolideeritud;
 
-- 2) käesoleva seaduse, Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 finantsinstrumentide turgude kohta ning millega muudetakse määrust (EL) nr 648/2012 (ELT L 173, 12.06.2014, lk 84–148) või Euroopa Parlamendi ja nõukogu direktiivi 2014/65/EL finantsinstrumentide turgude kohta ning millega muudetakse direktiive 2002/92/EÜ ja 2011/61/EL (ELT L 173, 12.06.2014, lk 349–496) kohaselt Euroopa Liidus registreeritud või tegevusloa saanud kolmanda riigi konsolideerimisgruppi kuuluva finantsinstitutsiooni iga filiaali vara koguväärtus.
+- 2) käesoleva seaduse, Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 finantsinstrumentide turgude kohta ning millega muudetakse määrust (EL) nr 648/2012 (ELT L 173, 12.06.2014, lk 84–148) või Euroopa Parlamendi ja nõukogu direktiivi 2014/65/EL kohaselt Euroopa Liidus registreeritud või tegevusloa saanud kolmanda riigi konsolideerimisgruppi kuuluva finantsinstitutsiooni, sealhulgas investeerimisühingu iga filiaali vara koguväärtus.

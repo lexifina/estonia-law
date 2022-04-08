@@ -1,6 +1,6 @@
 # § 40. Hüvitise väljamaksmine
 
-(1) Hüvitis makstakse välja ülekandega hoiustaja teatatud pangakontole või nõukogu otsusega määratud ühe või mitme Eesti või välisriigi krediidiasutuse kaudu.
+(1) Hüvitis makstakse nõukogu otsusega määratud ühe või mitme Eesti krediidiasutuse kaudu hoiustaja teatatud pangakontole või väljamakset teostavas krediidiasutuses avatud kontole.
 
 (2) Fond avab hüvitiste väljamaksmiseks käesoleva paragrahvi lõikes 1 nimetatud krediidiasutuses vastava konto ja esitab krediidiasutusele andmed väljamakstavate hüvitiste kohta hiljemalt üks tööpäev enne hüvitiste väljamaksmise algust.
 

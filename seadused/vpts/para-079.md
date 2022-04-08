@@ -1,4 +1,4 @@
-# § 79. Investeerimisühingu juhtide valimisele, pädevusele ja tegevusele esitatavad nõuded
+# § 79. Investeerimisühingu, investeerimisvaldusettevõtja ja segafinantsvaldusettevõtja juhtide valimisele, pädevusele ja tegevusele esitatavad nõuded
 
 (1) Investeerimisühingu juhatuse või nõukogu liikmeks (edaspidi käesolevas peatükis juht) võib valida või määrata isiku, kellel on investeerimisühingu juhtimiseks vajalikud teadmised, haridus, oskused, kogemused, kutsealane sobivus, laitmatu ärialane maine ja piisavalt aega oma tööülesannete täitmiseks ning kes sobitub oma teadmiste, kogemuste ja oskuste poolest juhtide koosseisu.
 
@@ -37,3 +37,5 @@
 (8) Investeerimisühingu juhil peab olema piisav juurdepääs andmetele ja dokumentidele, mis on vajalikud investeerimisühinguga seotud juhtimisotsuste ülevaatamiseks ja jälgimiseks.
 
 (9) Investeerimisühingu juhid peavad omama ja pühendama piisavalt aega oma ülesannete täitmiseks investeerimisühingu juhtimisel. Investeerimisühing peab eraldama piisavalt ressurssi ametisse nimetatud juhtide juhendamiseks ja nende kutsealaste teadmiste täiendamiseks vastavalt ametikohale esitatavatele nõuetele.
+
+(10) Käesolevat paragrahvi kohaldatakse ka Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 artikli 4 lõike 1 punktis 57 nimetatud investeerimisvaldusettevõtja ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktis 21 nimetatud segafinantsvaldusettevõtja juhatuse ja nõukogu liikmele ulatuses, mis on nende eriomast rolli arvesse võttes asjakohane.

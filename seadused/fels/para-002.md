@@ -4,7 +4,7 @@
 
 - 1) Eestis asutatud krediidiasutusele, tema Eestis asutatud finantseerimisasutusest tütarettevõtjale ja kolmandas riigis asutatud filiaalile;
 
-- 2) Eestis asutatud investeerimisühingule, tema Eestis asutatud finantseerimisasutusest tütarettevõtjale ja kolmandas riigis asutatud filiaalile;
+- 2) Eestis asutatud investeerimisühingule, mille suhtes kohaldatakse väärtpaberituru seaduse § 93 lõike 1 punktis 1 sätestatud aktsia- või algkapitalinõuet, tema Eestis asutatud finantseerimisasutusest tütarettevõtjale ja kolmandas riigis asutatud filiaalile;
 
 - 3) Eestis asutatud finantsvaldusettevõtjale, segafinantsvaldusettevõtjale ja segavaldusettevõtjale, kes kuuluvad käesoleva lõike punktis 1 nimetatud krediidiasutusega või punktis 2 nimetatud investeerimisühinguga samasse konsolideerimisgruppi.
 

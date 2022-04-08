@@ -49,3 +49,27 @@
 - 3) sama määruse artikli 7 lõikes 3 sätestatud valikuõiguse kasutamisest liikmesriigis kasu saavate emaettevõtjana tegutseva krediidiasutuse ja investeerimisühingu kolmandas riigis asuvate tütarettevõtjate käsutuses olevate omavahendite protsentuaalne osakaal kõigis kõnealuse määruse artikli 92 kohaselt nõutavates omavahendites konsolideeritud alusel.
 
 (10) Kui Inspektsioon ei ole krediidiasutuste seaduse § 13⁴ lõikes 1 nimetatud emaettevõtjana tegutseva finantsvaldusettevõtja, lepinguriigis emaettevõtjana tegutseva segafinantsvaldusettevõtja, Euroopa Liidus emaettevõtjana tegutseva finantsvaldusettevõtja ega Euroopa Liidus emaettevõtjana tegutseva segafinantsvaldusettevõtja üle järelevalvet teostav asutus, sõlmib ta asjaomase järelevalvet teostava asutusega koostöökokkuleppe. Koostöökokkuleppe alusel konsulteerivad järelevalveasutused finantsvaldusettevõtja või segafinantsvaldusettevõtja heakskiitmise või heakskiitmise nõude erisuse kohta ühisotsuse tegemiseks või järelevalvemeetmete võtmiseks kahe kuu jooksul vastava otsuse tegemiseks Inspektsioonilt hinnangu saamisest arvates, kui Inspektsioon on konsolideeritud järelevalvet teostav järelevalveasutus.
+
+(11) Inspektsioon võib esitada taotluse Euroopa Komisjonile, et pidada läbirääkimisi ühe või mitme kolmanda riigiga kokkuleppe sõlmimiseks selles, kuidas teostada järelevalvet konsolideerimisgrupi kapitalitestiga Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033, mis käsitleb investeerimisühingute suhtes kohaldatavaid usaldatavusnõudeid ning millega muudetakse määrusi (EL) nr 1093/2010, (EL) nr 575/2013, (EL) nr 600/2014 ja (EL) nr 806/2014 (ELT L 314, 05.12.2019, lk 1–63), artikli 8 tähenduses seotud vastavusnõuete täitmise üle järgmiste investeerimisühingute puhul:
+
+- 1) investeerimisühingud, mille emaettevõtja on asutatud kolmandas riigis;
+
+- 2) kolmandates riikides asuvad investeerimisühingud, mille emaettevõtja on asutatud Euroopa Liidus.
+
+(12) Inspektsioon võib vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010 artiklile 33 või Euroopa Parlamendi ja nõukogu määruse (EL) nr 1095/2010 artiklile 22 järelevalveülesannete täitmiseks ning teabe vahetamiseks sõlmida koostöökokkuleppeid kolmanda riigi järelevalveasutusega, kes vastutab ühe või mitme järgmise ülesande eest:
+
+- 1) finantseerimisasutuste ja finantsturgude järelevalve, sealhulgas selliste finantssektori ettevõtjate järelevalve, kellel on luba tegutseda keskse vastaspoolena, kui keskseid vastaspooli tunnustatakse Euroopa Parlamendi ja nõukogu määruse (EL) nr 648/2012 börsiväliste tuletisinstrumentide, kesksete vastaspoolte ja kauplemisteabehoidlate kohta (ELT L 201, 27.07.2012, lk 1–59) artikli 25 alusel;
+
+- 2) investeerimisühingute likvideerimis- ja pankrotimenetlused ning muud samalaadsed menetlused;
+
+- 3) investeerimisühingute likvideerimis- ja pankrotimenetluste ning muude samalaadsete menetluste eest vastutavate organite üle järelevalve teostamine;
+
+- 4) finantseerimisasutuste ja tagatisskeeme haldavate asutuste kohustuslike auditite tegemine;
+
+- 5) finantseerimisasutuste raamatupidamisaruannete kohustuslikke auditeid tegevate isikute üle järelevalve teostamine;
+
+- 6) lubatud heitkoguse ühikute turgudel tegutsevate isikute üle järelevalve teostamine eesmärgiga saada finants- ja hetketurgudest koondülevaade;
+
+- 7) põllumajanduskaupade tuletisinstrumentide turgudel tegutsevate isikute üle järelevalve teostamine eesmärgiga saada finants- ja hetketurgudest koondülevaade.
+
+(13) Kui Inspektsioon teostab krediidiasutuse konsolideerimisgrupi üle järelevalvet, teavitab Inspektsioon Euroopa Pangandusjärelevalve Asutust järelevalvekolleegiumi tegevusest, muu hulgas eriolukordadest, ja edastab Euroopa Pangandusjärelevalve Asutusele kogu teabe, mis on järelevalvetegevuse ühtsustamiseks oluline.

@@ -33,3 +33,13 @@
 - 2) isiku suhtes kaubatuletisinstrumendis positsiooni võtmisel kehtestatud piirangu ulatus, isik, kellele piirang seati, piiranguga hõlmatud väärtpaberid, isiku poolt igal ajal hoitava positsiooni suuruse piirangud, nende suhtes tehtud erandid ning erandite kehtestamise põhjused.
 
 (12) Kui Inspektsioon saab käesoleva paragrahvi lõikes 9 nimetatud teabe, võib ta rakendada lõikes 9 nimetatud meetmeid, kui need on Inspektsiooni hinnangul vajalikud lepinguriigi finantsjärelevalve asutuse eesmärgi saavutamiseks.
+
+(13) Inspektsioon edastab Euroopa Väärtpaberiturujärelevalve Asutusele nimekirja kolmanda riigi investeerimisühingu Eestis asutatud filiaalidest. Lisaks edastab Inspektsioon Euroopa Väärtpaberiturujärelevalve Asutusele viimase nõudmisel teabe järgmise kohta:
+
+- 1) kolmanda riigi investeerimisühingu poolt Eestis filiaali asutamine ja sellele tegevusloa andmine või tegevusloa muudatused;
+
+- 2) filiaali tegevus ja osutatavad teenused Eestis;
+
+- 3) filiaali nimetatud teenuste ja tegevuse käive ning neile vastavate varade koguväärtus;
+
+- 4) kolmanda riigi investeerimisühingu konsolideerimisgrupi nimetus, kuhu filiaal kuulub.

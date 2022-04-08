@@ -18,7 +18,7 @@
 
 (4) Krediidiasutus peab eristama tagatisega koormatud varad tagatisega koormamata varadest, mis on likviidsed ja kasutatavad igal ajal, eelkõige juhtudel, kui ohus on krediidiasutuse finantsseisund või maksevõime. Arvesse tuleb võtta ka isikuid, kellele varad kuuluvad, ja riiki, kus varad on registreeritud.
 
-(5) Krediidiasutus peab arvesse võtma õiguslikke, järelevalve ja ärilisi piiranguid, mis kehtivad tema äriüksustele likviidsuse tagamiseks täiendava kapitali andmisel ja tagatisega koormamata varade potentsiaalsetele ülekannetele nii Euroopa Majanduspiirkonnas kui ka sellest väljaspool.
+(5) Krediidiasutus peab arvesse võtma õiguslikke, järelevalve ja ärilisi piiranguid, mis kehtivad tema äriüksustele likviidsuse tagamiseks täiendava kapitali andmisel ja tagatisega koormamata varade potentsiaalsetele ülekannetele nii Euroopa Majanduspiirkonnas kui ka sellest väljaspool. Kui see on vajalik, tuleb tagatist hoida teise lepinguriigi või kolmanda riigi territooriumil vastava riigi valuutas.
 
 (6) Krediidiasutus peab võtma kasutusele erinevad likviidsusriski maandamise meetmed, sealhulgas limiitide süsteemi ja likviidsuspuhvrid, mis võimaldavad toime tulla erinevate stressisündmustega, ning omama piisavalt hajutatud ressursside struktuuri ja takistuseta juurdepääsu finantseerimisallikatele. Nimetatud meetmeid tuleb regulaarselt ajakohastada.
 
