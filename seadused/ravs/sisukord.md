@@ -72,6 +72,14 @@
 
 - 2. jagu Veterinaarravimi kliiniline uuring
 
+5¹. peatükk VAKTSIINIKAHJUDE HÜVITAMINE
+
+- 1. jagu Üldsätted
+
+- 2. jagu Kahju hüvitamise alused
+
+- 3. jagu Kahju hüvitamise menetlus
+
 6. peatükk RIIKLIK JA HALDUSJÄRELEVALVE
 
 7. peatükk VASTUTUS

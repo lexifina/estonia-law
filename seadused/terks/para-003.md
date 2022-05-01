@@ -1,6 +1,6 @@
 # § 3. Haigekassa kohustused oma ülesannete täitmisel
 
-Haigekassal on kohustus tulenevalt käesolevast seadusest, ravikindlustuse seadusest, tervishoiuteenuste korraldamise seadusest, haigekassa põhikirjast ja muudest õigusaktidest täita järgmisi ülesandeid:
+Haigekassal on kohustus tulenevalt käesolevast seadusest, ravikindlustuse seadusest, ravimiseadusest, tervishoiuteenuste korraldamise seadusest, haigekassa põhikirjast ja muudest õigusaktidest täita järgmisi ülesandeid:
 
 - 1) sõlmida lepinguid tervise edendamise, haiguste ennetamise ja tervishoiuteenuste eest tasumiseks ning muude ülesannete täitmiseks;
 
@@ -9,6 +9,8 @@ Haigekassal on kohustus tulenevalt käesolevast seadusest, ravikindlustuse seadu
 - 3) tasuda soodustingimustel väljastatud ravimite ja meditsiiniseadmete eest apteekidele, kui seaduses ei ole ette nähtud teisiti;
 
 - 4) maksta kindlustatutele ajutise töövõimetuse hüvitisi, kui seaduses ei ole ette nähtud teisiti;
+
+- 4¹) hüvitada isikule vaktsiinikahjud vastavalt ravimiseaduses sätestatule;
 
 - 5) [Kehtetu]
 

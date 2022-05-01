@@ -12,7 +12,7 @@
 
 - 5) tervishoiuteenuse osutaja ja muud tervishoiuteenusega seotud andmed;
 
-- 6) haigekassale ravikindlustuse seadusest, tervishoiuteenuste korraldamise seadusest ja muudest õigusaktidest tulenevate ülesannete täitmiseks muud vajalikud andmed.
+- 6) haigekassale ravikindlustuse seadusest, ravimiseadusest, tervishoiuteenuste korraldamise seadusest ja muudest õigusaktidest tulenevate ülesannete täitmiseks muud vajalikud andmed.
 
 (2) Haigekassa andmekogu andmeid säilitatakse 75 aastat alates andmekogusse kandmisest või 30 aastat isiku surmast. Logisid ja alusandmeid säilitatakse vastavalt andmekogu põhimääruses sätestatule.
 

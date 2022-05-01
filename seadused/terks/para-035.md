@@ -6,6 +6,8 @@ Haigekassa vara moodustub:
 
 - 1¹) tervishoiuteenuste korraldamise seaduse § 51 lõike 2 punkti 2 alusel haigekassa eelarvesse ülekantavast riigieelarve eraldisest;
 
+- 1²) ravimiseaduse alusel tasutavast vaktsiinikahjude sundkindlustusmaksest;
+
 - 2) seaduse või põhikirjaga lubatud tehingutest ning muudest õigustoimingutest saadavatest tuludest;
 
 - 3) annetustest;
