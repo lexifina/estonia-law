@@ -1,6 +1,6 @@
 # § 18. Jaotusvõrguettevõtja juhtimine
 
-(1) Kui jaotusvõrguga on ühendatud vähemalt 100 000 tarbijat, ei või juhatuse liige samal ajal olla jaotusvõrguettevõtjaga valitseva mõju kaudu seotud elektriettevõtja juhatuse liige ega muul viisil vastutada jaotusvõrguettevõtjaga ühte kontserni kuuluva elektriettevõtja igapäevase majandustegevuse eest.
+(1) Kui jaotusvõrguga on ühendatud vähemalt 100 000 tarbijat, ei või jaotusvõrguettevõtja juhatuse või nõukogu liige või muu jaotusvõrguettevõtja igapäevase majandustegevuse juhtimise eest vastutav isik olla jaotusvõrguettevõtjaga valitseva mõju kaudu seotud elektriettevõtja nõukogu ega juhatuse liige ega muul viisil vastutada jaotusvõrguettevõtjaga ühte kontserni kuuluva elektriettevõtja igapäevase majandustegevuse eest.
 
 (1¹) Käesoleva paragrahvi lõige 1 ei piira jaotusvõrguettevõtja juhatuse või nõukogu liikme või muu jaotusvõrguettevõtja igapäevase majandustegevuse juhtimise eest vastutava isiku õigust samal ajal olla jaotusvõrguettevõtjaga valitseva mõju kaudu seotud teise võrguettevõtja juhatuse või nõukogu liige või muu jaotusvõrguettevõtja igapäevase majandustegevuse juhtimise eest vastutav isik.
 
