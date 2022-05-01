@@ -32,7 +32,7 @@
 
 - 2) kuni 18-aastasel isikul, kellel on tuvastatud puue puuetega inimeste sotsiaaltoetuste seaduse alusel või kellel on kuulmislangus alates 30 detsibellist, – piirmäär 90 protsenti;
 
-- 3) kuni 26-aastasel isikul, kes õpib põhikoolis, gümnaasiumis, kutseõppeasutuses, rakenduskõrgkoolis või ülikoolis ning kes vastab käesoleva seaduse § 47 lõike 1 punktis 2 või sama paragrahvi lõike 2 punktis 4 sätestatule, – piirmäär 90 protsenti;
+- 3) kuni 26-aastasel isikul, kes õpib põhikoolis, gümnaasiumis, kutseõppeasutuses, rakenduskõrgkoolis või ülikoolis ning kes vastab käesoleva seaduse § 47 lõike 1 punktis 2 sätestatule, – piirmäär 90 protsenti;
 
 - 4) 16–17-aastasel isikul, kellel on tuvastatud osaline või puuduv töövõime töövõimetoetuse seaduse alusel, – piirmäär vastavalt käesoleva seaduse § 48 lõikes 2 kehtestatud loetelule.
 

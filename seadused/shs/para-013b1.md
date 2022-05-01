@@ -2,7 +2,7 @@
 
 (1) Eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal, kui see on vältimatult vajalik erihoolekandeteenuse osutamise jätkamiseks, võib lisaks käesoleva seaduse § 86 lõikes 1 sätestatud isikutele erihoolekandeteenust vahetult osutada ka füüsiline isik, kellel on vähemalt keskharidus ja kellele on tagatud juhendamine § 86 lõikes 1 sätestatud nõuetele vastava isiku poolt.
 
-(2) Eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal ei pea käesoleva seaduse § 86 lõigetes 4–6 nimetatud erihoolekandeteenuseid osutav isik olema läbinud samades lõigetes nimetatud täienduskoolitusi.
+(2) [Kehtetu]
 
 (3) Eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal peatub käesoleva seaduse § 64 lõikes 5 ja § 80 lõike 1 punktis 1 sätestatud tähtaegade kulgemine.
 

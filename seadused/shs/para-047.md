@@ -8,15 +8,9 @@
 
 - 3) riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud isikul.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud isikutele on õigus taotleda tasu maksmise kohustuse ülevõtmist:
+(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud isikutele on õigus taotleda tasu maksmise kohustuse ülevõtmist isikul, kes peab igapäevaelus toimetulekuks kasutama abivahendit, mis on vajalik enne puude raskusastme tuvastamist või töövõime hindamist.
 
-- 1) isikul rinnaproteesi ostmiseks;
-
-- 2) isikul, kellel on tuvastatud kuulmislangus alates 30 detsibellist, kuulmisabivahendite ja heli ülekandesüsteemide ostmiseks;
-
-- 3) isikul silmaproteesi ostmiseks;
-
-- 4) täisealisel isikul, kellel on puue puuetega inimeste sotsiaaltoetuste seaduse § 2 tähenduses, enesehoolde- ja kaitseabivahendite ostmiseks.
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud tingimustele vastavate abivahendite loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Tasu maksmise kohustuse ülevõtmise taotlemise õigust, välja arvatud individuaalse abivahendi korral, ei ole vangistuses või eelvangistuses viibival isikul.
 
