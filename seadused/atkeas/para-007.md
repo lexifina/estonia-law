@@ -1,0 +1,3 @@
+# § 7. Aktsiisikauba vastuvõtmine
+
+Aktsiisikaup loetakse vastuvõetuks, kui käesoleva seaduse §-s 45 nimetatud saatelehele on alla kirjutanud sellele märgitud saaja või maksuhaldurile on teatatud aktsiisikauba vastuvõtmisest käesoleva seaduse §-s 45 sätestatud korras. Imporditud aktsiisikaup loetakse vastuvõetuks importija poolt, kui aktsiisikauba vabasse ringlusse lubamise tollideklaratsioon on aktsepteeritud. Imporditud aktsiisikaup loetakse vastuvõetuks aktsiisilaopidaja poolt, kes ise ei ole importija, aktsiisikauba vabasse ringlusse lubamise tollideklaratsiooni aktsepteerimise momendil, kui maksuhaldurile on tollideklaratsiooniga samaaegselt esitatud aktsiisikauba ajutises aktsiisivabastuses aktsiisilattu toimetamise saateleht.
