@@ -4,4 +4,6 @@
 
 (1¹) Inimtervishoius kasutatavate ravimite kliiniliste uuringute suhtes kohaldatakse Euroopa Parlamendi ja nõukogu määrust (EL) nr 536/2014, milles käsitletakse inimtervishoius kasutatavate ravimite kliinilisi uuringuid ja millega tunnistatakse kehtetuks direktiiv 2001/20/EÜ (ELT L 158, 27.05.2014, lk 1–76). Käesolevat seadust kohaldatakse inimtervishoius kasutatavate ravimite kliiniliste uuringute suhtes vaid seaduses sätestatud juhtudel.
 
+(1²) Käesolev seadus reguleerib ka inimtervishoius kasutatavaid vaktsiine sisaldava immunoloogilise ravimi (edaspidi vaktsiin) kasutamise tagajärjel tekkinud tervisekahju või surma korral isikule varalise ja mittevaralise kahju (edaspidi vaktsiinikahju) hüvitamist, sealhulgas vaktsiinikahjude sundkindlustust (edaspidi vaktsiinikindlustus), vastutust vaktsiinikahjude tekkimise korral ja kahju hüvitamise menetluse korda.
+
 (2) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesolevas seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) nr 536/2014 sätestatud erisusi.

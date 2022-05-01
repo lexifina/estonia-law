@@ -2,7 +2,7 @@
 
 (1) Haigekassa eelarve koosneb haigekassa majandusaasta kuludest ja kulude katteallikatest. Kulude katteallikad koosnevad haigekassa majandusaasta tuludest ning eelmiste perioodide jaotamata kasumist.
 
-(1¹) Haigekassa nõukogu esitab valdkonna eest vastutava ministri kaudu Vabariigi Valitsusele eelarveaasta ja eelarveaastale järgneva kolme aasta kohta eelarvepositsiooni ettepaneku hiljemalt jooksva kalendriaasta 21. augustiks. Ettepanekule lisatakse analüüs, millest nähtuvad haigekassa järgneva nelja kalendriaasta kulud ja kulude katteallikad, arvestades makromajanduslikku ja tervishoiu arengu prognoosi. Vabariigi Valitsus teeb ettepaneku eelarveaasta ja eelarveaastale järgneva kolme aasta haigekassa eelarvepositsiooni kehtestamise kohta Riigikogule.
+(1¹) Haigekassa nõukogu esitab valdkonna eest vastutava ministri kaudu Vabariigi Valitsusele eelarveaasta ja eelarveaastale järgneva kolme aasta kohta eelarvepositsiooni ettepaneku hiljemalt jooksva kalendriaasta 1. septembriks. Ettepanekule lisatakse analüüs, millest nähtuvad haigekassa järgneva nelja kalendriaasta kulud ja kulude katteallikad, arvestades makromajanduslikku ja tervishoiu arengu prognoosi. Vabariigi Valitsus teeb ettepaneku eelarveaasta ja eelarveaastale järgneva kolme aasta haigekassa eelarvepositsiooni kehtestamise kohta Riigikogule.
 
 (1²) Riigikogu kinnitab haigekassa eelarvepositsiooni eelarveaasta ja eelarveaastale järgneva kolme aasta kohta riigieelarvega.
 
