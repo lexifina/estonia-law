@@ -34,7 +34,9 @@
 
 - 6) ettevõtjale ja pädevale isikule esitatud nõuete täitmise kontrollimine;
 
-- 7) kasutuses oleva ehitise või selle osa, kus osutatakse avalikkusele suunatud teenust, puudega inimeste erivajadustest tulenevatele nõuetele vastavuse kontrollimine.
+- 7) kasutuses oleva ehitise või selle osa, kus osutatakse avalikkusele suunatud teenust, puudega inimeste erivajadustest tulenevatele nõuetele vastavuse kontrollimine;
+
+- 8) tuulegeneraatorite ja tuuleparkide ohutuse kontrollimine.
 
 (4) Tarbijakaitse ja Tehnilise Järelevalve Amet kontrollib juhuvaliku alusel aasta jooksul antud energiamärgiste nõuetele vastavust. Kontrollitud energiamärgiste hulk peab olema piisavalt suur, et aasta jooksul antud energiamärgiste nõuetele vastavuse hinnang põhineks esinduslikul valimil.
 

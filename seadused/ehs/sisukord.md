@@ -44,6 +44,14 @@
 
 - 12. peatükk Ehitis avalikus veekogus
 
+  - 1. jagu Kohaldamisala
+
+  - 2. jagu Avalikus veekogus ehitise ehitamine
+
+  - 3. jagu Avaliku veekogu koormamine kaldaga püsivalt ühendamata ehitisega
+
+  - 4. jagu Hoonestustasu
+
 - 13. peatükk Riigikaitseline ja julgeolekuasutuse ehitis ning riigipiiri taristu
 
 - 14. peatükk Puurkaev ja puurauk ning salvkaev

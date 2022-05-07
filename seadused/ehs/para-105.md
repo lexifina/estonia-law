@@ -14,4 +14,6 @@
 
 - 4) kaldal asuva ehitise teenindamiseks vajalikule avalikus veekogus asuvale rajatisele, välja arvatud riigipiiri ületavale või maakondadevahelisele tehnovõrgule või -rajatisele;
 
-- 5) supelranda teenindavale kaldaga püsivalt ühendamata spordi- või puhkerajatisele.
+- 5) supelranda teenindavale kaldaga püsivalt ühendamata spordi- või puhkerajatisele;
+
+- 6) ehitisele, nagu ujuvhotell, -saun, -restoran ja muu kaldalt tulijaid teenindav ehitis.

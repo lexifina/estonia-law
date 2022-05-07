@@ -6,6 +6,6 @@
 
 - 2) ehitise kasutamise ja töörežiimiga seonduvad tingimused.
 
-(2) Pädev asutus keeldub avalikus veekogus kaldaga püsivalt ühendatud või ühendamata ehitisele ehitusloa andmisest lisaks käesoleva seadustiku üldosas sisalduvatele tingimustele veeseaduse §-s 223 sätestatud tingimustel.
+(2) Pädev asutus keeldub avalikus veekogus kaldaga püsivalt ühendatud või ühendamata ehitisele ehitusloa andmisest lisaks käesoleva seadustiku üldosas sisalduvatele tingimustele §-s 113¹³ sätestatud tingimustel.
 
-(3) Ehitusluba avalikus veekogus kaldaga püsivalt ühendamata ehitise ehitamiseks kehtib kümme aastat.
+(3) [Kehtetu]
