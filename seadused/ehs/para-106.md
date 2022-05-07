@@ -4,4 +4,4 @@
 
 (2) Avalikus veekogus kaldaga püsivalt ühendamata ehitise ehitamiseks esitatakse ehitusteatis Tarbijakaitse ja Tehnilise Järelevalve Ametile.
 
-(3) Avalikus veekogus kaldaga funktsionaalselt seotud või kaldaga püsivalt ühendamata ehitise ehitamiseks esitatakse koos ehitusteatisega hoonestusluba.
+(3) Avalikus veekogus kaldaga püsivalt ühendamata ehitise ehitamiseks esitatakse koos ehitusteatisega hoonestusluba.

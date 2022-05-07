@@ -18,6 +18,8 @@ Pädev asutus keeldub kasutusloa andmisest, kui:
 
 - 8) käesoleva seadustiku § 54 lõike 6 punktis 1 nimetatud asutus on jätnud kasutusloa eelnõu põhjendatud juhul kooskõlastamata;
 
-- 9) ehitise kasutamisega kaasneb oluline keskkonnamõju, mida ei ole võimalik piisavalt vältida ega leevendada, või
+- 9) ehitise kasutamisega kaasneb oluline keskkonnamõju, mida ei ole võimalik piisavalt vältida ega leevendada;
+
+- 9¹) ehitis ei vasta käesoleva seadustiku § 120 lõike 3 alusel antud kooskõlastusele ja ehitise kasutamisega kaasneb oht riigi julgeolekule ning seda ei ole võimalik vältida ega välistada, kusjuures mõlemad tingimused peavad esinema korraga või
 
 - 10) kasutusloa taotlemisel on esitatud teadvalt valeandmeid, mis mõjutavad oluliselt kasutusloa andmise otsustamist.
