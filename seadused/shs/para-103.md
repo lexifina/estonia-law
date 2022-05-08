@@ -6,4 +6,4 @@ Kui ööpäevaringset erihooldusteenust osutatakse kohtumäärusega hoolekandeas
 
 - 2) oleks pidev ööpäevaringne kontroll ja ülevaade kohtumäärusega hoolekandeasutusse paigutatud täisealise isiku liikumise, asukoha ja tegevuste üle;
 
-- 3) kohtumäärusega hoolekandeasutusse paigutatud täisealine isik ei sea ohtu ennast või teisi täisealisi isikuid.
+- 3) kohtumäärusega hoolekandeasutusse paigutatud täisealine isik ei sea ohtu ennast või teisi isikuid.

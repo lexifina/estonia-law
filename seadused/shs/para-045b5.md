@@ -13,3 +13,13 @@
 - 3) lühiajaliselt lapse hooldusõigusliku vanema või füüsilisest isikust eestkostja nõusolekul periooditi.
 
 (4) Turvakoduteenust, asendushooldusteenust käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul ning asendushooldusteenust käesoleva paragrahvi lõike 3 punktides 2 ja 3 nimetatud juhtudel osutatakse erinevates ruumides.
+
+(5) Asendushooldusteenust käesoleva paragrahvi lõike 3 punktis 1 nimetatud juhul ning punktides 2 ja 3 nimetatud juhtudel võib osutada samades ruumides ainult juhul, kui:
+
+- 1) paigutamist vajavad ühe pere lapsed või lapsel on erakordselt suur hooldus- ja abivajadus;
+
+- 2) see on asendushooldusel olevate laste huvides;
+
+- 3) selleks annavad nõusoleku perre paigutatud ja perre paigutatavate laste seaduslikud esindajad;
+
+- 4) see on kooskõlastatud Sotsiaalkindlustusametiga.

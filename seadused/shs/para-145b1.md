@@ -10,4 +10,6 @@
 
 (5) Pärast käesoleva paragrahvi lõigetes 2–4 nimetatud säilitamise tähtaega andmed anonüümitakse.
 
+(5¹) Käesoleva seaduse § 144 lõikes 5² nimetatud andmeid säilitatakse isikule teenuse osutamise lõpetamisest 30 kalendripäeva.
+
 (6) Alusandmed ja logid säilitatakse vastavalt sotsiaalteenuste ja -toetuste andmeregistri põhimääruses sätestatule.

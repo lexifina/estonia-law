@@ -80,9 +80,9 @@
 
 (30) Käesoleva seaduse § 65 alusel sõlmitud tasu maksmise kohustuse ülevõtmise leping, mis on sõlmitud alaealise kohta, kellele on mõjutusvahendina määratud sotsiaalse rehabilitatsiooni teenuse osutamine, kehtib lepingu tähtaja lõpuni.
 
-(31) Kohaliku omavalitsuse üksus on kohustatud kandma käesoleva seaduse § 144 lõike 1 punktides 11–14 nimetatud ning 2020. aasta 1. jaanuari seisuga kehtivad andmed sotsiaalteenuste ja -toetuste andmeregistrisse 2021. aasta 31. detsembriks.
+(31) Kohaliku omavalitsuse üksus on kohustatud kandma käesoleva seaduse § 144 lõike 1 punktides 11–14 nimetatud ning 2027. aasta 1. jaanuari seisuga kehtivad andmed sotsiaalteenuste ja -toetuste andmeregistrisse 2027. aasta 31. detsembriks.
 
-(32) Sotsiaalteenuse osutaja, keda rahastatakse riigi- või kohaliku omavalitsuse üksuse eelarvest, on kohustatud kandma käesoleva seaduse § 144 lõike 1 punktis 11 nimetatud ning 2020. aasta 1. jaanuari seisuga kehtivad andmed sotsiaalteenuste ja -toetuste andmeregistrisse 2021. aasta 31. detsembriks.
+(32) Sotsiaalteenuse osutaja, keda rahastatakse riigi- või kohaliku omavalitsuse üksuse eelarvest, on kohustatud kandma käesoleva seaduse § 144 lõike 1 punktis 11 nimetatud ning 2027. aasta 1. jaanuari seisuga kehtivad andmed sotsiaalteenuste ja -toetuste andmeregistrisse 2027. aasta 31. detsembriks.
 
 (33) Enne 2018. aasta 1. jaanuari esitatud vajaduspõhise peretoetuse taotlusi menetleb, toetuse määrab ja toetust maksab kohaliku omavalitsuse üksus enne 2018. aasta 1. jaanuari kehtinud tingimustel ja korras.
 
@@ -99,3 +99,5 @@
 (39) Kohaliku omavalitsuse üksus peab käesoleva paragrahvi lõikes 38 nimetatud isikute puhul lähtuma väljaspool kodu osutatava üldhooldusteenuse eest tasu võtmisel käesoleva seaduse § 73 lõigetes 2–4 sätestatud põhimõtetest.
 
 (40) Käesoleva seaduse § 13¹ lõikeid 3–5 rakendatakse tagasiulatuvalt 2020. aasta 12. märtsist.
+
+(41) Kohaliku omavalitsuse üksuse sotsiaaltöötaja ettevalmistus peab vastama käesoleva seaduse §-s 16¹ sätestatud nõudele hiljemalt 2026. aasta 1. juuliks.

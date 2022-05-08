@@ -1,6 +1,6 @@
 # § 133. Toimetulekutoetuse arvestamise alused
 
-(1) Toimetulekutoetuse arvestamise aluseks on üksi elava isiku või perekonna kõigi liikmete eelmise kuu netosissetulek, millest arvestatakse maha makstud elatis, jooksval kuul tasumisele kuuluvad eluasemekulud ning kehtestatud toimetulekupiir.
+(1) Toimetulekutoetuse arvestamise aluseks on üksi elava isiku või perekonna kõigi liikmete eelmisel kuul saadud netosissetulekud, millest arvestatakse maha makstud elatis, täitemenetluse seadustiku §-de 131 ja 132 kohaselt täitemenetluses kinnipeetud summad, jooksval kuul tasumisele kuuluvad eluasemekulud ning kehtestatud toimetulekupiir.
 
 (1¹) Käesoleva paragrahvi lõikes 1 nimetatud eelmise kuu netosissetulekuks loetakse eelmisel kalendrikuul saadud sissetulek või põhjendatud juhtudel taotluse esitamisele eelnenud 30 kalendripäeva jooksul saadud sissetulek.
 

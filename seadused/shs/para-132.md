@@ -14,7 +14,7 @@
 
 (2) Taotluses märgib taotleja käesoleva seaduse § 131 lõigete 7 ja 8 järgi toimetulekutoetuse määramisel arvesse võetavate isikute nimed, nende isikukoodi või sünniaja ja sotsiaalse seisundi.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud taotlusele lisatakse dokumendid, mis tõendavad üksi elava isiku või perekonnaliikmete eelmisel kuul saadud netosissetulekuid ja makstud elatise suurust. Kui mõne sissetuleku liiki või suurust ei ole võimalik dokumentaalselt tõendada, kinnitab toimetulekutoetuse taotleja seda oma allkirjaga.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud taotlusele lisatakse dokumendid, mis tõendavad üksi elava isiku või perekonna kõigi liikmete eelmisel kuul saadud netosissetulekuid, makstud elatise suurust ja täitemenetluse seadustiku §-de 131 ja 132 kohaselt täitemenetluses kinnipeetud summade suurust. Kui mõne sissetuleku liiki või suurust ei ole võimalik dokumentaalselt tõendada, kinnitab toimetulekutoetuse taotleja seda oma allkirjaga.
 
 (4) Kui taotleja soovib, et toimetulekutoetuse määramisel võetakse arvesse ka eluasemekulud, lisab ta taotlusele dokumendid, mis tõendavad:
 
@@ -24,12 +24,8 @@
 
 (5) Eluruumi kasutamise õiguslikuks aluseks ei loeta lepingut, mis on sõlmitud käesoleva seaduse § 131 lõikes 7 või 8 nimetatud isikute endi vahel.
 
-(6) Toimetulekutoetuse esmakordse taotlemise või käesolevas lõikes esitatud loetellu kuuluvate esemete koosseisu muutumise korral esitab taotleja lisaks käesoleva paragrahvi lõigetes 1, 3 ja 4 nimetatud dokumentidele kirjaliku loetelu, milles on nimetatud järgmised taotleja enda ja tema perekonna kasutuses või omandis olevad esemed:
+(6) Toimetulekutoetuse esmakordse taotlemise või käesolevas lõikes nimetatud esemete koosseisu muutumise korral esitab taotleja lisaks käesoleva paragrahvi lõigetes 1, 3 ja 4 nimetatud dokumentidele kirjaliku loetelu taotleja enda ja tema perekonna omandis olevatest vallasasjadest eluruumidest ja väärtpaberitest väärtpaberituru seaduse tähenduses.
 
-- 1) kinnisasjad ja vallasasjadest eluruumid;
-
-- 2) sõidukid liiklusseaduse tähenduses;
-
-- 3) väärtpaberid väärtpaberituru seaduse tähenduses.
+(6¹) Kohaliku omavalitsuse üksus kontrollib riigi infosüsteemi kuuluvatest andmekogudest, kas isikule ja tema pereliikmetele kuulub sõidukeid liiklusseaduse tähenduses ja kinnisasju, et teha selgeks isiku ja tema perekonna varaline seis ning võimalus tagada toimetulekuks piisavad elatusvahendid.
 
 (7) Toimetulekutoetust ei määrata isikule, kellele osutatakse väljaspool kodu ööpäevaringselt osutatavat üldhooldusteenust, ööpäevaringset majutust sisaldavat erihoolekandeteenust või asendushooldusteenust, samuti isikule, kes viibib kinnipeetava või vahistatuna kinnipidamisasutuses.

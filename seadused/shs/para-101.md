@@ -4,7 +4,7 @@
 
 - 1) täisealisel isikul on raske, sügava või püsiva kuluga psüühikahäire;
 
-- 2) täisealisel isikul on puuetega inimeste sotsiaaltoetuste seaduse alusel tuvastatud raske või sügav puue;
+- 2) [Kehtetu]
 
 - 3) 18-aastasel kuni riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud täisealisel isikul on tuvastatud töövõimetoetuse seaduse alusel puuduv töövõime;
 
@@ -24,16 +24,16 @@
 
 - 2) kellel on tuvastatud töövõimetoetuse seaduse alusel puuduv töövõime, välja arvatud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud täisealise isiku puhul, või
 
-- 3) kes on jõudnud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka ja kellel on puuetega inimeste sotsiaaltoetuste seaduse alusel tuvastatud sügav puude raskusaste.
+- 3) [Kehtetu]
 
-(3) Lisaks käesoleva paragrahvi lõigetes 1 ja 2 nimetatud täisealistele isikutele on õigus saada ööpäevaringset erihooldusteenust täisealisel isikul, välja arvatud käesoleva seaduse § 72 lõikes 2 nimetatud täisealisel isikul, kellel on sügav liitpuue ja:
+(2¹) Ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega isikuks loetakse ööpäevaringse erihooldusteenuse puhul täisealist isikut, kellel vahelduvad paranemise ja haiguse ägenemise hood pidevalt ning kelle seisund on sageli muutuv.
 
-- 1) kes vastab käesoleva paragrahvi lõike 1 punktides 4, 5 ja 6 sätestatud tingimustele;
+(3) Lisaks käesoleva paragrahvi lõigetes 1 ja 2 nimetatud täisealistele isikutele on õigus saada ööpäevaringset erihooldusteenust täisealisel isikul, välja arvatud käesoleva seaduse § 72 lõikes 2 nimetatud täisealisel isikul, kellel on äärmuslik abi- ja toetusvajadus ning:
 
-- 2) kellel on tuvastatud töövõimetoetuse seaduse alusel puuduv töövõime, välja arvatud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud täisealise isiku puhul, ja
+- 1) kes vastab käesoleva paragrahvi lõike 1 punktides 4–6 sätestatud tingimustele ja
 
-- 3) kellel on puuetega inimeste sotsiaaltoetuste seaduse alusel tuvastatud sügav puude raskusaste.
+- 2) kellel on tuvastatud töövõimetoetuse seaduse alusel puuduv töövõime, välja arvatud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud täisealine isik.
 
-(4) Sügava liitpuudega täisealiseks isikuks ööpäevaringse erihooldusteenuse tähenduses loetakse täisealist isikut, kellel on raske või sügav vaimne alaareng ja lisaks muu puue puuetega inimeste sotsiaaltoetuste seaduse § 2 lõike 1 tähenduses.
+(4) Äärmusliku abi- ja toetusvajadusega isikuks loetakse ööpäevaringse erihooldusteenuse puhul täisealist isikut, kellel on toetusvajaduse hindamisel tuvastatud olulistes eluvaldkondades äärmuslik abi- ja toetusvajadus.
 
 (5) Riigieelarvest kaetakse lisaks käesoleva paragrahvi lõigetes 1–3 nimetatud täisealistele isikutele kohtumäärusega hoolekandeasutusse paigutatud täisealisele isikule osutatud ööpäevaringse erihooldusteenuse kulud, välja arvatud täisealise isiku omaosalus.

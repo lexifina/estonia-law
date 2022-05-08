@@ -16,7 +16,7 @@
 
 - 4) tualeti ja duši või vanni kasutamise võimalus.
 
-(5) Toetatud elamise teenust osutatakse vaimse alaarenguga isikutele ja psüühikahäiretega isikutele eraldi ruumides.
+(5) Toetatud elamise teenust osutatakse intellektipuudega isikutele ja psüühikahäiretega isikutele eraldi ruumides.
 
 (6) Käesoleva seaduse § 94 lõikes 2 nimetatud tegevusi tuleb toetatud elamise teenust saama suunatud isiku suhtes ellu viia vähemalt kaks tundi nädalas. Teenuseosutaja on kohustatud pidama arvestust tundide üle, millal isikule on toetatud elamise teenust vahetult osutatud.
 

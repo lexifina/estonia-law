@@ -10,7 +10,7 @@
 
 - 2) füsioterapeut või tegevusterapeut, kui hinnatakse liikumishäire või -kahjustusega isiku tegevusvõimet;
 
-- 3) eripedagoog, logopeed või tegevusterapeut, kui hinnatakse nägemise, kuulmise või kõne funktsioonihäirega või vaimse alaarenguga isiku tegevusvõimet;
+- 3) eripedagoog, logopeed või tegevusterapeut, kui hinnatakse nägemise, kuulmise või kõne funktsioonihäirega või intellektipuudega isiku tegevusvõimet;
 
 - 4) eripedagoog, kui hinnatakse alaealise isiku tegevusvõimet;
 

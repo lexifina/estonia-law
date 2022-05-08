@@ -10,7 +10,7 @@
 
 - 3) keskmine puue on inimese anatoomilise, füsioloogilise või psüühilise struktuuri või funktsiooni kaotus või kõrvalekalle, millest tingituna vajab isik regulaarset kõrvalabi või juhendamist väljaspool oma elamiskohta vähemalt korra nädalas.
 
-(2) Kõrvalabi või juhendamine on abi osutamine inimesele, kes ei tule iseseisvalt toime söömise, hügieenitoimingute, riietumise, liikumise või suhtlemisega. Järelevalve on ohutuse tagamine inimese suhtes, kes oma tegevuse või tegevusetusega võib tekitada kahju iseenda või teiste inimeste elule, tervisele või varale.
+(2) Kõrvalabi või juhendamine on abi osutamine inimesele, kes ei tule iseseisvalt toime söömise, ravitoimingute, hügieenitoimingute, riietumise, liikumise või suhtlemisega. Järelevalve on ohutuse tagamine inimese suhtes, kes oma tegevuse või tegevusetusega võib tekitada kahju iseenda või teiste inimeste elule, tervisele või varale.
 
 (2¹) Käesoleva seaduse alusel tuvastatakse 16-aastasel kuni vanaduspensioniealisel inimesel (edaspidi tööealine inimene) lähtuvalt igapäevastest tegutsemis- ja ühiskonnaelus osalemise piirangutest sügava, raske või keskmise raskusastmega puue. Käesoleva lõike mõistes on puudel järgmised raskusastmed:
 

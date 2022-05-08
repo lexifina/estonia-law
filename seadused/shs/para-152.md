@@ -18,6 +18,6 @@
 
 - 2) lapsehoidja või perevanemaga ühist eluruumi kasutava täisealise isiku tervisetõend nakkushaiguste suhtes tervisekontrolli läbimise kohta.
 
-(6) Kui igapäevaelu toetamise teenust või toetatud elamise teenust osutatakse isikule, kes jagab ühist eluruumi selle omanikuga, tuleb tegevusloa taotluses esitada eluruumi omaniku nõusolek tema eluruumides igapäevaelu toetamise teenuse või toetatud elamise teenuse osutamise kohta.
+(6) [Kehtetu]
 
 (7) Igapäevaelu toetamise teenuse, töötamise toetamise teenuse, toetatud elamise teenuse, kogukonnas elamise teenuse ja ööpäevaringse erihooldusteenuse osutamise tegevusloa taotlemise korral esitab taotleja lisaks käesoleva paragrahvi lõikes 3 nimetatud andmetele tegevusjuhendaja tervisetõendi nakkushaiguste suhtes tervisekontrolli läbimise kohta.

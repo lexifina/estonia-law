@@ -6,6 +6,12 @@
 
 (3) Toimetulekutoetuse määramisel hindab kohaliku omavalitsuse üksus, kas toetuse taotleja või mõni tema perekonnaliikmetest vajab lisaks toimetulekutoetusele ka muud sotsiaalhoolekandelist abi.
 
+(3¹) Kohaliku omavalitsuse üksus tagab:
+
+- 1) toimetulekutoetuse taotlejale, kelle suhtes on algatatud täitemenetlus, võlanõustamisteenuse kättesaadavuse;
+
+- 2) toimetulekutoetuse saajale toetavad tugiteenused, mis parandavad isiku toimetuleku- ja majandamisoskusi.
+
 (4) Kohaliku omavalitsuse üksus võib jätta toimetulekutoetuse määramata või vähendada määratavat toimetulekutoetuse summat, kui:
 
 - 1) toetuse taotleja või toetust taotleva perekonna liige on töövõimeline tööealine isik, kes ei tööta ega õpi täiskoormusega ega viibi akadeemilisel puhkusel;

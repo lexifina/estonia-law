@@ -2,7 +2,7 @@
 
 Sotsiaalteenuse osutamiseks antakse tegevusluba, kui:
 
-- 1) tegevusloa taotleja ja teenus, mida kavatsetakse osutama hakata ning hooldustöötaja, turvakodus teenust vahetult osutav isik, lapsehoidja, kasvataja, perevanem ja tegevusjuhendaja (edaspidi teenust vahetult osutav isik) vastavad käesolevas seaduses teenusele, teenuseosutajale ja teenust vahetult osutavale isikule sätestatud nõuetele;
+- 1) tegevusloa taotleja ja teenus, mida kavatsetakse osutama hakata, ning hooldustöötaja, turvakodus teenust vahetult osutav isik, lapsehoidja, kasvataja, perevanem ja tegevusjuhendaja (edaspidi teenust vahetult osutav isik) vastavad käesolevas seaduses ja selle alusel teenusele, teenuseosutajale ja teenust vahetult osutavale isikule kehtestatud nõuetele;
 
 - 2) teenust vahetult osutaval isikul puudub karistatus tahtlikult toimepandud kuriteo eest, mis võib ohtu seada teenust saama õigustatud isiku elu, tervise ja vara;
 
