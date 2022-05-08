@@ -6,7 +6,7 @@
 
 - 2) tagama ööpäevaringse erihooldusteenuse osutamise ruumidesse sisenemise ja ruumidest väljumise kontrolli;
 
-- 3) tagama teenust saavate täisealiste isikute turvalisuse, ohutuse ja ettenähtud teenuse osutamise, kui ööpäevaringset erihooldusteenust osutatakse käesoleva seaduse § 101 lõikes 1 nimetatud täisealistele isikutele, sügava liitpuudega täisealistele isikutele ja ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega täisealistele isikutele samades ruumides;
+- 3) tagama teenust saavate täisealiste isikute turvalisuse, ohutuse ja ettenähtud teenuse osutamise, kui ööpäevaringset erihooldusteenust osutatakse käesoleva seaduse § 101 lõikes 1 nimetatud täisealistele isikutele, äärmusliku abi- ja toetusvajadusega täisealistele isikutele ja ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega täisealistele isikutele samades ruumides;
 
 - 4) tagama ööpäevaringse erihooldusteenuse osutamise ruumides, mis paiknevad teiste ööpäevaringsete hooldusteenuste ruumidest eraldi.
 
@@ -20,6 +20,6 @@
 
 (6) Kui ööpäevaringset erihooldusteenust osutatakse kohtumäärusega hoolekandeasutusse paigutatud täisealistele isikutele, tagab teenuseosutaja õendusabi kättesaadavuse 20 teenust saava kohtumäärusega hoolekandeasutusse paigutatud täisealise isiku kohta vähemalt 40 tundi nädalas.
 
-(7) Kui ööpäevaringset erihooldusteenust osutatakse ainult vaimse alaarenguga täisealistele isikutele, sealhulgas kohtumäärusega hoolekandeasutusse paigutatud vaimse alaarenguga täisealistele isikutele, tagab teenuseosutaja iseseisva õendusabi kättesaadavuse 40 teenust saava vaimse alaarenguga täisealise isiku kohta vähemalt 40 tundi nädalas.
+(7) Kui ööpäevaringset erihooldusteenust osutatakse ainult intellektipuudega täisealistele isikutele, sealhulgas kohtumäärusega hoolekandeasutusse paigutatud intellektipuudega täisealistele isikutele, tagab teenuseosutaja iseseisva õendusabi kättesaadavuse 40 teenust saava intellektipuudega täisealise isiku kohta vähemalt 40 tundi nädalas.
 
-(8) Ööpäevaringset erihooldusteenust, välja arvatud majutamist, võib kohtumäärusega hoolekandeasutusse paigutatud täisealistele isikutele osutada käesoleva seaduse § 101 lõikes 1 nimetatud täisealiste isikutega, sügava liitpuudega täisealiste isikutega ja ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega täisealiste isikutega samades ruumides ja samal ajal, arvestades käesoleva seaduse §-s 103 sätestatut.
+(8) Ööpäevaringset erihooldusteenust, välja arvatud majutamist, võib kohtumäärusega hoolekandeasutusse paigutatud täisealistele isikutele osutada käesoleva seaduse § 101 lõikes 1 nimetatud täisealiste isikutega, äärmusliku abi- ja toetusvajadusega täisealiste isikutega ja ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega täisealiste isikutega samades ruumides ja samal ajal, arvestades käesoleva seaduse §-s 103 sätestatut.

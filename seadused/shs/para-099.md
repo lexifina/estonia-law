@@ -4,7 +4,7 @@
 
 (2) Hinnangu kogukonnas elamise teenuse sisuks olevate eesmärkide ning kogukonnas elamise teenuse osutamise kestuse ja tegevuste elluviimise soovitusliku sageduse kohta kuus annab Sotsiaalkindlustusamet.
 
-(3) Kogukonnas elamise teenust osutatakse vaimse alaarenguga isikutele ja psüühikahäiretega isikutele eraldi ruumides.
+(3) Kogukonnas elamise teenust osutatakse intellektipuudega isikutele ja psüühikahäiretega isikutele eraldi ruumides.
 
 (4) Kogukonnas elamise teenuse osutaja peab tagama § 83 lõike 1 punktis 13 sätestatud nõude täitmise, kui kogukonnas elamise teenust osutatakse rohkem kui kümnele erivajadusega isikule.
 

@@ -6,7 +6,7 @@
 
 - 1) riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud dementsuse diagnoosiga isikule, kellel ei ole dementsuse diagnoosile lisaks muud raske, sügava või püsiva kuluga psüühikahäiret;
 
-- 2) isikule, kellel on sõltuvus alkoholist või narkootilisest ainest juhtiva psüühikahäirena.
+- 2) isikule, kellel on sõltuvus alkoholist või narkootilisest ainest põhihaigusena.
 
 (3) Erihoolekandeteenust rahastatakse teenuseosutaja ja Sotsiaalkindlustusameti vahel sõlmitud lepingu, teenuseosutaja esitatud arvete ning isikule väljastatud suunamisotsuse alusel, välja arvatud juhul, kui erihoolekandeteenuse osutajaks on valitsusasutus või valitsusasutuse hallatav riigiasutus.
 

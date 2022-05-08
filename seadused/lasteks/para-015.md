@@ -28,6 +28,8 @@
 
 - 6) lasteabitelefoni 116 111 pidamine;
 
+- 6¹) seksuaalselt väärkoheldud lapse ja seksuaalselt väärkohtlevalt käituva lapse abistamiseks käesoleva seaduse §-s 29¹ sätestatud meetmete pakkumine;
+
 - 7) riikliku ja haldusjärelevalve teostamine käesolevas seaduses sätestatud alustel.
 
 (4) Käesoleva paragrahvi lõike 3 punktides 4–6 loetletud ülesannete täitmise võib halduslepinguga anda üle eraõiguslikule isikule.

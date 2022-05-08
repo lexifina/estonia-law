@@ -2,7 +2,7 @@
 
 (1) Kohaliku omavalitsuse üksus võimaldab lapsehoiuteenust koolieelse lasteasutuse seaduse § 10 lõike 1 alusel.
 
-(2) Raske ja sügava puudega laste puhul peab kohaliku omavalitsuse üksus hindama lapsehoiuteenuse vajadust igal lapsel eraldi.
+(2) [Kehtetu]
 
 (3) Soovi esitamise korral nõustab kohaliku omavalitsuse üksus teenuse saajat lapsehoiuteenuse osutaja valikul.
 

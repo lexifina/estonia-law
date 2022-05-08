@@ -2,7 +2,7 @@
 
 (1) Erihoolekandeteenuse osutaja on kohustatud:
 
-- 1) isikule erihoolekandeteenuse osutamise alustamisel teavitama suuliselt või kirjalikult isikut või olemasolu korral tema seaduslikku esindajat oma kodukorrast ning isiku õigustest ja piirangutest teenuse saamise ajal;
+- 1) isikule erihoolekandeteenuse osutamise alustamisel tutvustama isikule ja olemasolu korral tema seaduslikule esindajale suuliselt või kirjalikult oma kodukorda ning isiku õigusi ja kohustusi teenuse saamise ajal;
 
 - 2) isikule erihoolekandeteenuse osutamise alustamisel tutvustama temale teenuse osutamiseks vajalikke ruume, juhul kui teenust osutatakse teenuseosutaja ruumides;
 
@@ -10,7 +10,7 @@
 
 - 4) koostama kirjalikult asutuse kaebuste lahendamise korra, milles on märgitud asutusesisesed ja asutusevälised kaebuste esitamise ja lahendamise viisid ning kontaktandmed pöördumiseks teiste asjaomaste institutsioonide poole, ning selgitama seda isikule ja tema seaduslikule esindajale;
 
-- 5) tagama, et temaga lepingulises suhtes olev teenust vahetult osutav isik vastab käesoleva seaduse §-s 86 sätestatud nõuetele;
+- 5) tagama, et temaga lepingulises suhtes olev teenust vahetult osutav isik vastab käesoleva seaduse §-s 86 ja selle alusel kehtestatud nõuetele;
 
 - 6) koostama erihoolekandeteenust saama suunatud isikule personaalse tegevusplaani, lähtudes teenusevajaduse hindamisel tuvastatud toetusvajadusest eri eluvaldkondades;
 

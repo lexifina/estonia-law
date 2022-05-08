@@ -6,6 +6,8 @@
 
 - 2) eelistatakse abimeetmeid, mis on suunatud võimaluste leidmisele ja isiku suutlikkuse suurendamisele korraldada oma elu võimalikult iseseisvalt;
 
+- 2¹) pakutakse esmajärjekorras sellist abi ja tuge, mis võimaldab isikul elada kodus või saada kodusarnast keskkonda ja elukorraldust pakkuvat teenust;
+
 - 3) nõustatakse isikut abimeetme valikul ja kohandamisel ning vajaduse korral abi kasutamisel vastava erialase ettevalmistusega spetsialisti poolt;
 
 - 4) lähtutakse abimeetme rakendamise tulemuslikkusest abi vajava isiku ning vajaduse korral pere ja kogukonna seisukohast;

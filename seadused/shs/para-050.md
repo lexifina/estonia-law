@@ -34,7 +34,7 @@
 
 - 3) kuni 26-aastasel isikul, kes õpib põhikoolis, gümnaasiumis, kutseõppeasutuses, rakenduskõrgkoolis või ülikoolis ning kes vastab käesoleva seaduse § 47 lõike 1 punktis 2 sätestatule, – piirmäär 90 protsenti;
 
-- 4) 16–17-aastasel isikul, kellel on tuvastatud osaline või puuduv töövõime töövõimetoetuse seaduse alusel, – piirmäär vastavalt käesoleva seaduse § 48 lõikes 2 kehtestatud loetelule.
+- 4) 16–17-aastasel isikul, kellel on tuvastatud osaline või puuduv töövõime töövõimetoetuse seaduse alusel, – piirmäär 90 protsenti.
 
 (9) Isiku omaosalus on abivahendi maksumuse ja riigi osaluse summa vahe, kuid mitte väiksem kui 7 eurot. Sotsiaalkindlustusamet võib isiku taotlusel erandkorras vähendada abivahendi omaosalust viie protsendini abivahendi kogumaksumusest, kui:
 
@@ -46,4 +46,4 @@
 
 (10) Abivahendi omaosaluse vähendamise täpsustatud tingimused, juhud ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(11) Käesoleva paragrahvi lõikes 9 sätestatut ei kohaldata naha kaitse ja puhastamise vahendite, uriini suunavate abivahendite, uriinikogujate ja uriini absorbeerivate abivahendite kohta ning abivahendite üürimisel.
+(11) Isiku omaosalus võib olla väiksem kui käesoleva paragrahvi lõikes 9 sätestatud summa naha kaitse ja puhastamise vahendite ja uriini absorbeerivate abivahendite puhul ning abivahendi üürimisel.

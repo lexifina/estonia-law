@@ -6,7 +6,7 @@
 
 (2) Puudega lapse toetust makstakse kuni lapse 16-aastaseks saamiseni.
 
-(3) Puudega lapse toetus makstakse välja lapse vanemale või eestkostjale.
+(3) Puudega lapse toetus makstakse lapse, vanema või eestkostja arvelduskontole.
 
 (4) [Kehtetu]
 

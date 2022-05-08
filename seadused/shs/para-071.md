@@ -20,7 +20,7 @@
 
 - 6) [Kehtetu]
 
-- 7) teenuse osutamise soovituslik minimaalne sagedus;
+- 7) teenuse osutamise kestus ja tegevuste soovituslik sagedus;
 
 - 8) muu teave, mis on seotud kohtumäärusega hoolekandeasutusse paigutatavale isikule teenuse osutamisega.
 

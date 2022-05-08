@@ -1,6 +1,6 @@
 # § 51. Tasu maksmise kohustuse ülevõtmise taotlemine
 
-(1) Tasu maksmise kohustuse ülevõtmise taotlemiseks esitab käesoleva seaduse § 47 lõike 1 punktis 2 ja lõike 2 punktides 1–3 nimetatud isik taotluse Sotsiaalkindlustusametile. Esmakordse taotlemise või käesoleva seaduse § 47 lõikes 7 ja § 50 lõikes 9 nimetatud erandite taotlemise korral esitavad taotluse kõik § 47 lõigetes 1 ja 2 nimetatud isikud.
+(1) Tasu maksmise kohustuse ülevõtmise taotlemiseks esitab käesoleva seaduse § 47 lõike 1 punktis 2 ja lõikes 2 nimetatud isik taotluse Sotsiaalkindlustusametile. Esmakordse taotlemise või käesoleva seaduse § 47 lõikes 7 ja § 50 lõikes 9 nimetatud erandite taotlemise korral esitavad taotluse kõik § 47 lõigetes 1 ja 2 nimetatud isikud.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud taotluses sisalduvate andmete ja sellele lisatavate dokumentide loetelu kehtestab valdkonna eest vastutav minister määrusega.
 

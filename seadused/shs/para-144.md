@@ -14,7 +14,7 @@
 
 - 6) [Kehtetu]
 
-- 7) raske ja sügava puudega laste lapsehoiuteenuse ja teiste sotsiaalteenuste taotluse andmed ja teenust saama suunamise otsuse andmed;
+- 7) käesoleva seaduse § 156 lõikes 3² nimetatud suure hooldus- ja abivajadusega lapsele ja tema perele osutatavate sotsiaalteenuste taotluse andmed ning teenust saama suunamise otsuse andmed;
 
 - 8) andmed lastekaitseseaduse tähenduses abivajava lapse ning abivajava lapse juhtumiga seotud kohtulahendite, toimingute ja menetlustoimingute kohta;
 
@@ -47,6 +47,14 @@
 - 1) andmed käesoleva paragrahvi lõike 1 punktide 5, 7 ja 11 alusel isikule teenuse osutamise kohta;
 
 - 2) andmed käesoleva paragrahvi lõike 1 punktis 5 nimetatud teenust saama suunatud isiku asukoha kohta.
+
+(5¹) Perelepitaja, kes viib riikliku perelepitusteenuse seaduse alusel läbi lepitusmenetluse, kannab sotsiaalteenuste ja -toetuste andmeregistrisse hiljemalt teenuse osutamise kuule järgneva kuu kümnendaks kuupäevaks andmed perelepitusteenuse osutamise käigus läbiviidava lepitusmenetluse kohta.
+
+(5²) Väljaspool kodu üldhooldusteenuse osutaja kannab sotsiaalteenuste ja -toetuste andmeregistrisse 14 kalendripäeva jooksul teenusele asumisest või teenuse osutamise lõpetamisest:
+
+- 1) teenust saava isiku käesoleva seaduse § 142¹ punktis 1 nimetatud üldandmed;
+
+- 2) isikule teenuse osutamise lõpetamise andmed.
 
 (6) Sotsiaalkindlustusamet kannab sotsiaalteenuste ja -toetuste andmeregistrisse sotsiaalteenuste ja -toetuste andmeregistri põhimääruses kehtestatud korras järgmised andmed:
 
