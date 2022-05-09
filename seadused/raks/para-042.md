@@ -12,7 +12,7 @@
 
 (2¹) Ravimite piirhinnad kehtestab valdkonna eest vastutav minister määrusega haigekassa nõukogu ettepanekul.
 
-(3) Piirhinnast madalama või võrdse hinnatasemega ravimile ja juhul, kui Eestis kehtivat müügiluba omab ainult üks sama toimeaine ja manustamisviisiga ravim, määratakse hind hinnakokkuleppega.
+(3) Piirhinnast madalama või võrdse hinnatasemega ravimile ja juhul, kui Eestis kehtivat müügiluba omab ainult üks sama toimeaine ja manustamisviisiga ravim, määratakse hind hinnakokkuleppega või kujuneb hind Euroopa Komisjoni ravimite ühishanke tulemusel.
 
 (4) Hinnakokkulepe on haigekassa ja ravimitootja või väljastatud ravimi müügiluba omava isiku vahel sõlmitud üksikjuhtumit reguleeriv haldusleping piirhinnast madalama või võrdse jaemüügihinnaga ravimite või piirhinnaga hõlmamata ravimite hulgimüügi ostuhinna kohta, mille soodustuse protsent on 100, 75 või 50.
 
