@@ -12,18 +12,18 @@
 
 - 2) käesoleva seaduse § 44 lõikes 3 nimetatud ravimi puhul tasu, mis ületab piirhinda või hinnakokkuleppes sätestatud hinda või
 
-- 3) käesoleva seaduse § 44 lõike 1 või 2 alusel kehtestatud haiguste loetellu kantud haiguse ravimiseks või kergendamiseks mõeldud ravimi puhul tasu, mis ületab piirhinda või hinnakokkuleppes sätestatud hinda;
+- 3) käesoleva seaduse § 44 lõike 1 või 2 alusel kehtestatud haiguste loetellu kantud haiguse ravimiseks või kergendamiseks mõeldud ravimi puhul tasu, mis ületab piirhinda või hinnakokkuleppes sätestatud hinda või Euroopa Komisjoni ravimite ühishankes kujunenud hinda;
 
-- 4) käesoleva seaduse § 44 lõikes 4¹ käsitletud ravimi puhul tasu, mis ületab piirhinda või hinnakokkuleppes sätestatud hinda.
+- 4) käesoleva seaduse § 44 lõikes 4¹ käsitletud ravimi puhul tasu, mis ületab piirhinda või hinnakokkuleppes sätestatud hinda või Euroopa Komisjoni ravimite ühishankes kujunenud hinda.
 
 (4) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõikes 3 nimetatud ravimite puhul vastavalt ravimite loetelus märgitud soodustuse protsendile ravimi piirhinna või hinnakokkuleppes märgitud hinna ja omaosaluse alusmäära vahest.
 
-(5) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõigetes 1 ja 2 nimetatud ravimite puhul vastavalt ravimite loetelus märgitud soodustuse protsendile piirhinna või hinnakokkuleppes märgitud hinna ja omaosaluse alusmäära vahest.
+(5) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõigetes 1 ja 2 nimetatud ravimite puhul vastavalt ravimite loetelus märgitud soodustuse protsendile piirhinna või hinnakokkuleppes märgitud hinna või Euroopa Komisjoni ravimite ühishankes kujunenud hinna ja omaosaluse alusmäära vahest.
 
-(6) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõikes 4 nimetatud ravimite puhul vastavalt § 44 lõikes 4 märgitud soodustuse protsendile piirhinna või hinnakokkuleppes märgitud hinna ja omaosaluse alusmäära vahest.
+(6) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõikes 4 nimetatud ravimite puhul vastavalt § 44 lõikes 4 märgitud soodustuse protsendile piirhinna või hinnakokkuleppes märgitud hinna või Euroopa Komisjoni ravimite ühishankes kujunenud hinna ja omaosaluse alusmäära vahest.
 
-(6¹) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõikes 4¹ käsitletud ravimite puhul vastavalt § 44 lõikes 4¹ märgitud soodustuse protsendile piirhinna või hinnakokkuleppes märgitud hinna ja omaosaluse alusmäära vahest.
+(6¹) Haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa arvutatakse käesoleva seaduse § 44 lõikes 4¹ käsitletud ravimite puhul vastavalt § 44 lõikes 4¹ märgitud soodustuse protsendile piirhinna või hinnakokkuleppes märgitud hinna või Euroopa Komisjoni ravimite ühishankes kujunenud hinna ja omaosaluse alusmäära vahest.
 
-(7) Kui ravimi jaemüügihind on väiksem kui piirhind või hinnakokkuleppes märgitud hind, arvutatakse haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa jaemüügihinna ja omaosaluse alusmäära vahest.
+(7) Kui ravimi jaemüügihind on väiksem kui piirhind või hinnakokkuleppes märgitud hind või Euroopa Komisjoni ravimite ühishankes kujunenud hind, arvutatakse haigekassa poolt ülevõetava tasu maksmise kohustuse alusel tasumisele kuuluv summa jaemüügihinna ja omaosaluse alusmäära vahest.
 
 (8) Haigekassa võib kindlustatud isiku või tema seadusliku esindaja kirjalikul taotlusel, millele on lisatud kindlustatud isikut raviva arsti kirjalik seisukoht, mõjuvatel põhjustel ja käesoleva seaduse § 43 lõikes 2 ning § 44 lõigetes 5 ja 6 sätestatud kriteeriume arvestades üle võtta kindlustatud isiku ambulatoorseks raviks vajaliku ja ravimite loetelusse kantud või ühekordse sisseveo- ja kasutamisloaga ravimi müügi korral osa ravimi jaemüügihinnast, välja arvatud omaosaluse alusmäär.
