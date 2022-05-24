@@ -4,6 +4,12 @@
 
 (2) Eesti kodanikust või eesti rahvusest abikaasa suhtes, kelle juurde elama asumiseks elamisluba taotletakse, ei kohaldata eelnevat Eestis elamise nõuet, kui perekond asub koos Eestisse elama.
 
+(2¹) Kui tähtajalist elamisluba taotletakse elama asumiseks välismaalasest abikaasa juurde, kellel on tähtajaline elamisluba õppimiseks, peab abikaasa olema vähemalt kaks aastat Eestis elamisloa alusel elanud.
+
+(2²) Käesoleva paragrahvi lõiget 2¹ ei kohaldata välismaalasele, kelle välismaalasest abikaasale on antud tähtajaline elamisluba õppimiseks doktoriõppes.
+
+(2³) Tähtajalist elamisluba ei anta elama asumiseks abikaasa juurde, kui välismaalasest abikaasale on antud tähtajaline elamisluba käesoleva seaduse § 176² alusel.
+
 (3) [Kehtetu]
 
 (3¹) [Kehtetu]

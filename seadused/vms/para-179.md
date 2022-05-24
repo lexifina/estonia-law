@@ -14,4 +14,4 @@
 
 - 3) tähtajalist elamisluba ettevõtjasiseseks üleviimiseks käesoleva seaduse § 190¹⁴ alusel või
 
-- 4) tähtajalist elamisluba töötamiseks õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses.
+- 4) tähtajalist elamisluba töötamiseks akadeemilise töötajana Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses.

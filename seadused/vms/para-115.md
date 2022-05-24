@@ -10,7 +10,7 @@ Sisserände piirarvu täitumise arvutamisel ei arvestata järgmisi isikuid:
 
 - 4) välismaalane, kellele antakse elamisluba õppimiseks;
 
-- 5) välismaalane, kellele antakse elamisluba töötamiseks teadusliku tegevuse eesmärgil tingimusel, et tal on selleks erialane ettevalmistus, või õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
+- 5) välismaalane, kellele antakse elamisluba töötamiseks teadusliku tegevuse eesmärgil tingimusel, et tal on selleks erialane ettevalmistus, või akadeemilise töötajana Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
 
 - 6) välismaalane, kellele antakse elamisluba kriminaalmenetluses osalemiseks;
 
@@ -38,4 +38,8 @@ Sisserände piirarvu täitumise arvutamisel ei arvestata järgmisi isikuid:
 
 - 17) välismaalane, kellele antakse tähtajaline elamisluba ettevõtluseks suurinvestorina;
 
-- 18) välismaalane, kellele antakse käesoleva seaduse § 181 lõike 2 punkti 3 alusel tähtajaline elamisluba töötamiseks tippspetsialistina.
+- 18) välismaalane, kellele antakse käesoleva seaduse § 181 lõike 2 punkti 3 alusel tähtajaline elamisluba töötamiseks tippspetsialistina;
+
+- 19) välismaalane, kellele antakse käesoleva seaduse § 176² alusel tähtajaline elamisluba lühiajaliseks töötamiseks;
+
+- 20) välismaalane, kellele antakse elamisluba töötamiseks kasvuettevõttes.

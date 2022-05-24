@@ -8,7 +8,7 @@
 
 - 2) töötamine õpetajana Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
 
-- 3) teaduslik tegevus, kui välismaalasel on selleks erialane ettevalmistus või kogemus, või töötamine õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
+- 3) teaduslik tegevus, kui välismaalasel on selleks erialane ettevalmistus või kogemus, või töötamine akadeemilise töötajana Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
 
 - 4) erialane tegevus sportlasena, treenerina, spordikohtunikuna või sporditöötajana vastava spordialaliidu kutsel;
 
