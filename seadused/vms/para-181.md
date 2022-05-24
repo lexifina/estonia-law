@@ -12,7 +12,7 @@
 
 - 5) töötamine õpetajana Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
 
-- 6) teaduslik tegevus, kui välismaalasel on selleks erialane ettevalmistus või kogemus ning teadus- ja arendusasutus on temaga sõlminud võõrustamislepingu, või töötamine õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
+- 6) teaduslik tegevus, kui välismaalasel on selleks erialane ettevalmistus või kogemus ning teadus- ja arendusasutus on temaga sõlminud võõrustamislepingu, või töötamine akadeemilise töötajana Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
 
 - 7) erialane tegevus sportlasena, treenerina, spordikohtunikuna või sporditöötajana vastava spordialaliidu kutsel;
 
@@ -38,11 +38,13 @@
 
 - 4) töötamiseks käesoleva paragrahvi lõike 8 alusel antud Vabariigi Valitsuse korralduses nimetatud valdkonnas;
 
-- 5) töötamiseks ettevõtjasiseselt üleviidud töötajana käesoleva seaduse § 190¹⁴ alusel.
+- 5) töötamiseks ettevõtjasiseselt üleviidud töötajana käesoleva seaduse § 190¹⁴ alusel;
+
+- 6) töötamiseks kasvuettevõttes.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud Eestis registrisse kantud eraõigusliku juriidilise isiku juhtimis- või järelevalvefunktsiooni täitmise eesmärgil võib anda tähtajalise elamisloa töötamiseks täisühingu ja usaldusühingu osanikule, osaühingu, aktsiaseltsi, sihtasutuse ja tulundusühingu juhatuse või nõukogu liikmele, mittetulundusühingu juhatuse liikmele, prokuristile, likvideerijale, pankrotihaldurile, audiitorile, revidendile, revisjonikomisjoni liikmele ja välismaa äriühingu filiaali juhatajale.
 
-(4) Tippspetsialist käesoleva paragrahvi lõike 2 punkti 3 tähenduses on mis tahes valdkonnas erialast ettevalmistust omav välismaalane, kellele Eestis registreeritud tööandja kohustub maksma erialase töö eest tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 2 korrutisega.
+(4) Tippspetsialist käesoleva paragrahvi lõike 2 punkti 3 tähenduses on mis tahes valdkonnas erialast ettevalmistust omav välismaalane, kellele Eestis registreeritud tööandja kohustub maksma erialase töö eest tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 1,5 korrutisega.
 
 (5) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud alusel võib elamisloa töötamiseks anda, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähemalt 12 kuud ja täidetud on vähemalt üks järgmistest tingimustest:
 
@@ -61,3 +63,5 @@
 (7) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud alusel võib elamisloa töötamiseks anda, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.
 
 (8) Tähtajalise elamisloa töötamiseks võib anda ilma Eesti Töötukassa loa nõuet täitmata töötamiseks valdkonnas, milles on Eestis vaja vähendada tööjõupuudust ning võtta Eestisse tööle vajalike teadmiste ja oskustega välismaalasi, et soodustada Eesti majanduse, teaduse, hariduse või kultuuri arengut. Loetelu valdkondadest, milles on tööjõupuudus, võib kehtestada Vabariigi Valitsus korraldusega kuni kaheks aastaks.
+
+(9) Käesoleva seaduse §-s 176² nimetatud uue tähtajalise elamisloa võib anda üks aasta pärast eelmise §-s 176² nimetatud tähtajalise elamisloa kehtivusaja lõppemist.

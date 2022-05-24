@@ -21,3 +21,5 @@
 - 3) lähedasele sugulasele on antud tähtajaline elamisluba käesoleva seaduse § 210³ alusel;
 
 - 4) lähedasel sugulasel on tähtajaline elamisluba ettevõtjasiseseks üleviimiseks.
+
+(4) Käesoleva paragrahvi lõike 1 punktides 3 ja 4 nimetatud isikutele ei anta tähtajalist elamisluba, kui välismaalasele on antud tähtajaline elamisluba käesoleva seaduse § 176² alusel.

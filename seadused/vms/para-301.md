@@ -1,6 +1,6 @@
 # § 301. Välismaalase Eestis töötamise tingimuste rikkumise võimaldamine
 
-(1) Tööandja poolt välismaalase Eestis töötamise tingimuste rikkumise võimaldamise eest, sealhulgas välismaalase poolt seadusliku alusega kindlaks määratud tingimustele mittevastava töötamise võimaldamise eest –
+(1) Tööandja, tema juhatuse liikme või muu esindaja poolt, kellele oli vastava kohustuse täitmine delegeeritud, välismaalase Eestis töötamise tingimuste rikkumise võimaldamise eest, sealhulgas välismaalase poolt seadusliku alusega kindlaks määratud tingimustele mittevastava töötamise võimaldamise eest, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

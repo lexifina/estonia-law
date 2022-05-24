@@ -12,4 +12,4 @@
 
 - 3) käesoleva seaduse § 190¹⁴ alusel ettevõtjasiseseks üleviimiseks antud tähtajalise elamisloa pikendamist või
 
-- 4) töötamiseks õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses antud tähtajalise elamisloa pikendamist.
+- 4) töötamiseks akadeemilise töötajana Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses antud tähtajalise elamisloa pikendamist.

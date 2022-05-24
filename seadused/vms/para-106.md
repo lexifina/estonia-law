@@ -6,7 +6,9 @@
 
 - 1) välismaalasel on töökoha täitmiseks nõutav kvalifikatsioon, haridus, terviseseisund ja töökogemus ning vajalikud erialaoskused ja teadmised;
 
-- 2) tööandja on Eestis registreeritud.
+- 2) tööandja on Eestis registreeritud;
+
+- 3) lühiajaline töötamine registreeritakse täistööajaga töötamiseks.
 
 (1²) Lühiajalise Eestis töötamise registreerimise nõuded peavad olema välismaalase lühiajalise Eestis töötamise jooksul jätkuvalt täidetud.
 
@@ -16,7 +18,7 @@
 
 - 1) töötamine õpetajana Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
 
-- 2) teaduslik tegevus, kui välismaalasel on selleks erialane ettevalmistus või kogemus, või töötamine õppejõuna Eestis õigusaktidega kehtestatud nõuetele vastavas õppeasutuses;
+- 2) teaduslik tegevus, kui välismaalasel on selleks erialane ettevalmistus või kogemus, või töötamine akadeemilise töötajana;
 
 - 3) töötamine tippspetsialistina, kui välismaalasel on selles valdkonnas töötamiseks erialane ettevalmistus;
 
@@ -26,9 +28,11 @@
 
 (1⁶) Kui see on majanduse ja tööturu vajadusi arvestades põhjendatud, võib Vabariigi Valitsus hädaolukorras või eriolukorras kehtestada määrusega käesoleva paragrahvi lõikes 1³ sätestatud välismaalase lühiajalise töötamise ajast pikema aja, kuid mitte pikema kui 730 päeva 913 järjestikuse päeva jooksul.
 
+(1⁷) Käesoleva paragrahvi lõike 1¹ punktis 3 sätestatud täistööajaga töötamise nõuet ei kohaldata, kui tegemist on töötamisega õpetajana, akadeemilise töötajana või teadlasena Eesti õigusaktidega kehtestatud nõuetele vastavas õppeasutuses või teadus- ja arendusasutuses või töötamisega noorsootöötajana.
+
 (2) Ilma elamisloata töötamiseks võib välislepingus sätestatud tingimustel Eestis töötada välismaalane, kellel on seaduslik alus Eestis ajutiseks viibimiseks ja kelle töötamine on enne tööle asumist registreeritud Politsei- ja Piirivalveametis.
 
-(3) Tippspetsialist käesoleva paragrahvi lõike 1⁴ punkti 3 tähenduses on mis tahes valdkonnas erialast ettevalmistust omav välismaalane, kellele Eestis registreeritud tööandja kohustub maksma erialase töö eest tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 2 korrutisega.
+(3) Tippspetsialist käesoleva paragrahvi lõike 1⁴ punkti 3 tähenduses on mis tahes valdkonnas erialast ettevalmistust omav välismaalane, kellele Eestis registreeritud tööandja kohustub maksma erialase töö eest tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 1,5 korrutisega.
 
 (4) Käesoleva paragrahvi lõike 1⁴ punktis 3 nimetatud alusel võib lühiajalise töötamise registreerida, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähemalt 12 kuud ning lisaks käesoleva paragrahvi lõikes 1¹ sätestatud tingimustele on täidetud vähemalt üks järgmistest tingimustest:
 
@@ -44,9 +48,15 @@
 
 (7) Välismaalase lühiajalise Eestis töötamise võib registreerida ka juhul, kui tegemist on renditööga kasutajaettevõtja juures töölepingu seaduse § 6 lõike 5 tähenduses, välja arvatud käesoleva paragrahvi lõikes 13 nimetatud alusel.
 
-(8) Renditöö võib registreerida lühiajalise töötamisena, kui Eestis registreeritud tööandja tegutseb renditöö vahendajana ning tööandjal on deposiidis vahendid vähemalt kümne protsendi ulatuses välismaalase töötasufondist.
+(8) Renditöö võib registreerida lühiajalise töötamisena, kui tööandja on Eestis või Euroopa Majanduspiirkonna teises lepinguriigis registreeritud äriühing, mis tegeleb renditöö vahendamisega, ja tööandjal on seatud tagatis käesoleva seaduse § 107 lõikes 1 sätestatud välismaalase ühe kuu töötasu ulatuses.
 
-(9) Deposiidikonto peab olema avatud Eestis registreeritud krediidiasutuses krediidiasutuste seaduse tähenduses ning deposiidis peab olema vahendeid käesoleva paragrahvi lõikes 8 kehtestatud määras kogu lühiajalise töötamise aja jooksul.
+(8¹) Käesoleva paragrahvi lõikes 8 nimetatud tagatiseks võib tööandja valida ühe järgmistest tagatise liikidest:
+
+- 1) garantii;
+
+- 2) deposiit.
+
+(9) Tagatise andjaks võib olla Eestis või Euroopa Majanduspiirkonna teises lepinguriigis asuv kindlustusandja või krediidiasutus. Tagatis peab kehtima kogu lühiajalise töötamise perioodi jooksul.
 
 (10) Välismaalase lühiajalise töötamise hooajatöötajana võib registreerida, kui:
 
@@ -59,6 +69,8 @@
 (11) Hooajatöötaja käesoleva seaduse tähenduses on välismaalane, kelle alaline või peamine elukoht on kolmandas riigis ning kes viibib Eestis käesoleva seaduse § 43 lõike 1 punktis 1, 2 või 4 nimetatud alusel ning teeb hooajatööd Eestis registreeritud tööandjaga sõlmitud tähtajalise töölepingu alusel.
 
 (12) Kui hooajatöötaja majutus on korraldatud tööandja poolt või kaudu, ei tohi majutuse maksumus olla ülemäära suur ega ebaproportsionaalne võrreldes välismaalase ühe kuu töötasuga ning majutuse maksumust ei tohi välismaalase töötasust maha arvata.
+
+(12¹) Kui välismaalane on eelnevalt töötanud käesoleva seaduse § 176² alusel antud tähtajalise elamisloa alusel, võib tööandja registreerida tema uue lühiajalise töötamise ühe aasta möödumisel pärast nimetatud elamisloa kehtivusaja lõppemist.
 
 (13) Teise Euroopa Liidu liikmesriigi ettevõtjasiseselt üleviidud töötaja elamisloaga on lühiajaline Eestis töötamine ettevõtjasisese üleviimise eesmärgil lubatud juhtivtöötaja, spetsialisti või praktikandina elamisloa kehtivusaja jooksul.
 

@@ -4,6 +4,14 @@
 
 (2) Välismaalasel, kes on vedurimeeskonna liige või vedurit või rongi teenindava personali liige või autojuht, kes toimetab sõitjaid või veoseid kohale riigipiiri ületades, või lennumeeskonna liige, on lubatud Eestis töötada, kui tal puudub Eestis elukoht ning tema tööandjal puudub Eestis tegevuskoht ning tal on Eestis ajutiseks viibimiseks seaduslik alus.
 
+(2¹) Välismaalasel on lubatud töötada Eesti riigilipu all sõitval merelaeval, välja arvatud reisilaeval, mis teeb Eesti sadamast rahvusvahelisi regulaarreise, kui laev on sisenenud Eesti sadamasse viimase 365 päeva jooksul kuni 25 korda.
+
+(2²) Välismaalasel on lubatud töötada Eesti riigilipu all sõitval reisilaeval, mis teeb Eesti sadamast rahvusvahelisi regulaarreise, tingimusel, et välismaalasele makstakse tasu, mis on vähemalt võrdne kollektiivlepingus kokkulepitud palgamääraga vastaval ametikohal.
+
+(2³) Kui ettevõtja ei ole sõlminud käesoleva paragrahvi lõikes 2² nimetatud kollektiivlepingut, tuleb välismaalasele maksta laevandussektori kollektiivlepingutes kokkulepitud palgamääraga vastava ametikoha keskmist tasu.
+
+(2⁴) Käesoleva paragrahvi lõigetes 2¹–2³ sätestatud seadusest tulenevat õigust töötada Eesti riigilipu all sõitval merelaeval ei ole kohalikku rannasõitu tegevate laevade välismaalastest laevapere liikmetel.
+
 (3) Eestis ajutiseks viibimiseks seaduslikku alust omav välismaalane võib Eestis viibida Eestis registrisse kantud juriidilise isiku või välismaa äriühingu filiaali juhtimis- või järelevalvefunktsiooni täitmise eesmärgil tema ajutise viibimisaja kestuse jooksul.
 
 (4) Ilma töötamiseks antava elamisloata võib Eestis töötada välismaalane:
