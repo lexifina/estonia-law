@@ -8,6 +8,8 @@
 
 (3¹) Käesoleva paragrahvi lõikes 3 nimetatud biokütuste säästlikkuse kriteeriumitele vastavuse tõendamine peab toimuma vedelkütuse seaduse §-s 2³ sätestatud tingimuste kohaselt.
 
+(3²) Kasvuhoonegaaside heitkoguste vähenemine, mis tuleneb muust kui bioloogilise päritoluga taastuvtoorainest toodetud vedelatest ja gaasilistest kütustest, peab alates 2022. aasta 15. juunist olema vähemalt 70 protsenti võrreldes fossiilkütuse olelusringi jooksul tekkiva kasvuhoonegaaside heite mahukusega energiaühiku kohta.
+
 (4) Kui tarnija vähendab kütuse elutsükli jooksul energiaühiku kohta tekkivate kasvuhoonegaaside heitkoguseid maanteetranspordis kasutatava elektrienergia abil, peab tarnija olema võimeline tarnitavat elektrit nõuetekohaselt mõõtma ja jälgima käesoleva seaduse § 123³ lõike 6 alusel kehtestatud meetodite kohaselt.
 
 (5) Tarnija käesoleva seaduse tähenduses on isik, kelle kohta on majandustegevuse registrisse kantud märge kütuse tarbimisse lubamiseks või kütuse maksuladustamise lõpetamiseks, või kütuse impordi tegevusluba omav isik või juriidiline isik, kes teeb kättesaadavaks maanteesõidukites ja väljaspool teid kasutatavates liikurmasinates, siseveelaevades, põllu- ja metsamajandustraktorites ning väikelaevades, kui need ei ole merel, kasutatava elektrienergia, gaaskütuse või vesiniku.

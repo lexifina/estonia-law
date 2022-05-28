@@ -20,7 +20,7 @@
 
 - 9) kütuse tarbimisse lubamine on aktsiisikauba tarbimisse lubamine alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses;
 
-- 9¹) biometaani lõpptarbimisse andmine on maagaasiseaduse §-s 10³ nimetatud päritolutunnistuse alusel biometaani maantee- või raudteetranspordis kasutusse andmine;
+- 9¹) biometaani lõpptarbimisse andmine on energiamajanduse korralduse seaduse §-s 32⁷ nimetatud päritolutunnistuse alusel biometaani maantee- või raudteetranspordis kasutusse andmine;
 
 - 9²) elektrienergia lõpptarbimisse andmine on elektrituruseaduse tähenduses taastuvast energiaallikast toodetud elektrienergia maanteetranspordis kasutusse andmine;
 

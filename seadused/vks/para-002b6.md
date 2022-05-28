@@ -1,4 +1,4 @@
-# § 2⁶. Biokütuse ja elektrienergia statistikaga kauplemise korraldamine
+# § 2⁶. Biokütuse, biometaani ja elektrienergia statistikaga kauplemise korraldamine
 
 (1) Käesoleva seaduse § 2² lõikes 2 nimetatud kokkulepete aluseks oleva statistikaga kauplemist korraldab maagaasiseaduse §-s 15 nimetatud süsteemihaldur.
 
@@ -10,4 +10,4 @@
 
 - 2) selle isiku nimi ja registrikood, kelle nimel käesoleva lõike punktis 1 nimetatud kogused lõpptarbimisse anti.
 
-(4) Biokütuse ja elektrienergia statistikaga kauplemise korra kehtestab valdkonna eest vastutav minister määrusega.
+(4) Biokütuse, biometaani ja elektrienergia statistikaga kauplemise korra kehtestab valdkonna eest vastutav minister määrusega.

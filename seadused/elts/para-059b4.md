@@ -59,3 +59,5 @@
 (11) Valdkonna eest vastutava ministri ettepanekul otsustab Vabariigi Valitsus korraldusega, milline tootja toodab käesoleva paragrahvi lõike 5 alusel välja selgitatud täiendava elektrienergia koguse ning kellele vähempakkumise tulemuse alusel makstakse toetust kuni 12 aastat alates tootmise alustamisest.
 
 (12) Vabariigi Valitsusel on õigus tunnistada käesoleva paragrahvi lõikes 11 nimetatud korraldus kehtetuks, kui vähempakkumise võitja ei täida vähempakkumises ettenähtud tingimusi. Korralduse võib tunnistada kehtetuks ka siis, kui vähempakkumise võitjale ei ole hiljemalt 18 kuu jooksul pärast korralduse vastuvõtmist väljastatud tootmisseadme rajamiseks ehitusluba ja vähempakkumise võitja ei ole tootmisseadme võrku ühendamiseks sõlminud liitumislepingut.
+
+(13) Käesoleva paragrahvi lõikes 5 nimetatud vähempakkumise tingimuste ja võitja kohta avaldatakse teave põhivõrguettevõtja veebilehel.
