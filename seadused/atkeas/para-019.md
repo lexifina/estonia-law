@@ -42,7 +42,7 @@
 
 - 2¹) mille KNi kaheksa numbrit on 2711 29 00, välja arvatud käesoleva lõike punktis 2² nimetatud kütus;
 
-- 2²) mille tarbimine on tõendatud päritolutunnistuse kasutamisega maagaasiseaduse § 10³ mõistes;
+- 2²) mille tarbimine on tõendatud biometaani päritolutunnistuse kasutamisega energiamajanduse korralduse seaduse § 32⁷ mõistes;
 
 - 3) mille KNi kaheksa numbrit on 2207 20 00 või 2905 11 00 ja mis ei ole sünteetilist päritolu.
 

@@ -24,4 +24,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 11) liitumine on tarbijapaigaldise ühendamine võrguga;
 
-- 12) kütusevabad taastuvad allikad on päikeseenergia ja sellest muundatud soojusenergia, tuuleenergia ja sellest muundatud soojusenergia, maasoojus ja sellest muundatud soojusenergia, kasutades selleks taastuvallikaist valmistatud elektrienergiat, hoones kasutatud ja sealt (ventilatsiooni, kanalisatsiooni jms kaudu) eralduv soojus ja sellest muundatud soojusenergia, kasutades selleks taastuvallikaist muundatud elektrienergiat.
+- 12) kütusevabad taastuvad allikad on päikeseenergia ja sellest muundatud soojusenergia, tuuleenergia ja sellest muundatud soojusenergia, maasoojus ja sellest muundatud soojusenergia, hoones kasutatud ja sealt eralduv soojus ja sellest muundatud soojusenergia, kui soojuse tootmiseks on kasutatud taastuvatest energiaallikatest toodetud elektrienergiat, soojusenergiana maapinna all salvestunud energiat või ümbritseva keskkonna energiat;
+
+- 13) ümbritseva keskkonna energia on looduslik soojusenergia ja keskkonda piiratud alal kogunenud energia, mis on salvestunud ümbritsevas looduslikus õhus ning pinna- või reovees;
+
+- 14) heitsoojus on tööstus- või elektritootmiskäitises või teenindussektoris kõrvalsaadusena toodetud vältimatu soojusenergia.

@@ -20,7 +20,7 @@
 
 (3¹) Käesoleva paragrahvi lõike 3 punktis 5 sätestatud põhjendatud tulukuse arvutamise aluseks on ettevõtja investeeritud kapital ja kaalutud keskmise kapitali hind.
 
-(3²) Võrguteenuse hind peab võimaldama süsteemihalduril hallata ja seadusest tulenevate kohustuste täitmiseks arendada käesoleva seaduse §-s 10² nimetatud andmevahetusplatvormi ja §-s 10³ nimetatud päritolutunnistuste elektroonilist andmebaasi.
+(3²) [Kehtetu]
 
 (4) Võrguettevõtja peab võrguteenuste hinnad ja nende kehtestamise alused esitama Konkurentsiametile kooskõlastamiseks ja Konkurentsiameti nõudel põhjendama hindade moodustumist.
 

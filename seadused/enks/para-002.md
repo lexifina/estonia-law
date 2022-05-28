@@ -6,6 +6,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 2) avaliku sektori rakendusasutus – energiasäästu poliitika elluviimisesse kaasatud riigiasutus või avalik-õiguslik juriidiline isik, kes vastutab energia ja süsinikdioksiidi maksustamise, rahastamiskavade ja -instrumentide, eelarvepoliitika meetmete, standardite ja normide, energiamärgistuse süsteemide ning koolitus- ja haridustegevuse elluviimise või jälgimise eest;
 
+- 2¹) biomasskütus – elektrituruseaduse § 57 lõikes 2 sätestatud biomassist toodetud gaasiline ja tahkekütus;
+
 - 3) energia – energiatooted, sealhulgas põlevkütus, soojus, taastuvenergia, elekter ja muu energiatoode;
 
 - 4) energiaaudit – süstemaatiline menetlus, mida tehakse adekvaatsete teadmiste saamiseks hoone või hoonete rühma, tööstusliku või kaubandusliku protsessi või käitise või eraõiguslike või avalik-õiguslike teenuste energiatarbimise profiili kohta ning millega määratakse kulutõhusa energiasäästu võimalused ja säästu suurus ning mille tulemuste põhjal koostatakse aruanne;
@@ -36,6 +38,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 15) energiavahendaja – nõudluspoole teenusepakkuja, kes ühendab mitmed lühiajalised tarbimiskoormused müümiseks otse või enampakkumisel organiseeritud energiaturgudel, milleks on elektribörs või börsiväline turg energia, võimsuse, bilansi- ja lisateenustega kauplemiseks mis tahes ajavahemikul, sealhulgas tärminlepingute turud, päev-ette-turud ja päevasisesed turud;
 
+- 15¹) hankimisala – geograafiliselt määratletud ala, kust hangitakse metsa biomassi lähteaine, mille kohta on kättesaadav usaldusväärne ja sõltumatu teave ning mille tingimused on piisavalt ühtsed, et hinnata metsa biomassi vastavust säästlikkuse kriteeriumidele;
+
 - 16) jaotusvõrguettevõtja – jaotusvõrguettevõtja elektrituruseaduse ja maagaasiseaduse tähenduses;
 
 - 17) kasulik üldpõrandapind – hoone köetav pind, mis on hoone kõigi nende ruumide suletud netopindade summa, mille ruumiõhu kvaliteedi tagamiseks, sealhulgas temperatuuri hoidmiseks, tõstmiseks või langetamiseks, kasutatakse energiat;
@@ -52,15 +56,23 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 21¹) mitmeotstarbeline hoone – rohkem kui ühe ehitise kasutusotstarbega elamu või mitteelamu, milles elab või mida kasutab lisaks lõpptarbijale lõppkasutaja;
 
+- 21²) muust kui bioloogilise päritoluga taastuvtoorainest toodetud vedelad ja gaasilised transpordikütused – vedelad või gaasilised kütused, mida kasutatakse transpordisektoris, mis ei ole biokütused ega biogaas ja mille energiasisaldus tuleb muust taastuvast energiaallikast kui biomass;
+
+- 21³) mõõtepunkt – koht, kus mõõdetakse tarbitud kütuse või energia hulka;
+
 - 22) nutiarvesti – elektrooniline süsteem, mis on võimeline mõõtma energia tarbimist, andes kohtloetavast arvestist rohkem teavet, ning edastama ja vastu võtma andmeid elektroonilist sidevahendit kasutades;
 
 - 23) nõudluse juhtimine – abinõud, mille eesmärk on mõjutada elektritarbimise mahtu ja ajalist jaotust, et vähendada esmast elektritarbimist ja lühiajalisi kõrgeid koormusi (tipu koormusi);
+
+- 23¹) oma tarbeks toodetud taastuvenergia tarbija – lõpptarbija, kelle peamiseks äri- või kutsetegevuseks ei ole energia tootmine ja kes tarbib, salvestab või müüb oma kinnistul taastuvast energiaallikast toodetud energiat;
 
 - 24) osalev isik – ettevõtja või avaliku sektori asutus, kes on võtnud endale vabatahtliku kokkuleppega kohustuse saavutada teatavad eesmärgid või kes on hõlmatud riikliku regulatiivse poliitikameetmega;
 
 - 25) poliitikameede – mõjutusvahend, mille Riigikogu, Vabariigi Valitsus või minister on ametlikult kehtestanud või rakendanud turuosalistele toetava raamistiku, nõude või stiimuli loomiseks, et pakkuda ja osta energiateenuseid ning rakendada muid abinõusid energiatõhususe parandamiseks. Poliitikameede võib olla regulatiivne mõjutusvahend, finants- või fiskaalinstrument, vabatahtlik tegevus või teavitustegevus;
 
 - 26) primaarenergia – looduslikust allikast saadud energia, mida tarbitakse teisteks energialiikideks muundamata, välja arvatud mitteenergeetilised kasutusalad;
+
+- 26¹) päritolutunnistuste süsteemihaldaja – süsteemihaldur maagaasiseaduse tähenduses ja põhivõrguettevõtja elektrituruseaduse tähenduses;
 
 - 27) tõhus kaugküte ja -jahutus – kaugkütte- või kaugjahutussüsteem, mis kasutab vähemalt 50 protsenti taastuvenergiat, 50 protsenti heitsoojust, 75 protsenti koostoodetud soojust või 50 protsenti taastuvenergia ja heitsoojuse või koostoodetud soojuse kombinatsiooni;
 

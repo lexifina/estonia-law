@@ -10,6 +10,8 @@
 
 (4¹) Kaugküttepiirkonnas võivad tarbijad lisaks kaugküttevõrgust saadavale soojusele osta ka kütusevabadest ja taastuvatest allikatest muundatud soojusenergiat selle tootjatelt.
 
+(4²) Kaugküttepiirkonnas võib tarbija lõpetada kaugkütte tarbimise ning toota oma tarbeks soojust taastuvast energiaallikast, kui kaugkütte võrgupiirkond ei ole tõhus.
+
 (5) Enne kaugküttepiirkonna määramist tiheasustusega uusehitisteks planeeritavale maa-alale tuleb analüüsida soojusvarustuse korraldamise võimalusi, lähtudes käesoleva paragrahvi lõikes 1 sätestatud põhimõtetest. Kaugküttepiirkonna määramisel tiheasustusega uusehitisteks planeeritaval maa-alal on võrguga liitumine kohustuslik kõigile kaugküttepiirkonnas asuvatele isikutele, kui kohaliku omavalitsuse volikogu ei näe ette teisiti.
 
 (6) Kohaliku omavalitsuse volikogu kaugküttepiirkonna määramise otsuses sätestatakse muu hulgas:

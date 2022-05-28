@@ -16,6 +16,16 @@
 
 - 2) kui lõpptarbimisse antud elektrienergia pärines üksnes taastuvast energiaallikast elektrienergiat tootvast tootmisseadmest otseliini kaudu elektrituruseaduse tähenduses, on lõpptarbimisse antud elektrienergia kogus võrdne samas mõõtepunktis lõpptarbimisse antud elektrienergia kogusega.
 
+(4³) Lõpptarbimisse antud Euroopa Liidu teisest liikmesriigist pärit biometaani võetakse käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse, kui on täidetud järgmised nõuded:
+
+- 1) biometaan on jõudnud füüsiliselt tarnijani;
+
+- 2) lähteriigi biometaani tootjal ja sihtriigi tarbimisse andjal on sõlmitud biometaani tarneleping;
+
+- 3) biometaani tootmiseks ei ole liikmesriik riigiabi andnud;
+
+- 4) lähteriigi energiabilansist on Eestisse edastatud biometaani kogus välja arvatud.
+
 (5) Käesoleva paragrahvi lõikes 1 sätestatud biokütuse koguenergia kohustuslikku osakaalu võib Vabariigi Valitsus korraldusega vähendada, kui muu tegevuse tulemusena saavutatav taastuvast energiaallikast toodetud energia osakaal maantee- ja raudteetranspordis on käesoleva paragrahvi lõikes 1 nimetatud kohustusest eeldatavasti vähemalt 0,2 protsendi võrra suurem. Vähendamise ulatus ei tohi olla suurem kui muu tegevuse tulemusena saavutatud taastuvast energiaallikast toodetud energia osakaalu nimetatud kasv.
 
 (6) Koguenergia arvutamise meetodi ning kütuse ja biokütuse energiasisalduse kehtestab valdkonna eest vastutav minister määrusega.
@@ -35,3 +45,5 @@
 (9) Käesoleva paragrahvi lõikes 1 nimetatud bensiini, diislikütuse ja biokütuse koguenergias peab täiustatud biokütuse osakaal olema vähemalt 0,5 protsenti. Esimese põlvkonna biokütuse koguenergia osakaalu, mis ületab 4,5 protsenti kütuse koguenergiast, käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse ei võeta.
 
 (10) [Kehtetu]
+
+(11) Tarbimisse lubatud kütuse ja biokütuse koguenergias peab Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 IX lisa B osas nimetatud lähteainetest toodetud biokütuse osakaal olema väiksem kui 1,7 protsenti.

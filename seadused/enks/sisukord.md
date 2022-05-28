@@ -24,6 +24,14 @@
 
 8. peatükk Riigi tegevus energiatõhususe ja energiateenuste arendamisel
 
+8¹. peatükk TAASTUVENERGIA EDENDAMINE
+
+- 1. jagu TAASTUVENERGIA EESMÄRK
+
+- 2. jagu OMA TARBEKS TOODETUD TAASTUVENERGIA TARBIMINE
+
+8². peatükk PÄRITOLUTUNNISTUS
+
 9. peatükk Riiklik järelevalve
 
 10. peatükk Rakendussätted

@@ -1,0 +1,53 @@
+# § 32³. Biokütusest, vedelast biokütusest ja biomasskütusest toodetud energia osakaalu arvutamise põhimõtted
+
+(1) Põllumajanduslikust biokütusest, vedelast biokütusest ja biomasskütusest toodetud energiat võetakse käesoleva seaduse § 32² lõikes 2 sätestatud osakaalu arvutamisel arvesse järgmistel juhtudel:
+
+- 1) põllumajanduslikku biokütust, vedelat biokütust ja biomasskütust ei toodeta toorainest, mis on saadud maa-alalt, mis oli 2008. aasta jaanuariks või pärast seda looduskaitseseaduse alusel kaitse all, välja arvatud juhul, kui on tõendatud, et tooraine kogumine ei olnud kaitstava loodusobjekti eesmärkidega vastuolus;
+
+- 2) biokütust, vedelat biokütust ja põllumajanduslikku biomasskütust ei toodeta toorainest, mis on saadud maa-alalt, mis oli 2008. aasta jaanuaris turbaala, kui ei esitata tõendeid selle kohta, et selle tooraine viljelus ja kogumine ei too kaasa varem kuivendamata pinnase kuivendamist;
+
+- 3) jäätmetest ja põllumajandusmaa jääkidest toodetud biokütuse, vedela biokütuse ja biomasskütuse tootmiseks on olemas seire- või halduskava, mis käsitleb kütuse tootmise mõju pinnase kvaliteedile ja süsinikusisaldusele.
+
+(2) Metsa biomassist toodetud biokütusest, vedelast biokütusest ja biomasskütusest toodetud energiat võetakse käesoleva seaduse § 32² lõikes 2 sätestatud osakaalu arvutamisel arvesse, kui toodetud energia vastab:
+
+- 1) metsaseaduses metsa majandamise kohta sätestatud nõuetele;
+
+- 2) looduskaitseseaduses kaitsealade, hoiualade ja püsielupaikade, biomassi hankimisala asukohast tuleneva kohaliku omavalitsuse üksuse kaitstavate loodusobjektide ning metsaseaduses vääriselupaikade kohta sätestatud nõuetele;
+
+- 3) atmosfääriõhu kaitse seaduse § 120 lõike 1 alusel kehtestatud määruses sätestatud kasvuhoonegaaside heitkoguste vähendamise kriteeriumidele.
+
+(3) Lisaks käesoleva paragrahvi lõikes 2 nimetatud juhtudele peavad metsa biomassist toodetud biokütused, vedelad biokütused ja biomasskütused vastama järgmistele maakasutuse, maakasutuse muutuse ja metsanduse kriteeriumidele:
+
+- 1) metsa biomassi päritoluriik või piirkondliku majandusintegratsiooni organisatsioon on Pariisi kliimakokkuleppe osaline;
+
+- 2) metsa biomassi päritoluriik või piirkondliku majandusintegratsiooni organisatsioon on ÜRO kliimamuutuste raamkonventsiooni osaliste konverentsile teatanud oma riiklikult kindlaksmääratud panuse, mis hõlmab põllumajanduse, metsanduse ja maakasutuse heidet ja selle sidujates sidumist ning millega tagatakse, et biomassi ülestöötamisega seotud süsinikuvaru muutusi võetakse arvesse riiklikus kohustuses vähendada või piirata kasvuhoonegaaside heitkoguseid riiklikult kindlaksmääratud panuse võrra, või on kehtestanud Pariisi kliimakokkuleppe artikli 5 kohaselt riigisisese või piirkondliku õiguse, mida kohaldatakse ülestöötamispiirkonnas süsinikuvaru ja sidujate kaitsmiseks ja suurendamiseks, ning on tõendanud, et teatatud maakasutuse, maakasutuse muutuse ja metsanduse sektori heitkogused ei ole suuremad kui sidujates seotud kogused.
+
+(4) Teisest Euroopa Liidu liikmesriigist või kolmandast riigist pärineva metsa biomassist toodetud biomasskütusest toodetud energiat võetakse käesoleva seaduse § 32² lõikes 2 sätestatud osakaalu arvutamisel arvesse, kui vastava riigi õigusaktid sisaldavad sätteid, mille kohaselt:
+
+- 1) ülestöötamine on seaduslik ja ülestöötatud aladel mets uuendatakse;
+
+- 2) rahvusvahelise või riigisisese õiguse alusel või asjakohase pädeva asutuse poolt looduskaitsealadeks määratud maa-alad, sealhulgas märgalad ja turbaalad, on kaitstud;
+
+- 3) ülestöötamisel võetakse arvesse pinnase kvaliteedi ja bioloogilise mitmekesisuse säilitamist, et minimeerida negatiivset mõju, ning et ülestöötamine säilitab metsade pikaajalise tootmisvõime või suurendab seda.
+
+(5) Kui käesoleva paragrahvi lõikes 4 nimetatud asjaolud ei ole tõendatavad, võetakse energiat käesoleva seaduse § 32² lõikes 2 sätestatud osakaalu arvutamisel arvesse, kui kütuse tootja või kütuse kasutaja rakendab metsa hankimisala tasandi juhtimissüsteeme, millega tagatakse, et:
+
+- 1) ülestöötamine on seaduslik ja ülestöötatud aladel mets uuendatakse;
+
+- 2) rahvusvahelise või riigisisese õiguse alusel või asjakohase pädeva asutuse poolt looduskaitsealadeks määratud maa-alad, sealhulgas märgalad ja turbaalad, on kaitstud, kui ei esitata tõendeid, et asjaomase tooraine ülestöötamine ei olnud nende looduskaitse eesmärkidega vastuolus;
+
+- 3) ülestöötamisel võetakse arvesse pinnase kvaliteedi ja bioloogilise mitmekesisuse säilitamist, et minimeerida negatiivset mõju, ning et ülestöötamine säilitab metsade pikaajalise tootmisvõime või suurendab seda.
+
+(6) Suure süsinikuvaruga maa-ala käesoleva seaduse tähenduses on maa-ala, mida 2008. aasta jaanuaris iseloomustas, kuid enam ei iseloomusta, üks järgmistest seisunditest:
+
+- 1) märgala, see tähendab pidevalt või suurema osa aastast veega kaetud või veest küllastunud maa-ala;
+
+- 2) püsivalt metsane ala, see tähendab üle ühe hektari suurune maa-ala, millel kasvasid üle viie meetri kõrgused puud võrade liitusega üle 30 protsendi, või puud, mis suutsid nimetatud künnisteni jõuda;
+
+- 3) üle ühe hektari suurune maa-ala, millel kasvasid üle viie meetri kõrgused puud võrade liitusega 10–30 protsenti, või puud, mis suutsid nimetatud künnisteni jõuda, juhul kui ei esitata tõendeid selle kohta, et maa-ala süsivesinikuvaru enne ja pärast kasutuselevõttu on niisugune, et kui kasutada Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 taastuvatest energiaallikatest toodetud energia kasutamise edendamise kohta (ELT L 328, 21.12.2018, lk 82–209) lisa 5 osas C sätestatud metoodikat, vastab atmosfääriõhu kaitse seaduse § 120 lõike 1 alusel kehtestatud määruses sätestatud tingimustele.
+
+(7) Jäätmetest ja jääkidest, mis ei pärine põllumajandusest, vesiviljelusest, kalandusest ega metsandusest, toodetud energiat võetakse käesoleva seaduse § 32² lõikes 2 sätestatud osakaalu arvutamisel arvesse juhul, kui selline energia vastab atmosfääriõhu kaitse seaduse § 120 lõike 1 alusel kehtestatud määruses sätestatud kasvuhoonegaaside heitkoguste vähendamise kriteeriumidele.
+
+(8) Tahketest olmejäätmetest toodetud elektri-, soojus- ja jahutusenergiale, mida võetakse käesoleva seaduse § 32² lõikes 2 nimetatud osakaalu arvutamisel arvesse, ei kohaldata atmosfääriõhu kaitse seaduse § 120 lõike 1 alusel kehtestatud määruses sätestatud kasvuhoonegaaside heitkoguste vähendamise kriteeriume.
+
+(9) Kui biomasskütust kasutatakse elektri-, soojus- ja jahutusenergiat või kütust tootvas käitises, mille summaarne nimisoojusvõimsus on vähemalt 20 MW tahkete biomasskütuste puhul ning vähemalt 2 MW gaasiliste biomasskütuste puhul, võetakse biomasskütusest toodetud energiat käesoleva seaduse § 32² lõikes 2 nimetatud osakaalu arvutamisel arvesse juhul, kui selline energia vastab sõltumata geograafilisest päritolust käesoleva seaduse § 32³ lõigetes 1–6 kirjeldatud põhimõtetele ning atmosfääriõhu kaitse seaduse § 120 lõike 1 alusel kehtestatud määruses nimetatud kasvuhoonegaaside heitkoguste vähendamise kriteeriumidele.

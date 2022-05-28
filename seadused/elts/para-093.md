@@ -42,7 +42,7 @@
 
 - 11) kontrollib, kas üldteenuse korras müüdava elektrienergia hind on kooskõlas käesoleva seaduse §-ga 76³;
 
-- 12) kontrollib käesoleva seaduse §-s 58¹ nimetatud päritolutunnistuste väljaandmist, üleandmist ja kehtivust;
+- 12) kontrollib energiamajanduse korralduse seaduse §-s 32⁷ nimetatud päritolutunnistuse väljaandmist, üleandmist ja kehtivust;
 
 - 13) kontrollib süsteemihalduri määratud bilansienergia hindu;
 

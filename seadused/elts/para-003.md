@@ -46,7 +46,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 9¹) import – elektrienergia sissevedu väljastpoolt Euroopa Majanduspiirkonda või Šveitsi Konföderatsiooni eesmärgiga müüa või tarbida elektrienergiat Eestis;
 
-- 9²) investeeringutoetus – tootmisseadme või selle osa rajamise või ümberehitamisega seotud kulutuste katmiseks väljastatav rahaline abi, käendus või finantsgarantii;
+- 9²) investeeringutoetus – tootmisseadme või selle osa rajamise või ümberehitamisega seotud kulutuste katmiseks antav rahaline toetus, turutingimustest soodsam laen, käendus, garantii või muu riigiabi või vähese tähtsusega abi;
 
 - 10) jaotamine – elektrienergia edastamine jaotusvõrgu kaudu;
 
@@ -84,7 +84,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 22) reguleerimisvõimsus – süsteemihalduri sõlmitud lepingu alusel ostetav võimsus, mida süsteemihaldur kasutab tootmise ja tarbimise suurendamiseks või vähendamiseks vastavuses käesoleva seaduse ja selle alusel kehtestatud õigusaktidega ning tema poolt sõlmitud lepingutega;
 
-- 22¹) segajääk – tarnitud elektrienergia päritolutunnuste kogum, mida ei ole kasutatud tarbijale edastatud elektrienergia päritolu tõendamiseks või mis on saadud arvutuse teel;
+- 22¹) [Kehtetu]
 
 - 22²) suletud jaotusvõrk – jaotusvõrk, mille kaudu edastatakse elektrienergiat geograafiliselt piiratud tootmiskoha, ärirajatise või ühisteenuste koha piires seal asuvatele äritarbijatele, kelle tegevus või tootmisprotsess on tehnilistel või ohutusega seotud põhjustel omavahel ühendatud, või mille kaudu edastatakse elektrienergiat peamiselt võrgu omanikule või võrguettevõtjale, kes seda võrku haldab, või nendega valitseva mõju kaudu seotud ettevõtjale;
 
