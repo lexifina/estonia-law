@@ -1,4 +1,4 @@
-# § 7. Kauba hinna avaldamine
+# § 7. Kauba hinna avaldamine ja hinna alandamisest teavitamine
 
 (1) Kaupa pakkudes ja müües peab kaupleja tarbijale teatavaks tegema kauba müügihinna ja ühikuhinna, kui ühikuhinna kohta ei ole käesoleva paragrahvi lõike 8 alusel kehtestatud õigusaktis sätestatud teisiti.
 
@@ -12,6 +12,8 @@
 
 (6) Kui tarbijale suunatud reklaamis on avaldatud teave kauba müügihinna kohta, peab seal olema avaldatud ka kauba ühikuhind, kui õigusaktis ei ole sätestatud teisiti.
 
+(6¹) Kauba hinna alandamise teates märgib kaupleja hinna alandamisele eelnenud varasema hinna vastavalt käesoleva paragrahvi lõike 8 alusel kehtestatud õigusaktis sätestatud nõuetele.
+
 (7) Käesolevas paragrahvis sätestatut kohaldatakse vallasasjana pakutava kauba suhtes.
 
-(8) Valdkonna eest vastutav minister kehtestab määrusega täpsemad nõuded kauba müügi- ja ühikuhinna avaldamise kohta.
+(8) Täpsemad nõuded kauba müügi- ja ühikuhinna avaldamise ning hinna alandamisest teavitamise kohta kehtestab valdkonna eest vastutav minister määrusega.

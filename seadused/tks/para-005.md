@@ -28,6 +28,6 @@
 
 (7) Kauba märgistusel esitatud algupärane teave ei tohi olla kaetud täiendava teabe, pildi või kleebisega või mõnel muul viisil.
 
-(7¹) Kauba märgistamise täpsemad nõuded kehtestab valdkonna eest vastutav minister määrusega.
+(7¹) Kauba märgistamise täpsemad nõuded ja märgistuses nõutavate kauba koostisosade või omaduste määramise meetodid kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Käesolevas paragrahvis sätestatud üldnõudeid kohaldatakse vallasasjana pakutavale kaubale. Nõudeid ei kohaldata kasutatud kaubale, välja arvatud juhul, kui tarbija ohutuse tagamiseks ning tema tervise ja vara kaitseks on hoiatused ja ettevaatusabinõud vajalikud seoses kauba kasutamise või hävitamisega.

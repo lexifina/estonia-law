@@ -14,8 +14,16 @@
 
 - 5) kauba või teenuse eest tasumise kord, kui see erineb kaupleja ametialase hoolsuse nõuetest;
 
-- 6) kauba kättetoimetamise või tellimuse täitmise ja kaebuste lahendamise kord, kui see erineb kaupleja ametialase hoolsuse nõuetest;
+- 6) kauba kättetoimetamise või tellimuse täitmise kord, kui see erineb kaupleja ametialase hoolsuse nõuetest;
 
-- 7) õigus taganeda tehingust või see üles öelda.
+- 7) õigus taganeda tehingust või see üles öelda;
+
+- 8) internetipõhises kauplemiskohas pakutava kauba või teenuse puhul teave selle kohta, kas kaupa või teenust pakkuv kolmas isik on kaupleja või mitte, lähtuvalt kolmanda isiku avaldusest internetipõhise kauplemiskoha pidajale.
+
+(2¹) Kui tarbijale pakutakse võimalust otsida erinevate kauplejate või tarbijate pakutavaid kaupu või teenuseid päringu alusel, on lisaks käesoleva paragrahvi lõikes 2 nimetatud teabele oluline ka teave tarbija otsingu tulemusena esitatud kaupade või teenuste järjestust määravate peamiste parameetrite kohta ning nende parameetrite suhteline tähtsus teiste parameetritega võrreldes. Teave peamiste parameetrite ja nende tähtsuse kohta tehakse tarbijale kättesaadavaks veebiliidese osas, mis on vahetult ja kergesti ligipääsetav veebilehelt, kus päringutulemused on esitatud.
+
+(2²) Käesoleva paragrahvi lõiget 2¹ ei kohaldata Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1150, mis käsitleb õigluse ja läbipaistvuse edendamist veebipõhiste vahendusteenuste ärikasutajate jaoks (ELT L 186, 11.07.2019, lk 57–79), artikli 2 punktis 6 määratletud veebipõhiste otsingumootorite pakkujate suhtes.
 
 (3) Lisaks käesoleva paragrahvi lõikes 2 nimetatud teabele on ostukutse puhul oluliseks teabeks ka selline teave, mille esitamise nõue kauba või teenuse turustamisel või reklaamimisel on kehtestatud võlaõigusseadusega või muu seadusega tulenevalt Euroopa Liidu õigusaktidest.
+
+(4) Kui kaupleja teeb tarbijatele kättesaadavaks kauba või teenuse kohta esitatud arvustused, peetakse lisaks käesoleva paragrahvi lõigetes 2, 2¹ ja 3 nimetatule oluliseks teabeks ka teavet selle kohta, kas ja kuidas kaupleja tagab, et arvustused on kaupa või teenust tegelikult kasutanud või ostnud tarbijate tehtud.
