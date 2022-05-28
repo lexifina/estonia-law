@@ -48,7 +48,9 @@
 
 - 1) kauba või teenuse turundusviis, sealhulgas võrdlev reklaam, mis tekitab segadust seoses konkurendi kaupade või teenuste, kaubamärkide, ärinimede või muude eristatavate tunnustega;
 
-- 2) käitumiskoodeksis sisalduva kohustuse täitmata jätmine koodeksit järgima kohustunud kaupleja poolt, kui kaupleja viitab oma seotusele käitumiskoodeksiga.
+- 2) käitumiskoodeksis sisalduva kohustuse täitmata jätmine koodeksit järgima kohustunud kaupleja poolt, kui kaupleja viitab oma seotusele käitumiskoodeksiga;
+
+- 3) kauba turustamine identsena teistes liikmesriikides turustatava kaubaga, kui selle kauba koostis või omadused erinevad oluliselt teises liikmesriigis turustatava kauba koostisest või omadustest, välja arvatud juhul, kui oluline erinevus on õiguslikult ja objektiivselt põhjendatud.
 
 (5) Käesoleva paragrahvi lõike 4 punktis 2 sätestatut ei peeta eksitavaks kauplemisvõtteks, kui käitumiskoodeksis sisalduv kohustus ei ole täpselt järgitav, vaid on pürgimuslik ja selle täitmist ei ole võimalik kindlaks teha.
 
@@ -86,6 +88,8 @@
 
 - 11) reklaamiga mitteseostatavate tekstide edastamine meedias eesmärgiga edendada kauba müüki või teenuse osutamist, kui kaupleja on edastamise eest maksnud, kuid ei anna sellest tarbijale teada teksti sisu või selgelt äratuntava kujutise või heli kaudu (reklaamtekst);
 
+- 11¹) veebipõhise otsingufunktsiooni kaudu tehtud otsingu tulemuste esitamine, selgelt avalikustamata makstud reklaami või makset, mis on tehtud kauba või teenuse kõrgema koha saavutamiseks otsingutulemuste järjestuses;
+
 - 12) oluliselt ebatäpne väide sellise riski olemuse ja ulatuse kohta, mis ohustab tarbija või tema perekonna turvalisust, kui tarbija kaupa ei osta või teenust ei kasuta;
 
 - 13) teise tootja tootega sarnase toote müügi või teise teenuseosutaja teenusega sarnase teenuse osutamise edendamine viisil, mis tahtlikult eksitab tarbijat, pannes ta uskuma, et toote valmistajaks või teenuse osutajaks on nimetatud teine tootja või teenuseosutaja;
@@ -108,4 +112,10 @@
 
 - 22) tõele mittevastav väide või muul moel vale mulje loomine, et kaupleja ei tegutse oma majandus- või kutsetegevusega seotud eesmärgil, või tõele mittevastavalt enda esitlemine tarbijana;
 
-- 23) tõele mittevastava mulje loomine, et kauba või teenusega seotud tehingu järgsed teenused on lisaks liikmesriigile, kus toimub kauba müük või teenuse osutamine, kättesaadavad ka teises liikmesriigis.
+- 23) tõele mittevastava mulje loomine, et kauba või teenusega seotud tehingu järgsed teenused on lisaks liikmesriigile, kus toimub kauba müük või teenuse osutamine, kättesaadavad ka teises liikmesriigis;
+
+- 24) ürituse piletite edasimüümine tarbijale, kui kaupleja on hankinud piletid automaatseid oste võimaldavat tarkvaralahendust kasutades, eirates ühe isiku ostetavate piletite arvu piirmäära või muid piletite ostmise tingimusi;
+
+- 25) väide, et arvustuse on esitanud kaupa või teenust kasutanud või selle ostnud tarbija, ilma et kaupleja oleks kasutanud mõistlikke ja proportsionaalseid meetmeid väite kontrollimiseks;
+
+- 26) tõele mittevastava tarbija arvustuse või toetusavalduse esitamine või selle teisele isikule ülesandeks tegemine või tarbija arvustuse või tehtud toetusavalduse väärkasutamine kauba või teenuse reklaamimiseks.
