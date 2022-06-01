@@ -2,7 +2,7 @@
 
 (1) Tehniliste ja funktsionaalsete nõuetega määrab hankija asjaomases valdkonnas tegutsevatele isikutele arusaadavat terminoloogiat ja täpsusastet kasutades kontsessioonilepingu eseme kirjeldamiseks teenuste või ehitustööde omaduste ja tehniliste nõuete või oluliste tunnuste loetelu. Tehniliste ja funktsionaalsete nõuetega võib kirjeldada ka teenuste osutamise või ehitustööde tegemise protsessi, kui see on seotud kontsessioonilepingu sisuga ja proportsionaalne selle maksumuse ja eesmärkidega.
 
-(2) Tehnilised ja funktsionaalsed nõuded võivad sisaldada muu hulgas kvaliteedinõudeid, keskkonnakaitsenõudeid, konstruktsiooninõudeid ja nõudeid projektile, sealhulgas puuetega inimeste ligipääsemise nõue, nõudeid turvalisusele, mõõtudele, märgistamisele, tähistamisele, kasutusjuhistele, vastavushindamisele, kasutatavale terminoloogiale, sümbolitele, testimisele ja testimismeetoditele.
+(2) Tehnilised ja funktsionaalsed nõuded võivad sisaldada muu hulgas kvaliteedinõudeid, keskkonnahoidlikkuse kriteeriume, konstruktsiooninõudeid ja nõudeid projektile, sealhulgas puuetega inimeste ligipääsemise nõue, nõudeid turvalisusele, mõõtudele, märgistamisele, tähistamisele, kasutusjuhistele, vastavushindamisele, kasutatavale terminoloogiale, sümbolitele, testimisele ja testimismeetoditele.
 
 (3) Tehnilistes ja funktsionaalsetes nõuetes ei nimetata kindlat ostuallikat, protsessi, kaubamärki, patenti, tüüpi, päritolu ega tootmisviisi, mis võiks anda mõnele ettevõtjale või tootele eeliseid teiste ees või nende osaluse välistada.
 

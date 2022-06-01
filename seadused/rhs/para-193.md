@@ -8,7 +8,7 @@
 
 (4) Vaidlustuskomisjon võib menetlusosalise taotluse alusel või omal algatusel riigihanke peatamise kohta tehtud otsuse igas vaidlustusmenetluse staadiumis kehtetuks tunnistada.
 
-(5) Kui vaidlustatakse hankija otsus pakkumuse edukaks tunnistamise kohta ja kui oluline avalik huvi, mida võidakse kahjustada hankelepingu sõlmimata jätmise korra, kaalub üles vaidlustaja õiguste võimaliku kahjustamise, võib vaidlustuskomisjon hankija põhjendatud taotluse alusel teha igas vaidlustusmenetluse staadiumis otsuse hankelepingu sõlmimiseks nõustumuse andmise lubamise kohta.
+(5) Kui vaidlustatakse riigihanke menetluses hankelepingu sõlmimisele eelnev ajaliselt viimane hankija otsus ja kui oluline avalik huvi, mida võidakse kahjustada hankelepingu sõlmimata jätmise korral, kaalub üles vaidlustaja õiguste võimaliku kahjustamise, võib vaidlustuskomisjon hankija põhjendatud taotluse alusel teha igas vaidlustusmenetluse staadiumis otsuse hankelepingu sõlmimiseks nõustumuse andmise lubamise kohta.
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud hankelepingu sõlmimiseks nõustumuse andmise lubamise taotluse vaatab vaidlustuskomisjon läbi viie tööpäeva jooksul selle saamisest arvates. Vaidlustuskomisjon võib taotluse läbivaatamisel nõuda menetlusosaliste seisukohti, mille nad on kohustatud andma kahe tööpäeva jooksul vaidlustuskomisjoni nõude saamisest arvates.
 

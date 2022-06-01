@@ -6,8 +6,12 @@
 
 (3) Hankija ei või jätta pakkujat või taotlejat kvalifitseerimata põhjusel, et tal puuduvad varasemad hankelepingud käesoleva seaduse § 8 tähenduses.
 
-(4) Kui pakkuja või taotleja ei esita hankija antud tähtajaks kvalifikatsiooni tõendamiseks vajalikke dokumente või esitatud dokumentide sisu kohta selgitust või selgitamist võimaldavaid andmeid või dokumente ja need andmed või dokumendid ei ole hankijale andmekogus olevate avalike andmete põhjal oluliste kulutusteta kättesaadavad, jätab hankija pakkuja või taotleja kvalifitseerimata.
+(4) Kui pakkuja või taotleja ei esita hankija antud tähtajaks kvalifikatsiooni tõendamiseks vajalikke dokumente või esitatud dokumentide sisu kohta selgitust või selgitamist võimaldavaid andmeid või dokumente ja need andmed või dokumendid ei ole hankijale andmekogus olevate avalike andmete põhjal tasuta kättesaadavad, jätab hankija pakkuja või taotleja kvalifitseerimata.
 
-(5) Pakkuja või taotleja kvalifitseerimise või kvalifitseerimata jätmise kohta teeb hankija sellekohase põhjendatud kirjaliku otsuse. Kvalifitseerimata jäetud pakkuja või taotleja ei osale edasises riigihankes.
+(4¹) Hankija ei nõua käesoleva paragrahvi lõikes 4 nimetatud dokumentide või andmete esitamist, kui need on talle andmekogus olevate andmete põhjal tasuta kättesaadavad või tal on need dokumendid või andmed olemas ja need on pakkuja või taotleja kvalifitseerimiseks jätkuvalt asjakohased.
+
+(5) Pakkuja või taotleja kvalifitseerimise või kvalifitseerimata jätmise kohta teeb hankija sellekohase põhjendatud kirjaliku otsuse. Hankija ei tee otsust, kui ta ei ole kvalifitseerimise tingimusi kehtestanud.
+
+(5¹) Kui pakkuja või taotleja ei vasta esitatud kvalifitseerimise tingimustele, jätab hankija pakkuja või taotleja kvalifitseerimata. Kvalifitseerimata jäetud pakkuja või taotleja ei osale edasises riigihankes.
 
 (6) Hankija võib otsustada, et pakkuja või taotleja ei vasta käesoleva seaduse § 101 alusel sätestatud tehnilisele ja kutsealasele pädevusele esitatud tingimustele, kui ta teeb kindlaks, et selle pakkuja või taotleja puhul esinevad vastandlikud huvid, mis võivad avaldada negatiivset mõju hankelepingu täitmisele.

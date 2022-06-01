@@ -8,6 +8,8 @@
 
 - 2) pakkuja või tema pakkumuses nimetatud alltöövõtja töötajate keskmine töötasu oli võrdlusperioodi jooksul väiksem kui 70 protsenti sama ajavahemiku keskmisest töötasust hankelepingu esemele vastavas valdkonnas.
 
+(2¹) Hankija võib riigihanke alusdokumendis ette näha käesoleva paragrahvi lõike 2 punktis 1 sätestatust erineva kõrvalekalde protsendi. Riigihanke alusdokumendis sätestatud kõrvalekalde suurus võib maksumuselt järgmise vastavaks tunnistatud pakkumuse maksumusega võrrelduna olla vahemikus 5–15 protsenti ja pakkumuste maksumuse keskmisega võrrelduna 10–30 protsenti. Kui hankija ei ole riigihanke alusdokumendis käesolevas lõikes sätestatud erisust ette näinud, kohaldatakse käesoleva paragrahvi lõike 2 punktis 1 sätestatut.
+
 (3) Käesoleva paragrahvi lõike 2 punktis 2 sätestatu tuvastamiseks nõuab hankija tema määratud mõistliku tähtaja jooksul pakkujalt pakkuja ja pakkumuses nimetatud alltöövõtja asukohariigi pädeva ametiasutuse sellise tõendi esitamist, milles kajastuvad järgmised andmed:
 
 - 1) pakkuja makstud keskmine töötasu võrdlusperioodi jooksul;

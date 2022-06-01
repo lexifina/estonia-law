@@ -1,6 +1,6 @@
 # § 12. Sisetehing ja hankijatevaheline koostöö
 
-(1) Käesolevas seaduses sätestatud korda ei ole avaliku sektori hankija kohustatud rakendama sisetehingutele.
+(1) Käesolevat seadust ei ole avaliku sektori hankija kohustatud rakendama sisetehingutele.
 
 (2) Sisetehing on hankeleping, mille avaliku sektori hankija (edaspidi käesolevas paragrahvis ka kontrolliv hankija) sõlmib era- või avalik-õigusliku juriidilise isikuga, kes vastab kõikidele järgmistele tingimustele (edaspidi käesolevas paragrahvis kontrollitav juriidiline isik):
 
@@ -24,7 +24,7 @@
 
 (6) Käesoleva paragrahvi lõike 5 punktis 1 nimetatud tingimus on täidetud, kui kõik kontrollivad hankijad on esindatud kontrollitava juriidilise isiku otsuseid langetavates organites, kusjuures esindaja võib esindada mitut kontrollivat hankijat või kõiki neid, ja sellistel kontrollivatel hankijatel on ühiselt otsustav mõju selle kontrollitava juriidilise isiku strateegiliste eesmärkide ja oluliste otsuste üle ning see kontrollitav juriidiline isik ei lähtu huvidest, mis on vastuolus kontrollivate hankijate huvidega.
 
-(7) Käesolevas seaduses sätestatud korda ei ole avaliku sektori hankija kohustatud rakendama, kui ta sõlmib hankelepingu teise avaliku sektori hankija või teiste avaliku sektori hankijatega ja täidetud on kõik järgmised tingimused:
+(7) Käesolevat seadust ei ole avaliku sektori hankija kohustatud rakendama, kui ta sõlmib hankelepingu teise avaliku sektori hankija või teiste avaliku sektori hankijatega ja täidetud on kõik järgmised tingimused:
 
 - 1) hankelepinguga sätestatakse osalevate avaliku sektori hankijate vahelise koostöö alused või selle elluviimise tingimused eesmärgiga tagada, et avaliku sektori hankijad osutavad oma ülesandeks olevaid avalikke teenuseid ühiste eesmärkide täitmiseks;
 
@@ -32,4 +32,4 @@
 
 - 3) vähem kui 20 protsenti hankelepinguga hõlmatud tegevustest toimub avatud turul.
 
-(8) Käesolevas paragrahvis nimetatud tegevuste protsendimäärade kindlakstegemisel lähtutakse avaliku sektori hankija või kontrollitava juriidilise isiku hanke- või koostöölepingu sõlmimisele eelnenud kolme aasta keskmisest kogukäibest või muust asjakohasest tegevuspõhisest näitajast selle aja kohta, nagu näiteks kulud, mis on kantud seoses asjade, teenuste ja ehitustöödega. Kui avaliku sektori hankija või kontrollitava juriidilise isiku kohta puuduvad sellised andmed või ei ole need enam asjakohased, võib nimetatud tegevuste osakaalu hinnata majandustegevuse prognooside abil.
+(8) Käesolevas paragrahvis nimetatud tegevuste protsendimäärade kindlakstegemisel lähtutakse avaliku sektori hankija või kontrollitava juriidilise isiku hanke- või koostöölepingu sõlmimisele eelnenud kolme aasta keskmisest kogukäibest või muust asjakohasest tegevuspõhisest näitajast selle aja kohta, nagu näiteks kulud, mis on kantud seoses asjade, teenuste ja ehitustöödega. Kui avaliku sektori hankija või kontrollitava juriidilise isiku kohta sellised andmed puuduvad või ei ole need seoses hankija või kontrollitava juriidilise isiku asutamise, äritegevuse alustamise või ümberkujundamisega enam asjakohased, võib nimetatud tegevuste osakaalu hinnata majandustegevuse prognooside abil.

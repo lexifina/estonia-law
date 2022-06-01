@@ -8,7 +8,7 @@
 
 (2) Asjadele või teenustele esitatavate nõuete loetelu võib hõlmata muu hulgas:
 
-- 1) keskkonnakaitsenõudeid;
+- 1) keskkonnahoidlikkuse kriteeriume;
 
 - 2) kvaliteedi- ja konstruktsiooninõudeid, sealhulgas puuetega inimeste poolt kasutatavuse nõue;
 
@@ -30,7 +30,7 @@
 
 (4) Ehitustöödele esitatavad nõuded võivad hõlmata muu hulgas:
 
-- 1) keskkonnakaitsenõudeid ja konstruktsiooninõudeid, sealhulgas puuetega inimeste ligipääsemise nõue;
+- 1) keskkonnahoidlikkuse kriteeriume ja konstruktsiooninõudeid, sealhulgas puuetega inimeste ligipääsemise nõue;
 
 - 2) vastavushindamist;
 

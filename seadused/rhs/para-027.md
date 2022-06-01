@@ -2,7 +2,7 @@
 
 (1) Hankija võib ühe menetluse raames riigihanke osadeks jaotada, võttes riigihanke eeldatava maksumuse määramisel arvesse kõigi osade eeldatava kogumaksumuse ja sätestades hanketeates või muudes riigihanke alusdokumentides, kas ta lubab pakkujal esitada pakkumuse ühele, mitmele või kõigile osadele.
 
-(2) Kui riigihange, mille eeldatav maksumus on võrdne riigihanke piirmääraga või ületab seda, ei ole ühe menetluse raames osadeks jaotatud, põhjendab hankija riigihanke alusdokumentides, miks ta otsustas riigihanget ühe menetluse raames osadeks mitte jagada.
+(2) Riigihanke korral, mis ei ole ühe menetluse raames osadeks jaotatud ja mille eeldatav maksumus on vähemalt võrdne riigihanke piirmääraga või rahvusvahelise piirmääraga, kui käesolev seadus selle riigihanke kohta riigihanke piirmäära ei sätesta, põhjendab hankija riigihanke alusdokumentides, miks ta otsustas riigihanke ühe menetluse raames jätta osadeks jaotamata. Osadeks jaotamata jätmise põhjendamise kohustust ei ole, kui hankeleping sõlmitakse raamlepingu või dünaamilise hankesüsteemi alusel.
 
 (3) Hankija võib piirata ühe pakkujaga sõlmitavate hankelepingute arvu, märkides hanketeates või muus riigihanke alusdokumendis ühe pakkujaga sõlmitavate hankelepingute maksimaalse arvu.
 

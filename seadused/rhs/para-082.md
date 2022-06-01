@@ -1,6 +1,8 @@
 # § 82. Tähtaegade pikendamine seoses riigihanke alusdokumentide muutmisega
 
-(1) Riigihanke alusdokumentide muutmisel peab hankija pikendama pakkumuste või taotluste esitamise tähtaega selliselt, et muudetud hanketeate registris avaldamisest arvates või muudetud riigihanke alusdokumentide kättesaadavaks tegemisest või edastamisest arvates oleks pakkumuste või taotluste esitamise tähtaeg võrdne vähemalt poolega vastavast käesoleva seaduse §-s 93 või 94 sätestatud minimaalsest tähtajast.
+(1) Riigihanke alusdokumentide muutmise korral peab hankija pikendama pakkumuste või taotluste esitamise tähtaega selliselt, et muudetud hanketeate registrile esitamisest arvates, või kui hanketeadet ei muudeta, muudetud riigihanke alusdokumentide kättesaadavaks tegemisest või edastamisest arvates oleks see tähtaeg võrdne vähemalt poolega vastavast käesoleva seaduse §-s 93 või 94 sätestatud minimaalsest tähtajast.
+
+(1¹) Kui riigihanke eeldatav maksumus on võrdne rahvusvahelise piirmääraga või ületab seda või kui hankija soovib riigihanke kohta registris sisalduvate andmete saatmist Euroopa Liidu Väljaannete Talitusele (edaspidi väljaannete talitus), ei avaldata registris teadete sisu, sealhulgas parandusi, enne seda, kui väljaannete talitus on teated avaldanud, või enne 48 tunni möödumist väljaannete talituselt kättesaamise kinnituse saamisest.
 
 (2) Hankija ei pea käesoleva paragrahvi lõikes 1 nimetatud tähtaega pikendama, kui muudatused puudutavad üksnes kontaktandmeid või kui esialgsetest riigihanke alusdokumentidest lähtudes koostatud pakkumus ei saa muutuda tehtud muudatuste tõttu riigihanke alusdokumentidele mittevastavaks või kui esialgse hanketeate alusel kvalifitseerimise tingimustele vastav pakkuja või taotleja ei saa jääda tehtud muudatuste tõttu kvalifitseerimata või kui tehtud muudatuse tõttu ei muutuks riigihankest huvitatud ettevõtjate ring või pakkumuste sisu.
 

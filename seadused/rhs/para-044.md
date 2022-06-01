@@ -4,7 +4,7 @@
 
 (2) Euroopa Liidu eri liikmesriikide hankijad ei korralda piiriüleseid riigihankeid eesmärgiga vältida neile oma asukoha liikmesriigi õigusest tulenevate sätete kohaldamist kooskõlas liidu õigusega.
 
-(3) Keskne hankimine toimub keskse hankija asukoha liikmesriigi õiguse kohaselt.
+(3) Keskne hankimine, sealhulgas dünaamilise hankesüsteemi ja raamlepingu alusel hankelepingu sõlmimine, toimub keskse hankija asukoha liikmesriigi õiguse kohaselt.
 
 (4) Euroopa Liidu eri liikmesriigi hankijad võivad kokku leppida riigihangete ühises korraldamises, sõlmides omavahelise koostöö aluseks oleva lepingu, milles määratakse kindlaks vastutuse jagunemine hankijate vahel ja sellest tulenev kohaldatav liikmesriigi õigus, mis tuleb avaldada riigihanke alusdokumentides, ja riigihanke korraldamise korralduslikud üksikasjad.
 

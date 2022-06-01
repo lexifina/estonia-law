@@ -4,7 +4,7 @@
 
 - 1) 15 päeva hanketeate registrile esitamisest arvates, kui riigihanke eeldatav maksumus on võrdne riigihanke piirmääraga või ületab seda, kuid on väiksem rahvusvahelisest piirmäärast;
 
-- 2) 30 päeva hanketeate registrile esitamisest arvates, kui riigihanke eeldatav maksumus on võrdne rahvusvahelise piirmääraga või ületab seda.
+- 2) 30 päeva hanketeate väljaannete talitusele esitamisest arvates, kui riigihanke eeldatav maksumus on võrdne rahvusvahelise piirmääraga või ületab seda.
 
 (2) Kui register saadab hankijale teate hanketeates puuduste kõrvaldamise kohta, määrab hankija uue taotluste esitamise tähtaja puudusteta hanketeate registrile esitamisest arvates.
 
@@ -18,10 +18,10 @@
 
 - 4) 30 päeva pakkumuse esitamise ettepaneku tegemisest arvates, kui riigihanke eeldatav maksumus on võrdne rahvusvahelise piirmääraga või ületab seda ja kogu hankemenetluse teabevahetus ei toimu elektrooniliselt.
 
-(4) Hankija võib käesoleva paragrahvi lõike 3 punktides 1, 3 ja 4 nimetatud tähtaegu lühendada asjade ja teenuste hankelepingu puhul kuni kümne päevani või ehitustööde hankelepingu puhul kuni 15 päevani, kui:
+(4) Hankija võib käesoleva paragrahvi lõikes 3 nimetatud tähtaegu piiratud hankemenetluses ja konkurentsipõhises läbirääkimistega hankemenetluses lühendada asjade ja teenuste hankelepingu puhul kuni kümne päevani või ehitustööde hankelepingu puhul kuni 15 päevani, kui:
 
 - 1) hankija on esitanud eelteate käesoleva seaduse § 75 lõikes 3 sätestatud korras ning eelteade sisaldab selle esitamise ajal kogu kättesaadavat hanketeates nõutavat kohustuslikku teavet või
 
-- 2) hankijal ei ole võimalik pakkumuste esitamise miinimumtähtaegadest kinni pidada riigihanke alusdokumentides põhjendatud objektiivsete ja kiireloomuliste asjaolude tõttu.
+- 2) hankijal ei ole võimalik pakkumuste esitamise miinimumtähtaegadest kinni pidada riigihanke alusdokumentides põhjendatud kiireloomuliste asjaolude tõttu.
 
 (5) Käesoleva paragrahvi lõike 4 punktis 2 sätestatud alusel võib hankija lühendada lõike 1 punktis 2 nimetatud tähtaega 15 päevani.

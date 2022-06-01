@@ -6,11 +6,11 @@
 
 (3) Avaliku sektori hankija kohaldab sotsiaal- ja eriteenuste hankelepingu sõlmimisel käesoleva seaduse 3. peatüki 2. jaos sätestatud korda, kui hankelepingu eeldatav maksumus on võrdne sotsiaal- ja eriteenuste riigihanke piirmääraga või ületab seda.
 
-(4) Avaliku sektori hankija ja võrgustikusektori hankija, kui ta sõlmib hankelepingu seoses tema tegutsemisega võrgustikusektoris, kohaldab kaitse- ja julgeolekuvaldkonna hankelepingu sõlmimisel käesoleva seaduse 3. peatüki 1. jaos sätestatud korda, kui hankelepingu eeldatav maksumus on võrdne lihthanke piirmääraga või ületab seda, kuid on väiksem kui rahvusvaheline piirmäär.
+(4) Hankija kohaldab kaitse- ja julgeolekuvaldkonna hankelepingu sõlmimisel käesoleva seaduse 3. peatüki 1. jaos sätestatud korda, kui hankelepingu eeldatav maksumus on vähemalt võrdne lihthanke piirmääraga, kuid on väiksem kui rahvusvaheline piirmäär.
 
-(5) Avaliku sektori hankija ja võrgustikusektori hankija, kui ta sõlmib hankelepingu seoses tema tegutsemisega võrgustikusektoris, kohaldab kaitse- ja julgeolekuvaldkonna hankelepingu sõlmimisel käesoleva seaduse 6. peatükis sätestatud korda, kui hankelepingu eeldatav maksumus on võrdne kaitse- ja julgeolekuvaldkonna rahvusvahelise piirmääraga või ületab seda.
+(5) Hankija kohaldab kaitse- ja julgeolekuvaldkonna hankelepingu sõlmimisel käesoleva seaduse 6. peatükis sätestatud korda, kui hankelepingu eeldatav maksumus on vähemalt võrdne kaitse- ja julgeolekuvaldkonna rahvusvahelise piirmääraga.
 
-(6) Avaliku sektori hankija ja võrgustikusektori hankija, kui ta sõlmib hankelepingu seoses tema tegutsemisega võrgustikusektoris, kohaldab kaitse- ja julgeolekuvaldkonna lihtsustatud korras tellitavate teenuste hankelepingu sõlmimisel käesoleva seaduse §-s 171 sätestatud korda, kui hankelepingu eeldatav maksumus on võrdne kaitse- ja julgeolekuvaldkonnas lihtsustatud korras tellitavate teenuste riigihanke piirmääraga või ületab seda.
+(6) Hankija kohaldab kaitse- ja julgeolekuvaldkonna lihtsustatud korras tellitavate teenuste hankelepingu sõlmimisel käesoleva seaduse §-s 171 sätestatud korda, kui hankelepingu eeldatav maksumus on vähemalt võrdne kaitse- ja julgeolekuvaldkonnas lihtsustatud korras tellitavate teenuste riigihanke piirmääraga.
 
 (7) Avaliku sektori hankija võib kohaldada hankelepingu sõlmimisel käesoleva seaduse 2. peatükis sätestatud korra asemel 5. peatükis sätestatud korda, kui hankelepingu peamine eesmärk on seotud tema tegutsemisega võrgustikusektoris ja hankelepingu eeldatav maksumus on võrdne riigihanke piirmääraga või ületab seda.
 

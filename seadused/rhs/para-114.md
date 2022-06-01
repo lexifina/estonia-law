@@ -4,7 +4,9 @@
 
 (2) Hankija lükkab pakkumuse tagasi, kui see ei vasta riigihanke alusdokumentides esitatud tingimustele, kui pakkuja ei esita tähtajaks hankija nõutud selgitusi või pakkuja selgituste põhjal ei ole võimalik üheselt hinnata pakkumuse vastavust riigihanke alusdokumentides esitatud tingimustele. Hankija võib tunnistada pakkumuse vastavaks, kui selles ei esine sisulisi kõrvalekaldeid riigihanke alusdokumentides nimetatud tingimustest.
 
-(3) Kui hankija on viidanud hankelepingu eseme tehnilises kirjelduses käesoleva seaduse § 88 lõikes 2 nimetatud tingimusele, ei lükka ta asjade või teenuste hankelepingu sõlmimisel pakkumust tagasi mittevastavuse tõttu, kui pakkuja tõendab oma pakkumuses hankijale vastuvõetaval viisil mis tahes asjakohaste tõendite abil, et tema pakutud lahendused on tehnilises kirjelduses esitatud nõuetega kooskõlas.
+(2¹) Hankija lükkab pakkumuse tagasi, kui hankelepingu sõlmimine selle pakkumuse alusel rikuks rahvusvahelist sanktsiooni rahvusvahelise sanktsiooni seaduse tähenduses.
+
+(3) Kui hankija on viidanud hankelepingu eseme tehnilises kirjelduses käesoleva seaduse § 88 lõikes 2 nimetatud tingimusele, ei lükka ta pakkumust tagasi mittevastavuse tõttu, kui pakkuja tõendab oma pakkumuses hankijale vastuvõetaval viisil mis tahes asjakohaste tõendite abil, et tema pakutud lahendused on tehnilises kirjelduses esitatud nõuetega kooskõlas.
 
 (4) Kui hankija on koostanud hankelepingu eseme tehnilise kirjelduse käesoleva seaduse § 88 lõikes 1 sätestatud korras hankelepingu eseme kasutusomaduste või funktsionaalsete nõuete alusel, ei lükka ta pakkumust tagasi, kui pakutavad asjad, teenused või ehitustööd vastavad mõnele lõikes 2 sätestatud tingimusele, mis käsitleb hankelepingu eseme tehnilise kirjelduse aluseks olevaid kasutusomadusi või funktsionaalseid nõudeid ja pakkuja seda hankijale vastuvõetaval viisil asjakohaste tõenditega tõendab.
 

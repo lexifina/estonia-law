@@ -1,6 +1,6 @@
 # § 88. Tehnilise kirjelduse koostamine
 
-(1) Kui vastavas valdkonnas puudub tehniline norm, koostab hankija tehnilise kirjelduse kas hankelepingu eseme kasutusomaduste või funktsionaalsete nõuete kirjeldusena, mis võib sisaldada ka keskkonnakaitsenõudeid ja mis peab olema piisavalt täpne hankelepingu eseme kindlaksmääramiseks pakkuja poolt ja hankelepingu sõlmimiseks, või käesoleva paragrahvi lõikes 2 nimetatud viisil või neid kahte omavahel kombineerides.
+(1) Kui vastavas valdkonnas puudub tehniline norm, koostab hankija tehnilise kirjelduse kas hankelepingu eseme kasutusomaduste või funktsionaalsete nõuete kirjeldusena, mis võib sisaldada ka keskkonnahoidlikkuse kriteeriume ja mis peab olema piisavalt täpne hankelepingu eseme kindlaksmääramiseks pakkuja poolt ja hankelepingu sõlmimiseks, või käesoleva paragrahvi lõikes 2 nimetatud viisil või neid kahte omavahel kombineerides.
 
 (2) Tehnilise kirjelduse koostamisel võib hankija võtta aluseks alltoodud järjekorras:
 
@@ -18,7 +18,7 @@
 
 - 7) ehitustööde projekteerimise, arvestusmeetodite või teostamisega või toodete kasutamisega seotud Eesti algupärase standardi, Eesti tehnilise tunnustuse või Eesti tehnilise kirjelduse.
 
-(3) Iga viidet, mille hankija teeb tehnilises kirjelduses mõnele käesoleva paragrahvi lõikes 2 nimetatud alusele kui pakkumuse tehnilisele kirjeldusele vastavuse kriteeriumile, täiendatakse märkega „või sellega samaväärne”.
+(3) Iga viidet, mille hankija teeb tehnilises kirjelduses mõnele käesoleva paragrahvi lõikes 2 nimetatud alusele, täiendatakse märkega „või sellega samaväärne”.
 
 (4) Tehnilise kirjelduse koostamisel käesoleva paragrahvi lõikes 1 nimetatud alusel võib hankija viidata mõnele lõikes 2 nimetatud alusele kui lõikes 1 nimetatud kasutusomadustele või funktsionaalsetele nõuetele vastavuse tagamise vahendile.
 
@@ -28,4 +28,4 @@
 
 (7) Tehniline kirjeldus peab tagama kõigile ettevõtjatele võrdsed tingimused pakkumuse esitamiseks ega tohi tekitada objektiivselt põhjendamatuid takistusi riigihangete avamisel konkurentsile.
 
-(8) Kui see on tehniliselt võimalik ja asjakohane, tuleb tehnilise kirjelduse koostamisel võtta arvesse puuetega inimeste võimalikke kasutusvajadusi seoses hankelepingu esemega või koostada tehniline kirjeldus nii, et kõigil oleks võimalik hankelepingu eset kasutada.
+(8) Kui hankelepingu eseme kasutajateks on füüsilised isikud, tuleb tehnilise kirjelduse koostamisel võtta arvesse puuetega inimeste võimalikke kasutusvajadusi seoses hankelepingu esemega või koostada tehniline kirjeldus nii, et kõigil oleks võimalik hankelepingu eset kasutada, välja arvatud nõuetekohaselt põhjendatud juhtudel. Kui kohustuslikud ligipääsetavuse nõuded on sätestatud Euroopa Liidu õigusaktiga, lisab hankija tehnilisele kirjeldusele viite vastavale õigusaktile.

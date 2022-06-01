@@ -6,4 +6,6 @@
 
 (3) Hankija avab kõik pakkumused ja kontrollib nende vastavust hankelepingu eseme kirjeldusele ja nõuetele, mille ta on riigihanke alusdokumentides sätestanud, ning hindab kõiki vastavaks tunnistatud pakkumusi käesolevas peatükis sätestatud korras.
 
-(4) Hankijal on keelatud pidada hankemenetluse käigus läbirääkimisi pärast pakkumuse esitamise ettepaneku tegemist.
+(3¹) Hankija võib paluda pakkujal vajaduse korral lõplikku pakkumust selgitada, piiritleda ja täpsustada, tingimusel et sellega ei muudeta pakkumust ega riigihanke alusdokumente ja sellega ei kaasne konkurentsi moonutamise või pakkujate ebavõrdse kohtlemise ohtu.
+
+(4) Hankija võib eduka pakkujaga pidada läbirääkimisi hankelepingu tingimuste täpsustamiseks, tingimusel et sellega ei muudeta oluliselt riigihanke alusdokumente ega pakkumust ja sellega ei kaasne konkurentsi moonutamise või pakkujate ebavõrdse kohtlemise ohtu.

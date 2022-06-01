@@ -18,7 +18,7 @@
 
 - 2) pakkumuse jaoks sobivaid failivorminguid toetavad rakendused kasutavad failivorminguid, mida ei ole võimalik töödelda ühegi teise avatud või üldiselt kättesaadava rakendusega või mis on kasutatavad tööstusomandi kasutamise korra alusel ja avaliku sektori hankija ei saa neid teha allalaadimiseks või kaugkasutamiseks kättesaadavaks;
 
-- 3) riigihanke alusdokumentides nõutakse füüsilise või mõõtkavas mudeli või näidise esitamist, mida ei saa edastada elektrooniliste vahendite abil;
+- 3) riigihanke alusdokumentides nõutakse füüsilise või mõõtkavas mudeli, näidise või planšeti esitamist, mida ei saa edastada elektrooniliste vahendite abil;
 
 - 4) muude kui elektrooniliste vahendite kasutamine on vajalik kas nende sidevahendite turvalisuse rikkumise ohu tõttu või eriti tundliku iseloomuga teabe kaitsmiseks, mis nõuab niivõrd kõrgetasemelist kaitset, et seda ei ole võimalik tagada nende elektrooniliste vahendite ja seadmetega, mis on kas ettevõtjatele üldiselt kättesaadavad või mida hankija saab neile kättesaadavaks teha;
 
@@ -46,7 +46,7 @@
 
 - 10) kontsessiooniteade.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud teated peavad sisaldama vähemalt Euroopa Parlamendi ja nõukogu direktiivide 2014/23/EL, 2014/24/EL ja 2014/25/EL lisades vastava teate kohta sätestatud teavet.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud teated peavad sisaldama vähemalt Euroopa Parlamendi ja nõukogu direktiivide 2009/81/EÜ, 2014/23/EL, 2014/24/EL ja 2014/25/EL lisades vastava teate kohta sätestatud teavet.
 
 (5) Suuline teabevahetus on lubatud riigihanke ebaolulistes elementides, kui selle sisu on piisavas ulatuses dokumenteeritud. Riigihanke olulised elemendid, mille puhul suuline teabevahetus ei ole lubatud, on riigihanke alusdokumendid, pakkumus ja taotlus.
 

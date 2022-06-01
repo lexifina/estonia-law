@@ -4,7 +4,7 @@
 
 (2) Taotleja on käesoleva seaduse tähenduses riigihankes hankijale taotluse esitanud ettevõtja.
 
-(3) Hankija võib piirata pakkujate ja taotlejate ringi, lubades riigihankes osaleda ainult käesoleva seaduse § 3 punktis 2 nimetatud riikidest pärit ettevõtjatel või andes nendest riikidest pärit ettevõtjate esitatud pakkumustele eeliseid teistest riikidest pärit ettevõtjate esitatud pakkumuste ees.
+(3) Hankija võib piirata pakkujate ja taotlejate ringi, lubades riigihankes osaleda, sealhulgas isikuna, kelle vahenditele pakkuja või taotleja käesoleva seaduse § 103 lõike 1 alusel tugineb, ainult § 3 punktis 2 nimetatud riikidest pärit ettevõtjatel või andes nendest riikidest pärit ettevõtjate esitatud pakkumustele eeliseid teistest riikidest pärit ettevõtjate esitatud pakkumuste ees.
 
 (4) Ettevõtjad võivad esitada pakkumuse, esialgse pakkumuse või taotluse ühiselt (edaspidi vastavalt ühispakkujad ja ühistaotlejad), kui käesolevas seaduses ei ole sätestatud teisiti.
 

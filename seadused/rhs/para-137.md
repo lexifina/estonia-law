@@ -1,10 +1,10 @@
 # § 137. Kontsessioonilepingu sõlmimise menetluse algamine ja lõppemine
 
-(1) Kontsessioonilepingu sõlmimise menetlus, välja arvatud käesoleva paragrahvi lõikes 2 sätestatud juhul, algab kontsessiooniteate avaldamisega registris ja lõpeb käesoleva seaduse § 73 lõikes 3 sätestatud juhtudel.
+(1) Kontsessioonilepingu sõlmimise menetlus, välja arvatud käesoleva paragrahvi lõikes 2 sätestatud juhul, algab kontsessiooniteate avaldamisega registris ja lõpeb käesoleva seaduse § 73 lõikes 3 sätestatud juhtudel. Kontsessioonilepingu sõlmimise menetluse lõppemisel kohaldatakse käesoleva seaduse § 73 lõikes 4 sätestatut.
 
 (2) Hankijal on õigus korraldada kontsessioonilepingu sõlmimise menetlus käesoleva paragrahvi lõikes 1 nimetatud teadet esitamata, kui:
 
-- 1) kontsessioonilepingu saab sõlmida vaid ühe pakkujaga tehnilistel, ainuõiguste või intellektuaalomandi õiguste kaitsega seotud või käesoleva seaduse § 4 punktis 1 nimetamata ainuõiguste kaitsega seotud põhjustel ja konkurentsi puudumine ei tulene riigihankes esitatud tingimuste kunstlikust kitsendamisest, või unikaalse kunstiteose või kunstilise esituse loomisel või omandamisel;
+- 1) kontsessioonilepingu saab sõlmida vaid ühe ettevõtjaga tehnilistel või ainuõiguste või intellektuaalomandi õiguste kaitsega seotud või käesoleva seaduse § 4 punktis 1 nimetamata ainuõiguste kaitsega seotud põhjustel, kui puudub mõistlik alternatiiv ja konkurentsi puudumine ei tulene riigihankes esitatud tingimuste kunstlikust kitsendamisest, või unikaalse kunstiteose või kunstilise esituse loomise või omandamise korral;
 
 - 2) eelnevalt kontsessiooniteatega väljakuulutatud kontsessioonilepingu sõlmimise menetluse käigus ei esitatud ühtegi pakkumust ega taotlust või riigihanke alusdokumentides esitatud tingimustele vastavat pakkumust või taotlust ja riigihanke esialgseid tingimusi oluliselt ei muudeta.
 

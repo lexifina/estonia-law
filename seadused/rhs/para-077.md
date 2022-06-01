@@ -4,7 +4,7 @@
 
 (2) Kui riigihanke alusdokumente ei ole mõnel käesoleva seaduse § 45 lõikes 2 nimetatud põhjusel võimalik elektrooniliselt kättesaadavaks teha, märgib hankija seda hanketeates ja edastab riigihanke alusdokumendid kõikidele vastava avalduse esitanud ettevõtjatele ühe tööpäeva jooksul avalduse saamisest arvates, kuid hiljemalt kuus päeva enne pakkumuste esitamise tähtpäeva, kui neid on õigeaegselt taotletud. Käesoleva seaduse § 93 lõike 2 punktis 2 ning § 94 lõikes 5 nimetatud juhtudel edastab hankija riigihanke alusdokumendid hiljemalt neli päeva enne pakkumuste esitamise tähtpäeva.
 
-(3) Riigihanke alusdokumentides, välja arvatud hanketeates, esitatava teabe konfidentsiaalsena hoidmiseks võib hankija hanketeates kehtestada nõuded või meetmed ning piirata nõudeid või meetmeid mittetäitvate ettevõtjate ligipääsu sellisele konfidentsiaalsele teabele. Sellisel juhul ei pea hankija tegema riigihanke alusdokumente elektrooniliselt kättesaadavaks.
+(3) Riigihanke alusdokumentides, välja arvatud hanketeates, esitatava teabe konfidentsiaalsena hoidmiseks võib hankija hanketeates kehtestada nõuded või nõuda meetmete rakendamist, põhjendades teabe konfidentsiaalsena hoidmise vajadust, ning piirata nõudeid mittetäitvate või meetmeid mitterakendavate ettevõtjate ligipääsu sellisele konfidentsiaalsele teabele. Sel juhul ei pea hankija konfidentsiaalset teavet sisaldavat riigihanke alusdokumentide osa hankemenetluse algamisest arvates kättesaadavaks tegema.
 
 (4) Kui käesolevas seaduses ei ole sätestatud teisiti või kui asjakohane teave ei ole avaldatud hanketeates, sisaldavad riigihanke alusdokumendid vähemalt järgmist teavet:
 
@@ -14,7 +14,7 @@
 
 - 3) alternatiivsete lahenduste ja nende esitamise nõuded, sealhulgas teave selle kohta, kas hankija lubab või nõuab alternatiivsete lahenduste esitamist üksnes lisaks kõigile hanke alusdokumentides sätestatud tingimustele vastavale lahendusele või eraldi;
 
-- 4) kõik tulevase hankelepingu tingimused, mis võivad hõlmata majanduslikke, innovatsiooniga seotud, keskkonnaalaseid, sotsiaalseid või tööhõivealaseid kaalutlusi, välja arvatud käesoleva lõike punktis 5 nimetatud asjaolud;
+- 4) kõik tulevase hankelepingu tingimused, mis võivad hõlmata majanduslikke, innovatsiooniga seotud, keskkonnahoidlikkuse, sotsiaalseid või tööhõivealaseid kaalutlusi, välja arvatud käesoleva lõike punktis 5 nimetatud asjaolud;
 
 - 5) kõik need asjaolud, mille kohta hankija soovib võistlevaid pakkumusi;
 
@@ -48,11 +48,11 @@
 
 - 20) kõikide pakkumuste tagasilükkamise alused, kui hankija soovib neid kehtestada.
 
-(5) Riigihankes, mis võimaldab läbirääkimisi, jätab hankija riigihanke alusdokumentidesse lisamata need andmed, mis riigihanke olemusest tulenevalt ei ole hankemenetluse algamise ajal kindlaksmääratavad või mille üle riigihankes läbi räägitakse. Innovatsioonipartnerluses ja konkurentsipõhises läbirääkimistega hankemenetluses määrab hankija läbiräägitavatele tingimustele miinimumtaseme, mille üle hankemenetluse käigus läbi ei räägita.
+(5) Riigihanke menetluses, mis võimaldab läbirääkimisi, jätab hankija riigihanke alusdokumentidesse lisamata need andmed, mis riigihanke olemusest tulenevalt ei ole riigihanke menetluse algamise ajal kindlaksmääratavad või mille üle riigihankes läbi räägitakse. Innovatsioonipartnerluses ja konkurentsipõhises läbirääkimistega hankemenetluses määrab hankija läbiräägitavatele tingimustele miinimumnõuded, mille üle hankemenetluse käigus läbi ei räägita.
 
 (6) Kui hankelepingu esemeks on maanteesõiduk, peavad riigihanke alusdokumendid sisaldama tingimusi, mis arvestavad sõiduki kogu kasutusiga hõlmavate energia- ja keskkonnamõjudega.
 
-(6¹) Kui hankelepingu esemeks olevale mööblile, puhastustootele ja -teenusele, kontori IT-seadmele või koopia- ja joonestuspaberile on kehtestatud keskkonnahoidlikud kriteeriumid, peavad riigihanke alusdokumendid sisaldama tingimusi, mis arvestavad kogu kasutusiga hõlmavate energia- ja keskkonnamõjudega.
+(6¹) Kui hankelepingu esemeks olevale asjale või teenusele on kehtestatud keskkonnahoidlikkuse kriteeriumid, peavad riigihanke alusdokumendid sisaldama tingimusi, mis arvestavad kogu kasutusiga hõlmavate energia- ja keskkonnamõjudega.
 
 (7) [Kehtetu]
 

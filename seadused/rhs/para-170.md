@@ -1,10 +1,10 @@
 # § 170. Seaduse rakendusala erisused kaitse- ja julgeolekuvaldkonna riigihangetes
 
-(1) Hankija ei ole kohustatud käesolevas seaduses sätestatud korda rakendama, kui:
+(1) Hankija ei ole kohustatud käesolevat seadust rakendama, kui:
 
 - 1) leping sõlmitakse ühe või mitme Euroopa Liidu liikmesriigi ja ühe või mitme kolmanda riigi vahel sõlmitud rahvusvahelisest kokkuleppest tuleneva erimenetluse alusel;
 
-- 2) leping on seotud luure- või vastuluuretegevusega, sealhulgas julgeolekuasutuse või kaitseväe luuretegevusega;
+- 2) leping on seotud luure- või vastuluuretegevusega;
 
 - 3) käesoleva seaduse kohaldamine kohustaks hankijat andma teavet, mida ta peab riigi oluliste julgeolekuhuvide vastaseks;
 

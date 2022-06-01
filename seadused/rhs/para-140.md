@@ -1,6 +1,6 @@
 # § 140. Pakkumuste hindamise kriteeriumid
 
-(1) Hankija kehtestab kontsessioonilepingu sõlmimise riigihanke alusdokumentides tähtsuse järjekorras kontsessioonilepingu esemega seotud pakkumuste hindamise kriteeriumid, mis tagavad pakkumuste hindamisel tegeliku konkurentsi ja võimaldavad hankijal teha kindlaks kogu kontsessioonilepingu majandusliku kasu, ning märgib, millised andmed on pakkumuste hindamiseks kehtestatud kriteeriumide alusel nõutavad. Pakkumuste hindamise kriteeriumid võivad hõlmata ka keskkonnaalaseid, sotsiaalseid või innovatsiooniga seotud kriteeriume.
+(1) Hankija kehtestab kontsessioonilepingu sõlmimise riigihanke alusdokumentides tähtsuse järjekorras kontsessioonilepingu esemega seotud pakkumuste hindamise kriteeriumid, mis tagavad pakkumuste hindamisel tegeliku konkurentsi ja võimaldavad hankijal teha kindlaks kogu kontsessioonilepingu majandusliku kasu, ning märgib, millised andmed on pakkumuste hindamiseks kehtestatud kriteeriumide alusel nõutavad. Pakkumuste hindamise kriteeriumid võivad hõlmata ka keskkonnahoidlikkuse, sotsiaalseid või innovatsiooniga seotud kriteeriume.
 
 (2) Kui pakkumuses esitatakse innovaatiline lahendus, millel on silmapaistvad funktsionaalsed omadused, mida hoolas hankija ei saanud kontsessioonilepingu sõlmimise menetluse alustamise ajal ette näha, võib hankija lähtuvalt sellest innovaatilisest lahendusest muuta pakkumuste hindamise kriteeriumide tähtsuse järjekorda.
 

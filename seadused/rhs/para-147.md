@@ -2,7 +2,7 @@
 
 (1) Elektrienergiaga seotud valdkondades tegutsemine käesoleva seaduse tähenduses on:
 
-- 1) püsivõrgu käitamine eesmärgiga pakkuda avalikkusele elektrienergia tootmise, ülekande või jaotamisega seotud teenust või
+- 1) püsivõrgu pakkumine või käitamine eesmärgiga pakkuda avalikkusele elektrienergia tootmise, ülekande või jaotamisega seotud teenust või
 
 - 2) elektrienergia tarnimine sellistesse võrkudesse.
 

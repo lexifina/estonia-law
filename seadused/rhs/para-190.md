@@ -18,6 +18,8 @@
 
 - 8) vaidlustusele lisatud dokumentide loetelu, sealhulgas andmed riigilõivu tasumise kohta ja vajaduse korral volikiri esindusõiguse tõendamiseks.
 
+(1¹) Advokaadi puhul eeldatakse esindusõiguse olemasolu. Kui vaidlustusmenetluses esitatud dokumendile, sealhulgas vaidlustusele või vaidlustusele esitatud vastusele, on esindajana alla kirjutanud advokaat, ei pea vaidlustusmenetluses esitatud dokumendile volikirja lisama, kuid vaidlustuskomisjonil on õigus selle esitamist nõuda.
+
 (2) Kahju hüvitamise taotlus peab lisaks käesoleva paragrahvi lõikes 1 nimetatud teabele sisaldama ka hüvitise suurust ja selle määramise aluseks olevaid asjaolusid.
 
 (3) Vaidlustuse eseme määravad kindlaks vaidlustuse nõue vastavalt käesoleva paragrahvi lõikele 4 ja vaidlustuse alus. Vaidlustuskomisjon ei või teha otsust nõude ega aluse kohta, mida ei ole vaidlustuses esitatud, ega ületada nõude piire.
