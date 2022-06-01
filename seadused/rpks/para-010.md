@@ -14,8 +14,8 @@
 
 - 6) hüpofüsaarse kääbuskasvuga isikul – 45-aastaselt.
 
-(2) Kui samade laste suhtes on õigus taotleda soodustingimustel vanaduspensioni mitmel käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud isikul, lepivad need isikud kokku, kes õigust soodustingimustel vanaduspensionile kasutab. Kokkulepet väljendab kirjalik nõusolek soodustingimustel vanaduspensioni õiguse kasutamisest loobumise kohta teise pensionitaotleja kasuks.
+(2) Kui samade laste suhtes on õigus taotleda soodustingimustel vanaduspensioni mitmel käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud isikul, lepivad need isikud kokku selles, kes õigust soodustingimustel vanaduspensionile kasutab. Kokkulepet väljendab kirjalik nõusolek soodustingimustel vanaduspensioni saamise õiguse kasutamisest loobumise kohta. Ühe või mitme isiku loobumise korral jaotatakse need aastad, mille võrra on õigus soodustingimustel vanaduspensionile enne vanaduspensioniikka jõudmist, ülejäänud õigustatud isikute vahel võrdselt.
 
-(3) Kui üks käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud isikutest ei anna teisele isikule soodustingimustel vanaduspensioni õiguse kasutamiseks kirjalikku nõusolekut ja mõlemal isikul on õigus soodustingimustel vanaduspensionile, määratakse soodustingimustel vanaduspension mõlemale, lähtudes iga isiku enda vanaduspensionieast. Käesoleva paragrahvi lõike 1 punktides 1–3 sätestatud aastad, mille võrra on õigus enne vanaduspensioniikka jõudmist soodustingimustel vanaduspensionile, jaotatakse võrdselt mõlema isiku vahel.
+(3) Kui käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud isikud soodustingimustel vanaduspensioni saamise õiguse kasutamises kokku ei lepi ja mitmel nendest isikutest on õigus soodustingimustel vanaduspensionile samade laste eest, jaotatakse need aastad, mille võrra on õigus soodustingimustel vanaduspensionile enne vanaduspensioniikka jõudmist, õigustatud isikute vahel võrdselt.
 
 (4) Soodustingimustel vanaduspension määratakse eluajaks.

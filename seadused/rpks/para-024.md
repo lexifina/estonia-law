@@ -30,10 +30,10 @@
 
 (6¹) Käesoleva paragrahvi lõike 6 teises lauses sätestatud pensionilisale on õigus isikul, kellel puudus lapse kolmeaastaseks saamiseni õigus kogumispensionide seaduse §-s 10 sätestatud täiendavatele sissemaksetele proportsionaalselt nende kuude arvu järgi, millal ta ei olnud kohustatud isik ja mille eest ei ole täiendavaid sissemakseid sama lapse kohta tehtud.
 
-(7) Kui sama lapse suhtes on õigus taotleda pensionilisa mitmel käesoleva paragrahvi lõikes 1¹ nimetatud isikul, lepivad need isikud kokku, kes õigust pensionilisale kasutab. Kokkulepet väljendab kirjalik nõusolek pensionilisa saamise õiguse kasutamisest loobumise kohta teise isiku kasuks.
+(7) Kui sama lapse suhtes on õigus taotleda pensionilisa mitmel käesoleva paragrahvi lõikes 1¹ nimetatud isikul, lepivad need isikud kokku selles, kes õigust pensionilisale kasutab. Kokkulepet väljendab kirjalik nõusolek pensionilisa saamise õiguse kasutamisest loobumise kohta. Kui käesoleva paragrahvi lõikes 1¹ nimetatud isikud pensionilisa saamise õiguse kasutamises kokku ei lepi, jaotatakse pensionilisa õigustatud isikute vahel võrdselt. Ühe või mitme isiku loobumise korral jaotatakse pensionilisa ülejäänud õigustatud isikute vahel võrdselt.
 
-(8) Kui üks käesoleva paragrahvi lõikes 1¹ nimetatud isikutest ei anna teisele isikule pensionilisa taotlemiseks kirjalikku nõusolekut ja mõlemal isikul on õigus pensionilisale, jaotatakse pensionilisa võrdselt mõlema vanema vahel.
+(8) [Kehtetu]
 
-(9) Käesoleva paragrahvi lõikeid 7 ja 8 kohaldatakse ka juhul, kui mitmel isikul on õigus taotleda sama lapse kohta pensioniõigusliku staaži arvestamist käesoleva seaduse § 28 lõike 2 punkti 12 alusel või pensionilisa käesoleva paragrahvi lõike 1¹ punkti 1 alusel.
+(9) [Kehtetu]
 
 (10) Pensionilisa taotlemisel esitatavate dokumentide loetelu kehtestab valdkonna eest vastutav minister määrusega.

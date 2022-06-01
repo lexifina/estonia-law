@@ -24,15 +24,17 @@
 
 (4) Käesoleva paragrahvi lõikes 2 või 3 nimetatud isikule määratakse toitjakaotuspension, kui toitjal oli surma päevaks pensionistaaž, mis oleks olnud vajalik temale vanaduspensioni (§ 7) määramiseks, või järgmine vanusele vastav Eestis omandatud pensionistaaž:
 
-(4¹) Toitjakaotuspensioni määramiseks käesoleva paragrahvi lõikes 4 sätestatud pensionistaaži nõuet ei ole, kui toitja suri Eesti õigusaktide alusel tuvastatud tööõnnetuse või kutsehaiguse tagajärjel.
+(4¹) Toitjal, kellel oli vastavalt töövõimetoetuse seadusele tuvastatud osaline või puuduv töövõime, vähendatakse käesoleva paragrahvi lõikes 4 sätestatud pensionistaaži nõuet ühe aasta võrra iga kolme täisaasta kohta, millal tal oli tuvastatud osaline või puuduv töövõime.
 
-(4²) Käesoleva paragrahvi lõikes 2 või 3 nimetatud isikule, kelle toitja vanus surma päeval oli kuni 24 aastat, määratakse toitjakaotuspension, kui toitja oli elanud Eestis käesoleva seaduse § 4 lõike 1 punktis 1 või 2 nimetatud alusel vähemalt ühe aasta vahetult enne surma või kui toitjal oli vähemalt ühe aasta pikkune Eestis omandatud pensionistaaž.
+(4²) Toitjakaotuspensioni määramiseks käesoleva paragrahvi lõikes 4 sätestatud pensionistaaži nõuet ei ole, kui toitja suri Eesti õigusaktide alusel tuvastatud tööõnnetuse või kutsehaiguse tagajärjel.
+
+(4³) Käesoleva paragrahvi lõikes 2 või 3 nimetatud isikule, kelle toitja vanus surma päeval oli kuni 24 aastat, määratakse toitjakaotuspension, kui toitja oli elanud Eestis käesoleva seaduse § 4 lõike 1 punktis 1 või 2 nimetatud alusel vähemalt ühe aasta vahetult enne surma või kui toitjal oli vähemalt ühe aasta pikkune Eestis omandatud pensionistaaž.
 
 (5) Käesolevas paragrahvis sätestatud tingimustel määratakse toitjakaotuspension ka juhul, kui toitja on teadmata kadunud ja politsei on tema suhtes algatanud teadmata kadunud isiku asukoha tuvastamise menetluse ning politsei ei ole suutnud tema asukohta kindlaks teha 12 kuu jooksul.
 
 (6) Toitjakaotuspension määratakse ajaks, mil käesoleva paragrahvi lõikes 2 või 3 nimetatud isikud vastavad selle pensioni saamise tingimustele.
 
-(6¹) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud isikute õppimist tõendatakse andmetega, mille allikas on Eesti Vabariigi haridusseaduse § 36⁶ lõike 4 alusel asutatud Eesti Hariduse Infosüsteem, või isiku poolt esitatud õppimist tõendava dokumendiga. Andmete lahknevuse korral lähtutakse Eesti Hariduse Infosüsteemi andmetest.
+(6¹) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud isikute õppimist tõendatakse andmetega, mille allikas on Eesti hariduse infosüsteem, või isiku poolt esitatud õppimist tõendava dokumendiga. Eestis õppimise puhul lähtutakse andmete lahknevuse korral Eesti hariduse infosüsteemi andmetest. Kui Eesti hariduse infosüsteemis õppeaasta alguseks õppimise andmed puuduvad, makstakse käesoleva paragrahvi lõike 2 punktis 1 nimetatud 18–24-aastasele isikule toitjakaotuspensioni õppeaasta viimase kuu lõpust kuni uue õppeaasta alguseks oleva kuu lõpuni.
 
 (6²) Käesoleva paragrahvi lõike 5 alusel makstakse toitjakaotuspensioni kuni toitja asukoha kindlakstegemiseni või surnuks tunnistamiseni, kuid mitte kauem kui viis aastat.
 
