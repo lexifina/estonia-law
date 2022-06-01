@@ -4,7 +4,7 @@
 
 - 1) ettevõtja hankemenetlusest kõrvaldamise otsus;
 
-- 2) käesoleva seaduse § 97 lõike 2 alusel tehtud hankemenetlusest kõrvaldamata jätmise otsus;
+- 2) käesoleva seaduse § 97 lõike 2 alusel tehtud riigihanke menetlusest kõrvaldamata jätmise otsus;
 
 - 3) kvalifitseerimise otsus;
 
@@ -22,9 +22,11 @@
 
 - 10) pakkumuse edukaks tunnistamise otsus;
 
-- 11) käesoleva seaduse § 30 lõikes 11 ja § 125 lõikes 9 nimetatud hankelepingu sõlmimise otsus;
+- 11) käesoleva seaduse § 30 lõikes 11 ja § 72 lõikes 6¹ nimetatud hankelepingu sõlmimise otsus;
 
-- 12) käesoleva seaduse § 73 lõike 3 punkti 6 alusel riigihanke kehtetuks tunnistamise otsus.
+- 12) käesoleva seaduse § 73 lõike 3 punkti 6 alusel riigihanke kehtetuks tunnistamise otsus;
+
+- 13) käesoleva seaduse § 111 lõikes 7 nimetatud otsus.
 
 (2) Riigihankes osalev ettevõtja on käesoleva paragrahvi tähenduses pakkuja, taotleja või ettevõtja, kes osales väljakuulutamiseta läbirääkimistega hankemenetluses, milles pakkumuse esitamine ei olnud nõutav.
 
@@ -34,9 +36,13 @@
 
 - 1) ettevõtjale tema kõrvaldamise või kvalifitseerimata jätmise põhjused;
 
+- 1¹) ettevõtjale tema pakkumuse läbi vaatamata jätmise põhjused;
+
 - 2) pakkujale tema pakkumuse tagasilükkamise põhjused;
 
 - 3) vastavaks tunnistatud pakkumuse esitanud pakkujale edukaks tunnistatud pakkumuse esitanud pakkuja (edaspidi edukas pakkuja) või pakkujate nimed ja need edukat pakkumust iseloomustavad andmed, mis andsid edukale pakkumusele eelise tema pakkumusega võrreldes.
+
+(4¹) Kui käesoleva paragrahvi lõikes 1 nimetatud otsusele järgneb hankelepingu või raamlepingu sõlmimine, lisab hankija otsuse kohta esitatavale teatele märke perioodi pikkuse kohta, mille jooksul hankija ei või hankelepingut sõlmida (edaspidi ooteaeg).
 
 (5) Hankija jätab käesoleva paragrahvi lõikes 1 nimetatud teates esitamata teabe, mille avaldamine takistaks õigusaktide täitmist, oleks vastuolus avaliku huviga, rikuks ettevõtjate ärisaladust või kahjustaks konkurentsi.
 

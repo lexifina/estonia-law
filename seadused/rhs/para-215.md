@@ -1,6 +1,6 @@
 # § 215. Hankelepingu või raamlepingu sõlmimine nõutud menetlust korraldamata
 
-(1) Hankelepingu või raamlepingu sõlmimise eest, kui sõlmimisele ei ole eelnenud käesolevas seaduses nõutud menetlust, –
+(1) Hankelepingu või raamlepingu sõlmimise eest, kui sõlmimisele ei ole eelnenud käesolevas seaduses nõutud riigihanke menetlust, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

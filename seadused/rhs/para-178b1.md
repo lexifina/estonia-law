@@ -1,0 +1,5 @@
+# § 178¹. Teise ettevõtja vahenditele tuginemine
+
+(1) Hankija kontrollib, kas ettevõtjatel, kelle vahenditele vastavalt käesoleva seaduse §-le 103 tuginetakse, esinevad § 95 lõike 1 punktis 1, 4 või 5, lõike 4 punktis 3 või 4 või § 177 lõikes 2 sätestatud kõrvaldamise alused ja kas nad vastavad esitatud kvalifitseerimise tingimustele, mille osas pakkuja või taotleja on nende näitajatele tuginenud.
+
+(2) Hankija nõuab pakkujalt või taotlejalt selle ettevõtja asendamist, kelle vahenditele vastavalt käesoleva seaduse §-le 103 tuginetakse ja kellel esineb § 95 lõike 1 punktis 1, 4 või 5 sätestatud kõrvaldamise alus või kes ei vasta asjakohasele kvalifitseerimise tingimusele, andes selleks vähemalt viie tööpäeva pikkuse tähtaja. Hankija võib sama tähtaja jooksul nõuda pakkujalt või taotlejalt selle ettevõtja asendamist, kellel esineb käesoleva seaduse § 95 lõike 4 punktis 3 või 4 või § 177 lõikes 2 sätestatud kõrvaldamise alus. Kui pakkuja või taotleja hankija nõudel ettevõtjat ei asenda, jätab hankija pakkuja või taotleja kvalifitseerimata, kui pakkuja või taotleja ei täida esitatud kvalifitseerimise tingimusi iseseisvalt.

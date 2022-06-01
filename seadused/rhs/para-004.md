@@ -18,6 +18,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 8) huvide konflikt on olukord, kus hankija või tema nimel tegutseva isiku töötajal, ametnikul, juhatuse liikmel või muul pädeval esindajal, kes on kaasatud riigihanke ettevalmistamisse või korraldamisse või kes võib muul moel mõjutada selle riigihanke tulemust, on otseselt või kaudselt finantsalaseid, majanduslikke või muid isiklikke huvisid, mida võib käsitada tema erapooletust ja sõltumatust kahjustavatena;
 
+- 8¹) ideekonkurss on auhindadega või auhindadeta võistlus, mille tulemusel võib hankija peamiselt maa- ja linnaplaneeringute, arhitektuuri ja inseneritöö või andmetöötluse valdkonnas omandada žürii välja valitud kavandi või projekti;
+
 - 9) innovatsioon on uue või märkimisväärselt täiustatud asja, teenuse või protsessi, sealhulgas tootmis- või ehitusprotsessi, uue turustusviisi või uue organisatsioonilise meetodi kasutuselevõtt äritavades, töökorralduses või välissuhetes;
 
 - 10) keskne hankija on keskseid riigihankeid korraldav hankija, kes võib pakkuda ka riigihanke tugiteenuseid;
@@ -30,11 +32,15 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 14) kontsessioonilepingu sõlmimise menetlus on riigihanke menetlus, millega sõlmitakse kontsessioonileping;
 
+- 14¹) osamaksumus on pakkumuse maksumuse eraldi hinnatav osa;
+
 - 15) raamleping on ühe või mitme ettevõtja ja ühe või mitme hankija vahel sõlmitud leping, millega kehtestatakse lepingu kehtivusaja vältel selle alusel sõlmitavaid hankelepinguid reguleerivad tingimused;
 
 - 16) riigihange on asja ostmine, teenuse tellimine, ideekavandi saamine, ehitustöö tellimine või kontsessioonilepingu sõlmimine hankija poolt;
 
 - 17) riigihanke alusdokumendid on hanketeade, kontsessiooniteade, ideekonkursi kutse, pakkumuse esitamise ettepanek ja kõik hankija koostatud või viidatud muud dokumendid, milles on määratud ühe konkreetse riigihanke üksikasjad, sealhulgas pakkujale ja taotlejale esitatud tingimused ja dokumentide esitamise nõuded, tehniline kirjeldus, hankelepingu tingimused ning pakkumuste hindamise kriteeriumid;
+
+- 17¹) riigihanke menetlus on igasugune käesoleva seaduse alusel läbi viidav menetlus, mille eesmärk on hanke- või raamlepingu sõlmimine või ideekavandi saamine;
 
 - 18) võrgustikusektor on käesoleva seaduse §-des 146–152 nimetatud valdkond;
 

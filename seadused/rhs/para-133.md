@@ -1,6 +1,6 @@
 # § 133. Seaduse rakendusala erisused kontsessioonilepingu sõlmimisel võrgustikusektori hankija poolt
 
-(1) Käesolevas seaduses sätestatud korda ei ole võrgustikusektori hankija kohustatud rakendama kontsessioonilepingu sõlmimisel:
+(1) Käesolevat seadust ei ole võrgustikusektori hankija kohustatud rakendama kontsessioonilepingu sõlmimisel:
 
 - 1) võrgustikusektoris tegutsemiseks kolmanda riigi territooriumil, kui selleks ei kasutata Euroopa Liidu liikmesriigi territooriumil asuvat võrgustikku ega geograafilist ala;
 
@@ -10,7 +10,7 @@
 
 - 4) võrgustikusektoris tegutsemiseks, kui see tegevus on käesoleva seaduse §-s 154 sätestatud tingimustel otseselt konkurentsile avatud.
 
-(2) Juriidiline isik, mille on asutanud, ja seltsing, mille on loonud üksnes võrgustikusektori hankijad eesmärgiga tegutseda võrgustikusektoris, ei ole kohustatud järgima käesolevas peatükis sätestatud korda lepingu sõlmimisel:
+(2) Juriidiline isik, mille on asutanud, ja seltsing, mille on loonud üksnes võrgustikusektori hankijad eesmärgiga tegutseda võrgustikusektoris, ei ole kohustatud järgima käesolevat seadust lepingu sõlmimisel:
 
 - 1) selle asutanud või selles osaleva võrgustikusektori hankijaga, kui juriidiline isik on asutatud või seltsing on loodud eesmärgiga tegutseda võrgustikusektoris vähemalt kolme aasta jooksul ja selle põhikirja või asutamisotsuse või seltsingulepingu kohaselt kohustuvad selle asutanud või loonud võrgustikusektori hankijad selles osalema vähemalt sama perioodi jooksul;
 

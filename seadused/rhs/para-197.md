@@ -18,7 +18,7 @@
 
 - 8) vaidlustuskomisjoni otsusega jätta vaidlustus osaliselt või täielikult läbi vaatamata, kui ilmnevad käesoleva seaduse § 192 lõikes 3 sätestatud alused.
 
-(2) Käesoleva seaduse § 185 lõike 4 punkti 1 alusel esitatud vaidlustuse rahuldamisel keelab vaidlustuskomisjon oma otsusega hankelepingu sõlmimise.
+(2) Käesoleva seaduse § 185 lõike 4 punkti 1 alusel või §-s 11, 12, 132–134, 153 või 170 erandi kasutamise õiguspärasuse kohta esitatud vaidlustuse rahuldamise korral keelab vaidlustuskomisjon oma otsusega hankelepingu sõlmimise.
 
 (3) Käesoleva seaduse § 185 lõike 4 punktide 2–6 alusel esitatud vaidlustuse rahuldamisel võib vaidlustuskomisjon oma otsusega:
 
@@ -26,7 +26,7 @@
 
 - 2) jätta hankelepingu jõusse, lühendades hankelepingu tähtaega, kui on tuvastatud tühisuse asjaolude olemasolu käesoleva seaduse § 31 või 121 alusel. Otsuse tegemisel võetakse arvesse olulist avalikku huvi, mida võidakse kahjustada hankelepingu tühisuse korral.
 
-(4) Käesoleva seaduse tähenduses ei ole olulise avaliku huviga seotud põhjusteks vastava hankelepinguga otseselt seotud majanduslikud huvid. Hankelepinguga otseselt seotud majanduslike huvide hulka kuuluvad muu hulgas hankelepingu täitmise edasilükkumisest, uue riigihanke alustamisest ja hankelepingut täitva pakkuja vahetamisest tulenevad kulud ning hankelepingu tühisusest tulenevate õiguslike kohustuste kulud. Majanduslikke huve võib pidada olulise avaliku huviga seotud põhjuseks üksnes siis, kui erandlikel juhtudel kaasneksid hankelepingu tühisuse tuvastamisega ebaproportsionaalsed tagajärjed.
+(4) Käesoleva paragrahvi tähenduses ei ole olulise avaliku huviga seotud põhjusteks vastava hankelepinguga otseselt seotud majanduslikud huvid. Hankelepinguga otseselt seotud majanduslike huvide hulka kuuluvad muu hulgas hankelepingu täitmise edasilükkumisest, uue riigihanke alustamisest ja hankelepingut täitva pakkuja vahetamisest tulenevad kulud ning hankelepingu tühisusest tulenevate õiguslike kohustuste kulud. Majanduslikke huve võib pidada olulise avaliku huviga seotud põhjuseks üksnes siis, kui erandlikel juhtudel kaasneksid hankelepingu tühisuse tuvastamisega ebaproportsionaalsed tagajärjed.
 
 (5) Vaidlustusmenetluse lõppemine vastavalt käesoleva paragrahvi lõike 1 punktile 1, 2 või 3 vormistatakse vaidlustuskomisjoni otsusega. Kui sõlmitakse kokkulepe, loobutakse vaidlustusest või tunnistatakse vaidlustus põhjendatuks istungil, vormistatakse vaidlustusmenetluse lõppemine kirjaliku protokolliga.
 

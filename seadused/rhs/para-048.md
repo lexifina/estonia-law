@@ -12,7 +12,7 @@
 
 - 3) hankija ei ole objektiivselt võimeline kindlaks määrama oma vajadusi rahuldavaid tehnilisi lahendusi vastavalt käesoleva seaduse §-des 87 ja 88 sätestatule;
 
-- 4) hankelepingu esemeks olevate asjade, teenuste või ehitustööde olemus, nendega seotud õiguslikud või rahalised asjaolud või riskid ei võimalda kindlaks määrata hankelepingu tingimusi piisava täpsusega, et sõlmida hankeleping avatud või piiratud hankemenetluse tulemusena;
+- 4) hankelepingu esemeks olevate asjade, teenuste või ehitustööde olemus, keerukus või nendega seotud õiguslikud või rahalised asjaolud või riskid ei võimalda kindlaks määrata hankelepingu tingimusi piisava täpsusega, et sõlmida hankeleping avatud või piiratud hankemenetluse tulemusena;
 
 - 5) hankelepingu ese hõlmab projekteerimisteenuse tellimist või innovaatiliste lahenduste väljatöötamist või
 

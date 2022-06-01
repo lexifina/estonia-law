@@ -12,9 +12,9 @@ Lisaks käesoleva seaduse §-s 49 sätestatud alustele on hankijal õigus korral
 
 - 5) hankelepingu ese on õhutransporditeenused;
 
-- 6) hankelepingu ese on arhivaal, teavik, teavikute kasutuslitsents või muuseumikogusse arvatav kultuuriväärtusega asi ja hankijaks on muuseum, arhiiv või raamatukogu;
+- 6) hankelepingu ese on arhivaal, teavik, teavikute kasutuslitsents või muuseumikogusse arvatav kultuuriväärtusega asi;
 
-- 7) hankelepingu ese on teadus- ja arendustegevuseks otseselt kasutatav asi ja hankijaks on teadus- ja arendustegevuse korralduse seaduse alusel atesteeritud teadus- ja arendusasutus;
+- 7) hankelepingu ese on teadus- ja arendustegevuseks otseselt kasutatav asi ning hankija on teadus- ja arendusasutus teadus- ja arendustegevuse korralduse seaduse tähenduses;
 
 - 8) asju ostetakse seoses lavastuse või kontsertkava ettevalmistamise ja läbiviimisega ning hankijaks on etendusasutus;
 

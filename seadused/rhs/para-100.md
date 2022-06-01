@@ -1,12 +1,12 @@
 # § 100. Majanduslik ja finantsseisund
 
-(1) Pakkuja või taotleja majandusliku ja finantsseisundi kvalifitseerimise tingimustele vastavuse kontrollimiseks võib hankija nõuda järgmiste dokumentide esitamist:
+(1) Pakkuja või taotleja majandusliku ja finantsseisundi kvalifitseerimise tingimustele vastavuse kontrollimiseks võib hankija üldjuhul nõuda järgmiste dokumentide esitamist:
 
 - 1) asjakohane pangaõiend või muu asjakohane ja hankija poolt vastuvõetavaks tunnistatud dokument, mis näitab, et hankelepingu täitmise tagamiseks vajalikud rahalised vahendid on vajaduse korral pakkuja või taotleja käsutada;
 
 - 2) kutsealase vastutuskindlustuse tõend või muu asjakohane ja hankija poolt vastuvõetavaks tunnistatud dokument, mis näitab, et pakkujal või taotlejal on hankelepingu võimaliku rikkumisega tekkida võiva kahju hüvitamiseks vajalikud vahendid olemas või tal on võimalus neid saada;
 
-- 3) kuni viimase kolme riigihanke algamise ajaks lõppenud majandusaasta kinnitatud aruanded või nende väljavõtted, mis näitavad nõutud varade ja kohustuste vahelise suhtarvu taset;
+- 3) kuni viimase kolme riigihanke algamise ajaks lõppenud majandusaasta kinnitatud aruanded või nende väljavõtted, mis näitavad näiteks nõutud finantssuhtarvu taset;
 
 - 4) andmed pakkuja või taotleja kogu majandustegevuse netokäibe kohta või netokäibe kohta hankelepinguga seotud valdkonnas või selle esemele vastavas osas kuni viimase kolme riigihanke algamise ajaks lõppenud majandusaasta jooksul, sõltuvalt pakkuja või taotleja asutamise või äritegevuse alguse kuupäevast ja nõutud minimaalse aastakäibe, sealhulgas hankelepingu valdkonnas nõutud minimaalse aastakäibe andmete olemasolust.
 

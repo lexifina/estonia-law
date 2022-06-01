@@ -8,13 +8,13 @@
 
 - 3) rikkumisele viitavad andmed ei ole põhjendatud kahtluse tekkimiseks küllaldased või rikkumist ei esine;
 
-- 4) riigihange on lõppenud.
+- 4) riigihanke menetlus on lõppenud.
 
-(2) Järelevalvemenetluse võib jätta alustamata, kui:
+(2) Järelevalvemenetluse võib jätta alustamata või alustatud järelevalvemenetluse lõpetada, kui:
 
 - 1) järelevalveteate esitaja ei ole kasutanud õigust esitada rikkumise peale vaidlustust vaidlustuskomisjonile;
 
-- 2) rikkumise asjaolusid ja muid tegureid arvesse võttes puudub järelevalvemenetluse läbiviimiseks oluline avalik huvi.
+- 2) rikkumise asjaolusid ja muid tegureid arvesse võttes puudub järelevalvemenetluse läbiviimiseks oluline avalik huvi või ettekirjutuse tegemiseks põhjendatud vajadus.
 
 (3) Kui järelevalvemenetluse alustamiseks oli esitatud järelevalveteade, teavitab Rahandusministeerium teate esitajat menetluse alustamata jätmisest või lõpetamisest.
 

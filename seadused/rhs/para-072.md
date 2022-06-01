@@ -12,4 +12,8 @@
 
 (6) Hankija peab hankelepingu sõlmimiseks ettevõtja või ettevõtjatega hankelepingu tingimuste üle läbirääkimisi.
 
-(7) Hankija ei sõlmi hankelepingut ettevõtjaga, kellel või kelle haldus-, juhtimis- või järelevalveorgani liikmel või muul seaduslikul või asjaomase riigihankega seotud lepingulisel esindajal on hankijale teadaolevalt käesoleva seaduse § 95 lõikes 1 sätestatud kõrvaldamise alus.
+(6¹) Kui hankemenetluses osaleb mitu pakkujat, teeb hankija pakkumuse edukaks tunnistamise otsuse. Kui hankija räägib hankemenetluses, kus pakkumusi ei esitata, läbi mitme ettevõtjaga, teeb hankija hankelepingu sõlmimise otsuse.
+
+(7) Hankija ei sõlmi hankelepingut ettevõtjaga, kellel või kelle haldus-, juhtimis- või järelevalveorgani liikmel või muul seaduslikul või asjaomase riigihankega seotud lepingulisel esindajal on hankijale teadaolevalt käesoleva seaduse § 95 lõikes 1 sätestatud kõrvaldamise alus, välja arvatud käesoleva seaduse § 95 lõikes 3 sätestatud juhul.
+
+(8) Hankija võib nõuda ettevõtjalt tema kõrvaldamise aluste ja kvalifikatsiooni kontrollimiseks hankepassi esitamist käesolevas seaduses sätestatud korras.

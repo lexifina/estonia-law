@@ -14,7 +14,7 @@
 
 - 4) vaidlustatud riigihanke või otsuse kohta on tehtud käesoleva seaduse §-s 208 nimetatud ettekirjutus;
 
-- 5) hankija on tunnistanud vaidlustatud riigihanke või otsuse kehtetuks või õigusrikkumine on kõrvaldatud;
+- 5) hankija on tunnistanud vaidlustatud riigihanke menetluse või otsuse kehtetuks või vaidlustaja väidetud õigusrikkumine on kõrvaldatud;
 
 - 6) vaidlustaja ei tõenda riigihanke alusdokumentide vaidlustamisel vaidlustuskomisjonile vastuvõetaval viisil, et tal on reaalne võimalus riigihankes osaleda;
 

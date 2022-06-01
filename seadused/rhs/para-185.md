@@ -6,9 +6,9 @@
 
 - 1) riigihanke alusdokumendid;
 
-- 2) taotleja või pakkuja hankemenetlusest kõrvaldamine;
+- 2) taotleja või pakkuja riigihanke menetlusest kõrvaldamine;
 
-- 3) taotleja või pakkuja hankemenetlusest kõrvaldamata jätmine käesoleva seaduse § 97 lõike 2 alusel;
+- 3) taotleja või pakkuja riigihanke menetlusest kõrvaldamata jätmine käesoleva seaduse § 97 lõike 2 alusel;
 
 - 4) ettevõtja kvalifitseerimine või kvalifitseerimata jätmine;
 
@@ -20,7 +20,7 @@
 
 - 8) muu käesoleva seaduse alusel tehtud hankija otsus, mis võib rikkuda vaidlustaja õigusi või kahjustada tema huvisid.
 
-(3) Kui hankija on muutnud riigihanke alusdokumente ja pikendanud pakkumuste, taotluste või ideekavandite esitamise tähtaega, võib pikendatud tähtaja jooksul vaidlustada üksnes neid riigihanke alusdokumentide muudatusi, mis on vastuolus sama riigihanke suhtes tehtud jõustunud vaidlustuskomisjoni otsuse või kohtuotsusega, või nendest sõltumatult tehtud muudatusi.
+(3) [Kehtetu]
 
 (4) Vaidlustaja võib:
 

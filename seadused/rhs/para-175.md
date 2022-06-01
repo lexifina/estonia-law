@@ -1,8 +1,8 @@
 # § 175. Riigihanke alusdokumendid
 
-(1) Hankija võib riigihanke alusdokumentides kehtestada pakkujale või taotlejale nõudeid, sealhulgas pakkuja või taotleja riigisaladuse töötlemise loa või tema töötaja riigisaladusele juurdepääsu loa või salastatud välisteabe juurdepääsu sertifikaadi olemasolu kohta, mille eesmärk on kaitsta riigisaladust või salastatud välisteavet, mida pakkujale või taotlejale hankemenetluse jooksul edastatakse. Hankija võib nõuda pakkujalt või taotlejalt ka selle tagamist, et tema allhankijad selliseid nõudeid järgivad.
+(1) Hankija võib riigihanke alusdokumentides kehtestada pakkujale või taotlejale nõudeid, sealhulgas pakkuja või taotleja riigisaladuse töötlemise loa või tema töötaja riigisaladusele juurdepääsu loa või salastatud välisteabe juurdepääsu sertifikaadi olemasolu kohta, mille eesmärk on kaitsta riigisaladust, salastatud välisteavet või muud juurdepääsupiiranguga teavet, mida pakkujale või taotlejale hankemenetluse jooksul edastatakse. Hankija võib nõuda pakkujalt või taotlejalt ka selle tagamist, et tema allhankijad selliseid nõudeid järgivad.
 
-(2) Hankija võib riigihanke alusdokumentides nõuda pakkujalt tarnekindluse nõuetele vastavuse kontrollimiseks pakkumuses järgmistest andmetest ja dokumentidest ühe või mitme esitamist:
+(2) Hankija võib riigihanke alusdokumentides nõuda pakkujalt tarnekindluse nõuetele vastavuse kontrollimiseks pakkumuses muu hulgas järgmistest andmetest ja dokumentidest ühe või mitme esitamist:
 
 - 1) tõendid või dokumendid, mis näitavad hankijale vastuvõetaval viisil, et pakkuja või taotleja on suuteline täitma hankelepinguga seotud asjade ekspordi-, veo- ja transiidikohustusi, sealhulgas asjaomaselt Euroopa Liidu liikmesriigilt või liikmesriikidelt saadud lisadokumendid;
 
@@ -23,3 +23,13 @@
 (3) Käesoleva paragrahvi lõikes 2 nimetatud tarnekindluse nõueteks on nõuded, mille eesmärk on tagada piisavas koguses kaitse- ja julgeolekuotstarbeliste asjade ja teenuste usaldusväärne ja õigeaegne kohaletoimetamine või hoolduse, paranduse ja varuosade ning muu toetuse pidev kättesaadavus kõikides tingimustes.
 
 (4) Pakkujalt või taotlejalt ei tohi nõuda Euroopa Liidu liikmesriigi kinnitust, mis piiraks kõnealuse riigi vabadust kohaldada kooskõlas asjakohaste rahvusvaheliste ja Euroopa Liidu õigusaktidega riigisisese ekspordi-, veo- või transiidilitsentsi kriteeriume asjaoludel, mis kehtivad litsentsi või loa andmise ajal.
+
+(5) Riigisaladuse, salastatud välisteabe või muu juurdepääsupiiranguga teabega seotud riigihanke korral võib hankija riigihanke alusdokumentides nõuda, et pakkuja esitaks pakkumuses teabeturbe nõuetele vastavuse kontrollimiseks järgmised andmed ja dokumendid:
+
+- 1) pakkuja ja pakkumuse esitamise ajaks kindlaksmääratud alltöövõtjate kinnitus, et nad tagavad kogu nende käsutuses oleva või hankelepingu kehtivuse jooksul ja pärast hankelepingu lõppemist neile teatavaks saava salastatud teabe kaitse vastavalt kehtivatele õigusaktidele;
+
+- 2) pakkuja kinnitus selle kohta, et pakkumuse esitamise ajaks kindlaksmääramata alltöövõtjad tagavad kogu nende käsutuses oleva või hankelepingu kehtivuse jooksul ja pärast hankelepingu lõppemist neile teatavaks saanud salastatud teabe kaitse vastavalt kehtivatele õigusaktidele;
+
+- 3) teave pakkumuse esitamise ajaks kindlaksmääratud alltöövõtjate kohta, mille põhjal on hankijal võimalik veenduda, et alltöövõtja on suuteline tagama allhanketöö tegemise käigus talle teatavaks tehtava või alltöövõtja poolt hankelepingu täitmise käigus koostatava salastatud teabe kaitse;
+
+- 4) pakkuja kinnitus selle kohta, et ta esitab pakkumuse esitamise ajaks kindlaksmääramata, kuid hankelepingu täitmise käigus kaasatava alltöövõtja kohta enne hankelepingu sõlmimist teabe, mille põhjal on hankijal võimalik veenduda, et alltöövõtja on suuteline tagama allhanketöö tegemise käigus talle teatavaks tehtava või alltöövõtja poolt hankelepingu täitmise käigus koostatava salastatud teabe kaitse.

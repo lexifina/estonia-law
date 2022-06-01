@@ -1,8 +1,8 @@
 # § 11. Erandid
 
-(1) Käesolevas seaduses sätestatud korda ei ole hankija kohustatud rakendama, kui:
+(1) Käesolevat seadust ei ole hankija kohustatud rakendama, kui:
 
-- 1) hankelepingu sõlmimise või ideekonkursi korraldamise peamine eesmärk on pakkuda või käitada avalikkusele kättesaadavaid elektroonilise side võrke või pakkuda avalikkusele elektroonilise side teenust;
+- 1) avaliku sektori hankija hankelepingu sõlmimise või ideekonkursi korraldamise peamine eesmärk on pakkuda avalikkusele kättesaadavaid elektroonilise side võrke või neid käitada või pakkuda avalikkusele elektroonilise side teenust;
 
 - 2) hankeleping sõlmitakse või ideekonkurss korraldatakse Eesti ja ühe või mitme kolmanda riigi vahelises välislepingus sätestatud reeglite kohaselt ja hankelepingu eset kasutavad lepingupooled ühiselt või oma ühise projekti tarbeks;
 
@@ -44,6 +44,6 @@
 
 - 21) ta sõlmib keskse hankijaga kokkuleppe riigihanke korraldamise teenuse või riigihanke tugiteenuse osutamise kohta või käesoleva seaduse § 43 lõikes 1 nimetatud kokkuleppe.
 
-(2) Hankelepingu sõlmimisel või ideekonkursi korraldamisel kaitse- ja julgeolekuvaldkonnas ei ole hankija kohustatud käesolevas seaduses sätestatud korda rakendama üksnes käesoleva paragrahvi lõike 1 punktides 3, 4, 7, 10, 14 ja 19 ning käesoleva seaduse § 170 lõikes 1 nimetatud juhtudel.
+(2) Hankelepingu sõlmimisel või ideekonkursi korraldamisel kaitse- ja julgeolekuvaldkonnas ei ole hankija kohustatud käesolevat seadust rakendama üksnes käesoleva paragrahvi lõike 1 punktides 3, 4, 7, 10, 14 ja 19 ning käesoleva seaduse § 170 lõikes 1 nimetatud juhtudel.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud välislepingu sõlmimisest teavitab selle sõlminud hankija viivitamata kirjalikult Rahandusministeeriumi kaudu Euroopa Komisjoni.

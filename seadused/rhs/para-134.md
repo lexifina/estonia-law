@@ -1,6 +1,6 @@
 # § 134. Seaduse rakendusala erisused kontsessioonilepingu sõlmimisel kaitse- ja julgeolekuvaldkonnas
 
-Käesolevas seaduses sätestatud korda ei ole hankija kohustatud rakendama kaitse- ja julgeolekuvaldkonnas kontsessioonilepingu sõlmimisel:
+Käesolevat seadust ei ole hankija kohustatud rakendama kaitse- ja julgeolekuvaldkonnas kontsessioonilepingu sõlmimisel:
 
 - 1) ühe või mitme Euroopa Liidu liikmesriigi ja ühe või mitme kolmanda riigi vahel sõlmitud rahvusvahelisest kokkuleppest tuleneva erimenetluse alusel;
 

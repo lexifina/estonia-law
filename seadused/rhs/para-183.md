@@ -1,3 +1,5 @@
 # § 183. Andmete edastamine Euroopa Liidu Väljaannete Talitusele
 
-Register edastab Euroopa Liidu Väljaannete Talitusele riigihangete teadetes sisalduvad andmed vastavalt komisjoni rakendusmäärusele (EL) nr 842/2011, millega kehtestatakse riigihankega seotud teadete avaldamise tüüpvormid ja tunnistatakse kehtetuks määrus (EÜ) nr 1564/2005 (ELT L 22, 27.08.2011, lk 1–187), kui riigihanke eeldatav maksumus on võrdne rahvusvahelise piirmääraga või ületab seda või muul juhul, kui hankija seda soovib.
+(1) Registri vastutav töötleja edastab väljaannete talitusele riigihangete teadetes sisalduvad andmed vastavalt komisjoni rakendusmäärusele, millega kehtestatakse riigihankega seotud teadete avaldamise tüüpvormid, kui riigihanke eeldatav maksumus on vähemalt võrdne rahvusvahelise piirmääraga või muul juhul, kui hankija seda soovib, hiljemalt järgmisel tööpäeval puudusteta riigihanke teate registrile esitamisest arvates.
+
+(2) Registri vastutav töötleja ei edasta väljaannete talitusele hankelepingu sõlmimise teadet raamlepingu alusel sõlmitud hankelepingute kohta.

@@ -2,7 +2,7 @@
 
 (1) Märgis on dokument, sertifikaat või tõend selle kohta, et asjad, teenused, ehitustööd, protsessid või menetlused vastavad esitatud nõuetele.
 
-(2) Kui tehnilise kirjelduse aluseks on muu hulgas keskkonnakaitse, sotsiaalsed või muud erinõuded, võib hankija nõuda konkreetse märgise olemasolu, mis tõendab pakutava asja, teenuse või ehitustöö vastavust nõutavatele omadustele tingimusel, et:
+(2) Hankija võib tehnilises kirjelduses, hankelepingu tingimusena või pakkumuste hindamise kriteeriumina nõuda konkreetse märgise olemasolu, mis tõendab pakutava asja, teenuse või ehitustöö vastavust keskkonnahoidlikkuse, sotsiaalsetele või muudele erinõuetele, tingimusel et:
 
 - 1) märgise nõuded on seotud üksnes hankelepingu esemeks olevale asjale, teenusele või ehitustööle esitatud tingimustega ja on kohased nende kindlaksmääramiseks;
 

@@ -14,6 +14,6 @@
 
 - 2) teine isik, kes ei ole hankija, ehitustööde tegemist mis tahes rahaliste vahenditega, juhul kui nõuded selleks seab hankija, kellel on otsustav mõju ehitustööde või projekteerimise üle.
 
-(6) Hankeleping, mille esemeks on üheaegselt asi, teenus ja ehitustöö või kaks nendest, sõlmitakse peamisele hankelepingu esemele kohaldatavate reeglite järgi. Kui hankelepingu esemeks on osaliselt sotsiaal- ja eriteenus ning osaliselt muu teenus või osaliselt teenus ja osaliselt asi, määratakse peamine hankelepingu ese kindlaks asja või teenuse eeldatava maksumuse järgi.
+(6) [Kehtetu]
 
 (7) Hankelepingu peab hankija sõlmima kirjalikku taasesitamist võimaldavas vormis, kui selle maksumus on vähemalt 20 000 eurot. Hankija võib riigihanke alusdokumentides sätestada, et hankeleping sõlmitakse kirjalikus, elektroonilises või notariaalses vormis.
