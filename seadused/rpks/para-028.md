@@ -32,11 +32,13 @@
 
 - 14) töötamise aeg füüsilisest isikust ettevõtjana, kui maksti sotsiaalmaksu;
 
+- 14¹) tegutsemise aeg juriidilise isiku juhtimis- või kontrollorgani liikmena, kui maksti sotsiaalmaksu;
+
 - 15) aeg, mil töötaja või käesoleva paragrahvi punktis 14 nimetatud füüsilisest isikust ettevõtja oli ajutiselt töövõimetu;
 
 - 16) kohustuslikus korras tööle rakendatud tingimisi vabadusekaotusega karistatud isiku töötamise aeg, vabadusekaotuseta paranduslikel töödel töötatud aeg või ravi- ja tööprofülaktooriumis töötatud aeg.
 
-(2¹) Isikud lepivad kokku, kelle pensioniõigusliku staaži hulka arvatakse käesoleva paragrahvi lõike 2 punktis 12 nimetatud aeg. Kui vanemad ei saavuta kokkulepet, kuid mõlemal on õigus arvata nimetatud aeg pensioniõigusliku staaži hulka, jaotatakse see võrdselt mõlema vanema vahel.
+(2¹) Käesoleva paragrahvi lõike 2 punktis 12 nimetatud isikud lepivad kokku selles, kelle pensioniõigusliku staaži hulka arvatakse kaks aastat iga lapse kohta, keda on kasvatatud vähemalt kaheksa aastat. Kokkulepet väljendab kirjalik nõusolek käesoleva paragrahvi lõike 2 punktis 12 nimetatud aja isiku pensioniõigusliku staaži hulka arvamisest loobumise kohta. Kui kokkulepet ei saavutata, jaotatakse see aeg õigustatud isikute vahel võrdselt. Ühe või mitme isiku loobumise korral jaotatakse käesoleva paragrahvi lõike 2 punktis 12 nimetatud aeg ülejäänud õigustatud isikute vahel võrdselt.
 
 (3) Sooduskorras arvatakse Eestis omandatud pensioniõigusliku staaži hulka:
 

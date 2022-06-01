@@ -1,6 +1,6 @@
 # § 25¹. Vanaduspensioni suuruse ümberarvutamine ja maksmise peatamine
 
-(1) Isikul on õigus valida, et talle makstakse vanaduspensioni, mille suurus erineb käesoleva seaduse § 11 alusel arvutatud vanaduspensionist, arvestades käesoleva seaduse §-s 11¹ sätestatud erisusi. Pensionilisa suurust ei ole õigus muuta.
+(1) Isikul on õigus valida, et talle makstakse vanaduspensioni, mille suurus erineb käesoleva seaduse § 11 alusel arvutatud vanaduspensionist, arvestades käesoleva seaduse §-s 11¹ sätestatud erisusi.
 
 (2) Vanaduspensioni suurus võib olla 50 või 100 protsenti isikule arvutatud vanaduspensionist.
 

@@ -18,4 +18,6 @@
 
 (4) Paindlikku vanaduspensioni ei arvutata ümber soodustingimustel vanaduspensioniks ega eriseaduse alusel määratud pensioniks.
 
+(4¹) Paindlikku vanaduspensioni ei suurendata pärast käesoleva seaduse §-s 7 sätestatud vanaduspensioniikka jõudmist §-s 11¹ sätestatud korras selle aja eest, kui isik sai riiklikku pensioni või mõne teise riigi pensioni.
+
 (5) Isikule, kellele on määratud pension eriseaduse alusel või soodustingimustel vanaduspension, ei määrata paindlikku vanaduspensioni.

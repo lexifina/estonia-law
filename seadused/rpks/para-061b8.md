@@ -7,3 +7,5 @@
 (3) Kui kohustatud isik ei ole kogumispensionide seaduse § 72³ lõike 7 alusel valinud täiendava sissemakse tegemist, siis arvutatakse isikule pensionilisa käesoleva seaduse § 24 lõike 1¹ punkti 2 alusel, arvestades erisusena, et see kehtib iga 2020. aasta 1. juuli ja 31. detsembri vahel sündinud lapse kohta.
 
 (4) Kui kohustatud isik ei ole kogumispensionide seaduse § 72⁵ lõike 6 alusel valinud täiendava sissemakse tegemist, siis arvutatakse isikule pensionilisa käesoleva seaduse § 24 lõike 1¹ punkti 2 alusel, arvestades erisusena, et see kehtib iga lapse kohta, kes on sündinud kuni kuus kuud enne kogumispensionide seaduse § 72⁶ lõikes 1 nimetatud valikuavalduse esitamisega kaasneva makse tasumise kohustuse tekkimist isikul.
+
+(5) Käesoleva seaduse § 24 lõike 1¹ punktis 1¹ sätestatud pensionilisa ei arvutata juurde vanaduspensionile, mis arvutatakse § 11 lõike 5¹ punkti 2 ja lõike 5² punkti 2 ning § 61¹⁷ alusel või käesoleva seaduse kuni 2016. aasta 1. jaanuarini kehtinud redaktsiooni § 18 lõike 1 punkti 2 ja § 61¹⁷ alusel.

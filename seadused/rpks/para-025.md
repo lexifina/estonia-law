@@ -6,6 +6,6 @@
 
 - 2) pensioni vähendamist tingivate asjaolude tekkimisel, välja arvatud käesoleva paragrahvi punktis 1 sätestatud juhul, – nende asjaolude tekkimise kuule järgneva kuu esimesest päevast;
 
-- 3) pensioni suurendamist tingivate asjaolude tekkimisel, välja arvatud käesoleva paragrahvi punktis 1 sätestatud juhul, – avalduse esitamise päevast, kui avaldus koos dokumentidega on esitatud ühe kuu jooksul, arvates pensioni suurendamist tingivate asjaolude tekkimisest. Avalduse hilisemal esitamisel arvutatakse pension ümber avalduse esitamise kuule järgneva kuu esimesest kuupäevast.
+- 3) pensioni suurendamist tingivate asjaolude tekkimisel – avalduse esitamise päevast, välja arvatud käesoleva paragrahvi punktis 1 sätestatud juhul.
 
 (2) [Kehtetu]
