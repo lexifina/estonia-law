@@ -10,9 +10,9 @@
 
 - 2) loomaliigi, mida nõukogu direktiiv 92/43/EMÜ nimetab IV lisa punktis a, või taimeliigi, mida see direktiiv nimetab IV lisa punktis b, elus või surnud isenditega ja nende selgelt äratuntavate osade või nendest valmistatud toodetega.
 
-(3) I kaitsekategooria liigi isendi valdus ning tehingud sellise isendiga registreeritakse keskkonnaregistris.
+(3) [Kehtetu]
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud registreerimise korra kehtestab valdkonna eest vastutav minister määrusega.
+(4) [Kehtetu]
 
 (5) Nõukogu määruse (EÜ) nr 338/97 lisadesse A ja B kantud liikide isenditele, välja arvatud vahetult tarbijale toodete, nagu toidukaupade, kosmeetika ja ravimite müümise korral, peab müüja kaasa andma päritolu tõendava dokumendi, mis sisaldab:
 

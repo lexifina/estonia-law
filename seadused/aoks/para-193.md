@@ -10,4 +10,4 @@
 
 (5) Kui viis või enam tonni süsinikdioksiidi ekvivalenti fluoritud kasvuhoonegaase või kolm või enam kilogrammi osoonikihti kahandavaid aineid sisaldavat toodet, seadet või süsteemi ümberehitamise käigus muudetakse, täiendab käitleja FOKA registri koosseisu selle uue toote, seadme või süsteemi andmestikuga kahe nädala jooksul ümberehitamise lõpetamisest arvates.
 
-(6) Fluoritud kasvuhoonegaase ja osoonikihti kahandavaid aineid sisaldavate toodete, seadmete, süsteemide ja mahutite ning käitlemistoimingute kohta FOKA registrisse andmete esitamise korra ja vormid kehtestab valdkonna eest vastutav minister määrusega.
+(6) Fluoritud kasvuhoonegaase ja osoonikihti kahandavaid aineid sisaldavate toodete, seadmete, süsteemide ja mahutite ning käitlemistoimingute kohta FOKA registrisse andmete esitamise korra ja esitatavate andmete koosseisu kehtestab valdkonna eest vastutav minister määrusega.

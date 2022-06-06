@@ -6,7 +6,7 @@
 
 (3) Avalik-õigusliku juriidilise isiku omandis olevas metsas korraldab vääriselupaiga kaitset maa omanik või tema volitatud esindaja, riigimetsas riigimetsa majandaja valdkonna eest vastutava ministri määrusega kehtestatud korras. Nimetatud määrusega võib vääriselupaigas piirata või keelata majandustegevust vääriselupaiga kaitse-eesmärgi alusel.
 
-(4) Vääriselupaiga kaitseks võib sõlmida eraomandis kinnisasja omanikuga notariaalse lepingu (edaspidi leping), mille alusel koormatakse kinnisasi isikliku kasutusõigusega riigi kasuks Keskkonnaministeeriumi kaudu tähtajaga 20 aastat. Lepingut saab sõlmida väljaspool kaitstavat loodusobjekti asuva keskkonnaregistrisse kantud vääriselupaiga kaitseks.
+(4) Vääriselupaiga kaitseks võib sõlmida eraomandis kinnisasja omanikuga notariaalse lepingu (edaspidi leping), mille alusel koormatakse kinnisasi isikliku kasutusõigusega riigi kasuks Keskkonnaministeeriumi kaudu tähtajaga 20 aastat. Lepingu saab sõlmida väljaspool kaitstavat loodusobjekti asuva Eesti looduse infosüsteemi kantud vääriselupaiga kaitseks.
 
 (5) Isiklik kasutusõigus on riigi õigus kasutada kinnisasja vääriselupaiga kaitseks. Riigil on õigus vääriselupaigas keelata või piirata majandustegevust vääriselupaiga kaitse-eesmärgist tulenevalt ja metsaomanik on kohustatud tagama vääriselupaiga säilimise.
 

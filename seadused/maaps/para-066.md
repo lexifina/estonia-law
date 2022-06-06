@@ -8,7 +8,7 @@
 
 - 3) kaevandamisjäätmekava muutmise või uue jäätmekava esitamise tõttu on vaja muuta loale märgitud nõudeid;
 
-- 4) keskkonnaregistris on kande tegemise otsustaja, vastutava töötleja või volitatud töötleja otsusega muudetud selle maavara andmeid, mille kaevandamiseks on luba antud;
+- 4) maavarade registris on kande tegemise otsustaja või vastutava töötleja otsusega muudetud selle maavara andmeid, mille kaevandamiseks on luba antud;
 
 - 5) kaevandamisloa omaja taotleb pärast kaevandatud maa korrastamise kohustuse täidetuks tunnistamist mäeeraldise pindala vähendamist.
 

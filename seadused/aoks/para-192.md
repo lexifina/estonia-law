@@ -14,4 +14,4 @@
 
 (2) FOKA registri asutab ning registri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) FOKA registri vastutav töötleja on Keskkonnaministeerium.
+(3) [Kehtetu]

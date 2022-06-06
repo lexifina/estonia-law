@@ -1,10 +1,10 @@
 # § 98⁸. Registreeringu taotlemine
 
-(1) Registreeringu taotleja esitab registreeringu andjale kirjaliku taotluse järgmiste andmete ja dokumentidega:
+(1) Registreeringu taotleja esitab registreeringu andjale keskkonnaotsuste infosüsteemi kaudu taotluse järgmiste andmete ja dokumentidega:
 
-- 1) taotleja ärinimi ja registrikood või nimi ja isikukood;
+- 1) taotleja nimi ja isikukood või registrikood;
 
-- 2) taotleja asukoht või elukoht ning aadress, e-posti aadress, telefoninumber;
+- 2) taotleja aadress ja kontaktandmed ning kontaktisiku nimi ja kontaktandmed;
 
 - 3) tegevuskoha, sealhulgas jäätmekäitluskoha aadress, e-posti aadress, telefoninumber;
 
@@ -22,7 +22,7 @@
 
 - 10) jäätmekäitluskohas jäätmete ladustamise korral jäätmete ladustamise maksimaalne kogus tonnides ja kuupmeetrites ning ladustatud jäätmete paiknemise kaardistus;
 
-- 11) tegevuse alustamise ja lõpetamise aeg;
+- 11) registreeringu taotletav kehtivusaeg;
 
 - 12) maakondade loetelu, kus kavandatakse jäätmete kogumist või vedu;
 

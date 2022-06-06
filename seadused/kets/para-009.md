@@ -34,7 +34,7 @@
 
 (7) Maavara kaevandamisõiguse tasu ei nõuta, kui:
 
-- 1) maavara või keskkonnaregistris maavarana arvele võtmata kivimit, setendit, vedelikku või gaasi võtab füüsilisest isikust kinnisasja omanik maapõueseaduse § 95 lõikes 1 nimetatud otstarbel;
+- 1) maavara või maavarana arvele võtmata kivimit, setendit, vedelikku või gaasi võtab füüsilisest isikust kinnisasja omanik maapõueseaduse § 95 lõikes 1 nimetatud otstarbel;
 
 - 2) maavara kasutatakse või muudetakse kasutuskõlbmatuks ulatuses, mis on vajalik vara või keskkonna kaitseks erakorralises olukorras nagu tulekahju, üleujutus või muu õnnetus. Kaevandamisõiguse tasu maksmisest vabastatud maavara koguse määrab kaevandamisloa omaniku kirjalikul taotlusel kaevandamisloa andja.
 

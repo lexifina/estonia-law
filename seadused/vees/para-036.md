@@ -12,7 +12,7 @@
 
 - 5) elupaiga või liigi kaitseks looduskaitseseaduse alusel määratud ala, kus vee seisundi säilitamine või parandamine on selle elupaiga või liigi kaitseks oluline, sealhulgas lõheliste ja karpkalaliste elukeskkonnaks olev veekogu;
 
-- 6) puhkeotstarbeks mõeldud ala, sealhulgas supluskohad ja supelrannad;
+- 6) supluskoht ja supelrand;
 
 - 7) heitvee suhtes tundlikud suublad.
 
@@ -26,4 +26,4 @@
 
 (6) Majanduslikult oluliste vees kasvatatavate liikide kaitsealad määrab ja vee kvaliteedinäitajate väärtused ning kvaliteedi piirväärtused nendel aladel kehtestab vajaduse korral valdkonna eest vastutav minister määrusega.
 
-(7) Käesoleva paragrahvi lõikes 1 nimetatud kaitset vajavate alade arvestust peetakse asjakohases registris.
+(7) [Kehtetu]

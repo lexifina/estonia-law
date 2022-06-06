@@ -42,4 +42,4 @@
 
 (6) Taimkattena käesoleva seaduse tähenduses mõistetakse talvituvaid kultuure, nagu taliteraviljad, taliraps, talirüps, kõrrelised ja liblikõielised heintaimed ning maitse- ja ravimtaimed.
 
-(7) Nitraaditundliku ala oluliste allika- ja karstialade ning neil asuvate allikate, karstivormide, karstijärvikute ja nendele kehtestatud kitsenduste andmeid hoitakse asjakohases registris.
+(7) [Kehtetu]

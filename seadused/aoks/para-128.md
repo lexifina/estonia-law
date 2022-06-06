@@ -6,4 +6,4 @@
 
 - 2) andmeid igast heiteallikast välisõhku väljutatavate saasteainete tegelike heitkoguste kohta.
 
-(2) Registreerimiskohustusega käitaja aastaaruande vormi ja esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(2) Registreerimiskohustusega käitaja aastaaruande andmekoosseisu ja esitamise korra kehtestab valdkonna eest vastutav minister määrusega.

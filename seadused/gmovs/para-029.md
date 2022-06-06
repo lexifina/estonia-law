@@ -1,6 +1,6 @@
 # § 29. Andmete säilitamine ja käsitlemine ärisaladusena
 
-(1) Geneetiliselt muundatud organismi keskkonda viimise ja geneetiliselt muundatud organismi või toote turustamise taotluses esitatud andmeid hoitakse keskkonnaregistris.
+(1) Geneetiliselt muundatud organismi keskkonda viimise ja geneetiliselt muundatud organismi või toote turustamise loa taotluses esitatud andmeid ja lube, välja arvatud käesoleva seaduse 3¹. peatükis nimetatud andmed, hoitakse keskkonnaotsuste infosüsteemis. Geneetiliselt muundatud organismi keskkonda viimise ala kohta hoitakse andmeid Eesti looduse infosüsteemis.
 
 (2) Taotluse esitaja võib taotluses teha põhjendatud ettepaneku osa andmete käsitlemiseks ärisaladusena.
 

@@ -52,7 +52,7 @@
 
 - 25) 0,275 eurot ühe kaevandatud põlevkivi tonni eest kaevandamisala asukoha kohaliku omavalitsuse üksuse eelarvesse;
 
-- 26) 100 protsenti kaevise või katendi tekkimise või keskkonnaregistrisse kandmata setendi, kivimi, vedeliku või gaasi lasundi või selle osa looduslikust seisundist eemaldamise asukoha kohaliku omavalitsuse üksuse eelarvesse, kui tasutakse maavaraga võrdväärseks määratud kaevise või katendi või muu ainese kaevandamisõiguse tasu käesoleva seaduse § 9 lõike 9 või § 30 lõike 1 punkti 1 kohaselt.
+- 26) 100 protsenti kaevise või katendi tekkimise või maavarana arvele võtmata setendi, kivimi, vedeliku või gaasi lasundi või selle osa looduslikust seisundist eemaldamise asukoha kohaliku omavalitsuse üksuse eelarvesse, kui tasutakse maavaraga võrdväärseks määratud kaevise või katendi või muu ainese kaevandamisõiguse tasu käesoleva seaduse § 9 lõike 9 või § 30 lõike 1 punkti 1 kohaselt.
 
 (1¹) Kui aruandekvartalis kehtiv põlevkivi kaevandamisõiguse tasu on võrdne 0,37 euroga tonni kohta või sellest suurem, kohaldatakse selle aruandekvartali eest arvestatud põlevkivi kaevandamisõiguse tasu jaotamisel riigieelarve ja kohaliku omavalitsuse üksuste eelarvete vahel järgmiseid nõudeid:
 

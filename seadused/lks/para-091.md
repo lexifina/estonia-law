@@ -47,3 +47,5 @@
 (20) Eriolukorra ajal, kui seda õigustab tegelik vajadus ja tavapäraseid saatmise võimalusi ei ole otstarbekas või ei saa kasutada, võib käesoleva seaduse §-des 9, 11², 24 ja 58¹ nimetatud teate, dokumendi või otsuse edastada isikule lihtkirjaga.
 
 (21) Enne 2021. aasta 1. juulit välja antud tegevusload mingi ja kähriku tehistingimustes pidamiseks kehtivad kuni 2025. aasta 31. detsembrini.
+
+(22) Loodusobjektide kaitse alla võtmise otsustes ja kaitse-eeskirjades on normitehnilises märkuses sedastatud, et kaardiga saab tutvuda keskkonnaregistris. Käesoleva lõike jõustumise järel saab kaitstavate loodusobjektide kaartidega tutvuda keskkonnaportaalis.
