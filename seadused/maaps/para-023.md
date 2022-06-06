@@ -12,8 +12,8 @@
 
 (6) Maavaravaru on passiivne juhul, kui selle kaevandamine ja kasutamine on õigusaktide kohaselt keelatud või ei ole selle kaevandamine ja kasutamine keskkonnakaitse vajadust arvestades võimalik. Muul juhul on maavaravaru aktiivne.
 
-(7) Tarbevaru ja reservvaru eristamise aktiivseks ja passiivseks otsustab keskkonnaregistri kande tegemise otsustaja, tuginedes geoloogilise uuringu tulemustele ja muule keskkonnaregistri kande tegemise ajal saada olevale teabele.
+(7) Tarbevaru ja reservvaru eristamise aktiivseks ja passiivseks otsustab maavarade registri kande tegemise otsustaja, tuginedes geoloogilise uuringu tulemustele ja muule maavarade registri kande tegemise ajal saada olevale teabele.
 
-(8) Kui maavaravaru määramise aluseks olnud asjaolud on muutunud või taotletakse sellise majanduslikust aspektist passiivseks määratud põlevkivivaru kasutuselevõttu, mis muude nõuete poolest vastab aktiivsele varule, teeb kaevandamisloa andja kaevandamisloa taotleja, loa omaja või taotluse esitamisest huvitatud isiku avalduse alusel keskkonnaregistri kande tegemise otsustajale ettepaneku keskkonnaregistri andmete muutmiseks. Keskkonnaregistri andmete muutmise menetluse ajaks loa taotluse menetlus peatub.
+(8) Kui maavaravaru määramise aluseks olnud asjaolud on muutunud või taotletakse sellise majanduslikust aspektist passiivseks määratud põlevkivivaru kasutuselevõttu, mis muude nõuete poolest vastab aktiivsele varule, teeb kaevandamisloa andja kaevandamisloa taotleja, loa omaja või taotluse esitamisest huvitatud isiku avalduse alusel maavarade registri kande tegemise otsustajale ettepaneku maavarade registri andmete muutmiseks. Maavarade registri andmete muutmise menetluse ajaks loa taotluse menetlus peatub.
 
 (9) Käesoleva paragrahvi lõikes 8 nimetatud avaldus tuleb esitada koos kaevandamisloa andmise või muutmise taotlusega või eraldi kirjaliku avaldusena, kui kaevandamisloa taotlust ei ole veel esitatud.
