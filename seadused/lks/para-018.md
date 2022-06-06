@@ -2,6 +2,8 @@
 
 (1) Kaitseala, hoiuala või püsielupaiga poollooduslike koosluste säilimiseks kaitse-eeskirjaga, kaitsekorralduskavaga ja liigi kaitse või elupaiga tegevuskavaga määratud vajaliku töö tegemiseks makstakse loodushoiutoetust.
 
+(1¹) Loodushoiutoetust saab taotleda Eesti looduse infosüsteemi kantud poollooduslike koosluste säilimise tagamiseks.
+
 (2) Loodushoiutoetust on õigus taotleda kinnisasja valdajal.
 
 (3) Loodushoiutoetuse taotlemise, taotluse läbivaatamise ja toetuse maksmise korra, nõuded toetuse maksmiseks, toetuse määrad ning toetuse tagasinõudmise korra kehtestab valdkonna eest vastutav minister määrusega.

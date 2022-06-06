@@ -6,7 +6,7 @@
 
 - 2) riiklikku keskkonnaseirejaamade nimistusse kuuluv põhjaveeseire salvkaev, puurkaev ja puurauk, mida kasutatakse üksnes põhjaveeseire eesmärgil;
 
-- 3) puurkaev, mille kaudu võetakse vett alla kümme kuupmeetri ööpäevas;
+- 3) puurkaev, mille kaudu võetakse vett alla kümne kuupmeetri ööpäevas või võetakse tootmisvett;
 
 - 4) salvkaev.
 

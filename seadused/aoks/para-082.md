@@ -1,10 +1,10 @@
 # § 82. Registreeringu taotlemine
 
-(1) Paikse heiteallika käitaja esitab vähemalt üks kuu enne tegevuse alustamist Keskkonnaametile kirjalikult või elektrooniliselt registreeringu taotluse järgmiste andmetega:
+(1) Paikse heiteallika käitaja esitab vähemalt üks kuu enne tegevuse alustamist Keskkonnaametile keskkonnaotsuste infosüsteemi kaudu registreeringu taotluse järgmiste andmetega:
 
-- 1) taotleja ärinimi ja registrikood või nimi ja isikukood;
+- 1) taotleja nimi ja isikukood või registrikood;
 
-- 2) taotleja asukoht või elukoht ning aadress, e-posti aadress ja telefoninumber;
+- 2) taotleja aadress ja kontaktandmed ning kontaktisiku nimi ja kontaktandmed;
 
 - 3) käitise asukoha aadress;
 
@@ -18,4 +18,4 @@
 
 (2) Keskkonnaametil on õigus nõuda lisaks käesoleva paragrahvi lõikes 1 nimetatud andmetele ka iga saasteaine hajumisarvutust maapinnalähedases õhukihis, kui saasteaine kohta on käesoleva seaduse § 47 lõigete 1 ja 2 alusel kehtestatud õhukvaliteedi piir- või sihtväärtus. Hajumisarvutusele kohaldatakse käesoleva seaduse § 92 sätteid.
 
-(3) Registreeringu taotluse ja tõendi vormid kehtestab valdkonna eest vastutav minister määrusega.
+(3) Registreeringu taotluse ja tõendi andmekoosseisu kehtestab valdkonna eest vastutav minister määrusega.

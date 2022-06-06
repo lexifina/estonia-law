@@ -40,4 +40,4 @@
 
 - 3) puurkaevu ja -augu projekteerimise, rajamise, kasutusele võtmise, ümberehitamise, lammutamise ja konserveerimise korra;
 
-- 4) puurkaevu või -augu asukoha kooskõlastamise, ehitusloa ja kasutusloa taotluste, ehitus- või kasutusteatise, puurimispäeviku, puurkaevu või -augu andmete keskkonnaregistrisse kandmiseks esitamise korra ja puurkaevu või -augu lammutamise teatise vormid.
+- 4) puurkaevu või -augu asukoha kooskõlastamise, ehitusloa ja kasutusloa taotluste, ehitus- või kasutusteatise, puurimispäeviku ning puurkaevu või -augu andmete Eesti looduse infosüsteemi esitamise korra ja puurkaevu või -augu lammutamise teatise vormid või andmekoosseisu.

@@ -16,7 +16,7 @@
 
 - 7) andmeid saasteainete heitkoguste vähendamiseks rakendatavate meetmete kohta.
 
-(2) Õhusaasteloa või keskkonnakompleksloa omaja aastaaruande vormi ja esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(2) Õhusaasteloa või keskkonnakompleksloa omaja aastaaruande andmekoosseisu ja esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Õhusaasteloa või keskkonnakompleksloa omaja aastaaruanded on aluseks heiteallikate ja saasteainete heitkoguste andmete kandmiseks Euroopa saasteainete heite- ja ülekanderegistrisse vastavalt Euroopa Parlamendi ja nõukogu määrusele (EÜ) nr 166/2006.
 

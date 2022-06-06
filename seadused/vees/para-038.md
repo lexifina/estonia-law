@@ -12,4 +12,4 @@
 
 (3) Käesoleva paragrahvi lõikes 1 viidatud erandite kohaldamine vaadatakse üle veemajanduskava ajakohastamisel vähemalt üks kord kuue aasta jooksul.
 
-(4) Andmeid veekogumite hea seisundi saavutamise suhtes kohaldatud erandite kohta hoitakse asjakohases registris.
+(4) [Kehtetu]

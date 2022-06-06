@@ -6,6 +6,6 @@
 
 - 2) kui registreeritud isik on esitanud sellekohase taotluse.
 
-(2) Kui registreeringu kehtetuks tunnistamise algatab tegevuse registreerinud isik, esitab ta Keskkonnaametile kirjalikult või elektrooniliselt registreeringu kehtetuks tunnistamise taotluse.
+(2) Kui registreeringu kehtetuks tunnistamise algatab tegevuse registreerinud isik, esitab ta Keskkonnaametile keskkonnaotsuste infosüsteemi kaudu registreeringu kehtetuks tunnistamise taotluse.
 
-(3) Kui registreeringu kehtetuks tunnistamise algatab Keskkonnaamet, teeb ta tegevuse registreerinud isikule elektrooniliselt teatavaks registreeringu kehtetuks tunnistamise põhjuse.
+(3) Kui registreeringu kehtetuks tunnistamise algatab Keskkonnaamet, teeb ta tegevuse registreerinud isikule keskkonnaotsuste infosüsteemi kaudu teatavaks registreeringu kehtetuks tunnistamise põhjuse.

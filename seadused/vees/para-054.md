@@ -4,7 +4,7 @@
 
 (2) Pinnaveekogumit ei eristata territoriaalmere keemilise seisundi hindamiseks.
 
-(3) Pinnaveekogumiks võib olla üks terviklik asjakohasesse registrisse kantud vooluveekogu, mille valgala pindala on 10 ruutkilomeetrit või suurem, või seisuveekogu või paisjärv, mille pindala on 50 hektarit või suurem, ning rannikuvee või siirdevee osa sõltumata pindalast.
+(3) Pinnaveekogumiks võib olla üks terviklik vooluveekogu, mille valgala pindala on 10 ruutkilomeetrit või suurem, või seisuveekogu või paisjärv, mille pindala on 50 hektarit või suurem, ning rannikuvee või siirdevee osa sõltumata pindalast.
 
 (4) Paisjärv, mis asub vooluveekogu peamises voolusängis ja mille pindala on väiksem kui 50 hektarit, kuulub seda paisjärve läbiva vooluveekogu pinnaveekogumisse.
 

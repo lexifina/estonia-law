@@ -20,7 +20,7 @@
 
 (2¹) Vabariigi Valitsusel on õigus metsa loodusliku tasakaalu tagamiseks seada piiranguid uuendusraie langi pindalale, kui on põhjendatult alust eeldada, et raie maht võib ületada majandatava metsa juurdekasvu.
 
-(3) Käesolevas seaduses sätestatud erametsanduse toetuste haldamise ülesande võib Keskkonnaministeerium volitada erametsanduse arendamiseks ja toetamiseks moodustatud sihtasutusele, kellel on metsanduse valdkonna toetuste menetlemisel küllaldane kogemus, ja sõlmida temaga halduslepingu halduskoostöö seaduses sätestatud korras.
+(3) Käesolevas seaduses sätestatud erametsanduse toetuste haldamise ülesande, sealhulgas metsanduse suunamisel vajalike analüüside ja uuringute koostamise ning metsaomanike riiklikest toetustest teavitamise ülesande, võib Keskkonnaministeerium volitada erametsanduse arendamiseks ja toetamiseks moodustatud sihtasutusele, kellel on metsanduse valdkonnas toetuste menetlemisel küllaldane kogemus, ja sõlmida temaga halduslepingu halduskoostöö seaduses sätestatud korras.
 
 (4) Järelevalvet käesoleva paragrahvi lõike 3 alusel sõlmitud halduslepingu täitmise üle teostab Keskkonnaministeerium.
 

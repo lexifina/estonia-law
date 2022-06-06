@@ -2,7 +2,7 @@
 
 (1) Kui puurkaevu ehitusprojektikohane tootlikkus on üle 10 kuupmeetri ööpäevas või seda kasutab rohkem kui 50 inimest, esitatakse selle kasutusloa taotluses lisaks käesoleva seadustiku üldosas sätestatule:
 
-- 1) keskkonnaregistri väljavõte või viide keskkonnaregistris olevatele puurkaevu andmetele, millele kasutusluba taotletakse;
+- 1) Eesti looduse infosüsteemi väljavõte või viide Eesti looduse infosüsteemis olevatele puurkaevu andmetele, millele kasutusluba taotletakse;
 
 - 2) omanikujärelevalve tegija nimi, registri- või isikukood ja kontaktandmed;
 
@@ -12,7 +12,7 @@
 
 (3) Kui puurkaevu ehitusprojektikohane tootlikkus on alla 10 kuupmeetri ööpäevas või seda kasutab vähem kui 50 inimest, esitatakse selle puurkaevu ja puuraugu kasutusteatises lisaks käesoleva seadustiku üldosas sätestatule:
 
-- 1) keskkonnaregistri väljavõte või viide keskkonnaregistris olevatele puurkaevu või -augu andmetele;
+- 1) Eesti looduse infosüsteemi väljavõte või viide Eesti looduse infosüsteemis olevatele puurkaevu või -augu andmetele;
 
 - 2) omanikujärelevalve tegija nimi, registri- või isikukood ja kontaktandmed;
 

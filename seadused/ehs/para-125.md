@@ -14,4 +14,4 @@
 
 - 6) puurkaevu või -augu hüdrogeoloogilised andmed.
 
-(2) Puurija on kohustatud pärast puurimistööde lõpetamist esitama puurimispäeviku andmed käesoleva seadustiku § 125 lõike 6 alusel kehtestatud vormis Keskkonnaametile, kes kannab andmed keskkonnaregistrisse.
+(2) Puurija on kohustatud pärast puurimistööde lõpetamist esitama puurimispäeviku andmed käesoleva seadustiku § 126 lõike 6 alusel kehtestatud korras Eesti looduse infosüsteemi.

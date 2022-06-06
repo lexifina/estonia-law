@@ -1,6 +1,6 @@
 # § 197. Veekeskkonnariskiga tegevuse registreerimise taotlemine
 
-(1) Veekeskkonnariskiga tegevust kavandav isik (edaspidi käesolevas jaos taotleja) esitab taotluse tegevuse registreerimiseks vähemalt üks kuu enne selle tegevuse alustamist.
+(1) Veekeskkonnariskiga tegevust kavandav isik (edaspidi käesolevas jaos taotleja) esitab keskkonnaotsuste infosüsteemi kaudu taotluse tegevuse registreerimiseks vähemalt 30 päeva enne selle tegevuse alustamist.
 
 (2) Taotluses märgitakse taotleja andmed ning kavandatud veekeskkonnariskiga tegevuse iseloomustus, kirjeldus ja muu käesoleva paragrahvi lõike 3 alusel kehtestatud õigusaktis nimetatud vajalik teave.
 

@@ -6,6 +6,6 @@
 
 - 2) muudel seaduses sätestatud alustel.
 
-(2) Kui registreeringu muutmise algatab tegevuse registreerinud isik, esitab ta Keskkonnaametile kirjalikult või elektrooniliselt registreeringu muutmise taotluse koos käesoleva seaduse § 82 lõikes 1 nimetatud muutmiseks vajalike andmetega.
+(2) Kui registreeringu muutmise algatab tegevuse registreerinud isik, esitab ta Keskkonnaametile keskkonnaotsuste infosüsteemi kaudu registreeringu muutmise taotluse koos käesoleva seaduse § 82 lõikes 1 nimetatud muutmiseks vajalike andmetega.
 
-(3) Kui registreeringu muutmise algatab Keskkonnaamet, teeb ta tegevuse registreerinud isikule elektrooniliselt teatavaks registreeringu muutmise põhjuse ja määrab muutmiseks vajalike andmete ja dokumentide esitamise tähtaja.
+(3) Kui registreeringu muutmise algatab Keskkonnaamet, teeb ta tegevuse registreerinud isikule keskkonnaotsuste infosüsteemi kaudu teatavaks registreeringu muutmise põhjuse ja määrab muutmiseks vajalike andmete ja dokumentide esitamise tähtaja.

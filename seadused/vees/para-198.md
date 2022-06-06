@@ -9,3 +9,5 @@
 (4) Taotleja veekeskkonnariskiga tegevus registreeritakse taotluse kohaselt kindlaks tähtajaks või tähtajatult. Keskkonnaamet võib registreeringu tähtaega piirata käesoleva paragrahvi lõikes 5 sätestatud juhul.
 
 (5) Keskkonnaamet võib registreerimisel kehtestada veekeskkonnariskiga tegevusele kõrvaltingimusi, kui see on vajalik, et vähendada tegevuse ebasoodsat mõju pinna- või põhjavee omadustele, vee-elustikule või veega seotud elustikule.
+
+(6) Käesoleva seaduse § 196 lõikes 1 nimetatud registreeringu võib teha ja sellekohase tõendi väljastada keskkonnaotsuste infosüsteemi vahendusel automatiseeritult, kui on tagatud registreeringu tegemise eelduste automaatne kontrollimine.
