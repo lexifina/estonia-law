@@ -2,7 +2,7 @@
 
 (1) Kaevandamisloa saamiseks esitab taotleja kaevandamisloa andjale taotluse.
 
-(2) Kaevandamisloa andja saadab kaevandamisloa taotluse arvamuse saamiseks viivitamata keskkonnaregistri maardlate nimistu volitatud töötlejale, kes esitab oma arvamuse kirjalikult kümne päeva jooksul taotluse saamisest arvates.
+(2) Kaevandamisloa andja saadab kaevandamisloa taotluse arvamuse saamiseks viivitamata maavarade registri vastutavale töötlejale, kes esitab oma arvamuse kirjalikult kümne päeva jooksul taotluse saamisest arvates.
 
 (3) Kaevandamisloa andja saadab käesoleva seaduse § 21 lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi kaevandamise loa taotluse arvamuse saamiseks viivitamata valdkonna eest vastutavale ministrile, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
 

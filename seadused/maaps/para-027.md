@@ -2,7 +2,7 @@
 
 (1) Üldgeoloogilise uurimistöö loa või uuringuloa saamiseks esitatakse loa andjale taotlus.
 
-(2) Loa andja saadab üldgeoloogilise uurimistöö loa või uuringuloa taotluse arvamuse saamiseks viivitamata keskkonnaregistri maardlate nimistu volitatud töötlejale, kes esitab oma arvamuse kirjalikult kümne päeva jooksul taotluse saamisest arvates.
+(2) Loa andja saadab üldgeoloogilise uurimistöö loa või uuringuloa taotluse arvamuse saamiseks viivitamata maavarade registri vastutavale töötlejale, kes esitab oma arvamuse kirjalikult kümne päeva jooksul taotluse saamisest arvates.
 
 (3) Loa andja saadab uuringuloa taotluse uuringuruumi ja selle teenindusala asukoha riigivara valitsejale, kes annab nõusoleku riigile kuuluva kinnisasja kasutamiseks või keeldub selle andmisest 30 päeva jooksul taotluse saamisest arvates. Käesolevas lõikes sätestatut ei kohaldata jätkuvalt riigi omandis olevale maale.
 
