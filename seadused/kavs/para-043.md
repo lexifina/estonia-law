@@ -8,8 +8,8 @@
 
 (2) Tasustamise põhimõtted ja nende rakendamine peavad olema proportsionaalsed krediidiandja või -vahendaja tegevuse laadi, ulatuse ja keerukuse astmega.
 
-(3) Tasustamise põhimõtted peavad hõlmama huvide konflikti vältimise meetmeid, sealhulgas ei tohi krediidiandja või -vahendaja tarbija krediidivõimelisuse hindamise eest vastutava juhatuse liikme või töötaja tasustamine sõltuda üksnes heakskiidetud krediiditaotluste või sõlmitud krediidilepingute arvust või osakaalust.
+(3) Tasustamise põhimõtted peavad hõlmama huvide konflikti vältimise meetmeid, sealhulgas ei tohi krediidiandja või -vahendaja tarbija krediidivõimelisuse hindamise eest vastutava juhatuse liikme või töötaja tasustamine sõltuda heakskiidetud krediiditaotluste või sõlmitud krediidilepingute arvust või osakaalust.
 
-(4) Kui krediidiandja või -vahendaja osutab nõustamisteenust, ei või tema töötajate tasustamise põhimõtted piirata nõustamisteenusega seotud töötaja võimalust tegutseda tarbija huvides ning töötaja tasustamine ei või põhineda peamiselt sõlmitavate krediidilepingute arvul või teenuse osutamise tegevusplaani mahul.
+(4) Kui krediidiandja või -vahendaja osutab nõustamisteenust, ei või tema töötajate tasustamise põhimõtted piirata nõustamisteenusega seotud töötaja võimalust tegutseda tarbija huvides ning töötaja tasustamine ei või põhineda sõlmitavate krediidilepingute arvul või teenuse osutamise tegevusplaani mahul.
 
 (5) Käesolevas seaduses käsitatakse töötasuna ka krediidiandja või -vahendaja juhatuse liikmele makstavat tasu.

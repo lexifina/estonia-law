@@ -11,3 +11,5 @@
 - 3) fondi päritoluriigi ja Eesti vahel on sõlmitud OECD tulu- ja kapitalimaksu mudellepingu artiklis 26 sätestatud standarditele vastav leping, sealhulgas mitmepoolne maksuleping, mis tagab maksustamisalase teabe tõhusa vahetamise.
 
 (3) Kui Finantsinspektsiooni hinnangul ei võimalda käesoleva paragrahvi lõike 2 punktis 1 nimetatud kokkulepe piisavalt kontrollida fondivalitseja tegevuse vastavust käesoleva seaduse nõuetele või lõike 2 punktis 2 nimetatud koostöö ei ole piisav, võib Finantsinspektsioon erimeelsuse lahendamiseks esitada lahenduspalve Euroopa Väärtpaberiturujärelevalve Asutusele.
+
+(4) Teise lepinguriigi fondivalitseja ei pea alternatiivfondi pakkumiseks omama Eestis püsivat asu- või tegevuskohta ega määrama esindajaks kolmandat isikut.

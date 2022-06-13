@@ -4,13 +4,13 @@
 
 (2) Finantsinspektsioon võib tegevusloa kehtetuks tunnistada, kui:
 
-- 1) krediidiandja või -vahendaja ei ole alustanud tegevust 12 kuu jooksul tegevusloa andmisest arvates või tema asutajad on oma tegevusega näidanud, et krediidiandja või -vahendaja ei suuda tegevust alustada nimetatud aja jooksul, või tema tegevus on peatunud kauemaks kui kuueks järjestikuseks kuuks;
+- 1) krediidiandja või -vahendaja ei ole oma tegevust kuue kuu jooksul tegevusloa andmisest arvates alustanud või tema asutajad on oma tegevusega näidanud, et krediidiandja või -vahendaja ei suuda nimetatud aja jooksul tegevust alustada, või tema tegevus on peatunud kauemaks kui kuueks järjestikuseks kuuks;
 
 - 2) krediidiandja või -vahendaja on tegevusloa taotlemisel esitanud valeandmeid, millel oli tegevusloa andmise otsustamisel oluline tähendus, samuti muul juhul, kui krediidiandja või -vahendaja on esitanud või tema eest on esitatud Finantsinspektsioonile valeandmeid;
 
 - 3) krediidiandja või -vahendaja tegevus ei vasta kehtivatele tegevusloa andmise tingimustele;
 
-- 4) taotleja juhid või audiitor ei vasta käesolevas seaduses või selle alusel antud õigusaktides sätestatud nõuetele;
+- 4) krediidiandja ja -vahendaja juhid või audiitor ei vasta käesolevas seaduses või selle alusel antud õigusaktides sätestatud nõuetele;
 
 - 5) krediidiandjat või -vahendajat või tema juhti on karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest või terrorikuriteo või selle toimepanemisele suunatud tegevuse rahastamise või toetamise eest ja vastavad karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud või krediidiandja või -vahendaja või tema juhi suhtes on kohaldatud rahvusvahelist sanktsiooni;
 

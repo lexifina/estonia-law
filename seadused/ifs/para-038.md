@@ -30,6 +30,8 @@
 
 (4¹) Fondi tingimuste või põhikirjaga võib kehtestada käesoleva paragrahvi lõike 4 punktis 3 sätestatud juhul kõrgema häälteenamuse nõude.
 
+(4²) Kui kinnise lepingulise fondi tingimustes ei ole osakuomanike üldkoosolekut ette nähtud, ei pea käesoleva paragrahvi lõikes 4 nimetatud tingimusi täitma. Sel juhul on fondi tingimuste oluline muutmine lubatud, kui fondi osakud on võetud väärtpaberituru seaduse § 3 tähenduses kauplemiskohas kauplemisele.
+
 (5) Käesoleva paragrahvi lõikes 4 sätestatud tingimustest teavitab lepingulise fondi valitseja või aktsiaseltsifond käesoleva seaduse § 40 lõikes 1 nimetatud teates.
 
 (6) Käesolevas paragrahvis sätestatut ei kohaldata, kui fondi tingimusi või põhikirja muudetakse käesoleva seaduse § 37 lõike 3 punktis 1 nimetatud asjaoludel.
