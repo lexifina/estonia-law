@@ -22,7 +22,11 @@
 
 - 6) investoritele esitatav informatsioon fondi kohta vastavalt käesoleva seaduse §-s 269 sätestatule;
 
-- 7) kui asjakohane, siis informatsioon selle kohta, kuidas välistatakse fondi pakkumine isikutele, kes ei ole käsitatavad kutseliste investoritena, sealhulgas juhul, kui fondi pakub kolmas isik investeerimisteenuste või kõrvalteenuste osutamise raames.
+- 7) kui asjakohane, siis informatsioon selle kohta, kuidas välistatakse fondi pakkumine isikutele, kes ei ole käsitatavad kutseliste investoritena, sealhulgas juhul, kui fondi pakub kolmas isik investeerimisteenuste või kõrvalteenuste osutamise raames;
+
+- 8) aadress või muud kontaktandmed, mida kasutatakse järelevalvetasust teatamiseks;
+
+- 9) kui fondi pakutakse isikule, kes ei ole kutseline investor, siis ülevaade, kuidas täidetakse käesoleva seaduse § 91¹ lõikes 1 või § 270¹ lõikes 1 nimetatud kohustusi.
 
 (3) Finantsinspektsioon teatab fondivalitsejale 20 tööpäeva jooksul nõuetekohase teabe saamisest arvates, kas fondi pakkumine Eestis on lubatud või mitte. Lubava teate saamise päevast alates võib fondivalitseja Eestis fondi pakkuda. Fondi pakkumist keelava teate esitamine on lubatav vaid juhul, kui fondivalitseja tegevus ei vasta käesolevas seaduses sätestatud nõuetele.
 

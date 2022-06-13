@@ -12,7 +12,21 @@
 
 - 5) sihtriigis pakutavate fondi osakute või aktsiate liikide nimetused, kui fondil on eri liiki osakuid või aktsiaid;
 
-- 6) märge selle kohta, kas fondi osakuid või aktsiaid pakub sihtriigis sama fondivalitseja, kes valitseb fondi Eestis.
+- 6) märge selle kohta, kas fondi osakuid või aktsiaid pakub sihtriigis sama fondivalitseja, kes valitseb fondi Eestis;
+
+- 7) aadress või muud kontaktandmed, mida kasutatakse järelevalvetasust teatamiseks;
+
+- 8) teave, kuidas tagatakse investorile võimalus nõuda osakute või aktsiate tagasivõtmist ja väljamaksete tegemist kooskõlas käesoleva lõike punktides 1–3 nimetatud dokumentidega;
+
+- 9) ülevaade, kuidas investorile antakse teavet tagasivõtmise korralduste tegemise ning osakute ja aktsiate eest saadava tulu väljamaksmise kohta;
+
+- 10) teave, kuidas teavitatakse sihtriigi investorit fondivalitseja investorite kaebuste lahendamise korrast;
+
+- 11) ülevaade, kuidas fondi investorile tehakse fondi kohta kättesaadavaks käesoleva lõike punktides 1–3 nimetatud dokumendid;
+
+- 12) ülevaade, kuidas antakse investorile püsival andmekandjal teavet käesoleva lõike punktides 8–11 nimetatud tegevuste kohta;
+
+- 13) märge fondivalitseja nimetatud selle kontaktisiku kohta, kes vahendab teavet sihtriigi finantsjärelevalve asutusele.
 
 (2) Fondivalitseja esitab andmed ja dokumendid, välja arvatud põhiteabe, omal valikul kas ingliskeelsena, sihtriigi ametlikus keeles või sihtriigi finantsjärelevalve asutuse poolt heaks kiidetud keeles. Andmete ja dokumentide sisu ning vormi nõudeid on täpsustatud komisjoni määruses (EL) nr 584/2010, millega rakendatakse Euroopa Parlamendi ja nõukogu direktiivi 2009/65/EÜ seoses standardteate ja eurofondi tõendi vormi ja sisuga, elektroonilise side kasutamisega pädevate asutuste vaheliseks üksteise teavitamiseks ning kohapealse kontrolli ja uurimise korra ja pädevate asutuste vahelise teabevahetusega (ELT L 176, 10.07.2010, lk 16–27).
 
@@ -28,6 +42,10 @@
 
 (8) Fondivalitseja teavitab sihtriigi finantsjärelevalve asutust käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud andmete ja dokumentide muutmisest, märkides seejuures, kus saab ajakohastatud andmete ja dokumentidega tutvuda.
 
-(9) Enne käesoleva paragrahvi lõike 1 punktis 4 või 5 nimetatud andmete muutmist teavitab fondivalitseja sellest sihtriigi finantsjärelevalve asutust.
+(9) Käesoleva paragrahvi lõike 1 punktides 4–13 nimetatud andmete muutmisest teavitab fondivalitseja Finantsinspektsiooni ja sihtriigi finantsjärelevalve asutust kirjalikult vähemalt üks kuu enne muudatuse jõustamist.
+
+(9¹) Finantsinspektsioon keelab 15 tööpäeva jooksul pärast käesoleva paragrahvi lõike 9 kohase teavituse saamist fondivalitsejal muudatusi jõustada, kui muudatuste jõustumise tulemusena ei oleks fondivalitseja tegevus käesoleva seadusega kooskõlas. Finantsinspektsioon teavitab muudatuste jõustamise keelamisest fondivalitseja sihtriigi finantsjärelevalve asutust.
+
+(9²) Kui käesoleva seadusega vastuolus olevad muudatused jõustuvad, on Finantsinspektsioonil õigus fondivalitseja tegevuse seadusega kooskõlla viimiseks rakendada kõiki käesolevas seaduses nimetatud meetmeid, kaasa arvatud fondi pakkumise keelamine. Finantsinspektsioon teavitab rakendatud meetmetest fondivalitseja sihtriigi finantsjärelevalve asutust viivitamata.
 
 (10) Eurofondi piiriülese pakkumise põhimõtted on sätestatud komisjoni määruse (EL) nr 584/2010 artiklites 1–5.

@@ -18,10 +18,30 @@
 
 (5) Kui taotlus ei vasta käesoleva paragrahvi lõikes 2 sätestatud nõuetele, nõuab Finantsinspektsioon taotlejalt puuduste kõrvaldamist või jätab registreerimisavalduse rahuldamata.
 
+(5¹) Finantsinspektsioon võib jätta registreerimisavalduse rahuldamata, kui:
+
+- 1) esitatud andmetest ei selgu üheselt, et taotleja asukoht ja tegevuskoht, sealhulgas püsiva ja kestva majandustegevuse koht, on Eestis;
+
+- 2) taotleja ei valitse käesoleva seaduse § 2 lõikes 1 sätestatud mõistele vastavat investeerimisfondi;
+
+- 3) Finantsinspektsioonile esitatud andmed või dokumendid on ebaõiged või eksitavad.
+
 (6) Finantsinspektsioon kannab väikefondi valitseja nime ja kontaktandmed Finantsinspektsiooni juhatuse otsuse alusel registrisse kahe kuu jooksul nõuetekohase registreerimisavalduse saamise päevast arvates.
 
 (7) Väikefondi valitseja teavitab viivitamata Finantsinspektsiooni oma kontaktandmete ja põhikirja või muu samaväärse dokumendi muutmisest ning esitab vastavad dokumendid.
 
 (8) Väikefondi valitseja esitab Finantsinspektsioonile regulaarselt teavet vastavalt käesoleva seaduse §-s 454 sätestatule.
 
-(9) Väikefondi valitseja teavitab viivitamata Finantsinspektsiooni väikefondi valitsejana tegutsemise lõpetamisest või kui ta ei ole kahe kuu jooksul alustanud fondi valitsemist ning esitab seda kinnitavad andmed. Finantsinspektsioon kustutab sellisel juhul väikefondi valitseja registrist.
+(9) Väikefondi valitseja teavitab viivitamata Finantsinspektsiooni väikefondi valitsejana tegutsemise lõpetamisest või kui ta ei ole kuue kuu jooksul alustanud fondi valitsemist ning esitab seda kinnitavad andmed. Finantsinspektsioon kustutab sellisel juhul väikefondi valitseja registrist.
+
+(10) Finantsinspektsioon võib väikefondi valitseja registrist kustutada, kui:
+
+- 1) väikefondi valitseja ei ole kuue kuu jooksul tema registreerimisest arvates alustanud fondi valitsemist;
+
+- 2) registreeringu taotlemisel on Finantsinspektsioonile esitatud valeandmeid, millel oli registreerimise otsustamisel oluline tähendus;
+
+- 3) väikefondi valitseja avaldab oma tegevuse kohta oluliselt ebaõigeid või eksitavaid andmeid või reklaami;
+
+- 4) väikefondi valitseja on toime pannud rahapesualase rikkumise või rikub õigusaktiga kehtestatud rahapesu ja terrorismi rahastamise tõkestamise korda;
+
+- 5) esinevad käesoleva seaduse § 453 lõikes 5¹ sätestatud alused.

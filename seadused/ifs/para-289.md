@@ -2,7 +2,7 @@
 
 (1) Depositoorium:
 
-- 1) hoiab fondi raha, väärtpabereid ja muud vara, mida on võimalik hoida, ülejäänud vara kohta peab arvestust;
+- 1) hoiab fondi väärtpabereid ja muid finantsinstrumente, mida on võimalik hoida, ülejäänud vara kohta peab arvestust;
 
 - 2) arveldab fondi varaga tehtud tehinguid;
 

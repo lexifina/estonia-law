@@ -1,6 +1,6 @@
 # § 436. Kolmandas riigis asutatud fondivalitseja tegevus kolmanda riigi fondi Eestis lihtsustatud korras pakkumisel
 
-(1) Fondivalitseja võib pakkuda kolmanda riigi fondi Eestis Finantsinspektsiooni loal käesoleva seaduse §-des 424–435 sätestatud nõudeid järgimata juhul, kui fondi ei kavatseta pakkuda teistes lepinguriikides ja fondi ei soovita pakkuda Eestis avalikult.
+(1) Fondivalitseja võib pakkuda kolmanda riigi fondi Eestis Finantsinspektsiooni loal käesoleva seaduse §-des 424–435 sätestatud nõudeid järgimata juhul, kui fondi ei kavatseta pakkuda teistes lepinguriikides ja fondi pakutakse ainult kutselisele investorile.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud viisil fondi pakkumine Eestis on lubatav järgmistel tingimustel:
 

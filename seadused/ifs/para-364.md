@@ -1,6 +1,6 @@
 # § 364. Ülesannete osalise edasiandmise üldsätted
 
-(1) Käesoleva seaduse §-s 305 nimetatud tegevusi võib fondivalitseja edasi anda kirjaliku lepingu alusel kolmandale isikule (edaspidi edasiandmine) vaid järgmistel tingimustel:
+(1) Käesoleva seaduse § 91¹ lõikes 1, § 270¹ lõikes 1, §-s 305 ja § 408 lõikes 1 nimetatud tegevusi võib fondivalitseja edasi anda kirjaliku lepingu alusel kolmandale isikule (edaspidi edasiandmine) vaid järgmistel tingimustel:
 
 - 1) edasiandmine ei kahjusta fondi ja fondi investorite õigustatud huve;
 

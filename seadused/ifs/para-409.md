@@ -1,10 +1,12 @@
 # § 409. Eestis asutatud fondivalitseja tegevuse alused
 
-(1) Käesolevas jaotises sätestatut kohaldatakse Eestis asutatud ja Finantsinspektsiooni tegevusluba omavale alternatiivfondi valitsevale fondivalitsejale alternatiivfondi pakkumisel või alternatiivfondi valitsemisel.
+(1) Käesolevas jaotises sätestatut kohaldatakse Eestis asutatud ja Finantsinspektsiooni tegevusluba omavale alternatiivfondi valitsevale fondivalitsejale alternatiivfondi eelturustamisel, pakkumisel ja alternatiivfondi valitsemisel.
 
 (2) Fondivalitseja võib:
 
 - 1) pakkuda Eestis või teises lepinguriigis moodustatud või asutatud fondi (edaspidi käesolevas jaotises lepinguriigi fondi pakkumine) Eestis või teises lepinguriigis;
+
+- 1¹) eelturustada Eestis või teises lepinguriigis moodustatud või asutatud või moodustamata või asutamata fondi (edaspidi käesolevas jaotises lepinguriigi fondi eelturustamine) Eestis või teises lepinguriigis;
 
 - 2) valitseda teises lepinguriigis asutatud fondi.
 

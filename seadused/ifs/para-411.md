@@ -24,6 +24,6 @@
 
 (7) Kui muudatused on kooskõlas käesolevas seaduses sätestatuga, teavitab Finantsinspektsioon sellest sihtriigi finantsjärelevalve asutust.
 
-(8) Finantsinspektsioon keelab fondivalitsejal käesoleva paragrahvi lõigetes 1 ja 2 nimetatud teabe muudatusi jõustada, kui muudatuste jõustumise tulemusena ei oleks fondivalitseja tegevus käesoleva seadusega kooskõlas.
+(8) Finantsinspektsioon keelab 15 tööpäeva jooksul pärast käesoleva paragrahvi lõike 6 kohase teavituse saamist fondivalitsejal käesoleva paragrahvi lõigetes 1 ja 2 nimetatud teabe muudatusi jõustada, kui muudatuste jõustumise tulemusena ei oleks fondivalitseja tegevus käesoleva seadusega kooskõlas.
 
-(9) Kui käesoleva seadusega vastuolus olevad muudatused jõustuvad, on Finantsinspektsioonil õigus fondivalitseja tegevuse seadusega kooskõlla viimiseks rakendada kõiki käesolevas seaduses nimetatud meetmeid, kaasa arvatud fondi valitsemise keelamine.
+(9) Kui käesoleva seadusega vastuolus olevad muudatused jõustuvad, on Finantsinspektsioonil õigus fondivalitseja tegevuse seadusega kooskõlla viimiseks rakendada kõiki käesolevas seaduses nimetatud meetmeid. Finantsinspektsioon teavitab rakendatud meetmetest sihtriigi finantsjärelevalve asutust viivitamata.

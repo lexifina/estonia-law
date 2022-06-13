@@ -12,7 +12,7 @@
 
 - 5) teave fondi depositooriumi või selle määramiseks tehtud toimingute kohta;
 
-- 6) investoritele esitatav teave iga fondi kohta, lähtudes avaliku fondi korral käesoleva seaduse §-des 74 ja 90 sätestatust ning mitteavaliku fondi korral käesoleva seaduse §-s 269 sätestatust koos teabega selle kohta, kuidas välistatakse fondi pakkumine isikutele, kes ei ole käsitatavad kutseliste investoritena, sealhulgas juhul, kui fondi pakub kolmas isik investeerimisteenuse osutamise raames.
+- 6) investoritele esitatav teave iga fondi kohta, lähtudes avaliku fondi korral käesoleva seaduse §-des 74 ja 90 sätestatust ning mitteavaliku fondi korral käesoleva seaduse §-s 269 sätestatust ning kui asjakohane, siis informatsioon selle kohta, kuidas välistatakse fondi pakkumine isikutele, kes ei ole käsitatavad kutseliste investoritena, sealhulgas juhul, kui fondi pakub kolmas isik investeerimisteenuse osutamise raames.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud andmeid ei tule taotlusele lisada, kui need on esitatud Finantsinspektsioonile avaliku fondi tingimuste või põhikirja kooskõlastamise taotlemise menetluses või mitteavaliku fondi kohta Finantsinspektsioonile esitatava teabena vastavalt käesoleva seaduse §-le 268.
 

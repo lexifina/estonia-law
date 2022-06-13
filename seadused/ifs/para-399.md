@@ -36,6 +36,10 @@
 
 (9) Andmete või dokumentide muutmisest teavitab fondivalitseja Finantsinspektsiooni ja sihtriigi finantsjärelevalve asutust vähemalt üks kuu enne muudatuste jõustumist.
 
+(9¹) Finantsinspektsioon keelab 15 tööpäeva jooksul pärast käesoleva paragrahvi lõike 9 kohase teavituse saamist fondivalitsejal muudatusi jõustada, kui muudatuste jõustumise tulemusena ei oleks fondivalitseja tegevus käesoleva seadusega kooskõlas. Finantsinspektsioon teavitab muudatuste jõustamise keelamisest fondivalitseja sihtriigi finantsjärelevalve asutust.
+
+(9²) Kui käesoleva seadusega vastuolus olevad muudatused jõustuvad, on Finantsinspektsioonil õigus fondivalitseja tegevuse seadusega kooskõlla viimiseks rakendada kõiki käesolevas seaduses nimetatud meetmeid. Finantsinspektsioon teavitab rakendatud meetmetest fondivalitseja sihtriigi finantsjärelevalve asutust viivitamata.
+
 (10) Finantsinspektsioon teeb sihtriigi finantsjärelevalve asutusele teatavaks iga sellise muudatuse Eestis rakendatavas investorikaitse skeemis, mis on tehtud fondivalitseja tegutsemise ajal sihtriigis, samuti iga muudatuse käesoleva paragrahvi lõike 6 alusel edastatud andmetes fondivalitseja tegevusloa ulatuse ja valitsetavate eurofondidega seotud piirangute kohta.
 
 (11) Finantsinspektsioon võib oma ettekirjutusega keelata fondivalitsejal sihtriigis filiaali kaudu tegutsemise või piiriülese teenuse osutamise, kui:

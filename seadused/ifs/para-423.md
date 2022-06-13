@@ -1,6 +1,6 @@
 # § 423. Eestis või lepinguriigis asutatud fondivalitseja tegevus fondi pakkumisel Eestis lihtsustatud korras
 
-(1) Eestis või teises lepinguriigis asutatud fondivalitseja võib pakkuda fondi osakuid Eestis Finantsinspektsiooni loal käesoleva seaduse §-des 419–422 sätestatud nõudeid järgimata juhul, kui fondi ei kavatseta pakkuda teistes lepinguriikides ja fondi osakuid või aktsiaid ei pakuta Eestis avalikult.
+(1) Eestis või teises lepinguriigis asutatud fondivalitseja võib pakkuda fondi osakuid Eestis Finantsinspektsiooni loal käesoleva seaduse §-des 419–422 sätestatud nõudeid järgimata juhul, kui fondi ei kavatseta pakkuda teistes lepinguriikides ja fondi osakuid või aktsiaid pakutakse ainult kutselisele investorile.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud viisil fondi pakkumine Eestis on lubatav järgmistel tingimustel:
 

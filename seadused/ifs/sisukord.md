@@ -58,7 +58,7 @@
 
   - 3. jagu Raamatupidamine ja aruandlus
 
-  - 4. jagu Alternatiivfondi kohta teabe avalikustamise ja aruandluse erisused
+  - 4. jagu Alternatiivfondi pakkumise, teabe avalikustamise ja aruandluse erisused
 
   - 5. jagu Pensionifondi kohta teabe avalikustamise ja aruandluse erisused
 
@@ -172,9 +172,9 @@
 
 - 20. peatükk Fondi osakute, aktsiate või osade registreerimine ja vara puhasväärtus
 
-- 21. peatükk Fondi kohta teabe esitamine ja raamatupidamine
+- 21. peatükk Fondi kohta teabe esitamine ja avalikustamine ning raamatupidamine
 
-- 22. peatükk Alternatiivfondi valitseja valitsetava alternatiivfondi pakkumise, fondi kohta teabe avalikustamise, aruandluse ja investeerimise nõuded
+- 22. peatükk Alternatiivfondi valitseja valitsetava alternatiivfondi eelturustamisele, pakkumisele, fondi kohta teabe avalikustamisele, aruandlusele ja investeerimisele esitatavad nõuded
 
 - 23. peatükk Fondi jagunemine, ümberkujundamine, ühinemine, lõpetamine ja maksejõuetus
 

@@ -12,6 +12,8 @@
 
 (6) Käesolevas jaos fondi kohta sätestatu kohaldub ka lepingulise fondi allfondi kohta teabe avalikustamisele.
 
+(6¹) Nõuded eurofondi kohta teabe avaldamisele on sätestatud Euroopa Parlamendi ja nõukogu määruses (EL) 2019/1156, millega lihtsustatakse investeerimisfondide piiriülest turustamist ning muudetakse määrusi (EL) nr 345/2013, (EL) nr 346/2013 ja (EL) nr 1286/2014 (ELT L 188, 12.07.2019, lk 55–66).
+
 (7) Igasugune ebaõige, eksitav, mitteõigeaegne või mittetäielik teave loetakse teabe avalikustamata või esitamata jätmiseks.
 
 (8) Fondi kohta avalikustatava teabe täpsemad nõuded võib kehtestada valdkonna eest vastutav minister määrusega.
