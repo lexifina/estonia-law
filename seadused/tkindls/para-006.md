@@ -8,7 +8,7 @@
 
 (2) Töötuskindlustushüvitisele ei ole õigust kindlustatul, kelle viimane töö- või teenistussuhe lõppes:
 
-- 1) töölepingu ülesütlemisel töötaja algatusel või teenistussuhte lõpetamisel ametniku algatusel, välja arvatud töösuhte lõpetamisel töölepingu seaduse § 37 lõikes 5, § 91 lõikes 2 ja § 107 lõikes 2 nimetatud alustel;
+- 1) töölepingu ülesütlemisel töötaja algatusel või teenistussuhte lõpetamisel ametniku algatusel, välja arvatud töösuhte lõpetamisel töölepingu seaduse § 37 lõikes 5, § 91 lõikes 2 ja § 107 lõikes 2 või teenistussuhte lõpetamisel avaliku teenistuse seaduse § 105 lõigetes 1 ja 2 nimetatud alustel;
 
 - 2) töölepingu seaduse § 88 lõike 1 punktides 3–8 nimetatud põhjusel või avaliku teenistuse seaduse § 94 alusel distsiplinaarsüüteo eest teenistusest vabastamisega;
 
