@@ -2,6 +2,8 @@
 
 (1) Ametniku võib tähtajaliselt üle viia teisele ametikohale ühe ametiasutuse sees või teises ametiasutuses olevale ametikohale eesmärgiga suurendada ametniku pädevust ja motivatsiooni või edendada koostööd ametiasutuste vahel.
 
+(1¹) Käesoleva paragrahvi lõikes 1 nimetatud viisil võib ametniku üle viia ka osaliselt.
+
 (2) Ametniku teise ametiasutusse üleviimise korral on ametiasutus, millest ametnik üle viiakse, saatev ametiasutus ning ametiasutus, kuhu ametnik üle viiakse, vastuvõttev ametiasutus.
 
 (3) Ametniku võib tähtajaliselt üle viia, kui:
@@ -12,7 +14,7 @@
 
 (4) Tähtajalise üleviimise korral nimetatakse ametnik teisele ametikohale määratud ajaks. Nimetatud tähtaega võib kõigi osapoolte nõusolekul üks kord pikendada.
 
-(5) Ametniku tähtajalisel üleviimisel peatub ametniku avaliku võimu teostamise õigus sellel ametikohal, millelt ametnik üle viidi.
+(5) Ametniku tähtajalisel üleviimisel peatub ametniku avaliku võimu teostamise õigus sellel ametikohal, millelt ametnik üle viidi, välja arvatud ametniku osalise tähtajalise üleviimise korral.
 
 (6) Kui tähtaeg, milleks ametnik üle viidi, lõpeb, tagab saatev ametiasutus ametnikule vähemalt senise ametikoha ja põhipalga, mida maksti sellel ametikohal saatvas ametiasutuses tema tähtajalise üleviimiseni, või kui põhipalk on tõusnud, siis sellise põhipalga.
 

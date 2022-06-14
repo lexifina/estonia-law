@@ -8,6 +8,8 @@
 
 (4) Kui ametnik hukkub või sureb käesoleva paragrahvi lõigetes 1 ja 2 sätestatud asjaoludel, kannab riik tema matuse korraldamise kulud. Matuse korraldamise kulud on surnu transportimise, tuhastamise või matmise ja leinatalituse kulud.
 
+(4¹) Kui ametnik hukkub või sureb teenistusülesannete täitmise ajal välisriigis, korraldab Välisministeerium riigi kulul põrmu toomise Eestisse, kui sellise kulutuse hüvitamine ei ole ette nähtud kindlustuslepingus.
+
 (5) Vabariigi Valitsus kehtestab määrusega käesoleva paragrahvi lõikes 3 nimetatud hüvitist saama õigustatud isikute ning neile makstava hüvitise osakaalu määramise korra ja käesoleva paragrahvi lõikes 3 nimetatud isikute määramise avalduse vormi.
 
 (6) Kui ametnikul tuvastatakse seoses teenistusülesannete täitmisega õnnetusjuhtumi tagajärjel saadud vigastuse või tekkinud haiguse tõttu töövõimetoetuse seaduse alusel osaline või puuduv töövõime, makstakse talle hüvitist, lähtudes Eesti Töötukassa poolt töövõime esmakordsel hindamisel tuvastatud töövõime ulatusest järgmiselt:

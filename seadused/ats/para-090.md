@@ -10,7 +10,11 @@
 
 - 4) ametnik on nimetatud ametikohale, millele nimetatakse õigusvastaselt teenistusest vabastamise tõttu teenistusse ennistatud ametnik.
 
-(2) Ametnik võib nõuda teenistusest vabastamist koondamise tõttu, kui muudetakse ametijuhendit ulatuses, milles see eeldab ametniku nõusolekut, ja ametnik ei ole seda andnud.
+(2) Ametnik võib nõuda teenistusest vabastamist koondamise tõttu, kui esineb üks järgmistest asjaoludest:
+
+- 1) muudetakse ametijuhendit ulatuses, mis eeldab ametniku nõusolekut, ja ametnik ei ole seda andnud;
+
+- 2) muutub ametniku ametikoha asukoht, mis toob kaasa ametniku elukohavahetuse või ebamõistliku aja- või rahakulu.
 
 (3) Koondamine ei ole lubatud, kui ametikoha ülesanded antakse üle teisele struktuuriüksusele samas ametiasutuses või teisele ametiasutusele.
 
