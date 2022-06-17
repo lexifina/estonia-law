@@ -22,7 +22,9 @@
 
 - 8) [Kehtetu]
 
-- 9) töist sissetulekut, mille on saanud põhikoolis, gümnaasiumis või kutseõppe tasemeõppes õppiv keskhariduseta laps kuni 19-aastaseks saamiseni või pärast 19-aastaseks saamist kuni jooksva õppeaasta lõpuni või õpilase kooli nimekirjast väljaarvamiseni.
+- 9) töist sissetulekut, mille on saanud põhikoolis, gümnaasiumis või kutseõppe tasemeõppes õppiv keskhariduseta laps kuni 19-aastaseks saamiseni või pärast 19-aastaseks saamist kuni jooksva õppeaasta lõpuni või õpilase kooli nimekirjast väljaarvamiseni;
+
+- 10) eluruumi üürilepingu sõlmimise ja tõlketeenuse kulude hüvitist, mis on makstud rahvusvahelise kaitse saanud isikule või perekonnale välismaalasele rahvusvahelise kaitse andmise seaduse alusel.
 
 (2¹) Kui toimetulekutoetuse taotleja või toetust taotleva perekonna liige hakkab saama töist sissetulekut ning enne seda oli talle vähemalt kahel järjestikusel kuul määratud toimetulekutoetus, mille arvestamisel ei võetud arvesse töist sissetulekut, ei arvata töise sissetuleku saamisele vahetult järgnevatel kuudel toimetulekutoetuse arvestamisel üksi elava isiku või perekonna sissetulekute hulka:
 

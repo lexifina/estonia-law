@@ -10,4 +10,4 @@
 
 (5) Käesolevat paragrahvi ei kohaldata ema vanemahüvitisele, välja arvatud käesoleva seaduse §-s 43 sätestatud juhul.
 
-(6) Käesolevat paragrahvi ei kohaldata ema vanemahüvitisele, kui selle arvutamisel lähtutakse käesoleva seaduse § 39 lõigetest 6¹–6³ ning ema on olnud vanemahüvitise arvestusperioodi jooksul Eesti Töötukassas töötuna arvel 183 kalendripäeva või rohkem.
+(6) Käesolevat paragrahvi kohaldatakse ema vanemahüvitisele, kui selle arvutamisel lähtutakse käesoleva seaduse § 39 lõigetest 6¹–6³ ning ema on olnud vanemahüvitise arvestusperioodi jooksul Eesti Töötukassas töötuna arvel 183 kalendripäeva või rohkem.
