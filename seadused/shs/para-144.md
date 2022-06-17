@@ -30,7 +30,9 @@
 
 - 14) kohaliku omavalitsuse üksuse korraldatava vältimatu sotsiaalabi andmisega seotud andmed;
 
-- 15) kohaliku omavalitsuse üksuse poolt matuse korraldamise kulude katmiseks makstava toetuse andmed ja kohaliku omavalitsuse üksuse poolt matuse korraldamise andmed.
+- 15) kohaliku omavalitsuse üksuse poolt matuse korraldamise kulude katmiseks makstava toetuse andmed ja kohaliku omavalitsuse üksuse poolt matuse korraldamise andmed;
+
+- 16) rahvusvahelise kaitse saanud isiku või perekonna eest välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed, kui selline kohustus tuleb sama seaduse § 73 lõike 3¹ alusel Sotsiaalkindlustusametiga sõlmitud halduslepingust.
 
 (1¹) Käesoleva seaduse § 15¹ lõikes 2 sätestatud isiku abivajaduse ja sellele vastava abi väljaselgitamisel kannab kohaliku omavalitsuse üksus sotsiaalteenuste ja -toetuste andmeregistrisse abivajaduse, edasise juhtumiplaani ja menetlustoimingute andmed.
 
@@ -64,4 +66,10 @@
 
 - 3) andmed lapsendamise sooviavalduse ning lapsendamise ettevalmistamisega seotud dokumentide ja toimingute kohta;
 
-- 4) andmed hoolduspere sooviavalduse ning hoolduspere ettevalmistamisega seotud dokumentide ja toimingute kohta.
+- 4) andmed hoolduspere sooviavalduse ning hoolduspere ettevalmistamisega seotud dokumentide ja toimingute kohta;
+
+- 4¹) andmed välismaalasele rahvusvahelise kaitse andmise seaduse kohaselt vastu võetud rahvusvahelist kaitset taotleva ja kaitse saanud isiku kohta;
+
+- 4²) rahvusvahelise kaitse saanud isiku või perekonna eest välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed, kui neid ei ole andmeregistrisse kandnud kohaliku omavalitsuse üksus või eraõiguslik juriidiline isik, kellega Sotsiaalkindlustusamet on sõlminud halduslepingu sama seaduse § 73 lõike 3¹ alusel.
+
+(7) Eraõiguslik juriidiline isik, kellega Sotsiaalkindlustusamet on sõlminud halduslepingu välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 3¹ alusel, kannab sotsiaalteenuste ja -toetuste andmeregistrisse rahvusvahelise kaitse saanud isiku või perekonna eest sama seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed, kui selline kohustus tuleb halduslepingust.

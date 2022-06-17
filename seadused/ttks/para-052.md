@@ -12,6 +12,8 @@
 
 - 2³) COVID-19 põhjustava viiruse levikust tulenevalt käesoleva paragrahvi lõike 1³ alusel kehtestatud tingimuste ja korra kohaselt Eesti Haigekassa kaudu tervishoiuteenuse osutajale või kiirabibrigaadi pidajale teenuste eest tasumist riigieelarvega ettenähtud summa piires;
 
+- 2⁴) hädaolukorrast tulenevalt või sõjas haavata saanud isikute raviks käesoleva paragrahvi lõike 1³ alusel kehtestatud tingimuste ja korra kohaselt Eesti Haigekassa kaudu tervishoiuteenuse osutajale või kiirabibrigaadi pidajale teenuste eest tasumist riigieelarvega ettenähtud summa piires;
+
 - 3) tervishoiuteenuse kvaliteedi ekspertkomisjoni tegevust;
 
 - 4) riiklikke tervishoiuprogramme;
@@ -38,7 +40,7 @@
 
 (1²) Eriolukorra, erakorralise seisukorra või sõjaseisukorraga seotud hüvitisi ja teenuste eest tasumist võib rakendada kuni vajaduse äralangemiseni, kuid mitte kauem kui 60 kalendripäeva pärast eriolukorra, erakorralise seisukorra või sõjaseisukorra lõppemist.
 
-(1³) Vabariigi Valitsus võib määrusega kehtestada käesoleva paragrahvi lõike 1 punktides 2¹–2³ nimetatud hüvitiste ning teenuste eest maksmise tingimused ja korra.
+(1³) Vabariigi Valitsus võib määrusega kehtestada käesoleva paragrahvi lõike 1 punktides 2¹–2⁴ nimetatud hüvitiste ning teenuste eest maksmise tingimused ja korra.
 
 (2) Riigieelarvest Justiitsministeeriumi kaudu rahastatakse:
 
