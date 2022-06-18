@@ -4,7 +4,7 @@
 
 (2) Välismaalase Eestisse saabumise ja Eestis viibimise seaduslike aluste kontrollimiseks võib Politsei- ja Piirivalveamet või Kaitsepolitseiamet välismaalast ilma halduskohtu loata kinni pidada kuni 48 tundi.
 
-(3) Politsei- ja Piirivalveamet või Kaitsepolitseiamet taotleb halduskohtult loa välismaalase kinnipidamiseks kuni seitsmeks päevaks, kui massilisest sisserändest põhjustatud hädaolukorras ei ole objektiivse takistuse tõttu võimalik välismaalase suhtes teha vajalikke menetlustoiminguid, et kohus saaks hinnata välismaalase kinnipidamise põhjendatust käesoleva seaduse § 15 lõikes 2 sätestatud alusel.
+(3) Politsei- ja Piirivalveamet või Kaitsepolitseiamet taotleb halduskohtult loa välismaalase kinnipidamiseks kuni seitsmeks päevaks, kui massilisest sisserändest põhjustatud hädaolukorras ei ole objektiivse takistuse tõttu võimalik välismaalase suhtes teha vajalikke menetlustoiminguid, et kohus saaks hinnata välismaalase kinnipidamise põhjendatust käesoleva seaduse § 23 lõikes 1 sätestatud alusel.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud juhul esitab Politsei- ja Piirivalveamet või Kaitsepolitseiamet halduskohtule välismaalase kinnipidamise taotluse hiljemalt 24 tunni jooksul välismaalase kinnipidamisest arvates. Taotluses kirjeldatakse vähemalt massilise sisserände olulisi asjaolusid, loetletakse välismaalased ja nendega seotud menetlustoimingud, mille tegemine on takistatud, ning märgitakse menetlustoimingute läbiviimiseks vajalik aeg.
 

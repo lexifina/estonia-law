@@ -1,6 +1,12 @@
 # § 17. Vastuvõttev riik
 
-(1) Väljasaadetav saadetakse välja riiki, kust ta saabus Eestisse, välismaalase kodakondsusriiki, asukohariiki või kolmanda riigi nõusolekul kolmandasse riiki, kui Euroopa Liidu õigusakt või välisleping ei sätesta teisiti. Valikuvõimaluse korral lähtutakse väljasaadetava põhjendatud eelistusest, kui see ei takista oluliselt väljasaatmise täideviimist.
+(1) Viibimisaluseta Eestis viibiv välismaalane on kohustatud lahkuma või ta saadetakse välja:
+
+- 1) tema kodakondsusjärgsesse riiki;
+
+- 2) transiidiriiki Euroopa Liidu või kahepoolse tagasivõtulepingu või muu kokkuleppe kohaselt või
+
+- 3) kolmandasse riiki tingimusel, et välismaalane soovib sinna lahkuda ja ta seal vastu võetakse.
 
 (2) [Kehtetu]
 

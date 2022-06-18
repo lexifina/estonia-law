@@ -1,19 +1,13 @@
-# § 15. Välismaalase kinnipidamine ja väljasaatmise korraldamine
+# § 15. Välismaalase kinnipidamine väljasõidukohustuse kindlakstegemiseks
 
-(1) Välismaalast võib kinni pidada käesoleva paragrahvi lõikes 2 sätestatud alusel, kui käesolevas seaduses sätestatud järelevalvemeetmeid ei ole võimalik tõhusalt kohaldada. Kinnipidamine peab olema kooskõlas proportsionaalsuse põhimõttega ning kinnipidamisel peab arvestama igal üksikjuhtumil välismaalasega seotud olulisi asjaolusid.
+(1) Politsei- ja Piirivalveamet või Kaitsepolitseiamet võib välismaalast ilma halduskohtu loata kinni pidada kuni 48 tundi, et kontrollida välismaalase Eestisse saabumise ja Eestis viibimise seaduslikke aluseid ning selgitada välja tema kinnipidamise vajalikkus käesoleva seaduse § 23 lõikes 1 sätestatud alusel.
 
-(2) Välismaalast võib kinni pidada, kui käesolevas seaduses sätestatud järelevalvemeetmete kohaldamine ei taga lahkumiskohustuse täitmise tulemuslikkust ning eelkõige juhul, kui:
+(2) Kinnipidamine peab olema kooskõlas proportsionaalsuse põhimõttega ning kinnipidamisel peab igal üksikjuhtumil arvestama välismaalasega seotud olulisi asjaolusid.
 
-- 1) esineb välismaalase põgenemise oht;
+(3) Politsei- ja Piirivalveamet või Kaitsepolitseiamet vabastab välismaalase viivitamata, kui kinnipidamise alus on ära langenud.
 
-- 2) välismaalane ei täida kaasaaitamiskohustust või
+(4) Halduskohtunik võib pikendada käesoleva paragrahvi lõikes 1 sätestatud tähtaega kuni kolme päeva võrra ja anda loa pidada välismaalast kinni nimetatud tähtaja vältel, kui objektiivse takistuse tõttu ei ole välismaalase suhtes võimalik teha vajalikke menetlustoiminguid, mille põhjal saaks kohus hinnata välismaalase kinnipidamise põhjendatust käesoleva seaduse § 23 lõikes 1 sätestatud alusel.
 
-- 3) välismaalasel puuduvad tagasipöördumiseks vajalikud dokumendid või nende hankimine vastuvõtvast või transiidiriigist viibib.
+(5) Kui välismaalane esitab kinnipidamise ajal rahvusvahelise kaitse taotluse, peab Politsei- ja Piirivalveamet või Kaitsepolitseiamet ta kinni ja taotleb 48 tunni jooksul rahvusvahelise kaitse taotluse esitamisest arvates halduskohtult loa pidada välismaalast kinni kuni kaks kuud, kui esinevad välismaalasele rahvusvahelise kaitse andmise seaduse § 36¹ lõikes 2 sätestatud rahvusvahelise kaitse taotleja kinnipidamise alus ja sama paragrahvi lõikes 1 nimetatud põhimõtted.
 
-(3) Politsei- ja Piirivalveamet või Kaitsepolitseiamet võib välismaalast käesoleva paragrahvi lõikes 2 sätestatud alusel ja lõikes 1 nimetatud põhimõtteid arvestades ilma halduskohtu loata kinni pidada kuni 48 tundi.
-
-(4) Politsei- ja Piirivalveamet või Kaitsepolitseiamet vabastab välismaalase viivitamata, kui kinnipidamise alus on ära langenud või kui väljasaatmine on perspektiivitu.
-
-(5) Väljasaatmise korraldamisel edastab Kaitsepolitseiamet Politsei- ja Piirivalveametile andmed välismaalase kohta, kelle suhtes kohaldatakse väljasaatmist.
-
-(6) Käesoleva paragrahvi lõikes 5 sätestatud andmete loetelu ja andmete edastamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(6) Välismaalase kinnipidamine protokollitakse.
