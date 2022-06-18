@@ -2,9 +2,11 @@
 
 (1) Välismaalane saadetakse Eestist välja lahkumisettekirjutuse sundtäitmise tähtaja saabumisel.
 
-(2) Välismaalane, kelle suhtes on Schengeni konventsiooni liikmesriik teinud otsuse, millega kohustatakse välismaalast riigist lahkuma, ja see otsus on kehtiv ning vabatahtliku lahkumise tähtaeg on lõppenud, saadetakse Eestist välja lahkumisettekirjutust tegemata.
+(2) Välismaalane, kelle suhtes on Schengeni konventsiooni liikmesriik teinud otsuse, millega kohustatakse välismaalast lahkuma kolmandasse riiki, ja see otsus on kehtiv ning vabatahtliku lahkumise tähtaeg on lõppenud, saadetakse Eestist välja lahkumisettekirjutust tegemata.
 
 (2¹) Välismaalane, kellele kohus on lisakaristusena mõistnud väljasaatmise või kelle lahkumiskohustus on kohtulahendiga pööratud sundtäitmisele, saadetakse riigist välja ilma lahkumisettekirjutust tegemata.
+
+(2²) Lahkumisettekirjutuse võib jätta tegemata käesoleva paragrahvi lõikes 2 nimetatud välismaalase suhtes, kui tema vabatahtliku lahkumise tähtaeg ei ole lõppenud ning kui ei esine käesoleva seaduse § 7² lõikes 2 sätestatud lahkumisettekirjutuse sundtäitmise alust.
 
 (3) [Kehtetu]
 

@@ -1,6 +1,6 @@
 # § 7². Lahkumiskohustuse täitmise tähtaja määramine
 
-(1) Lahkumiskohustuse vabatahtliku täitmise tähtaeg on lahkumisettekirjutusega määratud tähtpäev, mille saabumise ajaks on välismaalane kohustatud Eestist lahkuma.
+(1) Lahkumiskohustuse vabatahtliku täitmise tähtaeg on lahkumisettekirjutuses määratud tähtpäev, mille saabumise ajaks on välismaalane kohustatud Eestist lahkuma käesoleva seaduse § 17 lõikes 1 sätestatud vastuvõtvasse riiki.
 
 (1¹) Lahkumisettekirjutuses määratakse lahkumiskohustuse vabatahtliku täitmise tähtaeg.
 

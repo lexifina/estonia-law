@@ -1,4 +1,4 @@
-# § 7⁴. Lahkumisettekirjutuses kohaldatava sissesõidukeelu kehtivusaja määramine ja lahkumisettekirjutuses sissesõidukeelu kohaldamata jätmine
+# § 7⁴. Lahkumisettekirjutuses kohaldatava sissesõidukeelu kehtivusaja ja kohaldamisala määramine ja lahkumisettekirjutuses sissesõidukeelu kohaldamata jätmine
 
 (1) Lahkumisettekirjutuses kohaldatakse välismaalase suhtes sissesõidukeeldu kolmeks aastaks lahkumisettekirjutuse täitmise päevast arvates.
 
@@ -8,7 +8,9 @@
 
 (4) Sissesõidukeelu võib humaansetel kaalutlustel jätta kohaldamata.
 
-(4¹) Politsei- ja Piirivalveamet või Kaitsepolitseiamet võib lahkumisettekirjutuses piirata välismaalase suhtes kohaldatud sissesõidukeelu kehtivust Eesti Vabariigi territooriumiga, kui välismaalasel on seaduslik alus Schengeni konventsiooni liikmesriigis elamiseks või ajutiseks viibimiseks.
+(4¹) Välismaalase suhtes, kes ei ole Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi ega Šveitsi Konföderatsiooni kodanik või tema perekonnaliige, kohaldatakse Schengeni sissesõidukeeldu.
+
+(4²) Politsei- ja Piirivalveamet või Kaitsepolitseiamet piirab lahkumisettekirjutuses välismaalase suhtes kohaldatud sissesõidukeelu kehtivust Eesti Vabariigi territooriumiga, kui välismaalase vastuvõtvaks riigiks on Schengeni konventsiooni liikmesriik.
 
 (5) [Kehtetu]
 
