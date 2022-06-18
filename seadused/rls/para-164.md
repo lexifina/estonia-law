@@ -1,10 +1,10 @@
-# § 164. Aeronavigatsiooniteenuse osutaja sertifikaadi väljaandmise, muutmise ja kehtivusaja pikendamise taotluse läbivaatamine
+# § 164. Lennuliikluse korraldamise teenuse osutaja, aeronavigatsiooniteenuse osutaja ja lennuprotseduuride väljatöötaja sertifikaadi väljaandmise ja muutmise taotluse läbivaatamine ning sertifikaadi hoidmine
 
-(1) Aeronavigatsiooniteenuse osutaja esmase sertifikaadi taotluse läbivaatamise eest tasutakse riigilõivu 2800 eurot.
+(1) Lennuliikluse korraldamise teenuse osutaja, aeronavigatsiooniteenuse osutaja ja lennuprotseduuride väljatöötaja esmase sertifikaadi taotluse läbivaatamise eest tasutakse riigilõivu 2800 eurot.
 
-(2) Aeronavigatsiooniteenuse osutaja sertifikaadi muutmise taotluse läbivaatamise eest tasutakse riigilõivu 185 eurot.
+(2) Lennuliikluse korraldamise teenuse osutaja, aeronavigatsiooniteenuse osutaja ja lennuprotseduuride väljatöötaja sertifikaadi muutmise taotluse läbivaatamise eest tasutakse riigilõivu 185 eurot.
 
-(3) Aeronavigatsiooniteenuse osutaja sertifikaadi kehtivuse lõppemisel uue sertifikaadi väljaandmise eest tasutakse uue sertifikaadi iga kehtivusaasta kohta riigilõivu:
+(3) Lennuliikluse korraldamise teenuse osutaja, aeronavigatsiooniteenuse osutaja ja lennuprotseduuride väljatöötaja sertifikaadi hoidmise eest tasutakse sertifikaadi iga aasta kohta riigilõivu:
 
 - 1) piirkondliku lennujuhtimisteenuse osutamise puhul 800 eurot;
 
@@ -24,6 +24,12 @@
 
 - 9) navigatsiooniteenuse osutamise puhul 400 eurot;
 
-- 10) seireteenuse osutamise puhul 400 eurot.
+- 10) seireteenuse osutamise puhul 400 eurot;
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud riigilõivu võib tasuda aasta kaupa. Sellisel juhul tasutakse riigilõiv iga aasta kohta jooksva aasta 31. märtsiks olenevalt sellest, mitmeks aastaks sertifikaat välja on antud.
+- 11) õhuruumi korraldamise teenuse osutaja (ASM) puhul 400 eurot;
+
+- 12) lennuliiklusvoo juhtimisteenuse osutaja (ATFM) puhul 400 eurot;
+
+- 13) lennuprotseduuride väljatöötaja (ASD) puhul 400 eurot.
+
+(4) [Kehtetu]

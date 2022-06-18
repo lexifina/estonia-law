@@ -4,7 +4,7 @@
 
 - 1) lennujuhiõpilase, erapiloodi, purilennuki, õhupalli, ülikerglennuki ja kergõhusõiduki piloodi ning lennundustehnilise töötaja taotluse puhul 40 eurot;
 
-- 2) ameti- ja liinipiloodi, lennujuhi, lennuinformaatori või lendude korraldaja taotluse puhul 80 eurot.
+- 2) ameti- ja liinipiloodi, teise piloodi, lennujuhi, lennuinformaatori või lendude korraldaja taotluse puhul 80 eurot.
 
 (2) Lennundusloa uuendamise või duplikaadi väljaandmise eest tasutakse riigilõivu:
 

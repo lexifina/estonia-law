@@ -12,7 +12,7 @@
 
 (2²) Lennuõnnetuse ja tõsise lennuintsidendi ohutusjuurdlust (edaspidi ohutusjuurdlus) teostatakse vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) nr 996/2010.
 
-(2³) Lennuintsidendi ja Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008 lisas II nimetatud õhusõidukiga juhtunud lennuõnnetuse ning tõsise lennuintsidendi suhtes võib Ohutusjuurdluse Keskus algatada ohutusjuurdluse, arvestades õnnetuse või intsidendi tõsidust ja võimalust teha sellest järeldusi, mis on vajalikud, et vältida sellist õnnetust või intsidenti tulevikus.
+(2³) Lennuintsidendi ja Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1139 artikli 2 lõike 3 punktis d nimetatud õhusõidukiga juhtunud lennuõnnetuse ning tõsise lennuintsidendi suhtes võib Ohutusjuurdluse Keskus algatada ohutusjuurdluse, arvestades õnnetuse või intsidendi tõsidust ja võimalust teha sellest järeldusi, mis on vajalikud, et vältida sellist õnnetust või intsidenti tulevikus.
 
 (3) Ohutusjuurdluse Keskusel on õigus eriteadmisi nõudvate asjaolude selgitamiseks kaasata eksperte ja moodustada komisjone. Ohutusjuurdlusse kaasatud ekspert ja komisjon osalevad ohutusjuurdluses ohutusjuurdlust teostava ametiisiku juhtimise ja järelevalve all.
 

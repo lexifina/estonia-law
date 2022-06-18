@@ -1,6 +1,6 @@
 # § 50². Kohaldamisala
 
-(1) Käesolevat peatükki kohaldatakse äriliseks lennuliikluseks avatud suurima reisijate arvuga lennujaamale (edaspidi käesolevas peatükis lennujaam).
+(1) Käesolevat peatükki kohaldatakse äriliseks lennuliikluseks avatud suurima reisijate arvuga lennujaamale.
 
 (2) Käesolevat peatükki ei kohaldata tasude suhtes, mida kogutakse:
 

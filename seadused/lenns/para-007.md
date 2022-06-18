@@ -4,7 +4,7 @@
 
 (2) [Kehtetu]
 
-(3) Eestis rakendatakse Euroopa Ühinenud Lennuametite (Joint Aviation Authorities – JAA) menetlustoiminguid (Joint Implementation Procedures – JIP).
+(3) [Kehtetu]
 
 (4) Lennundustegevusega tegelevate isikute suhtes võib Transpordiamet lennundustegevuse ohutuse tagamiseks kehtestada ajutisi piiranguid kuni ohu tekkepõhjuste väljaselgitamiseni.
 
@@ -18,6 +18,8 @@
 
 (9) [Kehtetu]
 
-(10) Transpordiamet on pädev asutus Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008, mis käsitleb tsiviillennunduse valdkonna ühiseeskirju ja millega luuakse Euroopa Lennundusohutusamet ning tunnistatakse kehtetuks nõukogu direktiiv 91/670/EMÜ, määrus (EÜ) nr 1592/2002 ning direktiiv 2004/36/EÜ (ELT L 79, 19.03.2008, lk 1–49), alusel vastu võetud rakendusmääruste mõistes, kui seaduses või selle alusel antud õigusaktis ei ole sätestatud teisiti.
+(10) Transpordiamet on pädev asutus Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1139, mis käsitleb tsiviillennunduse valdkonna ühisnorme ja millega luuakse Euroopa Liidu Lennundusohutusamet ning millega muudetakse Euroopa Parlamendi ja nõukogu määrusi (EÜ) nr 2111/2005, (EÜ) nr 1008/2008, (EL) nr 996/2010, (EL) nr 376/2014 ja Euroopa Parlamendi ja nõukogu direktiive 2014/30/EL ning 2014/53/EL ning tunnistatakse kehtetuks Euroopa Parlamendi ja nõukogu määrused (EÜ) nr 552/2004 ja (EÜ) nr 216/2008 ning nõukogu määrus (EMÜ) nr 3922/91 (ELT L 212, 22.08.2018, lk 1–122), alusel vastu võetud rakendusmääruste mõistes, kui seaduses või selle alusel antud õigusaktis ei ole sätestatud teisiti.
 
-(11) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008 artikli 14 lõikes 4 nimetatud erandeid teeb Transpordiamet.
+(11) Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1139 artiklis 71 nimetatud erandeid teeb Transpordiamet.
+
+(12) Lennuliikluse teenindamisel kasutatavate raadioside-, navigatsiooni- või jälgimisseadmete raadiosageduste koordineerimise eest vastutab Rahvusvahelise Tsiviillennunduse Organisatsiooni sageduste koordinaator Eestis.

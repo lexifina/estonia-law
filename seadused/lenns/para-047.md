@@ -32,7 +32,7 @@
 
 (5⁶) Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 artikli 16 lõigete 6, 9 ja 11 rakendamise eest vastutav asutus on Transpordiamet.
 
-(5⁷) Eestis kohaldatakse ka Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008 II lisas nimetatud õhusõidukite käitajatele Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 nõudeid.
+(5⁷) Eestis kohaldatakse ka Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1139 artikli 2 lõike 3 punktis d nimetatud õhusõidukite käitajatele Euroopa Parlamendi ja nõukogu määruse (EL) nr 376/2014 nõudeid.
 
 (6) [Kehtetu]
 

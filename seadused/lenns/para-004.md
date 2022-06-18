@@ -4,7 +4,7 @@
 
 (2) Eesti õhuruumi ja Tallinna lennuinfopiirkonna kasutamist korraldab Transpordiamet ning lennuliikluse teenindamise tsiviillennunduses tagavad sertifitseeritud aeronavigatsiooniteenuse osutajad.
 
-(3) Õhusõidukite liiklemisel Tallinna lennuinfopiirkonnas tuleb juhinduda riigisisestest lennureeglitest ja lennureeglitest, mis on sätestatud komisjoni rakendusmääruses (EL) nr 923/2012, millega kehtestatakse ühised lennureeglid ning aeronavigatsiooniteenuseid ja -protseduure käsitlevad käitamissätted ning muudetakse rakendusmäärust (EL) nr 1035/2011 ning määrusi (EÜ) nr 1265/2007, (EÜ) nr 1794/2006, (EÜ) nr 730/2006, (EÜ) nr 1033/2006 ja (EL) nr 255/2010 (ELT L 281, 13.10.2012, lk 1–66).
+(3) Õhusõidukite liiklemisel Eesti õhuruumis tuleb juhinduda riigisisestest lennureeglitest ja lennureeglitest, mis on sätestatud komisjoni rakendusmääruses (EL) nr 923/2012, millega kehtestatakse ühised lennureeglid ning aeronavigatsiooniteenuseid ja -protseduure käsitlevad käitamissätted ning muudetakse rakendusmäärust (EL) nr 1035/2011 ning määrusi (EÜ) nr 1265/2007, (EÜ) nr 1794/2006, (EÜ) nr 730/2006, (EÜ) nr 1033/2006 ja (EL) nr 255/2010 (ELT L 281, 13.10.2012, lk 1–66).
 
 (3¹) Riigisisesed lennureeglid ja erandid ning erisused komisjoni rakendusmääruses (EL) nr 923/2012 sätestatud lennureeglitest kehtestab valdkonna eest vastutav minister määrusega.
 

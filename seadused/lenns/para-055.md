@@ -2,17 +2,19 @@
 
 (1) Keelatud on:
 
-- 1) õhusõiduki start, kui õhusõiduk ei ole lennukõlblik või nõuetekohaselt mehitatud, varustatud ja lastitud või ilmnevad muud õhusõiduki käitamist takistavad asjaolud, välja arvatud käesoleva seaduse § 14 lõikes 4 nimetatud juhtudel;
+- 1) õhusõiduki start, kui õhusõiduk ei ole lennukõlblik või nõuetekohaselt mehitatud, varustatud ja lastitud või ilmnevad muud õhusõiduki käitamist takistavad asjaolud;
 
 - 2) kasutada tsiviilõhusõidukit Eesti Vabariigi õigusaktidega keelatud esemete või ainete vedamiseks;
 
-- 3) õhusõiduki käitamine joobeseisundis korrakaitseseaduse tähenduses;
+- 3) õhusõiduki käitamine joobeseisundis korrakaitseseaduse tähenduses või alkoholi piirmäära ületavas seisundis;
 
 - 4) õhusõiduki käitamine haigena, väsinuna või muul põhjusel seisundis, milles isik ei saa täita oma ülesandeid ohutul viisi (edaspidi lennuohutust mõjutav terviseseisund).
 
 (2) Lennuvälja käitajal või tema poolt kirjalikult volitatud isikul on õigus keelduda õhusõiduki teenindamisest, kui kehtestatud maksed, mis on seotud õhusõiduki viimase maandumisega lennuväljale, viibimisega seal või lahkumisega sealt, ei ole tasutud või ei ole esitatud tagatist nende tasumise kohta.
 
 (3) Lennuliikluse juhtimise teenuse osutajal on õigus keelduda õhusõiduki teenindamisest, mille käitaja ei ole tasunud varasema lennuliikluse juhtimise teenuse eest, kui sellega ei seata ohtu inimeste elu ja tervist ega tekitata kahju keskkonnale.
+
+(3¹) Kui järelevalve käigus ilmnevad käesoleva paragrahvi lõikes 1 loetletud asjaolud, kehtestab Transpordiamet õhusõidukile lennukeelu.
 
 (4) Kui isik käitab õhusõidukit käesoleva paragrahvi lõike 1 punktis 3 nimetatud seisundis, siis suunatakse ta läbivaatusele joobeseisundi tuvastamiseks korrakaitseseaduses sätestatud alustel ja korras.
 
@@ -22,7 +24,7 @@
 
 - 2) muu haigusseisund, mis võib halvendada võimet käitada õhusõidukit ohutul viisil;
 
-- 3) väsimusseisund Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008 IV lisa punktis 7.f sätestatud tähenduses;
+- 3) väsimusseisund Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1139 V lisa punktis 7.5 sätestatud tähenduses;
 
 - 4) terviseseisund, mis on tekkinud õhusõiduki ohutu käitamise võimet halvendava või halvava aine toimel.
 

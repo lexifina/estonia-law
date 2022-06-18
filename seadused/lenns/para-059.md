@@ -6,7 +6,7 @@
 
 - 2) terminali navigatsioonitasu – lennujuhtimisteenuste eest võetav tasu lendamisel lennuvälja või kopteriväljaku lähenemisalas, lähialas või lennuinfotsoonis.
 
-(2) Lennuvälja või kopteriväljaku teenuste kasutamise eest võetavad tasud on tasud lennuväljal või kopteriväljakul osutatud teenuste eest – maandumistasu, parkimistasu, reisijatasu, starditasu ja lennundusjulgestustasu.
+(2) Lennuvälja või kopteriväljaku teenuste kasutamise eest võetavad tasud on tasud lennuväljal või kopteriväljakul osutatud teenuste eest – maandumistasu, parkimistasu, reisijatasu, puudega ja piiratud liikumisvõimega reisija tasu, starditasu ja lennundusjulgestustasu.
 
 (3) Tasude määrad kehtestab teenuse osutaja. Tasude määramisel ja allahindluste tegemisel peab lähtuma Euroopa Lennuliikluse Ohutuse Organisatsiooni tasude määramise põhimõtetest, Euroopa Parlamendi ja nõukogu määrusest (EÜ) nr 550/2004 ja komisjoni rakendusmäärusest (EL) nr 391/2013, milles sätestatakse ühine aeronavigatsioonitasude süsteem (ELT L 128, 09.05.2013, lk 31–58), arvestades, et tasude suurus ja allahindluse tingimused peavad olema selgelt kindlaks määratud ja kehtima kõigile kehtestatud tingimustele vastavatele teenuse kasutajatele ning olema avalikustatud.
 

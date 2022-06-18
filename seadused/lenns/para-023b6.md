@@ -12,7 +12,7 @@
 
 (2) Transpordiamet teeb tunnistuse andmise või andmisest keeldumise otsuse viie päeva jooksul taotluse ja dokumentide esitamisest arvates.
 
-(3) Salongitöötaja tunnistuse kehtivuse peatamine toimub komisjoni määruses (EL) 1178/2011 sätestatud alustel ja käesoleva seaduse §-s 25¹ sätestatud korras.
+(3) Salongitöötaja tunnistuse kehtivuse peatamine toimub komisjoni määruses (EL) 1178/2011 sätestatud alustel.
 
 (4) Transpordiamet taastab salongitöötaja tunnistuse kehtivuse, kui salongitöötaja tunnistuse omanik tõendab, et kehtivuse peatamise alused on ära langenud ja ta vastab salongitöötaja tunnistuse väljaandmise tingimustele. Transpordiamet tunnistab salongitöötaja tunnistuse kehtetuks, kui tunnistuse omanik ei ole taotlenud tunnistuse kehtivuse taastamist kolme aasta jooksul selle kehtivuse peatamisest arvates.
 
