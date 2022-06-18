@@ -1,3 +1,5 @@
 # § 50³. Lennujaama haldaja
 
-Lennujaama haldaja käesoleva peatüki tähenduses on lennujaama haldav äriühing, kelle ülesanne on õigusaktide ja lepingute alusel hallata ja juhtida lennujaama infrastruktuuri ning koordineerida lennujaamas tegutsevate erinevate käitajate tegevust.
+(1) Lennujaama haldaja on lennujaama haldav isik, kelle ülesanne on õigusaktide ja lepingute alusel hallata ja juhtida lennujaama taristut ning koordineerida ja kontrollida lennujaamas tegutsevate käitajate tegevust.
+
+(2) Kui lennujaama haldab mitu isikut, on lennujaama haldaja iga selline isik.

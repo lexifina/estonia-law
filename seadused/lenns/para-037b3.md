@@ -1,0 +1,9 @@
+# § 37³. Lennuliikluse korraldamise teenuse osutaja, aeronavigatsiooniteenuse osutaja ja lennuprotseduuride väljatöötaja sertifikaadi piiramine, kehtivuse peatamine, kehtivuse taastamine ning kehtetuks tunnistamine
+
+(1) Transpordiamet võib lennuliikluse korraldamise teenuse osutaja, aeronavigatsiooniteenuse osutaja ja lennuprotseduuride väljatöötaja sertifikaati piirata või selle kehtivuse peatada, kui lennuliikluse korraldamise teenuse osutaja, aeronavigatsiooniteenuse osutaja või lennuprotseduuride väljatöötaja ei vasta komisjoni rakendusmääruses (EL) 2017/373 sätestatud nõuetele või rikub lennundusalaste õigusaktide nõudeid.
+
+(2) Kui lennuliikluse korraldamise teenuse osutaja, aeronavigatsiooniteenuse osutaja ja lennuprotseduuride väljatöötaja sertifikaadi omanik ei ole sertifikaadi kehtivuse peatamise tähtaja jooksul sertifikaadi kehtivuse peatamise aluseks olnud puudusi kõrvaldanud ega vasta sertifikaadi väljaandmise aluseks olevatele nõuetele, tunnistab Transpordiamet sertifikaadi kehtetuks.
+
+(3) Lennuliikluse korraldamise teenuse osutaja, aeronavigatsiooniteenuse osutaja ja lennuprotseduuride väljatöötaja sertifikaadist loobumise korral tunnistab Transpordiamet sertifikaadi kehtetuks. Sertifikaadi omanik teatab sellest kirjalikult Transpordiametile vähemalt kuus kuud enne sertifikaadist loobumist. Transpordiamet tunnistab sertifikaadi kehtetuks sertifikaadi omaniku teatatud loobumise kuupäeva seisuga.
+
+(4) Kui lennuliikluse korraldamise teenuse osutaja, aeronavigatsiooniteenuse osutaja või lennuprotseduuride väljatöötaja sertifikaadi omanik tõendab, et sertifikaadi kehtivuse peatamise või piiramise alus on kõrvaldatud või ära langenud, taastab Transpordiamet sertifikaadi kehtivuse. Vajaduse korral kontrollib Transpordiamet enne sertifikaadi kehtivuse taastamist sertifikaadi omaniku vastavust asjakohastele nõuetele.

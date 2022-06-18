@@ -1,6 +1,6 @@
 # § 10¹. Õhusõiduki tehnilisele lisavarustusele esitatavad nõuded
 
-(1) Käitatav õhusõiduk, välja arvatud ülikerglennuk, purilennuk, motopurilennuk, õhulaev ja kuumaõhupall, peab olema varustatud sagedustel 121,5 ja 406 MHz töötava avariimajakaga (emergency locator-transmitter – ELT), mille parameetrid vastavad 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisa 10 köite III nõuetele.
+(1) Käitatav õhusõiduk, välja arvatud ülikergõhusõiduk, peab olema varustatud sagedustel 121,5 ja 406 MHz töötava avariimajakaga (emergency locator-transmitter – ELT), mille parameetrid vastavad 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisa 10 köite III nõuetele.
 
 (2) Üle 19 reisijakohaga lennuk peab olema varustatud vähemalt ühe automaatse avariimajakaga või kahe mitteautomaatse avariimajakaga. Lennuk, mille esmane lennukõlblikkussertifikaat on välja antud pärast 2008. aasta 1. juulit, peab olema varustatud vähemalt kahe avariimajakaga, millest üks peab olema automaatne.
 

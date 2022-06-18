@@ -14,7 +14,7 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud omanik-piloot võib teha hooldustöid mitte-EASA õhusõidukile, mille maksimaalne stardimass on 2730 kg ja millega lennatakse ainult visuaallennureeglite järgi.
 
-(3) Kui tegemist on mitte-EASA õhusõidukiga, mille maksimaalne stardimass on üle 2730 kg, turbiinmootoriga mitte-EASA õhusõidukiga või erilendu teostava mitte-EASA õhusõidukiga, tohib selle hooldustöid teha ainult käesoleva paragrahvi lõike 1 punktis 4 nimetatud sertifikaati omav hooldusorganisatsioon.
+(3) Käesoleva seaduse § 9² lõikes 3 nimetatud õhusõiduki hooldustöid võib teha üksnes käesoleva paragrahvi lõike 1 punktis 4 nimetatud hooldusorganisatsioon.
 
 (4) Mitte-EASA õhusõiduki komponentide hooldust võib teha:
 

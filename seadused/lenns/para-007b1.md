@@ -1,6 +1,6 @@
 # § 7¹. Nõuetele vastavuse kontroll ja kontrolliva isiku tunnustamine
 
-(1) Tsiviilõhusõiduki, lennuettevõtja, tootjaorganisatsiooni, hooldusorganisatsiooni ja aeronavigatsiooniteenust osutava ettevõtja riigisisestele ja rahvusvahelistele nõuetele vastavuse kontrolli käesoleva seaduse alusel antavate lubade ja sertifikaatide andmiseks ning haldusotsuste tegemiseks teeb Transpordiamet.
+(1) Tsiviilõhusõiduki, lennuettevõtja, tootjaorganisatsiooni, hooldusorganisatsiooni, jätkuvat lennukõlblikkust korraldava organisatsiooni, koolitusorganisatsiooni, lennuprotseduuride väljatöötaja, lennuvälja käitaja, lennundusmeditsiinikeskuse, aeronavigatsiooniteenuse osutaja, lennuliikluse korraldamise teenuse osutaja ning lennutreeningseadme riigisisestele ja rahvusvahelistele nõuetele vastavuse kontrolli käesoleva seaduse alusel antavate lubade ja sertifikaatide andmiseks ja haldusotsuste tegemiseks teeb Transpordiamet.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud kontrolli tegemiseks vajaliku pädevuse puudumisel võib Transpordiamet tunnustada nõuetele vastavust kontrolliva isikuna pädevusnõuetele vastavat isikut.
 
@@ -8,7 +8,7 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud kontrolli lõppakti alusel väljastab käesoleva seaduse kohaseid sertifikaate ja lube ning teeb haldusotsuseid Transpordiamet.
 
-(5) Tunnustamine on menetlus, mille käigus Transpordiamet hindab kontrolliva isiku vastavust komisjoni määruse (EL) nr 1321/2014 õhusõidukite ja lennundustoodete ning nende osade ja seadmete jätkuva lennukõlblikkuse ning sellega tegelevate organisatsioonide ja isikute sertifitseerimise kohta (ELT L 362, 17.12.2014, lk 1–194) I lisa (M-osa) B-jaos ja II lisa (145. osa) B-jaos, komisjoni määruse (EÜ) nr 748/2012, millega nähakse ette õhusõidukite ja nendega seotud toodete, osade ja seadmete lennukõlblikkuse ja keskkonnaohutuse sertifitseerimise ning projekteerimis- ja tootjaorganisatsioonide sertifitseerimise rakenduseeskirjad (ELT L 224, 21.08.2012, lk 1–85), lisa 21. osas ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 550/2004 I lisas sätestatud nõuetele.
+(5) Tunnustamine on menetlus, mille käigus Transpordiamet hindab kontrolliva isiku vastavust Euroopa Parlamendi ja nõukogu määruses (EL) 2018/1139, selle rakendusmäärustes, Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 550/2004 ning käesolevas seaduses sätestatud nõuetele.
 
 (6) Nõuetele vastavust kontrolliva isiku tunnustamiseks tuleb esitada Transpordiametile taotlus, mis sisaldab järgmisi andmeid ja dokumente:
 

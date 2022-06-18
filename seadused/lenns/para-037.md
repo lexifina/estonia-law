@@ -1,15 +1,33 @@
-# § 37. Aeronavigatsiooniteenuse osutaja sertifikaat
+# § 37. Aeronavigatsiooniseadme sertifikaadi väljaandmine
 
-(1) Aeronavigatsiooniteenuse nõuetekohaseks korraldamiseks ja lennuohutuse tagamiseks peab ettevõtja omama sertifikaati, mis kinnitab, et tal on selleks tegevuseks piisavate teadmiste ja kogemustega personal, talitused, vajalikud seadmed, rajatised ja varustus ning välja töötatud vajalikud protseduurid.
+(1) [Kehtetu]
 
-(2) Aeronavigatsiooniteenuse osutaja sertifitseerimise tingimused ja korra kehtestab valdkonna eest vastutav minister.
+(2) [Kehtetu]
 
-(3) Aeronavigatsiooniteenuse osutajaid sertifitseerib ja sertifikaate väljastab Transpordiamet.
+(3) [Kehtetu]
 
-(4) Lennujuhtimis- ja raadionavigatsiooniseadmeid sertifitseerib ja sertifikaate väljastab Transpordiamet.
+(4) [Kehtetu]
 
-(5) Lennujuhtimis- ja raadionavigatsiooniseadmete sertifitseerimise ja sertifikaatide väljaandmise korra kehtestab valdkonna eest vastutav minister.
+(4¹) Aeronavigatsiooniseadme kasutamiseks peab olema aeronavigatsiooniseadme sertifikaat, mis kinnitab seadme vastavust kehtivatele nõuetele ning lubab seda käitada. Sertifitseerimisele kuuluvad kõik aeronavigatsiooniteenuse osutamiseks või lennuliikluse korraldamiseks kasutatavad Eesti Vabariigi territooriumile paigaldatud salvestusseadmed, õhuruumi korraldamise ja lennuliiklusvoogude juhtimise süsteemid, lennujuhtimissüsteemid, lennundussagedusel töötavad sideseadmed, raadionavigatsiooni- ja seireseadmed, lennuinfosüsteemid ja lennuvälja lennumeteoroloogilised seadmed.
 
-(6) Lennuliikluse teenindamisel kasutatavate raadioside-, navigatsiooni- või jälgimisseadmete raadiosageduste koordineerimise eest on vastutav Rahvusvahelise Tsiviillennunduse Organisatsiooni sageduste koordinaator Eestis.
+(4²) Aeronavigatsiooniseadme sertifikaadi annab välja Transpordiamet.
 
-(7) Lennujuhtimis- ja raadionavigatsiooniseadme sertifikaadi taotluse läbivaatamise ja aeronavigatsiooniteenuse osutaja esmase sertifikaadi taotluse ja sertifikaadi muutmise taotluse läbivaatamise ning aeronavigatsiooniteenuse osutaja sertifikaadi kehtivuse lõppemisel uue sertifikaadi väljaandmise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
+(4³) Transpordiamet otsustab aeronavigatsiooniseadme sertifikaadi andmise või andmisest keeldumise 60 päeva jooksul pärast taotluse esitamist.
+
+(4⁴) Kui eri aeronavigatsiooniseadmed on käsitatavad ühe funktsionaalse objektina, sertifitseeritakse need ühe seadmekeskusena, mille kohta antakse välja üks aeronavigatsiooniseadme sertifikaat.
+
+(4⁵) Transpordiamet keeldub aeronavigatsiooniseadme sertifikaadi väljaandmisest, kui aeronavigatsiooniseade ei vasta seadme tehnilist seisukorda ja käitamist reguleerivatele nõuetele või kui taotluses on esitatud ebaõigeid andmeid.
+
+(4⁶) Transpordiamet võib keelduda aeronavigatsiooniseadmete sertifitseerimisest seadmekeskusena, kui:
+
+- 1) seadmete kogumi ühe osa mittetoimimise tõttu sertifikaadi kehtivuse peatamise või kehtetuks tunnistamise korral võib olla oluliselt häiritud aeronavigatsiooniteenuse osutamine või lennuliikluse korraldamine;
+
+- 2) seadmete kogumi osad on mõeldud eri funktsioonide täitmiseks;
+
+- 3) tegemist on sama funktsiooni täitvate seadmetega, mille tööpõhimõtted erinevad.
+
+(5) Aeronavigatsiooniseadme sertifikaadi väljaandmise ja muutmise korra ning nõuded aeronavigatsiooniseadme tehnilisele seisukorrale ja käitamisele kehtestab valdkonna eest vastutav minister määrusega.
+
+(6) [Kehtetu]
+
+(7) Aeronavigatsiooniseadme sertifikaadi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.

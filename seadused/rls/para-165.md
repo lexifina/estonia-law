@@ -1,3 +1,3 @@
-# § 165. Lennujuhtimis- ja raadionavigatsiooniseadme sertifikaadi taotluse läbivaatamine
+# § 165. Aeronavigatsiooniseadme sertifikaadi taotluse läbivaatamine
 
-Lennujuhtimis- ja raadionavigatsiooniseadme sertifikaadi taotluse läbivaatamise eest tasutakse riigilõivu 990 eurot.
+Aeronavigatsiooniseadme sertifikaadi taotluse läbivaatamise eest tasutakse riigilõivu 990 eurot.

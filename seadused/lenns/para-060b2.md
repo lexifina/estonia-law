@@ -1,6 +1,6 @@
-# § 60². Riikliku ja haldusjärelevalve teostamine
+# § 60². Riikliku ja haldusjärelevalve erimeetmed
 
-(1) Korrakaitseorgan võib riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 49, 50 ja 51 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
+(1) Korrakaitseorgan võib riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 37, 38, 49, 50 ja 51 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
 (1¹) Kaitsepolitseiamet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada korrakaitseseaduse §-des 30, 31, 32, 33, 34, 35, 35¹, 44, 45, 46, 47, 48, 49, 50, 51, 52 ja 53 sätestatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras. Kaitsepolitseiamet võib käesolevas seaduses sätestatud riikliku järelevalve teostamiseks kohaldada julgeolekuasutuste seaduses isikuandmete töötlemise kohta sätestatut.
 
@@ -9,6 +9,8 @@
 (1³) Transpordiamet võib riikliku ja haldusjärelevalve käigus teha järelevalve erimeetmena Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 300/2008 II lisa kohaseid teste.
 
 (1⁴) Käesoleva paragrahvi lõikes 1³ nimetatud teste võib teha Transpordiameti lennundusjulgestusalast järelevalvet teostav ametnik ja testide tegemisel võib osaleda Transpordiameti volitatud isik.
+
+(1⁵) Transpordiameti pädev järelevalveametnik võib õhusõiduki seisuplatsil tehtava kontrolli käigus kontrollida alkoholijoovet komisjoni määruse (EL) nr 965/2012 punkti ARO.RAMP.106 alusel vastavalt korrakaitseseadusele, arvestades nimetatud määruse erisusi.
 
 (2) Korrakaitseorganil on õigus:
 
@@ -25,3 +27,5 @@
 (4¹) Transpordiamet koostab ja kinnitab riikliku tsiviillennundusjulgestuse järelevalve programmi, milles sisalduv teave on juurdepääsupiiranguga teave avaliku teabe seaduse tähenduses, ning ajakohastab seda.
 
 (5) Kaitsepolitseiametil on lubatud kasutada vahetut sundi korrakaitseseaduses sätestatud alusel ja korras.
+
+(6) Kui Transpordiamet teeb järelevalvet käesoleva seaduse § 60¹ lõikes 2 nimetatud isiku või tsiviilõhusõiduki või lennutreeningseadme üle välisriigis, kannab nimetatud isik või tsiviilõhusõiduki või lennutreeningseadme käitaja Transpordiameti järelevalveametnike lähetuskulud, mis arvestatakse avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korra järgi.

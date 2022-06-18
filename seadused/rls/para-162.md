@@ -26,7 +26,7 @@
 
 - 4) MTOW lennukil üle 25 000 kg – 730 eurot.
 
-(6) Lennuettevõtja sertifikaadi käitamistingimuste muutmise taotluse, välja arvatud õhusõiduki registreerimistunnuste ja lennuettevõtja kontaktandmete muutmise taotluse läbivaatamise eest tasutakse riigilõivu 185 eurot.
+(6) Lennuettevõtja sertifikaadi käitamistingimuste muutmise taotluse läbivaatamise eest, välja arvatud käitamistingimustest õhusõiduki kustutamise ja lennuettevõtja kontaktandmete muutmise taotluse korral, tasutakse riigilõivu 185 eurot.
 
 (7) [Kehtetu]
 

@@ -6,7 +6,7 @@
 
 (1²) Transpordiamet keeldub ühekordse loa andmisest, kui lennuohutus ei ole tagatud või kui taotletud erisusi lennureeglitest või tavapärastest lennuparameetritest on võimalik saavutada lennureegleid järgides.
 
-(2) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 216/2008 artikli 4 lõikes 4 nimetatud õhusõiduki käitamiseks võib Transpordiamet anda välja lennuloa komisjoni määruse (EL) nr 748/2012 I lisa 21. osa alajaos P kehtestatud tingimustel ja eesmärkidel.
+(2) Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1139 artikli 2 lõike 3 punktis d nimetatud õhusõiduki käitamiseks võib Transpordiamet anda välja lennuloa komisjoni määruse (EL) nr 748/2012 I lisa 21. osa alajaos P kehtestatud tingimustel ja eesmärkidel.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud õhusõiduki lennuloa juurde kuuluvad lennutingimused kinnitab Transpordiamet koos lennuloa väljaandmisega.
 
