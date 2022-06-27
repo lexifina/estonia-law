@@ -12,7 +12,7 @@
 
 - 5) on läbi teinud kohustusliku sõjaväeteenistuse välisriigi relvajõududes või on teeninud sõjaväelasena välisriigi relvajõududes vähemalt 12 kuud või läbi teinud asendusteenistuse välisriigis;
 
-- 6) on kantud tervishoiutöötajate riiklikku registrisse arsti või õena ning töötab vastaval erialal ja on läbi teinud Kaitseväe nõuetele vastava väljaõppe;
+- 6) on kantud tervishoiukorralduse infosüsteemi arsti või õena ning töötab vastaval erialal ja on läbi teinud Kaitseväe nõuetele vastava väljaõppe;
 
 - 7) on nimetatud kohtunikuks ning kelle vabastamise ettepaneku on teinud kohtute haldamise nõukoda.
 

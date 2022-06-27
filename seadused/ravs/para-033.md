@@ -14,7 +14,7 @@
 
 (1⁴) Ravimi väljakirjutamise õigus on tervishoiuteenuse osutamise õigust omaval arstil, hambaarstil, ämmaemandal ja perearsti nimistu alusel tegutseva perearstiga koos töötaval õel meditsiinilisel ja teise isiku ravimise eesmärgil tema poolt ravitava isiku ambulatoorseks raviks.
 
-(1⁵) Perearsti nimistu alusel tegutseva perearstiga koos töötaval õel on ravimi väljakirjutamise õigus juhul, kui ta on läbinud kliinilise farmakoloogia täienduskoolituse, mis kajastub tervishoiutöötajate riiklikus registris.
+(1⁵) Perearsti nimistu alusel tegutseva perearstiga koos töötaval õel on ravimi väljakirjutamise õigus juhul, kui ta on läbinud kliinilise farmakoloogia täienduskoolituse, mis kajastub tervishoiukorralduse infosüsteemis.
 
 (1⁶) Arst-residendil on ravimi väljakirjutamise õigus alates kolmandast residentuuri aastast võrdselt vastava eriarstiabi eriala omandanud arstiga.
 

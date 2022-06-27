@@ -22,7 +22,7 @@
 
 (3) Andmevahetusplatvorm töötleb järgmiste andmekogude andmeid:
 
-- 1) proviisorite ja farmatseutide register;
+- 1) tervishoiukorralduse infosüsteem;
 
 - 2) rahvastikuregister;
 
@@ -32,10 +32,10 @@
 
 - 5) retseptikeskus;
 
-- 6) tervise infosüsteem;
+- 6) tervise infosüsteem.
 
-- 7) tervishoiuteenuse osutamise tegevuslubade riiklik register;
+- 7) [Kehtetu]
 
-- 8) tervishoiutöötajate riiklik register.
+- 8) [Kehtetu]
 
 (4) Andmevahetusplatvormi vahendusel töödeldavate andmete täpsema koosseisu, andmevahetuse korralduse ja logide säilitamise tähtaja kehtestab valdkonna eest vastutav minister määrusega.

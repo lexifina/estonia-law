@@ -10,7 +10,7 @@
 
 - 2) nõustamist korraldava eriarstiabi osutaja nime, tegevusloa numbrit, aadressi ja sidevahendite numbreid;
 
-- 3) nõustava arsti ees- ja perekonnanime ning registreerimistõendi numbrit;
+- 3) nõustava arsti ees- ja perekonnanime ning tervishoiutöötaja registreerimiskoodi;
 
 - 4) nõustatava(te) isiku(te) ees- ja perekonnanime, isikukoodi või selle puudumisel sünniaega, aadressi ja sidevahendite numbreid;
 

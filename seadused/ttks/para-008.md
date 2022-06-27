@@ -48,7 +48,7 @@
 
 - 8) selle füüsilisest isikust ettevõtja või äriühingu ärinimi, mille kaudu perearst üldarstiabi osutab.
 
-(4⁹) Üldarstiabi osutamise tegevusloa omaja esitab Terviseametile digitaalselt allkirjastatud teate, märkides perearsti nime ja tegevuskoha aadressi ning selle füüsilisest isikust ettevõtja või äriühingu ärinime, mille kaudu perearst üldarstiabi osutab, muudatuse jõustumise kuupäeva ja käesoleva seaduse § 4³ lõike 1 punktides 1–3 nimetatud isikute koosseisu. Andmed edastatakse muudatuste korral viivitamata. Üldarstiabi osutamise tegevusloa omaja esitab Terviseametile Eesti teabevärava kaudu järgmised andmed:
+(4⁹) Üldarstiabi osutamise tegevusloa omaja esitab Terviseametile digitaalselt allkirjastatud teate, märkides perearsti nime ja tegevuskoha aadressi ning selle füüsilisest isikust ettevõtja või äriühingu ärinime, mille kaudu perearst üldarstiabi osutab, muudatuse jõustumise kuupäeva ja käesoleva seaduse § 4³ lõike 1 punktides 1–3 nimetatud isikute koosseisu. Andmed edastatakse muudatuste korral viivitamata. Üldarstiabi osutamise tegevusloa omaja esitab Terviseameti iseteenindusportaali kaudu järgmised andmed:
 
 - 1) perearstiga koos töötava tervishoiutöötaja nimi;
 

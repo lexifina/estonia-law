@@ -8,7 +8,7 @@
 
 - 3) Kaitseministeeriumi valitsemisala arstlike komisjonide tervise infosüsteemi päringutega seoses esitatud kaebuste lahendamine.
 
-(2) Vaidekomisjoni koosseisu kuulub kolm tervishoiutöötajate riiklikus registris registreeritud eriarsti ja kolm Kaitseministeeriumi valitsemisala teenistujat.
+(2) Vaidekomisjoni koosseisu kuulub kolm tervishoiukorralduse infosüsteemis registreeritud eriarsti ja kolm Kaitseministeeriumi valitsemisala teenistujat.
 
 (3) Vaidekomisjoni ei või kuuluda arst, kes on arstliku komisjoni liige.
 

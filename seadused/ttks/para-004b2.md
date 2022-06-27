@@ -4,6 +4,8 @@
 
 (2) Tervishoiuteenuse osutamist tõendavaid dokumente võib luua ja säilitada digitaalselt. Paberdokumendid, mis on digiteeritud, võib enne tähtaega hävitada, kui on tagatud nende terviklikkuse ja autentsuse säilimine ettenähtud säilitustähtaja jooksul.
 
+(2¹) Tervishoiuteenuse osutaja tagab isikuandmete töötlemise jälgitavuse teenuseosutaja infosüsteemis.
+
 (3) Valdkonna eest vastutav minister kehtestab määrusega tervishoiuteenuste dokumenteerimise tingimused ja korra, milles esitatakse:
 
 - 1) tervishoiuteenuse osutaja andmed;

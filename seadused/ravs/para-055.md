@@ -1,6 +1,8 @@
 # § 55. Proviisori või farmatseudina registreerimise ning proviisorite kutsekvalifikatsiooni tunnustamise õiguslik tähendus
 
-(1) Apteegiteenuse osutamiseks Eesti Vabariigis peavad proviisor ja farmatseut olema registreeritud Terviseameti proviisorite ja farmatseutide riiklikus registris.
+(1) Apteegiteenuse osutamiseks Eesti Vabariigis peavad proviisor ja farmatseut olema registreeritud tervishoiuteenuste korraldamise seaduse § 26⁴ lõike 2 alusel loodud tervishoiukorralduse infosüsteemis.
+
+(1¹) Terviseamet avaldab oma veebilehel apteegis töötava proviisori või farmatseudi kvalifikatsiooni ja töökohaga seotud andmed avalikuks kasutamiseks ulatuses, mis on sätestatud tervishoiukorralduse infosüsteemi põhimääruses.
 
 (2) Proviisori kutsekvalifikatsiooni tunnustamine (edaspidi kutsekvalifikatsiooni tunnustamine) on nõutav järgmistel juhtudel:
 

@@ -8,13 +8,13 @@
 
 - 2) registreerimisnumber;
 
-- 3) ülikooli või meditsiinikooli immatrikuleerimise aasta;
+- 3) [Kehtetu]
 
 - 4) riik, kus tunnustamist kavatsetakse taotleda;
 
 - 5) kutse või eriala, millel soovitakse tunnustamist.
 
-(3) Kutsekvalifikatsiooni tunnustamist taotlev isik on kohustatud enne taotluse esitamist tasuma selle läbivaatamise eest riigilõivu riigilõivuseaduses sätestatud määras.
+(3) Kutsekvalifikatsiooni tunnustamise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
 
 (4) Terviseamet väljastab isikule kutsekvalifikatsiooni tunnustamise tõendi kuu aja jooksul taotluse esitamisest arvates.
 

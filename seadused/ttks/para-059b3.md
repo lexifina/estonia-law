@@ -12,7 +12,7 @@
 
 - 3) tegevusterapeudil;
 
-- 4) kliinilisel logopeedil;
+- 4) logopeedil;
 
 - 5) kliinilisel psühholoogil;
 

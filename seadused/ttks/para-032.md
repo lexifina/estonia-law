@@ -1,7 +1,3 @@
-# § 32. Registrist kustutamine
+# § 32. Registreeringu kehtetuks tunnistamine
 
-Terviseamet kustutab tervishoiutöötaja registrist:
-
-- 1) kui tervishoiutöötaja suhtes on jõustunud süüdimõistev kohtuotsus, millega temalt on ära võetud kvalifikatsiooni tõendavas dokumendis või registris märgitud kutse- või erialal tegutsemise õigus või
-
-- 2) pärast isiku surma.
+Terviseamet tunnistab tervishoiutöötaja registreeringu tervishoiukorralduse infosüsteemis kehtetuks pärast tervishoiutöötaja surma.
