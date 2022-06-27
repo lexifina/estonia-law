@@ -48,7 +48,7 @@
 
 - 3) tööandja olemasolevate spordirajatiste ülalpidamiseks tehtavaid kulutusi;
 
-- 4) kulutusi tervishoiutöötajate riiklikusse registrisse kantud või vastavat kutsetunnistust omava taastusarsti, füsioterapeudi, tegevusterapeudi, kliinilise logopeedi või kliinilise psühholoogi teenustele;
+- 4) kulutusi tervishoiukorralduse infosüsteemi kantud või vastavat kutsetunnistust omava taastusarsti, füsioterapeudi, tegevusterapeudi, logopeedi või kliinilise psühholoogi teenustele;
 
 - 5) ravikindlustuslepingu kindlustusmakset.
 

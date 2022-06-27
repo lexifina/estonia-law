@@ -14,7 +14,7 @@
 
 - 1) kavandab koostöös Kaitseministeeriumiga ja kooskõlastatult Vabariigi Valitsuse julgeolekukomisjoniga kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal tervishoiuteenuste osutamiseks vajaliku tervishoiuvaru moodustamist ja kasutamist;
 
-- 2) kavandab kooskõlas riigikaitseseaduses sätestatud piirangutega tervishoiutöötajate poolt töökohustuse täitmise korraldust kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal ning peab selle üle arvestust tervishoiutöötajate riiklikus registris;
+- 2) kavandab kooskõlas riigikaitseseaduses sätestatud piirangutega tervishoiutöötajate poolt töökohustuse täitmise korraldust kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal ning peab selle üle arvestust tervishoiukorralduse infosüsteemis;
 
 - 3) koostab tervishoiuteenuse osutajatele metoodika kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni aja tegevusplaanide koostamiseks;
 

@@ -18,7 +18,7 @@
 
 (2¹) Käesoleva seaduse § 30 lõikes 3² nimetatud isik osaleb tervishoiuteenuse osutamisel sellise juhendaja juhendamisel ja vastutusel, kellel on sama või samaväärne kvalifikatsioon, mille tööpraktikal osaleja on välisriigis omandanud, ja vähemalt viieaastane erialane töökogemus. Käesoleva seaduse § 30 lõikes 3² nimetatud isiku tegevus loetakse selle isiku tegevuseks, kelle juhendamisel ja vastutusel ta tegutseb.
 
-(3) Käesoleva paragrahvi lõike 1 punktides 1–4 nimetatud isikud võivad osaleda tervishoiuteenuse osutamisel, kui nad on registreeritud Terviseameti vastavas registris.
+(3) Käesoleva paragrahvi lõike 1 punktides 1–4 nimetatud isikud võivad osaleda tervishoiuteenuse osutamisel, kui nad on registreeritud tervishoiukorralduse infosüsteemis.
 
 (4) Käesoleva paragrahvi lõike 1 punktides 4 ja 5 nimetatud isikute osalemine tervishoiuteenuse osutamisel on reguleeritud vastavalt ravimiseaduse ja meditsiiniseadme seadusega.
 

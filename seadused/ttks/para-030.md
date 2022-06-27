@@ -12,7 +12,7 @@
 
 (3¹) Vastavuseksami korraldab Tartu Ülikool või tervishoiukõrgkool ning see koosneb tööpraktikast ja teooriaeksamist. Vastavuseksam sooritatakse eesti keeles.
 
-(3²) Tartu Ülikool või tervishoiukõrgkool suunab isiku tööpraktikale Tartu Ülikooli residentuuri baasasutusse või tervishoiukõrgkooli praktikabaasi. Tööpraktikale suunatud isiku tasu tööpraktika ajal, Tartu Ülikooli või tervishoiukõrgkooli korralduskulud ning tööpraktika juhendamistasu kaetakse riigieelarvest Sotsiaalministeeriumi eelarve kaudu. Tööpraktikale suunatud isik peab tööpraktika ajal olema registreeritud tervishoiuteenuse osutamise tegevuslubade riiklikus registris.
+(3²) Tartu Ülikool või tervishoiukõrgkool suunab isiku tööpraktikale Tartu Ülikooli residentuuri baasasutusse või tervishoiukõrgkooli praktikabaasi. Tööpraktikale suunatud isiku tasu tööpraktika ajal, Tartu Ülikooli või tervishoiukõrgkooli korralduskulud ning tööpraktika juhendamistasu kaetakse riigieelarvest Sotsiaalministeeriumi eelarve kaudu. Tööpraktikale suunatud isik peab tööpraktika ajal olema registreeritud tervishoiukorralduse infosüsteemis.
 
 (3³) Tööpraktika kestab üks kuni kuus kuud. Juhendaja taotlusel võib tööpraktikat pikendada kuni ühe aastani.
 

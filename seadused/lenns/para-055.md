@@ -30,7 +30,7 @@
 
 (6) Käesoleva paragrahvi lõike 5 punktis 1 nimetatud lennuohutust mõjutava terviseseisundi tuvastab lennundusarst.
 
-(6¹) Käesoleva paragrahvi lõike 5 punktides 2–4 nimetatud lennuohutust mõjutava terviseseisundi tuvastab tervishoiutöötajate registris registreeritud arst.
+(6¹) Käesoleva paragrahvi lõike 5 punktides 2–4 nimetatud lennuohutust mõjutava terviseseisundi tuvastab tervishoiukorralduse infosüsteemis registreeritud arst.
 
 (7) Käesoleva paragrahvi lõike 5 punktides 2–4 nimetatud lennuohutust mõjutava terviseseisundi kahtluse korral toimetab politsei isiku lähima statsionaarse tervishoiuteenuse osutamise tegevusloaga tervishoiuteenuse osutaja juurde.
 

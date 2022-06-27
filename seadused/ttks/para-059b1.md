@@ -30,7 +30,7 @@
 
 - 3) patsienti puudutavad meditsiinilised andmed – raviprotsessi ja terviseseisundit kirjeldavad andmed ning kutsed;
 
-- 4) dokumendi koostaja andmed – nimi, registreerimistõendi number, tegevusluba, eriala ja kontaktandmed;
+- 4) dokumendi koostaja andmed – nimi, tervishoiutöötaja registreerimiskood, tegevusluba, kutse või eriala ja kontaktandmed;
 
 - 5) ravijärjekorra ja digiregistratuuri pidamisega seotud andmed;
 

@@ -1,3 +1,3 @@
 # § 119. Mootorsõidukijuhi esmaabiõpetajale esitatavad nõuded
 
-Mootorsõidukijuhi esmaabiõpetaja peab olema registreeritud tervishoiutöötajana tervishoiutöötajate riiklikus registris.
+Mootorsõidukijuhi esmaabiõpetaja peab olema registreeritud tervishoiutöötajana tervishoiukorralduse infosüsteemis.
