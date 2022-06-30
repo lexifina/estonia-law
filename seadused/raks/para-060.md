@@ -6,9 +6,9 @@
 
 - 2) kindlustatud isiku või põetatava isiku haigestumine või vigastus on tingitud liiklusseaduse alusel kehtestatud korras või arsti tehtud ekspertiisiga tuvastatud joobeseisundist;
 
-- 3) kindlustatud isik või põetatav isik eirab arsti määratud meditsiiniliselt põhjendatud ravi, mille tõttu on tervenemine takistatud;
+- 3) kindlustatud isik või põetatav isik eirab tervishoiutöötaja määratud meditsiiniliselt põhjendatud ravi, mille tõttu on tervenemine takistatud;
 
-- 4) kindlustatud isik ei ilmu määratud ajal arsti vastuvõtule ilma mõjuva põhjuseta;
+- 4) kindlustatud isik ei ilmu määratud ajal tervishoiutöötaja vastuvõtule ilma mõjuva põhjuseta;
 
 - 5) kindlustatud isik saab ajutise töövõimetuse aja eest sotsiaalmaksuseaduse § 2 lõike 1 punktis 1 või 3 nimetatud sotsiaalmaksuga maksustatavat tulu või ettevõtlustulu lihtsustatud maksustamise seaduse alusel maksustatavat tulu.
 
@@ -16,7 +16,7 @@
 
 (2) Kui kindlustatud isik või hooldatav isik täidab ajutise töövõimetuse ajal töö- või teenistuskohustusi või tegeleb ettevõtlusega, kaotab isik õiguse saada ajutise töövõimetuse hüvitist töö- või teenistuskohustuste täitmise või ettevõtlusega tegelemise päevast alates.
 
-(3) Kui kindlustatud isik või hooldatav isik ei ilmu määratud ajal arsti vastuvõtule ilma mõjuva põhjuseta, kaotab isik õiguse saada ajutise töövõimetuse hüvitist arsti vastuvõtule mitteilmumise päevast alates.
+(3) Kui kindlustatud isik või hooldatav isik ei ilmu määratud ajal tervishoiutöötaja vastuvõtule ilma mõjuva põhjuseta, kaotab isik õiguse saada ajutise töövõimetuse hüvitist tervishoiutöötaja vastuvõtule mitteilmumise päevast alates.
 
 (4) Kindlustatud isikul ei ole õigust saada ajutise töövõimetuse hüvitist juhul, kui ta on:
 

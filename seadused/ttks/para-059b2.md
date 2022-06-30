@@ -8,7 +8,11 @@
 
 - 3) patsiendile osutatud tervishoiuteenuse kohta ning tervishoiu juhtimiseks, sealhulgas seaduse alusel asutatud tervislikku seisundit kajastavate registrite pidamiseks, vastavalt käesoleva paragrahvi lõike 2 alusel sätestatule.
 
-(1¹) Riikliku ekspertiisiasutuse kohtuarstlikul eksperdil on kohustus edastada tervise infosüsteemi andmeid surma põhjuse kohta, kui kohtuekspertiisi käigus selgub, et surm on saabunud haiguse või vigastuse tagajärjel.
+(1¹) Riikliku ekspertiisiasutuse kohtuarst-eksperdil on kohustus edastada tervise infosüsteemi:
+
+- 1) vastavalt surma põhjuse tuvastamise seadusele andmed surma põhjuse kohta, kui kohtuarstliku ekspertiisi ja kohtuarstliku lahangu käigus selgub, et surm on saabunud haiguse või vigastuse tagajärjel;
+
+- 2) vastavalt nakkushaiguste ennetamise ja tõrje seaduse alusel kehtestatud nakkushaiguste loetelule andmed kohtuarstlikul lahangul avastatud nakkushaiguste kohta.
 
 (1²) Patsiendil on õigus edastada tervise infosüsteemi isikuandmeid teenuste pakkumiseks ja temaga ühenduse võtmiseks, samuti parema tervishoiuteenuse saamiseks ja terviseseisundi hindamiseks, sealhulgas tarkvaralahenduse kasutamiseks vastavalt käesoleva seaduse § 59¹ lõike 3 alusel kehtestatud tervise infosüsteemi põhimääruses sätestatule.
 

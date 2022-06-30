@@ -4,9 +4,9 @@
 
 (2) Igal perearstil on üks nimistu.
 
-(3) Igal Eesti kodanikul ja elamisloa alusel Eestis viibival välismaalasel on õigus registreeruda perearsti nimistusse ja vahetada kirjaliku avalduse alusel perearsti. Isiku üleminekut uue perearsti nimistusse arvestatakse järgmise kalendrikuu esimesest päevast.
+(3) Igal Eesti kodanikul, elamisloa või elamisõiguse alusel Eestis elaval isikul ja ajutise viibimisalusega Eestis seaduslikult viibival ning ravikindlustuse seaduse § 5 lõike 1 kohaselt kindlustatud isikul (edaspidi ajutiselt Eestis viibiv välismaalane) on õigus registreeruda perearsti nimistusse ja vahetada kirjaliku avalduse alusel perearsti. Isiku üleminekut uue perearsti nimistusse arvestatakse isiku andmete Eesti Haigekassa andmekogusse edastamisele järgneva kalendrikuu esimesest päevast.
 
-(3¹) Eestis sündinud vastsündinu registreeritakse sünni järel automaatselt tema ema perearsti nimistusse.
+(3¹) Eestis sündinud vastsündinu, kelle ema elukoht on rahvastikuregistri alusel Eestis, registreeritakse sünni järel automaatselt tema ema perearsti nimistusse.
 
 (3²) Kui vastsündinu ema ei ole registreeritud perearsti nimistusse, registreeritakse laps vanema või eestkostja kirjaliku avalduse alusel avalduses märgitud perearsti nimistusse või määrab lapsele perearsti Terviseamet.
 
@@ -16,9 +16,11 @@
 
 - 1) 1200–2000 isikut;
 
-- 2) 2001–2400 isikut, kui nimistusse kantud isikutele osutab üldarstiabi koos perearstiga vähemalt üks arsti kvalifikatsiooniga tervishoiutöötaja.
+- 2) 2001–2400 isikut, kui nimistusse kantud isikutele osutab üldarstiabi koos perearstiga vähemalt üks arsti kvalifikatsiooniga tervishoiutöötaja;
 
-(4²) Terviseamet võib Eesti Haigekassa nõusolekul kinnitada nimistu piirsuuruse alammäärast väiksema nimistu, kui perearsti teeninduspiirkonna kohaliku omavalitsuse üksuses elab alaliselt vähem kui 1200 isikut.
+- 3) perearstile nimistu esmakordsel kinnitamisel kuni kaheks aastaks perearstiga kokkuleppel ja teeninduspiirkonna teisi nimistuid arvestades väiksem kui käesoleva lõike punktis 1 või 2 sätestatud nimistu ülemine piirmäär.
+
+(4²) [Kehtetu]
 
 (4³) Terviseamet määrab perearsti nimistusse mitteregistreerunud isiku nimistusse, võrdleb nimistuid ja kinnitab muudetud nimistud ning teeb muudatuse isikule, perearstile ja Eesti Haigekassale teatavaks vastavalt vajadusele, kuid mitte harvem kui iga kvartali viimasele kuule järgneva kalendrikuu kahekümnendaks kuupäevaks. Nimistute võrdlemiseks on Terviseametil õigus saada andmeid Eesti Haigekassa andmekogust. Isiku määramist perearsti nimistusse arvestatakse määramisele järgneva kalendrikuu esimesest päevast.
 
