@@ -8,7 +8,7 @@
 
 (3) [Kehtetu]
 
-(3¹) Kindlustatud isik teavitab tööandjat töövõimetuslehe lõpetamisest esimesel võimalusel.
+(3¹) [Kehtetu]
 
 (4) Kindlustatud isiku tööandja või füüsilisest isikust ettevõtja teeb töövõimetuslehele omapoolsed kanded seitsme kalendripäeva jooksul alates kindlustatud isikult töövõimetuslehe lõpetamisest teadasaamisest.
 

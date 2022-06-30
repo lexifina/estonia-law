@@ -28,7 +28,7 @@
 
 (4) Patsiendi väljendatud tahte alusel on tervishoiuteenuse osutajal kohustus kohe keelata juurdepääs tervise infosüsteemis olevatele patsiendi isikuandmetele.
 
-(5) Riikliku ekspertiisiasutuse kohtuarsti eksperdil ja riiklikult tunnustatud või riikliku ekspertiisiasutuse või tema lepingupartneri kohtupsühhiaatria eksperdil on juurdepääs tervise infosüsteemis olevatele isikuandmetele isiku ja surnu kohtuarstliku ekspertiisi ning kohtupsühhiaatria ekspertiisi tegemiseks.
+(5) Riikliku ekspertiisiasutuse kohtuarsti eksperdil ja riiklikult tunnustatud või riikliku ekspertiisiasutuse või tema lepingupartneri kohtupsühhiaatria eksperdil on juurdepääs tervise infosüsteemis olevatele isikuandmetele kohtuarstliku ekspertiisi ning kohtupsühhiaatria ekspertiisi tegemiseks.
 
 (5¹) [Kehtetu]
 

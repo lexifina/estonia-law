@@ -2,7 +2,7 @@
 
 (1) Kindlustusjuhtum, mille puhul makstakse kindlustatud isikule haigushüvitist, on:
 
-- 1) kindlustatud isiku haigus või vigastus, mille puhul raviv arst või hambaarst on määranud, et kindlustatud isik ei ole haiguse või vigastuse tõttu ajutiselt võimeline töötama oma töö- või ametikohal või jätkama oma ülesannete täitmist või majandus- või kutsetegevust;
+- 1) kindlustatud isiku haigus või vigastus, mille puhul raviv tervishoiutöötaja on määranud, et kindlustatud isik ei ole haiguse või vigastuse tõttu ajutiselt võimeline töötama oma töö- või ametikohal või jätkama oma ülesannete täitmist või majandus- või kutsetegevust;
 
 - 2) kindlustatud isiku suhtes kehtestatud karantiin;
 

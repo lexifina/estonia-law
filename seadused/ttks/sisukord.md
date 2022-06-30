@@ -14,7 +14,7 @@
 
 - 5. jagu Õendusabi
 
-- 5¹. jagu Ämmaemandusabi
+- 6. jagu Ämmaemandusabi
 
 3. peatükk TERVISHOIUTEENUSTE OSUTAMISEKS ESITATAVAD NÕUDED
 

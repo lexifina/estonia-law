@@ -12,7 +12,7 @@
 
 - 5) [Kehtetu]
 
-- 6) tervishoiutöötajate kvalifikatsiooni omandamisele eelneva ja järgneva koolituse õppebaasiks olevate haiglate, üldarstiabi ja eriarstiabi osutavate ettevõtjate loetelu ja õppebaasina tegutsemise korra;
+- 6) [Kehtetu]
 
 - 7) tervishoiuteenuste kvaliteedi tagamise nõuded;
 

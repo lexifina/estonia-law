@@ -16,7 +16,7 @@
 
 (3) Kui meditsiiniseadmete loetelus on ühes meditsiiniseadme rühmas kaks võrreldavat meditsiiniseadet, siis alates kolmandast meditsiiniseadmete loetellu kantud meditsiiniseadmest on haigekassa poolt tasu maksmise kohustuse ülevõtmise aluseks meditsiiniseadmete loetelus sisalduva piirhinnalt teise võrreldava meditsiiniseadme piirhind.
 
-(4) Meditsiiniseadme kasutamisele alternatiivse, piirhinnast odavama raviviisi, teisest meditsiiniseadmete rühmast odavama meditsiiniseadme või muu Eestis kättesaadava odavama meditsiiniseadme kasutamise võimalust hindab asjaomane erialaarstide ühendus.
+(4) Meditsiiniseadme kasutamisele alternatiivse, hinnakokkuleppes sätestatust või piirhinnast odavama raviviisi, teisest meditsiiniseadmete rühmast odavama meditsiiniseadme või muu Eestis kättesaadava odavama meditsiiniseadme kasutamise võimalust hindab asjaomane erialaühendus.
 
 (5) Käesoleva paragrahvi lõikes 1 sätestatud kriteeriumide täpsema sisu, kriteeriumidele vastavuse hindajad ning hindamise korra kehtestab valdkonna eest vastutav minister määrusega.
 

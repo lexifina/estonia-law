@@ -12,13 +12,15 @@
 
 (1³) Retseptiravimite väljastamine kaugmüügi korras on lubatud elektroonilisel kujul väljakirjutatud ja retseptikeskuses salvestatud retsepti alusel.
 
-(1⁴) Ravimi väljakirjutamise õigus on tervishoiuteenuse osutamise õigust omaval arstil, hambaarstil, ämmaemandal ja perearsti nimistu alusel tegutseva perearstiga koos töötaval õel meditsiinilisel ja teise isiku ravimise eesmärgil tema poolt ravitava isiku ambulatoorseks raviks.
+(1⁴) Ravimi väljakirjutamise õigus on tervishoiuteenuse osutamise õigust omaval arstil, hambaarstil, ämmaemandal, tervishoiuteenuste korraldamise seaduse § 24 lõike 2 alusel kehtestatud määruses nimetatud õendusabi eriala omandanud õel ja perearsti nimistu alusel tegutseva perearstiga koos töötaval õel meditsiinilisel ja teise isiku ravimise eesmärgil tema poolt ravitava isiku ambulatoorseks raviks.
 
 (1⁵) Perearsti nimistu alusel tegutseva perearstiga koos töötaval õel on ravimi väljakirjutamise õigus juhul, kui ta on läbinud kliinilise farmakoloogia täienduskoolituse, mis kajastub tervishoiukorralduse infosüsteemis.
 
 (1⁶) Arst-residendil on ravimi väljakirjutamise õigus alates kolmandast residentuuri aastast võrdselt vastava eriarstiabi eriala omandanud arstiga.
 
-(1⁷) Ravimi väljakirjutanud arst, hambaarst, õde või ämmaemand vastutab ravimi väljakirjutamise põhjendatuse ja õigusaktidele vastavuse eest.
+(1⁷) Tervishoiuteenuste korraldamise seaduse § 24 lõike 2 alusel kehtestatud määruses nimetatud õendusabi eriala omandanud õel on ravimi väljakirjutamise õigus juhul, kui ta on alates 2019/20. õppeaastast lõpetanud Tallinna Tervishoiu Kõrgkoolis või Tartu Tervishoiu Kõrgkoolis terviseteaduse magistriõppe ja omandanud õendusabi eriala või kui ta on läbinud kliinilise farmakoloogia täienduskoolituse, mis kajastub tervishoiutöötajate riiklikus registris.
+
+(1⁸) Ravimi väljakirjutanud arst, hambaarst, õde või ämmaemand vastutab ravimi väljakirjutamise põhjendatuse ja õigusaktidele vastavuse eest.
 
 (2) Retseptiravimeid võib üldapteegist ja veterinaarapteegist väljastada nõuetekohase tellimislehe alusel tervishoiuteenuse osutajale, sealhulgas füüsilisest isikust ettevõtjana tegutsevale tervishoiuteenuse osutajale, ning teistele ravimite väljakirjutamise õigust omavatele isikutele, samuti isikutele, kellel on muust õigusaktist tulenev retseptiravimite hankimise õigus, ja Ravimiameti loal isikutele, kes vajavad retseptiravimeid õigusaktidest tulenevate ülesannete täitmiseks.
 

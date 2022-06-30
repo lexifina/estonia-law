@@ -66,7 +66,7 @@
 
 (2²) Käesoleva paragrahvi lõike 2¹ punktis 4 nimetatud taastusravi osutamise ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Riigieelarves ravikindlustuseks ettenähtud vahenditest rahastatakse tervishoidu ravikindlustuse seaduses ja käesolevas seaduses sätestatud korras.
+(3) Riigieelarves Eesti Haigekassa eelarvesse ettenähtud vahenditest rahastatakse tervishoidu ravikindlustuse seaduses ja käesolevas seaduses sätestatud korras.
 
 (4) Tervishoiuteenuse osutajate ehitiste kulum tasutakse riigieelarvest selleks ettenähtud vahenditest Sotsiaalministeeriumi ja Eesti Haigekassa vahel sõlmitud lepingu alusel vastavalt ravikindlustuse seadusele.
 
