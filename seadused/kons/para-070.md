@@ -1,3 +1,3 @@
 # § 70. Dokumendi edastamine
 
-Konsulaarametnik edastab isiku kirjalikul taotlusel dokumendi välisriigi ametiasutusele või isikule, kui välislepinguga või seaduse alusel ei ole ette nähtud teistsugust korda.
+Konsulaarametnik edastab isiku või ametiasutuse kirjalikul taotlusel dokumendi Eesti või välisriigi ametiasutusele, kui välislepinguga või seaduse alusel ei ole ette nähtud teistsugust korda.

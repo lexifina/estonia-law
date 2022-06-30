@@ -18,8 +18,8 @@
 
 (8) 6–11 aasta vanuse lapse viisataotluse läbivaatamise eest tasutakse riigilõivu 40 eurot.
 
-(9) Viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise ja viibimisaja ennetähtaegse lõpetamise otsuse vaidlustamise käigus tehtud otsuse peale esitatud avalduse esmakordse läbivaatamise eest tasutakse riigilõivu 20 eurot.
+(9) Viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise ja viibimisaja ennetähtaegse lõpetamise otsuse vaidlustamisel esitatud avalduse esmakordse läbivaatamise eest tasutakse riigilõivu 80 eurot.
 
-(10) Viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise ja viibimisaja ennetähtaegse lõpetamise otsuse vaidlustamise käigus tehtud otsuse peale esitatud avalduse teistkordse läbivaatamise eest tasutakse riigilõivu 20 eurot.
+(10) Viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise ja viibimisaja ennetähtaegse lõpetamise otsuse vaidlustamisel esitatud avalduse teistkordse läbivaatamise eest tasutakse riigilõivu 80 eurot.
 
 (11) Viisataotluse läbivaatamise eest käesoleva paragrahvi lõigetes 1, 2, 6 ja 7 tasutavat riigilõivu määra suurendatakse või vähendatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 810/2009, millega kehtestatakse ühenduse viisaeeskiri (viisaeeskiri) (ELT L 243, 15.09.2009, lk 1–58), artiklis 25a sätestatud korras ja ulatuses.

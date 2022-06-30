@@ -9,3 +9,5 @@
 (4) Konsulaarametnik konsulteerib viivitamata Euroopa Liidu liikmesriigi esindamata kodaniku kodakondsusjärgse riigi välisministeeriumi või välisesindusega, edastades kogu asjakohase teabe, sealhulgas isiku identiteedi ja konsulaarabi võimalike kulude kohta. Kui tegu ei ole kiireloomulise juhtumiga, konsulteeritakse enne abi andmist.
 
 (5) Eesti loovutab Euroopa Liidu liikmesriigi esindamata kodaniku konsulaarabi juhtumi tema kodakondsusjärgsele riigile niipea, kui kodakondsusjärgne riik on teinud asjakohase taotluse ning kinnitanud, et pakub oma kodanikule konsulaarabi.
+
+(6) Konsulaarametnik annab Euroopa Liidu liikmesriigi esindamata kodanikule Euroopa Liidu tagasipöördumistunnistuse isikut tõendavate dokumentide seaduse kohaselt.
