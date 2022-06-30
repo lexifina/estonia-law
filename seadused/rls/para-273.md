@@ -13,3 +13,5 @@
 (6) Pikaajalise elaniku elamisloa taotluse ja pikaajalise elaniku elamisloa taastamise taotluse läbivaatamise eest tasutakse riigilõivu 64 eurot.
 
 (7) Alla 15-aastase välismaalase ja üldtingimustel Eesti vanaduspensioni ikka jõudnud isiku pikaajalise elaniku elamisloa taotluse ning pikaajalise elaniku elamisloa taastamise taotluse läbivaatamise eest tasutakse riigilõivu 24 eurot.
+
+(8) Käesoleva paragrahvi lõigetes 1–7 nimetatud dokumendi väljastamise eest välisesinduses tasutakse riigilõivu 20 eurot, mis tasutakse dokumendi taotlemisel. Dokumendi väljastuskoha muutmisel pärast dokumendi väljaandmise taotluse läbivaatamiseks võtmist käesolevas lõikes nimetatud riigilõivu ei tagastata.

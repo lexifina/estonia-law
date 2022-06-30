@@ -10,9 +10,9 @@
 
 - 4) rahvastikuregistritoiming;
 
-- 5) avaliku dokumendi tellimine;
+- 5) [Kehtetu]
 
-- 6) avaliku dokumendi tunnistusega (apostille’ga) kinnitamise tellimine;
+- 6) [Kehtetu]
 
 - 7) avaliku dokumendi legaliseerimine;
 
