@@ -1,37 +1,35 @@
-# § 37. Perearstina tegutsemise õiguse äravõtmine
+# § 37. Perearstilt nimistu äravõtmine
 
-(1) Terviseamet teeb otsuse perearstina tegutsemise õiguse ning perearstilt nimistu äravõtmiseks, kui:
+(1) Eesti Haigekassa võtab perearstilt nimistu ära, kui:
 
 - 1) seda taotleb perearst ise;
 
-- 2) perearsti suhtes on jõustunud süüdimõistev kohtuotsus, millega temalt on ära võetud perearstina tegutsemise õigus;
+- 2) perearstile on kohtuotsusega kohaldatud perearsti erialal tegutsemise keeld;
 
-- 3) perearst ei ole nimistu kinnitamisest ja teeninduspiirkonna määramisest arvates kuuekümne kalendripäeva jooksul alustanud üldarstiabi osutamist või on rohkem kui kuuekümneks kalendripäevaks katkestanud üldarstiabi osutamise;
+- 3) perearsti ei ole võimalik tema pikaajalise töövõimetuse korral asendada;
 
-- 4) [Kehtetu]
+- 4) perearsti pikaajaline asendamine on kestnud kauem kui käesoleva seaduse § 8¹ lõikes 7 kehtestatud aeg;
 
-- 5) osutatavate tervishoiuteenuste kvaliteet ei vasta käesoleva seaduse § 56 lõike 1 punkti 7 alusel kehtestatud nõuetele;
+- 5) perearst on tunnistatud teadmata kadunuks;
 
-- 5¹) perearst ei täida käesoleva seaduse § 8 lõike 6¹ alusel kehtestatud tööjuhendis ettenähtud nõudeid perearsti nimistusse kantud inimestele tervishoiuteenuse kättesaadavuse ja järjepidevuse tagamisel;
+- 6) perearst on surnud või tunnistatud surnuks.
 
-- 6) perearsti ei ole võimalik tema pikaajalise töövõimetuse korral asendada;
+(2) Terviseamet võtab perearstilt nimistu ära, kui:
 
-- 7) perearst on tunnistatud teadmata kadunuks;
+- 1) perearst ei ole alustanud üldarstiabi osutamist käesoleva seaduse § 35 lõikes 2 nimetatud otsuses määratud kuupäeval või on rohkem kui 60 kalendripäevaks katkestanud üldarstiabi osutamise;
 
-- 8) perearst on surnud või tunnistatud surnuks;
+- 2) osutatavate tervishoiuteenuste kvaliteet ei vasta käesoleva seaduse § 56 lõike 1 punkti 7 alusel kehtestatud nõuetele;
 
-- 9) [Kehtetu]
+- 3) perearst ei täida käesoleva seaduse § 8 lõike 6¹ alusel kehtestatud tööjuhendis ettenähtud nõudeid perearsti nimistusse kantud inimestele tervishoiuteenuse kättesaadavuse ja järjepidevuse tagamisel;
 
-- 10) perearsti pikaajaline asendamine on kestnud kauem kui käesoleva seaduse § 8¹ lõikes 7 kehtestatud aeg;
+- 4) perearst või temaga koos töötav tervishoiutöötaja rikub oluliselt isikuandmete töötlemise nõudeid;
 
-- 10¹) perearsti asendamine on perearsti töötamise ja asendamise kestust, sagedust, regulaarsust, episoodilisust ja pidevust koosmõjus arvestades kaotanud ajutise iseloomu ning üldarstiabi järjepidev osutamine kinnitatud nimistuga perearsti poolt ei ole tagatud;
+- 5) perearsti asendamine on perearsti töötamise ja asendamise kestust, sagedust, regulaarsust, episoodilisust ja pidevust koosmõjus arvestades kaotanud ajutise iseloomu ning üldarstiabi järjepidev osutamine kinnitatud nimistuga perearsti poolt ei ole tagatud.
 
-- 11) perearst või temaga koos töötav tervishoiutöötaja rikub oluliselt isikuandmete töötlemise nõudeid.
+(3) Enne käesoleva paragrahvi lõikes 2 sätestatud alusel otsuse tegemist võib Terviseamet teha perearstile ettekirjutuse.
 
-(2) Enne käesoleva paragrahvi lõike 1 punktides 3–5 või punktis 11 sätestatud alusel perearstina tegutsemise õiguse äravõtmist võib Terviseamet teha perearstile ettekirjutuse.
+(4) Kui käesoleva seaduse § 35 lõike 2 alusel on perearsti nimistu kinnitanud Eesti Haigekassa ning Terviseamet teeb käesoleva paragrahvi lõike 2 alusel otsuse perearstilt nimistu ära võtta, loetakse Eesti Haigekassa otsusest tulenevad õigused ja kohustused lõppenuks Terviseameti otsuse kehtima hakkamisest.
 
-(3) [Kehtetu]
+(5) Käesoleva paragrahvi lõike 1 punktides 1–4 või lõikes 2 sätestatud alusel tehtud otsus tehakse perearstile teatavaks viie tööpäeva jooksul otsuse tegemisest arvates. Perearstilt nimistu äravõtmise otsus avaldatakse ametlikus väljaandes Ametlikud Teadaanded.
 
-(4) [Kehtetu]
-
-(5) Perearstina tegutsemise õiguse äravõtmise otsus tehakse perearstile käesoleva paragrahvi lõike 1 punktides 1–6 või punktis 11 nimetatud juhtudel teatavaks otsuse andmisest alates viie tööpäeva jooksul. Perearstina tegutsemise õiguse äravõtmise otsus avaldatakse ametlikus väljaandes Ametlikud Teadaanded.
+(6) Eesti Haigekassa teeb käesoleva paragrahvi lõike 1 alusel tehtud otsuse viivitamata teatavaks Terviseametile. Terviseamet teeb käesoleva paragrahvi lõike 2 alusel tehtud otsuse viivitamata teatavaks Eesti Haigekassale.

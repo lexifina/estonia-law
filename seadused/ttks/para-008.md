@@ -8,9 +8,9 @@
 
 (3¹) Eestis sündinud vastsündinu, kelle ema elukoht on rahvastikuregistri alusel Eestis, registreeritakse sünni järel automaatselt tema ema perearsti nimistusse.
 
-(3²) Kui vastsündinu ema ei ole registreeritud perearsti nimistusse, registreeritakse laps vanema või eestkostja kirjaliku avalduse alusel avalduses märgitud perearsti nimistusse või määrab lapsele perearsti Terviseamet.
+(3²) Kui vastsündinu ema ei ole registreeritud perearsti nimistusse, registreeritakse laps vanema või eestkostja kirjaliku avalduse alusel avalduses märgitud perearsti nimistusse või määrab lapsele perearsti Eesti Haigekassa.
 
-(4) Perearsti nimistu moodustub perearsti juurde registreerunud isikutest ja Terviseameti poolt käesoleva paragrahvi lõikes 4¹ sätestatud nimistu piirsuurust arvestades Eesti rahvastikuregistri elukoha aadressi alusel määratud isikutest.
+(4) Perearsti nimistu moodustub perearsti juurde registreerunud isikutest ning käesoleva paragrahvi lõikes 4¹ sätestatud nimistu piirsuurust arvestades Eesti rahvastikuregistri elukoha aadressi ja ajutiselt Eestis viibiva välismaalase tegeliku elukoha alusel Eesti Haigekassa määratud isikutest.
 
 (4¹) Perearsti nimistu piirsuurus on:
 
@@ -22,11 +22,11 @@
 
 (4²) [Kehtetu]
 
-(4³) Terviseamet määrab perearsti nimistusse mitteregistreerunud isiku nimistusse, võrdleb nimistuid ja kinnitab muudetud nimistud ning teeb muudatuse isikule, perearstile ja Eesti Haigekassale teatavaks vastavalt vajadusele, kuid mitte harvem kui iga kvartali viimasele kuule järgneva kalendrikuu kahekümnendaks kuupäevaks. Nimistute võrdlemiseks on Terviseametil õigus saada andmeid Eesti Haigekassa andmekogust. Isiku määramist perearsti nimistusse arvestatakse määramisele järgneva kalendrikuu esimesest päevast.
+(4³) Eesti Haigekassa määrab perearsti nimistusse mitteregistreerunud isiku tema kirjaliku avalduse alusel nimistusse ning teeb muudatuse isikule ja perearstile teatavaks kirjalikult või elektrooniliselt seitsme tööpäeva jooksul otsuse tegemisest arvates.
 
-(4⁴) Terviseamet arvab isiku perearsti nimistust välja, kui nimistusse kantud isik ei ole Eesti rahvastikuregistri andmesubjektiks või kui ravikindlustamata isiku elukoht Eesti rahvastikuregistri andmetel ei asu Eesti Vabariigis. Terviseamet teavitab isikut nimistusse määramisest ja nimistust väljaarvamisest kirjalikult või elektrooniliselt seitsme tööpäeva jooksul otsuse tegemisest arvates. Kui dokument on vaja kätte toimetada rohkem kui sajale isikule või kui isiku elukoha andmed ei ole Terviseametile teada, avaldatakse otsus ametlikus väljaandes Ametlikud Teadaanded.
+(4⁴) Eesti Haigekassa arvab isiku perearsti nimistust välja, kui nimistusse kantud isik ei ole Eesti rahvastikuregistri andmesubjektiks või kui ravikindlustamata isiku elukoht Eesti rahvastikuregistri andmetel ei asu Eesti Vabariigis ning kui käesolevas seaduses ei ole sätestatud teisiti. Eesti Haigekassa teavitab isikut nimistusse määramisest ja nimistust väljaarvamisest kirjalikult või elektrooniliselt seitsme tööpäeva jooksul otsuse tegemisest arvates. Kui dokument on vaja kätte toimetada rohkem kui 100 isikule või kui isiku elukoha andmed ei ole Eesti Haigekassale teada, avaldatakse otsus ametlikus väljaandes Ametlikud Teadaanded.
 
-(4⁵) Kui perearsti nimistusse kantud isikute arv ületab nimistu piirsuurust, määrab Terviseamet nimistu piirsuurust arvestades Eesti rahvastikuregistri elukoha aadressi alusel isiku teise perearsti nimistusse. Perearsti avalduse alusel on Terviseametil õigus määrata ravikindlustamata isik teise perearsti nimistusse juhul, kui käesoleva paragrahvi lõike 4¹ punktis 1 sätestatud piirsuurusega nimistusse kuulub rohkem kui 800 ravikindlustamata isikut.
+(4⁵) Kui perearsti nimistusse kantud isikute arv ületab nimistu piirsuurust, võib Eesti Haigekassa nimistu piirsuurust arvestades määrata isiku Eesti rahvastikuregistri elukoha aadressi alusel teise perearsti nimistusse. Kui käesoleva paragrahvi lõike 4¹ punktis 1 sätestatud piirsuurusega nimistusse kuulub rohkem kui 800 ravikindlustamata isikut, on Eesti Haigekassal õigus perearsti avalduse alusel määrata ravikindlustamata isik, kelle rahvastikuregistrijärgne elukoht ei ole nimetatud perearsti teeninduspiirkonnas, teise perearsti nimistusse.
 
 (4⁶) Valdkonna eest vastutav minister kehtestab määrusega perearsti nimistu moodustamise, muutmise ja võrdlemise alused ja korra ning perearsti nimistute piirarvu.
 
