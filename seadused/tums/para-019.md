@@ -40,6 +40,8 @@
 
 - 13) Kaitseliidu liikmele Kaitseliidu seaduse § 4 lõikes 1 sätestatud ülesannete täitmisel ja lõikes 2 sätestatud tegevustes osalemisel antava toitlustuse maksumust;
 
+- 13¹) päästeseaduse § 47 lõike 1 ning politsei ja piirivalve seaduse § 72¹ lõike 1 alusel tagatava tasuta toitlustamise maksumust;
+
 - 14) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmääras ja korras Kaitseliidu tegevliikmele Kaitseliidu seaduse alusel makstavat välislähetuse päevaraha ning kulude hüvitist;
 
 - 15) asjaõigusseaduse rakendamise seaduse § 15⁴ alusel makstavat tehnovõrgu talumistasu ühe kolmandiku ulatuses;

@@ -32,6 +32,8 @@
 
 - 4. jagu Vabatahtliku päästja staatusest vabastamine
 
+7¹. peatükk VABATAHTLIKU OSALEMINE HÄIREKESKUSE TEGEVUSES
+
 8. peatükk KULUD
 
 9. peatükk RAKENDUSSÄTTED

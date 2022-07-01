@@ -8,4 +8,6 @@
 
 - 3) seoses vabatahtlikule päästjale sobimatu käitumisega.
 
+(1¹) Vabatahtlik päästja vabastatakse vabatahtliku päästja staatusest, kui menetluse käigus tuvastatakse vabatahtliku päästja staatusest vabastamise asjaolu. Nimetatud menetlusele kohaldatakse haldusmenetluse seaduses sätestatut.
+
 (2) Käskkiri vabatahtliku päästja vabastamise kohta tehakse teatavaks teatise kättetoimetamisega.

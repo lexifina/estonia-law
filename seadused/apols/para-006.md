@@ -14,4 +14,4 @@
 
 (3) Tervisekontroll tehakse abipolitseiniku ja abipolitseinikuks astuda soovija kulul.
 
-(4) Abipolitseiniku ja abipolitseinikuks astuda soovija tervisekontrolli tingimused ja korra, abipolitseinikuks saamist välistavate tervisehäirete ja abipolitseiniku ülesande täitmisel tulirelva ja elektrišokirelva kandmist välistavate füüsiliste puuete loetelu ning tervisetõendi sisu ja vormi nõuded kehtestab Vabariigi Valitsus määrusega.
+(4) Abipolitseiniku ja abipolitseinikuks astuda soovija tervisekontrolli tingimused ja korra, abipolitseinikuks saamist välistavate tervisehäirete ja abipolitseiniku ülesande täitmisel tulirelva ja elektrišokirelva kandmist välistavate füüsiliste puuete loetelu ning tervisetõendi sisu ja vormi nõuded kehtestab valdkonna eest vastutav minister määrusega.

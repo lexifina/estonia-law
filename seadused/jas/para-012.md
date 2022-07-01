@@ -8,6 +8,6 @@
 
 (2¹) Tegevväelase suunamisel julgeolekuasutusse kohaldatakse kaitseväeteenistuse seaduse § 119 lõikes 2¹ sätestatud tähtaegu.
 
-(3) Julgeolekuasutuse ametniku esmakordsel ametikohale nimetamisel kohaldatakse talle katseaega pikkusega neli kuud kuni üks aasta.
+(3) Julgeolekuasutuse ametnikule kohaldatakse katseaega kestusega kuni üks aasta.
 
 (4) Kaitsepolitseiameti politseiametnikule ei laiene käesoleva seaduse §-d 17–19.

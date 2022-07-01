@@ -12,7 +12,7 @@ Abipolitseiniku kandidaadiks ja abipolitseinikuks võetakse isik:
 
 - 5) kellelt ei ole jõustunud kohtuotsusega ära võetud politseiametniku ametikohal töötamise õigust;
 
-- 6) kes ei ole sõltuvuses alkoholi, narkootilise või psühhotroopse aine kasutamisest või kes ei ole psüühikahäirega, raskekujulise isiksuse- või käitumishäirega;
+- 6) kes ei ole sõltuvuses alkoholi, narkootilise või psühhotroopse aine kasutamisest või kes ei ole raskekujulise psüühika-, isiksuse- või käitumishäirega;
 
 - 7) kes ei ole sellise tervisehäirega, mis takistab tal abipolitseiniku ülesannete täitmist;
 

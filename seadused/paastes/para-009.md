@@ -34,6 +34,8 @@
 
 - 10) andmeandja andmed.
 
+(2¹) Vabatahtlik päästja või vabatahtlikuks päästjaks saada soovija edastab mootorsõidukijuhi tervisetõendi otsuse andmed tervise infosüsteemi vahendusel päästeinfosüsteemi või esitab tervisetõendi otsuse Päästeametile.
+
 (3) Päästeinfosüsteemi asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Päästeinfosüsteemi põhimääruses sätestatakse päästeinfosüsteemi pidamise kord, päästeinfosüsteemi kogutavate andmete täpne koosseis, andmeandjad, andmete säilitamise tähtajad ja vajaduse korral muud päästeinfosüsteemi pidamisega seotud korralduslikud küsimused.

@@ -20,4 +20,4 @@
 
 (3) Päästeteenistujate teenistuskohtadele vastavad ametinimetused päästeasutuses kehtestab päästeasutuse juht käskkirjaga.
 
-(4) Päästekolledži teenistuskohtade vastavuse päästeteenistujate ametinimetustele kehtestab valdkonna eest vastutav minister määrusega.
+(4) Päästekolledži teenistuskohtade vastavuse päästeteenistujate ametinimetustele kehtestab sisekaitselise rakenduskõrgkooli rektor käskkirjaga.
