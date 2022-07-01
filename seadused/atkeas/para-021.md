@@ -18,7 +18,7 @@
 
 - 1) biokütus, mis on nimetatud käesoleva seaduse § 19 lõike 14 punktis 1;
 
-- 2) biokütus, mille KNi kaheksa numbrit on 3824 99 86, 3824 99 93, 3826 00 10 või 3826 00 90;
+- 2) ) biokütus, mille KNi kaheksa numbrit on 3824 99 86, 3824 99 93, 3826 00 10 või 3826 00 90;
 
 - 3) biokütus, mille KNi kaheksa numbrit on 3824 99 92 või 3824 99 96, välja arvatud aktiivkomponentidena amiine sisaldavad korrosioonivastased segud ja lakkide ning samalaadsete toodete anorgaanilised segalahustid ja -vedeldid.
 

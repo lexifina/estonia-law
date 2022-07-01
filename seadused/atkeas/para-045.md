@@ -76,7 +76,7 @@
 
 - 5) nende olukordade kirjeldust, mille puhul loetakse, et saatelehe elektroonilise süsteemi kasutamine ei ole võimalik;
 
-- 6) aktsiisikauba vastuvõtmisest teatamise korda käesoleva seaduse § 27 lõike 1 punktides 1 ja 1¹ nimetatud isikute poolt;
+- 6) aktsiisikauba vastuvõtmisest teatamise korda käesoleva seaduse § 27 lõike 1 punktides 1−1² nimetatud isikute poolt;
 
 - 7) aktsiisikauba saadetise jagamise lubatavust mitme saaja vahel nõukogu direktiivi 2008/118/EÜ artikli 23 tähenduses.
 
