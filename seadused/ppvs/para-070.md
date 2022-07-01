@@ -1,19 +1,9 @@
 # § 70. Politseiametniku palk
 
-(1) Politseiametniku palgaks nimetatakse ametipalka koos seaduses sätestatud lisatasudega ja seaduse alusel makstavate lisatasudega.
+(1) Politseiametniku palk koosneb põhipalgast, muutuvpalgast ning seaduses sätestatud ja seaduse alusel makstavatest lisatasudest.
 
-(2) Politseiametniku ametipalgaks nimetatakse astmepalka koos teenistusastmetasuga.
+(2) Põhipalk on politseiametniku ametikohale vastava põhipalga vahemiku alusel määratud palga osa, mis on määratud ametikoha teenistusülesannete ja asukoha ning ametniku teenistusalaste teadmiste, oskuste ja kogemuste põhjal.
 
-(3) Politseiametniku astmepalk on ametikoha palgaastmele vastav käesoleva paragrahvi lõike 6 alusel kehtestatud või selle alusel diferentseeritud palgamäär.
+(3) Politseiametniku ametikohtadele vastavad põhipalga vahemikud ning politseiametnikele lisatasude maksmise alused ja ulatuse kehtestab valdkonna eest vastutav minister käskkirjaga.
 
-(4) Politseiametnikule makstakse teenistusastmetasu vastavalt politseiametniku teenistusastmele.
-
-(5) [Kehtetu]
-
-(6) Valdkonna eest vastutav minister kehtestab määrusega politseiametnike palgaastmetele vastavad palgamäärad, diferentseerimise alused, teenistusastmetasu suuruse ning politseiametnikele lisatasude maksmise alused ja ulatuse.
-
-(6¹) Valdkonna eest vastutav minister kehtestab politseiametnike palgajuhendi, milles nähakse ette palga maksmise ja määramise kord, sealhulgas ööajal ja riigipühal teenistusülesannete täitmise, ületunnitöö ning valveaja eest makstava tasu arvestamise kord.
-
-(7) Politseiametniku palga määrab Politsei- ja Piirivalveameti peadirektor või Politsei- ja Piirivalveameti põhimääruses sätestatud isik, Kaitsepolitseiameti peadirektor või sisekaitselise rakenduskõrgkooli rektor käskkirjaga.
-
-(8) Politsei- ja Piirivalveameti peadirektori, Kaitsepolitseiameti peadirektori, Politsei- ja Piirivalveameti peadirektori asetäitja ning Kaitsepolitseiameti peadirektori asetäitja ja prefekti palga määrab valdkonna eest vastutav minister.
+(4) Valdkonna eest vastutav minister või tema volitusel Politsei- ja Piirivalveameti peadirektor, Kaitsepolitseiameti peadirektor või Sisekaitseakadeemia rektor kehtestab Politsei- ja Piirivalveameti, Kaitsepolitseiameti ja Sisekaitseakadeemia ametnike, sealhulgas politseiametnike ja töötajate palgajuhendi käskkirjaga, milles nähakse ette palga maksmise ja määramise kord, sealhulgas ööajal ja riigipühal teenistusülesannete täitmise, ületunnitöö ning valveaja eest makstava tasu arvestamise kord.

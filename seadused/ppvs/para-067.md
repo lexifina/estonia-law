@@ -1,5 +1,5 @@
 # § 67. Erisused politseiametniku puhkuse korraldusest
 
-(1) Kui politseiametniku avaliku võimu teostamise õigus peatatakse seoses teisele ametikohale nimetamisega või tööle võtmisega vastuvõtvas asutuses, hüvitatakse avaliku võimu teostamise õiguse peatumisel kasutamata põhipuhkus rahas.
+(1) Kui politseiametniku avaliku võimu teostamise õigus peatatakse seoses teisele ametikohale nimetamisega või tööle võtmisega vastuvõtvas asutuses, siis tema kasutamata põhipuhkust rahas ei hüvitata ja puhkuse arvestusele kohaldatakse avaliku teenistuse seaduse § 33 lõikes 13 sätestatut.
 
-(2) Kui politseiametniku avaliku võimu teostamise õigus on peatatud seoses teisele ametikohale nimetamisega või tööle võtmisega vastuvõtvas asutuses, ei arvestata avaliku võimu teostamise õiguse peatumise aega teenistusaja hulka, mille eest on politseiametnikul õigus saada põhi- ja lisapuhkust.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud juhul võib kasutamata põhipuhkuse hüvitada rahas, kui vastuvõtvas asutuses ei ole võimalik puhkuse arvestust jätkata.

@@ -12,12 +12,12 @@
 
 (6) Politsei- ja Piirivalveamet võib tunnustada vabatahtliku merepäästja väljaõpet läbiviiva koolitajana eraõiguslikku või avalik-õiguslikku isikut või asutust, kes pakub käesolevas seaduses ja selle alusel kehtestatud määrustes sätestatud tingimustele vastavat õpet.
 
-(7) Vabatahtliku merepäästja väljaõpet läbiviiva koolitaja tunnustamine vormistatakse Politsei- ja Piirivalveameti peadirektori käskkirjana või tema volitatud isiku kirjaliku otsusena.
+(7) Vabatahtliku merepäästja väljaõpet läbiviiva koolitaja tunnustamine vormistatakse Politsei- ja Piirivalveameti peadirektori haldusaktina või tema volitatud isiku kirjaliku otsusena.
 
 (7¹) Politsei- ja Piirivalveameti peadirektoril on õigus tunnistada vabatahtliku merepäästja väljaõpet läbiviiva koolitaja tunnustamine kehtetuks, kui koolitaja ei suuda tagada nõuetele vastavat koolitust.
 
 (8) Vabatahtliku merepäästja väljaõppe ja täiendusõppe nõuded, õppe korraldamise ning arvestuse sooritamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(8¹) Vabatahtliku merepäästja esimese ja teise astme õppe ning täiendusõppe õppekavad kinnitab Politsei- ja Piirivalveameti peadirektor käskkirjaga.
+(8¹) Vabatahtliku merepäästja esimese ja teise astme õppe ning täiendusõppe õppekavad kinnitab Politsei- ja Piirivalveameti peadirektor haldusaktiga.
 
-(9) Vabatahtliku merepäästja kutsesobivuse ja füüsilise ettevalmistuse nõuded kehtestab valdkonna eest vastutav minister määrusega.
+(9) Vabatahtliku merepäästja kutsesobivuse ja füüsilise ettevalmistuse nõuded ning tervisenõuetele vastavuse kontrollimise korra kehtestab valdkonna eest vastutav minister määrusega.

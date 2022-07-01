@@ -1,6 +1,6 @@
 # § 82. Politseiametniku puhkuse katkestamine ja edasilükkamine
 
-(1) Politseiametniku puhkuse, välja arvatud emapuhkuse, vanemapuhkuse ja lapsendajapuhkuse, võib katkestada või edasi lükata ilma tema nõusolekuta, kui politseiametniku puhkus katkestatakse ja ta kutsutakse teenistusse tagasi või lükatakse tema puhkus edasi käesoleva seaduse § 77 lõike 1 punktides 1, 2 ja 6 nimetatud juhtudel.
+(1) Politseiametniku puhkuse, välja arvatud emapuhkuse, vanemapuhkuse ja lapsendajapuhkuse, võib katkestada või edasi lükata ilma tema nõusolekuta, kui politseiametniku puhkus katkestatakse ja ta kutsutakse teenistusse tagasi või lükatakse tema puhkus edasi käesoleva seaduse § 77 lõikes 1 nimetatud juhtudel.
 
 (2) Puhkuse katkestab või lükkab edasi politseiametniku puhkusele lubanud asutuse juht. Puhkuse katkestamise või edasilükkamise otsus tehakse politseiametnikule teatavaks allkirja vastu. Puhkuse katkestamise või edasilükkamise otsus jõustub selle teatavaks tegemisest.
 

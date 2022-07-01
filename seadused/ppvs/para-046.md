@@ -1,39 +1,17 @@
 # § 46. Politseiametniku teenistusleht
 
-(1) Politseiametniku kohta peetakse teenistuslehte, millele märgitakse järgmised andmed:
+(1) Lisaks avaliku teenistuse seaduse § 124 lõikes 4 sätestatule märgitakse politseiametniku teenistuslehele järgmised andmed:
 
-- 1) ees- ja perekonnanimi;
+- 1) sünniaeg ja -koht;
 
-- 2) isikukood;
+- 2) haridus ja eriala;
 
-- 3) sünniaeg ja -koht;
+- 3) politseiametniku vande andmise kuupäev ja koht;
 
-- 4) [Kehtetu]
+- 4) politseiteenistuse staaž;
 
-- 5) haridus ja eriala;
+- 5) teenistusastme andmine ja muutmine;
 
-- 6) [Kehtetu]
-
-- 7) ametivande andmise kuupäev ja koht;
-
-- 8) politseiteenistuse staaž;
-
-- 9) [Kehtetu]
-
-- 10) teenistusastme andmine ja muutmine;
-
-- 11) teenistuskäik, sealhulgas ametikohalt vabastamise aluse formuleering viitega seaduse paragrahvile, lõikele ja punktile;
-
-- 12) [Kehtetu]
-
-- 13) ergutused, sealhulgas andmed riiklike teenetemärkide andmise kohta;
-
-- 14) distsiplinaarkaristused ja nende kustutamine.
-
-- 15) [Kehtetu]
-
-- 16) [Kehtetu]
-
-- 17) [Kehtetu]
+- 6) ergutused, sealhulgas riiklike teenetemärkide kohta.
 
 (2) Politseiametniku teenistuslehe pidamise korra ja teenistuslehe säilitamise tähtaja kehtestab valdkonna eest vastutav minister määrusega.

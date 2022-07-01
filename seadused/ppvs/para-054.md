@@ -6,7 +6,7 @@
 
 - 2) politseimajori teenistusastmest kuni politseikindrali teenistusastmeni neli aastat.
 
-(2) Teenistusastme vanust arvestatakse teenistusastme andmise või teenistusastme ülendamise käskkirjas määratud kuupäevast.
+(2) Teenistusastme vanust arvestatakse teenistusastme andmise või teenistusastme ülendamise haldusaktis määratud kuupäevast.
 
 (3) Teenistusastme vanuse hulka arvestatakse aeg, mil politseiametniku avaliku võimu teostamise õigus oli peatunud.
 

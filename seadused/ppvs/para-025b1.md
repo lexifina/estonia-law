@@ -1,20 +1,24 @@
-# § 25¹. Riigipiiri valvamise korraldamise andmekogu
+# § 25¹. Politsei taktikalise juhtimise andmekogu
 
-(1) Valdkonna eest vastutav minister asutab andmekogu reageeriva ressursi planeerimiseks ja haldamiseks ning riigipiiri valvamise, piirirežiimi tagamise ning piiriolukorrast ülevaate saamise, sealhulgas piirirahu hoidmise eesmärgil, et avastada ebaseaduslikke piiriületusi, tuvastada objekte ning tõkestada piiriülest kuritegevust.
+(1) Valdkonna eest vastutav minister asutab andmekogu:
+
+- 1) reageeriva ressursi planeerimiseks ja haldamiseks;
+
+- 2) politsei pädevusse kuuluvate ning politseile saabuvate operatiivteadete ja -sündmuste registreerimiseks, taktikaliseks juhtimiseks ja lahendamise korraldamiseks;
+
+- 3) rahvusvahelise koostööga seotud operatiivinformatsiooni haldamiseks.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud andmekogusse kantakse:
 
-- 1) riigipiiri valvamise toimingute andmed;
+- 1) käesoleva paragrahvi lõikes 1 nimetatud toimingute ja nendega seotud isikute andmed;
 
-- 2) riigipiiri valvamise toimingutega seotud isikute andmed;
+- 2) reageeriva ressursi ja selle haldamisega seotud andmed;
 
-- 3) riigipiiri valvamise tehniliste seire- ja valveseadmete seireinfo;
+- 3) operatiivteadete ja -sündmuste lahendamisega seotud andmed;
 
-- 4) riigipiiri valvamist takistava või piirirahu häiriva tegevuse andmed;
+- 4) tehniliste seire- ja valveseadmete seireinfo;
 
-- 5) reageeriva ressursi andmed;
-
-- 6) reageeriva ressursi haldamisega seotud andmed.
+- 5) riigipiiri valvamist takistava või piirirahu häiriva tegevuse andmed.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 

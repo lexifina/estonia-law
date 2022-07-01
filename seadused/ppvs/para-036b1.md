@@ -18,6 +18,8 @@
 
 (2) Teenistusaeg prokurörina pärast 2004. aasta 1. juulit arvatakse politseiteenistuse staaži hulka ja see annab õiguse käesolevas seaduses sätestatud väljateenitud aastate pensionile, kui prokuröriteenistuse ajale eelnenud politseiteenistuse staaž on vähemalt viis aastat.
 
+(2¹) Rahapesu ja terrorismi rahastamise tõkestamise seaduse § 98¹ lõike 9 alusel Rahapesu Andmebüroosse üleviidud politseiametnikul arvatakse politseiteenistuse staaži hulka teenistusaeg Rahapesu Andmebüroos alates 2021. aasta 1. jaanuarist. Politseiteenistuse staaži hulka arvatakse samuti teenistusaeg ajal, kui Rahapesu Andmebüroo ametnik on avaliku teenistuse seaduse § 33 alusel üle viidud teise ametiasutusse ametikohale, mis eeldab politseiametniku erialast ettevalmistust.
+
 (3) Piirivalveteenistuse seaduse alusel piirivalveteenistuses olnud isikul, kes nimetati 2010. aasta 1. jaanuaril politsei ja piirivalve seaduse jõustumisel politseiametniku ametikohale, arvestatakse politseiteenistuse staaži hulka piirivalveteenistuse seaduse § 42 alusel arvestatud piirivalveteenistuse staaž 2009. aasta 31. detsembri seisuga.
 
 (4) Politseiteenistuse seaduse alusel politseiteenistuses olnud isikul, kes nimetati 2010. aasta 1. jaanuaril politsei ja piirivalve seaduse jõustumisel politseiametniku ametikohale, arvestatakse politseiteenistuse staaži hulka politseiteenistuse seaduse § 21² lõigete 1–4 alusel arvestatud politseiteenistuse staaž 2009. aasta 31. detsembri seisuga.

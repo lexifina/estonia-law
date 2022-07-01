@@ -28,6 +28,6 @@
 
 (8¹) Politseiametnikule, kes täidab käesoleva seaduse § 3 lõike 1 punktis 8 nimetatud ülesandeid ning kellele ei anta politseiametniku vormiriietust, võib maksta hüvitist.
 
-(8²) Politseiametniku vormiriietuse hüvitise maksmise korra ja hüvitise piirmäärad kehtestab valdkonna eest vastutav minister või tema volitusel Politsei- ja Piirivalveameti peadirektor.
+(8²) Politseiametniku vormiriietuse hüvitise maksmise korra ja hüvitise piirmäärad kehtestab Politsei- ja Piirivalveameti peadirektor.
 
 (9) Ametitõendi kirjelduse ja vormi kehtestab valdkonna eest vastutav minister määrusega.
