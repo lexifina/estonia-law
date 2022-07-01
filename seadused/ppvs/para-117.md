@@ -28,9 +28,9 @@
 
 - 3) ta on pensionile jäämise ajal politseiametniku ametikohal või teenistuses selles valitsusasutuses või rahvusvahelises organisatsioonis, kuhu ametikohale nimetamisega seoses ta politseiteenistusest vabastati või tema politseiteenistussuhe peatati.
 
-(5) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud politseiametniku väljateenitud aastate pensioni suuruseks on 30 protsenti tema pensioni arvutamise ametipalgast.
+(5) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud politseiametniku väljateenitud aastate pensioni suuruseks on 30 protsenti tema pensioni arvutamise ametipalgast või põhipalgast.
 
-(6) Iga aasta eest, mille võrra politseiametniku politseiteenistuse staaž ületab käesoleva paragrahvi lõigetes 1–4 sätestatud politseiteenistuse staaži, suurendatakse politseiametniku pensioni 2,5 protsenti tema pensioni arvutamise ametipalgast. Väljateenitud aastate pensioni ülemmäär on 75 protsenti tema pensioni arvutamise ametipalgast.
+(6) Iga aasta eest, mille võrra politseiametniku politseiteenistuse staaž ületab käesoleva paragrahvi lõigetes 1–4 sätestatud politseiteenistuse staaži, suurendatakse politseiametniku pensioni 2,5 protsenti tema pensioni arvutamise ametipalgast või põhipalgast. Väljateenitud aastate pensioni ülemmäär on 75 protsenti tema pensioni arvutamise ametipalgast või põhipalgast.
 
 (7) Politseiametniku pension, mis on määratud politseiteenistuse seaduse alusel, ei kuulu ümberarvutamisele politsei ja piirivalve seaduse alusel. Politseiteenistuse seaduse alusel määratud politseiametnike pensionid kuuluvad alates 2010. aastast indekseerimisele iga kalendriaasta 1. aprilliks riikliku pensionikindlustuse seaduse § 26 alusel Vabariigi Valitsuse poolt kinnitatud pensioniindeksiga.
 

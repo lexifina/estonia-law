@@ -14,9 +14,9 @@
 
 - 4) sugu;
 
-- 5) elukoha aadress, telefoninumber ja e-posti aadress;
+- 5) aadress, telefoninumber ja e-posti aadress;
 
-- 6) reisidokumendi liik ja number, dokumendi väljastanud riigi nimi, dokumendi kehtivuse lõppkuupäev;
+- 6) reisidokumendi liik ja number, dokumendi väljastanud riigi nimi, dokumendi kehtivuse lõppkuupäev ning kehtiva viisa andmed;
 
 - 7) broneeringu number, kuupäev või pileti väljastamise kuupäev;
 

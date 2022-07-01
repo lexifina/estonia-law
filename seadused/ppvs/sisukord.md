@@ -34,7 +34,7 @@
 
 - 3. jagu Schengeni infosüsteemi riiklik register
 
-- 4. jagu Riigipiiri valvamise korraldamise andmekogu
+- 4. jagu Politsei taktikalise juhtimise andmekogu
 
 - 5. jagu Broneeringuinfo andmekogu
 

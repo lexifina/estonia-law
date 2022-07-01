@@ -6,6 +6,8 @@
 
 - 1) Politsei- ja Piirivalveameti peadirektor ning Kaitsepolitseiameti peadirektor – viieks aastaks;
 
+- 1¹) Politsei- ja Piirivalveameti peadirektori asetäitja ning Kaitsepolitseiameti peadirektori asetäitja – viieks aastaks;
+
 - 2) prefekt, Kaitsepolitseiameti regionaalse osakonna juht ja sisekaitselise rakenduskõrgkooli politseiametnikke ettevalmistava struktuuriüksuse juht – viieks aastaks;
 
 - 3) sisekaitselise rakenduskõrgkooli politseiametnikust õppejõud – kuni viieks aastaks.

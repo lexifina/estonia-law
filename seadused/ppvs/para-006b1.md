@@ -12,4 +12,4 @@
 
 (3) Politsei- ja Piirivalveameti struktuuriüksuse juhi kutsesobivusnõuded, sealhulgas haridusnõuded, ning nende kontrollimise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Käesoleva paragrahvi lõikes 1 sätestatud teenistuskohtade loetelu kehtestab Politsei- ja Piirivalveameti peadirektor käskkirjaga.
+(4) Käesoleva paragrahvi lõikes 1 sätestatud teenistuskohtade loetelu kehtestab Politsei- ja Piirivalveameti peadirektor haldusaktiga.

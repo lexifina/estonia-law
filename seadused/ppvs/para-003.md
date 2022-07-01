@@ -26,11 +26,11 @@
 
 (3) Politsei- ja Piirivalveameti peadirektor või tema volitatud isik määrab vajaduse korral kaitsealused isikud, nende kaitsmise viisid ja kestuse.
 
-(4) Politsei poolt valvatavate objektide loetelu kehtestab Vabariigi Valitsus määrusega. Vabariigi Valitsuse määratud valvatavate objektide valve teostamise viisid määrab valdkonna eest vastutav minister käskkirjaga.
+(4) Politsei poolt valvatavate objektide loetelu kehtestab Vabariigi Valitsus määrusega. Vabariigi Valitsuse määratud valvatavate objektide valve teostamise viisid määrab valdkonna eest vastutav minister haldusaktiga.
 
 (4¹) Käesoleva paragrahvi lõike 1 punktis 4 sätestatud otsingu- ja päästetöö tegemisel osaleb Päästeamet päästeseaduses sätestatud alustel ja korras. Politsei- ja Piirivalveameti ning Päästeameti koostöö korraldamisel lähtutakse kiirema abi põhimõttest, mille järgi reageerib sündmusele esimesena lähim vastavat varustust omav üksus.
 
-(4²) Politsei poolt ajutiselt valvatavate objektide loetelu, objektide valve teostamise viisid ning ajalise kestuse määrab Politsei- ja Piirivalveameti peadirektor käskkirjaga.
+(4²) Politsei poolt ajutiselt valvatavate objektide loetelu, objektide valve teostamise viisid ning ajalise kestuse määrab Politsei- ja Piirivalveameti peadirektor haldusaktiga.
 
 (5) Otsingu- ja päästetöö, sealhulgas Eesti merealal ning Peipsi, Lämmi- ja Pihkva järvel ning muus piiriveekogus merereostuse avastamise ja likvideerimise korra kehtestab Vabariigi Valitsus määrusega.
 

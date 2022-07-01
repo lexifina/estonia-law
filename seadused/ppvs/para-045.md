@@ -6,7 +6,7 @@
 
 (2) Ametivande võtab vastu valdkonna eest vastutav minister või Politsei- ja Piirivalveameti peadirektor või tema volitatud ametnik või Kaitsepolitseiameti peadirektor või tema volitatud ametnik.
 
-(3) Ametivanne antakse pidulikult riigilipu juures.
+(3) [Kehtetu]
 
 (4) Ametivannet andev politseiametnik loeb ette ametivande ja kirjutab alla ametivande tekstile.
 

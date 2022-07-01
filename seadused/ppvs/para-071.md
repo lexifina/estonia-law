@@ -6,4 +6,4 @@
 
 (3) Politseiametniku tervisekontrolli korraldab ja tervisetõendi väljastab töötervishoiuarst, kaasates vajaduse korral eriarste.
 
-(4) Politseiametniku tervisenõuded ja tervisekontrolli korra ning tervisetõendi sisu ja vormi nõuded kehtestab Vabariigi Valitsus määrusega.
+(4) Politseiametniku tervisenõuded ja tervisekontrolli korra ning tervisetõendi sisu ja vormi nõuded kehtestab valdkonna eest vastutav minister määrusega.

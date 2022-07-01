@@ -14,4 +14,4 @@
 
 (6) [Kehtetu]
 
-(7) Arvestades Siseministeeriumis teenistuses või tööl oleva politseiametniku teenistusülesannete iseloomu, võib valdkonna eest vastutav minister kehtestada käskkirjaga kõrgeima teenistusastme, milleni saab sellele ametikohale või töökohale nimetatud politseiametniku teenistusastet ülendada.
+(7) Arvestades Siseministeeriumis teenistuses või tööl oleva politseiametniku teenistusülesannete iseloomu, võib valdkonna eest vastutav minister kehtestada haldusaktiga kõrgeima teenistusastme, milleni saab sellele ametikohale või töökohale nimetatud politseiametniku teenistusastet ülendada.

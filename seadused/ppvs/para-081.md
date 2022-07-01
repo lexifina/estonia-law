@@ -11,3 +11,5 @@
 (4) [Kehtetu]
 
 (5) [Kehtetu]
+
+(6) Käesoleva paragrahvi lõikes 3 sätestatud lisapuhkuse andmise tingimused ja korra kehtestab Politsei- ja Piirivalveameti peadirektor või tema volitatud isik, Kaitsepolitseiameti peadirektor või tema volitatud isik või Sisekaitseakadeemia rektor või tema volitatud isik.
