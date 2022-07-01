@@ -12,4 +12,4 @@
 
 (6) Eesti Panga kahjum kaetakse reservkapitalist. Kui sellest ei piisa, võib Riigikogu loal kasutada selleks ka põhikapitali.
 
-(7) Eesti Pank riigi keskpangana ei maksa tulumaksu ega muid majandustegevusega seotud makse riigieelarvesse ega kohalikesse eelarvetesse, välja arvatud füüsiliste isikutega seotud maksud. Vabariigi Valitsusel on õigus erandkorras vabastada Eesti Panka muude riiklike maksude maksmisest.
+(7) Eesti Pank riigi keskpangana ei maksa tulumaksu, välja arvatud erisoodustustelt tasutav tulumaks.

@@ -48,7 +48,7 @@
 
 - 3) liisingutehingud;
 
-- 4) arveldus-, sularaha siirdamise ja muud raha edastamise tehingud;
+- 4) makseteenused makseasutuste ja e-raha asutuste seaduse tähenduses, välja arvatud tehingud meenemüntidega Euroopa Parlamendi ja nõukogu määruse (EL) nr 651/2012 euromüntide emiteerimise kohta (ELT L 201, 27.07.2012, lk 135–137) tähenduses või ühenduseväliste riikide meenemüntidega (edaspidi meenemündid), mis ei ole investeeringukuld;
 
 - 5) mittesularahaliste maksevahendite, näiteks elektrooniliste maksevahendite, e-raha, reisitšekkide ja vekslite väljastamine ja haldamine;
 
