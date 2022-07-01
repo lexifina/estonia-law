@@ -11,3 +11,5 @@
 (4) [Kehtetu]
 
 (5) Päästeteenistuja puhkuse võib ilma tema nõusolekuta katkestada, kui ta kutsutakse teenistusse tagasi hädaolukorra, eriolukorra, erakorralise seisukorra või sõjaseisukorra väljakuulutamise tõttu.
+
+(6) Käesoleva paragrahvi lõikes 3 sätestatud lisapuhkuse andmise tingimused ja korra kehtestab päästeasutuse juht või tema volitatud isik või Sisekaitseakadeemia rektor või tema volitatud isik.

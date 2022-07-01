@@ -64,6 +64,8 @@
 
 - 13) kaitseväelasele sõjaväelisel väljaõppel või õppekogunemisel, rahvusvahelisel sõjalisel operatsioonil, Kaitseväe õhusõidukis või sõjalaeval antava toitlustamise maksumust;
 
+- 13¹) päästeseaduse § 47 lõike 1 ning politsei ja piirivalve seaduse § 72¹ lõike 1 alusel tagatava tasuta toitlustamise maksumust;
+
 - 14) salajasele koostööle kaasatud isikutele makstud tasu;
 
 - 15) ametniku, töötaja või juriidilise isiku juhtimis- või kontrollorgani liikme eest tasutud §-s 28 sätestatud täiendava kogumispensioni kindlustusmakseid ja vabatahtliku pensionifondi osakute soetamiseks makstud summasid, mis ei ületa 15% talle kalendriaasta jooksul makstud ja tulumaksuga maksustatud väljamaksete summast ega 6000 eurot;

@@ -8,4 +8,6 @@
 
 (4) Palgamäärade kehtestamisel võetakse arvesse päästeteenistuja kvalifikatsiooninõudeid, teenistus- või töötingimuste erisusi, piirkondlikkust ja muid töö eripära iseloomustavaid näitajaid.
 
-(5) Päästeteenistujate palgamäärad, põhipalga määramise ning päästeteenistujatele muutuvpalga ja lisatasude maksmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(5) Päästeteenistujate palgamäärad, põhipalga määramise ning päästeteenistujatele muutuvpalga ja lisatasude maksmise korra kehtestab valdkonna eest vastutav minister käskkirjaga.
+
+(6) Valdkonna eest vastutav minister või tema volitusel Päästeameti või Häirekeskuse peadirektor või Sisekaitseakadeemia rektor kehtestab Päästeameti, Häirekeskuse ja Sisekaitseakadeemia ametnike, töötajate ja päästeteenistujate palgajuhendi käskkirjaga, milles nähakse ette palga maksmise ja määramise kord, sealhulgas ööajal ja riigipühal teenistusülesannete täitmise, ületunnitöö ning valveaja eest makstava tasu arvestamise kord.

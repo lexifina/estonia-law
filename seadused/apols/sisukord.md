@@ -16,6 +16,8 @@
 
 6. peatükk Abipolitseiniku staatusest vabastamine
 
+6¹. peatükk Kriisirolliga abipolitseinik
+
 7. peatükk Vastutus
 
 8. peatükk Rakendussätted

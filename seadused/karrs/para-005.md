@@ -10,7 +10,7 @@
 
 - 3) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku politseiteenistusse võtmise otsustamisel ning isiku Politsei- ja Piirivalveameti ametniku ametikohale nimetamisel ja töötajaga töölepingu sõlmimisel, kui see teenistuskoht ei ole politseiametniku ametikoht, kuid teenistuskohal teenistusülesannete täitmiseks on vajalik juurdepääs andmekogule, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, avaliku teabe seaduse § 35 lõike 1 punktides 5¹ ja 5² sätestatud teabele või Politsei- ja Piirivalveameti ametnike ja töötajate eriliiki isikuandmetele;
 
-- 3¹) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku päästeteenistusse päästeametniku ametikohale, mille ametiülesannete hulka kuulub töö andmekoguga, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, või demineerimistöö tegemine või kus isikul on juurdepääs päästeteenistujate eriliiki isikuandmetele, võtmise otsustamisel;
+- 3¹) [Kehtetu]
 
 - 3²) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku Rahapesu Andmebüroo ametikohale nimetamisel või temaga töölepingu sõlmimisel;
 

@@ -1,6 +1,6 @@
 # § 42. Abipolitseiniku staatusest vabastamine
 
-Abipolitseinik vabastatakse abipolitseiniku staatusest Politsei- ja Piirivalveameti peadirektori või tema volitatud ametniku otsusega:
+(1) Abipolitseinik vabastatakse abipolitseiniku staatusest Politsei- ja Piirivalveameti peadirektori või tema volitatud ametniku otsusega:
 
 - 1) abipolitseiniku algatusel;
 
@@ -9,3 +9,5 @@ Abipolitseinik vabastatakse abipolitseiniku staatusest Politsei- ja Piirivalveam
 - 3) seoses abipolitseinikule sobimatu käitumisega, sealhulgas kui abipolitseinik rikub avalikus kohas käitumise nõudeid või käitub muul viisil õigusvastaselt;
 
 - 4) abipolitseiniku surma korral.
+
+(2) Abipolitseinik vabastatakse abipolitseiniku staatusest, kui menetluse käigus tuvastatakse abipolitseiniku staatusest vabastamise asjaolu. Nimetatud menetlusele kohaldatakse haldusmenetluse seaduses sätestatut.

@@ -30,6 +30,8 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 14) kaitseväelasele sõjaväelisel väljaõppel või õppekogunemisel, rahvusvahelisel sõjalisel operatsioonil, Kaitseväe õhusõidukis või sõjalaeval antava tasuta kollektiivtoitlustamise ratsiooni maksumust;
 
+- 14¹) päästeseaduse § 47 lõike 1 ning politsei ja piirivalve seaduse § 72¹ lõike 1 alusel tagatava tasuta toitlustamise maksumust;
+
 - 15) väljamakseid, mida välislepingu alusel Eestis ei maksustata;
 
 - 16) politsei ja piirivalve seaduse § 37¹ lõike 8¹ alusel makstavat politseiametniku vormiriietuse hüvitist;
