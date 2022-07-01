@@ -6,7 +6,7 @@
 
 - 1) kolm kohtutäiturite ametikogu määratud kohtutäiturit;
 
-- 2) kolm pankrotihaldurite kutsekogu määratud pankrotihaldurit;
+- 2) kolm pankrotihaldurite kutsekogu määratud kutsekogu liiget;
 
 - 3) [Kehtetu]
 
@@ -18,7 +18,7 @@
 
 (4) Eksamikomisjoni koosoleku kokkukutsumise ja pidamise kord nähakse ette koja põhikirjas.
 
-(5) Eksamikomisjoni kohtutäiturist liiget asendab kohtutäiturist asendusliige. Eksamikomisjoni pankrotihaldurist liiget asendab pankrotihaldurist asendusliige. Valdkonna eest vastutava ministri määratud isikut asendab valdkonna eest vastutava ministri määratud asendusliige. Audiitorkogu määratud audiitorit asendab audiitorkogu määratud audiitor.
+(5) Eksamikomisjoni kohtutäiturist liiget asendab kohtutäiturist asendusliige. Eksamikomisjoni kutsekogu liikmest liiget asendab kutsekogu liikmest asendusliige. Valdkonna eest vastutava ministri määratud isikut asendab valdkonna eest vastutava ministri määratud asendusliige. Audiitorkogu määratud audiitorit asendab audiitorkogu määratud audiitor.
 
 (6) Eksamikomisjoni liige peab enda mitteosalemisest komisjoni töös teavitama koda võimaluse korral vähemalt kolm tööpäeva enne komisjoni koosoleku toimumist. Koda informeerib asendusliiget asendamise vajadusest.
 

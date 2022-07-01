@@ -10,7 +10,7 @@
 
 - 2) analüüsib saneerimismenetluse vältel ettevõtja maksevõimet ning maksejõuetuse ilmnemisel teatab sellest kohe kohtule ja ettevõtjale;
 
-- 3) abistab ettevõtjat saneerimiskava koostamisel ja läbirääkimistel võlausaldaja ja krediidiandjaga;
+- 3) koostab koostöös ettevõtjaga saneerimiskava ning osaleb läbirääkimistel võlausaldaja, osaniku, aktsionäri ja krediidiandjaga;
 
 - 4) annab kohtule, võlausaldajale ja krediidiandjale mõistliku aja jooksul pärast taotluse saamist teavet ettevõtte majandusliku olukorra ja saneerimiskava koostamise kohta;
 

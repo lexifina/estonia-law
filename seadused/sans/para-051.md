@@ -16,6 +16,8 @@
 
 - 7) kui kuulutatakse välja ettevõtja pankrot.
 
-(2) Saneerimiskava tühistamisel langevad saneerimismenetluse algatamise tagajärjed ära tagasiulatuvalt. Võlausaldajal, kelle nõue saneerimiskavaga ümber kujundati, taastub nõudeõigus ettevõtja vastu esialgses suuruses. Seejuures tuleb arvestada, mida võlausaldaja saneerimiskava täitmise käigus on juba saanud.
+(2) Saneerimiskava tühistamisel langevad saneerimismenetluse algatamise tagajärjed ära tagasiulatuvalt, välja arvatud käesoleva seaduse § 11 lõikes 9 nimetatud tagajärjed. Võlausaldajal, kelle nõue saneerimiskavaga ümber kujundati, taastub nõudeõigus ettevõtja vastu esialgses suuruses. Seejuures tuleb arvestada, mida võlausaldaja saneerimiskava täitmise käigus on juba saanud.
 
-(3) Saneerimiskava tühistamisel teatab saneerimisnõustaja saneerimismenetluse lõpetamisest käesoleva seaduse § 11 lõike 1 punkti 1 alusel peatatud täitemenetlust läbiviivale kohtutäiturile ja sama paragrahvi lõike 1 punkti 3 alusel peatatud kohtumenetlust läbiviivale kohtunikule.
+(3) Saneerimiskava tühistamisel teatab saneerimisnõustaja saneerimismenetluse lõpetamisest käesoleva seaduse § 11 lõike 1 punkti 1 alusel peatatud täitemenetlust läbiviivale kohtutäiturile, sundtäitmist läbiviivale maksuhaldurile ja sama paragrahvi lõike 1 punkti 3 alusel peatatud kohtumenetlust läbiviivale kohtunikule.
+
+(4) Käesoleva paragrahvi lõikes 1 sätestatud alusel tehtud kohtumääruse peale võib ettevõtja või avalduse esitanud võlausaldaja või saneerimisnõustaja esitada määruskaebuse. Ringkonnakohtu määruse peale määruskaebuse kohta võib esitada määruskaebuse.

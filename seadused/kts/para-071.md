@@ -2,7 +2,7 @@
 
 (1) Koja vara moodustub:
 
-- 1) kohtutäiturite ja pankrotihaldurite kohustuslikest liikmemaksudest;
+- 1) kohtutäiturite, pankrotihaldurite ja saneerimisnõustajate kohustuslikest liikmemaksudest ning usaldusisikute nimekirjas olemise tasudest;
 
 - 2) aukohtu otsuse alusel laekuvatest trahvidest;
 

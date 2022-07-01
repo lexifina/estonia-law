@@ -1,8 +1,8 @@
 # § 49. Pankrotiavaldus saneerimiskava kehtivuse ajal
 
-(1) Saneerimiskava kehtivuse ajal ei saa esitada pankrotiavaldust nõude alusel, mille kohta saneerimiskava kehtib või mis oli olemas enne saneerimiskava kinnitamist.
+(1) Saneerimiskava kehtivuse ajal ei saa esitada pankrotiavaldust nõude alusel, mille kohta saneerimiskava kehtib.
 
-(2) Saneerimiskava kehtivuse ajal vaadatakse pankrotimenetluse algatamise avaldus läbi saneerimismenetluse raames.
+(2) Saneerimiskava kehtivuse ajal vaadatakse pankrotiavaldus läbi saneerimismenetluse raames.
 
 (3) Kohus kaasab pankrotiavalduse läbivaatamisse saneerimiskava täitmise üle järelevalvet teostava saneerimisnõustaja.
 
@@ -12,4 +12,4 @@
 
 (6) Kui kohus tuvastab, et saneerimiskavas ettenähtut arvestades on siiski alust ettevõtja pankrot välja kuulutada, tühistab ta saneerimiskava ja lõpetab saneerimismenetluse.
 
-(7) Määruse peale, millega kohus pankrotiavalduse lahendab, võivad ettevõtja ja pankrotiavalduse esitanud võlausaldaja esitada määruskaebuse.
+(7) Määruse peale, millega kohus pankrotiavalduse lahendab, võivad ettevõtja ja pankrotiavalduse esitanud võlausaldaja esitada määruskaebuse. Ringkonnakohus lahendab määruskaebuse põhjendatud määrusega.

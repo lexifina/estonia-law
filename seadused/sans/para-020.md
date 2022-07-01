@@ -1,15 +1,21 @@
-# § 20. Saneerimiskava koostamine ja võlausaldajatele tutvumiseks esitamine
+# § 20. Saneerimiskava koostamine ja puudutatud isikutele tutvumiseks esitamine
 
-(1) Pärast saneerimismenetluse algatamist koostab saneerimisnõustaja ettevõtja nimel saneerimiskava.
+(1) Pärast saneerimismenetluse algatamist koostab saneerimisnõustaja koostöös ettevõtjaga saneerimiskava.
 
-(2) Kui saneerimiskava koostatakse pärast saneerimismenetluse algatamist, tuleb käesoleva seaduse § 10 lõike 2 punktis 2 nimetatud tähtaja jooksul:
+(1¹) Saneerimiskava koostamisel on ettevõtjal saneerimisnõustaja suhtes koostöö- ja kaasaaitamiskohustus.
 
-- 1) selgitada välja ettevõtte saneerimise võimalused ja finantseerimise allikas;
+(2) Käesoleva seaduse § 10 lõike 2 punktis 2 nimetatud tähtaja jooksul tuleb:
 
-- 2) vajaduse korral pidada võlausaldajaga läbirääkimisi nõuete ümberkujundamiseks;
+- 1) selgitada välja ettevõtja saneerimise võimalused ja finantseerimise allikas;
 
-- 3) teha muid ettevõtte saneerimiseks vajalikke toiminguid.
+- 2) vajaduse korral pidada võlausaldajaga ja osaniku või aktsionäriga läbirääkimisi nõuete ümberkujundamiseks;
 
-(3) Vähemalt kaks nädalat enne käesoleva seaduse § 12 lõike 2 punktis 6 nimetatud tähtaja lõppu toimetatakse saneerimiskava projekt võlausaldajale kätte sellega tutvumiseks ja seisukoha võtmiseks.
+- 3) teha muid ettevõtja saneerimise ettevalmistamiseks vajalikke toiminguid.
 
-(4) Saneerimiskava projekt toimetatakse võlausaldajale kätte, arvestades käesoleva seaduse §-s 12 saneerimisteate kättetoimetamise kohta sätestatut.
+(3) Vähemalt kaks nädalat enne käesoleva seaduse § 12 lõike 2 punktis 6 nimetatud tähtaja lõppu avaldab saneerimisnõustaja teate saneerimiskava projekti kohta väljaandes Ametlikud Teadaanded ning edastab saneerimiskava projekti ja selle kohta avaldatud teate puudutatud isikutele.
+
+(3¹) Puudutatud isikuks on võlausaldaja, kelle nõue saneerimiskavaga ümber kujundatakse, ning osanik või aktsionär, kelle huve saneerimiskava otseselt puudutab.
+
+(4) [Kehtetu]
+
+(5) Saneerimiskava projekti kohta teate avaldamisel väljaandes Ametlikud Teadaanded tuleb teates märkida saneerimiskava projektiga tutvumise võimalused, saneerimiskava vastuvõtmise koosoleku või selle üle hääletamise aeg ja koht või üleskutse esitada saneerimiskava vastuvõtmise kuupäevaks kirjalikult seisukoht saneerimiskava vastuvõtmise kohta. Teates selgitatakse puudutatud isikutele koosolekult puudumise või seisukoha esitamata jätmise tagajärgi.

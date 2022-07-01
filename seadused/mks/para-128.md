@@ -38,4 +38,4 @@
 
 (7) Riikliku maksu haldur võib sundkorras sisse nõuda valla- või linnaasutuste riikliku maksu võlga. Riigiasutuse maksuvõla korral pöördutakse asja lahendamiseks riigiasutuse üle teenistuslikku järelevalvet teostava haldusorgani poole.
 
-(8) Maksuhalduril on õigus loobuda sundtäitmisest, kui sundtäitmisega seotud kulud ületavad sissenõutava summa või summa sissenõudmine on maksukohustuslase maksejõuetuse tõttu lootusetu ning pankrotiavalduse esitamine ei ole otstarbekas.
+(8) Maksuhalduril on õigus loobuda sundtäitmisest, kui sundtäitmisega seotud kulud ületavad sissenõutava summa või summa sissenõudmine on maksukohustuslase maksejõuetuse tõttu lootusetu ning pankrotiavalduse või maksejõuetusavalduse esitamine ei ole otstarbekas.

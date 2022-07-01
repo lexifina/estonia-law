@@ -62,6 +62,8 @@
 
 - 6) ajutisele haldurile, pankrotihaldurile ja Konkurentsiameti maksejõuetuse teenistusele pankrotiseaduses sätestatud ülesannete täitmiseks;
 
+- 6¹) füüsilise isiku maksejõuetuse seaduses nimetatud usaldusisikule füüsilise isiku maksejõuetuse seaduses või pankrotiseaduses sätestatud ülesannete täitmiseks;
+
 - 7) Riigikontrollile Riigikontrolli seaduses sätestatud ülesannete täitmiseks;
 
 - 8) Tagatisfondi määratud isikule Tagatisfondi seaduse alusel;

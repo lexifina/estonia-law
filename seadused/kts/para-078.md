@@ -2,31 +2,33 @@
 
 Koja ülesanded on muu hulgas:
 
-- 1) kohtutäiturite ameti- ja pankrotihaldurite kutsetegevuse edendamine;
+- 1) kohtutäiturite ameti- ning pankrotihaldurite ja saneerimisnõustajate kutsetegevuse edendamine;
 
 - 2) hea ameti- ja hea kutsetava väljatöötamine ja avaldamine ning nende järgimise üle haldusjärelevalve teostamine;
 
 - 3) kohtutäituri ametikoha täitmise konkursi korraldamine;
 
-- 4) kohtutäiturite, kohtutäituri abide ja pankrotihaldurite nimekirja pidamine;
+- 4) kohtutäiturite, kohtutäituri abide, pankrotihaldurite, saneerimisnõustajate ja usaldusisikute nimekirja pidamine;
 
-- 5) kohtutäiturite ja pankrotihaldurite täiendusõppe korraldamine;
+- 5) kohtutäiturite, pankrotihaldurite, saneerimisnõustajate ja usaldusisikute täiendusõppe korraldamine;
 
-- 6) haldusjärelevalve kohtutäiturite ameti- ja pankrotihaldurite kutsetegevuse ning väärika käitumise üle;
+- 6) haldusjärelevalve kohtutäiturite ameti- ning pankrotihaldurite, saneerimisnõustajate ja usaldusisikute kutsetegevuse ning väärika käitumise üle;
 
-- 7) soovituste koostamine kohtutäiturite ameti- ja pankrotihaldurite kutsepraktika ühtlustamiseks;
+- 7) soovituste koostamine kohtutäiturite ameti- ning pankrotihaldurite ja saneerimisnõustajate kutsepraktika ühtlustamiseks;
 
-- 8) kohtutäiturite ja pankrotihaldurite väljaõppe läbiviimine;
+- 8) kohtutäiturite ning pankrotihaldurite ja saneerimisnõustajate väljaõppe läbiviimine;
 
-- 9) kohtutäituri, kohtutäituri abi ja pankrotihalduri eksami läbiviimine;
+- 8¹) usaldusisikute esmase koolituse korraldamine;
 
-- 10) kohtutäiturite ja pankrotihaldurite täiendusõppe kohustuse täitmise kontrollimine;
+- 9) kohtutäituri, kohtutäituri abi, pankrotihalduri, saneerimisnõustaja ja usaldusisiku eksami läbiviimine;
 
-- 11) kohtutäiturite asendamisega seotud küsimuste korraldamine ning kohtutäiturite ja pankrotihaldurite kohta avalikkusele vajaliku info kättesaadavuse tagamine koja veebilehel;
+- 10) kohtutäiturite, pankrotihaldurite, saneerimisnõustajate ja usaldusisikute täiendusõppe kohustuse täitmise kontrollimine;
+
+- 11) kohtutäiturite asendamisega seotud küsimuste korraldamine ning kohtutäiturite, pankrotihaldurite, saneerimisnõustajate ja usaldusisikute kohta avalikkusele vajaliku info kättesaadavuse tagamine koja veebilehel;
 
 - 12) Justiitsministeeriumi abistamine kohtutäiturite ja pankrotihaldurite üle haldusjärelevalve teostamisel;
 
-- 13) kohtutäiturite ja pankrotihaldurite tööks vajalike infosüsteemide arendamine ja haldamine;
+- 13) kohtutäiturite, pankrotihaldurite, saneerimisnõustajate ja usaldusisikute tööks vajalike infosüsteemide arendamine ja haldamine;
 
 - 14) välissuhtlusega seotud küsimuste korraldamine ning koja liikmete esindamine kodu- ja välismaiste institutsioonide juures;
 

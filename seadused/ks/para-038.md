@@ -22,7 +22,7 @@
 
 - 7) valib koolitusnõukogu kohtunikest liikmed ja asendusliikmed;
 
-- 8) valib Eesti Advokatuuri aukohtu ja kutsesobivuskomisjoni, prokuröride konkursi- ja distsiplinaarkomisjoni ning Notarite Koja aukohtu kohtunikest liikmed ja asendusliikmed;
+- 8) valib Eesti Advokatuuri aukohtu ja kutsesobivuskomisjoni, prokuröride konkursi- ja distsiplinaarkomisjoni, Notarite Koja aukohtu ning Kohtutäiturite ja Pankrotihaldurite Koja metoodikakomisjoni kohtunikest liikmed ja asendusliikmed;
 
 - 9) kinnitab kohtunike eetikakoodeksi.
 

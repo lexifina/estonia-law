@@ -1,5 +1,5 @@
-# § 43. Saneerimismenetluse lõpetamine nõude ebaselguse tõttu
+# § 43. Saneerimismenetluse lõpetamine nõuete kohta ebaõigete andmete esitamise tõttu
 
-(1) Kohus lõpetab saneerimismenetluse, kui selgub, et ettevõtja vastu olevat nõuet, mida saneerimiskavaga soovitakse ümber kujundada, tegelikult ei ole, selle suurus on ebaselge või saneerimisnõustajal ei ole võimalik hinnata nõude õiguspärasust ega tõendatust.
+(1) Kohus lõpetab saneerimismenetluse, kui selgub, et ettevõtja on nõuete kohta esitanud ebaõigeid andmeid.
 
-(2) Kohtu määruse peale, millega saneerimismenetlus lõpetatakse, võib ettevõtja esitada määruskaebuse.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud alusel tehtud kohtumääruse peale võib ettevõtja esitada määruskaebuse. Ringkonnakohtu määruse peale määruskaebuse kohta võib esitada määruskaebuse.
