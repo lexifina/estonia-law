@@ -10,10 +10,12 @@
 
 - 4) võlgniku asumine ülalpidamiskohustust täitma;
 
-- 5) ülevaade võlgniku poolt lapsele makstud elatisest ja muud andmed, mis on kohtumenetlusaegse elatisabi maksmise ja elatise tagasinõude seisukohalt olulised;
+- 5) ülevaade võlgniku poolt lapsele makstud elatisest ja muud andmed, mis on elatisabi maksmise ja elatise tagasinõude seisukohalt olulised;
 
-- 6) elatise kohtuotsuse muutmine;
+- 6) elatise maksmise alusdokumendi muutmine;
 
 - 7) välisriigis toimuva lapse elatise sissenõudmise täitemenetluse lõpetamine.
 
-(2) Täitemenetlusaegse elatisabi saaja on käesoleva paragrahvi lõike 1 punktides 4–7 sätestatud asjaoludest kohustatud viivitamata teavitama kohtutäiturit.
+(2) Täitemenetlusaegse elatisabi saaja on käesoleva paragrahvi lõike 1 punktides 3–7 sätestatud asjaoludest kohustatud viivitamata teavitama kohtutäiturit.
+
+(3) Pankrotimenetlusaegse elatisabi saaja on kohustatud Sotsiaalkindlustusametile viivitamata teatama käesoleva paragrahvi lõike 1 punktides 3–6 nimetatud asjaoludest, mis mõjutavad elatisabi maksmist.

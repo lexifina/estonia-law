@@ -8,10 +8,10 @@
 
 - 3) kohtumenetlusaegse elatisabi maksmise ajal asub võlgnik täitma ülalpidamiskohustust ning ta ei teadnud ega pidanudki kohustust täites teadma nõude üleminekust riigile;
 
-- 4) täitemenetlusaegse elatisabi maksmise ajal asub võlgnik täitma ülalpidamiskohustust.
+- 4) täitemenetlusaegse või pankrotimenetlusaegse elatisabi maksmise ajal asub võlgnik täitma ülalpidamiskohustust.
 
-(2) Alusetult makstud täitemenetlusaegset elatisabi ei ole lubatud tasaarvestada õigustatud isiku täitemenetlusaegse elatisabi nõudega.
+(2) Alusetult makstud täitemenetlusaegset või pankrotimenetlusaegset elatisabi ei ole lubatud tasaarvestada õigustatud isiku täitemenetlusaegse ja pankrotimenetlusaegse elatisabi nõudega.
 
-(3) Kui kohtutäitur saab teada käesoleva paragrahvi lõike 1 punktis 4 nimetatud asjaolust, teavitab ta sellest viivitamata Sotsiaalkindlustusametit.
+(3) Kui kohtutäitur või pankrotihaldur saab teada käesoleva paragrahvi lõike 1 punktis 4 nimetatud asjaolust, teavitab ta sellest viivitamata Sotsiaalkindlustusametit.
 
-(4) Kui käesoleva paragrahvi lõikes 1 nimetatud tasaarvestuse tulemusel ei ole nõue rahuldatud, on Sotsiaalkindlustusametil õigus edastada nõue sissenõudmiseks Maksu- ja Tolliametile.
+(4) [Kehtetu]
