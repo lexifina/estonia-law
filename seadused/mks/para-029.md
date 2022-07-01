@@ -70,6 +70,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 26⁴) Politsei- ja Piirivalveametile isikut tõendavate dokumentide seaduses sätestatud ülesannete täitmiseks, sealhulgas e-residendi digitaalse isikutunnistuse väljaandmiseks, välja andmisest keeldumiseks, kehtivuse peatamiseks või kehtetuks tunnistamiseks, samuti ohu ennetamiseks, väljaselgitamiseks ja tõrjumiseks ning korrarikkumise kõrvaldamiseks;
 
+- 26⁵) Politsei- ja Piirivalveametile abipolitseiniku seaduse § 42¹ lõikes 1 ja § 42³ lõikes 3 nimetatud isiku riigikaitselise töökohustusega ameti- või töökohal töötamise kontrollimiseks;
+
 - 27) kohtule ja Rahandusministeeriumile või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsemisala asutusele riigi õigusabi seaduses sätestatud ülesannete täitmiseks;
 
 - 28) loomeliidule ja Kultuuriministeeriumile loovisiku saadud tulu kontrollimiseks seoses vabakutselise loovisiku loometoetuse määramisega loovisikute ja loomeliitude seaduse kohaselt;
@@ -91,6 +93,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 - 35) notarile, kui see on vajalik pärimisseaduses sätestatud ülesannete täitmiseks;
 
 - 36) ajutisele pankrotihaldurile, pankrotihaldurile ja Konkurentsiameti maksejõuetuse teenistusele ulatuses, mis on vajalik pankrotiseaduses sätestatud ülesannete täitmiseks;
+
+- 36¹) füüsilise isiku maksejõuetuse seaduses nimetatud usaldusisikule ulatuses, mis on vajalik füüsilise isiku maksejõuetuse seaduses või pankrotiseaduses sätestatud ülesannete täitmiseks;
 
 - 37) notari ja kohtutäituri kohta valdkonna eest vastutavale ministrile notarite ja kohtutäiturite ametitegevuse korraldamiseks ja järelevalve teostamiseks;
 
