@@ -6,6 +6,8 @@
 
 - 1¹) Põhja-Atlandi Lepingu Organisatsiooni liikmesriikide, välja arvatud Eesti relvajõududele nende enda ja nendega kaasas oleva tsiviilkoosseisu kasutuseks ning nende sööklate varustamiseks soetatud aktsiisikaup. Käesolevas punktis sätestatud aktsiisivabastust kohaldatakse ka teiste riikide relvajõududele, tsiviilkoosseisule ja nende liikmetele ning rahvusvahelisele sõjalisele peakorterile ja selle liikmetele ning sõjalisele õppeasutusele, kui see on ette nähtud Riigikogu poolt ratifitseeritud välislepingus;
 
+- 1²) liikmesriikide, välja arvatud Eesti, relvajõududele nende enda ja nendega kaasas oleva tsiviilkoosseisu kasutuseks ning nende sööklate varustamiseks soetatud aktsiisikaup, kui nimetatud relvajõud osalevad kaitsetegevuses, millega rakendatakse ühise julgeoleku- ja kaitsepoliitika raames liidu meetmeid;
+
 - 2) aktsiisikaup, mille aktsiisilaopidaja on kasutanud kvaliteedi kontrollimiseks või saatnud akrediteeritud ja sõltumatusse laborisse kvaliteedi kontrollimiseks või mille aktsiisilaopidaja on kasutanud tootmisseadmete puhastamiseks või muul sarnasel tootmistegevuse otstarbel tema enda kehtestatud ja Maksu- ja Tolliameti aktsepteeritud kulunormide piires;
 
 - 2¹) alkohol, mis esitatakse riiklikku alkoholiregistrisse kandmise eesmärgil akrediteeritud ja sõltumatusse laborisse analüüsimiseks;
@@ -52,7 +54,7 @@
 
 - 19) kütus, mida kasutatakse ärilisel eesmärgil käitatavas tsiviilõhusõidukis ja riiklikus õhusõidukis õhus navigeerimiseks, sealhulgas kütus, mida kasutatakse nimetatud õhusõidukites hooldus- ja remonttööl;
 
-- 19¹) kütus, mida laevavarustaja töötleb või ladustab käesoleva seaduse § 27 lõike 1 punktis 1¹ nimetatud relvajõudude poolt käitatava laeva või käesoleva paragrahvi punktides 22¹ ja 22² nimetatud laeva varustamiseks;
+- 19¹) kütus, mida laevavarustaja töötleb või ladustab käesoleva seaduse § 27 lõike 1 punktides 1¹ ja 1² nimetatud relvajõudude poolt käitatava laeva või käesoleva paragrahvi punktides 22¹ ja 22² nimetatud laeva varustamiseks;
 
 - 20) kütus, mis toimetatakse liiduvälisest riigist Eestisse käesoleva seaduse §-s 68 lubatud koguses ja käesolevas seaduses sätestatud tingimustel;
 
@@ -98,7 +100,7 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud aktsiisikaupa on õigus importida diplomaatilise kauba deklaratsiooni alusel.
 
-(2¹) Nõukogu rakendusmäärusega (EL) nr 282/2011, millega sätestatakse ühist käibemaksusüsteemi käsitleva direktiivi 2006/112/EÜ rakendusmeetmed (ELT L 77, 23.03.2011, lk 1–22), kehtestatud käibemaksust ja aktsiisist vabastamise tõendit kohaldatakse käesoleva paragrahvi lõike 1 punktides 1, 1¹, 29 ja 30 sätestatud juhtudel, kui aktsiisikaup soetatakse aktsiisilaost. Käesoleva lõike esimeses lauses nimetatud tõendit ei nõuta käesoleva paragrahvi lõikes 2 nimetatud juhul, samuti käesoleva paragrahvi lõike 1 punktis 1¹ nimetatud relvajõudude vee- ja õhusõidukite tankimise korral Eestis vahetult selle aktsiisilaopidaja või laevavarustaja poolt, kelle tegevuskoht ning vee- ja õhusõidukite tankimiskoht asuvad sama lennuvälja, kopteriväljaku või sadama territooriumil. Käesoleva lõike esimeses lauses nimetatud tõendit ei nõuta käesoleva paragrahvi lõike 1 punktis 1¹ nimetatud relvajõudude õhusõidukite tankimise korral Eestis vahetult kaitseväe aktsiisilao poolt.
+(2¹) Nõukogu rakendusmäärusega (EL) nr 282/2011, millega sätestatakse ühist käibemaksusüsteemi käsitleva direktiivi 2006/112/EÜ rakendusmeetmed (ELT L 77, 23.03.2011, lk 1–22), kehtestatud käibemaksust ja aktsiisist vabastamise tõendit kohaldatakse käesoleva paragrahvi lõike 1 punktides 1–1², 29 ja 30 sätestatud juhtudel, kui aktsiisikaup soetatakse aktsiisilaost. Käesoleva lõike esimeses lauses nimetatud tõendit ei nõuta käesoleva paragrahvi lõikes 2 nimetatud juhul, samuti käesoleva paragrahvi lõike 1 punktides 1¹ ja 1² nimetatud relvajõudude vee- ja õhusõidukite tankimise korral Eestis vahetult selle aktsiisilaopidaja või laevavarustaja poolt, kelle tegevuskoht ning vee- ja õhusõidukite tankimiskoht asuvad sama lennuvälja, kopteriväljaku või sadama territooriumil. Käesoleva lõike esimeses lauses nimetatud tõendit ei nõuta käesoleva paragrahvi lõike 1 punktides 1¹ ja 1² nimetatud relvajõudude õhusõidukite tankimise korral Eestis vahetult kaitseväe aktsiisilao poolt.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 16 ja 17 nimetatud aktsiisivabastust ei kohaldata toitlustusettevõttes ega kaubandusettevõttes toidu valmistamiseks kasutatavale alkoholile. Toitlustusettevõttes ja kaubandusettevõttes toidu valmistamiseks kasutatavale lõhna- ja maitseainele kohaldatakse aktsiisivabastust tingimusel, et lõhna- ja maitseaine on kõrgel määral kontsentreeritud ja villitud kuni 0,05-liitrise mahuga müügipakendisse, millest lõhna- ja maitseainet saab kätte tilkhaaval.
 

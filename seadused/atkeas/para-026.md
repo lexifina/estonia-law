@@ -28,7 +28,7 @@
 
 - 6) peremehetu aktsiisikauba toimetamisel aktsiisilattu, kui aktsiisilaopidaja, kellele aktsiisikaup lähetatakse, võtab selle vastu lähetaja juures;
 
-- 7) käesoleva seaduse § 27 lõike 1 punktides 1, 1¹, 9–18, 19, 19¹, 22–22² ja 24–26 nimetatud aktsiisist vabastatud aktsiisikauba toimetamisel aktsiisilaost isikule või asutusele Eestis, kellel on õigus seda aktsiisikaupa kasutada või vastu võtta;
+- 7) käesoleva seaduse § 27 lõike 1 punktides 1–1², 9–18, 19, 19¹, 22–22² ja 24–26 nimetatud aktsiisist vabastatud aktsiisikauba toimetamisel aktsiisilaost isikule või asutusele Eestis, kellel on õigus seda aktsiisikaupa kasutada või vastu võtta;
 
 - 7¹) aktsiisilaost aktsiisivaba aktsiisikauba lähetamisel käesoleva seaduse § 27 lõike 1 punktides 29 ja 30 nimetatud isikutele;
 
