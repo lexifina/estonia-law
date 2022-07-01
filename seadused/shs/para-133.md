@@ -50,6 +50,8 @@
 
 - 1) üür;
 
+- 1¹) eluaseme soetamiseks võetud laenu tagasimakse, mis sisaldab ka laenu intressi ja kohustusliku eluasemekindlustuse makset;
+
 - 2) korterelamu haldamise kulu, sealhulgas remondiga seotud kulu;
 
 - 3) korterelamu renoveerimiseks võetud laenu tagasimakse;
@@ -76,8 +78,20 @@
 
 (7) Eluasemekulude tasumisel varem tekkinud võlgnevust ei arvata toimetulekutoetuse arvestamisel jooksval kuul tasumisele kuuluvate eluasemekulude hulka ja see ei kuulu katmisele toimetulekutoetuse arvelt.
 
+(7¹) Eluasemekulusid võetakse toimetulekutoetuse arvestamisel arvesse selle eluaseme korral, kus toimetulekutoetuse taotleja alaliselt elab ja mis asub selle kohaliku omavalitsuse üksuse haldusterritooriumil, kust toetust taotletakse, välja arvatud käesoleva seaduse § 131 lõikes 8 nimetatud isiku puhul.
+
 (8) Üüri ei võeta toimetulekutoetuse arvestamisel arvesse, kui üürijaks ja üürnikuks on omavahel abielus olevad isikud või esimese ja teise astme alanejad ja ülenejad sugulased.
 
 (9) Maamaksukulu ei võeta toimetulekutoetuse arvestamisel arvesse, kui taotleja on maamaksu tasumisest täielikult või osaliselt vabastatud maamaksuseaduse § 11 alusel.
+
+(9¹) Eluaseme soetamiseks võetud laenu tagasimakse võetakse toimetulekutoetuse arvestamisel arvesse juhul, kui:
+
+- 1) eluaseme soetamiseks on laenu võtnud toimetulekutoetuse taotleja ise või tema käesoleva seaduse § 131 lõikes 7 nimetatud perekonnaliige, kui toetust taotleb perekond;
+
+- 2) eluaseme soetamiseks võetud laenu puhul on ära kasutatud maksepuhkuse võimalus või esitab toimetulekutoetuse taotleja või tema perekonnaliige dokumendi, mis tõendab, et maksepuhkuse andmist ei ole peetud võimalikuks;
+
+- 3) isik ei ole sõlminud makseraskuste ennetamiseks vabatahtlikku kindlustust või see ei kata täies ulatuses eluaseme soetamiseks võetud laenu tagasimakset.
+
+(9²) Eluaseme soetamiseks võetud laenu tagasimakseid võetakse toimetulekutoetuse arvestamisel arvesse kuni kuus kuud kalendriaasta jooksul.
 
 (10) Kohaliku omavalitsuse üksus arvestab perekonnale toimetulekutoetuse määramisel täiendava kuluna käesoleva seaduse § 131 lõikes 8 sätestatud isikute eluasemekulud vastavalt käesoleva paragrahvi lõigetes 5 ja 6 sätestatule. Perekonna kohta arvestatud eluruumi sotsiaalselt põhjendatud normile lisatakse iga käesoleva seaduse § 131 lõikes 8 sätestatud isiku kohta ühe perekonnaliikme kohta arvestatud eluruumi sotsiaalselt põhjendatud norm.

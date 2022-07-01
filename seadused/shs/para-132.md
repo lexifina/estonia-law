@@ -24,6 +24,16 @@
 
 (5) Eluruumi kasutamise õiguslikuks aluseks ei loeta lepingut, mis on sõlmitud käesoleva seaduse § 131 lõikes 7 või 8 nimetatud isikute endi vahel.
 
+(5¹) Kui taotleja soovib, et toimetulekutoetuse määramisel võetakse arvesse eluasemekuluna ka eluaseme soetamiseks võetud laenu tagasimakse, lisab ta esmapöördumisel või laenulepingu muutmisel taotlusele dokumendid, mis tõendavad:
+
+- 1) eluaseme soetamiseks laenu võtmist ja kohustusliku eluasemekindlustuse lepingu sõlmimist;
+
+- 2) laenu kasutamist eluaseme soetamiseks, kui see ei selgu käesoleva lõike punktis 1 nimetatud dokumendist;
+
+- 3) maksepuhkuse kasutamist või maksepuhkuse andmisest keeldumist;
+
+- 4) makseraskuste ennetamiseks sõlmitud vabatahtliku kindlustuse olemasolu ning kas see katab täies ulatuses eluaseme soetamiseks võetud laenu tagasimakset.
+
 (6) Toimetulekutoetuse esmakordse taotlemise või käesolevas lõikes nimetatud esemete koosseisu muutumise korral esitab taotleja lisaks käesoleva paragrahvi lõigetes 1, 3 ja 4 nimetatud dokumentidele kirjaliku loetelu taotleja enda ja tema perekonna omandis olevatest vallasasjadest eluruumidest ja väärtpaberitest väärtpaberituru seaduse tähenduses.
 
 (6¹) Kohaliku omavalitsuse üksus kontrollib riigi infosüsteemi kuuluvatest andmekogudest, kas isikule ja tema pereliikmetele kuulub sõidukeid liiklusseaduse tähenduses ja kinnisasju, et teha selgeks isiku ja tema perekonna varaline seis ning võimalus tagada toimetulekuks piisavad elatusvahendid.
