@@ -2,6 +2,8 @@
 
 (1) Käesolevast seadusest tulenevatest sisse- ja väljaveopiirangutest on vabastatud kiirabi, riigi päästeasutuste ja Eesti kaitseväe meditsiinisõidukite ning rahvusvahelises transpordis osalevate laevade ja õhusõidukite ravimitagavaradesse kuuluvad ravimid.
 
+(1¹) Käesolevast seadusest tulenevatest sisse- ja väljaveopiirangutest on vabastatud veterinaararsti kutsetegevuse loa omaja, kes osutab veterinaarteenuseid teises Euroopa Majanduspiirkonna liikmesriigis ning liigub teenuse osutamiseks Eestisse või Eestist välja teenuse osutamiseks vajaliku koguse veterinaarravimitega, välja arvatud ravimid, mis sisaldavad narkootilisi ja psühhotroopseid aineid.
+
 (2) Kui eriluba nõudvaid kaupu nende kasutamiseks päästetöödel veavad sisse ja välja päästemeeskonnad, ei ole nõutav eriloa olemasolu.
 
 (3) Eriluba nõudvate kaupade väljaveol Eesti päästemeeskonna poolt, sealhulgas kui see toimub õppuste raames, peab Päästeamet viivitamatult pärast kaasavõetavate eriluba nõudvate kaupade komplekteerimist esitama Ravimiametile nimetatud kaupade nimekirja. 30 päeva jooksul, alates päästemeeskonna naasmisest Eestisse, peab Päästeamet esitama Ravimiametile taassisseveetud eriluba nõudvate kaupade nimekirja.

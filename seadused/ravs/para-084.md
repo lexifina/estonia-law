@@ -14,9 +14,9 @@
 
 - 2) olema ajakohane, arusaadav, üheselt mõistetav, tagama ravimi eristatavuse teistest ravimitest ning sisaldama piisavalt teavet ravimi õigel viisil ja ohutuks tarvitamiseks;
 
-- 3) sisaldama teksti «Tähelepanu! Tegemist on ravimiga. Enne tarvitamist lugege tähelepanelikult pakendis olevat infolehte. Kaebuste püsimise korral või ravimi kõrvaltoimete tekkimisel pidage nõu arsti või apteekriga.»;
+- 3) sisaldama teksti «Tähelepanu! Tegemist on ravimiga. Enne tarvitamist lugege tähelepanelikult pakendis olevat infolehte. Kaebuste püsimise korral või ravimi kõrvaltoimete tekkimisel pidage nõu arsti või apteekriga.».
 
-- 4) veterinaarravimi puhul lisaks käesoleva lõike punktis 3 nimetatule sisaldama teksti «Ainult veterinaarseks kasutamiseks.»
+- 4) [Kehtetu]
 
 (4) Käesoleva paragrahvi lõike 3 punktides 3 ja 4 nimetatud hoiatus tuleb trükitud reklaamis esitada kirjasuuruses, mis tagab hoiatuse selgelt loetavuse ja nähtavuse.
 
@@ -71,3 +71,5 @@
 (9) [Kehtetu]
 
 (10) Retseptiravimite reklaami keeldu ei rakendata vaktsineerimise edendamisele suunatud kampaaniatele, mis on eelnevalt Ravimiameti ja Terviseametiga kooskõlastatud.
+
+(11) Immunoloogilisi veterinaarravimeid on lubatud reklaamida kutselistele loomapidajatele, kui ravimireklaam sisaldab sõnaselget üleskutset konsulteerida immunoloogilise veterinaarravimi asjus veterinaararstiga.

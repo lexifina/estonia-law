@@ -10,11 +10,11 @@
 
 - 4) täiendama ennast erialaselt vähemalt üks kord viie kalendriaasta jooksul;
 
-- 5) pidama arvestust haigusjuhtumite, sealhulgas loomataudide, tehtud ravi- ja muude menetluste, veterinaarretsepti alusel välja kirjutatud ravimite ja ravimsööda veterinaarretsepti alusel välja kirjutatud ravimsöödas sisalduvate ravimite (edaspidi koos välja kirjutatud ravim) ning veterinaarteenuse osutamise käigus kasutatud ravimite kohta õigusaktides kehtestatud korras ning säilitama nimetatud andmeid kolm aastat;
+- 5) pidama arvestust haigusjuhtumite, sealhulgas loomataudide, tehtud ravi- ja muude menetluste, veterinaarretsepti alusel välja kirjutatud ravimite ja ravimsööda veterinaarretsepti alusel välja kirjutatud ravimsöödas sisalduvate ravimite (edaspidi koos välja kirjutatud ravim) ning veterinaarteenuse osutamise käigus väljastatud ja kasutatud ravimite kohta õigusaktides kehtestatud korras ning säilitama nimetatud andmeid kolm aastat;
 
 - 6) esitama Põllumajandus- ja Toiduametile haigusjuhtumite, sealhulgas loomataudide, tehtud ravi- ja muude menetluste kohta aruandeid;
 
-- 7) esitama Põllumajandus- ja Toiduametile selleks ettenähtud kliendiportaali kaudu andmeid välja kirjutatud ravimite ja veterinaarteenuse osutamise käigus kasutatud ravimite kohta;
+- 7) esitama Põllumajandus- ja Toiduametile selleks ettenähtud kliendiportaali kaudu andmeid välja kirjutatud ravimite ning veterinaarteenuse osutamise käigus väljastatud ja kasutatud ravimite kohta;
 
 - 8) lisama lemmiklooma identifitseerimisdokumendi ja lemmikloomale tehtud veterinaarse menetluse kohta tõendi väljastamisel oma allkirjale ametinimetuse ja kutsetegevuse loa numbri;
 
@@ -24,4 +24,4 @@
 
 (2) Käesoleva paragrahvi lõike 1 punktides 5–7 nimetatud arvestuse pidamise ning aruande ja andmete esitamise täpsemad nõuded ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Käesoleva paragrahvi lõike 1 punkti 7 kohaselt esitatud andmed välja kirjutatud ravimite ja veterinaarteenuse osutamise käigus kasutatud ravimite kohta kantakse riiklikku veterinaararstide registrisse.
+(3) Käesoleva paragrahvi lõike 1 punkti 7 kohaselt esitatud andmed välja kirjutatud ravimite ning veterinaarteenuse osutamise käigus väljastatud ja kasutatud ravimite kohta kantakse riiklikku veterinaararstide registrisse.

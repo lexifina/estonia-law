@@ -1,6 +1,6 @@
 # § 3. Ravimite käitlemine ja vahendamine
 
-(1) Ravimite käitlemine käesoleva seaduse tähenduses on ravimite tootmine, hankimine, väljastamine, apteegis valmistamine, sisse- ja väljavedu, turustamine, transportimine, säilitamine ja turult kõrvaldamine koos nimetatud tegevuste kohta peetava arvestuse ja aruandlusega.
+(1) Ravimite käitlemine käesoleva seaduse tähenduses on ravimite tootmine, hankimine, väljastamine, valmistamine, sisse- ja väljavedu, turustamine, transportimine, säilitamine ja turult kõrvaldamine koos nimetatud tegevuste kohta peetava arvestuse ja aruandlusega.
 
 (2) Turustamine käesoleva seaduse tähenduses on ravimite hulgimüük, jaemüük või muul viisil tasu eest või tasuta üleandmine.
 

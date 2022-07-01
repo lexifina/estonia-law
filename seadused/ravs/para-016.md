@@ -16,7 +16,7 @@
 
 (7¹) Inimtervishoius kasutatavate ravimite tootmise tegevusloa omaja tagab, et ravimi abiained oleksid toodetud asjakohaste heade tootmistavade kohaselt. Selleks teeb tootmise tegevusloa omaja riskihindamise alusel kindlaks asjakohased head tootmistavad, juhindudes riskihindamisel Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ artikli 47 lõike 5 alusel koostatud suunistest ning võttes arvesse teiste asjakohaste kvaliteedisüsteemide nõudeid, abiainete päritolu, kavandatavat kasutusala ja varasemaid kvaliteedivigu, ning tagab asjakohaste tootmistavade järgimise. Käesolevast lõikest tulenevate meetmete rakendamine dokumenteeritakse.
 
-(7²) Ravimite ja toimeainete tootmine peab vastama Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ artikli 47 ning Euroopa Parlamendi ja nõukogu direktiivi 2001/82/EÜ veterinaarravimeid käsitlevate ühenduse eeskirjade kohta (EÜT L 311, 28.11.2001, lk 3–67) artikli 51 alusel koostatud Euroopa Majanduspiirkonna headele tootmistavadele.
+(7²) Ravimite ja toimeainete tootmine peab vastama Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ artikli 47 alusel koostatud Euroopa Majanduspiirkonna headele tootmistavadele ning komisjoni direktiivis 91/412/EMÜ, millega kehtestatakse veterinaarravimite hea tootmistava põhimõtted ja suunised (EÜT L 228, 17.08.1991, lk 70–73), sätestatud nõuetele.
 
 (8) Kooskõlas käesoleva paragrahvi lõikes 7² nimetatud tavadega kehtestab valdkonna eest vastutav minister määrusega ravimite tootmise eeskirja, sealhulgas ruumidele, sisseseadele, tehnilisele varustusele, personalile ja töökorraldusele esitatavad nõuded. Nimetatud eeskirja ei kohaldata droogide tootmisel.
 

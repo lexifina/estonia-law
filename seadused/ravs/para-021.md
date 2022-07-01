@@ -1,8 +1,8 @@
 # § 21. Müügiloata ravimite sissevedu ja turustamine
 
-(1) Müügiloata ravimeid võib sisse vedada ja turustada ravimi väljakirjutamise õigust omava arsti või veterinaararsti meditsiiniliselt põhjendatud kirjalikul taotlusel tema ravitava inimese või looma raviks Ravimiameti väljastatud ühekordse sisseveoloa ja turustamisloa alusel.
+(1) Inimtervishoius kasutatavaid müügiloata ravimeid võib sisse vedada ja turustada ravimi väljakirjutamise õigust omava arsti meditsiiniliselt põhjendatud kirjalikul taotlusel tema ravitava patsiendi raviks Ravimiameti väljastatud ühekordse sisseveoloa ja turustamisloa alusel.
 
-(2) Ravimi väljakirjutamise õigust omav arst esitab taotluse müügiloata ravimi kasutamiseks Ravimiametile. Veterinaararst esitab taotluse veterinaarravimite hulgimüügiettevõtte või apteegi kaudu.
+(2) Ravimi väljakirjutamise õigust omav arst esitab taotluse müügiloata ravimi kasutamiseks Ravimiametile.
 
 (3) Ravimiamet kontrollib taotleja esitatud andmeid ja dokumente ning teeb otsuse müügiloata ravimi kasutamise õigustatuse kohta 30 päeva jooksul, alates taotluse Ravimiametile esitamisest. Ravimiamet teavitab taotlejat oma otsusest.
 

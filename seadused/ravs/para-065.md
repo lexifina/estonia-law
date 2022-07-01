@@ -16,7 +16,7 @@
 
 (6) Ravimitel, millele müügiloa hoidja on müügiloa kehtivuse esimese kaheksa aasta jooksul taotlenud ja saanud uue näidustuse, mille puhul ravimi kasutamine on oluliselt parem varasematest raviviisidest, pikeneb käesoleva paragrahvi lõikes 5 nimetatud periood 11 aastani.
 
-(7) Veterinaarravimitel võib käesoleva paragrahvi lõikes 5 nimetatud perioodi pikendada kuni 13 aastani, kui põllumajandusloomadel kasutamiseks ettenähtud ravimi müügiloa hoidja on algupäraselt taotlenud ka ravimijääkide piirnormide kehtestamist ravimis sisalduvatele toimeainetele.
+(7) [Kehtetu]
 
 (8) Ravimi müügiloa hoidja võib lubada oma taotlusega kaasas olnud farmatseutilisi, toksikoloogilisi ja kliinilisi andmeid kasutada teise ravimi müügiloa taotluse hindamisel, kui teise ravimi toimeaine kvalitatiivne ja kvantitatiivne sisaldus ja ravimvorm on sama.
 

@@ -14,9 +14,9 @@
 
 (2) Müügiloa hoidja edastab Ravimiametile käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud teabe juhul, kui see teave võib kaasa tuua vajaduse muuta müügiloa aluseks olevaid andmeid või dokumente. Nimetatud teave peab hõlmama kõikide näidustuste suhtes ja kõikides elanikkonna rühmades tehtud kliiniliste uuringute või muude uuringute nii positiivseid kui ka negatiivseid tulemusi, samuti andmeid ravimi müügiloale mittevastava kasutamise kohta.
 
-(3) Müügiloa hoidja edastab käesoleva paragrahvi lõike 1 punktis 3 nimetatud teabe Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 726/2004, milles sätestatakse ühenduse kord inim- ja veterinaarravimite lubade andmise ja järelevalve kohta ning millega asutatakse Euroopa Ravimiamet (ELT L 136, 30.04.2004, lk 1–33), muudetud määrusega (EL) nr 1235/2010 (ELT L 348, 31.12.2010, lk 1–16), artiklis 24 osutatud andmebaasi ja andmetöötlusvõrku (edaspidi Eudravigilance’i andmebaas). Veterinaarravimi müügiloa hoidja edastab nimetatud teabe Ravimiametile või Eudravigilance’i andmebaasi.
+(3) Müügiloa hoidja edastab käesoleva paragrahvi lõike 1 punktis 3 nimetatud teabe Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 726/2004, milles sätestatakse liidu kord inimtervishoius kasutatavate ravimite müügilubade andmise ja järelevalve kohta ning millega asutatakse Euroopa Ravimiamet (ELT L 136, 30.04.2004, lk 1–33), muudetud määrusega (EL) 2019/5 (ELT L 4, 07.01.2019, lk 24–42), artiklis 24 osutatud andmebaasi ja andmetöötlusvõrku (edaspidi Eudravigilance’i andmebaas).
 
-(4) Müügiloa hoidja edastab käesoleva paragrahvi lõike 1 punktis 5 nimetatud teabe elektrooniliselt Euroopa Ravimiametile, kes teeb aruanded Ravimiametile kättesaadavaks Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 726/2004 artiklis 25a osutatud andmebaasi kaudu. Veterinaarravimi müügiloa hoidja edastab nimetatud teabe elektrooniliselt Ravimiametile. Ravimiameti nõudmisel esitab müügiloa hoidja perioodilise ajakohastatud ohutusaruande viivitamata.
+(4) Müügiloa hoidja edastab käesoleva paragrahvi lõike 1 punktis 5 nimetatud teabe elektrooniliselt Euroopa Ravimiametile, kes teeb aruanded Ravimiametile kättesaadavaks Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 726/2004 artiklis 25a osutatud andmebaasi kaudu.
 
 (5) Ravimiamet edastab käesoleva paragrahvi lõike 1 punktis 3 nimetatud teabe Eudravigilance’i andmebaasi.
 
@@ -34,6 +34,8 @@
 
 (12) Kui Eesti osaleb Euroopa Majanduspiirkonna detsentraliseeritud või vastastikuse tunnustamise müügiloamenetluses viidatava riigina või Ravimiamet osaleb ravimi perioodilise ohutusaruande hindamise Euroopa Ravimiameti koordineerimisgrupi ja ravimiohutuse riskihindamise komitee ühises töökorralduses regulaarselt hinnanguaruande koostajana, on ravimi ohutus- ja kvaliteediseire tasu 320 eurot eelmisel kalendriaastal üle kuue kuu kehtinud müügiloa kohta.
 
+(12¹) Müügiloa hoidja tasub Ravimiametile veterinaarravimi ohutus- ja kvaliteediseire tasu kuni 1395 eurot eelmisel kalendriaastal kehtinud veterinaarravimi müügiloa kohta.
+
 (13) Ravimiamet võib vabastada müügiloa hoidja tema sellekohase põhjendatud taotluse alusel ravimi ohutus- ja kvaliteediseire tasu maksmise kohustusest, kui ravimi müük Eestis on väiksem kui käesoleva paragrahvi lõike 14 alusel kehtestatud korras nimetatud kogus.
 
-(14) Valdkonna eest vastutav minister kehtestab määrusega ravimi ohutusalase teabe edastamise ning ravimi ohutus- ja kvaliteediseire tasu arvestamise ja tasumise korra.
+(14) Ravimi ohutusalase teabe edastamise ning ravimi ohutus- ja kvaliteediseire tasu suuruse, selle arvestamise ja tasumise korra kehtestab valdkonna eest vastutav minister määrusega.

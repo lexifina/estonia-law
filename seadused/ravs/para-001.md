@@ -6,4 +6,6 @@
 
 (1²) Käesolev seadus reguleerib ka inimtervishoius kasutatavaid vaktsiine sisaldava immunoloogilise ravimi (edaspidi vaktsiin) kasutamise tagajärjel tekkinud tervisekahju või surma korral isikule varalise ja mittevaralise kahju (edaspidi vaktsiinikahju) hüvitamist, sealhulgas vaktsiinikahjude sundkindlustust (edaspidi vaktsiinikindlustus), vastutust vaktsiinikahjude tekkimise korral ja kahju hüvitamise menetluse korda.
 
-(2) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesolevas seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) nr 536/2014 sätestatud erisusi.
+(1³) Käesolevat seadust ei kohaldata veterinaarravimitele nendel juhtudel, kui kohaldub Euroopa Parlamendi ja nõukogu määrus (EL) 2019/6, mis käsitleb veterinaarravimeid ning millega tunnistatakse kehtetuks direktiiv 2001/82/EÜ (ELT L 4, 07.01.2019, lk 43–167).
+
+(2) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesolevas seaduses ning Euroopa Parlamendi ja nõukogu määrustes (EL) nr 536/2014 ja (EL) 2019/6 sätestatud erisusi.

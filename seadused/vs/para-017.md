@@ -8,7 +8,7 @@
 
 - 3) veterinaararst ei ole esitanud Põllumajandus- ja Toiduametile oma ajakohaseid andmeid või ei ole kandnud neid § 21 lõikes 1 nimetatud registrisse;
 
-- 4) veterinaararst on korduvalt rikkunud Euroopa Liidu õigusaktis või ravimiseaduses või selle alusel kehtestatud õigusaktis sätestatud ravimi soetamise ning veterinaarteenuse osutamise käigus väljakirjutamise ja kasutamise nõudeid;
+- 4) veterinaararst on korduvalt rikkunud Euroopa Liidu õigusaktis või ravimiseaduses või selle alusel kehtestatud õigusaktis sätestatud ravimi soetamise ning veterinaarteenuse osutamise käigus ravimi väljakirjutamise, väljastamise ja kasutamise nõudeid;
 
 - 5) veterinaararst takistab veterinaarjärelevalve teostamist ega ole täitnud temale selle kohta tehtud ettekirjutust, milles teda on loa kehtivuse peatamise eest hoiatatud.
 

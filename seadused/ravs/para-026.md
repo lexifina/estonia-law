@@ -4,11 +4,15 @@
 
 (2) Kui ravimite tootmise tegevusloa omaja müüb hulgi ravimeid, mille tootja ta ei ole, peab ta lisaks ravimite tootmise pädevale isikule määrama käesoleva seaduse § 54 lõigetes 4 ja 5 nimetatud kohustuste täitmiseks eraldi ravimite hulgimüügi eest vastutava pädeva isiku.
 
-(3) Ravimite hulgimüügiks loetakse ravimite sissevedu, hankimist, ladustamist, säilitamist, transportimist ja väljavedu eesmärgiga ravimeid hulgi müüa või muul viisil väljastada.
+(3) Ravimite hulgimüügiks loetakse ravimite sissevedu, hankimist, ladustamist, säilitamist, transportimist ja väljavedu eesmärgiga ravimeid hulgi müüa või muul viisil hulgi väljastada.
 
-(4) Ravimite hulgimüügi korras võib ravimeid müüa ja muul viisil väljastada ainult apteegiteenuse osutamise, ravimite tootmise ja ravimite hulgimüügi tegevusloa omajatele.
+(3¹) Ravimite hulgimüügiks ei loeta erandkorras väikeses koguses veterinaarravimi tarnimist ühelt veterinaararsti kutsetegevuse loa omajalt teisele. Väikeseks koguseks loetakse looma tervise või heaolu koheseks tagamiseks vajalikku ravimikogust, mis ei ületa raviks vajalikku kahe kuu ravimikogust. Tarnitav veterinaarravim peab olema originaalpakendis või vahetus sisepakendis.
+
+(4) Ravimite hulgimüügi korras võib ravimeid müüa ja muul viisil hulgi väljastada ainult apteegiteenuse osutamise, ravimite tootmise ja ravimite hulgimüügi tegevusloa omajatele.
 
 (5) Ravimite hulgimüügi tegevusloa omaja ja ravimite tootmise tegevusloa omaja võivad ravimeid näidistena väljastada ka ravimi müügiloa hoidjale ning kliinilise uuringu ravimeid kliinilist uuringut teostavale isikule.
+
+(5¹) Ravimite hulgimüügi või tootmise tegevusloa omaja võib veterinaarravimit, mille ravimvorm on ravimsööda eelsegu, väljastada sööda käitlejale, kellele on söödaseaduse alusel antud tegevusluba ravimsööda või vahetoote tootmiseks.
 
 (6) Ravimiamet võib anda ravimite hulgimüügi tegevusloa omajale ja ravimite tootmise tegevusloa omajale loa ravimite tasuta väljastamiseks nendele haiglatele ja hoolekandeasutustele, kellel õigusaktidest tulenevalt ei ole õigust ravimeid hankida hulgimüügiettevõttest.
 
