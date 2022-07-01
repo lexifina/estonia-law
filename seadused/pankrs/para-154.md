@@ -1,6 +1,6 @@
 # § 154. Jaotis
 
-(1) Jaotis on suhtarv, mis näitab, kui suurele osale pankrotivara müügist laekunud rahast on võlausaldajal õigus vastavas rahuldamisjärgus tunnustatud nõude alusel. Vaidlustatud nõude kohta näitab märgitud jaotis võimalikku osa pankrotivara müügist laekunud rahast, millele võlausaldajal on õigus juhul, kui kohus tunnustab tema nõuet täies ulatuses.
+(1) Jaotis on suhtarv, mis näitab, kui suurele osale pankrotivara müügist laekunud rahast on võlausaldajal õigus vastavas rahuldamisjärgus tunnustatud nõude alusel.
 
 (2) Haldur alustab jaotiste alusel raha väljamaksmist pärast võlausaldajate nimekirja kinnitamist vastavalt raha laekumisele. Raha väljamaksmine toimub pankrotitoimkonna nõusolekul, arvestades käesoleva seaduse § 146 lõikes 1 nimetatud väljamakseid. Kui pankrotitoimkonda ei ole moodustatud või pankrotitoimkond ei anna raha väljamaksmiseks nõusolekut, võib haldur taotleda nõusolekut kohtult.
 

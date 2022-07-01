@@ -30,13 +30,15 @@
 
 (10) Valdkonna eest vastutav minister võib määrusega kehtestada ajutise halduri ja halduri tasu ning hüvitamisele kuuluvate kulutuste arvestamise täpse korra, nõuded kalkulatsioonile ning halduri tasu ja kulude hüvitamise avaldusele.
 
-(11) Kui kohus on kuulutanud pankroti välja käesoleva seaduse § 171 lõike 1¹ alusel ja võlgnikul ei ole pankrotimenetluse kulude katmiseks piisavalt vara, määrab kohus halduri tasu käesoleva seaduse § 23 lõigete 1–3 alusel. Halduri tasu ja hüvitatavad kulutused mõistab kohus välja võlgnikult, kuid võib määrata nende hüvitamise riigi vahenditest. Riigi vahenditest ei hüvitata halduri tasu ja kulutusi suuremas summas kui tsiviilkohtumenetluse seadustiku § 183 lõikes 2 sätestatud ulatuses, sealhulgas seaduses ettenähtud maksud, välja arvatud käibemaks.
+(11) Kui kohus on kuulutanud pankroti välja füüsilise isiku maksejõuetuse seaduse § 45 lõike 2 alusel ja võlgnikul ei ole pankrotimenetluse kulude katmiseks piisavalt vara, määrab kohus halduri tasu käesoleva seaduse § 23 lõigete 1–3 alusel. Halduri tasu ja hüvitatavad kulutused mõistab kohus välja võlgnikult, kuid võib määrata nende hüvitamise riigi vahenditest. Riigi vahenditest ei hüvitata halduri tasu ja kulutusi suuremas summas kui tsiviilkohtumenetluse seadustiku § 183 lõikes 2 sätestatud ulatuses, sealhulgas seaduses ettenähtud maksud, välja arvatud käibemaks.
 
-(11¹) Käesoleva paragrahvi lõikes 11 sätestatud riigi vahenditest halduri tasu hüvitamise piirmäära kohaldatakse ka juhul, kui pankrot kuulutatakse välja käesoleva seaduse § 15 lõigetes 2 ja 2¹ nimetatud olukorras.
+(11¹) Käesoleva paragrahvi lõikes 11 sätestatud riigi vahenditest halduri tasu hüvitamise piirmäära kohaldatakse ka juhul, kui pankrot kuulutatakse välja käesoleva seaduse § 15 lõikes 2¹ või füüsilise isiku maksejõuetuse seaduse § 15 lõikes 9 nimetatud olukorras.
 
 (11²) Käesoleva paragrahvi lõikes 11 ettenähtud riigi vahenditest hüvitatava halduri tasumäära ja kulutuste suuruse ning hüvitamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (11³) Füüsilise isiku pankrotimenetluses võib haldur taotleda tasu toimingutasuna, mis ei või olla suurem kui kolmekordne töölepingu seaduse § 29 lõike 5 alusel kehtestatud alampalga määr. Toiminguks on kogu pankrotimenetluse läbiviimine. Kui haldur soovib taotleda tasu toimingutasuna, peab ta sellest kohtule ja võlausaldajatele teatama tasu ja menetluskulude kalkulatsiooni koostamisel ega pea pidama tööaja arvestust.
+
+(11⁴) Kui haldur täidab füüsilise isiku maksejõuetuse seaduse § 46 lõike 1 alusel usaldusisiku ülesandeid, võib kohus määrata talle lisatasu selliste usaldusisiku ülesannete täitmise eest, mis ei vasta pankrotihalduri ülesannetele pankrotimenetluse läbiviimisel, arvestades füüsilise isiku maksejõuetuse seaduses usaldusisiku tasustamise kohta sätestatut.
 
 (12) Kui halduri tasu arvestamise aluseks olev pankrotivara puudub, selle maht on hoolimata halduri tegevusest väike, haldurit ei kinnitata võlausaldajate esimesel üldkoosolekul või haldur vabastatakse, välja arvatud juhul, kui halduri vabastamise põhjuseks on tema ülesannete täitmata jätmine või mittenõuetekohane täitmine, määrab kohus pankrotihalduri taotlusel pankrotihalduri tasu käesoleva seaduse § 23 lõigete 1–3 ja käesoleva seaduse § 66¹ lõikes 1 sätestatud kalkulatsiooni alusel.
 

@@ -2,7 +2,7 @@
 
 (1) Üürniku või rentniku pankroti korral võib üürile- või rendileandja üüri- või rendilepingu lõpetada üksnes võlaõigusseaduse §-s 319 sätestatud korras.
 
-(2) Üüri- või rendilepingut, mille võlgnik on sõlminud üürniku või rentnikuna, ei või teine pool pärast võlgniku pankroti väljakuulutamist üles öelda üüri või rendi maksmisega viivitamise tõttu, kui viivitus seondub enne pankrotiavalduse esitamist võlgnetud üüri või rendi maksmisega.
+(2) Üüri- või rendilepingut, mille võlgnik on sõlminud üürniku või rentnikuna, ei või teine pool pärast võlgniku pankroti väljakuulutamist üles öelda üüri või rendi maksmisega viivitamise tõttu, kui viivitus seondub enne pankroti- või maksejõuetusavalduse esitamist võlgnetud üüri või rendi maksmisega.
 
 (3) Võlgniku poolt üürniku või rentnikuna sõlmitud kinnisasja või ruumi üüri- või rendilepingu võib haldur ühekuulise või lepingus ettenähtud lühema ülesütlemistähtajaga üles öelda.
 

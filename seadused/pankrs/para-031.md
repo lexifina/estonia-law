@@ -16,11 +16,11 @@
 
 (1³) Pärandvara pankrotimenetluses kuulutab kohus pankroti välja, kui pärandvara on maksejõuetu.
 
-(2) Olenemata füüsilisest isikust võlgniku maksejõuetusest jätab kohus pankroti välja kuulutamata, kui esineb käesoleva seaduse § 15 lõikes 3 nimetatud ajutise halduri nimetamata jätmise alus. Kohus võib siiski pankroti välja kuulutada, kui esineb käesoleva seaduse § 15 lõike 3 punktis 6 nimetatud alus ajutise halduri nimetamata jätmiseks.
+(2) Olenemata füüsilisest isikust võlgniku maksejõuetusest jätab kohus pankroti välja kuulutamata, kui esineb usaldusisiku nimetamata jätmise alus. Kohus võib siiski pankroti välja kuulutada, kui võlgnik või kolmas isik on enne usaldusisiku nimetamist täitnud kohustuse, millel maksejõuetusavaldus põhineb, või andnud piisava tagatise kohustuse täitmiseks.
 
-(3) Kui pankrotiavalduse on esitanud võlgnik, kuulutab kohus pankroti välja ka juhul, kui maksejõuetuse tekkimine tulevikus on tõenäoline.
+(3) Kui pankrotiavalduse on esitanud juriidilisest isikust võlgnik, kuulutab kohus pankroti välja ka juhul, kui maksejõuetuse tekkimine tulevikus on tõenäoline.
 
-(4) Kui pankrotiavalduse on esitanud võlgnik, siis eeldatakse, et ta on maksejõuetu.
+(4) Kui pankrotiavalduse on esitanud juriidilisest isikust võlgnik, siis eeldatakse, et ta on maksejõuetu.
 
 (5) Pankroti kuulutab kohus välja määrusega (pankrotimäärus). Pankrotimääruses tuleb märkida pankroti väljakuulutamise kellaaeg. Pankroti väljakuulutamisega algab pankrotimenetlus.
 

@@ -4,7 +4,7 @@
 
 - 1) moodustub võlgniku varast pankrotivara;
 
-- 2) läheb haldurile üle võlgniku vara valitsemise õigus ning õigus olla võlgniku asemel kohtumenetluses menetlusosaliseks vaidluses, mis puudutab pankrotivara või vara, mille võib arvata pankrotivarasse;
+- 2) läheb haldurile üle võlgniku vara valitsemise ja käsutamise õigus ning õigus olla võlgniku asemel kohtumenetluses menetlusosaliseks vaidluses, mis puudutab pankrotivara või vara, mille võib arvata pankrotivarasse;
 
 - 3) kaotab võlgnik õiguse teha tehinguid seoses pankrotivaraga;
 

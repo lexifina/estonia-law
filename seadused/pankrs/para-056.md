@@ -17,3 +17,5 @@
 (3) Haldur ei tohi olla kohtu töötaja ning ta peab olema sõltumatu võlgnikust ja võlausaldajatest. Andes kohtule nõusoleku haldurina tegutsemiseks, kinnitab isik kirjalikult, et ta on sõltumatu võlgnikust ja võlausaldajatest.
 
 (4) Halduriks ei või olla asja menetleva kohtuniku ega kohtunikuabi lähikondne.
+
+(5) Halduri nimetamisel konkreetses menetluses, sealhulgas piiriüleste juhtumite korral, tuleb arvestada halduri kogemusi, erialaseid teadmisi ja juhtumi eripära.

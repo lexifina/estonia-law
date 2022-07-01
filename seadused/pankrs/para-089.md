@@ -4,7 +4,7 @@
 
 - 1) ei täida teabe andmise kohustust (§ 85);
 
-- 2) ei täida pankrotimenetlusest osavõtu kohustust (§ 87);
+- 2) ei täida menetlusest osavõtu kohustust (§ 87);
 
 - 3) ei täida vande andmise kohustust (§ 86);
 

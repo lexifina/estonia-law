@@ -6,7 +6,7 @@
 
 (2) Pankrotitoimkonda peavad kuuluma nii suuremate kui ka väiksemate nõuetega võlausaldajate poolt esitatud isikud.
 
-(3) Pankrotitoimkonna liikmed valivad endi hulgast pankrotitoimkonna esimehe. Pankrotitoimkonda ei või kuuluda kohtunik, võlgniku lähikondne, samuti selle pankrotimenetluse haldur.
+(3) Pankrotitoimkonna liikmed valivad endi hulgast pankrotitoimkonna esimehe. Pankrotitoimkonda ei või kuuluda kohtunik, võlgniku lähikondne, samuti selle pankrotimenetluse haldur ega usaldusisik.
 
 (4) Pankrotitoimkond on otsustusvõimeline, kui kohal on üle poole tema liikmetest. Igal pankrotitoimkonna liikmel on üks hääl. Pankrotitoimkond teeb otsuseid lihthäälteenamusega, häälte võrdsel jagunemisel on otsustav esimehe hääl.
 
@@ -16,4 +16,4 @@
 
 (7) Võlausaldajate üldkoosoleku otsusel võib jätta pankrotitoimkonna moodustamata. Pankrotitoimkonna ülesandeid täidab sel juhul võlausaldajate üldkoosolek.
 
-(8) Pankrotitoimkonna moodustamise, liikmete arvu, liikmete valimise ja vabastamise otsustamiseks peab poolt hääletama vähemalt pool kohalviibivatest võlausaldajatest, kelle nõuded moodustavad vähemalt kaks kolmandikku kohalviibivate võlausaldajate nõuete summast. Kui võlausaldaja nõuet ei ole pankrotitoimkonna liikme valimise ajaks veel tunnustatud, arvestatakse võlausaldaja nõude suurust vastavalt käesoleva seaduse § 82 lõike 3 või 4 alusel nõude suhtes määratud häälte arvule.
+(8) Pankrotitoimkonna moodustamise, liikmete arvu, liikmete valimise ja vabastamise otsustamiseks peab poolt hääletama vähemalt pool kohalviibivatest võlausaldajatest, kelle nõuded moodustavad vähemalt kaks kolmandikku kohalviibivate võlausaldajate nõuete summast. Kui võlausaldaja nõuet ei ole pankrotitoimkonna liikme valimise ajaks veel tunnustatud, arvestatakse võlausaldaja nõude suurust vastavalt käesoleva seaduse § 82 lõike 3 või 4 alusel nõude suhtes määratud häälte arvule. Kvoorumi hulka ei arvata käesoleva seaduse § 82 lõikes 8 nimetatud võlausaldajaid ega nende nõudeid ega võlausaldajaid, kellele on § 82 lõike 3 või 4 alusel jäänud hääled määramata, ega nende nõudeid.
