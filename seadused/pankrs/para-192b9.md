@@ -20,6 +20,6 @@
 
 - 8) nõuda haldurilt võlausaldajate üldkoosoleku kokkukutsumist või eriliste tingimuste korral see ise kokku kutsuda ja seda juhatada.
 
-(3) Ajutine haldur ja haldur peavad maksejõuetuse teenistusele ka pärast ülesannetest vabastamist andma teavet ja dokumente ning tegema teenistusega koostööd.
+(3) Ajutine haldur, usaldusisik ja haldur peavad maksejõuetuse teenistusele ka pärast ülesannetest vabastamist andma teavet ja dokumente ning tegema teenistusega koostööd.
 
 (4) Teenistusel on vajaduse korral õigus kasutada oma ülesannete täitmiseks menetlusväliste riigi- ja kohaliku omavalitsuse asutuste, sealhulgas politsei abi.

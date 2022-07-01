@@ -26,7 +26,7 @@
 
 - 8) andmed pankrotimenetluses esitatud hagide läbivaatamise kohta, samuti hagide kohta, mida haldur kavatseb veel esitada;
 
-- 9) kohtukulud ning ajutise halduri ja halduri tehtud vajalikud kulutused;
+- 9) kohtukulud ning ajutise halduri või usaldusisiku ja halduri tehtud vajalikud kulutused;
 
 - 10) muud pankrotimenetluses tähtsust omavad asjaolud.
 

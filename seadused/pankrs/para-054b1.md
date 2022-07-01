@@ -1,6 +1,6 @@
 # § 54¹. Haldur
 
-(1) Pankrotihaldur (edaspidi haldur) teeb pankrotivaraga seonduvaid tehinguid ja muid toiminguid. Halduri tegevuse tulemusena tekkivate õiguste ja kohustuste kandjaks on võlgnik, kui seadusest ei tulene teisiti. Haldur osaleb oma ülesannetest tulenevalt poolena võlgniku asemel kohtus pankrotivaraga seotud vaidlustes.
+(1) Pankrotihaldur (edaspidi haldur) teeb pankrotivaraga seonduvaid tehinguid ja muid toiminguid. Halduri tegevuse tulemusena tekkivate õiguste ja kohustuste kandjaks on võlgnik, kui seadusest ei tulene teisiti. Haldur osaleb oma ülesannetest tulenevalt võlgniku asemel kohtus pankrotivaraga seotud vaidlustes.
 
 (2) Kui pankrotimenetluse läbiviimiseks on määratud mitu haldurit, võib pankrotivaraga tehinguid või muid toiminguid teha iga haldur, kui kohus ei ole halduri nimetamisel ette näinud, et haldurid võivad tehingu või muu toimingu teha üksnes ühiselt. Kolmandate isikute suhtes kehtib ühine tehingu või muu toimingu tegemise nõue ainult juhul, kui see on kantud vastavasse registrisse.
 

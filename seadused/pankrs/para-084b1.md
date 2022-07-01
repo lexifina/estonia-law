@@ -20,9 +20,9 @@
 
 - 7) ajutise halduri tasu ja kulutuste või pankrotimenetluse kulude katteks tasutud deposiidi hüvitamise nõude lahendamine;
 
-- 8) füüsilisest isikust võlgniku kohustustest vabastamise menetluse algatamine;
+- 8) [Kehtetu]
 
-- 9) kohustustest vabastamise menetluse lõpetamine ja kohustustest vabastamine;
+- 9) [Kehtetu]
 
 - 10) trahvimine, ärikeelu, sundtoomise, aresti ja elukohast lahkumise keelu kohaldamine.
 

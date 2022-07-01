@@ -8,6 +8,6 @@
 
 - 3) esinevad muud tsiviilkohtumenetluse seadustikus sätestatud alused;
 
-- 4) võlausaldaja pankrotiavaldus põhineb nõudel, mille suhtes kehtib saneerimiskava või võlgade ümberkujundamise kava.
+- 4) võlausaldaja pankrotiavaldus põhineb nõudel, mille suhtes kehtib saneerimiskava.
 
 (2) Pankrotiavalduse menetlusse võtmisest keeldumise määruse peale võib esitada määruskaebuse.

@@ -20,7 +20,7 @@
 
 - 5) viibida pankrotitoimkonna koosolekul ja võlausaldajate üldkoosolekul;
 
-- 6) saada võlgniku pangakontode väljavõtteid perioodi kohta, millal halduril oli võlgniku pangakonto kasutamise õigus;
+- 6) saada halduri avatud võlgnikupõhise maksekonto ja võlgniku pangakonto väljavõtteid perioodi kohta, millal halduril oli võlgniku pangakonto kasutamise õigus;
 
 - 7) tutvuda likvideerimismenetluse dokumentidega ja likvideeritava äriühingu pangakontode väljavõtetega likvideerimismenetluse perioodi kohta;
 

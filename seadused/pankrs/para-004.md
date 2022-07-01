@@ -2,9 +2,9 @@
 
 (1) Pankrotiasja menetlemine kuulub maakohtu pädevusse.
 
-(2) Füüsilisest isikust võlgniku pankrotiavaldus esitatakse kohtule võlgniku üldise kohtualluvuse järgi. Kui juriidilisest isikust võlgniku asukoht on Harju maakonnas, esitatakse pankrotiavaldus Harju Maakohtule. Muul juhul esitatakse juriidilisest isikust võlgniku pankrotiavaldus Tartu Maakohtule. Eeldatakse, et võlgniku asukohaks on üks aasta enne pankrotiavalduse esitamist registris märgitud asukoht, kui ei tõendata, et võlgniku asukoht on mujal.
+(2) Füüsilisest isikust võlgniku maksejõuetusavaldus esitatakse kohtule füüsilise isiku maksejõuetuse seaduse §-s 5 sätestatu kohaselt. Kui juriidilisest isikust võlgniku asukoht on Harju maakonnas, esitatakse pankrotiavaldus Harju Maakohtule. Muul juhul esitatakse juriidilisest isikust võlgniku pankrotiavaldus Tartu Maakohtule. Eeldatakse, et võlgniku asukohaks on üks aasta enne pankrotiavalduse esitamist registris märgitud asukoht, kui ei tõendata, et võlgniku asukoht on mujal.
 
-(2¹) Kui võlgnik sureb pärast pankrotiavalduse esitamist, jätkatakse tema pärandvara suhtes läbiviidavat pärandvara pankrotimenetlust kohtus, kuhu vastavalt käesoleva paragrahvi lõikele 2 esitati pankrotiavaldus.
+(2¹) Kui võlgnik sureb pärast maksejõuetusavalduse esitamist, jätkatakse tema pärandvara suhtes läbiviidavat pärandvara pankrotimenetlust kohtus, kuhu vastavalt füüsilise isiku maksejõuetuse seaduse §-le 5 esitati maksejõuetusavaldus.
 
 (2²) Võlgniku surma korral esitatakse pärandvara pankrotiavaldus tema pärandvara suhtes kohtule surnud võlgniku surmaaegse elukoha järgi.
 

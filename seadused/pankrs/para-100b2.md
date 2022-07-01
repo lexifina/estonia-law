@@ -10,6 +10,10 @@
 
 - 2) kes ja millises ulatuses vaidles vastu nõudele, selle rahuldamisjärgule või nõuet tagavale pandiõigusele;
 
-- 3) kas võlausaldaja esitas taotluse käesoleva seaduse § 102 lõike 1 alusel.
+- 3) kas võlausaldaja esitas taotluse käesoleva seaduse § 102 lõike 1 alusel;
+
+- 4) jaotised.
 
 (4) Võlausaldajate nimekirjale lisatakse kõik esitatud vastuväited, seisukohad, taotlused ja avaldused.
+
+(5) Kui võlausaldaja on esitanud teise võlausaldaja nõudele vastuväite ja haldur ise võlausaldaja nõudele samasisulist vastuväidet esitanud ei ole, peab haldur esitama kohtule enda seisukoha selle võlausaldaja esitatud vastuväite kohta.

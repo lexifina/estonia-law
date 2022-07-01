@@ -12,7 +12,7 @@
 
 (3) Kompromissi tühistamise nõude võib esitada üksnes kompromissi kehtivuse ajal.
 
-(4) Kompromissi tühistamisel pankrotimenetlus taastatakse. Kompromissi tühistab ja pankrotimenetluse taastab kohus määrusega.
+(4) Kompromissi tühistamisel pankrotimenetlus ja kohustustest vabastamise menetlus taastatakse. Kompromissi tühistab ning pankrotimenetluse ja kohustustest vabastamise menetluse taastab kohus määrusega.
 
 (5) Kompromissi tühistamisel on võlausaldajal, kelle nõue kompromissiga vähenes, nõudeõigus esialgses suuruses, arvestades tema poolt saadut.
 
@@ -20,4 +20,4 @@
 
 (7) Nõuded, mille suhtes kompromiss kehtis, loetakse kaitstuks. Kompromissi ajal tekkinud nõuete kaitsmine toimub käesoleva seaduse §-des 100–107 sätestatud korras.
 
-(8) Teate kompromissi tühistamisest ja pankrotimenetluse taastamisest avaldab kohus väljaandes Ametlikud Teadaanded.
+(8) Teate kompromissi tühistamise ning pankrotimenetluse ja kohustustest vabastamise menetluse taastamise kohta avaldab kohus väljaandes Ametlikud Teadaanded.

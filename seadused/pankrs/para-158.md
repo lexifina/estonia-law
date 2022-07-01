@@ -8,6 +8,8 @@
 
 (4) Pärast haldurilt aruande saamist lõpetab kohus halduri ettepanekul pankrotimenetluse raugemise tõttu, kui kohus tuvastab, et pankrotivarast ei jätku massikohustuste ja pankrotimenetluse kulude katteks vajalike väljamaksete tegemiseks. Kui menetluse lõpetamise ajaks on nõuete kaitsmine toimunud, märgib kohus määruses, millises osas on iga võlausaldaja nõue tunnustatud ja millistele nõuetele esitas võlgnik vastuväite.
 
+(4¹) Kui füüsilisest isikust võlgniku suhtes on algatatud kohustustest vabastamise menetlus, kuid nõuete kaitsmine ei ole käesoleva paragrahvi lõike 4 esimeses lauses sätestatu alusel menetluse lõpetamise ajaks lõpuni viidud, viiakse see enne menetluse lõpetamist lõpuni ja kohus kinnitab võlausaldajate nimekirja.
+
 (5) Kohus ei lõpeta pankrotimenetlust raugemise tõttu enne käesoleva seaduse §-s 86 sätestatud vande andmist, kui kohus on kohustanud võlgnikku vannet andma ja vande võtmine on võimalik.
 
 (5¹) Enne käesoleva paragrahvi lõike 4 alusel pankrotimenetluse lõpetamist teeb kohus juriidilisest isikust võlgniku puhul maksejõuetuse teenistusele ettepaneku esitada taotlus pankrotimenetluse läbiviimiseks avaliku uurimisena ja annab taotluse esitamiseks mõistliku tähtaja.

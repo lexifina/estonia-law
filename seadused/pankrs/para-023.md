@@ -6,7 +6,7 @@
 
 (3) Ajutise halduri tunnitasu ülemmäär on summa, mis vastab ühele viiendikule töölepingu seaduse § 29 lõike 5 alusel kehtestatud kuupalga ühekordsest alammäärast. Ajutise halduri tasule maksude lisamisel lähtutakse käesoleva seaduse § 65 lõikes 1¹ sätestatust.
 
-(4) Kui võlgniku avalduse alusel alustatud menetlus lõpetatakse raugemisega pankrotti välja kuulutamata või pankrot kuulutatakse välja käesoleva seaduse § 171 lõike 1¹ alusel ja võlgniku varast ei jätku vajalikeks väljamakseteks, mõistab kohus ajutise halduri tasu ja hüvitatavad kulutused välja võlgnikult, kuid võib määrata nende hüvitamise riigi vahenditest. Riigi vahenditest ei hüvitata ajutise halduri tasu ja kulutusi suuremas summas, kui on tasu määramise ajal töölepingu seaduse § 29 lõike 5 alusel kehtestatud kuupalga ühekordne alammäär (sealhulgas seaduses ettenähtud maksud, välja arvatud käibemaks).
+(4) Kui võlgniku avalduse alusel alustatud menetlus lõpetatakse raugemisega pankrotti välja kuulutamata ja võlgniku varast ei jätku vajalikeks väljamakseteks, mõistab kohus ajutise halduri tasu ja hüvitatavad kulutused välja võlgnikult, kuid võib määrata nende hüvitamise riigi vahenditest. Riigi vahenditest ei hüvitata ajutise halduri tasu ja kulutusi suuremas summas, kui on tasu määramise ajal töölepingu seaduse § 29 lõike 5 alusel kehtestatud kuupalga ühekordne alammäär (sealhulgas seaduses ettenähtud maksud, välja arvatud käibemaks).
 
 (4¹) Kohus määrab ajutise halduri tasu ja kulutuste hüvitamise ka juhul, kui pankrotiavalduse esitanud isik võtab avalduse tagasi pärast ajutise halduri nimetamist, kuid enne kohtu poolt pankrotiavalduse läbivaatamist.
 

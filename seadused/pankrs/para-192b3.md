@@ -12,7 +12,7 @@
 
 - 2) kes on pankrotivõlgnik;
 
-- 3) kes on esitanud kohtule avalduse võlgade ümberkujundamiseks;
+- 3) kelle suhtes on algatatud võlgade ümberkujundamise menetlus;
 
 - 4) kes on viimase viie aasta jooksul kuulunud sellise äriühingu juhatusse, mille pankrotiavalduse menetlus või pankrotimenetlus on lõppenud raugemisega;
 

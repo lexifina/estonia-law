@@ -12,8 +12,8 @@
 
 (6) Pärandvara pankrotimenetluse algatamisel ei loeta võlgniku ja tema pärija vahelisi õigusi ja kohustusi, mis saavad pärimisseaduse § 130 lõike 1 kohaselt pärijale üle minna, pärandi avanemise tagajärjel lõppenuks võlasuhte kokkulangemisega.
 
-(7) Kui võlgnik sureb pärast tema suhtes esitatud pankrotiavaldust, jätkatakse menetlust tema pärandvara suhtes läbiviidava pärandvara pankrotimenetlusena.
+(7) Kui võlgnik sureb pärast tema suhtes esitatud maksejõuetusavaldust, käsitatakse seda avaldust pärandvara pankrotiavaldusena. Kui võlgnik sureb pärast tema suhtes pankroti väljakuulutamist, jätkatakse menetlust tema pärandvara suhtes läbiviidava pärandvara pankrotimenetlusena.
 
 (8) Kui pärandit ei ole vastu võetud, pärija ei ole teada või ei ole teada, kas ta pärandi vastu võtab, võib kohus määrata pärijale ajutise esindaja. Esindajat ei määrata, kui pärandvara valitseb hooldaja või testamenditäitja.
 
-(9) Kui võlgnik sureb pärast tema suhtes esitatud pankrotiavaldust, esitab ajutine haldur või pankrotihaldur vajaduse korral notarile avalduse pärimismenetluse algatamiseks.
+(9) Kui võlgnik sureb pärast tema suhtes esitatud maksejõuetusavaldust, esitab usaldusisik või pankrotihaldur vajaduse korral notarile avalduse pärimismenetluse algatamiseks.

@@ -1,6 +1,6 @@
 # § 100³. Võlausaldajate nimekirja kinnitamine
 
-(1) Kohus lahendab võlausaldajate nimekirja kinnitamisel nimekirja juurde esitatud vastuväited, seisukohad, taotlused ja avaldused sisuliselt, määrab nõuete rahuldamisjärgud ja jaotised ning kinnitab võlausaldajate nimekirja 30 päeva jooksul selle saamisest arvates kohtumäärusega. Kohus võib vajaduse korral võlausaldajate nimekirja kinnitamise tähtaega pikendada kuni 30 päeva võrra. Kohus hindab koos võlausaldajate nimekirjaga esitamata jäänud tõendeid üksnes juhul, kui menetlusosaline, kes tõendi esitab, põhjendab, miks asjaolu või tõendit ei saanud varem esitada, muu hulgas põhjusel, et asjaolu või tõend tekkis või sai poolele teatavaks või kättesaadavaks pärast käesoleva seaduse § 100¹ lõikes 3 või 5 sätestatud tähtaja möödumist. Kohus omal algatusel tõendeid ei kogu.
+(1) Kohus lahendab võlausaldajate nimekirja kinnitamisel nimekirja juurde esitatud vastuväited, seisukohad, taotlused ja avaldused sisuliselt, määrab nõuete suurused, rahuldamisjärgud ja jaotised ning kinnitab võlausaldajate nimekirja 30 päeva jooksul selle saamisest arvates kohtumäärusega. Kohus võib vajaduse korral võlausaldajate nimekirja kinnitamise tähtaega pikendada kuni 30 päeva võrra. Kohus hindab koos võlausaldajate nimekirjaga esitamata jäänud tõendeid üksnes juhul, kui menetlusosaline, kes tõendi esitab, põhjendab, miks asjaolu või tõendit ei saanud varem esitada, muu hulgas põhjusel, et asjaolu või tõend tekkis või sai poolele teatavaks või kättesaadavaks pärast käesoleva seaduse § 100¹ lõikes 3 või 5 sätestatud tähtaja möödumist. Kohus omal algatusel tõendeid ei kogu.
 
 (2) Kohus jätab võlausaldajate nimekirja kinnitamata ja tagastab selle haldurile määrusega, kui võlausaldajate nimekirja vormistamisel ei ole järgitud käesolevas seaduses sätestatud korda ja nõudeid või on rikutud võlausaldaja õigusi, eelkõige vastuväidete ja seisukohtade esitamisel, ja kohus ei saa ise puudust kõrvaldada.
 
@@ -34,7 +34,9 @@
 
 - 7) kas nõude suhtes kehtib võlgniku vastuväide.
 
-(6) Kui võlausaldaja nõue on jäänud tunnustamata ja ta ei esitanud määruskaebust nõude tunnustamiseks või kui kohus jättis tema määruskaebuse rahuldamata, siis selle võlausaldaja vastuväidet teise võlausaldaja nõudele ei arvestata. Kui teise võlausaldaja nõudele ei ole rohkem vastuväiteid esitatud, loetakse see nõue tunnustatuks.
+(6) [Kehtetu]
+
+(6¹) Kohus lahendab võlausaldaja vastuväite teise võlausaldaja nõudele sõltumata sellest, kas vastuväite esitanud võlausaldaja nõuet tunnustatakse või mitte.
 
 (7) Määruse peale, millega kohus on võlausaldajate nimekirja kinnitanud, võivad esitada määruskaebuse haldur, vastuväite esitanud võlgnik, vastuväite esitanud või vastuväite saanud võlausaldaja ja võlausaldaja, kelle nõude ennistamise taotlust ei rahuldatud. Ringkonnakohtu määruse peale määruskaebuse kohta võib esitada määruskaebuse.
 

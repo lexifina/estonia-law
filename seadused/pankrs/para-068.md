@@ -6,7 +6,7 @@
 
 (3) Kui kohus halduri vabastab, nimetab ta määrusega uue halduri, keda ei ole vaja üldkoosolekul kinnitada. Mitme halduri korral ühe halduri vabastamisel otsustab kohus, kas vabastatu asemele on vaja uut haldurit nimetada.
 
-(4) Määruse peale, millega kohus on jätnud halduri käesoleva paragrahvi lõikes 2 nimetatud juhul vabastamata või nimetanud lõikes 3 märgitud juhul uue halduri, võivad võlausaldaja ja võlgnik esitada määruskaebuse. Määruskaebuse alusel tühistab kohus halduri nimetamise määruse, kui halduri nimetamisel on rikutud käesoleva seaduse § 56 lõikes 1, 3 või 4 sätestatut.
+(4) Määruse peale, millega kohus on jätnud halduri käesoleva paragrahvi lõikes 2 nimetatud juhul vabastamata või nimetanud lõikes 3 märgitud juhul uue halduri, võivad võlausaldaja ja võlgnik esitada määruskaebuse. Määruskaebuse alusel tühistab kohus halduri nimetamise määruse, kui halduri nimetamisel on rikutud käesoleva seaduse § 56 lõikes 1, 1¹, 3 või 4 sätestatut.
 
 (5) Kui määruskaebuse läbi vaadanud kohus tühistab halduri nimetamise määruse, ei mõjuta see halduri poolt või tema suhtes tehtud õigustoimingute kehtivust.
 

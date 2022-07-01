@@ -2,7 +2,7 @@
 
 Pankrotimenetlus lõpeb:
 
-- 1) pankrotiavalduse rahuldamata jätmisega (§ 27 lõige 5);
+- 1) [Kehtetu]
 
 - 2) pankrotimenetluse raugemisega (§ 158);
 

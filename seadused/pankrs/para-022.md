@@ -14,7 +14,7 @@
 
 - 4) annab juhul, kui kohus on keelanud võlgnikul vara käsutada ajutise halduri nõusolekuta, võlgnikule nõusoleku vara käsutamiseks või keeldub sellest;
 
-- 4¹) koostab halduri toimiku käesoleva seaduse § 55 lõike 3¹ alusel kehtestatud korras;
+- 4¹) koostab halduri toimiku käesoleva seaduse § 60 lõike 1 alusel kehtestatud korras;
 
 - 4²) teavitab § 29 lõikes 1 nimetatud juhul teadaolevaid võlausaldajaid käesoleva seaduse § 30 kohaselt pankrotimenetluse kulude katteks raha deponeerimise võimalusest;
 
