@@ -18,4 +18,6 @@
 
 (9) Erisööt käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 767/2009 artikli 3 lõike 2 punktis o sätestatud sööt.
 
-(10) Ravimsööt käesoleva seaduse tähenduses on sööt, mis sisaldab veterinaarravimit ja mida töötlemata kujul kasutatakse looma söötmiseks raviomaduste või haigust ärahoidvate omaduste tõttu.
+(10) Ravimsööt käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EL) 2019/4, mis käsitleb ravimsööda tootmist, turuleviimist ja kasutamist, millega muudetakse Euroopa Parlamendi ja nõukogu määrust (EÜ) nr 183/2005 ning tunnistatakse kehtetuks nõukogu direktiiv 90/167/EMÜ (ELT L 4, 07.01.2019, lk 1–23), artikli 3 lõike 2 punktis a sätestatud sööt.
+
+(11) Vahetoode käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EL) 2019/4 artikli 3 lõike 2 punktis b sätestatud sööt.
