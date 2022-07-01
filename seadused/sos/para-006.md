@@ -6,6 +6,8 @@
 
 (3) Sööda käitleja käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 artikli 3 punktis b nimetatud isik.
 
+(3¹) Juriidilisest isikust sööda käitleja seaduslik esindaja korraldab käesolevast seadusest juriidilisele isikule tulenevate kohustuste täitmise.
+
 (4) Eelsegu ja söödalisandit on lubatud võõrandada või muul eesmärgil üle anda üksnes sööda käitlejale, kellel on selle eelsegu või söödalisandi käitlemiseks tegevusluba või kes on esitanud majandustegevusteate nende käitlemise kohta.
 
 (5) Sööda kasutamise korral turustamisotstarbelise loomse toidu saamiseks peetava looma söötmiseks täidetakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 183/2005 III lisa nõudeid.
