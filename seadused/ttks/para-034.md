@@ -1,10 +1,10 @@
 # § 34. Nimistu moodustamine
 
-(1) Nimistu moodustamise õiguse andmiseks viib Terviseamet läbi avaliku konkursi valdkonna eest vastutava ministri kehtestatud korras.
+(1) Nimistu moodustamise õiguse andmiseks viib Eesti Haigekassa läbi avaliku konkursi valdkonna eest vastutava ministri kehtestatud korras.
 
 (1¹) Konkurss viiakse läbi uue nimistu moodustamise õiguse andmiseks või vabanenud nimistule üldarstiabi osutamise korraldamiseks.
 
-(2) Nimistu moodustamise õiguse taotleja esitab Terviseametile järgmised dokumendid ja andmed:
+(2) Nimistu moodustamise õiguse taotleja esitab Eesti Haigekassale järgmised dokumendid ja andmed:
 
 - 1) avalduse, milles märgitakse ära taotleja nimi, isikukood või sünniaeg, elukoht, sidevahendite numbrid ning kavandatava tegevuskoha asukoht ja aadress;
 
@@ -12,7 +12,7 @@
 
 - 3) [Kehtetu]
 
-(3) Avaliku konkursi alusel kinnitamata jäänud nimistu olemasolul on nimistuga perearstil õigus ühe aasta jooksul avaliku konkursi lõppemisest arvates konkursiväliselt taotleda Terviseametilt perearsti nimistusse kantud isikute osalist üleandmist uue nimistuna perearsti kvalifikatsiooniga tervishoiutöötajale, kes on taotluse esitamisele eelneva kuue kuu jooksul osutanud nimistusse kantud isikutele koos perearstiga üldarstiabi (edaspidi nimistu osa üleandmine).
+(3) Avaliku konkursi alusel kinnitamata jäänud nimistu olemasolul on nimistuga perearstil õigus ühe aasta jooksul avaliku konkursi lõppemisest arvates konkursiväliselt taotleda Eesti Haigekassalt perearsti nimistusse kantud isikute osalist üleandmist uue nimistuna perearsti kvalifikatsiooniga tervishoiutöötajale, kes on taotluse esitamisele eelneva kuue kuu jooksul osutanud nimistusse kantud isikutele koos perearstiga üldarstiabi (edaspidi nimistu osa üleandmine).
 
 (4) Nimistu osa üleandmisel tuleb lähtuda järgmistest põhimõtetest:
 
@@ -26,9 +26,9 @@
 
 - 5) nimistu osa üleandmist taotleva perearsti nimistusse kantud ja uude nimistusse kantavatele isikutele on tagatud katkematu ja nõuetekohane üldarstiabi osutamine.
 
-(5) Avaliku konkursi korras täitmata nimistu olemasolul võib nimistuga perearst Terviseametilt motiveeritult taotleda nimistu osa üleandmist ka käesoleva paragrahvi lõikes 3 sätestamata juhul, kui nimistu osa üleandmise taotlemisel järgitakse käesoleva paragrahvi lõike 4 punktides 2–5 sätestatud põhimõtteid ning nimistu osa üleandmine soodustab taotletavas teeninduspiirkonnas üldarstiabi osutamise üldist kättesaadavust ja korraldust. Taotluse esitamine ei ole lubatud, kui taotluse esitamise ajal toimub avalik konkurss taotluses nimetatud perearsti teeninduspiirkonnas nimistu moodustamise õiguse andmiseks.
+(5) Avaliku konkursi korras täitmata nimistu olemasolul võib nimistuga perearst Eesti Haigekassalt motiveeritult taotleda nimistu osa üleandmist ka käesoleva paragrahvi lõikes 3 sätestamata juhul, kui nimistu osa üleandmise taotlemisel järgitakse käesoleva paragrahvi lõike 4 punktides 2–5 sätestatud põhimõtteid ning nimistu osa üleandmine soodustab taotletavas teeninduspiirkonnas üldarstiabi osutamise üldist kättesaadavust ja korraldust. Taotluse esitamine ei ole lubatud, kui taotluse esitamise ajal toimub avalik konkurss taotluses nimetatud perearsti teeninduspiirkonnas nimistu moodustamise õiguse andmiseks.
 
-(6) Nimistu osa üleandmist taotlev perearst esitab Terviseametile järgmised dokumendid ja andmed:
+(6) Nimistu osa üleandmist taotlev perearst esitab Eesti Haigekassale järgmised dokumendid ja andmed:
 
 - 1) taotlus, milles märgitakse taotleja nimi, isikukood või selle puudumisel sünniaeg, elukoht, sidevahendite numbrid, perearsti tegevuskoha asukoht ja aadress, perearsti teeninduspiirkond;
 
@@ -42,4 +42,4 @@
 
 - 6) nimistu osa üleandmist taotleva perearsti nimistus registreeritud isikute kirjalik nõusolek enda registreerimiseks uues nimistus.
 
-(7) Terviseametil on nimistu osa üleandmise taotluse menetluses õigus nõuda täiendavate andmete või selgituste esitamist nimistu osa üleandmise vastavuse kohta käesolevas seaduses sätestatud põhimõtetele.
+(7) Eesti Haigekassal on nimistu osa üleandmise taotluse menetluses õigus nõuda täiendavate andmete või selgituste esitamist nimistu osa üleandmise vastavuse kohta käesolevas seaduses sätestatud põhimõtetele.
