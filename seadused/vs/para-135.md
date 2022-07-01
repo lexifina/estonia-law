@@ -1,3 +1,3 @@
-# § 135. Veterinaarkorralduse seaduse kehtetuks tunnistamine
+# § 135.
 
-Veterinaarkorralduse seadus tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
