@@ -60,6 +60,8 @@
 
 (6¹) Käesolevast seadusest tulenevate rahaliste kohustuste ja maksuhalduri määratud trahvide tasumisel ja tasaarvestamisel käesoleva paragrahvi lõikes 6 sätestatud korras ei arvestata käesoleva seaduse § 105 lõikes 1¹ määratud viisil tasutud summasid.
 
+(6²) Kohustusliku kogumispensioni makse tasutakse või tasaarvestatakse selleks määratud kontole kantud vahenditest makse tasumise tähtpäeval, arvestamata käesoleva paragrahvi lõike 6 esimeses lauses sätestatud kohustuste tekkimise järjekorda.
+
 (7) Käesoleva paragrahvi lõikes 6 sätestatud kohustuste täitmise järjekorda ei arvestata, kui maksuhalduri haldusaktist (§-d 95 ja 111) tuleneb erinev rahalise kohustuse tasumise tähtpäev. Sellisel juhul võetakse tasumisel aluseks maksuhalduri haldusaktis määratud tähtpäev.
 
 (8) Käesoleva paragrahvi lõikes 1 sätestatud kohustuse võib täita kolmanda isiku kaudu, kui maksuseaduses ei ole ette nähtud teisiti. Maksuhaldur on kohustatud kolmanda isiku poolt kohustuse täitmise vastu võtma (§ 106 lõige 8).
