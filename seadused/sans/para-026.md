@@ -1,9 +1,13 @@
-# § 26. Võlausaldaja avaldus saneerimiskava kinnitamata jätmiseks
+# § 26. Puudutatud isiku taotlus vastuvõetud saneerimiskava kinnitamata jätmiseks
 
-Võlausaldaja võib esitada kohtule käesoleva seaduse § 10 lõike 2 punktis 3 nimetatud tähtaja jooksul põhjendatud avalduse, milles palub jätta saneerimiskava kinnitamata, kui:
+(1) Saneerimiskava vastu hääletanud puudutatud isik võib esitada kohtule käesoleva seaduse § 10 lõike 2 punktis 3 nimetatud tähtaja jooksul põhjendatud taotluse, milles palub jätta saneerimiskava kinnitamata ja selgitab, milles seisneb tema õiguste oluline rikkumine, kui:
 
-- 1) ta on hääletanud saneerimiskava vastu;
+- 1) [Kehtetu]
 
-- 2) tema õigusi on saneerimiskava koostamise või saneerimiskava vastuvõtmise käigus oluliselt rikutud või
+- 1¹) ei ole järgitud käesoleva paragrahvi lõikes 2 nimetatud võlausaldajate huvide testi;
 
-- 3) saneerimiskava alusel koheldakse teda oluliselt halvemini võrreldes teiste võlausaldajatega või võrreldes teiste samasse rühma kuuluvate võlausaldajatega.
+- 2) esineb käesoleva seaduse § 28 lõikes 5 nimetatud muu asjaolu kava kinnitamata jätmiseks.
+
+- 3) [Kehtetu]
+
+(2) Võlausaldajate huvide testiga tuvastatakse, et ükski eriarvamusel olev võlausaldaja ei ole saneerimiskava kohaselt ebasoodsamas seisus, kui ta oleks pankrotimenetluse läbiviimisel ja pankrotiseaduses ettenähtud rahuldamisjärkude kohaldamise korral. Pankrotimenetluse kohta võrdlusandmete koostamisel lähtutakse sellest, et pankrotimenetlus viiakse läbi saneerimiskava esitamise seisuga, võttes arvesse ka raha väärtuse muutust ajas.

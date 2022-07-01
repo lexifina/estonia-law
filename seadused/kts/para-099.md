@@ -1,12 +1,14 @@
 # § 99. Aukohus
 
-(1) Aukohus moodustatakse vähemalt kaheksaliikmelisena viieks aastaks.
+(1) Aukohus moodustatakse vähemalt üheksaliikmelisena viieks aastaks.
 
-(2) Aukohtusse kuulub neli kohtutäiturit ja neli pankrotihaldurit.
+(2) Aukohtusse kuulub neli kohtutäiturit, neli kutsekogu liiget ja üks usaldusisik.
 
 (2¹) Valdkonna eest vastutav minister võib nimetada aukohtu liikmeks Justiitsministeeriumi esindaja.
 
-(3) Aukohtu liikmed valivad aukohtu esimehe kohtutäituritest või pankrotihalduritest liikmete seast.
+(2²) Usaldusisikust aukohtu liikme nimetab usaldusisikute nimekirjas olevatest isikutest valdkonna eest vastutav minister.
+
+(3) Aukohtu liikmed valivad aukohtu esimehe kohtutäituritest, pankrotihalduritest, saneerimisnõustajatest või usaldusisikutest liikmete seast.
 
 (4) Aukohus arutab asja vähemalt kolmeliikmelises koosseisus.
 

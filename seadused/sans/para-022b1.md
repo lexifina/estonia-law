@@ -1,0 +1,5 @@
+# § 22¹. Kestvuslepingust tulenevate kohustuste ümberkujundamine
+
+(1) Saneerimiskavaga võib ette näha, et ettevõtja poolt enne saneerimisavalduse esitamist sõlmitud krediidileping või muu kestvusleping, millest tuleneb ettevõtjale varalisi kohustusi, mis muutuvad sissenõutavaks pärast saneerimisavalduse esitamist, lõpeb saneerimiskava kinnitamisel. Lepingu lõppemisel on samad tagajärjed, mis lepingu erakorralisel ülesütlemisel ettevõtjast tuleneva asjaolu tõttu. Lepingu lõppemise tagajärjel tekkivad ettevõtja kohustused saab saneerimiskavaga ümber kujundada.
+
+(2) Kui soovitakse ümber kujundada liisingulepingust tulenevaid kohustusi, võib saneerimiskavaga ette näha, et kui liisinguese on vajalik ettevõtja tegevuse jätkamiseks ja saneerimismenetluse läbiviimiseks, võib liisingulepingu lõpetamise asemel ümber kujundada sellest tulenevad ettevõtja varalised kohustused, mis muutuvad sissenõutavaks ühe aasta jooksul saneerimiskava kinnitamisest arvates. Neid kohustusi saab ümber kujundada üksnes selliselt, et kohustuste täitmise tähtaega pikendatakse ühe aasta võrra saneerimiskava kinnitamisest arvates.

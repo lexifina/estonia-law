@@ -2,4 +2,6 @@
 
 (1) Koja põhikiri võetakse vastu ning seda muudetakse ametikogu ja kutsekogu otsusega. Põhikirja või selle muutmise eelnõu kooskõlastatakse enne vastuvõtmist Justiitsministeeriumiga.
 
-(2) Koja põhikirjas sätestatakse koja organite töökorraldus, organite ja koja liikmete vahelised õigussuhted, koja asjaajamise ja majandamise kord ning reguleeritakse teisi koja tegevusega seonduvaid küsimusi.
+(2) Koja põhikirjas sätestatakse koja organite, välja arvatud
+
+metoodikakomisjoni töökorraldus, organite ja koja liikmete vahelised õigussuhted, koja asjaajamise ja majandamise kord ning reguleeritakse teisi koja tegevusega seonduvaid küsimusi.

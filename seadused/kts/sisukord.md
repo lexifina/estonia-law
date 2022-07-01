@@ -44,6 +44,8 @@
 
   - 4. jaotis Eksamikomisjon
 
+  - 4¹. jaotis Metoodikakomisjon
+
   - 5. jaotis Revisjonikomisjon
 
   - 6. jaotis Aukohus

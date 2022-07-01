@@ -38,16 +38,16 @@
 
 - 1) valib ja kutsub vajaduse korral enne tähtaja lõppemist tagasi kutsekogu juhatuse;
 
-- 2) valib kaks pankrotihaldurit revisjonikomisjoni töös osalemiseks;
+- 2) valib kaks kutsekogu liiget revisjonikomisjoni töös osalemiseks;
 
-- 3) valib neli pankrotihaldurit aukohtu töös osalemiseks;
+- 3) valib neli kutsekogu liiget aukohtu töös osalemiseks;
 
-- 4) valib kolm pankrotihaldurit ja kaks pankrotihaldurite asendusliiget eksamikomisjoni töös osalemiseks;
+- 4) valib kolm kutsekogu liiget ja kaks kutsekogu liikmete asendusliiget eksamikomisjoni töös osalemiseks;
 
-- 5) kehtestab pankrotihaldurite liikmemaksu suuruse;
+- 5) kehtestab pankrotihaldurite ja saneerimisnõustajate liikmemaksu suuruse;
 
-- 6) kehtestab pankrotihaldurite hea kutsetava;
+- 6) kehtestab pankrotihaldurite ja saneerimisnõustajate hea kutsetava;
 
-- 7) annab juhiseid pankrotihaldurite kutsepraktika ühtlustamiseks;
+- 7) annab juhiseid pankrotihaldurite ja saneerimisnõustajate kutsepraktika ühtlustamiseks;
 
 - 8) otsustab teisi seaduses ja koja põhikirjas ettenähtud küsimusi.

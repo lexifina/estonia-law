@@ -5,3 +5,5 @@
 (2) Kohus küsib saneerimismenetluse lõpetamise otsustamisel ettevõtjalt selgitust tema tegevuse kohta.
 
 (3) Kohus võib küsida saneerimisnõustajalt hinnangut ettevõtja tegevuse kohta.
+
+(4) Käesoleva paragrahvi lõikes 1 sätestatud alusel tehtud kohtumääruse peale võib ettevõtja esitada määruskaebuse. Ringkonnakohtu määruse peale määruskaebuse kohta võib esitada määruskaebuse.

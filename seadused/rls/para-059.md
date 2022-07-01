@@ -14,9 +14,9 @@
 
 (7) Avalduse esitamisel hagita perekonnaasjas ja piiratud teovõimega täisealisele isikule eestkostja määramise asjas tasutakse riigilõivu 10 eurot.
 
-(8) Võlgniku, tema surma korral pärandvara suhtes pärija, testamenditäitja või pärandi hooldaja pankrotiavalduse, füüsilise isiku võlgade ümberkujundamise avalduse või töötaja poolt tööandja vastu pankrotiavalduse esitamisel tööõigussuhtest tuleneva nõude alusel tasutakse riigilõivu 10 eurot.
+(8) Võlgniku pankrotiavalduse või maksejõuetusavalduse, tema surma korral pärandvara suhtes pärija, testamenditäitja või pärandi hooldaja pankrotiavalduse, või töötaja poolt tööandja vastu pankrotiavalduse või maksejõuetusavalduse esitamisel tööõigussuhtest tuleneva nõude alusel tasutakse riigilõivu 10 eurot.
 
-(9) Saneerimisavalduse ja võlausaldaja pankrotiavalduse esitamisel tasutakse riigilõivu 420 eurot.
+(9) Saneerimisavalduse ja võlausaldaja pankrotiavalduse või maksejõuetusavalduse esitamisel tasutakse riigilõivu 420 eurot.
 
 (10) Kohtutäituri otsuse peale kaebuse ja notari ametitoimingu tegemise taotluse esitamisel või käesoleva paragrahvi lõigetes 7 ja 8 nimetamata pankrotimenetlusega seotud avalduse või kaebuse esitamisel hagita menetluses, sealhulgas võlausaldaja avalduse esitamisel, ajutise halduri tasu ning kulutuste ja pankrotimenetluse kulude katteks deposiiti tasutud summa tagasinõudmiseks tasutakse riigilõivu 15 eurot.
 

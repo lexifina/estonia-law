@@ -1,6 +1,6 @@
 # § 97. Täiendusõpe
 
-(1) Täiendusõppe kohustuse täitmist kontrollib eksamikomisjon kord viie aasta jooksul (edaspidi hindamisperiood). Nõuded täiendusõppele ja täiendusõppe mahu kehtestab valdkonna eest vastutav minister määrusega.
+(1) Kohtutäituri, pankrotihalduri ja saneerimisnõustaja täiendusõppe kohustuse täitmist kontrollib eksamikomisjon kord viie aasta jooksul (edaspidi hindamisperiood). Nõuded täiendusõppele ja täiendusõppe mahu kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Eksamikomisjon saadab vähemalt kaks kuud enne hindamisperioodi lõppemist isikule teate hindamisperioodi lõppemise kohta ning selgitab, millised andmed ja milliseks tähtpäevaks tuleb täiendusõppe kohustuse täitmise kohta esitada.
 
@@ -10,4 +10,4 @@
 
 (5) Kui kohtutäitur või kohtutäituri abi ei ilmu mõjuva põhjuseta korduseksamile või ei soorita seda, esitab ametikogu juhatus valdkonna eest vastutavale ministrile ettepaneku kohtutäituri ametist tagandamiseks või kustutab kohtutäituri abi käesoleva seaduse §-s 24 nimetatud nimekirjast.
 
-(6) Kui pankrotihaldur ei ilmu mõjuva põhjuseta eksamile või ei soorita eksamit kahel katsel, esitab eksamikomisjon pankrotihaldurite kutsekogu juhatusele ettepaneku isikult pankrotihalduri kutse äravõtmiseks.
+(6) Kui pankrotihaldur või saneerimisnõustaja ei ilmu mõjuva põhjuseta eksamile või ei soorita eksamit kahel katsel, esitab eksamikomisjon kutsekogu juhatusele ettepaneku isikult pankrotihalduri või saneerimisnõustaja kutse äravõtmiseks.

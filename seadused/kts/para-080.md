@@ -4,4 +4,4 @@
 
 (2) Ametikogusse kuuluvad kõik kohtutäiturid.
 
-(3) Kutsekogusse kuuluvad kõik pankrotihaldurid.
+(3) Kutsekogusse kuuluvad kõik pankrotihaldurid ja saneerimisnõustajad.

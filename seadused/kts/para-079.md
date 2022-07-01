@@ -16,6 +16,8 @@
 
 - 7) revisjonikomisjon;
 
-- 8) aukohus.
+- 8) aukohus;
+
+- 9) metoodikakomisjon.
 
 (2) Koja eestseisusel on õigus moodustada komisjone koja pädevusse kuuluvate ülesannete täitmiseks.

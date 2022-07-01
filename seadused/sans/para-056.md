@@ -1,0 +1,5 @@
+# § 56. Saneerimisnõustajate nimetamise ja koja kutsekogu liikmeks saamise erisused
+
+(1) Käesoleva seaduse § 15 lõikeid 3 ja 4 rakendatakse alates 2024. aasta 1. juulist. Kuni selle ajani kohaldatakse käesoleva seaduse kuni 2022. aasta 30. juunini kehtinud redaktsiooni § 15 lõikeid 3, 4 ja 7. Kohus hindab, et isikul on vajalikud erialased teadmised oma ülesannete täitmiseks, seejuures võib isik olla asjakohase koolituse, kvalifikatsiooni ja erialased teadmised omandanud ka kutsealal töötamise käigus.
+
+(2) Saneerimisnõustajana tegutsemise õiguse saamiseks ei pea sooritama saneerimisnõustaja eksamit ega läbima väljaõpet isik, kes on viimase viie aasta jooksul olnud saneerimisnõustajaks vähemalt kolmes saneerimismenetluses. Arvesse ei võeta menetlusi, kus saneerimisnõustaja vabastati käesoleva seaduse § 19 lõike 1 punkti 3 või 4 alusel. Saneerimisnõustajana tegutsemise õiguse saab isik koja kutsekogu liikmeks vastuvõtmisega. Isik võetakse koja kutsekogu liikmeks tema kirjaliku avalduse alusel. Isik võib avalduse esitada kuni 2024. aasta 30. juunini.

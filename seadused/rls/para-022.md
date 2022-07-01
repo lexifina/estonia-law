@@ -48,7 +48,7 @@
 
 - 4) eestkosteasutus vanema õiguste äravõtmise, alaealisele isikule eestkostja määramise või muu tema pädevuses oleva lapse huvides esitatud avalduse esitamisel;
 
-- 5) maksuhaldur pankrotiavalduse või muu pankrotimenetlusega seotud avalduse esitamisel ja maksusumma määramise asjas;
+- 5) maksuhaldur pankrotiavalduse või maksejõuetusavalduse või muu pankrotimenetlusega seotud avalduse esitamisel ja maksusumma määramise asjas;
 
 - 5¹) pankrotihaldur tagasivõitmise hagi esitamisel;
 

@@ -1,6 +1,6 @@
 # § 12. Saneerimisteade
 
-(1) Saneerimisnõustaja teavitab viivitamata võlausaldajaid saneerimismenetluse algatamisest ja nende nõuete suurusest, mis neil võlanimekirja kohaselt ettevõtja vastu on. Selleks edastab ta neile saneerimisteate.
+(1) Saneerimisnõustaja avaldab saneerimismenetluse algatamise kohta teate väljaandes Ametlikud Teadaanded. Saneerimisnõustaja edastab saneerimisteate võlausaldajale, kelle nõuet soovitakse saneerimiskavaga ümber kujundada, ja teavitab teda saneerimismenetluse algatamisest, võlausaldaja nõude suurusest, mis tal võlanimekirja kohaselt ettevõtja vastu on, sealhulgas sellest, kas tema nõue on pandiga tagatud ja millises ulatuses, ning võlausaldaja suhtes kohalduvatest saneerimismenetluse algatamise tagajärgedest.
 
 (2) Saneerimisteates peavad olema vähemalt järgmised andmed:
 
@@ -8,14 +8,14 @@
 
 - 2) saneerimisnõustaja nimi või nimetus ja kontaktandmed;
 
-- 3) võlausaldaja põhi- ja kõrvalnõude suurus ettevõtja raamatupidamise alusel saneerimismenetluse algatamise seisuga ja kas nõue on pandiga tagatud;
+- 3) võlanimekirjas esitatud võlausaldaja nõude suuruse ja tagatusega tutvumise võimalused;
 
-- 4) tähtaeg, mille jooksul võlausaldaja peab käesoleva lõike punktis 3 nimetatud nõudega mittenõustumisest saneerimisnõustajat teavitama, ja teavitamata jätmise tagajärjed;
+- 4) tähtaeg, mille jooksul võlausaldaja peab võlanimekirjas nimetatud nõudega mittenõustumisest saneerimisnõustajat teavitama, ja teavitamata jätmise tagajärjed;
 
-- 5) käesoleva seaduse § 11 lõikest 1 tulenevad saneerimismenetluse algatamise tagajärjed;
+- 5) käesoleva seaduse §-st 11 tulenevad üldised saneerimismenetluse algatamise tagajärjed;
 
 - 6) saneerimiskava vastuvõtmise ja kohtule kinnitamiseks esitamise tähtaeg.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 4 nimetatud tähtaja pikkus ei või olla lühem kui kaks nädalat ja pikem kui neli nädalat.
 
-(4) Saneerimisteate posti teel kättetoimetamisel saadetakse saneerimisteade võlanimekirjas märgitud aadressil. Kui see erineb võlausaldaja registrijärgsest aadressist, saadetakse saneerimisteade ka registrijärgsel aadressil.
+(4) [Kehtetu]

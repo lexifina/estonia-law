@@ -1,19 +1,23 @@
 # § 31. Ekspert
 
-(1) Määruses, millega kohus võtab menetlusse ettevõtja avalduse kinnitada saneerimiskava, mille võlausaldajad on jätnud vastu võtmata, nimetab kohus vähemalt kaks eksperti, kes annavad saneerimiskavale hinnangu.
+(1) [Kehtetu]
 
-(2) Eksperdina võib tegutseda;
+(2) [Kehtetu]
 
-- 1) pädev ja suurte majandusalaste kogemustega audiitor või pankrotihaldur;
+(3) [Kehtetu]
 
-- 2) muu füüsiline isik, kes on aus ja kõlbeline ning valdab kõnes ja kirjas eesti keelt, kellel on head majandus- ja vajalikud õigusteadmised ning kes on omandanud vähemalt riiklikult tunnustatud magistrikraadi, sellele vastava kvalifikatsiooni Eesti Vabariigi haridusseaduse § 28 lõike 2² tähenduses või sellele vastava välisriigi kvalifikatsiooni;
+(4) [Kehtetu]
 
-- 3) investeerimisühing või krediidiasutus.
-
-(3) Kui saneerimisnõustajana tegutseb käesoleva paragrahvi lõike 2 punktis 3 nimetatud isik, teatab ta kohtule selle füüsilise isiku nime ja kontaktandmed, kes tema nimel saneerimisnõustaja ülesandeid täidab või ülesande täitmist korraldab. See füüsiline isik peab vastama käesoleva paragrahvi lõike 2 punktis 2 sätestatud tingimustele.
-
-(4) Ekspert või käesoleva paragrahvi lõike 3 kohaselt eksperdi ülesandeid täitev isik ei tohi olla kohtu töötaja ning peab olema sõltumatu ettevõtjast ja saneerimismenetluse osalisest.
+(4¹) Kohus võib menetlusosalise taotlusel või omal algatusel küsida saneerimismenetluses tähtsate ja eriteadmisi nõudvate asjaolude väljaselgitamiseks, eelkõige ettevõtte väärtuse hindamiseks, eksperdi arvamust.
 
 (5) Eksperdile kohaldatakse tsiviilkohtumenetluse seadustikus eksperdi kohta sätestatut, arvestades käesolevast seadusest tulenevaid erisusi.
 
-(6) Eksperdi määramiseks on vajalik isiku nõusolek.
+(5¹) Eksperdi nimetamisel märgib kohus määruses summa, mille ettevõtja peab tasuma eksperdi tasu ja kulutuste katteks deposiidina selleks ettenähtud kontole, ja tasumise tähtaja. Kui taotluse on esitanud puudutatud isik, teeb kohus deposiidi tasumise kohustuslikuks temale.
+
+(5²) Kui eksperdi tasu ja kulutuste katteks kohtu määratud summa deposiidina on jäetud selleks ettenähtud kontole tähtpäevaks tasumata, jätab kohus taotluse rahuldamata. Kui summa jätab tasumata ettevõtja, lõpetab kohus saneerimismenetluse.
+
+(5³) Kui kohus nimetab eksperdi puudutatud isiku taotluse alusel, võib kohus jätta eksperdi määramisega seotud menetluskulud taotluse esitanud puudutatud isiku kanda, kui puudutatud isik on esitanud teadvalt põhjendamatu taotluse.
+
+(5⁴) Käesoleva paragrahvi lõikes 5³ sätestatud alusel tehtud kohtumääruse peale võib taotluse esitanud puudutatud isik esitada määruskaebuse.
+
+(6) [Kehtetu]

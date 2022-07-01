@@ -16,7 +16,7 @@
 
 - 3) halduskohtu tehtud esialgse õiguskaitse määruse jõustumisel;
 
-- 4) saneerimismääruse jõustumisel või võlgade ümberkujundamise avalduse menetlusse võtmise määruse jõustumisel.
+- 4) saneerimismääruse jõustumisel või maksejõuetusavalduse menetlusse võtmise määruse jõustumisel.
 
 (6) Uue sundtäitmise aegumistähtaja kulgemist hakatakse arvestama tähtaja katkemise aluse äralangemise aastale järgneva aasta 1. jaanuarist.
 
