@@ -58,7 +58,9 @@
 
 - 8) kui ettevõtlusega tegelev välisriigi isik on määranud maksuesindaja (§ 20), siis selle maksuesindaja maksukohustuslasena registreerimise number, nimi ja aadress ning viide käesoleva seaduse § 20 lõikele 6 või nõukogu direktiivi 2006/112/EÜ artiklile 204;
 
-- 9) käesoleva paragrahvi lõike 5 alusel arve koostamisel märge „endale arve koostamine”.
+- 9) käesoleva paragrahvi lõike 5 alusel arve koostamisel märge „endale arve koostamine”;
+
+- 10) kassapõhise käibemaksuarvestuse erikorra (§ 44) rakendamise puhul märge „kassapõhine käibemaksuarvestus”.
 
 (8¹) Käesoleva paragrahvi lõike 8 punktides 1, 3–5 ja 8 nimetatud viited võib asendada muu selge ja üheselt mõistetava märkega.
 

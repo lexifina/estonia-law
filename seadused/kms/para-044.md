@@ -8,7 +8,7 @@
 
 (4) Erikorda rakendava maksukohustuslase poolt kauba tasuta võõrandamise korral on käibe tekkimise ajaks päev, kui kaup saajale lähetatakse või kättesaadavaks tehakse.
 
-(5) Kui erikorda rakendavast maksukohustuslasest sõltumatul põhjusel ei ole võõrandatud kauba või osutatud teenuse eest kauba lähetamisele või kättesaadavaks tegemisele või teenuse osutamisele järgnenud kahe kalendrikuu jooksul tasutud, on käibe tekkimise ajaks kauba lähetamisele või kättesaadavaks tegemisele või teenuse osutamisele järgneva kolmanda kalendrikuu esimene päev.
+(5) [Kehtetu]
 
 (6) Kui lähetatud kaupade ja osutatud teenuste eest ei ole tasutud ning erikorda rakendav maksukohustuslane kustutatakse maksukohustuslaste registrist, siis loetakse käive toimunuks maksustamisperioodil, mille eest viimane käibedeklaratsioon kuulub esitamisele.
 
@@ -28,8 +28,8 @@
 
 - 3) teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele käesoleva seaduse § 10 lõike 4 punktis 9 nimetatud sellise teenuse osutamine, mille käibe tekkimise koht ei ole Eesti;
 
-- 4) ettevõtlusega tegelevalt välisriigi isikult sellise teenuse saamine, mille käibe tekkimise koht on Eesti;
+- 4) ettevõtlusega tegelevalt välisriigi isikult sellise teenuse saamine, mille käibe tekkimise koht on Eesti.
 
-- 5) käive, kauba soetamine ja teenuse saamine, kui kauba või teenuse eest tasumine toimub lepingu, näiteks liisingulepingu alusel kauba lähetamisele või teenuse osutamisele järgneva pikema perioodi jooksul kui kolm kalendrikuud.
+- 5) [Kehtetu]
 
 (12) [Kehtetu]

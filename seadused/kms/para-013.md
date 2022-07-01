@@ -1,6 +1,6 @@
 # § 13. Imporditava kauba maksustatav väärtus
 
-(1) Imporditava kauba maksustatava väärtuse, välja arvatud käesoleva paragrahvi lõigetes 3–6 käsitletud juhtudel, moodustavad tolliseadustiku kohane kauba tolliväärtus ja kõik importimisel tasumisele kuuluvad maksud (edaspidi impordimaksud) ning muud kauba sihtkohta toimetamisega seotud kulud, sealhulgas tolliväärtusesse arvamata vahendustasu, pakkimis-, veo- ja kindlustuskulud kuni esimese sihtkohani Eesti territooriumil.
+(1) Imporditava kauba maksustatava väärtuse, välja arvatud käesoleva paragrahvi lõigetes 3–6 käsitletud juhtudel, moodustavad tolliseadustiku kohane kauba tolliväärtus ja kõik importimisel tasumisele kuuluvad maksud (edaspidi impordimaksud) ning tolliväärtusesse arvamata kaubaveoteenuse, kaubaveo korraldamise teenuse ja kaubaveoga seotud kõrvalteenuste kulud kuni esimese sihtkohani Eesti territooriumil ja kulud seoses kauba toimetamisega teise ühenduses asuva sihtkohani, kui see koht on importimise ajal teada.
 
 (2) Esimene sihtkoht Eesti territooriumil on kaubaveo saatedokumendile või muule dokumendile, mille alusel kaupa imporditakse, märgitud koht. Kui seda ei ole märgitud, siis loetakse esimeseks sihtkohaks veose esimene laadimiskoht Eesti territooriumil.
 

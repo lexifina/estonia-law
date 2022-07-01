@@ -28,9 +28,9 @@
 
 - 5²) kaup, mis võõrandatakse Euroopa Komisjonile või liidu õiguse alusel asutatud ametile või asutusele talle liidu õigusega antud ülesannete täitmise korral COVID-19 pandeemiale reageerimiseks, välja arvatud juhul, kui nimetatud kaup soetatakse tasu eest edasimüügiks;
 
-- 6) kaup, mis võõrandatakse ja toimetatakse teise liikmesriiki, mis on Põhja-Atlandi Lepingu Organisatsiooni (edaspidi NATO) liikmesriik, mis tahes muu NATO liikmesriigi relvajõudude või nendega kaasas oleva tsiviilkoosseisu ametikohustuste täitmiseks, kui need relvajõud osalevad ühises kaitsetegevuses, või rahvusvahelisele sõjalisele peakorterile;
+- 6) kaup, mis võõrandatakse ja toimetatakse teise liikmesriiki mis tahes muu liikmesriigi relvajõudude või nendega kaasas oleva tsiviilkoosseisu ametikohustuste täitmiseks, kui nimetatud relvajõud osalevad kaitsetegevuses, millega rakendatakse ühise julgeoleku- ja kaitsepoliitika raames liidu meetmeid, või teise liikmesriiki, mis on Põhja-Atlandi Lepingu Organisatsiooni (edaspidi NATO) liikmesriik, mis tahes muu NATO liikmesriigi relvajõudude või nendega kaasas oleva tsiviilkoosseisu ametikohustuste täitmiseks, kui need relvajõud osalevad ühises kaitsetegevuses, või rahvusvahelisele sõjalisele peakorterile;
 
-- 6¹) kaup, mis võõrandatakse Eestis asuvale rahvusvahelisele sõjalisele peakorterile, kui maksusoodustus on ette nähtud Riigikogus ratifitseeritud välislepingus, või ühises kaitsetegevuses osaleva NATO liikmesriigi, välja arvatud Eesti relvajõududele ja nendega kaasas olevale tsiviilkoosseisule ametikohustuste täitmiseks;
+- 6¹) kaup, mis võõrandatakse Eestis asuvale rahvusvahelisele sõjalisele peakorterile, kui maksusoodustus on ette nähtud Riigikogus ratifitseeritud välislepingus, või ühises kaitsetegevuses osaleva NATO liikmesriigi või ühise julgeoleku- ja kaitsepoliitika raames liidu meetmete rakendamiseks ellu viidavas kaitsetegevuses osaleva liikmesriigi, välja arvatud Eesti relvajõududele ja nendega kaasas olevale tsiviilkoosseisule ametikohustuste täitmiseks;
 
 - 7) [Kehtetu]
 
@@ -68,11 +68,13 @@
 
 - 7) vahendamisteenus, kui vahendatakse tehingut, mille käive tekib ühendusevälises riigis, või käesoleva paragrahvi lõike 3 punktides 1, 3–6 ja 10 nimetatud kaupa või käesoleva lõike punktides 2–4, 6, 9, 10, 12 ja 14 sätestatud teenust;
 
-- 8) välistransiidi tolliprotseduuril oleva kauba veoteenus, sellise kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused, kui see vedu moodustab osa veost, mis algab või lõpeb liiduvälises riigis;
+- 8) [Kehtetu]
 
-- 9) kauba eksportimiseks osutatav kaubaveoteenus, kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused;
+- 9) kauba toimetamiseks väljapoole liidu tolliterritooriumi või ühendusevälisesse riiki, mis on liidu tolliterritooriumi osa, osutatav kaubaveoteenus, kaubaveo korraldamise teenus ja sellise kaubaveoga seotud kõrvalteenused, kui neid osutatakse kaubasaatjale või -saajale;
 
-- 10) kauba importimiseks osutatav kaubaveoteenus, kaubaveo korraldamise teenus ning sellise kaubaveoga seotud kõrvalteenused, kui nimetatud teenuste kulu on arvatud imporditava kauba maksustatava väärtuse hulka;
+- 10) kauba importimiseks osutatav kaubaveoteenus, kaubaveo korraldamise teenus, sellise kaubaveoga seotud kõrvalteenused, välja arvatud kindlustusteenus, ja sellise kauba teise ühenduses asuva sihtkohani toimetamisega seotud teenus, kui nimetatud teenuste kulu arvatakse imporditava kauba maksustatava väärtuse hulka ja neid osutatakse kaubasaatjale või -saajale;
+
+- 10¹) käesoleva paragrahvi lõike 3 punktis 8 nimetatud tolliprotseduurile suunatava või ajutiselt ladustatava liiduvälise kauba veoteenus, kaubaveo korraldamise teenus ja sellise kaubaveoga seotud kõrvalteenused, välja arvatud kindlustusteenus, kui neid osutatakse kaubasaatjale või -saajale;
 
 - 11) kauba vedu Assooridele või Madeirale või sealt Eestisse või teise liikmesriiki;
 
@@ -94,7 +96,7 @@
 
 (5¹) Käesoleva paragrahvi lõike 3 punktides 5–6¹ ning lõike 4 punktides 14–14² ja 16 nimetatud juhtudel on nullprotsendise käibemaksumääraga maksustatavat käivet tõendav dokument nõukogu rakendusmäärusega (EL) nr 282/2011, millega sätestatakse ühist käibemaksusüsteemi käsitleva direktiivi 2006/112/EÜ rakendusmeetmed (ELT L 77, 23.03.2011, lk 1–22), kehtestatud käibemaksuvabastustõend.
 
-(5²) Käesoleva paragrahvi lõike 3 punktides 5¹, 5² ja 6¹ ning lõike 4 punktides 14¹, 14² ja 16 nimetatud juhtudel kinnitab Eestis asuva liidu institutsiooni või liidu õiguse alusel asutatud ameti või asutuse ja ühises kaitsetegevuses osaleva NATO liikmesriigi relvajõudude ja nendega kaasas oleva tsiviilkoosseisu ning rahvusvahelise sõjalise peakorteri õigust nullprotsendise käibemaksumääraga kauba soetamiseks või teenuse saamiseks käesoleva paragrahvi lõikes 5¹ nimetatud käibemaksuvabastustõendil valdkonna eest vastutav minister või tema volitatud ametnik.
+(5²) Käesoleva paragrahvi lõike 3 punktides 5¹, 5² ja 6¹ ning lõike 4 punktides 14¹, 14² ja 16 nimetatud juhtudel kinnitab Eestis asuva liidu institutsiooni või liidu õiguse alusel asutatud ameti või asutuse ja ühises kaitsetegevuses osaleva NATO liikmesriigi relvajõudude või ühise julgeoleku- ja kaitsepoliitika raames liidu meetmete rakendamiseks ellu viidavas kaitsetegevuses osaleva liikmesriigi relvajõudude ja nendega kaasas oleva tsiviilkoosseisu ning rahvusvahelise sõjalise peakorteri õigust nullprotsendise käibemaksumääraga kauba soetamiseks või teenuse saamiseks käesoleva paragrahvi lõikes 5¹ nimetatud käibemaksuvabastustõendil valdkonna eest vastutav minister või tema volitatud ametnik.
 
 (6) Sõltumata käesoleva paragrahvi lõike 3 punktis 1 sätestatust, kohaldatakse nullprotsendilise käibemaksumäära asemel maksuvabastust järgmistel juhtudel:
 

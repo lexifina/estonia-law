@@ -25,3 +25,5 @@
 (8) Kauba importimise korral arvatakse sisendkäibemaks maha maksustamisperioodil, millal toll on kauba vabastanud. Muudel juhtudel arvatakse sisendkäibemaks maha maksustamisperioodil, millal kaup või teenus on käesoleva seaduse § 11 kohaselt soetatud või saadud.
 
 (9) Soetatud kauba või saadud teenuse ja selle kohta väljastatud arve saamisel eri maksustamisperioodidel arvatakse sisendkäibemaks maha maksustamisperioodil, mil kauba võõrandajal või teenuse osutajal tekkis käive käesoleva seaduse § 11 kohaselt. Kui maksustamisperioodi käibedeklaratsiooni esitamise ajaks ei ole sisendkäibemaksu mahaarvamise aluseks olevat arvet saadud, arvatakse sisendkäibemaks maha maksustamisperioodil, mil arve saadakse.
+
+(10) Kassapõhist käibemaksuarvestuse erikorda rakendavalt maksukohustuslaselt kauba soetamise või teenuse saamise korral arvatakse sisendkäibemaks maha maksustamisperioodil, mil kassapõhist erikorda rakendaval maksukohustuslasel tekib selle kauba või teenuse käive.

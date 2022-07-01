@@ -32,10 +32,12 @@
 
 (4) Käesoleva seaduse § 3 lõike 6 punktis 3 nimetatud isik tasub valdkonna eest vastutava ministri kehtestatud korra kohaselt käibemaksu maksuhaldurile kümne kalendripäeva jooksul teisest liikmesriigist soetatud uue transpordivahendi Eestisse toimetamise päevast arvates, kuid mitte hiljem kui transpordivahendi registreerimise päevaks.
 
-(5) Käesoleva seaduse § 3 lõike 6 punktis 4 nimetatud isik tasub käibemaksu alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses sätestatud aktsiisi maksmise korra kohaselt.
+(5) Käesoleva seaduse § 3 lõike 6 punktis 4 nimetatud isik tasub käibemaksu aktsiisikauba teisest liikmesriigist soetamisel alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduses sätestatud aktsiisi tasumise tähtpäevaks.
 
-(5¹) Käesoleva seaduse § 3 lõike 6 punktides 5 ja 6 nimetatud isik, kes ei ole maksukohustuslane, esitab andmed kauba kohta tollideklaratsiooni vormil ja maksab käibemaksu tollialastes õigusaktides sätestatud korra kohaselt, arvestades vajalike erisustega.
+(5¹) Käesoleva seaduse § 3 lõike 6 punktides 5 ja 6 nimetatud isik, kes ei ole registreeritud maksukohustuslasena, tasub käibemaksu ilma kauba võõrandamiseta maksuladustamise lõpetamisel või aktsiisikauba aktsiisilaost väljatoimetamisel.
 
 (6) Käibemaks laekub riigieelarvesse.
 
 (7) Maksukohustuslasena või piiratud maksukohustuslasena registreerimata isiku poolt uue transpordivahendi ühendusesisesel soetamisel käibemaksu tasumise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
+
+(8) Maksukohustuslasena või piiratud maksukohustuslasena registreerimata isiku poolt aktsiisikauba teisest liikmesriigist soetamisel ja maksukohustuslasena registreerimata isiku poolt ilma kauba võõrandamiseta kauba maksuladustamise lõpetamisel või aktsiisikauba aktsiisilaost väljatoimetamisel käibemaksu deklareerimise ja tasumise korra kehtestab valdkonna eest vastutav minister määrusega.
