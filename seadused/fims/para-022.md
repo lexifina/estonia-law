@@ -1,0 +1,7 @@
+# § 22. Kestvuslepingust tulenevate kohustuste ümberkujundamine
+
+(1) Ümberkujundamiskavaga võib ette näha, et võlgniku poolt enne maksejõuetusavalduse esitamist sõlmitud krediidileping või muu kestvusleping, millest tuleneb võlgnikule rahalisi kohustusi, mis muutuvad sissenõutavaks pärast maksejõuetusavalduse esitamist, lõpeb ümberkujundamiskava kinnitamisel. Lepingu lõppemisel on samad tagajärjed, mis lepingu erakorralisel ülesütlemisel võlgnikust tuleneva asjaolu tõttu. Lepingu lõppemise tagajärjel tekkivad võlgniku kohustused saab ümberkujundamiskavaga eelnevalt ümber kujundada.
+
+(2) Ümberkujundamiskavaga võib ette näha, et käesoleva paragrahvi lõikes 1 nimetatud krediidilepingu lõpetamise asemel kujundatakse ümber sellest tulenevad võlgniku rahalised kohustused, mis muutuvad sissenõutavaks ühe aasta jooksul ümberkujundamiskava kinnitamisest arvates. Neid kohustusi saab ümber kujundada üksnes selliselt, et kohustuste täitmise tähtaega pikendatakse või võimaldatakse võlgnikule kohustuste täitmist osamaksetena.
+
+(3) Kui käesoleva paragrahvi lõikes 2 sätestatud viisil soovitakse ümber kujundada liisingulepingust tulenevaid kohustusi, võib võlausaldajaks olev liisinguandja ühe nädala jooksul ümberkujundamiskava kinnitamisest arvates lepingu erakorraliselt üles öelda. Selliseks puhuks võib ümberkujundamiskavas ette näha ka lepingu erakorralise ülesütlemise tagajärjel tekkivate nõuete ümberkujundamise, muu hulgas kohustuste vähendamise.

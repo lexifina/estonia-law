@@ -1,0 +1,5 @@
+# § 83. Tulundusühistuseaduse muutmine
+
+Tulundusühistuseaduse § 55 lõige 6 muudetakse ja sõnastatakse järgmiselt:
+
+„(6) Kui tulundusühistu majandusolukord on halvenenud ja maksejõuetuse tekkimine tulevikus on tõenäoline, peab juhatus astuma samme majanduslike raskuste ületamiseks, oma likviidsuse taastamiseks, kasumlikkuse parandamiseks ja jätkusuutliku majandamise tagamiseks, sealhulgas kaaluma saneerimisavalduse esitamist. Kui ühistu on maksejõuetu ning maksejõuetus ei ole tema majanduslikust olukorrast tulenevalt ajutine, peab juhatus viivitamata, hiljemalt 20 päeva möödumisel maksejõuetuse ilmnemisest esitama kohtule ühistu pankrotiavalduse. Pärast maksejõuetuse ilmnemist ei või juhatuse liikmed teha ühistu eest makseid, välja arvatud maksed, mille tegemine maksejõuetuse olukorras on kooskõlas korraliku ettevõtja hoolsusega. Juhatuse liikmed on solidaarselt kohustatud ühistule hüvitama pärast maksejõuetuse ilmnemist ühistu poolt tehtud maksed, mille tegemine vaadeldavas olukorras ei olnud kooskõlas korraliku ettevõtja hoolsusega. Juhatuse liikmete vastutusele kohaldatakse käesoleva seaduse §-s 63¹ sätestatut.”.
