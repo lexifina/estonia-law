@@ -1,6 +1,6 @@
 # § 78⁶. Ravimi kõrvaltoime
 
-(1) Ravimi kõrvaltoime on igasugune kahjulik ja soovimatu toime, mis kaasneb ravimi kasutamisega tavapärastel või müügiloa tingimustes nimetamata kasutusaladel, ravivea, ravimi väär- või kuritarvitamise korral või ravimiga töökeskkonnas kokkupuutumisel ning mille puhul ei saa välistada põhjuslikku seost ravimi ja kõrvaltoime vahel. Veterinaarravimi kõrvaltoimeks loetakse ka kõrvaltoimet, mis avaldub inimesel pärast kokkupuudet veterinaarravimiga, sealhulgas jääkidega loomsetes toiduainetes.
+(1) Ravimi kõrvaltoime on igasugune kahjulik ja soovimatu toime, mis kaasneb ravimi kasutamisega tavapärastel või müügiloa tingimustes nimetamata kasutusaladel, ravivea, ravimi väär- või kuritarvitamise korral või ravimiga töökeskkonnas kokkupuutumisel ning mille puhul ei saa välistada põhjuslikku seost ravimi ja kõrvaltoime vahel.
 
 (2) Ravimi tõsine kõrvaltoime on kõrvaltoime, mis lõppeb surmaga, on eluohtlik, nõuab haiglaravi või haiglaravi pikendamist, põhjustab pikaajalise töövõime kaotuse, raske või sügava puude, kaasasündinud väärarengu või sünnidefekti.
 

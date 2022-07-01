@@ -36,6 +36,6 @@
 
 - 2) ravimi müügiloa hoidja tellitud või avalikustatud teavet, mis suunab isikuid pöörduma arsti poole ning kus otseselt või kaudselt viidatakse ravimile.
 
-(6) Veterinaarravimite reklaami puhul kohaldatakse veterinaararstidele ravimite väljakirjutamise õigust omavatele isikutele, proviisoritele ja farmatseutidele suunatud reklaami kohta kehtestatud nõudeid.
+(6) [Kehtetu]
 
 (7) Ravimireklaamile laienevad reklaamiseaduse nõuded, kui käesolev seadus ei sätesta teisiti.

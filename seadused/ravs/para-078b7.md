@@ -12,6 +12,6 @@
 
 (3) Ravimite puhul, mille kohta on müügiluba rohkem kui ühes liikmesriigis või mis sisaldavad sama toimeainet või toimeainete kombinatsiooni, hinnatakse perioodilisi ohutusaruandeid Euroopa Majanduspiirkonna ühise menetlusena.
 
-(4) Perioodilise ohutusaruande hindamisel lähtub Ravimiamet Euroopa Parlamendi ja nõukogu direktiivist 2001/83/EÜ või Euroopa Parlamendi ja nõukogu direktiivist 2001/82/EÜ ning ravimiohutuse headest tavadest.
+(4) Perioodilise ohutusaruande hindamisel lähtub Ravimiamet Euroopa Parlamendi ja nõukogu direktiivist 2001/83/EÜ ning ravimiohutuse headest tavadest.
 
 (5) Pärast perioodilise ohutusaruande hindamist otsustab Ravimiamet, kas on vajalik müügiluba muuta, see peatada või kehtetuks tunnistada. Euroopa Majanduspiirkonna ühise hindamise korral lähtutakse Euroopa Ravimiameti koordineerimisgrupi või ravimiohutuse riskihindamise komitee seisukohast või Euroopa Komisjoni otsusest.

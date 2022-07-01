@@ -1,6 +1,6 @@
 # § 43. Tegevusloa omaja, apteegi juhataja ning tegevusloa omaja juures töötava veterinaararsti tegevusalade piirangud
 
-(1) Ravimite hulgimüügi või ravimite tootmise tegevusloa omaja ei tohi osutada veterinaarteenust.
+(1) Ravimite hulgimüügi või ravimite tootmise tegevusloa omaja ei tohi osutada veterinaarteenust, välja arvatud juhul, kui ravimite tootmise tegevusluba on antud loomade vere kogumiseks ja verepreparaatide valmistamiseks või tootmiseks.
 
 (2) Üldapteegi või veterinaarapteegi tegevusloa omaja ei tohi nimetatud tegevusloa kehtivuse ajal osutada tervishoiuteenust või veterinaarteenust.
 
@@ -12,4 +12,4 @@
 
 (6) Tootmisettevõttes pädeva isikuna või pädeva isiku asendajana töötav isik ei või samal ajal töötada ravimite hulgimüügi või apteegiteenuse osutamise tegevusloa omaja juures.
 
-(7) Üldapteegis, veterinaarapteegis, ravimite hulgimüügi või tootmise tegevusloa omaja juures töötav veterinaararst ei tohi osutada veterinaarteenust.
+(7) Üldapteegis, veterinaarapteegis, ravimite hulgimüügi või tootmise tegevusloa omaja juures töötav veterinaararst ei tohi osutada veterinaarteenust, välja arvatud juhul, kui ravimite tootmise tegevusluba on antud loomade vere kogumiseks ja verepreparaatide valmistamiseks või tootmiseks.

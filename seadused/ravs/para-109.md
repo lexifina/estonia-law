@@ -1,6 +1,6 @@
-# § 109. Veterinaarias kasutatava ravimi ja ravimsööda kasutamise nõuete rikkumine
+# § 109. Veterinaarteenuse osutamisel ravimi väljakirjutamise, väljastamise ja kasutamise nõuete ning väikeses koguses veterinaarravimi tarnimise nõuete rikkumine
 
-(1) Veterinaarias kasutatava ravimi ja ravimsööda kasutamise nõuete rikkumise eest –
+(1) Veterinaarteenuse osutamisel kasutatava ravimi väljakirjutamise, väljastamise ja kasutamise nõuete ning väikeses koguses veterinaarravimi ühelt veterinaararsti kutsetegevuse loa omajalt teisele tarnimise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

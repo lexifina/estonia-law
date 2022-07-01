@@ -12,6 +12,8 @@
 
 - 4) droogidele;
 
-- 5) akvaariumikaladel, puurilindudel, terraariumiloomadel, pisinärilistel ja lemmikloomadena peetavatel tuhkrutel ja küülikutel kasutamiseks ettenähtud ravimitele (edaspidi müügiloa kohustuseta veterinaarravim) juhul, kui on välistatud nende ravimite kasutamine teistel loomaliikidel;
+- 5) [Kehtetu]
 
 - 6) uudsetele ravimitele, mis on erandkorras valmistatud arsti ettekirjutusel ja kutsealasel vastutusel kasutamiseks konkreetsele patsiendile statsionaarse tervishoiuteenuse osutamisel Eestis.
+
+(3) Ravimiameti otsuse alusel võib Eestis turustada veterinaarravimit, mis on ette nähtud kasutamiseks lemmikloomadena peetavatel akvaariumi- või tiigiloomadel, dekoratiivkaladel, puurilindudel, kirjatuvidel, terraariumiloomadel, väikenärilistel, valgetuhkrutel ja küülikutel, kui tegu ei ole veterinaarretsepti alusel väljastatava ravimiga ning on võetud kõik meetmed, et vältida selle ravimi kasutamist muudel loomadel.

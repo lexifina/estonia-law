@@ -41,3 +41,5 @@
 (12) Ravimi müügiloa kehtetuks tunnistamise või kehtivuse peatamise korral peab ravimi müügiloa hoidja korraldama ravimi turult kõrvaldamise ja välistama selle taassattumise käibesse.
 
 (13) Kui ravimi müügiloa kehtivus on peatatud või tühistatud, võib Ravimiamet erandlikel asjaoludel lubada ravimi müüki või väljastamist üleminekuajal nende patsientide jaoks, keda kõnealuse ravimiga juba ravitakse.
+
+(14) Veterinaarravimi müügiloa muutmise, müügiloa kehtivuse peatamise ja müügiloa kehtetuks tunnistamise menetlusele kohaldatakse käesoleva paragrahvi lõiget 7.

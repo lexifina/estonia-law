@@ -16,7 +16,7 @@
 
 - 7) hindab riskijuhtimissüsteemi ajakohastamist;
 
-- 8) inspekteerib Eestis müügiloa hoidjate ravimiohutuse järelevalvesüsteemide toimimist ning kvaliteedisüsteemide nõuetele vastavust, kui ravimiohutuse järelevalvesüsteemi peatoimik asub Eestis, ning osaleb teiste liikmesriikide korraldatud inspektsioonides Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ või Euroopa Parlamendi ja nõukogu direktiivi 2001/82/EÜ veterinaarravimeid käsitlevate ühenduse eeskirjade kohta (EÜT L 311, 28.11.2001, lk 3–67) kohaselt;
+- 8) inspekteerib Eestis müügiloa hoidjate ravimiohutuse järelevalvesüsteemide toimimist ning kvaliteedisüsteemide nõuetele vastavust, kui ravimiohutuse järelevalvesüsteemi peatoimik asub Eestis, ning osaleb teiste liikmesriikide korraldatud inspektsioonides Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ kohaselt;
 
 - 9) korraldab iga kahe aasta järel ravimiohutuse järelevalvesüsteemi auditi ja edastab Euroopa Komisjonile aruande auditi tulemuste kohta;
 
@@ -26,7 +26,7 @@
 
 - 12) järgib Euroopa Ravimiameti koordineerimisgrupi ja ravimiohutuse riskihindamise komitee soovitusi riski vähendamise meetmete juurutamisel ning Euroopa Komisjoni otsuseid meetmete kohta, mida tuleb rakendada liikmesriikides antud müügilubade tõttu.
 
-(2) Ravimiamet lähtub ravimiohutuse järelevalves, sealhulgas inspektsioonide läbiviimisel ja nende tulemustest teavitamisel, Euroopa Parlamendi ja nõukogu direktiivist 2001/83/EÜ või Euroopa Parlamendi ja nõukogu direktiivist 2001/82/EÜ, Euroopa Komisjoni juhenditest ning ravimiohutuse headest tavadest.
+(2) Ravimiamet lähtub ravimiohutuse järelevalves, sealhulgas inspektsioonide läbiviimisel ja nende tulemustest teavitamisel, Euroopa Parlamendi ja nõukogu direktiivist 2001/83/EÜ, Euroopa Komisjoni juhenditest ning ravimiohutuse headest tavadest.
 
 (3) Ravimiamet teavitab tuvastatud uutest riskidest, muutunud riskidest või ravimi kasu ja ohtude suhte muutusest Euroopa Ravimiametit, teiste liikmesriikide pädevaid asutusi ja müügiloa hoidjat.
 

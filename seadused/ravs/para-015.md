@@ -34,6 +34,8 @@
 
 (6) Valdkonna eest vastutav minister kehtestab määrusega biostimulaatorite, hormoonpreparaatide ja muude ainete nimekirja, mille käitlemine loomadel kasutamise eesmärgil on keelatud, ning nimetatud ainete loomade raviks kasutamise erijuhud. Määrus kooskõlastatakse valdkonna eest vastutava ministriga.
 
-(7) Valdkonna eest vastutav minister kehtestab määrusega ravimite ning ravimsöötade loomahaiguste ennetamiseks ja raviks kasutamise tingimused ja korra.
+(7) [Kehtetu]
+
+(7¹) Veterinaarteenuse osutamisel ravimi väljakirjutamise, väljastamise ja kasutamise nõuded ning veterinaarretsepti vormi, veterinaarretsepti plangi väljastamise korra ja plankide üle arvestuse pidamise nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Hädaolukorras, eriolukorras, erakorralises seisukorras ja sõjaseisukorras, kui see on vajalik inimeste elu ja tervise kaitseks ning kõigi kehtestatud nõuete täitmine ei võimaldaks tagada elanikkonna ja raviasutuste katkematut varustatust ravimitega, võib Ravimiamet ajutiselt piirata ravimite väljastamist ning lubada erandeid käesolevas seaduses ja selle alusel kehtestatud ravimite käitlemise nõuete, ravimi müügiloa nõuete, ravimite kliiniliste uuringute nõuete, ravimi ohutusalase teabe esitamise nõuete ja teabe edastamise nõuete täitmisest. Samuti võib Ravimiamet hädaolukorra, eriolukorra, erakorralise seisukorra ja sõjaseisukorra ajal, kui see on vajalik inimeste elu ja tervise kaitseks, piirata ravimireklaami.

@@ -6,4 +6,4 @@
 
 (3) Riigi tegevusvarus olevate ravimite käitlemisele kohaldatakse käesolevas seaduses või selle alusel kehtestatud õigusaktides sisalduvaid ravimite hulgimüüki reguleerivaid sätteid niivõrd, kuivõrd riigi tegevusvaru kohta käivate õigusaktidega ei ole reguleeritud teisiti.
 
-(4) Verepreparaatidele kohaldatakse käesolevat seadust niivõrd, kuivõrd vereseaduses või selle alusel kehtestatud õigusaktides ei ole reguleeritud teisiti.
+(4) Verepreparaatidele kohaldatakse käesolevat seadust niivõrd, kuivõrd vereseaduses ja selle alusel kehtestatud õigusaktides või Euroopa Parlamendi ja nõukogu määruses (EL) 2019/6 ei ole reguleeritud teisiti.

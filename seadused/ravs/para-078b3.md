@@ -38,7 +38,7 @@
 
 - 5) tagab kohese ammendava vastamise Ravimiameti nõudmisele esitada lisateavet ravimi ohutuse kohta, sealhulgas ravimi müüki ja retseptide hulka kajastavat teavet.
 
-(4) Müügiloa hoidja tagab, et ravimiohutuse järelevalve eest vastutaval pädeval isikul on omandatud haridus arstiteaduse erialal, veterinaarravimite korral loomaarstiteaduse erialal või on nimetatud kvalifikatsiooniga isik pädevale isikule konsulteerimiseks pidevalt kättesaadav.
+(4) Müügiloa hoidja tagab, et ravimiohutuse järelevalve eest vastutaval pädeval isikul on omandatud haridus arstiteaduse erialal või on nimetatud kvalifikatsiooniga isik pädevale isikule konsulteerimiseks pidevalt kättesaadav.
 
 (5) Müügiloa hoidja tagab ravimiohutuse järelevalve eest vastutava pädeva isiku täiendusõppe ja tööks vajalikud vahendid.
 

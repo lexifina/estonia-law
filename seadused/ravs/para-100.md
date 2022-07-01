@@ -4,7 +4,7 @@
 
 (2) Terviseamet teostab järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle tervishoiuteenuse osutaja ja tervishoiutöötaja, välja arvatud apteegiteenust osutava proviisori ja farmatseudi poolt.
 
-(3) Põllumajandus- ja Toiduamet teostab järelevalvet veterinaararstide ja loomseid saadusi tootvate loomapidajate poolt ravimite ja ravimsöötade kasutamise üle.
+(3) Põllumajandus- ja Toiduamet teostab järelevalvet veterinaarteenuse osutamisel ravimi väljakirjutamise, väljastamise ja kasutamise nõuete täitmise üle ning toiduloomade omanike ja pidajate poolt ravimite kasutamise nõuete ja ravimite kasutamise kohta arvestuse pidamise nõuete täitmise üle.
 
 (4) Konkurentsiamet teostab järelevalvet käesoleva seaduse § 44 lõike 1 punktis 7 nimetatud nõude täitmise üle käesolevas seaduses ja konkurentsiseaduses ettenähtud korras.
 
