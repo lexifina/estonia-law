@@ -6,7 +6,7 @@
 
 (3) Euroopa Liidu kodaniku perekonnaliikme elamisloakaardi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 30 eurot ja välisesinduses 55 eurot.
 
-(4) Mobiil-ID vormis väljaantava digitaalse isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 10 eurot.
+(4) [Kehtetu]
 
 (5) Digitaalse isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 25 eurot ja välisesinduses 55 eurot.
 
