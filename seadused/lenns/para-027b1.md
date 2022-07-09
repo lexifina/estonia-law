@@ -20,7 +20,7 @@
 
 (10) Kui meeskonnaliikme töövahetuse alguse ja lõpu vööndiajad erinevad enam kui kaks tundi, pikeneb minimaalne puhkeaeg nende aegade erinevuse võrra.
 
-(11) Kui meeskonnaliikmele on lennuülesande täitmisel planeeritud vaheaeg, mis kestab vähemalt kolm tundi, ja talle on tagatud tingimused puhkamiseks, võib lennutööaega pikendada kuni poole võrra järjestikusest puhkeajast. Kui vaheaeg kestab vähemalt seitse tundi ja meeskonnaliikmele on tagatud vajalikud tingimused puhkamiseks ja magamiseks, võib lennutööaega pikendada kuni kahe kolmandiku võrra järjestikusest puhkeajast.
+(11) Kui meeskonnaliikmele on lennuülesande täitmisel planeeritud vaheaeg, mis kestab vähemalt kolm tundi, ja talle on tagatud tingimused puhkamiseks, võib lennutööaega pikendada kuni poolevõrra järjestikusest puhkeajast. Kui vaheaeg kestab vähemalt seitse tundi ja meeskonnaliikmele on tagatud vajalikud tingimused puhkamiseks ja magamiseks, võib lennutööaega pikendada kuni kahe kolmandiku võrra järjestikusest puhkeajast.
 
 (12) Vaheaja hulka ei arvestata aega puhkekohta ja õhusõidukile minekuks, kui selleks kulub kokku enam kui üks tund.
 
