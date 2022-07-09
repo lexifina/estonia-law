@@ -10,7 +10,9 @@
 
 - 2) otsingu ja päästeoperatsiooniga seotud lend;
 
-- 3) militaarlend, Politsei- ja Piirivalveameti ning Kaitsepolitseiameti ülesannete täitmisega seotud lend.
+- 3) Kaitsepolitseiameti, Politsei- ja Piirivalveameti või Päästeameti ülesande täitmisega seotud lend;
+
+- 4) kaitselennunduse lend.
 
 (4) Eristaatusega lennu puhul tuleb lennuplaanis kasutada asjaomast lennustaatuse indikaatoriga lühendit:
 
@@ -18,4 +20,8 @@
 
 - 2) SAR – otsingu ja päästeoperatsiooniga seotud lend;
 
-- 3) STATE – militaarlend, Politsei- ja Piirivalveameti ning Kaitsepolitseiameti ülesannete täitmisega seotud lend.
+- 3) STATE ‒ kaitselennunduse lend, Kaitsepolitseiameti, Politsei- ja Piirivalveameti ning Päästeameti ülesande täitmisega seotud lend;
+
+- 4) MEDEVAC ‒ erakorraline meditsiiniline evakuatsioonilend.
+
+(5) Operatiiv-teenistuslikus eristaatuses lennule tsiviillennu ees eelisõiguse andmise korra ja käesoleva paragrahvi lõikes 4 loetletud kahe võrdse riikliku lennu korral eelisõiguse andmise tingimused kehtestab Vabariigi Valitsus määrusega.

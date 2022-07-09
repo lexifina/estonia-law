@@ -78,7 +78,7 @@
 
 (5) Lisaks käesoleva paragrahvi lõikes 1 esitatule aeronavigatsiooniteenuse osutaja:
 
-- 1) teavitab Lennu- ja Merepääste Koordinatsioonikeskust, Päästeameti juhtimiskeskust, lennuvälja või kopteriväljaku julgestusteenistust ning Tallinnas Tallinna lennuvälja peadispetšerit ohuolukorras olevast õhusõidukist;
+- 1) teavitab Politsei- ja Piirivalveameti asjakohast struktuuriüksust, Häirekeskust, lennuvälja või kopteriväljaku julgestusteenistust ning Tallinnas Tallinna lennuvälja peadispetšerit ohuolukorras olevast õhusõidukist;
 
 - 2) [Kehtetu]
 

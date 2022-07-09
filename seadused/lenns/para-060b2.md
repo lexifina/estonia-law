@@ -29,3 +29,21 @@
 (5) Kaitsepolitseiametil on lubatud kasutada vahetut sundi korrakaitseseaduses sätestatud alusel ja korras.
 
 (6) Kui Transpordiamet teeb järelevalvet käesoleva seaduse § 60¹ lõikes 2 nimetatud isiku või tsiviilõhusõiduki või lennutreeningseadme üle välisriigis, kannab nimetatud isik või tsiviilõhusõiduki või lennutreeningseadme käitaja Transpordiameti järelevalveametnike lähetuskulud, mis arvestatakse avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korra järgi.
+
+(7) Korrakaitseorgan, kelle pädevuses on riiklik järelevalve lennupiirangutega alas, geograafilises alas või ajutises geograafilises alas, võib vahetu ohu tõrjumiseks sundida nendes alades lendavat mehitamata õhusõidukit maanduma.
+
+(8) Mehitamata õhusõiduki maanduma sundimisel võib kasutada füüsilist jõudu, tulirelva, erivahendit või võtta mehitamata õhusõiduki juhtimise arvutiseadmega üle korrakaitseseaduses sätestatud alusel ja korras, arvestades käesoleva seaduse erisusi, nii kaua, kui seda on eesmärgi saavutamiseks vältimatult vaja.
+
+(9) Vahetu sunni rakendamisel võib kasutada järgmisi erivahendeid:
+
+- 1) raadioside segajat;
+
+- 2) laser- või muud seadet, millega on võimalik tõkestada mehitamata õhusõiduki edasist lendamist;
+
+- 3) võrku;
+
+- 4) mehitamata õhusõidukit, mis on valmistatud või mida kasutatakse mehitamata õhusõidukiga kokkupõrkeks, et tõkestada selle edasist lendamist;
+
+- 5) muud käesoleva lõike punktides 1‒4 sätestatud seadme või vahendiga sarnase toimega seadet või vahendit.
+
+(10) Raadioside piiramisel mehitamata õhusõiduki maanduma sundimiseks tuleb arvesse võtta elektroonilise side seaduse § 115 lõike 2 alusel kehtestatud raadioside piiramise korda.

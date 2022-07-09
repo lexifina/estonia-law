@@ -28,7 +28,7 @@
 
 - 4) Eesti õhuruumi puutumatuse tagamise või kaitsmise eesmärgil sooritatud lennud;
 
-- 5) kaitseväe-, tolli- ja politseitegevusega seotud lennud;
+- 5) Kaitsepolitseiameti, Kaitseväe, Maksu- ja Tolliameti, Politsei- ja Piirivalveameti ning Päästeameti tegevusega seotud lennud;
 
 - 6) lennud lennuliiklusteenuse osutajate side-, seire- või navigatsiooniseadmete kontrollimiseks, kui neid seadmeid kasutatakse või kavatsetakse kasutada lennuliiklusteenuse osutamisel;
 

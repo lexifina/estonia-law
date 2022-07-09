@@ -85,3 +85,7 @@
 (35) Muuseum peab määrama käesoleva seaduse §-s 27² sätestatud vastutava isiku hiljemalt 2021. aasta 1. märtsil.
 
 (36) Käesoleva seaduse § 78 lõike 2 ja § 87¹ lõike 3 2020. aasta 15. juulil jõustunud redaktsiooni rakendatakse tagasiulatuvalt 2018. aasta 1. juulist.
+
+(37) Kui lahtine lasketiir on rajatud enne käesoleva seaduse § 84 lõike 6¹ jõustumist ja tegutseb pärast seda edasi, esitatakse nimetatud lõikes loetletud andmed Transpordiametile kuue kuu jooksul selle lõike jõustumisest arvates.
+
+(38) Kui laskepaik on rajatud enne käesoleva seaduse § 84 lõike 6¹ jõustumist ja tegutseb pärast seda edasi, esitatakse nimetatud lõikes loetletud andmed Transpordiametile kolme kuu jooksul selle lõike jõustumisest arvates.
