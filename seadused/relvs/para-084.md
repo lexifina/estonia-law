@@ -4,13 +4,15 @@
 
 (2) Laskepaik on koht, mis sobib või on kohandatud laskevõistluste või -harjutuste ajutiseks korraldamiseks.
 
-(3) Lasketiiru või laskepaiga rajamiseks peab olema selle kohaliku omavalitsuse kirjalik nõusolek, kelle territooriumile see tahetakse rajada, ning Politsei- ja Piirivalveameti kirjalik nõusolek.
+(3) Lasketiiru või laskepaiga rajamiseks peab olema selle kohaliku omavalitsuse kirjalik nõusolek, kelle territooriumile see tahetakse rajada, ning Politsei- ja Piirivalveameti kirjalik nõusolek. Lennuvälja ja kopteriväljaku lähiümbrusse jääva lahtise lasketiiru ja laskepaiga rajamiseks või ümberehitamiseks peab olema ka Transpordiameti kirjalik nõusolek.
 
 (4) Lasketiir või laskepaik peab asetsema, olema rajatud ja seadistatud selliselt, et selle kasutamisel on tagatud lasketiiru või laskepaiga kasutajate ja ümbruse ohutus ning välistatud kõrvaliste inimeste ja loomade pääs laskmispiirkonda.
 
 (5) Lasketiir ja laskepaik, kus korraldatakse spordivõistlusi, peab olema ehitatud ja varustatud vastava rahvusvaheliselt tunnustatud spordiorganisatsiooni nõuete kohaselt.
 
 (6) Lasketiirus ja laskepaigas peavad nähtavale kohale olema välja pandud ohutusnõuded, sisekorraeeskiri ning laskmise eest vastutava isiku nimi.
+
+(6¹) Lennuohutuse tagamise eesmärgil esitatakse Transpordiametile lahtise lasketiiru ja laskepaiga laskeala keskpunkti koordinaadid WGS-84 süsteemis, ohuala maksimaalne kõrgus meetrites ning laskeala diagonaali pikkus meetrites vähemalt 90 päeva enne lasketiirus tegevuse alustamist või 30 päeva enne laskepaiga kasutuselevõttu.
 
 (7) Lasketiiru ja laskepaiga ning laskevõistluse ja treeninglaskmise ohutusnõuded kehtestab valdkonna eest vastutav minister määrusega.
 

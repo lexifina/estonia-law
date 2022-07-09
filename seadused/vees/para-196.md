@@ -28,7 +28,9 @@
 
 - 11) veealuse kultuuriväärtusega asja uputamine planeeringuga määratud alale;
 
-- 12) keemilise taimekaitsevahendi veekaitsevööndis kasutamine.
+- 12) keemilise taimekaitsevahendi veekaitsevööndis kasutamine;
+
+- 13) veekogusse ehitamisega kaasnevad tegevused, millele ei ole vaja veeluba vastavalt käesoleva seaduse § 188 lõike 1 punktile 8.
 
 (3) Dispergent käesoleva seaduse tähenduses on pindaktiivsete ainete segu, mida kasutatakse naftasaaduste keskkonda sattumise korral orgaanilise lahusti koosseisus naftasaaduste vees lahustamise tõhustamiseks, et vähendada naftasaaduste ja vee vahelise piirpinna pinevust.
 

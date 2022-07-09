@@ -38,7 +38,9 @@
 
 - 8) maakaabelliinile;
 
-- 9) olemasoleva elamu tarbeks rajatavale tehnovõrgule ja -rajatisele.
+- 9) olemasoleva elamu tarbeks rajatavale tehnovõrgule ja -rajatisele;
+
+- 10) Keskkonnaameti nõusolekul riigikaitselisele ehitisele.
 
 (5) Ehituskeeld ei laiene kehtestatud detailplaneeringuga või kehtestatud üldplaneeringuga kavandatud:
 

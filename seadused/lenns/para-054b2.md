@@ -24,6 +24,6 @@
 
 (4) Teatise andmed on asutusesiseseks kasutamiseks mõeldud teave avaliku teabe seaduse tähenduses.
 
-(5) Eestis on Prümi lepingu artikli 19 tähenduses riiklikuks kontakt- ja koordineerimispunktiks Siseministeeriumi teabe- ja analüüsiosakond.
+(5) Eestis on Prümi lepingu artikli 19 tähenduses riiklikuks kontakt- ja koordineerimispunktiks Austria Vabariigi, Belgia Kuningriigi, Hispaania Kuningriigi, Luksemburgi Suurhertsogiriigi, Madalmaade Kuningriigi, Prantsuse Vabariigi ja Saksamaa Liitvabariigi vahelise eelkõige terrorismi-, piiriülese kuritegevuse ja ebaseadusliku rände vastases võitluses piiriülese koostöö tõhustamise lepinguga ühinemise seaduse § 2 alusel määratud asutus.
 
 (6) Välisriigi relvastatud pardasaatjast teavitamise korra kehtestab valdkonna eest vastutav minister määrusega.
