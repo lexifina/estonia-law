@@ -6,9 +6,9 @@
 
 (3) Väetise koostise nõuetekohasuse kontrollimiseks vajaliku proovi analüüsi teeb ning selle kohta katseprotokolli koostab ja väljastab akrediteeritud laboratoorium. Riikliku järelevalve meetme kohaldamise käigus võetud proovi analüüsi kulud kaetakse riigieelarvest.
 
-(4) Korrakaitseorganil on õigus peatada väetise käitlemine Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 2003/2003 artiklis 15 nimetatud alusel või proovi analüüsi tulemuste selgumiseni, kui on küllaldaselt alust arvata, et väetis ohustab inimese või looma elu või tervist või vara või keskkonda. Väetise käitlemise peatamise otsustab Põllumajandus- ja Toiduamet.
+(4) Korrakaitseorganil on õigus peatada väetise käitlemine kuni proovi analüüsi tulemuste selgumiseni, kui on küllaldaselt alust arvata, et väetis ohustab inimese või looma elu või tervist või vara või keskkonda. Väetise käitlemise peatamise otsustab Põllumajandus- ja Toiduamet.
 
-(5) Kui väetise käitlemine on peatatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 2003/2003 artiklis 15 nimetatud alusel, määravad käitlemise piirangu kehtimise ajal asjaomased korrakaitseorganid koostöös kindlaks ohu ulatuse ja võtavad vajalikud meetmed. Pärast ohu kõrvaldamist otsustab Põllumajandus- ja Toiduamet käesoleva paragrahvi lõike 4 alusel tehtud otsuse kehtetuks tunnistamise.
+(5) Pärast ohu kõrvaldamist otsustab Põllumajandus- ja Toiduamet käesoleva paragrahvi lõike 4 alusel tehtud otsuse kehtetuks tunnistamise.
 
 (6) Katseprotokolli põhjal teeb korrakaitseorgan väetise edasise käitlemise lubamise või keelamise otsuse kümne tööpäeva jooksul katseprotokolli saamise päevast arvates.
 

@@ -12,10 +12,12 @@
 
 (3) [Kehtetu]
 
-(4) Käesolevat seadust ei kohaldata väetise Eestist väljaspool Euroopa Liidu tolliterritooriumi asuvatesse riikidesse ega territooriumidele (edaspidi ühenduseväline riik) ning Euroopa Liidu liikmesriiki toimetamise korral, kui välislepingust ei tulene teisiti.
+(4) Käesolevat seadust ei kohaldata väetise Eestist väljaspool Euroopa Liidu tolliterritooriumi asuvatesse riikidesse ega territooriumidele (edaspidi liiduväline riik) ning Euroopa Liidu liikmesriiki toimetamise korral, kui välislepingust ei tulene teisiti.
 
-(5) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
+(5) Euroopa Liidu õigusaktides ja käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1009, millega kehtestatakse ELi väetisetoodete turul kättesaadavaks tegemise nõuded ning muudetakse määrusi (EÜ) nr 1069/2009 ja (EÜ) nr 1107/2009 ning tunnistatakse kehtetuks määrus (EÜ) nr 2003/2003 (ELT L 170, 25.06.2019, lk 1‒114), muude Euroopa Liidu õigusaktide ja käesoleva seaduse erisusi.
 
-(6) «EÜ VÄETIS» märgistusega väetisele ja selle käitlemisele kohaldatakse käesolevat seadust ning Euroopa Parlamendi ja EL Nõukogu määrust 2003/2003/EÜ väetiste kohta (ELT L 304, 21.11.2003, lk 1–194).
+(6) ELi väetisetootele ja selle käitlemisele kohaldatakse käesolevat seadust ning Euroopa Parlamendi ja nõukogu määrust (EL) 2019/1009.
 
 (7) Kemikaali sisaldavale väetisele kohaldatakse käesoleva seaduse nõudeid, arvestades kemikaaliseaduses sätestatut.
+
+(8) Käesoleva seadusega ning Euroopa Parlamendi ja nõukogu määrusega (EL) 2019/1009 reguleerimata osas kohaldatakse ELi väetisetoote suhtes toote nõuetele vastavuse seadust.

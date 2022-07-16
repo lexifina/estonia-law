@@ -50,7 +50,7 @@
 
 - 1) PIC-määruse artikli 17 kohaselt sama määruse I lisas nimetatud kemikaali ekspordile ja impordile ning V lisas nimetatud kemikaali ekspordile esitatud nõuete täitmist;
 
-- 2) kõrge lämmastikusisaldusega ammooniumnitraadi detonatsioonikindlust tõendavat dokumenti;
+- 2) kõrge lämmastikusisaldusega ammooniumnitraadi detonatsioonikindlust tõendavat dokumenti käesoleva seaduse § 17 lõikes 1 sätestatud tolliprotseduuri rakendamise korral;
 
 - 3) kemikaali ja seda sisaldava toote ühenduse turule sisenemisel kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1020 turujärelevalve ja toodete vastavuse kohta ning millega muudetakse direktiivi 2004/42/EÜ ja määruseid (EÜ) nr 765/2008 ja (EL) nr 305/2011 (ELT L 169, 25.06.2019, lk 1–44), VII peatüki nõuetega REACH-määruse kohase registreeringu või autoriseeringu olemasolu;
 

@@ -60,7 +60,7 @@
 
 - 13) muud tooted, mille üle järelevalve tegemine on tema pädevusse antud seaduse või käesoleva seaduse alusel kehtestatud õigusaktiga.
 
-(6) Põllumajandus- ja Toiduamet teeb riiklikku järelevalvet «EÜ väetis» märgistusega väetistele kehtestatud nõuete täitmise üle.
+(6) Põllumajandus- ja Toiduamet teeb riiklikku järelevalvet ELi väetisetoodetele kehtestatud nõuete täitmise üle.
 
 (7) Keskkonnaamet teeb riiklikku järelevalvet probleemtoodetele ning muudele keskkonda ohustada võivatele toodetele kehtestatud nõuete täitmise üle.
 
