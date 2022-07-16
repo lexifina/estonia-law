@@ -8,6 +8,6 @@
 
 - 3) nõuetekohaselt märgistatud;
 
-- 4) kantud väetiseregistrisse.
+- 4) kantud väetiseregistrisse, välja arvatud ELi väetisetoode.
 
 (2) Nõuded väetise koostisele väetise liikide kaupa kehtestab valdkonna eest vastutav minister.

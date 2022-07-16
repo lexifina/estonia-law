@@ -8,6 +8,8 @@
 
 - 2) väetise koostis ja valmistamise viis.
 
+(2¹) ELi väetisetoote puhul märgitakse majandustegevusteates lisaks majandustegevuse seadustiku üldosa seaduses sätestatud andmetele Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1009 I lisa 1. osas kehtestatud ELi väetisetoodete toimekategooria.
+
 (3) Majandustegevusteadet ei pea esitama käitleja, kes ostab väetise või saab väetise muul viisil teiselt käitlejalt, kes on selle väetise kohta majandustegevusteate juba esitanud.
 
 (4) Käitleja, kelle esitatud majandustegevusteate alusel kantakse väetiseregistrisse käesoleva paragrahvi lõikes 2 nimetatud andmed, tasub selle väetise nõuetekohasuse järelevalvetoimingute eest riigilõivu väetise käitlemisega alustamise aastal majandustegevusteate esitamisel ja igal sellele järgneval kalendriaastal 10. jaanuariks kuni sama väetise käitlemise lõpetamiseni.
