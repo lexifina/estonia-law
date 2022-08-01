@@ -14,7 +14,9 @@
 
 - 6) töötaja on aja-, asendus- või reservteenistuses;
 
-- 7) töötaja taotles soolise võrdõiguslikkuse seaduses sätestatud paindlikke töötingimusi.
+- 7) töötaja taotles soolise võrdõiguslikkuse seaduses sätestatud paindlikke töötingimusi või käesoleva seaduse § 18¹ lõikes 1 sätestatud sobivaid töötingimusi;
+
+- 8) töötaja taotles käesoleva seaduse § 5 lõikes 1 või 4 sätestatud andmete esitamist.
 
 (2) Kui tööandja ei tõenda, et ta ütles töölepingu üles käesolevas seaduses sätestatud lubatud alusel, loetakse tööleping ülesöelduks käesoleva paragrahvi lõike 1 punktis 1 või 2 nimetatud põhjusel järgmistel juhtudel:
 
@@ -25,3 +27,5 @@
 - 3) töötaja on aasta jooksul enne töösuhte ülesütlemist olnud ravikindlustuse seaduses sätestatud hoolduslehel.
 
 (3) Kui tööandja ütleb üles töölepingu töötajate esindajaga tema volituste ajal või aasta jooksul arvates volituste lõppemisest, loetakse, et tööleping on üles öeldud käesoleva paragrahvi lõike 1 punktis 4 nimetatud põhjusel, kui tööandja ei tõenda, et ta ütles töölepingu üles käesolevas seaduses lubatud alusel.
+
+(4) Kui tööandja ei tõenda, et ta ütles töölepingu üles käesolevas seaduses sätestatud lubatud alusel, loetakse tööleping ülesöelduks käesoleva paragrahvi lõike 1 punktis 8 nimetatud põhjusel, kui töötaja nõudis enne töösuhte ülesütlemist andmeid töötingimuste kohta.
