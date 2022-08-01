@@ -8,9 +8,11 @@
 
 - 2) valdkonna eest vastutava ministri määrusega kehtestatud nimekirjas nimetatud ravim, rasestumisvastane vahend, sanitaar- ja hügieenitoode ning puudega isiku isiklikuks tarbeks mõeldud meditsiiniseade meditsiiniseadme seaduse tähenduses ja abivahend sotsiaalhoolekande seaduse tähenduses ja sellise abivahendi kasutada andmine puudega isikule;
 
-- 3) ajakirjandusväljaanne, nii füüsilisel kandjal kui ka elektrooniline, välja arvatud peamiselt reklaami või erakuulutusi avaldav või peamiselt erootilise või pornograafilise sisuga või video- või muusikasisuga väljaanne;
+- 3) [Kehtetu]
 
 - 4) majutus või majutus koos hommikusöögiga, välja arvatud selle teenusega kaasnev kaup või teenus.
+
+(2¹) Käibemaksumäär on 5 protsenti nii füüsilisel kandjal kui ka elektroonilise ajakirjandusväljaande maksustatavast väärtusest, välja arvatud peamiselt reklaami või erakuulutusi avaldava või peamiselt erootilise või pornograafilise sisuga või video- või muusikasisuga ajakirjandusväljaande puhul.
 
 (3) Käibemaksumäär on null protsenti järgmiste kaupade maksustatavast väärtusest:
 
