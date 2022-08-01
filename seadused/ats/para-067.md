@@ -8,7 +8,7 @@
 
 - 2) tööpäevasisesed vaheajad;
 
-- 3) töö- ja puhkeaja korraldus;
+- 3) töö- ja puhkeaja korraldus, sealhulgas viide ületunnitöö tegemise ja hüvitamise korrale;
 
 - 4) puhkepäevadel, riigipühadel ja pärast igapäevase tööaja lõppu ametiasutuses viibimise tingimused ja kord;
 

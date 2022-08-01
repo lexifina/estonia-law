@@ -18,7 +18,9 @@
 
 - 8) kasutama töövahendeid ja ohtlikke kemikaale nõuetekohaselt;
 
-- 9) hoiduma omavoliliselt lahti ühendamast, muutmast või eemaldamast töövahenditele või ehitistele paigaldatud ohutusseadiseid ja kasutama neid seadiseid nõuetekohaselt.
+- 9) hoiduma omavoliliselt lahti ühendamast, muutmast või eemaldamast töövahenditele või ehitistele paigaldatud ohutusseadiseid ja kasutama neid seadiseid nõuetekohaselt;
+
+- 10) tagama, et töötamine või teenuse osutamine teise tööd andva isiku juures ei ohusta tema enda ega teiste elu ja tervist.
 
 (2) Töötajal on keelatud töötada alkoholi-, narkootilises või toksilises joobes või psühhotroopse aine mõju all.
 
