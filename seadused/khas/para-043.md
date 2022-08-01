@@ -12,7 +12,7 @@
 
 - 3) õppekavad, mille alusel on ülikoolil lubatud korraldada ainult osakoormusega õpet;
 
-- 4) doktoranditoetuse fondi arvestamise alused;
+- 4) nooremteaduri töötasu toetusfondi arvestamise alused;
 
 - 5) üliõpilaste stipendiumifondi eraldamise alused;
 

@@ -42,7 +42,7 @@
 
 - 13) isik, kellele on päästeteenistuse seaduse § 19 alusel määratud vanaduspensioni ootel oleva päästeteenistuja toetus;
 
-- 14) isik, kes saab doktoranditoetust õppetoetuste ja õppelaenu seaduse § 5 lõikes 3 ja § 41 lõikes 1 sätestatud tingimustel;
+- 14) isik, kes saab doktoranditoetust õppetoetuste ja õppelaenu seaduse § 41 lõikes 1 ja §-s 43 sätestatud tingimustel;
 
 - 15) Eestis elav mittetöötav rahvusvahelise kaitse saaja, kes on vanaduspensioniealine riikliku pensionikindlustuse seaduse § 7 tähenduses ja ei saa Eestis määratud riiklikku pensioni.
 

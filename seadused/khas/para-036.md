@@ -1,6 +1,6 @@
 # § 36. Vaba semester, puhkus ja emeriteerumine
 
-(1) Korralisel akadeemilisel töötajal on kord viie aasta jooksul õigus saada üks õppetööst vaba semester, mille jooksul on tema tööülesanded seotud kutseoskuste täiendamise, teadus- ja arendustegevuse või loometööga.
+(1) Korralisel akadeemilisel töötajal, välja arvatud nooremteaduril, on kord viie aasta jooksul õigus saada üks õppetööst vaba semester, mille jooksul on tema tööülesanded seotud kutseoskuste täiendamise, teadus- ja arendustegevuse või loometööga.
 
 (2) Tööandja kehtestab akadeemilise töötaja iga-aastase puhkuse kestuse ametikohtade kaupa, loetledes, millisel ametikohal on iga-aastane põhipuhkus 42 kalendripäeva ja millisel 56 kalendripäeva. Akadeemiline töötaja ja tööandja või kollektiivlepingu pooled võivad kokku leppida sellest erinevas põhipuhkuse kestuses.
 

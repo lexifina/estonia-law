@@ -6,4 +6,4 @@
 
 (2¹) Õppeasutusel on õigus lõpetada või peatada õpilasele õppetoetuse maksmine, kui õpilane rikub oluliselt kutseõppeasutuse seaduses sätestatud õpilase kohustusi. Õppeasutuse nõukogu kehtestab oluliste rikkumiste loetelu.
 
-(3) Õppeasutusel on õigus nõuda doktorandilt käesoleva paragrahvi lõikes 1 sätestatud juhul doktoranditoetus tagasi ja suunata see stipendiumifondi.
+(3) [Kehtetu]

@@ -12,7 +12,7 @@
 
 (2¹) Üliõpilasel on õigus saada vajaduspõhist õppetoetust, kui:
 
-- 1) ta on Eesti kodanik või viibib Eestis pikaajalise elaniku elamisloa või tähtajalise elamisloa või alalise või tähtajalise elamisõiguse alusel;
+- 1) ta on Eesti kodanik või viibib Eestis pikaajalise elaniku elamisloa või tähtajalise elamisloa, välja arvatud õppimiseks antud tähtajaline elamisluba, või alalise või tähtajalise elamisõiguse alusel;
 
 - 2) ta õpib täiskoormusega ja on algavaks semestriks täitnud kumulatiivselt eelmistel semestritel õppekava kohaselt täitmisele kuuluva õppe mahust vähemalt 75 protsenti või ta õpib täiskoormusega esimesel semestril;
 
@@ -26,15 +26,9 @@
 
 (2³) Üliõpilasel ei ole õigust ühtaegu saada nii vajaduspõhist õppetoetust kui ka vajaduspõhist eritoetust.
 
-(3) Doktorandil on õigus saada doktoranditoetust, kui ta:
+(2⁴) Käesoleva paragrahvi alusel makstavat õppetoetust ei saa sisekaitselise ja riigikaitselise rakenduskõrgkooli õpilased ja üliõpilased.
 
-- 1) on Eesti kodanik või viibib Eestis pikaajalise elaniku või tähtajalise elamisloa või alalise või tähtajalise elamisõiguse alusel;
-
-- 2) õpib doktoriõppes kas täiskoormusega või osakoormusega juhul, kui temalt ei nõuta õppekulude hüvitamist;
-
-- 3) ei ole ületanud õppekava nominaalkestust;
-
-- 4) on läbinud atesteerimise ülikooli nõukogu kehtestatud tingimustel ja korras või on esimese aasta doktorant.
+(3) [Kehtetu]
 
 (4) Õppetoetust ei ole õigust saada akadeemilisel puhkusel oleval õpilasel ja üliõpilasel.
 
@@ -50,7 +44,7 @@
 
 (7²) Üliõpilane esitab vajaduspõhiste õppetoetuste eraldamise korraldajale taotluse vajaduspõhise õppetoetuse saamiseks kuni viieks õppekuuks kaks korda õppeaastas – septembrist jaanuarini ja veebruarist juunini. Toetust makstakse alates toetuse taotlemise kuust.
 
-(7³) Doktorandil on õigus saada doktoranditoetust septembrist alates 12 kalendrikuul või juhul, kui tema õppekava nominaalkestus lõpeb kalendriaasta kestel, vastaval arvul õppekuudel.
+(7³) [Kehtetu]
 
 (7⁴) Üliõpilasel on õigus esitada vähemalt kaks korda õppeaastas õppeasutusele taotlus vajaduspõhise eritoetuse saamiseks kuni viieks õppekuuks – septembrist jaanuarini ja veebruarist juunini. Toetust makstakse alates toetuse taotlemise kuust.
 
