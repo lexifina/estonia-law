@@ -1,6 +1,6 @@
 # § 12. Õppetoetuse suurus
 
-(1) Õpilasele igal õppekuul makstava põhitoetuse, doktoranditoetuse ja vajaduspõhise eritoetuse suurus kehtestatakse igaks aastaks riigieelarvega.
+(1) Õpilasele või üliõpilasele igal õppekuul makstava põhitoetuse ja vajaduspõhise eritoetuse suurus kehtestatakse igaks aastaks riigieelarvega.
 
 (2) Üliõpilase vajaduspõhine õppetoetus kehtestatakse igaks aastaks riigieelarvega kolmes suuruses vastavalt sellele, kas üliõpilase käesoleva seaduse § 5¹ alusel arvestatud keskmine sissetulek moodustab riigieelarvega kehtestatud vajaduspõhise õppetoetuse saamiseks arvestatava keskmise sissetuleku ülemmäärast
 

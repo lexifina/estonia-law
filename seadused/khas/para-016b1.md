@@ -1,0 +1,5 @@
+# § 16¹. Õppekulude hüvitamine kõrgharidustaseme kolmandal õppeastmel
+
+(1) Kõrghariduse kolmandal õppeastmel õppimine on üliõpilase jaoks tasuta õppekava nominaalkestuse jooksul. Periood, kui õppetöös osalemise eest tasu ei küsita, pikeneb käesoleva seaduse § 8 lõike 2 punktides 2 ja 3 sätestatud aja võrra.
+
+(2) Ülikool kehtestab tasu määrad ning õppekulude hüvitamise määra ja tingimused hiljemalt neli kuud enne õppeaasta algust. Juba õppima asunud üliõpilase õppekulude hüvitamise määra võib ülikool suurendada eelmise õppeaastaga võrreldes kuni kümme protsenti.

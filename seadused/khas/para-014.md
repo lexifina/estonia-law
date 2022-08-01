@@ -1,6 +1,6 @@
 # § 14. Täis- ja osakoormusega õppimine ning eksternõpe
 
-(1) Kõrgharidustaseme õppes saab õppida täis- või osakoormusega.
+(1) Kõrgharidustaseme õppes saab õppida täis- või osakoormusega, välja arvatud doktoriõppes.
 
 (2) Täiskoormusega õppes täidab üliõpilane iga õppeaasta lõpuks õppekavas ettenähtud õppe mahust kumulatiivselt vähemalt 75 protsenti.
 
@@ -16,7 +16,7 @@
 
 (6) Alates teisest õppeaastast viiakse üliõpilane täiskoormusega õppest üle osakoormusega õppesse või vastupidi, lähtudes sellest, kui suures mahus on ta igal õppeaastal kumulatiivselt õppekava täitnud.
 
-(7) Üliõpilase nominaalne õppeaeg vastab üldjuhul õppekava nominaalkestusele. Üliõpilase nominaalne õppeaeg pikeneb:
+(7) Üliõpilase nominaalne õppeaeg vastab üldjuhul õppekava nominaalkestusele. Üliõpilase nominaalne õppeaeg esimesel ja teisel õppeastmel pikeneb:
 
 - 1) akadeemilisel puhkusel viibitud aja võrra;
 
@@ -28,4 +28,4 @@
 
 (8) Süvendatult riigikeele õppimise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(9) Kõrgkoolil on õigus korraldada eksternõpet, milles õppija õppekoormus, arvestamata lõputööd, lõpueksamit või praktika läbimist, on osakoormusest väiksem. Eksternõppes õppija peab vastama õppekava vastuvõtutingimustele ning tal on õigus kõrgkooli kehtestatud tingimustel ja korras kaitsta lõputööd ning sooritada lõpueksamit. Eksternõppes õppija ei ole üliõpilane.
+(9) Kõrgkoolil on õigus korraldada eksternõpet. Eksternõppes õppija peab vastama õppekava vastuvõtutingimustele ning tal on õigus kõrgkooli kehtestatud tingimustel ja korras kaitsta lõputöö või sooritada lõpueksam. Arvestamata lõputööd, lõpueksamit või praktika läbimist on eksternõppes õppija õppekoormus esimesel ja teisel õppeastmel väiksem kui osakoormus. Eksternõppes õppija ei ole üliõpilane.

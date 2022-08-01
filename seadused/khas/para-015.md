@@ -12,9 +12,9 @@
 
 - 5) valida esindajaid ja olla valitud kõrgkooli kollegiaalsetesse esinduskogudesse;
 
-- 6) saada igal õppeaastal õppetööst vähemalt kaks kuud puhkust, välja arvatud riigikaitselises rakenduskõrgkoolis;
+- 6) saada igal õppeaastal õppetööst vähemalt kaks kuud puhkust, välja arvatud doktoriõppes või riigikaitselises rakenduskõrgkoolis õppides;
 
-- 7) saada akadeemilist puhkust kõrgkooli kehtestatud korras üldjuhul kuni üks aasta, lisaks tervislikel põhjustel kuni kaks aastat, aja- või asendusteenistuse puhul kuni üks aasta ning lapse hooldamiseks kuni lapse kolmeaastaseks saamiseni;
+- 7) saada esimesel ja teisel õppeastmel akadeemilist puhkust kõrgkooli kehtestatud korras üldjuhul kuni üks aasta, lisaks tervislikel põhjustel kuni kaks aastat, aja- või asendusteenistuse puhul kuni üks aasta ning lapse hooldamiseks kuni lapse kolmeaastaseks saamiseni;
 
 - 8) saada käesoleva paragrahvi lõike 4 alusel kehtestatud tingimustel ja korras riiklikke stipendiume.
 

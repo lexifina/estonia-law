@@ -2,7 +2,7 @@
 
 (1) Õppelaenu andjad on krediidiasutused, kes annavad õppelaenu oma krediidiressursi arvel.
 
-(2) Õppelaenu andjad valitakse avaliku konkursi korras. Konkursi kuulutab välja, konkursitulemuste üle otsustab ning konkursi teel valituks osutunud krediidiasutustega sõlmib riigi nimel õppelaenu andmise korraldamise lepingu valdkonna eest vastutav minister.
+(2) Õppelaenu andjad on Eestis asutatud krediidiasutus või teise Euroopa Majanduspiirkonna lepinguriigi krediidiasutuse Eestis asutatud filiaal, kes on sõlminud riigiga õppelaenu andmise korraldamise lepingu. Riigi nimel sõlmib õppelaenu andmise korraldamise lepingu valdkonna eest vastutav minister.
 
 (3) Õppelaenu andmise korraldamise lepingu kohustuslikud tingimused on:
 
@@ -10,7 +10,7 @@
 
 - 2) riigitagatise rakendamise tingimused ja kord;
 
-- 3) kommertsintressimäära ja laenusaaja poolt krediidiasutusele tasutava intressimäära vahe tasumise tingimused ja kord;
+- 3) kommertsintressimäära ja laenusaaja poolt krediidiasutusele tasutava intressi vahe tasumise tingimused ja kord;
 
 - 4) õppelaenulepingu tüüpvorm;
 
@@ -22,6 +22,6 @@
 
 (4) Riik tagab laenusaaja õppelaenu Vabariigi Valitsuse kehtestatud maksimaalmäära ulatuses ja sellelt õppelaenusummalt laenusaaja poolt krediidiasutusele tasumisele kuuluva intressi (edaspidi riigitagatis).
 
-(5) Riigi tagatud õppelaenu kommertsintressimäär õppelaenu summalt on 12 kuu Euribor + kaks protsenti aastas, kuid mitte vähem kui viis protsenti aastas. Intressimäär fikseeritakse igaks järgmiseks intressiperioodiks kaks pangapäeva enne 1. septembrit. Intressiarvestuse baasiks on tegelik päevade arv kuus ja 360-päevane aasta. Intressiperioodiks loetakse 1. september kuni 31. august.
+(5) Riigi tagatud õppelaenu kommertsintressimäär õppelaenu summalt on krediidiasutuse ja laenusaaja kokku lepitud intressimäär, kuid mitte rohkem kui kuue kuu euribor pluss kolm protsenti aastas. Intressimäär fikseeritakse kuni kaks pangapäeva enne õppelaenulepingu jõustumist.
 
-(6) Laenusaaja tasub riigi tagatud õppelaenu summalt krediidiasutusele intressi kommertsintressimäära alusel, kuid mitte rohkem kui viis protsenti aastas. Kui kommertsintressimäär on kõrgem kui viis protsenti aastas, tasub riik krediidiasutusele kommertsintressimäära ja laenusaaja poolt tasutava intressimäära vahe summa käesoleva paragrahvi lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitud õppelaenu andmise korraldamise lepingus sätestatud tingimustel.
+(6) Laenusaaja tasub riigi tagatud õppelaenu summalt krediidiasutusele intressi krediidiasutusega kokku lepitud kommertsintressimäära alusel. Kui kommertsintressimäär on kõrgem kui viis protsenti aastas, tasub laenusaaja krediidiasutusele riigi tagatud õppelaenult intresse viie protsendi ulatuses õppelaenu summalt ning riik tasub krediidiasutusele kommertsintressimäära ja laenusaaja poolt tasutava intressi vahe käesoleva paragrahvi lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitud õppelaenu andmise korraldamise lepingus sätestatud tingimustel.

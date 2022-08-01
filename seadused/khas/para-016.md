@@ -1,4 +1,4 @@
-# § 16. Õppekulude hüvitamine
+# § 16. Õppekulude hüvitamine kõrgharidustaseme esimesel ja teisel õppeastmel
 
 (1) Eestikeelse õppekava alusel õppimine on üliõpilase jaoks tasuta juhul, kui ta õpib täiskoormusega ja täidab kumulatiivselt igal semestril nõutava õppe mahu.
 

@@ -10,4 +10,4 @@
 
 (5) Riigi rakenduskõrgkooli rektori töökohustustest vabanemise järel on rektoril õigus asuda rakenduskõrgkoolis samaväärsele ametikohale, kus ta töötas enne rektoriks valimist.
 
-(6) Käesoleva paragrahvi lõike 1 punkti 4 ja lõikeid 2–5 ei kohaldata riigikaitselise rakenduskõrgkooli rektorile.
+(6) Käesoleva paragrahvi lõikeid 2–5 ei kohaldata riigikaitselise rakenduskõrgkooli rektorile.

@@ -2,6 +2,8 @@
 
 (1) Laenusaaja alustab laenusumma tagasimaksmist hiljemalt 12 kuud pärast õppe lõpetamist seoses õppekava täitmisega täies mahus või muul põhjusel, kui ta selle aja jooksul ei ole asunud jätkama õpinguid käesoleva seaduse § 15 lõigetes 1 või 2 nimetatud õppeasutuses ja õppevormis. Õpingute jätkamise korral on laenusaajal õigus saada õppelaenu olemasoleva õppelaenulepingu alusel ning käesoleva seaduse § 15 lõikes 3 sätestatud ulatuses.
 
+(1¹) Käesoleva paragrahvi lõikes 1 esitatud laenusumma tagasimaksmise alustamist on kokkuleppel õppelaenu väljastava krediidiasutusega võimalik pikendada laenusaaja taotluse alusel kuni 18 kuuni, muutmata muid käesoleva paragrahvi lõikes 1 nimetatud tingimusi.
+
 (2) Laenusaaja kohustub kogu laenusumma koos intressiga tagasi maksma:
 
 - 1) kui laenusaaja lõpetas õppe seoses õppekava täitmisega täies mahus laenusumma tagasimaksmisele asumisest arvates õppekava kahekordse nominaalkestuse jooksul;
