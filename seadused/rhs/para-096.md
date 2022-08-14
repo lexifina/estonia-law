@@ -8,9 +8,11 @@
 
 - 2) pakkuja või taotleja asukohariigi pädeva ametiasutuse tõend käesoleva seaduse § 95 lõike 1 punktis 4 ja lõike 4 punktis 3 nimetatud asjaolude kohta.
 
+(2¹) Hankija kontrollib käesoleva seaduse § 95 lõike 1 punktis 5 sätestatud kõrvaldamise alust pakkuja või taotleja kinnituse alusel. Hankija võib põhjendatud kahtluse korral nõuda pakkujalt või taotlejalt täiendavate andmete või tõendite esitamist, mis võimaldavad kõrvaldamise alust kontrollida.
+
 (3) Kui pakkuja või taotleja asukohariik ei väljasta käesoleva paragrahvi lõikes 2 nimetatud dokumente, võib need asendada pakkuja või taotleja või tema esindaja vande all antud tunnistusega, või kui pakkuja või taotleja asukohariik sellist dokumenti ei väljasta, pädeva justiits- või haldusasutuse või notari või kutseala- või ametiliidu ees pakkuja või taotleja asukohariigi õigusaktide kohaselt antud tunnistusega.
 
-(3¹) Hankija ei nõua käesoleva paragrahvi lõigetes 2 ja 3 nimetatud dokumentide esitamist, kui need dokumendid või vastavad andmed on talle andmekogus olevate andmete põhjal tasuta kättesaadavad või tal on need dokumendid või andmed olemas ja need on pakkujal või taotlejal kõrvaldamise aluste puudumise kontrollimiseks jätkuvalt asjakohased.
+(3¹) Hankija ei nõua käesoleva paragrahvi lõigetes 2–3 nimetatud dokumentide esitamist, kui need dokumendid või vastavad andmed on talle andmekogus olevate andmete põhjal tasuta kättesaadavad või tal on need dokumendid või andmed olemas ja need on pakkujal või taotlejal kõrvaldamise aluste puudumise kontrollimiseks jätkuvalt asjakohased.
 
 (4) Käesoleva paragrahvi lõikes 2 nimetamata või käesoleva seaduse § 95 lõike 1 punktis 4 nimetatud kõrvaldamise aluseid võib hankija kohaldada, kui ta suudab mis tahes viisil tõendada pakkuja või taotleja kõrvaldamise aluste olemasolu.
 
