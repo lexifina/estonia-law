@@ -20,7 +20,7 @@
 
 - 1) isikule, kes on läbinud käesoleva paragrahvi lõike 1 alusel kehtestatud õigusakti kohase koolituse ja meresõidupraktika ning omandanud asjakohase kutse Eestis tegutsevas või tegutsenud mereõppeasutuses;
 
-- 2) Eesti kodanikule või Eestis elamisluba või elamisõigust omavale välismaalasele või kodakondsuseta isikule, kes on läbinud käesoleva paragrahvi lõike 1 alusel kehtestatud õigusakti kohase koolituse ja meresõidupraktika ning omandanud asjakohase kutse välisriigis, mille meremeeste väljaõppe korraldus on IMO poolt tunnustatud, tegutsevas või tegutsenud mereõppeasutuses.
+- 2) Eesti kodanikule või Eestis elamisluba või elamisõigust omavale välismaalasele või kodakondsuseta isikule või isikule, kellel on kehtiv e-residendi digitaalne isikutunnistus, kes on läbinud käesoleva paragrahvi lõike 1 alusel kehtestatud õigusakti kohase koolituse ja meresõidupraktika ning omandanud asjakohase kutse välisriigis, mille meremeeste väljaõppe korraldus on IMO ja Euroopa Liidu poolt tunnustatud, tegutsevas või tegutsenud mereõppeasutuses.
 
 (5²) Mereõppeasutuse õppurite tasemeõppe (kutse- ja kõrgharidus) ning täienduskoolituse õppekava läbimise eksami vastuvõtmiseks moodustab mereõppeasutus eksamikomisjoni.
 
@@ -55,6 +55,8 @@
 - 3) mereväe õppeasutuse lõpetanule meresõidudiplomi või kutsetunnistuse väljastamisel;
 
 - 3¹) välisriigis väljastatud meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelisele konventsioonile vastava meresõidudiplomi vahetamisel samaväärse Eesti meresõidudiplomi vastu;
+
+- 3²) isikutel, kellel on kehtiv e-residendi digitaalne isikutunnistus, on enne käesolevas lõikes nimetatud hindamisi läbitud erialane täiendusõpe;
 
 - 4) muudel seaduses ja meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud juhtudel.
 
