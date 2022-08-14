@@ -2,9 +2,9 @@
 
 (1) Eesti kodakondsus võetakse ära Vabariigi Valitsuse korraldusega isikult, kes on:
 
-- 1) astunud Eesti kodanikuna välisriigi riigi- või sõjaväeteenistusse Vabariigi Valitsuse loata;
+- 1) [Kehtetu]
 
-- 2) astunud välisriigi luure- või julgeolekuteenistusse või relvi valdavasse ja sõjaväeliselt korraldatud või sõjalisi harjutusi harrastavasse välisriigi organisatsiooni;
+- 2) [Kehtetu]
 
 - 3) püüdnud vägivaldsel teel muuta Eesti põhiseaduslikku korda;
 
@@ -12,7 +12,11 @@
 
 - 5) mõne muu riigi kodakondsuses, kuid ei ole vabastatud Eesti kodakondsusest.
 
-(1¹) Eesti kodakondsuse võib ära võtta Vabariigi Valitsuse korraldusega isikult, kelle kohta on jõustunud süüdimõistev kohtuotsus karistusseadustiku §-s 232, 234², 237–237³ või 237⁵ sätestatud kuriteo eest.
+(1¹) Eesti kodakondsuse võib ära võtta Vabariigi Valitsuse korraldusega isikult:
+
+- 1) kelle kohta on jõustunud süüdimõistev kohtuotsus inimsusevastase kuriteo või agressioonikuriteo või karistusseadustiku §-s 232, 234², 237–237³ või 237⁵ sätestatud kuriteo eest;
+
+- 2) kes on astunud välisriigi riigi- või sõjaväeteenistusse või luure- või julgeolekuteenistusse või relvi valdavasse ja sõjaväeliselt korraldatud või sõjalisi harjutusi harrastavasse välisriigi organisatsiooni, kui see kujutab ohtu avalikule korrale või riigi julgeolekule.
 
 (2) Kelleltki ei tohi veendumuste pärast võtta Eesti kodakondsust.
 
