@@ -28,7 +28,7 @@
 
 10. peatükk Elukohateade
 
-11. peatükk Elukoha andmete kandmine rahvastikuregistrisse kohaliku omavalitsuse üksuse algatusel
+11. peatükk Elukoha andmete muutmine rahvastikuregistris kohaliku omavalitsuse üksuse algatusel
 
 12. peatükk Elukoha andmete muutmine ruumi omaniku nõudmisel
 
