@@ -10,11 +10,11 @@
 
 - 4) kellel on riikliku maksu, makse või keskkonnatasu maksuvõlg maksukorralduse seaduse tähenduses või maksu- või sotsiaalkindlustusmaksete võlg tema asukohariigi õigusaktide kohaselt;
 
-- 5) kes või kelle haldus-, juhtimis- või järelevalveorgani liige on rahvusvahelise sanktsiooni subjekt rahvusvahelise sanktsiooni seaduse tähenduses, välja arvatud juhul, kui hankelepingu sõlmimine rahvusvahelise sanktsiooni subjektiga ei riku rahvusvahelist sanktsiooni.
+- 5) kellega hankelepingu sõlmimine rikuks rahvusvahelist või Vabariigi Valitsuse sanktsiooni rahvusvahelise sanktsiooni seaduse tähenduses.
 
 (2) Käesoleva paragrahvi lõike 1 punkte 1–3 kohaldatakse, kuni isiku karistusandmed ei ole karistusregistrist karistusregistri seaduse kohaselt kustutatud või karistus on tema elu- või asukohariigi õigusaktide alusel kehtiv, kuid maksimaalselt kuni viis aastat süüdimõistva otsuse jõustumisest arvates.
 
-(3) Käesoleva paragrahvi lõiget 1 ei pea hankija kohaldama juhul, kui hankelepingu sõlmimine on hädavajalik ülekaalukast avalikust huvist tuleneval põhjusel ja pakkuja või taotleja kõrvaldamisel jääks hankeleping sõlmimata. Hankija teeb pakkuja või taotleja riigihanke menetlusest kõrvaldamata jätmise kohta põhjendatud kirjaliku otsuse ja võib sõlmida hankelepingu pakkuja või taotlejaga, vaatamata kõrvaldamise aluse olemasolule.
+(3) Käesoleva paragrahvi lõike 1 punkte 1–4 ei pea hankija kohaldama juhul, kui hankelepingu sõlmimine on hädavajalik ülekaalukast avalikust huvist tuleneval põhjusel ja pakkuja või taotleja kõrvaldamisel jääks hankeleping sõlmimata. Hankija teeb pakkuja või taotleja riigihanke menetlusest kõrvaldamata jätmise kohta põhjendatud kirjaliku otsuse ja võib sõlmida hankelepingu pakkuja või taotlejaga, vaatamata kõrvaldamise aluse olemasolule.
 
 (4) Hankija võib kõrvaldada hankemenetlusest pakkuja või taotleja:
 
