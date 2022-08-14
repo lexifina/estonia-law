@@ -12,9 +12,11 @@
 
 - 5. peatükk LAEVA IDENTIFITSEERIMINE
 
-2. osa LAEVAREGISTRID
+2. osa LAEVAREGISTRID JA ANDMEKOGUD
 
 - 6. peatükk ÜLDSÄTTED
+
+- 6¹. peatükk LAEVADE INFOSÜSTEEM
 
 - 7. peatükk LAEVAKINNISTUSRAAMAT
 
@@ -25,6 +27,8 @@
   - 3. jagu Õiguste kinnistamine
 
   - 4. jagu Laevakinnistusraamatu sisu
+
+- 7¹. peatükk KAITSEVÄE JA KAITSELIIDU VEESÕIDUKITE REGISTER
 
 - 8. peatükk VÄIKELAEVAREGISTER
 

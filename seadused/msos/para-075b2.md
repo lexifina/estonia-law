@@ -1,9 +1,17 @@
 # § 75². Laevade järelevalve andmekogu
 
-(1) Laevade järelevalve andmekogu pidamise eesmärk on Eestis registreeritud laevade, väikelaevade ja teisaldatavate ujuvvahendite ning reederi meresõiduohutuse ja sisevetel sõidu ohutuse ning turvalisuse nõuetele vastavusega seonduvate andmete ja nende alusel Transpordiameti tehtava auditeerimise, ülevaatuse ja riikliku järelevalve toimingute ja menetlustega ning otsuste ja ettekirjutustega seonduvate andmete elektrooniline talletamine, süstematiseerimine ja asjaomaste asutuste vahel vahetamine ning ülevaadete koostamine.
+(1) Laevade järelevalve andmekogu pidamise eesmärk on talletada elektrooniliselt, süstematiseerida ja asjaomaste asutuste vahel vahetada järgmisi andmeid ning koostada neist ülevaateid:
 
-(2) Laevade järelevalve andmekogu vastutav töötleja on Transpordiamet.
+- 1) Eestis registreeritud veesõidukite meresõiduohutuse, sisevetel sõidu ohutuse, turvalisuse nõuetele vastavuse ning laevapere liikmete töö- ja elamistingimuste nõuetele vastavuse andmed;
 
-(3) Laevade järelevalve andmekogusse kantavate andmete täpsem koosseis ja nende säilitamise tähtaeg sätestatakse andmekogu põhimääruses.
+- 2) reederi meresõiduohutusalased andmed;
 
-(4) Laevade järelevalve andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+- 3) käesoleva lõike punktides 1 ja 2 nimetatud andmete alusel Transpordiameti tehtava auditeerimise, ülevaatuse ja riikliku järelevalve menetluse andmed.
+
+(1¹) Laevade järelevalve andmekogu peetakse laeva lipuõiguse ja laevaregistrite seaduse § 36¹ lõike 7 alusel loodud laevade infosüsteemis
+
+(2) [Kehtetu]
+
+(3) [Kehtetu]
+
+(4) [Kehtetu]
