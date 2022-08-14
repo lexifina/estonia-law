@@ -2,7 +2,7 @@
 
 (1) Isiku, kelle Vabariigi Valitsuse volitatud valitsusasutus määratles Eesti kodaniku isikut tõendava dokumendi väljaandmise menetluses ekslikult Eesti kodanikuna, loeb Vabariigi Valitsuse volitatud valitsusasutus, arvestades käesoleva paragrahvi lõigetes 2 ja 3 sätestatut, Eesti kodakondsuse omandanuks sellel õiguslikul alusel, nagu ta ekslikult Eesti kodanikuna määratleti.
 
-(2) Vabariigi Valitsuse volitatud valitsusasutus võib jätta isiku, kelle nimetatud asutus määratles Eesti kodaniku isikut tõendava dokumendi väljaandmise menetluses ekslikult Eesti kodanikuna, käesoleva paragrahvi lõikes 1 nimetatud alusel Eesti kodakondsuse omandanuks lugemata, kui isiku suhtes esineb käesoleva seaduse § 21 lõike 1 punktides 2–6 või § 28 lõike 1 punktides 2 või 3 sätestatud asjaolu.
+(2) Vabariigi Valitsuse volitatud valitsusasutus võib jätta isiku, kelle nimetatud asutus määratles Eesti kodaniku isikut tõendava dokumendi väljaandmise menetluses ekslikult Eesti kodanikuna, käesoleva paragrahvi lõikes 1 nimetatud alusel Eesti kodakondsuse omandanuks lugemata, kui isiku suhtes esineb käesoleva seaduse § 21 lõike 1 punktides 2–6 või § 28 lõike 1 punktis 3 või lõikes 1¹ sätestatud asjaolu.
 
 (3) Isiku, kelle Vabariigi Valitsuse volitatud valitsusasutus määratles isikut tõendava dokumendi väljaandmise menetluses ekslikult Eesti kodanikuna, võib nimetatud asutus jätta käesoleva paragrahvi lõike 1 kohaselt Eesti kodakondsuse omandanuks lugemata, kui on tuvastatud, et ta määratleti isikut tõendava dokumendi väljaandmise menetluses ekslikult Eesti kodanikuna võltsitud või valeandmeid sisaldava dokumendi või teadvalt valeandmete esitamise tõttu.
 
