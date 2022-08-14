@@ -20,9 +20,9 @@
 
 - 2) ruumi kasutamise alus;
 
-- 3) ruumi omaniku kirjalik nõusolek, kui elukohateate esitaja ei ole ruumi omanik või elukohateatele ei ole lisatud ruumi kasutamise õigust tõendavat dokumenti;
+- 3) ruumi omaniku kirjalik nõusolek, kui elukohateate esitaja ei ole ruumi omanik või elukohateatele ei ole lisatud ruumi kasutamise õigust tõendavat dokumenti.
 
-- 4) elukoha aadressi kehtivuse alguse kuupäev.
+- 4) [Kehtetu]
 
 (3) Lisaks märgitakse elukohateates:
 
