@@ -6,4 +6,4 @@
 
 (3) Põhipalka võib vähendada kuni 30% võrra erialase ettevalmistusteenistuse või vastava erialase hariduse puudumise korral.
 
-(4) Lisatasu võib maksta täiendavate tööülesannete täitmise või nõutavamast tulemuslikuma töö eest ühes kuus kuni 50% vanglaametniku palgamäära madalaimast summast või palgamäära summast.
+(4) [Kehtetu]
