@@ -12,9 +12,9 @@
 
 (3) Ettepaneku kaasata Kaitseväge või Kaitseliitu käesoleva paragrahvi lõikes 1 nimetatud ülesande täitmisse teeb Vabariigi Valitsusele avaliku korra kaitsmise valdkonna eest vastutav minister. Ettepanek kooskõlastatakse eelnevalt riigikaitse korraldamise valdkonna eest vastutava ministriga.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud ülesande täitmisse võib Kaitseväge ja Kaitseliitu kaasata kõige kauem 30 päevaks otsuse tegemise päevast arvates. Vabariigi Valitsus ei või käesolevas lõikes sätestatud juhul otsustada Kaitseväe või Kaitseliidu uut kaasamist sama juhtumi lahendamiseks.
+(4) Käesoleva paragrahvi lõikes 1 nimetatud ülesande täitmisse võib Kaitseväge ja Kaitseliitu kaasata kuni 30 päevaks otsuse tegemise päevast arvates. Kaitseväe ja Kaitseliidu kaasamist võib pikendada kuni 30 päeva kaupa, järgides käesolevas paragrahvis kaasamise kohta sätestatud tingimusi ja korda.
 
-(5) Kaitseväge või Kaitseliitu võib käesoleva paragrahvi lõikes 1 nimetatud ülesande täitmisse kaasata üksnes juhul, kui asjaomane asutus ei saa õigel ajal või üldse mitte seda ülesannet täita ja puuduvad muud vahendid ülesande täitmiseks.
+(5) Kaitseväge või Kaitseliitu võib käesoleva paragrahvi lõikes 1 nimetatud ülesande täitmisse kaasata üksnes juhul, kui asjaomane asutus ei saa õigel ajal või üldse mitte seda ülesannet täita ja puuduvad muud vahendid ülesande täitmiseks ning kaasamine ei takista oluliselt Kaitseväe või Kaitseliidu põhiülesannete täitmist.
 
 (6) Käesoleva paragrahvi lõike 2 alusel antud korralduses märgitakse:
 

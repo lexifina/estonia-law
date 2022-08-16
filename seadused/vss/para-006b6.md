@@ -1,9 +1,9 @@
-# § 6⁶. Tasuta õigusabi andmine
+# § 6⁶. Tasuta riigi õigusabi andmine
 
-(1) Välismaalasel on õigus saada riigilt õigusabi lahkumisettekirjutuse, väljasaatmise või lahkumisettekirjutuses kohaldatud sissesõidukeelu otsuse vaidlustamiseks juhul, kui välismaalasel puuduvad piisavad rahalised vahendid õigusabi kulude kandmiseks.
+(1) Välismaalasel on õigus saada riigilt õigusabi lahkumisettekirjutuse, lahkumisettekirjutuses kohaldatud sissesõidukeelu või väljasaatmisega seotud otsuse vaidlustamiseks juhul, kui välismaalasel puuduvad piisavad rahalised vahendid õigusabi kulude kandmiseks.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud õigusabi antakse riigi õigusabi seaduses sätestatud korras.
+(2) Välismaalasele antakse õigusabi riigi õigusabi seaduses sätestatud korras.
 
-(3) Kui Siseministeerium või Politsei- ja Piirivalveamet on sõlminud eraõigusliku juriidilise isikuga lepingu õigusabi andmiseks, tagatakse taotlejale käesoleva paragrahvi lõikes 1 sätestatud alusel õigusabi lepingu kohaselt ja tema suhtes ei kohaldata riigi õigusabi seadust.
+(3) Massilisest sisserändest põhjustatud hädaolukorras võib kohus ebaseaduslikult välispiiri ületanud välismaalasele anda riigi õigusabi väljasaatmise või lahkumisettekirjutuse vaidlustamiseks, kuni halduskohus on teinud otsuse, millega välismaalase esitatud kaebus on jäetud rahuldamata.
 
-(4) [Kehtetu]
+(4) Kohus jätab riigi õigusabi taotluse rahuldamata, kui välismaalane on Eestist lahkunud.

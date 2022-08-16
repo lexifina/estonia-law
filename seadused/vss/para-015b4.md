@@ -6,6 +6,8 @@
 
 (3) Politsei- ja Piirivalveamet või Kaitsepolitseiamet taotleb halduskohtult loa välismaalase kinnipidamiseks kuni seitsmeks päevaks, kui massilisest sisserändest põhjustatud hädaolukorras ei ole objektiivse takistuse tõttu võimalik välismaalase suhtes teha vajalikke menetlustoiminguid, et kohus saaks hinnata välismaalase kinnipidamise põhjendatust käesoleva seaduse § 23 lõikes 1 sätestatud alusel.
 
+(3¹) Välismaalase kinnipidamisel hädaolukorras dokumenteeritakse kinnipidamise protokollis vähemalt iga välismaalase nimi või nimed, kinnipidamise õiguslik ja faktiline alus ja põhjendus, kuupäev, kellaaeg ja koht ning protokolli teinud haldusorgani nimetus ja ametniku nimi.
+
 (4) Käesoleva paragrahvi lõikes 3 nimetatud juhul esitab Politsei- ja Piirivalveamet või Kaitsepolitseiamet halduskohtule välismaalase kinnipidamise taotluse hiljemalt 24 tunni jooksul välismaalase kinnipidamisest arvates. Taotluses kirjeldatakse vähemalt massilise sisserände olulisi asjaolusid, loetletakse välismaalased ja nendega seotud menetlustoimingud, mille tegemine on takistatud, ning märgitakse menetlustoimingute läbiviimiseks vajalik aeg.
 
 (5) Välismaalase kinnipidamise tähtaja pikendamise korral hädaolukorras kohaldatakse käesoleva seaduse § 23 lõikes 1¹ ja §-s 25 kinnipidamise tähtaja pikendamise kohta sätestatut.
