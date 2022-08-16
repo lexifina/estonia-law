@@ -14,7 +14,7 @@
 
 - 6) täiskasvanud saatjata alla 16-aastase lapse üleandmiseks tema vanemale või seaduslikule esindajale või lapse toimetamiseks tema vanema või seadusliku esindaja juurde või kohaliku omavalitsuse hoolekandeasutusse seaduses sätestatud liikumispiirangu rikkumise kõrvaldamiseks avalikus kohas;
 
-- 7) nõukogu otsuse 2007/533/JSK, mis käsitleb teise põlvkonna Schengeni infosüsteemi loomist, toimimist ja kasutamist, artikli 32 alusel Schengeni infosüsteemi kantud isiku, kes on kadunud ja keda tema enda turvalisuse huvides või kaitseks ohu eest on vaja ajutiselt paigutada turvalisse paika;
+- 7) Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1862, milles käsitletakse Schengeni infosüsteemi (SIS) loomist, toimimist ja kasutamist politseikoostöös ja kriminaalasjades tehtavas õigusalases koostöös ning millega muudetakse nõukogu otsust 2007/533/JSK ja tunnistatakse see kehtetuks ning tunnistatakse kehtetuks Euroopa Parlamendi ja nõukogu määrus (EÜ) nr 1986/2006 ning komisjoni otsus 2010/261/EL (ELT L 312, 07.12.2018, lk 56–106), artikli 32 alusel Schengeni infosüsteemi kantud isiku, keda tema enda turvalisuse huvides või kaitseks ohu eest on vaja ajutiselt paigutada turvalisse paika;
 
 - 8) hädaohus oleva lapse toimetamiseks ohututesse tingimustesse seadusliku esindaja nõusolekuta, kui lastekaitsetöötaja ei saa või ei saa õigel ajal lapse kaitseks sekkuda.
 

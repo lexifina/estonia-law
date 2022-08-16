@@ -1,11 +1,11 @@
-# § 13. Lastekaitse nõukogu ülesanded
+# § 13. Ennetusnõukogu ülesanded
 
-(1) Lastekaitse nõukogu on valitsuskomisjon, mille ülesanded on:
+(1) Ennetusnõukogu on valitsuskomisjon, mille ülesanded lastekaitsepoliitika korraldamisel on:
 
-- 1) riigi lastekaitsepoliitika eesmärkide seadmine ja nende elluviimiseks vajalike tegevuste koordineerimine;
+- 1) strateegiliste eesmärkide ja prioriteetide seadmine ning valdkonnaüleste tegevuste koordineerimine;
 
 - 2) lapse heaolu tagamist ja lapse õiguste kaitset puudutavate ettepanekute esitamine Vabariigi Valitsusele ja teistele asjaomastele institutsioonidele;
 
-- 3) valdkondadeüleseks lastekaitsealaseks ennetustegevuseks asjakohaste soovituste andmine.
+- 3) Ühinenud Rahvaste Organisatsiooni lapse õiguste komitee esitatud riigipõhiste soovituste ülevaatamine ja sellega seonduvate tegevuste koordineerimine.
 
-(2) Lastekaitse nõukogu koosseisu, liikmete arvu ja töökorra kehtestab Vabariigi Valitsus korraldusega.
+(2) Ennetusnõukogu koosseisu, juhtimise ja töökorra kehtestab Vabariigi Valitsus määrusega.
