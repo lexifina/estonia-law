@@ -2,7 +2,19 @@
 
 (1) Vangla on Justiitsministeeriumi valitsemisalas olev valitsusasutus, mille ülesandeks on vangistuse, aresti ja eelvangistuse täideviimine käesolevas seaduses sätestatud korras.
 
-(1¹) Valdkonna eest vastutav minister määrab ülesannete jaotuse Justiitsministeeriumi ja vanglate vahel. Kui ametikoht vanglas on allutatud Justiitsministeeriumi juhtimisele, siis võib valdkonna eest vastutav minister määrusega ette näha, et Justiitsministeerium nimetab ametniku sellele ametikohale ja vabastab ametist. Ülesannete jaotuse ja ülesannete ülemineku korra vanglate ja Justiitsministeeriumi vahel kehtestab valdkonna eest vastutav minister määrusega.
+(1¹) Justiitsministeeriumi ja vanglate ülesannete jaotuse, ülesannete ülemineku korra ja vastutuse ulatuse kehtestab valdkonna eest vastutav minister määrusega.
+
+(1²) Vangla teenistuskoha või struktuuriüksuse võib allutada Justiitsministeeriumi juhtimisele. Kui vangla ameti- või töökoht või struktuuriüksus on allutatud Justiitsministeeriumi juhtimisele, siis Justiitsministeerium või tema volitatud isik nimetab ametniku ametikohale ja vabastab ta ametikohalt või sõlmib töötajaga töölepingu ja lõpetab selle.
+
+(1³) Justiitsministeeriumi juhtimisele allutatud ameti- või töökoha ülesannete täitmiseks ettenähtud riigieelarve vahendeid ja vangla riigivara valitseb Justiitsministeerium.
+
+(1⁴) Käesoleva paragrahvi lõikes 1² nimetatud juhul on Justiitsministeeriumi ametnikul õigus anda vanglateenistuse töö korraldamiseks avaliku teenistuse seaduse §-s 67 nimetatud teenistusalaseid akte.
+
+(1⁵) Teenistusalaste aktide andmise alused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(1⁶) Käesoleva paragrahvi lõikes 1² nimetatud juhul nimetab vanglat teenistuskoha järgi esindavad isikud ja kehtestab vangla esindamise korra valdkonna eest vastutav minister määrusega.
+
+(1⁷) Halduskohtumenetluses esindab vanglat vangla direktor või Justiitsministeerium. Vangla direktoril ja Justiitsministeeriumil on õigus anda halduskohtumenetluses vangla esindamiseks üld- ja erivolitusi. Üld- või erivolituse alusel esindajale kohaldatakse halduskohtumenetluse seadustiku § 32 lõike 1 punktis 5 sätestatut.
 
 (2) Vangla moodustab ning vangla põhimääruse, koosseisud ja vangla sisekorraeeskirjad kehtestab valdkonna eest vastutav minister määrusega.
 

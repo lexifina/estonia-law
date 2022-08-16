@@ -1,3 +1,3 @@
-# § 14. Kriminaalhooldusametniku ametisse nimetamine
+# § 14. Kriminaalhooldusametniku katseaeg
 
-Kriminaalhooldusametniku nimetab kuuekuulise katseajaga ametisse vangla direktor.
+Kriminaalhooldusametnikule kohaldatakse katseaega kuni kuus kuud ametikohale asumisest arvates.

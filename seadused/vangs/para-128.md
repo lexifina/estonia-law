@@ -14,4 +14,4 @@
 
 (5) Vanglaametniku üleviimise otsustab tema ametisse nimetamise õigust omav isik. Kui vanglaametniku üleviimisega kaasneb tema ametisse nimetamise õigust omavate isikute vahetumine, nimetatakse vanglaametnik ametisse senisele ametikohale nimetamise õigust omava isiku kirjalikul nõusolekul.
 
-(5¹) Vanglaametniku teenistusele ei kohaldata avaliku teenistuse seaduse § 33.
+(5¹) [Kehtetu]
