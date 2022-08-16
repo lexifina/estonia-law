@@ -1,6 +1,6 @@
 # § 10. Narkomaania leviku tõkestamine
 
-(1) Narkootiliste ja psühhotroopsete ainete ebaseadusliku tarvitamise tõkestamist ning narkomaania leviku vähendamist korraldatakse käesoleva seaduse ja Vabariigi Valitsuse kinnitatava vastavat valdkonda hõlmava strateegilise arengukava alusel.
+(1) Narkootiliste ja psühhotroopsete ainete ebaseadusliku tarvitamise tõkestamist ning narkomaania leviku vähendamist korraldatakse korrakaitseseaduse §-s 20 nimetatud ennetusnõukogu koordineerimisel ning käesoleva seaduse ja Vabariigi Valitsuse kinnitatava vastavat valdkonda hõlmava strateegilise arengukava alusel.
 
 (2) Vabariigi Valitsus ja kohalikud omavalitsused soodustavad igati narkomaania leviku tõkestamist taotlevate mittetulundusühingute ja sihtasutuste tegevust.
 
