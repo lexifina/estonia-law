@@ -2,7 +2,13 @@
 
 (1) Võrguettevõtjal on õigus katkestada võrguühendus tarbijale ette teatamata, kui on ohustatud inimeste elu, tervis, vara või keskkond.
 
-(2) Võrguettevõtjal on õigus katkestada võrguühendus gaasi ebaseadusliku kasutamise tuvastamise hetkest viivitamata.
+(2) Võrguettevõtjal on õigus katkestada võrguühendus viivitamata:
+
+- 1) gaasi ebaseaduslikult kasutaval turuosalisel;
+
+- 2) hädaolukorras avatud tarne lepinguta turuosalisel, välja arvatud käesoleva seaduse § 6¹ lõike 1 punktides 1–3 nimetatud tarbijal;
+
+- 3) hädaolukorras kehtestatud gaasinõudluse kohustusliku vähendamise meedet rikkunud turuosalisel.
 
 (3) Võrguettevõtjal on õigus katkestada gaasivarustus, teatades sellest vähemalt seitse päeva ette, kui:
 

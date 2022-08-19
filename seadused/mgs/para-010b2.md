@@ -14,6 +14,8 @@
 
 - 5) turuosalise võrgulepingu kehtivusaeg;
 
+- 5¹) turuosalise kuulumine käesoleva seaduse § 6¹ lõikes 1 sätestatud tarbijarühma;
+
 - 6) muud andmed, mis on vajalikud käesoleva paragrahvi lõikes 1 sätestatud eesmärkide täitmiseks.
 
 (3) Avatud tarnija edastab andmevahetusplatvormile turuosalise müügilepingu kehtivusaja ja avatud tarnija andmed.

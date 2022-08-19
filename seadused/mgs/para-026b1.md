@@ -1,12 +1,12 @@
 # § 26¹. Varustuskindluse miinimumnõuded
 
-(1) Varustuskindluse tagamisel tarnehäire korral tuleb lähtuda Euroopa Parlamendi ja nõukogu määruses (EL) nr 994/2010 sätestatud nõuetest.
+(1) Varustuskindluse tagamisel tarnehäire korral tuleb lähtuda Euroopa Parlamendi ja nõukogu määruses (EL) 2017/1938 sätestatud nõuetest.
 
-(2) Kaitstud tarbija, kelle suhtes rakendatakse Euroopa Parlamendi ja nõukogu määruse (EL) nr 994/2010 artiklis 8 sätestatud varustuskindluse normi, on:
+(2) Kaitstud tarbija, kelle suhtes rakendatakse Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1938 artiklis 8 sätestatud varustuskindluse normi, on:
 
 - 1) kodutarbija, kelle tarbijapaigaldis on ühendatud jaotusvõrguga;
 
-- 2) eluruumide kütteks soojust tootev ettevõtja, kellel ei ole võimalik kasutada kütusena muud kütust kui gaas.
+- 2) soojusettevõtja, kes toodab eluruumide kütteks soojust kaugkütterajatisega, millel ei ole võimalik kasutada kütusena muud kütust kui gaas ning kelle omandis või valduses olevasse soojuse jaotamiseks kasutatavasse kaugküttevõrku ei ole võimalik toota soojust gaasist erinevat kütust kasutava kaugkütterajatisega.
 
 (3) [Kehtetu]
 

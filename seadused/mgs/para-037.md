@@ -52,11 +52,11 @@
 
 - 19) hindab ja jälgib võrgu arengukava rakendamiseks tehtavaid investeeringuid ning annab vajaduse korral soovitusi investeerimiskava muutmiseks;
 
-- 20) avaldab oma veebilehel veeldatud gaasi terminali kasutamise tüüptingimused ja tariifid ning lähtub sellest terminali kasutamise tingimuste ja tariifide kooskõlastamisel;
+- 20) kooskõlastab terminali kasutamise lepingu tüüptingimused ja tariifide arvutamise metoodika;
 
 - 21) avaldab oma veebilehel teabe tarbija õiguste, kehtivate õigusaktide ja vaidluse lahendamise võimaluste kohta;
 
-- 22) täidab Euroopa Parlamendi ja nõukogu määruses (EL) nr 994/2010 nimetatud pädevale asutusele pandud kohustusi;
+- 22) täidab Euroopa Parlamendi ja nõukogu määruses (EL) 2017/1938 nimetatud pädevale asutusele pandud kohustusi;
 
 - 23) edastab nõukogu määruse (EL, Euratom) nr 617/2010 artiklis 3 nimetatud andmed Euroopa Komisjonile;
 
@@ -68,7 +68,9 @@
 
 - 27) esitab vajaduse korral ettepaneku süsteemihalduri ülekoormusega tegelemise ja võimsuse jaotamise metoodika muutmiseks;
 
-- 28) tagab juurdepääsu tarbijate tarbimisandmetele.
+- 28) tagab juurdepääsu tarbijate tarbimisandmetele;
+
+- 29) lahendab solidaarsuslepingu täitmisest tulenevaid lepingupoolte vaidluseid.
 
 (3¹) Konkurentsiamet võib kehtestada gaasi ajutise ülekande- või jaotamishinna ning hoidla ja terminali kasutamise hinna kõige kauem kaheks kuuks olukorras, kus ülekande- või jaotamishind või hoidla ja terminali kasutamishind ei ole põhjendatud või hinda ei ole määratud ning gaasiettevõtja ei järgi Konkurentsiameti ettekirjutusi. Enam teenitud tulu, mida gaasiettevõtja põhjendamata ülekande- või jaotamishinna kasutamise ajal teenis, arvestatakse võrguteenuste hindade kooskõlastamisel müügitulust maha.
 

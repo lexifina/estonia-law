@@ -28,7 +28,9 @@
 
 - 2) lennujaama haldaja;
 
-- 3) sadama pidaja.
+- 3) sadama pidaja;
+
+- 4) veeldatud gaasi terminali haldur.
 
 (9) Kui käesoleva paragrahvi lõigetes 5 ja 8 nimetatud järelevalvetasu maksmise kohustusega (edaspidi rahastamiskohustus) ettevõtja on teenuse osutamise lõpetanud, on ta rahastamiskohustusest vabastatud.
 

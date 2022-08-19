@@ -4,17 +4,19 @@
 
 - 1) tagab gaasisüsteemi varustuskindluse;
 
+- 1¹) loob koostöös turuosalistega Eestisse veeldatud maagaasi vastuvõtmise võimekuse, kui see on vajalik gaasisüsteemi varustuskindluse parandamiseks;
+
 - 2) planeerib ja juhib gaasivarustust gaasisüsteemis, gaasi jaotamist võrgus ning gaasi tarbimist, arvestades seejuures gaasisüsteemi tehnilisi piiranguid;
 
 - 2¹) täidab Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 715/2009, maagaasi ülekandevõrkudele juurdepääsu tingimuste kohta ning millega tunnistatakse kehtetuks määrus (EÜ) nr 1775/2005 (ELT L 211, 14.08.2009, lk 36–54), ülekandevõrgu haldurile sätestatud nõudeid võimsuse jaotamise põhimõtete, ülekoormuse juhtimise reeglite, tasakaalustuseeskirjade, võimsustega kauplemise, läbipaistvusnõuete ja andmete säilitamise kohta;
 
 - 2²) tagab ülekandevõrgule juurdepääsu kolmandatele isikutele Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 715/2009 ülekandevõrgu haldurile sätestatud nõuete kohaselt;
 
-- 2³) täidab Euroopa Parlamendi ja nõukogu määruses (EL) nr 994/2010 ülekandevõrgu haldurile sätestatud nõudeid;
+- 2³) täidab Euroopa Parlamendi ja nõukogu määruses (EL) 2017/1938 ülekandevõrgu haldurile sätestatud nõudeid;
 
 - 2⁴) teeb koostööd Euroopa maagaasi ülekandesüsteemi haldurite võrgustiku raames piirkondlikul ja Euroopa Liidu tasandil maagaasituru tõhusaks toimimiseks Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 715/2009 sätestatud nõuete kohaselt;
 
-- 2⁵) esitab Konkurentsiametile investeeringu kava, mis tagab Euroopa Parlamendi ja nõukogu määruse (EL) nr 994/2010 artiklis 6 sätestatud infrastruktuurinormi tagamiseks vajalikud meetmed alates 2014. aasta 3. detsembrist või tõendab infrastruktuurinormi täitmist asjakohaste turumeetmetega;
+- 2⁵) esitab Konkurentsiametile investeeringu kava, mis tagab Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1938 artiklis 6 sätestatud infrastruktuurinormi tagamiseks vajalikud meetmed alates 2014. aasta 3. detsembrist või tõendab infrastruktuurinormi täitmist asjakohaste turumeetmetega;
 
 - 2⁶) esitab nõukogu määruse (EL, Euratom) nr 617/2010, mis käsitleb komisjoni teavitamist Euroopa Ühenduse energeetika infrastruktuuri investeerimisprojektidest ning millega tunnistatakse kehtetuks määrus (EÜ) nr 736/96 (ELT L 180, 15.07.2010, lk 7–13), artiklis 3 nimetatud andmed Konkurentsiametile iga kahe aasta järel komisjoni määruses (EL, Euratom) nr 833/2010, millega rakendatakse nõukogu määrus (EL, Euratom) nr 617/2010 (ELT L 248, 22.09.2010, lk 36–56), esitatud vormi kohaselt;
 

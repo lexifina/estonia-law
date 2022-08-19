@@ -38,4 +38,4 @@
 
 (6) Gaasiettevõtja korraldab oma majandusaasta aruande koostamise, esitamise ja avalikustamise vastavalt raamatupidamise seadusele. Kui audiitorkontroll on kohustuslik, peab vandeaudiitori aruanne muu hulgas sisaldama hinnangut gaasiettevõtja majandusaasta aruande ja selle lisade vastavuse kohta käesolevale seadusele.
 
-(7) Konkurentsiameti nõudmisel esitab gaasiettevõtja Konkurentsiametile Euroopa Parlamendi ja nõukogu määruses (EL) nr 994/2010, milles käsitletakse gaasivarustuse kindluse tagamise meetmeid (ELT L 295, 12.11.2010, lk 1–21), sätestatud pädeva asutuse kohustuse täitmiseks vajaliku teabe.
+(7) Konkurentsiameti nõudmisel esitab gaasiettevõtja Konkurentsiametile Euroopa Parlamendi ja nõukogu määruses (EL) 2017/1938 sätestatud pädeva asutuse kohustuse täitmiseks vajaliku teabe.

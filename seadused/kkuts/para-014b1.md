@@ -19,3 +19,5 @@
 (9) Võrguettevõtja esitab loetelu kehtivatest lepingutest, mis on tema ja soojuse tootja vahel sõlmitud enne 2010. aasta 1. novembrit Konkurentsiametile hiljemalt 2010. aasta 31. detsembril.
 
 (10) Käesolevas paragrahvis sätestatu ei vabasta soojusettevõtjat kohustusest kooskõlastada Konkurentsiametiga soojuse piirhind käesoleva seaduse §-s 9 sätestatud korras.
+
+(11) Käesolevat paragrahvi ei kohaldata võrguettevõtjale, kes jaotab soojust tõhusas kaugküttes ja -jahutuses energiamajanduse korralduse seaduse tähenduses.
