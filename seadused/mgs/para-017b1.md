@@ -14,6 +14,8 @@
 
 - 5) annab süsteemihaldurile, teistele terminali halduritele ja teistele võrguettevõtjatele vajalikku teavet, et tagada gaasi ülekanne kooskõlas ühendatud võrkude töökindla ja tõhusa kasutamisega.
 
+(2¹) Terminali haldur on hädaolukorra seaduse § 36 lõike 1 punktis 2 nimetatud elutähtsa teenuse osutaja.
+
 (3) Terminali haldur ei tohi avaldada oma ülesannete täitmise käigus teatavaks saanud ärisaladust kolmandatele isikutele, välja arvatud juhul, kui teabe avaldamine on ette nähtud seadusest tulenevate kohustuste täitmiseks.
 
 (4) Terminali haldur kooskõlastab terminali kasutamise lepingu tüüptingimused ja tariifide arvutamise metoodika Konkurentsiametiga.

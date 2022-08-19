@@ -38,7 +38,7 @@
 
 (14) Võrguettevõtja peab tagama oma tegevuse kohta käiva äriliselt kasuliku teabe kasutamise võrdse kohtlemise põhimõttest lähtuvalt.
 
-(15) Hädaolukorra seaduse § 34 lõike 2 punktis 2 nimetatud elutähtsa teenuse osutaja on:
+(15) Hädaolukorra seaduse § 36 lõike 1 punktis 2 nimetatud elutähtsa teenuse osutaja on:
 
 - 1) ettevõtja, kes osutab gaasivõrgus ülekandeteenust;
 

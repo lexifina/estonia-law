@@ -8,7 +8,7 @@
 
 - 1) vajalike tegevuskulude katmine;
 
-- 2) investeeringud tegevus- ja arenduskohustuse täitmiseks;
+- 2) investeeringud varustuskindluse tagamise ning tegevus- ja arenduskohustuse täitmiseks;
 
 - 3) keskkonnanõuete täitmine;
 

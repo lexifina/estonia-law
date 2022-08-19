@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse § 53¹ lõike 8 punktis 1 nimetatud universaalse postiteenuse osutaja puhul võtab Konkurentsiamet järelevalvetasu väljaarvutamisel ja vastavasisulise korralduse andmisel aluseks postiteenuse osutaja poolt postiseaduse alusel üks kord kvartalis esitatava tulu- ja kuluarvestuse deklaratsiooni.
 
-(4) Käesoleva seaduse § 53¹ lõike 8 punktis 2 nimetatud lennujaama haldaja ja punktis 3 nimetatud sadama pidaja esitavad pärast majandusaasta aruande esitamise tähtaja möödumist kahe nädala jooksul Konkurentsiametile deklaratsiooni vastavalt teenuste müügitulule eriseadustega reguleeritud turul. Kui majandusaasta ei ühti kalendriaastaga, esitatakse deklaratsioon hiljemalt iga kalendriaasta 15. juulil.
+(4) Käesoleva seaduse § 53¹ lõike 8 punktis 2 nimetatud lennujaama haldaja, punktis 3 nimetatud sadama pidaja ja punktis 4 nimetatud veeldatud gaasi terminali haldur esitavad pärast majandusaasta aruande esitamise tähtaja möödumist kahe nädala jooksul Konkurentsiametile deklaratsiooni vastavalt teenuste müügitulule eriseadustega reguleeritud turul. Kui majandusaasta ei ühti kalendriaastaga, esitatakse deklaratsioon hiljemalt iga kalendriaasta 15. juulil.
 
 (5) Järelevalvetasu saamiseks teeb Konkurentsiamet igal kalendriaastal hiljemalt 31. augustil ettevõtjatele teatavaks vastavasisulise korralduse, märkides kohaldatava järelevalvetasu määra, maksmisele kuuluva järelevalvetasu summa ja maksmise tähtaja.
 
