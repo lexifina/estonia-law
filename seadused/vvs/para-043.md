@@ -2,6 +2,8 @@
 
 (1) Valitsusasutuste haldamisel võivad olla riigi eelarvest finantseeritavad riigiasutused, kelle põhiülesandeks ei ole täidesaatva riigivõimu teostamine. Seaduse alusel võivad valitsusasutuste hallatavad riigiasutused teostada täidesaatvat riigivõimu.
 
+(1¹) Valitsusasutuse hallatava riigiasutuse juhiga sõlmitakse tähtajaline tööleping viieks aastaks, kui seaduses ei ole sätestatud teisiti.
+
 (2) Käesoleva paragrahvi 1. lõikes nimetatud riigiasutused teenindavad valitsusasutusi või täidavad teisi riiklikke ülesandeid kultuuri, hariduse, sotsiaal- või muus valdkonnas.
 
 (3) Valitsusasutuste hallatavaid riigiasutusi moodustavad, korraldavad ümber ja nende tegevuse lõpetavad Vabariigi Valitsus või Vabariigi Valitsuse määratavas korras valitsusasutused, kui seaduses ei sätestata teisiti.

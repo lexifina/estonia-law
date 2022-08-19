@@ -14,7 +14,7 @@
 
 - 6) Vabariigi Valitsuse tagasiastumisel.
 
-(2) Minister esitab tagasiastumisavalduse Vabariigi Presidendile peaministri kaudu. Peaminister edastab avalduse selle saamise päevast hiljemalt ühe kuu jooksul.
+(2) Minister esitab tagasiastumisavalduse peaministrile, kes edastab selle ühe kuu jooksul Vabariigi Presidendile. Peaministril on õigus tagasiastumisavaldus kolme päeva jooksul tagasi lükata. Kui minister esitab tagasiastumisavalduse uuesti, edastab peaminister avalduse Vabariigi Presidendile.
 
 (2¹) Erandina käesoleva paragrahvi lõikes 2 sätestatust loetakse minister tagasiastumisavalduse esitanuks tema valimisel Euroopa Parlamendi liikmeks, kui ta ei teavita kümne päeva jooksul, arvates valimistulemuste väljakuulutamise päevast, Vabariigi Valimiskomisjoni, et ta soovib jätkata oma senises ametis ja Euroopa Parlamendi liikme mandaadist loobuda.
 

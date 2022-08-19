@@ -4,4 +4,4 @@
 
 (2) Ameti ja inspektsiooni peadirektori käskkiri peab vastama haldusmenetluse seaduses sätestatud vorminõuetele ning jõustub käesoleva seaduse § 52 4. lõikes ettenähtud ajal.
 
-(3) Ameti või inspektsiooni peadirektor saadab käskkirja viivitamata ministrile.
+(3) [Kehtetu]

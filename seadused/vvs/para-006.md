@@ -6,7 +6,7 @@
 
 «Asudes täitma Vabariigi Valitsuse liikme kohustusi, olen teadlik, et kannan selles ametis vastutust Eesti Vabariigi ja oma südametunnistuse ees. Tõotan pühalikult jääda ustavaks Eesti Vabariigi põhiseaduslikule korrale ning pühendada oma jõu eesti rahva heaolu ja tuleviku kindlustamisele.».
 
-(3) Vabariigi Valitsuse ametisse astumisel annab suulise ametivande peaminister. Seejärel kirjutavad vande tekstile alla kõik ametisse astuva valitsuse liikmed.
+(3) Vabariigi Valitsuse ametisse astumisel annab suulise ametivande peaminister. Seejärel kirjutavad vande tekstile alla ametisse astuva valitsuse liikmed.
 
 (4) Minister, kes astub ametisse pärast Vabariigi Valitsuse ametisse astumist, annab suulise ametivande ja kirjutab vandetekstile alla peaministri juuresolekul.
 
