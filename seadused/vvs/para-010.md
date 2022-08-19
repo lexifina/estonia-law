@@ -14,7 +14,7 @@
 
 (2) Käesoleva paragrahvi 1. lõike punktides 2, 3, 4 ja 5 nimetatud juhtudel esitatakse teade kirjalikult.
 
-(3) Käesoleva paragrahvi 1. lõike punktide 2 ja 3 alusel Vabariigi Valitsuse tagasiastumisest teatanud isik teeb seda ka Riigikogus.
+(3) Käesoleva paragrahvi 1. lõike punktide 2 ja 3 alusel Vabariigi Valitsuse tagasiastumisest teatanud isik teavitab sellest ka Riigikogu.
 
 (4) Kui Vabariigi Valitsus astub tagasi peaministri kohta tehtud süüdimõistva kohtuotsuse jõustumise tõttu, teeb selle Riigikogule teatavaks Vabariigi President järgmisel päeval pärast kohtult teate saamist.
 

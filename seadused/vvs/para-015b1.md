@@ -1,6 +1,8 @@
 # § 15¹. Eesti esindamine Euroopa Liidu Nõukogus
 
-(1) Euroopa Liidu Nõukogus esindab Eestit vastava valdkonna minister.
+(1) Vabariigi Valitsus osaleb Euroopa Liidu Nõukogu töös ja kujundab seisukohti Euroopa Liidu õigusaktide eelnõude ning muude Euroopa Liidu asjade kohta.
+
+(1¹) Euroopa Liidu Nõukogus esindab Eestit vastava valdkonna minister.
 
 (2) Kui minister ei saa haiguse, puhkuse või muu takistuse tõttu täita oma ülesandeid Euroopa Liidu Nõukogus, asendab teda Vabariigi Valitsuse heakskiidul teine minister.
 

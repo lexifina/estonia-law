@@ -38,6 +38,8 @@
 
 - 13¹) tagab sisekontrolli süsteemi rakendamise ja siseaudiitori kutsetegevuse korraldamise ministeeriumis ja ministeeriumi valitsemisalas olevates valitsusasutustes ning valitsusasutuste hallatavates riigiasutustes;
 
+- 13²) peab vähemalt kord aastas Riigikogus ettekande, milles annab ülevaate oma vastutusvaldkonna tegevustest ja arengust;
+
 - 14) täidab muid ülesandeid, mis talle on pandud seaduse või Vabariigi Valitsuse määruse, korralduse või peaministri korraldusega.
 
 (2) Kui ministri valitsemisalasse kuuluv küsimus puudutab ka teiste ministeeriumide valitsemisalasid või kui asju otsustatakse kokkuleppel teiste ministritega, kooskõlastab minister otsuse teiste ministritega. Kui kokkulepet ei saavutata, esitatakse küsimus otsustamiseks Vabariigi Valitsusele.
