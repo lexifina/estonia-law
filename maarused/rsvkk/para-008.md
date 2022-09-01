@@ -58,7 +58,7 @@
 
 - 27) välispiiride valvamiseks mõeldud Politsei- ja Piirivalveameti seire- ja valvesüsteemide tehniline teave ja tööparameetrid, mis ei ole avalikest allikatest kättesaadav ja mille avalikuks tulek kahjustab sisejulgeoleku tagamist. See teave salastatakse piiratud tasemel 10 aastaks;
 
-- 28) välispiiride valvamiseks mõeldud Politsei- ja Piirivalveameti seire- ja valvesüsteemide ülesehituse ja tehniliste parameetrite kohta käiv koondteave, mis sisaldab süsteemide üldist kirjeldust või andmeid süsteemi kuuluvate seadmete täpsete tehniliste näitajate kohta. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 28) välispiiride valvamiseks mõeldud Politsei- ja Piirivalveameti seire- ja valvesüsteemide ülesehituse ja tehniliste parameetrite kohta käiv koondteave, mis sisaldab süsteemide üldist kirjeldust või andmeid süsteemi kuuluvate seadmete täpsete tehniliste näitajate kohta. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks või kasutamise lõppemiseni;
 
 - 29) välispiiride valvamiseks mõeldud Politsei- ja Piirivalveameti seire- ja valvesüsteemide katvuspiirkondi kajastavate testide tulemused. See teave salastatakse piiratud tasemel 10 aastaks;
 

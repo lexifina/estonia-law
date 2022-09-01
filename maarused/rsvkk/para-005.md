@@ -70,7 +70,7 @@
 
 - 2) [Kehtetu]
 
-- 3) mereväe relvasüsteemide taktikalised andmed, välja arvatud mereväebaasi relvasüsteemide taktikalised andmed. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks.
+- 3) mereväe relvasüsteemide taktikalised andmed. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks.
 
 (5) Kaitseväe radariteabe ja seiresüsteemidelt kogutud teabe osas on riigisaladuseks:
 
