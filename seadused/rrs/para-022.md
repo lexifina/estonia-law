@@ -18,7 +18,9 @@
 
 - 8) isiku teade oma andmete kohta;
 
-- 9) e-residendi digitaalse isikutunnistuse väljaandja teade e-residentsuse kohta.
+- 9) e-residendi digitaalse isikutunnistuse väljaandja teade e-residentsuse kohta;
+
+- 10) muu eespool nimetamata dokument.
 
 (2) Käesoleva paragrahvi lõike 1 punktides 1–4 nimetatud dokumendid võib olla väljastanud ka välisriigi asutus, kui sellist dokumenti Eestis tunnustatakse.
 

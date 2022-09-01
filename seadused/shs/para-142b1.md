@@ -18,7 +18,9 @@
 
 - 8) kohaliku omavalitsuse üksuse poolt matuse korraldamise kulude katmiseks makstava toetuse andmed ja kohaliku omavalitsuse üksuse poolt matuse korraldamise andmed – toetuse taotleja andmed ja selle isiku andmed, kelle matuse korraldamise kulude katmiseks toetust makstakse; matuse korraldanud kohaliku omavalitsuse üksuse üldandmed ja selle isiku andmed, kelle matuse kohaliku omavalitsuse üksus korraldas;
 
-- 8¹) rahvusvahelise kaitse saanud isiku või perekonna eest välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed.
+- 8¹) rahvusvahelise kaitse saanud isiku või perekonna eest välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed;
+
+- 9) riikliku perelepitusteenuse seaduses sätestatud perelepitusteenusega seotud andmed – lepitusosaliste üldandmed, vaidlusest puudutatud lapse üldandmed, lepitusmenetluse üldandmed, lepitusmenetlusega seotud toimingute ja dokumentide andmed ning perelepitusteenuse osutamisega seotud andmed.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud andmetele töödeldakse sotsiaalteenuste ja -toetuste andmeregistris välismaalasele rahvusvahelise kaitse andmise seaduse kohaselt vastu võetud rahvusvahelist kaitset taotleva ja kaitse saanud isiku kohta tema abivajaduse hindamiseks ja talle abi pakkumiseks järgmisi andmeid:
 

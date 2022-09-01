@@ -6,6 +6,8 @@
 
 (3) Käesoleva seaduse § 15¹ lõike 4 alusel töödeldud ning sotsiaalteenuste ja -toetuste andmeregistrisse kantud andmeid säilitatakse isikute 27-aastaseks saamiseni.
 
+(3¹) Käesoleva seaduse § 142¹ punktis 9 nimetatud andmeid säilitatakse kuni perelepitusteenusest puudutatud lapse täisealiseks saamiseni.
+
 (4) Sotsiaalteenuste ja -toetuste andmeregistrisse kantud lapsendamise ning hoolduspere sooviavaldusi säilitatakse 50 aastat menetluse lõpukuupäevast arvates.
 
 (5) Pärast käesoleva paragrahvi lõigetes 2–4 nimetatud säilitamise tähtaega andmed anonüümitakse.
