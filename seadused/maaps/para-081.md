@@ -8,7 +8,7 @@
 
 (4) Korrastamistingimusi esitades peab Keskkonnaamet lähtuma keskkonnamõju hindamise soovitustest, kui keskkonnamõju on hinnatud, ja kaevandamisloale kantud korrastamise suunast. Põhjendatud juhul võib lähtuda korrastamistingimusi esitades ka muust korrastamise suunast, kui selle mõju on keskkonnamõju hindamise või keskkonnamõju strateegilise hindamise raames hinnatud.
 
-(5) Keskkonnaamet küsib korrastamistingimuste kohta maaomaniku ja kohaliku omavalitsuse üksuse arvamust ja juhul, kui kaevandatud maa asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, ka Kaitseministeeriumi arvamust.
+(5) Keskkonnaamet küsib korrastamistingimuste kohta maaomaniku ja kohaliku omavalitsuse üksuse arvamust ja juhul, kui kaevandatud maa asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, ka Riigi Kaitseinvesteeringute Keskuse arvamust.
 
 (6) Keskkonnaamet esitab korrastamistingimused kuue kuu jooksul alates kaevandamisloa omajalt sellekohase taotluse saamisest.
 

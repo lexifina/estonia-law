@@ -6,7 +6,7 @@
 
 (3) Kaevandamisloa andja saadab käesoleva seaduse § 21 lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi kaevandamise loa taotluse arvamuse saamiseks viivitamata valdkonna eest vastutavale ministrile, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
 
-(4) Kui mäeeraldis või selle teenindusmaa asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, saadab kaevandamisloa andja kaevandamisloa taotluse arvamuse saamiseks Kaitseministeeriumile, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
+(4) Kui mäeeraldis või selle teenindusmaa asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, saadab kaevandamisloa andja kaevandamisloa taotluse arvamuse saamiseks Riigi Kaitseinvesteeringute Keskusele, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
 
 (5) Kui mäeeraldis või selle teenindusmaa asub kinnismälestisel, muinsuskaitsealal või selle kaitsevööndis, saadab kaevandamisloa andja kaevandamisloa taotluse arvamuse saamiseks Muinsuskaitseametile, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
 
@@ -16,7 +16,7 @@
 
 (8) Kaevandamisloa andja saadab käesoleva seaduse § 21 lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi kaevandamise loa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks valdkonna eest vastutavale ministrile, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
 
-(9) Kui mäeeraldis või selle teenindusmaa asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, saadab kaevandamisloa andja kaevandamisloa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks Kaitseministeeriumile, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
+(9) Kui mäeeraldis või selle teenindusmaa asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, saadab kaevandamisloa andja kaevandamisloa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks Riigi Kaitseinvesteeringute Keskusele, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
 
 (10) Kui mäeeraldis või selle teenindusmaa asub kinnismälestisel, muinsuskaitsealal või selle kaitsevööndis, saadab kaevandamisloa andja kaevandamisloa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks Muinsuskaitseametile, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
 

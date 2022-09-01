@@ -18,7 +18,7 @@
 
 (4) Loa andmise menetlemisel korraldatakse avatud menetlus.
 
-(5) Kui maavara ning maavarana arvele võtmata kivimi ja setendi võtmise koht asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, saadab loa andja käesoleva paragrahvi lõikes 2 nimetatud taotluse arvamuse saamiseks Kaitseministeeriumile, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
+(5) Kui maavara ning maavarana arvele võtmata kivimi ja setendi võtmise koht asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, saadab loa andja käesoleva paragrahvi lõikes 2 nimetatud taotluse arvamuse saamiseks Riigi Kaitseinvesteeringute Keskusele, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
 
 (6) Kui maavara ning maavarana arvele võtmata kivimi ja setendi võtmise koht asub kinnismälestisel, muinsuskaitsealal või selle kaitsevööndis, saadab loa andja käesoleva paragrahvi lõikes 2 nimetatud taotluse arvamuse saamiseks Muinsuskaitseametile, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
 

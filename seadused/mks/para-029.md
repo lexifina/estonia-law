@@ -128,9 +128,11 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 52) Rahvusarhiivile arhiiviseaduses sätestatud ülesannete täitmiseks;
 
-- 53) Kaitseressursside Ametile kaitseväeteenistuse seaduses sätestatud kutsealuse ja asendusteenistuja kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve korraldamiseks ning riigikaitseseaduses sätestatud riigikaitseülesande määramiseks ja täitmise tagamiseks, riigikaitseseaduses sätestatud asja sundkasutusse võtmise ja sundvõõrandamise otsustamiseks, teatavaks tegemiseks ja täitmise tagamiseks ning riigikaitseseaduses sätestatud riigikaitselise töökohustuse nõuete täitmise kontrollimiseks;
+- 53) Kaitseressursside Ametile kaitseväeteenistuse seaduses sätestatud kutsealuse ning asendusteenistuja kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve teostamiseks ning riigikaitseseaduses sätestatud riigikaitselise töökohustuse nõuete kontrollimiseks;
 
-- 54) Kaitseväele kaitseväeteenistuse seaduses ja riigikaitseseaduses nimetatud reservis oleva isiku kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve korraldamiseks ning Kaitseväe korralduse seaduses sätestatud kaitseväeluure teostamiseks;
+- 53¹) Riigi Kaitseinvesteeringute Keskusele riigikaitseseaduse alusel ühekordse riigikaitseülesande andmiseks ja teatavaks tegemiseks, asja sundkasutusse võtmiseks ja sundvõõrandamiseks ning nende teatavaks tegemiseks, samuti nende täitmise tagamiseks ja järelevalve teostamiseks;
+
+- 54) Kaitseväele kaitseväeteenistuse seaduses ja riigikaitseseaduses nimetatud reservis oleva isiku kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve teostamiseks, riigikaitseseaduse alusel ühekordse töökohustuse panemiseks, selle täitmise tagamiseks ja järelevalve teostamiseks, ning Kaitseväe korralduse seaduses sätestatud kaitseväeluure teostamiseks;
 
 - 55) riigikaitseseaduse § 51¹ lõikes 1 ja hädaolukorra seaduse § 26 lõikes 1 nimetatud isikule või asutusele ühekordse töökohustuse või eriolukorra töökohustuse panemise otsustamiseks;
 
