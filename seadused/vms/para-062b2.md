@@ -4,8 +4,8 @@
 
 (2) Kõrgharidustaseme õppes õppimiseks võib anda viisa juhul, kui välismaalane asub õppima õppeasutusse, mis on institutsionaalselt akrediteeritud.
 
-(3) Kui välismaalasele, kes on vastu võetud õppeasutuse neljanda või viienda taseme kutseõppesse, rakenduskõrgharidus- või bakalaureuseõppesse, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevasse õppesse või magistri- või doktoriõppesse, antakse viisa seoses Eestis õppima asumisega, võib välismaalase abikaasale, alaealisele lapsele ja täisealisele lapsele, kes ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema, anda viisa samadel tingimustel kui nimetatud välismaalasele.
+(3) Kui välismaalasele, kes on vastu võetud õppeasutuse neljanda või viienda taseme kutseõppesse, rakenduskõrgharidus- või bakalaureuseõppesse, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevasse õppesse või magistriõppesse, antakse viisa seoses Eestis õppima asumisega ja ta on alaealist last kasvatav vanem, võib välismaalase alaealisele lapsele anda vastavalt lühiajalise või pikaajalise viisa samadel tingimustel nagu nimetatud välismaalasele.
 
-(4) Kui välismaalane on vastu võetud õppeasutuse neljanda või viienda taseme kutseõppesse, rakenduskõrgharidus- või bakalaureuseõppesse, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevasse õppesse või magistri- või doktoriõppesse ja tal on Eestis viibimiseks seaduslik alus, võib välismaalase abikaasale, alaealisele lapsele ja täisealisele lapsele, kes ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema, anda lühiajalise või pikaajalise viisa.
+(4) Kui välismaalasele, kes on vastu võetud õppeasutuse doktoriõppesse, antakse viisa seoses Eestis õppima asumisega, võib välismaalase abikaasale, alaealisele lapsele ja täisealisele lapsele, kes ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema, anda vastavalt lühiajalise või pikaajalise viisa samadel tingimustel nagu nimetatud välismaalasele.
 
 (5) [Kehtetu]
