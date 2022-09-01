@@ -12,6 +12,6 @@
 
 (6) Võrguettevõtja avaldab oma veebilehel või vähemalt ühes üleriigilise levikuga päevalehes ning teatab ka Konkurentsiametile oma võrgutegevuse tõhusust, kvaliteeti ja tulukust käsitlevad põhiandmed.
 
-(7) Jaotusvõrguettevõtja esitab Kaitseressursside Ametile selle nõudel andmed Eesti kui vastuvõtva riigi toetuse riiklikku registrisse kandmiseks. Võrguettevõtja ei võta andmete esitamise eest tasu.
+(7) Jaotusvõrguettevõtja esitab Riigi Kaitseinvesteeringute Keskusele selle nõudmisel andmed tsiviiltoetuse registrisse kandmiseks. Võrguettevõtja ei võta andmete esitamise eest tasu.
 
 (8) Võrguettevõtja annab turuosalistele võrdsetel alustel võrgule tõhusaks juurdepääsuks ja võrgu kasutamiseks vajalikku teavet.

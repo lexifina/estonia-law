@@ -10,7 +10,7 @@
 
 (4) Loa andja saadab käesoleva seaduse § 21 lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi uuringuloa taotluse arvamuse saamiseks viivitamata valdkonna eest vastutavale ministrile, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
 
-(5) Kui uuringuruum või selle teenindusala asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, saadab loa andja üldgeoloogilise uurimistöö loa või uuringuloa taotluse arvamuse saamiseks Kaitseministeeriumile, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
+(5) Kui uuringuruum või selle teenindusala asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, saadab loa andja üldgeoloogilise uurimistöö loa või uuringuloa taotluse arvamuse saamiseks Riigi Kaitseinvesteeringute Keskusele, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
 
 (6) Kui uuringuruum või selle teenindusala asub kinnismälestisel, muinsuskaitsealal või selle kaitsevööndis, saadab loa andja üldgeoloogilise uurimistöö loa või uuringuloa taotluse arvamuse saamiseks Muinsuskaitseametile, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
 
@@ -20,7 +20,7 @@
 
 (9) Loa andja saadab käesoleva seaduse § 21 lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi uuringuloa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks valdkonna eest vastutavale ministrile, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
 
-(10) Kui uuringuruum või selle teenindusala asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, saadab loa andja uuringuloa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks Kaitseministeeriumile, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
+(10) Kui uuringuruum või selle teenindusala asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, saadab loa andja uuringuloa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks Riigi Kaitseinvesteeringute Keskusele, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
 
 (11) Kui uuringuruum või selle teenindusala asub kinnismälestisel, muinsuskaitsealal või selle kaitsevööndis, saadab loa andja uuringuloa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks Muinsuskaitseametile, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
 
