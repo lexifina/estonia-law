@@ -6,7 +6,7 @@
 
 (3) Järelevalvetasu laekumisest rahastatakse Konkurentsiameti järelevalvetööd eriseadustega reguleeritud turgude üle, et tagada tarbijatele katkematu, turvaline ja kvaliteetne teenus majanduslikult põhjendatud hinna eest, edendades samas nende turgude jätkusuutlikku arengut. Konkurentsiamet tagab oma tegevusalade kulude lahususe.
 
-(4) Ettevõtjad, kelle teenuste hindasid ja tasusid kooskõlastab Konkurentsiamet, maksavad järelevalvetasu vastavalt iga võrgu- või tegevuspiirkonna kohta antud haldusaktis märgitud müügitulule vastavalt käesoleva seaduse §-s 53² sätestatud järelevalvetasu määrale.
+(4) Ettevõtjad, kelle teenuste hindasid ja tasusid kooskõlastab Konkurentsiamet, maksavad järelevalvetasu vastavalt iga võrgu- või tegevuspiirkonna või elektritootmise kohta antud haldusaktis märgitud müügitulule vastavalt käesoleva seaduse §-s 53² sätestatud järelevalvetasu määrale.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud ettevõtjaks loetakse:
 
@@ -16,7 +16,9 @@
 
 - 3) võrguettevõtja maagaasiseaduse tähenduses, kellel on võrguteenuse hinna kooskõlastamise kohustus;
 
-- 4) vee-ettevõtja ning isik, kelle suhtes kohalduvad ühisveevärgi ja -kanalisatsiooni seaduses vee-ettevõtja kohta sätestatud nõuded ja kohustused, kellel on veeteenuse hinna kooskõlastamise kohustus.
+- 4) vee-ettevõtja ning isik, kelle suhtes kohalduvad ühisveevärgi ja -kanalisatsiooni seaduses vee-ettevõtja kohta sätestatud nõuded ja kohustused, kellel on veeteenuse hinna kooskõlastamise kohustus;
+
+- 5) elektrienergia tootja elektrituruseaduse tähenduses, kellel on elektrienergia tootmishinna kooskõlastamise kohustus.
 
 (6) Kui käesoleva paragrahvi lõike 5 punktis 1 nimetatud ettevõtja on hinna kooskõlastanud hinnavalemi alusel, arvutatakse järelevalvetasu aluseks olev müügitulu vastavalt kehtivale hinna kooskõlastamise haldusaktile.
 
