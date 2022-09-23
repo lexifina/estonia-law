@@ -11,3 +11,5 @@
 (2) Elektrienergiat ostev isik on käesoleva seaduse tähenduses tarbija üksnes oma tarbeks kasutatava elektrienergia osas.
 
 (3) Tarbijaks ei peeta isikut, kes kasutab elektrijaama omatarbeks toodetud elektrienergiat.
+
+(4) Universaalteenuse tarbija on kodutarbija ja isik, kes ostab elektrienergiat selle edastamiseks ja müümiseks kodutarbijale selleks vajaliku elektrienergia ulatuses, ning kellele osutatakse käesoleva seaduse § 76⁵ alusel universaalteenust.

@@ -29,3 +29,7 @@
 (2) Kui elektrileping ei ole sõlmitud kirjalikus või kirjalikku taasesitamist võimaldavas või elektroonilises vormis, esitab jaotusvõrguettevõtja või müüja käesoleva paragrahvi lõikes 1 nimetatud andmed käesoleva seaduse § 86 alusel väljastatavas kinnituskirjas. Füüsilisest isikust tarbijale esitatakse käesoleva paragrahvi lõikes 1 nimetatud andmed võlaõigusseaduses sätestatud korras.
 
 (3) Elektrilepingu ja agregeerimislepingu sõlmimise eest kodutarbijalt ja äriühingult, kus töötab vähem kui 50 inimest ning mille aastakäive ja aastane bilansimaht ei ületa 10 miljonit eurot, tasu ei tohi küsida.
+
+(4) Universaalteenusega liituval tarbijal ja universaalteenuse tarbijal on õigus elektrileping üles öelda, teatades sellest vähemalt seitse päeva ette.
+
+(5) Elektrimüüja ei või nõuda universaalteenust lõpetavalt tarbijalt elektrilepingu ennetähtaegse lõpetamisega kaasnevat leppetrahvi ega kahju hüvitamist.
