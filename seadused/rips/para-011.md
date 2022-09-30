@@ -12,7 +12,7 @@
 
 (6) Kolmanda riigi kodanik käesoleva seaduse tähenduses on kolmanda riigi kodanik Schengeni piirieeskirjade tähenduses.
 
-(7) Politsei abistab oma pädevuse piires tolli ning teostab vastavalt tollialastes õigusaktides sätestatule tollikontrolli piiripunktides, kus alaline tollikontroll puudub. Tollikontrolli teostamisel võib politsei kohaldada tolliseaduse §-des 61, 63, 64 ja 65 ning § 67 lõikes 1 sätestatud riikliku järelevalve meetmeid.
+(7) Politsei abistab oma pädevuse piires tolli ning teostab vastavalt tollialastes õigusaktides sätestatule tollikontrolli piiripunktides, kus alaline tollikontroll puudub. Tollikontrolli teostamisel võib politsei kohaldada tolliseaduse §-des 61–65 ning § 67 lõikes 1 sätestatud riikliku järelevalve meetmeid.
 
 (8) Kõrgendatud kaitsevalmiduse, mobilisatsiooni korral, erakorralise seisukorra või sõjaseisukorra ajal, kui kaitseväekohustuslase suhtes on kehtestatud Eestist lahkumise keeld, on politsei pädevuses kontrollida, kas Eestist lahkuva kodaniku suhtes on kehtestatud lahkumise keeld või piirang. Politsei kohaldab keeldu või piirangut kaitseväekohustuslaste registri andmete alusel.
 

@@ -6,7 +6,7 @@
 
 (3) A-, A1- ja A2-kategooria mootorratta piiriületuse ootejärjekorra korraldamise eest võetav tasu ei tohi ületada 6 eurot ühe sõiduki kohta.
 
-(4) Kui sõiduk on suunatud piiriületuse ootealale, kuid piiriületuse ootejärjekorra korraldamise teenust tegelikult ei kasuta, sest kohe suunatakse ta piiriületuseks piiripunkti, siis piiriületuse ooteala kasutamise eest tasu ei võeta.
+(4) Kui käesoleva paragrahvi lõigetes 2 ja 3 nimetatud sõidukile ei ole varem ootejärjekorda kohta võetud ning koht antakse talle, kui ta siseneb ootealale, et suunata ta piiriületuseks piiripunkti, ei võeta piiriületuse ootejärjekorra korraldamise eest tasu.
 
 (5) Maanteepiiripunkti sisenemise korraldamise tasu suuruse määramisel võib tasu hulka arvestada põhjendatud kulud, mis on seotud piiriületuse ootejärjekorra andmekogu väljatöötamise ja selle haldamisega ning piiriületuse ooteala rajamise, selle korrashoiu ja haldamisega.
 

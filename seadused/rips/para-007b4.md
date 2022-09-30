@@ -7,3 +7,5 @@
 (3) Käesoleva paragrahvi lõikes 1 nimetatud andmekogu põhimääruses määratakse andmekogu ametlik nimetus, andmekogusse kogutavate andmete täpne koosseis, andmekogu volitatud töötleja, andmeandjad, andmete säilitamise tähtajad ja vajaduse korral muud andmekogu pidamisega seotud korralduslikud küsimused.
 
 (4) Andmekogu vastutav töötleja on Siseministeerium.
+
+(5) Piiriületuse ootejärjekorra andmekogu andmed ei ole avalikud.
