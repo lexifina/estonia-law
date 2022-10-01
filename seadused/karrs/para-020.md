@@ -18,7 +18,7 @@
 
 - 8) vanglateenistusel vanglaametniku erialale õppima asuva isiku või vanglaametniku erialal õppiva isiku seaduse nõuetele vastavuse kontrollimise ning kinnipeetava või kriminaalhooldusaluse kriminogeensete riskide hindamise eesmärgil;
 
-- 9) lastekaitseseaduse tähenduses lastega töötava isiku võtmisel alaealistega seotud tööle, teenistusse, asendusteenistusse, vabatahtlikku tegevusse, osutama tööturuteenuseid või praktikale või lastega töötamiseks tegevusloa andmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
+- 9) lapsega töötamist võimaldaval isikul, vastava tegevusloa väljastajal ja lapse seaduslikul esindajal lastekaitseseaduse tähenduses lapsega töötava isiku või vastavale kohale kandideeriva isiku seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
 - 10) tööandjal käesoleva seaduse § 5 lõike 2 punktides 3–5² nimetatud juhtudel isiku tööle või teenistusse võtmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
@@ -37,5 +37,7 @@
 - 17) Politsei- ja Piirivalveametil politsei ja piirivalve seaduse §-s 7⁵⁹, päästeseaduse §-s 43² ja päästeteenistuse seaduse §-s 7² nimetatud taustakontrolli tegemiseks.
 
 (2) Registri arhiivis asuvaid andmeid väljastatakse päringu alusel, milles on märgitud käesoleva seaduse § 15 lõikes 2 loetletud andmed ning viide andmete saamise õiguslikule alusele.
+
+(2¹) Käesoleva paragrahvi lõike 1 punktis 9 nimetatud juhul kuvatakse päringu vastus positiivse või negatiivse tulemusena nii kehtivate kui ka arhiveeritud karistusandmete kohta.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 14 nimetatud juhul registri arhiivist andmete väljastamine toimub registri ja Eesti Hariduse Infosüsteemi vahel andmevahetuskihi X-tee kaudu.
