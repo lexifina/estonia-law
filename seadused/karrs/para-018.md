@@ -12,7 +12,7 @@
 
 (3) Registri väljavõttes füüsilise isiku kohta ei märgita andmeid väärteo eest mõistetud karistuse kohta, kui isikule on mõistetud karistusena rahatrahv suurusega alla 50 trahviühiku, välja arvatud juhul, kui füüsiline isik on korduvalt toime pannud väärteo või kui lisaks rahatrahvile on isikule mõistetud lisakaristus.
 
-(4) Kui päringu teeb isik enda kohta või kui registrist päringu tegijaks on käesoleva seaduse § 19 lõikes 1 nimetatud isik või registri arhiivist päringu tegijaks on käesoleva seaduse § 20 lõikes 1 nimetatud isik, märgitakse registri väljavõttes kõik käesoleva seaduse §-s 12 nimetatud andmed.
+(4) Kui päringu teeb isik enda kohta või kui registrist päringu tegijaks on käesoleva seaduse § 19 lõikes 1 nimetatud isik või registri arhiivist päringu tegijaks on käesoleva seaduse § 20 lõikes 1 nimetatud isik, märgitakse registri väljavõttes kõik käesoleva seaduse §-s 12 nimetatud andmed. Käesoleva seaduse § 20 lõike 1 punktis 9 sätestatud päringu väljavõte väljastatakse sama paragrahvi lõikes 2¹ sätestatud korras.
 
 (5) Isiku päringu alusel esitatavas väljavõttes märgitakse isiku soovil ka käesoleva seaduse § 10 lõikes 2 nimetatud andmed tema kohta tehtud päringu aja ning päringu teinud isiku kohta.
 
