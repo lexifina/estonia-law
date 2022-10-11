@@ -30,11 +30,11 @@
 
 - 9) [Kehtetu]
 
-- 10) tervishoiuteenuse osutajate ehitiste kulumit;
+- 10) tervishoiuteenuse osutajate ehitiste kulumit.
 
 - 11) [Kehtetu]
 
-- 12) kohtu poolt määratud psühhiaatrilise sundravi kohaldamist.
+- 12) [Kehtetu]
 
 (1¹) Sotsiaalhoolekande seaduses sätestatud ööpäevaringse erihooldusteenuse osutamise käigus osutatud iseseisvat õendusabi rahastatakse riigieelarvest Sotsiaalkindlustusameti kaudu ööpäevaringse erihooldusteenuse maksimaalse maksumuse hulgas.
 
