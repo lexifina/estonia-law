@@ -61,3 +61,5 @@
 - 3) kui kasutajaettevõtja on ajutist tööjõudu vahendav juriidiline isik või füüsilisest isikust ettevõtja, kes lähetab töötaja Eestist välisriiki.
 
 (7) [Kehtetu]
+
+(8) Tööandja ei tohi kohelda lähetatud töötajat ebasoodsalt seetõttu, et töötaja toetub oma õigustele, sealhulgas on algatanud tööandja suhtes kohtumenetluse või pöördunud haldusorgani poole.
