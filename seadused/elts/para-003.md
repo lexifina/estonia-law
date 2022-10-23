@@ -64,6 +64,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 15¹) mõõtepunkt – koht, kus mõõdetakse elektripaigaldist läbivat elektrienergiat;
 
+- 15²) mikroettevõtja – äriühing, kus töötab vähem kui kümme inimest ja mille aastakäive või aastane bilansimaht ei ületa kaht miljonit eurot;
+
 - 16) mõõteseade – elektrienergia arvesti ning selle juurde kuuluvad mõõtetrafod ja tariifilülitusseadmed;
 
 - 17) määratud tarne – turuosalisele temaga kauplemisperioodiks kokkulepitud sellise elektrienergiakoguse müümine, millest on bilansihaldurile ette teatatud käesolevas seaduses ja elektrituru toimimise võrgueeskirjas sätestatud korras;
@@ -137,6 +139,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 - 33) võrguga ühendamine – uue võrguühenduse loomine või olemasoleva võrguühenduse tarbimistingimuste või muude tehniliste tingimuste muutmine või varustuskindluse suurendamine;
 
 - 34) võrguühenduse kasutamine – võrguteenuste kasutamine võrguühenduse kaudu;
+
+- 34¹) väikeettevõtja – äriühing, kus töötab vähem kui 50 inimest ja mille aastakäive või aastane bilansimaht ei ületa 10 miljonit eurot;
 
 - 35) ülekandmine – elektrienergia edastamine ühendatud ülikõrgepinge- ja kõrgepingevõrgu kaudu eesmärgiga edastada elektrienergiat tarbijale või jaotusvõrguettevõtjale, välja arvatud müük;
 
