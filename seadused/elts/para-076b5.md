@@ -4,6 +4,8 @@
 
 (2) Tarbijal on õigus keelduda universaalteenuse osutamise lepingu sõlmimisest, andes sellest elektrimüüjale teada vähemalt kaks päeva enne universaalteenuse osutamise lepingu jõustumist.
 
+(2¹) Elektrimüüjal on universaalteenuse osutamise korral õigus teha ettepanek sõlmida universaalteenuse äritarbijaga, kellega tal on kehtiv elektrileping ning kellele müüdud elektrienergia hind on suurem kui universaalteenuse hind, universaalteenuse osutamise leping, andes sellest äritarbijale teada vähemalt seitse päeva enne potentsiaalse universaalteenuse osutamise lepingu jõustumist. Universaalteenuse äritarbija peab väljendama nõusolekut universaalteenusega liitumiseks, andes sellest ettepaneku teinud elektrimüüjale teada vähemalt kaks päeva enne lepingu jõustumist.
+
 (3) Elektrimüüja, kes kuulub ühte kontserni käesoleva seaduse § 76⁶ lõikes 1 nimetatud tootjaga või omab Eesti piires elektrimüügil vähemalt 50-protsendilist turuosa, on kohustatud universaalteenust osutama.
 
 (4) Universaalteenuse hind sisaldab lisaks käesoleva seaduse § 76⁶ lõikes 1 nimetatud kooskõlastatud elektrienergia tootmishinnale elektrimüüja universaalteenuse osutamisega seotud põhjendatud kulusid ning mõistlikku ärikasumit. Elektrimüüja avaldab universaalteenuse hinna oma veebilehel.

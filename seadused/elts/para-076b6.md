@@ -16,6 +16,8 @@
 
 (3) Tootmishind arvutatakse vähemalt kolme majanduslikult kõige kulutõhusamate keevkihttehnoloogial põhinevate tootmisseadmete alusel, arvestades käesoleva seaduse § 72 lõigetes 7–12 ja 14 sätestatud hinnakujunduse põhimõtteid. Kui tootja kasutab elektrienergia tootmisel kütuseid, mida toodab ta ise või temaga ühte kontserni kuuluv ettevõtja, on Konkurentsiametil õigus kontrollida nende kütuste tootmishindade põhjendatust sarnaselt universaalteenuse osutamiseks müüdava elektrienergia tootmishinna kujunduse põhimõtetega.
 
+(3¹) Juhul kui käesoleva paragrahvi lõikes 3 nimetatud tootmisseadmete tootmismaht ei ole piisav, et varustada universaalteenuse äritarbijad, võetakse universaalteenuse äritarbijate tootmishinna arvutamisel aluseks ka teisi tootjale kuuluvaid seadmeid. Sellisel juhul arvutatakse eraldi universaalteenuse hind universaalteenuse kodutarbijale ja äritarbijale.
+
 (4) Käesoleva paragrahvi lõikes 1 nimetatud tootja on kohustatud esitama Konkurentsiametile tootmishinna kooskõlastamise taotluse hiljemalt lõikes 1 nimetatud tootmisseadmega elektrienergia tootmise alustamisele järgneval päeval. Konkurentsiamet kooskõlastab tootmishinna või jätab selle põhjendatult kooskõlastamata 30 päeva jooksul taotluse saamisest arvates. Eriti keeruka või töömahuka kooskõlastamistaotluse korral võib Konkurentsiamet pikendada tähtaega 60 päeva võrra.
 
 (5) Käesoleva paragrahvi lõikes 1 nimetatud tootja esitab viivitamata Konkurentsiametile uue tootmishinna kooskõlastamise taotluse, kui elektrienergia tootmisega kaasnevad kulud on võrreldes eelmise kooskõlastatud tootmishinnaga muutunud. Taotluse menetlemisel lähtub Konkurentsiamet lõikes 4 sätestatud tähtaegadest.
