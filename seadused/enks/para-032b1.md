@@ -1,6 +1,6 @@
 # § 32¹. Riiklik taastuvenergia eesmärk
 
-(1) Aastaks 2030 moodustab taastuvenergia vähemalt 42 protsenti riigisisesest energia summaarsest lõpptarbimisest. Elektrienergia summaarsest lõpptarbimisest moodustab taastuvenergia vähemalt 40 protsenti ja soojuse summaarsest lõpptarbimisest vähemalt 63 protsenti. Maantee- ja raudteetranspordis kasutatud taastuvenergia moodustab vähemalt 14 protsenti kogu transpordisektoris tarbitud energiast.
+(1) Aastaks 2030 moodustab taastuvenergia vähemalt 65 protsenti riigisisesest energia summaarsest lõpptarbimisest. Elektrienergia summaarsest lõpptarbimisest moodustab taastuvenergia vähemalt 100 protsenti ja soojuse summaarsest lõpptarbimisest vähemalt 63 protsenti. Maantee- ja raudteetranspordis kasutatud taastuvenergia moodustab vähemalt 14 protsenti kogu transpordisektoris tarbitud energiast.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud eesmärkide täitmise arvutamisel ei võeta arvesse biokütuseid, vedelaid biokütuseid ega biomasskütuseid ega nendest toodetud energiat, mis ei vasta käesoleva seaduse § 32³ lõigetes 1–6 kirjeldatud põhimõtetele ega atmosfääriõhu kaitse seaduse § 120 lõike 1 alusel kehtestatud määruses nimetatud kasvuhoonegaaside heitkoguste vähendamise kriteeriumidele ning mille kasutamine ei ole kooskõlas jäätmehierarhiaga jäätmeseaduse tähenduses.
 
