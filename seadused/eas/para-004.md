@@ -1,7 +1,9 @@
 # § 4. Etendusasutuse põhimäärus ja põhikiri
 
-(1) Etendusasutusel on põhimäärus, milles nähakse ette etendusasutuse ülesanded, etendusasutuse juhi ja loomingulise juhi ülesanded, õigused ja kohustused, etendusasutuse struktuur ning muud etendusasutuse tegevuse korraldamiseks olulised sätted.
+(1) Etendusasutuse põhikirjas või põhimääruses nähakse ette etendusasutuse ülesanded, juhtimise korraldus, vara ja selle majandamise ning eelarvega seotud õigused ja kohustused, vajaduse korral aruandluse ja kontrolli korraldus, etendusasutuse juhi ja loomingulise juhi vaba ametikoha täitmise ja arengukava koostamise ja muutmise kord ning muud etendusasutuse tegevuse korraldamiseks olulised sätted.
 
-(2) Riigietendusasutuse põhimääruse kehtestab valdkonna eest vastutav minister. Munitsipaaletendusasutuse põhimääruse kinnitab valla- või linnavolikogu.
+(2) [Kehtetu]
 
-(3) Sihtasutusena tegutseva etendusasutuse puhul sätestatakse käesoleva paragrahvi lõikes 1 esitatud nõuded põhikirjas.
+(3) [Kehtetu]
+
+(4) Käesoleva paragrahvi lõiget 1 kohaldatakse ka eraetendusasutusele.

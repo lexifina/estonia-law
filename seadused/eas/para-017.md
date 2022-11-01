@@ -1,9 +1,11 @@
 # § 17. Komisjoni moodustamine
 
-(1) Etendusasutusele riigieelarves toetuse kavandamiseks ning jaotamiseks moodustab valdkonna eest vastutav minister nõuandva komisjoni (edaspidi komisjon). Komisjoni ülesannete täitmise tähtajad, komisjoni esimees ja liikmed ning teenindav struktuuriüksus määratakse valdkonna eest vastutava ministri käskkirjaga.
+(1) Etendusasutustele riigieelarvest antava toetuse jaotamiseks moodustab toetuse andja komisjoni.
 
-(2) Komisjon koosneb kuni üheksast liikmest ning komisjoni volituste tähtaeg on kuni kolm aastat.
+(2) Eri liiki toetuste jaotamiseks võib moodustada eraldi komisjonid.
 
-(3) Komisjoni kuulub kolm Kultuuriministeeriumi esindajat, üks Rahandusministeeriumi esindaja, üks etendusasutuse loomingulisi töötajaid esindava organisatsiooni esindaja, üks etendusasutuse juhte esindava organisatsiooni esindaja ning kuni kolm avalikkuse esindajat.
+(3) Käesoleva seaduse § 16 lõigetes 2 ja 3 nimetatud eesmärkidel antavate toetuste jaotamiseks moodustatud komisjoni kuuluvad valdkondlike esindusorganisatsioonide ettepanekul nimetatud asjatundjatest liikmed ja valdkonna eest vastutava ministeeriumi esindajad.
 
-(4) Komisjoni töökorra kehtestab valdkonna eest vastutav minister.
+(4) Täpsemad nõuded komisjoni koosseisule ja komisjoni volituste tähtaja kehtestab valdkonna eest vastutav minister määrusega.
+
+(5) Komisjoni koosseisu ja töökorra kinnitab toetuse andja.

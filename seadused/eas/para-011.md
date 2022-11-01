@@ -1,9 +1,7 @@
-# § 11. Repertuaariplaan
+# § 11. Repertuaariplaan ja hooajakava
 
-(1) Repertuaariplaan koostatakse vähemalt üheks kalendriaastaks.
+(1) Repertuaariplaan või hooajakava koostatakse vähemalt üheks hooajaks.
 
-(2) Repertuaariplaani kehtestab etendusasutuse juht loomenõukogu ettepaneku alusel.
+(2) Repertuaariplaani või hooajakava kinnitab etendusasutuse juht loomingulise juhi ettepaneku alusel.
 
-(3) Repertuaariplaan saadetakse etendusasutuse moodustajale või asutajale teadmiseks.
-
-(4) Munitsipaaletendusasutus ja eraetendusasutus esitavad repertuaariplaani valdkonna eest vastutavale ministrile juhul, kui nad taotlevad toetust riigieelarvest käesolevas seaduses sätestatud korras.
+(3) Eraetendusasutusele kohaldatakse käesoleva paragrahvi lõikeid 1 ja 2, kui ta taotleb toetust riigieelarvest käesolevas seaduses ja selle alusel kehtestatud korras.

@@ -1,7 +1,9 @@
-# § 22. Arvestus ja aruandlus
+# § 22. Aruandlus
 
-(1) Etendusasutus korraldab raamatupidamist ja peab statistilist arvestust õigusaktides sätestatud korras.
+(1) Etendusasutus esitab statistilise aruande valdkondlikku statistika andmebaasi selle haldaja määratud tähtpäevaks.
 
-(2) Riigietendusasutus ja sihtasutusena tegutsev etendusasutus esitavad oma tegevuse statistilise aruande ja eelarve täitmise aruande õigusaktis sätestatud korras ja õigusaktis ettenähtud tähtaja jooksul.
+(2) Statistilise aruande esitamise tähtpäev avalikustatakse valdkondliku statistika andmebaasi haldaja ja valdkonna eest vastutava ministeeriumi veebilehel.
 
-(3) Munitsipaaletendusasutus ja eraetendusasutus esitavad oma tegevuse statistilise aruande riigi- ja munitsipaaletendusasutuste kohta kehtestatud korras.
+(3) Käesoleva paragrahvi lõiget 1 kohaldatakse ka eraetendusasutusele.
+
+(4) Käesoleva paragrahvi lõiget 1 ei kohaldata kontserdiasutusele.
