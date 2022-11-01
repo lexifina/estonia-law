@@ -1,4 +1,4 @@
-# § 15. Eelarve ja finantseerimine
+# § 15. Eelarve ja rahastamine
 
 (1) Etendusasutusel on oma eelarve. Etendusasutuse eelarve koostamiseks kavandatakse kulud ja selgitatakse nende katteallikad.
 
@@ -18,6 +18,10 @@
 
 (3) Etendusasutustele antava toetuse suurus määratakse vastava aasta riigieelarves.
 
-(4) Munitsipaaletendusasutusele valla- või linnaeelarvest määratava toetuse suuruse otsustab valla- või linnavolikogu.
+(4) [Kehtetu]
 
-(5) Munitsipaaletendusasutus ja eraetendusasutus võivad Kultuuriministeeriumi kaudu saada riigieelarvest taotluse alusel toetust käesolevas seaduses sätestatud korras.
+(5) Etendusasutus võib saada riigieelarvest taotluse alusel toetust käesolevas seaduses ja selle alusel kehtestatud korras.
+
+(6) Käesoleva paragrahvi lõiget 5 ei kohaldata munitsipaalkontserdiasutusele ja sihtasutusena tegutsevale munitsipaalkontserdiasutusele.
+
+(7) Käesoleva paragrahvi lõige 5 ei välista etendusasutusele riigieelarvest muul õiguslikul alusel toetuse maksmist.

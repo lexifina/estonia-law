@@ -6,6 +6,6 @@
 
 (3) Arengukava koostamise ja muutmise kord sätestatakse etendusasutuse põhimääruses või põhikirjas.
 
-(4) Arengukava saadetakse etendusasutuse moodustajale või asutajale kooskõlastamiseks.
+(4) [Kehtetu]
 
-(5) Munitsipaaletendusasutus ja eraetendusasutus esitavad arengukava valdkonna eest vastutavale ministrile juhul, kui nad taotlevad toetust riigieelarvest käesolevas seaduses sätestatud korras.
+(5) Munitsipaaletendusasutusele, sihtasutusena tegutsevale munitsipaaletendusasutusele ja eraetendusasutusele kohaldatakse käesoleva paragrahvi lõikeid 1–3, kui nad taotlevad toetust riigieelarvest käesolevas seaduses ja selle alusel kehtestatud korras.

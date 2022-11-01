@@ -12,7 +12,7 @@
 
 - 4) üks eelarvepoliitika kavandamise koordineerimise ja elluviimise valdkonna eest vastutava ministri nimetatud liige;
 
-- 5) üks Eesti Muusikaakadeemia nõukogu nimetatud liige;
+- 5) üks Eesti Muusika- ja Teatriakadeemia nõukogu nimetatud liige;
 
 - 6) üks Eesti Teatriliidu juhatuse nimetatud liige;
 
