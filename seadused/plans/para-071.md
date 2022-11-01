@@ -7,3 +7,5 @@
 (3) Maakonnaplaneeringu kehtestamisest teatamisel tuleb esitada lühikokkuvõte maakonnaplaneeringu sisu kohta, sealhulgas selle kohta, millised on maakonna ruumilise arengu eesmärgid ning milliseks võivad kujuneda maakonnaplaneeringu elluviimisega eeldatavalt kaasneda võivad majanduslikud, sotsiaalsed ja kultuurilised mõjud ning mõju looduskeskkonnale.
 
 (4) Maakonnaplaneeringu kehtestamisest teavitatakse käesoleva seaduse § 57 lõigetes 1 ja 2 nimetatud isikuid ja asutusi 30 päeva jooksul selle kehtestamisest arvates.
+
+(5) Planeeringu koostamise korraldaja esitab kehtestatud maakonnaplaneeringu kohta käesoleva seaduse § 4¹ lõikes 6 nimetatud andmed planeeringute andmekogusse 14 päeva jooksul maakonnaplaneeringu kehtestamisest arvates.

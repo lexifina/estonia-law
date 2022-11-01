@@ -21,3 +21,5 @@
 (8) Uue detailplaneeringu kehtestamisega muutub sama planeeringuala kohta varem kehtestatud detailplaneering kehtetuks.
 
 (9) Detailplaneeringu vastavusse viimiseks pärast detailplaneeringu kehtestamist muudetud või kehtestatud õigusaktidega või jõustunud kohtuotsusega, kannab detailplaneeringu koostamise korraldaja muudatused planeeringusse toiminguna, ilma avalikku menetlust läbi viimata. Muudatuste sisseviimisest teavitatakse, lähtudes detailplaneeringu kehtestamisest teavitamisele ettenähtud nõuetest.
+
+(10) Planeeringu koostamise korraldaja esitab käesoleva paragrahvi lõike 9 alusel muudatuste detailplaneeringusse kandmisel muudetud detailplaneeringu kohta käesoleva seaduse § 4¹ lõikes 6 nimetatud muudetud andmed planeeringute andmekogusse 14 päeva jooksul muudatuste kandmisest arvates.

@@ -10,4 +10,6 @@
 
 (4) Üldplaneeringu vastavusse viimiseks pärast üldplaneeringu kehtestamist muudetud või kehtestatud õigusaktidega või jõustunud kohtuotsusega, kannab üldplaneeringu koostamise korraldaja muudatused planeeringusse toiminguna, ilma avalikku menetlust läbi viimata. Muudatuste sisseviimisest teavitatakse, lähtudes üldplaneeringu kehtestamisest teavitamisele ettenähtud nõuetest.
 
+(4¹) Planeeringu koostamise korraldaja esitab käesoleva paragrahvi lõigete 2–4 alusel muudatuste üldplaneeringusse kandmisel muudetud üldplaneeringu kohta käesoleva seaduse § 4¹ lõikes 6 nimetatud muudetud andmed planeeringute andmekogusse 14 päeva jooksul muudatuste kandmisest arvates.
+
 (5) Üldplaneeringu muutmisel käesoleva paragrahvi lõikes 2 nimetatud planeeringuala osa hõlmava planeeringuga või lõigetes 2 ja 2¹ nimetatud teemaplaneeringuga peab olema tagatud üldplaneeringu terviklahenduse elluviidavus pärast üldplaneeringu muutmist.
