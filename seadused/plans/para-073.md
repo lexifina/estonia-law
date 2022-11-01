@@ -8,4 +8,6 @@
 
 (3¹) Maakonnaplaneeringu vastavusse viimiseks pärast maakonnaplaneeringu kehtestamist muudetud või kehtestatud õigusaktidega või jõustunud kohtuotsusega kannab maakonnaplaneeringu koostamise korraldaja muudatused planeeringusse toiminguna, ilma avalikku menetlust läbi viimata. Muudatustest teavitatakse vastavalt maakonnaplaneeringu kehtestamisest teavitamise nõuetele.
 
+(3²) Planeeringu koostamise korraldaja esitab käesoleva paragrahvi lõigete 2–3¹ alusel muudatuste maakonnaplaneeringusse kandmisel muudetud maakonnaplaneeringu kohta käesoleva seaduse § 4¹ lõikes 6 nimetatud muudetud andmed planeeringute andmekogusse 14 päeva jooksul muudatuste kandmisest arvates.
+
 (4) Maakonnaplaneeringu muutmisel käesoleva paragrahvi lõikes 2 nimetatud planeeringuala osa hõlmava planeeringuga või teemaplaneeringuga peab olema tagatud maakonnaplaneeringu terviklahenduse elluviidavus pärast maakonnaplaneeringu muutmist.

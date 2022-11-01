@@ -21,3 +21,5 @@
 (7) Kui detailplaneering sisaldab kehtestatud üldplaneeringu põhilahenduse muutmise ettepanekut, kuulub detailplaneeringu koosseisu üldplaneeringu teksti ja jooniste vastava osa muudatuste ettepanek.
 
 (8) Kui detailplaneering sisaldab kehtestatud üldplaneeringu põhilahenduse muutmise ettepanekut, teeb kohaliku omavalitsuse üksus 30 päeva jooksul pärast detailplaneeringu kehtestamist muudatuse üldplaneeringusse.
+
+(9) Planeeringu koostamise korraldaja esitab käesoleva paragrahvi lõike 8 alusel muudatuste üldplaneeringusse kandmisel muudetud üldplaneeringu kohta käesoleva seaduse § 4¹ lõikes 6 nimetatud muudetud andmed planeeringute andmekogusse 14 päeva jooksul muudatuste kandmisest arvates.

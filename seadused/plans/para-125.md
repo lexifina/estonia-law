@@ -10,6 +10,8 @@
 
 - 4) olulise ruumilise mõjuga ehitise ehitamiseks, kui olulise ruumilise mõjuga ehitise asukoht on valitud üldplaneeringuga.
 
+(1¹) Hoone laiendamine kuni 33 protsenti on lubatud proportsionaalselt maa alla ja maa peale, lähtudes laiendatava hoone esialgu kavandatud maa-alusest ja maapealsest mahust. Hoone mahu arvutamisel lähtutakse ehitisregistrisse kantud andmetest.
+
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule on detailplaneeringu koostamine nõutav üldplaneeringuga määratud detailplaneeringu koostamise kohustusega alal või juhul.
 
 (3) Kohaliku omavalitsuse volikogu võib olulise avaliku huvi olemasolu korral algatada detailplaneeringu koostamise alal või juhul, mida käesoleva paragrahvi lõigetes 1 või 2 ei ole ette nähtud.
