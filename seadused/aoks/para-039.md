@@ -1,3 +1,3 @@
-# § 39. Vajalike algandmete ja kasutatavate metoodikate avalikustamine
+# § 39. Algandmete avalikustamine
 
-Õhukvaliteedi arvutuslikuks hindamiseks ja hinnanguliseks määramiseks vajalikud algandmed ning kasutatavad metoodikad teeb Keskkonnaministeerium kättesaadavaks oma veebilehel.
+Keskkonnakaitseloa taotlemisel vajalikud algandmed õhukvaliteedi arvutuslikuks hindamiseks ja hinnanguliseks määramiseks teeb Keskkonnaamet kättesaadavaks oma veebilehel.

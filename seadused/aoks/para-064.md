@@ -1,6 +1,6 @@
 # § 64. Välisõhu strateegiline mürakaart ja selle alusel koostatud müra vähendamise tegevuskava
 
-(1) Välisõhu strateegiline mürakaart on kaart, mille abil antakse üldhinnang tiheasustusala või põhimaantee, põhiraudtee ja põhilennuvälja tekitatud müratasemete kohta või antakse üldprognoos selle piirkonna müratasemete kohta. Välisõhu strateegiline mürakaart on müra vähendamise tegevuskava aluseks.
+(1) Välisõhu strateegiline mürakaart on kaart, mille abil antakse käesoleva seaduse § 60 lõikes 2 nimetatud arvutuslike müra kontrollnäitajate abil üldhinnang tiheasustusala, sealhulgas seal paiknevate sadamate ja tööstusheite seadusega reguleeritavate tööstusseadmete või põhimaanteede, põhiraudtee ja põhilennuvälja tekitatud müratasemete kohta või antakse üldprognoos selle piirkonna müratasemete kohta. Välisõhu strateegiline mürakaart on müra vähendamise tegevuskava aluseks.
 
 (2) Tiheasustusega piirkonna kohaliku omavalitsuse üksus koostab tiheasustusega piirkonna välisõhu strateegilise mürakaardi ja esitab selle teadmiseks Terviseametile ning Keskkonnaministeeriumile.
 

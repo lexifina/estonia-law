@@ -2,7 +2,7 @@
 
 (1) Registreerimiskohustusega käitaja esitab registreeringu andjale välisõhu saastamisega seotud aastaaruande, mis peab sisaldama:
 
-- 1) põletusseadme korral andmeid kütuse kulu kohta, loomakasvatuse korral loomade arvu kohta, tankla korral naftasaadustuste laadimiskoguste kohta;
+- 1) põletusseadme korral andmeid kütuse kulu kohta, tankla korral naftasaadustuste laadimiskoguste kohta;
 
 - 2) andmeid igast heiteallikast välisõhku väljutatavate saasteainete tegelike heitkoguste kohta.
 

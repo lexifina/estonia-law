@@ -8,7 +8,23 @@
 
 (4) Õhukvaliteeti ei hinnata õhukvaliteedi piirkonna kohas, kuhu avalikkusel puudub juurdepääs ja kus ei ole püsivat asustust, ning töökeskkonnas, kus kehtivad töötervishoidu ja tööohutust käsitlevad nõuded.
 
-(5) Käesolevas seaduses sätestatud õhukvaliteedi hindamiseks võib Keskkonnaministeerium halduskoostöö seaduses sätestatud korras sõlmida halduslepingu riigi omandis oleva äriühinguga, kelle põhitegevus on keskkonnauuringute läbiviimine. Sellise halduslepingu sõlmimisele ei kohaldata halduskoostöö seaduse §-e 6 ja 14.
+(5) Käesolevas seaduses sätestatud õhukvaliteedi hindamiseks riiklikul tasandil määrab Keskkonnaministeerium referentslabori ning võib selleks halduskoostöö seaduses sätestatud korras sõlmida halduslepingu riigi omandis oleva äriühinguga, kelle põhitegevus on keskkonnauuringute tegemine. Sellise halduslepingu sõlmimisele ei kohaldata halduskoostöö seaduse §-e 6 ja 14.
+
+(5¹) Käesoleva paragrahvi lõikes 5 nimetatud referentslabori ülesanded on:
+
+- 1) välisõhu kvaliteedi hindamine riiklikul tasandil;
+
+- 2) eri mõõtesüsteemide, sealhulgas meetodite, seadmete, võrkude, laborite ja nende mõõtmistäpsuste asjakohasuse analüüsimine, mõõtmistäpsuse tagamine ja hindamismeetodite analüüs;
+
+- 3) Euroopa Komisjoni korraldatavate õhukvaliteedi hindamise kvaliteedi tagamise programmide koordineerimine Eestis ning koostöö teiste Euroopa Liidu liikmesriikide ja Euroopa Komisjoniga;
+
+- 4) osalemine Euroopa Komisjoni korraldatavates õhukvaliteedi hindamise kvaliteedi tagamise programmide võrdluskatsetes;
+
+- 5) õhukvaliteedi andmete kogumise ja esitamise kvaliteedi tagamine ning kvaliteedikontrolli süsteemi nõuetekohane rakendamine;
+
+- 6) avalikkuse teavitamine õhukvaliteedi tasemest;
+
+- 7) keskkonnaseisundi kahjustamise ja ohuolukordade esinemise korral operatiivselt asjaomaste institutsioonide teavitamine.
 
 (6) Õhukvaliteedi hindamiseks kasutatakse:
 

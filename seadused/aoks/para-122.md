@@ -1,10 +1,10 @@
 # § 122. Kütuseseire andmekogu
 
-(1) Kütuseseire andmekogu on riigi infosüsteemi kuuluv elektrooniline andmekogu, mille eesmärk on koguda maanteesõidukites ja väljaspool teid kasutatavates liikurmasinates, siseveelaevades, põllu- ja metsamajandustraktorites ning väikelaevades, kui need ei ole merel, kasutatud kütuste andmeid, et esitada need Euroopa Komisjonile raporteerimiseks, piirata ebakvaliteetse kütuse ringlust siseturul ning informeerida avalikkust kütuse kvaliteedi seire tulemustest.
+(1) Kütuseseire andmekogu on riigi infosüsteemi kuuluv andmekogu, millesse kogutakse ja milles töödeldakse Eestis müüdavate vedelkütuste kvaliteedi seire andmeid eesmärgiga korraldada tõhusat vedelkütuste kvaliteedi seiret, tagada andmete avalik kättesaadavus ja teavitada avalikkust kütuste kvaliteedi seire tulemustest.
 
 (2) Kütuseseire andmekogusse kantakse:
 
-- 1) vedelkütuse seaduse § 2³ lõikes 2 ning käesoleva seaduse § 123³ lõikes 2 nimetatud andmed ja lõike 6 alusel kehtestatud määruses kütuse tarnijate aruandlust puudutavad andmed;
+- 1) [Kehtetu]
 
 - 2) kütuste hoidmise või laadimise või muu tegevusega seotud heiteallikate, sealhulgas tanklate ja mahutite andmed;
 

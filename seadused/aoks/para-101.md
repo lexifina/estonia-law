@@ -10,7 +10,7 @@
 
 - 3) eelnevalt teatama õhusaasteloa või keskkonnakompleksloa andjale ja kohaliku omavalitsuse üksusele kõigist kavandatavatest tootmistehnoloogia või heiteallikate parameetrite muudatustest, mis võivad suurendada saasteaine heitkogust üle õhusaasteloas või keskkonnakompleksloas sätestatu või halvendavad oluliselt saasteainete hajumistingimusi välisõhus;
 
-- 4) kasutama saasteainete püüdmiseks paigaldatud seadmeid, kontrollima perioodiliselt nende efektiivsust ja pidama kontrollimise dokumenteeritud arvestust;
+- 4) kasutama saasteainete püüdmiseks paigaldatud seadmeid, kontrollima perioodiliselt nende töökorras olekut ja pidama kontrollimise dokumenteeritud arvestust;
 
 - 5) kontrollima heiteallikast väljuvate gaaside koostist ja saasteainete heitkoguste suurust ning nende vastavust õhusaasteloas või keskkonnakompleksloas sätestatule ja käesoleva seaduse § 105 lõike 3 või tööstusheite seaduse § 73, 76 või § 79 lõike 3 alusel kehtestatud piirväärtustele;
 
@@ -20,7 +20,7 @@
 
 - 8) andma Keskkonnaametile igakülgset abi käesolevas lõikes sätestatud nõuetele vastavuse hindamisel, võimaldades kontrolli tegemist proovide võtmiseks või muu asjakohase teabe kogumiseks.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 4 ja 5 sätestatud saasteainete püüdeseadme efektiivsuse, heiteallikast väljuvate gaaside koostise ja saasteainete heitkoguste suuruse kontrollimise sagedus ning täpsem kord määratakse vajaduse korral õhusaasteloas või keskkonnakompleksloas.
+(2) Käesoleva paragrahvi lõike 1 punktides 4 ja 5 sätestatud saasteainete püüdeseadme töökorras oleku, heiteallikast väljuvate gaaside koostise ja saasteainete heitkoguste suuruse kontrollimise sagedus ning täpsem kord määratakse vajaduse korral õhusaasteloas või keskkonnakompleksloas.
 
 (3) Kui heiteallika käitaja ei saa tagada käesoleva paragrahvi lõike 1 punktis 1 nimetatud nõuete täitmist, teavitab ta sellest viivitamata kirjalikult Keskkonnaametit ja kohaliku omavalitsuse üksust ning võtab vajalikud meetmed, et taastada nõuetele vastavus võimalikult kiiresti.
 
