@@ -6,7 +6,7 @@
 
 - 2) andmeid iga saasteaine kalendriaastaks lubatud summaarse heitkoguse ja tegeliku heitkoguse kohta kõigist käitise tootmisterritooriumil paiknevatest heiteallikatest kokku, avariilised ning tehnoloogilised äkkheited kaasa arvatud;
 
-- 3) andmeid igast üksikust heiteallikast väljutatavate saasteainete tegelike heitkoguste kohta tehnoloogiaprotsesside kaupa;
+- 3) andmeid igast üksikust heiteallikast või ühe heiteallikana arvestatud ühel territooriumil sama tegevusega seotud sarnaste parameetritega heiteallikatest kokku väljutatavate saasteainete tegelike heitkoguste kohta tehnoloogiaprotsesside kaupa;
 
 - 4) andmeid heiteallikatest väljuvates gaasides saasteainete sisalduse kohta;
 

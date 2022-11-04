@@ -16,7 +16,7 @@
 
 - 6) iga saasteaine hajumisarvutus maapinnalähedases õhukihis, kui saasteaine kohta on käesoleva seaduse § 47 lõigete 1 ja 2 alusel kehtestatud õhukvaliteedi piir- või sihtväärtus;
 
-- 7) saasteainete püüdeseadmete efektiivsuse määramise nõuded;
+- 7) [Kehtetu]
 
 - 8) andmed õhukvaliteedi taseme või saasteainete heite mõõtmise vajaduse kohta;
 

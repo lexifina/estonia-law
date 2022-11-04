@@ -36,9 +36,9 @@
 
 - 2) esitatud tulemused peavad vastama komisjoni rakendusmääruses (EL) 2018/2066, mis käsitleb Euroopa Parlamendi ja nõukogu direktiivi 2003/87/EÜ kohast kasvuhoonegaaside heite seiret ja aruandlust ning millega muudetakse komisjoni määrust (EL) nr 601/2012 (ELT L 334, 31.12.2018, lk 1–93), ja komisjoni rakendusmääruses (EL) 2018/2067, milles käsitletakse andmete tõendamist ja tõendajate akrediteerimist vastavalt Euroopa Parlamendi ja nõukogu direktiivile 2003/87/EÜ (ELT L 334, 31.12.2018, lk 94–134), sätestatud usaldatavustasemele;
 
-- 3) töötlemiseelses etapis tekkivate kasvuhoonegaaside heite vähendamise meetodeid peab tõendama standardi ISO 14064-3 järgi;
+- 3) töötlemiseelses etapis tekkivate kasvuhoonegaaside heite vähendamise meetodeid peab tõendama standardi EVS-EN ISO 14064-3 järgi;
 
-- 4) kasvuhoonegaaside heitkoguseid tõendav asutus peab olema akrediteeritud standardi ISO 14065 järgi.
+- 4) kasvuhoonegaaside heitkoguseid tõendav asutus peab olema akrediteeritud standardi EVS-EN ISO 14065 järgi.
 
 (6) Täpsustatud nõuded kasvuhoonegaaside mahu aruande andmete koosseisule, tarnitud kütuste ja energia olelusringi jooksul tekkivate kasvuhoonegaaside heite mahukuse arvutusmeetodi, kütuse alusstandardi, kasvuhoonegaaside heite mahukuse vähendamise arvutamise ning aruande esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
 

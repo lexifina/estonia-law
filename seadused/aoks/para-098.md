@@ -10,7 +10,7 @@
 
 - 4) andmed igast üksikust heiteallikast iga väljutatava saasteaine lubatud maksimaalse hetkelise heitkoguse kohta grammides sekundis ja vajaduse korral andmed tööstusheite seaduse või käesoleva seaduse § 105 lõike 3 alusel kehtestatud saasteaine heite piirväärtuse kohta;
 
-- 5) püüdeseadme efektiivsuse määramise nõuded;
+- 5) [Kehtetu]
 
 - 6) andmed õhukvaliteedi taseme või saasteainete heite seire vajaduse kohta;
 
