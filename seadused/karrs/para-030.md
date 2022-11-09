@@ -1,4 +1,4 @@
-# § 30. Päringu tegemine teise liikmesriigi registrist ja vastamine teisest liikmesriigist esitatud päringule
+# § 30. Päringu tegemine teise liikmesriigi registrist ja vastamine teisest liikmesriigist, Eurojustist, Europolist ja Euroopa Prokuratuurist esitatud päringule
 
 (1) Registrite ja Infosüsteemide Keskusel on õigus esitada päring teise liikmesriigi keskasutusele karistusregistris sisalduvate andmete kohta, kui andmeid soovib:
 
@@ -22,9 +22,13 @@
 
 - 10) notar tõestamistoimingut taotleva isiku andmete kontrollimiseks;
 
-- 11) kriminaalhooldusametnik talle seadusega antud ülesannete täitmiseks.
+- 11) kriminaalhooldusametnik talle seadusega antud ülesannete täitmiseks;
 
-(2) Teise liikmesriigi keskasutuse päringu korral edastab Registrite ja Infosüsteemide Keskus süüdimõistva kohtuotsuse koopia ja käesoleva seaduse §-s 32 nimetatud andmed, kui päringule vastamine on kooskõlas käesoleva seadusega.
+- 12) prokuratuur menetluses oleva kriminaalasjaga seoses.
+
+(1¹) Registrite ja Infosüsteemide Keskusel on õigus esitada päring käesoleva paragrahvi lõikes 1 sätestatud alustel kolmandate riikide kodanike suhtes kohaldatavasse Euroopa karistusregistrite infosüsteemi isiku varasema karistatuse ja karistusandmeid hoidva liikmesriigi väljaselgitamiseks.
+
+(2) Teise liikmesriigi keskasutuse, Eurojusti, Europoli ja Euroopa Prokuratuuri päringu korral edastab Registrite ja Infosüsteemide Keskus süüdimõistva kohtuotsuse koopia ja käesoleva seaduse §-s 32 nimetatud andmed, kui päringule vastamine on kooskõlas käesoleva seadusega.
 
 (3) Päringu tegemisel teise liikmesriigi keskasutusele edastab Registrite ja Infosüsteemide Keskus päringu kolme tööpäeva jooksul selle saamisest arvates, välja arvatud juhul, kui selles on puudusi, mis takistavad päringu edastamist. Sellisel juhul tagastatakse päring selle esitajale puuduste kõrvaldamiseks.
 
