@@ -4,7 +4,7 @@
 
 (2) [Kehtetu]
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud soovituse andja (edaspidi kooliväline nõustamismeeskond) peab soovituse andmisel kaasama haridus-, sotsiaal- ja tervishoiuvaldkonna spetsialistid.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud soovituse andja (edaspidi kooliväline nõustamismeeskond) kaasab soovituse andmisel vajaduse korral haridus-, sotsiaal- ja tervishoiuvaldkonna spetsialiste.
 
 (4) Koolivälisele nõustamismeeskonnale soovituse andmiseks esitatavate andmete loetelu, taotluse esitamise ning koolivälise nõustamismeeskonna soovituse andmise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
