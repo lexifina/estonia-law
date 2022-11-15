@@ -1,4 +1,4 @@
-# § 8¹. Rakendussäte
+# § 8¹. Rakendussätted
 
 (1) Kui erimärgistatud vedelkütust raudteeveol või laevaliikluses kasutanud isiku valdusesse jääb erimärgistatud vedelkütust pärast 2015. aasta 1. jaanuari ning tal ei ole käesoleva seadusega lubatud erimärgistatud vedelkütust kasutada, siis peab nimetatud isik sellest teavitama maksuhaldurit taasesitamist võimaldavas vormis hiljemalt võõrandamisele eelneval tööpäeval ja võõrandama erimärgistatud vedelkütuse selle müünud isikule või aktsiisilaopidajale 2015. aasta 1. veebruariks.
 
@@ -35,3 +35,9 @@
 (7) Käesoleva paragrahvi rakendamise täpsema korra kehtestab vajaduse korral valdkonna eest vastutav minister määrusega.
 
 (8) Käesoleva seaduse § 1¹ lõikeid 3 ja 4, § 1³ ja § 4 lõiget 1¹ ning käesoleva paragrahvi lõikeid 1¹, 5 ja 6 rakendatakse tagasiulatuvalt alates 2015. aasta 1. jaanuarist.
+
+(9) 2023. aastal kantakse andmed nende isikute kohta, kellele loetakse käesoleva seaduse § 3² alusel ostuõigus antuks, põllumajandustoetuste ja põllumassiivide registrisse 2023. aasta 1. jaanuariks. Taotluse alusel ostuõiguse saanud isikute kohta kantakse andmed põllumajandustoetuste ja põllumassiivide registrisse alates 2023. aasta 1. jaanuarist.
+
+(10) 2023. aasta 1. jaanuariks loetakse käesoleva seaduse § 3² lõike 1 punktides 1 ja 2 sätestatud juhul juriidilisele isikule või füüsilisest isikust ettevõtjale ostuõigus antuks, kui isikule määrati 2022. aastal pindalatoetus või pindalatoetuse taotluse menetlemise käigus tehti kindlaks, et 2022. aastal oli isiku kasutuses pindalatoetuse saamiseks nõutaval määral põllumajandusmaad. Nimetatud ostuõiguse kehtetuks tunnistamisel lähtutakse käesolevas seaduses sätestatust, sealhulgas 2023. aastal pindalatoetuse taotluse menetlemise käigus selgunud asjaoludest.
+
+(11) Enne 2023. aasta 1. jaanuari soetatud eriotstarbelise diislikütuse jäägi võib lõpuni tarbida ilma ostuõiguseta ning ilma kütuse võõrandamise, deklareerimise ja mõõtmise ning täiendava aktsiisi maksmise kohustuseta tingimusel, et see kasutatakse ära 2023. aasta jooksul käesoleva seaduse § 1¹ lõike 1 punktis 1 või 2 sätestatud kasutusotstarbel.
