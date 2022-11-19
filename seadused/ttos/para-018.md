@@ -22,7 +22,7 @@
 
 - 4) analüüsib tööõnnetusi ning kutsehaigestumisi ja muid tööga seotud haigestumisi ning jälgib, et tööandja rakendab abinõusid nende ennetamiseks;
 
-- 5) aitab luua naistöötajatele ning alaealistele ja puudega töötajatele sobivad töötingimused ja töökorralduse.
+- 5) aitab luua töötajatele, sealhulgas käesoleva seaduse §-des 10 ja 10¹ nimetatud töötajatele, sobivad töötingimused ja töökorralduse.
 
 (7) Töökeskkonnanõukogu esitab oma ettepanekud tööandjale kirjalikult.
 

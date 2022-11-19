@@ -8,11 +8,13 @@
 
 (4) Töötajal tööga seotud haigust kahtlustav arst saadab töötaja töötervishoiuarsti juurde.
 
-(5) Kutsehaiguse diagnoosib töötervishoiuarst, kes teeb kindlaks töötaja terviseseisundi ning kogub andmed töötaja praeguste ja varasemate tööolude ning töö laadi kohta. Selleks nõuab töötervishoiuarst:
+(5) Kutsehaiguse ja tööst põhjustatud haiguse diagnoosib töötervishoiuarst, kes teeb kindlaks töötaja terviseseisundi ning kogub andmed töötaja praeguste ja varasemate tööolude ja töö laadi kohta, kaasates vajaduse korral teisi tervishoiuteenuse osutajaid. Selleks töötervishoiuarst:
 
-- 1) tööandjalt (tööandjatelt) töötaja eelnevate tervisekontrollide otsused ja töökeskkonna riskianalüüsi tulemused. Kui töötamine hõlmab perioodi enne käesoleva seaduse jõustumist, nõuab ta tööandjalt seletuskirja töötaja tööolude ja töö laadi kohta;
+- 1) nõuab tööandjatelt töötaja eelnevate tervisekontrollide andmed ja töökeskkonna riskianalüüsi tulemused või riskianalüüsi puudumise korral seletuskirja töötaja tööolude ja töö laadi kohta;
 
-- 2) töötajalt väljavõtte tervisekaardist.
+- 2) vestleb tööandjaga ja vajaduse korral külastab töökeskkonda;
+
+- 3) vestleb töötajaga ja vajaduse korral küsib töötajalt täiendavaid terviseandmeid.
 
 (6) Kutsehaigestumisest teatab töötervishoiuarst kirjalikult või kirjalikku taasesitamist võimaldavas vormis hiljemalt viie päeva jooksul pärast haiguse diagnoosimist tööandjale, Tööinspektsioonile ja töötaja töötervishoiuarsti juurde suunanud arstile.
 

@@ -14,7 +14,7 @@
 
 - 6) tagama esmaabiruumi või selleks kohandatava ruumi, millel on märgistus vastavalt käesoleva seaduse § 4 lõikele 4 ning millele pääseb ligi kanderaamiga, kui see on vajalik töötajate arvu, ettevõtte tegevuse iseloomu või tervisekahjustuste esinemise sageduse tõttu;
 
-- 7) tagama tervisekahjustusega töötaja toimetamise vastavalt arsti korraldusele tervishoiuasutusse või koju.
+- 7) tagama tervisekahjustuse saanud töötaja toimetamise vastavalt arsti korraldusele tervishoiuasutusse või koju.
 
 (2) Esmaabiandjale ei pea koolitust korraldama, kui esmaabiandja igapäevane töö eeldab erakorralise meditsiini, anestesioloogia, intensiivravi või kiirabi teenuse osutamist.
 

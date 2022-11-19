@@ -4,6 +4,8 @@
 
 - 1) osalema ohutu töökeskkonna loomisel, järgides töötervishoiu ja tööohutuse nõudeid;
 
+- 1¹) kujundama kaugtööl ohutu töökoha ja töötingimused lähtuvalt tööandja antud juhistest;
+
 - 2) järgima tööandja kehtestatud töö- ja puhkeaja korraldust;
 
 - 3) läbima tervisekontrolli vastavalt kehtestatud korrale;
@@ -22,11 +24,13 @@
 
 - 10) tagama, et töötamine või teenuse osutamine teise tööd andva isiku juures ei ohusta tema enda ega teiste elu ja tervist.
 
+(1¹) Töökohustuste täitmisel töötaja terviseandmeid töötleval isikul on nende andmete suhtes tähtajatu saladuse hoidmise kohustus.
+
 (2) Töötajal on keelatud töötada alkoholi-, narkootilises või toksilises joobes või psühhotroopse aine mõju all.
 
 (3) [Kehtetu]
 
-(4) Töötaja töötervishoiu- ja tööohutusalased kohustused ei vabasta tööandjat asjaomasest vastutusest.
+(4) Töötaja töötervishoiu- ja tööohutusalased kohustused ei vabasta tööandjat asjakohasest vastutusest, välja arvatud juhul, kui tööülesandeid täidetakse kaugtööna ja tööandja on täitnud kõik käesoleva seaduse §-s 13⁵ nimetatud kohustused.
 
 (5) Töötajal on õigus:
 
