@@ -18,7 +18,7 @@
 
 - 6) [Kehtetu]
 
-- 6¹) rakendama töötaja tervisekahjustuse vältimiseks ja käesoleva seaduse §-des 6–9 loetletud töökeskkonna ohutegurite mõju neutraliseerimiseks töö- ja kollektiivlepingutes sätestatud abinõusid;
+- 6¹) rakendama töötaja tervisekahjustuse vältimiseks ja käesoleva seaduse §-des 6–9¹ loetletud töökeskkonna ohutegurite mõju neutraliseerimiseks töö- ja kollektiivlepingutes sätestatud abinõusid;
 
 - 6²) korraldama töötervishoiuteenuste osutamist ja kandma sellega seotud kulud;
 

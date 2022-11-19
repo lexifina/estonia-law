@@ -1,6 +1,6 @@
 # § 12. Töötervishoiu ja tööohutuse üldised nõuded
 
-(1) Tööandja tagab töötervishoiu ja tööohutuse nõuete täitmise igas tööga seotud olukorras. Kui tööülesandeid täidetakse renditööna, tagab kasutajaettevõtja töötervishoiu ja tööohutuse nõuete täitmise kasutajaettevõtja juures.
+(1) Tööandja tagab töötervishoiu ja tööohutuse nõuete täitmise igas tööga seotud olukorras. Kui tööülesandeid täidetakse renditööna, tagab kasutajaettevõtja töötervishoiu ja tööohutuse nõuete täitmise kasutajaettevõtja juures. Kui tööülesandeid täidetakse kaugtööna, tagab tööandja töötervishoiu ja tööohutuse nõuete täitmise niivõrd, kuivõrd see on kaugtöö eripärasid arvestades võimalik ning lähtudes käesoleva seaduse §-s 13⁵ sätestatust.
 
 (2) Tööandja ei tohi lubada tööle asuda töötajal, kellel puuduvad vajalikud erialateadmised ja oskused ning töötervishoiu- ja tööohutusalased teadmised.
 
