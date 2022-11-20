@@ -20,6 +20,8 @@
 
 - 8¹) rahvusvahelise kaitse saanud isiku või perekonna eest välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed;
 
+- 8²) lastekaitseseaduse § 15 lõikes 5 sätestatud ülesannete täitmisega seotud andmed – isiku ja selle lapse üldandmed, kes on teise Euroopa Liidu liikmesriigi taotluses nimetatud, menetlusega seotud üldandmed ning teise Euroopa Liidu liikmesriigi taotluses nimetatud isikutega seotud toimingute ja dokumentide andmed;
+
 - 9) riikliku perelepitusteenuse seaduses sätestatud perelepitusteenusega seotud andmed – lepitusosaliste üldandmed, vaidlusest puudutatud lapse üldandmed, lepitusmenetluse üldandmed, lepitusmenetlusega seotud toimingute ja dokumentide andmed ning perelepitusteenuse osutamisega seotud andmed.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud andmetele töödeldakse sotsiaalteenuste ja -toetuste andmeregistris välismaalasele rahvusvahelise kaitse andmise seaduse kohaselt vastu võetud rahvusvahelist kaitset taotleva ja kaitse saanud isiku kohta tema abivajaduse hindamiseks ja talle abi pakkumiseks järgmisi andmeid:

@@ -33,3 +33,5 @@
 - 7) riikliku ja haldusjärelevalve teostamine käesolevas seaduses sätestatud alustel.
 
 (4) Käesoleva paragrahvi lõike 3 punktides 4–6 loetletud ülesannete täitmise võib halduslepinguga anda üle eraõiguslikule isikule.
+
+(5) Sotsiaalkindlustusamet täidab keskasutusena nõukogu määruse (EL) 2019/1111, mis käsitleb kohtualluvust, abieluasjade ja vanemliku vastutusega seotud kohtuasjades tehtud lahendite tunnustamist ja täitmist ning rahvusvahelisi lapserööve (uuesti sõnastatud) (ELT L 178, 02.07.2019, lk 1–115), artikli 79 punktides a, b, f ja g ning artiklites 80 ja 82 ette nähtud ülesandeid.

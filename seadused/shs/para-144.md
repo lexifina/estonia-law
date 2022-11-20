@@ -72,6 +72,8 @@
 
 - 4²) rahvusvahelise kaitse saanud isiku või perekonna eest välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed, kui neid ei ole andmeregistrisse kandnud kohaliku omavalitsuse üksus või eraõiguslik juriidiline isik, kellega Sotsiaalkindlustusamet on sõlminud halduslepingu sama seaduse § 73 lõike 3¹ alusel;
 
+- 4³) andmed lastekaitseseaduse § 15 lõikes 5 sätestatud ülesannete täitmisega seotud dokumentide ja menetlustoimingute kohta;
+
 - 5) riikliku perelepitusteenuse seaduses sätestatud perelepitusteenust saavate lepitusosaliste üldandmed, vaidlusest puudutatud lapse üldandmed ning andmed perelepitusteenuse osutamisega seotud dokumentide ja toimingute kohta.
 
 (7) Eraõiguslik juriidiline isik, kellega Sotsiaalkindlustusamet on sõlminud halduslepingu välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 3¹ alusel, kannab sotsiaalteenuste ja -toetuste andmeregistrisse rahvusvahelise kaitse saanud isiku või perekonna eest sama seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed, kui selline kohustus tuleb halduslepingust.
