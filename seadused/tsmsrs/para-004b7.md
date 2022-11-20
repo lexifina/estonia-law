@@ -1,0 +1,3 @@
+# § 4⁷. Nõukogu määruse (EL) 2019/1111 rakendamine
+
+Enne 2022. aasta 1. augustit algatatud kohtumenetluses tehtud lahendite suhtes, enne 2022. aasta 1. augustit ametlikult koostatud või registreeritud ametlike dokumentide ning selliste kokkulepete suhtes, mis muutusid liikmesriigis, kus need sõlmiti, täidetavaks enne 2022. aasta 1. augustit ja mis kuuluvad nõukogu määruse (EL) 2019/1111, mis käsitleb kohtualluvust, abieluasjade ja vanemliku vastutusega seotud kohtuasjades tehtud lahendite tunnustamist ja täitmist ning rahvusvahelisi lapserööve (uuesti sõnastatud) (ELT L 178, 02.07.2019, lk 1–115), kohaldamisalasse, viiakse menetlused lõpuni enne 2022. aasta 1. augustit kehtinud seaduse kohaselt, kui pooled ei lepi kokku teisiti.

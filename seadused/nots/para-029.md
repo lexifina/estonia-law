@@ -26,6 +26,8 @@
 
 - 8²) nõukogu määruse (EÜ) nr 4/2009 kohtualluvuse, kohaldatava õiguse, kohtuotsuste tunnustamise ja täitmise ning koostöö kohta ülalpidamiskohustuste küsimustes (ELT L 007, 10.01.2009, lk 1–79) artikli 48 lõike 3 ning III ja IV lisa alusel väljavõtte väljaandmine Eestis täitmisele kuuluva notariaaldokumendi koostamise kohta;
 
+- 8³) nõukogu määruse (EL) 2019/1111, mis käsitleb kohtualluvust, abieluasjade ja vanemliku vastutusega seotud kohtuasjades tehtud lahendite tunnustamist ja täitmist ning rahvusvahelisi lapserööve (uuesti sõnastatud) (ELT L 178, 02.07.2019, lk 1–115), artikli 66 kohase tõendi väljastamine notari või perekonnaseisuasutuse poolt registreeritud abielulahutuse kohta ja artikli 67 lõikes 1 ettenähtud juhul notari väljastatud tõendis paranduse tegemine;
+
 - 9) raha, väärtpaberite ning dokumentide hoiule võtmine;
 
 - 10) kinnistus- või registriosakonna peetavasse registrisse kantud andmetega või selles registris säilitatava dokumendiga tutvumise võimaldamine;
