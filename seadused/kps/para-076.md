@@ -1,6 +1,6 @@
-# § 76. GPS- ja muu satelliitjälgimissüsteemi kaudu andmete esitamise korra rikkumine
+# § 76. GPS- ja muu satelliitjälgimissüsteemi ning videovalvesüsteemi paigaldamise ja andmete esitamise korra rikkumine
 
-(1) GPS- või muu satelliitjälgimissüsteemi kaudu andmete esitamise korra rikkumise eest, laeval nõutava GPS- või muu satelliitjälgimissüsteemi puudumise või selle töö häirimise eest –
+(1) GPS- või muu satelliitjälgimissüsteemi või videovalvesüsteemi paigaldamise või andmete esitamise korra rikkumise eest laeval nõutava GPS- või muu satelliitjälgimissüsteemi või videovalvesüsteemi puudumise või selle töö häirimise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
