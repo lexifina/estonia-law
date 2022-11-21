@@ -16,6 +16,8 @@
 
 (8) Merel kalalaeva kalapüügiloa alusel kala püüdva 12-meetrise kogupikkusega või pikema kalalaeva kapten või kapteni esindaja esitab elektrooniliste vahendite kaudu kalapüügiga seotud andmed Põllumajandus- ja Toiduametile nõukogu määruses (EÜ) nr 1224/2009 ja komisjoni rakendusmääruses (EÜ) nr 404/2011 kehtestatud korras.
 
+(8¹) Vabariigi Valitsus võib määrusega kehtestada nõude esitada kalapüügiga seotud andmed Põllumajandus- ja Toiduametile üksnes elektrooniliselt ka nendel juhtudel, kui see ei ole Euroopa Liidu õigusaktiga nõutud.
+
 (9) Käesoleva paragrahvi lõigetes 1 ja 3–7 nimetatud andmete esitamise korra, viisi ja tähtajad, andmete saaja ja vajaduse korral ka esitaja kehtestab Vabariigi Valitsus määrusega.
 
 (10) [Kehtetu]

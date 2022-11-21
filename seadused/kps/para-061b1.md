@@ -9,3 +9,5 @@
 (4) Valdkonna eest vastutav minister võib lubada kala kaalumist pärast lossimiskohast transportimist nõukogu määruse (EÜ) nr 1224/2009 artikli 61 lõikes 1 nimetatud juhul.
 
 (5) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud juhul kehtestab kala kaalumise täiendavad nõuded ja kala kaalumise metoodika valdkonna eest vastutav minister määrusega.
+
+(6) Riikliku järelevalve ja süüteomenetluse käigus saadud kaalumise tulemused kalaliikide kaupa peab kalur, kapten või tema esindaja esitama Põllumajandus- ja Toiduametile või korrigeerima juba esitatud andmeid.
