@@ -14,7 +14,7 @@
 
 (4) Universaalteenuse kodutarbija on kodutarbija ja isik, kes ostab elektrienergiat selle edastamiseks ja müümiseks kodutarbijale selleks vajaliku elektrienergia ulatuses, ning kellele osutatakse käesoleva seaduse § 76⁵ alusel universaalteenust.
 
-(5) Universaalteenuse äritarbija on mittetulundusühing, sihtasutus ja füüsilisest isikust ettevõtja, kes ostavad elektrienergiat aastase mahuga kuni 1 GWh, ning mikro- ja väikeettevõtja ning isik, kes ostab elektrienergiat selle edastamiseks ja müümiseks eeltoodud isikutele selleks vajaliku elektrienergia ulatuses, ning kellele osutatakse käesoleva seaduse § 76⁵ alusel universaalteenust.
+(5) Universaalteenuse äritarbija on mittetulundusühing, sihtasutus ja füüsilisest isikust ettevõtja, kes ostab universaalteenuse hinnaga elektrienergiat aastase mahuga kuni 1 GWh, ning mikro- ja väikeettevõtja, valla või linna ametiasutus, valla või linna ametiasutuse hallatav asutus ning isik, kes ostab elektrienergiat selle edastamiseks ja müümiseks eeltoodud isikutele selleks vajaliku elektrienergia ulatuses, ning kellele osutatakse käesoleva seaduse § 76⁵ alusel universaalteenust.
 
 (6) Mikro- ja väikeettevõtjale universaalteenuse osutamise õiguse kontrollimisel lähtub müüja tarbija kontrollimisele eelnenud aasta majandusaasta aruandes toodud käibe- ja bilansimahust ning täistööajale taandatud töötajate arvust. Kui äritarbija töötajate arv on võrreldes eelmise majandusaasta aruandega muutunud, võetakse töötajate arvu määramise aluseks maksukorralduse seaduse § 25¹ lõikes 1 nimetatud registris toodud täistööajale taandatud töötajate arv.
 
