@@ -88,7 +88,7 @@
 
 - 28⁵) elektrienergia, mis moodustab toote omahinnast keskmiselt rohkem kui 50%;
 
-- 28⁶) maagaas, mida kasutatakse maagaasivõrgu töös hoidmiseks;
+- 28⁶) maagaas, mida kasutatakse maagaasivõrgu töös hoidmiseks või veeldatud maagaasi taasgaasistamiseks;
 
 - 28⁷) käesoleva seaduse § 19 lõike 14 punktis 2¹ nimetatud biokütus;
 

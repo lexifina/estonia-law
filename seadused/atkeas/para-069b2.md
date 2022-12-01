@@ -24,7 +24,7 @@
 
 - 3) äriregistrisse kantud ettevõtja, kes kasutab oma ettevõtluses aktsiisivaba kütust mineraloogilistes protsessides, elektrienergia tootmiseks või muul otstarbel kui mootorikütuse või kütteainena;
 
-- 4) maagaasi võrguettevõtja, kes kasutab maagaasi maagaasivõrgu töös hoidmiseks;
+- 4) maagaasi võrguettevõtja, kes kasutab maagaasi maagaasivõrgu töös hoidmiseks, ja isik, kes kasutab maagaasi veeldatud maagaasi taasgaasistamiseks;
 
 - 5) äriregistrisse kantud ettevõtja, kes kasutab elektrienergiat käesoleva seaduse § 27 lõike 1 punktides 24, 28², 28⁴ ja 28⁵ nimetatud otstarbel;
 
