@@ -28,6 +28,8 @@
 
 (5) Kui Inspektsioon teostab järelevalvet finantskonglomeraati kuuluva reguleeritud üksuse üle, kuid ei ole finantskonglomeraadi koordinaator, on ta kohustatud koordinaatori taotlusel esitama talle teabe reguleeritud üksuse kohta. Kui Inspektsioon teeb otsuse segafinantsvaldusettevõtja heakskiitmise või heakskiitmise nõude erisuse kohta või järelevalvemeetmete kohta ja Inspektsioon ei ole segafinantsvaldusettevõtjale krediidiasutuste seaduse § 110⁶ kohaselt määratud koordinaator, on otsuse või ühise otsuse tegemiseks vajalik selle koordinaatori nõusolek.
 
+(5¹) Käesoleva paragrahvi lõikes 5 sätestatud koordinaatori nõusolekuga seotud erimeelsuste korral võib Inspektsioon pöörduda Euroopa Pangandusjärelevalve Asutuse või Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutuse poole. Käesoleva lõike kohaselt tehtud otsus ei mõjuta krediidiasutuste seaduse 9¹. peatükis sätestatud kohustusi ega nende täitmist.
+
 (6) Kui Inspektsioon teeb otsuse finantskonglomeraati kuuluva Eesti reguleeritud üksuse kohta, millel on mõju finantskonglomeraati kuuluva teise lepinguriigi üksuse järelevalvele, konsulteerib Inspektsioon enne otsuse tegemist selle lepinguriigi finantsjärelevalve asutusega järgmistes Eesti reguleeritud üksust puudutavates küsimustes:
 
 - 1) aktsionäride koosseisu, juhtimisstruktuuri ja töökorralduse muudatused, milleks on vaja Inspektsiooni nõusolekut või luba;

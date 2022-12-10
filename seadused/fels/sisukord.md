@@ -52,6 +52,8 @@
 
 - 2. jagu Kolmanda riigi krediidiasutuste kriisilahendus
 
+9¹. peatükk Keskse vastaspoole kriisiennetus ja -lahendus
+
 10. peatükk Täiendavad haldusmeetmed
 
 11. peatükk Vastutus

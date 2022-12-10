@@ -10,7 +10,7 @@
 
 - 4) peatamisõiguse kasutamine on vajalik avaliku huvi tuvastamiseks või sobivate kriisilahendusmeetmete valimiseks või ühe või mitme kriisilahendusmeetme tulemusliku kohaldamise tagamiseks.
 
-(2) Finantsinspektsiooni finantskriisi lahendamise funktsiooni täitja kasutab peatamisõigust pärast finantsjärelevalve funktsiooni täitjaga konsulteerimist.
+(2) Finantsinspektsiooni finantskriisi lahendamise funktsiooni täitja peab enne peatamisõiguse kasutamist konsulteerima finantsjärelevalve funktsiooni täitjaga ja viimane peab vastama viivitamata.
 
 (3) Peatamisõigust ei kohaldata makse- ja ülekandekohustuste suhtes, mis on võetud:
 

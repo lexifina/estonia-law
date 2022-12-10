@@ -18,6 +18,8 @@
 
 - 8) kasvuhoonegaaside heitkoguse ühik atmosfääriõhu kaitse seaduse § 137 lõike 1 tähenduses (edaspidi heitkoguse ühik).
 
+(1¹) Käesoleva paragrahvi lõikes 1 nimetatud väärtpaberid võivad olla emiteeritud hajusraamatu tehnoloogia abil.
+
 (2) Rahaturuinstrument käesoleva seaduse tähenduses on tagamata, üleantav ja likviidne võlakohustus, millega tavapäraselt kaubeldakse rahaturul, sealhulgas komisjoni delegeeritud määruse (EL) nr 2017/565, millega täiendatakse Euroopa Parlamendi ja nõukogu direktiivi 2014/65/EL seoses investeerimisühingute suhtes kohaldatavate organisatsiooniliste nõuete ja tegutsemistingimustega ning nimetatud direktiivi jaoks määratletud mõistetega (ELT L 87, 31.03.2017, lk 1–83), artiklis 11 sätestatud tingimustele vastav riigi võlakohustus, kommertspaber, hoiusetunnistus, krediidiasutuse garanteeritud veksel ja muu väärtpaber.
 
 (3) Tuletisväärtpaber käesoleva seaduse tähenduses on omandamis-, vahetamis- või võõrandamisõigust või -kohustust väljendav kaubeldav väärtpaber, mille alusvaraks on käesoleva paragrahvi lõikes 1 nimetatud väärtpaberid või mille hind sõltub otseselt või kaudselt:
