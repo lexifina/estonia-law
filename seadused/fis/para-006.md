@@ -46,7 +46,9 @@
 
 - 6) täita muid seadusest tulenevaid ülesandeid, mis on vajalikud kriisi lahendamise eesmärgi saavutamiseks;
 
-- 7) täita Euroopa Parlamendi ja nõukogu määrusest (EL) nr 806/2014, millega kehtestatakse ühtsed eeskirjad ja ühtne menetlus krediidiasutuste ja teatavate investeerimisühingute kriisilahenduseks ühtse kriisilahenduskorra ja ühtse kriisilahendusfondi raames ning millega muudetakse määrust (EL) nr 1093/2010 (ELT L 225, 30.07.2014, lk 1–90), tulenevaid ülesandeid.
+- 7) täita Euroopa Parlamendi ja nõukogu määrusest (EL) nr 806/2014, millega kehtestatakse ühtsed eeskirjad ja ühtne menetlus krediidiasutuste ja teatavate investeerimisühingute kriisilahenduseks ühtse kriisilahenduskorra ja ühtse kriisilahendusfondi raames ning millega muudetakse määrust (EL) nr 1093/2010 (ELT L 225, 30.07.2014, lk 1–90), tulenevaid ülesandeid;
+
+- 8) täita Euroopa Parlamendi ja nõukogu määrusest (EL) 2021/23 tulenevaid ülesandeid.
 
 (1³) Inspektsioon võib avaldada hoiatusteateid käesolevas seaduses sätestatud korras.
 

@@ -26,7 +26,7 @@
 
 (5) Käesoleva seaduse § 56 lõikes 1⁴ nimetatud kapitaliinstrumendi ja kõlblike kohustuste põhisumma allahindamisel on põhisumma vähendamine lõplik ning selle omanikul ei ole nõudeõigusi seoses allahinnatud instrumendi summaga, välja arvatud juhul, kui instrumentide omanikud ei saa hüvitist kooskõlas käesoleva paragrahvi lõikega 7 või tulenevalt varem tekkinud kohustustest või allahindamisega tekitatud kahju eest. Käesolev nõue ei kohaldu olemasolevate kohustuste ning kahjude eest tekkinud vastutuse suhtes, mis võib tekkida allahindamise õiguse kasutamise õiguspärasuse kontrollimiseks esitatud kaebuse tagajärjel.
 
-(6) Kapitaliinstrumente võib teisendada üksnes juhul, kui on täidetud järgmised tingimused:
+(6) Kapitaliinstrumente ja kõlblikke kohustusi võib teisendada üksnes juhul, kui on täidetud järgmised tingimused:
 
 - 1) need esimese taseme põhiomavahendite instrumendid on emiteerinud krediidiasutus või temaga samasse konsolideerimisgruppi kuuluv isik kokkuleppel Finantsinspektsiooniga või kohaldatavuse korral teise lepinguriigi kriisilahendusasutusega;
 
@@ -34,7 +34,7 @@
 
 - 3) need esimese taseme põhiomavahendite instrumendid antakse üle viivitamata pärast teisendamise õiguse kasutamist;
 
-- 4) teisendamise määr, millega määratakse kindlaks iga kapitaliinstrumendiga seoses pakutavate esimese taseme põhiomavahendite instrumentide arv, on kooskõlas käesoleva seaduse §-s 75 sätestatud põhimõtetega ja Euroopa Pangandusjärelevalve Asutuse vastavate suunistega.
+- 4) teisendamise määr, millega määratakse kindlaks iga kapitaliinstrumendiga või kõlbliku kohustusega seoses pakutavate esimese taseme põhiomavahendite instrumentide arv, on kooskõlas käesoleva seaduse §-s 75 sätestatud põhimõtetega ja Euroopa Pangandusjärelevalve Asutuse vastavate suunistega.
 
 (6¹) Kui Finantsinspektsioon kavatseb vara võõrandada sildasutusele, tuleb kapitaliinstrumentide ja kõlblike kohustuste allahindamisel arvestada sildasutuse hilisemat täiendavat kapitalivajadust.
 

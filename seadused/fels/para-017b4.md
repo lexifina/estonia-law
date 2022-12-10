@@ -8,7 +8,7 @@
 
 (2) Kui Finantsinspektsioon on kolmanda riigi globaalse süsteemselt olulise krediidiasutuse Euroopa Liidus tegutseva olulise tütarettevõtja kriisilahendusasutus, kehtestab ta temale käesoleva seaduse § 17 lõikes 1 nimetatud miinimumnõude, mis koosneb järgmistest nõuetest:
 
-- 1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklites 92a ja 494 nimetatud nõuded;
+- 1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklites 92b ja 494 nimetatud nõuded;
 
 - 2) täiendav omavahendite ja kõlblike kohustuste nõue, mille Finantsinspektsioon on määranud vastavalt käesoleva paragrahvi lõikele 3 ning mida täidetakse omavahendite ja kohustustega, mis vastavad käesoleva seaduse §-des 19 ja 81 sätestatud tingimustele.
 

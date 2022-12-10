@@ -58,7 +58,7 @@
 
 (7) Kui teise lepinguriigi kriisilahendusasutus on käesoleva paragrahvi lõikes 6 nimetatud tähtaja jooksul teavitanud Euroopa Pangandusjärelevalve Asutust ühisotsuse saavutamisega seotud erimeelsustest, lükkab Finantsinspektsioon otsuse tegemise edasi ja ootab ära Euroopa Pangandusjärelevalve Asutuse otsuse ning teeb seejärel oma otsuse kooskõlas Euroopa Pangandusjärelevalve Asutuse otsusega miinimumnõude määramise kohta. Kui Euroopa Pangandusjärelevalve Asutus ei ole ühe kuu jooksul arvates teise lepinguriigi kriisilahendusasutuse teavitusest otsust teinud, teeb Finantsinspektsioon oma otsuse.
 
-(8) Finantsinspektsioonil on õigus esitada kaebus konsolideerimisgrupi kriisilahendusasutuse miinimumnõude kindlaksmääramise kohta Euroopa Pangandusjärelevalve Asutusele käesoleva paragrahvi lõikes 6 nimetatud nelja kuu jooksul või pärast ühisotsusele jõudmist.
+(8) Finantsinspektsioonil on õigus esitada kaebus konsolideerimisgrupi kriisilahendusasutuse miinimumnõude kindlaksmääramise kohta Euroopa Pangandusjärelevalve Asutusele käesoleva paragrahvi lõikes 6 nimetatud nelja kuu jooksul või enne ühisotsusele jõudmist.
 
 (8¹) Kui Finantsinspektsioon on kriisilahendussubjekti kriisilahendusasutus või konsolideerimisgrupi tasandi kriisilahendusasutus, ei kohaldata käesoleva paragrahvi lõikes 8 nimetatud õigust Euroopa Pangandusjärelevalve Asutusele siduva vahendajarolli võtmiseks, kui tütarettevõtja kriisilahendusasutuse kehtestatud tase ei ületa kaht protsenti lõikes 1 nimetatud nõudest, mis on arvutatud koguriskipositsioonist vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 92 lõikele 3 ning mis on kooskõlas käesoleva seaduse § 17³ lõikega 1.
 
@@ -67,5 +67,7 @@
 (8³) Finantsinspektsiooni finantskriisi lahendamise funktsiooni täitja koordineerib koostöös finantsjärelevalve funktsiooni täitjaga krediidiasutuste miinimumnõuete täitmist ning teeb vastavalt käesolevale paragrahvile otsuseid samal ajal kriisilahenduskavade väljatöötamise ja ajakohastamisega.
 
 (9) Kui Finantsinspektsioon on konsolideerimisgrupi kriisilahendusasutus, esitab ta ühisotsuse või käesoleva paragrahvi lõikes 6 sätestatud otsuse koos vajalike põhjendustega konsolideerimisgrupi emaettevõtjale.
+
+(9¹) Käesolevas paragrahvis nimetatud ühisotsus või selle puudumisel asjakohase kriisilahendusasutuse tehtud otsus on Finantsinspektsioonile siduv.
 
 (10) Käesolevas paragrahvis nimetatud ühisotsus või selle puudumisel Finantsinspektsiooni tehtud otsus tuleb regulaarselt üle vaadata ja vajaduse korral ajakohastada.

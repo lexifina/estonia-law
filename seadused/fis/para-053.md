@@ -16,6 +16,8 @@
 
 - 3) üldkriteeriumid ja meetodid, mida Inspektsioon kasutab järelevalvealasel läbivaatamisel ja hindamisel ning kindlustustegevuse järelevalves, sealhulgas meetmed kindlustusandja stressitesti ja tundlikkuse analüüsi läbiviimiseks;
 
+- 3¹) need sise-eeskirja osad, millega tagatakse huvide konflikti ärahoidmine, eri funktsioonide täitmise sõltumatus, ametisaladuse hoidmine ja eri funktsioonide vahelise teabevahetuse reeglite täitmine;
+
 - 4) teabe üldiste nõuete kohta, mida lepinguriigi kindlustusandja ja kindlustusvahendaja peavad Eestis kindlustustegevusega tegelemiseks ning kindlustuse turustamiseks järgima;
 
 - 5) veebilehe link Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/97 artikli 3 lõikes 4 nimetatud registrile;
@@ -52,6 +54,8 @@
 
 - 2) käesoleva seaduse § 2 lõikes 1 nimetatud seaduste alusel vastavat Eestis tegutsemise õigust omavate välisriigi isikute või institutsioonide Eestis asuvate filiaalide, esinduste ning nende poolt Eestis piiriüleste teenuste osutamise kohta.
 
-- 2¹) kriisilahendusmenetluse algatamise otsuse ja teabe kriisilahendusmeetme või -õiguse kohta.
+- 2¹) kriisilahendusmenetluse algatamise otsuse ja teabe kriisilahendusmeetme või -õiguse kohta;
 
 - 3) [Kehtetu]
+
+- 4) Eestis emiteeritud pandikirjade ja neid emiteerinud emitentide kohta vastavalt pandikirjaseaduses sätestatule.

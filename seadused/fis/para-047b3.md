@@ -16,6 +16,6 @@
 
 (8) Kui teise lepinguriigi finantsjärelevalve asutus on käesoleva paragrahvi lõikes 4 nimetatud tähtaja jooksul teavitanud Euroopa Pangandusjärelevalve Asutust käesoleva paragrahvi lõikes 7 nimetatud ühisotsuseni mittejõudmisest, ootab Inspektsioon ära Euroopa Pangandusjärelevalve Asutuse otsuse ning teeb seejärel oma otsuse, mis on kooskõlas Euroopa Pangandusjärelevalve Asutuse otsusega.
 
-(9) Kui Inspektsioon teostab konsolideeritud järelevalvet, esitab ta ühisotsuse või käesoleva paragrahvi lõigetes 7 ja 8 nimetatud otsused koos vajalike põhjendustega konsolideerimisgrupi emaettevõtjaks olevale krediidiasutusele ja kõigile asjasse puutuvatele finantsjärelevalve asutustele.
+(9) Kui Inspektsioon teostab konsolideeritud järelevalvet, esitab ta ühisotsuse või käesoleva paragrahvi lõigetes 7 ja 8 nimetatud otsuse, mis loob õiguslikke tagajärgi ning on täitmiseks kohustuslik, koos vajalike põhjendustega konsolideerimisgrupi emaettevõtjaks olevale krediidiasutusele ja kõigile asjasse puutuvatele finantsjärelevalve asutustele.
 
 (10) Käesolevas paragrahvis nimetatud ühisotsus ning käesoleva paragrahvi lõigetes 7 ja 8 nimetatud otsused tuleb ajakohastada vähemalt kord aastas või erandlike asjaolude korral, juhul kui seda nõuab põhjendatud taotluse alusel konsolideerimisgrupi krediidiasutusest tütarettevõtja üle järelevalvet teostav finantsjärelevalve asutus krediidiasutuste seaduse § 96 lõikes 5, § 104 lõikes 4 ja § 104² lõikes 1 sätestatud ettekirjutuste ning § 104³ lõikes 1 nimetatud suunise ajakohastamisega seoses.

@@ -42,7 +42,7 @@
 
 - 16) mis määral konsolideerimisgrupi õiguslik struktuur takistab kriisilahendusmeetmete ja -õiguste rakendamist, seda sõltuvalt konsolideerimisgruppi kuuluvate isikute arvust, konsolideerimisgrupi struktuuri keerukusest või raskustest äriliinide ja konsolideerimisgrupi ettevõtjate kokkuviimisel;
 
-- 17) krediidiasutuse kõlblike kohustuste summa ja liik;
+- 17) krediidiasutuse teisendatavate kohustuste summa ja liik;
 
 - 18) kui hindamine hõlmab segavaldusettevõtjat, siis kas konsolideerimisgrupi krediidiasutuste, investeerimisühingute või finantseerimisasutuste kriisilahendus võiks avaldada negatiivset mõju konsolideerimisgrupi sellele osale, mis ei ole seotud finantstegevusega;
 

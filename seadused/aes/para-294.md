@@ -48,8 +48,8 @@
 
 (6) Kui pärast korralise üldkoosoleku kokkukutsumisest teatamist päevakorda juhatuse või aktsionäride nõudel muudetakse, tuleb päevakorra muutmisest enne korralise üldkoosoleku toimumist teatada samas korras nagu üldkoosoleku kokkukutsumisest. Päevakorra muutmisest peab enne üldkoosoleku toimumist ette teatama vähemalt nädal aega, kui põhikirjaga ei ole ette nähtud pikemat tähtaega.
 
-(6¹) Käesoleva paragrahvi lõikes 6 sätestatut ei kohaldata, kui börsiaktsiaseltsile rakendatakse kriisilahendusmeetmeid või -õigusi finantskriisi ennetamise ja lahendamise seaduse alusel.
+(6¹) Käesoleva paragrahvi 6. lõikes sätestatut ei kohaldata, kui aktsiaseltsile rakendatakse kriisilahendusmeetmeid või -õigusi finantskriisi ennetamise ja lahendamise seaduse või Euroopa Parlamendi ja nõukogu määruse (EL) 2021/23 alusel.
 
-(6²) Börsiaktsiaseltsi puhul võib ette näha käesoleva paragrahvi lõikes 3 sätestatust lühema üldkoosolekust etteteatamise tähtaja, kui sellega on nõus aktsionärid, kes esindavad vähemalt 2/3 aktsiakapitalist, ja kui otsustatakse suurendada aktsiakapitali, et aktsiaseltsi sattumist makseraskustesse vältida vastavalt finantskriisi ennetamise ja lahendamise seaduses sätestatule.
+(6²) Finantskriisi ennetamise ja lahendamise seaduse §-de 36 ja 37 või Euroopa Parlamendi ja nõukogu määruse (EL) 2021/23 artikli 18 rakendamise korral võib korralise üldkoosoleku kutse edastada käesoleva paragrahvi 3. lõikes sätestatust lühema etteteatamisega, kui sellega on nõus aktsionärid, kes esindavad vähemalt kahte kolmandikku aktsiakapitalist kapitali suurendamise otsuse tegemiseks, tingimusel et nimetatud koosolek ei toimu kümne kalendripäeva jooksul pärast kutse edastamist. Nimetatud otsuse saab teha, kui varajase sekkumise tingimused on täidetud ja soovitakse ära hoida finantskriisi ennetamise ja lahendamise seaduse §-s 39 või Euroopa Parlamendi ja nõukogu määruse (EL) 2021/23 artiklis 22 nimetatud kriisilahendusmenetluse algatamise tingimuste tekkimist.
 
 (7) Üldkoosoleku kokkukutsumise teate saatmise või avalikustamise kulud kannab aktsiaselts.
