@@ -2,9 +2,9 @@
 
 (1) Põllumajandus- ja Toiduamet teeb aretusprogrammi heakskiitmise või heakskiitmisest keeldumise otsuse 60 päeva jooksul taotluse saamisest arvates.
 
-(2) Põllumajandus- ja Toiduamet teeb veiste, sigade, lammaste, kitsede ja hobuslaste aretusprogrammi heakskiitmisest keeldumise otsuse, kui aretusprogramm ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1012 artiklis 8 sätestatud nõuetele.
+(2) Põllumajandus- ja Toiduamet teeb veiste, sigade, lammaste, kitsede ja hobuslaste aretusprogrammi heakskiitmisest keeldumise otsuse, kui aretusprogramm ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1012 artiklis 8 sätestatud nõuetele või muudele nimetatud määruses või selle alusel kehtestatud õigusaktis või käesolevas seaduses või selle alusel kehtestatud õigusaktis sätestatud asjakohastele nõuetele.
 
-(3) Põllumajandus- ja Toiduamet teeb ohustatud tõugu põllumajanduslindude aretusprogrammi heakskiitmisest keeldumise otsuse, kui aretusprogramm ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1012 artikli 8 lõikes 3 sätestatud nõuetele või ei sisalda käesoleva seaduse § 9 lõikes 4 sätestatud osasid.
+(3) Põllumajandus- ja Toiduamet teeb ohustatud tõugu põllumajanduslindude aretusprogrammi heakskiitmisest keeldumise otsuse, kui aretusprogramm ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1012 artikli 8 lõikes 3 sätestatud nõuetele või käesolevas seaduses või selle alusel kehtestatud õigusaktis sätestatud asjakohastele nõuetele.
 
 (4) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1012 artikli 19 lõikes 2, I lisa 3. osa lõikes 1 ja II lisa 1. osa III peatüki lõikes 2 sätestatud juhul ja tingimustel võib Põllumajandus- ja Toiduamet kiita heaks erisustega aretusprogrammi.
 
