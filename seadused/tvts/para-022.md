@@ -6,7 +6,7 @@
 
 (3) Andmekogu sisaldab ja selles töödeldakse järgmisi andmeid:
 
-- 1) töövõime hindamist ja töövõimetoetust taotleva isiku andmed – nimi, sünniaeg ja sugu või isikukood, kontaktandmed, kodakondsus, elamisloa või elamisõiguse kehtivusaeg ning rahvusvahelise kaitse saaja või varjupaiga taotleja seisund;
+- 1) töövõime hindamist ja töövõimetoetust taotleva isiku andmed – nimi, sünniaeg ja sugu või isikukood, kontaktandmed, kodakondsus, elamisloa või elamisõiguse kehtivusaeg ning rahvusvahelise kaitse saaja või taotleja seisund;
 
 - 2) töövõime hindamise andmed;
 

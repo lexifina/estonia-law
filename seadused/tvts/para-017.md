@@ -8,10 +8,10 @@
 
 - 2) tema elektroonilise, notariaalselt tõestatud või töötukassa kohalikus osakonnas vormistatud kirjaliku avalduse alusel teise isiku, sealhulgas kohaliku omavalitsuse üksuse pangakontole Eestis maksja kulul;
 
-- 3) posti teel kojukandena saaja kulul või
+- 3) kojukandena saaja kulul või
 
 - 4) tema arvelduskontole välisriigis saaja kulul.
 
-(3) Põhjendatud taotluse esitamise korral maksab töötukassa töövõimetoetust sügava puudega isikule, kellel on liikumistakistus või kes elab hajaasustusalal ja kellele pangateenus on raskesti kättesaadav, oma kulul posti teel kojukandega.
+(3) Põhjendatud taotluse esitamise korral maksab töötukassa töövõimetoetust sügava puudega isikule, kellel on liikumistakistus või kes elab hajaasustusalal ja kellele pangateenus on raskesti kättesaadav, oma kulul kojukandega.
 
 (4) Kui isik on olnud vahi all, kuid ta mõisteti õigeks, makstakse töövõimetoetus vahi all viibimise aja eest tagantjärele.

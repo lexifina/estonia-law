@@ -8,7 +8,7 @@
 
 - 3) teises Euroopa Majanduspiirkonna lepinguriigis määratud vastava pädevusega isik;
 
-- 4) töötaja, kui tööandja on maksejõuetuks tunnistatud käesoleva seaduse § 19 punkti 3 alusel.
+- 4) töötaja, kelle esitatud pankrotiavalduse alusel on tööandja maksejõuetuks tunnistatud käesoleva seaduse § 19 punkti 3 alusel.
 
 (1¹) Avalduses märgitakse:
 
