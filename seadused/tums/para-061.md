@@ -156,4 +156,6 @@
 
 - 6) Päästeliit;
 
-- 7) Rotary Klubi Tallinn Vanalinn.
+- 7) Rotary Klubi Tallinn Vanalinn;
+
+- 8) MTÜ Slava Ukraini.
