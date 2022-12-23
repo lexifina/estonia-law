@@ -14,6 +14,6 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud ülesannete täitmiseks maksab Kultuurkapital preemiaid ja stipendiume, mida käsitatakse riigipreemiate ja riigieelarvest makstavate stipendiumidena.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud ülesannete täitmiseks maksab Kultuurkapital projekti-, tegevus-, loometöö-, elutöö-, juubeli-, ravimi- ja matusetoetust.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud ülesannete täitmiseks maksab Kultuurkapital projekti-, tegevus-, loometöö-, investeeringu-, elutöö-, juubeli-, ravimi- ja matusetoetust.
 
 (4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud preemiate, stipendiumide ja toetuste maksmise alused, taotlemise ja taotluse menetlemise ning toetuse tagasinõudmise korra kinnitab Kultuurkapitali nõukogu.

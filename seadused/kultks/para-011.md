@@ -16,7 +16,7 @@
 
 - 3) otsustab kultuurivaldkondade vaheliste projektide rahastamise, samuti sihtkapitalide ja ekspertgruppide algatatud projektide rahastamise;
 
-- 4) jaotab hasartmängumaksu seaduse alusel kultuuriehitistele sihtotstarbeliselt laekunud summad vastavalt Riigikogu otsusega kinnitatud riiklikult tähtsate kultuuriehitiste rajamise ja renoveerimise pingereale, toetades üheaegselt kuni kahte objekti;
+- 4) jaotab hasartmängumaksu seaduse alusel kultuuriehitistele sihtotstarbeliselt laekunud summad vastavalt Riigikogu otsusega kinnitatud riiklikult tähtsate kultuuriehitiste rajamise ja renoveerimise pingereale;
 
 - 5) määrab kindlaks sihtkapitalide ja ekspertgruppide poolt jaotatavate toetuste piirmäärad aastas ja kvartalis;
 
@@ -43,6 +43,8 @@
 - 16) valib käesoleva seaduse § 6¹ lõikes 1 mainitud varahalduri ja kinnitab temaga sõlmitava lepingu tingimused;
 
 - 17) otsustab juhataja ettepanekul kinnisvara omandamise ja võõrandamise.
+
+(2¹) Kultuurkapitali nõukogu võib käesoleva paragrahvi lõike 2 punktis 4 nimetatud ülesannet täites toetada üheaegselt mitut objekti ja toetada pingereas tagapool asuvat objekti varem kui pingereas eespool asuvat objekti, kui see ei mõjuta pingereas eespool oleva objekti valmimist. Pingereas tagapool asuvat objekti võib toetada varem kui eespool asuvat objekti juhul, kui pingereas eespool oleva objekti ettevalmistus ei võimalda toetuse eraldamist.
 
 (3) Nõukogu volituste tähtaeg on kaks aastat.
 
