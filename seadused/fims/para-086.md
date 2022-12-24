@@ -1,3 +1,3 @@
-# § 86. Äriseadustiku muutmine
+# § 86.
 
-Äriseadustikus tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
