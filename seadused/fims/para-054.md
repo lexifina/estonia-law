@@ -2,7 +2,7 @@
 
 (1) Usaldusisikul on õigus saada oma ülesannete täitmise eest tasu, mille suuruse määrab kohus, samuti nõuda oma ülesannete täitmiseks tehtud vajalike kulutuste hüvitamist, mida tasu ei kata.
 
-(2) Kuni maksejõuetusavalduse läbivaatamise lõpuni hüvitatakse usaldusisikule tasu ja vajalikud kulutused pankrotiseaduses ajutise halduri tasu ja vajalike kulutuste hüvitamise sätete kohaselt. Kohus määrab usaldusisikule tasu ja vajalike kulutuste hüvitise käesoleva seaduse § 18 lõikes 2 nimetatud otsuse tegemisel.
+(2) Kuni maksejõuetusavalduse läbivaatamise lõpuni hüvitatakse usaldusisikule tasu ja vajalikud kulutused pankrotiseaduses ajutise halduri tasu ja vajalike kulutuste hüvitamise sätete kohaselt. Kohus võib määrata usaldusisiku tasu ja vajalike kulutuste hüvitamise pankrotiseaduse § 23 lõike 4 alusel ka juhul, kui pankrot kuulutatakse välja käesoleva seaduse § 45 lõike 2 alusel ja võlgniku varast ei jätku vajalikeks väljamakseteks. Kohus määrab usaldusisikule tasu ja vajalike kulutuste hüvitise käesoleva seaduse § 18 lõikes 2 nimetatud otsuse tegemisel.
 
 (3) Võlgade ümberkujundamise menetluses ja kohustustest vabastamise menetluses määratakse usaldusisikule tasu käesolevas paragrahvis sätestatu kohaselt. Kohus määrab usaldusisikule tasu ja vajalike kulutuste hüvitise võlgade ümberkujundamise menetluses kava kinnitamisel ning kohustustest vabastamise menetluses ja võlgade ümberkujundamise menetluses kava üle järelevalve teostamisel iga aasta möödumisel.
 
