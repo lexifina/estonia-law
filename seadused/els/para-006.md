@@ -4,6 +4,8 @@
 
 - 1) 3. jaanuar – Vabadussõjas võidelnute mälestuspäev;
 
+- 1¹) 30. jaanuar – eesti kirjanduse päev;
+
 - 2) 2. veebruar – Tartu rahulepingu aastapäev;
 
 - 3) 24. veebruar – iseseisvuspäev, Eesti Vabariigi aastapäev;
@@ -25,6 +27,8 @@
 - 9) 23. juuni – võidupüha;
 
 - 10) 24. juuni – jaanipäev;
+
+- 10¹) üldlaulu- ja -tantsupeo ning noorte laulu- ja tantsupeo toimumise päevad;
 
 - 11) 20. august – taasiseseisvumispäev;
 
