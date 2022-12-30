@@ -2,6 +2,10 @@
 
 (1) Abielu lahutamiseks esitavad abikaasad perekonnaseisuasutuses isiklikult ühise kirjaliku avalduse.
 
+(1¹) Perekonnaseisuasutusse ei pea abielu lahutamise avalduse esitamiseks ilmuma juhul, kui digitaalallkirjaga kinnitatud avaldus esitatakse turvalises veebikeskkonnas.
+
+(1²) Käesoleva paragrahvi lõikes 1¹ nimetatud avalduse esitamise täpsed tingimused kehtestab valdkonna eest vastutav minister määrusega.
+
 (2) Avalduses väljendavad abikaasad soovi lahutada abielu ning kinnitavad, et neil ei ole vaidlusi abielu lahutamisega seotud asjaolude üle. Lisaks eelnimetatule märgitakse avalduses:
 
 - 1) lahutatava abielu sõlmimise aeg ja koht;
