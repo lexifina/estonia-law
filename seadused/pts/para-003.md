@@ -4,6 +4,8 @@ Riiklikud tähtpäevad on:
 
 - 1) 6. jaanuar – kolmekuningapäev;
 
+- 1¹) 30. jaanuar – eesti kirjanduse päev;
+
 - 2) 2. veebruar – Tartu rahulepingu aastapäev;
 
 - 2¹) 14. märts – emakeelepäev;
