@@ -6,7 +6,7 @@
 
 - 1) Põllumajandus- ja Toiduamet – maa kuivendusseisundi ja maaparanduse keskkonnamõju puhul;
 
-- 2) Põllumajandusuuringute Keskus – maa lubjatarbe ja maakasutuse keskkonnamõju puhul.
+- 2) Maaeluministeeriumi hallatav asutus, kelle ülesanne on koordineerida ja arendada põllu- ja maamajanduse valdkonna teadmussiiret, nõuandeteenust ja innovatsiooni toetavat tegevust – maa lubjatarbe ja maakasutuse keskkonnamõju puhul.
 
 (3) Seiret tegev isik võib seireks vajalikke tegevusi teha üksnes kinnisasja omaniku nõusolekul.
 
