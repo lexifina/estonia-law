@@ -6,10 +6,10 @@
 
 - 2) tagab töötajate tervise- ja eraeluandmete konfidentsiaalsuse;
 
-- 3) teatab tervisekontrolli tulemustest ettevõtte juhtkonnale ainult seda, millised piirangud on töötajale tööülesannete täitmiseks seatud tervise vastunäidustuste tõttu;
+- 3) [Kehtetu]
 
 - 4) teavitab töötajaid kutsetöö ja töökeskkonnaga seotud ohtudest.
 
 (2) Tööandja ja töötaja peavad andma töötervishoiuspetsialistile tema tööülesannete täitmiseks vajalikku teavet.
 
-(3) Töötervishoiuspetsialistide tööülesanded töötervishoiuteenuse osutamisel kehtestab valdkonna eest vastutav minister.
+(3) [Kehtetu]

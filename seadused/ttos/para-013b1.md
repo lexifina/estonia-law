@@ -1,6 +1,24 @@
-# § 13¹. Tervisekontroll
+# § 13¹. Töötervishoiuteenus
 
-(1) Tööandja korraldab tervisekontrolli töötajale, kelle tervist võib töökeskkonna riskide hindamise tulemusel mõjutada järgmine töökeskkonna ohutegur või töö laad:
+(1) Tööandja korraldab töötervishoiuteenuse osutamist.
+
+(2) Töötervishoiuteenust osutab töötervishoiuarst, kaasates vajaduse korral teisi spetsialiste.
+
+(3) Töötervishoiuteenuse osutamisel töötervishoiuarst:
+
+- 1) tutvub töökeskkonna riskianalüüsiga ja külastab vajaduse korral töökeskkonda;
+
+- 2) analüüsib ettevõtte töötervishoiu olukorda tervikuna;
+
+- 3) teeb töötajate tervisekontrolli, võttes aluseks töökeskkonna riskianalüüsi;
+
+- 4) teeb tööandjale ettepanekud töötingimuste parandamiseks ja töötajate tervise edendamiseks;
+
+- 5) nõustab tööandjat töökeskkonna ja töötingimuste kohandamise ja töötajate tervise edendamise küsimustes;
+
+- 6) nõustab töötajat tervise edendamise küsimustes.
+
+(4) Tervisekontroll tuleb korraldada töötajale, kelle tervist võib töökeskkonna riskide hindamise tulemusel mõjutada järgmine töökeskkonna ohutegur või töö laad:
 
 - 1) müra;
 
@@ -20,26 +38,30 @@
 
 - 9) raskuste käsitsi teisaldamine;
 
-- 10) töö pidevas sundasendis, sealhulgas istuvas või seisvas asendis;
+- 10) korduvaid liigutusi sisaldav töö või töö pidevas sundasendis, sealhulgas istuvas või seisvas asendis;
 
 - 11) muu ohutegur või töö laad.
 
-(2) Sõltumata riskide hindamise tulemustest korraldab tööandja tervisekontrolli öötöötajale ja töötajale, kes puutub kokku plii ja selle ühenditega ning asbestitolmuga.
+(5) Sõltumata riskide hindamise tulemustest tuleb tervisekontroll korraldada öötöötajale ja töötajale, kes puutub kokku plii ja selle ühenditega ning asbestitolmuga.
 
-(3) Töötaja tervisekontrolli teeb töötervishoiuarst, kaasates vajaduse korral teisi spetsialiste.
+(6) Tööandja korraldab töötaja tervisekontrolli nelja kuu jooksul töötaja tööle asumisest arvates. Kui töötaja on viimase kuue kuu jooksul läbinud teise tööandja juures tervisekontrolli samade töökeskkonna ohutegurite ja sama töö laadi suhtes, võib tööandja korraldada tervisekontrolli töötaja esitatud tervisekontrolli otsuses märgitud ajal.
 
-(4) Tööandja korraldab töötaja tervisekontrolli nelja kuu jooksul töötaja tööle asumisest arvates.
+(7) Tööandja korraldab töötaja tervisekontrolli enne bioloogiliste ohutegurite, kantserogeenide, mutageenide, plii ja selle ühendite ning asbestitolmuga kokkupuute algust ja öötöötaja tervisekontrolli enne öötööle asumist.
 
-(5) Tööandja korraldab töötaja tervisekontrolli enne bioloogiliste ohutegurite, kantserogeenide, mutageenide, plii ja selle ühendite ning asbestitolmuga kokkupuute algust ja öötöötaja tervisekontrolli enne öötööle asumist.
+(8) Tööandja korraldab lisaks käesoleva paragrahvi lõigetes 6 ja 7 nimetatud ajale töötaja tervisekontrolli töötervishoiuarsti määratud ajavahemiku järel, kuid vähemalt üks kord kolme aasta jooksul ning alaealise töötaja puhul vähemalt üks kord aastas.
 
-(6) Tööandja korraldab lisaks käesoleva paragrahvi lõigetes 4 ja 5 nimetatud ajale töötaja tervisekontrolli töötervishoiuarsti määratud ajavahemiku järel, kuid vähemalt üks kord kolme aasta jooksul ning alaealise töötaja puhul vähemalt üks kord aastas.
+(9) Käesoleva paragrahvi lõikes 4 nimetatud töökeskkonna ohuteguri või töö laadi põhise tervisekontrolli täpsustavad nõuded võib kehtestada Vabariigi Valitsus määrusega.
 
-(7) Tööandja kannab tervisekontrolliga seotud kulud. Tervisekontroll tehakse tööajal ja töötajale makstakse sellel ajal keskmist tööpäevatasu.
+(10) Käesoleva paragrahvi lõike 4 punktis 9 nimetatud töö laadi põhise tervisekontrolli täpsustavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(8) Töötajate tervisekontrolli korra kehtestab valdkonna eest vastutav minister määrusega.
+(11) Tööandja kannab töötervishoiuteenuse osutamisega seotud kulud. Töötajate tervisekontroll tehakse tööajal ja töötajale makstakse sellel ajal keskmist tööpäevatasu.
 
-(9) Käesoleva paragrahvi lõikes 1 nimetatud töökeskkonna ohuteguri või töö laadi põhise tervisekontrolli täpsustavad nõuded võib kehtestada Vabariigi Valitsus määrusega.
+(12) Käesoleva paragrahvi lõike 3 punktis 2 nimetatud ettevõtte töötervishoiu olukorra analüüsi korraldab tööandja regulaarselt vastavalt vajadusele, kuid vähemalt üks kord kolme aasta jooksul.
 
-(10) Käesoleva paragrahvi lõike 1 punktis 9 nimetatud töö laadi põhise tervisekontrolli täpsustavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
+(13) Tööandja rakendab töötervishoiuarsti ettepanekuid töökeskkonna ja töötingimuste parandamiseks ja töötajate tervise edendamiseks, kui sellega ei kaasne tööandjale ebaproportsionaalselt suuri kulusid. Tööandja lisab ettepanekud vajaduse korral riskianalüüsi tegevuskavasse.
 
-(11) Töötervishoiuteenuse osutaja säilitab tervisekontrolli andmeid 30 aastat tervisekontrolli tegemisest arvates. Tööandja säilitab tervisekontrolli andmeid kümme aastat töötajaga töösuhte lõpetamisest arvates.
+(14) Töötervishoiuarst edastab tööandjale töötaja terviseandmed, mis on vältimatult vajalikud tööandjale töökeskkonna ja töötingimuste parandamiseks ning töötajate tervise edendamiseks ning on vahetult seotud eeltoodud tegevustega. Tööandjal ei ole õigust saada diagnooside andmeid.
+
+(15) Töötervishoiuteenuse osutamise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(16) Töötervishoiuteenuse osutaja säilitab töötervishoiuteenuse osutamisega seotud andmeid 30 aastat osutamisest arvates. Tööandja säilitab töötervishoiuteenuse osutamise korraldamisega seotud andmeid kümme aastat osutamisest arvates.

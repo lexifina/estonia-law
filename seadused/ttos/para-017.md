@@ -24,7 +24,7 @@
 
 - 5) jälgida, et töötajad saaksid töötervishoiu ja tööohutuse valdkonnas vajalikud teadmised, juhendamise ja väljaõppe;
 
-- 6) jälgida, et töötajad oleksid läbinud tervisekontrolli.
+- 6) jälgida, et tööandja on korraldanud töötervishoiuteenuse osutamise.
 
 (6) Töökeskkonnavolinikul on õigus:
 
