@@ -1,6 +1,6 @@
 # § 10. Nõukogu pädevus
 
-(1) Nõukogu:
+Nõukogu:
 
 - 1) kinnitab Rahvusraamatukogu põhikirja ja Rahvusraamatukogu kasutuseeskirja;
 
