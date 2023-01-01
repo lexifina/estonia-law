@@ -1,6 +1,6 @@
-# § 31. Nõuded tervishoiuteenuse osutajale meditsiiniseadme professionaalsel kasutamisel
+# § 31. Meditsiiniseadme professionaalse kasutamise nõuded
 
-(1) Meditsiiniseadet võib professionaalselt kasutada kooskõlas meditsiiniseadme sihtotstarbega ja tootja ettenähtud juhistega, arvestades tõenduspõhise meditsiini põhimõtteid, ning kui eeldatav kasu patsiendi tervisele on suurem võimalikust kahjust, arvestades igal üksikjuhul sama eesmärgiga alternatiivsete, vähem ohtlike tegevuste mõjusust, kasu ja riski.
+(1) Meditsiiniseadet võib tervishoiuteenuse osutamisel kasutada kooskõlas meditsiiniseadme sihtotstarbega ja tootja ettenähtud juhistega, arvestades tõenduspõhise meditsiini põhimõtteid, ning kui eeldatav kasu patsiendi tervisele on suurem võimalikust kahjust, arvestades igal üksikjuhul sama eesmärgiga alternatiivsete, vähem ohtlike tegevuste mõjusust, kasu ja riski.
 
 (2) Meditsiiniseadme valdaja tagab:
 

@@ -1,3 +1,7 @@
-# § 298². Vabamüügi sertifikaadi väljastamise taotluse läbivaatamine
+# § 298². Vabamüügi sertifikaadi ja selle duplikaadi väljastamine
 
-Vabamüügi sertifikaadi väljastamise taotluse läbivaatamise eest tasutakse riigilõivu 55 eurot ühe meditsiiniseadme kohta ning 40 eurot iga täiendava meditsiiniseadme kohta sama taotluse piires.
+(1) Vabamüügi sertifikaadi väljastamiseks 45 päeva jooksul taotluse esitamisest arvates tasutakse riigilõivu 154 eurot.
+
+(2) Vabamüügi sertifikaadi duplikaadi väljastamise eest tasutakse riigilõivu 32 eurot.
+
+(3) Isiku soovil vabamüügi sertifikaadi väljastamiseks viie tööpäeva jooksul taotluse esitamisest arvates tasutakse riigilõivu 308 eurot.

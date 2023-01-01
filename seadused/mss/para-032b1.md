@@ -1,6 +1,6 @@
 # § 32¹. Meditsiiniseadme müük meditsiiniseadme kaardi alusel
 
-(1) Meditsiiniseadme müügil meditsiiniseadme kaardi (edaspidi kaart) alusel tuleb ostjat teavitada meditsiiniseadme õigest ja ohutust kasutamisest, hoiutingimustest ja hooldamisest ning seadme kasutamisega kaasneda võivatest ohtudest ja soovimatutest kõrvalmõjudest. Ostja tähelepanu tuleb juhtida meditsiiniseadme müügipakendil olevatele selgitavatele märkustele. Meditsiiniseadme kasutamist käsitlev tekst kantakse vajaduse korral seadme müügipakendile või selle külge kinnitatavale lehele. Kleepsu kasutamisel ei tohi see varjata olulist teavet.
+(1) Meditsiiniseadme müügil meditsiiniseadme kaardi (edaspidi kaart) alusel tuleb ostjat teavitada meditsiiniseadme sihtotstarbekohasest ja ohutust kasutamisest, meditsiiniseadme kasutamisega kaasneda võivatest võimalikest jääkriskidest ning soovimatutest kõrvaltoimetest ja kõrvalnähtudest. Asjakohasel juhul tuleb ostja tähelepanu juhtida meditsiiniseadmega kaasnevatele piirangutele, vastunäidustustele, ettevaatusabinõudele ja hoiatustele.
 
 (2) Kaart on isikule arsti poolt sobiva meditsiiniseadme määramiseks väljakirjutatud dokument.
 

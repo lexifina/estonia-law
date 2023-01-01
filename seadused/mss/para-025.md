@@ -1,15 +1,7 @@
-# § 25. In vitro diagnostikameditsiiniseadme dokumentide säilitamine
+# § 25. Meditsiiniseadme dokumentide säilitamine
 
-(1) In vitro diagnostikameditsiiniseadme tootja võimaldab viie aasta vältel pärast viimase kindlat tüüpi seadme tootmist Terviseametile ligipääsu järgmistele seadmega kaasnevatele dokumentidele:
+Tootja või tema volitatud esindaja peab säilitama Terviseametile kättesaadavana meditsiiniseadmega seotud dokumente järgmiselt:
 
-- 1) in vitro diagnostikameditsiiniseadme vastavusdeklaratsioon;
+- 1) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745 IX lisa III peatüki punktis 8, X lisa punktis 7, XI lisa A osa punktides 9 ja 10.5, XI lisa B osa punktides 17 ja 18.4 ning XIII lisa punktis 4 sätestatu kohaselt – vähemalt kümme või 15 aastat;
 
-- 2) teavitatud asutusele esitatud avaldus kvaliteedisüsteemi vastavuse hindamiseks;
-
-- 3) in vitro diagnostikameditsiiniseadme kavandamist, tootmist ja toimivust kirjeldavad dokumendid, mis võimaldavad hinnata seadme nõuetekohasust;
-
-- 4) teavitatud asutuse väljastatud dokumendid ja aruanded, mis on in vitro diagnostikameditsiiniseadme tootja kontrollimise ajal koostatud.
-
-(2) In vitro diagnostikameditsiiniseadme tootja või tema volitatud esindaja peab viie aasta vältel pärast viimase tüübihindamise sertifikaadile vastava seadme tootmist võimaldama Terviseametile ligipääsu tüübihindamise sertifikaadile, selle lisale ja tehnilisele dokumentatsioonile ning käesoleva paragrahvi lõike 1 punktides 1 ja 4 nimetatud dokumentidele.
-
-(3) Kui in vitro diagnostikameditsiiniseadme tootja ega tema volitatud esindaja pole asutatud Euroopa Majanduspiirkonnas, peab isik, kes vastutab seadme turule laskmise eest, viie aasta vältel pärast viimase kindlat tüüpi seadme tootmist võimaldama Terviseametile ligipääsu seadmega kaasnevale tehnilisele dokumentatsioonile.
+- 2) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/746 IX lisa III peatüki punktis 7, X lisa punktis 6 ja XI lisa punktis 6 sätestatu kohaselt – vähemalt kümme aastat.

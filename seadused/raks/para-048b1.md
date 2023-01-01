@@ -10,7 +10,7 @@
 
 - 4) meditsiiniseadme kulutõhusus;
 
-- 5) meditsiiniseadme vastavus meditsiiniseadme seadusele, välja arvatud käesoleva seaduse § 48 lõikes 2¹ nimetatud meditsiiniseadme korral.
+- 5) meditsiiniseadme vastavus meditsiiniseadme seadusele ja asjakohastele Euroopa Liidu õigusaktidele, välja arvatud käesoleva seaduse § 48 lõikes 2¹ nimetatud meditsiiniseadme korral.
 
 (2) Meditsiiniseadme haigekassa poolt tasu maksmise kohustuse ülevõtmise aluseks võetava piirhinna muutmisel arvestatakse käesoleva paragrahvi lõike 1 punktides 2 ja 3 sätestatud kriteeriume.
 

@@ -1,3 +1,5 @@
-# § 298¹. Meditsiiniseadme kliinilise uuringu loa taotluse läbivaatamine
+# § 298¹. Meditsiiniseadme kliinilise uuringu tegemise taotluse ja in vitro diagnostikameditsiiniseadme toimivusuuringu tegemise taotluse läbivaatamine
 
-Meditsiiniseadme kliinilise uuringu loa taotluse läbivaatamise eest tasutakse riigilõivu 576 eurot ning iga täiendava uuringukeskuse eest 27 eurot.
+(1) Meditsiiniseadme kliinilise uuringu tegemise taotluse läbivaatamise eest tasutakse riigilõivu 210 eurot.
+
+(2) In vitro diagnostikameditsiiniseadme toimivusuuringu tegemise taotluse läbivaatamise eest tasutakse riigilõivu 210 eurot.
