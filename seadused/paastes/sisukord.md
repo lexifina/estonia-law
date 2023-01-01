@@ -4,7 +4,7 @@
 
 2. peatükk PÄÄSTEASUTUSED JA PÄÄSTEASUTUSTE ÜLESANDED
 
-3. peatükk ISIKUANDMETE TÖÖTLEMINE
+3. peatükk ISIKUANDMETE TÖÖTLEMINE JA ANDMEKOGUD
 
 - 1. jagu Isikuandmete töötlemine
 
@@ -22,15 +22,17 @@
 
 6¹. peatükk KAITSEVÄE JA KAITSELIIDU KAASAMINE PÄÄSTESÜNDMUSE LAHENDAMISSE
 
-7. peatükk VABATAHTLIKU PÄÄSTJA OSALEMINE PÄÄSTEAMETI TEGEVUSES
+7. peatükk VABATAHTLIKU OSALEMINE PÄÄSTEAMETI TEGEVUSES
 
 - 1. jagu Üldsätted
 
-- 2. jagu Vabatahtlikuks päästjaks võtmine ja töökorraldus
+- 2. jagu Vabatahtlikuks võtmine ja töökorraldus
 
-- 3. jagu Vabatahtliku päästja hüved ja sotsiaalsed tagatised
+- 3. jagu Vabatahtliku hüved ja sotsiaalsed tagatised
 
-- 4. jagu Vabatahtliku päästja staatusest vabastamine
+- 3¹. jagu Kriisirolliga abidemineerija
+
+- 4. jagu Vabatahtliku staatusest vabastamine
 
 7¹. peatükk VABATAHTLIKU OSALEMINE HÄIREKESKUSE TEGEVUSES
 

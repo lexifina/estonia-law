@@ -1,7 +1,7 @@
-# § 39. Vabatahtliku päästja tunnistus ja eritunnus
+# § 39. Vabatahtliku tunnistus ja eritunnus
 
-(1) Vabatahtlikule päästjale antakse vabatahtliku päästja tunnistus. Oma ülesannete täitmisel kannab vabatahtlik päästja eritunnust.
+(1) Vabatahtlikule päästjale ja abidemineerijale antakse vabatahtliku päästja või abidemineerija tunnistus. Oma ülesannete täitmisel kannavad vabatahtlik päästja ja abidemineerija eritunnust.
 
-(2) Vabatahtlik päästja peab päästetööl või ennetustööl osalemisel esitama isikule tema nõudmisel vabatahtliku päästja tunnistuse.
+(2) Vabatahtlik päästja ja abidemineerija peavad päästetööl, ennetustööl või demineerimistööl osalemisel esitama isikule tema nõudmisel vabatahtliku päästja või abidemineerija tunnistuse.
 
-(3) Vabatahtliku päästja tunnistuse ja eritunnuse kirjelduse ning eritunnuse andmise ja kandmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(3) Vabatahtliku päästja ja abidemineerija tunnistuse ja eritunnuse kirjelduse ning eritunnuse andmise ja kandmise korra kehtestab valdkonna eest vastutav minister määrusega.

@@ -6,7 +6,7 @@
 
 (3) Päästeasutuse tegevuse planeerimise põhialuseks on piirkondlikud ohutegurid. Ohuteguriks peetakse isikut, nähtust, protsessi, objekti või muud näitajat või nende koosmõju, mille piirkondliku paiknemise ja esinemissageduse põhjal võib pidada tõenäoliseks ohu teket.
 
-(4) Päästeameti tegevuses võivad vabatahtlikkuse alusel osaleda vabatahtlikud päästjad käesoleva seaduse 7. peatükis sätestatud alustel ja korras.
+(4) Päästeameti tegevuses võivad osaleda vabatahtlikud käesoleva seaduse 7. peatükis sätestatud alustel ja korras.
 
 (4¹) Häirekeskuse tegevuses, välja arvatud hädaabiteadete menetlemisel, kui tegemist ei ole võõrkeelse hädaabiteate menetlemisel ohu hindamisega, võivad osaleda avaliku teenistuse seaduses sätestatud avalikku teenistusse võtmise nõuetele vastavad vabatahtlikud.
 

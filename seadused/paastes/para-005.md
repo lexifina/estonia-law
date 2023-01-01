@@ -26,7 +26,7 @@
 
 (1¹) Häirekeskuse ülesanded on:
 
-- 1) hädaabinumbrile 112 saabunud hädaabikõne või muul viisil saabunud teabe vastuvõtmine ja töötlemine, ohu hindamine ning väljasõidukorralduse andmine Päästeametile ja kiirabi osutajale päästetööks, demineerimistööks ja kiirabi osutamiseks ning teabe edastamine Politsei- ja Piirivalveametile (edaspidi hädaabiteate menetlemine);
+- 1) hädaabinumbrile 112 saabunud hädaabikõne või muul viisil saabunud teabe vastuvõtmine, abivajaduse väljaselgitamine, ohu hindamine, Päästeameti väljasaatmine pääste- ja demineerimistööks, kiirabi väljasaatmine kiirabi osutamiseks ning politsei pädevuses oleva teabe edastamine Politsei- ja Piirivalveametile edasiseks menetlemiseks (edaspidi hädaabiteate menetlemine);
 
 - 1¹) abi- ja infoteadete menetlemine, sealhulgas kriisiinfo teenuse osutamine riigiasutustele ja kohaliku omavalitsuse üksustele, arvestades Häirekeskuse pädevust ja volitusi;
 

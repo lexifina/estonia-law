@@ -1,14 +1,14 @@
-# § 36. Vabatahtlikuks päästjaks võtmine
+# § 36. Vabatahtlikuks võtmine
 
-(1) Vabatahtlikuks päästjaks võtmist korraldab Päästeamet.
+(1) Vabatahtlikuks võtmist korraldab Päästeamet.
 
-(2) Enne vabatahtlikuks päästjaks võtmist kontrollitakse vabatahtlikuks päästjaks saada soovija vastavust vabatahtlikule päästjale esitatavatele nõuetele.
+(2) Enne vabatahtlikuks võtmist kontrollitakse vabatahtlikuks päästjaks või abidemineerijaks saada soovija vastavust vabatahtlikule päästjale või abidemineerijale esitatavatele nõuetele.
 
 (3) [Kehtetu]
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud kontrolli käigus tuvastatud andmed võivad olla aluseks keelduda isiku vabatahtlikuks päästjaks võtmisest.
+(4) Käesoleva paragrahvi lõikes 2 ja käesoleva seaduse §-s 36¹ nimetatud kontrolli käigus tuvastatud andmed võivad olla aluseks isiku vabatahtlikuks päästjaks või abidemineerijaks võtmisest keeldumiseks.
 
-(5) Käesoleva paragrahvi lõikes 2 nimetatud kontrolli käigus tuvastatud andmeid ning keeldumise põhjust ja keeldumise aluseks olevat asjaolu ei avaldata ulatuses, mis võib olla vältimatult vajalik, et tagada:
+(5) Käesoleva paragrahvi lõikes 4 nimetatud andmeid ning keeldumise põhjust ja keeldumise aluseks olevat asjaolu ei avaldata ulatuses, mis võib olla vältimatult vajalik, et tagada:
 
 - 1) riigi julgeolek;
 
@@ -16,6 +16,6 @@
 
 - 3) avalik kord;
 
-- 4) süütegude tõkestamine, avastamine, menetlemine või karistuse täideviimine;
+- 4) süüteo tõkestamine, avastamine või menetlemine või karistuse täideviimine;
 
 - 5) andmesubjekti kaitse või teiste isikute õiguste ja vabaduste kaitse.

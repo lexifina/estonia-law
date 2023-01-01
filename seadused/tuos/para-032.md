@@ -10,4 +10,4 @@
 
 (4) Tuleohutuspaigaldistele, nende valikule, paigaldamisele, tähistamisele ja korrashoiule esitatavad nõuded võib kehtestada valdkonna eest vastutav minister määrusega.
 
-(5) Nõuded tulekustutitele, nende valikule, paigaldamisele, tähistamisele ja korrashoiule kehtestab valdkonna eest vastutav minister määrusega.
+(5) [Kehtetu]

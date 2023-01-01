@@ -1,13 +1,13 @@
-# § 43. Vabatahtliku päästja staatusest vabastamine
+# § 43. Vabatahtliku staatusest vabastamine
 
-(1) Vabatahtlik päästja vabastatakse vabatahtliku päästja staatusest Päästeameti peadirektori või tema volitatud isiku käskkirjaga:
+(1) Vabatahtliku päästja või abidemineerija vabastamise vabatahtliku staatusest otsustab Päästeamet:
 
-- 1) vabatahtliku päästja algatusel;
+- 1) vabatahtliku päästja või abidemineerija algatusel;
 
-- 2) kui vabatahtlik päästja ei vasta käesoleva seaduse §-s 33 sätestatud tingimustele või §-s 34 nimetatud alustel;
+- 2) vabatahtliku päästja või abidemineerija mittevastavuse korral käesoleva seaduse §-s 33 sätestatud tingimustele või §-s 34 nimetatud alustel;
 
-- 3) seoses vabatahtlikule päästjale sobimatu käitumisega.
+- 3) vabatahtlikule päästjale või abidemineerijale sobimatu käitumise korral.
 
-(1¹) Vabatahtlik päästja vabastatakse vabatahtliku päästja staatusest, kui menetluse käigus tuvastatakse vabatahtliku päästja staatusest vabastamise asjaolu. Nimetatud menetlusele kohaldatakse haldusmenetluse seaduses sätestatut.
+(1¹) Vabatahtlik päästja või abidemineerija vabastatakse vabatahtliku staatusest, kui menetluses tuvastatakse vabatahtliku staatusest vabastamise asjaolu. Menetlusele kohaldatakse haldusmenetluse seadust.
 
 (2) Käskkiri vabatahtliku päästja vabastamise kohta tehakse teatavaks teatise kättetoimetamisega.
