@@ -13,3 +13,9 @@
 (6) Kui prokurör kasutab käesoleva seaduse § 36¹ lõikes 2 sätestatud õigust politseiametniku väljateenitud aastate pensionile, kohaldatakse pensioni arvutamisele käesoleva paragrahvi lõikes 5 sätestatut.
 
 (7) Käesoleva paragrahvi lõikes 5 sätestatut ei kohaldata neile politsei- või piirivalveteenistusest vabastatud isikutele ja prokuröridele, kelle politseiametniku väljateenitud aastate pensioni õigus tekib enne 2032. aasta 1. juulit.
+
+(8) Kui tegevväelane vabastati politseiteenistusest kaitseväeteenistuse seaduse rakendamise seaduse § 39¹⁰ lõike 1 alusel ja ta jääb politseiametniku väljateenitud aastate pensionile katkematult Kaitseväes tegevteenistuses olemise ajal, võetakse tema pensioni arvestamise aluseks tema sõjaväelise auastmega rahuaja ametikoha palgaastmestiku keskmine.
+
+(9) Kui ametnik vabastati politseiteenistusest kaitseväeteenistuse seaduse rakendamise seaduse § 39¹¹ lõike 1 alusel ja ta jääb politseiametniku väljateenitud aastate pensionile Kaitseväes oleval ameti- või töökohal katkematult töötamise ajal, võetakse tema pensioni arvestamise aluseks tema pensioni määramise ajal Kaitseväes oleva ameti- või töökoha viimane põhipalk või töötasu.
+
+(10) Kui töötaja vabastati politseiteenistusest kaitseväeteenistuse seaduse rakendamise seaduse § 39¹¹ lõike 2 alusel ja ta jääb politseiametniku väljateenitud aastate pensionile Kaitseväes oleval ameti- või töökohal katkematult töötamise ajal, võetakse tema pensioni arvestamise aluseks tema pensioni määramise ajal Kaitseväes oleva ameti- või töökoha viimane põhipalk või töötasu.

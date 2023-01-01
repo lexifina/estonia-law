@@ -22,6 +22,10 @@
 
 (3) Piirivalveteenistuse seaduse alusel piirivalveteenistuses olnud isikul, kes nimetati 2010. aasta 1. jaanuaril politsei ja piirivalve seaduse jõustumisel politseiametniku ametikohale, arvestatakse politseiteenistuse staaži hulka piirivalveteenistuse seaduse § 42 alusel arvestatud piirivalveteenistuse staaž 2009. aasta 31. detsembri seisuga.
 
+(3¹) Kaitseväeteenistuse seaduse rakendamise seaduse § 39¹⁰ lõike 1 alusel tegevteenistusse võetud tegevväelasel arvatakse politseiteenistuse staaži hulka tegevteenistuses oldud aeg alates 2023. aasta 1. jaanuarist.
+
+(3²) Kaitseväeteenistuse seaduse rakendamise seaduse § 39¹¹ lõike 1 või 2 alusel politseiteenistusest vabastatud ja Kaitseväes olevale avaliku teenistuse ametikohale üle viidud ametnikul või töökohal töölepingu sõlminud töötajal arvatakse vastavalt politseiteenistuse staaži hulka katkematult Kaitseväes oleval avaliku teenistuse ametikohal või Kaitseväes oleval töökohal töötamise aeg alates 2023. aasta 1. jaanuarist.
+
 (4) Politseiteenistuse seaduse alusel politseiteenistuses olnud isikul, kes nimetati 2010. aasta 1. jaanuaril politsei ja piirivalve seaduse jõustumisel politseiametniku ametikohale, arvestatakse politseiteenistuse staaži hulka politseiteenistuse seaduse § 21² lõigete 1–4 alusel arvestatud politseiteenistuse staaž 2009. aasta 31. detsembri seisuga.
 
 (5) Politsei ja piirivalve seaduse alusel politseiametniku ametikohale nimetatud isikul, kes vabastati piirivalveteenistusest või politseiteenistusest enne 2010. aasta 1. jaanuari, arvatakse piirivalveteenistuse seaduse § 42 või politseiteenistuse seaduse § 21² lõigete 1–4 alusel arvestatud staaž politseiteenistuse staaži hulka. Staaž arvutatakse viimasest teenistusest vabastamise kuupäeva seisuga.

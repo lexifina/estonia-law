@@ -2,7 +2,7 @@
 
 (1) Käesolev seadus sätestab politsei ülesanded, õigused, korralduse ja politseiteenistuse õiguslikud alused.
 
-(2) Politsei on täidesaatva riigivõimu institutsioon, mis kuulub Siseministeeriumi valitsemisalasse ning kelle põhiülesanneteks on avaliku korra kaitsmine, piirihalduse asjade korraldamine, merereostuse avastamine ja likvideerimine, merel otsingu- ja päästetööde korraldamine ning kodakondsuse ja migratsiooni valdkonna asjade korraldamine.
+(2) Politsei on täidesaatva riigivõimu institutsioon, mis kuulub Siseministeeriumi valitsemisalasse ning kelle põhiülesanneteks on avaliku korra kaitsmine, piirihalduse asjade korraldamine, merel otsingu- ja päästetööde korraldamine ning kodakondsuse ja migratsiooni valdkonna asjade korraldamine.
 
 (3) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
