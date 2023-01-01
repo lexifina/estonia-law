@@ -14,7 +14,7 @@
 
 - 6) punkerdamiseks.
 
-(1¹) Käesoleva paragrahvi lõikes 1 nimetamata juhtudel võib välisriigi tsiviillaev sisemere läbida, sinna siseneda või sealt väljuda kooskõlastatult Politsei- ja Piirivalveametiga.
+(1¹) Käesoleva paragrahvi lõikes 1 nimetamata juhtudel võib välisriigi tsiviillaev sisemere läbida, sinna siseneda või sealt väljuda kooskõlastatult Kaitseväega.
 
 (2) Vabariigi Valitsus või tema poolt volitatud ametkond, lähtudes käesolevast seadusest ja muudest õigusaktidest, kehtestab:
 

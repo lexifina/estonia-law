@@ -16,4 +16,4 @@ Uppunud vara omanik on kohustatud uppunud varast viivitamata teatama politseiasu
 
 - 6) pardal olevate naftasaaduste, sealhulgas punkrikütuse ja määrdeainete liik ja kogus.
 
-Politseiasutus edastab käesoleva paragrahvi teises lõigus nimetatud andmed ühe päeva jooksul pärast andmete saamist Transpordiametile.
+Politseiasutus edastab käesoleva paragrahvi teises lõigus nimetatud andmed ühe päeva jooksul pärast andmete saamist Transpordiametile ja Kaitseväele.

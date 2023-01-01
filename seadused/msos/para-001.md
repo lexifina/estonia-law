@@ -8,7 +8,7 @@
 
 (3) [Kehtetu]
 
-(4) Sõjalaevadele laienevad üksnes käesoleva seaduse § 19 lõige 7 ja 11. peatükk. Vabariigi Valitsus võib otsustada sõjalaevadele ka teiste käesoleva seaduse sätete kohaldamise.
+(4) Sõjalaevale laieneb üksnes käesoleva seaduse § 19 lõige 7 ja 11. peatükk, kui seadusega ei sätestata teisiti.
 
 (4¹) Päästetööde paatidele laienevad üksnes käesoleva seaduse § 19 lõige 7 ja § 20 lõige 5⁵ ning 11. peatükk.
 

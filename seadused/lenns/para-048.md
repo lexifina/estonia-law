@@ -2,7 +2,7 @@
 
 (1) Lennuõnnetuse korral, mis toimub lennuvälja piirkonnas raadiusega viis meremiili, korraldavad esmaseid otsingu- ja päästetöid lennuvälja valdajad.
 
-(1¹) Lennuõnnetuse korral Eesti merealadel ning Peipsi, Lämmi- ja Pihkva järve Eesti jurisdiktsiooni alla kuuluval osal teeb otsingu- ja päästetöid Politsei- ja Piirivalveamet politsei ja piirivalve seaduses sätestatud alusel ja korras, kui rahvusvaheliste kokkulepetega ei ole sätestatud teisiti. Lennuõnnetuse korral maismaal teeb otsingutöid Politsei- ja Piirivalveamet politsei ja piirivalve seaduses sätestatud alusel ja korras ning päästetöid Päästeamet päästeseaduses sätestatud alusel ja korras.
+(1¹) Lennuõnnetuse korral Eesti merealadel ning Peipsi, Lämmi- ja Pihkva järve Eesti jurisdiktsiooni alla kuuluval osal juhib otsingu- ja päästetöid Politsei- ja Piirivalveamet politsei ja piirivalve seaduses sätestatud alusel ja korras, kui rahvusvaheliste kokkulepetega ei ole sätestatud teisiti. Lennuõnnetuse korral maismaal teeb otsingutöid Politsei- ja Piirivalveamet politsei ja piirivalve seaduses sätestatud alusel ja korras ning päästetöid Päästeamet päästeseaduses sätestatud alusel ja korras.
 
 (1²) Otsingu- ja päästetöid korraldatakse ja teostatakse kooskõlas 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisaga 12.
 

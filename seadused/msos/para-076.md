@@ -10,11 +10,11 @@
 
 (1⁴) Riiklikku järelevalvet mereõppeasutuse väljaõppe vastavuse üle käesoleva seaduse ning meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni nõuetele teostab Transpordiamet.
 
-(2) Transpordiameti pädevuses on riiklik järelevalve laevade tehnilise seisukorra, ohutuse ja turvalisuse üle, deklareeritud sügavuste, navigatsioonimärgistuse ja muude rajatiste navigatsiooniteabele vastavuse üle, Transpordiametilt tegevusloa saanud ettevõtja tegevuse üle kõigil loakohustusega tegevusaladel ning lootsiteenuse nõuetele vastavuse üle. Transpordiameti, politseiasutuse ning muu seaduses sätestatud järelevalveasutuse järelevalveametniku pädevuses on riiklik järelevalve väikelaevade, alla 12-meetrise kogupikkusega laevade ja jettide üle.
+(2) Transpordiameti pädevuses on riiklik järelevalve laevade tehnilise seisukorra, ohutuse ja turvalisuse üle, deklareeritud sügavuste, navigatsioonimärgistuse ja muude rajatiste navigatsiooniteabele vastavuse üle, Transpordiametilt tegevusloa saanud ettevõtja tegevuse üle kõigil loakohustusega tegevusaladel ning lootsiteenuse nõuetele vastavuse üle. Transpordiameti, politseiasutuse, Kaitseväe ning muu seaduses sätestatud järelevalveasutuse järelevalveametniku pädevuses on riiklik järelevalve väikelaevade, alla 12-meetrise kogupikkusega laevade ja jettide üle.
 
 (2¹) [Kehtetu]
 
-(2²) Käesoleva seaduse §-des 35¹, 35⁶, 37, 39 ja 39¹ ning § 45 lõikes 4 väikelaevale, alla 12-meetrise kogupikkusega laevale ja jetile sätestatud nõuete ning §-s 35⁴ sätestatud väikelaeva ohutusnõuete ja alla 12-meetrise kogupikkusega laevale kohalduvate varustuse nõuete täitmise üle teostab riiklikku järelevalvet politseiametnik.
+(2²) Käesoleva seaduse §-des 35¹, 35⁶, 37, 39 ja 39¹ ning § 45 lõikes 4 väikelaevale, alla 12-meetrise kogupikkusega laevale ja jetile sätestatud nõuete ning §-s 35⁴ sätestatud väikelaeva ohutusnõuete ja alla 12-meetrise kogupikkusega laevale kohalduvate varustuse nõuete täitmise üle teostab riiklikku järelevalvet politseiametnik või Kaitseväe järelevalve pädevusega ametnik.
 
 (3) [Kehtetu]
 

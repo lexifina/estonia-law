@@ -12,7 +12,9 @@
 
 - 5) sõjaväelisel väljaõppel osalemise ajal;
 
-- 6) rahvusvahelises sõjalises koostöös vastuvõtva riigi toetuse osutamise ajal.
+- 6) rahvusvahelises sõjalises koostöös vastuvõtva riigi toetuse osutamise ajal;
+
+- 7) Kaitseväe laeval Kaitseväe korralduse seaduse § 3 lõike 1 punktides 4⁶–4⁹ nimetatud ülesannete täitmise ajal.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud juhtudel antakse tegevväelasele iga 24 tunni kohta vähemalt kuus tundi puhkeaega, millest neli tundi puhkeaega peab olema katkematu. See puhkeaeg arvestatakse üldise tööaja hulka.
 
