@@ -36,4 +36,16 @@
 
 - 5) raamatukoguvõrgu erialakoostöö koordineerimine oma haldusalas raamatukogusid omavate ministeeriumidega.
 
+(4¹) Rahvusraamatukogu ülesanded hoiuraamatukoguna on:
+
+- 1) üleriigilise vähe kasutatavate trükiste hoiukogu moodustamine, et talletada Eesti teistest raamatukogudest üle antud säilitamist väärivat teaduslikku, tehnilist ja kultuurialast võõrkeelset kirjandust, ning selle raamatukogudele ja lugejatele kättesaadavaks tegemine;
+
+- 2) teistelt raamatukogudelt ning muudelt asutustelt ja isikutelt väljaannete vastuvõtmine vahetuskogusse ning nende vahendamine raamatukogudele ja teistele avalikke ülesandeid täitvatele asutustele oma kogude täiendamiseks või hävinud väljaannete asendamiseks.
+
+(4²) Rahvusraamatukogu ülesanded pimedate raamatukoguna on:
+
+- 1) pimedatele, vaegnägijatele või muu trükikirja lugemise puudega isikutele ligipääsetavas vormis väljaannete valmistamine, komplekteerimine, säilitamine ja kättesaadavaks tegemine;
+
+- 2) pimedate ja vaegnägijate tegevust, rehabilitatsiooni ja õpetamist käsitlevate tavakirjas väljaannete komplekteerimine, säilitamine ja kättesaadavaks tegemine.
+
 (5) Rahvusraamatukogu täidab ka teisi käesolevast seadusest, muudest õigusaktidest ja Rahvusraamatukogu põhikirjast tulenevaid ülesandeid.
