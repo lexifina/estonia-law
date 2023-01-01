@@ -10,4 +10,4 @@
 
 (3) Lapse või täisealise isiku turvakoduteenuse osutaja juurde toonud isik on kohustatud andma teenuseosutajale talle teadaolevat teenuse osutamiseks vajalikku teavet.
 
-(4) Vabariigi Valitsus või tema volitusel valdkonna eest vastutav minister võib kehtestada määrusega täpsustatud nõuded turvakoduteenuse eesmärgile ja selle sisule, sealhulgas tegevustele, mis on vajalikud teenuse eesmärgi saavutamiseks.
+(4) Valdkonna eest vastutav minister võib kehtestada määrusega täpsustatud nõuded turvakoduteenuse eesmärgile ja selle sisule, sealhulgas tegevustele, mis on vajalikud teenuse eesmärgi saavutamiseks.

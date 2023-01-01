@@ -8,4 +8,4 @@
 
 (4) Piiratud teovõimega isiku puhul osutatakse teenust tema seaduslikule esindajale seadusliku esindaja taotluse alusel.
 
-(5) Vabariigi Valitsus või tema volitusel valdkonna eest vastutav minister võib kehtestada määrusega täpsustatud nõuded võlanõustamisteenuse eesmärgile ja selle sisule, sealhulgas tegevustele, mis on vajalikud teenuse eesmärgi saavutamiseks.
+(5) Valdkonna eest vastutav minister võib kehtestada määrusega täpsustatud nõuded võlanõustamisteenuse eesmärgile ja selle sisule, sealhulgas tegevustele, mis on vajalikud teenuse eesmärgi saavutamiseks.

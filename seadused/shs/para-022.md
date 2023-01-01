@@ -15,3 +15,5 @@
 - 3) isikul on kutseseaduse alusel antud hooldustöötaja kutse.
 
 (5) Teenust ei tohi vahetult osutada isik, kelle karistatus tahtlikult toimepandud kuriteo eest võib ohtu seada teenust saama õigustatud isiku elu, tervise ja vara.
+
+(6) Valdkonna eest vastutav minister võib kehtestada määrusega täpsustatud nõuded hooldusteenust vahetult osutavate töötajate arvule.
