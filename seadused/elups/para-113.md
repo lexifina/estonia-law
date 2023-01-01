@@ -1,0 +1,21 @@
+# § 113. Registrisse kantavad andmed
+
+(1) Registrisse kantakse ühise põllumajanduspoliitika abinõus osaleva isiku ja taotluse kohta esitatud ning ühise põllumajanduspoliitika abinõu rakendamise käigus saadud järgmised andmed:
+
+- 1) ühise põllumajanduspoliitika abinõus osaleva isiku nimi, registri- või isikukood või isikukoodi puudumise korral sünniaeg, andmed tema tegevuskoha ja arvelduskonto kohta ning tema kontaktandmed;
+
+- 2) ühise põllumajanduspoliitika abinõus osalemiseks esitatud taotluse andmed, taotluse menetlemise käigus saadud andmed ning toetuse saamise ja kasutamise kohta kogutud seireandmed, mille töötlemine on ette nähtud Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2115 artiklis 130 ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 1308/2013 artiklis 223 või nende määruste alusel kehtestatud õigusaktides;
+
+- 3) ühise põllumajanduspoliitika abinõu rakendamise käigus tehtud otsuste, sõlmitud lepingute ja sooritatud toimingute andmed.
+
+(2) Registri osad on lisaks käesoleva paragrahvi lõikes 1 sätestatule põllumassiivi kaart, võrdlushindade kataloog ja seaduses sätestatud muu andmekogum.
+
+(3) Põllumassiivi kaart koostatakse maakatastriseaduse §-s 13¹ nimetatud kõlvikukaardi ja §-s 14¹ nimetatud aluskaartide alusel.
+
+(4) Põllumassiivi kaardi koostamise ja põllumassiivi toetusõigusliku pindala määramise tingimused ja korra ning põllumassiivi kasutamise kohta esitatavad andmed ja nende esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(5) Võrdlushindade kataloogi kantakse maaelu arengu toetuse abikõlblikuks kuluks oleva asja või teenuse kinnitatud piirhind koos andmetega vastava asja või teenuse kohta, mille puhul maaelu arengu toetuse andmisel kasutatakse võrdlushindade meetodit.
+
+(6) Võrdlushindade kataloogi kantavate asjade ja teenuste loetelu, piirhinna mõistlikkuse kontrollimise ja kinnitamise ning andmete kataloogi kandmise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(7) Registrisse kantud andmete õigsuse eest vastutab nende esitaja. Registrisse kantud andmete muutumise korral esitatakse viivitamata avaldus andmete muutmiseks.
