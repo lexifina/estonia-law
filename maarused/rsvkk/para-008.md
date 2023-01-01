@@ -56,11 +56,11 @@
 
 - 26) Välisluureameti poolt eriside korraldamiseks ning kontrollimiseks kasutatavaid meetodeid ja vahendeid kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
 
-- 27) välispiiride valvamiseks mõeldud Politsei- ja Piirivalveameti seire- ja valvesüsteemide tehniline teave ja tööparameetrid, mis ei ole avalikest allikatest kättesaadav ja mille avalikuks tulek kahjustab sisejulgeoleku tagamist. See teave salastatakse piiratud tasemel 10 aastaks;
+- 27) välispiiride valvamiseks mõeldud seire- ja valvesüsteemide tehniline teave ja tööparameetrid, mis ei ole avalikest allikatest kättesaadav ja mille avalikuks tulek kahjustab sisejulgeoleku tagamist. See teave salastatakse piiratud tasemel 10 aastaks;
 
-- 28) välispiiride valvamiseks mõeldud Politsei- ja Piirivalveameti seire- ja valvesüsteemide ülesehituse ja tehniliste parameetrite kohta käiv koondteave, mis sisaldab süsteemide üldist kirjeldust või andmeid süsteemi kuuluvate seadmete täpsete tehniliste näitajate kohta. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks või kasutamise lõppemiseni;
+- 28) välispiiride valvamiseks mõeldud seire- ja valvesüsteemide ülesehituse ja tehniliste parameetrite kohta käiv koondteave, mis sisaldab süsteemide üldist kirjeldust või andmeid süsteemi kuuluvate seadmete täpsete tehniliste näitajate kohta. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks või kasutamise lõppemiseni;
 
-- 29) välispiiride valvamiseks mõeldud Politsei- ja Piirivalveameti seire- ja valvesüsteemide katvuspiirkondi kajastavate testide tulemused. See teave salastatakse piiratud tasemel 10 aastaks;
+- 29) välispiiride valvamiseks mõeldud seire- ja valvesüsteemide katvuspiirkondi kajastavate testide tulemused. See teave salastatakse piiratud tasemel 10 aastaks;
 
 - 30) välispiiride valvamiseks mõeldud andmeside detailset tehnilist ülesehitust või turbemeetodeid käsitlev teave kogumis. See teave salastatakse piiratud tasemel 10 aastaks;
 
@@ -68,7 +68,7 @@
 
 - 32) Riigi Infosüsteemi Ameti küberturvalisuse riskianalüüsid, seireteave ning järelevalvetoimingute käigus infosüsteemide kriitilise haavatavuse kohta kogutud teave ulatuses, milles need sisaldavad tehnilist teavet põhiseaduslike institutsioonide, valitsusasutuste, nende hallatavate asutuste, elutähtsa teenuse osutajate ning Eestis paiknevate ja Eesti poolt tagatava julgeolekuga rahvusvaheliste organisatsioonide infosüsteemide kriitilise haavatavuse kohta, ja mille teatavaks saamine kõrvalistele isikutele tekitab küberturvalisuse intsidendi tekke ohu nendes valdkondades, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel 10 aastaks;
 
-- 33) välispiiride valvamiseks mõeldud Politsei- ja Piirivalveameti seire- ja valvesüsteemide juhtimissüsteemi ülesehitust kajastav teave kogumis. See teave salastatakse piiratud tasemel 20 aastaks;
+- 33) välispiiride valvamiseks mõeldud seire- ja valvesüsteemide juhtimissüsteemi ülesehitust kajastav teave kogumis. See teave salastatakse piiratud tasemel 20 aastaks;
 
 - 34) riigi infosüsteemi kuuluvas andmekogus Kaitseväe, jälitusasutuse, julgeolekuasutuse või tunnistajakaitset teostava asutuse poolt salajasele koostööle kaasatud isikuga, salajase koosseisulise julgeolekuasutuse ametniku või töötajaga, variisikuga, politseiagendiga, tunnistajakaitse kohaldamisega seotud isikuga või teeseldud juriidilise isiku, tema struktuuriüksuse, organi või äriühingu filiaaliga seotud füüsilise isikuga seotud variandmete ja konspiratsioonivõtete rakendamist käsitlev teave, välja arvatud teave, mille avalikustamine ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel kuni 50 aastaks.
 
