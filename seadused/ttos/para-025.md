@@ -2,7 +2,7 @@
 
 (1) Riiklikku ja haldusjärelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Tööinspektsioon.
 
-(2) Töötervishoiuteenuse osutaja ja tema majandustegevuse vastavuse üle käesoleva seaduse §-des 19–19² sätestatud nõuetele teostab riiklikku järelevalvet Terviseamet tervishoiuteenuste korraldamise seaduses sätestatud tingimustel ja korras.
+(2) Töötervishoiuteenuse osutaja ja tema majandustegevuse vastavuse üle käesoleva seaduse § 13¹ lõigetes 2, 3, 15 ja 16 ning §-des 19–19² sätestatud nõuetele teostab riiklikku järelevalvet Terviseamet tervishoiuteenuste korraldamise seaduses sätestatud tingimustel ja korras.
 
 (3) [Kehtetu]
 

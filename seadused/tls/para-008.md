@@ -6,9 +6,9 @@
 
 (3) Tööandja ei tohi lubada tööle 7–12-aastast alaealist enne kümne tööpäeva möödumist alaealise registreerimisest maksukorralduse seaduse §-s 25¹ sätestatud töötamise registris.
 
-(4) 7–12-aastase alaealise registreerimisel töötamise registris kannab tööandja registrisse andmed alaealise seadusliku esindaja nõusoleku, alaealise töötingimuste, sealhulgas töö tegemise koha ja töökohustuste ning koolikohustuslikkuse kohta.
+(4) 7–12-aastase töötaja registreerimisel töötamise registris esitab tööandja täiendavalt Tööinspektsioonile töökeskkonna andmekogu kaudu või kirjalikku taasesitamist võimaldavas vormis andmed alaealise seadusliku esindaja nõusoleku, alaealise töötingimuste ja töökohustuste ning koolikohustuslikkuse kohta.
 
-(5) Tööinspektor on kohustatud pärast käesoleva paragrahvi lõikes 3 sätestatud registrikande tegemist kontrollima, et töö ei ole alaealisele keelatud ja alaealise töötingimused on kooskõlas seaduses sätestatud nõuetega ning alaealine soovib tööd teha.
+(5) Tööinspektor on kohustatud pärast käesoleva paragrahvi lõigetes 3 ja 4 sätestatud andmete saamist kontrollima, et töö ei ole alaealisele keelatud, alaealise töötingimused on seaduses sätestatud nõuetega kooskõlas ning alaealine soovib teha tööd.
 
 (6) Tööinspektori nõusolekut 7–12-aastase alaealise tööle lubamiseks eeldatakse, kui käesoleva paragrahvi lõikes 3 sätestatud tähtaeg on möödunud ja tööinspektor ei ole nõusoleku andmisest keeldunud.
 

@@ -4,7 +4,7 @@
 
 (2) Tööandja ei tohi lubada tööle asuda töötajal, kellel puuduvad vajalikud erialateadmised ja oskused ning töötervishoiu- ja tööohutusalased teadmised.
 
-(3) Tööandja ja töötajad on kohustatud ohutu töökeskkonna nimel tegema koostööd. Tööandja konsulteerib töötajate või töötajate esindajaga küsimustes, mis puudutavad töökeskkonna parandamise abinõude kavandamist, juhendamise ja väljaõppe ning tervisekontrolli korraldamist, päästetööde ja esmaabi korraldust ning uue tehnoloogia ja uute töövahendite valikut ja rakendamist. Tööandja arvestab võimaluse korral tehtud ettepanekuid ja kaasab töötajad kavandatu elluviimisesse.
+(3) Tööandja ja töötajad on kohustatud ohutu töökeskkonna nimel tegema koostööd. Tööandja konsulteerib töötajate või töötajate esindajaga küsimustes, mis puudutavad töökeskkonna parandamise abinõude kavandamist, juhendamise ja väljaõppe ning töötervishoiuteenuse osutamise korraldamist, päästetööde ja esmaabi korraldust ning uue tehnoloogia ja uute töövahendite valikut ja rakendamist. Tööandja arvestab võimaluse korral tehtud ettepanekuid ja kaasab töötajad kavandatu elluviimisesse.
 
 (4) Teenuseosutaja tagab igas tööolukorras temale kuuluvate töövahendite, isikukaitsevahendite ja muude seadmete korrasoleku ja nõuetekohase kasutamise.
 
