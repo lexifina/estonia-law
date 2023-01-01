@@ -344,7 +344,7 @@
 
 - 17. peatükk Muud toimingud
 
-  - 1. jagu Perekonnaseisuasutuse toimingud
+  - 1. jagu Rahvastikutoimingud
 
     - 1. jaotis Perekonnaseisutoimingute seaduse alusel tehtavad toimingud
 
