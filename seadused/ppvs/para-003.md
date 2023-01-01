@@ -8,7 +8,11 @@
 
 - 3) kodakondsuse ja migratsiooni valdkonna asjade korraldamine;
 
-- 4) otsingu- ja päästetöö tegemine ning merereostuse avastamise ja likvideerimise korraldamine sise- ja territoriaalmeres, majandusvööndis, Peipsi, Lämmi- ja Pihkva järvel ning muus piiriveekogus;
+- 4) otsingu- ja päästetöö tegemine välislepinguga sätestatud Eesti päästepiirkonnas;
+
+- 4¹) merereostuse avastamisel osalemine sise- ja territoriaalmeres ning majandusvööndis;
+
+- 4²) reostuse avastamise ja likvideerimise korraldamine Peipsi, Lämmi- ja Pihkva järvel ning muus piiriveekogus;
 
 - 5) otsingutööde tegemine maismaal lennuõnnetuse korral;
 
@@ -28,11 +32,11 @@
 
 (4) Politsei poolt valvatavate objektide loetelu kehtestab Vabariigi Valitsus määrusega. Vabariigi Valitsuse määratud valvatavate objektide valve teostamise viisid määrab valdkonna eest vastutav minister haldusaktiga.
 
-(4¹) Käesoleva paragrahvi lõike 1 punktis 4 sätestatud otsingu- ja päästetöö tegemisel osaleb Päästeamet päästeseaduses sätestatud alustel ja korras. Politsei- ja Piirivalveameti ning Päästeameti koostöö korraldamisel lähtutakse kiirema abi põhimõttest, mille järgi reageerib sündmusele esimesena lähim vastavat varustust omav üksus.
+(4¹) Käesoleva paragrahvi lõike 1 punktis 4 sätestatud otsingu- ja päästetöö tegemisel osalevad Päästeamet ja Kaitsevägi. Politsei- ja Piirivalveameti, Päästeameti ja Kaitseväe koostöö korraldamisel lähtutakse kiirema abi põhimõttest, mille järgi reageerib sündmusele esimesena lähim vastavat varustust omav üksus.
 
 (4²) Politsei poolt ajutiselt valvatavate objektide loetelu, objektide valve teostamise viisid ning ajalise kestuse määrab Politsei- ja Piirivalveameti peadirektor haldusaktiga.
 
-(5) Otsingu- ja päästetöö, sealhulgas Eesti merealal ning Peipsi, Lämmi- ja Pihkva järvel ning muus piiriveekogus merereostuse avastamise ja likvideerimise korra kehtestab Vabariigi Valitsus määrusega.
+(5) Otsingu- ja päästetöö tegemise korra Eesti päästepiirkonnas ning reostuse avastamise ja likvideerimise korra Peipsi, Lämmi- ja Pihkva järvel ning muus piiriveekogus kehtestab Vabariigi Valitsus määrusega.
 
 (6) Politsei- ja Piirivalveamet menetleb käesoleva paragrahvi lõikes 1 sätestatud ülesannetega seoses talle saabunud või Häirekeskuse vastuvõetud hädaabiteadet.
 

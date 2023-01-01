@@ -2,11 +2,19 @@
 
 (1) Õigus politseiametniku väljateenitud aastate pensionile tekib 55-aastasel isikul, kes on:
 
-- 1) 2019. aasta 31. detsembri seisuga politseiteenistuses ja kellel on pensionile jäämise ajaks vähemalt 20-aastane politseiteenistuse staaž, millest viis aastat pidevat politseiteenistuse staaži eelneb vahetult pensioniõigusliku ea täitumisele, ja kes läheb pensionile politseiteenistusest;
+- 1) 2019. aasta 31. detsembri seisuga politseiteenistuses ja kellel on pensionile jäämise ajaks vähemalt 20-aastane politseiteenistuse staaž, millest viis aastat pidevat politseiteenistuse staaži eelneb vahetult pensioniõigusliku ea täitumisele, ja kes läheb pensionile politseiteenistusest või sellega võrdsustatud teenistusest;
 
-- 2) 2019. aasta 31. detsembri seisuga kadett käesoleva seaduse tähenduses ja kes asub politseiteenistusse kolme kuu jooksul sisekaitselise rakenduskõrgkooli lõpetamisest ning kellel on pensionile jäämise ajaks vähemalt 20-aastane politseiteenistuse staaž, millest viis aastat pidevat politseiteenistuse staaži eelneb vahetult pensioniõigusliku ea täitumisele, ja kes läheb pensionile politseiteenistusest;
+- 2) 2019. aasta 31. detsembri seisuga kadett käesoleva seaduse tähenduses ja kes asub politseiteenistusse kolme kuu jooksul sisekaitselise rakenduskõrgkooli lõpetamisest ning kellel on pensionile jäämise ajaks vähemalt 20-aastane politseiteenistuse staaž, millest viis aastat pidevat politseiteenistuse staaži eelneb vahetult pensioniõigusliku ea täitumisele, ja kes läheb pensionile politseiteenistusest või sellega võrdsustatud teenistusest;
 
-- 3) julgeolekuasutuste seaduse § 15¹ alusel politseiteenistusest vabastatud ning 2019. aasta 31. detsembri seisuga nimetatud ametikohale või võetud tööle teises asutuses või organisatsioonis ja kellel on pensionile jäämise ajaks vähemalt 20-aastane politseiteenistuse staaž, millest viis aastat pidevat politseiteenistuse staaži eelneb vahetult pensioniõigusliku ea täitumisele, ja kes läheb pensionile politseiteenistusest.
+- 3) julgeolekuasutuste seaduse § 15¹ alusel politseiteenistusest või sellega võrdsustatud teenistusest vabastatud ning 2019. aasta 31. detsembri seisuga nimetatud ametikohale või võetud tööle teises asutuses või organisatsioonis ja kellel on pensionile jäämise ajaks vähemalt 20-aastane politseiteenistuse staaž, millest viis aastat pidevat politseiteenistuse staaži eelneb vahetult pensioniõigusliku ea täitumisele, ja kes läheb pensionile politseiteenistusest või sellega võrdsustatud teenistusest.
+
+(1¹) Politseiteenistusega võrdsustatud teenistuseks käesoleva paragrahvi lõike 1 punktide 1–3 tähenduses on:
+
+- 1) tegevteenistus, kui isik on kaitseväeteenistuse seaduse rakendamise seaduse § 39¹⁰ lõike 1 alusel võetud tegevteenistusse ning on pensioniõigusliku ea täitumisel olnud katkematult tegevteenistuses;
+
+- 2) avalik teenistus, kui isik on kaitseväeteenistuse seaduse rakendamise seaduse § 39¹¹ lõike 1 alusel tähtajatult üle viidud Kaitseväes olevale avaliku teenistuse ametikohale ning on pensioniõiguse tekkimise ajal olnud katkematult Kaitseväes oleval ameti- või töökohal;
+
+- 3) töölepingust tulenev töösuhe, kui isik on kaitseväeteenistuse seaduse rakendamise seaduse § 39¹¹ lõike 2 alusel vabastatud politseiteenistusest ja Kaitsevägi on temaga sõlminud töölepingu ning isik on pensioniõiguse tekkimise ajal olnud katkematult Kaitseväes oleval ameti- või töökohal.
 
 (2) Vähemalt 20-aastase politseiteenistuse staažiga politseiametniku pensioni suurus on 50 protsenti tema pensioni arvutamise aluseks olevast põhipalgast.
 
