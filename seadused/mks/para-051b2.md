@@ -1,6 +1,6 @@
 # § 51². Teabevahetus rahvusvahelise ametiabi korras
 
-(1) Maksu- ja Tolliamet vahetab välisriigi pädeva asutusega teavet riigi, kohaliku omavalitsuse või muu haldusüksuse kogutavate nõukogu direktiivi 2010/24/EL vastastikuse abi kohta maksude, maksete ja teiste meetmetega seotud nõuete sissenõudmisel (ELT L 84, 31.03.2010, lk 1–12) artiklis 2 sätestatud maksude ja maksete ning nendega seotud kõrvalkohustuste, rahaliste karistuste ja makstavate toetuste (edaspidi kogutavad maksud) kohta.
+(1) Maksu- ja Tolliamet vahetab välisriigi pädeva asutusega teavet riigi, kohaliku omavalitsuse või muu haldusüksuse kogutavate nõukogu direktiivi 2010/24/EL vastastikuse abi kohta maksude, maksete ja teiste meetmetega seotud nõuete sissenõudmisel (ELT L 84, 31.03.2010, lk 1–12) artiklis 2 sätestatud maksude ja maksete ning nendega seotud kõrvalkohustuste, rahaliste karistuste ja makstavate toetuste kohta ning nõukogu direktiivi 2011/16/EL maksustamisalase halduskoostöö kohta ja direktiivi 77/799/EMÜ kehtetuks tunnistamise kohta (ELT L 64, 11.03.2011, lk 1–12) artiklis 2 nimetatud maksude (edaspidi kogutavad maksud) kohta.
 
 (2) [Kehtetu]
 
