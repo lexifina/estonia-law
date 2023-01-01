@@ -10,6 +10,6 @@
 
 (5) Kui käesoleva seaduse või maksuseaduse regulatsioon erineb välislepingus sätestatust, kohaldatakse välislepingu sätteid.
 
-(6) Kohtumenetlusest tulenevate avalik-õiguslike rahaliste kohustuste, sealhulgas kassatsioonikautsjoni ja riigilõivu, samuti prokuratuuri lahenditest tulenevate avalik-õiguslike rahaliste kohustuste ning riigile üleläinud elatisnõude tasumisele ja tasaarvestamisele kohaldatakse käesoleva seaduse 9. peatüki esimeses jaos sätestatud korda. Selliste rahaliste kohustuste tasumisel tekkinud enammakse tagastamisele kohaldatakse käesoleva seaduse §-des 33 ja 34 sätestatud korda juhul, kui rahaline kohustus tasuti käesoleva seaduse § 105 lõikes 1 nimetatud kontole.
+(6) Kohtumenetlusest tulenevate avalik-õiguslike rahaliste kohustuste, sealhulgas kassatsioonikautsjoni ja riigilõivu, samuti prokuratuuri lahenditest tulenevate avalik-õiguslike rahaliste kohustuste ning riigile üleläinud elatisnõude ja alaealise lapse elatise sissenõudmise eest kohtutäiturile riigi makstud tasu tasumisele ja tasaarvestamisele kohaldatakse käesoleva seaduse 9. peatüki esimeses jaos sätestatud korda. Selliste rahaliste kohustuste tasumisel tekkinud enammakse tagastamisele kohaldatakse käesoleva seaduse §-des 33 ja 34 sätestatud korda juhul, kui rahaline kohustus tasuti käesoleva seaduse § 105 lõikes 1 nimetatud kontole.
 
 (7) Käesoleva seaduse alusel teostatavale riiklikule järelevalvele kohaldatakse korrakaitseseadust käesolevas seaduses sätestatud erisustega.
