@@ -8,6 +8,8 @@
 
 - 2) [Kehtetu]
 
+- 2¹) tulekustuti;
+
 - 3) automaatne tulekahjusignalisatsioonisüsteem;
 
 - 4) tulekustutussüsteem;
@@ -22,4 +24,4 @@
 
 - 9) muu seade ja tehnosüsteem, mis on mõeldud tulekahju avastamiseks, tule ja suitsu leviku takistamiseks ning ohutuks evakuatsiooniks ja päästetööks.
 
-(2) Tulekustuti suhtes kohaldatakse tuleohutuspaigaldise kohta käivaid sätteid.
+(2) [Kehtetu]

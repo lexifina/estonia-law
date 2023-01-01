@@ -6,4 +6,4 @@
 
 - 2) Häirekeskus.
 
-(2) Päästeamet ja Häirekeskus on Siseministeeriumi valitsemisalas olevad valitsusasutused.
+(2) [Kehtetu]

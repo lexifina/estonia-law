@@ -1,8 +1,8 @@
-# § 9¹. Hädaabiteadete menetlemise andmekogu
+# § 9¹. Hädaabiteadete ning abi- ja infoteadete andmekogu
 
-(1) Hädaabiteadete menetlemise andmekogu on riigi infosüsteemi kuuluv andmekogu, kus eesmärgiga kaitsta inimese elu, tervist ja vara ning keskkonda töödeldakse andmeid, sealhulgas isikuandmeid, et menetleda hädaabiteateid kiirema abi osutamiseks, ning abi- ja infoteateid, sealhulgas kriisiinfo teenuse osutamiseks.
+(1) Hädaabiteadete ning abi- ja infoteadete andmekogu on riigi infosüsteemi kuuluv andmekogu, kus eesmärgiga kaitsta inimese elu, tervist ja vara ning keskkonda töödeldakse andmeid, sealhulgas isikuandmeid, et menetleda hädaabiteateid kiirema abi osutamiseks, ning abi- ja infoteateid, sealhulgas kriisiinfo teenuse osutamiseks.
 
-(2) Hädaabiteadete menetlemise andmekogusse kantakse:
+(2) Hädaabiteadete ning abi- ja infoteadete andmekogusse kantakse:
 
 - 1) hädaabiteate edastaja ja sündmusega seotud isiku andmed;
 
@@ -28,9 +28,9 @@
 
 - 2) arvatavate kannatanute lähedastele info andmiseks ei ole tavapärased teavituskanalid piisavalt tõhusad.
 
-(2³) Kriisiinfo teenuse osutamisel töödeldakse hädaabiteadete menetlemise andmekogus lisaks käesoleva paragrahvi lõike 2 punktides 7 ja 8 nimetatud andmetele käesoleva paragrahvi lõikes 2⁴ nimetatud isikuandmeid.
+(2³) Kriisiinfo teenuse osutamisel töödeldakse hädaabiteadete ning abi- ja infoteadete andmekogus lisaks käesoleva paragrahvi lõike 2 punktides 7 ja 8 nimetatud andmetele käesoleva paragrahvi lõikes 2⁴ nimetatud isikuandmeid.
 
-(2⁴) Häirekeskus pärib hädaabiteadete menetlemise andmekogu kaudu käesoleva paragrahvi lõikes 2¹ nimetatud asutuse otsuse alusel tervise infosüsteemist kriisiinfo teenuse osutamisel andmeid selle kohta, kas, kus ja millal on arvatavale kannatanule osutatud tervishoiuteenust seoses käesoleva seaduse § 3 lõikes 4 nimetatud sündmusega. Kriisiinfo teenuse osutamisel ei töötle Häirekeskus arvatava kannatanu terviseandmeid.
+(2⁴) Häirekeskus pärib hädaabiteadete ning abi- ja infoteadete andmekogu kaudu käesoleva paragrahvi lõikes 2¹ nimetatud asutuse otsuse alusel tervise infosüsteemist kriisiinfo teenuse osutamisel andmeid selle kohta, kas, kus ja millal on arvatavale kannatanule osutatud tervishoiuteenust seoses käesoleva seaduse § 3 lõikes 4 nimetatud sündmusega. Kriisiinfo teenuse osutamisel ei töötle Häirekeskus arvatava kannatanu terviseandmeid.
 
 (2⁵) Andmeid arvatava kannatanu kohta ei edastata tervise infosüsteemist Häirekeskusele, kui arvatav kannatanu on tervise infosüsteemis keelanud oma andmete edastamise kriisiinfo teenuse osutamiseks.
 
@@ -40,8 +40,14 @@
 
 (2⁸) Kriisiinfo teenuse kaudu arvatava kannatanu kohta päringu teinud isiku tuvastamise ja arvatava kannatanuga seose kontrollimise alused kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Hädaabiteadete menetlemise andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+(2⁹) Hädaabiteadete ning abi- ja infoteadete andmekogus kajastatakse andmeid isikustatuna üks aasta ja üks kuu, pärast mida andmed anonüümitakse.
 
-(4) Hädaabiteadete menetlemise andmekogu põhimääruses sätestatakse andmekogu pidamise kord, andmekogusse kogutavate andmete täpne koosseis, andmeandjad, andmete säilitamise tähtajad ja vajaduse korral muud andmekogu pidamisega seotud korralduslikud küsimused.
+(2¹⁰) Hädaabiteadete ning abi- ja infoteadete andmekogu on piiratud juurdepääsuga ja selle andmed on asutusesiseseks kasutamiseks, kui õigusaktides ei ole sätestatud teisiti.
 
-(5) Hädaabiteadete menetlemise andmekogu vastutav töötleja on Häirekeskus.
+(3) Hädaabiteadete ning abi- ja infoteadete andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+
+(4) Hädaabiteadete ning abi- ja infoteadete andmekogu põhimääruses sätestatakse andmekogu pidamise kord, volitatud töötleja, andmekogusse kogutavate andmete täpne koosseis, andmeandjad, andmesaajad, andmete säilitamise täpsed tähtajad ja vajaduse korral muud andmekogu pidamisega seotud korralduslikud küsimused.
+
+(5) Hädaabiteadete ning abi- ja infoteadete andmekogu vastutav töötleja on Häirekeskus.
+
+(6) Hädaabiteadete ning abi- ja infoteadete andmekogu vastutaval töötlejal on õigus kasutada andmekogusse kantud kontaktandmeid, et pärida hädaabinumbrile helistajalt või lühisõnumi saatjalt tagasisidet temale osutatud teenusega rahulolu kohta.

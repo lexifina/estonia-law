@@ -1,3 +1,3 @@
-# § 35. Vabatahtliku päästja vaktsineerimine
+# § 35. Vabatahtliku vaktsineerimine
 
-Päästeamet tagab vabatahtlikule päästjale tasuta vaktsineerimise Päästeameti määratud ulatuses ja korras.
+Päästeamet tagab vabatahtlikule päästjale ja abidemineerijale tasuta vaktsineerimise Päästeameti määratud ulatuses ja korras.
