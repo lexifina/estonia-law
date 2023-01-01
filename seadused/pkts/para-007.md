@@ -20,10 +20,12 @@
 
 (7) Perekonnaseisukannet tuleb kohalviibivale avaldajale tutvustada ja teatada, et soovi korral antakse avaldajale väljavõte loodud või muudetud perekonnaseisuandmetest. Eemalviibivale avaldajale saadetakse väljavõte tema nõudel elektrooniliselt või lihtkirjaga.
 
-(8) Kui kannete tegemine rahvastikuregistrisse ei ole ajutiselt võimalik, tehakse kanded paberil. Paberil tehtud kanded võetakse rahvastikuregistrisse üle andmehõivekandega niipea, kui see on jälle võimalik. Siseministeeriumile edastatakse säilitamiseks paberil tehtud kanne ja andmehõivekannete väljatrükid.
+(8) Kui rahvastikuregistrisse ei ole ajutiselt võimalik kannet teha, tehakse kanne paberil. Paberil tehtud kanne võetakse rahvastikuregistrisse üle andmehõivekandega niipea, kui see on taas võimalik.
 
 (9) Paberil tehtavate kannete vormi kehtestab valdkonna eest vastutav minister ning valdkonna eest vastutaval ministril on lisaks õigus reguleerida määrusega käesoleva paragrahvi lõikes 8 sätestatud menetluse üksikasju.
 
-(10) Rahvastikuregistrisse käesoleva seaduse alusel tehtud kandest tuleb teha viivitamata kande tegija poolt allkirjastatud väljatrükk ning edastada see säilitamiseks Siseministeeriumile. Väljatrüki edastamise ja säilitamise korra kehtestab valdkonna eest vastutav minister.
+(9¹) Rahvastikuregistrisse käesoleva seaduse alusel tehtud abielu ja abielulahutuse kandest tuleb viivitamata teha kande tegija allkirjastatud väljatrükk.
+
+(10) Väljatrüki edastamise ja säilitamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (11) Kanded, mille tegemisel kontrollitakse kande alusdokumendi formaalseid eeldusi dokumendi sisu kontrollimata, tehakse andmehõivekandega. Andmete õigsuse eest vastutab sellisel juhul dokumendi väljaandja.

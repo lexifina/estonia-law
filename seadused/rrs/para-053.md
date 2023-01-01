@@ -1,10 +1,18 @@
 # § 53. Isikule tema kohta rahvastikuregistrisse kantud andmetele juurdepääsu võimaldamine
 
-(1) Isiku juurdepääsu tema kohta rahvastikuregistrisse kantud käesoleva seaduse § 45 lõikes 1 nimetatud andmetele tagab:
+(1) Isiku juurdepääsu rahvastikuregistrisse kantud käesoleva seaduse § 45 lõikes 1 nimetatud andmetele tagab:
 
-- 1) volitatud töötleja;
+- 1) volitatud töötleja turvalise veebikeskkonna kaudu;
 
-- 2) püsijuurdepääsuga andmetöötleja.
+- 2) maakonnakeskuse kohaliku omavalitsuse üksus;
+
+- 3) muu asutus või isik, kellel on andmetele juurdepääsu tagamise kohustus või õigus, lähtudes käesoleva seaduse § 52 lõikest 2.
+
+(1¹) Käesoleva seaduse § 21 lõike 1 punktis 6 sätestatud andmetele tagab juurdepääsu isiku elukohajärgne kohaliku omavalitsuse üksus.
+
+(1²) Käesoleva seaduse § 25 punktis 3 nimetatud andmetele tagab volitatud töötleja juurdepääsu ka muul moel kui ainult veebikeskkonna kaudu.
+
+(1³) Käesoleva seaduse § 45 lõikes 1 nimetatud rahvastikuregistrisse kantud isiku enda, tema alaealiste laste ja eestkostetavate ning surnud abikaasa andmetele juurdepääsu tagamise täpsema korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Juurdepääs käesoleva seaduse § 45 lõikes 1 nimetatud andmetele tagatakse hiljemalt viiendal tööpäeval avalduse saamisest arvates käesoleva seaduse § 48 lõike 1 punktis 3 või 5 nimetatud viisil.
 
