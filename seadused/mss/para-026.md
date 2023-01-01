@@ -1,19 +1,15 @@
-# § 26. Meditsiiniseadme turule laskmisest teavitamine ja turul olevat meditsiiniseadet käsitlevate andmete edastamine
+# § 26. Asutusesiseselt valmistatud meditsiiniseadme valmistamisest, tellimusmeditsiiniseadme turul kättesaadavaks tegemisest, meditsiiniseadmete süsteemi, protseduuripaketi ja meditsiiniseadme esmakordsest Eestis levitamisest teavitamine ning andmete edastamine
 
-(1) Iga isik, kes laseb Eestis turule I klassi meditsiiniseadme, tellimusmeditsiiniseadme, meditsiiniseadmete süsteemi, protseduuripaketi või in vitro diagnostikameditsiiniseadme, teavitab kirjalikult vähemalt kümme päeva enne meditsiiniseadme turule laskmist Terviseametit kavatsusest seade turule lasta või meditsiiniseadmel tehtud olulistest muudatustest.
+(1) Tervishoiuteenuse osutaja või teadus- ja arendusasutus, kes Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745 artikli 5 lõike 5 kohaselt või määruse (EL) 2017/746 artikli 5 lõike 5 kohaselt valmistab asutusesiseselt meditsiiniseadmeid (edaspidi asutusesisene valmistaja), avalikustab nende meditsiiniseadmete loetelu oma veebilehel.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud isik teavitab kirjalikult Terviseametit ka sellise meditsiiniseadme turule laskmisest, mida peetakse uueks in vitro diagnostikameditsiiniseadmeks.
+(2) Asutusesisene valmistaja esitab Terviseametile kümne päeva jooksul meditsiiniseadme valmistamisest arvates oma asutuses valmistatud meditsiiniseadme kohta järgmised andmed:
 
-(3) Uueks in vitro diagnostikameditsiiniseadmeks peetakse meditsiiniseadet järgmistel juhtudel:
+- 1) iga meditsiiniseadme kohta, mis on valmistatud Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745 artikli 5 lõike 5 kohaselt, artikli 5 lõike 5 punktis f nimetatud dokumendid;
 
-- 1) sarnaste parameetritega in vitro diagnostikameditsiiniseadet pole varasema kolme aasta jooksul turul saadaval olnud;
+- 2) iga meditsiiniseadme kohta, mis on valmistatud Euroopa Parlamendi ja nõukogu määruse (EL) 2017/746 artikli 5 lõike 5 kohaselt, artikli 5 lõike 5 punktis g nimetatud dokumendid.
 
-- 2) in vitro diagnostikameditsiiniseadmega tehtav toiming hõlmab analüütilist tehnoloogiat, mida pole varasema kolme aasta jooksul turul saadaval olnud.
+(3) Iga ettevõtja, kes teeb turul kättesaadavaks tellimusmeditsiiniseadme, teavitab vähemalt kümme päeva enne sellise meditsiiniseadme turul kättesaadavaks tegemist Terviseametit kavatsusest selline meditsiiniseade turul kättesaadavaks teha.
 
-(3¹) Iga isik, kes esmakordselt Eestis levitab või kasutab professionaalselt II a, II b või III riskiklassi meditsiiniseadet või aktiivset siirdatavat meditsiiniseadet, teavitab sellest Terviseametit kümne päeva jooksul seadme esmakordsest levitamisest või professionaalse kasutamise alustamisest arvates.
+(4) Iga ettevõtja, kes levitab Eesti turul Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745 artikli 22 kohast meditsiiniseadmete süsteemi või protseduuripaketti või Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745 või nõukogu direktiivi 90/385/EMÜ aktiivseid siirdatavaid meditsiiniseadmeid käsitlevate liikmesriikide õigusnormide ühtlustamise kohta (EÜT L 189, 20.07.1990, lk 17–36) või nõukogu direktiivi 93/42/EMÜ meditsiiniseadmete kohta (EÜT L 169, 12.07.1993, lk 1–43) kohaselt liigitatud IIa, IIb või III riskiklassi meditsiiniseadet või Euroopa Parlamendi ja nõukogu määruse (EL) 2017/746 VIII lisa kohaselt liigitatud B-, C- või D-klassi in vitro diagnostikameditsiiniseadet, teavitab sellest Terviseametit kümne päeva jooksul asjaomase meditsiiniseadme esmakordsest levitamisest arvates.
 
-(3²) Kui Terviseametile esitatud andmed on puudulikud või ei vasta nõuetele, on Terviseametil õigus peatada meditsiiniseadme müük või levitamine ajani, kuni puudused on kõrvaldatud.
-
-(4) Tootja, kelle asukoht ei ole Euroopa Majanduspiirkonnas, peab meditsiiniseadme turule laskmiseks määrama volitatud esindaja.
-
-(5) Meditsiiniseadme turule laskmisest, kasutuselevõtust, esmakordsest levitamisest ja esmakordsest professionaalsest kasutamisest ning meditsiiniseadmel tehtud olulisest muudatusest teavitamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(5) Tellimusmeditsiiniseadme turul kättesaadavaks tegemisest, tellimusmeditsiiniseadmel tehtud olulisest muudatusest ja meditsiiniseadme esmakordsest Eestis levitamisest teavitamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.

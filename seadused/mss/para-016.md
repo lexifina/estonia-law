@@ -1,9 +1,21 @@
 # § 16. Nõuded meditsiiniseadme turule laskmisele ja kasutuselevõtule
 
-(1) In vitro diagnostikameditsiiniseadme võib turule lasta või kasutusele võtta üksnes siis, kui see vastab käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele või Euroopa Parlamendi ja nõukogu määruse (EL) 2017/746 nõuetele.
+(1) [Kehtetu]
 
 (1¹) [Kehtetu]
 
-(2) Terviseametil on õigus põhjendatud taotluse korral lubada Eestis turule lasta ja kasutusele võtta üksikuid in vitro diagnostikameditsiiniseadmeid, mille puhul pole tehtud vastavushindamist, kuid mille kasutamine on hädavajalik rahva tervise kaitse huvides.
+(2) [Kehtetu]
 
-(3) Eestis turule lastava, levitatava ja kasutusele võetava meditsiiniseadmega kaasnev minimaalne teave, mis tagab seadme ohutu ja sihtotstarbekohase kasutamise, esitatakse eesti keeles ja sobivas laadis, arvestades seadme potentsiaalse kasutaja teadmisi. Seadmega kaasnev ülejäänud teave võib olla esitatud mõnes muus potentsiaalsele kasutajale arusaadavas Euroopa Majanduspiirkonna liikmesriigi keeles. Meditsiiniseadme kasutusjuhendi tõlke korrektsuse tagab seadme Eestis turule laskja või levitaja.
+(3) Tootja, toetudes riskianalüüsile, teeb kindlaks seadme ohutuks ja sihtotstarbekohaseks kasutamiseks vajaliku info ning Eestis turule lastava, turul kättesaadavaks tehtava, levitatava ja kasutusele võetava meditsiiniseadmega kaasnev teave esitatakse:
+
+- 1) eesti keeles ja sobivas laadis, kui meditsiiniseade on mõeldud kasutamiseks tavakasutajale;
+
+- 2) eesti või inglise keeles ja sobivas laadis, kui meditsiiniseade on mõeldud kasutamiseks ainult professionaalsele kasutajale;
+
+- 3) konkreetsele kasutajale arusaadavas keeles ja sobivas laadis, kui tegemist on tellimusmeditsiiniseadmega.
+
+(4) Erinevalt käesoleva paragrahvi lõikes 3 sätestatust võib meditsiiniseadmega kaasnev ülejäänud teave olla esitatud mõnes muus potentsiaalsele kasutajale arusaadavas Euroopa Liidu liikmesriigi või Euroopa Majanduspiirkonna liikmesriigi keeles.
+
+(5) Eestis levitatava meditsiiniseadme vastavusdeklaratsioon peab olema koostatud eesti või inglise keeles või tõlgitud eesti või inglise keelde.
+
+(6) Eestis registreeritud teavitatud asutus väljastab vastavussertifikaadid eesti või inglise keeles.

@@ -78,6 +78,6 @@
 
 - 4) meditsiiniseade – Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745, milles käsitletakse meditsiiniseadmeid, millega muudetakse direktiivi 2001/83/EÜ, määrust (EÜ) nr 178/2002 ja määrust (EÜ) nr 1223/2009 ning millega tunnistatakse kehtetuks nõukogu direktiivid 90/385/EMÜ ja 93/42/EMÜ (ELT L 117, 05.05.2017, lk 1–175), artikli 2 punktide 1 ja 2 tähenduses meditsiiniseade ja meditsiiniseadme abiseade, mis on ühtlasi elektri- või elektroonikaseade;
 
-- 5) in vitro diagnostikameditsiiniseade – in vitro diagnostikameditsiiniseade ja selle abiseade meditsiiniseadme seaduse §-de 6 ja 6¹ tähenduses;
+- 5) in vitro diagnostikameditsiiniseade – Euroopa Parlamendi ja nõukogu määruse (EL) 2017/746 in vitro diagnostikameditsiiniseadmete kohta ning millega tunnistatakse kehtetuks direktiiv 98/79/EÜ ja komisjoni otsus 2010/227/EL (ELT L 117, 05.05.2017, lk 176–332) artikli 2 punktide 2 ja 4 tähenduses in vitro diagnostikameditsiiniseade ja in vitro diagnostikameditsiiniseadme abiseade;
 
 - 6) aktiivne siirdatav meditsiiniseade – aktiivne siirdatav meditsiiniseade Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745 artikli 2 punktide 4 ja 5 tähenduses.
