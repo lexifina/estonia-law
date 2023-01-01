@@ -18,4 +18,6 @@
 
 (1⁸) 2021. aasta 1. aprillil tõstetakse pensioni baasosa 16 euro ja rahvapensioni määra 30 euro võrra. Pensioni baasosa ja rahvapensioni indekseerimisel käesoleva seaduse § 26 kohaselt tõstetakse pensioni baasosa ja rahvapensioni määra pärast indekseerimist.
 
+(1⁹) 2023. aasta 1. jaanuaril tõstetakse pensioni baasosa ja rahvapensioni määra 20 euro võrra.
+
 (2) Pensioni baasosa, aastahinde ja rahvapensioni määra väärtused järgmistel perioodidel leitakse käesoleva seaduse §-s 26 sätestatud korras.
