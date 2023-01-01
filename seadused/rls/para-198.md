@@ -1,3 +1,3 @@
-# § 198. Sadamakapteni ning sadama ja sadamarajatise turvaülema atesteerimine
+# § 198. Isiku sadamakapteniks atesteerimiseks esitamine
 
-Isiku sadamakaptenina, sadama turvaülemana ja sadamarajatise turvaülemana atesteerimiseks esitamise eest tasutakse riigilõivu 75 eurot.
+Isiku sadamakapteniks atesteerimiseks esitamisel tasutakse riigilõivu 75 eurot.
