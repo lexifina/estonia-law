@@ -78,7 +78,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 29) vedelkütusevaru moodustamise ja haldamise eesmärgil asutatud riigi äriühingule kütuse müüjate turuosa määramiseks, varu kasutuselevõtu valmisoleku tagamiseks ning varumakse tasumise kontrollimiseks vedelkütusevaru seaduse alusel;
 
-- 30) Põllumajanduse Registrite ja Informatsiooni Ametile toetuse saamise nõuetekohasuse ja toetusraha sihipärase kasutamise kontrollimiseks sotsiaalmaksu tasumise kohta töötajate arvu ja tasutud summade kaupa kuude lõikes ning Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduses, kalandusturu korraldamise seaduses, maaelu ja põllumajandusturu korraldamise seaduses ning vedelkütuse erimärgistamise seaduses sätestatud ülesannete täitmiseks;
+- 30) Põllumajanduse Registrite ja Informatsiooni Ametile Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduses, kalandusturu korraldamise seaduses, maaelu ja põllumajandusturu korraldamise seaduses ning vedelkütuse erimärgistamise seaduses sätestatud ülesannete täitmiseks;
 
 - 31) Konkurentsiametile ettevõtja turgu valitseva seisundi kindlaksmääramise, ettevõtjatevaheliste kokkulepete, kooskõlastatud tegevuse, ettevõtjate ühenduste otsuste ja koondumise menetlemisega seotud konkurentsijärelevalve teostamiseks;
 
@@ -135,6 +135,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 - 54) Kaitseväele kaitseväeteenistuse seaduses ja riigikaitseseaduses nimetatud reservis oleva isiku kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve teostamiseks, riigikaitseseaduse alusel ühekordse töökohustuse panemiseks, selle täitmise tagamiseks ja järelevalve teostamiseks, ning Kaitseväe korralduse seaduses sätestatud kaitseväeluure teostamiseks;
 
 - 55) riigikaitseseaduse § 51¹ lõikes 1 ja hädaolukorra seaduse § 26 lõikes 1 nimetatud isikule või asutusele ühekordse töökohustuse või eriolukorra töökohustuse panemise otsustamiseks;
+
+- 55¹) Päästeametile päästeseaduse § 42¹ lõikes 1 ja § 42³ lõikes 3 nimetatud isiku riigikaitselise töökohustusega ameti- või töökohal töötamise kontrollimiseks;
 
 - 56) Majandus- ja Kommunikatsiooniministeeriumile või tema volitatud asutusele sotsiaalmaksuseaduse § 6² lõikes 3 ning tulumaksuseaduse § 13 lõikes 8 ja § 52¹ lõikes 21 sätestatud ülesannete täitmiseks;
 
