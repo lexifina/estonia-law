@@ -1,4 +1,4 @@
-# § 52². Pensionilepingu ülesütlemine ja uue sõlmimine
+# § 52². Pensionilepingu ülesütlemine, uue sõlmimine ja pensionimaksete peatamine
 
 (1) Pensionilepingu ülesütlemine on lubatud üksnes juhul, kui selle sõlmimisest on möödunud vähemalt kolm aastat ning lepingu ülesütlemise avaldus on esitatud vähemalt kolm kuud enne pensioniaasta lõppu.
 
@@ -45,3 +45,9 @@
 (11¹) Eluaegse pensionilepingu ülesütlemisel sõlmitakse uus pensionileping eluaegsena. Tähtajalisena sõlmitud pensionilepingu ülesütlemisel sõlmitakse uus pensionileping tähtajalisena või eluaegsena.
 
 (12) Kindlustusandjal on õigus rakendada pensionilepingu ülesütlemisele kindlustusvõtja suhtes käesoleva paragrahvi lõigetes 1, 2 ja 7 sätestatust ning tähtajalisena sõlmitud pensionilepingu ülesütlemisele ka lõikes 3 sätestatust soodsamaid tingimusi. Kui pensionilepingu ülesütlemisel sõlmitakse uus pensionileping sama kindlustusandja juures, on kindlustusandjal lisaks käesoleva lõike esimeses lauses sätestatule õigus pensionilepingu ülesütlemisele ja uue pensionilepingu sõlmimisele rakendada ka käesoleva paragrahvi lõigetes 8¹, 8² ja 11¹ sätestatust soodsamaid tingimusi.
+
+(13) Kindlustusvõtjal, kes on pensionilepingu sõlminud käesoleva seaduse § 40 lõike 1¹ alusel, tekib pärast tema töövõime osaliseks või täielikuks hindamist õigus pensionimaksed peatada, kui tal ei ole § 40 lõike 1 kohaselt veel õigust kohustuslikule kogumispensionile, esitades selleks kindlustusandjale kirjalikult või kirjalikku taasesitamist võimaldavas vormis vastava avalduse.
+
+(14) Pensionimaksete peatamisega muudetakse pensionilepingut ning kindlustusandja arvutab uue pensionimakse suuruse, mida kohaldatakse pensionimaksete jätkamisel kokkulepitud kuupäevast arvates, ja väljastab kindlustusvõtjale uue, käesoleva seaduse § 51 kohase pensionilepingu poliisi.
+
+(15) Kindlustusandja teavitab registripidajat pensionimaksete peatamisest viivitamata pärast kindlustusvõtjalt vastava avalduse saamist, esitades avalduse, milles märgitakse käesoleva seaduse § 52 lõike 4 punktides 1–4, 8, 10¹ ja 11 nimetatud andmed.
