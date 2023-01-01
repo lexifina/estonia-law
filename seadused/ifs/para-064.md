@@ -22,7 +22,7 @@
 
 (10) Pensionifondi osakute vahetamisel ja väljamaksete tegemisel lähtutakse kogumispensionide seaduse §-des 23–27, 31, 40–52⁵ ja 55–60 sätestatust.
 
-(11) Kohustusliku pensionifondi osakuomaniku pärandvara pankroti korral on pankrotihalduril õigus nõuda kohustusliku pensionifondi osakute tagasivõtmist.
+(11) Kohustusliku pensionifondi osakuomaniku surma korral on tema pärandvara pankroti puhul pankrotihalduril või täitemenetluses tema pärandvarale sissenõude pööramisel kohtutäituril õigus nõuda tema pensionikontol olevate kohustusliku pensionifondi osakute tagasivõtmist või sellise fondi likvideerimise korral väljamaksete tegemist.
 
 (12) Vabatahtliku pensionifondi osakuomaniku pankroti korral või tema varale sissenõude pööramisel täitemenetluse korras on vastavalt pankrotihalduril või kohtutäituril õigus nõuda vabatahtliku pensionifondi osakute tagasivõtmist või vabatahtliku pensionifondi likvideerimise korral väljamaksete tegemist.
 
