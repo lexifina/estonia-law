@@ -20,6 +20,14 @@
 
 - 4⁵) riigikaitselise rakenduskõrgkooli tegevuse korraldamine;
 
+- 4⁶) Eesti õhuruumi ja merepiiri valvamine ja kaitse;
+
+- 4⁷) mereolukorrateadlikkuse loomine ja tagamine;
+
+- 4⁸) merereostuse avastamise ja likvideerimise korraldamine Eesti merealal;
+
+- 4⁹) politsei ja piirivalve seaduse § 3 lõike 1 punktis 4 sätestatud otsingu- ja päästetööl osalemine merel;
+
 - 5) muude talle seadusega antud ülesannete täitmine.
 
 (1¹) Kaitsevägi kaasatakse vajaduse korral korrakaitseseaduse 5. peatükis politseile ettenähtud vahetu sunni kohaldamise õigusega:
@@ -36,8 +44,10 @@
 
 - 2) päästesündmuse lahendamisse päästeseaduses sätestatud korras;
 
-- 3) politsei ja piirivalve seaduse § 3 lõike 1 punktides 1, 4–6 ja 8 ning hädaolukorra seaduse § 16 lõikes 3 sätestatud ülesannete täitmisse.
+- 3) politsei ja piirivalve seaduse § 3 lõike 1 punktides 1, 5, 6 ja 8 ning hädaolukorra seaduse § 16 lõikes 3 sätestatud ülesannete täitmisse.
 
 (2) Kaitseväge võib käesoleva paragrahvi lõigetes 1¹ ja 1² nimetatud ülesannetesse täitmisse kaasata üksnes juhul, kui asjaomane asutus ei saa õigel ajal või üldse mitte seda ülesannet täita ja puuduvad muud vahendid ülesande täitmiseks.
 
 (3) Kaitseväe politsei ülesannete täitmisse kaasamise korra kehtestab Vabariigi Valitsus määrusega.
+
+(4) Merereostuse avastamise ja likvideerimise korra kehtestab Vabariigi Valitsus määrusega.

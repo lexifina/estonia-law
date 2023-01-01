@@ -2,7 +2,7 @@
 
 (1) Sadamas tuleb tagada reostuse viivitamatu lokaliseerimine ja likvideerimine asjakohaste tehniliste vahenditega, arvestades sadama suurust, osutatavaid sadamateenuseid, käideldavaid kaupu ja sadama asukohta.
 
-(2) Sadama pidaja koostöös sadamaoperaatoriga korraldab sadamas reostuse avastamise ja likvideerimise. Sadama pidaja teavitab viivitamata Häirekeskust reostusjuhtumist. Häirekeskus edastab teabe Keskkonnaametile, Politsei- ja Piirivalveametile ning Transpordiametile.
+(2) Sadama pidaja koostöös sadamaoperaatoriga korraldab sadamas reostuse avastamise ja likvideerimise. Sadama pidaja teavitab viivitamata Häirekeskust reostusjuhtumist. Häirekeskus edastab teabe Kaitseväele, Keskkonnaametile, Politsei- ja Piirivalveametile ning Transpordiametile.
 
 (3) Sadama pidaja peab koostama akvatooriumilt reostuse avastamise ja likvideerimise kohta sadama reostustõrje plaani.
 

@@ -6,7 +6,7 @@
 
 (1²) Kiirabibrigaadi pidaja peab kiirabi osutamisel kasutatava võrgu- ja infosüsteemi turvalisuse tagamiseks täitma küberturvalisuse seaduse §-dega 7 ja 8 ning nende alusel kehtestatud nõudeid.
 
-(2) Vabariigi Valitsus kehtestab kiirabi, haiglate ning pääste- ja politseiasutuste ning Terviseameti kiirabialase koostöö korra.
+(2) Vabariigi Valitsus kehtestab kiirabi, haiglate ning pääste- ja politseiasutuste, Kaitseväe ning Terviseameti kiirabialase koostöö korra.
 
 (3) Valdkonna eest vastutav minister kehtestab:
 

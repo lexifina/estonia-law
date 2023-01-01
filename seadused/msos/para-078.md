@@ -46,7 +46,7 @@
 
 (4¹) [Kehtetu]
 
-(5) Kui laeval on keelatud sadamast väljuda, on Transpordiamet kohustatud sellest viivitamata teatama politseiasutusele, sadamakaptenile ja lootsiteenuse osutajale.
+(5) Kui laeval on keelatud sadamast väljuda, on Transpordiamet kohustatud sellest viivitamata teatama politseiasutusele, Kaitseväele, sadamakaptenile ja lootsiteenuse osutajale.
 
 (6) Kapten on kohustatud teatama Transpordiametile laeva kontrollimisest, avastatud puudustest ja laeva kinnipidamisest välissadamas.
 

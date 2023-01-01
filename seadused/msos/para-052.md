@@ -10,4 +10,4 @@
 
 (3) Laevaliiklusteeninduse piirkonnas osutab laevaliikluse korraldamise süsteemi operaator laevadele laevaliiklusteenuseid. Laevaliikluse korraldamise süsteemi operaatori osutatud laevaliiklusteenuse kasutamine ei vabasta kaptenit vastutusest.
 
-(4) Laeva, mille kapten laeva sisenemisel laevaliikluse korraldamise süsteemi tööpiirkonda ei teata laevaliikluse korraldamise süsteemi operaatorile sisenemisest, ei täida liiklemise korda või ei pööra tähelepanu operaatori väljakutsetele, võib politseiasutus rikkumise põhjuste väljaselgitamiseks kinni pidada.
+(4) Laeva, mille kapten laeva sisenemisel laevaliikluse korraldamise süsteemi tööpiirkonda ei teata laevaliikluse korraldamise süsteemi operaatorile sisenemisest, ei täida liiklemise korda või ei pööra tähelepanu operaatori väljakutsetele, võib Kaitsevägi või politseiasutus rikkumise põhjuste väljaselgitamiseks kinni pidada.

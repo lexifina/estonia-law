@@ -14,7 +14,7 @@
 
 (5) Eestisse saabuvad laevad ja õhusõidukid, mis on ületanud Eesti riigipiiri, liiguvad kehtestatud korras rahvusvaheliseks liikluseks avatud sadamasse või lennujaama.
 
-(6) Piiripunkti ja riigipiiri vahelisel alal on välispiiri ületanud rongist, laevast või õhusõidukist keelatud tolli ja politsei loata kaupade peale- ja mahalaadimine ning isikute väljumine, välja arvatud:
+(6) Piiripunkti ja riigipiiri vahelisel alal on välispiiri ületanud laevast keelatud Kaitseväe ja tolli loata kaupade peale- ja mahalaadimine ning isikute väljumine, välja arvatud:
 
 - 1) lootsimisel;
 
@@ -23,3 +23,5 @@
 - 3) pilsi- ja tankipesuvee ning õlijääkide äraandmisel;
 
 - 4) inimelude päästmisel ja õnnetusjuhtumite korral.
+
+(7) Piiripunkti ja riigipiiri vahelisel alal on välispiiri ületanud rongist või õhusõidukist keelatud politsei ja tolli loata kaupade peale- ja mahalaadimine ning isikute väljumine, välja arvatud inimelude päästmisel ja õnnetusjuhtumite korral.
