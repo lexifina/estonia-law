@@ -1,6 +1,6 @@
 # § 140¹. Sotsiaaltoetus tuumakatastroofi tagajärgede likvideerijale
 
-(1) Isikule, kes saadeti Eestist sunniviisiliselt tuumakatastroofi piirkonda katastroofi tagajärgi likvideerima, makstakse sotsiaaltoetust 230 eurot kalendriaastas.
+(1) Isikule, kes saadeti Eestist sunniviisiliselt tuumakatastroofi piirkonda katastroofi tagajärgi likvideerima, makstakse sotsiaaltoetust 292 eurot kalendriaastas.
 
 (2) Kui isik elas enne sunniviisiliselt tuumakatastroofi piirkonda katastroofi tagajärgede likvideerimisele saatmist Eestis ja naasis pärast Eestisse, kuid teda ei saadetud Eestist, loetakse nimetatud saatmine Eestist sunniviisiliselt saatmiseks.
 
