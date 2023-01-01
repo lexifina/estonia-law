@@ -1,6 +1,6 @@
 # § 8. Perearsti nimistu
 
-(1) Perearsti nimistu on käesoleva seaduse alusel perearsti teenindamisele kuuluvate isikute nimekiri.
+(1) Perearsti nimistu on käesoleva seaduse alusel perearsti teenindamisele kuuluvate isikute nimekiri. Käesolevas seaduses ettenähtud juhtudel teenindab perearsti nimistusse kuuluvaid isikuid muu isik.
 
 (2) Igal perearstil on üks nimistu.
 
