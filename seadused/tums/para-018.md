@@ -2,7 +2,7 @@
 
 (1) Tulumaksuga maksustatakse kõik dividendid ja muud kasumieraldised, mida residendist füüsiline isik saab välismaa juriidiliselt isikult rahalises või mitterahalises vormis.
 
-(1¹) Dividendi ei maksustata tulumaksuga, kui selle maksmise aluseks olevalt kasumiosalt on tulumaks makstud või kui dividendilt on tulumaks välisriigis kinni peetud.
+(1¹) Lõikes 1 nimetatud dividendi ei maksustata tulumaksuga, kui selle maksmise aluseks olevalt kasumiosalt on tulumaks makstud, kui dividendilt on tulumaks välisriigis kinni peetud või kui dividend on saadud pensioni investeerimiskontol olnud raha eest soetatud finantsvaralt.
 
 (1²) Lõiget 1¹ ei kohaldata sellise tehingu või tehingute ahela puhul, millel puudub majanduslik sisu ja mille peamine eesmärk või üks peamisi eesmärke on maksueelise saamine.
 

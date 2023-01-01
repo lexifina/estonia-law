@@ -142,7 +142,7 @@
 
 (65) Kindlustusvõtja puhul, kes on täiendava kogumispensioni kindlustuslepingu sõlminud, ja isiku puhul, kes omandas vabatahtliku pensionifondi osakuid esmakordselt enne 2021. aasta 1. jaanuari, on § 21 lõigetes 2, 3 ja 4 nimetatud iga 55 aastat, arvestades kogumispensionide seaduse § 72⁷.
 
-(66) Residendist juriidiline isik ei maksa tulumaksu Ukraina territoriaalse terviklikkuse ja suveräänsuse säilitamiseks ning sihtotstarbeliselt humanitaarabi andmiseks ja korraldamiseks tehtud annetustelt ja kingitustelt, kui need on tehtud 2022. aasta 24. veebruarist kuni 31. detsembrini järgmistele juriidilistele isikutele:
+(66) Residendist juriidiline isik ei maksa tulumaksu Ukraina territoriaalse terviklikkuse ja suveräänsuse säilitamiseks ning sihtotstarbeliselt humanitaarabi andmiseks ja korraldamiseks tehtud annetustelt ja kingitustelt, kui need on tehtud 2022. aasta 24. veebruarist kuni 2023. aasta 31. detsembrini järgmistele juriidilistele isikutele:
 
 - 1) MTÜ Eesti Pagulasabi;
 
