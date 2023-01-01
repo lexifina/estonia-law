@@ -4,7 +4,7 @@
 
 (1¹) Maksu- ja Tolliamet täidab tema käsutuses olevate andmete alusel tuludeklaratsiooni residendist füüsilise isiku maksustamisperioodi tulu ja sellest §-de 23, § 28 ning § 28¹ lõigete 1 ja 2 alusel tehtavate mahaarvamiste, samuti § 57¹ lõikes 5² nimetatud andmetega väärtpaberite võõrandamise kohta ja teeb eeltäidetud tuludeklaratsiooni maksumaksjale kättesaadavaks Maksu- ja Tolliameti e-teenuse vahendusel ning Maksu- ja Tolliameti teeninduskohas, alates maksustamisperioodile järgneva aasta 15. veebruarist. Maksumaksja on eeltäidetud tuludeklaratsiooni kasutamisel kohustatud kontrollima selles toodud andmete õigsust ning nende ebaõigsuse või puudulikkuse korral esitama parandatud ja täiendatud tuludeklaratsiooni.
 
-(1²) Füüsiline isik, kes ei olnud resident kogu maksustamisperioodi kestel, esitab tuludeklaratsiooni ainult residendiks oleku ajal saadud tulude kohta ja võib teha 4. peatükis lubatud mahaarvamisi sama ajavahemiku kohta. Paragrahvides 23 ja 23¹ sätestatud mahaarvamisi võib teha ning §-s 28² sätestatud summalist mahaarvamiste piirangut võetakse arvesse proportsionaalselt kuude arvuga, mille jooksul isik oli resident.
+(1²) Füüsiline isik, kes ei olnud resident kogu maksustamisperioodi kestel, esitab tuludeklaratsiooni ainult residendiks oleku ajal saadud tulude kohta ja võib teha 4. peatükis lubatud mahaarvamisi sama ajavahemiku kohta. Paragrahvides 23, 23¹ ja 23⁵ sätestatud mahaarvamisi võib teha ning §-s 28² sätestatud summalist mahaarvamiste piirangut võetakse arvesse proportsionaalselt kuude arvuga, mille jooksul isik oli resident.
 
 (1³) Residendist füüsiline isik, kes on saanud tulu, mida § 13 lõike 4, § 14 lõike 10, § 18 lõike 1¹ või välislepingu alusel Eestis ei maksustata, on kohustatud selle deklareerima.
 
