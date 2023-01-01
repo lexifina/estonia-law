@@ -1,0 +1,3 @@
+# § 37. Põldude identifitseerimise süsteem
+
+Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2116 artikli 68 lõike 1 kohase põldude identifitseerimise süsteemi rakendamisel arvestatakse sama määruse artiklis 68, komisjoni delegeeritud määruses (EL) 2022/1172, millega täiendatakse Euroopa Parlamendi ja nõukogu määrust (EL) 2021/2116 ühtse haldus- ja kontrollisüsteemi osas ühises põllumajanduspoliitikas ning tingimuslikkusega seotud halduskaristuste kohaldamise ja arvutamise osas (ELT L 183, 08.07.2022, lk 12–22), ning komisjoni rakendusmääruses (EL) 2022/1173, millega kehtestatakse Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2116 kohaldamise eeskirjad ühise põllumajanduspoliitika ühtse haldus- ja kontrollisüsteemi kohta (ELT L 183, 08.07.2022, lk 23–34), sätestatut.
