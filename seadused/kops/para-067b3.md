@@ -10,7 +10,7 @@
 
 (5) Käesoleva paragrahvi lõikes 1 nimetatud avalduse esitanud füüsilisest isikust ettevõtja oma 1/12-lt 2020. aastal ja 2/3-lt 2021. aastal saadud sotsiaalmaksuseaduse § 2 lõike 1 punktis 5 nimetatud tulult makset ei tasu.
 
-(6) 1961. aastal või hiljem sündinud kohustatud isikule eraldatakse riigieelarvest kohustusliku kogumispensioni sissemaksete tegemiseks aastatel 2023 ja 2024 täiendavalt tema 2020. aasta 1. juulist kuni 2021. aasta 31. augustini tasutud maksete kahekordne summa, mis on korrutatud kõigi kohustuslike pensionifondide keskmise osakute puhasväärtuse kasvuga perioodil 2020. aasta 1. juulist kuni 2022. aasta 31. detsembrini.
+(6) 1961. aastal või hiljem sündinud kohustatud isikule eraldatakse riigieelarvest kohustusliku kogumispensioni sissemaksete tegemiseks aastal 2023 täiendavalt tema 2020. aasta 1. juulist kuni 2021. aasta 31. augustini tasutud maksete kahekordne summa, mis on korrutatud kõigi kohustuslike pensionifondide keskmise osakute puhasväärtuse kasvuga perioodil 2020. aasta 1. juulist kuni 2022. aasta 31. detsembrini.
 
 (7) 1961. aastal või hiljem sündinud isikule, kellele tehakse aastal 2021 või 2022 kohustusliku kogumispensioni väljamakse, makstakse täiendavalt riigieelarvest tema 2020. aasta 1. juulist kuni 2021. aasta 31. augustini tasutud maksete kahekordne summa. Käesolevas lõikes sätestatut ei kohaldata väljamakse suhtes, mida tehakse kohustatud isiku pärijale või isikule, kellel on käesolevas seaduses sätestatu kohaselt õigus kohustuslikule kogumispensionile.
 
