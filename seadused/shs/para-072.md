@@ -20,4 +20,4 @@
 
 - 3) kogukonnas elamise teenuse ja ööpäevaringse erihooldusteenuse isiku omaosaluse kulude koostisosad.
 
-(6) Ööpäevaringse erihooldusteenuse maksimaalne maksumus kohtumäärusega hoolekandeasutusse paigutatud isiku kohta kalendrikuus kehtestatakse igaks eelarveaastaks riigieelarvega. Kehtestatav maksimaalne maksumus ei või olla väiksem kehtivast maksimaalsest maksumusest.
+(6) [Kehtetu]
