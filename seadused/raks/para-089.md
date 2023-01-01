@@ -56,4 +56,6 @@
 
 (25¹) Isiku suhtes, kellel on õigus töövõimetushüvitisele käesoleva seaduse § 56 lõike 1 kohaselt ning kelle töövõimetuslehel märgitud töö- või teenistuskohustustest või majandus- või kutsetegevusest vabastus algas enne 2021. aasta 1. jaanuari, kohaldatakse käesoleva seaduse kuni 2020. aasta 31. detsembrini kehtinud redaktsiooni.
 
+(25²) Isikule, kellel on õigus töövõimetushüvitisele käesoleva seaduse § 56 lõike 1 kohaselt ja kelle töövõimetuslehel märgitud töö- või teenistuskohustustest või majandus- või kutsetegevusest vabastus algas enne 2023. aasta 1. jaanuari, kohaldatakse käesoleva seaduse kuni 2022. aasta 31. detsembrini kehtinud redaktsiooni.
+
 (26) Isikule, kellel tekkis õigus sünnitushüvitisele või lapsendamishüvitisele enne 2022. aasta 1. aprilli, makstakse sünnitushüvitist või lapsendamishüvitist käesoleva seaduse kuni 2022. aasta 31. märtsini kehtinud redaktsiooni alusel.
