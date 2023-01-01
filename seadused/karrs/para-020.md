@@ -22,7 +22,7 @@
 
 - 10) tööandjal käesoleva seaduse § 5 lõike 2 punktides 3–5² nimetatud juhtudel isiku tööle või teenistusse võtmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
-- 11) Maaeluministeeriumil, Põllumajanduse Registrite ja Informatsiooni Ametil ja Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse § 65 lõikes 6 nimetatud riigi sihtasutusel sama seaduse § 2 lõikes 1 nimetatud abinõude rakendamise ning eelnimetatud seaduse alusel riikliku järelevalve teostamise eesmärgil;
+- 11) Põllumajanduse Registrite ja Informatsiooni Ametil ja Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduses nimetatud riigi sihtasutusel sama seaduse § 2 lõikes 1 nimetatud abinõude rakendamise ning eelnimetatud seaduse alusel riikliku järelevalve teostamise eesmärgil;
 
 - 12) Kaitseliidu liikmeks asuda soovija ja liikme Kaitseliidu seaduse nõuetele vastavuse kontrollimiseks;
 
@@ -34,7 +34,7 @@
 
 - 16) Politsei- ja Piirivalveametil relvaseaduses sätestatud taustakontrolli tegemiseks;
 
-- 17) Politsei- ja Piirivalveametil politsei ja piirivalve seaduse §-s 7⁵⁹, päästeseaduse §-s 43² ja päästeteenistuse seaduse §-s 7² nimetatud taustakontrolli tegemiseks.
+- 17) Politsei- ja Piirivalveametil politsei ja piirivalve seaduse §-s 7⁵⁹, päästeseaduse §-des 36¹ ja 43² ja päästeteenistuse seaduse §-s 7² nimetatud taustakontrolli tegemiseks.
 
 (2) Registri arhiivis asuvaid andmeid väljastatakse päringu alusel, milles on märgitud käesoleva seaduse § 15 lõikes 2 loetletud andmed ning viide andmete saamise õiguslikule alusele.
 
