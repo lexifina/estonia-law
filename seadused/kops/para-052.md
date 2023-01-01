@@ -48,6 +48,8 @@
 
 - 10) ülesöeldud pensionilepingu lõppemise kuupäev, kui on tegemist pensionilepingu ülesütlemisega;
 
+- 10¹) pensionimaksete peatamise ja jätkamise kuupäevad, kui tegemist on pensionimaksete peatamisega;
+
 - 11) avalduse esitamise kuupäev.
 
 (5) [Kehtetu]
