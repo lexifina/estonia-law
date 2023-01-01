@@ -16,6 +16,8 @@
 
 (8) Loaandja võib käesoleva paragrahvi lõikes 7 nimetatud tähtaega pikendada üks kord kuni 15 tööpäeva, kui taotletakse luba täiendavat ekspertiisi nõudva loomkatseprojekti läbiviimiseks või kui loomkatseprojekt hõlmab mitut valdkonda. Tähtaja pikendamisest teavitatakse loa taotlejat kirjalikult enne käesoleva paragrahvi lõikes 7 nimetatud tähtaja lõppu, põhjendades tähtaja pikendamist.
 
+(8¹) Loaandja toimetab loa andmise või sellest keeldumise otsuse loa taotlejale kätte kolme tööpäeva jooksul otsuse tegemisest arvates.
+
 (9) Loataotlust ja selle lisadokumente, loa ärakirja ja muid loomkatseprojektiga seotud dokumente säilitatakse vähemalt kolm aastat loomkatseprojekti lõpetamisest arvates.
 
 (10) Sellise loomkatseprojektiga seotud dokumente, mida on vaja järelhinnata, säilitatakse vähemalt järelhindamise lõpuni.

@@ -1,6 +1,6 @@
 # § 45¹. Loomkatseprojekti hindamine
 
-(1) Luba antakse üksnes sellise loomkatseprojekti läbiviimiseks, mida on hinnatud ja millega hõlmatud katsetele on määratud raskusastmed ning millele on loomkatseprojekti loakomisjon andnud positiivse hinnangu.
+(1) Luba antakse üksnes sellise loomkatseprojekti läbiviimiseks, mida on hinnatud ja millega hõlmatud katsetele on määratud raskusastmed ning millele on loomkatseprojekti hindamiskomisjon andnud positiivse hinnangu.
 
 (2) Loomkatseprojekti hinnatakse projekti liigile sobiva üksikasjalikkusega, kontrollides, kas:
 

@@ -23,3 +23,7 @@
 (11) Käesoleva seaduse alusel enne 2019. aasta 1. jaanuari antud katseloomade kasvatamise, katseloomadega varustamise ja katseloomade kasutamise tegevusload kehtivad nendes märgitud tähtaja lõpuni.
 
 (12) Käesoleva seaduse §-s 4¹ sätestatud keeldu kohaldatakse loomapidajate suhtes alates 2026. aasta 1. jaanuarist.
+
+(13) Käesoleva seaduse alusel enne 2023. aasta 1. jaanuari loomkatseprojekti läbiviimiseks antud luba kehtib kuni selle loa tähtaja möödumiseni, kehtivuse kaotamiseni või kehtetuks tunnistamiseni käesolevas seaduses sätestatud korras.
+
+(14) Loaomanik, kellele on järelhindamise vajadusega loomkatseprojekti läbiviimiseks antud luba enne 2023. aasta 1. jaanuari, ja nimetatud loomkatseprojekti ei ole järelhinnatud enne sama tähtpäeva, koostab loomkatse järelhindamise vormikohase protokolli ning esitab selle Põllumajandus- ja Toiduametile kuue kuu jooksul loomkatseprojekti lõpetamisest arvates.
