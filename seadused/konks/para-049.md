@@ -10,4 +10,4 @@
 
 (4) Rahandusministeerium edastab käesoleva paragrahvi lõikes 2 nimetatud aruanded elektrooniliselt Eesti Vabariigi Alalisele Esindusele Euroopa Liidu juures, kes edastab need Euroopa Komisjonile hiljemalt 30. juunil või komisjoni määratud tähtpäevaks.
 
-(5) Rahandusministeerium esitab Eestis antud riigiabi ja vähese tähtsusega abi kohta ülevaate Vabariigi Valitsusele üks kord aastas.
+(5) Rahandusministeerium esitab Eestis antud riigiabi ja vähese tähtsusega abi kohta ülevaate Vabariigi Valitsusele üks kord aastas. Ülevaates ei kajastata riigiabi, mis on vastavalt käesoleva seaduse § 34² lõikes 1 nimetatud grupierandi määrusele grupierandi teatise esitamise kohustusest vabastatud.

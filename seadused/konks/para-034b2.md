@@ -27,3 +27,5 @@
 - 3) esitatud teabes esineb puudusi.
 
 (8) Grupierandi teatis peab olema Euroopa Komisjonile edastatud 20 tööpäeva jooksul individuaalse riigiabi andmisest või abikava rakendamisest arvates.
+
+(9) Käesoleva paragrahvi lõigetes 2¹, 3 ja 7–8 sätestatut ei kohaldata grupierandiga hõlmatud riigiabile, mis on vastavalt lõikes 1 nimetatud grupierandi määrusele grupierandi teatise esitamise kohustusest vabastatud.
