@@ -10,7 +10,7 @@
 
 - 3) vajalike andmete kogumine veterinaaria valdkonna paremaks korraldamiseks;
 
-- 4) veterinaarteenuse osutamise käigus ravimite vastutustundlik kasutamine.
+- 4) veterinaarteenuse osutamise käigus ravimite vastutustundlik väljakirjutamine, väljastamine ja kasutamine.
 
 (3) Veterinaararstide registri vastutav töötleja on Põllumajandus- ja Toiduamet.
 
@@ -30,7 +30,7 @@
 
 - 5) toimingute registreerimise andmed.
 
-(7) Veterinaararstide registrisse kogutakse andmeid loomahaiguste ennetamiseks ja raviks välja kirjutatud ravimite ning veterinaarteenuse osutamise käigus kasutatud ravimite kohta.
+(7) Veterinaararstide registrisse kogutakse andmeid loomahaiguste ennetamiseks ja raviks välja kirjutatud ravimite ning veterinaarteenuse osutamise käigus väljastatud ja kasutatud ravimite kohta.
 
 (8) Veterinaararstide registrisse kantud andmetel on informatiivne tähendus. Veterinaararstide registri digitaalsesse andmebaasi kantud käesoleva paragrahvi lõike 6 kohaselt veterinaararsti kohta kogutud andmeid säilitatakse arhiivis viis aastat kutsetegevuse loa andmisest keeldumise või kehtetuks tunnistamise otsuse tegemisest või loa kehtetuks muutumisest arvates. Logisid säilitatakse veterinaararstide registri põhimääruses sätestatu kohaselt.
 
