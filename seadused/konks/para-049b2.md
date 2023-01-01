@@ -12,8 +12,10 @@
 
 (3) Riigiabi ja vähese tähtsusega abi andjad on kohustatud registrile esitama andmed kogu nende poolt antava riigiabi ja vähese tähtsusega abi kohta.
 
-(3¹) Maaeluministeerium esitab registrile maaelu ja põllumajandusturu korraldamise seaduse § 20 lõikes 1³ ja kalandusturu korraldamise seaduse § 46 lõikes 3¹ nimetatud abi andjate kavandatava vähese tähtsusega abi summa nimetatud seadustes sätestatud korras.
+(3¹) Maaeluministeerium esitab registrile maaelu ja põllumajandusturu korraldamise seaduse § 20 lõikes 1³ ning kalandusturu korraldamise seaduse § 64 lõikes 4 nimetatud abi andjate kavandatava vähese tähtsusega abi summa nimetatud seadustes sätestatud korras.
 
 (3²) Rahandusministeerium esitab registri alusel andmed antud riigiabi kohta Euroopa Komisjoni loodud läbipaistvusmoodulisse (Transparency Award Module) komisjoni nõutud ulatuses.
 
 (4) Käesoleva paragrahvi lõigetes 3 ja 3² sätestatut ei kohaldata käesoleva seaduse § 30 lõike 3 punktides 2 ja 3 nimetatud riigiabi suhtes, välja arvatud juhul, kui seda abi antakse käesoleva seaduse §-des 34¹ ja 34² sätestatud juhtudel.
+
+(5) Käesoleva paragrahvi lõikes 3 sätestatut ei kohaldata grupierandiga hõlmatud riigiabile, mis on vastavalt käesoleva seaduse § 34² lõikes 1 nimetatud grupierandi määrusele grupierandi teatise esitamise kohustusest vabastatud.
