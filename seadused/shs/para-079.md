@@ -16,7 +16,7 @@
 
 (3) Sotsiaalkindlustusamet jätkab erihoolekandeteenuse osutajale selle teenuse osutamise eest, mida isik on õigustatud saama, riigieelarvest makstava tasu maksmist juhul, kui:
 
-- 1) isik ei kasuta erihoolekandeteenust kuni kaks kuud järjest – aja eest, millal isik teenust ei kasutanud, kuid kõige rohkem kahe kuu ulatuses ühe kalendriaasta jooksul;
+- 1) isik ei kasuta erihoolekandeteenust kuni kaks kuud järjest – aja eest, millal isik teenust ei kasutanud, kuid kõige rohkem nelja kuu ulatuses ühe kalendriaasta jooksul;
 
 - 2) isik ei kasuta erihoolekandeteenust rohkem kui kuus kuud järjest statsionaarse tervishoiuteenuse saamise tõttu – statsionaarse tervishoiuteenuse saamise aja jooksul, kuid kõige rohkem kuue kuu ulatuses ühe kalendriaasta jooksul;
 

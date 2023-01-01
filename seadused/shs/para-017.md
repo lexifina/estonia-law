@@ -4,4 +4,4 @@
 
 (2) Koduteenuse osutamisel abistatakse isikut toimingutes, mida isik terviseseisundist, tegevusvõimest või elukeskkonnast tulenevatel põhjustel ei suuda sooritada kõrvalabita, kuid mis on vajalikud kodustes tingimustes elamiseks, nagu kütmine, toiduvalmistamine, eluruumi ja riiete korrastamine ning väljaspool eluruumi toiduainete ja majapidamistarvete ostmine ja muu asjaajamine.
 
-(3) Vabariigi Valitsus või tema volitusel valdkonna eest vastutav minister võib kehtestada määrusega täpsustatud nõuded koduteenuse eesmärgile ja selle sisule, sealhulgas tegevustele, mis on vajalikud teenuse eesmärgi saavutamiseks.
+(3) Valdkonna eest vastutav minister võib kehtestada määrusega täpsustatud nõuded koduteenuse eesmärgile ja selle sisule, sealhulgas tegevustele, mis on vajalikud teenuse eesmärgi saavutamiseks.

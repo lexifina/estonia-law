@@ -6,4 +6,4 @@
 
 (3) Lapsele tugiisikuteenuse osutamise eesmärk on koostöös last kasvatava isikuga lapse arengu toetamine, sealhulgas vajaduse korral puudega lapse puhul hooldustoimingute sooritamine. Tugiisik abistab last arendavates tegevustes, juhendab ja motiveerib igapäevaelus toime tulema, abistab suhtlemisel perekonnaliikmetega või väljaspool kodu.
 
-(4) Vabariigi Valitsus või tema volitusel valdkonna eest vastutav minister võib kehtestada määrusega täpsustatud nõuded tugiisikuteenuse eesmärgile ja selle sisule, sealhulgas tegevustele, mis on vajalikud teenuse eesmärgi saavutamiseks.
+(4) Valdkonna eest vastutav minister võib kehtestada määrusega täpsustatud nõuded tugiisikuteenuse eesmärgile ja selle sisule, sealhulgas tegevustele, mis on vajalikud teenuse eesmärgi saavutamiseks.

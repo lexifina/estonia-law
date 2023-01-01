@@ -6,4 +6,4 @@
 
 (3) Teenuse osutamisel ööpäevaringselt tagab teenuseosutaja teenuse saajale lisaks käesoleva paragrahvi lõikes 2 nimetatud toimingutele ka majutamise ja toitlustamise.
 
-(4) Vabariigi Valitsus või tema volitusel valdkonna eest vastutav minister võib kehtestada määrusega täpsustatud nõuded väljaspool kodu osutatavale üldhoolduse eesmärgile ja selle sisule, sealhulgas tegevustele, mis on vajalikud teenuse eesmärgi saavutamiseks.
+(4) Valdkonna eest vastutav minister võib kehtestada määrusega täpsustatud nõuded väljaspool kodu osutatavale üldhoolduse eesmärgile ja selle sisule, sealhulgas tegevustele, mis on vajalikud teenuse eesmärgi saavutamiseks.
