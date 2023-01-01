@@ -2,7 +2,9 @@
 
 (1) Luba antakse taotletud tingimustel kuni viieks aastaks ja see kehtib kuni tähtaja möödumiseni, loa kehtivuse kaotamiseni või loa kehtetuks tunnistamiseni.
 
-(1¹) Nende loomkatseprojektide, mille läbiviimiseks on antud luba, mittetehnilised kokkuvõtted avaldatakse Maaeluministeeriumi veebilehel. Samuti avaldatakse Maaeluministeeriumi veebilehel igal aastal käesoleva seaduse § 44 lõike 6 kohaselt esitatud protokollide põhjal kogutav statistiline teave, mis käsitleb katseloomade kasutamist loomkatsetes, sealhulgas teave loomkatsete tegeliku raskusastme kohta ning loomkatsetes kasutatavate ahviliste päritolu ja liikide kohta.
+(1¹) Kui loomkatseprojekti läbiviimiseks on antud luba, avaldatakse loomkatseprojekti mittetehniline kokkuvõte Euroopa Komisjoni loodud keskses andmebaasis.
+
+(1²) Maaeluministeeriumi veebilehel avaldatakse igal aastal käesoleva seaduse § 44 lõike 6 kohaselt esitatud protokollide põhjal kogutav statistiline teave, mis käsitleb katseloomade kasutamist loomkatsetes, sealhulgas teave loomkatsete tegeliku raskusastme kohta ning loomkatsetes kasutatavate ahviliste päritolu ja liikide kohta.
 
 (2) Luba kaotab kehtivuse füüsilisest isikust loaomaniku surma või juriidilisest isikust loaomaniku lõppemise korral.
 
