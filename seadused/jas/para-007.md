@@ -8,7 +8,7 @@
 
 - 3) vastuluure teostamine oma teenistujate, koostööle kaasatud isikute ja valduse kaitseks;
 
-- 4) elektroonilise teabeturbe ning eriside korraldamine ja kontrollimine.
+- 4) elektroonilise teabeturbe korraldamine ja kontrollimine.
 
 - 5) [Kehtetu]
 
@@ -16,4 +16,4 @@
 
 (2¹) Kaitseväeluure teostamisel osutab Välisluureamet ametiabi Kaitseväele.
 
-(3) Eriside korraldamiseks võib Välisluureamet sõlmida halduslepingu ettevõtjaga, kellel on õigusaktides sätestatud korras õigus osutada elektroonilise side teenust ja täiesti salajase taseme riigisaladuse töötlemisluba.
+(3) [Kehtetu]

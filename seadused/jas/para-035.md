@@ -1,17 +1,29 @@
-# § 35. Tulirelva kasutamine
+# § 35. Julgeolekuasutuse ametniku erivahendid ja relvad ning nende kasutamine
 
-(1) Julgeolekuasutuse ametnikul on õigus kanda tulirelva ja kasutada seda äärmise abinõuna, kui teisiti ei ole elu või tervist ohtu panemata võimalik täita temale pandud teenistusülesandeid:
+(1) Julgeolekuasutuse ametnikule lubatud erivahendid on:
 
-- 1) kuritegeliku ründe tõkestamisel, kui ohus on teise inimese või julgeolekuasutuse ametniku enda elu;
+- 1) käerauad;
 
-- 2) relvastatud isiku relvitustamisel ja kinnipidamisel;
+- 2) sidumisvahend;
 
-- 3) julgeolekuasutuse ametnikule grupiviisilise või relvastatud kallaletungi tõrjumisel.
+- 3) teenistusloom.
 
-(2) Tulirelva ei tohi kasutada:
+(2) Julgeolekuasutuse ametnikule lubatud relvad on:
 
-- 1) lapse, vanuri ega ilmse raseduse tunnusega naise vastu, välja arvatud temapoolse relvastatud ründe või grupiviisilise ründe tõrjumiseks või tõkestamiseks või tema relvitustamiseks;
+- 1) tulirelv;
 
-- 2) välisriigi diplomaatilises või konsulaaresinduses ega rahvusvahelise leppe alusel puutumatust omava esinduse hoones, ruumis ega territooriumil, samuti diplomaatilist puutumatust omava sõiduki suhtes, välja arvatud selle esinduse juhi nõusolekul või muu rahvusvahelise kokkuleppega ettenähtud juhul;
+- 2) gaasirelv;
 
-- 3) ehitises ega ruumis, kus toodetakse või hoitakse lõhkeainet või kergesti süttivat või mürgist ainet, mis tulirelva kasutamisel võib ohustada isiku elu või tervist.
+- 3) külmrelv;
+
+- 4) elektrišokirelv.
+
+(3) Julgeolekuasutuse ametnik võib kasutada erivahendit ja relva, kui ta on läbinud sellekohase väljaõppe:
+
+- 1) vahetu sunni kohaldamiseks;
+
+- 2) ohu tõrjumiseks käesoleva paragrahvi lõigetes 4 ja 5 sätestatud tingimustel.
+
+(4) Julgeolekuasutuse ametnikul on õigus kasutada olulise ja kõrgendatud ohu tõrjumiseks erivahendit, gaasirelva ja külmrelva ning kõrgendatud ohu tõrjumiseks tulirelva ja elektrišokirelva, kui ohu tõrjumine muu, isikut vähem kahjustava vahendiga ei ole võimalik või ei ole õigel ajal võimalik, ning arvestusega, et erivahendi või relva kasutamisel tehakse kõik võimalik, et sellega ei seataks ohtu muud kaalukat hüvet.
+
+(5) Tulirelva ja elektrišokirelva võib isiku suhtes kasutada ainult tema ründamis-, vastupanu- või põgenemisvõimetuks muutmiseks äärmise abinõuna juhul, kui see on vajalik, et tõrjuda vahetu oht julgeolekuasutuse ametniku või teise isiku elule või kehalisele puutumatusele ning kui seda eesmärki ei ole võimalik saavutada sama relva kasutamisega looma ega asja vastu või füüsilise jõu või erivahendi kasutamisega.
