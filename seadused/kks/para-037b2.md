@@ -18,4 +18,4 @@
 
 (5) Teeseldava isiku, struktuuriüksuse, organi või äriühingu filiaali nimel tehtud tehing loetakse Kaitseväe tehtud tehinguks.
 
-(6) Kaitseväe juhataja esitab iga kuue kuu järel valdkonna eest vastutavale ministrile teavet käesoleva paragrahvi lõikes 1 nimetatud eraõigusliku juriidilise isiku, tema struktuuriüksuse või organi või äriühingu filiaali tegevuse kohta.
+(6) [Kehtetu]

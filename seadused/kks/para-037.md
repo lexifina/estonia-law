@@ -1,6 +1,6 @@
-# § 37. Kaitseväe volitused kaitseväeluure teostamisel
+# § 37. Kaitseväe volitused teabe kogumisel
 
-(1) Kaitseväel on õigus kaitseväeluure teostamiseks koguda ja töödelda:
+(1) Kaitseväel on õigus kaitseväeluure teostamiseks ning relvastatud vastupanu ettevalmistamiseks ja korraldamiseks koguda ja töödelda:
 
 - 1) väljaspool üldkasutatavat Eesti Vabariigi territooriumil asuvat elektroonilise side võrku edastatavaid või levivaid signaale;
 
@@ -14,7 +14,7 @@
 
 (1¹) Füüsilisel isikul ja eraõiguslikul juriidilisel isikul on õigus keelduda Kaitseväele teabe andmisest.
 
-(2) Kaitseväel on õigus kaitseväeluure teostamiseks lisaks käesoleva paragrahvi lõikes 1 sätestatule:
+(2) Kaitseväel on õigus kaitseväeluure teostamiseks ning relvastatud vastupanu ettevalmistamiseks ja korraldamiseks lisaks käesoleva paragrahvi lõikes 1 sätestatule:
 
 - 1) rahvusvahelise sõjalise operatsiooni piirkonnas isikuid küsitleda ja varjatult jälgida, kaasata isikut salajasse koostöösse, kasutada variandmeid ja konspiratsioonivõtteid, sealhulgas teeselda eraõiguslikku juriidilist isikut, tema struktuuriüksust või organit või äriühingu filiaali ning kasutada variisikut;
 
@@ -26,8 +26,18 @@
 
 (2²) Variandmete ja konspiratsioonivõtete kasutamise eesmärk on varjata andmesubjekti eest toimingu tegijaid, toimingu eesmärki, õiguste ja kohustuste ning kasutatava kinnis- ja vallasasja kuuluvust.
 
-(3) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 ning lõike 2 punktis 2 nimetatud viisil võivad teavet koguda üksnes Kaitseväe põhimääruses määratud Kaitseväe struktuuriüksused.
+(3) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 ning lõike 2 punktis 2 nimetatud viisil võivad kaitseväeluure teostamiseks või relvastatud vastupanu ettevalmistamiseks ja korraldamiseks teavet koguda üksnes Kaitseväe põhimääruses määratud Kaitseväe struktuuriüksused.
 
 (4) Kaitseväe õigused taustakontrolli teostamisel sätestatakse käesoleva seaduse §-s 41⁵.
 
 (5) Kaitseväe õigused julgeolekuala kaitsel sätestatakse käesoleva seaduse §-s 54¹.
+
+(6) Kaitseväeluure teostamisel ning relvastatud vastupanu ettevalmistamisel ja korraldamisel kogub ja töötleb Kaitsevägi teavet, sealhulgas isikuandmeid, kui see on vajalik kaitseväeluure teostamise või relvastatud vastupanu ettevalmistamise ja korraldamisega seotud ülesande täitmiseks, lähtudes järgmistest põhimõtetest:
+
+- 1) teabe kogumise ja töötlemise viis ja ulatus ning kohaldatavad korralduslikud ja tehnilised kaitsemeetmed ei kahjusta isiku põhiõigusi ülemäära, võrreldes kaitseväeluure või relvastatud vastupanu taotletava eesmärgiga;
+
+- 2) isikuandmeid töödeldakse ja säilitatakse nii kaua, kui see on vajalik kaitseväeluure teostamise või relvastatud vastupanu ettevalmistamise ja korraldamisega seotud ülesande täitmiseks ja kooskõlas kaitseväeluure tegevuse ning relvastatud vastupanu ettevalmistamise ja korraldamise eesmärgiga, ning kustutatakse, kui töötlemise vajadus lõppeb;
+
+- 3) isikuandmeid kogutakse ja töödeldakse viisil, mis tagab nende turvalisuse, sealhulgas kaitseb loata või ebaseadusliku töötlemise eest ning juhusliku kadumise, hävimise või kahjustumise eest, rakendades asjakohaseid tehnilisi või korralduslikke meetmeid.
+
+(7) Kaitsevägi kasutab ainult kaitseväeluure teostamise ning relvastatud vastupanu ettevalmistamise ja korraldamisega seotud ülesande täitmiseks vajalikke abinõusid või õigusi. Mitme võimaliku abinõu olemasolul kasutab ta sellist, mis isikute põhiõigusi seoses kaitseväeluure teostamise või relvastatud vastupanu ettevalmistamise ja korraldamisega võimalikult vähe kahjustab. Kasutada võib abinõu, mis ei kahjusta isiku põhiõigusi ülemäära, võrreldes Kaitseväe taotletava eesmärgiga.

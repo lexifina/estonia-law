@@ -8,7 +8,9 @@
 
 - 3) sõjalises operatsioonis osaleva Kaitseväe üksuse kaitseks;
 
-- 4) väljaspool Eesti Vabariigi territooriumi tegutsemiseks vajaliku teabe kogumiseks.
+- 4) väljaspool Eesti Vabariigi territooriumi tegutsemiseks vajaliku teabe kogumiseks;
+
+- 5) relvastatud vastupanu ettevalmistamiseks ja korraldamiseks.
 
 (2) Salajast koostööd tegema kaasatud isik käesoleva seaduse tähenduses on isik, kelle koostöö Kaitseväega ei ole kolmandatele isikutele teada.
 
@@ -36,6 +38,6 @@
 
 (6¹) Kui isik salajase koostööga seotud ülesande täitmisel hukkub või isikul tuvastatakse salajase koostööga seotud ülesande täitmise tõttu saadud tervisekahjustuse tagajärjel ajutine või püsiv töövõimetus, maksab riik hüvitist samadel alustel ja korras, mis on ette nähtud hüvitise maksmisel kaitseväeteenistuse seaduse §-des 196 ja 197 sätestatud juhtudel.
 
-(6²) Kui käesoleva paragrahvi lõikes 6¹ nimetatud juhul tervisekahjustuse saanud isiku töövõimet ei ole kaitseväeteenistuse seaduse §-des 196 ja 197 sätestatud alustel ja korras võimalik hinnata või see kujutab ohtu koostöö salajasuse säilimisele või salajase kaastöötaja või tema pereliikmete elule ja tervisele, lähtutakse hüvitise maksmisel riigikaitseseaduse § 32 alusel kehtestatud kahjunõude menetlemise korrast.
+(6²) Kui käesoleva paragrahvi lõikes 6¹ nimetatud juhul tervisekahjustuse saanud isiku töövõimet ei ole kaitseväeteenistuse seaduse §-des 196 ja 197 sätestatud alustel ja korras võimalik hinnata või see kujutab ohtu koostöö salajasuse säilimisele või salajase kaastöötaja või tema pereliikmete elule ja tervisele, lähtutakse hüvitise maksmisel riigikaitseseaduse § 87⁵ alusel kehtestatud kahjunõude menetlemise korrast.
 
-(7) Kui isik salajase koostööga seotud ülesande täitmisel rahvusvahelise sõjalise operatsiooni piirkonnas hukkub või saab tervisekahjustuse, lähtutakse hüvitise maksmisel riigikaitseseaduse § 32 alusel kehtestatud kahjunõude menetlemise korrast.
+(7) Kui isik salajase koostööga seotud ülesande täitmisel rahvusvahelise sõjalise operatsiooni piirkonnas hukkub või saab tervisekahjustuse, lähtutakse hüvitise maksmisel riigikaitseseaduse § 87⁵ alusel kehtestatud kahjunõude menetlemise korrast.

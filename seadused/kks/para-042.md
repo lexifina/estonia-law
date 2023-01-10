@@ -4,6 +4,6 @@
 
 (2) Julgeolekuasutuste seaduse § 9 lõikes 2 nimetatud riigi julgeolekuteabe kogumise ja analüüsimise kavas sätestatakse Kaitseväele kaitseväeluure teostamisel esitatavad ülesanded ja kogutava teabe kava selle olulisuse järgi.
 
-(3) Riigikogu julgeolekuasutuste järelevalve komisjonil on julgeolekuasutuste seaduse § 36 lõigetes 3 ja 5–7 sätestatud õigused ja kohustused järelevalveks kaitseväeluure teostamise üle.
+(3) Riigikogu julgeolekuasutuste järelevalve komisjonil on julgeolekuasutuste seaduse § 36 lõigetes 3 ja 5–7 sätestatud õigused ja kohustused järelevalveks kaitseväeluure teostamise üle ning koos Riigikogu riigikaitsekomisjoniga relvastatud vastupanu ettevalmistamise ja korraldamise üle.
 
-(4) Käesoleva seaduse § 37 lõike 2 punktis 2 sätestatud kaitseväeluure volituse kasutamisest teavitatakse riigikaitse valdkonna eest vastutavat ministrit tema kehtestatud korras.
+(4) [Kehtetu]
