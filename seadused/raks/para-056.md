@@ -1,6 +1,6 @@
 # § 56. Õigus saada ajutise töövõimetuse hüvitist
 
-(1) Õigus saada haigushüvitist tekib töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse üheksandast päevast alates, kui käesolevas seaduses ei ole sätestatud teisiti.
+(1) Õigus saada haigushüvitist tekib töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse kuuendast päevast alates, kui käesolevas seaduses ei ole sätestatud teisiti.
 
 (1¹) Kui haigushüvitise maksmise kohustuse aluseks on töötaja ajutine keeldumine tööülesannete täitmisest töölepingu seaduse § 18 lõike 2 alusel või käesoleva seaduse § 5 lõike 2 punktis 2 nimetatud isiku ajutiselt teenistuskohustuste täitmisest vabastamine avaliku teenistuse seaduse § 48 lõike 2 alusel, siis arvutatakse hüvitist teisest päevast, millal töötaja või käesoleva seaduse § 5 lõike 2 punktis 2 nimetatud isik keeldus tööülesannete ajutisest täitmisest või vabastati ajutiselt teenistuskohustuste täitmisest.
 
