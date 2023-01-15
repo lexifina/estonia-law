@@ -22,4 +22,6 @@
 
 - 3) müügijärgne hooldus ja tehniline abi ning tarne- ja paigaldustingimused.
 
-(9) Hankija määrab riigihanke alusdokumentides suhtelise osakaalu, mille ta igale valitud pakkumuste hindamise kriteeriumile pakkumuste majandusliku soodsuse hindamiseks annab.
+(9) Hankija määrab riigihanke alusdokumentides suhtelise osakaalu, mille ta igale valitud pakkumuste hindamise kriteeriumile pakkumuste majandusliku soodsuse hindamiseks annab. Osakaalusid võib väljendada asjakohase maksimaalse vahemikuna.
+
+(10) Kui pakkumuste hindamise kriteeriumide osakaalude määramine ei ole objektiivsetel riigihanke alusdokumentides kirjeldatud põhjustel võimalik, esitab hankija kriteeriumid tähtsuse vähenemise järjekorras.
