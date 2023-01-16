@@ -12,7 +12,7 @@
 
 - 4) riigilõivu tasumist tõendav dokument;
 
-- 5) volikiri, kui taotlejal on esindaja.
+- 5) volikiri, kui taotlejatel on ühine esindaja ja geograafilise tähise registreerimise avaldusele ei ole alla kirjutanud kõik taotlejad.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud tõendi väljastamiseks pädevate Eesti ametiasutuste loetelu ja tõendi väljastamise korra kinnitab Vabariigi Valitsus.
 

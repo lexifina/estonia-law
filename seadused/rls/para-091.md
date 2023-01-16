@@ -1,6 +1,6 @@
 # § 91. Rahvusvahelise registreerimise taotluse esitamine
 
-(1) Kaubamärgi või kollektiivkaubamärgi rahvusvahelise registreerimise taotluse Patendiametile esitamise eest tasutakse riigilõivu rahvusvahelises kaupade ja teenuste klassifikatsioonis toodud kaupade või teenuste klassi järgi:
+(1) Kaubamärgi, kollektiivkaubamärgi ja sertifitseerimismärgi rahvusvahelise registreerimise taotluse Patendiametile esitamise eest tasutakse riigilõivu rahvusvahelises kaupade ja teenuste klassifikatsioonis toodud kaupade või teenuste klassi järgi:
 
 - 1) ühe klassi kohta 45 eurot;
 

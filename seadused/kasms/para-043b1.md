@@ -14,6 +14,8 @@
 
 - 4) patendivoliniku ees- ja perekonnanimi, kui taotlus esitatakse patendivoliniku kaudu;
 
+- 4¹) ühise esindaja ees- ja perekonnanimi, juriidilise isiku korral nimi, kui taotlus esitatakse ühise esindaja kaudu;
+
 - 5) avaliku lihtlitsentsi registreerimise sooviavaldus;
 
 - 6) litsentsi kehtivusaeg;
@@ -24,7 +26,7 @@
 
 - 9) taotleja allkiri ja kuupäev.
 
-(4) Avaliku lihtlitsentsi registreerimise avaldusele lisatakse volikiri, kui see esitatakse patendivoliniku kaudu.
+(4) Avaliku lihtlitsentsi registreerimise avaldusele lisatakse volikiri, kui see esitatakse ühise esindaja kaudu.
 
 (5) Kui avaliku lihtlitsentsi registreerimise avaldus vastab nõuetele, teeb Patendiamet registrisse avaliku lihtlitsentsi andmete kande ja avaldab sellekohase teate Patendiameti ametlikus väljaandes.
 
@@ -48,7 +50,7 @@
 
 - 9) taotleja allkiri ja kuupäev.
 
-(7) Avaliku lihtlitsentsi saamise avaldusele lisatakse volikiri, kui see esitatakse patendivoliniku kaudu.
+(7) [Kehtetu]
 
 (8) Kui avaliku lihtlitsentsi saamise avaldus vastab nõuetele, teeb Patendiamet registrisse avaliku lihtlitsentsi andmise kohta litsentsisaaja andmete kande, avaldab sellekohase teate Patendiameti ametlikus väljaandes ja teatab kasuliku mudeli omanikule kirjalikult litsentsisaaja andmed. Litsentsisaaja andmete kande tegemist registrisse käsitatakse õiguslikult kasuliku mudeli omaniku ja litsentsisaaja vahel käesoleva paragrahvi 3. lõike punktide 6 ja 7 alusel kehtestatud tingimusi sisaldava litsentsilepingu sõlmimisena.
 

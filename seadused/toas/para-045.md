@@ -6,4 +6,4 @@
 
 (3) Kui apellatsioonikomisjoni esimees leiab, et kaebuses või avalduses on kõrvaldatavaid puudusi, teatatakse sellest viivitamata kaebajale või avalduse esitajale kirjalikult ning määratakse kuni ühe kuu pikkune mõistlik tähtaeg puuduste kõrvaldamiseks. Kõrvaldatavaks puuduseks käesoleva lõike tähenduses on muu hulgas riigilõivu tasumata jätmine ja esindaja puudumine, kui see on nõutav.
 
-(4) Kaebaja või avalduse esitaja põhjendatud kirjaliku avalduse alusel võib apellatsioonikomisjoni esimees pikendada puuduste kõrvaldamise tähtaega.
+(4) Kaebaja või avalduse esitaja põhjendatud kirjalikku taasesitamist võimaldavas vormis esitatud avalduse alusel võib apellatsioonikomisjoni esimees pikendada puuduste kõrvaldamise tähtaega.

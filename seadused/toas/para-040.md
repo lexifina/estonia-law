@@ -6,7 +6,7 @@
 
 (2) Valdkonna eest vastutav minister kehtestab apellatsioonikomisjoni põhimääruse, millega sätestatakse:
 
-- 1) kaebuse või vaidlustusavalduse esitamise kord,
+- 1) kaebuse või avalduse esitamise kord,
 
 - 2) apellatsioonikomisjoni töökord ja
 

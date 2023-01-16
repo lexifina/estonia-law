@@ -4,7 +4,7 @@
 
 (1¹) Apellatsioonikomisjon teeb otsused:
 
-- 1) kolmeliikmelise koosseisu otsusena lõppmenetluses;
+- 1) koosseisu otsusena lõppmenetluses;
 
 - 2) käesoleva seadusega ettenähtud juhul apellatsioonikomisjoni esimehe või koosseisu eesistuja ainuisikulise otsusena.
 

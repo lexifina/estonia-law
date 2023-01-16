@@ -4,7 +4,7 @@
 
 (2) Kaebus või avaldus loetakse tagasivõetuks, kui kaebaja või avalduse esitaja jätab käesoleva seaduse § 45 lõigetes 3 ja 4 sätestatud tähtaja jooksul vastamata.
 
-(3) Kaebus või avaldus lükatakse apellatsioonikomisjoni esimehe ainuisikulise otsusega tagasi ja otsuse ärakiri saadetakse viivitamata kaebuse või avalduse esitajale, kui:
+(3) Kaebus või avaldus lükatakse apellatsioonikomisjoni esimehe ainuisikulise otsusega tagasi, kui:
 
 - 1) see ei kuulu apellatsioonikomisjoni pädevusse;
 

@@ -8,7 +8,7 @@
 
 - 1) riigi nimetus – Eesti Vabariik;
 
-- 2) riigi vapp – Eesti väike riigivapp;
+- 2) riigi vapp – Eesti Vabariigi väike riigivapp;
 
 - 3) patendikirja number;
 

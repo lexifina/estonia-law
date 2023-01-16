@@ -6,8 +6,10 @@
 
 (3) [Kehtetu]
 
-(4) Eelmenetluse käigus teeb apellatsioonikomisjoni otsused apellatsioonikomisjoni koosseisu eesistuja ainuisikuliselt, kui käesolevas seaduses ei ole sätestatud teisiti. Otsus edastatakse viivitamata menetlusosalistele.
+(4) Eelmenetluse käigus teeb apellatsioonikomisjoni otsused apellatsioonikomisjoni koosseisu eesistuja ainuisikuliselt, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(5) Kui käesolevas seaduses ei ole sätestatud teisiti, võib apellatsioonikomisjoni koosseisu eesistuja menetlusosalise põhjendatud kirjaliku avalduse alusel pikendada menetlusosalisele seadusest tulenevat või apellatsioonikomisjoni antud menetlustähtaega.
+(5) Kui käesolevas seaduses ei ole sätestatud teisiti, võib apellatsioonikomisjoni koosseisu eesistuja menetlusosalise põhjendatud kirjalikku taasesitamist võimaldavas vormis esitatud avalduse alusel pikendada menetlusosalisele seadusest tulenevat või apellatsioonikomisjoni antud menetlustähtaega.
 
-(6) Menetlusosalisele seadusest tuleneva või apellatsioonikomisjoni antud menetlustähtaja möödumise korral võib apellatsioonikomisjoni koosseisu eesistuja selle menetlusosalise kirjaliku avalduse alusel ennistada, kui tähtaja möödalaskmine on tingitud mõjuvast põhjusest ning ennistamisavaldus esitatakse kahe kuu jooksul tähtaja lõpust arvates ja menetlusosaline teeb tegemata jäänud menetlustoimingu kahe kuu jooksul pärast seda, kui tähtaja järgimata jätmise põhjus on ära langenud.
+(6) Menetlusosalisele seadusest tuleneva või apellatsioonikomisjoni antud menetlustähtaja möödumise korral võib apellatsioonikomisjoni koosseisu eesistuja selle menetlusosalise kirjalikku taasesitamist võimaldavas vormis esitatud avalduse alusel ennistada, kui tähtaja möödalaskmine on tingitud mõjuvast põhjusest ning ennistamisavaldus esitatakse kahe kuu jooksul tähtaja lõpust arvates ja menetlusosaline teeb tegemata jäänud menetlustoimingu kahe kuu jooksul pärast seda, kui tähtaja järgimata jätmise põhjus on ära langenud.
+
+(7) Koosseisu eesistuja äraolekul asendab teda apellatsioonikomisjoni teine alaline liige.

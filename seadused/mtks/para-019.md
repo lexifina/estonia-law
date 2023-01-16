@@ -8,7 +8,7 @@
 
 - 3) riigilõivu tasumist tõendav dokument;
 
-- 4) volikiri, kui registreerimistaotlus esitatakse patendivoliniku kaudu või kui taotlejatel on ühine esindaja.
+- 4) volikiri, kui taotlejatel on ühine esindaja ja mikrolülituse topoloogia registreerimise avaldusele ei ole alla kirjutanud kõik taotlejad.
 
 (2) Registreerimistaotlusele võib lisada ka muid dokumente, mis mikrolülituse topoloogia registreerimise taotleja (edaspidi taotleja) arvates on vajalikud.
 

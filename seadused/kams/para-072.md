@@ -26,7 +26,7 @@
 
 (12) Otsuse tegemisel Patendiameti menetluses oleva taotluse kohta, mis on esitatud pärast 2004. aasta 1. maid ja mille kohta ei ole enne 2019. aasta 1. aprilli tehtud kaubamärgi registreerimise või registreerimisest keeldumise otsust, kohaldatakse taotluse esitamise ajal kehtinud kaubamärgi registreerimisest keeldumise aluseid ja selle menetlemisel lähtutakse menetlustoimingu tegemise ajal kehtivast menetlusnormist.
 
-(13) Kui kaubamärgi registreerimise otsus on tehtud enne 2019. aasta 1. aprilli, võib asjast huvitatud isik vaidlustada taotleja õiguse kaubamärgile käesoleva seaduse § 41 lõike 2 järgi ka § 9 lõikes 1 sätestatud õiguskaitset välistava asjaolu olemasolul.
+(13) Kui kaubamärgi registreerimise otsus on tehtud enne 2019. aasta 1. aprilli, võib asjast huvitatud isik vaidlustada taotleja õiguse kaubamärgile käesoleva seaduse § 41 lõigete 2 ja 5 järgi ka § 9 lõikes 1 sätestatud õiguskaitset välistava asjaolu olemasolul.
 
 (14) Patendiameti tehtud otsuse peale esitatud kaebuse või vaidlustusavalduse lahendamisel ning otsuse tühistamise korral uue otsuse tegemisel taotluse kohta, mis on esitatud enne 2019. aasta 1. aprilli ja mille kohta on tehtud otsus pärast 2004. aasta 1. maid, kohaldatakse taotluse esitamise ajal kehtinud kaubamärgi registreerimisest keeldumise aluseid ja lähtutakse asja menetlemise ajal kehtivast menetlusnormist.
 
