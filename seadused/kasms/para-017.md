@@ -14,7 +14,7 @@
 
 (2) Registreerimistaotlusele lisatakse järgmised dokumendid:
 
-- 1) volikiri, kui registreerimistaotlus esitatakse patendivoliniku kaudu;
+- 1) volikiri, kui taotlejatel on ühine esindaja ja kasuliku mudeli registreerimise avaldusele ei ole alla kirjutanud kõik taotlejad;
 
 - 2) prioriteedinõuet tõendavad dokumendid, välja arvatud juhul, kui kohaldub mõni käesoleva seaduse §-s 18² sätestatud erisus.
 

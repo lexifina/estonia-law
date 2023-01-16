@@ -14,7 +14,7 @@
 
 (2) Patenditaotlusele lisatakse järgmised dokumendid:
 
-- 1) volikiri, kui patenditaotlus esitatakse patendivoliniku kaudu;
+- 1) volikiri, kui patenditaotlejatel on ühine esindaja ja patendi saamise avaldusele ei ole alla kirjutanud kõik patenditaotlejad;
 
 - 2) prioriteedinõuet tõendavad dokumendid, välja arvatud juhul, kui kohaldub mõni käesoleva seaduse §-s 20¹ sätestatud erisus;
 

@@ -6,7 +6,9 @@
 
 (2¹) Menetluse peatamise korral katkeb kõigi menetlustähtaegade kulgemine ja peatamise lõppemisel algab tähtaja kulgemine täies ulatuses uuesti. Menetluse peatamise aja kestel tehtud menetlustoimingud on tühised.
 
-(3) Kaebuse või avalduse menetlus lõpetatakse apellatsioonikomisjoni koosseisu eesistuja ainuisikulise otsusega ning otsus saadetakse viivitamata kaebajale või avalduse esitajale, kui:
+(2²) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud otsuses võib apellatsioonikomisjoni koosseisu eesistuja näha ette, et otsus kuulub viivitamata täitmisele.
+
+(3) Kaebuse või avalduse menetlus lõpetatakse apellatsioonikomisjoni koosseisu eesistuja ainuisikulise otsusega, kui:
 
 - 1) kaebaja või avalduse esitaja võtab kaebuse või avalduse tagasi;
 

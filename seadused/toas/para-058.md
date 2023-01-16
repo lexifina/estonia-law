@@ -2,7 +2,7 @@
 
 (1) Apellatsioonikomisjoni koosseisu liige on kohustatud ennast taandama, kui esineb asjaolu, mis annab alust kahelda tema erapooletuses. Kui käesolevast seadusest ei tulene teisiti, kohaldatakse taandamisele haldusmenetluse seaduse §-s 10 sätestatut.
 
-(2) Kui esineb käesoleva paragrahvi lõikes 1 sätestatud taandamise alus, võib menetlusosaline nõuda kaebust või avaldust läbivaatava apellatsioonikomisjoni koosseisu liikme taandamist. Taandusavalduse võib esitada 10 päeva jooksul apellatsioonikomisjoni koosseisu teatavakstegemise päevast arvates. Taandusavalduse võib esitada ka istungi toimumise ajal, aga enne kaebuse või vaidlustusavalduse arutamise algust.
+(2) Kui esineb käesoleva paragrahvi lõikes 1 sätestatud taandamise alus, võib menetlusosaline nõuda kaebust või avaldust läbivaatava apellatsioonikomisjoni koosseisu liikme taandamist. Taandusavalduse võib esitada 10 päeva jooksul apellatsioonikomisjoni koosseisu teatavakstegemise päevast arvates. Taandusavalduse võib esitada ka istungi toimumise ajal, aga enne kaebuse või avalduse arutamise algust.
 
 (3) Taandusavalduse vaatab läbi kaebust või avaldust menetlev apellatsioonikomisjoni koosseis. Kui taandusavaldus rahuldatakse, arvab apellatsioonikomisjoni koosseisu eesistuja taandatud liikme apellatsioonikomisjoni koosseisust välja ja määrab tema asemele uue liikme. Kui liikme asendamine istungil ei ole võimalik, lükatakse istung edasi.
 

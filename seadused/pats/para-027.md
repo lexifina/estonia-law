@@ -4,6 +4,6 @@
 
 (2) Käesoleva seaduse § 48 1. lõike või § 49 1. lõike alusel avalduse esitamise korral peatatakse patenditaotluse menetlus apellatsioonikomisjoni või kohtu otsuse jõustumiseni.
 
-(3) Käesoleva paragrahvi 1. lõike kohaselt peatatud patenditaotluse menetlust jätkatakse, kui patenditaotleja esitab patenditaotluse menetluse jätkamise nõude, tõendab tähtaja eiramise tahtmatust, teeb ettenähtud toimingu ja tasub riigilõivu kahe kuu jooksul patenditaotluse menetluse peatamisest teatamise päevast arvates või peatamise teate mittesaamisel enne kuue kuu möödumist tegemata jäänud toimingu tähtpäevast.
+(3) Käesoleva paragrahvi 1. lõike kohaselt peatatud patenditaotluse menetlust jätkatakse, kui patenditaotleja esitab patenditaotluse menetluse jätkamise nõude, teeb ettenähtud toimingu ja tasub riigilõivu kahe kuu jooksul patenditaotluse menetluse peatamisest teatamise päevast arvates või peatamise teate mittesaamisel enne kuue kuu möödumist tegemata jäänud toimingu tähtpäevast.
 
 (4) Patenditaotluse menetluse peatamine ei anna õigust käesoleva seaduse §-s 42 sätestatud kehtivusaasta riigilõivu tasumise tähtaegade edasilükkamiseks või taastamiseks, kui riigilõiv jäeti ettenähtud tähtpäevaks tasumata.

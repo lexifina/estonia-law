@@ -23,3 +23,7 @@
 - 7) esindatava allkiri;
 
 - 8) volikirja väljaandmise koht ja kuupäev.
+
+(5) Patendivoliniku puhul, kes esindajana teeb geograafilise tähise registreerimise ja registreeringu jõushoidmisega seotud toiminguid, eeldatakse esindusõiguse olemasolu. Esindusõiguse olemasolus kahtlemise korral on Patendiametil või tööstusomandi apellatsioonikomisjonil õigus nõuda patendivolinikult volikirja esitamist. Volikiri tuleb esitada kahe kuu jooksul nõude esitamisest arvates. Põhjendatud taotluse alusel võib Patendiamet pikendada volikirja esitamise tähtaega üks kord ühe kuu võrra.
+
+(6) Taotleja isiklikku osavõttu geograafilise tähise registreerimise ja registreeringu jõushoidmisega seotud toiminguga seotud menetlusest ei loeta esindajast loobumiseks, kui esindatav ei ole Patendiametile kirjalikult teatanud teisiti.

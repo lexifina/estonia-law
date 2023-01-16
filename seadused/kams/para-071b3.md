@@ -14,4 +14,4 @@
 
 (5) Patendiamet teeb ekspertiisi ja menetleb muutmise taotlusi käesoleva seaduse 4. peatükis sätestatu kohaselt, arvestades Euroopa Parlamendi ja nõukogu määrusest (EL) 2017/1001 tulenevaid erisusi.
 
-(6) Käesolevas paragrahvis sätestatut kohaldatakse ka Euroopa Liidu kollektiivkaubamärgi taotluse või kollektiivkaubamärgi muutmisel riigisisese kollektiivkaubamärgi taotluseks.
+(6) Käesolevas paragrahvis sätestatut kohaldatakse ka Euroopa Liidu kollektiivkaubamärgi või sertifitseerimismärgi või nende taotluse muutmisel riigisisese kollektiivkaubamärgi või sertifitseerimismärgi taotluseks.
