@@ -48,7 +48,9 @@
 
 - 1) andmed käesoleva paragrahvi lõike 1 punktide 5, 7 ja 11 alusel isikule teenuse osutamise kohta;
 
-- 2) andmed käesoleva paragrahvi lõike 1 punktis 5 nimetatud teenust saama suunatud isiku asukoha kohta.
+- 2) andmed käesoleva paragrahvi lõike 1 punktis 5 nimetatud teenust saama suunatud isiku asukoha kohta;
+
+- 3) andmed isiku käesoleva paragrahvi lõike 6 punktis 6 nimetatud ohvriabile suunamise kohta.
 
 (5¹) Perelepitaja, kes viib riikliku perelepitusteenuse seaduse alusel läbi lepitusmenetluse, kannab sotsiaalteenuste ja -toetuste andmeregistrisse hiljemalt teenuse osutamise kuule järgneva kuu kümnendaks kuupäevaks andmed perelepitusteenuse osutamise käigus läbiviidava lepitusmenetluse kohta.
 
@@ -74,6 +76,8 @@
 
 - 4³) andmed lastekaitseseaduse § 15 lõikes 5 sätestatud ülesannete täitmisega seotud dokumentide ja menetlustoimingute kohta;
 
-- 5) riikliku perelepitusteenuse seaduses sätestatud perelepitusteenust saavate lepitusosaliste üldandmed, vaidlusest puudutatud lapse üldandmed ning andmed perelepitusteenuse osutamisega seotud dokumentide ja toimingute kohta.
+- 5) riikliku perelepitusteenuse seaduses sätestatud perelepitusteenust saavate lepitusosaliste üldandmed, vaidlusest puudutatud lapse üldandmed ning andmed perelepitusteenuse osutamisega seotud dokumentide ja toimingute kohta;
+
+- 6) andmed ohvriabile suunamise ja ohvriabi vabatahtlike kohta.
 
 (7) Eraõiguslik juriidiline isik, kellega Sotsiaalkindlustusamet on sõlminud halduslepingu välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 3¹ alusel, kannab sotsiaalteenuste ja -toetuste andmeregistrisse rahvusvahelise kaitse saanud isiku või perekonna eest sama seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed, kui selline kohustus tuleb halduslepingust.
