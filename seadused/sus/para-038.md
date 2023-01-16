@@ -4,7 +4,7 @@
 
 - 1) riiklike toetuste, pensionide, hüvitiste ning elatisabi pakkumine, määramine ja maksmine;
 
-- 2) ohvriabi, puude raskusastme tuvastamise, abivahendi-, sotsiaalse rehabilitatsiooni ja erihoolekandeteenuse korraldamine;
+- 2) ohvriabi teenuse osutamise, puude raskusastme tuvastamise, abivahendi-, sotsiaalse rehabilitatsiooni ja erihoolekandeteenuse korraldamine;
 
 - 3) ülesannete analüüsimine ja statistika tegemine.
 

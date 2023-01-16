@@ -10,7 +10,11 @@
 
 (4) Sotsiaalteenuste ja -toetuste andmeregistrisse kantud lapsendamise ning hoolduspere sooviavaldusi säilitatakse 50 aastat menetluse lõpukuupäevast arvates.
 
-(5) Pärast käesoleva paragrahvi lõigetes 2–4 nimetatud säilitamise tähtaega andmed anonüümitakse.
+(4¹) Ohvriabile suunamise andmeid säilitatakse kümme aastat viimasest andmete sissekandest arvates juhtumipõhiselt või kümme aastat isiku täisealiseks saamisest.
+
+(4²) Käesoleva paragrahvi lõikes 4¹ sätestatud säilitustähtaja lõppemisel kantakse andmed arhiivi, kus neid säilitatakse 50 aastat.
+
+(5) Pärast käesoleva paragrahvi lõigetes 2–4² nimetatud säilitamise tähtaega andmed anonüümitakse.
 
 (5¹) Käesoleva seaduse § 144 lõikes 5² nimetatud andmeid säilitatakse isikule teenuse osutamise lõpetamisest 30 kalendripäeva.
 
