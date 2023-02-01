@@ -4,7 +4,7 @@
 
 (2) Asutamislepingus tuleb märkida:
 
-- 1) asutatava mittetulundusühingu nimi, asukoht, aadress ja eesmärk;
+- 1) asutatava mittetulundusühingu nimi, asukoht ja aadress;
 
 - 2) asutajate nimed ja elu- või asukohad, samuti asutajate isiku- või registrikoodid;
 

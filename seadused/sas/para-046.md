@@ -6,9 +6,9 @@
 
 - 2) kui sihtasutuse vara on eesmärgi saavutamiseks ilmselt ebapiisav ja piisava vara omandamine lähitulevikus on ebatõenäoline;
 
-- 3) kui nõukogu ei ole teinud põhikirjas ettenähtud juhul lõpetamisotsust või juhatus ei ole esitanud seaduses ettenähtud lõpetamisavaldust;
+- 3) kui juhatus ei ole esitanud seaduses ettenähtud lõpetamisavaldust;
 
-- 3¹) kui sihtasutus ei ole nimetanud äriseadustiku § 63¹ lõikes 2 nimetatud kontaktisikut;
+- 3¹) kui sihtasutus ei ole nimetanud äriregistri seaduse § 24 2. lõikes nimetatud kontaktisikut;
 
 - 4) muudel tsiviilseadustiku üldosa seaduse §-s 40 sätestatud alustel.
 

@@ -2,7 +2,7 @@
 
 (1) Vabariigi Valitsus võib kooskõlas käesoleva seadustikuga anda käesoleva seadustiku rakendamiseks määrusi.
 
-(1¹) Vabariigi Valitsus võib kehtestada korra, mille kohaselt riigiasutused peavad kasutama äriregistri andmeid arvutivõrgu kaudu ega tohi isikutelt nõuda samade andmete esitamist. Kui haldusorgan või kohtuasutus saab äriregistri andmeid arvutivõrgu kaudu kasutada, ei kohaldata muude seaduste sätteid isiku poolt registrikaardi esitamise kohustuse kohta.
+(1¹) [Kehtetu]
 
 (2) [Kehtetu]
 

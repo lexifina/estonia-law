@@ -4,9 +4,9 @@
 
 - 1) täisühingu ärinimi;
 
-- 2) täisühingu asukoht ja aadress;
+- 2) täisühingu asukoht, aadress ja elektronposti aadress;
 
-- 2¹) täisühingu juhtimise asukoha aadress, kui see asub välisriigis;
+- 2¹) [Kehtetu]
 
 - 3) täisühingu majandusaasta algus ja lõpp;
 
@@ -14,6 +14,6 @@
 
 - 5) täisühingut esindama volitatud osanikud ja kes neist on õigustatud esindama ühingut ühiselt;
 
-- 5¹) kontaktisiku nimi või ärinimi, isiku- või registrikood ning täisühingule suunatud tahteavalduste ja täisühingu menetlusdokumentide kättetoimetamise Eesti aadress, samuti kontaktisiku elektronposti aadress;
+- 5¹) [Kehtetu]
 
 - 6) muud seaduses ettenähtud andmed.

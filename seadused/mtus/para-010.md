@@ -6,19 +6,19 @@
 
 - 2) mittetulundusühingu asukoht ja aadress;
 
-- 2¹) juhatuse asukoha aadress, kui see asub välisriigis;
+- 2¹) [Kehtetu]
 
-- 3) põhikirja kinnitamise aeg;
+- 3) põhikirja jõustumise aeg;
 
 - 3¹) majandusaasta algus ja lõpp;
 
 - 4) juhatuse liikmete nimed ja isikukoodid;
 
-- 5) juhatuse esindusõiguse erisused vastavalt käesoleva seaduse §-le 27;
+- 5) [Kehtetu]
 
-- 5¹) äriseadustiku §-s 63¹ nimetatud kontaktisiku nimi või ärinimi, isiku- või registrikood ning mittetulundusühingule suunatud tahteavalduste ja mittetulundusühingu menetlusdokumentide kättetoimetamise Eesti aadress;
+- 5¹) [Kehtetu]
 
-- 6) ühingu tähtaeg, kui mittetulundusühing on tähtajaline;
+- 6) [Kehtetu]
 
 - 7) muud seaduses sätestatud andmed.
 
@@ -26,4 +26,4 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud avaldusele tuleb lisada muutmise otsustanud üldkoosoleku või muu organi koosoleku protokoll. Muu organi koosoleku protokolli sisule kohaldatakse käesoleva seaduse § 21 lõiget 6.
 
-(4) Organi koosoleku protokolli asemel võib registripidajale esitada väljavõtte protokollist, millesse on kantud ainult registriandmete aluseks olev otsus. Väljavõttele ei pea lisama otsuse suhtes eriarvamusele jäänud isiku eriarvamust, kirjalikke ettepanekuid ja avaldusi. Protokolli väljavõte peab olema notariaalselt tõestatud, kui sama koosoleku kohta koostatud protokoll on notariaalselt tõestatud. Muus osas kohaldatakse protokolli väljavõtte sisule, allkirjastamisele ja väljavõttele lisatavatele dokumentidele vastava organi koosoleku protokolli kohta sätestatut.
+(4) [Kehtetu]

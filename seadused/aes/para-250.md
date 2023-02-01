@@ -16,7 +16,7 @@
 
 - 5¹) teave kavandatud põhitegevusala kohta;
 
-- 5²) juhatuse asukoha aadress, kui see asub välisriigis;
+- 5²) [Kehtetu]
 
 - 6) [Kehtetu]
 
@@ -26,7 +26,7 @@
 
 - 8) muud seaduses sätestatud dokumendid.
 
-(2) Mitterahalise sissemakse üleandmist aktsiaseltsile tõendavad juhatuse liikmed oma allkirjadega. Kui mitterahaliseks sissemakseks on kinnisasi või registreerimisele kuuluv vallasasi, peab avaldusele lisama väljavõtte kinnistusraamatust või registrist, kus vallasasi on registreeritud.
+(2) Mitterahalise sissemakse üleandmist aktsiaseltsile tõendavad juhatuse liikmed oma allkirjadega. Kui mitterahaliseks sissemakseks on kinnisasi või registreerimisele kuuluv vallasasi, peab avaldusele lisama väljavõtte kinnistusraamatust või registrist, kus vallasasi on registreeritud, välja arvatud juhul, kui registripidaja saab neid andmeid ise kontrollida.
 
 (3) Äriregistrile esitatavale muule avaldusele kirjutab alla juhatuse liige. Uue juhatuse liikme äriregistrisse kandmise avaldusele kirjutab alla uus juhatuse liige. Ta peab avalduses kinnitama, et tal on seaduse kohaselt õigus olla juhatuse liige. Kui juhatuse liikmed on õigustatud aktsiaseltsi esindama ainult ühiselt, peavad registrile esitatavale avaldusele alla kirjutama kõik aktsiaseltsi ühiselt esindama õigustatud juhatuse liikmed.
 

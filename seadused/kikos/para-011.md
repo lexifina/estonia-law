@@ -18,6 +18,6 @@
 
 (5) Kirikusse või koguduste liitu mittekuuluva koguduse või kirikusse mittekuuluva kloostri asutamislepingule kirjutavad alla kõik asutajad.
 
-(6) Kiriku või koguduste liidu asutamisleping ja sellega kinnitatud põhikiri peavad olema notariaalselt tõestatud; asutamislepingule võib alla kirjutada asutaja esindaja.
+(6) Kiriku või koguduste liidu asutamisleping ja sellega kinnitatud põhikiri peavad olema notariaalselt tõestatud, kinnitatud või digitaalselt allkirjastatud. Asutamislepingule võib alla kirjutada asutaja esindaja.
 
 (7) Kirikusse kuuluv klooster asutatakse vastava kiriku põhikirjaga ettenähtud korras, asutamiskoosoleku käik protokollitakse. Protokollile lisatakse kloostri asutajate nimekiri, milles on näidatud nende elukohad ja isikukoodid, koos asutajate allkirjadega.

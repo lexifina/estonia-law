@@ -2,10 +2,12 @@
 
 (1) Likvideeritav osaühing peab raamatupidamist raamatupidamise seaduses sätestatud korras, kui seadusest või likvideerimise olemusest ei tulene teisiti.
 
-(2) Lõpetamisotsuse vastuvõtmisest alates kolme kuu jooksul koostavad likvideerijad majandusaasta aruande koosseisu kuuluva bilansi kohta sätestatut järgides likvideerimise algbilansi ja seda selgitava aruande, mis sisaldab raamatupidamise aastaaruande lisade puhul ettenähtud andmeid.
+(2) Lõpetamisotsuse vastuvõtmisel koostavad likvideerijad likvideerimisaruande. Likvideerimisaruande kinnitavad osanikud otsusega ja see esitatakse äriregistrile nelja kuu jooksul alates lõpetamisotsuse vastuvõtmisest.
 
-(3) Lõpetamisotsuse vastuvõtmisega lõpeb osaühingu seni kestnud majandusaasta ning algab uus majandusaasta. Likvideerijad koostavad majandusaasta aruande osaühingu lõpetamise ajaks lõppeva ning iga lõpetamisjärgse majandusaasta lõpu seisuga.
+(3) Lõpetamisotsuse vastuvõtmisega lõpeb osaühingu seni kestnud majandusaasta ning algab uus majandusaasta. Lõpetamisotsusega võib otsustada eelneva majandusaasta perioodi muutmise tulenevalt raamatupidamise seaduse § 13 2. lõikest.
 
-(4) Osanikud kinnitavad likvideerimise algbilansi ja majandusaasta aruande otsusega. Likvideerimise algbilanss ja majandusaasta aruanne esitatakse pärast kinnitamist viivitamata äriregistrile.
+(3¹) Kui käesoleva paragrahvi 3. lõikes nimetatud uue majandusaasta algusest on möödunud 12 kuud ja likvideerimisprotsess ei ole veel lõppenud, koostatakse iga lõpetamisjärgse majandusaasta lõpu seisuga likvideerimise vahearuanne.
 
-(5) Kohus võib osaühingu vabastada likvideerimise algbilansi ja majandusaasta aruande auditeerimise kohustusest, kui osaühingu varaline olukord on nii selge, et auditeerimine ilmselt ei ole ei osanike ega võlausaldajate huvides vajalik.
+(4) Osaühingul on likvideerimisaruande ja likvideerimise vahearuande audiitorkontrolli kohustus juhul, kui selline kohustus oli viimase lõpetamisotsuse eelse raamatupidamisaruande puhul või oleks likvideerimisaruande või likvideerimise vahearuande puhul, arvestades audiitortegevuse seaduses sätestatud nõudeid.
+
+(5) Kohus võib osaühingu vabastada likvideerimisaruande või likvideerimise vahearuande audiitorkontrollist, kui osaühingu varaline olukord on nii selge, et audiitorkontroll ilmselt ei ole ei osanike ega võlausaldajate huvides vajalik.

@@ -6,6 +6,6 @@
 
 (3) Usulise ühenduse ümberkujundamine teist liiki juriidiliseks isikuks ei ole lubatud.
 
-(4) Usulise ühenduse õigusvõime tekib tema kandmisega usuliste ühenduste registrisse (edaspidi register) ning lõpeb tema kustutamisega registrist.
+(4) Usulise ühenduse õigusvõime tekib tema kandmisega usuliste ühenduste registrisse (edaspidi register) ning lõpeb tema kustutamisega registrist, kui usulisel ühendusel puudub vara.
 
-(5) Kirikusse või koguduste liitu kuuluv kogudus, kes ei ole registrisse kantud, samuti kirikusse kuuluv klooster, kes ei ole registrisse kantud, ei ole juriidiline isik.
+(5) [Kehtetu]

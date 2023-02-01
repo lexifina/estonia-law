@@ -4,4 +4,4 @@
 
 (2) Kui aktsiaselts lõpetatakse kohtulahendi alusel, saadab kohus lahendi äriregistrile kande tegemiseks.
 
-(3) Aktsiaselts loetakse lõpetatuks alates lõpetamise kande tegemisest äriregistrisse. Sundlõpetamine jõustub kohtulahendi jõustumisega.
+(3) [Kehtetu]

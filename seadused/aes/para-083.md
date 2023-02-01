@@ -1,8 +1,8 @@
 # § 83. Äriregistrisse kandmise avaldus
 
-(1) Äriregistrisse kandmise avalduses märgitakse käesoleva seadustiku §-s 84 nimetatud andmed. Avaldusele kirjutavad alla kõik osanikud.
+(1) Äriregistrisse kandmise avalduses märgitakse käesoleva seadustiku § 84 ja äriregistri seaduse kohaselt registrisse kantavad andmed. Avaldusele kirjutavad alla kõik osanikud.
 
-(1¹) Avaldusele lisatakse täisühingu juhtimise asukoha aadress, kui see asub välisriigis.
+(1¹) [Kehtetu]
 
 (2) Avaldusele lisatakse täisühingu elektronposti aadress ning muud sidevahendite andmed (telefoni ja faksi numbrid, Interneti kodulehe aadress jms) ja teave kavandatud põhitegevusala kohta.
 

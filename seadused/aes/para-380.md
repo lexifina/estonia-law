@@ -4,4 +4,4 @@
 
 (2) Kui otsustatakse tegevuse jätkamine, tuleb sama otsusega määrata uus nõukogu ja juhatus ning vähendada aktsiakapitali järelejäänud vara maksumuseni. Kui vara on vähenenud alla käesoleva seadustiku §-s 222 nimetatud aktsiakapitali suurust, tuleb lisaks otsustada aktsiakapitali suurendamine.
 
-(3) Likvideerijad peavad esitama avalduse tegevuse jätkamise äriregistrisse kandmiseks. Jätkamise otsus jõustub selle äriregistrisse kandmisest.
+(3) Likvideerijad peavad esitama avalduse tegevuse jätkamise äriregistrisse kandmiseks. Tegevuse jätkamise otsus jõustub selle äriregistrisse kandmisest. Avalduse allkirjastab ka uus juhatuse liige. Tegevuse jätkamise või aktsiakapitali suurendamise või vähendamise korral lisatakse avaldusele ka aktsiakapitali suurendamise või vähendamise aluseks olev aktsionäride otsus või aktsionäride üldkoosoleku protokoll, samuti nõukogu liikmete nimekiri ja nende kirjalikud nõusolekud.

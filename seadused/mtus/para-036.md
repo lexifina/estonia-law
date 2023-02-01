@@ -9,3 +9,5 @@
 (4) [Kehtetu]
 
 (5) Juhatus esitab registrile kinnitatud majandusaasta aruande koos andmetega aruandeaasta põhitegevusala kohta äriseadustiku § 4 lõike 6 alusel kehtestatud Eesti majanduse tegevusalade klassifikaatori kohaselt kuue kuu jooksul arvates majandusaasta lõppemisest. Andmete esitamisel aruandeaasta põhitegevusala kohta lähtutakse tegevusalast, millele on aruandeaastal kulutatud kõige rohkem töötunde või muid ressursse.
+
+(5¹) Kui üldkoosolekul ei võeta vastu majandusaasta aruande kinnitamise otsust, esitab juhatus äriregistrile kinnitamata majandusaasta aruande vastava märkega.

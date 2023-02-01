@@ -1,7 +1,7 @@
 # § 15. Kommertspandiregister
 
-(1) Kommertspandiregistrile kohaldatakse äriseadustikus äriregistri kohta sätestatut käesolevas seaduses ettenähtud erisustega.
+(1) Kommertspandiregistrile kohaldatakse äriregistri seaduses ja äriseadustikus äriregistri kohta sätestatut käesolevas seaduses ettenähtud erisustega.
 
-(2) Äriseadustiku § 53 lõikeid 4–6 ei kohaldata.
+(2) Äriregistri seaduse § 42 ei kohaldata.
 
-(3) Pandipidajale kohaldatakse äriseadustiku § 62 lõiget 7.
+(3) Pandipidajale kohaldatakse äriregistri seaduse § 10 lõiget 5.

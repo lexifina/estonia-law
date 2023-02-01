@@ -1,3 +1,3 @@
 # § 74. Majandusaasta aruanne
 
-Maaparandusühistu esitab majandusaasta aruande mittetulundusühingute seaduse § 36 lõike 5 ja § 78 lõike 3 kohaselt ilma põhitegevusala andmeteta.
+Maaparandusühistu esitab majandusaasta aruande mittetulundusühingute seaduse § 36 lõigete 5 ja 5¹ kohaselt ilma põhitegevusala andmeteta elektrooniliselt äriregistri seaduse § 7 lõike 2 punkti 1 alusel kehtestatud korras.

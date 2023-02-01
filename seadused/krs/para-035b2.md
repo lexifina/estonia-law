@@ -14,7 +14,7 @@
 
 (3) Isiku puhul, kes ei ole Eesti kodanik ega Eesti juriidiline isik, näidatakse kinnistamisavalduses andmed füüsilise isiku kodakondsuse kohta ning seda, kas tal on kehtiv Eesti elamisluba, juriidilise isiku puhul osutatakse, millise välisriigi õiguse või rahvusvahelise lepingu alusel ta tegutseb ning millisesse registrisse ta on kantud. Kinnistusregistriossa neid andmeid ei kanta.
 
-(4) Isiku puhul, kellel ei ole Eesti rahvastikuregistris registreeritud elukohta ja kes ei ole Eesti juriidiline isik, näidatakse täiendavalt tema aadress ja teatatakse kinnistusosakonnale viivitamata selle muutumisest. Aadressi ei kanta kinnistusregistriossa. Aadress peab vastama äriseadustiku § 62 lõigetes 5 ja 5¹ sätestatule.
+(4) Isiku puhul, kellel ei ole Eesti rahvastikuregistris registreeritud elukohta ja kes ei ole Eesti juriidiline isik, näidatakse täiendavalt tema aadress ja teatatakse kinnistusosakonnale viivitamata selle muutumisest. Aadressi ei kanta kinnistusregistriossa. Aadress peab vastama äriregistri seaduse § 10 lõigetes 3 ja 4 sätestatule.
 
 (5) [Kehtetu]
 

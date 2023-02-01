@@ -8,4 +8,4 @@
 
 (4) Sihtasutuse sundlõpetamise korral põhjusel, et selle eesmärk või tegevus on vastuolus põhiseadusliku korra, kriminaalseaduse või heade kommetega, läheb pärast võlausaldajate nõuete rahuldamist järelejäänud vara riigile.
 
-(5) Vara ei või õigustatud isikutele välja jagada enne viie kuu möödumist sihtasutuse lõpetamise registrisse kandmisest ja likvideerimisteate avaldamisest.
+(5) Vara ei või õigustatud isikutele välja jagada enne kuue kuu möödumist sihtasutuse lõpetamise registrisse kandmisest ja likvideerimisteate avaldamisest.

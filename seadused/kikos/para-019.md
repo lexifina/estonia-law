@@ -1,37 +1,3 @@
 # § 19. Usulise ühenduse registrikaardi andmed
 
-(1) Usulise ühenduse registrikaardi vormi kehtestab valdkonna eest vastutav minister oma määrusega.
-
-(2) Registrikaardile kantakse järgmised andmed:
-
-- 1) registrikood ja registrikannete järjekorranumbrid;
-
-- 2) nimi;
-
-- 3) asukoht ja aadress;
-
-- 4) esmamainimise või asutamise aeg;
-
-- 5) põhikirja vastuvõtmise aeg;
-
-- 6) juhatuse liikmete andmed;
-
-- 7) juhatuse liikmete ja likvideerijate esindusõiguse kord, kui see erineb seaduses ettenähtud üldreeglist;
-
-- 8) ühinemine ja jagunemine;
-
-- 9) lõpetamine;
-
-- 10) likvideerija andmed;
-
-- 11) pankrotihalduri andmed;
-
-- 12) pankroti väljakuulutamine ja pankrotimenetluse lõppemine;
-
-- 13) registrist kustutamine;
-
-- 14) likvideeritud usulise ühenduse dokumentide hoidja andmed;
-
-- 15) kande kuupäev;
-
-- 16) viited varasematele ja hilisematele kannetele ning märkused.
+[Kehtetu]

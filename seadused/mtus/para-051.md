@@ -4,4 +4,4 @@
 
 (2) Kui otsustatakse tegevuse jätkamine, tuleb sama otsusega määrata uus juhatus ja muude põhikirjaga ettenähtud organite liikmed.
 
-(3) Likvideerijad peavad esitama avalduse tegevuse jätkamise kandmiseks registrisse. Jätkamise otsus jõustub selle registrisse kandmisest.
+(3) Likvideerijad esitavad avalduse tegevuse jätkamise kandmiseks registrisse. Avalduse allkirjastab ka uus juhatuse liige. Avaldusele lisatakse tegevuse jätkamise aluseks olev liikmete otsus, üldkoosoleku protokoll või hääletusprotokoll. Tegevuse jätkamise otsus jõustub selle registrisse kandmisel.

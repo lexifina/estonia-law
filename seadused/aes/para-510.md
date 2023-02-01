@@ -1,6 +1,6 @@
-# § 510. Ümberkujundamine füüsilisest isikust ettevõtja ettevõtteks
+# § 510. Ümberkujundamine füüsilisest isikust ettevõtjaks
 
-(1) Äriregistrisse kandmata osaühingu või aktsiaseltsi, mille kõik osad või aktsiad kuuluvad ühele füüsilisest isikust osanikule või aktsionärile, võib osanike koosoleku või aktsionäride üldkoosoleku otsusel ümber kujundada selle füüsilisest isikust ettevõtja ettevõtteks. Nimetatud ümberkujundamine on lubatud ja loetakse toimunuks, kui füüsilisest isikust ettevõtja kantakse äriregistrisse.
+(1) Äriregistrisse kandmata osaühingu või aktsiaseltsi, mille kõik osad või aktsiad kuuluvad ühele füüsilisest isikust osanikule või aktsionärile, võib osanike koosoleku või aktsionäride üldkoosoleku otsusel ümber kujundada füüsilisest isikust ettevõtjaks. Nimetatud ümberkujundamine on lubatud ja loetakse toimunuks, kui füüsilisest isikust ettevõtja kantakse äriregistrisse.
 
 (2) Ümberkujundamisel läheb osaühingu või aktsiaseltsi vara koos kohustustega üle osanikust või aktsionärist füüsilisest isikust ettevõtjale.
 
