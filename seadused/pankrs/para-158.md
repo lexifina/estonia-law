@@ -6,7 +6,7 @@
 
 (3) Pärast käesoleva paragrahvi lõikes 2 nimetatud toimingute tegemist esitab haldur kohtule aruande, mis peab sisaldama käesoleva seaduse § 162 lõigetes 2 ja 3 nimetatud andmeid.
 
-(4) Pärast haldurilt aruande saamist lõpetab kohus halduri ettepanekul pankrotimenetluse raugemise tõttu, kui kohus tuvastab, et pankrotivarast ei jätku massikohustuste ja pankrotimenetluse kulude katteks vajalike väljamaksete tegemiseks. Kui menetluse lõpetamise ajaks on nõuete kaitsmine toimunud, märgib kohus määruses, millises osas on iga võlausaldaja nõue tunnustatud ja millistele nõuetele esitas võlgnik vastuväite.
+(4) Pärast haldurilt aruande saamist lõpetab kohus halduri ettepanekul pankrotimenetluse raugemise tõttu, kui kohus tuvastab, et pankrotivarast ei jätku massikohustuste ja pankrotimenetluse kulude katteks vajalike väljamaksete tegemiseks. Kui menetluse lõpetamise ajaks on nõuete kaitsmine toimunud, märgib kohus määruses, millises osas on iga võlausaldaja nõue tunnustatud ja millistele nõuetele esitas võlgnik vastuväite. Sellega loetakse juriidilisest isikust võlgnik lõpetatuks.
 
 (4¹) Kui füüsilisest isikust võlgniku suhtes on algatatud kohustustest vabastamise menetlus, kuid nõuete kaitsmine ei ole käesoleva paragrahvi lõike 4 esimeses lauses sätestatu alusel menetluse lõpetamise ajaks lõpuni viidud, viiakse see enne menetluse lõpetamist lõpuni ja kohus kinnitab võlausaldajate nimekirja.
 
