@@ -8,7 +8,7 @@
 
 - 3) juhatuse liikmete, audiitori ja revidendi, nõukogu olemasolu korral ka selle liikmete nimed ja isikukoodid;
 
-- 3¹) juhatuse asukoha aadress, kui see asub välisriigis;
+- 3¹) [Kehtetu]
 
 - 4) [Kehtetu]
 
@@ -24,6 +24,6 @@
 
 (4) Äriregistrisse kantud andmete muutmise avaldusele tuleb lisada muutmise otsustanud ühistu organi otsus ja koosoleku protokoll ning muud kande aluseks olevad dokumendid.
 
-(5) Organi koosoleku protokolli asemel võib registripidajale esitada väljavõtte protokollist, millesse on kantud ainult registriandmete aluseks olev otsus. Väljavõttele ei pea lisama otsuse suhtes eriarvamusele jäänud isiku eriarvamust, kirjalikke ettepanekuid ja avaldusi. Protokolli väljavõte peab olema notariaalselt tõestatud, kui sama koosoleku kohta koostatud protokoll on notariaalselt tõestatud. Muus osas kohaldatakse protokolli väljavõtte sisule, allkirjastamisele ja väljavõttele lisatavatele dokumentidele vastava organi koosoleku protokolli kohta sätestatut.
+(5) [Kehtetu]
 
-(6) Notariaalselt kinnitatud avaldus esitatakse koos kande tegemiseks vajalike dokumentidega registripidajale avalduse kinnitanud notari vahendusel notarite elektroonilise infosüsteemi (edaspidi e-notar) kaudu. Mõjuval põhjusel võib avalduse ja kande tegemiseks vajalikud dokumendid esitada teise notari vahendusel. Notar selgitab isikule, millised dokumendid tuleb avaldusele lisada ja millised nõuded neile kehtivad.
+(6) [Kehtetu]

@@ -36,9 +36,9 @@
 
   - 2. jagu Tartu Maakohtu registri- ja kinnistusosakonna toimingud
 
-    - 1. jaotis Äriregistri toimingud
+    - 1. jaotis Äriregistri toimingud äriühingu, välismaa äriühingu filiaali ja füüsilisest isikust ettevõtja kohta
 
-    - 2. jaotis Mittetulundusühingute ja sihtasutuste registri toimingud
+    - 2. jaotis Äriregistri toimingud muude eraõiguslike juriidiliste isikute kohta
 
     - 3. jaotis Kommertspandiregistri toimingud
 

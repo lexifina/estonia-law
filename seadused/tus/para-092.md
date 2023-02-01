@@ -4,4 +4,4 @@
 
 (2) Kui otsustatakse tegevuse jätkamine, tuleb sama otsusega määrata uued juhatuse, ja kui ühistul on nõukogu, siis ka nõukogu liikmed.
 
-(3) Likvideerijad peavad esitama avalduse tegevuse jätkamise kohta äriregistrisse kandmiseks. Jätkamise otsus jõustub selle äriregistrisse kandmisest.
+(3) Likvideerijad esitavad tegevuse jätkamise kohta avalduse äriregistrisse kandmiseks. Avalduse allkirjastab ka uus juhatuse liige. Avaldusele lisatakse tegevuse jätkamise aluseks olev liikmete otsus või üldkoosoleku protokoll. Tegevuse jätkamise otsus jõustub selle äriregistrisse kandmisel.

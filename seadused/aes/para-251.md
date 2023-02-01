@@ -4,21 +4,21 @@
 
 - 1) aktsiaseltsi ärinimi;
 
-- 2) aktsiaseltsi asukoht ja aadress;
+- 2) aktsiaseltsi asukoht, aadress ja elektronposti aadress;
 
 - 3) aktsiakapitali suurus;
 
 - 3¹) nimiväärtuseta aktsiate arv;
 
-- 4) põhikirja kinnitamise aeg;
+- 4) põhikirja jõustumise aeg;
 
 - 5) juhatuse liikmete nimed ja isikukoodid;
 
-- 5¹) juhatuse asukoha aadress, kui see asub välisriigis;
+- 5¹) [Kehtetu]
 
-- 6) kes juhatuse liikmetest võib esindada aktsiaseltsi erinevalt käesoleva seadustiku § 307 1. lõikes sätestatust;
+- 6) [Kehtetu]
 
-- 6¹) kontaktisiku nimi või ärinimi, isiku- või registrikood ning aktsiaseltsile suunatud tahteavalduste ja aktsiaseltsi menetlusdokumentide kättetoimetamise Eesti aadress, samuti kontaktisiku elektronposti aadress;
+- 6¹) [Kehtetu]
 
 - 7) majandusaasta algus ja lõpp;
 

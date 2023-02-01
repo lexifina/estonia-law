@@ -6,4 +6,4 @@
 
 (3) Kui mittetulundusühing lõpetatakse kohtumääruse alusel, saadab kohus määruse registripidajale kande tegemiseks.
 
-(4) Mittetulundusühing loetakse lõpetatuks alates lõpetamise kande tegemisest registrisse. Sundlõpetamine jõustub kohtumääruse jõustumisega.
+(4) [Kehtetu]

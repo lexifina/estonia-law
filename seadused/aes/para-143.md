@@ -4,7 +4,7 @@
 
 (2) Mitterahalise sissemakse väärtuse hindamisel tuleb aluseks võtta asja või õiguse harilik väärtus.
 
-(3) Kui osaühingu osakapital on vähemalt 25 000 eurot ja mitterahalise sissemakse väärtus ületab 1/10 osakapitalist või kui sellise osaühingu kõik mitterahalised sissemaksed moodustavad kokku üle poole osakapitalist, peab mitterahalise sissemakse väärtuse piisavuse hindamist käesoleva seadustiku §-s 142 sätestatud nõuetele vastavuse osas kontrollima audiitor. Audiitori vastutusele kohaldatakse vastavalt aktsiaseltsi mitterahalise sissemakse hindamise ja audiitori vastutuse kohta sätestatut.
+(3) Kui osaühingu osakapital on vähemalt 25 000 eurot või mitterahalise sissemakse arvel saadud või suurendatava osa nimiväärtus on vähemalt 25 000 eurot, peab mitterahalise sissemakse väärtuse piisavuse hindamist käesoleva seadustiku §-s 142 sätestatud nõuetele vastavuse osas kontrollima audiitor. Audiitori vastutusele kohaldatakse vastavalt aktsiaseltsi mitterahalise sissemakse hindamise ja audiitori vastutuse kohta sätestatut.
 
 (3¹) [Kehtetu]
 

@@ -14,7 +14,7 @@
 
 - 5) kinnitama kliendile tema osutatava õigusteenuse raames kohtule ja teistele ametiasutustele esitatavate dokumentide ärakirju ja allkirju;
 
-- 5¹) osutama äriseadustiku §-s 63¹ nimetatud kontaktisiku teenust;
+- 5¹) osutama äriregistri seaduse §-s 24 nimetatud kontaktisiku teenust;
 
 - 6) tegutsema vahekohtuniku ja lepitusseaduses sätestatud korras lepitajana;
 

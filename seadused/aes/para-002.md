@@ -4,7 +4,7 @@
 
 (2) Äriühing kantakse äriregistrisse.
 
-(3) Äriühingu õigusvõime tekib äriregistrisse kandmisest ja lõpeb äriregistrist kustutamisega.
+(3) Äriühingu õigusvõime tekib äriregistrisse kandmisest ja lõpeb äriregistrist kustutamisega, kui äriühingul puudub vara.
 
 (4) Äriühingud võivad ühineda ja jaguneda ning äriühingu võib teist liiki äriühinguks ümber kujundada ainult seaduses sätestatud juhtudel ja korras.
 

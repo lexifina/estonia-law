@@ -2,7 +2,7 @@
 
 (1) Erakonna majandusaastaks on kalendriaasta.
 
-(2) Erakonna üldkoosolek või põhikirja järgi seda asendav organ kinnitab igal aastal erakonna majandusaasta aruande ja esitab selle mittetulundusühingute seaduse § 36 lõike 5 ja § 78 lõike 3 kohaselt ilma põhitegevusala andmeteta. Erakond esitab majandusaasta aruande koos vandeaudiitori aruandega, kui audiitorkontroll on kohustuslik, hiljemalt 30. juuniks registriosakonnale, kes avalikustab aruande mittetulundusühingute ja sihtasutuste veebipäringusüsteemis.
+(2) Erakonna üldkoosolek või põhikirja järgi seda asendav organ kinnitab igal aastal erakonna majandusaasta aruande ja esitab selle mittetulundusühingute seaduse § 36 lõigete 5 ja 5¹ kohaselt ilma põhitegevusala andmeteta elektrooniliselt äriregistri seaduse § 7 lõike 2 punkti 1 alusel kehtestatud korras. Erakond esitab majandusaasta aruande koos vandeaudiitori aruandega, kui audiitorkontroll on kohustuslik, hiljemalt 30. juuniks registriosakonnale, kes avalikustab aruande mittetulundusühingute ja sihtasutuste veebipäringusüsteemis.
 
 (3) Riigieelarvest eraldisi saava erakonna raamatupidamise aastaaruande audiitorkontrolli kohustus sätestatakse audiitortegevuse seaduses.
 

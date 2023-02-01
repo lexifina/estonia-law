@@ -4,7 +4,7 @@
 
 - 1) asutamisleping ja sellega kinnitatud põhikiri;
 
-- 1¹) juhatuse asukoha aadress, kui see asub välisriigis;
+- 1¹) [Kehtetu]
 
 - 2) [Kehtetu]
 
@@ -20,4 +20,4 @@
 
 (3) Mittetulundusühingut ei kanta registrisse, kui avaldus registrisse kandmiseks esitatakse pärast ühe aasta möödumist asutamislepingu sõlmimisest.
 
-(4) Notariaalselt kinnitatud avaldus esitatakse koos kande tegemiseks vajalike dokumentidega registripidajale avalduse kinnitanud notari vahendusel notarite elektroonilise infosüsteemi kaudu. Mõjuval põhjusel võib avalduse ja kande tegemiseks vajalikud dokumendid esitada teise notari vahendusel. Notar selgitab isikule, millised dokumendid tuleb avaldusele lisada ja millised nõuded neile kehtivad.
+(4) [Kehtetu]

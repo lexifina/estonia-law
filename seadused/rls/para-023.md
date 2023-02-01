@@ -2,7 +2,7 @@
 
 (1) Riigilõivu ei võeta järgmiste toimingute eest:
 
-- 1) äriseadustiku § 45 või 46 alusel tehtav toiming;
+- 1) kohtulahendi alusel kande tegemine;
 
 - 2) ettevõtja või välismaa äriühingu filiaali äriregistrist kustutamine;
 

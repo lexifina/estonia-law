@@ -1,6 +1,6 @@
 # § 122. Äriregistrist kustutamine ja dokumentide hoidmine
 
-(1) Pärast likvideerimise lõpuleviimist esitavad likvideerijad äriregistrile avalduse täisühingu kustutamiseks äriregistrist. Avaldusele lisatakse lõppbilanss.
+(1) Pärast likvideerimise lõpuleviimist esitavad likvideerijad äriregistrile avalduse täisühingu kustutamiseks äriregistrist. Avaldusele lisatakse likvideerimise lõpparuanne.
 
 (2) Täisühingu dokumendid annavad likvideerijad hoiule ühele likvideerijale või osanike otsusel usaldusväärsele kolmandale isikule või arhiivile. Kui likvideerijad dokumentide hoidjat määranud ei ole, määrab selle kohus.
 

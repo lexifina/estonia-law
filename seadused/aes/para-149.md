@@ -1,10 +1,12 @@
 # § 149. Osa võõrandamine
 
-(1) Osanik võib osa vabalt võõrandada teisele osanikule.
+(1) [Kehtetu]
 
-(2) Osa võõrandamisel kolmandale isikule on teistel osanikel ostueesõigus ühe kuu jooksul võõrandamise lepingu esitamisest. Müüja esitab müügilepingu osaühingu juhatusele, kes teavitab viivitamatult teisi osanikke müügilepingu sõlmimisest. Muus osas kohaldatakse ostueesõigusele võlaõigusseaduses ostueesõiguse kohta sätestatut.
+(2) Kui põhikirjas ei ole osa võõrandamiseks ette nähtud teistsugust korda, võib osanik osa vabalt võõrandada teisele osanikule. Osa võõrandamise korral kolmandale isikule on teistel osanikel ostueesõigus ühe kuu jooksul võõrandamislepingu esitamisest. Põhikirjas võib ette näha, et ostueesõigus kehtib ka osa võõrandamisel teisele osanikule. Ostueesõiguse olemasolu korral esitab osa võõrandanud osanik eesõiguse tekkimise aluseks oleva võõrandamislepingu osaühingu juhatusele, kes teavitab viivitamata teisi osanikke lepingu sõlmimisest. Muus osas kohaldatakse ostueesõigusele võlaõigusseaduses ostueesõiguse kohta sätestatut.
 
-(3) Põhikirjas võib ette näha, et osa võõrandamine on lubatud üksnes täiendava tingimuse täitmise korral, eelkõige, et osa võõrandamiseks on vajalik teiste osanike, juhatuse, nõukogu või muu isiku nõusolek. Sellisel juhul ei kohaldata osaühingule käesoleva paragrahvi 2. lõikes sätestatut. Põhikirjaga võib ette näha, et osa võõrandamisel ostueesõigus ei kehti. Käesoleva lõike esimeses lauses sätestatud tingimuseta tehtud tehing on tühine. Mõjuval põhjusel võib osanik esimeses lauses sätestatud isikult nõuda osa võõrandamiseks nõusoleku andmist.
+(3) Põhikirjas võib ette näha, et osa võõrandamine on lubatud üksnes täiendava tingimuse täitmise korral, milleks võib eelkõige olla teiste osanike, juhatuse, nõukogu või muu isiku nõusolek. Sellisel juhul ei kohaldata osaühingule käesoleva paragrahvi 2. lõikes sätestatut. Käesoleva lõike esimeses lauses sätestatud tingimuseta tehtud tehing on tühine. Mõjuval põhjusel võib osanik esimeses lauses sätestatud isikult nõuda osa võõrandamiseks nõusoleku andmist. Põhikirja muutmise otsuse tegemiseks, millega nähakse ette esimeses lauses nimetatud piirangud, on vajalik kõigi osanike nõusolek, kui põhikirjast ei tulene teisiti.
+
+(3¹) Kui osa on vabalt võõrandatav, ei kohaldata osaühingule käesoleva paragrahvi 2. ja 3. lõikes sätestatut.
 
 (4) Osa võõrandamise käsutustehing peab olema notariaalselt tõestatud. Osa võõrandamise käsutustehingu tõestanud notar saadab lepingu tõestamisest alates kahe päeva jooksul äriregistri pidajale valdkonna eest vastutava ministri kehtestatud vormis teate osa võõrandamise kohta.
 

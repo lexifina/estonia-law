@@ -1,5 +1,7 @@
-# § 75. Registri pidamine
+# § 75. Mittetulundusühingute ja sihtasutuste register
 
-(1) Mittetulundusühingute ja sihtasutuste registri vastutav töötleja on Justiitsministeerium ja volitatud töötlejad on Tartu Maakohtu registriosakond ning Registrite ja Infosüsteemide Keskus.
+(1) Mittetulundusühingute ja sihtasutuste register on äriregistri osa, mille pidamise eesmärk on koguda, säilitada ja avalikustada teavet Eestis asuvate mittetulundusühingute ja sihtasutuste kohta.
 
-(2) Mittetulundusühingute ja sihtasutuste register on riigi infosüsteemi kuuluv andmekogu, mille pidamise eesmärk on koguda, säilitada ja avalikustada teavet Eestis asuvate mittetulundusühingute ja sihtasutuste kohta. Mittetulundusühingute ja sihtasutuste registrit peab Tartu Maakohtu registriosakond (edaspidi registripidaja).
+(2) Mittetulundusühingute ja sihtasutuste registrit peab Tartu Maakohtu registriosakond (edaspidi registripidaja).
+
+(3) Mittetulundusühingute ja sihtasutuste registri suhtes kohaldatakse õigusaktides äriregistri kohta sätestatut, kui käesolevast seadusest ei tulene teisiti.

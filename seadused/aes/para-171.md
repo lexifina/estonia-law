@@ -4,7 +4,7 @@
 
 (2) Juhatus kutsub kokku osanike koosoleku, kui see on osaühingu huvides vajalik, samuti kui:
 
-- 1) osaühingul on netovara (bilansi aktiva üldsumma miinus passivas näidatud kohustuste üldsumma) järel vähem kui pool osakapitalist või vähem kui käesoleva seadustiku §-s 136 nimetatud osakapitali suurus või muu seaduses sätestatud osakapitali minimaalne suurus või
+- 1) osaühingul on netovara (bilansi aktiva üldsumma miinus passivas näidatud kohustuste üldsumma) järel vähem kui pool osakapitalist või
 
 - 2) seda nõuab nõukogu või audiitor või
 

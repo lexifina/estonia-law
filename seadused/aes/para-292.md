@@ -2,7 +2,7 @@
 
 (1) Juhatus kutsub kokku erakorralise üldkoosoleku põhikirjas ettenähtud juhtudel, samuti siis, kui:
 
-- 1) aktsiaseltsil on netovara vähem kui pool aktsiakapitalist või vähem kui käesoleva seadustiku §-s 222 nimetatud aktsiakapitali suurus või muu seaduses sätestatud aktsiakapitali minimaalne suurus või
+- 1) aktsiaseltsil on netovara vähem kui pool aktsiakapitalist või
 
 - 2) seda nõuavad aktsionärid, kelle aktsiatega on esindatud vähemalt 1/10 aktsiakapitalist, börsiaktsiaseltsi korral aktsionärid, kelle aktsiatega on esindatud vähemalt 1/20 aktsiakapitalist, või
 

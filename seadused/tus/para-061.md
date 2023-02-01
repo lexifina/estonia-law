@@ -8,4 +8,4 @@
 
 (4) Juhatuse liige võib juhatusest tagasi astuda sõltumata põhjusest, teatades sellest enda määranud organile. Juhatuse liikmega sõlmitud lepingust tulenevad õigused ja kohustused lõpevad vastavalt lepingule. Juhatuse liikme lepingu ülesütlemisele kohaldatakse võlaõigusseaduses käsunduslepingu ülesütlemise kohta sätestatut.
 
-(5) Kui juhatuse liikme kohta äriregistrisse tehtud kanne muutub juhatuse liikme tagasikutsumise või tagasiastumise tõttu ebaõigeks, kohaldatakse äriseadustiku §-s 61 sätestatut.
+(5) Kui juhatuse liikme kohta äriregistrisse tehtud kanne muutub juhatuse liikme tagasikutsumise või tagasiastumise tõttu ebaõigeks, kohaldatakse äriregistri seaduse §-s 51 sätestatut.

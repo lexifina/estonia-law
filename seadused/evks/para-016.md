@@ -26,7 +26,7 @@
 
 (5) Korralduse pandi kustutamise kohta annab kontohaldurile pandipidaja.
 
-(5¹) Väärtpaberi pant kustutatakse registrist panditud väärtpaberi emitendi äriregistrist kustutamise korral.
+(5¹) Väärtpaberi pant kustutatakse registrist panditud väärtpaberi emitendi äriregistrist kustutamise korral. Ühinemise, jagunemise ja ümberkujundamise korral jääb pant kehtima ühendava, omandava või uue ühingu väärtpaberite suhtes, mida kustutatud väärtpaberi omanik omandab.
 
 (6) Väärtpaberi pandiga tagatud nõude täitmata jätmise korral võib panditud väärtpaberi nõude katteks üle kanda pandipidaja kontohaldurile või pandipidaja andmed registripidajale edastanud kontohaldurile antud korralduse alusel, kui korralduse on andnud kohtutäitur või pandipidaja, kellele antud käsutusõiguse kohta on registrisse tehtud käesoleva paragrahvi lõike 3 punkti 3¹ kohane märge. Pantija ja pandipidaja kokkuleppe alusel võib panditud väärtpaberite realiseerimisest etteteatamise tähtaeg olla lühem asjaõigusseaduse §-s 293 sätestatust. Kontohaldur ega registripidaja ei kontrolli pandi realiseerimiseks õigusliku aluse olemasolu ega vastuta sellest tuleneva võimaliku kahju eest.
 

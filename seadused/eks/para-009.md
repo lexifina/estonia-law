@@ -1,4 +1,4 @@
-# § 9. Erakonna põhikirja registreerimise otsustamine
+# § 9. Erakonna registreerimise otsustamine
 
 (1) [Kehtetu]
 

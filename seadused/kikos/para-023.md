@@ -7,3 +7,5 @@
 (3) Kloostri puhul käsitatakse juhatusena käesoleva seaduse mõttes kloostriülemat.
 
 (4) Usulise ühenduse põhikirja kohaselt ametikohajärgselt usulise ühenduse juhatusse kuuluva vaimuliku või kloostriülema suhtes ei kohaldata seaduses sätestatud juhatuse liikme ametiaja piirangut. Usuline ühendus esitab sellekohase informatsiooni registrile käesoleva seaduse § 13 lõikes 2 või 3¹ või § 15 lõikes 2 või 2¹ nimetatud avalduses.
+
+(5) Usulise ühenduse juhatusse kuuluva vaimuliku või kloostriülema puhul kantakse usulise ühenduse taotlusel registrisse ka tema kiriklik nimi. Usuline ühendus esitab kirikliku nime ja informatsiooni selle nime vaimulikule või kloostriülemale omistamise kohta registrile käesoleva seaduse § 13 lõigetes 2 ja 3¹ ning § 15 lõigetes 2 ja 2¹ nimetatud avalduses.

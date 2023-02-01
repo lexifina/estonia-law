@@ -6,4 +6,4 @@
 
 (3) Kui sihtasutus lõpetatakse kohtumääruse alusel, saadab kohus määruse registrile kande tegemiseks.
 
-(4) Sihtasutus loetakse lõpetatuks alates lõpetamise kande tegemisest registrisse. Sundlõpetamine jõustub kohtumääruse jõustumisega.
+(4) [Kehtetu]
