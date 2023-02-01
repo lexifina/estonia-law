@@ -10,7 +10,7 @@
 
 - 4) juriidiline isik ei vasta talle seadusega kehtestatud nõuetele;
 
-- 5) juriidilise isiku juhatuse või seda asendava organi volitused on lõppenud rohkem kui kaks aastat tagasi ja uut juhatust või seda asendavat organit ei ole valitud;
+- 5) juriidilise isiku juhatuse või seda asendava organi koosseis ei vasta seaduse nõuetele, eelkõige juhul, kui juhatuse või seda asendava organi ametiaeg on lõppenud rohkem kui kaks aastat tagasi ja uut juhatust või seda asendavat organit ei ole valitud;
 
 - 6) esineb muu seaduses sätestatud alus.
 
