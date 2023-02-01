@@ -4,4 +4,4 @@
 
 (2) Raamatupidamiskohustuslase esimeses asutamisjärgses raamatupidamise aastaaruandes esitatakse bilansis võrreldavate arvnäitajatena algbilansi saldod. Kasumiaruandes ja rahavoogude aruandes võrreldavaid arvnäitajaid ei esitata. Rahavoogude aruandes esitatakse raha ja raha ekvivalentide algsaldona algbilansis kajastatud raha ja raha ekvivalentide summa.
 
-(3) Raamatupidamiskohustuslase likvideerimismenetluse lõpetamisel või raamatupidamise kohustuse lõppemisel koostab raamatupidamiskohustuslane lõppbilansi.
+(3) Raamatupidamiskohustuslase likvideerimismenetluse lõpetamisel või raamatupidamise kohustuse lõppemisel koostab raamatupidamiskohustuslane lõpparuande.
