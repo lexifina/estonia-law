@@ -1,6 +1,6 @@
 # § 433². Ühinemisleping
 
-(1) Lisaks käesoleva seaduse § 392 lõikes 1 sätestatule tuleb ühinemislepingus märkida:
+(1) Lisaks käesoleva seadustiku § 392 lõikes 1 sätestatule tuleb ühinemislepingus märkida:
 
 - 1) ühendatava ja ühendava äriühingu liik;
 
@@ -10,9 +10,15 @@
 
 - 4) ühinemise tingimuste kindlaksmääramisel kasutatud raamatupidamisaruannete kuupäevad;
 
+- 4¹) osanikele või aktsionäridele pakutav käesoleva seadustiku §-s 433⁷ nimetatud hüvitis ja selle määramise kord;
+
+- 4²) võlausaldajate kaitse põhimõtted, sealhulgas pakutavad tagatised;
+
+- 4³) soodustused, mis antakse ühingu juhtorganite liikmetele;
+
 - 5) seaduses sätestatud juhul andmed töötajate ühingu juhtimises osalemise korra kohta.
 
-(2) Kui ühendatava ühingu kõik hääleõiguse andvad osad või aktsiad kuuluvad ühendavale ühingule, ei tule ühinemislepingus näidata käesoleva seaduse § 392 lõike 1 punktides 2–4 ja käesoleva paragrahvi lõike 1 punktis 2 nimetatud andmeid.
+(2) Kui ühendatava ühingu kõik hääleõiguse andvad osad või aktsiad kuuluvad ühendavale ühingule, ei tule ühinemislepingus näidata käesoleva seadustiku § 392 lõike 1 punktides 2–4 ja käesoleva paragrahvi lõike 1 punktis 2 nimetatud andmeid.
 
 (3) Ühinemislepingule lisatakse ka ühendava ühingu põhikiri.
 

@@ -42,8 +42,8 @@
 
 (9) Finantsinspektsiooni rakendatud kriisilahendusmeetmete või -õiguste suhtes ei kohaldata pankrotiseaduse §-des 110–116 sätestatut.
 
-(10) Kriisilahendusmeetmete või -õiguste rakendamisel ei kohaldata äriseadustiku §-des 246, 249, 292, 294, 298, 339–342, § 343 lõikes 1, §-des 345, 349, 352, 354, 356 ja 361 sätestatut.
+(10) Kriisilahendusmeetmete või -õiguste rakendamisel ei kohaldata äriseadustiku §-des 246, 247–249, 249¹, 292, 294, 294¹, 298 ja 339–342, § 343 lõike 1 punktides 1 ja 2, §-des 345, 349, 352–356 ja 358, § 359 lõike 1 punktides 1 ja 2² ning lõikes 2 ja §-s 361 sätestatut.
 
-(11) Kriisilahendusmeetmete või -õiguste rakendamisel ei kohaldata ühinemise ega jagunemise puhul aktsionäride õiguste suhtes äriseadustikus sätestatut, sealhulgas äriseadustiku §-des 418–427 aktsiaseltsi ühinemise ja §-des 433¹–433⁹ piiriülese ühinemise kohta sätestatut.
+(11) Kriisilahendusmeetmete või -õiguste rakendamisel ei kohaldata ümberkujundamise, ühinemise ega jagunemise puhul aktsionäride õiguste suhtes äriseadustikus sätestatut, sealhulgas äriseadustiku §-des 391–405 ja 418–427 aktsiaseltsi ühinemise, §-des 433¹–433¹⁰ piiriülese ühinemise, §-des 462–471 aktsiaseltsi jagunemise, §-des 477¹–477¹⁰ piiriülese jagunemise, §-des 502–504 aktsiaseltsi ümberkujundamise ning §-des 491¹–491¹⁰ piiriülese ümberkujundamise kohta sätestatut.
 
 (12) Kui aktsiate, muude omandiõiguse instrumentide, muude õiguste või kohustuste üleandmine hõlmab vara, mis asub teises lepinguriigis, või õigusi või kohustusi reguleeritakse teise lepinguriigi õigusaktidega, toimub üleandmine teise lepinguriigi õiguse kohaselt.

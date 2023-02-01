@@ -1,0 +1,15 @@
+# § 82². Töötajate ühingu juhtimises osalemine äriühingute piiriülese ühinemise korral
+
+(1) Kui Eesti äriregistrisse kantud osaühing või aktsiaselts osaleb piiriüleses ühinemises äriseadustiku § 433¹ lõike 1 tähenduses ühendava äriühinguna, osalevad töötajad ühinemise tulemusena tekkiva äriühingu juhtimises käesoleva seaduse §-s 46 sätestatud õiguste teostamise kaudu. Töötajate äriühingu juhtimises osalemise õiguse kindlaksmääramisel kohaldatakse Euroopa äriühingu (SE) põhikirja kohta nõukogu määruse (EÜ) nr 2157/2001 artikli 12 lõigetes 2–4 sätestatut, samuti käesoleva seaduse § 41 lõigetes 1 ja 3, §-des 50–59 ja 61, § 62 lõikes 1, lõike 2 punktides 1, 7 ja 8 ning lõigetes 3, 5 ja 6, §-s 63, § 64 lõikes 1, lõike 3 punktis 1 ning lõigetes 6 ja 7, § 75 lõikes 2 ning §-des 76–80 ja 83–88 sätestatut.
+
+(2) Käesoleva paragrahvi lõiget 1 kohaldatakse juhul, kui piiriüleses ühinemises osaleb ühendava ühinguna Eesti äriregistrisse kantud osaühing või aktsiaselts ja vähemalt ühe piiriüleses ühinemises osaleva äriühingu keskmine töötajate arv kuue kuu jooksul enne piirülese ühinemise lepingu projekti avaldamist on võrdne nelja viiendikuga ühineva äriühingu registrijärgse asukoha lepinguriigi õiguses sätestatud kohaldatavast künnisest, millest alates tekib töötajatele käesoleva seaduse §-le 46 vastav osalusõigus.
+
+(3) Käesoleva seaduse § 64 lõike 3 punktis 1 sätestatud protsendimäära asemel rakendatakse 33 ⅓-list protsendimäära.
+
+(4) Käesoleva paragrahvi lõikes 2 nimetatud piiriülese ühinemise juhul, kui ühes ühinevatest äriühingutest rakendatakse käesoleva seaduse §-le 46 vastavat töötajate osaluse süsteemi, võivad ühingute juhatused otsustada, et ühinemise registrisse kandmisest alates kohaldatakse töötajate ühingu juhtimises osalemise korda vastavalt ühendava äriühingu registrijärgse asukoha lepinguriigi õigusele.
+
+(5) Käesoleva paragrahvi lõikes 2 nimetatud piiriülese ühinemise juhul võib käesoleva seaduse §-s 51 nimetatud läbirääkimiste erikomisjon selliste liikmete kahekolmandikulise häälteenamusega, kes esindavad kahte kolmandikku ühinevate ühingute töötajatest, sealhulgas nende liikmete hääled, kes esindavad töötajaid vähemalt kahes eri lepinguriigis, otsustada mitte alustada läbirääkimisi § 50 tähenduses või alustatud läbirääkimised lõpetada ning kohaldada töötajate äriühingu juhtimises osalemisel ühendava äriühingu registrijärgse asukoha lepinguriigi õigust.
+
+(6) Kui piiriülese ühinemise tulemusel Eesti äriregistrisse kantud osaühing või aktsiaselts rakendab käesoleva seaduse §-st 46 tulenevat töötajate osalemise süsteemi, peab nimetatud äriühing nelja aasta jooksul ühinemise registrisse kandmisest arvates tagama samaväärse töötajate osalemise süsteemi rakendumise nii riigisisese kui ka piiriülese ühinemise, jagunemise ja ümberkujundamise korral.
+
+(7) Äriühing teatab oma töötajatele või nende esindajatele, kas ta otsustab kohaldada käesoleva seaduse § 75 lõikes 2 sätestatut või alustab läbirääkimisi § 51 lõike 1 alusel moodustatud läbirääkimiste erikomisjonis. Viimasel juhul teavitab äriühing oma töötajaid või nende esindajaid läbirääkimiste tulemusest esimesel võimalusel.

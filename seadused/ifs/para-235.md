@@ -2,7 +2,7 @@
 
 (1) Määratud väljamaksetega tööandja pensionifond võib ühineda üksnes teise Eesti õiguse alusel asutatud määratud väljamaksetega tööandja pensionifondiga.
 
-(2) Määratud väljamaksetega tööandja pensionifondide ühinemisel ei kohaldata äriseadustiku § 393 lõikes 2 ning §-des 399 ja 433¹–433⁹ sätestatut.
+(2) Määratud väljamaksetega tööandja pensionifondide ühinemisel ei kohaldata äriseadustiku § 393 lõikes 2 ning §-des 399 ja 433¹–433¹⁰ sätestatut.
 
 (3) Määratud väljamaksetega tööandja pensionifondide ühinemisleping ei või olla sõlmitud edasilükkava või äramuutva tingimusega, välja arvatud juhul, kui selliseks tingimuseks on Finantsinspektsioonilt ühinemisloa saamine. Ühinemislepingust tekivad õigused ja kohustused pärast ühinemisloa andmist, kui lepingus või ühinemisloas ei ole sätestatud hilisemat tähtaega.
 

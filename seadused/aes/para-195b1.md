@@ -1,6 +1,6 @@
 # § 195¹. Osakapitali tingimuslik suurendamine
 
-(1) Käesoleva seaduse §-s 167² nimetatud vahetusvõlakirjade väljalaskmise korral võivad osanikud otsustada osakapitali suurendada tingimuslikult osade vastu vahetatavate vahetusvõlakirjade nimiväärtuste summa ulatuses. Osakapitali tingimusliku suurendamise otsus võib ette näha osakapitali suurendamise vahetatavate vahetusvõlakirjade nimiväärtuste summat ületavas ulatuses, kui vahetusvõlakirjade nimiväärtuse ja osade nimiväärtuse vahe kaetakse rahas.
+(1) Käesoleva seadustiku §-s 167² nimetatud vahetusvõlakirjade väljalaskmise korral võivad osanikud otsustada osakapitali suurendada tingimuslikult osade vastu vahetatavate vahetusvõlakirjade nimiväärtuste summa ulatuses. Osakapitali tingimusliku suurendamise otsus võib ette näha osakapitali suurendamise vahetatavate vahetusvõlakirjade nimiväärtuste summat ületavas ulatuses, kui vahetusvõlakirjade nimiväärtuse ja osade nimiväärtuse vahe kaetakse rahas.
 
 (2) Osanikud võivad otsustada osakapitali suurendamise tingimuslikult ka märkimisõiguse kasutamise ulatuses, kui see on vajalik osaühingu koondumise ettevalmistamiseks või osade märkimise õiguse andmiseks osaühingu või sellega seotud äriühingu juhtorganite liikmetele või töötajatele või muudele osaühinguga seotud isikutele.
 
