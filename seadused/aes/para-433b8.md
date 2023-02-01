@@ -1,9 +1,11 @@
 # § 433⁸. Võlausaldajate kaitse
 
-(1) Kui Eesti äriregistrisse kantud äriühing ühineb piiriüleselt selliselt, et ühendav ühing allub teise lepinguriigi õigusele, käesoleva seaduse §-s 399 sätestatut ei kohaldata.
+(1) Kui Eesti äriregistrisse kantud äriühing ühineb piiriüleselt selliselt, et ühendav ühing allub teise lepinguriigi õigusele, käesoleva seadustiku §-s 399 sätestatut ei kohaldata.
 
-(2) Kui Eesti äriregistrisse kantud äriühing ühineb piiriüleselt selliselt, et ühendav ühing allub teise lepinguriigi õigusele, võivad osaühingu või aktsiaseltsi võlausaldajad käesoleva seaduse § 419 lõikes 4 nimetatud teate avaldamisest arvates kahe kuu jooksul esitada nõude tagatise saamiseks.
+(2) Kui Eesti äriregistrisse kantud äriühing ühineb piiriüleselt selliselt, et ühendav ühing allub teise lepinguriigi õigusele, võivad osaühingu või aktsiaseltsi võlausaldajad käesoleva seadustiku §-s 433⁵ nimetatud teate avaldamisest arvates kolme kuu jooksul esitada nõude tagatise saamiseks.
 
-(3) Käesoleva paragrahvi lõikes 2 sätestatud tagatise saamise õigus on vaid võlausaldajal, kes ei saa nõuda nõuete rahuldamist ja kes põhistab, et ühinemine võib ohustada tema nõude täitmist.
+(3) Käesoleva paragrahvi 2. lõikes sätestatud tagatise saamise õigus on vaid võlausaldajal, kelle nõuded on tekkinud enne piiriülese ühinemise lepingu avalikustamist, ja nõuete osas, mis ei ole muutunud avalikustamise kuupäevaks sissenõutavaks. Võlausaldaja peab põhistama, et ühinemine võib ohustada tema nõuete täitmist. Võlausaldajatele antavad tagatised on tingimuslikud ja sõltuvad ühinemise jõustumisest.
 
-(4) Võlausaldajal on käesoleva paragrahvi lõigetes 2 ja 3 sätestatud alusel õigus nõuda tagatist sellistele nõuetele, mis on tekkinud enne või 15 päeva pärast käesoleva seaduse § 419 lõikes 4 nimetatud teate avaldamist.
+(3¹) Võlausaldajal on Eestis õigus esitada sissenõutavaks muutunud nõue ühendava ühingu vastu kahe aasta jooksul alates ühinemise jõustumisest.
+
+(4) [Kehtetu]

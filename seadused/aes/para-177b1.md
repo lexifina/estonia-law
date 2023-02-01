@@ -6,4 +6,4 @@
 
 (3) Otsuse tühisusele ei saa tugineda, kui otsuse alusel on tehtud kanne äriregistrisse ja kande tegemisest on möödunud kaks aastat.
 
-(4) Otsuse tühisuse tuvastamise kohtumenetluses kohaldatakse vastavalt käesoleva seaduse § 178 5. ja 6. lõiget.
+(4) Otsuse tühisuse tuvastamise kohtumenetluses kohaldatakse vastavalt käesoleva seadustiku § 178 5. ja 6. lõiget.

@@ -4,6 +4,6 @@
 
 (2) Isiku valimisel loetakse üldkoosolekul valituks kandidaat, kes sai teistest enam hääli. Häälte võrdsel jagunemisel heidetakse liisku, kui põhikirjaga ei ole ette nähtud teisiti.
 
-(2¹) Kui üldkoosoleku otsus tehakse käesoleva seadustiku §-s 299¹ sätestatud korras, on otsus vastu võetud, kui selle poolt on üle poole aktsionäridest, kui seaduses või põhikirjas ei ole ette nähtud suurema häälteenamuse nõuet.
+(2¹) Kui üldkoosoleku otsus tehakse käesoleva seadustiku §-s 299¹ sätestatud korras, on otsus vastu võetud, kui selle poolt on üle poole aktsionäride häältest, kui seaduses või põhikirjas ei ole ette nähtud suurema häälteenamuse nõuet.
 
 (3) Häälte arvestamisel võetakse aluseks käesoleva seadustiku § 297 3. lõikes nimetatud aktsionäride nimekiri.

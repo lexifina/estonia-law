@@ -6,9 +6,9 @@
 
 (3) Teiste osanike nõusolekul võib pärijale või pärijatele anda ühingus usaldusosaniku seisundi, millega ühing loetakse ümberkujundatuks usaldusühinguks. Pärijast osanik saab õiguse samale kasumiosale, kui oli surnud täisosanikul. Ühingulepinguga võib ette näha pärija kasumiosa vähendamise, kui pärandaja kasumiosa oli suurendatud, arvestades tema tegevust või tema kõrgendatud vastutust.
 
-(4) Kui pärija ei soovi või ei saa täisühingusse astuda või kui osanikud ei ole nõus, et pärija astub ühingusse, on pärijal õigus saada tema pärandiosale vastavat osa hüvitusest, mille oleks saanud surnud osanik ühingust lahkumisel.
+(4) Kui pärija ei soovi või ei saa täisühingusse astuda või kui osanikud ei ole nõus, et pärija astub ühingusse, on pärijal õigus saada tema pärandiosale vastavat osa hüvitisest, mille oleks saanud surnud osanik ühingust lahkumisel.
 
-(5) Kui üks pärijatest astub ühingusse, võetakse tema pärandiosa arvestamisel arvesse tema pärandiosale vastav osa hüvitusest, mille oleks saanud surnud osanik.
+(5) Kui üks pärijatest astub ühingusse, võetakse tema pärandiosa arvestamisel arvesse tema pärandiosale vastav osa hüvitisest, mille oleks saanud surnud osanik.
 
 (6) Pärija võib esitada avalduse täisühingusse astumiseks kolme kuu jooksul, arvates päevast, millal ta sai teada oma õigusest pärida.
 

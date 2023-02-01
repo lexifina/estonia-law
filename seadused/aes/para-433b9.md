@@ -1,8 +1,18 @@
 # § 433⁹. Ühinemiskanne ja -tõend
 
-(1) Eesti äriregistrisse kantud või kantava ühendatava või ühendava ühingu korral kohaldatakse äriregistrile esitatava avalduse suhtes käesoleva seaduse § 400. Lisaks peavad juhatuse liikmed avalduses kinnitama, et äriühingu võlausaldajatele on antud tagatis vastavalt käesoleva seaduse §-le 433⁸.
+(1) Eesti äriregistrisse kantud või kantava ühendatava või ühendava ühingu korral kohaldatakse äriregistrile esitatava avalduse suhtes käesoleva seadustiku § 400. Lisaks peavad juhatuse liikmed avalduses esitama järgmised andmed:
 
-(2) Kui Eesti äriregistrisse kantud äriühing osaleb piiriüleses ühinemises ühendatava ühinguna, väljastab registripidaja äriühingule tõendi, milles kinnitatakse, et ühendatav ühing on nõutavad ühinemiseelsed toimingud teinud ja et ühinemine on äriregistrisse kantud. Tõendis märgitakse kande tegemise kuupäev, samuti viidatakse käesoleva seaduse § 433⁶ lõigetes 1 ja 2 sätestatud asendussuhet kontrollivale kohtumenetlusele, kui see on asjakohane.
+- 1) käesoleva seadustiku § 433⁵ 1. lõike teises lauses nimetatud märkused;
+
+- 2) töötajate arv piiriülese ühinemise lepingu koostamise ajal;
+
+- 3) tütarettevõtja nimi ja asukoht;
+
+- 4) kinnitus, et äriühingu võlausaldajatele on antud tagatis vastavalt käesoleva seadustiku §-le 433⁸;
+
+- 5) kinnitus, et ühingu finantsseisund võimaldab piiriüleses ühinemises osaleda ning ühing on suuteline täitma ühinemislepingust tulenevaid kohustusi.
+
+(2) Kui Eesti äriregistrisse kantud äriühing osaleb piiriüleses ühinemises ühendatava ühinguna, edastab registripidaja Euroopa Liidu äriregistrite sidestamise süsteemi kaudu kolme kuu jooksul käesoleva paragrahvi 1. lõikes nimetatud avalduse ja dokumentide saamisest arvates tõendi selle lepinguriigi kohtule, notarile või muule pädevale asutusele, mille õigusele ühendav ühing allub. Tõendis märgitakse kande tegemise kuupäev ja kinnitatakse, et ühinemisel ei esine käesoleva seadustiku §-s 433¹⁰ nimetatud piiriülest ühinemist välistavaid asjaolusid.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud piiriülese ühinemise tõendi koostamise ja väljastamise korra kehtestab valdkonna eest vastutav minister.
 
@@ -10,7 +20,7 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud toimingute järel edastab registripidaja kõik talle ühendatava ühingu kohta esitatud dokumendid elektrooniliselt selle liikmesriigi kohtule, notarile või muule pädevale asutusele, mille õigusele ühendav ühing allub.
 
-(6) Kui Eesti äriregistrisse kantud või kantav äriühing osaleb piiriüleses ühinemises ühendava ühinguna, esitab lepinguriigi õigusele alluv ühendatav äriühing registripidajale vastava lepinguriigi kohtu, notari või muu pädeva asutuse tõendi selle kohta, et lepinguriigi õigusele alluva ühendatava ühingu puhul on ühinemisele kehtestatud nõuded täidetud ning ühinemiseelsed toimingud lõpule viidud, samuti esitab ta ühinemislepingu. Tõend tuleb esitada kuue kuu jooksul selle väljastamisest arvates. Kui tõendist nähtub, et ühendatava äriühingu suhtes on algatatud osade või aktsiate asendussuhte kohtuliku kontrolli menetlus käesoleva seaduse § 398 lõike 3 tähenduses, ei takista see ühinemiskande tegemist.
+(6) Kui Eesti äriregistrisse kantud või kantav äriühing osaleb piiriüleses ühinemises ühendava ühinguna, esitab lepinguriigi õigusele alluv ühendatav äriühing registripidajale ümberkujundamisotsuse koopia ning viitab vastava lepinguriigi kohtu, notari või muu pädeva asutuse väljaantud tõendile selle kohta, et lepinguriigi õigusele alluva ühendatava ühingu puhul on ühinemisele kehtestatud nõuded täidetud ning ühinemiseelsed toimingud lõpule viidud ja tõend on edastatud registripidajale Euroopa Liidu äriregistrite sidestamise süsteemi kaudu. Kui tõendist nähtub, et ühendatava äriühingu suhtes on algatatud osade või aktsiate asendussuhte kohtuliku kontrolli menetlus käesoleva seadustiku § 398 3. lõike tähenduses, ei takista see ühinemiskande tegemist.
 
 (7) Kui Eesti äriregistrisse kantud või kantav äriühing osaleb piiriüleses ühinemises ühendava ühinguna, siis registripidaja teavitab ühinemiskandest viivitamata selle lepinguriigi kohut, notarit või muud pädevat asutust, mille õigusele ühendatav ühing allub, samuti Eesti väärtpaberite registri pidajat või muud depositooriumi, kui ühendava ühingu osad või aktsiad registreeritakse Eesti väärtpaberite registris või muus depositooriumis.
 
