@@ -4,7 +4,7 @@
 
 - 1) filiaali nimi, mis koosneb välismaa äriühingu ärinimest ja täiendist ˮEesti filiaalˮ, ning välismaa äriühingu ärinimi;
 
-- 2) filiaali ja äriühingu asukohad ja aadressid;
+- 2) filiaali Eesti aadress ja asukoht ning äriühingu asukoht ja aadress;
 
 - 3) [Kehtetu]
 
@@ -24,9 +24,9 @@
 
 - 11) kes juhatajatest võib esindada filiaali erinevalt käesoleva seadustiku § 385 3. lõikes sätestatust;
 
-- 11¹) välismaa äriühingu seadusjärgsete esindajate nimed ja isikukoodid ning esindusõiguse tekkimise ja lõppemise aeg;
+- 11¹) välismaa äriühingu seadusjärgsete esindajate nimed ja isikukoodid;
 
-- 11²) kontaktisiku nimi või ärinimi, isiku- või registrikood ning filiaalile suunatud tahteavalduste ja filiaali menetlusdokumentide kättetoimetamise Eesti aadress, samuti kontaktisiku elektronposti aadress;
+- 11²) [Kehtetu]
 
 - 12) äriühingu majandusaasta algus ja lõpp ning kas ühing peab majandusaasta aruande avaldama;
 

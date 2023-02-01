@@ -134,9 +134,13 @@ IX. osa ÜHINEMINE, JAGUNEMINE JA ÜMBERKUJUNDAMINE
 
   - 5. jagu Tulundusühistu jagunemisel osaleva ühinguna
 
+  - 6. jagu Piiriülene jagunemine
+
 - 33. peatükk ÜMBERKUJUNDAMINE
 
   - 1. jagu Üldsätted
+
+  - 1¹. jagu Piiriülene ümberkujundamine
 
   - 2. jagu Täis- või usaldusühingu ümberkujundamine osaühinguks või aktsiaseltsiks
 
