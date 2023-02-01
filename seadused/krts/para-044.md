@@ -4,7 +4,7 @@
 
 (2) Korteriühistu pandiõigusele kohaldatakse seadustes esimesel järjekohal oleva hüpoteegi kohta sätestatut.
 
-(3) Korteriühistu pandiõiguse suurus on korteriomandi eelmise majandusaasta majandamiskulude summa.
+(3) Korteriühistu pandiõiguse suurus on korteriomandi eelmise majandusaasta majandamiskulude summa. Korteriühistu pandiõiguse suurus on lisaks piiratud 50 protsendiga täitemenetluses jaotamisele minevast tulemist või pankrotimenetluses pandieseme müügist saadud rahasummast.
 
 (4) Korteriühistu pandiõiguse suurus määratakse korteriomanike üldkoosoleku poolt kinnitatud majandusaasta aruande järgi omandi ülemineku päeva seisuga. Kui korteriühistul on kohustus esitada majandusaasta aruanne korteriühistute registrile, määratakse korteriühistu pandiõiguse suurus registrile esitatud majandusaasta aruande järgi.
 

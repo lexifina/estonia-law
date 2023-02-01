@@ -24,6 +24,6 @@
 
 - 4) üks või mitu käesoleva seaduse § 130 lõikes 1 või täitemenetluse seadustikus sätestatud täitetoimingutest ning põhjendus, miks maksuhaldur peab valitud toimingu tegemist vajalikuks.
 
-(3) Kui täitetoimingu sooritamise tinginud asjaolu on ära langenud või kui maksukohustuslane on esitanud tagatise võimaliku rahalise nõude või kohustuse tasumise tagamiseks, lõpetab maksuhaldur täitetoimingu hiljemalt kahe tööpäeva jooksul.
+(3) Kui täitetoimingu sooritamise tinginud asjaolu on ära langenud või kui maksukohustuslane on esitanud tagatise võimaliku rahalise nõude või kohustuse tasumise tagamiseks, lõpetab maksuhaldur täitetoimingu hiljemalt kahe tööpäeva jooksul. Kohtulik hüpoteek lõpetatakse ja kustutatakse maksuhalduri avalduse alusel. Asjaõigusseaduse §-s 330 sätestatud kinnisasja omaniku nõusolek sellise hüpoteegi lõpetamiseks ei ole vajalik.
 
 (4) Käesoleva paragrahvi lõigetes 1–1² nimetatud taotluse ja avalduse rahuldamise või rahuldamata jätmise määruse peale võivad esitada määruskaebuse maksuhaldur ja isik, kelle õigusi määrus puudutab. Ringkonnakohtu määruse peale määruskaebuse kohta võib esitada määruskaebuse.

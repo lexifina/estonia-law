@@ -6,7 +6,7 @@
 
 (3) Korteriühistu nime moodustamise täpsema korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Korteriühistu võib lisaks käesoleva paragrahvi lõikes 1 sätestatud nimele kasutada muud nime (edaspidi täiendav nimi) tingimusel, et see piisavalt eristab teda kõikidest teistest Eestis registrisse kantud juriidilistest isikutest.
+(4) Korteriühistu võib lisaks käesoleva paragrahvi lõikes 1 sätestatud nimele kasutada muud nime (edaspidi täiendav nimi) tingimusel, et see piisavalt eristab teda kõikidest teistest Eestis registrisse kantud juriidilistest isikutest ega ole eksitav korteriomandite asukoha suhtes.
 
 (5) Käesoleva paragrahvi lõikes 1 nimetatud täiendi asemel võib korteriühistu oma täiendavas nimes kasutada lühendit „KÜ”.
 
