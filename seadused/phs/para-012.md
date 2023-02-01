@@ -10,6 +10,6 @@
 
 (4¹) Kui isiku suhtes on jõustunud kohtuotsus vangistusega karistamise kohta ning vangistus on pööratud täitmisele, peatab Sotsiaalkindlustusamet vanemahüvitise maksmise karistuse kandmise ajaks.
 
-(5) Sotsiaalkindlustusamet peatab perehüvitiste maksmise, kui posti teel kojukandega makstavad hüvitised on välja võtmata vähemalt kaks kuud. Pärast taotluse esitamist makstakse hüvitised taotlejale välja.
+(5) Sotsiaalkindlustusamet peatab perehüvitiste maksmise, kui kojukandega makstavad hüvitised on välja võtmata vähemalt kaks kuud. Pärast taotluse esitamist makstakse hüvitised taotlejale välja.
 
 (6) Sotsiaalkindlustusamet peatab perehüvitiste maksmise perehüvitisi saavale isikule, kui tema suhtes on algatatud teadmata kadunud isiku asukoha tuvastamise menetlus või kui tema suhtes on algatatud tagaotsimismenetlus põhjusel, et isik hoiab kõrvale vabaduskaotusliku karistuse kandmisest. Perehüvitiste maksmist jätkatakse, kui peatamise põhjus on ära langenud.
