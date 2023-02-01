@@ -101,3 +101,5 @@
 (40) Käesoleva seaduse § 13¹ lõikeid 3–5 rakendatakse tagasiulatuvalt 2020. aasta 12. märtsist.
 
 (41) Kohaliku omavalitsuse üksuse sotsiaaltöötaja ettevalmistus peab vastama käesoleva seaduse §-s 16¹ sätestatud nõudele hiljemalt 2026. aasta 1. juuliks.
+
+(42) Käesoleva seaduse §-s 15² sätestatud puudega täisealise isiku abivajaduse esmakordse hindamise korral peab kohaliku omavalitsuse üksus võtma isikuga abivajaduse väljaselgitamise ja abi osutamise eesmärgil ühendust 90 päeva jooksul isikust teadasaamisest arvates.

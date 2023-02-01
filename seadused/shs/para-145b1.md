@@ -8,6 +8,14 @@
 
 (3¹) Käesoleva seaduse § 142¹ punktis 9 nimetatud andmeid säilitatakse kuni perelepitusteenusest puudutatud lapse täisealiseks saamiseni.
 
+(3²) Käesoleva seaduse §-s 15² sätestatud puudega täisealise isiku abivajaduse hindamisel säilitatakse sotsiaalteenuste ja -toetuste andmeregistrisse kantud andmeid järgmiselt:
+
+- 1) käesoleva seaduse § 15² lõikes 5 nimetatud isikuandmeid puude raskusastme kestuse lõpuni;
+
+- 2) edasisest andmetöötlusest keeldumise korral isiku isikukoodi puude raskusastme kestuse lõpuni.
+
+(3³) Lastekaitseseaduse § 27¹ lõikes 2 nimetatud isikuandmeid säilitatakse sotsiaalteenuste ja -toetuste andmeregistris kuni lapse täisealiseks saamiseni.
+
 (4) Sotsiaalteenuste ja -toetuste andmeregistrisse kantud lapsendamise ning hoolduspere sooviavaldusi säilitatakse 50 aastat menetluse lõpukuupäevast arvates.
 
 (4¹) Ohvriabile suunamise andmeid säilitatakse kümme aastat viimasest andmete sissekandest arvates juhtumipõhiselt või kümme aastat isiku täisealiseks saamisest.
