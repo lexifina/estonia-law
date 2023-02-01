@@ -38,9 +38,13 @@
 
 6. peatükk Korteriühistute register
 
+6¹. peatükk Vaidluste kohtuväline lahendamine
+
 7. peatükk Rakendussätted
 
 - 1. jagu Seaduse kohaldamine vallasasjadele
+
+- 1¹. jagu Seaduse kohaldamine korteriomanike vahel sõlmitud kasutuskorra kokkuleppele
 
 - 2. jagu Üleminekusätted
 

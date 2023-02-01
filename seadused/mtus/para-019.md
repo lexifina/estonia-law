@@ -18,4 +18,4 @@
 
 - 8) muude küsimuste otsustamine, mida ei ole seaduse või põhikirjaga antud teiste organite pädevusse.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 1–6 nimetatud küsimuste otsustamist ei tohi põhikirjaga anda juhatuse või muu organi pädevusse.
+(2) Käesoleva paragrahvi lõike 1 punktides 1–6 nimetatud küsimuste otsustamist ei tohi põhikirjaga anda juhatuse või muu organi pädevusse. Muu organ käesoleva lõike tähenduses ei ole käesoleva seaduse §-s 25 sätestatud volinike koosolek.

@@ -1,6 +1,6 @@
 # § 4. Eriomandi ese
 
-(1) Eriomandi ese on ruumiliselt piiritletud eluruum või mitteeluruum ning selle juurde kuuluvad hoone osad, mida on võimalik eraldi kasutada ning mida saab muuta, kõrvaldada või lisada kaasomandit või teise korteriomaniku õigusi kahjustamata või hoone välist kuju muutmata.
+(1) Eriomandi ese on ruumiliselt piiritletud eluruum või mitteeluruum ning selle juurde kuuluvad hoone osad, mida on võimalik eraldi kasutada ning mida saab muuta, kõrvaldada või lisada kaasomandit või teise korteriomaniku õigusi kahjustamata või hoone välist kuju muutmata. Igale eriomandi esemele peab olema eraldi juurdepääs.
 
 (2) Eriomandi eseme hulka võib eluruumi või mitteeluruumi koosseisus kuuluda ka püsiva markeeringuga tähistatud garaažiosa.
 

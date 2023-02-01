@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatut ei kohaldata, kui kõik korteriomandid kuuluvad ühele isikule. Sel juhul peavad korteriühistu ja korteriomaniku vahelised tehingud olema kirjalikud või tuleb viivitamata vormistada korteriomaniku allkirjastatud dokument tehingu oluliste tingimuste kohta.
 
-(5) Üldkoosolekul võib osaleda korteriomanik ise või tema esindaja, kelle esindusõiguse olemasolu on kirjaliku dokumendiga tõendatud. Esindaja osavõtt üldkoosolekust ei võta korteriomanikult õigust osaleda üldkoosolekul. Korteriühistu põhikirjaga võib ette näha sama isiku poolt esindatavate korteriomanike ülemmäära.
+(5) Üldkoosolekul võib osaleda korteriomanik ise või tema esindaja, kelle esindusõiguse olemasolu on kirjaliku dokumendiga tõendatud. Põhikirjaga ei või piirata korteriühistu liikme õigust määrata esindaja. Esindaja osavõtt üldkoosolekust ei võta korteriomanikult õigust osaleda üldkoosolekul. Korteriühistu põhikirjaga võib ette näha sama isiku poolt esindatavate korteriomanike ülemmäära.

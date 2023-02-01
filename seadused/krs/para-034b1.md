@@ -22,6 +22,8 @@
 
 (4) Hoonestusõiguse ja hüpoteegi kustutamiseks vastavalt hoonestaja või hüpoteegipidaja avalduse alusel on vaja kinnisasja omaniku nõusolekut.
 
+(4¹) Kinnisasja omaniku nõusolek kohtuliku hüpoteegi kustutamiseks ei ole vajalik, kui maksuhaldur taotleb kande kustutamist maksukorralduse seaduse § 136¹ lõike 3 alusel.
+
 (5) Puudutatud isiku nõusolek peab olema notariaalselt kinnitatud.
 
 (5¹) Puudutatud isiku notariaalselt kinnitatud nõusolek loetakse võrdseks digitaalallkirjastatud või notariaadiseaduse § 53 lõike 1 punkti 5² alusel kinnitatud nõusolekuga.
