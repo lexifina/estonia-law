@@ -22,6 +22,8 @@
 
 (9) Kui laps sünnib surnult või sureb 70 kalendripäeva jooksul pärast sündi, on emal, kelle raseduse on tuvastanud arst või ämmaemand ja kellel ei ole õigust ajutise töövõimetuse hüvitisele ravikindlustuse seaduse alusel, õigus saada ema vanemahüvitist 30 järjestikust kalendripäeva lapse surmale järgnevast päevast.
 
+(9¹) Kui laps sureb enne kolmeaastaseks saamist, on lapse mõlemal vanemal õigus saada jagatavat vanemahüvitist 30 järjestikust kalendripäeva lapse surmale järgnevast päevast, juhul kui vanemal ei ole õigust saada vanemahüvitist käesoleva paragrahvi lõike 7, 8 või 9 alusel.
+
 (10) Isikule, kellel on õigus vanemahüvitisele ja kellel tekib see õigus ka seoses teise lapse või teiste laste kasvatamisega, makstakse vanemahüvitist ühe lapse kohta isiku valikul järgmiselt:
 
 - 1) eelmise lapse eest vanemahüvitise maksmise jätkamise korral väheneb hüvitise maksmise periood järgmise lapse eest nende kalendripäevade võrra, millal isikule makstakse jagatavat vanemahüvitist eelmise lapse eest;

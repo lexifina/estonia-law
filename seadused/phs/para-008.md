@@ -8,6 +8,6 @@
 
 (4) Perehüvitisi makstakse sotsiaalseadustiku üldosa seaduse §-s 28 sätestatud korras.
 
-(5) Kui perehüvitiste saajale makstakse Sotsiaalkindlustusameti kaudu teisi sotsiaalkindlustushüvitisi posti teel kojukandega, rakendatakse perehüvitiste väljamaksmiseks sama viisi.
+(5) Kui perehüvitiste saajale makstakse Sotsiaalkindlustusameti kaudu teisi sotsiaalkindlustushüvitisi kojukandega, rakendatakse perehüvitiste väljamaksmiseks sama viisi.
 
 (6) Perehüvitiste arvutamisel, määramisel, maksmisel ja tasaarvestamisel ümardatakse summa ühe sendi täpsusega.

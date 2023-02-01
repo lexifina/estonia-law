@@ -6,7 +6,7 @@
 
 (3) Ühe kalendrikuu keskmise isikustatud sotsiaalmaksu suuruse arvutamise periood (edaspidi käesolevas jaos arvestusperiood) on:
 
-- 1) isikul, kellel on enne lapse sündi õigus ema vanemahüvitisele, lapse eeldatavale sünnikuule eelnenud 21 kalendrikuud, millest on maha arvatud lapse sünnikuule eelnenud üheksa kalendrikuud;
+- 1) isikul, kellel on enne lapse sündi õigus ema vanemahüvitisele, lapse eeldatavale sünnikuule eelnenud 21 kalendrikuud, millest on maha arvatud lapse eeldatavale sünnikuule eelnenud üheksa kalendrikuud;
 
 - 2) teistel vanemahüvitise saamise õigust omavatel isikutel ja käesoleva lõike punktis 1 nimetatud isikul jagatava vanemahüvitise saamise õiguse tekkimisel lapse sünnikuule eelnenud 21 kalendrikuud, millest on maha arvatud lapse sünnikuule eelnenud üheksa kalendrikuud.
 
