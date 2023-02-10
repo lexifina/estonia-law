@@ -34,6 +34,8 @@
 
 (4) Vabariigi Valitsus või tema volitatud minister kehtestab määrusega Euroopa Liidu toetuse ja välisabi taotlemise ning kasutamise tingimused ja korra.
 
+(4¹) Vabariigi Valitsus või tema volitatud minister võib halduslepinguga volitada Euroopa Liidu toetusest või välisabist rahastatava toetusprogrammi elluviimisega seotud haldusülesannet täitma riigi sihtasutuse või riigi osalusel asutatud sihtasutuse, kohaldamata halduskoostöö seaduse § 5 lõikeid 2 ja 3, § 6 lõikeid 1 ja 2 ning § 14 lõiget 1. Sellise halduslepingu sõlmimisele ei kohaldata halduskoostöö seaduse § 13 ega § 14 lõiget 3.
+
 (5) Vabariigi Valitsus kehtestab määrusega Euroopa Liidu toetuse ja välisabi tagasinõudmise ning tagasimaksmise tingimused ja korra.
 
 (5¹) Käesoleva paragrahvi lõike 4 alusel kehtestatud määruse alusel antud toetuse suhtes lõike 5 alusel antud määruse kohaselt tehtud tagasinõude otsus on täitedokument täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses. Kui tagasimaksmisele kuuluvat toetust ei maksta tagasi tähtaja jooksul ja seda ei ole võimalik selle aja jooksul tasaarvestada samale isikule väljamaksmisele kuuluva toetusega, võib tagasinõude otsuse teinud asutus anda otsuse sundtäitmisele täitemenetluse seadustikus sätestatud korras.
