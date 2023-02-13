@@ -1,8 +1,8 @@
 # § 49². Alkoholi maksumärkide tellimine ja väljastamine
 
-(1) Maksumärgid tellib alkoholi importija, aktsiisilaopidaja, registreeritud kaubasaaja või käesoleva seaduse § 21¹ lõikes 1 nimetatud isik Maksu- ja Tolliametilt maksumärkide andmekogu kaudu. Maksu- ja Tolliamet võtab vastu maksumärkide tellimuse ja väljastab maksumärgid tellijale, kui viimane vastab kõikidele alljärgnevatele tingimustele:
+(1) Maksumärgid tellib alkoholi importija, aktsiisilaopidaja, registreeritud kaubasaaja või sertifitseeritud kaubasaaja Maksu- ja Tolliametilt maksumärkide andmekogu kaudu. Maksu- ja Tolliamet võtab vastu maksumärkide tellimuse ja väljastab maksumärgid tellijale, kui viimane vastab kõikidele alljärgnevatele tingimustele:
 
-- 1) isikul on kehtiv aktsiisilao tegevusluba või registreeritud kaubasaaja tegevusluba, importijal on alkoholi impordi alane märge majandustegevuse registris või isikul on alkoholi jaemüügi, hulgimüügi või toitlustamise alane märge majandustegevuse registris ja esitatud on käesoleva seaduse § 44⁴ lõike 1 punktis 1 nimetatud kirjalik teatis;
+- 1) isikul on kehtiv aktsiisilao tegevusluba või registreeritud kaubasaaja tegevusluba, importijal on alkoholi impordi alane märge majandustegevuse registris või isik on registreeritud sertifitseeritud kaubasaajaks maksuhalduri infosüsteemis;
 
 - 2) isikul ei ole maksuvõlga, sealhulgas ajatatud maksuvõlga;
 

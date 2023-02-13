@@ -1,8 +1,8 @@
 # § 62. Maksumärkide tellimine ja väljastamine
 
-(1) Maksumärgid tellib Maksu- ja Tolliametilt maksumärkide andmekogu kaudu tubakatoodete importija, aktsiisilaopidaja, registreeritud kaubasaaja või käesoleva seaduse §-s 21¹ nimetatud isik. Maksu- ja Tolliamet võtab vastu maksumärkide tellimuse ja väljastab maksumärgid tellijale, kui ta vastab kõikidele alljärgnevatele tingimustele:
+(1) Maksumärgid tellib Maksu- ja Tolliametilt maksumärkide andmekogu kaudu tubakatoodete importija, aktsiisilaopidaja, registreeritud kaubasaaja või sertifitseeritud kaubasaaja. Maksu- ja Tolliamet võtab vastu maksumärkide tellimuse ja väljastab maksumärgid tellijale, kui ta vastab kõikidele alljärgnevatele tingimustele:
 
-- 1) isikul on kehtiv aktsiisilao tegevusluba või registreeritud kaubasaaja tegevusluba, importijal on tubakatoote impordi alane märge majandustegevuse registris või isikul on tubakatoote hulgimüügi või jaemüügi alane märge majandustegevuse registris ja esitatud on käesoleva seaduse § 44⁴ lõike 1 punktis 1 nimetatud kirjalik teatis;
+- 1) isikul on kehtiv aktsiisilao tegevusluba või registreeritud kaubasaaja tegevusluba, importijal on tubakatoote impordi alane märge majandustegevuse registris või isik on registreeritud sertifitseeritud kaubasaajaks maksuhalduri infosüsteemis;
 
 - 2) isikul ei ole maksuvõlga, sealhulgas ajatatud maksuvõlga;
 

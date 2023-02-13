@@ -1,10 +1,10 @@
 # § 31. Tagatis
 
-(1) Tagatis esitatakse ajutises aktsiisivabastuses aktsiisilattu toimetatavalt, aktsiisilaos toodetavalt, ladustatavalt ning aktsiisilaost lähetatavalt kaubalt aktsiisi maksmise tagamiseks. Põlevkivikütteõli tootja ei pea esitama tagatist tema poolt aktsiisilaos ajutises aktsiisivabastuses toodetavalt ja ladustatavalt omatoodetud põlevkivikütteõlilt. Riigi omandis oleva kütust käitleva kaitseväe aktsiisilao (edaspidi kaitseväe aktsiisiladu) puhul tagatist ei nõuta.
+(1) Tagatis esitatakse käesolevas seaduses sätestatud juhtudel aktsiisikaubalt aktsiisi maksmise tagamiseks. Tagatis peab katma ka teises liikmesriigis tekkida võiva aktsiisi maksmise kohustuse. Aktsiisilaopidaja esitab tagatise ajutises aktsiisivabastuses toodetavalt, ladustatavalt ja lähetatavalt aktsiisikaubalt ning aktsiisikaubalt, millele kohaldab ajutist aktsiisivabastust muudel eespool nimetamata juhtudel. Põlevkivikütteõli tootja ei pea esitama tagatist tema poolt aktsiisilaos ajutises aktsiisivabastuses toodetavalt ja ladustatavalt omatoodetud põlevkivikütteõlilt. Riigi omandis oleva kütust käitleva Kaitseväe aktsiisilao (edaspidi kaitseväe aktsiisiladu) ja kütuse alaliselt paigaldatud torujuhtme kaudu ajutises aktsiisivabastuses liikumise puhul tagatist ei nõuta.
 
 (1¹) Registreeritud kaubasaaja esitab tagatise oma tegevuskohta vastuvõetavalt aktsiisikaubalt aktsiisi maksmise tagamiseks.
 
-(1²) Käesoleva seaduse §-s 21¹ nimetatud isik esitab tagatise teises liikmesriigis tarbimisse lubatud aktsiisikaubalt aktsiisi maksmise tagamiseks selle toimetamisel Eestisse.
+(1²) Sertifitseeritud kaubasaaja esitab tagatise teises liikmesriigis tarbimisse lubatud aktsiisikaubalt aktsiisi maksmise tagamiseks selle toimetamisel Eestisse.
 
 (1³) Käesoleva seaduse §-s 21² nimetatud juhul esitab tagatise aktsiisi maksmise eest vastutav isik.
 
@@ -28,9 +28,9 @@
 
 (2¹) Maksu- ja Tolliamet võib nõuda energia aktsiisivabastuse luba omavalt elektrointensiivselt ettevõtjalt või intensiivse gaasitarbimisega ettevõtjalt tagatist soodusaktsiisimääraga tarbitavalt elektrienergialt ja maagaasilt aktsiisi maksmise tagamiseks, kui on alust arvata, et maksukohustus võib suureneda või jääda täitmata.
 
-(3) Maksukorralduse seaduses reguleerimata juhtudel kohaldatakse tagatise aktsepteerimisel, kasutamisel ja vabastamisel tollialastes õigusaktides tollivõla kohta sätestatut.
+(3) Tagatis esitatakse, aktsepteeritakse ja vabastatakse ning seda kasutatakse kooskõlas maksukorralduse seadusega.
 
-(4) Tagatissumma määrab Maksu- ja Tolliamet. Tagatissumma määramisel lähtutakse aktsiisilaopidaja, registreeritud kaubasaaja, aktsiisilao tegevusloa taotleja, registreeritud kaubasaaja tegevusloa taotleja, kaugmüügil aktsiisikauba vastuvõtja, maksuesindaja, registreeritud kaubasaatja või käesoleva paragrahvi lõikes 2 nimetatud isiku poolt arvutatud tekkida võiva või tekkinud maksukohustuse suurusest.
+(4) Tagatissumma määrab Maksu- ja Tolliamet. Tagatissumma määramisel lähtutakse tagatise esitaja arvutatud tekkida võiva või tekkinud maksukohustuse suurusest, arvestades aktsiisi maksmise kohustuse tekkimise võimalusega teises liikmesriigis.
 
 (5) Tekkida võiva või tekkinud maksukohustuse suurus arvutatakse:
 
@@ -52,7 +52,9 @@
 
 - 4²) käesoleva seaduse §-s 21² nimetatud füüsilise isiku puhul tema vastuvõetava aktsiisikauba koguselt;
 
-- 5) käesoleva seaduse §-s 21¹ nimetatud isiku puhul samaaegselt talle veetava aktsiisikauba suurimalt koguselt.
+- 4³) kaugmüüja puhul Eestisse toimetatava aktsiisikauba koguselt;
+
+- 5) sertifitseeritud kaubasaaja puhul samaaegselt talle veetava aktsiisikauba suurimalt koguselt.
 
 (5¹) [Kehtetu]
 

@@ -10,7 +10,7 @@
 
 - 2²) võtma aktsiisikauba arvele kohe pärast veo lõppemist, eraldi arvestust peab pidama väljaspool aktsiisiladu või registreeritud kaubasaaja tegevuskohta vastuvõetava aktsiisikauba kohta;
 
-- 2³) säilitama paberkandjal dokumendid, mis on siseriiklike aktsiisikauba saatedokumentide haldamise elektroonilises süsteemis (edaspidi SADHES) või nõukogu direktiivi 2008/118/EÜ artiklis 21 nimetatud saatelehe elektroonilises süsteemis olevate dokumentide aluseks, raamatupidamise seaduses sätestatud raamatupidamise algdokumentide säilitamise aja jooksul;
+- 2³) säilitama paberkandjal dokumendid, mis on siseriiklike aktsiisikauba saatedokumentide haldamise elektroonilises süsteemis (edaspidi SADHES) või nõukogu direktiivi (EL) 2020/262 artiklites 20 ja 36 nimetatud saatelehtede elektroonilises süsteemis (edaspidi EMCS) olevate dokumentide aluseks, raamatupidamise seaduses sätestatud raamatupidamise algdokumentide säilitamise aja jooksul;
 
 - 3) pidama arvestust aktsiisimaksukohustuse tekkimise kohta kasvavas kokkuvõttes ja kirjeldama nimetatud arvestuse pidamise korda töökorralduse eeskirjas;
 
@@ -34,7 +34,7 @@
 
 - 12) ladustama aktsiisilaos või registreeritud kaubasaaja tegevuskohas aktsiisikauba selliselt, et kontrolli teostaval ametnikul oleks tagatud juurdepääs igale mahutile ja kaubapartiile ilma kaupu ümber tõstmata;
 
-- 13) tagama Maksu- ja Tolliametile pääsu aktsiisilao või registreeritud kaubasaaja tegevuskoha ruumide ja territooriumi kõikidesse osadesse ning vajaduse korral eraldama talle eraldi tööruumi ja sidepidamisvõimalused;
+- 13) nõustuma järelevalve ja laoseisu kontrolliga ning tagama Maksu- ja Tolliametile pääsu aktsiisilao või registreeritud kaubasaaja tegevuskoha ruumide ja territooriumi kõikidesse osadesse ning vajaduse korral eraldama talle eraldi tööruumi ja sidepidamisvõimalused;
 
 - 14) aktsiisilao puhul aktsiisikauba lähetamisel ajutises aktsiisivabastuses kontrollima selle saaja õigust vastu võtta aktsiisikaupa ajutises aktsiisivabastuses;
 
@@ -58,4 +58,4 @@
 
 (1¹) Aktsiisilaopidaja kajastab laoarvestust käesoleva seaduse § 19 lõikes 1 loetletud kütuste üle, välja arvatud tahkekütuse ja maagaasi üle, maksukorralduse seaduse § 25⁹ lõikes 1 nimetatud andmekogus. Arvestuses kajastatavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Käesoleva seaduse §-s 35 nimetatud aktsiisilaopidaja on kohustatud täitma käesoleva paragrahvi lõike 1 punktides 1, 3, 4, 7, 8, 10, 12 ja 13 sätestatud nõudeid.
+(2) Käesoleva seaduse §-s 35 nimetatud aktsiisilaopidaja on kohustatud täitma käesoleva paragrahvi lõike 1 punktides 1, 3, 4, 7, 8, 12 ja 13 sätestatud nõudeid.

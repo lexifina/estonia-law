@@ -18,6 +18,8 @@
 
 - 4¹) aktsiisikaup, mis on sellise isiku valduses, kelle aktsiisilao tegevusluba on tunnistatud kehtetuks, ja mis hävitatakse tolliseaduse alusel kehtestatud korras 30 päeva jooksul käesoleva seaduse § 44 lõikes 2 nimetatud inventuuriakti koostamise päevast arvates;
 
+- 4²) teises liikmesriigis tarbimisse lubatud ja seejärel Eestisse toimetatud aktsiisikaup, mis hävitatakse maksuhalduri järelevalve all, kui selle kauba suhtes ei ole algatatud menetlust seoses maksukohustuse vähendamisega või täitmisest kõrvalehoidumisega ja kui maksuhaldurile on enne aktsiisi maksmise tähtaega kirjalikku taasesitamist võimaldavas vormis teatatud soovist aktsiisikaup hävitada;
+
 - 5) aktsiisikauba põhjendatud kadu;
 
 - 6) alkohol ja tubakatoode, mille reisija toimetab temaga koos liikuvas pagasis Eestisse käesoleva seaduse §-des 47, 47¹, 57 ja 57¹ lubatud kogustes ja tingimustel;
@@ -94,13 +96,21 @@
 
 - 28⁸) käesoleva seaduse § 19 lõike 14 punktis 2² nimetatud kütus;
 
-- 29) alkohol ja kütus, mis lähetatakse aktsiisilaost teise liikmesriiki nõukogu direktiivi 2008/118/EÜ artikli 12 punktides a, b ja e sätestatud saajale ametialaseks kasutamiseks;
+- 29) alkohol ja kütus, mis lähetatakse aktsiisilaost teise liikmesriiki nõukogu direktiivi (EL) 2020/262 artikli 11 lõike 1 punktides a, b ja f sätestatud saajale ametialaseks kasutamiseks;
 
-- 30) aktsiisikaup, mis lähetatakse aktsiisilaost teise liikmesriiki nõukogu direktiivi 2008/118/EÜ artikli 12 punktides c ja d sätestatud saajale.
+- 30) aktsiisikaup, mis lähetatakse aktsiisilaost teise liikmesriiki nõukogu direktiivi (EL) 2020/262 artikli 11 lõike 1 punktides c, d ja e sätestatud saajale.
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud aktsiisikaupa on õigus importida diplomaatilise kauba deklaratsiooni alusel.
 
-(2¹) Nõukogu rakendusmäärusega (EL) nr 282/2011, millega sätestatakse ühist käibemaksusüsteemi käsitleva direktiivi 2006/112/EÜ rakendusmeetmed (ELT L 77, 23.03.2011, lk 1–22), kehtestatud käibemaksust ja aktsiisist vabastamise tõendit kohaldatakse käesoleva paragrahvi lõike 1 punktides 1–1², 29 ja 30 sätestatud juhtudel, kui aktsiisikaup soetatakse aktsiisilaost. Käesoleva lõike esimeses lauses nimetatud tõendit ei nõuta käesoleva paragrahvi lõikes 2 nimetatud juhul, samuti käesoleva paragrahvi lõike 1 punktides 1¹ ja 1² nimetatud relvajõudude vee- ja õhusõidukite tankimise korral Eestis vahetult selle aktsiisilaopidaja või laevavarustaja poolt, kelle tegevuskoht ning vee- ja õhusõidukite tankimiskoht asuvad sama lennuvälja, kopteriväljaku või sadama territooriumil. Käesoleva lõike esimeses lauses nimetatud tõendit ei nõuta käesoleva paragrahvi lõike 1 punktides 1¹ ja 1² nimetatud relvajõudude õhusõidukite tankimise korral Eestis vahetult kaitseväe aktsiisilao poolt.
+(2¹) Aktsiisivabastuse kohaldamisel käesoleva paragrahvi lõike 1 punkti 1, 1¹, 1², 29 või 30 alusel peab aktsiisikaubaga selle veol teise liikmesriiki, läbi teise liikmesriigi või teisest liikmesriigist Eestisse olema kaasas nõukogu direktiivi (EL) 2020/262 artikli 12 lõikes 3 nimetatud vabastussertifikaat. Vabastussertifikaat annab õiguse aktsiisikaupa aktsiisivabalt importida või soetada aktsiisilaost käesoleva paragrahvi lõike 1 punktides 1, 1¹, 1², 29 ja 30 nimetatud juhul. Vabastussertifikaat ei ole nõutav käesoleva paragrahvi:
+
+- 1) lõikes 2 nimetatud juhul, kui aktsiisikauba importimise koht ja sihtliikmesriik on Eesti;
+
+- 2) lõike 1 punktides 1¹ ja 1² nimetatud relvajõudude vee- ja õhusõidukite tankimise korral Eestis vahetult selle aktsiisilaopidaja või laevavarustaja poolt, kelle tegevuskoht ning vee- ja õhusõidukite tankimiskoht asuvad sama lennuvälja, kopteriväljaku või sadama territooriumil;
+
+- 3) lõike 1 punktides 1¹ ja 1² nimetatud relvajõududele kütuse võõrandamise korral Eestis vahetult Kaitseväe aktsiisilao poolt.
+
+(2²) Käesoleva paragrahvi lõike 1 punktides 1–1² nimetatud isiku või asutuse õigust aktsiisivaba aktsiisikauba soetamiseks kinnitab vabastussertifikaadil valdkonna eest vastutav minister või tema volitatud ametnik.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 16 ja 17 nimetatud aktsiisivabastust ei kohaldata toitlustusettevõttes ega kaubandusettevõttes toidu valmistamiseks kasutatavale alkoholile. Toitlustusettevõttes ja kaubandusettevõttes toidu valmistamiseks kasutatavale lõhna- ja maitseainele kohaldatakse aktsiisivabastust tingimusel, et lõhna- ja maitseaine on kõrgel määral kontsentreeritud ja villitud kuni 0,05-liitrise mahuga müügipakendisse, millest lõhna- ja maitseainet saab kätte tilkhaaval.
 
@@ -108,7 +118,7 @@
 
 (5) Aktsiisivabastusena antava riigiabi korral kohaldatakse aktsiisivabastust pärast Euroopa Komisjoni poolt loa andmist kuni loa kehtivuse lõpuni.
 
-(6) Maksuhalduril on alust arvata, et reisija toodud aktsiisikaupa kasutatakse ärilisel eesmärgil, kui:
+(6) Maksuhalduril on alust arvata, et reisija toodud aktsiisikaupa või füüsilisele isikule välisriigist saadetud kaupa kasutatakse ärilisel eesmärgil, kui:
 
 - 1) alkoholi ja tubakatoodete kogus ületab käesoleva seaduse §-des 47¹ ja 57¹ sätestatud piirnorme või
 

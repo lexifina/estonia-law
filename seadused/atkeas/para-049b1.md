@@ -12,7 +12,7 @@
 
 - 3) selle kasutusele võtmisel aktsiisilaos otstarbel, millele ei kohaldata ajutist aktsiisivabastust ega aktsiisivabastust;
 
-- 4) registreeritud kaubasaaja või käesoleva seaduse §-s 21¹ nimetatud isiku poolt alkoholi võõrandamisel, kui alkoholile ei kohaldata aktsiisivabastust;
+- 4) registreeritud kaubasaaja või sertifitseeritud kaubasaaja poolt alkoholi võõrandamisel, kui alkoholile ei kohaldata aktsiisivabastust;
 
 - 5) selle tarbimisse lubamisel, välja arvatud käesoleva paragrahvi lõikes 4 nimetatud juhtudel või aktsiisivabastuse kohaldamisel.
 
@@ -30,7 +30,7 @@
 
 - 6) alkohol on ravim ravimiseaduse mõistes.
 
-(5) Alkoholi peab Eestis maksumärgistama aktsiisilaos või tollilaos. Käesoleva seaduse §-s 21¹ nimetatud isiku tegevuskohas ja registreeritud kaubasaaja tegevuskohas on teisest liikmesriigist Eestisse toimetatud alkoholi maksumärgistamine lubatud, kui alkoholile kinnitamiseks kasutatavad maksumärgid on isiku valduses hiljemalt alkoholi tegevuskohta vastuvõtmise päeval ning maksumärgid kinnitatakse tootele viivitamata. Alkoholi müügipakendilt maksumärgi eemaldamine ja uuega asendamine on lubatud vaid aktsiisilaos või tollilaos.
+(5) Alkoholi peab Eestis maksumärgistama aktsiisilaos või tollilaos. Sertifitseeritud kaubasaaja tegevuskohas ja registreeritud kaubasaaja tegevuskohas on teisest liikmesriigist Eestisse toimetatud alkoholi maksumärgistamine lubatud, kui alkoholile kinnitamiseks kasutatavad maksumärgid on isiku valduses hiljemalt alkoholi tegevuskohta vastuvõtmise päeval ning maksumärgid kinnitatakse tootele viivitamata. Alkoholi müügipakendilt maksumärgi eemaldamine ja uuega asendamine on lubatud vaid aktsiisilaos või tollilaos.
 
 (6) [Kehtetu]
 
@@ -46,7 +46,7 @@
 
 (12) Maksumärgistatud alkoholi võib importida ja teisest liikmesriigist vastu võtta üksnes maksumärkide tellija. Aktsiisiga maksustamata maksumärgistatud alkoholi on lubatud aktsiisilaopidaja poolt lähetada teisele Eestis asuvale aktsiisilaopidajale, kui Maksu- ja Tolliametile on maksumärkide andmekogu kaudu teatatud lähetatava alkoholi müügipakendile kinnitatud maksumärkide numbrid.
 
-(12¹) Registreeritud kaubasaaja ja käesoleva seaduse §-s 21¹ nimetatud isik võivad maksumärgistamata alkoholi võtta teisest liikmesriigist vastu üksnes juhul, kui nad on sellele alkoholile maksumärkide tellijad.
+(12¹) Registreeritud kaubasaaja ja sertifitseeritud kaubasaaja võivad maksumärgistamata alkoholi võtta teisest liikmesriigist vastu üksnes juhul, kui nad on sellele alkoholile maksumärkide tellijad.
 
 (13) [Kehtetu]
 

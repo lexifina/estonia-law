@@ -20,6 +20,8 @@
 
 - 3⁴) alternatiivsete tubakatoodete toimetamisel aktsiisilaost teise liikmesriiki;
 
+- 3⁵) aktsiisikauba toimetamisel aktsiisilaost tolliasutusse, kus ekspordiks vabastatud kaup suunatakse komisjoni delegeeritud määruse (EL) 2015/2446, millega täiendatakse Euroopa Parlamendi ja nõukogu määrust (EL) nr 952/2013 seoses liidu tolliseadustiku teatavaid sätteid täpsustavate üksikasjalike eeskirjadega (ELT L 343, 29.12.2015, lk 1−557), artikli 189 lõike 4 kohaselt välistransiidiprotseduurile;
+
 - 4) aktsiisikauba toimetamisel aktsiisilaost, mille aktsiisilao tegevusluba on tunnistatud kehtetuks või mille aktsiisilao tegevusloa kehtivus on peatatud, teise aktsiisilattu, kui aktsiisilaopidaja, kellele aktsiisikaup lähetatakse, võtab selle vastu lähetaja juures;
 
 - 5) imporditud aktsiisikauba toimetamisel vahetult pärast importimist aktsiisilattu aktsiisilaopidaja poolt;

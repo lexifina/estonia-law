@@ -2,10 +2,14 @@
 
 Maksuesindaja on kohustatud:
 
-- 1) pidama dokumenteeritud arvestust kaugmüüjate kohta, keda esindatakse aktsiisi maksmisel, ning aktsiisikauba saajate kohta, registreerides käesoleva seaduse §-des 44² ja 44⁴ loetletud andmed;
+- 1) pidama dokumenteeritud arvestust kaugmüüjate kohta käesoleva seaduse § 44² lõike 2 alusel saadud andmete lõikes;
 
-- 2) pidama arvestust aktsiisimaksukohustuse tekkimise kohta kasvavas kokkuvõttes;
+- 2) pidama arvestust aktsiisi maksmise kohustuse tekkimise kohta kasvavas kokkuvõttes;
 
-- 3) käesoleva seaduse § 44² lõikes 1 nimetatud teatise hilinemisel viivitamatult välja selgitama hilinemise asjaolud. Kui teatis ei ole maksuesindajale saabunud hiljemalt 10. päeval kaugmüüja poolt teatatud aktsiisikauba kättetoimetamise päevast arvates, teavitama sellest kirjalikult Maksu- ja Tolliametit;
+- 3) tagama aktsiisi maksmise ja esitama maksuhaldurile tagatise;
 
-- 4) kaugmüügil tekkinud aktsiisikauba kao avastamisel teavitama viivitamata sellest Maksu- ja Tolliametit ning koostama akti, kus näidatakse kao suurus ja tekkimise põhjused, ning esitama selle koos asjakohaste tõenditega Maksu- ja Tolliametile.
+- 4) suurendama tagatist seitsme tööpäeva jooksul või maksuhaldurile põhjendatud juhul 14 tööpäeva jooksul vastavalt maksuhalduri määratud tagatissummale;
+
+- 5) viivitamata teavitama maksuhaldurit kaugmüüjalt andmete kättesaamise probleemidest;
+
+- 6) aktsiisikauba veol tekkinud kadude korral koostama viivitamata akti, milles näidatakse kao suurus ja tekkimise põhjused, ning esitama selle koos asjakohaste tõenditega maksuhaldurile.
