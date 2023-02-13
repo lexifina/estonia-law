@@ -4,7 +4,7 @@
 
 (1¹) [Kehtetu]
 
-(1²) Aktsiisikauba põhjendamata kadude või aktsiisikaubaga seotud rikkumiste korral liikmesriikidevahelise veo ajal loetakse kauba tarbimisse lubamise kohaks liikmesriik, kus tekkis kadu või toimus rikkumine või kus avastati kadu või rikkumine, kui ei olnud võimalik kindlaks teha kao tekkimise või rikkumise toimepaneku kohta.
+(1²) Aktsiisikauba põhjendamata kadude või aktsiisikaubaga seotud rikkumiste korral liikmesriikidevahelise veo ajal loetakse kauba tarbimisse lubamise kohaks liikmesriik, kus tekkis kadu või toimus rikkumine või kus avastati kadu või rikkumine, kui ei olnud võimalik kindlaks teha kao tekkimise või rikkumise toimepaneku kohta. Kui enne kolme aasta möödumist aktsiisi maksmise kohustuse tekkimisest tehakse kindlaks liikmesriik, kus toimus rikkumine või tekkis aktsiisikauba põhjendamata kadu, maksustatakse aktsiisikaup selles liikmesriigis.
 
 (1³) Kui Eestist teise liikmesriiki ajutises aktsiisivabastuses lähetatud aktsiisikaup ei jõudnud sihtkohta ja rikkumise toimumise kohta ei ole võimalik kindlaks teha, loetakse rikkumise toimumise kohaks Eesti ja maksustamisel võetakse aluseks aktsiisimäär, mis kehtis aktsiisikauba lähetamise päeval.
 

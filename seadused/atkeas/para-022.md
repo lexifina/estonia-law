@@ -16,9 +16,9 @@
 
 - 7) vedela põlevaine käitleja, tahkekütusest soojuse tootja, biokütuse käitleja, käesoleva seaduse § 24 lõikes 5⁴ nimetatud vedelgaasi tarbija ja jäätmetest kütuse tootja, kes ei ole aktsiisilaopidajad;
 
-- 7¹) maksuesindaja või kaugmüügil aktsiisikauba vastuvõtja;
+- 7¹) maksuesindaja, kaugmüüja või kaugmüügil aktsiisikauba vastuvõtja;
 
-- 7²) registreeritud kaubasaaja ja käesoleva seaduse §-s 21¹ nimetatud isik;
+- 7²) registreeritud kaubasaaja ja sertifitseeritud kaubasaaja;
 
 - 7³) isik, kelle registreeritud kaubasaaja tegevusluba on tunnistatud kehtetuks;
 

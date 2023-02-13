@@ -1,6 +1,6 @@
 # § 24. Maksukohustuse tekkimine
 
-(1) Maksukohustus tekib aktsiisikauba tarbimisse lubamisel või teisest liikmesriigist ilma ajutise aktsiisivabastuseta Eestisse toimetamisel, kui käesolevas seaduses ei ole sätestatud teisiti.
+(1) Maksukohustus tekib aktsiisikauba tarbimisse lubamisel või teisest liikmesriigist ilma ajutise aktsiisivabastuseta Eestisse saabumise päeval, kui käesolevas seaduses ei ole sätestatud teisiti.
 
 (2) Maksukohustuse tekkimisel on aktsiisimaksja kohustatud arvutama tasumisele kuuluva aktsiisisumma ja maksma selle käesoleva seaduse §-s 25 sätestatud tähtpäevaks.
 
@@ -108,7 +108,7 @@
 
 (11¹) Õhusõidukit ja laeva käitaval ettevõtjal tekib maksukohustus aktsiisiga maksustamata aktsiisikauba põhjendamata kaolt selle tekkimise päeval või kui kao tekkimise päeva ei ole võimalik kindlaks teha, siis kao avastamise päeval.
 
-(12) Käesoleva seaduse § 22 lõike 1 punktis 4 nimetatud isikul tekib maksukohustus rikkumise objektiks olnud aktsiisikaubalt või maksumärgilt rikkumise päeval või kui rikkumise päeva ei ole võimalik kindlaks teha, siis rikkumise avastamise päeval. Kui ei ole võimalik kindlaks teha käesoleva seaduse § 22 lõike 1 punktis 4 nimetatud isikut, tekib maksukohustus isikul, kes valdab rikkumise objektiks olnud aktsiisikaupa. Maksumärk loetakse rikkumise objektiks, kui see kinnitatakse tootele, mis ei kuulu maksumärgistamisele.
+(12) Rikkumise objektiks olnud aktsiisikaubalt või maksumärgilt maksab aktsiisi isik, kes on esitanud aktsiisi maksmise tagatise. Kui tagatise esitajat ei ole võimalik kindlaks teha, maksab aktsiisi käesoleva seaduse § 22 lõike 1 punktis 4 nimetatud isik. Kui ei ole võimalik kindlaks teha ka käesoleva seaduse § 22 lõike 1 punktis 4 nimetatud isikut, maksab aktsiisi rikkumise objektiks olnud aktsiisikauba valdaja. Maksukohustus tekib rikkumise objektiks olnud aktsiisikaubalt või maksumärgilt rikkumise päeval või kui rikkumise päeva ei ole võimalik kindlaks teha, siis rikkumise avastamise päeval. Maksumärk loetakse rikkumise objektiks, kui see kinnitatakse tootele, mis ei kuulu maksumärgistamisele.
 
 (13) Käesoleva seaduse § 22 lõike 1 punktis 6 nimetatud isikul tekib maksukohustus käesoleva paragrahvi lõikes 3 nimetatud juhtudel.
 
@@ -124,13 +124,13 @@
 
 - 2) aktsiisikauba ajutises aktsiisivabastuses veol tekkinud põhjendamata kaolt selle tekkimise päeval või kui kao tekkimise päeva ei ole võimalik kindlaks teha, siis kao avastamise päeval.
 
-(17) Käesoleva seaduse §-s 21¹ nimetatud isikul tekib maksukohustus teisest liikmesriigist lähetatud aktsiisikaubalt selle vastuvõtmise või Eestisse saabumise päeval ning temale väljastatud maksumärkidelt 91. päeval nende maksuhaldurilt kättesaamise päevast arvates, kui maksumärgid ei ole kinnitatud aktsiisikaubale ega selle müügipakendile või kui teise liikmesriiki toimetatud maksumärgid ei ole Eestisse tagasi toimetatud aktsiisikaubale ega selle müügipakendile kinnitatult ja need maksumärgid on maksuhaldurile tagastamata või maksuhalduri esindaja juuresolekul hävitamata. Teises liikmesriigis tarbimisse lubatud aktsiisikaubalt ei teki maksukohustust, kui aktsiisikauba võtab vastu:
+(17) Sertifitseeritud kaubasaajal tekib maksukohustus teisest liikmesriigist lähetatud aktsiisikaubalt selle vastuvõtmise päeval või selle kauba Eestisse saabumise päeval, kui ta võttis aktsiisikauba vastu teises liikmesriigis, ning temale väljastatud maksumärkidelt 91. päeval nende maksuhaldurilt kättesaamise päevast alates, kui maksumärgid ei ole kinnitatud aktsiisikaubale ega selle müügipakendile või kui teise liikmesriiki toimetatud maksumärgid ei ole Eestisse tagasi toimetatud aktsiisikaubale ega selle müügipakendile kinnitatult ja need maksumärgid on maksuhaldurile tagastamata või maksuhalduri esindaja juuresolekul hävitamata. Teises liikmesriigis tarbimisse lubatud aktsiisikaubalt ei teki käesoleva lõike alusel maksukohustust, kui aktsiisikauba võtab vastu:
 
-- 1) isik, kellel on õigus seda kaupa aktsiisivabastuse loa alusel kasutada või vastu võtta;
+- 1) sertifitseeritud kaubasaaja, kellel on õigus seda kaupa aktsiisivabastuse loa alusel kasutada või vastu võtta;
 
-- 2) aktsiisilaopidaja käesoleva seaduse § 26 lõike 1 punktis 2¹ sätestatud juhul.
+- 2) sertifitseeritud kaubasaajana registreeritud aktsiisilaopidaja käesoleva seaduse § 26 lõike 1 punktis 2¹ sätestatud juhul.
 
-(18) Käesoleva seaduse § 21¹ lõikes 1 nimetatud juhul tekib aktsiisi maksmise eest vastutaval isikul maksukohustus teisest liikmesriigist lähetatud aktsiisikauba põhjendamata kaolt selle tekkimise päeval või, kui põhjendamata kao tekkimise päeva ei ole võimalik kindlaks teha, siis põhjendamata kao avastamise päeval.
+(18) Sertifitseeritud kaubasaajal tekib maksukohustus teisest liikmesriigist lähetatud aktsiisikauba põhjendamata kaolt selle tekkimise päeval või, kui põhjendamata kao tekkimise päeva ei ole võimalik kindlaks teha, siis põhjendamata kao avastamise päeval.
 
 (19) Käesoleva seaduse §-s 21² nimetatud isikul tekib maksukohustus aktsiisikaubalt selle saaja poolt vastuvõtmise päeval. Aktsiisi maksmise eest vastutaval isikul tekib maksukohustus aktsiisikauba põhjendamata kaolt, mis tekkis kaugmüügil aktsiisikauba veol teisest liikmesriigist Eestisse, selle tekkimise päeval, või kui põhjendamata kao tekkimise päeva ei ole võimalik kindlaks teha, siis põhjendamata kao avastamise päeval.
 

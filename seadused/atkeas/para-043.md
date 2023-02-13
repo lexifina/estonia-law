@@ -16,7 +16,7 @@
 
 (1¹) Maksuhaldur võib keelduda aktsiisilao tegevusloa või registreeritud kaubasaaja tegevusloa kehtetuks tunnistamisest omaniku taotlusel ajal, millal tegevusloa omaniku tegevusloa kehtivus on peatatud käesoleva seaduse § 42 lõike 2 punktides 1–5 nimetatud põhjustel.
 
-(2) Maksuhaldur võib aktsiisilao tegevusloa või registreeritud kaubasaaja tegevusloa tunnistada kehtetuks, kui tagatis puudub või on toime pandud käesoleva seaduse § 42 lõike 2 punktides 1–3 nimetatud rikkumine.
+(2) Maksuhaldur võib aktsiisilao tegevusloa või registreeritud kaubasaaja tegevusloa tunnistada kehtetuks, kui tagatis puudub või on toime pandud käesoleva seaduse § 42 lõike 2 punktides 1–3 nimetatud rikkumine või loa omanik ei ole käidelnud aktsiisikaupa viimase 12 kalendrikuu jooksul.
 
 (3) Kui ettevõtjal on mitu aktsiisiladu või registreeritud kaubasaaja tegevuskohta, tunnistatakse aktsiisilao tegevusluba või registreeritud kaubasaaja tegevusluba kehtetuks kõigi aktsiisiladude ja registreeritud kaubasaaja tegevuskohtade suhtes.
 

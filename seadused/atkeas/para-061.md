@@ -14,7 +14,7 @@
 
 - 3) kasutusse võtmisel aktsiisilaos otstarbel, millele ei kohaldata ajutist aktsiisivabastust ega aktsiisivabastust;
 
-- 3¹) registreeritud kaubasaaja või käesoleva seaduse §-s 21¹ nimetatud isiku poolt tubakatoote võõrandamisel, kui tubakatootele ei kohaldata aktsiisivabastust;
+- 3¹) registreeritud kaubasaaja või sertifitseeritud kaubasaaja poolt tubakatoote võõrandamisel, kui tubakatootele ei kohaldata aktsiisivabastust;
 
 - 4) tarbimisse lubamisel, kui tubakatootele ei kohaldata aktsiisivabastust.
 
@@ -26,7 +26,7 @@
 
 - 3) need saadetakse liiduvälisest riigist füüsilisele isikule kasutamiseks mitteärilisel eesmärgil.
 
-(4) Tubakatooteid peab Eestis maksumärgistama aktsiisilaos või tollilaos. Käesoleva seaduse §-s 21¹ nimetatud isiku tegevuskohas ja registreeritud kaubasaaja tegevuskohas on teisest liikmesriigist Eestisse toimetatud tubakatoodete, välja arvatud alternatiivsed tubakatooted, maksumärgistamine lubatud, kui tubakatoodetele kinnitamiseks kasutatavad maksumärgid on isiku valduses hiljemalt tubakatoodete tegevuskohta vastuvõtmise päeval ning maksumärgid kinnitatakse tubakatoodetele viivitamata. Tubakatootelt maksumärgi eemaldamine ja uuega asendamine on lubatud vaid aktsiisilaos või tollilaos.
+(4) Tubakatooteid peab Eestis maksumärgistama aktsiisilaos või tollilaos. Sertifitseeritud kaubasaaja tegevuskohas ja registreeritud kaubasaaja tegevuskohas on teisest liikmesriigist Eestisse toimetatud tubakatoodete, välja arvatud alternatiivsed tubakatooted, maksumärgistamine lubatud, kui tubakatoodetele kinnitamiseks kasutatavad maksumärgid on isiku valduses hiljemalt tubakatoodete tegevuskohta vastuvõtmise päeval ning maksumärgid kinnitatakse tubakatoodetele viivitamata. Tubakatootelt maksumärgi eemaldamine ja uuega asendamine on lubatud vaid aktsiisilaos või tollilaos.
 
 (5) [Kehtetu]
 
@@ -42,4 +42,4 @@
 
 (10) Maksumärgistatud tubakatooteid võib importida ja teisest liikmesriigist vastu võtta üksnes maksumärkide tellija. Aktsiisiga maksustamata maksumärgistatud tubakatooteid võib aktsiisilaopidaja lähetada teisele Eestis asuvale aktsiisilaopidajale, kui Maksu- ja Tolliametile on maksumärkide andmekogu kaudu teatatud lähetatavatele tubakatoodetele või nende müügipakendile kinnitatud maksumärkide kogus ja maksumärgile trükitud andmed.
 
-(11) Registreeritud kaubasaaja ja käesoleva seaduse §-s 21¹ nimetatud isik võivad maksumärgistamata tubakatooteid võtta teisest liikmesriigist vastu üksnes juhul, kui nad on nende tubakatoodete maksumärkide tellijad.
+(11) Registreeritud kaubasaaja ja sertifitseeritud kaubasaaja võivad maksumärgistamata tubakatooteid võtta teisest liikmesriigist vastu üksnes juhul, kui nad on nende tubakatoodete maksumärkide tellijad.

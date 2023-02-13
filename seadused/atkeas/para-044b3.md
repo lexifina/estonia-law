@@ -1,11 +1,13 @@
 # § 44³. Teise liikmesriiki lähetatava tarbimisse lubatud aktsiisikauba lähetaja kohustused
 
-(1) Isik, kes lähetab tarbimisse lubatud aktsiisikauba teise liikmesriiki selle kasutamiseks ärilisel eesmärgil, on kohustatud:
+Isik, kes lähetab tarbimisse lubatud aktsiisikauba teise liikmesriiki ärilisel eesmärgil, peab:
 
-- 1) esitama maksuhaldurile käesoleva seaduse § 45 lõikes 3 nimetatud saatelehe SADHESi kaudu enne aktsiisikauba teise liikmesriiki lähetamist;
+- 1) olema registreeritud sertifitseeritud kaubasaatjana maksuhalduri elektroonilises infosüsteemis enne kauba lähetamist teise liikmesriiki;
 
-- 2) võimaldama tollil kontrollida aktsiisikauba saadetist enne selle lähetamist.
+- 2) võimaldama maksuhalduril kontrollida aktsiisikauba saadetist enne selle lähetamist;
 
-- 3) [Kehtetu]
+- 3) lähetama aktsiisikauba, välja arvatud alternatiivsed tubakatooted, vaid isikule, kellel on sertifitseeritud kaubasaaja staatus aktsiisikauba sihtliikmesriigis;
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud isik peab Maksu- ja Tolliameti nõudmisel põhjendama veoteekonna valikut.
+- 4) täitma käesoleva seaduse §-s 45 sätestatud nõudeid;
+
+- 5) säilitama paberkandjal dokumendid, mis on SADHESis või EMCSis olevate dokumentide aluseks, raamatupidamise seaduses sätestatud raamatupidamise algdokumentide säilitamise aja jooksul.

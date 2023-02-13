@@ -10,12 +10,14 @@
 
 (5) Aktsiisivabastuse loa omanik või käesoleva seaduse § 22 lõike 1 punktis 7 nimetatud isik vastutab aktsiisiga maksustamata aktsiisikauba kaolt aktsiisi maksmise eest alates hetkest, mil ta võttis vastu aktsiisilaost lähetatud aktsiisiga maksustamata aktsiisikauba, või hetkest, mil ta importis aktsiisikauba.
 
+(5¹) Aktsiisikauba iseloomulikest omadustest tuleneva osalise kao korral, mis tekkis ajutises aktsiisivabastuses aktsiisikauba veol liikmesriikide vahel või mis tekkis teises liikmesriigis tarbimisse lubatud aktsiisikauba veol Eestisse, lähtutakse nõukogu direktiivi (EL) 2020/262 artikli 6 lõike 10 alusel kehtestatud aktsiisikauba kao ühisest piirnormist, välja arvatud juhul, kui maksuhalduril on põhjendatud alus kahtlustada rikkumist. Aktsiisikauba kao ühise piirnormi puudumise korral või juhtudel, mida ei ole käsitletud ühist piirnormi sätestavas õigusaktis, lähtutakse Eestis kehtivatest aktsiisikauba kadude maksustamise ja aktsiisivabastuse põhimõtetest.
+
 (6) [Kehtetu]
 
 (7) [Kehtetu]
 
 (8) [Kehtetu]
 
-(9) Aktsiisikauba kao piirnorm aktsiisikauba ladustamisele ja veole kehtestatakse valdkonna eest vastutava ministri määrusega.
+(9) Aktsiisikauba kao piirnorm aktsiisikauba ladustamisele ja veole Eestis kehtestatakse valdkonna eest vastutava ministri määrusega.
 
 (10) Teises liikmesriigis tarbimisse lubatud aktsiisikauba Eestisse veol tekkinud kadude aktsiisiga maksustamisel kohaldatakse samu põhimõtteid, mis ajutises aktsiisivabastuses oleva kauba kadude puhul.
