@@ -42,9 +42,11 @@
 
 - 20) riigilõivu tasumise kuupäeva.
 
+(1¹) Taotlus esitatakse kooskõlas standardandmevormingutega, kui need on Euroopa Liidu õiguse kohaselt kehtestatud.
+
 (2) Taotlusele lisatakse geneetiliselt muundatud organismi või toote riskianalüüs vastavalt käesoleva seaduse § 7 lõikes 3 sätestatule.
 
-(3) Taotluses esitatavate andmete täpsustatud loetelu, taotluse vormi, riskianalüüsi tegemise korra ja riskianalüüsis esitatavate andmete loetelu kehtestab käesoleva paragrahvi lõigetes 1–3 sätestatud nõuetest lähtudes valdkonna eest vastutav minister määrusega. Valdkonna eest vastutav minister arvestab määruse kehtestamisel Euroopa Komisjoni otsust 2002/623/EÜ.
+(3) Taotluses esitatavate andmete täpsustatud loetelu, taotluse vormi, riskianalüüsi tegemise korra ja riskianalüüsis esitatavate andmete loetelu kehtestab käesoleva paragrahvi lõigetes 1 ja 2 sätestatud nõuetest lähtudes valdkonna eest vastutav minister määrusega.
 
 (4) Kui geneetiliselt muundatud organismi või toote turustamise ohutus inimese tervisele ja keskkonnale on teaduslike andmete või geneetiliselt muundatud organismi keskkonda viimise tulemuste põhjal tõendatud, ei pea geenitehnoloogiakomisjoni nõusolekul käesoleva paragrahvi lõikes 2 nimetatud andmeid esitama.
 

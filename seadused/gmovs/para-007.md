@@ -26,11 +26,13 @@
 
 - 12) riigilõivu tasumise kuupäeva.
 
+(1¹) Taotlus esitatakse kooskõlas standardandmevormingutega, kui need on Euroopa Liidu õiguse kohaselt kehtestatud.
+
 (2) Taotlusele lisatakse taotluse lühikokkuvõte vastavalt EL Nõukogu otsusele 2002/813/EÜ, millega vastavalt Euroopa Parlamendi ja EL Nõukogu direktiivile 2001/18/EÜ kehtestatakse geneetiliselt muundatud organismide muul kui turuleviimise eesmärgil tahtliku keskkonda viimisega seotud teabe koondvorm (ELT L 280, 18.10.2002, lk 62–83).
 
 (3) Taotlusele lisatakse geneetiliselt muundatud organismi keskkonda viimise riskianalüüs, milles hinnatakse geneetiliselt muundatud organismi keskkonda viimise võimalikke negatiivseid tagajärgi. Geneetiliselt muundatud organismi keskkonda viimise riskianalüüs peab käsitlema otsest, kaudset, vahetut, hilist, kumulatiivset ja pikaajalist mõju inimese tervisele ja keskkonnale ning sisaldama riski vähendamise kava.
 
-(4) Taotluses esitatavate andmete täpsustatud loetelu, taotluse vormi, riskianalüüsi tegemise korra ja riskianalüüsis esitatavate andmete loetelu kehtestab käesoleva paragrahvi lõigetes 1–3 sätestatud nõuetest lähtudes valdkonna eest vastutav minister määrusega. Valdkonna eest vastutav minister arvestab määruse kehtestamisel Euroopa Komisjoni otsust 2002/623/EÜ, millega kehtestatakse juhised lisaks Euroopa Parlamendi ja EL Nõukogu geneetiliselt muundatud organismide tahtliku keskkonda viimise direktiivi 2001/18/EÜ, millega tunnistatakse kehtetuks EL Nõukogu direktiiv 90/220/EMÜ, lisale II (ELT L 200, 30.07.2002, lk 22–33).
+(4) Taotluses esitatavate andmete täpsustatud loetelu, taotluse vormi, riskianalüüsi tegemise korra ja riskianalüüsis esitatavate andmete loetelu kehtestab käesoleva paragrahvi lõigetes 1–3 sätestatud nõuetest lähtudes valdkonna eest vastutav minister määrusega.
 
 (5) Valdkonna eest vastutava ministri eelneval nõusolekul tohib ühes taotluses esitada andmeid:
 
