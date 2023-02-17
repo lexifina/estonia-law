@@ -6,4 +6,4 @@
 
 (3) Kui ükski Vabariigi Valitsuse liige hääletamist ei nõua, loetakse otsus vastuvõetuks ühehäälselt.
 
-(4) Peaministri, samuti asjaomase ministri, justiitsministri või rahandusministri põhjendatud taotlusel lükatakse küsimuse otsustamine edasi.
+(4) Vabariigi Valitsuse liikme põhjendatud taotlusel lükatakse küsimuse otsustamine edasi.

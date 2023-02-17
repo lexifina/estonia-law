@@ -8,7 +8,7 @@
 
 (4) Eelnõud ja muud küsimused esitab Vabariigi Valitsusele peaminister või asjaomane minister. Riigikantselei pädevuses olevad küsimused võib peaministri volitusel esitada Vabariigi Valitsusele arutamiseks ja otsustamiseks riigisekretär.
 
-(5) Minister võib otsustada, et Vabariigi Valitsusele esitatavaid dokumente võib allkirjastada tema volitatud kõrgem ametnik või et need kinnitatakse ministeeriumi digitaalse templiga. Selliselt allkirjastatud või kinnitatud dokumente käsitatakse ministri esitatud dokumentidena. Peaministri esitatavad dokumendid võib allkirjastada riigisekretär või tema volitusel Riigikantselei kõrgem ametnik.
+(5) Minister võib otsustada, et Vabariigi Valitsusele esitatavaid dokumente võib allkirjastada tema volitatud ametnik või et need kinnitatakse ministeeriumi digitaalse templiga. Selliselt allkirjastatud või kinnitatud dokumente käsitatakse ministri esitatud dokumentidena. Peaministri esitatavad dokumendid võib allkirjastada riigisekretär või tema volitusel Riigikantselei ametnik.
 
 (6) Küsimuse Vabariigi Valitsusele esitaja võib Vabariigi Valitsusele esitatavad dokumendid tunnistada „Avaliku teabe seaduses” sätestatud alustel ja korras asutusesiseseks kasutamiseks.
 
