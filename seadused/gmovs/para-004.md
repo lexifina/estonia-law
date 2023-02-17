@@ -8,7 +8,7 @@
 
 (4) Turustamiseks ei loeta:
 
-- 1) geneetiliselt muundatud mikroorganismide, kaasa arvatud kultuurikogude kättesaadavaks tegemist toimingutes, mida reguleeritakse nõukogu direktiiviga 90/219/EMÜ geneetiliselt muundatud mikroorganismide isoleeritud kasutamise kohta (EÜT L 117, 8.5.1990, lk 1–14);
+- 1) geneetiliselt muundatud mikroorganismide, kaasa arvatud kultuurikogude kättesaadavaks tegemist toimingutes, mida reguleeritakse Euroopa Parlamendi ja nõukogu direktiiviga 2009/41/EÜ geneetiliselt muundatud mikroorganismide suletud keskkonnas kasutamise kohta (ELT L 125, 21.05.2009, lk 75–97);
 
 - 2) käesoleva lõike punktis 1 nimetamata geneetiliselt muundatud mikroorganismide kättesaadavaks tegemist ainult sellisteks toiminguteks, mille korral kasutatakse asjakohaseid rangeid isoleerimismeetmeid elanikkonna ja keskkonnaga kokkupuudete piiramiseks ja kaitstuse kõrge taseme tekitamiseks;
 
