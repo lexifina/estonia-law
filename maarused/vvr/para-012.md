@@ -10,7 +10,7 @@ Kandidaadid Euroopa Liidu institutsioonidesse, komiteedesse ja asutustesse esita
 
 - 4) majandus- ja sotsiaalkomitee seitsme liikme kandidaadid esitab sotsiaalminister kooskõlastatult majandus- ja kommunikatsiooniministriga ja teiste asjaomaste ministritega, kuulanud ära asjaomaste valitsusväliste organisatsioonide ettepanekud;
 
-- 5) regioonide komitee seitsme liikme kandidaadid esitab regionaalminister, kuulanud ära üleriigiliste kohaliku omavalitsuse üksuste liitude arvamuse;
+- 5) regioonide komitee seitsme liikme kandidaadid esitab regionaalminister, kuulanud ära üleriigilise kohaliku omavalitsuse üksuste liidu arvamuse;
 
 - 6) Euroopa Aatomienergiaühenduse teadus- ja tehnikakomitee liikme kandidaadi esitab haridus- ja teadusminister kooskõlastatult majandus- ja kommunikatsiooniministriga;
 

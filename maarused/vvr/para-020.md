@@ -1,6 +1,6 @@
 # § 20. Vabariigi Valitsuse õigusaktide allakirjutamine ja nendest teavitamine
 
-(1) Vabariigi Valitsuse määrusi võib anda elektrooniliselt.
+(1) Vabariigi Valitsuse määrusi ja korraldusi võib anda elektrooniliselt.
 
 (2) Vabariigi Valitsuse õigusaktid saavad kuupäeva ja numbri peaministri allkirja andmise päeval.
 

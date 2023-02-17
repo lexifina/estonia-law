@@ -2,7 +2,7 @@
 
 (1) Enne ministri määruse andmist või õigusakti eelnõu või muu küsimuse esitamist Vabariigi Valitsusele tuleb see kooskõlastada teiste ministeeriumide ja Riigikantseleiga, kui neile on eelnõus ette nähtud kohustusi või kui esitatav eelnõu puudutab nende valitsemisala või ülesandeid. Samuti tuleb eelnõu kooskõlastada üleriigiliste kohaliku omavalitsuse üksuste liitudega, kui eelnõu puudutab kohaliku omavalitsuse õigusi, kohustusi ja ülesandeid või kohaliku elu korraldust.
 
-(2) Ainult ministeeriumi ja tema valitsemisala sisemist töökorraldust puudutavaid ministri määruse eelnõusid ei pea kooskõlastamiseks esitama.
+(2) [Kehtetu]
 
 (3) Rahandusministeerium annab õigusaktide eelnõude ja muude küsimuste korral hinnangu ka nende rakendamisega kaasnevate kulude ja tulude kohta.
 

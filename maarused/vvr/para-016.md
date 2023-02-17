@@ -1,10 +1,10 @@
 # § 16. Vabariigi Valitsuse istungi päevakord
 
-(1) Vabariigi Valitsuse istungi päevakorra kinnitab peaminister.
+(1) Vabariigi Valitsuse istungi päevakorra otsustab peaminister.
 
-(2) Peaminister kinnitab päevakorra üldjuhul üks päev enne istungi toimumist.
+(2) Peaminister otsustab päevakorra üldjuhul üks päev enne istungi toimumist.
 
-(3) Peaminister võib pärast istungi päevakorra kinnitamist lisada sellesse täiendavaid küsimusi ja päevakorrast küsimusi välja arvata.
+(3) [Kehtetu]
 
 (4) Peaministri otsusel võib lõpetada küsimuse istungiks ettevalmistamise Riigikantseleis. Sellest teavitatakse asja ette valmistanud ministeeriumi.
 
