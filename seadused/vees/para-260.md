@@ -1,6 +1,6 @@
-# § 260. Veekaitsevööndis, sanitaarkaitsealal, joogiveehaarde toitealal, hooldusalal ja nitraaditundlikul alal tegevuspiirangute rikkumine
+# § 260. Veekaitsevööndis, sanitaarkaitsealal, joogiveehaarde valgalal ja toitealal, hooldusalal ja nitraaditundlikul alal tegevuspiirangute rikkumine
 
-(1) Veekaitsevööndis, sanitaarkaitsealal, joogiveehaarde toitealal, hooldusalal või nitraaditundlikul alal kehtestatud nõuete rikkumise eest –
+(1) Veekaitsevööndis, sanitaarkaitsealal, joogiveehaarde valgalal või toitealal, hooldusalal või nitraaditundlikul alal kehtestatud nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

@@ -6,9 +6,9 @@
 
 - 2) majanduslikult oluliste vees kasvatatavate liikide kaitseks määratud ala;
 
-- 3) selle veehaarde sanitaarkaitseala ja selle joogiveehaarde toiteala, mida kasutatakse joogivee võtmiseks ja mille projektikohane veevõtt ööpäevas on suurem kui 10 kuupmeetrit või mis teenindavad rohkem kui 50 inimest;
+- 3) selle veehaarde sanitaarkaitseala ja selle joogiveehaarde valgala või toiteala, mida kasutatakse joogivee võtmiseks ja mille projektikohane veevõtt ööpäevas on suurem kui 10 kuupmeetrit või mis teenindavad rohkem kui 50 inimest;
 
-- 4) selle veehaarde sanitaarkaitseala ja selle joogiveehaarde toiteala, mida kavatsetakse kasutada käesoleva lõike punktis 3 nimetatud otstarbel;
+- 4) selle veehaarde sanitaarkaitseala ja selle joogiveehaarde valgala või toiteala, mida kavatsetakse kasutada käesoleva lõike punktis 3 nimetatud otstarbel;
 
 - 5) elupaiga või liigi kaitseks looduskaitseseaduse alusel määratud ala, kus vee seisundi säilitamine või parandamine on selle elupaiga või liigi kaitseks oluline, sealhulgas lõheliste ja karpkalaliste elukeskkonnaks olev veekogu;
 
@@ -22,7 +22,7 @@
 
 (4) Piiriveekogu käesoleva seaduse tähenduses on veekogu, mida mööda kulgeb riigipiir.
 
-(5) Käesoleva paragrahvi lõike 1 punktides 3 ja 4 nimetatud veehaarde sanitaarkaitsealal ja vajaduse korral ka joogiveehaarde toitealal tuleb vältida pinna- ja põhjavee kvaliteedi halvenemist ulatuses, mis võib kaasa tuua joogivee tootmisel veetöötluse kulude olulise suurenemise.
+(5) Käesoleva paragrahvi lõike 1 punktides 3 ja 4 nimetatud veehaarde sanitaarkaitsealal ning joogiveehaarde valgalal ja toitealal välditakse pinna- ja põhjavee kvaliteedi halvenemist ulatuses, mis võib kaasa tuua joogivee tootmisel veetöötluse kulude olulise suurenemise.
 
 (6) Majanduslikult oluliste vees kasvatatavate liikide kaitsealad määrab ja vee kvaliteedinäitajate väärtused ning kvaliteedi piirväärtused nendel aladel kehtestab vajaduse korral valdkonna eest vastutav minister määrusega.
 

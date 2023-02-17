@@ -4,7 +4,7 @@
 
 (2) Käesolevas seaduses ja selle alusel kehtestatud keskkonnanõuete täitmise ja avalikel ning avalikult kasutatavatel siseveekogudel kehtestatud veesõidukite hoidmise ja kasutamise nõuete täitmise üle teeb riiklikku järelevalvet Keskkonnaamet, arvestades käesolevas peatükis sätestatud erisusi.
 
-(3) Riiklikku järelevalvet käesoleva seaduse § 85 lõikes 2 ning §-des 87, 90 ja 91 kehtestatud nõuete täitmise üle teeb Terviseamet.
+(3) Riiklikku järelevalvet käesoleva seaduse 3. peatükis ja selle alusel joogivee, loodusliku mineraalvee ning suplusvee ja supelranna kohta kehtestatud nõuete täitmise üle teeb Terviseamet.
 
 (4) Riiklikku järelevalvet vee terviseohutuse üle toiduseaduse kohaselt teeb Põllumajandus- ja Toiduamet.
 

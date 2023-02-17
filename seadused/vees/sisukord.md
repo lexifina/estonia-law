@@ -60,7 +60,7 @@
 
 - 5. jagu Saasteainete laevalt merre heitmise vältimine ja nõuded ballastveele
 
-- 6. jagu Tegevuse piiramine veehaarde sanitaarkaitsealal, joogiveehaarde toitealal ja hooldusalal
+- 6. jagu Tegevuse piiramine veehaarde sanitaarkaitsealal ning joogiveehaarde valgalal, toitealal ja hooldusalal
 
 - 7. jagu Keskkonnanõuded põllumajandusliku tegevuse kohta
 
@@ -104,7 +104,7 @@
 
 14. peatükk Rakendussätted
 
-- 1. jagu Seaduse rakendamine
+- 1. jagu Seaduse rakendamine ja järelhindamine
 
 - 2. jagu Seaduste muutmine ja kehtetuks tunnistamine
 
