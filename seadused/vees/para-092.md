@@ -10,9 +10,9 @@
 
 - 4) avalikustab teavet joogivee ja suplusvee kvaliteedinäitajate kohta;
 
-- 5) nõustab tarbijaid ja käitlejaid ning annab soovitusi terviseohtude kõrvaldamiseks;
+- 5) nõustab tarbijaid, vara omanikke ja käitlejaid ning annab neile soovitusi parandusmeetmete rakendamiseks ja terviseohtude kõrvaldamiseks;
 
-- 6) otsustab kvaliteedinõuetele mittevastava joogivee ja suplusvee kasutamise üle;
+- 6) otsustab kvaliteedinõuetele mittevastava joogivee ja suplusvee kasutamise üle, arvestades muu hulgas võimalikke joogivee andmise katkestamisest ja selle kasutamise piiramisest tulenevaid ohte inimese tervisele;
 
 - 7) koostab igal aastal aruande suplusvee vastavuse kohta kvaliteedinõuetele ning iga kolme aasta järel aruande joogivee vastavuse kohta kvaliteedinõuetele;
 
@@ -23,6 +23,10 @@
 - 10) korraldab koostöös ekspertidega terviseriski hindamise ja abinõude programmi väljatöötamise, kui joogivees on ainete ja mikroorganismide piirsisaldus ületatud;
 
 - 11) teeb lisauuringuid nende joogivees sisalduvate ainete ja mikroorganismide määramiseks, mille sisaldust ei ole reguleeritud õigusaktides, kui on alust arvata, et nende ainete ja mikroorganismide leidumine või ülemäärane kogus kujutab potentsiaalset ohtu inimese tervisele;
+
+- 11¹) teavitab käesoleva seaduse § 85⁷ lõikes 1 sätestatud erandi tegemisest viivitamata ja kohasel viisil erandist mõjutatud elanikkonda ning nõustab elanikkonnarühma, kellele erand võib olla eriti ohtlik;
+
+- 11²) rakendab muid tema pädevuses olevaid meetmeid käesoleva seaduse §-des 85–85⁶ sätestatud nõuete täitmiseks;
 
 - 12) osutab joogiveeuuringute referentteenust.
 

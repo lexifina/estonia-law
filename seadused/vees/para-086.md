@@ -1,6 +1,6 @@
 # § 86. Joogiveehaarde asukoha valiku nõuded
 
-(1) Joogiveehaarde asukoha valikul lähtutakse sanitaarkaitseala moodustamise võimalikkusest, asjakohase registri andmetest pinna- ja põhjavee kvaliteedi ja koguse ning kehtestatud põhjaveevaru kohta ning vajaduse korral joogiveehaarde toiteala kaitsmise võimalustest.
+(1) Joogiveehaarde asukoha valikul lähtutakse sanitaarkaitseala moodustamise võimalikkusest, asjakohase registri andmetest pinna- ja põhjavee kvaliteedi ja koguse ja kehtestatud põhjaveevaru kohta ning joogiveehaarde valgala ja toiteala kaitsmise võimalustest.
 
 (2) Joogiveehaaret ei tohi rajada vee võtmiseks veekogust või põhjaveekihist, milles vee algne kvaliteet ei võimalda mõistlike kulutustega tagada vee vastavust käesoleva seaduse § 85 lõike 2 alusel kehtestatud joogivee kvaliteedinõuetele.
 

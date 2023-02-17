@@ -10,7 +10,7 @@
 
 - 2) Terviseamet ei kooskõlasta ühisveevärgi puurkaevu kasutusloa taotlust ehitusseadustiku alusel;
 
-- 3) veehaarde sanitaarkaitsealale, hooldusalale või joogiveehaarde toitealale kavatsetakse juhtida ohtlikke aineid;
+- 3) veehaarde sanitaarkaitsealale, hooldusalale ja joogiveehaarde valgalale või toitealale kavatsetakse juhtida ohtlikke aineid;
 
 - 4) majanduslikult olulise vees kasvatatava liigi kaitseks määratud alale või elupaiga ja liigi kaitseks looduskaitseseaduse alusel määratud alale, kus vee kvaliteet on oluline kaitsetegur, kavatsetakse juhtida ohtlikke aineid;
 
