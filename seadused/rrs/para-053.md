@@ -16,11 +16,7 @@
 
 (2) Juurdepääs käesoleva seaduse § 45 lõikes 1 nimetatud andmetele tagatakse hiljemalt viiendal tööpäeval avalduse saamisest arvates käesoleva seaduse § 48 lõike 1 punktis 3 või 5 nimetatud viisil.
 
-(3) Kui isik on taotlenud andmetele juurdepääsu käesoleva seaduse § 48 lõike 1 punktis 5 sätestatud viisil, väljastatakse taotletud andmed isikule või tema volitatud esindajale isikut tõendava dokumendi esitamisel või krüpteeritult isiku teatatud e-posti aadressil, kui:
-
-- 1) tegemist ei ole käesoleva seaduse § 21 lõike 1 punktides 1–5 ja 10 sätestatud andmetega, sealhulgas sama andmekoosseisu mitteaktuaalsete andmetega;
-
-- 2) andmete väljastajal tekib kahtlus posti teel juurdepääsu taotlenud taotleja isikusamasuses.
+(3) [Kehtetu]
 
 (4) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1191, millega edendatakse kodanike vaba liikumist, lihtsustades teatavate avalike dokumentide Euroopa Liidus esitamise nõudeid, ja muudetakse määrust (EL) nr 1024/2012 (ELT L 200, 26.07.2016, lk 1–136), alusel väljastatakse isikule mitmekeelne standardvorm ja sellele lisatav rahvastikuregistri väljavõte.
 
