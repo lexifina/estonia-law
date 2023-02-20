@@ -10,7 +10,7 @@
 
 - 4) andmete edastamisega turvalise andmesidevõrgu kaudu;
 
-- 5) krüpteeritult digitaalsel teabekandjal, krüpteeritult elektronkirja teel, tähtsaadetisena posti teel või isikliku üleandmisega paberil või digitaalsel teabekandjal.
+- 5) krüpteeritult digitaalsel teabekandjal, elektronkirja teel, posti teel või isikliku üleandmisega paberil või digitaalsel teabekandjal.
 
 (2) Käesoleva paragrahvi lõike 1 punktides 4 ja 5 sätestatud viise kasutatakse järgmiste andmete väljastamiseks:
 
