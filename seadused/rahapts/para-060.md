@@ -10,7 +10,9 @@
 
 (5) Rahapesu Andmebürool on õigus edastada käesoleva paragrahvi lõikes 4 nimetatud teavet Maksu- ja Tolliametile hasartmängude korraldamise tegevusloaga seotud menetluste tarbeks.
 
-(6) Rahapesu Andmebüroo juhi loal võib isikutele, keda on vajalik kaasata Rahapesu Andmebüroo ülesannete täitmiseks, ajutiselt anda ligipääsu ülesande täitmiseks vajalikus ja piisavas ulatuses andmetele. Loa saanud isiku õiguste ja pädevuste suhtes kohaldatakse Rahapesu Andmebüroo ametniku ja töötaja kohta käesoleva paragrahvi lõigetes 1–5 ning käesoleva seaduse §-s 61 sätestatut.
+(5¹) Rahapesu Andmebürool on õigus edastada käesoleva paragrahvi lõikes 4 nimetatud teavet Politsei- ja Piirivalveametile e-residendi digitaalse isikutunnistuse väljaandmise, kehtivuse peatamise ja kehtetuks tunnistamise otsustamiseks ning suurinvestorile ettevõtluseks tähtajalise elamisloa andmise või pikendamise, andmisest või pikendamisest keeldumise ja kehtetuks tunnistamise otsustamiseks.
+
+(6) Rahapesu Andmebüroo juhi loal võib isikutele, keda on vajalik kaasata Rahapesu Andmebüroo ülesannete täitmiseks, ajutiselt anda ligipääsu ülesande täitmiseks vajalikus ja piisavas ulatuses andmetele. Loa saanud isiku õiguste ja pädevuste suhtes kohaldatakse Rahapesu Andmebüroo ametniku ja töötaja kohta käesoleva paragrahvi lõigetes 1–5¹ ning käesoleva seaduse §-s 61 sätestatut.
 
 (7) Rahapesu Andmebüroo võib üksikjuhtumil edastada kohustatud isiku kontaktisikule Rahapesu Andmebüroos registreeritud andmeid vajalikus ja piisavas ulatuses ühiste meetmete võtmiseks terrorismi rahastamise, rahapesu või nendega seotud kuritegude tõkestamisel.
 
