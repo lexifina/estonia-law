@@ -20,4 +20,6 @@ Lisaks käesoleva seaduse §-s 49 sätestatud alustele on hankijal õigus korral
 
 - 9) ostetakse toidukaupu, või
 
-- 10) võistleva dialoogi, innovatsioonipartnerluse või konkurentsipõhise läbirääkimistega hankemenetluse käigus ei esitatud ühtegi pakkumust ega taotlust või kõik esitatud pakkumused olid riigihanke alusdokumentidele mittevastavad või kõik taotlused esitati taotlejate poolt, kes kuuluvad või võivad kuuluda kõrvaldamisele käesoleva seaduse § 95 lõike 1 või 4 alusel või kes ei vasta kvalifitseerimise tingimustele, ja riigihanke esialgseid tingimusi oluliselt ei muudeta.
+- 10) võistleva dialoogi, innovatsioonipartnerluse või konkurentsipõhise läbirääkimistega hankemenetluse käigus ei esitatud ühtegi pakkumust ega taotlust või kõik esitatud pakkumused olid riigihanke alusdokumentidele mittevastavad või kõik taotlused esitati taotlejate poolt, kes kuuluvad või võivad kuuluda kõrvaldamisele käesoleva seaduse § 95 lõike 1 või 4 alusel või kes ei vasta kvalifitseerimise tingimustele, ja riigihanke esialgseid tingimusi oluliselt ei muudeta;
+
+- 11) hankelepingu ese on elektrienergia ostmine universaalteenusena elektrituruseaduse § 76⁵ mõistes ja hankija kaasab menetlusse vähemalt kolm ettevõtjat.
