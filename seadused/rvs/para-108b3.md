@@ -1,0 +1,3 @@
+# § 108³. Erisus sõjalise konflikti tõttu Ukrainas
+
+Riigi äriühing võib üldkoosoleku otsusel anda kuni 2027. aasta 31. detsembrini Ukraina riigile ja temale kuuluvatele äriühingutele vallasasju, mis on seotud Ukraina territoriaalse terviklikkuse ja suveräänsuse säilitamise, energia ja kütuse varustuskindluse tagamise või infrastruktuuri ja elamufondi taastamisega. Kui vallasasjade harilik väärtus erisuse kehtivuse perioodil on kokku 1 000 000 eurot või rohkem, võib osaluse valitseja vallasasjade üleandmise otsustada üksnes Vabariigi Valitsuse nõusolekul. Nimetatud vallasvara ei loeta toetuseks või annetuseks käesoleva seaduse § 88 lõike 1 punkti 11 tähenduses.
