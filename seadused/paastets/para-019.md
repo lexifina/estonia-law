@@ -1,6 +1,6 @@
 # § 19. Vanaduspensioni ootel oleva päästeteenistuja toetus
 
-(1) Päästeteenistujal, kellel on päästeteenistuse staaži vähemalt 15 aastat ja kes ei saa riiklikku pensioni, on õigus kuni kolm aastat enne riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudmist jääda vanaduspensioni ootele.
+(1) Päästeteenistujal, kellel on päästeteenistuse staaži vähemalt 15 aastat ja kes ei saa riiklikku pensioni, on õigus kuni viis aastat enne riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudmist jääda vanaduspensioni ootele.
 
 (2) Vanaduspensioni ootele jäämisest riikliku vanaduspensioni määramiseni maksab päästeasutus päästeteenistujale toetust, mille suurus on võrdne tema vanaduspensioni suurusega koos käesolevas seaduses sätestatud erisustega. Toetust ei maksta töötamisel päästeteenistujana.
 
