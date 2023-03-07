@@ -35,3 +35,7 @@
 - 3) prokuratuuri ettepanekul välismaalaste seaduse §-s 205 nimetatud järelemõtlemisaja kestuseks. Prokuratuur või prokuratuuri korraldusel uurimisasutus teavitab isikut väljasaatmise peatamise võimalustest ja selle tingimustest;
 
 - 4) Politsei- ja Piirivalveameti otsusel, kui välismaalase Eestis ajutine viibimine on põhjendatud humaansete kaalutluste või vääramatu jõu tõttu.
+
+(6) Kui Eestis viibimisaluseta viibiva välismaalase väljasaatmine peatatakse, ei anna see välismaalasele seaduslikku alust Eestis või teises Schengeni konventsiooni liikmesriigis viibida või töötada.
+
+(7) Politsei- ja Piirivalveamet edastab andmed välismaalase väljasaatmise peatamise kohta Schengeni infosüsteemi viivitamata, arvestades käesolevas seaduses sätestatud erisusi.
