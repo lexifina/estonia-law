@@ -1,6 +1,6 @@
 # § 20. Schengeni infosüsteemi riiklik register
 
-(1) Schengeni infosüsteemi riiklik register (edaspidi register) asutatakse eesmärgiga tagada turvalisus Euroopa Liidu vabadusel, turvalisusel ja õigusel rajaneval alal, tagada kiire ja tõrgeteta teabevahetus liikmesriikide vahel, et tuvastada isikud, kes kujutavad ohtu avalikule korrale ja julgeolekule, tuvastada kolmanda riigi kodanikud, kelle suhtes on kehtestatud sissesõidukeeld, ning lihtsustada politseikoostööd ja kriminaalasjades tehtavat õigusalast koostööd.
+(1) Schengeni infosüsteemi riiklik register (edaspidi register) asutatakse selleks, et tagada turvalisus Euroopa Liidu vabadusel, turvalisusel ja õigusel rajaneval alal, tagada kiire ja tõrgeteta teabevahetus liikmesriikide vahel, et tuvastada isikud, kes kujutavad ohtu avalikule korrale ja julgeolekule, tuvastada kolmanda riigi kodanikud, kellele on kohtulahendiga või haldusaktiga pandud kohustus lahkuda Schengeni konventsiooni liikmesriikide territooriumilt või kelle suhtes on kehtestatud sissesõidukeeld, ning lihtsustada politseikoostööd ja kriminaalasjades tehtavat õigusalast koostööd.
 
 (2) Registri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
