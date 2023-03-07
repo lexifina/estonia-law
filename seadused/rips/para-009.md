@@ -4,6 +4,8 @@
 
 (2) Välispiiri ületamiseks annab politsei või toll loa piirikontrolli läbinud isikule, kelle suhtes ei esine välispiiri ületamist välistavaid asjaolusid ning kes on täitnud Eestisse sisenemise, Eestis viibimise ja Eestist lahkumise nõuded.
 
+(2¹) Kui kolmanda riigi kodanik siseneb välispiiri kaudu Eestisse või lahkub Eestist ja talle on kehtestatud Schengeni infosüsteemis tagasisaatmist käsitlev hoiatusteade, edastab Politsei- ja Piirivalveamet hoiatusteate sisestanud liikmesriigi pädevale asutusele teabe kustutada hoiatusteade vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) 2018/1860 Schengeni infosüsteemi kasutamise kohta ebaseaduslikult riigis viibivate kolmandate riikide kodanike tagasisaatmiseks (ELT L 312, 07.12.2018, lk 1–13).
+
 (3) Sisepiiri võivad isikud ületada igas kohas piirikontrolli läbimata. Sisepiiri ületamiseks peetakse ka:
 
 - 1) Eesti õhupiiri ületamist, kui saabutakse Euroopa Liidu liikmesriigi siselendude lennujaamast või suundutakse sinna;
