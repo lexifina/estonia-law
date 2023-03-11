@@ -10,7 +10,7 @@
 
 - 1) enne moratooriumi kehtestamist krediidiasutuse poolt arveldamiseks vastuvõetud maksekäsunditest tulenevate kohustuste täitmine;
 
-- 2) tasaarvelduste teostamine maksesüsteemi vahendusel;
+- 2) tasaarvelduste teostamine arveldussüsteemi vahendusel;
 
 - 3) asjaõigusseaduse §-s 314¹ nimetatud finantstagatise kokkuleppest tulenevate õiguste teostamiseks või kohustuste täitmiseks antud maksekäsundite täitmine, kui maksekäsund finantstagatise eseme käsutamiseks anti enne moratooriumi kehtestamist või käesoleva paragrahvi lõikes 11 nimetatud ajal.
 
@@ -24,6 +24,6 @@
 
 (9) Enne moratooriumi kehtestamist võetud kohustuste täitmist alustab krediidiasutus moratooriumi lõpetamise päevale järgneval päeval, kui krediidiasutus on oma maksevõime taastanud.
 
-(10) Käesolevas paragrahvis sätestatu ei mõjuta niisuguse käsutustehingu kehtivust, mis on tehtud asjaõigusseaduse §-s 314¹ nimetatud finantstagatise kokkuleppest tuleneva õiguse teostamiseks või kohustuse täitmiseks, samuti käesoleva seaduse § 87 lõikes 2 nimetatud maksesüsteemi vahendusel ning väärtpaberituru seaduse § 213 lõikes 1 ja § 213¹ lõikes 1 nimetatud väärtpaberiarveldussüsteemi või süsteemiühenduse vahendusel teostatavaid tasaarvestusi.
+(10) Käesolevas paragrahvis sätestatu ei mõjuta niisuguse käsutustehingu kehtivust, mis on tehtud asjaõigusseaduse §-s 314¹ nimetatud finantstagatise kokkuleppest tuleneva õiguse teostamiseks või kohustuse täitmiseks, samuti arveldussüsteemi või süsteemiühenduse vahendusel tehtavaid tasaarvestusi.
 
 (11) Asjaõigusseaduse §-s 314¹ sätestatud finantstagatise seadmine ja finantstagatise eseme käsutamine pärast moratooriumi kehtestamist on kehtiv, kui see toimub moratooriumi kehtestamise päeval ning finantstagatise kokkuleppe teine pool tõendab, et ta ei teadnud ega pidanudki teadma moratooriumi kehtestamisest.

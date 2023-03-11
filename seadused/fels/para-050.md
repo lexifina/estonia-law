@@ -22,7 +22,7 @@
 
 - 10) Euroopa Pangandusjärelevalve Asutust, Euroopa Väärtpaberiturujärelevalve Asutust ning Euroopa Kindlustus- ja Tööandjapensionide Järelevalve Asutust;
 
-- 11) makse- või arveldussüsteemide korraldajad, kui kriisilahendusmenetluses olev krediidiasutus on Euroopa Parlamendi ja nõukogu direktiivi 98/26/EÜ artikli 2 punktis b määratud isik.
+- 11) makse- või arveldussüsteemi korraldajat, kui kriisilahendusmenetluses osalev isik on makse- ja arveldussüsteemide seaduses määratletud arveldussüsteemis osaleja.
 
 (2) Teade sisaldab informatsiooni rakendatavatest kriislahendusmeetmetest või -õigustest ja nende rakendamise tähtaegasid.
 

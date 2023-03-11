@@ -14,7 +14,7 @@
 
 (3) Peatamisõigust ei kohaldata makse- ja ülekandekohustuste suhtes, mis on võetud:
 
-- 1) krediidiasutuste seaduse § 87 lõikes 2 määratletud maksesüsteemide või süsteemikorraldajate ees;
+- 1) makse- ja arveldussüsteemide seaduses määratletud arveldussüsteemide või nende korraldajate ees;
 
 - 2) Euroopa Parlamendi ja nõukogu määruse (EL) nr 648/2012 börsiväliste tuletisinstrumentide, kesksete vastaspoolte ja kauplemisteabehoidlate kohta (ELT L 201, 27.07.2012, lk 1–59) artikli 14 kohase liidu tegevusloaga kesksete vastaspoolte ees ning kolmandate riikide kesksete vastaspoolte ees, keda Euroopa Väärtpaberiturujärelevalve Asutus nimetatud määruse artikli 25 kohaselt tunnustab;
 

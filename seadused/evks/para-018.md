@@ -2,7 +2,7 @@
 
 (1) Emitendi lõppemise korral kustutatakse registrist kõik emitendi poolt emiteeritud väärtpaberid.
 
-(2) Registris registreeritud Eesti äriühingu osad, aktsiad või võlakohustused kustutatakse registrist vastava äriühingu lõppemisel likvideerimis- või pankrotimenetluse lõpetamisega või äriühingu lõppemisel ühinemise või jagunemise korral. Aktsiaseltsi ümberkujundamisel osaühinguks kustutatakse emitendi taotlusel registrist osaühingu osad.
+(2) Registris registreeritud Eesti äriühingu osad, aktsiad või võlakohustused kustutatakse registrist vastava äriühingu lõppemisel likvideerimis- või pankrotimenetluse lõpetamisega või äriühingu lõppemisel ühinemise või jagunemise korral või äriühingu piiriülese ümberkujundamise korral, kui sellega peab kaasnema väärtpaberite üleviimine teise registrisse. Aktsiaseltsi ümberkujundamisel osaühinguks kustutatakse emitendi taotlusel registrist osaühingu osad.
 
 (3) Võlakohustused kustutatakse registrist pärast nende lunastamist.
 

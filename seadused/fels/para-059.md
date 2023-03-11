@@ -34,4 +34,4 @@
 
 (6) Ülekandmisele, mis toimub kriisilahendusmenetluses oleva krediidiasutuse või aktsiate algsete omanike ja sildasutuse vahel, kohaldatakse käesoleva seaduse 8. peatükis sätestatut.
 
-(7) Kui Finantsinspektsioon rakendab vara ja aktsiate võõrandamise meedet osaliselt ning mitte kogu vara või kõiki aktsiaid ei anta üle teisele ettevõtjale, ei või selline üleandmine mõjutada Euroopa Parlamendi ja nõukogu direktiivi 98/26/EÜ kohaste makse- ja arveldussüsteemide toimimist.
+(7) Kui Finantsinspektsioon rakendab vara ja aktsiate võõrandamise meedet osaliselt ning mitte kogu vara või kõiki aktsiaid ei anta üle teisele ettevõtjale, ei või selline üleandmine mõjutada makse- ja arveldussüsteemide seaduses määratletud arveldussüsteemide toimimist.

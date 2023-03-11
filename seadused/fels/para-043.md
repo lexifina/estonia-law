@@ -22,7 +22,7 @@
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatut ei kohaldata:
 
-- 1) makse- või ülekandekohustustele, mis tulenevad Euroopa Parlamendi ja nõukogu direktiivi 98/26/EÜ kohaselt määratud süsteemi või süsteemikorraldaja korrapärasest toimimisest;
+- 1) makse- või ülekandekohustustele, mis tulenevad makse- ja arveldussüsteemide seaduses määratletud arveldussüsteemi või süsteemi korraldaja korrapärasest toimimisest;
 
 - 1¹) Euroopa Parlamendi ja nõukogu määruse (EL) nr 648/2012 artikli 14 kohaselt tegevusloa saanud või sama määruse artikli 25 kohaselt Euroopa Väärtpaberiturujärelevalve Asutuse poolt tunnustatud kesksetele vastaspooltele;
 

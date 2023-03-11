@@ -12,7 +12,7 @@
 
 - 5) lepingulised kohustused tähtajaga vähem kui seitse päeva äriühingute ees, välja arvatud samasse konsolideerimisgruppi kuuluvate ettevõtjate ees;
 
-- 6) kohustused, mille tähtpäevani on jäänud vähem kui seitse päeva ja mis on krediidiasutuste seaduse § 87 lõikes 2 määratletud maksesüsteemide või süsteemikorraldajate ees või nendes osalejate ees ning mis tulenevad niisuguses süsteemis osalemisest, või Euroopa Parlamendi ja nõukogu määruse (EL) nr 648/2012 artikli 14 kohaselt Euroopa Liidus asutatud kesksete vastaspoolte ees või sama määruse artikli 25 kohaselt kolmandate riikide Euroopa Väärtpaberiturujärelevalve Asutuse tunnustatud kesksete osapoolte ees;
+- 6) kohustused, mille tähtpäevani on jäänud vähem kui seitse päeva ja mis on makse- ja arveldussüsteemide seaduses määratletud arveldussüsteemide ning sama seaduse § 4 lõigetes 1 ja 2 nimetatud süsteemi korraldajate ees või nendes osalejate ees ning mis tulenevad niisuguses süsteemis osalemisest, või Euroopa Parlamendi ja nõukogu määruse (EL) nr 648/2012 artikli 14 kohaselt Euroopa Liidus asutatud kesksete vastaspoolte ees või sama määruse artikli 25 kohaselt kolmandate riikide Euroopa Väärtpaberiturujärelevalve Asutuse tunnustatud kesksete osapoolte ees;
 
 - 6¹) kohustused krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku ees, kes ise ei ole kriisilahendussubjekt, olenemata kohustuste lõpptähtajast;
 

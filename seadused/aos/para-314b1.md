@@ -6,9 +6,9 @@
 
 - 2) Euroopa Parlamendi ja nõukogu direktiivi 2002/47/EÜ finantstagatiskokkulepete kohta (EÜT L 168, 27.6.2002, lk 43–50) artikli 1 2. lõike punktis b või d nimetatud isik või organisatsioon;
 
-- 3) väärtpaberituru seaduse § 213¹ 1. lõikes nimetatud süsteemiühenduse korraldaja;
+- 3) makse- ja arveldussüsteemide seaduse § 3 lõikes 6 nimetatud süsteemiühenduse korraldaja;
 
-- 4) väärtpaberituru seaduse § 214 2. lõikes nimetatud väärtpaberiarveldussüsteemi korraldaja;
+- 4) makse- ja arveldussüsteemide seaduse § 4 lõigetes 1 ja 2 nimetatud süsteemi korraldaja;
 
 - 5) muu käesoleva lõike punktides 1–4 nimetatud isikuga sarnane välisriigi isik või organisatsioon, kellele on Euroopa Majanduspiirkonna lepinguriigi või Euroopa Liidu õigusakti kohaselt antud õigus olla finantstagatise andjaks või võtjaks.
 

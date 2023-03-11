@@ -10,4 +10,6 @@
 
 - 3) kehtestab õigusaktides sätestatud juhtudel maksesüsteemide pidajate ning nende tegevuse ja ülesehituse kohta täpsemaid nõudeid;
 
-- 4) kiidab heaks õigusaktides sätestatud juhtudel maksesüsteemide toimimise reeglid ja põhimõtted.
+- 4) õigusaktides sätestatud juhtudel annab hinnanguid maksesüsteemide toimimise põhimõtete ja reeglite kohta;
+
+- 5) sõlmib õigusaktides sätestatud juhtudel kokkuleppeid järelevaatamise korraldamiseks.
