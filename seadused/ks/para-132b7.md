@@ -2,7 +2,7 @@
 
 (1) Kohtunikupensionile kohaldatakse riikliku pensionikindlustuse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
-(2) Kohtunikupension, välja arvatud jooksva aasta palga alusel arvutatud pension, indekseeritakse iga aasta 1. aprilliks kõrgemate riigiteenijate ametipalkade seaduse §-s 2¹ nimetatud kõrgeima palgamäära indeksiga.
+(2) Kohtunikupension indekseeritakse iga aasta 1. aprilliks kõrgemate riigiteenijate ametipalkade seaduse §-s 2¹ nimetatud kõrgeima palgamäära indeksiga.
 
 (3) Kohtuniku vanaduspensioni, väljateenitud aastate pensioni ja toitjakaotuspensioni see osa, mis ületab riikliku pensionikindlustuse seaduse alusel arvutatava vanaduspensioni, ning töövõimetuspension makstakse riigieelarvest.
 
