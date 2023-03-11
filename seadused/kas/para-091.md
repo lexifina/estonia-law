@@ -18,4 +18,4 @@
 
 (2) [Kehtetu]
 
-(3) Eesti Pangal on Eesti Panga seadusest tulenevate ülesannete täitmiseks õigus nõuda krediidiasutuselt täiendavat regulaarset aruandlust. Aruandluse vormid kehtestab Eesti Pank.
+(3) Eesti Pangal on Eesti Panga seadusest ning makse- ja arveldussüsteemide seadusest tulenevate ülesannete täitmiseks õigus nõuda krediidiasutuselt täiendavat regulaarset aruandlust. Aruandluse vormid kehtestab Eesti Pank.

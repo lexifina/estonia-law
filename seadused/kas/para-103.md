@@ -8,7 +8,9 @@
 
 - 3) on tõenäoline, et järgmise 12 kuu jooksul krediidiasutuse võetud riskid oluliselt suurenevad või võib esineda muid krediidiasutuse tegevust, tema klientide või finantssektori kui terviku huve või usaldusväärsust ohustavaid või ohustada võivaid asjaolusid;
 
-- 4) see on vajalik krediidiasutuste klientide huvide kaitseks või finantssektori läbipaistvuse tagamiseks.
+- 4) see on vajalik krediidiasutuste klientide huvide kaitseks või finantssektori läbipaistvuse tagamiseks;
+
+- 5) Eesti Pank on teinud makse- ja arveldussüsteemide seaduses sätestatud juhul ettepaneku võtta meetmeid.
 
 (2) Kui krediidiasutus ei vasta Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 või selle alusel antud õigusaktides sätestatud sisemeetodi kasutamise loa nõuetele, võib Finantsinspektsioon tunnistada sisemeetodi kasutamise loa kehtetuks või muuta loa kasutamise tingimusi, arvestades krediidiasutuse järgitavate nõuete valdkondi.
 

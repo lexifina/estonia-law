@@ -20,8 +20,8 @@
 
 (8¹) Valdkonna eest vastutav minister võib määrusega kehtestada makseasutusele, kellele kohaldatakse käesoleva seaduse § 11 lõigetes 1–3 nimetatud erandit, käesoleva paragrahvi lõikes 8 sätestatust pikema aruandeperioodi.
 
-(9) Käesolevas paragrahvis sätestatud Finantsinspektsioonile esitatud aruannete põhjal võib vajaduse korral esitada andmeid ka Rahandusministeeriumile Vabariigi Valitsuse seadusest tulenevate ülesannete täitmiseks ning Eesti Pangale riikliku statistika seadusest tulenevate ülesannete täitmiseks.
+(9) Käesolevas paragrahvis sätestatud Finantsinspektsioonile esitatud aruannete põhjal võib vajaduse korral esitada andmeid ka Rahandusministeeriumile Vabariigi Valitsuse seadusest tulenevate ülesannete täitmiseks ning Eesti Pangale seadusest tulenevate ülesannete täitmiseks.
 
 (10) Finantsinspektsioonil on lisaks käesolevas paragrahvis sätestatule õigus nõuda ühekordselt või regulaarselt esitatavaid aruandeid ja andmeid, mis on vajalikud järelevalve teostamiseks käesolevas seaduses sätestatud ulatuses.
 
-(11) Eesti Pangal on õigus Eesti Panga seadusest tulenevate ülesannete täitmiseks nõuda käesolevas paragrahvis sätestatud isikutelt täiendavaid ühekordseid või regulaarseid aruandeid. Aruannete vormid, aruannete koostamise metoodika ja esitamise korra kehtestab Eesti Pank.
+(11) Eesti Pangal on õigus Eesti Panga seadusest ning makse- ja arveldussüsteemide seadusest tulenevate ülesannete täitmiseks nõuda käesolevas paragrahvis sätestatud isikutelt täiendavaid ühekordseid või regulaarseid aruandeid. Aruannete vormid, aruannete koostamise metoodika ja esitamise korra kehtestab Eesti Pank.

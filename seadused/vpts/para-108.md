@@ -13,3 +13,7 @@
 (6) Inspektsioon küsib täiendavat või sagedasemat teavet võimalusel nii, et arvestab juba varem saadud teabega. Inspektsioon ei nõua käesoleva paragrahvi lõike 5 alusel lisateabe esitamist, kui ta on selle teabe varem saanud muus vormis, kuid teabel on samaväärne kvaliteet ja usaldusväärsus.
 
 (7) Investeerimisühingu emaettevõtja suhtes, kes on finantsvaldusettevõtja või segafinantsvaldusettevõtja, juhul kui inspektsioon teostab investeerimisühingu üle järelevalvet konsolideeritud alusel, kohaldatakse krediidiasutuste seaduse §-s 91¹ sätestatud finantsvaldusettevõtja ja segafinantsvaldusettevõtja aruandluse regulatsiooni. Investeerimisühingut käsitatakse krediidiasutusena krediidiasutuste seaduse § 91¹ tähenduses.
+
+(8) Inspektsioonil on järelevalve tegemiseks õigus nõuda investeerimisühingult täiendavaid andmeid ja selgitusi investeerimisühingu osalemise kohta maksesüsteemis, sealhulgas makse- ja arveldussüsteemide seaduses sätestatud arveldussüsteemis.
+
+(9) Eesti Pangal on Eesti Panga seadusest ning makse- ja arveldussüsteemide seadusest tulenevate ülesannete täitmiseks õigus nõuda investeerimisühingult regulaarset aruandlust. Aruandluse sisu ning esitamise perioodilisuse, korra ja tähtajad kehtestab Eesti Pank.

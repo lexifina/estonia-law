@@ -2,14 +2,24 @@
 
 (1) Krediidiasutus peab avama Eesti Pangas konto. Eesti Pangas krediidiasutuste kontode avamise ja kasutamise tingimused kehtestab Eesti Pank.
 
-(2) Eesti Pangas kontot omavad krediidiasutus ja välisriigi krediidiasutuse Eesti filiaal võivad liituda iga Eesti Panga halduses oleva maksesüsteemiga eeldusel, et nad täidavad maksesüsteemi toimimise reeglitega määratud liitumistingimused ja sõlmivad asjakohase liitumislepingu. Eesti Panga halduses olevate maksesüsteemide toimimise reeglid kehtestab Eesti Pank. Maksesüsteem käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu direktiivi nr 98/26/EÜ arvelduse lõplikkuse kohta makse- ja väärtpaberiarveldussüsteemides (ELT L 166, 11.06.1998, lk 45–50) artikli 2 punktis a määratletud süsteem, sealhulgas kolmanda riigi süsteem, kui sellisele süsteemile kohalduvad nõuded on olulises osas võrdväärsed eelnimetatud direktiivis sätestatud nõuetega.
+(2) [Kehtetu]
 
 (3) [Kehtetu]
 
-(4) Maksesüsteemis võib kasutada kohustuste kahe- või mitmepoolset tasaarvestamist, kui sellise tasaarvestamise kord on maksesüsteemi toimimise reeglitega ette nähtud.
+(4) [Kehtetu]
 
-(5) Maksesüsteemi haldajale maksesüsteemi reeglite kohaselt üle antud maksekäsund on tagasivõtmatu ja see on kolmandate isikute jaoks siduv. Maksekäsundi lõplikkus tuvastatakse asjakohase maksesüsteemi reeglite kohaselt. Moratooriumi väljakuulutamine või ajutise pankrotihalduri nimetamine või finantskriisi ennetamise ja lahendamise seaduses sätestatud kriisilahendusmeetme või -õiguse rakendamine ei peata maksesüsteemi reeglite kohaselt antud maksekäsundi täitmist. Enne moratooriumi väljakuulutamist või ajutise pankrotihalduri nimetamist antud maksekäsundi võib täita maksesüsteemi tagatisvahendite arvel maksesüsteemi reeglite kohaselt. Maksejõuetuse korral kohaldatakse maksesüsteemis osalemisest tulenevatele õigustele ja kohustustele maksesüsteemile kohalduvat maksejõuetust reguleerivat õigust.
+(5) [Kehtetu]
 
-(5¹) Maksesüsteemiga liitumisel, millele kohaldub välisriigi õigus, teavitab krediidiasutus sellest Finantsinspektsiooni. Moratooriumi kehtestamise või pankrotimenetluse algatamise kohta teabe avaldamise suhtes kohaldatakse käesoleva seaduse §-s 115³ sätestatut.
+(5¹) Makse- ja arveldussüsteemiga liitumisel, millele kohaldub välisriigi õigus, teavitab krediidiasutus sellest Finantsinspektsiooni. Moratooriumi kehtestamise või pankrotimenetluse algatamise kohta teabe avaldamise suhtes kohaldatakse käesoleva seaduse §-s 115³ sätestatut.
+
+(5²) Krediidiasutus rakendab meetmeid, et hinnata selle makse- ja arveldussüsteemi usaldusväärsust, mille liige ta otseselt või kaudselt on, ning liikmesusega kaasnevat mõju makse- ja arveldusteenuste toimimisele.
+
+(5³) Krediidiasutus rakendab meetmeid, et tagada makse- ja arveldussüsteemi liikmeks olemise tingimuste täitmine ning pidev juurdepääs makse- ja arveldusteenustele. Krediidiasutus tagab, et tema osalemine makse- ja arveldussüsteemis ei kahjusta klientide huve ega selle makse- ja arveldussüsteemi järjepidevat toimimist, mille liige ta otseselt või kaudselt on.
+
+(5⁴) Käesoleva paragrahvi lõigetes 5² ja 5³ sätestatut kohaldatakse ka makse- ja arveldusteenuste suhtes, mis on krediidiasutusele vajalikud elutähtsa teenuse osutamiseks.
+
+(5⁵) Finantsinspektsioonil on järelevalve tegemiseks õigus nõuda krediidiasutuselt ja välisriigi krediidiasutuse filiaalilt Eestis täiendavaid andmeid või selgitusi krediidiasutuse osalemise kohta makse- ja arveldussüsteemis, sealhulgas välisriigi makse- ja arveldussüsteemis.
+
+(5⁶) Finantsinspektsioon võib esitada käesoleva paragrahvi lõikes 5⁵ nimetatud andmeid Eesti Pangale makse- ja arveldussüsteemide seadusest tulenevate ülesannete täitmiseks.
 
 (6) Korrespondentsuhe käesoleva seaduse tähenduses on krediidiasutuste vahelisest lepingust tulenev õigussuhe, mille puhul üks krediidiasutus kasutab teises krediidiasutuses (edaspidi korrespondentpank) avatud kontot (edaspidi korrespondentkonto), mida ta lisaks teistele korrespondentpanga pakutavatele teenustele kasutab ka enda nimel oma klientide teenindamiseks.

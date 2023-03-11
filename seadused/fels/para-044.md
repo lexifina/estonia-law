@@ -1,6 +1,6 @@
 # § 44. Lepinguliste kohustuste täitmine
 
-(1) Kriisiennetusmeetme või -õiguse rakendamise, teatud kohustuste peatamise ega kriisilahendusmenetluse algatamise otsuse tegemise fakti ei käsitata krediidiasutuse sõlmitud lepingu alusel täitmist tingiva juhtumina Euroopa Parlamendi ja nõukogu direktiivi 2002/47/EÜ tähenduses ega maksejõuetusmenetlusena Euroopa Parlamendi ja nõukogu direktiivi 98/26/EÜ tähenduses. Kriisilahendusmenetluses ei kohaldata asjaõigusseaduse §-des 314³ ja 319² sätestatut.
+(1) Kriisiennetusmeetme või -õiguse rakendamise, teatud kohustuste peatamise ega kriisilahendusmenetluse algatamise otsuse tegemise fakti ei käsitata krediidiasutuse sõlmitud lepingu alusel täitmist tingiva juhtumina Euroopa Parlamendi ja nõukogu direktiivi 2002/47/EÜ tähenduses ega maksejõuetusmenetlusena makse- ja arveldussüsteemide seaduse tähenduses. Kriisilahendusmenetluses ei kohaldata asjaõigusseaduse §-des 314³ ja 319² sätestatut.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatut kohaldatakse ka krediidiasutuse tütarettevõtja sõlmitud sellise lepingu suhtes, mis sisaldab kohustusi, mida tagab või toetab muul viisil emaettevõtja või konsolideerimisgrupi ettevõtja, või konsolideerimisgrupi ettevõtja sõlmitud sellise lepingu suhtes, mis sisaldab samaaegse makseviivituse sätteid.
 

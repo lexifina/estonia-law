@@ -4,7 +4,7 @@
 
 (2) Krediidiasutus ja välisriigi krediidiasutuse filiaal on hädaolukorra seaduse § 36 lõike 3 punktides 1 ja 2 nimetatud elutähtsa teenuse osutaja, kui on täidetud vähemalt üks järgmistest tingimustest:
 
-- 1) tema osutatava teenuse katkemine või lõpetamine mõjutab märkimisväärselt Eesti finantsturu stabiilsust ning makse- ja arveldussüsteemi järjepidevat toimimist;
+- 1) tema osutatava teenuse katkemine või lõpetamine mõjutab märkimisväärselt Eesti finantsturu stabiilsust ning maksesüsteemi, sealhulgas makse- ja arveldussüsteemide seaduses sätestatud arveldussüsteemi järjepidevat toimimist;
 
 - 2) tema klientide arv moodustab märkimisväärse osa Eestis finantsteenuseid kasutavate klientide arvust;
 
