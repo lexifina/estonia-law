@@ -2,7 +2,9 @@
 
 (1) Kvalifitseeritud usaldusteenuse osutaja ja usaldusteenus peavad vastama Euroopa Parlamendi ja nõukogu määruses (EL) nr 910/2014 ning käesolevas seaduses sätestatud nõuetele ning usaldusteenust kirjeldavatele avalikult heakskiidetud ja kättesaadavatele spetsifikatsioonidele.
 
-(2) Euroopa Parlamendi ja nõukogu määruse (EL) nr 910/2014 artikli 13 lõigetes 1 ja 2 sätestatud kahju hüvitamise tagamiseks on kvalifitseeritud usaldusteenuse osutaja kohustatud sõlmima vastutuskindlustuse lepingu, mille kindlustussumma aastas on vähemalt üks miljon eurot iga üksiku kindlustusjuhtumi kohta ja vähemalt üks miljon eurot kõigi juhtumite kohta kokku. Kvalifitseeritud usaldusteenuse osutaja teeb avalikkusele kättesaadavaks andmed kehtiva vastutuskindlustuse olemasolu ja kindlustuskatte kohta.
+(2) Euroopa Parlamendi ja nõukogu määruse (EL) nr 910/2014 artikli 13 lõigetes 1 ja 2 sätestatud kahju hüvitamise tagamiseks on kvalifitseeritud usaldusteenuse osutaja kohustatud kvalifitseeritud usaldusteenuse osutamise kestel omama vastutuskindlustust, mille kindlustussumma aastas on vähemalt üks miljon eurot iga kindlustusjuhtumi kohta ja vähemalt üks miljon eurot kõigi juhtumite kohta kokku, või samas mahus võrreldavat tagatist või rahalisi vahendeid asjakohase tõendusega.
+
+(2¹) Kvalifitseeritud usaldusteenuse osutaja teeb avalikkusele kättesaadavaks andmed käesoleva paragrahvi lõikes 2 nimetatud kehtiva vastutuskindlustuse lepingu, tagatise või rahaliste vahendite olemasolu ja ulatuse kohta viisil, mis võimaldab veenduda võimekuses tagada kahju hüvitamine.
 
 (3) Kvalifitseeritud usaldusteenuse osutaja dokumenteerib usaldusteenuse osutamisel tehtud toimingud ning säilitab sellekohast tegevuslogi kümme aastat kirje loomisest arvates.
 
