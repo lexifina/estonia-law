@@ -2,9 +2,9 @@
 
 (1) [Kehtetu]
 
-(2) Välismaalane, kellel on Eesti elamisluba või kes elab Eestis elamisõiguse alusel, võib soetada, omada ja vallata käesoleva seaduse § 29 lõikes 1 loetletud relva, kui talle on käesolevas seaduses füüsilisele isikule ettenähtud alustel ja korras antud Eestis relvaluba.
+(2) Välismaalane, kes on Euroopa Liidu või NATO liikmesriigi kodanik ning kellel on Eesti elamisluba või kes elab Eestis elamisõiguse alusel, võib soetada, omada ja vallata käesoleva seaduse § 29 lõikes 1 loetletud relva, kui talle on käesolevas seaduses füüsilisele isikule ettenähtud alustel ja korras antud Eestis relvaluba.
 
-(2¹) Välismaalasele, kes ei ole Euroopa Liidu liikmesriigi kodanik, väljastatakse Eesti relvaluba, kui tema suhtes puudub kahtlus, et ta võib ohustada Eesti Vabariigi turvalisust või julgeolekut.
+(2¹) Välismaalasele väljastatakse Eesti relvaluba, kui tema suhtes puudub kahtlus, et ta võib ohustada Eesti Vabariigi turvalisust või julgeolekut.
 
 (3) Välismaalane, keda ei ole nimetatud käesoleva paragrahvi lõikes 2 ning kes on vähemalt 18-aastane, võib Eestist alaliseks väljaviimiseks relva või laskemoona soetada ning soetatava relva või laskemoona Eestist lahkumisel välja viia järgmistel tingimustel:
 

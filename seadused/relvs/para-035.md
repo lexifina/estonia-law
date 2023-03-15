@@ -26,7 +26,7 @@
 
 (5) Soetamisloa või relvaloa võib väljastada isikule, kes on sooritanud eksami, mis koosneb teooriaeksamist ja relva käsitsemise katsest (edaspidi relvaeksam). Kui taotletakse gaasi- või akustilise relva soetamisluba või relvaluba, ei pea relvaeksami käigus sooritama relva käsitsemise katset. Relvaeksami tulemus kehtib üks aasta eksami sooritamise päevast arvates.
 
-(5¹) Relvaeksam sooritatakse eesti keeles. Kui isik ei valda eesti keelt, võib ta sooritada teooriaeksami tõlgi abil muus keeles, kusjuures tõlkimise kulud kannab eksamit sooritada soovinud isik.
+(5¹) Relvaeksam sooritatakse eesti keeles.
 
 (5²) Enne relvaeksami sooritamist peab isik tasuma riigilõivu.
 

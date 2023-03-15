@@ -6,7 +6,7 @@
 
 - 1¹) loa omajat on väärteomenetluse korras karistatud väikeses koguses narkootilise või psühhotroopse aine ebaseadusliku käitlemise eest;
 
-- 2) loa omaja on tagaotsitav, kahtlustatav või süüdistatav elu- või tervisevastases kuriteos, tulirelva või laskemoonaga seotud kuriteos või kuriteos, mis pandi toime relva kasutades või sellega ähvardades, või mõnes karistusseadustiku §-des 231–239 või §-des 241, 244, 246, 251, 255, 256 ja 424 sätestatud kuriteos;
+- 2) loa omaja on tagaotsitav, kahtlustatav või süüdistatav käesoleva seaduse § 36 lõike 1 punktis 6 või 6¹ sätestatud kuriteos;
 
 - 2¹) loa omaja suhtes esineb põhjendatud kahtlus, et ta võib oma eluviisi või käitumisega ohustada enda või teise isiku turvalisust;
 
@@ -18,7 +18,7 @@
 
 - 6) [Kehtetu]
 
-- 7) juriidilise isiku aktsionäri või osaniku, nõukogu või juhatuse liikme või juriidilise isiku juhtimise üle valitsevat mõju omava muu isiku suhtes esineb käesoleva seaduse § 40 lõike 1 punktides 5‒8 nimetatud asjaolu;
+- 7) juriidilise isiku aktsionäri või osaniku, nõukogu või juhatuse liikme või juriidilise isiku juhtimise üle valitsevat mõju omava muu isiku suhtes esineb käesoleva seaduse § 40 lõike 1 punktides 5‒9 nimetatud asjaolu;
 
 - 8) loa omaja ei osale kutsealusena Kaitseressursside Ameti arstlikus komisjonis terviseseisundi hindamisel, ei asu ajateenistusse või eirab õppekogunemisele ilmumise kohustust;
 

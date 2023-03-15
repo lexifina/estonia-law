@@ -26,7 +26,7 @@
 
 - 2) [Kehtetu]
 
-- 3) esineb mõni käesoleva seaduse § 60² lõikes 1 sätestatud asjaolu;
+- 3) esineb mõni käesoleva seaduse § 60² lõike 1 punktides 1–5 sätestatud asjaolu;
 
 - 4) eriluba omav juriidiline isik lõpeb või füüsiline isik sureb.
 

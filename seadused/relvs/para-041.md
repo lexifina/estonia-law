@@ -54,7 +54,7 @@
 
 (8) Enne relvaloa vahetamist peab relvaloa omaja tõestama tema relvaloale kantud relvade olemasolu.
 
-(9) Relvaluba või relvakandmisluba väljastatakse, kui ei esine käesoleva seaduse §-s 36 või 40 sätestatud loa andmist välistavaid asjaolusid.
+(9) Relvaluba, paralleelrelvaluba või relvakandmisluba väljastatakse, kui isik vastab jätkuvalt käesolevas seaduses sätestatud nõuetele ja ei esine käesoleva seaduse §-s 36 või 40 sätestatud loa andmist välistavaid asjaolusid.
 
 (10) Relvaloa või relvakandmisloa kõlbmatuks muutumise, kaotsimineku ja hävimise korral, relva või relvaloa omaja andmete või relvahoidla asukoha muutumise korral, samuti paralleelrelvaloa või relvakandmisloa vahetamise korral relvaloa vastu väljastatakse luba vahetatavas loas märgitud kehtivusajaga.
 

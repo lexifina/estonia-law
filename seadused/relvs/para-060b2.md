@@ -10,7 +10,9 @@
 
 - 4) käesoleva seaduse alusel taotlejale väljastatud relva soetamisluba on kehtetuks tunnistatud;
 
-- 5) käesoleva seaduse alusel taotlejale väljastatud tegevusloa kehtivus on peatatud või tegevusluba on kehtetuks tunnistatud.
+- 5) käesoleva seaduse alusel taotlejale väljastatud tegevusluba on kehtetuks tunnistatud;
+
+- 6) käesoleva seaduse alusel taotlejale väljastatud tegevusloa kehtivus on peatatud.
 
 (2) Politsei- ja Piirivalveamet võib eriloa andmisest keelduda, kui:
 
