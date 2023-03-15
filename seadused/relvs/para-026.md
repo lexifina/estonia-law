@@ -18,7 +18,7 @@
 
 (9) Kollektsioneerimisloa kehtivuse peatatus lõpetatakse, kui peatamise aluseks olnud asjaolud on ära langenud või luba on kehtetuks tunnistatud käesoleva paragrahvi lõikes 10 sätestatud alustel.
 
-(10) Politsei- ja Piirivalveamet tunnistab kollektsioneerimisloa kehtetuks, kui esineb käesoleva seaduse § 36 lõike 1 punktis 1, 2, 4–6, 9 või 10 või § 43 lõike 3 punktis 1, 3–6 või 9 sätestatud asjaolu.
+(10) Politsei- ja Piirivalveamet tunnistab kollektsioneerimisloa kehtetuks, kui esineb käesoleva seaduse § 36 lõike 1 punktis 1, 2, 4–7, 9 või 10 või § 43 lõike 3 punktis 1, 3–6 või 9 sätestatud asjaolu.
 
 (11) Politsei- ja Piirivalveamet võib tunnistada kollektsioneerimisloa kehtetuks, kui esineb käesoleva seaduse § 43 lõikes 3¹, 3² või 3³ sätestatud asjaolu või kui loa omanik ohustab avalikku korda.
 

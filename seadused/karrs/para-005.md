@@ -28,4 +28,6 @@
 
 - 6¹) käesoleva seaduse § 20 lõike 1 punktis 13 nimetatud seadustes sätestatud menetluste läbiviimisel;
 
-- 7) käesoleva seaduse § 20 lõike 1 punktis 16 nimetatud seaduses sätestatud taustakontrolli tegemiseks.
+- 7) käesoleva seaduse § 20 lõike 1 punktis 16 nimetatud seaduses sätestatud taustakontrolli tegemiseks;
+
+- 8) käesoleva seaduse § 20 lõike 1 punktides 12 ja 16 nimetatud juhul Kaitseliidu seaduse või relvaseaduse nõuetele vastavuse kontrollimisel.

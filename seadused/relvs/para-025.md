@@ -2,7 +2,11 @@
 
 (1) Relva- ja padrunikollektsioon (edaspidi kollektsioon) on relvade, tulirelva oluliste osade, piiratud käibega padrunisalvede või padrunite korrastatud kogum, mida säilitatakse ajaloolistel, kultuurilistel, teaduslikel, tehnilistel, hariduslikel või kultuuripärandiga seotud eesmärkidel.
 
-(2) Kollektsiooni võib asutada ja seda pidada vähemalt 18-aastane Eesti kodanik, välismaalane, kellel on Eesti elamisluba või kes elab Eestis elamisõiguse alusel, või Eestis registreeritud juriidiline isik Politsei- ja Piirivalveameti antud relva- ja padrunikollektsioneerimisloa (edaspidi kollektsioneerimisluba) alusel, kui see ei ohusta riigi julgeolekut ega avalikku korda.
+(2) Kui see ei ohusta riigi julgeolekut ega avalikku korda, võib kollektsiooni asutada ja seda pidada Politsei- ja Piirivalveameti väljastatud relva- ja padrunikollektsioneerimisloa (edaspidi kollektsioneerimisluba) alusel:
+
+- 1) füüsiline isik, kes on vähemalt 18-aastane Eesti kodanik või teise Euroopa Liidu või Põhja-Atlandi Lepingu Organisatsiooni (edaspidi NATO) liikmesriigi kodanik, kellel on Eesti elamisluba või kes elab Eestis elamisõiguse alusel;
+
+- 2) Eestis registreeritud juriidiline isik, kelle aktsionär või osanik, nõukogu või juhatuse liige või juriidilise isiku juhtimise üle valitsevat mõju omav muu isik on Eesti või teise Euroopa Liidu või NATO liikmesriigi kodanik.
 
 (2¹) Kollektsioneerimisloa vormi kehtestab valdkonna eest vastutav minister määrusega.
 

@@ -6,6 +6,8 @@
 
 - 1¹) ta on usaldusväärne, mis tähendab eelkõige seda, et tema suhtes ei ole seaduse alusel kohaldatud majandustegevuse keeldu;
 
+- 1²) tema aktsionär või osanik, nõukogu või juhatuse liige või juriidilise isiku juhtimise üle valitsevat mõju omav muu isik on Euroopa Liidu või NATO liikmesriigi kodanik;
+
 - 2) tema aktsionär või osanik, nõukogu või juhatuse liige ega juriidilise isiku juhtimise üle valitsevat mõju omav muu isik ei ole karistatud riigivastase kuriteo eest, välja arvatud karistusseadustiku §-des 245, 247 ja 249 sätestatud kuriteod, ega inimsusvastase või rahvusvahelise julgeoleku vastase kuriteo eest, sõltumata sellest, kas need karistusandmed on karistusregistrist kustutatud;
 
 - 3) tema aktsionäri või osaniku, nõukogu või juhatuse liikme ega juriidilise isiku juhtimise üle valitsevat mõju omava muu isiku kohta ei ole alust arvata, et ta on toime pannud inimsusvastase kuriteo või sõjakuriteo;

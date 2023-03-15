@@ -16,7 +16,9 @@
 
 - 7) kelle aktsionäri või osaniku, nõukogu või juhatuse liikme või juriidilise isiku juhtimise üle valitsevat mõju omava muu isiku kohta on andmeid või on alust arvata, et ta kuulub kuritegelikku ühendusse või terroriühendusse või et ta on toime pannud või võib toime panna terrorikuriteo või et ta on seotud terrorikuriteo rahastamise või toetamisega või rahapesuga;
 
-- 8) kelle aktsionäri või osaniku, nõukogu või juhatuse liikme või juriidilise isiku juhtimise üle valitsevat mõju omava muu isiku kohta on põhjust kahtlustada, et ta võib ohustada Eesti Vabariigi julgeolekut.
+- 8) kelle aktsionäri või osaniku, nõukogu või juhatuse liikme või juriidilise isiku juhtimise üle valitsevat mõju omava muu isiku kohta on põhjust kahtlustada, et ta võib ohustada Eesti Vabariigi julgeolekut;
+
+- 9) kelle aktsionär või osanik, nõukogu või juhatuse liige või juriidilise isiku juhtimise üle valitsevat mõju omav muu isik ei ole Euroopa Liidu või NATO liikmesriigi kodanik.
 
 (1¹) Politsei- ja Piirivalveamet võib keelduda soetamisloa või relvaloa andmisest juriidilisele isikule, kelle:
 

@@ -9,3 +9,7 @@
 (4) Kaitseväe ja Kaitseliidu lasketiiru, mis ei asu harjutusväljal, asutamise otsustab valdkonna eest vastutav minister.
 
 (5) Valdkonna eest vastutav minister kehtestab Kaitseväe ja Kaitseliidu harjutusväljale ja lasketiirule esitatavad nõuded ja kasutamise korra Kaitseväe juhataja ettepanekul.
+
+(6) Kaitseministeerium võib maksta hüvitist kohaliku omavalitsuse üksusele, kelle territooriumil paikneb Kaitseväe ja Kaitseliidu harjutusväli või kelle taristut selle kasutamine vahetult ja oluliselt puudutab või kuhu ulatub selle kasutamisega kaasnev oluline häiring.
+
+(7) Käesoleva paragrahvi lõikes 6 sätestatud hüvitise ulatuse, maksmise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.

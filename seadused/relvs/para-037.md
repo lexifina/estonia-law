@@ -6,6 +6,10 @@
 
 - 1) kirjaliku avalduse, põhjendades selles relvade vajalikkust ja näidates soetada soovitavate relvade otstarbe, margi või liigi ja koguse;
 
+- 1¹) relvaluba või soetamisluba taotleva äriühingu aktsionäride, osanike, nõukogu või juhatuse liikmete ning juriidilise isiku juhtimise üle valitsevat mõju omavate muude isikute nimekirja, kus on märgitud füüsilise isiku ees- ja perekonnanimi, kodakondsus, isikukood, selle puudumisel sünniaeg ja elukoht ning juriidilise isiku täielik nimi, asukoht ja äriregistrikood;
+
+- 1²) välismaalasest äriühingu aktsionäri, osaniku, nõukogu või juhatuse liikme ning juriidilise isiku juhtimise üle valitsevat mõju omava muu isiku kodakondsusriigi pädeva asutuse väljastatud õiendi käesoleva seaduse § 40 lõike 1 punktis 5 nimetatud rahvusvahelise julgeoleku vastase kuriteo ning punktides 6 ja 7 sätestatud andmete kohta;
+
 - 2) ärakirja juriidilise isiku otsusest juriidilise isiku relvade ja laskemoona eest vastutava isiku ja tema asendaja määramise kohta;
 
 - 3) õiendi, milles on vastutava isiku ja tema asendaja ees- ja perekonnanimi, isikukood, elukoht, ametikoht ja telefoninumber;

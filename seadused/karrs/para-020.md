@@ -24,7 +24,7 @@
 
 - 11) Põllumajanduse Registrite ja Informatsiooni Ametil ja Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduses nimetatud riigi sihtasutusel sama seaduse § 2 lõikes 1 nimetatud abinõude rakendamise ning eelnimetatud seaduse alusel riikliku järelevalve teostamise eesmärgil;
 
-- 12) Kaitseliidu liikmeks asuda soovija ja liikme Kaitseliidu seaduse nõuetele vastavuse kontrollimiseks;
+- 12) Kaitseliidu liikmeks asuda soovija ja liikme Kaitseliidu seaduse ning relvaseaduse nõuetele vastavuse kontrollimiseks;
 
 - 13) Maaeluministeeriumil ning Põllumajanduse Registrite ja Informatsiooni Ametil kalandusturu korraldamise seaduse § 2 lõikes 1 nimetatud kalandusturu korraldamise abinõude rakendamise ning riikliku järelevalve teostamise eesmärgil;
 
@@ -32,7 +32,7 @@
 
 - 15) Rahapesu Andmebürool rahapesu ja terrorismi rahastamise tõkestamise seaduses sätestatud ülesannete täitmiseks;
 
-- 16) Politsei- ja Piirivalveametil relvaseaduses sätestatud taustakontrolli tegemiseks;
+- 16) Politsei- ja Piirivalveametil relvaseaduses sätestatud taustakontrolli tegemiseks ning relvaseaduse nõuetele vastavuse kontrollimiseks;
 
 - 17) Politsei- ja Piirivalveametil politsei ja piirivalve seaduse §-s 7⁵⁹, päästeseaduse §-des 36¹ ja 43² ja päästeteenistuse seaduse §-s 7² nimetatud taustakontrolli tegemiseks.
 

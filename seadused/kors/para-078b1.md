@@ -18,7 +18,7 @@ Politsei või seaduses sätestatud juhul muu korrakaitseorgani ametiisiku erivah
 
 - 8) veekahur;
 
-- 9) pisaravoolust, suitsu-, heli-, valgus- või muud efekti või valuaistingut esilekutsuvad granaadid;
+- 9) [Kehtetu]
 
 - 10) eriotstarbeline lõhkamisseadeldis, mida ei kasutata inimese vastu;
 
