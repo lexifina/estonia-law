@@ -33,3 +33,5 @@
 (5) Käesoleva paragrahvi lõikes 4 sätestatut kohaldatakse ka siis, kui koha-aadress ei muutu, aga aadressitoimingute käigus muutuvad koha-aadressiga seotud aadressiandmed, sealhulgas andmed, mida koha-aadressi määraja esitas selle koha-aadressi esmasel registreerimisel.
 
 (6) Aadressiandmete süsteemi ümberkorraldamisel ning haldus- ja asustusjaotuse muutumise korral teeb koha-aadressi muudatused ADS-i infosüsteemi vastutav töötleja. Kokkuleppel koha-aadressi määrajaga võib ADS-i infosüsteemi vastutav töötleja muuta koha-aadressi ka käesoleva paragrahvi lõike 1 punktides 1 ja 2 sätestatud juhul, kui sellega ei kaasne haldusmenetlust.
+
+(7) Kohanimeseaduse § 13 lõike 6³ alusel tehtava aadressikoha kohanime muudatuse korral määrab vastavat kohanime sisaldava koha-aadressiga katastriüksusele, hoonele ja hooneosale uue koha-aadressi ADS-i infosüsteemi vastutav töötleja.
