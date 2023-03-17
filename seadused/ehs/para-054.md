@@ -8,6 +8,8 @@
 
 - 1) põhjendatud juhul kasutusloa kehtivuse tähtaja;
 
+- 1¹) kasutusloa kehtivuse tähtaja seoses ehitise lammutamise tähtajaga ja vajaduse korral koos nõudega lammutusjärgse olukorra kohta, kui lammutamise tähtaja määramise alus tuleneb õigusaktist või planeeringust või tähtaeg tuleneb ehitusloa kõrvaltingimustest;
+
 - 2) kasutusloa kehtivuse tähtaja seoses ajutise ehitise lammutamise tähtajaga, mis ei või olla pikem kui viis aastat kasutusloa andmisest;
 
 - 3) lisakohustuse taotleda ehitise osakasutusloa andmise korral teatud tähtaja jooksul kasutusluba;

@@ -14,4 +14,4 @@
 
 (5) Riigi esitatud hoonestusloa taotluse menetlemisele ei kohaldata käesoleva seadustiku § 113⁶.
 
-(6) Avaliku veekogu ehitisega koormamiseks riigi alustatava hoonestusloa menetlemise korra ning hoonestusloa enampakkumise ja valikpakkumise korra kehtestab Vabariigi Valitsus määrusega.
+(6) Avaliku veekogu hoonestusloa enampakkumise või valikpakkumise korra kehtestab Vabariigi Valitsus määrusega.

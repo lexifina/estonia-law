@@ -18,4 +18,4 @@ Pädev asutus keeldub projekteerimistingimuste andmisest, kui:
 
 - 8) projekteerimistingimuste taotlemisel on esitatud teadvalt valeandmeid, mis mõjutavad projekteerimistingimuste andmise otsustamist, või
 
-- 9) projekteerimistingimusi soovitakse anda lisaks riigi või kohaliku omavalitsuse eriplaneeringule.
+- 9) projekteerimistingimustega soovitakse täpsustada riigi või kohaliku omavalitsuse eriplaneeringut.

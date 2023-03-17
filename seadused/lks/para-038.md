@@ -42,7 +42,7 @@
 
 - 10) Keskkonnaameti nõusolekul riigikaitselisele ehitisele.
 
-(5) Ehituskeeld ei laiene kehtestatud detailplaneeringuga või kehtestatud üldplaneeringuga kavandatud:
+(5) Ehituskeeld ei laiene kehtestatud detailplaneeringuga, kehtestatud üldplaneeringuga või kehtestatud tuuleparki kavandava kohaliku omavalitsuse eriplaneeringuga kavandatud:
 
 - 1) pinnavee veehaarde ehitisele;
 
@@ -64,7 +64,9 @@
 
 - 10) avalikult kasutatavale teele;
 
-- 11) raudteele.
+- 11) raudteele;
+
+- 12) maaparandussüsteemi eesvoolu, mis ei kattu loodusliku veekoguga, kalda ehituskeeluvööndis rootorilabade alusele pinnale.
 
 (5¹) Ehituskeeld ei laiene kehtestatud riigi eriplaneeringu alusel ehitatavale ehitisele.
 

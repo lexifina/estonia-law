@@ -2,6 +2,8 @@
 
 (1) Hoonestusluba on tähtajaline õigus koormata avaliku veekogu piiritletud ala selle põhjaga püsivalt ühendatud ehitisega, mis ei ole püsivalt ühendatud kaldaga. Riik ei pea avaliku veekogu ehitisega koormamiseks taotlema hoonestusluba.
 
+(1¹) Hoonestusloa taotluse avaliku veekogu koormamiseks meretuulepargiga võib esitada minimaalselt 75 ruutkilomeetri suurusele alale.
+
 (2) Ehitis, mis on ehitatud hoonestusloa alusel ja millele hoonestusluba laieneb, on hoonestusloa oluline osa ning kuulub omandiõiguse alusel hoonestusloa omajale. Avaliku veekogu põhjaga püsivalt ühendatud ehitised, mis ei ole püsivalt ühendatud kaldaga ning millel puudub hoonestusluba või hoonestusloa kehtivus on lõppenud või hoonestusluba on kehtetuks tunnistatud, on avaliku veekogu olulised osad ja kuuluvad omandiõiguse alusel riigile.
 
 (3) Hoonestusluba ei asenda teisi seaduses ettenähtud lube, mis on vajalikud hoonestusloa oluliseks osaks oleva ehitise ehitamiseks ja kasutamiseks, kui seaduses ei sätestata teisiti.

@@ -16,6 +16,8 @@
 
 - 2) planeeringu ülesannete lahendamise täpsustamiseks;
 
+- 2¹) planeeringu algatamise taotlusele;
+
 - 3) planeeringu vormistamisele;
 
 - 4) planeeringu ülesehitusele;

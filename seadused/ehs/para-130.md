@@ -48,7 +48,7 @@
 
 - 3) hoone energiamärgise andmise aluseks olnud sisendandmete täielikku kontrolli ja märgisele kantud tulemuste ja soovituste asjakohasuse täielikku kontrolli ning võimaluse korral hoone külastust, et kontrollida märgisele kantud andmete ja asjaomase hoone vastavust.
 
-(5) Keskkonnaamet teostab riiklikku järelevalvet ehitiste keskkonna- ja looduskaitselise kasutamise, kiirgusohutuse, puurkaevude või -aukude ja salvkaevude sanitaarkaitsealade ja hooldusalade, ehitisele esitatavate keskkonnakaitse- ja loodusressursside kasutamisega seotud nõuete üle kaitsealal, hoiualal, kaitstava looduse üksikobjekti piiranguvööndis ja püsielupaigas ning ranna või kalda ehituskeeluvööndis.
+(5) Keskkonnaamet teeb riiklikku järelevalvet ehitiste keskkonna- ja looduskaitse nõuete kohase kasutamise, kiirgusohutuse, puurkaevude või -aukude ja salvkaevude sanitaarkaitsealade ja hooldusalade, ehitisele seatud keskkonnakaitse- ja loodusressursside kasutamisega seotud nõuete üle kaitsealal, hoiualal, kaitstava looduse üksikobjekti piiranguvööndis ja püsielupaigas ning ranna või kalda ehituskeeluvööndis ning maardlal asuva taastuvenergia ehitise maapõueseaduse § 15 lõikes 1 sätestatud loast või lõikes 7 nimetatud kooskõlastusest tulenevast lammutamise tähtajast kinnipidamise üle.
 
 (6) Transpordiamet teostab riiklikku järelevalvet:
 

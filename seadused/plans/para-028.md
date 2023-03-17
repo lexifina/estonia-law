@@ -6,13 +6,21 @@
 
 - 1) on ilmne, et algatatava planeeringu elluviimine tulevikus ei ole võimalik;
 
+- 1¹) sellega võib kaasneda oht riigi julgeolekule;
+
 - 2) selleks on muu ülekaalukal avalikul huvil põhinev põhjus või
 
 - 3) planeeringu koostamise korraldaja eelarves puuduvad vahendid planeeringu koostamise, koostamise tellimise ja mõjude hindamisega kaasnevate kulude kandmiseks ja planeeringu koostamisest huvitatud isik selliseid kulusid ei kanna.
 
-(3) Riigi eriplaneering ja keskkonnamõju strateegiline hindamine algatatakse või jäetakse algatamata 90 päeva jooksul riigi eriplaneeringu algatamise taotluse saamisest arvates.
+(3) Riigi eriplaneering ja keskkonnamõju strateegiline hindamine algatatakse või jäetakse algatamata 90 päeva jooksul riigi eriplaneeringu algatamise nõuetekohase taotluse saamisest arvates.
+
+(3¹) Kui planeeringu koostamise korraldajale esitatakse sama ala kohta käesoleva paragrahvi lõike 4 alusel täiendav taotlus riigi eriplaneeringu algatamiseks, siis algatatakse või jäetakse riigi eriplaneering ja keskkonnamõju strateegiline hindamine algatamata 90 päeva jooksul viimase täiendava nõuetekohase taotluse saamisest arvates.
+
+(3²) Kui merealal tuuleelektrijaama püstitamiseks esitatud riigi eriplaneeringu algatamise taotluse puhul viiakse läbi käesoleva seaduse § 28¹ kohane konkurss, siis algatatakse või jäetakse riigi eriplaneering ja keskkonnamõju strateegiline hindamine algatamata 90 päeva jooksul konkursi tulemuste riigi eriplaneeringu koostamise korraldajale esitamisest arvates.
 
 (4) Planeeringu koostamise korraldaja teavitab riigi eriplaneeringu algatamise taotluse saamisel avalikkust esitatud taotluse sisust ja võimalusest esitada samasisuline taotlus, kui võib eeldada mitme isiku huvi taotluse menetlemise osas. Teade avaldatakse ühes üleriigilise levikuga ajalehes, Ametlikes Teadaannetes ning Vabariigi Valitsuse ja riigi eriplaneeringu koostamise korraldaja veebilehel. Täiendava taotluse võib esitada 30 päeva jooksul teate avaldamisest arvates.
+
+(4¹) Käesoleva paragrahvi lõikes 4 esitatud teate avaldamise nõuet ja täiendava taotluse esitamise õigust ei ole riigi poolt esitatud riigi eriplaneeringu algatamise taotluse puhul.
 
 (5) Riigi eriplaneeringu ja keskkonnamõju strateegilise hindamise algatamise otsuses märgitakse:
 

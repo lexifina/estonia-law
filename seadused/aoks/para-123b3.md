@@ -1,6 +1,6 @@
 # § 123³. Tarnitud kütuste ja energia kasvuhoonegaaside arvutamine ning aruandlus
 
-(1) Tarnija esitab Keskkonnaametile iga kuu 15. kuupäevaks tarnitud kütuste ja energia kasvuhoonegaaside mahu kuuaruande (edaspidi kasvuhoonegaaside mahu aruanne), milles märgib eelmise kalendrikuu jooksul tarbimisse lubatud maanteetranspordis kasutatava energia, mootoribensiini, diislikütuse, gaaskütuse ja biokütuse koguse ning neile vastavad kasvuhoonegaaside andmed.
+(1) Tarnija esitab Keskkonnaametile iga kuu 15. kuupäevaks tarnitud kütuste ja energia kasvuhoonegaaside mahu kuuaruande (edaspidi kasvuhoonegaaside mahu aruanne), milles märgib eelmise kalendrikuu jooksul tarbimisse lubatud maanteetranspordis kasutatava energia, mootoribensiini, diislikütuse, gaaskütuse, vesiniku ja biokütuse koguse ning neile vastavad kasvuhoonegaaside andmed.
 
 (2) Kasvuhoonegaaside mahu aruanne peab sisaldama vähemalt järgmist:
 

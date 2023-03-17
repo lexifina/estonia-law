@@ -1,4 +1,4 @@
-# § 32³. Biokütusest, vedelast biokütusest ja biomasskütusest toodetud energia osakaalu arvutamise põhimõtted
+# § 32³. Biokütusest, vedelast biokütusest ja biomasskütusest toodetud taastuvenergia osakaalu arvutamise põhimõtted ning nende kütuste säästlikkusele vastavuse tõendamise nõuded ja kriteeriumid
 
 (1) Põllumajanduslikust biokütusest, vedelast biokütusest ja biomasskütusest toodetud energiat võetakse käesoleva seaduse § 32² lõikes 2 sätestatud osakaalu arvutamisel arvesse järgmistel juhtudel:
 
@@ -51,3 +51,17 @@
 (8) Tahketest olmejäätmetest toodetud elektri-, soojus- ja jahutusenergiale, mida võetakse käesoleva seaduse § 32² lõikes 2 nimetatud osakaalu arvutamisel arvesse, ei kohaldata atmosfääriõhu kaitse seaduse § 120 lõike 1 alusel kehtestatud määruses sätestatud kasvuhoonegaaside heitkoguste vähendamise kriteeriume.
 
 (9) Kui biomasskütust kasutatakse elektri-, soojus- ja jahutusenergiat või kütust tootvas käitises, mille summaarne nimisoojusvõimsus on vähemalt 20 MW tahkete biomasskütuste puhul ning vähemalt 2 MW gaasiliste biomasskütuste puhul, võetakse biomasskütusest toodetud energiat käesoleva seaduse § 32² lõikes 2 nimetatud osakaalu arvutamisel arvesse juhul, kui selline energia vastab sõltumata geograafilisest päritolust käesoleva seaduse § 32³ lõigetes 1–6 kirjeldatud põhimõtetele ning atmosfääriõhu kaitse seaduse § 120 lõike 1 alusel kehtestatud määruses nimetatud kasvuhoonegaaside heitkoguste vähendamise kriteeriumidele.
+
+(10) Ettevõtja tagab käesolevas paragrahvis sätestatud nõuetele ja kriteeriumidele vastavuse tõendamisel ja kontrollimisel:
+
+- 1) biokütuse, vedela biokütuse ja biomasskütuse säästlikkuse kontrollimiseks vajaliku massibilansisüsteemi rakendamise, mis tagab, et igast kütuse saadetisest toodetud energia võetakse summaarse taastuvenergia arvutamisel arvesse ainult üks kord ning massibilansisüsteem sisaldab teavet selle kohta, kas taastuvenergia tootmiseks on antud toetust ning toetuse andmise korral teavet toetuskava liigi kohta;
+
+- 2) auditeerimise asjakohaste standardite järgi sõltumatu audiitori poolt kord aastas hiljemalt järgneva aasta 25. veebruariks;
+
+- 3) asjakohaste tõendite olemasolu.
+
+(11) Käesolevas paragrahvis sätestatud nõuetele ja kriteeriumidele vastavuse tõendamiseks võib ettevõtja kasutada Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 taastuvatest energiaallikatest toodetud energia kasutamise edendamise kohta (ELT L 328, 21.12.2018, lk 82–209) artiklis 30 nimetatud riiklikku kava või Euroopa Komisjoni poolt tunnustatud vabatahtlikku kava.
+
+(12) Ettevõtja avaldab oma veebilehel teabe biokütuste, vedelate biokütuste ja biomasskütuste geograafilise päritolu ning lähteainete kohta ja ajakohastab seda igal aastal.
+
+(13) Biokütusest, vedelast biokütusest ja biomasskütusest toodetud taastuvenergia osakaalu arvutamise põhimõtete ja biomassi säästlikkuse nõuetele ja kriteeriumidele vastavuse tõendamise ja käesoleva paragrahvi lõikes 12 nimetatud teabe avaldamise täpsemad nõuded kehtestab valdkonna eest vastutav minister määrusega.

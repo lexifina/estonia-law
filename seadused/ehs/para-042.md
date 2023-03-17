@@ -8,6 +8,8 @@
 
 - 1) ehitusloa kehtivusaja piiramise ajutise ehitise lammutamise tähtajaga;
 
+- 1¹) ehitise lammutamise tähtaja ja vajaduse korral koos nõudega lammutusjärgse olukorra kohta, kui tähtaja määramise alus tuleneb õigusaktist või planeeringust;
+
 - 2) ehitusloa muutmise võimaluse seoses samale kinnisasjale antud mitme ehitusloa kehtivusega;
 
 - 3) ehitusloa tähtaja muutmise võimaluse;

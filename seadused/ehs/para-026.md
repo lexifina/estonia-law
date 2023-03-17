@@ -36,6 +36,8 @@
 
 - 8) ehitusuuringu tegemise vajadus;
 
-- 9) haljastuse, heakorra ja liikluskorralduse põhimõtted.
+- 9) haljastuse, heakorra ja liikluskorralduse põhimõtted;
+
+- 10) lammutamise tähtaeg.
 
 (5) Kui projekteerimistingimuste andmise käigus selgub, et nende kehtestamine võib kaasa tuua kinnisasja või selle osa avalikes huvides omandamise, sealhulgas sundvõõrandamise, või selle suhtes sundvalduse seadmise vajaduse, teavitab pädev asutus kinnisasja omanikku seitsme päeva jooksul avalikes huvides omandamise, sealhulgas sundvõõrandamise, või sundvalduse seadmise vajaduse ilmnemise päevast arvates.

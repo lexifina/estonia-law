@@ -1,6 +1,6 @@
 # § 2¹. Tarbimisse lubatud biokütuse osakaal
 
-(1) Kütuse müüjal, kelle kohta on majandustegevuse registrisse kantud kütuse tarbimisse lubamise märge või kütuse maksuladustamise lõpetamise märge, ja kütuse impordi tegevusluba omaval isikul (edaspidi koos tarnija) peab tarbimisse lubatud bensiini, diislikütuse, biokütuse ja maanteetranspordis kasutusse antud elektrienergia koguenergias biokütuse või lõpptarbimisse antud biometaani või elektrienergia koguenergia osakaal kalendriaasta kaalutud keskmise väärtusena olema kalendriaasta lõpuks vähemalt 7,5 protsenti.
+(1) Kütuse müüjal, kelle kohta on majandustegevuse registrisse kantud kütuse tarbimisse lubamise märge või kütuse maksuladustamise lõpetamise märge, ja kütuse impordi tegevusluba omaval isikul (edaspidi koos tarnija) peab tarbimisse lubatud bensiini, diislikütuse, biokütuse ja maanteetranspordis kasutusse antud elektrienergia koguenergias biokütuse või lõpptarbimisse antud biometaani, vesiniku või elektrienergia koguenergia osakaal kalendriaasta kaalutud keskmise väärtusena olema kalendriaasta lõpuks vähemalt 7,5 protsenti.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud kohustuse täitmiseks arvesse võetav biokütus peab vastama atmosfääriõhu kaitse seaduse alusel sätestatud biokütuse säästlikkuse kriteeriumitele.
 

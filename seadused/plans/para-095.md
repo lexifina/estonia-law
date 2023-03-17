@@ -14,8 +14,10 @@
 
 (7) Kohaliku omavalitsuse eriplaneeringu menetlus koosneb ehitise asukoha eelvaliku tegemisest, mille eesmärk on ehitisele sobivaima asukoha leidmine, ja detailse lahenduse koostamise menetlusest.
 
-(8) Kohaliku omavalitsuse eriplaneering on ehitusprojekti koostamise alus.
+(8) Kohaliku omavalitsuse eriplaneering on ehitusprojekti koostamise alus, välja arvatud juhul, kui kohaliku omavalitsuse eriplaneering on kehtestatud asukoha eelvaliku otsuse alusel.
 
 (8¹) Kohaliku omavalitsuse eriplaneeringuga võib teha ettepaneku maakonnaplaneeringu muutmiseks.
+
+(8²) Tuuleparki kavandav kohaliku omavalitsuse eriplaneering võib põhjendatud juhul sisaldada kehtestatud üldplaneeringu muutmise ettepanekut. Kehtestatud üldplaneeringu põhilahenduse muutmine on põhjendatud juhul, kui üldplaneeringu kehtestamise järgselt on muutunud või kehtestatud õigusaktid, samuti kui on ilmnenud uued faktilised asjaolud, mis üldplaneeringu kehtestamise ajal välistasid tuuleparkide rajamise võimalikkuse kohaliku omavalitsuse üksuse territooriumil või selle osal.
 
 (9) Kohaliku omavalitsuse eriplaneeringu koostamise vältel avalikustatakse see koos olulisemate lisade, eelkõige uuringute, kooskõlastuste, arvamuste ja muu ajakohase teabega kohaliku omavalitsuse eriplaneeringu koostamise korraldaja veebilehel.

@@ -24,6 +24,8 @@
 
 - 9²) elektrienergia lõpptarbimisse andmine on elektrituruseaduse tähenduses taastuvast energiaallikast toodetud elektrienergia maanteetranspordis kasutusse andmine;
 
+- 9³) vesiniku lõpptarbimisse andmine on energiamajanduse korralduse seaduse §-s 32⁷ nimetatud päritolutunnistuse alusel vesiniku maanteetranspordis kasutusse andmine;
+
 - 10) biokütus on biokütus atmosfääriõhu kaitse seaduse tähenduses;
 
 - 11) biomass on biomass atmosfääriõhu kaitse seaduse tähenduses;

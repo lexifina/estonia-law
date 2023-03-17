@@ -4,7 +4,7 @@
 
 (2) Avaliku väljapaneku jooksul on igal isikul õigus avaldada kohaliku omavalitsuse eriplaneeringu asukoha eelvaliku lähteseisukohtade ja keskkonnamõju strateegilise hindamise programmi kohta arvamust.
 
-(3) Kohaliku omavalitsuse eriplaneeringu asukoha eelvaliku lähteseisukohtade ja keskkonnamõju strateegilise hindamise programmi avalik väljapanek kestab vähemalt 60 päeva.
+(3) Kohaliku omavalitsuse eriplaneeringu asukoha eelvaliku lähteseisukohtade ja keskkonnamõju strateegilise hindamise programmi avalik väljapanek kestab vähemalt 30 päeva.
 
 (4) Kohaliku omavalitsuse eriplaneeringu asukoha eelvaliku lähteseisukohtade ja keskkonnamõju strateegilise hindamise programmi avalikust väljapanekust teatatakse käesoleva seaduse § 99 lõigetes 1 ja 2 nimetatud isikutele ja asutustele hiljemalt 14 päeva enne avaliku väljapaneku algust. Teates märgitakse kohaliku omavalitsuse eriplaneeringu asukoha eelvaliku lähteseisukohtade ja keskkonnamõju strateegilise hindamise programmi avaliku väljapaneku aeg ja koht ning märgitakse käesoleva paragrahvi lõikes 6 nimetatud teave.
 

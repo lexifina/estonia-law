@@ -15,3 +15,5 @@
 (7) Taastuvast energiaallikast toodetava elektrienergia osakaalu määramise tingimused ja korra kehtestab valdkonna eest vastutav minister.
 
 (8) Põhivõrguettevõtja avaldab oma veebilehel käesoleva paragrahvi lõikes 3 nimetatud andmete esitamise korra.
+
+(9) Kui tootja ei esita käesoleva paragrahvi lõigetes 3 ja 4 või käesoleva seaduse § 59³ lõigetes 2 ja 3 nimetatud andmeid või on esitanud valeandmeid, võib põhivõrguettevõtja keelduda toetuse väljamaksmisest.
