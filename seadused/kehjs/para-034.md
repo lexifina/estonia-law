@@ -10,11 +10,11 @@
 
 - 1) on omandanud magistrikraadi või sellele vastava kvalifikatsiooni;
 
-- 2) omab vähemalt viieaastast töökogemust keskkonnakaitsega seotud tegevusalal või käesoleva seaduse § 40 lõike 4 punktis 6 nimetatud valdkonnas;
+- 2) omab vähemalt kolmeaastast töökogemust keskkonnakaitsega seotud tegevusalal või käesoleva seaduse § 40 lõike 4 punktis 6 nimetatud valdkonnas;
 
 - 3) on läbinud keskkonnamõju strateegilise hindamise alase koolituse, mis käsitleb hinnangute andmist muu hulgas käesoleva seaduse § 40 lõikes 4 nimetatud valdkondadele, vähemalt 60 tunni mahus ja sooritanud positiivse tulemusega vastava eksami;
 
-- 4) on viimase viie aasta jooksul osalenud vähemalt neljal korral sisulise eksperdina keskkonnamõju strateegilise hindamise eksperdirühma töös;
+- 4) on viimase viie aasta jooksul osalenud vähemalt kolmel korral sisulise eksperdina keskkonnamõju strateegilise hindamise eksperdirühma töös;
 
 - 5) on läbinud juhtimisalase koolituse vähemalt 60 tunni mahus ja omab vähemalt kahe projekti juhtimise kogemust;
 
