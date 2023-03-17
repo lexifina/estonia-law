@@ -1,6 +1,6 @@
 # § 13. Keskkonnamõju hindamise programm
 
-Pärast kavandatava tegevuse keskkonnamõju hindamise algatamise otsuse tegemist koostab juhtekspert või eksperdirühm juhteksperdi juhtimisel (edaspidi eksperdirühm) koos arendajaga keskkonnamõju hindamise programmi, milles esitatakse:
+(1) Pärast kavandatava tegevuse keskkonnamõju hindamise algatamise otsuse tegemist koostab juhtekspert või eksperdirühm juhteksperdi juhtimisel (edaspidi eksperdirühm) koos arendajaga keskkonnamõju hindamise programmi, milles esitatakse:
 
 - 1) kavandatava tegevuse eesmärk ja täpne asukoht;
 
@@ -21,3 +21,5 @@ Pärast kavandatava tegevuse keskkonnamõju hindamise algatamise otsuse tegemist
 - 9) asjaomaste asutuste loetelu koos menetlusse kaasamise põhjendusega;
 
 - 10) tegevusloa taotluse või käesoleva seaduse § 26¹ lõikes 1 nimetatud keskkonnamõju hindamise algatamise taotluse koopia.
+
+(2) Valdkonna eest vastutav minister võib kehtestada määrusega keskkonnamõju hindamise programmi sisule täiendavad nõuded.

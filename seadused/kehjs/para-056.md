@@ -23,3 +23,7 @@
 (11) Tegevusloa taotlusele, milles nimetatud tegevusele on algatatud keskkonnamõju hindamine enne käesoleva sätte jõustumist, kohaldatakse keskkonnamõju hindamise algatamise ajal kehtinud keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse redaktsiooni.
 
 (12) Enne käesoleva sätte jõustumist esitatud tegevusloa taotlusele, mille keskkonnamõju hindamise algatamise või algatamata jätmise üle ei ole otsustatud, kohaldatakse tegevusloa taotluse esitamise ajal kehtinud keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse redaktsiooni.
+
+(13) Käesoleva seaduse § 2⁴ kohaldatakse enne 2020. aasta 1. jaanuari algatatud keskkonnamõju hindamisele käesoleva lõike jõustumisel kehtivas redaktsioonis.
+
+(14) Käesoleva sätte jõustumisel kehtiv keskkonnamõju hindamise litsents kehtib seitse aastat alates väljastamisest.
