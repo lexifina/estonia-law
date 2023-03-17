@@ -22,7 +22,9 @@
 
 - 9) teave nende finantsallikate kohta, millega plaanitakse rahastada hoonestusloa objektiks oleva ehitise valmimist ja hilisemat kasutamist;
 
-- 10) pädeva asutuse nõudmisel muud asjakohased hoonestusloa taotlemisega seonduvad andmed ja dokumendid.
+- 10) pädeva asutuse nõudmisel muud asjakohased hoonestusloa taotlemisega seonduvad andmed ja dokumendid;
+
+- 11) teave innovatsioonialadele kavandatava tehnoloogia uudsuse kohta.
 
 (3) Hoonestusloa taotlusele lisatakse kavandatava ehitise ja selle teenindamiseks vajalike rajatiste, sealhulgas veekaabelliinide asukohaplaan ning muud avaliku veekogu ehitisega koormamise seisukohast olulised dokumendid. Pärast hoonestusloa menetluse algatamisel pädeva asutuse määratud uuringute tegemist ja keskkonnamõju hindamist esitab hoonestusloa taotleja pädevale asutusele uuringute ja keskkonnamõju hindamise aruanded. Hoonestusloa taotleja esitab taotlusele algselt lisatud dokumendid uuesti, kui neid on pärast uuringute tegemist ja keskkonnamõju hindamist täpsustatud.
 

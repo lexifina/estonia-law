@@ -4,6 +4,8 @@
 
 - 1) koostamise käigus ilmnevad asjaolud, mis välistavad planeeringu elluviimise tulevikus;
 
+- 1¹) sellega võib kaasneda oht riigi julgeolekule;
+
 - 2) planeeringu koostamise eesmärk muutub oluliselt koostamise käigus või
 
 - 3) planeeringu koostamise korraldaja eelarves puuduvad vahendid planeeringu koostamise, koostamise tellimise ja mõjude hindamisega kaasnevate kulude kandmiseks ja planeeringu koostamisest huvitatud isik selliseid kulusid ei kanna.

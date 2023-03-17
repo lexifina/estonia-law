@@ -18,6 +18,24 @@
 
 (1¹) Jaotusvõrguettevõtja teeb koostööd energiakogukonnaga, et hõlbustada kogukonna omatoodetud elektrienergia tarbimiseks andmist kogukonna liikmetele.
 
+(1²) Tootja liitumistaotluses, kehtivas liitumislepingu pakkumises ja liitumislepingus toodud järgmised andmed on avalikud ja võrguettevõtja avaldab need oma veebilehel:
+
+- 1) turuosalise ärinimi;
+
+- 2) liitumislepingu pakkumise väljastamise kuupäev ja pakkumise kehtivuse aeg;
+
+- 3) liitumislepingu sõlmimise kuupäev ja liitumislepingu täitmise tähtaeg;
+
+- 4) liitumispunkti asukoht ja liitumispinge;
+
+- 5) elektrijaama nimi;
+
+- 6) elektrijaama tüüp;
+
+- 7) liitumisvõimsus;
+
+- 8) aeg, millal tootmis- ja salvestusseade võrku lülitati.
+
 (2) Võrguettevõtja järgib võrguteenust osutades turuosaliste võrdse kohtlemise põhimõtet.
 
 (3) Võrguettevõtjal on õigus keelduda võrguteenuse osutamisest, kui:

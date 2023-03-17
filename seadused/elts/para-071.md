@@ -43,3 +43,13 @@
 (9) Käesoleva seaduse §-s 66² nimetatud paindlikkusteenuste kasutamise ja koordineerimisega seotud kulud ning §-s 66³ nimetatud tugiteenuste kasutamisega seotud põhjendatud kulud lisatakse võrguettevõtja tegevuskuludesse ning nendega arvestatakse võrgutasude kujundamisel.
 
 (10) Salvestusperioodi vältel salvestatud elektrienergia elektrivõrku tagastamise eest käesoleva paragrahvi lõike 1 punkti 4 kohast edastamistasu ei rakendata.
+
+(11) Võrguettevõtja võib võrgukadude korvamiseks ostetava elektrienergia (edaspidi kaoelekter) hankida elektrienergia tarnelepingu alusel tingimusel, et tarneleping:
+
+- 1) sisaldab üksnes taastuvatest energiaallikatest toodetud elektrienergia tarnet;
+
+- 2) on sõlmitud kuni 50 protsendi ulatuses iga-aastasest võrguettevõtja poolt prognoositavast kaoelektri kogusest;
+
+- 3) on sõlmitud tarnijaga, kes on leitud riigihangete seaduse kohaselt läbiviidud avatud hankemenetluse käigus.
+
+(12) Erandina käesoleva paragrahvi lõike 11 punktist 2 võib tarneleping olla sõlmitud üle 50 protsendi ulatuses iga-aastasest võrguettevõtja poolt prognoositavast kaoelektri kogusest, kui selleks on Konkurentsiamet käesoleva seaduse § 72 lõikes 8 nimetatud põhimõtetest lähtudes andnud heakskiidu.

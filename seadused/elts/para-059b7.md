@@ -1,6 +1,6 @@
 # § 59⁷. Pakkumise tagatise nõudmine ja tagastamine
 
-(1) Käesoleva seaduse §-des 59⁴–59⁵ nimetatud vähempakkumisel üle 1 MW elektrilise võimsusega tootmisseadmega osaleja esitab vähempakkumise läbiviijale tagatise, mille suuruse määrab Vabariigi Valitsus vähempakkumise korraldamist otsustades.
+(1) Käesoleva seaduse §-des 59⁴–59⁵ nimetatud vähempakkumisel osaleja esitab vähempakkumise läbiviijale tagatise, mille suuruse määrab Vabariigi Valitsus vähempakkumise korraldamist otsustades.
 
 (2) Tagatise suurus ei tohi ületada 20 eurot vähempakkumises esitatud aastase tootmismahu megavatt-tunni kohta.
 
@@ -16,7 +16,7 @@
 
 (6) Tagatisraha ei tagastata vähempakkumise võitjale ja see läheb riigi omandisse ning käesoleva paragrahvi lõike 3 punktis 1 sätestatud tagatise puhul on vähempakkumise läbiviijal õigus nõuda garantiiandjalt väljamakse tegemist, kui:
 
-- 1) pakkumise võitja ei tooda käesoleva seaduse § 59⁴ lõikes 11 või § 59⁵ lõikes 5 nimetatud korralduses märgitud tootmise alustamise tähtpäevast energiat korralduses märgitud aastasest mahust esimese 12 kuu jooksul vähemalt 60 protsendi ulatuses või 24 kuu jooksul vähemalt 80 protsendi ulatuses või
+- 1) pakkumise võitja ei tooda käesoleva seaduse § 59⁴ lõikes 11 või § 59⁵ lõikes 5 nimetatud korralduses märgitud tootmise alustamise tähtpäevast energiat esimese 12 kuu jooksul vähemalt 60 protsendi ulatuses korralduses märgitud aastasest mahust või 24 kuu jooksul vähemalt 80 protsendi ulatuses kahekordsest korralduses märgitud aastasest mahust või
 
 - 2) § 59⁴ lõikes 11 või § 59⁵ lõikes 5 nimetatud korraldus tunnistatakse § 59⁴ lõike 12 või § 59⁵ lõike 7 alusel kehtetuks.
 

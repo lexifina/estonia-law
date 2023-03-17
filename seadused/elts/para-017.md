@@ -4,8 +4,10 @@
 
 (2) Elektriettevõtja lisab majandusaasta aruandele selgituse kulude jaotamise põhimõtete kohta temaga ühte kontserni kuuluvate elektriettevõtjate suhtes. Nimetatud põhimõtteid võib elektriettevõtja muuta erandlikel asjaoludel. Muudatusi ja nende tegemise põhjusi kirjeldatakse majandusaasta aruandes.
 
-(3) Elektriettevõtja esitab majandusaasta aruande lisadena raamatupidamisbilansi ja kasumiaruande tegevusalade kaupa.
+(3) Elektriettevõtja esitab majandusaasta aruande lisana aruande raamatupidamisbilansiga ja kasumiaruandega tegevusalade kaupa ning nende koostamise arvestuspõhimõtted.
 
 (3¹) [Kehtetu]
 
-(4) Elektriettevõtja korraldab oma tegevuse auditeerimise. Auditeerimistulemusi käsitlevas otsuses esitab audiitor lisaks muudele andmetele arvamuse selle kohta, kas elektriettevõtja majandusaasta aruanne ja selle lisad on käesoleva seaduse ja selle alusel kehtestatud õigusaktidega kooskõlas.
+(4) Elektriettevõtja korraldab raamatupidamise aastaaruande audiitorkontrolli tulenevalt audiitortegevuse seaduse §-des 91 ja 92 sätestatud nõuetest. Tootjal, kelle tootmisseadme netovõimsus on 1 MW või rohkem ja kellel ei ole audiitortegevuse seaduse §-dest 91 ja 92 tulenevalt audiitorkontrolli kohustust, on raamatupidamise aastaaruande ülevaatuse kohustus. Lisaks raamatupidamise aastaaruande audiitorkontrollile korraldavad elektriettevõtjad käesoleva paragrahvi lõikes 3 nimetatud aruande audiitorkontrolli (edaspidi eritöö). Kui raamatupidamise aastaaruandele tehakse audiitorkontrollina audit, siis viiakse eritöö läbi vastavalt vandeaudiitori kutsetegevuse standardile ISA 800 ja ülevaatuse puhul vastavalt kutsetegevuse standardile ISAE 3000 piiratud kindlustunnet andvana. Nimetatud eritöö tulemusi käsitlevas vandeaudiitori aruandes esitab audiitorettevõtja arvamuse või kokkuvõtte käesoleva paragrahvi lõikes 3 sätestatud nõude täitmise kohta käesoleva seaduse §-s 16 sätestatu kohaselt.
+
+(5) Tootjale, kelle tootmisseadme netovõimsus on alla 1 MW, ei kohaldata käesoleva paragrahvi lõiget 3 ja lõikes 4 sätestatud audiitorkontrolli nõudeid lõikes 3 sätestatud nõude täitmise osas.

@@ -12,8 +12,10 @@
 
 - 2) kehtestatud üldplaneeringu muutmise ettepanekut sisaldava vastuvõetud detailplaneeringu;
 
-- 3) vastuvõetud detailplaneeringu, kui kehtestatud üldplaneering puudub.
+- 3) vastuvõetud detailplaneeringu, kui kehtestatud üldplaneering puudub;
+
+- 4) vastuvõetud kohaliku omavalitsuse tuuleparki kavandava eriplaneeringu.
 
 (5) Keskkonnaamet hindab ehituskeeluvööndi vähendamise vastavust ranna või kalda kaitse eesmärgile ja käesoleva paragrahvi lõikes 1 sätestatule.
 
-(6) Ehituskeeluvööndi laiuse suurendamine ja vähendamine jõustub kehtestatud üldplaneeringu või detailplaneeringu jõustumisel.
+(6) Ehituskeeluvööndi laiuse suurendamine ja vähendamine jõustub kehtestatud üldplaneeringu, detailplaneeringu või kohaliku omavalitsuse tuuleparki kavandava eriplaneeringu jõustumisel.

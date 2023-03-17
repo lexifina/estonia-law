@@ -1,12 +1,14 @@
 # § 59⁴. Taastuvast energiaallikast ja tõhusa koostootmise režiimil elektrienergia tootmise riigisisene eesmärk ning selle saavutamine
 
-(1) Käesoleva paragrahvi kohaselt makstakse toetust, et toota taastuvast energiaallikast elektrienergiat 2030. aastal 40 protsenti Eesti summaarsest elektrienergia lõpptarbimisest.
+(1) Käesoleva paragrahvi kohaselt makstakse toetust, et toota taastuvast energiaallikast elektrienergiat täitmaks energiamajanduse korralduse seaduse § 32¹ lõikes 1 nimetatud taastuvelektrienergia osatähtsuse eesmärki.
 
 (2) [Kehtetu]
 
 (3) [Kehtetu]
 
 (4) Majandus- ja Kommunikatsiooniministeerium koostab iga kalendriaasta 1. aprilliks ülevaate käesoleva paragrahvi lõikes 1 sätestatud eesmärkide saavutamise kohta ning prognoosib eesmärkide saavutamiseks vajaliku täiendava elektrienergia koguse. Nimetatud ülevaate koostamisel võetakse aluseks käesoleva seaduse § 59¹ lõike 7 punktide 1–3 kohaselt avaldatud andmed. Ülevaade avaldatakse ministeeriumi veebilehel.
+
+(4¹) Valdkonna eest vastutav minister teeb hiljemalt 2023. aasta 1. oktoobriks Vabariigi Valitsusele ettepaneku korraldada vähempakkumine meretuuleenergia tootmisvõimsuse turule toomiseks käesoleva paragrahvi lõikes 1 nimetatud eesmärgi saavutamiseks.
 
 (5) Kui prognoosi kohaselt ei saavutata käesoleva paragrahvi lõikes 1 sätestatud eesmärke, volitab Vabariigi Valitsus valdkonna eest vastutava ministri korraldama eesmärgi saavutamiseks vajaliku elektrienergia koguse kõige soodsama tootja leidmiseks avaliku vähempakkumise.
 

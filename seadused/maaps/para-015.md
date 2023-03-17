@@ -42,4 +42,12 @@
 
 - 9) rekonstrueeritakse maaparandussüsteemi, tehakse maaparandushoiutöid, sealhulgas hooldatakse ja uuendatakse maaparandussüsteemi või menetletakse maaparandussüsteemi projekti, maaparandussüsteemi ehitusluba, maaparanduse väikesüsteemi ehitusluba, maaparandussüsteemi kasutusluba või väikesüsteemi kasutusluba.
 
-(9) Keskkonnaministeeriumi või valdkonna eest vastutava ministri volitatud asutus keeldub käesoleva paragrahvi lõikes 1 nimetatud loa andmisest või jätab käesoleva paragrahvi lõikes 7 nimetatud juhul kooskõlastuse andmata, kui käesoleva seaduse §-s 14 sätestatud põhimõtted ei ole täidetud.
+(8¹) Käesoleva paragrahvi lõikes 1 nimetatud loaga või lõike 7 alusel planeeringute kooskõlastamisel võib seada taastuvenergia ehitisele või ehitamisele tingimusi, sealhulgas tähtaja kohta. Tähtaeg hakkab kulgema käesoleva paragrahvi lõikes 1 nimetatud loa või lõikes 7 nimetatud kooskõlastuse andmisest.
+
+(8²) Planeeringu kooskõlastamisel kohaldatakse käesoleva seaduse §-s 14 sätestatud põhimõtteid ja tingimusi.
+
+(9) Keskkonnaministeerium või valdkonna eest vastutava ministri volitatud asutus keeldub käesoleva paragrahvi lõikes 1 nimetatud loa andmisest või jätab lõikes 7 nimetatud juhul kooskõlastuse andmata, kui käesoleva seaduse §-s 14 sätestatud põhimõtted või tingimused ei ole täidetud.
+
+(10) Ehitusseadustiku alusel projekteerimistingimuste, ehitusloa või kasutusloa andmiseks pädev asutus annab maardlale ehitatavale taastuvenergia ehitisele ehitusseadustikus sätestatud projekteerimistingimused, ehitusloa või kasutusloa Keskkonnaministeeriumi või valdkonna eest vastutava ministri volitatud asutuse käesoleva paragrahvi lõike 1 alusel antud loaga või lõikes 7 nimetatud kooskõlastusega määratud tingimustel, sealhulgas tähtaega arvestades.
+
+(11) Ehitusseadustiku alusel projekteerimistingimuste, ehitusloa või kasutusloa andmiseks pädev asutus keeldub maardlale ehitatavale taastuvenergia ehitisele projekteerimistingimuste, ehitusloa ja kasutusloa andmisest käesoleva paragrahvi lõikes 1 sätestatud loa või lõikes 7 nimetatud kooskõlastuse puudumise korral.
