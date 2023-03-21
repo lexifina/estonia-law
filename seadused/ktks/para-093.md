@@ -1,3 +1,3 @@
-# § 93. Seaduse kehtetuks tunnistamine
+# § 93.
 
-Kalandusturu korraldamise seadus (RT I, 05.12.2014, 1) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
