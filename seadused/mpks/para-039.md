@@ -6,7 +6,7 @@
 
 (3) [Kehtetu]
 
-(4) Käesoleva seaduse 6. peatükis sätestatud tuulekaera tõrjeabinõude rakendamise üle teostab riiklikku järelevalvet ja haldusjärelevalvet Põllumajandus- ja Toiduamet.
+(4) [Kehtetu]
 
 (5) Käesoleva seaduse 7. peatükis sätestatud põllumajandustoodete koostisosade ja kvaliteedi määramise ning kvaliteediklassidele vastavuse määramise nõuete täitmise üle teostab riiklikku järelevalvet Põllumajandus- ja Toiduamet.
 

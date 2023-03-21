@@ -1,6 +1,6 @@
 # § 57. Kalamajandusliku grupierandi teatise esitamine
 
-(1) Grupierandiga hõlmatud riigiabiks käesoleva seaduse tähenduses loetakse komisjoni määruses (EL) nr 1388/2014 nimetatud abi.
+(1) Grupierandiga hõlmatud riigiabiks käesoleva seaduse tähenduses loetakse komisjoni määruses (EL) 2022/2473 nimetatud abi.
 
 (2) Kui grupierandiga hõlmatud riigiabi annab riik Maaeluministeeriumi või PRIA kaudu, koostab kalamajandusliku grupierandi teatise Maaeluministeerium, kes edastab selle koos vajaliku teabega Euroopa Komisjoni ettenähtud veebirakenduse kaudu Eesti Vabariigi Alalisele Esindusele Euroopa Liidu juures, kes edastab selle Euroopa Komisjonile.
 

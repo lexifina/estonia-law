@@ -2,7 +2,7 @@
 
 (1) Valdkonna eest vastutav minister võib kehtestada põllumajandustoodete koostisosade ja kvaliteedi näitajate analüüsimiseks proovivõtmise ja proovide analüüsimise korra.
 
-(2) Põllumajandustoodete koostisosade ja kvaliteedi näitajaid analüüsitakse valdkonna eest vastutava ministri volitatud laboratooriumis, mis vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 ametlike kontrollide kohta, mida tehakse sööda- ja toidualaste õigusnormide ning loomatervishoidu ja loomade heaolu käsitlevate eeskirjade täitmise kontrollimise tagamiseks (ELT L 165, 30.04.2004, lk 1–141), artikli 12 lõikes 2 sätestatud nõuetele.
+(2) Põllumajandustoodete koostisosade ja kvaliteedi näitajaid analüüsitakse valdkonna eest vastutava ministri volitatud laboratooriumis.
 
 (3) Valdkonna eest vastutav minister võib kehtestada volitatud laboratooriumile täpsustavaid nõudeid.
 

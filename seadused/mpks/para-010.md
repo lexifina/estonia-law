@@ -1,10 +1,10 @@
 # § 10. Põllumajandusliku grupierandi teatise esitamine
 
-(1) Grupierandiga hõlmatud riigiabiks käesoleva seaduse tähenduses loetakse nõukogu määruse (EL) 2015/1588, milles käsitletakse Euroopa Liidu toimimise lepingu artiklite 107 ja 108 kohaldamist teatavate horisontaalse riigiabi liikide suhtes (ELT L 248, 24.09.2015, lk 1–8), artiklis 1 nimetatud abi, mille kohta Euroopa Komisjon on kehtestanud määruse (EL) nr 702/2014.
+(1) Grupierandiga hõlmatud riigiabiks käesoleva seaduse tähenduses loetakse nõukogu määruse (EL) 2015/1588, milles käsitletakse Euroopa Liidu toimimise lepingu artiklite 107 ja 108 kohaldamist teatavate horisontaalse riigiabi liikide suhtes (ELT L 248, 24.09.2015, lk 1–8), artiklis 1 nimetatud abi, mille kohta Euroopa Komisjon on kehtestanud määruse (EL) 2022/2472.
 
 (2) Kui riigiabi annab riik Maaeluministeeriumi või PRIA kaudu, koostab põllumajandusliku grupierandi teatise Maaeluministeerium, kes edastab selle koos vajaliku teabega Euroopa Komisjoni poolt ettenähtud veebirakenduse kaudu elektrooniliselt Eesti Vabariigi Alalisele Esindusele Euroopa Liidu juures, kes edastab selle Euroopa Komisjonile.
 
-(3) Kui riigiabi annab sihtasutus või seda antakse muu seaduse alusel ja korras, esitab riigiabi andja hiljemalt 30 tööpäeva enne riigiabi andmist või abikava rakendamist komisjoni määruse (EL) nr 702/2014 kohase põllumajandusliku grupierandi teatise kirjalikult ja Euroopa Komisjoni poolt ettenähtud veebirakenduse kaudu Maaeluministeeriumile läbivaatamiseks.
+(3) Kui riigiabi annab sihtasutus või seda antakse muu seaduse alusel ja korras, esitab riigiabi andja hiljemalt 30 tööpäeva enne riigiabi andmist või abikava rakendamist komisjoni määruse (EL) 2022/2472 kohase põllumajandusliku grupierandi teatise kirjalikult ja Euroopa Komisjoni poolt ettenähtud veebirakenduse kaudu Maaeluministeeriumile läbivaatamiseks.
 
 (4) Kui põllumajandusliku grupierandi teatis vastab nõuetele, edastab Maaeluministeerium selle Euroopa Komisjoni poolt ettenähtud veebirakenduse kaudu elektrooniliselt Eesti Vabariigi Alalisele Esindusele Euroopa Liidu juures, kes edastab selle Euroopa Komisjonile.
 
