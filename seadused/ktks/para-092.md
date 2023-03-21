@@ -1,3 +1,3 @@
-# § 92. Konkurentsiseaduse muutmine
+# § 92.
 
-Konkurentsiseaduses tehakse järgmised muudatused:
+–
