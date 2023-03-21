@@ -6,17 +6,17 @@
 
 (3) Välismaalase lahkumiskohustusega kaasneva Schengeni sissesõidukeelu jõustab Politsei- ja Piirivalveamet Schengeni infosüsteemis välismaalase lahkumiskohustuse täitmisel.
 
-(4) Kui Schengeni sissesõidukeeldu on kohaldatud välismaalasele, kes ei viibi Schengeni konventsiooni liikmesriigi territooriumil, jõustab Politsei- ja Piirivalveamet selle Schengeni infosüsteemis viivitamata pärast sissesõidukeelu kohaldamise otsuse tegemist, kui otsuses ei ole ette nähtud hilisemat sissesõidukeelu kehtivusaja algamise päeva.
+(4) Kui Schengeni sissesõidukeeldu on kohaldatud välismaalasele, kes ei viibi Schengeni konventsiooni ega Euroopa Liidu liikmesriigi territooriumil, jõustab Politsei- ja Piirivalveamet selle Schengeni infosüsteemis viivitamata pärast sissesõidukeelu kohaldamise otsuse tegemist, kui otsuses ei ole ette nähtud hilisemat sissesõidukeelu kehtivusaja algamise päeva.
 
 (5) Politsei- ja Piirivalveamet ei edasta Schengeni sissesõidukeelu andmeid Schengeni infosüsteemi või kustutab sinna sisestatud andmed viivitamata, kui ilmneb, et:
 
 - 1) sissesõidukeeldu on kohaldatud Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodaniku või tema perekonnaliikme suhtes;
 
-- 2) sissesõidukeeldu on kohaldatud välismaalasele, kellele on Schengeni konventsiooni liikmesriik väljastanud kehtiva pikaajalise viisa või elamisloa;
+- 2) sissesõidukeeldu on kohaldatud välismaalasele, kellele on Schengeni konventsiooni või Euroopa Liidu liikmesriik väljastanud kehtiva pikaajalise viisa või elamisloa;
 
-- 3) sissesõidukeeldu on kohaldatud välismaalasele, kelle vastuvõtvaks riigiks on Schengeni konventsiooni liikmesriik;
+- 3) sissesõidukeeldu on kohaldatud välismaalasele, kelle vastuvõtvaks riigiks on Schengeni konventsiooni või Euroopa Liidu liikmesriik;
 
-- 4) Schengeni konventsiooni liikmesriik on teavitanud kavatsusest anda välismaalasele pikaajaline viisa või elamisluba või selle kehtivusaega pikendada;
+- 4) Schengeni konventsiooni või Euroopa Liidu liikmesriik on teavitanud kavatsusest anda välismaalasele pikaajaline viisa või elamisluba või selle kehtivusaega pikendada;
 
 - 5) sissesõidukeelu andmed on sisestatud Schengeni infosüsteemi Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1861 artikli 25 kohaselt;
 

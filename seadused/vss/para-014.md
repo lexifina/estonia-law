@@ -2,7 +2,7 @@
 
 (1) Välismaalane saadetakse Eestist välja lahkumisettekirjutuse sundtäitmise tähtaja saabumisel.
 
-(2) Välismaalane, kelle suhtes on Schengeni konventsiooni liikmesriik teinud otsuse, millega kohustatakse välismaalast lahkuma kolmandasse riiki, ja see otsus on kehtiv ning vabatahtliku lahkumise tähtaeg on lõppenud, saadetakse Eestist välja lahkumisettekirjutust tegemata.
+(2) Välismaalane, kelle suhtes on Schengeni konventsiooni või Euroopa Liidu liikmesriik teinud otsuse, millega kohustatakse välismaalast lahkuma kolmandasse riiki, ja see otsus on kehtiv ning vabatahtliku lahkumise tähtaeg on lõppenud, saadetakse Eestist välja lahkumisettekirjutust tegemata.
 
 (2¹) Välismaalane, kellele kohus on lisakaristusena mõistnud väljasaatmise või kelle lahkumiskohustus on kohtulahendiga pööratud sundtäitmisele, saadetakse riigist välja ilma lahkumisettekirjutust tegemata.
 
@@ -36,6 +36,6 @@
 
 - 4) Politsei- ja Piirivalveameti otsusel, kui välismaalase Eestis ajutine viibimine on põhjendatud humaansete kaalutluste või vääramatu jõu tõttu.
 
-(6) Kui Eestis viibimisaluseta viibiva välismaalase väljasaatmine peatatakse, ei anna see välismaalasele seaduslikku alust Eestis või teises Schengeni konventsiooni liikmesriigis viibida või töötada.
+(6) Kui Eestis viibimisaluseta viibiva välismaalase väljasaatmine peatatakse, ei anna see välismaalasele seaduslikku alust Eestis või teises Schengeni konventsiooni või Euroopa Liidu liikmesriigis viibida või töötada.
 
 (7) Politsei- ja Piirivalveamet edastab andmed välismaalase väljasaatmise peatamise kohta Schengeni infosüsteemi viivitamata, arvestades käesolevas seaduses sätestatud erisusi.
