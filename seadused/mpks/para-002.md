@@ -8,6 +8,6 @@ Maaelu ja põllumajandusturu korraldamise riiklikud abinõud käesoleva seaduse 
 
 - 3) muu toetuse kui riigiabi või vähese tähtsusega abi andmine;
 
-- 4) tuulekaera tõrjeabinõude rakendamine;
+- 4) [Kehtetu]
 
 - 5) põllumajandustoodete kvaliteediklasside määramine.

@@ -6,7 +6,7 @@
 
 - 1) Euroopa Komisjon on teinud kooskõlas Euroopa Liidu kalamajandusliku riigiabi suunistega (edaspidi riigiabi suunised) talle esitatud kalamajandusliku riigiabi teatise kohta lubava otsuse;
 
-- 2) Euroopa Komisjonile on esitatud komisjoni määruses (EL) nr 1388/2014, millega tunnistatakse teatavat liiki abi kalandus- ja vesiviljelustoodete tootmise, töötlemise ja turustamisega tegelevatele ettevõtjatele Euroopa Liidu toimimise lepingu artiklite 107 ja 108 kohaldamisel siseturuga kokkusobivaks (ELT L 369, 24.12.2014, lk 37–63), ettenähtud kokkuvõtlik teabeleht (edaspidi kalamajandusliku grupierandi teatis);
+- 2) Euroopa Komisjonile on esitatud komisjoni määruses (EL) 2022/2473, millega tunnistatakse teatavat liiki abi kalandus- ja vesiviljelustoodete tootmise, töötlemise ja turustamisega tegelevatele ettevõtjatele Euroopa Liidu toimimise lepingu artiklite 107 ja 108 kohaldamisel siseturuga kokkusobivaks (ELT L 327, 21.12.2022, lk 82–139), ettenähtud kokkuvõtlik teabeleht (edaspidi kalamajandusliku grupierandi teatis);
 
 - 3) kalamajanduslik riigiabi loetakse nõukogu määruse (EL) 2015/1589, millega kehtestatakse üksikasjalikud eeskirjad Euroopa Liidu toimimise lepingu artikli 108 kohaldamiseks (ELT L 248, 24.09.2015, lk 9–29), artikli 4 lõike 6 kohaselt heakskiidetuks või
 

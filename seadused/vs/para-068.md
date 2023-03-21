@@ -22,7 +22,7 @@
 
 - 9) käesoleva seaduse § 65 lõikes 1 sätestatud kahju hüvitamiseks on sõlmitud kindlustusleping.
 
-(3) Taotleja peab olema täitnud komisjoni määruse (EL) nr 702/2014 artikli 1 lõikes 5 või muus Euroopa Liidu õigusaktis nimetatud korralduse ebaseaduslikuks ja siseturuga kokkusobimatuks tunnistatud riigiabi tagasimaksmise kohta, kui selline nõue tuleb Euroopa Liidu õigusaktidest.
+(3) Taotleja peab olema täitnud komisjoni määruse (EL) 2022/2472 artikli 1 lõikes 4 või muus Euroopa Liidu õigusaktis nimetatud korralduse ebaseaduslikuks ja siseturuga kokkusobimatuks tunnistatud riigiabi tagasimaksmise kohta, kui selline nõue tuleb Euroopa Liidu õigusaktidest.
 
 (4) Põllumajandus- ja Toiduamet otsustab taotluse rahuldamise või rahuldamata jätmise kümne tööpäeva jooksul taotluse saamisest arvates.
 
