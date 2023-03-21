@@ -8,7 +8,7 @@
 
 - 2) andmekogusse kantavate andmete ammendav loetelu;
 
-- 3) andmekogusse kantud andmete säilitamise tähtaeg;
+- 3) [Kehtetu]
 
 - 4) andmete andmekogusse kandmiseks vajalike alusdokumentide loetelu;
 
