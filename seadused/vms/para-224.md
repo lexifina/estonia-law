@@ -22,7 +22,7 @@
 
 (1²) Valdkonna eest vastutav minister kehtestab määrusega käesoleva seaduse § 140 lõikes 3 nimetatud Eesti riigi rahastatavate ja rahvusvaheliselt tunnustatud stipendiumide, riikidevaheliste lepingute, õppeasutuste väliskoostöölepingute ning rahvusvaheliste koostööprogrammide loetelu ja neile esitatavad nõuded.
 
-(1³) Valdkonna eest vastutav minister kehtestab määrusega tähtajalise elamisloa ja tähtajalise elamisloa pikendamise taotlemisel iduettevõtte määratlusele vastavuse hindamise tingimused ja korra ning selleks esitatavate andmete ja tõendite loetelu ning nende esitamise nõuded.
+(1³) Valdkonna eest vastutav minister kehtestab määrusega tähtajalise elamisloa ja tähtajalise elamisloa pikendamise taotlemisel iduettevõtte või kasvuettevõtte määratlusele vastavuse hindamise tingimused ja korra ning selleks esitatavate andmete ja tõendite loetelu ning nende esitamise nõuded.
 
 (2) [Kehtetu]
 

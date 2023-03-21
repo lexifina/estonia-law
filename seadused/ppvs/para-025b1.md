@@ -20,8 +20,10 @@
 
 - 5) riigipiiri valvamist takistava või piirirahu häiriva tegevuse andmed.
 
+(2¹) Politsei taktikalise juhtimise andmekogu andmeid säilitatakse kõige kauem kümme aastat. Andmete säilitamise täpsemad tähtajad sätestatakse andmekogu põhimääruses.
+
 (3) Käesoleva paragrahvi lõikes 1 nimetatud andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud andmekogu põhimääruses sätestatakse andmekogu ametlik nimetus, andmekogu pidamise kord, andmekogusse kogutavate andmete täpne koosseis, andmeandjad, andmete säilitamise tähtajad ja vajaduse korral muud andmekogu pidamisega seotud korralduslikud küsimused.
+(4) Käesoleva paragrahvi lõikes 1 nimetatud andmekogu põhimääruses sätestatakse andmekogu ametlik nimetus, andmekogu pidamise kord, andmekogusse kogutavate andmete täpne koosseis, andmeandjad ja vajaduse korral muud andmekogu pidamisega seotud korralduslikud küsimused.
 
 (5) Käesoleva paragrahvi lõikes 1 nimetatud andmekogu vastutav töötleja on Politsei- ja Piirivalveamet.
