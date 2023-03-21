@@ -10,7 +10,7 @@
 
 (4¹) Välismaalase suhtes, kes ei ole Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi ega Šveitsi Konföderatsiooni kodanik või tema perekonnaliige, kohaldatakse Schengeni sissesõidukeeldu.
 
-(4²) Politsei- ja Piirivalveamet või Kaitsepolitseiamet piirab lahkumisettekirjutuses välismaalase suhtes kohaldatud sissesõidukeelu kehtivust Eesti Vabariigi territooriumiga, kui välismaalase vastuvõtvaks riigiks on Schengeni konventsiooni liikmesriik.
+(4²) Politsei- ja Piirivalveamet või Kaitsepolitseiamet piirab lahkumisettekirjutuses välismaalase suhtes kohaldatud sissesõidukeelu kehtivust Eesti Vabariigi territooriumiga, kui välismaalase vastuvõtvaks riigiks on Schengeni konventsiooni või Euroopa Liidu liikmesriik.
 
 (5) [Kehtetu]
 

@@ -2,7 +2,7 @@
 
 Lahkumisettekirjutuse tegemisel või välismaalase kinnipidamisel hinnatakse välismaalase põgenemise ohtu. Välismaalase põgenemise oht esineb, kui:
 
-- 1) välismaalane ei ole Eestist või Schengeni konventsiooni liikmesriigist lahkunud pärast lahkumisettekirjutusega määratud lahkumiskohustuse vabatahtliku täitmise tähtaega;
+- 1) välismaalane ei ole Eestist või teisest Schengeni konventsiooni või Euroopa Liidu liikmesriigist lahkunud pärast lahkumisettekirjutusega määratud lahkumiskohustuse vabatahtliku täitmise tähtaega;
 
 - 2) välismaalane on esitanud valeandmeid või võltsitud dokumendi Eestis viibimise seadusliku aluse või selle pikendamise, Eesti kodakondsuse, rahvusvahelise kaitse või isikut tõendava dokumendi taotlemisel;
 
@@ -18,6 +18,6 @@ Lahkumisettekirjutuse tegemisel või välismaalase kinnipidamisel hinnatakse vä
 
 - 8) välismaalane on kinni peetud Eesti välispiiri ebaseadusliku ületamise tõttu ning ta ei ole saanud luba või õigust Eestis viibida;
 
-- 9) välismaalane on loata lahkunud määratud elukohast või teisest Schengeni konventsiooni liikmesriigist;
+- 9) välismaalane on loata lahkunud määratud elukohast või teisest Schengeni konventsiooni või Euroopa Liidu liikmesriigist;
 
 - 10) välismaalase lahkumiskohustus on kohtulahendiga pööratud sundtäitmisele.
