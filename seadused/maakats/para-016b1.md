@@ -6,7 +6,7 @@
 
 (2) Litsentsi andmiseks moodustatakse Maa-ameti juurde ekspertkomisjon. Komisjoni koosseisu kinnitab Maa-ameti peadirektor. Litsentsi annab välja Maa-amet ekspertkomisjoni ettepanekul. Litsents antakse viieks aastaks. Litsentsi pikendamise järgmiseks kehtivuse perioodiks otsustab litsentsi omava isiku taotlusel tegevuslitsentsi väljaandja ekspertkomisjoni ettepanekul. Litsents ei ole üleantav ning selle üleandmine teisele isikule ja kasutamine teise isiku poolt on keelatud.
 
-(3) Litsents antakse isikule, kellel on kutseseadusele vastav kehtiv maakorraldaja kutse ja kes on sooritanud kaks katastrimõõdistamise katsetööd. Katsetöid ei ole vaja teha, kui taotlejal on katastris kahe aasta jooksul litsentsi taotlemisest alates registreeritud kaks katastrimõõdistamist.
+(3) Litsents antakse isikule, kellel on kutseseadusele vastav kehtiv maakorraldaja kutse ja kes on sooritanud kaks katastrimõõdistamise katsetööd. Katsetöid ei ole vaja teha, kui taotlejal on katastris kahe aasta jooksul litsentsi taotlemisest alates registreeritud kaks katastrimõõdistamist. Katsetööde mittesooritamise korral tuleb taotlejal enne järgmist litsentsi taotlemist läbida maakorraldusalane täienduskoolitus vähemalt kaheksa akadeemilise tunni ulatuses.
 
 (3¹) Litsentsi andmise ja kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
 
@@ -20,6 +20,6 @@
 
 - 4) ei ole tasunud riigilõivu;
 
-- 5) litsents on kehtetuks tunnistatud viimase kahe aasta jooksul käesoleva seaduse § 16² lõike 2 punkti 2 alusel.
+- 5) litsents on kehtetuks tunnistatud viimase kahe aasta jooksul käesoleva seaduse § 16² lõike 2 punkti 1 või 2 alusel.
 
 (5) Litsentsi väljaandmine, kehtivuse pikendamine, kehtivuse peatamine, kehtetuks tunnistamine ning ekspertkomisjoni liikmete arv ja otsustusvõimelisus reguleeritakse katastriüksuse moodustamise korraga, mille kehtestab valdkonna eest vastutav minister määrusega.

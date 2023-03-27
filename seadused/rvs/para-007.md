@@ -4,6 +4,8 @@
 
 (2) Asjaõigusseaduse § 126 alusel riigi poolt omandatud kinnisasja valitseja määrab Vabariigi Valitsus. Kuni Vabariigi Valitsus ei ole valitsejat määranud, on nimetatud riigivara valitsejaks Rahandusministeerium.
 
+(2¹) Asjaõigusseaduse § 132¹ alusel riigi omandis oleva kinnisasja valitseja on Keskkonnaministeerium.
+
 (3) Riigi poolt vallasasja hõivamise korraldajaks on riigivara valitseja, kes on õigustatud vallasasja hõivama.
 
 (4) Riigi poolt vara pärimisel on pärimise korraldaja ja riigivara valitseja pärast vara omandamist:

@@ -8,7 +8,7 @@
 
 - 3) [Kehtetu]
 
-- 4) kohapeal kinnistu mittetõendamisel;
+- 4) [Kehtetu]
 
 - 5) muudel seaduses sätestatud juhtudel.
 
