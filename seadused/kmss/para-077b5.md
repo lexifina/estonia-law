@@ -1,6 +1,6 @@
 # § 77⁵. Tõend vastutuskindlustuse kehtivuse kohta reisija surma, tervisekahjustuse ja kehavigastuse põhjustamise korral
 
-(1) Käesoleva seaduse § 77⁴ lõikes 1 sätestatud tingimuste kohase vastutuskindlustuse või muu rahalise tagatise olemasolu ja kehtivuse tõendamiseks peab rahvusvahelise reisijateveo puhul Transpordiametilt taotlema asjaomast tõendit. Kui vastutuskindlustusleping või muu rahalise tagatise leping vastab käesoleva seaduse § 77⁴ lõikes 1 sätestatud tingimustele, väljastab Transpordiamet tõendi vastutuskindlustuse või muu rahalise tagatise olemasolu ja kehtivuse kohta (edaspidi vastutuskindlustuse või muu rahalise tagatise tõend). Tingimustele mittevastamise korral keeldub Transpordiamet tõendi väljastamisest.
+(1) Käesoleva seaduse § 61 lõigetes 1¹ ja 1² sätestatud tingimuste kohase vastutuskindlustuse või muu rahalise tagatise olemasolu ja kehtivuse tõendamiseks peab rahvusvahelise reisijateveo puhul Transpordiametilt taotlema asjaomast tõendit. Kui vastutuskindlustusleping või muu rahalise tagatise leping vastab käesoleva seaduse § 61 lõigetes 1¹ ja 1² sätestatud tingimustele, väljastab Transpordiamet tõendi vastutuskindlustuse või muu rahalise tagatise olemasolu ja kehtivuse kohta (edaspidi vastutuskindlustuse või muu rahalise tagatise tõend). Tingimustele mittevastamise korral keeldub Transpordiamet tõendi väljastamisest.
 
 (2) Vastutuskindlustuse või muu rahalise tagatise tõend antakse tähtajaks, mis ei saa olla pikem kui selle väljastamise aluseks oleva vastutuskindlustuslepingu või muu rahalise tagatise lepingu kehtivusaeg.
 

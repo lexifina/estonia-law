@@ -1,6 +1,6 @@
 # § 57¹. Lootsitasõidu luba ja selle väljaandmise tingimused
 
-(1) Lootsitasõidu luba annab laevale õiguse liigelda kohustusliku lootsimise piirkonnas ilma lootsiteenust kasutamata. Lootsitasõidu luba ei pea omama käesoleva seaduse § 57 lõike 1 punktides 1, 1¹, 2 ja 4–7 ning lõigetes 2 ja 5 nimetatud kohustuslikust lootsimisest vabastatud laevad.
+(1) Lootsitasõidu luba annab laevale õiguse liigelda kohustusliku lootsimise alas ilma lootsiteenust kasutamata. Lootsitasõidu luba ei pea omama käesoleva seaduse § 57 lõike 1 punktides 1, 1¹, 2 ja 4–7 ning lõigetes 2 ja 5 nimetatud kohustuslikust lootsimisest vabastatud laevad.
 
 (2) Laeva reeder esitab Transpordiametile taotluse lootsitasõidu loa väljastamiseks kaptenile, reisilaeva puhul nii kaptenile kui ka vanemtüürimehele.
 

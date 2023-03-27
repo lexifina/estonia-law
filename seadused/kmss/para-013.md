@@ -12,4 +12,4 @@
 
 (6) Vedajal ei ole õigust esitada käesoleva paragrahvi lõigetes 3 ja 5 nimetatud nõudeid, kui ülesütlemine toimus vedaja kohustuse olulise rikkumise tõttu.
 
-(7) Kui kaup on enne lepingu ülesütlemist lastitud, peab vedaja selle saatja kulul lossima. Kui leping öeldi üles vedaja kohustuse olulise rikkumise tõttu, peab vedaja kauba lossima oma kulul.
+(7) Kui kaup on enne lepingu ülesütlemist lastitud, peab vedaja selle saatja kulul lossima, kui see on võimalik vedaja majandustegevust ning teiste saatjate või saajate veoseid kahjustamata. Kui leping öeldi üles vedaja kohustuse olulise rikkumise tõttu, peab vedaja kauba lossima oma kulul.

@@ -14,7 +14,7 @@
 
 (3) Kui kapteni tegevus lootsimise piirkonnas on kehtiva korraga vastuolus, peab loots nõudma rikkumise kohest lõpetamist. Kapteni keeldumise korral peab loots sellest viivitamata teatama tööandjale, Transpordiametile ja sadamakaptenile.
 
-(4) Lootsil ei ole õigust kapteni nõusolekuta lahkuda laevalt enne, kui laev on ohutult ankurdatud, kai äärde kinnitatud või kohustusliku lootsimise piirkonnast väljunud või kui teda on asendanud teine loots.
+(4) Lootsil ei ole õigust kapteni nõusolekuta lahkuda laevalt enne, kui laev on ohutult ankurdatud, kai äärde kinnitatud või kohustusliku lootsimise alast väljunud või kui teda on asendanud teine loots.
 
 (5) Lootsimisest keeldumise korral peab loots sellest kohe teatama tööandjale ja sadamakaptenile.
 

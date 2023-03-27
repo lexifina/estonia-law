@@ -1,8 +1,8 @@
-# § 55. Lootsi laevalemineku ja laevalt mahatuleku kohad
+# § 55. Lootsimise kord, lootsi laevalemineku ja laevalt mahatuleku kohad ning lootsimispiirkonnad
 
 (1) [Kehtetu]
 
-(2) Lootsimise korra ning lootsi laevalemineku ja laevalt mahatuleku kohad kehtestab valdkonna eest vastutav minister.
+(2) Lootsimise korra, lootsi laevalemineku ja laevalt mahatuleku kohad ning lootsimispiirkonnad kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Lootsi laevalemineku ja laevalt mahatuleku koht võib asuda sisemeres, kui navigeerimine selles piirkonnas ei ole keeruline. Lootsi laevalemineku ja laevalt mahatuleku kohad tähistatakse navigatsioonikaartidel ning avaldatakse navigatsiooniteabes ja lootsiraamatus.
 

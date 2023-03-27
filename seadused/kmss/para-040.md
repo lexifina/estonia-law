@@ -22,7 +22,9 @@
 
 - 10) väljastamise aeg ja koht;
 
-- 11) konossemendi eksemplaride arv.
+- 11) paberil konossemendi eksemplaride arv.
+
+(1¹) Kui konossement on välja antud enne kauba laevale lastimist, siis hiljem tehakse konossemendile märge kauba sellele laevale lastimise kohta.
 
 (2) Vedaja võib nõuda saatjalt või käesoleva seaduse § 39 lõikes 2 nimetatud isikult konossemendi väljastamiseks vajalikke andmeid ja dokumente.
 

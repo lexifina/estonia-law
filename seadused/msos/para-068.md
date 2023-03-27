@@ -2,7 +2,7 @@
 
 (1) Lootsitasud peavad olema läbipaistvad ja avalikud. Lootsitasude elemendid peavad olema selgelt eristatavad ja kulude arvutamise metoodika avalikkusele kättesaadav.
 
-(2) Kohustusliku lootsimise piirkonnas lootsimise eest maksab reeder lootsitasu.
+(2) Kohustusliku lootsimise alas lootsimise eest maksab reeder lootsitasu.
 
 (2¹) Lootsitasu määrad ja maksmise korra kehtestab käesoleva seaduse §-s 56 nimetatud lootsiteenuse osutaja. Lootsitasude määrad kehtestatakse kulupõhiselt ning need peavad tagama mõistliku kasumi.
 

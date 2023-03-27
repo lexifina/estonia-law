@@ -1,6 +1,6 @@
 # § 57. Kohustuslikust lootsimisest vabastamine
 
-(1) Kohustusliku lootsimise piirkonnas on lootsimisest vabastatud:
+(1) Kohustusliku lootsimise alas on lootsimisest vabastatud:
 
 - 1) riigihaldusülesandeid täitev Eesti riigilippu kandev laev ja riigile teenust osutav laev;
 
@@ -22,7 +22,7 @@
 
 (1¹) Käesoleva paragrahvi lõike 1 punktis 1¹ nimetatud sadamateenuste osutamisega seotud laeva reeder peab vabastuse saamiseks teatama Transpordiametile ja käesoleva seaduse § 56 lõikes 1 nimetatud lootsiteenuse osutajale laeva nime, IMO numbri, lipuriigi ja kogumahutavuse vähemalt viis tööpäeva enne nimetatud laevaga sadamateenuse osutamise alustamist sadamas.
 
-(2) Eesti riigilippu kandev laev kogumahutavusega alla 20 000 on kohustusliku lootsimise piirkonnas lootsimisest vabastatud, välja arvatud sadamasse sissesõidul ja sadamast väljasõidul ning sadama akvatooriumil.
+(2) Eesti riigilippu kandev laev kogumahutavusega alla 20 000 on kohustusliku lootsimise alas lootsimisest vabastatud, välja arvatud sadamasse sissesõidul ja sadamast väljasõidul ning sadama akvatooriumil.
 
 (3) [Kehtetu]
 

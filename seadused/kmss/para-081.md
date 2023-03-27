@@ -8,7 +8,7 @@
 
 - 3) käesoleva seaduse §-s 72 nimetatud nõuded – nõudeklass C;
 
-- 4) rahvusvahelisest konventsioonist tsiviilvastutusest naftareostuskahjude eest, 1969 tulenevad nõuded – nõudeklass D.
+- 4) naftareostusest põhjustatud kahju korral kehtiva tsiviilvastutuse 1992. aasta rahvusvahelisest konventsioonist tulenevad nõuded – nõudeklass D.
 
 (2) Jagamismenetlus nõudeklassi A kuuluvate nõuete rahuldamiseks viiakse läbi järgmiste erisustega:
 
