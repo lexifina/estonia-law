@@ -2,13 +2,13 @@
 
 (1) Eestis moodustatud või asutatud eurofondi pakkumise lõpetamiseks teises lepinguriigis esitab fondivalitseja Finantsinspektsioonile kirjalikus või kirjalikku taasesitamist võimaldavas vormis pakkumise lõpetamise ingliskeelse teatise ja teabe, mis kinnitab järgmiste tingimuste täitmist:
 
-- 1) fondivalitseja on teinud vähemalt 30 tööpäevaks avalikkusele kättesaadavaks ja saatnud teadaolevatele investoritele pakkumise ilma lisatasudeta tagasi võtta fondi osakud või aktsiad;
+- 1) fondivalitseja on teinud vähemalt 30 tööpäevaks avalikkusele kättesaadavaks ja saatnud otse või finantsvahendajate kaudu teadaolevatele investoritele pakkumise ilma lisatasudeta tagasi võtta fondi osakud või aktsiad;
 
-- 2) fondivalitseja on avalikustanud üldsusele juurdepääsetaval viisil, sealhulgas elektrooniliste vahendite abil, kavatsuse lõpetada fondi osakute või aktsiate pakkumine;
+- 2) fondivalitseja on avalikustanud üldsusele juurdepääsetaval viisil, mis on eurofondide turustamisel tavapärane ning tüüpilisele eurofondi investorile sobiv, sealhulgas elektrooniliste vahendite abil, kavatsuse lõpetada fondi osakute või aktsiate pakkumine;
 
 - 3) fondivalitseja on lisanud käesoleva lõike punktide 1 ja 2 kohaselt avaldatud teabele selgituse selle kohta, missugused on tagajärjed, kui investor osakute või aktsiate tagasivõtmise pakkumisega ei nõustu;
 
-- 4) fondivalitseja on lõpetanud lepingud finantsvahendajatega või muutnud neid, tagamaks seda, et alates pakkumise lõpetamise kuupäevast lõpetatakse eurofondi osakute ja aktsiate igasugune pakkumine.
+- 4) fondivalitseja on lõpetanud lepingud finantsvahendajatega või volitatud esindajatega või muutnud neid, tagamaks seda, et alates pakkumise lõpetamise kuupäevast lõpetatakse eurofondi osakute ja aktsiate igasugune pakkumine.
 
 (2) Fondivalitseja esitab käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud teabe sihtriigi ametlikus keeles või sihtriigi finantsjärelevalve asutuse heaks kiidetud keeles.
 

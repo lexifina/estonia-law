@@ -4,11 +4,13 @@
 
 (2) Tööandja pensionifond võib ühineda üksnes teise tööandja pensionifondiga.
 
-(3) Vabatahtlik pensionifond, mis ei ole tööandja pensionifond, võib ühineda üksnes vabatahtliku pensionifondiga, mis ei ole tööandja pensionifond.
+(2¹) PEPP-ina registreeritud pensionifond võib ühineda üksnes teise PEPP-ina registreeritud pensionifondiga.
+
+(3) Vabatahtlik pensionifond, mis ei ole tööandja pensionifond ega PEPP-ina registreeritud pensionifond, võib ühineda üksnes vabatahtliku pensionifondiga, mis ei ole tööandja pensionifond ega PEPP-ina registreeritud pensionifond.
 
 (4) Kui vabatahtliku pensionifondi tootlust garanteeritakse, ei ole selle fondi ühinemine teise fondiga lubatud.
 
-(5) Lisaks käesoleva seaduse § 147 lõikes 5 sätestatule teeb Finantsinspektsioon pensionifondile ühinemisloa andmise või sellest keeldumise otsuse viivitamata teatavaks ka pensioniregistri pidajale.
+(5) Lisaks käesoleva seaduse § 147 lõikes 5 sätestatule teeb Finantsinspektsioon muule pensionifondile kui PEPP-ina registreeritud pensionifondile ühinemisloa andmise või sellest keeldumise otsuse viivitamata teatavaks ka pensioniregistri pidajale.
 
 (6) Kohustusliku pensionifondi ühinemise teave esitatakse investoritele pärast ühinemisloa saamist, kuid hiljemalt 100 kalendripäeva enne kohustusliku pensionifondi ühinemise jõustumise kuupäeva.
 
@@ -18,4 +20,4 @@
 
 (9) Kohustusliku pensionifondi ühinemisel ei kohaldata käesoleva seaduse §-s 144 sätestatut.
 
-(10) Ühendatava ja ühendava vabatahtliku pensionifondi osakuomanikel on õigus nõuda oma osakute käesoleva seaduse § 144 lõikes 1 sätestatu kohast tagasivõtmist või vahetamist teise vabatahtliku pensionifondi osakute vastu, arvestades kogumispensionide seaduses vabatahtliku pensionifondi osakute tagasivõtmise ja vahetamise kohta sätestatut.
+(10) Ühendatava ja ühendava vabatahtliku pensionifondi, välja arvatud PEPP-ina registreeritud pensionifondi osakuomanikel on õigus nõuda oma osakute käesoleva seaduse § 144 lõikes 1 sätestatu kohast tagasivõtmist või vahetamist teise vabatahtliku pensionifondi osakute vastu, arvestades kogumispensionide seaduses vabatahtliku pensionifondi osakute tagasivõtmise ja vahetamise kohta sätestatut.

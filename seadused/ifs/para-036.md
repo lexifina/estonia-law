@@ -8,6 +8,8 @@
 
 (4) Eurofondi tingimusi või põhikirja ei või muuta selliselt, et fond ei ole enam eurofond.
 
+(4¹) PEPP-ina registreeritud eurofondi ega PEPP-ina registreeritud alternatiivfondi tingimusi või põhikirja ei või muuta selliselt, et fond ei ole enam vastavalt PEPP-ina registreeritud eurofond või PEPP-ina registreeritud alternatiivfond.
+
 (5) Fondi tingimusi või põhikirja võib muuta selliselt, et fond muutub kinniseks fondiks tingimusel, et fondi tingimuste või põhikirja muudatused ei jõustu enne ühe aasta möödumist fondi tingimuste või põhikirja muudatuste avalikustamisest fondivalitseja, selle konsolideerimisgrupi, millesse fondivalitseja kuulub, või aktsiaseltsifondi veebilehel.
 
 (6) Fondi tingimuste või põhikirja muutmise otsusest teavitab lepingulise fondi valitseja või aktsiaseltsifond viivitamata fondi depositooriumi.

@@ -10,4 +10,6 @@
 
 (5) Krediidiasutusele, kes pakub või soovitab investeerimisriskiga hoiust käesoleva seaduse § 89¹ lõike 2 tähenduses, kohaldatakse väärtpaberituru seaduse § 47 lõikes 7 sätestatut.
 
+(5¹) Kui krediidiasutus on Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1238 üleeuroopalise personaalse pensionitoote (PEPP) kohta (ELT L 198, 25.07.2019, lk 1–63) artikli 2 punktis 2 nimetatud üleeuroopalise personaalse pensionitoote pakkuja või turustaja sama artikli punkti 15 või 16 tähenduses, on ta kohustatud järgima nimetatud määruses sätestatud nõudeid.
+
 (6) Krediidiasutuse poolt pandikirjade emiteerimisele kohaldatakse pandikirjaseadust.

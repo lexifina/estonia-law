@@ -16,7 +16,7 @@
 
 (7) [Kehtetu]
 
-(8) Pensionifondi osakud registreeritakse vastavalt väärtpaberite registri pidamise seaduses sätestatule.
+(8) Pensionifondi, välja arvatud PEPP-ina registreeritud pensionifondi osakud registreeritakse vastavalt väärtpaberite registri pidamise seaduses sätestatule.
 
 (9) Pensioniregistrisse kantud andmetega on õigus tutvuda ja neist väljavõtteid saada ka Tagatisfondi määratud isikul Tagatisfondi seaduse § 92 lõike 1 alusel.
 

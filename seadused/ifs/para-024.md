@@ -6,7 +6,7 @@
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatu ei kohaldu fondivalitseja ärinime suhtes.
 
-(4) Pensionifondi nimetuses tuleb kasutada sõna „pensionifond”.
+(4) Pensionifondi nimetuses tuleb kasutada sõna „pensionifond”, välja arvatud Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1238 artikli 2 punktis 2 nimetatud üleeuroopalise personaalse pensionitoote puhul.
 
 (5) Aktsiaseltsifondi ärinimi peab sisaldama täiendit „muutuvkapitaliga aktsiaseltsifond” või selle asemel lühendit „MASF”.
 

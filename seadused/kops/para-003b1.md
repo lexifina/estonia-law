@@ -21,3 +21,5 @@
 (10) Kui ilmneb käesoleva paragrahvi lõikes 8 või 9 sätestatud nõude rikkumine, on vastavalt krediidiasutuse või lõike 8 teises lauses sätestatud juhul kindlustusandja kohustus taastada rikkumise-eelne olukord.
 
 (11) Käesoleva paragrahvi lõikes 3 nimetatud investeeringute ja lõikes 5 nimetatud finantsvaraga seotud tehingute tegemiseks on lubatud kasutada ka isikule krediidiasutuse poolt avatud muud kontot, mis on seotud tema samas krediidiasutuses avatud pensioni investeerimiskontoga ja mille suhtes kohaldatakse lõigetes 2–10 sätestatud nõudeid.
+
+(12) Pensioni investeerimiskontot kasutava isiku surma korral on tema pärandvara pankroti puhul pankrotihalduril või täitemenetluses tema pärandvarale sissenõude pööramisel kohtutäituril õigus pöörata sissenõue ka tema pensioni investeerimiskontole ja selle kaudu soetatud finantsvarale. Muudel juhtudel on pensioni investeerimiskontole ja selle kaudu soetatud finantsvarale sissenõude pööramine keelatud.
