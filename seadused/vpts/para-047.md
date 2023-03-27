@@ -73,3 +73,5 @@
 (6) Käesoleva paragrahvi lõike 1 punktides 1, 8, 9 ja 14 nimetatud isikule, kes on reguleeritud turul või mitmepoolses kauplemissüsteemis osaleja, kohaldatakse käesoleva seaduse §-des 82¹⁵, 82¹⁶ ja 90 sätestatut.
 
 (7) Käesoleva seaduse §-s 46¹, § 54 lõike 1 punktis 14, § 79 lõigetes 5–8, § 79¹ lõigetes 2 ja 4, §-des 82³, 82⁴, 82⁶ ja 82⁹–82¹⁴, § 85 lõikes 1, §-des 85¹, 85², 85⁴–87⁶, 89¹ ja 90, 13¹. peatükis, 21. peatüki 6. jaos ning 6. osas sätestatut kohaldatakse ka krediidiasutuste seaduse § 89¹ lõikes 2 nimetatud investeerimisriskiga hoiuse müümisele või soovitamisele.
+
+(8) Kui käesoleva seaduse § 43 lõike 1 punktis 4 või 5 nimetatud investeerimisteenuse osutamise raames pakutakse või turustatakse Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1238 üleeuroopalise personaalse pensionitoote (PEPP) kohta (ELT L 198, 25.07.2019, lk 1–63) artikli 2 punkti 15 või 16 tähenduses sama artikli punktis 2 nimetatud üleeuroopalist personaalset pensionitoodet ehk PEPP-i, kohaldatakse investeerimisühingu ja tema osutatava investeerimisteenuse suhtes käesolevas osas sätestatut, kui samast määrusest ei tulene teisiti.

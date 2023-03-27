@@ -36,7 +36,7 @@
 
 - 4) väärtpaberituru seaduse §-s 188 ja väärtpaberite registri pidamise seaduse § 6 lõikes 9² nimetatud isikutele nende sätetega kehtestatud teabe edastamise kohustuse täitmiseks.
 
-(4³) Krediidiasutusel on õigus avaldada pangasaladust Riigi Infosüsteemi Ametile küberturvalisuse seaduses sätestatud riikliku järelevalve tegemisel.
+(4³) Krediidiasutusel on õigus avaldada pangasaladust Riigi Infosüsteemi Ametile küberturvalisuse seaduses sätestatud riikliku järelevalve tegemisel ning Maksu- ja Tolliametile rahvusvahelise sanktsiooni alla kuuluva kauba sisse- ja väljaveo keelu rikkumise kahtluse või ohu korral.
 
 (4⁴) Seoses pandikirjadega on õigus avaldada klienti puudutav pangasaladus:
 

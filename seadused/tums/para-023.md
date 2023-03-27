@@ -8,4 +8,4 @@
 
 (4) Maksustamisperioodi neljandas kvartalis töölepingu seaduse, avaliku teenistuse seaduse või töötuskindlustuse seaduse alusel koondamise tõttu väljamakstud ülesütlemise või teenistusest vabastamise hüvitise saajal on õigus tuludeklaratsioonis taotleda tulumaksu ümberarvestamist nimetatud hüvitise osas, mida makstakse väljamakse tegemise kalendriaastale järgneva maksustamisperioodi eest, muutes vastavalt väljamakse aasta ja sellele järgneva kalendriaasta maksuarvestust. Ümberarvestamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Tuluna käesoleva paragrahvi lõike 2 tähenduses ei käsitata § 20¹ lõigetes 1 ja 4 ning § 21 lõigetes 2 ja 3 nimetatud väljamakseid ega pensioni investeerimiskontole laekunud tulu.
+(5) Tuluna käesoleva paragrahvi lõike 2 tähenduses ei käsitata § 20¹ lõigetes 1 ja 4 ning § 21 lõigetes 2, 3 ja 3² nimetatud väljamakseid ega pensioni investeerimiskontole laekunud tulu.

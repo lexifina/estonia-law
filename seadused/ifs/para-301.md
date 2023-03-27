@@ -1,6 +1,6 @@
 # § 301. Pensionifondi depositooriumile seatud lisatingimused
 
-(1) Pensionifondi depositooriumiks võib olla üksnes krediidiasutus, mis on kantud aktsiaseltsina või välisriigi äriühingu filiaalina Eesti äriregistrisse. Käesolevas lõikes sätestatud piirangut ei kohaldata tööandja pensionifondi depositooriumi suhtes.
+(1) Pensionifondi depositooriumiks võib olla üksnes krediidiasutus, mis on kantud aktsiaseltsina või välisriigi äriühingu filiaalina Eesti äriregistrisse. Käesolevas lõikes sätestatud piirangut ei kohaldata tööandja pensionifondi ega PEPP-ina registreeritud pensionifondi depositooriumi suhtes.
 
 (2) Kohustusliku pensionifondi depositooriumiks võib olla üksnes väärtpaberite registri pidamise seaduses nimetatud Eesti või välisriigi kontohaldurist krediidiasutus.
 

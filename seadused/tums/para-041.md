@@ -12,7 +12,7 @@ Tulumaks peetakse kinni:
 
 - 5) [Kehtetu]
 
-- 6) mitteresidendile või residendist füüsilisele isikule makstavalt tulumaksuga maksustatavalt kindlustushüvitiselt, pensionilt, pensionilepingu alusel, pensionifondist ja pensioni investeerimiskontolt tehtud väljamakselt, stipendiumilt, toetuselt, hasartmänguvõidult ning perehüvitiste seaduse alusel makstavalt hüvitiselt (§ 19 lõige 2, § 20 lõiked 1–3, § 20¹ lõige 1, § 21 lõige 1, § 29 lõige 9), välja arvatud punktis 12 nimetatud väljamaksetelt ning Natura 2000 erametsamaa toetuselt;
+- 6) mitteresidendile või residendist füüsilisele isikule makstavalt tulumaksuga maksustatavalt kindlustushüvitiselt, pensionilt, pensionilepingu alusel, pensionifondist, pensioni investeerimiskontolt ja PEPP-i lepingust tehtud väljamakselt, stipendiumilt, toetuselt, hasartmänguvõidult ning perehüvitiste seaduse alusel makstavalt hüvitiselt (§ 19 lõige 2, § 20 lõiked 1–3, § 20¹ lõige 1, § 21 lõige 1, § 29 lõiked 9 ja 9¹), välja arvatud punktis 12 nimetatud väljamaksetelt ning Natura 2000 erametsamaa toetuselt;
 
 - 7) mitteresidendile või residendist füüsilisele isikule makstavalt renditulult (§ 16 lõige 1, § 29 lõike 6 punkt 2) ning residendist füüsilisele isikule makstavalt litsentsitasult (§ 16 lõiked 2 ja 3);
 

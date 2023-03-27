@@ -30,6 +30,6 @@
 
 (6) Finantsvara suhtes sätestatut kohaldatakse ka vara suhtes, mis soetati finantsvarana, kuid mis selle vara võõrandamise, sellelt tulu saamise või lepingu lõppemise ajal ei vasta finantsvarale käesolevas paragrahvis sätestatud nõuetele.
 
-(7) Finantsvarana ei käsitata kogumispensioni kindlustuslepingut ega pensionifondi osakut (§-d 28 ja 28¹).
+(7) Finantsvarana ei käsitata kogumispensioni kindlustuslepingut, pensionifondi osakut ega PEPP-i lepingut (§-d 28 ja 28¹).
 
 (8) Investeerimisriskiga elukindlustuslepinguna käsitatakse käesoleva seaduse tähenduses lepingut, mille alusvaraga seotud investeerimisriski kannab vastavalt kindlustuslepingule kindlustusvõtja ning mille alusvara soetamiseks tasutud kindlustusmaksete nominaalväärtuse säilimine ei ole garanteeritud.

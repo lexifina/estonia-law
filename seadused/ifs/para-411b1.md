@@ -2,11 +2,11 @@
 
 (1) Fondivalitseja esitab Eestis või teises lepinguriigis asutatud fondi pakkumise lõpetamiseks teises lepinguriigis Finantsinspektsioonile kirjalikult pakkumise lõpetamise ingliskeelse teatise. Teatisele lisatakse teave, mis kinnitab järgmiste tingimuste täitmist:
 
-- 1) fondivalitseja on teinud vähemalt 30 tööpäevaks avalikkusele kättesaadavaks ja saatnud teadaolevatele investoritele pakkumise ilma lisatasudeta tagasi võtta alternatiivfondi osakud või aktsiad;
+- 1) fondivalitseja on teinud vähemalt 30 tööpäevaks avalikkusele kättesaadavaks ja saatnud otse või finantsvahendajate kaudu teadaolevatele investoritele pakkumise ilma lisatasudeta tagasi võtta alternatiivfondi osakud või aktsiad;
 
-- 2) fondivalitseja on avalikustanud üldsusele juurdepääsetaval viisil, sealhulgas elektrooniliste vahendite abil, kavatsuse lõpetada alternatiivfondi osakute või aktsiate pakkumine;
+- 2) fondivalitseja on avalikustanud üldsusele juurdepääsetaval viisil, mis on alternatiivfondi turustamisel tavapärane ning tüüpilisele alternatiivfondi investorile sobiv, sealhulgas elektrooniliste vahendite abil, kavatsuse lõpetada alternatiivfondi osakute või aktsiate pakkumine;
 
-- 3) fondivalitseja on lõpetanud lepingud finantsvahendajatega või muutnud neid, tagamaks seda, et alates pakkumise lõpetamise kuupäevast lõpetatakse alternatiivfondi osakute või aktsiate igasugune pakkumine.
+- 3) fondivalitseja on lõpetanud lepingud finantsvahendajatega või volitatud esindajatega või muutnud neid, tagamaks seda, et alates pakkumise lõpetamise kuupäevast lõpetatakse alternatiivfondi osakute või aktsiate igasugune pakkumine.
 
 (2) Käesoleva paragrahvi lõike 1 punkti 1 nõuet ei kohaldata kinnisele alternatiivfondile ja Euroopa pikaajalisele investeerimisfondile.
 

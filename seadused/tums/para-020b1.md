@@ -14,7 +14,7 @@
 
 (3) Tulumaksuga ei maksustata väljamakseid, mida:
 
-- 1) tehakse isikule, kellel on tuvastatud puuduv töövõime või kellel oli puuduv töövõime vahetult enne vanaduspensioniiga;
+- 1) tehakse isikule, kellel on tuvastatud puuduv töövõime või kellel oli puuduv töövõime kuni vanaduspensionieani;
 
 - 2) tehakse kindlustusvõtjale, kes on riikliku pensionikindlustuse seaduses sätestatud vanaduspensionieas või kellel on sellesse ikka jõudmiseni jäänud kuni viis aastat, eluaegse pensionilepingu alusel perioodiliselt vähemalt üks kord kolme kuu jooksul;
 

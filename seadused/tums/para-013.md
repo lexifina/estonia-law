@@ -68,7 +68,7 @@
 
 - 14) salajasele koostööle kaasatud isikutele makstud tasu;
 
-- 15) ametniku, töötaja või juriidilise isiku juhtimis- või kontrollorgani liikme eest tasutud §-s 28 sätestatud täiendava kogumispensioni kindlustusmakseid ja vabatahtliku pensionifondi osakute soetamiseks makstud summasid, mis ei ületa 15% talle kalendriaasta jooksul makstud ja tulumaksuga maksustatud väljamaksete summast ega 6000 eurot;
+- 15) ametniku, töötaja või juriidilise isiku juhtimis- või kontrollorgani liikme eest tasutud §-s 28 sätestatud täiendava kogumispensioni kindlustusmakseid, vabatahtliku pensionifondi osakute soetamiseks makstud summasid ning Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1238 üleeuroopalise personaalse pensionitoote (PEPP) kohta (ELT L 198, 25.07.2019, lk 1–63) artikli 2 punktis 4 nimetatud üleeuroopalise personaalse pensionitoote ehk PEPP-i lepingu (edaspidi PEPP-i leping) sissemakseid, mis ei ületa 15% talle kalendriaasta jooksul makstud ja tulumaksuga maksustatud väljamaksete summast ega 6000 eurot;
 
 - 16) politsei ja piirivalve seaduse § 37¹ lõike 8¹ alusel makstavat politseiametniku vormiriietuse hüvitist.
 

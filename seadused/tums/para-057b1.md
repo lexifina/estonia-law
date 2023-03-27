@@ -6,9 +6,11 @@
 
 (3) Paragrahvi 11 lõikes 1 nimetatud nimekirja kantud isik on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kalendriaastal saadud kingituste ja annetuste kohta, samuti nende kingituste ja annetuste ning muude tulude kasutamise, sealhulgas § 19 lõike 6 kohaselt tulumaksuga mittemaksustatavate stipendiumide saajate ja igale isikule makstud stipendiumi suuruse kohta. Usuline ühendus ei pea esitama eelmises lauses nimetatud deklaratsiooni kingituste ja annetuste saamise kohta.
 
+(3¹) PEPP-i pakkuja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni PEPP-i lepingu alusel kalendriaastal saadud sissemaksete kohta, arvestades § 28 lõike 1 punktis 3 ning lõigetes 1¹ ja 1³ sätestatut.
+
 (4) Kindlustusandja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kogumispensionide seaduse § 63 tingimustele vastava täiendava kogumispensioni kindlustuslepingu alusel kalendriaastal saadud kindlustusmaksete osa kohta, mille tasumise eesmärk oli kindlustussumma maksmine kindlustuspensionina. Deklaratsioonis ei näidata kogumispensionide seaduse § 63 lõikes 5² ja § 65 lõikes 3 nimetatud kindlustusmakseid.
 
-(5) Pensioniregistri pidaja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni vabatahtlike pensionifondide osakute soetamiseks kalendriaastal makstud summade kohta. Deklaratsioonis ei näidata summasid, mille eest pensionifondi osakud soetati osakute vahetamise käigus, ega kogumispensionide seaduse § 63 lõikes 5² nimetatud sissemakset.
+(5) Pensioniregistri pidaja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni vabatahtlike pensionifondide, välja arvatud PEPP-ina registreeritud pensionifondide osakute soetamiseks kalendriaastal makstud summade kohta. Deklaratsioonis ei näidata summasid, mille eest pensionifondi osakud soetati osakute vahetamise käigus, ega kogumispensionide seaduse § 63 lõikes 5² nimetatud sissemakset.
 
 (5¹) Sotsiaalkindlustusamet esitab Maksu- ja Tolliametile 31. detsembri seisuga § 23¹ lõikes 3 nimetatud lapsetoetust saavate isikute nimed ja isikukoodid ning laste nimed ja isikukoodid.
 

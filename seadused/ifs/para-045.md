@@ -1,6 +1,6 @@
 # § 45. Pensionifondi tingimuste muutmine
 
-(1) Kohustusliku pensionifondi, tööandja pensionifondi ega muu vabatahtliku pensionifondi tingimusi ei või muuta selliselt, et fond ei ole enam vastavalt kohustuslik pensionifond, tööandja pensionifond või muu vabatahtlik pensionifond.
+(1) Kohustusliku pensionifondi, tööandja pensionifondi, PEPP-ina registreeritud pensionifondi ega muu vabatahtliku pensionifondi tingimusi ei või muuta selliselt, et fond ei ole enam vastavalt kohustuslik pensionifond, tööandja pensionifond, PEPP-ina registreeritud pensionifond või muu vabatahtlik pensionifond.
 
 (2) Kui vabatahtliku pensionifondi tootlust garanteeritakse, ei või fondi tingimusi muuta selliselt, et fond ei ole enam garanteeritud tootlusega vabatahtlik pensionifond.
 

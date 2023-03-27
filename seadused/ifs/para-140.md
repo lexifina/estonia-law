@@ -12,6 +12,8 @@
 
 (6) Avalik fond võib ühineda mitteavaliku fondiga üksnes ühendava fondina. Avaliku fondi ühinemisele mitteavaliku fondiga kohaldatakse käesolevas peatükis fondide ühinemise kohta sätestatut.
 
+(6¹) PEPP-ina registreeritud eurofond võib ühineda üksnes teise PEPP-ina registreeritud eurofondiga ja PEPP-ina registreeritud alternatiivfond võib ühineda üksnes teise PEPP-ina registreeritud alternatiivfondiga.
+
 (7) Lepingulise fondi allfond võib ühineda sama fondi allfondi või muu fondi või selle allfondiga, arvestades käesolevas seaduses lepingulise fondi ühinemise kohta sätestatut.
 
 (8) Käesolevas peatükis nimetatud juhul võib fond ühineda teise lepinguriigi fondiga.

@@ -2,6 +2,8 @@
 
 (1) Käesolevat osa kohaldatakse Eestis asutatud fondivalitsejatele. Välisriigis asutatud fondivalitsejatele kohaldatakse üksnes käesoleva seaduse §-des 398–440 sätestatut, kui käesolevas seaduses ei ole sätestatud teisiti.
 
+(1¹) PEPP-ina registreeritud pensionifondi, PEPP-ina registreeritud eurofondi ja PEPP-ina registreeritud alternatiivfondi valitseja suhtes kohaldatakse käesolevat osa, kui Euroopa Parlamendi ja nõukogu määrusest (EL) 2019/1238 ei tulene teisiti. Lisaks kohaldatakse PEPP-ina registreeritud pensionifondi valitseja suhtes käesoleva seaduse § 362 lõigetes 4, 6 ja 7, §-s 363¹, § 363² lõikes 1, lõike 2 punktides 1, 3 ja 4, lõigetes 3–5 ning §-s 368¹ tööandja pensionifondi valitsemise kohta sätestatut.
+
 (2) Eestis moodustatud või asutatud fondi valitseja asukoht ja tegevuskoht peavad olema Eestis. Eestis moodustatud või asutatud fondi valitseja asukoht võib olla välisriigis, kui fondivalitseja on tegutsemiseks asutanud Eestis filiaali või kui ta osutab Eestis piiriüleseid teenuseid.
 
 (3) Käesolevas osas fondivalitseja kohta sätestatut kohaldatakse aktsiaseltsifondina asutatud tööandja pensionifondi suhtes käesoleva seaduse §-des 216–239 sätestatud ulatuses.

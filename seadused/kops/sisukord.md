@@ -36,6 +36,8 @@
 
 - 3. jagu Täiendava kogumispensioni kindlustusleping
 
+- 4. jagu Väljamaksed PEPP-i lepingust
+
 4. peatükk RAKENDUSSÄTTED
 
 5. peatükk SEADUSTE MUUTMINE JA SEADUSE JÕUSTUMINE

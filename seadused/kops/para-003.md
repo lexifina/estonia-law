@@ -8,6 +8,8 @@
 
 - 2) vabatahtlik pensionifond, sealhulgas tööandja pensionifond.
 
+(2¹) Vabatahtlik pensionifond võib olla Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1238 artiklites 5–7 sätestatud korras sama määruse artikli 2 punktis 2 nimetatud üleeuroopalise personaalse pensionitoote ehk PEPP-ina registreeritud pensionifond (edaspidi PEPP-ina registreeritud pensionifond).
+
 (3) Kohustuslikku pensionifondi tehakse sissemakseid ja sellest tehakse väljamakseid seoses kohustusliku kogumispensioni saamisega.
 
 (4) Vabatahtlikku pensionifondi tehakse sissemakseid ja sellest tehakse väljamakseid seoses täiendava kogumispensioni saamisega.

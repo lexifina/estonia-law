@@ -16,6 +16,8 @@
 
 (3) Finantsinspektsioon teostab järelevalvet käesoleva paragrahvi lõikes 2 nimetatud isikute tegevuse vastavuse üle käesolevas seaduses, kogumispensionide seaduses, väärtpaberituru seaduses, Tagatisfondi seaduses, rahapesu ja terrorismi rahastamise tõkestamise seaduses, rahvusvahelise sanktsiooni seaduses ja nende alusel antud õigusaktides ning Euroopa Liidu määrustes sätestatud nõuetele. Finantsinspektsioonil on Euroopa Liidu määrustes sätestatud nõuete kohase täitmise üle järelevalve teostamisel kõik käesolevas seaduses ja Finantsinspektsiooni seaduses sätestatud õigused.
 
+(3¹) Finantsinspektsioonil on õigus rakendada Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1238 artiklites 63 ja 67 sätestatud meetmeid. Finantsinspektsioon avalikustab nimetatud artiklite kohaste meetmete alusel tehtud otsuse kohta teate oma veebilehel vastavalt nimetatud määruse artikli 63 lõikele 4 ja artiklile 67.
+
 (4) Järelevalve teostamisel eeldatakse üldjuhul, et fondi investorite üldkoosolekul tehtud otsus on kooskõlas fondi investorite huvidega.
 
 (5) Välisriigi fondivalitseja, välja arvatud fondivalitseja, kellele Finantsinspektsioon on andnud tegevusloa vabatahtliku või kohustusliku pensionifondi valitsemiseks, ja depositooriumi tegevuse üle ning välisriigi fondi Eestis pakkumise üle teostab Finantsinspektsioon järelevalvet käesoleva seaduse §-des 467–472 sätestatud korras.
