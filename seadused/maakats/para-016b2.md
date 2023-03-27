@@ -6,7 +6,7 @@
 
 (2) Litsentsi saab ekspertkomisjoni ettepanekul kehtetuks tunnistada litsentsi väljaandja. Litsentsi võib kehtetuks tunnistada järgmistel juhtudel:
 
-- 1) litsentsi taotlemisel esitati valeandmeid ning see ilmnes pärast litsentsi väljaandmist;
+- 1) litsentsi taotlemisel või katastrimõõdistamise toimikus esitati valeandmeid;
 
 - 2) litsentsi omav isik on korduvalt eiranud katastriüksuse piiride määramise, kindlakstegemise, tähistamise või mõõdistamise, katastriüksuse kasutamise kitsenduste selgitamise, teostatud katastrimõõdistamise kontrollimise või katastripidajale andmete esitamise nõudeid;
 

@@ -68,11 +68,11 @@
 
 - 12) andmed tehingu poolte kohta (isiku liik, tehingu osapoolte arv).
 
-(2³) Katastripidaja teeb katastriüksuse kohta katastrisse märke „Vajadus piiri asukoht kindlaks teha” juhul, kui naaberkatastriüksuste piiriandmed on vastuolulised või kui on tuvastatud, et piiripunktide asukohad maastikul ei ole kooskõlas katastrisse kantud piiriandmetega.
+(2³) Katastripidaja teeb katastriüksuse piiri kohta katastrisse märke „Vajadus piiri asukoht kindlaks teha” juhul, kui naaberkatastriüksuste piiriandmed on vastuolulised või kui on tuvastatud, et piiripunktide asukohad maastikul ei ole kooskõlas katastrisse kantud piiriandmetega.
 
 (2⁴) Katastripidaja teeb katastriüksuse kohta katastrisse märke „Pindala on ebatäpne” juhul, kui katastriüksus on moodustatud kaardimaterjali alusel või aerofotogeodeetilisel meetodil või kui katastripidaja tuvastab ebatäpsed või vastuolulised piiriandmed.
 
-(2⁵) Katastriüksuse kohta võib teha mitu märget. Katastripidaja märge „Vajadus piiri asukoht kindlaks teha” ja märge „Pindala on ebatäpne” kantakse kinnistusraamatu esimesse jakku.
+(2⁵) Katastripidaja märge „Pindala on ebatäpne” tehakse kinnistusraamatu esimeses jaos nähtavaks.
 
 (3) Katastripidaja võib vajaduse korral katastrisse kanda katastriüksuse kohta muid andmeid, sealhulgas katastriüksusel asuvate ehitiste andmed, ja moodustada andmebaase.
 

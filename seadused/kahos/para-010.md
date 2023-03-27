@@ -4,6 +4,6 @@
 
 (2) Kui kinnisasja omandamise eesmärk on saavutatav kinnisasja osa omandamisega, on kinnisasja omanikul õigus nõuda ülejäänud kinnisasja osa omandamata jätmist.
 
-(3) Kui omandatakse vaid kinnisasja osa, ei pea menetluse läbiviija kinnisasja jagamisel arvestama kehtiva detailplaneeringuga ega selle koostamise kohustusega.
+(3) Kui omandatakse vaid kinnisasja osa, ei pea menetluse läbiviija kinnisasja jagamisel ja piiride muutmisel arvestama kehtiva detailplaneeringuga ega selle koostamise kohustusega.
 
-(4) Kui omandatakse vaid kinnisasja osa, on menetluse läbiviijal õigus kinnisasja omaniku eest teha kõiki kinnisasja jagamisega seotud toiminguid ja esitada avaldusi.
+(4) Kui omandatakse vaid kinnisasja osa, on menetluse läbiviijal õigus kinnisasja omaniku eest esitada avaldusi ja teha kõiki teisi kinnisasja jagamisega ja piiri muutmisega seotud toiminguid juhul, kui piiri muutmisega ei kaasne kinnisasja osade vahetamist.

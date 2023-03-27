@@ -46,6 +46,10 @@
 
 - 6) maakatastri pidaja taotleb kande tegemist, muutmist või kustutamist ümberkruntimiskava kinnitamise või katastrikande muutmise või parandamise otsuse alusel;
 
-- 7) kinnisasja avalikes huvides omandamise menetluse läbiviija taotleb kinnisasja omandi üleandmise kande tegemist ja piiratud asjaõiguse või märke kustutamist sundvõõrandamise otsuse alusel või piiratud asjaõiguse või märke sundkustutamist kinnisasja omandamise otsuse alusel.
+- 7) kinnisasja avalikes huvides omandamise menetluse läbiviija taotleb kinnisasja omandi üleandmise kande tegemist ja piiratud asjaõiguse või märke kustutamist sundvõõrandamise otsuse alusel või piiratud asjaõiguse või märke sundkustutamist kinnisasja omandamise otsuse alusel;
+
+- 8) sundvalduse otsustaja taotleb sundvalduse märkuse kustutamist;
+
+- 9) maakatastri pidaja taotleb kande tegemist, muutmist või kustutamist avaliku veekogu kaldajoone muutuse tõttu.
 
 (8) Puudutatud isiku nõusolekut võib asendada jõustunud või viivitamata täitmisele kuuluv kohtulahend, millega on tuvastatud nõusoleku andmise kohustus.

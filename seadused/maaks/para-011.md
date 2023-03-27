@@ -6,6 +6,6 @@
 
 (3) [Kehtetu]
 
-(4) Maakorraldustoimingute läbiviimisel toimunud muudatused kantakse kinnistusraamatusse maakatastri pidaja esitatud kinnistamisavalduse alusel.
+(4) Maakorraldustoimingute läbiviimisel toimunud muudatused kantakse kinnistusraamatusse maakatastri pidaja esitatud kinnistamisavalduse alusel. Maakatastri pidaja märgib kinnistamisavalduses registriosade kaupa, millisest registriosast katastriüksus kustutatakse ja millisesse kantakse, samuti registriosa kolmandas jaos olevate kannete kehtima jäämise, kustutamise või ülekandmise.
 
 (5) [Kehtetu]

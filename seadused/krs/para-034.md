@@ -2,7 +2,7 @@
 
 (1) Kinnistamisavalduse esitamise õigus on isikul, kelle õigusi kanne puudutab või kelle kasuks kanne tehakse.
 
-(1¹) Kinnistamisavalduse esitamise õigus on riigi maakatastri pidajal ümberkruntimise korral või juhul, kui maakatastri kande muutmise või parandamise otsuse teeb katastripidaja. Kinnistusraamatu kande aluseks on maakatastri pidaja avaldus ja maakatastri kande aluseks olev otsus. Maakatastri pidaja esitatud kinnistamisavaldus asendab käesoleva paragrahvi lõikes 1 nimetatud isiku kinnistamisavaldust.
+(1¹) Kinnistamisavalduse esitamise õigus on riigi maakatastri pidajal lihtsa maakorralduse, ümberkruntimise, avaliku veekogu muutuse tõttu kinnisomandi lõppemise või avalikus veekogus iseseisva kinnisasja tekkimise korral, samuti juhul, kui maakatastri kande muutmise või parandamise otsuse teeb katastripidaja. Kinnistusraamatu kande aluseks on maakatastri pidaja avaldus ja maakatastri kande aluseks olev otsus. Maakatastri pidaja esitatud kinnistamisavaldus asendab käesoleva paragrahvi lõikes 1 nimetatud isiku kinnistamisavaldust.
 
 (2) [Kehtetu]
 

@@ -16,7 +16,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 6) katastritunnus – numbriline kood, mis on ette nähtud katastriüksuste identifitseerimiseks ja andmete sidumiseks teiste registritega;
 
-- 7) katastriüksus – katastris iseseisva üksusena registreeritud maatükk;
+- 7) katastriüksus – katastris iseseisva üksusena registreeritud maatükk või avalik veekogu;
 
 - 7¹) piirnev ehk külgnev katastriüksus – katastriüksus, millel on teise katastriüksusega vähemalt üks ühine piirilõik;
 
@@ -24,7 +24,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 9) katastriüksuse sihtotstarve – õigusaktidega lubatud ja nendes sätestatud korras määratud katastriüksuse kasutamise otstarve või otstarbed;
 
-- 9¹) piiripunkt – maaüksuse välispiiri punkt, millele on õigusaktides kehtestatud korras määratud koordinaadid ja mille asukohta looduses on vajaduse korral võimalik määrata;
+- 9¹) piiripunkt – katastriüksuse välispiiri punkt, millele on õigusaktides kehtestatud korras määratud koordinaadid ja mille asukohta looduses on vajaduse korral võimalik määrata;
 
 - 9²) piirilõik – kahe piiripunkti vaheline lõik;
 
@@ -36,4 +36,4 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 12) tehingu õiend – kinnisasja või ehitise kui vallasasja või nende osade võõrandamise tehingu kohta koostatav dokument;
 
-- 13) katastri aluskaardid – katastri kaartide alusena kasutatavad topograafilist infot sisaldavad kaardid, mis ei kuulu katastri koosseisu.
+- 13) katastri aluskaart – Eesti topograafia andmekogu andmete alusel koostatud kaart.

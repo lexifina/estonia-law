@@ -11,3 +11,5 @@
 - 4) käesoleva paragrahvi punktides 1–3 nimetatud kannete kustutamine.
 
 (2) [Kehtetu]
+
+(3) Kui käesoleva paragrahvi lõikes 1 nimetatud andmed muutuvad kinnisasjade osade vahetamise, piiride muutmise või ümberkruntimise käigus, märgib maakatastri pidaja kinnistamisavalduses registriosade kaupa registriosa kolmandas jaos olevate kannete kehtima jäämise, kustutamise või ülekandmise.
