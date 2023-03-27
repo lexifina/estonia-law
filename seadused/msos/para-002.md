@@ -56,6 +56,8 @@ Käesoleva seaduse tähenduses on:
 
 - 23) sõidupiirkond – laeva või väikelaeva lubatud kaugenemine sadamast, varjumispaigast või kaldast, mis piirangu korral määratakse meremiilides, laevatatavatel sisevetel kilomeetrites ja mille määramisel arvestatakse laeva või väikelaeva konstruktsiooni, seadmeid, püstuvuse näitajaid, ohutusvarustust ning varusid;
 
+- 23¹) kohustusliku lootsimise ala – ala, mis hõlmab sisemerd, sadama lähist ja sadama akvatooriumi ning jaguneb lootsimispiirkondadeks;
+
 - 24) kogupikkus ehk üldpikkus (LOA – length over all, meetrites) – vahekaugus laeva kõige ahtri- ja vööripoolsemate punktide vahel, kus vöör hõlmab kere veekindlaid konstruktsioone, pakki ja umbreelingut, kuid mitte pukspriiti ja kaitsereelingut, ning ahter hõlmab kere veekindlaid konstruktsioone, ahtripeeglit, puppi, traali rampi ja umbreelingut, kuid mitte kaitsereelingut, käiturit, roolilehte, tuukritreppi ja platvormi;
 
 - 25) ajalooline laev – enne 1965. aastat projekteeritud laev, mis on valdavalt ehitatud algupärastest materjalidest ja millel ei ole tehtud olulisi ümberehitusi, või sellise laeva või laevatüübi koopia, mille ehitamisel on kasutatud originaaliga sarnaseid ehitusmaterjale ning millega on võimalik edasi anda ajaloolisi meresõiduoskusi ja -tavasid. Ajaloolise laevana käsitatakse ka enne 1965. aastat projekteeritud laeva, mis ei vasta esimeses lauses loetletud kriteeriumidele, kuid mis on meresõidukultuuri ja -ajaloo säilitamise seisukohalt tähtis;

@@ -1,3 +1,3 @@
-# § 119. Merepäästekonventsiooni kohaldamine
+# § 119. Vara merepääste konventsiooni kohaldamine
 
-Laeva või vara päästmisest merel tulenevatele õigussuhetele kohaldatakse vara merepääste 1989. aasta rahvusvahelist konventsiooni (RT II 2001, 19, 102).
+Laeva või muu vara päästmisest merel või laevatatavates vetes tulenevatele õigussuhetele kohaldatakse vara merepääste 1989. aasta rahvusvahelist konventsiooni.

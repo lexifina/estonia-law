@@ -8,6 +8,8 @@
 
 (4) Lootsimispiirkonna sadama piirangu muutmiseks või kaotamiseks tuleb merelootsil praktiseerida lootsimist selle piirkonna sadamas asjaomase lootsi juhendamisel vähemalt kümnel korral ning sooritada kvalifikatsioonieksam asjaomase sadama jaoks.
 
+(4¹) Lootsimiseks lootsimispiirkonda rajatud uues sadamas, kus ei ole võimalik praktiseerida käesoleva paragrahvi lõike 4 kohaselt, peab loots läbima mereõppeasutuses asjakohase koolituse, mis hõlmab lootsimise praktiseerimist valmendil vähemalt kümnel korral, ja sooritama kvalifikatsioonieksami asjaomase sadama jaoks.
+
 (5) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud piirangut muudetakse või piirang kaotatakse, kui lootsi kutsetunnistusele kantud tingimuste muutmise taotluse esitamisele eelneva 12 kuu jooksul ei ole lootsi tegevuse või tegevusetuse tõttu toimunud lootsimisega seotud meresõiduohutuse nõuete rikkumist, ohtlikku juhtumit ega laevaõnnetust, millega käesoleva seaduse § 62 lõike 3 kohaselt tekib lootsi vastutus.
 
 (6) Lootsi kutsetunnistuse tingimuste muutmise korra kehtestab valdkonna eest vastutav minister määrusega.

@@ -4,4 +4,4 @@
 
 (2) Lepingupooled võivad käesolevas seaduses sätestatust kokkuleppel kõrvale kalduda, kui seaduses ei ole otse sätestatud või sätte olemusest ei tulene, et seadusest kõrvalekaldumine ei ole lubatud.
 
-(3) Kaubandusliku meresõidu seadus ei laiene laeva asjaõiguslepingutele.
+(3) [Kehtetu]

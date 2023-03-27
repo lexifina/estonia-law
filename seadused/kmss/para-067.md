@@ -1,6 +1,6 @@
 # § 67. Lepingupoolte kohustused
 
-(1) Pukseerija peab kindlaksmääratud ajal ja kokkulepitud kohas valmis panema puksiiri, mis on ettenähtud manöövri tegemiseks sobiv ning nõuetekohaselt varustatud ja mehitatud.
+(1) Pukseerija peab kindlaksmääratud ajal ja kokkulepitud kohas valmis panema pukseri, mis on ettenähtud manöövri tegemiseks sobiv ning nõuetekohaselt varustatud ja mehitatud.
 
 (2) Tellija peab laeva kokkulepitud kohas õigeaegselt valmis panema. Laev peab olema pukseerimiskõlblikus seisukorras.
 

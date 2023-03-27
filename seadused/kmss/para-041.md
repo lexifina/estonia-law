@@ -12,4 +12,4 @@
 
 - 4) vedaja teeb kindlaks, et saatja või käesoleva seaduse § 39 lõikes 2 nimetatud isiku edastatud andmed on valed.
 
-(3) Kui vedaja kannab konossementi saatja või käesoleva seaduse § 39 lõikes 2 nimetatud isiku edastatud andmed, kuigi esinevad käesoleva paragrahvi lõike 2 punktides 1–3 nimetatud asjaolud, võib ta teha konossementi sellekohase põhjendatud märkuse. Kaupade puhul, mis antakse vedajale vedamiseks konteineris, mahutis või muus sarnases suletud vahendis, võib konossementi teha märkuse «sisu tundmatu».
+(3) Kui vedaja kannab konossementi saatja või käesoleva seaduse § 39 lõikes 2 nimetatud isiku edastatud andmed, kuigi esinevad käesoleva paragrahvi lõike 2 punktides 1–3 nimetatud asjaolud, teeb ta konossementi sellekohase põhjendatud märkuse. Kaupade puhul, mis antakse vedajale vedamiseks konteineris, mahutis või muus sarnases suletud vahendis, võib konossementi teha märkuse «sisu tundmatu».

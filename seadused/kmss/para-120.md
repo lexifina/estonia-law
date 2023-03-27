@@ -1,4 +1,4 @@
-# § 120. Tagatised merepäästekonventsioonist tulenevatele nõuetele
+# § 120. Tagatised vara merepääste konventsioonist tulenevatele nõuetele
 
 (1) Vara merepääste 1989. aasta rahvusvahelise konventsiooni artiklis 12 nimetatud päästetasunõuet omaval isikul ja artiklis 14 nimetatud erihüvitisenõuet omaval isikul on nõuete tagamiseks merivõlg päästetud laeva suhtes.
 
@@ -13,3 +13,5 @@
 (4) Käesoleva paragrahvi lõikes 2 nimetatud pandiõigus lõpeb ühe aasta möödumisel nõude tekkimisest, mida pandiõigus tagab.
 
 (5) Kui päästetasunõuet või erihüvitisenõuet omav isik annab päästetud laeva või asja vabaks, on omanik kohustatud selle vastu võtma.
+
+(6) Kui laeva kapten annab päästetud asja üle vastuvõtmiseks õigustatud isikule vastuolus vara merepääste 1989. aasta rahvusvahelise konventsiooni artikli 21 lõikes 3 sätestatuga, vastutab laeva kapten päästetasunõuet või erihüvitisenõuet omavale isikule tekkinud kahju eest. See kehtib ka juhul, kui laeva kapten tegutses reederi juhiste järgi.

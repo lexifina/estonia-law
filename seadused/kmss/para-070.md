@@ -1,9 +1,5 @@
 # § 70. Konventsioonide kohaldamine
 
-(1) Reeder võib piirata oma vastutust merinõuete korral vastutuse piiramise 1976. aasta konventsiooni, mida on muudetud 1996. aasta protokolliga (edaspidi vastutuse piiramise konventsioon), ja rahvusvahelise konventsiooni tsiviilvastutusest naftareostuskahjude eest, 1969, kohaselt.
+(1) Vastutuse piiramisel kuuluvad kohaldamisele merinõuete korral vastutuse piiramise 1976. aasta konventsioon, mida on muudetud 1996. aasta protokolliga (edaspidi merinõuete korral vastutuse piiramise konventsioon), naftareostusest põhjustatud kahju korral kehtiva tsiviilvastutuse 1992. aasta rahvusvaheline konventsioon ja punkrikütusereostusest põhjustatud kahju eest kantava tsiviilvastutuse 2001. aasta rahvusvaheline konventsioon.
 
-(2) Vastutust ei saa piirata:
-
-- 1) merinõuete korral vastutuse piiramise konventsiooni artikli 3 punktis e nimetatud päästjate ja reederi töötajate reederi vastu suunatud nõuete suhtes, kui töö- või päästelepingule kohaldatakse Eesti õigust;
-
-- 2) kohtu- või vahekohtukulude hüvitamise nõuete suhtes.
+(2) [Kehtetu]
