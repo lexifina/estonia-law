@@ -1,10 +1,10 @@
 # § 33. Relva registreerimine
 
-(1) Relva soetanud isik on kohustatud seitsme tööpäeva jooksul, arvates relva soetamise päevast, välisriigist soetamise puhul aga relva Eestisse saabumise päevast, registreerima selle elu- või asukohajärgses prefektuuris.
+(1) Kui relv soetatakse tegevusloa omajalt, kantakse soetatud relva andmed tehingu sooritamisel teenistus- ja tsiviilrelvade registris relva soetaja relvaloale. Välisriigist soetatud relva registreerimiseks ja selle andmete relvaloale kandmiseks kohustub relva soetaja esitama relva seitsme tööpäeva jooksul Eestisse saabumise päevast arvates elu- või asukohajärgsele prefektuurile.
 
-(2) Relv registreeritakse soetamisloa alusel, millele relva müüja on kandnud andmed müüdud relva kohta.
+(2) [Kehtetu]
 
-(3) Kui relv on soetatud muul seadusega lubatud viisil, esitatakse selle registreerimiseks soetamisluba ning soetamise seaduslikkust tõendav dokument. Soetamisluba ei nõuta päritud, leitud või ühisomandis oleva relva, samuti käesoleva seaduse § 34 lõikes 9 nimetatud nimelise tulirelva registreerimisel.
+(3) Kui relv on soetatud muul seadusega lubatud viisil, esitatakse selle registreerimiseks soetamise seaduslikkust tõendav dokument. Soetamisluba ei nõuta päritud, leitud või ühisomandis oleva relva, samuti käesoleva seaduse § 34 lõikes 9 nimetatud nimelise tulirelva registreerimisel.
 
 (4) Relva registreerimisel võib prefektuur nõuda relva esitamist, et kontrollida selle vastavust soetamisloale või relva soetamise seaduslikkust tõendavale muule dokumendile kantud andmetele.
 
@@ -12,11 +12,11 @@
 
 (4²) Käesoleva paragrahvi lõikes 4¹ sätestatud relva teenistus- ja tsiviilrelvade registrisse kandmisest teavitab politseiasutus Kaitseliitu kirjalikult.
 
-(5) Relva registreerimisel vormistatakse iga relvaomaniku või -valdaja kohta toimik (edaspidi relvatoimik).
+(5) [Kehtetu]
 
-(6) Relvatoimikut peetakse relvaomaniku või -valdaja elu- või asukoha järgses prefektuuris. Kui relvad asuvad teise prefektuuri tööpiirkonnas olevas relvaomaniku või -valdaja tegutsemiskohas, peetakse relvatoimikut ka tegutsemiskohajärgses prefektuuris.
+(6) [Kehtetu]
 
-(7) Relvatoimikusse pannakse kõik soetamisloa ja relvaloa taotlemise, väljastamise, väljastamisest keeldumise, kehtivuse pikendamise ja peatamise ning kehtetuks tunnistamisega seotud dokumendid, samuti dokumendid relva soetamise, ümbertegemise ja võõrandamise ning relvaomaniku või -valdaja käesolevas seaduses ja selle alusel antud õigusaktides sätestatud nõuetele vastavuse ja relva hoidmise tingimuste kontrollimise kohta.
+(7) [Kehtetu]
 
 (8) Relva registreerimise ajaks võib relvaomanik või -valdaja anda selle hoiule politseisse või hoida seda oma elu- või asukohas käesoleva seadusega kehtestatud korras ja tingimustel.
 

@@ -26,6 +26,8 @@
 
 - 7) kuni 5000 sütikut.
 
+(5¹) Kui isiku nimele on registreeritud tulirelv, millel on mitu otstarvet, võib füüsiline isik hoida laskemoona koguses, mis ei ületa suurima lubatud kogusega otstarbe laskemoona kogust.
+
 (6) Padruneid, püssirohtu ja sütikuid hoitakse relvakapis relvadest eraldi lukustatavas osas või relvahoidlas.
 
 (7) Teisi relvi hoitakse hoiukohas, mis asub relvakapis, lukustatavas sahtlis või laekas.

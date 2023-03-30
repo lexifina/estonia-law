@@ -1,8 +1,8 @@
 # § 26. Füüsilise isiku kollektsioneerimisloa menetlus
 
-(1) Kollektsiooni asutada ja pidada sooviv füüsiline isik esitab taotluse Politsei- ja Piirivalveametile. Taotluses märgitakse kollektsioneerimise eesmärk, kollektsioneeritavate relvade ja padrunite liik, piiratud käibega padrunisalved ning nende hoiutingimused. Taotlusele lisatakse käesoleva seaduse § 35 lõike 2 punktides 2–4 ja 6 nimetatud dokumendid ning tasutakse riigilõiv.
+(1) Kollektsiooni asutada ja pidada sooviv füüsiline isik esitab taotluse Politsei- ja Piirivalveametile. Taotluses märgitakse kollektsioneerimise eesmärk, kollektsioneeritavate relvade ja padrunite liik, piiratud käibega padrunisalved ning nende hoiutingimused. Taotlusele lisatakse käesoleva seaduse § 35 lõikes 2 nimetatud dokumendid ning tasutakse riigilõiv.
 
-(2) Enne tulirelvade kollektsioneerimiseks loa saamist peab isik sooritama käesoleva seaduse § 35 lõikes 5 nimetatud eksami. Üksnes padrunite või muude relvade kollektsioneerimiseks luba taotlev isik ei pea relvaeksami käigus sooritama relva käsitsemise katset.
+(2) Enne tulirelvade kollektsioneerimiseks loa saamist peab isik sooritama käesoleva seaduse § 35 lõikes 6 nimetatud eksami. Üksnes padrunite või muude relvade kollektsioneerimiseks luba taotlev isik ei pea relvaeksami käigus sooritama relva käsitsemise katset.
 
 (3) Politsei- ja Piirivalveamet vaatab taotluse läbi kahe kuu jooksul arvates kõigi nõutavate dokumentide esitamise ja riigilõivu tasumise päevast.
 

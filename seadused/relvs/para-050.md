@@ -1,6 +1,6 @@
 # § 50. Relva ja laskemoona kandmise üldine kord
 
-(1) Relva ja laskemoona võib kanda isik, kellel on vastav relvaluba või relvakandmisluba. Kui isikul on kaasas isikut tõendav dokument, ei ole relvaloa kaasaskandmine kohustuslik.
+(1) Relva ja laskemoona võib kanda isik, kellel on vastav relvaluba või relvakandmisluba. Relva ja laskemoona kandval isikul peab olema kaasas isikut tõendav dokument.
 
 (2) Relva ja laskemoona tuleb kanda avalikus kohas varjatult ning viisil, mis välistab nende kadumise või sattumise teise isiku valdusse, samuti juhusliku kahju tekitamise. Kantava tulirelva, välja arvatud revolvri padrunipesas ei tohi olla padrunit.
 

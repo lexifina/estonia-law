@@ -1,17 +1,21 @@
-# § 42. Muudatuste vormistamine
+# § 42. Kollektsioneerimisloa, relvaloa, paralleelrelvaloa ja relvakandmisloa andmete muutmine
 
-(1) Politsei- ja Piirivalveametis tuleb vormistada:
+(1) Kollektsioneerimisloa, relvaloa, paralleelrelvaloa ja relvakandmisloa omaja on kohustatud teavitama Politsei- ja Piirivalveametit:
 
-- 1) relva ümbertegemisest tingitud muudatused relvaandmetes (liik, mark, kaliiber, markeering). Relva ümbertegemiseks peab olema Politsei- ja Piirivalveameti eelnev luba;
+- 1) relva kadumisest, vargusest või hävimisest;
 
-- 2) relvaomaniku või -valdaja nime muutumisega ja relvade hoiukoha asukoha muutumisega seotud muudatused;
+- 2) relva hoiukoha asukoha muutumisest;
 
-- 3) muudatused muudes teenistus- ja tsiviilrelvade registrisse kantavates andmetes.
+- 3) relva otstarbe muutmise soovist.
 
-(2) Muudatuste vormistamiseks tuleb esitada Politsei- ja Piirivalveametile käesoleva seaduse § 41 lõikes 3 nimetatud dokumendid ja tasuda riigilõiv. Avalduses tuleb märkida uued relvaandmed, relvaomaniku või -valdaja uus nimi, elu- või asukoht, relva hoiukoha uus aadress ja muud muutunud andmed.
+(2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud juhul tuleb Politsei- ja Piirivalveametit teavitada viivitamata ning punktis 2 või 3 nimetatud juhul seitsme tööpäeva jooksul.
 
-(3) Politsei- ja Piirivalveamet teeb vastavad kanded relvatoimikusse ja teenistus- ja tsiviilrelvade registrisse ning väljastab uue relvaloa.
+(3) Kollektsioneerimisloa, relvaloa, paralleelrelvaloa või relvakandmisloa andmete muutmiseks tuleb Politsei- ja Piirivalveametile esitada:
 
-(4) Relvaomaniku või -valdaja asumise korral teise prefektuuri tööpiirkonda tehakse relvatoimikusse vastav märge ja toimik edastatakse koos kõigi selles sisalduvate materjalidega relvaomaniku või -valdaja uue elu- või asukoha järgsele prefektuurile.
+- 1) taotlus, märkides selles taotleja ees- ja perekonnanime ning isikukoodi või juriidilise isiku nime ja registrikoodi ning kontaktandmed;
 
-(5) Relvaomaniku või -valdaja uue elu- või asukoha järgne prefektuur teeb vajalikud kanded relvatoimikusse ja teenistus- ja tsiviilrelvade registrisse ning teatab sellest kohe kirjalikult prefektuurile, kus relv oli registreeritud. Teate saanud prefektuur kustutab relva ja relvaomaniku või -valdaja oma arvestusest.
+- 2) käesoleva seaduse § 35 lõike 2 punktides 1 ja 2 nimetatud andmed.
+
+(4) Enne kollektsioneerimisloa, relvaloa, paralleelrelvaloa või relvakandmisloa andmete muutmise taotluse esitamist tuleb tasuda riigilõiv.
+
+(5) Politsei- ja Piirivalveamet muudab andmed kollektsioneerimisloal, relvaloal, paralleelrelvaloal või relvakandmisloal 30 päeva jooksul taotluse esitamisest arvates, kui ei esine käesoleva seaduse § 29 lõikes 1, 2, 2¹, 2² või 3, § 30 lõikes 2 või 2¹, § 36 lõike 1 punktis 1, 2, 3, 4, 5, 6, 6¹, 7, 9, 10 või 15 või lõike 4 punktis 3, 4 või 5 või § 40 lõike 1 punktis 1, 2, 3 või 4 või lõike 1¹ punktis 1, 2, 3 või 4 sätestatud asjaolu, mis välistab loa andmise.

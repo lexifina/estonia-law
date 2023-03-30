@@ -14,4 +14,4 @@
 
 (7) Politsei- ja Piirivalveamet saadab kolme tööpäeva jooksul teate relva ajutise väljaveo kohta sihtriigi pädevale asutusele.
 
-(8) Eriloa kaotusest, vargusest, hävimisest või kasutuskõlbmatuks muutumisest peab Politsei- ja Piirivalveametit viivitamata kirjalikult teavitama.
+(8) Eriloa kaotusest, vargusest, hävimisest või kasutuskõlbmatuks muutumisest peab Politsei- ja Piirivalveametit viivitamata teavitama.

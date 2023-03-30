@@ -30,6 +30,6 @@
 
 (7) Relv ja laskemoon hävitatakse ametiasutuse peadirektori volitatud ametniku juuresolekul. Hävitamise juurde võib kutsuda relvaomaniku või -valdaja, samuti muu ametiasutuse esindaja.
 
-(8) Relva ja laskemoona hävitamise kohta koostatakse akt, milles näidatakse relva või laskemoona liik, mark, mudel, kaliiber, relva markeering (selle olemasolu korral), laskemoona kogus, hävitamise koht, kuupäev ja moodus. Akt koostatakse kahes eksemplaris, millest üks köidetakse relvatoimikusse, teine antakse relvaomanikule või -valdajale. Aktile kirjutavad alla relva või laskemoona hävitamise juures viibinud isikud.
+(8) Relva ja laskemoona hävitamise kohta koostatakse akt, milles märgitakse relva või laskemoona liik, mark, mudel, kaliiber, relva markeering, kui see on olemas, laskemoona kogus, hävitamise koht, kuupäev ja moodus. Akti allkirjastavad relva või laskemoona hävitamisel viibinud isikud ning akti säilitatakse teenistus- ja tsiviilrelvade registris. Relvaomaniku või -valdaja taotlusel edastatakse talle akti koopia.
 
 (9) Relva hävitamise kohta tehakse teenistus- ja tsiviilrelvade registrisse vastav märge.

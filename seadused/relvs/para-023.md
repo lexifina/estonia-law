@@ -40,7 +40,7 @@
 
 (9) Relvade käitlemise seaduslikkuse üle järelevalvet või süüteoasja menetlust teostama volitatud asutuse taotlusel tehakse tüübikinnitust juhul, kui:
 
-- 1) otsustatakse käesoleva seaduse alusel antavate lubade väljastamine, kehtivuse peatamine, pikendamine või vahetamine;
+- 1) otsustatakse käesoleva seaduse alusel antavate lubade väljastamine, kehtivuse peatamine või pikendamine;
 
 - 2) on vaja kindlaks teha või üle kontrollida relva või laskemoona liiki, lähtudes käesoleva seaduse 2. peatükist ning §-dest 3 ja 25.
 

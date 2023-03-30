@@ -4,7 +4,7 @@
 
 (2) Kui eriloal märgitud relva, tulirelva olulise osa või laskemoona suhtes on tolliformaalsused lõpetatud, loetakse eriluba kehtetuks, olenemata selle kehtivusajast.
 
-(3) Eriloal märgitud andmete muutumisel on eriloa omaja kohustatud esitama Politsei- ja Piirivalveametile kirjaliku põhjendatud taotluse ja asjasse puutuvad dokumendid eriloa muutmiseks.
+(3) Eriloal märgitud andmete muutumisel on eriloa omaja kohustatud esitama Politsei- ja Piirivalveametile põhjendatud taotluse ja asjasse puutuvad dokumendid eriloa muutmiseks.
 
 (4) Eriluba muudetakse või pikendatakse vastavalt taotleja avaldusele, kui taotlus esitatakse enne eriloa kehtivusaja lõppu. Eriloa pikendamise korral ei või eriloa kogu kehtivuse tähtaeg ületada käesoleva paragrahvi lõikes 1 sätestatud tähtaega.
 
