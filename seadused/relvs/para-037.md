@@ -4,7 +4,7 @@
 
 (2) Soetamisloa või relvaloa taotleja on kohustatud esitama:
 
-- 1) kirjaliku avalduse, põhjendades selles relvade vajalikkust ja näidates soetada soovitavate relvade otstarbe, margi või liigi ja koguse;
+- 1) taotluse, põhjendades selles relva vajalikkust ning märkides taotleja ees- ja perekonnanime ning isikukoodi või juriidilise isiku nime ja registrikoodi, kontaktandmed ning soetada soovitava relva hoiukoha, otstarbe, liigi ja koguse;
 
 - 1¹) relvaluba või soetamisluba taotleva äriühingu aktsionäride, osanike, nõukogu või juhatuse liikmete ning juriidilise isiku juhtimise üle valitsevat mõju omavate muude isikute nimekirja, kus on märgitud füüsilise isiku ees- ja perekonnanimi, kodakondsus, isikukood, selle puudumisel sünniaeg ja elukoht ning juriidilise isiku täielik nimi, asukoht ja äriregistrikood;
 

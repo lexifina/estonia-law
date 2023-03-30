@@ -2,11 +2,7 @@
 
 (1) Relva soetamine kollektsiooni jaoks toimub käesoleva seaduse §-s 32 sätestatud soetamisloa alusel. Soetamisloa väljastamise aluseks on kollektsioneerimisluba. Padruni soetamine kollektsiooni jaoks toimub kollektsioneerimisloa alusel.
 
-(2) Soetamisloa taotlemise avaldus esitatakse Politsei- ja Piirivalveametile. Avalduses näidatakse soetatava relva liik ja mark ning registreeritud relva korral ka selle markeering. Avaldusele lisatakse:
-
-- 1) kollektsioneerimisluba, mis tagastatakse loa omajale.
-
-- 2) [Kehtetu]
+(2) Soetamisloa taotlemisel esitatakse Politsei- ja Piirivalveametile taotlus, milles märgitakse taotleja ees- ja perekonnanimi ning isikukood või juriidilise isiku nimi ja registrikood ning soetatava relva liik, mark, mudel, kaliiber ja markeering.
 
 (2¹) Enne avalduse esitamist peab taotleja tasuma riigilõivu.
 

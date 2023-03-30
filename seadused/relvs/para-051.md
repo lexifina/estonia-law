@@ -10,6 +10,6 @@
 
 - 1) kanda relva töö- või teenistuskohustuste või spordiga tegelemise välisel ajal, välja arvatud juhul, kui sellekohane luba on vormistatud juriidilise isiku otsusega;
 
-- 2) anda relva või relvakandmisluba kõrvalisele isikule.
+- 2) anda relva kõrvalisele isikule.
 
 (5) Relva kaotamisest, hävimisest või muul viisil valdusest väljaminekust on relva kandev töötaja või laskespordiklubi liige kohustatud viivitamata teatama politseile ja relva väljastanud isikule või asutusele.

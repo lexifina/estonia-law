@@ -2,13 +2,31 @@
 
 (1) Relva- ja padrunikollektsioon (edaspidi kollektsioon) on relvade, tulirelva oluliste osade, piiratud käibega padrunisalvede või padrunite korrastatud kogum, mida säilitatakse ajaloolistel, kultuurilistel, teaduslikel, tehnilistel, hariduslikel või kultuuripärandiga seotud eesmärkidel.
 
-(2) Kui see ei ohusta riigi julgeolekut ega avalikku korda, võib kollektsiooni asutada ja seda pidada Politsei- ja Piirivalveameti väljastatud relva- ja padrunikollektsioneerimisloa (edaspidi kollektsioneerimisluba) alusel:
+(2) Kui see ei ohusta riigi julgeolekut ega avalikku korda, võib kollektsiooni asutada ja seda pidada Politsei- ja Piirivalveameti väljastatud kollektsioneerimisloa alusel:
 
 - 1) füüsiline isik, kes on vähemalt 18-aastane Eesti kodanik või teise Euroopa Liidu või Põhja-Atlandi Lepingu Organisatsiooni (edaspidi NATO) liikmesriigi kodanik, kellel on Eesti elamisluba või kes elab Eestis elamisõiguse alusel;
 
 - 2) Eestis registreeritud juriidiline isik, kelle aktsionär või osanik, nõukogu või juhatuse liige või juriidilise isiku juhtimise üle valitsevat mõju omav muu isik on Eesti või teise Euroopa Liidu või NATO liikmesriigi kodanik.
 
-(2¹) Kollektsioneerimisloa vormi kehtestab valdkonna eest vastutav minister määrusega.
+(2¹) [Kehtetu]
+
+(2²) Kollektsioneerimisloale kantakse järgmised andmed:
+
+- 1) loa omaja ees- ja perekonnanimi ning isikukood või juriidilise isiku nimi ja registrikood;
+
+- 2) kollektsiooni pidaja elu- või asukoha aadress;
+
+- 3) relvahoidla aadress;
+
+- 4) kollektsioneeritava relva või laskemoona liik, mark, mudel, kaliiber ja markeering;
+
+- 5) relva isiku nimele registreerimise kuupäev;
+
+- 6) loa väljaandja;
+
+- 7) loa väljaandmise kuupäev;
+
+- 8) loa kehtivuse lõppkuupäev.
 
 (3) Kollektsioneerida on lubatud kõiki relvi ja padruneid, samuti tulirelva olulisi osi ning kollektsioneeritava relva juurde kuuluvaid piiratud käibega padrunisalvi, helisummuteid, lasersihikuid ning öösihikuid, välja arvatud:
 

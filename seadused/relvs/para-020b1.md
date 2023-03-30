@@ -18,7 +18,7 @@
 
 - 1) kellele väljastatud relvaloale on märgitud käesoleva seaduse § 28 lõike 1 punktis 2¹ või 6 või § 31 lõike 1 punktis 2¹, 3 või 7 nimetatud otstarve;
 
-- 2) kellele on käesoleva seaduse alusel väljastatud relva- ja padrunikollektsioneerimisluba;
+- 2) kellele on käesoleva seaduse alusel väljastatud kollektsioneerimisluba;
 
 - 3) kellele on Kaitseliidu seaduse alusel väljastatud relvaluba tulirelvale, millele sobib kinnitamiseks piiratud käibega padrunisalv;
 

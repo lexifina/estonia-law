@@ -2,11 +2,13 @@
 
 (1) Relvade või laskemoona müügi tegevusluba omav isik on kohustatud:
 
-- 1) nõudma relva ostjalt isikut tõendava dokumendi ja käesoleva seaduse või Kaitseliidu seaduse alusel väljastatud seda liiki relva soetamisloa esitamist ning laskemoona või piiratud käibega padrunisalve ostjalt isikut tõendava dokumendi ja käesoleva seaduse või Kaitseliidu seaduse alusel väljastatud relvaloa esitamist;
+- 1) nõudma relva soetajalt isikut tõendava dokumendi esitamist ja kontrollima käesoleva seaduse või Kaitseliidu seaduse alusel väljastatud seda liiki relva soetamisloa olemasolu ning nõudma laskemoona või piiratud käibega padrunisalve soetajalt isikut tõendava dokumendi ja Kaitseliidu seaduse alusel väljastatud relvaloa esitamist;
 
-- 1¹) nõudma relva või laskemoona soetavalt välismaalaselt isikut tõendava dokumendi ja käesoleva seaduse § 30 lõikes 3 või 4 sätestatud dokumendi esitamist;
+- 1¹) nõudma relva soetavalt välismaalaselt isikut tõendava dokumendi ja käesoleva seaduse § 30 lõikes 3 sätestatud dokumendi esitamist;
 
-- 2) nõudma komisjonimüügile antava relva puhul selle võõrandamisluba;
+- 1²) nõudma laskemoona soetavalt välismaalaselt isikut tõendava dokumendi ja käesoleva seaduse § 59 lõikes 4 või § 62⁴ lõike 1 punktis 1, 2 või 3 sätestatud loa esitamist;
+
+- 2) veenduma komisjonimüüki antava relva võõrandamise loa olemasolus;
 
 - 3) teatama võõrandamisloa alusel müüki võetud relvast Politsei- ja Piirivalveametile kolme tööpäeva jooksul, arvates relva müüki võtmise päevast;
 
@@ -20,7 +22,7 @@
 
 (2) On keelatud:
 
-- 1) müüa relva isikule, kes ei esita oma isikut tõendavat dokumenti ja antud liiki relva soetamisluba;
+- 1) müüa relva või laskemoona isikule, kes ei esita oma isikut tõendavat dokumenti ja kellel ei ole relva soetamiseks seda liiki relva soetamisluba või laskemoona soetamiseks relvaluba;
 
 - 2) müüa piiramata tsiviilkäibega relva alla 18 aasta vanusele isikule;
 

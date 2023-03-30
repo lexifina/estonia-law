@@ -8,19 +8,41 @@
 
 - 2) relva liik, mark, kaliiber ja markeering;
 
-- 3) relvaloa number, väljastamise ja kehtivuse aeg;
+- 3) [Kehtetu]
 
 - 4) milleks taotlus esitatakse (võõrandamine, ümbertegemine, laskekõlbmatuks muutmine, lammutamine);
 
 - 5) loa realiseerimise viis (kellele ja mil viisil relv võõrandatakse, millises ulatuses relv ümber tehakse, kes relva ümber teeb, laskekõlbmatuks muudab või lammutab).
 
-(2¹) Päritud, leitud, ühisomandis olnud või teises riigis laskekõlbmatuks muudetud relva korral märgitakse loa taotlemise avalduses:
+(2¹) Päritud, leitud, ühisomandis olnud või teises riigis laskekõlbmatuks või akustiliseks muudetud relva puhul märgitakse loataotluses:
 
-- 1) omaniku või valdaja andmed, sealhulgas füüsilise isiku ees- ja perekonnanimi, isikukood, elukoht ja telefoninumber, juriidilise isiku puhul nimi, registrikood või registreerimisnumber, aadress ja telefoninumber;
+- 1) omaniku või valdaja andmed, sealhulgas füüsilise isiku ees- ja perekonnanimi, isikukood, elukoht ja telefoninumber või juriidilise isiku nimi, registrikood ja kontaktandmed;
 
-- 2) relva liik, mark, kaliiber ja markeering;
+- 2) relva liik, mark, mudel, kaliiber ja markeering;
 
-- 3) teises riigis laskekõlbmatu relva kohta välja antud tõendi koopia selle olemasolul.
+- 3) teises riigis laskekõlbmatu või akustilise relva kohta väljaantud tõendi koopia selle olemasolul.
+
+(2²) Loale kantakse järgmised andmed:
+
+- 1) loa omaja ees- ja perekonnanimi ning isikukood või juriidilise isiku nimi ja registrikood;
+
+- 2) juriidilise isiku vastutava isiku nimi ja isikukood;
+
+- 3) loa väljaandmise eesmärk;
+
+- 4) relva liik, mark, mudel, kaliiber ja markeering;
+
+- 5) laskemoona kaliiber ja kogus;
+
+- 6) relva ümbertegeva, lammutava, laskekõlbmatuks muutva või laskekõlbmatusnõuetele vastavust tuvastava isiku andmed;
+
+- 7) eritingimused;
+
+- 8) loa väljaandja;
+
+- 9) loa väljaandmise kuupäev;
+
+- 10) loa kehtivuse lõppkuupäev.
 
 (3) Relvaloa puudumise korral lisatakse avaldusele relva omamise seaduslikkust tõendav dokument, mis tagastatakse pärast kontrollimist loa taotlejale.
 
@@ -36,10 +58,10 @@
 
 (9) Relva võõrandamise luba ei piira relva komisjonimüügiks vajaminevat aega.
 
-(10) Relvade müügi tegevusloa omajal on õigus komisjonimüüki antud relv ühe kuu möödudes omanikule tagastada. Sel juhul teeb müüja loale märke relva tagastamise kohta ja teatab sellest kirjalikult kolme tööpäeva jooksul Politsei- ja Piirivalveametile.
+(10) Kui relv soovitakse anda komisjonimüüki, tuleb selleks taotleda Politsei- ja Piirivalveametilt relva võõrandamise luba. Relva komisjonimüüki võtmisel teavitab tegevusloa omaja sellest Politsei- ja Piirivalveametit, kes teeb teenistus- ja tsiviilrelvade registrisse kande. Relvaomanik võib võtta komisjonimüüki antud relva tagasi, esitades taotluse Politsei- ja Piirivalveametile, kes teeb selle kohta teenistus- ja tsiviilrelvade registrisse kande ning teavitab sellest tegevusloa omajat.
 
-(11) Kui relvaluba tunnistatakse kehtetuks ajal, millal relv on antud müüki või ümbertegemisele, annab relva Politsei- ja Piirivalveametile üle relva müüja või ümbertegija.
+(11) Kui relvaluba tunnistatakse kehtetuks relva ümbertegemise ajal, annab relva Politsei- ja Piirivalveametile üle relva ümbertegija.
 
-(12) Pärast tehingu sooritamist tehakse loale sellekohane märge ja luba tagastatakse viie tööpäeva jooksul Politsei- ja Piirivalveametile ning see on teenistus- ja tsiviilrelvade registrisse vastava märke tegemise aluseks.
+(12) Pärast tehingu sooritamist teeb tegevusloa omaja selle kohta kande teenistus- ja tsiviilrelvade registrisse ning teavitab sellest Politsei- ja Piirivalveametit.
 
-(13) Loa vormi kehtestab valdkonna eest vastutav minister määrusega.
+(13) [Kehtetu]

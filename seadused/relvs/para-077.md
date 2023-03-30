@@ -10,4 +10,4 @@
 
 (4) Relva ümbertegemise loal näidatakse, millises ulatuses on relva ümbertegemine lubatud.
 
-(5) Kui relva ümbertegemisel asendati relva oluline osa, millel on relva number, tuleb sellest teatada Politsei- ja Piirivalveametile.
+(5) Kui relva ümbertegemisel asendati relva oluline osa, millel on relva markeering, tuleb sellest teatada Politsei- ja Piirivalveametile.

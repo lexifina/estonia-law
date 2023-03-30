@@ -48,15 +48,15 @@
 
 - 2) loa omaja ei vasta enam käesoleva seadusega kehtestatud nõuetele või kui esineb käesoleva seaduse § 36 lõike 1 punktis 1–7, 9 või 10 või § 40 lõikes 1 nimetatud asjaolu;
 
-- 3) relv kuulub erikonfiskeerimisele;
+- 3) [Kehtetu]
 
 - 4) loa omaja on surnud või teadmata kadunuks tunnistatud;
 
-- 5) relv on kaotsi läinud või hävinud;
+- 5) [Kehtetu]
 
-- 6) relv on muutunud kasutamiskõlbmatuks määral, mis ei võimalda selle taastamist, või kui relvaomanik või -valdaja ei soovi relva taastada;
+- 6) [Kehtetu]
 
-- 7) soetamisluba või relvaluba on kaotsi läinud või hävinud;
+- 7) [Kehtetu]
 
 - 8) juriidiline isik on lõppenud või asutus on likvideeritud;
 

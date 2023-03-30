@@ -6,7 +6,7 @@
 
 - 1) taotleja nimi, kontaktandmed, füüsilise isiku isikukood või sünniaeg või juriidilise isiku registrikood;
 
-- 2) relva, tulirelva olulise osa ja laskemoona kirjeldus, relvade ja laskemoona korral ka liik, mark, markeering ja kaliiber, registreeritud relva veo korral relva number ning relva omaniku nimi, relva väljaveo korral relva number;
+- 2) relva, tulirelva olulise osa ja laskemoona liik, mark, mudel ja kaliiber, registreeritud relva ajutise sisse- või väljaveo korral ka relva number ja relvaomaniku nimi ning relva ajutise sisse- või väljaveo korral relva number;
 
 - 3) relva, tulirelva olulise osa ja laskemoona kogus;
 
