@@ -34,7 +34,7 @@
 
 - 3) Kaitseväe tõendi, mis tõendab isiku määramist sõjaaja ametikohale.
 
-(2) Füüsilise isiku relvaluba annab selle omajale õiguse käidelda relvaloale kantud relva või sama liiki relva ja selle laskemoona ning helisummutit ja lasersihikut käesoleva seaduse ning selle alusel kehtestatud õigusaktidega sätestatud tingimustel ja korras. Relvaluba, millele on kantud vaid relva liik, annab selle omajale õiguse soetada relva kasutusse andmise üleandmise-vastuvõtmise akti alusel kasutusse võetud relva laskemoona.
+(2) Füüsilise isiku relvaluba annab selle omajale õiguse käidelda relvaloale kantud relva või sama liiki relva ja selle laskemoona ning helisummutit, lasersihikut ja öösihikut käesoleva seaduse ning selle alusel kehtestatud õigusaktidega sätestatud tingimustel ja korras. Relvaluba, millele on kantud vaid relva liik, annab selle omajale õiguse soetada relva kasutusse andmise üleandmise-vastuvõtmise akti alusel kasutusse võetud relva laskemoona.
 
 (2¹) Füüsilise isiku relvaloale kantakse järgmised andmed:
 
@@ -68,11 +68,11 @@
 
 (6) Juriidilise isiku relvaluba annab selle omajale käesoleva seaduse ja selle alusel antud õigusaktidega kehtestatud korras ja tingimustel õiguse:
 
-- 1) soetada vastav laskemoon, helisummuti ja piiratud käibega padrunisalv;
+- 1) soetada vastav laskemoon, helisummuti, öösihik ja piiratud käibega padrunisalv;
 
-- 2) hoida ja edasi toimetada (vedada) relva, helisummutit, laskemoona ja piiratud käibega padrunisalve;
+- 2) hoida ja edasi toimetada (vedada) relva, helisummutit, öösihikut, laskemoona ja piiratud käibega padrunisalve;
 
-- 3) anda relva, helisummutit, laskemoona ja piiratud käibega padrunisalve oma töötajale, laskespordiklubi liikmele või käesoleva seaduse § 31 lõike 5¹ punktides 1 ja 2 nimetatud isikule kandmiseks ja edasi toimetamiseks.
+- 3) anda relva, helisummutit, öösihikut, laskemoona ja piiratud käibega padrunisalve oma töötajale, laskespordiklubi liikmele või käesoleva seaduse § 31 lõike 5¹ punktides 1 ja 2 nimetatud isikule kandmiseks ja edasi toimetamiseks.
 
 (6¹) Juriidilise isiku relvaloale kantakse järgmised andmed:
 

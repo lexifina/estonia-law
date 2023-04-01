@@ -32,4 +32,6 @@
 
 (4) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud juhul või punktides 2–6 nimetatud tegevusaladel tegutsemise korral nõuab registreeringu andja jäätmeloa taotlemist, kui isiku tegevus vajab keskkonnaohu tõttu täiendavate nõuete või meetmete määramist jäätmeloaga.
 
-(5) Kui vahendajana või edasimüüjana tegutseb käesoleva seaduse § 23 lõikes 3 nimetatud tootjate ühendus, siis tema tegevus registreeritakse käesolevas seaduses nimetatud probleemtooteregistris.
+(5) Kui probleemtoodetest tekkinud jäätmete kogujana, vahendajana või edasimüüjana tegutseb käesoleva seaduse § 23 lõikes 3 nimetatud tootjate ühendus, siis tema tegevus registreeritakse käesolevas seaduses nimetatud probleemtooteregistris.
+
+(6) Valdkonna eest vastutav minister võib kehtestada määrusega teatud liiki ja koguses tavajäätmete taaskasutamise või tekkekohas kõrvaldamise nõuded, millele vastava käitlemise korral registreerimise kohustust ei ole.

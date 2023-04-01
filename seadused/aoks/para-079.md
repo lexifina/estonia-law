@@ -11,3 +11,5 @@
 (5) Õhusaasteluba ei nõuta isikult, kellele õigus asjakohaseks tegevuseks on antud keskkonnakompleksloaga.
 
 (6) Õhusaasteloa kohustusega paikse heiteallika käitaja peab enne vastava heiteallika ehitusloa taotlemist omama õhusaasteluba.
+
+(7) Kui käitise tegevus põhjustab väheolulist mõju käesoleva seaduse § 19¹ tähenduses, ei vaadata käitise kohta esitatud õhusaasteloa taotlust läbi avatud menetluses.

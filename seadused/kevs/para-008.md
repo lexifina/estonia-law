@@ -10,7 +10,7 @@
 
 - 2¹) keskkonnaseadustiku üldosa seaduse § 41 lõike 1 punktides 1 ja 3 nimetatud keskkonnaluba nõudvad tegevused;
 
-- 2²) veeseaduse § 195 lõikes 2 nimetatud registreeritud veekeskkonnariskiga tegevused;
+- 2²) veeseaduse § 196 lõikes 2 nimetatud registreeritud veekeskkonnariskiga tegevused;
 
 - 2³) jäätmeseaduse § 98⁷ lõikes 2 nimetatud registreeritud jäätmekäitleja tegevused.
 

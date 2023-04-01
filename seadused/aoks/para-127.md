@@ -1,6 +1,6 @@
 # § 127. Õhusaasteloa või keskkonnakompleksloa omaja välisõhu saastamisega seotud aastaaruanne
 
-(1) Õhusaasteloa või keskkonnakompleksloa omaja esitab loa andjale välisõhu saastamisega seotud aastaaruande, mis peab sisaldama:
+(1) Õhusaasteloa või keskkonnakompleksloa omaja esitab käesoleva paragrahvi lõike 2 alusel antud määruses sätestatud asutusele keskkonnaotsuste infosüsteemi kaudu välisõhu saastamisega seotud aastaaruande, mis peab sisaldama:
 
 - 1) andmeid kütuse- ja energiakulu kohta ning keskkonnakompleksloa kohustuslase korral ka toormekulu ja toodangu koguse kohta aruandluseks määratud tegevusalade kaupa;
 

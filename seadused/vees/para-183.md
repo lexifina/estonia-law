@@ -12,6 +12,12 @@
 
 (6) Käesoleva seaduse § 86 lõike 4 alusel kehtestatud joogiveehaardesse kuuluval paisjärvel ja tehisjärvel on keelatud sisepõlemismootoriga sõidukite kasutamine.
 
+(6¹) Käesoleva paragrahvi lõikes 6 sätestatud keeld ei kehti:
+
+- 1) hädaolukorra ja selle ohu korral, päästesündmuse lahendamisel, otsingu- ja päästetööl ning veekogu korrashoiutööde tegemisel;
+
+- 2) käesoleva seaduse § 86 lõike 4 alusel kehtestatud joogiveehaardesse kuuluval üle 100-hektarilise pindalaga paisjärvel ja tehisjärvel, kus on lubatud sisepõlemismootoriga veesõiduki kasutamine üksnes veekogu omaniku või valdaja loal veespordi ja virgestuse turvalisuse tagamiseks.
+
 (7) Avalikel ja avalikult kasutatavatel siseveekogudel, välja arvatud laevatatavad veekogud, veesõidukite hoidmise ja kasutamise nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Avalikel ja avalikult kasutatavatel siseveekogudel, välja arvatud laevatatavad veekogud, veesõidukite sõidukiiruse kontrollimisel kiirusmõõturi ja kiirusmõõtesüsteemi mõõteprotseduurile ning mõõtetulemuste töötlemisele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
