@@ -32,7 +32,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 13) sotsiaalteenuste ja -toetuste andmeregistri vastutavale töötlejale ning valla- või linnavalitsusele sotsiaalhoolekande seaduse §-s 15¹ sätestatud ülesande täitmiseks ja isikule toetuse määramiseks või muu materiaalse abi osutamiseks;
 
-- 14) Haigekassale sotsiaalmaksu maksja, kindlustatud isiku ja kindlustuskaitset taotleva isiku kohta või kindlustuskaitse kehtivuse kontrollimiseks;
+- 14) Tervisekassale sotsiaalmaksu maksja, kindlustatud isiku ja kindlustuskaitset taotleva isiku kohta või kindlustuskaitse kehtivuse kontrollimiseks;
 
 - 15) [Kehtetu]
 
@@ -132,7 +132,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 53¹) Riigi Kaitseinvesteeringute Keskusele riigikaitseseaduse alusel ühekordse riigikaitseülesande andmiseks ja teatavaks tegemiseks, asja sundkasutusse võtmiseks ja sundvõõrandamiseks ning nende teatavaks tegemiseks, samuti nende täitmise tagamiseks ja järelevalve teostamiseks;
 
-- 54) Kaitseväele kaitseväeteenistuse seaduses ja riigikaitseseaduses nimetatud reservis oleva isiku kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve teostamiseks, riigikaitseseaduse alusel ühekordse töökohustuse panemiseks, selle täitmise tagamiseks ja järelevalve teostamiseks, ning Kaitseväe korralduse seaduses sätestatud kaitseväeluure teostamiseks;
+- 54) Kaitseväele kaitseväeteenistuse seaduses nimetatud reservis oleva isiku kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve teostamiseks, riigikaitseseaduse alusel ühekordse töökohustuse panemiseks, selle täitmise tagamiseks ja järelevalve teostamiseks, ning Kaitseväe korralduse seaduses sätestatud kaitseväeluure teostamiseks;
 
 - 55) riigikaitseseaduse § 51¹ lõikes 1 ja hädaolukorra seaduse § 26 lõikes 1 nimetatud isikule või asutusele ühekordse töökohustuse või eriolukorra töökohustuse panemise otsustamiseks;
 
