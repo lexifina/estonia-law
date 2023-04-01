@@ -18,4 +18,4 @@
 
 (4) Tulumaksuseaduse § 5 lõike 1 punktis 1 sätestatud maksumaksja elukohajärgse kohaliku omavalitsuse üksuse tulumaksu osa arvutamisel käsitatakse füüsilise isiku maksustatava tuluna ettevõtluskontole laekunud summat, mida on vähendatud ettevõtlustulu maksu sotsiaalmaksu osa võrra.
 
-(5) Maksu- ja Tolliamet edastab maksukohustuslaste registris olevad andmed pensioniregistri pidajale, Eesti Haigekassale ja Sotsiaalkindlustusametile sotsiaalmaksuseaduse § 11 ja kogumispensionide seaduse § 12 sätestatu kohaselt.
+(5) Maksu- ja Tolliamet edastab maksukohustuslaste registris olevad andmed pensioniregistri pidajale, Tervisekassale ja Sotsiaalkindlustusametile sotsiaalmaksuseaduse § 11 ja kogumispensionide seaduse § 12 sätestatu kohaselt.

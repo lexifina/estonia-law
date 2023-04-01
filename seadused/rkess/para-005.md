@@ -12,7 +12,7 @@
 
 - 4) rakkude, kudede ja elundite hankijad ja käitlejad;
 
-- 5) Eesti Haigekassa;
+- 5) Tervisekassa;
 
 - 6) Ravimiamet;
 

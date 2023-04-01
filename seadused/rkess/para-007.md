@@ -1,6 +1,6 @@
 # § 7. Riiklik siirdamisasutus
 
-(1) Riikliku siirdamisasutuse ülesannete täitmise tagab Eesti Haigekassa, kes võib selleks sõlmida halduslepingu siirdamiskeskusega, lähtudes halduskoostöö seaduses sätestatud tingimustest.
+(1) Riikliku siirdamisasutuse ülesannete täitmise tagab Tervisekassa, kes võib selleks sõlmida halduslepingu siirdamiskeskusega, lähtudes halduskoostöö seaduses sätestatud tingimustest.
 
 (2) Riiklik siirdamisasutus täidab järgmisi ülesandeid:
 

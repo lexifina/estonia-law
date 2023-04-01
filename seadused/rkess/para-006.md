@@ -1,6 +1,6 @@
 # § 6. Siirdamisnõukogu
 
-(1) Siirdamisnõukogu on valdkonna eest vastutava ministri moodustatud sõltumatu nõuandev komisjon, mille liikmeteks on rakkude, kudede ja elundite hankijad, käitlejad ja siirdajad ning Eesti Haigekassa, Terviseameti, Ravimiameti, Sotsiaalministeeriumi, patsientide esindusorganisatsioonide ja asjaomaste erialaorganisatsioonide esindajad.
+(1) Siirdamisnõukogu on valdkonna eest vastutava ministri moodustatud sõltumatu nõuandev komisjon, mille liikmeteks on rakkude, kudede ja elundite hankijad, käitlejad ja siirdajad ning Tervisekassa, Terviseameti, Ravimiameti, Sotsiaalministeeriumi, patsientide esindusorganisatsioonide ja asjaomaste erialaorganisatsioonide esindajad.
 
 (2) Siirdamisnõukogu ülesanne on teha ettepanekuid asjaomastele organisatsioonidele:
 
