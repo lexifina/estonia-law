@@ -8,11 +8,13 @@
 
 (2) Hindamisaruande võib koostada käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõuet järgimata, kui:
 
-- 1) hariliku väärtuse on hinnanud Maa-amet maakatastriseaduse § 9 lõike 2¹ alusel peetavas tehingute andmebaasis sisalduvate tehinguandmete ja turuanalüüsi alusel, lähtudes maa hindamise seaduse, looduskaitseseaduse või muu asjakohase seaduse alusel kinnitatud metoodikast;
+- 1) hariliku väärtuse on hinnanud Maa-amet;
 
-- 2) harilikku väärtust ei ole võimalik hinnata aktiivse turu puudumise või võrdlusandmete ebapiisavuse tõttu, selle kohta on vastava kutsetunnistusega hindaja kirjalik kinnitus ning võõrandamise tasus lepitakse kokku muudel põhjendatud alustel;
+- 2) harilikku väärtust ei ole võimalik hinnata aktiivse turu puudumise tõttu ja võõrandamise tasus lepitakse kokku muudel põhjendatud alustel;
 
-- 3) vastav erisus tuleneb õigusaktist.
+- 3) kinnisasja tasuta või alla hariliku väärtuse võõrandamise otsuses on sätestatud, et käesoleva seaduse § 33 lõigetes 3 ja 3¹ nimetatud hüvitist ei tule tasuda sama paragrahvi lõike 10 punktide 1 ja 2 alusel;
+
+- 4) vastav erisus tuleneb õigusaktist.
 
 (3) Võõrandatava vallasasja hariliku väärtuse hindamise viisi otsustab riigivara valitseja.
 

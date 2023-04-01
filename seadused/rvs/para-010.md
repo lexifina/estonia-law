@@ -4,7 +4,7 @@
 
 - 1) riigivõimu teostamiseks;
 
-- 2) muul riigivara valitseja poolt määratud avalikul eesmärgil;
+- 2) muul riigivara valitseja poolt määratud ja seadusest tuleneval avalikul eesmärgil;
 
 - 3) tulu saamiseks;
 
@@ -23,3 +23,5 @@
 (6) Riigivara valitseja on kohustatud määrama enda valitsemisel oleva vara valitsemise eesmärgi, lähtudes käesoleva paragrahvi lõigetes 1 ja 2 sätestatust.
 
 (7) Riigivara valitseja on kohustatud korraldama talle mittevajaliku riigivara üleandmise teisele riigivara valitsejale, kellele see riigivara on vajalik, või korraldama selle võõrandamise või hävitamise või esitama ettepaneku selliste toimingute tegemiseks.
+
+(8) Riigi maareservina säilitatakse maa, millel on riigivõimu teostamise, riigi või kohaliku omavalitsuse avalike eesmärkide täitmise või tulu saamise potentsiaal. Riigi maareservi säilitamise põhimõtted ja maa maareservi arvamise korra kehtestab Vabariigi Valitsus määrusega.

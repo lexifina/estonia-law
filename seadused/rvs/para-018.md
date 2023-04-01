@@ -4,9 +4,9 @@
 
 (2) Riigivara võib kasutamiseks anda turupõhisest kasutustasust madalama tasu eest või tasuta, kui vara on vajalik:
 
-- 1) kohaliku omavalitsuse üksusele tema seadusest tulenevate ülesannete täitmiseks;
+- 1) kohaliku omavalitsuse üksusele tema seadusest tulenevate ülesannete täitmiseks, sealhulgas kogukonna ühistegevuseks;
 
-- 2) hoonestusõigusega koormamiseks kohaliku omavalitsuse üksuse kasuks käesoleva seaduse §-s 74¹ nimetatud juhul;
+- 2) [Kehtetu]
 
 - 3) avalik-õiguslikule juriidilisele isikule tema seaduses sätestatud ülesannete täitmiseks;
 

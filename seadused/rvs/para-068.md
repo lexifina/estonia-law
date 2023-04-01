@@ -28,7 +28,7 @@
 
 (5) Avaliku enampakkumise tulemuste kinnitamisel tuuakse otsuses välja enampakkumise võitja nimi ja pakkumissumma. Kui tagatisrahaks oli määratud vähemalt viis protsenti pakkumise alghinnast, siis tuuakse otsuses välja ka paremuselt teise pakkumise teinud isiku nimi ja pakkumissumma.
 
-(6) Käesoleva seaduse § 66 lõigetes 6 ja 7 sätestatud alustel kinnitab otsustaja enampakkumise tulemused nendes paragrahvides nimetatud õigustatud isikute kasuks.
+(6) Käesoleva seaduse § 66 lõigetes 6 ja 7 sätestatud alustel kinnitab otsustaja enampakkumise tulemused nendes lõigetes nimetatud õigustatud isikute kasuks.
 
 (7) Käesoleva seaduse § 66 lõikes 8 sätestatud juhul on otsustajal õigus tunnistada õigustatud isiku kasuks langetatud tulemuste kinnitamise otsus kehtetuks ja kinnitada tulemused enampakkumisel kõrgeima pakkumise teinud isiku kasuks.
 

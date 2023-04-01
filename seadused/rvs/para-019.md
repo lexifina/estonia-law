@@ -1,6 +1,6 @@
 # § 19. Kasutamiseks andmise otsustamine
 
-(1) Riigivara kasutamiseks andmise otsustab riigivara valitseja.
+(1) Riigivara kasutamiseks andmise otsustab riigivara valitseja või tema volitatud asutus.
 
 (1¹) Avalikult kasutatava riigitee ja selle teenindamiseks vajaliku maa kasutamiseks andmise tehnovõrgu või -rajatise või muu ehitise ehitamiseks otsustab Majandus- ja Kommunikatsiooniministeerium või tema volitusel Transpordiamet.
 
@@ -20,6 +20,6 @@
 
 - 2) vallasasja puhul, mille harilik väärtus on alla 30 000 euro.
 
-(5) Käesoleva paragrahvi lõike 2 punktides 1 ja 2 nimetatud Vabariigi Valitsuse nõusolekut ei ole vaja eluruumi kasutusse andmisel ega käesoleva seaduse § 18¹ lõike 2 punktides 4−5 sätestatud juhtudel.
+(5) Käesoleva paragrahvi lõikes 2 nimetatud juhtudel ei ole Vabariigi Valitsuse nõusolekut vaja eluruumi kasutusse andmisel, kohaliku omavalitsuse üksusele seadusest tulenevate ülesannete täitmiseks riigivara kasutamiseks andmisel ega käesoleva seaduse § 18¹ lõike 2 punktides 4 ja 5 sätestatud juhtudel.
 
 (6) [Kehtetu]

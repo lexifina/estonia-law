@@ -1,6 +1,6 @@
 # § 37. Võõrandamise otsustamine
 
-(1) Riigivara võõrandamise otsustab riigivara valitseja.
+(1) Riigivara võõrandamise otsustab riigivara valitseja või tema volitatud asutus.
 
 (2) Üksnes Vabariigi Valitsuse nõusolekul võib minister või riigisekretär otsustada kinnisasja või piiratud asjaõiguse võõrandamise järgmistel juhtudel:
 
@@ -36,7 +36,9 @@
 
 - 5) [Kehtetu]
 
-- 6) kinnisasi võõrandatakse ümberkruntimispiirkonnas maakorraldusseaduse alusel.
+- 6) kinnisasi võõrandatakse ümberkruntimispiirkonnas maakorraldusseaduse alusel;
+
+- 7) kinnisasi võõrandatakse kohaliku omavalitsuse üksusele.
 
 (5) Vabariigi Valitsusel on õigus määrata sellise valitsusasutuste valitsemisel oleva riigivara liigid või väärtus, mille võõrandamise otsustab igal üksikjuhul Vabariigi Valitsus.
 
