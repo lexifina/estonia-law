@@ -14,17 +14,17 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 6) teadmisvajadus – juurdepääsuvajadus teatavale riigisaladusele või salastatud välisteabele;
 
-- 7) juurdepääsuõigus – isiku õigus töödelda riigisaladust või salastatud välisteavet ametikohajärgselt või asutuse juhi otsuse, juurdepääsuloa või -sertifikaadi, tunnistajakaitse kaitseabinõude kohaldamise või uurimisasutuse, prokuratuuri või kohtu määruse alusel;
+- 7) juurdepääsuõigus – füüsilise isiku õigus töödelda riigisaladust või salastatud välisteavet ametikohajärgselt või asutuse juhi otsuse, juurdepääsuloa või -sertifikaadi alusel, tunnistajakaitse kaitseabinõude kohaldamisel või uurimisasutuse, prokuratuuri või kohtu määruse või julgeolekukontrolli teostava asutuse otsuse alusel;
 
 - 8) töötlemine – teabe või teabekandja koostamine, märgistamine, kogumine, hoidmine, säilitamine, vedamine, reprodutseerimine, edastamine, hävitamine, nendest väljavõtete tegemine, nendega tutvumine või muu teabe või teabekandjaga tehtav toiming, sõltumata toimingu teostamise viisist või kasutatavatest vahenditest;
 
-- 9) töötlussüsteem – infosüsteem, sealhulgas tehnilised vahendid, mida kasutatakse teabe elektrooniliseks töötlemiseks;
+- 9) töötlussüsteem – elektroonilise side võrk või infosüsteem, mida kasutatakse teabe elektrooniliseks töötlemiseks;
 
 - 10) elektrooniline teabeturve – riigisaladuse või salastatud välisteabe käideldavuse, salajasuse ja terviklikkuse tagamine töötlussüsteemis;
 
 - 11) töötlussüsteemi akrediteerimine – töötlussüsteemi elektroonilise teabeturbe nõuetele vastavuse hindamine;
 
-- 12) teenistusväline füüsiline isik – füüsiline isik, kes ei ole ametnik ega töötaja ametiasutuses, valitsusasutuse hallatava asutuse töötaja ega Eesti Panga töötaja;
+- 12) teenistusväline füüsiline isik – füüsiline isik, kes ei ole nimetatud, valitud või töölepingu alusel võetud riigi ametiasutuses või valitsusasutuse hallatavas riigiasutuses, Eesti Pangas või Kaitseliidus olevale ameti- või töökohale;
 
 - 13) riigi julgeoleku volitatud esindaja – Vabariigi Valitsuse määratud valitsusasutuse struktuuriüksus, mille ülesanne on salastatud välisteabe kaitse korraldamine ja kontroll;
 
