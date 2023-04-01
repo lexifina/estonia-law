@@ -1,6 +1,6 @@
 # § 4. Sõjahaudade arvestuse pidamine
 
-(1) Eestis ja välisriikides asuvate sõjahaudade arvestust peab Kaitseministeerium. Valdkonna eest vastutav minister kehtestab määrusega sõjahaudade nimekirja pidamise korra, milles nähakse ette nimekirja kantavad andmed, sõjahaua nimekirjast kustutamise kord ja sõjahaudade kohta andmete väljastamise kord. Kaitseministeeriumil on õigus volitada sõjahaudade arvestust pidama teist juriidilist isikut.
+(1) Eestis ja välisriikides asuvate sõjahaudade arvestust peab Kaitseministeerium või tema määratud asutus või volitatud isik. Valdkonna eest vastutav minister kehtestab määrusega sõjahaudade nimekirja pidamise korra, milles nähakse ette nimekirja kantavad andmed, sõjahaua nimekirjast kustutamise kord ja sõjahaudade kohta andmete väljastamise kord.
 
 (2) Kinnisasja omanik on kohustatud tema maalt leitud sõjahauast, samuti hauast, mille puhul on põhjendatud kahtlus, et tegemist on sõjahauaga, informeerima Kaitseministeeriumi viivitamata pärast sõjahaua leidmist.
 

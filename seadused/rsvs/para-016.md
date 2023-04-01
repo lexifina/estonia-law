@@ -8,7 +8,7 @@ Riigisaladuse kaitse tagatakse:
 
 - 3) riigisaladuse hoidmisega ebaseadusliku avalikuks tuleku eest;
 
-- 4) salajase ja täiesti salajase taseme riigisaladust sisaldavate teabekandjate olemasolu ja terviklikkuse iga-aastase kontrollimisega;
+- 4) teabekandjate olemasolu ja terviklikkuse perioodilise kontrollimisega;
 
 - 5) distsiplinaar-, väärteo- ja kriminaalvastutuse kohaldamisega riigisaladuse kaitse nõuete rikkumise eest;
 

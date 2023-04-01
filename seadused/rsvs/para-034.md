@@ -22,4 +22,4 @@
 
 (7) Julgeolekukontrolli teostav asutus teavitab viivitamata riigi julgeoleku volitatud esindajat salastatud välisteabe juurdepääsusertifikaati omava isiku juurdepääsuloa kehtivuse lõppemisest käesoleva paragrahvi lõike 1 punkti 3 või 4 alusel.
 
-(8) Kui isik töötab ametikohal, millel töötamise eeltingimuseks on riigisaladusele juurdepääsu õiguse omamine, või kandideerib sellisele ametikohale, ja isiku juurdepääsuluba tunnistatakse kehtetuks või tuvastatakse selle tühisus, siis lähtutakse käesoleva seaduse § 27 lõikest 3.
+(8) Kui isik töötab töö- või ametikohal, mille ülesannete täitmise eeltingimuseks on riigisaladusele juurdepääsu õiguse omamine, või kandideerib sellisele ametikohale, ja isiku juurdepääsuluba tunnistatakse kehtetuks või tuvastatakse selle tühisus, siis lähtutakse käesoleva seaduse § 27 lõikest 3.

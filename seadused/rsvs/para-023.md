@@ -4,7 +4,7 @@
 
 - 1) korraldab elektroonilist teabeturvet ja kontrollib selleks kehtestatud nõuete täitmist;
 
-- 2) korraldab ja kontrollib riigisaladuse kaitset välisesindustes ning väljaspool Eesti Vabariigi territooriumi asuvates Kaitseväe struktuuriüksustes ja allüksustes.
+- 2) korraldab ja kontrollib riigisaladuse kaitset välisesindustes.
 
 (2) Elektroonilise teabeturbe korraldamisel ja kontrollimisel Välisluureamet:
 
@@ -18,13 +18,13 @@
 
 - 5) teeb koostööd välisriikide ja rahvusvaheliste organisatsioonidega elektroonilise teabeturbe valdkonnas;
 
-- 6) korraldab ja kontrollib riigisaladuse kaitseks kasutatavate krüptomaterjalide töötlemist ning annab nende töötlemiseks juhiseid ja teavet;
+- 6) korraldab ja kontrollib riigisaladuse kaitseks kasutatavate krüptomaterjalide töötlemist ja töötlussüsteemide kiirgusturbe tagamist ning annab selleks juhiseid ja teavet;
 
 - 7) rakendab turvarikke või selle tekkimise ohu korral töötlussüsteemi kaitseks turvameetmeid;
 
 - 8) korraldab regulaarselt koolitust elektroonilise teabeturbe nõuetele vastavuse tagamiseks.
 
-(3) Välisesindustes ning väljaspool Eesti Vabariigi territooriumi asuvates Kaitseväe üksustes Välisluureamet:
+(3) Välisesindustes Välisluureamet:
 
 - 1) kontrollib riigisaladuse kaitse korralduse vastavust nõuetele ning füüsiliste isikute juurdepääsu riigisaladusele;
 
