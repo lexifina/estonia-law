@@ -1,8 +1,8 @@
-# § 46⁵. Haigekassa andmekogu põhimäärus
+# § 46⁵. Tervisekassa andmekogu põhimäärus
 
-(1) Haigekassa andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+(1) Tervisekassa andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Haigekassa andmekogu põhimääruses sätestatakse:
+(2) Tervisekassa andmekogu põhimääruses sätestatakse:
 
 - 1) andmekogu ülesehitus ja andmete täpsem koosseis;
 

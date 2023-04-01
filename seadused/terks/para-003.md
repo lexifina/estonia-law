@@ -1,6 +1,6 @@
-# § 3. Haigekassa kohustused oma ülesannete täitmisel
+# § 3. Tervisekassa kohustused oma ülesannete täitmisel
 
-Haigekassal on kohustus tulenevalt käesolevast seadusest, ravikindlustuse seadusest, ravimiseadusest, tervishoiuteenuste korraldamise seadusest, haigekassa põhikirjast ja muudest õigusaktidest täita järgmisi ülesandeid:
+Tervisekassal on kohustus tulenevalt käesolevast seadusest, ravikindlustuse seadusest, ravimiseadusest, tervishoiuteenuste korraldamise seadusest, Tervisekassa põhikirjast ja muudest õigusaktidest täita järgmisi ülesandeid:
 
 - 1) sõlmida lepinguid tervise edendamise, haiguste ennetamise ja tervishoiuteenuste eest tasumiseks ning muude ülesannete täitmiseks;
 
@@ -14,4 +14,4 @@ Haigekassal on kohustus tulenevalt käesolevast seadusest, ravikindlustuse seadu
 
 - 5) [Kehtetu]
 
-- 6) tagada kindlustatute tervislikku seisundit ja eraelu puudutavate andmete salastatus, mis on haigekassa töötajatele ja esindajatele teatavaks saanud seoses kutsekohustuste või lepinguliste õiguste teostamise ja kohustuste täitmisega, kui seaduses ei ole ette nähtud teisiti.
+- 6) tagada kindlustatute tervislikku seisundit ja eraelu puudutavate andmete salastatus, mis on Tervisekassa töötajatele ja esindajatele teatavaks saanud seoses kutsekohustuste või lepinguliste õiguste teostamise ja kohustuste täitmisega, kui seaduses ei ole ette nähtud teisiti.

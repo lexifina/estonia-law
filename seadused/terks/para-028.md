@@ -4,14 +4,14 @@ Juhatuse esimees:
 
 - 1) määrab kindlaks juhatuse liikmete töö- ja vastutusvaldkonnad;
 
-- 2) korraldab haigekassa raamatupidamist;
+- 2) korraldab Tervisekassa raamatupidamist;
 
-- 3) sõlmib, muudab ja ütleb töölepingud üles haigekassa töötajatega;
+- 3) sõlmib, muudab ja ütleb töölepingud üles Tervisekassa töötajatega;
 
-- 4) kinnitab haigekassa töötajate töötasud, lähtudes nõukogu poolt kinnitatud haigekassa eelarve ülalpidamiskuludest;
+- 4) kinnitab Tervisekassa töötajate töötasud, lähtudes nõukogu poolt kinnitatud Tervisekassa eelarve ülalpidamiskuludest;
 
 - 5) võtab sõnaõigusega osa nõukogu koosolekutest;
 
 - 6) määrab juhatuse koosolekute protokollija;
 
-- 7) otsustab muud küsimused, mis kuuluvad käesoleva seaduse ja haigekassa põhikirja või nõukogu otsuste kohaselt juhatuse esimehe pädevusse.
+- 7) otsustab muud küsimused, mis kuuluvad käesoleva seaduse ja Tervisekassa põhikirja või nõukogu otsuste kohaselt juhatuse esimehe pädevusse.

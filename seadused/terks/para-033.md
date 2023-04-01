@@ -1,3 +1,3 @@
 # § 33. Struktuuriüksused
 
-Haigekassa peamised struktuuriüksused ning nende asukoht ja pädevus sätestatakse haigekassa põhikirjas.
+Tervisekassa peamised struktuuriüksused ning nende asukoht ja pädevus sätestatakse Tervisekassa põhikirjas.

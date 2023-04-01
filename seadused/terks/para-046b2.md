@@ -1,3 +1,3 @@
-# § 46². Haigekassa andmekogu vastutav töötleja
+# § 46². Tervisekassa andmekogu vastutav töötleja
 
-Haigekassa andmekogu vastutav töötleja on haigekassa.
+Tervisekassa andmekogu vastutav töötleja on Tervisekassa.

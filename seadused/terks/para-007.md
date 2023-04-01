@@ -1,3 +1,3 @@
 # § 7. Asukoht
 
-Haigekassa asukoht on Tallinn. Haigekassa aadress on koht, kus asub haigekassa juhatus.
+Tervisekassa asukoht on Tallinn. Tervisekassa aadress on koht, kus asub Tervisekassa juhatus.

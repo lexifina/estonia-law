@@ -1,6 +1,6 @@
 # § 37. Kassatagavara
 
-(1) Haigekassa kassatagavara on haigekassa rahalised vahendid, välja arvatud reservkapitali vahendid, mida kasutatakse haigekassa rahavoogude juhtimiseks.
+(1) Tervisekassa kassatagavara on Tervisekassa rahalised vahendid, välja arvatud reservkapitali vahendid, mida kasutatakse Tervisekassa rahavoogude juhtimiseks.
 
 (2) [Kehtetu]
 

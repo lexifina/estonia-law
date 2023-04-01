@@ -1,3 +1,3 @@
 # § 45. Kontroll
 
-Haigekassat kontrollib Riigikontroll ja audiitor.
+Tervisekassat kontrollib Riigikontroll ja audiitor.
