@@ -22,7 +22,7 @@
 
 - 1) on seotud enne lepingu jõustumist diagnoositud kroonilise või kaasasündinud haigusega, välja arvatud selle erakorraline ägenemine;
 
-- 2) on seotud raseduse, sünnitamise ja sellega seotud raviteenuste, hambaraviteenuste või haigekassa tervishoiuteenuste loetellu mittekantud tervishoiuteenuste kasutamisega;
+- 2) on seotud raseduse, sünnitamise ja sellega seotud raviteenuste, hambaraviteenuste või Tervisekassa tervishoiuteenuste loetellu mittekantud tervishoiuteenuste kasutamisega;
 
 - 3) tuleneb liiklusõnnetusest ja mille hüvitab liikluskindlustuse kindlustusandja;
 
