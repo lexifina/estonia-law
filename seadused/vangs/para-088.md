@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse § 32 lõikes 5 sätestatud alustel võib arestimaja juht vabastada arestialuse kuni kolmeks päevaks.
 
-(1¹) Distsiplinaararesti kandva kaitseväelase lühiajalise vabastamise otsuse teeb arestimaja juht kaitseväelase struktuuriüksuse ülema nõusolekul.
+(1¹) Distsiplinaararesti kandva kaitseväelase lühiajalise vabastamise otsuse teeb arestimaja juht või vanglateenistuse ametnik kaitseväelase struktuuriüksuse ülema nõusolekul.
 
 (2) Arestialuse vabaduses viibimise ajaks aresti kandmine peatub.
 

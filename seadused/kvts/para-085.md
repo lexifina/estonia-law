@@ -6,7 +6,7 @@
 
 - 1) teenistusse võetava isiku ees- ja perekonnanimi ning isikukood;
 
-- 2) rahuaja ametikoht, ametikoha asukoht ja paikkond;
+- 2) [Kehtetu]
 
 - 3) [Kehtetu]
 
@@ -18,8 +18,8 @@
 
 (3) Kadetina õppima asuva tegevväelase tegevteenistusse võtmise käskkirjas tuleb lisaks käesoleva paragrahvi lõikes 2 sätestatule ära näidata õppeasutuse nimetus, õpingute kestus ja õppekoha maksumus.
 
-(4) Tegevväelase rahuaja ametikoha asukoht on ametijuhendis näidatud rahuaja ametikoha asukohajärgne kohaliku omavalitsuse üksus.
+(4) [Kehtetu]
 
-(5) Tegevväelase rahuaja ametikoha paikkond on territoorium, kus tegevväelane täidab ametikoha ülesandeid.
+(5) [Kehtetu]
 
 (6) Tegevväelane on tegevteenistuses teenistusse asumise päevast arvates. Teenistusse asumise kuupäev ei või olla varasem kui tegevteenistusse võtmise käskkirja kuupäev.

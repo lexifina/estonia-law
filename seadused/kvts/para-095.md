@@ -17,3 +17,5 @@
 (5) Rahuaja ametikoha nõuetele vastavuse hindamise tulemus vormistatakse kirjalikult.
 
 (6) Rahuaja ametikoha nõuetele vastavuse hindamise korra kehtestab Kaitseväe juhataja.
+
+(7) Käesolevas paragrahvis sätestatud hindamist ei kohaldata riigikaitselise rakenduskõrgkooli üliõpilasele. Üliõpilase vahetu ülem kontrollib, et üliõpilane vastab tervisenõuetele ja füüsilise ettevalmistuse nõuetele.

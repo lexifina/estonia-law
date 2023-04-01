@@ -6,7 +6,7 @@
 
 - 2) vanemallohvitseri auastme – Kaitseväe juhataja;
 
-- 3) nooremallohvitseri auastme – Kaitseväe juhataja või väeliigi ülem;
+- 3) nooremallohvitseri auastme – Kaitseväe juhataja, väeliigi ülem või Kaitseväe juhataja volitatud Kaitseväe struktuuriüksuse ülem;
 
 - 4) sõduri auastme – väeliigi ülem või Kaitseväe struktuuriüksuse ülem.
 

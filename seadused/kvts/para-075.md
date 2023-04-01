@@ -1,9 +1,7 @@
-# § 75. Õppekogunemisel osalemise kohustus
+# § 75. Reservväelase kohustused ja piirangud
 
-(1) Reservis olev isik on kohustatud ilmuma õppekogunemisele kutsel märgitud ajal ja kohas.
+(1) Reservis oleval isikul peavad reservteenistusse ilmumisel olema kaasas õppekogunemise või lisaõppekogunemise teates nimetatud esemed ja dokumendid.
 
-(2) Reservis oleval isikul peavad õppekogunemisele ilmumisel olema kaasas kutsel nimetatud esemed ja dokumendid.
+(2) Reservteenistuses on reservväelasel keelatud omada ajateenijale keelatud esemeid.
 
-(3) Õppekogunemisel on reservväelasel keelatud omada ajateenijale keelatud esemeid.
-
-(4) Õppekogunemisel on keelatud oma poliitiliste vaadete levitamine.
+(3) Reservteenistuses on reservväelasel keelatud levitada oma poliitilisi vaateid.

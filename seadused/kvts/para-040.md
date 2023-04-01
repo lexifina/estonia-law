@@ -10,9 +10,9 @@
 
 - 4) ilmuma Kaitseressursside Ametisse või Kaitseressursside Ameti määratud kohta vajalike toimingute tegemiseks;
 
-- 5) osalema määratud ajal ja kohas terviseseisundi hindamisel ja arstliku komisjoni suunamisel täiendaval arstlikul läbivaatusel või terviseuuringul ning esitama nõutavad terviseseisundit tõendavad dokumendid ja osalema kutsesobivuse hindamisel;
+- 5) osalema Kaitseressursside Ameti määratud ajal ja kohas terviseseisundi hindamiseks arstlikul läbivaatusel, terviseuuringul või kutsesobivuse hindamisel ning esitama terviseseisundit hindava arsti nõudmisel oma terviseseisundit kajastavad dokumendid;
 
-- 6) teavitama viivitamata kirjalikku taasesitamist võimaldavas vormis Kaitseressursside Ametit oma raskest haigusest, puudest ja teistest asjaoludest, mis võivad mõjutada tema terviseseisundi vastavust kaitseväeteenistuskohustuslase tervisenõuetele, ja esitama terviseseisundi muutumist kajastavad dokumendid;
+- 6) teavitama viivitamata kirjalikku taasesitamist võimaldavas vormis Kaitseressursside Ametit oma raskest haigusest ja teistest asjaoludest, mis võivad mõjutada tema terviseseisundi vastavust kaitseväeteenistuskohustuslase tervisenõuetele, ning vajaduse korral esitama terviseseisundi muutumist kajastavad dokumendid;
 
 - 7) teavitama 30 päeva jooksul ajapikenduse aluse äralangemisest arvates kirjalikku taasesitamist võimaldavas vormis Kaitseressursside Ametit ajapikenduse aluste äralangemisest;
 

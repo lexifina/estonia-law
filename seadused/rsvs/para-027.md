@@ -20,7 +20,7 @@
 
 - 9) Andmekaitse Inspektsiooni juhil.
 
-(2) Üksnes piiratud taseme riigisaladusele juurdepääsu õigus on ametikohajärgselt riigi ametiasutuse ametnikul või töötajal, valitsusasutuse hallatava riigiasutuse töötajal ja Eesti Panga töötajal, kes on nimetatud, valitud või töölepingu alusel võetud ametikohale, millel töötamise eeltingimuseks on üksnes piiratud taseme riigisaladusele juurdepääsu õiguse omamine.
+(2) Üksnes piiratud taseme riigisaladusele juurdepääsu õigus on ametikohajärgselt füüsilisel isikul, kes on nimetatud, valitud või töölepingu alusel võetud riigiasutuses, Eesti Pangas või Kaitseliidus olevale töö- või ametikohale, mille ülesannete täitmise eeltingimuseks on piiratud taseme riigisaladusele juurdepääsu õiguse omamine.
 
 (3) Kui käesoleva paragrahvi lõikes 2 nimetatud ametikohal töötava või sellele kandideeriva isiku puhul esineb käesoleva seaduse § 32 lõikes 1 nimetatud asjaolu, siis:
 
@@ -32,7 +32,7 @@
 
 (5) Teenistusvälisele füüsilisele isikule õiguse andmise juurdepääsuks üksnes piiratud taseme riigisaladusele otsustab igal konkreetsel juhul eraldi:
 
-- 1) asjaomane minister;
+- 1) asjaomane minister või tema volitusel ministeeriumi valitsemisalasse kuuluva asutuse juht või Kaitseliidu ülem;
 
 - 2) Riigikogu Kantseleis, Vabariigi Presidendi Kantseleis, Riigikantseleis, Õiguskantsleri Kantseleis, Eesti Pangas, kohtutes, Riigikontrollis ja julgeolekuasutuses vastava asutuse juht;
 

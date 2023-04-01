@@ -4,7 +4,7 @@
 
 (2) Ajateenija riigisisese lähetamise otsustab ajateenistuskoha ülem.
 
-(3) Ajateenija välisriiki lähetamise otsustab Kaitseväe juhataja.
+(3) Ajateenija välisriiki lähetamise otsustab Kaitseväe juhataja või tema volitatud ülem.
 
 (4) Lähetamise otsuses märgitakse lähetuse algus- ja lõppkuupäev, lähetuskoht ning lähetamise eesmärk.
 

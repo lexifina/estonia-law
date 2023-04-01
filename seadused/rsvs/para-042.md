@@ -4,7 +4,7 @@
 
 - 1) kellel puudub juurdepääsuõigus;
 
-- 2) kellel puudub põhjendatud vajadus töödelda riigisaladust või seda sisaldavaid salastatud teabekandjaid väljaspool riigiasutuse valduses olevat kinnis- ja vallasasja;
+- 2) kellel puudub põhjendatud vajadus töödelda riigisaladust või seda sisaldavaid salastatud teabekandjaid väljaspool riigiasutuse, Kaitseliidu või Eesti Panga valduses olevat kinnis- ja vallasasja;
 
 - 3) kes ei ole loonud käesolevas seaduses ja selle alusel antud õigusaktides riigisaladuse ja salastatud teabekandjate kaitseks nõutud tingimusi;
 

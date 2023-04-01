@@ -6,7 +6,7 @@
 
 - 2) kui puudub rahuaja ametikoht, mille tervisenõuetele tegevväelane vastab;
 
-- 3) arstliku komisjoni otsusel tegevväelase tervisenõuetele mittevastavuse korral;
+- 3) tegevväelase tervisenõuetele mittevastavuse korral;
 
 - 4) käesoleva seaduse § 98 lõikes 2 või § 99 lõikes 1 sätestatud kohustuse täitmata jätmisel;
 

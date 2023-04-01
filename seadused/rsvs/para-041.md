@@ -1,8 +1,8 @@
 # § 41. Töötlemisloa ja selle kehtivuse pikendamise taotlemine
 
-(1) Töötlemisloa saamiseks või selle kehtivuse pikendamiseks esitab isik Kaitsepolitseiametile töötlemisloa saamist või selle kehtivuse pikendamist toetava põhiseadusliku institutsiooni, valitsusasutuse või valitsusasutuse hallatava riigiasutuse (edaspidi töötlemisloa toetaja) kaudu taotluse, millele lisatakse järgmised dokumendid:
+(1) Töötlemisloa saamiseks või selle kehtivuse pikendamiseks esitab isik Kaitsepolitseiametile töötlemisloa saamist või selle kehtivuse pikendamist toetava põhiseadusliku institutsiooni, valitsusasutuse või valitsusasutuse hallatava riigiasutuse (edaspidi töötlemisloa toetaja) kaudu või vastavas elektroonilises keskkonnas taotluse, millele lisatakse järgmised dokumendid:
 
-- 1) töötlemisloa toetaja kiri, milles märgitakse riigisaladuse liik või liigid, mille töötlemiseks luba taotletakse, koos viitega teabe salastamise alusele ning põhjendatakse teenistus- või lepingulises suhtes oleva või seda taotleva isiku vajadust töödelda riigisaladust ja seda sisaldavaid teabekandjaid väljaspool riigiasutuse või Eesti Panga valduses olevat kinnis- ja vallasasja ning toetatakse töötlemisloa saamist või selle kehtivuse pikendamist;
+- 1) töötlemisloa toetaja kiri, milles märgitakse riigisaladuse liik või liigid, mille töötlemiseks luba taotletakse, koos viitega teabe salastamise alusele ning põhjendatakse teenistus- või lepingulises suhtes oleva või seda taotleva isiku vajadust töödelda riigisaladust ja seda sisaldavaid teabekandjaid väljaspool riigiasutuse, Kaitseliidu või Eesti Panga valduses olevat kinnis- ja vallasasja ning toetatakse töötlemisloa saamist või selle kehtivuse pikendamist;
 
 - 2) füüsilisest isikust taotleja puhul isiku riigisaladusele juurdepääsu õigust tõendav dokument või selle kinnitatud ärakiri, välja arvatud käesoleva paragrahvi lõikes 5 sätestatud juhul või juhul, kui juurdepääsuõiguse on andnud Kaitsepolitseiamet;
 

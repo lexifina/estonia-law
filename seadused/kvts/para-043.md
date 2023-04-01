@@ -1,4 +1,4 @@
-# § 43. Ajapikenduse andmine lapse ülalpidamiseks või puudega isiku hooldamiseks
+# § 43. Ajapikenduse andmine seoses ülalpidamiskohustusega
 
 (1) Kaitseressursside Amet annab kutsealusele ajapikendust, kui kutsealune:
 

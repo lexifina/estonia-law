@@ -14,7 +14,7 @@
 
 - 3) töövõime kaotuse korral 10–40 protsenti – 40 protsenti käesoleva paragrahvi lõikes 3 nimetatud summast.
 
-(5) Töövõimetuspension määratakse ajaks, milleks Kaitseväe arstlik komisjon on kaitseväeteenistuses teenistusülesannete täitmise tõttu tervisekahjustuse saanud isiku tunnistanud püsivalt töövõimetuks.
+(5) Töövõimetuspension määratakse ajaks, kui isikul on käesoleva seaduse §-s 30¹ sätestatud korras tuvastatud püsiv töövõimetus kaitseväeteenistuses teenistusülesannete täitmise tõttu saadud tervisekahjustuse tagajärjel.
 
 (6) [Kehtetu]
 

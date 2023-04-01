@@ -6,8 +6,8 @@
 
 (3) Puhkusele lubab:
 
-- 1) tegevväelase – asutuse juht või tema volitatud ülem, kuid mitte madalam kui struktuuriüksuse ülem;
+- 1) tegevväelase – asutuse juht või tema volitatud isik;
 
 - 2) Kaitseväe juhataja – valdkonna eest vastutav minister;
 
-- 3) Kaitseväe-välisele töö- või ametikohale suunatud tegevväelase – asutuse juht.
+- 3) Kaitseväe-välisele töö- või ametikohale suunatud tegevväelase – asutuse juht või tema volitatud isik.

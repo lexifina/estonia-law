@@ -2,7 +2,7 @@
 
 (1) Ressursimahukas koolitus on koolitus, mille kestus on pikem kui 90 päeva või mille maksumus ületab töölepingu seaduse § 29 lõike 5 alusel Vabariigi Valitsuse kehtestatud kuuekordset kuu töötasu alammäära.
 
-(2) Tegevväelane on kohustatud hüvitama proportsionaalselt tegevteenistusajaga ressursimahuka koolitusega seotud otsese kulu, ümberasumise kulu, päevaraha ja välislähetustasu ning lähetusega seotud kulu, mida riik on kandnud, kui:
+(2) Tegevväelane on kohustatud hüvitama ressursimahuka koolitusega seotud otsese kulu, ümberasumise kulu, päevaraha ja välislähetustasu ning lähetusega seotud kulu, mida riik on kandnud, kui:
 
 - 1) ta katkestas mõjuva põhjuseta koolituse;
 
@@ -16,12 +16,14 @@
 
 (3) Tegevväelane, kes on võetud tegevteenistusse käesoleva seaduse § 87 lõikes 3 sätestatud tingimusel, ei ole kohustatud ressursimahuka koolituse kulu hüvitama, kui ta on tegevteenistuses tegevteenistusse võtmise käskkirjas näidatud tähtaja lõpuni.
 
-(4) Tegevväelane, kes on määramata ajaga tegevteenistuses, ei ole kohustatud ressursimahuka koolituse kulu hüvitama, kui ta vabastatakse tegevteenistusest pärast ressursimahukale koolitusele lähetamise käskkirjas märgitud tegevteenistuses olemise kohustuse tähtaja möödumist.
+(4) Tegevväelane ei ole kohustatud ressursimahuka koolituse kulu hüvitama, kui ta vabastatakse tegevteenistusest pärast ressursimahukale koolitusele saatmise otsuses märgitud tegevteenistuses olemise kohustuse tähtaja möödumist.
 
-(5) Ressursimahuka koolituse kulu ei pea hüvitama tegevväelane, kes on saanud tervisekahjustuse teenistusülesannete täitmise tõttu, kelle terviseseisund ei vasta arstliku komisjoni otsusel tegevväelase tervisenõuetele ja kes vabastatakse seetõttu tegevteenistusest.
+(5) Ressursimahuka koolituse kulu ei pea hüvitama tegevväelane, kes on saanud tervisekahjustuse teenistusülesannete täitmise tõttu, kelle terviseseisund ei vasta tegevväelase tervisenõuetele ja kes vabastatakse seetõttu tegevteenistusest.
+
+(5¹) Ressursimahuka koolituse kulu hüvitamise kohustus väheneb proportsionaalselt alates poole tegevteenistuses olemise kohustuse aja täitumisest kuni tegevteenistuses olemise kohustuse lõpuni.
 
 (6) Tegevteenistuses olemise kohustus ei tohi koos ressursimahukal koolitusel viibitud ajaga olla pikem kui kümme aastat.
 
-(7) Ressursimahuka koolituse kulu arvestamise ja hüvitamise ning määramata tähtajaga tegevteenistuses olemise kohustuse määramise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(7) Ressursimahuka koolituse kulu arvestamise ja hüvitamise ning tegevteenistuses olemise kohustuse määramise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(8) Tegevväelane lähetatakse ressursimahukale koolitusele tema kirjalikku taasesitamist võimaldavas vormis antud nõusolekul.
+(8) Tegevväelane saadetakse ressursimahukale koolitusele tema kirjalikku taasesitamist võimaldavas vormis antud nõusolekul.

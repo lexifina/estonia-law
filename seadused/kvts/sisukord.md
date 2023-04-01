@@ -4,15 +4,19 @@
 
 2. peatükk Sõjaväelised auastmed
 
-3. peatükk Arstlik komisjon
+3. peatükk Terviseseisundi hindamine
 
 4. peatükk Kutsealune
 
 5. peatükk Ajateenistus
 
-6. peatükk Asendusteenistus
+6. peatükk Korraline asendusteenistus
 
 7. peatükk Reservteenistus
+
+7¹. peatükk Reservasendusteenistus
+
+7². peatükk Erakorraline reservasendusteenistus
 
 8. peatükk Kaitseväekohustuse võtmine
 
@@ -39,6 +43,12 @@
 - 10. jagu Rahuaja ametikohalt vabastamine, kõrvaldamine ja edutamine
 
 - 11. jagu Tegevteenistussuhte lõppemine
+
+9¹. peatükk Kaitseväekohustuse täitmine kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal
+
+- 1. jagu Kaitseväeteenistuse erisused kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal
+
+- 2. jagu Kaitseväeteenistusse kutsumine mobilisatsiooni ajal
 
 10. peatükk Distsiplinaarvõim
 

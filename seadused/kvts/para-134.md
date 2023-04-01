@@ -18,6 +18,10 @@
 
 (3) Vabariigi Valitsuse või valdkonna eest vastutava ministri poolt rahuaja ametikohale nimetatav tegevväelane vabastatakse eelmiselt rahuaja ametikohalt uuele ametikohale nimetamise päevale vahetult eelneval päeval.
 
-(4) Määramata ajaga tegevteenistuses olev tegevväelane, kes vabastatakse ametikohalt uuele rahuaja ametikohale nimetamisega enne rahuaja ametikohale nimetamise käskkirjas näidatud õpingute kestuse lõppu, peab hüvitama Kaitseväele poole õppekoha maksumusest.
+(4) [Kehtetu]
 
-(5) Käesoleva paragrahvi lõikes 4 sätestatud hüvitist ei nõuta määramata ajaga tegevteenistuses olevalt tegevväelaselt, kes enne rahuaja ametikohale nimetamise käskkirjas näidatud õpingute kestuse lõppu vabastatakse ametikohalt ja nimetatakse uuele rahuaja ametikohale käesoleva paragrahvi lõike 1 punkti 3 alusel ning kelle terviseseisundi mittevastavus rahuaja ametikoha tervisenõuetele on tekkinud teenistusülesannete täitmise või tegevväelase mittesüülise tegevuse tagajärjel.
+(5) [Kehtetu]
+
+(6) Käesoleva paragrahvi lõike 1 punkti 1 alusel uuele rahuaja ametikohale nimetamisel võib tegevväelase põhipalka vähendada kuni kümme protsenti.
+
+(7) Käesoleva paragrahvi lõikes 6 toodud alusel põhipalga vähendamist uuele rahuaja ametikohale nimetamisel ei tohi uuesti rakendada enne viie aasta möödumist.

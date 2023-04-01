@@ -4,4 +4,4 @@
 
 (2) Toetust makstakse tegevväelasele määratud rahvusvahelise sõjalise operatsiooni päevaraha ulatuses välislähetuse lõpetamisest arvates.
 
-(3) Käesoleva paragrahvi lõikes 1 sätestatud toetust ei maksta kauem kui lähetamise käskkirjas määratud lähetuse tähtaja lõppemiseni.
+(3) Käesoleva paragrahvi lõikes 1 sätestatud toetust ei maksta kauem kui lähetamise otsuses määratud lähetuse tähtaja lõppemiseni.

@@ -1,6 +1,6 @@
 # § 69. Reservteenistuse kestus ja korraldus
 
-(1) Reservis oleva isiku võib tema auastme põhiliiki arvestades kutsuda reservteenistusse järgmiselt:
+(1) Reservis oleva isiku võib tema auastme põhiliiki arvestades kutsuda õppekogunemisele järgmiselt:
 
 - 1) ohvitseri – kokku kuni 12 kuuks;
 
@@ -8,7 +8,11 @@
 
 - 3) sõduri – kokku kuni kuueks kuuks.
 
-(2) Reservteenistus toimub õppekogunemisel.
+(1¹) Reservis oleva isiku võib lisaõppekogumisele kutsuda igal ajal.
+
+(1²) Käesoleva paragrahvi lõikes 1 sätestatud õppekogunemise kestuse hulka arvatakse ka reservasendusteenistuses viibitud aeg.
+
+(2) [Kehtetu]
 
 (3) Õppekogunemine on Kaitseväe korraldatav sõjaväeline väljaõpe, mille jooksul:
 
@@ -18,4 +22,8 @@
 
 - 3) harjutatakse üksuste tegevust sõjalise valmisoleku tõstmisel.
 
-(4) Kaitsevägi võib õppekogunemise läbiviimisele kaasata Kaitseliitu.
+(3¹) Lisaõppekogunemine on Kaitseväe korraldatav mobilisatsioonivalmiduse kontroll, mille jooksul võib reservväelasele anda sõjaväelist väljaõpet käesoleva paragrahvi lõikes 3 sätestatud ulatuses.
+
+(3²) Õppekogunemise ja lisaõppekogunemise ajal sõjaaja ametikoha ülesandeid täitma asuvad tegevväelased määrab Kaitseväe juhataja.
+
+(4) [Kehtetu]

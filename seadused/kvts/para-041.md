@@ -8,6 +8,6 @@
 
 - 2) seaduses on sätestatud teine tähtpäev.
 
-(3) Ajapikenduse saamise taotlust ei pea esitama käesoleva seaduse §-s 42 ning § 44 lõigetes 1, 3 ja 4 sätestatud juhtudel. Kutsealune peab esitama ajapikenduse taotluse, kui ta õpib välisriigis.
+(3) Ajapikenduse saamise taotlust ei pea esitama käesoleva seaduse §-s 42 ning § 44 lõigetes 1, 3 ja 4 sätestatud juhtudel. Välisriigis õppiv kutsealune peab ajapikenduse taotlusega koos esitama õppeasutuse tõendi.
 
 (4) Ajapikendus lõpeb ajapikenduse tähtaja möödumisel või ajapikenduse andmise aluseks olnud asjaolude äralangemisel.

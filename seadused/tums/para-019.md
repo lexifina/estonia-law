@@ -56,6 +56,8 @@
 
 - 1) asendusteenistuja toetus;
 
+- 1¹) reservasendusteenistuja toetus;
+
 - 2) reservväelase toetus;
 
 - 3) Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduse alusel makstav toetus.
