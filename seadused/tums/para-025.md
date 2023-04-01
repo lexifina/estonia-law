@@ -7,3 +7,5 @@
 (3) Maksustatavast tulust võib üheaegselt maha arvata ainult ühe elamu või korteri soetamise laenu ja kapitalirendi (liisingu) intressid.
 
 (4) [Kehtetu]
+
+(5) Tulust ei arvata maha eluasemelaenu intresse ulatuses, milles isikule on makstud kaitseväeteenistuse seaduse § 54 lõikes 14 nimetatud hüvitist.
