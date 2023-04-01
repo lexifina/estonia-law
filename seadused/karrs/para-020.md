@@ -34,7 +34,9 @@
 
 - 16) Politsei- ja Piirivalveametil relvaseaduses sätestatud taustakontrolli tegemiseks ning relvaseaduse nõuetele vastavuse kontrollimiseks;
 
-- 17) Politsei- ja Piirivalveametil politsei ja piirivalve seaduse §-s 7⁵⁹, päästeseaduse §-des 36¹ ja 43² ja päästeteenistuse seaduse §-s 7² nimetatud taustakontrolli tegemiseks.
+- 17) Politsei- ja Piirivalveametil politsei ja piirivalve seaduse §-s 7⁵⁹, päästeseaduse §-des 36¹ ja 43² ja päästeteenistuse seaduse §-s 7² nimetatud taustakontrolli tegemiseks;
+
+- 18) Sotsiaalkindlustusametil ohvriabi seaduse tähenduses hädaohus olevat täisealist perevägivalla ohvrit ohustava isiku kohta hinnangu andmiseks, hädaohus oleva täisealise perevägivalla ohvri abistamiseks ning tema elu ja tervist ohustavate riskide maandamiseks.
 
 (2) Registri arhiivis asuvaid andmeid väljastatakse päringu alusel, milles on märgitud käesoleva seaduse § 15 lõikes 2 loetletud andmed ning viide andmete saamise õiguslikule alusele.
 
