@@ -4,13 +4,13 @@
 
 (2) Igal perearstil on üks nimistu.
 
-(3) Igal Eesti kodanikul, elamisloa või elamisõiguse alusel Eestis elaval isikul ja ajutise viibimisalusega Eestis seaduslikult viibival ning ravikindlustuse seaduse § 5 lõike 1 kohaselt kindlustatud isikul (edaspidi ajutiselt Eestis viibiv välismaalane) on õigus registreeruda perearsti nimistusse ja vahetada kirjaliku avalduse alusel perearsti. Isiku üleminekut uue perearsti nimistusse arvestatakse isiku andmete Eesti Haigekassa andmekogusse edastamisele järgneva kalendrikuu esimesest päevast.
+(3) Igal Eesti kodanikul, elamisloa või elamisõiguse alusel Eestis elaval isikul ja ajutise viibimisalusega Eestis seaduslikult viibival ning ravikindlustuse seaduse § 5 lõike 1 kohaselt kindlustatud isikul (edaspidi ajutiselt Eestis viibiv välismaalane) on õigus registreeruda perearsti nimistusse ja vahetada kirjaliku avalduse alusel perearsti. Isiku üleminekut uue perearsti nimistusse arvestatakse isiku andmete Tervisekassa andmekogusse edastamisele järgneva kalendrikuu esimesest päevast.
 
 (3¹) Eestis sündinud vastsündinu, kelle ema elukoht on rahvastikuregistri alusel Eestis, registreeritakse sünni järel automaatselt tema ema perearsti nimistusse.
 
-(3²) Kui vastsündinu ema ei ole registreeritud perearsti nimistusse, registreeritakse laps vanema või eestkostja kirjaliku avalduse alusel avalduses märgitud perearsti nimistusse või määrab lapsele perearsti Eesti Haigekassa.
+(3²) Kui vastsündinu ema ei ole registreeritud perearsti nimistusse, registreeritakse laps vanema või eestkostja kirjaliku avalduse alusel avalduses märgitud perearsti nimistusse või määrab lapsele perearsti Tervisekassa.
 
-(4) Perearsti nimistu moodustub perearsti juurde registreerunud isikutest ning käesoleva paragrahvi lõikes 4¹ sätestatud nimistu piirsuurust arvestades Eesti rahvastikuregistri elukoha aadressi ja ajutiselt Eestis viibiva välismaalase tegeliku elukoha alusel Eesti Haigekassa määratud isikutest.
+(4) Perearsti nimistu moodustub perearsti juurde registreerunud isikutest ning käesoleva paragrahvi lõikes 4¹ sätestatud nimistu piirsuurust arvestades Eesti rahvastikuregistri elukoha aadressi ja ajutiselt Eestis viibiva välismaalase tegeliku elukoha alusel Tervisekassa määratud isikutest.
 
 (4¹) Perearsti nimistu piirsuurus on:
 
@@ -22,11 +22,11 @@
 
 (4²) [Kehtetu]
 
-(4³) Eesti Haigekassa määrab perearsti nimistusse mitteregistreerunud isiku tema kirjaliku avalduse alusel nimistusse ning teeb muudatuse isikule ja perearstile teatavaks kirjalikult või elektrooniliselt seitsme tööpäeva jooksul otsuse tegemisest arvates.
+(4³) Tervisekassa määrab perearsti nimistusse mitteregistreerunud isiku tema kirjaliku avalduse alusel nimistusse ning teeb muudatuse isikule ja perearstile teatavaks kirjalikult või elektrooniliselt seitsme tööpäeva jooksul otsuse tegemisest arvates.
 
-(4⁴) Eesti Haigekassa arvab isiku perearsti nimistust välja, kui nimistusse kantud isik ei ole Eesti rahvastikuregistri andmesubjektiks või kui ravikindlustamata isiku elukoht Eesti rahvastikuregistri andmetel ei asu Eesti Vabariigis ning kui käesolevas seaduses ei ole sätestatud teisiti. Eesti Haigekassa teavitab isikut nimistusse määramisest ja nimistust väljaarvamisest kirjalikult või elektrooniliselt seitsme tööpäeva jooksul otsuse tegemisest arvates. Kui dokument on vaja kätte toimetada rohkem kui 100 isikule või kui isiku elukoha andmed ei ole Eesti Haigekassale teada, avaldatakse otsus ametlikus väljaandes Ametlikud Teadaanded.
+(4⁴) Tervisekassa arvab isiku perearsti nimistust välja, kui nimistusse kantud isik ei ole Eesti rahvastikuregistri andmesubjektiks või kui ravikindlustamata isiku elukoht Eesti rahvastikuregistri andmetel ei asu Eesti Vabariigis ning kui käesolevas seaduses ei ole sätestatud teisiti. Tervisekassa teavitab isikut nimistusse määramisest ja nimistust väljaarvamisest kirjalikult või elektrooniliselt seitsme tööpäeva jooksul otsuse tegemisest arvates. Kui dokument on vaja kätte toimetada rohkem kui 100 isikule või kui isiku elukoha andmed ei ole Tervisekassale teada, avaldatakse otsus ametlikus väljaandes Ametlikud Teadaanded.
 
-(4⁵) Kui perearsti nimistusse kantud isikute arv ületab nimistu piirsuurust, võib Eesti Haigekassa nimistu piirsuurust arvestades määrata isiku Eesti rahvastikuregistri elukoha aadressi alusel teise perearsti nimistusse. Kui käesoleva paragrahvi lõike 4¹ punktis 1 sätestatud piirsuurusega nimistusse kuulub rohkem kui 800 ravikindlustamata isikut, on Eesti Haigekassal õigus perearsti avalduse alusel määrata ravikindlustamata isik, kelle rahvastikuregistrijärgne elukoht ei ole nimetatud perearsti teeninduspiirkonnas, teise perearsti nimistusse.
+(4⁵) Kui perearsti nimistusse kantud isikute arv ületab nimistu piirsuurust, võib Tervisekassa nimistu piirsuurust arvestades määrata isiku Eesti rahvastikuregistri elukoha aadressi alusel teise perearsti nimistusse. Kui käesoleva paragrahvi lõike 4¹ punktis 1 sätestatud piirsuurusega nimistusse kuulub rohkem kui 800 ravikindlustamata isikut, on Tervisekassal õigus perearsti avalduse alusel määrata ravikindlustamata isik, kelle rahvastikuregistrijärgne elukoht ei ole nimetatud perearsti teeninduspiirkonnas, teise perearsti nimistusse.
 
 (4⁶) Valdkonna eest vastutav minister kehtestab määrusega perearsti nimistu moodustamise, muutmise ja võrdlemise alused ja korra ning perearsti nimistute piirarvu.
 
@@ -66,6 +66,6 @@
 
 (6¹) Perearsti ja temaga koos töötavate tervishoiutöötajate tööjuhendi kehtestab valdkonna eest vastutav minister määrusega.
 
-(7) Perearst teavitab tema nimistusse kantud inimesi, kuhu ja kelle poole saab isik pöörduda arstiabi saamiseks väljaspool perearsti vastuvõtuaega. Eesti Haigekassa võib sõlmida perearstiga lepingu üldarstiabi osutamiseks õhtu- ja öötundidel ning puhkepäevadel.
+(7) Perearst teavitab tema nimistusse kantud inimesi, kuhu ja kelle poole saab isik pöörduda arstiabi saamiseks väljaspool perearsti vastuvõtuaega. Tervisekassa võib sõlmida perearstiga lepingu üldarstiabi osutamiseks õhtu- ja öötundidel ning puhkepäevadel.
 
 (8) [Kehtetu]

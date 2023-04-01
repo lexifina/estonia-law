@@ -6,7 +6,7 @@
 
 (3) Kontaktpunkti tegevus teabe jagamisel põhineb koostööl patsientide organisatsioonide, tervisekindlustuse pakkujate, tervishoiuteenuse osutajate ja muude huvigruppidega. Koostöövõrgustikus osalejate ja kontaktpunkti vahel sõlmitakse leping, milles määratakse kindlaks poolte õigused ja kohustused ning muud tingimused.
 
-(4) Eesti Haigekassa, Terviseamet ja Ravimiamet osutavad kontaktpunktile kaasabi oma pädevusse kuuluvate küsimuste lahendamisel.
+(4) Tervisekassa, Terviseamet ja Ravimiamet osutavad kontaktpunktile kaasabi oma pädevusse kuuluvate küsimuste lahendamisel.
 
 (5) Kontaktpunkti ülesanne on jagada teavet Eesti patsientidele eelkõige piiriüleste tervishoiuteenuste kulude katmise, eellubade süsteemi olemasolu ja ulatuse kohta ning teistes Euroopa Liidu liikmesriikides ravikindlustusega hõlmatud patsientidele Eestis piiriüleste tervishoiuteenuste osutamise üldiste reeglite ja kehtestatud juurdepääsupiirangute kohta.
 

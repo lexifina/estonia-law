@@ -1,6 +1,6 @@
 # § 17³. Kiirabi avalik konkurss
 
-(1) Eesti Haigekassa korraldab kiirabibrigaadi pidaja valikuks avaliku konkursi, kui esineb vähemalt üks järgmistest tingimustest:
+(1) Tervisekassa korraldab kiirabibrigaadi pidaja valikuks avaliku konkursi, kui esineb vähemalt üks järgmistest tingimustest:
 
 - 1) teenust seni osutanud kiirabibrigaadi pidaja loobub teenuse osutamisest ja konkreetses teeninduspiirkonnas säilib vajadus kiirabi järele endises mahus;
 
@@ -14,4 +14,4 @@
 
 (2) Konkurss kuulutatakse välja 15 päeva jooksul käesoleva paragrahvi lõikes 1 nimetatud asjaolu ilmnemisest arvates.
 
-(3) Kuni konkursi võitjaga lepingu sõlmimiseni korraldab Terviseamet koostöös Eesti Haigekassaga vajaduse korral teenuse osutamise ajutise asendamise kaudu.
+(3) Kuni konkursi võitjaga lepingu sõlmimiseni korraldab Terviseamet koostöös Tervisekassaga vajaduse korral teenuse osutamise ajutise asendamise kaudu.

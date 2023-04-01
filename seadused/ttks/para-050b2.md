@@ -1,6 +1,6 @@
 # § 50². Tervishoiuteenuse kvaliteedi ekspertkomisjon
 
-(1) Tervishoiuteenuse kvaliteedi ekspertkomisjon (edaspidi käesolevas paragrahvis komisjon) on nõuandev komisjon, mille eesmärk on patsiendile osutatud tervishoiuteenuse kvaliteedile hinnangu andmine ning hinnangust tulenevalt Terviseametile, Eesti Haigekassale ja tervishoiuteenuse osutajatele ettepanekute tegemine.
+(1) Tervishoiuteenuse kvaliteedi ekspertkomisjon (edaspidi käesolevas paragrahvis komisjon) on nõuandev komisjon, mille eesmärk on patsiendile osutatud tervishoiuteenuse kvaliteedile hinnangu andmine ning hinnangust tulenevalt Terviseametile, Tervisekassale ja tervishoiuteenuse osutajatele ettepanekute tegemine.
 
 (2) Komisjoni pädevuses on:
 
@@ -16,7 +16,7 @@
 
 - 6) teha ettepanekuid Terviseametile tervishoiuteenuse osutajale tegevusloa väljaandmisest keeldumiseks;
 
-- 7) teha ettepanekuid Eesti Haigekassale tervishoiuteenuse osutajaga sõlmitud ravi rahastamise lepingute ülevaatamiseks.
+- 7) teha ettepanekuid Tervisekassale tervishoiuteenuse osutajaga sõlmitud ravi rahastamise lepingute ülevaatamiseks.
 
 (3) Komisjon ei anna hinnangut patsiendile osutatud tervishoiuteenuse kohta, kui:
 

@@ -1,6 +1,6 @@
 # § 37. Perearstilt nimistu äravõtmine
 
-(1) Eesti Haigekassa võtab perearstilt nimistu ära, kui:
+(1) Tervisekassa võtab perearstilt nimistu ära, kui:
 
 - 1) seda taotleb perearst ise;
 
@@ -28,8 +28,8 @@
 
 (3) Enne käesoleva paragrahvi lõikes 2 sätestatud alusel otsuse tegemist võib Terviseamet teha perearstile ettekirjutuse.
 
-(4) Kui käesoleva seaduse § 35 lõike 2 alusel on perearsti nimistu kinnitanud Eesti Haigekassa ning Terviseamet teeb käesoleva paragrahvi lõike 2 alusel otsuse perearstilt nimistu ära võtta, loetakse Eesti Haigekassa otsusest tulenevad õigused ja kohustused lõppenuks Terviseameti otsuse kehtima hakkamisest.
+(4) Kui käesoleva seaduse § 35 lõike 2 alusel on perearsti nimistu kinnitanud Tervisekassa ning Terviseamet teeb käesoleva paragrahvi lõike 2 alusel otsuse perearstilt nimistu ära võtta, loetakse Tervisekassa otsusest tulenevad õigused ja kohustused lõppenuks Terviseameti otsuse kehtima hakkamisest.
 
 (5) Käesoleva paragrahvi lõike 1 punktides 1–4 või lõikes 2 sätestatud alusel tehtud otsus tehakse perearstile teatavaks viie tööpäeva jooksul otsuse tegemisest arvates. Perearstilt nimistu äravõtmise otsus avaldatakse ametlikus väljaandes Ametlikud Teadaanded.
 
-(6) Eesti Haigekassa teeb käesoleva paragrahvi lõike 1 alusel tehtud otsuse viivitamata teatavaks Terviseametile. Terviseamet teeb käesoleva paragrahvi lõike 2 alusel tehtud otsuse viivitamata teatavaks Eesti Haigekassale.
+(6) Tervisekassa teeb käesoleva paragrahvi lõike 1 alusel tehtud otsuse viivitamata teatavaks Terviseametile. Terviseamet teeb käesoleva paragrahvi lõike 2 alusel tehtud otsuse viivitamata teatavaks Tervisekassale.
