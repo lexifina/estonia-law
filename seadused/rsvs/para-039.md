@@ -10,7 +10,7 @@
 
 - 1) krüptomaterjalide ning nende töötlemise ja kaitse nõuded;
 
-- 2) kiirgusturbe tagamise nõuded;
+- 2) kiirgusturbe tagamise nõuded.
 
 - 3) arvutite ja kohtvõrkude kaitse nõuded.
 
