@@ -32,9 +32,9 @@
 
 (7) Juurdepääsuks täiesti salajase ja salajase taseme riigisaladusele antakse isikule juurdepääsuluba või pikendatakse selle kehtivust kuni viieks aastaks. Juurdepääsuks konfidentsiaalse taseme riigisaladusele antakse isikule juurdepääsuluba või pikendatakse selle kehtivust kuni seitsmeks aastaks.
 
-(8) Kui juurdepääsuloa andmist taotleb isik, kes soovib asuda ametikohale, millel töötamise eeltingimuseks on riigisaladusele juurdepääsu õiguse omamine, või kes soovib sõlmida lepingu, mille täitmise eeltingimuseks on riigisaladusele juurdepääsu õiguse omamine, siis hakkab antud juurdepääsuluba kehtima isiku nimetamisest või valimisest vastavale ametikohale või vastava lepingutingimuse jõustumisest. Juurdepääsuloa kehtivuse tähtaega arvestatakse sel juhul juurdepääsuloa andmisest.
+(8) Kui juurdepääsuloa andmist taotleb isik, kes soovib asuda töö- või ametikohale, mille ülesannete täitmise eeltingimuseks on riigisaladusele juurdepääsu õiguse omamine, või kes soovib sõlmida lepingu, mille täitmise eeltingimuseks on riigisaladusele juurdepääsu õiguse omamine, siis hakkab antud juurdepääsuluba kehtima isiku nimetamisest või valimisest vastavale ametikohale või vastava lepingutingimuse jõustumisest. Juurdepääsuloa kehtivuse tähtaega arvestatakse sel juhul juurdepääsuloa andmisest.
 
-(9) Juurdepääsuluba või selle kehtivuse pikendamine vormistatakse julgeolekukontrolli teostanud asutuse turvaelementidega kirjaplangil. Juurdepääsuloal või selle kehtivuse pikendamise teatisel peavad olema järgmised andmed:
+(9) Juurdepääsuloal või selle kehtivuse pikendamise teatisel peavad olema järgmised andmed:
 
 - 1) juurdepääsuloa andmise või selle kehtivuse pikendamise kuupäev ja otsuse number;
 
@@ -46,8 +46,8 @@
 
 - 5) juurdepääsuloa kehtivusaeg.
 
-(10) Juurdepääsuloa andmisel või selle kehtivuse pikendamisel saadetakse teatis juurdepääsuloa toetaja kaudu juurdepääsuloa taotlejale viie tööpäeva jooksul otsuse tegemisest arvates.
+(10) Juurdepääsuloa andmisel või selle kehtivuse pikendamisel saadetakse teatis juurdepääsuloa toetaja kaudu või vastavas elektroonilises keskkonnas juurdepääsuloa taotlejale viie tööpäeva jooksul otsuse tegemisest arvates.
 
 (11) Julgeolekukontrolli teostanud asutus saadab viie tööpäeva jooksul juurdepääsuloa andmisest või selle kehtivuse pikendamisest keelduva otsuse tegemisest arvates juurdepääsuloa taotlejale otsuse ametlikult kinnitatud ärakirja ja juurdepääsuloa toetajale teate keelduva otsuse tegemisest, välja arvatud juhul, kui juurdepääsuloa toetaja on julgeolekukontrolli teostanud asutus.
 
-(12) Kui isik töötab ametikohal, millel töötamise eeltingimuseks on riigisaladusele juurdepääsu õiguse omamine, või kandideerib sellisele ametikohale, ja isikule keeldutakse juurdepääsuluba andmast või selle kehtivust pikendamast, siis lähtutakse käesoleva seaduse § 27 lõike 3 punktidest 1 ja 2.
+(12) Kui isik töötab töö- või ametikohal, mille ülesannete täitmise eeltingimuseks on riigisaladusele juurdepääsu õiguse omamine, või kandideerib sellisele ametikohale, ja isikule keeldutakse juurdepääsuluba andmast või selle kehtivust pikendamast, siis lähtutakse käesoleva seaduse § 27 lõike 3 punktidest 1 ja 2.
