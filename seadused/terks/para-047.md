@@ -1,5 +1,5 @@
-# § 47. Haigekassa lõpetamine
+# § 47. Tervisekassa lõpetamine
 
-(1) Haigekassa lõpetatakse seadusega.
+(1) Tervisekassa lõpetatakse seadusega.
 
-(2) Haigekassa lõpetamisel järelejäänud haigekassa vara antakse üle riigile, kui haigekassa lõpetamise seaduses ei ole ette nähtud teisiti.
+(2) Tervisekassa lõpetamisel järelejäänud Tervisekassa vara antakse üle riigile, kui Tervisekassa lõpetamise seaduses ei ole ette nähtud teisiti.

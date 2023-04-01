@@ -1,3 +1,3 @@
 # § 8. Nõukogu
 
-Haigekassa kõrgeim organ on haigekassa nõukogu. Nõukogul on 6 liiget.
+Tervisekassa kõrgeim organ on Tervisekassa nõukogu. Nõukogul on 6 liiget.

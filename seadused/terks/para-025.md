@@ -1,6 +1,6 @@
 # § 25. Nõuded juhatuse liikmele
 
-(1) Juhatuse liikmeks võib nimetada kõrgharidusega teovõimelise füüsilise isiku, kelle alaline elukoht on Eestis ning kellel on haigekassa juhtimiseks vajalikud teadmised, kutsealane sobivus ja laitmatu reputatsioon.
+(1) Juhatuse liikmeks võib nimetada kõrgharidusega teovõimelise füüsilise isiku, kelle alaline elukoht on Eestis ning kellel on Tervisekassa juhtimiseks vajalikud teadmised, kutsealane sobivus ja laitmatu reputatsioon.
 
 (2) Juhatuse liikmeks ei või olla nõukogu liige ja pankrotivõlgnik.
 

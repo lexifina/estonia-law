@@ -1,10 +1,10 @@
-# § 35. Haigekassa vara
+# § 35. Tervisekassa vara
 
-Haigekassa vara moodustub:
+Tervisekassa vara moodustub:
 
 - 1) riigieelarves sotsiaalmaksuseaduse § 7 lõikes 3 ja § 10 lõikes 2 sätestatud määras ravikindlustuseks ettenähtud sotsiaalmaksu osast, samuti ravikindlustuseks ettenähtud sotsiaalmaksu ülelaekumistest;
 
-- 1¹) tervishoiuteenuste korraldamise seaduse § 51 lõike 2 punkti 2 alusel haigekassa eelarvesse ülekantavast riigieelarve eraldisest;
+- 1¹) tervishoiuteenuste korraldamise seaduse § 51 lõike 2 punkti 2 alusel Tervisekassa eelarvesse ülekantavast riigieelarve eraldisest;
 
 - 1²) ravimiseaduse alusel tasutavast vaktsiinikahjude sundkindlustusmaksest;
 
