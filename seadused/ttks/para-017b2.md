@@ -1,10 +1,10 @@
 # § 17². Kiirabi rahastamise leping
 
-(1) Kiirabi rahastamiseks sõlmivad Eesti Haigekassa ja kiirabibrigaadi pidaja halduslepingu (edaspidi kiirabi rahastamise leping) kuni viieks aastaks, lähtudes halduskoostöö seaduses sätestatud tingimustest. Esimest korda sõlmitakse selline leping kiirabibrigaadi pidajaga kuni kolmeks aastaks.
+(1) Kiirabi rahastamiseks sõlmivad Tervisekassa ja kiirabibrigaadi pidaja halduslepingu (edaspidi kiirabi rahastamise leping) kuni viieks aastaks, lähtudes halduskoostöö seaduses sätestatud tingimustest. Esimest korda sõlmitakse selline leping kiirabibrigaadi pidajaga kuni kolmeks aastaks.
 
 (2) Kiirabi rahastamise lepingut ei pea sõlmima kõikide kiirabibrigaadi pidajatega.
 
-(3) Kiirabi rahastamise lepingu sõlmimise ja lepingu tähtaja üle otsustamisel hindab Eesti Haigekassa järgmisi asjaolusid:
+(3) Kiirabi rahastamise lepingu sõlmimise ja lepingu tähtaja üle otsustamisel hindab Tervisekassa järgmisi asjaolusid:
 
 - 1) konkreetse teeninduspiirkonna vajadus kiirabi järele ja kiirabi kättesaadavus;
 
@@ -28,23 +28,23 @@
 
 - 1) lepingu tähtaeg;
 
-- 2) Eesti Haigekassa rahastatava kiirabi valmisoleku ja kiirabi osutamise eest kiirabibrigaadi pidajale makstav summa ajaühikus ning makstav kogusumma;
+- 2) Tervisekassa rahastatava kiirabi valmisoleku ja kiirabi osutamise eest kiirabibrigaadi pidajale makstav summa ajaühikus ning makstav kogusumma;
 
 - 3) kiirabi valmisoleku tagamise ja kiirabi osutamise eest tasumisele kuuluv hind;
 
-- 4) nende kiirabibrigaadide nimekiri, kelle valmisolekut rahastatakse ja kelle osutatud kiirabi eest tasu makstakse, ning selle nimekirja muutumisest teatamise ja Eesti Haigekassaga kooskõlastamise kord;
+- 4) nende kiirabibrigaadide nimekiri, kelle valmisolekut rahastatakse ja kelle osutatud kiirabi eest tasu makstakse, ning selle nimekirja muutumisest teatamise ja Tervisekassaga kooskõlastamise kord;
 
 - 5) tundide arv ajaühikus, mille jooksul peab kiirabibrigaadi pidaja olema valmis kiirabi osutama;
 
-- 6) tähtaeg, mille jooksul peab kiirabibrigaadi pidaja esitama Eesti Haigekassale teabe kiirabi osutamise valmisoleku tagamise ja osutatud teenuse kohta, mille alusel makstakse kiirabibrigaadi pidajale tasu;
+- 6) tähtaeg, mille jooksul peab kiirabibrigaadi pidaja esitama Tervisekassale teabe kiirabi osutamise valmisoleku tagamise ja osutatud teenuse kohta, mille alusel makstakse kiirabibrigaadi pidajale tasu;
 
-- 7) juhtumid või töökorralduslikud muudatused, mille puhul on vajalik eelnev kirjalik kooskõlastus Eesti Haigekassaga;
+- 7) juhtumid või töökorralduslikud muudatused, mille puhul on vajalik eelnev kirjalik kooskõlastus Tervisekassaga;
 
-- 8) juhtumid, kui Eesti Haigekassa kiirabibrigaadi pidajale tasu ei maksa või võib tasutavat summat vähendada;
+- 8) juhtumid, kui Tervisekassa kiirabibrigaadi pidajale tasu ei maksa või võib tasutavat summat vähendada;
 
 - 9) juhtumid, kui pooltel on õigus ühepoolselt leping lõpetada, seda muuta või selle täitmine osaliselt või täielikult peatada, ja juhtumid, kui rikkumine on vabandatav;
 
-- 10) osutatud kiirabiteenuse kohta Eesti Haigekassale andmete esitamise sagedus ja esitatavate andmete koosseis;
+- 10) osutatud kiirabiteenuse kohta Tervisekassale andmete esitamise sagedus ja esitatavate andmete koosseis;
 
 - 11) kiirabibrigaadi pidaja aruandluskohustuse ning kiirabi osutamise valmisoleku ja osutatud teenuse kohta andmete esitamise kohustuse ulatus ning andmete koosseis;
 

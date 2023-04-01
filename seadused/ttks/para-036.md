@@ -14,4 +14,4 @@
 
 (3) [Kehtetu]
 
-(4) Perearst on kohustatud esitama Eesti Haigekassale käesoleva seaduse § 37 lõike 1 punktis 1 nimetatud taotluse esimesel võimalusel, kuid hiljemalt kuus kuud enne nimistuga perearstina töötamisest loobumist.
+(4) Perearst on kohustatud esitama Tervisekassale käesoleva seaduse § 37 lõike 1 punktis 1 nimetatud taotluse esimesel võimalusel, kuid hiljemalt kuus kuud enne nimistuga perearstina töötamisest loobumist.

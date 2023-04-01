@@ -18,6 +18,6 @@
 
 - 3) muudest käesoleva seaduse §-s 52 sätestatud allikatest.
 
-(3) Sotsiaalkindlustusamet arvestab käesoleva paragrahvi lõike 2 punktis 2 nimetatud riigieelarve eraldise summa ja kannab selle Eesti Haigekassale hiljemalt iga kalendrikuu viimaseks kuupäevaks.
+(3) Sotsiaalkindlustusamet arvestab käesoleva paragrahvi lõike 2 punktis 2 nimetatud riigieelarve eraldise summa ja kannab selle Tervisekassale hiljemalt iga kalendrikuu viimaseks kuupäevaks.
 
 (4) Riigieelarve eraldise arvestamise alused, eraldise arvestamise hulka kuuluvad mittetöötavad riikliku pensioni saajad ja andmete esitamise korra kehtestab Vabariigi Valitsus määrusega.

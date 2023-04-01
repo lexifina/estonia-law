@@ -2,7 +2,7 @@
 
 (1) Tervise infosüsteemis töödeldakse tervishoiuvaldkonnaga seotud andmeid tervishoiuteenuse osutamise lepingu sõlmimiseks ja täitmiseks, tervishoiuteenuste kvaliteedi ja patsiendi õiguste tagamiseks ning rahva tervise kaitseks, sealhulgas terviseseisundit kajastavate registrite pidamiseks, tervisestatistika tegemiseks ja tervishoiu juhtimiseks.
 
-(2) Tervise infosüsteemi kaasvastutavad töötlejad on Sotsiaalministeerium ja Eesti Haigekassa.
+(2) Tervise infosüsteemi kaasvastutavad töötlejad on Sotsiaalministeerium ja Tervisekassa.
 
 (3) Tervise infosüsteemi asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega, milles sätestatakse:
 
