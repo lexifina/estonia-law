@@ -24,7 +24,7 @@
 
 - 4) muud korraldusküsimused.
 
-(3) Retseptikeskuse vastutav töötleja on Eesti Haigekassa.
+(3) Retseptikeskuse vastutav töötleja on Tervisekassa.
 
 (4) Retseptikeskusesse andmete esitajad on:
 
@@ -36,7 +36,7 @@
 
 - 4) [Kehtetu]
 
-- 5) Eesti Haigekassa;
+- 5) Tervisekassa;
 
 - 6) Ravimiamet;
 
