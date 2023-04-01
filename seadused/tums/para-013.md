@@ -62,7 +62,7 @@
 
 - 12) [Kehtetu]
 
-- 13) kaitseväelasele sõjaväelisel väljaõppel või õppekogunemisel, rahvusvahelisel sõjalisel operatsioonil, Kaitseväe õhusõidukis või sõjalaeval antava toitlustamise maksumust;
+- 13) kaitseväelasele sõjaväelisel väljaõppel, reservteenistuses, rahvusvahelisel sõjalisel operatsioonil, Kaitseväe õhusõidukis või sõjalaeval antava toitlustamise maksumust;
 
 - 13¹) päästeseaduse § 47 lõike 1 ning politsei ja piirivalve seaduse § 72¹ lõike 1 alusel tagatava tasuta toitlustamise maksumust;
 
@@ -73,6 +73,8 @@
 - 16) politsei ja piirivalve seaduse § 37¹ lõike 8¹ alusel makstavat politseiametniku vormiriietuse hüvitist.
 
 - 17) kaitseväeteenistuse seaduse alusel rahvusvahelises sõjalises operatsioonis osalenud tegevväelasele ja teenistusülesannete täitmise tõttu püsiva tervisekahjustuse saanud tegevväelasele makstavat täiendus- ja ümberõppekulu hüvitist;
+
+- 17¹) kaitseväeteenistuse seaduse § 13 lõike 1¹ alusel makstavat tegevväelase individuaalvarustuse hüvitist ja sama seaduse § 54 lõike 14 alusel makstavat ajateenija eluasemelaenu intressi hüvitist;
 
 - 18) Kaitseliidu liikmele teenistuskohustuse täitmisel isikliku sõiduauto kasutamise eest Kaitseliidu seaduse § 67 lõike 2 alusel makstavat hüvitist.
 
