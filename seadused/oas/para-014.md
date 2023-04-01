@@ -1,0 +1,19 @@
+# § 14. Ohvriabi korraldamine
+
+(1) Ohvriabi korraldab Sotsiaalkindlustusamet.
+
+(2) Sotsiaalkindlustusameti ülesanded ohvriabi korraldamisel on:
+
+- 1) ohvriabiteenuste korraldamine;
+
+- 2) hüvitiste maksmise korraldamine;
+
+- 3) ööpäevaringse ohvriabi kriisitelefoni 116 006 pidamine;
+
+- 4) ohvriabi täienduskoolituste korraldamine;
+
+- 5) ohvriabi vabatahtlike kaasamine ja juhendamine;
+
+- 6) ennetus- ja teavitustegevuste korraldamine.
+
+(3) Ohvriabi korraldamisel teeb Sotsiaalkindlustusamet koostööd teiste riigi- ja kohaliku omavalitsuse asutustega ning füüsiliste ja juriidiliste isikutega.
