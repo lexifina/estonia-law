@@ -1,3 +1,3 @@
-# § 19. Töövõimetoetuse seaduse muutmine
+# § 19.
 
-Töövõimetoetuse seaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
