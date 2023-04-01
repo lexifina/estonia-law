@@ -6,7 +6,7 @@
 
 - 2) teavitab massiteabevahendite kaudu elanikkonda nakkushaiguse esinemisest ja haiguspuhangu tõrje meetmetest;
 
-- 3) teeb nakkushaiguse epideemilise leviku ohu korral immuunpreparaatide hankimise ja jaotamise ettepaneku Eesti Haigekassale;
+- 3) teeb nakkushaiguse epideemilise leviku ohu korral immuunpreparaatide hankimise ja jaotamise ettepaneku Tervisekassale;
 
 - 4) kogub, analüüsib ja avaldab andmeid immuniseerimiste kohta;
 

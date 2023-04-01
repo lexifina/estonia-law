@@ -28,6 +28,6 @@
 
 (5) Immuniseerimise korraldamise nõuded kehtestatakse valdkonna eest vastutava ministri määrusega.
 
-(5¹) Eesti Haigekassa korraldab riiklikult hangitud immuunpreparaatide jaotamist, säilitamist ja vedu ning külmahela toimimist. Immuunpreparaatide jaotamise põhimõtted kooskõlastatakse Terviseametiga.
+(5¹) Tervisekassa korraldab riiklikult hangitud immuunpreparaatide jaotamist, säilitamist ja vedu ning külmahela toimimist. Immuunpreparaatide jaotamise põhimõtted kooskõlastatakse Terviseametiga.
 
 (6) Immuunpreparaatide kvaliteedi, ohutuse ja tõhususe säilitamiseks peab olema tagatud külmahela toimimine kõikidel käitlemisetappidel. Immuunpreparaatide külmahela nõuete tagamine nende säilitamisel ning transportimisel toimub ravimiseaduse §-s 34 sätestatud alustel ja korras.
