@@ -14,7 +14,7 @@
 
 (2) Ravimiregistri pidamise eesmärk on:
 
-- 1) identifitseerida Eestis turustatavaid ravimeid ning selliseid eritoite ja toidulisandeid, mille eest tasu maksmise kohustuse võtab üle Eesti Haigekassa, tervishoius kasutatavates infosüsteemides ja teabevahetuses igale pakendisuurusele omistatud ainulaadse koodi kaudu;
+- 1) identifitseerida Eestis turustatavaid ravimeid ning selliseid eritoite ja toidulisandeid, mille eest tasu maksmise kohustuse võtab üle Tervisekassa, tervishoius kasutatavates infosüsteemides ja teabevahetuses igale pakendisuurusele omistatud ainulaadse koodi kaudu;
 
 - 2) anda avalikkusele teavet käesoleva lõike punktis 1 nimetatud ravimite ja toodete kohta;
 
@@ -22,8 +22,8 @@
 
 (2¹) Ravimiregistrisse kantud andmeid säilitatakse tähtajatult.
 
-(3) Ravimiregistris töödeldakse andmeid Eestis kehtiva müügiloaga ravimite, Eestis turustatavate müügiloata ravimite ja müügiloa kohustuseta veterinaarravimite kohta ning selliste eritoitude ja toidulisandite kohta, mille eest tasu maksmise kohustuse võtab üle Eesti Haigekassa. Ravimiregister on seotud Euroopa ravimite veebiportaaliga.
+(3) Ravimiregistris töödeldakse andmeid Eestis kehtiva müügiloaga ravimite, Eestis turustatavate müügiloata ravimite ja müügiloa kohustuseta veterinaarravimite kohta ning selliste eritoitude ja toidulisandite kohta, mille eest tasu maksmise kohustuse võtab üle Tervisekassa. Ravimiregister on seotud Euroopa ravimite veebiportaaliga.
 
-(4) Ravimiregistri vastutavad töötlejad on Ravimiamet ja Eesti Haigekassa.
+(4) Ravimiregistri vastutavad töötlejad on Ravimiamet ja Tervisekassa.
 
 (5) Andmed avalikustatakse Ravimiameti veebilehel, välja arvatud hinnakokkuleppega kehtestatud ravimpreparaatide hindade kohta, mis on juurdepääsupiiranguga. Kõik andmed on kättesaadavad X-tee kaudu.

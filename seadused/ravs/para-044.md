@@ -26,7 +26,7 @@
 
 - 2⁹) tagama inimtervishoius kasutatavate ravimite turvaelementide ehtsuse ja terviklikkuse kontrolli ning kõrvaldama kasutuselt ainulaadse identifikaatori, kui ravim väljastatakse käesoleva seaduse § 27 lõike 1 või § 28 lõike 1 alusel või käesoleva paragrahvi lõikes 4 nimetatud isikutele või jaemüügiõiguseta isikutele, kellel on õigus väljastada ravimeid üldsusele, välja arvatud väljastamisel haiglaapteegile;
 
-- 2¹⁰) tagama käesoleva seaduse 5¹. peatükis sätestatud vaktsiinikindlustusmakse tasumise ja andmete edastamise Eesti Haigekassale;
+- 2¹⁰) tagama käesoleva seaduse 5¹. peatükis sätestatud vaktsiinikindlustusmakse tasumise ja andmete edastamise Tervisekassale;
 
 - 3) tagama, et ravimeid väljastataks ainult nende ravimite käitlemise õigust omavale isikule käesoleva seaduse ja selle alusel kehtestatud õigusaktides ning teistes ravimite käitlemist reguleerivates õigusaktides sätestatud tingimustel ja korras;
 
