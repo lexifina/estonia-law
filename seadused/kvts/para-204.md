@@ -4,7 +4,7 @@
 
 (2) Õigus käesolevas peatükis sätestatud teenistusalasele tagatisele lõpeb, kui õigustatud isik:
 
-- 1) kannab vabadusekaotuslikku karistust;
+- 1) kannab reaalset vangistust;
 
 - 2) loobub ettenähtud tagatisest;
 

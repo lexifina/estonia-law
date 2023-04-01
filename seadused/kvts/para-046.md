@@ -4,6 +4,8 @@
 
 (2) Ajateenistuse kestuse kehtestab Vabariigi Valitsus määrusega.
 
-(3) Erakorralise seisukorra ajal võib riigikaitse huvidest lähtudes pikendada käesoleva paragrahvi lõike 2 alusel kehtestatud ajateenistuse kestust 12 kuuni, kui varem on kehtestatud sellest lühem ajateenistuse kestus.
+(3) Kõrgendatud kaitsevalmiduse, erakorralise seisukorra, mobilisatsiooni ja demobilisatsiooni ajal võib riigikaitse huvidest lähtudes pikendada käesoleva paragrahvi lõike 2 alusel kehtestatud ajateenistuse kestust 12 kuuni, kui varem on kehtestatud sellest lühem ajateenistuse kestus.
 
-(4) Erakorralise seisukorra ajal otsustab ajateenistuse kestuse pikendamise Vabariigi Valitsus korraldusega.
+(3¹) Kõrgendatud kaitsevalmiduse, erakorralise seisukorra, mobilisatsiooni ja demobilisatsiooni ajal võib riigikaitse huvidest lähtuvalt ajateenistuse kestust lühendada või ajateenistuse lõpetada.
+
+(4) Kõrgendatud kaitsevalmiduse, erakorralise seisukorra, mobilisatsiooni ja demobilisatsiooni ajal otsustab ajateenistuse kestuse pikendamise, selle lühendamise või ajateenistuse lõpetamise Vabariigi Valitsus korraldusega.

@@ -4,7 +4,7 @@
 
 (2) Kadett võetakse tegevteenistusse õppekava kahekordse nominaalkestuse ajaks.
 
-(3) Tegevväelane, kes saadetakse ressursimahukale koolitusele, võetakse tegevteenistusse kuni kümneks aastaks, arvestades ressursimahuka koolituse maksumust.
+(3) Tegevväelane, kes saadetakse ressursimahukale koolitusele, võetakse tegevteenistusse kuni kümneks aastaks, arvestades ressursimahuka koolituse maksumust või kestust vastavalt käesoleva seaduse § 156 lõike 7 alusel kehtestatud määrusele.
 
 (4) Käesoleva paragrahvi lõikeid 2 ja 3 ei kohaldata tegevväelase suhtes, kellel on määramata ajaga teenistussuhe.
 

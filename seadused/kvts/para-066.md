@@ -1,5 +1,5 @@
-# § 66. Asendusteenistuse kestuse peatumine
+# § 66. Korralise asendusteenistuse kestuse peatumine
 
-(1) Kaitseressursside Ameti otsuse alusel peatub asendusteenistuse kestus asendusteenistuja teenistuskohast omavolilise lahkumise ajaks.
+(1) Kaitseressursside Ameti otsuse alusel peatub korralise asendusteenistuse kestus asendusteenistuja teenistuskohast omavolilise lahkumise ajaks.
 
-(2) Asendusteenistusleping pikeneb asendusteenistuse kestuse peatumise aja võrra.
+(2) Asendusteenistusleping pikeneb korralise asendusteenistuse kestuse peatumise aja võrra.

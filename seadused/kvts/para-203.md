@@ -1,6 +1,6 @@
 # § 203. Teenistusalase tagatise saamise õiguse tekkimist välistavad asjaolud
 
-(1) Käesolevas peatükis sätestatut ei kohaldata ja teenistusülesande täitmiseks ei loeta, kui:
+(1) Käesoleva seaduse §-des 193–196, 198 ja 200 sätestatut ei kohaldata ja teenistusülesande täitmiseks ei loeta, kui:
 
 - 1) kaitseväelase või asendusteenistuja teenistussuhe oli peatunud sündmuse asetleidmise ajal käesoleva seaduse § 48 või § 66 või § 131 lõike 1 alusel;
 
@@ -24,4 +24,6 @@
 
 - 11) kaitseväelane või asendusteenistuja oli sündmuse asetleidmise ajal teenistusest kõrvaldatud distsiplinaarmenetluse tõttu või mõnel muul seaduses sätestatud alusel.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatule loetakse käesolevas peatükis sätestatud teenistusalasele tagatistele õiguse tekkimist välistavaks asjaoluks, kui arstliku komisjoni otsuse kohaselt puudub meditsiiniline seos teenistusülesannete täitmise ja tervisekahjustuse tekkimise vahel või asendusteenistuja puhul ei ole töötervishoiu ja tööohutuse seaduse alusel tehtud uurimisega tuvastatud tervisekahjustuse tekkimine tööõnnetuse või kutsehaiguse tagajärjel.
+(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatule loetakse käesoleva seaduse §-des 193–196, 198 ja 200 sätestatud teenistusalasele tagatisele õiguse tekkimist välistavaks asjaoluks, kui terviseseisundi hindamisega tuvastatakse meditsiinilise seose puudumine teenistusülesannete täitmise ja tervisekahjustuse tekkimise vahel või kui asendusteenistuja ja reservasendusteenistuja puhul ei ole töötervishoiu ja tööohutuse seaduse alusel tehtud uurimisega tuvastatud tervisekahjustuse tekkimine tööõnnetuse või kutsehaiguse tagajärjel.
+
+(3) Käesolevas peatükis sätestatut ei kohaldata, kui teenistusülesande täitmise ajal kaitseväelasele, asendusteenistujale või reservasendusteenistujale vaktsineerimise tagajärjel tekkinud kahju kuulub hüvitamisele ravimiseaduse alusel.

@@ -1,7 +1,7 @@
 # § 77. Reservväelase arstlik läbivaatus ja terviseseisundi hindamine
 
-(1) Reservväelasele teeb arstliku läbivaatuse Kaitseväe juhataja volitatud struktuuriüksuse ülema määratud arst 24 tunni jooksul õppekogunemiskohta saabumisest arvates.
+(1) Kaitseväe juhataja või tema volitatud ülema määratud arst teeb reservväelasele vajaduse korral arstliku läbivaatuse kogunemiskohta saabumisel.
 
-(2) Kaitseväe juhataja volitatud struktuuriüksuse ülema määratud tervishoiutöötaja annab reservväelasele tema terviseseisundist tulenevaid ravisoovitusi, vajaduse korral määrab piirangud ja eritingimused teenistusülesannete täitmisel.
+(2) Kaitseväe juhataja või tema volitatud ülema määratud tervishoiutöötaja annab reservväelasele terviseseisundist tulenevaid ravisoovitusi ning vajaduse korral määrab piirangud ja eritingimused teenistusülesannete täitmisel.
 
-(3) Reservväelane suunatakse kaitseväeteenistuskohustuslase tervisenõuetele vastavuse hindamiseks arstlikku komisjoni, kui Kaitseväe juhataja volitatud struktuuriüksuse ülema määratud arsti otsusel ei ole reservväelane terviseseisundi tõttu võimeline teenistusülesandeid täitma.
+(3) Kui reservväelane ei ole terviseseisundi tõttu võimeline teenistusülesandeid täitma, hinnatakse tema terviseseisundi vastavust kaitseväeteenistuskohustuslase tervisenõuetele käesoleva seaduse § 26¹ lõike 11 alusel kehtestatud korra kohaselt.

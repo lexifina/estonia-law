@@ -6,4 +6,4 @@
 
 (2¹) Vanglas arestialuse paigutamise korra erandjuhul kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Reservväelane ja tegevväelane kannab talle määratud aresti käesoleva seaduse § 156 lõikes 1 nimetatud arestimajas, ajateenija käesoleva seaduse §-s 156 nimetatud arestimajas või Kaitseväe arestimajas. Kaitseväelase võib talle kaitseväeteenistuse seaduse alusel määratud distsiplinaararesti kandmiseks paigutada käesoleva seaduse §-s 156 nimetatud arestimajja.
+(3) Reservväelane ja tegevväelane kannab talle määratud aresti käesoleva seaduse §-s 156 nimetatud arestimajas või vanglas ning ajateenija §-s 156 nimetatud arestimajas, vanglas või Kaitseväe arestimajas. Kaitseväelase võib talle kaitseväeteenistuse seaduse alusel määratud distsiplinaararesti kandmiseks paigutada käesoleva seaduse §-s 156 nimetatud arestimajja või vanglasse.

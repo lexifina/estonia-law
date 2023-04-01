@@ -16,15 +16,19 @@
 
 - 3) isik on kriminaalasjas kahtlustatav või süüdistatav, kuni kriminaalmenetluse lõpetamiseni;
 
-- 4) isik kannab vabadusekaotuslikku karistust;
+- 4) isik on vangistusseaduse tähenduses kinnipeetav;
 
-- 5) isik on süüdi mõistetud karistusseadustiku 8., 9., 15., 18. või 22. peatükis sätestatud kuriteos või 13. peatükis sätestatud kuriteos, mille eest on talle mõistetud vabadusekaotuslik karistus;
+- 5) on jõustunud kohtuotsus isiku karistamise kohta reaalse vangistusega üle ühe aasta;
 
 - 6) isik ei vasta või ajutiselt ei vasta kaitseväeteenistuskohustuslase või tegevväelase tervisenõuetele;
 
 - 7) isik on mõjuva põhjuseta jätnud tähtajaks tegemata Kaitseressursside Ameti otsuse tegemiseks vajalikud toimingud või keeldunud nende tegemisest.
 
-(5) Kaitseressursside Amet teatab kaitseväekohustuseta isikule kaitseväeteenistuskohustuslase tervisenõuetele vastavuse hindamiseks arstlikku komisjoni ilmumise aja ja koha.
+(4¹) Kaitseväekohustust võtta sooviva isiku terviseseisundi vastavust kaitseväeteenistuskohustuslase tervisenõuetele hinnatakse käesoleva seaduse § 26¹ lõike 11 alusel kehtestatud korra kohaselt.
+
+(5) Kaitseväekohustust võtta soovivale isikule, kelle terviseseisundit ei ole võimalik hinnata tervise infosüsteemi andmete või terviseseisundit kajastavate dokumentide põhjal, teatab Kaitseressursside Amet arstliku läbivaatuse ning vajaduse korral terviseuuringute tegemiseks määratud aja ja koha.
+
+(5¹) Kaitseväekohustust võtta sooviva isiku terviseseisundi hindamiseks arstlikul läbivaatusel või terviseuuringul viibimisega seotud sõidu- ning toidukulu hüvitamise tingimused, ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Kaitseväekohustuslaseks tunnistamisel märgib Kaitseressursside Amet kaitseväekohustuseta isiku andmed kaitseväekohustuslaste registris järgmiselt:
 

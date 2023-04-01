@@ -10,7 +10,7 @@
 
 - 4) üldsusele suunatud ja avalikest allikatest kättesaadavaid isikuandmeid.
 
-(2) Teabe töötlemine toimub vahetult Kaitseministeeriumi, Kaitseressursside Ameti, Kaitseväe, Kaitseressursside Ameti arstliku komisjoni, Kaitseväe arstliku komisjoni või Kaitseministeeriumi arstliku vaidekomisjoni (edaspidi käesolevas paragrahvis koos kaitseväekohustust korraldav asutus) poolt.
+(2) Teabe töötlemine toimub vahetult Kaitseministeeriumi, Kaitseressursside Ameti, Kaitseväe ja terviseseisundi hindamisse kaasatud tervishoiuteenuse osutaja (edaspidi käesolevas paragrahvis koos kaitseväekohustust korraldav asutus) poolt.
 
 (3) Kaitseväekohustust korraldav asutus võib teabe töötlemisel piirata järgmisi andmesubjekti õigusi, sealhulgas:
 

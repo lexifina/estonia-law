@@ -28,7 +28,7 @@
 
 (6) Kui käesoleva seaduse § 42 lõikes 3 nimetatud asjaolude kaalumise või käesoleva seaduse § 42 lõike 1 punktis 3 nimetatud tingimuste kontrollimise tulemusel ei ole võimalik isikule anda töötlemisluba või selle kehtivust pikendada taotluses märgitud taseme riigisaladuse töötlemiseks, kuid oleks võimalik anda töötlemisluba või pikendada selle kehtivust madalama taseme riigisaladuse töötlemiseks, antakse töötlemisluba või pikendatakse selle kehtivust madalama taseme riigisaladuse töötlemiseks, kui töötlemisloa taotleja ja toetaja seda vajalikuks peavad.
 
-(7) Töötlemisluba antakse või selle kehtivust pikendatakse tähtajaliselt, kui riigisaladuse või seda sisaldavate salastatud teabekandjate töötlemise vajadus väljaspool riigiasutuse või Eesti Panga valduses olevat kinnis- ja vallasasja on ajutine, kuid füüsilisest isikust taotleja puhul mitte kauemaks kui riigisaladusele juurdepääsu õiguse lõppemiseni.
+(7) Töötlemisluba antakse või selle kehtivust pikendatakse tähtajaliselt, kui riigisaladuse või seda sisaldavate salastatud teabekandjate töötlemise vajadus väljaspool riigiasutuse, Kaitseliidu või Eesti Panga valduses olevat kinnis- ja vallasasja on ajutine, kuid füüsilisest isikust taotleja puhul mitte kauemaks kui riigisaladusele juurdepääsu õiguse lõppemiseni.
 
 (8) Töötlemisluba või selle kehtivuse pikendamine vormistatakse Kaitsepolitseiameti turvaelementidega kirjaplangil. Töötlemisloal või selle kehtivuse pikendamise teatisel peavad olema järgmised andmed:
 
@@ -44,6 +44,6 @@
 
 - 6) töötlemisloa kehtivusaeg.
 
-(9) Töötlemisloa või selle kehtivuse pikendamisel saadab Kaitsepolitseiamet vastava teatise töötlemisloa toetaja kaudu loa taotlejale viie tööpäeva jooksul arvates otsuse tegemisest.
+(9) Töötlemisloa või selle kehtivuse pikendamisel saadab Kaitsepolitseiamet vastava teatise töötlemisloa toetaja kaudu või vastavas elektroonilises keskkonnas loa taotlejale viie tööpäeva jooksul arvates otsuse tegemisest.
 
 (10) Töötlemisloa andmisest või selle kehtivuse pikendamisest keeldumisel saadab Kaitsepolitseiamet viie tööpäeva jooksul arvates otsuse tegemisest motiveeritud otsuse ametlikult kinnitatud ärakirja isikule, kellele keelduti töötlemisluba andmast või selle kehtivust pikendamast, ja teate vastava otsuse tegemisest töötlemisloa toetajale.

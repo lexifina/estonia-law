@@ -6,6 +6,6 @@
 
 - 2) ei ilmu Kaitseressursside Ametisse või ameti määratud kohta vajalike toimingute tegemiseks;
 
-- 3) ei osale käesoleva seaduse kohaselt terviseseisundi hindamisel või arstliku komisjoni suunamisel täiendaval arstlikul läbivaatusel või uuringul ettenähtud ulatuses või kui ta ei osale kutsesobivuse hindamisel.
+- 3) ei osale käesoleva seaduse kohaselt terviseseisundi hindamiseks määratud arstlikul läbivaatusel või terviseuuringul ettenähtud ulatuses või kutsesobivuse hindamisel.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud ettekirjutuse täitmata jätmisel võib Kaitseressursside Amet rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 640 eurot.

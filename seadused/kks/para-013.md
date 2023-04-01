@@ -10,4 +10,6 @@
 
 (4) [Kehtetu]
 
-(5) Valdkonna eest vastutav minister kehtestab nõuded üksuste reageerimiskiirusele, väljaõppe tasemele ja varustatusele.
+(5) Valdkonna eest vastutav minister kehtestab nõuded üksuste reageerimiskiirusele ja varustatusele.
+
+(6) Nõuded üksuste väljaõppe tasemele kehtestab Kaitseväe juhataja.

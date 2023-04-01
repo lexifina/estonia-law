@@ -20,7 +20,7 @@
 
 - 7) juriidilise isiku aktsionäri või osaniku, nõukogu või juhatuse liikme või juriidilise isiku juhtimise üle valitsevat mõju omava muu isiku suhtes esineb käesoleva seaduse § 40 lõike 1 punktides 5‒9 nimetatud asjaolu;
 
-- 8) loa omaja ei osale kutsealusena Kaitseressursside Ameti arstlikus komisjonis terviseseisundi hindamisel, ei asu ajateenistusse või eirab õppekogunemisele ilmumise kohustust;
+- 8) loa omaja ei osale kutsealusena Kaitseressursside Ametis terviseseisundi hindamisel, ei asu ajateenistusse või eirab reservteenistusse ilmumise kohustust;
 
 - 9) loa omaja ei vasta käesoleva seaduse § 29 lõikes 2–3 või § 31 lõike 1 punktis 2, 2¹ või 7 sätestatud nõudele.
 

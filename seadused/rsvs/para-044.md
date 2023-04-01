@@ -14,7 +14,7 @@
 
 (2) Töötlemisluba tunnistatakse kehtetuks, kui:
 
-- 1) isikul ei ole enam põhjendatud vajadust töödelda riigisaladust või seda sisaldavaid salastatud teabekandjaid väljaspool riigiasutuse valduses olevat kinnis- ja vallasasja;
+- 1) isikul ei ole enam põhjendatud vajadust töödelda riigisaladust või seda sisaldavaid salastatud teabekandjaid väljaspool riigiasutuse, Kaitseliidu või Eesti Panga valduses olevat kinnis- ja vallasasja;
 
 - 2) isiku loodud tingimused ei vasta käesolevas seaduses ja selle alusel antud õigusaktides riigisaladuse ja seda sisaldavate teabekandjate kaitseks kehtestatud tingimustele;
 
@@ -22,7 +22,7 @@
 
 - 4) juriidilise isiku puhul esineb käesoleva seaduse § 42 lõikes 2 nimetatud asjaolu.
 
-(3) Kui põhjendatud vajadus töödelda riigisaladust või seda sisaldavaid salastatud teabekandjaid väljaspool riigiasutuse valduses olevat kinnis- ja vallasasja langeb ära lühiajaliselt, siis võib töötlemisloa jätta kehtetuks tunnistamata.
+(3) Kui põhjendatud vajadus töödelda riigisaladust või seda sisaldavaid salastatud teabekandjaid väljaspool riigiasutuse, Kaitseliidu või Eesti Panga valduses olevat kinnis- ja vallasasja langeb ära lühiajaliselt, siis võib töötlemisloa jätta kehtetuks tunnistamata.
 
 (4) Juriidilisele isikule antud töötlemisloa võib tunnistada kehtetuks ka juhul, kui:
 

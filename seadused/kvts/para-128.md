@@ -4,7 +4,7 @@
 
 (2) Tegevväelase rahuaja ametikoha palgaastmestiku kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Kadetile makstakse ainult põhipalka ja talle ei maksta avaliku teenistuse seaduses sätestatud muutuvpalka.
+(3) [Kehtetu]
 
 (4) Palgajuhendi kehtestab Kaitseväe juhataja.
 

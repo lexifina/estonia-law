@@ -1,6 +1,6 @@
 # § 113. Tegevväelase lähetus
 
-(1) Tegevväelase lähetus on tegevväelase viibimine teenistusülesannete täitmisel väljaspool rahuaja ametikoha asukohta kindlaksmääratud ajavahemikus.
+(1) Tegevväelase lähetus on tegevväelase viibimine teenistusülesannete täitmisel väljaspool rahuaja ametikoha asukohta või paikkonda kindlaksmääratud ajavahemikus.
 
 (2) Tegevväelast võib lähetada riigisiseselt või välisriiki.
 

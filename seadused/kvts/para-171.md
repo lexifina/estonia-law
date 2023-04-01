@@ -1,6 +1,6 @@
 # § 171. Distsiplinaararest
 
-(1) Distsiplinaararest on distsiplinaarsüüteo toimepannud kaitseväelase paigutamine distsiplinaarkaristuse kandmise ajaks vangistusseaduse § 156 lõikes 1 nimetatud arestimajja (edaspidi politsei arestimaja) või Kaitseväe arestimajja või kaitseväelase eraldamine teistest kaitseväelastest selleks ettenähtud ruumi distsiplinaarkaristuse kandmise ajaks.
+(1) Distsiplinaararest on distsiplinaarsüüteo toimepannud kaitseväelase paigutamine distsiplinaarkaristuse kandmise ajaks vangistusseaduse § 156 lõikes 1 nimetatud arestimajja (edaspidi politsei arestimaja), vanglasse või Kaitseväe arestimajja või kaitseväelase eraldamine teistest kaitseväelastest selleks ettenähtud ruumi distsiplinaarkaristuse kandmise ajaks.
 
 (2) Distsiplinaararest määratakse kaitseväelasele, kes on raskelt või korduvalt rikkunud kaitseväelist distsipliini.
 

@@ -2,7 +2,7 @@
 
 (1) Püsiv töövõimetus käesoleva seaduse tähenduses on rohkem kui 182 järjestikuse kalendripäeva jooksul esinev oluline funktsioonihäire, mis on tekkinud kaitseväe- või asendusteenistuses teenistusülesannete täitmise tõttu saadud tervisekahjustuse tagajärjel.
 
-(2) Püsiva töövõimetuse, selle ulatuse, põhjuse ja kestuse tuvastab Kaitseväe arstlik komisjon püsiva töövõimetuse ekspertiisiga.
+(2) [Kehtetu]
 
 (3) Püsiva töövõimetuse ulatust väljendatakse töövõime kaotuse protsentides nulliga lõppeva arvuna.
 

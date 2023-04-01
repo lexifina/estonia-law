@@ -6,4 +6,4 @@
 
 (3) Tegevväelase füüsilise ettevalmistuse nõuded avalikustatakse Kaitseväe veebilehel.
 
-(4) Tegevväelase füüsilise ettevalmistuse hindamise korra kehtestab Kaitseväe juhataja või tema volitatud struktuuriüksuse ülem.
+(4) Tegevväelase füüsilise ettevalmistuse hindamise korra kehtestab Kaitseväe juhataja või tema volitatud ülem.

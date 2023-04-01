@@ -1,10 +1,10 @@
 # § 64. Asendusteenistuja tagatised ja piirangud
 
-(1) Asendusteenistujale makstakse asendusteenistuse kestel igakuist toetust.
+(1) Asendusteenistujale makstakse korralise asendusteenistuse kestel igakuist toetust.
 
 (2) Asendusteenistuja toetuse maksmise ulatuse ja korra kehtestab Vabariigi Valitsus määrusega.
 
-(3) Teenistuskoha juht annab asendusteenistujale asendusteenistuse ajal puhkust 15 päeva.
+(3) Teenistuskoha juht annab asendusteenistujale korralise asendusteenistuse ajal puhkust 15 päeva.
 
 (4) Teenistuskoha juht võib anda asendusteenistujale eeskujuliku teenistuse eest lisapuhkust kuni kümme päeva.
 

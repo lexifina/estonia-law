@@ -1,17 +1,21 @@
 # § 98. Tegevväelase arstlik läbivaatus ja tervisenõuetele vastavuse hindamine
 
-(1) Arstlik läbivaatus ja tervisenõuetele vastavuse hindamine Kaitseväe arstlikus komisjonis tehakse:
+(1) Tegevväelase tervisenõuetele vastavust hinnatakse käesoleva seaduse § 26¹ lõike 11 alusel kehtestatud korra kohaselt:
 
 - 1) enne tegevteenistusse võtmist;
 
-- 2) määramata ajaga või määratud ajaga tegevteenistuse korral igal kolmandal aastal katkematusse tegevteenistusse asumisest arvates.
+- 2) määramata ajaga või määratud ajaga tegevteenistuse korral igal kolmandal aastal katkematusse tegevteenistusse asumisest arvates, kui eelneva terviseseisundi hindamise käigus ei ole sätestatud lühemat tähtaega;
 
-(2) Arstlikul läbivaatusel ja tervisenõuetele vastavuse hindamisel osalemine on kohustuslik.
+- 3) ajutise töövõimetuse lõppemise järel, kui tegevväelase teenistussuhe on ajutise töövõimetuse tõttu peatunud üle 60 päeva järjest.
 
-(3) Tegevväelane, kelle tegevteenistussuhe on tema ajutise töövõimetuse tõttu peatunud rohkem kui 60 päeva järjest, peab ajutise töövõimetuse lõppedes läbima tegevväelase tervisenõuetele vastavuse hindamise Kaitseväe arstlikus komisjonis.
+(2) Tegevteenistusse asuda sooviv isik peab tegevväelase tervisenõuetele vastavuse hindamiseks andma nõusoleku tema kohta tervise infosüsteemis olevate isikuandmete kasutamiseks.
 
-(4) Tegevväelase rahuaja ametikohajärgse struktuuriüksuse ülema määratud tervishoiutöötaja annab tegevväelase terviseseisundist tulenevaid ravisoovitusi ning määrab tegevväelasele piirangud ja eritingimused teenistusülesannete täitmisel.
+(3) Rahvusvahelisele sõjalisele operatsioonile lähetatavale tegevväelasele tehakse arstlik läbivaatus ja vajaduse korral terviseuuringud 30 päeva jooksul enne lähetuse algust ja 90 päeva jooksul pärast lähetuse lõppemist.
 
-(5) Rahvusvahelisele sõjalisele operatsioonile lähetatav tegevväelane peab läbi tegema arstliku läbivaatuse ja terviseuuringu 30 päeva jooksul enne lähetuse algust ja 30 päeva jooksul pärast lähetuse lõppemist.
+(4) Käesoleva paragrahvi lõikes 3 nimetatud arstliku läbivaatuse ja terviseuuringute tegemise korra kehtestab Kaitseväe juhataja.
 
-(6) Tegevväelase rahuaja ametikoha tervisenõuded kehtestab Kaitseväe juhataja või tema volitatud struktuuriüksuse ülem.
+(5) Arstlikul läbivaatusel ja tervisenõuetele vastavuse hindamisel osalemine on kohustuslik.
+
+(6) Tegevväelase rahuaja ametikohajärgse struktuuriüksuse ülema määratud tervishoiutöötaja annab tegevväelase terviseseisundist tulenevaid ravisoovitusi ning vajaduse korral määrab tegevväelasele piirangud ja eritingimused teenistusülesannete täitmisel.
+
+(7) Tegevväelase rahuaja ametikoha tervisenõuded kehtestab Kaitseväe juhataja või tema volitatud ülem.

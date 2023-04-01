@@ -1,18 +1,20 @@
 # § 80. Reservis oleva isiku ja reservväelase tagatised
 
-(1) Reservis olevale isikule hüvitatakse piirmäära ulatuses sõidukulu õppekogunemisele ja sealt tagasi.
+(1) Reservteenistusse kutsutud isikule hüvitatakse piirmäära ulatuses reservteenistusse ja sealt tagasi sõidu kulu.
 
-(2) Õppekogunemisel osalenud reservis olevale isikule sõidukulu hüvitamise tingimused, ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(2) Reservteenistusse kutsutud isikule sõidukulu hüvitamise tingimused, ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Reservis olevale isikule makstakse arstlikus komisjonis ja täiendaval arstlikul läbivaatusel või terviseuuringul viibimisega seotud sõidu- ja toidukulu katteks hüvitist.
+(3) Reservis olevale isikule makstakse kaitseväeteenistuskohustuslase tervisenõuetele vastavuse hindamiseks arstlikul läbivaatusel või terviseuuringul viibimisega seotud sõidu- ja toidukulu katteks hüvitist.
 
-(4) Reservis oleva isiku arstlikus komisjonis, täiendaval arstlikul läbivaatusel või terviseuuringul viibimisega seotud sõidu- ja toidukulu hüvitamise ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(4) Reservis oleva isiku terviseseisundi hindamiseks arstlikul läbivaatusel või terviseuuringul viibimisega seotud sõidu- ja toidukulu hüvitamise tingimused, ulatuse ja korra valdkonna eest vastutav minister määrusega.
 
-(5) Reservväelasele makstakse õppekogunemisel osalemise aja eest toetust.
+(5) Reservväelasele makstakse reservteenistuses oldud aja eest toetust.
 
-(6) Õppekogunemisel osalemise aja eest makstava toetuse ulatuse ja maksmise korra kehtestab Vabariigi Valitsus määrusega.
+(6) Reservteenistuses oldud aja eest makstava toetuse ulatuse ja maksmise korra kehtestab Vabariigi Valitsus määrusega.
 
-(7) Reservväelasele tagatakse õppekogunemise läbiviimise kohas tasuta transport, majutus ja toitlustus.
+(6¹) Reservteenistuses viibimise ajal võib reservväelase tööandja säilitada või hüvitada isikule tema töötasu või palga või hüvitada töötasu või palga ja reservteenistuses osalemise aja eest makstud toetuse vahe.
+
+(7) Reservväelasele tagatakse reservteenistuses transport, majutus ja toitlustus.
 
 (8) Reservväelasele tagatava toitlustuse ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
 

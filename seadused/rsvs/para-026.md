@@ -10,7 +10,9 @@
 
 - 4) tunnistajakaitse kaitseabinõude kohaldamisest tulenevalt või
 
-- 5) uurimisasutuse, prokuratuuri või kohtu määruse alusel.
+- 5) uurimisasutuse, prokuratuuri või kohtu määruse alusel;
+
+- 6) julgeolekukontrolli teostava asutuse otsuse alusel.
 
 (2) Kõrgema taseme riigisaladusele juurdepääsu õigus annab õiguse juurdepääsuks ka madalama taseme riigisaladusele. Madalama taseme riigisaladusele juurdepääsu õigus ei anna õigust juurdepääsuks kõrgema taseme riigisaladusele.
 

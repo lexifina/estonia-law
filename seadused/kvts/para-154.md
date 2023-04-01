@@ -4,7 +4,9 @@
 
 - 1) asjaoludest nähtub tegevväelase teadmiste ja oskuste vähesus teenistusülesannete täitmiseks kehtestatud nõuetele vastavas ulatuses ning see ei võimalda tal tegevteenistussuhet jätkata ja seda ei saanud ette näha tegevväelase tegevteenistusse võtmisel;
 
-- 2) tegevväelane on teadmata kadunud.
+- 2) tegevväelane on teadmata kadunud;
+
+- 3) puudub käesoleva seaduse § 98 lõikes 2 ettenähtud nõusolek.
 
 (2) Tegevväelase tegevteenistusest vabastamine käesoleva paragrahvi lõike 1 punktis 1 sätestatud alusel ei ole lubatud, kui teda on võimalik tema nõusolekul üle viia teisele rahuaja ametikohale, mille teenistusülesanded on olulises ulatuses sarnased olemasoleva ametikoha teenistusülesannetega ning teenistusülesannete täitmine on käesoleva paragrahvi lõike 1 punktis 1 nimetatud asjaolust hoolimata võimalik.
 

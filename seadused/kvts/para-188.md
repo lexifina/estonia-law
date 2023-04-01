@@ -10,6 +10,6 @@
 
 (5) Distsiplinaarkaristuse määranud ülem vastutab distsiplinaarkaristuse õigeaegse täideviimise eest.
 
-(5¹) Distsiplinaararesti täideviimine lõpetatakse ja distsiplinaararest loetakse kantuks, kui kaitseväelase terviseseisund ei võimalda distsiplinaararesti kanda politsei arestimajas või Kaitseväe arestimajas või selleks ettenähtud ruumis.
+(5¹) Distsiplinaararesti täideviimine lõpetatakse ja distsiplinaararest loetakse kantuks, kui kaitseväelase terviseseisund ei võimalda distsiplinaararesti kanda politsei arestimajas, vanglas või Kaitseväe arestimajas või selleks ettenähtud ruumis.
 
 (6) Kaitseväelase suhtes kohaldatud distsiplinaarkaristuste täideviimise ja distsiplinaarkaristuste arvestuse pidamise korra kehtestab Kaitseväe juhataja.

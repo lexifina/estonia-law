@@ -10,4 +10,4 @@
 
 - 4) riiklike ülesannete täitmiseks välisriigis pikemalt kui kuueks kuuks (edaspidi pikaajaline välislähetus).
 
-(2) Tegevväelase välisriiki lähetamise otsustab Kaitseväe juhataja, kui käesolevas seaduses ei ole sätestatud teisiti.
+(2) Tegevväelase välisriiki lähetamise otsustab Kaitseväe juhataja või tema volitatud ülem, kui käesolevas seaduses ei ole sätestatud teisiti.

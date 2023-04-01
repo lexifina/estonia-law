@@ -34,9 +34,9 @@
 
 - 13) [Kehtetu]
 
-- 14) on väärteomenetluse korras karistatud ajateenistuse kohustuse eiramise või õppekogunemise eiramise eest;
+- 14) on väärteomenetluse korras karistatud ajateenistuse kohustuse eiramise või reservteenistusse ilmumise kohustuse eiramise eest;
 
-- 14¹) ei osale kutsealusena Kaitseressursside Ameti arstlikus komisjonis terviseseisundi hindamisel, ei asu ajateenistusse või eirab õppekogunemisele ilmumise kohustust;
+- 14¹) ei osale kutsealusena Kaitseressursside Ametis terviseseisundi hindamisel, ei asu ajateenistusse või eirab reservteenistusse ilmumise kohustust;
 
 - 15) ei täida lapse ülalpidamise kohustust.
 

@@ -12,9 +12,9 @@
 
 - 2²) Vabariigi Presidendi ametivolituste ajal ja pärast ametivolituste lõppemist Vabariigi Presidendi mittetöötav abikaasa, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
 
-- 3) ajateenija või asendusteenistuja;
+- 3) ajateenija, asendusteenistuja või erakorralises reservasendusteenistuses osalev reservasendusteenistuja;
 
-- 3¹) isik, kellel on aja-, reserv- või asendusteenistuse ajal tekkinud ajutine töövõimetus, kui isiku eest ei maksta sotsiaalmaksu käesoleva seaduse § 2 lõikes 1 või käesolevas lõikes sätestatud muul alusel;
+- 3¹) isik, kellel on ajateenistuse, reservteenistuse, korralise asendusteenistuse või reservasendusteenistuse ajal tekkinud ajutine töövõimetus, kui isiku eest ei maksta sotsiaalmaksu käesoleva seaduse § 2 lõikes 1 või käesolevas lõikes sätestatud muul alusel;
 
 - 3²) pikaajaliselt välisriiki riiklike ülesannete täitmiseks lähetatud tegevväelase kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
 
@@ -60,7 +60,7 @@
 
 (2²) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud isiku eest makstav sotsiaalmaks arvutatakse samas punktis nimetatud abikaasatasu summalt.
 
-(2³) Käesoleva paragrahvi lõike 1 punktis 3¹ nimetatud isiku eest makstakse sotsiaalmaksu ajutise töövõimetuse ajal, kuid mitte kauem kui viis kuud isiku aja-, reserv- või asendusteenistusest vabastamisest arvates.
+(2³) Käesoleva paragrahvi lõike 1 punktis 3¹ nimetatud isiku eest makstakse sotsiaalmaksu ajutise töövõimetuse ajal, kuid mitte kauem kui viis kuud isiku ajateenistusest, reservteenistusest, korralisest asendusteenistusest või reservasendusteenistusest vabastamisest arvates.
 
 (2⁴) Käesoleva paragrahvi lõike 1 punktis 14 nimetatud isiku eest makstav sotsiaalmaks arvutatakse igaks aastaks riigieelarvega kehtestatud doktoranditoetuse suuruselt.
 

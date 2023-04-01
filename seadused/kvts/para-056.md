@@ -12,7 +12,7 @@
 
 (2) Ajateenistuskoha ülem vabastab ajateenija ajateenistusest enne ajateenistustähtaja lõppemist, kui ajateenistuse ajal:
 
-- 1) ajateenija ei vasta või ajutiselt ei vasta Kaitseväe arstliku komisjoni otsusel kaitseväeteenistuskohustuslase tervisenõuetele;
+- 1) ajateenija ei vasta või ajutiselt ei vasta kaitseväeteenistuskohustuslase tervisenõuetele;
 
 - 2) sai ajateenija lapsevanemaks või muuks last ülalpidavaks isikuks, mistõttu on ta kohustatud ülal pidama vähemalt ühte alla kolmeaastast last ning ülalpidamiskohustus tuleneb perekonnaseadusest;
 
@@ -26,13 +26,15 @@
 
 - 7) kohaldatakse ajateenijale tõkendina elukohast lahkumise keeldu või vahi alla võtmist;
 
-- 8) jõustub kohtuotsus, millega ajateenijale mõistetakse vabadusekaotuslik karistus.
+- 8) on jõustunud kohtuotsus, millega ajateenijale on mõistetud reaalne vangistus.
 
 (3) Ajateenistuskoha ülem võib ajateenija ajateenistusest vabastada, kui:
 
 - 1) ajateenijal on tekkinud raske perekondlik olukord;
 
-- 2) esmase sõjaväelise väljaõppe läbinud ajateenija võetakse tegevteenistusse kadetina.
+- 2) esmase sõjaväelise väljaõppe läbinud ajateenija võetakse tegevteenistusse kadetina;
+
+- 3) esmase sõjaväelise väljaõppe läbinud ajateenija asub kõrgharidust omandama arsti või õe erialal.
 
 (4) Esmane sõjaväeline väljaõpe on väljaõpe, mille käigus omandatakse lahingutegevuseks ja edasise teenistuse jätkamiseks vajalikud esmased sõjaväelised teadmised, oskused ja hoiakud.
 

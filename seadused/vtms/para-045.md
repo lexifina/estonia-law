@@ -10,6 +10,8 @@
 
 - 4) vanglaametnik karistusseadustiku § 325 lõikes 1 või lennundusseaduse §-s 60¹⁴ ettenähtud väärteo puhul;
 
-- 5) Kaitseväe järelevalve pädevusega ametnik lennundusseaduse §-s 60¹⁴ ettenähtud väärteo puhul.
+- 5) Kaitseväe järelevalve pädevusega ametnik lennundusseaduse §-s 60¹⁴ ettenähtud väärteo puhul;
+
+- 6) Kaitseväe ametnik kaitseväeteenistuse seaduse §-s 224¹ ning Kaitseväe korralduse seaduse §-des 56² ja 56³ ettenähtud väärtegude puhul.
 
 (2) Kohtuvälise menetleja ametnik, kellel ei ole isiku kinnipidamise õigust, võib esitada Politsei- ja Piirivalveametile taotluse isiku kinnipidamisele politseiametniku kaasamiseks käesoleva seadustiku § 44 lõikes 1 sätestatud alustel. Politseiametnik peab isiku kinni seda taotlenud kohtuvälise menetleja ametniku osavõtul.
