@@ -4,7 +4,11 @@
 
 (2) Ajateenija toetuse maksmise ulatuse ja korra kehtestab Vabariigi Valitsus määrusega.
 
-(3) Erakorralise seisukorra ajal ajateenistuse kestuse pikendamise korral makstakse ajateenijale ajateenistuses viibitud lisapäevade eest toetust enne erakorralise seisukorra väljakuulutamist määratud toetuse kahekordses ulatuses.
+(2¹) Ajateenijale võib maksta toetust tema poolt enne ajateenistusse asumist või esmase sõjaväelise väljaõppe lõppu tasemeõppe ja täienduskoolituse raames omandatud kvalifikatsiooni eest, kui omandatud kvalifikatsioon on vajalik ajateenijale tema sõjaväelise auastmega ametikoha ülesannete täitmiseks.
+
+(2²) Loetelu tasemeõppe ja täienduskoolituse õppekavadest, mille alusel omandatud kvalifikatsiooni eest võib maksta toetust, toetuse maksmise tingimused ja ulatuse ning toetuse taotlemise ja maksmise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(3) Kõrgendatud kaitsevalmiduse, erakorralise seisukorra, mobilisatsiooni ja demobilisatsiooni ajal ajateenistuse kestuse pikendamise korral makstakse ajateenijale ajateenistuses viibitud lisapäevade eest toetust enne kõrgendatud kaitsevalmiduse, erakorralise seisukorra, mobilisatsiooni ja demobilisatsiooni väljakuulutamist määratud toetuse kahekordses ulatuses.
 
 (4) Ajateenijale tagatakse ajateenistuse läbiviimise kohas tasuta majutus ja toitlustus.
 
@@ -29,3 +33,7 @@
 (12) Ajateenija lapse toetuse maksmise ulatuse ja korra kehtestab Vabariigi Valitsus määrusega.
 
 (13) Sotsiaalkindlustusamet kohaldab käesolevas paragrahvis sätestatud sotsiaalkaitsele sotsiaalseadustiku üldosa seadust ja perehüvitiste seaduse üldsätteid.
+
+(14) Ajateenijale võib hüvitada ajateenistuses viibimise ajal tulumaksuseaduse §-s 25 nimetatud eluasemelaenu intressid.
+
+(15) Käesoleva paragrahvi lõikes 14 sätestatud eluasemelaenu intresside hüvitise maksmise tingimused ja ulatuse ning hüvitise taotlemise ja maksmise korra kehtestab valdkonna eest vastutav minister määrusega.
