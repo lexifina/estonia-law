@@ -2,7 +2,7 @@
 
 (1) Kindlustuskaitse tekkimiseks, peatumiseks või lõppemiseks esitatakse andmed kirjalikus vormis või selle vormiga võrdsustatud elektroonilises vormis.
 
-(1¹) Käesoleva seaduse § 5 lõike 2 punktides 1 ja 2 nimetatud isikule tööd võimaldav isik esitab nendes sätetes nimetatud isiku kindlustuskaitse algamise, peatumise ja lõppemise kande aluseks olevad andmed maksukorralduse seaduses sätestatud alustel ja korras töötamise registrile, kes edastab need haigekassale.
+(1¹) Käesoleva seaduse § 5 lõike 2 punktides 1 ja 2 nimetatud isikule tööd võimaldav isik esitab nendes sätetes nimetatud isiku kindlustuskaitse algamise, peatumise ja lõppemise kande aluseks olevad andmed maksukorralduse seaduses sätestatud alustel ja korras töötamise registrile, kes edastab need Tervisekassale.
 
 (2) Kindlustuskaitse tekkimiseks, peatumiseks või lõppemiseks võib dokumente ja andmeid esitada lisaks dokumentide või andmete esitamiseks kohustatud isikule ka kindlustuskaitset taotlev või kindlustatud isik.
 
@@ -10,7 +10,7 @@
 
 (4) [Kehtetu]
 
-(5) Dokumentide või andmete esitaja nõudel väljastab haigekassa tõendi dokumentide ja andmete saamise kohta.
+(5) Dokumentide või andmete esitaja nõudel väljastab Tervisekassa tõendi dokumentide ja andmete saamise kohta.
 
 (6) Valdkonna eest vastutav minister kehtestab määrusega:
 

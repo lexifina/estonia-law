@@ -1,8 +1,8 @@
 # § 52. Töövõimetusleht
 
-(1) Töövõimetusleht on kindlustatud isiku ajutist töövõimetust ja töö- või teenistuskohustuste täitmisest vabastatust tõendav dokument, mille kirjutab kindlustatud isikule välja teda raviv või talle teenust osutav tervishoiutöötaja elektroonilisel kujul ja mis edastatakse töövõimetuslehe avamisel ja lõpetamisel viivitamata X-tee liidese kaudu haigekassa andmekogusse.
+(1) Töövõimetusleht on kindlustatud isiku ajutist töövõimetust ja töö- või teenistuskohustuste täitmisest vabastatust tõendav dokument, mille kirjutab kindlustatud isikule välja teda raviv või talle teenust osutav tervishoiutöötaja elektroonilisel kujul ja mis edastatakse töövõimetuslehe avamisel ja lõpetamisel viivitamata X-tee liidese kaudu Tervisekassa andmekogusse.
 
-(1¹) Töövõimetuslehe võib välja kirjutada paberil, kui tehnilistel põhjustel ei ole võimalik andmeid X-tee liidese kaudu haigekassa andmekogusse edastada. Sellisel juhul edastab töövõimetuslehe väljakirjutaja töövõimetuslehe andmed haigekassa andmekogusse X-tee liidese kaudu esimesel võimalusel.
+(1¹) Töövõimetuslehe võib välja kirjutada paberil, kui tehnilistel põhjustel ei ole võimalik andmeid X-tee liidese kaudu Tervisekassa andmekogusse edastada. Sellisel juhul edastab töövõimetuslehe väljakirjutaja töövõimetuslehe andmed Tervisekassa andmekogusse X-tee liidese kaudu esimesel võimalusel.
 
 (2) Töövõimetuslehe väljakirjutamise õigus on tervishoiutöötajal, välja arvatud kiirabi osutamisel. Töövõimetuslehe väljakirjutaja vastutab ajutise töövõimetuse kindlustusjuhtumi õigesti määramise ja ajutise töövõimetuse põhjendatuse eest.
 
@@ -12,4 +12,4 @@
 
 (3) Töövõimetuslehe liigid on haigusleht ja hooldusleht.
 
-(4) Töövõimetuslehe andmekoosseisu ja vormi ning töövõimetuslehe registreerimise, avamise, lõpetamise, kehtetuks tunnistamise ja haigekassale edastamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(4) Töövõimetuslehe andmekoosseisu ja vormi ning töövõimetuslehe registreerimise, avamise, lõpetamise, kehtetuks tunnistamise ja Tervisekassale edastamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.

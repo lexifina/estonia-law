@@ -1,6 +1,6 @@
 # § 54. Ajutise töövõimetuse hüvitise suurus
 
-(1) Haigekassa maksab kindlustatud isikule ajutise töövõimetuse hüvitist ühe kalendripäeva eest ühe kalendripäeva keskmisest tulust:
+(1) Tervisekassa maksab kindlustatud isikule ajutise töövõimetuse hüvitist ühe kalendripäeva eest ühe kalendripäeva keskmisest tulust:
 
 - 1) 70 protsenti statsionaarse ja ambulatoorse tervishoiuteenuse osutamise ning terviseseisundile mittevastavast tööst keeldumise, ajutiselt teenistuskohustuste täitmisest vabastamise ja karantiini korral;
 
@@ -22,4 +22,4 @@
 
 (2) Hüvitise suuruse arvutamisel ümardatakse summa sendi täpsusega.
 
-(3) Kui töötajale on võimaldatud terviseseisundile vastavat tööd töölepingu seaduse § 18 lõike 1 alusel või kui ametniku teenistustingimusi on ajutiselt kergendatud avaliku teenistuse seaduse § 48 lõike 1 alusel, maksab haigekassa kindlustatud isikule hüvitist niisuguses summas, et hüvitis koos selle ajavahemiku eest saadava töötasu või palgaga (edaspidi töötasu) jagatuna selle ajavahemiku kalendripäevadega on võrdne kindlustatud isiku kalendripäeva keskmise tuluga.
+(3) Kui töötajale on võimaldatud terviseseisundile vastavat tööd töölepingu seaduse § 18 lõike 1 alusel või kui ametniku teenistustingimusi on ajutiselt kergendatud avaliku teenistuse seaduse § 48 lõike 1 alusel, maksab Tervisekassa kindlustatud isikule hüvitist niisuguses summas, et hüvitis koos selle ajavahemiku eest saadava töötasu või palgaga (edaspidi töötasu) jagatuna selle ajavahemiku kalendripäevadega on võrdne kindlustatud isiku kalendripäeva keskmise tuluga.
