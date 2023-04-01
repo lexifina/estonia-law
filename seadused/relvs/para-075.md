@@ -1,8 +1,8 @@
 # § 75. Tegevusluba omava isiku kohustused relvade ja laskemoona valmistamisel ning nende müümise üle arvestuse pidamisel
 
-(1) Isik, kellele on väljastatud käesoleva seaduse § 66 lõike 1 punkti 1 või 2 alusel tegevusluba, on kohustatud pidama eraldi arvestust relvade, tulirelva oluliste osade, piiratud käibega padrunisalvede, helisummutite, lasersihikute ja laskemoona kohta.
+(1) Isik, kellele on väljastatud käesoleva seaduse § 66 lõike 1 punkti 1 või 2 alusel tegevusluba, on kohustatud pidama eraldi arvestust relvade, tulirelva oluliste osade, piiratud käibega padrunisalvede, helisummutite, lasersihikute, öösihikute ja laskemoona kohta.
 
-(2) Arvestust peetakse nii, et igal ajal oleks võimalik eristada valmistatud relvad, müügiks soetatud relvad, müüdud relvad, tulirelva olulised osad, piiratud käibega padrunisalved, helisummutid, lasersihikud ja laskemoon.
+(2) Arvestust peetakse nii, et igal ajal oleks võimalik eristada valmistatud relvad, müügiks soetatud relvad, müüdud relvad, tulirelva olulised osad, piiratud käibega padrunisalved, helisummutid, lasersihikud, öösihikud ja laskemoon.
 
 (3) Arvestuse pidamiseks vajalikke andmeid ja dokumente säilitatakse kuni tegevusloa kehtivuse lõppemiseni või kehtetuks tunnistamiseni. Tegevusloa lõppemise või kehtetuks tunnistamise korral on tegevusluba omav isik kohustatud hiljemalt tegevusloa kehtivuse viimasel päeval arvestuse üle andma Politsei- ja Piirivalveametile, kes säilitab arvestust 30 aastat üleandmisest arvates.
 

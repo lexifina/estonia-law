@@ -1,6 +1,6 @@
 # § 195. Veekasutuse aruanne
 
-(1) Veeloa või kompleksloa omaja on kohustatud esitama üks kord aastas keskkonnaloa andjale aruande käesoleva seaduse § 187 punktides 1‒6, 9, 11, 15 ja 18 nimetatud tegevuse kohta. Veeloa või kompleksloa omaja esitab aruande, kui käesoleva seaduse § 187 punktides 8 ja 10 nimetatud tegevus toimub meres.
+(1) Veeloa või kompleksloa omaja on kohustatud esitama üks kord aastas käesoleva paragrahvi lõike 3 alusel kehtestatud määruses sätestatud asutusele keskkonnaotsuste infosüsteemi kaudu aruande käesoleva seaduse § 187 punktides 1‒6, 9, 11, 15 ja 18 nimetatud tegevuse kohta. Veeloa või kompleksloa omaja esitab aruande, kui käesoleva seaduse § 187 punktides 8 ja 10 nimetatud tegevus toimub meres.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud tegevuse aruanne peab sõltuvalt lubatud tegevusest sisaldama:
 

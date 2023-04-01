@@ -44,4 +44,6 @@
 
 (9¹) Käesoleva paragrahvi lõikes 9 sätestatud tasu maksmise kohustust ei kohaldata maanteekraavide puhastamise, tehnovõrkude ja -rajatiste rajamise projektiga määratud mahus või projekti puudumisel vastava töö tegemiseks põhjendatud mahus tekkivale kaevisele ning tee ehitamisel saadud kaevisele, kui seda kasutatakse sama objekti tarbeks.
 
+(9²) Käesoleva paragrahvi lõikes 9 sätestatud tasu maksmise kohustust ei kohaldata riigi omandisse kuuluvate maanteede ja raudteede ehitamisel vastava projektiga määratud mahus tekkivale pinnakatte kaevisele, sõltumata selle kasutuskohast.
+
 (10) Maavara, millega võrdväärseks maavarana arvele võtmata kivim, setend, kaevis või katend tunnistatakse, määrab olemasoleva teabe põhjal Keskkonnaamet. Kaevandamisõiguse tasu maksmisel kohaldatakse võrdväärseks määratud maavara madalaima tasumääraga alaliigi tasumäära. Kui maavarana arvele võtmata kivim, setend, kaevis või katend ei ole olemuselt ega kasutusalalt võrdväärne ühegi käesoleva paragrahvi lõikes 3 nimetatud maavaraga, siis selle eest maavara kaevandamisõiguse tasu ei nõuta.

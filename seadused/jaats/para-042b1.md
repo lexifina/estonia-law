@@ -12,9 +12,9 @@
 
 (3) Kaevandamisjäätmekava esitatakse loa andjale kinnitamiseks, kui:
 
-- 1) käesoleva seaduse § 73 lõike 2 punktide 7 ja 8 kohaselt on jäätmete tekitamiseks maavara kaevandamisel ja rikastamisel ning jäätmehoidla käitamiseks vajalik jäätmeluba;
+- 1) käesoleva seaduse § 73 lõike 2 punkti 8 kohaselt on jäätmehoidla käitamiseks vajalik jäätmeluba;
 
-- 2) jäätmed tekivad uuringu või kaevandamise käigus, kui jäätmeluba ei ole nõutav – koos asjaomase loa taotlusega, lähtudes maapõueseadusega kehtestatud nõuetest.
+- 2) jäätmed tekivad uuringu või kaevandamise käigus – koos asjaomase loa taotlusega, lähtudes maapõueseadusega kehtestatud nõuetest.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud loa andja kinnitab nõuetele vastava kaevandamisjäätmekava samaaegselt loa andmisega. Kaevandamisjäätmekava on jäätmeloa lahutamatu osa.
 

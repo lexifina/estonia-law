@@ -34,4 +34,4 @@
 
 - 13) suurjäätmete kogumiskohad, mis asuvad jäätmevaldajast maksimaalselt 15 kilomeetri kaugusel.
 
-(3) Kohaliku omavalitsuse üksuse jäätmehoolduseeskirja eelnõu esitatakse arvamuse saamiseks Keskkonnaametile, tervishoiuteenuste osutaja jäätmete käitlemise kord Terviseametile ja veterinaarteenuste osutaja jäätmete käitlemise kord maakonna veterinaarkeskusele, kes vajadusel teevad kahe nädala jooksul ettepanekuid eeskirja täiendamiseks.
+(3) [Kehtetu]

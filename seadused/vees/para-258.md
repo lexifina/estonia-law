@@ -1,6 +1,6 @@
-# § 258. Veekeskkonnariskiga tegevuse registreerimata tegemine
+# § 258. Veekeskkonnariskiga tegevuse registreerimata tegemine ja registreeringu nõuete rikkumine
 
-(1) Veekeskkonnariskiga tegevuse registreerimata tegemise eest –
+(1) Veekeskkonnariskiga tegevuse registreerimata tegemise või registreeringu nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 

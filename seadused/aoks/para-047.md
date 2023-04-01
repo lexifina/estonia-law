@@ -14,6 +14,8 @@
 
 - 6) õhukvaliteedi häiretaseme;
 
+- 6¹) õhukvaliteedi piirväärtuste, sihtväärtuste, kriitilise taseme ja häiretaseme rakendamise erandid;
+
 - 7) õhukvaliteedi teavitamistaseme ja kaugema eesmärgi;
 
 - 8) õhukvaliteedi hindamispiirid;

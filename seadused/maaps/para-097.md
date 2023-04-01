@@ -1,6 +1,6 @@
 # § 97. Ehitamisel ja maaparandussüsteemi ehitamisel üle jääva kaevise tarbimise või võõrandamise luba
 
-(1) Käesoleva seaduse §-s 96 sätestatud juhul ehitamisel maapõues tehtavate tööde ja maaparandussüsteemi ehitamise käigus üle jääva kaevise võõrandamine või selle väljaspool kinnisasja tarbimine on lubatud ainult Keskkonnaameti loal.
+(1) Ehitamisel maapõues tehtavate tööde ja maaparandussüsteemi ehitamise käigus üle jääva kaevise võõrandamine või selle väljaspool kinnisasja tarbimine, kui võõrandatava või tarbitava kaevise kogus on suurem kui 5000 kuupmeetrit, on lubatud ainult Keskkonnaameti loal.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud loa saamiseks esitab kinnisasja omanik või kinnisasja kasutamise õigust omav isik Keskkonnaametile taotluse, milles kirjeldab:
 
@@ -36,4 +36,8 @@
 
 - 1) maanteekraavide puhastamisel ning tehnovõrkude ja -rajatiste rajamisel vastava projektiga määratud mahus või projekti puudumise korral vastava töö tegemiseks põhjendatud mahus tekkivale kaevisele;
 
-- 2) tee ehitamisel või maaparandussüsteemi ehitamisel saadud kaevisele, kui seda kasutatakse sama objekti tarbeks.
+- 2) tee ehitamisel või maaparandussüsteemi ehitamisel saadud kaevisele, kui seda kasutatakse sama objekti tarbeks;
+
+- 3) riigi omandisse kuuluvate maanteede ja raudteede ehitamisel vastava projektiga määratud mahus tekkivale pinnakatte kaevisele, sõltumata selle kasutuskohast;
+
+- 4) ehitise ehitamisel tekkivale kaevisele, mille kohta on Vabariigi Valitsus otsustanud, et tegemist on ehitisega, mille ainus eesmärk on riigi julgeoleku tagamine või hädaolukorra lahendamine.

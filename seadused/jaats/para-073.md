@@ -16,7 +16,7 @@
 
 - 6) [Kehtetu]
 
-- 7) jäätmete tekitamiseks maavara kaevandamisel või rikastamisel;
+- 7) [Kehtetu]
 
 - 8) jäätmehoidla käitamiseks;
 

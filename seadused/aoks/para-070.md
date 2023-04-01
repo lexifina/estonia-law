@@ -24,4 +24,4 @@
 
 - 8) kava rakendamise aruande või aruannete Keskkonnaametile esitamise tähtaegu.
 
-(5) Kavaga rakendatavad meetmed peavad olema efektiivsed ja piisavad tagamaks, et lõhnaaine väljutamisel ei ületata lõhnaaine esinemise häiringutasemeid või käitise tegevus vastab tööstusheite seaduse §-s 8 toodud parima võimaliku tehnika kriteeriumitele.
+(5) Kavaga rakendatavad meetmed peavad olema tõhusad ja tagama, et lõhnaaine väljutamisel ei ületata lõhnaaine esinemise häiringutasemeid.

@@ -22,7 +22,7 @@
 
 - 8) veopiirkonnas asuvate ühepereelamute ja mitme korteriga elamute arv ning korterite arv mitme korteriga elamutes.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud korraldatud jäätmeveo teenuste kontsessioonilepingu riigihanke alusdokumendid esitatakse enne riigihanke alustamist seisukohavõtuks Keskkonnaametile, kes vajaduse korral esitab kahe nädala jooksul riigihanke alusdokumentide kättesaamisest arvates ettepanekud nende täiendamiseks või muutmiseks.
+(4) [Kehtetu]
 
 (5) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud veopiirkond tuleb määrata arvestusega, et piirkonna minimaalne suurus tagab jäätmeveoki täitumise ühe kogumisringiga ja piirkonna elanike arv ei ole üldjuhul suurem kui 30 000.
 

@@ -4,7 +4,7 @@
 
 (2) Veekeskkonnariskiga tegevus tuleb registreerida järgmiste tegevuste korral:
 
-- 1) dispergentide kasutamine saastatuse likvideerimiseks või saasteainete leviku takistamiseks veekogus;
+- 1) [Kehtetu]
 
 - 2) veekogu, välja arvatud meri, süvendamine 5–100 kuupmeetrit või sellise veekogu põhja samas mahus süvenduspinnase paigutamine;
 
@@ -32,7 +32,9 @@
 
 - 13) veekogusse ehitamisega kaasnevad tegevused, millele ei ole vaja veeluba vastavalt käesoleva seaduse § 188 lõike 1 punktile 8.
 
-(3) Dispergent käesoleva seaduse tähenduses on pindaktiivsete ainete segu, mida kasutatakse naftasaaduste keskkonda sattumise korral orgaanilise lahusti koosseisus naftasaaduste vees lahustamise tõhustamiseks, et vähendada naftasaaduste ja vee vahelise piirpinna pinevust.
+(2¹) Registreeringut ei ole vaja maaparandussüsteemi ehitamiseks ja maaparandushoiutöödeks.
+
+(3) [Kehtetu]
 
 (4) Keskkonnaamet registreerib veekeskkonnariskiga tegevuse.
 

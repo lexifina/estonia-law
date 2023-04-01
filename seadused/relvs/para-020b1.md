@@ -10,7 +10,11 @@
 
 (4) Lasersihik on tulirelvale sihtimiseks ettenähtud seade, kus sihtimiseks kasutatakse laserikiirt. Lasersihikut võib soetada, omada ja vallata vaid vastava spordialaga tegelemise eesmärgil.
 
-(5) Öösihik on puudulikus valguses sihtimiseks ettenähtud seade, millel on kujutise muundur või elektrooniline võimendus. Öösihik on tsiviilkäibes keelatud.
+(5) Öösihik on puudulikus valguses sihtimiseks ettenähtud seade, millel on kujutise muundur või elektrooniline võimendus. Öösihikut on lubatud soetada, omada, vallata ja kinnitada jahipidamise otstarbel registreeritud püssile ja kinnitada tulirelvale vaid lasketiirus, laskepaigas ning jahipidamisel jahiseaduses lubatud juhul. Öösihiku soetamise õiguse annab jahipidamise otstarbel väljastatud relvaluba, millele on kantud jahipidamise otstarbel registreeritud püss.
+
+(5¹) Öösihiku tulirelvale kinnitamise piirang ei kehti käesoleva seaduse § 28 lõike 1 punktis 1 ja § 31 lõike 1 punktis 2 nimetatud jahinduse otstarbel registreeritud püssi kohta tingimusel, et seda püssi kantakse vaid lasketiirus, laskepaigas või jahipidamisel jahiseaduses lubatud juhul.
+
+(5²) Juriidiline isik võib soetada, omada ja vallata tulirelva lisaseadmeid, kui talle on väljastatud käesoleva seaduse § 31 lõike 1 punktis 2 nimetatud jahinduse otstarbel relvaluba või tegevusluba § 66 lõike 1 punktis 1, 1¹, 2, 4 või 5 nimetatud tegevusalal tegutsemiseks.
 
 (6) Padrunisalv on tulirelva osaks olev või vahetatav seade, mis on ette nähtud padrunite mahutamiseks ja nende laadimiseks padrunipessa.
 

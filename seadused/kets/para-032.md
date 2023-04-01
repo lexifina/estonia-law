@@ -30,4 +30,6 @@
 
 (6³) Kui veeloa omanik ei täida aruandekvartalis veeloa alusel määratud suublasse juhitavas vees sisalduvate saasteainete seirekohustust ning kui aruandekvartalis ei ole võetud proove § 33¹ lõike 6 kohaselt, võib Keskkonnaamet § 34¹ lõikes 1 sätestatud alusel tasumisele kuuluva summa määramisel võtta aluseks viimased saastetasu arvutamise aluseks olnud seiretulemused.
 
+(6⁴) Aruandekvartali veesaastetasu arvutatakse keskkonnaloas märgitud seiretihedusega võetud kõikide veeproovide analüüsitulemuste alusel.
+
 (7) [Kehtetu]

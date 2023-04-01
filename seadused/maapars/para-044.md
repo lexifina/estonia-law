@@ -8,4 +8,6 @@
 
 (4) Maaparandussüsteemi omanik või maaparandusühistu peab veeseaduse alusel kehtestatud õigusaktis määratud pinnaveekogumiga kattuva eesvoolu sängist maaparandushoiu käigus sette eemaldamisest teavitama Põllumajandus- ja Toiduametit ja Keskkonnaametit vähemalt viis päeva enne töö alustamist.
 
+(4¹) Riigi poolt korras hoitavatel ühiseesvooludel, mis kattuvad pinnaveekogumiga veeseaduse tähenduses, kavandatavatest maaparandushoiutöödest peab Põllumajandus- ja Toiduamet teavitama Keskkonnaametit vähemalt viis päeva enne tööde alustamist.
+
 (5) Maaparandushoiutööde nõuded kehtestab valdkonna eest vastutav minister määrusega.
