@@ -2,7 +2,7 @@
 
 (1) Vabariigi Valitsus kehtestab määrusega:
 
-- 1) nende hambaraviteenuste loetelu, mille eest haigekassa võtab tasu maksmise kohustuse üle vähemalt 19-aastaselt kindlustatud isikult muul kui käesoleva seaduse § 33 lõikes 2 sätestatud juhul;
+- 1) nende hambaraviteenuste loetelu, mille eest Tervisekassa võtab tasu maksmise kohustuse üle vähemalt 19-aastaselt kindlustatud isikult muul kui käesoleva seaduse § 33 lõikes 2 sätestatud juhul;
 
 - 2) vähemalt 19-aastaselt kindlustatud isikult talle osutatud hambaraviteenuse eest kalendriaastas ülevõetava tasu maksmise kohustuse piirmäära;
 
@@ -12,8 +12,8 @@
 
 - 5) käesoleva seaduse § 29 lõikes 2² nimetatud kindlustatud isikult talle osutatud hambaproteesiteenuse eest tasu maksmise kohustuse ülevõtmise piirmäära kolme aasta kohta.
 
-(2) Hambaraviteenuse osutamisel isikule, kellelt haigekassa võtab hambaraviteenuse eest tasu maksmise kohustuse üle käesoleva paragrahvi lõike 1 punkti 3 alusel kehtestatud kõrgendatud piirmäära ulatuses, rakendatakse tervishoiuteenuste loetelus sätestatud kindlustatud isiku omaosalust kuni 15 protsenti.
+(2) Hambaraviteenuse osutamisel isikule, kellelt Tervisekassa võtab hambaraviteenuse eest tasu maksmise kohustuse üle käesoleva paragrahvi lõike 1 punkti 3 alusel kehtestatud kõrgendatud piirmäära ulatuses, rakendatakse tervishoiuteenuste loetelus sätestatud kindlustatud isiku omaosalust kuni 15 protsenti.
 
-(3) Kui haigekassa ei võtnud vähemalt 19-aastaselt kindlustatud isikult kalendriaastas hambaraviteenuse eest tasu maksmise kohustust üle piirmäära või kõrgendatud piirmäära ulatuses, siis järgmises kalendriaastas haigekassa ülevõetava tasu maksmise kohustuse piirmäära ei suurendata.
+(3) Kui Tervisekassa ei võtnud vähemalt 19-aastaselt kindlustatud isikult kalendriaastas hambaraviteenuse eest tasu maksmise kohustust üle piirmäära või kõrgendatud piirmäära ulatuses, siis järgmises kalendriaastas Tervisekassa ülevõetava tasu maksmise kohustuse piirmäära ei suurendata.
 
-(4) Kui haigekassa ei võtnud kindlustatud isikult kolme aasta jooksul hambaproteesiteenuse eest tasu maksmise kohustust üle kolme aasta kohta kehtestatud piirmäära ulatuses, siis järgmise kolmeaastase ajavahemiku jooksul haigekassa ülevõetava tasu maksmise kohustuse piirmäära ei suurendata.
+(4) Kui Tervisekassa ei võtnud kindlustatud isikult kolme aasta jooksul hambaproteesiteenuse eest tasu maksmise kohustust üle kolme aasta kohta kehtestatud piirmäära ulatuses, siis järgmise kolmeaastase ajavahemiku jooksul Tervisekassa ülevõetava tasu maksmise kohustuse piirmäära ei suurendata.

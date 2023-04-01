@@ -2,9 +2,9 @@
 
 (1) Kui kindlustatud isik ei täida arsti või pereõe määratud meditsiiniliselt põhjendatud ravi, kaotab ta õiguse ravikindlustushüvitisele seoses haigusjuhtumiga, mille ennetamiseks või mille vastu oli määratud ravi otseselt suunatud.
 
-(2) Haigekassa otsustab käesoleva paragrahvi lõikes 1 sätestatud juhtudel ravikindlustushüvitisele õiguse kaotamise haldusmenetluse seaduses sätestatud korras käesolevas seaduses ettenähtud erisustega.
+(2) Tervisekassa otsustab käesoleva paragrahvi lõikes 1 sätestatud juhtudel ravikindlustushüvitisele õiguse kaotamise haldusmenetluse seaduses sätestatud korras käesolevas seaduses ettenähtud erisustega.
 
-(3) Kindlustatud isikul on õigus algatada käesoleva paragrahvi lõike 2 alusel tehtud haigekassa otsuse suhtes vaidemenetlus kümne kalendripäeva jooksul haldusmenetluse seaduses sätestatud korras.
+(3) Kindlustatud isikul on õigus algatada käesoleva paragrahvi lõike 2 alusel tehtud Tervisekassa otsuse suhtes vaidemenetlus kümne kalendripäeva jooksul haldusmenetluse seaduses sätestatud korras.
 
 (4) Käesoleva paragrahvi lõiget 1 ei kohaldata, kui:
 

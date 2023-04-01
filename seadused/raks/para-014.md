@@ -8,4 +8,4 @@
 
 (3) [Kehtetu]
 
-(4) Käesoleva seaduse § 13 lõikes 1¹ sätestatud kohustuse rikkumise korral on haigekassal õigus nõuda kohustuse rikkujalt sisse ravikindlustushüvitised, mida haigekassa on tasunud isiku eest või isikule, kelle kindlustuskaitse jäi õigeks ajaks lõpetamata või peatamata.
+(4) Käesoleva seaduse § 13 lõikes 1¹ sätestatud kohustuse rikkumise korral on Tervisekassal õigus nõuda kohustuse rikkujalt sisse ravikindlustushüvitised, mida Tervisekassa on tasunud isiku eest või isikule, kelle kindlustuskaitse jäi õigeks ajaks lõpetamata või peatamata.

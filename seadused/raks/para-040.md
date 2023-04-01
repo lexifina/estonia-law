@@ -4,10 +4,10 @@
 
 (2) Kindlustatud isikule tervishoiuteenuse osutamisel esmase arvamuse andnud arst on kohustatud edastama teisese arvamuse andjale kõik kindlustatud isikule osutatud tervishoiuteenuseid kajastavad dokumendid või nende koopiad ning väljastama kindlustatud isikule saatekirja teisese arvamuse andja juurde.
 
-(3) Haigekassa võtab kindlustatud isikult üle teisese arvamuse saamise eest tasu maksmise kohustuse üks kord ühe ravijuhu kohta haigekassa tervishoiuteenuste loetelus sätestatud ulatuses.
+(3) Tervisekassa võtab kindlustatud isikult üle teisese arvamuse saamise eest tasu maksmise kohustuse üks kord ühe ravijuhu kohta Tervisekassa tervishoiuteenuste loetelus sätestatud ulatuses.
 
-(4) Muus Euroopa Liidu liikmesriigis tegutseva tervishoiuteenuse osutaja teisese arvamuse andmise kulud hüvitab haigekassa kindlustatud isikule käesoleva seaduse §-s 66² kehtestatud tingimustel ja korras.
+(4) Muus Euroopa Liidu liikmesriigis tegutseva tervishoiuteenuse osutaja teisese arvamuse andmise kulud hüvitab Tervisekassa kindlustatud isikule käesoleva seaduse §-s 66² kehtestatud tingimustel ja korras.
 
-(5) Väljaspool Euroopa Liitu tegutseva tervishoiuteenuse osutaja teisese arvamuse andmise kulud hüvitab haigekassa kindlustatud isikule käesoleva seaduse §-s 66² kehtestatud tingimustel ja korras.
+(5) Väljaspool Euroopa Liitu tegutseva tervishoiuteenuse osutaja teisese arvamuse andmise kulud hüvitab Tervisekassa kindlustatud isikule käesoleva seaduse §-s 66² kehtestatud tingimustel ja korras.
 
-(6) Teisese arvamuse saamiseks Eestis tegutsevalt tervishoiuteenuse osutajalt, kellel puudub ravi rahastamise leping haigekassaga, ja käesoleva paragrahvi lõikes 5 nimetatud tervishoiuteenuse osutajalt sõlmivad kindlustatud isik või tema seaduslik esindaja ja haigekassa varem kirjaliku lepingu.
+(6) Teisese arvamuse saamiseks Eestis tegutsevalt tervishoiuteenuse osutajalt, kellel puudub ravi rahastamise leping Tervisekassaga, ja käesoleva paragrahvi lõikes 5 nimetatud tervishoiuteenuse osutajalt sõlmivad kindlustatud isik või tema seaduslik esindaja ja Tervisekassa varem kirjaliku lepingu.

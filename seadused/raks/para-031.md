@@ -14,7 +14,7 @@
 
 (1²) Tervishoiuteenuse piirhinna muutmisel arvestatakse vähemalt käesoleva seaduse § 31 lõike 1 punktides 2, 3 ja 4 sätestatud kriteeriume.
 
-(1³) Haigekassa moodustab nõuandva tervishoiuteenuste loetelu komisjoni, kes annab haigekassa juhatusele arvamuse tervishoiuteenuste loetelu muutmise kohta vastavalt käesoleva paragrahvi lõikes 2 nimetatud Vabariigi Valitsuse määrusele.
+(1³) Tervisekassa moodustab nõuandva tervishoiuteenuste loetelu komisjoni, kes annab Tervisekassa juhatusele arvamuse tervishoiuteenuste loetelu muutmise kohta vastavalt käesoleva paragrahvi lõikes 2 nimetatud Vabariigi Valitsuse määrusele.
 
 (2) Vabariigi Valitsus kehtestab määrusega:
 
@@ -30,10 +30,10 @@
 
 - 2) tervishoiuteenus on suunatud pigem elukvaliteedi parandamisele kui haiguse ravimisele või kergendamisele;
 
-- 3) kindlustatud isikud on üldjuhul valmis ise tervishoiuteenuse eest tasuma ning kindlustatud isiku otsustus sõlmida tervishoiuteenuse osutamise leping sõltub eelkõige haigekassa poolt tervishoiuteenuse eest tasumise kohustuse ülevõtmisest või ülevõetava osa suurusest.
+- 3) kindlustatud isikud on üldjuhul valmis ise tervishoiuteenuse eest tasuma ning kindlustatud isiku otsustus sõlmida tervishoiuteenuse osutamise leping sõltub eelkõige Tervisekassa poolt tervishoiuteenuse eest tasumise kohustuse ülevõtmisest või ülevõetava osa suurusest.
 
 (4) Tervishoiuteenuse võib tervishoiuteenuste loetellu kanda tingimusega.
 
-(5) Tervishoiuteenuste loetelu muutmise ettepaneku tegemise võivad algatada asjast huvitatud tervishoiuteenuse osutajate ühendused ja erialaühendused, astudes läbirääkimistesse haigekassaga. Tervishoiuteenuste loetelu muutmise ettepaneku tegemise võib algatada haigekassa, astudes läbirääkimistesse asjast huvitatud tervishoiuteenuse osutajate ühendustega või erialaühendustega. Ravimi manustamist sisaldava teenuse lisamise või muutmise võib algatada ravimi müügiloa hoidja. Sotsiaalministeeriumil on õigus teha haigekassale ettepanek astuda läbirääkimistesse asjast huvitatud tervishoiuteenuse osutajate ühendustega või erialaühendustega, et algatada tervishoiuteenuste loetelu muutmine, kui see on vajalik riigi tervishoiupoliitika elluviimiseks.
+(5) Tervishoiuteenuste loetelu muutmise ettepaneku tegemise võivad algatada asjast huvitatud tervishoiuteenuse osutajate ühendused ja erialaühendused, astudes läbirääkimistesse Tervisekassaga. Tervishoiuteenuste loetelu muutmise ettepaneku tegemise võib algatada Tervisekassa, astudes läbirääkimistesse asjast huvitatud tervishoiuteenuse osutajate ühendustega või erialaühendustega. Ravimi manustamist sisaldava teenuse lisamise või muutmise võib algatada ravimi müügiloa hoidja. Sotsiaalministeeriumil on õigus teha Tervisekassale ettepanek astuda läbirääkimistesse asjast huvitatud tervishoiuteenuse osutajate ühendustega või erialaühendustega, et algatada tervishoiuteenuste loetelu muutmine, kui see on vajalik riigi tervishoiupoliitika elluviimiseks.
 
 (6) Valdkonna eest vastutavale ministrile esitatavale taotlusele tervishoiuteenuste loetelu muutmiseks lisatakse muutmise algataja ja läbirääkimiste teise poole seisukohad.

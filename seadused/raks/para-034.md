@@ -1,3 +1,3 @@
 # § 34. Haiguste ennetamine
 
-Haigekassa osaleb haiguste ennetamise sihtotstarbeliste projektide rahastamises haigekassa eelarves selleks ette nähtud summade ulatuses ja kooskõlastatult Sotsiaalministeeriumiga.
+Tervisekassa osaleb haiguste ennetamise sihtotstarbeliste projektide rahastamises Tervisekassa eelarves selleks ette nähtud summade ulatuses ja kooskõlastatult Sotsiaalministeeriumiga.
