@@ -1,3 +1,3 @@
 # § 6. Nimi
 
-Haigekassa nimi on Eesti Haigekassa. Haigekassal on ainuõigus oma nimele.
+Tervisekassa nimi on Tervisekassa. Tervisekassal on ainuõigus oma nimele.

@@ -1,6 +1,6 @@
 # § 29. Meditsiiniseadmete ja abivahendite andmekogu
 
-(1) Meditsiiniseadmete ja abivahendite andmekogu on riigi infosüsteemi kuuluv andmekogu, mida peetakse Eestis turul kättesaadavaks tehtud tellimusmeditsiiniseadmete ja levitatavate meditsiiniseadmete, meditsiiniseadmete süsteemide ja protseduuripakettide ning nendega seotud ohujuhtumite ja järelevalvemenetluste andmete, uuringute andmete ning ravikindlustuse seaduse alusel Eesti Haigekassa poolt tasu maksmise kohustuse ülevõtmise (edaspidi hüvitamine) andmete ja sotsiaalhoolekande seaduse tähenduses abivahendite ostmise ja üürimise andmete registreerimiseks, kogumiseks, töötlemiseks ja analüüsimiseks, et kaitsta inimese tervist meditsiiniseadmest tuleneda võivate ohtude eest ning tagada hüvitatavate meditsiiniseadmete ja abivahendite kättesaadavus.
+(1) Meditsiiniseadmete ja abivahendite andmekogu on riigi infosüsteemi kuuluv andmekogu, mida peetakse Eestis turul kättesaadavaks tehtud tellimusmeditsiiniseadmete ja levitatavate meditsiiniseadmete, meditsiiniseadmete süsteemide ja protseduuripakettide ning nendega seotud ohujuhtumite ja järelevalvemenetluste andmete, uuringute andmete ning ravikindlustuse seaduse alusel Tervisekassa poolt tasu maksmise kohustuse ülevõtmise (edaspidi hüvitamine) andmete ja sotsiaalhoolekande seaduse tähenduses abivahendite ostmise ja üürimise andmete registreerimiseks, kogumiseks, töötlemiseks ja analüüsimiseks, et kaitsta inimese tervist meditsiiniseadmest tuleneda võivate ohtude eest ning tagada hüvitatavate meditsiiniseadmete ja abivahendite kättesaadavus.
 
 (2) Meditsiiniseadmete ja abivahendite andmekogusse esitavad andmeid:
 
@@ -16,7 +16,7 @@
 
 - 6) abivahendi müüja ja üürileandja;
 
-- 7) Eesti Haigekassa.
+- 7) Tervisekassa.
 
 (3) Meditsiiniseadmete ja abivahendite andmekogus töödeldakse järgmisi andmeid:
 

@@ -1,6 +1,6 @@
 # § 193. Kaitseväelase ja asendusteenistuja tervishoiuteenuste, meditsiiniseadmete, ravimite ja raviga seotud kulu katmine
 
-(1) Kaitseväelasele tagatakse vajaduse korral riigi kulul piirmäära ulatuses tervishoiuteenused, meditsiiniseadmed ja ravimid, mille eest tasu maksmise kohustust ei ole ravikindlustuse seaduse alusel üle võtnud Eesti Haigekassa.
+(1) Kaitseväelasele tagatakse vajaduse korral riigi kulul piirmäära ulatuses tervishoiuteenused, meditsiiniseadmed ja ravimid, mille eest tasu maksmise kohustust ei ole ravikindlustuse seaduse alusel üle võtnud Tervisekassa.
 
 (2) Asendusteenistujale tagatakse vajaduse korral tervishoiuteenused, meditsiiniseadmed ja ravimid ravikindlustuse seaduse alusel.
 

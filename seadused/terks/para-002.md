@@ -1,24 +1,24 @@
-# § 2. Haigekassa eesmärk ja ülesanded
+# § 2. Tervisekassa eesmärk ja ülesanded
 
-(1) Haigekassa eesmärk on ravikindlustushüvitiste võimaldamine, tervishoiuteenuste eest tasumine, vaktsiinikahjude hüvitamine ning tervishoiuteenuste korraldamisega seotud teiste ülesannete täitmine vastavalt ravikindlustuse seadusele, ravimiseadusele, tervishoiuteenuste korraldamise seadusele ja muudele õigusaktidele ning haigekassa eelarves ettenähtud kuludele.
+(1) Tervisekassa eesmärk on ravikindlustushüvitiste võimaldamine, tervishoiuteenuste eest tasumine, vaktsiinikahjude hüvitamine ning tervishoiuteenuste korraldamisega seotud teiste ülesannete täitmine vastavalt ravikindlustuse seadusele, ravimiseadusele, tervishoiuteenuste korraldamise seadusele ja muudele õigusaktidele ning Tervisekassa eelarves ettenähtud kuludele.
 
-(2) Oma eesmärgi saavutamiseks täidab haigekassa järgmisi ülesandeid:
+(2) Oma eesmärgi saavutamiseks täidab Tervisekassa järgmisi ülesandeid:
 
-- 1) korraldab ravikindlustust, tervishoiuteenuste eest tasumist ning tervishoiuteenuste korraldamisega seotud teiste ülesannete täitmist, tagades haigekassa eelarve efektiivse ja otstarbeka kasutamise;
+- 1) korraldab ravikindlustust, tervishoiuteenuste eest tasumist ning tervishoiuteenuste korraldamisega seotud teiste ülesannete täitmist, tagades Tervisekassa eelarve efektiivse ja otstarbeka kasutamise;
 
 - 2) täidab ravikindlustuse seadusest, tervishoiuteenuste korraldamise seadusest ja muudest õigusaktidest tulenevaid ülesandeid;
 
 - 2¹) korraldab vaktsiinikahjude hüvitamist ja täidab muid sellega seonduvaid ülesandeid vastavalt ravimiseadusele;
 
-- 3) peab ravikindlustushüvitiste võimaldamiseks ja käesolevast seadusest, ravikindlustuse seadusest, ravimiseadusest, tervishoiuteenuste korraldamise seadusest ning muudest õigusaktidest tulenevate muude ülesannete täitmiseks haigekassa andmekogu;
+- 3) peab ravikindlustushüvitiste võimaldamiseks ja käesolevast seadusest, ravikindlustuse seadusest, ravimiseadusest, tervishoiuteenuste korraldamise seadusest ning muudest õigusaktidest tulenevate muude ülesannete täitmiseks Tervisekassa andmekogu;
 
-- 3¹) teavitab isikuid haigekassa põhikirjas sätestatud korras elektrooniliselt või muul viisil ravikindlustuse seadusest või muudest õigusaktidest tulenevatest õigustest ja kohustustest;
+- 3¹) teavitab isikuid Tervisekassa põhikirjas sätestatud korras elektrooniliselt või muul viisil ravikindlustuse seadusest või muudest õigusaktidest tulenevatest õigustest ja kohustustest;
 
-- 4) kontrollib haigekassa poolt osaliselt või täielikult tasutavate teenuste kvaliteeti ja põhjendatust;
+- 4) kontrollib Tervisekassa poolt osaliselt või täielikult tasutavate teenuste kvaliteeti ja põhjendatust;
 
-- 5) korraldab ravikindlustust ja tervishoiuteenuse osutamist ning haigekassat puudutavate välislepingute täitmist;
+- 5) korraldab ravikindlustust ja tervishoiuteenuse osutamist ning Tervisekassat puudutavate välislepingute täitmist;
 
-- 6) osaleb tervishoiu planeerimisel ning avaldab arvamust haigekassaga, ravikindlustusega ja tervishoiuteenuste korraldusega seonduvate õigusaktide ja välislepingute eelnõude kohta;
+- 6) osaleb tervishoiu planeerimisel ning avaldab arvamust Tervisekassaga, ravikindlustusega ja tervishoiuteenuste korraldusega seonduvate õigusaktide ja välislepingute eelnõude kohta;
 
 - 7) annab nõu ravikindlustusega seonduvates küsimustes;
 
@@ -26,9 +26,9 @@
 
 - 9) osaleb tervishoiuteenuste osutamise kvaliteeti, kättesaadavust ja efektiivsust arendavates tegevustes ja projektides ning tervisesüsteemi ja tervise infosüsteemi arendustegevuses ja haldamises koostöös Sotsiaalministeeriumiga.
 
-(2¹) Seadusega pandud ülesannete täitmiseks kasutab haigekassa Eesti rahvastikuregistri andmeid.
+(2¹) Seadusega pandud ülesannete täitmiseks kasutab Tervisekassa Eesti rahvastikuregistri andmeid.
 
-(2²) Haigekassa töötajal, kes kontrollib osaliselt või täielikult tasustatavate teenuste kvaliteeti ja põhjendatust, on juurdepääsuõigus tervishoiuteenuste eest tasumise, lepingulise järelevalve, tervishoiuteenuste statistika ning haigekassa eelarve efektiivse ja otstarbeka kasutamise eesmärgil tervise infosüsteemis olevatele isikuandmetele.
+(2²) Tervisekassa töötajal, kes kontrollib osaliselt või täielikult tasustatavate teenuste kvaliteeti ja põhjendatust, on juurdepääsuõigus tervishoiuteenuste eest tasumise, lepingulise järelevalve, tervishoiuteenuste statistika ning Tervisekassa eelarve efektiivse ja otstarbeka kasutamise eesmärgil tervise infosüsteemis olevatele isikuandmetele. Nimetatud eesmärkidel võib andmetöötlust läbi viia automatiseeritult.
 
 (2³) Käesoleva paragrahvi lõikes 2² nimetatud isikul on juurdepääsuõigus järgmistele tervise infosüsteemis olevatele andmetele:
 
@@ -40,6 +40,6 @@
 
 (2⁴) Käesoleva paragrahvi lõikes 2³ nimetatud täpsemate andmete loetelu ja päringute perioodid kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Haigekassa võib oma eesmärgi saavutamiseks nõuda kõigilt isikutelt ja asutustelt asjakohaste dokumentide ja informatsiooni esitamist, kui seaduses ei ole ette nähtud teisiti.
+(3) Tervisekassa võib oma eesmärgi saavutamiseks nõuda kõigilt isikutelt ja asutustelt asjakohaste dokumentide ja informatsiooni esitamist, kui seaduses ei ole ette nähtud teisiti.
 
-(4) Haigekassa võib põhikirjas sätestatud korras moodustada komisjone oma ülesannete täitmiseks.
+(4) Tervisekassa võib põhikirjas sätestatud korras moodustada komisjone oma ülesannete täitmiseks.

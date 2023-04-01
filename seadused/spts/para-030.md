@@ -2,7 +2,7 @@
 
 (1) Surnu vedamisega seotud kulud, mis ei ole reguleeritud käesoleva seaduse alusel, katavad surnu omaksed või teised vedamise tellinud isikud.
 
-(2) Kui surnu veetakse patoanatoomilisele lahangule käesoleva seaduse § 14 lõikes 2 sätestatud juhul arsti saatekirja alusel, tasutakse surnu vedamisega seotud kulud Eesti Haigekassa eelarvest Eesti Haigekassa tervishoiuteenuste loetelus sätestatud alustel, tingimustel ja korras.
+(2) Kui surnu veetakse patoanatoomilisele lahangule käesoleva seaduse § 14 lõikes 2 sätestatud juhul arsti saatekirja alusel, tasutakse surnu vedamisega seotud kulud Tervisekassa eelarvest Tervisekassa tervishoiuteenuste loetelus sätestatud alustel, tingimustel ja korras.
 
 (3) Omasteta või avalikus kohas leitud surnu, kelle surm ei ole tingitud välispõhjustest, vedamise oma haldusterritooriumil korraldab kohalik omavalitsus ja vedamise kulud kaetakse kohaliku omavalitsuse üksuse eelarvest.
 

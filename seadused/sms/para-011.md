@@ -1,6 +1,6 @@
 # § 11. Andmete väljastamine
 
-(1) Maksukohustuslaste registris olevate andmete Sotsiaalkindlustusametile ja Eesti Haigekassale väljastamise korra kehtestab valdkonna eest vastutav minister.
+(1) Maksukohustuslaste registris olevate andmete Sotsiaalkindlustusametile ja Tervisekassale väljastamise korra kehtestab valdkonna eest vastutav minister.
 
 (2) Samaaegselt käesoleva seaduse § 10 lõigetes 4 ja 4¹ nimetatud sotsiaalmaksu ülekandmisega edastab Maksu- ja Tolliamet pensioniregistri pidajale nende isikute kohta, kelle summad pensioniregistri pidajale üle kanti, järgmised andmed:
 

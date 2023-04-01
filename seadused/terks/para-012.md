@@ -2,13 +2,13 @@
 
 (1) Nõukogu:
 
-- 1) kinnitab haigekassa arengukava;
+- 1) kinnitab Tervisekassa arengukava;
 
-- 2) kuulates ära juhatuse arvamuse, teeb valdkonna eest vastutavale ministrile ettepaneku teha Vabariigi Valitsusele ettepanek Eesti Haigekassa tervishoiuteenuste loetelu kehtestamiseks või muutmiseks;
+- 2) kuulates ära juhatuse arvamuse, teeb valdkonna eest vastutavale ministrile ettepaneku teha Vabariigi Valitsusele ettepanek Tervisekassa tervishoiuteenuste loetelu kehtestamiseks või muutmiseks;
 
 - 2¹) kinnitab ravijärjekorra maksimumpikkuse;
 
-- 2²) teeb valdkonna eest vastutavale ministrile ettepaneku haigekassa meditsiiniseadmete ja ravimite loetelu kehtestamiseks, ravimite piirhindade kehtestamiseks, tervishoiuteenuste korraldamise seaduse § 50⁴ lõikes 1 sätestatud juurdepääsupiirangu ja ravikindlustuse seaduse § 66³ lõikes 1 sätestatud eelloa nõude kehtestamiseks, kohaldamiseks või kohaldamise lõpetamiseks ning ravikindlustuse seaduse § 66¹ lõikes 1 sätestatud tervishoiuteenuste loetelu ja väljaspool ravijärjekorda osutatud tervishoiuteenuse kulu hüvitamise korra kehtestamiseks;
+- 2²) teeb valdkonna eest vastutavale ministrile ettepaneku Tervisekassa meditsiiniseadmete ja ravimite loetelu kehtestamiseks, ravimite piirhindade kehtestamiseks, tervishoiuteenuste korraldamise seaduse § 50⁴ lõikes 1 sätestatud juurdepääsupiirangu ja ravikindlustuse seaduse § 66³ lõikes 1 sätestatud eelloa nõude kehtestamiseks, kohaldamiseks või kohaldamise lõpetamiseks ning ravikindlustuse seaduse § 66¹ lõikes 1 sätestatud tervishoiuteenuste loetelu ja väljaspool ravijärjekorda osutatud tervishoiuteenuse kulu hüvitamise korra kehtestamiseks;
 
 - 2³) kinnitab ravikindlustuse seaduse § 22 lõikes 1 nimetatud lepingu tüüptingimused, § 36 lõikes 4 sätestatud asjaolude hindamise alused ja § 36 lõikes 4² sätestatud lepingu tähtaja üle otsustamise tingimused;
 
@@ -20,11 +20,11 @@
 
 - 2⁷) teeb valdkonna eest vastutavale ministrile ettepaneku arst-residendi tööjõukulu arvutamise ja baasasutusele hüvitamise aluste kehtestamiseks või muutmiseks;
 
-- 3) kinnitab juhatuse ettepanekul haigekassa eelarve, lähtudes riigieelarvest;
+- 3) kinnitab juhatuse ettepanekul Tervisekassa eelarve, lähtudes riigieelarvest;
 
-- 3¹) otsustab juhatuse ettepanekul haigekassa eelmiste perioodide jaotamata kasumi kasutuselevõtu kooskõlas käesoleva seaduse §-ga 36¹;
+- 3¹) otsustab juhatuse ettepanekul Tervisekassa eelmiste perioodide jaotamata kasumi kasutuselevõtu kooskõlas käesoleva seaduse §-ga 36¹;
 
-- 4) kinnitab juhatuse ettepanekul haigekassa struktuuri käesoleva seaduse ja haigekassa põhikirjaga reguleerimata ulatuses;
+- 4) kinnitab juhatuse ettepanekul Tervisekassa struktuuri käesoleva seaduse ja Tervisekassa põhikirjaga reguleerimata ulatuses;
 
 - 5) [Kehtetu]
 
@@ -44,6 +44,6 @@
 
 - 13) kinnitab juhatuse poolt esitatavad aruanded ja neile esitatavad nõuded;
 
-- 14) määrab haigekassa audiitori ja otsustab audiitorile makstava tasu suuruse, kuulates ära juhatuse arvamuse.
+- 14) määrab Tervisekassa audiitori ja otsustab audiitorile makstava tasu suuruse, kuulates ära juhatuse arvamuse.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud küsimuste otsustamine kuulub nõukogu ainupädevusse. Juhatuse või juhatuse esimehe ettepanekul võib nõukogu võtta vastu otsuseid ka haigekassat puudutavates käesoleva paragrahvi lõikes 1 nimetamata küsimustes.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud küsimuste otsustamine kuulub nõukogu ainupädevusse. Juhatuse või juhatuse esimehe ettepanekul võib nõukogu võtta vastu otsuseid ka Tervisekassat puudutavates käesoleva paragrahvi lõikes 1 nimetamata küsimustes.

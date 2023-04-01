@@ -56,7 +56,7 @@
 
 - 11) Riigikohtu esimehe, riigikontrolöri ja õiguskantsleri ülevaade Riigikogule;
 
-- 12) Eesti Haigekassa eelarve, tegevusaruanne ja auditeeritud aastaaruanne;
+- 12) Tervisekassa eelarve, tegevusaruanne ja auditeeritud aastaaruanne;
 
 - 13) Raamatupidamise Toimkonna juhend;
 
