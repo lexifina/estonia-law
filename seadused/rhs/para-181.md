@@ -28,7 +28,7 @@
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud andmed on avalikult kättesaadavad, kui neile ei ole seaduse alusel kehtestatud juurdepääsupiirangut.
 
-(5) Registri vastutav töötleja on Rahandusministeerium ja volitatud töötleja määratakse registri põhimääruses.
+(5) Registri vastutav ja volitatud töötleja määratakse registri põhimääruses. Registri põhimääruses määratakse, millised Euroopa Komisjoni kehtestatud standardvormides valikulisena sätestatud väljad on hankijale täitmiseks kohustuslikud.
 
 (5¹) Registris töödeldakse andmeid riigihankel ja toetuse saaja ostu menetluses osaleva ettevõtjaga seotud füüsiliste isikute kohta, sealhulgas andmeid isiku hariduse, kutsekvalifikatsiooni, kogemuse, süüteo korras karistatuse, maksuvõla ja muu sellise kohta, mille esitamist on hankijal õigus riigihangete seaduse alusel või toetuse saajal toetuse saaja oste reguleerivate õigusaktide alusel nõuda.
 

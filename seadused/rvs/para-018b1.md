@@ -10,7 +10,7 @@
 
 (2) Hindamisaruande võib koostada käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõuet järgimata ja turupõhise kasutustasu leida turuanalüüsi tulemusel või muudel põhjendatud alustel, kui:
 
-- 1) kinnisasja kasutatakse kuni 100 kalendripäeva või tunnipõhise kasutamise korral kuni 1000 tundi kalendriaastas;
+- 1) kinnisasja kasutatakse kuni üks aasta või tunnipõhise kasutamise korral kuni 1000 tundi kalendriaastas;
 
 - 2) kasutatav pind on kuni 100 ruutmeetrit;
 
@@ -20,7 +20,7 @@
 
 - 5) kinnisasja või hoonestusõigust koormatakse ostueesõiguse või reaalservituudiga;
 
-- 6) turupõhise kasutustasu on välja selgitanud Maa-amet turuanalüüsi ja riigi kinnisvararegistris registreeritud kasutuslepingute andmete alusel;
+- 6) turupõhise kasutustasu on välja selgitanud Maa-amet;
 
 - 7) turupõhist kasutustasu ei ole võimalik hinnata aktiivse turu puudumise või võrdlusandmete ebapiisavuse tõttu ja selle kohta on vastava kutsetunnistusega hindaja kirjalik kinnitus.
 
