@@ -24,7 +24,7 @@
 
 (9) Kaevandamisõigus tekib kaevandamisloa ümberregistreerimisele järgneval tööpäeval, kui taotlusest ei tulene hilisem tähtpäev, või pärast maa kasutamise õiguse saamist, kui see omandatakse pärast kaevandamisloa ümberregistreerimist.
 
-(10) Kaevandamisloa ümberregistreerimine tähendab loa omaja andmete ja vajaduse korral kaevandaja andmete muutmist loal. Loa osalisel ümberregistreerimisel antakse luba saada soovivale isikule uus luba, millele kantavad tingimused lähtuvad asjakohases ulatuses osaliselt ümberregistreeritavale loale kantud andmetest ja loa tingimustest. Ümberregistreerimisel ei toimu avatud menetlust, välja arvatud juhul, kui kaevandamisloa andja peab seda vajalikuks.
+(10) Kaevandamisloa ümberregistreerimine tähendab loa omaja andmete muutmist loal. Loa osalisel ümberregistreerimisel antakse luba saada soovivale isikule uus luba, millele kantavad tingimused lähtuvad asjakohases ulatuses osaliselt ümberregistreeritavale loale kantud andmetest ja loa tingimustest. Ümberregistreerimisel ei toimu avatud menetlust, välja arvatud juhul, kui kaevandamisloa andja peab seda vajalikuks.
 
 (11) Kaevandamisloa ümberregistreerimisel loetakse kaevandamisloa saajale siduvaks ka loa lisaks olev kaevandamisjäätmekava ja graafilised lisad. Loa osalisel ümberregistreerimisel peab loa saaja esitama uue kaevandamisjäätmekava ning loa saaja ja kaevandamisloa omaja peavad esitama uued graafilised lisad.
 

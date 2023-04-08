@@ -38,4 +38,6 @@
 
 (4) Kui kohaliku omavalitsuse üksus ei ole nõus kaevandamisloa andmisega, võib kaevandamisloa andja taotleja ettepanekul taotleda loa andmiseks nõusolekut Vabariigi Valitsuselt. Vabariigi Valitsus annab loa andmiseks nõusoleku, kui selleks on ülekaalukas riigi huvi.
 
+(4¹) Käesoleva paragrahvi lõikes 4 nimetatud Vabariigi Valitsuse nõusoleku taotlemisel peatub kaevandamisloa taotluse menetlus alates loataotleja ettepanekust taotleda loa andmiseks nõusolekut Vabariigi Valitsuselt kuni Vabariigi Valitsuse poolt nõusoleku andmise kohta otsuse tegemiseni.
+
 (5) Kaevandamisloa andja võib keelduda käesoleva paragrahvi lõikes 4 sätestatud Vabariigi Valitsuse nõusoleku taotlemisest, kui valdkonna eest vastutava ministri hinnangul riigi huvi loa andmiseks ilmselgelt puudub.

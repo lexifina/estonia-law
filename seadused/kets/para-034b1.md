@@ -6,7 +6,7 @@
 
 - 2) [Kehtetu]
 
-- 3) käesoleva seaduse § 32 lõikes 2¹ sätestatud juhul;
+- 3) [Kehtetu]
 
 - 4) käesoleva seaduse § 17 lõikes 2 viidatud lubatud koguseid ületavate koguste eest.
 

@@ -64,7 +64,7 @@
 
 (1²) Mäeeraldistega kattuva arvestusliku pindalaühiku väärtuse arvutamiseks korrutatakse kohaliku omavalitsuse üksuse territooriumil asuvate põlevkivi mäeeraldiste pindala osakaal kohaliku omavalitsuse üksuse kogupindalast kohaliku omavalitsuse üksuse territooriumil asuvate põlevkivi mäeeraldiste pindalaga.
 
-(2) Käesoleva seaduse § 32 lõike 2¹ alusel põlevkivi koguse eest laekunud tasu kantakse laekumisel riigieelarvesse, ettemakstud koguse kaevandamisel kantakse riigieelarvest kohaliku omavalitsuse üksuse eelarvesse käesoleva seaduse § 32 lõike 2² alusel deklareeritud põlevkivi kaevandatud koguste alusel käesoleva paragrahvi lõike 1 punktis 25 või asjakohasel juhul käesoleva paragrahvi lõigetes 1¹ ja 1² sätestatud tasu osa ja jaotamise valemi alusel.
+(2) [Kehtetu]
 
 (3) Vee erikasutusõiguse tasust kantakse 100 protsenti riigieelarvesse, kui vett võetakse erikasutuse korras piiriveekogust.
 

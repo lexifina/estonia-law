@@ -15,3 +15,7 @@
 (7) Kaevandamisloa omaja võib käesoleva paragrahvi lõikes 6 või käesoleva seaduse § 64 lõikes 9 nimetatud otsuse tegemise aastale järgneval kalendriaastal kaevandada talle käesoleva seaduse § 61 lõike 1 alusel määratud põlevkivi kaevandamise aastamäära osast rohkem eelnimetatud otsuses märgitud põlevkivi koguse võrra.
 
 (8) Põlevkivi kaevandamise aastamäärast kaevandamata jäänud põlevkivi tagantjärele kaevandamisel ei tohi kaevandamisloale märgitud mäeeraldisest aastas kaevandatav põlevkivi kogus ületada sellele loale kantud maksimaalset aastamäära.
+
+(9) Kui käesoleva paragrahvi lõikes 4 nimetatud taotlustes märgitud põlevkivi kogused kokku on väiksemad kui lõike 2 kohaselt teatavaks tehtud tagantjärele kaevandatavad põlevkivi kogused, on võimalik tagantjärele kaevandatavat põlevkivi kogust taotleda ka pärast 1. septembrit, kuid mitte hiljem kui järgmise aasta 1. juulil.
+
+(10) Käesoleva paragrahvi lõikes 9 sätestatud juhul rahuldatakse taotlused nende esitamise järjekorras kuni lõike 2 kohaselt teatavaks tehtud tagantjärele kaevandatava põlevkivi koguse täitumiseni ning käesoleva seaduse §-s 64 sätestatut ei kohaldata.

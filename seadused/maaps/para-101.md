@@ -12,7 +12,9 @@
 
 - 4) teave selle kohta, milleks maavara ning maavarana arvele võtmata kivimit ja setendit kasutatakse;
 
-- 5) teave selle kohta, kui kaua tegevus kestab.
+- 5) teave selle kohta, kui kaua tegevus kestab;
+
+- 6) teave selle kohta, milline on maa korrastamise suund.
 
 (3) Keskkonnaamet otsustab loa andmise 90 päeva jooksul taotluse saamisest arvates. Kui Keskkonnaamet vajab taotluse esitajalt täiendavaid andmeid, pikeneb loa andmise tähtaeg andmete saamiseks kuluva aja võrra.
 
