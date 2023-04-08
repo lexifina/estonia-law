@@ -1,6 +1,6 @@
 # § 90. Riigile kuuluva kinnisasja kasutamine
 
-(1) Riigile kuuluva kinnisasja kasutamiseks geoloogilise uuringu tegemiseks on vajalik riigivara valitseja nõusolek.
+(1) Riigile kuuluva kinnisasja kasutamiseks geoloogilise uuringu tegemiseks on vajalik riigivara valitseja volitatud asutuse, selle puudumisel riigivara valitseja nõusolek.
 
 (2) Maareformi seaduse § 31 lõikes 2 nimetatud maa kasutamiseks eraldi käesoleva paragrahvi lõikes 1 nimetatud nõusolekut ei anta ning õiguse nimetatud maa kasutamiseks geoloogilise uuringu eesmärgil annab uuringuluba.
 

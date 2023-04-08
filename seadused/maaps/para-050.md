@@ -4,7 +4,7 @@
 
 (2) Kaevandamisloa taotlusel märgitakse lisaks keskkonnaseadustiku üldosa seaduse § 42 lõike 1 punktis 4 nimetatud andmetele:
 
-- 1) taotleja ja kaevandaja nimi ja isiku- või registrikood ning aadress ja kontaktandmed;
+- 1) taotleja nimi ja isiku- või registrikood ning aadress ja kontaktandmed;
 
 - 2) andmed maardla, mäeeraldise ja mäeeraldise teenindusmaa kohta;
 

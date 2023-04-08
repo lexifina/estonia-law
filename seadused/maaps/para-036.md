@@ -8,7 +8,7 @@
 
 - 3) üldgeoloogiliseks uurimistööks või geoloogiliseks uuringuks vajaliku uuringuruumi andmed ning selle teenindusala pindala ja asukoht;
 
-- 4) üldgeoloogilise uurimistöö või geoloogilise uuringu iseloom ja maht, nagu puuraukude ja uuringukaeveõõnte arv ja sügavus, geofüüsikaliste uurimismeetodite nimetus ja ulatus, hüdrogeoloogilised tööd, muud sihtotstarbelised tööd;
+- 4) üldgeoloogilise uurimistöö või geoloogilise uuringu iseloom ja maht, nagu uuringupuuraukude ja uuringukaeveõõnte arv ja sügavus, geofüüsikaliste uurimismeetodite nimetus ja ulatus, hüdrogeoloogilised tööd, muud sihtotstarbelised tööd;
 
 - 5) maapõue kaitse tagamise ja keskkonnahäiringute vähendamise meetmed.
 

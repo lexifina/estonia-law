@@ -8,4 +8,4 @@
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud keskkonnatasud arvutatakse keskkonnakasutuse toimumise kvartali kohta (edaspidi aruandekvartal). Tasumisele kuuluv keskkonnatasu summa, samuti tagastusnõude summa, ümardatakse sendi täpsusega.
 
-(5) Maapõueseaduse § 63 lõike 6 ja § 64 lõike 9 alusel loa andja poolt kinnitatud järgmisel kalendriaastal rohkem kaevandada lubatud põlevkivi koguste puhul loetakse aruandekvartaliks selle aasta esimene kvartal, mille jooksul põlevkivi rohkem kaevandada lubatakse.
+(5) [Kehtetu]

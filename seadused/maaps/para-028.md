@@ -46,4 +46,6 @@
 
 (5) Kui geoloogilise uuringu käigus tekib kaevandamisjäätmeid ning jäätmeladustuskoht ei ole jäätmehoidla jäätmeseaduse § 35² tähenduses, tuleb uuringuloa taotlusele lisada kaevandamisjäätmekava. Jäätmekava koostamisel, esitamisel ja kinnitamisel lähtutakse jäätmeseaduse §-s 42¹ kehtestatud nõuetest.
 
+(5¹) Kui munitsipaalomandis või eraõigusliku isiku omandis oleva kinnisasja korral ei kuulu kinnisasi uuringuloa taotlejale, tuleb uuringuloa taotluse esitamisel lisada taotlusele uuringuruumi ja selle teenindusala asukoha kinnisasja omaniku nõusolek tema omandis oleval kinnisasjal geoloogiliseks uuringuks ja maavara arvele võtmiseks.
+
 (6) Üldgeoloogilise uurimistöö loa ja uuringuloa taotluse esitamise korra, taotluse andmekoosseisu ning täpsustatud nõuded üldgeoloogilise uurimistöö loa ja uuringuloa taotluse kohta kehtestab valdkonna eest vastutav minister määrusega.

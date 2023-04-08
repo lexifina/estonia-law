@@ -4,9 +4,9 @@
 
 (2) Loa andja saadab üldgeoloogilise uurimistöö loa või uuringuloa taotluse arvamuse saamiseks viivitamata maavarade registri vastutavale töötlejale, kes esitab oma arvamuse kirjalikult kümne päeva jooksul taotluse saamisest arvates.
 
-(3) Loa andja saadab uuringuloa taotluse uuringuruumi ja selle teenindusala asukoha riigivara valitsejale, kes annab nõusoleku riigile kuuluva kinnisasja kasutamiseks või keeldub selle andmisest 30 päeva jooksul taotluse saamisest arvates. Käesolevas lõikes sätestatut ei kohaldata jätkuvalt riigi omandis olevale maale.
+(3) Loa andja saadab uuringuloa taotluse uuringuruumi ja selle teenindusala asukoha riigivara valitseja volitatud asutusele, selle puudumise korral riigivara valitsejale, kes annab nõusoleku riigile kuuluva kinnisasja kasutamiseks või keeldub selle andmisest 30 päeva jooksul taotluse saamisest arvates. Käesolevas lõikes sätestatu ei kohaldu maareformi seaduse § 31 lõikes 2 nimetatud maale.
 
-(3¹) Loa andja teavitab üldgeoloogilise uurimistöö loa taotluses uuringuruumi ja selle teenindusala asukohast viivitamata riigivara valitsejat ja riigi kinnisvararegistris registreeritud kinnisasja kasutusõigust omavat isikut.
+(3¹) Loa andja teavitab üldgeoloogilise uurimistöö loa taotlusest viivitamata uuringuruumi ja selle teenindusala asukoha riigivara valitseja volitatud asutust, selle puudumise korral riigivara valitsejat, ja riigi kinnisvararegistris registreeritud kinnisasja kasutusõigust omavat isikut.
 
 (4) Loa andja saadab käesoleva seaduse § 21 lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi uuringuloa taotluse arvamuse saamiseks viivitamata valdkonna eest vastutavale ministrile, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
 
@@ -14,7 +14,7 @@
 
 (6) Kui uuringuruum või selle teenindusala asub kinnismälestisel, muinsuskaitsealal või selle kaitsevööndis, saadab loa andja üldgeoloogilise uurimistöö loa või uuringuloa taotluse arvamuse saamiseks Muinsuskaitseametile, kes esitab oma arvamuse kirjalikult 30 päeva jooksul taotluse saamisest arvates.
 
-(7) Loa andja saadab uuringuloa taotluse arvamuse saamiseks taotletava uuringuruumi asukoha kohaliku omavalitsuse üksusele, kes esitab oma arvamuse kirjalikult kahe kuu jooksul taotluse saamisest arvates. Arvamuse esitamine ei piira kohaliku omavalitsuse üksuse õigust esitada edasise menetluse käigus täiendavaid seisukohti.
+(7) Loa andja saadab uuringuloa taotluse arvamuse saamiseks taotletava uuringuruumi asukoha kohaliku omavalitsuse üksusele, kes esitab oma arvamuse kirjalikult kahe kuu jooksul taotluse saamisest arvates.
 
 (8) [Kehtetu]
 

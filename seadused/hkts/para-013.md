@@ -74,7 +74,11 @@
 
 - 27) atmosfääriõhu kaitse seaduse § 30 lõikes 5, § 121 lõikes 1, §-s 143, § 184 lõikes 1 ja §-s 190 nimetatud halduslepingud;
 
-- 28) keskkonnaseire seaduse § 5 lõike 2 punktis 3 nimetatud haldusleping.
+- 28) keskkonnaseire seaduse § 5 lõike 2 punktis 3 nimetatud haldusleping;
+
+- 29) keskkonnatasude seaduse § 21⁶ lõikes 1 nimetatud haldusleping;
+
+- 30) maapõueseaduse § 93 lõikes 6 nimetatud haldusleping.
 
 (2) Riigihanke korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 

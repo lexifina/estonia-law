@@ -1,10 +1,12 @@
 # § 68. Mäeeraldise laiendamine
 
-(1) Kaevandamisloa omajal on õigus laiendada mäeeraldist piirnevale või lahusolevale mäeeraldisele, kui olemasoleva loaga antud kaevandatavat maavara jätkub kuni viieks aastaks.
+(1) Kaevandamisloa omajal on õigus laiendada mäeeraldist piirnevale või lahusolevale alale, kui talle sama maardla piires kõikide kaevandamislubadega antud kaevandatavat maavara kokku jätkub kuni viieks aastaks.
+
+(1¹) Põlevkivi kaevandamise loa omajal on õigus laiendada mäeeraldist piirnevale või lahusolevale alale, kui olemasoleva loaga antud kaevandatavat maavara jätkub kuni viieks aastaks.
 
 (2) Mäeeraldist võib laiendada ainult maardla piires, kus asub loale kantud mäeeraldis.
 
-(3) Mäeeraldist võib laiendada käesoleva paragrahvi lõikes 1 nimetatud tingimusi täitmata, kui mäeeraldise laiendamiseks on esitatud põhjendatud taotlus. Kaevandamisloa andja loeb taotluse põhjendatuks muu hulgas juhul, kui esineb vähemalt üks järgmistest põhjustest:
+(3) Mäeeraldist võib laiendada käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud tingimusi täitmata, kui mäeeraldise laiendamiseks on esitatud põhjendatud taotlus. Kaevandamisloa andja loeb taotluse põhjendatuks muu hulgas juhul, kui esineb vähemalt üks järgmistest põhjustest:
 
 - 1) olemasoleva loaga antud kaevandatavat maavara jätkub kuni kaheksaks aastaks ning mäeeraldise ja mäeeraldise teenindusmaa ettevalmistamine maavara looduslikust seisundist eemaldamiseks kestab loa omajast olenemata põhjustel kauem kui kolm aastat;
 
