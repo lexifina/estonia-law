@@ -4,7 +4,7 @@ Komisjoni rakendusmääruse (EL) 2018/1212, millega kehtestatakse miinimumnõude
 
 - 1) teises lepinguriigis registreeritud aktsiate emitendi või tema määratud kolmanda isiku taotlusel emitendile või eelnimetatud kolmandale isikule viivitamata komisjoni rakendusmääruses (EL) 2018/1212 nimetatud teabe aktsionäride kohta, kellel on vastavas emitendis aktsiaosalus või osalus aktsiatega esindatud häältest, mis ületab emitendi asukohariigi õiguses kehtestatud määra;
 
-- 2) aktsionärile või tema määratud kolmandale isikule, kelle kohta on edastatud käesoleva paragrahvi punktis 1 nimetatud teave, komisjoni rakendusmääruses (EL) 2018/1212 nimetatud teabe, mida teises lepinguriigis registreeritud aktsiate emitent või tema määratud kolmas isik esitab vahendajale aktsionäridele edastamiseks;
+- 2) aktsionärile või tema määratud kolmandale isikule komisjoni rakendusmääruses (EL) 2018/1212 nimetatud teabe, mida teises lepinguriigis registreeritud aktsiate emitent või tema määratud kolmas isik esitab vahendajale aktsionäridele edastamiseks;
 
 - 3) teises lepinguriigis registreeritud aktsiate emitendile või tema määratud kolmandale isikule viivitamata komisjoni rakendusmääruses (EL) 2018/1212 nimetatud teabe ning juhised, mille aktsionär esitab vahendajale seoses korporatiivses sündmuses osalemisega;
 
