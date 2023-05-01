@@ -8,7 +8,7 @@
 
 - 1) salastatud teabekandjast tehtud koopia;
 
-- 2) salastatud teabekandja ootamatult tekkinud olukorras, kus teabekandjat ei ole võimalik kaitsta juurdepääsuõiguseta isiku juurdepääsu eest ühelgi muul viisil ning kui selle juurdepääsuga kaasneks tõenäoliselt oluline kahju Eesti Vabariigi julgeolekule. Viimasel juhul teavitatakse hävitamisest ja selle põhjusest kohe teabekandja loonud teabevaldajat, Kaitsepolitseiametit ja Vabariigi Valitsuse julgeolekukomisjoni;
+- 2) salastatud teabekandja ootamatult tekkinud olukorras, kus teabekandjat ei ole võimalik kaitsta juurdepääsuõiguseta isiku juurdepääsu eest ühelgi muul viisil ning kui selle juurdepääsuga kaasneks tõenäoliselt oluline kahju Eesti Vabariigi julgeolekule. Viimasel juhul teavitatakse hävitamisest ja selle põhjusest kohe teabekandja loonud töötlevat üksust, Kaitsepolitseiametit ja Vabariigi Valitsuse julgeolekukomisjoni;
 
 - 3) mustandi pärast teabekandja koostamist, mille ettevalmistamiseks mustand koostati;
 

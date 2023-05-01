@@ -44,7 +44,7 @@
 
 (8) Kui käesoleva paragrahvi lõikes 5 nimetatud isiku puhul esineb käesoleva seaduse § 32 lõikes 2 nimetatud asjaolu, võib isiku suhtes julgeolekukontrolli teostamiseks pädeva asutuse juht võtta isikult piiratud taseme riigisaladusele juurdepääsu õiguse või keelata selle andmise kuni vastava asjaolu äralangemiseni.
 
-(9) Julgeolekukontrolli asutus saadab viie tööpäeva jooksul käesoleva paragrahvi lõigetes 4 ja 8 nimetatud otsuse tegemisest otsuse ametlikult kinnitatud ärakirja isikule, kellelt võeti ära juurdepääsuõigus, ja teate vastava otsuse tegemisest asutusele, põhiseaduslikule institutsioonile või juriidilisele isikule, kelle teenistuses isik töötab või kes isikule juurdepääsuõiguse andis.
+(9) Julgeolekukontrolli asutus saadab viie tööpäeva jooksul käesoleva paragrahvi lõigetes 4 ja 8 nimetatud otsuse tegemisest otsuse ametlikult kinnitatud ärakirja isikule, kellelt võeti ära juurdepääsuõigus, ja teate vastava otsuse tegemisest töötlevale üksusele, kelle teenistuses isik töötab või kes isikule juurdepääsuõiguse andis.
 
 (10) Kui üksnes piiratud taseme riigisaladusele juurdepääsu õigust taotlev või omav isik ei oma konfidentsiaalse, salajase või täiesti salajase taseme riigisaladusele juurdepääsu õigust, siis käesoleva paragrahvi lõikes 2 või 5 nimetatud asutus:
 

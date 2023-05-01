@@ -2,7 +2,7 @@
 
 (1) Vabariigi Valitsus kustutab õigusliku aluseta riigisaladusena töödeldava teabe salastatuse või muudab valel tasemel, valel õiguslikul alusel või vale tähtajaga salastatud riigisaladuse taseme, õigusliku aluse või tähtaja riigisaladuse puhul, mis on kantud Vabariigi Valitsusele või valitsuskomisjonile otsustamiseks esitatud teabekandjale.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetamata juhul kustutab õigusliku aluseta riigisaladusena töödeldava teabe salastatuse või muudab valel tasemel, valel õiguslikul alusel või vale tähtajaga salastatud riigisaladuse taseme, õigusliku aluse või tähtaja teabe loonud teenistusväline füüsiline isik või teabe loonud asutuse, põhiseadusliku institutsiooni või juriidilise isiku poolt käesoleva seaduse § 20 lõikes 2 sätestatud korras määratud isik või tema asendaja.
+(2) Käesoleva paragrahvi lõikes 1 nimetamata juhul kustutab õigusliku aluseta riigisaladusena töödeldava teabe salastatuse või muudab valel tasemel, valel õiguslikul alusel või vale tähtajaga salastatud riigisaladuse taseme, õigusliku aluse või tähtaja teabe loonud teenistusväline füüsiline isik või teabe loonud töötleva üksuse poolt käesoleva seaduse § 20 lõikes 2 sätestatud korras määratud isik või tema asendaja.
 
 (3) Kui käesoleva paragrahvi lõikes 2 nimetatud teabe loojat ei ole võimalik tuvastada või teabe loojat enam ei ole või loojal ei ole enam riigisaladuse töötlemise õigust, kustutab õigusliku aluseta riigisaladusena töödeldava teabe salastatuse või muudab valel tasemel, valel õiguslikul alusel või vale tähtajaga salastatud riigisaladuse taseme, õigusliku aluse või tähtaja valdkonna eest vastutav minister.
 
