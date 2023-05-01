@@ -1,0 +1,13 @@
+# § 26⁸. Varumakse määr
+
+(1) Varumakse alammäär on 0,1 eurot ja ülemmäär 2,5 eurot megavatt-tunni lõpptarbijale müüdud gaasi kohta.
+
+(2) Varumakse määr väljendatuna eurodes megavatt-tunni müüdud gaasi kohta kehtestatakse üks kuu enne selle kehtima hakkamist.
+
+(3) Varumakse määra kehtestamise aluseks on strateegilise gaasivaru koguse haldamiseks vajalik eeldatav kulu järgmisel kalendriaastal ning järgmisel kalendriaastal müüdava gaasi eeldatav kogus.
+
+(4) Varumakse määra võib muuta vastavalt varu haldamise tegelikele kuludele ning gaasi müügimahule. Muudatus tuleb teha, kui haldamise kulusid pole võimalik katta laekunud ja kehtiva varumakse määra alusel eeldatavalt laekuva varumakse arvelt. Muudetud varumakse määr hakkab kehtima järgmisel kuul selle kehtestamise kuust arvates.
+
+(5) Kui kalendriaastal tasutud varumakse kogusumma ületab vastava kalendriaasta strateegilise gaasivaru haldamise kulud, võetakse ülelaekunud summa arvesse järgmisel varumakse määra kehtestamisel.
+
+(6) Varumakse määra kehtestab varu haldaja ettepanekul valdkonna eest vastutav minister määrusega.
