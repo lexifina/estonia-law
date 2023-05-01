@@ -1,6 +1,6 @@
 # § 9. Riigile kuuluva muuseumikogu kasutamine
 
-(1) Riigile kuuluva muuseumikogu või selle alakogu (edaspidi käesolevas paragrahvis kogu) võib anda riigi sihtasutuse muuseumile, avalik-õigusliku isiku muuseumile, munitsipaalmuuseumile ja eramuuseumile tasuta kasutamiseks halduslepingu alusel juhul, kui tema tegevus vastab käesoleva seaduse § 2 lõikes 1 sätestatud ülesannetele.
+(1) Riigile kuuluva muuseumikogu või selle alakogu (edaspidi käesolevas paragrahvis kogu) võib anda riigi sihtasutuse muuseumile, avalik-õigusliku isiku muuseumile, munitsipaalmuuseumile ja eramuuseumile tasuta kasutamiseks halduslepingu alusel juhul, kui tema tegevus vastab käesoleva seaduse § 2 lõikes 1 sätestatule.
 
 (2) Halduslepingu kogu kasutamiseks sõlmib minister, kelle juhitav ministeerium on kogu kui riigivara valitseja riigivaraseaduse tähenduses.
 
