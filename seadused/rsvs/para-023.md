@@ -8,11 +8,11 @@
 
 (2) Elektroonilise teabeturbe korraldamisel ja kontrollimisel Välisluureamet:
 
-- 1) nõustab ja juhendab teabevaldajaid riigisaladuse kaitse tagamisel elektroonilise teabeturbe küsimustes;
+- 1) nõustab ja juhendab töötlevaid üksusi riigisaladuse kaitse tagamisel elektroonilise teabeturbe küsimustes;
 
-- 2) nõustab ja juhendab teabevaldajaid elektroonilise teabeturbe nõuete rikkumise väljaselgitamisel, osaleb tekitatud kahju hindamisel, annab soovitusi täiendavate turvameetmete rakendamiseks;
+- 2) nõustab ja juhendab töötlevaid üksusi elektroonilise teabeturbe nõuete rikkumise väljaselgitamisel, osaleb tekitatud kahju hindamisel, annab soovitusi täiendavate turvameetmete rakendamiseks;
 
-- 3) algatab teabevaldaja taotlusel või omal algatusel töötlussüsteemi akrediteerimise;
+- 3) algatab töötleva üksuse taotlusel või omal algatusel töötlussüsteemi akrediteerimise;
 
 - 4) annab välja ja tunnistab kehtetuks töötlussüsteemi vastavussertifikaadi ja ajutise kasutusloa;
 
@@ -36,10 +36,10 @@
 
 - 5) korraldab regulaarselt koolitust riigisaladuse kaitse korralduse nõuetele vastavuse tagamiseks;
 
-- 6) kontrollib ohuhinnangust lähtuvalt, et teabevaldaja turvaalal ei oleks ebaseaduslikult pealtkuulamisseadmeid.
+- 6) kontrollib ohuhinnangust lähtuvalt, et töötleva üksuse turvaalal ei oleks ebaseaduslikult teabe kogumise seadmeid.
 
-(4) Välisluureametil on käesolevas paragrahvis sätestatud ülesannete täitmisel õigus tutvuda kogu vajaliku teabega ning teha teabevaldajale ettekirjutusi käesolevast seadusest ja selle alusel antud õigusaktidest tulenevate nõuete rikkumise või rikkumise ohu kõrvaldamiseks.
+(4) Välisluureametil on käesolevas paragrahvis sätestatud ülesannete täitmisel õigus tutvuda kogu vajaliku teabega ning teha töötlevale üksusele ettekirjutusi käesolevast seadusest ja selle alusel antud õigusaktidest tulenevate nõuete rikkumise või rikkumise ohu kõrvaldamiseks.
 
-(5) Kui kontrollimise käigus on välja selgitatud käesoleva seaduse või selle alusel antud õigusaktidega kehtestatud nõuete rikkumine, mis võib kaasa tuua riigisaladuse avalikuks tuleku, on Välisluureametil õigus teha teabevaldajale ettekirjutus riigisaladuse ja salastatud teabekandjate töötlemise peatamise kohta ning vajaduse korral võtta salastatud teabekandja või töötlussüsteemi osa hoiule kuni nõutud tingimuste loomiseni.
+(5) Kui kontrollimise käigus on välja selgitatud käesoleva seaduse või selle alusel antud õigusaktidega kehtestatud nõuete rikkumine, mis võib kaasa tuua riigisaladuse avalikuks tuleku, on Välisluureametil õigus teha töötlevale üksusele ja juurdepääsuõigusega füüsilisele isikule ettekirjutus riigisaladuse ja salastatud teabekandjate töötlemise peatamise kohta ning vajaduse korral võtta salastatud teabekandja või töötlussüsteemi osa hoiule kuni nõutud tingimuste loomiseni.
 
 (6) Välisluureametil on õigus rakendada käesoleva paragrahvi lõigetes 4 ja 5 nimetatud ettekirjutuse täitmata jätmise korral asendustäitmist ja sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras. Sunniraha ülemmäär on 3200 eurot.

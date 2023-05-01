@@ -36,7 +36,7 @@
 
 - 4) rikkumine on oluliselt kahjustanud ametiasutuse mainet;
 
-- 5) rikkumine on tekitanud ametiasutuse teistele ametnikele, töötajatele või kolmandate isikute huvidele või avalikule huvile olulise kahju.
+- 5) rikkumine on tekitanud ametiasutuse teistele ametnikele, töötajatele või kolmandate isikute huvidele või avalikule huvile olulise kahju, sealhulgas juhul, kui toime on pandud karistusseadustiku §-s 232 sätestatud süütegu.
 
 (7) Käesoleva seaduse § 70 punktis 2 nimetatud distsiplinaarkaristuse määramisel märgitakse ka karistuse kestus ja ulatus.
 

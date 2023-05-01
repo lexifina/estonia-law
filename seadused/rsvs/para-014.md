@@ -14,7 +14,13 @@
 
 - 5) riigikontrolör – Riigikontrolli loodud riigisaladuse puhul;
 
-- 6) Eesti Panga president – Eesti Panga ja selle allasutuste loodud riigisaladuse puhul.
+- 6) Eesti Panga president – Eesti Panga ja selle allasutuste loodud riigisaladuse puhul;
+
+- 7) minister – ministeeriumi valitsemisalas loodud riigisaladuse puhul, välja arvatud riigisaladus, mis on kantud Vabariigi Valitsusele või valitsuskomisjonile otsustamiseks esitatud teabekandjale;
+
+- 8) riigisekretär – Riigikantselei loodud riigisaladuse puhul, välja arvatud riigisaladus, mis on kantud Vabariigi Valitsusele või valitsuskomisjonile otsustamiseks esitatud teabekandjale;
+
+- 9) julgeolekuasutuse juht – käesoleva seaduse §-des 6, 7, 9 ja 10 nimetatud julgeolekuasutuse loodud riigisaladuse puhul, välja arvatud riigisaladus, mis on kantud Vabariigi Valitsusele, valitsuskomisjonile või asjaomasele ministrile otsustamiseks esitatud teabekandjale.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetamata riigisaladuse salastamistähtaja pikendamise otsustab Vabariigi Valitsus.
 

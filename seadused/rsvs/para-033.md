@@ -2,9 +2,9 @@
 
 (1) Juurdepääsuloa võib anda Eesti kodanikule või käesoleva seaduse § 25 lõikes 3 nimetatud füüsilisele isikule.
 
-(2) Juurdepääsuloa andmise või selle kehtivuse pikendamise aluseks on isiku suhtes teostatud julgeolekukontrolli alusel tehtud otsus, mis peab tuginema kogu julgeolekukontrolli käigus kogutud teabele.
+(2) Juurdepääsuloa andmise, andmisest keeldumise, kehtivuse pikendamise ja kehtetuks tunnistamise aluseks on julgeolekukontrolli käigus kogutud teave.
 
-(3) Juurdepääsuloa andmise või selle kehtivuse pikendamise otsustab julgeolekukontrolli teostanud asutuse juht hiljemalt kolme kuu jooksul arvates juurdepääsuloa saamiseks või selle kehtivuse pikendamiseks nõutavate dokumentide esitamisest. Juurdepääsuloa väljastab isiku suhtes julgeolekukontrolli teostanud asutus.
+(3) Juurdepääsuloa andmise, andmisest keeldumise, kehtivuse pikendamise ja kehtetuks tunnistamise otsustab julgeolekukontrolli teostanud asutuse juht hiljemalt kolme kuu jooksul arvates juurdepääsuloa saamiseks või selle kehtivuse pikendamiseks nõutavate dokumentide esitamisest. Juurdepääsuloa väljastab isiku suhtes julgeolekukontrolli teostanud asutus.
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatud tähtaega võib pikendada kolme kuu võrra järgmistel juhtudel:
 

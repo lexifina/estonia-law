@@ -4,7 +4,7 @@
 
 (1¹) Käesoleva seaduse § 32 lõigetes 1 ja 2 nimetatud asjaolude kontrollimisel on lubatud töödelda eriliiki isikuandmeid.
 
-(2) Julgeolekukontrolli käigus kogutud teabe läbivaatamiseks moodustatakse julgeolekuasutuses asjaomase ministri poolt julgeolekukontrolli teostava asutuse juhi ettepanekul vähemalt kolmeliikmeline komisjon.
+(2) Julgeolekukontrolli käigus kogutud teabe läbivaatamiseks moodustab julgeolekukontrolli teostava asutuse juht vähemalt kolmeliikmelise komisjoni.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud komisjon teeb julgeolekukontrolli käigus kogutud teabe põhjal ettepaneku juurdepääsuõiguse, juurdepääsuloa või töötlemisloa andmise või selle kehtivuse pikendamise kohta isikule või organile, kelle pädevuses on juurdepääsuõiguse, juurdepääsuloa või töötlemisloa andmise, kehtivuse pikendamise, juurdepääsuõiguse äravõtmise või juurdepääsu- või töötlemisloa kehtetuks tunnistamise otsustamine.
 

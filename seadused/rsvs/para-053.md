@@ -1,6 +1,6 @@
 # § 53. Riigisaladuse kaitse nõuete rikkumine
 
-(1) Riigisaladusele juurdepääsu õigusega isiku poolt riigisaladuse kaitse nõuete rikkumise eest, kui sellega kaasnes riigisaladuse avalikuks tuleku või juurdepääsuõiguseta isikule teatavaks saamise oht, teabe õigusliku aluseta riigisaladusena töötlemise, riigisaladuse valel õiguslikul alusel, vale salastamistaseme või -tähtajaga salastamise, riigisaladuse salastamata jätmise, julgeolekuohu möödumisel riigisaladuse salastatuse enne tähtaja möödumist kustutamata jätmise eest või käesoleva seaduse § 19 punktides 3, 4, 6 ja 7, § 32 lõikes 4, § 42 lõikes 6 või §-s 45 sätestatud teatamiskohustuse rikkumise eest –
+(1) Riigisaladusele juurdepääsu õigusega isiku poolt riigisaladuse kaitse nõuete rikkumise eest, kui sellega kaasnes riigisaladuse avalikuks tuleku või juurdepääsuõiguseta isikule teatavaks saamise oht, teabe õigusliku aluseta riigisaladusena töötlemise, riigisaladuse valel õiguslikul alusel, vale salastamistaseme või -tähtajaga salastamise, riigisaladuse salastamata jätmise, julgeolekuohu möödumisel riigisaladuse salastatuse enne tähtaja möödumist kustutamata jätmise eest või käesoleva seaduse § 19 lõike 1 punktides 3, 4 ja 6, § 32 lõikes 4, § 42 lõikes 6 või §-s 45 sätestatud teatamiskohustuse rikkumise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut või arestiga.
 

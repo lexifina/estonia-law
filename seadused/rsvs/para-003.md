@@ -8,7 +8,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 3) salastatud teabekandja – mis tahes objekt, millele on jäädvustatud riigisaladus või salastatud välisteave;
 
-- 4) teabevaldaja – asutus, põhiseaduslik institutsioon või juriidiline või füüsiline isik, kelle valduses on riigisaladus või salastatud välisteave;
+- 4) [Kehtetu]
 
 - 5) juurdepääsuvajadus – töö- või teenistusülesandest, samuti õppe- või uurimistööst, riigihankest või rahvusvahelisest hankest tulenev riigisaladuse või salastatud välisteabe töötlemise vajadus, samuti õigus tutvuda riigisaladuse või salastatud välisteabega muul käesolevas seaduses sätestatud alusel;
 
@@ -28,4 +28,6 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 13) riigi julgeoleku volitatud esindaja – Vabariigi Valitsuse määratud valitsusasutuse struktuuriüksus, mille ülesanne on salastatud välisteabe kaitse korraldamine ja kontroll;
 
-- 14) turvaala – konfidentsiaalse, salajase või täiesti salajase taseme riigisaladuse või salastatud välisteabe ja seda sisaldava salastatud teabekandja töötlemiseks lubatav ala.
+- 14) turvaala – konfidentsiaalse, salajase või täiesti salajase taseme riigisaladuse või salastatud välisteabe ja seda sisaldava salastatud teabekandja töötlemiseks lubatav ala;
+
+- 15) töötlev üksus – salastatud teavet töötlev asutus, põhiseaduslik institutsioon või juriidiline isik või töötlemisloa alusel salastatud teavet töötlev füüsiline isik.
