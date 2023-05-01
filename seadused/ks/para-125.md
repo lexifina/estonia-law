@@ -18,7 +18,7 @@
 
 (2) Valdkonna eest vastutav minister võib anda kohtudirektori töövaldkonda kuuluvate küsimuste korraldamiseks käskkirju.
 
-(3) Kohtudirektoril peab olema kõrgharidus. Esimese ja teise astme kohtu kohtudirektori nimetab ametisse valdkonna eest vastutav minister viieks aastaks. Kohtudirektor nimetatakse ametisse avaliku konkursi alusel, kandideerijate usaldusväärsuse kontrollimisel kohaldatakse käesoleva seaduse § 117¹.
+(3) Kohtudirektoril peab olema kõrgharidus. Esimese ja teise astme kohtu kohtudirektori nimetab ametisse valdkonna eest vastutav minister viieks aastaks. Kohtudirektor nimetatakse ametisse avaliku konkursi alusel, kandideerijate usaldusväärsuse kontrollimisel kohaldatakse käesoleva seaduse § 119¹.
 
 (4) Valdkonna eest vastutav minister võib otsustada, et mitmel justiitsasutusel on üks kohtudirektor.
 

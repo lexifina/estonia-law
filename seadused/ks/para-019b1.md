@@ -1,6 +1,6 @@
 # § 19¹. Halduskohtu kohtuniku alaline teenistuskoht
 
-(1) Halduskohtu kohtuniku alaline teenistuskoht on kohtumajas, kuhu Riigikohtu üldkogu (§ 55 lõige 3) või kohtu üldkogu (§ 57) on ta määranud.
+(1) Halduskohtu kohtuniku alaline teenistuskoht on kohtumajas, kuhu Riigikohtu üldkogu (§ 55 lõige 3) või kohtu esimees (§ 57) on ta määranud.
 
 (1¹) Kui halduskohtu esimeheks nimetatakse kohtunik, kes oli vahetult enne esimeheks nimetamist teise kohtu teenistuses, määrab ta esimehe ametiajaks ise kohtumaja, kus on tema alaline teenistuskoht.
 

@@ -4,7 +4,7 @@
 
 (2) Isik, kelle elukoht ei ole Eestis, lisab taotlusele elukohariigi pädeva asutuse teatise tema ja tema perekonnaliikmete kolme viimase aasta sissetuleku kohta. Kui teatist ei ole taotlejast sõltumatutel põhjustel võimalik esitada, võib riigi õigusabi andmise otsustada ilma teatiseta.
 
-(3) Riigi õigusabi taotleja majanduslikku seisundit käsitlev teatis esitatakse kirjalikult eesti keeles. Käesoleva seaduse § 12 lõikes 5 sätestatud tingimustel võib teatise esitada ka inglise keeles.
+(3) Riigi õigusabi taotleja majanduslikku seisundit käsitlev teatis esitatakse kirjalikult eesti keeles. Käesoleva seaduse § 12 lõikes 6 sätestatud tingimustel võib teatise esitada ka inglise keeles.
 
 (4) Taotleja majandusliku seisundi teatises sisalduvate andmete loetelu ja teatise näidisvormi kehtestab valdkonna eest vastutav minister määrusega. Näidisvorm peab olema igaühele vabalt kättesaadav Justiitsministeeriumi veebilehel ning igas kohtus ja advokaadibüroos. Valdkonna eest vastutav minister võib kehtestada ka nõudeid taotleja poolt esitatavatele taotlust põhjendavatele dokumentidele.
 

@@ -8,6 +8,6 @@
 
 (4) Kohtunikueksami täpsem korraldus sätestatakse kohtunikueksamikomisjoni töökorras.
 
-(5) Kui isikut ei ole nimetatud kohtunikuks viie aasta jooksul pärast kohtunikueksami sooritamist, peab ta kohtunikuks kandideerimiseks sooritama eksami uuesti.
+(5) Kohtunikueksami tulemus kehtib viis aastat sooritamisest arvates.
 
 (6) Kohtunikueksami sooritamisest on vabastatud isik, kes on töötanud vähemalt kolm aastat vandeadvokaadi või prokurörina, välja arvatud abiprokurörina, ja kandideerib kohtunikuks kolme aasta jooksul pärast vandeadvokaadi või prokurörina tegutsemise lõpetamist. Kohtunikueksamikomisjon võib kohtunikueksamist vabastada ka muul ameti- või töökohal töötanud isiku, kui ameti- või töökoha keerukus ja vastutus vastavad kohtuniku ametikoha keerukusele ja vastutusele.
