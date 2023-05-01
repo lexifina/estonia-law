@@ -40,4 +40,4 @@
 
 (7) Keeld tegutseda haldurina võib tuleneda ka muust seaduses sätestatud alusest.
 
-(8) Pankrotihalduri kutse taotleja usaldusväärsuse kontrollimisele kohaldatakse kohtute seaduse § 117¹.
+(8) Pankrotihalduri kutse taotleja usaldusväärsuse kontrollimisele kohaldatakse kohtute seaduse § 119¹ käesolevas seaduses sätestatud erisustega.
