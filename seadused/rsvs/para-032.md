@@ -28,13 +28,13 @@
 
 - 1¹) kes on olnud kaasatud koostööle välisriigi luure- või julgeolekuteenistusega;
 
-- 2) kes on seotud ühendusega, mis oma tegevusega eirab avalikku korda või mille tegevus on suunatud Eesti Vabariigi iseseisvuse ja sõltumatuse vägivaldsele muutmisele, territoriaalse terviklikkuse vägivaldsele rikkumisele, vägivaldsele võimuhaaramisele või Eesti põhiseadusliku korra vägivaldsele muutmisele;
+- 2) kes on seotud isiku või ühendusega, mis oma tegevusega eirab avalikku korda või mille tegevus on suunatud Eesti Vabariigi iseseisvuse ja sõltumatuse vägivaldsele muutmisele, territoriaalse terviklikkuse vägivaldsele rikkumisele, vägivaldsele võimuhaaramisele või Eesti põhiseadusliku korra vägivaldsele muutmisele;
 
 - 3) kes on kriminaalmenetluse osaline kahtlustatavana või süüdistatavana;
 
 - 4) kellel on mitu väärteokaristust ja neid karistusandmeid ei ole karistusregistrist kustutatud;
 
-- 5) keda on karistatud tahtlikult toimepandud ametialase süüteo või kuriteo eest, mille isik on toime pannud ametiisikuna, sõltumata sellest, kas need karistusandmed on karistusregistrist kustutatud, või kelle suhtes alustatud ametialase kuriteo või riigivastase kuriteo menetlus on lõpetatud kriminaalmenetluse seadustiku § 202, 203 või 205 alusel;
+- 5) keda on karistatud tahtlikult toimepandud ametialase süüteo või kuriteo eest, mille isik on toime pannud ametiisikuna, sõltumata sellest, kas need karistusandmed on karistusregistrist kustutatud, või kelle suhtes alustatud ametialase kuriteo või riigivastase kuriteo menetlus on lõpetatud kriminaalmenetluse seadustiku § 202, 203, 205 või 205² alusel;
 
 - 6) kelle suhtes viiakse läbi väärteomenetlust ametialase süüteo või korruptiivse teo tunnustel või käesoleva seaduse või selle alusel antud õigusakti rikkumise tunnustel;
 
@@ -42,7 +42,7 @@
 
 - 8) keda on karistatud ettevaatamatusest toimepandud riigivastase kuriteo eest, sõltumata sellest, kas need karistusandmed on karistusregistrist kustutatud;
 
-- 9) kellel on narkootilise või psühhotroopse aine, alkoholi- või hasartmängusõltuvus;
+- 9) kellel on või on olnud diagnoositud narkootilise või psühhotroopse aine või alkoholi tarvitamise häire või hasartmängusõltuvus;
 
 - 10) kes on julgeolekukontrolli teostavale asutusele esitatud juurdepääsuloa taotleja ankeedis või pikendaja ankeedis või vestlusel tahtlikult varjanud andmeid, esitanud valeteavet või võltsitud andmeid, mis on olulised juurdepääsuloa andmise otsustamisel;
 
@@ -50,11 +50,11 @@
 
 - 12) kes on pikemat aega viibinud välisriigis asjaoludel, mis ei ole tuvastatavad;
 
-- 12¹) kes on korduvalt viibinud välisriigis, mille kohta kehtib teatamiskohustus, asjaoludel, mis ei ole tuvastatavad;
+- 12¹) kes on viibinud välisriigis, mille kohta kehtib teatamiskohustus, asjaoludel, mis ei ole tuvastatavad;
 
 - 13) kellel on psüühikahäire, mis piirab tema võimet oma käitumisest aru saada või seda juhtida;
 
-- 14) kes on sotsiaalselt ja majanduslikult oluliselt sõltuv sugulasest, hõimlasest, abikaasast või temaga abieluga sarnanevas suhtes olevast isikust, kelle puhul esineb käesoleva paragrahvi lõike 1 punktis 4, 5 või 7 või lõike 2 punktis 2 nimetatud asjaolu. Hõimlaseks käesoleva punkti tähenduses on lisaks perekonnaseaduse §-s 81 sätestatule isikuga abieluga sarnanevas suhtes oleva isiku sugulased;
+- 14) kes on sotsiaalselt või majanduslikult sõltuv isikust, kelle puhul esineb käesoleva paragrahvi lõike 1 punktis 4, 5 või 7 või lõike 2 punktis 1, 1¹, 2 või 8 nimetatud asjaolu;
 
 - 15) kes on väljendanud sõna või teoga ebaausust, ebalojaalsust, ebausaldusväärsust või ebadiskreetsust, mis viitab isiku ebausaldusväärsusele riigisaladuse hoidmisel;
 
@@ -62,8 +62,12 @@
 
 - 17) kes ei ole täitnud käesoleva seaduse § 19 lõikes 2 sätestatud teatamiskohustust;
 
-- 18) kellele on käesoleva seaduse § 19 lõike 5 alusel selgitatud ohtu riigi julgeolekule seoses välisriiki reisimisega, kuid kes ei ole järginud temale antud soovitusi seoses välisriiki reisimise või seal viibimisega riigisaladusele ebaseadusliku juurdepääsu katsete ennetamiseks.
+- 18) kellele on käesoleva seaduse § 19 lõike 5 alusel selgitatud ohtu riigi julgeolekule seoses välisriiki reisimisega, kuid kes ei ole järginud temale antud soovitusi seoses välisriiki reisimise või seal viibimisega riigisaladusele ebaseadusliku juurdepääsu katsete ennetamiseks;
+
+- 19) kelle käitumisega võib kaasneda oht muutuda väljapressimise või muu surveavalduse objektiks;
+
+- 20) kes on korduvalt rikkunud riigisaladuse või salastatud välisteabe kaitse nõudeid või eiranud käesoleva seaduse § 19 lõikes 1 või 2 sätestatud kohustust.
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud asjaolude kontrollimiseks teostatakse isiku suhtes julgeolekukontroll käesolevas seaduses sätestatud korras.
 
-(4) Kui isiku puhul ilmneb käesoleva paragrahvi lõikes 1 või 2 nimetatud asjaolu, on isikuga teenistus- või lepingulises suhtes olev asutus, põhiseaduslik institutsioon ja juriidiline isik kohustatud sellest viivitamata teatama isiku suhtes julgeolekukontrolli teostamiseks pädevale asutusele.
+(4) Kui isiku puhul ilmneb käesoleva paragrahvi lõikes 1 või 2 nimetatud asjaolu, on isikuga teenistus- või lepingulises suhtes olev töötlev üksus kohustatud sellest viivitamata teatama isiku suhtes julgeolekukontrolli teostamiseks pädevale asutusele.

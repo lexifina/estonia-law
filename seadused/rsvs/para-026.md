@@ -24,4 +24,4 @@
 
 (6) Riigisaladusele juurdepääsu õiguse lõppemine ei vabasta juurdepääsuõigust omanud isikut riigisaladuse hoidmise kohustusest.
 
-(7) Juurdepääsuõiguse lõppemisel peab juurdepääsuõigust omanud isik tagastama talle riigisaladust edastanud teabevaldajale kõik tema valduses olevad salastatud teabekandjad. Teabekandjad, mis sisaldavad vaid juurdepääsuõigust omanud isiku loodud riigisaladust, antakse üle riigiasutusele, kelle jaoks teavet loodi, muudel juhtudel Kaitsepolitseiametile.
+(7) Juurdepääsuõiguse lõppemisel peab juurdepääsuõigust omanud isik tagastama talle riigisaladust edastanud töötlevale üksusele kõik tema valduses olevad salastatud teabekandjad. Teabekandjad, mis sisaldavad juurdepääsuõigust omanud isiku loodud riigisaladust, antakse üle töötlevale üksusele, kelle jaoks teavet loodi, muudel juhtudel Kaitsepolitseiametile.

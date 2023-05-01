@@ -1,8 +1,8 @@
 # § 43. Töötlemisloa andmine ja selle kehtivuse pikendamine
 
-(1) Töötlemisloa andmise või selle kehtivuse pikendamise aluseks on käesoleva seaduse § 42 lõike 1 punktis 3 nimetatud asjaolu kontrollimise tulemusena tehtud otsus, mis peab tuginema kontrolli käigus kogutud teabele.
+(1) Töötlemisloa andmise või selle kehtivuse pikendamise aluseks on käesoleva seaduse § 42 lõike 1 punktis 3 nimetatud asjaolu kontrollimiseks kogutud teave.
 
-(2) Juriidilisele isikule töötlemisloa andmise või selle kehtivuse pikendamise aluseks on peale käesoleva paragrahvi lõikes 1 nimetatud otsuse ka teostatud julgeolekukontrolli alusel tehtud otsus, mis peab tuginema julgeolekukontrolli käigus kogutud teabele.
+(2) Juriidilisele isikule töötlemisloa andmise või selle kehtivuse pikendamise aluseks on peale käesoleva paragrahvi lõikes 1 nimetatud teabe ka julgeolekukontrolli käigus kogutud teave.
 
 (3) Töötlemisloa andmine või selle kehtivuse pikendamine otsustatakse füüsilise isiku puhul kahe kuu jooksul ja juriidilise isiku puhul kuue kuu jooksul arvates dokumentide nõuetekohasest esitamisest. Käesoleva seaduse § 41 lõikes 5 nimetatud juhul otsustatakse töötlemisloa saamise või pikendamise taotluse rahuldamine kohe pärast juurdepääsuloa andmist või selle kehtivuse pikendamist.
 
@@ -30,7 +30,7 @@
 
 (7) Töötlemisluba antakse või selle kehtivust pikendatakse tähtajaliselt, kui riigisaladuse või seda sisaldavate salastatud teabekandjate töötlemise vajadus väljaspool riigiasutuse, Kaitseliidu või Eesti Panga valduses olevat kinnis- ja vallasasja on ajutine, kuid füüsilisest isikust taotleja puhul mitte kauemaks kui riigisaladusele juurdepääsu õiguse lõppemiseni.
 
-(8) Töötlemisluba või selle kehtivuse pikendamine vormistatakse Kaitsepolitseiameti turvaelementidega kirjaplangil. Töötlemisloal või selle kehtivuse pikendamise teatisel peavad olema järgmised andmed:
+(8) Töötlemisloal või selle kehtivuse pikendamise teatisel peavad olema järgmised andmed:
 
 - 1) töötlemisloa või selle kehtivuse pikendamise kuupäev ja otsuse number;
 

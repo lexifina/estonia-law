@@ -2,7 +2,7 @@
 
 (1) Juurdepääsuloa kehtivus lõpeb seoses:
 
-- 1) isiku surmaga või kohtu poolt isiku teadmata kadunuks lugemisega või surnuks tunnistamisega;
+- 1) isiku surmaga, surnuks tunnistamisega või teadmata kadunuks jäämisega;
 
 - 2) juurdepääsuloas märgitud tähtaja möödumisega;
 
@@ -18,7 +18,7 @@
 
 (5) Juurdepääsuloa tunnistab kehtetuks isik, kelle pädevuses on juurdepääsuluba omava isiku juurdepääsuloa kehtivuse pikendamise otsustamine.
 
-(6) Juurdepääsuloa kehtetuks tunnistamisest või tühisuse tuvastamisest teatatakse viivitamata juurdepääsuloa toetajale ning asutusele, põhiseaduslikule institutsioonile või juriidilisele isikule, kellega isik on teenistus- või lepingulises suhtes. Juurdepääsuloa kehtetuks tunnistamisest võib jätta teavitamata, kui juurdepääsuloa toetaja, asutus, põhiseaduslik institutsioon või juriidiline isik, kellega isik on teenistus- või lepingulises suhtes, juurdepääsuloa kehtetuks tunnistamist ise taotles § 32 lõike 1 punkti 1 alusel töö- või teenistussuhte lõppemisel.
+(6) Juurdepääsuloa kehtetuks tunnistamisest või tühisuse tuvastamisest teatatakse viivitamata juurdepääsuloa toetajale ning töötlevale üksusele, kellega isik on teenistus- või lepingulises suhtes. Juurdepääsuloa kehtetuks tunnistamisest võib jätta teavitamata, kui juurdepääsuloa toetaja, töötlev üksus, kellega isik on teenistus- või lepingulises suhtes, juurdepääsuloa kehtetuks tunnistamist ise taotles § 32 lõike 1 punkti 1 alusel töö- või teenistussuhte lõppemisel.
 
 (7) Julgeolekukontrolli teostav asutus teavitab viivitamata riigi julgeoleku volitatud esindajat salastatud välisteabe juurdepääsusertifikaati omava isiku juurdepääsuloa kehtivuse lõppemisest käesoleva paragrahvi lõike 1 punkti 3 või 4 alusel.
 
