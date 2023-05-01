@@ -4,6 +4,8 @@
 
 - 1) menetlusaluse isiku süü ei ole suur ja väärteomenetluse jätkamiseks puudub avalik menetlushuvi;
 
+- 1¹) esinevad käesoleva seadustiku §-s 3¹ sätestatud vähetähtsa väärteo suhtes menetluse mittealustamise tingimused;
+
 - 2) menetlusalune isik on väärteoga tekitatud kahju vabatahtlikult hüvitanud või heastanud;
 
 - 3) menetlusalune isik on võtnud kohustuse osaleda sotsiaalprogrammis või
