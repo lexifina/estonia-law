@@ -1,6 +1,6 @@
 # § 100. Ametist vabastamine sobimatuse tõttu
 
-(1) Ametisse sobimatuse tõttu võib kohtuniku ametist vabastada üksnes kolme aasta jooksul ametisse nimetamisest, kui kohtunik on tunnistatud ametisse sobimatuks Riigikohtu üldkogu otsusega.
+(1) Ametisse sobimatuse tõttu võib kohtuniku ametist vabastada üksnes kolme aasta jooksul ametisse nimetamisest, kui kohtunik on tunnistatud ametisse sobimatuks Riigikohtu üldkogu otsusega. Kui kohtunik viibis esimese kolme aasta jooksul teenistusest eemal rohkem kui kuus kuud, pikeneb ametisse sobimatuse tõttu kohtunikuametist vabastamise aeg eemal oldud aja võrra.
 
 (2) Kohtu esimees esitab kohtunikueksamikomisjonile üks kord aastas arvamuse ja käesoleva seaduse § 73 lõikes 2 nimetatud aruande kohtus töötava alla kolmeaastase ametistaažiga kohtuniku kohta. Arvamuse esitamise vormi kehtestab kohtunikueksamikomisjon.
 

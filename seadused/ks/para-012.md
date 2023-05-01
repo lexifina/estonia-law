@@ -16,6 +16,8 @@
 
 - 3) teostab seaduses ettenähtud järelevalvet;
 
+- 3¹) otsustab kohtuniku üleviimise vastavalt käesoleva seaduse §-s 57 sätestatud korrale;
+
 - 4) koostab kohtu kohtunike koolituskava eelnõu ja esitab selle kinnitamiseks kohtu kohtunike üldkogule, korraldab ja kontrollib selle täitmist ning esitab vähemalt kord aastas kohtu üldkogule ülevaate selle täitmisest;
 
 - 4¹) kinnitab kohtunike valvegraafiku;
@@ -28,7 +30,7 @@
 
 - 2) kui ta on süüliselt jätnud oma ülesanded olulisel määral täitmata;
 
-- 3) tema valimisel või nimetamisel Euroopa Inimõiguste Kohtu, Euroopa Liidu Kohtu või muu rahvusvahelise kohtuinstitutsiooni (edaspidi rahvusvaheline kohtuinstitutsioon) kohtunikuks (§ 58¹) või Euroopa Prokuratuuri peaprokuröriks, Euroopa prokuröriks või Euroopa delegaatprokuröriks.
+- 3) tema valimisel või nimetamisel Euroopa Inimõiguste Kohtu, Euroopa Liidu Kohtu või muu rahvusvahelise kohtuinstitutsiooni (edaspidi rahvusvaheline kohtuinstitutsioon) kohtunikuks (§ 58⁴) või Euroopa Prokuratuuri peaprokuröriks, Euroopa prokuröriks või Euroopa delegaatprokuröriks.
 
 (5) Käesoleva paragrahvi lõike 4 punktis 2 nimetatud juhul kuulab valdkonna eest vastutav minister ära kohtu üldkogu arvamuse ja selle ringkonnakohtu esimehe arvamuse, kelle tööpiirkonda maakohus kuulub.
 

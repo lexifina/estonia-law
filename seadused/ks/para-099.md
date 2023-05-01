@@ -12,7 +12,7 @@
 
 - 5) kohtu likvideerimise või kohtumaja sulgemise või kohtunike arvu vähendamise korral;
 
-- 6) kui kohtunikul pärast Riigikohtu, Justiitsministeeriumi, rahvusvahelise kohtuinstitutsiooni teenistusest, Euroopa prokuröri ametikohalt või Euroopa delegaatprokuröri ametikohalt lahkumist või pärast naasmist rahvusvaheliselt tsiviilmissioonilt puudub võimalus tagasi pöörduda samasse kohtusse vabale kohtunikukohale ja ta ei soovi asuda teise kohtusse;
+- 6) kui on lõppenud väljaspool kohut töötamise tähtaeg ja kohtunik ei ole esitanud käesoleva seaduse § 58⁴ lõikes 5 nimetatud tagasipöördumise teadet;
 
 - 7) kui kohtunik nimetatakse või valitakse teenistus- või ametikohale, mis ei ole kooskõlas kohtuniku ametikitsendustega;
 

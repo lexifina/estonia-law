@@ -1,11 +1,9 @@
-# § 120. Kohtunikuabi ametikohale kandideerimine
+# § 120. Kohtunikuabi konkurss ja ametisse nimetamine
 
-(1) Kohtunikuabid nimetatakse ametisse avaliku konkursi korras.
+(1) Kohtu esimees korraldab kohtunikuabi ametikoha täitmiseks avaliku konkursi ja nimetab selle tulemuste põhjal kohtunikuabi ametisse.
 
-(2) Avaliku konkursi kohtunikuabi vaba koha täitmiseks kuulutab välja valdkonna eest vastutav minister väljaandes Ametlikud Teadaanded.
+(2) Kohtunikuabi konkurss koosneb isiksuseomaduste ja usaldusväärsuse hindamisest ning eksamist. Eksam koosneb õigusteadmiste hindamisest ja praktiliste ülesannete lahendamisest.
 
-(3) Kohtunikuabi ametikohale võivad kandideerida isikud, kes vastavad kohtunikuabi kohta kehtestatud nõuetele.
+(3) Kohtunikuabi ametisse nimetamisel kohaldatakse katseaega kestusega kuni kuus kuud. Kohtunikuabile määrab katseajaks juhendaja kohtu esimees.
 
-(4) Kohtunikuabi nimetab ametisse valdkonna eest vastutav minister konkursikomisjoni ettepanekul.
-
-(5) Kohtunikuabi ametisse nimetamisel kohaldatakse katseaega kestusega kuus kuud. Kohtunikuabile määrab katseajaks juhendaja kohtudirektor.
+(4) Kohtunikuabi võib tema nõusolekul ilma konkursita viia üle teise osakonda samas või teises kohtus. Üleviimisel katseaega ei kohaldata.

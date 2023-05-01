@@ -2,29 +2,23 @@
 
 (1) Esimese ja teise astme kohtu esimehele makstakse lisatasu esimehe ülesannete täitmise eest:
 
-- 1) 15% tema ametipalgast, kui kohtunike arv kohtus on kuni 14;
+- 1) 25% tema ametipalgast, kui kohtunike arv kohtus on kuni 29;
 
-- 2) 25% tema ametipalgast, kui kohtunike arv kohtus on vähemalt 15;
+- 2) 35% tema ametipalgast, kui kohtunike arv kohtus on 30–44;
 
-- 3) 35% tema ametipalgast, kui kohtunike arv kohtus on vähemalt 30;
-
-- 4) 45% tema ametipalgast, kui kohtunike arv kohtus on vähemalt 45.
+- 3) 45% tema ametipalgast, kui kohtunike arv kohtus on üle 44 kohtuniku.
 
 (1¹) Viru Maakohtu esimehele makstakse lisatasu käesoleva paragrahvi lõikes 1 sätestatu kahekordses määras.
 
 (2) Riigikohtu ja ringkonnakohtu kolleegiumi esimehele makstakse kolleegiumi esimehe ülesannete täitmise eest lisatasu 15% tema ametipalgast.
 
-(3) Kohtu esimees määrab kohtumaja juhile lisatasu:
+(3) [Kehtetu]
 
-- 1) 5% kohtuniku ametipalgast, kui kohtumajas on alalises teenistuses kuni kümme kohtunikku;
+(3¹) [Kehtetu]
 
-- 2) 10% kohtuniku ametipalgast, kui kohtumajas on alalises teenistuses 11–14 kohtunikku;
+(3²) Kohtu esimees määrab maakohtu tsiviilosakonna, süüteoosakonna ja eestkoste järelevalve osakonna juhatajale lisatasu 15% tema ametipalgast.
 
-- 3) 15% kohtuniku ametipalgast, kui kohtumajas on alalises teenistuses üle 14 kohtuniku.
-
-(3¹) Kohtu esimees määrab kohtu aseesimehele lisatasu 15% tema ametipalgast.
-
-(4) Kohtunikku ja kohtunikuabi ettevalmistuskava täitjat juhendavale kohtunikule makstakse juhendamise ajal iga juhendatava eest lisatasu 5% ametipalgast. Ajal, kui kohtunikuabi ettevalmistuskava täitmine on peatatud, juhendajale lisatasu ei maksta.
+(4) Kohtunikku ja katseajal kohtunikuabi juhendavale kohtunikule makstakse juhendamise ajal iga juhendatava eest lisatasu 5% ametipalgast.
 
 (5) Kohtunikule, kes täidab Eesti Euroopa Liidu Nõukogu eesistumisega seonduvaid teenistusülesandeid Eesti Euroopa Liidu Nõukogu eesistumisperioodil, makstakse lisatasu.
 

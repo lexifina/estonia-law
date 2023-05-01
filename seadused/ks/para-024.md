@@ -10,13 +10,15 @@
 
 (3²) Ringkonnakohtute esimehed otsustavad kohtuasja teise kohtusse lahendamiseks suunamise käesoleva seaduse §-s 45¹ sätestatud korras ning maakohtu ja ringkonnakohtu kohtuniku halduskohtu koosseisu ajutise kaasamise §-s 45² sätestatud korras.
 
+(3³) Ringkonnakohtute esimehed korraldavad kohtujuristide osalemist kohtunike järelkasvu kavas.
+
 (4) Kohtu esimehe võib valdkonna eest vastutav minister kooskõlastatult Riigikohtu üldkoguga teenistusest enne tähtaja lõppemist vabastada:
 
 - 1) tema enda soovil;
 
 - 2) kui ta on süüliselt jätnud oma ülesanded olulisel määral täitmata;
 
-- 3) tema valimisel või nimetamisel rahvusvahelise kohtuinstitutsiooni kohtunikuks (§ 58¹) või Euroopa Prokuratuuri peaprokuröriks, Euroopa prokuröriks või Euroopa delegaatprokuröriks.
+- 3) tema valimisel või nimetamisel rahvusvahelise kohtuinstitutsiooni kohtunikuks (§ 58⁴) või Euroopa Prokuratuuri peaprokuröriks, Euroopa prokuröriks või Euroopa delegaatprokuröriks.
 
 (5) Käesoleva paragrahvi lõike 4 punktis 2 nimetatud juhul kuulab valdkonna eest vastutav minister ära kohtu üldkogu arvamuse.
 
