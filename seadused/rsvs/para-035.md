@@ -1,12 +1,12 @@
 # § 35. Riigisaladuse edastamine
 
-(1) Riigisiseselt võib teabevaldajale edastatud riigisaladuse edastada üksnes teabe loonud asutuse, põhiseadusliku institutsiooni või avalik-õigusliku juriidilise isiku juhi või juhtorgani või kriminaalmenetlusega seotud riigisaladuse puhul menetlust juhtiva prokuröri või temast kõrgemalseisva prokuröri kirjalikul nõusolekul käesolevas seaduses ja selle alusel antud õigusaktides sätestatud korras. Kui teabe on loonud teenistusväline füüsiline isik või eraõiguslik juriidiline isik, annab edastamiseks kirjaliku nõusoleku põhiseaduslik institutsioon, valitsusasutus või valitsusasutuse hallatav riigiasutus, kellega sõlmitud lepingu täitmiseks on teave loodud.
+(1) Riigisiseselt võib töötlevale üksusele edastatud riigisaladuse edastada üksnes teabe loonud asutuse, põhiseadusliku institutsiooni või avalik-õigusliku juriidilise isiku juhi või juhtorgani või kriminaalmenetlusega seotud riigisaladuse puhul menetlust juhtiva prokuröri või temast kõrgemalseisva prokuröri kirjalikul nõusolekul käesolevas seaduses ja selle alusel antud õigusaktides sätestatud korras. Kui teabe on loonud teenistusväline füüsiline isik või eraõiguslik juriidiline isik, annab edastamiseks kirjaliku nõusoleku põhiseaduslik institutsioon, valitsusasutus või valitsusasutuse hallatav riigiasutus, kellega sõlmitud lepingu täitmiseks on teave loodud.
 
 (2) Kui käesoleva paragrahvi lõikes 1 nimetatud teabe loojat ei ole võimalik tuvastada või teabe loojat või juurdepääsu- või töötlemisloa toetajat enam ei ole, annab edastamiseks nõusoleku valdkonna eest vastutav minister.
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatut ei kohaldata riigisaladuse edastamisele asutuse, põhiseadusliku institutsiooni või juriidilise isiku siseselt, samuti riigisaladuse edastamisel käesoleva seaduse §-des 22 ja 23 nimetatud asutustele, riigi julgeoleku volitatud esindajale, kohtule, Riigikogule, õiguskantslerile, Riigikontrollile, Vabariigi Valitsusele ning julgeolekuasutuste seaduse § 10 lõikes 2 sätestatud juhul asjaomastele valitsusasutustele ja Vabariigi Presidendile.
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatut ei kohaldata riigisaladuse edastamisele töötleva üksuse siseselt, samuti riigisaladuse edastamisel käesoleva seaduse §-des 22 ja 23 nimetatud asutustele, riigi julgeoleku volitatud esindajale, kohtule, Riigikogule, õiguskantslerile, Riigikontrollile, Vabariigi Valitsusele ning julgeolekuasutuste seaduse § 10 lõikes 2 sätestatud juhul asjaomastele valitsusasutustele ja Vabariigi Presidendile.
 
-(4) Teabevaldaja võib edastada riigisaladust välisriigile, rahvusvahelisele organisatsioonile või rahvusvahelise kokkuleppega loodud institutsioonile käesolevas seaduses ja selle alusel antud õigusaktides sätestatud korras:
+(4) Töötlev üksus võib edastada riigisaladust välisriigile, rahvusvahelisele organisatsioonile või rahvusvahelise kokkuleppega loodud institutsioonile käesolevas seaduses ja selle alusel antud õigusaktides sätestatud korras:
 
 - 1) välislepingu alusel või
 

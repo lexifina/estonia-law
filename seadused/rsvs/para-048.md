@@ -12,6 +12,6 @@
 
 - 3) Kaitsepolitseiameti peadirektor ja tema asetäitja ning peadirektori määratud muu Kaitsepolitseiameti ametnik või töötaja;
 
-- 4) Siseministeeriumi kantsler ja asekantsler ning Siseministeeriumis Kaitsepolitseiameti tööd suunav ja koordineeriv ametnik;
+- 4) Siseministeeriumi kantsler ja asekantsler ning Siseministeeriumis Kaitsepolitseiameti tööd suunav ja koordineeriv ametnik
 
 - 5) prokurör.

@@ -36,4 +36,4 @@
 
 (5) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud asjaolude kontrollimiseks teostatakse juriidilise isiku suhtes julgeolekukontroll käesolevas seaduses sätestatud korras.
 
-(6) Käesoleva paragrahvi lõikes 1, 2 või 3 nimetatud asjaolu ilmnemisest on isikuga teenistus- või lepingulises suhtes olev asutus, põhiseaduslik institutsioon ja juriidiline isik kohustatud viivitamata teatama Kaitsepolitseiametile.
+(6) Käesoleva paragrahvi lõikes 1, 2 või 3 nimetatud asjaolu ilmnemisest on isikuga teenistus- või lepingulises suhtes olev töötlev üksus kohustatud viivitamata teatama Kaitsepolitseiametile.

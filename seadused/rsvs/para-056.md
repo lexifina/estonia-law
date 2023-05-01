@@ -1,8 +1,8 @@
 # § 56. Teabekandjate ülevaatamine
 
-(1) Teabevaldaja on kohustatud aasta jooksul arvates käesoleva seaduse jõustumisest üle vaatama salastatud teabekandjad, välja arvatud käesoleva paragrahvi lõikes 2 nimetatud teabekandjad.
+(1) Töötlev üksus on kohustatud aasta jooksul arvates käesoleva seaduse jõustumisest üle vaatama salastatud teabekandjad, välja arvatud käesoleva paragrahvi lõikes 2 nimetatud teabekandjad.
 
-(2) Teabekandja, mida hoitakse teabevaldaja arhiivis, vaatab teabevaldaja üle teabekandja töötlemise, välja arvatud vahetult hoidmisega seotud toimingud ja käesoleva seaduse § 20 lõikes 7 sätestatud kontroll, vajaduse tekkides.
+(2) Teabekandja, mida hoitakse töötleva üksuse arhiivis, vaatab töötlev üksus üle teabekandja töötlemise, välja arvatud vahetult hoidmisega seotud toimingud ja käesoleva seaduse § 20 lõikes 7 sätestatud kontroll, vajaduse tekkides.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud salastatud teabekandjatest moodustatud kogum tuleb sõltumata nende töötlemise vajadusest üle vaadata hiljemalt 2012. aasta 1. jaanuariks. Kogum märgistatakse kogumis sisalduva kõrgeima taseme riigisaladuse märkega.
 
