@@ -1,6 +1,6 @@
 # § 20. Riigimuuseumi rahastamine
 
-(1) Riigimuuseumi tegevust rahastatakse riigieelarvest.
+(1) Riigimuuseumi tegevust rahastatakse riigieelarvest muuseumi põhimääruses sätestatud eesmärkide täitmiseks.
 
 (2) Riigimuuseum võib saada rahalisi vahendeid toetustest, annetustest ja oma põhitegevusega seotud tasuliste teenuste eest, mida võib osutada tingimusel, et need ei takista käesoleva seaduse § 2 lõikes 1 sätestatud muuseumi ülesannete täitmist.
 
@@ -8,7 +8,7 @@
 
 - 1) muuseumi külastamine on kaheksa-aastasele ja nooremale lapsele, puudega kuni 16-aastasele isikule ning tema saatjale ja sügava puudega 16-aastasele ja vanemale isikule ning tema saatjale tasuta;
 
-- 2) muuseumipileti hinna määramisel tuleb kehtestada eraldi hind piletile, mis võimaldab ühise soodsama sissepääsu muuseumisse kuni kahele täiskasvanule koos alaealiste lastega;
+- 2) [Kehtetu]
 
 - 3) käesoleva seaduse § 15 alusel asutatud muuseumide andmekogus kättesaadavaks tehtud museaali digitaalse kujutise, digitaalse museaali ning museaali ja digitaalset kujutist kirjeldavate andmete kasutamine on tasuta;
 

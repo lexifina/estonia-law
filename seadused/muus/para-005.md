@@ -2,7 +2,7 @@
 
 (1) Muuseumide andmekoguga liitunud muuseumi kogu täiendatakse eesmärgipäraselt, lähtudes muuseumi koostatud kogumispõhimõtetest.
 
-(2) Muuseumide andmekoguga liitunud muuseumi kogumispõhimõtted kinnitab muuseumi juht, avalik-õigusliku isiku muuseumi asutaja määratud isik või otsustuskogu, arvestades muu hulgas käesoleva seaduse §-s 19 nimetatud muuseuminõukogu seisukohta. Muuseum avaldab kogumispõhimõtted oma veebilehel.
+(2) Muuseumide andmekoguga liitunud muuseumi kogumispõhimõtted kinnitab muuseumi juht, avalik-õigusliku isiku muuseumi asutaja määratud isik või otsustuskogu, arvestades muu hulgas Muinsuskaitseameti seisukohta. Muuseum avaldab kogumispõhimõtted oma veebilehel.
 
 (3) Muuseumide andmekoguga liitunud muuseum ei võta kultuuriväärtusega asja museaalina arvele, kui:
 
@@ -16,6 +16,6 @@
 
 - 1) oma võimaluste piires välja selgitama kultuuriväärtusega asja päritolu, et vältida omaniku tahte vastaselt tema valdusest välja läinud või teisest riigist välja viidud asja museaalina arvele võtmist;
 
-- 2) arvestama teiste sama piirkonna või sarnase ainevaldkonna muuseumide kogumispõhimõtteid.
+- 2) arvestama teiste sama piirkonna või sarnase ainevaldkonna muuseumide ja teiste kultuuripärandiasutuste kogumispõhimõtteid.
 
-(5) Muuseumikogu täiendamise ja kultuuriväärtusega asja muuseumisse hoiule võtmise korra kehtestab valdkonna eest vastutav minister määrusega. Määruses nähakse ette asja museaalina arvele võtmise otsustamisel ja käesoleva paragrahvi lõigetes 3 ja 4 nimetatud põhimõtete arvestamisel rakendatavad nõuded, asja museaalina arvele võtmise ja muuseumisse hoiule võtmisel läbiviidavate toimingute vormistamise nõuded ning museaali ja muuseumisse hoiule võetud asja kasutamiseks andmisel, muuseumikogust väljaarvamisel ja õigustatud isikule tagastamisel läbiviidavate toimingute vormistamise nõuded.
+(5) Muuseumikogu täiendamise ja kultuuriväärtusega asja muuseumisse hoiule võtmise korra kehtestab valdkonna eest vastutav minister määrusega. Määruses nähakse ette asja museaalina arvele võtmise ja muuseumisse hoiule võtmise toimingute vormistamise nõuded ning museaali ja muuseumisse hoiule võetud asja kasutamiseks andmise, muuseumikogust väljaarvamise ja õigustatud isikule tagastamise toimingute vormistamise nõuded.

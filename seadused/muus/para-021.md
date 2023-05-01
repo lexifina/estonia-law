@@ -1,19 +1,13 @@
-# § 21. Riigieelarvest tegevustoetuse taotlemise ja määramise kord
+# § 21. Muuseumile riigieelarvest toetuse määramise põhimõtted
 
-(1) Avalik-õigusliku isiku muuseum, munitsipaalmuuseum ja eramuuseum võivad saada tegevustoetust riigieelarvest Kultuuriministeeriumi kaudu ning riigi sihtasutuse muuseum asutajaõigusi teostava ministeeriumi kaudu järgmistel tingimustel:
+(1) Riigi sihtasutuse muuseumile määratakse riigieelarvest tegevustoetus muuseumi põhikirjaliste eesmärkide ja sihtasutuse asutaja või asutajate sõnastatud ootuste täitmiseks asutajaõigusi teostava ministeeriumi kaudu.
 
-- 1) muuseumi tegevus vastab käesoleva seaduse § 2 lõikes 1 sätestatud ülesannetele;
+(2) Riigile kuuluvat muuseumikogu kasutavale muuseumile, mida ei ole asutanud riik, määratakse halduslepingus ettenähtud ülesannete täitmiseks riigieelarvest tegevustoetus ministeeriumi kaudu, kes on muuseumikogu kui riigivara valitseja riigivaraseaduse tähenduses.
 
-- 2) muuseumi ainevaldkond on rahvuskultuuri jaoks oluline;
+(3) Avalik-õigusliku isiku muuseumile, munitsipaalmuuseumile ja eramuuseumile võib määrata riigieelarvest tegevustoetuse muuseumivaldkonna mitmekesisuse või muuseumiteenuste piirkondliku kättesaadavuse tagamiseks või seadusest tuleneva ülesande täitmiseks rahvusliku kultuuripärandi säilitamisel ja kättesaadavaks tegemisel.
 
-- 3) muuseum tegutseb aasta ringi ning muuseumikogu on kasutajatele soovi korral ligipääsetav;
+(4) Riigieelarvest tegevustoetuse taotlemise, taotleja hindamise ja toetuse määramise täiendavad tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-- 4) muuseumil on pikaajaline arengukava koos tegevustoetuse kavandatava kasutusaasta ja kolme järgmise aasta finantsplaaniga;
+(5) Lisaks tegevustoetusele võib muuseumile määrata riigieelarvest sihtotstarbelise toetuse üksikuks valdkonna või muuseumi arengu, rahvuskultuuri, piirkondliku mõju või rahvusvahelise koostöö seisukohalt oluliseks tegevuseks.
 
-- 5) muuseum täiendab muuseumikogu eesmärgipäraselt, lähtudes muuseumi kogumispõhimõtetest.
-
-(2) Tegevustoetuse taotlemisel esitatakse valdkonna eest vastutava ministri kinnitatud vormi kohane taotlus ning esitatakse või tehakse kättesaadavaks muuseumi arengukava koos tegevustoetuse kavandatava kasutusaasta ja kolme järgmise aasta finantsplaaniga, tegevustoetuse kavandatava kasutusaasta eelarve ja tegevuskava ning muuseumi kogumispõhimõtted.
-
-(3) Valdkonna eest vastutav minister hindab esitatud dokumentide alusel muuseumi ja selle tegevuse vastavust käesoleva paragrahvi lõikes 1 nimetatud tingimustele.
-
-(4) Muuseumide tegevustoetuseks eraldatud vahendite taotlemise ja määramise korra kehtestab valdkonna eest vastutav minister määrusega.
+(6) Riigieelarvest sihtotstarbelise toetuse taotlemise, taotleja hindamise ja toetuse määramise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
