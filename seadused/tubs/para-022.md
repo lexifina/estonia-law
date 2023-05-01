@@ -40,7 +40,7 @@
 
 - 3) reisisadama ja lennujaama kinnisel territooriumil tegutsevas jaekaubanduse müügikohas;
 
-- 4) tubakatoote või tubakatootega seonduva toote nimi ja kaubamärk ning hind sõnalisel kujul.
+- 4) tubakatoote või tubakatootega seonduva toote müügikohas esitatud hinnakirjas tubakatoote või tubakatootega seonduva toote nimi ja kaubamärk sõnalisel kujul.
 
 (4) Keelatud on müügiks pakkuda ja müüa tubakatoodet ning tubakatootega seonduvat toodet, mis on muu tootega ühtsesse müügipakendisse pakendatud.
 
