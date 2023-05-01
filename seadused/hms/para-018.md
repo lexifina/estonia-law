@@ -22,4 +22,4 @@
 
 - 5) menetlusosalise seletuste, eksperdi või tunnistaja ütluste sisu või paikvaatluse tulemust.
 
-(3) Protokollile kirjutab alla selle koostanud isik.
+(3) Protokollile kirjutab alla selle koostanud isik. Digitaalsele protokollile ei pea digitaalallkirja lisama, kui selle koostanud isik on turvalisel viisil tuvastatud.
