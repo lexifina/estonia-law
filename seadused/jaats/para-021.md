@@ -8,6 +8,8 @@
 
 - 2) rakendada säästvaid tootmis- ja tarbimismudeleid, sealhulgas kavandada, projekteerida, valmistada ja sisse vedada eeskätt selliseid tooteid, mis on korduskasutatavad, parandatavad või võimalikult pika kasutusajaga ning mille kasutuselt kõrvaldamisel tekkivad jäätmed on taaskasutatavad võimalikult suurel määral;
 
+- 2¹) vähendada ühekordselt kasutatavate plasttoodete turule laskmist või hoiduda sellest;
+
 - 3) vähendada ohtlike ainete sisaldust materjalides ja toodetes;
 
 - 4) vältida kriitilise tähtsusega tooraineid sisaldavate toodete jäätmeteks muutumist;

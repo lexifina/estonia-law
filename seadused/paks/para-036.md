@@ -59,3 +59,9 @@
 - 6) paber ja kartong – 85 protsenti.
 
 (4) Käesoleva paragrahvi lõigetes 3–3² nimetamata muu pakendimaterjal tuleb taaskasutada võimalikult suures koguses vastavalt olemasolevatele tehnilistele võimalustele ja majanduslikule põhjendatusele.
+
+(5) Pakendiettevõtja, kes laseb turule ühekordselt kasutatavaid plastist joogipudeleid, peab tagama joogipudelite liigiti kogumise ringlussevõtu eesmärgil järgmisel määral:
+
+- 1) hiljemalt 2025. aastaks 77 protsenti turule lastud kogustest;
+
+- 2) hiljemalt 2029. aastaks 90 protsenti turule lastud kogustest.

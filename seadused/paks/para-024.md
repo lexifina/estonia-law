@@ -38,6 +38,8 @@
 
 - 3) andmed pakendijäätmete taaskasutamise kohta.
 
+(4¹) Käesoleva paragrahvi lõikes 4 nimetatud pakendiettevõtja esitab pakendiregistrisse lisaks lõikes 4 loetletud andmetele ka andmed ühekordselt kasutatavate plasttoodete koguse kohta.
+
 (5) Pakendiettevõtja, kes on oma kohustused vastavalt käesoleva seaduse § 12¹ lõikele 2 üle andnud taaskasutusorganisatsioonile, esitab käesoleva paragrahvi lõike 4 punktides 1 ja 2 nimetatud andmed kalendriaasta kohta taaskasutusorganisatsioonile.
 
 (6) Taaskasutusorganisatsioon esitab kalendriaasta kohta pakendiregistrisse kandmiseks käesoleva paragrahvi lõike 4 punktides 1 ja 2 nimetatud andmed iga temale kohustused üle andnud pakendiettevõtja kohta ja punktis 3 nimetatud andmed koondandmetena.

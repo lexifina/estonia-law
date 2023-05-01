@@ -14,7 +14,15 @@
 
 - 5) rehvid;
 
-- 6) põllumajandusplast.
+- 6) põllumajandusplast;
+
+- 7) plasti sisaldavad kalapüügivahendid ja nende osad;
+
+- 8) niisutatud pühkepaber;
+
+- 9) õhupallid;
+
+- 10) filtriga tubakatooted ja koos tubakatootega kasutamiseks turustatavad filtrid.
 
 (3) Käesoleva seaduse mõistes on:
 
@@ -28,7 +36,15 @@
 
 - 5) rehv on liiklusseaduse § 2 punktis 36 määratletud maastikusõiduki ja punktis 40 määratletud mootorsõiduki rehv ning nende haagise rehv;
 
-- 6) põllumajandusplast – põllumajanduses kasutatav silopallikile, silokattekile, kiletunnel, kattevõrk ja plastnöör.
+- 6) põllumajandusplast – põllumajanduses kasutatav silopallikile, silokattekile, kiletunnel, kattevõrk ja plastnöör;
+
+- 7) kalapüügivahend – ese või varustuse osa, mida kasutatakse kalanduses või vesiviljeluses mere bioloogiliste ressursside püüdmiseks või kasvatamiseks või mis ujub merepinnal ja mida kasutatakse mere bioloogiliste ressursside peibutamiseks ja püüdmiseks või kasvatamiseks;
+
+- 8) niisutatud pühkepaber – eelniisutatud plasti sisaldav pühkepaber, mis on mõeldud isikliku hügieeni tarbeks või kodumajapidamises kasutamiseks;
+
+- 9) õhupall – mittepoorsest kergest materjalist kott, mida saab õhku või gaasi täis pumbata ning mida kasutatakse pidudel kaunistamiseks või laste mänguasjana, välja arvatud tööstusliku või muu kutselise kasutusega õhupallid, mida tarbijatele ei turustata;
+
+- 10) filtriga tubakatoode ja koos tubakatootega kasutamiseks turustatav filter – plasti sisaldava filtriga tubakatoode ja koos tubakatootega kasutamiseks turustatav plasti sisaldav filter.
 
 (3¹) Käesoleva paragrahvi lõike 3 punktis 4 sätestatud tekstiosa „vajab töötamiseks elektrivoolu või elektromagnetvälja” tähendab §-de 26¹⁰–26¹⁶ ja 27 tähenduses, et elektri- ja elektroonikaseade vajab elektrivoolu või elektromagnetvälja vähemalt ühe kavandatud funktsiooni täitmiseks
 

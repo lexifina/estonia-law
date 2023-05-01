@@ -32,6 +32,10 @@
 
 (3¹) Komposiitpakend on pakend, mis on valmistatud kahest või enamast eri materjalikihist, mida ei saa käsitsi üksteisest eraldada ning mis moodustavad ühe sisemisest mahutist ja välisümbrisest koosneva lahutamatu terviku, mida täidetakse, ladustatakse, transporditakse ja tühjendatakse.
 
+(3²) Oksüdantide toimel lagunev plast on plastmaterjal jäätmeseaduse § 7³ lõike 3 tähenduses.
+
+(3³) Biolagunev plast on plastmaterjal jäätmeseaduse § 7³ lõike 4 tähenduses.
+
 (4) Plastkandekott on plastist valmistatud sangadega või sangadeta kandekott, mille tarbija saab kauba müügikohas.
 
 (5) Plastkandekoti liigid on järgmised:
@@ -41,3 +45,21 @@
 - 2) eriti õhuke plastkandekott – plastkandekott, mis on õhem kui 15 mikronit ning mida kasutatakse hügieeni tagamiseks või lahtise toidukauba esmaseks pakendamiseks, kui see aitab vältida toidu raiskamist;
 
 - 3) oksüdantide toimel lagunev plastkandekott – plastkandekott, mis on valmistatud plastist, mis sisaldab mikroosakesteks lagunemist põhjustavaid lisaaineid.
+
+(6) Ühekordselt kasutatav plasttoode on plasttoode jäätmeseaduse § 22² tähenduses.
+
+(7) Ühekordselt kasutatavate plasttoodete liigid on järgmised:
+
+- 1) joogipakend – korgi või kaanega kuni kolm liitrit vedelikku mahutav joogianum;
+
+- 2) joogipudel – korgi või kaanega kitsama kaelaosa või suuga kuni kolm liitrit vedelikku mahutav joogipakend;
+
+- 3) joogitops – korgi või kaanega joogianum, mis on mõeldud kas täitmiseks müügikohas või mida müüakse eraldi isiklikuks tarbeks;
+
+- 4) toidupakend – kaanega või kaaneta anum, millest pakutakse kohapeal või kaasavõtmiseks valmistoitu, mida tavaliselt tarbitakse samast anumast ilma täiendava küpsetamise, keetmise või soojendamiseta;
+
+- 5) painduvast materjalist pakk ja pakkematerjal – koheseks otse tarbimiseks mõeldud valmistoidu pakkumiseks ettenähtud pakk või pakkematerjal;
+
+- 6) õhuke plastkandekott.
+
+(8) Käesoleva paragrahvi lõike 7 punktis 4 nimetatud toidupakendiks ei loeta rohkem kui ühe inimese portsjonit sisaldavat pakendit või ühe inimese portsjonit sisaldavat pakendit, mida müüakse rohkem kui ühekaupa.

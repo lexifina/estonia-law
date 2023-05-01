@@ -14,7 +14,7 @@
 
 (1⁶) [Kehtetu]
 
-(1⁷) Elektri- ja elektroonikaseadme tootja, kes müüb elektri- ja elektroonikaseadmeid teises Euroopa Liidu liikmesriigis, kus tal ei ole tegevuskohta, on kohustatud määrama kõnealuses teises liikmesriigis volitatud esindaja, kelle alaline tegevuskoht asub selles liikmesriigis ja kes vastutab tootjale pandud kohustuste täitmise eest selles liikmesriigis.
+(1⁷) Elektri- ja elektroonikaseadme, niisutatud pühkepaberi, õhupalli, filtriga tubakatoote ja koos tubakatootega kasutamiseks turustatava filtri ning plasti sisaldava kalapüügivahendi tootja, kes laseb majandus- või kutsetegevuse korras oma tooteid teise Euroopa Liidu liikmesriigi turule, kus tal puudub asukoht, määrab selles liikmesriigis elu- või asukohta omava füüsilisest või juriidilisest isikust volitatud esindaja, kes täidab tema eest tootjale pandud kohustusi.
 
 (2) [Kehtetu]
 
@@ -76,7 +76,7 @@
 
 - 3) üksnes majandus- ja kutsetegevuse jaoks kättesaadavaks tehtud maanteevälised liikurmasinad – terminit kasutatakse käesoleva seaduse § 27 lõike 6 punkti 4 tähenduses;
 
-- 4) meditsiiniseade – Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745, milles käsitletakse meditsiiniseadmeid, millega muudetakse direktiivi 2001/83/EÜ, määrust (EÜ) nr 178/2002 ja määrust (EÜ) nr 1223/2009 ning millega tunnistatakse kehtetuks nõukogu direktiivid 90/385/EMÜ ja 93/42/EMÜ (ELT L 117, 05.05.2017, lk 1–175), artikli 2 punktide 1 ja 2 tähenduses meditsiiniseade ja meditsiiniseadme abiseade, mis on ühtlasi elektri- või elektroonikaseade;
+- 4) meditsiiniseade – Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745, artikli 2 punktide 1 ja 2 tähenduses meditsiiniseade ja meditsiiniseadme abiseade, mis on ühtlasi elektri- või elektroonikaseade;
 
 - 5) in vitro diagnostikameditsiiniseade – Euroopa Parlamendi ja nõukogu määruse (EL) 2017/746 in vitro diagnostikameditsiiniseadmete kohta ning millega tunnistatakse kehtetuks direktiiv 98/79/EÜ ja komisjoni otsus 2010/227/EL (ELT L 117, 05.05.2017, lk 176–332) artikli 2 punktide 2 ja 4 tähenduses in vitro diagnostikameditsiiniseade ja in vitro diagnostikameditsiiniseadme abiseade;
 
