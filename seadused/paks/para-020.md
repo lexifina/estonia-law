@@ -4,15 +4,17 @@
 
 (2) Pakendiettevõtja, kes müüb pakendatud kaupa lõppkasutajale või tarbijale, on kohustatud lõppkasutajalt või tarbijalt tasuta tagasi võtma müüdud kauba müügipakendi ja -pakendijäätmed. Tagasivõtmise nõue hõlmab vaid pakendit, mille tüüp, kuju ja suurus vastavad selles müügikohas müüdava kauba pakendile ja selle kauba müüja poolt üleantava kauba pakendile.
 
-(2¹) Pakendiettevõtja, kes müüb pakendatud kaupa lõppkasutajale või tarbijale, informeerib pakendi tagasivõtmise kohast müügikohas nähtavale kohale seatud arusaadava kirjaliku teatega ning annab infot jäätmetekke ja prügistamise vältimise kohta. Kui pakendiettevõtja, kes müüb pakendatud kaupa, ei ole müügipakendi ja -pakendijäätmete tagasivõtmist korraldanud lepingu alusel taaskasutusorganisatsiooni kaudu, on ta kohustatud müügipakendi ja -pakendijäätmed vastu võtma müügikohas või müügikoha vahetus läheduses asuvas selleks otstarbeks kohandatud punktis.
+(2¹) Pakendiettevõtja, kes müüb pakendatud kaupa lõppkasutajale või tarbijale, informeerib pakendi tagasivõtmise kohast müügikohas nähtavale kohale seatud arusaadava kirjaliku teatega ning annab infot jäätmetekke ja prügistamise vältimise kohta. Pakendiettevõtja, kes müüb lõppkasutajale või tarbijale ühekordselt kasutatavaid plasttooteid, jagab teavet nende toodete prügistamise ning nende jäätmete muu sobimatu kõrvaldamise mõjust keskkonnale, eriti merekeskkonnale.
 
 (2²) Pakendiettevõtja, kes laseb turule pakendatud kaupa, on kohustatud pakendiettevõtjalt, kes müüb pakendatud kaupa lõppkasutajale või tarbijale, tasuta tagasi võtma enda poolt turule lastud kauba pakendi ja pakendijäätmed.
 
-(3) Postimüügiga tegelev pakendiettevõtja peab teavitama lõppkasutajat ja tarbijat tema õigusest tagastada pakend ja pakendijäätmed kauba üleandjale.
+(3) Pakendiettevõtja, kes müüb pakendatud kaupa ning kasutab selle kättetoimetamiseks postiteenust või muud majandus- või kutsetegevuses tegutsevat kauba üleandjat, on kohustatud lõppkasutajat ja tarbijat informeerima tasuta pakendite ja pakendijäätmete tagastamise kohast.
+
+(3¹) Pakendiettevõtja, kes müüb pakendatud kaupa ning kasutab selle kättetoimetamiseks postiteenust või muud majandus- või kutsetegevuses tegutsevat kauba üleandjat, võib korraldada lõppkasutajalt ja tarbijalt kauba üleandja kaudu pakendite ja pakendijäätmete tasuta tagastamise sellisest võimalusest lõppkasutajale ja tarbijale ette teatades.
 
 (4) Pakendiettevõtja võib käesoleva paragrahvi lõigetes 1, 2 ja 2² nimetatud kohustused kirjaliku lepingu alusel üle anda ainult taaskasutusorganisatsioonile. Kui pakendiettevõtja on käesoleva paragrahvi lõigetes 1, 2 ja 2² sätestatud kohustused taaskasutusorganisatsioonile üle andnud, vastutab nimetatud kohustuste täitmise eest taaskasutusorganisatsioon ja taaskasutusorganisatsioon ei või keelduda kogutud pakendi ega pakendijäätmete vastuvõtmisest. Tagatisrahaga pakendeid lõppkasutajale või tarbijale müüv pakendiettevõtja ei saa tagatisrahaga pakendi tagasivõtmise kohustust taaskasutusorganisatsioonile üle anda.
 
-(4¹) Pakendit, millele on kehtestatud tagatisraha, ei pea tagasi võtma tagatisrahaga pakendisse pakendatud kaupa müüv isik, kui müügikoha suurus on alla 20 ruutmeetri ja see paikneb tiheasustusalal.
+(4¹) Pakendit ja pakendijäätmeid ei pea tagasi võtma pakendatud kaupa müüv isik, kui müügikoha suurus on alla 20 ruutmeetri ja see paikneb tiheasustusalal.
 
 (4²) Lõppkasutaja või tarbija on kohustatud pakendi ja pakendijäätmed tagastama tühjalt ja liigiti sordituna vastavalt kohaliku omavalitsuse jäätmehoolduseeskirjas kehtestatud korrale ja pakendiettevõtja või taaskasutusorganisatsiooni nõutele.
 
@@ -28,4 +30,4 @@
 
 (6) Pakendiettevõtja on kohustatud tagama lõppkasutajale ja tarbijale oma ohtlikke aineid sisaldavate pakendite ja pakendijäätmete tagastamisvõimalused, arvestades jäätmeseaduses ja kemikaaliseaduses ning nende alusel kehtestatud õigusaktides sätestatud käitlemise nõudeid.
 
-(7) Käesoleva paragrahvi lõigetes 1, 2 ja 2², § 24 lõikes 4 ja §-s 36 nimetatud kohustustest on vabastatud pakendiettevõtjad, kes lasevad turule kaupa plastist pakendis, mille mass on alla 100 kilogrammi aastas, ja muust materjalist pakendis, mille mass on alla 200 kilogrammi aastas.
+(7) [Kehtetu]

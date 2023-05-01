@@ -28,7 +28,7 @@
 
 - 10) taaskasutusorganisatsiooni ning tema liikmete, osanike või aktsionäride vaheliste finantssuhete läbipaistvus;
 
-- 11) avalikkuse ja tarbijate teavitamine pakendi ja pakendijäätmete tagastamise korrast ja nõuetest ning jäätmetekke ja prügistamise vältimisest;
+- 11) avalikkuse ja tarbijate teavitamine pakendi ja pakendijäätmete tagastamise korrast ja nõuetest ning jäätmetekke ja prügistamise vältimisest, sealhulgas ühekordselt kasutatavate plasttoodete prügistamise ning nende jäätmete muu sobimatu kõrvaldamise mõjust keskkonnale, eriti merekeskkonnale;
 
 - 12) valdkonna eest vastutavale ministrile iga aasta 31. juuliks oma eelmise kalendriaasta tegevuse kohta kirjaliku ülevaate esitamine.
 
@@ -48,4 +48,6 @@
 
 (4) Taaskasutusorganisatsioon on kohustatud esitama valdkonna eest vastutavale ministrile viimase nõudmisel andmed liikmete, osanike või aktsionäride tehtud tehingute kohta, mis on olnud vajalikud käesoleva paragrahvi lõike 1 punktis 9 sätestatud kohustuste täitmise kontrollimiseks.
 
-(5) Käesoleva paragrahvi lõike 1 punktis 11 nimetatud teavitusele tehtavad kulutused peavad moodustama vähemalt ühe protsendi taaskasutusorganisatsiooni kalendriaasta käibest, kusjuures käibe suuruse arvutamisel ei arvestata tagatisraha.
+(5) Käesoleva paragrahvi lõike 1 punktis 11 nimetatud teavituseks tehtavad kulutused peavad moodustama vähemalt kaks protsenti taaskasutusorganisatsiooni kalendriaasta käibest, kusjuures käibe suuruse arvutamisel ei arvestata tagatisraha.
+
+(6) Käesoleva paragrahvi lõike 1 punktis 11 nimetatud avalikkuse ja tarbijate teavitamiseks tuleb kasutada vähemalt üle riigi levivaid meediakanaleid, maakonna ja kohalike omavalitsuste ajalehti ning välireklaami.

@@ -1,4 +1,4 @@
-# § 23. Tootja, tootjate ühendus ja turustaja
+# § 23. Tootja, tootjate ühendus, turustaja ja volitatud esindaja
 
 (1) [Kehtetu]
 
@@ -27,6 +27,40 @@
 (1⁸) Turule laskmine käesoleva seaduse tähenduses on majandus- või kutsetegevuse käigus toote esmakordne Eesti turul kättesaadavaks tegemine.
 
 (1⁹) Turul kättesaadavaks tegemine käesoleva seaduse tähenduses on kaubandustegevuse käigus toote tasu eest või tasuta tarnimine Eesti turule toote turustamiseks, tarbimiseks või kasutamiseks.
+
+(1¹⁰) Plasti sisaldava kalapüügivahendi tootja käesoleva seaduse tähenduses on füüsiline või juriidiline isik:
+
+- 1) kelle tegevuskoht on Eestis ja kes sõltumata müügiviisist, kaasa arvatud müük sidevahendi abil, laseb majandus- või kutsetegevuse korras Eesti turule plasti sisaldavaid kalapüügivahendeid;
+
+- 2) kes Euroopa Parlamendi ja nõukogu direktiivi 2011/83/EL artikli 2 punktis 7 määratletud sidevahendi abil sõlmitud lepinguga laseb majandus- või kutsetegevuse korras Eesti turule plasti sisaldavaid kalapüügivahendeid;
+
+- 3) kes müüb sidevahendi abil otse Eesti kodumajapidamistele või muudele kasutajatele plasti sisaldavaid kalapüügivahendeid, kuid tema tegevuskoht on teises Euroopa Liidu liikmesriigis või väljaspool Euroopa Liitu.
+
+(1¹¹) Niisutatud pühkepaberi tootja käesoleva seaduse tähenduses on füüsiline või juriidiline isik:
+
+- 1) kelle tegevuskoht on Eestis ja kes sõltumata müügiviisist, kaasa arvatud müük sidevahendi abil, laseb majandus- või kutsetegevuse korras Eesti turule ühekordselt kasutatavat niisutatud pühkepaberit;
+
+- 2) kes Euroopa Parlamendi ja nõukogu direktiivi 2011/83/EL artikli 2 punktis 7 määratletud sidevahendi abil sõlmitud lepinguga laseb majandus- või kutsetegevuse korras Eesti turule ühekordselt kasutatavat niisutatud pühkepaberit;
+
+- 3) kes müüb sidevahendi abil otse Eesti kodumajapidamistele või muudele kasutajatele ühekordselt kasutatavat niisutatud pühkepaberit, kuid tema tegevuskoht on teises Euroopa Liidu liikmesriigis või väljaspool Euroopa Liitu.
+
+(1¹²) Õhupalli tootja käesoleva seaduse tähenduses on füüsiline või juriidiline isik:
+
+- 1) kelle tegevuskoht on Eestis ja kes sõltumata müügiviisist, kaasa arvatud müük sidevahendi abil, laseb majandus- või kutsetegevuse korras Eesti turule ühekordselt kasutatavaid õhupalle;
+
+- 2) kes Euroopa Parlamendi ja nõukogu direktiivi 2011/83/EL artikli 2 punktis 7 määratletud sidevahendi abil sõlmitud lepinguga laseb majandus- või kutsetegevuse korras Eesti turule ühekordselt kasutatavaid õhupalle;
+
+- 3) kes müüb sidevahendi abil otse Eesti kodumajapidamistele või muudele kasutajatele ühekordselt kasutatavaid õhupalle, kuid tema tegevuskoht on teises Euroopa Liidu liikmesriigis või väljaspool Euroopa Liitu.
+
+(1¹³) Filtriga tubakatoote ja koos tubakatootega kasutamiseks turustatava filtri tootja käesoleva seaduse tähenduses on füüsiline või juriidiline isik:
+
+- 1) kelle tegevuskoht on Eestis ja kes sõltumata müügiviisist, kaasa arvatud müük sidevahendi abil, laseb majandus- või kutsetegevuse korras Eesti turule ühekordselt kasutatavaid filtriga tubakatooteid või koos tubakatootega kasutamiseks turustatavaid filtreid;
+
+- 2) kes Euroopa Parlamendi ja nõukogu direktiivi 2011/83/EL artikli 2 punktis 7 määratletud sidevahendi abil sõlmitud lepinguga laseb majandus- või kutsetegevuse korras Eesti turule ühekordselt kasutatavaid filtriga tubakatooteid või koos tubakatootega kasutamiseks turustatavaid filtreid;
+
+- 3) kes müüb sidevahendi abil otse Eesti kodumajapidamistele või muudele kasutajatele ühekordselt kasutatavaid filtriga tubakatooteid või koos tubakatootega kasutamiseks turustatavaid filtreid, kuid tema tegevuskoht on teises Euroopa Liidu liikmesriigis või väljaspool Euroopa Liitu.
+
+(1¹⁴) Käesolevas paragrahvis ja käesoleva seaduse §-s 26 nimetatud plasti sisaldava kalapüügivahendi tootjana ei käsitata isikut, kelle tooted on käsitsi valmistatud.
 
 (2) Isikut, kes üksnes rahastab rahastamislepingu alusel (näiteks panka), ei loeta tootjaks, kui ta ei tegutse tootjana käesoleva paragrahvi lõigete 1¹, 1², 1³, 1⁴, 1⁵ või 1⁶ kohaselt.
 
@@ -61,3 +95,5 @@
 - 5) ohtlike ainete olemasolu, lähtudes seejuures toote olelusringil põhinevast käsitlusviisist ja sellest, kui palju on tootja toote valmistamisel arvestanud käesoleva seaduse § 21 lõigetes 1 ja 2 ning § 24 lõigetes 1 ja 3 sätestatud nõudeid.
 
 (5) Turustaja käesoleva seaduse tähenduses on tarneahelas osalev füüsiline või juriidiline isik, kes teeb probleemtoote turul kättesaadavaks. Turustaja võib olla samal ajal ka tootja käesoleva paragrahvi lõigete 1¹–1⁷ tähenduses.
+
+(6) Volitatud esindaja käesoleva seaduse tähenduses on isik, kes täidab liikmesriigi territooriumil tootja laiendatud tootjavastutuse süsteemidega seotud kohustusi, kui tootjal puudub liikmesriigis asukoht. Volitused kehtivad üksnes siis, kui volitatud esindaja on need kirjalikult heaks kiitnud ja need kehtivad vähemalt kõigi sama liiki probleemtoodete puhul. Volitatud esindaja täidab tootjalt saadud volituses kindlaksmääratud ülesandeid.

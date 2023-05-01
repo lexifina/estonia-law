@@ -17,3 +17,5 @@
 (6) Käesoleva paragrahvi lõike 4 punktis 1 sätestatud kulude kandmise kohustus on pakendiettevõtjal üksnes juhul, kui kulu põhjustanud toimingud on teinud tema ise, need on tehtud tema volitusel või ta on varem nende toimingute tegemisest või volituse andmisest ilma seadusliku aluseta keeldunud.
 
 (7) Pakendiettevõtja, kelle asukoht ei ole Eestis, kuid kes sõltumata müügiviisist laseb majandus- või kutsetegevuse korras Eestis turule pakendeid, peab määrama Eestis elu- või asukohta omava füüsilisest või juriidilisest isikust volitatud esindaja, kes täidab tema eest pakendiettevõtjale käesoleva seadusega pandud kohustused.
+
+(8) Pakendiettevõtja, kes laseb majandus- või kutsetegevuse korras käesoleva seaduse § 3 lõikes 7 nimetatud ühekordselt kasutatavaid plasttooteid teise Euroopa Liidu liikmesriigi turule, kus tal puudub asukoht, määrab selles liikmesriigis elu- või asukohta omava füüsilisest või juriidilisest isikust volitatud esindaja, kes täidab tema eest pakendiettevõtjale pandud kohustusi selles liikmesriigis.

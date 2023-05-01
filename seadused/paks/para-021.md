@@ -18,6 +18,8 @@
 
 (3¹) Tagatisraha võib rakendada lisaks käesoleva paragrahvi lõigetes 2 ja 3 sätestatule ka kange ja lahja alkohoolse joogi ning siirupi ühekorra- ja korduskasutuspakendile.
 
+(3²) Tagatisraha võib rakendada lisaks käesoleva paragrahvi lõigetes 2 ja 3 sätestatule ka ühekordselt kasutatavatele ja korduskasutatavatele toidupakenditele ja joogitopsidele.
+
 (4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud õlut ja vähese etanoolisisaldusega alkohoolset jooki mõistetakse alkoholiseaduse tähenduses, siidrit ja perryt alkoholiseaduse § 4 lõike 2 alusel kehtestatud nõuete tähenduses ning karastusjooki pakendiaktsiisi seaduse tähenduses. Käesoleva paragrahvi lõikes 3¹ nimetatud kanget ja lahjat alkohoolset jooki mõistetakse alkoholiseaduse tähenduses ning siirupit mõistetakse kui mahlakontsentraati või suhkru- või muust siirupist valmistatud jooki.
 
 (4¹) Pakendiettevõtja ei lisa tagatisraha:
@@ -26,7 +28,7 @@
 
 - 2) pakendile, mis toimetatakse Eestist teise liikmesriiki ja rahvusvahelisi reise tegeva vee- või õhusõiduki pardale tarbimiseks või kaasamüüdavaks kaubaks;
 
-- 3) pakendile, mille maht on 3,0 liitrit või suurem, ja pakendile, mille maht on 0,1 liitrit või väikesem.
+- 3) pakendile, mille maht on suurem kui 3,0 liitrit, ja pakendile, mille maht on väikesem kui 0,1 liitrit;
 
 - 4) käesoleva paragrahvi lõigetes 2 ja 3 nimetatud pakendile, kui selle tagasivõtmine ei ole tehniliselt võimalik.
 
