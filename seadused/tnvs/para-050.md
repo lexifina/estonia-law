@@ -58,6 +58,8 @@
 
 - 12³) tooted, millele kehtestatud ligipääsetavusnõuete täitmise üle järelevalve tegemine on tema pädevusse antud seaduse või selle alusel kehtestatud õigusaktiga;
 
+- 12⁴) mänguasjad;
+
 - 13) muud tooted, mille üle järelevalve tegemine on tema pädevusse antud seaduse või käesoleva seaduse alusel kehtestatud õigusaktiga.
 
 (6) Põllumajandus- ja Toiduamet teeb riiklikku järelevalvet ELi väetisetoodetele kehtestatud nõuete täitmise üle.

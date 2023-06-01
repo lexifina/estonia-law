@@ -14,11 +14,11 @@
 
 (4) Tarbijakaitse ja Tehnilise Järelevalve Ameti pädevuses on järelevalve tegemine:
 
-- 1) REACH- ja CLP-määrusega kehtestatud aine ja segu märgistamise ja pakendamise nõuete täitmise üle jaemüügis;
+- 1) [Kehtetu]
 
-- 2) REACH-määruse lisas XVII aine, segu ja toote turuleviimisele ja kasutamisele esitatud piirangute täitmise üle jaemüügis;
+- 2) REACH-määruse XVII lisaga kehtestatud toote valmistaja kohustuste ja talle esitatud nõuete ning toote turuleviimise ja kasutamise piirangute täitmise üle;
 
-- 3) detergendimäärusega detergendi turule laskmisele esitatud nõuete täitmise üle jaemüügis;
+- 3) [Kehtetu]
 
 - 4) Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1148 kohaselt piiranguga lõhkeaine lähteaine turustamise nõuete täitmise üle jaemüügis;
 
@@ -32,7 +32,7 @@
 
 (6) Terviseameti pädevuses on järelevalve tegemine:
 
-- 1) REACH- ja CLP-määrusega aine ja segu tootjale, importijale ning toote valmistajale esitatud kohustuste ja nõuete ning ainele, segule ja tootele esitatud nõuete täitmise üle nende valmistaja ja importija juures ning hulgimüügis;
+- 1) REACH- ja CLP-määrusega kehtestatud aine ja segu tootja ning importija kohustuste ja neile esitatud nõuete ning ainele ja segule esitatud nõuete täitmise üle nende tootja ja importija juures ning jae- ja hulgimüügis;
 
 - 2) detergendimäärusega detergendi turule laskmisele esitatud nõuete täitmise üle;
 
