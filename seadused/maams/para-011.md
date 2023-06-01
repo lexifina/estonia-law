@@ -18,7 +18,7 @@
 
 - 2) kuni 2,0 ha ulatuses, kui suurem osa katastriüksusest asub väljaspool linna asustusüksusena, alevit, alevikku või tiheasustusega ala.
 
-(4) Põllumajandussaaduste tootmiseks kasutusel oleva haritava maa ja loodusliku rohumaa maamaksu määr on 0,1 kuni 2,0 protsenti maa maksustamishinnast aastas.
+(4) [Kehtetu]
 
 (5) Kohaliku omavalitsuse üksus võib täiendavalt vabastada maamaksust riikliku pensionikindlustuse seaduse alusel pensioni saaja või isiku, kellel on töövõimetoetuse seaduse alusel tuvastatud osaline või puuduv töövõime, tema kasutuses oleva elamumaa või maatulundusmaa õuemaa kõlviku eest linnas asustusüksusena, alevis, alevikus ning üldplaneeringuga kohaliku omavalitsuse üksuse poolt või maakonnaplaneeringuga tiheasustusega alaks määratud alal, kui kehtiv üldplaneering puudub, kuni 0,15 ha ulatuses.
 
