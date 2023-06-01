@@ -6,11 +6,11 @@
 
 - 1) Keskkonnaamet – lenduvaid orgaanilisi ühendeid sisaldavate värvide ja muude pinnakattevahendite ning sõidukite viimistlusmaterjalide kasutamise kohta esitatavate nõuete rikkumise korral;
 
-- 2) Tarbijakaitse ja Tehnilise Järelevalve Amet – lenduvaid orgaanilisi ühendeid sisaldavate värvide ja muude pinnakattevahendite ning sõidukite viimistlusmaterjalide jaemüüginõuete rikkumise korral;
+- 2) [Kehtetu]
 
 - 3) Maksu- ja Tolliamet – lenduvaid orgaanilisi ühendeid sisaldavate värvide ja muude pinnakattevahendite ning sõidukite viimistlusmaterjalide sisseveo kohta esitatavate nõuete rikkumise korral;
 
-- 4) Terviseamet – hulgimüügis olevate lenduvaid orgaanilisi ühendeid sisaldavate värvide ja muude pinnakattevahendite ning sõidukite viimistlusmaterjalide kohta esitatavate nõuete rikkumise korral.
+- 4) Terviseamet – lenduvaid orgaanilisi ühendeid sisaldavate värvide ja muude pinnakattevahendite ning sõidukite viimistlusmaterjalide kohta esitatavate nõuete rikkumise korral.
 
 (3) Käesoleva seaduse §-s 236 sätestatud väärteo kohtuvälised menetlejad on:
 

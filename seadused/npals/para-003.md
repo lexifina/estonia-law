@@ -4,7 +4,7 @@
 
 (1¹) Käesoleva seaduse § 3¹ lõike 1 alusel kehtestatud määruse V nimekirjas loetletud ainete käitlemine on keelatud üksnes siis, kui selle eesmärk on isikule narkojoobe tekitamine.
 
-(2) Unimaguna ja kanepi kasvatamine narkootilise aine valmistamise eesmärgil on keelatud. Põllumajandusliku tootmise eesmärgil võib unimagunat ja kanepit kasvatada Euroopa Liidu ühise põllumajanduspoliitika asjakohase turukorraldusabinõu nõuete kohaselt.
+(2) Unimaguna ja kanepi kasvatamine narkootilise aine valmistamise eesmärgil on keelatud.
 
 (2¹) Psilotsiini või psilotsübiini sisaldavate seente kasvatamine on keelatud.
 

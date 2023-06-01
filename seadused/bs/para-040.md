@@ -1,6 +1,6 @@
 # § 40. Teatamiskohustus
 
-(1) Kutseliseks kahjuritõrjeteenuse osutamiseks peab esitama majandustegevusteate.
+(1) Kutseline kahjulike organismide tõrje teenuse osutaja peab esitama majandustegevusteate.
 
 (2) Majandustegevusteates esitatakse lisaks majandustegevuse seadustiku üldosa seaduses sätestatule järgmised andmed:
 

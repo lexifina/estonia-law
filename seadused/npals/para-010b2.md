@@ -1,15 +1,3 @@
 # § 10². Varajase hoiatuse infosüsteemile juurdepääs, andmete esitajad ja andmete esitamise kord
 
-(1) [Kehtetu]
-
-(2) Ravimiamet esitab infosüsteemi andmeid uusi psühhoaktiivseid aineid sisaldavate ravimite kohta ja järelevalve käigus kogutud andmeid psühhoaktiivseid aineid sisaldavate ravimite võimaliku kuritarvitamise kohta. Ravimiametil on juurdepääs varajase hoiatuse infosüsteemis olevatele andmetele uue psühhoaktiivse aine käesoleva seaduse § 3¹ lõike 1 alusel kehtestatud nimekirja kandmise ettepaneku kaalumiseks ja tegemiseks.
-
-(3) Maksu- ja Tolliamet esitab infosüsteemi andmeid uute psühhoaktiivsete ainete leviku, nimetuste, kasutajate ja hinna kohta. Maksu- ja Tolliametil on juurdepääs varajase hoiatuse infosüsteemis olevatele andmetele kaupade ebaseadusliku käitlemise tõkestamiseks ning tollialaste süütegude ennetamiseks, tõkestamiseks ja avastamiseks.
-
-(4) Justiitsministeerium või Justiitsministeeriumi hallatav riigiasutus esitab infosüsteemi andmeid ekspertiisiks või uuringuks esitatud uute psühhoaktiivsete ainete nimetuste, kirjelduse, koguse ja valmistamismeetodite kohta ning uute psühhoaktiivsete ainete ekspertiisiks või uuringuks esitamise sageduse kohta. Justiitsministeeriumil või Justiitsministeeriumi hallataval riigiasutusel on juurdepääs varajase hoiatuse infosüsteemis olevatele andmetele ekspertiisi andmete seostamiseks teiste asutuste poolt esitatavate andmetega.
-
-(5) Politsei- ja Piirivalveamet esitab infosüsteemi andmeid uute psühhoaktiivsete ainete leviku, nimetuste, kasutajate ja hinna kohta. Politsei- ja Piirivalveametil on juurdepääs varajase hoiatuse infosüsteemis olevatele andmetele avalikku korda ähvardava ohu ennetamiseks, väljaselgitamiseks ja tõrjumiseks ning rikkumise kõrvaldamiseks.
-
-(6) Terviseamet esitab infosüsteemi andmeid ameti tegevusvaldkondadega seotud küsimustes isikute nõustamisel kogutud teabe põhjal. Terviseametil on juurdepääs varajase hoiatuse infosüsteemis olevatele andmetele enda tegevusvaldkondades kujunenud olukorra jälgimiseks, hindamiseks ja analüüsimiseks.
-
-(7) Sotsiaalministeerium või Sotsiaalministeeriumi hallatav riigi teadus- ja arendusasutus esitab infosüsteemi andmeid Europolilt ning Euroopa Narkootikumide ja Narkomaania Seirekeskuselt saadud teabe põhjal. Sotsiaalministeeriumi hallataval riigi teadus- ja arendusasutusel on juurdepääs varajase hoiatuse infosüsteemis olevatele andmetele Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1920/2006 Euroopa Narkootikumide ja Narkomaania Seirekeskuse kohta (ELT L 376, 27.12.2006, lk 1–13) artikli 5a esimeses lõigus nimetatud kohustuse täitmiseks.
+[Kehtetu]
