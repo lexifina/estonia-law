@@ -14,4 +14,6 @@ Registrikanded on:
 
 - 6) Euroopa patendi kehtivuse lõppemise kanne;
 
+- 6¹) meditsiinitoote ja taimekaitsetoote sellise täiendava kaitse kanne, mille aluspatendiks on ühtse toimega Euroopa patent;
+
 - 7) muud Euroopa patendi suhtes õiguslikku tähendust omavad kanded, sealhulgas õiguste ülemineku, litsentsi või pandi registreerimise ning meditsiinitoote ja taimekaitsetoote täiendava kaitse kanded.

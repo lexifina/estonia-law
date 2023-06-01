@@ -2,7 +2,15 @@
 
 (1) Euroopa patent, milles Eesti Vabariik on märgitud riik, on Euroopa Patendiameti poolt selle väljaandmisest teatamise päevast arvates õiguslikult võrdne siseriikliku patendiga, kui patendiomanik esitab kolme kuu jooksul teatamise päevast arvates Eesti Patendiametile Euroopa patendikirjelduse tõlke eesti keeles ja tasub tõlke avalikustamise eest ettenähtud riigilõivu. Tõlke esitamise tähtaega võib pikendada kahe kuu võrra, tasudes pikendamise eest täiendava riigilõivu.
 
+(1¹) Kui vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) nr 1257/2012 registreeritakse Euroopa patendi ühtne toime ning see laieneb Eesti territooriumile, siis kaotab kõnealune Euroopa patent arvates Euroopa Patendibülletäänis patendi väljaandmise teate avaldamisest Eesti territooriumil kehtivuse siseriikliku patendina.
+
+(1²) Kui Euroopa Patendiamet keeldub Euroopa Parlamendi ja nõukogu määruse (EL) nr 1257/2012 kohaselt Euroopa patendile, milles Eesti Vabariik on märgitud riik, ühtse toime registreerimisest ja selline ühtse toime registreerimise taotlus oli Euroopa Patendiametile esitatud õigeks ajaks, on selle Euroopa patendi omanikul käesolevas paragrahvis sätestatud õigused. Sellisel juhul arvutatakse käesoleva paragrahvi lõikes 1 sätestatud tähtaega Euroopa patendile ühtse toime andmisest keeldumise otsuse jõustumisest arvates. Koos patendikirjelduse tõlkega tuleb esitada jõustunud otsus Euroopa patendile ühtse toime andmisest keeldumise kohta.
+
+(1³) Kui käesoleva paragrahvi lõikes 1² sätestatud juhul on patendikirjelduse tõlke esitamise ajaks muutunud sissenõutavaks jõushoidmise riigilõiv vastavalt käesoleva seaduse § 10 lõikele 3, tasub patendiomanik sissenõutavaks muutunud jõushoidmise riigilõivu koos lõikes 1² sätestatud patendikirjelduse tõlke esitamise ja tõlke avalikustamise eest ettenähtud riigilõivuga. Kui pikendatakse käesoleva paragrahvi lõike 1 teises lauses sätestatud tõlke esitamise tähtaega, pikeneb sama aja võrra ka käesolevas lõikes sätestatud sissenõutavaks muutunud jõushoidmise riigilõivu tasumise tähtaeg.
+
 (2) Kui patendiomanik jätab käesoleva paragrahvi lõikes 1 nimetatud tõlke tähtaegselt esitamata või jätab tõlke esitamisel tõlke avalikustamise eest ettenähtud riigilõivu või tõlke esitamise tähtaja pikendamise korral ettenähtud täiendava riigilõivu tasumata, loetakse Euroopa patent Eesti suhtes õigustühiseks Euroopa patendi kehtivuse algusest arvates.
+
+(2¹) Kui patendiomanik ei ole käesoleva paragrahvi lõikes 1³ nimetatud sissenõutavaks muutunud jõushoidmise riigilõivu tähtajaks tasunud, loetakse Euroopa patent Eesti suhtes õigustühiseks Euroopa patendi kehtivuse algusest arvates.
 
 (3) Kui osalisriigid on kokku leppinud patendikirjelduse tõlke esitamise nõude asendamises patendinõudluse tõlkega, peab patendiomanik esitama patendinõudluse tõlke käesoleva paragrahvi lõikes 1 sätestatud korras. Sellisel juhul kohaldatakse ka lõikes 2 sätestatut.
 

@@ -12,7 +12,9 @@ Käesoleva seaduse tähenduses on:
 
 - 5) Eesti Patendiamet – konventsiooni tähenduses tööstusomandi keskamet Eestis;
 
-- 6) Euroopa patent – Euroopa Patendiameti poolt konventsiooni kohaselt väljaantud patent;
+- 6) Euroopa patent – Euroopa patent Euroopa Parlamendi ja nõukogu määruse (EL) nr 1257/2012 artikli 2 punkti b tähenduses;
+
+- 6¹) ühtse toimega Euroopa patent – ühtse toimega Euroopa patent Euroopa Parlamendi ja nõukogu määruse (EL) nr 1257/2012 artikli 2 punkti c tähenduses;
 
 - 7) Euroopa patenditaotlus – Euroopa patendi saamiseks konventsiooni kohaselt esitatud patenditaotlus;
 
@@ -24,4 +26,8 @@ Käesoleva seaduse tähenduses on:
 
 - 11) siseriiklik patenditaotlus – patendiseaduse kohaselt siseriikliku patendi saamiseks esitatud patenditaotlus;
 
-- 12) kasulik mudel – kasuliku mudeli seaduse kohaselt registreeritud leiutis.
+- 12) kasulik mudel – kasuliku mudeli seaduse kohaselt registreeritud leiutis;
+
+- 13) Euroopa patendiregister – Euroopa patendiregister Euroopa Parlamendi ja nõukogu määruse (EL) nr 1257/2012 artikli 2 punkti d tähenduses;
+
+- 14) ühtse patendikaitse register – ühtse patendikaitse register Euroopa Parlamendi ja nõukogu määruse (EL) nr 1257/2012 artikli 2 punkti e tähenduses.

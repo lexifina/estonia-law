@@ -4,7 +4,7 @@
 
 (2) Tööstusomandi esemed käesoleva seaduse tähenduses on:
 
-- 1) leiutised, mida registreeritakse patendiseaduse, kasuliku mudeli seaduse või Euroopa patentide väljaandmise konventsiooni kohaldamise seaduse (RT I 2002, 38, 233) alusel;
+- 1) leiutised, mida registreeritakse patendiseaduse, kasuliku mudeli seaduse või Euroopa patentide väljaandmise konventsiooni ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 1257/2012 kohaldamise seaduse alusel;
 
 - 2) mikrolülituse topoloogiad, mida registreeritakse mikrolülituse topoloogia kaitse seaduse alusel;
 
