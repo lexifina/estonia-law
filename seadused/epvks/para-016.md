@@ -1,6 +1,6 @@
-# § 16. Eestis kehtivate Euroopa patentide register
+# § 16. Register
 
-(1) Eestis kehtivate Euroopa patentide registrit (edaspidi register) peetakse käesolevas seaduses sätestatu kohaselt Eestis õiguskaitse saanud Euroopa patentide kohta.
+(1) Registrit peetakse käesolevas seaduses sätestatu kohaselt Eestis õiguskaitse saanud Euroopa patentide kohta.
 
 (2) Register on õiguslikult võrdne patendiseaduses sätestatud patendiregistriga.
 

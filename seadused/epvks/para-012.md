@@ -9,3 +9,7 @@
 (2) Kui Eesti Patendiametis on menetluses siseriiklik patenditaotlus, mis kuulub isikule või tema õigusjärglasele, kellele on välja antud Euroopa patent, milles Eesti Vabariik on märgitud riik, ja millel on sama esitamise kuupäev või prioriteedinõude korral sama prioriteedikuupäev, lükatakse siseriiklik patenditaotlus tagasi ulatuses, milles leiutis on kaetud Euroopa patendiga.
 
 (3) Topeltkaitse keeld ei kehti kasulike mudelite suhtes.
+
+(4) Kui Euroopa patendi kohta, millele on ühtse patendikaitse registri kohaselt registreeritud ühtne toime, esitatakse Eesti Patendiametile vastavalt käesoleva seaduse §-le 7 Euroopa patendikirjelduse tõlge, keeldub Eesti Patendiamet kõnealuse Euroopa patendi kandmisest Eestis kehtivate Euroopa patentide registrisse (edaspidi register).
+
+(5) Kui registrisse kantud Euroopa patendile on ühtse patendikaitse registri kohaselt registreeritud ühtne toime, kustutatakse kõnealuse Euroopa patendi kirje asjast huvitatud isiku taotlusel või Eesti Patendiameti algatusel registrist.
