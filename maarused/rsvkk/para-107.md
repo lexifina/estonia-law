@@ -1,17 +1,21 @@
-# § 107. Süsteemi turvanõuete loetelu
+# § 107. Töötlussüsteemi turbejuhend
 
-(1) Süsteemi turvanõuete loetelus esitatakse:
+(1) Töötlussüsteemi turbejuhendis esitatakse:
 
-- 1) süsteemi tehniline kirjeldus;
+- 1) töötlussüsteemi ja selles töödeldava teabe üldine kirjeldus;
 
-- 2) ülevaade süsteemi riskianalüüsi tulemustest;
+- 2) vastutav üksus, haldavad üksused ja kasutavad üksused;
 
-- 3) süsteemile esitatavate turvanõuete kirjeldus;
+- 3) töötlussüsteemi eest vastutavate eriõigusega kasutajate ülesanded, õigused ja kohustused;
 
-- 4) süsteemis rakendatavate turvameetmete loetelu;
+- 4) töötlussüsteemi turvalisuse korraldamise kirjeldus;
 
-- 5) süsteemi turvalisuse korraldamise kirjeldus.
+- 5) töötlussüsteemi tehniline kirjeldus, sealhulgas tehniline teave töötlussüsteemi ühenduste kohta teiste süsteemidega;
 
-(2) Süsteemi turvanõuete loetelu töötab välja töötlev üksus. Enne salastatud teabe töötlemiseks uue süsteemi ehitamist või kasutusele võtmist kooskõlastab töötlev üksus loetelu Välisluureametiga.
+- 6) töötlussüsteemi riist- ja tarkvara loetelu, konfiguratsioon ja nende halduse kirjeldus;
 
-(3) Süsteemi turvanõuete loetelu täpsustatakse süsteemi ehitamise ja kasutamise käigus, juhul kui toimuvad muudatused, näiteks kui muutub süsteemi kasutusotstarve, struktuur, ilmnevad uued olulised ohud või muutub süsteemis töödeldava salastatud teabe tase. Süsteemi turvanõuete loetelu muudatused kooskõlastab töötlev üksus Välisluureametiga.
+- 7) töötlussüsteemile esitatavate turvanõuete kirjeldus, ülevaade töötlussüsteemi riskianalüüsi tulemustest ning neist lähtuvate turvameetmete loetelu.
+
+(2) Töötlussüsteemi turbejuhendi töötab välja vastutav üksus koostöös haldava üksusega ja selle kehtestab vastutava üksuse juht. Enne kehtestamist kooskõlastab vastutav üksus töötlussüsteemi turbejuhendi Välisluureametiga.
+
+(3) Töötlussüsteemi turbejuhendit täpsustatakse töötlussüsteemi ehitamise ja kasutamise käigus, juhul kui tehakse muudatusi, näiteks kui muudetakse töötlussüsteemi või selle osa kasutusotstarvet, ülesehitust, füüsilist asukohta, töötlussüsteemi riist- või tarkvaras tehakse suuremahulisi muudatusi, ilmnevad uued olulised ohud või muudetakse töötlussüsteemis töödeldava salastatud teabe taset. Töötlussüsteemi turbejuhendi muudatused kooskõlastab vastutav üksus Välisluureametiga.

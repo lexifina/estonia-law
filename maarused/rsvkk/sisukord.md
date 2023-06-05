@@ -16,7 +16,7 @@
 
 5. peatükk SALASTATUD TEABE JA SALASTATUD TEABEKANDJA TÖÖTLEMISE NÕUDED
 
-- 1. jagu Turvaala
+- 1. jagu Turvaala ja administratiivala
 
   - 1. jaotis Turvaala üldnõuded
 
@@ -26,9 +26,13 @@
 
   - 4. jaotis Salastatud teavet käsitleva koosoleku pidamise nõuded
 
-- 2. jagu Salastatud teabekandjate arvestus
+  - 5. jaotis Administratiivala üldnõuded
 
-- 3. jagu Salastatud teabekandja märgistamine
+  - 6. jaotis Salastatud teabe töötlemine turvaalal ja administratiivalal
+
+- 2. jagu Salastatud teabe arvestus
+
+- 3. jagu Salastatud teabe märgistamine
 
   - 1. jaotis Märgistamise üldnõuded
 
@@ -36,7 +40,7 @@
 
   - 3. jaotis Muu teabekandja märgistamine
 
-  - 4. jaotis Elektroonilise teabe märgistamine
+  - 4. jaotis Faili ja elektroonilise sõnumi märgistamine
 
 - 4. jagu Salastatud teabekandja säilitamine
 
@@ -48,15 +52,15 @@
 
 - 6. jagu Salastatud teabekandja hävitamine
 
-- 7. jagu Salastatud teabekandja edastamine
+- 7. jagu Salastatud teabekandja vedamine
 
-  - 1. jaotis Salastatud teabekandja edastamise üldpõhimõtted
+  - 1. jaotis Salastatud teabekandja vedamise üldnõuded
 
-  - 2. jaotis Salastatud teabekandja edastamine ühelt turvaalalt teisele administratiivala kaudu
+  - 2. jaotis Salastatud teabekandja vedamine administratiivala kaudu ühelt turvaalalt teisele
 
-  - 3. jaotis Salastatud teabekandja edastamine avaliku ruumi kaudu
+  - 3. jaotis Salastatud teabekandja vedamine avaliku ruumi kaudu
 
-  - 4. jaotis Salastatud teabekandja edastamine välismaale, välismaal ja välismaalt
+  - 4. jaotis Salastatud teabekandja vedamine välismaale, välismaal ja välismaalt
 
 - 8. jagu Salastatud teabe elektrooniline töötlemine
 
@@ -66,7 +70,7 @@
 
   - 1. jaotis Salastatud välisteabe töötlemine
 
-  - 2. jaotis Salastatud välisteabele juurdepääsu sertifikaadi väljastamise, selle väljastamisest keeldumise, pikendamise ja kehtetuks tunnistamise, juurdepääsuõiguse andmise, sellest keeldumise ja selle pikendamise kord
+  - 2. jaotis Euroopa Liidu ja Põhja-Atlandi Lepingu Organisatsiooni salastatud välisteabele juurdepääsu ja töötlemise õiguse andmise, sellest keeldumise, selle pikendamise ja kehtetuks tunnistamise kord
 
 6. peatükk NÕUSOLEKU, KINNITUSE, JUURDEPÄÄSULOA JA TÖÖTLEMISLOA NING NENDE KEHTIVUSE PIKENDAMISE TAOTLUSE, JUURDEPÄÄSULOA JA TÖÖTLEMISLOA TAOTLEJA JA PIKENDAJA ANKEEDI VORMIDE KEHTESTAMINE
 

@@ -1,13 +1,13 @@
-# § 60. Märgistuse kustutamine ja muutmine
+# § 60. Märgistuse muutmine
 
-(1) Salastatuse kustumisel salastamistähtaja möödumisel kriipsutatakse salastusmärge läbi.
+(1) Salastatuse kustumise korral tehakse lisamärgistus või muudetakse märgistust viisil, mis võimaldab valdajal aru saada, et enam ei ole tegemist salastatud teabekandjaga.
 
-(2) Salastatuse ennetähtaegsel kustutamisel kriipsutatakse salastusmärge läbi ning märgitakse salastamise aluse märke juurde «Salastatus kustutatud … alusel», viidates kustutamise otsuse teinud organile, otsuse rekvisiitidele ja otsuse jõustumise ajale.
+(2) Kui teabekandja võimaldab, märgitakse salastatuse ennetähtaegsel kustutamisel teabekandjale või selle juurde tekst „Salastatus kustutatud … alusel“, mille lünka kantakse kustutamise otsuse teinud organi nimi ning otsuse rekvisiidid ja jõustumise aeg.
 
-(3) Salastamistähtaja pikendamisel märgitakse salastamise aluse märke juurde «Salastamistähtaeg pikendatud … alusel», viidates pikendamise otsuse teinud organile ja otsuse rekvisiitidele, ning märgitakse uus salastamistähtaeg.
+(3) Kui teabekandja võimaldab, märgitakse salastamistähtaja pikendamisel teabekandjale või selle juurde tekst „Salastamistähtaeg pikendatud … alusel“, mille lünka kantakse pikendamise otsuse teinud organi nimi ja otsuse rekvisiidid, ning märgitakse uus salastamistähtaeg.
 
-(4) Salastamisandmete parandamisel kriipsutatakse vale märgistus läbi ja selle alla märgitakse «Salastatus parandatud …» vastavalt salastamisandmete parandamise otsusele. Juurde märgitakse otsuse teinud organi nimetus ning otsuse rekvisiidid või otsuse teinud ametniku ametinimetus, nimi ja allkiri.
+(4) Kui teabekandja võimaldab, tehakse salastamisandmete parandamisel lisamärgistus või muudetakse valet märgistust ja märgitakse teabekandjale või selle juurde tekst „Salastatus parandatud …“, mille lünka kantakse salastamisandmete parandamise otsuse teinud organi või ametniku nimi ja ametniku allkiri ning otsuse rekvisiidid.
 
-(4¹) Kui salastusmärge muudetakse „Riigisaladuse ja salastatud välisteabe seaduse“ § 56 lõike 4 alusel, lähtutakse salastusmärke tegemisel käesoleva paragrahvi lõigetest 2–4, kuid otsuse asemel viidatakse „Riigisaladuse ja salastatud välisteabe seaduse“ § 56 lõikele 4.
+(5) Teabekandja märgistust muudetakse ja selle kohta tehakse kanne registrisse esimesel võimalusel.
 
-(5) Uus märgistus tehakse üldises korras lõigetes 2–4 nimetatu juurde.
+(6) Arhiivihoidlas oleva teabekandja märgistust muudetakse selle töötlemise korral, välja arvatud vahetult selle hoidmisega ja säilitamisega seotud toimingute korral.

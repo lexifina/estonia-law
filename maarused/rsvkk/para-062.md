@@ -1,3 +1,7 @@
-# § 62. Lehtede nummerdamine
+# § 62. Lehekülgede nummerdamine
 
-Salastatud dokumendi lehed peavad olema nummerdatud alates esilehest, samuti tuleb igale dokumendi lehele märkida lehtede koguarv. Kui dokument on vormistatud lehe mõlemale küljele, tuleb nummerdada ja märkida vastavalt leheküljed.
+(1) Paberdokumendi iga leht nummerdatakse ja igale lehele märgitakse lehtede koguarv. Kui dokument on vormistatud lehe mõlemale poolele, tuleb nummerdada ja märkida vastavalt leheküljed.
+
+(2) Elektroonilise dokumendi iga lehekülg nummerdatakse alates esimesest ja igale leheküljele märgitakse lehekülgede koguarv.
+
+(3) Kui paberdokument ei võimalda lehekülgi nummerdada, peavad selle juures olema muud teabe terviklikkuse kontrollimist võimaldavad andmed. Kui elektrooniline dokument või selle teabekandja ei võimalda lehekülgi nummerdada, peavad võimaluse korral selle juures olema muud teabe terviklikkuse kontrollimist võimaldavad andmed.

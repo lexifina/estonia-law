@@ -1,3 +1,7 @@
-# § 124. Juurdepääsusertifikaadi taseme vastavus riigisaladuse loa tasemele
+# § 124. Juurdepääsusertifikaadi ja töötlemissertifikaadi tasemete vastavus
 
-Juurdepääsusertifikaati ei anta kõrgemal salastatuse tasemel, kui on füüsilise isiku või töötleva üksuse, kellele juurdepääsusertifikaati taotletakse, riigisaladusele juurdepääsu loa või töötlemisloa tase.
+Isikule ei anta:
+
+- 1) kõrgemal tasemel salastatud välisteabele juurdepääsu sertifikaati, kui on tema riigisaladusele juurdepääsu loa tase;
+
+- 2) kõrgemal tasemel salastatud välisteabe töötlemissertifikaati, kui on tema riigisaladuse töötlemisloa tase.

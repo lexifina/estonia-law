@@ -1,4 +1,4 @@
-# § 42. Liikuval ja ajutisel turvalal töötamise nõuded
+# § 42. Liikuval ja ajutisel turvaalal töötamise nõuded
 
 (1) Ajutise turvaala eest vastutav isik peab turvaala kolimise korral hüljatud turvaala üle vaatama ja veenduma, et alale ei ole jäänud salastatud teabekandjaid.
 

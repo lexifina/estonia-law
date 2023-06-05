@@ -1,3 +1,5 @@
-# § 46. Koosolekul tehtud märkmete registreerimine
+# § 46. Koosoleku salvestamine ja koosolekul märkmete tegemine
 
-Iga koosolekul osaleja poolt koosolekul tehtud märkmed, kokkuvõtted ja muu sellise materjali vaatab läbi ja tagastab või edastab koosoleku korraldaja osalejatele alles siis, kui riigisaladust sisaldavad märkmed on märgistatud ja registreeritud.
+(1) Koosoleku salvestamine ja koosolekul märkmete tegemine on lubatud üksnes koosoleku korraldaja nõusolekul.
+
+(2) Iga koosolekul osaleja koosolekul tehtud salvestusi ja märkmeid sisaldavaid teabekandjaid töödeldakse vastavalt nendes sisalduva teabe salastatuse tasemele.
