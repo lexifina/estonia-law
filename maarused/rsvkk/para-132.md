@@ -1,15 +1,13 @@
-# § 132. Juurdepääsusertifikaadi vormistamine
+# § 132. Juurdepääsusertifikaadi ja töötlemissertifikaadi vormistamine
 
-(1) Juurdepääsusertifikaadil peavad olema vähemalt järgmised andmed:
+(1) Juurdepääsu- või töötlemissertifikaadil peavad olema vähemalt järgmised andmed:
 
 - 1) väljaandmise kuupäev ja number;
 
-- 2) juurdepääsusertifikaadi saanud füüsilise isiku ees- ja perekonnanimi, sünniaeg, sünnikoht või juriidilise isiku nimi, aadress ja registrikood;
+- 2) juurdepääsu- või töötlemissertifikaadi saanud füüsilise isiku ees- ja perekonnanimi, sünniaeg, isikukood, sünnikoht ja kodakondsus või juriidilise isiku nimi, aadress ja registrikood;
 
-- 3) salastatud välisteabe kõrgeim tase ja erikategooriad, millele lubatakse isiku juurdepääs;
+- 3) salastatud välisteabe kõrgeim tase ja erikategooriad, millele juurdepääsu või mille töötlemise õigus isikule antakse;
 
-- 4) juurdepääsusertifikaadi kehtivusaeg;
+- 4) kehtivusaeg.
 
-- 5) vajaduse korral selle ürituse nimetus, toimumise aeg ja koht, millel osalemiseks juurdepääsusertifikaati taotleti.
-
-(2) Juurdepääsusertifikaat vormistatakse inglise ja eesti keeles.
+(2) Juurdepääsusertifikaat ja töötlemissertifikaat vormistatakse inglise ja eesti keeles.

@@ -1,13 +1,11 @@
-# § 128. Juurdepääsusertifikaadi taotlemine töötlemisloa alusel salastatud teavet töötlevale isikule
+# § 128. Töötlemissertifikaadi taotlemine
 
-Juurdepääsusertifikaadi taotlemiseks töötlemisloa alusel salastatud teavet töötlevale isikule peab juurdepääsu andmist toetav asutus esitama riigi julgeoleku volitatud esindajale järgmised dokumendid:
+Töötlemissertifikaadi taotlemiseks peab taotleja esitama riigi julgeoleku volitatud esindajale järgmised dokumendid:
 
-- 1) töötleva üksuse kirjalik taotlus, milles nimetatakse salastatud välisteabe avaldaja ja salastatuse tase, millele juurdepääsu taotletakse, ning põhjendatakse isiku salastatud välisteabele juurdepääsu vajadust;
+- 1) taotleja kirjalik taotlus, milles nimetatakse salastatud välisteabe avaldaja ja välisteabe salastatuse tase, millele juurdepääsu taotletakse, ning põhjendatakse isiku salastatud välisteabele juurdepääsu vajadust;
 
-- 2) toetava asutuse kirjalik taotlus, milles nimetatakse salastatud välisteabe avaldaja ja salastatuse tase, millele juurdepääsu taotletakse, ning põhjendatakse isiku salastatud välisteabele juurdepääsu vajadust, välja arvatud juhul, kui toetavaks asutuseks on riigi julgeoleku volitatud esindaja;
+- 2) töötlemisloa koopia;
 
-- 3) töötlemisloa koopia;
+- 3) salastatud teabe kaitse juhendi koopia;
 
-- 4) riigisaladuse kaitse juhendi koopia;
-
-- 5) koopia dokumendist, millega määratakse juriidilise isiku riigisaladuse kaitset korraldav isik ja tema nimi, samuti nende isikute nimekiri, kes hakkavad salastatud välisteavet töötlema, ning vajaduse korral dokumendid neile füüsilise isiku juurdepääsusertifikaadi taotlemiseks.
+- 4) koopia dokumendist, millega määratakse nimeliselt juriidilise isiku riigisaladuse kaitset korraldav isik, samuti nende isikute nimekiri, kes hakkavad salastatud välisteavet töötlema, ning vajaduse korral dokumendid neile füüsilise isiku juurdepääsusertifikaadi taotlemiseks.

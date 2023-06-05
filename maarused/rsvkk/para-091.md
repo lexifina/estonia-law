@@ -1,3 +1,3 @@
-# § 91. Kulleri õigus juurde pääseda salastatud teabele
+# § 91. Kulleri juurdepääsuõigus
 
-Konfidentsiaalsel ja kõrgemal tasemel salastatud teabekandja edastamiseks peab kulleril olema asjakohasel tasemel salastatud teabele juurdepääsu õigus.
+Konfidentsiaalsel ja kõrgemal tasemel salastatud teabekandjat vedaval kulleril peab olema asjakohasel tasemel salastatud teabele juurdepääsu õigus.

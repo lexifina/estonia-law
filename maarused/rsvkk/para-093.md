@@ -1,19 +1,23 @@
 # § 93. Salastatud teabekandja üleandmis-vastuvõtmisakt
 
-(1) Salastatud teabekandja edastamise kohta koostab edastaja üleandmis-vastuvõtmisakti. Piiratud tasemel salastatud teabekandja edastamise kohta ei pea akti koostama.
+(1) Salastatud teabekandja teisele töötlevale üksusele üleandmise kohta koostab saatev töötlev üksus üleandmis-vastuvõtmisakti. Piiratud tasemel salastatud teabekandja üleandmise kohta ei pea akti koostama.
 
-(2) Üleandmis-vastuvõtmisakti peab olema märgitud:
+(2) Üleandmis-vastuvõtmisakti märgitakse:
 
-- 1) teabekandja koostamise kuupäev, registreerimise number, kõrgeim salastatuse tase ning edastatavate ühikute arv. Üleandmis-vastuvõtmisakti ei tohi märkida pakendis sisalduva salastatud teabekandja pealkirja ega muud viidet teabekandja sisule;
+- 1) teabekandja registreerimiskuupäev ja -number, kõrgeim salastatuse tase ning üleantavate ühikute arv. Üleandmis-vastuvõtmisakti ei tohi märkida viidet teabekandjal sisalduva teabe sisu kohta;
 
-- 2) adressaadiks oleva töötleva üksuse nimi ja aadress;
+- 2) vastuvõtva töötleva üksuse nimi ja aadress;
 
-- 3) vastuvõtja nimi ja allkiri;
+- 3) üleandmise kuupäev ja kellaaeg;
 
-- 4) üleandja nimi ja allkiri.
+- 4) vastuvõtja ees- ja perekonnanimi ning allkiri;
 
-(3) Vastuvõtja allkirjastab üleandmis-vastuvõtmisakti pärast edastatud pakendil ja aktis olevate kirjete võrdlemist.
+- 5) üleandja ees- ja perekonnanimi ning allkiri.
 
-(4) Üleandmis-vastuvõtmisakti säilitatakse registri juures turvaalal vähemalt viis aastat.
+(3) Vastuvõtja allkirjastab üleandmis-vastuvõtmisakti pärast pakendil ja aktis olevate kirjete võrdlemist.
 
-(5) Ühes ja samas üleandmis-vastuvõtmisaktis võib kajastada mitme salastatud teabekandja edastamist.
+(4) Üleandmis-vastuvõtmisakti säilitatakse turvaalal vähemalt kümme aastat. Füüsilisel teabekandjal oleva akti võib hävitada pärast viie aasta möödumist, kui see on digiteeritud.
+
+(5) Ühes ja samas üleandmis-vastuvõtmisaktis võib kajastada mitme salastatud teabekandja üleandmist.
+
+(6) Käesolevat paragrahvi ei kohaldata teabekandjale, mida veetakse avalikus ruumis ilma üleandmise eesmärgita.

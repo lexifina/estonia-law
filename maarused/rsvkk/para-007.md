@@ -16,7 +16,7 @@
 
 - 2) teave teabe varjatult kogumiseks kasutatavate tehniliste vahendite kohta, kui selle avalikuks tulek ohustaks julgeolekuasutuse ülesande täitmist. See teave salastatakse salajasel tasemel 50 aastaks;
 
-- 3) julgeolekuasutuse eelarve kulude liigendus ja eelarve täitmise aruandlus. See teave salastatakse salajasel tasemel 50 aastaks.
+- 3) julgeolekuasutuse eelarve kulude liigendus, eelarve täitmise aruandlus, eelarve planeering ja investeeringud. See teave salastatakse salajasel tasemel 50 aastaks.
 
 (3) Hädaolukorra lahendamisel julgeolekuasutuse tegevust kajastava teabe osas on riigisaladuseks hädaolukorra lahendamisel julgeolekuasutuse tegevust kajastav teave, sealhulgas kasutatavad meetodid ja taktika ning hädaolukorra lahendamisel osalevate ametnike tegevusjuhised. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks. Salastatus kustub teabe avalikul kasutamisel hädaolukorras.
 
@@ -48,7 +48,7 @@
 
 - 4) ürituse, objekti või isiku julgestamise eesmärgil julgeolekuasutuse poolt koostatud ohuhinnang. See teave salastatakse piiratud tasemel 15 aastaks;
 
-- 5) julgeolekuasutuse analüüsitud või sünteesitud teave, mille lähteandmed on salastatud kõrgemal tasemel või pikemaks ajaks, kui on sätestatud punktides 1–4, salastatakse lähteandmete kõrgeimat taset ja pikimat tähtaega sätestava riigisaladuse alaliigi alusel;
+- 5) punktides 1–4 nimetatud teave, mille lähteandmed on salastatud nendes punktides sätestatuga võrreldes kõrgemal tasemel või pikemaks tähtajaks. See teave salastatakse lähteandmete kõrgeimast salastatuse tasemest ja pikimast salastamistähtajast lähtudes;
 
 - 6) [Kehtetu]
 
@@ -92,7 +92,7 @@
 
 - 7) [Kehtetu]
 
-(9¹) Teave, mille lähteandmed on salastatud kõrgemal tasemel või pikemaks tähtajaks, kui on sätestatud lõike 9 punktides 3 ja 6–6², salastatakse lähteandmete salastatuse kõrgeimat taset ja pikimat salastamise tähtaega sätestava riigisaladuse alaliigi alusel.
+(9¹) Lõike 9 punktides 3 ja 6–6² nimetatud teave, mille lähteandmed on salastatud nendes punktides sätestatuga võrreldes kõrgemal tasemel või pikemaks tähtajaks, salastatakse lähteandmete kõrgeimast salastatuse tasemest ja pikimast salastamistähtajast lähtudes.
 
 (10) Julgeolekuasutuse poolt teeseldud isikute ja organite ning kasutatavate variandmete kohta käiva teabe osas on riigisaladuseks teave, millest nähtub teeseldud isikute ja organite või kasutatavate variandmete seotus julgeolekuasutusega. See teave salastatakse salajasel tasemel 50 aastaks.
 

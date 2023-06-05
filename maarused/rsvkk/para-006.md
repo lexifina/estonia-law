@@ -4,9 +4,11 @@
 
 - 1) tunnistajakaitse teostamiseks jälitustegevuse käigus kogutud teave. See teave salastatakse salajasel tasemel 25 aastaks;
 
-- 2) jälitusasutuse poolt jälitustoiminguga kogutud teave. See teave salastatakse piiratud tasemel 25 aastaks. Sellise teabe salastatus kustub selles ulatuses, mis on kantud kriminaaltoimikusse või mida tutvustatakse isikule, kelle suhtes jälitustoiming tehti, või isikule, kelle perekonna- või eraelu puutumatust jälitustoiminguga riivati;
+- 2) [Kehtetu]
 
-- 3) jälitusasutuse poolt jälitustegevuses salajasele koostööle kaasatud isikult saadud teave. See teave salastatakse piiratud tasemel 50 aastaks;
+- 2¹) jälitusasutuse poolt „Karistusseadustiku“ 8., 15., 16. ja 22. peatükis sätestatud kuritegudes ning Kaitsepolitseiameti uurimisalluvuses olevates kuritegudes jälitustoiminguga kogutud teave, kui selle avalikuks tulek võib kahjustada Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel 25 aastaks. Sellise teabe salastatus kustub selles ulatuses, mis on kantud kriminaaltoimikusse või mida tutvustatakse isikule, kelle suhtes jälitustoiming tehti, või isikule, kelle perekonna- või eraelu puutumatust jälitustoiminguga riivati;
+
+- 3) jälitusasutuse poolt jälitustegevuses salajasele koostööle kaasatud isikult saadud ja variisiku poolt kogutud teave. See teave salastatakse piiratud tasemel 50 aastaks;
 
 - 4) Politsei- ja Piirivalveameti poolt koostatud organiseeritud ja muu raske kuritegevuse ohuhinnangutes ning ülevaadetes kajastuv jälitustegevuse käigus kogutud teave. See teave salastatakse piiratud tasemel 50 aastaks;
 
@@ -47,3 +49,11 @@
 (9) [Kehtetu]
 
 (10) [Kehtetu]
+
+(11) Politsei- ja Piirivalveameti isikukaitse üksuse kaitseoperatsioonide läbiviimist käsitlev teave, sealhulgas meetodeid, taktikat ja vahendeid käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel 25 aastaks või kuni isikukaitse osutamise vajaduse äralangemiseni või isikukaitse osutamise lõppemiseni.
+
+(12) Politsei- ja Piirivalveameti eriüksuse relvastuse, laskemoona, erivahendite ja varustust käsitleva teabe osas on riigisaladuseks:
+
+- 1) relvastuse, laskemoona, erivahendite ja muu varustuse koondandmeid, hoidmist ja jaotust kajastav teave. See teave salastatakse piiratud tasemel 25 aastaks;
+
+- 2) teave eriüksuse relvastuse, laskemoona, erivahendite ja muu varustuse tehniliste andmete kohta, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel 25 aastaks.

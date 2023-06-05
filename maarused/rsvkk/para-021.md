@@ -6,4 +6,4 @@
 
 (3) Kui salastamisandmeid parandatakse väärteo- või kohtuotsusega, teavitab Kaitsepolitseiamet kõiki töötlevaid üksusi, kellele seda riigisaladust sisaldav teabekandja on edastatud.
 
-(4) Töötlev üksus, kes on edastanud salastatud teabekandja, mille salastamisandmed on parandatud, «Riigisaladuse ja salastatud välisteabe seaduse» § 35 lõikes 3 nimetatud asutusele või põhiseaduslikule institutsioonile, samuti ministeerium, kes on edastanud konfidentsiaalsel või madalamal tasemel salastatud riigisaladuse oma allasutusele, teavitab salastamisandmete muutmisest viivitamata seda asutust või põhiseaduslikku institutsiooni.
+(4) Töötlev üksus, kes on edastanud teise töötleva üksuse koostatud salastatud teabekandja, mille salastamisandmed on parandatud, „Riigisaladuse ja salastatud välisteabe seaduse“ § 35 lõikes 3 nimetatud töötlevale üksusele, teavitab salastamisandmete muutmisest viivitamata seda töötlevat üksust.

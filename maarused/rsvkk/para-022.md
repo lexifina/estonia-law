@@ -1,6 +1,6 @@
-# § 22. Riigisaladust valdava asutuse, põhiseadusliku institutsiooni ja juriidilise isiku riigisaladuse kaitse juhendile esitatavad nõuded
+# § 22. Töötleva üksuse salastatud teabe kaitse juhendile esitatavad nõuded
 
-(1) Riigisaladust valdava asutuse, põhiseadusliku institutsiooni ja juriidilise isiku riigisaladuse kaitse juhendis reguleeritakse järgmisi küsimusi, arvestades töötleva üksuse eripära:
+(1) Töötleva üksuse salastatud teabe kaitse juhendis reguleeritakse järgmisi küsimusi, arvestades töötleva üksuse eripära:
 
 - 1) väljastpoolt saabuvate ja väljapoole saadetavate salastatud teabekandjate vastuvõtmise ja edastamise kord;
 
@@ -22,19 +22,21 @@
 
 - 10) teavitamine isikust, kes püüab mis tahes viisil saavutada ebaseaduslikku juurdepääsu salastatud teabele, ning «Riigisaladuse ja salastatud välisteabe seaduse» või selle alusel antud õigusakti nõuete rikkumisest;
 
-- 11) loend kõikide asutuses, põhiseaduslikus institutsioonis ja juriidilises isikus kehtivate selliste kordade, juhendite ja muude eeskirjade kohta, mis reguleerivad riigisaladuse töötlemist;
+- 11) loend kõikide töötlevas üksuses kehtivate selliste kordade, juhendite ja muude eeskirjade kohta, mis reguleerivad riigisaladuse töötlemist;
 
 - 12) salastatud teabekandja hävitamise meetod ja kord;
 
 - 13) administratiivala ulatus;
 
-- 14) relva ning tehnilise vahendi ja muu eseme, mida saab kasutada tehnilise vahendina pealtkuulamiseks või salvestamiseks, turvaalale viimise kord;
+- 14) relva ning tehnilise vahendi ja muu eseme, mida saab kasutada tehnilise vahendina teabe kogumiseks, turvaalale viimise kord;
 
 - 15) sissepääsuloa või sissepääsu tagava vahendi kaotamise, kaotamiskahtluse või muu valduse kaotamisest teavitamise kord;
 
-- 16) selle isiku määramine, kellele tuleb anda hoiule konfidentsiaalsel ja kõrgemal tasemel salastatud teabekandja säilitamiseks kasutatava seifi luku varuvõti ja luku kood.
+- 16) selle isiku määramine, kellele tuleb anda hoiule konfidentsiaalsel ja kõrgemal tasemel salastatud teabekandja säilitamiseks kasutatava seifi luku varuvõti ja luku kood;
 
-(2) Lisaks lõikes 1 nimetatutele võib riigisaladuse kaitse juhendis sätestada näiteks:
+- 17) selle riigisaladuseks oleva teabe salastatuse taseme määramise kord, mida võib käesoleva määruse kohaselt salastada mitmel tasemel.
+
+(2) Lisaks lõikes 1 nimetatutele võib salastatud teabe kaitse juhendis sätestada näiteks:
 
 - 1) töötleva üksuse piires salastatud teabekandjate vastuvõtmise ja edastamise korra (turvaala piires, administratiivala kaudu);
 
@@ -46,8 +48,8 @@
 
 - 5) turvaalale iseseisva sissepääsuõigusega isikute sissepääsuloa erisused võrreldes samas töötlevas üksuses töötavate isikutega;
 
-- 6) külalise turvaalale lubamise erisused võrreldes samas töötlevas üksuses töötavate isikutega;
+- 6) külalise turvaalale lubamise erisused võrreldes samas töötlevas üksuses töötavate isikutega.
 
-- 7) riigisaladuse töötlussüsteemi turvanõuete rakendamise juhendi kehtestamine.
+- 7) [Kehtetu]
 
-(3) Riigisaladuse kaitse juhendi osa, mis peab olema salastatud, kehtestatakse juhendi lisana või eraldi dokumendina.
+(3) Salastatud teabe kaitse juhendi osa, mis peab olema salastatud, kehtestatakse juhendi lisana või eraldi dokumendina.

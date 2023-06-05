@@ -1,5 +1,3 @@
-# § 95. Administratiivala kaudu edastavad isikud
+# § 95. Administratiivala kaudu vedav kuller
 
-(1) Salastatud teabekandjat võib administratiivala kaudu edastada isiklikult, registripidaja või kulleriga.
-
-(2) [Kehtetu]
+Salastatud teabekandjat võib administratiivala kaudu ühelt turvaalalt teisele vedada üks kuller.

@@ -1,3 +1,5 @@
-# § 79. Piiratud tasemel salastatud teabekandja säilitamiseks kasutatava kapi või sahtli võti
+# § 79. Piiratud tasemel salastatud teabekandja säilitamiseks kasutatava seifi, kapi või sahtli võti või lukukood
 
-Piiratud tasemel salastatud teabekandja säilitamiseks kasutatava kapi või sahtli võtit tuleb hoida nii, et see oleks kaitstud kõrvaliste isikute kätte sattumise eest.
+(1) Piiratud tasemel salastatud teabekandja säilitamiseks kasutatava seifi, kapi või sahtli võtit või lukukoodi tuleb hoida nii, et see on kaitstud kõrvaliste isikute kätte sattumise eest.
+
+(2) Piiratud tasemel salastatud teabekandja säilitamiseks kasutatava seifi lukukoodi muutmisel lähtutakse § 75 lõike 3 punktidest 1–3.

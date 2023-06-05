@@ -1,3 +1,3 @@
-# § 96. Edastamise üldnõuete välistamine administratiivala kaudu edastamisel
+# § 96. Vedamise üldnõuete kohaldamine administratiivala kaudu vedamisel
 
-Teabekandja edastamisele ühelt turvaalalt teisele ei kohaldata § 88 ja 92.
+Kui teabekandja veetakse ühelt turvaalalt teisele administratiivala kaudu, ei kohaldata §-e 88 ja 92.

@@ -1,5 +1,3 @@
-# § 58. Lisamärgistus turvameetmete ja juurdepääsuõigust omavate isikute kohta
+# § 58. Lisamärgistus turvameetmete ja teadmisvajadusega isikute kohta
 
-(1) Kui teabekandja märgistatakse lisatähisega täiendavate turvameetmete või teabekandjale juurdepääsu õigust omavate isikute ringi kohta, tehakse vastav märge salastamisaluse märke juurde.
-
-(2) Salastatud krüptomaterjalidele tehakse lisamärge «KRÜPTO».
+Salastatud teabekandjale võib märgistuse juurde või muule selgelt nähtavale kohale teha lisamärke lisaturvameetmete või teabekandja suhtes teadmisvajadust omava isiku nime või ametikoha kohta.
