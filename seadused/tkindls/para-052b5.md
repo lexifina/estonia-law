@@ -1,0 +1,5 @@
+# § 52⁵. Töötuskindlustushüvitise saamise perioodi pikendamise erisus
+
+(1) Kui töötuskindlustushüvitise määramise otsus tehakse pärast 2023. aasta 29. juunit, kuid kindlustatu on esitanud avalduse töötuskindlustushüvitise taotlemiseks enne seda ja tema töötuskindlustushüvitise saamise periood algab enne 2023. aasta 30. juunit, määratakse töötuskindlustushüvitis perioodiks, mis on sätestatud käesoleva seaduse enne 2023. aasta 30. juunit kehtinud redaktsioonis.
+
+(2) Kindlustatul, kellele on määratud töötuskindlustushüvitis käesoleva seaduse enne 2023. aasta 30. juunit kehtinud redaktsioonis sätestatud perioodiks ning kelle töötuskindlustushüvitise saamise periood lõpeb pärast 2023. aasta 30. juunit, pikeneb töötuskindlustushüvitise saamise periood 60 kalendripäeva võrra, kui kindlustatu on hüvitise saamise perioodi lõppemise päevale järgneval päeval töötuna arvel ja tema hüvitise saamise perioodi lõppemise päevale eelnenud üle-eelmise kalendrikuu viimase päeva seisuga on registreeritud töötute arv võrdne või suurem kui eelnimetatud kalendrikuule eelnenud 36 kuu registreeritud töötute arvu keskmise ja arvu 1,2 korrutis.

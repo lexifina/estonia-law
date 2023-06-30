@@ -1,6 +1,6 @@
 # § 13. Töötuskindlustushüvitise maksmise lõpetamine
 
-(1) Töötuskindlustushüvitise maksmine lõpetatakse enne käesoleva seaduse § 8 lõike 1 punktides 1–3 nimetatud perioodi lõppemist:
+(1) Töötuskindlustushüvitise maksmine lõpetatakse enne käesoleva seaduse § 8 lõigetes 1–1⁴ nimetatud perioodi lõppemist:
 
 - 1) töötuna arveloleku lõpetamise päevale järgnevast päevast arvates, kui kindlustatu töötuna arvelolek lõpetatakse tööturuteenuste ja -toetuste seaduse § 7 lõike 1 punktide 1, 3 ja 7–12 alusel;
 
