@@ -15,3 +15,7 @@
 (3) Põhjendatud taotluse esitamise korral maksab töötukassa töövõimetoetust sügava puudega isikule, kellel on liikumistakistus või kes elab hajaasustusalal ja kellele pangateenus on raskesti kättesaadav, oma kulul kojukandega.
 
 (4) Kui isik on olnud vahi all, kuid ta mõisteti õigeks, makstakse töövõimetoetus vahi all viibimise aja eest tagantjärele.
+
+(5) Kui isikule kojukandena makstav töövõimetoetus või arvelduskontole kantud töövõimetoetus laekub töötukassale tagasi kahel järjestikusel kuul, peatatakse töövõimetoetuse maksmine teisele kuule järgnevast kuust arvates. Pärast puuduolevate andmete esitamist makstakse töövõimetoetus tagantjärele välja.
+
+(6) Kui isik ei esita töötukassale andmeid välisriigi sissetulekute kohta, peatatakse töövõimetoetuse maksmine alates esimesest kuust, mille kohta toetuse väljamaksmiseks vajalikud andmed puuduvad. Pärast puuduolevate andmete esitamist makstakse töövõimetoetus tagantjärele välja.

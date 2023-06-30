@@ -8,7 +8,9 @@
 
 - 2) töötuskindlustushüvitise määramise või määramata jätmise alused ning määramata jätmise põhjendused;
 
-- 3) töötuskindlustushüvitise määramise korral selle maksmise periood vastavalt käesoleva seaduse § 8 lõikele 1 ja töötuskindlustushüvitise suurus;
+- 3) töötuskindlustushüvitise määramise korral selle maksmise periood ja töötuskindlustushüvitise suurus;
+
+- 3¹) kõrvaltingimus, mille kohaselt pikeneb kindlustatu töötuskindlustushüvitise saamise periood käesoleva seaduse § 8 lõigetes 1¹–1⁴ nimetatud tingimuste täitumisel;
 
 - 4) töötuskindlustushüvitise suuruse muutumine vastavalt käesoleva seaduse § 9 lõike 4 punktile 2;
 

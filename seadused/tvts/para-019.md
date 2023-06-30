@@ -24,7 +24,9 @@
 
 - 4) kui ta ei vasta käesoleva seaduse § 2 lõigetes 1 ja 2 sätestatud tingimustele – mittevastavuse kindlakstegemise päevast arvates;
 
-- 5) kui tema töövõimet hinnatakse osalise või puuduva töövõime kestuse ajal, välja arvatud juhul, kui töövõimetoetuse taotlus esitati käesoleva seaduse § 8 lõikes 3 sätestatud tähtaja jooksul – korduva töövõime hindamise ja sellega seotud töövõimetoetuse perioodi alguse päevast arvates.
+- 5) kui tema töövõimet hinnatakse osalise või puuduva töövõime kestuse ajal, välja arvatud juhul, kui töövõimetoetuse taotlus esitati käesoleva seaduse § 8 lõikes 3 sätestatud tähtaja jooksul – korduva töövõime hindamise ja sellega seotud töövõimetoetuse perioodi alguse päevast arvates;
+
+- 6) käesoleva seaduse § 17 lõigetes 5 ja 6 sätestatud juhtudel, kui ta ei ole esitanud andmeid 12 järjestikuse kalendrikuu kohta – 12 kalendrikuu täitumisele järgnevast päevast arvates.
 
 (4) Töötukassa teeb toetuse maksmise lõpetamise otsuse käesoleva paragrahvi lõike 3 punktis 1, 2, 4 või 5 sätestatud juhul 15 tööpäeva jooksul selle aluseks olevast asjaolust teadasaamise päevast arvates.
 
