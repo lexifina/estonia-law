@@ -2,11 +2,11 @@
 
 (1) ADS-i infosüsteemile esitavad andmeid:
 
-- 1) Maa-amet katastriüksuste kohta;
+- 1) Maa-amet katastriüksuste ja kohanimede kohta;
 
-- 2) Majandus- ja Kommunikatsiooniministeerium hoonete ja hooneosade kohta;
+- 2) Kliimaministeerium hoonete ja hooneosade kohta;
 
-- 3) Rahandusministeerium kohanimede kohta;
+- 3) [Kehtetu]
 
 - 4) linna- või vallavalitsused koha-aadresside määramise, muutmise ja kehtetuks tunnistamise kohta.
 

@@ -8,20 +8,18 @@ Valitsemisalade korraldamiseks on moodustatud järgmised ministeeriumid:
 
 - 3) Kaitseministeerium;
 
-- 4) Keskkonnaministeerium;
+- 4) Kliimaministeerium;
 
 - 5) Kultuuriministeerium;
 
 - 6) Majandus- ja Kommunikatsiooniministeerium;
 
-- 7) Maaeluministeerium;
+- 7) Rahandusministeerium;
 
-- 8) Rahandusministeerium;
+- 8) Regionaal- ja Põllumajandusministeerium;
 
 - 9) Siseministeerium;
 
 - 10) Sotsiaalministeerium;
 
-- 11) [Kehtetu]
-
-- 12) Välisministeerium.
+- 11) Välisministeerium.

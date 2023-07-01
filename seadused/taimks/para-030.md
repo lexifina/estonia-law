@@ -2,7 +2,7 @@
 
 (1) Taimetervise registri asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Taimetervise registri vastutav töötleja on Maaeluministeerium. Volitatud töötleja määratakse registri põhimääruses.
+(2) Taimetervise registri vastutav töötleja on Regionaal- ja Põllumajandusministeerium. Volitatud töötleja määratakse registri põhimääruses.
 
 (3) Taimetervise registri eesmärk on tagada taimetervise kaitse ja tõhus järelevalve taimetervisenõuete täitmise üle.
 

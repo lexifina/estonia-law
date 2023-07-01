@@ -10,7 +10,7 @@
 
 (5) Maandamiskavas kavandatud asjakohaste meetmete rakendamise vajadust võetakse arvesse veemajanduskava, maaparandushoiukava, planeeringute ning hädaolukorra riskianalüüside ja plaanide koostamisel.
 
-(6) Maandamiskava koostamist korraldab Keskkonnaministeerium koostöös Maaeluministeeriumi, Rahandusministeeriumi, Siseministeeriumi ja teiste asjasse puutuvate ministeeriumidega. Keskkonnaministeerium kaasab töösse kohaliku omavalitsuse üksused.
+(6) Maandamiskava koostamist korraldab Kliimaministeerium koostöös Regionaal- ja Põllumajandusministeeriumi, Siseministeeriumi ja teiste asjasse puutuvate ministeeriumidega. Kliimaministeerium kaasab töösse kohaliku omavalitsuse üksused.
 
 (7) Maandamiskava koostamisele, ajakohastamisele ja avaldamisele kohaldatakse käesoleva seaduse 2. peatüki 3. jao 3. jaotises veemajanduskava kohta sätestatut, arvestades käesolevas jaos sätestatud erisusi.
 

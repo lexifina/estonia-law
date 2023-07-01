@@ -20,6 +20,6 @@
 
 (6) Valdkonna eest vastutav minister kehtestab tagatisraha märgid, mida on kohustatud kasutama pakendiettevõtjad, kes on oma kohustused taaskasutusorganisatsioonile üle andnud, arvestades taaskasutusorganisatsiooni ettepanekut.
 
-(7) Pakendiettevõtja, kes ei ole oma kohustusi taaskasutusorganisatsioonile üle andnud ja laseb turule tagatisrahaga pakendi, on kohustatud kirjalikult teavitama oma märgistusest Keskkonnaministeeriumi enne tagatisrahaga pakendi turule laskmist.
+(7) Pakendiettevõtja, kes ei ole oma kohustusi taaskasutusorganisatsioonile üle andnud ja laseb turule tagatisrahaga pakendi, on kohustatud kirjalikult teavitama oma märgistusest Kliimaministeeriumi enne tagatisrahaga pakendi turule laskmist.
 
 (8) Kui pakendil, millele on kehtestatud tagatisraha, tagatisraha märk muutub, siis pakendiettevõtja, kes müüb pakendatud kaupa lõppkasutajale või tarbijale, lõpetab seni kehtinud märgiga pakendi müügi uue märgi kehtestamisest 12 kuu möödumisel.

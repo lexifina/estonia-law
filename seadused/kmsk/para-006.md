@@ -1,6 +1,6 @@
 # § 6.
 
-Majandus- ja Kommunikatsiooniministeerium kavandab ja viib ellu merenduse arengu ja meresõidu ohutuse poliitikat.
+Kliimaministeerium kavandab ja viib ellu merenduse arengu ja meresõidu ohutuse poliitikat.
 
 (1) [Kehtetu]
 

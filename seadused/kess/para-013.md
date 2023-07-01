@@ -1,6 +1,6 @@
 # § 13. Keskkonnaseire andmete hoidmine, kasutamine, avaldamine ja säilitamine
 
-(1) Keskkonnaseire andmeid hoitakse ja avaldatakse keskkonnaseire andmekogus ja muus Keskkonnaministeeriumi haldusala infosüsteemis.
+(1) Keskkonnaseire andmeid hoitakse ja avaldatakse keskkonnaseire andmekogus ja muus Kliimaministeeriumi haldusala infosüsteemis.
 
 (1¹) Keskkonnaseire andmekogu on riigi infosüsteemi kuuluv andmekogu, mille eesmärk on käesoleva seaduse alusel kogutavate keskkonnaseire andmete hõive, säilitamine ja kättesaadavuse tagamine.
 

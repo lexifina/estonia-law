@@ -2,7 +2,7 @@
 
 (1) Elektroonilise mereinfosüsteemi eesmärk on hõlbustada meretranspordiga seonduva informatsiooni edastamist, kogumist ja säilitamist.
 
-(2) Elektroonilise mereinfosüsteemi vastutav töötleja on Majandus- ja Kommunikatsiooniministeerium.
+(2) Elektroonilise mereinfosüsteemi vastutav töötleja on Kliimaministeerium.
 
 (3) Elektroonilisse mereinfosüsteemi kantakse välislepingus, Euroopa Liidu õigusaktis, seaduses või selle alusel antud õigusaktis sätestatud juhtudel:
 

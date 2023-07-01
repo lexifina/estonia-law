@@ -8,7 +8,7 @@
 
 - 3) maavara majanduslikult otstarbekas ja säästlik kasutamine.
 
-(2) Keskkonnaministeerium või valdkonna eest vastutava ministri volitatud asutus võib lubada maapõue seisundit ja kasutamist mõjutavat tegevust üksnes juhul, kui kavandatav tegevus:
+(2) Kliimaministeerium või Vabariigi Valitsuse volitatud asutus võib lubada maapõue seisundit ja kasutamist mõjutavat tegevust üksnes juhul, kui kavandatav tegevus:
 
 - 1) ei halvenda maavara kaevandamisväärsena säilimise või maavarale juurdepääsu olemasolevat olukorda;
 
@@ -16,13 +16,13 @@
 
 - 3) halvendab maavara kaevandamisväärsena säilimise või maavarale juurdepääsu olemasolevat olukorda, kuid tegemist on ülekaaluka avaliku huviga ehitisega, sealhulgas tehnovõrgu, rajatise või ehitusseadustiku tähenduses riigikaitselise ehitise (edaspidi riigikaitseline ehitis) ehitamisega, mille jaoks ei ole mõistlikku alternatiivset asukohta, või tegemist on elektrituruseaduse tähenduses taastuvat energiaallikat kasutava elektrienergia tootmisseadme ja seonduva taristu (edaspidi taastuvenergia ehitis) ehitamisega.
 
-(2¹) Keskkonnaministeerium või valdkonna eest vastutava ministri volitatud asutus võib lubada taastuvenergia ehitise ehitamist:
+(2¹) Kliimaministeerium või Vabariigi Valitsuse volitatud asutus võib lubada taastuvenergia ehitise ehitamist:
 
 - 1) turbamaardla alal, mis ei ole kantud kaevandamiseks sobivate turbaalade nimekirja ja mille kohta ei ole kehtivat kaevandamisluba ega geoloogilise uuringu luba ning ei ole esitatud kaevandamisloa ega geoloogilise uuringu loa taotlust;
 
 - 2) savi-, järvemuda-, järvelubja-, meremuda- ja põlevkivimaardla alal, mille kohta ei ole kehtivat kaevandamisluba ega geoloogilise uuringu luba ning ei ole esitatud selle maavara kaevandamisloa ega geoloogilise uuringu loa taotlust, tähtajaliselt kuni 35 aastaks;
 
-- 3) muude maavarade maardla alal, mille kohta ei ole kehtivat kaevandamisluba ega geoloogilise uuringu luba ning ei ole esitatud selle maavara kaevandamisloa ega geoloogilise uuringu loa taotlust ning kui tegevusega on nõustunud Majandus- ja Kommunikatsiooniministeerium, tähtajaliselt kuni 35 aastaks.
+- 3) muude maavarade maardla alal, mille kohta ei ole kehtivat kaevandamisluba ega geoloogilise uuringu luba ning ei ole esitatud selle maavara kaevandamisloa ega geoloogilise uuringu loa taotlust ning kui tegevusega on nõustunud Kliimaministeerium, juhul kui ta ei ole käesolevas lõikes sätestatud loa andjaks, tähtajaliselt kuni 35 aastaks.
 
 (3) Mäeeraldisest ei tohi välja jätta maavara, mille kaevandamine ei ole edaspidi majanduslikult või tehnoloogiliselt põhjendatud.
 

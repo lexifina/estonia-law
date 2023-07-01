@@ -30,6 +30,6 @@
 
 (14) Käesoleva paragrahvi lõikes 13 nimetatud teate esitamise aja, korra ning edastatavate andmete nimistu kehtestab valdkonna eest vastutav minister määrusega.
 
-(15) Käesoleva paragrahvi lõigetes 1 ja 3–8 nimetatud andmete arvestust korraldab Põllumajandus- ja Toiduamet ning lõigetes 2 ja 3 nimetatud andmete arvestust korraldab Keskkonnaministeerium.
+(15) Käesoleva paragrahvi lõigetes 1 ja 3–8 nimetatud andmete arvestust korraldab Põllumajandus- ja Toiduamet ning lõigetes 2 ja 3 nimetatud andmete arvestust korraldab Regionaal- ja Põllumajandusministeerium.
 
 (16) Komisjoni rakendusmääruse (EÜ) nr 404/2011 artikli 49 lõikes 3 nimetatud ümberarvestustegurid kehtestab valdkonna eest vastutav minister määrusega.

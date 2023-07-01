@@ -56,7 +56,7 @@
 
 (6) Süsteemihaldur lähtub bilansilepingu tüüptingimusi välja töötades ja bilansienergia hinda kujundades võrdse kohtlemise ja läbipaistvuse põhimõttest.
 
-(7) Süsteemihaldur koostab ja esitab Euroopa Komisjonile, Majandus- ja Kommunikatsiooniministeeriumile ning Konkurentsiametile aruande, milles käsitletakse:
+(7) Süsteemihaldur koostab ja esitab Euroopa Komisjonile, Kliimaministeeriumile ning Konkurentsiametile aruande, milles käsitletakse:
 
 - 1) elektrienergia pakkumise ja nõudluse prognoosi järgmise viie aasta kohta;
 

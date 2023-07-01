@@ -44,7 +44,7 @@
 
 (12¹) Elektrienergia aktsiisimäär energia aktsiisivabastuse luba omavale elektrointensiivsele ettevõtjale on 0,5 eurot ühe megavatt-tunni elektrienergia kohta (edaspidi elektrienergia soodusaktsiisimäär).
 
-(12²) Elektrienergia soodusaktsiisimäär on riigiabi komisjoni määruse (EL) nr 651/2014 artikli 44 tähenduses ning selle andmisel järgitakse nimetatud määruses ja konkurentsiseaduse §-s 34² sätestatut. Riigiabiga seotud andmed on avalik teave. Majandus- ja Kommunikatsiooniministeerium esitab riigiabi ja vähese tähtsusega abi registrile andmed elektrointensiivsele ettevõtjale antud riigiabi kohta vastavalt konkurentsiseaduse § 49² lõikele 3.
+(12²) Elektrienergia soodusaktsiisimäär on riigiabi komisjoni määruse (EL) nr 651/2014 artikli 44 tähenduses ning selle andmisel järgitakse nimetatud määruses ja konkurentsiseaduse §-s 34² sätestatut. Riigiabiga seotud andmed on avalik teave. Kliimaministeerium esitab riigiabi ja vähese tähtsusega abi registrile andmed elektrointensiivsele ettevõtjale antud riigiabi kohta vastavalt konkurentsiseaduse § 49² lõikele 3.
 
 (13) Käesoleva seaduse § 20 punktis 1 nimetatud kütusesarnase toote või kütusesarnase toote, mille KNi esimesed kuus numbrit või kaheksa numbrit on 2707 10, 2707 20, 2707 30, 2707 50, 2710 12 11–2710 12 25, 2710 12 90, 2710 20 90, 2902 20 00, 2902 30 00, 2902 41 00, 2902 42 00, 2902 43 00 või 2902 44 00, aktsiisimäär on 563 eurot 1000 liitri kütusesarnase toote kohta.
 

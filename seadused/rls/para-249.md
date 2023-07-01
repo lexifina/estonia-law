@@ -1,3 +1,3 @@
 # § 249. Väetise nõuetekohasuse järelevalvetoimingud
 
-Majandustegevusteate alusel väetiseregistrisse kantud väetise nõuetekohasuse järelevalvetoimingute eest tasutakse riigilõivu 10 eurot kuni 25-kilogrammisesse või 25-liitrisesse pakendisse pakendatud ning 160 eurot üle 25-kilogrammisesse või 25-liitrisesse pakendisse pakendatud ja pakendamata väetise käitlemisega alustamise aastal majandustegevusteate esitamisel ning igal sellele järgneval kalendriaastal kuni sama väetise käitlemise lõpetamiseni. Kui väetist turustatakse erineva suurusega pakendites, tasutakse riigilõiv suurimast pakendist lähtudes.
+[Kehtetu]

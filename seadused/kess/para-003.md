@@ -6,4 +6,4 @@
 
 (3) Riiklikku keskkonnaseiret rahastatakse riigieelarvest või rahvusvaheliste programmide eelarvest.
 
-(4) Riiklikku keskkonnaseiret korraldab ja koordineerib Keskkonnaministeerium.
+(4) Riiklikku keskkonnaseiret korraldab ja koordineerib Kliimaministeerium.

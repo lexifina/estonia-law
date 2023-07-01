@@ -14,6 +14,6 @@
 
 - 4) kauba sisse- ja väljaveo keelu korral Maksu- ja Tolliamet;
 
-- 5) muu kui finants- ja kaubaga seotud teenuse osutamise keelu korral Majandus- ja Kommunikatsiooniministeerium.
+- 5) muu kui finants- ja kaubaga seotud teenuse osutamise keelu korral Majandus- ja Kommunikatsiooniministeerium, Kliimaministeerium või Regionaal- ja Põllumajandusministeerium vastavalt oma valitsemisala vastutusvaldkonnale.
 
 (4) Kui pädevat asutust ei ole õigusaktide alusel võimalik kindlaks määrata, määratakse pädev asutus Välisministeeriumi ettepanekul Vabariigi Valitsuse korralduse või määrusega.

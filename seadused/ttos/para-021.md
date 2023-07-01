@@ -1,6 +1,6 @@
 # § 21. Töökeskkonna Nõukoda
 
-(1) Töökeskkonna Nõukoda on Sotsiaalministeeriumi juures asuv valitsusasutuste ning tööandjate ja töötajate keskliitude töötervishoiu ja tööohutuse asjatundjatest koosnev nõuandekogu töökeskkonna küsimustes.
+(1) Töökeskkonna Nõukoda on Majandus- ja Kommunikatsiooniministeeriumi juures asuv valitsusasutuste ning tööandjate ja töötajate keskliitude töötervishoiu ja tööohutuse asjatundjatest koosnev nõuandekogu töökeskkonna küsimustes.
 
 (2) Nõukoja põhiülesanne on teha ettepanekuid ja avaldada arvamust töökeskkonnapoliitika väljatöötamiseks ja rakendamiseks.
 

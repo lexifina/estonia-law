@@ -8,6 +8,6 @@
 
 - 2) olla jätnud täitmata Euroopa Komisjoni otsuse alusel ebaseaduslikuks ja siseturuga kokkusobimatuks tunnistatud riigiabi tagasimaksmise kohustust.
 
-(3) Majandus- ja Kommunikatsiooniministeerium või tema volitatud asutus arvutab Maksu- ja Tolliameti edastatud vajalikest andmetest lähtudes riigiabi suuruse ning kannab andmed konkurentsiseaduse §-s 49² sätestatud riigiabi ja vähese tähtsusega abi registrisse, samuti teostab järelevalvet käesoleva paragrahvi lõikes 1 nimetatud riigiabi reeglitele vastavuse üle.
+(3) Kliimaministeerium või tema volitatud asutus arvutab Maksu- ja Tolliameti edastatud vajalikest andmetest lähtudes riigiabi suuruse ning kannab andmed konkurentsiseaduse §-s 49² sätestatud riigiabi ja vähese tähtsusega abi registrisse, samuti teostab järelevalvet käesoleva paragrahvi lõikes 1 nimetatud riigiabi reeglitele vastavuse üle.
 
 (4) Riigiabi korda rakendatakse seni, kuni käesoleva paragrahvi lõigetes 1 ja 2 ning tulumaksuseaduse § 13 lõigetes 5 ja 6 nimetatud tingimused on täidetud, kuid mitte kauem kui Euroopa Komisjoni asjakohase riigiabi andmist lubava otsuse kehtivuse lõpuni. Riigiabi rakendamise nõuete täitmata jätmise korral on õigus uuesti riigiabi rakendada pärast Euroopa Komisjoni asjakohase riigiabi andmist lubava otsuse kehtivuse lõppu, eeldusel et Euroopa Komisjon on andnud uue riigiabi loa ning riigiabi rakendamise tingimused on täidetud.

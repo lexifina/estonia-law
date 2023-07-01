@@ -1,31 +1,11 @@
 # § 63. Majandus- ja Kommunikatsiooniministeeriumi valitsemisala
 
-(1) Majandus- ja Kommunikatsiooniministeeriumi valitsemisalas on riigi majanduspoliitika ja majanduse arengukavade väljatöötamine ning elluviimine tööstuse, kaubanduse, energeetika, maapõueressursside, elamumajanduse, ehituse, transpordi (sealhulgas transpordi infrastruktuur, veondus, transiit, logistika ja ühistransport), liikluskorralduse (sealhulgas liiklus raudteel, maanteedel ja tänavatel, vee- ja õhuteedel), liiklusohutuse suurendamise ja liiklusvahendite keskkonnakahjulikkuse vähendamise, informaatika, telekommunikatsiooni, postside ja turismi valdkonnas; meediateenuste osutamise riiklik korraldamine ja riiklik järelevalve meediateenuste osutamise üle; riigi infosüsteemide arendamise koordineerimine; tehnoloogiline arendustegevus ja innovatsioon; geoloogiline kaardistamine ja riikliku geoloogilise kompetentsi tagamine; metroloogia, standardiseerimise, sertifitseerimise, akrediteerimise, tegevuslubade, registrite, tarbijakaitse, ekspordiarengu ja kaubanduse kaitsemeetmete korraldamine; ettevõtluse regionaalse arengu ja investeeringute alased küsimused; riigi tegevusvaru haldamine ning vastavate õigusaktide eelnõude koostamine.
+(1) Majandus- ja Kommunikatsiooniministeeriumi valitsemisalas on riigi majandus-, ettevõtlus-, digiühiskonna-, tööhõive- ja tööturupoliitika kavandamine ja elluviimine; ettevõtete teadus- ja arendustegevuse ning innovatsiooni toetamine ja korraldamine; reaalajamajanduse, tööstuse, kosmose ja turismi valdkonna arendamine; ekspordi arendamine ja investeeringute kaasamise toetamine, sealhulgas välisinvesteeringute usaldusväärsuse tagamine; metroloogia, standardiseerimise, sertifitseerimise, akrediteerimise, tegevuslubade, registrite, tarbijakaitse, toote- ja tööstusohutuse, kaubanduse ja kaubanduse kaitsemeetmete korraldamine, riigi tegevusvaru haldamine, ohutusjuurdluse korraldamine; digiarengu ja küberturvalisuse üleriigiline korraldamine ja järelevalve, ettevõtetele ja kodanikele osutatavate piiriüleste avalike teenuste arendamise ja nendest teavitamise koordineerimine, riigi infosüsteemide arendamise koordineerimine, telekommunikatsiooni korraldamine, meediateenuste riiklik järelevalve; töösuhete ja töökeskkonna korraldamine ning võrdse kohtlemise ja soolise võrdõiguslikkuse edendamine ja koordineerimine ning vastavate õigusaktide eelnõude koostamine.
 
-(2) Majandus- ja Kommunikatsiooniministeeriumi valitsemisalas on järgmised ametid:
+(2) Majandus- ja Kommunikatsiooniministeeriumi valitsemisalas on järgmised ametid ja inspektsioonid:
 
-- 1) [Kehtetu]
+- 1) Riigi Infosüsteemi Amet;
 
-- 2) [Kehtetu]
+- 2) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
-- 3) Transpordiamet;
-
-- 4) [Kehtetu]
-
-- 5) [Kehtetu]
-
-- 6) [Kehtetu]
-
-- 7) Tarbijakaitse ja Tehnilise Järelevalve Amet;
-
-- 8) [Kehtetu]
-
-- 9) [Kehtetu]
-
-- 10) [Kehtetu]
-
-- 11) [Kehtetu]
-
-- 12) Riigi Infosüsteemi Amet.
-
-(3) [Kehtetu]
+- 3) Tööinspektsioon.

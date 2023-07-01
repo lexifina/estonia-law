@@ -12,6 +12,8 @@
 
 (5) Konkurssi ei korraldata, kui ametnik viiakse üle vastavalt käesoleva seaduse § 98 lõike 1 punktidele 1–3.
 
+(5¹) Ministeeriumi asekantsleri ja Riigikantselei direktori ametikoha täitmiseks ei korraldata konkurssi, kui asekantsler või Riigikantselei direktor viiakse teisele ametikohale üle vastavalt käesoleva seaduse § 98 lõike 1 punktile 1.
+
 (6) Käesoleva paragrahvi lõigetes 2–5 ja 9 sätestatu ei laiene riigisekretäri, ministeeriumi kantsleri, asekantsleri, Riigikantselei direktori, ameti ja inspektsiooni peadirektori ega teiste käesoleva seaduse § 10 lõike 2 alusel kehtestatud Vabariigi Valitsuse määruses nimetatud valitsusasutuste juhtide vaba ametikoha täitmisele.
 
 (7) Konkurssi ei korraldata, kui puuduva ametniku ülesanded antakse üle teisele ametnikule vastavalt käesoleva seaduse §-le 57. Käesoleva paragrahvi lõikes 6 nimetatud puuduva ametniku asendamine käesoleva seaduse § 57 kohaselt ei tohi kesta üle kuue kuu aastas.

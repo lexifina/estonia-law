@@ -28,9 +28,9 @@
 
 (3) Kaitstavat loodusobjekti sisaldava kinnisasja riigi poolt omandamise ja ettepanekute menetlemise korra ning kriteeriumid, mille alusel loetakse ala kaitsekord kinnisasja sihtotstarbelist kasutamist oluliselt piiravaks, samuti kinnisasja väärtuse määramise korra ja alused, kehtestab Vabariigi Valitsus määrusega.
 
-(4) Kinnisasja omandamine otsustatakse omandamiseks tehtud avalduste laekumise järjekorras, kui ei esine mõjuvaid põhjusi menetluse pikendamiseks. Mõjuva põhjuse esinemisel lahendatakse avaldus pärast mõjuva põhjuse äralangemist. Andmed omandamise avalduste laekumise järjekorra kohta avaldatakse Keskkonnaministeeriumi veebilehel.
+(4) Kinnisasja omandamine otsustatakse omandamiseks tehtud avalduste laekumise järjekorras, kui ei esine mõjuvaid põhjusi menetluse pikendamiseks. Mõjuva põhjuse esinemisel lahendatakse avaldus pärast mõjuva põhjuse äralangemist. Andmed omandamise avalduste laekumise järjekorra kohta avaldatakse Kliimaministeeriumi veebilehel.
 
-(5) Kui kinnisasi, mille kohta on keskkonnaminister teinud omandamise algatamise otsuse, on koormatud hüpoteegiga Eesti Vabariigi kasuks, on kinnisasja omanikul õigus taotleda hüpoteegipidajalt maksegraafikujärgsete maksete tasumise peatamist. Kui kinnisasja omanikul on tekkinud võlgnevus hüpoteegimaksete tasumisel, on maksete tasumise peatamine lubatud juhul, kui enne maksete tasumise peatamist tekkinud võla tasumiseks on sõlmitud maksegraafik ja võlga tasutakse selle maksegraafiku alusel.
+(5) Kui kinnisasi, mille kohta on kliimaminister teinud omandamise algatamise otsuse, on koormatud hüpoteegiga Eesti Vabariigi kasuks, on kinnisasja omanikul õigus taotleda hüpoteegipidajalt maksegraafikujärgsete maksete tasumise peatamist. Kui kinnisasja omanikul on tekkinud võlgnevus hüpoteegimaksete tasumisel, on maksete tasumise peatamine lubatud juhul, kui enne maksete tasumise peatamist tekkinud võla tasumiseks on sõlmitud maksegraafik ja võlga tasutakse selle maksegraafiku alusel.
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud maksegraafikujärgsete maksete tasumise peatamine lõpeb kinnisasja riigile omandamise lepingu sõlmimisega, omandamisest keeldumise otsuse tegemisega või kinnisasja võõrandamisega kolmandale isikule.
 

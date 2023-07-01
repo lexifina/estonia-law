@@ -1,6 +1,6 @@
 # § 6. Akvatooriumi määramise taotlemine
 
-(1) Taotlus akvatooriumi määramiseks esitatakse Majandus- ja Kommunikatsiooniministeeriumile.
+(1) Taotlus akvatooriumi määramiseks esitatakse Kliimaministeeriumile.
 
 (2) Kohalikule omavalitsusüksusele kuuluval laevatataval siseveekogul asuva sadama akvatooriumi määramiseks esitatakse taotlus valla- või linnavalitsusele.
 

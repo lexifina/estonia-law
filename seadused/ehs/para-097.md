@@ -12,7 +12,7 @@
 
 (6) Linnas, alevis ja alevikus on teega külgneva maatüki omanik kohustatud korraldama sõidutee ja tema kinnisasja vahel asuva kõnnitee koristuse, sealhulgas lume ja libeduse tõrje, tasemel, mis võimaldab kõnniteel ohutult liigelda.
 
-(7) Riigiteid korrashoidev ettevõtja on hädaolukorra seaduse § 36 lõike 1 punktis 4 nimetatud elutähtsa teenuse osutaja.
+(7) Riigiteid korrashoidev ettevõtja on hädaolukorra seaduse § 36 lõike 1¹ punktis 4 nimetatud elutähtsa teenuse osutaja.
 
 (8) Kohalikke teid korrashoidev ettevõtja, kes tegutseb tiheasustusalal vähemalt 10 000 elanikuga kohaliku omavalitsuse üksuses, on hädaolukorra seaduse § 36 lõike 4 punktis 2 nimetatud elutähtsa teenuse osutaja.
 

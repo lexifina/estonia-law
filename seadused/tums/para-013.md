@@ -96,4 +96,4 @@
 
 (7) Riigiabi Euroopa Liidu toimimise lepingu artikli 107 lõike 1 tähenduses on laevapere liikme tasult arvutatud tulumaks. Riigiabi andmisel juhindutakse Euroopa Komisjoni meretranspordialase riigiabi suunistest (edaspidi merendusabi suunised) ja Euroopa Komisjoni asjakohasest riigiabi andmist lubavast otsusest. Riigiabi saaja on § 40 lõikes 1 nimetatud isik, kes vastab lõikes 5 ning § 52¹ lõike 3 punktides 4 ja 5 sätestatud tingimustele.
 
-(8) Majandus- ja Kommunikatsiooniministeerium või tema volitatud asutus arvutab Maksu- ja Tolliameti edastatud vajalikest andmetest lähtudes riigiabi suuruse ning kannab andmed konkurentsiseaduse §-s 49² sätestatud riigiabi ja vähese tähtsusega abi registrisse, samuti teostab järelevalvet käesoleva paragrahvi lõikes 7 nimetatud riigiabi reeglitele vastavuse üle.
+(8) Kliimaministeerium või tema volitatud asutus arvutab Maksu- ja Tolliameti edastatud vajalikest andmetest lähtudes riigiabi suuruse ning kannab andmed konkurentsiseaduse §-s 49² sätestatud riigiabi ja vähese tähtsusega abi registrisse, samuti teostab järelevalvet käesoleva paragrahvi lõikes 7 nimetatud riigiabi reeglitele vastavuse üle.

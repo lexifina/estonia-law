@@ -2,7 +2,7 @@
 
 (1) Kohaliku omavalitsuse üksuste volikogud peavad käesoleva seaduse § 6¹ lõikes 3 nimetatud koostööorganile maakonna arengu kavandamise ülesande andmise otsustama hiljemalt 2018. aasta 1. veebruaril.
 
-(1¹) Kui käesoleva seaduse § 6¹ lõigete 2 ja 3 kohaselt määratud koostööorgan ei täida enam sama paragrahvi lõikes 3 sätestatud nõudeid või on nimetatud uus koostööorgan, peavad valla- ja linnavalitsused koostööorgani tegevuse lõppemise ja koostööorgani muutmise otsustest andma Rahandusministeeriumile teada ning edastama ühiselt teatise koos kohaliku omavalitsuse üksuste volikogude vastavate otsustega jooksva aasta 1. augustiks. Uue koostööorgani kaudu saab käesoleva seaduse § 6¹ lõikes 1 nimetatud ülesandeid täitma hakata järgmise kalendriaasta algusest.
+(1¹) Kui käesoleva seaduse § 6¹ lõigete 2 ja 3 kohaselt määratud koostööorgan ei täida enam sama paragrahvi lõikes 3 sätestatud nõudeid või on nimetatud uus koostööorgan, peavad valla- ja linnavalitsused koostööorgani tegevuse lõppemise ja koostööorgani muutmise otsustest andma Regionaal- ja Põllumajandusministeeriumile teada ning edastama ühiselt teatise koos kohaliku omavalitsuse üksuste volikogude vastavate otsustega jooksva aasta 1. augustiks. Uue koostööorgani kaudu saab käesoleva seaduse § 6¹ lõikes 1 nimetatud ülesandeid täitma hakata järgmise kalendriaasta algusest.
 
 (1²) Käesoleva paragrahvi lõikes 1¹ nimetatud juhul täidab kalendriaasta lõpuni käesoleva seaduse § 6¹ lõikes 1 nimetatud ülesandeid senine koostööorgan.
 

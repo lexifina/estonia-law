@@ -32,7 +32,7 @@
 
 - 2) osalust valitseva ministeeriumi kantsler asjaomase riigi osalusega äriühingu nõukogu käsitleval arutelul;
 
-- 3) Majandus- ja Kommunikatsiooniministeeriumi kantsler Rahandusministeeriumi valitsemisel oleva riigi osalusega äriühingu nõukogu liikmeid või komitee töökorralduslikke küsimusi käsitleval arutelul.
+- 3) Kliimaministeeriumi kantsler Rahandusministeeriumi valitsemisel oleva riigi osalusega äriühingu nõukogu liikmeid või komitee töökorralduslikke küsimusi käsitleval arutelul.
 
 (7) Nimetamiskomitee esimehe valivad nimetamiskomitee liikmed käesoleva paragrahvi lõikes 4 nimetatud liikmete seast.
 

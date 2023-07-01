@@ -12,7 +12,7 @@
 
 (1²) Registri asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja määratakse registri põhimääruses.
+(2) Registri vastutav töötleja on Regionaal- ja Põllumajandusministeerium ja volitatud töötleja määratakse registri põhimääruses.
 
 (3) Registrisse kantud andmete õigsuse eest vastutab nende esitaja. Registrisse kantud andmete muutumise korral esitatakse viivitamata avaldus andmete muutmiseks.
 

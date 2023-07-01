@@ -24,4 +24,4 @@
 
 (11) Kui uuringuruum või selle teenindusala asub kinnismälestisel, muinsuskaitsealal või selle kaitsevööndis, saadab loa andja uuringuloa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks Muinsuskaitseametile, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
 
-(12) Loa andja saadab põlevkivi, fosforiidi või metallitoorme uuringuks vajaliku uuringuloa taotluse ning taotluse kohta antava haldusakti eelnõu kooskõlastamiseks ka Majandus- ja Kommunikatsiooniministeeriumile ning vajaduse korral teistele asjaomastele riigiasutustele, kes kooskõlastavad haldusakti eelnõu või keelduvad selle kooskõlastamisest 30 päeva jooksul taotluse ja taotluse kohta antava haldusakti eelnõu saamisest arvates.
+(12) [Kehtetu]

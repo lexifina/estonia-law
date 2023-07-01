@@ -4,6 +4,6 @@
 
 (2) Liiklusjärelevalve infosüsteemi kantud andmetel on informatiivne ja statistiline tähendus.
 
-(3) Liiklusjärelevalve infosüsteemi vastutav töötleja on Majandus- ja Kommunikatsiooniministeerium ja volitatud töötleja Transpordiamet.
+(3) Liiklusjärelevalve infosüsteemi vastutav töötleja on Kliimaministeerium.
 
 (4) Liiklusjärelevalve infosüsteemi põhimääruse kehtestab valdkonna eest vastutav minister määrusega.

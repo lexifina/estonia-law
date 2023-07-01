@@ -22,7 +22,7 @@
 
 - 7) käesoleva seaduse § 12¹ lõike 2 kohaselt üle antud kohustuste teenustasu hinna esitamine turule lastud pakendimassi tonni kohta, sealhulgas võimaluse korral eraldi eri liiki plasti ja muude materjalide kohta;
 
-- 8) vastavalt käesoleva seaduse § 12¹ lõikele 2 oma kohustused üle andnud pakendiettevõtjate ning pakendi ja pakendijäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavus Keskkonnaministeeriumile ja järelevalve õigust omavale isikule;
+- 8) vastavalt käesoleva seaduse § 12¹ lõikele 2 oma kohustused üle andnud pakendiettevõtjate ning pakendi ja pakendijäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavus Kliimaministeeriumile ja järelevalve õigust omavale isikule;
 
 - 9) taaskasutusorganisatsiooni kasumi reinvesteerimine taaskasutusorganisatsiooni tegevusse ning kasumi mittejaotamine liikmetele, osanikele või aktsionäridele;
 

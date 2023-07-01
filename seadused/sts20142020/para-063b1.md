@@ -1,8 +1,8 @@
 # § 63¹. Korraldusasutuse, ühise tehnilise sekretariaadi, auditeerimisasutuse ja riigi ametiasutuse ülesannete täitmine
 
-(1) Rahandusministeerium täidab ENI programmi elluviimisega seotud riigi ametiasutuse ülesandeid, mis on sätestatud komisjoni rakendusmääruse (EL) nr 897/2014 artikli 20 lõike 6 punktis a.
+(1) Regionaal- ja Põllumajandusministeerium täidab ENI programmi elluviimisega seotud riigi ametiasutuse ülesandeid, mis on sätestatud komisjoni rakendusmääruse (EL) nr 897/2014 artikli 20 lõike 6 punktis a.
 
-(1¹) Rahandusministeerium või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsusasutus täidab komisjoni rakendusmääruse (EL) nr 897/2014 artikli 20 lõigete 1 ja 2 ning artikli 27 tähenduses korraldusasutuse, ühise sekretariaadi ja auditeerimisasutuse ülesandeid, mis on sätestatud samas määruses, käesolevas seaduses ja selle alusel antud õigusaktides.
+(1¹) Regionaal- ja Põllumajandusministeerium või valdkonna eest vastutava ministri määratud Regionaal- ja Põllumajandusministeeriumi valitsusasutus täidab komisjoni rakendusmääruse (EL) nr 897/2014 artikli 20 lõigete 1 ja 2 ning artikli 27 tähenduses korraldusasutuse, ühise sekretariaadi ja auditeerimisasutuse ülesandeid, mis on sätestatud samas määruses, käesolevas seaduses ja selle alusel antud õigusaktides.
 
 (2) Korraldusasutus võib asuda täitma komisjoni rakendusmääruse (EL) nr 897/2014 artiklis 26 sätestatud korraldusasutuse ülesandeid, kui auditeerimisasutus on artikli 25 lõikes 2 sätestatud korras tunnistanud ENI programmi haldus- ja kontrolliprotseduurid nõuetele vastavaks.
 

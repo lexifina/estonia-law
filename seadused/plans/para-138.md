@@ -1,6 +1,6 @@
 # § 138. Detailplaneeringu heakskiitmine
 
-(1) Detailplaneering esitatakse heakskiitmiseks Rahandusministeeriumile. Koos detailplaneeringuga esitatakse avalikul väljapanekul kirjalikud arvamused, mida planeeringu koostamisel ei arvestatud, ja detailplaneeringu koostamise korraldaja põhjendatud seisukoht nende arvestamata jätmise kohta.
+(1) Detailplaneering esitatakse heakskiitmiseks Regionaal- ja Põllumajandusministeeriumile. Koos detailplaneeringuga esitatakse avalikul väljapanekul kirjalikud arvamused, mida planeeringu koostamisel ei arvestatud, ja detailplaneeringu koostamise korraldaja põhjendatud seisukoht nende arvestamata jätmise kohta.
 
 (2) Käesoleva paragrahvi lõiget 1 ei kohaldata, kui detailplaneering on koostatud kooskõlas üldplaneeringuga ja avalikul väljapanekul ei esitatud detailplaneeringu kohta ühtegi arvamust või kõik avalikul väljapanekul esitatud kirjalikud arvamused on arvesse võetud.
 

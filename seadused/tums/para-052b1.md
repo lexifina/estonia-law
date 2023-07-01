@@ -122,4 +122,4 @@
 
 - 3) 100% laevade puhul, mis on vanemad kui kümme aastat.
 
-(21) Majandus- ja Kommunikatsiooniministeerium või tema volitatud asutus arvutab Maksu- ja Tolliameti andmete alusel riigiabi suuruse ning kannab andmed konkurentsiseaduse §-s 49² sätestatud riigiabi ja vähese tähtsusega abi registrisse, samuti teostab järelevalvet käesoleva paragrahvi lõikes 2 nimetatud riigiabi reeglitele vastavuse üle.
+(21) Kliimaministeerium või tema volitatud asutus arvutab Maksu- ja Tolliameti andmete alusel riigiabi suuruse ning kannab andmed konkurentsiseaduse §-s 49² sätestatud riigiabi ja vähese tähtsusega abi registrisse, samuti teostab järelevalvet käesoleva paragrahvi lõikes 2 nimetatud riigiabi reeglitele vastavuse üle.

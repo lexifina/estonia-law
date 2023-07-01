@@ -2,9 +2,9 @@
 
 (1) Üldgeoloogilise uurimistöö aruanne ja geoloogilise uuringu aruanne esitatakse maavarade registri vastutavale töötlejale esimesel võimalusel pärast aruande valmimist, kuid hiljemalt 30 päeva pärast loa kehtivuse lõppemist.
 
-(2) Kui geoloogilise uuringu aruanne sisaldab ettepanekut käesoleva seaduse § 21 lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi kohta maavarade registri kande tegemiseks, esitatakse aruanne käesoleva paragrahvi lõikes 1 sätestatud tähtaja jooksul maavarade registri vastutavale töötlejale ja Keskkonnaministeeriumile.
+(2) Kui geoloogilise uuringu aruanne sisaldab ettepanekut käesoleva seaduse § 21 lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi kohta maavarade registri kande tegemiseks, esitatakse aruanne käesoleva paragrahvi lõikes 1 sätestatud tähtaja jooksul maavarade registri vastutavale töötlejale ja Kliimaministeeriumile.
 
-(3) Kui üldgeoloogiline uurimistöö, geoloogiline uuring, üldgeoloogilise uurimistöö või geoloogilise uuringu aruanne ei vasta käesolevas seaduses või selle alusel kehtestatud nõuetele, on maavarade registri vastutaval töötlejal ja Keskkonnaministeeriumil õigus nõuda aruande muutmist või selle koostamisel aluseks võetud andmete täiendamist. Sellekohane nõue tuleb esitada 30 päeva jooksul aruande saamisest arvates.
+(3) Kui üldgeoloogiline uurimistöö, geoloogiline uuring, üldgeoloogilise uurimistöö või geoloogilise uuringu aruanne ei vasta käesolevas seaduses või selle alusel kehtestatud nõuetele, on maavarade registri vastutaval töötlejal ja Kliimaministeeriumil õigus nõuda aruande muutmist või selle koostamisel aluseks võetud andmete täiendamist. Sellekohane nõue tuleb esitada 30 päeva jooksul aruande saamisest arvates.
 
 (4) Geoloogilise uuringu tegemisel saadud kivimmaterjali, puursüdamikke, proove ja muud geoloogilist teavet (edaspidi kogutud materjal) tuleb säilitada vähemalt 30 päeva geoloogilise uuringu aruandes esitatud ettepaneku kohta otsuse tegemisest arvates. Üldgeoloogilise uurimistöö korral, samuti juhul, kui geoloogilise uuringu aruandes esitatud ettepaneku alusel ei ole vaja teha muudatusi maavarade registris, tuleb säilitada kogutud materjali vähemalt 30 päeva üldgeoloogilise uurimistöö ja geoloogilise uuringu aruande maavarade registri vastutavale töötlejale esitamisest arvates.
 

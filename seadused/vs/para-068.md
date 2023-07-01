@@ -26,4 +26,4 @@
 
 (4) Põllumajandus- ja Toiduamet otsustab taotluse rahuldamise või rahuldamata jätmise kümne tööpäeva jooksul taotluse saamisest arvates.
 
-(5) Põllumajandus- ja Toiduamet esitab kümne tööpäeva jooksul taotluse rahuldamisest arvates maaeluministrile andmed Vabariigi Valitsuse reservist raha eraldamise vajaduse kohta koos üksikasjaliku arvestuse ja asjakohase eelarvega ning põhjendusega raha kasutamise kohta. Maaeluministeerium edastab nende andmete põhjal Rahandusministeeriumile taotluse Vabariigi Valitsuse reservist loomatauditõrjega tekkinud kahju hüvitamiseks taudikahjutoetuse maksmiseks.
+(5) Põllumajandus- ja Toiduamet esitab kümne tööpäeva jooksul taotluse rahuldamisest arvates valdkonna eest vastutavale ministrile andmed Vabariigi Valitsuse reservist raha eraldamise vajaduse kohta koos üksikasjaliku arvestuse ja asjakohase eelarvega ning põhjendusega raha kasutamise kohta. Regionaal- ja Põllumajandusministeerium edastab nende andmete põhjal Rahandusministeeriumile taotluse Vabariigi Valitsuse reservist loomatauditõrjega tekkinud kahju hüvitamiseks taudikahjutoetuse maksmiseks.

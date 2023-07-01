@@ -1,10 +1,10 @@
 # § 26². Varustuskindluse tagamine hädaolukorras
 
-(1) Kui süsteemihalduril on usaldusväärne teave, et võib toimuda sündmus, mille tagajärjel võib tekkida hädaolukord, teavitab ta sellest ja enda plaanitavatest meetmetest viivitamata Majandus- ja Kommunikatsiooniministeeriumi ning Konkurentsiametit.
+(1) Kui süsteemihalduril on usaldusväärne teave, et võib toimuda sündmus, mille tagajärjel võib tekkida hädaolukord, teavitab ta sellest ja enda plaanitavatest meetmetest viivitamata Kliimaministeeriumi ning Konkurentsiametit.
 
-(2) Majandus- ja Kommunikatsiooniministeerium analüüsib koos Konkurentsiametiga saadud teavet ning rakendatud turumeetmeid. Kui analüüsi tulemusel ilmneb, et varustuskindluse tagamiseks on vaja kasutusele võtta gaasinõudluse kohustusliku vähendamise meetmeid, võtab Vabariigi Valitsus Majandus- ja Kommunikatsiooniministeeriumi ettepanekul vastu otsuse kohaldada käesoleva paragrahvi lõikes 3 nimetatud meetmeid, lähtudes käesoleva seaduse § 26³ lõikes 1 nimetatud kavast. Gaasinõudluse kohustusliku vähendamise meetmete maksimaalse ulatuse määrab valdkonna eest vastutav minister süsteemihalduri ettepanekul vastavalt gaasisüsteemi hetkeolukorrale. Meetmete rakendamiseks vajalikud süsteemihalduri vahetud või müüja või jaotusvõrguettevõtja kaudu antavad juhised ja korraldused tarbimise piiramiseks on turuosalisele kohustuslikud.
+(2) Kliimaministeerium analüüsib koos Konkurentsiametiga saadud teavet ning rakendatud turumeetmeid. Kui analüüsi tulemusel ilmneb, et varustuskindluse tagamiseks on vaja kasutusele võtta gaasinõudluse kohustusliku vähendamise meetmeid, võtab Vabariigi Valitsus Kliimaministeeriumi ettepanekul vastu otsuse kohaldada käesoleva paragrahvi lõikes 3 nimetatud meetmeid, lähtudes käesoleva seaduse § 26³ lõikes 1 nimetatud kavast. Gaasinõudluse kohustusliku vähendamise meetmete maksimaalse ulatuse määrab valdkonna eest vastutav minister süsteemihalduri ettepanekul vastavalt gaasisüsteemi hetkeolukorrale. Meetmete rakendamiseks vajalikud süsteemihalduri vahetud või müüja või jaotusvõrguettevõtja kaudu antavad juhised ja korraldused tarbimise piiramiseks on turuosalisele kohustuslikud.
 
-(2¹) Kui Euroopa Komisjon on teinud otsuse meetmete rakendamiseks kogu Euroopa Liidu või selle teatud piirkonna varustuskindluse tagamiseks, teavitab Majandus- ja Kommunikatsiooniministeerium Euroopa Komisjoni otsusest ja kavandatavatest meetmetest Vabariigi Valitsuse kriisikomisjoni ning teeb vajaduse korral Vabariigi Valitsusele ettepaneku lubada gaasinõudluse kohustusliku vähendamise meetmete kasutamist.
+(2¹) Kui Euroopa Komisjon on teinud otsuse meetmete rakendamiseks kogu Euroopa Liidu või selle teatud piirkonna varustuskindluse tagamiseks, teavitab Kliimaministeerium Euroopa Komisjoni otsusest ja kavandatavatest meetmetest Vabariigi Valitsuse kriisikomisjoni ning teeb vajaduse korral Vabariigi Valitsusele ettepaneku lubada gaasinõudluse kohustusliku vähendamise meetmete kasutamist.
 
 (2²) Vabariigi Valitsuse otsuses peab sisalduma:
 
@@ -28,7 +28,7 @@
 
 (4) Konkurentsiamet teavitab käesoleva paragrahvi lõikes 1 tekkinud olukorrast ja selle lahendamise meetmetest viivitamata Euroopa Komisjoni.
 
-(4¹) Kui varustuskindlus on taastunud, teavitab süsteemihaldur sellest Majandus- ja Kommunikatsiooniministeeriumi ning Konkurentsiametit. Majandus- ja Kommunikatsiooniministeerium teavitab olukorrast Vabariigi Valitsuse kriisikomisjoni ja Vabariigi Valitsust.
+(4¹) Kui varustuskindlus on taastunud, teavitab süsteemihaldur sellest Kliimaministeeriumi ning Konkurentsiametit. Kliimaministeerium teavitab olukorrast Vabariigi Valitsuse kriisikomisjoni ja Vabariigi Valitsust.
 
 (5) [Kehtetu]
 

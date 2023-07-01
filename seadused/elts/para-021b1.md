@@ -1,6 +1,6 @@
 # § 21¹. Elutähtsa teenuse osutaja
 
-Hädaolukorra seaduse § 36 lõike 1 punktis 1 nimetatud elutähtsa teenuse osutaja on:
+Hädaolukorra seaduse § 36 lõike 1¹ punktis 1 nimetatud elutähtsa teenuse osutaja on:
 
 - 1) tootja, kelle elektrijaama netovõimsus on suurem kui 200 MW;
 
