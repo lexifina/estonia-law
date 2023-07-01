@@ -16,6 +16,6 @@
 
 - 4) sadamaoperaatori kohustused reostuse avastamisel ja likvideerimisel oma tegevusalal.
 
-(5) Sadama reostustõrje plaan esitatakse kooskõlastamiseks Keskkonnaministeeriumile iga viie aasta järel ning kohe, kui sadamateenuste osutamisel toimub olulisi muudatusi.
+(5) Sadama reostustõrje plaan esitatakse kooskõlastamiseks Kliimaministeeriumile iga viie aasta järel ning kohe, kui sadamateenuste osutamisel toimub olulisi muudatusi.
 
 (6) Täpsemad nõuded sadama reostustõrje plaani sisule ja reostustõrje tehnikale kehtestab Vabariigi Valitsus.
