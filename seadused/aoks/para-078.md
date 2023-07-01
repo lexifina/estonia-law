@@ -12,10 +12,10 @@
 
 (6) Käesoleva paragrahvi lõigetes 1–3 nimetatud lühiajalises õhukvaliteedi parandamise kavas määratletud meetmete kavandamise aluseks olnud andmed ja uuringud ning rakendamisega seotud teabe avaldab kohaliku omavalitsuse üksus oma veebilehel.
 
-(7) Kui käesoleva seaduse § 47 lõike 1 alusel kehtestatud piirnorm ületatakse saasteaine või selle eeldusainete olulise piiriülese leviku tõttu, teeb Keskkonnaministeerium piirnormi ületamise kõrvaldamiseks asjakohaseid ja proportsionaalseid meetmeid sisaldava ühise või ühiselt kooskõlastatud õhukvaliteedi parandamise kava koostamisel vajaduse korral koostööd teiste Euroopa Liidu liikmesriikidega, arvestades käesoleva seaduse §-s 73 sätestatut.
+(7) Kui käesoleva seaduse § 47 lõike 1 alusel kehtestatud piirnorm ületatakse saasteaine või selle eeldusainete olulise piiriülese leviku tõttu, teeb Kliimaministeerium piirnormi ületamise kõrvaldamiseks asjakohaseid ja proportsionaalseid meetmeid sisaldava ühise või ühiselt kooskõlastatud õhukvaliteedi parandamise kava koostamisel vajaduse korral koostööd teiste Euroopa Liidu liikmesriikidega, arvestades käesoleva seaduse §-s 73 sätestatut.
 
-(8) Vajaduse korral koostab ja rakendab Keskkonnaministeerium teiste Euroopa Liidu liikmesriikide naaberalasid hõlmava ühise lühiajalise õhukvaliteedi parandamise kava. Keskkonnaministeerium tagab, et teiste Euroopa Liidu liikmesriikide naaberalad, mille kohta on välja töötatud lühiajalised kavad, saavad kätte kogu asjakohase teabe.
+(8) Vajaduse korral koostab ja rakendab Kliimaministeerium teiste Euroopa Liidu liikmesriikide naaberalasid hõlmava ühise lühiajalise õhukvaliteedi parandamise kava. Kliimaministeerium tagab, et teiste Euroopa Liidu liikmesriikide naaberalad, mille kohta on välja töötatud lühiajalised kavad, saavad kätte kogu asjakohase teabe.
 
-(9) Kui õhukvaliteedi teavitamis- või häiretase ületatakse riigipiiri lähedal asuvas õhukvaliteedi piirkonnas või linnastus, teavitab Keskkonnaministeerium sellest viivitamata avalikkust ning asjaomaste Euroopa Liidu naaberliikmesriikide pädevaid asutusi.
+(9) Kui õhukvaliteedi teavitamis- või häiretase ületatakse riigipiiri lähedal asuvas õhukvaliteedi piirkonnas või linnastus, teavitab Kliimaministeerium sellest viivitamata avalikkust ning asjaomaste Euroopa Liidu naaberliikmesriikide pädevaid asutusi.
 
-(10) Käesoleva paragrahvi lõigetes 7 ja 8 nimetatud kavade koostamisel ning lõikes 9 nimetatud avalikkuse teavitamisel teeb Keskkonnaministeerium vajaduse korral koostööd kolmandate riikidega.
+(10) Käesoleva paragrahvi lõigetes 7 ja 8 nimetatud kavade koostamisel ning lõikes 9 nimetatud avalikkuse teavitamisel teeb Kliimaministeerium vajaduse korral koostööd kolmandate riikidega.

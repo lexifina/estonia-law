@@ -20,4 +20,4 @@
 
 (3) Õhusaasteloa või keskkonnakompleksloa omaja aastaaruanded on aluseks heiteallikate ja saasteainete heitkoguste andmete kandmiseks Euroopa saasteainete heite- ja ülekanderegistrisse vastavalt Euroopa Parlamendi ja nõukogu määrusele (EÜ) nr 166/2006.
 
-(4) Õhusaasteloa või keskkonnakompleksloa omaja või vajaduse korral ka loakohustuseta käitaja esitab riigi õhusaastet käsitlevate aruannete koostamiseks Keskkonnaministeeriumi korraldatud küsitluste alusel andmed oma tegevusega kaasneva välisõhu saastamise kohta.
+(4) Õhusaasteloa või keskkonnakompleksloa omaja või vajaduse korral ka loakohustuseta käitaja esitab riigi õhusaastet käsitlevate aruannete koostamiseks Kliimaministeeriumi korraldatud küsitluste alusel andmed oma tegevusega kaasneva välisõhu saastamise kohta.

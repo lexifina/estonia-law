@@ -26,10 +26,10 @@
 
 (6) [Kehtetu]
 
-(7) Keskkonnaministeerium esitab käesoleva paragrahvi lõike 5¹ kohaselt määratud moderniseerimisfondi vahendite kasutamise jaotuse hindamiseks ja kinnitamiseks Euroopa Investeerimispangale ning investeerimiskomiteele vastavalt komisjoni rakendusmäärusele (EL) 2020/1001, millega kehtestatakse Euroopa Parlamendi ja nõukogu direktiivi 2003/87/EÜ üksikasjalikud rakenduseeskirjad seoses moderniseerimisfondi tegevusega, millega toetatakse investeeringuid teatavate liikmesriikide energiasüsteemide moderniseerimiseks ja energiatõhususe suurendamiseks (ELT L 221, 10.07.2020, lk 107–221).
+(7) Kliimaministeerium esitab käesoleva paragrahvi lõike 5¹ kohaselt määratud moderniseerimisfondi vahendite kasutamise jaotuse hindamiseks ja kinnitamiseks Euroopa Investeerimispangale ning investeerimiskomiteele vastavalt komisjoni rakendusmäärusele (EL) 2020/1001, millega kehtestatakse Euroopa Parlamendi ja nõukogu direktiivi 2003/87/EÜ üksikasjalikud rakenduseeskirjad seoses moderniseerimisfondi tegevusega, millega toetatakse investeeringuid teatavate liikmesriikide energiasüsteemide moderniseerimiseks ja energiatõhususe suurendamiseks (ELT L 221, 10.07.2020, lk 107–221).
 
 (8) Investeerimiskomitee käesoleva seaduse tähenduses on Euroopa Parlamendi ja nõukogu direktiivi 2003/87/EÜ artikli 10d lõike 5 alusel loodud komitee.
 
-(9) Keskkonnaministeerium avalikustab igal aastal oma veebilehel Eestis moderniseerimisfondist rahastatavate projektide aruande, mis sisaldab teavet elluviidud projektide kohta ning hinnangut projektide tulemusel saavutatud energiatõhususe ja energiasüsteemi moderniseerimise lisandväärtuse kohta.
+(9) Kliimaministeerium avalikustab igal aastal oma veebilehel Eestis moderniseerimisfondist rahastatavate projektide aruande, mis sisaldab teavet elluviidud projektide kohta ning hinnangut projektide tulemusel saavutatud energiatõhususe ja energiasüsteemi moderniseerimise lisandväärtuse kohta.
 
 (10) Moderniseerimisfondist saadavate vahendite kasutamiseks võib vahendite kasutaja sõlmida halduslepingu riigi osalusega eraõigusliku juriidilise isikuga halduskoostöö seaduses sätestatud tingimustel ja korras, kohaldamata nimetatud seaduse § 6 lõiget 2. Halduslepinguga võib muu hulgas isikutele üle anda toetuste andmise ülesande ning kõigi selle ülesande täitmiseks vajalike toimingute tegemise õiguse.

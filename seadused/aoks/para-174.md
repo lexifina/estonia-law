@@ -1,6 +1,6 @@
 # § 174. Projektitegevusest saadud ühikute kasutamine kauplemissüsteemis
 
-(1) Kui käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusalal tegutsev käitaja ei ole ära kasutanud talle kauplemisperioodiks 2008–2012 antud tõendatud heitkoguse vähendamise ühikute ja heitkoguse vähendamise ühikute kasutamise õigust vastavalt käesoleva paragrahvi lõigetele 2 ja 3, võib käitaja esitada Keskkonnaministeeriumile taotluse järgmiste ühikute vahetamiseks alates 2013. aastast kehtivate lubatud heitkoguse ühikute vastu:
+(1) Kui käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusalal tegutsev käitaja ei ole ära kasutanud talle kauplemisperioodiks 2008–2012 antud tõendatud heitkoguse vähendamise ühikute ja heitkoguse vähendamise ühikute kasutamise õigust vastavalt käesoleva paragrahvi lõigetele 2 ja 3, võib käitaja esitada Kliimaministeeriumile taotluse järgmiste ühikute vahetamiseks alates 2013. aastast kehtivate lubatud heitkoguse ühikute vastu:
 
 - 1) tõendatud heitkoguse vähendamise ühikud ja heitkoguse vähendamise ühikud, mis on eraldatud heitkoguste vähendamise eest kuni 2012. aasta 31. detsembrini puhta arengu mehhanismi või ühisrakenduse projektide käigus, mille elluviimine oli kauplemissüsteemis lubatud kauplemisperioodil 2008–2012;
 
@@ -24,4 +24,4 @@
 
 (7) [Kehtetu]
 
-(8) Keskkonnaministeerium kiidab heaks üksnes projektitegevused, mille kõikide projektiosaliste registrijärgne asukoht asub selliseid projekte käsitleva rahvusvahelise lepingu sõlminud riigis, või riigis või osariigi või piirkonna taseme haldusüksuses, mille kauplemissüsteem on seotud Euroopa Liidu kauplemissüsteemiga.
+(8) Kliimaministeerium kiidab heaks üksnes projektitegevused, mille kõikide projektiosaliste registrijärgne asukoht asub selliseid projekte käsitleva rahvusvahelise lepingu sõlminud riigis, või riigis või osariigi või piirkonna taseme haldusüksuses, mille kauplemissüsteem on seotud Euroopa Liidu kauplemissüsteemiga.

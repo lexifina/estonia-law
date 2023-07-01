@@ -8,7 +8,7 @@
 
 (4) Õhukvaliteedi parandamise kavas toodud saasteainete heidete vähendamise eesmärgid ja prioriteetsed tegevused on osa kohaliku omavalitsuse arengukavast.
 
-(5) Keskkonnaministeerium teavitab kohaliku omavalitsuse üksust, kui õhukvaliteedi hindamise käigus tuvastatakse saasteaine kohta käesoleva seaduse § 47 lõike 1 alusel kehtestatud õhukvaliteedi piir- või sihtväärtuse ületamine.
+(5) Kliimaministeerium teavitab kohaliku omavalitsuse üksust, kui õhukvaliteedi hindamise käigus tuvastatakse saasteaine kohta käesoleva seaduse § 47 lõike 1 alusel kehtestatud õhukvaliteedi piir- või sihtväärtuse ületamine.
 
 (6) Õhukvaliteedi parandamise kava ajakohastatakse vastavalt vajadusele, kuid mitte harvemini kui iga viie aasta järel selle koostamisest või ajakohastamisest arvates.
 
@@ -18,7 +18,7 @@
 
 (9) Õhukvaliteedi piirkondade ja linnastute jaoks, kus osooni sisaldus välisõhus on kõrgem kui kaugem eesmärk, kuid kehtestatud sihtväärtusest madalam või sellega võrdne, töötatakse välja ja rakendatakse majanduslikult tõhusaid meetmeid, et saavutada kaugem eesmärk. Need meetmed peavad olema kooskõlas vähemalt õhukvaliteedi parandamise kavaga ja käesoleva seaduse § 108 lõikes 2 nimetatud programmiga.
 
-(10) Keskkonnaministeerium esitab Euroopa Komisjonile õhukvaliteedi parandamise kava hiljemalt kaks aastat pärast selle aasta lõppu, millal käesoleva paragrahvi lõikes 2 nimetatud ületamist esimest korda täheldati.
+(10) Kliimaministeerium esitab Euroopa Komisjonile õhukvaliteedi parandamise kava hiljemalt kaks aastat pärast selle aasta lõppu, millal käesoleva paragrahvi lõikes 2 nimetatud ületamist esimest korda täheldati.
 
 (11) Õhukvaliteedi parandamise kava ei pea koostama, kui:
 

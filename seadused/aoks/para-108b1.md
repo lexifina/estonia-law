@@ -2,13 +2,13 @@
 
 (1) Vääveldioksiidi, lämmastikoksiidide, mittemetaansete lenduvate orgaaniliste ühendite, ammoniaagi ja eriti peenete osakeste iga-aastaseid riiklikke heiteinventuure võib kohandada Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/2284 IV lisa 4. osas sätestatu kohaselt, kui heitkoguste vähendamise riiklikud kohustused jääksid täitmata teaduslike andmete alusel ajakohastatud heitkoguste inventuuri meetodite kohaldamise tõttu.
 
-(2) Riiklik heiteinventuur sisaldab andmeid vaadeldava perioodi teatavate saasteainete heitkoguste kohta. Keskkonnaministeerium korraldab riikliku heiteinventuuri koostamist Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/2284 I ja IV lisa kohaselt.
+(2) Riiklik heiteinventuur sisaldab andmeid vaadeldava perioodi teatavate saasteainete heitkoguste kohta. Kliimaministeerium korraldab riikliku heiteinventuuri koostamist Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/2284 I ja IV lisa kohaselt.
 
 (3) Käesoleva paragrahvi lõikes 1 viidatud kohanduste suhtes kohaldatakse Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/2284 IV lisa 4. osa 1. punkti d alapunkti alapunktides ii ja iii sätestatud lisatingimusi juhul, kui eriheited erinevad märkimisväärselt Euroopa Liidu heiteallikapõhist õhusaaste kontrollimist reguleerivate õigusaktide normide või standardite rakendamise eeldatavatest tulemustest, kusjuures erinevus võib tuleneda heitkoguste kindlaksmääramiseks kasutatud metoodikast, ning:
 
 - 1) riikliku heiteinventuuri koostaja on arvesse võtnud Euroopa Liidu heiteallikapõhist õhusaaste kontrollimist reguleerivate õigusaktide täitmise järelevalvet käsitlevate riiklike programmide tulemusi ning on tõendanud, et märkimisväärselt erinevad eriheited ei ole tingitud nimetatud õigusaktide riigisisesest rakendamisest ega jõustamisest;
 
-- 2) Keskkonnaministeerium on Euroopa Komisjoni teavitanud eriheidete märkimisväärsetest erinevustest.
+- 2) Kliimaministeerium on Euroopa Komisjoni teavitanud eriheidete märkimisväärsetest erinevustest.
 
 (4) Heiteallikapõhist õhusaaste kontrollimist reguleerivad Euroopa Liidu õigusaktid käesoleva paragrahvi tähenduses on Euroopa Liidu õigusaktid, mille eesmärk on vähendada Euroopa Parlamendi ja nõukogu direktiiviga (EL) 2016/2284 hõlmatud õhusaasteainete heitkoguseid ja mis näevad ette heiteallikapõhised leevendusmeetmed.
 

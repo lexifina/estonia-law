@@ -14,4 +14,4 @@
 
 (4) Käitaja on kohustatud põhjendamatu viivituseta esitama Keskkonnaametile õhusaasteloa andmiseks, muutmiseks ja kehtetuks tunnistamiseks ning keskkonnaalaseks kontrolliks nõutavad andmed.
 
-(5) Kui õhusaasteloaga on kehtestatud saasteaine välisõhu pidevseire kohustus, edastab käitaja pidevseire andmed reaalajas õhukvaliteedi juhtimissüsteemi, mis on leitav Keskkonnaministeeriumi veebilehel. Mõõtetulemused peavad olema tõendatult jälgitavad mõõteseaduse tähenduses.
+(5) Kui õhusaasteloaga on kehtestatud saasteaine välisõhu pidevseire kohustus, edastab käitaja pidevseire andmed reaalajas õhukvaliteedi juhtimissüsteemi, mis on leitav Kliimaministeeriumi veebilehel. Mõõtetulemused peavad olema tõendatult jälgitavad mõõteseaduse tähenduses.
