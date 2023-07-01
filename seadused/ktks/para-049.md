@@ -2,7 +2,7 @@
 
 (1) EMKVF-i toetust võib anda, korraldades hankemenetluse riigihangete seaduses sätestatud alustel ja korras ning arvestades käesolevas seaduses sätestatud erisusi.
 
-(2) EMKVF-i toetuse andmisel hankemenetluse korras loetakse taotlus toetuse saamiseks esitatuks riigihangete seaduse kohase pakkumuse, hankemenetluses osalemise taotluse, ideekonkursi puhul ideekavandi või sotsiaal- ja eriteenuste erimenetluse puhul taotluse, pakkumuse või huvi kinnitamise teate esitamisega Maaeluministeeriumile või PRIA-le.
+(2) EMKVF-i toetuse andmisel hankemenetluse korras loetakse taotlus toetuse saamiseks esitatuks riigihangete seaduse kohase pakkumuse, hankemenetluses osalemise taotluse, ideekonkursi puhul ideekavandi või sotsiaal- ja eriteenuste erimenetluse puhul taotluse, pakkumuse või huvi kinnitamise teate esitamisega Regionaal- ja Põllumajandusministeeriumile või PRIA-le.
 
 (3) Valdkonna eest vastutav minister võib määrusega kehtestada täpsemad nõuded EMKVF-i toetuse saajale, toetatavale tegevusele, toetuse saaja valikukriteeriumitele ja sõlmitavale hankelepingule.
 

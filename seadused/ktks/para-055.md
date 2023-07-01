@@ -12,4 +12,4 @@
 
 - 4) Euroopa Liidu Nõukogu on Euroopa Liidu toimimise lepingu artikli 108 lõike 2 alusel otsustanud, et kalamajanduslik riigiabi on siseturuga kokkusobiv.
 
-(3) Kalamajanduslikku riigiabi võib anda muus seaduses sätestatud alusel ja korras, kui selleks on Maaeluministeeriumi kaudu esitatud kalamajandusliku riigiabi teatis, mille kohta Euroopa Komisjon on teinud lubava otsuse, või kalamajandusliku grupierandi teatis või kui kalamajanduslik riigiabi loetakse nõukogu määruse (EL) 2015/1589 artikli 4 lõike 6 kohaselt heakskiidetuks.
+(3) Kalamajanduslikku riigiabi võib anda muus seaduses sätestatud alusel ja korras, kui selleks on Regionaal- ja Põllumajandusministeeriumi kaudu esitatud kalamajandusliku riigiabi teatis, mille kohta Euroopa Komisjon on teinud lubava otsuse, või kalamajandusliku grupierandi teatis või kui kalamajanduslik riigiabi loetakse nõukogu määruse (EL) 2015/1589 artikli 4 lõike 6 kohaselt heakskiidetuks.

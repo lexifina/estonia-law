@@ -2,7 +2,7 @@
 
 (1) EMKVF-i toetust võib anda Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060 artiklis 58 nimetatud rahastamisvahendi kaudu.
 
-(2) Maaeluministeerium võib sõlmida rahastamisvahendi rakendamiseks halduslepingu halduskoostöö seaduses sätestatud korras sihtasutusega, mille asutajaõigusi teostab Maaeluministeerium.
+(2) Regionaal- ja Põllumajandusministeerium võib sõlmida rahastamisvahendi rakendamiseks halduslepingu halduskoostöö seaduses sätestatud korras sihtasutusega, mille asutajaõigusi teostab Regionaal- ja Põllumajandusministeerium.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud halduslepinguga lepitakse muu hulgas kokku Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060 X lisas nimetatud tingimustes, et tagada rahastamisvahendi nõuetekohane rakendamine ja õigus võtta lepingutasu.
 

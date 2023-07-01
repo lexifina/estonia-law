@@ -6,7 +6,7 @@
 
 (3) Fondi toetuse või abi tagasinõudmise otsuse teeb PRIA, kui käesolevas paragrahvis ei ole sätestatud teisiti.
 
-(4) Maaeluministeerium teeb fondi toetuse või abi tagasinõudmise otsuse, kui seda toetust või abi antakse Maaeluministeeriumi kaudu.
+(4) Regionaal- ja Põllumajandusministeerium teeb fondi toetuse või abi tagasinõudmise otsuse, kui seda toetust või abi antakse Regionaal- ja Põllumajandusministeeriumi kaudu.
 
 (5) Kui kalamajanduslikku riigiabi või kalamajanduslikku vähese tähtsusega abi antakse sihtasutuse kaudu, teeb abi tagasinõudmise otsuse sihtasutus.
 

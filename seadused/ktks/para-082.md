@@ -22,7 +22,7 @@
 
 - 7) toetuse saaja ei ole täitnud talle pandud kohustusi.
 
-(3) Tehnilise abi nõuab käesolevas paragrahvis sätestatud alustel tagasi Maaeluministeerium.
+(3) Tehnilise abi nõuab käesolevas paragrahvis sätestatud alustel tagasi Regionaal- ja Põllumajandusministeerium.
 
 (4) Euroopa Kalandusfondi toetuse tagasinõudmise otsuse võib teha nõukogu määruses (EÜ, Euratom) nr 2988/95 sätestatud tähtaja jooksul.
 

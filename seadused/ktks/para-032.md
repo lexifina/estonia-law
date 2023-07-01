@@ -2,7 +2,7 @@
 
 (1) EMKF-i toetuse taotluse täieliku või osalise rahuldamise otsuse (edaspidi koos EMKF-i toetuse taotluse rahuldamise otsus) või taotluse rahuldamata jätmise otsuse teeb PRIA, kui käesolevas paragrahvis ei ole sätestatud teisiti.
 
-(2) Euroopa Parlamendi ja nõukogu määruse (EL) nr 508/2014 artiklites 67 ja 76–79 sätestatud meetmete puhul teeb EMKF-i toetuse taotluse rahuldamise või rahuldamata jätmise otsuse Maaeluministeerium, kui nii on sätestatud EMKF-i meetme tingimustes.
+(2) Euroopa Parlamendi ja nõukogu määruse (EL) nr 508/2014 artiklites 67 ja 76–79 sätestatud meetmete puhul teeb EMKF-i toetuse taotluse rahuldamise või rahuldamata jätmise otsuse Regionaal- ja Põllumajandusministeerium, kui nii on sätestatud EMKF-i meetme tingimustes.
 
 (3) EMKF-i toetuse taotluse rahuldamise või rahuldamata jätmise otsus tehakse 90 tööpäeva jooksul taotluse esitamise tähtpäevast arvates, kui EMKF-i meetme tingimustes ei ole sätestatud lühemat tähtaega.
 
