@@ -1,6 +1,6 @@
 # § 56. Lootsiteenus
 
-(1) Lootsiteenust osutab riigi poolt moodustatud äriühing.
+(1) Lootsiteenust osutab Riigilaevastik.
 
 (2) Sadama akvatooriumil võib lootsiteenust osutada sadama pidaja laeva ümberhaalamiseks või dokkimiseks.
 
