@@ -33,3 +33,5 @@
 (11) Käesoleva seaduse alusel kohaliku omavalitsuse üksuse eelarvesse laekuva keskkonnatasu osa kannab Maksu- ja Tolliamet sinna üle vähemalt kaks korda kuus 5. ja 20. kuupäeval.
 
 (12) [Kehtetu]
+
+(13) Käesoleva seaduse §-s 55⁴ sätestatud kalandusettevõtjale hüvitiseks ette nähtud summa kannab Maksu- ja Tolliamet Kliimaministeeriumi eelarvesse või §-s 21⁶ nimetatud isiku või asutuse eelarvesse kord aastas, kui § 55⁴ lõike 4 alusel arvestatud hüvitiste summa on laekunud Maksu- ja Tolliametile.
