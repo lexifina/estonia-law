@@ -33,3 +33,5 @@
 (6⁴) Aruandekvartali veesaastetasu arvutatakse keskkonnaloas märgitud seiretihedusega võetud kõikide veeproovide analüüsitulemuste alusel.
 
 (7) [Kehtetu]
+
+(8) Tuuleelektrijaama valdaja esitab keskkonnaotsuste infosüsteemi niisuguse tuulepargi andmed, mille eest on kohustus tasuda tuuleenergiast elektrienergia tootmise tasu, viie päeva jooksul tuuleelektrijaama ehitamise alustamise teatise registreerimisest arvates.
