@@ -1,6 +1,6 @@
 # § 14. Taotluse rahuldamata jätmine
 
-Kui riik annab käesoleva seaduse §-des 3 ja 4 nimetatud riigiabi toetusena Maaeluministeeriumi või PRIA kaudu, võib Maaeluministeerium või PRIA jätta esitatud taotluse rahuldamata, kui:
+Kui riik annab käesoleva seaduse §-des 3 ja 4 nimetatud riigiabi toetusena Regionaal- ja Põllumajandusministeeriumi või PRIA kaudu, võib Regionaal- ja Põllumajandusministeerium või PRIA jätta esitatud taotluse rahuldamata, kui:
 
 - 1) taotleja on teadlikult esitanud valeandmeid või taotleja mõjutab taotluse menetlemist pettuse või ähvardusega või muul õigusvastasel viisil;
 

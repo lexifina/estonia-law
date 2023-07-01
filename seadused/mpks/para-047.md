@@ -6,4 +6,4 @@
 
 - 2) abi või toetuse saamiseks esitatud taotluse andmed ja taotluse menetlemise käigus saadud andmed.
 
-(2) Maaeluministeerium, PRIA, sihtasutus, Riigi Tugiteenuste Keskus ja muu seaduse alusel abi andja esitavad nende kaudu antud käesoleva seaduse § 17 lõikes 1 nimetatud põllumajandusliku vähese tähtsusega abi andmed konkurentsiseaduse alusel peetavale riigiabi ja vähese tähtsusega abi registrile.
+(2) Regionaal- ja Põllumajandusministeerium, PRIA, sihtasutus, Riigi Tugiteenuste Keskus ja muu seaduse alusel abi andja esitavad nende kaudu antud käesoleva seaduse § 17 lõikes 1 nimetatud põllumajandusliku vähese tähtsusega abi andmed konkurentsiseaduse alusel peetavale riigiabi ja vähese tähtsusega abi registrile.

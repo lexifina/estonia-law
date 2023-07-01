@@ -1,6 +1,6 @@
-# § 18. Maaeluministeeriumi ja PRIA kaudu antava vähese tähtsusega abi andmise kord
+# § 18. Regionaal- ja Põllumajandusministeeriumi ja PRIA kaudu antava vähese tähtsusega abi andmise kord
 
-(1) Kui käesoleva seaduse §-s 17 nimetatud vähese tähtsusega abi annab riik Maaeluministeeriumi või PRIA kaudu, kehtestab valdkonna eest vastutav minister vähese tähtsusega abi saamiseks esitatavad nõuded ning vähese tähtsusega abi saamiseks taotluse esitamise ja taotluse menetlemise korra, milles sätestatakse:
+(1) Kui käesoleva seaduse §-s 17 nimetatud vähese tähtsusega abi annab riik Regionaal- ja Põllumajandusministeeriumi või PRIA kaudu, kehtestab valdkonna eest vastutav minister vähese tähtsusega abi saamiseks esitatavad nõuded ning vähese tähtsusega abi saamiseks taotluse esitamise ja taotluse menetlemise korra, milles sätestatakse:
 
 - 1) vähese tähtsusega abi saamiseks esitatavad nõuded;
 
