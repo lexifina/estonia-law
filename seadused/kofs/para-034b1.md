@@ -18,6 +18,6 @@
 
 (5) Kui taotluse menetlemise ajal ei ole täidetud käesoleva paragrahvi lõigetes 1–3 nimetatud nõuded, kuid on võimalik projekt jooksval aastal või eelseisvatel aastatel ellu viia, võib toetuse andja teha taotluse rahuldamise otsuse kõrvaltingimusega. Otsuses määratakse tähtpäev, mis ajaks tuleb käesoleva paragrahvi lõigetes 1–3 sätestatud nõuded täita.
 
-(6) Käesoleva paragrahvi lõigetes 1–3 sätestatud nõuete täitmiseks kõrvaltingimuse seadmisel on toetuse andja kohustatud küsima enne taotluse suhtes otsuse tegemist Rahandusministeeriumilt arvamust.
+(6) Käesoleva paragrahvi lõigetes 1–3 sätestatud nõuete täitmiseks kõrvaltingimuse seadmisel on toetuse andja kohustatud küsima enne taotluse suhtes otsuse tegemist Regionaal- ja Põllumajandusministeeriumilt arvamust.
 
 (7) Käesoleva paragrahvi lõikes 1 sätestatud nõudeid ei rakendata tervishoiuteenuste korraldamise seaduse tähenduses tervishoiuteenuse osutaja suhtes.

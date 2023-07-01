@@ -6,6 +6,6 @@
 
 - 2) aruandeaasta lõpu seisuga ületas netovõlakoormus käesoleva seaduse § 34 lõigetes 3–5 sätestatud netovõlakoormuse ülemmäära.
 
-(2) Kui käesoleva paragrahvi lõikes 1 nimetatud finantsdistsipliini tagamise meetmete rakendamata jätmine esines esmakordselt aruandeaasta lõpu seisuga ning kohaliku omavalitsuse üksus kavandab vastuvõetud eelarvega rakendamata jätmist jätkata, informeerib Rahandusministeerium kohaliku omavalitsuse üksust meetmete rakendamata jätmise tagajärgedest.
+(2) Kui käesoleva paragrahvi lõikes 1 nimetatud finantsdistsipliini tagamise meetmete rakendamata jätmine esines esmakordselt aruandeaasta lõpu seisuga ning kohaliku omavalitsuse üksus kavandab vastuvõetud eelarvega rakendamata jätmist jätkata, informeerib Regionaal- ja Põllumajandusministeerium kohaliku omavalitsuse üksust meetmete rakendamata jätmise tagajärgedest.
 
 (3) Finantsdistsipliini tagamise meetmete rakendamist kontrollitakse majandusaasta aruandes esitatud näitajate alusel vastava majandusaasta aruande volikogus kinnitamise kuupäeva seisuga.

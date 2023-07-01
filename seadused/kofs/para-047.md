@@ -4,7 +4,7 @@
 
 (2) Saneerimiskava ja finantsplaani kehtivuse periood on nende koostamise aasta ning sellele järgnevad neli eelarveaastat.
 
-(3) Kui Rahandusministeerium leiab, et finantsdistsipliini tagamise meetmeid on võimalik rakendada ja võlausaldajate nõuded on võimalik rahuldada varem kui nelja eelseisva eelarveaasta möödumisel, võib Rahandusministeerium saneerimiskava ja finantsplaani kavandis määrata nende elluviimiseks lühema perioodi.
+(3) Kui Regionaal- ja Põllumajandusministeerium leiab, et finantsdistsipliini tagamise meetmeid on võimalik rakendada ja võlausaldajate nõuded on võimalik rahuldada varem kui nelja eelseisva eelarveaasta möödumisel, võib Regionaal- ja Põllumajandusministeerium saneerimiskava ja finantsplaani kavandis määrata nende elluviimiseks lühema perioodi.
 
 (4) Saneerimiskava koostatakse kohaliku omavalitsuse üksuse kohta ja see sisaldab:
 
@@ -26,7 +26,7 @@
 
 - 9) vajaduse korral ettepanekuid kohaliku omavalitsuse üksuse õigusaktide muutmiseks;
 
-- 10) vajaduse korral kohustust kooskõlastada Rahandusministeeriumiga saneerimiskava kehtivuse perioodil volikogule esitatavad eelarve või lisaeelarve eelnõud;
+- 10) vajaduse korral kohustust kooskõlastada Regionaal- ja Põllumajandusministeeriumiga saneerimiskava kehtivuse perioodil volikogule esitatavad eelarve või lisaeelarve eelnõud;
 
 - 11) muid saneerimiseks vajalikke andmeid ja ettepanekuid.
 
@@ -52,4 +52,4 @@
 
 - 2) esitatakse finantsplaanis sõltuvate üksuste prognoosid põhitegevuse tulude, põhitegevuse kulude, investeerimistegevuse, finantseerimistegevuse ja likviidsete varade muutuse kohta, prognoositav ülejääk või puudujääk ning netovõlakoormus saneerimiskava koostamise aasta ja iga nelja eelseisva eelarveaasta kohta.
 
-(9) Saneerimiskava ja finantsplaan on lubatud koostada selliselt, et Rahandusministeeriumiga kooskõlastatult võib tervishoiuteenuste korraldamise seaduse mõistes tervishoiuteenuse osutaja suurendada vajaduse korral oma netovõlakoormust kuni 60 protsendini põhitegevuse tulude mahust, kui seejuures tagatakse käesoleva paragrahvi lõike 1 tingimuste täitmine.
+(9) Saneerimiskava ja finantsplaan on lubatud koostada selliselt, et Regionaal- ja Põllumajandusministeeriumiga kooskõlastatult võib tervishoiuteenuste korraldamise seaduse mõistes tervishoiuteenuse osutaja suurendada vajaduse korral oma netovõlakoormust kuni 60 protsendini põhitegevuse tulude mahust, kui seejuures tagatakse käesoleva paragrahvi lõike 1 tingimuste täitmine.
