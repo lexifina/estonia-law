@@ -1,6 +1,6 @@
 # § 47. Aruandlus
 
-(1) Konkurentsiamet esitab Majandus- ja Kommunikatsiooniministeeriumile iga aasta teises kvartalis kirjaliku aruande postiteenuste valdkonnas toimunud arengute ja esilekerkinud probleemide ning Konkurentsiameti tegevuse kohta nimetatud valdkonnas eelmise kalendriaasta jooksul.
+(1) Konkurentsiamet esitab Regionaal- ja Põllumajandusministeeriumile iga aasta teises kvartalis kirjaliku aruande postiteenuste valdkonnas toimunud arengute ja esilekerkinud probleemide ning Konkurentsiameti tegevuse kohta nimetatud valdkonnas eelmise kalendriaasta jooksul.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud aruanne peab kajastama:
 

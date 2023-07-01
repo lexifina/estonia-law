@@ -16,11 +16,11 @@
 
 (6) Keelatud on kala elektriga püüdmise vahendi (edaspidi elektripüügivahend) valmistamine, omamine, ladustamine, võõrandamine, transportimine ja kasutamine, välja arvatud käesoleva seaduse § 20 lõikes 2 sätestatud juhul.
 
-(7) Kalapüügieeskirjas kirjeldamata püügivahendite ja püügiviiside kasutamine on lubatud Keskkonnaministeeriumi loal eripüügi teostamiseks.
+(7) Kalapüügieeskirjas kirjeldamata püügivahendite ja püügiviiside kasutamine on lubatud Regionaal- ja Põllumajandusministeeriumi loal eripüügi teostamiseks.
 
 (8) Keelatud on:
 
-- 1) müüa, osta või käidelda kala, kes on püütud veekogust ajal, mil selle püüdmine on keelatud, välja arvatud juhtumid, kui kala on püütud eripüügil keskkonnatasude seaduse §-s 57 sätestatud eesmärgil, kaaspüügi tingimustel või kui kala ostab füüsiline isik oma tarbeks ühe ööpäeva jooksul nõukogu määruse (EÜ) nr 1224/2009, millega luuakse ühenduse kontrollisüsteem ühise kalanduspoliitika eeskirjade järgimise tagamiseks ja muudetakse määrusi (EÜ) nr 847/96, (EÜ) nr 2371/2002, (EÜ) nr 811/2004, (EÜ) nr 768/2005, (EÜ) nr 2115/2005, (EÜ) nr 2166/2005, (EÜ) nr 388/2006, (EÜ) nr 509/2007, (EÜ) nr 676/2007, (EÜ) nr 1098/2007, (EÜ) nr 1300/2008 ja (EÜ) nr 1342/2008 ning tunnistatakse kehtetuks määrused (EMÜ) nr 2847/93, (EÜ) nr 1627/94 ja (EÜ) nr 1966/2006 (ELT L 343, 22.12.2009, lk 1–50), artikli 65 lõikes 2 nimetatud koguses;
+- 1) müüa, osta või käidelda kala, kes on püütud veekogust ajal, mil selle püüdmine on keelatud, välja arvatud juhtumid, kui kala on püütud eripüügil keskkonnatasude seaduse §-s 57 sätestatud eesmärgil, kaaspüügi tingimustel või kui kala ostab füüsiline isik oma tarbeks ühe ööpäeva jooksul nõukogu määruse (EÜ) nr 1224/2009 artikli 65 lõikes 2 nimetatud koguses;
 
 - 2) müüa, osta või käidelda alamõõdulist kala, välja arvatud kaaspüügi tingimustel püütud alamõõdulise kala transport;
 

@@ -1,6 +1,6 @@
 # § 50. Suutmatus täita saneerimiskava
 
-(1) Kui kohaliku omavalitsuse üksus ei suuda Rahandusministeeriumi hinnangul saneerimiskavast kinni pidada, on Vabariigi Valitsusel õigus Rahandusministeeriumi taotlusel ja valdkonna eest vastutava ministri ettepanekul rakendada üht või mõlemat järgmist abinõu:
+(1) Kui kohaliku omavalitsuse üksus ei suuda Regionaal- ja Põllumajandusministeeriumi hinnangul saneerimiskavast kinni pidada, on Vabariigi Valitsusel õigus valdkonna eest vastutava ministri taotluse alusel rakendada üht või mõlemat järgmist abinõu:
 
 - 1) otsustada toetuse või laenu andmine riigieelarvest vastavalt riigieelarve seadusele;
 

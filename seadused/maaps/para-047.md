@@ -2,7 +2,7 @@
 
 (1) Põlevkivi valdkonna strateegiliseks arendamiseks koostatakse põlevkivi valdkonna arengukava.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud arengukava koostamist korraldab Keskkonnaministeerium.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud arengukava koostamist korraldab Kliimaministeerium.
 
 (3) Põlevkivi valdkonna arengukava kinnitab Riigikogu.
 

@@ -20,4 +20,4 @@
 
 (10) Kui mäeeraldis või selle teenindusmaa asub kinnismälestisel, muinsuskaitsealal või selle kaitsevööndis, saadab kaevandamisloa andja kaevandamisloa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks Muinsuskaitseametile, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
 
-(11) Kaevandamisloa andja saadab põlevkivi, fosforiidi või metallitoorme kaevandamise loa taotluse ning taotluse kohta antava haldusakti eelnõu kooskõlastamiseks ka Majandus- ja Kommunikatsiooniministeeriumile ning vajaduse korral teistele asjasse puutuvatele riigiasutustele, kes kooskõlastavad haldusakti eelnõu või keelduvad selle kooskõlastamisest 30 päeva jooksul taotluse ja taotluse kohta antava haldusakti eelnõu saamisest arvates.
+(11) [Kehtetu]

@@ -8,7 +8,7 @@
 
 (2) Riik kui maaparandussüsteemi omanik korraldab maaparandushoidu riigi omandis oleval maal riigivara valitseja või selleks volitatud isiku kaudu.
 
-(3) Riik võib Maaeluministeeriumile selleks riigieelarvest eraldatud vahendite eest korras hoida ühiseesvoole, mille valgala pindala on suurem kui kümme ruutkilomeetrit.
+(3) Riik võib Regionaal- ja Põllumajandusministeeriumile selleks riigieelarvest eraldatud vahendite eest korras hoida ühiseesvoole, mille valgala pindala on suurem kui kümme ruutkilomeetrit.
 
 (4) Riigi poolt korras hoitaval ühiseesvoolul korraldatakse esmajoones suuremahulise maaparandushoiutöö tegemist, mis tagab nimetatud ühiseesvoolul liigvee äravoolu kuivendusvõrgust või vee juurdevoolu niisutusvõrku.
 

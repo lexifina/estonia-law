@@ -1,6 +1,6 @@
 # § 32⁵. Oma tarbeks toodetud taastuvenergia tarbimise tugiraamistik
 
-(1) Majandus- ja Kommunikatsiooniministeerium osaleb koos teiste Euroopa Liidu liikmesriikide asjaomaste asutustega ühise oma tarbeks toodetud taastuvenergia tarbimise edendamise ja hõlbustamise tugiraamistiku loomises.
+(1) Kliimaministeerium osaleb koos teiste Euroopa Liidu liikmesriikide asjaomaste asutustega ühise oma tarbeks toodetud taastuvenergia tarbimise edendamise ja hõlbustamise tugiraamistiku loomises.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud tugiraamistikus käsitletakse:
 

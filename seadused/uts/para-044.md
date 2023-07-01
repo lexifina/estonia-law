@@ -26,4 +26,4 @@
 
 (7) Nõuded sõitjateveo veokorraldusjuhi teadmistele ja oskustele, koolituse mahule ning sisule, koolituse korralduse tingimused ja korra, koolituse õppekava ning loetelu õppekavadest ülikoolidele ja rakenduskõrgkoolidele, mille lõpetajale antud diplom on aluseks isiku osaliseks või täielikuks vabastamiseks sõitjateveo veokorraldusjuhi koolituse läbimisest ja koolituse lõpueksami sooritamisest, kehtestab valdkonna eest vastutav minister määrusega.
 
-(8) Veokorraldusjuhina võib töötada ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Majandus- ja Kommunikatsiooniministeerium.
+(8) Veokorraldusjuhina võib töötada ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Kliimaministeerium.

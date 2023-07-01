@@ -1,14 +1,16 @@
-# § 16. Transpordiameti ülesanded
+# § 16. Regionaal- ja Põllumajandusministeeriumi ülesanded
 
-(1) Transpordiamet:
+(1) Regionaal- ja Põllumajandusministeerium:
 
 - 1) koordineerib maakondade ja üleriigilise ühistranspordi arengut;
 
+- 1¹) töötab välja ja viib ellu riigisisest ühistranspordipoliitikat;
+
 - 2) korraldab maakondade ning üleriigilisi liikumisvajaduse ja ühistranspordiuuringuid ning kujundab maakondades valla- ja linnaliinide ning kaugliinide võrguga seotud ühistranspordi liinivõrgu;
 
-- 3) annab liinilubasid ning kinnitab sõiduplaanid bussiveoks maakonnaliinil, riigisisesel kaugliinil ja rahvusvahelisel liinil, kui talle on käesoleva seaduse § 17 lõike 1 punkti 2 alusel pandud ülesanne anda rahvusvahelisi liinilubasid;
+- 3) annab liinilubasid ning kinnitab sõiduplaanid bussiveoks maakonnaliinil, riigisisesel kaugliinil ja rahvusvahelisel liinil;
 
-- 4) korraldab maakonnaliinide ja kaugliinide taristu objektide planeerimist ja haldamist ning võtab meetmeid ühissõidukitele soodusliiklusolude loomiseks;
+- 4) [Kehtetu]
 
 - 5) sõlmib vedajaga avaliku teenindamise lepinguid ja korraldab riigihankeid vedajate leidmiseks avalikule liiniveole;
 
@@ -16,8 +18,14 @@
 
 - 7) kehtestab avaliku teenindamise lepingu alusel teostatava liiniveo sõidukilomeetri hinna või piletihinnad;
 
-- 8) korraldab järelevalvet bussiliikluses tema antud liiniloa nõuete täitmise üle, rahvusvahelise liiniloa, sealhulgas Majandus- ja Kommunikatsiooniministeeriumi antud rahvusvahelise liiniloa nõuete täitmise üle, kui talle on käesoleva seaduse § 17 lõike 1 punkti 2 alusel pandud ülesanne anda rahvusvahelisi liinilubasid, samuti järelevalvet kaug-, maakonna-, valla- ja linnaliiniveol sõlmitud avaliku teenindamise lepingute täitmise üle, kui avaliku teenindamise kohustuse eest makstakse sihtotstarbelist toetust riigieelarvest, ning järelevalvet tema sõlmitud halduslepingu täitmise üle;
+- 8) korraldab järelevalvet kaug-, maakonna-, valla- ja linnaliiniveol sõlmitud avaliku teenindamise lepingute täitmise üle, kui avaliku teenindamise kohustuse eest makstakse sihtotstarbelist toetust riigieelarvest, ning järelevalvet tema sõlmitud halduslepingu täitmise ja käesolevast seadusest tulenevate kohustuste täitmise üle;
 
 - 9) nõustab valla- ja linnavalitsust ning piirkondlikku ühistranspordikeskust ühistranspordi avaliku teenindamise lepingu koostamise, rakendamise ja liinivõrgu kujundamise teemal.
 
-(2) Transpordiamet võib omavalitsusüksusega kokku leppida omavalitsusüksuse eelarvest avaliku teenindamise lepingu alusel teenindatava kaugliini toetamise ulatuses ja tingimustes.
+(2) Regionaal- ja Põllumajandusministeerium võib omavalitsusüksusega kokku leppida omavalitsusüksuse eelarvest avaliku teenindamise lepingu alusel teenindatava kaugliini toetamise ulatuses ja tingimustes.
+
+(3) Valdkonna eest vastutav minister võib määrusega kehtestada:
+
+- 1) ühistransporti korraldavatele riigi- ja omavalitsusasutustele ning vedajatele kohustusliku ühistranspordi töö- ja teenuste mahu arvutamise metoodika;
+
+- 2) teenindustaseme normid avaliku teenindamise lepingu alusel teostatavale maakonnaliiniveole.

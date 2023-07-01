@@ -4,9 +4,9 @@
 
 (1¹) Taimekaitseseadet, mille tehnilise kontrolli kehtivus lõpeb Vabariigi Valitsuse 2020. aasta 12. märtsil väljakuulutatud eriolukorra ajal, võib edasi kasutada eriolukorra ajal ja 60 päeva jooksul eriolukorra lõppemisest arvates.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud tehnilist kontrolli teeb selleks käesoleva seaduse alusel volitatud isik või Maaeluministeeriumi hallatav teadus- ja arendusasutus.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud tehnilist kontrolli teeb selleks käesoleva seaduse alusel volitatud isik või Regionaal- ja Põllumajandusministeeriumi hallatav teadus- ja arendusasutus.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud tehnilise kontrolli tegemiseks vajalikku täienduskoolitust korraldab Maaeluministeeriumi hallatav teadus- ja arendusasutus, kes väljastab selle kohta tunnistuse.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud tehnilise kontrolli tegemiseks vajalikku täienduskoolitust korraldab Regionaal- ja Põllumajandusministeeriumi hallatav teadus- ja arendusasutus, kes väljastab selle kohta tunnistuse.
 
 (3¹) Käesoleva paragrahvi lõikes 2 nimetatud isik peab kontrollitud taimekaitseseadmete kohta arvestust ja esitab eelmises kvartalis tehtud korralise tehnilise kontrolli andmed Põllumajandus- ja Toiduametile iga kvartali esimese kuu 15. kuupäevaks.
 

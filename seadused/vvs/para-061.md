@@ -1,9 +1,9 @@
-# § 61. Keskkonnaministeeriumi valitsemisala
+# § 61. Kliimaministeeriumi valitsemisala
 
-(1) Keskkonnaministeeriumi valitsemisalas on riigi keskkonna- ja looduskaitse korraldamine, maa ja ruumiandmekogudega seotud ülesannete täitmine, loodusvarade kasutamise, kaitse, taastootmise ja arvestamise korraldamine, kiirguskaitse tagamine, keskkonnajärelevalve, ilmavaatluste, loodus- ja mereuuringute, geoloogiliste, kartograafiliste ja geodeetiliste tööde korraldamine, maakatastri ja veekatastri pidamine ning vastavate õigusaktide eelnõude koostamine.
+(1) Kliimaministeeriumi valitsemisalas on rohereformi terviklik elluviimine, kliimapoliitika (sealhulgas kliimakavade koostamine, elluviimine ja täitmise järelevalve) kavandamine, ettevõtluse suunamine puhtamate tehnoloogiate poole; meremajanduse rahvusvahelise konkurentsivõime suurendamine, meremajanduse sektorite ja riigile kuuluva veesõidukipargi (välja arvatud Kaitseväe ja Kaitseliidu veesõidukite registris olevad veesõidukid) arendamine; taastuvenergia arendamise kiirendamine ja taastuvenergiaprojektide elluviimise koordineerimine; ringmajanduse ja jäätmekäitluspoliitika korraldamine; keskkonna- ja looduskaitse korraldamine, loodusvarade kasutamise, kaitse, taastootmise ja arvestamise korraldamine, keskkonnajärelevalve, ilmavaatluste, loodus- ja mereuuringute ning veekaitse ja -kasutamise korraldamine, merekeskkonna kaitse ja kasutamise poliitika ning välisõhu kaitse ning kiirgus- ja tuumaohutuse alase poliitika kujundamine ja keskkonnaseire korraldamine; energeetika, maapõueressursside kasutamise korraldamine, geoloogiline kaardistamine ja riikliku geoloogilise kompetentsi tagamine, elamumajandus ja ehitus, transport (sealhulgas veondus, rahvusvaheline ühistransport, transiit, logistika ja transporditaristu), liikluskorraldus (sealhulgas liiklus raudteel, maanteedel ja tänavatel, vee- ja õhuteedel), transpordisüsteemide, liikuvuse ja liikuvusteenuste (sealhulgas ühistranspordi taristu investeeringud ja hanked ning transpordivaldkonna taristu ja riigile kuuluvate veesõidukite, välja arvatud Kaitseväe ja Kaitseliidu veesõidukite registris olevad veesõidukid, hanked) planeerimine ja plaanide elluviimine, liiklusohutuse suurendamine ning vastavate õigusaktide eelnõude koostamine.
 
-(2) Keskkonnaministeeriumi valitsemisalas on järgmised ametid:
+(2) Kliimaministeeriumi valitsemisalas on järgmised ametid:
 
-- 1) Maa-amet;
+- 1) Keskkonnaamet;
 
-- 2) Keskkonnaamet.
+- 2) Transpordiamet.

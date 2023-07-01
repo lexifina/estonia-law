@@ -6,12 +6,12 @@
 
 - 1) Põllumajandus- ja Toiduamet – maa kuivendusseisundi ja maaparanduse keskkonnamõju puhul;
 
-- 2) Maaeluministeeriumi hallatav asutus, kelle ülesanne on koordineerida ja arendada põllu- ja maamajanduse valdkonna teadmussiiret, nõuandeteenust ja innovatsiooni toetavat tegevust – maa lubjatarbe ja maakasutuse keskkonnamõju puhul.
+- 2) Regionaal- ja Põllumajandusministeeriumi hallatav asutus, kelle ülesanne on koordineerida ja arendada põllu- ja maamajanduse valdkonna teadmussiiret, nõuandeteenust ja innovatsiooni toetavat tegevust – maa lubjatarbe ja maakasutuse keskkonnamõju puhul.
 
 (3) Seiret tegev isik võib seireks vajalikke tegevusi teha üksnes kinnisasja omaniku nõusolekul.
 
 (4) Maaparandusseire käigus võetud proove võib analüüsida selleks akrediteeritud isik või asutus.
 
-(5) Proovide võtmise ja analüüsimisega seotud kulud kaetakse riigieelarves Maaeluministeeriumile selleks ettenähtud vahendite arvelt.
+(5) Proovide võtmise ja analüüsimisega seotud kulud kaetakse riigieelarves Regionaal- ja Põllumajandusministeeriumile selleks ettenähtud vahendite arvelt.
 
 (6) Seire tulemused avalikustatakse käesoleva paragrahvi lõikes 2 nimetatud asutuste veebilehtedel ning lisaks võib need avaldada paberkandjal.

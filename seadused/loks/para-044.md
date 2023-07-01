@@ -10,7 +10,7 @@
 
 (5) Loaomanik säilitab loomkatse protokolle ja katseloomade arvestuse andmeid viis aastat loomkatse lõppemisest arvates.
 
-(6) Loaomanik esitab iga eelmisel aastal läbiviidud või poolelioleva loomkatse kohta protokolli Maaeluministeeriumile 1. veebruariks.
+(6) Loaomanik esitab iga eelmisel aastal läbiviidud või poolelioleva loomkatse kohta protokolli Regionaal- ja Põllumajandusministeeriumile 1. veebruariks.
 
 (7) Kui loomkatseprojekti loale on märgitud loomkatseprojekti järelhindamise vajadus, koostab loaomanik läbiviidud loomkatseprojekti kohta loomkatse järelhindamise vormikohase protokolli.
 

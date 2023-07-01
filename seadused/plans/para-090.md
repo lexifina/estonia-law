@@ -1,6 +1,6 @@
 # § 90. Üldplaneeringu heakskiitmine
 
-(1) Üldplaneering esitatakse heakskiitmiseks Rahandusministeeriumile. Koos üldplaneeringuga esitatakse avalikul väljapanekul kirjalikud arvamused, mida planeeringu koostamisel ei arvestatud, ja üldplaneeringu koostamise korraldaja põhjendatud seisukoht arvamuste arvestamata jätmise kohta.
+(1) Üldplaneering esitatakse heakskiitmiseks Regionaal- ja Põllumajandusministeeriumile. Koos üldplaneeringuga esitatakse avalikul väljapanekul kirjalikud arvamused, mida planeeringu koostamisel ei arvestatud, ja üldplaneeringu koostamise korraldaja põhjendatud seisukoht arvamuste arvestamata jätmise kohta.
 
 (2) Valdkonna eest vastutav minister või tema volitatud ametnik kiidab üldplaneeringu heaks või keeldub üldplaneeringu heakskiitmisest 60 päeva jooksul selle esitamisest arvates. Põhjendatud juhul võib tähtaega pikendada 90 päevani.
 

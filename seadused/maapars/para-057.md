@@ -12,4 +12,4 @@
 
 (6) Põllumajandus- ja Toiduamet teeb maaparandushoiukava avaliku väljapaneku ja arutelu tulemuste alusel maaparandushoiukavas vajalikud parandused ja täiendused.
 
-(7) Valdkonna eest vastutav minister kehtestab käskkirjaga maaparandushoiukava, mis avalikustatakse Maaeluministeeriumi veebilehel.
+(7) Valdkonna eest vastutav minister kehtestab käskkirjaga maaparandushoiukava, mis avalikustatakse Regionaal- ja Põllumajandusministeeriumi veebilehel.

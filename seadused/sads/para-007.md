@@ -1,6 +1,6 @@
 # § 7. Akvatooriumi määramise kooskõlastamine ja määramise otsustamine
 
-(1) Akvatooriumi määramiseks peab olema Transpordiameti kooskõlastus, mille taotleb Majandus- ja Kommunikatsiooniministeerium või valla- või linnavalitsus.
+(1) Akvatooriumi määramiseks peab olema Transpordiameti kooskõlastus, mille taotleb Kliimaministeerium või valla- või linnavalitsus.
 
 (2) Kui akvatooriumi määrab või selle kehtivust pikendab valdkonna eest vastutav minister, peab lisaks käesoleva paragrahvi lõikes 1 nimetatud kooskõlastusele olema valla- või linnavolikogu kooskõlastus, välja arvatud juhul, kui kehtiva üld- või detailplaneeringuga on juba määratud sadama asukoht.
 

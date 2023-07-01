@@ -76,7 +76,7 @@
 
 - 3) jäätmete käitlemisega seotud teenuse ostmise konkurentsi alusel ja teenuse pakkuja valimise korra avalikustamise tootjate ühenduse veebilehel;
 
-- 4) jäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavuse Keskkonnaministeeriumile ja järelevalve õigust omavale isikule;
+- 4) jäätmete kogumise ja taaskasutamisega seotud andmete kättesaadavuse Kliimaministeeriumile ja järelevalve õigust omavale isikule;
 
 - 5) oma veebilehel tootjate poolt tehtud sissemaksete suuruse avalikustamise turule lastud probleemtootemassi tonni kohta;
 

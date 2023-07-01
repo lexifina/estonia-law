@@ -6,6 +6,6 @@
 
 (2¹) Käesoleva paragrahvi lõigetes 1 ja 2 pandud kohustuste täitmist planeerides ning neid kohustusi täites konsulteerivad riigi- ja kohalike omavalitsusüksuste asutused vajaduse korral asjakohaste huvigruppide ning mittetulundusühendustega, kellel on õigustatud huvi aidata võidelda soolise diskrimineerimise vastu, toetamaks võrdse kohtlemise põhimõtte järgimist.
 
-(3) Valdkonna eest vastutav minister annab soovitusi käesoleva paragrahvi lõigetes 1 ja 2 toodud kohustuste täitmiseks. Soovitused avalikustatakse Sotsiaalministeeriumi veebilehel.
+(3) Valdkonna eest vastutav minister annab ja avaldab soovitusi käesoleva paragrahvi lõigetes 1 ja 2 nimetatud kohustuste täitmiseks.
 
 (4) Riigi- ja kohalike omavalitsusüksuste asutuste poolt moodustatud komisjonides, nõukogudes ja teistes kollegiaalsetes kogudes peavad võimaluse korral olema esindatud mõlemad sugupooled.

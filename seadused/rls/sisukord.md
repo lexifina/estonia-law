@@ -64,15 +64,21 @@
 
     - 1. jaotis Konkurentsiseaduse alusel tehtavad toimingud
 
-- 6. peatükk Keskkonnaministeeriumi valitsemisala toimingud
+- 6. peatükk Kliimaministeeriumi valitsemisala toimingud
 
-  - 1. jagu Keskkonnaministeeriumi toimingud
+  - 1. jagu Kliimaministeeriumi toimingud
 
     - 1. jaotis Keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse alusel tehtavad toimingud
 
     - 2. jaotis Geneetiliselt muundatud organismide keskkonda viimise seaduse alusel tehtavad toimingud
 
     - 3. jaotis Atmosfääriõhu kaitse seaduse alusel tehtavad toimingud
+
+    - 4. jaotis Ühistranspordiseaduse alusel tehtavad toimingud
+
+    - 5. jaotis Autoveoseaduse alusel tehtavad toimingud
+
+    - 6. jaotis Lennundusseaduse alusel tehtavad toimingud
 
   - 2. jagu Keskkonnaministeeriumi ja Keskkonnaameti toimingud
 
@@ -98,6 +104,18 @@
 
     - 9. jaotis Keskkonnaseadustiku üldosa seaduse alusel tehtavad toimingud
 
+  - 3¹. jagu Konkurentsiameti toimingud
+
+    - 1. jaotis Elektrituruseaduse alusel tehtavad toimingud
+
+    - 2. jaotis Maagaasiseaduse alusel tehtavad toimingud
+
+    - 3. jaotis Kaugkütteseaduse alusel tehtavad toimingud
+
+    - 4. jaotis Raudteeseaduse alusel tehtavad toimingud
+
+    - 5. jaotis Riigilõivu tasumine
+
   - 4. jagu Maa-ameti toimingud
 
     - 1. jaotis Maakatastriseaduse alusel tehtavad toimingud
@@ -109,6 +127,30 @@
     - 1. jaotis Keskkonnaregistri seaduse alusel tehtavad toimingud
 
     - 2. jaotis Metsaseaduse alusel tehtavad toimingud
+
+  - 6. jagu Transpordiameti toimingud
+
+    - 1. jaotis Transpordiameti toimingud lennunduse valdkonnas
+
+      - 1. alljaotis Lennundusseaduse alusel tehtavad toimingud
+
+    - 2. jaotis Transpordiameti toimingud merenduse valdkonnas
+
+      - 1. alljaotis Laeva lipuõiguse ja laevaregistrite seaduse alusel tehtavad toimingud
+
+      - 2. alljaotis Meresõiduohutuse seaduse alusel tehtavad toimingud
+
+      - 3. alljaotis Sadamaseaduse alusel tehtavad toimingud
+
+      - 4. alljaotis Kaubandusliku meresõidu seaduse alusel tehtavad toimingud
+
+      - 5. alljaotis Liiklusseaduse alusel tehtavad toimingud
+
+    - 3. jaotis Transpordiameti toimingud maismaatranspordi valdkonnas
+
+  - 7. jagu Ehitisregistri toimingud
+
+    - 1. jaotis Ehitusseadustiku alusel tehtavad toimingud
 
 - 7. peatükk Kultuuriministeeriumi valitsemisala toimingud
 
@@ -130,7 +172,7 @@
 
   - 2. jagu Konkurentsiameti toimingud
 
-    - 1. jaotis
+    - 1. jaotis Konkurentsiseaduse alusel tehtavad toimingud
 
     - 2. jaotis Postiseaduse alusel tehtavad toimingud
 
@@ -241,6 +283,42 @@
     - 1. jaotis Maksukorralduse seaduse alusel tehtavad toimingud
 
     - 2. jaotis Hasartmänguseaduse alusel tehtavad toimingud
+
+- 10¹. peatükk Regionaal- ja Põllumajandusministeeriumi valitsemisala toimingud
+
+  - 1. jagu Valdkonna eest vastutava ministri toimingud
+
+    - 1. jaotis Toiduseaduse ja veterinaarseaduse alusel tehtavad toimingud
+
+    - 2. jaotis Ühistranspordiseaduse alusel tehtavad toimingud
+
+  - 2. jagu Konkurentsiameti toimingud
+
+    - 1. jaotis Postiseaduse alusel tehtavad toimingud
+
+  - 3. jagu Maa-ameti toimingud
+
+    - 1. jaotis Maakatastriseaduse alusel tehtavad toimingud
+
+  - 4. jagu Põllumajandus- ja Toiduameti toimingud
+
+    - 1. jaotis Taimede paljundamise ja sordikaitse seaduse alusel tehtavad toimingud
+
+    - 2. jaotis Taimekaitseseaduse alusel tehtavad toimingud
+
+    - 3. jaotis Väetiseseaduse alusel tehtavad toimingud
+
+    - 4. jaotis Maaparandusseaduse alusel tehtavad toimingud
+
+    - 5. jaotis Söödaseaduse alusel tehtavad toimingud
+
+    - 6. jaotis Mahepõllumajanduse seaduse alusel tehtavad toimingud
+
+    - 7. jaotis Toiduseaduse ja veterinaarseaduse alusel tehtavad toimingud
+
+    - 8. jaotis Loomakaitseseaduse alusel tehtavad toimingud
+
+    - 9. jaotis Alkoholiseaduse alusel tehtavad toimingud
 
 - 11. peatükk Siseministeeriumi valitsemisala toimingud
 

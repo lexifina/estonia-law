@@ -20,4 +20,4 @@
 
 - 8) tööandjate organisatsiooni esindaja.
 
-(3) Nõuandvat komisjoni juhib Majandus- ja Kommunikatsiooniministeeriumi esindaja.
+(3) Nõuandvat komisjoni juhib Kliimaministeeriumi esindaja.

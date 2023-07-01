@@ -26,4 +26,4 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud andmeid säilitatakse kümme aastat kollektiivlepingu lõppemisest arvates.
 
-(6) Kollektiivlepingute andmekogu vastutav töötleja on Sotsiaalministeerium.
+(6) Kollektiivlepingute andmekogu vastutav töötleja on Majandus- ja Kommunikatsiooniministeerium.

@@ -6,7 +6,7 @@
 
 (3) Pakendiregistrisse kantavad andmed, nende esitamise kord, juurdepääs registri andmetele ja arvestuse aluseks olevatele algdokumentidele ning rahvusvahelistest kohustustest tulenev andmete edastamise kord kehtestatakse käesoleva paragrahvi lõikes 2 nimetatud põhimäärusega.
 
-(4) Pakendiregistri vastutav töötleja on Keskkonnaministeerium.
+(4) Pakendiregistri vastutav töötleja on Kliimaministeerium.
 
 (5) Pakendiregistri vastutaval töötlejal, Keskkonnaametil ning Maksu- ja Tolliametil on õigus tutvuda neile seadusega pandud ülesannete täitmisel käesoleva seaduse § 24 lõigetes 1, 3, 4 ja 6 nimetatud arvestuse algdokumentide ja nende alusel koostatud koondandmetega.
 

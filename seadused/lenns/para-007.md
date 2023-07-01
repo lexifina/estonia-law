@@ -1,6 +1,6 @@
 # § 7. Tsiviillennunduse riiklik juhtimine
 
-(1) Tsiviillennunduse riiklikku juhtimist teostavad Vabariigi Valitsus, Majandus- ja Kommunikatsiooniministeerium ning Transpordiamet käesoleva seadusega sätestatud pädevuse piires.
+(1) Tsiviillennunduse riiklikku juhtimist teostavad Vabariigi Valitsus, Kliimaministeerium ning Transpordiamet käesoleva seadusega sätestatud pädevuse piires.
 
 (2) [Kehtetu]
 

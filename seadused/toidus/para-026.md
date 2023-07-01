@@ -26,4 +26,4 @@
 
 (6) Käesoleva paragrahvi lõikes 5 viidatud juhendis esitatud soovituste kooskõla toiduhügieeninõuetega hindab Põllumajandus- ja Toiduamet, kellel on õigus teha ettepanekuid juhendi muutmise kohta.
 
-(7) Käesoleva paragrahvi lõikes 5 nimetatud isik esitab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 artiklis 7 toodud nõuetele vastavaks hinnatud juhendi Maaeluministeeriumile, kes edastab selle nimetatud määruses sätestatud juhtudel Euroopa Komisjonile.
+(7) Käesoleva paragrahvi lõikes 5 nimetatud isik esitab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 852/2004 artiklis 7 toodud nõuetele vastavaks hinnatud juhendi Regionaal- ja Põllumajandusministeeriumile, kes edastab selle nimetatud määruses sätestatud juhtudel Euroopa Komisjonile.

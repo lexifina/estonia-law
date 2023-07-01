@@ -14,7 +14,7 @@
 
 (2) Alkoholiregistri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Alkoholiregistri vastutav töötleja on Maaeluministeerium ja volitatud töötleja määratakse alkoholiregistri põhimääruses.
+(3) Alkoholiregistri vastutav töötleja on Regionaal- ja Põllumajandusministeerium ja volitatud töötleja määratakse alkoholiregistri põhimääruses.
 
 (4) Alkoholiregistrisse kantakse:
 

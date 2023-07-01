@@ -24,6 +24,6 @@
 
 - 4) käesoleva seaduse § 61 lõigetes 1 ja 3–8 nimetatud andmed.
 
-(5) Registri vastutav töötleja on Maaeluministeerium. Registri volitatud töötleja määratakse registri põhimääruses.
+(5) Registri vastutav töötleja on Regionaal- ja Põllumajandusministeerium. Registri volitatud töötleja määratakse registri põhimääruses.
 
 (6) Registri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.

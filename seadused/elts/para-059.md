@@ -50,7 +50,7 @@
 
 (2⁸) Süsteemihaldur esitab riigiabi ja vähese tähtsusega abi registrile andmed käesoleva paragrahvi lõikes 2⁵ nimetatud toetust saanud isikule antud riigiabi kohta vastavalt konkurentsiseaduse § 49² lõikele 3 ning säilitab riigiabi andmisega seotud dokumente 10 aastat käesoleva paragrahvi lõike 2⁵ alusel viimase toetuse andmisest arvates.
 
-(3) Konkurentsiamet võib kooskõlastada tootja taotluse alusel käesoleva paragrahvi lõike 2 punktides 1–3 nimetatud toetuse määrast erineva määra, kui elektrienergia on toodetud tõhusa koostootmise režiimil taastuvast energiaallikast või turbast. Uue toetuse määra kooskõlastamisel esitab Majandus- ja Kommunikatsiooniministeerium Euroopa Komisjonile eraldi riigiabi teatise vastavalt konkurentsiseaduse §-le 34¹. Konkurentsiameti uut kooskõlastatud toetuse määra hakkab põhivõrguettevõtja rakendama pärast Euroopa Komisjoni lubavat otsust.
+(3) Konkurentsiamet võib kooskõlastada tootja taotluse alusel käesoleva paragrahvi lõike 2 punktides 1–3 nimetatud toetuse määrast erineva määra, kui elektrienergia on toodetud tõhusa koostootmise režiimil taastuvast energiaallikast või turbast. Uue toetuse määra kooskõlastamisel esitab Kliimaministeerium Euroopa Komisjonile eraldi riigiabi teatise vastavalt konkurentsiseaduse §-le 34¹. Konkurentsiameti uut kooskõlastatud toetuse määra hakkab põhivõrguettevõtja rakendama pärast Euroopa Komisjoni lubavat otsust.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud toetuse määra kooskõlastamisel võetakse arvesse, et toetus koos elektrienergia turuhinnaga peab võimaldama tootjal:
 

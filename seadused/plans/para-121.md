@@ -1,6 +1,6 @@
 # § 121. Kohaliku omavalitsuse eriplaneeringu heakskiitmine
 
-(1) Kohaliku omavalitsuse eriplaneering esitatakse heakskiitmiseks Rahandusministeeriumile. Koos kohaliku omavalitsuse eriplaneeringuga esitatakse avalikul väljapanekul kirjalikud arvamused, mida planeeringu koostamisel ei arvestatud, ja kohaliku omavalitsuse eriplaneeringu koostamise korraldaja põhjendatud seisukoht arvamuste arvestamata jätmise kohta.
+(1) Kohaliku omavalitsuse eriplaneering esitatakse heakskiitmiseks Regionaal- ja Põllumajandusministeeriumile. Koos kohaliku omavalitsuse eriplaneeringuga esitatakse avalikul väljapanekul kirjalikud arvamused, mida planeeringu koostamisel ei arvestatud, ja kohaliku omavalitsuse eriplaneeringu koostamise korraldaja põhjendatud seisukoht arvamuste arvestamata jätmise kohta.
 
 (2) Valdkonna eest vastutav minister või tema volitatud ametnik kiidab kohaliku omavalitsuse eriplaneeringu heaks või keeldub selle heakskiitmisest 60 päeva jooksul kohaliku omavalitsuse eriplaneeringu esitamisest arvates. Põhjendatud juhul võib tähtaega pikendada 90 päevani.
 

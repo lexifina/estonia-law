@@ -14,7 +14,7 @@
 
 (7) Erivaru tase energiatoodete kaupa peab vastama teatud arvu päevade varule keskmise päevase sisetarbimise alusel, mida mõõdetakse nende toornafta ekvivalendi põhjal käesoleva paragrahvi lõikes 5 sätestatud võrdlusaasta jooksul. Erivaru taset päevades kohaldatakse võrdselt kõikide erivaru koosseisu kuuluvate energiatoodete suhtes.
 
-(8) Kui on otsustatud moodustada erivaru, saadab Majandus- ja Kommunikatsiooniministeerium Euroopa Komisjonile teatise, milles märgitakse erivaru koosseis, tase päevades ja erivaru hoidmise kohustuse kestus.
+(8) Kui on otsustatud moodustada erivaru, saadab Kliimaministeerium Euroopa Komisjonile teatise, milles märgitakse erivaru koosseis, tase päevades ja erivaru hoidmise kohustuse kestus.
 
 (9) Käesoleva paragrahvi lõikes 3 nimetatud erivaru hoidmise kohustuse kestuse jooksul võib erivaru koguseid ajutiselt vähendada vaid varu roteerimiseks.
 

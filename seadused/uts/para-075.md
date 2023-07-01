@@ -6,9 +6,9 @@ Registrisse esitavad andmeid:
 
 - 2) [Kehtetu]
 
-- 3) riigisisese kaugliini liiniloa ja sõiduplaani, maakonnaliini, avaliku teenindamise lepingu, selle alusel teenindatavate liinide sõiduplaanide ning ühissõidukipeatuste kohta Transpordiamet või piirkondlik ühistranspordikeskus, kui teda on volitatud täitma Transpordiameti ülesandeid;
+- 3) riigisisese kaugliini liiniloa ja sõiduplaani, maakonnaliini, avaliku teenindamise lepingu, selle alusel teenindatavate liinide sõiduplaanide ning ühissõidukipeatuste kohta Regionaal- ja Põllumajandusministeerium või piirkondlik ühistranspordikeskus, kui teda on volitatud täitma Regionaal- ja Põllumajandusministeeriumi ülesandeid;
 
-- 4) rahvusvaheliste kaugbussiliinide liinilubade ja nende liinide sõiduplaanide kohta Majandus- ja Kommunikatsiooniministeerium või Transpordiamet, kui talle on käesoleva seaduse § 17 lõike 1 punkti 2 alusel pandud ülesanne anda rahvusvahelisi liinilubasid;
+- 4) rahvusvaheliste kaugbussiliinide liinilubade ja nende liinide sõiduplaanide kohta Regionaal- ja Põllumajandusministeerium;
 
 - 5) riigisiseste rongi-, laeva- ja lennuliinide sõiduplaanide, avaliku teenindamise lepingute, kehtivate piletihindade ja sõidusoodustuste kohta vedaja;
 

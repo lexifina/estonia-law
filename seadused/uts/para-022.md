@@ -8,9 +8,9 @@
 
 (4) Avaliku teenindamise kohustuse määramise korral peab pädev asutus välja töötama abinõude programmi avaliku teenindamise jätkamiseks pärast määratud avaliku teenindamise kohustuse kehtivuse lõppemist. Abinõude programmi peab pädev asutus kolme kuu jooksul pärast avaliku teenindamise kohustuse määramist esitama kinnitamiseks järgmiselt:
 
-- 1) Majandus- ja Kommunikatsiooniministeerium Vabariigi Valitsusele;
+- 1) Regionaal- ja Põllumajandusministeerium Vabariigi Valitsusele;
 
-- 2) Transpordiamet Majandus- ja Kommunikatsiooniministeeriumile;
+- 2) [Kehtetu]
 
 - 3) valla- või linnavalitsus valla- või linnavolikogule.
 

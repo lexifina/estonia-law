@@ -12,7 +12,7 @@
 
 (3) Koostööprojektiga ei tohi takistada Euroopa Parlamendi ja nõukogu direktiivi 2009/28/EÜ I lisas sätestatud taastuvast energiaallikast toodetud energia osakaalu saavutamist.
 
-(4) Tootja teavitab oma soovist koostööprojektis osaleda Majandus- ja Kommunikatsiooniministeeriumi. Teates peavad sisalduma:
+(4) Tootja teavitab oma soovist koostööprojektis osaleda Kliimaministeeriumi. Teates peavad sisalduma:
 
 - 1) kavandatava, renoveeritava või renoveeritud tootmisseadme kirjeldus;
 

@@ -8,7 +8,7 @@
 
 - 2) koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfond.
 
-(2¹) Töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vahenditest ning riigieelarvest Sotsiaalministeeriumi eelarve kaudu sihtotstarbeliselt eraldatud vahenditest moodustatakse tööturuteenuste ja -toetuste sihtkapital (edaspidi sihtkapital).
+(2¹) Töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vahenditest ning riigieelarvest sihtotstarbeliselt eraldatud vahenditest moodustatakse tööturuteenuste ja -toetuste sihtkapital (edaspidi sihtkapital).
 
 (3) Käesoleva paragrahvi lõigetes 2 ja 2¹ nimetatud sihtfonde ja sihtkapitali valitseb töötukassa.
 

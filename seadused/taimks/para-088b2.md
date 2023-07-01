@@ -6,7 +6,7 @@
 
 (3) [Kehtetu]
 
-(4) Põllumajandus- ja Toiduamet kogub, süstematiseerib ning säilitab Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artiklites 19, 22–24 ja 34 sätestatud uuringute tegemise käigus teavet ohtlike taimekahjustajate ja kahjustajavabas piirkonnas taimekahjustajate esinemise, vallandumise ja leviku kohta (edaspidi taimetervise seire). Põllumajandus- ja Toiduamet teavitab taimetervise seire tulemusest Euroopa Komisjoni, teiste liikmesriikide pädevaid asutusi ja Maaeluministeeriumi kirjalikult Euroopa Liidu õigusaktides sätestatud korras.
+(4) Põllumajandus- ja Toiduamet kogub, süstematiseerib ning säilitab Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artiklites 19, 22–24 ja 34 sätestatud uuringute tegemise käigus teavet ohtlike taimekahjustajate ja kahjustajavabas piirkonnas taimekahjustajate esinemise, vallandumise ja leviku kohta (edaspidi taimetervise seire). Põllumajandus- ja Toiduamet teavitab taimetervise seire tulemusest Euroopa Komisjoni, teiste liikmesriikide pädevaid asutusi ja Regionaal- ja Põllumajandusministeeriumi kirjalikult Euroopa Liidu õigusaktides sätestatud korras.
 
 (5) Põllumajandus- ja Toiduamet koostab Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artiklis 23 nimetatud mitmeaastased uuringukavad ja sama määruse artiklis 25 nimetatud situatsiooniplaanid ning täidab teisi nimetatud artiklite kohaselt liikmesriigile antud ülesandeid.
 

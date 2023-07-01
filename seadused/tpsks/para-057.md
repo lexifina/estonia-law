@@ -4,4 +4,4 @@
 
 (2) Registri eesmärk on tagada sordi säilitamine, kaitsealuse sordi omaniku õiguste kaitse, registripidaja seadusest tulenevate ülesannete täitmine ja tõhus järelevalve käesolevas seaduses sätestatud nõuete täitmise üle.
 
-(3) Registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja määratakse registri põhimääruses.
+(3) Registri vastutav töötleja on Regionaal- ja Põllumajandusministeerium ja volitatud töötleja määratakse registri põhimääruses.

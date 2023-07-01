@@ -8,4 +8,4 @@
 
 (3¹) Eestis tekkinud radioaktiivsed jäätmed lõppladustatakse Eestis, välja arvatud juhul, kui jäätmete lõppladustamise eesmärgil väljaveo ajaks on olemas Eesti ja teise Euroopa Liidu liikmesriigi või kolmanda riigi vahel jõustunud kokkulepe lõppladustamiseks ettenähtud rajatise kasutamiseks selles riigis.
 
-(4) Radioaktiivsete jäätmete vahe- ja lõppladustamist korraldab Majandus- ja Kommunikatsiooniministeerium.
+(4) Radioaktiivsete jäätmete vahe- ja lõppladustamist korraldab Kliimaministeerium.

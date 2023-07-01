@@ -1,6 +1,6 @@
 # § 72. Maakonnaplaneeringu ülevaatamise kohustus
 
-(1) Rahandusministeerium vaatab maakonnaplaneeringud koos üleriigilise planeeringuga üle vähemalt iga viie aasta tagant ja esitab Vabariigi Valitsusele kokkuvõtte maakonnaplaneeringute ülevaatamise tulemustest, sealhulgas kehtestatud üldplaneeringutest, kuue kuu jooksul ülevaatamisest arvates.
+(1) Regionaal- ja Põllumajandusministeerium vaatab maakonnaplaneeringud koos üleriigilise planeeringuga üle vähemalt iga viie aasta tagant ja esitab Vabariigi Valitsusele kokkuvõtte maakonnaplaneeringute ülevaatamise tulemustest, sealhulgas kehtestatud üldplaneeringutest, kuue kuu jooksul ülevaatamisest arvates.
 
 (2) Maakonnaplaneeringu ülevaatamisega selgitatakse välja:
 

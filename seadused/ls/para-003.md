@@ -2,7 +2,7 @@
 
 (1) Riikliku liiklusohutuspoliitika töötab välja Vabariigi Valitsus.
 
-(2) Liiklejate turvalisuse ja liiklusohutuse tagamist korraldab Majandus- ja Kommunikatsiooniministeerium.
+(2) Liiklejate turvalisuse ja liiklusohutuse tagamist korraldab Kliimaministeerium.
 
 (3) Liiklusjärelevalvet korraldab Siseministeerium.
 

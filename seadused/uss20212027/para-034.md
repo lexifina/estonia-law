@@ -1,6 +1,6 @@
 # § 34. Liikmesriigi, korraldusasutuse, sekretariaadi, auditeeriva asutuse ja kontrollija ülesannete täitmine
 
-(1) Rahandusministeerium täidab Interregi programmi elluviimisega seotud liikmesriigi ülesandeid, mis on sätestatud Euroopa Parlamendi ja nõukogu määrustes (EL) 2021/1060 ning (EL) 2021/1059.
+(1) Regionaal- ja Põllumajandusministeerium täidab Interregi programmi elluviimisega seotud liikmesriigi ülesandeid, mis on sätestatud Euroopa Parlamendi ja nõukogu määrustes (EL) 2021/1060 ning (EL) 2021/1059.
 
 (2) Korraldusasutus on Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1059 artikli 45 lõike 1 ja artikli 46 tähenduses Riigi Tugiteenuste Keskus.
 
@@ -16,7 +16,7 @@
 
 (8) Kui Eestist väljaspool asuv korraldusasutus loob Eestisse info- või kontaktpunkti, täidab info- või kontaktpunkti ülesandeid Riigi Tugiteenuste Keskus.
 
-(9) Kui Rahandusministeerium loob Interregi programmi info- või kontaktpunkti, täidab info- või kontaktpunkti ülesandeid Riigi Tugiteenuste Keskus või valdkonna eest vastutava ministri halduskoostöö seaduse tähenduses halduslepinguga volitatud muu juriidiline isik.
+(9) Kui Regionaal- ja Põllumajandusministeerium loob Interregi programmi info- või kontaktpunkti, täidab info- või kontaktpunkti ülesandeid Riigi Tugiteenuste Keskus või valdkonna eest vastutava ministri halduskoostöö seaduse tähenduses halduslepinguga volitatud muu juriidiline isik.
 
 (10) Kui käesoleva paragrahvi lõigetes 4 ja 9 nimetatud info- või kontaktpunktiks on juriidiline isik, kellega sõlmitakse halduskoostöö seaduses sätestatud korras haldusleping, ei kohaldata halduskoostöö seaduse § 5 lõikeid 2 ja 3, § 6 lõikeid 1 ja 2, § 13 ega § 14 lõikeid 1 ja 3.
 

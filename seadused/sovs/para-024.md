@@ -1,6 +1,6 @@
 # § 24. Soolise võrdõiguslikkuse nõukogu
 
-(1) Soolise võrdõiguslikkuse nõukogu on Sotsiaalministeeriumi juures asuv nõuandev kogu, kes:
+(1) Soolise võrdõiguslikkuse nõukogu on Majandus- ja Kommunikatsiooniministeeriumi juures asuv nõuandev kogu, kes:
 
 - 1) kinnitab soolise võrdõiguslikkuse poliitika üldsuunad ning täidab käesolevas seaduses ja põhimääruses ettenähtud ülesandeid;
 

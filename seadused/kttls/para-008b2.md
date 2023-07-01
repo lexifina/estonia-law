@@ -12,11 +12,11 @@
 
 - 2) dokumendid, mis tõendavad kandidaadi vastavust käesoleva seaduse §-s 8¹ sätestatud nõuetele.
 
-(3) Kui tööandjate ja ametiühingute keskliidud ei saavuta riikliku lepitaja kandidaadi suhtes tähtaegselt kokkulepet, valitakse riikliku lepitaja kandidaat Sotsiaalministeeriumi korraldatud avaliku konkursi korras.
+(3) Kui tööandjate ja ametiühingute keskliidud ei saavuta riikliku lepitaja kandidaadi suhtes tähtaegselt kokkulepet, valitakse riikliku lepitaja kandidaat Majandus- ja Kommunikatsiooniministeeriumi korraldatud avaliku konkursi korras.
 
 (4) Konkursi komisjon on kolmeliikmeline ning sellesse kuuluvad valdkonna eest vastutav minister, tööandjate keskliidu esindaja ja ametiühingute keskliidu esindaja. Kui ametiühingute või tööandjate keskliite on rohkem kui üks, nimetavad nii ametiühingute keskliidud kui ka tööandjate keskliidud kumbki ühe esindaja. Komisjon langetab otsuse riikliku lepitaja kandidaadi kohta lihthäälteenamusega.
 
-(5) Sotsiaalministeerium teavitab konkursi lõpptulemustest konkursi võitnud isikut ja valituks mitteosutunud kandidaate kirjalikku taasesitamist võimaldavas vormis viie tööpäeva jooksul alates konkursi lõpptulemuste selgumisest.
+(5) Majandus- ja Kommunikatsiooniministeerium teavitab konkursi lõpptulemustest konkursi võitnud isikut ja valituks mitteosutunud kandidaate kirjalikku taasesitamist võimaldavas vormis viie tööpäeva jooksul alates konkursi lõpptulemuste selgumisest.
 
 (6) Kui käesoleva paragrahvi lõike 3 alusel ei õnnestu riikliku lepitaja kandidaati valida, esitab riikliku lepitaja kandidaadi Vabariigi Valitsusele valdkonna eest vastutav minister.
 

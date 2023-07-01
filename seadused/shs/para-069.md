@@ -28,7 +28,7 @@
 
 (7) Rehabilitatsiooniprogrammi kriteeriumidele vastavuse hindamiseks moodustab valdkonna eest vastutav minister Sotsiaalkindlustusameti juurde rehabilitatsiooniprogrammide hindamise nõuandva komisjoni, mille arvamus ei ole Sotsiaalkindlustusametile rehabilitatsiooniprogrammi kinnitamisel siduv.
 
-(8) Rehabilitatsiooniprogrammi hindamise komisjoni kuulub Sotsiaalkindlustusameti, Sotsiaalministeeriumi, Eesti Töötukassa, Sotsiaalministeeriumi hallatava riigiasutuse ja puuetega inimeste huve esindava organisatsiooni esindaja. Rehabilitatsiooniprogrammi hindamise komisjon kaasab iga programmi hindamisse vähemalt kaks erialaeksperti.
+(8) Rehabilitatsiooniprogrammi hindamise komisjoni kuulub Sotsiaalkindlustusameti, Haridus- ja Teadusministeeriumi, Eesti Töötukassa, Haridus- ja Teadusministeeriumi hallatava riigiasutuse ja puuetega inimeste huve esindava organisatsiooni esindaja. Rehabilitatsiooniprogrammi hindamise komisjon kaasab iga programmi hindamisse vähemalt kaks erialaeksperti.
 
 (9) Sotsiaalkindlustusamet hindab rehabilitatsiooniprogrammi järgmiste kriteeriumide põhjal:
 

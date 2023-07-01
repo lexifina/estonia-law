@@ -1,6 +1,6 @@
 # § 4. Planeerimisalase tegevuse korraldaja
 
-(1) Planeerimisalase tegevuse korraldaja on vastavalt pädevusele Rahandusministeerium, muu valitsusasutus või kohaliku omavalitsuse üksus.
+(1) Planeerimisalase tegevuse korraldaja on vastavalt pädevusele Regionaal- ja Põllumajandusministeerium, muu valitsusasutus või kohaliku omavalitsuse üksus.
 
 (2) Planeerimisalase tegevuse korraldaja ülesanded on:
 
@@ -34,4 +34,4 @@
 
 - 4) tagama planeeringu õigusaktidele vastavuse.
 
-(7) Euroopa Liidu ja Euroopa Majanduspiirkonna kutsekvalifikatsiooni tunnustamise puhul kohaldatakse välisriigi kutsekvalifikatsiooni tunnustamise seadust. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud asutus on Rahandusministeerium.
+(7) Euroopa Liidu ja Euroopa Majanduspiirkonna kutsekvalifikatsiooni tunnustamise puhul kohaldatakse välisriigi kutsekvalifikatsiooni tunnustamise seadust. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud asutus on Regionaal- ja Põllumajandusministeerium.

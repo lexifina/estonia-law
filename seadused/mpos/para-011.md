@@ -2,7 +2,7 @@
 
 (1) Mahepõllumajanduse registri (edaspidi register) asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Registri vastutav töötleja on Maaeluministeerium. Volitatud töötleja määratakse registri põhimääruses.
+(2) Registri vastutav töötleja on Regionaal- ja Põllumajandusministeerium. Volitatud töötleja määratakse registri põhimääruses.
 
 (3) Registri eesmärk on mahepõllumajanduslike nõuete täitmise üle tõhusa järelevalve teostamiseks pidada arvestust isikute ja nende ettevõtete kohta, mis on käesoleva seaduse alusel tunnustatud või millest on käesoleva seaduse kohaselt teavitatud.
 

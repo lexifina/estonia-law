@@ -1,6 +1,6 @@
 # § 7. Planeerimisalaste juhendite andmine
 
-(1) Rahandusministeerium võib ruumilise arengu põhimõtete ja suundumuste kujundamiseks anda juhendeid, et:
+(1) Regionaal- ja Põllumajandusministeerium võib ruumilise arengu põhimõtete ja suundumuste kujundamiseks anda juhendeid, et:
 
 - 1) edendada tervikliku ja kvaliteetse keskkonna loomist ja säilitamist;
 
@@ -10,4 +10,4 @@
 
 - 4) anda muid selgitusi käesoleva seaduse rakendamiseks.
 
-(2) Juhendid avalikustatakse Rahandusministeeriumi veebilehel.
+(2) Juhendid avalikustatakse Regionaal- ja Põllumajandusministeeriumi veebilehel.

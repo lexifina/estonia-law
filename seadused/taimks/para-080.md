@@ -6,4 +6,4 @@
 
 (3) Taimekaitsevahendite registrisse kantakse andmed turule lastud taimekaitsevahendite kohta, samuti taimekaitsevahendi tootja ja turustaja ning väga mürgise taimekaitsevahendi Eestisse toimetaja ja Eestis kasutaja nimi, registri- või isikukood või isikukoodi puudumise korral sünniaeg, kontaktandmed ning andmed elu- või asukoha ja tegevuskoha, sealhulgas taimekaitsevahendi hoiu- ja turustamiskoha kohta.
 
-(4) Taimekaitsevahendite registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja määratakse registri põhimääruses.
+(4) Taimekaitsevahendite registri vastutav töötleja on Regionaal- ja Põllumajandusministeerium ja volitatud töötleja määratakse registri põhimääruses.

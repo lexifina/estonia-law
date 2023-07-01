@@ -6,7 +6,7 @@
 
 (3) [Kehtetu]
 
-(4) Majandus- ja Kommunikatsiooniministeerium koostab iga kalendriaasta 1. aprilliks ülevaate käesoleva paragrahvi lõikes 1 sätestatud eesmärkide saavutamise kohta ning prognoosib eesmärkide saavutamiseks vajaliku täiendava elektrienergia koguse. Nimetatud ülevaate koostamisel võetakse aluseks käesoleva seaduse § 59¹ lõike 7 punktide 1–3 kohaselt avaldatud andmed. Ülevaade avaldatakse ministeeriumi veebilehel.
+(4) Kliimaministeerium koostab iga kalendriaasta 1. aprilliks ülevaate käesoleva paragrahvi lõikes 1 sätestatud eesmärkide saavutamise kohta ning prognoosib eesmärkide saavutamiseks vajaliku täiendava elektrienergia koguse. Nimetatud ülevaate koostamisel võetakse aluseks käesoleva seaduse § 59¹ lõike 7 punktide 1–3 kohaselt avaldatud andmed. Ülevaade avaldatakse ministeeriumi veebilehel.
 
 (4¹) Valdkonna eest vastutav minister teeb hiljemalt 2023. aasta 1. oktoobriks Vabariigi Valitsusele ettepaneku korraldada vähempakkumine meretuuleenergia tootmisvõimsuse turule toomiseks käesoleva paragrahvi lõikes 1 nimetatud eesmärgi saavutamiseks.
 

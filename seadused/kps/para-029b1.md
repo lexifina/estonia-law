@@ -20,6 +20,6 @@
 
 - 8) kalandus- ja vesiviljelussektori aruanded.
 
-(3) Andmekogu vastutav töötleja on Keskkonnaministeerium. Andmekogu volitatud töötleja määratakse andmekogu põhimääruses.
+(3) Andmekogu vastutav töötleja on Regionaal- ja Põllumajandusministeerium. Andmekogu volitatud töötleja määratakse andmekogu põhimääruses.
 
 (4) Teadus- ja harrastuskalapüügi andmekogu asutab ning selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.

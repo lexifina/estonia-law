@@ -10,7 +10,7 @@
 
 (5) Last rinnaga toitval emal on õigus saada lisavaheaegu rinnaga toitmiseks kuni lapse poolteiseaastaseks saamiseni. Lisavaheaeg antakse iga kolme tunni järel kestusega iga kord mitte alla 30 minuti. Kahe või enama kuni poolteiseaastase lapse toitmiseks antava vaheaja kestus peab olema vähemalt üks tund.
 
-(6) Vaheajad lapse toitmiseks arvatakse tööaja hulka ja nende eest makstakse töölepingu seaduse § 29 lõike 8 alusel arvutatud keskmist töötasu riigieelarve vahenditest Sotsiaalministeeriumi valitsemisala eelarve kaudu, välja arvatud, kui emale makstakse vanemahüvitist lapse kasvatamise eest.
+(6) Vaheajad lapse toitmiseks arvatakse tööaja hulka ja nende eest makstakse töölepingu seaduse § 29 lõike 8 alusel arvutatud keskmist töötasu riigieelarve vahenditest, välja arvatud, kui emale makstakse vanemahüvitist lapse kasvatamise eest.
 
 (7) Riigieelarvest hüvitatava keskmise töötasu maksmise korra ja hüvitamise taotluse andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 

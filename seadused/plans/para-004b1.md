@@ -6,7 +6,7 @@
 
 (3) Andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Andmekogu vastutav töötleja on Rahandusministeerium.
+(4) Andmekogu vastutav töötleja on Regionaal- ja Põllumajandusministeerium.
 
 (5) Andmekogu volitatud töötleja määratakse andmekogu põhimääruses.
 

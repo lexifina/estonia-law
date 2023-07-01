@@ -8,11 +8,11 @@
 
 (4) Aeronavigatsiooniteabe koostajad on:
 
-- 1) Majandus- ja Kommunikatsiooniministeerium – teave käesoleva seaduse § 1 lõikes 2 nimetatud lennundustegevuse kohta, välja arvatud käesoleva lõike punktides 2–9 nimetatud teabe osas;
+- 1) [Kehtetu]
 
 - 2) Kaitseministeerium – teave keelu-, ohu- ja piirangualade kohta, sealhulgas õhuruumiosade kasutamise kohta laskeharjutusteks, lõhkamistöödeks ja õppusteks ning kaitselennundust käsitlev muu teave;
 
-- 3) Keskkonnaministeerium – meteoroloogiateave vastavalt 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisale 3, teave lindude rände ning lennupiirangute kehtestamise kohta loodushoiu või -uurimise eesmärgil;
+- 3) Kliimaministeerium – teave käesoleva seaduse § 1 lõikes 2 nimetatud lennundustegevuse kohta, välja arvatud käesoleva lõike punktides 2 ja 4–9 nimetatud teave, meteoroloogiateave vastavalt 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisale 3, teave lindude rände ning lennupiirangute kehtestamise kohta loodushoiu või -uurimise eesmärgil;
 
 - 4) Sotsiaalministeerium – lennundusega seotud tervisekaitseteave;
 
@@ -20,7 +20,7 @@
 
 - 6) Rahandusministeerium – teave tollinõuete kohta;
 
-- 7) Maaeluministeerium – teave karantiini kohta loomade ja taimede, samuti loomsete ning taimsete saaduste riiki lubamisel;
+- 7) Regionaal- ja Põllumajandusministeerium – teave karantiini kohta loomade ja taimede, samuti loomsete ning taimsete saaduste riiki lubamisel;
 
 - 8) lennuvälja ja kopteriväljaku käitaja – teave lennuvälja ja kopteriväljaku andmete ja käitamiseks vajalike seadmete, rajatiste, teenistuste ja olukorra kohta lennuväljal ja kopteriväljakul, teave lennundustegevust mõjutavate oluliste takistuste kohta vastavalt 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisale 15, teave lennuvälja ja kopteriväljaku ning neid ümbritseva õhuruumi protseduuride kohta koos asjakohaste kaartidega, teave päikesetõusu ja loojangu aegade tabelite ning lennuliiklustasude kohta;
 

@@ -4,7 +4,7 @@
 
 (2) Arvestus peab sisaldama andmeid hoidlate asukoha kohta ning hoidlate kaupa teavet hoitavate energiatoodete, neile vastava varu koguse ja varu omaniku kohta.
 
-(3) Varu haldaja esitab iga aasta 25. veebruariks Majandus- ja Kommunikatsiooniministeeriumile, Statistikaametile ning Euroopa Komisjonile kokkuvõtlikud andmed varu koosseisu kuuluvate energiatoodete ja neile vastavate varu koguste kohta eelneva aasta viimase päeva seisuga.
+(3) Varu haldaja esitab iga aasta 25. veebruariks Kliimaministeeriumile, Statistikaametile ning Euroopa Komisjonile kokkuvõtlikud andmed varu koosseisu kuuluvate energiatoodete ja neile vastavate varu koguste kohta eelneva aasta viimase päeva seisuga.
 
 (4) Kui Euroopa Komisjon nõuab, esitab varu haldaja 15 päeva jooksul taotluse saamisest arvates komisjonile käesoleva paragrahvi lõikes 2 nimetatud andmed. Esitatavatest andmetest võib varu asukohta käsitlevad tundlikud andmed välja jätta.
 

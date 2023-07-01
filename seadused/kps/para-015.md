@@ -6,4 +6,4 @@
 
 (3) Kala esmakokkuostuks ei loeta kala ostmist ühe ööpäeva jooksul oma tarbeks koguses, mis on sätestatud nõukogu määruse (EÜ) nr 1224/2009 artikli 65 lõikes 2.
 
-(4) Maaeluministeerium avaldab eelmise aasta keskmised kala kokkuostuhinnad kalaliikide kaupa väljaandes Ametlikud Teadaanded ja oma veebilehel iga aasta 31. jaanuariks. Ajavahemikus 1.–31. jaanuarini püütud kala väärtuse arvutamisel võetakse aluseks viimased avaldatud Eesti keskmised kala esmakokkuostu hinnad.
+(4) Regionaal- ja Põllumajandusministeerium avaldab eelmise aasta keskmised kala kokkuostuhinnad kalaliikide kaupa väljaandes Ametlikud Teadaanded ja oma veebilehel iga aasta 31. jaanuariks. Ajavahemikus 1.–31. jaanuarini püütud kala väärtuse arvutamisel võetakse aluseks viimased avaldatud Eesti keskmised kala esmakokkuostu hinnad.

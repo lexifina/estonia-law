@@ -34,9 +34,9 @@
 
 - 3) viivitamata teavitama võrguettevõtjat, kui tema energia aktsiisivabastuse loa kehtivus on peatatud või luba on kehtetuks tunnistatud;
 
-- 4) esitama soodusaktsiisimääraga elektrienergia tarbimisele järgneva aasta 1. veebruariks Majandus- ja Kommunikatsiooniministeeriumile kalendriaasta vältel soodusaktsiisimääraga tarbitud elektrienergia summaarse koguse megavatt-tundides ning selle põhjal arvutatud riigiabi summa, mis leitakse, korrutades elektrienergia tarbimise ajal kehtinud käesoleva seaduse § 66 lõikes 12 sätestatud elektrienergia aktsiisimäära ja elektrienergia soodusaktsiisimäära vahe energia aktsiisivabastuse loa alusel tarbitud elektrienergia kogusega megavatt-tundides;
+- 4) esitama soodusaktsiisimääraga elektrienergia tarbimisele järgneva aasta 1. veebruariks Kliimaministeeriumile kalendriaasta vältel soodusaktsiisimääraga tarbitud elektrienergia summaarse koguse megavatt-tundides ning selle põhjal arvutatud riigiabi summa, mis leitakse, korrutades elektrienergia tarbimise ajal kehtinud käesoleva seaduse § 66 lõikes 12 sätestatud elektrienergia aktsiisimäära ja elektrienergia soodusaktsiisimäära vahe energia aktsiisivabastuse loa alusel tarbitud elektrienergia kogusega megavatt-tundides;
 
-- 5) andma Majandus- ja Kommunikatsiooniministeeriumile asjassepuutuvaid andmeid tulenevalt talle riigiabi andmisega kaasnevatest kohustustest.
+- 5) andma Kliimaministeeriumile asjassepuutuvaid andmeid tulenevalt talle riigiabi andmisega kaasnevatest kohustustest.
 
 (1²) Energia aktsiisivabastuse luba omav või omanud intensiivse gaasitarbimisega ettevõtja on lisaks käesoleva paragrahvi lõikes 1 nimetatud kohustustele kohustatud:
 
@@ -46,9 +46,9 @@
 
 - 3) viivitamata teavitama maagaasi võrguettevõtjat, kui tema energia aktsiisivabastuse loa kehtivus on peatatud või luba on kehtetuks tunnistatud;
 
-- 4) esitama soodusaktsiisimääraga maagaasi tarbimisele järgneva aasta 1. veebruariks Majandus- ja Kommunikatsiooniministeeriumile kalendriaasta vältel soodusaktsiisimääraga tarbitud maagaasi summaarse koguse tuhandetes kuupmeetrites ning selle põhjal arvutatud riigiabi summa, mis leitakse, korrutades maagaasi tarbimise ajal kehtinud käesoleva seaduse § 66 lõikes 10 sätestatud maagaasi aktsiisimäära ja maagaasi soodusaktsiisimäära vahe energia aktsiisivabastuse loa alusel tarbitud maagaasi kogusega tuhandetes kuupmeetrites;
+- 4) esitama soodusaktsiisimääraga maagaasi tarbimisele järgneva aasta 1. veebruariks Kliimaministeeriumile kalendriaasta vältel soodusaktsiisimääraga tarbitud maagaasi summaarse koguse tuhandetes kuupmeetrites ning selle põhjal arvutatud riigiabi summa, mis leitakse, korrutades maagaasi tarbimise ajal kehtinud käesoleva seaduse § 66 lõikes 10 sätestatud maagaasi aktsiisimäära ja maagaasi soodusaktsiisimäära vahe energia aktsiisivabastuse loa alusel tarbitud maagaasi kogusega tuhandetes kuupmeetrites;
 
-- 5) andma Majandus- ja Kommunikatsiooniministeeriumile asjassepuutuvaid andmeid tulenevalt talle riigiabi andmisega kaasnevatest kohustustest.
+- 5) andma Kliimaministeeriumile asjassepuutuvaid andmeid tulenevalt talle riigiabi andmisega kaasnevatest kohustustest.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud kohustustele on laevavarustajal ainuõigus ladustada ja töödelda kütust oma tegevuskohas ja kohustus:
 

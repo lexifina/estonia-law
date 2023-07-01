@@ -12,7 +12,7 @@
 
 (6) Riigiteede teehoiukava peab sisaldama vähemalt ehitus- ja rekonstrueerimisobjektide nimekirja koos rahastamise mahu ja allikatega aastate kaupa. Teehoiukavas oleva riigitee ehitamise raames võib ehitada osaliselt teed, mis ei kuulu riigile, kui see on ette nähtud ehitusprojektis ja vajalik tulenevalt ehituse või korrashoiu tehnoloogiast või teedevõrgu terviklikkuse tagamisest avalikes huvides. Teehoiukava võib lisaks riigiteedele sisaldada ka kohalike teede liiklusohutust toetavaid tegevusi.
 
-(7) Riigiteede teehoiukava koostab Majandus- ja Kommunikatsiooniministeerium vähemalt neljaks aastaks ja seda muudetakse vajaduse korral igal aastal.
+(7) Riigiteede teehoiukava koostab Kliimaministeerium vähemalt neljaks aastaks ja seda muudetakse vajaduse korral igal aastal.
 
 (8) Riigiteede teehoiukava kehtestab Vabariigi Valitsus korraldusega.
 

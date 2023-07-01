@@ -16,7 +16,7 @@
 
 - 5) peab arvestust töötute, tööotsijate, tööturuteenuste osutamise, tööturutoetuste ning käesoleva seaduse alusel kindlustatute ja hüvitiste maksmise üle;
 
-- 6) koostöös Sotsiaalministeeriumiga analüüsib rakendatavate tööturumeetmete mõju ja tulemuslikkust;
+- 6) koostöös Majandus- ja Kommunikatsiooniministeeriumiga analüüsib rakendatavate tööturumeetmete mõju ja tulemuslikkust;
 
 - 7) osaleb töötuskindlustuse ja tööturumeetmete planeerimisel ning avaldab arvamust töötuskindlustuse ja tööturuteenuste ja -toetustega seotud õigusaktide eelnõude kohta;
 

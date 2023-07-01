@@ -42,7 +42,7 @@
 
 (6⁵) Valdkonna eest vastutav minister esitab käesoleva paragrahvi lõikes 6² nimetatud juhul seaduse nõuetega vastuolus oleva kohanime asemele uue kohanime määramise määruse eelnõu arvamuse andmiseks kohaliku omavalitsuse üksusele.
 
-(6⁶) Käesoleva paragrahvi lõikes 6⁵ nimetatud eelnõu avalikustatakse Rahandusministeeriumi veebilehel vähemalt 15 päevaks enne kohanime määramise otsuse tegemist. Eelnõu avalikustamisest teatatakse ka maakonnalehes.
+(6⁶) Käesoleva paragrahvi lõikes 6⁵ nimetatud eelnõu avalikustatakse Regionaal- ja Põllumajandusministeeriumi veebilehel vähemalt 15 päevaks enne kohanime määramise otsuse tegemist. Eelnõu avalikustamisest teatatakse ka maakonnalehes.
 
 (6⁷) Valdkonna eest vastutava ministri poolt käesoleva paragrahvi lõikes 6² nimetatud kohanime asemele uue kohanime määramise tulemusena kohaliku omavalitsuse üksusele tekkinud otsesed ja tegelikud tehtud kulud uue kohanimega siltide ja viitade soetamiseks ning paigaldamiseks hüvitatakse riigieelarvest asjakohaste kuludokumentide alusel.
 
