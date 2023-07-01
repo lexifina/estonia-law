@@ -5,3 +5,5 @@
 (2) Enne 2021. aasta 1. jaanuari väljakirjutatud haiguslehtedele kohaldatakse käesoleva seaduse kuni 2020. aasta 31. detsembrini kehtinud redaktsiooni.
 
 (3) Enne 2023. aasta 1. jaanuari väljakirjutatud haiguslehtedele kohaldatakse käesoleva seaduse kuni 2022. aasta 31. detsembrini kehtinud redaktsiooni.
+
+(4) Enne 2023. aasta 1. juulit väljakirjutatud haiguslehtedele kohaldatakse käesoleva seaduse kuni 2023. aasta 30. juunini kehtinud redaktsiooni.
