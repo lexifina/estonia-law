@@ -1,6 +1,6 @@
 # § 31. Kohaliku arengu strateegia ja kohalik tegevusrühm
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060 artiklis 31 nimetatud kogukonna juhitud kohalikku arengut viiakse ellu kohaliku arengu strateegiate alusel, mille on heaks kiitnud Maaeluministeerium.
+(1) Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060 artiklis 31 nimetatud kogukonna juhitud kohalikku arengut viiakse ellu kohaliku arengu strateegiate alusel, mille on heaks kiitnud Regionaal- ja Põllumajandusministeerium.
 
 (2) Kohaliku arengu strateegia töötab välja Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060 artiklis 33 nimetatud kohaliku tegevusrühma määratlusele vastav mittetulundusühing, kelle põhikirjaline eesmärk on kohaliku elu arendamine ja kes vastab kohaliku tegevusrühma kohta kehtestatud nõuetele (edaspidi kohalik tegevusrühm).
 
@@ -12,9 +12,9 @@
 
 (6) Kohalik tegevusrühm tagab, et üks kolmandik juhatuse liikmetest vahetub põhikirjas ettenähtud juhatuse ametiaja möödumisel.
 
-(7) Maaeluministeerium teeb kohaliku arengu strateegia heakskiitmise otsuse, kui nimetatud strateegia vastab sellele esitatud nõuetele ja hindamiskriteeriumite miinimumnõuetele ning selle on koostanud käesoleva paragrahvi lõigetes 2 ja 3 sätestatud nõuetele vastav kohalik tegevusrühm.
+(7) Regionaal- ja Põllumajandusministeerium teeb kohaliku arengu strateegia heakskiitmise otsuse, kui nimetatud strateegia vastab sellele esitatud nõuetele ja hindamiskriteeriumite miinimumnõuetele ning selle on koostanud käesoleva paragrahvi lõigetes 2 ja 3 sätestatud nõuetele vastav kohalik tegevusrühm.
 
-(8) Maaeluministeerium teeb kohaliku arengu strateegia heaks kiitmata jätmise otsuse, kui strateegia nõuetekohasuse kontrollimise käigus tehakse kindlaks vähemalt üks järgmistest asjaoludest:
+(8) Regionaal- ja Põllumajandusministeerium teeb kohaliku arengu strateegia heaks kiitmata jätmise otsuse, kui strateegia nõuetekohasuse kontrollimise käigus tehakse kindlaks vähemalt üks järgmistest asjaoludest:
 
 - 1) kohalik tegevusrühm ei vasta talle esitatud nõuetele;
 

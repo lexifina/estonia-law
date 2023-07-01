@@ -2,7 +2,7 @@
 
 (1) Maaelu arengu toetust võib tagastatava toetusena anda arengukavas sätestatud tingimustel ja korras ka Euroopa Parlamendi ja nõukogu määruse (EL) nr 1303/2013 artiklis 37 sätestatud rahastamisvahendi kaudu.
 
-(2) Lähtudes Euroopa Parlamendi ja nõukogu määrusest (EL) nr 1303/2013 ning selle alusel kehtestatud õigusaktides sätestatud tingimustest, sõlmib Maaeluministeerium rahastamisvahendi kaudu maaelu arengu toetuse andmiseks halduskoostöö seaduses sätestatud korras halduslepingu maapiirkonna ettevõtluse toetamiseks asutatud riigi sihtasutusega, mille asutajaõigusi teostab Maaeluministeerium.
+(2) Lähtudes Euroopa Parlamendi ja nõukogu määrusest (EL) nr 1303/2013 ning selle alusel kehtestatud õigusaktides sätestatud tingimustest, sõlmib Regionaal- ja Põllumajandusministeerium rahastamisvahendi kaudu maaelu arengu toetuse andmiseks halduskoostöö seaduses sätestatud korras halduslepingu maapiirkonna ettevõtluse toetamiseks asutatud riigi sihtasutusega, mille asutajaõigusi teostab Regionaal- ja Põllumajandusministeerium.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud halduslepinguga lepitakse muu hulgas kokku Euroopa Parlamendi ja nõukogu määruse (EL) nr 1303/2013 IV lisas nimetatud tingimustes, et tagada rahastamisvahendi nõuetekohane rakendamine ja õigus võtta lepingutasu.
 

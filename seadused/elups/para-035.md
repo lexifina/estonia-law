@@ -2,7 +2,7 @@
 
 (1) Maaelu arengu toetust võib tagastatava toetusena anda strateegiakavas sätestatud tingimustel ja korras ka Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060 artiklis 58 sätestatud rahastamisvahendi kaudu, lähtudes Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2115 artiklis 80 sätestatud tingimustest.
 
-(2) Lähtudes Euroopa Parlamendi ja nõukogu määrusest (EL) 2021/1060 ja selle alusel kehtestatud õigusaktides sätestatud tingimustest, sõlmib Maaeluministeerium rahastamisvahendi kaudu maaelu arengu toetuse andmiseks halduskoostöö seaduses sätestatud korras halduslepingu maapiirkonna ettevõtluse toetamiseks asutatud riigi sihtasutusega, mille asutajaõigusi teostab Maaeluministeerium.
+(2) Lähtudes Euroopa Parlamendi ja nõukogu määrusest (EL) 2021/1060 ja selle alusel kehtestatud õigusaktides sätestatud tingimustest, sõlmib Regionaal- ja Põllumajandusministeerium rahastamisvahendi kaudu maaelu arengu toetuse andmiseks halduskoostöö seaduses sätestatud korras halduslepingu maapiirkonna ettevõtluse toetamiseks asutatud riigi sihtasutusega, mille asutajaõigusi teostab Regionaal- ja Põllumajandusministeerium.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud halduslepinguga lepitakse muu hulgas kokku Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060 X lisas nimetatud tingimustes, et tagada rahastamisvahendi nõuetekohane rakendamine ja õigus võtta lepingutasu.
 

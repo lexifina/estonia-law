@@ -1,8 +1,8 @@
 # § 73. Turuinfo esitamine, kogumine ja töötlemine
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1308/2013 artiklites 151 ja 223 sätestatud põllumajandustoodete ühise turukorralduse abinõude rakendamiseks vajalike Euroopa Komisjonile esitatavate andmete (edaspidi turuinfo) kogumise ja töötlemise korraldab Maaeluministeerium, kui käesolevas seaduses ei ole sätestatud teisiti.
+(1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1308/2013 artiklites 151 ja 223 sätestatud põllumajandustoodete ühise turukorralduse abinõude rakendamiseks vajalike Euroopa Komisjonile esitatavate andmete (edaspidi turuinfo) kogumise ja töötlemise korraldab Regionaal- ja Põllumajandusministeerium, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(2) Maaeluministeerium võib turuinfo kogumiseks ja töötlemiseks:
+(2) Regionaal- ja Põllumajandusministeerium võib turuinfo kogumiseks ja töötlemiseks:
 
 - 1) määrata valitsemisala asutuse;
 
@@ -16,4 +16,4 @@
 
 (5) Valdkonna eest vastutav minister võib määrusega kehtestada turuinfo esitamise, kogumise ja töötlemise täpsemad nõuded ja korra.
 
-(6) Statistikaamet teeb Maaeluministeeriumile kättesaadavaks turuinfo esitamiseks, kogumiseks ja töötlemiseks vajalikud andmed. Maaeluministeerium tagab andmete konfidentsiaalsuse.
+(6) Statistikaamet teeb Regionaal- ja Põllumajandusministeeriumile kättesaadavaks turuinfo esitamiseks, kogumiseks ja töötlemiseks vajalikud andmed. Regionaal- ja Põllumajandusministeerium tagab andmete konfidentsiaalsuse.

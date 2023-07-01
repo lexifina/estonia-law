@@ -20,7 +20,7 @@
 
 - 3) taotluses või taotluse menetluse käigus on teadlikult esitatud valeandmeid.
 
-(5) Maaelu arengu toetuse taotluse osalise või täieliku rahuldamise otsuse või taotluse rahuldamata jätmise otsuse teeb PRIA, Maaeluministeerium või riigi sihtasutus.
+(5) Maaelu arengu toetuse taotluse osalise või täieliku rahuldamise otsuse või taotluse rahuldamata jätmise otsuse teeb PRIA, Regionaal- ja Põllumajandusministeerium või riigi sihtasutus.
 
 (6) Maaelu arengu toetuse andmise tingimustes võib ette näha, et kui taotluse rahuldamine täies ulatuses ei ole põhjendatud taotluses sisalduvate mitteabikõlblike kulude tõttu, võib toetuse summat vähendada tingimusel, et saavutatakse tegevuse eesmärgid. Kui taotleja ei ole nõus toetuse summa vähendamisega, tehakse taotluse rahuldamata jätmise otsus. Toetuse summa vähendamine ei mõjuta maaelu arengu toetuse taotluste paremusjärjestust, kui paremusjärjestus on moodustatud enne toetuse summa vähendamist.
 

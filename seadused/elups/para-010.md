@@ -8,11 +8,11 @@
 
 - 3) Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2116 artiklis 6 nimetatud ning Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2115 III jaotise IV peatükis osutatud maaelu arengu edendamisse sekkumisi (edaspidi maaelu arengu toetused).
 
-(2) Strateegiakava kiidab Maaeluministeeriumi ettepanekul heaks Vabariigi Valitsus. Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2115 artikli 119 lõikes 12 nimetatud muudatused kiidab heaks Maaeluministeerium.
+(2) Strateegiakava kiidab Regionaal- ja Põllumajandusministeeriumi ettepanekul heaks Vabariigi Valitsus. Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2115 artikli 119 lõikes 12 nimetatud muudatused kiidab heaks Regionaal- ja Põllumajandusministeerium.
 
 (3) Maaelu arengu toetust antakse muu hulgas Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060, millega kehtestatakse ühissätted Euroopa Regionaalarengu Fondi, Euroopa Sotsiaalfond+, Ühtekuuluvusfondi, Õiglase Ülemineku Fondi ja Euroopa Merendus-, Kalandus- ja Vesiviljelusfondi kohta ning nende ja Varjupaiga-, Rände- ja Integratsioonifondi, Sisejulgeolekufondi ning piirihalduse ja viisapoliitika rahastu suhtes kohaldatavad finantsreeglid (ELT L 231, 30.06.2021, lk 159–706), artikli 34 lõike 1 punktis b nimetatud tegevuste elluviimiseks sama määruse artikli 32 lõikes 1 nimetatud kohaliku arengu strateegiate alusel (edaspidi LEADER-projektitoetus).
 
-(4) Strateegiakava rakendamisel täidab Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2115 artiklis 123 nimetatud korraldusasutuse ülesandeid Maaeluministeerium, kui käesolevas seaduses või selle alusel kehtestatud õigusaktides ei ole sätestatud teisiti. PRIA ja teised riigiasutused ning isikud täidavad vahendusasutusena neid korraldusasutuse ülesandeid, mille täitmine on neile pandud käesoleva seadusega või valdkonna eest vastutava ministri käskkirjaga.
+(4) Strateegiakava rakendamisel täidab Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2115 artiklis 123 nimetatud korraldusasutuse ülesandeid Regionaal- ja Põllumajandusministeerium, kui käesolevas seaduses või selle alusel kehtestatud õigusaktides ei ole sätestatud teisiti. PRIA ja teised riigiasutused ning isikud täidavad vahendusasutusena neid korraldusasutuse ülesandeid, mille täitmine on neile pandud käesoleva seadusega või valdkonna eest vastutava ministri käskkirjaga.
 
 (5) Metsanduse valdkonna toetuste andmise korral võib riigi sihtasutus, kellel on küllaldane metsanduse valdkonna toetuste taotluste menetlemise kogemus (edaspidi riigi sihtasutus), täita järgmisi korraldusasutuse ja makseasutuse ülesandeid:
 

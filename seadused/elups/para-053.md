@@ -1,6 +1,6 @@
 # § 53. Kohalik tegevusgrupp ja kohaliku arengu strateegia
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1303/2013 artiklis 32 nimetatud kogukonna juhitud kohalikku arengut viiakse ellu kohaliku arengu strateegiate alusel, mille on heaks kiitnud Maaeluministeerium.
+(1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1303/2013 artiklis 32 nimetatud kogukonna juhitud kohalikku arengut viiakse ellu kohaliku arengu strateegiate alusel, mille on heaks kiitnud Regionaal- ja Põllumajandusministeerium.
 
 (2) Kohaliku arengu strateegia töötab välja Euroopa Parlamendi ja nõukogu määruse (EL) nr 1303/2013 II osa III jaotise II peatükis nimetatud nõuetele vastav mittetulundusühing, kelle põhikirjaline eesmärk on kohaliku elu arendamine ja kes vastab kohaliku tegevusgrupi kohta kehtestatud nõuetele (edaspidi kohalik tegevusgrupp), kooskõlas sama määruse artikli 33 lõikega 1 ning Euroopa Parlamendi ja nõukogu määrusega (EL) nr 1305/2013 ja lähtudes arengukavast.
 
@@ -12,9 +12,9 @@
 
 (6) Kohaliku tegevusgrupi juhatusel on vähemalt kolm liiget.
 
-(7) Maaeluministeerium teeb kohaliku arengu strateegia heakskiitmise otsuse, kui nimetatud strateegia vastab sellele esitatud nõuetele ja hindamiskriteeriumite miinimumnõuetele ning selle on koostanud käesoleva paragrahvi lõigetes 2 ja 3 sätestatud nõuetele vastav kohalik tegevusgrupp.
+(7) Regionaal- ja Põllumajandusministeerium teeb kohaliku arengu strateegia heakskiitmise otsuse, kui nimetatud strateegia vastab sellele esitatud nõuetele ja hindamiskriteeriumite miinimumnõuetele ning selle on koostanud käesoleva paragrahvi lõigetes 2 ja 3 sätestatud nõuetele vastav kohalik tegevusgrupp.
 
-(8) Maaeluministeerium teeb kohaliku arengu strateegia heaks kiitmata jätmise otsuse, kui kohaliku arengu strateegia nõuetekohasuse kontrollimise käigus tehakse kindlaks vähemalt üks järgmistest asjaoludest:
+(8) Regionaal- ja Põllumajandusministeerium teeb kohaliku arengu strateegia heaks kiitmata jätmise otsuse, kui kohaliku arengu strateegia nõuetekohasuse kontrollimise käigus tehakse kindlaks vähemalt üks järgmistest asjaoludest:
 
 - 1) kohalik tegevusgrupp ei vasta talle esitatud nõuetele;
 
