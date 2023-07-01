@@ -4,11 +4,11 @@
 
 (2) Ettepaneku saanud volikogu esitab ettepaneku teinud volikogule kahe kuu jooksul ettepaneku saamisest arvates otsuse haldusterritoriaalse korralduse muutmise üle läbirääkimiste alustamisega nõustumise või sellest keeldumise kohta. Haldusterritoriaalse korralduse muutmise üle läbirääkimiste alustamisest keeldumise otsus peab olema põhjendatud.
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud otsused edastatakse Rahandusministeeriumile kümne päeva jooksul pärast nende vastuvõtmist.
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud otsused edastatakse Regionaal- ja Põllumajandusministeeriumile kümne päeva jooksul pärast nende vastuvõtmist.
 
-(3¹) Rahandusministeerium nõustab asjaomaseid volikogusid kokkulepete sõlmimisel ja haldusterritoriaalse korralduse muutmisega seonduvate vaidlusaluste küsimuste lahendamisel.
+(3¹) Regionaal- ja Põllumajandusministeerium nõustab asjaomaseid volikogusid kokkulepete sõlmimisel ja haldusterritoriaalse korralduse muutmisega seonduvate vaidlusaluste küsimuste lahendamisel.
 
-(4) Rahandusministeeriumil on õigus teha asjaomastele volikogudele ettepanek esitada haldusterritoriaalse korralduse muutmise ettepanek kohaliku omavalitsuse üksusele, kelle haldusterritoriaalse korralduse muutmine on otstarbekas, arvestades käesoleva seaduse § 7 lõikes 5 sätestatud asjaolusid.
+(4) Regionaal- ja Põllumajandusministeeriumil on õigus teha asjaomastele volikogudele ettepanek esitada haldusterritoriaalse korralduse muutmise ettepanek kohaliku omavalitsuse üksusele, kelle haldusterritoriaalse korralduse muutmine on otstarbekas, arvestades käesoleva seaduse § 7 lõikes 5 sätestatud asjaolusid.
 
 (5) Kui mõni asjaomane volikogu ei nõustu haldusterritoriaalse korralduse muutmisega või peab küsimuste lahendatust ebapiisavaks, lõpetatakse selle valla või linna osas vastav menetlus.
 
@@ -24,7 +24,7 @@
 
 (8) Valimisringkondade ja -jaoskondade, samuti valla või linna valimiskomisjoni moodustamist ning volikogu liikmete arvu käsitlevad samased otsused võetakse asjaomaste omavalitsusorganite poolt vastu kohaliku omavalitsuse volikogu valimise seadusega sätestatud korras vastavalt taotletavale haldusterritoriaalsele korraldusele. Nimetatud otsuste jõustumise ajana sätestatakse Vabariigi Valitsuse haldusterritoriaalset korraldust muutva määruse jõustumise aeg.
 
-(9) Haldusterritoriaalse korralduse muutmisel esitab asjaomane volikogu Rahandusministeeriumile:
+(9) Haldusterritoriaalse korralduse muutmisel esitab asjaomane volikogu Regionaal- ja Põllumajandusministeeriumile:
 
 - 1) volikogu otsuse haldusterritoriaalse korralduse muutmise taotlemise kohta;
 
@@ -42,8 +42,8 @@
 
 (11) [Kehtetu]
 
-(12) Volikogu otsus haldusterritoriaalse korralduse muutmise taotlemise kohta avalikustatakse hiljemalt Rahandusministeeriumile esitamise päeval. Haldusterritoriaalse korralduse muutmisel esitatakse Rahandusministeeriumile volikogu otsus nõutava dokumentatsiooniga hiljemalt kuus kuud enne volikogu korraliste valimiste päeva.
+(12) Volikogu otsus haldusterritoriaalse korralduse muutmise taotlemise kohta avalikustatakse hiljemalt Regionaal- ja Põllumajandusministeeriumile esitamise päeval. Haldusterritoriaalse korralduse muutmisel esitatakse Regionaal- ja Põllumajandusministeeriumile volikogu otsus nõutava dokumentatsiooniga hiljemalt kuus kuud enne volikogu korraliste valimiste päeva.
 
 (13) [Kehtetu]
 
-(14) Rahandusministeeriumil on õigus nõuda asjaomastelt volikogudelt täiendavaid andmeid ettepanekute ja vastuväidete läbivaatamiseks või ekspertiisideks.
+(14) Regionaal- ja Põllumajandusministeeriumil on õigus nõuda asjaomastelt volikogudelt täiendavaid andmeid ettepanekute ja vastuväidete läbivaatamiseks või ekspertiisideks.

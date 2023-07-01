@@ -12,15 +12,15 @@
 
 (3) Volikogu ülesanded käesoleva paragrahvi lõikes 1 nimetatud Vabariigi Valitsuse ettepaneku saamisel on järgmised:
 
-- 1) esitada Rahandusministeeriumile otsuse vormis põhjendatud arvamus Vabariigi Valitsuse ettepaneku kohta selles märgitud tähtpäevaks;
+- 1) esitada Regionaal- ja Põllumajandusministeeriumile otsuse vormis põhjendatud arvamus Vabariigi Valitsuse ettepaneku kohta selles märgitud tähtpäevaks;
 
-- 1¹) korraldada selle valla või linna elanike arvamuse väljaselgitamine ja esitada Rahandusministeeriumile volikogu kinnitatud andmed valla- või linnaelanike arvamuse väljaselgitamise kohta koos käesoleva lõike punktis 1 nimetatud otsusega;
+- 1¹) korraldada selle valla või linna elanike arvamuse väljaselgitamine ja esitada Regionaal- ja Põllumajandusministeeriumile volikogu kinnitatud andmed valla- või linnaelanike arvamuse väljaselgitamise kohta koos käesoleva lõike punktis 1 nimetatud otsusega;
 
 - 2) leppida hiljemalt neli kuud enne volikogu korralisi valimisi teiste asjaomaste volikogudega kokku haldusterritoriaalse korralduse või piiride muutmisega kaasnevate võimalike organisatsiooniliste, eelarveliste ja muude varalisi kohustusi ja õigusi käsitlevate küsimuste lahendamine ning uue omavalitsusüksuse põhimääruse ja teiste õigusaktide vajalike muudatuste ettevalmistamine;
 
 - 3) teostada hiljemalt 120 päeva enne uue volikogu valimisi koostöös asjaomaste volikogudega kohaliku omavalitsuse volikogu valimise seaduses sätestatud valimistoimingud.
 
-(4) Rahandusministeeriumi ülesanded käesoleva paragrahvi lõikes 1 nimetatud Vabariigi Valitsuse ettepaneku saamisel on järgmised:
+(4) Regionaal- ja Põllumajandusministeeriumi ülesanded käesoleva paragrahvi lõikes 1 nimetatud Vabariigi Valitsuse ettepaneku saamisel on järgmised:
 
 - 1) esitada Vabariigi Valitsuse ettepanek haldusterritoriaalse korralduse või piiride muutmise kohta viivitamatult pärast selle saamist asjaomastele volikogudele;
 
@@ -28,4 +28,4 @@
 
 - 3) nõustada asjaomaseid volikogusid kokkulepete sõlmimisel ning haldusterritoriaalse korralduse ja piiride muutmisega seonduvate vaidlusaluste küsimuste lahendamisel.
 
-(5) Rahandusministeeriumil on õigus nõuda volikogult täiendavaid toiminguid, selgitusi ja materjale seoses käesoleva paragrahvi lõikes 1 nimetatud Vabariigi Valitsuse korralduse rakendamisega.
+(5) Regionaal- ja Põllumajandusministeeriumil on õigus nõuda volikogult täiendavaid toiminguid, selgitusi ja materjale seoses käesoleva paragrahvi lõikes 1 nimetatud Vabariigi Valitsuse korralduse rakendamisega.
