@@ -6,4 +6,4 @@
 
 (3) Veekaitset piiriülestes vesikondades korraldatakse Eesti Vabariigi välislepingute kohaselt.
 
-(4) Piiriülese vesikonnaga seotud teabe vahetamisel ning dokumentide kooskõlastamisel käesolevas seaduses sätestatud juhtudel edastab asjaomase teabe ja dokumendid välisriigi pädevale asutusele Keskkonnaministeerium.
+(4) Piiriülese vesikonnaga seotud teabe vahetamisel ning dokumentide kooskõlastamisel käesolevas seaduses sätestatud juhtudel edastab asjaomase teabe ja dokumendid välisriigi pädevale asutusele Kliimaministeerium.

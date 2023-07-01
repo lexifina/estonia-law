@@ -4,4 +4,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud analüüside tulemused ja ülevaade vaadatakse uuesti üle ning ajakohastatakse vähemalt kaks aastat enne veemajanduskava perioodi lõppu.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud analüüside tegemist ning ülevaadete koostamist ja ajakohastamist korraldab Keskkonnaministeerium.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud analüüside tegemist ning ülevaadete koostamist ja ajakohastamist korraldab Kliimaministeerium.

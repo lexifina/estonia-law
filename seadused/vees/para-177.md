@@ -22,6 +22,6 @@
 
 (5) Väljaspool Läänemerd võib merre kaadata ka muid aineid ja asju loa alusel.
 
-(6) Kui käesoleva paragrahvi lõikes 5 nimetatud kaadamiseks ei ole ette nähtud rannikuriigi õigusaktide kohast luba, annab selleks veeloa Keskkonnaministeerium. Selle loa andmisel lähtutakse rahvusvaheliste lepingute, eelkõige jäätmete ja muude ainete kaadamisest põhjustatud merereostuse vältimise 1972. aasta konventsiooni 1996. aasta protokolli nõuetest. Veeloa andmisel tuleb muu hulgas arvesse võtta kaadamiskoha tingimusi.
+(6) Kui käesoleva paragrahvi lõikes 5 nimetatud kaadamiseks ei ole ette nähtud rannikuriigi õigusaktide kohast luba, annab selleks veeloa Kliimaministeerium. Selle loa andmisel lähtutakse rahvusvaheliste lepingute, eelkõige jäätmete ja muude ainete kaadamisest põhjustatud merereostuse vältimise 1972. aasta konventsiooni 1996. aasta protokolli nõuetest. Veeloa andmisel tuleb muu hulgas arvesse võtta kaadamiskoha tingimusi.
 
 (7) Kaadamiskoha määramisel tuleb arvesse võtta võimaliku kaadamiskoha füüsikalisi, bioloogilisi ja keemilisi omadusi veesambas ning merepõhjas, kaadamiskohas asuvaid maardlaid, kaadamiskoha muid kasutusviise ja seal aset leidvat tegevust, kaadamiskoha potentsiaalset kasutamist muuks majandustegevuseks ning kaadamise võimalikku mõju merekaitsealadele ja kaitsealustele liikidele või nendega seotud ökosüsteemidele.

@@ -1,6 +1,6 @@
 # § 245. Uuringuloa andmise menetlus
 
-(1) Uuringuloa annab Keskkonnaministeerium (edaspidi uuringuloa andja), kes vajaduse korral kooskõlastab uuringuloa taotluse asjaomase haldusorganiga.
+(1) Uuringuloa annab Kliimaministeerium (edaspidi uuringuloa andja), kes vajaduse korral kooskõlastab uuringuloa taotluse asjaomase haldusorganiga.
 
 (2) Uuringuloa kooskõlastamisel hindab asjaomane haldusorgan uuringuloa taotlust oma pädevusvaldkonnas ning vajaduse korral teeb ettepaneku uuringuloa nõuete ja tingimuste kohta.
 

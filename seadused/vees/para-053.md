@@ -1,6 +1,6 @@
 # § 53. Vesikonna veeseireprogramm
 
-(1) Keskkonnaministeerium korraldab iga vesikonna ja piiriülese vesikonna Eestis asuva osa kohta veemajanduskava kehtivuse ajaks vesikonna veeseireprogrammi koostamise.
+(1) Kliimaministeerium korraldab iga vesikonna ja piiriülese vesikonna Eestis asuva osa kohta veemajanduskava kehtivuse ajaks vesikonna veeseireprogrammi koostamise.
 
 (2) Vesikonna veeseireprogramm hõlmab:
 

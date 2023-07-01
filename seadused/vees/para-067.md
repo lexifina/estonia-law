@@ -1,6 +1,6 @@
 # § 67. Ohustatud põhjaveekogumi ja halvas seisundis põhjaveekogumi seisundi hindamine
 
-(1) Keskkonnaministeerium korraldab iga ohustatud põhjaveekogumi ja halvas seisundis põhjaveekogumi ohustatuse või halva seisundi põhjuste hindamiseks selle põhjaveekogumi täiendava kirjeldamise ning põhjaveekogumi veekaitse eesmärkide saavutamiseks käesoleva seaduse § 46 kohase meetmeprogrammi koostamise.
+(1) Kliimaministeerium korraldab iga ohustatud põhjaveekogumi ja halvas seisundis põhjaveekogumi ohustatuse või halva seisundi põhjuste hindamiseks selle põhjaveekogumi täiendava kirjeldamise ning põhjaveekogumi veekaitse eesmärkide saavutamiseks käesoleva seaduse § 46 kohase meetmeprogrammi koostamise.
 
 (2) Põhjaveekogum on ohustatud, kui inimtegevuse tõttu ei ole tõenäoliselt võimalik saavutada selle head seisundit või selle seisund võib inimtegevuse tagajärjel halveneda.
 

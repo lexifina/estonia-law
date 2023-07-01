@@ -8,7 +8,7 @@
 
 (4) Põhjaveevaru hindamisel võetakse aluseks põhjaveekogumi looduslik ressurss. Põhjaveevaru hindamisel tuleb arvestada põhjaveekihi hüdrogeoloogilisi tingimusi, sealhulgas põhjavee kaitstust, põhjaveest sõltuvate ökosüsteemide säilimist, olemasolevaid kehtestatud põhjaveevaruga alasid ja veehaardeid, inimtegevuse mõju, saastunud pinnase ja põhjaveega alade paiknemist ning piirkonnas asuvaid potentsiaalselt ohtlikke saasteallikaid.
 
-(5) Põhjaveevaru hindamiseks tehakse hüdrogeoloogiline uuring, mille tegemist koordineerib Keskkonnaministeerium, ja koostatakse uuringuaruanne, mis esitatakse põhjaveekomisjonile.
+(5) Põhjaveevaru hindamiseks tehakse hüdrogeoloogiline uuring, mille tegemist koordineerib Kliimaministeerium, ja koostatakse uuringuaruanne, mis esitatakse põhjaveekomisjonile.
 
 (6) Põhjaveevaru hindamisega kaasnevad kulud katab isik, kes taotleb põhjaveevaru hindamist.
 

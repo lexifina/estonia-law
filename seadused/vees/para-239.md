@@ -14,4 +14,4 @@
 
 - 5) korraldama täienduskoolitust.
 
-(3) Referentlabor teeb käesoleva paragrahvi lõikes 2 nimetatud toiminguid Keskkonnaministeeriumi esitatud tellimuse alusel.
+(3) Referentlabor teeb käesoleva paragrahvi lõikes 2 nimetatud toiminguid Kliimaministeeriumi esitatud tellimuse alusel.

@@ -18,7 +18,7 @@
 
 (4) Merestrateegia osi ajakohastatakse iga kuue aasta järel nende kehtestamisest või ajakohastamisest arvates.
 
-(5) Merestrateegia koostamist ja ajakohastamist korraldab Keskkonnaministeerium.
+(5) Merestrateegia koostamist ja ajakohastamist korraldab Kliimaministeerium.
 
 (6) Merestrateegia sisu ja koostamise nõuded kehtestab valdkonna eest vastutav minister määrusega.
 

@@ -20,7 +20,7 @@
 
 (6) Põhjaveekogumite seisundiklassidele vastavad põhjaveekogumi keemilise seisundi määramiseks kasutatavate kvaliteedinäitajate väärtused, koguselise seisundi määramiseks kasutatavate näitajate tingimused ning seisundiklasside määramise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(7) Põhjaveekogumite seisundiklasside määramist korraldab Keskkonnaministeerium.
+(7) Põhjaveekogumite seisundiklasside määramist korraldab Kliimaministeerium.
 
 (8) Ühes või mitmes punktis põhjavee saasteainesisalduse läviväärtuse või põhjavee kvaliteedi piirväärtuse ületamisest hoolimata loetakse ohustatud põhjaveekogumi keemiline seisund siiski heaks, kui:
 

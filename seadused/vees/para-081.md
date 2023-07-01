@@ -6,6 +6,6 @@
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud täiendava hindamise käigus tehakse kindlaks saasteainesisalduse olulise ja püsiva kasvu põhjused, määratakse heiteallikast või saastunud pinnasest lähtuva põhjavett mõjutava keskkonnahäiringu ulatus ning tuvastatakse sellest tulenev keskkonnarisk ja keskkonnaoht, et rakendada meetmeid saastatuse suuremale alale levimise vältimiseks, vältida ohtu inimese tervisele ja keskkonnale, olulisi negatiivseid muutusi põhjavee keemilises seisundis ja viivitusi veekaitse eesmärkide saavutamisel.
 
-(4) Käesolevas paragrahvis sätestatud põhjavee saasteainesisalduse olulise ja püsiva kasvu hindamist ja täiendavat hindamist korraldab Keskkonnaministeerium.
+(4) Käesolevas paragrahvis sätestatud põhjavee saasteainesisalduse olulise ja püsiva kasvu hindamist ja täiendavat hindamist korraldab Kliimaministeerium.
 
 (5) Saasteainesisalduse olulise ja püsiva kasvu täiendava hindamise tulemuste ülevaade avaldatakse veemajanduskavas.

@@ -8,10 +8,10 @@
 
 (4) Kui käesoleva paragrahvi lõikes 2 sätestatud seire käigus leitakse jälgimisnimekirjas loetletud aineid koguses, mis ületab jälgimisnimekirjas esitatud suunisväärtusi, siis vajaduse korral:
 
-- 1) rakendab Keskkonnaministeerium käesoleva seaduse § 85² lõike 2 alusel kehtestatud riskijuhtimise meetmeid või teeb asjakohast seiret joogiveehaarde valgaladel ja toitealadel või toorvees;
+- 1) rakendab Kliimaministeerium käesoleva seaduse § 85² lõike 2 alusel kehtestatud riskijuhtimise meetmeid või teeb asjakohast seiret joogiveehaarde valgaladel ja toitealadel või toorvees;
 
 - 2) rakendab joogivee käitleja ennetus- ja leevendusmeetmeid ning teeb asjakohast seiret käesoleva seaduse § 85² lõike 2 alusel kehtestatud nõuete kohaselt;
 
 - 3) kontrollib joogivee käitleja suunisväärtuse saavutamiseks veetöötlemise piisavust ja vajaduse korral optimeerib töötlemist;
 
-- 4) rakendab joogivee käitleja, Keskkonnaministeerium, Keskkonnaamet või muu isik parandusmeetmeid koostöös Terviseametiga.
+- 4) rakendab joogivee käitleja, Kliimaministeerium, Keskkonnaamet või muu isik parandusmeetmeid koostöös Terviseametiga.

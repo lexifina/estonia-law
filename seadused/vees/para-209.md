@@ -20,4 +20,4 @@
 
 - 3) puurkaevude ja -aukude või soojussüsteemi puurkaevude ja -aukude puurimiseks või ümberehitamiseks ettevõtjale, kellel on olemas puurmasin või pangagarantii puurkaevude ja -aukude rajamiseks puurmasina soetamise investeeringu finantseerimise kohta.
 
-(3) Hüdrogeoloogiliste tööde tegijana võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Keskkonnaministeerium.
+(3) Hüdrogeoloogiliste tööde tegijana võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Kliimaministeerium.
