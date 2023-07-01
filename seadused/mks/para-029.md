@@ -44,7 +44,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 18) Tööinspektsioonile riikliku järelevalve teostamiseks tööalaste õigusaktide täitmise üle;
 
-- 18¹) Sotsiaalministeeriumile tööandjat puudutavate töötamise registri andmete kohta tööaja kokkulepete analüüsimiseks ja kujundamiseks;
+- 18¹) Majandus- ja Kommunikatsiooniministeeriumile tööandjat puudutavate töötamise registri andmete kohta tööaja kokkulepete analüüsimiseks ja kujundamiseks;
 
 - 19) [Kehtetu]
 
@@ -84,9 +84,9 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 32) erakondade rahastamise järelevalve komisjonile ulatuses, mis on vajalik komisjonile erakonnaseadusega pandud ülesannete täitmiseks;
 
-- 32¹) Keskkonnaministeeriumile keskkonnatasude rakendamise eesmärgi tagamiseks, tasumäärade kujundamiseks ning nende mõju hindamiseks;
+- 32¹) Kliimaministeeriumile keskkonnatasude rakendamise eesmärgi tagamiseks, tasumäärade kujundamiseks ning nende mõju hindamiseks;
 
-- 33) Keskkonnaametile keskkonnatasude seaduses sätestatud ülesannete täitmiseks;
+- 33) Keskkonnaametile ja tuuleenergiast elektrienergia tootmise tasu puhul keskkonnatasude seaduse §-s 21⁶ nimetatud isikule või asutusele keskkonnatasude seaduses sätestatud ülesannete täitmiseks;
 
 - 34) Eesti rahvastikuregistri vastutavale töötlejale rahvastikuregistri seaduses sätestatud ülesannete täitmiseks;
 
@@ -124,7 +124,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 50) [Kehtetu]
 
-- 51) Majandus- ja Kommunikatsiooniministeeriumile, Keskkonnaministeeriumile, Keskkonnaametile ja Keskkonnaagentuurile vedelkütuse seaduse §-s 2¹ ning atmosfääriõhu kaitse seaduse §-s 123¹ sätestatud kohustuse täitmise hindamiseks;
+- 51) Kliimaministeeriumile, Keskkonnaametile ja Keskkonnaagentuurile vedelkütuse seaduse §-s 2¹ ning atmosfääriõhu kaitse seaduse §-s 123¹ sätestatud kohustuse täitmise hindamiseks;
 
 - 52) Rahvusarhiivile arhiiviseaduses sätestatud ülesannete täitmiseks;
 
