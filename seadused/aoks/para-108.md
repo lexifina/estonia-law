@@ -2,7 +2,7 @@
 
 (1) Inimtekkeliste saasteainete heitkoguste vähendamise riiklikud kohustused Eesti territooriumil ja majandusvööndis ning nende täitmise tähtajad ja erandid, samuti saasteainete heitkoguste riiklike koondaruannete ja saasteainete summaarsete heitkoguste prognooside koostamise korra kehtestab Vabariigi Valitsus määrusega.
 
-(2) Keskkonnaministeerium korraldab teatavate õhusaasteainete heitkoguste vähendamise riikliku programmi (edaspidi õhusaasteainete vähendamise programm) koostamise. Õhusaasteainete vähendamise programmi koostamise menetlusele kohaldatakse haldusmenetluse seaduses sätestatud avatud menetlust.
+(2) Kliimaministeerium korraldab teatavate õhusaasteainete heitkoguste vähendamise riikliku programmi (edaspidi õhusaasteainete vähendamise programm) koostamise. Õhusaasteainete vähendamise programmi koostamise menetlusele kohaldatakse haldusmenetluse seaduses sätestatud avatud menetlust.
 
 (3) Inimtekkeliste saasteainete heitkogused käesoleva seaduse tähenduses on inimtegevusega seotud saasteainete õhku väljutatud heitkogused.
 
@@ -32,10 +32,10 @@
 
 (9) Õhusaasteainete vähendamise programmi kehtestab valdkonna eest vastutav minister käskkirjaga.
 
-(10) Keskkonnaministeerium vaatab õhusaasteainete vähendamise programmi üle vähemalt iga nelja aasta järel alates Euroopa Komisjonile esimese õhusaasteainete vähendamise programmi esitamisest ja vajaduse korral täiendab seda.
+(10) Kliimaministeerium vaatab õhusaasteainete vähendamise programmi üle vähemalt iga nelja aasta järel alates Euroopa Komisjonile esimese õhusaasteainete vähendamise programmi esitamisest ja vajaduse korral täiendab seda.
 
 (11) Ilma et see piiraks käesoleva paragrahvi lõike 10 kohaldamist, ajakohastatakse õhusaasteainete vähendamise programmis sisalduvaid heitkoguste vähendamise poliitikasuundi ja meetmeid 18 kuu jooksul pärast viimase riikliku heiteinventuuri või riikliku heiteprognoosi esitamist, kui esitatud andmete järgi ei ole täidetud saasteainete vähendamise riiklikke kohustusi või on oht, et neid ei täideta.
 
-(12) Kui õhusaasteainete vähendamise programmi ajakohastatakse käesoleva paragrahvi lõike 11 kohaselt, esitab Keskkonnaministeerium ajakohastatud õhusaasteainete vähendamise programmi Euroopa Komisjonile kahe kuu jooksul pärast ajakohastamist.
+(12) Kui õhusaasteainete vähendamise programmi ajakohastatakse käesoleva paragrahvi lõike 11 kohaselt, esitab Kliimaministeerium ajakohastatud õhusaasteainete vähendamise programmi Euroopa Komisjonile kahe kuu jooksul pärast ajakohastamist.
 
-(13) Keskkonnaministeerium avalikustab õhusaasteainete vähendamise programmi ja selle muudatused oma veebilehel.
+(13) Kliimaministeerium avalikustab õhusaasteainete vähendamise programmi ja selle muudatused oma veebilehel.

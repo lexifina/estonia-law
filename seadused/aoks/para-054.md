@@ -1,6 +1,6 @@
 # § 54. Avalikkuse teavitamine õhukvaliteedi häire- ja teavitamistasemete ületamise korral ja avaldatava teabe sisu
 
-(1) Saasteaine kohta käesoleva seaduse § 47 lõike 1 alusel kehtestatud õhukvaliteedi häire- ja teavitamistaseme tegelikust ja prognoositavast ületamisest teavitab Keskkonnaministeerium avalikkust viivitamata ringhäälingu, trükiajakirjanduse või interneti vahendusel või muul asjakohasel viisil, mis tagab tõhusalt teabe jõudmise potentsiaalselt mõjutatud isikute kätte ega too kaasa ebamõistlikke kulusid.
+(1) Saasteaine kohta käesoleva seaduse § 47 lõike 1 alusel kehtestatud õhukvaliteedi häire- ja teavitamistaseme tegelikust ja prognoositavast ületamisest teavitab Kliimaministeerium avalikkust viivitamata ringhäälingu, trükiajakirjanduse või interneti vahendusel või muul asjakohasel viisil, mis tagab tõhusalt teabe jõudmise potentsiaalselt mõjutatud isikute kätte ega too kaasa ebamõistlikke kulusid.
 
 (2) Mõõtmisega tuvastatud õhukvaliteedi häire- või teavitamistaseme ületamise korral esitatakse vähemalt järgmised andmed:
 
@@ -28,6 +28,6 @@
 
 - 4) täiendava teabe saamise kohad.
 
-(5) Keskkonnaministeerium avaldab oma veebilehe kaudu teavet saastatusest tingitud mõju vähendamise ja ennetusmeetmete kohta ning teavitamis- või häiretaseme ületamist põhjustavate heiteallikate kohta.
+(5) Kliimaministeerium avaldab oma veebilehe kaudu teavet saastatusest tingitud mõju vähendamise ja ennetusmeetmete kohta ning teavitamis- või häiretaseme ületamist põhjustavate heiteallikate kohta.
 
-(6) Käesoleva paragrahvi lõigetes 4 ja 5 nimetatud teabe kooskõlastab Keskkonnaministeerium enne avaldamist Terviseametiga.
+(6) Käesoleva paragrahvi lõigetes 4 ja 5 nimetatud teabe kooskõlastab Kliimaministeerium enne avaldamist Terviseametiga.

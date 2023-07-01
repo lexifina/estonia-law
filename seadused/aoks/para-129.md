@@ -1,6 +1,6 @@
 # § 129. Koondandmete esitamine liikuvate heiteallikate kohta
 
-(1) Isikud, kes peavad liikuvate heiteallikate arvestust, esitavad Keskkonnaministeeriumile riigi territooriumil liikuvatest heiteallikatest välisõhku väljutatavate saasteainete heitkoguste arvutamiseks järgmised koondandmed maakondade kaupa:
+(1) Isikud, kes peavad liikuvate heiteallikate arvestust, esitavad Kliimaministeeriumile riigi territooriumil liikuvatest heiteallikatest välisõhku väljutatavate saasteainete heitkoguste arvutamiseks järgmised koondandmed maakondade kaupa:
 
 - 1) mootorsõidukite tüübid ja arv ning iga sõidukitüübi läbisõit;
 

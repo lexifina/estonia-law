@@ -2,7 +2,7 @@
 
 (1) Välisõhu strateegiline mürakaart on kaart, mille abil antakse käesoleva seaduse § 60 lõikes 2 nimetatud arvutuslike müra kontrollnäitajate abil üldhinnang tiheasustusala, sealhulgas seal paiknevate sadamate ja tööstusheite seadusega reguleeritavate tööstusseadmete või põhimaanteede, põhiraudtee ja põhilennuvälja tekitatud müratasemete kohta või antakse üldprognoos selle piirkonna müratasemete kohta. Välisõhu strateegiline mürakaart on müra vähendamise tegevuskava aluseks.
 
-(2) Tiheasustusega piirkonna kohaliku omavalitsuse üksus koostab tiheasustusega piirkonna välisõhu strateegilise mürakaardi ja esitab selle teadmiseks Terviseametile ning Keskkonnaministeeriumile.
+(2) Tiheasustusega piirkonna kohaliku omavalitsuse üksus koostab tiheasustusega piirkonna välisõhu strateegilise mürakaardi ja esitab selle teadmiseks Terviseametile ning Kliimaministeeriumile.
 
 (3) Tiheasustusega piirkonnaks loetakse strateegilise mürakaardi koostamisel piirkonda, kus elab üle 100 000 elaniku ning mis on üldplaneeringus määratletud tiheasustusalana.
 
@@ -14,7 +14,7 @@
 
 - 3) põhilennuväljaks tsiviillennuvälja, millel toimub üle 50 000 õhkutõusmise või maandumise aastas, välja arvatud kerglennukite kasutamine üksnes koolituseesmärgil.
 
-(5) Väljaspool tiheasustusega piirkonda leviva müra kohta koostab välisõhu strateegilise mürakaardi ja müra vähendamise tegevuskava ning esitab Terviseametile ja Keskkonnaministeeriumile teadmiseks:
+(5) Väljaspool tiheasustusega piirkonda leviva müra kohta koostab välisõhu strateegilise mürakaardi ja müra vähendamise tegevuskava ning esitab Terviseametile ja Kliimaministeeriumile teadmiseks:
 
 - 1) põhimaantee omanik;
 
@@ -36,7 +36,7 @@
 
 (7) Välisõhu strateegiline mürakaart võib sisaldada käesoleva seaduse § 63 lõikes 3 nimetatud informatsiooni.
 
-(8) Kohaliku omavalitsuse üksus lepib välisõhu strateegilise mürakaardi alusel müraallika valdajaga kokku müra vähendamise abinõud ja nende rakendamise tähtajad. Kokkulepitu alusel koostab kohaliku omavalitsuse üksus müra vähendamise tegevuskava, mis esitatakse Terviseametile ning Keskkonnaministeeriumile teadmiseks.
+(8) Kohaliku omavalitsuse üksus lepib välisõhu strateegilise mürakaardi alusel müraallika valdajaga kokku müra vähendamise abinõud ja nende rakendamise tähtajad. Kokkulepitu alusel koostab kohaliku omavalitsuse üksus müra vähendamise tegevuskava, mis esitatakse Terviseametile ning Kliimaministeeriumile teadmiseks.
 
 (9) Müra vähendamise tegevuskavas toodud müra vähendamise eesmärgid ja prioriteetsed tegevused on osa kohaliku omavalitsuse arengukavast.
 
