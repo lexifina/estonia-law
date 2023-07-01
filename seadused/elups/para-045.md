@@ -1,10 +1,10 @@
 # § 45. Hindamine
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2115 artiklis 140 sätestatud strateegiakava hindamiseks vajalikke tegevusi korraldab Maaeluministeerium.
+(1) Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2115 artiklis 140 sätestatud strateegiakava hindamiseks vajalikke tegevusi korraldab Regionaal- ja Põllumajandusministeerium.
 
-(2) Maaeluministeerium peab käesoleva paragrahvi lõikes 1 sätestatud hindamiseks:
+(2) Regionaal- ja Põllumajandusministeerium peab käesoleva paragrahvi lõikes 1 sätestatud hindamiseks:
 
-- 1) määrama Maaeluministeeriumi valitsemisala asutuse või
+- 1) määrama Regionaal- ja Põllumajandusministeeriumi valitsemisala asutuse või
 
 - 2) valima juriidilise isiku, kellega sõlmitakse halduskoostöö seaduses sätestatud korras haldusleping.
 

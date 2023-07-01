@@ -6,7 +6,7 @@
 
 (3) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1305/2013 artikli 65 lõikes 4 nimetatud ülesannete jaotus korraldusasutuse, makseasutuse ja kohaliku tegevusgrupi vahel määratakse kindlaks käesolevas jaos.
 
-(4) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1305/2013 artikli 66 lõikes 1 nimetatud korraldusasutuse ülesandeid täidab Maaeluministeerium.
+(4) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1305/2013 artikli 66 lõikes 1 nimetatud korraldusasutuse ülesandeid täidab Regionaal- ja Põllumajandusministeerium.
 
 (5) Metsanduse valdkonna toetuste andmise korral võib riigi sihtasutus täita järgmisi ülesandeid:
 

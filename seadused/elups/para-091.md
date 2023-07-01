@@ -8,7 +8,7 @@
 
 - 3) Euroopa Parlamendi ja nõukogu määruse (EL) 2019/787 artiklid 21–42.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud määruse alusel toote nimetuse registreerimiseks esitab taotleja taotluse Maaeluministeeriumile, kes otsustab taotluse nõuetekohasuse ja Euroopa Komisjonile edastamise või edastamata jätmise.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud määruse alusel toote nimetuse registreerimiseks esitab taotleja taotluse Regionaal- ja Põllumajandusministeeriumile, kes otsustab taotluse nõuetekohasuse ja Euroopa Komisjonile edastamise või edastamata jätmise.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud määruse alusel toote nimetuse registreerimise taotlemise ja taotluse menetlemise täpsema korra ning taotlusele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega, lähtudes asjakohastes Euroopa Liidu õigusaktides sätestatud nõuetest.
 

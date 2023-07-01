@@ -2,7 +2,7 @@
 
 (1) Ühise põllumajanduspoliitika abinõu kohta esitatud nõuete täitmist ning taotluses, maksetaotluses ja muus menetlusdokumendis esitatud andmete õigsust kontrollib PRIA või käesolevas seaduses sätestatud juhul muu isik või asutus.
 
-(2) Maaeluministeerium, Põllumajandus- ja Toiduamet, Keskkonnaamet, Maksu- ja Tolliamet ning käesoleva seaduse §-s 10 nimetatud riigi sihtasutus kontrollivad ühise põllumajanduspoliitika abinõu kohta esitatud nõuete täitmist ning taotluses, maksetaotluses ja muus menetlusdokumendis esitatud andmete õigsust valdkonna eest vastutava ministri kehtestatud määruses sätestatud juhul ja ulatuses.
+(2) Regionaal- ja Põllumajandusministeerium, Põllumajandus- ja Toiduamet, Keskkonnaamet, Maksu- ja Tolliamet ning käesoleva seaduse §-s 10 nimetatud riigi sihtasutus kontrollivad ühise põllumajanduspoliitika abinõu kohta esitatud nõuete täitmist ning taotluses, maksetaotluses ja muus menetlusdokumendis esitatud andmete õigsust valdkonna eest vastutava ministri kehtestatud määruses sätestatud juhul ja ulatuses.
 
 (3) Ühise põllumajanduspoliitika abinõu kohta esitatud nõuete täitmist ning taotluses, maksetaotluses ja muus menetlusdokumendis esitatud andmete õigsust kontrollitakse taotleja esitatud andmete ja tõendite alusel, andmekogude ja teiste riigiasutuste valduses olevate andmete alusel, mille nad on saanud seaduses sätestatud ülesannete täitmisel, ning kohapealse kontrolli käigus.
 

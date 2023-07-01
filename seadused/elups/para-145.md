@@ -1,3 +1,3 @@
-# § 145. Seaduse kehtetuks tunnistamine
+# § 145.
 
-Euroopa Liidu ühise põllumajanduspoliitika rakendamise seadus (RT I, 04.12.2014, 3) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
