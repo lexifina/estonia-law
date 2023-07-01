@@ -4,7 +4,7 @@
 
 (2) Metsaregistri põhimääruse, sealhulgas volitatud töötlejad, andmete täpsema koosseisu ja kasutusse andmise korra ning säilitamise tähtaja, kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Metsaregistri vastutav töötleja on Keskkonnaministeerium.
+(3) Metsaregistri vastutav töötleja on Kliimaministeerium.
 
 (4) Metsaregistrisse kantud andmed on avalikud, välja arvatud andmed, millele kohaldatakse avaliku teabe seadusest tulenevalt juurdepääsupiirangut, sealhulgas järgmised andmed füüsilisele isikule kuuluva metsa kohta, kui metsaomanik ei ole neid metsaregistris avalikustanud:
 
@@ -14,7 +14,7 @@
 
 (5) Metsaomanikul on juurdepääs kõikidele tema omandiga seotud metsaregistri andmetele. Metsaregistri andmeid võib väljastada ka metsaomaniku volitatud isikule volituses määratud ulatuses.
 
-(6) Erandina on õigus saada juurdepääs kõikidele andmetele käesoleva seaduse § 6 lõike 3 alusel Keskkonnaministeeriumiga halduslepingu sõlminud isikul erametsanduse toetuste haldamise ülesande täitmiseks.
+(6) Erandina on õigus saada juurdepääs kõikidele andmetele käesoleva seaduse § 6 lõike 3 alusel Kliimaministeeriumiga halduslepingu sõlminud isikul erametsanduse toetuste haldamise ülesande täitmiseks.
 
 (7) Erandina on õigus saada juurdepääs käesoleva paragrahvi lõike 4 punktides 1 ja 2 nimetatud metsaregistri andmetele järgmiselt:
 

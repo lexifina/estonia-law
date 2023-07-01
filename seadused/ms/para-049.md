@@ -8,7 +8,7 @@
 
 - 1) kaks Riigikogu otsusega nimetatud liiget;
 
-- 2) kaks Keskkonnaministeeriumi esindajat;
+- 2) kaks Kliimaministeeriumi esindajat;
 
 - 3) üks Majandus- ja Kommunikatsiooniministeeriumi esindaja;
 

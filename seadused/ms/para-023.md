@@ -6,11 +6,11 @@
 
 (3) Avalik-õigusliku juriidilise isiku omandis olevas metsas korraldab vääriselupaiga kaitset maa omanik või tema volitatud esindaja, riigimetsas riigimetsa majandaja valdkonna eest vastutava ministri määrusega kehtestatud korras. Nimetatud määrusega võib vääriselupaigas piirata või keelata majandustegevust vääriselupaiga kaitse-eesmärgi alusel.
 
-(4) Vääriselupaiga kaitseks võib sõlmida eraomandis kinnisasja omanikuga notariaalse lepingu (edaspidi leping), mille alusel koormatakse kinnisasi isikliku kasutusõigusega riigi kasuks Keskkonnaministeeriumi kaudu tähtajaga 20 aastat. Lepingu saab sõlmida väljaspool kaitstavat loodusobjekti asuva Eesti looduse infosüsteemi kantud vääriselupaiga kaitseks.
+(4) Vääriselupaiga kaitseks võib sõlmida eraomandis kinnisasja omanikuga notariaalse lepingu (edaspidi leping), mille alusel koormatakse kinnisasi isikliku kasutusõigusega riigi kasuks Kliimaministeeriumi kaudu tähtajaga 20 aastat. Lepingu saab sõlmida väljaspool kaitstavat loodusobjekti asuva Eesti looduse infosüsteemi kantud vääriselupaiga kaitseks.
 
 (5) Isiklik kasutusõigus on riigi õigus kasutada kinnisasja vääriselupaiga kaitseks. Riigil on õigus vääriselupaigas keelata või piirata majandustegevust vääriselupaiga kaitse-eesmärgist tulenevalt ja metsaomanik on kohustatud tagama vääriselupaiga säilimise.
 
-(6) Vääriselupaiga kaitseks riigi kasuks isikliku kasutusõiguse seadmisel ja lepingu sõlmimisel on riigi volitatud esindaja erametsanduse arendamiseks ja toetamiseks asutatud sihtasutus, mille asutajaõigusi teostab Keskkonnaministeerium.
+(6) Vääriselupaiga kaitseks riigi kasuks isikliku kasutusõiguse seadmisel ja lepingu sõlmimisel on riigi volitatud esindaja erametsanduse arendamiseks ja toetamiseks asutatud sihtasutus, mille asutajaõigusi teostab Kliimaministeerium.
 
 (7) Vääriselupaiga omandiõiguse üleminekul lähevad üle kõik vääriselupaiga kaitseks sõlmitud õigused ja kohustused. Vääriselupaiga omandi üleminekul ei ole omandajal õigust lõpetada lepingut ennetähtaegselt ühe aasta jooksul omandamisest arvates.
 
