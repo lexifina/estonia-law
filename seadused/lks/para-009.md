@@ -1,6 +1,6 @@
 # § 9. Loodusobjekti kaitse alla võtmise menetlus
 
-(1) Loodusobjekti kaitse alla võtmise menetluse algatab ja menetluse läbiviija määrab Keskkonnaministeerium, välja arvatud käesoleva paragrahvi lõikes 2 sätestatud juhul, arvestades käesoleva seadusega sätestatud eeldusi loodusobjekti kaitse alla võtmiseks.
+(1) Loodusobjekti kaitse alla võtmise menetluse algatab ja menetluse läbiviija määrab Kliimaministeerium, välja arvatud käesoleva paragrahvi lõikes 2 sätestatud juhul, arvestades käesoleva seadusega sätestatud eeldusi loodusobjekti kaitse alla võtmiseks.
 
 (2) Loodusobjekti kohaliku kaitse alla võtmise menetluse algatab ja viib läbi kohalik omavalitsus.
 
@@ -44,7 +44,7 @@
 
 (10) Kui avaliku väljapaneku või avaliku arutelu tulemusena muutuvad loodusobjekti kaitse alla võtmise otsuse põhiseisukohad, avaldatakse uus teade ja korraldatakse uus avalik väljapanek käesoleva paragrahvi lõigetes 7–9 sätestatud korras.
 
-(10¹) Kui loodusobjekt, mida kavandatakse võtta kohaliku kaitse alla, asub maardlal, tuleb loodusobjekti kaitse alla võtmise otsuse eelnõu kooskõlastada Keskkonnaministeeriumiga.
+(10¹) Kui loodusobjekt, mida kavandatakse võtta kohaliku kaitse alla, asub maardlal, tuleb loodusobjekti kaitse alla võtmise otsuse eelnõu kooskõlastada Kliimaministeeriumiga.
 
 (11) Käesoleva paragrahvi lõigetes 3–10 sätestatud nõudeid ei kohaldata liikide, püsielupaikade ja kivististe kaitse alla võtmisele.
 
