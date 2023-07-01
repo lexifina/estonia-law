@@ -18,4 +18,4 @@
 
 - 3) ta on põhjustanud vedajale antud tegevusloa kehtivuse peatamise.
 
-(4) Käesoleva paragrahvi lõigetes 1–3 sätestatud alustel teeb otsuse Majandus- ja Kommunikatsiooniministeerium või tema volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
+(4) Käesoleva paragrahvi lõigetes 1–3 sätestatud alustel teeb otsuse Kliimaministeerium või tema volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.

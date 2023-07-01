@@ -24,7 +24,7 @@
 
 - 2) välisriigis toime pandud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 1 punktis b nimetatud raske õigusrikkumise eest.
 
-(5) Käesoleva paragrahvi lõikes 4 sätestatud alusel teeb otsuse Majandus- ja Kommunikatsiooniministeerium või tema volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
+(5) Käesoleva paragrahvi lõikes 4 sätestatud alusel teeb otsuse Kliimaministeerium või tema volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
 
 (6) Veokorraldusjuhi hea maine nõudele vastavuse hindamisel võetakse arvesse käesoleva paragrahvi lõikes 3 või 4 nimetatud õigusrikkumise karistusandmeid, mis ei ole karistusregistri seaduse kohaselt sellest registrist kustutatud, või asjaolu, et nimetatud rikkumise toimepanemisel välisriigis ei ole välisriigis tehtud otsuse jõustumisest möödunud karistusregistri seaduse §-s 24 sätestatud karistusandmete kustutamise tähtaeg.
 
@@ -38,7 +38,7 @@
 
 (10) Isik, kes tõendab, et ta vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artiklis 9 sätestatud tingimustele, ei pea läbima tegevusloa alusel korraldatava veoseveo veokorraldusjuhi koolitust, sooritama koolituse kirjalikku lõpueksamit ja tal ei pea olema sellekohast ametipädevuse tunnistust.
 
-(11) Veokorraldusjuhina võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud vastavalt välisriigi kutsekvalifikatsiooni tunnustamise seadusele. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Majandus- ja Kommunikatsiooniministeerium.
+(11) Veokorraldusjuhina võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud vastavalt välisriigi kutsekvalifikatsiooni tunnustamise seadusele. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Kliimaministeerium.
 
 (12) Isiku, kellel on riigisisese veoseveo veokorraldaja koolitustunnistus, kuid kes ei ole viimase kümne aasta jooksul pidevalt juhtinud vedaja veotegevust, võib ühel korral määrata veokorraldusjuhiks tegevusloa taotleja või omaja juures tingimusel, et kuue kuu jooksul alates veokorraldusjuhiks määramisest sooritab ta rahvusvahelise veoseveo veokorraldusjuhi koolituse kirjaliku lõpueksami.
 

@@ -30,4 +30,4 @@
 
 (7) CEMT-i veoloa andmise otsuse võib kehtetuks tunnistada ka juhul, kui CEMT-i veoloa omaja ei ole CEMT-i veoloa kasutamise perioodil täitnud käesoleva seaduse § 27 lõikes 2 või 3 sätestatud nõuet.
 
-(8) Käesoleva paragrahvi lõigetes 1–7 sätestatud alustel teeb otsuse Majandus- ja Kommunikatsiooniministeerium või tema volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
+(8) Käesoleva paragrahvi lõigetes 1–7 sätestatud alustel teeb otsuse Kliimaministeerium või tema volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
