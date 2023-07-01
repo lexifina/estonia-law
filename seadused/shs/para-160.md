@@ -94,12 +94,14 @@
 
 (37) Kohaliku omavalitsuse üksus võib 2018. aastal hüvitatud vajaduspõhise peretoetuse maksmise kulude jääki kasutada toimetulekutoetuse maksmiseks. Alates 2019. aastast võetakse riigieelarvest kohaliku omavalitsuse üksusele toimetulekutoetuse maksmise kulude hüvitamisel arvesse ka vajaduspõhise peretoetuse maksmise kulude jääk.
 
-(38) Sotsiaalkindlustusamet hüvitab kohaliku omavalitsuse üksusele väljaspool kodu osutatava üldhooldusteenuse kulud, kui teenust osutatakse isikutele, kes on suunatud ööpäevaringset erihooldusteenust saama enne 2001. aasta 1. jaanuari ja kelle rahvastikuregistrisse kantud elukohaks on erihoolekandeteenuse osutaja tegevuskoht vähemalt kohaliku omavalitsuse üksuse täpsusega ning kellele ei jätkata riigieelarvest rahastatava erihoolekandeteenuse osutamist. Kulude hüvitamise tingimused ja määra kehtestab Sotsiaalkindlustusameti peadirektor käskkirjaga.
+(38) [Kehtetu]
 
-(39) Kohaliku omavalitsuse üksus peab käesoleva paragrahvi lõikes 38 nimetatud isikute puhul lähtuma väljaspool kodu osutatava üldhooldusteenuse eest tasu võtmisel käesoleva seaduse § 73 lõigetes 2–4 sätestatud põhimõtetest.
+(39) [Kehtetu]
 
 (40) Käesoleva seaduse § 13¹ lõikeid 3–5 rakendatakse tagasiulatuvalt 2020. aasta 12. märtsist.
 
 (41) Kohaliku omavalitsuse üksuse sotsiaaltöötaja ettevalmistus peab vastama käesoleva seaduse §-s 16¹ sätestatud nõudele hiljemalt 2026. aasta 1. juuliks.
 
 (42) Käesoleva seaduse §-s 15² sätestatud puudega täisealise isiku abivajaduse esmakordse hindamise korral peab kohaliku omavalitsuse üksus võtma isikuga abivajaduse väljaselgitamise ja abi osutamise eesmärgil ühendust 90 päeva jooksul isikust teadasaamisest arvates.
+
+(43) Kuni 2023. aasta 31. detsembrini kohaldatakse käesoleva seaduse § 22¹ lõikes 5 sätestatud väljaspool kodu osutatava ööpäevaringse üldhooldusteenuse kulude katmise puhul Statistikaameti avaldatud eelarveaastale eelnenud aasta teise kvartali keskmise vanaduspensioni 1,06-kordset suurust.
