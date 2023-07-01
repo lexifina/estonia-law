@@ -1,6 +1,6 @@
 # § 25. Veoloa andmine
 
-(1) Veoloa annab taotlejale Majandus- ja Kommunikatsiooniministeeriumi volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
+(1) Veoloa annab taotlejale Kliimaministeeriumi volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
 
 (2) Kahepoolse veoloa andmisel lähtub veoloa andja ühe välisriigi ühte liiki kahepoolsete veolubade taotlejate kehtivate tegevusloa ärakirjade ning sama välisriigi sama liiki väljastamata kahepoolsete veolubade arvust, võttes arvesse kahepoolsete veolubade jaotuspõhimõtteid.
 

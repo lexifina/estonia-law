@@ -1,8 +1,8 @@
 # § 49. Riikliku järelevalve teostaja
 
-(1) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides, asjaomases Euroopa Liidu määruses ning välislepingus sätestatud nõuete täitmise üle teostavad riiklikku järelevalvet Majandus- ja Kommunikatsiooniministeerium, Transpordiamet, Maksu- ja Tolliamet, Tööinspektsioon ning politseiametnik.
+(1) Käesolevas seaduses ja selle alusel kehtestatud õigusaktides, asjaomases Euroopa Liidu määruses ning välislepingus sätestatud nõuete täitmise üle teostavad riiklikku järelevalvet Kliimaministeerium, Transpordiamet, Maksu- ja Tolliamet, Tööinspektsioon ning politseiametnik.
 
-(2) Majandus- ja Kommunikatsiooniministeerium teostab oma pädevuse piires riiklikku järelevalvet autoveo nõuete täitmise üle.
+(2) Kliimaministeerium teostab oma pädevuse piires riiklikku järelevalvet autoveo nõuete täitmise üle.
 
 (3) Transpordiamet teostab riiklikku järelevalvet autojuhi ameti- ja täienduskoolituse, ohtlikku veost vedava autojuhi koolituse ning veokorraldusjuhi koolituse korraldamise nõuete täitmise üle. Transpordiamet teostab riiklikku järelevalvet ka autoveo nõuete täitmise üle, kui talle on käesoleva seaduse § 7 lõike 6, § 8 lõike 5, § 14, § 19 lõike 10, § 21 lõike 4, § 25 lõike 1 või § 26 lõike 8 alusel antud ülesanne väljastada tegevuslube, tegevusloa ärakirju, juhitunnistusi, sertifikaate või veolube.
 

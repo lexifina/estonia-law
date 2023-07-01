@@ -20,7 +20,7 @@
 
 - 2) välisriigis toime pandud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1071/2009 artikli 6 lõike 1 punktis b nimetatud raske õigusrikkumise eest.
 
-(6) Käesoleva paragrahvi lõikes 5 sätestatud alusel teeb otsuse Majandus- ja Kommunikatsiooniministeerium või tema volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
+(6) Käesoleva paragrahvi lõikes 5 sätestatud alusel teeb otsuse Kliimaministeerium või tema volitusel Transpordiamet või käesoleva seaduse § 47 lõikes 1 nimetatud isik, kui temale on selle ülesande täitmine halduslepinguga üle antud.
 
 (7) Tegevusloa taotleja ja vedaja ning tema tegevjuhi hea maine nõudele vastavuse hindamisel võetakse arvesse käesoleva paragrahvi lõikes 4 või 5 nimetatud õigusrikkumise karistusandmeid, mis ei ole karistusregistri seaduse kohaselt sellest registrist kustutatud, või asjaolu, et nimetatud rikkumise toimepanemisel välisriigis ei ole välisriigis tehtud otsuse jõustumisest möödunud karistusregistri seaduse §-s 24 sätestatud karistusandmete kustutamise tähtaeg. Asjaolu, kas tegevusloa taotlejat või vedajat või tema tegevjuhti on karistatud tasulisel või oma kulul korraldataval veoseveol, tehakse kindlaks karistusregistri ja liiklusseaduse § 200² punktide 1–3 alusel liiklusjärelevalve infosüsteemi kantud andmete põhjal.
 
