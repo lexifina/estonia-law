@@ -4,7 +4,7 @@
 
 (2) EMKF-i toetuse maksmise või maksmisest keeldumise otsuse teeb PRIA, kui käesolevas paragrahvis ei ole sätestatud teisiti.
 
-(3) Euroopa Parlamendi ja nõukogu määruse (EL) nr 508/2014 artiklites 67 ja 76–79 sätestatud meetmete puhul teeb EMKF-i toetuse maksmise või maksmisest keeldumise otsuse Maaeluministeerium, kui nii on sätestatud EMKF-i meetme tingimustes.
+(3) Euroopa Parlamendi ja nõukogu määruse (EL) nr 508/2014 artiklites 67 ja 76–79 sätestatud meetmete puhul teeb EMKF-i toetuse maksmise või maksmisest keeldumise otsuse Regionaal- ja Põllumajandusministeerium, kui nii on sätestatud EMKF-i meetme tingimustes.
 
 (4) EMKF-i toetuse maksmisest keeldumise otsus tehakse, kui pärast taotluse rahuldamist, kuid enne toetuse maksmist tehakse kindlaks taotluse rahuldamata jätmise alused või kui toetuse saaja ei ole täitnud toetuse saaja kohustusi.
 

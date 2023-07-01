@@ -1,6 +1,6 @@
 # § 31. EMKF-i toetuse taotluse hindamine
 
-(1) Nõuetekohaseid EMKF-i toetuse taotlusi hindab EMKF-i meetme tingimustes sätestatud korras ja hindamiskriteeriumite alusel Maaeluministeerium, PRIA või kohalik algatusrühm. Kui EMKF-i toetuse taotlusi hindab kohalik algatusrühm, moodustab taotluste paremusjärjestuse PRIA, arvestades hindajate esitatud paremusjärjestuse moodustamise ettepanekut.
+(1) Nõuetekohaseid EMKF-i toetuse taotlusi hindab EMKF-i meetme tingimustes sätestatud korras ja hindamiskriteeriumite alusel Regionaal- ja Põllumajandusministeerium, PRIA või kohalik algatusrühm. Kui EMKF-i toetuse taotlusi hindab kohalik algatusrühm, moodustab taotluste paremusjärjestuse PRIA, arvestades hindajate esitatud paremusjärjestuse moodustamise ettepanekut.
 
 (2) EMKF-i meetme tingimustes võib ette näha, et EMKF-i toetuse taotlusi ei hinnata, kui meetme või tegevuse rahastamiseks ettenähtud vahendite piires on võimalik rahuldada kõik nõuetekohased taotlused.
 

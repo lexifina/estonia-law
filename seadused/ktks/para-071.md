@@ -6,6 +6,6 @@
 
 (3) Kohalik tegevusrühm, kelle puhul PRIA on peatanud projektitoetuse taotluste menetlemise, võib nende menetlemist jätkata PRIA sellekohase kirjaliku nõusoleku kättetoimetamisest arvates. PRIA annab nõusoleku, kui kohalik tegevusrühm ja tema tegevus vastavad kõikidele asjakohastele nõuetele.
 
-(4) Kui kohalik tegevusrühm ei ole määratud tähtpäevaks täitnud kohustusi, mille täitmist on PRIA nõudnud käesoleva paragrahvi lõike 1 alusel, võib PRIA peatada Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060 artikli 34 lõike 1 punktis c nimetatud toetuse maksmise või Maaeluministeerium tunnistada kehtetuks kohaliku arengu strateegia heakskiitmise otsuse.
+(4) Kui kohalik tegevusrühm ei ole määratud tähtpäevaks täitnud kohustusi, mille täitmist on PRIA nõudnud käesoleva paragrahvi lõike 1 alusel, võib PRIA peatada Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060 artikli 34 lõike 1 punktis c nimetatud toetuse maksmise või Regionaal- ja Põllumajandusministeerium tunnistada kehtetuks kohaliku arengu strateegia heakskiitmise otsuse.
 
 (5) Käesoleva seaduse § 26 lõikes 2 nimetatud kohalikule algatusrühmale kohaldatakse käesolevas paragrahvis sätestatud haldusjärelevalve erisusi.

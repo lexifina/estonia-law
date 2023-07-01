@@ -1,12 +1,12 @@
 # § 47. Kohaliku arengu strateegia ja kohalik tegevusrühm
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060 artiklis 31 nimetatud kogukonna juhitud kohalikku arengut viiakse ellu kohaliku arengu strateegia alusel (edaspidi EMKVF-i kohaliku arengu strateegia), mille on heaks kiitnud Maaeluministeerium.
+(1) Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060 artiklis 31 nimetatud kogukonna juhitud kohalikku arengut viiakse ellu kohaliku arengu strateegia alusel (edaspidi EMKVF-i kohaliku arengu strateegia), mille on heaks kiitnud Regionaal- ja Põllumajandusministeerium.
 
 (2) EMKVF-i kohaliku arengu strateegia töötab välja Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1060 artiklis 33 nimetatud kohaliku tegevusrühma määratlusele vastav mittetulundusühing, kelle põhikirjaline eesmärk on kalanduspiirkonna säästev areng ning kes vastab kalanduse kohaliku tegevusrühma kohta kehtestatud nõuetele (edaspidi kohalik tegevusrühm).
 
 (3) Nõuded kohaliku tegevusrühma kohta, sealhulgas nõuded kohaliku tegevusrühma põhikirja, liikmesuse, juhtimise ning tegevusaja ja -piirkonna kohta kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) PRIA kontrollib käesoleva paragrahvi lõikes 1 nimetatud kohaliku arengu strateegia ja lõikes 2 nimetatud kohaliku tegevusrühma vastavust nõuetele ning edastab teabe nende nõuetekohasuse kohta Maaeluministeeriumile.
+(4) PRIA kontrollib käesoleva paragrahvi lõikes 1 nimetatud kohaliku arengu strateegia ja lõikes 2 nimetatud kohaliku tegevusrühma vastavust nõuetele ning edastab teabe nende nõuetekohasuse kohta Regionaal- ja Põllumajandusministeeriumile.
 
 (5) EMKVF-i kohaliku arengu strateegia heakskiitmise või heaks kiitmata jätmise otsuse teeb valdkonna eest vastutav minister käskkirjaga.
 

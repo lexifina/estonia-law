@@ -1,6 +1,6 @@
 # § 59. Kalamajandusliku riigiabi andmine sihtasutuse kaudu
 
-(1) Sihtasutus võib anda kalapüügi- ja vesiviljelustoodete tootmise, töötlemise või turustamisega tegelevale ettevõtjale ning teda esindavale mittetulundusühingule kalamajanduslikku riigiabi toetuse, laenu või tagatisena või muus vormis Maaeluministeeriumi ja sihtasutuse vahel sõlmitud halduslepingus ettenähtud alusel ja korras.
+(1) Sihtasutus võib anda kalapüügi- ja vesiviljelustoodete tootmise, töötlemise või turustamisega tegelevale ettevõtjale ning teda esindavale mittetulundusühingule kalamajanduslikku riigiabi toetuse, laenu või tagatisena või muus vormis Regionaal- ja Põllumajandusministeeriumi ja sihtasutuse vahel sõlmitud halduslepingus ettenähtud alusel ja korras.
 
 (2) Kui kalamajanduslikku riigiabi annab sihtasutus, kehtestab sihtasutuse nõukogu käesoleva paragrahvi lõikes 1 nimetatud halduslepingus kokkulepitut arvestades kalamajandusliku riigiabi saamiseks esitatavad nõuded ja abi taotluse esitamise korra, milles sätestatakse:
 

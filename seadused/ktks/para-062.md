@@ -1,6 +1,6 @@
-# § 62. Maaeluministeeriumi ja PRIA kaudu antava kalamajandusliku vähese tähtsusega abi andmise kord
+# § 62. Regionaal- ja Põllumajandusministeeriumi ja PRIA kaudu antava kalamajandusliku vähese tähtsusega abi andmise kord
 
-(1) Valdkonna eest vastutav minister võib määrusega kehtestada kalamajandusliku vähese tähtsusega abi saamiseks esitatavad nõuded ning abi taotlemise ja taotluse menetlemise korra, kui kalamajanduslikku vähese tähtsusega abi annab riik Maaeluministeeriumi või PRIA kaudu.
+(1) Valdkonna eest vastutav minister võib määrusega kehtestada kalamajandusliku vähese tähtsusega abi saamiseks esitatavad nõuded ning abi taotlemise ja taotluse menetlemise korra, kui kalamajanduslikku vähese tähtsusega abi annab riik Regionaal- ja Põllumajandusministeeriumi või PRIA kaudu.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud määruses võib sätestada:
 
@@ -18,7 +18,7 @@
 
 - 7) abi määramise ja maksmise tähtajad ning korra.
 
-(3) Kalamajandusliku vähese tähtsusega abi taotluse rahuldamise või rahuldamata jätmise otsuse, abi maksmise otsuse ja muud abi andmisega seotud otsused teeb Maaeluministeerium või PRIA, kui käesolevas seaduses ei ole sätestatud teisiti.
+(3) Kalamajandusliku vähese tähtsusega abi taotluse rahuldamise või rahuldamata jätmise otsuse, abi maksmise otsuse ja muud abi andmisega seotud otsused teeb Regionaal- ja Põllumajandusministeerium või PRIA, kui käesolevas seaduses ei ole sätestatud teisiti.
 
 (4) Kalamajandusliku vähese tähtsusega abi taotlus jäetakse rahuldamata, kui:
 

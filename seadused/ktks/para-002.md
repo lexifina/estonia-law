@@ -18,8 +18,8 @@
 
 (4) Vabariigi Valitsus võib oma pädevuse piires otsustada korraldusega ja valdkonna eest vastutav minister oma pädevuse piires käskkirjaga Euroopa Liidu ühise kalanduspoliitika eesmärkide saavutamiseks kavandatud küsimusi, mis on seotud kalandusturu korraldamise abinõu rakendamisega.
 
-(5) Kalandusturu korraldamise abinõude rakendamisel on pädev asutus Maaeluministeerium, kui käesolevas seaduses ei ole sätestatud teisiti.
+(5) Kalandusturu korraldamise abinõude rakendamisel on pädev asutus Regionaal- ja Põllumajandusministeerium, kui käesolevas seaduses ei ole sätestatud teisiti.
 
 (6) Kalandusturu korraldamise abinõude kohta esitatud nõuete täitmist kontrollib Põllumajanduse Registrite ja Informatsiooni Amet (edaspidi PRIA) või käesolevas seaduses sätestatud juhul muu isik või asutus.
 
-(7) Maaeluministeerium, Põllumajandus- ja Toiduamet, Keskkonnaamet ning maapiirkonna ettevõtluse toetamiseks asutatud riigi sihtasutus (edaspidi sihtasutus) kontrollivad kalandusturu korraldamise abinõude kohta esitatud nõuete täitmist ning taotluses, maksetaotluses ja muus menetlusdokumendis esitatud andmete õigsust valdkonna eest vastutava ministri kehtestatud asjakohases määruses sätestatud juhul ja ulatuses või halduslepingus ettenähtud juhul ja ulatuses.
+(7) Regionaal- ja Põllumajandusministeerium, Põllumajandus- ja Toiduamet, Keskkonnaamet ning maapiirkonna ettevõtluse toetamiseks asutatud riigi sihtasutus (edaspidi sihtasutus) kontrollivad kalandusturu korraldamise abinõude kohta esitatud nõuete täitmist ning taotluses, maksetaotluses ja muus menetlusdokumendis esitatud andmete õigsust valdkonna eest vastutava ministri kehtestatud asjakohases määruses sätestatud juhul ja ulatuses või halduslepingus ettenähtud juhul ja ulatuses.
