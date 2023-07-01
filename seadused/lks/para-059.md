@@ -2,7 +2,7 @@
 
 (1) EL Nõukogu määruse nr 338/97 lisades A–D nimetatud liikide isenditega tehtavad tehingud ja toimingud (sisse- ja väljavedu, taasväljavedu ja läbivedu, tulu saamise eesmärgil omandamine, üldsusele näitamine, kasutamine ja müümine, müügiks pakkumine, müügiks hoidmine ning müügiks vedamine) on lubatud nimetatud määrusega sätestatud tingimustel.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud määruse kohane korraldusasutus Eestis on Keskkonnaministeerium.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud määruse kohane korraldusasutus Eestis on Kliimaministeerium.
 
 (3) Valdkonna eest vastutav minister:
 

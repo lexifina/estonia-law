@@ -24,4 +24,4 @@
 
 (3) Liigi kaitse ja ohjamise tegevuskava kinnitaja määrab valdkonna eest vastutav minister.
 
-(4) Tegevuskava avalikustatakse Keskkonnaministeeriumi veebilehel.
+(4) Tegevuskava avalikustatakse Kliimaministeeriumi veebilehel.

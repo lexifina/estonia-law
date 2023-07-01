@@ -40,6 +40,6 @@
 
 - 6) kaitse alla võtmise menetluse kirjeldus, sealhulgas menetlusetappide kronoloogiline loetelu, ärakuulamise tulemused ja menetluse käigus tehtud ettepanekute tulemusel tehtud muudatused koos põhjendustega.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud seletuskiri, välja arvatud kohaliku omavalitsuse tasandil kaitstavate loodusobjektide kaitse alla võtmise otsuse seletuskiri, avaldatakse Keskkonnaministeeriumi veebilehel. Kohaliku omavalitsuse tasandil kaitstavate loodusobjektide kaitse alla võtmise otsuse seletuskiri avaldatakse valla- või linnavalitsuse veebilehel.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud seletuskiri, välja arvatud kohaliku omavalitsuse tasandil kaitstavate loodusobjektide kaitse alla võtmise otsuse seletuskiri, avaldatakse Kliimaministeeriumi veebilehel. Kohaliku omavalitsuse tasandil kaitstavate loodusobjektide kaitse alla võtmise otsuse seletuskiri avaldatakse valla- või linnavalitsuse veebilehel.
 
 (6) Loodusobjekti kaitse alla võtmise otsus jõustub kümnendal päeval pärast Riigi Teatajas avaldamist või otsuses sätestatud ajal.

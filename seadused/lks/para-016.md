@@ -12,7 +12,7 @@
 
 (3) Ostueesõigust ei rakendata, kui kinnisasi võõrandatakse omaniku abikaasale, alanejatele sugulastele, vanematele või nende alanejatele sugulastele ning vanavanematele või nende alanejatele sugulastele.
 
-(4) Notar on kohustatud kolme päeva jooksul pärast kinnisasja või selle osa võõrandamistehingu tõestamist esitama tehingudokumendi tõestatud ärakirja võõrandaja kulul Keskkonnaministeeriumile.
+(4) Notar on kohustatud kolme päeva jooksul pärast kinnisasja või selle osa võõrandamistehingu tõestamist esitama tehingudokumendi tõestatud ärakirja võõrandaja kulul Kliimaministeeriumile.
 
 (5) Kaitseala, püsielupaiga, hoiuala või kaitstava looduse üksikobjekti valitseja avalduse alusel kantakse kinnistusraamatusse märkus, et kinnistu on koormatud riigi ostueesõigusega. Ostueesõiguse kehtivus ei sõltu kinnistusraamatusse vastava märkuse kandmisest.
 

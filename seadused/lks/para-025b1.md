@@ -4,4 +4,4 @@
 
 (2) Elupaiga tegevuskava kinnitaja määrab valdkonna eest vastutav minister.
 
-(3) Tegevuskava avalikustatakse Keskkonnaministeeriumi veebilehel.
+(3) Tegevuskava avalikustatakse Kliimaministeeriumi veebilehel.

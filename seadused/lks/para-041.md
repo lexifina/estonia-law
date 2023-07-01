@@ -4,7 +4,7 @@
 
 (2) Olemasoleva tiheasustusala laiendamine rannal või kaldal toimub kehtestatud üldplaneeringu alusel.
 
-(3) Luba uue tiheasustusala moodustamiseks antakse kohalikule omavalitsusele taotluse ja planeerimisseaduse kohaselt pärast vastuvõtmist avaliku väljapaneku läbinud üldplaneeringu alusel, millele on lisatud planeeringu järelevalve teostaja arvamus. Kohaliku omavalitsuse taotluse edastab Vabariigi Valitsusele Keskkonnaministeerium koos oma asjakohase seisukohaga.
+(3) Luba uue tiheasustusala moodustamiseks antakse kohalikule omavalitsusele taotluse ja planeerimisseaduse kohaselt pärast vastuvõtmist avaliku väljapaneku läbinud üldplaneeringu alusel, millele on lisatud planeeringu järelevalve teostaja arvamus. Kohaliku omavalitsuse taotluse edastab Vabariigi Valitsusele Kliimaministeerium koos oma asjakohase seisukohaga.
 
 (4) Loa andmisel või sellest keeldumisel tuleb arvestada ranna ja kalda kaitse eesmärke.
 
