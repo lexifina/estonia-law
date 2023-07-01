@@ -38,7 +38,7 @@
 
 (8) [Kehtetu]
 
-(9) Kui pärast toetuse väljamaksmist selgub, et toetuse saaja esitas valeandmeid, ei kasutanud toetust sihipäraselt või selguvad asjaolud, mis oleks tinginud taotluse rahuldamata jätmise, nõuab Keskkonnaministeerium või käesoleva seaduse § 6 lõike 3 alusel Keskkonnaministeeriumiga halduslepingu sõlminud isik (edaspidi toetuse andja) toetuse saajalt toetusena saadud raha tagasimaksmist.
+(9) Kui pärast toetuse väljamaksmist selgub, et toetuse saaja esitas valeandmeid, ei kasutanud toetust sihipäraselt või selguvad asjaolud, mis oleks tinginud taotluse rahuldamata jätmise, nõuab Kliimaministeerium või käesoleva seaduse § 6 lõike 3 alusel Kliimaministeeriumiga halduslepingu sõlminud isik (edaspidi toetuse andja) toetuse saajalt toetusena saadud raha tagasimaksmist.
 
 (9¹) Taotlus jäetakse rahuldamata ja toetust ei maksta, kui:
 
