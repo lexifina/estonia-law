@@ -1,8 +1,8 @@
 # § 109. Üleujutusega seotud riskide hindamise aruanne
 
-(1) Üleujutusega seotud riskide hindamise aruande koostab Keskkonnaministeerium.
+(1) Üleujutusega seotud riskide hindamise aruande koostab Kliimaministeerium.
 
-(2) Üleujutusega seotud riskide hindamise aruanne avaldatakse Keskkonnaministeeriumi veebilehel ja aruande kokkuvõte veemajanduskavas.
+(2) Üleujutusega seotud riskide hindamise aruanne avaldatakse Kliimaministeeriumi veebilehel ja aruande kokkuvõte veemajanduskavas.
 
 (3) Üleujutusega seotud riskide hindamise aruanne vaadatakse üle ja vajaduse korral ajakohastatakse iga kuue aasta järel selle koostamisest või ajakohastamisest arvates.
 

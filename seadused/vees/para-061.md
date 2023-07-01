@@ -4,6 +4,6 @@
 
 (2) Pinnaveekogumite seisundiklassidele vastavad pinnaveekogumi ökoloogilise seisundi või ökoloogilise potentsiaali määramiseks kasutatavate kvaliteedinäitajate väärtused ning seisundiklasside määramise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Pinnaveekogumite seisundiklasside ja territoriaalmere keemilise seisundi klassi määramist korraldab Keskkonnaministeerium.
+(3) Pinnaveekogumite seisundiklasside ja territoriaalmere keemilise seisundi klassi määramist korraldab Kliimaministeerium.
 
 (4) Pinnaveekogumiga hõlmamata veekogude vee kasutamiseks ja elustiku kaitseks vajalike kvaliteedinäitajate väärtused võib kehtestada valdkonna eest vastutav minister määrusega.

@@ -6,4 +6,4 @@
 
 (3) Riskide hindamisel piiriüleses vesikonnas vahetatakse välisriigi pädeva asutusega teavet üleujutusega seotud ühiste riskide kohta käesoleva seaduse § 30 lõike 4 kohaselt.
 
-(4) Üleujutusega seotud riskide hindamist korraldab Keskkonnaministeerium koostöös Maaeluministeeriumi, Siseministeeriumi ning teiste asjasse puutuvate ministeeriumidega. Keskkonnaministeerium kaasab töösse kohaliku omavalitsuse üksused.
+(4) Üleujutusega seotud riskide hindamist korraldab Kliimaministeerium koostöös Regionaal- ja Põllumajandusministeeriumi, Siseministeeriumi ning teiste asjasse puutuvate ministeeriumidega. Kliimaministeerium kaasab töösse kohaliku omavalitsuse üksused.

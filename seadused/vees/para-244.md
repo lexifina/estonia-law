@@ -2,7 +2,7 @@
 
 (1) Mereuuring (edaspidi käesolevas peatükis uuring) on käesoleva seaduse tähenduses Eesti Vabariigi territoriaalmeres või majandusvööndis läbi viidav elusa või eluta loodusvara teaduslik uuring teadmiste suurendamiseks merekeskkonnast ÜRO mereõiguse konventsiooni XIII osa tähenduses.
 
-(2) Välisriik, välisriigi kodanik või juriidiline isik või rahvusvaheline organisatsioon, kes soovib Eesti merealal teaduslikke uuringuid teha või neid tellida, esitab mereuuringuloa (edaspidi uuringuluba) taotluse Keskkonnaministeeriumile. Vajaduse korral võib uuringuloa taotluse esitada Keskkonnaministeeriumile Välisministeeriumi kaudu.
+(2) Välisriik, välisriigi kodanik või juriidiline isik või rahvusvaheline organisatsioon, kes soovib Eesti merealal teaduslikke uuringuid teha või neid tellida, esitab mereuuringuloa (edaspidi uuringuluba) taotluse Kliimaministeeriumile. Vajaduse korral võib uuringuloa taotluse esitada Kliimaministeeriumile Välisministeeriumi kaudu.
 
 (3) Uuringuloa taotlus esitatakse kuus kuud enne uuringuprojekti eeldatavat algust ja selles esitatakse järgmised andmed:
 

@@ -14,4 +14,4 @@
 
 (5) Käesoleva paragrahvi lõigetes 1 ja 3 sätestatud erandite rakendamisel esitab isik Keskkonnaametile viivitamata teabe asjaoludest, mis on erandite rakendamise tinginud, ning kaadamise või tuhastamise täpsed andmed.
 
-(6) Keskkonnaamet teavitab käesoleva paragrahvi lõigetes 1 ja 3 sätestatud erandite rakendamise juhtumitest viivitamata Keskkonnaministeeriumi. Keskkonnaministeerium korraldab võimaluse korral kaadamise või tuhastamise eelneva kooskõlastamise nende riikide pädevate asutustega, keda kaadamine või tuhastamine mõjutab või võib mõjutada, või nende ning Rahvusvahelise Mereorganisatsiooni viivitamatu teavitamise juba aset leidnud kaadamisest või tuhastamisest.
+(6) Keskkonnaamet teavitab käesoleva paragrahvi lõigetes 1 ja 3 sätestatud erandite rakendamise juhtumitest viivitamata Kliimaministeeriumi. Kliimaministeerium korraldab võimaluse korral kaadamise või tuhastamise eelneva kooskõlastamise nende riikide pädevate asutustega, keda kaadamine või tuhastamine mõjutab või võib mõjutada, või nende ning Rahvusvahelise Mereorganisatsiooni viivitamatu teavitamise juba aset leidnud kaadamisest või tuhastamisest.

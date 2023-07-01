@@ -16,7 +16,7 @@
 
 - 7) koostab igal aastal aruande suplusvee vastavuse kohta kvaliteedinõuetele ning iga kolme aasta järel aruande joogivee vastavuse kohta kvaliteedinõuetele;
 
-- 8) esitab käesoleva lõike punktis 7 nimetatud aruande kooskõlastamiseks Sotsiaalministeeriumile ja Keskkonnaministeeriumile;
+- 8) esitab käesoleva lõike punktis 7 nimetatud aruande kooskõlastamiseks Sotsiaalministeeriumile ja Kliimaministeeriumile;
 
 - 9) teeb rahvusvahelist koostööd joogiveest ja suplusveest tingitud terviseohtude kõrvaldamisel;
 

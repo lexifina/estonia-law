@@ -12,8 +12,8 @@
 
 (6) Keskkonnaamet koostab meetmeprogrammi rakendamise ülevaate ja esitab selle veemajanduskomisjonile heakskiitmiseks iga aasta 1. mail.
 
-(7) Meetmeprogrammi rakendamise tegevuskava ja veemajanduskomisjoni heaks kiidetud meetmeprogrammi rakendamise ülevaade avalikustatakse Keskkonnaministeeriumi ja Keskkonnaameti veebilehel.
+(7) Meetmeprogrammi rakendamise tegevuskava ja veemajanduskomisjoni heaks kiidetud meetmeprogrammi rakendamise ülevaade avalikustatakse Kliimaministeeriumi ja Keskkonnaameti veebilehel.
 
-(8) Veemajanduskava täiendava kava rakendamist koordineerib Keskkonnaministeerium.
+(8) Veemajanduskava täiendava kava rakendamist koordineerib Kliimaministeerium.
 
-(9) Nitraaditundliku ala tegevuskava rakendamist koordineerib Keskkonnaministeerium koostöös Maaeluministeeriumiga.
+(9) Nitraaditundliku ala tegevuskava rakendamist koordineerib Kliimaministeerium koostöös Regionaal- ja Põllumajandusministeeriumiga.

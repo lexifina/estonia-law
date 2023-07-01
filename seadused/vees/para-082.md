@@ -16,6 +16,6 @@
 
 (6) Käesoleva paragrahvi lõigetes 1 ja 3–5 nimetatud vähendamiskünniseid ei tohi veemajanduskava kuueaastase perioodi vältel muuta.
 
-(7) Käesoleva paragrahvi lõigetes 1, 3 ja 4 ning käesoleva seaduse § 80 lõikes 5 nimetatud künniste määramist ohustatud põhjaveekogumitele või halvas seisundis põhjaveekogumitele korraldab Keskkonnaministeerium.
+(7) Käesoleva paragrahvi lõigetes 1, 3 ja 4 ning käesoleva seaduse § 80 lõikes 5 nimetatud künniste määramist ohustatud põhjaveekogumitele või halvas seisundis põhjaveekogumitele korraldab Kliimaministeerium.
 
 (8) Teave põhjavee saasteainesisalduse vähendamise künniste kohta avaldatakse iga kuue aasta järel veemajanduskavas.

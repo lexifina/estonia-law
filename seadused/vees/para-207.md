@@ -8,7 +8,7 @@
 
 - 2) põhjavee uurimise, kasutamise ja kaitse olukorra hindamine ning uuringute vajaduse ja suundade määramine;
 
-- 3) Keskkonnaministeeriumi ja selle haldusala asutuste nõustamine põhjavee kasutamise ja kaitsega seonduvates küsimustes;
+- 3) Kliimaministeeriumi ja selle haldusala asutuste nõustamine põhjavee kasutamise ja kaitsega seonduvates küsimustes;
 
 - 4) hinnangu andmine hüdrogeoloogiliste uuringute vajadusele ja tulemustele ning põhjavett käsitlevate õigusaktide eelnõudele.
 

@@ -6,6 +6,6 @@
 
 (3) Piiriülesesse vesikonda kuuluva ühise üleujutusohupiirkonna ja üleujutusega seotud riskipiirkonna kaardi koostamiseks vahetatakse välisriigi pädeva asutusega teavet käesoleva seaduse § 30 lõike 4 kohaselt.
 
-(4) Üleujutusohupiirkonna ja üleujutusega seotud riskipiirkonna kaardid avaldatakse veemajanduskavas ja Keskkonnaministeeriumi veebilehel.
+(4) Üleujutusohupiirkonna ja üleujutusega seotud riskipiirkonna kaardid avaldatakse veemajanduskavas ja Kliimaministeeriumi veebilehel.
 
 (5) Üleujutusohupiirkonna ja üleujutusega seotud riskipiirkonna kaardid vaadatakse üle ja vajaduse korral ajakohastatakse iga kuue aasta järel nende koostamisest või ajakohastamisest arvates.
