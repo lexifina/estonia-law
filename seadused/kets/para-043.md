@@ -4,4 +4,4 @@
 
 (2) Keskkonnaametil kalapüügiõiguse tasu korral ning Põllumajandus- ja Toiduametil kutselise kalapüügi korral on keskkonnatasu võla ajatamise korral õigus vähendada käesoleva paragrahvi lõikes 1 nimetatud intressimäära maksukorralduse seaduse § 117 lõikes 2 sätestatud ulatuses ja korras.
 
-(3) Intressi, mida peab maksma saastetasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu tähtpäevaks maksmata jätmise korral, arvutab Maksu- ja Tolliamet maksukorralduse seaduses sätestatud korras.
+(3) Intressi, mida peab maksma saastetasu, vee erikasutusõiguse tasu, keskkonnahäiringu hüvitamise tasu ja maavara kaevandamisõiguse tasu tähtpäevaks maksmata jätmise korral, arvutab Maksu- ja Tolliamet maksukorralduse seaduses sätestatud korras.

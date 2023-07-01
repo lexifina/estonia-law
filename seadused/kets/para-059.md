@@ -1,6 +1,6 @@
 # § 59. Keskkonnakaitse valdkondade rahastamine ja taotluste hindamine
 
-(1) Keskkonnakaitse valdkondade rahastamiseks esitatud taotluste hindamise korraldab Keskkonnaministeerium. Keskkonnaministeerium võib keskkonnakaitse valdkondade rahastamiseks esitatud taotluste hindamise korraldamise käesoleva seaduse § 56 lõikes 2 nimetatud halduslepinguga osaliselt või täielikult üle anda § 56 lõikes 1 nimetatud sihtasutusele.
+(1) Keskkonnakaitse valdkondade rahastamiseks esitatud taotluste hindamise korraldab Kliimaministeerium. Kliimaministeerium võib keskkonnakaitse valdkondade rahastamiseks esitatud taotluste hindamise korraldamise käesoleva seaduse § 56 lõikes 2 nimetatud halduslepinguga osaliselt või täielikult üle anda § 56 lõikes 1 nimetatud sihtasutusele.
 
 (1¹) Käesoleva seaduse § 56 lõikes 1 nimetatud sihtasutus teeb hindamistulemustele tuginedes taotluste rahuldamise või rahuldamata jätmise otsuse ning teeb järelevalvet toetuse kasutamise tingimuste täitmise üle.
 

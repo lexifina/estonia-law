@@ -1,6 +1,6 @@
 # § 5. Keskkonnatasu maksmise kohustus
 
-(1) Keskkonnatasu maksab isik, kes on saanud keskkonnaloaga või seadusega sätestatud muul alusel õiguse eemaldada looduslikust seisundist loodusvara, väljutada keskkonda saasteaineid või kõrvaldada jäätmeid või on teinud seda vastavat õigust omamata.
+(1) Keskkonnatasu maksab isik, kes on saanud keskkonnaloaga või seadusega sätestatud muul alusel õiguse eemaldada looduslikust seisundist loodusvara, väljutada keskkonda saasteaineid või kõrvaldada jäätmeid või on teinud seda vastavat õigust omamata, kui käesolevas seaduses ei ole sätestatud teisiti.
 
 (2) Keskkonnaluba käesoleva seaduse tähenduses on:
 
@@ -16,7 +16,7 @@
 
 - 5) kalalaeva kalapüügiluba, kaluri kalapüügiluba, eripüügiluba, harrastuskalapüügiõiguse eest tasumist tõendav dokument ja kalastuskaart;
 
-- 6) jahipidamisõiguse tasu maksmist tõendav dokument või elektrooniline kinnitus selle kohta.
+- 6) jahipidamisõiguse tasu maksmist tõendav dokument või elektrooniline kinnitus selle kohta;
 
 - 7) [Kehtetu]
 
@@ -24,7 +24,9 @@
 
 - 9) [Kehtetu]
 
-(3) Keskkonnatasu maksmise kohustus ei laiene isikule, kelle keskkonnakasutuse ulatus ei nõua keskkonnaloa olemasolu.
+- 10) tuuleelektrijaama ehitamise alustamise teatis ja kasutusluba.
+
+(3) Keskkonnatasu maksmise kohustus ei laiene isikule, kelle keskkonnakasutuse ulatus ei nõua keskkonnaloa olemasolu, kui käesolevas seaduses ei ole sätestatud teisiti.
 
 (4) Kui isik kasutab loodusvara, heidab keskkonda saasteaineid või kõrvaldab jäätmeid keskkonnaloas lubatust suuremas koguses, loa omamise nõuet eirates või keelatud kohas, maksab ta keskkonnatasu kõrgendatud määra järgi.
 

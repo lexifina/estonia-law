@@ -1,6 +1,6 @@
 # § 39. Tähtajaks maksmata keskkonnatasu sissenõudmine
 
-(1) Kui saastetasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu maksja ei ole käesoleva seadusega sätestatud tähtpäevaks keskkonnatasu maksnud, nõuab selle sisse Maksu- ja Tolliamet maksukorralduse seaduses sätestatud korras.
+(1) Kui saastetasu, vee erikasutusõiguse tasu, keskkonnahäiringu hüvitamise tasu ja maavara kaevandamisõiguse tasu maksja ei ole käesoleva seadusega sätestatud tähtpäevaks keskkonnatasu maksnud, nõuab selle sisse Maksu- ja Tolliamet maksukorralduse seaduses sätestatud korras.
 
 (2) [Kehtetu]
 
