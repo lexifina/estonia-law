@@ -1,6 +1,6 @@
 # § 15. Loa kehtivuse pikendamine
 
-(1) Loa omaja peab esitama Keskkonnaministeeriumile taotluse loa kehtivuse pikendamiseks vähemalt üheksa kuud enne loa kehtivuse lõppemist.
+(1) Loa omaja peab esitama Kliimaministeeriumile taotluse loa kehtivuse pikendamiseks vähemalt üheksa kuud enne loa kehtivuse lõppemist.
 
 (2) Loa kehtivuse pikendamiseks esitatakse kirjalik taotlus ning sellele lisatakse järgmised dokumendid ja andmed:
 

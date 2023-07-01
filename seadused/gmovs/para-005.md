@@ -1,6 +1,6 @@
 # § 5. Geenitehnoloogiakomisjon
 
-(1) Geenitehnoloogiakomisjon moodustatakse Keskkonnaministeeriumi valitsemisalas ja tal on nõuandev funktsioon.
+(1) Geenitehnoloogiakomisjon moodustatakse Kliimaministeeriumi valitsemisalas ja tal on nõuandev funktsioon.
 
 (2) Geenitehnoloogiakomisjoni ülesanne on:
 

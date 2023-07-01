@@ -1,6 +1,6 @@
 # § 18. Geneetiliselt muundatud organismi ja toote turustamise taotluse läbivaatamine
 
-(1) Keskkonnaministeerium edastab taotluse pärast selle nõuetekohasuse kindlakstegemist geenitehnoloogiakomisjonile ja teavitab sellest taotlejat kirjalikult. Keskkonnaministeerium edastab taotluse kokkuvõtte Euroopa Komisjonile.
+(1) Kliimaministeerium edastab taotluse pärast selle nõuetekohasuse kindlakstegemist geenitehnoloogiakomisjonile ja teavitab sellest taotlejat kirjalikult. Kliimaministeerium edastab taotluse kokkuvõtte Euroopa Komisjonile.
 
 (2) [Kehtetu]
 

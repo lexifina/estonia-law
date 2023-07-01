@@ -1,6 +1,6 @@
 # § 9. Geneetiliselt muundatud organismi keskkonda viimise taotluse läbivaatamine
 
-(1) Keskkonnaministeerium kontrollib taotluse vastavust käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele ja edastab nõuetekohase taotluse geenitehnoloogiakomisjonile, teavitades sellest taotlejat kirjalikult. Keskkonnaministeerium edastab taotluse kokkuvõtte Euroopa Komisjonile, järgides EL Nõukogu otsuse 2002/813/EÜ nõudeid.
+(1) Kliimaministeerium kontrollib taotluse vastavust käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele ja edastab nõuetekohase taotluse geenitehnoloogiakomisjonile, teavitades sellest taotlejat kirjalikult. Kliimaministeerium edastab taotluse kokkuvõtte Euroopa Komisjonile, järgides EL Nõukogu otsuse 2002/813/EÜ nõudeid.
 
 (2) Taotluse läbivaatamisel geenitehnoloogiakomisjon:
 
