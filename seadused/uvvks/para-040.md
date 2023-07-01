@@ -1,0 +1,5 @@
+# § 40. Piirväärtusi ületava reostuse eest tasu võtmise alused
+
+(1) Kui ühiskanalisatsiooni juhitud reo- või sademevesi on ajutiselt nõuetele mittevastav käesoleva seaduse § 38 lõike 1 tähenduses või kui liitumis- või teenuslepinguga on kokku lepitud leebemates piirväärtustes ja ajutine nõuetele mittevastavus on tuvastatud liitumis- või teenuslepingus määratud piirväärtustega võrreldes, on vee-ettevõtjal õigus võtta tarbijalt piirväärtusi ületava reostuse tasu § 34 lõike 2 punkti 4 alusel kehtestatud korras.
+
+(2) Kui ühiskanalisatsiooni juhitud reo- või sademevesi on püsivalt nõuetele mittevastav käesoleva seaduse § 38 lõike 3 tähenduses või kui liitumis- või teenuslepinguga on kokku lepitud leebemates piirväärtustes ja püsiv nõuetele mittevastavus on tuvastatud liitumis- või teenuslepingus määratud piirväärtustega võrreldes, on vee-ettevõtjal õigus võtta tarbijalt piirväärtusi ületava reostuse tasu § 34 lõike 2 punkti 4 alusel kehtestatud korras ning § 41 kohaselt lõpetada ühisveevärgi ja -kanalisatsiooni teenuse osutamine sellele tarbijale.
