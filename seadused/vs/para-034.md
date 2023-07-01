@@ -12,4 +12,4 @@
 
 (3) Põllumajandusloomade registri põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Põllumajandusloomade registri vastutav töötleja on Maaeluministeerium ja volitatud töötleja määratakse põllumajandusloomade registri põhimääruses.
+(4) Põllumajandusloomade registri vastutav töötleja on Regionaal- ja Põllumajandusministeerium ja volitatud töötleja määratakse põllumajandusloomade registri põhimääruses.
