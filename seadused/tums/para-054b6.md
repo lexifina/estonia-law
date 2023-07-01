@@ -26,6 +26,14 @@
 
 - 2) on mõistlik eeldada, et makse võetakse makse saaja jurisdiktsioonis kasumi arvestamisel tuluna arvesse järgmisel maksustamisperioodil, ja makse on tehtud turuväärtuses.
 
+(4¹) Maksustamise ebakõla ei teki juhul, kui lisaks kulule võetakse mõlemas jurisdiktsioonis maksustamisel arvesse ka tulu, seda olukorras, kus:
+
+- 1) hübriidüksusele tehtud makse põhjustab lõike 1 punktis 2 nimetatud ebakõla, kuna makse saaja jurisdiktsioon ei tunnista makset;
+
+- 2) arvestuslik makse, mis on tehtud peakontori ja püsiva tegevuskoha vahel või kahe või enama püsiva tegevuskoha vahel, põhjustab lõike 1 punktis 2 nimetatud ebakõla, kuna makse saaja jurisdiktsioon ei tunnista makset, või
+
+- 3) tekib lõike 1 punktis 1 nimetatud ebakõla.
+
 (5) Sidusettevõtjana käsitatakse § 54² lõikes 5 nimetatud isikut või üksust, arvestades järgmisi erisusi:
 
 - 1) käesoleva paragrahvi lõike 1 punkti 1 ja lõike 2 punktide 2–5, § 54⁷ lõike 7 ning § 54⁸ kohaldamisel asendatakse § 54² lõikes 5 sätestatud 25% nõue 50% nõudega;
