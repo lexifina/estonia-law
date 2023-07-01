@@ -4,11 +4,11 @@
 
 (2) Ettepaneku saanud volikogu esitab ettepaneku teinud volikogule kahe kuu jooksul ettepaneku saamisest arvates otsuse piiride muutmise algatamisega nõustumise või sellest keeldumise kohta. Piiride muutmise algatamisest keeldumise otsus peab olema põhjendatud.
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud otsused edastatakse Rahandusministeeriumile kümne päeva jooksul pärast nende vastuvõtmist.
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud otsused edastatakse Regionaal- ja Põllumajandusministeeriumile kümne päeva jooksul pärast nende vastuvõtmist.
 
-(3¹) Rahandusministeerium nõustab asjaomaseid volikogusid kokkulepete sõlmimisel ja piiride muutmisega seonduvate vaidlusaluste küsimuste lahendamisel.
+(3¹) Regionaal- ja Põllumajandusministeerium nõustab asjaomaseid volikogusid kokkulepete sõlmimisel ja piiride muutmisega seonduvate vaidlusaluste küsimuste lahendamisel.
 
-(4) Rahandusministeeriumil on õigus teha asjaomastele volikogudele ettepanek esitada piiride muutmise ettepanek kohaliku omavalitsuse üksusele, kelle piiride muutmine on otstarbekas, arvestades käesoleva seaduse § 7 lõikes 5 sätestatud asjaolusid.
+(4) Regionaal- ja Põllumajandusministeeriumil on õigus teha asjaomastele volikogudele ettepanek esitada piiride muutmise ettepanek kohaliku omavalitsuse üksusele, kelle piiride muutmine on otstarbekas, arvestades käesoleva seaduse § 7 lõikes 5 sätestatud asjaolusid.
 
 (5) Kui mõni asjaomane volikogu ei nõustu piiride muutmisega või peab küsimuste lahendatust ebapiisavaks, lõpetatakse vastav menetlus.
 
@@ -28,7 +28,7 @@
 
 (7) Asjaomane volikogu teeb otsuse piiride muutmise taotluse kohta pärast kõigi käesoleva paragrahvi lõikes 6 nimetatud küsimuste lahendamist.
 
-(8) Piiride muutmisel esitavad asjaomased volikogud Rahandusministeeriumile:
+(8) Piiride muutmisel esitavad asjaomased volikogud Regionaal- ja Põllumajandusministeeriumile:
 
 - 1) volikogu otsuse piiride muutmise taotlemise kohta;
 
@@ -48,10 +48,10 @@
 
 (9) [Kehtetu]
 
-(10) Volikogu otsus piiride muutmise taotlemise kohta avalikustatakse hiljemalt Rahandusministeeriumile esitamise päeval. Territooriumi ühe haldusüksuse koosseisust teise haldusüksuse koosseisu arvamisel esitatakse Rahandusministeeriumile volikogu otsus nõutava dokumentatsiooniga hiljemalt kuus kuud enne kohaliku omavalitsuse volikogu korraliste valimiste päeva.
+(10) Volikogu otsus piiride muutmise taotlemise kohta avalikustatakse hiljemalt Regionaal- ja Põllumajandusministeeriumile esitamise päeval. Territooriumi ühe haldusüksuse koosseisust teise haldusüksuse koosseisu arvamisel esitatakse Regionaal- ja Põllumajandusministeeriumile volikogu otsus nõutava dokumentatsiooniga hiljemalt kuus kuud enne kohaliku omavalitsuse volikogu korraliste valimiste päeva.
 
 (11) [Kehtetu]
 
 (12) [Kehtetu]
 
-(13) Rahandusministeeriumil on õigus nõuda asjaomastelt volikogudelt täiendavaid andmeid ettepanekute ja vastuväidete läbivaatamiseks või ekspertiisideks.
+(13) Regionaal- ja Põllumajandusministeeriumil on õigus nõuda asjaomastelt volikogudelt täiendavaid andmeid ettepanekute ja vastuväidete läbivaatamiseks või ekspertiisideks.

@@ -2,7 +2,7 @@
 
 (1) Valla või linna nime muutmise taotlemiseks võtab kohaliku omavalitsusüksuse volikogu vastu motiveeritud otsuse.
 
-(2) Asjaomane volikogu esitab Rahandusministeeriumile:
+(2) Asjaomane volikogu esitab Regionaal- ja Põllumajandusministeeriumile:
 
 - 1) volikogu otsuse nime muutmise taotlemise kohta;
 
