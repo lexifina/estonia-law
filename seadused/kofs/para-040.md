@@ -14,6 +14,6 @@
 
 (5) Korrigeerimismenetluse perioodil võib tervishoiuteenuse osutaja suurendada vajaduse korral oma netovõlakoormust kuni 60 protsendini põhitegevuse tulude mahust, kui seejuures tagatakse käesoleva paragrahvi lõikes 3 sätestatud tingimuste täitmine.
 
-(6) Kui eelarvestrateegia või eelarve ei vasta käesoleva paragrahvi lõigetes 3 ja 4 nimetatud tingimustele, esitab Rahandusministeerium kohaliku omavalitsuse üksusele põhjendatud ettepaneku viia 60 päeva jooksul ettepaneku saamisest arvates eelarvestrateegia ja eelarve kooskõlla seaduse nõuetega.
+(6) Kui eelarvestrateegia või eelarve ei vasta käesoleva paragrahvi lõigetes 3 ja 4 nimetatud tingimustele, esitab Regionaal- ja Põllumajandusministeerium kohaliku omavalitsuse üksusele põhjendatud ettepaneku viia 60 päeva jooksul ettepaneku saamisest arvates eelarvestrateegia ja eelarve kooskõlla seaduse nõuetega.
 
 (7) Käesoleva paragrahvi lõiget 1 ei rakendata korrigeerimismenetluse ja raske finantsolukorra ohu kõrvaldamise menetluse ajal.

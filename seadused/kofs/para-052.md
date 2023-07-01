@@ -1,20 +1,20 @@
 # § 52. Raske finantsolukorra ohu kõrvaldamise menetluse lõpetamine
 
-(1) Kohaliku omavalitsuse üksus võib pärast majandusaasta aruande kinnitamist taotleda Rahandusministeeriumilt saneerimiskava elluviimise perioodi ja raske finantsolukorra ohu kõrvaldamise menetluse lõpetamist, kui aruandeaasta lõpu seisuga:
+(1) Kohaliku omavalitsuse üksus võib pärast majandusaasta aruande kinnitamist taotleda Regionaal- ja Põllumajandusministeeriumilt saneerimiskava elluviimise perioodi ja raske finantsolukorra ohu kõrvaldamise menetluse lõpetamist, kui aruandeaasta lõpu seisuga:
 
 - 1) kohaliku omavalitsuse üksus suudab rahuldada saneerimiskavas ettenähtud tingimustel kõik võlausaldajate nõuded;
 
 - 2) kohaliku omavalitsuse üksus ning kohaliku omavalitsuse üksuse arvestusüksus rakendavad finantsdistsipliini tagamise meetmeid.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud tingimuste ja saneerimiskavas ettenähtud eesmärkide täitmisel teeb Rahandusministeerium otsuse raske finantsolukorra ohu kõrvaldamise menetluse lõpetamiseks.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud tingimuste ja saneerimiskavas ettenähtud eesmärkide täitmisel teeb Regionaal- ja Põllumajandusministeerium otsuse raske finantsolukorra ohu kõrvaldamise menetluse lõpetamiseks.
 
-(3) Rahandusministeerium otsustab raske finantsolukorra ohu kõrvaldamise menetluse lõpetamise, kui:
+(3) Regionaal- ja Põllumajandusministeerium otsustab raske finantsolukorra ohu kõrvaldamise menetluse lõpetamise, kui:
 
 - 1) ilmneb Eesti territooriumi haldusjaotuse seaduse § 14¹ lõikes 10 nimetatud asjaolu;
 
 - 2) sõltuva üksuse suhtes on algatatud pankrotiseaduse kohaselt pankrotimenetlus ja selle üksuse konsolideerimisgrupist väljaarvamise tulemusel rakendab kohaliku omavalitsuse üksuse arvestusüksus finantsdistsipliini meetmeid.
 
-(4) Rahandusministeerium jätab käesoleva paragrahvi lõikes 1 nimetatud taotluse rahuldamata, kui kohaliku omavalitsuse üksus ei täida vähemalt ühte järgmistest tingimustest:
+(4) Regionaal- ja Põllumajandusministeerium jätab käesoleva paragrahvi lõikes 1 nimetatud taotluse rahuldamata, kui kohaliku omavalitsuse üksus ei täida vähemalt ühte järgmistest tingimustest:
 
 - 1) kohaliku omavalitsuse üksus ei ole suutnud saneerimiskavas ettenähtud tingimustel rahuldada kõiki võlausaldajate nõudeid;
 
@@ -22,7 +22,7 @@
 
 - 3) kohaliku omavalitsuse üksus ei ole teinud saneerimiskavas ettenähtud tegevust ja selle tegemata jätmine võib põhjustada eelseisvatel aastatel raske finantsolukorra ohu taastekkimise.
 
-(5) Koos taotluse rahuldamata jätmise otsusega otsustab Rahandusministeerium, kas:
+(5) Koos taotluse rahuldamata jätmise otsusega otsustab Regionaal- ja Põllumajandusministeerium, kas:
 
 - 1) kohustada kohaliku omavalitsuse üksust jätkama kinnitatud saneerimiskava elluviimist;
 

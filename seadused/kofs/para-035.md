@@ -10,7 +10,7 @@
 
 (5) Üleriigiline liit korraldab käesoleva paragrahvi lõikes 2 nimetatud aastase kokkulepitud puudujäägi piires puudujäägi piirmäärade jaotamist kohaliku omavalitsuse üksuste vahel. Piirmäärade jaotamisel konsulteeritakse õigeaegselt ja sobival viisil tema liikmeks mitteolevate kohaliku omavalitsuse üksustega. Kohaliku omavalitsuse üksuse arvestusüksuse puudujäägi piirmäär esitatakse kohaliku omavalitsuse üksuse kohta.
 
-(6) Puudujäägi piirmäärade jaotamise kokkuleppe olemasolu korral esitab üleriigiline liit eelarveaastale eelneva aasta 1. detsembriks Rahandusministeeriumile ettepaneku aastase puudujäägi piirmäärade jaotuse kohta kohaliku omavalitsuse üksuste vahel.
+(6) Puudujäägi piirmäärade jaotamise kokkuleppe olemasolu korral esitab üleriigiline liit eelarveaastale eelneva aasta 1. detsembriks Regionaal- ja Põllumajandusministeeriumile ettepaneku aastase puudujäägi piirmäärade jaotuse kohta kohaliku omavalitsuse üksuste vahel.
 
 (7) Kui üleriigiline liit ei esita käesoleva paragrahvi lõikes 6 nimetatud kuupäevaks andmeid aastase puudujäägi piirmäärade kohta kõikide kohaliku omavalitsuse üksuste kaupa, arvutatakse iga kohaliku omavalitsuse üksuse kohta aastase puudujäägi piirmäär proportsionaalselt tulumaksu jaotusele kohaliku omavalitsuse üksuste vahel viimase lõppenud aruandeaasta andmete alusel.
 
