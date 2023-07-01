@@ -4,4 +4,4 @@
 
 (2) Keskkonnatasu maksja esitab käesoleva paragrahvi lõikes 1 nimetatud juhul keskkonnaloa andjale keskkonnatasu võla tasumise ajatamiseks põhjendatud taotluse ja võla tasumise ajakava. Keskkonnatasu võla tasumise ajatamise otsustab ja tunnistab ajatamise otsuse kehtetuks Keskkonnaamet kalapüügiõiguse tasu korral ja kutselise kalapüügi korral Põllumajandus- ja Toiduamet käesoleva seaduse §-des 41 ja 42 sätestatud korras.
 
-(3) Saastetasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu võla tasumise ajatamise otsustab Maksu- ja Tolliamet maksukorralduse seaduses sätestatud korras.
+(3) Saastetasu, vee erikasutusõiguse tasu, keskkonnahäiringu hüvitamise tasu ja maavara kaevandamisõiguse tasu võla tasumise ajatamise otsustab Maksu- ja Tolliamet maksukorralduse seaduses sätestatud korras.

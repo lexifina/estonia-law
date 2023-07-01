@@ -24,7 +24,7 @@
 
 - 6) mitteresident seoses tagastusnõude esitamisega;
 
-- 7) keskkonnatasude seaduse alusel saastetasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu maksja;
+- 7) keskkonnatasude seaduse alusel saastetasu, vee erikasutusõiguse tasu, keskkonnahäiringu hüvitamise tasu ja maavara kaevandamisõiguse tasu maksja;
 
 - 8) käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste tasumiseks kohustatud isik;
 

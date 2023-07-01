@@ -28,6 +28,6 @@
 
 - 1) kogumispensionide maksele ja töötuskindlustusmaksele, kui kogumispensionide seaduses või töötuskindlustuse seaduses ei ole sätestatud teisiti;
 
-- 2) saastetasule, vee erikasutusõiguse tasule ja maavara kaevandamisõiguse tasule, kui keskkonnatasude seaduses ei ole sätestatud teisiti;
+- 2) saastetasule, vee erikasutusõiguse tasule, keskkonnahäiringu hüvitamise tasule ja maavara kaevandamisõiguse tasule, kui keskkonnatasude seaduses ei ole sätestatud teisiti;
 
 - 3) teekasutustasule, kui liiklusseaduses ei ole sätestatud teisiti.
