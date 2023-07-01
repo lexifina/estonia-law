@@ -18,7 +18,7 @@
 
 (9) Kui referentlabor ei täida oma ülesandeid nõuetekohaselt, on valdkonna eest vastutaval ministril õigus anda kuni kolmekuuline tähtaeg puuduste kõrvaldamiseks. Kui puudusi tähtajaks ei kõrvaldata, tunnistatakse volitus osaliselt või täielikult kehtetuks. Puuduste kõrvaldamiseks ettenähtud ajal loetakse volitus peatatuks.
 
-(10) Referentlabor tegutseb riikliku tellimuse alusel, mille esitab valdkonna eest vastutav minister. Tellimuse täitmist rahastatakse selleks Maaeluministeeriumile riigieelarves eraldatud vahenditest.
+(10) Referentlabor tegutseb riikliku tellimuse alusel, mille esitab valdkonna eest vastutav minister. Tellimuse täitmist rahastatakse selleks Regionaal- ja Põllumajandusministeeriumile riigieelarves eraldatud vahenditest.
 
 (11) Referentlaborina tegutsemise volituse ulatuse muutmiseks taotletakse uus volitus käesoleva paragrahvi lõike 3 kohaselt.
 
