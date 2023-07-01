@@ -1,6 +1,6 @@
 # § 15. Keskkonnamõju hindamise litsents
 
-(1) Keskkonnaministeerium annab keskkonnamõju hindamise litsentsi (edaspidi litsents) füüsilisele isikule, kes:
+(1) Kliimaministeerium annab keskkonnamõju hindamise litsentsi (edaspidi litsents) füüsilisele isikule, kes:
 
 - 1) on omandanud magistrikraadi või sellele vastava kvalifikatsiooni loodusteaduste või keskkonnakaitse õppesuuna õppekava järgi;
 
@@ -16,7 +16,7 @@
 
 - 7) on tasunud riigilõivu.
 
-(2) Litsentsi saamiseks esitab litsentsi taotleja Keskkonnaministeeriumile:
+(2) Litsentsi saamiseks esitab litsentsi taotleja Kliimaministeeriumile:
 
 - 1) litsentsi taotluse;
 
@@ -42,7 +42,7 @@
 
 - 6) kuupäev.
 
-(4) Keskkonnaministeerium annab taotlejale litsentsi seitsmeks aastaks. Litsentsi kehtivusaeg algab litsentsi andmise kuupäeval.
+(4) Kliimaministeerium annab taotlejale litsentsi seitsmeks aastaks. Litsentsi kehtivusaeg algab litsentsi andmise kuupäeval.
 
 (5) Litsentsi taotleja peab enne litsentsi taotlemist või selle kehtivuse pikendamise taotlemist tasuma riigilõivu riigilõivuseaduses sätestatud määra järgi.
 
@@ -58,17 +58,17 @@
 
 - 5) litsentsi andja nimi ja allkiri;
 
-- 6) Keskkonnaministeeriumi väikese riigivapi kujutisega pitsati jäljend.
+- 6) Kliimaministeeriumi väikese riigivapi kujutisega pitsati jäljend.
 
 (7) Litsentsi andmisest keeldutakse, kui taotleja ei vasta käesoleva paragrahvi lõike 1 punktides 1–6 nimetatud kvalifikatsiooninõuetele või ei ole tasunud riigilõivu.
 
-(7¹) Keskkonnaministeeriumi veebilehel avaldatakse informatsioon litsentsitud juhtekspertide kohta, sealhulgas teave litsentsi kehtetuks tunnistamise kohta.
+(7¹) Kliimaministeeriumi veebilehel avaldatakse informatsioon litsentsitud juhtekspertide kohta, sealhulgas teave litsentsi kehtetuks tunnistamise kohta.
 
-(8) Litsentsi kehtivuse pikendamiseks esitab isik vabas vormis kirjaliku taotluse Keskkonnaministeeriumile hiljemalt kolm kuud enne litsentsi kehtivusaja lõppemist. Litsentsi kehtivust pikendatakse, kui taotleja on litsentsi kehtivusaja jooksul vähemalt kolmel korral juhteksperdina osalenud keskkonnamõju hindamise aruande või detailplaneeringu või riigi või kohaliku omavalitsuse eriplaneeringu detailse lahenduse keskkonnamõju strateegilise hindamise aruande koostamisel.
+(8) Litsentsi kehtivuse pikendamiseks esitab isik vabas vormis kirjaliku taotluse Kliimaministeeriumile hiljemalt kolm kuud enne litsentsi kehtivusaja lõppemist. Litsentsi kehtivust pikendatakse, kui taotleja on litsentsi kehtivusaja jooksul vähemalt kolmel korral juhteksperdina osalenud keskkonnamõju hindamise aruande või detailplaneeringu või riigi või kohaliku omavalitsuse eriplaneeringu detailse lahenduse keskkonnamõju strateegilise hindamise aruande koostamisel.
 
 (8¹) Kui juhteksperdi litsentsi kehtivuse ajal on laekunud tema tegevuse kohta pretensioone, on keskkonnamõju hindamise litsentsi komisjonil õigus nõuda taotlejalt keskkonnamõju hindamise alase eksami sooritamist.
 
-(9) Keskkonnaministeerium võib tunnistada oma algatusel või otsustaja ettepanekul litsentsi kehtetuks või keelduda litsentsi kehtivuse pikendamisest, kui:
+(9) Kliimaministeerium võib tunnistada oma algatusel või otsustaja ettepanekul litsentsi kehtetuks või keelduda litsentsi kehtivuse pikendamisest, kui:
 
 - 1) litsentsi taotlemisel on taotleja esitanud andmeid, mis ei vasta tegelikkusele;
 
@@ -80,13 +80,13 @@
 
 (9¹) Litsentsi võib kehtetuks tunnistamata jätta või litsentsi kehtivust pikendada, kui käesoleva paragrahvi lõike 9 punktis 1 või 3 nimetatud rikkumised ei võinud mõjutada litsentsi või tegevusloa andmist või andmata jätmist.
 
-(9²) Keskkonnaministeerium teavitab litsentsi kehtetuks tunnistamise menetluse algatamisest litsentsi omajat 14 päeva jooksul menetluse algatamisest arvates. Litsentsi omajale edastatakse koos menetluse algatamise teatega ka kirjalik kokkuvõte asjaoludest, mille tõttu litsentsi kehtetuks tunnistamise menetlus algatati, ja määratakse tähtaeg omapoolsete kirjalike selgituste esitamiseks. Tähtaeg ei või olla lühem kui 21 päeva.
+(9²) Kliimaministeerium teavitab litsentsi kehtetuks tunnistamise menetluse algatamisest litsentsi omajat 14 päeva jooksul menetluse algatamisest arvates. Litsentsi omajale edastatakse koos menetluse algatamise teatega ka kirjalik kokkuvõte asjaoludest, mille tõttu litsentsi kehtetuks tunnistamise menetlus algatati, ja määratakse tähtaeg omapoolsete kirjalike selgituste esitamiseks. Tähtaeg ei või olla lühem kui 21 päeva.
 
-(9³) Enne litsentsi kehtetuks tunnistamise või litsentsi kehtivuse pikendamata jätmise otsuse tegemist kuulatakse litsentsi omaja suuliselt ära. Selleks määratud aeg ja koht teatatakse talle tähitud kirjaga vähemalt 14 päeva enne suulise ärakuulamise toimumist. Kui litsentsi omaja suulisel ärakuulamisel ei osale, võib Keskkonnaministeerium teha otsuse isikut suuliselt ära kuulamata.
+(9³) Enne litsentsi kehtetuks tunnistamise või litsentsi kehtivuse pikendamata jätmise otsuse tegemist kuulatakse litsentsi omaja suuliselt ära. Selleks määratud aeg ja koht teatatakse talle tähitud kirjaga vähemalt 14 päeva enne suulise ärakuulamise toimumist. Kui litsentsi omaja suulisel ärakuulamisel ei osale, võib Kliimaministeerium teha otsuse isikut suuliselt ära kuulamata.
 
-(9⁴) Keskkonnaministeerium otsustab litsentsi kehtetuks tunnistamise või kehtetuks tunnistamata jätmise 60 päeva jooksul menetluse algatamisest arvates. Põhjendatud juhtudel võib Keskkonnaministeerium otsuse tegemise tähtaega pikendada. Sellest tuleb litsentsi omajat teavitada viivitamata.
+(9⁴) Kliimaministeerium otsustab litsentsi kehtetuks tunnistamise või kehtetuks tunnistamata jätmise 60 päeva jooksul menetluse algatamisest arvates. Põhjendatud juhtudel võib Kliimaministeerium otsuse tegemise tähtaega pikendada. Sellest tuleb litsentsi omajat teavitada viivitamata.
 
-(10) Keskkonnaministeerium teavitab litsentsi kehtetuks tunnistamisest või litsentsi kehtivuse pikendamata jätmisest litsentsi omajat tähitud kirjaga ning avaldab teate Ametlikes Teadaannetes. Teates märgitakse juhteksperdi nimi ja kehtetuks tunnistatud või pikendamata jäetud litsentsi number ning litsentsi kehtetuks tunnistamise või pikendamata jätmise otsuse tegemise kuupäev.
+(10) Kliimaministeerium teavitab litsentsi kehtetuks tunnistamisest või litsentsi kehtivuse pikendamata jätmisest litsentsi omajat tähitud kirjaga ning avaldab teate Ametlikes Teadaannetes. Teates märgitakse juhteksperdi nimi ja kehtetuks tunnistatud või pikendamata jäetud litsentsi number ning litsentsi kehtetuks tunnistamise või pikendamata jätmise otsuse tegemise kuupäev.
 
 (11) Kui litsents tunnistatakse kehtetuks käesoleva paragrahvi lõike 9 punkti 1, 2 või 3 alusel, peab isik litsentsi uuesti taotlemiseks läbima keskkonnamõju hindamise täienduskoolituse vähemalt 60 tunni mahus ja sooritama positiivse tulemusega vastava eksami.
 

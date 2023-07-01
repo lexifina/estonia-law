@@ -8,7 +8,7 @@
 
 (4) Juhtekspert peab keskkonnamõju hindamisse kaasama eriala spetsialiste, kui tema kvalifikatsioon ei ole keskkonnamõju hindamiseks piisav.
 
-(4¹) Juhteksperdina võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Keskkonnaministeerium.
+(4¹) Juhteksperdina võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Kliimaministeerium.
 
 (5) Juhtekspert ja eksperdirühma liikmed peavad olema kavandatava tegevuse keskkonnamõju hindamisel erapooletud ja objektiivsed, kajastades keskkonnamõju hindamise aruandes kõiki asjaolusid, mis on tulenevalt keskkonnamõju hindamise eesmärgist olulised.
 

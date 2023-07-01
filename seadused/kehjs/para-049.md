@@ -4,9 +4,9 @@
 
 (1¹) Valdkonna eest vastutav minister võib tõendaja akrediteerimise ja tõendajate poolt tehtavate toimingute järelevalve ülesande volitada halduslepinguga täitmiseks käesoleva paragrahvi lõikes 1 nimetatud eraõiguslikule juriidilisele isikule. Halduslepingu sõlmib valdkonna eest vastutav minister halduskoostöö seaduses sätestatud korras.
 
-(1²) Järelevalvet käesoleva paragrahvi lõikes 1¹ nimetatud sõlmitud halduslepingu täitmise üle teostab Keskkonnaministeerium.
+(1²) Järelevalvet käesoleva paragrahvi lõikes 1¹ nimetatud sõlmitud halduslepingu täitmise üle teostab Kliimaministeerium.
 
-(1³) Kui haldusleping lõpetatakse ühepoolselt või esineb muu põhjus, mis takistab lepingus nimetatud haldusülesande täitmist, korraldab haldusülesande edasise täitmise Keskkonnaministeerium.
+(1³) Kui haldusleping lõpetatakse ühepoolselt või esineb muu põhjus, mis takistab lepingus nimetatud haldusülesande täitmist, korraldab haldusülesande edasise täitmise Kliimaministeerium.
 
 (2) Tõendaja kvalifikatsiooni ja akrediteerimise nõuded tulenevad Euroopa Parlamendi ja nõukogu määrusest (EÜ) nr 1221/2009.
 
