@@ -34,7 +34,7 @@
 
 - 14) toetuse saamisest ja kasutamisest teavitamise kord.
 
-(4) Regionaalprogramm avaldatakse Maaeluministeeriumi ja Riigi Tugiteenuste Keskuse veebilehel.
+(4) Regionaalprogramm avaldatakse Regionaal- ja Põllumajandusministeeriumi ja Riigi Tugiteenuste Keskuse veebilehel.
 
 (5) [Kehtetu]
 
