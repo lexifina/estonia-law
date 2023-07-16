@@ -14,7 +14,7 @@
 
 - 2) Kaitseministeerium;
 
-- 3) Keskkonnaministeerium;
+- 3) Kliimaministeerium;
 
 - 4) Rahandusministeerium;
 
