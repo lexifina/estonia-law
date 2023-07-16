@@ -8,7 +8,7 @@
 
 (4) Kui omandamisele kuuluv kinnisasjast tehtav äralõige on iseseisvalt kasutatav, hinnatakse äralõiget kui võimalikku müügiobjekti. Kui äralõige ei ole iseseisvalt kasutatav, on hindamise aluseks kinnisasja kui terviku turuväärtuse vähenemine, mis on põhjustatud kinnisasjast tehtavast äralõikest ja ümbritseva keskkonna muutusest.
 
-(5) Kui hoonestatud kinnisvara asendamise kulu ületab vara hüvitusväärtust, lähtutakse väärtuse määramisel kulust, mis katab vara asendamise. Kui ehitise asendamine ei ole võimalik, lähtutakse kulust, mis katab vara ülesehitamise.
+(5) Hoonestatud kinnisasja väärtuse hindamisel lähtutakse kinnisasja turuväärtusest või maa turuväärtuse ning hoone kulumiga ehitusmaksumuse summast, olenevalt sellest, kumb on suurem. Kui kinnisasja füüsilisest isikust omanikult omandatakse kinnisasi, kus asub tema elamiseks kasutatav hoone, siis lähtutakse kinnisasja väärtuse hindamisel maa turuväärtuse ja hoone ehitusmaksumuse summast
 
 (6) Kinnisasjade vahetamisel ja riigile kuuluva kinnisasja võõrandamisel lähtutakse kinnisasja turuväärtusest, mis määratakse käesoleva paragrahvi lõikes 2 sätestatu kohaselt.
 
