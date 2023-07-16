@@ -51,3 +51,5 @@
 (22) Loodusobjektide kaitse alla võtmise otsustes ja kaitse-eeskirjades on normitehnilises märkuses sedastatud, et kaardiga saab tutvuda keskkonnaregistris. Käesoleva lõike jõustumise järel saab kaitstavate loodusobjektide kaartidega tutvuda keskkonnaportaalis.
 
 (23) Loodusobjektide kaitse alla võtmise, selle kehtetuks tunnistamise, kaitse alt välja arvamise ja loodusobjektide piiride kehtestamise otsustes ning kaitse-eeskirjades on normitehnilises märkuses nimetatud, et vastava määruse seletuskirjaga saab tutvuda Keskkonnaministeeriumi veebilehel www.envir.ee ning et ala välis- või vööndite piire kajastava kaardiga saab tutvuda Keskkonnaministeeriumis. Käesoleva lõike jõustumise järel saab seletuskirjaga tutvuda Kliimaministeeriumi veebilehel ning ala välis- või vööndite piire kajastava kaardiga Kliimaministeeriumis.
+
+(24) Käesoleva seaduse §-e 69¹–69⁹ kohaldatakse vaid juhul, kui kavandatava tegevuse või strateegilise planeerimisdokumendi ainus eesmärk on riigi julgeoleku tagamine.
