@@ -26,7 +26,15 @@
 
 - 11) kohaliku omavalitsuse üksus ei ole nõus kaevandamisloa andmisega;
 
-- 12) taotletava kaevandamisloa alusel tehtavad tööd võivad oluliselt ebasoodsalt mõjutada kaitstavat loodusobjekti ja seda ebasoodsat mõju ei saa muul viisil vältida kui loa andmisest keeldumisega.
+- 12) taotletava kaevandamisloa alusel tehtavad tööd võivad oluliselt ebasoodsalt mõjutada kaitstavat loodusobjekti ja seda ebasoodsat mõju ei saa muul viisil vältida kui loa andmisest keeldumisega;
+
+- 13) mäeeraldis või selle teenindusmaa asub elamule lähemal kui 100 meetrit, välja arvatud käesoleva seaduse § 50 lõikes 10 nimetatud isiku nõusolekul.
+
+(2¹) Käesoleva paragrahvi lõike 2 punkti 13 ei kohaldata:
+
+- 1) allmaakaevandamise korral mäeeraldise alale;
+
+- 2) kaevandamisloa muutmise taotlusele, mida ei menetleta avatud menetluses.
 
 (3) Kaevandamisloa andmisest võib keelduda, kui esineb vähemalt üks järgmistest põhjustest:
 
