@@ -8,7 +8,7 @@
 
 (4) Koolitöötajatega sõlmib töölepingud direktor. Välislepingu alusel tööle võetava õpetajaga sõlmib direktor töölepingu välislepinguga määratud tähtajaks.
 
-(5) Direktori, õppealajuhataja, õpetajate ja tugispetsialistide kvalifikatsiooninõuded kehtestab valdkonna eest vastutav minister määrusega.
+(5) [Kehtetu]
 
 (5¹) Välisriigis õpetaja või tugispetsialisti kutsekvalifikatsiooni omandanud isiku kutsekvalifikatsiooni tunnustamisel lähtutakse välisriigi kutsekvalifikatsiooni tunnustamise seadusega kehtestatud tingimustest ja korrast. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Haridus- ja Teadusministeerium.
 
