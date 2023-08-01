@@ -41,3 +41,11 @@
 (8) Eraõigusliku isiku omandis oleva maavara korral, kui maavara ei kuulu kaevandamisloa taotlejale, tuleb kaevandamisloa taotluse menetluse käigus esitada kaevandamisloa andjale mäeeraldise ja mäeeraldise teenindusmaa asukoha kinnisasja omaniku nõusolek tema omandis oleva kinnisasja kasutamiseks.
 
 (9) [Kehtetu]
+
+(10) Kui mäeeraldis või selle teenindusmaa asub elamule lähemal kui 100 meetrit, tuleb taotlusele lisada selle kinnistu omaniku, sealhulgas hoonestusõiguse, korteriomandi või korterihoonestusõiguse omaniku, või maareformi seaduse § 31 lõikes 2 nimetatud maal asuva elamu omaniku nõusolek. Hoonestusõiguse alusel ehitatud elamu puhul tuleb esitada nii hoonestusõiguse või korterihoonestusõiguse kui ka selle kinnisasja omaniku nõusolek, millel elamu asub.
+
+(11) Käesoleva paragrahvi lõiget 10 ei kohaldata:
+
+- 1) allmaakaevandamise korral mäeeraldise alale;
+
+- 2) kaevandamisloa muutmise taotlusele, mida ei menetleta avatud menetluses.
