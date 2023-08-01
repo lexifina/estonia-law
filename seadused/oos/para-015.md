@@ -18,4 +18,4 @@
 
 (5) Õppelaenu Vabariigi Valitsuse kehtestatud maksimaalmäära ulatuses antakse üks kord õppeaastas. Käesoleva paragrahvi lõikes 1 nimetatud isikutele, kelle õpingute kestus õppekava järgi on vähem kui üheksa kalendrikuud, antakse õppelaenu üks kord õppeaastas poole maksimaalmäära ulatuses.
 
-(6) Õpilasel ja üliõpilasel on õigus saada õppelaenu 15. septembrist järgmise aasta 1. juunini. Esimese aasta õpilasel ja üliõpilasel on õigus saada õppelaenu 1. oktoobrist järgmise aasta 1. juunini.
+(6) Õpilasel ja üliõpilasel on õigus saada õppelaenu 15. septembrist järgmise aasta 1. juunini.
