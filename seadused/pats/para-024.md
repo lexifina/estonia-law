@@ -18,7 +18,7 @@
 
 - 4) patenditaotlus on salastatud.
 
-(5) Patenditaotlejale teatatakse patenditaotluse avaldamisest kirjalikult.
+(5) Patenditaotlejale teatatakse patenditaotluse avaldamisest.
 
 (6) Patenditaotluse avaldamisest teatatakse Patendiameti ametlikus väljaandes.
 

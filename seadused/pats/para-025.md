@@ -4,7 +4,7 @@
 
 (2) Parandused ja täiendused muudavad leiutise olemust, kui need sisaldavad leiutise olulisi tunnuseid, mida ei olnud patendinõudluses, leiutiskirjelduses, joonisel või muus illustreerivas materjalis patenditaotluse esitamise kuupäeval.
 
-(3) Patendiamet teeb leiutise olemust muutvate paranduste ja täienduste puhul otsuse nende tagasilükkamise kohta, teatades sellest patenditaotlejale kirjalikult.
+(3) Patendiamet teeb leiutise olemust muutvate paranduste ja täienduste puhul otsuse nende tagasilükkamise kohta, teatades sellest patenditaotlejale.
 
 (4) Pärast patenditaotluse avaldamist käesoleva seaduse § 24 järgi ei saa patenditaotleja teha patendikaitse ulatust laiendavaid parandusi ja täiendusi.
 

@@ -22,6 +22,6 @@ Mikrolülituse topoloogia registreerimise avalduses peab sisalduma:
 
 - 10) füüsilisest isikust esindaja ees- ja perekonnanimi, juriidilisest isikust esindaja nimi, kui taotlejatel on ühine esindaja;
 
-- 11) taotlejaga kirjavahetuse pidamise aadress;
+- 11) taotlejaga kirjavahetuse pidamise aadress või e-posti aadress;
 
 - 12) taotleja, patendivoliniku või ühise esindaja allkiri.

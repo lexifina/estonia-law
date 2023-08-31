@@ -6,7 +6,7 @@
 
 (3) Prioriteedinõuet tõendavaid dokumente ei ole vaja esitada, kui prioriteedinõude aluseks on Eesti Vabariigis esitatud esmane patenditaotlus või kasuliku mudeli registreerimise taotlus.
 
-(4) Prioriteedinõuet tõendavaid dokumente ei ole vaja esitada, kui prioriteedinõude aluseks olev teises riigis esitatud esmane patenditaotlus või kasuliku mudeli registreerimise taotlus on avaldatud digitaalses andmekogus, millele Patendiametil on pidev piiranguteta tasuta juurdepääs.
+(4) Prioriteedinõuet tõendavaid dokumente ei ole vaja esitada, kui prioriteeti tõendav dokument on patenditaotleja loal Patendiametile piiranguteta ja tasuta kättesaadav rahvusvahelisest digitaalsest andmekogust.
 
 (5) Riikide loetelu, kelle suhtes kohaldatakse käesoleva paragrahvi 4. lõiget, avaldatakse Patendiameti ametlikus väljaandes.
 

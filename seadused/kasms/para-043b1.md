@@ -22,7 +22,7 @@
 
 - 7) litsentsitasu suurus või selle määramise kord, litsentsitasu tasumise tähtaeg ja soovi korral muud tasumise tingimused;
 
-- 8) andmed tasutud riigilõivu kohta;
+- 8) [Kehtetu]
 
 - 9) taotleja allkiri ja kuupäev.
 
@@ -46,7 +46,7 @@
 
 - 7) kinnitus litsentsitasu suuruse ja muude tasumise tingimustega nõustumise kohta;
 
-- 8) andmed tasutud riigilõivu kohta;
+- 8) [Kehtetu]
 
 - 9) taotleja allkiri ja kuupäev.
 
