@@ -4,7 +4,7 @@
 
 (2) Kasuliku mudeli omaniku surma või juriidilisest isikust omaniku lõppemise korral läheb kasulik mudel üle pärijale või õigusjärglasele.
 
-(3) Kasuliku mudeli omaniku andmete muutmiseks registreeringus peab kasuliku mudeli omanik või isik, kellele kasulik mudel üle läheb, esitama Patendiametile sellekohase avalduse ja andmed tasutud riigilõivu kohta. Kui avalduse esitab isik, kellele kasulik mudel üle läheb, peab ta avaldusele lisama usaldusväärsed üleminekut tõendavad dokumendid.
+(3) Kasuliku mudeli omaniku andmete muutmiseks registreeringus peab kasuliku mudeli omanik või isik, kellele kasulik mudel üle läheb, esitama Patendiametile sellekohase avalduse ja tasuma riigilõivu. Kui avalduse esitab isik, kellele kasulik mudel üle läheb, peab ta avaldusele lisama usaldusväärsed üleminekut tõendavad dokumendid.
 
 (4) Käesoleva paragrahvi 3. lõikes nimetatud avaldus tuleb esitada ühe aasta jooksul tehingus määratud kasuliku mudeli ülemineku päevast või õigusjärgluse tekkimise päevast arvates. Kui kasulik mudel läheb üle apellatsioonikomisjoni või kohtu otsuse alusel, tuleb avaldus esitada ühe kuu jooksul apellatsioonikomisjoni või kohtu otsuse jõustumise päevast arvates. Käesolevas lõikes nimetatud tähtaegade eiramise korral loetakse registreering kehtetuks.
 

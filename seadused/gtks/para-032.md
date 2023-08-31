@@ -4,4 +4,4 @@
 
 (2) Registreerimistaotluse dokumentide vormi ja sisu puuduste või muude menetlust takistavate asjaolude ilmnemisel teatatakse nendest taotlejale kirjalikult ning määratakse puuduste kõrvaldamiseks või asjakohaste selgituste andmiseks kahekuuline tähtaeg.
 
-(3) Taotleja avalduse alusel pikendatakse registreerimistaotluse puuduste kõrvaldamise või selgituste andmise tähtaega kuue kuuni käesoleva paragrahvi lõikes 2 nimetatud tähtaja algusest arvates. Avaldus koos riigilõivu tasumist tõendava dokumendiga peab olema esitatud enne käesoleva paragrahvi lõikes 2 määratud tähtaja lõppemist.
+(3) Taotleja avalduse alusel pikendatakse registreerimistaotluse puuduste kõrvaldamise või selgituste andmise tähtaega kuue kuuni käesoleva paragrahvi lõikes 2 nimetatud tähtaja algusest arvates. Avaldus peab olema esitatud ja riigilõiv tasutud enne käesoleva paragrahvi lõikes 2 määratud tähtaja lõppemist.

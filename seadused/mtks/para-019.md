@@ -6,7 +6,7 @@
 
 - 2) mikrolülituse topoloogia identifitseerimise dokumendid;
 
-- 3) riigilõivu tasumist tõendav dokument;
+- 3) [Kehtetu]
 
 - 4) volikiri, kui taotlejatel on ühine esindaja ja mikrolülituse topoloogia registreerimise avaldusele ei ole alla kirjutanud kõik taotlejad.
 

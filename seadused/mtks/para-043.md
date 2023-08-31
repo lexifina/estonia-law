@@ -6,6 +6,6 @@
 
 (3) Pärast registreeringu andmete kande teate avaldamist on register avalik. Igaühel on õigus tutvuda registritoimikuga ja kirje andmetega, välja arvatud käesoleva paragrahvi lõikes 1 sätestatud piirang.
 
-(4) Registritoimikuga tutvumiseks või registrist ärakirjade või väljatrükkide saamiseks esitatakse kirjalik avaldus. Iga registritoimikuga tutvumise eest, registritoimiku dokumendi ärakirja eest või registrist väljatrüki eest tasutakse riigilõiv. Taotlejale ja mikrolülituse topoloogia omanikule on oma mikrolülituse topoloogia registritoimikuga tutvumine tasuta.
+(4) Registritoimikuga tutvumiseks või registrist kirjaliku teabe, ärakirja või väljatrüki saamiseks esitatakse kirjalik avaldus ja tasutakse riigilõiv. Taotlejale ja mikrolülituse topoloogia omanikule on oma mikrolülituse topoloogia registritoimikuga tutvumine tasuta.
 
 (5) Registriga tutvumise ja registrist teabe väljastamise korra kehtestab valdkonna eest vastutav minister.

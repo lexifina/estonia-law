@@ -36,7 +36,7 @@
 
 - 4) muudes patenditaotluse dokumentides sisalduvad andmed;
 
-- 5) infokandja, millel dokument tuleb esitada;
+- 5) [Kehtetu]
 
 - 6) siseriiklikud ja rahvusvahelised standardid, mida dokumendi ja selles sisalduvate andmete vormi ja vormistamise suhtes kohaldatakse.
 

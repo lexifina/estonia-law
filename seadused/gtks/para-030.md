@@ -12,4 +12,4 @@
 
 - 5) taotleja nimi, elu- või asukoha aadress ja muud kontaktandmed.
 
-(2) Esitatud registreerimistaotlus võetakse menetlusse, kui on esitatud riigilõivu tasumist tõendav dokument, volikiri, kui see on nõutav, ja faksi teel saadetud registreerimistaotluse puhul originaaldokumendid.
+(2) Esitatud registreerimistaotlus võetakse menetlusse, kui tasutud on riigilõiv ja esitatud volikiri, kui see on nõutav.

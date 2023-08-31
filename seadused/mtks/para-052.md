@@ -1,6 +1,6 @@
 # § 52. Litsentsi registreerimine registris
 
-(1) Litsentsi registreerimiseks peab litsentsiandja või litsentsisaaja esitama Patendiametile avalduse, litsentsilepingu või selle ametlikult kinnitatud ärakirja ja riigilõivu tasumist tõendava dokumendi.
+(1) Litsentsi registreerimiseks peab litsentsiandja või litsentsisaaja esitama Patendiametile avalduse koos litsentsilepingu või selle ärakirjaga ja tasuma riigilõivu.
 
 (2) Litsentsi registreerimise avalduses peab sisalduma:
 
@@ -16,7 +16,7 @@
 
 - 6) muud andmed, mille registrisse kandmist litsentsiandja ja litsentsisaaja vajalikuks peavad.
 
-(3) Litsentsilepingu või selle ametlikult kinnitatud ärakirja asemel võib Patendiametile esitada litsentsilepingu ametlikult kinnitatud väljavõtte, mis sisaldab käesoleva paragrahvi lõikes 2 nimetatud andmeid.
+(3) Litsentsilepingu või selle ärakirja asemel võib Patendiametile esitada litsentsilepingu väljavõtte, mis sisaldab käesoleva paragrahvi lõikes 2 nimetatud andmeid.
 
 (4) Patendiamet teeb registrisse litsentsi registreerimise kande.
 

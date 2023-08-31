@@ -22,7 +22,7 @@
 
 (5) Sundlitsentsi andmine ei takista patendiomanikku ennast leiutist kasutamast ega andmast litsentse teistele isikutele.
 
-(6) Sundlitsents hakkab kehtima registrisse kande tegemise kuupäevast. Registrikande tegemise avaldus koos kohtuotsuse ärakirja ja andmetega riigilõivu tasumise kohta esitatakse Patendiametile ühe kuu jooksul kohtuotsuse jõustumise päevast arvates.
+(6) Sundlitsents hakkab kehtima registrisse kande tegemise kuupäevast. Registrikande tegemise avaldus koos kohtuotsuse ärakirjaga esitatakse Patendiametile ja riigilõiv tasutakse ühe kuu jooksul kohtuotsuse jõustumise päevast arvates.
 
 (6¹) Ühtse toimega Euroopa patendile antud sundlitsentsi registreerimiseks edastab asjast huvitatud isik sundlitsentsi puudutava jõustunud kohtuotsuse ärakirja Euroopa Patendiametile.
 

@@ -10,7 +10,7 @@
 
 - 2) kui patenditaotleja ei ole vastanud määratud tähtpäevaks käesoleva seaduse § 23 2. lõike alusel ekspertiisi käigus Patendiameti poolt esitatud nõudmisele anda selgitusi, esitada parandused, täiendused või tõlked või ei ole ilmunud kokkulepitud ajal mõjuva põhjuseta §-s 29² sätestatud suulisele menetlusele ega ole esitanud § 27 3. lõike kohaselt patenditaotluse menetluse jätkamise nõuet;
 
-- 3) kui patenditaotleja ei ole tasunud riigilõivu tähtaegselt või kui tasutud riigilõivu kohta ei ole tähtaegselt andmeid esitatud;
+- 3) kui patenditaotleja ei ole tasunud riigilõivu tähtaegselt;
 
 - 4) [Kehtetu]
 

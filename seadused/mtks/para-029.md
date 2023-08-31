@@ -14,6 +14,6 @@
 
 (3) Kui taotleja on esitanud käesoleva seaduse § 9 lõike 2 alusel nõude mikrolülituse topoloogia õiguskaitse alguse päeva määramiseks esmakordse ärieesmärgil kasutamise päeva järgi, siis Patendiamet määrab nimetatud päeva.
 
-(4) Patendiamet teatab registreerimistaotluse dokumentide vormi ja sisu puuduste või muude menetlust takistavate asjaolude ilmnemisel nendest taotlejale kirjalikult ning määrab puuduste kõrvaldamiseks või selgituste andmiseks kahekuulise tähtaja.
+(4) Patendiamet teatab registreerimistaotluse dokumentide vormi ja sisu puuduste või muude menetlust takistavate asjaolude ilmnemisel nendest taotlejale ning määrab puuduste kõrvaldamiseks või selgituste andmiseks kahekuulise tähtaja.
 
-(5) Taotleja avalduse põhjal pikendab Patendiamet registreerimistaotluse puuduste kõrvaldamise või selgituste andmise tähtaega kuni kuue kuuni käesoleva paragrahvi lõikes 4 nimetatud tähtaja algusest arvates. Avaldus koos riigilõivu tasumist tõendava dokumendiga peab olema esitatud enne käesoleva paragrahvi lõikes 4 määratud tähtaja lõppemist.
+(5) Taotleja avalduse põhjal pikendab Patendiamet registreerimistaotluse puuduste kõrvaldamise või selgituste andmise tähtaega kuni kuue kuuni käesoleva paragrahvi lõikes 4 nimetatud tähtaja algusest arvates. Avaldus peab olema esitatud ja riigilõiv tasutud enne käesoleva paragrahvi lõikes 4 määratud tähtaja lõppemist.

@@ -24,7 +24,7 @@
 
 - 1) dokumendi struktuuri ja andmed, mida iga struktuuriosa peab sisaldama;
 
-- 2) infokandja, millel dokument tuleb esitada;
+- 2) [Kehtetu]
 
 - 3) loetelu siseriiklikest ja rahvusvahelistest standarditest, mida dokumendi ja selles sisalduvate andmete vormi suhtes kohaldatakse.
 

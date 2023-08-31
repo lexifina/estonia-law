@@ -18,13 +18,13 @@
 
 (1¹) Patendiamet teeb leiutise kohta käesoleva seaduse §-s 21¹ sätestatu kohaselt tehnika taseme otsingu.
 
-(2) Kui käesoleva paragrahvi 1. lõikes sätestatud kontrollimisel või käesoleva seaduse § 21¹ kohase tehnika taseme otsingu tegemisel tuvastatakse registreerimistaotluse mõne dokumendi puudumine või esitatud dokumentide sisu või vormi puudusi või kui mõne dokumendi sisu ei ole registreerimistaotluse menetlemiseks, sealhulgas tehnika taseme otsingu tegemiseks, piisav või on ebaselge, teatab Patendiamet sellest taotlejale kirjalikult ja määrab kahe- kuni neljakuulise, erandjuhul kuuekuulise tähtaja puuduste kõrvaldamiseks või selgituste andmiseks. Taotleja võib hiljemalt üks kuu enne määratud tähtaja lõppemist taotleda selgituste andmiseks käesoleva seaduse § 26² 2. lõike kohast suulist menetlust.
+(2) Kui käesoleva paragrahvi 1. lõikes sätestatud kontrollimisel või käesoleva seaduse § 21¹ kohase tehnika taseme otsingu tegemisel tuvastatakse registreerimistaotluse mõne dokumendi puudumine või esitatud dokumentide sisu või vormi puudusi või kui mõne dokumendi sisu ei ole registreerimistaotluse menetlemiseks, sealhulgas tehnika taseme otsingu tegemiseks, piisav või on ebaselge, teatab Patendiamet sellest taotlejale ja määrab kahe- kuni neljakuulise, erandjuhul kuuekuulise tähtaja puuduste kõrvaldamiseks või selgituste andmiseks. Taotleja võib hiljemalt üks kuu enne määratud tähtaja lõppemist taotleda selgituste andmiseks käesoleva seaduse § 26² 2. lõike kohast suulist menetlust.
 
 (3) Taotlejal on põhjendatud juhtudel õigus nõuda Patendiameti määratud tähtaja pikendamist, kuid mitte üle käesoleva paragrahvi 2. lõikes sätestatud kuuekuulise tähtaja. Pikendustaotlus tuleb esitada Patendiametile enne käesoleva paragrahvi 2. lõike kohaselt määratud tähtaja lõppemist. Patendiameti otsus tähtaja pikenduse andmise kohta on lõplik.
 
-(4) Kui registreerimistaotlus vastab käesoleva seaduse § 5 2. lõike, § 6, § 7 4. lõike ning §-de 8 ja 17 sätetele, teeb Patendiamet kasuliku mudeli registreerimise otsuse ja teatab sellest taotlejale kirjalikult. Otsuse alusel tehakse registreeringu kanne.
+(4) Kui registreerimistaotlus vastab käesoleva seaduse § 5 2. lõike, § 6, § 7 4. lõike ning §-de 8 ja 17 sätetele, teeb Patendiamet kasuliku mudeli registreerimise otsuse ja teatab sellest taotlejale. Otsuse alusel tehakse registreeringu kanne.
 
-(5) Patendiamet keeldub kasulikku mudelit registreerimast, tehes registreerimistaotluse tagasilükkamise otsuse, ning teatab sellest taotlejale kirjalikult, kui:
+(5) Patendiamet keeldub kasulikku mudelit registreerimast, tehes registreerimistaotluse tagasilükkamise otsuse, ning teatab sellest taotlejale, kui:
 
 - 1) registreerimistaotluse objekt ei ole käesoleva seaduse § 5 2. lõike või § 6 sätete alusel kasuliku mudelina kaitstav;
 

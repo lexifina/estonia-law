@@ -6,9 +6,9 @@
 
 (3) Patendiametil on õigus nõuda patenditaotlejalt tema analoogsete patenditaotluste kohta teiste riikide patendiametite otsuste koopiaid ja vahetada teiste riikide patendiametitega teavet patenditaotluse kohta.
 
-(4) Kui Patendiamet leiab, et leiutise objekt on käesoleva seaduse §-des 6 ja 7 sätestatu kohaselt patendiga kaitstav ja leiutise olemus patendinõudluse sõnastuses vastab tehnika tasemega võrdlemisel §-s 8 sätestatud patentsuse kriteeriumidele ning patenditaotluse dokumentide sisu ja vorm on kooskõlas § 19 4. lõike alusel kehtestud sisu- ja vorminõuetega, lõpetab Patendiamet patenditaotluse ekspertiisi, teeb patendi väljaandmise otsuse ning teatab sellest patenditaotlejale kirjalikult.
+(4) Kui Patendiamet leiab, et leiutise objekt on käesoleva seaduse §-des 6 ja 7 sätestatu kohaselt patendiga kaitstav ja leiutise olemus patendinõudluse sõnastuses vastab tehnika tasemega võrdlemisel §-s 8 sätestatud patentsuse kriteeriumidele ning patenditaotluse dokumentide sisu ja vorm on kooskõlas § 19 4. lõike alusel kehtestud sisu- ja vorminõuetega, lõpetab Patendiamet patenditaotluse ekspertiisi, teeb patendi väljaandmise otsuse ning teatab sellest patenditaotlejale.
 
-(5) Patendiamet teeb patenditaotluse tagasilükkamise otsuse ja teatab sellest patenditaotlejale kirjalikult järgmistel juhtudel:
+(5) Patendiamet teeb patenditaotluse tagasilükkamise otsuse ja teatab sellest patenditaotlejale järgmistel juhtudel:
 
 - 1) leiutise objekt ei ole käesoleva seaduse §-des 6 ja 7 sätestatu kohaselt patendiga kaitstav;
 

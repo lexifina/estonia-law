@@ -62,6 +62,10 @@
 
 (10) Pärast kasuliku mudeli registreerimise teate avaldamist väljastab Patendiamet kasuliku mudeli omanikule kasuliku mudeli tunnistuse, milles sisaldub kasuliku mudeli kirjeldus.
 
-(11) Kasuliku mudeli omanike arvust sõltumata väljastatakse ainult üks kasuliku mudeli tunnistus.
+(10¹) Kasuliku mudeli omaniku avalduse alusel väljastatakse talle elektroonilise kasuliku mudeli tunnistuse ärakiri paberil. Ärakirja väljastamise eest tasutakse riigilõiv. Ärakiri väljastatakse ühe kuu jooksul avalduse esitamisest arvates, ent mitte enne nõutava riigilõivu tasumist.
+
+(10²) Kasuliku mudeli omaniku avalduse alusel võib talle välja anda kasuliku mudeli tunnistuse duplikaadi. Duplikaadi väljastamise eest tasutakse riigilõiv. Duplikaat väljastatakse ühe kuu jooksul avalduse esitamisest arvates, ent mitte enne nõutava riigilõivu tasumist.
+
+(11) [Kehtetu]
 
 (12) Kasuliku mudeli tunnistuse vorminõuded ning vormistamise ja väljaandmise korra kehtestab valdkonna eest vastutav minister.
