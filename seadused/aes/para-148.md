@@ -12,4 +12,4 @@
 
 (6) Osa kohta ei või välja anda väärtpaberit.
 
-(7) Osaühingu osad võivad olla registreeritud Eesti väärtpaberite registris.
+(7) [Kehtetu]

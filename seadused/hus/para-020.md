@@ -14,7 +14,7 @@
 
 (6) Kui üldkoosolek ei võta vastu otsust põhikirja muutmise kohta, otsustab põhikirja muutmise liikme taotluse alusel kohus. Sellisel juhul asendab üldkoosoleku otsust jõustunud kohtuotsus.
 
-(7) Käesoleva paragrahvi lõikes 1 sätestatud tunnustele vastavad juriidilised isikud on kohustatud viima oma põhikirjad käesoleva seadusega vastavusse hiljemalt 2008. aasta 1. jaanuariks. Nimetatud tähtpäevast alates võib mittetulundusühingute ja sihtasutuste registri pidaja nõuda juriidiliselt isikult põhikirja käesoleva seadusega vastavusse viimist. Vastavalt kohaldatakse äriseadustiku § 59 lõikes 5 ja §-s 71 sätestatut.
+(7) Käesoleva paragrahvi lõikes 1 sätestatud tunnustele vastavad juriidilised isikud on kohustatud viima oma põhikirjad käesoleva seadusega vastavusse hiljemalt 2008. aasta 1. jaanuariks. Nimetatud tähtpäevast alates võib mittetulundusühingute ja sihtasutuste registri pidaja nõuda juriidiliselt isikult põhikirja käesoleva seadusega vastavusse viimist. Vastavalt kohaldatakse äriregistri seaduse § 56 lõike 1 punktis 1 ja tsiviilkohtumenetluse seadustiku §-s 601 sätestatut.
 
 (8) Käesolevat seadust kohaldatakse vastavalt ka nende käesoleva paragrahvi lõikes 1 sätestatud tunnustele vastavate juriidiliste isikute suhtes, kellele kuuluv hoone on tsiviilkäibes vallasasjana.
 

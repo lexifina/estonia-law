@@ -1,6 +1,6 @@
 # § 6. Hooneühistu liikmete nimekiri
 
-(1) Hooneühistu liikmete nimekirja peetakse äriregistri juures. Nimekirja pidamise korra kehtestab valdkonna eest vastutav minister.
+(1) Liikmete nimekirja peetakse äriregistris ja liikmete andmed kantakse hooneühistu registrikaardile. Hooneühistu liikmete nimekirja pidamisele kohaldatakse äriregistris osanike nimekirja pidamise regulatsiooni käesolevast seadusest tulenevate erisustega.
 
 (2) Liikmesused kantakse hooneühistu liikmete nimekirja nummerdatult.
 
