@@ -6,4 +6,4 @@
 
 (3) Käesolevas seaduses sätestatud menetluste käigus kogutud DNA-andmete töötlemine on lubatud ainult seaduses sätestatud juhtudel ja tingimustel.
 
-(4) DNA-proovide tulemusel saadud andmed kantakse riiklikusse DNA-registrisse.
+(4) DNA-proovide tulemusel saadud andmed kantakse riiklikusse süüteomenetluse biomeetriaregistrisse.

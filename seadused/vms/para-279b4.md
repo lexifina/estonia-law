@@ -14,4 +14,6 @@
 
 (7) Andmekogusse ABIS kantavate andmete koosseis ja nende säilitamise tähtaeg nähakse ette andmekogu põhimääruses.
 
+(7¹) Andmekogusse ABIS kantavaid andmeid võib säilitada alaliselt.
+
 (8) Andmekogus ABIS sisalduvad andmed on juurdepääsupiiranguga ning on tunnistatud asutusesiseseks kasutamiseks mõeldud teabeks.
