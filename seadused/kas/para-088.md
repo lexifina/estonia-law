@@ -72,7 +72,7 @@
 
 - 10) korruptsioonivastase seaduse alusel huvide deklaratsiooni kontrollijale deklaratsioonis esitatud andmete õigsuse kontrollimiseks;
 
-- 11) Tarbijakaitse ja Tehnilise Järelevalve Ametile tarbijakaitseseaduses sätestatud ülesannete täitmiseks.
+- 11) Tarbijakaitse ja Tehnilise Järelevalve Ametile tarbijakaitseseaduses ja välisinvesteeringu usaldusväärsuse hindamise seaduses sätestatud ülesannete täitmiseks.
 
 (5¹) Krediidiasutus võib kirjalikus või kirjalikku taasesitamist võimaldavas vormis esitatud järelepärimise vastusena avaldada pangasaladuse järgmistele isikutele:
 
