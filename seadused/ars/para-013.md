@@ -8,6 +8,6 @@ Osaühingu ja aktsiaseltsi kohta kantakse registrikaardile täiendavalt:
 
 - 3) märge osaühingu osade registreerimise kohta Eesti väärtpaberite registris või märge aktsiaseltsi aktsiaraamatu pidaja kohta;
 
-- 4) osaühingute kohta lisaks märge osa võõrandamise ja pantimise käsutustehingu notariaalse vormi nõudest loobumise kohta ja märge osaühingu sissemakseta asutamise kohta;
+- 4) osaühingute kohta lisaks osaühingu osanike nimekiri vastavalt käesoleva seaduse §-le 14, märge osa võõrandamise ja pantimise käsutustehingu notariaalse vormi nõudest loobumise kohta ja märge osaühingu sissemakseta asutamise kohta;
 
 - 5) aktsiaseltsil nimiväärtuseta aktsiate arv.

@@ -7,3 +7,7 @@
 (3) Abikaasade ühisvara hulka kuuluva liikmesuse loovutamiseks on vajalik abikaasa nõusolek. Nõusoleku puudumisel on loovutamise tehing tühine.
 
 (4) Loovutamistehingu tõestamise korral saadab notar alates tehingu tõestamisest kahe tööpäeva jooksul äriregistri pidajale ning hooneühistu juhatusele käesoleva seaduse § 6 lõikes 3 sätestatud andmete muudatused. Andmete edastamise korra kehtestab valdkonna eest vastutav minister.
+
+(5) Hooneühistu liikmesus loetakse loovutatuks alates kande tegemisest äriregistrisse.
+
+(6) Kui isik omandab loovutamistehinguga liikmesuse, tuginedes äriregistrisse kantud hooneühistu liikmete nimekirja kantud andmetele, loetakse äriregistrisse kantud andmed tema suhtes õigeks, välja arvatud juhul, kui andmete õigsuse vastu on äriregistrisse kantud vastuväide või kui omandaja teadis või pidi teadma, et äriregistrisse kantud andmed on ebaõiged.
