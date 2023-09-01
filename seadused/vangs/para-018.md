@@ -1,15 +1,17 @@
-# § 18. Kinnipeetava fotografeerimine, daktüloskopeerimine ja temalt DNA-proovi võtmine
+# § 18. Kinnipeetava fotografeerimine, daktüloskopeerimine ning temalt näokujutise, häälenäidise ja DNA-proovi võtmine
 
-(1) Vanglasse karistust kandma saabunud isik fotografeeritakse, daktüloskopeeritakse ja temalt võetakse DNA-proov isikusamasuse tuvastamise, süütegude avastamise ja ärahoidmise eesmärgil, kui neid toiminguid ei ole tehtud eelvangistuse ajal või varem kriminaalmenetluse käigus.
+(1) Vanglasse karistust kandma saabunud isik daktüloskopeeritakse ja temalt võetakse DNA-proov ning vajaduse korral häälenäidis ja turvalise tehnilise lahenduse olemasolul näokujutis isikusamasuse kontrollimise, isiku tuvastamise ning süütegude avastamise ja tõkestamise eesmärgil, kui neid toiminguid ei ole tehtud eelvangistuse ajal või varem kriminaalmenetluse käigus.
 
-(2) Kinnipeetava signaleetilisi fotosid hoitakse kinnipeetava isiklikus toimikus. Üks komplekt signaleetilisi fotosid saadetakse isiku vahistamist taotlenud uurimisasutusele kriminaalasjale lisamiseks.
+(2) Vanglasse karistust kandma saabunud isik ning vajaduse korral vangistuses viibiv isik fotografeeritakse isikusamasuse kontrollimise ja isiku tuvastamise eesmärgil. Kinnipeetava fotosid hoitakse vangiregistris.
 
-(3) Kinnipeetava daktüloskopeerimisel saadud biomeetrilised andmed kantakse andmekogusse ABIS ning andmed isiku ja daktüloskoopiaandmete võtmise kohta riiklikusse sõrmejälgede registrisse.
+(3) Kinnipeetava naha papillaarkurrustiku jäljed ja näokujutis kantakse andmekogusse ABIS. Isiku biograafilised andmed ning andmed näokujutise ja naha papillaarkurrustiku jälgede võtmise kohta kantakse riiklikusse süüteomenetluse biomeetriaregistrisse.
 
-(4) Vanglas daktüloskopeerimise ja daktüloskopeerimisel saadud andmete edastamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(4) Kinnipeetavalt võetud häälenäidis ja DNA-proovi analüüsil saadud andmed ning nende võtmise andmed ja isiku biograafilised andmed kantakse riiklikusse süüteomenetluse biomeetriaregistrisse.
 
-(5) Kinnipeetavalt võetud DNA-proovi analüüsil saadud andmed kantakse riiklikusse DNA-registrisse.
+(5) Vanglas daktüloskopeerimise ning näokujutise, häälenäidise ja DNA-proovi võtmise ning nende andmete andmekogusse ABIS ja riiklikusse süüteomenetluse biomeetriaregistrisse edastamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Vanglas DNA-proovi võtmise ja edasisaatmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(6) Vangla võib isikusamasuse kontrollimiseks ja isiku tuvastamiseks isikut tõendavate dokumentide seaduse § 15⁵ tähenduses isiku vanglasse vastuvõtmisel ning vanglast vabastamisel, samuti põhjendatud juhul karistuse kandmise ajal töödelda tema identiteediandmeid, mis on kantud andmekogusse ABIS ja riiklikusse süüteomenetluse biomeetriaregistrisse.
 
-(7) Kinnipeetava suhtes, kes keeldub daktüloskopeerimisest või DNA-proovi andmisest, võib kohaldada sundi.
+(7) Vanglas isikusamasuse kontrollimiseks ja isiku tuvastamiseks andmete töötlemise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(8) Kinnipeetava suhtes, kes keeldub fotografeerimisest, daktüloskopeerimisest või näokujutise, häälenäidise või DNA-proovi andmisest, võib kohaldada vahetut sundi.

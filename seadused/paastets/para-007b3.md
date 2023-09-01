@@ -2,9 +2,11 @@
 
 (1) Demineerimistööga seotud päästeametnik daktüloskopeeritakse ja temalt võetakse DNA-proov ekspertiisiobjektile päästeametniku jäetud jälgede välistamise eesmärgil.
 
+(1¹) Daktüloskopeerimisel võetakse päästeametnikult tema mõlema käe sõrmejäljed ning peopesajäljed ja kirjutaja-peopesajäljed.
+
 (2) Loetelu ametikohtadest, millel teeniv päästeametnik daktüloskopeeritakse ja kellelt võetakse DNA-proov, kehtestab Päästeameti peadirektor käskkirjaga.
 
-(3) Päästeametnikult daktüloskopeerimisel saadud biomeetrilised andmed kantakse andmekogusse ABIS, andmed päästeametniku ja daktüloskoopiaandmete võtmise kohta riiklikusse sõrmejälgede registrisse ning DNA-proovi analüüsil saadud andmed riiklikusse DNA-registrisse.
+(3) Päästeametniku daktüloskopeerimisel saadud biomeetrilised andmed kantakse automaatse biomeetrilise isikutuvastuse süsteemi andmekogusse, päästeametniku biograafilised andmed pseudonüümitud kujul ning andmed daktüloskoopiaandmete võtmise kohta ning temalt võetud DNA-proovi võtmise ja selle analüüsil saadud andmed kantakse riiklikusse süüteomenetluse biomeetriaregistrisse.
 
 (4) Päästeametniku daktüloskopeerimisel ja DNA-proovi analüüsil saadud andmed kustutatakse riiklikest registritest kolme aasta möödumisel päästeametniku päästeteenistusest vabastamisest arvates. Päästeamet teavitab Eesti Kohtuekspertiisi Instituuti vajadusest päästeametniku andmed riiklikest registritest kustutada.
 

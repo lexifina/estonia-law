@@ -1,3 +1,5 @@
-# § 31¹. Menetlusaluse isiku daktüloskopeerimine ja temalt DNA-proovi võtmine
+# § 31¹. Menetlusaluse isiku daktüloskopeerimine ning temalt näokujutise, DNA-proovi ja häälenäidise võtmine
 
-Menetlusalust isikut, keda kahtlustatakse narkootiliste ja psühhotroopsete ainete ning nende lähteainete seaduse §-des 15¹ ja 15² või karistusseadustiku §-s 218 sätestatud süütegude toimepanemises, võib süüteo menetlemise, avastamise ja ärahoidmise eesmärgil daktüloskopeerida ja võtta temalt DNA-proovi. Isiku daktüloskopeerimisel saadud biomeetrilised andmed kantakse automaatse biomeetrilise isikutuvastuse süsteemi andmekogusse (edaspidi andmekogu ABIS), andmed isiku ja daktüloskoopiaandmete võtmise kohta riiklikusse sõrmejälgede registrisse ning DNA-proovi analüüsil saadud andmed riiklikusse DNA-registrisse.
+(1) Menetlusalust isikut, kelle kohta on põhjendatult alust arvata, et ta on toime pannud narkootiliste ja psühhotroopsete ainete ning nende lähteainete seaduse §-s 15¹ või karistusseadustiku §-s 218 sätestatud väärteo, võib süüteo menetlemise, avastamise ja tõkestamise eesmärgil daktüloskopeerida ning võtta temalt näokujutise, DNA-proovi ja häälenäidise.
+
+(2) Isiku näokujutis ja naha papillaarkurrustiku jäljed kantakse automaatse biomeetrilise isikutuvastuse süsteemi andmekogusse (edaspidi andmekogu ABIS). Isiku biograafilised andmed, andmed temalt näokujutise ja naha papillaarkurrustiku jälgede võtmise kohta ning häälenäidis ja isikult võetud DNA-proovi analüüsil saadud andmed kantakse riiklikusse süüteomenetluse biomeetriaregistrisse.

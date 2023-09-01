@@ -4,7 +4,7 @@
 
 (1¹) Käesoleva paragrahvi lõikes 1 nimetatud vereproovi võtmiseks kohustatud tervishoiuteenuse osutajaks on tervishoiuteenuste korraldamise seaduse § 55 lõike 1 alusel kehtestatud määruses nimetatud tervishoiuteenuse osutaja.
 
-(1²) Käesoleva paragrahvi lõikes 1¹ nimetatud tervishoiuteenuse osutaja poolt vereproovi võtmise eest tasutakse vastavalt kohtuekspertiisiseaduse § 27¹⁰ lõike 1 punktis 3 sätestatud hinnale.
+(1²) Käesoleva paragrahvi lõikes 1¹ nimetatud tervishoiuteenuse osutaja poolt vereproovi võtmise eest tasutakse vastavalt kohtuekspertiisiseaduse § 38 lõike 2 alusel sätestatud hinnale.
 
 (2) Vereproovi võtmise tagamiseks on korrakaitseorganil õigus kasutada vereproovi andmiseks kohustatud isiku suhtes vahetut sundi nii kaua, kui see on eesmärgi saavutamiseks vältimatu.
 
