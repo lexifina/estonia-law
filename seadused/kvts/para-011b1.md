@@ -10,4 +10,4 @@
 
 (5) Automaatse biomeetrilise isikutuvastuse süsteemi andmekogu vastutavad töötlejad on Politsei- ja Piirivalveamet ning Eesti Kohtuekspertiisi Instituut.
 
-(6) Automaatse biomeetrilise isikutuvastuse süsteemi andmekogusse kantavate andmete koosseis ja nende säilitamise tähtaeg nähakse ette andmekogu põhimääruses.
+(6) [Kehtetu]

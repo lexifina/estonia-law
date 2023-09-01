@@ -10,9 +10,9 @@
 
 (5) Arestialuse suhtes ei kohaldata käesoleva seaduse § 64 lõiget 4¹.
 
-(6) Arestialune daktüloskopeeritakse ja temalt võetakse DNA-proov vajaduse korral isikusamasuse tuvastamise eesmärgil, kui muul moel ei ole võimalik isikusamasust tuvastada.
+(6) Arestialune daktüloskopeeritakse, temalt võetakse näokujutis, häälenäidis või DNA-proov vajaduse korral isikusamasuse tuvastamise eesmärgil, kui muul moel ei ole võimalik isikusamasust tuvastada.
 
-(7) Distsiplinaararesti kandvat kaitseväelast, kainenema toimetatud joobeseisundis isikut, kuni 48 tunniks kinni peetud isikut, samuti sundtoomisele allutatud isikut ei daktüloskopeerita ja temalt ei võeta DNA-proovi.
+(7) Distsiplinaararesti kandvat kaitseväelast, kainenema toimetatud joobeseisundis isikut, kuni 48 tunniks kinni peetud isikut, samuti sundtoomisele allutatud isikut ei daktüloskopeerita ja temalt ei võeta näokujutist, häälenäidist ja DNA-proovi.
 
 (8) Kainenema toimetatud joobeseisundis isiku vanglas kinnipidamisel lähtutakse korrakaitseseaduse §-s 43 sätestatud korrast ning vangla julgeoleku tagamiseks käesoleva seaduse 2. peatüki 8. jaos sätestatust.
 

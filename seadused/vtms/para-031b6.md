@@ -1,6 +1,6 @@
 # § 31⁶. Andmekogu ABIS
 
-(1) Andmekogu ABIS on elektrooniline andmekogu, mille eesmärk käesoleva seaduse tähenduses on töödelda menetlusaluse isiku, keda kahtlustatakse narkootiliste ja psühhotroopsete ainete ning nende lähteainete seaduse §-s 15¹ või karistusseadustiku §-s 218 sätestatud süütegude toimepanemises, daktüloskopeerimisel saadud biomeetrilisi andmeid süütegude menetlemiseks, avastamiseks ja ärahoidmiseks.
+(1) Andmekogu ABIS on elektrooniline andmekogu, mille eesmärk käesoleva seadustiku tähenduses on töödelda menetlusaluse isiku, kelle kohta on põhjendatult alust arvata, et ta on toime pannud narkootiliste ja psühhotroopsete ainete ning nende lähteainete seaduse §-s 15¹ või karistusseadustiku §-s 218 sätestatud väärteo, daktüloskopeerimisel ja temalt näokujutise võtmisel saadud biomeetrilisi andmeid süütegude menetlemiseks, avastamiseks ja tõkestamiseks.
 
 (2) Andmekogusse ABIS kantud andmete töötlemisele kohaldatakse isikut tõendavate dokumentide seaduse §-s 15⁵ sätestatut.
 

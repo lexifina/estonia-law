@@ -4,7 +4,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud bioloogilise vedeliku proovi võtmiseks kohustatud tervishoiuteenuse osutajaks on tervishoiuteenuste korraldamise seaduse § 55 lõike 1 alusel kehtestatud määruses nimetatud tervishoiuteenuse osutaja.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud tervishoiuteenuse osutaja poolt bioloogilise vedeliku proovi võtmise eest tasutakse vastavalt kohtuekspertiisiseaduse § 27¹⁰ lõike 1 punktides 3 ja 4 sätestatud hindadele.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud tervishoiuteenuse osutaja poolt bioloogilise vedeliku proovi võtmise eest tasutakse vastavalt kohtuekspertiisiseaduse § 38 lõike 2 alusel sätestatud hindadele.
 
 (4) Korrakaitseorgan võib sõlmida käesoleva paragrahvi lõikes 2 nimetamata tervishoiuteenuse osutajaga bioloogilise vedeliku proovi võtmiseks, säilitamiseks ja riiklikku ekspertiisiasutusse edastamiseks halduslepingu, milles nähakse ette vastutus, tasu suurus ja tasu maksmise kord.
 

@@ -1,6 +1,6 @@
 # § 5⁵. Automaatse biomeetrilise isikutuvastuse süsteemi andmekogu
 
-(1) Automaatse biomeetrilise isikutuvastuse süsteemi andmekogu (edaspidi andmekogu ABIS) on elektrooniline andmekogu, mille eesmärk käesoleva seaduse tähenduses on töödelda vanglasse karistust kandma saabunud isiku daktüloskopeerimisel saadud biomeetrilisi andmeid isikusamasuse tuvastamiseks ning süütegude avastamiseks ja ärahoidmiseks.
+(1) Automaatse biomeetrilise isikutuvastuse süsteemi andmekogu (edaspidi andmekogu ABIS) on elektrooniline andmekogu, mille eesmärk käesoleva seaduse tähenduses on töödelda vanglas karistust kandva isiku daktüloskopeerimisel ja näokujutise võtmisel saadud biomeetrilisi andmeid isikusamasuse kontrollimiseks või isiku tuvastamiseks ning süütegude avastamiseks ja tõkestamiseks.
 
 (2) Andmekogusse ABIS kantud andmete töötlemisele kohaldatakse isikut tõendavate dokumentide seaduse §-s 15⁵ sätestatut.
 
