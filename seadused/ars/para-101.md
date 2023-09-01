@@ -1,3 +1,3 @@
-# § 101. Väärtpaberite registri pidamise seaduse muutmine
+# § 101.
 
-Väärtpaberite registri pidamise seaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
