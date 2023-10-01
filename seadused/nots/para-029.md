@@ -20,6 +20,8 @@
 
 - 7) abielu sõlmimise ja lahutamise kinnitamine ning abielukande ja abielulahutuse kande tegemine perekonnaseaduse ja perekonnaseisutoimingute seaduse alusel, abieluvarakande tegemine abieluvararegistri seaduses sätestatud korras ning abieluvararegistris andmete sisaldumise kohta tõendi väljastamine abieluvararegistri seaduses sätestatud korras;
 
+- 7¹) kooselulepingu sõlmimise ja lõpetamise tahteavalduse tõestamine ning kooselulepingu sõlmimise ja selle lõpetamise kohta andmete andmine ja kannete tegemine kooseluseaduse, abieluvararegistri seaduse ja rahvastikuregistri seaduse kohaselt;
+
 - 8) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1215/2012 kohtualluvuse ning kohtuotsuste tunnustamise ja täitmise kohta tsiviil- ja kaubandusasjades (ELT L 351, 20.12.2012, lk 1–32) artikli 60 ja II lisa alusel tunnistuse väljaandmine Eestis täitmisele kuuluva notariaaldokumendi koostamise kohta;
 
 - 8¹) Euroopa Parlamendi ja nõukogu määruse (EL) nr 650/2012, mis käsitleb kohtualluvust, kohaldatavat õigust ning otsuste tunnustamist ja täitmist, ametlike dokumentide vastuvõtmist ja täitmist pärimisasjades ning Euroopa pärimistunnistuse loomist (ELT L 201, 27.07.2012, lk 107–134), artikli 59 lõike 1 ja II lisa alusel tunnistuse väljaandmine notariaaldokumendi õigusliku jõu kohta Eestis ning artikli 60 lõike 2 ja II lisa alusel tunnistuse väljaandmine Eestis täitmisele kuuluva notariaaldokumendi koostamise kohta;

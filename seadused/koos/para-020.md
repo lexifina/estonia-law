@@ -8,4 +8,4 @@ Kooselulepingu lõppemise aeg on:
 
 - 3) kohtus kooselulepingu lõpetamise korral päev, millal kohtuotsus jõustub;
 
-- 4) notari juures kooselulepingu lõpetamise korral kooselulepingu lõpetamise kande jõustumine.
+- 4) notari juures kooselulepingu lõpetamise korral kooselulepingu lõpetamise hetk.

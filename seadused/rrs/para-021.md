@@ -20,7 +20,7 @@
 
 - 9) viibimiskoha aadress;
 
-- 10) andmed perekonnaseisu kohta: vallaline, abielus, lesk, lahutatud;
+- 10) andmed perekonnaseisu kohta;
 
 - 11) hooldusõiguse andmed;
 
@@ -30,7 +30,7 @@
 
 - 14) surmaandmed, sealhulgas surmaaeg ja -koht;
 
-- 15) isiku vanemate, abikaasa ja lapse andmed;
+- 15) isiku vanemate, abikaasa, registreeritud elukaaslase ja lapse andmed;
 
 - 16) kõrgeim omandatud haridustase;
 
