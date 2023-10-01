@@ -1,6 +1,6 @@
 # § 154. Maksuhalduri tegevuse takistamine
 
-(1) Maksudeklaratsiooni, muu dokumendi või asja tähtpäevaks esitamata jätmise, maksuhalduri juures registreerimata jätmise, arvestuse pidamise nõuete eiramise või maksuhalduri korralduse täitmata jätmise eest –
+(1) Maksudeklaratsiooni, muu dokumendi või asja tähtpäevaks esitamata või maksuhalduri juures registreerimata jätmise, arvestuse pidamise nõuete eiramise, maksuhalduri korralduse täitmata jätmise või käesoleva seaduse §-s 25¹¹ või 25¹² sätestatud kohustuse täitmata jätmise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

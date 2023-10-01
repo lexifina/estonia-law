@@ -52,4 +52,6 @@
 
 (3²) Registri volitatud töötlejad määratakse registri põhimääruses.
 
-(4) Andmeid kantakse registrisse ja saadakse registrist registri põhimääruses sätestatud korras, vastavalt käesolevas jaos, käesoleva peatüki 3¹. ja 4. jaos ning käesoleva paragrahvi lõikes 2¹ nimetatud seadustes ja sotsiaalmaksuseaduses sätestatud korras.
+(4) Andmeid kantakse registrisse ja saadakse registrist registri põhimääruses sätestatud korras ning vastavalt käesoleva peatüki 3.–4. jaos ja käesoleva paragrahvi lõikes 2¹ nimetatud seadustes sätestatule.
+
+(5) Maksukohustuslaste registri põhimääruses sätestatakse andmete koosseisu ja nende registrisse kandmise erandid riigisaladuse kaitse tagamise eesmärgil, samuti riigikaitselise ehitise ja julgeolekuasutuse ehitise ehitustöödega seotud aruandekohustuse puhul.
