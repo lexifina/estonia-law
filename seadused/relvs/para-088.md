@@ -8,7 +8,7 @@
 
 (1³) Riiklikku ja haldusjärelevalvet muuseumi relvakollektsiooni käitlemise, relvakollektsiooni kuuluvate relvade ja laskemoona üle arvestuse pidamise ning relvakollektsiooni eest vastutava isiku määramise üle teostab Muinsuskaitseamet.
 
-(2) Haldus- ja teenistuslikku järelevalvet sõjaväerelvade ja teenistusrelvade käitlemise ning käesoleva seaduse §-des 84¹ ja 85 nimetatud lasketiiru, laskepaiga või harjutusvälja üle teostavad oma valitsemisalas järelevalvet järgmised asutused:
+(2) Haldusjärelevalvet teenistusrelvade ja sõjaväerelvade käitlemise üle ning käesoleva seaduse §-s 84 nimetatud teenistusrelvi käitleva asutuse lasketiiru, laskepaiga ja sõjaväerelvi käitleva asutuse laskepaiga ning §-s 85 nimetatud lasketiiru ja harjutusvälja üle teostavad oma valitsemisalas järgmised asutused:
 
 - 1) Justiitsministeerium;
 

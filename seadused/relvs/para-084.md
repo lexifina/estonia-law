@@ -6,6 +6,10 @@
 
 (3) Lasketiiru või laskepaiga rajamiseks peab olema selle kohaliku omavalitsuse kirjalik nõusolek, kelle territooriumile see tahetakse rajada, ning Politsei- ja Piirivalveameti kirjalik nõusolek. Lennuvälja ja kopteriväljaku lähiümbrusse jääva lahtise lasketiiru ja laskepaiga rajamiseks või ümberehitamiseks peab olema ka Transpordiameti kirjalik nõusolek.
 
+(3¹) Teenistusrelvi käitleva asutuse kinnise lasketiiru rajamiseks ei ole vajalik käesoleva paragrahvi lõikes 3 nimetatud kohaliku omavalitsuse kirjalik nõusolek.
+
+(3²) Teenistusrelvi või sõjaväerelvi käitleva asutuse lasketiiru ja laskepaiga rajamiseks ei ole vajalik käesoleva paragrahvi lõikes 3 nimetatud Politsei- ja Piirivalveameti kirjalik nõusolek. Laskepaiga kasutusele võtmisest teavitatakse Politsei- ja Piirivalveametit.
+
 (4) Lasketiir või laskepaik peab asetsema, olema rajatud ja seadistatud selliselt, et selle kasutamisel on tagatud lasketiiru või laskepaiga kasutajate ja ümbruse ohutus ning välistatud kõrvaliste inimeste ja loomade pääs laskmispiirkonda.
 
 (5) Lasketiir ja laskepaik, kus korraldatakse spordivõistlusi, peab olema ehitatud ja varustatud vastava rahvusvaheliselt tunnustatud spordiorganisatsiooni nõuete kohaselt.
@@ -16,6 +20,6 @@
 
 (7) Lasketiiru ja laskepaiga ning laskevõistluse ja treeninglaskmise ohutusnõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(8) Käesoleva paragrahvi mõisted ja nõuded ei laiene Kaitseväe ja Kaitseliidu lasketiirule.
+(8) [Kehtetu]
 
-(9) Käesolevas paragrahvis kasutatud termineid ja esitatud nõudeid ei kohaldata teenistusrelvi käitleva asutuse lasketiirule ja laskepaigale.
+(9) Käesolevas paragrahvis kasutatud termineid ja esitatud nõudeid kohaldatakse teenistusrelvi käitleva asutuse lasketiirule ja laskepaigale.
