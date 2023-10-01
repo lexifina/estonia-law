@@ -8,13 +8,13 @@
 
 - 1) arstiõppe üliõpilasel, kes on läbinud õppekavas olevad neljanda kursuse kohustuslikud ained;
 
-- 2) füsioterapeudil;
+- 2) [Kehtetu]
 
 - 3) tegevusterapeudil;
 
-- 4) logopeedil;
+- 4) [Kehtetu]
 
-- 5) kliinilisel psühholoogil;
+- 5) [Kehtetu]
 
 - 6) optometristil;
 
@@ -22,7 +22,7 @@
 
 - 8) käesoleva seaduse § 30 lõikes 3² nimetatud isikul.
 
-(2²) Käesoleva paragrahvi lõikes 2¹ nimetatud isikute juurdepääsu ulatuse tervise infosüsteemis olevatele isikuandmetele määrab valdkonna eest vastutav minister määrusega.
+(2²) Käesoleva paragrahvi lõikes 2¹ nimetatud isikute ja käesoleva seaduse § 3 lõikes 6 nimetatud isikute juurdepääsu ulatuse tervise infosüsteemis olevatele isikuandmetele määrab valdkonna eest vastutav minister määrusega.
 
 (3) Patsiendil on õigus keelata käesoleva paragrahvi lõigetes 2 ja 2¹ nimetatud isikute juurdepääs tervise infosüsteemis olevatele isikuandmetele.
 
