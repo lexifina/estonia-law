@@ -12,6 +12,8 @@
 
 - 3². jagu Laoarvestuse ja -aruandluse andmekogu
 
+- 3³. jagu Töövõtuahelast ja töötamise kestusest teatamine
+
 - 4. jagu Maksusaladus
 
 2. peatükk MAKSUNÕUDED JA -KOHUSTUSED
