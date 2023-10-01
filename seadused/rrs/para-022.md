@@ -6,6 +6,8 @@
 
 - 2) perekonnaseisudokument;
 
+- 2¹) kooseluleping;
+
 - 3) käesoleva seaduse § 21 lõike 1 punktides 6–9, 16 ja 17 nimetatud andmete muutmise dokument;
 
 - 4) kohtulahend;

@@ -6,4 +6,4 @@
 
 (3) Notar kontrollib kooselulepingu sõlmimise eeldusi. Notar ei või toimingut teha, kui on alust eeldada, et esineb kooselulepingu kehtetuks tunnistamise või tühisuse alus.
 
-(4) Kooselulepingu andmed kantakse rahvastikuregistrisse perekonnaseisutoimingute seaduses sätestatud korras ning poolte varasuhte valik kantakse varasuhteregistrisse varasuhteregistri seaduses sätestatud korras.
+(4) Notar annab kooselulepingu kohta andmed rahvastikuregistrisse käesolevas seaduses ja rahvastikuregistri seaduses sätestatud korras ning teeb registreeritud elukaaslaste varaliste õiguste kohta abieluvararegistrisse kanded käesolevas seaduses ja abieluvararegistri seaduses sätestatud korras.
