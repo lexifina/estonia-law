@@ -9,3 +9,11 @@
 (4) Tervishoiutöötajad on ka ravimiseaduse tähenduses üldapteegis või haiglaapteegis apteegiteenust osutavad proviisor ja farmatseut, kui nad on vastavalt ravimiseaduse § 55 lõikele 1 registreeritud tervishoiukorralduse infosüsteemis.
 
 (5) Proviisor ja farmatseut võivad osutada apteegiteenust omandatud kutse piirides.
+
+(6) Kui isik osutab ravi ja on registreeritud tervishoiukorralduse infosüsteemis, on tervishoiutöötajaga võrdsustatud:
+
+- 1) füsioterapeut;
+
+- 2) kliiniline psühholoog;
+
+- 3) logopeed.

@@ -24,6 +24,12 @@
 
 - 7¹) iseseisvalt ämmaemandusabi osutamise raames käesoleva seaduse § 26² lõike 3 alusel kehtestatud määruses nimetatud kodusünnitusabi osutamiseks loa taotlemisel ämmaemanda pädevust tõendavad dokumendid;
 
+- 7²) iseseisvalt ravi eesmärgil füsioteraapia osutamise korral füsioterapeudi pädevust tõendavad dokumendid;
+
+- 7³) iseseisvalt logopeedilise ravi osutamise korral logopeedi pädevust tõendavad dokumendid;
+
+- 7⁴) iseseisvalt psühholoogilise ravi osutamise raames kliinilise psühholoogi pädevust tõendavad dokumendid;
+
 - 8) ruumide meditsiinitehnoloogia osa projekt, milles on andmed ruumide, sisseseade ja aparatuuri kohta;
 
 - 9) [Kehtetu]

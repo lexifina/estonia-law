@@ -12,6 +12,12 @@
 
 - 4. jagu Eriarstiabi
 
+- 4¹. jagu Füsioteraapia
+
+- 4². jagu Logopeediline ravi
+
+- 4³. jagu Psühholoogiline ravi
+
 - 5. jagu Õendusabi
 
 - 6. jagu Ämmaemandusabi

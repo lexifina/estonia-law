@@ -10,7 +10,13 @@
 
 - 4) iseseisvalt õendusabi osutamine;
 
-- 5) iseseisvalt ämmaemandusabi osutamine.
+- 5) iseseisvalt ämmaemandusabi osutamine;
+
+- 6) iseseisvalt füsioteraapia osutamine ravi eesmärgil;
+
+- 7) iseseisvalt logopeedilise ravi osutamine;
+
+- 8) iseseisvalt psühholoogilise ravi osutamine.
 
 (2) Haiglavõrgu kavas nimetatud haigla pidajale antakse tegevusluba tervishoiuteenuse osutamiseks ainult temale haiglavõrgu kavaga kinnitatud haigla liigi osas.
 
