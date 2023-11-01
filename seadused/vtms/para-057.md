@@ -28,17 +28,17 @@
 
 - 12) rahatrahvi tasumine ositi, järgides karistusseadustiku § 66 lõigetes 2 ja 3 sätestatut;
 
-- 13) asitõendina kasutatava või muu äravõetud objektiga toimimise viis;
+- 13) asitõendina kasutatava, arestitud või muu äravõetud objektiga toimimise viis;
 
 - 14) menetluskulude otsustus;
 
 - 15) teave sellest, et menetlusalusel isikul ja tema kaitsjal on õigus esitada otsuse peale kaebus maakohtule 15 päeva jooksul, alates otsuse kättesaamisest;
 
-- 16) kui rahatrahv ei ole määratud tasuda ositi, siis teave sellest, et rahatrahv tuleb tasuda panka otsuse kättesaamisest alates 15 päeva jooksul, näidates ära panga nimetuse, koodi, arvelduskonto valdaja nimetuse ja arvelduskonto numbri, millele rahatrahv tuleb kanda;
+- 16) kui rahatrahv ei ole määratud tasuda ositi, siis teave sellest, et rahatrahv tuleb tasuda panka otsuse kättesaamisest alates 45 päeva jooksul, näidates ära panga nimetuse, koodi, arvelduskonto valdaja nimetuse ja arvelduskonto numbri, millele rahatrahv tuleb kanda;
 
 - 16¹) teave selle kohta, et piirirežiimi rikkumise või Eesti Vabariigi riigipiiri või ajutise kontrolljoone ebaseadusliku ületamise eest määratud rahatrahvi võib tasuda kohtuvälisele menetlejale sularahas;
 
-- 17) teave sellest, et otsus pööratakse täitmisele, kui isik ei ole otsuse kättesaamisest alates 15 päeva jooksul rahatrahvi täies ulatuses tasunud või otsuse peale maakohtule kaebust esitanud.
+- 17) teave sellest, et otsus pööratakse täitmisele, kui isik ei ole tähtaegselt rahatrahvi täies ulatuses tasunud või otsuse peale maakohtule kaebust esitanud.
 
 (2) Otsusele kirjutab alla kohtuvälise menetleja ametnik.
 

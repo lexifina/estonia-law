@@ -14,7 +14,7 @@
 
 - 2) konfiskeerimise otsustus, juhul kui konfiskeerimise otsustamine on kohtuvälise menetleja pädevuses;
 
-- 3) asitõendina kasutatava või muu äravõetud objektiga toimimise viis;
+- 3) asitõendina kasutatava, arestitud või muu äravõetud objektiga toimimise viis;
 
 - 3¹) väärteomenetluse lõpetamisel väärteomenetluse seadustiku § 29 lõike 1 punktide 1–3 ja 5–7 alusel väärteoasjas kogutud andmete kustutamine andmekogust ABIS ja riiklikust süüteomenetluse biomeetriaregistrist;
 
