@@ -1,3 +1,3 @@
-# § 24. Kriminaalmenetluse seadustiku muutmine
+# § 24.
 
-Kriminaalmenetluse seadustikus tehakse järgmised muudatused:
+–
