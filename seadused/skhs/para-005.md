@@ -18,7 +18,9 @@
 
 - 1) tema kinnipidamisega väärteomenetluses;
 
-- 2) ebamõistliku menetlusajaga.
+- 2) ebamõistliku menetlusajaga;
+
+- 3) vara arestimise või äravõtmisega.
 
 (3) Kui isikule tekitati kriminaalmenetluses kahju käesoleva paragrahvi lõike 1 tähenduses ja pärast kriminaalmenetluse lõpetamist kriminaalmenetluse seadustiku § 199 lõike 1 punkti 1 alusel alustati tema suhtes sama teoga seoses väärteomenetlust, mis lõpetati käesoleva paragrahvi lõikes 2 nimetatud alusel, on isikul õigus nõuda temale tekitatud kahju hüvitamist. Kui isikule tekitati kahju käesoleva paragrahvi lõike 2 tähenduses ja pärast väärteomenetluse lõpetamist väärteomenetluse seadustiku § 29 lõike 1 punkti 4 alusel alustati tema suhtes sama teoga seoses kriminaalmenetlust, mis lõpetati käesoleva paragrahvi lõikes 1 nimetatud alusel, on isikul õigus nõuda temale tekitatud kahju hüvitamist.
 

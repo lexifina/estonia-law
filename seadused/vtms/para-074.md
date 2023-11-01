@@ -30,15 +30,15 @@
 
 - 13) rahatrahvi tasumine ositi, järgides karistusseadustiku § 66 lõigetes 2 ja 3 sätestatut;
 
-- 14) asitõendina kasutatava või muu äravõetud objektiga toimimise viis;
+- 14) asitõendina kasutatava, arestitud või muu äravõetud objektiga toimimise viis;
 
 - 15) menetluskulude otsustus;
 
 - 16) edasikaebamise kord ja tähtaeg;
 
-- 17) kui rahatrahv ei ole määratud tasuda ositi, siis teave sellest, et rahatrahv tuleb täies ulatuses tasuda panka 15 päeva jooksul, alates päevast, mil kohtuvälise menetleja otsus on kohtuvälise menetleja juures tutvumiseks kättesaadav, näidates ära panga nimetuse, koodi, arvelduskonto valdaja nimetuse ja arvelduskonto numbri, millele rahatrahv tuleb kanda;
+- 17) kui rahatrahv ei ole määratud tasuda ositi, siis teave sellest, et rahatrahv tuleb täies ulatuses tasuda panka 45 päeva jooksul, alates päevast, mil kohtuvälise menetleja otsus on kohtuvälise menetleja juures tutvumiseks kättesaadav, näidates ära panga nimetuse, koodi, arvelduskonto valdaja nimetuse ja arvelduskonto numbri, millele rahatrahv tuleb kanda;
 
-- 18) teave sellest, et otsus rahatrahvi osas pööratakse täitmisele, kui päevast, mil kohtuvälise menetleja otsus on menetlusosalistele kohtuvälise menetleja juures tutvumiseks kättesaadav, on möödunud 15 päeva ja menetlusalune isik ei ole rahatrahvi täies ulatuses tasunud või kui menetlusalune isik või tema kaitsja ei ole otsuse peale kaebust esitanud;
+- 18) teave sellest, et otsus rahatrahvi kohta pööratakse täitmisele, kui menetlusalune isik ei ole rahatrahvi täies ulatuses tähtaegselt tasunud, välja arvatud juhul, kui menetlusalune isik või tema kaitsja on otsuse peale tähtaegselt kaebuse esitanud;
 
 - 19) teave sellest, et otsus põhi- või lisakaristusena mõistetud sõiduki juhtimise õiguse äravõtmise või riigisaladusele ja salastatud välisteabele juurdepääsu õiguse või riigisaladuse ja salastatud välisteabe töötlemise õiguse äravõtmise osas pööratakse täitmisele, kui päevast, mil kohtuvälise menetleja otsus on menetlusosalistele kohtuvälise menetleja juures tutvumiseks kättesaadav ja menetlusosalised võivad saada lahendi koopia, on möödunud 15 päeva ja menetlusalune isik või tema kaitsja ei ole otsuse peale kaebust esitanud.
 

@@ -10,6 +10,8 @@
 
 - 4) anda ütlusi, esitada tõendeid ja taotlusi;
 
+- 4¹) taotleda rahatrahvi tasumist või aresti kandmist ositi;
+
 - 5) teada menetlustoimingu eesmärki;
 
 - 6) tutvuda menetlustoimingu protokolliga, menetlustoimingu heli- ja videosalvestisega ning teha menetlustoimingu tingimuste ja käigu, menetlustulemuste, menetlustoimingu protokolli ning salvestise kohta avaldusi, mis protokollitakse või heli- ja videosalvestatakse;

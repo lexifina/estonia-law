@@ -16,7 +16,7 @@ Kohtuotsuse lõpposas märgitakse:
 
 - 6) konfiskeerimise otsustus;
 
-- 7) asitõenditega ja muude äravõetud esemetega toimimise viis;
+- 7) asitõenditega, arestitud varaga ja muude äravõetud esemetega toimimise viis;
 
 - 8) menetluskulude otsustus;
 
@@ -24,6 +24,6 @@ Kohtuotsuse lõpposas märgitakse:
 
 - 9) edasikaebamise kord ja tähtaeg;
 
-- 10) teave sellest, et rahatrahv tuleb tasuda panka edasikaebamise tähtaja jooksul, alates päevast, mil kohtuotsus on kohtumenetluse pooltele kohtus tutvumiseks kättesaadav, näidates ära panga nimetuse, koodi, arvelduskonto valdaja nimetuse ja arvelduskonto numbri, millele rahatrahv tuleb kanda;
+- 10) teave sellest, et rahatrahv tuleb tasuda panka 45 päeva jooksul alates päevast, mil kohtuotsus on kohtumenetluse pooltele kohtus tutvumiseks kättesaadav, näidates ära panga nimetuse, koodi, arvelduskonto valdaja nimetuse ja arvelduskonto numbri, millele rahatrahv tuleb kanda;
 
-- 11) teave sellest, et kohtuotsus pööratakse täitmisele, kui päevast, mil kohtuotsus on kohtumenetluse pooltele kohtus tutvumiseks kättesaadav, on möödunud edasikaebamise tähtaeg ja menetlusalune isik ei ole rahatrahvi täies ulatuses tasunud või kui menetlusalune isik või tema kaitsja ei ole otsuse peale kaebust esitanud.
+- 11) teave sellest, et kohtuotsus rahatrahvi kohta pööratakse täitmisele, kui menetlusalune isik ei ole rahatrahvi täies ulatuses tähtaegselt tasunud, välja arvatud juhul, kui menetlusalune isik või tema kaitsja on otsuse peale tähtaegselt kaebuse esitanud.
