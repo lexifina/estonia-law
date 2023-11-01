@@ -1,5 +1,5 @@
 # § 134⁷. Usaldatavusnormatiivide rikkumine
 
-Krediidiasutuse usaldatavusnormatiivi, sealhulgas omavahendite nõude rikkumise, suure riskide kontsentreerumise piirimäära rikkumise, likviidsusnõude, finantsvõimenduse määra või väärtpaberistamispositsiooni krediidiriski tingimuste rikkumise eest –
+Krediidiasutuse usaldatavusnormatiivide, sealhulgas likviidsete varade hoidmise, suure riskide kontsentreerumise piirmäära või väärtpaberistamise positsiooni krediidiriski nõuete rikkumise eest, kui selle on toime pannud juriidiline isik, –
 
-karistatakse rahatrahviga kuni 32 000 eurot.
+karistatakse rahatrahviga kuni 5 000 000 eurot või kuni kahekordses väärteo tulemusel teenitud kasule või ära hoitud kahjule vastavas summas või kuni 10 protsenti juriidilise isiku või tema konsolideerimisgrupi konsolideeritud käibest.

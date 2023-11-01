@@ -4,9 +4,9 @@
 
 (2) Kui kohustatud isik on krediidiasutus või finantseerimisasutus, on sunniraha ülemmäär haldusakti täitmata jätmise või ebakohase täitmise korral:
 
-- 1) füüsilise isiku puhul esimesel korral kuni 5000 eurot ja järgmistel kordadel kuni 50 000 eurot ühe ja sama kohustuse täitmisele sundimiseks, kuid kokku mitte rohkem kui 5 000 000 eurot;
+- 1) füüsilise isiku puhul esimesel korral kuni 5000 eurot ja järgmistel kordadel kuni 50 000 eurot ühe ja sama kohustuse täitmisele sundimiseks, kuid kokku mitte rohkem kui 5 000 000 eurot või kuni kahekordsele rikkumise tulemusel teenitud kasule või ära hoitud kahjule vastav summa;
 
-- 2) juriidilise isiku puhul kuni 32 000 eurot ja järgmistel kordadel kuni 100 000 eurot ühe ja sama kohustuse täitmisele sundimiseks, kuid olenevalt sellest, milline summa on suurem, kokku kuni 5 000 000 eurot või kuni 10 protsenti juriidilise isiku aastasest kogukäibest vastavalt viimasele kättesaadavale juhtorgani kinnitatud raamatupidamise aastaaruandele.
+- 2) juriidilise isiku puhul kuni 32 000 eurot ja järgmistel kordadel kuni 100 000 eurot ühe ja sama kohustuse täitmisele sundimiseks, kuid olenevalt sellest, milline summa on suurem, kokku kuni 5 000 000 eurot või kuni 10 protsenti juriidilise isiku aastasest kogukäibest vastavalt viimasele kättesaadavale juhtorgani kinnitatud raamatupidamise aastaaruandele või kuni kahekordsele rikkumise tulemusel teenitud kasule või ära hoitud kahjule vastav summa.
 
 (3) Kui käesoleva paragrahvi lõike 2 punktis 2 nimetatud juriidiline isik on emaettevõtja või sellise emaettevõtja tütarettevõtja, kes peab koostama konsolideeritud raamatupidamise aruande, siis arvestatakse juriidilise isiku aastase kogukäibena kas aastast kogukäivet või antud haldusakti või ettekirjutuse aluseks olnud rikkumise valdkonna tululiigi kogukäivet viimase kättesaadava konsolideeritud raamatupidamise aastaaruande järgi, mille on heaks kiitnud emaettevõtja kõrgeima taseme juhtorgan.
 
