@@ -1,9 +1,9 @@
 # § 490. Investeerimispiirangute rikkumine ning laenutehingutele ja varade investeerimisega seotud muudele tehingutele ette nähtud nõuete rikkumine
 
-(1) Fondi vara investeerimisel või muul viisil käsutamisel või valdamisel, sealhulgas laenutehingute ja varade investeerimisega seotud muude tehingute teostamisel seadusega sätestatud piirangute rikkumise ning fondi tingimustes, põhikirjas, prospektis või valitsemislepingus sätestatud piirangute rikkumise, fondi vara seadusega vastuolus oleva võõrandamise või fondi arvel väärtpaberite väljalaskmise tagamise eest, kui sellist võimalust ei ole fondi tingimustes, põhikirjas, prospektis või valitsemislepingus ette nähtud, –
+(1) Fondi vara investeerimisel või fondi nimel tehingute tegemisel seaduses või fondi tingimustes, põhikirjas, prospektis või valitsemislepingus sätestatud piirangute rikkumise eest –
 
-karistatakse rahatrahviga kuni 300 trahviühikut.
+karistatakse rahatrahviga kuni 5 000 000 eurot või kuni kahekordses väärteo tulemusel teenitud kasule või ära hoitud kahjule vastavas summas.”
 
 (2) Sama teo eest, kui selle on toime pannud juriidiline isik, −
 
-karistatakse rahatrahviga kuni 400 000 eurot.
+karistatakse rahatrahviga kuni 5 000 000 eurot või kuni kahekordses väärteo tulemusel teenitud kasule või ära hoitud kahjule vastavas summas või kuni kümme protsenti juriidilise isiku või tema konsolideerimisgrupi konsolideeritud käibest.

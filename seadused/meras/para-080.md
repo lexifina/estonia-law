@@ -12,7 +12,7 @@
 
 (4) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud likviidsed ja madala riskitasemega instrumendid on:
 
-- 1) Euroopa Parlamendi ja nõukogu direktiivi 2006/49/EÜ investeerimisühingute ja krediidiasutuste kapitali adekvaatsuse kohta (ELT L 177, 30.6.2006, lk 201–255) I lisa punktis 14 nimetatud võlainstrumendid, mille suhtes kohaldatav spetsiifilise riski kapitalinõue ei ole kõrgem kui 1,6 protsenti;
+- 1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 336 nimetatud võlainstrumendid, mille suhtes kohaldatav spetsiifilise riski kapitalinõue ei ole kõrgem kui 1,6 protsenti;
 
 - 2) eurofondide osakud või aktsiad, mille vara investeeritakse üksnes käesoleva lõike punktis 1 nimetatud võlainstrumentidesse.
 

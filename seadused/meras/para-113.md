@@ -1,9 +1,9 @@
-# § 113. Arvelduste korra rikkumine
+# § 113. Maksekontode pidamise nõuete rikkumine
 
-(1) Makseasutuse või e-raha asutuse poolt maksekontode pidamise või maksete arveldamise nõuete rikkumise eest –
+(1) Käesolevas seaduses sätestatud maksekontode pidamise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
 (2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 
-karistatakse rahatrahviga kuni 32 000 eurot.
+karistatakse rahatrahviga kuni 400 000 eurot.

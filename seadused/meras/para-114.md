@@ -1,5 +1,9 @@
 # § 114. Kliendi vara hoidmise ja kaitse nõude rikkumine
 
-Makseasutuse või e-raha asutuse poolt käesoleva seaduse 9. peatükis sätestatud kliendi vara hoidmise või kaitsega seotud kohustuste täitmata jätmise eest –
+(1) Käesoleva seaduse §-des 78–80 sätestatud kliendi vara hoidmise või kaitsega seotud nõuete rikkumise eest –
 
-karistatakse rahatrahviga kuni 32 000 eurot.
+karistatakse rahatrahviga kuni 5 000 000 eurot või kuni kahekordses väärteo tulemusel teenitud kasule või ära hoitud kahjule vastavas summas.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 5 000 000 eurot või kuni kahekordses väärteo tulemusel teenitud kasule või ära hoitud kahjule vastavas summas või 10 protsenti juriidilise isiku või tema konsolideerimisgrupi konsolideeritud käibest.
