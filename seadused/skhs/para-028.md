@@ -1,3 +1,3 @@
-# § 28. Väärteomenetluse seadustiku muutmine
+# § 28.
 
-Väärteomenetluse seadustikus tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
