@@ -28,6 +28,6 @@ Ettevõtlustulust ei ole lubatud maha arvata:
 
 - 13) füüsilisele isikule teenuse osutamise eest makstud summat, mis maksustatakse ettevõtlustulu lihtsustatud maksustamise seaduse alusel;
 
-- 14) sotsiaalmaksuseaduse § 3 punktis 18 nimetatud arvestuslikku haigushüvitist;
+- 14) sotsiaalmaksuseaduse § 3 punktides 18 ja 19 nimetatud arvestuslikku haigushüvitist;
 
 - 15) kulusid, mis on tehtud § 14 lõikes 10 nimetatud ettevõtlustulu teenimiseks.

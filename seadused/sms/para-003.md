@@ -8,6 +8,8 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 3) töötervishoiu ja tööohutuse seaduse §-s 12² sätestatud tingimustele vastavat haigushüvitist, mida makstakse töötajale teise kuni kaheksanda päeva eest ja mis ei ületa töötaja keskmist töötasu, ning § 13 lõikest 1 tulenevaid tööandja kulutusi töötaja töötervishoiu ja tööohutuse tagamiseks;
 
+- 3¹) ravikindlustuse seaduse § 51 lõike 1 punktis 1 sätestatud kindlustusjuhtumi korral makstud hüvitist, mida tööandja maksab töötervishoiu ja tööohutuse seaduse tähenduses töötajale, kes on rase, töö- või teenistuskohustuste täitmise vabastuse teise kuni kaheksanda päeva eest lisaks ravikindlustuse seaduse § 54 lõike 1 punkti 1 alusel makstavale Tervisekassa haigushüvitisele ja mis ei ületa 30 protsenti töölepingu seaduse § 29 lõike 8 alusel arvutatud keskmise töötasu suurusest;
+
 - 4) Vabariigi Presidendi ametihüve seaduse § 3, Vabariigi Valitsuse seaduse § 31¹ ja välisteenistuse seaduse § 62 lõike 1 alusel tehtavaid väljamakseid;
 
 - 5) töölepingu seaduse §-des 66 ja 135 ning töötervishoiu ja tööohutuse seaduse § 10 lõikes 5 sätestatud täiendavate puhkusepäevade ja lapse toitmise vaheaegade eest makstavat töötasu hüvitist;
@@ -38,4 +40,6 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 17) tulumaksuseaduse § 13 lõike 3 punktis 17 nimetatud hüvitist;
 
-- 18) teise kuni kaheksanda päeva kohta arvestatud ning töötervishoiu ja tööohutuse seaduse §-s 12² sätestatud tingimustele vastavat arvestuslikku haigushüvitist, mis vastab füüsilisest isikust ettevõtja eelmise aasta kalendripäeva keskmisele sotsiaalmaksuga maksustatavale tulule, arvestades käesoleva seaduse § 2 lõikes 5 sätestatut.
+- 18) teise kuni kaheksanda päeva kohta arvestatud ning töötervishoiu ja tööohutuse seaduse §-s 12² sätestatud tingimustele vastavat arvestuslikku haigushüvitist, mis vastab füüsilisest isikust ettevõtja eelmise aasta kalendripäeva keskmisele sotsiaalmaksuga maksustatavale tulule, arvestades käesoleva seaduse § 2 lõikes 5 sätestatut;
+
+- 19) majandus- või kutsetegevuse vabastuse iga teise kuni kaheksanda päeva eest arvestatud arvestuslikku hüvitist, mille aluseks on füüsilisest isikust ettevõtjal, kes on rase, tekkinud ravikindlustuse seaduse § 51 lõike 1 punktis 1 sätestatud kindlustusjuhtum, mille korral maksab haigushüvitist ka Tervisekassa ravikindlustuse seaduse § 54 lõike 1 punkti 1 alusel, juhul kui arvestuslik hüvitis vastab 30 protsendile füüsilisest isikust ettevõtja eelmise aasta kalendripäeva keskmisele sotsiaalmaksuga maksustatavale tulule, arvestades käesoleva seaduse § 2 lõikes 5 sätestatut.
