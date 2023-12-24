@@ -1,6 +1,6 @@
 # § 77. Erihoolekandeteenuse osutamiseks lepingu sõlmimine
 
-(1) Sotsiaalkindlustusamet volitab erihoolekandeteenuse osutamise lepinguga täitmiseks ühele või mitmele erihoolekandeteenuse osutajana tegutsevale või tegutseda soovivale füüsilisest isikust ettevõtjale, juriidilisele isikule või kohaliku omavalitsuse üksusele.
+(1) Sotsiaalkindlustusamet volitab erihoolekandeteenuse osutamise lepinguga täitmiseks ühele või mitmele erihoolekandeteenuse osutajana tegutsevale või tegutseda soovivale füüsilisest isikust ettevõtjale, juriidilisele isikule, kohaliku omavalitsuse üksusele või valitsusasutuse hallatavale riigiasutusele.
 
 (2) [Kehtetu]
 

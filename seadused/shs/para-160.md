@@ -105,3 +105,7 @@
 (42) Käesoleva seaduse §-s 15² sätestatud puudega täisealise isiku abivajaduse esmakordse hindamise korral peab kohaliku omavalitsuse üksus võtma isikuga abivajaduse väljaselgitamise ja abi osutamise eesmärgil ühendust 90 päeva jooksul isikust teadasaamisest arvates.
 
 (43) Kuni 2023. aasta 31. detsembrini kohaldatakse käesoleva seaduse § 22¹ lõikes 5 sätestatud väljaspool kodu osutatava ööpäevaringse üldhooldusteenuse kulude katmise puhul Statistikaameti avaldatud eelarveaastale eelnenud aasta teise kvartali keskmise vanaduspensioni 1,06-kordset suurust.
+
+(44) Käesoleva seaduse § 92 punktis 1¹ sätestatud puuduva töövõime tingimus on täidetud ka siis, kui isik on riikliku pensionikindlustuse seaduse alusel tunnistatud püsivalt töövõimetuks töövõime kaotusega vähemalt 80 protsenti.
+
+(45) Sotsiaalkindlustusamet väljastab isikule, kes on võetud töötamise toetamise teenuse järjekorda, kuid kellel ei ole tuvastatud töövõimetoetuse seaduse alusel puuduvat töövõimet või kes ei ole riikliku pensionikindlustuse seaduse alusel tunnistatud püsivalt töövõimetuks töövõime kaotusega vähemalt 80 protsenti, suunamisotsuse töötamise toetamise teenuse saamiseks, kui on täidetud muud käesoleva seaduse §-s 71 sätestatud tingimused.

@@ -8,9 +8,9 @@
 
 - 2) isikule, kellel on sõltuvus alkoholist või narkootilisest ainest põhihaigusena.
 
-(3) Erihoolekandeteenust rahastatakse teenuseosutaja ja Sotsiaalkindlustusameti vahel sõlmitud lepingu, teenuseosutaja esitatud arvete ning isikule väljastatud suunamisotsuse alusel, välja arvatud juhul, kui erihoolekandeteenuse osutajaks on valitsusasutus või valitsusasutuse hallatav riigiasutus.
+(3) Erihoolekandeteenust rahastatakse teenuseosutaja ja Sotsiaalkindlustusameti vahel sõlmitud lepingu, teenuseosutaja esitatud arvete ning isikule väljastatud suunamisotsuse alusel.
 
-(4) Kui erihoolekandeteenuse osutajaks on valitsusasutus või valitsusasutuse hallatav riigiasutus, rahastatakse erihoolekandeteenuse osutamist Sotsiaalministeeriumi valitsemisala eelarvest.
+(4) [Kehtetu]
 
 (5) Valdkonna eest vastutav minister kehtestab määrusega:
 

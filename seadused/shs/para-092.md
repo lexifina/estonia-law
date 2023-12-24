@@ -4,6 +4,8 @@
 
 - 1) tal on raske, sügava või püsiva kuluga psüühikahäire;
 
-- 2) ta vajab töötamise ajal pidevalt toetust ja juhendamist;
+- 1¹) tal on tuvastatud töövõimetoetuse seaduse alusel puuduv töövõime, välja arvatud juhul, kui ta on jõudnud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka;
+
+- 2) ta vajab enne tööle asumist või töötamise ajal pidevalt toetust ja juhendamist;
 
 - 3) talle ei osutata samal ajal ööpäevaringset erihooldusteenust.
