@@ -14,4 +14,6 @@
 
 - 5) juhendama isikut ja temaga koos tööd tegevaid isikuid nende nõusolekul töötamise käigus tekkivates omavahelistes suhetes;
 
-- 6) valmistama isikut ette iseseisvalt ilma toetuseta tööle asumiseks.
+- 6) valmistama isikut ette võimaluse korral iseseisvalt ilma toetuseta tööle asuma.
+
+(3) Töötamise toetamise teenuse osutamise käigus võib teenuseosutaja pakkuda isikule võimetekohast sobivat tööd, sealhulgas tööd, mille tegemiseks vajab isik pidevalt toetust ja juhendamist.
