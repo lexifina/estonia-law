@@ -1,7 +1,7 @@
 # § 37. Kõlbmatute ravimite vastuvõtmine tarbijalt
 
-(1) Lisaks jäätmeseaduse alusel jäätmeluba omavatele isikutele peavad kõlbmatuid ravimeid tarbijatelt vastu võtma ja hävitamisele suunama üldapteek, veterinaarravimite osas ka veterinaarapteek käesoleva paragrahvi lõike 3 alusel kehtestatud korras.
+(1) Lisaks jäätmeseaduse alusel õigustatud isikutele peab kõlbmatuid ravimeid tarbijalt tasuta vastu võtma ja jäätmekäitlusse suunama üldapteek, veterinaarravimite puhul ka veterinaarapteek. Säilitamisel tuleb neid ravimeid hoida eraldi teistest apteegis käibelt kõrvaldatud ravimitest. Tarbijalt vastuvõetud ravimite üleandmisel jäätmeseaduse alusel õigustatud isikule ei nõuta käesoleva seaduse § 36 lõikes 2 sätestatud saatekirjale lisatud nimekirja.
 
-(2) Kõlbmatute narkootiliste ja psühhotroopsete ravimite tarbijatelt vastuvõtmise õigus on ainult nimetatud ainete käitlemise õigust omaval apteegil.
+(2) Apteek annab ravimite kasutajale teavet ravimijäätmete tagastamise võimalustest. Apteegi müügisaalis võib kõlbmatute ravimite kogumiseks kasutada kogumismahutit, mille ehitus välistab kõrvalistel isikutel võimaluse kõlbmatuid ravimeid sealt kätte saada. Kogumismahuti asukoht peab olema tähistatud märgatava ja loetava sildiga.
 
-(3) Valdkonna eest vastutav minister kehtestab määrusega tarbijatelt kõlbmatute ravimite üldapteegis ja veterinaarapteegis vastuvõtmise ja hävitamisele suunamise korra.
+(3) Tarbijalt vastuvõetud või kogumismahutisse pandud kõlbmatuid ravimeid käideldakse ohtlike jäätmetena.

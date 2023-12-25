@@ -6,9 +6,9 @@
 
 - 2) ravimite tootmise tegevusloa omaja oma toodangu valmistamiseks ja oma toodangu ulatuses ning eraldi ravimite hulgimüügi eest vastutava pädeva isiku olemasolu korral võib ta sisse ja välja vedada ka ravimeid, mille tootja ta ei ole;
 
-- 3) müügiloa taotleja esindaja – ravimi müügiloa taotlemisel esitatavaid näidiseid;
+- 3) [Kehtetu]
 
-- 4) tervishoiuteenuse osutamise tegevusloa omaja – ravimeid kliinilise uuringu teostamiseks ning ravimeid välisabina;
+- 4) tervishoiuteenuse osutamise tegevusloa omaja – kliinilise uuringu ravimeid, müügiloata ravimeid käesoleva seaduse § 21 lõike 7 punkti 4 ja lõike 8 punkti 2 alusel ning välisabina veetavaid ravimeid;
 
 - 4¹) rakkude, kudede ja elundite hankimise või käitlemise tegevusloa omaja – inim- ja loomset päritolu rakke, kudesid ja elundeid meditsiiniliseks kasutamiseks ja käitlemiseks;
 
@@ -20,6 +20,8 @@
 
 (1¹) Eriluba nõudvaid veterinaarravimeid võivad Eestisse sisse vedada ka veterinaararsti kutsetegevuse loa omaja ning üld- ja veterinaarapteegi tegevusloa omaja.
 
-(2) Ravimite hulgimüügi või tootmise tegevusloa omajal on eriluba nõudva kauba sisseveo õigus tegevusloal sellekohase eritingimuse olemasolu korral.
+(2) [Kehtetu]
 
-(3) Ravimeid võib ühendusevälisest riigist otse Eestisse importida üksnes ravimite tootmise tegevusloa omaja. Nimetatud nõuet ei kohaldata käesoleva seaduse § 21 lõigete 1, 7 ja 8 alusel toimuval ravimite importimisel, ravimi müügiloa taotlemisel esitatavate näidiste, välisabi korras saabuvate ravimite ega mittekliinilises teadustöös kasutatavate ravimite importimisel.
+(3) Ravimeid võib ühendusevälisest riigist otse Eestisse importida üksnes ravimite tootmise tegevusloa omaja. Nimetatud nõuet ei kohaldata käesoleva seaduse § 21 lõigete 1, 7 ja 8 alusel toimuval ravimite importimisel, välisabi korras saabuvate ravimite ega mittekliinilises teadustöös kasutatavate ravimite importimisel.
+
+(4) Eriluba nõudva kauba sisse- või väljavedajaks on käesoleva paragrahvi lõikes 1 nimetatud eriluba nõudva kauba saaja või saatja.

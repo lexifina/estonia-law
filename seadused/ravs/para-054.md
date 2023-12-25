@@ -6,7 +6,9 @@
 
 - 2) tagada, et ühendusevälisest riigist imporditava ravimi igale ravimipartiile, välja arvatud müügiloata ravimi importimisel, oleks enne Euroopa Majanduspiirkonna liikmesriigis väljastamiseks vabastamist tehtud täielik kvalitatiivne analüüs, kvantitatiivne analüüs vähemalt toimeainete osas ning teised testid, mis kinnitavad ravimi kvaliteedi vastavust müügiloa nõuetele, välja arvatud juhul, kui Euroopa Liidus on kehtestatud teisiti;
 
-- 3) tagada, et Euroopa Majanduspiirkonnas turustatavate inimtervishoius kasutatavate ravimite pakenditele on kantud ravimite turvaelemendid komisjoni delegeeritud määruse (EL) 2016/161 nõuete kohaselt.
+- 3) tagada, et Euroopa Majanduspiirkonnas turustatavate inimtervishoius kasutatavate ravimite pakenditele on kantud ravimite turvaelemendid komisjoni delegeeritud määruse (EL) 2016/161 nõuete kohaselt;
+
+- 4) tagada, et ühendusevälises riigis toodetud ravimipartii on toodetud ja kontrollitud võrdväärsete heade tootmistavade kohaselt.
 
 (2) Käesoleva paragrahvi lõike 1 punktides 2 ja 3 nimetatud kohustus on pädeval isikul nii Euroopa Majanduspiirkonna liikmesriigis kui ühendusevälises riigis toodetud ravimite suhtes.
 

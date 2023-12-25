@@ -12,7 +12,7 @@
 
 - 5) muud korraldusküsimused.
 
-(2) Tegevuslubade registri eesmärk on pidada arvestust ravimite käitlemise ja vahendamise ning rakkude, kudede ja elundite hankimise ja käitlemise tegevuslubade omajate ja nende erialase tegevuse üle, samuti ravimite käitlemise ja vahendamise ning rakkude, kudede ja elundite hankimise ja käitlemisega seotud järelevalve tegemise üle, eesmärgiga saada andmeid ravimipoliitika ning rakkude, kudede ja elundite hankimise ja käitlemise poliitika juhtimise ja korraldamise ülesannete täitmiseks ning apteegiteenuse osutamise statistika tegemiseks.
+(2) Tegevuslubade registri eesmärk on pidada arvestust ravimite käitlemise ja vahendamise, narkootiliste ainete lähteainete käitlemise ning rakkude, kudede ja elundite hankimise ja käitlemise tegevuslubade omajate ja nende erialase tegevuse üle, samuti ravimite käitlemise ja vahendamise, narkootiliste ainete lähteainete käitlemise ning rakkude, kudede ja elundite hankimise ja käitlemisega seotud järelevalve tegemise üle, eesmärgiga saada andmeid ravimipoliitika ning rakkude, kudede ja elundite hankimise ja käitlemise poliitika juhtimise ja korraldamise ülesannete täitmiseks ning apteegiteenuse osutamise statistika tegemiseks.
 
 (3) Tegevuslubade registris töödeldakse:
 
@@ -26,14 +26,16 @@
 
 - 5) apteegi tegevusloa omajate esitatud statistiliste aruannete andmeid;
 
-- 6) defektsete ja võltsitud ravimite kohta riikliku järelevalve käigus kogutud andmeid.
+- 6) defektsete ja võltsitud ravimite kohta riikliku järelevalve käigus kogutud andmeid;
+
+- 7) narkootiliste ainete lähteainete käitlejate üle riikliku järelevalve tegemise käigus kogutud andmeid.
 
 (3¹) Ravimiameti tegevuslubade registrisse kantud andmeid säilitatakse kümme aastat nende registrisse kandmise hetkest arvates.
 
-(4) Registrile andmete esitamise kohustus on ravimite käitlemise ja vahendamise ning rakkude, kudede ja elundite hankimise ja käitlemise tegevusloa taotlejal, eelnimetatud tegevusloa omajal ning Ravimiametil.
+(4) Registrile andmete esitamise kohustus on ravimite käitlemise ja vahendamise ning rakkude, kudede ja elundite hankimise ja käitlemise tegevusloa taotlejal, eelnimetatud tegevusloa omajal ja Ravimiametil ning narkootikumide lähteainete registreeringu ja käitlemise loa taotlejal ja omajal.
 
 (5) [Kehtetu]
 
 (6) Tegevuslubade registri vastutav töötleja on Ravimiamet.
 
-(7) Tegevuslubade registrile kohaldatakse majandustegevuse seadustiku üldosa seaduses registri kohta sätestatut, arvestades käesolevas seaduses sätestatud erisusi.
+(7) Tegevuslubade registrile kohaldatakse majandustegevuse seadustiku üldosa seaduses registri kohta sätestatut, välja arvatud sisejulgeoleku tagamiseks narkootikumide lähteainete käitlemisega seotud teabe korral.

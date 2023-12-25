@@ -10,7 +10,7 @@
 
 - 1². jagu Radiofarmatseutilise preparaadi valmistamine
 
-- 2. jagu Ravimiameti eriluba nõudva kauba sisse- ja väljavedu ning turustamisluba
+- 2. jagu Ravimiameti eriluba nõudva kauba sisse- ja väljavedu ning müügiloata ravimi turustamise luba
 
 - 3. jagu Ravimite hulgimüük ja vahendamine
 
@@ -48,7 +48,7 @@
 
 - 4. jagu Ravimi müügiloa muutmine, müügiloa kehtivuse peatamine ja müügiloa kehtetuks tunnistamine
 
-- 5. jagu Ravimitega seotud muudatuste taotlemine
+- 5. jagu Ravimi müügiloaga seotud muudatusest teatamine ja muudatuse taotlemine
 
 - 5¹. jagu Ravimiohutuse järelevalve
 

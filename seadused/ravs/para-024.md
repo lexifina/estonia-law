@@ -1,17 +1,21 @@
-# § 24. Eriloa ja turustamisloa väljaandmine
+# § 24. Sisse- ja väljaveoloa andmine
 
-(1) Ravimiamet otsustab sisse- või väljaveoloa ja turustamisloa andmise viie tööpäeva jooksul pärast taotluse ning teiste nõutavate andmete ja dokumentide temale esitamist.
+(1) Ravimiamet otsustab sisse- või väljaveoloa andmise viie tööpäeva jooksul pärast taotluse ning nõutavate andmete ja dokumentide esitamist.
 
-(2) Ravimiamet võib sisse- või väljaveoloa ja turustamisloa andmisest keelduda, kui esineb vähemalt üks järgmistest asjaoludest:
+(2) Ravimiameti nõudmisel tuleb müügiloata ravimi sisseveoloa taotlemisel esitada täiendavat infot ravimi pakendi, ravimi tootmiskoha ja partii kvaliteedi kohta.
+
+(3) Ravimiamet teeb müügiloata ravimi sisseveoloale vajaduse korral märkused ravimi pakendi ja ravimi kättetoimetamiseks vajalike andmete kohta.
+
+(4) Ravimiamet võib sisse- või väljaveoloa andmisest keelduda, kui esineb vähemalt üks järgmistest asjaoludest:
 
 - 1) loa taotlemisel esitatakse puudulikke andmeid või on teadvalt esitatud valeandmeid;
 
-- 2) loa taotlejale on tehtud käesolevas seaduses või selle alusel kehtestatud õigusaktis sätestatud nõuete täitmiseks ettekirjutus ning ettekirjutuses sisalduv kohustus on täitmata;
+- 2) loa taotlejale on tehtud käesolevas seaduses või selle alusel kehtestatud õigusaktis sätestatud nõuete täitmiseks ettekirjutus ja ettekirjutuses sisalduv kohustus on täitmata;
 
 - 3) Ravimiametil on andmeid, mille alusel on põhjust kahelda ravimi kvaliteedis;
 
-- 3¹) Ravimiametil on andmeid, mille alusel on põhjust kahelda ravimi nõuetekohases käitlemises;
+- 4) Ravimiametil on andmeid, mille alusel on põhjust kahelda ravimi nõuetekohases käitlemises;
 
-- 4) sisseveetava ravimi kasutamine on Eestis keelatud või on teada, et väljaveetava ravimi kasutamine on sissevedavas riigis keelatud.
+- 5) sisseveetava ravimi kasutamine on Eestis keelatud või on teada, et väljaveetava ravimi kasutamine on sissevedavas riigis keelatud;
 
-(3) Eriluba nõudva kauba tasu eest või tasuta jagamiseks Eestis välisriigi või Eesti päästemeeskonna või kaitseväe poolt on nõutav Ravimiameti kirjalik luba.
+- 6) müügiloata ravimi sisseveoloa taotlemisel puuduvad dokumendid ravimi kvaliteedi kohta või põhjendused, miks Euroopa Majanduspiirkonna liikmesriigi müügiloaga ravimit ei ole võimalik eelistada, on puudulikud.

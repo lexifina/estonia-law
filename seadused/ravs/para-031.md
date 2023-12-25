@@ -1,6 +1,6 @@
 # § 31. Üldnõuded apteekide tegevusele
 
-(1) Apteegist võib väljastada ainult müügiluba või sisseveo- ja turustamisluba omavaid ravimeid ning samas apteegis ekstemporaalselt või seeriaviisiliselt valmistatud või jaendatud ravimeid, arvestades käesoleva seaduse §-s 32 ettenähtud tingimusi.
+(1) Apteegist võib väljastada ainult müügiloaga ravimeid või müügiloata, kuid turustamise loaga ravimeid ning apteegis ekstemporaalselt või seeriaviisiliselt valmistatud või jaendatud ravimeid, arvestades käesoleva seaduse §-s 32 ettenähtud tingimusi.
 
 (2) [Kehtetu]
 
@@ -24,13 +24,15 @@
 
 (5⁷) Apteegiteenuse osutaja võib korraldada samast apteegist väljastatud ravimite kättetoimetamist. Ravimite kättetoimetamisele kehtivad ravimite kaugmüügi korras kättetoimetamisele kehtestatud nõuded, välja arvatud käesoleva paragrahvi lõikes 5⁴ sätestatu.
 
+(5⁸) Apteegiteenuse osutaja võib vastava õiguse olemasolu korral osutada apteegiteenust videokõne vahendusel. Ravimiamet annab õiguse osutada apteegiteenust videokõne vahendusel sellekohase taotluse alusel, kui sellise teenuse osutamise nõuded ja tingimused on täidetud. Videokõne vahendusel võib apteegiteenust osutada proviisori või farmatseudi kohalviibimiseta üksnes sellises haruapteegis, mis asub asustusüksuses, mis ei ole linn ja kus ei ole teist apteegiteenuse osutajat.
+
 (6) Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) ravimite apteegis valmistamise, jaendamise ja kontrollimise tingimused ja korra ning apteegis seeriaviisiliselt valmistatavate ravimite loetelu, sealhulgas ravimite märgistamise ja ravimite valmistamise dokumenteerimise korra, valmistatud ravimite kõlblikkuse ajad ning seeriaviisiliste ravimite koostise;
 
 - 2) tervisekaitsenõuded apteekidele ja nende struktuuriüksustele;
 
-- 3) apteegiteenuse osutamise tingimused ja korra, sealhulgas nõuded ruumidele, sisseseadele, tehnilisele varustusele, personalile, arvestusele ja aruandlusele ning töökorraldusele.
+- 3) apteegiteenuse osutamise tingimused ja korra, sealhulgas nõuded ruumidele, sisseseadele, tehnilisele varustusele, personalile, ravimite arvestusele ja aruandlusele, töökorraldusele, ravimite kaugmüügile ja apteegiteenuse osutamisele videokõne vahendusel.
 
 (7) Käesoleva paragrahvi lõike 6 punkti 3 alusel kehtestatud määruses võib üldapteekide ruumidele ja tehnilisele varustusele esitada erinevad nõuded tulenevalt nende asumisest linnas või sellises asustusüksuses, mis ei ole linn. Nimetatud määruses võib ette näha haiglaapteekide ning veterinaarapteekide erisused, võrreldes üldapteekide kohta kehtestatud nõuetega.
 

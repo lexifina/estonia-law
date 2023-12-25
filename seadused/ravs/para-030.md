@@ -27,3 +27,5 @@
 (9¹) Üldapteegi haruapteek võib asuda asustusüksuses, mis ei ole linn. Üldapteegi haruapteek võib asuda linnas asustusüksusena, kui seal on vähem kui 4000 elanikku. Enam kui 4000 elanikuga linnas asustusüksusena võib üldapteegi haruapteek asuda ka linnaosas, kui linna lähim apteek asub vähemalt 10 kilomeetri kaugusel ja selles piirkonnas on ravimite kättesaadavuse põhjendatud vajadus.
 
 (10) Haruapteegi ja apteegibussi tegevusele kohaldatakse vastavat liiki apteegi kohta kehtestatud nõudeid. Apteegi struktuuriüksused kantakse apteegi tegevusloale.
+
+(11) Käesoleva paragrahvi lõikes 9¹ sätestatud nõudeid ei kohaldata üldapteegi haruapteegile, mis asub lennujaama julgestuskontrolli alal. Samuti ei kohaldata sellisele üldapteegile ja üldapteegi haruapteegile käesoleva seaduse § 32 lõigetes 1–4 sätestatud nõudeid.

@@ -36,6 +36,8 @@
 
 (6) Apteegid ei tohi avaldada retseptil olevat ravimite väljakirjutamisega seonduvat teavet, välja arvatud seaduses ettenähtud juhtudel.
 
+(6¹) Ravimiamet võib juhul, kui ravimiga katkematu varustatuse tagamine on oluline inimeste või loomade tervise seisukohast ning kui teisi sama toimeaine ja tugevusega ravimeid Eestis ei turustata või turustatakse ebapiisavas koguses, piirata ravimi apteegist väljastamise kogust või lubada ravimi väljastamist vaid kindlaksmääratud diagnoosi puhul.
+
 (7) Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) ravimite väljakirjutamise ja apteekidest väljastamise tingimused ja korra ning retsepti vormi;

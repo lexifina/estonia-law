@@ -66,7 +66,7 @@
 
 - 14) [Kehtetu]
 
-(8) Ravimi väljakirjutamise õigust mitteomavatele isikutele on keelatud anda ravimite näidiseid ning müügiedendusmeetodina müüa või jagada ravimiga seotud esemeid, korraldada ravimiga seotud loosimisi ja loteriisid, pakkuda ravimi ostuga seoses tasuta või allahindlusega ravimeid, muid kaupu või teenuseid.
+(8) Ravimi väljakirjutamise õigust mitteomavatele isikutele on keelatud anda ravimite näidiseid ning müügiedendusmeetodina müüa või jagada ravimiga seotud esemeid, korraldada ravimiga seotud loosimisi ja loteriisid, pakkuda ravimi ostuga seoses tasuta või allahindlusega ravimeid, muid kaupu või teenuseid. Ravimi näidise andmise keeldu ei kohaldata proviisorile ja farmatseudile käesoleva seaduse § 85 lõikes 7 sätestatud tingimustel.
 
 (9) [Kehtetu]
 

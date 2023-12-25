@@ -12,9 +12,13 @@ Apteegiteenuse osutamise tegevusloa omaja on kohustatud:
 
 - 4¹) tagama 4000 ja enama elanikuga linnas asustusüksusena asuvas üldapteegis apteegiteenuse osutamise vähemalt 40 tundi nädalas;
 
-- 4²) tagama enda kulul apteegiteenust osutavate proviisorite ja farmatseutide arendamiseks ja pädevuse tõstmiseks erialase koolitamise vähemasti 40 akadeemilise tunni ulatuses kahe aasta kohta. Erialaseks koolituseks loetakse osavõttu proviisori- või farmatseudiõppe õppekava õpetava kõrgkooli või erialaorganisatsiooni korraldatud farmaatsiaalasest täienduskursusest, seminarist, konverentsist või muust sarnasest õppepäevast;
+- 4²) tagama apteegiteenust osutavate proviisorite ja farmatseutide arendamiseks ja pädevuse suurendamiseks enda kulul erialase koolitamise vähemalt 40 akadeemilise tunni ulatuses kahe aasta kohta, kusjuures erialaseks koolituseks loetakse osavõttu proviisori- või farmatseudiõppe õppekava alusel õpetava kõrgkooli, riigiasutuse, tervishoiuteenuse osutaja koolituskeskuse või apteekrite, apteegipidajate või tervishoiutöötajate erialaorganisatsiooni korraldatud farmaatsiaalasest või muust meditsiinialasest täienduskursusest, seminarist, konverentsist või õppepäevast, mille sisu on sõltumatu ravimi tootjast, müügiloa hoidjast või ravimite hulgimüüjast;
 
-- 5) tagama müügiloa või turustamisloa alusel Eestis turustatava ravimi kättesaadavuse mõistliku aja jooksul;
+- 4³) tagama videokõne vahendusel apteegiteenuse osutamise korral käesoleva seaduse § 31 lõikes 5⁸ nimetatud haruapteegis apteegiteenuse osutamise vähemalt 24 tundi nädalas, samuti tagama erialatöötaja kohaloleku haruapteegis vähemalt viis tundi nädalas;
+
+- 4⁴) tagama videokõne vahendusel apteegiteenuse osutamise korral käesoleva seaduse § 31 lõikes 5⁸ nimetatud haruapteegis töötavale personalile ravimite käitlemise koolituse vähemalt üks kord aastas;
+
+- 5) tagama müügiloa või müügiloata ravimi turustamise loa alusel Eestis turustatava ravimi kättesaadavuse mõistliku aja jooksul;
 
 - 6) pidama arvestust ravimite käitlemise kohta ja esitama aruandeid Ravimiametile käesoleva seaduse § 31 lõike 6 punkti 3 alusel kehtestatud korras;
 

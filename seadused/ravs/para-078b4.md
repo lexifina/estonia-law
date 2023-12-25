@@ -26,7 +26,7 @@
 
 - 12) järgib Euroopa Ravimiameti koordineerimisgrupi ja ravimiohutuse riskihindamise komitee soovitusi riski vähendamise meetmete juurutamisel ning Euroopa Komisjoni otsuseid meetmete kohta, mida tuleb rakendada liikmesriikides antud müügilubade tõttu.
 
-(2) Ravimiamet lähtub ravimiohutuse järelevalves, sealhulgas inspektsioonide läbiviimisel ja nende tulemustest teavitamisel, Euroopa Parlamendi ja nõukogu direktiivist 2001/83/EÜ, Euroopa Komisjoni juhenditest ning ravimiohutuse headest tavadest.
+(2) Ravimiamet lähtub ravimiohutuse järelevalves, sealhulgas inspektsioonide läbiviimisel ja nende tulemustest teavitamisel, Euroopa Parlamendi ja nõukogu direktiivist 2001/83/EÜ, komisjoni rakendusmäärusest (EL) nr 520/2012 ning ravimiohutuse headest tavadest.
 
 (3) Ravimiamet teavitab tuvastatud uutest riskidest, muutunud riskidest või ravimi kasu ja ohtude suhte muutusest Euroopa Ravimiametit, teiste liikmesriikide pädevaid asutusi ja müügiloa hoidjat.
 
