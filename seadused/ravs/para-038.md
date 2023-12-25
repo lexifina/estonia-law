@@ -16,7 +16,7 @@
 
 (3¹) Ravimiamet võib erandkorras kohaliku omavalitsuse põhjendatud taotluse alusel anda apteegiteenuse tegevusloa omajale õiguse haruapteegi avamiseks püsiasustusega väikesaarel käesolevas seaduses ja käesoleva seaduse § 31 lõike 6 punkti 3 alusel kehtestatud määruses sätestatust erinevatel tingimustel.
 
-(4) Apteegiteenuse osutamisel, välja arvatud haiglaapteegis ja selle haruapteegis, peab tegevusloa olemasolu tõend või selle ärakiri, mille on kinnitanud Ravimiamet, asuma apteegiteenuse osutamise kohas teenindussaalis nähtaval kohal.
+(4) [Kehtetu]
 
 (4¹) Ravimiamet edastab andmed inimtervishoius kasutatavate ravimite ja toimeainete tootmise ning hulgimüügi tegevuslubade kohta Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ artikli 111 lõikes 6 nimetatud andmebaasi.
 

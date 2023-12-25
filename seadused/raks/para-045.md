@@ -22,6 +22,8 @@
 
 (3¹) Kui ravim on ainus ravimite loetellu kantud sama toimeaine ja manustamisviisiga ravim ja kui hinnakokkuleppes sätestatud hind ületab käesoleva seaduse § 45 lõike 6 alusel kehtestatud määruses nimetatud Euroopa Liidu liikmesriikides kehtivat sama ravimi kõrgeimat hinda, esitab Tervisekassa või ravimitootja hinna muutmiseks hinnakokkuleppe muutmise taotluse.
 
+(3²) Hinnakokkulepet on võimalik jätkata, kui selles sätestatud hind ületab käesoleva seaduse § 45 lõike 6 alusel kehtestatud määruses nimetatud Euroopa Liidu liikmesriikides kehtivat sama ravimi kõrgeimat hinda ja kui pooled ei suuda kokku leppida hinnakokkuleppes sätestatud ravimi hinna langetamises, kuid käesoleva seaduse § 43 lõikes 2 nimetatud kriteeriumide hindamise järel on põhjendatud olemasolevat hinnakokkulepet jätkata.
+
 (4) [Kehtetu]
 
 (5) [Kehtetu]

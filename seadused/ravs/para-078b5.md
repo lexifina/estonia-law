@@ -30,9 +30,9 @@
 
 (10) Ravimiamet teavitab Terviseametit vaktsiinide kõrvaltoimetest, sealhulgas võimalikest ravivigadest tingitud kõrvaltoimetest.
 
-(11) Müügiloa hoidja tasub Ravimiametile ravimi ohutus- ja kvaliteediseire tasu 160 eurot eelmisel kalendriaastal kehtinud müügiloa kohta. Ravimi ohutus- ja kvaliteediseire tasu on ravimiohutuse järelevalvesüsteemi haldamiseks, sealhulgas ravimi ohutusalase teabe kogumiseks, hindamiseks, menetlemiseks, Euroopa Majanduspiirkonna andmebaasidesse ja rahvusvahelistele seirekeskustele edastamiseks, mittesekkuvate ohutusuuringute plaani hindamiseks ning turul olevate ravimite kvaliteedi laboratoorseks jälgimiseks määratud tasu.
+(11) Müügiloa hoidja tasub Ravimiametile ravimi ohutus- ja kvaliteediseire tasu 320 eurot eelmisel kalendriaastal kehtinud müügiloa kohta. Ravimi ohutus- ja kvaliteediseire tasu on ravimiohutuse järelevalvesüsteemi haldamiseks, sealhulgas ravimi ohutusalase teabe kogumiseks, hindamiseks, menetlemiseks, Euroopa Majanduspiirkonna andmebaasidesse ja rahvusvahelistele seirekeskustele edastamiseks, mittesekkuvate ohutusuuringute plaani hindamiseks ning turul olevate ravimite kvaliteedi laboratoorseks jälgimiseks määratud tasu.
 
-(12) Kui Eesti osaleb Euroopa Majanduspiirkonna detsentraliseeritud või vastastikuse tunnustamise müügiloamenetluses viidatava riigina või Ravimiamet osaleb ravimi perioodilise ohutusaruande hindamise Euroopa Ravimiameti koordineerimisgrupi ja ravimiohutuse riskihindamise komitee ühises töökorralduses regulaarselt hinnanguaruande koostajana, on ravimi ohutus- ja kvaliteediseire tasu 320 eurot eelmisel kalendriaastal üle kuue kuu kehtinud müügiloa kohta.
+(12) Kui Eesti osaleb Euroopa Majanduspiirkonna detsentraliseeritud või vastastikuse tunnustamise müügiloamenetluses viidatava riigina või Ravimiamet osaleb Euroopa ravimiametite ühises töökorralduses käesoleva seaduse § 78⁴ lõike 1 punktis 3 nimetatud andmete hindajana, on ravimi ohutus- ja kvaliteediseire tasu 600 eurot eelmisel kalendriaastal üle kuue kuu kehtinud müügiloa kohta.
 
 (12¹) Müügiloa hoidja tasub Ravimiametile veterinaarravimi ohutus- ja kvaliteediseire tasu kuni 1395 eurot eelmisel kalendriaastal kehtinud veterinaarravimi müügiloa kohta.
 

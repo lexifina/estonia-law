@@ -24,7 +24,7 @@
 
 - 10) järgima Euroopa Ravimiameti koordineerimisgrupi ja ravimiohutuse riskihindamise komitee soovitusi ja vastavat ajakava;
 
-- 11) lähtuma ravimiohutuse tagamisel Euroopa Komisjoni juhenditest ja ravimiohutuse headest tavadest.
+- 11) lähtuma ravimiohutuse tagamisel Euroopa Parlamendi ja nõukogu direktiivist 2001/83/EÜ, komisjoni rakendusmäärusest (EL) nr 520/2012 Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 726/2004 ja Euroopa Parlamendi ja nõukogu direktiivis 2001/83/EÜ sätestatud ravimiohutuse järelevalve toimingute tegemise kohta (ELT L 159, 20.06.2012, lk 5–25) ning ravimiohutuse headest tavadest.
 
 (3) Ravimiohutuse järelevalve eest vastutav pädev isik:
 

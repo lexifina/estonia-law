@@ -2,7 +2,7 @@
 
 (1) Ettevõtjale antakse tegevusluba tegutsemiseks vaid ühel käesoleva seaduse § 38 lõikes 1 nimetatud tegevusalal, välja arvatud käesoleva paragrahvi lõikes 2 nimetatud juhul.
 
-(2) Ravimite hulgimüügi tegevusloa omajal võib samal ajal olla ka ravimite tootmise tegevusluba ravimite märgistuse ja välispakendi muutmiseks, ravimite valmistamiseks kasutatava tooraine ümberpakendamiseks ning ravimite Eestisse importimiseks ja vabastamiseks. Haiglaapteegi tegevusloa omajal võib samal ajal apteegiteenuse osutamise tegevusloaga olla ka ravimite tootmise tegevusluba täisvere ja verekomponentide tootmiseks ning kliinilise uuringu ravimite pakendamiseks, märgistamiseks, ümberpakendamiseks või ümbermärgistamiseks.
+(2) Ravimite hulgimüügi tegevusloa omajal võib samal ajal olla ka ravimite tootmise tegevusluba ja vastupidi. Haiglaapteegiteenuse osutamise tegevusloa omajal võib samal ajal olla ka ravimite tootmise tegevusluba täisvere ja verekomponentide tootmiseks ning kliinilise uuringu ravimite pakendamiseks, märgistamiseks, ümberpakendamiseks või ümbermärgistamiseks. Apteegiteenuse osutamise tegevusloa omajal võib samal ajal olla ka ravimite tootmise tegevusluba ravimite valmistamiseks teistele apteekidele.
 
 (3) Ravimite tootmise või ravimite hulgimüügi tegevusluba omava eraõigusliku juriidilise isiku osanikuks, aktsionäriks või liikmeks ei või olla üldapteegi, haiglaapteegi või veterinaarapteegi tegevusloa omaja ega tema tütarettevõtja.
 

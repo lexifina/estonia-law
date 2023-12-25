@@ -1,15 +1,11 @@
 # § 20. Erisused eriluba nõudva kauba sisse- ja väljaveol
 
-(1) Käesolevast seadusest tulenevatest sisse- ja väljaveopiirangutest on vabastatud kiirabi, riigi päästeasutuste ja Eesti kaitseväe meditsiinisõidukite ning rahvusvahelises transpordis osalevate laevade ja õhusõidukite ravimitagavaradesse kuuluvad ravimid.
+(1) Käesolevast seadusest tulenevatest sisse- ja väljaveopiirangutest on vabastatud kiirabibrigaadi, Eesti või välisriigi päästemeeskonna, Kaitsepolitseiameti, Eesti Vabariigi territooriumil viibivate välisriigi relvajõudude ja Kaitseväe ravimitagavarasse kuuluv eriluba nõudev kaup, mida nad kasutavad oma ülesannete täitmisel.
 
-(1¹) Käesolevast seadusest tulenevatest sisse- ja väljaveopiirangutest on vabastatud veterinaararsti kutsetegevuse loa omaja, kes osutab veterinaarteenuseid teises Euroopa Majanduspiirkonna liikmesriigis ning liigub teenuse osutamiseks Eestisse või Eestist välja teenuse osutamiseks vajaliku koguse veterinaarravimitega, välja arvatud ravimid, mis sisaldavad narkootilisi ja psühhotroopseid aineid.
+(2) Käesolevast seadusest tulenevatest sisse- ja väljaveopiirangutest on vabastatud rahvusvahelises transpordis osalevate laevade ja õhusõidukite ravimitagavarasse kuuluv ja selle täiendamiseks vajalik eriluba nõudev kaup.
 
-(2) Kui eriluba nõudvaid kaupu nende kasutamiseks päästetöödel veavad sisse ja välja päästemeeskonnad, ei ole nõutav eriloa olemasolu.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud kauba sisse- või väljavedaja, välja arvatud kiirabibrigaad ja Kaitsepolitseiamet, koostab enne sisse- või väljavedu sisse- või väljaveetava eriluba nõudva kauba nimekirja. Ravimiameti nõudmise korral peab eelnimetatud sisse- või väljavedaja selle nimekirja esitama Ravimiametile.
 
-(3) Eriluba nõudvate kaupade väljaveol Eesti päästemeeskonna poolt, sealhulgas kui see toimub õppuste raames, peab Päästeamet viivitamatult pärast kaasavõetavate eriluba nõudvate kaupade komplekteerimist esitama Ravimiametile nimetatud kaupade nimekirja. 30 päeva jooksul, alates päästemeeskonna naasmisest Eestisse, peab Päästeamet esitama Ravimiametile taassisseveetud eriluba nõudvate kaupade nimekirja.
+(4) Eriluba nõudva kauba Eestis tasu eest või tasuta jagamiseks Eesti või välisriigi päästemeeskonna, Eesti Vabariigi territooriumil viibivate välisriigi relvajõudude või Kaitseväe poolt on nõutav Ravimiameti luba.
 
-(4) Kui eriluba nõudvaid kaupu veab sisse välisriigi päästemeeskond, peab tal kaasas olema päästemeeskonna juhi kinnitatud eriluba nõudvate kaupade nimekiri, mis tuleb nõudmisel esitada Ravimiametile. Päästeamet teavitab Ravimiametit välisriigi päästemeeskonna saabumisest Eestisse.
-
-(5) Eriluba nõudvate kaupade sisse- ja väljaveol Eesti kaitseväe poolt kohaldatakse käesoleva paragrahvi lõigetes 2–4 sätestatut, arvestades kaitseväe korraldusest tulenevaid erisusi.
-
-(6) Ravimiamet võib erakorralise meetmena keelata ravimi väljaveo, kui ravimiga katkematu varustatuse tagamine on oluline inimese või looma tervise seisukohast ning kui teisi sama toimeaine ja tugevusega ravimeid Eestis ei turustata või turustatakse ebapiisavas koguses.
+(5) Ravimiamet võib erakorralise meetmena keelata ravimi väljaveo, kui ravimiga katkematu varustatuse tagamine on oluline inimeste või loomade tervise seisukohast ning kui teisi sama toimeaine ja tugevusega ravimeid Eestis ei turustata või turustatakse ebapiisavas koguses.

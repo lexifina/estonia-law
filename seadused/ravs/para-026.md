@@ -28,6 +28,6 @@
 
 (9) Valdkonna eest vastutav minister kehtestab määrusega:
 
-- 1) ravimite hulgimüügi tingimused ja korra, sealhulgas nõuded ruumidele, sisseseadele, tehnilisele varustusele, personalile, arvestusele ja aruandlusele ning töökorraldusele;
+- 1) ravimite hulgimüügi tingimused ja korra, sealhulgas nõuded ruumidele, sisseseadele, tehnilisele varustusele, personalile, arvestusele ja aruandlusele ning töökorraldusele.
 
-- 2) ravimite hulgimüügi tegevusloa omaja poolt ravimite tooraine ümberpakendamise tingimused ja korra.
+- 2) [Kehtetu]

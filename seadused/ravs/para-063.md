@@ -6,7 +6,7 @@
 
 - 1) apteegis retsepti alusel või seeriaviisiliselt valmistatud või jaendatud ravimitele;
 
-- 2) Ravimiameti väljastatud ühekordse sisseveoloa ja turustamisloa alusel sisseveetud ravimitele;
+- 2) Ravimiameti antud müügiloata ravimi turustamise loa alusel müügiloata ravimitele;
 
 - 3) täisverele ja verekomponentidele;
 

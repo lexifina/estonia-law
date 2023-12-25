@@ -4,9 +4,9 @@
 
 (2) Tervisekassa hüvitab kindlustatud isikule meditsiinilisel näidustusel osutatud piiriülese tervishoiuteenuse osutamise kulu käesoleva seaduse § 30 lõike 1 alusel kehtestatud tervishoiuteenuste loetelus sätestatud tingimuste ja piirhindade alusel, ületamata kindlustatud isiku poolt piiriülese tervishoiuteenuse eest tasutud summat.
 
-(3) Tervisekassa hüvitab kindlustatud isikule meditsiinilisel näidustusel osutatud piiriülese tervishoiuteenuse osutamise käigus väljakirjutatud ja käesoleva seaduse § 43 lõike 1 alusel kehtestatud loetellu kantud ravimite eest tasutud summa nimetatud loetelus kehtestatud tingimustega, käesoleva seaduse § 42 lõike 2¹ alusel kehtestatud piirhindadega ja § 42 lõike 4 alusel sõlmitud hinnakokkulepetega määratud ravimihindade alusel, ületamata kindlustatud isiku poolt ravimi eest tasutud summat.
+(3) Tervisekassa hüvitab kindlustatud isikule meditsiinilisel näidustusel osutatud piiriülese tervishoiuteenuse osutamise käigus väljastatud ja käesoleva seaduse § 43 lõike 1 alusel kehtestatud loetellu kantud ravimite eest tasutud summa nimetatud loetelus kehtestatud tingimustega, käesoleva seaduse § 42 lõike 2¹ alusel kehtestatud piirhindadega ja § 42 lõike 4 alusel sõlmitud hinnakokkulepetega määratud ravimihindade alusel, ületamata kindlustatud isiku poolt ravimi eest tasutud summat.
 
-(4) Tervisekassa hüvitab kindlustatud isikule meditsiinilisel näidustusel osutatud piiriülese tervishoiuteenuse osutamise käigus väljakirjutatud meditsiiniseadmete eest tasutud summa käesoleva seaduse § 48 lõike 4 alusel kehtestatud loetelus sätestatud tingimuste ja piirhindade alusel, ületamata kindlustatud isiku poolt meditsiiniseadme eest tasutud summat.
+(4) Tervisekassa hüvitab kindlustatud isikule meditsiinilisel näidustusel osutatud piiriülese tervishoiuteenuse osutamise käigus väljastatud meditsiiniseadmete eest tasutud summa käesoleva seaduse § 48 lõike 4 alusel kehtestatud loetelus sätestatud tingimuste ja piirhindade alusel, ületamata kindlustatud isiku poolt meditsiiniseadme eest tasutud summat.
 
 (5) Piiriülese tervishoiuteenuse hüvitise taotluse menetlemisel on Tervisekassal õigus raviarvete kontrollimiseks kasutada Euroopa Parlamendi ja nõukogu määruse (EL) nr 1024/2012, mis käsitleb siseturu infosüsteemi kaudu tehtavat halduskoostööd (ELT L 316, 14.11.2012, lk 1–11), alusel loodud siseturu infosüsteemi.
 

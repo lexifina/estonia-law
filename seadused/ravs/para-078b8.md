@@ -6,7 +6,7 @@
 
 (3) Mittesekkuvas ohutusuuringus osalevatele tervishoiutöötajatele võib hüvitada selleks kulunud aja ja tehtud kulutused.
 
-(4) Mittesekkuvat ohutusuuringut ei või alustada enne Ravimiameti kooskõlastuse saamist. Kui uuringut teostatakse mitmes liikmesriigis, peab müügiloa hoidja enne uuringu alustamist saama kooskõlastuse Euroopa Ravimiameti ravimiohutuse riskihindamise komiteelt, välja arvatud veterinaarravimi uuringu puhul.
+(4) Mittesekkuvat ohutusuuringut ei või alustada enne Ravimiameti kooskõlastuse saamist, kui selline kohustus on müügiloa tingimustes ette nähtud. Kui uuringut teostatakse mitmes liikmesriigis, peab müügiloa hoidja enne uuringu alustamist saama kooskõlastuse Euroopa Ravimiameti ravimiohutuse riskihindamise komiteelt, välja arvatud veterinaarravimi uuringu puhul.
 
 (5) Kooskõlastuse saamiseks esitab müügiloa hoidja mittesekkuva ohutusuuringu plaani Ravimiametile või Euroopa Ravimiameti ravimiohutuse riskihindamise komiteele, kes edastab 60 päeva jooksul alates uuringu plaani esitamisest kirjaliku teate plaani kooskõlastamise või sellest keeldumise kohta. Veterinaarravimi uuringu puhul kooskõlastab Ravimiamet teate enne Regionaal- ja Põllumajandusministeeriumiga.
 
@@ -22,7 +22,7 @@
 
 (8) Enne mittesekkuva ohutusuuringu alustamist Eestis on vajalik kliiniliste uuringute eetikakomitee hinnang käesoleva seaduse § 99² kohaselt, välja arvatud veterinaarravimi uuringu puhul.
 
-(9) Mittesekkuv ohutusuuring teostatakse kooskõlas Euroopa Parlamendi ja nõukogu direktiiviga 2001/83/EÜ ning ravimiohutuse heade tavadega.
+(9) Mittesekkuv ohutusuuring teostatakse kooskõlas Euroopa Parlamendi ja nõukogu direktiiviga 2001/83/EÜ, komisjoni rakendusmäärusega (EL) nr 520/2012 ning ravimiohutuse heade tavadega.
 
 (10) Mittesekkuva ohutusuuringu plaani muutmiseks esitab müügiloa hoidja plaani olulised muudatused Ravimiametile või Euroopa Ravimiameti ravimiohutuse riskihindamise komiteele kooskõlastamiseks. Ravimiamet või Euroopa Ravimiameti ravimiohutuse riskihindamise komitee teavitab müügiloa hoidjat muudatuste kooskõlastamisest või sellest keeldumisest. Müügiloa hoidja edastab enne muudatuste rakendamist Eestis Euroopa Ravimiameti ravimiohutuse riskihindamise komitee kooskõlastuse.
 

@@ -34,7 +34,7 @@
 
 - 1) ravimi näidiste andmist;
 
-- 2) ravimi müügiloa hoidja tellitud või avalikustatud teavet, mis suunab isikuid pöörduma arsti poole ning kus otseselt või kaudselt viidatakse ravimile.
+- 2) ravimi müügi suurendamise eesmärgil tellitud või avalikustatud teavet, mis suunab isikuid pöörduma arsti poole ja milles otseselt või kaudselt viidatakse ravimile.
 
 (6) [Kehtetu]
 

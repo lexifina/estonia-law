@@ -10,6 +10,8 @@
 
 (5) Apteegis on lubatud seeriaviisiliselt valmistada ja jaendada ainult käesoleva seaduse § 31 lõike 6 punkti 1 alusel kehtestatud loetelus nimetatud ravimeid.
 
-(6) Apteegiteenuse tegevusloa omaja võib üld- ja veterinaarapteegist enda valmistatud või jaendatud ravimeid edasimüümiseks väljastada ainult oma struktuuriüksusele või ravimite valmistamise kohustuseta üldapteegile ekstemporaalse ravimi retsepti või tellimislehe põhjal koostatud tellimuse alusel.
+(6) Apteegiteenuse tegevusloa omaja võib üld- ja veterinaarapteegist ekstemporaalselt valmistatud või jaendatud ravimeid oma struktuuriüksusele või teisele apteegile edasimüümiseks väljastada ekstemporaalse ravimi retsepti või tellimislehe põhjal koostatud tellimuse alusel.
 
 (7) Steriilsete ravimite valmistamise õigust omav apteek võib steriilseid ravimeid teisele apteegile edasimüümiseks väljastada ekstemporaalse ravimi retsepti või tellimislehe põhjal koostatud tellimuse alusel.
+
+(8) Ravimiamet võib lubada apteegis ravimi valmistamise, manustamiseks ettevalmistamise ja jaendamise nõuetest erisusi, kui sama toimeaine ja tugevusega ravimeid Eestis ei turustata või turustatakse ebapiisavas koguses.
