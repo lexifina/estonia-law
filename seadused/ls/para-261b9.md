@@ -2,4 +2,4 @@
 
 Veoauto juhtimise eest avalikult kasutataval teel, kui teekasutustasu on tasutud väiksemas määras, –
 
-karistatakse rahatrahviga kuni 20 trahviühikut.
+karistatakse rahatrahviga kuni 100 trahviühikut.

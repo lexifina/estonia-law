@@ -18,7 +18,7 @@
 
 - 8) muud veose liigist tulenevad dokumendid.
 
-(2) Kui tasulist või oma kulul korraldatavat veosevedu teostatakse kasutuslepingu alusel kasutatava veoseveoks ettenähtud Eestis või mõnes teises Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigis või Šveitsi Konföderatsioonis registreeritud autoga ja selle auto lepinguline kasutaja ei ole märgitud auto kasutajana auto registreerimistunnistusele, peab auto lepinguline kasutaja tagama, et kasutuslepingu alusel kasutatava auto juhil on lisaks käesoleva paragrahvi lõikes 1 nimetatud dokumentidele kaasas järgmised dokumendid, mis ta peab esitama politseiametnikule või muule teda seaduse alusel kontrollivale ametiisikule kontrollimiseks:
+(2) Kui tasulist või oma kulul korraldatavat veosevedu teostatakse kasutuslepingu alusel kasutatava veoseveoks ettenähtud Eestis või mõnes teises Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigis või Šveitsi Konföderatsioonis registreeritud autoga ja selle auto lepinguline kasutaja ei ole märgitud auto kasutajana auto registreerimistunnistusele, peab auto lepinguline kasutaja tagama, et kasutuslepingu alusel kasutatava auto juhil on lisaks käesoleva paragrahvi lõikes 1 nimetatud dokumentidele kaasas kirjalikku taasesitamist võimaldavas vormis järgmised dokumendid, mis ta peab esitama politseiametnikule või muule teda seaduse alusel kontrollivale ametiisikule kontrollimiseks:
 
 - 1) auto kasutusleping või osapoolte kinnitatud väljavõte sellest lepingust, millele on kantud lepingu osapoolte nimed, lepingu sõlmimise kuupäev ja kehtivusaeg ning auto registreerimisnumber;
 
