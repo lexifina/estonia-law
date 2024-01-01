@@ -16,6 +16,6 @@
 
 (5) Kaugtöö tegemiseks võib välismaalasele anda lühiajalise või pikaajalise viisa.
 
-(6) Kui välismaalasele antakse viisa kaugtöö tegemiseks, võib välismaalase abikaasale, alaealisele lapsele ja täisealisele lapsele, kes ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema, anda viisa samadel tingimustel nagu nimetatud välismaalasele.
+(6) Kui välismaalasele antakse viisa kaugtöö tegemiseks, võib välismaalase abikaasale, registreeritud elukaaslasele, alaealisele lapsele ja täisealisele lapsele, kes ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema, anda viisa samadel tingimustel nagu nimetatud välismaalasele.
 
-(7) Kui välismaalasele antakse viisa kaugtöö tegemiseks, võib välismaalase abikaasale, alaealisele lapsele ja täisealisele lapsele, kes ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema, anda lühiajalise või pikaajalise viisa.
+(7) Kui välismaalasele antakse viisa kaugtöö tegemiseks, võib välismaalase abikaasale, registreeritud elukaaslasele, alaealisele lapsele ja täisealisele lapsele, kes ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema, anda lühiajalise või pikaajalise viisa.

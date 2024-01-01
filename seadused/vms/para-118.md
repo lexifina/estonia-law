@@ -2,7 +2,7 @@
 
 Tähtajalise elamisloa võib anda välismaalasele:
 
-- 1) elama asumiseks abikaasa juurde;
+- 1) elama asumiseks abikaasa või registreeritud elukaaslase juurde;
 
 - 2) elama asumiseks lähedase sugulase juurde;
 

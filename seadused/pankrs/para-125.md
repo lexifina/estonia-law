@@ -6,9 +6,11 @@
 
 - 1) halduri abikaasa, samuti endine abikaasa, kui abielu on lahutatud aasta jooksul enne tehingu tegemist;
 
+- 1¹) halduri registreeritud elukaaslane, samuti registreeritud elukaaslane, kellega sõlmitud kooseluleping on lõpetatud aasta jooksul enne tehingu tegemist;
+
 - 2) isik, kellel on halduriga ühine majapidamine või kellel oli halduriga ühine majapidamine viimase aasta jooksul enne tehingut;
 
-- 3) halduri ülenejad ja alanejad sugulased ja nende abikaasad ning halduri õde ja vend, samuti halduri abikaasa või käesoleva lõike punktis 2 nimetatud isiku ülenejad ja alanejad sugulased ning õde ja vend;
+- 3) halduri ülenejad ja alanejad sugulased ning nende abikaasad või registreeritud elukaaslased ning halduri õde ja vend, samuti halduri abikaasa, registreeritud elukaaslase ja käesoleva lõike punktis 2 nimetatud isiku ülenejad ja alanejad sugulased ning õde ja vend;
 
 - 4) juriidiline isik, kelle aktsiad või osad kuuluvad kas täielikult või osaliselt haldurile või käesoleva lõike punktides 1–3 nimetatud isikutele või kelle juhtorganitesse haldur kuulub või kellega ta on töölepingulises suhtes.
 

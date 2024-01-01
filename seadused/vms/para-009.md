@@ -12,6 +12,8 @@
 
 - 4) abikaasa poolt ülalpidamist;
 
+- 4¹) registreeritud elukaaslase poolt ülalpidamist;
+
 - 5) täisealise lapse või lapselapse poolt vanema või vanavanema ülalpidamist, kui vanem või vanavanem ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema ja
 
 - 6) eestkostja poolt eestkostetava ülalpidamist.

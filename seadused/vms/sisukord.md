@@ -76,7 +76,7 @@
 
   - 4. jaotis Tähtajalise elamisloa andmise alused
 
-    - 1. alljaotis Tähtajaline elamisluba elama asumiseks abikaasa juurde
+    - 1. alljaotis Tähtajaline elamisluba elama asumiseks abikaasa või registreeritud elukaaslase juurde
 
     - 2. alljaotis Tähtajaline elamisluba elama asumiseks lähedase sugulase juurde
 

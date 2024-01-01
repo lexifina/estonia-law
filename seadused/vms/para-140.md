@@ -1,8 +1,8 @@
 # § 140. Perekonna registreeritud elukoha ja tegeliku eluruumi nõue
 
-(1) Kui välismaalane taotleb elama asumist Eestis elava abikaasa juurde, peab perekonnal olema registreeritud elukoht ja tegelik eluruum Eestis.
+(1) Kui välismaalane taotleb elama asumist Eestis elava abikaasa või registreeritud elukaaslase juurde, peab perekonnal olema registreeritud elukoht ja tegelik eluruum Eestis.
 
-(2) Abikaasa juurde elama asumiseks tähtajalise elamisloa andmise tingimusena ei kohaldata registreeritud elukoha ja tegeliku eluruumi olemasolu nõuet, kui abikaasa, kelle juurde elama asumiseks elamisluba taotletakse, on saanud elamisloa ettevõtluseks või ühel järgmistest juhtudest elamisloa töötamiseks:
+(2) Abikaasa või registreeritud elukaaslase juurde elama asumiseks tähtajalise elamisloa andmise tingimusena ei kohaldata registreeritud elukoha ja tegeliku eluruumi olemasolu nõuet, kui abikaasa või registreeritud elukaaslane, kelle juurde elama asumiseks elamisluba taotletakse, on saanud elamisloa ettevõtluseks või ühel järgmistest juhtudest elamisloa töötamiseks:
 
 - 1) töötamine etendusasutuses loomingulise töötajana etendusasutuse seaduse tähenduses;
 
@@ -22,4 +22,4 @@
 
 - 9) töötamine iduettevõttes.
 
-(3) Abikaasa juurde elama asumiseks tähtajalise elamisloa andmise tingimusena ei kohaldata registreeritud elukoha ja tegeliku eluruumi olemasolu nõuet, kui abikaasa, kelle juurde elama asumiseks elamisluba taotletakse, on saanud elamisloa õppimiseks bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevas õppes või magistri- või doktoriõppes või kui abikaasa on saanud elamisloa õppimiseks rakenduskõrgharidus- või bakalaureuseõppes või neljanda või viienda taseme kutseõppes rahvusvahelise koostööprogrammi raames või riikidevahelise lepingu või õppeasutuse väliskoostöölepingu alusel või kui talle on määratud Eesti riigi rahastatav või rahvusvaheliselt tunnustatud stipendium.
+(3) Abikaasa või registreeritud elukaaslase juurde elama asumiseks tähtajalise elamisloa andmise tingimusena ei kohaldata registreeritud elukoha ja tegeliku eluruumi olemasolu nõuet, kui abikaasa või registreeritud elukaaslane, kelle juurde elama asumiseks elamisluba taotletakse, on saanud elamisloa õppimiseks bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevas õppes või magistri- või doktoriõppes või kui abikaasa või registreeritud elukaaslane on saanud elamisloa õppimiseks rakenduskõrgharidus- või bakalaureuseõppes või neljanda või viienda taseme kutseõppes rahvusvahelise koostööprogrammi raames või riikidevahelise lepingu või õppeasutuse väliskoostöölepingu alusel või kui talle on määratud Eesti riigi rahastatav või rahvusvaheliselt tunnustatud stipendium.

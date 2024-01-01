@@ -18,4 +18,4 @@
 
 (1¹) Kui välismaalane on võtnud kohustuse Eesti Vabariigist lahkuda, saanud rahvusvahelise abiprogrammi kaudu elamispinna välismaal või saanud Eestist lahkumiseks toetust, võib talle erandina anda tähtajalise elamisloa, kui ta taotleb seda elama asumiseks lähedase sugulase juurde käesoleva seaduse § 150 lõike 1 punktis 3 sätestatud alusel.
 
-(2) Kui välismaalasele antakse tähtajaline elamisluba erandina, võib ka tema abikaasale ja alaealisele lapsele anda tähtajalise elamisloa erandina.
+(2) Kui välismaalasele antakse tähtajaline elamisluba erandina, võib ka tema abikaasale, registreeritud elukaaslasele ja alaealisele lapsele anda tähtajalise elamisloa erandina.
