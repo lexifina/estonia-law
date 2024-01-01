@@ -44,7 +44,7 @@
 
 (6) Registri andmetega tutvumine muude kui käesoleva paragrahvi lõigetes 1–3 nimetatud isikute või asutuste poolt ja muul kui seal sätestatud viisil on lubatud üksnes seadusega sätestatud ulatuses ja korras.
 
-(6¹) Pensioniregistri pidajal peab olema veebileht, mille kaudu on võimalik isikukoodi alusel teha päringut, kas isik on kogumispensionide seaduse alusel kohustatud kohustusliku kogumispensioni makset tasuma või mitte. Veebilehel avalikustatakse kuu ja aasta, millal isikul tekkis või tekib kohustusliku kogumispensioni makse tasumise kohustus ja millal nimetatud kohustus lõppes või lõpeb.
+(6¹) Pensioniregistri pidajal peab olema veebileht, mille kaudu on võimalik isikukoodi alusel teha päringut, kas isik on kogumispensionide seaduse alusel kohustatud kohustusliku kogumispensioni makset tasuma või mitte ning kui ta on kohustatud makset tasuma, siis tema suhtes kohalduva makse määra kohta. Veebilehel avalikustatakse kuu ja aasta, millal isikul tekkis või tekib kohustusliku kogumispensioni makse tasumise kohustus, millal hakkas või hakkab kohalduma makse määr ja millal makse tasumise kohustus lõppes või lõpeb.
 
 (6²) Registripidaja veebilehe kaudu peab olema võimalik teostada päringuid selle kohta, kas ning millise väärtpaberikonto numbriga on isiku nimel registris avatud väärtpaberikonto. Päringu aluseks on isiku- või registrikood.
 

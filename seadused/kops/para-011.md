@@ -2,9 +2,9 @@
 
 (1) Sotsiaalmaksuseaduse §-s 4 sätestatud sotsiaalmaksu maksja on kohustatud:
 
-- 1) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 1, 3, 8 ja 9 ning § 6 lõike 1 punktis 2 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 nimetatud määras;
+- 1) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 1, 3, 8 ja 9 ning § 6 lõike 1 punktis 2 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 sätestatud sellises määras, mille kohustatud isik on valinud;
 
-- 2) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 4 ja 6 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 sätestatud määras, välja arvatud juhul, kui tasu saav isik on kantud äriregistrisse füüsilisest isikust ettevõtjana (edaspidi füüsilisest isikust ettevõtja) või on Maksu- ja Tolliametis registreeritud notar või kohtutäitur ning tasu on saaja ettevõtlustulu;
+- 2) kontrollima isikukoodi järgi, kas sotsiaalmaksuseaduse § 2 lõike 1 punktides 4 ja 6 nimetatud tasu saaja on kohustatud isik, ja pidama kohustatud isiku sellelt tasult kinni makse käesoleva seaduse §-s 9 sätestatud sellises määras, mille kohustatud isik on valinud, välja arvatud juhul, kui tasu saav isik on kantud äriregistrisse füüsilisest isikust ettevõtjana (edaspidi füüsilisest isikust ettevõtja) või on Maksu- ja Tolliametis registreeritud notar või kohtutäitur ning tasu on saaja ettevõtlustulu;
 
 - 3) kontrollima isikukoodi järgi, kas käesoleva seaduse § 10 lõikes 3 nimetatud täiendavate sissemaksete tegemise taotlemise avalduse esitanud isikul on täiendavate sissemaksete õigus, ning arvutama täiendava sissemakse suuruse käesoleva seaduse §-s 10 sätestatud korras;
 
@@ -22,7 +22,7 @@
 
 (2) Kui füüsilisest isikust ettevõtja on käesoleva seaduse kohaselt kohustatud tasuma makset, on Maksu- ja Tolliamet kohustatud arvutama füüsilise isiku tuludeklaratsiooni, maksukohustuslaste registri ja pensioniregistri andmete alusel makse suuruse ning väljastama füüsilisest isikust ettevõtjale maksuteate tasumisele kuuluva makse suuruse kohta hiljemalt sotsiaalmaksuga maksustamise perioodile järgneva aasta 1. septembril. Maksuteadet ei väljastata elektrooniliselt esitatud deklaratsiooni puhul. Maksuhaldur avaldab maksuarvestuse Maksu- ja Tolliameti e-teenuse keskkonnas „e-maksuamet/e-toll” ning teavitab kohustuste tekkimise tähtpäevast ja võimalusest tutvuda maksuarvestusega keskkonnas „e-maksuamet/e-toll”.
 
-(2¹) Maksu- ja Tolliamet arvutab tasumisele kuuluva makse suuruse käesoleva seaduse §-s 9 sätestatud määras füüsilisest isikust ettevõtja sotsiaalmaksuseaduse § 2 lõike 1 punktis 5 nimetatud tulult järgmiselt:
+(2¹) Maksu- ja Tolliamet arvutab tasumisele kuuluva makse suuruse käesoleva seaduse §-s 9 sätestatud sellises määras, mille füüsilisest isikust ettevõtja on valinud, tema sotsiaalmaksuseaduse § 2 lõike 1 punktis 5 nimetatud tulult järgmiselt:
 
 - 1) ühelt kolmandikult tulult, kui füüsilisest isikust ettevõtja oli kohustatud makset tasuma makse tasumise perioodi neljal kuul;
 

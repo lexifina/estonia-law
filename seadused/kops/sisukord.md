@@ -8,6 +8,8 @@
 
 - 2. jagu Valikuavalduse esitamine ning pensionikonto ja pensioni investeerimiskonto avamine
 
+- 2¹. jagu Makse määra muutmine
+
 - 3. jagu Pensionifondi osakute omandamine ja pensioni investeerimiskontole sissemaksete tegemine
 
 - 4. jagu Pensionifondide ja pensioni investeerimiskontode vahetamine
