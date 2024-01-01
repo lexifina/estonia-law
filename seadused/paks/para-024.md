@@ -36,12 +36,14 @@
 
 - 2) turule lastud kauba pakendi mass;
 
-- 3) andmed pakendijäätmete taaskasutamise kohta.
+- 3) andmed pakendijäätmete taaskasutamise kohta;
+
+- 4) andmed Eesti turule lastud plastist joogipudelite koostises oleva ringlusse võetud plasti sisalduse kohta, arvutatuna turule lastud plastist pudelite keskmisena.
 
 (4¹) Käesoleva paragrahvi lõikes 4 nimetatud pakendiettevõtja esitab pakendiregistrisse lisaks lõikes 4 loetletud andmetele ka andmed ühekordselt kasutatavate plasttoodete koguse kohta.
 
-(5) Pakendiettevõtja, kes on oma kohustused vastavalt käesoleva seaduse § 12¹ lõikele 2 üle andnud taaskasutusorganisatsioonile, esitab käesoleva paragrahvi lõike 4 punktides 1 ja 2 nimetatud andmed kalendriaasta kohta taaskasutusorganisatsioonile.
+(5) Pakendiettevõtja, kes on oma kohustused käesoleva seaduse § 12¹ lõike 2 järgi üle andnud taaskasutusorganisatsioonile, esitab käesoleva paragrahvi lõike 4 punktides 1, 2 ja 4 nimetatud andmed kalendriaasta kohta taaskasutusorganisatsioonile.
 
-(6) Taaskasutusorganisatsioon esitab kalendriaasta kohta pakendiregistrisse kandmiseks käesoleva paragrahvi lõike 4 punktides 1 ja 2 nimetatud andmed iga temale kohustused üle andnud pakendiettevõtja kohta ja punktis 3 nimetatud andmed koondandmetena.
+(6) Taaskasutusorganisatsioon esitab kalendriaasta kohta pakendiregistrisse kandmiseks käesoleva paragrahvi lõike 4 punktides 1, 2 ja 4 nimetatud andmed iga temale kohustused üle andnud pakendiettevõtja kohta ja punktis 3 nimetatud andmed koondandmetena.
 
 (7) Pakendijäätmeid taaskasutav ettevõtja ja pakendijäätmete taaskasutamist vahendav ettevõtja koostavad kalendriaasta kohta pakendiregistrisse pakendijäätmete taaskasutamise tõendi iga temaga lepingu sõlminud pakendiettevõtja või taaskasutusorganisatsiooni või pakendijäätmete taaskasutamist vahendava ettevõtja kohta.

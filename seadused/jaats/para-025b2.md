@@ -11,3 +11,5 @@
 (2) Filtriga tubakatoote ja koos tubakatootega kasutamiseks turustatava filtri tootja peab kandma ka kulud, mis on seotud nende toodete tarbimisel tekkivate jäätmete kogumise taristu rajamisega kohtades, kus prügistamise tõenäosus on suur.
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud kulud ei tohi ületada nendes lõigetes nimetatud teenuste kulutõhusa osutamise kulusid. Kulud määratakse kindlaks läbipaistval viisil asjaomaste osalejate vahel. Prügikoristamise kulude korral piirdutakse avaliku sektori asutuste või nende volitatud tegevusega.
+
+(4) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud kulude ühetaolise arvutamise metoodika ja kulude määramise korra kehtestab valdkonna eest vastutav minister määrusega.
