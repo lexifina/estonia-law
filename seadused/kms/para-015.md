@@ -1,6 +1,6 @@
 # § 15. Käibemaksumäärad
 
-(1) Käibemaksumäär on 20 protsenti maksustatavast väärtusest, välja arvatud käesoleva paragrahvi lõigetes 2–4 sätestatud juhtudel.
+(1) Käibemaksumäär on 22 protsenti maksustatavast väärtusest, välja arvatud käesoleva paragrahvi lõigetes 2–4 sätestatud juhtudel.
 
 (2) Käibemaksumäär on 9 protsenti järgmiste kaupade ja teenuste maksustatavast väärtusest:
 
