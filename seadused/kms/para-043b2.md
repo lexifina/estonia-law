@@ -14,6 +14,6 @@
 
 (4) Erikorda rakendav isik tasub kauba saaja eest kalendrikuu jooksul maksuhaldurile esitatud tollideklaratsioonidel määratud tasumisele kuuluva käibemaksusumma koonddeklaratsiooni alusel järgneva kuu 16. kuupäevaks. Koonddeklaratsiooni koostab maksuhaldur isiku kalendrikuu jooksul esitatud tollideklaratsioonide alusel ja esitab selle isikule hiljemalt tollideklaratsioonide esitamise kuule järgneva kuu esimesel päeval. Koonddeklaratsioonil korrigeeritakse tasumisele kuuluv summa vastavalt isiku eelmistel perioodidel esitatud tollideklaratsioonide andmete muudatustele.
 
-(5) Imporditud kaubasaadetise maksustamisel erikorra alusel kohaldatakse käibemaksumäära 20 protsenti.
+(5) Imporditud kaubasaadetise maksustamisel erikorra alusel kohaldatakse käibemaksumäära 22 protsenti.
 
 (6) Erikorda rakendav isik on kohustatud maksuhalduri nõudmisel tegema käesoleva paragrahvi lõikes 4 nimetatud tollideklaratsiooniga seotud lisadokumendid elektrooniliselt kättesaadavaks.
