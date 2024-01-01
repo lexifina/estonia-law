@@ -4,7 +4,7 @@
 
 (2) Pankrotivarasse kuuluva eseme kohta tuleb märkida selle väärtus. Kui pankrotivarasse kuulub ettevõte, tuleb ettevõttesse kuuluvate esemete väärtuse kõrval hinnata ka väärtust, mida ettevõte või selle osa hinnanguliselt omaks juhul, kui ettevõtte tegevust jätkatakse ja ettevõte või selle osa võõrandatakse tervikvarana.
 
-(3) Nimekirjas tuleb eraldi märkida vara, mille välistamist pankrotivarast nõuavad või saavad nõuda kolmandad isikud, samuti vara, mis on võlgniku ja tema abikaasa ühisomandis.
+(3) Nimekirjas tuleb eraldi märkida esemed, mille välistamist pankrotivarast nõuavad või saavad nõuda kolmandad isikud, samuti esemed, mis kuuluvad võlgnikule ja kolmandale isikule ühiselt, sealhulgas need, mis kuuluvad võlgniku ja tema abikaasa või registreeritud elukaaslase ühisvara hulka.
 
 (4) Nimekirjas tuleb märkida kõikide teadaolevate võlausaldajate nimed ja nende elu- või asukohad, samuti iga võlausaldaja nõude alus ja suurus. Nimekirjas tuleb eraldi märkida, kas ja millised nõuded on võlgniku varaga tagatud.
 

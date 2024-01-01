@@ -4,7 +4,7 @@ Sisserände piirarvu täitumise arvutamisel ei arvestata järgmisi isikuid:
 
 - 1) eestlane;
 
-- 2) Eesti kodaniku, eestlase ja Eestis elamisloa alusel elava välismaalase abikaasa, kellele antakse elamisluba elama asumiseks abikaasa juurde;
+- 2) Eesti kodaniku, eestlase ja Eestis elamisloa alusel elava välismaalase abikaasa või registreeritud elukaaslane, kellele antakse elamisluba elama asumiseks abikaasa või registreeritud elukaaslase juurde;
 
 - 3) Eesti kodaniku, eestlase ja Eestis elamisloa alusel elava välismaalase alaealine ja täisealine laps, vanem ja vanavanem ning eestkostetav, kellele antakse elamisluba elama asumiseks lähedase sugulase juurde;
 

@@ -2,15 +2,15 @@
 
 (1) Füüsilisest isikust võlgniku lähikondsed on:
 
-- 1) võlgniku abikaasa, isegi kui abielu on sõlmitud pärast tagasivõidetava tehingu tegemist, samuti endine abikaasa, kui abielu on lahutatud aasta jooksul enne selle tehingu tegemist;
+- 1) võlgniku abikaasa või registreeritud elukaaslane, isegi kui abielu või kooseluleping on sõlmitud pärast tagasivõidetava tehingu tegemist, samuti endine abikaasa, kui abielu on lahutatud aasta jooksul enne selle tehingu tegemist, või registreeritud elukaaslane, kui kooseluleping on lõpetatud aasta jooksul enne tehingu tegemist;
 
 - 2) isik, kellel on võlgnikuga ühine majapidamine või kellel oli võlgnikuga ühine majapidamine viimase aasta jooksul enne tagasivõidetavat tehingut;
 
-- 3) võlgniku ülenejad ja alanejad sugulased ja nende abikaasad;
+- 3) võlgniku ülenejad ja alanejad sugulased ja nende abikaasad või registreeritud elukaaslased;
 
-- 4) võlgniku õde, vend ja nende alanejad sugulased ja abikaasad;
+- 4) võlgniku õde, vend ja nende alanejad sugulased ja abikaasad või registreeritud elukaaslased;
 
-- 5) võlgniku abikaasa ülenejad ja alanejad sugulased, abikaasa õde ja vend.
+- 5) võlgniku abikaasa või registreeritud elukaaslase ülenejad ja alanejad sugulased, abikaasa või registreeritud elukaaslase õde ja vend.
 
 (2) Juriidilisest isikust võlgniku lähikondsed on:
 
