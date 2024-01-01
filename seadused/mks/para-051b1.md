@@ -8,6 +8,8 @@
 
 (4) Ametiabi osutava asutuse pädevus ning menetlusosaliste õigused ja kohustused määratakse kindlaks riigisiseste õigusaktidega.
 
+(4¹) Eestis ühise maksukontrolli käigus tehtavatele menetlustoimingutele kohaldatakse käesolevas seaduses sätestatut. Välisriigi pädeva asutuse ametnikul on ühises maksukontrollis oma asukohariigi õigusnormidest tulenevad volitused, kui need on ette nähtud ka käesolevas seaduses. Ühisele maksukontrollile järgnevate toimingute tegemisel ja menetlustes juhinduvad pädevate asutuste ametnikud oma asukohariigi õigusaktidest.
+
 (5) Maksu- ja Tolliamet võib keelduda rahvusvahelise ametiabi andmisest, kui:
 
 - 1) taotletavat teavet ei ole võimalik hankida;
