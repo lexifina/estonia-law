@@ -2,13 +2,13 @@
 
 (1) Riik või avalik-õiguslik juriidiline isik maksab sotsiaalmaksu järgmiste isikute eest:
 
-- 1) üks Eestis elav ja alla kolmeaastast Eestis elavat last kasvatav vanem, vanema abikaasa, lapsendaja, eestkostja või hoolduspere vanem, kellele makstakse ema vanemahüvitist, jagatavat vanemahüvitist või lapsendaja vanemahüvitist perehüvitiste seaduse alusel, arvestades käesoleva paragrahvi lõigetes 2⁶ ja 2⁷ sätestatut;
+- 1) üks Eestis elav ja alla kolmeaastast Eestis elavat last kasvatav vanem, vanema abikaasa, vanema registreeritud elukaaslane, lapsendaja, eestkostja või hoolduspere vanem, kellele makstakse ema vanemahüvitist, jagatavat vanemahüvitist või lapsendaja vanemahüvitist perehüvitiste seaduse alusel, arvestades käesoleva paragrahvi lõigetes 2⁶ ja 2⁷ sätestatut;
 
-- 1¹) üks Eestis elav mittetöötav vanem, vanema abikaasa, lapsendaja, eestkostja või hoolduspere vanem, kes kasvatab kolme või enamat alla 19-aastast Eestis elavat või välismaal õppimise tõttu perest eemal viibivat last, kellest vähemalt üks on alla 8-aastane, ja kellele makstakse perehüvitiste seaduse § 21 alusel lasterikka pere toetust, või toetuse mittemaksmisel isik, kes on esitanud Sotsiaalkindlustusametile taotluse, et riik maksaks tema eest sotsiaalmaksu;
+- 1¹) üks Eestis elav mittetöötav vanem, vanema abikaasa, vanema registreeritud elukaaslane, lapsendaja, eestkostja või hoolduspere vanem, kes kasvatab kolme või enamat alla 19-aastast Eestis elavat või välismaal õppimise tõttu perest eemal viibivat last, kellest vähemalt üks on alla 8-aastane, ja kellele makstakse perehüvitiste seaduse § 21 alusel lasterikka pere toetust, või toetuse mittemaksmisel isik, kes on esitanud Sotsiaalkindlustusametile taotluse, et riik maksaks tema eest sotsiaalmaksu;
 
-- 2) välisteenistuse seaduse § 67 ja avaliku teenistuse seaduse § 46 alusel abikaasatasu saav isik;
+- 2) välisteenistuse seaduse § 67 ja avaliku teenistuse seaduse § 46 alusel abikaasa- ja registreeritud elukaaslase tasu saav isik;
 
-- 2¹) rahvusvahelise kaitseorganisatsiooni struktuuriüksuse ameti- või teenistuskohale lähetatud ametnik või tegevväelase kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
+- 2¹) rahvusvahelise kaitseorganisatsiooni struktuuriüksuse ameti- või teenistuskohale lähetatud ametnik või tegevväelase kaasasolev mittetöötav abikaasa või registreeritud elukaaslane, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
 
 - 2²) Vabariigi Presidendi ametivolituste ajal ja pärast ametivolituste lõppemist Vabariigi Presidendi mittetöötav abikaasa, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
 
@@ -16,7 +16,7 @@
 
 - 3¹) isik, kellel on ajateenistuse, reservteenistuse, korralise asendusteenistuse või reservasendusteenistuse ajal tekkinud ajutine töövõimetus, kui isiku eest ei maksta sotsiaalmaksu käesoleva seaduse § 2 lõikes 1 või käesolevas lõikes sätestatud muul alusel;
 
-- 3²) pikaajaliselt välisriiki riiklike ülesannete täitmiseks lähetatud tegevväelase kaasasolev mittetöötav abikaasa, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
+- 3²) pikaajaliselt välisriiki riiklike ülesannete täitmiseks lähetatud tegevväelase kaasasolev mittetöötav abikaasa või registreeritud elukaaslane, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
 
 - 3³) kaitseväeteenistuse seaduse § 56 lõike 1 punkti 1 tähenduses ajateenistuse lõpetanud isiku eest kaks kuud ajateenistusest vabastamise päevast arvates, välja arvatud juhul, kui tema eest makstakse või ta ise maksab sotsiaalmaksu käesoleva seaduse § 2 lõikes 1 või käesolevas paragrahvis sätestatud muul alusel või kui ta on kindlustatud isik ravikindlustuse seaduse § 5 lõike 4 alusel;
 
@@ -26,17 +26,17 @@
 
 - 6) töötutoetust saav isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 7 alusel;
 
-- 6¹) isik, kes on töötuna arvele võetud tööturuteenuste ja -toetuste seaduse § 6 alusel, kui tema eest ei maksta sotsiaalmaksu käesoleva lõike punkti 6 või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
+- 6¹) isik, kes on töötuna arvele võetud tööturumeetmete seaduse § 8 alusel, kui tema eest ei maksta sotsiaalmaksu käesoleva lõike punkti 6 või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
 
 - 7) tuumakatastroofi, tuumakatsetuse või aatomielektrijaama avarii tagajärgede likvideerimisest osavõtnud mittetöötav isik, kes ei ole riikliku pensioni saaja ega osalise või puuduva töövõimega isik;
 
-- 8) ravikindlustuse seaduse § 5 lõike 2 punktis 1, 2, 4, 5 või 5¹ või lõikes 3 nimetatud isiku ülalpeetav abikaasa, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest või kelle abikaasa eest riik ei maksa sotsiaalmaksu käesoleva lõike punkti 1 või 1¹ alusel;
+- 8) ravikindlustuse seaduse § 5 lõike 2 punktis 1, 2, 4, 5 või 5¹ või lõikes 3 nimetatud isiku ülalpeetav abikaasa või registreeritud elukaaslane, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest või kelle abikaasa või registreeritud elukaaslase eest ei maksa riik sotsiaalmaksu käesoleva lõike punkti 1 või 1¹ alusel;
 
 - 9) sotsiaalhoolekande seaduse § 140 alusel määratud sotsiaaltoetust saav isik;
 
-- 10) üks Eestis elav vanem, vanema abikaasa, lapsendaja, eestkostja või hoolduspere vanem, kes kasvatab seitset või enamat alla 19-aastast Eestis elavat või välismaal õppimise tõttu perest eemal viibivat last ja kellele makstakse perehüvitiste seaduse § 21 alusel lasterikka pere toetust, või toetuse mittemaksmisel isik, kes on esitanud Sotsiaalkindlustusametile taotluse, et riik maksaks tema eest sotsiaalmaksu;
+- 10) üks Eestis elav vanem, vanema abikaasa, vanema registreeritud elukaaslane, lapsendaja, eestkostja või hoolduspere vanem, kes kasvatab seitset või enamat alla 19-aastast Eestis elavat või välismaal õppimise tõttu perest eemal viibivat last ja kellele makstakse perehüvitiste seaduse § 21 alusel lasterikka pere toetust, või toetuse mittemaksmisel isik, kes on esitanud Sotsiaalkindlustusametile taotluse, et riik maksaks tema eest sotsiaalmaksu;
 
-- 11) tööturuteenuste ja -toetuste seaduse §-s 13 sätestatud vähemalt 80 tundi kestvas tööturukoolituses, §-s 15 sätestatud tööpraktikas või §-s 17 sätestatud tööharjutuses osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6, 6¹ või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
+- 11) tööturumeetmete seaduse alusel kehtestatud tööhõiveprogrammis sätestatud tööpraktikal, tööharjutusel või vähemalt 80 tundi kestval tööturukoolitusel osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6, 6¹ või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
 
 - 12) [Kehtetu]
 
@@ -58,7 +58,7 @@
 
 (2¹) [Kehtetu]
 
-(2²) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud isiku eest makstav sotsiaalmaks arvutatakse samas punktis nimetatud abikaasatasu summalt.
+(2²) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud isiku eest makstav sotsiaalmaks arvutatakse samas punktis nimetatud abikaasa- ja registreeritud elukaaslase tasu summalt.
 
 (2³) Käesoleva paragrahvi lõike 1 punktis 3¹ nimetatud isiku eest makstakse sotsiaalmaksu ajutise töövõimetuse ajal, kuid mitte kauem kui viis kuud isiku ajateenistusest, reservteenistusest, korralisest asendusteenistusest või reservasendusteenistusest vabastamisest arvates.
 
