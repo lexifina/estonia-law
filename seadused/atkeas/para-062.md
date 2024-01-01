@@ -16,7 +16,13 @@
 
 (2) Maksu- ja Tolliametil on õigus keelduda maksumärkide väljastamisest, kui maksumärkide tellija esitatud tagatis ei kindlusta aktsiisi maksmist.
 
-(3) Maksumärkide tellija teatab Maksu- ja Tolliametile maksumärkide tellimisel sigarettide, sigarite või sigarillode maksimaalse jaehinna.
+(3) Maksumärkide tellija teatab Maksu- ja Tolliametile maksumärkide tellimisel sigarettide, sigarite või sigarillode maksimaalse jaehinna. Sigarite ja sigarillode maksimaalne jaehind teatatakse:
+
+- 1) 0,10 euro täpsusega, kui hind on kuni kümme eurot;
+
+- 2) ühe euro täpsusega, kui hind on üle kümne euro kuni 100 eurot;
+
+- 3) kümne euro täpsusega, kui hind on üle 100 euro.
 
 (4) Aktsiisi tagasi taotleja, välja arvatud käesoleva seaduse §-s 45³ või § 45⁵ lõikes 2 nimetatud juhul, või maksumärkide tellija hüvitab maksuhaldurile nende maksumärkide trükkimise kulud, mille vastuvõtmisest on keeldutud, mis tagastatakse maksuhaldurile või millelt makstakse aktsiis tagasi. Maksumärkide tellija ei hüvita maksuhalduri väljastatud defektsete maksumärkide trükkimise kulusid, kui ta tagastab defektsed maksumärgid maksuhaldurile, ning nende vastu võtmata jäetud või tagastatud maksumärkide trükkimise kulusid, mida on võimalik maksuhalduri otsusel väljastada teisele tellijale.
 
