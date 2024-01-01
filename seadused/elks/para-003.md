@@ -2,11 +2,11 @@
 
 (1) Euroopa Liidu kodaniku perekonnaliikmeks (edaspidi perekonnaliige) käesoleva seaduse tähenduses loetakse isikut, kes ei ole Euroopa Liidu ega Eesti kodanik ja kes on:
 
-- 1) Euroopa Liidu kodaniku abikaasa (edaspidi abikaasa),
+- 1) Euroopa Liidu kodaniku abikaasa (edaspidi abikaasa) või Euroopa Liidu kodaniku registreeritud elukaaslane (edaspidi registreeritud elukaaslane),
 
-- 2) Euroopa Liidu kodaniku või abikaasa alla 21-aastane otsejoones alaneja sugulane või ülalpeetav täisealine otsejoones alaneja sugulane (edaspidi ülalpeetav laps),
+- 2) Euroopa Liidu kodaniku, tema abikaasa või registreeritud elukaaslase alla 21-aastane otsejoones alaneja sugulane või ülalpeetav täisealine otsejoones alaneja sugulane (edaspidi ülalpeetav laps),
 
-- 3) Euroopa Liidu kodaniku või abikaasa ülalpeetav otsejoones üleneja sugulane (edaspidi ülalpeetav vanem) või
+- 3) Euroopa Liidu kodaniku, tema abikaasa või registreeritud elukaaslase ülalpeetav otsejoones üleneja sugulane (edaspidi ülalpeetav vanem) või
 
 - 4) käesoleva lõike punktides 1–3 nimetamata isik, kes on Euroopa Liidu kodaniku ülalpeetav või tema leibkonnaliige lähteriigis või kes terviseseisundi tõttu ei ole püsivalt suuteline iseseisvalt toime tulema, ja on vajalik, et Euroopa Liidu kodanik teda isiklikult hooldab.
 

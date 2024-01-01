@@ -6,7 +6,7 @@
 
 - 1) avaliku ja eriteenistuse staaži arvestamiseks ja elektroonilise teenistuslehe pidamiseks vajalikke andmeid 75 aastat;
 
-- 2) teenistuses oleva või töötava isiku arvelduskonto numbrit, aadressi, andmeid kõrvaltegevustega tegelemise ja piirangute ning konkurentsipiirangu, tervisekontrolli tegemise aja ning terviseseisundi vastavuse andmetele, läbiviidud arengu- ja hindamisvestluste ning atesteerimisvestluste, terviseseisundi, teenistus- või tööülesannete täitmiseks vajalike lubade kohta ning andmeid asutuses teenistuses olevate ja töötavate isikute abikaasade, alaealiste laste ja teiste ülalpeetavate kohta kuni üks aasta, kui andmete edasiseks töötlemiseks ei esine muud õiguslikku alust;
+- 2) teenistuses oleva või töötava isiku arvelduskonto numbrit, aadressi, andmeid kõrvaltegevustega tegelemise ja piirangute ning konkurentsipiirangu, tervisekontrolli tegemise aja ning terviseseisundi vastavuse andmetele, läbiviidud arengu- ja hindamisvestluste ning atesteerimisvestluste, terviseseisundi, teenistus- või tööülesannete täitmiseks vajalike lubade kohta ning andmeid asutuses teenistuses olevate ja töötavate isikute abikaasade, registreeritud elukaaslaste, alaealiste laste ja teiste ülalpeetavate kohta kuni üks aasta, kui andmete edasiseks töötlemiseks ei esine muud õiguslikku alust;
 
 - 3) käesoleva lõike punktides 1 ja 2 nimetamata personali- ja palgaarvestuse andmeid viis aastat, kui seadusest ei tulene teisiti.
 

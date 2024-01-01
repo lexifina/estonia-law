@@ -2,7 +2,7 @@
 
 (1) Kohtuvälise menetleja ametnik või kohtunik on kohustatud taanduma, kui ta:
 
-- 1) on menetlusaluse isiku lähedane, kelleks on alanevas ja ülenevas joones sugulane, külgjoones esimese ja teise ringi sugulane või kui ta on või on olnud menetlusaluse isiku esimese ringi hõimlane, lapsendaja või lapsendatu või abikaasa;
+- 1) on menetlusaluse isiku lähedane, kelleks on alanevas ja ülenevas joones sugulane, külgjoones esimese ja teise ringi sugulane või kui ta on või on olnud menetlusaluse isiku esimese ringi hõimlane, lapsendaja, lapsendatu, abikaasa või registreeritud elukaaslane;
 
 - 2) on varem menetlenud sama väärteoasja;
 

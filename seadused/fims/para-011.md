@@ -14,8 +14,8 @@
 
 (3) Võlgnik, kes taotleb võlgade ümberkujundamist ja kellel on ettevõte, peab avalduses lisaks põhistama, et ettevõte vajab ümberkujundamist ning ettevõtte jätkusuutlik majandamine on pärast ümberkujundamist tõenäoliselt võimalik, samuti kirjeldama, millised on ümberkujundamise tagajärjed ettevõtte töötajatele.
 
-(4) Abikaasad võivad esitada ühise maksejõuetusavalduse. Kui avalduse esitab üks abikaasa, peab ta avalduses esitama teise abikaasa andmed ning teada andma, kas makseraskused on ka teisel abikaasal, ja põhjendama, miks ei esitata avaldust ühiselt. See kehtib ka juhul, kui abielu on lahutatud, kuid ühisvara on jäänud jagamata.
+(4) Abikaasad ja registreeritud elukaaslased võivad esitada ühise maksejõuetusavalduse. Kui avalduse esitab üks abikaasa või registreeritud elukaaslane, peab ta avalduses esitama teise abikaasa või registreeritud elukaaslase andmed ning teada andma, kas makseraskused on ka teisel abikaasal või registreeritud elukaaslasel, ja põhjendama, miks ei esitata avaldust ühiselt. See kehtib ka juhul, kui abielu on lahutatud või registreeritud kooselu on lõppenud, kuid ühisvara on jäänud jagamata.
 
-(5) Kui abikaasad esitavad ühise maksejõuetusavalduse, kohaldatakse mõlema suhtes võlgniku kohta sätestatut, kui seaduses ei ole sätestatud teisiti.
+(5) Kui abikaasad või registreeritud elukaaslased esitavad ühise maksejõuetusavalduse, kohaldatakse mõlema suhtes võlgniku kohta sätestatut, kui seaduses ei ole sätestatud teisiti.
 
-(6) Võlgnik peab maksejõuetusavalduse esitamisel kasutama käesoleva seaduse § 9 lõike 1 alusel kehtestatud maksejõuetusavalduse vormi. Kui abikaasad esitavad ühise maksejõuetusavalduse, peavad nad kasutama § 9 lõike 1 alusel kehtestatud abikaasade ühise maksejõuetusavalduse vormi.
+(6) Võlgnik peab maksejõuetusavalduse esitamisel kasutama käesoleva seaduse § 9 lõike 1 alusel kehtestatud maksejõuetusavalduse vormi. Kui abikaasad või registreeritud elukaaslased esitavad ühise maksejõuetusavalduse, peavad nad kasutama käesoleva seaduse § 9 lõike 1 alusel kehtestatud abikaasade ja registreeritud elukaaslaste ühise maksejõuetusavalduse vormi.

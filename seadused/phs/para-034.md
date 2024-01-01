@@ -12,7 +12,7 @@
 
 (4) Vanemahüvitise samal ajal maksmise korral väheneb käesoleva paragrahvi lõikes 2 või käesoleva seaduse § 38 lõikes 3 nimetatud vanemahüvitise periood hüvitise samal ajal saamise kalendripäevade võrra.
 
-(5) Kui vanemahüvitise taotleja on lapsendaja, eestkostja, hoolduspere vanem või vanema abikaasa ning sama lapse eest on vanemahüvitist makstud teisele isikule, on uuel taotlejal õigus saada vanemahüvitist, välja arvatud lapsendaja vanemahüvitist, nende kalendripäevade võrra vähem, mille eest eelmisele taotlejale vanemahüvitist maksti.
+(5) Kui vanemahüvitise taotleja on lapsendaja, eestkostja, hoolduspere vanem või vanema abikaasa või registreeritud elukaaslane ning sama lapse eest on vanemahüvitist makstud teisele isikule, on uuel taotlejal õigus saada vanemahüvitist, välja arvatud lapsendaja vanemahüvitist, nende kalendripäevade võrra vähem, mille eest eelmisele taotlejale vanemahüvitist maksti.
 
 (6) Kolmikute või enamaarvuliste mitmike sünni või enne 34. rasedusnädalat sündinud lapse korral väheneb käesoleva paragrahvi lõikes 2 nimetatud vanemahüvitise periood hüvitise samal ajal saamise kalendripäevade võrra, kuid kõige rohkem 30 kalendripäeva võrra.
 

@@ -4,7 +4,7 @@
 
 (2) Naise kirjalikust nõusolekust peab ilmnema, et ta on nõus:
 
-- 1) viljastamisega abikaasa, mõne teise konkreetse mehe või doonori seemnerakkudega;
+- 1) viljastamisega anonüümse või mittepartnerist doonori seemnerakkudega või viljastamisega partnerannetusena;
 
 - 2) munaraku kehavälise viljastamisega;
 

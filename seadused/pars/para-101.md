@@ -4,4 +4,4 @@
 
 (2) Pärimislepingu pooled võivad lepingut muuta või selle lõpetada kolmanda isiku nõusolekuta.
 
-(3) Abikaasade vahel sõlmitud pärimislepingule, millega nad on nimetanud teineteise vastastikku ainupärijaks ja milles on määratud, kellele läheb üle üleelanud abikaasa pärand või muu pärimislepingu alusel saadu, kohaldatakse käesoleva seaduse §-s 90 sätestatut.
+(3) Abikaasade või registreeritud elukaaslaste vahel sõlmitud pärimislepingule, millega nad on nimetanud teineteise vastastikku ainupärijaks ja milles on määratud, kellele läheb üle üleelanud abikaasa või registreeritud elukaaslase pärand või muu pärimislepingu alusel saadu, kohaldatakse käesoleva seaduse §-s 90 sätestatut.

@@ -6,7 +6,7 @@
 
 - 2) Vabariigi Presidendi perekonnaliikmele;
 
-- 3) endisele Vabariigi Presidendile ja tema abikaasale.
+- 3) endisele Vabariigi Presidendile ja tema abikaasale või registreeritud elukaaslasele.
 
 (2) Diplomaatiline pass antakse välja ametiülesannete täitmiseks välisriigis Eesti kodanikust:
 
@@ -40,7 +40,7 @@
 
 (3) Valdkonna eest vastutav minister võib otsustada diplomaatilise passi andmise ka muule Eesti kodanikule, kui see on vajalik riigi ülesannete täitmiseks ja see vastab rahvusvahelisele tavale.
 
-(4) Perekonnaliige käesoleva paragrahvi tähenduses on abikaasa ja alaealine laps ning põhi- või keskharidust omandav või abi vajav töövõimetu täisealine laps.
+(4) Perekonnaliige käesoleva paragrahvi tähenduses on abikaasa, registreeritud elukaaslane ja alaealine laps ning põhi- või keskharidust omandav või abi vajav töövõimetu täisealine laps.
 
 (4¹) Diplomaatiline pass antakse Eesti Vabariigi välisesinduses töötava diplomaadiga või karjääridiplomaadi kandidaadiga välislähetuses kaasas olevale Eesti kodanikust perekonnaliikmele. Põhjendatud vajaduse korral võib Välisministeerium diplomaatilise passi välja anda ka diplomaadi või karjääridiplomaadi kandidaadi perekonnaliikmele, kes ei ole välislähetuses kaasas.
 

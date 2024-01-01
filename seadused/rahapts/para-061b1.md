@@ -14,7 +14,7 @@
 
 - 6) andmed isiku seotuse kohta välisriigi luure- või julgeolekuteenistusega.
 
-(2) Rahapesu Andmebüroosse ametniku ametikohale või töötaja töökohale kandideerimisel peab isik täitma Rahapesu Andmebüroo juhi kehtestatud vormis isikuankeedi, milles tuleb märkida andmed, mis võimaldavad hinnata kontrollitava isiku ameti- või töökohale sobivust. Kontrollitavalt isikult võib ankeedis küsida informatsiooni ka sugulaste ja hõimlaste (vanem, õde, vend, laps ja abikaasa) kohta ning temaga abieluga sarnanevas suhtes oleva isiku ees- ja perekonnanime ning isikukoodi, isikukoodi puudumise korral sünniaega ja -kohta. Isikuankeedis küsitud andmeid säilitatakse viis aastat isiku ameti- või töökohale kandideerimisest või teenistus- või töösuhte lõppemisest arvates.
+(2) Rahapesu Andmebüroosse ametniku ametikohale või töötaja töökohale kandideerimisel peab isik täitma Rahapesu Andmebüroo juhi kehtestatud vormis isikuankeedi, milles tuleb märkida andmed, mis võimaldavad hinnata kontrollitava isiku ameti- või töökohale sobivust. Kontrollitavalt isikult võib ankeedis küsida informatsiooni ka sugulaste ja hõimlaste (vanem, õde, vend, laps, abikaasa ja registreeritud elukaaslane) kohta ning temaga abieluga sarnanevas suhtes oleva isiku ees- ja perekonnanime ning isikukoodi, isikukoodi puudumise korral sünniaega ja -kohta. Isikuankeedis küsitud andmeid säilitatakse viis aastat isiku ameti- või töökohale kandideerimisest või teenistus- või töösuhte lõppemisest arvates.
 
 (3) Rahapesu Andmebüroo juhil ja tema volitatud ametnikul on õigus isikuankeedis esitatud andmete kontrollimiseks ning isiku sobivuse hindamiseks:
 

@@ -6,7 +6,7 @@
 
 - 2) korruptsioonivastases seaduses sätestatud nõuetele vastava huvide deklaratsiooni kandideerimisele eelneva kuu esimese kuupäeva seisuga.
 
-(2) Isikuandmete ankeedis märgib kandideeriv isik ka oma sugulaste ja hõimlaste (vanemad, õde, vend, lapsed, abikaasa, endine abikaasa), samuti alalise elukaaslase ees- ja perekonnanime, isikukoodi (isikukoodi puudumisel sünniaeg ja -koht) ja kontaktandmed.
+(2) Isikuandmete ankeedis märgib kandideeriv isik ka oma sugulaste ja hõimlaste (vanemad, õde, vend, lapsed, abikaasa, registreeritud elukaaslane, endine abikaasa, endine registreeritud elukaaslane), samuti alalise elukaaslase ees- ja perekonnanime, isikukoodi (isikukoodi puudumisel sünniaeg ja -koht) ja kontaktandmed.
 
 (2¹) Käesoleva paragrahvi lõikes 2 nimetatud andmeid säilitatakse viis aastat prokuröriteenistusse kandideerimisest või viis aastat pärast teenistusest lahkumist.
 

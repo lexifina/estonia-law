@@ -4,4 +4,4 @@
 
 (2) Õiguslikku tähendust mitteomavad kirjavead ja muud ilmsed eksimused parandab kinnistusosakond ametiülesande korras. Tsiviilkohtumenetluse seadustiku § 597 4. lõikes sätestatut ei kohaldata.
 
-(3) Kui asjaõigus kuulub abikaasade ühisvara hulka, kuid kinnistusraamatusse on ebaõige kandemääruse alusel selle omajana kantud ainult üks abikaasa, tuleb kande parandamiseks kinnistamisavaldusele lisada omandiõiguse tunnistus, mis tõendab asjaõiguse kuulumist abikaasade ühisvara hulka.
+(3) Kui asjaõigus kuulub abikaasade või registreeritud elukaaslaste ühisvara hulka, kuid kinnistusraamatusse on ebaõige kandemääruse alusel selle omajana kantud ainult üks abikaasa või registreeritud elukaaslane, tuleb kande parandamiseks kinnistamisavaldusele lisada omandiõiguse tunnistus, mis tõendab asjaõiguse kuulumist abikaasade või registreeritud elukaaslaste ühisvara hulka.

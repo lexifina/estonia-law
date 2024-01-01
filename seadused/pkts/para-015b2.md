@@ -2,7 +2,7 @@
 
 (1) Perekonnaseisuasutuses säilitatavalt perekonna- või nimeõiguslikku muudatust kajastavalt dokumendilt väljastatakse andmeid:
 
-- 1) täisealisele isikule tema enda, tema alaealiste laste ja eestkostetavate ning surnud abikaasade kohta;
+- 1) täisealisele isikule tema enda, tema alaealiste laste ja eestkostetavate ning surnud abikaasade või registreeritud elukaaslaste kohta;
 
 - 2) riigi- ja kohaliku omavalitsuse asutusele ning juriidilisele ja füüsilisele isikule neile seadusega või seaduse alusel antud avaliku ülesande täitmiseks;
 

@@ -2,7 +2,7 @@
 
 (1) Igaüks võib abieluvararegistri registrikaardile kantud andmetega tutvuda ja saada nendest väljatrükke. Abieluvararegistri registrikaardile kantud andmetega tutvumiseks peab isik end identifitseerima digitaalse isikutunnistuse abil. Abieluvararegistri registrikaardile kantud isikul on õigus saada registrist teavet selle kohta, kes on tema abieluvararegistri registrikaardiga tutvunud.
 
-(2) Abieluvararegistri dokumentidega võib tutvuda ning neist väljatrükke saada õigustatud huvi olemasolu korral. Abikaasa, notari, perekonnaseisuametniku, kohtutäituri, pankrotihalduri, kohtu ja järelevalveõigusliku asutuse õigustatud huvi eeldatakse.
+(2) Abieluvararegistri dokumentidega võib tutvuda ning neist väljatrükke saada õigustatud huvi olemasolu korral. Abikaasa, registreeritud elukaaslase, notari, perekonnaseisuametniku, kohtutäituri, pankrotihalduri, kohtu ja järelevalveõigusliku asutuse õigustatud huvi eeldatakse.
 
 (3) Registritoimikuga tutvumise loa annab notar. Kui notar keeldub registritoimikuga tutvumise loa andmisest, kohaldatakse notariaadiseaduse § 41.
 

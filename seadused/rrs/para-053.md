@@ -12,7 +12,7 @@
 
 (1²) Käesoleva seaduse § 25 punktis 3 nimetatud andmetele tagab volitatud töötleja juurdepääsu ka muul moel kui ainult veebikeskkonna kaudu.
 
-(1³) Käesoleva seaduse § 45 lõikes 1 nimetatud rahvastikuregistrisse kantud isiku enda, tema alaealiste laste ja eestkostetavate ning surnud abikaasa andmetele juurdepääsu tagamise täpsema korra kehtestab valdkonna eest vastutav minister määrusega.
+(1³) Käesoleva seaduse § 45 lõikes 1 nimetatud rahvastikuregistrisse kantud isiku enda, tema alaealiste laste ja eestkostetavate ning surnud abikaasa või registreeritud elukaaslase andmetele juurdepääsu tagamise täpsema korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Juurdepääs käesoleva seaduse § 45 lõikes 1 nimetatud andmetele tagatakse hiljemalt viiendal tööpäeval avalduse saamisest arvates käesoleva seaduse § 48 lõike 1 punktis 3 või 5 nimetatud viisil.
 

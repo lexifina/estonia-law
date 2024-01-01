@@ -10,7 +10,7 @@
 
 - 2) emapuhkuse õigust omava isiku emapuhkuse andmed on kantud töötamise registrisse.
 
-(4) Kui isa taotleb isa vanemahüvitist lapse sünnile eelneva perioodi eest, määratakse ja makstakse isa vanemahüvitis viie tööpäeva jooksul pärast lapse sündi, kui on täidetud järgmised tingimused:
+(4) Kui isa või teine vanem taotleb isa vanemahüvitist lapse sünnile eelneva perioodi eest, määratakse ja makstakse isa vanemahüvitis viie tööpäeva jooksul pärast lapse sündi, kui on täidetud järgmised tingimused:
 
 - 1) lapse sünniandmed on edastatud rahvastikuregistrisse;
 

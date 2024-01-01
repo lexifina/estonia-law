@@ -4,7 +4,7 @@
 
 - 1) mõlema abikaasa isikunimi ja isikukood;
 
-- 2) abielueelne perekonnanimi, kui abikaasa soovib taastada abielu eel viimati kantud perekonnanime või esimese abielu eel viimati kantud perekonnanime;
+- 2) abielueelne nimi, kui abikaasa taastas abielu lahutamisel perekonnanime nimeseaduse kohaselt;
 
 - 3) abielu lahutamise aeg ja koht;
 

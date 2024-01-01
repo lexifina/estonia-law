@@ -4,6 +4,6 @@ Osafondi arvel ei toetata kindlustusvõtja pensionilepingu üleandmist teisele k
 
 - 1) selle kindlustusandja, kelle kindlustusportfell üle antakse, juhatuse või nõukogu liige või audiitor;
 
-- 2) käesoleva paragrahvi punktis 1 nimetatud isiku abikaasa;
+- 2) käesoleva paragrahvi punktis 1 nimetatud isiku abikaasa või registreeritud elukaaslane;
 
-- 3) selle kindlustusandja, kelle kindlustusportfell üle antakse, emaettevõtja juhatuse või nõukogu liige või juhatuse liikme abikaasa.
+- 3) selle kindlustusandja, kelle kindlustusportfell üle antakse, emaettevõtja juhatuse või nõukogu liige või juhatuse liikme abikaasa või registreeritud elukaaslane.

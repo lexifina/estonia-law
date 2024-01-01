@@ -10,7 +10,7 @@
 
 (4) Omasteta surnu matmise või tuhastamise korraldab kohalik omavalitsus, kelle territooriumil asus omasteta surnu viimane rahvastikuregistris registreeritud elukoht.
 
-(5) Omasteks käesoleva seaduse tähenduses on surnu abikaasa, vanemad, täisealine laps, õde, vend või muu surnu lähedane isik tulenevalt tema elukorraldusest.
+(5) Omasteks käesoleva seaduse tähenduses on surnu abikaasa, registreeritud elukaaslane, vanemad, täisealine laps, õde, vend või muu surnu lähedane isik tulenevalt tema elukorraldusest.
 
 (6) Kui omasteta surnul puudub rahvastikuregistris registreeritud elukoht, on matmise või tuhastamise kohustus kohalikul omavalitsusel, kelle territooriumil asus surnu viimane elukoht.
 

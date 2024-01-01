@@ -14,6 +14,6 @@
 
 (3) Usaldusisik hindab ümberkujundamiskava koostamisel ümberkujundatavate nõuete tõendatust ja õiguspärasust ning annab hinnangu nõude kohta, mida tegelikult ei ole, mille suurus on ebaselge või mille õiguspärasust ega tõendatust ei saa hinnata.
 
-(4) Kui abikaasad on esitanud ühise maksejõuetusavalduse ja kohus on algatanud nende suhtes ühise võlgade ümberkujundamise menetluse, koostatakse abikaasade suhtes ühine ümberkujundamiskava.
+(4) Kui abikaasad või registreeritud elukaaslased on esitanud ühise maksejõuetusavalduse ja kohus on algatanud nende suhtes ühise võlgade ümberkujundamise menetluse, koostatakse abikaasade või registreeritud elukaaslaste suhtes ühine ümberkujundamiskava.
 
 (5) Usaldusisik peab ümberkujundamiskava esitamisel kasutama käesoleva seaduse § 9 lõike 1 alusel kehtestatud vormi. Ümberkujundamiskava vormi kasutamine ei ole kohustuslik füüsilisest isikust ettevõtja puhul, kes soovib ettevõtte ümberkujundamist.

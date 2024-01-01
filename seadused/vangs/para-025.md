@@ -1,6 +1,6 @@
 # § 25. Kinnipeetava pikaajalised kokkusaamised
 
-(1) Kinnipeetavale võimaldatakse pikaajalisi kokkusaamisi abikaasa, isa, ema, vanaisa, vanaema, lapse, lapselapse, lapsendaja, lapsendatu, võõras- või kasuvanema, võõras- või kasulapse, venna või õega. Pikaajalisi kokkusaamisi faktilise abikaasaga lubatakse tingimusel, et neil on ühised lapsed või vähemalt kaks aastat väldanud kooselu enne karistuse kandmise algust.
+(1) Kinnipeetavale võimaldatakse pikaajalisi kokkusaamisi abikaasa, registreeritud elukaaslase, isa, ema, vanaisa, vanaema, lapse, lapselapse, lapsendaja, lapsendatu, võõras- või kasuvanema, võõras- või kasulapse, venna või õega. Pikaajalisi kokkusaamisi faktilise abikaasaga lubatakse tingimusel, et neil on ühised lapsed või vähemalt kaks aastat väldanud kooselu enne karistuse kandmise algust.
 
 (1¹) Pikaajalise kokkusaamise loa andmisest keeldutakse, kui:
 

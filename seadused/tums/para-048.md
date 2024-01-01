@@ -58,7 +58,7 @@
 
 - 2) kulutused majutatava töötaja kohta on kuni 200 eurot kalendrikuus majutamise korral Tallinnas või Tartus ja kuni 100 eurot muudel juhtudel.
 
-(6) Tööandja tehtud erisoodustuseks loetakse ka need lõikes 4 nimetatud soodustused, mida tööandja annab lõikes 3 nimetatud isiku abikaasale, elukaaslasele või otse- või külgjoones sugulasele või mida annab tööandjaga samasse kontserni kuuluv isik. Töötajal on kohustus teatada tööandjale erisoodustuse saamisest eelmises lauses nimetatud isikult.
+(6) Tööandja tehtud erisoodustuseks loetakse ka need lõikes 4 nimetatud soodustused, mida tööandja annab lõikes 3 nimetatud isiku abikaasale, registreeritud elukaaslasele, elukaaslasele või otse- või külgjoones sugulasele või mida annab tööandjaga samasse kontserni kuuluv isik. Töötajal on kohustus teatada tööandjale erisoodustuse saamisest eelmises lauses nimetatud isikult.
 
 (7) Erisoodustuse hinna määramisel lähtutakse üldjuhul erisoodustusena antud kauba või teenuse turuhinnast. Erisoodustuse hinna määramise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
 

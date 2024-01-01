@@ -14,6 +14,8 @@
 
 - 6) abikaasade ühisvara puhul kinnistusraamatusse kantud omaniku abikaasa kohta kande tegemine;
 
+- 6¹) registreeritud elukaaslaste ühisvara puhul kinnistusraamatusse kantud omaniku registreeritud elukaaslase kohta kande tegemine;
+
 - 7) erastatava korteriomandi registriosa avamine või avalik-õigusliku reaalkoormatise seadmine;
 
 - 8) riiklikus ehitisregistris registreeritud pandi hüpoteegiks ümberregistreerimine, kui pandisumma ei muutu või väheneb;

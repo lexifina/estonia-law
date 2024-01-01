@@ -6,4 +6,4 @@
 
 (3) Võlgniku pärandvara pankroti väljakuulutamisel kaotab ümberkujundamiskava kehtivuse ja selle suhtes kohaldatakse käesoleva seaduse § 41 lõigetes 4 ja 5 sätestatut.
 
-(4) Kui võlgade ümberkujundamise menetlus algatati abikaasade ühise maksejõuetusavalduse alusel, võib menetlust üleelanud abikaasa suhtes jätkata. Kava võib vastavalt käesoleva seaduse §-s 36 sätestatule muuta.
+(4) Kui võlgade ümberkujundamise menetlus algatati abikaasade või registreeritud elukaaslaste ühise maksejõuetusavalduse alusel, võib menetlust üleelanud abikaasa või registreeritud elukaaslase suhtes jätkata. Kava võib vastavalt käesoleva seaduse §-s 36 sätestatule muuta.

@@ -1,6 +1,6 @@
 # § 63¹. Puudega lapse vanema lapsepuhkus
 
-(1) Puudega lapse emal või isal on õigus saada puudega lapse vanema lapsepuhkust üks tööpäev kuus kuni lapse 18-aastaseks saamiseni.
+(1) Puudega lapse ühel vanemal on õigus saada puudega lapse vanema lapsepuhkust üks tööpäev kuus kuni lapse 18-aastaseks saamiseni.
 
 (2) Puudega lapse vanema lapsepuhkuse päeva eest on õigus saada hüvitist ühe tööpäeva vanemahüvitise suuruses. Ühe tööpäeva vanemahüvitise suuruse arvutamisel kohaldatakse lapsendaja vanemahüvitise arvutamise kohta perehüvitiste seaduse § 39 lõikes 4 sätestatut. Arvutamiseks jagatakse isiku sotsiaalmaksuga maksustatud tulu kalendriaasta tööpäevade arvu ja arvu 12 jagatisega. Puudega lapse vanema lapsepuhkuse korduval kasutamisel hüvitist samal kalendriaastal ümber ei arvutata.
 

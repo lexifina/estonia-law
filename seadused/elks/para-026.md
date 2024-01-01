@@ -16,7 +16,7 @@
 
 (3) Käesoleva paragrahvi lõike 1 punktis 5 nimetatud õiguste kuritarvitamise ja pettusena käsitatakse muu hulgas:
 
-- 1) fiktiivse abielu sõlmimist,
+- 1) fiktiivse abielu sõlmimist või fiktiivse kooselu registreerimist,
 
 - 2) Euroopa Liidu kodaniku poolt Eestis elamisõiguse omandamist eesmärgiga võimaldada perekonnaliikmel omandada elamisõigust Eestis,
 

@@ -38,7 +38,7 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 14²) kinnistus- või registritoimikuga või abieluvararegistri dokumentidega tutvumise võimaldamine – 9,60 eurot;
 
-- 14³) kinnistus- või registriosakonna peetava registri, abieluvararegistri või pärimisregistri andmete väljatrüki kinnitamine ja väljastamine – 3,20 eurot sõltumata lehekülgede arvust;
+- 14³) kinnistus- või registriosakonna peetava registri, abieluvararegistri, rahvastikuregistri või pärimisregistri andmete väljatrüki kinnitamine ja väljastamine – 3,20 eurot sõltumata lehekülgede arvust;
 
 - 14⁴) kinnistus- või registriosakonna peetavas registris, abieluvararegistris või pärimisregistris säilitatava dokumendi väljatrüki kinnitamine ja väljastamine – 6,35 eurot sõltumata lehekülgede arvust;
 

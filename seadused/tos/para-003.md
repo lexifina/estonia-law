@@ -6,7 +6,9 @@
 
 - 2) tema abikaasa või endise abikaasa huve;
 
-- 3) isiku huve, kes on notari, tema abikaasa või endise abikaasa otsejoones sugulane või vend, õde, poolvend, poolõde või nende alaneja sugulane;
+- 2¹) tema registreeritud elukaaslase või endise registreeritud elukaaslase huve;
+
+- 3) isiku huve, kes on notari, tema abikaasa, registreeritud elukaaslase, endise abikaasa või endise registreeritud elukaaslase otsejoones sugulane või vend, õde, poolvend, poolõde või nende alaneja sugulane;
 
 - 4) isiku huve, kellega notar peab ühist bürood, kes on tema alaline asendaja või kellega tal on ühised ametiruumid;
 

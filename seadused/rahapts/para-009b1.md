@@ -38,11 +38,15 @@
 
 - 1) abikaasa või abikaasaga samaväärseks peetav isik;
 
+- 1¹) registreeritud elukaaslane;
+
 - 2) vanem;
 
 - 3) laps;
 
-- 4) lapse abikaasa või abikaasaga samaväärseks peetav isik.
+- 4) lapse abikaasa või abikaasaga samaväärseks peetav isik;
+
+- 5) lapse registreeritud elukaaslane.
 
 (8) Riikliku taustaga isiku lähedaseks kaastöötajaks peetav isik käesoleva seaduse tähenduses on füüsiline isik, kelle kohta on teada, et:
 

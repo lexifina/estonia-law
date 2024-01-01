@@ -12,4 +12,4 @@
 
 (5) Kui on alust arvata, et käesoleva paragrahvi lõikes 1 nimetatud avalduse esitamine võib osutuda pärast lapse sündi võimatuks või raskeks, võib avalduse esitada naise raseduse ajal.
 
-(6) Kui laps on sündinud kunstliku viljastamise ja embrüokaitse seaduse §-des 18 ja 21 sätestatud kunstliku viljastamise tulemusena, asendab mehe nõusolek naise kunstlikuks viljastamiseks isaduse omaksvõtu avaldust.
+(6) [Kehtetu]

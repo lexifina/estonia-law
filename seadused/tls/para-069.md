@@ -14,9 +14,9 @@
 
 (7) Õigus nõuda põhipuhkust sobival ajal on:
 
-- 1) naisel vahetult enne ja pärast emapuhkust või vahetult pärast vanemapuhkust;
+- 1) naisel vahetult enne ja pärast emapuhkust ning teisel vanemal naise emapuhkuse ajal;
 
-- 2) mehel vahetult pärast vanemapuhkust või naise emapuhkuse ajal;
+- 2) vanemal vahetult pärast vanemapuhkust;
 
 - 3) vanemal, kes kasvatab kuni seitsmeaastast last;
 

@@ -10,7 +10,9 @@
 
 - 4) surmast tingitud hooldusõiguse muudatused;
 
-- 5) abielu lõppemine.
+- 5) abielu lõppemine;
+
+- 6) kooselulepingu lõppemine.
 
 (2) Kui surnu isikuandmed ei ole kantud rahvastikuregistrisse, kantakse puuduvad andmed registrisse surnu isikut tõendava dokumendi, surmateatise või politseiasutuse tõendi alusel.
 

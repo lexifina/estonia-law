@@ -6,4 +6,4 @@
 
 (3) Kui võlgniku suhtes on esitatud mitu maksejõuetusavaldust, liidetakse need ühte menetlusse ja need vaatab läbi kohus, kellele maksejõuetusavaldus kõigepealt esitati.
 
-(4) Abikaasade ühine maksejõuetusavaldus esitatakse abikaasade ühise elukoha järgsele maakohtule. Kui abikaasadel puudub ühine elukoht, esitatakse avaldus ühe abikaasa elukoha või ettevõtte asukoha järgsele maakohtule abikaasade valikul.
+(4) Abikaasade või registreeritud elukaaslaste ühine maksejõuetusavaldus esitatakse abikaasade või registreeritud elukaaslaste ühise elukoha järgsele maakohtule. Kui abikaasadel või registreeritud elukaaslastel puudub ühine elukoht, esitatakse avaldus ühe abikaasa või registreeritud elukaaslase elukoha või ettevõtte asukoha järgsele maakohtule abikaasade või registreeritud elukaaslaste valikul.

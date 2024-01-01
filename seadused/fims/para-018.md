@@ -20,7 +20,7 @@
 
 (5) Kohus võib jätta avalduse läbi vaatamata, kui ilmneb mõni alus, mille esinemisel ei oleks pidanud avaldust menetlusse võtma.
 
-(6) Kui abikaasad on esitanud ühise maksejõuetusavalduse, teeb kohus nende suhtes käesoleva paragrahvi lõikes 2 nimetatud menetluslikud otsustused eraldi. Kohus võib algatada abikaasade suhtes ühise võlgade ümberkujundamise menetluse.
+(6) Kui abikaasad või registreeritud elukaaslased on esitanud ühise maksejõuetusavalduse, teeb kohus mõlema suhtes käesoleva paragrahvi lõikes 2 nimetatud menetlusliku otsustuse eraldi. Kohus võib algatada abikaasade või registreeritud elukaaslaste suhtes ühise võlgade ümberkujundamise menetluse.
 
 (7) Vajaduse korral kuulab kohus maksejõuetusavalduse läbivaatamisel ära võlgniku või tema võlausaldajate arvamuse või küsib neilt täiendavaid andmeid või dokumente. Kohus võib ka teistelt isikutelt ja asutustelt, sealhulgas krediidiasutustelt, nõuda teavet võlgniku ja temaga koos elavate perekonnaliikmete majandusliku seisundi või maksevõime kohta.
 

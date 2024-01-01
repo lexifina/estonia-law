@@ -1,6 +1,6 @@
 # § 38. Hüvitis abipolitseiniku hukkumise, surma ja töövõime vähenemise korral
 
-(1) Kui abipolitseinik hukkub või sureb abipolitseiniku ülesande täitmisega seotud õnnetusjuhtumi või tema vastu toimepandud ründe või tema poolt süüteo tõkestamise või ohu tõrjumise tagajärjel, makstakse tema lapsele, vanemale, lesele või abieluga sarnanevas suhtes olevale elukaaslasele ning perekonnaseaduse tähenduses tema ülalpidamisel olnud teisele isikule ühekordset hüvitist.
+(1) Kui abipolitseinik hukkub või sureb abipolitseiniku ülesande täitmisega seotud õnnetusjuhtumi või tema vastu toimepandud ründe või tema poolt süüteo tõkestamise või ohu tõrjumise tagajärjel, makstakse tema lapsele, vanemale, lesele, registreeritud elukaaslasele, kellega sõlmitud kooseluleping on lõppenud surma tõttu, või abieluga sarnanevas suhtes olevale elukaaslasele ning perekonnaseaduse tähenduses tema ülalpidamisel olnud teisele isikule ühekordset hüvitist.
 
 (2) Kui abipolitseinikul tuvastatakse abipolitseiniku ülesande täitmisega seotud õnnetusjuhtumi või tema vastu toimepandud ründe või tema poolt süüteo tõkestamise või ohu tõrjumise tagajärjel saadud vigastuse või tekkinud haiguse tõttu osaline või puuduv töövõime või ajutine töövõime kaotus, millega ei kaasnenud osalist või puuduvat töövõimet, makstakse talle hüvitist.
 

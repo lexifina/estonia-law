@@ -2,7 +2,9 @@
 
 (1) Isal on õigus saada isapuhkust 30 kalendripäeva ulatuses ühes osas või osade kaupa ajavahemikul 30 päeva enne arsti või ämmaemanda määratud eeldatavat lapse sünnikuupäeva kuni lapse kolmeaastaseks saamiseni. Tööandjal on õigus keelduda isapuhkuse andmisest lühema kui seitsme kalendripäeva pikkuse osana.
 
-(2) Kui lapse isa on surnud, ei täida perekonnaseadusest tulenevat kohustust last kasvatada ja tema eest hoolitseda või esitab Sotsiaalkindlustusametile kirjaliku teate isa vanemahüvitisest loobumise kohta, on isapuhkuse saamise õigus ema abikaasal või registreeritud elukaaslasel.
+(1¹) Kui lapsel on samast soost vanemad, on isapuhkuse saamise õigus lapse ühel vanemal, kellel ei ole selle lapsega seoses õigust käesoleva seaduse §-s 59 sätestatud emapuhkusele.
+
+(2) Kui lapse sünniaktis või rahvastikuregistrisse kantud perekonnaseisuandmetes puuduvad andmed isa või teise vanema kohta, samuti juhul, kui lapse isa või teine vanem on surnud, ei täida perekonnaseadusest tulenevat kohustust last kasvatada ja tema eest hoolitseda või esitab Sotsiaalkindlustusametile kirjaliku teate isa vanemahüvitisest loobumise kohta, on isapuhkuse saamise õigus ema abikaasal või registreeritud elukaaslasel.
 
 (3) Isapuhkuse hüvitise taotlemisele, määramisele, maksmisele ja tagasinõudmisele ning sellest teavitamisele kohaldatakse perehüvitiste seaduses isa vanemahüvitise kohta sätestatut.
 

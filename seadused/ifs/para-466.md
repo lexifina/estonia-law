@@ -20,6 +20,6 @@
 
 - 5) juriidilisest isikust investori juht, siseauditi üksuse juht ja töötaja.
 
-(3) Käesoleva paragrahvi lõike 2 tähenduses loetakse sugulaseks abikaasat, faktilist abikaasat, ülenejat ja alanejat sugulast, lapsendajat ja lapsendatut, õde ja venda.
+(3) Käesoleva paragrahvi lõike 2 tähenduses loetakse sugulaseks abikaasat, registreeritud elukaaslast, faktilist abikaasat, ülenejat ja alanejat sugulast, lapsendajat ja lapsendatut, õde ja venda.
 
 (4) Teabe ja selgituse andmiseks kohustatud isik võib keelduda Finantsinspektsioonile teabe või selgituse andmisest kriminaalmenetluse seadustiku §-s 71 või 73 sätestatud alustel.

@@ -4,7 +4,7 @@
 
 (2) Perekonnaseisuametnik teeb abielukande rahvastikuregistris abielu sõlmimise päeval või hiljemalt sellele järgneval tööpäeval. Pärast kande tegemist kannab perekonnaseisuametnik abielukande eeltäidetud väljatrükile kande numbri ja kuupäeva, oma nime ning allkirja. Eelmises lauses nimetatud kande väljatrükk loetakse käesoleva seaduse § 7 lõikes 10 sätestatud väljatrükiks.
 
-(3) Kui perekonnaseisuametnikule esitatud abiellumisavalduse kohaselt on abikaasade valitud varasuhteks vara juurdekasvu tasaarvestus või varalahusus, kannab perekonnaseisuametnik varasuhte andmed hiljemalt abielu sõlmimise päevale järgneval tööpäeval rahvastikuregistri vahendusel abieluvararegistrisse.
+(3) Kui perekonnaseisuametnikule esitatud abiellumisavalduse kohaselt on abikaasade valitud varasuhteks vara juurdekasvu tasaarvestus või varalahusus või abikaasad jätkavad kooselulepingus kokkulepitud varasuhet, kannab perekonnaseisuametnik varasuhte andmed hiljemalt abielu sõlmimise päevale järgneval tööpäeval rahvastikuregistri vahendusel abieluvararegistrisse.
 
 (4) Abielu registreerimisel kantakse rahvastikuregistrisse järgmised andmed:
 
@@ -28,7 +28,7 @@
 
 (7) Vaimulik edastab kolme tööpäeva jooksul pärast abielu sõlmimise kinnitamist abiellunute allkirjastatud paberil abielukande ning käesoleva seaduse § 37 lõikes 2 nimetatud abiellumisavalduse koguduse asukohajärgsele maakonnakeskuse kohaliku omavalitsuse üksusele. Maakonnakeskuse kohaliku omavalitsuse üksus võtab paberil abielukande andmed andmehõivega rahvastikuregistrisse üle hiljemalt abielukande saamisele järgneval tööpäeval. Seejärel kannab maakonnakeskuse kohaliku omavalitsuse üksuse perekonnaseisuametnik vaimuliku koostatud paberil abielukandele andmehõivekande numbri ja kuupäeva, oma nime ning allkirja. Andmehõivekandele lisatakse viide vaimuliku koostatud abielukandele.
 
-(7¹) Kui vaimulikule esitatud abiellumisavalduse kohaselt on abikaasade valitud varasuhteks vara juurdekasvu tasaarvestus või varalahusus, kannab perekonnaseisuametnik varasuhte andmed hiljemalt käesoleva paragrahvi lõikes 7 nimetatud andmehõivekande tegemise päevale järgneval tööpäeval rahvastikuregistri vahendusel abieluvararegistrisse.
+(7¹) Kui vaimulikule esitatud abiellumisavalduse kohaselt on abikaasade valitud varasuhteks vara juurdekasvu tasaarvestus või varalahusus või abikaasad jätkavad kooselulepingus kokkulepitud varasuhet, kannab perekonnaseisuametnik varasuhte andmed hiljemalt käesoleva paragrahvi lõikes 7 nimetatud andmehõivekande tegemise päevale järgneval tööpäeval rahvastikuregistri vahendusel abieluvararegistrisse.
 
 (8) Abielu sõlmimise avalduste, abielukannete ja abielutõendite plangid väljastab vaimulikule koguduse asukohajärgne maakonnakeskuse kohaliku omavalitsuse üksus, kes juhendab vaimulikke abielu sõlmimisega seotud dokumentide täitmise küsimustes.
 

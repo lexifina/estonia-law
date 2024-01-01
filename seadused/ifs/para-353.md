@@ -24,7 +24,7 @@
 
 - 4) tehing tehti isiku arvel, kellel on tegevisikuga selline lepinguline õigussuhe, kus tegevisikul on tehingu tegemise tulemusega seoses muud olulised huvid kui kauplemise eest saadav teenus- või vahendustasu.
 
-(5) Tegevisiku lähedane käesolevas paragrahvi tähenduses on tema abikaasa, ülalpeetav laps või kasulaps ja isik, kellel on tehingu tegemise päevaks olnud tegevisikuga ühine majapidamine vähemalt ühe aasta jooksul.
+(5) Tegevisiku lähedane käesolevas paragrahvi tähenduses on tema abikaasa, registreeritud elukaaslane, ülalpeetav laps või kasulaps ja isik, kellel on tehingu tegemise päevaks olnud tegevisikuga ühine majapidamine vähemalt ühe aasta jooksul.
 
 (6) Käesolevas paragrahvis nimetatud korda ja meetmeid ei kohaldata isiklike tehingute puhul, mis on tehtud:
 

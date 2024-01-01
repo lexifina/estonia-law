@@ -4,7 +4,7 @@
 
 - 1) mõlema abielluja sündi tõendav dokument;
 
-- 2) teise või järgmise abielu korral dokument selle kohta, et eelmine abielu on lõppenud või kehtetuks tunnistatud;
+- 2) teise või järgmise abielu või kooselu korral dokument selle kohta, et eelmine abielu või kooselu on lõppenud või kehtetuks tunnistatud;
 
 - 3) kohtumäärus alaealise abielluja teovõime laiendamise kohta;
 

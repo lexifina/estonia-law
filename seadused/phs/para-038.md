@@ -1,6 +1,6 @@
 # § 38. Lapsendaja vanemahüvitis
 
-(1) Lapsendaja vanemahüvitise saamise õigus on ühel lapsendajal, kes lapsendab lapse perekonnaseaduse 11. peatükis sätestatud korras, või hoolduspere vanemal, kui ta ei ole selle lapse bioloogilise vanema abikaasa.
+(1) Lapsendaja vanemahüvitise saamise õigus on ühel lapsendajal, kes lapsendab lapse perekonnaseaduse 11. peatükis sätestatud korras, või hoolduspere vanemal, kui ta ei ole selle lapse bioloogilise vanema abikaasa või registreeritud elukaaslane.
 
 (2) Lapsendaja vanemahüvitisele on õigus käesoleva paragrahvi lõikes 1 nimetatud isikul, kellel on õigus saada ajutise töövõimetuse hüvitist ravikindlustuse seaduse alusel.
 

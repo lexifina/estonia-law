@@ -14,7 +14,7 @@
 
 - 3) [Kehtetu]
 
-- 4) kas abiellujad soovivad, et nendevahelistele varalistele suhetele kohaldatakse perekonnaseadusest tulenevat varaühisuse, vara juurdekasvu tasaarvestuse või varalahususe regulatsiooni;
+- 4) kas abiellujad soovivad, et nendevahelistele varalistele suhetele kohaldatakse perekonnaseadusest tulenevat varaühisuse, vara juurdekasvu tasaarvestuse või varalahususe regulatsiooni, või kui abiellujatel on Eestis sõlmitud kehtiv kooseluleping ning nad sõlmivad omavahel abielu kooseluseaduse § 24 kohaselt, märgitakse abiellumisavalduses, et jätkatakse kooselulepingus kokkulepitud varasuhet;
 
 - 5) mitmendat abielu sõlmitakse.
 
@@ -28,7 +28,7 @@
 
 (3) [Kehtetu]
 
-(4) Käesoleva paragrahvi lõike 2 punktis 4 nimetatud valiku tegemisel selgitab perekonnaseisuametnik abiellujatele varaühisuse, vara juurdekasvu tasaarvestuse ja varalahususe varasuhte õiguslikku olemust ning asjaolu, et kui abiellujad oma valikut ei avalda, loetakse nende poolt valituks varaühisuse regulatsioon. Kui abiellujad esitavad digitaalallkirjaga kinnitatud abiellumisavalduse, esitatakse selgitused kirjalikult turvalises veebikeskkonnas, kus abiellujad peavad kinnitama, et on saanud selgitustest aru.
+(4) Perekonnaseisuametnik selgitab abiellujatele käesoleva seaduse § 37 lõike 2 punktis 4 nimetatud valiku tegemisel varasuhete õiguslikku olemust ning varasuhte valimata jätmise tagajärgi. Abiellujatele, kellel on Eestis sõlmitud kehtiv kooseluleping ning kes sõlmivad omavahel abielu kooseluseaduse § 24 kohaselt, selgitab perekonnaseisuametnik kooselulepingus kokkulepitud varasuhte jätkumisega seonduvat, samuti varasuhte muutmise võimalusi.
 
 (5) Abielluda soovijad võivad käesoleva paragrahvi lõike 2 punktis 4 nimetatud eelistust kuni abielu sõlmimiseni muuta, esitades isiklikult kirjaliku ühise avalduse eelistuse muutmiseks perekonnaseisuametnikule, kellele esitati abiellumisavaldus. Nimetatud muudatused on abiellumisavalduse lahutamatu osa. Õigusliku tähendusega on ajaliselt kõige hilisem varasuhte valik.
 

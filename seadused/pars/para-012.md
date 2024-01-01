@@ -6,4 +6,4 @@
 
 (3) Kolmanda järjekorra pärijad pärivad, kui esimese ja teise järjekorra pärijaid ei ole.
 
-(4) Sugulaste seadusjärgse pärimise kohta käivaid sätteid kohaldatakse, arvestades käesoleva seaduse §-s 16 sätestatud pärandaja üleelanud abikaasa õigust pärandile.
+(4) Sugulaste seadusjärgse pärimise kohta käivaid sätteid kohaldatakse, arvestades käesoleva seaduse §-s 16 sätestatud pärandaja üleelanud abikaasa või registreeritud elukaaslase õigust pärandile.

@@ -4,7 +4,7 @@
 
 (2) Liikmesuse loovutamise tehing peab olema notariaalselt tõestatud.
 
-(3) Abikaasade ühisvara hulka kuuluva liikmesuse loovutamiseks on vajalik abikaasa nõusolek. Nõusoleku puudumisel on loovutamise tehing tühine.
+(3) Abikaasade või registreeritud elukaaslaste ühisvara hulka kuuluva liikmesuse loovutamiseks on vajalik abikaasa või registreeritud elukaaslase nõusolek. Nõusoleku puudumise korral on loovutamise tehing tühine.
 
 (4) Loovutamistehingu tõestamise korral saadab notar alates tehingu tõestamisest kahe tööpäeva jooksul äriregistri pidajale ning hooneühistu juhatusele käesoleva seaduse § 6 lõikes 3 sätestatud andmete muudatused. Andmete edastamise korra kehtestab valdkonna eest vastutav minister.
 

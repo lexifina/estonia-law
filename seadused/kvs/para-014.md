@@ -26,7 +26,7 @@
 
 - 2) deklarandi isikukood ja elukoha aadress;
 
-- 3) deklarandiga abielus oleva isiku ning deklarandi vanema ja alaneja sugulase ning isiku, keda seob deklarandiga ühine majapidamine, nimi ja isikukood või sünniaeg, samuti suhe deklarandiga.
+- 3) deklarandiga abielus või registreeritud kooselus oleva isiku ning deklarandi vanema ja alaneja sugulase ning isiku, keda seob deklarandiga ühine majapidamine, nimi ja isikukood või sünniaeg, samuti suhe deklarandiga.
 
 (7) Deklaratsioon peab sisaldama andmeid:
 
@@ -34,4 +34,4 @@
 
 - 2) muu asjaolu kohta, mis deklarandile teadaolevalt võib kaasa tuua ametikohustuse rikkumise, välistada deklarandi erapooletuse ja objektiivsuse või tuua kaasa korruptsiooniohu, tingimusel et nende andmete kogumine ei riku deklarandi õigusi.
 
-(8) Ühises omandis olevad asjad, õigused ja kohustused deklareeritakse, näidates võimaluse korral ära ametiisiku osa ühisest omandist. Kui ametiisik on sõlminud abieluvaralepingu, lisatakse selle identifitseerimise andmed deklaratsioonile.
+(8) Ühises omandis olevad asjad, õigused ja kohustused deklareeritakse, näidates võimaluse korral ära ametiisiku osa ühisest omandist. Kui ametiisik on sõlminud abieluvaralepingu või kooselulepingu, lisatakse selle identifitseerimise andmed deklaratsioonile.

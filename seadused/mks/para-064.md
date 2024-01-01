@@ -10,7 +10,7 @@
 
 - 4) audiitoril ja audiitori kutsetegevusega seotud isikul vastavalt audiitortegevuse seaduses sätestatule;
 
-- 5) maksukohustuslase abikaasal, otsejoones sugulasel, õel või vennal, õe või venna alanejal sugulasel, abikaasa otsejoones sugulasel, abikaasa õel või vennal, välja arvatud juhul, kui ta peab antud asjas teavet andma ja dokumente esitama seoses enda maksukohustusega;
+- 5) maksukohustuslase abikaasal, registreeritud elukaaslasel, otsejoones sugulasel, õel või vennal, õe või venna alanejal sugulasel, abikaasa või registreeritud elukaaslase otsejoones sugulasel, õel või vennal, välja arvatud juhul, kui ta peab antud asjas teavet andma ja dokumente esitama seoses enda maksukohustusega;
 
 - 6) isikul küsimustes, millele vastamine tähendaks enda või käesoleva lõike punktis 5 nimetatud isiku õigusrikkumises süüditunnistamist;
 

@@ -10,6 +10,6 @@
 
 (5) Määratud üleminekutoetuse toetusõigust ei saa võõrandada väiksemas mahus kui üks ühik, välja arvatud juhul, kui PRIA on määranud üleminekutoetuse toetusõiguse, mille suurus on ühiku murdosa.
 
-(6) Isik, kes on omandanud üleminekutoetuse toetusõiguse võõrandamise teel, ei saa seda võõrandada, välja arvatud otsejoones ülenejale ja alanejale sugulasele ning külgjoones sugulasele ja abikaasale, kui põllumajandusettevõte antakse üle samale isikule.
+(6) Isik, kes on omandanud üleminekutoetuse toetusõiguse võõrandamise teel, ei saa seda võõrandada, välja arvatud otsejoones ülenejale ja alanejale sugulasele ning külgjoones sugulasele, abikaasale või registreeritud elukaaslasele, kui põllumajandusettevõte antakse üle samale isikule.
 
 (7) Kui üleminekutoetuse toetusõiguse aluseks olev põllumajandusmaa või -loom oli muul õiguslikul alusel kui omandiõigus selle isiku kasutuses, kellele üleminekutoetuse toetusõigus määrati, siis kasutusõiguse lõppedes ei lähe toetusõigus üle põllumajandusmaa või -looma omanikule.

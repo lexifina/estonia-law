@@ -1,6 +1,6 @@
 # § 61. Lapsendajapuhkus
 
-(1) Lapsendajapuhkusele on õigus lapsendajal, kes lapsendab lapse perekonnaseaduse 11. peatükis sätestatud tingimustel ja korras ning kes ei ole selle lapse bioloogilise vanema abikaasa. Lapsendajapuhkuse hüvitise taotlemisele, määramisele, maksmisele ja tagasinõudmisele ning sellest teavitamisele kohaldatakse perehüvitiste seaduses lapsendaja vanemahüvitise kohta sätestatut.
+(1) Lapsendajapuhkusele on õigus lapsendajal, kes lapsendab lapse perekonnaseaduse 11. peatükis sätestatud tingimustel ja korras ning kes ei ole selle lapse bioloogilise vanema abikaasa või registreeritud elukaaslane. Lapsendajapuhkuse hüvitise taotlemisele, määramisele, maksmisele ja tagasinõudmisele ning sellest teavitamisele kohaldatakse perehüvitiste seaduses lapsendaja vanemahüvitise kohta sätestatut.
 
 (2) Lapsendajal on õigus saada lapsendajapuhkust kokku kuni 70 kalendripäeva ühes osas või osade kaupa kuue kuu jooksul lapsendamise kohtuotsuse jõustumise päevast arvates. Tööandjal on õigus keelduda lapsendajapuhkuse andmisest lühema kui seitsme kalendripäeva pikkuse osana.
 

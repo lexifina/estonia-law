@@ -10,6 +10,6 @@
 
 (4) Pärimismenetluse algataja või muu pärandvara suhtes õigusi omava isiku notariaalselt tõestatud avalduse alusel võib notar lisaks käesoleva paragrahvi lõikes 2 ja 3 sätestatule teha järelepärimisi ka muudele isikutele.
 
-(4¹) Kui pärandaja oli pärandi avanemise ajal abielus ja abikaasade varalise suhte liigiks oli ühisvarasuhe, esitab notar käesoleva paragrahvi lõigetes 2–4 sätestatud päringud ja järelepärimised ka pärandaja üleelanud abikaasa õiguste ja kohustuste kohta.
+(4¹) Kui pärandaja oli pärandi avanemise ajal abielus või registreeritud kooselus ja abikaasade või registreeritud elukaaslaste varasuhte liik oli varaühisus, esitab notar käesoleva paragrahvi lõigetes 2–4 sätestatud päringud ja järelepärimised ka pärandaja üleelanud abikaasa või registreeritud elukaaslase õiguste ja kohustuste kohta.
 
 (5) Tunnistajate juuresolekul allakirjutatud testamendi õigsuse väljaselgitamiseks on notaril õigus kuulata ära käesoleva seaduse §-s 23 nimetatud tunnistajad.

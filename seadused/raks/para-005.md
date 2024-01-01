@@ -22,7 +22,7 @@
 
 (3) Kindlustatud isik, kes iseenda eest maksab sotsiaalmaksu, on füüsilisest isikust ettevõtjana äriregistrisse kantud isik ning Maksu- ja Tolliametis registreeritud notar, vandetõlk ja kohtutäitur, kes maksab sotsiaalmaksu ettevõtlusest saadavalt tulult vastavalt sotsiaalmaksuseadusele.
 
-(3¹) Kindlustatud isik, kelle eest maksab sotsiaalmaksu äriregistrisse kantud füüsilisest isikust ettevõtja, on tema abikaasa, kes on kantud töötamise registrisse füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasana maksukorralduse seaduse § 20² alusel (edaspidi füüsilisest isikust ettevõtja ettevõtte tegevuses osalev abikaasa).
+(3¹) Kindlustatud isik, kelle eest maksab sotsiaalmaksu äriregistrisse kantud füüsilisest isikust ettevõtja, on tema abikaasa või registreeritud elukaaslane, kes on kantud töötamise registrisse füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasa või registreeritud elukaaslasena maksukorralduse seaduse § 20² alusel (edaspidi füüsilisest isikust ettevõtja ettevõtte tegevuses osalev abikaasa või registreeritud elukaaslane).
 
 (4) Kindlustatud isikuga käesoleva seaduse alusel võrdsustatud isik, kelle eest ei maksta sotsiaalmaksu, on:
 
@@ -34,7 +34,7 @@
 
 - 3¹) isik, kellel on töövõimetoetuse seaduse alusel tuvastatud osaline või puuduv töövõime;
 
-- 4) kindlustatud isiku ülalpeetav abikaasa, kellel on vanaduspensionieani jäänud kuni viis aastat;
+- 4) kindlustatud isiku ülalpeetav abikaasa või registreeritud elukaaslane, kellel on vanaduspensionieani jäänud kuni viis aastat;
 
 - 5) õigusaktide alusel asutatud ja tegutsevas Eesti õppeasutuses või välisriigi samaväärses õppeasutuses põhiharidust või üldkeskharidust omandav isik, kutseõppe tasemeõppes õppiv isik ning Eesti alalisest elanikust üliõpilane, välja arvatud doktoranditoetust saav doktorant;
 

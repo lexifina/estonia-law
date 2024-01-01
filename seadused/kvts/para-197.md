@@ -4,7 +4,7 @@
 
 - 1) kuni 50 protsenti hüvitise summast hukkunu nimetatud füüsilisele isikule või isikutele;
 
-- 2) vähemalt 50 protsenti hüvitise summast hukkunu lastele, vanematele, lesele ja perekonnaseaduse alusel hukkunu ülalpidamisel olnud teistele isikutele.
+- 2) vähemalt 50 protsenti hüvitise summast hukkunu lastele, vanematele, lesele, registreeritud elukaaslasele, kellega sõlmitud kooseluleping on lõppenud surma tõttu, ja perekonnaseaduse alusel hukkunu ülalpidamisel olnud teistele isikutele.
 
 (2) Isiku või isikute nimetamata jätmisel makstakse kogu hüvitis käesoleva paragrahvi lõike 1 punktis 2 nimetatud isikutele. Kui kaitseväelasel või asendusteenistujal puudub käesoleva paragrahvi lõike 1 punktis 2 nimetatud isik, makstakse kogu hüvitise summa välja kaitseväelase või asendusteenistuja nimetatud isikule või isikutele.
 

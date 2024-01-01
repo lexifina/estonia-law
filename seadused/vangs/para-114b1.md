@@ -2,7 +2,7 @@
 
 (1) Vanglasse teenistusse või tööle või vanglaametniku erialale õppima (edaspidi vanglasse tööle) asuda sooviv isik esitab Justiitsministeeriumi vanglate osakonnale või vanglale isikuandmete ankeedi.
 
-(2) Isikuandmete ankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust ametikohale. Lisaks võib küsida isiku vanemate, õe, venna, lapse, abikaasa, endise abikaasa, samuti elukaaslase ees- ja perekonnanime, isikukoodi, isikukoodi puudumise korral sünniaega ja -kohta, ning kontaktandmeid.
+(2) Isikuandmete ankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust ametikohale. Lisaks võib küsida isiku vanemate, õe, venna, lapse, abikaasa, endise abikaasa, registreeritud elukaaslase, endise registreeritud elukaaslase, samuti elukaaslase ees- ja perekonnanime, isikukoodi, isikukoodi puudumise korral sünniaega ja -kohta, ning kontaktandmeid.
 
 (3) Vanglasse tööle asuda sooviva isiku isikuandmete ankeedi vormi kehtestab ja andmete kontrollimise õigust omavad ametnikud määrab valdkonna eest vastutav minister.
 

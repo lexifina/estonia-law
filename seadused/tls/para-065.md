@@ -4,4 +4,4 @@
 
 (2) Lapse tegelikul hooldajal on õigus saada käesoleva seaduse §-s 62 ettenähtud vanemapuhkust.
 
-(3) Vanema abikaasal on õigus saada lapsepuhkust ja puudega lapse vanema lapsepuhkust, kui lapse üks vanem on surnud või ei täida perekonnaseadusest tulenevat kohustust last kasvatada ja tema eest hoolitseda või esitab Sotsiaalkindlustusametile kirjaliku teate lapsepuhkusest loobumise kohta. Vanema abikaasal on õigus saada lapsepuhkust kasutamata päevade ulatuses.
+(3) Vanema abikaasal või registreeritud elukaaslasel on õigus saada lapsepuhkust või puudega lapse vanema lapsepuhkust, kui lapse üks vanem on surnud või ei täida perekonnaseadusest tulenevat kohustust last kasvatada ja tema eest hoolitseda või esitab Sotsiaalkindlustusametile kirjaliku teate lapsepuhkusest loobumise kohta. Vanema abikaasal või registreeritud elukaaslasel on õigus saada lapsepuhkust kasutamata päevade ulatuses.

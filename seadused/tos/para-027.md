@@ -8,7 +8,9 @@ Tunnistajana ei tohi kaasata isikut, kes:
 
 - 3) on notariga abielus;
 
-- 4) on notari või tema abikaasa otsejoones sugulane, vend või õde, poolvend või poolõde;
+- 3¹) on notariga registreeritud kooselus;
+
+- 4) on notari või tema abikaasa või registreeritud elukaaslase otsejoones sugulane, vend või õde, poolvend või poolõde;
 
 - 5) on notaribüroo töötaja;
 

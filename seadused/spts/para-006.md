@@ -1,6 +1,6 @@
 # § 6. Surnu omaste ja tema seadusliku esindaja teavitamine
 
-(1) Omasteks käesoleva seaduse tähenduses loetakse surnud isiku abikaasat, vanemaid, lapsi, õdesid ja vendi. Omasteks võib lugeda ka muid surnud isiku lähedasi isikuid tulenevalt surnud isiku elukorraldusest.
+(1) Omasteks käesoleva seaduse tähenduses loetakse surnud isiku abikaasat, registreeritud elukaaslast, vanemaid, lapsi, õdesid ja vendi. Omasteks võib lugeda ka muid surnud isiku lähedasi isikuid tulenevalt surnud isiku elukorraldusest.
 
 (2) Haiglas surnud isiku surmast teavitab tervishoiuteenuse osutaja surnu omakseid või tema seaduslikku esindajat viivitamata, kuid mitte hiljem kui 72 tunni jooksul, arvates surma fakti tuvastamisest. Kui surnu omakseid või tema seaduslikku esindajat ei ole võimalik nimetatud tähtaja jooksul teavitada, teavitatakse viivitamata surnu elukohajärgset kohalikku omavalitsust.
 

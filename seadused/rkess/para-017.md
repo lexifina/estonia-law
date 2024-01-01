@@ -6,7 +6,7 @@
 
 (3) Kui tervise infosüsteemis puuduvad andmed surnud isiku eluajal väljendatud tahte kohta või surnud isik pole muul kirjalikul viisil väljendanud oma tahet annetada pärast surma rakud, koed või elundid siirdamiseks, on rakkude, kudede ja elundite hankija kohustatud võimaluse korral välja selgitama surnud isiku eluajal väljendatud tahte järgmistelt isikutelt järgmises järjekorras:
 
-- 1) surnud isiku abikaasa või faktiline abikaasa;
+- 1) surnud isiku abikaasa, registreeritud elukaaslane või faktiline abikaasa;
 
 - 2) surnud isiku täisealine laps;
 
