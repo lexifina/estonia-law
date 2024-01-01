@@ -6,7 +6,7 @@
 
 - 2) vähemalt 19-aastaselt kindlustatud isikult talle osutatud hambaraviteenuse eest kalendriaastas ülevõetava tasu maksmise kohustuse piirmäära;
 
-- 3) vähemalt 19-aastaselt kindlustatud isikult, kellele on riikliku pensionikindlustuse seaduse alusel määratud töövõimetuspension või vanaduspension, kellel on töövõimetoetuse seaduse alusel tuvastatud osaline või puuduv töövõime, kes on töötu tööturuteenuste ja -toetuste seaduse tähenduses, kes saab sotsiaalhoolekande seaduse alusel toimetulekutoetust käesoleva seaduse § 32 alusel kehtestatud määruses sätestatud perioodil, kes on üle 63-aastane, rase või alla üheaastase lapse ema või kellel on tekkinud talle osutatud tervishoiuteenuse tagajärjel või temal diagnoositud haiguse tõttu suurenenud vajadus saada hambaraviteenust, talle osutatud hambaraviteenuse eest kalendriaastas ülevõetava tasu maksmise kohustuse kõrgendatud piirmäära;
+- 3) vähemalt 19-aastaselt kindlustatud isikult, kellele on riikliku pensionikindlustuse seaduse alusel määratud töövõimetuspension või vanaduspension, kellel on töövõimetoetuse seaduse alusel tuvastatud osaline või puuduv töövõime, kes on töötu tööturumeetmete seaduse tähenduses, kes saab sotsiaalhoolekande seaduse alusel toimetulekutoetust käesoleva seaduse § 32 alusel kehtestatud määruses sätestatud perioodil, kes on üle 63-aastane, rase või alla üheaastase lapse ema või kellel on tekkinud talle osutatud tervishoiuteenuse tagajärjel või temal diagnoositud haiguse tõttu suurenenud vajadus saada hambaraviteenust, talle osutatud hambaraviteenuse eest kalendriaastas ülevõetava tasu maksmise kohustuse kõrgendatud piirmäära;
 
 - 4) käesoleva lõike punktis 3 nimetatud tervishoiuteenuste ja diagnoositud haiguste loetelu;
 

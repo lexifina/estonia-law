@@ -14,7 +14,7 @@
 
 (7) Tervishoiuteenuse osutaja esitab registrisse registri vastutava töötleja kehtestatud korras andmed tema registreeritud liiklusõnnetuse kohta.
 
-(7¹) Kindlustusandjal on õigus saada töövõime hindamise ja töövõimetoetuse andmekogust kindlustusandja töövõimetushüvitisega seotud täitmise kohustuse olemasolu ja ulatuse kindlakstegemiseks järgmisi andmeid:
+(7¹) Kindlustusandjal on õigus saada töötukassa andmekogust kindlustusandja töövõimetushüvitisega seotud täitmise kohustuse olemasolu ja ulatuse kindlakstegemiseks järgmisi andmeid:
 
 - 1) töövõime hindamist ja töövõimetoetust taotleva isiku andmed;
 

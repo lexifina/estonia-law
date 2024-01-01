@@ -32,7 +32,7 @@
 
 - 7¹)
 
-- 8) tööturuteenuste ja -toetuste seaduse § 15 lõikes 2, § 16 lõikes 3, § 22 lõikes 2 ja § 23 lõikes 2 nimetatud halduslepingud;
+- 8) tööturumeetmete seaduse § 6 lõikes 9 nimetatud halduslepingud;
 
 - 9) [Kehtetu]
 

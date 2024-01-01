@@ -2,7 +2,7 @@
 
 (1) Õigus töötuskindlustushüvitisele on kindlustatul:
 
-- 1) kes on töötuna arvele võetud tööturuteenuste ja -toetuste seaduse § 6 kohaselt ja
+- 1) kes on töötuna arvele võetud tööturumeetmete seaduse § 8 kohaselt ja
 
 - 2) kellel on töötuskindlustusstaaži vähemalt 12 kuud töötuna arvelevõtmisele eelnenud 36 kuu jooksul.
 
@@ -14,9 +14,9 @@
 
 - 3) poolte kokkuleppel.
 
-(2¹) Kindlustatul ei teki õigust töötuskindlustushüvitisele tööturuteenuste ja -toetuste seaduse §-s 4² sätestatud ajutise töötamise alusel.
+(2¹) Kindlustatul ei teki õigust töötuskindlustushüvitisele tööturumeetmete seaduse §-s 11 sätestatud ajutise töötamise alusel.
 
-(3) Kindlustatul, kellele on makstud töötutoetust tööturuteenuste ja -toetuste seaduse alusel, on õigus töötuskindlustushüvitisele juhul, kui ta on pärast töötutoetuse maksmise lõpetamist töötanud, olnud avalikus teenistuses või osutanud teenust võlaõigusliku lepingu alusel, välja arvatud tööturuteenuste ja -toetuste seaduse §-s 4² nimetatud ajutine töötamine, ja ta vastab muudele käesolevas seaduses sätestatud töötuskindlustushüvitise saamise tingimustele.
+(3) Kindlustatul, kellele on makstud töötutoetust tööturumeetmete seaduse alusel, on õigus töötuskindlustushüvitisele juhul, kui ta on pärast töötutoetuse maksmise lõpetamist töötanud, olnud avalikus teenistuses või osutanud teenust võlaõigusliku lepingu alusel, välja arvatud tööturumeetmete seaduse §-s 11 nimetatud ajutine töötamine, ja ta vastab muudele käesolevas seaduses sätestatud töötuskindlustushüvitise saamise tingimustele.
 
 (4) Kindlustatul, kelle viimane töö- või teenistussuhe öeldi üles koondamise tõttu või kes ütles töölepingu üles töölepingu seaduse § 37 lõike 5 alusel ning kes vastab käesoleva paragrahvi lõikes 1 sätestatule, on õigus töötuskindlustushüvitisele:
 
@@ -24,4 +24,4 @@
 
 - 2) kui töösuhe selle tööandjaga või ametniku teenistusstaaž kestis üle kümne aasta – 60 kalendripäeva möödumisel arvates töö- või teenistussuhte lõppemisest.
 
-(5) Kindlustatul, kes kasutas käesoleva paragrahvi lõike 1 punktis 2 nimetatud 36 kuu jooksul emapuhkust, isapuhkust, lapsendajapuhkust või vanemapuhkust, pikendatakse 36-kuulist perioodi puhkusel oldud aja võrra, kui sama aja kohta puuduvad töötuskindlustuse andmekogus andmed töötuskindlustusstaaži kohta.
+(5) Kindlustatul, kes kasutas käesoleva paragrahvi lõike 1 punktis 2 nimetatud 36 kuu jooksul emapuhkust, isapuhkust, lapsendajapuhkust või vanemapuhkust, pikendatakse 36-kuulist perioodi puhkusel oldud aja võrra, kui sama aja kohta puuduvad töötukassa andmekogus andmed töötuskindlustusstaaži kohta.
