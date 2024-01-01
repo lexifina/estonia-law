@@ -1,6 +1,6 @@
 # § 3. Kindlustatu ja kindlustusandja
 
-(1) Käesoleva seaduse tähenduses on kindlustatu töötaja, ametnik, võlaõigusliku lepingu alusel teenust osutav füüsiline isik, riiklik lepitaja, valla- või linnavalitsuse liige, osavalla- või linnaosavanem, pikaajalisse välislähetusse saadetud ametnikuga kaasasolev mittetöötav abikaasa ja Eesti Vabariigi välisesinduses töötava teenistujaga kaasasolev mittetöötav abikaasa, kui nad on maksnud töötuskindlustusmakseid käesolevas seaduses sätestatud alustel ja korras.
+(1) Käesoleva seaduse tähenduses on kindlustatu töötaja, ametnik, võlaõigusliku lepingu alusel teenust osutav füüsiline isik, riiklik lepitaja, valla- või linnavalitsuse liige, osavalla- või linnaosavanem, pikaajalisse välislähetusse saadetud ametnikuga kaasasolev mittetöötav abikaasa või registreeritud elukaaslane ja Eesti Vabariigi välisesinduses töötava teenistujaga kaasasolev mittetöötav abikaasa või registreeritud elukaaslane, kui nad on maksnud töötuskindlustusmakseid käesolevas seaduses sätestatud alustel ja korras.
 
 (1¹) Töötaja, kes on tulumaksuseaduse § 13 lõikes 5 või 6 nimetatud laeva laevapere liige, on kindlustatu, kui ta on Euroopa Majanduspiirkonna lepinguriigi või Šveitsi Konföderatsiooni kodanik või nendes riikides seaduslikult elav isik või isik, kellele kohaldatakse Eesti Vabariigi sõlmitud välislepingut, mis käsitleb töötushüvitisi.
 
@@ -14,7 +14,7 @@
 
 - 4) Vabariigi President, Riigikogu liige, Vabariigi Valitsuse liige, riigikontrolör, õiguskantsler, kohtunik ja kohaliku omavalitsuse üksuse volikogu liige;
 
-- 5) jõudnud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka (edaspidi vanaduspensioniiga) või kellele on määratud sama seaduse alusel ennetähtaegne või paindlik vanaduspension;
+- 5) jõudnud riikliku pensionikindlustuse seaduse §-s 7 sätestatud või § 7¹ lõike 6 alusel kehtestatud vanaduspensioniikka (edaspidi vanaduspensioniiga) või kellele on määratud sama seaduse alusel ennetähtaegne või paindlik vanaduspension;
 
 - 6) teenuse osutaja või kauba müüja ettevõtlustulu lihtsustatud maksustamise seaduse tähenduses.
 
