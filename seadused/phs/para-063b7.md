@@ -1,6 +1,6 @@
 # § 63⁷. Lasterikka pere toetuse maksmise jätkamine ja peretoetuste maksmine pärast 2023. aasta 1. jaanuari
 
-(1) Õigus lasterikka pere toetuse maksmise jätkamisele käesoleva seaduse § 21 lõike 4 või 5 alusel on neil, kellel on õigus lasterikka pere toetusele 2023. aasta 1. jaanuari seisuga või pärast seda.
+(1) [Kehtetu]
 
 (2) Käesoleva seaduse § 21 lõike 4 või 5 alusel makstakse lasterikka pere toetus ajavahemiku eest 2023. aasta 1. jaanuarist kuni 2023. aasta 31. märtsini välja hiljemalt 2023. aasta 31. märtsiks.
 
