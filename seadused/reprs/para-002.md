@@ -28,6 +28,18 @@
 
 - 13) kes saadeti sunniviisiliselt tuumakatastroofi piirkonda katastroofi tagajärgede likvideerimiseks.
 
-(2) Represseerituks loetakse ka käesoleva paragrahvi lõikes 1 nimetatud isiku laps, kes sündis vanema asumisel või kinnipidamiskohas oleku ajal või pärast vanema vabanemist kuni ajani, mil vanemale anti luba ja reaalne võimalus Eestisse naasmiseks.
+(2) Represseerituks loetakse ka käesoleva paragrahvi lõikes 1 nimetatud isiku laps, kes sündis:
+
+- 1) vanema asumisel või kinnipidamiskohas oleku ajal;
+
+- 2) pärast vanema vabanemist kuni ajani, mil vanemale anti luba Eestisse naasmiseks;
+
+- 3) viie aasta jooksul käesoleva lõike punktis 2 nimetatud Eestisse naasmise loa saamisest alates, ilma et vanem oleks Eestisse naasnud või
+
+- 4) pärast käesoleva lõike punktis 3 nimetatud tähtaega, kui tema vanemal ei olnud võimalik mõjuval põhjusel Eestisse naasta.
+
+(2¹) Käesoleva paragrahvi lõike 2 punktides 3 ja 4 nimetatud tingimustele vastavatel isikutel on õigus taotleda represseeritu staatust tähtajatult käesoleva seaduse jõustumisest alates sõltumata sellest, kas nad on varem vastava taotluse esitanud.
+
+(2²) Käesoleva paragrahvi lõike 2 punktides 3 ja 4 nimetatud tingimustele vastavatel isikutel on käesoleva seaduse 2. peatükis sätestatud toetuse ja soodustuste saamise õigus ning 4. peatükis sätestatud pensioniõigus alates nende represseerituks tunnistamisest.
 
 (3) Represseerituks ei loeta käesoleva paragrahvi lõikes 1 või 2 kirjeldatud isikut, kes on töötanud lõikes 1 nimetatud repressioone kohaldanud asutuse koosseisus, välja arvatud alama taseme teenindava või majanduspersonali hulka kuuluvana, ning isikut, kes astus ÜK(b)P-sse enne 1954. aasta 1. jaanuari, samuti isikut, keda karistati kuriteo eest, mis oleks olnud karistatav ka Eesti Vabariigi seaduste alusel.

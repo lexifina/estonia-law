@@ -10,6 +10,6 @@
 
 - 4) represseeritud isiku puhul vahi alt, kinnipidamiskohast või asumiselt vabanemisele järgnenud aeg kuni Eestisse elama asumise õiguse andmiseni, kui isikult oli õigusvastaselt võetud õigus asuda elama Eestisse, kolmekordselt;
 
-- 5) paragrahvi 2 lõikes 2 nimetatud isiku vanema asumisel või kinnipidamiskohas oleku aeg kuni ajani, mil § 2 lõikes 2 nimetatud isikule anti luba ja reaalne võimalus Eestisse naasmiseks, kolmekordselt.
+- 5) paragrahvi 2 lõike 2 punktides 1 ja 2 nimetatud tingimustele vastava isiku vanema asumisel või kinnipidamiskohas oleku aeg kuni ajani, mil § 2 lõike 2 punktides 1 ja 2 nimetatud tingimustele vastavale isikule anti luba Eestisse naasmiseks, kolmekordselt.
 
 (2) Pensioniõiguslikku staaži arvestatakse ja tõendatakse riikliku pensionikindlustuse seaduses ja selle alusel antud õigusaktides kehtestatud korras.
