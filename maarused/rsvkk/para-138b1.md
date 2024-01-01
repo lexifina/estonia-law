@@ -19,3 +19,5 @@
 - 1) paberipurustajat kuni 30. aprillini 2026. a;
 
 - 2) Välisluureametiga kooskõlastatud salvestuskandja hävitamise seadet selle elutsükli lõpuni.
+
+(9) Vastutava üksuse infoturbejuhi ülesandeid täitev isik peab vastama § 23 lõikes 3 sätestatud nõudele hiljemalt 1. jaanuaril 2025. a.
