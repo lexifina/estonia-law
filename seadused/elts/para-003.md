@@ -64,7 +64,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 15¹) mõõtepunkt – koht, kus mõõdetakse elektripaigaldist läbivat elektrienergiat;
 
-- 15²) mikroettevõtja – äriühing, kus töötab vähem kui kümme inimest ja mille aastakäive või aastane bilansimaht ei ületa kaht miljonit eurot;
+- 15²) [Kehtetu]
 
 - 16) mõõteseade – elektrienergia arvesti ning selle juurde kuuluvad mõõtetrafod ja tariifilülitusseadmed;
 
@@ -140,7 +140,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 34) võrguühenduse kasutamine – võrguteenuste kasutamine võrguühenduse kaudu;
 
-- 34¹) väikeettevõtja – äriühing, kus töötab vähem kui 50 inimest ja mille aastakäive või aastane bilansimaht ei ületa 10 miljonit eurot;
+- 34¹) [Kehtetu]
 
 - 35) ülekandmine – elektrienergia edastamine ühendatud ülikõrgepinge- ja kõrgepingevõrgu kaudu eesmärgiga edastada elektrienergiat tarbijale või jaotusvõrguettevõtjale, välja arvatud müük;
 
