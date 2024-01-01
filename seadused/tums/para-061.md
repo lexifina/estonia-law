@@ -12,7 +12,7 @@
 
 (6) [Kehtetu]
 
-(7) Enne 2001. aasta 1. jaanuari sõlmitud investeerimisriskiga elukindlustuslepingu alusel väljamakstud summat tulumaksuga ei maksustata.
+(7) [Kehtetu]
 
 (8) [Kehtetu]
 
@@ -40,7 +40,7 @@
 
 (19) Paragrahvi 4 lõikes 1 sätestatud maksumäära kohaldatakse vastava maksustamisperioodi eest tasumisele kuuluvale tulumaksule.
 
-(20) Paragrahvis 25 sätestatud korras on residendist füüsilisel isikul õigus tulust maha arvata ka krediidiasutusega samasse kontserni mittekuuluvale Eesti residendist finantseerimisasutusele tasutud eluasemelaenu või liisingu intressid, kui leping on sõlmitud enne Eesti Euroopa Liiduga liitumise päeva. Samuti võib residendist füüsiline isik tulust maha arvata oma abikaasale, vanematele või lastele eluaseme soetamiseks võetud laenu või liisingu intressid, kui leping on sõlmitud enne 2005. aasta 1. jaanuari.
+(20) [Kehtetu]
 
 (21) [Kehtetu]
 
@@ -104,25 +104,21 @@
 
 (48) Paragrahvi 50 lõiget 1³ kohaldatakse väljamaksetele, mille aluseks olev dividend või omakapitali väljamakse on saadud alates 2016. aasta 1. novembrist.
 
-(49) Kuni 2016. aasta 31. detsembrini kehtinud § 25 lõiget 4 kohaldatakse maksumaksja suhtes, kellel oli selle kuupäeva seisuga nimetatud lõikes sätestatud õigus, kuni edasikantud intresside maha arvamise lõpuni.
+(49) [Kehtetu]
 
 (50) Tuludeklaratsiooni esitamisel 2016. aasta eest kohaldatakse kuni 2016. aasta 31. detsembrini kehtinud § 44 lõiget 2 ning § 46 lõikeid 1–6.
 
-(51) Paragrahvi 23⁴ ja § 44 lõiget 2¹ rakendatakse tagasiulatuvalt 2017. aasta 1. jaanuarist.
+(51) [Kehtetu]
 
 (52) Paragrahvi 13 lõike 3 punkti 2³, § 19 lõike 3 punktide 3¹ ja 17, § 48 lõigete 5¹, 5³, 5⁴ ja 5⁶ ning § 61 lõike 45 2017. aasta 1. augustil jõustunud redaktsiooni rakendatakse tagasiulatuvalt 2017. aasta 1. juulist.
 
-(53) Paragrahvi 50¹ alusel eelmise kolme kalendriaasta keskmise maksustatud jaotatud kasumi arvutamisel loetakse esimeseks arvesse võetavaks aastaks aasta 2018. Paragrahvi 4 lõikes 5 sätestatud määra rakendatakse:
-
-- 1) 2019. aastal ühele kolmandikule 2018. aastal jaotatud kasumist, millelt residendist äriühing on maksnud tulumaksu;
-
-- 2) 2020. aastal ühele kolmandikule 2018. ja 2019. aastal jaotatud kasumist, millelt residendist äriühing on maksnud tulumaksu.
+(53) [Kehtetu]
 
 (54) Paragrahvis 50² sätestatud tõendamise kohustus ja § 56⁵ sätestatud laenude deklareerimise kohustus rakendub alates 2017. aasta 1. juulist antud laenu suhtes, samuti sellise laenu suhtes, mille puhul on alates 2017. aasta 1. juulist laenusummat suurendatud, laenu tagastamise tähtaega pikendatud või muid olulisi tingimusi muudetud.
 
 (55) Residendist äriühing on kohustatud deklareerima lõikes 54 nimetatud laenud 2018. aasta 20. aprilliks esitatavas §-s 56⁵ nimetatud maksudeklaratsioonis.
 
-(56) Residendist krediidiasutus ja mitteresidendist krediidiasutuse Eesti filiaal on kohustatud tasuma Maksu- ja Tolliameti pangakontole §-s 47¹ nimetatud esimese avansilise makse § 4 lõikes 5 sätestatud määraga 2018. aasta teises kvartalis teenitud kasumilt 2018. aasta 10. septembriks. Paragrahvi 47¹ lõike 2 alusel ei vähendata krediidiasutuste kasumit enne 2018. aasta teist kvartalit tekkinud kahjumi võrra.
+(56) [Kehtetu]
 
 (57) Kui riikliku pensioni saaja ei saanud 2017. aastal sotsiaalmaksuga maksustatavat tulu, loetakse § 42 lõikes 1 nimetatud avaldus esitatuks Sotsiaalkindlustusametile 2018. aasta 1. jaanuaril ühe kaheteistkümnendiku § 23 lõikes 1 sätestatud summa ulatuses, välja arvatud juhul, kui isik on väljendanud soovi Sotsiaalkindlustusametile avaldust mitte esitada.
 
@@ -159,3 +155,7 @@
 - 7) Rotary Klubi Tallinn Vanalinn;
 
 - 8) MTÜ Slava Ukraini.
+
+(66¹) Valdkonna eest vastutav minister analüüsib hiljemalt 2027. aastal 2024. aasta 1. jaanuaril jõustunud käesoleva seaduse § 5 lõike 1 muudatusega kaasnevat mõju ja esitab Vabariigi Valitsusele vajaduse korral ettepaneku regulatsiooni muutmiseks.
+
+(67) Füüsilise isiku deklaratsiooni esitamisel 2023. aasta eest kohaldatakse kuni 2023. aasta 31. detsembrini kehtinud tulumaksuseadust.
