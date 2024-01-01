@@ -18,7 +18,7 @@
 
 - 2) toetuse taotleja või toetust taotleva perekonna liige on töövõimeline tööealine isik, kes ei tööta ega ole Eesti Töötukassas töötu või tööotsijana registreeritud;
 
-- 3) toetuse taotleja või toetust taotleva perekonna liige on töövõimeline tööealine isik, kes ei tööta ja on Eesti Töötukassas töötuna registreeritud, kuid on ilma mõjuva põhjuseta jätnud individuaalse tööotsimiskava täitmata või keeldunud pakutud sobivast tööst;
+- 3) toetuse taotleja või toetust taotleva perekonna liige on töövõimeline tööealine isik, kes ei tööta ja on Eesti Töötukassas töötuna arvele võetud, kuid on mõjuva põhjuseta jätnud tegevuskava täitmata või keeldunud talle pakutud sobivast tööst;
 
 - 4) toetuse taotleja või toetust taotleva perekonna liige on töövõimeline tööealine isik, kes ei tööta ja on ilma mõjuva põhjuseta keeldunud kohaliku omavalitsuse üksuse pakutud sobivast tööst;
 
@@ -34,7 +34,7 @@
 
 (5) Kohaliku omavalitsuse üksus ei või jätta toimetulekutoetust määramata käesoleva paragrahvi lõike 4 punktis 7 nimetatud põhjendusel, kui toimetulekutoetuse taotleja või tema perekonna kasutuses või omandis on ainult üks aastaringselt elamiseks kasutatav eluruum ning elamiseks, õppimiseks ja töötamiseks hädavajalikud esemed.
 
-(6) Kohaliku omavalitsuse üksus maksab arvestatud toimetulekutoetuse summa kolme tööpäeva jooksul otsuse tegemise päevast arvates vastavalt sotsiaalseadustiku üldosa seaduse § 28 lõikele 3 või posti teel või sularahas, arvestades taotleja eelnevalt väljendatud vastavasisulist soovi.
+(6) Kohaliku omavalitsuse üksus maksab arvestatud toimetulekutoetuse summa kolme tööpäeva jooksul otsuse tegemise päevast arvates vastavalt sotsiaalseadustiku üldosa seaduse §-le 28 või posti teel või sularahas, arvestades taotleja eelnevalt väljendatud vastavasisulist soovi.
 
 (7) Toimetulekutoetuse taotleja, kellele arvestatakse toimetulekutoetust eluasemekulude katmiseks, on kohustatud tagama nende tasumise.
 
