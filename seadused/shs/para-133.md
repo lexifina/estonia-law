@@ -14,7 +14,7 @@
 
 - 4) riigi tagatisel antud õppelaenu;
 
-- 5) tööturuteenuste ja -toetuste seaduse alusel või struktuuritoetuste vahenditest makstud stipendiumi ning sõidu- ja majutustoetust;
+- 5) tööturumeetmete seaduse alusel kehtestatud tööhõiveprogrammi alusel või struktuuritoetuste vahenditest makstud stipendiumi ning sõidu- ja majutustoetust;
 
 - 6) õppetoetuste ja õppelaenu seaduse alusel makstud põhitoetust, vajaduspõhist õppetoetust, vajaduspõhist eritoetust ja õppeasutuse moodustatud eritoetuse fondi vahenditest makstud toetust;
 
@@ -80,7 +80,7 @@
 
 (7¹) Eluasemekulusid võetakse toimetulekutoetuse arvestamisel arvesse selle eluaseme korral, kus toimetulekutoetuse taotleja alaliselt elab ja mis asub selle kohaliku omavalitsuse üksuse haldusterritooriumil, kust toetust taotletakse, välja arvatud käesoleva seaduse § 131 lõikes 8 nimetatud isiku puhul.
 
-(8) Üüri ei võeta toimetulekutoetuse arvestamisel arvesse, kui üürijaks ja üürnikuks on omavahel abielus olevad isikud või esimese ja teise astme alanejad ja ülenejad sugulased.
+(8) Üüri ei võeta toimetulekutoetuse arvestamisel arvesse, kui üürijaks ja üürnikuks on omavahel abielus või registreeritud kooselus olevad isikud või esimese ja teise astme alanejad ja ülenejad sugulased.
 
 (9) Maamaksukulu ei võeta toimetulekutoetuse arvestamisel arvesse, kui taotleja on maamaksu tasumisest täielikult või osaliselt vabastatud maamaksuseaduse § 11 alusel.
 
