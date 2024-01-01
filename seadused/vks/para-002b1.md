@@ -42,7 +42,7 @@
 
 - 4) kütuse puhul, mis on tarbimisse lubatud hädaolukorra seaduse § 19 lõikes 1 nimetatud vedelkütusega varustamisest tingitud eriolukorra ajal.
 
-(9) Käesoleva paragrahvi lõikes 1 nimetatud bensiini, diislikütuse ja biokütuse koguenergias peab täiustatud biokütuse osakaal olema vähemalt 0,5 protsenti. Esimese põlvkonna biokütuse koguenergia osakaalu, mis ületab 2,5 protsenti kütuse koguenergiast, käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse ei võeta.
+(9) Käesoleva paragrahvi lõikes 1 nimetatud bensiini, diislikütuse ja biokütuse koguenergias peab täiustatud biokütuse osakaal olema vähemalt 0,5 protsenti. Esimese põlvkonna biokütuse koguenergia osakaalu, mis ületab 0,5 protsenti kütuse koguenergiast, käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse ei võeta.
 
 (10) [Kehtetu]
 
