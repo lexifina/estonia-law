@@ -34,6 +34,6 @@
 
 (13) Sotsiaalkindlustusamet kohaldab käesolevas paragrahvis sätestatud sotsiaalkaitsele sotsiaalseadustiku üldosa seadust ja perehüvitiste seaduse üldsätteid.
 
-(14) Ajateenijale võib hüvitada ajateenistuses viibimise ajal tulumaksuseaduse §-s 25 nimetatud eluasemelaenu intressid.
+(14) Ajateenijale võib hüvitada ajateenistuses viibimise ajal eluasemelaenu intressid.
 
 (15) Käesoleva paragrahvi lõikes 14 sätestatud eluasemelaenu intresside hüvitise maksmise tingimused ja ulatuse ning hüvitise taotlemise ja maksmise korra kehtestab valdkonna eest vastutav minister määrusega.

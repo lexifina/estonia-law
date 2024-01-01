@@ -68,4 +68,4 @@
 
 (18) Tunnustamata püsiv tegevuskoht on majandusüksus, mida käsitab püsiva tegevuskohana peakontori jurisdiktsioon, kuid mitte tema asukoha jurisdiktsioon.
 
-(19) Maksuskeem on tehingute ahel, mille eelduseks on maksustamise ebakõla esinemine või mis on kujundatud maksustamise ebakõla tekitamiseks. Nimetatud tingimustele vastavat tehingute ahelat ei käsitata maksuskeemina, kui on mõistlik eeldada, et tehingute osalised ei pidanud ebakõlast teadlikud olema ega saanud osa maksustamise ebakõlast tulenevast maksusoodustusest.
+(19) Maksuskeem on tehing või tehingute ahel, mille eelduseks on maksustamise ebakõla esinemine või mis on kujundatud maksustamise ebakõla tekitamiseks. Nimetatud tingimustele vastavat tehingut või tehingute ahelat ei käsitata maksuskeemina, kui on mõistlik eeldada, et tehingute osalised ei pidanud ebakõlast teadlikud olema ega saanud osa maksustamise ebakõlast tulenevast maksusoodustusest.
