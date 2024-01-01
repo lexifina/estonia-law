@@ -1,8 +1,8 @@
 # § 9¹. Paindlik vanaduspension
 
-(1) Isikul on õigus vanaduspensionile kuni viis aastat enne ja mistahes ajal pärast käesoleva seaduse §-s 7 sätestatud vanaduspensioniikka jõudmist (edaspidi paindlik vanaduspension).
+(1) Isikul on õigus vanaduspensionile kuni viis aastat enne ja mistahes ajal pärast käesoleva seaduse §-s 7 sätestatud või § 7¹ lõike 6 alusel kehtestatud vanaduspensioniikka jõudmist (edaspidi paindlik vanaduspension).
 
-(2) Isikul on õigus paindlikule vanaduspensionile enne käesoleva seaduse §-s 7 sätestatud vanaduspensioniikka jõudmist järgmiselt:
+(2) Isikul on õigus paindlikule vanaduspensionile enne käesoleva seaduse §-s 7 sätestatud või § 7¹ lõike 6 alusel kehtestatud vanaduspensioniikka jõudmist järgmiselt:
 
 - 1) vähemalt 20-aastase pensionistaaži korral kuni üks aasta;
 
@@ -14,7 +14,7 @@
 
 - 5) vähemalt 40-aastase pensionistaaži korral kuni viis aastat.
 
-(3) Isikul on õigus paindlikule vanaduspensionile pärast käesoleva seaduse §-s 7 sätestatud vanaduspensioniikka jõudmist, kui tal on vähemalt 15-aastane Eestis omandatud käesoleva seaduse 8. peatükis sätestatud pensionistaaž.
+(3) Isikul on õigus paindlikule vanaduspensionile pärast käesoleva seaduse §-s 7 sätestatud või § 7¹ lõike 6 alusel kehtestatud vanaduspensioniikka jõudmist, kui tal on vähemalt 15-aastane Eestis omandatud käesoleva seaduse 8. peatükis sätestatud pensionistaaž.
 
 (4) Paindlikku vanaduspensioni ei arvutata ümber soodustingimustel vanaduspensioniks ega eriseaduse alusel määratud pensioniks.
 
