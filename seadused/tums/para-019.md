@@ -12,7 +12,7 @@
 
 - 3) seaduses või valla- või linnavolikogu määruses sätestatud toetust, välja arvatud toetus, mida makstakse seoses ettevõtlusega, töö- või teenistussuhtega või juriidilise isiku juhtimis- või kontrollorgani liikmeks olekuga, ning lõikes 4 nimetatud toetused;
 
-- 3¹) Euroopa Liidu struktuuritoetusest töötule makstavat sõidu- ja majutustoetust ning stipendiumi tööturuteenuste ja -toetuste seaduse tähenduses;
+- 3¹) tööturumeetmete seaduses sätestatud tööturuteenusel osalemise toetamise tööturumeetme raames ja Euroopa Liidu vahenditest füüsilisele isikule makstavat tööturutoetust tööturuteenusel osalemisega seotud kulude hüvitamiseks ja tööturuteenusel osalemise soodustamiseks, kui see on makstud tööturumeetmete seaduse §-s 15 sätestatud piirmääras;
 
 - 3²) Euroopa Liidu struktuuritoetusest füüsilisele isikule makstavat toetust kinnistule vee- ja kanalisatsioonitorustiku ehitamiseks või kogumismahuti paigaldamiseks;
 
@@ -44,7 +44,7 @@
 
 - 14) paragrahvi 13 lõike 3 punktis 1 nimetatud piirmääras ja korras Kaitseliidu tegevliikmele Kaitseliidu seaduse alusel makstavat välislähetuse päevaraha ning kulude hüvitist;
 
-- 15) asjaõigusseaduse rakendamise seaduse § 15⁴ alusel makstavat tehnovõrgu talumistasu ühe kolmandiku ulatuses;
+- 15) asjaõigusseaduse rakendamise seaduse § 15⁴ alusel makstavat tehnovõrgu talumistasu ühe seitsmendiku ulatuses;
 
 - 16) kaitseväeteenistuse seaduse alusel teenistusülesannete täitmise tõttu püsiva tervisekahjustuse saanud ja seetõttu tegevteenistusest vabastatud isikule makstavat täiendus- ja ümberõppekulu hüvitist;
 
