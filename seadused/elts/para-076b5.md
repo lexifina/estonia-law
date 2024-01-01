@@ -1,10 +1,10 @@
 # § 76⁵. Universaalteenuse osutamine
 
-(1) Elektrimüüja võib osutada universaalteenust. Universaalteenust osutatakse universaalteenuse tarbija nõusolekul ja temaga universaalteenuse osutamiseks sõlmitud kokkuleppe alusel. Elektrimüüjal on universaalteenuse osutamise korral kuni 2022. aasta 31. detsembrini kohustus ja pärast seda õigus sõlmida tarbijaga, kellega tal on kehtiv elektrileping ning kellele müüdud elektrienergia hind on suurem kui universaalteenuse hind, universaalteenuse osutamise leping tarbijapoolse taotluseta, andes sellest tarbijale teada vähemalt seitse päeva enne universaalteenuse osutamise lepingu jõustumist. Universaalteenuse osutamisest teavitab elektrimüüja oma veebilehel.
+(1) Elektrimüüja võib osutada universaalteenust. Universaalteenust osutatakse universaalteenuse tarbija nõusolekul ja temaga universaalteenuse osutamiseks sõlmitud kokkuleppe alusel. Elektrimüüjal on universaalteenuse osutamise korral õigus sõlmida tarbijaga, välja arvatud valla või linna ametiasutusest ja valla või linna ametiasutuse hallatavast asutusest tarbijaga, kellega tal on kehtiv elektrileping ning kellele müüdud elektrienergia hind on suurem kui universaalteenuse hind, universaalteenuse osutamise leping tarbijapoolse taotluseta, andes sellest tarbijale teada vähemalt seitse päeva enne universaalteenuse osutamise lepingu jõustumist. Universaalteenuse osutamisest teavitab elektrimüüja oma veebilehel.
 
 (2) Tarbijal on õigus keelduda universaalteenuse osutamise lepingu sõlmimisest, andes sellest elektrimüüjale teada vähemalt kaks päeva enne universaalteenuse osutamise lepingu jõustumist.
 
-(2¹) Elektrimüüjal on universaalteenuse osutamise korral õigus teha ettepanek sõlmida universaalteenuse äritarbijaga, välja arvatud valla või linna ametiasutusest ja valla või linna ametiasutuse hallatavast asutusest tarbijaga, kellega tal on kehtiv elektrileping ning kellele müüdud elektrienergia hind on suurem kui universaalteenuse hind, universaalteenuse osutamise leping, andes sellest äritarbijale teada vähemalt seitse päeva enne potentsiaalse universaalteenuse osutamise lepingu jõustumist. Universaalteenuse äritarbija peab väljendama nõusolekut universaalteenusega liitumiseks, andes sellest ettepaneku teinud elektrimüüjale teada vähemalt kaks päeva enne lepingu jõustumist.
+(2¹) [Kehtetu]
 
 (3) Elektrimüüja, kes kuulub ühte kontserni käesoleva seaduse § 76⁶ lõikes 1 nimetatud tootjaga või omab Eesti piires elektrimüügil vähemalt 50-protsendilist turuosa, on kohustatud universaalteenust osutama.
 
