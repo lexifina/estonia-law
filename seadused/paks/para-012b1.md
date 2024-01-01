@@ -12,6 +12,16 @@
 
 - 2) teavitustegevusest, andmete kogumisest ja esitamisest.
 
+(4¹) Pakendiettevõtja on kohustatud kandma käesoleva seaduse § 3 lõikes 7 nimetatud ühekordselt kasutatavate plasttoodetega seoses lisaks kulud, mis on seotud:
+
+- 1) avalikesse kogumissüsteemidesse äravisatud asjaomastest pakenditest tekkinud jäätmete kogumise, sealhulgas taristu ja selle käitamise, ning nende pakendijäätmete edasise veo ning käitlemisega;
+
+- 2) asjaomastest pakenditest tekkinud prügi koristamise ning selle edasise veo ja käitlemisega.
+
+(4²) Käesoleva paragrahvi lõikes 4¹ kirjeldatud kulud ei tohi ületada nimetatud lõikes kirjeldatud teenuste kulutõhusa osutamise kulusid. Kulud määratakse kindlaks läbipaistval viisil asjaomaste osalejate vahel. Prügikoristamise kulude korral piirdutakse avaliku sektori asutuste või nende volitatud tegevusega.
+
+(4³) Käesoleva paragrahvi lõikes 4¹ sätestatud kulude ühetaolise arvutamise metoodika ja kulude määramise korra kehtestab valdkonna eest vastutav minister määrusega.
+
 (5) Käesoleva paragrahvi lõikes 4 nimetatud kulud ei tohi ületada kulusid, mis on vajalikud kulutõhusate jäätmekäitlusteenuste osutamiseks. Kulud määratakse asjaomaste osalejate vahel kindlaks läbipaistval viisil.
 
 (6) Käesoleva paragrahvi lõike 4 punktis 1 sätestatud kulude kandmise kohustus on pakendiettevõtjal üksnes juhul, kui kulu põhjustanud toimingud on teinud tema ise, need on tehtud tema volitusel või ta on varem nende toimingute tegemisest või volituse andmisest ilma seadusliku aluseta keeldunud.
