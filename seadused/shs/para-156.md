@@ -12,11 +12,11 @@
 
 (3³) Suure hooldus- ja abivajadusega isiku puhul võib tema 18-aastaseks saamise aastal käesoleva paragrahvi lõikes 3¹ nimetatud toetust kasutada kuni kalendriaasta lõpuni.
 
-(3⁴) Riigieelarvest määratakse vastavalt riigieelarve võimalustele toetus kohaliku omavalitsuse üksustele asendus- ja järelhooldusteenuse osutamiseks ja korraldamiseks ning hooldusperede toetamiseks. Toetus jaotatakse kohaliku omavalitsuse üksuste vahel proportsionaalselt vastavalt käesoleva seaduse § 45⁵ lõike 3 punkti 1 ning § 45¹⁶ lõigete 1 ja 1¹ alusel asendus- ja järelhooldusel viibinud isikute arvule, lahutades tulemusest kohaliku omavalitsuse üksusele jooksvale aastale eelnenud aastatel samaks otstarbeks antud vahendite jäägi. Seejuures korrutatakse järelhooldusel olevate isikute arv 1,0-ga, hooldusperes asendushooldusel olevate isikute arv 2,0-ga, asenduskodus asendushooldusel olevate isikute arv 2,3-ga ja perekodus asendushooldusel olevate isikute arv 2,4-ga.
+(3⁴) [Kehtetu]
 
-(3⁵) Kohaliku omavalitsuse üksus võib kasutada käesoleva paragrahvi lõikes 3⁴ nimetatud toetust asendus- ja järelhooldusteenuse osutamiseks ja korraldamiseks ning hooldusperede toetamiseks.
+(3⁵) [Kehtetu]
 
-(3⁶) Riigieelarvest määratakse vastavalt riigieelarve võimalustele kohaliku omavalitsuse üksustele toetus isikule matuse korraldamise kulude katmise toetamiseks ja kohaliku omavalitsuse üksuse poolt matuse korraldamise kulude katmiseks. Toetusest jaotatakse 21 protsenti proportsionaalselt 19–64-aastaste isikute arvuga ning 79 protsenti 65-aastaste ja vanemate isikute arvuga, lahutades tulemusest kohaliku omavalitsuse üksusele jooksvale aastale eelnenud aastatel samaks otstarbeks antud vahendite jäägi.
+(3⁶) [Kehtetu]
 
 (3⁷) Riigieelarves määratakse riigieelarve võimalustest lähtudes kohaliku omavalitsuse üksustele toetus pikaajalist hooldust vajavatele täisealistele isikutele teenuste osutamiseks. Toetus jaotatakse kohaliku omavalitsuse üksuste vahel proportsionaalselt 65–84-aastaste ja vähemalt 85-aastaste elanike arvu alusel. Seejuures üle 85-aastaste elanike arv arvestatakse koefitsiendiga 4,8.
 
