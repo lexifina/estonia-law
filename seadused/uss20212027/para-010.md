@@ -10,4 +10,4 @@
 
 (5) Kui käesoleva paragrahvi lõikes 4 nimetatud juhul on elluviijaks või partneriks eraõiguslik juriidiline isik, võib rakendusasutus sõlmida temaga halduskoostöö seaduses sätestatud korras halduslepingu, kohaldamata selle seaduse § 5 lõikeid 2 ja 3, § 6 lõikeid 1 ja 2, § 13 ning § 14 lõikeid 1 ja 3. Sellise lepingu täitmise haldusjärelevalvet teeb rakendusasutus.
 
-(6) Tööturuteenuste ja -toetuste seaduses nimetatud tööhõiveprogrammi kehtestab Vabariigi Valitsus rakendusasutuse ettepanekul.
+(6) Tööturumeetmete seaduses nimetatud tööhõiveprogrammi kehtestab Vabariigi Valitsus rakendusasutuse ettepanekul.

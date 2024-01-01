@@ -24,6 +24,6 @@
 
 (3) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud isikul on õigus taotleda tasu maksmise kohustuse ülevõtmist, kui:
 
-- 1) isikut ei ole töötuna arvele võetud tööturuteenuste ja -toetuste seaduse alusel ja
+- 1) isikut ei ole töötuna arvele võetud tööturumeetmete seaduse alusel ja
 
-- 2) isik ei ole hõivatud tööturuteenuste ja -toetuste seaduse § 6 lõike 5 punktides 3–5¹ nimetatud tegevusega ega omanda põhi-, üldkesk-, kutse- või kõrgharidust.
+- 2) isik ei ole hõivatud tööturumeetmete seaduse § 8 lõike 4 punktides 3–9 nimetatud tegevusega ega omanda põhi-, üldkesk-, kutse- või kõrgharidust.

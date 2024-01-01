@@ -10,7 +10,7 @@
 
 - 3) töövõimetuse tuvastamise korral arstiõppe läbinud isiku arvamust isiku töövõimetuse määra kohta ja töövõimetuse tuvastamise otsuse andmeid.
 
-(3) Isikul, kellel sotsiaalse rehabilitatsiooni teenuse saamise ajal tekib õigus saada tööturuteenuste ja -toetuste seaduse § 23¹ kohast tööalase rehabilitatsiooni teenust, on õigus saada sotsiaalse rehabilitatsiooni teenust, mida ta on suunatud saama.
+(3) Isikul, kellel sotsiaalse rehabilitatsiooni teenuse saamise ajal tekib õigus saada tööturumeetmete seaduse alusel kehtestatud tööhõiveprogrammis sätestatud tööalase rehabilitatsiooni teenust, on õigus saada sotsiaalse rehabilitatsiooni teenust, mida ta on suunatud saama.
 
 (4) Sotsiaalkindlustusamet teeb käesoleva seaduse § 59 lõike 1 punktis 9 nimetatud isiku suhtes tasu maksmise kohustuse ülevõtmise otsuse ravimeeskonna hinnangu alusel.
 

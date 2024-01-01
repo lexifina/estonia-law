@@ -2,7 +2,7 @@
 
 (1) Osalise töövõimega isikule lõpetatakse toetuse maksmine enne käesoleva seaduse § 16 lõigetes 1–2 nimetatud perioodi lõppemist, kui:
 
-- 1) tema töötuna arvelolek lõpetatakse – tööturuteenuste ja -toetuste seaduse alusel töötuna arveloleku lõpetamise päevale järgnevast päevast arvates või
+- 1) tema töötuna arvelolek lõpetatakse – tööturumeetmete seaduse alusel töötuna arveloleku lõpetamise päevale järgnevast päevast arvates või
 
 - 2) ta ei vasta ühelegi käesoleva seaduse § 12 lõike 1 punktides 1–6 ja 8–14 sätestatud tingimusele – lõpetamise aluseks oleva asjaolu tekkimise päevale järgnevast päevast arvates.
 

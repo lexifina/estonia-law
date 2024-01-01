@@ -6,7 +6,7 @@
 
 3. peatükk Töövõimetoetus
 
-4. peatükk Töövõime hindamise ja töövõimetoetuse andmekogu ning andmevahetus
+4. peatükk Andmevahetus ja andmed
 
 5. peatükk Vaidluste lahendamine
 

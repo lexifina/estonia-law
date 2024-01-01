@@ -1,6 +1,6 @@
 # § 23. Töötukassa eesmärk
 
-(1) Töötukassa eesmärk on tööturupoliitika elluviimine ja töötuskindlustuse korraldamine käesolevas seaduses, tööturuteenuste ja -toetuste seaduses, töövõimetoetuse seaduses ja teistes õigusaktides sätestatud korras.
+(1) Töötukassa eesmärk on tööturupoliitika elluviimine ja töötuskindlustuse korraldamine käesolevas seaduses, tööturumeetmete seaduses, töövõimetoetuse seaduses ja teistes õigusaktides sätestatud korras.
 
 (2) Oma eesmärgi saavutamiseks täidab töötukassa järgmisi ülesandeid:
 
@@ -8,17 +8,19 @@
 
 - 2) korraldab tööturuteenuste osutamist ja osutab tööturuteenuseid;
 
-- 3) maksab tööturutoetusi;
+- 3) maksab tööturutoetusi ja töötutoetust;
 
 - 3¹) hindab töövõimet ja maksab töövõimetoetust;
 
-- 4) maksab sotsiaalmaksu sotsiaalmaksuseaduse § 2 lõike 1 punkti 8 ning § 6 lõike 1 punktide 6, 6¹ ja 7 alusel;
+- 4) maksab sotsiaalmaksu sotsiaalmaksuseaduse § 2 lõike 1 punkti 8 ning § 6 lõike 1 punktide 5–7 ja 11 alusel;
 
-- 5) peab arvestust töötute, tööotsijate, tööturuteenuste osutamise, tööturutoetuste ning käesoleva seaduse alusel kindlustatute ja hüvitiste maksmise üle;
+- 5) peab arvestust töötute, tööturuteenuse osutamise, tööturutoetuste ja töötutoetuse maksmise, töövõime hindamise ja töövõimetoetuse maksmise ning käesoleva seaduse alusel kindlustatute ja hüvitiste maksmise üle;
 
-- 6) koostöös Majandus- ja Kommunikatsiooniministeeriumiga analüüsib rakendatavate tööturumeetmete mõju ja tulemuslikkust;
+- 6) analüüsib tööturu olukorda ning töötukassa tegevuse, sealhulgas töötuskindlustuse ja rakendatavate tööturumeetmete ning töövõime hindamise ja töövõimetoetuse mõju ja tulemuslikkust;
 
-- 7) osaleb töötuskindlustuse ja tööturumeetmete planeerimisel ning avaldab arvamust töötuskindlustuse ja tööturuteenuste ja -toetustega seotud õigusaktide eelnõude kohta;
+- 7) osaleb töötuskindlustuse, tööturumeetmete ja töötutoetuse ning töövõime hindamise ja töövõimetoetuse planeerimisel ning avaldab arvamust töötuskindlustusega, tööturuteenuste ja -toetustega, töötutoetusega ning töövõime hindamise ja töövõimetoetusega seotud õigusaktide eelnõude kohta;
+
+- 7¹) kontrollib töötukassa rahastatavate tööturumeetmete kvaliteeti;
 
 - 8) teeb koostööd Euroopa Liidu liikmesriikide ja välisriikide töötuskindlustus- ja tööturuasutustega ning täidab oma pädevuse piires välislepingutest ning Euroopa Liidu õigusest ja rahvusvahelisest õigusest tulenevaid ülesandeid töötuskindlustuse ja tööturu valdkondades;
 
@@ -28,6 +30,6 @@
 
 (2¹) Käesoleva paragrahvi lõike 2 punktis 8¹ nimetatud EURESe võrgustiku liikmeks ja partneriks vastuvõtmise ning koostöö tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Töötukassal on oma eesmärgi saavutamiseks õigus saada vajalikke andmeid kõikidelt riigi- ja kohaliku omavalitsuse asutustelt ja nende peetavatest andmekogudest ning kindlustatutelt, tööandjatelt, tööotsijatelt, töötutelt ja hüvitise taotlejatelt, kui andmete saamist ei ole piiratud seadusega.
+(3) Töötukassal on oma eesmärgi saavutamiseks ja ülesannete täitmiseks vajalikke andmeid õigus saada kõikidelt riigi- ja kohaliku omavalitsuse üksuse asutustelt ja nende peetavatest andmekogudest ning kindlustatutelt, tööandjatelt, töötutelt, tööturumeetmete ja hüvitise taotlejatelt, samuti teistelt isikutelt, kui andmete saamist ei ole piiratud seadusega.
 
 (4) Töötukassal on oma eesmärgi saavutamiseks ja seaduses sätestatud ülesannete täitmiseks õigus anda haldusakte automatiseeritult isiku vahetu sekkumiseta, kui see on võimalik arvestades haldusakti andmise asjaolusid ja sisu.
