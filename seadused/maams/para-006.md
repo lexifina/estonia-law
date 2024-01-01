@@ -1,3 +1,3 @@
 # § 6. Maksu laekumine
 
-Maamaks laekub omavalitsusüksuse eelarvesse.
+Maamaks laekub maa asukohajärgse kohaliku omavalitsuse üksuse eelarvesse.
