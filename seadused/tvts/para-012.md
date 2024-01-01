@@ -12,9 +12,9 @@
 
 - 5) on registreeritud füüsilisest isikust ettevõtjana;
 
-- 6) on kantud maksukohustuslaste registrisse füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasana;
+- 6) on kantud maksukohustuslaste registrisse füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasana või registreeritud elukaaslasena;
 
-- 7) on tööturuteenuste ja -toetuste seaduse kohaselt töötuna arvele võetud ja täidab tööturuteenuste ja -toetuste seaduses sätestatud töötule pandud kohustusi;
+- 7) on tööturumeetmete seaduse kohaselt töötuna arvele võetud ja täidab tööturumeetmete seaduses sätestatud töötule pandud kohustusi;
 
 - 8) omandab põhi-, kesk-, kutse- või kõrgharidust;
 
@@ -36,7 +36,7 @@
 
 (3¹) Osalise töövõimega isikul, kes pärast põhi-, kesk-, kutse- või kõrghariduse omandamist kavatseb jätkata hariduse omandamist samal või muul haridustasemel või kõrgharidusastmel, on õigus töövõimetoetusele käesoleva paragrahvi lõike 1 tingimusi täitmata pärast õppeasutuse nimekirjast välja arvamist kuni õppima asumiseni, kuid mitte kauem kui 95 päeva.
 
-(4) Töövõimetoetusele ei ole õigust isikul, kellele makstakse pensioni, vanaduspensioni ootel oleva päästeteenistuja toetust, prokuröri töövõimehüvitist või välisteenistuse seaduse või avaliku teenistuse seaduse alusel makstavat abikaasatasu.
+(4) Töövõimetoetusele ei ole õigust isikul, kellele makstakse pensioni, vanaduspensioni ootel oleva päästeteenistuja toetust, prokuröri töövõimehüvitist või välisteenistuse seaduse või avaliku teenistuse seaduse alusel makstavat abikaasa- ja registreeritud elukaaslase tasu.
 
 (5) Töövõimetoetusele ei ole õigust akadeemilisel puhkusel oleval osalise töövõimega isikul, välja arvatud juhul, kui akadeemiline puhkus on tingitud tervislikest põhjustest või kui isik vastab vähemalt ühele käesoleva paragrahvi lõikes 1 sätestatud tingimusele.
 
