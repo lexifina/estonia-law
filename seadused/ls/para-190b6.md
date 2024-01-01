@@ -4,7 +4,7 @@
 
 (2) Teekasutustasu tagastamist on võimalik taotleda veoauto ja selle haagise eest järgmistel juhtudel:
 
-- 1) veoauto on Eesti liiklusregistrist või sõiduki asukohamaa asjakohasest registrist kustutatud või ajutiselt kustutatud;
+- 1) veoauto on liiklusregistrist või teise riigi asjakohasest registrist kustutatud või ajutiselt kustutatud;
 
 - 2) veoauto registrikanne on peatatud;
 
