@@ -20,6 +20,8 @@
 
 - 8) muud seaduses sätestatud andmed.
 
+(2¹) Käesoleva paragrahvi lõikes 2 sätestatud andmed kantakse registrikaardile ka kooselulepingu sõlminud registreeritud elukaaslaste kohta. Registrikaardile kantakse andmed varasuhte liigi kohta ka juhul, kui registreeritud elukaaslaste varasuhe oli varaühisus.
+
 (3) [Kehtetu]
 
 (4) [Kehtetu]

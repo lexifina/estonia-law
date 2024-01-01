@@ -12,7 +12,7 @@
 
 - 3) kellel on ametikohal nõutav sõjaväeline väljaõpe;
 
-- 4) kes ei ole ametikoha vahetu ülema abikaasa või abieluga sarnanevas suhtes olev isik (edaspidi elukaaslane) või tegevväelase vanavanem, ametikoha vahetu ülema või tema abikaasa või elukaaslase vanem või vanema alaneja sugulane, sealhulgas laps ja lapselaps. Vanemaks loetakse käesolevas seaduses ka lapsendaja ja kasuvanem ning alanejaks sugulaseks ka lapsendatu ja kasulaps. Nimetatud piirang kehtib ka tegevväelase nimetamisel eespool nimetatud isikute vahetu ülema ametikohale;
+- 4) kes ei ole ametikoha vahetu ülema abikaasa, registreeritud elukaaslane või abieluga sarnanevas suhtes olev isik (edaspidi elukaaslane) või tegevväelase vanavanem, ametikoha vahetu ülema või tema abikaasa, registreeritud elukaaslase või elukaaslase vanem või vanema alaneja sugulane, sealhulgas laps ja lapselaps. Vanemaks loetakse käesolevas seaduses ka lapsendaja ja kasuvanem ning alanejaks sugulaseks ka lapsendatu ja kasulaps. Nimetatud piirang kehtib ka tegevväelase nimetamisel eespool nimetatud isikute vahetu ülema ametikohale;
 
 - 5) kellel on ametikohale ettenähtud tasemega riigisaladusele juurdepääsu luba;
 

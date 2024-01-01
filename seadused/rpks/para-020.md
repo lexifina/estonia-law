@@ -1,6 +1,6 @@
 # § 20. Õigus toitjakaotuspensionile
 
-(1) Õigus toitjakaotuspensionile on toitja surma korral tema ülalpidamisel olnud perekonnaliikmetel. Lapse, vanema või lese õigus toitjakaotuspensionile ei sõltu sellest, kas nad olid toitja ülalpidamisel või mitte.
+(1) Õigus toitjakaotuspensionile on toitja surma korral tema ülalpidamisel olnud perekonnaliikmetel. Lapse, vanema, lese või registreeritud elukaaslase, kellega sõlmitud kooseluleping on lõppenud surma tõttu, õigus toitjakaotuspensionile ei sõltu sellest, kas ta oli toitja ülalpidamisel või mitte.
 
 (2) Toitjakaotuspensionile õigust omavaks perekonnaliikmeks on:
 
@@ -10,17 +10,21 @@
 
 - 3) toitja mittetöötav lesk, kes on rase (alates 12. rasedusnädalast);
 
-- 4) toitja lesk, kellel on vastavalt töövõimetoetuse seadusele tuvastatud osaline või puuduv töövõime või kes on vanaduspensionieas ja kelle abielu toitjaga oli kestnud vähemalt ühe aasta;
+- 3¹) toitja mittetöötav registreeritud elukaaslane, kellega sõlmitud kooseluleping on lõppenud surma tõttu, kes on rase (alates 12. rasedusnädalast);
+
+- 4) toitja lesk või registreeritud elukaaslane, kellega sõlmitud kooseluleping on lõppenud surma tõttu, kellel on vastavalt töövõimetoetuse seadusele tuvastatud osaline või puuduv töövõime või kes on vanaduspensionieas ja kelle abielu või registreeritud kooselu toitjaga oli kestnud vähemalt ühe aasta;
 
 - 5) toitja lahutatud abikaasa, kes jõudis vanaduspensioniikka või kellel on vastavalt töövõimetoetuse seadusele tuvastatud osaline või puuduv töövõime enne abielu lahutamist või enne kolme aasta möödumist abielu lahutamisest ja kelle abielu toitjaga oli kestnud vähemalt 25 aastat;
+
+- 5¹) toitja registreeritud elukaaslane, kellega sõlmitud kooseluleping on lõppenud, kes jõudis vanaduspensioniikka või kellel on vastavalt töövõimetoetuse seadusele tuvastatud osaline või puuduv töövõime enne kooselulepingu lõpetamist või enne kolme aasta möödumist kooselulepingu lõpetamisest ja kelle registreeritud kooselu toitjaga oli kestnud vähemalt 25 aastat;
 
 - 6) mittetöötav toitja lapse vanem või eestkostja, kes kasvatab toitja kuni kolmeaastast last oma perekonnas.
 
 (3) Käesolevas paragrahvis sätestatud tingimustel on õigus toitjakaotuspensionile samuti:
 
-- 1) lapsel, kelle vanema abikaasa või kasuvanem on surnud ja kes ei saa elatist oma vanemalt;
+- 1) lapsel, kelle vanema abikaasa, registreeritud elukaaslane või kasuvanem on surnud ja kes ei saa elatist oma vanemalt;
 
-- 2) isikul, kes on last vanema abikaasana või kasuvanemana kasvatanud ja ülal pidanud vähemalt kaheksa aastat.
+- 2) isikul, kes on last vanema abikaasana, registreeritud elukaaslasena või kasuvanemana kasvatanud ja ülal pidanud vähemalt kaheksa aastat.
 
 (4) Käesoleva paragrahvi lõikes 2 või 3 nimetatud isikule määratakse toitjakaotuspension, kui toitjal oli surma päevaks pensionistaaž, mis oleks olnud vajalik temale vanaduspensioni (§ 7) määramiseks, või järgmine vanusele vastav Eestis omandatud pensionistaaž:
 

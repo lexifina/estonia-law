@@ -2,10 +2,12 @@
 
 (1) Abielu sõlmimisest alates kohaldatakse registreeritud elukaaslaste vahelistele suhetele perekonnaseaduses abikaasadevaheliste suhete kohta sätestatut.
 
-(2) Kooselulepingu lõppemisega lõpevad registreeritud elukaaslaste vahelised kokkulepped ja seonduvad tehingud, kui registreeritud elukaaslased ei lepi kokku teisiti. Kokkulepete ja seotud tehingute lõppemisele kohaldatakse perekonnaseaduses abielu lahutamise kohta sätestatut.
+(2) Kui registreeritud elukaaslastel on kehtiv Eestis sõlmitud kooseluleping ning nad sõlmivad omavahel abielu, ei ole abielu sõlmimine varasuhte lõppemise alus. Abielu sõlmimisel jääb kehtima kooselulepingujärgne varasuhe ning varasuhte alguseks loetakse kooselulepingu sõlmimise hetk.
 
-(3) Registreeritud elukaaslased võivad kokku leppida, et nendevahelistele varalistele suhetele kohaldatakse alates abielu sõlmimisest käesoleva seaduse § 16 lõikes 1 nimetatud varasuhet.
+(2¹) Abielu sõlmimisel jäävad kehtima registreeritud elukaaslaste varalised kokkulepped käesoleva seaduse § 16 lõike 2 tähenduses. Neid käsitatakse alates abielu sõlmimisest abieluvaralepinguna. Abielu sõlmimisel jäävad kehtima ka muud registreeritud elukaaslaste kooselulepingus sõlmitud kokkulepped ja nendega seonduvad tehingud.
 
-(4) Registreeritud elukaaslased võivad kokku leppida, et käesoleva seaduse § 16 lõikes 2 nimetatud registreeritud elukaaslaste vahelise kokkuleppe suhtes varasuhtest kõrvale kaldumiseks kohaldatakse alates abielu sõlmimisest perekonnaseaduses 4. peatüki 3. jaos abieluvaralepingu kohta sätestatut.
+(3) [Kehtetu]
 
-(5) Osas, milles abikaasad ei või perekonnaseaduses sätestatust kokkuleppel kõrvale kalduda, kohaldatakse alates abielu sõlmimisest seaduses sätestatut.
+(4) [Kehtetu]
+
+(5) [Kehtetu]

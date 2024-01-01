@@ -6,13 +6,13 @@
 
 - 1) alaneja või üleneja sugulane;
 
-- 2) õde, poolõde, vend, poolvend või isik, kes on või on olnud abielus vaidlustuse poole või tema esindaja õe, poolõe, venna või poolvennaga;
+- 2) õde, poolõde, vend, poolvend või isik, kes on või on olnud abielus või registreeritud kooselus vaidlustuse poole või tema esindaja õe, poolõe, venna või poolvennaga;
 
 - 3) kasuvanem või kasulaps;
 
 - 4) lapsendaja või lapsendatu;
 
-- 5) abikaasa, elukaaslane, samuti abikaasa või elukaaslase õde, vend või otseliinis sugulane, sealhulgas pärast abielu või püsiva kooselu lõppemist.
+- 5) abikaasa, registreeritud elukaaslane, elukaaslane, samuti abikaasa, registreeritud elukaaslase või elukaaslase õde, vend või otseliinis sugulane, sealhulgas pärast abielu, registreeritud kooselu või püsiva kooselu lõppemist.
 
 (3) Lisaks käesoleva paragrahvi lõigetes 1 ja 2 sätestatule peab vaidlustuskomisjoni liige ennast vaidlustuse läbivaatamisest taandama:
 

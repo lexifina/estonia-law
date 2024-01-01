@@ -12,4 +12,4 @@
 
 - 5) isik taotleb enda elu- või asukohaks mitteoleva ruumi aadressi kandmist rahvastikuregistrisse oma alaealise lapse või eestkostetava elukoha aadressina ja taotluse rahuldamine ei vasta taotleja alaealise lapse või eestkostetava huvidele.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 1 sätestatut ei kohaldata ruumi omaniku perekonnaliikmetele, sealhulgas abikaasale, alaealisele lapsele ja töövõimetule vanemale.
+(2) Käesoleva paragrahvi lõike 1 punktis 1 sätestatut ei kohaldata ruumi omaniku perekonnaliikmetele, sealhulgas abikaasale, registreeritud elukaaslasele, alaealisele lapsele ja töövõimetule vanemale.

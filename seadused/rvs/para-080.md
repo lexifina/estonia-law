@@ -50,4 +50,4 @@
 
 - 2) käesoleva paragrahvi lõike 4 punktis 5 sätestatud keeld ei laiene isikutele, kelle karistusandmed on karistusregistrist kustutatud.
 
-(6) Käesoleva seaduse tähenduses loetakse seotud isikuks abikaasa, vanem, laps ja lapselaps ning isik, keda seob käesoleva paragrahvi lõikes 2 nimetatud isikuga ühine majapidamine.
+(6) Käesoleva seaduse tähenduses loetakse seotud isikuks abikaasa, registreeritud elukaaslane, vanem, laps ja lapselaps ning isik, keda seob käesoleva paragrahvi lõikes 2 nimetatud isikuga ühine majapidamine.

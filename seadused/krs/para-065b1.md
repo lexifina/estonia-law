@@ -6,7 +6,7 @@
 
 (3) Kui asjaõiguse kinnistusraamatuvälise ülemineku tõttu kuulub see üheaegselt mitmele isikule, parandatakse kanne asjaõiguse ühe omaja kinnistamisavalduse alusel. Asjaõiguse ülejäänud omajad ei ole puudutatud isikuteks käesoleva seaduse tähenduses.
 
-(4) Kui asjaõigus on üle läinud pärijale ja pärimistunnistuse kohaselt oli abikaasade varalise suhte liigiks ühisvarasuhe, kohaldatakse kinnistusraamatu kande parandamisele vastavalt ka käesoleva seaduse § 63¹ 3. lõikes sätestatut.
+(4) Kui asjaõigus on üle läinud pärijale ja pärimistunnistuse kohaselt oli abikaasade või registreeritud elukaaslaste varalise suhte liigiks ühisvarasuhe, kohaldatakse kinnistusraamatu kande parandamisele ka käesoleva seaduse § 63¹ 3. lõikes sätestatut.
 
 (5) Kui käesoleva paragrahvi 4. lõikes nimetatud juhul kuulus asjaõigus pärandaja lahusvara hulka, tuleb kande parandamiseks kinnistamisavaldusele lisada omandiõiguse tunnistus, mis tõendab asjaõiguse kuulumist pärandaja lahusvara hulka.
 

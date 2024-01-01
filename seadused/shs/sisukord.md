@@ -90,7 +90,7 @@
 
 - 9¹. jagu Üksi elava pensionäri toetus
 
-- 10. jagu Sotsiaaltoetus välisriigist Eestisse elama asunud Eesti kodanikule või eesti rahvusest isikule ning tema abikaasale, lastele ja vanematele
+- 10. jagu Sotsiaaltoetus välisriigist Eestisse elama asunud Eesti kodanikule või eesti rahvusest isikule ning tema abikaasale, registreeritud elukaaslasele, lastele ja vanematele
 
 - 11. jagu Sotsiaaltoetus sunniviisiliselt tuumakatastroofi tagajärgede likvideerimisele saadetud isikutele
 

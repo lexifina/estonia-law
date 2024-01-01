@@ -10,13 +10,13 @@
 
 (1¹) Käesoleva seaduse alusel määratud vanaduspensionile ja käesoleva seaduse § 21 lõike 1 punkti 1 alusel arvutatud toitjakaotuspensionile arvutatakse juurde järgmine pensionilisa:
 
-- 1) vanemale, vanema abikaasale, eestkostjale või hoolduspere vanemale iga lapse kohta, kes on sündinud ajavahemikus 1980. aasta 31. detsembrist kuni 2012. aasta 31. detsembrini ning keda ta on kasvatanud vähemalt kaheksa aastat, kahe pensioni aastahinde suuruses;
+- 1) vanemale, vanema abikaasale, vanema registreeritud elukaaslasele, eestkostjale või hoolduspere vanemale iga lapse kohta, kes on sündinud ajavahemikus 1980. aasta 31. detsembrist kuni 2012. aasta 31. detsembrini ning keda ta on kasvatanud vähemalt kaheksa aastat, kahe pensioni aastahinde suuruses;
 
-- 1¹) vanemale, vanema abikaasale, eestkostjale või hoolduspere vanemale iga lapse kohta, kes on sündinud enne 2013. aasta 1. jaanuari ning keda ta on kasvatanud vähemalt kaheksa aastat, 1,5 pensioni aastahinde suuruses;
+- 1¹) vanemale, vanema abikaasale, vanema registreeritud elukaaslasele, eestkostjale või hoolduspere vanemale iga lapse kohta, kes on sündinud enne 2013. aasta 1. jaanuari ning keda ta on kasvatanud vähemalt kaheksa aastat, 1,5 pensioni aastahinde suuruses;
 
-- 2) vanemale, vanema abikaasale, eestkostjale või hoolduspere vanemale, kes on sündinud enne 1983. aasta 1. jaanuari ja kes ei ole kohustatud isik kogumispensionide seaduse tähenduses, iga lapse kohta, kes on sündinud ajavahemikus 2013. aasta 1. jaanuarist kuni 2021. aasta 31. augustini ning keda ta on kasvatanud vähemalt kaheksa aastat, 3,5 pensioni aastahinde suuruses;
+- 2) vanemale, vanema abikaasale, vanema registreeritud elukaaslasele, eestkostjale või hoolduspere vanemale, kes on sündinud enne 1983. aasta 1. jaanuari ja kes ei ole kohustatud isik kogumispensionide seaduse tähenduses, iga lapse kohta, kes on sündinud ajavahemikus 2013. aasta 1. jaanuarist kuni 2021. aasta 31. augustini ning keda ta on kasvatanud vähemalt kaheksa aastat, 3,5 pensioni aastahinde suuruses;
 
-- 3) vanemale, vanema abikaasale, eestkostjale või hoolduspere vanemale, kes ei ole lapse esimesel kolmel eluaastal kohustatud isik kogumispensionide seaduse tähenduses, iga lapse kohta, kes on sündinud 2021. aasta 1. septembril või hiljem ning keda ta on kasvatanud vähemalt kaheksa aastat, 3,5 pensioni aastahinde suuruses.
+- 3) vanemale, vanema abikaasale, vanema registreeritud elukaaslasele, eestkostjale või hoolduspere vanemale, kes ei ole lapse esimesel kolmel eluaastal kohustatud isik kogumispensionide seaduse tähenduses, iga lapse kohta, kes on sündinud 2021. aasta 1. septembril või hiljem ning keda ta on kasvatanud vähemalt kaheksa aastat, 3,5 pensioni aastahinde suuruses.
 
 (2) [Kehtetu]
 

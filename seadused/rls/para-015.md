@@ -16,7 +16,7 @@
 
 - 7) kui abielulahutuse kannet ei tehta abikaasade leppimise tõttu;
 
-- 8) kui abielulahutuse hagist loobutakse menetluse kestel;
+- 8) kui abielulahutuse või kooselulepingu lõpetamise hagist loobutakse menetluse kestel;
 
 - 9) kui esinevad muud seaduses sätestatud alused.
 

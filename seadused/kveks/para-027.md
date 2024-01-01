@@ -1,8 +1,8 @@
-# § 27. Doonori anonüümsus
+# § 27. Anonüümse doonori isikuandmete avaldamine
 
-(1) Kunstlikul viljastamisel ei avaldata doonori isikuandmeid, välja arvatud juhul, kui munarakudoonoriks on kunstlikku viljastamist sooviva naise sugulane.
+(1) Kunstlikul viljastamisel ei avaldata anonüümse doonori isikuandmeid.
 
-(2) Kunstlikuks viljastamiseks nõusoleku andnud naisel ja mehel on õigus teada doonori järgmisi bioloogilisi ja sotsiaalseid andmeid:
+(2) Kunstlikuks viljastamiseks nõusoleku andnud naisel ja mehel on õigus teada anonüümse doonori järgmisi bioloogilisi ja sotsiaalseid andmeid:
 
 - 1) rahvust;
 

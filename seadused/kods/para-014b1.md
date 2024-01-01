@@ -12,4 +12,4 @@ Alaealist üksi kasvatavaks loetakse vanem, kui:
 
 - 5) teine vanem on surnud;
 
-- 6) vanemate abielu ei ole sõlmitud või jäi laps abielu lahutamisel Eestis elava vanema juurde, kusjuures teine vanem ei ela Eestis ning on kaotanud kontakti lapse ja last kasvatava vanemaga.
+- 6) vanemate abielu ei ole sõlmitud või kooselu registreeritud või laps jäi abielu lahutamisel või kooselulepingu lõpetamisel Eestis elava vanema juurde, kusjuures teine vanem ei ela Eestis ning on kaotanud kontakti lapse ja last kasvatava vanemaga.

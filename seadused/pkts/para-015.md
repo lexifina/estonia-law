@@ -1,6 +1,6 @@
 # § 15. Perekonnasündmuse kohta väljastatav tõend
 
-(1) Isikul on õigus saada tõend enda, oma alaealise lapse ja eestkostetava ning surnud abikaasa Eesti perekonnaseisuasutuses registreeritud perekonnasündmuse kohta. Tõend väljastatakse isikule rahvastikuregistri kinnitatud väljavõttena. Muul juhul väljastatakse perekonnaseisuandmeid õigustatud huvi korral, arvestades rahvastikuregistri seaduse § 51 lõikes 5 sätestatut.
+(1) Isikul on õigus saada tõend enda, oma alaealise lapse ja eestkostetava ning surnud abikaasa või registreeritud elukaaslase Eesti perekonnaseisuasutuses registreeritud perekonnasündmuse kohta. Tõend väljastatakse isikule rahvastikuregistri kinnitatud väljavõttena. Muul juhul väljastatakse perekonnaseisuandmeid õigustatud huvi korral, arvestades rahvastikuregistri seaduse § 51 lõikes 5 sätestatut.
 
 (2) Tõend kajastab perekonnaseisuandmeid väljavõtte tegemise seisuga. Tõendi ja rahvastikuregistri andmete erinevuse korral loetakse õigeks rahvastikuregistri andmed.
 

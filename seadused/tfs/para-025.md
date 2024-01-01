@@ -8,7 +8,7 @@
 
 - 1) krediidiandjate ja -vahendajate seaduse § 5 lõikes 4 sätestatud elamukinnisvara võõrandamisega;
 
-- 2) abiellumisega või abielu lahutamisega, töö- või ametilepingu ennetähtaegse lõpetamisega tööandja algatusel või koondamisega, vanaduspensionile, sealhulgas kogumispensionile jäämisega või invaliidistumisega või lähedase inimese surmaga;
+- 2) abiellumisega või abielu lahutamisega, kooselulepingu sõlmimise või kooselulepingu lõpetamisega, töö- või ametilepingu ennetähtaegse lõpetamisega tööandja algatusel või koondamisega, vanaduspensionile, sealhulgas kogumispensionile jäämisega või invaliidistumisega või lähedase inimese surmaga;
 
 - 3) kindlustushüvitisena, ohvriabi seaduse või riigivastutuse seaduse alusel õiguse mõistmisel tekitatud kahju hüvitamiseks määratud hüvitisena või kriminaal- või väärteomenetluses kannatanule määratud hüvitisena.
 

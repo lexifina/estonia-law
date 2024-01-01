@@ -4,7 +4,7 @@
 
 - 1) [Kehtetu]
 
-- 2) last kasvatav vanema abikaasa;
+- 2) last kasvatav vanema abikaasa või registreeritud elukaaslane;
 
 - 3) last kasvatav isik, kes kasvatab ka ühist last lapse vanemaga;
 

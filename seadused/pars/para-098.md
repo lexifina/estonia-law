@@ -6,4 +6,4 @@
 
 (3) Kui pärija loobub oma seadusjärgsest pärimisõigusest teise isiku kasuks, kehtib loobumine üksnes juhul, kui isik, kelle kasuks loobuti, saab pärijaks, kui lepinguga ei ole määratud teisiti.
 
-(4) Kui pärandaja alaneja sugulane loobub seadusjärgsest pärimisõigusest, loetakse, et loobutud on pärandaja teiste alanejate sugulaste ja pärandaja abikaasa kasuks, kui lepinguga ei ole määratud teisiti.
+(4) Kui pärandaja alaneja sugulane loobub seadusjärgsest pärimisõigusest, loetakse, et loobutud on pärandaja teiste alanejate sugulaste, pärandaja abikaasa ja registreeritud elukaaslase kasuks, kui lepinguga ei ole määratud teisiti.

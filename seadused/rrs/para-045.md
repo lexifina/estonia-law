@@ -1,6 +1,6 @@
 # § 45. Isiku õigus saada enda kohta rahvastikuregistrisse kantud andmeid ja teavet andmete töötlemise kohta
 
-(1) Täisealisel isikul on õigus pääseda juurde kõigile enda, oma alaealiste laste ja eestkostetavate ning surnud abikaasa käesoleva seaduse § 20 lõikes 1 nimetatud andmetele, välja arvatud käesoleva seaduse § 25 punktides 5 ja 6 nimetatud andmetele.
+(1) Täisealisel isikul on õigus pääseda juurde kõigile enda, oma alaealiste laste ja eestkostetavate ning surnud abikaasa või registreeritud elukaaslase käesoleva seaduse § 20 lõikes 1 nimetatud andmetele, välja arvatud käesoleva seaduse § 25 punktides 5 ja 6 nimetatud andmetele.
 
 (2) Isikul on õigus saada volitatud töötlejalt teavet:
 

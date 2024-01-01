@@ -2,7 +2,7 @@
 
 (1) Seotud isik käesoleva seaduse tähenduses on:
 
-- 1) ametiisiku abikaasa, vanavanem, ametiisiku või tema abikaasa vanem ning ametiisiku vanema alaneja sugulane, sealhulgas ametiisiku laps ja lapselaps. Vanemaks loetakse käesoleva seaduse tähenduses ka lapsendaja, vanema abikaasa ja kasuvanem ning alanejaks sugulaseks ka lapsendatu ja abikaasa laps;
+- 1) ametiisiku abikaasa, registreeritud elukaaslane, vanavanem, ametiisiku või tema abikaasa või registreeritud elukaaslase vanem ning ametiisiku vanema alaneja sugulane, sealhulgas ametiisiku laps ja lapselaps. Vanemaks loetakse käesoleva seaduse tähenduses ka lapsendaja, vanema abikaasa või registreeritud elukaaslane ja kasuvanem ning alanejaks sugulaseks ka lapsendatu ja abikaasa või registreeritud elukaaslase laps;
 
 - 2) juriidiline isik, milles vähemalt 1/10 osalusest või osaluse omandamise õigusest kuulub ametiisikule endale või temaga seotud isikule;
 

@@ -6,7 +6,7 @@
 
 - 2) ema isikukood;
 
-- 3) isa isikukood;
+- 3) isa või teise vanema isikukood;
 
 - 4) hooldusõiguse kuuluvus.
 

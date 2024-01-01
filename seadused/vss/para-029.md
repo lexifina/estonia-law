@@ -32,6 +32,8 @@
 
 - 1) abikaasat;
 
+- 1¹) registreeritud elukaaslast;
+
 - 2) alaealist last;
 
 - 3) vanemat, kui välismaalane on alaealine.

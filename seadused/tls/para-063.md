@@ -2,7 +2,7 @@
 
 (1) Lapsepuhkusele on õigus mõlemal vanemal kümme tööpäeva ühe lapse kohta kuni lapse 14-aastaseks saamiseni. Kui vanemal on mitu last, on vanemal õigus kasutada kokku kõige rohkem 30 kalendripäeva lapsepuhkust ühes kalendriaastas.
 
-(2) Kui lapse üks vanematest on surnud või rahvastikuregistris puudub kanne lapse isa kohta, on vanemal õigus lapsepuhkusele kuni 20 tööpäeva ühe lapse kohta kuni lapse 14-aastaseks saamiseni, kuid mitme lapse kohta kokku kõige rohkem 30 kalendripäeva ühes kalendriaastas.
+(2) Kui lapse üks vanematest on surnud või rahvastikuregistris puuduvad andmed lapse isa või teise vanema kohta, on vanemal õigus lapsepuhkusele kuni 20 tööpäeva ühe lapse kohta kuni lapse 14-aastaseks saamiseni, kuid mitme lapse kohta kokku kõige rohkem 30 kalendripäeva ühes kalendriaastas.
 
 (3) Lapsepuhkuse õigust ei ole, kui vanemalt on vanema hooldusõigus ära võetud või seda on piiratud ning kui vanem ei täida kohustust last kasvatada ja tema eest hoolitseda.
 

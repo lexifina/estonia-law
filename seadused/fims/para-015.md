@@ -2,7 +2,7 @@
 
 (1) Kui kohus võtab maksejõuetusavalduse menetlusse, otsustab kohus määrusega usaldusisiku nimetamise pankrotiseaduse §-s 15 sätestatu kohaselt, välja arvatud juhul, kui käesolevas seaduses on sätestatud teisiti. Usaldusisiku nimetamisel konkreetses menetluses, sealhulgas piiriüleste juhtumite korral, tuleb arvestada usaldusisiku kogemusi, erialaseid teadmisi ja juhtumi eripära.
 
-(2) Abikaasade ühise maksejõuetusavalduse alusel võib kohus abikaasadele nimetada erinevad usaldusisikud, kui see on nende huve arvestades vajalik.
+(2) Abikaasade või registreeritud elukaaslaste ühise maksejõuetusavalduse alusel võib kohus abikaasadele või registreeritud elukaaslastele nimetada erinevad usaldusisikud, kui see on nende huve arvestades vajalik.
 
 (3) Usaldusisikuks võib nimetada isiku, kes on kantud usaldusisikute nimekirja. Isiku usaldusisikuks nimetamiseks on vajalik tema nõusolek.
 

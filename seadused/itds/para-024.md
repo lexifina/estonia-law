@@ -10,11 +10,11 @@
 
 (4) Diplomaatiline pass antakse kehtivusajaga kuni:
 
-- 1) kümme aastat Vabariigi Presidendile ja tema abikaasale;
+- 1) kümme aastat Vabariigi Presidendile ja tema abikaasale või registreeritud elukaaslasele;
 
 - 2) viis aastat Vabariigi Presidendi alaealisele lapsele, kuid mitte kauemaks kui tema täisealiseks saamiseni;
 
-- 3) kümme aastat endisele Vabariigi Presidendile ja tema abikaasale;
+- 3) kümme aastat endisele Vabariigi Presidendile ja tema abikaasale või registreeritud elukaaslasele;
 
 - 4) neli aastat ja kuus kuud Riigikogu liikmele, Vabariigi Valitsuse liikmele ja riigisekretärile, kusjuures diplomaatilise passi kehtivusaeg ei tohi ületada kuut kuud tema ametivolituste lõppemise päevast arvates;
 

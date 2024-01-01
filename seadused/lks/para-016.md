@@ -10,7 +10,7 @@
 
 (2) Kui kinnisasi asub tervenisti või osaliselt ranna ehituskeeluvööndis, I kaitsekategooria liigi püsielupaigas, kaitstava looduse üksikobjekti piiranguvööndis, kaitsealal või hoiualal, on kinnisasja võõrandamisel riigil ostueesõigus.
 
-(3) Ostueesõigust ei rakendata, kui kinnisasi võõrandatakse omaniku abikaasale, alanejatele sugulastele, vanematele või nende alanejatele sugulastele ning vanavanematele või nende alanejatele sugulastele.
+(3) Ostueesõigust ei rakendata, kui kinnisasi võõrandatakse omaniku abikaasale, registreeritud elukaaslasele, alanejatele sugulastele, vanematele või nende alanejatele sugulastele ning vanavanematele või nende alanejatele sugulastele.
 
 (4) Notar on kohustatud kolme päeva jooksul pärast kinnisasja või selle osa võõrandamistehingu tõestamist esitama tehingudokumendi tõestatud ärakirja võõrandaja kulul Kliimaministeeriumile.
 

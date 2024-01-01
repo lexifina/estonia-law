@@ -26,13 +26,13 @@
 
 (7) Käesoleva paragrahvi lõike 4 punktis 3 nimetatud ravikulude loetelu kehtestab Vabariigi Valitsus määrusega.
 
-(8) Ametnikuga kaasas oleva mittetöötava abikaasa eest suurendatakse ametniku välislähetustasu Vabariigi Valitsuse määratud summa ulatuses.
+(8) Ametnikuga kaasas oleva mittetöötava abikaasa või registreeritud elukaaslase eest suurendatakse ametniku välislähetustasu Vabariigi Valitsuse määratud summa ulatuses.
 
 (9) Iga kaasasoleva lapse eest suurendatakse ametniku välislähetustasu Vabariigi Valitsuse määratud summa ulatuses.
 
 (10) Kaasasolev laps käesoleva seaduse tähenduses on pikaajalises lähetuses oleva ametnikuga alaliselt vähemalt 183 päeva lähetusaasta jooksul kaasas olev alaealine laps või põhi- või keskharidust omandav või abi vajav töövõimetu täisealine laps.
 
-(11) Kaasasoleva abikaasa eest ettenähtud välislähetustasu suurenduse maksmine ametnikule lõpetatakse, kui abikaasa ajutise töötamise või teenuse osutamise eest saadud tulu kvartalis ületab käesoleva seaduse § 46 lõikes 1 nimetatud tasumäära kaks korda. Suurenduse maksmine lõpetatakse kõnealusele kvartalile järgneval kuul.
+(11) Kaasasoleva abikaasa või registreeritud elukaaslase eest ettenähtud välislähetustasu suurenduse maksmine ametnikule lõpetatakse, kui abikaasa või registreeritud elukaaslase ajutise töötamise või teenuse osutamise eest saadud tulu kvartalis ületab käesoleva seaduse § 46 lõikes 1 nimetatud tasumäära kaks korda. Suurenduse maksmine lõpetatakse kõnealusele kvartalile järgneval kuul.
 
 (12) Kaasasoleva perekonnaliikme eest ettenähtud välislähetustasu suurenduse maksmine lõpetatakse, kui perekonnaliige viibib lähetusaasta jooksul asukohariigis vähem kui 183 päeva.
 

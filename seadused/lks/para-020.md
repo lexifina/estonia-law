@@ -8,7 +8,7 @@
 
 - 2) kinnisasi omandati pärimise teel;
 
-- 3) kinnisasi omandati abikaasalt, alanejalt sugulaselt, vanemalt või tema alanejalt sugulaselt või vanavanemalt või tema alanejalt sugulaselt ning isik, kellelt kinnisasi omandati, oli selle omanik enne kaitse alla võtmist või kaitsekorra rangemaks muutumist;
+- 3) kinnisasi omandati abikaasalt, registreeritud elukaaslaselt, alanejalt sugulaselt, vanemalt või tema alanejalt sugulaselt või vanavanemalt või tema alanejalt sugulaselt ning isik, kellelt kinnisasi omandati, oli selle omanik enne kaitse alla võtmist või kaitsekorra rangemaks muutumist;
 
 - 4) kinnisasi omandati õigusvastaselt võõrandatud vara tagastamise teel ja kohaliku omavalitsuse üksuse korraldus maa tagastamise kohta on antud enne 1996. aasta 7. juunit.
 

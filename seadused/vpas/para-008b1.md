@@ -19,3 +19,5 @@
 (3) Vabariigi Valitsus võib korraldusega pikendada presidendiks valitud isiku lese soovil riigi kulul ametiauto ning selle korrashoiu ja kasutamisega seotud teenuste kasutamise õigust.
 
 (4) Presidendi abikaasa võib saada riigilt muudes seadustes käsitletud hüvesid.
+
+(5) Käesolevas paragrahvis abikaasa kohta sätestatut kohaldatakse ka presidendi registreeritud elukaaslasele.

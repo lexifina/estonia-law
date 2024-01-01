@@ -34,6 +34,6 @@
 
 (7) Võlgnik peab käesoleva paragrahvi lõikes 6 nimetatud menetluse algatamiseks olema avaldanud tahet maksejõuetusavalduses või andma nõusoleku, välja arvatud, kui maksejõuetusavalduse on esitanud võlausaldaja, kes on taotlenud võlgniku pankroti väljakuulutamist. Määrus edastatakse võlgnikule ja maksejõuetusavalduse esitanud võlausaldajale ning selle kohta avaldatakse teade väljaandes Ametlikud Teadaanded.
 
-(8) Kui see on põhjendatud, võib kohus abikaasade ühise maksejõuetusavalduse puhul teha abikaasade suhtes erinevad käesoleva paragrahvi lõikes 6 nimetatud menetluslikud otsustused.
+(8) Kui see on põhjendatud, võib kohus abikaasade või registreeritud elukaaslaste ühise maksejõuetusavalduse puhul teha abikaasade või registreeritud elukaaslaste suhtes erinevad käesoleva paragrahvi lõikes 6 nimetatud menetluslikud otsustused.
 
 (9) Kohtumääruse peale, millega kohus tühistab ümberkujundamiskava, võib võlgnik või võlausaldaja esitada määruskaebuse. Ringkonnakohtu määruse peale määruskaebuse kohta võib esitada määruskaebuse.

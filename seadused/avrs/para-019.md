@@ -2,7 +2,7 @@
 
 (1) Abieluvararegistri kande teeb notar või perekonnaseisuametnik. Käesoleva paragrahvi lõikes 2¹ sätestatud juhul teeb kande Notarite Koda. Kanne tehakse koos notari või perekonnaseisuametniku ametitoiminguga hiljemalt kande aluseks oleva toimingu tegemise päevale järgneval tööpäeval.
 
-(1¹) Kande abieluvaralepingu alusel varasuhtes tehtud muudatuste kohta teeb notar abieluvaralepingu alusel. Kui abieluvaraleping on sõlmitud notari juures enne abielu sõlmimist, jõustub kanne abieluvaralepingu kohta abieluvararegistris pärast abielukande tegemist rahvastikuregistris.
+(1¹) Kande abieluvaralepingu alusel varasuhtes tehtud muudatuste kohta teeb notar abieluvaralepingu alusel. Kui abieluvaraleping on sõlmitud notari juures enne abielu sõlmimist, jõustub kanne abieluvaralepingu kohta abieluvararegistris pärast abielukande tegemist rahvastikuregistris. Kande kooselulepinguga seotud varalise kokkuleppe kohta teeb notar kooselulepingu või kooseluseaduse § 16 lõikes 2 nimetatud kokkuleppe alusel.
 
 (2) [Kehtetu]
 

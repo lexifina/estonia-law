@@ -1,6 +1,6 @@
 # § 2. Kooselulepingu sõlmimist välistavad asjaolud
 
-(1) Kooselulepingut ei või sõlmida isikute vahel, kellest vähemalt üks on kooselulepingu sõlmimise ajal abielus või kellel on kehtiv kooseluleping.
+(1) Kooselulepingut ei või sõlmida isikute vahel, kellest vähemalt üks on kooselulepingu sõlmimise ajal abielus või registreeritud kooselus.
 
 (2) Omavahel ei või kooselulepingut sõlmida otsejoones üleneja ja alaneja sugulane.
 

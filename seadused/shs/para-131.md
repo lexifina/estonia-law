@@ -14,7 +14,7 @@
 
 (7) Toimetulekutoetuse määramisel loetakse perekonnaliikmeteks samas eluruumis elavad ühise majapidamisega:
 
-- 1) abielus või abieluga sarnanevas suhtes olevad isikud;
+- 1) abielus, registreeritud kooselus või abieluga sarnanevas suhtes olevad isikud;
 
 - 2) esimese ja teise astme alanejad ja ülenejad sugulased;
 
@@ -26,6 +26,6 @@
 
 (10) Kui õpilane või üliõpilane saab toimetulekutoetuse taotlemise kuul 25-aastaseks, ei kohaldata tema suhtes käesoleva paragrahvi lõikeid 8 ja 9.
 
-(11) Õpilase ja üliõpilase suhtes, kes on abielus või lapse vanem või eestkostja, ei kohaldata käesoleva paragrahvi lõikeid 8 ja 9, kui õpilase või üliõpilase tegelik elukoht erineb käesoleva paragrahvi lõikes 7 nimetatud perekonnaliikmete tegelikust elukohast.
+(11) Õpilase ja üliõpilase suhtes, kes on abielus või registreeritud kooselus või lapse vanem või eestkostja, ei kohaldata käesoleva paragrahvi lõikeid 8 ja 9, kui õpilase või üliõpilase tegelik elukoht erineb käesoleva paragrahvi lõikes 7 nimetatud perekonnaliikmete tegelikust elukohast.
 
 (12) Eestkostetavat, kelle eestkostjaks on temaga koos elav perekonnaliige, ei loeta toimetulekutoetuse määramisel perekonnaliikmeks.

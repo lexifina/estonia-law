@@ -10,6 +10,6 @@
 
 - 4) perekonnaliikme suhtes ei esine tähtajalise elamisõiguse andmisest keeldumise aluseid.
 
-(2) Käesoleva seaduse § 20 lõike 1 punktis 3 sätestatud juhul antakse tähtajaline elamisõigus ainult abikaasale ja ülalpeetavale lapsele.
+(2) Käesoleva seaduse § 20 lõike 1 punktis 3 sätestatud juhul antakse tähtajaline elamisõigus ainult abikaasale, registreeritud elukaaslasele ja ülalpeetavale lapsele.
 
 (3) Perekonnaliikme alaealine laps, kes sünnib Eestis või asub Eestisse elama, saab tähtajalise elamisõiguse vanema tähtajalise elamisõiguse ajaks.

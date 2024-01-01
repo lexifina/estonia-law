@@ -4,4 +4,4 @@
 
 (2) Registreeritud elukaaslased võivad kokkuleppel kooselulepinguga varasuhtest kõrvale kalduda, arvestades perekonnaseaduse 4. peatüki 3. jaos abieluvaralepingu kohta sätestatut.
 
-(3) Kooselulepingu sõlmimisel kantakse varasuhte valik varasuhteregistrisse varasuhteregistri seaduses sätestatud korras.
+(3) [Kehtetu]

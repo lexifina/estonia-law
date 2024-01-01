@@ -1,5 +1,5 @@
 # § 18. Naise kunstlik viljastamine pärast abielu
 
-(1) Abielu lahutamine peatab mehe nõusoleku kunstlikuks viljastamiseks.
+(1) Abielu lahutamisega loetakse mehe nõusolek enda seemnerakkude kasutamiseks, samuti abikaasa nõusolek kunstlikuks viljastamiseks tagasi võetuks.
 
-(2) Naise kunstlik viljastamine tema lahutatud abikaasa seemnerakkudega võib toimuda üksnes mehe uuel nõusolekul vastavalt käesoleva seaduse §-le 17.
+(2) Naise saab kunstlikult viljastada tema lahutatud abikaasa seemnerakkudega, kui mees annab selleks uue kirjaliku nõusoleku vastavalt käesoleva seaduse § 17¹ lõikele 1.

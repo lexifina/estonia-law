@@ -6,6 +6,8 @@
 
 - 2) tema abikaasa,
 
+- 2¹) tema registreeritud elukaaslane;
+
 - 3) isik, kes on notari otsejoones sugulane;
 
 - 4) punktides 1–3 nimetatute esindajad.

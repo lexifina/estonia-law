@@ -4,9 +4,9 @@
 
 (2) Komisjoni esimees ja liige on kohustatud ennast taandama:
 
-- 1) oma abikaasa või elukaaslase kaebuse asjas, samuti abikaasa või elukaaslase õe või venna või otseliinis sugulase kaebuse asjas, isegi kui abielu või kooselu on lõppenud;
+- 1) oma abikaasa, registreeritud elukaaslase või elukaaslase kaebuse asjas, samuti abikaasa, registreeritud elukaaslase või elukaaslase õe või venna või otseliinis sugulase kaebuse asjas, isegi kui abielu, registreeritud kooselu või kooselu on lõppenud;
 
-- 2) otseliinis või külgliinis sugulase või sellise isiku abikaasa või elukaaslase kaebuse asjas;
+- 2) otseliinis või külgliinis sugulase või sellise isiku abikaasa, registreeritud elukaaslase või elukaaslase kaebuse asjas;
 
 - 3) kui esineb muu asjaolu, mis annab alust kahelda komisjoni esimehe või liikme erapooletuses.
 

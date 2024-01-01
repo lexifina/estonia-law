@@ -1,6 +1,6 @@
 # § 7. Ühisomandis olev relv ja laskemoon
 
-(1) Kui abikaasade ühisomandi jagamisel jääb ühele neist teise nimele registreeritud relv ja laskemoon, on ta kohustatud need viivitamata üle andma politseile käesoleva seaduse § 44 lõigetega 3 ja 4 kehtestatud korras.
+(1) Kui abikaasade või registreeritud elukaaslaste ühisvara jagamisel jäävad ühele neist teise nimele registreeritud relv ja laskemoon, on ta kohustatud need viivitamata üle andma politseile käesoleva seaduse § 44 lõigetega 3 ja 4 kehtestatud korras.
 
 (2) Alates jagatud varale omandiõiguse tekkimise päevast kolme kuu jooksul on omanikul õigus:
 

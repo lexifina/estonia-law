@@ -1,3 +1,3 @@
-# § 18. Registreeritud elukaaslaste omavahel abielu sõlmimise korral registrikannete tegemine
+# § 18. Kooselulepingu lõppemine registreeritud elukaaslaste abiellumisel
 
-Kui kooseluleping lõpeb seetõttu, et registreeritud elukaaslased sõlmivad omavahel abielu, tehakse abielu sõlmimisel kooselulepingu lõppemisega seonduv kanne rahvastikuregistrisse perekonnaseisutoimingute seaduses sätestatud korras ja varasuhteregistrisse varasuhteregistri seaduses sätestatud korras.
+Registreeritud elukaaslased võivad sõlmida omavahel abielu. Sellisel juhul tehakse abielukanne rahvastikuregistrisse perekonnaseisutoimingute seaduses sätestatud korras ja kanne abieluvararegistrisse abieluvararegistri seaduses sätestatud korras.

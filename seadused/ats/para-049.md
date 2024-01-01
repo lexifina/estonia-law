@@ -1,8 +1,8 @@
 # § 49. Ametniku sotsiaalsed tagatised hukkumise, surma ja töövõime vähenemise korral
 
-(1) Kui ametnik hukkub või sureb seoses teenistusülesannete täitmisega õnnetusjuhtumi tagajärjel, makstakse tema lapsele, vanemale ja lesele ning perekonnaseaduse tähenduses tema ülalpidamisel olnud teisele isikule ühekordset hüvitist kokku hukkunud või surnud ametniku kümne aasta keskmise palga ulatuses.
+(1) Kui ametnik hukkub või sureb seoses teenistusülesannete täitmisega õnnetusjuhtumi tagajärjel, makstakse tema lapsele, vanemale, lesele ja registreeritud elukaaslasele, kellega sõlmitud kooseluleping on lõppenud surma tõttu, ning perekonnaseaduse tähenduses tema ülalpidamisel olnud teisele isikule ühekordset hüvitist kokku hukkunud või surnud ametniku kümne aasta keskmise palga ulatuses.
 
-(2) Kui ametnik hukkub või sureb seoses teenistusülesannete täitmisega tema vastu toimepandud ründe või tema poolt süüteo tõkestamise, päästesündmuse lahendamise või ohu tõrjumise tagajärjel, makstakse tema lapsele, vanemale ja lesele ning perekonnaseaduse tähenduses tema ülalpidamisel olnud teisele isikule ühekordset hüvitist kokku hukkunud või surnud ametniku 20 aasta keskmise palga ulatuses.
+(2) Kui ametnik hukkub või sureb seoses teenistusülesannete täitmisega tema vastu toimepandud ründe või tema poolt süüteo tõkestamise, päästesündmuse lahendamise või ohu tõrjumise tagajärjel, makstakse tema lapsele, vanemale, lesele ja registreeritud elukaaslasele, kellega sõlmitud kooseluleping on lõppenud surma tõttu, ning perekonnaseaduse tähenduses tema ülalpidamisel olnud teisele isikule ühekordset hüvitist kokku hukkunud või surnud ametniku 20 aasta keskmise palga ulatuses.
 
 (3) Ametnikul on õigus nimetada käesoleva paragrahvi lõigetes 1 ja 2 nimetatud hüvitisest kuni 50 protsenti saav füüsiline isik või füüsilised isikud. Kui ametnikul puuduvad lõigetes 1 ja 2 nimetatud isikud, makstakse kogu hüvitise summa välja ametniku poolt nimetatud füüsilisele isikule või füüsilistele isikutele.
 

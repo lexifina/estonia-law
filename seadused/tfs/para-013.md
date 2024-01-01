@@ -10,7 +10,7 @@
 
 (5) Kui nõukogu liige on isiklikult otseselt või kaudselt huvitatud otsusest arutamisele tulevas küsimuses, teatab ta sellest nõukogule põhikirjas sätestatud korras.
 
-(6) Kui nõukogu liikme sugulane (laps, vanem, õde, vend), abikaasa, hõimlane (abikaasa laps, vanem, õde, vend) või temaga koos elav perekonnaliige on juhataja või juhatajaks nimetatav isik, on nõukogu liige kohustatud enne hääletamist käesoleva seaduse § 6 lõike 2 punktis 4 sätestatud küsimuses sellest nõukogule teatama.
+(6) Kui nõukogu liikme sugulane (laps, vanem, õde, vend), abikaasa, registreeritud elukaaslane, hõimlane (abikaasa või registreeritud elukaaslase laps, vanem, õde, vend) või temaga koos elav perekonnaliige on juhataja või juhatajaks nimetatav isik, on nõukogu liige kohustatud enne käesoleva seaduse § 6 lõike 2 punktis 4 sätestatud küsimuses hääletamist sellest nõukogule teatama.
 
 (7) Nõukogu otsus on vastu võetud, kui selle poolt hääletas üle poole hääletamisel osalenud nõukogu liikmetest, kuid mitte vähem kui viis nõukogu liiget. Häälte võrdsel jagunemisel on otsustav esimehe hääl.
 

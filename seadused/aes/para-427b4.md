@@ -6,7 +6,7 @@
 
 (3) Ühinemise registrisse kandmise avaldusele tuleb lisada ühendava füüsilise isiku kirjalik kinnitus selle kohta, et ta ei ole maksejõuetu.
 
-(4) Kui ühendatava ühingu osa või aktsiad kuuluvad abikaasade ühisvara hulka ja ühinemislepingu on sõlminud üksnes üks abikaasadest, tuleb ühinemise registrisse kandmise avaldusele lisada teise abikaasa notariaalselt tõestatud nõusolek ühinemiseks.
+(4) Kui ühendatava ühingu osa või aktsiad kuuluvad abikaasade või registreeritud elukaaslaste ühisvara hulka ja ühinemislepingu on sõlminud üksnes üks abikaasadest või registreeritud elukaaslastest, tuleb ühinemise registrisse kandmise avaldusele lisada teise abikaasa või registreeritud elukaaslase notariaalselt tõestatud nõusolek ühinemiseks.
 
 (5) Kui ühendatava ühingu osad või aktsiad on panditud, tuleb ühinemise registrisse kandmise avaldusele lisada pandipidaja notariaalselt tõestatud nõusolek ühinemiseks.
 

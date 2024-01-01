@@ -4,7 +4,7 @@
 
 - 1) ta on asjas menetlusosaline või menetlusosalise esindaja;
 
-- 2) ta on asjas menetlusosalise või menetlusosalise esindaja sugulane (vanem, laps, lapsendaja, lapsendatu, vend, õde, vanavanem, lapselaps), hõimlane (abikaasa vanem, laps, lapsendaja, lapsendatu, vend, õde, vanavanem, lapselaps) või perekonnaliige;
+- 2) ta on asjas menetlusosalise või menetlusosalise esindaja sugulane (vanem, laps, lapsendaja, lapsendatu, vend, õde, vanavanem, lapselaps), hõimlane (abikaasa või registreeritud elukaaslase vanem, laps, lapsendaja, lapsendatu, vend, õde, vanavanem, lapselaps) või perekonnaliige;
 
 - 3) ta on isiklikult huvitatud asja lahendist või muud asjaolud tekitavad kahtlust tema erapooletuses.
 

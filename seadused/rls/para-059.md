@@ -2,7 +2,7 @@
 
 (1) Hagiavalduse esitamisel tasutakse riigilõivu lähtuvalt hagihinnast käesoleva seaduse lisa 1 järgi või kindla summana.
 
-(2) Hagiavalduse esitamisel abielu lahutamiseks tasutakse riigilõivu 100 eurot.
+(2) Hagiavalduse esitamisel abielu lahutamiseks või kooselulepingu lõpetamiseks tasutakse riigilõivu 100 eurot.
 
 (3) Hagiavalduse esitamisel põlvnemise tuvastamiseks, kui hagiavaldust ei esitata koos elatisnõudega, tasutakse riigilõivu 40 eurot.
 

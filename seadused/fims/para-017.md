@@ -12,7 +12,7 @@
 
 (3) Kui võlgnik on viie aasta jooksul enne avalduse esitamist võõrandanud kinnisasja või registrisse kantud vallasasja või õiguse või kinkinud või laenanud raha kolmandale isikule enam kui 3000 euro ulatuses, tuleb ka see varanimekirjas märkida. Eraldi tuleb märkida neile tingimustele vastavad tehingud, mis on tehtud lähikondsetega pankrotiseaduse § 117 lõike 1 tähenduses.
 
-(4) Ühe abikaasa poolt eraldi esitatud maksejõuetusavalduse korral tuleb võlanimekirjas eraldi märkida kohustused, mille eest vastutab või võib vastutada ka teine abikaasa, samuti teise abikaasa kohustused, mille eest võib vastutada võlgnik.
+(4) Ühe abikaasa või registreeritud elukaaslase poolt eraldi esitatud maksejõuetusavalduse korral tuleb võlanimekirjas eraldi märkida kohustused, mille eest vastutab või võib vastutada ka teine abikaasa või registreeritud elukaaslane, samuti teise abikaasa või registreeritud elukaaslase kohustused, mille eest võib vastutada võlgnik.
 
 (5) Võlanimekirjas tuleb märkida, milliseid võlgasid võlgnik ei tunnista. Võla- ja varanimekirjas tuleb märkida, kas ja millise vara või nõude kohta on käimas kohtumenetlus või muu menetlus, sealhulgas täitemenetlus.
 

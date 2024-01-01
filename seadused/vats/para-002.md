@@ -24,13 +24,13 @@
 
 - 11) teenistuja käesoleva seaduse tähenduses on diplomaat või haldusteenistuja;
 
-- 12) kaasasolev abikaasa käesoleva seaduse tähenduses on välisesinduses pikaajalises lähetuses töötava teenistujaga alaliselt vähemalt 183 päeva lähetusaasta jooksul kaasas olev abikaasa, kellel on teenistujaga ühine majapidamine;
+- 12) kaasasolev abikaasa või registreeritud elukaaslane käesoleva seaduse tähenduses on välisesinduses pikaajalises lähetuses töötava teenistujaga alaliselt vähemalt 183 päeva lähetusaasta jooksul kaasasolev abikaasa või registreeritud elukaaslane, kellel on teenistujaga ühine majapidamine;
 
-- 13) kaasasolev mittetöötav abikaasa käesoleva seaduse tähenduses on kaasasolev abikaasa, kes ei tee välislähetuses kaasas olles tööd ega osuta teenust, mille eest saab tulumaksuga maksustatavat korrapärast tulu;
+- 13) kaasasolev mittetöötav abikaasa või registreeritud elukaaslane käesoleva seaduse tähenduses on kaasasolev abikaasa või registreeritud elukaaslane, kes ei tee välislähetuses kaasas olles tööd ega osuta teenust, mille eest ta saab tulumaksuga maksustatavat korrapärast tulu;
 
 - 14) kaasasolev laps käesoleva seaduse tähenduses on välisesinduses pikaajalises lähetuses töötava teenistujaga alaliselt vähemalt 183 päeva lähetusaasta jooksul kaasas olev alaealine laps või põhi- või keskharidust omandav või abi vajav töövõimetu täisealine laps;
 
-- 15) kaasasolev perekonnaliige käesoleva seaduse tähenduses on kaasasolev abikaasa või kaasasolev laps;
+- 15) kaasasolev perekonnaliige käesoleva seaduse tähenduses on kaasasolev abikaasa, registreeritud elukaaslane või kaasasolev laps;
 
 - 16) välisesinduses töötamine käesoleva seaduse tähenduses on üle kuue kuu kestev lähetus välisesinduses. Välisesinduses töötamiseks loetakse ka alla kuue kuu kestvat lähetust välisesinduses, kui lähetuse plaanitud kestus oli üle kuue kuu, mida lühendati välislähetuse ajal.
 

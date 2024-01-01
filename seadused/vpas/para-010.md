@@ -6,6 +6,6 @@
 
 (3) Toitjakaotuspension määratakse riikliku pensionikindlustuse seaduse § 20 alusel.
 
-(4) Käesoleva paragrahvi lõigete 1 ja 3 piirangutest sõltumata on presidendi ametis olnud isiku lesel õigus saada toitjakaotuspensioni, kui ta oli presidendi abikaasa presidendi ametivolituste ajal.
+(4) Käesoleva paragrahvi lõigete 1 ja 3 piirangutest sõltumata on presidendi ametis olnud isiku lesel ja registreeritud elukaaslasel, kellega sõlmitud kooseluleping on lõppenud surma tõttu, õigus saada toitjakaotuspensioni, kui ta oli presidendi abikaasa või registreeritud elukaaslane presidendi ametivolituste ajal.
 
 (5) Toitjakaotuspensioni maksmine õigustatud isikule peatatakse vabadusekaotuse kandmise või meditsiinilise iseloomuga sunnivahendi kohaldamise ajaks.

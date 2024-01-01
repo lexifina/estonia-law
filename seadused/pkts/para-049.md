@@ -4,7 +4,7 @@
 
 - 1) mõlema lahutatud abikaasa isikunimi, isikukood ja sünniaeg;
 
-- 2) perekonnanimi pärast abielu lahutamist, kui lahutatud abikaasa taastas abielu eel viimati kantud perekonnanime või esimese abielu eel viimati kantud perekonnanime;
+- 2) perekonnanimi pärast abielu lahutamist;
 
 - 3) abielu lahutanud asutuse nimetus;
 

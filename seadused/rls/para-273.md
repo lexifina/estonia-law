@@ -8,7 +8,7 @@
 
 (4) Alla üheaastase välismaalase tähtajalise elamisloa taotluse läbivaatamise eest tasutakse riigilõivu 24 eurot ja välisesinduses 25 eurot.
 
-(5) Eesti kodanikust abikaasa või Eesti kodanikust lähedase sugulase juurde elama asumiseks tähtajalise elamisloa taotluse läbivaatamise eest tasutakse riigilõivu 31 eurot ja välisesinduses 60 eurot.
+(5) Eesti kodanikust abikaasa, registreeritud elukaaslase või Eesti kodanikust lähedase sugulase juurde elama asumiseks tähtajalise elamisloa taotluse läbivaatamise eest tasutakse riigilõivu 31 eurot ja välisesinduses 60 eurot.
 
 (6) Pikaajalise elaniku elamisloa taotluse ja pikaajalise elaniku elamisloa taastamise taotluse läbivaatamise eest tasutakse riigilõivu 64 eurot.
 

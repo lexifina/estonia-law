@@ -1,6 +1,6 @@
 # § 13. Avalduse menetlusse võtmine
 
-(1) Avalduse menetlusse võtmise määrus edastatakse võlgnikule ja maksejõuetusavalduse esitanud võlausaldajale. Kui avalduse on esitanud üks abikaasa, toimetatakse avalduse menetlusse võtmise määrus kätte teisele abikaasale.
+(1) Avalduse menetlusse võtmise määrus edastatakse võlgnikule ja maksejõuetusavalduse esitanud võlausaldajale. Kui avalduse on esitanud üks abikaasa või registreeritud elukaaslane, toimetatakse avalduse menetlusse võtmise määrus kätte teisele abikaasale või registreeritud elukaaslasele.
 
 (2) Kohus võib juba enne avalduse esitamist või menetlusse võtmise lahendamist kohaldada selle tagamiseks esialgset õiguskaitset, muu hulgas peatada täitemenetluse või muu sundtäitmise võlgniku vara suhtes, või kohaldada muud pankrotiavaldust tagavat abinõu.
 

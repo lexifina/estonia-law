@@ -20,6 +20,6 @@
 
 (5) Käesoleva paragrahvi lõikes 2 nimetatud töötamise aja hulka arvestatakse Euroopa Liidu kodanikust mitteolenevatel põhjustel Eesti Töötukassas töötuna arvel oleku aeg ning isiku haigusest või õnnetusjuhtumist tingitud mittetöötamise, töölt puudumise ja töölepingu lõpetamise järgne aeg.
 
-(6) Käesoleva paragrahvi lõike 2 punktis 1 sätestatud elamise ja töötamise perioodi ning käesoleva paragrahvi lõike 2 punktis 2 sätestatud elamise perioodi nõuet ei kohaldata, kui Euroopa Liidu kodanik on abielus Eesti kodanikuga.
+(6) Käesoleva paragrahvi lõike 2 punktis 1 sätestatud elamise ja töötamise perioodi ning käesoleva paragrahvi lõike 2 punktis 2 sätestatud elamise perioodi nõuet ei kohaldata, kui Euroopa Liidu kodanik on abielus või registreeritud kooselus Eesti kodanikuga.
 
 (7) Käesoleva paragrahvi lõike 2 punktides 1 ja 2 nimetatud õiguse omandamiseks loetakse lõike 2 punktis 4 sätestatud juhul teises Euroopa Liidu liikmesriigis töötatud aeg Eestis viibitud aja hulka.

@@ -10,7 +10,7 @@
 
 - 4) andma kindlustatu nõudmisel talle tõendi väljamaksetelt kinnipeetud töötuskindlustusmaksete kohta kalendriaastale järgneva aasta 1. veebruariks või kindlustatuga töösuhte lõppemisel koos lõpparvega;
 
-- 5) kindlustatu nõudmisel väljastama või edastama talle elektrooniliselt töö- või teenistussuhte või abikaasatasu maksmise lõpetamisel tõendi viimasel kolmel töötatud kalendrikuul makstud tasude liikide, suuruste ja tasudelt kinni peetud töötuskindlustusmakse kohta kalendrikuude kaupa, tema viimase töö- või teenistussuhte lõppemise aluse ja aja, abikaasatasu maksmise lõppemise aja, tema töösuhte pikkuse selle tööandja juures, ametniku teenistusstaaži pikkuse ning emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel oldud aja kohta.
+- 5) kindlustatu nõudmisel väljastama või edastama talle elektrooniliselt töö- või teenistussuhte või abikaasa- ja registreeritud elukaaslase tasu maksmise lõpetamisel tõendi viimasel kolmel töötatud kalendrikuul makstud tasude liikide, suuruste ja tasudelt kinni peetud töötuskindlustusmakse kohta kalendrikuude kaupa, tema viimase töö- või teenistussuhte lõppemise aluse ja aja, abikaasa- ja registreeritud elukaaslase tasu maksmise lõppemise aja, tema töösuhte pikkuse selle tööandja juures, ametniku teenistusstaaži pikkuse ning emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel oldud aja kohta.
 
 (1¹) Tööandja pankroti väljakuulutamise korral esitatakse käesoleva paragrahvi lõike 1 punktis 3 nimetatud deklaratsioon eraldi pankroti väljakuulutamisele eelneva ja sellele järgneva maksustamisperioodi osa kohta.
 

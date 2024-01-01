@@ -1,6 +1,6 @@
 # § 1. Abieluvararegister
 
-(1) Abieluvararegister on riiklik register, kuhu kantakse abieluvaralepingus toodud ning seaduses sätestatud juhtudel varalised õigused. Abieluvararegistri eesmärk on võimaldada saada kolmandatel isikutel teavet abikaasadevahelise varasuhte ning sellest tulenevate õiguste ja kohustuste kohta. Kui abieluvararegistris puuduvad andmed abikaasade kohta, siis eeldatakse, et abikaasade varalistele suhetele kohaldatakse varaühisuse varasuhet.
+(1) Abieluvararegister on riiklik register, kuhu kantakse andmed abieluvaralepingus või kooselulepingus sisalduvate varaliste õiguste kohta ning andmed muude varaliste õiguste kohta seaduses sätestatud juhtudel. Abieluvararegistri eesmärk on võimaldada kolmandatel isikutel saada teavet abikaasade või registreeritud elukaaslaste vahelise varasuhte ning sellest tulenevate õiguste ja kohustuste kohta. Kui abieluvararegistris puuduvad andmed abikaasade kohta, siis eeldatakse, et abikaasade varalistele suhetele kohaldatakse varaühisuse varasuhte sätteid.
 
 (1¹) Abieluvararegistrit peetakse elektrooniliselt.
 

@@ -8,7 +8,7 @@
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatud viisil ei saa avaldust esitada perekonnaseaduse §-s 85 sätestatud juhtudel, samuti juhul, kui lapse vanem on alaealine või piiratud teovõimega täisealine.
 
-(5) Kui lapse ema ei ole abielus ja lapse isa ei ole esitanud isaduse omaksvõtu avaldust, selgitab perekonnaseisuametnik avaldajale isaduse omaksvõtu avalduse esitamise võimalust, samuti võimalust nõuda põlvnemise tuvastamist kohtu korras.
+(5) Kui lapse sünni registreerimise avalduse esitab ema ja lapse isa või teise vanema andmete rahvastikuregistrisse kandmiseks puudub alus, selgitab perekonnaseisuametnik emale põlvnemise õiguslikku tähendust ja tagajärgi ning isast või teisest vanemast põlvnemise kindlakstegemise ja isa või teise vanema andmete rahvastikuregistrisse kandmise võimalusi.
 
 (6) Avalduse esitamise korral käesoleva paragrahvi lõikes 3 sätestatud viisil täidetakse käesoleva paragrahvi lõikes 5, § 26 lõikes 3 ja § 29 lõikes 2 sätestatud perekonnaseisuametniku selgitamiskohustus turvalise veebikeskkonna vahendusel kirjalikult. Avalduse esitaja on kohustatud kirjalikult kinnitama, et on aru saanud talle esitatud selgitustest.
 

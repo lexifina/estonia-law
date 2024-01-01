@@ -14,7 +14,7 @@
 
 - 6) andmed isiku seotuse kohta välisriigi luure- või julgeolekuteenistusega.
 
-(2) Päästeasutusse päästeteenistuja teenistuskohale, ametniku ametikohale või töötaja töökohale kandideerivalt isikult võib nõuda isikuankeedi esitamist. Otsuse isikuankeedi esitamise kohta teeb päästeasutus, kuhu isik teenistusse või tööle kandideerib. Isikuankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust teenistusse. Lisaks võib küsida andmeid sugulaste ja hõimlaste, sealhulgas vanemate, õe, venna, laste, abikaasa, samuti abieluga sarnanevas suhtes oleva elukaaslase ees- ja perekonnanime, isikukoodi, isikukoodi puudumisel sünniaega ja -kohta ning kontaktandmeid, et tagada neile seaduses ettenähtud sotsiaalsed tagatised ja vajaliku teabe edastamine kriisiolukorras.
+(2) Päästeasutusse päästeteenistuja teenistuskohale, ametniku ametikohale või töötaja töökohale kandideerivalt isikult võib nõuda isikuankeedi esitamist. Otsuse isikuankeedi esitamise kohta teeb päästeasutus, kuhu isik teenistusse või tööle kandideerib. Isikuankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust teenistusse. Lisaks võib küsida andmeid sugulaste ja hõimlaste, sealhulgas vanemate, õe, venna, laste, abikaasa, registreeritud elukaaslase, samuti abieluga sarnanevas suhtes oleva elukaaslase ees- ja perekonnanime, isikukoodi, isikukoodi puudumisel sünniaega ja -kohta ning kontaktandmeid, et tagada neile seaduses ettenähtud sotsiaalsed tagatised ja vajaliku teabe edastamine kriisiolukorras.
 
 (3) Käesoleva paragrahvi lõikes 2 nimetatud isikuankeedi vormi kehtestab valdkonna eest vastutav minister määrusega.
 

@@ -4,7 +4,7 @@
 
 (2) Nõukogu otsus on vastu võetud, kui selle poolt hääletas vähemalt neli nõukogu liiget. Käesoleva seaduse § 7 lõike 2 punktides 3 ja 10 nimetatud küsimuses on nõukogu otsus vastu võetud, kui selle poolt hääletasid kõik nõukogu liikmed.
 
-(3) Nõukogu liige teatab nõukogule, kui ta on isiklikult otseselt või kaudselt huvitatud arutamisele tulevast otsusest. Nõukogu liige on kohustatud teatama, kui tema laps, vanem, õde, vend, abikaasa, faktiline abikaasa, abikaasa või faktilise abikaasa laps, vanem, vend või õde on:
+(3) Nõukogu liige teatab nõukogule, kui ta on isiklikult otseselt või kaudselt huvitatud arutamisele tulevast otsusest. Nõukogu liige on kohustatud teatama, kui tema laps, vanem, õde, vend, abikaasa, registreeritud elukaaslane, faktiline abikaasa, abikaasa või registreeritud elukaaslase või faktilise abikaasa laps, vanem, vend või õde on:
 
 - 1) juhatuse liige või juhatuse liikmeks nimetatav isik, enne hääletamist käesoleva seaduse § 7 lõike 2 punktides 4–8 sätestatud küsimustes;
 

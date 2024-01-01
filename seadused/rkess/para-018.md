@@ -2,7 +2,7 @@
 
 (1) Nõusolekut piiratud teovõimega surnud isikult rakkude, kudede või elundite eemaldamiseks küsitakse järgmistelt isikutelt järgmises järjekorras:
 
-- 1) surnud isiku abikaasa või faktiline abikaasa;
+- 1) surnud isiku abikaasa, registreeritud elukaaslane või faktiline abikaasa;
 
 - 2) surnud isiku täisealine laps;
 

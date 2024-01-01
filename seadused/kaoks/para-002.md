@@ -8,9 +8,9 @@
 
 - 3) kui kaasomanik omandab kinnisasja mõttelise osa teiselt kaasomanikult;
 
-- 4) abikaasade ühisomandisse, kui vähemalt ühele abikaasadest käesolevas seaduses sätestatud kitsendusi ei kohaldata;
+- 4) abikaasade või registreeritud elukaaslaste ühisomandisse, kui vähemalt ühele abikaasadest või registreeritud elukaaslastest käesolevas seaduses sätestatud kitsendusi ei kohaldata;
 
-- 5) võõrandaja abikaasa, alaneja või üleneja sugulase poolt;
+- 5) võõrandaja abikaasa, registreeritud elukaaslase, alaneja või üleneja sugulase poolt;
 
 - 6) pärimise teel;
 

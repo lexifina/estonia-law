@@ -6,4 +6,4 @@
 
 (3) [Kehtetu]
 
-(4) Kandega ei ole seotud seadusest tulenevate varaliste õiguste tekkimine, muutumine ja lõppemine abikaasade endi vahelistes suhetes.
+(4) Kandega ei ole seotud seadusest tulenevate varaliste õiguste tekkimine, muutumine ja lõppemine abikaasade või registreeritud elukaaslaste endi vahelistes suhetes.

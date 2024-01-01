@@ -4,7 +4,7 @@
 
 - 1) taganemisõigus on pärimislepinguga kokku lepitud;
 
-- 2) õigustatud isik on pärandaja, tema abikaasa või pärandaja alaneja või üleneja sugulase vastu toime pannud kuriteo;
+- 2) õigustatud isik on pärandaja, tema abikaasa, registreeritud elukaaslase või pärandaja alaneja või üleneja sugulase vastu toime pannud kuriteo;
 
 - 3) teine lepingupool rikub tahtlikult oma seadusest tulenevat pärandaja ülalpidamise kohustust;
 
