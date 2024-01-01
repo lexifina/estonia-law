@@ -16,7 +16,9 @@
 
 - 6) telkimine, lõkke tegemine ja rahvaürituse korraldamine.
 
-(3) Käesoleva paragrahvi lõike 2 punktidega 4 ja 5 kehtestatud keeld ei laiene järelevalve- ja päästetöödele, loodusobjekti kaitse korraldamise ja valitsemisega seotud tegevusele ning kaitstava loodusobjekti valitseja nõusolekul teostatavale teadustegevusele.
+(3) Käesoleva paragrahvi lõike 2 punktis 4 kehtestatud keeld ei laiene järelevalve- ja päästetöödele, loodusobjekti kaitse korraldamise ja valitsemisega seotud tegevusele, kaitstava loodusobjekti valitseja nõusolekul tehtavale teadustegevusele ning riiklikule eluslooduse seirele ja kaitstava loodusobjekti valitseja korraldatud eluslooduse uuringule ja inventuurile.
+
+(3¹) Käesoleva paragrahvi lõike 2 punktis 5 kehtestatud keeld ei laiene järelevalve- ja päästetöödele, loodusobjekti kaitse korraldamise ja valitsemisega seotud tegevusele ning kaitstava loodusobjekti valitseja nõusolekul tehtavale teadustegevusele.
 
 (4) Kaitstava loodusobjekti säilitamiseks vajalike tegevustena või tegevustena, mis seda objekti ei kahjusta, võib sihtkaitsevööndis kaitse-eeskirjaga lubada:
 

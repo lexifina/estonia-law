@@ -14,12 +14,14 @@
 
 - 4) rändel olevate sookurgede, luikede, hanede ja laglede tekitatud kahju kuni 3200 euro ulatuses ühele isikule ühe viljalõikushooaja kohta;
 
-- 5) hundi, ilvese ja pruunkaru tekitatud kahju 100 protsendi ulatuses, olles kahjusummast eelnevalt lahutanud omaniku omavastutuse osa 64–128 eurot;
+- 5) hundi, ilvese ja pruunkaru tekitatud kahju kuni 100 protsendi ulatuses, olles kahjusummast eelnevalt lahutanud omaniku omavastutuse osa, mis võib olla 10–50 protsenti kogu kahju suurusest;
 
 - 6) kalakasvatusele meri- või kalakotka tekitatud kahju hüvitatakse vastavalt kalakasvatuses toituvate kotkaste pesitsusedukusele eksperdihinnangu alusel;
 
 - 7) euroopa naaritsa tekitatud kahju 100 protsendi ulatuses eksperdihinnangu alusel.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud kahjustuse ennetamiseks rakendatud abinõudele tehtud kulutused hüvitatakse 50 protsendi ulatuses, kusjuures ühele isikule makstav summa ei või ületada 3200 eurot ühe majandusaasta kohta.
+(3¹) Käesoleva paragrahvi lõikes 1 nimetatud kahju ei hüvitata, kui taotluste eelisjärjestuse kohaselt ei ole vähem eelistatud looma tekitatud kahju hüvitamiseks jooksva aasta riigieelarves vahendeid ette nähtud.
+
+(4) Käesoleva paragrahvi lõikes 1 nimetatud kahjustuse ennetamise abinõudele tehtud põhjendatud kulutused hüvitatakse kuni 50 protsendi ulatuses, kusjuures ühele isikule makstav summa ei või ületada 9600 eurot ühe majandusaasta kohta.
 
 (5) Looma tekitatud kahju hüvitamist korraldab Keskkonnaamet.
