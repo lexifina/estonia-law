@@ -1,6 +1,6 @@
-# § 46¹. Elektroonilise arestimissüsteemi kaudu edastatav korraldus
+# § 46¹. Täitmisregistri kaudu edastatav korraldus
 
-(1) Täitemenetluse seadustiku §-s 63¹ sätestatud elektroonilise arestimissüsteemi (edaspidi elektrooniline arestimissüsteem) kaudu esitab maksuhaldur elektroonilise korralduse, milles peavad sisalduma:
+(1) Täitemenetluse seadustiku §-s 63 sätestatud täitmisregistri (edaspidi täitmisregister) kaudu esitab maksuhaldur elektroonilise korralduse, milles peavad sisalduma:
 
 - 1) maksuhalduri nimetus ja registrikood;
 

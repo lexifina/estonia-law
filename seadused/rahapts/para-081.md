@@ -1,6 +1,6 @@
 # § 81. Maksekonto teabe automatiseeritud edastamise kohustuslikkus
 
-(1) Krediidi- ja finantseerimisasutus, kes on kliendile avanud maksekonto (edaspidi konto), millele on väljastatud IBAN-kood, või üürinud hoiulaeka, peab tagama, et täitemenetluse seadustiku §-s 63¹ nimetatud elektroonilise arestimissüsteemi kaudu on kättesaadavad vähemalt käesoleva paragrahvi lõigetes 1¹–1⁵ nimetatud andmed.
+(1) Krediidi- ja finantseerimisasutus, kes on kliendile avanud maksekonto (edaspidi konto), millele on väljastatud IBAN-kood, või üürinud hoiulaeka, peab tagama, et täitemenetluse seadustiku §-s 63 nimetatud täitmisregistri kaudu on kättesaadavad vähemalt käesoleva paragrahvi lõigetes 1¹–1⁵ nimetatud andmed.
 
 (1¹) Konto omaniku ja hoiulaeka üürile võtja kohta tehakse kättesaadavaks:
 

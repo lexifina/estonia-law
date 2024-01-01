@@ -12,7 +12,7 @@
 
 (6) Krediidiasutus edastab maksukohustuslase pangakonto arestimise korral viivitamata korralduse teinud maksuhaldurile posti teel või elektrooniliselt järgmised andmed:
 
-- 1) korralduse vastuvõtmise kuupäev ja kellaaeg, kui korraldus ei ole esitatud elektroonilise arestimissüsteemi kaudu;
+- 1) korralduse vastuvõtmise kuupäev ja kellaaeg, kui korraldus ei ole esitatud täitmisregistri kaudu;
 
 - 2) [Kehtetu]
 
