@@ -1,4 +1,4 @@
-# § 23. Töötleva üksuse riigisaladuse kaitset korraldava isiku või struktuuriüksuse tegevusele esitatavad nõuded
+# § 23. Töötleva üksuse riigisaladuse kaitset korraldava isiku või struktuuriüksuse ja infoturbejuhi tegevusele esitatavad nõuded
 
 (1) Töötleva üksuse riigisaladuse kaitset korraldav isik või struktuuriüksus peab:
 
@@ -44,4 +44,14 @@
 
 - 19) võtma seletusi isikutelt, kes on rikkunud «Riigisaladuse ja salastatud välisteabe seaduse» või selle alusel antud õigusakti nõudeid.
 
+(1¹) Töötlussüsteemi eest vastutava töötleva üksuse infoturbejuht peab osalema töötlussüsteemi:
+
+- 1) turvariskide hindamisel;
+
+- 2) oluliste muudatuste planeerimises;
+
+- 3) turbejuhendi ja kasutusjuhendi väljatöötamises.
+
 (2) Töötleva üksuse riigisaladuse kaitset korraldaval isikul või struktuuriüksuse asjaomastel töötajatel või ametnikel peab olema töötleva üksuse töödeldava teabe kõrgeimale salastatuse tasemele vastav juurdepääsuõigus.
+
+(3) Töötlussüsteemi eest vastutava töötleva üksuse infoturbejuhil peab olema töötlussüsteemis töödeldava teabe kõrgeimale salastatuse tasemele vastav juurdepääsuõigus.
