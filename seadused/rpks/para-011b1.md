@@ -8,7 +8,7 @@
 
 (4) Isikule paindliku vanaduspensioni määramisel, vanaduspensioni ümberarvutamisel või maksmise peatamisel arvutab Sotsiaalkindlustusamet vanaduspensioni käesoleva seaduse §-des 11 ja 24 sätestatud korras ning arvutamisel rakendatakse vanaduspensioni suurust suurendavat või vähendavat kordajat.
 
-(5) Vanaduspensioni suurust suurendavat kordajat rakendatakse, kui vanaduspension määratakse pärast käesoleva seaduse §-s 7 sätestatud pensioniikka jõudmist.
+(5) Vanaduspensioni suurust suurendavat kordajat rakendatakse, kui vanaduspension määratakse pärast käesoleva seaduse §-s 7 sätestatud või § 7¹ lõike 6 alusel kehtestatud pensioniikka jõudmist.
 
 (6) Vanaduspensioni suurust vähendavat kordajat rakendatakse, kui vanaduspension määratakse käesoleva seaduse § 9¹ lõikes 2 sätestatud pensionieas.
 
