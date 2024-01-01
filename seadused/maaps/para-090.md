@@ -12,9 +12,17 @@
 
 (6) Riigile kuuluva kinnisasja kaevandamiseks kasutada andmise korraldab riigivara valitseja või tema volitatud asutus.
 
-(7) Kaevandamiseks kasutada antud riigile kuuluva kinnisasja kasutamise tasu aastamäär on viis protsenti maa maksustamise hinnast, või kui on tehtud maa erakorraline hindamine, siis viis protsenti maa erakorralisel hindamisel määratud maa maksumusest. Riigile kuuluva kinnisasja kaevandamiseks kasutada andjal on õigus muuta kasutustasu suurust maa maksustamishinna muutumisel maa korralise hindamise käigus või maa erakorralise hindamise alusel pärast kolme aasta möödumist kasutusõiguse andmise lepingu sõlmimisest ning uuesti pärast kolme aasta möödumist tasu viimasest muutmisest.
+(7) Kaevandamiseks kasutada antud riigile kuuluva kinnisasja kasutamise tasu aastamäär on kolm protsenti maa maksustamise hinnast, või kui on tehtud maa erakorraline hindamine, siis kolm protsenti maa erakorralisel hindamisel määratud maa maksumusest.
 
-(8) Maa kasutamise õiguse saanud isik tasub kinnisasja kaevandamiseks kasutada andmisega seotud kulud.
+(7¹) Riigile kuuluva kinnisasja rendilepingu alusel kaevandamiseks kasutada andmise tasu suurus muutub järgmiselt:
+
+- 1) kinnisasja kasutamise tasu aastamäär, mis on määratud maa maksustamishinna alusel, muutub maa maksustamishinna muutumisel maa korralise hindamise käigus;
+
+- 2) kinnisasja kasutamise tasu aastamäära, mis on määratud maa erakorralise hindamise käigus, võib riik muuta maa erakorralise hindamise alusel pärast nelja aasta möödumist kasutusõiguse andmise lepingu sõlmimisest ning uuesti pärast nelja aasta möödumist tasu viimasest muutmisest.
+
+(7²) Kui riigile kuuluv kinnisasi on antud kaevandamiseks kasutada piiratud asjaõiguse seadmise lepingu alusel, võib riik nõuda kaevandamiseks kasutada andmise tasu aastamäära muutmist pärast nelja aasta möödumist piiratud asjaõiguse tekkimisest ja uuesti pärast nelja aasta möödumist tasu viimasest muutmisest. Aastamäära muutmisel võetakse aluseks maa kehtiv maksustamishind või maa erakorralise hindamise tulemus olenevalt tasu aastamäära määramise alusest.
+
+(8) Maa kasutamise õiguse saanud isik tasub kinnisasja kaevandamiseks kasutada andmisega seotud kulud. Kinnisasja kasutada andmise lepingu muutmise kulud kannab lepingu muutmise taotleja.
 
 (9) Kaevandamiseks kasutada antud riigile kuuluva kinnisasja või selle osa, millel kaevandamist ei toimu, võib kaevandamisloa omaja anda riigivara valitseja või tema volitatud asutuse nõusolekul allrendile. Allrendile andmine ei tohi takistada loast tulenevate kohustuste täitmist. Allrendile andmise lepingu peab kinnisasja kasutaja esitama kinnisasja kasutada andmise korraldajale, kes tagab selle avalikustamise riigi kinnisvararegistris.
 
