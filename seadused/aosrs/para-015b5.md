@@ -1,6 +1,6 @@
 # § 15⁵. Talumistasu suurus
 
-(1) Talumistasu suurus aastas on 7,5 protsenti maa maksustamishinnast korrutatuna kitsenduse ruumilise ja sisulise ulatuse koefitsientidega.
+(1) Talumistasu suurus aastas on 3,5 protsenti maa maksustamishinnast korrutatuna kitsenduse ruumilise ja sisulise ulatuse koefitsientidega.
 
 (2) Kitsenduse ruumilise ulatuse koefitsient on kitsenduse pindala suhe katastriüksuse pindalasse. Kitsenduse pindala eeldatakse olevat võrdne kitsendust põhjustava tehnovõrgu rajatise kaitsevööndi pindalaga. Kui tehnovõrgu rajatise kaitsevööndisse jääb rohkem kui 90 protsenti koormatud katastriüksuse pindalast, siis eeldatakse, et kitsenduse pindala võrdub katastriüksuse pindalaga.
 
@@ -16,6 +16,8 @@
 
 - 2) tehnovõrgu rajatise selle osa talumise eest, mis on vajalik ainult samal kinnisasjal teenuse tarbimiseks.
 
-(7) Talumistasu ei maksta, kui selle suurus ühe kinnisasja kohta on alla ühe euro.
+(7) Talumistasu ei maksta, kui selle suurus isiku omandis olevate kinnisasjade eest kokku on tehnovõrgu või -rajatise omaniku kohta alla viie euro.
 
 (8) Maa maksustamishinna suuruse arvutamisel lähtutakse Maa-ameti andmetest.
+
+(9) Talumistasu võib 2024. aastal muutuda kuni 33 protsenti ja 2025. aastal kuni 66 protsenti 2022. aasta korralise hindamise ja 2001. aasta korralise hindamise tulemuste alusel määratud maa maksustamishindade alusel arvutatud talumistasude vahest.

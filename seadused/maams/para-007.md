@@ -8,7 +8,7 @@
 
 (2²) Kui maksumaksjale kuulub mitu maatükki või ta kasutab mitut ühe kohaliku omavalitsuse üksuse haldusterritooriumil asuvat maatükki, summeeritakse maatükkide eest tasumisele kuuluvad maksusummad, arvestamata käesoleva paragrahvi lõikes 3 sätestatut.
 
-(2³) Maamaksuteatega koos saadetakse maksumaksjale maa maksustamishinna akt.
+(2³) [Kehtetu]
 
 (3) Maamaksu ei määrata ja maksuteadet ei väljastata, kui maksusumma on alla 5 euro.
 
