@@ -34,7 +34,7 @@ Koja ülesanded on muu hulgas:
 
 - 15) kohtutäiturite tegevuse kohta statistiliste aruannete koostamine ja avaldamine seaduses sätestatud korras;
 
-- 16) andmete väljastamine täitemenetlusregistrist selleks õigustatud isikutele;
+- 16) andmete väljastamine täitmisregistrist selleks õigustatud isikutele;
 
 - 17) kohtutäiturite ja pankrotihaldurite arhiveeritavate dokumentide haldamise korraldamine ameti- või kutsekogu otsuse alusel;
 

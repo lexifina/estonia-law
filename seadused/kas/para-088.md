@@ -44,7 +44,7 @@
 
 - 2) tagatisvara halduril pandikirjaportfelli omandavale krediidiasutusele pandikirjaseaduse § 45 alusel pandikirjaportfelli tervikuna võõrandamise lepingu sõlmimiseks ja täitmiseks.
 
-(5) Kirjalikus või elektroonilises vormis või täitemenetluse seadustiku §-s 63¹ sätestatud elektroonilise arestimissüsteemi (edaspidi elektrooniline arestimissüsteem) kaudu esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladuse:
+(5) Kirjalikus või elektroonilises vormis või täitemenetluse seadustiku §-s 63 sätestatud täitmisregistri (edaspidi täitmisregister) kaudu esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladuse:
 
 - 1) kohtule kohtumenetlust reguleerivates seadustes ettenähtud juhtudel ja korras;
 
@@ -112,7 +112,7 @@
 
 - 3) käesoleva lõike punktides 1 ja 2 nimetatud kliendi tegeliku kasusaaja kohta.
 
-(6³) Käesoleva paragrahvi lõikes 5 nimetatud järelepärimises, mis on esitatud elektroonilise arestimissüsteemi kaudu, tuleb märkida:
+(6³) Käesoleva paragrahvi lõikes 5 nimetatud järelepärimises, mis on esitatud täitmisregistri kaudu, tuleb märkida:
 
 - 1) järelepärimise edastanud isiku identifitseerimist võimaldavad andmed;
 
@@ -122,7 +122,7 @@
 
 - 4) järelepärimise esitamise õiguslik alus.
 
-(6⁴) Krediidiasutus ei ole kohustatud kontrollima elektroonilise arestimissüsteemi kaudu esitatud järelepärimise andmeväljadele sisestatud andmete õigsust.
+(6⁴) Krediidiasutus ei ole kohustatud kontrollima täitmisregistri kaudu esitatud järelepärimise andmeväljadele sisestatud andmete õigsust.
 
 (7) Isikud, kellele on avaldatud pangasaladus, võivad seda kasutada ainult õigusaktidest tulenevate ülesannete täitmiseks ja järelepärimises nimetatud eesmärgil ning neile laieneb pangasaladuse tähtajatu hoidmise kohustus ja vastutus, kui seadusest ei tulene teisiti.
 
