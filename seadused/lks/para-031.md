@@ -24,7 +24,7 @@
 
 - 10) sõidukiga, maastikusõidukiga või ujuvvahendiga sõitmine, välja arvatud liinirajatiste hooldamiseks vajalikeks töödeks ja maatulundusmaal metsamajandustöödeks või põllumajandustöödeks;
 
-- 11) telkimine, lõkketegemine ja rahvaürituse korraldamine selleks ettevalmistamata ja kaitseala valitseja poolt tähistamata kohas;
+- 11) telkimine, lõkketegemine ja rahvaürituse korraldamine kaitseala valitseja nõusolekul selleks ettevalmistamata ja tähistamata kohas;
 
 - 12) roo varumine külmumata pinnasel.
 

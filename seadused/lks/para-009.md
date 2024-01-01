@@ -4,7 +4,7 @@
 
 (2) Loodusobjekti kohaliku kaitse alla võtmise menetluse algatab ja viib läbi kohalik omavalitsus.
 
-(3) Kaitse alla võtmise menetluse läbiviija avaldab teate loodusobjekti kaitse alla võtmise menetluse algatamise kohta ametlikus väljaandes Ametlikud Teadaanded ning vähemalt ühes üleriigilise levikuga ajalehes ja kohalikus ajalehes. Loodusobjekti kohaliku omavalitsuse tasandil kaitse alla võtmise menetluse algatamise teade avaldatakse kohalikus ajalehes.
+(3) Kaitse alla võtmise menetluse läbiviija avaldab teate loodusobjekti kaitse alla võtmise menetluse algatamise kohta ametlikus väljaandes Ametlikud Teadaanded ning vähemalt ühes üleriigilise levikuga ajalehes või kohalikus ajalehes. Loodusobjekti kohaliku omavalitsuse tasandil kaitse alla võtmise menetluse algatamise teade avaldatakse kohalikus ajalehes.
 
 (4) Teade peab sisaldama teavet:
 
