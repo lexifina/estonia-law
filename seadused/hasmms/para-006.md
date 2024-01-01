@@ -2,18 +2,18 @@
 
 Hasartmängumaksu määr on:
 
-- 1) 1278,23 eurot ühe mängulaua kohta;
+- 1) 1406 eurot ühe mängulaua kohta;
 
 - 2) 300 eurot õnnemängu korraldamiseks kasutatava ühe mänguautomaadi kohta ja 10 protsenti hasartmängukorraldaja õnnemängu korraldamiseks kasutatavatel mänguautomaatidel tehtud panustest laekunud summast, millest on maha arvatud võidud;
 
-- 3) 31,95 eurot ühe osavusmängu mänguautomaadi kohta;
+- 3) 32 eurot ühe osavusmängu mänguautomaadi kohta;
 
-- 4) 18 protsenti § 1 lõike 1 punktis 2 sätestatud summast;
+- 4) 22 protsenti käesoleva seaduse § 1 lõike 1 punktis 2 sätestatud summast;
 
-- 5) 18 protsenti § 1 lõike 1 punktis 3 sätestatud summast;
+- 5) 22 protsenti käesoleva seaduse § 1 lõike 1 punktis 3 sätestatud summast;
 
-- 6) 5 protsenti § 1 lõike 1 punktis 4 sätestatud summast;
+- 6) 6 protsenti käesoleva seaduse § 1 lõike 1 punktis 4 sätestatud summast;
 
-- 7) 5 protsenti § 1 lõike 1 punktis 5 sätestatud summast;
+- 7) 6 protsenti käesoleva seaduse § 1 lõike 1 punktis 5 sätestatud summast;
 
-- 8) 5 protsenti käesoleva seaduse § 1 lõike 1 punktide 6–9 alusel arvestatud summast.
+- 8) 6 protsenti käesoleva seaduse § 1 lõike 1 punktide 6–9 alusel arvestatud summast.
