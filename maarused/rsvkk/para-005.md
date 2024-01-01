@@ -184,7 +184,7 @@
 
 (12) Kaitseväe ja Kaitseliidu militaargeograafia valdkonda käsitleva teabe osas on riigisaladuseks:
 
-- 1)
+- 1) [Kehtetu]
 
 - 2) [Kehtetu]
 
