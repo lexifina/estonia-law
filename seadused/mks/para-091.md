@@ -7,3 +7,5 @@
 (3) Kui isik ei täida talle haldusaktiga pandud kohustust hoiatuses märgitud tähtpäevaks, peab ta tasuma hoiatuses märgitud sunniraha. Maksuhaldur esitab isikule sunniraha tasumise nõude korraldusega, määrab selles tasumise tähtaja ning teeb hoiatuse, et sunniraha tähtajal tasumata jätmise korral nõue sundtäidetakse vastavalt käesoleva seaduse §-dele 128–132.
 
 (4) Maksuhalduri poolt sellesama deklaratsiooni esitamiseks või selles puuduste kõrvaldamiseks tähtaja määramisel ei või esimesel korral rakendatav sunniraha ületada 1300 eurot ja teisel korral 2000 eurot. Maksuhalduri poolt sama deklaratsiooni või selle paranduste esitamisele sundimiseks määratud sunniraha ei või kokku ületada 3300 eurot.
+
+(5) Käesolevas paragrahvis sätestatut kohaldatakse ka käibemaksuseaduses sätestatud makseteenuse pakkuja arvestuse pidamise ja aruandluskohustuse rikkumise korral.

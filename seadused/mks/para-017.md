@@ -42,7 +42,9 @@
 
 - 15) isik, kelle andmeid töödeldakse tolliseaduse § 13 lõikes 1 sätestatud alusel ja sama seaduse §-s 4 ning tolliseadustiku artiklis 3 sätestatud ülesannete täitmiseks;
 
-- 16) isik, kelle andmeid kogutakse vedelkütuse seaduse alusel.
+- 16) isik, kelle andmeid kogutakse vedelkütuse seaduse alusel;
+
+- 17) makseteenuse pakkuja käibemaksuseaduse § 36¹ tähenduses ja makse saaja, kelle andmeid töödeldakse käibemaksuseaduse § 36¹ alusel.
 
 (2¹) Registris peetakse eraldi arvestust iga registrisse kantud isiku käesolevast seadusest, maksuseadusest, hasartmänguseadusest, vedelkütuse seadusest ja tollialastest õigusaktidest tulenevate õiguste ja kohustuste kohta, samuti käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste ning nende täitmise kohta.
 

@@ -18,6 +18,8 @@
 
 - 7) [Kehtetu]
 
-- 8) teostada riiklikku järelevalvet ehitustööde andmete esitamise kohustuse täitmise üle.
+- 8) teostada riiklikku järelevalvet ehitustööde andmete esitamise kohustuse täitmise üle;
+
+- 9) teostada riiklikku järelevalvet käibemaksuseaduses sätestatud makseteenuse pakkuja arvestuse pidamise ja aruandluskohustuse täitmise üle.
 
 (3) Maksuhaldur viib menetluse läbi võimalikult lihtsalt, kiirelt ja efektiivselt, vältides üleliigseid kulutusi ja ebamugavusi, järgides sealjuures haldusmenetluse üldpõhimõtteid ja tagades menetlusosaliste õiguste kaitse.
