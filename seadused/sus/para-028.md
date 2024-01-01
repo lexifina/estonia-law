@@ -12,6 +12,8 @@
 
 - 3) isiku arvelduskontole välisriigis, kusjuures hüvitise saaja maksab oma makseteenuse pakkuja nõutavad tasud, kui välislepinguga ei ole sätestatud teisiti.
 
-(4) Seadus võib sätestada rahalise hüvitise väljamaksmise käesoleva paragrahvi lõikes 3 sätestatust erineval viisil.
+(3¹) Hüvitise andjal on õigus maksta isikule kõik rahalised hüvitised ühele arvelduskontole.
+
+(4) Seadus võib sätestada rahalise hüvitise väljamaksmise käesoleva paragrahvi lõigetes 3 ja 3¹ sätestatust erineval viisil.
 
 (5) Hüvitise andja peatab rahalise hüvitise maksmise, kui isiku arvelduskontole kantud rahaline hüvitis laekub hüvitise andjale tagasi kahel järjestikusel kuul. Hüvitise andja teeb hüvitise peatamise haldusakti isikule teatavaks käesoleva seaduse §-s 27 sätestatud korras.
