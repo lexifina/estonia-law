@@ -20,7 +20,7 @@
 
 - 5) elektrienergia tootja elektrituruseaduse tähenduses, kellel on elektrienergia tootmishinna kooskõlastamise kohustus.
 
-(6) Kui käesoleva paragrahvi lõike 5 punktis 1 nimetatud ettevõtja on hinna kooskõlastanud hinnavalemi alusel, arvutatakse järelevalvetasu aluseks olev müügitulu vastavalt kehtivale hinna kooskõlastamise haldusaktile.
+(6) Kui käesoleva paragrahvi lõike 5 punktis 1 nimetatud ettevõtja on hinna kooskõlastanud hinnavalemi alusel, arvutatakse järelevalvetasu aluseks olev müügitulu vastavalt eelmise kalendriaasta 15. juuli seisuga antud hinna kooskõlastamise haldusaktile.
 
 (7) Ettevõtjad, kelle tegevuse üle teostab Konkurentsiamet seaduses sätestatud ulatuses järelevalvet ilma teenuste hindasid ja tasusid kooskõlastamata, maksavad järelevalvetasu vastavalt teenuste müügitulule eriseadusega reguleeritud turul.
 

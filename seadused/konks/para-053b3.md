@@ -2,7 +2,7 @@
 
 (1) Järelevalvetasu makstakse üks kord kalendriaastas.
 
-(2) Käesoleva seaduse § 53¹ lõikes 5 nimetatud ettevõtja puhul on järelevalvetasu arvutamise aluseks iga kalendriaasta 15. juuli seisuga antud haldusakt.
+(2) Käesoleva seaduse § 53¹ lõikes 5 nimetatud ettevõtja puhul on järelevalvetasu arvutamise aluseks eelneva kalendriaasta 15. juuli seisuga antud haldusakt.
 
 (3) Käesoleva seaduse § 53¹ lõike 8 punktis 1 nimetatud universaalse postiteenuse osutaja puhul võtab Konkurentsiamet järelevalvetasu väljaarvutamisel ja vastavasisulise korralduse andmisel aluseks postiteenuse osutaja poolt postiseaduse alusel üks kord kvartalis esitatava tulu- ja kuluarvestuse deklaratsiooni.
 
