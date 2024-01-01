@@ -2,7 +2,7 @@
 
 (1) Töötamise register on käesoleva seaduse § 17 lõikes 1 sätestatud registri alamregister, mida peetakse Maksu- ja Tolliametile, Tööinspektsioonile, Eesti Töötukassale, Tervisekassale, Sotsiaalkindlustusametile, Rahapesu Andmebüroole ning Politsei- ja Piirivalveametile seadusega pandud ülesannete täitmise tagamiseks.
 
-(2) Töötamise registri volitatud töötlejad on Tööinspektsioon ja Eesti Töötukassa. Töövaidluskomisjoni juhatajal või sekretäril on õigus teha käesoleva seaduse § 25⁵ punktis 4 nimetatud otsuse alusel töövaidluse lahendamise seaduse §-s 63 nimetatud kandeid. Töötukassal on õigus teha käesoleva seaduse § 25⁵ punktis 3 nimetatud dokumendi alusel kandeid, juhul kui selle alusel tuvastatakse õigus töötuskindlustuse seaduse alusel määratavale hüvitisele või tööturuteenuste ja -toetuste seaduse alusel määratavale töötutoetusele.
+(2) Töötamise registri volitatud töötlejad on Tööinspektsioon ja Eesti Töötukassa. Töövaidluskomisjoni juhatajal või sekretäril on õigus teha käesoleva seaduse § 25⁵ punktis 4 nimetatud otsuse alusel töövaidluse lahendamise seaduse §-s 63 nimetatud kandeid. Töötukassal on õigus teha käesoleva seaduse § 25⁵ punktis 3 nimetatud dokumendi alusel kandeid, juhul kui selle alusel tuvastatakse õigus töötuskindlustuse seaduse alusel määratavale hüvitisele või tööturumeetmete seaduse alusel määratavale töötutoetusele.
 
 (3) Käesolevas jaos kasutatakse töötamise registriga seotud mõisteid järgmises tähenduses:
 
@@ -50,13 +50,13 @@
 
 - 15) [Kehtetu]
 
-- 16) pikaajalisse välislähetusse saadetud ametnikuga kaasas olev mittetöötav abikaasa, kellele makstakse abikaasatasu avaliku teenistuse seaduse § 46 alusel, või välisteenistujaga või pikaajalises lähetuses Eesti Vabariigi välisesinduses töötava haldusteenistujaga kaasas olev mittetöötav abikaasa, kellele makstakse abikaasatasu välisteenistuse seaduse § 67 alusel;
+- 16) pikaajalisse välislähetusse saadetud ametnikuga kaasas olev mittetöötav abikaasa või registreeritud elukaaslane, kellele makstakse abikaasa- ja registreeritud elukaaslase tasu avaliku teenistuse seaduse § 46 alusel, või välisteenistujaga või pikaajalises lähetuses Eesti Vabariigi välisesinduses töötava haldusteenistujaga kaasas olev mittetöötav abikaasa või registreeritud elukaaslane, kellele makstakse abikaasa- ja registreeritud elukaaslase tasu välisteenistuse seaduse § 67 alusel;
 
 - 17) ettevõtlustulu maksu maksja ettevõtlustulu lihtsustatud maksustamise seaduse tähenduses;
 
 (5) Töötamise registrisse kantakse andmed äriühingus ja füüsilisest isikust ettevõtja juures ettevõtja majandushuvides töötavate tasu mittesaavate isikute kohta.
 
-(5¹) Töötamise registrisse võib kanda andmed käesoleva seaduse § 20² lõikes 2 nimetatud füüsilisest isikust ettevõtja majandustegevuses osaleva abikaasa kohta.
+(5¹) Töötamise registrisse võib kanda andmed käesoleva seaduse § 20² lõikes 2 nimetatud füüsilisest isikust ettevõtja majandustegevuses osaleva abikaasa või registreeritud elukaaslase kohta.
 
 (6) Töötamise registri kande õigsuse eest vastutab kande tegija.
 
