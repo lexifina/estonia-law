@@ -6,7 +6,7 @@
 
 (3) Isikul võib olla vaid üks pensionikonto.
 
-(4) Pensionikonto kohta kantakse registrisse käesoleva seaduse § 5 lõike 4 punktides 1–3, 6 ja 7 nimetatud andmed ning:
+(4) Pensionikonto kohta kantakse registrisse käesoleva seaduse § 5 lõike 4 punktides 1, 3, 6 ja 7 nimetatud andmed ning:
 
 - 1) selle pensionifondi nimetus, mille osakuid pensionikonto omaja omandab;
 
@@ -22,4 +22,8 @@
 
 - 4) pensionikonto omaja arveldusteks kasutatava pangakonto number ning vajaduse korral selle krediidiasutuse ärinimi, aadress ja muud pangaülekande tegemiseks vajalikud andmed, kus pangakonto on avatud;
 
-- 5) isiku valik temale teatiste edastamise viisi kohta.
+- 5) isiku valik temale teatiste edastamise viisi kohta;
+
+- 6) isiku e-posti aadress ja telefoninumber;
+
+- 7) isiku residentsus.
