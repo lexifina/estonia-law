@@ -44,7 +44,7 @@
 
 - 14) sellise kosmeetikatoote, mis ei ole alkohol, tootmiseks kasutatav piiritus;
 
-- 15) sellise desinfektandi, mille KNi esimesed kuus numbrit on 3808 94 ja mis ei ole jaemüügi korras müüdav alkohol, tootmiseks kasutatav piiritus;
+- 15) piiritus, mida kasutatakse sellise desinfektandi tootmiseks, mille KNi esimesed kuus numbrit on 3808 94, mis on pakendis mahuga kuni viis liitrit ja mis ei ole jaemüügi korras müüdav alkohol;
 
 - 16) alkohol, mis kasutatakse äädika, mille KNi esimesed neli numbrit on 2209, tootmiseks;
 
