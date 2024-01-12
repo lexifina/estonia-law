@@ -19,3 +19,7 @@
 - 7) vajaduse korral muid asjakohaseid andmeid.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud aruandes esitatava täpsustatud andmekoosseisu ja aruande esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(4) Joogivee käitleja, kes osutab teenust ühisveevärgi ja -kanalisatsiooni süsteemi kaudu, mis varustab joogiveega vähemalt 10 000 kuupmeetrit ööpäevas või teenindab vähemalt 50 000 inimest, kasutab selle süsteemi veelekete taseme ja veelekete vähendamise võimaluste hindamisel taristu lekkeindeksil põhinevat hindamise meetodit või muud asjakohast meetodit. Hindamisel võetakse arvesse asjakohaseid rahvatervishoiu, keskkonna-, tehnilisi ja majanduslikke aspekte.
+
+(5) Kui Euroopa Komisjon on taristu veelekete tasemele kehtestanud künnisväärtuse, peab veelekete tase olema künnisväärtusest väiksem. Kui käesoleva paragrahvi lõikes 4 sätestatud joogivee käitleja taristu veelekete tase ületab kehtestatud künnisväärtuse, koostab joogivee käitleja veelekete vähendamise tegevuskava, mis on lõikes 1 nimetatud aruande osaks.
