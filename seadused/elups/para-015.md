@@ -18,6 +18,8 @@
 
 - 6) põlluraamatu elektroonilise pidamise kohustuse;
 
+- 6¹) käesoleva seaduse § 113 lõikes 6¹ nimetatud põllumajandusandmete varamusse andmete esitamise kohustuse;
+
 - 7) toetuse vähendamise täpsemad alused ja korra;
 
 - 8) toetuse ühikumäära vähendamise täpsemad alused ja korra;

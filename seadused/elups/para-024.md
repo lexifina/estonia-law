@@ -20,6 +20,8 @@
 
 - 8) põlluraamatu elektroonilise pidamise kohustuse;
 
+- 8¹) käesoleva seaduse § 113 lõikes 6¹ nimetatud põllumajandusandmete varamusse andmete esitamise kohustuse;
+
 - 9) taotluse esitamise ja menetlemise tingimused ning korra;
 
 - 10) taotluse hindamise kriteeriumid, hindamise tingimused ja korra ning taotluse eelistamise võimalused võrdsete näitajatega taotluste korral;
