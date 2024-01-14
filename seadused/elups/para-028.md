@@ -37,3 +37,5 @@
 (7) Kui hindamistulemuste alusel väljavalitud ja vajaduse korral paremusjärjestusse seatud nõuetekohast maaelu arengu toetuse taotlust ei ole võimalik täies ulatuses rahuldada, sest taotletava toetuse suurus ületab sekkumise, sekkumise raames toetatava tegevuse või muu strateegiakavas nimetatud aluse kohta sama aasta maaelu arengu toetusteks ettenähtud vahendite jäägi, tehakse taotluse rahuldamata jätmise otsus, kui toetuse andmise tingimustes ei ole sätestatud teisiti.
 
 (8) PRIA teeb nende nõuetekohaseks tunnistatud LEADER-projektitoetuse taotluste osalise või täieliku rahuldamise otsuse, mille kohta on kohalik tegevusrühm teinud taotluste rahastamisettepaneku.
+
+(9) Nõuandeteenuse osutamiseks toetuse taotlemise korral loetakse toetuse taotlus rahuldatuks, kui käesoleva seaduse § 48 lõikes 2 nimetatud asutus kannab isiku nõuandeteenuse osutajate nimekirja, välja arvatud juhul, kui nimetatud asutus on ise taotleja.

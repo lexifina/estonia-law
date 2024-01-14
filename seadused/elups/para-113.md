@@ -8,7 +8,7 @@
 
 - 3) ühise põllumajanduspoliitika abinõu rakendamise käigus tehtud otsuste, sõlmitud lepingute ja sooritatud toimingute andmed.
 
-(2) Registri osad on lisaks käesoleva paragrahvi lõikes 1 sätestatule põllumassiivi kaart, võrdlushindade kataloog ja seaduses sätestatud muu andmekogum.
+(2) Registri osad on lisaks käesoleva paragrahvi lõikes 1 sätestatule põllumassiivi kaart, võrdlushindade kataloog, põllumajandusandmete varamu ja seaduses sätestatud muu andmestik.
 
 (3) Põllumassiivi kaart koostatakse maakatastriseaduse §-s 13¹ nimetatud kõlvikukaardi ja §-s 14¹ nimetatud aluskaartide alusel.
 
@@ -18,4 +18,10 @@
 
 (6) Võrdlushindade kataloogi kantavate asjade ja teenuste loetelu, piirhinna mõistlikkuse kontrollimise ja kinnitamise ning andmete kataloogi kandmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
+(6¹) Põllumajandusandmete varamusse kantakse põllumajandusliku tegevuse andmed, mille esitamise kohustus kaasneb ühise põllumajanduspoliitika abinõus osalemisega või mis esitatakse PRIA e-teenuse keskkonnas avatud e-teenuse kasutamise korral vabatahtlikult.
+
+(6²) Isiku nõudmisel lõpetab PRIA põllumajandusandmete varamusse vabatahtlikult esitatud andmete edasise töötlemise ja tagastab need isikule ning kustutab põllumajandusandmete varamust.
+
 (7) Registrisse kantud andmete õigsuse eest vastutab nende esitaja. Registrisse kantud andmete muutumise korral esitatakse viivitamata avaldus andmete muutmiseks.
+
+(8) Registrisse kantud isikuandmeid säilitatakse kuni kümme aastat nende saamisest arvates, kui Euroopa Liidu õigusaktides või käesolevas seaduses ei ole sätestatud teisiti.

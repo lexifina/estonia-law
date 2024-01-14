@@ -4,4 +4,4 @@
 
 (2) Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2116 artikli 65 lõikes 2 nimetatud pindala- ja loomapõhiste maaelu arengu toetuste puhul loetakse taotlus kindlaksmääratud toetusõigusliku maa ja looma osas nõuetekohaseks ka siis, kui toetust on taotletud muu hulgas kindlaks määramata maa ja looma kohta. See ei välista käesoleva seaduse 12. peatükis sätestatud kaitsemeetme kohaldamist.
 
-(3) Taotluse vastavust toetuse saamise nõuetele kontrollib PRIA, Põllumajandus- ja Toiduamet, Keskkonnaamet või riigi sihtasutus toetuse andmise tingimustes sätestatud juhul ja ulatuses.
+(3) Taotluse vastavust toetuse saamise nõuetele kontrollib PRIA, Põllumajandus- ja Toiduamet, Keskkonnaamet, riigi sihtasutus või käesoleva seaduse § 48 lõikes 2 nimetatud asutus toetuse andmise tingimustes sätestatud juhul ja ulatuses.
