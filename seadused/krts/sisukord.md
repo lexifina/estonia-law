@@ -32,6 +32,8 @@
 
 - 9. jagu Korteriühistu maksejõuetuse erisused
 
+3¹. peatükk Korteriomandite esemeks oleva kinnisasja jagamine
+
 4. peatükk Korteriomandite ja korteriühistu lõppemine
 
 5. peatükk Korterihoonestusõigus
