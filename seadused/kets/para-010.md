@@ -8,7 +8,7 @@
 
 - 2) põllumajandusmaa, sealhulgas katmikalade niisutamiseks;
 
-- 3) kalakasvatuse tarbeks.
+- 3) vesiviljeluse tarbeks.
 
 - 4) [Kehtetu]
 
