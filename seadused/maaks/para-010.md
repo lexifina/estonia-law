@@ -2,7 +2,7 @@
 
 (1) Lihtsad maakorraldustoimingud on käesoleva seaduse §-des 12–15 loetletud toimingud, mis viiakse läbi korraldatavate kinnisasjade omanike taotlusel.
 
-(1¹) Lihtsate maakorraldustoimingute läbiviimisel tehakse käesoleva seaduse § 14 lõikes 3 nimetatud toiming juhul, kui kinnisasi on koormatud servituudiga.
+(1¹) Lihtsate maakorraldustoimingute läbiviimisel tehakse käesoleva seaduse § 14 lõikes 3 nimetatud toiming juhul, kui kinnisasi on koormatud kitsendusega.
 
 (2) Ümberkruntimist võib algatada käesoleva seaduse § 17 2. lõikes nimetatud isikute taotlusel.
 
