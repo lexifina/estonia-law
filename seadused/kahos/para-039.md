@@ -22,10 +22,14 @@
 
 - 3) sundvalduse tasu, selle maksmise kord ja
 
-- 4) põhjendatud juhul info varalise kahju hüvitamise kohta.
+- 4) põhjendatud juhul info varalise kahju hüvitamise kohta;
 
-(8) Sundvalduse seadmise otsuse lisaks on sundvalduse ala asendiplaan.
+- 5) maakatastri sundvalduse ruumiandmete tunnus.
 
-(9) Sundvalduse seadja esitab seitsme päeva jooksul sundvalduse seadmise otsuse jõustumise päevast arvates ehitisregistrile sundvalduse seadmise otsuse ning maakatastri pidajale sundvalduse seadmise otsuse ja masinloetaval kujul sundvalduse ruumilise ulatuse andmed.
+(8) [Kehtetu]
+
+(8¹) Sundvalduse ruumiandmed määratakse ja registreeritakse maakatastris ruumiandmetena.
+
+(9) Sundvalduse seadja esitab maakatastrile sundvalduse seadmise otsuse seitsme päeva jooksul otsuse vastuvõtmisest arvates.
 
 (10) Isik, kelle kasuks sundvaldus seatakse, võib kinnisasja kasutada ainult sundvalduse seadmise otsuses ettenähtud eesmärgil.

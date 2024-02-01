@@ -1,5 +1,3 @@
-# § 36. Plaani esitamine
+# § 36. Ruumiandmete kättesaadavaks tegemine
 
-(1) Kinnistusosakonnale esitatakse riigi maakatastri pidaja väljastatud kinnistu plaani koopia või skeem, kui see on vajalik kande mõistmiseks.
-
-(2) Notariaalsel tõestamisel kasutatud kinnistu plaani koopia või skeem on notariaalakti osa.
+Kinnistusosakonnale esitatakse viide kandega seotud õiguse ruumiandmetele maakatastris, kui see on vajalik kande mõistmiseks. Viite asemel võib esitada katastrikaardi skeemi, kui ruumiandmete määramine maakatastris ei ole tehniliselt võimalik või on oluliselt raskendatud.

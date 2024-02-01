@@ -2,7 +2,7 @@
 
 (1) Tehingu tõestamiseks tuleb notariaalakt notari juuresolekul osalejatele ette lugeda, nende poolt heaks kiita ning osalejate ja notari poolt omakäeliselt allkirjastada. Ilma heakskiitmise ja allkirjastamiseta on tõestamine tühine.
 
-(2) Ettelugemine hõlmab ka notariaalaktile lisatud dokumendi ettelugemist. Käesoleva seaduse §-des 10 ja 12 nimetatud dokumente ei loeta ette. Kui notariaalaktis viidatakse kaardile, joonisele või illustratsioonile, tuleb see ettelugemise asemel esitada osalejatele läbivaatamiseks. Pimedale tuleb kaarti, joonist või illustratsiooni läbivaatamise asemel piisavalt kirjeldada.
+(2) Ettelugemine hõlmab ka notariaalaktile lisatud dokumendi ettelugemist. Käesoleva seaduse §-des 10 ja 12 nimetatud dokumente ei loeta ette. Kui notariaalaktis viidatakse kaardile, joonisele, maakatastri ruumiandmetele või illustratsioonile, tuleb see ettelugemise asemel esitada osalejatele läbivaatamiseks. Pimedale tuleb kaarti, joonist, maakatastri ruumiandmeid või illustratsiooni läbivaatamise asemel piisavalt kirjeldada.
 
 (3) Enne heakskiitmist tuleb notariaalakt anda osalejale läbivaatamiseks.
 

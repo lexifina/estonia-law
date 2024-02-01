@@ -6,7 +6,9 @@
 
 - 1) kinnistatava katastriüksuse katastritunnuse, sihtotstarbe, aadressiandmed, pindala, katastripidaja märke selle olemasolul ning ligipääsu katastrikaardile elektroonilise keskkonna kaudu;
 
-- 2) käesoleva lõike punktis 1 nimetatud andmete muudatused.
+- 2) käesoleva lõike punktis 1 nimetatud andmete muudatused;
+
+- 3) piiratud asjaõiguse ja kinnistusraamatu märkega tagatud õiguse kohta katastris loodud ruumiandmete tunnuse.
 
 (2¹) [Kehtetu]
 
@@ -16,11 +18,13 @@
 
 - 2) andmed omaniku ja/või hoonestaja kohta ja nendega seotud muudatused;
 
-- 3) andmed kinnistu ühendamise ja jagamise kohta.
+- 3) andmed kinnistu ühendamise ja jagamise kohta;
 
 - 4) [Kehtetu]
 
 - 5) [Kehtetu]
+
+- 6) andmed kinnistut koormava piiratud asjaõiguse ja kinnistusraamatu märkega tagatud õiguse kohta.
 
 (3¹) Katastri ja kinnistusraamatu andmete elektroonilise ristkasutuse korral vahetatakse käesoleva paragrahvi 2. ja 3. lõikes nimetatud andmeid.
 

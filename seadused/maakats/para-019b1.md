@@ -1,6 +1,6 @@
 # § 19¹. Katastriüksuse kasutamise kitsenduste väljaselgitamine
 
-(1) Katastriüksuse kasutamise kitsenduste (edaspidi kitsendused) väljaselgitamine on kitsendusi põhjustavate objektide asukoha määramine nende registreerimiseks katastris.
+(1) Katastriüksuse kasutamise kitsenduse väljaselgitamine on kitsendust põhjustava objekti või õiguse asukoha määramine kitsenduse registreerimiseks katastris.
 
 (2) Kitsenduste andmete esitamise kohustus on:
 
@@ -8,4 +8,4 @@
 
 - 2) kitsendust põhjustavat objekti ja mõjuala sisaldava riikliku andmekogu pidajal 30 päeva jooksul andmekogus kitsenduse andmete registreerimisest või muutumisest arvates.
 
-(3) Kitsenduse andmed esitatakse katastrisse elektrooniliselt.
+(3) Kitsenduse andmed esitatakse katastrisse elektrooniliselt või määrates kitsenduse asukoha kitsenduste kaardil.
