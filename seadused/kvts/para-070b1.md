@@ -19,3 +19,7 @@
 (4) Kui lisaõppekogunemisel osalemise kohustusest teavitatakse teate avaldamisega ajalehes, tele- ja raadioprogrammides, internetiportaalis või veebilehel, võib selles märkida ainult selle üksuse nimetuse, mille koosseisu kuuluvatele sõjaaja ametikohtadele nimetatud reservis olevate isikute kohta see kehtib.
 
 (5) Lisaõppekogunemisel osalemise kohustusest teavitamisega käesoleva paragrahvi lõikes 3 nimetatud viisil loetakse lisaõppekogunemise teade reservis olevale isikule kättetoimetatuks.
+
+(6) Õppekogunemisele kutsutud reservis oleva isiku õppekogunemisel osalemise kohustusest teavitatakse reservis oleva isiku kirjalikul nõusolekul tema tööandjat ja õppeasutust vähemalt 30 päeva enne õppekogunemise toimumist.
+
+(7) Lisaõppekogunemisele kutsutud reservis oleva isiku lisaõppekogunemisel osalemise kohustusest teavitatakse reservis oleva isiku kirjalikul nõusolekul tema tööandjat enne lisaõppekogunemise toimumist või selle ajal.

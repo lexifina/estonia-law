@@ -14,7 +14,7 @@
 
 (7) Kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku terviseseisundit hindaval arstil on käesoleva seaduse § 26¹ lõike 1 punktides 2–4 sätestatud eesmärgil terviseseisundi hindamiseks õigus saada tervishoiuteenuse osutajalt teavet isiku terviseseisundi kohta ning tal on juurdepääs tervise infosüsteemis olevatele isikuandmetele, kui isik on käesolevas seaduses sätestatud teenistusalase tagatise taotlemisel andnud nõusoleku tema kohta tervise infosüsteemis olevate isikuandmete kasutamiseks.
 
-(8) Käesoleva seaduse § 216¹ lõike 3 alusel vaide lahendamisse kaasatud eriarstil on ülesannete täitmiseks õigus saada tervishoiuteenuse osutajalt teavet kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku terviseseisundi kohta ning tal on juurdepääs tervise infosüsteemis olevatele isikuandmetele, kui isik on vaide esitamisel andnud nõusoleku tema kohta tervise infosüsteemis olevate isikuandmete kasutamiseks.
+(8) Haldusmenetluse seaduse alusel vaide lahendamisse kaasatud eriarstil on ülesannete täitmiseks õigus saada tervishoiuteenuse osutajalt teavet kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku terviseseisundi kohta ning tal on juurdepääs tervise infosüsteemis olevatele isikuandmetele, kui isik on vaide esitamisel andnud nõusoleku tema kohta tervise infosüsteemis olevate isikuandmete kasutamiseks.
 
 (9) Kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku terviseseisundi hindamiseks vajalike tervise infosüsteemi andmete loetelu ning päringute perioodid kehtestab Vabariigi Valitsus määrusega.
 
