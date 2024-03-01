@@ -1,12 +1,12 @@
 # § 4. Registrisse kandmine
 
-(1) Ühing registreeritakse Tartu Maakohtu registriosakonnas.
+(1) Ühing registreeritakse äriregistris.
 
-(2) Registreerimisavalduses peavad ühingu kohta olema järgmised andmed:
+(2) Registreerimisavalduses peavad ühingu kohta olema järgmised andmed, mis kantakse registrisse:
 
 - 1) ärinimi;
 
-- 2) asukoht;
+- 2) asukoht, aadress ja elektronposti aadress;
 
 - 3) tegevusala;
 

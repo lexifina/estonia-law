@@ -6,6 +6,6 @@
 
 (3) Juhatuse liikme registrisse kandmise korral peab ta kinnitama, et puuduvad asjaolud, mis määruse artikli 19 lõike 1 kohaselt takistavad teda juhatuse liikmeks määrata, ning et talle on selgitatud juhatuse liikme kohustust anda kohtule piiramatult teavet.
 
-(4) Juhatuse liige peab esitama äriregistrile oma allkirja näidise.
+(4) [Kehtetu]
 
-(5) Käesoleva paragrahvi lõigetes 3 ja 4 sätestatut kohaldatakse ka uuele juhatuse liikmele.
+(5) Käesoleva paragrahvi lõikes 3 sätestatut kohaldatakse ka uuele juhatuse liikmele.

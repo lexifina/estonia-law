@@ -8,7 +8,7 @@
 
 - 3) mis on identne või sarnane varasema registreeritud kaubamärgiga, sõltumata sellest, kas varasemal kaubamärgil on õiguskaitse identsete, samaliigiliste või teist liiki kaupade või teenuste tähistamiseks, juhul kui varasem Eesti kaubamärk on tuntud Eestis või varasem Euroopa Liidu kaubamärk on tuntud Euroopa Liidus ja kui hilisema kaubamärgi põhjendamatu kasutamine kasutaks ebaausalt ära või kahjustaks varasema kaubamärgi eristusvõimet või omandatud mainet;
 
-- 4) mis on identne või eksitavalt sarnane enne taotluse esitamise kuupäeva, rahvusvahelise registreerimise kuupäeva või prioriteedikuupäeva äriregistrisse kantud ärinimega ning vastava ettevõtja tegevusala kuulub samasse valdkonda kauba või teenusega, mille tähistamiseks kaubamärki kasutatakse või kavatsetakse kasutada;
+- 4) mis on identne või eksitavalt sarnane enne taotluse esitamise kuupäeva, rahvusvahelise registreerimise kuupäeva või prioriteedikuupäeva äriregistrisse kantud ärinimega või äriregistris broneeritud ärinimega ning vastava ettevõtja tegevusala kuulub samasse valdkonda kauba või teenusega, mille tähistamiseks kaubamärki kasutatakse või kavatsetakse kasutada;
 
 - 5) [Kehtetu]
 
