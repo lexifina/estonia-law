@@ -1,6 +1,6 @@
 # § 33¹. Kaitseressursside Ameti pädevus õiguste ja lubade kehtivuse peatamisel ning nende andmisest keeldumisel
 
-(1) Kui kutsealune eirab korduvalt Kaitseressursside Ameti arstlikus komisjonis terviseseisundi hindamisel osalemise kohustust või ajateenistusse asumise kohustust, hoiatab Kaitseressursside Amet kutsealust, et nimetatud kohustuse täitmata jätmise korral võidakse käesoleva paragrahvi lõikes 5 loetletud õigused ja lubade kehtivus peatada ning nende andmisest keelduda.
+(1) Kui kutsealune eirab korduvalt käesolevas seaduses sätestatud terviseseisundi hindamisel osalemise kohustust või ajateenistusse asumise kohustust, hoiatab Kaitseressursside Amet kutsealust, et nimetatud kohustuse täitmata jätmise korral võidakse käesoleva paragrahvi lõikes 5 loetletud õigused ja lubade kehtivus peatada ning nende andmisest keelduda.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud hoiatuse võib toimetada kätte koos käesoleva seaduse §-s 226 nimetatud sunniraha rakendamise hoiatusega või käesoleva seaduse §-s 37 nimetatud ajateenistusse kutsumise otsusega.
 

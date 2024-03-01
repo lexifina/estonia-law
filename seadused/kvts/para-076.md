@@ -1,6 +1,6 @@
 # § 76. Reservis oleva isiku vabastamine reservteenistuses osalemise kohustusest
 
-(1) Reservis oleva isiku vabastab õppekogunemisel osalemise kohustusest Kaitseväe juhataja või tema volitatud ülem:
+(1) Reservis olev isik on õppekogunemisel osalemise kohustusest vabastatud:
 
 - 1) kui isik ei vasta või ajutiselt ei vasta kaitseväeteenistuskohustuslase tervisenõuetele;
 
@@ -40,7 +40,7 @@
 
 - 5) Kaitseväe ülesannetest tuleneval põhjusel.
 
-(3¹) Reservis oleva isiku vabastab lisaõppekogunemisel osalemise kohustusest Kaitseväe juhataja või tema volitatud ülem, kui isik on emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel.
+(3¹) Reservis olev isik on vabastatud lisaõppekogunemisel osalemise kohustusest, kui isik on emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel.
 
 (3²) Reservis oleva isiku võib lisaõppekogunemisel osalemise kohustusest vabastada Kaitseväe juhataja või tema volitatud ülem:
 
@@ -48,8 +48,12 @@
 
 - 2) Kaitseväe ülesannetest tuleneval põhjusel.
 
-(4) Käesoleva paragrahvi lõike 1 punktides 2–5 ja 10, lõikes 2 ning lõike 3 punktides 1–4 sätestatud asjaoludel õppekogunemisel osalemise kohustusest vabastamist sooviv reservis olev isik peab esitama taotluse ja vastavat asjaolu tõendava dokumendi hiljemalt 15 päeva enne õppekogunemise algust.
+(3³) Reservis olev isik peab käesoleva paragrahvi lõike 1 punktides 2–5 ja 10 sätestatud asjaolu tõendava dokumendi esitama hiljemalt 15 päeva enne õppekogunemise algust.
+
+(4) Käesoleva paragrahvi lõikes 2 ning lõike 3 punktides 1–4 sätestatud asjaoludel õppekogunemisel osalemise kohustusest vabastamist sooviv reservis olev isik peab esitama taotluse ja vastavat asjaolu tõendava dokumendi hiljemalt 15 päeva enne õppekogunemise algust.
 
 (5) [Kehtetu]
 
-(6) Käesoleva paragrahvi lõigetes 2 ja 3¹ ning lõike 3² punktis 1 sätestatud asjaoludel lisaõppekogunemisel osalemise kohustusest vabastamist sooviv reservis olev isik peab esitama taotluse ja vastavat asjaolu tõendava dokumendi viivitamata pärast lisaõppekogunemise teate saamist.
+(6) Käesoleva paragrahvi lõikes 2 ja lõike 3² punktis 1 sätestatud asjaoludel lisaõppekogunemisel osalemise kohustusest vabastamist sooviv reservis olev isik peab esitama taotluse ja vastavat asjaolu tõendava dokumendi viivitamata pärast lisaõppekogunemise teate saamist.
+
+(7) Reservis olev isik peab käesoleva paragrahvi lõikes 3¹ sätestatud asjaolu tõendava dokumendi esitama viivitamata pärast lisaõppekogunemise teate saamist.

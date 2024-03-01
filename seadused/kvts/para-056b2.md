@@ -4,7 +4,7 @@
 
 (2) Ajateenistuse jätkamiseks esitab reservis olev isik Kaitseressursside Ametile kirjaliku taotluse. Ajateenistuse jätkamist võimaldatakse üks kord.
 
-(3) Kaitseressursside Amet võib ajateenistuse jätkamise taotluse esitanud reservis oleva isiku suunata arstlikku komisjoni terviseseisundi hindamiseks ja kontrollida muude ajateenistusse asumisest vabastamise aluseks olevate asjaolude puudumist.
+(3) Kaitseressursside Amet võib ajateenistuse jätkamise taotluse esitanud reservis oleva isiku terviseseisundit uuesti hinnata ja kontrollida muude ajateenistusse asumisest vabastamise aluseks olevate asjaolude puudumist.
 
 (4) Ajateenistuse jätkamisel ei või ajateenistuse kogukestus koos eelneva ajateenistusega olla pikem kui Vabariigi Valitsuse poolt kehtestatud ajateenistuse kestuse kõige pikem tähtaeg.
 
