@@ -2,6 +2,8 @@
 
 (1) Kohtuniku vanaduspensioni ja väljateenitud aastate pensioni suurus on 75% tema viimasele ametikohale vastavast ametipalgast, mis kehtis päeval, millest alates pension määratakse.
 
+(1¹) Kohtuniku, kelle ametipalk määrati ajavahemikul 2024. aasta 1. aprillist kuni 2028. aasta 31. märtsini kõrgemate riigiteenijate ametipalkade seaduse § 17² alusel, kohtunikupensioni arvutamisel lähtutakse kõrgemate riigiteenijate ametipalkade seaduse § 1 lõike 2 kohaselt arvutatud ametipalgast.
+
 (2) Riigikohtu esimehe või isiku, kes on olnud Riigikohtu esimees, vanaduspensioni suurus on 75% Riigikohtu esimehe ametipalgast, mis kehtis päeval, millest alates pension määratakse, kui ta on Riigikohtu esimehena töötanud vähemalt viis aastat, ja 50%, kui ta on Riigikohtu esimehena töötanud vähem kui viis aastat.
 
 (3) [Kehtetu]
