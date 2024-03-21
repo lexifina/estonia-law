@@ -30,4 +30,4 @@
 
 (15) Kui suurendatud meeskonnaga lennul on meeskonnaliikmetele tagatud vajalikud vahendid ning tingimused puhkamiseks ja töövahetus ei hõlma enam kui kolme lendu, võib lennumeeskonna lennutööaega pikendada kuni 16 tunnini. Dubleeritud meeskonna puhul võib lennutööaega pikendada kuni 18 tunnini.
 
-(16) Transpordiameti sertifitseeritud lennuettevõtja peab kohaldama komisjoni määruse (EL) nr 965/2012 tähenduses varajast tüüpi puhkeaega häirivat töögraafikut.
+(16) Transpordiameti sertifitseeritud lennuettevõtja peab kohaldama komisjoni määruse (EL) nr 965/2012, millega kehtestatakse lennutegevusega seotud tehnilised nõuded ja haldusmenetlused vastavalt Euroopa Parlamendi ja nõukogu määrusele (EÜ) nr 216/2008 (ELT L 296, 25.10.2012, lk 1–148), tähenduses varajast tüüpi puhkeaega häirivat töögraafikut.

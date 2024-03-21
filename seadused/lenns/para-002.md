@@ -1,4 +1,4 @@
-# § 2. Seaduse kehtivus
+# § 2. Seaduse kohaldamisala
 
 (1) Käesoleva seaduse sätteid kohaldatakse tsiviillennunduses ja riiklikus lennunduses, kui seaduse või välislepinguga ei ole sätestatud teisiti.
 
@@ -8,7 +8,9 @@
 
 - 2) Eesti õhusõidukitele väljaspool Eesti õhuruumi riikidevaheliste kokkulepetega sätestatud ulatuses ja korras.
 
-(2¹) Kaitselennundusele kohaldatakse käesoleva seaduse §-e 7², 7⁷ ja 22¹, § 42⁶ lõikeid 2‒4 ning § 46² lõikeid 1 ja 2, kui seaduse või välislepinguga ei ole sätestatud teisiti.
+(2¹) Kaitselennundusele kohaldatakse käesoleva seaduse §-e 7², 7⁷ ja 22¹ ning § 46² lõikeid 1 ja 2, kui seaduse või välislepinguga ei ole sätestatud teisiti.
+
+(2²) Politsei- ja Piirivalveameti valduses olevate riiklike õhusõidukite käitamisele ning nendega seotud teenistujate ja tegevuslubade suhtes kohaldatakse Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1139, mis käsitleb tsiviillennunduse valdkonna ühisnorme ja millega luuakse Euroopa Liidu Lennundusohutusamet ning millega muudetakse Euroopa Parlamendi ja nõukogu määrusi (EÜ) nr 2111/2005, (EÜ) nr 1008/2008, (EL) nr 996/2010, (EL) nr 376/2014 ja Euroopa Parlamendi ja nõukogu direktiive 2014/30/EL ning 2014/53/EL ning tunnistatakse kehtetuks Euroopa Parlamendi ja nõukogu määrused (EÜ) nr 552/2004 ja (EÜ) nr 216/2008 ning nõukogu määrus (EMÜ) nr 3922/91 (ELT L 212, 22.08.2018, lk 1–122), III peatüki I ja II jagu.
 
 (3) Käesolev seadus ja sellest tulenevad õigusaktid laienevad Eesti õhusõidukitega teostatavale veondusele välisriigi õhuruumis, kui seaduses ei ole sätestatud teisiti või kui see ei ole vastuolus selle välisriigi seadusega, mida rakendatakse vastastikusel kokkuleppel selle riigiga või rahvusvahelise õiguse üldtunnustatud printsiipide kohaselt.
 
