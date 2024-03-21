@@ -34,7 +34,9 @@
 
 - 13) lennuotsingu- ja päästetööde korraldamise üle;
 
-- 14) maapealse teeninduse üle.
+- 14) maapealse teeninduse üle;
+
+- 15) Politsei- ja Piirivalveameti lennutegevuse üle Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1139 ning komisjoni määruse (EL) nr 965/2012 põhimõtteid järgides.
 
 (3) Kaitsepolitseiameti pädevuses on riiklik järelevalve:
 
