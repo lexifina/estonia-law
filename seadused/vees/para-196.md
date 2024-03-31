@@ -30,7 +30,9 @@
 
 - 12) keemilise taimekaitsevahendi veekaitsevööndis kasutamine;
 
-- 13) veekogusse ehitamisega kaasnevad tegevused, millele ei ole vaja veeluba vastavalt käesoleva seaduse § 188 lõike 1 punktile 8.
+- 13) veekogusse ehitamisega kaasnevad tegevused, millele ei ole vaja veeluba vastavalt käesoleva seaduse § 188 lõike 1 punktile 8;
+
+- 14) taaskasutusvee kasutamine.
 
 (2¹) Registreeringut ei ole vaja maaparandussüsteemi ehitamiseks ja maaparandushoiutöödeks.
 

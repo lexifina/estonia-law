@@ -12,4 +12,4 @@
 
 (6) Kui veeuuringu käigus toimub vee-elustiku vaatlus, katsepüük veekogumi ökoloogilise seisundi või kalapääsu toimimise hindamiseks või veekogu hüdromorfoloogiliste omaduste vaatlus, ei kohaldata nendele toimingutele käesolevas paragrahvis ja käesoleva seaduse §-s 237 sätestatud nõudeid proovide võtmise ja analüüsimise kohta. Sel juhul kasutatakse standarditud meetodeid ja metoodikaid või nende puudumise korral valdkonnas üldtunnustatud meetodeid ja metoodikaid.
 
-(7) Vee füüsikalis-keemiliste ja keemiliste parameetrite uuringute käigus tehtavate analüüside kvaliteedinõuded ning veeuuringuteks kasutatavad põhja-, pinna-, mere-, heit- ja reovee ning reoveesette (edaspidi ka veeuuringu valdkond) proovivõtumeetodid ja analüüsi referentsmeetodid kehtestab valdkonna eest vastutav minister määrusega.
+(7) Vee füüsikalis-keemiliste ja keemiliste parameetrite uuringute käigus tehtavate analüüside kvaliteedinõuded ning veeuuringuteks kasutatavad põhja-, pinna-, mere-, heit-, reo- ja taaskasutusvee ning reoveesette (edaspidi ka veeuuringu valdkond) proovivõtumeetodid ja analüüsi referentsmeetodid kehtestab valdkonna eest vastutav minister määrusega.

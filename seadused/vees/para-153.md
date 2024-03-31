@@ -1,8 +1,8 @@
 # § 153. Joogiveehaarde valgala ja toiteala ning tegevuse piiramine neil aladel
 
-(1) Joogiveehaarde valgala käesoleva seaduse tähenduses on piirkond, millelt põhjavesi liigub veehaardesse ja mille ulatus esitatakse käesoleva seaduse § 85² kohases riskihindamises.
+(1) Joogiveehaarde toiteala käesoleva seaduse tähenduses on piirkond, millest põhjavesi liigub veehaardesse ja mille ulatus esitatakse käesoleva seaduse § 85² kohases riskihindamises.
 
-(2) Joogiveehaarde toiteala käesoleva seaduse tähenduses on piirkond, millelt pinnavesi liigub veehaardesse ja mille ulatus esitatakse käesoleva seaduse § 85² kohases riskihindamises.
+(2) Joogiveehaarde valgala käesoleva seaduse tähenduses on piirkond, millest pinnavesi liigub veehaardesse ja mille ulatus esitatakse käesoleva seaduse § 85² kohases riskihindamises.
 
 (3) Käesoleva seaduse §-s 85² sätestatud riskihindamise tulemuste alusel võib Keskkonnaamet joogiveehaarde kaitseks selle valgalal või toitealal vajaduse korral keelata või piirata järgmisi tegevusi:
 
