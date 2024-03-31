@@ -8,4 +8,6 @@ Keskkonnaamet keeldub veekeskkonnariskiga tegevuse registreerimisest, kui:
 
 - 3) tegevuseks on vaja veeluba või kompleksluba;
 
-- 4) dispergentide kasutamisega põhjustatav ebasoodne mõju pinna- või põhjavee omadustele, vee-elustikule või veega seotud elustikule ei ole põhjendatud, arvestades saastatuse või saasteainete leviku iseloomu või ulatust.
+- 4) dispergentide kasutamisega põhjustatav ebasoodne mõju pinna- või põhjavee omadustele, vee-elustikule või veega seotud elustikule ei ole põhjendatud, arvestades saastatuse või saasteainete leviku iseloomu või ulatust;
+
+- 5) taaskasutusvee kvaliteet ei sobi kasutusotstarbega ning ei ole võimalik seada sobivaid kõrvaltingimusi taaskasutusvee kasutamise võimaldamiseks.

@@ -36,4 +36,6 @@ Kui käesoleva seaduse §-s 188 ei ole sätestatud teisiti, siis on veeluba kohu
 
 - 17) muudetakse pinnaveekogumiga hõlmatud veekogu, pinnaveekogumiga hõlmamata loodusliku järve või üle ühe hektari suuruse veepeegli pindalaga tehisjärve kaldajoont, välja arvatud maavara kaevandamisel tekkiv või muudetav veekogu;
 
-- 18) muudetakse oluliselt vee füüsikalisi või keemilisi omadusi, veekogu bioloogilisi omadusi või veerežiimi.
+- 18) muudetakse oluliselt vee füüsikalisi või keemilisi omadusi, veekogu bioloogilisi omadusi või veerežiimi;
+
+- 19) toodetakse taaskasutusvett heitveest, karjääri- või kaevandusveest, jahutusveest või vesiviljelusest pärinevast veest.

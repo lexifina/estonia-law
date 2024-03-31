@@ -30,6 +30,8 @@
 
 - 14) vajaduse korral muud nõuded käesoleva seaduse §-s 187 sätestatud veeloa kohustusega tegevuste kohta sõltuvalt tegevuse liigist ja ulatusest;
 
+- 14¹) toodetava taaskasutusvee kvaliteediklass ning kasutusotstarve;
+
 - 15) teave, mis on vaja kanda keskkonnaloale keskkonnaseadustiku üldosa seaduse § 53 lõike 3 alusel kehtestatud andmekoosseisu kohaselt.
 
 (2) Veeloas määratakse vee erikasutuse liigist lähtudes keskkonnaseadustiku üldosa seaduse § 53 lõike 1 punktides 7 ja 8 sätestatud asjakohased meetmed.

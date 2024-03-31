@@ -12,6 +12,6 @@
 
 (6) Veeloaga või kompleksloaga määratakse reovee puhastusastmed vaid juhul, kui heitvee saasteainesisalduse piirväärtused ei ole saavutatavad tavapärase biokeemilise puhastuse abil ning lisatehnoloogiate rakendamine tooks kaasa ülemääraseid kulutusi.
 
-(7) Reovee puhastamise ning heitvee suublasse juhtimise ja seire nõuded, heitvee saastenäitajate ja saasteainete sisalduse piirväärtused ning heitvee nõuetele vastavuse hindamise meetmed kehtestab valdkonna eest vastutav minister määrusega.
+(7) Reovee puhastamise, taaskasutusvee tootmise ning heitvee suublasse juhtimise ja seire nõuded, heitvee ja taaskasutusvee saastenäitajate ja saasteainete sisalduse piirväärtused ning heitvee ja taaskasutusvee nõuetele vastavuse hindamise meetmed kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) Reoveekogumisalal koormusega 2000 inimekvivalenti või rohkem on heitvee pinnasesse juhtimine keelatud.
