@@ -6,7 +6,7 @@
 
 (3) Indikaatorvahendi kasutamise ning isikul alkoholi või narkootikumide tarvitamise tunnuste esinemise või puudumise kohta koostab kriminaalhooldusametnik protokolli. Indikaatorvahendi kasutamise ning kriminaalhooldusalusel esinenud alkoholi või narkootikumide tarvitamisele viitavate tunnuste protokolli vormi kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Kui kriminaalhooldusalune nõuab alkoholisisalduse kindaksmääramist veres või narkootikumide tarvitamise tuvastamist verest või bioloogilisest vedelikust võetud prooviga, peab kriminaalhooldusalune hüvitama vere- või bioloogilise vedeliku proovi (edaspidi proov) võtmise, säilitamise ja edastamise ning uuringu tegemisega kaasnenud kulutused, välja arvatud juhul, kui proov on negatiivne. Sel juhul kannab kulud vangla.
+(4) Kui kriminaalhooldusalune nõuab alkoholisisalduse kindaksmääramist veres või narkootikumide tarvitamise tuvastamist verest või bioloogilisest vedelikust võetud prooviga, peab kriminaalhooldusalune hüvitama vere- või bioloogilise vedeliku proovi (edaspidi proov) võtmise, säilitamise ja edastamise ning uuringu tegemisega kaasnenud kulutused, välja arvatud juhul, kui proov on negatiivne. Sel juhul kannab kulud vangla. Positiivset proovi kinnitav dokument on täitedokument täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses.
 
 (5) Kui proov võetakse tervishoiuteenuse osutaja juures, korraldab kriminaalhooldaja või vangla võetud proovi toimetamise riiklikku ekspertiisiasutusse uuringu tegemiseks ja alkoholi või narkootikumide tarvitamise tuvastamiseks.
 

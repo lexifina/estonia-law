@@ -20,7 +20,7 @@
 
 - 9) andmed kinnipeetavale, vahistatule või arestialusele määratud distsiplinaarkaristuse ja selle täideviimise kohta;
 
-- 10) andmed kinnipeetava, arestialuse või vahistatu suhete, kontaktide, kirjavahetuse ja telefonikõnede ning nende kontrollimise või piiramise kohta;
+- 10) andmed kinnipeetava, arestialuse või vahistatu suhete, kontaktide, sealhulgas elektroonilise suhtluse, kirjavahetuse, interneti kasutamise ja telefonikõnede ning nende kontrollimise või piiramise kohta, samuti andmed isiku asukoha reaalajas tuvastamise kohta;
 
 - 11) andmed kriminaalhooldusaluse suhete ja kontaktide kohta;
 

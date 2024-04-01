@@ -6,6 +6,6 @@
 
 (3) Vanglateenistuse ametniku tervisekontrolli korraldab ja tervisetõendi väljastab töötervishoiuarst, kaasates vajaduse korral eriarste.
 
-(4) Vanglateenistuse ametniku tervisenõuded ja tervisekontrolli korra ning tervisetõendi sisu ja vormi nõuded kehtestab Vabariigi Valitsus määrusega.
+(4) Vanglateenistuse ametniku tervisenõuded ja tervisekontrolli korra ning tervisetõendi sisu ja vormi nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Vanglateenistuse ametniku tervisenõudeid ja tervisekontrolli korda kohaldatakse ka vanglaametniku erialale õppima asuda soovivale isikule.
+(5) Vanglateenistuse ametniku tervisenõudeid ja tervisekontrolli korda kohaldatakse ka vanglaametniku erialale õppima asuda soovivale isikule ja vanglateenistuse töötajale, kelle põhiülesanded on seotud vanglas kinni peetava isikuga või kriminaalhooldusalusega või kes puutub oma põhiülesannete täitmisel igapäevaselt kokku vanglas kinni peetava isikuga või kriminaalhooldusalusega.

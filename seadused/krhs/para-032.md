@@ -14,4 +14,4 @@
 
 (3) Uue kriminaalhooldaja nimetamisel rakendatakse käesoleva seaduse paragrahvis 25 sätestatut.
 
-(4) Kriminaalhooldusaluse elukoha muutuse korral esitab kriminaalhooldaja viivitamatult kriminaalhooldusaluse senise elukoha järgsele kohtule või prokuratuurile taotluse saata kohtulahend või prokuröri määrus täitmiseks kriminaalhooldusaluse uue elukoha järgsele kriminaalhooldusosakonnale.
+(4) [Kehtetu]

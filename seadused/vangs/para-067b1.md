@@ -1,6 +1,6 @@
 # § 67¹. Kinnipeetavale keelatud aine tarvitamise kontrollimine
 
-(1) Kinnipeetaval on keelatud alkohoolse joogi, välja arvatud usutalitusel pakutava alkoholi, ja muu piiritust sisaldava aine, samuti narkootilise ja psühhotroopse aine (edaspidi keelatud aine) tarvitamine arsti ettekirjutuseta. Vanglateenistuse ametnikul on õigus kontrollida kinnipeetavat ja tuvastada keelatud aine tarvitamine. Keelatud aine tarvitamise tuvastamisel lähtutakse korrakaitseseaduse §-des 38–41 sätestatud korrast.
+(1) Kinnipeetaval on keelatud alkohoolse joogi, välja arvatud usutalitusel pakutava alkoholi, ja muu piiritust sisaldava aine, samuti narkootilise ja psühhotroopse aine (edaspidi keelatud aine) tarvitamine tervishoiutöötaja ettekirjutuseta. Vanglateenistuse ametnikul on õigus kontrollida kinnipeetavat ja tuvastada keelatud aine tarvitamine. Keelatud aine tarvitamise tuvastamisel lähtutakse korrakaitseseaduse §-des 38–41 sätestatud korrast.
 
 (2) Kui vanglateenistuse ametnik ei pea vajalikuks muude andmete kogumist ja kinnipeetav ei nõua keelatud aine tarvitamise tuvastamist väljahingatavast õhust või verest või bioloogilisest vedelikust võetud prooviga, võib piirduda indikaatorvahendi kasutamisega ning isikul esinevate keelatud aine tarvitamise tunnuste kirjeldusega.
 

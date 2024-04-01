@@ -14,7 +14,7 @@
 
 (2) Pikaajaline kokkusaamine on üks ööpäev kestev kooselamine vangla selleks ettenähtud ruumides ilma pideva järelevalveta. Põhjendatud juhtudel võib vanglateenistuse ametnik kinnipeetava pikaajalise kokkusaamise taotluse lahendamisel pikendada pikaajalist kokkusaamist kuni kolme ööpäevani, kui see on kooskõlas vangistuse täideviimise eesmärkidega ning kinnipeetava käitumine on karistuse kandmise ajal olnud hea. Pikaajaliste kokkusaamiste kord, sagedus ja kokkusaajatele lubatud asjade loetelu sätestatakse vangla sisekorraeeskirjas.
 
-(3) Pikaajalisi kokkusaamisi ei võimaldata vangla vastuvõtuosakonnas viibivale kinnipeetavale, avavanglas viibivale kinnipeetavale ja distsiplinaarkaristuse kandmiseks kartserisse paigutatud kinnipeetavale.
+(3) Pikaajalisi kokkusaamisi ei võimaldata avavanglas viibivale kinnipeetavale.
 
 (4) Pikaajaliste kokkusaamiste kulud kannab kinnipeetav või kokkusaamisele tulnud isik. Kuludeks loetakse ruumide kasutamisele, kokkusaaja toitlustamisele ja hügieenivahenditele tehtud kulutused.
 

@@ -8,9 +8,11 @@
 
 (4) Lühiajalise väljasõidu lubamise otsustamisel arvestab vanglateenistuse ametnik kuriteo toimepanemise asjaolusid, individuaalse täitmiskava täitmist ja kooskõla vangistuse täideviimise eesmärkidega.
 
-(4¹) Vanglateenistuse ametnik võib käskkirjaga määrata kohad, kus kinnipeetav võib või peab väljasõidul viibima, ning ajad, millal kinnipeetav on kohustatud või ei tohi määratud kohtades viibida, või tegevused, mis on väljasõidul välistatud või mida kinnipeetav on kohustatud tegema. Vanglateenistus võib lühiajalise väljasõidu lubamisel kohaldada elektroonilist valvet.
+(4¹) Vanglateenistuse ametnik võib käskkirjaga määrata kohad, kus kinnipeetav võib või peab väljasõidul viibima, ning ajad, millal kinnipeetav on kohustatud või ei tohi määratud kohtades viibida, või tegevused, mis on väljasõidul välistatud või mida kinnipeetav on kohustatud tegema. Vanglateenistus võib lühiajalise väljasõidu lubamisel kohaldada elektroonilist valvet. Lühiajalisele väljasõidule lubamisel võib vangla kinnipeetavale vanglaväliseks kasutamiseks väljastada mobiiltelefoni, mille kohta on vanglateenistusel õiguskorra kaitsmise ja vangla julgeoleku tagamise kaalutlusel õigus koguda ja töödelda elektroonilise side seaduse §-s 111¹ sätestatud andmeid, sealhulgas tuvastada isiku asukoht reaalajas.
 
-(5) Abikaasa, registreeritud elukaaslase, isa, ema, vanaisa, vanaema, lapse, lapselapse, lapsendaja, lapsendatu, venna või õe parandamatult raske haiguse või surma või muu erakorralise perekondliku sündmuse korral võib vanglateenistuse ametnik anda kinnipeetavale loa kuni seitsmepäevaseks väljasõiduks. Erakorralise perekondliku sündmuse puhul võimaldatud lühiajalist väljasõitu ei arvestata käesoleva paragrahvi lõigetes 1, 2 ja 3 nimetatud väljasõitude hulka.
+(4²) Mobiiltelefoni väljastamise ja kasutamise tingimused ning korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(5) Abikaasa, registreeritud elukaaslase, isa, ema, vanaisa, vanaema, lapse, lapselapse, lapsendaja, lapsendatu, venna või õe parandamatult raske haiguse või surma või muu erakorralise perekondliku sündmuse korral võib vanglateenistuse ametnik sõltumata käesoleva paragrahvi lõigetes 1 ja 2 sätestatud piirangutest anda kinnipeetavale loa kuni seitsmepäevaseks väljasõiduks. Erakorralise perekondliku sündmuse puhul võimaldatud lühiajalist väljasõitu ei arvestata käesoleva paragrahvi lõigetes 1, 2 ja 3 nimetatud väljasõitude hulka.
 
 (6) Käesoleva paragrahvi lõigetes 1, 2, 3 ja 5 sätestatud lühiajalise väljasõidu luba ei anta eluaegset vangistust kinnises vanglas kandvale kinnipeetavale ning põgenemiskalduvustega kinnipeetavale.
 

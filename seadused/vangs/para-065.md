@@ -1,6 +1,6 @@
 # § 65. Distsiplinaarkaristuse täideviimine
 
-(1) Üldjuhul pööratakse distsiplinaarkaristus täitmisele kohe.
+(1) Üldjuhul pööratakse distsiplinaarkaristus täitmisele kohe. Distsiplinaarkaristusena määratud kartserikaristuse järjestikuse täitmise korral peab maksimaalse järjestikuse lubatud karistuspäevade arvu täitumisel karistuse täitmise jätkamise vahele jääma mõistlik aeg, mis ei tohi olla väiksem kui 48 tundi.
 
 (2) Vanglateenistuse ametnik võib distsiplinaarkaristuse või selle osa täitmisele pööramise edasi lükata tingimusel, et kinnipeetav ei pane katseajal toime uut distsipliinirikkumist. Katseaeg määratakse ühest kuni kuue kuuni.
 

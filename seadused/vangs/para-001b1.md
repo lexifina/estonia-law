@@ -6,7 +6,7 @@
 
 (3) Alaealine ja muu piiratud teovõimega isik võivad haldusmenetluses iseseisvalt menetlustoiminguid teha.
 
-(4) Kõik vaided ja taotlused haldusmenetluse algatamiseks või haldusmenetluse käigus esitatakse kirjalikult, kui valdkonna eest vastutav minister ei ole määrusega lubanud ka suulise taotluse esitamist.
+(4) Kõik vaided ja taotlused haldusmenetluse algatamiseks või haldusmenetluse käigus esitatakse kirjalikult, kui valdkonna eest vastutav minister ei ole määrusega lubanud ka suulise taotluse esitamist. Turvalise tehnilise võimekuse olemasolu korral võib vangla võimaldada vaiete, taotluste ja muude pöördumiste koostamist ning esitamist kirjaliku vormi asemel elektroonilises vormis. Elektroonilises vormis esitatud vaie, taotlus või muu pöördumine kinnitatakse elektrooniliselt.
 
 (4¹) Justiitsministeerium vaatab läbi vangla direktori haldusakti või toimingu peale esitatud vaideid. Vanglateenistus vaatab läbi muu vanglas töötava isiku haldusakti või toimingu peale esitatud vaideid.
 
@@ -21,3 +21,5 @@
 (8¹) Kui vaie või taotlus tagastatakse põhjusel, et vaide või taotluse esitaja ei ole määratud tähtajaks vaides või taotluses puudusi kõrvaldanud, ei ole kinnipeetaval, arestialusel või vahistatul õigust pöörduda kaebusega sama vaidemenetluse eseme või kahju hüvitamise taotluse osas halduskohtu poole.
 
 (9) Arestimaja vaideid lahendatakse haldusmenetluse üldises korras.
+
+(10) Kinnipeetav kinnitab käesolevas seaduses sätestatud juhtudel dokumentide kättesaamise või nendega tutvumise allkirjaga. Turvalise tehnilise võimekuse olemasolu korral võib vanglateenistus lubada kinnipeetaval haldusaktide ja muude dokumentide kättesaamist või nendega tutvumist kinnitada ka elektrooniliselt.

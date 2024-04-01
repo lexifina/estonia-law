@@ -28,6 +28,8 @@
 
 - 4) külmrelv;
 
-- 5) elektrišokirelv.
+- 5) elektrišokirelv;
+
+- 6) harjutusrelv.
 
 (3) Vanglateenistuse teenistusrelvadele ja nende laskemoonale kohaldatakse relvaseaduse sätteid, arvestades käesolevas seaduses või selle alusel sätestatud erisusi.

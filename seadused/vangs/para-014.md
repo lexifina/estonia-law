@@ -1,6 +1,6 @@
 # § 14. Kinnipeetava vastuvõtmine vanglas
 
-(1) Vanglasse saabumisel kuuluvad kinnipeetav ja tema isiklikud asjad läbiotsimisele. Kinnipeetava läbiotsimise viib läbi kinnipeetavaga samast soost vanglaametnik. Kinnipeetav on kohustatud läbima tervisekontrolli, mida teeb arst.
+(1) Vanglasse saabumisel kuuluvad kinnipeetav ja tema isiklikud asjad läbiotsimisele. Kinnipeetava läbiotsimise viib läbi kinnipeetavaga samast soost vanglaametnik. Kinnipeetav on kohustatud läbima tervisekontrolli, mida teeb tervishoiutöötaja.
 
 (1¹) Alaealisest kahtlustatavast kinnipeetu tervisekontrolli eesmärk on hinnata eelkõige tema üldist vaimset ja füüsilist seisundit. Kontrolli järeldused tehakse teatavaks menetlejale. Kui ilmnevad uued asjaolud, tehakse täiendav kontroll.
 

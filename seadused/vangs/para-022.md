@@ -11,3 +11,7 @@
 (2¹) Vanglateenistus võib käesoleva paragrahvi lõikes 1 nimetatud soodustuse kohaldamisel kasutada elektroonilist valvet.
 
 (3) Avavanglas viibiva kinnipeetava võib lühiajaliselt lubada väljapoole vanglat ka käesoleva paragrahvi lõikes 1 nimetamata juhtudel, kui on täidetud käesoleva paragrahvi lõikes 2 nimetatud tingimused.
+
+(4) Vangla võib avavangla kinnipeetavale vanglaväliseks kasutamiseks väljastada mobiiltelefoni, mille kohta on vanglateenistusel õiguskorra kaitsmise ja vangla julgeoleku tagamise kaalutlusel õigus koguda ja töödelda elektroonilise side seaduse §-s 111¹ sätestatud andmeid, sealhulgas tuvastada isiku asukoht reaalajas.
+
+(5) Mobiiltelefoni väljastamise ja kasutamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
