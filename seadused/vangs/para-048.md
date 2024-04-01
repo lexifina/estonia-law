@@ -4,6 +4,6 @@
 
 (1¹) Käesoleva paragrahvi lõikes 1 nimetatud sisseoste võib kinnipeetav ühes kuus teha Vabariigi Valitsuse kehtestatud kuutöötasu alammäära piires.
 
-(2) Arsti ettekirjutusel võidakse kinnipeetavale keelata teatud toiduainete ostmine täielikult või osaliselt, kui need võivad kahjustada kinnipeetava tervist.
+(2) Tervishoiutöötaja ettekirjutusel võidakse kinnipeetavale keelata teatud toiduainete ostmine täielikult või osaliselt, kui need võivad kahjustada kinnipeetava tervist.
 
 (3) Turvalise tehnilise võimekuse olemasolul võib tagada sisseostude tegemise võimaluse veebilahenduse kaudu. Veebilahenduse kaudu sisseostude tegemise võimaldamiseks on vanglateenistusel õigus töödelda kinnipeetava nõusolekul tema näokujutise või sõrmejälje andmeid. Kui kinnipeetav ei ole näokujutise või sõrmejälje andmete töötlemisega nõus, autendib kinnipeetava vanglateenistuse ametnik.

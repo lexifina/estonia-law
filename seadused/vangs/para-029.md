@@ -16,6 +16,6 @@
 
 - 4) see on koostatud salakirjas või loetamatult.
 
-(4) Keelatud on kontrollida kinnipeetava kirju ja telefonikõnesid kaitsjale, advokaadist esindajale, prokurörile, kohtule, õiguskantslerile ja Justiitsministeeriumile.
+(4) Keelatud on kontrollida kinnipeetava kirju ja telefonikõnesid kaitsjale, advokaadist esindajale, prokuratuurile, kohtule, õiguskantslerile ja Justiitsministeeriumile.
 
 (5) Ära saatmata ei või jätta kinnipeetava kirju riigiasutustele, kohalikele omavalitsustele ja nende ametiisikutele, samuti kaitsjale, advokaadist esindajale ning oma riigi konsulaartöötajale.

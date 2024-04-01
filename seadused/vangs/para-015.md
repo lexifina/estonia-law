@@ -16,6 +16,6 @@
 
 - 6) nõuavad käesoleva seaduse § 31 lõike 2 kohaselt vanglateenistuse ametniku luba.
 
-(3) Kinnises või avavanglas kinnipeetavale keelatud asjade loetelu, enda juures ja laos olevate asjade kogukaalu, samuti hoiule võetavate asjade hoidmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(3) Kinnises või avavanglas kinnipeetavale keelatud asjade loetelu, enda juures ja laos olevate asjade kogukaalu, samuti hoiule võetavate asjade ning isikut tõendavate dokumentide hoidmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Vanglateenistus võib keelata täiendavalt aineid ja esemeid, mis ei ole keelatud asjade loetelus, kuid vastavad käesoleva paragrahvi lõikes 2 sätestatud tingimustele.

@@ -20,4 +20,4 @@
 
 (6) Kainenema toimetatud joobeseisundis isik ja tema isiklikud asjad kuuluvad vanglasse vastuvõtmisel läbiotsimisele. Vanglateenistus võtab isikuga kaasas olevad isiklikud asjad ja tema isikut tõendavad dokumendid hoiule ning need tagastatakse tema vabanemisel käesoleva seaduse § 88¹ kohaselt. Isikule teostatakse tervisekontroll.
 
-(7) Arestialusele, välja arvatud vanglasse kainenema toimetatud joobeseisundis isikule, avatakse isiklik toimik, kui seda ei ole varem tehtud.
+(7) [Kehtetu]

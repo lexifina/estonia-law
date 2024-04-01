@@ -10,4 +10,4 @@
 
 (4¹) Distsiplinaarkaristuse võib määrata kuue kuu jooksul arvates rikkumise toimepanemise päevast, kuid mitte hiljem kui ühe kuu jooksul rikkumise teadasaamise päevast arvates. Tähtaja hulka ei arvata aega, kui kinnipeetav viibib arestimajas või haiglas.
 
-(5) Materjalid määratud distsiplinaarkaristuse kohta lisatakse kinnipeetava isiklikku toimikusse.
+(5) [Kehtetu]

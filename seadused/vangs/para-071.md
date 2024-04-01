@@ -18,7 +18,7 @@
 
 (5) Teenistuskoera kasutamine on lubatud lisaks käesoleva paragrahvi lõigetes 1, 3 ja 4 toodud alustele ka narkootilise või psühhotroopse aine avastamiseks.
 
-(6) Tulirelva kasutamisele peab eelnema hoiatus relva kasutada või hoiatuslask. Eelneva hoiatuse või hoiatuslasuta on tulirelva kasutamine lubatud edasilükkamatul juhul, tõrjumaks vahetut ja otsest ohtu elule ja tervisele.
+(6) Relva kasutamisele peab eelnema hoiatus. Tulirelva kasutamisele peab eelnema hoiatus relva kasutada või hoiatuslask. Eelneva hoiatuse või hoiatuslasuta on relva kasutamine lubatud edasilükkamatul juhul, et tõrjuda vahetut ja otsest ohtu elule ja tervisele.
 
 (7) [Kehtetu]
 

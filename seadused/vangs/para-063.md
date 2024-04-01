@@ -10,9 +10,9 @@
 
 - 3) töölt eemaldamine kuni üheks kuuks;
 
-- 4) kartserisse paigutamine kuni 45 ööpäevaks.
+- 4) kartserisse paigutamine kuni 14 ööpäevaks.
 
-(2) Noort kinnipeetavat võib kartserisse paigutada kuni 20 ööpäevaks.
+(2) Noort kinnipeetavat võib kartserisse paigutada kuni 3 ööpäevaks.
 
 (3) Distsiplinaarkaristuse valikul võetakse arvesse vangistuse täideviimise eesmärki. Ühe ja sama distsipliinirikkumise eest võib kohaldada ainult üht distsiplinaarkaristust. Kollektiivsed distsiplinaarkaristused on keelatud.
 

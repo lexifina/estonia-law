@@ -2,7 +2,7 @@
 
 (1) Kinnipeetava katseajaga tingimisi enne tähtaega vabastamiseks edastab vangla pärast kinnipeetava poolt karistusseadustiku §-s 76, 76¹ või 77 sätestatud karistusaja ärakandmist kohtule:
 
-- 1) kinnipeetava isikliku toimiku;
+- 1) kinnipeetava kohta käesoleva seaduse § 5³ alusel vangiregistrisse kantava teabe vastavalt kohtu nõudmisele;
 
 - 2) kinnipeetava iseloomustuse, milles antakse vangla hinnang uue kuriteo toimepanemise võimalikkuse, kinnipeetava ohtlikkuse ja tema ennetähtaegse vabastamise kohta;
 

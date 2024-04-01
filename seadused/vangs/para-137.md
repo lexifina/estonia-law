@@ -2,7 +2,7 @@
 
 (1) Vanglaametniku töö- ja puhkeaeg määratakse avaliku teenistuse seaduse alusel, arvestades käesolevas seaduses sätestatud erisusi.
 
-(1¹) Vanglaametnikule ei kohaldata avaliku teenistuse seaduse § 41 lõikes 1 sätestatud piiranguid tingimusel, et töötamine ei kahjusta vanglaametniku tervist ja ohutust.
+(1¹) Vanglaametnikule ei kohaldata avaliku teenistuse seaduse § 41 lõigetes 1–3 sätestatud piiranguid tingimusel, et töötamine ei kahjusta vanglaametniku tervist ja ohutust.
 
 (2) [Kehtetu]
 

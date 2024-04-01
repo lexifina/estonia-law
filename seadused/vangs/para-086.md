@@ -19,3 +19,7 @@
 (9) Arestialune kannab isiklikke riideid. Kui kandmiskõlblikud isiklikud riided puuduvad või kui arestialune ei soovi neid kanda, annab vanglateenistus talle tasuta riietuse.
 
 (10) Arestialusele ei avata vanglasisest isikuarvet ega kohaldata käesoleva seaduse §-s 48 sätestatud sisseostude tegemise võimalust. Kainenema toimetatud joobeseisundis isikule ei võimaldata interneti kasutamist.
+
+(11) Arestialuse tervishoiu korraldamisel ja talle tervishoiuteenuste osutamisel lähtutakse käesoleva seaduse §-dest 49 ja 52 ning nende alusel kehtestatud õigusaktidest.
+
+(12) Arestimajas aresti kandvale arestialusele avatakse isiklik toimik, kui seda ei ole varem tehtud.

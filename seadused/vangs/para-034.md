@@ -6,7 +6,7 @@
 
 (3) Vanglateenistus kindlustab üldhariduse ja kutsehariduse omandamiseks ja tööalase enesetäiendamise eesmärgiga täienduskoolituse läbiviimiseks vajalike üldotstarbeliste ruumide ning õppeklasside ja -töökodade olemasolu, samuti tööpraktika võimaluse vanglas õpetatavatel erialadel.
 
-(4) Kinnipeetavale, kes ei valda eesti keelt, antakse tema soovil võimalus eesti keele õppimiseks. Kui eesti keele õpe ei toimu käesoleva seaduse §-des 35 ja 36 sätestatu raames, korraldab ja finantseerib eesti keele õpet vanglateenistus.
+(4) Kinnipeetavale, kes ei valda eesti keelt, antakse võimalus eesti keele õppimiseks. Kui eesti keele õpe ei toimu käesoleva seaduse §-des 35 ja 36 sätestatu raames, korraldab ja finantseerib eesti keele õpet vanglateenistus.
 
 (5) Hariduse omandamine toimub töö ajal.
 
