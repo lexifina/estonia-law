@@ -30,6 +30,8 @@ Sisserände piirarvu täitumise arvutamisel ei arvestata järgmisi isikuid:
 
 - 13) välismaalane, kellele antakse elamisluba püsivalt Eestisse elama asumiseks;
 
+- 13¹) välismaalane, kellel on endise Euroopa Liidu sinise kaardi valdajana Euroopa Liidu liikmesriigi pikaajalise elaniku elamisluba;
+
 - 14) välismaalane, kellele antakse elamisluba töötamiseks info- ja kommunikatsioonitehnoloogia erialasel ametikohal;
 
 - 15) välismaalane, kellele antakse elamisluba töötamiseks iduettevõttes;

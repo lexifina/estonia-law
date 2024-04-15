@@ -29,3 +29,5 @@
 - 6) kellel on Eestis viibimiseks käesoleva seaduse § 43 lõike 1 punktides 1–4 ja 6–8 nimetatud seaduslik alus ning kes on vastu võetud õppeasutuse neljanda või viienda taseme kutseõppesse, rakenduskõrgharidus- või bakalaureuseõppesse, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevasse õppesse või magistri- või doktoriõppesse, tingimusel et tema Eestis töötamine ei takista õppimist;
 
 - 7) kellel on Eestis viibimiseks käesoleva seaduse § 62⁵ alusel antud viisa kaugtöö tegemiseks.
+
+(5) Teise Euroopa Liidu liikmesriigi Euroopa Liidu sinise kaardi valdaja võib Eestis viibida kuni 90 päeva 180-päevase ajavahemiku jooksul selleks, et teha tööandja ärihuvides ajutist tööd, mis on otseselt seotud Euroopa Liidu sinise kaardi valdaja töökohustustega ja hõlmab ärikohtumisel, konverentsil või seminaril osalemist, ärikokkuleppega seotud läbirääkimiste pidamist, müügi- või turundustegevust, ärivõimalusega tutvumist või koolitusel osalemist.

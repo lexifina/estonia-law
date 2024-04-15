@@ -20,7 +20,9 @@
 
 - 9) Euroopa Liidu liikmesriigi pädeva asutuse Euroopa Parlamendi ja nõukogu direktiivi 2014/66/EL kolmandate riikide kodanike liikmesriiki sisenemise ja seal elamise tingimuste kohta ettevõtjasisese üleviimise korral (ELT L 157, 27.05.2014, lk 1–22) alusel antud ettevõtjasiseselt üleviidud töötaja elamisluba (edaspidi ettevõtjasiseselt üleviidud töötaja elamisluba);
 
-- 10) Euroopa Liidu liikmesriigi pädeva asutuse poolt Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/801 kolmandate riikide kodanike teadustegevuse, õpingute, praktika, vabatahtliku teenistuse, õpilasvahetusprogrammides või haridusprojektides osalemise ja au pair’ina töötamise eesmärgil riiki sisenemise ja seal elamise tingimuste kohta (ELT L 132, 21.05.2016, lk 21–57) alusel väljaantud pikaajaline viisa või elamisluba teadlasele teadustöö tegemiseks või üliõpilasele õppimiseks.
+- 10) Euroopa Liidu liikmesriigi pädeva asutuse poolt Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/801 kolmandate riikide kodanike teadustegevuse, õpingute, praktika, vabatahtliku teenistuse, õpilasvahetusprogrammides või haridusprojektides osalemise ja au pair’ina töötamise eesmärgil riiki sisenemise ja seal elamise tingimuste kohta (ELT L 132, 21.05.2016, lk 21–57) alusel väljaantud pikaajaline viisa või elamisluba teadlasele teadustöö tegemiseks või üliõpilasele õppimiseks;
+
+- 11) teise Euroopa Liidu liikmesriigi pädeva asutuse Euroopa Parlamendi ja nõukogu direktiivi (EL) 2021/1883, mis käsitleb kolmandate riikide kodanike kõrget kvalifikatsiooni nõudva töö eesmärgil riiki sisenemist ja seal elamise tingimusi ja millega tunnistatakse kehtetuks nõukogu direktiiv 2009/50/EÜ (ELT L 382, 28.10.2021, lk 1–38), alusel antud Euroopa Liidu sinine kaart.
 
 (2) Schengeni konventsiooni liikmesriigi pädeva asutuse antud pikaajaline viisa on välismaalase Eestis viibimise seaduslik alus vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) nr 265/2010, millega muudetakse Schengeni lepingu rakendamise konventsiooni ja määrust (EÜ) nr 562/2006 seoses isikute liikumisega pikaajalise viisa alusel (ELT L 85, 31.03.2010, lk 1–4).
 
