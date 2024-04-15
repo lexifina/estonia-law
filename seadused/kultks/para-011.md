@@ -18,7 +18,7 @@
 
 - 4) jaotab hasartmängumaksu seaduse alusel kultuuriehitistele sihtotstarbeliselt laekunud summad vastavalt Riigikogu otsusega kinnitatud riiklikult tähtsate kultuuriehitiste rajamise ja renoveerimise pingereale;
 
-- 5) määrab kindlaks sihtkapitalide ja ekspertgruppide poolt jaotatavate toetuste piirmäärad aastas ja kvartalis;
+- 5) määrab kindlaks sihtkapitalide ja ekspertgruppide poolt jaotatavate toetuste ja loometöötasude piirmäärad aastas ja kvartalis;
 
 - 6) analüüsib ekspertgruppide, sihtkapitalide ja Kultuurkapitali tegevuse tulemusi;
 
@@ -45,6 +45,16 @@
 - 17) otsustab juhataja ettepanekul kinnisvara omandamise ja võõrandamise.
 
 (2¹) Kultuurkapitali nõukogu võib käesoleva paragrahvi lõike 2 punktis 4 nimetatud ülesannet täites toetada üheaegselt mitut objekti ja toetada pingereas tagapool asuvat objekti varem kui pingereas eespool asuvat objekti, kui see ei mõjuta pingereas eespool oleva objekti valmimist. Pingereas tagapool asuvat objekti võib toetada varem kui eespool asuvat objekti juhul, kui pingereas eespool oleva objekti ettevalmistus ei võimalda toetuse eraldamist.
+
+(2²) Kultuurkapitali nõukogu võib kultuuriministri ettepanekul piisavate rahaliste vahendite olemasolu korral lisaks käesoleva paragrahvi lõike 2 punktis 4 nimetatud kultuuriehitistele otsustada ühe riiklikult tähtsa kultuuriehitise rahastamise, kui see ei mõjuta Riigikogu otsusega kinnitatud riiklikult tähtsate kultuuriehitiste valmimist.
+
+(2³) Käesoleva paragrahvi lõikes 2² nimetatud kultuuriehitis peab olema kultuurivaldkonna strateegilisi eesmärke täitev riiklikult tähtis objekt.
+
+(2⁴) Enne käesoleva paragrahvi lõikes 2² nimetatud ettepaneku tegemist esitab kultuuriminister selle heakskiitmiseks Riigikogu kultuurikomisjonile.
+
+(2⁵) Käesoleva paragrahvi lõike 2 punktis 4 sätestatud Riigikogu otsuse ja lõikes 2² nimetatud Kultuurkapitali nõukogu otsuse tegemiseks esitab ettepaneku tegija eelnevalt võimalikult täpse ülevaate planeeritud ehitisest, selle funktsioonidest, kultuuripoliitilisest olulisusest, kavandatud tegevustest, kooskõlast muude õigusaktidega ja ehitamise ajagraafikust.
+
+(2⁶) Kultuurkapitali nõukogu võib käesoleva paragrahvi lõike 2² alusel uue otsuse teha juhul, kui sama lõike alusel otsustatud eelmise kultuuriehitise valmimiseks ettenähtud kõik väljamaksed on tehtud.
 
 (3) Nõukogu volituste tähtaeg on kaks aastat.
 

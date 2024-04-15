@@ -12,7 +12,7 @@
 
 - 3) esitab Kultuurkapitali nõukogule kultuurivaldkondade vaheliste ürituste projekte toetuse määramiseks;
 
-- 4) jälgib sihtkapitali poolt määratud toetuste sihipärast kasutamist;
+- 4) jälgib sihtkapitali poolt määratud toetuste ja loometöötasude sihipärast kasutamist;
 
 - 5) koostab aastaaruande sihtkapitali tegevusest;
 

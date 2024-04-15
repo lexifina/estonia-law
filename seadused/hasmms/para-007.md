@@ -4,7 +4,7 @@
 
 (2) Riigieelarves nähakse ette järgmised kulud:
 
-- 1) Eesti Kultuurkapitalile – summas, mille suurus vastab 47,8 protsendile hasartmängumaksu kavandatavast laekumisest ning millest 60,6 protsenti eraldatakse kultuuriehitistele ja 3,8 protsenti kunstide ja rahvakultuuri valdkondade õppejõudude loometöö edendamiseks.
+- 1) Eesti Kultuurkapitalile – summas, mille suurus vastab 47,8 protsendile hasartmängumaksu kavandatavast laekumisest ning millest 60,6 protsenti eraldatakse kultuuriehitistele ja 2 protsenti kunstide ja rahvakultuuri valdkondade õppejõudude loometöö edendamiseks.
 
 - 2) [Kehtetu]
 

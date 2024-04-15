@@ -14,6 +14,10 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud ülesannete täitmiseks maksab Kultuurkapital preemiaid ja stipendiume, mida käsitatakse riigipreemiate ja riigieelarvest makstavate stipendiumidena.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud ülesannete täitmiseks maksab Kultuurkapital projekti-, tegevus-, loometöö-, investeeringu-, elutöö-, juubeli-, ravimi- ja matusetoetust.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud ülesannete täitmiseks maksab Kultuurkapital projekti-, tegevus-, investeeringu-, elutöö-, juubeli-, ravimi- ja matusetoetust ning loometöötasu.
 
-(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud preemiate, stipendiumide ja toetuste maksmise alused, taotlemise ja taotluse menetlemise ning toetuse tagasinõudmise korra kinnitab Kultuurkapitali nõukogu.
+(3¹) Loometöötasu, mille maksmise eesmärk on võimaldada käesolevas seaduses sätestatud kultuurivaldkondade erialaselt aktiivsel loomingulises tippvormis loomeinimesel pühenduda konkreetsele loomingulisele tegevusele või tööle, mille eesmärk on luua eesti kultuuri arenguks oluline autori- või esitajaõiguse alla kuuluv teos, maksmiseks sõlmitakse käsundusleping.
+
+(3²) Käesoleva paragrahvi lõike 3¹ alusel makstav loometöötasu jagatakse loomeperioodi kuude arvuga ja makstakse välja igas kuus.
+
+(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud preemiate, stipendiumide, toetuste ja lõikes 3¹ nimetatud loometöötasu maksmise täpsemad alused, taotlemise ja taotluse menetlemise ning toetuse ja loometöötasu tagasinõudmise korra kinnitab Kultuurkapitali nõukogu.
