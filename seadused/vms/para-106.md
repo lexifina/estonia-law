@@ -76,7 +76,7 @@
 
 (14) Välismaalase lühiajalise töötamise ettevõtjasiseselt üleviidud töötajana käesoleva paragrahvi lõikes 13 nimetatud juhul võib registreerida, kui:
 
-- 1) vastuvõttev üksus kuulub väljaspool Euroopa Liidu liikmesriiki asuva äriühinguga samasse kontserni või on äriühingu filiaal;
+- 1) välismaalasel on teise Euroopa Liidu liikmesriigi elamisluba töötamiseks ja ta viiakse töötamise või praktika eesmärgil ettevõtjasiseselt üle Eestisse väljaspool Euroopa Liidu liikmesriiki paiknevast äriühingust Euroopa Liidu liikmesriigis paikneva äriühinguga samasse kontserni kuuluvasse äriühingusse või äriühingu filiaali (edaspidi vastuvõttev üksus);
 
 - 2) välismaalane saabub Eestisse ettevõtjasisese üleviimise eesmärgil;
 

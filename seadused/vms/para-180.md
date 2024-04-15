@@ -2,6 +2,8 @@
 
 (1) Tähtajalise elamisloa töötamiseks andmisest keeldutakse, kui tööandjat või kasutajaettevõtjat või vastuvõtvat üksust on karistatud karistusseadustiku §-des 133–133³, 175 või 260¹ sätestatud kuriteo eest ja kelle karistusandmed ei ole karistusregistrist karistusregistri seaduse kohaselt kustutatud.
 
+(1¹) Tähtajalise elamisloa töötamiseks andmisest keeldutakse, kui tööandja ettevõte, kasutajaettevõtja või vastuvõttev üksus on asutatud või tegutseb peamise eesmärgiga hõlbustada välismaalaste Eestisse saabumist.
+
 (2) Tähtajalise elamisloa töötamiseks andmisest võib keelduda, kui:
 
 - 1) välismaalase töötasu ei taga tema toimetulekut Eestis;
