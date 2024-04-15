@@ -1,8 +1,8 @@
 # § 190⁷. Erisus makstavale töötasule esitatavast nõudest
 
-(1) Tööandja on kohustatud maksma EL sinise kaardi kehtivusajal välismaalasele tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 1,5 korrutisega.
+(1) Tööandja on kohustatud maksma Euroopa Liidu sinise kaardi kehtivusajal välismaalasele tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 1,5 korrutisega.
 
-(2) Tööandja on kohustatud maksma EL sinise kaardi kehtivusajal välismaalasele tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 1,24 korrutisega, järgmistel juhtudel:
+(2) Tööandja on kohustatud maksma Euroopa Liidu sinise kaardi kehtivusajal välismaalasele tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 1,24 korrutisega, järgmistel juhtudel:
 
 - 1) töötamine tippjuhina või keskastmejuhina;
 

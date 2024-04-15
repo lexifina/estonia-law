@@ -18,7 +18,7 @@
 
 (2) Käesoleva paragrahvi lõike 1 punkte 1–3 ei kohaldata Eestis elava Eesti kodaniku või Eestis elava ja Eesti pikaajalise elaniku elamisluba omava välismaalase alla 15-aastase lapse suhtes.
 
-(2¹) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud elamisloa alusel elamise nõude asemel võib Eestis EL sinist kaarti omava välismaalase suhtes kohaldada nõuet, et ta on vahetult enne pikaajalise elaniku elamisloa taotluse esitamist elanud EL sinise kaardi alusel Euroopa Liidu liikmesriikides vähemalt viis aastat, sealhulgas viimased kaks aastat EL sinise kaardi alusel Eestis.
+(2¹) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud elamisloa alusel elamise nõude asemel võib Eestis Euroopa Liidu sinist kaarti omava välismaalase suhtes kohaldada nõuet, et ta on vahetult enne pikaajalise elaniku elamisloa taotluse esitamist elanud Euroopa Liidu sinise kaardi alusel Euroopa Liidu liikmesriikides vähemalt viis aastat, sealhulgas viimased kaks aastat Euroopa Liidu sinise kaardi alusel Eestis.
 
 (2²) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud tingimuse täitmisel arvatakse vahetult enne pikaajalise elaniku elamisloa taotluse esitamisele eelneva Eestis elamise aja hulka vahetult enne rahvusvahelise kaitse saamisele eelnenud rahvusvahelise kaitse taotlejana elamise aeg ja rahvusvahelise kaitse saajana Eestis elamise aeg.
 

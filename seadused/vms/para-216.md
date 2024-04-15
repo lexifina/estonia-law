@@ -6,12 +6,12 @@
 
 - 2) ebaseaduslikult riigis viibiv välismaalane, kellel puudub mõjuval põhjusel võimalus esitada tähtajalise elamisloa taotlus Eesti välisesindusele, välja arvatud juhul, kui tema lahkumiskohustus kuulub sundtäitmisele.
 
-(1¹) Hiljemalt ühe kuu möödumisel Eestisse sisenemise päevast arvates peab taotlema EL sinist kaarti, elamisluba elama asumiseks abikaasa või registreeritud elukaaslase juurde või elamisluba elama asumiseks lähedase sugulase juurde:
+(1¹) Hiljemalt ühe kuu möödumisel Eestisse sisenemise päevast arvates peab taotlema Euroopa Liidu sinist kaarti, elamisluba elama asumiseks abikaasa või registreeritud elukaaslase juurde või elamisluba elama asumiseks lähedase sugulase juurde:
 
-- 1) teise Euroopa Liidu liikmesriigi antud EL sinist kaarti omav välismaalane, kes taotleb Eestis EL sinist kaarti;
+- 1) teise Euroopa Liidu liikmesriigi antud Euroopa Liidu sinist kaarti omav välismaalane, kes taotleb Eestis Euroopa Liidu sinist kaarti;
 
 - 2) teise Euroopa Liidu liikmesriigi antud Euroopa Liidu sinist kaarti omava välismaalase abikaasa või registreeritud elukaaslane, kellel kui Euroopa Liidu sinist kaarti omava välismaalase perekonnaliikmel on teise Euroopa Liidu liikmesriigi väljastatud elamisluba, kui ta taotleb Eestis elamisluba elama asumiseks abikaasa või registreeritud elukaaslase juurde;
 
-- 3) teise Euroopa Liidu liikmesriigi antud EL sinist kaarti omava välismaalase lähedane sugulane, kellel kui EL sinist kaarti omava välismaalase perekonnaliikmel on teise Euroopa Liidu liikmesriigi väljastatud elamisluba, kui ta taotleb Eestis elamisluba elama asumiseks lähedase sugulase juurde.
+- 3) teise Euroopa Liidu liikmesriigi antud Euroopa Liidu sinist kaarti omava välismaalase lähedane sugulane, kellel kui Euroopa Liidu sinist kaarti omava välismaalase perekonnaliikmel on teise Euroopa Liidu liikmesriigi väljastatud elamisluba, kui ta taotleb Eestis elamisluba elama asumiseks lähedase sugulase juurde.
 
 (2) [Kehtetu]

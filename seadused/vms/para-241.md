@@ -20,9 +20,9 @@
 
 - 4) kui välismaalase eemalviibimine Eestist on kestnud vähemalt kuus järjestikust aastat;
 
-- 5) kui välismaalane, kellel on pikaajalise elaniku elamisluba kui endisel EL sinise kaardi alusel Eestis elanud isikul, viibib väljaspool Euroopa Liidu liikmesriike 24 järjestikust kuud või
+- 5) kui välismaalane, kellel on pikaajalise elaniku elamisluba kui endisel Euroopa Liidu sinise kaardi alusel Eestis elanud isikul, viibib väljaspool Euroopa Liidu liikmesriike 24 järjestikust kuud või
 
-- 6) kui välismaalasel on pikaajalise elaniku elamisluba, mis on antud talle kui endise EL sinise kaardi alusel Eestis elanud isiku perekonnaliikmele, ja ta viibib väljaspool Euroopa Liidu liikmesriike 24 järjestikust kuud.
+- 6) kui välismaalasel on pikaajalise elaniku elamisluba, mis on antud talle kui endise Euroopa Liidu sinise kaardi alusel Eestis elanud isiku perekonnaliikmele, ja ta viibib väljaspool Euroopa Liidu liikmesriike 24 järjestikust kuud.
 
 (3) Pikaajalise elaniku elamisloa kehtetuks tunnistamisel põhjusel, et välismaalane on pikaajalise elaniku elamisloa saamiseks esitanud valeandmeid või kasutanud pettust või välismaalane kujutab endast ohtu avalikule korrale ja riigi julgeolekule või välismaalast on karistatud Eestis riigivastase tahtliku kuriteo eest ja tema karistatus ei ole kustunud, kaalutakse välismaalase poolt toimepandud õigusrikkumise raskust või laadi või asjaomase isikuga seotud ohte, võttes arvesse välismaalase Eestis elamise kestust, välismaalase vanust, pikaajalise elaniku elamisloa kehtetuks tunnistamise tagajärgi välismaalase ja tema perekonnaliikmete jaoks ning sidemeid Eesti ja päritoluriigiga.
 
