@@ -138,7 +138,7 @@
 
 (65) Kindlustusvõtja puhul, kes on täiendava kogumispensioni kindlustuslepingu sõlminud, ja isiku puhul, kes omandas vabatahtliku pensionifondi osakuid esmakordselt enne 2021. aasta 1. jaanuari, on § 21 lõigetes 2, 3 ja 4 nimetatud iga 55 aastat, arvestades kogumispensionide seaduse § 72⁷.
 
-(66) Residendist juriidiline isik ei maksa tulumaksu Ukraina territoriaalse terviklikkuse ja suveräänsuse säilitamiseks ning sihtotstarbeliselt humanitaarabi andmiseks ja korraldamiseks tehtud annetustelt ja kingitustelt, kui need on tehtud 2022. aasta 24. veebruarist kuni 2023. aasta 31. detsembrini järgmistele juriidilistele isikutele:
+(66) Residendist juriidiline isik ei maksa tulumaksu Ukraina territoriaalse terviklikkuse ja suveräänsuse säilitamiseks ning sihtotstarbeliselt humanitaarabi andmiseks ja korraldamiseks tehtud annetustelt ja kingitustelt, kui need on tehtud 2022. aasta 24. veebruarist kuni 2025. aasta 31. detsembrini järgmistele § 11 lõikes 1 nimetatud nimekirja kantud juriidilistele isikutele:
 
 - 1) MTÜ Eesti Pagulasabi;
 
@@ -152,10 +152,12 @@
 
 - 6) Päästeliit;
 
-- 7) Rotary Klubi Tallinn Vanalinn;
-
-- 8) MTÜ Slava Ukraini.
+- 7) Rotary Klubi Tallinn Vanalinn.
 
 (66¹) Valdkonna eest vastutav minister analüüsib hiljemalt 2027. aastal 2024. aasta 1. jaanuaril jõustunud käesoleva seaduse § 5 lõike 1 muudatusega kaasnevat mõju ja esitab Vabariigi Valitsusele vajaduse korral ettepaneku regulatsiooni muutmiseks.
+
+(66²) Kui enne 2010. aasta 1. augustit sõlmitud investeerimisriskiga elukindlustuslepingu alusel tehti väljamakseid enne 2024. aasta 1. jaanuari, arvatakse § 20 lõikes 3 nimetatud summast lisaks alates 2024. aasta 1. jaanuarist tasutud kindlustusmaksetele maha ka kuni 2023. aasta 31. detsembrini tasutud kindlustusmaksete osa, mis ületab kuni sama kuupäevani tehtud väljamakseid.
+
+(66³) Käesoleva seaduse 2024. aasta 10. aprillil vastuvõetud redaktsiooni § 26 lõiget 2¹ ja § 61 lõiget 66 rakendatakse tagasiulatuvalt alates 2024. aasta 1. jaanuarist.
 
 (67) Füüsilise isiku deklaratsiooni esitamisel 2023. aasta eest kohaldatakse kuni 2023. aasta 31. detsembrini kehtinud tulumaksuseadust.
