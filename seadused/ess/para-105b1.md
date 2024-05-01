@@ -6,7 +6,7 @@
 
 - 2) kõrgendatud kaitsevalmiduse, erakorralise seisukorra või sõjaseisukorra ajal valitsusasutuse, eriolukorra juhi, eriolukorra tööde juhi või peaministri otsusel riigi julgeolekut ohustava sündmuse või selle lõppemise korral;
 
-- 3) Vabariigi Valitsuse või tema määratud valitsusasutuse otsusel hädaolukorra seaduse § 18 lõikes 3 nimetatud õppuse läbiviimisel.
+- 3) Vabariigi Valitsuse või tema määratud valitsusasutuse otsusel hädaolukorra seaduse § 18 lõikes 3 nimetatud õppuse ning mitte rohkem kui kord aastas Kaitseväe otsusel kaitseväeteenistuse seaduse § 69 lõigetes 3 ja 3¹ nimetatud sõjaväelise väljaõppe läbiviimisel.
 
 (2) Häirekeskus edastab mobiiltelefoniteenust osutavale sideettevõtjale ohuteavituse ja kindlaksmääratud geograafilise ala, millel asuvale mobiiltelefoniteenuse kliendile ja rändlusteenuse kasutajale tuleb ohuteavitus edastada, hädaabiteadete ning abi- ja infoteadete andmekogu osaks oleva ohuteavituse süsteemi kaudu.
 
