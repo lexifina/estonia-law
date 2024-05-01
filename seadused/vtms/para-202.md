@@ -2,6 +2,8 @@
 
 (1) Kohtuvälise menetleja jõustunud otsuse ja määruse pöörab täitmisele kohtuvälise lahendi teinud kohtuväline menetleja.
 
+(1¹) Kaitseressursside Ameti jõustunud otsuse rahatrahvi määramise kohta pöörab täitmisele Maksu- ja Tolliamet.
+
 (2) Esimese astme kohtu jõustunud kohtuotsuse ja määruse pöörab täitmisele kohtulahendi teinud maakohus.
 
 (3) Kaebemenetluses maakohtus või kassatsioonimenetluses tehtud jõustunud kohtuotsuse pöörab täitmisele samas väärteoasjas esmakordselt lahendi teinud kohtuväline menetleja.
