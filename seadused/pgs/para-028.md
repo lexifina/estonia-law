@@ -4,6 +4,8 @@
 
 - 1) kui õpilane või piiratud teovõimega õpilase vanem on koolile esitanud sellekohase taotluse;
 
+- 1¹) kui õpilasel puuduvad Eesti elukoha andmed, välja arvatud juhul, kui koolile on teada, et õpilane viibib Eestis, ning õpilane või piiratud teovõimega õpilase vanem on koolile esitanud kinnituse selles koolis õpingute jätkamiseks;
+
 - 2) kui õpilane on asunud haridust omandama teises üldhariduskoolis või välisriigi õppeasutuses ja talle ei rakendata välisriigis õppimise ajal käesoleva paragrahvi lõiget 3;
 
 - 3) kui koolis ei viida õpinguid läbi klassis, kus õpilane peaks õpinguid jätkama;
