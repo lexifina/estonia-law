@@ -4,7 +4,7 @@
 
 - 1) sissevedaja nimemärgise registreerimise avaldus;
 
-- 2) sisseveetavate väärismetalltoodete valmistaja nimemärgise suurendatud kujutis paberkandjal mõõtkavas 20:1;
+- 2) sisseveetavate väärismetalltoodete valmistaja nimemärgise suurendatud kujutis paberil mõõtkavas 20:1 või elektrooniliselt;
 
 - 3) dokument, mis tõendab, et sisseveetavate väärismetalltoodete valmistaja on nõus oma nimemärgise kandmisega nimemärgiste riiklikusse registrisse sissevedaja nimemärgisena.
 
@@ -20,4 +20,4 @@
 
 - 5) taotluse allkirjastanud isiku nimi, ametinimetus ja kontaktandmed.
 
-(3) Koos registreerimistaotlusega esitab sissevedaja sisseveetavate väärismetalltoodete valmistaja nimemärgise näidisjäljendid, mis on kantud metallplaadile vastavalt nimemärgiste riikliku registri põhimääruses sätestatud tunnustele.
+(3) [Kehtetu]

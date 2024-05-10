@@ -10,7 +10,7 @@
 
 - 3) väärismetalltoodete ja väärismetalle sisaldavate toodete valmistamisel ja töötlemisel tekkinud väärismetalle sisaldavate jäätmete ning kasutamiskõlbmatuks muutunud väärismetalltoodete suhtes;
 
-- 4) investeeringukulla suhtes;
+- 4) käibemaksuseaduse tähenduses investeeringukulla suhtes;
 
 - 5) väärismetallist Eesti ja teiste riikide seaduslike maksevahendite ning antikvaarsete müntide ja medalite suhtes;
 

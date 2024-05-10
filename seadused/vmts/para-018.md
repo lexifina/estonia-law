@@ -6,9 +6,9 @@
 
 - 1) nimemärgise registreerimise avaldus on nõuetekohane;
 
-- 2) registreerimistaotluse esitanud ettevõtja on tasunud riigilõivu;
+- 2) registreerimistaotluse esitanud ettevõtja on tasunud riigilõivu.
 
-- 3) esitatud on nimemärgise näidisjäljendid, mis on kantud metallplaadile vastavalt nimemärgiste riikliku registri põhimääruses sätestatud tunnustele.
+- 3) [Kehtetu]
 
 (3) Sissevedaja nimemärgise kohta kantakse nimemärgiste riiklikusse registrisse lisaks käesoleva seaduse § 15 lõikes 4 nimetatud andmetele ka nimemärgise omaniku nimi.
 
@@ -16,6 +16,6 @@
 
 - 1) nimemärgise registreerimise avaldus ei ole nõuetekohane ja selles puuduste kõrvaldamiseks määratud tähtaeg on möödunud;
 
-- 2) registreerimistaotluse esitanud ettevõtja ei ole tasunud riigilõivu;
+- 2) registreerimistaotluse esitanud ettevõtja ei ole tasunud riigilõivu.
 
-- 3) registreerimistaotluse esitanud ettevõtja ei ole talle antud tähtaja jooksul esitanud oma nimemärgise näidisjäljendeid.
+- 3) [Kehtetu]

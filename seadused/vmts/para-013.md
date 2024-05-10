@@ -4,4 +4,4 @@ Ettevõtja, kes soovib kanda oma nimemärgise nimemärgiste riiklikusse registri
 
 - 1) nimemärgise registreerimise avaldus;
 
-- 2) nimemärgise suurendatud kujutis paberkandjal mõõtkavas 20:1.
+- 2) nimemärgise suurendatud kujutis paberil mõõtkavas 20:1 või elektrooniliselt.

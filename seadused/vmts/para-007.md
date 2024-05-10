@@ -1,8 +1,8 @@
 # § 7. Kohustuslike märgistega märgistamine
 
-(1) Väärismetalltoote märgistatuse kohustuslike märgistega peab tagama väärismetalltoote valmistaja või sissevedaja.
+(1) Väärismetalltoote märgistamise kohustuslike märgistega peab tagama väärismetalltoote valmistaja või sissevedaja.
 
-(2) Märgistades väärismetalltoote kohustuslike märgistega, tõendatakse väärismetalltoote valmistamiseks kasutatud väärismetalli vastavust käesoleva seaduse § 4 lõigetes 2 ja 2¹ nimetatud proovile ning osutatakse, kes on vastutav väärismetalltoote nõuetele vastavuse eest.
+(2) [Kehtetu]
 
 (3) Väärismetalltoode on märgistatud kohustuslike märgistega, kui sellele on kantud:
 

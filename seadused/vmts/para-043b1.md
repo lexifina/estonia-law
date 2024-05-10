@@ -8,11 +8,11 @@
 
 (2) Korrakaitseorgan võib:
 
-- 1) keelata käesoleva seaduse § 5 lõikes 1 nimetatud käitlemiseks mittelubatud väärismetalltoodete müügiks pakkumise ja tasu eest võõrandamise;
+- 1) keelata käesoleva seaduse nõuetele mittevastavate väärismetalltoodete müügiks pakkumise ja tasu eest võõrandamise ning väärismetalltootena märgistamise;
 
 - 2) nõuda väärismetalltoodete müügikõlbmatuks muutmist või Eestist väljavedamist;
 
-- 3) keelata käesoleva seaduse § 5 lõikes 2 nimetatud väärismetalli sisaldavate toodete, mida ei lubata käidelda väärismetalltoodetena, müügiks pakkumise ja tasu eest võõrandamise ning nõuda juhul, kui tooted on väärismetalltoodetena märgistatud, nende müügikõlbmatuks muutmist või Eestist väljavedamist;
+- 3) [Kehtetu]
 
 - 3¹) keelata nõuetekohaselt märgistamata väärismetalltoodete müügiks pakkumine ja tasu eest võõrandamine;
 

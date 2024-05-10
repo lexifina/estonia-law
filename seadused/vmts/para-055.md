@@ -7,3 +7,7 @@
 (3) Väärismetalltoodete proovi seaduse §-s 9 sätestatu kohaselt enne käesoleva seaduse jõustumist kontrollmärgisega märgistatud väärismetalltooteid võib müügiks pakkuda ja tasu eest võõrandada sissevedaja nimemärgisega märgistamata.
 
 (4) Käesoleva seaduse § 40 lõikes 1 nimetatud ainuõiguse andmiseks korraldatakse aasta jooksul pärast käesoleva seaduse jõustumist avalik konkurss konkurentsiseaduses sätestatud korras. Kuni ainuõiguse andmiseni avaliku konkursi tulemuse alusel annab väärismetalli proovi tõendajana tegutsemiseks ainuõiguse valdkonna eest vastutava ministri ettepanekul Vabariigi Valitsus.
+
+(5) Käesoleva seaduse § 12 lõike 2 alusel asutatud nimemärgiste riikliku registri tegevus lõpetatakse 2025. aasta 1. juulil ning andmed, esemekogu ja arhiiv antakse üle Tarbijakaitse ja Tehnilise Järelevalve Ametile.
+
+(6) Nimemärgiste riiklikku registrisse kantud nimemärgiseid käsitatakse 2025. aasta 1. juulist arvates seadme ohutuse seaduse § 12 lõike 2 alusel asutatud Tarbijakaitse ja Tehnilise Järelevalve Ameti järelevalve infosüsteemis registreeritud nimemärgistena.
