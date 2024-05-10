@@ -2,7 +2,7 @@
 
 (1) Nimemärgis on väärismetalltootele kantav alaline märk, mis näitab, milline valmistaja või sissevedaja on vastutav väärismetalltoote nõuetele vastavuse eest.
 
-(2) Nimemärgiseks võib olla täht, täheühend või märk, mis on selgesti eristatav teistest nimemärgistest ning mis on kantud nimemärgiste riiklikusse registrisse.
+(2) Nimemärgiseks võib olla täht, täheühend või märk, mis on selgesti eristatav teise valmistaja või sissevedaja nimemärgistest ning mis on kantud nimemärgiste riiklikusse registrisse.
 
 (3) Valmistaja või sissevedaja võib nimemärgisena kasutada oma registreeritud kaubamärki, kui see märk vastab käesoleva paragrahvi lõikes 2 nimetatud nõuetele ja on kantud nimemärgiste riiklikusse registrisse.
 

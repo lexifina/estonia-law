@@ -4,15 +4,15 @@
 
 - 1) nimemärgise registreerimise avaldus on nõuetekohane;
 
-- 2) registreerimistaotluse esitanud ettevõtja nimemärgise kavand on selgesti eristatav teistest registrisse kantud nimemärgistest;
+- 2) registreerimistaotluse esitanud ettevõtja nimemärgise kavand on selgesti eristatav teise valmistaja või sissevedaja registrisse kantud nimemärgistest;
 
 - 3) registreerimistaotluse esitanud ettevõtja on tasunud riigilõivu ja
 
-- 4) esitatud on nimemärgise näidisjäljendid, mis on kantud metallplaadile vastavalt nimemärgiste riikliku registri põhimääruses sätestatud tunnustele.
+- 4) [Kehtetu]
 
-(2) Kui on täidetud käesoleva paragrahvi lõike 1 punktides 1–3 esitatud nõuded, edastab nimemärgiste riikliku registri volitatud töötleja viie tööpäeva jooksul registreerimistaotluse saamisest arvates sellekohase teate posti teel või elektrooniliselt registreerimistaotluse esitanud ettevõtjale ja annab vähemalt ühekuulise tähtaja nimemärgise näidisjäljendite esitamiseks. Kui ei ole täidetud lõike 1 punktis 1, 2 või 3 nimetatud nõue, määrab registri volitatud töötleja ettevõtjale puuduste kõrvaldamiseks vähemalt kahenädalase tähtaja.
+(2) Kui on täidetud käesoleva paragrahvi lõike 1 punktides 1–3 esitatud nõuded, registreerib nimemärgiste riikliku registri volitatud töötleja registreerimistaotluse seitsme tööpäeva jooksul taotluse saamisest arvates ja teavitab registreerimisest posti teel või elektrooniliselt ettevõtjat, kes registreerimistaotluse esitas. Kui ei ole täidetud lõike 1 punktis 1, 2 või 3 nimetatud nõue, määrab registri volitatud töötleja ettevõtjale puuduste kõrvaldamiseks vähemalt kahenädalase tähtaja.
 
-(3) Kui riigilõiv on tasutud, tehakse registrikanne kahe tööpäeva jooksul käesoleva paragrahvi lõike 1 punktis 4 nimetatud näidisjäljendite saamisest arvates.
+(3) [Kehtetu]
 
 (4) Nimemärgiste riiklikusse registrisse kantavad andmed (edaspidi registriandmed) on:
 
@@ -22,9 +22,9 @@
 
 - 3) ettevõtja nimi, registrikood ja vastava registri nimi ning ettevõtja aadress ja muud kontaktandmed;
 
-- 4) registreeritud nimemärgise kujutis mõõtkavas 20:1.
+- 4) registreeritud nimemärgise kujutis.
 
-(5) Registreeritud nimemärgise näidisjäljendid, mis on kantud metallplaadile vastavalt nimemärgiste riikliku registri põhimääruses sätestatud tunnustele, kantakse nimemärgiste riikliku registri esemekogusse.
+(5) [Kehtetu]
 
 (6) Registreerimise teade edastatakse registreerimistaotluse esitanud ettevõtjale posti teel või elektrooniliselt hiljemalt registrikande tegemise päevale järgneval tööpäeval.
 

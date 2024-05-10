@@ -1,16 +1,16 @@
 # § 6. Väärismetalltootel kasutatavad märgised
 
-(1) Väärismetalltootel kasutatavad märgised on:
+(1) Väärismetalltootel kasutatav märgis on:
 
-- 1) märgised, mille olemasoluta ei või väärismetalltoodet müügiks pakkuda ega tasu eest võõrandada (kohustuslikud märgised);
+- 1) kohustuslik märgis, milleta ei või väärismetalltoodet müügiks pakkuda ega tasu eest võõrandada;
 
-- 2) märgised, mida võib käesolevas seaduses sätestatud juhtudel ning korras väärismetalltootele kanda (mittekohustuslikud märgised);
+- 2) mittekohustuslik märgis, mida võib käesolevas seaduses sätestatud juhul ning korras väärismetalltootele kanda;
 
-- 3) käesoleva seadusega reguleerimata märgised (edaspidi muu märgistus).
+- 3) käesoleva seadusega reguleerimata märgis (edaspidi muu märgistus).
 
 (2) Kohustuslikud märgised on Eestis väärismetalltooteid valmistava ettevõtja (edaspidi valmistaja) või Eestisse väärismetalltooteid sissevedava ettevõtja (edaspidi sissevedaja) nimemärgis ja proovimärgis.
 
-(3) Mittekohustuslikud märgised on kontrollmärgis ja aastamärgis.
+(3) Mittekohustuslik märgis on kontrollmärgis.
 
 (4) Väärismetalltoodet, mis on Euroopa Majanduspiirkonna lepingu osalisriigis või Türgis õigusaktide kohaselt märgistatud nimemärgise ja proovimärgisega identset tähendust omavate märgistega, ei pea märgistama käesolevas seaduses ettenähtud kohustuslike märgistega.
 

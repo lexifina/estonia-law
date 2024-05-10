@@ -1,4 +1,4 @@
-# § 4. Käitlemiseks lubatud väärismetalltoode
+# § 4. Nõuded väärismetalltootele
 
 (1) Toodet võib väärismetalltootena müügiks pakkuda või tasu eest võõrandada, kui see vastab käesoleva seaduse nõuetele ja on märgistatud käesolevas seaduses ettenähtud kohustuslike märgistega.
 
@@ -19,3 +19,15 @@
 (4) Müügiks pakutava või tasu eest võõrandatava väärismetalltoote mitteväärismetallist osad, välja arvatud vedrud, tihvtid ja teised konstruktsiooniks hädavajalikud detailid, peavad olema märgistatud märgisega «MET» või muu mitteväärismetalli tähistava märgisega.
 
 (5) [Kehtetu]
+
+(6) Väärismetalltoodet ei ole lubatud müügiks pakkuda ega tasu eest võõrandada, kui:
+
+- 1) väärismetalltootele on püsivalt liidetud sellist metalli, mida värvuse tõttu võib pidada samaks väärismetalliks, millest väärismetalltoode on valmistatud;
+
+- 2) kuld-, plaatina- või pallaadiumtoote valmistamisel on kasutatud joodist, mille proov on väiksem kui vastava väärismetalltoote valmistamiseks kasutatud väärismetalli proov.
+
+(7) Väärismetalltootena ei ole lubatud märgistada, müügiks pakkuda ega tasu eest võõrandada:
+
+- 1) toodet, mille valmistamiseks kasutatud metalli massist moodustab väärismetallist valmistatud osa vähem kui 50 protsenti, välja arvatud lauahõbe, kellad ja teised korpustooted;
+
+- 2) väärismetalliga kaetud muust metallist toodet.
