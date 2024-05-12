@@ -51,3 +51,5 @@
 (6) Maksuhaldur avaldab oma veebilehel töötamise registrisse kantud tööd võimaldava isiku juures tööd tegevate isikute arvu, millest on maha arvatud nende isikute arv, kelle töötamine on käesoleva seaduse § 25¹ lõike 3 punkti 5 tähenduses peatatud, kvartali viimase kuupäeva seisuga kvartalile järgneva kuu 10. kuupäevaks.
 
 (7) Käesoleva paragrahvi lõikeid 3, 5 ja 6 ei kohaldata füüsilisele isikule, kes ei ole registreeritud füüsilisest isikust ettevõtjana, ega julgeolekuasutuste seaduse §-s 5 nimetatud julgeolekuasutusele.
+
+(8) Maksuhaldur avaldab oma veebilehel maksualase teabevahetuse seaduse §-de 20⁵ ja 20⁶ kohaselt esitatud andmed hiljemalt andmete esitamisele järgneva kuu 10. kuupäeval.
