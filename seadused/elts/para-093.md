@@ -18,9 +18,9 @@
 
 - 1¹) kontrollib Euroopa Parlamendi ja nõukogu määruse (EL) nr 1227/2011 täitmist;
 
-- 2) jälgib tootmisvõimsustesse investeerimist ning teeb varustuskindlust arvestades süsteemihaldurile vajaduse korral kohustuseks korraldada käesoleva seaduse § 4 lõikes 4¹ nimetatud konkurss;
+- 2) jälgib tootmisvõimsustesse ja salvestusse investeerimist, pidades silmas varustuskindlust;
 
-- 3) jälgib ja kontrollib käesoleva seaduse § 4 lõikes 4¹ sätestatud konkursi läbiviimist;
+- 3) [Kehtetu]
 
 - 3¹) kooskõlastab käesoleva seaduse § 66² lõikes 1 ja § 66³ lõikes 2 nimetatud riigihanke tingimused;
 

@@ -12,7 +12,7 @@
 
 (4) Avatud tarne sõlmimise, lõpetamise ja nendest teavitamise tähtajad sätestatakse elektrituru toimimise võrgueeskirjas.
 
-(4¹) Kui turuosalise avatud tarne leping on katkenud, loetakse tema avatud tarnijaks kuni uue lepingu sõlmimiseni see võrguettevõtja, kelle võrguga on tema elektripaigaldis ühendatud.
+(4¹) Kui turuosalise avatud tarne leping on katkenud, loetakse tema avatud tarnijaks kuni uue lepingu sõlmimiseni see võrguettevõtja, kelle võrguga on tema elektripaigaldis ühendatud. Avatud tarne katkemise korral osutab võrguettevõtja teenust ise. Kui võrguettevõtja elektrienergiat ise ei müü, korraldab ta riigihanke, et leida teenuse osutamiseks müüja, eelistamata seejuures sidusettevõtjat.
 
 (4²) Võrguettevõtja osutab turuosalisele, välja arvatud väiketarbija, käesoleva paragrahvi lõike 4¹ kohaselt avatud tarnet:
 

@@ -35,3 +35,5 @@
 (17) Käesoleva seaduse § 87¹ lõikes 7 nimetatud tasu rakendatakse käesoleva lõike jõustumise seisuga sõlmitud tootmissuunalise võrgulepingu suhtes alates kahe aasta möödumisest käesoleva lõike jõustumisest arvates.
 
 (18) Käesoleva seaduse § 87¹ lõigetes 6 ja 7 nimetatud tasu rakendatakse riikliku julgeoleku tagamise eesmärgil kehtestatud piirangute piirkonnas käesoleva lõike jõustumise seisuga tuulest elektrienergia tootmiseks sõlmitud võrgu- või liitumislepingu suhtes mitte varem kui alates 2025. aasta 1. jaanuarist § 87¹ lõikes 4 nimetatud perioodi möödumisel tingimusel, et piirangud on kõrvaldatud.
+
+(19) Pärast universaalteenuse regulatsiooni kehtetuks muutumist muutub tootjale, kellel on kohustus käesoleva seaduse § 76⁶ alusel toota elektrienergiat universaalteenuse osutamiseks, väljastatud täitmiseks kohustuslik otsus sellest hetkest kehtetuks.

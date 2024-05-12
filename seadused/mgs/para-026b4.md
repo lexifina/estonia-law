@@ -1,6 +1,6 @@
-# § 26⁴. Gaasivaru
+# § 26⁴. Kaitstud tarbijate gaasivaru
 
-(1) Gaasivaru (edaspidi varu) kogus tuleb kalendrikuude arvestuses hoida pidevalt kogusena, mis tagab kaitstud tarbija gaasivarustuse kooskõlas Euroopa Parlamendi ja nõukogu määrusega (EL) 2017/1938.
+(1) Kaitstud tarbijate gaasivaru (edaspidi varu) kogus tuleb kalendrikuude arvestuses hoida pidevalt kogusena, mis tagab kaitstud tarbija gaasivarustuse kooskõlas Euroopa Parlamendi ja nõukogu määrusega (EL) 2017/1938.
 
 (2) Varu moodustab ja haldab süsteemihaldur ning selle hoidmist korraldatakse viisil, mis tagab tarnehäire korral varu kättesaadavuse.
 

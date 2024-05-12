@@ -18,16 +18,16 @@
 
 (3) Strateegilise gaasivaru haldaja on hädaolukorra seaduse § 18¹ lõikes 1 nimetatud isik.
 
-(4) Varumakse maksja on võrguettevõtja.
+(4) Varumakse maksja on tarbija.
 
-(5) Varumakse laekub varu haldajale.
+(5) Varumakset kogub tarbijatelt võrguettevõtja. Võrguettevõtja maksab kogutud varumakse varu haldajale. Võrguettevõtja on kohustatud ettenähtust suuremas ulatuses kogutud varumakse arvestama tarbija ettemakseks tulevikus tekkiva varumakse tasumiseks. Kui tarbija jätab varumakse tasumata, on võrguettevõtjal kohustus tasumata jäänud varumakse tarbijalt sisse nõuda.
 
-(6) Varumakse tasumise kohustus tekib gaasi tarbimisel.
+(6) Varumakse tasumise kohustus tekib tarbijal gaasi tarbimisel.
 
-(7) Varumakse tasumise periood on kalendrikuu. Varumakse maksja tasub varumakse eelneva nõudeta varu haldaja veebilehel avaldatud arvelduskontole hiljemalt iga kuu 15. kuupäevaks eelneva kuu eest suuruses, mis vastab varumakse maksja poolt eelneval kalendrikuul tarbijatele müüdud gaasi kogusele ja kehtivale varumakse määrale. Maksekorralduse selgitusse tuleb märkida „gaasi varumakse” ning kalendrikuu nimetus, mille eest varumakse tasutakse.
+(7) Varumakse arvestamise periood on kalendrikuu. Võrguettevõtja esitab varu haldajale hiljemalt 15. kuupäevaks teabe eelneval kalendrikuul tarbijatele edastatud gaasi koguse kohta. Varu haldaja esitab võrguettevõtjale varumakse arve suuruses, mis vastab võrguettevõtja poolt eelneval kalendrikuul tarbijatele edastatud gaasi kogusele ja kehtivale varumakse määrale. Võrguettevõtja tasub varu haldaja esitatud arve hiljemalt 20. kuupäevaks.
 
-(8) Kui varumakse maksja ei tasu varumakset käesoleva paragrahvi lõike 7 kohaselt, esitab varu haldaja varumakse maksjale varumakse teate. Teate alusel varumakse tasumise tähtaeg on kümme päeva varumakse teate saamisest arvates. Tasumisele kuuluva varumakse teade on haldusakt avalik-õigusliku rahalise kohustuse täitmiseks täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses.
+(8) Kui võrguettevõtja ei tasu arvet käesoleva paragrahvi lõike 7 kohaselt, esitab varu haldaja võrguettevõtjale varumakse teate. Teate alusel varumakse tasumise tähtaeg on kümme päeva varumakse teate saamisest arvates. Tasumisele kuuluva varumakse teade on haldusakt avalik-õigusliku rahalise kohustuse täitmiseks täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses.
 
-(9) Kui varumakse maksja ei ole tasunud varumakset käesoleva paragrahvi lõikes 7 sätestatud tähtpäevaks, on ta kohustatud maksma tähtpäevaks tasumata summalt viivist 0,06 protsenti päevas, kuid kokku mitte rohkem kui tasumisele kuuluv varumakse summa.
+(9) Kui võrguettevõtja ei ole tasunud varumakset käesoleva paragrahvi lõikes 7 sätestatud tähtpäevaks, on ta kohustatud maksma tähtpäevaks tasumata summalt viivist 0,06 protsenti päevas, kuid kokku mitte rohkem kui tasumisele kuuluv varumakse summa.
 
-(10) Viivise kohta esitab varu haldaja varumakse maksjale nõude, milles näidatakse viivitatud päevade arv, viivise määr, tasumisele kuuluv viivise summa ja tasumise tähtaeg. Viivise nõue on haldusakt avalik-õigusliku rahalise kohustuse täitmiseks täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses.
+(10) Viivise kohta esitab varu haldaja võrguettevõtjale nõude, milles näidatakse viivitatud päevade arv, viivise määr, tasumisele kuuluv viivise summa ja tasumise tähtaeg. Viivise nõue on haldusakt avalik-õigusliku rahalise kohustuse täitmiseks täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses.
