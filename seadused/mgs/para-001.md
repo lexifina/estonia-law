@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus reguleerib maagaasi (edaspidi gaas) impordi, ülekande, jaotamise ja müügiga seonduvaid tegevusi gaasivõrgu (edaspidi võrk) kaudu ning võrguga liitumist.
+(1) Käesolev seadus reguleerib gaasivõrgu (edaspidi võrk) kaudu maagaasi (edaspidi gaas) impordi, ülekande, jaotamise ja müügiga seonduvaid tegevusi, võrguga liitumist ning varumakse tasumise korraldust.
 
 (1¹) Käesolevas seaduses sätestatud nõuded gaasi ja veeldatud maagaasi kohta kehtivad ka biometaani, biomassist saadava gaasi ja muud liiki gaasi kohta, kui need vastavad gaasi kvaliteedinõuetele ning neid saab tehniliselt ja ohutult sisestada gaasivõrku ja selle kaudu edastada.
 

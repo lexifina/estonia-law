@@ -38,7 +38,11 @@
 
 (8) Kui hädaolukorra ulatus ei võimalda kõikide tarbijate gaasinõudluse rahuldamist ning Vabariigi Valitsus on andnud käesoleva paragrahvi lõike 3 alusel loa gaasiga varustamise piiramiseks, vähendab müüja tema portfelli kuuluvate käesoleva seaduse § 6¹ lõike 1 punktides 4–6 nimetatud tarbijate gaasiga varustamist, lähtudes § 6¹ lõikes 1 toodud põhimõtetest ning § 26² lõikes 2 nimetatud meetmetest.
 
-(9) Hädaolukorras on müüjal õigus omandada gaasi hädaolukorra seaduse § 18¹ lõike 3 alusel riigi tegevusvaru koosseisu moodustatud strateegilisest gaasivarust (edaspidi strateegiline gaasivaru), lähtudes hädaolukorra seaduse § 18³ lõike 4 alusel kehtestatud määruses sätestatud korrast. Müüja müüb omandatud gaasi tarbijale soetushinnaga.
+(9) Hädaolukorras on müüjal õigus omandada gaasi hädaolukorra seaduse § 18¹ lõike 3 alusel riigi tegevusvaru koosseisu moodustatud strateegilisest gaasivarust (edaspidi strateegiline gaasivaru), lähtudes hädaolukorra seaduse § 18³ lõike 4 alusel kehtestatud määruses sätestatud korrast. Müüja müüb omandatud gaasi tarbijale soetushinnaga ning eristab käesoleva seaduse § 9 lõikes 4 nimetatud arvetel strateegilisest gaasivarust omandatud gaasist tarbijale eraldatud koguse ja selle hinna. Müüja jaotab gaasivaru kõigi oma tarbijate vahel proportsionaalselt vastavalt oma portfelli puudujäägile. Müüja teavitab tarbijaid ette strateegilise gaasivaru kasutamisest.
+
+(9¹) Varu haldaja müüb strateegilisest gaasivarust kasutusele antava varu bilansiperioodi bilansigaasi hinnaga või kaalutud keskmise soetushinnaga, sõltuvalt sellest, kumb nendest on kõrgem.
+
+(9²) Müüjal on keelatud müüa strateegilisest gaasivarust soetatud gaasi tarbijale edasi selle soetushinnast kõrgema hinnaga.
 
 (10) Hädaolukorras on gaasinõudluse kohustusliku vähendamise meetme subjektiks olev tarbija kohustatud oma gaasitarbimist piirama, lähtudes käesoleva paragrahvi lõikes 2 nimetatud meetmetest. Kui tarbija seda ei tee, informeerib müüja sellest jaotusvõrguettevõtjat, kes katkestab selle tarbija võrguühenduse.
 
