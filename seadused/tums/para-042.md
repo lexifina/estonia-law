@@ -8,13 +8,15 @@
 
 (1³) Alates maksustamisperioodist, kui lepinguriigi residendist füüsiline isik jõuab vanaduspensioniikka, arvab Sotsiaalkindlustusamet tema pensionist igas kalendrikuus enne kinnipeetava tulumaksu arvutamist maha ühe kaheteistkümnendiku § 23⁵ lõikes 1 nimetatud summast. Kui kalendrikuus väljamakstav pension on väiksem kui üks kaheteistkümnendik § 23⁵ lõikes 1 sätestatud summast, arvatakse vahe maha lõikes 2¹ nimetatud väljamaksetest. Kui kalendrikuus pensioni välja ei maksta või ei tehta lõikes 2¹ nimetatud väljamakseid või väljamakstav pension ja lõikes 2¹ nimetatud väljamaksed on väiksemad kui üks kaheteistkümnendik § 23⁵ lõikes 1 sätestatud summast, arvab väljamaksja maksumaksja kirjaliku avalduse alusel vahe maha maksumaksjale tehtud §-s 41 nimetatud väljamaksest.
 
-(2) Kui väljamakse saaja saab maksustatavat tulu mitmelt tulumaksu kinnipidajalt, võib ta lõikes 1 nimetatud avalduse esitada ainult ühele enda valitud tulumaksu kinnipidajale, välja arvatud lõikes 2³ sätestatud juhul.
+(2) Kui väljamakse saaja saab maksustatavat tulu mitmelt tulumaksu kinnipidajalt, võib ta lõikes 1 nimetatud avalduse esitada ainult ühele enda valitud tulumaksu kinnipidajale, välja arvatud lõigetes 2³ ja 2⁴ sätestatud juhtudel.
 
 (2¹) Käesoleva seaduse § 20¹ lõikes 4 sätestatud kohustusliku kogumispensioni väljamaksest võib enne kinnipeetava tulumaksu arvutamist arvata maha maksuvaba tulu osa, mida ei kasutatud seaduse alusel makstavast pensionist tulumaksu kinnipidamisel. Paragrahvi 20¹ lõikes 4 sätestatud teistest kohustusliku kogumispensioni väljamaksetest võib enne kinnipeetava tulumaksu arvutamist arvata maha maksuvaba tulu osa, mida ei kasutatud samas lõikes nimetatud kogumispensionide seaduse § 72⁴ lõike 5 alusel tehtud väljamakselt tulumaksu kinnipidamisel. Kohustuslikust pensionifondist tehtud väljamaksest võib enne kinnipeetava tulumaksu arvutamist maha arvata maksuvaba tulu osa, mida ei kasutatud kogumispensionide seaduses sätestatud pensionilepingu alusel tehtud väljamakselt tulumaksu kinnipidamisel. Pensioni investeerimiskontolt tehtud väljamaksest võib enne kinnipeetava tulumaksu arvutamist maha arvata maksuvaba tulu osa, mida ei kasutatud kohustuslikust pensionifondist tehtud väljamakselt tulumaksu kinnipidamisel.
 
 (2²) Maksuvaba tulu arvestamiseks vahetavad andmeid valdkonna eest vastutava ministri määrusega kehtestatud korras pensioniregistri pidaja, Sotsiaalkindlustusamet ja pensionilepinguid sõlmivad kindlustusandjad.
 
 (2³) Kui väljamakse saaja saab samaaegselt maksustatavat tulu Sotsiaalkindlustusametilt ja §-s 13 nimetatud tasu maksjalt, võib ta esitada avalduse mõlemale tulumaksu kinnipidajale. Sel juhul ei või avaldustele märgitud maksuvaba tulu kokku ületada üht kaheteistkümnendikku § 23 lõikes 1 sätestatud summast. Käesoleva lõike esimest ja teist lauset ei kohaldata isikule, kes on jõudnud vanaduspensioniikka.
+
+(2⁴) Ravikindlustuse seaduse alusel tehtavatelt väljamaksetelt ei arvata tulumaksu kinnipidamisel maha maksuvaba tulu.
 
 (3) [Kehtetu]
 

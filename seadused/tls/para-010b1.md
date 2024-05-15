@@ -6,6 +6,6 @@
 
 (3) Kuni kaheksaks kuuks sõlmitud tähtajalise töölepingu korral ei või katseaeg olla pikem kui pool lepingu kestusest.
 
-(4) Katseaja hulka ei arvestata seda aega, kui töötaja tööülesannete täitmine oli takistatud, eelkõige kui töötaja oli ajutiselt töövõimetu või kasutas puhkust.
+(4) Katseaja hulka ei arvestata aega, kui töötajal oli tööülesannete täitmine takistatud, eelkõige kui töötaja oli ajutiselt töövõimetu, täitis haiguslehe alusel töötamise ajal tavapärasest erinevaid tööülesandeid või kasutas puhkust.
 
 (5) Tähtajalise töölepingu pikendamisel või järjestikku sõlmimisel samalaadse töö tegemiseks ei kohaldata uut katseaega.

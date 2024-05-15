@@ -6,7 +6,7 @@ Avaliku võimu teostamise õigus peatub:
 
 - 2) puhkuse ajaks;
 
-- 3) ajutise töövõimetuse ajaks ravikindlustuse seaduse tähenduses;
+- 3) ajutise töövõimetuse ajaks ravikindlustuse seaduse tähenduses, välja arvatud haiguslehe alusel teenistuses olemisel vastavalt töötervishoiu ja tööohutuse seaduse §-le 12⁴ või 12⁵;
 
 - 4) aja- või asendusteenistuses viibimise ajaks;
 

@@ -6,9 +6,11 @@
 
 - 2) kindlustatud isiku suhtes kehtestatud karantiin;
 
-- 3) kindlustatud isiku terviseseisundile vastava töö andmine töölepingu seaduse § 18 lõike 1 alusel või teenistustingimuste ajutine kergendamine avaliku teenistuse seaduse § 48 lõike 1 alusel;
+- 3) kindlustatud isiku töötamine töötervishoiu ja tööohutuse seaduse § 12⁵ lõike 1 alusel;
 
-- 4) kindlustatud isiku tööst keeldumine töölepingu seaduse § 18 lõike 2 alusel või ajutiselt teenistuskohustuste täitmisest vabastamine avaliku teenistuse seaduse § 48 lõike 2 alusel;
+- 4) kindlustatud isiku tööst keeldumine töötervishoiu ja tööohutuse seaduse § 12⁵ lõike 3 alusel;
+
+- 4¹) kindlustatud isiku töötamine töötervishoiu ja tööohutuse seaduse § 12⁴ lõike 1 alusel;
 
 - 5) kindlustatud isikult elundi või vereloome tüvirakkude eemaldamine teisele isikule raviotstarbeliseks ülekandmiseks, mille puhul raviv arst on määranud, et kindlustatud isik ei ole selle tõttu ajutiselt võimeline töötama oma töö- või ametikohal või jätkama oma ülesannete täitmist või majandus- või kutsetegevust.
 

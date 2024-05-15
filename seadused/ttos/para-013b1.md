@@ -30,7 +30,7 @@
 
 - 5) ioniseeriv kiirgus;
 
-- 6) ohtlikud kemikaalid ja neid sisaldavad materjalid, sealhulgas kantserogeenid ja mutageenid;
+- 6) ohtlikud kemikaalid ja neid sisaldavad materjalid, sealhulgas kantserogeenid, mutageenid ja reproduktiivtoksilised ained;
 
 - 7) bioloogilised ohutegurid;
 
@@ -46,7 +46,7 @@
 
 (6) Tööandja korraldab töötaja tervisekontrolli nelja kuu jooksul töötaja tööle asumisest arvates. Kui töötaja on viimase kuue kuu jooksul läbinud teise tööandja juures tervisekontrolli samade töökeskkonna ohutegurite ja sama töö laadi suhtes, võib tööandja korraldada tervisekontrolli töötaja esitatud tervisekontrolli otsuses märgitud ajal.
 
-(7) Tööandja korraldab töötaja tervisekontrolli enne bioloogiliste ohutegurite, kantserogeenide, mutageenide, plii ja selle ühendite ning asbestitolmuga kokkupuute algust ja öötöötaja tervisekontrolli enne öötööle asumist.
+(7) Tööandja korraldab töötaja tervisekontrolli enne bioloogiliste ohutegurite, kantserogeenide, mutageenide, reproduktiivtoksiliste ainete, plii ja selle ühendite ning asbestitolmuga kokkupuute algust ja öötöötaja tervisekontrolli enne öötööle asumist.
 
 (8) Tööandja korraldab lisaks käesoleva paragrahvi lõigetes 6 ja 7 nimetatud ajale töötaja tervisekontrolli töötervishoiuarsti määratud ajavahemiku järel, kuid vähemalt üks kord kolme aasta jooksul ning alaealise töötaja puhul vähemalt üks kord aastas.
 
@@ -65,3 +65,5 @@
 (15) Töötervishoiuteenuse osutamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (16) Töötervishoiuteenuse osutaja säilitab töötervishoiuteenuse osutamisega seotud andmeid 30 aastat osutamisest arvates. Tööandja säilitab töötervishoiuteenuse osutamise korraldamisega seotud andmeid kümme aastat osutamisest arvates.
+
+(17) Tööandja säilitab töötervishoiuteenuse osutamisega seotud andmeid 40 aastat arvates töötaja viimasest kokkupuutest kantserogeeni või mutageeniga ja viis aastat arvates töötaja viimasest kokkupuutest reproduktiivtoksilise ainega.

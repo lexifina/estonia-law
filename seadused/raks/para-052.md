@@ -4,12 +4,22 @@
 
 (1¹) Töövõimetuslehe võib välja kirjutada paberil, kui tehnilistel põhjustel ei ole võimalik andmeid X-tee liidese kaudu Tervisekassa andmekogusse edastada. Sellisel juhul edastab töövõimetuslehe väljakirjutaja töövõimetuslehe andmed Tervisekassa andmekogusse X-tee liidese kaudu esimesel võimalusel.
 
-(2) Töövõimetuslehe väljakirjutamise õigus on tervishoiutöötajal, välja arvatud kiirabi osutamisel. Töövõimetuslehe väljakirjutaja vastutab ajutise töövõimetuse kindlustusjuhtumi õigesti määramise ja ajutise töövõimetuse põhjendatuse eest.
+(2) Töövõimetuslehe väljakirjutamise õigus on tervishoiutöötajal. Töövõimetuslehe väljakirjutaja vastutab ajutise töövõimetuse kindlustusjuhtumi õigesti määramise ja ajutise töövõimetuse põhjendatuse eest. Töövõimetuslehe väljakirjutamise õigust ei ole kiirabi osutamisel ega tervishoiuteenuste korraldamise seaduse § 3 lõigetes 4 ja 6 nimetatud isikutel.
 
-(2¹) Ämmaemandal on töövõimetuslehe väljakirjutamise õigus ainult raseda töötingimuste ajutiseks kergendamiseks või ajutiselt teisele tööle üleviimiseks töölepingu seaduse § 18 lõigete 1 ja 2 alusel ja teenistustingimuste ajutiseks kergendamiseks avaliku teenistuse seaduse § 48 alusel.
+(2¹) Ämmaemandal on haiguslehe väljakirjutamise õigus raseda või emapuhkuse õigust omava isiku töö- või teenistuskohustuste täitmise kergendamiseks või tööst keeldumiseks töötervishoiu ja tööohutuse seaduse § 12⁵ alusel.
 
 (2²) Õel on ainult haigus- ja hoolduslehe avamise ja lõpetamise õigus haiguse, vigastuse, karantiini või kindlustatud isiku põetamise korral.
 
 (3) Töövõimetuslehe liigid on haigusleht ja hooldusleht.
 
-(4) Töövõimetuslehe andmekoosseisu ja vormi ning töövõimetuslehe registreerimise, avamise, lõpetamise, kehtetuks tunnistamise ja Tervisekassale edastamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(3¹) Haigusleht võib sisaldada ettepanekuid terviseseisundile vastavate töötingimuste kohta töö- või teenistuskohustuste täitmisest vabastuse ajal. Ettepanekuid sisaldava haiguslehe väljakirjutamise õigus ajutiselt terviseseisundile vastava töö tegemise kohta töötervishoiu ja tööohutuse seaduse § 12⁴ alusel on ainult arstil.
+
+(4) Valdkonna eest vastutav minister kehtestab määrusega:
+
+- 1) töövõimetuslehe andmekoosseisu;
+
+- 2) töövõimetuslehe avamise, lõpetamise ning kehtetuks tunnistamise tingimused ja korra;
+
+- 3) töövõimetuslehe tervishoiuteenuse osutajalt Tervisekassale edastamise tingimused ja korra;
+
+- 4) tervishoiuteenuse osutaja ja tööandja juurdepääsu ulatuse töövõimetuslehe andmekoosseisule.

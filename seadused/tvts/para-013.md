@@ -10,7 +10,7 @@
 
 (3) Kui osalise või puuduva töövõimega isiku sissetulek töövõimetoetuse maksmise kuule eelnenud kalendrikuul ületab 90-kordset kehtivat päevamäära, arvutatakse toetuse suurus ümber, vähendades tema toetust töövõimetoetuse maksmise kuu eest summa võrra, mis on pool tema sissetuleku ja 90-kordse päevamäära vahest.
 
-(3¹) Kui töövõimetoetuse saaja on tõendanud, et tema sissetulek töövõimetoetuse maksmise kuule eelnenud kalendrikuul ületas 90-kordset kehtivat päevamäära puhkusetasu, tööandja makstava haigushüvitise või ajutise töövõimetuse hüvitise väljamaksmise aja või temast olenemata põhjusel muutunud tasu või hüvitise väljamaksmise aja tõttu, loetakse sissetulek saaduks kalendrikuul, millal see oleks välja makstud, kui nimetatud asjaolusid ei oleks esinenud.
+(3¹) Kui töövõimetoetuse saaja on tõendanud, et tema sissetulek töövõimetoetuse maksmise kuule eelnenud kalendrikuul ületas 90-kordset kehtivat päevamäära puhkusetasu, ajutise töövõimetuse hüvitise, tööandja makstava haigushüvitise või tööandja makstava vabatahtliku töövõimetushüvitise väljamaksmise aja või temast olenemata põhjusel muutunud tasu või hüvitise väljamaksmise aja tõttu, loetakse sissetulek saaduks kalendrikuul, millal see oleks välja makstud, kui nimetatud asjaolusid ei oleks esinenud.
 
 (3²) [Kehtetu]
 
@@ -18,7 +18,7 @@
 
 (4) Töövõimetoetuse maksmise kuu on kalendrikuu, mille eest toetust makstakse.
 
-(5) Käesoleva paragrahvi lõikes 3 nimetatud sissetulek ühes kalendrikuus arvutatakse, võttes arvesse Maksu- ja Tolliameti andmeid tasu kohta, millelt makstakse sotsiaalmaksu sotsiaalmaksuseaduse § 2 lõike 1 punktide 1, 3, 4, 6 ja 9 alusel, andmeid summa kohta, millelt makstakse maksu ettevõtlustulu lihtsustatud maksustamise seaduse alusel, ning andmeid välisriigist saadava töötasu kohta. Sissetulekuks loetakse ka töötuskindlustushüvitis, vanemahüvitis, ajutise töövõimetuse hüvitis ja tööandja makstav haigushüvitis.
+(5) Käesoleva paragrahvi lõikes 3 nimetatud sissetulek ühes kalendrikuus arvutatakse, võttes arvesse Maksu- ja Tolliameti andmeid tasu kohta, millelt makstakse sotsiaalmaksu sotsiaalmaksuseaduse § 2 lõike 1 punktide 1, 3, 4, 6 ja 9 alusel, andmeid summa kohta, millelt makstakse maksu ettevõtlustulu lihtsustatud maksustamise seaduse alusel, ning andmeid välisriigist saadava töötasu kohta. Sissetulekuks loetakse ka töötuskindlustushüvitis, vanemahüvitis, ajutise töövõimetuse hüvitis, tööandja makstav haigushüvitis ja tööandja makstav vabatahtlik töövõimetushüvitis, sealhulgas välisriigist samal eesmärgil makstavad hüvitised.
 
 (6) Kui osalise või puuduva töövõimega isikule määratakse töövõimetoetus perioodi eest, mille eest talle maksti töötutoetust, vähendatakse sama perioodi eest makstavat töövõimetoetust töötutoetuse summa võrra.
 
