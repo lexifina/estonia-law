@@ -42,4 +42,6 @@
 
 (3) Tervisekassa võib oma eesmärgi saavutamiseks nõuda kõigilt isikutelt ja asutustelt asjakohaste dokumentide ja informatsiooni esitamist, kui seaduses ei ole ette nähtud teisiti.
 
+(3¹) Tervisekassa võib oma ülesannete täitmisel koostatud nõude, haldusakti või muu dokumendi toimetada füüsilisele isikule kätte posti teel tähtkirjaga, lihtkirjaga või väljastusteatega tähtkirjaga või elektrooniliselt. Elektroonilist kättetoimetamise viisi kasutatakse juhul, kui on mõistlikult võimalik eeldada, et isikul on juurdepääs enda elektronpostile.
+
 (4) Tervisekassa võib põhikirjas sätestatud korras moodustada komisjone oma ülesannete täitmiseks.

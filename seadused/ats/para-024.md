@@ -22,6 +22,6 @@
 
 (5) Kui katseajal olev ametnik viiakse vastavalt käesoleva seaduse § 98 lõikele 1 üle teisele ametikohale, siis tema senine katseaeg jätkub. Kui katseajal olev ametnik viiakse vastavalt käesoleva seaduse § 98 lõikele 1 üle teisele ametikohale, kus teenistusülesannete täitmiseks kehtestatud nõuded erinevad oluliselt senise ametikoha teenistusülesannete täitmiseks kehtestatud nõuetest, võib ametisse nimetamise õigust omav isik määrata ametnikule uue katseaja kestusega kuni neli kuud. Võimaluse korral võetakse uue katseaja tulemuste hindamisel arvesse ka varasema katseaja tulemused.
 
-(6) Katseaja hulka ei arvata aega, kui avaliku võimu teostamise õigus oli peatunud käesoleva seaduse §-s 83 sätestatud alusel.
+(6) Katseaja hulka ei arvata aega, kui avaliku võimu teostamise õigus oli peatunud käesoleva seaduse §-s 83 sätestatud alusel või kui ametnik on teenistuses haiguslehe alusel vastavalt töötervishoiu ja tööohutuse seaduse §-le 12⁴ või 12⁵.
 
 (7) Enne katseaja lõppu tuleb ametnikule anda võimalus osaleda katseajavestluses, mille käigus käsitletakse käesoleva paragrahvi lõikes 1 nimetatut. Katseajavestluse kokkuvõte vormistatakse kirjalikku taasesitamist võimaldavas vormis ja edastatakse ametnikule arvamuse esitamiseks.

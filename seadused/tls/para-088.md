@@ -2,7 +2,7 @@
 
 (1) Tööandja võib töölepingu erakorraliselt üles öelda töötajast tuleneval mõjuval põhjusel, mille tõttu ei saa mõlemapoolseid huve järgides eeldada töösuhte jätkamist, eelkõige kui töötaja:
 
-- 1) ei ole pikka aega tulnud toime tööülesannete täitmisega terviseseisundi tõttu, mis ei võimalda töösuhet jätkata (töövõime vähenemine terviseseisundi tõttu). Töövõime vähenemist terviseseisundi tõttu eeldatakse, kui töötaja terviseseisund ei võimalda tööülesandeid täita nelja kuu jooksul;
+- 1) ei ole pikka aega tulnud toime tööülesannete täitmisega terviseseisundi tõttu, mis ei võimalda töösuhet jätkata (edaspidi töövõime vähenemine terviseseisundi tõttu), välja arvatud haiguslehe alusel töötamise korral. Töövõime vähenemist terviseseisundi tõttu eeldatakse, kui töötaja terviseseisund ei võimalda tööülesandeid täita nelja kuu jooksul;
 
 - 2) ei ole pikka aega tulnud toime tööülesannete täitmisega ebapiisava tööoskuse, töökohale sobimatuse või kohanematuse tõttu, mis ei võimalda töösuhet jätkata (töövõime vähenemine);
 

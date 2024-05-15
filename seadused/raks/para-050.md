@@ -15,3 +15,5 @@
 - 3) [Kehtetu]
 
 - 4) hooldushüvitis.
+
+(4) Isikule, kes saab isikustatud sotsiaalmaksuga maksustatavat tulu, võib maksta haigushüvitist käesolevas seaduses sätestatud tingimustel.

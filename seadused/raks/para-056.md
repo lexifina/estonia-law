@@ -2,7 +2,7 @@
 
 (1) Õigus saada haigushüvitist tekib töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse üheksandast päevast alates, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(1¹) Kui haigushüvitise maksmise kohustuse aluseks on töötaja ajutine keeldumine tööülesannete täitmisest töölepingu seaduse § 18 lõike 2 alusel või käesoleva seaduse § 5 lõike 2 punktis 2 nimetatud isiku ajutiselt teenistuskohustuste täitmisest vabastamine avaliku teenistuse seaduse § 48 lõike 2 alusel, siis arvutatakse hüvitist teisest päevast, millal töötaja või käesoleva seaduse § 5 lõike 2 punktis 2 nimetatud isik keeldus tööülesannete ajutisest täitmisest või vabastati ajutiselt teenistuskohustuste täitmisest.
+(1¹) Kui haigushüvitise maksmise aluseks on tööst keeldumine töötervishoiu ja tööohutuse seaduse § 12⁵ lõike 3 alusel, tekib kindlustatud isikul õigus käesoleva seaduse § 54 lõike 1 punkti 1 alusel arvutatavale haigushüvitisele alates teisest päevast, mil ta keeldus töö- või teenistuskohustusi täitmast.
 
 (1²) Käesoleva seaduse § 5 lõike 2 punktides 1, 2, 4, 5 ja 5¹ ning lõigetes 3 ja 3¹ nimetatud isikutel tekib raseduse korral õigus saada haigushüvitist käesoleva seaduse § 51 lõike 1 punktis 1 sätestatud kindlustusjuhtumi korral töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest või majandus- või kutsetegevusest või füüsilisest isikust ettevõtja tegevuses osalemisest vabastuse teisest päevast alates.
 
@@ -10,6 +10,8 @@
 
 (1⁴) Kui haigushüvitise maksmise aluseks on käesoleva seaduse § 54 lõike 1 punkt 8, tekib õigus saada haigushüvitist käesoleva seaduse § 51 lõike 1 punktis 5 sätestatud kindlustusjuhtumi korral töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest või majandus- või kutsetegevusest vabastuse esimesest päevast alates.
 
-(2) Kui haigushüvitise maksmise kohustuse aluseks on töötaja terviseseisundile vastava töö andmine töölepingu seaduse § 18 lõike 1 alusel või ametniku teenistustingimuste ajutine kergendamine avaliku teenistuse seaduse § 48 lõike 1 alusel, siis arvutatakse hüvitist esimesest päevast, millal töötaja asus tegema terviseseisundile vastavat tööd või ametnik asus teenistusse kergendatud teenistustingimuste alusel.
+(2) Kui haigushüvitise maksmise aluseks on ajutiselt terviseseisundile vastava töö andmine töötervishoiu ja tööohutuse seaduse § 12⁵ lõike 1 alusel, tekib kindlustatud isikul õigus käesoleva seaduse § 54 lõike 3 alusel arvutatavale haigushüvitisele alates päevast, millal ta asus terviseseisundile vastavaid töö- või teenistuskohustusi täitma.
+
+(2¹) Kui haigushüvitise maksmise aluseks on ajutiselt terviseseisundile vastava töö andmine töötervishoiu ja tööohutuse seaduse § 12⁴ alusel, tekib kindlustatud isikul õigus käesoleva seaduse § 54 lõike 4 alusel arvutatavale haigushüvitisele alates päevast, millal ta asus ajutiselt tegema terviseseisundile vastavat tööd, kuid kõige varem töö- või teenistuskohustuste täitmisest vabastuse 61. päevast.
 
 (3) Õigus saada hooldushüvitist tekib töövõimetuslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse esimesest päevast alates.

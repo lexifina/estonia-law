@@ -61,3 +61,7 @@
 (26) Isikule, kellel tekkis õigus sünnitushüvitisele või lapsendamishüvitisele enne 2022. aasta 1. aprilli, makstakse sünnitushüvitist või lapsendamishüvitist käesoleva seaduse kuni 2022. aasta 31. märtsini kehtinud redaktsiooni alusel.
 
 (27) Isiku suhtes, kellel on õigus töövõimetushüvitisele käesoleva seaduse § 56 lõike 1 kohaselt ja kelle töövõimetuslehel märgitud töö- või teenistuskohustustest või majandus- või kutsetegevusest vabastus algas enne 2023. aasta 1. juulit, kohaldatakse käesoleva seaduse kuni 2023. aasta 30. juunini kehtinud redaktsiooni.
+
+(28) Käesoleva seaduse 2024. aasta 15. mail jõustunud muudatusi rakendatakse alates 2024. aasta 15. maist toimunud kindlustusjuhtumite puhul avatud uutele haiguslehtedele.
+
+(29) Kui rasedale või emapuhkuse õigust omavale isikule kirjutatakse välja tööst keeldumise tõttu või terviseseisundile vastava töö andmiseks haigusleht enne 2024. aasta 15. maid, kohaldatakse tema kindlustusjuhtumile käesoleva seaduse enne 2024. aasta 15. maid kehtinud redaktsiooni.

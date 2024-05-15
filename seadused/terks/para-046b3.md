@@ -16,7 +16,7 @@
 
 (2) Tervisekassa andmekogu andmeid säilitatakse 75 aastat alates andmekogusse kandmisest või 30 aastat isiku surmast. Logisid ja alusandmeid säilitatakse vastavalt andmekogu põhimääruses sätestatule.
 
-(3) Kohtutäituril on õigus töödelda Tervisekassa andmekogus olevaid ajutise töövõimetuse hüvitise andmeid kindlustatud isiku hüvitise arestimiseks ja aresti alt vabastamiseks.
+(3) Kohtutäituril, tervishoiuteenuse osutajal ning kindlustatud isiku eest sotsiaalmaksu maksjal on õigus töödelda seadusest tulenevate ülesannete täitmiseks Tervisekassa andmekogus olevaid andmeid.
 
 (4) Tervisekassa andmekogu kandes märgitud asjaolu omandab õigusliku tähenduse kande tegemisest, kui seaduses ei ole ette nähtud teistsugust tähtpäeva.
 

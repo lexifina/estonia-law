@@ -14,6 +14,8 @@
 
 - 6) [Kehtetu]
 
+(1¹) Käesoleva paragrahvi lõike 1 punktis 5 ja lõikes 2 nimetatud piirang ei kehti juhul, kui kindlustatud isik saab töötasu töötervishoiu ja tööohutuse seaduse § 12⁴ või 12⁵ alusel.
+
 (2) Kui kindlustatud isik või hooldatav isik täidab ajutise töövõimetuse ajal töö- või teenistuskohustusi või tegeleb ettevõtlusega, kaotab isik õiguse saada ajutise töövõimetuse hüvitist töö- või teenistuskohustuste täitmise või ettevõtlusega tegelemise päevast alates.
 
 (3) Kui kindlustatud isik või hooldatav isik ei ilmu määratud ajal tervishoiutöötaja vastuvõtule ilma mõjuva põhjuseta, kaotab isik õiguse saada ajutise töövõimetuse hüvitist tervishoiutöötaja vastuvõtule mitteilmumise päevast alates.

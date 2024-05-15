@@ -21,3 +21,5 @@
 (7¹) Käesoleva seaduse § 5 lõike 3¹ alusel kindlustatud isiku suhtes ei kohaldata käesoleva paragrahvi lõikes 7 sätestatut.
 
 (8) Kui kindlustatud isikul on samaaegselt õigus ajutise töövõimetuse hüvitisele rohkem kui ühel käesoleva paragrahvi lõigetes 2, 5 ja 5¹ nimetatud alusel, arvutatakse kalendripäeva keskmine tulu kindlustatud isiku jaoks soodsamal alusel.
+
+(9) Käesoleva seaduse § 51 lõike 1 punktides 3, 4 ja 4¹ sätestatud kindlustusjuhtumite puhul arvutatakse kalendripäeva keskmine tulu, lähtudes haiguslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse alguspäevale eelnenud päeval kehtinud töötasust.
