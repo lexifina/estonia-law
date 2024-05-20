@@ -18,7 +18,7 @@
 
 - 7) sisaldab trükitud kuponge, millega pakutakse allahindlust, tasuta jagamist, kahte ühe hinnaga ja muid selliseid soodustusi.
 
-(3) Tootjapartii tähistus peab olema tubakatoote pakendil nähtav pakendit avamata ja tavapärase tähelepanu juures selgelt eristatav.
+(3) [Kehtetu]
 
 (4) Märgistuse trükkimine tubakatoote pakendamisel kasutatud läbipaistvale ümbrisele on keelatud.
 
