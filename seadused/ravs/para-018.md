@@ -4,7 +4,7 @@
 
 - 1) ravimite hulgimüügi tegevusloa omaja;
 
-- 2) ravimite tootmise tegevusloa omaja oma toodangu valmistamiseks ja oma toodangu ulatuses ning eraldi ravimite hulgimüügi eest vastutava pädeva isiku olemasolu korral võib ta sisse ja välja vedada ka ravimeid, mille tootja ta ei ole;
+- 2) ravimite tootmise tegevusloa omaja oma toodangu valmistamiseks ja oma toodangu ulatuses;
 
 - 3) [Kehtetu]
 

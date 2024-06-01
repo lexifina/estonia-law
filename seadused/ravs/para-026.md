@@ -2,7 +2,7 @@
 
 (1) Ravimeid võib hulgi müüa ja väljastada ainult ravimite hulgimüügi tegevusloa omaja ning ravimite tootmise tegevusloa omaja.
 
-(2) Kui ravimite tootmise tegevusloa omaja müüb hulgi ravimeid, mille tootja ta ei ole, peab ta lisaks ravimite tootmise pädevale isikule määrama käesoleva seaduse § 54 lõigetes 4 ja 5 nimetatud kohustuste täitmiseks eraldi ravimite hulgimüügi eest vastutava pädeva isiku.
+(2) [Kehtetu]
 
 (3) Ravimite hulgimüügiks loetakse ravimite sissevedu, hankimist, ladustamist, säilitamist, transportimist ja väljavedu eesmärgiga ravimeid hulgi müüa või muul viisil hulgi väljastada.
 
