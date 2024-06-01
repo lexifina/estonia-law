@@ -12,6 +12,8 @@
 
 (6) Avalduse esitamisel maksekäsu kiirmenetluse asjas tasutakse riigilõivu kolm protsenti nõudelt, kuid mitte alla 65 euro.
 
+(6¹) Korteriühistu avalduse esitamisel maksekäsu kiirmenetluse asjas tasutakse riigilõivu 25 eurot esitatud nõuete arvust olenemata.
+
 (7) Avalduse esitamisel hagita perekonnaasjas ja piiratud teovõimega täisealisele isikule eestkostja määramise asjas tasutakse riigilõivu 10 eurot.
 
 (8) Võlgniku pankrotiavalduse või maksejõuetusavalduse, tema surma korral pärandvara suhtes pärija, testamenditäitja või pärandi hooldaja pankrotiavalduse, või töötaja poolt tööandja vastu pankrotiavalduse või maksejõuetusavalduse esitamisel tööõigussuhtest tuleneva nõude alusel tasutakse riigilõivu 10 eurot.
