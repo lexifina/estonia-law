@@ -2,7 +2,7 @@
 
 (1) Hääletaja saab käesoleva seaduse § 31 lõike 2 punktis 4 ettenähtud päevadel hääletada elektrooniliselt Riigikogu valimise seaduse § 48² lõikes 1 sätestatud süsteemi kasutades.
 
-(2) Elektroonilise hääletamise süsteemis tuvastatakse valija isik elektrooniliselt Riigikogu valimise seaduse § 48² lõike 3 punktis 1 sätestatud otsuses kirjeldatud korras.
+(2) Elektroonilise hääletamise süsteemis tuvastatakse hääletaja isik elektrooniliselt Riigikogu valimise seaduse § 48⁵ lõikes 2 sätestatu kohaselt.
 
 (3) Pärast hääletaja isiku tuvastamist kuvatakse hääletajale hääletamissedelil olev tekst.
 
