@@ -8,6 +8,8 @@
 
 - 3) välismaalase suhtes kehtib sissesõidukeeld;
 
+- 3¹) seda näeb ette rahvusvahelist sanktsiooni või Vabariigi Valitsuse sanktsiooni kehtestav õigusakt;
+
 - 4) [Kehtetu]
 
 - 5) [Kehtetu]
