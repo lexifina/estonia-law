@@ -8,7 +8,7 @@
 
 - 3) väärtpaberite omandamine, võõrandamine ja pantimine;
 
-- 4) käesoleva seaduse §-s 4 ja § 5 lõikes 4 nimetatud andmed.
+- 4) käesoleva seaduse §-s 4 ning § 5 lõigetes 4 ja 5 nimetatud andmed.
 
 (2) Registri põhiandmed avaliku teabe seaduse § 43⁶ lõike 1 tähenduses on käesoleva seaduse §-s 4 ja § 5 lõikes 4 nimetatud andmed emitentide, väärtpaberikontode, nendele kantud väärtpaberite ja väärtpaberitega tehtud toimingute kohta.
 

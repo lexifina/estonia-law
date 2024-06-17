@@ -60,6 +60,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 25) strateegilise kauba komisjonile strateegilise kauba seaduses sätestatud ülesannete täitmiseks;
 
+- 25¹) ministeeriumile ja pädevale asutusele rahvusvahelise sanktsiooni seaduse § 11 tähenduses ning strateegilise kauba komisjonile rahvusvahelise sanktsiooni seaduses sätestatud ülesannete täitmiseks;
+
 - 26) Politsei- ja Piirivalveametile välismaalaste seaduse alusel välismaalase Eestisse saabumise ning Eestis ajutise viibimise, elamise ja töötamise lubamise otsustamiseks, samuti Eestisse saabumise ning Eestis ajutise viibimise, elamise ja töötamise tingimuste rikkumiste kõrvaldamiseks ning selliste rikkumiste ohu ennetamiseks, väljaselgitamiseks ja tõrjumiseks;
 
 - 26¹) Politsei- ja Piirivalveametile Euroopa Liidu kodaniku seaduse alusel Euroopa Liidu kodaniku ja tema kolmandast riigist pärit perekonnaliikme Eestis elamise ja töötamise lubamise otsustamiseks, samuti Eestis elamise ja töötamise tingimuste rikkumiste kõrvaldamiseks ning selliste rikkumiste ohu ennetamiseks, väljaselgitamiseks ja tõrjumiseks;

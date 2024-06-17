@@ -19,3 +19,5 @@
 (9) Kui vaidlustuskomisjon kaasab vaidlustuse läbivaatamisele eksperdi menetlusosalise taotlusel, tasub menetlusosaline eksperditasu enne ekspertiisi määramist vaidlustuskomisjoni näidatud arveldusarvele. Eksperditasu makstakse eksperdile välja kohe pärast ekspertiisi lõpetamist.
 
 (10) Vaidlustuse läbivaatamise käigus sellise asjaolu ilmnemisel, mis võib kaasa tuua Rahandusministeeriumi ettekirjutuse käesoleva seaduse § 208 lõikes 1 sätestatud alusel, teavitab vaidlustuskomisjon viivitamata Rahandusministeeriumi ja peatab vaidlustuse läbivaatamise kuni Rahandusministeeriumi poolt järelevalve tegemise lõppemiseni.
+
+(11) Kui vaidlustuse läbivaatamise käigus selgub, et hankija on teavitanud Rahapesu Andmebürood vastavalt käesoleva seaduse §-s 179¹ sätestatule ja Rahapesu Andmebüroo ei ole hankijat veel kontrolli tulemustest teavitanud, peatab vaidlustuskomisjon vaidlustuse läbivaatamise kuni Rahapesu Andmebüroo kontrolli tulemuste selgumiseni.

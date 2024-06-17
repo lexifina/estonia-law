@@ -8,6 +8,8 @@
 
 4. peatükk Vabariigi Valitsuse sanktsioon
 
+4¹. peatükk Rahvusvahelise sanktsiooni subjekti vara kasutamine kahjuhüvitise ettemaksuna
+
 5. peatükk Järelevalve korraldus
 
 6. peatükk Vastutus

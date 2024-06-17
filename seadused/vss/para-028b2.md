@@ -2,6 +2,8 @@
 
 (1) Politsei- ja Piirivalveamet keelab välismaalasel, kes ei vasta välispiiri ületamise nõuetele, Eestisse siseneda ning täidab tema kohta Euroopa Parlamendi ja nõukogu määruses (EL) 2016/399, mis käsitleb isikute üle piiri liikumist reguleerivaid liidu eeskirju (ELT L 77, 23.03.2016, lk 1–52), toodud vormi (edaspidi sisenemiskeelu otsus).
 
+(1¹) Politsei- ja Piirivalveamet keelab välismaalasel Eestisse siseneda ja teeb tema kohta sisenemiskeelu otsuse, kui seda näeb ette rahvusvahelist sanktsiooni või Vabariigi Valitsuse sanktsiooni kehtestav õigusakt.
+
 (2) Sisenemiskeelu otsuse tegemisel peab haldusorgan arvestama käesoleva seaduse §-s 17¹ sätestatuga.
 
 (3) Sisenemiskeelu otsuse peale võib esitada kaebuse halduskohtule halduskohtumenetluse seadustikus sätestatud korras. Sisenemiskeelu otsust ei saa vaidlustada vaidemenetluse korras.

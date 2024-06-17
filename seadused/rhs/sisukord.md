@@ -106,6 +106,8 @@
 
 - 2. jagu Hankemenetluse erisused
 
+6¹. peatükk Rahvusvahelise sanktsiooni ja Vabariigi Valitsuse sanktsiooni rakendamise ja kohaldamise erisused
+
 7. peatükk Rahandusministeeriumi ülesanded ja riigihangete register
 
 - 1. jagu Rahandusministeeriumi pädevus riigihangete valdkonnas

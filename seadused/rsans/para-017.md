@@ -1,3 +1,3 @@
-# § 17. Isiku õigus, kui tema suhtes on kohaldatud finantssanktsiooni
+# § 17. Isiku õigus, kui tema või temaga seotud tehingu suhtes on kohaldatud finantssanktsiooni
 
-Isikul, kelle suhtes on kohaldatud finantssanktsiooni, on õigus esitada Rahapesu Andmebüroole taotlus, et see kontrolliks, kas sanktsiooni kohaldamine oli õiguspärane.
+Isikul, kelle või kellega seotud tehingu suhtes on kohaldatud finantssanktsiooni, on õigus esitada Rahapesu Andmebüroole taotlus, et see kontrolliks, kas sanktsiooni kohaldamine oli õiguspärane.

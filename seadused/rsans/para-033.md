@@ -9,3 +9,5 @@
 (2) Kui käesoleva paragrahvi lõike 1 punktis 2 nimetatud juriidiline isik on emaettevõtja või sellise emaettevõtja tütarettevõtja, kes peab koostama konsolideeritud raamatupidamise aruande, siis arvestatakse juriidilise isiku aastase kogukäibena kas aastast kogukäivet või käesoleva seaduse §-s 32 nimetatud ettekirjutuse aluseks olnud rikkumise valdkonna tululiigi kogukäivet viimase kättesaadava konsolideeritud raamatupidamise aastaaruande järgi, mille on heaks kiitnud emaettevõtja kõrgeima taseme juhtorgan.
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetamata isikute puhul on sunniraha ülemmäär võrdne kuni kahekordse rikkumise tulemusel teenitud kasumiga, kui sellist kasumit on võimalik kindlaks teha, või kuni 1 000 000 eurot.
+
+(4) Maksu- ja Tolliameti, Tarbijakaitse ja Tehnilise Järelevalve Ameti või Transpordiameti ettekirjutuse täitmata jätmise korral on sunniraha ülemmäär füüsilisele isikule kuni 5000 eurot ja juriidilisele isikule kuni 32 000 eurot.

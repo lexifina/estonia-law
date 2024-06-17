@@ -14,7 +14,7 @@
 
 - 4) välismaalane kujutab ohtu avalikule korrale või riigi julgeolekule;
 
-- 5) välismaalase kohta on tehtud käesoleva seaduse § 28² lõikes 1 sätestatud riiki mittelubamise otsus;
+- 5) välismaalase kohta on tehtud käesoleva seaduse § 28² lõikes 1 või 1¹ sätestatud riiki mittelubamise otsus;
 
 - 6) lahkumisettekirjutus tehakse välismaalasele, kes on kinni peetud Eesti välispiiri ebaseadusliku ületamise tõttu ning kes ei ole saanud luba või õigust Eestis viibida;
 

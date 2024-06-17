@@ -6,6 +6,8 @@
 
 (2¹) Kui ekspert kaasati, Euroopa Kohtu poole pöörduti või Rahandusministeeriumi teavitati enne asjas istungi pidamist või kirjaliku menetluse korral enne täiendavate selgituste ja dokumentide esitamiseks vaidlustuskomisjoni määratud tähtaja möödumist, pikeneb käesoleva paragrahvi lõikes 2 nimetatud kümnetööpäevane tähtaeg aja võrra, mis on vajalik käesoleva seaduse §-des 194–196 sätestatud toimingute tegemiseks.
 
+(2²) Kui vaidlustuskomisjon on peatanud vaidlustuse läbivaatamise käesoleva seaduse § 195 lõike 11 alusel ja seetõttu ei ole võimalik teha otsust käesoleva paragrahvi lõikes 1 nimetatud tähtaja jooksul, tehakse vaidlustuskomisjoni otsus, millega vaidlustus sisuliselt lahendatakse, teatavaks 30 päeva jooksul käesoleva seaduse §-s 179² sätestatud Rahapesu Andmebüroo kontrolli tulemuste vaidlustuskomisjonile teatavaks saamisest arvates.
+
 (3) Käesoleva paragrahvi lõikes 2 nimetatud juhul ja vaidlustuse lahendamisel kirjalikus menetluses teatab vaidlustuskomisjon menetlusosalistele otsuse teatavaks tegemise aja vähemalt kolm tööpäeva enne otsuse teatavaks tegemist.
 
 (4) Vaidlustuskomisjoni otsus jõustub pärast kohtusse pöördumise tähtaja möödumist, kui ükski menetlusosaline ei esitanud kaebust halduskohtusse. Vaidlustuskomisjoni otsuse osalisel vaidlustamisel jõustub otsus osas, mis ei ole seotud edasikaevatud osaga. Kohus on asja lahendamisel seotud vaidlustuskomisjoni otsusega selle vaidlustamata osas.
