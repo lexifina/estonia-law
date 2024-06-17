@@ -10,7 +10,7 @@
 
 (2¹) Käesoleva paragrahvi lõikes 2 nimetatud emitendil on õigus teada saada väärtpaberi omaja aadress ja teised väärtpaberi omaja väärtpaberikonto kohta registrisse kantud kontaktandmed.
 
-(3) Käesoleva seaduse § 5 lõikes 4 ja § 5¹ lõikes 4 sätestatud andmetega võib tutvuda, neist väljavõtteid saada või nende kohta registripidajaga kokkulepitud andmeturvameetmetel ning arvutivõrgul põhineva andmevahetussüsteemi abil päringuid teha:
+(3) Käesoleva seaduse § 5 lõigetes 4 ja 5 ning § 5¹ lõikes 4 sätestatud andmetega võib tutvuda, neist väljavõtteid saada või nende kohta registripidajaga kokkulepitud andmeturvameetmetel ning arvutivõrgul põhineva andmevahetussüsteemi abil päringuid teha:
 
 - 1) väärpaberikonto omaja või tema poolt selleks volitatud isik;
 

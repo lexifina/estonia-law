@@ -32,7 +32,7 @@
 
 (3) Sisemerre ei või siseneda välisriigi laev, millel on tuumajõuseade, tuumarelv või mille lastiks on radioaktiivsed ained, välja arvatud käesoleva seaduse §-s 14¹ sätestatud juhtudel.
 
-(3¹) Välisriigi laev, mis on kantud Euroopa Liidu Nõukogu asjakohase määrusega nende laevade loetellu, mille puhul on kinnitust leidnud tegelemine ebaseadusliku, teatamata ja reguleerimata kalapüügiga, ei või sisemerre siseneda sadamasse sisenemiseks ja punkerdamiseks, välja arvatud juhul, kui sadamasse sisenemine või punkerdamine on vajalik vääramatu jõu korral suurema hädaohu ärahoidmiseks või reostusohu vältimiseks.
+(3¹) Välisriigi laev, mis on kantud Euroopa Liidu Nõukogu asjakohase määrusega nende laevade loetellu, mille puhul on kinnitust leidnud tegelemine ebaseadusliku, teatamata ja reguleerimata kalapüügiga, või millele kohaldatakse rahvusvahelist sanktsiooni või Vabariigi Valitsuse sanktsiooni, ei või sisemerre siseneda sadamasse sisenemiseks, punkerdamiseks või laevalt laevale ümberlaadimiseks, välja arvatud juhul, kui sadamasse sisenemine või punkerdamine on vajalik vääramatu jõu korral suurema hädaohu ärahoidmiseks või reostusohu vältimiseks.
 
 (3²) Kui käesoleva paragrahvi lõikes 3¹ nimetatud laev on vääramatu jõu korral suurema hädaohu ärahoidmiseks või reostusohu vältimiseks sisenenud Eesti sadamasse, ei või laev sadamas viibida kauem, kui on minimaalselt vajalik hädaohu ärahoidmiseks või reostusohu vältimiseks.
 

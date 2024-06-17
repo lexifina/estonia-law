@@ -34,9 +34,17 @@
 
 - 3) Politsei- ja Piirivalveametile isikut tõendavate dokumentide seaduse § 20⁸ lõikes 3 sätestatud juhtudel ja ulatuses;
 
-- 4) väärtpaberituru seaduse §-s 188 ja väärtpaberite registri pidamise seaduse § 6 lõikes 9² nimetatud isikutele nende sätetega kehtestatud teabe edastamise kohustuse täitmiseks.
+- 4) väärtpaberituru seaduse §-s 188 ja väärtpaberite registri pidamise seaduse § 6 lõikes 9² nimetatud isikutele nende sätetega kehtestatud teabe edastamise kohustuse täitmiseks;
 
-(4³) Krediidiasutusel on õigus avaldada pangasaladust Riigi Infosüsteemi Ametile küberturvalisuse seaduses sätestatud riikliku järelevalve tegemisel ning Maksu- ja Tolliametile rahvusvahelise sanktsiooni alla kuuluva kauba sisse- ja väljaveo keelu rikkumise kahtluse või ohu korral.
+- 5) Eesti väärtpaberite registrile rahvusvahelise sanktsiooni seaduse §-s 13¹ sätestatud kohustuse täitmiseks rahvusvahelise sanktsiooni seaduses ja väärtpaberite registri pidamise seaduses sätestatud juhtudel ja ulatuses.
+
+(4³) Krediidiasutusel on õigus avaldada pangasaladust:
+
+- 1) Riigi Infosüsteemi Ametile küberturvalisuse seaduses sätestatud riikliku järelevalve tegemisel;
+
+- 2) Maksu- ja Tolliametile rahvusvahelise sanktsiooni ning Vabariigi Valitsuse sanktsiooniga kehtestatud kauba sisse- ja väljaveo keelu rikkumise kahtluse või ohu korral;
+
+- 3) Tarbijakaitse ja Tehnilise Järelevalve Ametile rahvusvahelise sanktsiooni ning Vabariigi Valitsuse sanktsiooniga kehtestatud teenuse osutamise keelu rikkumise kahtluse või ohu korral.
 
 (4⁴) Seoses pandikirjadega on õigus avaldada klienti puudutav pangasaladus:
 
@@ -72,7 +80,7 @@
 
 - 10) korruptsioonivastase seaduse alusel huvide deklaratsiooni kontrollijale deklaratsioonis esitatud andmete õigsuse kontrollimiseks;
 
-- 11) Tarbijakaitse ja Tehnilise Järelevalve Ametile tarbijakaitseseaduses ja välisinvesteeringu usaldusväärsuse hindamise seaduses sätestatud ülesannete täitmiseks.
+- 11) Tarbijakaitse ja Tehnilise Järelevalve Ametile rahvusvahelise sanktsiooni seaduses, tarbijakaitseseaduses ja välisinvesteeringu usaldusväärsuse hindamise seaduses sätestatud ülesannete täitmiseks.
 
 (5¹) Krediidiasutus võib kirjalikus või kirjalikku taasesitamist võimaldavas vormis esitatud järelepärimise vastusena avaldada pangasaladuse järgmistele isikutele:
 

@@ -1,6 +1,6 @@
 # § 22. Andmete kogumine ja säilitamine
 
-(1) Erikohustustega isik kogub ja säilitab käesoleva seaduse § 21 nõuete täitmisel kogutud andmeid viie aasta jooksul ärisuhte lõppemisest.
+(1) Erikohustustega isik kogub ja säilitab käesoleva seaduse §-s 21 kehtestatud nõuete täitmisel või kauba või teenusega seotud rahvusvahelise sanktsiooni rikkumise kahtluse või ohu kohta kogutud andmeid viie aasta jooksul ärisuhte lõppemisest arvates. Viidatud tähtaja jooksul andmete säilitamise kohustus kehtib ka juhul, kui tehingut ei sõlmita andmete saamise päevast arvates.
 
 (2) Säilitatavad andmed peavad võimaldama ammendavalt ja viivitamata vastata Rahapesu Andmebüroo või kooskõlas õigusaktidega teiste järelevalveasutuste, uurimisasutuste või kohtu päringutele, muu hulgas selle kohta, kas erikohustustega isikul on või on olnud eelmise viie aasta jooksul ärisuhe päringus nimetatud isikuga ning milline on või oli selle suhte olemus või kas on osutatud teenust päringus nimetatud isikule.
 

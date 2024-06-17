@@ -10,6 +10,8 @@
 
 (2¹) Hankija kontrollib käesoleva seaduse § 95 lõike 1 punktis 5 sätestatud kõrvaldamise alust pakkuja või taotleja kinnituse alusel. Hankija võib põhjendatud kahtluse korral nõuda pakkujalt või taotlejalt täiendavate andmete või tõendite esitamist, mis võimaldavad kõrvaldamise alust kontrollida.
 
+(2²) Hankija teavitab käesoleva seaduse § 95 lõike 1 punkti 5 alusel tehtud kõrvaldamise otsusest Rahapesu Andmebürood vastavalt §-s 179¹ sätestatule.
+
 (3) Kui pakkuja või taotleja asukohariik ei väljasta käesoleva paragrahvi lõikes 2 nimetatud dokumente, võib need asendada pakkuja või taotleja või tema esindaja vande all antud tunnistusega, või kui pakkuja või taotleja asukohariik sellist dokumenti ei väljasta, pädeva justiits- või haldusasutuse või notari või kutseala- või ametiliidu ees pakkuja või taotleja asukohariigi õigusaktide kohaselt antud tunnistusega.
 
 (3¹) Hankija ei nõua käesoleva paragrahvi lõigetes 2–3 nimetatud dokumentide esitamist, kui need dokumendid või vastavad andmed on talle andmekogus olevate andmete põhjal tasuta kättesaadavad või tal on need dokumendid või andmed olemas ja need on pakkujal või taotlejal kõrvaldamise aluste puudumise kontrollimiseks jätkuvalt asjakohased.

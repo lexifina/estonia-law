@@ -10,7 +10,21 @@
 
 - 4) kontohalduri staatusega isik väärtpaberite registri pidamise seaduse tähenduses ja väärtpaberite keskdepositoorium, kui ta korraldab väärtpaberikontode avamist ning osutab registritoimingutega seotud teenuseid ilma kontohalduri vahenduseta;
 
-- 5) käesoleva lõike punktides 1–4 nimetatud asutustega sama laadi teenust pakkuva välisriigi teenusepakkuja Eesti äriregistrisse kantud filiaal.
+- 5) käesoleva lõike punktides 1–4 nimetatud asutustega sama laadi teenust pakkuva välisriigi teenusepakkuja Eesti äriregistrisse kantud filiaal;
+
+- 6) hasartmängu, välja arvatud kaubanduslik loterii, korraldaja rahapesu ja terrorismi rahastamise tõkestamise seaduse tähenduses;
+
+- 7) kinnisasja ostu ja müügi vahendaja rahapesu ja terrorismi rahastamise tõkestamise seaduse tähenduses;
+
+- 8) väärismetalli, väärismetalltoodete, välja arvatud tootmise, teaduse ja meditsiini vajadusteks kasutatavad väärismetallid ja väärismetalltooted, või vääriskivide kokkuostu või hulgimüügiga tegelev isik rahapesu ja terrorismi rahastamise tõkestamise seaduse tähenduses;
+
+- 9) vandeaudiitor audiitorteenuse osutamisel ja raamatupidamisteenuse pakkuja rahapesu ja terrorismi rahastamise tõkestamise seaduse tähenduses;
+
+- 10) raamatupidamise või maksustamise valdkonnas nõustamisteenuse pakkuja rahapesu ja terrorismi rahastamise tõkestamise seaduse tähenduses;
+
+- 11) usaldushalduse ja äriühingu teenuse pakkuja rahapesu ja terrorismi rahastamise tõkestamise seaduse tähenduses;
+
+- 12) notar, advokaat, kohtutäitur, pankrotihaldur, ajutine pankrotihaldur ja muu õigusteenuse osutaja majandus-, kutse- või ametitegevuses, kui ta tegutseb finants- või kinnisvaratehingus oma kliendi eest ja nimel rahapesu ja terrorismi rahastamise tõkestamise seaduse tähenduses.
 
 (2) Kui erikohustustega isikul on rohkem kui üks juhatuse liige, määrab erikohustustega isik juhatuse liikme, kes vastutab erikohustustega isiku käesoleva seaduse §-des 21–23 sätestatud kohustuste ning käesoleva seaduse alusel kehtestatud õigusaktide ja juhendite täitmise eest.
 
