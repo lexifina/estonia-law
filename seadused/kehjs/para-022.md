@@ -2,17 +2,13 @@
 
 (1) Arendaja esitab kuue kuu jooksul pärast keskkonnamõju hindamise aruande avalikku arutelu aruande otsustajale nõuetele vastavuse kontrollimiseks.
 
-(2) Otsustaja edastab keskkonnamõju hindamise aruande asjaomastele asutustele kooskõlastamiseks.
+(2) [Kehtetu]
 
-(3) Asjaomane asutus, lähtudes oma pädevusvaldkonnast, kooskõlastab või jätab kooskõlastamata keskkonnamõju hindamise aruande 30 päeva jooksul aruande saamisest arvates. Käesoleva seaduse § 2³ lõike 2 kohane asutus hindab muu hulgas aruande vastavust käesoleva seaduse §-s 20 ja selle alusel kehtestatud nõuetele.
+(3) [Kehtetu]
 
-(4) Asjaomane asutus ei kooskõlasta keskkonnamõju hindamise aruannet juhul, kui:
+(4) [Kehtetu]
 
-- 1) esineb otsene vastuolu õigusaktiga;
-
-- 2) aruandes on puudulik informatsioon, mis mõjutab aruande lõppjäreldusi ja sellest tulenevalt võib kavandatava tegevuse elluviimisel eeldatavalt kaasneda oluline ebasoodne keskkonnamõju.
-
-(5) Tuginedes asjaomaste asutuste kooskõlastustele, kontrollib otsustaja 30 päeva jooksul keskkonnamõju hindamise kooskõlastuste saamisest arvates:
+(5) Otsustaja kontrollib 30 päeva jooksul keskkonnamõju hindamise aruande nõuetele vastavuse kontrollimiseks esitamisest arvates:
 
 - 1) aruande vastavust keskkonnamõju hindamise programmile;
 
@@ -36,4 +32,4 @@
 
 (9) Kui otsustaja tuvastab, et keskkonnamõju hindamise aruanne ei vasta käesoleva paragrahvi lõike 5 kohaselt kontrollitavatele nõuetele, tuleb arendajal esitada otsustajale otsustaja määratud tähtaja jooksul täiendatud aruanne nõuetele vastavuse kontrollimiseks.
 
-(10) Põhjendatud juhul võib otsustaja nõuda keskkonnamõju hindamise aruande täiendamist lisateabega, mida ei ole nõutud käesoleva seaduse § 18 lõike 3 kohaselt nõuetele vastavaks tunnistatud keskkonnamõju hindamise programmis.
+(10) Otsustaja võib nõuda keskkonnamõju hindamise aruande täiendamist lisateabega, mida ei ole nõutud käesoleva seaduse § 18 lõike 3 kohaselt nõuetele vastavaks tunnistatud keskkonnamõju hindamise programmis, üksnes juhul, kui pärast programmi nõuetele vastavaks tunnistamist on ilmnenud uued ja olulise tähtsusega asjaolud, mis ei olnud teada programmi koostamise ajal, kuid mille arvestamata jätmine viib keskkonnamõju hindamisel ebaõige tulemuseni, mistõttu võib kavandatava tegevuse elluviimisega eeldatavalt kaasneda oluline ebasoodne keskkonnamõju.
