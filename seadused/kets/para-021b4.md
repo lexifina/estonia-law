@@ -6,7 +6,7 @@
 
 - 2) kalandusettevõtja hüvitis.
 
-1¹) Kui tuulepargi mõjualas ei asu kohaliku omavalitsuse üksust, tasub tuuleelektrijaama valdaja vaid käesoleva paragrahvi lõike 1 punktis 2 nimetatud tuuleenergiast elektrienergia tootmise tasu osa.
+(1¹) Kui tuulepargi mõjualas ei asu kohaliku omavalitsuse üksust, tasub tuuleelektrijaama valdaja vaid käesoleva paragrahvi lõike 1 punktis 2 nimetatud tuuleenergiast elektrienergia tootmise tasu osa.
 
 (2) Meres paikneva tuuleelektrijaama tuuleenergiast elektrienergia tootmise tasu määr on 0,5 protsenti järgmise kahe näitaja korrutisest:
 
