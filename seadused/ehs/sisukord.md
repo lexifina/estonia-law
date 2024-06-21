@@ -50,7 +50,7 @@
 
   - 3. jagu Avaliku veekogu koormamine kaldaga püsivalt ühendamata ehitisega
 
-  - 4. jagu Hoonestustasu
+  - 4. jagu Hoonestustasu ja aruandlus
 
 - 13. peatükk Riigikaitseline ja julgeolekuasutuse ehitis ning riigipiiri taristu
 

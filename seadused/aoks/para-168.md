@@ -1,6 +1,6 @@
 # § 168. Lubatud heitkoguse ühikute tagastamine, kehtetuks tunnistamine ja asendamine
 
-(1) Paikse heiteallika või õhusõiduki käitaja tagastab kauplemise registris iga aasta 30. aprilliks eelmise kalendriaasta heitkoguse aruandele vastava koguse lubatud heitkoguse ühikuid, mis tekivad käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusaladest ja mis on tõendatud vastavalt käesoleva seaduse § 167 lõikele 1.
+(1) Paikse heiteallika või õhusõiduki käitaja tagastab kauplemise registris iga aasta 30. septembriks eelmise kalendriaasta heitkoguse aruandele vastava koguse lubatud heitkoguse ühikuid, mis tekivad käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusaladest ja mis on tõendatud vastavalt käesoleva seaduse § 167 lõikele 1.
 
 (2) Käesoleva seaduse § 166 lõikes 8 nimetatud juhul peab paikse heiteallika või õhusõiduki käitaja kauplemise registris tagastama Keskkonnaameti sisestatud kasvuhoonegaaside heitkogusele vastava hulga lubatud heitkoguse ühikuid.
 

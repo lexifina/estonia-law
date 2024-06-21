@@ -16,6 +16,8 @@
 
 - 7) veekogust, välja arvatud meri, korrashoiu eesmärgil sette eemaldamiseks;
 
-- 8) käesoleva seaduse § 187 punktides 7, 8, 10, 17 ja 18 nimetatud tegevusteks, mis kaasnevad veekogusse, välja arvatud meri, ehitamisega, kui Vabariigi Valitsus on otsustanud, et tegemist on ehitisega, mille ainus eesmärk on riigi julgeoleku tagamine või hädaolukorra lahendamine.
+- 8) käesoleva seaduse § 187 punktides 7, 8, 10, 17 ja 18 nimetatud tegevusteks, mis kaasnevad veekogusse, välja arvatud meri, ehitamisega, kui Vabariigi Valitsus on otsustanud, et tegemist on ehitisega, mille ainus eesmärk on riigi julgeoleku tagamine või hädaolukorra lahendamine;
+
+- 9) tegevusteks, mis kaasnevad meretuulepargi rajamisega, milleks antakse ehitusseadustiku § 113¹ lõikes 1² nimetatud meretuulepargi hoonestusluba.
 
 (2) Kui käesoleva paragrahvi lõike 1 punktis 4 nimetatud maaparandussüsteemi kavandamine või rekonstrueerimine on seotud veekoguga, mis kuulub looduskaitseseaduse § 51 lõike 2 alusel kehtestatud lõhe, jõeforelli, meriforelli ja harjuse kudemis- ja elupaikade nimistusse, siis on vaja maaparandussüsteemi ehitusluba kooskõlastada Keskkonnaametiga.

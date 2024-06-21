@@ -1,8 +1,12 @@
 # § 113¹. Hoonestusluba
 
-(1) Hoonestusluba on tähtajaline õigus koormata avaliku veekogu piiritletud ala selle põhjaga püsivalt ühendatud ehitisega, mis ei ole püsivalt ühendatud kaldaga. Riik ei pea avaliku veekogu ehitisega koormamiseks taotlema hoonestusluba.
+(1) Hoonestusluba on tähtajaline õigus koormata avaliku veekogu ja majandusvööndi piiritletud ala selle põhjaga püsivalt ühendatud ehitisega, mis ei ole püsivalt ühendatud kaldaga. Riik ei pea avaliku veekogu ja majandusvööndi ehitisega koormamiseks taotlema hoonestusluba.
 
 (1¹) Hoonestusloa taotluse avaliku veekogu koormamiseks meretuulepargiga võib esitada minimaalselt 75 ruutkilomeetri suurusele alale.
+
+(1²) Meretuulepargi hoonestusluba on tähtajaline õigus koormata sisemere, territoriaalmere või majandusvööndi piiritletud ala selle põhjaga püsivalt ühendatud, ent kaldaga püsivalt ühendamata ehitisega ja see annab õiguse ehitada meretuuleparki, mis vastab hoonestusloa andmise aluseks olevale ehitusprojektile, ning annab õiguse vee erikasutuseks meretuulepargi ehitamisel.
+
+(1³) Meretuulepargi hoonestusloa andmisel ei anta ehitusluba ega vee erikasutuse keskkonnaluba (edaspidi veeluba) meretuulepargi ehitamiseks.
 
 (2) Ehitis, mis on ehitatud hoonestusloa alusel ja millele hoonestusluba laieneb, on hoonestusloa oluline osa ning kuulub omandiõiguse alusel hoonestusloa omajale. Avaliku veekogu põhjaga püsivalt ühendatud ehitised, mis ei ole püsivalt ühendatud kaldaga ning millel puudub hoonestusluba või hoonestusloa kehtivus on lõppenud või hoonestusluba on kehtetuks tunnistatud, on avaliku veekogu olulised osad ja kuuluvad omandiõiguse alusel riigile.
 

@@ -7,3 +7,9 @@
 (3) Käesoleva peatüki sätteid ei kohaldata veekogu süvendamisele, navigatsioonimärgile ja tee koosseisus oleva silla ehitamisele.
 
 (4) Mälestisele avalikus veekogus kohaldatakse muinsuskaitseseadusest tulenevaid erisusi.
+
+(5) Kui ehitise ehitamiseks on antud käesoleva seadustiku § 113¹ lõikes 1² sätestatud meretuulepargi hoonestusluba, siis ei ole ehitamiseks ehitusluba nõutav.
+
+(6) Käesoleva seadustiku § 113¹ lõikes 1² sätestatud meretuulepargi hoonestusloa alusel ehitatud ehitisele antakse kasutusluba, kui ehitis vastab õigusaktides sätestatud nõuetele, eelkõige ehitisele esitatud nõuetele, ja samas lõikes sätestatud meretuulepargi hoonestusloale.
+
+(7) Käesolevas peatükis ettenähtud meretuulepargi hoonestusloale kohaldatakse hoonestusloa menetluse sätteid, arvestades käesolevas seadustikus sätestatud erisusi.

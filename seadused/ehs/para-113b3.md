@@ -28,4 +28,12 @@
 
 (3) Hoonestusloa taotlusele lisatakse kavandatava ehitise ja selle teenindamiseks vajalike rajatiste, sealhulgas veekaabelliinide asukohaplaan ning muud avaliku veekogu ehitisega koormamise seisukohast olulised dokumendid. Pärast hoonestusloa menetluse algatamisel pädeva asutuse määratud uuringute tegemist ja keskkonnamõju hindamist esitab hoonestusloa taotleja pädevale asutusele uuringute ja keskkonnamõju hindamise aruanded. Hoonestusloa taotleja esitab taotlusele algselt lisatud dokumendid uuesti, kui neid on pärast uuringute tegemist ja keskkonnamõju hindamist täpsustatud.
 
+(3¹) Meretuulepargi hoonestusloa taotleja esitab pädevale asutusele 180 päeva jooksul pärast keskkonnamõju hindamise aruande nõuetele vastavaks tunnistamise otsust:
+
+- 1) nõuetele vastava ehitusprojekti ja ehitise tehnilised andmed ehitusõiguse andmiseks vajalikus mahus ning ehitusprojekti ekspertiisi olemasolu korral ka ekspertiisiakti;
+
+- 2) keskkonnaseadustiku üldosa seaduse § 42 lõike 1 punktides 5–8 ja 10–12 sätestatud andmed, kui neid andmeid ei ole keskkonnamõju hindamise aruandes piisavalt käsitletud;
+
+- 3) keskkonnaseadustiku üldosa seaduse § 42 lõike 7 alusel kehtestatud määruses veekogu süvendamise või veekogusse tahkete ainete paigutamise, sealhulgas kaadamise kohta sätestatud andmed.
+
 (4) Valdkonna eest vastutav minister võib määrusega kehtestada hoonestusloa taotluse andmekoosseisu ning täpsustavad nõuded taotlusele ja selle lisadele.

@@ -16,4 +16,8 @@
 
 - 5) muud vajalikud tingimused.
 
+(3¹) Kui hoonestusloa menetlusega seoses tehakse veeseaduse § 236 lõikes 2 nimetatud veeuuring, järgitakse selle tegemisel veeseaduse §-des 236, 237 ja 243 sätestatud nõudeid. Kui kasutatakse olemasolevaid seire- või uuringuandmeid, peavad need vastama veeseaduse § 53 lõike 5 alusel kehtestatud nõuetele.
+
 (4) Pädev asutus võib hoonestusloa taotleja põhjendatud taotlusel pikendada hoonestusloa algatamisel määratud uuringute tegemise ja muude tingimuste täitmise tähtaegu.
+
+(5) Hoonestusloa riigilõiv tasutakse 30 päeva jooksul pärast hoonestusloa menetluse algatamise otsust.
