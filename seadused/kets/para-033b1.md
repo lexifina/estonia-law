@@ -1,8 +1,8 @@
 # § 33¹. Maksukorralduse seaduse kohaldamine
 
-(1) Saastetasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu suhtes rakendatakse maksukorralduse seaduses maksu kohta sätestatut, kui käesolevas seaduses ei ole sätestatud teisiti.
+(1) Saastetasu, keskkonnahäiringu hüvitamise tasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu suhtes rakendatakse maksukorralduse seaduses maksu kohta sätestatut, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(2) Saastetasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu maksja suhtes rakendatakse maksukorralduse seaduses maksumaksja kohta sätestatut, kui käesolevas seaduses ei ole sätestatud teisiti.
+(2) Saastetasu, keskkonnahäiringu hüvitamise tasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasu maksja suhtes rakendatakse maksukorralduse seaduses maksumaksja kohta sätestatut, kui käesolevas seaduses ei ole sätestatud teisiti.
 
 (3) Maksu- ja Tolliamet täidab saastetasu, keskkonnahäiringu hüvitamise tasu, vee erikasutusõiguse tasu ja maavara kaevandamisõiguse tasuga seonduvalt kõiki maksukorralduse seadusest tulenevaid maksuhalduri ülesandeid, välja arvatud neid ülesandeid, mis käesoleva seadusega on antud Keskkonnaameti või käesoleva seaduse §-s 21⁶ nimetatud isiku või asutuse pädevusse. Maksu- ja Tolliametil on õigus kohaldada sunnivahendeid maksukorralduse seaduses sätestatud korras.
 

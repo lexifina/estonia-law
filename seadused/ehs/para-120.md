@@ -1,6 +1,6 @@
 # § 120. Piirangud seoses riigikaitselise ehitise ümbruses või seda mõjutada võivate ehitiste ehitamisel
 
-(1) Käesolevas paragrahvis nimetatud juhul on ehitise püstitamine, laiendamine või ümberehitamine ilma Kaitseministeeriumi või valdkonna eest vastutava ministri volitatud valitsusasutuse antud kooskõlastuseta keelatud. Ehitise püstitamiseks või laiendamiseks või käesoleva lõike punktis 1¹ ja käesoleva paragrahvi lõike 2 punktis 1 nimetatud juhul ehitise ümberehitamiseks antavad projekteerimistingimused või nende andmise kohustuse puudumisel ehitusloa eelnõu või ehitamise teatis esitatakse kooskõlastamiseks Kaitseministeeriumile või valdkonna eest vastutava ministri volitatud valitsusasutusele, kui:
+(1) Käesolevas paragrahvis nimetatud juhul on ehitise püstitamine, laiendamine või ümberehitamine ilma Kaitseministeeriumi või valdkonna eest vastutava ministri volitatud valitsusasutuse antud kooskõlastuseta keelatud. Ehitise püstitamiseks või laiendamiseks või käesoleva lõike punktis 1¹ ja käesoleva paragrahvi lõike 2 punktis 1 nimetatud juhul ehitise ümberehitamiseks antavad projekteerimistingimused või nende andmise kohustuse puudumise korral hoonestusloa eelnõu, ehitusloa eelnõu või ehitusteatis esitatakse kooskõlastamiseks Kaitseministeeriumile või valdkonna eest vastutava ministri volitatud valitsusasutusele, kui:
 
 - 1) kavandatakse üle 28 meetri kõrgusi ehitisi;
 

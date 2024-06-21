@@ -20,7 +20,9 @@
 
 - 9) rajada uut veekogu, mille pindala on suurem kui viis ruutmeetrit, kui selleks ei ole vaja anda veeluba, ehitusluba ega esitada ehitusteatist;
 
-- 10) jahiulukeid lisasööta.
+- 10) jahiulukeid lisasööta;
+
+- 11) anda ehitusseadustiku § 113¹ lõikes 1² nimetatud hoonestusluba.
 
 (2) Kaitstava loodusobjekti valitseja ei kooskõlasta käesoleva paragrahvi lõikes 1 nimetatud tegevust ja muud tegevust, mis vajab kaitse-eeskirja kohaselt kaitstava loodusobjekti valitseja nõusolekut, kui see võib kahjustada kaitstava loodusobjekti kaitse eesmärgi saavutamist või kaitstava loodusobjekti seisundit.
 

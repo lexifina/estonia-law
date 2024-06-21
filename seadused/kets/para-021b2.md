@@ -14,7 +14,7 @@
 
 (5) Tuulepark käesoleva seaduse tähenduses on ühest või mitmest tuuleelektrijaamast ning tuuleelektrijaamasid omavahel liitumispunktiga ühendavatest seadmetest, ehitistest ja rajatistest koosnev tootmisseade.
 
-(6) Meretuulepark käesoleva seaduse tähenduses on tuulepark, mis on hoonestusloa alusel rajatud territoriaalmerre või majandusvööndisse (edaspidi meri).
+(6) Meretuulepark käesoleva seaduse tähenduses on tuulepark, mis on hoonestusloa alusel rajatud sisemerre, territoriaalmerre või majandusvööndisse (edaspidi meri).
 
 (7) Meretuulepargi mõjuala käesoleva seaduse tähenduses on Eesti Vabariigi piirkond, mis ulatub meres paiknevast tuuleelektrijaama torni keskpunktist kuni 20 kilomeetri kaugusele.
 

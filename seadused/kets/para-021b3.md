@@ -12,4 +12,4 @@
 
 (4) Käesoleva paragrahvi lõike 2 alusel kehtestatud tasu määra muudatuse peab kohaliku omavalitsuse üksuse volikogu vastu võtma hiljemalt kuus kuud enne uue eelarveaasta algust.
 
-(5) Majandus- ja Kommunikatsiooniministeerium avaldab kümne tööpäeva jooksul pärast kvartali lõppu käesoleva paragrahvi lõike 1 punktis 2 nimetatud kvartali Eesti hinnapiirkonna järgmise päeva turu elektrienergia aritmeetilise keskmise börsihinna oma veebilehel.
+(5) Kliimaministeerium avaldab kümne tööpäeva jooksul pärast kvartali lõppu käesoleva paragrahvi lõike 1 punktis 2 nimetatud kvartali Eesti hinnapiirkonna järgmise päeva turu elektrienergia aritmeetilise keskmise börsihinna oma veebilehel.

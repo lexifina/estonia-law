@@ -16,4 +16,4 @@
 
 (5¹) Alates 2021. aasta 1. jaanuarist vähendatakse igal aastal õhusõiduki käitajale eraldatud lubatud heitkoguse ühikute hulka eelmisel kalendriaastal eraldatud lubatud heitkoguse ühikute hulga suhtes vastavalt Euroopa Parlamendi ja nõukogu direktiivi 2003/87/EÜ artiklis 9 sätestatud lineaarsele vähendamistegurile.
 
-(6) Keskkonnaamet eraldab tasuta lubatud heitkoguse ühikud jooksva kalendriaasta kohta Euroopa Komisjoni heakskiidu korral paikse heiteallika ja õhusõiduki käitajatele iga aasta 28. veebruariks.
+(6) Keskkonnaamet eraldab tasuta lubatud heitkoguse ühikud jooksva kalendriaasta kohta Euroopa Komisjoni heakskiidu korral paikse heiteallika ja õhusõiduki käitajatele iga aasta 30. juuniks.
