@@ -2,7 +2,7 @@
 
 (1) Arendaja esitab pärast keskkonnamõju hindamise programmi avalikku arutelu programmi koos selle kohta esitatud ettepanekute, vastuväidete ja küsimustega ning käesoleva seaduse § 17 lõikes 3 nimetatud kirjade koopiate ja avaliku arutelu protokolliga otsustajale nõuetele vastavuse kontrollimiseks.
 
-(2) Tuginedes käesoleva seaduse § 15¹ kohaselt esitatud asjaomaste asutuste seisukohtadele, kontrollib otsustaja 30 päeva jooksul keskkonnamõju hindamise programmi saamisest arvates:
+(2) Otsustaja kontrollib 30 päeva jooksul keskkonnamõju hindamise programmi saamisest arvates:
 
 - 1) programmi vastavust käesoleva seaduse §-s 13 sätestatud nõuetele;
 

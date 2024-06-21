@@ -10,7 +10,7 @@
 
 (2³) Käesoleva seaduse § 6 lõikes 2 nimetatud valdkondade tegevuse ja lõikes 2¹ viidatud tegevuse keskkonnamõju hindamise vajalikkus otsustatakse, lähtudes eelhinnangust ja asjaomase asutuse seisukohast.
 
-(2⁴) Kui kavandatavaks tegevuseks väljastatud tegevusloa taotluse menetluses on otsustaja käesoleva paragrahvi lõike 2³ alusel jätnud keskkonnamõju hindamise algatamata, võib ta samaks tegevuseks vajaliku muu tegevusloa taotluse menetluses jätta keskkonnamõju hindamise algatamata samal alusel, juhul kui asjaolud ei ole olulisel määral muutunud.
+(2⁴) Kui kavandatavaks tegevuseks väljastatud tegevusloa taotluse menetluses on käesoleva paragrahvi lõike 2³ alusel jäetud keskkonnamõju hindamine algatamata ja asjaolud ei ole olulisel määral muutunud, võib samaks tegevuseks vajaliku muu tegevusloa taotluse menetluses jätta keskkonnamõju hindamise vajalikkuse kaalumata.
 
 (3) Käesoleva seaduse § 6 lõikes 1 nimetatud tegevuse korral algatatakse kavandatava tegevuse keskkonnamõju hindamine selle vajadust põhjendamata.
 
@@ -18,9 +18,11 @@
 
 (5) [Kehtetu]
 
-(6) Kui kavandatava tegevusega kaasneb eeldatavalt oluline keskkonnamõju, jätab otsustaja selle keskkonnamõju hindamise algatamata, kui eelhinnangust selgub, et kavandatava tegevuse keskkonnamõju on juba keskkonnamõju hindamise või keskkonnamõju strateegilise hindamise käigus asjakohaselt hinnatud ja otsustajal on tegevusloa andmiseks piisavalt teavet.
+(6) Kui kavandatava tegevusega kaasneb eeldatavalt oluline keskkonnamõju ja eelhinnangust selgub, et seda mõju on keskkonnamõju hindamise või keskkonnamõju strateegilise hindamise käigus asjakohaselt juba hinnatud, asjaolud ei ole olulisel määral muutunud ja otsustajal on tegevusloa andmiseks piisavalt teavet, jätab otsustaja selle keskkonnamõju hindamise algatamata.
 
 (6¹) [Kehtetu]
+
+(6²) Otsustaja jätab käesoleva paragrahvi lõikes 6 sätestatud eelhinnangu andmata, kui kavandatava tegevuse keskkonnamõju hindamise aruande heakskiitmisest või nõuetele vastavaks tunnistamisest või sellise strateegilise planeerimisdokumendi, millele on tehtud keskkonnamõju strateegiline hindamine, kehtestamisest ei ole möödunud rohkem kui neli aastat ning asjaolud ei ole olulisel määral muutunud ja otsustajal on tegevusloa andmiseks piisavalt teavet.
 
 (7) Kui ühele otsustajale esitatakse kavandatavaks tegevuseks vajaliku kahe või enama tegevusloa taotlus, võib otsustaja kavandatava tegevuse keskkonnamõju hindamise menetlused arendaja nõusolekul liita, kui see ei kahjusta kolmandate isikute õigusi.
 
