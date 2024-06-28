@@ -22,4 +22,14 @@
 
 (11) Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1139 artiklis 71 nimetatud erandeid teeb Transpordiamet.
 
+(11¹) Euroopa Parlamendi ja nõukogu määruse (EL) 2018/1139 artikli 2 lõikes 6 nimetatud kohaldamisotsus kehtestatakse Transpordiameti ettepanekul valdkonna eest vastutava ministri käskkirjaga.
+
+(11²) Käesoleva paragrahvi lõikes 11¹ sätestatud kohaldamisotsuse tegemisel tuleb lisaks Euroopa Parlamendi ja nõukogu määruses (EL) 2018/1139 sätestatud kohaldamisotsuse tegemise põhimõtetele arvestada järgmiste asjaoludega:
+
+- 1) kohaldamisotsus peab toetama lennuohutuse taseme hoidmist või looma tingimused selle parandamiseks;
+
+- 2) kohaldamisotsus on majanduslikult põhjendatud, arvestades muu hulgas kohaldamisotsuse ülesandega kaasnevat rahastamise vajadust ning järelevalveks tehtavaid kulutusi;
+
+- 3) kohaldamisotsusega ei halvendata lennunduse järelevalve kvaliteeti.
+
 (12) Lennuliikluse teenindamisel kasutatavate raadioside-, navigatsiooni- või jälgimisseadmete raadiosageduste koordineerimise eest vastutab Rahvusvahelise Tsiviillennunduse Organisatsiooni sageduste koordinaator Eestis.

@@ -2,7 +2,7 @@
 
 (1) Kaitseministeeriumi valitsemisalas korraldab lennundusjulgestusalast tegevust Kaitsevägi.
 
-(2) Lennuväljadel või kopteriväljakutel, mida kasutavad ühiselt riiklik ja tsiviillennundus, töötab lennuvälja või kopteriväljaku käitaja välja ühised lennundusjulgestuse meetmed.
+(2) Lennuväljadel või kopteriväljakutel, mida kasutavad riiklikud ja tsiviilõhusõidukid ühiselt, töötab lennuvälja või kopteriväljaku käitaja välja ühised lennundusjulgestuse meetmed.
 
 (3) Maksu- ja Tolliamet tagab vastavalt oma pädevusele reisijate, käsipagasi, pagasi, kauba ja õhusõidukite kontrolli.
 

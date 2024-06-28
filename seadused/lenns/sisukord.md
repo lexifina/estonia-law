@@ -18,6 +18,12 @@
 
 7². peatükk MEHITAMATA ÕHUSÕIDUKI SÜSTEEMI KÄITAMINE
 
+7³. peatükk KAITSELENNUNDUS
+
+- 1. jagu Kaitselennunduse load ja sertifikaadid ning nende andmine ja tunnustamine
+
+- 2. jagu Kaitselennunduse õhusõiduki lennukõlblikkus, lennundusjulgestusnõuded ning reisijate- ja kaubavedu
+
 8. peatükk LENNUOHUTUST MÕJUTAVAD JUHTUMID
 
 8¹. peatükk LENNUOHUTUSE JÄRELEVALVE INFOSÜSTEEM
