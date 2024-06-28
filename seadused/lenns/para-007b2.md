@@ -4,7 +4,19 @@
 
 (2) [Kehtetu]
 
-(3) Kaitselennundusmäärustiku, millega sätestatakse nõuded kaitselennunduse õhusõidukile, selle käitamisele ja sellega seotud rajatisele, nõuded kaitselennundusega tegelevale isikule ning kaitselennunduse õhusõiduki osalusel toimunud lennuõnnetuste ja -intsidentide uurimise kord, kehtestab riigikaitse korraldamise valdkonna eest vastutav minister määrusega.
+(3) Kaitselennundusmäärustiku kehtestab riigikaitse korraldamise valdkonna eest vastutav minister määrusega, milles sätestatakse:
+
+- 1) kaitselennunduse õhusõidukite jagunemine;
+
+- 2) nõuded kaitselennunduse õhusõidukile, selle lennukõlblikkusele ja jätkuvale lennukõlblikkusele, hooldamisele, käitamisele ja lennutegevusele ning nendega seotud isikutele ja koolitustele;
+
+- 3) lennuväljad ja nende osad ning varustus, töötajad ja organisatsioonid, mida kontrollib ja kasutab Kaitseministeeriumi valitsemisala valitsusasutus või Kaitseliit;
+
+- 4) operatiivse lennuliikluse lennureeglid;
+
+- 5) kaitselennunduse õhusõiduki osalusel toimunud lennuõnnetuste ja -intsidentide uurimise kord;
+
+- 6) kaitselennunduse järelevalve korraldamise kord.
 
 (4) [Kehtetu]
 

@@ -2,7 +2,7 @@
 
 (1) Kaitselennunduse õhusõidukite register on andmekogu, mida peetakse kaitselennunduse õhusõidukite ja nende lennukõlblikkuse üle arvestuse pidamiseks.
 
-(1¹) Kaitselennunduse õhusõidukite registrisse ei kanta välisriigi relvajõudude õhusõiduki andmeid ja sõjaväelisel väljaõppel ainult sihtmärgina kasutatava mehitamata õhusõiduki andmeid.
+(1¹) Kaitselennunduse õhusõiduk, välja arvatud välisriigi relvajõudude õhusõiduk ja sõjaväelisel väljaõppel ainult sihtmärgina kasutatav mehitamata õhusõiduk, tuleb selle käitamiseks kanda kaitselennunduse õhusõidukite registrisse.
 
 (2) Kaitselennunduse õhusõidukite registri vastutav töötleja on Kaitseministeerium.
 
