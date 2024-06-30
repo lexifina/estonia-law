@@ -10,6 +10,6 @@
 
 (5) Ravimite hulgimüügiettevõttes pädeva isikuna töötav isik ei või samal ajal töötada apteegiteenuse osutamise tegevusloa omaja juures.
 
-(6) Tootmisettevõttes pädeva isikuna või pädeva isiku asendajana töötav isik ei või samal ajal töötada ravimite hulgimüügi või apteegiteenuse osutamise tegevusloa omaja juures.
+(6) Tootmisettevõttes pädeva isikuna või pädeva isiku asendajana töötav isik ei või samal ajal töötada ravimite hulgimüügi või apteegiteenuse osutamise tegevusloa omaja juures, välja arvatud tootmisettevõtte tegevusloa omajale kuuluva ravimi hulgimüügi tegevusloa alusel tegutsevas hulgimüügiettevõttes.
 
 (7) Üldapteegis, veterinaarapteegis, ravimite hulgimüügi või tootmise tegevusloa omaja juures töötav veterinaararst ei tohi osutada veterinaarteenust, välja arvatud juhul, kui ravimite tootmise tegevusluba on antud loomade vere kogumiseks ja verepreparaatide valmistamiseks või tootmiseks.

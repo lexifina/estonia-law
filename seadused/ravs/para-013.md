@@ -4,7 +4,7 @@
 
 - 1) Ravimiameti või Euroopa Komisjoni müügiloaga ravimeid (edaspidi müügiloaga ravim), mis on Euroopa Majanduspiirkonnas väljastamiseks vabastatud;
 
-- 2) müügiloata ravimeid, mille kohta Ravimiamet on andnud käesoleva seaduse § 21 lõikes 1, 7, 8 või 9 nimetatud loa;
+- 2) müügiloata ravimeid, mille kohta Ravimiamet on andnud käesoleva seaduse § 21 lõikes 1, 7, 7¹, 8 või 9 nimetatud loa;
 
 - 2¹) müügiloata veterinaarravimeid, mille veterinaararsti kutsetegevuse loa omaja on määranud vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) 2019/6 artiklitele 112–114;
 

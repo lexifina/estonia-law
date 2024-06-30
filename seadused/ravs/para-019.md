@@ -12,7 +12,7 @@
 
 (3¹) Käesoleva paragrahvi lõike 1 punktis 2 sätestatud juhtudel ei kohaldata teavitamiskohustust müügiloata ravimile, mis ei ole mõeldud Eestis turustamiseks, ning ravimi kliinilises uuringus kasutatava uuritava ravimi ja täiendava ravimi korral, kui täiendaval ravimil on Euroopa Majanduspiirkonnas kehtiv müügiluba.
 
-(3²) Käesoleva seaduse § 21 lõike 7 punktide 1 ja 2 alusel ravimite sisseveol kohaldatakse käesoleva paragrahvi lõike 1 punktis 2 sätestatud nõudeid, kui ravimile on Euroopa Majanduspiirkonna liikmesriigis antud müügiluba.
+(3²) Käesoleva seaduse § 21 lõike 7 punktide 1 ja 2 ning lõike 7¹ alusel ravimite sisseveol kohaldatakse käesoleva paragrahvi lõike 1 punktis 2 sätestatud nõudeid, kui ravimile on Euroopa Majanduspiirkonna liikmesriigis antud müügiluba.
 
 (4) Ravimiameti teavitamine käesoleva paragrahvi lõike 5 alusel kehtestatud korras peab toimuma esimesel võimalusel, kuid mitte hiljem kui viiendal tööpäeval pärast kauba sisse- või väljaveo toimumist.
 
