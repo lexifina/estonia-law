@@ -32,7 +32,9 @@
 
 - 4) ravimitootja tasuta antavaid ravimeid, kui patsiendi raviarst on kirjalikult kinnitanud, et ravim on vajalik elupäästval eesmärgil ja puuduvad muud võimalused kroonilise või eluohtliku haiguse raviks, samuti juhul, kui haigust peetakse eluohtlikuks ning kõik teised ravimeetodid, mille eest Tervisekassa võtab tasu maksmise kohustuse üle ja mis on patsiendile meditsiiniliselt sobivad ja rahaliselt kättesaadavad, on ammendunud, ning on tõenäoline, et ravimist saadav kasu kaalub üles võimaliku ohu.
 
-(8) Lisaks käesoleva paragrahvi lõigetes 1 ja 7 nimetatud juhtudele võib Ravimiamet anda müügiloata ravimi turustamise loa ka:
+(7¹) Lisaks käesoleva paragrahvi lõigetes 1 ja 7 nimetatud juhtudele võib Ravimiamet anda loa müügiloata ravimi turustamiseks kindlaksmääratud ajaks ja kindlaksmääratud diagnoosi puhul, kui ravimiga katkematu varustatus on oluline inimeste või loomade tervise seisukohast ning kui teisi sama toimeaine ja tugevusega ravimeid Eestis ei turustata või turustatakse ebapiisavas koguses.
+
+(8) Lisaks käesoleva paragrahvi lõigetes 1, 7 ja 7¹ nimetatud juhtudele võib Ravimiamet anda müügiloata ravimi turustamise loa ka:
 
 - 1) hädaolukorras, eriolukorras, erakorralises seisukorras ja sõjaseisukorras;
 
@@ -44,4 +46,4 @@
 
 (11) Müügiloata ravimeid, millele ei ole üheski Euroopa Majanduspiirkonna liikmesriigis antud müügiluba, võib sisseveoloa alusel sisse vedada ja ravimite käitlemise õigust omavatele isikutele väljastada vaid müügiloata ravimi turustamise loa alusel.
 
-(12) Müügiloata ravimi turustamine teistele ravimite käitlemise õigust omavatele isikutele on lubatud üksnes käesoleva paragrahvi lõikes 1, 7, 8 või 9 nimetatud loa alusel.
+(12) Müügiloata ravimi turustamine teistele ravimite käitlemise õigust omavatele isikutele on lubatud üksnes käesoleva paragrahvi lõikes 1, 7, 7¹, 8 või 9 nimetatud loa alusel.

@@ -10,7 +10,7 @@
 
 (5) Ravimi tootmise tegevusluba ei ole nõutav kliinilises uuringus uuritava inimtervishoius kasutatava ravimi ümberpakendamisel, ümbermärgistamisel ning ekstemporaalsel ja seeriaviisilisel valmistamisel, kui seda teeb apteegiteenuse tegevusloa omaja ning ravimit kasutatakse kliinilises uuringus üksnes Eestis.
 
-(6) Ravimite Euroopa Majanduspiirkonna välisest riigist (edaspidi ühenduseväline riik) Eestisse importimisel võib ravimeid väljastamiseks vabastada ainult ravimite tootmise tegevusloa omaja. Nimetatud nõuet ei kohaldata käesoleva seaduse § 21 lõigete 1, 7 ja 8 alusel toimuval ravimite sisseveol.
+(6) Ravimite Euroopa Majanduspiirkonna välisest riigist (edaspidi ühenduseväline riik) Eestisse importimisel võib ravimeid väljastamiseks vabastada ainult ravimite tootmise tegevusloa omaja. Nimetatud nõuet ei kohaldata käesoleva seaduse § 21 lõigete 1, 7, 7¹ ja 8 alusel toimuval ravimite sisseveol.
 
 (7) Ravimite tootmise tegevusloa omaja tagab, et ravimi toimeained oleksid toodetud ja turustatud Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ artikli 47 lõigete 3 ja 4 alusel koostatud heade tootmis- ning turustamistavade kohaselt. Selle kontrollimiseks korraldab ravimite tootmise tegevusloa omaja inimtervishoius kasutatavate toimeainete tootjate ja turustajate tegutsemiskohtades auditeid. Auditi läbiviimise võib tellida kolmandalt isikult, kuid see ei mõjuta tootmise tegevusloa omaja vastutust.
 

@@ -18,7 +18,7 @@
 
 (1⁶) Arst-residendil on ravimi väljakirjutamise õigus alates kolmandast residentuuri aastast võrdselt vastava eriarstiabi eriala omandanud arstiga.
 
-(1⁷) Tervishoiuteenuste korraldamise seaduse § 24 lõike 2 alusel kehtestatud määruses nimetatud õendusabi eriala omandanud õel on ravimi väljakirjutamise õigus juhul, kui ta on alates 2019/20. õppeaastast lõpetanud Tallinna Tervishoiu Kõrgkoolis või Tartu Tervishoiu Kõrgkoolis terviseteaduse magistriõppe ja omandanud õendusabi eriala või kui ta on läbinud kliinilise farmakoloogia täienduskoolituse, mis kajastub tervishoiutöötajate riiklikus registris.
+(1⁷) Tervishoiuteenuste korraldamise seaduse § 24 lõike 2 alusel kehtestatud määruses nimetatud õendusabi eriala omandanud õel on ravimi väljakirjutamise õigus juhul, kui ta on alates 2019/20. õppeaastast lõpetanud Tallinna Tervishoiu Kõrgkoolis või Tartu Tervishoiu Kõrgkoolis terviseteaduse magistriõppe ja omandanud õendusabi eriala või kui ta on läbinud kliinilise farmakoloogia täienduskoolituse, mis kajastub tervishoiukorralduse infosüsteemis.
 
 (1⁸) Ravimi väljakirjutanud arst, hambaarst, õde või ämmaemand vastutab ravimi väljakirjutamise põhjendatuse ja õigusaktidele vastavuse eest.
 

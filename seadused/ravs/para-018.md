@@ -22,6 +22,6 @@
 
 (2) [Kehtetu]
 
-(3) Ravimeid võib ühendusevälisest riigist otse Eestisse importida üksnes ravimite tootmise tegevusloa omaja. Nimetatud nõuet ei kohaldata käesoleva seaduse § 21 lõigete 1, 7 ja 8 alusel toimuval ravimite importimisel, välisabi korras saabuvate ravimite ega mittekliinilises teadustöös kasutatavate ravimite importimisel.
+(3) Ravimeid võib ühendusevälisest riigist otse Eestisse importida üksnes ravimite tootmise tegevusloa omaja. Nimetatud nõuet ei kohaldata käesoleva seaduse § 21 lõigete 1, 7, 7¹ ja 8 alusel toimuval ravimite importimisel, välisabi korras saabuvate ravimite ega mittekliinilises teadustöös kasutatavate ravimite importimisel.
 
 (4) Eriluba nõudva kauba sisse- või väljavedajaks on käesoleva paragrahvi lõikes 1 nimetatud eriluba nõudva kauba saaja või saatja.
