@@ -1,6 +1,6 @@
 # § 26⁹. Väljasaadetavale arstiabi osutamine
 
-(1) Väljasaadetavale tagatakse tervisekontrolli ja vajalike tervishoiuteenuste kättesaadavus.
+(1) Väljasaadetavale tagatakse tervisekontrolli ja vajalike tervishoiuteenuste kättesaadavus. Väljasaadetava tervisekontrolli ja talle vajalike tervishoiuteenuste osutamise korraldab Tervisekassa.
 
 (2) Väljasaadetava terviseseisundi jälgimiseks on kinnipidamiskeskuses alaline ravipunkt.
 
@@ -10,6 +10,6 @@
 
 (5) [Kehtetu]
 
-(6) Väljasaadetava ravikulud käesoleva paragrahvi lõikes 3 nimetatud isiku poolt osutatud hädavajalike teenuste ja ravi eest tasutakse riigieelarvest.
+(6) Väljasaadetava ravikulud käesoleva paragrahvi lõikes 3 nimetatud isiku poolt osutatud hädavajalike teenuste ja ravi eest tasutakse riigieelarvest Tervisekassa kaudu.
 
 (7) Väljasaadetava tervisekontrolli ja talle osutatavate vajalike tervishoiuteenuste riigieelarvest rahastamise ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
