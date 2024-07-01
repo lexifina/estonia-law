@@ -16,7 +16,7 @@
 
 (2) Terviseamet võtab perearstilt nimistu ära, kui:
 
-- 1) perearst ei ole alustanud üldarstiabi osutamist käesoleva seaduse § 35 lõikes 2 nimetatud otsuses määratud kuupäeval või on rohkem kui 60 kalendripäevaks katkestanud üldarstiabi osutamise;
+- 1) perearst ei ole alustanud perearstiabi osutamist käesoleva seaduse § 35 lõikes 2 nimetatud otsuses määratud kuupäeval või on rohkem kui 60 kalendripäevaks katkestanud perearstiabi osutamise;
 
 - 2) osutatavate tervishoiuteenuste kvaliteet ei vasta käesoleva seaduse § 56 lõike 1 punkti 7 alusel kehtestatud nõuetele;
 
@@ -24,7 +24,7 @@
 
 - 4) perearst või temaga koos töötav tervishoiutöötaja rikub oluliselt isikuandmete töötlemise nõudeid;
 
-- 5) perearsti asendamine on perearsti töötamise ja asendamise kestust, sagedust, regulaarsust, episoodilisust ja pidevust koosmõjus arvestades kaotanud ajutise iseloomu ning üldarstiabi järjepidev osutamine kinnitatud nimistuga perearsti poolt ei ole tagatud.
+- 5) perearsti asendamine on perearsti töötamise ja asendamise kestust, sagedust, regulaarsust, episoodilisust ja pidevust koosmõjus arvestades kaotanud ajutise iseloomu ning perearstiabi järjepidev osutamine kinnitatud nimistuga perearsti poolt ei ole tagatud.
 
 (3) Enne käesoleva paragrahvi lõikes 2 sätestatud alusel otsuse tegemist võib Terviseamet teha perearstile ettekirjutuse.
 

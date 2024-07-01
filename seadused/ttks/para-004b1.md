@@ -8,7 +8,7 @@
 
 - 2) käesoleva seaduse § 56 lõike 1 punktis 7 sätestatud ulatuses ja eesmärgil.
 
-(1²) Käesoleva paragrahvi lõike 1¹ punktis 1 nimetatud andmete töötlemise õigus tervishoiuteenuse osutamise kavandamiseks laieneb üldarstiabi ja koolitervishoiu teenuse osutamiseks. Andmete töötlemise õigus tervishoiuteenuse osutamise kavandamiseks laieneb eriarstiabi ning iseseisva füsioteraapia, logopeedilise ravi, psühholoogilise ravi, õendusabi ja ämmaemandusabi osutajale üksnes varem sõlmitud tervishoiuteenuse lepingu olemasolul ning ennetustegevused on ellu viidud mõistliku aja jooksul lepingu lõppemisest.
+(1²) Käesoleva paragrahvi lõike 1¹ punktis 1 nimetatud andmete töötlemise õigus tervishoiuteenuse osutamise kavandamiseks laieneb perearstiabi ja koolitervishoiu teenuse osutamiseks. Andmete töötlemise õigus tervishoiuteenuse osutamise kavandamiseks laieneb eriarstiabi ning iseseisva füsioteraapia, logopeedilise ravi, psühholoogilise ravi, õendusabi ja ämmaemandusabi osutajale üksnes varem sõlmitud tervishoiuteenuse lepingu olemasolul ning ennetustegevused on ellu viidud mõistliku aja jooksul lepingu lõppemisest.
 
 (1³) Käesoleva paragrahvi lõikes 1¹ sätestatud isikuandmete, sealhulgas eriliiki isikuandmete töötlemise põhjus ja eesmärk tuleb dokumenteerida.
 

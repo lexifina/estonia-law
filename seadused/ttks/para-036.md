@@ -8,7 +8,7 @@
 
 - 2) [Kehtetu]
 
-- 3) digitaalselt allkirjastatud teate perearstina tegutsemise ning üldarstiabi osutamise õigusliku vormi või selle muutmise kohta.
+- 3) digitaalselt allkirjastatud teate perearstina tegutsemise ning perearstiabi osutamise õigusliku vormi või selle muutmise kohta.
 
 - 4) [Kehtetu]
 
