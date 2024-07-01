@@ -80,4 +80,4 @@
 
 (6) Transpordiamet tunnustab Euroopa Liidu liikmesriigi ja Euroopa Majanduspiirkonna lepingu osalisriigi poolt nõuetekohaselt väljastatud meresõidudiplomeid, kutsetunnistusi, kinnituslehti, tervisetõendeid ning teisi tunnistusi.
 
-(7) Laevapere liikme kutseeksami vastuvõtmise eest ning laevapere liikme meresõidudiplomi ja kutsetunnistuse, täienduskoolituse läbimist tõendava tunnistuse või tõendi, soodustusloa ning siseveelaeva laevajuhi diplomi väljastamise eest tuleb tasuda riigilõivu.
+(7) Laevapere liikme kutseeksamile registreerimise ja kutseeksami vastuvõtmise eest ning laevapere liikme meresõidudiplomi ja kutsetunnistuse, täienduskoolituse läbimist tõendava tunnistuse või tõendi, soodustusloa ning siseveelaeva laevajuhi diplomi väljastamise eest tuleb tasuda riigilõivu.

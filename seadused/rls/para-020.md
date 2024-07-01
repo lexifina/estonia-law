@@ -14,7 +14,7 @@
 
 - 6) äriühingu ärinimest ja mittetulundusühingu ning sihtasutuse nimest täiendi „asutamisel” kustutamine, äriühingu puhul tõestamistoimingu numbri või asutamisnumbri kustutamine ning registrikoodi lisamine ärinimele või nimele riiklikus registris või muus andmekogus, kui sellele eelneb muudatus Tartu Maakohtu registriosakonna peetavas registris.
 
-(2) Riigilõivu ei võeta registriandmeid kajastava dokumendi, välja arvatud isikut tõendava dokumendi väljastamise eest, kui väljastamise vajadus on tingitud käesoleva paragrahvi lõikes 1 nimetatud muudatustest. Esmase juhiloa, juhiloa ja sõidumeerikukaardi väljastamise eest võetakse riigilõivu vähendatud määras vastavalt käesoleva seaduse § 222 lõikele 3 ja § 227 lõikele 2.
+(2) Riigilõivu ei võeta registriandmeid kajastava dokumendi, välja arvatud isikut tõendava dokumendi väljastamise eest, kui väljastamise vajadus on tingitud käesoleva paragrahvi lõikes 1 nimetatud muudatustest. Esmase juhiloa, juhiloa ja sõidumeerikukaardi väljastamise eest võetakse riigilõivu vähendatud määras vastavalt käesoleva seaduse § 142⁷⁶ lõikele 3 ja § 142⁸¹ lõikele 2.
 
 (3) Juriidilise isiku ühinemisest, jagunemisest või ümberkujundamisest tingitud vajaduse korral taotletava registriandmeid kajastava dokumendi väljastamise eest tasutakse riigilõivu 50 protsenti selle dokumendi väljastamise eest võetava riigilõivu täismäärast.
 
