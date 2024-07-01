@@ -10,7 +10,7 @@
 
 - 2) mida ei ole võimalik liikluskorralduslike, tee-ehituslike või mõne muu meetmega ohutumaks muuta, selliste meetmete rakendamine pole avaldanud soovitavat mõju või on meetmete või muude sobivate lahenduste kulud ebamõistlikult suured võrreldes järelevalvesüsteemi kasutuselevõtu ja käitamise kuludega.
 
-(4) Paigaldatav automaatne liiklusjärelevalve süsteem peab tehniliselt ühilduma automaatse liiklusjärelevalve süsteemi andmekoguga.
+(4) Paigaldatav automaatne liiklusjärelevalve süsteem peab tehniliselt ühilduma politsei andmekoguga.
 
 (5) Nõuded valla- või linnavalitsuse osalemisele ning nõuded valla- või linnavalitsuse automaatse liiklusjärelevalve süsteemi paigaldamisele ja käitamisele kehtestab Vabariigi Valitsus määrusega.
 

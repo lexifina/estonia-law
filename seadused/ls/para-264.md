@@ -83,3 +83,5 @@
 (24) Käesoleva seaduse § 84¹ lõikes 3 sätestatut rakendatakse alates 2020. aasta 1. märtsist.
 
 (25) Kuni 2018. aasta 1. juunini kehtinud autoveoseaduse alusel Majandus- ja Kommunikatsiooniministeeriumi tunnustatud alarmsõidukijuhi koolitaja teatamiskohustus loetakse käesoleva seaduse jõustumisel täidetuks.
+
+(26) Enne 2024. aasta 1. juulit automaatse liiklusjärelevalve süsteemi andmekogusse kantud andmeid töödeldakse edasi politsei andmekogus.
