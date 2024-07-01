@@ -30,6 +30,6 @@
 
 (3) Elektrilepingu ja agregeerimislepingu sõlmimise eest kodutarbijalt ja äriühingult, kus töötab vähem kui 50 inimest ning mille aastakäive ja aastane bilansimaht ei ületa 10 miljonit eurot, tasu ei tohi küsida.
 
-(4) Universaalteenusega liituval tarbijal ja universaalteenuse tarbijal on õigus elektrileping üles öelda, teatades sellest vähemalt seitse päeva ette.
+(4) [Kehtetu]
 
-(5) Elektrimüüja ei või nõuda universaalteenust lõpetavalt tarbijalt elektrilepingu ennetähtaegse lõpetamisega kaasnevat leppetrahvi ega kahju hüvitamist.
+(5) [Kehtetu]

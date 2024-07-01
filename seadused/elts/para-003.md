@@ -118,7 +118,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 26³) täielikult integreeritud võrgukomponent – võrgukomponent, mis on integreeritud võrku, mille ainus eesmärk on tagada võrgu turvaline toimimine ning mida ei kasutata tasakaalustamiseks, kadude kompenseerimiseks ega ülekoormuse ja sageduse juhtimiseks;
 
-- 26⁴) universaalteenus – käesoleva seaduse § 76⁵ kohane elektrienergia müük Eesti piires universaalteenuse tarbijale;
+- 26⁴) [Kehtetu]
 
 - 27) valitsev mõju – valitsev mõju ettevõtja üle konkurentsiseaduse tähenduses;
 
