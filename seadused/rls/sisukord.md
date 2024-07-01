@@ -98,6 +98,8 @@
 
     - 6. jaotis Taimede paljundamise ja sordikaitse seaduse alusel tehtavad toimingud
 
+    - 6¹. jaotis Metsaseaduse alusel tehtavad toimingud
+
     - 7. jaotis Atmosfääriõhu kaitse seaduse alusel tehtavad toimingud
 
     - 8. jaotis Maapõueseaduse alusel tehtavad toimingud
@@ -339,6 +341,8 @@
     - 2. jaotis Euroopa Liidu kodaniku seaduse alusel tehtavad toimingud
 
     - 3. jaotis Isikut tõendavate dokumentide seaduse alusel tehtavad toimingud
+
+    - 3¹. jaotis Turvategevuse seaduse alusel tehtavad toimingud
 
     - 4. jaotis Välismaalaste seaduse alusel tehtavad toimingud
 
