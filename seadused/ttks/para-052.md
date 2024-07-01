@@ -44,7 +44,7 @@
 
 (2) Riigieelarvest Justiitsministeeriumi kaudu rahastatakse:
 
-- 1) kinnipeetavatele tervishoiuteenuste osutamist;
+- 1) [Kehtetu]
 
 - 2) kohtupsühhiaatriaekspertiisi kriminaalmenetluses, tsiviilkohtumenetluse hagita menetluses ja tsiviilkohtumenetlusteovõime kontrollimise menetluses;
 
@@ -67,6 +67,12 @@
 (2²) [Kehtetu]
 
 (3) Riigieelarves Tervisekassa eelarvesse ettenähtud vahenditest rahastatakse tervishoidu ravikindlustuse seaduses ja käesolevas seaduses sätestatud korras.
+
+(3¹) Vanglas ja arestimajas kinni peetavatele isikutele tervishoiuteenuste osutamist, sealhulgas vanglas kohapeal osutatavat hambaravi, ravimeid, meditsiiniseadmeid ja muid tervishoiuteenuste osutamisega seotud kulusid rahastatakse riigieelarvest Tervisekassa kaudu vangistusseaduse § 52 lõike 1¹ alusel ning Tervisekassa tervishoiuteenuste loetelus sätestatud alustel, tingimustel ja korras.
+
+(3²) Väljasaadetava tervisekontrolli ja talle tervishoiuteenuste osutamist rahastatakse riigieelarvest Tervisekassa kaudu väljasõidukohustuse ja sissesõidukeelu seaduse § 26⁹ lõike 7 alusel kehtestatud ulatuses ja korras.
+
+(3³) Kinnipeetud rahvusvahelise kaitse taotleja tervisekontrolli ja talle tervishoiuteenuste osutamist rahastatakse riigieelarvest Tervisekassa kaudu välismaalasele rahvusvahelise kaitse andmise seaduse § 11 lõike 8 alusel kehtestatud ulatuses ja korras.
 
 (4) Tervishoiuteenuse osutajate ehitiste kulum tasutakse riigieelarvest selleks ettenähtud vahenditest Sotsiaalministeeriumi ja Tervisekassa vahel sõlmitud lepingu alusel vastavalt ravikindlustuse seadusele.
 
