@@ -28,6 +28,8 @@
 
 (5¹) Kui isiku nimele on registreeritud tulirelv, millel on mitu otstarvet, võib füüsiline isik hoida laskemoona koguses, mis ei ületa suurima lubatud kogusega otstarbe laskemoona kogust.
 
+(5²) Kui füüsilise isiku nimele on registreeritud tulirelv, millel on mitu otstarvet, ning tema omandis või valduses on sõjaväerelvade registrisse kantud Kaitseliidu tegevliikme relv, võib see füüsiline isik hoida laskemoona käesoleva paragrahvi lõikes 5 nimetatud koguses teenistus- ja tsiviilrelvade registrisse kantud relvade kohta ja Kaitseliidu seaduse § 46 lõikes 7 nimetatud koguses sõjaväerelvade registrisse kantud relvade kohta, kuid kokku mitte rohkem kui 10 000 padrunit.
+
 (6) Padruneid, püssirohtu ja sütikuid hoitakse relvakapis relvadest eraldi lukustatavas osas või relvahoidlas.
 
 (7) Teisi relvi hoitakse hoiukohas, mis asub relvakapis, lukustatavas sahtlis või laekas.
