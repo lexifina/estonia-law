@@ -10,7 +10,7 @@
 
 - 4) makseteenused makseasutuste ja e-raha asutuste seaduse tähenduses;
 
-- 5) mittesularahaliste maksevahendite, näiteks elektrooniliste maksevahendite, e-raha, reisitšekkide ja vekslite väljastamine ja haldamine;
+- 5) mittesularahaliste maksevahendite, näiteks elektrooniliste maksevahendite, e-raha, e-raha tokenite, reisitšekkide ja vekslite väljastamine ja haldamine;
 
 - 6) tagatis- ja garantiitehingud ning muud isikule tulevikus siduvaid kohustusi tekitavad tehingud;
 
@@ -30,7 +30,11 @@
 
 - 14) vara hoidmine;
 
-- 15) muud tehingud ja toimingud, mis on sisult sarnased käesoleva lõike punktides 1–14 loetletud finantsteenustega.
+- 14¹) varapõhise tokeni emiteerimise ja müügiga seotud tehingud ja toimingud;
+
+- 14²) krüptovarateenuse osutamine;
+
+- 15) muud tehingud ja toimingud, mis on sisult sarnased käesoleva lõike punktides 1–14² loetletud finantsteenustega.
 
 (2) Krediidiasutused võivad teha käesoleva paragrahvi lõikes 1 loetlemata tehinguid ja toiminguid, kui need abistavad või täiendavad vahetult põhitegevust. Nimetatud tehingute ja toimingute tegemiseks võib asutada äriühingu või omandada kontrolli teise äriühingu üle (edaspidi abiettevõtja).
 

@@ -16,7 +16,7 @@
 
 - 2) organisatsioonile, ühendusele või liidule, mille liikmeks on kohustatud isikud, või
 
-- 3) muule isikule, kes kohaldab käesolevas seaduses sätestatud hoolsusmeetmeid ja andmete säilitamise nõudeid ning kes on või on valmis olema nõuete täitmise osas Euroopa Majanduspiirkonna lepinguriigis rahapesu tõkestamise alase või finantsjärelevalve all.
+- 3) muule isikule, kes kohaldab käesolevas seaduses sätestatud hoolsusmeetmeteid ja andmete säilitamise nõudeid või osaleb hoolsusmeetmete kohaldamisel ning kellel on lepinguline kohustus säilitada hoolsusmeetmete kohaldamise käigus kogutud andmeid ja teha need järelevalveasutusele kättesaadavaks.
 
 (3) Tegevuse edasiandmiseks sõlmib kohustatud isik käesoleva paragrahvi lõikes 2 nimetatud isikuga kirjaliku lepingu. Lepinguga tagatakse:
 

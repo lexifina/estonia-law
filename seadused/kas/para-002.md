@@ -13,3 +13,7 @@
 (5¹) Kui krediidiasutus on Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1238 üleeuroopalise personaalse pensionitoote (PEPP) kohta (ELT L 198, 25.07.2019, lk 1–63) artikli 2 punktis 2 nimetatud üleeuroopalise personaalse pensionitoote pakkuja või turustaja sama artikli punkti 15 või 16 tähenduses, on ta kohustatud järgima nimetatud määruses sätestatud nõudeid.
 
 (6) Krediidiasutuse poolt pandikirjade emiteerimisele kohaldatakse pandikirjaseadust.
+
+(7) Krediidiasutusele, kes osutab krüptovarateenust või kes on krüptovara emitent või pakub krüptovara või taotleb selle kauplemisele võtmist, kohaldatakse lisaks käesolevas seaduses sätestatule Euroopa Parlamendi ja nõukogu määruses (EL) 2023/1114, mis käsitleb krüptovaraturge ning millega muudetakse määrusi (EL) nr 1093/2010 ja (EL) nr 1095/2010 ning direktiive 2013/36/EL ja (EL) 2019/1937 (ELT L 150, 09.06.2023, lk 40–205), Euroopa Parlamendi ja nõukogu määruses (EL) 2023/1113, mis käsitleb rahaülekannetes ja teatavates krüptovaraülekannetes edastatavat teavet ning millega muudetakse direktiivi (EL) 2015/849 (ELT L 150, 09.06.2023, lk 1–39), krüptovaraturu seaduses ning nende täiendamiseks või rakendamiseks või nende alusel kehtestatud õigusaktides sätestatut.
+
+(8) Kui käesolevas seaduses ja krüptovaraturu seaduses on sätestatud nõuded sama tegevuse suhtes, kohaldatakse krediidiasutusele nõudeid, mis on detailsemad või rangemad.

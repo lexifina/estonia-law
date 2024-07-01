@@ -12,7 +12,13 @@
 
 - 5) pensionifondi fondivalitseja korral õigusakti kohaselt nõutavast algkapitali minimaalsest summast;
 
-- 6) ühisrahastusteenuse osutaja korral Euroopa Parlamendi ja nõukogu määruse (EL) 2020/1503, mis käsitleb ettevõtjatele Euroopa ühisrahastusteenuse osutajaid ning millega muudetakse määrust (EL) 2017/1129 ja direktiivi (EL) 2019/1937 (ELT L 347, 20.10.2020, lk 1–49), artikli 11 lõike 1 punktis a nimetatud summast.
+- 6) ühisrahastusteenuse osutaja korral Euroopa Parlamendi ja nõukogu määruse (EL) 2020/1503, mis käsitleb ettevõtjatele Euroopa ühisrahastusteenuse osutajaid ning millega muudetakse määrust (EL) 2017/1129 ja direktiivi (EL) 2019/1937 (ELT L 347, 20.10.2020, lk 1–49), artikli 11 lõike 1 punktis a nimetatud summast;
+
+- 7) krüptovarateenuse osutaja korral vastavalt tegevusloa ulatusele Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1114, mis käsitleb krüptovaraturge ning millega muudetakse määrusi (EL) nr 1093/2010 ja (EL) nr 1095/2010 ning direktiive 2013/36/EL ja (EL) 2019/1937 (ELT L 150, 09.06.2023, lk 40–205), IV lisas nimetatud summast;
+
+- 8) varapõhise tokeni emitendi, välja arvatud krediidiasutuse korral Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1114 artikli 35 lõike 1 punktis a nimetatud summast;
+
+- 9) investeerimisfondide seaduse §-s 453 nimetatud väikefondi valitseja korral õigusakti kohaselt nõutavast kahekordsest minimaalsest aktsia- või osakapitali summast.
 
 (2) Järelevalvetasu mahuosa on summa, mis võrdub:
 
@@ -24,7 +30,15 @@
 
 - 2) investeerimisühingu või välisriigi investeerimisühingu Eesti filiaali korral 0,05 kuni 0,3 protsendiga investeerimisühingu või vastava Eesti filiaali varast;
 
-- 2¹) ühisrahastusteenuse osutaja korral 0,001–0,1 protsendiga teenuseosutaja vahendusel kaasatud summadest;
+- 2¹) ühisrahastusteenuse osutaja ja välisriigi ühisrahastusteenuse osutaja Eesti filiaali korral 0,001–0,1 protsendiga teenuseosutaja vahendusel kaasatud summadest;
+
+- 2²) Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1114 artikli 3 lõike 1 punkti 16 alapunktis c, d, e või g nimetatud teenust osutava krüptovarateenuse osutaja või välisriigi krüptovarateenuse osutaja Eesti filiaali korral 0,005–2 protsendiga krüptovarateenuse osutaja algatatud ja vastuvõetud tehingute kogusummast;
+
+- 2³) Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1114 artikli 3 lõike 1 punkti 16 alapunktis a või i nimetatud teenust osutava krüptovarateenuse osutaja või välisriigi krüptovarateenuse osutaja Eesti filiaali korral 0,005–2 protsendiga klientide jaoks hoitavate vahendite summast;
+
+- 2⁴) Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1114 artikli 3 lõike 1 punkti 16 alapunktis b, f, h või j nimetatud teenust osutava krüptovarateenuse osutaja või välisriigi krüptovarateenuse osutaja Eesti filiaali korral 0,005–2 protsendiga krüptovarateenuse osutaja osutatava teenuse aastasest äritulust;
+
+- 2⁵) varapõhise tokeni emitendi või välisriigi varapõhise tokeni emitendi Eesti filiaali korral 0,005–2 protsendiga emiteeritud krüptovara väärtusest.
 
 - 3) [Kehtetu]
 

@@ -14,4 +14,4 @@
 
 (7) Virtuaalvääringu teenuse pakkuja ja tema välisriigi filiaalid säilitavad dokumente, milles sätestatakse teenuse osutamise lepingu kohased virtuaalvääringu teenuse pakkuja ja kliendi õigused ja kohustused või tingimused, mille alusel kliendile teenust osutatakse, nii kaua, kuni lepinguline või muu virtuaalvääringu teenuse pakkumisega seotud õigussuhe kliendiga kestab, kui käesolevas seaduses või muus õigusaktis ei ole sätestatud pikemat tähtaega.
 
-(8) Rahapesu Andmebürool on õigus nõuda, et pärast virtuaalvääringu teenuse pakkujale antud tegevusloa lõppemist peab ta säilitama andmeid käesoleva paragrahvi lõikes 6 sätestatud viieaastase tähtaja möödumiseni.
+(8) [Kehtetu]

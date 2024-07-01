@@ -2,9 +2,9 @@
 
 (1) Järelevalvetasu koosneb kapitaliosast ja mahuosast.
 
-(2) Investeerimisühing, väärtpaberite keskdepositoorium ja pensioniregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja, kindlustusandja, krediidiasutus, makseasutus, e-raha asutus, krediidiandja, fondivalitseja, määratud väljamaksetega tööandaja pensionifond ja ühisrahastusteenuse osutaja maksavad järelevalvetasu kapitali- ja mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5–8 sätestatud juhtudel. Makseasutus ja e-raha asutus, kelle suhtes kohaldatakse makseasutuste ja e-raha asutuste seaduse § 11 lõigetes 1–3 või § 12 lõikes 1 sätestatud erandit, ning erandi alusel tegutsev aruandlusteenuse osutaja maksavad üksnes järelevalvetasu mahuosa.
+(2) Investeerimisühing, väärtpaberite keskdepositoorium, pensioniregistri pidaja, väärtpaberiarveldussüsteemi korraldaja, reguleeritud väärtpaberituru korraldaja, kindlustusandja, krediidiasutus, makseasutus, e-raha asutus, krediidiandja, fondivalitseja, määratud väljamaksetega tööandja pensionifond, ühisrahastusteenuse osutaja, krüptovarateenuse osutaja ja varapõhise tokeni emitent maksavad järelevalvetasu kapitali- ja mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5–8 sätestatud juhtudel. Makseasutus ja e-raha asutus, kelle suhtes kohaldatakse makseasutuste ja e-raha asutuste seaduse § 11 lõigetes 1–3 või § 12 lõikes 1 sätestatud erandit, ning erandi alusel tegutsev aruandlusteenuse osutaja maksavad üksnes järelevalvetasu mahuosa. Investeerimisfondide seaduse §-s 453 nimetatud väikefondi valitseja maksab üksnes järelevalvetasu kapitaliosa.
 
-(3) Kindlustusmaakler, krediidivahendaja ja välisriigi äriühingu Eesti filiaal, kes tegutseb investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, krediidiandja, krediidivahendaja, makseasutuse, e-raha asutuse või fondivalitseja tegevusalal, välisriigi fondivalitseja, kes valitseb Eestis moodustatud või asutatud eurofonde või alternatiivfonde piiriüleselt, ning atmosfääriõhu kaitse seaduse § 162 lõike 1 alusel enampakkumisel otsepakkumiste esitamiseks luba taotlenud isik maksab üksnes järelevalvetasu mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5–8 sätestatud juhtudel.
+(3) Kindlustusmaakler, krediidivahendaja ja välisriigi äriühingu Eesti filiaal, kes tegutseb investeerimisühingu, kindlustusandja, kindlustusmaakleri, krediidiasutuse, krediidiandja, krediidivahendaja, makseasutuse, e-raha asutuse, fondivalitseja, ühisrahastusteenuse osutaja, krüptovarateenuse osutaja või varapõhise tokeni emitendi tegevusalal, välisriigi fondivalitseja, kes valitseb Eestis moodustatud või asutatud eurofonde või alternatiivfonde piiriüleselt, ning atmosfääriõhu kaitse seaduse § 162 lõike 1 alusel enampakkumisel otsepakkumiste esitamiseks luba taotlenud isik maksab üksnes järelevalvetasu mahuosa, välja arvatud käesoleva seaduse § 43 lõigetes 5–8 sätestatud juhtudel.
 
 (4) Käesoleva paragrahvi lõigetes 2 ja 3 sätestatud järelevalvetasu maksmise kohustus (edaspidi rahastamiskohustus) tekib nendes lõigetes nimetatud isikutel või välisriigi äriühingu Eesti filiaalil vastaval tegevusalal tegutsemiseks õiguse andnud Inspektsiooni otsuse jõustumisest või toimingu sooritamisest arvates.
 
@@ -12,7 +12,7 @@
 
 (6) Rahastamiskohustuse lõppemisel järelevalvetasu ei tagastata.
 
-(7) Järelevalvesubjekt, kes tegutseb mitmel tegevusalal, maksab järelevalvetasu üksnes ühe järelevalvesubjektina.
+(7) Järelevalvesubjekt, kes tegutseb mitmel tegevusalal, maksab järelevalvetasu üksnes ühe järelevalvesubjektina. Kui käesolevas paragrahvis ei ole sätestatud teisiti, maksab järelevalvesubjekt järelevalvetasu selle järelevalvesubjektina või arvestusaluse alusel, millest tulenev järelevalvetasu on suurem.
 
 (8) Käesoleva paragrahvi lõikes 7 sätestatu kohaldamisel rakendatakse järgmisi põhimõtteid:
 

@@ -14,7 +14,7 @@
 
 - 6) Eestis registreeritud ja Finantsinspektsioonilt täiendava tegevusloa saanud krediidiasutuse emiteeritud pandikirjad.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud väärtpaberitele võib registris registreerida teisi aktsiaid, märkimisõigusi, osasid, osakuid ja emiteeritud võlakohustusi ning muid seesuguseid õigusi ja kohustusi, kui seaduses ei ole sätestatud teisiti.
+(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud väärtpaberitele võib registris registreerida teisi aktsiaid, märkimisõigusi, osasid, osakuid, emiteeritud võlakohustusi ja krüptovara ning muid seesuguseid õigusi ja kohustusi, kui seaduses ei ole sätestatud teisiti.
 
 (3) Äriühingu aktsiad või osad võib registris registreerida üksnes aktsia- või osakapitali täies ulatuses.
 
@@ -23,3 +23,7 @@
 - 1) tegemist on väärtpaberitega, mis registreeritakse muu keskdepositooriumi kui registripidaja peetavas registris ja kui sellised väärtpaberid on kauplemisele võetud kauplemiskohas väärtpaberituru seaduse § 3 tähenduses (edaspidi kauplemiskoht);
 
 - 2) tegemist on käesoleva lõike punktis 1 nimetamata väärtpaberitega, mis registreeritakse muu keskdepositooriumi kui registripidaja peetavas registris, kui nimetatud keskdepositoorium on saanud Eestis tegevusloa või õiguse Eestis teenuseid osutada vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 909/2014 artiklile 23.
+
+(5) Krüptovara registreerimisel keskdepositooriumis ei kohaldata käesolevas seaduse 2. ja 3. peatükis väärtpaberite ja väärtpaberikonto ning 5. peatükis kontohaldurite suhtes sätestatut.
+
+(6) Valdkonna eest vastutav minister võib kehtestada määrusega nõuded krüptovara registreerimisele ja sellega tehingute tegemisele keskdepositooriumis.
