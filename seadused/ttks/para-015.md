@@ -1,10 +1,10 @@
-# § 15. Üldarstiabi osutava äriühingu osanik ja aktsionär
+# § 15. Perearstiabi osutava äriühingu osanik ja aktsionär
 
-(1) Üldarstiabi osutava äriühingu osanik või aktsionär võib olla:
+(1) Perearstiabi osutava äriühingu osanik või aktsionär võib olla:
 
 - 1) selle äriühingu kaudu tervishoiuteenuseid osutav perearst;
 
-- 2) kohaliku omavalitsuse üksus või kohaliku omavalitsuse üksused, kui vähemalt ühel nende haldusterritooriumidest asub üldarstiabi osutava äriühingu tegevuskoht.
+- 2) kohaliku omavalitsuse üksus või kohaliku omavalitsuse üksused, kui vähemalt ühel nende haldusterritooriumidest asub perearstiabi osutava äriühingu tegevuskoht.
 
 (2) Kui käesoleva paragrahvi lõike 1 punktis 1 nimetatud osanikult või aktsionärilt on perearsti nimistu ära võetud, peab ta oma osa või aktsia võõrandama perearstile, kes hakkab selle ühingu kaudu tervishoiuteenuseid osutama, või kohaliku omavalitsuse üksusele kolme kuu jooksul nimistu äravõtmisest arvates. Kui osa või aktsiat ei ole kolme kuu jooksul võõrandatud, on äriühing kohustatud osa või aktsia tühistama ja hüvitama perearstile osa või aktsia väärtuse.
 

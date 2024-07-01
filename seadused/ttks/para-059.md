@@ -46,9 +46,9 @@
 
 - 5) annavad hädaolukorra meditsiinijuhile ja Terviseametile tema nõudmisel hädaolukorra lahendamise juhtimiseks vajalikku teavet.
 
-(9) Hädaolukorra ohu korral ja hädaolukorra lahendamisel üldarstiabi osutaja:
+(9) Hädaolukorra ohu korral ja hädaolukorra lahendamisel perearstiabi osutaja:
 
-- 1) korraldab üldarstiabi osutamise ümber käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemete ja käesoleva paragrahvi lõike 4 alusel kehtestatud haldusaktide kohaselt või Terviseameti haldusaktide kohaselt;
+- 1) korraldab perearstiabi osutamise ümber käesoleva paragrahvi lõike 1 alusel kehtestatud valmisoleku tasemete ja käesoleva paragrahvi lõike 4 alusel kehtestatud haldusaktide kohaselt või Terviseameti haldusaktide kohaselt;
 
 - 2) teavitab õigeaegselt oma patsiente tervishoiuteenuste osutamise ümberkorraldusest;
 

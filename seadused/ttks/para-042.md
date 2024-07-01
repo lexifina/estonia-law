@@ -2,7 +2,7 @@
 
 Tegevusluba antakse, kui:
 
-- 1) perearsti nimistu alusel üldarstiabi osutamise ruumid, sisseseade ja aparatuur vastavad käesoleva seaduse alusel perearsti tegevuskohale kehtestatud nõuetele;
+- 1) perearsti nimistu alusel perearstiabi osutamise ruumid, sisseseade ja aparatuur vastavad käesoleva seaduse alusel perearsti tegevuskohale kehtestatud nõuetele;
 
 - 2) eriarstiabi osutamiseks vajalik töötajate koosseis, ruumid, sisseseade ja aparatuur vastavad käesoleva seaduse alusel kehtestatud nõuetele;
 

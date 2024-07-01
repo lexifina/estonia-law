@@ -2,7 +2,7 @@
 
 (1) Nimistu moodustamise õiguse andmiseks viib Tervisekassa läbi avaliku konkursi valdkonna eest vastutava ministri kehtestatud korras.
 
-(1¹) Konkurss viiakse läbi uue nimistu moodustamise õiguse andmiseks või vabanenud nimistule üldarstiabi osutamise korraldamiseks.
+(1¹) Konkurss viiakse läbi uue nimistu moodustamise õiguse andmiseks või vabanenud nimistule perearstiabi osutamise korraldamiseks.
 
 (2) Nimistu moodustamise õiguse taotleja esitab Tervisekassale järgmised dokumendid ja andmed:
 
@@ -12,7 +12,7 @@
 
 - 3) [Kehtetu]
 
-(3) Avaliku konkursi alusel kinnitamata jäänud nimistu olemasolul on nimistuga perearstil õigus ühe aasta jooksul avaliku konkursi lõppemisest arvates konkursiväliselt taotleda Tervisekassalt perearsti nimistusse kantud isikute osalist üleandmist uue nimistuna perearsti kvalifikatsiooniga tervishoiutöötajale, kes on taotluse esitamisele eelneva kuue kuu jooksul osutanud nimistusse kantud isikutele koos perearstiga üldarstiabi (edaspidi nimistu osa üleandmine).
+(3) Avaliku konkursi alusel kinnitamata jäänud nimistu olemasolul on nimistuga perearstil õigus ühe aasta jooksul avaliku konkursi lõppemisest arvates konkursiväliselt taotleda Tervisekassalt perearsti nimistusse kantud isikute osalist üleandmist uue nimistuna perearsti kvalifikatsiooniga tervishoiutöötajale, kes on taotluse esitamisele eelneva kuue kuu jooksul osutanud nimistusse kantud isikutele koos perearstiga perearstiabi (edaspidi nimistu osa üleandmine).
 
 (4) Nimistu osa üleandmisel tuleb lähtuda järgmistest põhimõtetest:
 
@@ -24,9 +24,9 @@
 
 - 4) nimistu osa üleandmist taotleva perearsti nimistus registreeritud isikud on andnud kirjaliku nõusoleku enda kandmiseks uude nimistusse;
 
-- 5) nimistu osa üleandmist taotleva perearsti nimistusse kantud ja uude nimistusse kantavatele isikutele on tagatud katkematu ja nõuetekohane üldarstiabi osutamine.
+- 5) nimistu osa üleandmist taotleva perearsti nimistusse kantud ja uude nimistusse kantavatele isikutele on tagatud katkematu ja nõuetekohane perearstiabi osutamine.
 
-(5) Avaliku konkursi korras täitmata nimistu olemasolul võib nimistuga perearst Tervisekassalt motiveeritult taotleda nimistu osa üleandmist ka käesoleva paragrahvi lõikes 3 sätestamata juhul, kui nimistu osa üleandmise taotlemisel järgitakse käesoleva paragrahvi lõike 4 punktides 2–5 sätestatud põhimõtteid ning nimistu osa üleandmine soodustab taotletavas teeninduspiirkonnas üldarstiabi osutamise üldist kättesaadavust ja korraldust. Taotluse esitamine ei ole lubatud, kui taotluse esitamise ajal toimub avalik konkurss taotluses nimetatud perearsti teeninduspiirkonnas nimistu moodustamise õiguse andmiseks.
+(5) Avaliku konkursi korras täitmata nimistu olemasolul võib nimistuga perearst Tervisekassalt motiveeritult taotleda nimistu osa üleandmist ka käesoleva paragrahvi lõikes 3 sätestamata juhul, kui nimistu osa üleandmise taotlemisel järgitakse käesoleva paragrahvi lõike 4 punktides 2–5 sätestatud põhimõtteid ning nimistu osa üleandmine soodustab taotletavas teeninduspiirkonnas perearstiabi osutamise üldist kättesaadavust ja korraldust. Taotluse esitamine ei ole lubatud, kui taotluse esitamise ajal toimub avalik konkurss taotluses nimetatud perearsti teeninduspiirkonnas nimistu moodustamise õiguse andmiseks.
 
 (6) Nimistu osa üleandmist taotlev perearst esitab Tervisekassale järgmised dokumendid ja andmed:
 
@@ -34,7 +34,7 @@
 
 - 2) uue nimistu kinnitamisel taotletav perearsti teeninduspiirkond;
 
-- 3) meetmete kirjeldus, millega tagatakse nimistu osa üleandmist taotleva perearsti nimistusse kantud ja uude nimistusse kantavatele isikutele katkematu ja nõuetekohane üldarstiabi osutamine;
+- 3) meetmete kirjeldus, millega tagatakse nimistu osa üleandmist taotleva perearsti nimistusse kantud ja uude nimistusse kantavatele isikutele katkematu ja nõuetekohane perearstiabi osutamine;
 
 - 4) perearstiga pärast nimistu osa üleandmist tööle asuvate tervishoiutöötajate nimed ja isikukoodid;
 

@@ -4,7 +4,7 @@
 
 (2) Tervishoiu riigikaitseks valmistumisel on valdkonna eest vastutaval ministril lähtuvalt riigi kaitsetegevuse kavas sätestatust õigus otsustada riigikaitseülesannetega asutuste ja isikute poolt riigikaitseülesannete täitmise korraldus ja ulatus kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal.
 
-(3) Tervishoiu riigikaitseks valmistumisel ja riigikaitseülesannete täitmiseks kehtestab valdkonna eest vastutav minister määrusega kiirabi, statsionaarse eriarstiabi ja üldarstiabi osutajatele:
+(3) Tervishoiu riigikaitseks valmistumisel ja riigikaitseülesannete täitmiseks kehtestab valdkonna eest vastutav minister määrusega kiirabi, statsionaarse eriarstiabi ja perearstiabi osutajatele:
 
 - 1) ülesanded riigikaitseks valmistumisel;
 

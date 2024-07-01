@@ -8,7 +8,7 @@
 
 - 2) nende tervishoiuteenuste loetelu, mille osutamiseks tegevusluba taotletakse;
 
-- 3) tegevusloa taotlemisel tervishoiutöötajate kirjalik nõusolek tegevusluba taotleva tervishoiuteenuse osutaja juurde tööle asumiseks, välja arvatud perearsti nimistu alusel üldarstiabi osutamise loa taotlemise korral;
+- 3) tegevusloa taotlemisel tervishoiutöötajate kirjalik nõusolek tegevusluba taotleva tervishoiuteenuse osutaja juurde tööle asumiseks, välja arvatud perearsti nimistu alusel perearstiabi osutamise loa taotlemise korral;
 
 - 4) kiirabi osutamise loa taotlemisel riigi päästeasutuse poolt selle asutuse asukoht, riigi- ja kohaliku omavalitsuse asutuste riiklikus registris registreerimise number, põhimäärus ja kõrgemalseisva valitsusasutuse nimetus;
 

@@ -2,7 +2,7 @@
 
 (1) Tegevusluba peab olema järgmistel tegevusaladel tegutsemiseks:
 
-- 1) perearsti nimistu alusel üldarstiabi osutamine;
+- 1) perearsti nimistu alusel perearstiabi osutamine;
 
 - 2) kiirabi osutamine;
 
