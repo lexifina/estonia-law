@@ -2,7 +2,7 @@
 
 Tegevusloa duplikaadi väljastamise eest tasutakse riigilõivu lähtuvalt tegevusloa liigist:
 
-- 1) perearsti nimistu alusel üldarstiabi osutamise tegevusloa duplikaadi väljastamise eest – 13 eurot;
+- 1) perearsti nimistu alusel perearstiabi osutamise tegevusloa duplikaadi väljastamise eest – 13 eurot;
 
 - 2) kiirabi osutamise tegevusloa duplikaadi väljastamise eest – 13 eurot;
 

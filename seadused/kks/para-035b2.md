@@ -2,7 +2,7 @@
 
 Kaitseväe struktuuriüksuse koosseisu võib kuuluda meditsiinikeskus, milles osutatakse vähemalt ühte järgmistest meditsiiniteenustest:
 
-- 1) üldarstiabi;
+- 1) perearstiabi;
 
 - 2) Kaitseväe kiirabi;
 
