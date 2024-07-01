@@ -14,6 +14,6 @@
 
 (4) Eestis spordivõistlusel, õppusel või jahil viibiv välismaalane võib soetada laskemoona teda kutsunud isiku või asutuse kirjaliku taotluse alusel antud relva ajutise sisseveo loa esitamisel. Soetatava laskemoona ühekordne kogus ei tohi ületada käesoleva seaduse § 46 lõikes 5 nimetatud kogust.
 
-(5) Välisriigi diplomaatilise või konsulaaresinduse töötaja, kes on välisriigi kodanik, võib soetada, omada ja vallata relva, välja arvatud kumminui, käesoleva seadusega kehtestatud korras Välisministeeriumi taotlusel Politsei- ja Piirivalveameti antud loa alusel tingimusel, et tal on kodakondsusjärgse riigi relvaluba.
+(5) Välisriigi diplomaatilise või konsulaaresinduse töötaja, kes on välisriigi kodanik, võib soetada, omada ja vallata relva, välja arvatud kumminui ja teleskoopnui, käesoleva seadusega kehtestatud korras Välisministeeriumi taotlusel Politsei- ja Piirivalveameti antud loa alusel tingimusel, et tal on kodakondsusjärgse riigi relvaluba.
 
 (6) Välismaalane võib Eestis spordivõistlusel, jahil või ajalooliste sündmuste taasetendamisel kasutada teise isiku nimele käesoleva seadusega kehtestatud korras registreeritud tulirelva ja laskemoona, kui tal on seda liiki tulirelva relvaluba.

@@ -16,6 +16,8 @@
 
 - 7) tagada laevadel turvalisuse nõuete järgimine;
 
+- 7¹) tagada laevadel mereturvatöötajate kasutamise nõuete järgimine;
+
 - 8) tagada lootsiteenuse nõuetekohasus.
 
 (2) Riikliku järelevalve objekt on:
@@ -43,6 +45,8 @@
 - 11) isiku tegevus loakohustusega ja teavitamiskohustusega tegevusaladel;
 
 - 12) laeva vastavus turvalisuse nõuetele;
+
+- 12¹) mereturvatöötajate kasutamise nõuetele vastavus;
 
 - 13) reederi ning laeva, sadama ja sadamarajatise turvaülema väljaõppe korraldamine;
 

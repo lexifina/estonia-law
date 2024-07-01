@@ -2,7 +2,7 @@
 
 (1) Juriidiline isik võib soetada, omada või vallata relvi järgmisel otstarbel:
 
-- 1) sisevalveks;
+- 1) siseturvamiseks;
 
 - 2) vastava spordiala või jahindusega tegelemiseks;
 
@@ -12,7 +12,7 @@
 
 - 4) kollektsioneerimiseks;
 
-- 5) turvateenuse osutamiseks;
+- 5) turvategevuse seaduse alusel turvamiseks;
 
 - 6) tegevusloaga lubatud relvade müügiks, valmistamiseks, hoidmiseks, ümbertegemiseks või parandamiseks;
 
@@ -22,7 +22,7 @@
 
 (2) Käesoleva seadusega juriidilisele isikule antud õigused ja temale pandud kohustused laienevad füüsilisest isikust ettevõtjale ning riigi- ja kohaliku omavalitsuse asutusele.
 
-(3) Turvateenuse osutamiseks või sisevalveks võib soetada ja omada järgmisi relvi:
+(3) Turvategevuse seaduse alusel turvamiseks või siseturvamiseks võib soetada ja omada järgmisi relvi:
 
 - 1) sileraudne püss;
 
@@ -32,13 +32,19 @@
 
 - 4) revolver;
 
+- 4¹) gaasipihusti;
+
 - 5) gaasipüstol;
 
 - 6) gaasirevolver;
 
-- 7) kumminui.
+- 7) kumminui;
 
-(4) Turvateenuse osutamiseks ja sisevalveks lubatud relvade kogused liikide järgi määrab kindlaks Politsei- ja Piirivalveamet taotluse alusel, arvestades valvatavate ja kaitstavate objektide iseloomu ning ohustatuse astet ning tulirelvade hoiutingimusi. Turvateenuse osutamiseks ja sisevalveks ettenähtud tulirelvade ja gaasirelvade arv kokku ning kumminuiade arv võib olla 10% suurem objekte vahetult valvavate või kaitsvate töötajate arvust.
+- 8) teleskoopnui.
+
+(4) Turvategevuse seaduse alusel turvamiseks ja siseturvamiseks ei tohi turvaettevõtja ja siseturvakorraldaja tulirelvade, gaasipüstolite ja gaasirevolvrite arv ületada turvatöötajate ja turvajuhtide või siseturvatöötajate ja siseturvajuhtide arvu üle 10%, kui vastavate töötajate arv on vähemalt kümme. Kuni üheksa turvatöötaja ja turvajuhi või siseturvatöötaja ja siseturvajuhi korral võib turvaettevõtjal või siseturvakorraldajal olla lisaks üks käesolevas lõikes nimetatud relvaliik.
+
+(4¹) Turvategevuse seaduse alusel turvamiseks ja siseturvamiseks ei tohi turvaettevõtja ja siseturvakorraldaja teleskoopnuiade arv ületada turvatöötajate ja turvajuhtide või siseturvatöötajate ja siseturvajuhtide arvu kolmveerandi võrra.
 
 (5) Laskmisega seotud spordialaga tegelemiseks võib omada või vallata mitte üle 200 sporditulirelva, pneumorelva ja ammu.
 

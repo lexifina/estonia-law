@@ -20,12 +20,12 @@
 
 - 6) relva kandma hakkavate, käesoleva seaduse § 51 lõikes 1 kehtestatud nõudele vastavate töötajate nimekirja, milles on näidatud nende ees- ja perekonnanimi, isikukood ja elukoht;
 
-- 7) valvatavate objektide nimekirja, milles on näidatud nende aadressid, kontaktisikud ja telefoninumbrid, kui relva taotletakse turvateenuse osutamiseks või sisevalveks;
+- 7) turvaobjektide nimekirja, milles on näidatud nende aadressid, kontaktisikud ja telefoninumbrid, kui relva taotletakse turvategevuse seaduse alusel turvamiseks või siseturvamiseks;
 
 - 8) relvade hoiukoha ja -tingimuste kirjelduse.
 
 - 9) [Kehtetu]
 
-(2¹) Kui relvaluba või soetamisluba taotletakse turvateenuse osutamiseks Eesti riigilippu kandval ja Eesti kohtu juures asuvasse laevakinnistusraamatusse kantud laeval, peab taotleja esitama käesoleva paragrahvi lõike 2 punktis 7 sätestatu asemel valvatava laeva nime, laeva registrinumbri, laeva omaniku nime, laeva omaniku isiku- või registrikoodi, kontaktisiku nime ja telefoninumbri ning laeva kapteni nime ja telefoninumbri.
+(2¹) Kui relvaluba või soetamisluba taotletakse turvategevuse seaduse alusel turvamiseks Eesti riigilippu kandval laeval, peab taotleja esitama käesoleva paragrahvi lõike 2 punktis 7 sätestatu asemel valvatava laeva nime, laeva registrinumbri, laeva omaniku nime, laeva omaniku isiku- või registrikoodi, kontaktisiku nime ja telefoninumbri ning laeva kapteni nime ja telefoninumbri.
 
 (3) Enne soetamisloa või relvaloa taotlemist peab taotleja tasuma riigilõivu

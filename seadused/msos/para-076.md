@@ -10,7 +10,7 @@
 
 (1⁴) Riiklikku järelevalvet mereõppeasutuse väljaõppe vastavuse üle käesoleva seaduse ning meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni nõuetele teostab Transpordiamet.
 
-(2) Transpordiameti pädevuses on riiklik järelevalve laevade tehnilise seisukorra, ohutuse ja turvalisuse üle, deklareeritud sügavuste, navigatsioonimärgistuse ja muude rajatiste navigatsiooniteabele vastavuse üle, Transpordiametilt tegevusloa saanud ettevõtja tegevuse üle kõigil loakohustusega tegevusaladel ning lootsiteenuse nõuetele vastavuse üle. Transpordiameti, politseiasutuse, Kaitseväe ning muu seaduses sätestatud järelevalveasutuse järelevalveametniku pädevuses on riiklik järelevalve väikelaevade, alla 12-meetrise kogupikkusega laevade ja jettide üle.
+(2) Transpordiameti pädevuses on riiklik järelevalve laevade tehnilise seisukorra, ohutuse ja turvalisuse üle, mereturvatöötajate kasutamise üle, deklareeritud sügavuste, navigatsioonimärgistuse ja muude rajatiste navigatsiooniteabele vastavuse üle, Transpordiametilt tegevusloa saanud ettevõtja tegevuse üle kõigil loakohustusega tegevusaladel ning lootsiteenuse nõuetele vastavuse üle. Transpordiameti, politseiasutuse, Kaitseväe ning muu seaduses sätestatud järelevalveasutuse järelevalveametniku pädevuses on riiklik järelevalve väikelaevade, alla 12-meetrise kogupikkusega laevade ja jettide üle.
 
 (2¹) [Kehtetu]
 

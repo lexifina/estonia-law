@@ -92,6 +92,8 @@ Käesoleva seaduse tähenduses on:
 
 - 39) turvaintsident – vahejuhtum, tegu või asjaolu, mis võib ohustada laeva või laeva ja sadama vahelise liidese või sadama ja sadamarajatise turvalisust;
 
+- 39¹) relvastatud mereturvatöötaja (edaspidi mereturvatöötaja) – laevakaitset osutava ettevõtja töötaja, kes valvab ja kaitseb kõrgendatud ohu piirkonnas väljastpoolt laeva tulevate rünnete eest laeva, sellel viibivaid laevapere liikmeid ja reisijaid ning laeva pardal olevat vara;
+
 - 40) Eesti mereala – Eesti sisemeri, territoriaalmeri ja majandusvöönd;
 
 - 41) kalalaev – laev, mis on seadistatud või mida kasutatakse kala või muu elusvaru kaubanduslikuks püügiks;

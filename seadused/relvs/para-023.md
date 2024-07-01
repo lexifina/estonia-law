@@ -2,7 +2,7 @@
 
 (1) Relva ja laskemoona tüübikinnituse (edaspidi tüübikinnitus) käigus tehakse kindlaks relva- või padrunimudeli või tulirelva olulise osa tsiviilkäibesse lubatavus ja määratakse kasutusvaldkond, lähtudes käesoleva seaduse §-dest 3 ja 25.
 
-(2) Tulirelva olulisele osale tehakse tüübikinnitus koos relvamudeliga, mille külge paigaldamiseks on osa ette nähtud. Tüübikinnitusele ei kuulu relvade ja padrunite modifikatsioonid, kumminuiad ega piiramata tsiviilkäibega relvad.
+(2) Tulirelva olulisele osale tehakse tüübikinnitus koos relvamudeliga, mille külge paigaldamiseks on osa ette nähtud. Tüübikinnitusele ei kuulu relvade ja padrunite modifikatsioonid, kumminuiad, teleskoopnuiad ega piiramata tsiviilkäibega relvad.
 
 (3) Relv loetakse relvamudeliks siis, kui:
 

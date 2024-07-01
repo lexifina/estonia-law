@@ -30,7 +30,9 @@
 
 - 10) ametirelvale ja selle laskemoonale, mida kannab relvastatud pardasaatja või teise riigi pädeva asutuse või Euroopa Liidu ameti ametnik, kes on kaasatud politsei või tolli tegevusse välislepingu või Euroopa Liidu õigusakti alusel, välja arvatud käesoleva seaduse §-s 3¹ sätestatud juhul;
 
-- 11) riigi omandis ja riikliku ekspertiisiasutuse valduses olevale relvale ja laskemoonale, mida riiklik ekspertiisiasutus kasutab ekspertiiside tegemiseks, välja arvatud käesoleva seaduse §-s 10¹ sätestatud juhul.
+- 11) riigi omandis ja riikliku ekspertiisiasutuse valduses olevale relvale ja laskemoonale, mida riiklik ekspertiisiasutus kasutab ekspertiiside tegemiseks, välja arvatud käesoleva seaduse §-s 10¹ sätestatud juhul;
+
+- 12) Eesti riigilippu kandval laeval relvastatud laevakaitset osutava ettevõtja teenistus- ja tsiviilrelvade registris registreerimata relvade, nende oluliste osade, lisaseadmete ja laskemoona käitlemisele, välja arvatud käesoleva seaduse 2., 12³., 13. ja 13¹. peatükk.
 
 (2) [Kehtetu]
 
