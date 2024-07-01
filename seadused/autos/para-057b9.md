@@ -16,6 +16,6 @@
 
 (5) Platvormipakkuja peab käesoleva paragrahvi 3. lõike punktides 2 ja 3 nimetatud nõuete täitmisel võtma meetmeid selleks, et võimaldada kasutajatel õiguste objektide õiguspärast üldsusele edastamist või üldsusele kättesaadavaks tegemist, sealhulgas käesoleva seaduse IV peatükis sätestatud vaba kasutuse juhu alusel, lähtudes muu hulgas majandus- ja kutsetegevuse valdkonna standardist.
 
-(6) Kui platvormipakkuja paneb toime õiguste objekti loata üldsusele edastamise või üldsusele kättesaadavaks tegemise käesoleva paragrahvi 1. lõikes kirjeldatud viisil, ei kohaldata sellise tegevuse korral infoühiskonna teenuse seaduse § 10 1. lõikes sätestatud vastutuse piirangut.
+(6) Kui platvormipakkuja edastab õiguste objekti loata üldsusele või teeb selle üldsusele kättesaadavaks käesoleva paragrahvi 1. lõikes kirjeldatud viisil, ei kohaldata sellise tegevuse korral Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2065, mis käsitleb digiteenuste ühtset turgu ja millega muudetakse direktiivi 2000/31/EÜ (digiteenuste määrus) (ELT L 277, 27.10.2022, lk 1–102), artikli 6 lõikes 1 sätestatud vastutuse piirangut.
 
-(7) Käesoleva paragrahvi 3. lõikes kirjeldatud nõuete täitmisel ei kohaldata platvormipakkuja suhtes infoühiskonna teenuse seaduse § 11 1. lõikes sätestatut, võttes samal ajal arvesse, et käesoleva paragrahvi 3. lõikes kirjeldatud nõuete täitmisel ei ole platvormipakkujal üldist jälgimiskohustust.
+(7) [Kehtetu]

@@ -158,4 +158,6 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 63) Terviseametile kindlustusandja esindaja andmete kontrollimiseks, kui tervishoiuteenuse osutaja kohustusliku vastutuskindlustuse seaduse alusel on vastutuskindlustuslepingu andmed esitanud kindlustusandja;
 
-- 64) Tarbijakaitse ja Tehnilise Järelevalve Ametile ja välisinvesteeringukomisjonile välisinvesteeringu usaldusväärsuse hindamise seaduses sätestatud ülesannete täitmiseks.
+- 64) Tarbijakaitse ja Tehnilise Järelevalve Ametile ja välisinvesteeringukomisjonile välisinvesteeringu usaldusväärsuse hindamise seaduses sätestatud ülesannete täitmiseks;
+
+- 65) Tarbijakaitse ja Tehnilise Järelevalve Ametile Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2065, mis käsitleb digiteenuste ühtset turgu ja millega muudetakse direktiivi 2000/31/EÜ (digiteenuste määrus) (ELT L 277, 27.10.2022, lk 1–102), artikli 52 lõikes 4 sätestatud sunniraha määramiseks.
