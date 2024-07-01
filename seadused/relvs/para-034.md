@@ -26,7 +26,7 @@
 
 - 3) laskespordiklubi kinnitusel on piiratud käibega padrunisalvega sporditulirelv vajalik tema harrastatava laskespordiala jaoks.
 
-(1⁵) Riigikaitses osalev isik, kes taotleb relvaluba ning soovib soetada, omada ja vallata käesoleva seaduse § 28 lõike 1 punktides 1–3 sätestatud otstarbega relval piiratud käibega padrunisalve, peab lisaks käesoleva paragrahvi lõikes 1 nimetatule esitama Politsei- ja Piirivalveametile:
+(1⁵) Riigikaitses osalev isik, kes taotleb relvaluba ning soovib soetatava relvaga osaleda riigikaitses või soovib soetada, omada ja vallata käesoleva seaduse § 28 lõike 1 punktides 1–3 sätestatud otstarbega relval piiratud käibega padrunisalve, peab lisaks käesoleva paragrahvi lõikes 1 nimetatule esitama Politsei- ja Piirivalveametile:
 
 - 1) Kaitseväe ametitõendi või Kaitseliidu liikmetõendi;
 
@@ -56,7 +56,7 @@
 
 - 9) loa kehtivuse lõppkuupäev.
 
-(2²) Riigikaitses osaleva isiku relvaloale kantud relva andmetele tehakse märge piiratud käibega padrunisalve soetamise, omamise ja valdamise õiguse kohta.
+(2²) Riigikaitses osaleva isiku relvaloale kantud relva andmetele tehakse märge riigikaitses osalemise või piiratud käibega padrunisalve soetamise, omamise ja valdamise õiguse kohta.
 
 (3) Füüsilisele isikule kuuluva relva kohta võidakse väljastada mitu relvaluba. Relvaluba, mis on väljastatud füüsilisele isikule, kes ei ole relva omanik, nimetatakse paralleelrelvaloaks.
 

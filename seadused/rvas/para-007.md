@@ -21,3 +21,5 @@
 - 2) kohaliku omavalitsuse riigivapiga pitseril;
 
 - 3) vandetõlkidel ja vandeadvokaatidel.
+
+(4) Kaitseliit kasutab väikest riigivappi enda embleemi osana.
