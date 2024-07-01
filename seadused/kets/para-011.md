@@ -24,15 +24,15 @@
 
 (4) Kalapüügiõiguse tasu piirmäärad on:
 
-- 1) kutselise kalapüügi korral kuni neli protsenti tasu kehtestamise aastale eelnenud aastal püügivahendiga või püügipäeval püügipiirkonnas keskmiselt väljapüütud kalakoguse või püütud isendite harilikust väärtusest, kuid mitte vähem kui 0,95 eurot, välja arvatud käesoleva paragrahvi lõigetes 5 ja 6 sätestatud juhtudel või kui püügiõiguse tasu on kehtestatud rahvusvahelise lepinguga või püügiõiguse tasu silmutorbiku kohta, mis ei või olla vähem kui 0,60 eurot. Püügiõiguse tasu ühe isendi kohta võib olla vähem kui 0,95 eurot;
+- 1) kutselise kalapüügi korral kuni neli protsenti tasu kehtestamise aastale eelnenud aastal püügivahendiga või püügipäeval püügipiirkonnas keskmiselt väljapüütud kalakoguse või püütud isendite harilikust väärtusest, kuid mitte vähem kui 10 eurot, välja arvatud käesoleva paragrahvi lõigetes 5 ja 6 sätestatud juhtudel või kui püügiõiguse tasu on kehtestatud rahvusvahelise lepinguga või püügiõiguse tasu silmutorbiku kohta, mis ei või olla väiksem kui 1,2 eurot. Püügiõiguse tasu ühe isendi kohta võib olla väiksem kui 1 euro;
 
-- 2) aastas ühe püügipäeva eest 63,90 kuni 320 eurot, väljapüütava kala ühe tonni eest 1,25 kuni 63,90 eurot, püügivahendi eest 0,95 kuni 128 eurot, välja arvatud silmutorbiku eest, mille püügiõiguse tasu võib olla 0,60 kuni 1,55 eurot, ja isendi eest 0,30 kuni 0,95 eurot. Püügiõiguse tasu püügivahendi eest, millega püütakse angerjat, on kuni 639 eurot aastas. Püügiõiguse tasu Peipsi järvel kasutatava põhjanooda eest on 1278 kuni 2556 eurot aastas;
+- 2) aastas ühe püügipäeva eest 126 kuni 320 eurot, väljapüütava kala ühe tonni eest 2,5 kuni 120 eurot, püügivahendi eest 10 kuni 500 eurot, välja arvatud silmutorbiku eest, mille püügiõiguse tasu võib olla 1,2 kuni 3 eurot, ja isendi eest 0,6 kuni 10 eurot. Püügiõiguse tasu püügivahendi eest, millega püütakse angerjat, on kuni 1000 eurot aastas. Püügiõiguse tasu Peipsi järvel kasutatava põhjanooda eest on 1300 kuni 5000 eurot aastas;
 
-- 3) eripüügi korral isendi või kilogrammi kohta 0,06 kuni 6,35 eurot;
+- 3) eripüügi korral isendi või kilogrammi kohta 0,12 kuni 10 eurot;
 
-- 4) harrastuskalapüügi korral 0,03 kuni 12,75 eurot ööpäevas. Harrastuskalapüügi korral vähinata või vähimõrraga 0,95 kuni 12,75 eurot ühe püügivahendi kohta ööpäevas.
+- 4) harrastuskalapüügi korral 0,06 kuni 13 eurot ööpäevas. Harrastuskalapüügi korral vähinata või vähimõrraga 2 kuni 13 eurot ühe püügivahendi kohta ööpäevas.
 
-(5) Siseveekogudel, kus riik teeb kulutusi angerjavaru taastootmiseks, määratakse püügiõiguse tasu püügivahendi kohta, millega angerjat püütakse, võttes arvesse kõik kulutused, mis nendel veekogudel eelnenud seitsmenda kuni kaheteistkümnenda kalendriaasta kestel angerja taastootmiseks on tehtud. Selleks jagatakse 30–50 protsenti nimetatud ajavahemikul angerja taastootmiseks tehtud keskmistest kulutustest sel aastal kasutada lubatud nende püügivahendite arvuga, mille kohta tasu kehtestatakse.
+(5) Siseveekogudel, kus riik teeb kulutusi angerjavaru taastootmiseks, määratakse püügiõiguse tasu püügivahendi kohta, millega angerjat püütakse, võttes arvesse kõik kulutused, mis nendel veekogudel eelnenud seitsmenda kuni kaheteistkümnenda kalendriaasta kestel angerja taastootmiseks on tehtud. Selleks jagatakse 60–100 protsenti nimetatud ajavahemikul angerja taastootmiseks tehtud keskmistest kulutustest sel aastal kasutada lubatud nende püügivahendite arvuga, mille kohta tasu kehtestatakse.
 
 (6) Püügikoormuse reguleerimiseks võib teadusasutuse ettepanekul kehtestada käesoleva paragrahvi lõikes 4 sätestatust kõrgema püügiõiguse tasu isendi kohta või püügivahendi kohta, millega püütakse kalaliiki, mille varu olukord on halb. Kõrgem püügiõiguse tasu ei tohi olla suurem kui 60 protsenti tasu kehtestamise aastale eelnenud aastal püügivahendiga või püügipäeval püügipiirkonnas keskmiselt väljapüütud kalakoguse või püütud isendite harilikust väärtusest.
 

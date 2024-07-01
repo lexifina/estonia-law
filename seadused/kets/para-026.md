@@ -2,9 +2,9 @@
 
 (1) Saasteainete väljutamisel välisõhku paiksest heiteallikast ilma loata kõrgendatakse käesoleva seaduse § 19 lõikes 1 sätestatud saastetasumäärasid:
 
-- 1) 10 korda käesoleva seaduse § 19 lõike 1 punktides 2 ja 3 nimetatud saasteainete puhul;
+- 1) 10 korda käesoleva seaduse § 19 lõike 1 punktides 4 ja 10 nimetatud saasteainete puhul;
 
-- 2) 20 korda käesoleva seaduse § 19 lõike 1 punktides 1 ja 4–6 nimetatud saasteainete puhul;
+- 2) 20 korda käesoleva seaduse § 19 lõike 1 punktides 1–3, 5, 6, 8, 9 ja 11 nimetatud saasteainete puhul;
 
 - 3) 200 korda käesoleva seaduse § 19 lõike 1 punktis 7 nimetatud saasteainete puhul.
 
@@ -16,8 +16,8 @@
 
 (3) Jäätmete kõrvaldamisel ilma keskkonnaloata, sealhulgas kõrvaldatud jäätmeliigi puudumisel keskkonnaloalt, kõrgendatakse käesoleva seaduse § 21 lõikes 1 sätestatud saastetasumäärasid:
 
-- 1) 10 korda käesoleva seaduse § 21 lõike 1 punktides 1, 3 ja 4 nimetatud jäätmete puhul;
+- 1) 10 korda käesoleva seaduse § 21 lõike 1 punktides 1, 2, 4 ja 5 nimetatud jäätmete puhul;
 
 - 2) [Kehtetu]
 
-- 3) 1000 korda käesoleva seaduse § 21 lõike 1 punktis 2 nimetatud jäätmete puhul.
+- 3) 1000 korda käesoleva seaduse § 21 lõike 1 punktis 3 nimetatud jäätmete puhul.

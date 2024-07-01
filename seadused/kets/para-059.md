@@ -14,8 +14,10 @@
 
 - 3) projekti kooskõla keskkonnaalaste ja keskkonnakaitsega seotud tegevus- ja arengukavadega.
 
+(3¹) Käesoleva seaduse § 56 lõikes 1² sätestatud toetuse saamiseks peab projekt lisaks käesoleva paragrahvi lõikes 3 sätestatule aitama kaasa § 56 lõikes 1² sätestatud eesmärkide saavutamisele.
+
 (4) Keskkonnakaitse valdkonna projekti rahastamise taotluse kohta esitatavad nõuded, taotluste hindamise tingimused, korra ja kriteeriumid, toetatavad tegevused, otsuse tegemise, selle täitmise üle kontrolli teostamise ning aruandluse korra kehtestab valdkonna eest vastutav minister määrusega. Taotluste hindamise kriteeriumide puhul lähtutakse käesoleva paragrahvi lõikes 3 sätestatust, arvestades valdkonna iseärasusi.
 
-(5) Rahastamiseks esitatud taotlus jäetakse rahuldamata, kui taotlus või taotleja ei vasta käesoleva paragrahvi lõikes 3 sätestatud alustele või lõike 4 alusel kehtestatud nõuetele või kriteeriumidele.
+(5) Rahastamiseks esitatud taotlus jäetakse rahuldamata, kui taotlus või taotleja ei vasta käesoleva paragrahvi lõigetes 3 ja 3¹ sätestatud alustele või lõike 4 alusel kehtestatud nõuetele või kriteeriumidele.
 
 (6) Toetus jäetakse välja maksmata või välja makstud toetus nõutakse osaliselt või täielikult tagasi, kui toetuse saaja on rikkunud toetuse kasutamise tingimusi.

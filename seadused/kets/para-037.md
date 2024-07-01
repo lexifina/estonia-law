@@ -20,13 +20,15 @@
 
 (5²) Käesoleva seaduse § 34¹ lõikes 1 sätestatud alusel väljastatud keskkonnatasu teate kohaselt tasumisele kuuluv summa tasutakse selles näidatud tähtpäevaks Maksu- ja Tolliameti arvelduskontole.
 
+(5³) Raadamisõiguse tasu makstakse enne raadamiseks esitatud metsateatise registreerimist metsaregistris.
+
 (6) [Kehtetu]
 
 (7) [Kehtetu]
 
 (8) [Kehtetu]
 
-(9) Käesoleva paragrahvi lõigetes 4 ja 5 nimetatud keskkonnatasud makstakse sendi täpsusega arvelduskontole, mille keskkonnaloa andja on maksjale teatavaks teinud.
+(9) Käesoleva paragrahvi lõigetes 4, 5 ja 5³ nimetatud keskkonnatasu makstakse sendi täpsusega arvelduskontole, mille keskkonnaloa andja on maksjale teatavaks teinud.
 
 (10) [Kehtetu]
 

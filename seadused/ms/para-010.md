@@ -12,9 +12,15 @@
 
 - 5) meetmeid erametsas metsaomanikust sõltumatult tekkida võivate metsakahjustuste ärahoidmiseks ja nende leviku tõkestamiseks;
 
-- 6) erametsaomanike metsa inventeerimist.
+- 6) erametsaomanike metsa inventeerimist;
+
+- 7) elurikkuse ja kliimaeesmärke täitvat metsastamist, kahjustatud ja süsinikurikaste ökosüsteemide taastamist, looduslähedasema metsamajandamise praktikate rakendamist struktuurselt ja liigiliselt mitmekesiste, süsinikuvaru säilitavate ning kliimamuutustele vastupidavate majandusmetsade kujundamiseks, kuivendusmõju leevendamise võtete rakendamist ning tegevusi turvasmuldadelt lähtuva heite vähendamiseks.
+
+(1¹) Metsastamine käesoleva seaduse tähenduses on mittemetsamaale elurikkuse ja kliima eesmärke arvestav uue metsa rajamine, et osaliselt korvata metsamaa raadamise tõttu kahanenud süsinikuvaru ja -sidumine.
 
 (2) Toetust võib saada erametsaomanik, metsaühistu või konsulent, sealhulgas eelistatakse toetuse saajana väiksema metsaomandiga erametsaomanikku.
+
+(2¹) Käesoleva paragrahvi lõike 1 punktis 7 nimetatud toetust võib saada maaomanik, kes vastab käesoleva paragrahvi lõike 11 alusel kehtestatud nõuetele.
 
 (3) [Kehtetu]
 

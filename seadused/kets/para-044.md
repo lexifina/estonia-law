@@ -1,6 +1,6 @@
 # § 44. Tagastatav keskkonnatasu
 
-Tasutud keskkonnatasu tagastatakse osaliselt või täielikult, kui:
+(1) Tasutud keskkonnatasu tagastatakse osaliselt või täielikult, kui:
 
 - 1) see on tasutud ettenähtust suuremas summas;
 
@@ -11,3 +11,9 @@ Tasutud keskkonnatasu tagastatakse osaliselt või täielikult, kui:
 - 4) [Kehtetu]
 
 - 5) keskkonnatasu on tasunud füüsilisest isikust ettevõtja, äriühing või asutus, kes on keskkonnatasu tasumist nõudva tegevuse lõpetanud enne keskkonnatasuga seotud õiguste lõppemist, ja tegevuse lõpetamise kohta on tehtud vastavasisulised märked äriregistris või muudatused põhikirjas.
+
+(2) Raadamisõiguse tasu tagastamisele ei kohaldata käesoleva paragrahvi lõike 1 punktides 2, 3 ja 5 sätestatut.
+
+(3) Tasutud raadamisõiguse tasu tagastatakse osaliselt või täielikult, kui raadamiseks esitatud metsateatise registreerimisest on möödunud metsaseaduse § 41 lõikes 13 sätestatud tähtaeg või metsateatis on tunnistatud kehtetuks ja isik ei ole raadamisega alustanud või on raadanud metsateatisega lubatust väiksema pindala.
+
+(4) Käesoleva paragrahvi lõikes 3 sätestatud juhul tagastatakse raadamisõiguse tasu raadamata jäänud osa eest.

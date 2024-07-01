@@ -13,3 +13,5 @@
 - 4) muu õigusaktidest tuleneva kehtiva projekti, hoolduskava või dokumendi alusel, mis on aluseks maa kasutamiseks muul otstarbel kui metsa majandamiseks.
 
 (3) [Kehtetu]
+
+(4) Käesoleva paragrahvi lõike 2 punkti 4 alusel kavandatud raadamise eest tasutakse raadamisõiguse tasu keskkonnatasude seaduse ja selle alusel kehtestatud õigusaktide kohaselt.

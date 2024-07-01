@@ -16,6 +16,8 @@
 
 (5) [Kehtetu]
 
+(5¹) Raadamisõiguse tasu arvutatakse raadamiseks esitatud metsateatise alusel ja raadatava metsamaa pindala järgi.
+
 (6) Saastetasu arvutatakse atmosfääriõhu kaitse seaduse, veeseaduse ja jäätmeseaduse kohaselt saasteainete välisõhku, veekogusse, põhjavette või pinnasesse väljutamise või kõrvaldatud jäätmete mõõdetud või arvutatud koguste järgi.
 
 (6¹) Saastetasu arvutus esitatakse:

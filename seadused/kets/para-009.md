@@ -18,7 +18,7 @@
 
 - 6) lubjakivi – 0,83 ja 5,11 eurot kuupmeetri eest;
 
-- 7) põlevkivi – 0,275 ja 10 eurot tonni eest;
+- 7) põlevkivi – 0,275 ja 13 eurot tonni eest;
 
 - 8) savi – 0,51 ja 1,91 eurot kuupmeetri eest;
 
