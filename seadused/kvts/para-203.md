@@ -27,3 +27,5 @@
 (2) Lisaks käesoleva paragrahvi lõikes 1 nimetatule loetakse käesoleva seaduse §-des 193–196, 198 ja 200 sätestatud teenistusalasele tagatisele õiguse tekkimist välistavaks asjaoluks, kui terviseseisundi hindamisega tuvastatakse meditsiinilise seose puudumine teenistusülesannete täitmise ja tervisekahjustuse tekkimise vahel või kui asendusteenistuja ja reservasendusteenistuja puhul ei ole töötervishoiu ja tööohutuse seaduse alusel tehtud uurimisega tuvastatud tervisekahjustuse tekkimine tööõnnetuse või kutsehaiguse tagajärjel.
 
 (3) Käesolevas peatükis sätestatut ei kohaldata, kui teenistusülesande täitmise ajal kaitseväelasele, asendusteenistujale või reservasendusteenistujale vaktsineerimise tagajärjel tekkinud kahju kuulub hüvitamisele ravimiseaduse alusel.
+
+(4) Käesolevas peatükis sätestatut ei kohaldata, kui teenistusülesande täitmise ajal kaitseväelasele, asendusteenistujale või reservasendusteenistujale tervishoiuteenuse osutamise käigus tekkinud kahju kuulub hüvitamisele tervishoiuteenuse osutaja kohustusliku vastutuskindlustuse seaduse alusel.
