@@ -24,7 +24,9 @@
 
 - 9) [Kehtetu]
 
-- 10) tuuleelektrijaama ehitamise alustamise teatis ja kasutusluba.
+- 10) tuuleelektrijaama ehitamise alustamise teatis ja kasutusluba;
+
+- 11) raadamiseks esitatud metsateatis.
 
 (3) Keskkonnatasu maksmise kohustus ei laiene isikule, kelle keskkonnakasutuse ulatus ei nõua keskkonnaloa olemasolu, kui käesolevas seaduses ei ole sätestatud teisiti.
 

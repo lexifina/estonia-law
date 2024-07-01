@@ -118,7 +118,7 @@
 
 - 1) käesoleva paragrahvi lõike 1 punktides 2–25 ning lõigetes 4, 5 ja 6¹ nimetatud tasu ületav osa;
 
-- 2) kalapüügiõiguse tasu ja jahipidamisõiguse tasu;
+- 2) kalapüügiõiguse tasu, jahipidamisõiguse tasu ja raadamisõiguse tasu;
 
 - 3) saastetasu, välja arvatud käesoleva paragrahvi lõikes 6¹ nimetatud tasu.
 

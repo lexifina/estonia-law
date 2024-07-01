@@ -4,16 +4,22 @@ Saastetasu rakendatakse, kui välisõhku heidetakse paiksest heiteallikast:
 
 - 1) vääveldioksiidi (SO2) või muid anorgaanilisi väävliühendeid;
 
-- 2) süsinikoksiidi (CO);
+- 2) lämmastikoksiidi (NOx) või muid anorgaanilisi lämmastikuühendeid;
 
-- 3) süsinikdioksiidi (CO2);
+- 3) ammoniaaki (NH3);
 
-- 4) osakesi;
+- 4) peenosakesi (PM10);
 
-- 5) lämmastikoksiide või muid anorgaanilisi lämmastikuühendeid;
+- 5) lenduvaid orgaanilisi ühendeid, millele on atmosfääriõhu kaitse seaduse § 47 lõigete 1 ja 2 alusel kehtestatud eraldi õhukvaliteedi piir- või sihtväärtused, sealhulgas ksüleenide (kõik isomeerid) ja aromaatsete süsivesinike rühmad;
 
-- 6) lenduvaid orgaanilisi ühendeid, välja arvatud metaani;
+- 6) lenduvaid orgaanilisi ühendeid summaarselt, välja arvatud käesoleva paragrahvi punktis 5 nimetatud ühendeid ja metaani (CH4);
 
-- 7) merkaptaane;
+- 7) raskmetalle ja nende ühendeid;
 
-- 8) raskmetalle või nende ühendeid.
+- 8) merkaptaane;
+
+- 9) vesiniksulfiidi (H2S);
+
+- 10) süsinikoksiidi (CO);
+
+- 11) süsinikdioksiidi (CO2).
