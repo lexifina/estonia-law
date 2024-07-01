@@ -12,6 +12,8 @@
 
 - 1) Eesti Kaitsevägi raadiosagedusplaanis Kaitseväele kasutamiseks ette nähtud sagedusalas raadiosageduskanali kasutamisega seotud toimingute tegemisel;
 
+- 1¹) Kliimaministeeriumi haldusala asutus tema pädevuses oleva ülesande täitmiseks vajalike sageduslubadega seotud toimingute tegemisel;
+
 - 2) Siseministeeriumi haldusala asutus tema pädevuses oleva ülesande täitmiseks vajalike sageduslubadega seotud toimingute tegemisel;
 
 - 3) veesõiduki raadioloa omanik veesõidukile paigaldatud meresõiduohutuse seaduse kohase laevade ohutusvarustuse hulka kuuluva raadioseadme raadioloale kandmisel;
