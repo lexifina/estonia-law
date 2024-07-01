@@ -1,22 +1,22 @@
-# § 26⁷. Strateegilise gaasivaru haldamise kulud
+# § 26⁷. Strateegilise gaasivaru ning veeldatud maagaasi terminali haalamiskai ja taristu haldamise kulud
 
-(1) Strateegilise gaasivaru haldamise kulud kaetakse varumakse maksja tasutavast strateegilise gaasivaru maksest (edaspidi varumakse).
+(1) Strateegilise gaasivaru ning veeldatud maagaasi terminali haalamiskai ja taristu haldamise kulud kaetakse varumakse maksja tasutavast strateegilise gaasivaru ning veeldatud maagaasi terminali haalamiskai ja taristu maksest (edaspidi varumakse).
 
-(2) Strateegilise gaasivaru haldamise kulud on:
+(2) Strateegilise gaasivaru ning veeldatud maagaasi terminali haalamiskai ja taristu haldamise kulud on:
 
 - 1) strateegilise gaasivaru hoidmisega seotud kulu;
 
-- 2) strateegilise gaasivaru kindlustamise kulu;
+- 2) strateegilise gaasivaru ning veeldatud maagaasi terminali haalamiskai ja taristu kindlustamise kulu;
 
 - 3) strateegilise gaasivaru koguse ja varu nõuetele vastavuse kontrollimise kulu;
 
-- 4) strateegilise gaasivaru haldaja tegevuskulu;
+- 4) strateegilise gaasivaru ning veeldatud maagaasi terminali haalamiskai ja taristu haldaja tegevuskulu;
 
-- 5) strateegilise gaasivaru haldaja finantskulu;
+- 5) strateegilise gaasivaru ning veeldatud maagaasi terminali haalamiskai ja taristu haldaja finantskulu;
 
-- 6) muud käesolevast seadusest tulenevad strateegilise gaasivaru hoidmise kohustuse täitmisega seotud kulud, välja arvatud strateegilise gaasivaru soetamine.
+- 6) muud käesolevast seadusest tulenevad strateegilise gaasivaru hoidmise ning veeldatud maagaasi terminali haalamiskai ja taristu haldamisega seotud kulud
 
-(3) Strateegilise gaasivaru haldaja on hädaolukorra seaduse § 18¹ lõikes 1 nimetatud isik.
+(3) Strateegilise gaasivaru ning veeldatud maagaasi terminali haalamiskai ja taristu haldaja on hädaolukorra seaduse § 18¹ lõikes 1 nimetatud isik.
 
 (4) Varumakse maksja on tarbija.
 
