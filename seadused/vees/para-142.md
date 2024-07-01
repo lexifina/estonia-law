@@ -1,3 +1,3 @@
-# § 142. Naftasaaduse, põlevkiviõli, selle saaduse või biokütuse hoidla planeerimise, ehitamise ja kasutamise nõuded ning kuja täpsustatud ulatus
+# § 142. Naftasaaduse, põlevkiviõli, selle saaduse ja biokütuse hoidla planeerimise, ehitamise ja kasutamise nõuded
 
-Naftasaaduse, põlevkiviõli, selle saaduse või biokütuse hoidla planeerimise, ehitamise ja kasutamise nõuded ning kuja täpsustatud ulatuse kehtestab valdkonna eest vastutav minister määrusega.
+Naftasaaduse, põlevkiviõli, selle saaduse ja biokütuse hoidla planeerimise, ehitamise ja kasutamise nõuded valdkonna eest vastutav minister määrusega.
