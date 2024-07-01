@@ -50,7 +50,7 @@
 
 - 1) piiramata tsiviilkäibega relv;
 
-- 2) kumminui;
+- 2) [Kehtetu]
 
 - 3) transiitveosena veetav relv;
 
@@ -62,9 +62,11 @@
 
 (9) Käesoleva paragrahvi lõikes 1 nimetatud eesmärkide täitmiseks võib töödelda ka isiku varasemaid rahvastikuregistri isikuandmeid.
 
-(10) Teenistus- ja tsiviilrelvade registri vastutav töötleja on Politsei- ja Piirivalveamet. Volitatud töötleja määratakse registri põhimääruses.
+(10) Teenistus- ja tsiviilrelvade registri vastutavad töötlejad on Politsei- ja Piirivalveamet ning Kaitsepolitseiamet. Volitatud töötleja määratakse registri põhimääruses.
 
 (11) Teenistus- ja tsiviilrelvade registri isikustatud andmed on juurdepääsupiiranguga ning tunnistatud asutusesiseseks kasutamiseks mõeldud teabeks.
+
+(11¹) Teenistus- ja tsiviilrelvade registri alamregistri, Kaitsepolitseiameti relvaregistri (edaspidi Kaitsepolitseiameti relvaregister) andmed, mis on kogumina või üksikult riigisaladus, salastatakse ning neid kasutatakse ja kaitstakse riigisaladuse ja salastatud välisteabe seaduses ning selle alusel antud õigusaktides sätestatud korras.
 
 (12) Käesoleva seaduse § 3 lõike 2 punktis 1 nimetatud relva omaval asutusel, § 66 lõikes 1 ja § 83³³ lõikes 1 nimetatud tegevusloa omajal, tüübikinnituse tegijal, kohtutäituril, pankrotihalduril ning füüsilise isiku maksejõuetuse seaduses nimetatud usaldusisikul on juurdepääs teenistus- ja tsiviilrelvade registri isikuandmetele, et täita neile käesoleva seaduse alusel antud ülesandeid. Muudel isikutel on juurdepääs registri isikuandmetele juhul, kui see õigus tuleneb seadusest.
 
@@ -73,6 +75,10 @@
 (14) Teenistus- ja tsiviilrelvade registri põhimääruses sätestatakse:
 
 - 1) registri ülesehitus ja organisatsiooniline struktuur;
+
+- 1¹) vastutavate ja volitatud töötlejate ülesanded;
+
+- 1²) Kaitsepolitseiameti relvaregistri erisused;
 
 - 2) registrisse kantud andmete koosseis;
 
