@@ -2,7 +2,11 @@
 
 (1) Relva ja laskemoona võib kanda isik, kellel on vastav relvaluba või relvakandmisluba. Relva ja laskemoona kandval isikul peab olema kaasas isikut tõendav dokument.
 
+(1¹) Käesoleva paragrahvi lõikes 1 sätestatud relvaloa või relvakandmisloa nõue ei kehti turvateenistuja või siseturvatöötaja kohta, kes kannab tööülesande täitmisel teleskoopnuia või kumminuia.
+
 (2) Relva ja laskemoona tuleb kanda avalikus kohas varjatult ning viisil, mis välistab nende kadumise või sattumise teise isiku valdusse, samuti juhusliku kahju tekitamise. Kantava tulirelva, välja arvatud revolvri padrunipesas ei tohi olla padrunit.
+
+(2¹) Vormiriietust kandev turvateenistuja ja siseturvatöötaja võivad avalikus kohas tööülesande täitmisel kanda relva nähtaval.
 
 (3) Relva ja laskemoona on keelatud kanda:
 

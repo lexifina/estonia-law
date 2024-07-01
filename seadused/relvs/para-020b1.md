@@ -8,7 +8,7 @@
 
 (3¹) Helisummuti tulirelvale kinnitamise piirang ei kehti käesoleva seaduse § 28 lõike 1 punktis 1 või 2 või § 31 lõike 1 punktis 2 või 6 nimetatud otstarbel registreeritud püssi kohta tingimusel, et seda püssi kantakse vaid jahipidamisel, lasketiirus või laskepaigas.
 
-(4) Lasersihik on tulirelvale sihtimiseks ettenähtud seade, kus sihtimiseks kasutatakse laserikiirt. Lasersihikut võib soetada, omada ja vallata vaid vastava spordialaga tegelemise eesmärgil.
+(4) Lasersihik on tulirelvale sihtimiseks ettenähtud seade, kus sihtimiseks kasutatakse laserikiirt. Lasersihikut võib soetada, omada ja vallata vaid vastava spordialaga tegelemise eesmärgil. Lasersihikut on lubatud kasutada Eesti riigilippu kandval laeval relvastatud laevakaitset osutava ettevõtja relval.
 
 (5) Öösihik on puudulikus valguses sihtimiseks ettenähtud seade, millel on kujutise muundur või elektrooniline võimendus. Öösihikut on lubatud soetada, omada, vallata ja kinnitada jahipidamise otstarbel registreeritud püssile ja kinnitada tulirelvale vaid lasketiirus, laskepaigas ning jahipidamisel jahiseaduses lubatud juhul. Öösihiku soetamise õiguse annab jahipidamise otstarbel väljastatud relvaluba, millele on kantud jahipidamise otstarbel registreeritud püss.
 
@@ -28,7 +28,9 @@
 
 - 4) kellele on käesoleva seaduse § 66 lõike 1 punkti 1, 1¹, 2, 4 või 5 või § 83³³ alusel väljastatud tegevusluba;
 
-- 5) kes on riigikaitses osalev isik ja kelle relvaloale kantud relva andmetele on tehtud märge piiratud käibega padrunisalve soetamise, omamise ja valdamise õiguse kohta.
+- 5) kes on riigikaitses osalev isik ja kelle relvaloale kantud relva andmetele on tehtud märge piiratud käibega padrunisalve soetamise, omamise ja valdamise õiguse kohta;
+
+- 6) kes osutab Eesti riigilippu kandval laeval relvastatud laevakaitset.
 
 (8) Piiratud käibega padrunisalveks ei peeta padrunisalve, mis on ette nähtud relvadele, mida hakati tootma enne 1946. aastat, ja mis ei sobi kinnitamiseks relvatüübile, mida hakati tootma pärast 1945. aastat.
 

@@ -12,7 +12,7 @@
 
 - 5) andmed isiku kohta, kes vastutab avaliku korra ja turvalisuse eest;
 
-- 6) andmed turvaettevõtja kohta ja turvaseaduse § 9 lõike 2 punktis 4 sätestatud asjaolud või korraldajapoolsete korrapidajate arv ja nende tööülesannete kirjeldus;
+- 6) andmed turvaettevõtja kohta ja turvategevuse seaduse § 4 lõike 3 alusel kehtestatud turvategevuse eeskirja kohaselt koostatud turvaplaan korra pidamiseks või korraldajapoolsete korrapidajate arv ja nende tööülesannete kirjeldus;
 
 - 7) andmed piletimüügi korraldamise kohta;
 

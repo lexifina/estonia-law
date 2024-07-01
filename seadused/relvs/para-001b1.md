@@ -19,3 +19,5 @@
 - 2) sõjaaja ametikohale määratud Kaitseliidu tegevliige;
 
 - 3) sõjaaja ametikohale määratud reservis olev isik, kes on riigieelarvest tegevustoetust saava reservis olevate isikute esindusorganisatsiooni liige (edaspidi esindusorganisatsioon).
+
+(8) Eesti riigilippu kandval laeval relvastatud laevakaitset osutav ettevõtja on käesoleva seaduse tähenduses ettevõtja, kes on meresõiduohutuse seaduse § 75³ kohaselt kaasatud laeval kõrgendatud ohu piirkonnas osutama relvastatud laevakaitset.

@@ -24,7 +24,7 @@
 
 (4) Vägivalla ennetamiseks tagatakse koolis järelevalve õpilaste üle kogu õppepäeva vältel. Ruumide ja territooriumi kasutamine korraldatakse võimaluse piires selliselt, et see aitaks ennetada õpilaste ja koolitöötajate vaimset või füüsilist turvalisust ohustava olukorra tekkimist.
 
-(5) Kool võib õpilaste ja koolitöötajate turvalisust ohustava olukorra ennetamiseks ning olukorrale reageerimiseks kasutada kooli territooriumil jälgimisseadmestikku turvaseaduses sätestatud tähenduses ja korras, arvestades isikuandmete kaitse seaduses sätestatud nõudeid.
+(5) Kool võib õpilaste ja koolitöötajate turvalisust ohustava olukorra ennetamiseks ja olukorrale reageerimiseks ning kooli vara kaitsmiseks kasutada kooli territooriumil pilti edastavat ja salvestavat jälgimisseadmestikku. Kool säilitab salvestist kuni üks kuu salvestamise päevast arvates. Kui on alust arvata, et salvestisele on jäänud süütegu, edastab kool salvestise esimesel võimalusel politseile.
 
 (6) Jälgimisseadmestiku kasutamise kord sätestatakse kooli kodukorras.
 

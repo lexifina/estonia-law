@@ -10,7 +10,7 @@
 
 - 3) arestitud või sadamariigi kontrolli või Transpordiameti järelevalveametniku poolt kinnipeetud laevapereta prahitud laev on ilma loata sadamast lahkunud;
 
-- 4) laevapereta prahitud laeva omanikku või prahtijat on karistatud teo eest, mis on Eesti karistusseadustiku kohaselt esimese astme kuritegu;
+- 4) laevapereta prahitud laeva omanikku või prahtijat on karistatud teo eest, mis on Eesti karistusseadustiku kohaselt esimese astme kuritegu, või korduvalt karistatud meresõiduohutuse seaduse 14³. peatükis sätestatud mereturvatöötajate kasutamise nõuete rikkumise eest või relvaseaduse 12³. peatükis sätestatud Eesti riigilippu kandval laeval relvade ja laskemoona arvestuse või hoidmise tingimuste nõuete rikkumise eest;
 
 - 4¹) laevapereta prahitud laeva omanik või prahtija on finantssanktsiooni subjekt rahvusvahelise sanktsiooni seaduse tähenduses või kui laeva registreering esimeses või teises laevapereta prahitud laevade registris rikub muul viisil rahvusvahelist sanktsiooni;
 

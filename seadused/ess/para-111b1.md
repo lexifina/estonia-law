@@ -98,6 +98,6 @@
 
 - 5) tsiviilkohtumenetluse seadustiku kohaselt kohtule;
 
-- 6) jälitusasutusele kaitseväe korralduse seaduses, maksukorralduse seaduses, politsei ja piirivalve seaduses, relvaseaduses, strateegilise kauba seaduses, tolliseaduses, tunnistajakaitse seaduses, turvaseaduses, vangistusseaduses ja välismaalaste seaduses sätestatud juhtudel.
+- 6) jälitusasutusele kaitseväe korralduse seaduses, maksukorralduse seaduses, politsei ja piirivalve seaduses, relvaseaduses, strateegilise kauba seaduses, tolliseaduses, tunnistajakaitse seaduses, vangistusseaduses ja välismaalaste seaduses sätestatud juhtudel.
 
 (12) Käesoleva paragrahvi lõike 3 punktis 3 nimetatud andmeid edastatakse toote nõuetele vastavuse seaduse kohaselt samas seaduses nimetatud turujärelevalveasutusele.
