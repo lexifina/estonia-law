@@ -16,7 +16,7 @@
 
 - 1) 1200–2000 isikut;
 
-- 2) 2001–2400 isikut, kui nimistusse kantud isikutele osutab üldarstiabi koos perearstiga vähemalt üks arsti kvalifikatsiooniga tervishoiutöötaja;
+- 2) 2001–2400 isikut, kui nimistusse kantud isikutele osutab perearstiabi koos perearstiga vähemalt üks arsti kvalifikatsiooniga tervishoiutöötaja;
 
 - 3) perearstile nimistu esmakordsel kinnitamisel kuni kaheks aastaks perearstiga kokkuleppel ja teeninduspiirkonna teisi nimistuid arvestades väiksem kui käesoleva lõike punktis 1 või 2 sätestatud nimistu ülemine piirmäär.
 
@@ -26,11 +26,11 @@
 
 (4⁴) Tervisekassa arvab isiku perearsti nimistust välja, kui nimistusse kantud isik ei ole Eesti rahvastikuregistri andmesubjektiks või kui ravikindlustamata isiku elukoht Eesti rahvastikuregistri andmetel ei asu Eesti Vabariigis ning kui käesolevas seaduses ei ole sätestatud teisiti. Tervisekassa teavitab isikut nimistusse määramisest ja nimistust väljaarvamisest kirjalikult või elektrooniliselt seitsme tööpäeva jooksul otsuse tegemisest arvates. Kui dokument on vaja kätte toimetada rohkem kui 100 isikule või kui isiku elukoha andmed ei ole Tervisekassale teada, avaldatakse otsus ametlikus väljaandes Ametlikud Teadaanded.
 
-(4⁵) Kui perearsti nimistusse kantud isikute arv ületab nimistu piirsuurust, võib Tervisekassa nimistu piirsuurust arvestades määrata isiku Eesti rahvastikuregistri elukoha aadressi alusel teise perearsti nimistusse. Kui käesoleva paragrahvi lõike 4¹ punktis 1 sätestatud piirsuurusega nimistusse kuulub rohkem kui 800 ravikindlustamata isikut, on Tervisekassal õigus perearsti avalduse alusel määrata ravikindlustamata isik, kelle rahvastikuregistrijärgne elukoht ei ole nimetatud perearsti teeninduspiirkonnas, teise perearsti nimistusse.
+(4⁵) Kui perearsti nimistusse kantud isikute arv ületab nimistu piirsuurust või nimistu jaoks, kuhu isik kuulub, ei ole konkursi korras leitud perearsti ega asendajat, võib Tervisekassa nimistu piirsuurust arvestades määrata isiku Eesti rahvastikuregistri elukoha aadressi alusel teise perearsti nimistusse. Kui käesoleva paragrahvi lõike 4¹ punktis 1 sätestatud piirsuurusega nimistusse kuulub rohkem kui 800 ravikindlustamata isikut, on Tervisekassal õigus perearsti avalduse alusel määrata ravikindlustamata isik, kelle rahvastikuregistrijärgne elukoht ei ole nimetatud perearsti teeninduspiirkonnas, teise perearsti nimistusse. Tervisekassa teavitab isikut ja perearsti isiku nimistusse määramisest kirjalikult või elektrooniliselt seitsme tööpäeva jooksul otsuse tegemisest arvates.
 
 (4⁶) Valdkonna eest vastutav minister kehtestab määrusega perearsti nimistu moodustamise, muutmise ja võrdlemise alused ja korra ning perearsti nimistute piirarvu.
 
-(4⁷) Nimistute piirarvu kehtestamisel lähtub valdkonna eest vastutav minister Eesti rahvastikuregistri andmesubjektiks olevate isikute arvust ning üldarstiabi parema korralduse ja kättesaadavuse tagamise kaalutlustest.
+(4⁷) Nimistute piirarvu kehtestamisel lähtub valdkonna eest vastutav minister Eesti rahvastikuregistri andmesubjektiks olevate isikute arvust ning perearstiabi parema korralduse ja kättesaadavuse tagamise kaalutlustest.
 
 (4⁸) Terviseamet avaldab oma veebilehel järgmised perearsti nimistu andmed:
 
@@ -48,9 +48,9 @@
 
 - 7) andmed perearsti asendamise kohta;
 
-- 8) selle füüsilisest isikust ettevõtja või äriühingu ärinimi, mille kaudu perearst üldarstiabi osutab.
+- 8) selle füüsilisest isikust ettevõtja või äriühingu ärinimi, mille kaudu perearst perearstiabi osutab.
 
-(4⁹) Üldarstiabi osutamise tegevusloa omaja esitab Terviseametile digitaalselt allkirjastatud teate, märkides perearsti nime ja tegevuskoha aadressi ning selle füüsilisest isikust ettevõtja või äriühingu ärinime, mille kaudu perearst üldarstiabi osutab, muudatuse jõustumise kuupäeva ja käesoleva seaduse § 4³ lõike 1 punktides 1–3 nimetatud isikute koosseisu. Andmed edastatakse muudatuste korral viivitamata. Üldarstiabi osutamise tegevusloa omaja esitab Terviseameti iseteenindusportaali kaudu järgmised andmed:
+(4⁹) Perearstiabi osutamise tegevusloa omaja esitab Terviseametile digitaalselt allkirjastatud teate, märkides perearsti nime ja tegevuskoha aadressi ning selle füüsilisest isikust ettevõtja või äriühingu ärinime, mille kaudu perearst perearstiabi osutab, muudatuse jõustumise kuupäeva ja käesoleva seaduse § 4³ lõike 1 punktides 1–3 nimetatud isikute koosseisu. Andmed edastatakse muudatuste korral viivitamata. Perearstiabi osutamise tegevusloa omaja esitab Terviseameti iseteenindusportaali kaudu järgmised andmed:
 
 - 1) perearstiga koos töötava tervishoiutöötaja nimi;
 
@@ -66,6 +66,6 @@
 
 (6¹) Perearsti ja temaga koos töötavate tervishoiutöötajate tööjuhendi kehtestab valdkonna eest vastutav minister määrusega.
 
-(7) Perearst teavitab tema nimistusse kantud inimesi, kuhu ja kelle poole saab isik pöörduda arstiabi saamiseks väljaspool perearsti vastuvõtuaega. Tervisekassa võib sõlmida perearstiga lepingu üldarstiabi osutamiseks õhtu- ja öötundidel ning puhkepäevadel.
+(7) Perearst teavitab tema nimistusse kantud inimesi, kuhu ja kelle poole saab isik pöörduda arstiabi saamiseks väljaspool perearsti vastuvõtuaega. Tervisekassa võib sõlmida perearstiga lepingu perearstiabi osutamiseks õhtu- ja öötundidel ning puhkepäevadel.
 
 (8) [Kehtetu]

@@ -34,6 +34,6 @@
 
 (5) Tervisekassa sõlmib vähemalt viieaastase tähtajaga ravi rahastamise lepingu isikuga, kes peab tervishoiuteenuste korraldamise seaduse § 55 lõike 1 alusel Vabariigi Valitsuse määrusega kehtestatud haiglavõrgu kavas nimetatud haiglat.
 
-(5¹) Tervisekassa sõlmib vähemalt viieaastase tähtajaga ravi rahastamise lepingu kinnitatud perearsti nimistu alusel üldarstiabi osutava isikuga.
+(5¹) Tervisekassa sõlmib vähemalt viieaastase tähtajaga ravi rahastamise lepingu kinnitatud perearsti nimistu alusel perearstiabi osutava isikuga.
 
 (6) [Kehtetu]

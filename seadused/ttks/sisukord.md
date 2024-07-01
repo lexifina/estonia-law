@@ -6,7 +6,9 @@
 
 - 1. jagu Vältimatu abi ja ravikindlustusega hõlmamata isiku rahvatervise kaitsega seotud tervishoiuteenused
 
-- 2. jagu Üldarstiabi
+- 2. jagu Perearstiabi
+
+- 2¹. jagu Tervisekeskus
 
 - 3. jagu Kiirabi
 

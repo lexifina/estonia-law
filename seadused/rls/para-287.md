@@ -1,8 +1,8 @@
-# § 287. Perearsti nimistu alusel üldarstiabi, kiirabi, eriarstiabi, iseseisvalt õendusabi ja iseseisvalt ämmaemandusabi osutamise tegevusloa taotluse läbivaatamine
+# § 287. Perearsti nimistu alusel perearstiabi, kiirabi, eriarstiabi, iseseisvalt õendusabi ja iseseisvalt ämmaemandusabi osutamise tegevusloa taotluse läbivaatamine
 
-(1) Perearsti nimistu alusel üldarstiabi, kiirabi, eriarstiabi, iseseisvalt õendusabi ja iseseisvalt ämmaemandusabi osutamise tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu:
+(1) Perearsti nimistu alusel perearstiabi, kiirabi, eriarstiabi, iseseisvalt õendusabi ja iseseisvalt ämmaemandusabi osutamise tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu:
 
-- 1) perearsti nimistu alusel üldarstiabi osutamise tegevusloa puhul 145 eurot iga tegevuskoha kohta;
+- 1) perearsti nimistu alusel perearstiabi osutamise tegevusloa puhul 145 eurot iga tegevuskoha kohta;
 
 - 2) kiirabi osutamise tegevusloa puhul 195 eurot iga teeninduspiirkonna kohta;
 
@@ -29,3 +29,5 @@
 (3) Haiglas eriarstiabi osutamise tegevusloa täiendamisel uue eriarstiabi erialaga või tervishoiuteenuse osutamise koha muutmisel tasutakse riigilõivu 145 eurot ühe eriala kohta, kuid mitte üle käesoleva paragrahvi lõikes 2 sätestatud riigilõivumäära vastava haigla liigi kohta.
 
 (4) Iseseisvalt statsionaarse õendusabi osutamise tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu 505 eurot.
+
+(5) Iseseisvalt füsioteraapia, iseseisvalt logopeedilise ravi või iseseisvalt psühholoogilise ravi osutamise tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu 145 eurot iga tegevuskoha kohta eraldi.

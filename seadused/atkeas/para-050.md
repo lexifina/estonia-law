@@ -14,7 +14,7 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud alkoholi aktsiisivabastuse luba võib taotleda:
 
-- 1) füüsilisest isikust ettevõtjana tegutsev perearst, üldarstiabi osutav äriühing ning kiirabi, eriarstiabi või õendusabi iseseisva osutamise tegevusluba omav isik;
+- 1) füüsilisest isikust ettevõtjana tegutsev perearst, perearstiabi osutav äriühing ning kiirabi, eriarstiabi või õendusabi iseseisva osutamise tegevusluba omav isik;
 
 - 2) hoolekandeasutus sotsiaalhoolekande seaduse mõistes;
 
