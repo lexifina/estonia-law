@@ -12,7 +12,7 @@
 
 (3) Tarbijaks ei peeta isikut, kes kasutab elektrijaama omatarbeks toodetud elektrienergiat.
 
-(4) Universaalteenuse tarbija on kodutarbija, valla või linna ametiasutus, valla või linna ametiasutuse hallatav asutus ja isik, kes ostab elektrienergiat selle edastamiseks ja müümiseks eeltoodud isikutele selleks vajaliku elektrienergia ulatuses, ning kellele osutatakse käesoleva seaduse § 76⁵ alusel universaalteenust.
+(4) [Kehtetu]
 
 (5) [Kehtetu]
 
