@@ -21,3 +21,5 @@
 (10) Kuni käesoleva paragrahvi lõikes 9 sätestatud valitsemistasu määra vähendamiseni rakendatakse käesoleva seaduse kuni 2019. aasta 1. jaanuarini kehtinud § 65 lõike 8 alusel kehtestatud õigusaktis sätestatud valitsemistasu määra vähendamise korda.
 
 (11) Fondivalitseja on kohustatud fondi dokumendid viima käesoleva seaduse 2021. aasta 12. mail vastuvõetud redaktsiooni § 73 lõikes 10 sätestatud nõuetega kooskõlla hiljemalt 12 kuu jooksul käesoleva seaduse jõustumisest arvates.
+
+(12) Käesoleva seaduse § 453¹ lõike 1 jõustumise ajal kehtivat registreeringut omavad väikefondi valitsejad peavad oma aktsia- või osakapitali nimetatud lõikes sätestatuga vastavusse viima 12 kuu jooksul sätte jõustumisest arvates. Väikefondi valitseja on kohustatud viivitamata teavitama Finantsinspektsiooni, kui aktsia- või osakapital on käesoleva seaduse § 453¹ lõikes 1 sätestatuga vastavusse viidud.

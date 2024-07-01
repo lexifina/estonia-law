@@ -30,7 +30,9 @@
 
 - 14) Euroopa Parlamendi ja nõukogu määrus (EL) 2020/1503;
 
-- 15) Euroopa Parlamendi ja nõukogu määrus (EL) 2019/2033.
+- 15) Euroopa Parlamendi ja nõukogu määrus (EL) 2019/2033;
+
+- 16) Euroopa Parlamendi ja nõukogu määrus (EL) 2023/1114.
 
 (1¹) Inspektsioon kohustab investeerimisühingut võtma võimalikult vara vajalikke meetmeid, muu hulgas tagamaks, et klientide vara hoitakse vastavalt käesoleva seaduse §-le 88 nõuetekohaselt lahus, kui:
 

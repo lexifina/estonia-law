@@ -22,6 +22,14 @@
 
 (5³) Ühisrahastusteenuse osutaja järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks selle isiku vahendusel kaasatud summad, mis on kajastatud Inspektsioonile eelmise aasta kohta esitatud aruannetes.
 
+(5⁴) Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1114 artikli 3 lõike 1 punkti 16 alapunktis c, d, e või g nimetatud teenust osutava krüptovarateenuse osutaja või välisriigi krüptovarateenuse osutaja Eesti filiaali järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks krüptovarateenuse osutaja algatatud ja vastuvõetud tehingute kogusumma, mis on kajastatud Inspektsioonile eelmise aasta kohta esitatud aruannetes.
+
+(5⁵) Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1114 artikli 3 lõike 1 punkti 16 alapunktis a või i nimetatud teenust osutava krüptovarateenuse osutaja või välisriigi krüptovarateenuse osutaja Eesti filiaali järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks krüptovarateenuse osutaja klientide jaoks hoitavate vahendite summa aritmeetiline keskmine, mis on arvutatud Inspektsioonile esitatud aruannete andmete põhjal eelmise aasta 31. detsembri ning jooksva aasta 31. märtsi ja 30. juuni seisuga.
+
+(5⁶) Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1114 artikli 3 lõike 1 punkti 16 alapunktis b, f, h või j nimetatud teenust osutava krüptovarateenuse osutaja või välisriigi krüptovarateenuse osutaja Eesti filiaali järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks krüptovarateenuse osutaja osutatava teenuse aastane äritulu, mis on kajastatud Inspektsioonile eelmise aasta kohta esitatud aruandes.
+
+(5⁷) Varapõhise tokeni emitendi või välisriigi varapõhise tokeni emitendi Eesti filiaali järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks emiteeritud krüptovara väärtuse aritmeetiline keskmine, mis on arvutatud Inspektsioonile esitatud aruannete andmetel eelmise aasta 31. detsembri ning jooksva aasta 31. märtsi ja 30. juuni seisuga.
+
 (6) Lõpetamise korral võetakse aluseks likvideerimisbilanss.
 
 (7) Järelevalvetasu ettemakse arvutamisel käesoleva paragrahvi lõigetes 1 ja 2 sätestatud alustel lähtutakse üksnes sellise kvartalilõpu seisu andmetest, kui rahastamiskohustuslasel oli vastavaks tegevuseks Finantsinspektsiooni väljastatud kehtiv tegevusluba.

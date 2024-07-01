@@ -10,7 +10,7 @@
 
 - 2¹) teabe kõigi toimingute kohta, mis tehti tehingus või ametitoimingus osaleva isiku, ametiteenust kasutava isiku või kliendi tegeliku kasusaaja tuvastamiseks;
 
-- 3) teabe, kui infotehnoloogiliste vahendite abil ei ole võimalik käesoleva seaduse § 20 lõikes 1 nimetatud hoolsusmeetmeid kohaldada;
+- 3) teabe, kui käesoleva seaduse § 31 rakendamisel ei ole võimalik § 20 lõikes 1 nimetatud hoolsusmeetmeid kohaldada;
 
 - 4) teabe ärisuhte lõpetamise asjaolude kohta seoses hoolsusmeetmete kohaldamise võimatusega;
 

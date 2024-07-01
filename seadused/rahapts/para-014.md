@@ -14,11 +14,13 @@
 
 - 6) uute ja olemasolevate tehnoloogiatega ning teenuste ja toodetega, sealhulgas uute või ebatraditsiooniliste müügikanalite ning uute või arenevate tehnoloogiatega kaasnevate riskide tuvastamise ja juhtimise korda.
 
+(1¹) Krediidiasutus ja finantseerimisasutus peavad enne käesoleva seaduse §-s 31 sätestatud hoolsusmeetmete erisuste kohaldamist kehtestama turvalist isikusamasuse tuvastamist ja andmete kontrollimist tagavad protseduurireeglid, millega tõhusalt maandatakse ja juhitakse riske, mis seonduvad hoolsusmeetmete rakendamisega isikuga samas kohas viibimata.
+
 (2) Kohustatud isik korraldab protseduurireeglite ja sisekontrollieeskirja täitmise ning rakendamise kohustatud isiku töötajate poolt.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud protseduurireeglid ja sisekontrollieeskiri võivad sisalduda ühes või mitmes dokumendis, need peavad olema proportsionaalsed kohustatud isiku majandus- ja kutsetegevuse laadi, ulatuse ja keerukusastmega ning need peab kehtestama kohustatud isiku kõrgem juhtkond. Kohustatud isik peab kehtestatud protseduurireeglite ja sisekontrollieeskirja ajakohasust regulaarselt kontrollima ning vajaduse korral kehtestama uued protseduurireeglid ja sisekontrollieeskirja või tegema neis vajalikud muudatused.
 
-(4) Käesoleva paragrahvi lõike 1 punktis 2 sätestatud kohustuse täitmisel arvestab krediidiasutus ja finantseerimisasutus pädeva järelevalveasutuse ning Euroopa Pangandusjärelevalve Asutuse ja andmekaitse järelevalveasutuse asjakohastes juhendites tooduga.
+(4) Käesoleva paragrahvi lõike 1 punktis 2 ja lõikes 1¹ sätestatud kohustuse täitmisel arvestab krediidiasutus ja finantseerimisasutus pädeva järelevalveasutuse ning Euroopa Pangandusjärelevalve Asutuse ja andmekaitse järelevalveasutuse asjakohastes juhendites tooduga.
 
 (5) Kui kohustatud isikul on siseauditi kohustus, tuleb siseauditi käigus kontrollida ka protseduurireeglitest kinnipidamist ja sisekontrollieeskirja täitmist käesoleva seaduse tähenduses.
 

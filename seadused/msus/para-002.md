@@ -36,6 +36,8 @@
 
 - 6) väärtpaberite registri pidamise seaduse tähenduses kontohaldurina tegutsemine;
 
+- 6¹) krüptovaraturu seaduse tähenduses krüptovarateenuse osutajana ja varapõhise tokeni emitendina tegutsemine;
+
 - 7) strateegilise kauba seaduse tähenduses strateegilise kauba kontrolli süsteemile.
 
 (5) Käesolevat seadust ei kohaldata järgmistele tegevustele:

@@ -6,4 +6,4 @@ karistatakse rahatrahviga kuni 5 000 000 eurot või kuni kahekordses väärteo t
 
 (2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 
-karistatakse rahatrahviga kuni 5 000 000 eurot või kuni kahekordses väärteo tulemusel teenitud kasule või ära hoitud kahjule vastavas summas või 10 protsenti juriidilise isiku või tema konsolideerimisgrupi konsolideeritud käibest.
+karistatakse rahatrahviga kuni 5 000 000 eurot või kuni kahekordses väärteo tulemusel teenitud kasule või ära hoitud kahjule vastavas summas või kuni kümme protsenti juriidilise isiku või tema konsolideerimisgrupi konsolideeritud käibest.
