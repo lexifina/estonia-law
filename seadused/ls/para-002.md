@@ -8,6 +8,8 @@ Käesoleva seaduse tähenduses:
 
 - 3) auto on sõitjate või veose veoks või sõidukite haakes vedamiseks või eritööde tegemiseks ettenähtud vähemalt neljarattaline mootorsõiduk, mille valmistajakiirus ületab 25 kilomeetrit tunnis. Autoks loetakse ka elektrikontaktliiniga ühendatud mitterööbassõidukit. Autoks ei loeta mopeedi, mootorratast, traktorit ega liikurmasinat;
 
+- 3¹) automaatne liiklusjärelevalve süsteem on tehnoloogiliste seadmete kogum, mis koosneb järelevalvekaamerast, sõidukiiruse mõõtmisel kiirusmõõturist, dokumenteerimisseadmest ja muudest vajalikest lisaseadmetest, mis on ette nähtud liiklusalase õigusrikkumise fikseerimiseks ning mille salvestist on õigus kasutada mootorsõiduki ja selle juhi, omaniku või vastutava kasutaja tuvastamiseks;
+
 - 4) autorong on ühest või enamast vedavast autost (veduk) ja ühest või enamast haagisest või pukseeritavast seadmest koosnev sõidukite ühend;
 
 - 5) buss on sõitjate vedamiseks ettenähtud auto, milles on lisaks juhikohale rohkem kui kaheksa istekohta;
