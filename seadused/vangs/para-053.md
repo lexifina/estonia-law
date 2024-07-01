@@ -6,4 +6,4 @@
 
 (3) Aeg, mil kinnipeetavale osutatakse tervishoiuteenuseid, arvatakse karistuse kandmise aja hulka.
 
-(4) Kinnipeetava suhtes, kes on toime pannud tahtliku enesevigastuse, tekib vanglal regressiõigus tervishoiuteenustele kulutatud summade tagasinõudmiseks.
+(4) Vanglas kinni peetava isiku suhtes, kes on toime pannud tahtliku enesevigastuse, tekib Tervisekassal regressiõigus tervishoiuteenustele kulutatud summade tagasinõudmiseks.
