@@ -4,4 +4,4 @@
 
 (2) [Kehtetu]
 
-(3) Valdkonna eest vastutav minister võib kehtestada lubatud saasteainete loetelu ja piirnormid toidugruppide kaupa. Loomse toidu ohutuse tagamiseks kehtestab valdkonna eest vastutav minister korra saasteainete riikliku järelevalve reguleerimiseks.
+(3) Valdkonna eest vastutav minister võib kehtestada lubatud saasteainete loetelu ja piirnormid toidugruppide kaupa.
