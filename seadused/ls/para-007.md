@@ -20,7 +20,7 @@ Tuled tähendavad järgmist:
 
 (4) Kollase vilkuva tulega foor osutab reguleerimata ristmikku, ülekäigurada või muud ohtlikku kohta.
 
-(5) Ühissõidukifoor reguleerib trammide ja teiste eri rajal sõitvate ühissõidukite sõitu. Fooris on kolm püstjalt asetsevat valget tuld. Ülemine tuli kujutab S-tähte, keskmine rõht- ja alumine püstkriipsu. Viimase ülaots võib osutada pöörde suunda. Sisselülitatud tuled tähendavad järgmist: ülemine keelab sõita, keskmine keelab sõita ja teatab tulede vahetumisest, alumine lubab sõita.
+(5) Ühissõidukifoor reguleerib ühissõidukirajal sõitva sõiduki sõitu. Fooris on kolm püstjalt asetsevat valget tuld. Ülemine tuli kujutab S-tähte, keskmine rõht- ja alumine püstkriipsu. Viimase ülaots võib osutada pöörde suunda. Sisselülitatud tuled tähendavad järgmist: ülemine keelab sõita, keskmine keelab sõita ja teatab tulede vahetumisest, alumine lubab sõita.
 
 (6) Suunamuutefoor reguleerib sõitu radadel, kus sõidusuund võib muutuda vastupidiseks. Kui foori vasakpoolses sektsioonis põleb kaldristikujuline punane tuli, siis on keelatud sõita rajal, mille kohal foor asub. Kui foori parempoolses sektsioonis põleb allasuunatud noole kujuline roheline tuli, siis on lubatud sõita rajal, mille kohal foor asub. Võidakse kasutada ka vahesektsiooni, milles võib koos rohelisega vilkuda või pidevalt põleda ülalt kaldu alla suunatud kollane nool. Vahesektsiooni noole põlemine näitab, et see sõidusuund suletakse peatselt ja sellelt rajalt tuleb ümber reastuda noolega osutatavas suunas. Kui suunamuutefoor ei tööta ja asub kahekordsete katkendjoontega tähistatud raja kohal, on sellele rajale sõitmine keelatud.
 

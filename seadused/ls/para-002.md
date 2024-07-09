@@ -114,7 +114,7 @@ Käesoleva seaduse tähenduses:
 
 - 51) peatee on asjakohase liiklusmärgiga tähistatud tee kogu selle ulatuses. Ristmikul on peateeks asjakohase liiklusmärgiga tähistatud tee lõikuva tee suhtes, kattega tee kruusatee või pinnastee suhtes ja kruusatee pinnastee suhtes. Kruusa- või pinnastee kattega lõik enne lõikumist kattega teega ei muuda kruusa- või pinnasteed kattega teeks;
 
-- 52) peatumine on sõiduki ettekavatsetud seismajätmine sõitjate peale- või mahamineku või veose laadimise ajaks. Peatumiseks ei loeta sõiduki seismajäämist liiklusvoos või liikluskorraldusvahendi või reguleerija nõudel;
+- 52) peatumine on sõiduki ettekavatsetud seismajätmine sõitjate peale- või mahamineku või veose peale- või mahalaadimise ajaks. Peatumiseks ei loeta sõiduki seismajäämist liiklusvoos või liikluskorraldusvahendi või reguleerija nõudel;
 
 - 53) piiratud nähtavus on olukord, kui tee kurvid, tõusuharjad, teeäärsed rajatised, haljastus või teel olevad takistused vähendavad nähtavust teel niivõrd, et sellel teelõigul lubatud suurima kiirusega sõitmine võib muutuda ohtlikuks;
 
@@ -212,7 +212,7 @@ Käesoleva seaduse tähenduses:
 
 - 97) ühissõiduk on ühistranspordiseaduse kohaselt ühistransporditeenust osutav buss, troll, tramm või sõitjaid vedav ühistransporditeenuse osutamiseks ettenähtud sõiduauto;
 
-- 98) ühissõidukirada on ühistranspordiseaduse kohaselt liinivedu teostavale ühissõidukile, samuti sõitjat vedavale ühistranspordiseaduse § 64 lõike 2 nõuetele vastavale taksole ja sõitjat vedavale bussile liiklemiseks ettenähtud sõiduteeosa, mis on tähistatud asjakohaste liiklusmärkide või teekattemärgistega;
+- 98) ühissõidukirada on käesoleva seaduse §-s 37 nimetatud sõidukile liiklemiseks ettenähtud sõiduteeosa, mis on tähistatud asjakohase liikluskorraldusvahendiga;
 
 - 99) ülekäigukoht on jalakäijale sõidutee, jalgrattatee või trammitee ületamiseks ettenähtud ja asjakohaselt tähistatud teeosa, kus jalakäijal ei ole sõidukijuhi suhtes eesõigust, välja arvatud juhul, kui jalakäija ületab ülekäigukohal sõiduteed, millele sõidukijuht pöörab;
 

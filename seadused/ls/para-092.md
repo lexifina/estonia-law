@@ -60,13 +60,13 @@
 
 (8) Käesoleva paragrahvi lõikes 7 nimetatud akt koostatakse kolmes eksemplaris, millest üks eksemplar jääb sõiduki hoiukohta paigutamise otsuse teinud ametiisikule, teine sõiduki paigutamist korraldanud ettevõtjale ning kolmas sõiduki hoiukohta.
 
-(9) Sõiduk tagastatakse omanikule või tema esindajale viivitamata pärast puksiirauto kohaletuleku, mootorsõiduki teisaldamise ja hoidmise kulude tasumist. Teisaldamiseks loetakse ka mootorsõiduki paigaldamist puksiirautole.
+(9) Sõiduk tagastatakse omanikule või tema esindajale viivitamata pärast puksiirauto kohaletuleku, sõiduki teisaldamise ja hoidmise kulude tasumist. Teisaldamiseks loetakse ka sõiduki paigaldamist puksiirautole.
 
 (10) Sõiduki teisaldamisel või hoidmisel sõidukile tekitatud vigastuste eest vastutab sõiduki teisaldanud või seda hoidnud ettevõtja.
 
 (11) Käesoleva seaduse § 91 lõike 2 punktis 5 märgitud juhtudel võidakse sõiduki kasutamine keelustada selle registreerimismärkide kinnipidamisega.
 
-(12) Sõiduki valvega hoiukohta või politseiasutusse toimetamise ning seal hoidmise ja valvamise kulud hüvitab selle juht, omanik või valdaja käesoleva paragrahvi lõike 14 alusel kehtestatud korras ja määrades. Käesoleva paragrahvi lõike 14 alusel määrade kehtestamisel tuleb arvestada, et teisaldaja või sõiduki valvega hoiukohas hoidmise ja valvamise korraldaja suudaks katta osutatava teenusega seotud otsekulud, kapitalikulu ja proportsionaalse osa üldkuludest ning teeniks mõistlikku ärikasumit. Sõiduki hoiukohta või politseiasutusse toimetamisest teatatakse kohe politseile ja kirjalikult mootorsõiduki omanikule, valdajale või nende esindajale.
+(12) Sõiduki valvega hoiukohta või politseiasutusse toimetamise ning seal hoidmise ja valvamise kulud hüvitab selle juht, omanik või valdaja käesoleva paragrahvi lõike 14 alusel kehtestatud korras ja määrades. Käesoleva paragrahvi lõike 14 alusel määrade kehtestamisel tuleb arvestada, et teisaldaja või sõiduki valvega hoiukohas hoidmise ja valvamise korraldaja suudaks katta osutatava teenusega seotud otsekulud, kapitalikulu ja proportsionaalse osa üldkuludest ning teeniks mõistlikku ärikasumit. Sõiduki hoiukohta või politseiasutusse toimetamisest teatatakse kohe politseile ja kirjalikult sõiduki omanikule, valdajale või nende esindajale.
 
 (13) Sõiduki juht, omanik või valdaja vabastatakse käesoleva paragrahvi lõikes 12 nimetatud kulutuste hüvitamisest, kui tema tegevuses puudus süüteokoosseis.
 
