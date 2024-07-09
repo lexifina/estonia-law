@@ -8,4 +8,4 @@
 
 (4) Liiklusmärgiga tähistatud langul peab takistuse juures teed andma laskuv juht.
 
-(5) Pärisuunavööndis ei tohi ees sõitvast sõidukist mööduda käesoleva seaduse § 52 lõike 2 punktides 1 ja 2 nimetatud juhtudel.
+(5) Pärisuunavööndis ei tohi ees sõitvast sõidukist mööduda käesoleva seaduse § 52 lõike 2 punktides 1, 2 ja 4 nimetatud juhtudel.

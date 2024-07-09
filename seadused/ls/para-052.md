@@ -10,7 +10,9 @@
 
 - 4) raudteeülesõidukohal ja selle vahetus läheduses enne raudteeülesõidukohta;
 
-- 5) reguleerimata ülekäigurajal.
+- 5) reguleerimata ülekäigurajal;
+
+- 6) jalgratturist, pisimopeedijuhist või kergliikurijuhist, kui möödasõidul ei ole võimalik hoida vähemalt 1,5-meetrist külgvahet.
 
 (2) Pärisuunavööndis ei tohi juht mööda sõita:
 
@@ -18,4 +20,6 @@
 
 - 2) reguleerimata ülekäigurajal;
 
-- 3) aeglustus- või kiirendusraja, teepeenra või ühissõidukipeatuskoha teelaiendi kaudu, välja arvatud juhul, kui sõidetakse paremalt mööda sõidukist, mis on vasak- või tagasipöördel.
+- 3) aeglustus- või kiirendusraja, teepeenra või ühissõidukipeatuskoha teelaiendi kaudu, välja arvatud juhul, kui sõidetakse paremalt mööda sõidukist, mis on vasak- või tagasipöördel;
+
+- 4) jalgratturist, pisimopeedijuhist või kergliikurijuhist, kui möödasõidul ei ole võimalik hoida vähemalt 1,5-meetrist külgvahet.

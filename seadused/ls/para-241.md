@@ -1,9 +1,9 @@
-# § 241. Parkimine keelatud kohas
+# § 241. Peatumise või parkimise nõuete rikkumine
 
-(1) Sõiduki parkimise eest selleks keelatud kohas või liikluskorraldusvahendiga ettenähtud parkimiskorda või -viisi rikkudes –
+(1) Sõiduki peatumise või parkimise eest selleks keelatud kohas või liikluskorraldusvahendiga ettenähtud peatumis- või parkimiskorda või -viisi rikkudes –
 
-karistatakse rahatrahviga kuni kümme trahviühikut.
+karistatakse rahatrahviga kuni 12 trahviühikut.
 
-(2) Sõiduki parkimise eest selleks keelatud kohas või liikluskorraldusvahendiga ettenähtud parkimiskorda või -viisi rikkudes nii, et see on ohtlik teistele liiklejatele või häirib oluliselt liiklust –
+(2) Sõiduki peatumise või parkimise eest selleks keelatud kohas või liikluskorraldusvahendiga ettenähtud peatumis- või parkimiskorda või -viisi rikkudes nii, et see on ohtlik teistele liiklejatele või häirib oluliselt liiklust, –
 
 karistatakse rahatrahviga kuni 50 trahviühikut.
