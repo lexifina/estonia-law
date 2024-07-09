@@ -6,4 +6,4 @@
 
 (3) Andmed kantakse politsei andmekogusse viivitamata, kuid mitte hiljem kui viie tööpäeva jooksul, arvates andmete politsei infosüsteemi kandmise aluseks oleva teabe laekumisest, sündmuse toimumisest või toimingu või otsustuse tegemisest.
 
-(4) Politsei andmekogusse kantakse andmed alusdokumentide, isikutelt saabunud teadete või politseitegevusega saadud info alusel.
+(4) Politsei andmekogusse kantakse andmed alusdokumentide, automaatse liiklusjärelevalve süsteemi salvestiste, isikutelt saabunud teadete või politseitegevusega saadud info alusel.
