@@ -1,0 +1,3 @@
+# § 70. Järelevalve teise lepinguriigi krediidihaldusega tegeleva isiku üle, kui krediit väljastati Eestis
+
+Kui Finantsinspektsioonil on tõendeid, et teises lepinguriigis asutatud ja krediidihaldusega tegelev isik rikub käesolevast seadusest või krediidi või krediidilepingu suhtes kohaldatavatest lepinguriigi õigusnormidest tulenevaid kohustusi, ja krediit väljastati Eestis, kuid Eesti ei ole selle isiku siht- ega päritoluriik, edastab Finantsinspektsioon tõendid tema päritoluriigi pädevale järelevalveasutusele ja taotleb asjakohaste meetmete rakendamist. Käesoleva lõike esimeses lauses sätestatu ei piira Finantsinspektsiooni järelevalve-, uurimis- ja karistuste määramise volitusi.
