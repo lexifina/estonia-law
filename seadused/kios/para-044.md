@@ -1,0 +1,11 @@
+# § 44. Krediidilepingu haldamisega seotud toimiku pidamine
+
+(1) Krediidiinkasso peab krediidilepingu haldamise eesmärgil kogutud vajalike andmete ja dokumentide kohta toimikut (edaspidi käesolevas paragrahvis toimik) alates hetkest, kui ta määrati viivituses olevat krediidilepingut või sellest tulenevat nõuet haldama. Kui krediidiostja ei määra enda esindajaks krediidiinkassot, peab toimikut krediidiostja. Toimikut peetakse iga krediidisaaja kohta eraldi.
+
+(2) Krediidiinkasso või asjakohasel juhul krediidiostja tagab kogu selle perioodi jooksul, mil nõuet hallatakse, krediidisaaja vajalike andmete ja dokumentide olemasolu toimikus.
+
+(3) Krediidiinkassol või asjakohasel juhul krediidiostjal on õigus saada viivituses oleva tarbijakrediidilepingu või sellest tuleneva nõude sissenõudmiseks krediidiasutuselt või krediidiandjalt tarbijakrediidi andmise, jälgimise ja hindamise kohta peetud krediidiandjate ja -vahendajate seaduse §-s 48 sätestatud krediiditoimikust neid andmeid, mis on kogutud konkreetse tarbija kohta vastutustundliku laenamise põhimõtte täitmiseks, sealhulgas krediidivõimelisuse hindamise aluseks olnud perioodil tarbija tehtud maksetehingute andmeid kujul, mis võimaldab saada ülevaate tarbija maksetehingutest tulu- ja kululiikide lõikes. Krediidiasutus või krediidiandja võib esitada täiendavaid selgitusi tarbija krediidivõimelisuse hindamise kohta. Krediidiinkasso või krediidiostja võib saadud andmeid kasutada üksnes eesmärgipäraselt ja seoses kõnealuse viivituses oleva krediidilepingu või sellest tuleneva nõude haldamisega käesoleva seaduse § 3 lõike 2 tähenduses.
+
+(4) Krediidiinkasso või asjakohasel juhul krediidiostja säilitab käesoleva paragrahvi lõigetes 1 ja 3 nimetatud andmed ning dokumendid vähemalt viis aastat pärast nõude haldamise lepingu lõpetamist, kuid mitte kauem kui kümme aastat.
+
+(5) Toimik peab andma piisava teabe krediidilepingu haldamise eest vastutavale isikule, samuti siseaudiitorile ja audiitorile ning Finantsinspektsioonile krediidilepingu haldamise ja muutmise kohta. Sellekohase järelepärimise peale on krediidiinkasso kohustatud edastama tarbijakrediidilepinguga seotud toimiku ka Tarbijakaitse ja Tehnilise Järelevalve Ametile.
