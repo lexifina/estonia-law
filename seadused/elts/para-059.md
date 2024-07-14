@@ -42,7 +42,7 @@
 
 (2⁴) Tootmisseadme puhul, mille elektriline võimsus on suurem kui 50 kW ja väiksem kui 1 MW, peab tootja asjakohane tootmisseade käesoleva paragrahvi lõikes 2 nimetatud toetuse saamiseks elektrienergiat tootma hiljemalt 2018. aasta 31. detsembril.
 
-(2⁵) Alla 50 kW elektrilise võimsusega tootmisseadmega toodetud elektrienergia eest võib tootja saada käesoleva paragrahvi lõikes 2 nimetatud toetust juhul, kui elektrienergiat toodetakse hiljemalt 2020. aasta 31. detsembril ning asjakohase tootmisseadme rajamiseks ei ole tootja saanud riigilt investeeringutoetust.
+(2⁵) Kuni 50 kW elektrilise võimsusega tootmisseadmega toodetud elektrienergia eest võib tootja saada käesoleva paragrahvi lõikes 2 nimetatud toetust juhul, kui elektrienergiat toodetakse hiljemalt 2020. aasta 31. detsembril ning asjakohase tootmisseadme rajamiseks ei ole tootja saanud riigilt investeeringutoetust.
 
 (2⁶) Käesoleva paragrahvi lõikes 2⁵ nimetatud toetus on riigiabi komisjoni määruse (EL) nr 651/2014 ELi aluslepingu artiklite 107 ja 108 kohaldamise kohta, millega teatavat liiki abi tunnistatakse siseturuga kokkusobivaks (ELT L 187, 26.06.2014, lk 1–78), artikli 43 tähenduses ning selle andmisel järgitakse samas määruses ja konkurentsiseaduse §-s 34² sätestatut.
 

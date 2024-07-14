@@ -28,7 +28,7 @@
 
 - 6) märge selle kohta, kas tegemist on täiustatud biokütusega vedelkütuse seaduse tähenduses.
 
-(3) Tõhusa koostootmise režiimil toodetud taastuvelektrienergia ühe megavatt-tunni kohta väljastatakse üks päritolutunnistus, milles esitatakse nii elektrienergia kui ka soojusenergia näitajad ning lisatakse käesoleva paragrahvi lõikes 1 nimetatud andmetele ka järgmised andmed:
+(3) Tõhusa koostootmise režiimil toodetud elektrienergia ühe megavatt-tunni kohta väljastatakse üks päritolutunnistus, milles esitatakse nii elektrienergia kui ka soojusenergia näitajad ning lisatakse käesoleva paragrahvi lõikes 1 nimetatud andmetele ka järgmised andmed:
 
 - 1) tootmisseadme soojusvõimsus;
 

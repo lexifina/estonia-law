@@ -36,6 +36,8 @@
 
 - 3) vastavussertifikaadi ja vastavusdeklaratsiooni ning nende aluseks tehtud mõõtmise tulemusi kajastava dokumendi andmekogusse kandjal ja käesoleva seaduse § 9 lõikes 5² nimetatud isikul tema poolt või tema nimel sisestatud andmetele;
 
-- 4) Kliimaministeeriumil, Keskkonnaametil ja Keskkonnaagentuuril käesoleva seaduse §-s 2¹ ning atmosfääriõhu kaitse seaduse §-s 123¹ sätestatud kohustuse täitmise hindamiseks vajalikele andmetele.
+- 4) Kliimaministeeriumil, Keskkonnaametil ja Keskkonnaagentuuril käesoleva seaduse §-s 2¹ ning atmosfääriõhu kaitse seaduse §-s 123¹ sätestatud kohustuse täitmise hindamiseks vajalikele andmetele;
+
+- 5) tarnijal käesoleva seaduse tähenduses käesoleva seaduse §-s 2¹ ning atmosfääriõhu kaitse seaduse §-s 123¹ sätestatud kohustuste täitmist puudutavate andmete osas, välja arvatud ebaausa konkurentsi takistamise ja ärisaladuse kaitse seaduse § 5 lõikes 2 nimetatud teave, kusjuures Keskkonnaametil on kohustus eelnimetatud andmed avaldada hiljemalt käesoleva seaduse §-s 2¹ sätestatud kohustuse täitmise poolaastale järgneva kuu 15. päevaks.
 
 (7) [Kehtetu]

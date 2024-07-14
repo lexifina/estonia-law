@@ -26,7 +26,7 @@
 
 (7) Päritolutunnistuse saab päritolutunnistuste elektroonilisest andmebaasist kustutada Eestis tarbitud energia päritolu tõendamiseks.
 
-(8) Taastuvenergia müümisel tarbijale tuleb tarnijal vastav kogus päritolutunnistusi registris kustutada isiku kasuks, kellele taastuvenergiat müüdi ja kelle tarbimise kohta energia päritolu tõendatakse.
+(8) Taastuvenergia võõrandamisel taastuvenergia müügilepinguga või muul viisil tuleb võõrandajal vastav kogus päritolutunnistusi registris üle kanda isikule, kes taastuvenergiat omandas. Kui omandajaks on energia tarbija, tuleb võõrandajal vastav kogus päritolutunnistusi omandaja kasuks registris kustutada.
 
 (9) Kalendriaasta elektrienergia tarbimise tõendamiseks saab päritolutunnistust kustutada kuni tarbimisele järgneva kalendriaasta 31. märtsini.
 

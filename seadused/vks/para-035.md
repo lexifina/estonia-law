@@ -13,3 +13,5 @@
 - 5) Keskkonnaamet.
 
 (2) Kohtuväline menetleja või kohus võib kohaldada käesoleva seaduse §-des 31 ja 32 sätestatud väärteo toimepanemise vahetuks objektiks olnud eseme või aine konfiskeerimist vastavalt karistusseadustiku §-le 83.
+
+(3) Käesoleva seaduse §-des 31, 32, 32¹, 33¹ ja 33² sätestatud väärtegude aegumise tähtaeg on neli aastat.

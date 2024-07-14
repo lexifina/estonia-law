@@ -10,4 +10,6 @@ Tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seadu
 
 - 4) äri- või muu tegevusplaan, mis sisaldab ka isiku maksimaalset kütuse müügi käivet ühes kalendrikuus, kui taotletakse tegevusluba kütuse müügiks;
 
-- 5) tegevuskohaks olevate müügikohtade aadressid, kui taotletakse tegevusluba kütuse müügiks.
+- 5) tegevuskohaks olevate müügikohtade aadressid, kui taotletakse tegevusluba kütuse müügiks;
+
+- 6) kava koos tõenditega, milles sisaldub teave, kuidas ettevõtja hakkab täitma käesoleva seaduse §-s 2¹ sätestatud nõuet, kui taotletakse kütuse tarbimisse lubamise õigust, kütuse maksuladustamise lõpetamise õigust või kütuse impordi tegevusluba.

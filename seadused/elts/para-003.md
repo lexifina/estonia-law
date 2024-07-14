@@ -34,7 +34,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 8²) elektrienergia salvestamine – elektrienergia muundamine salvestatavaks energiaks, sellise energia salvestamine ja seejärel taasmuundamine elektrienergiaks või kasutamine muu energiakandjana eesmärgiga lükata elektrienergia lõppkasutamine tootmise hetkest hilisemale ajale või optimeerida koormusi elektrisüsteemis salvestusperioodi vältel;
 
-- 8³) elektrileping – elektrienergia müümise leping, välja arvatud elektrienergia tuletisinstrumendi leping;
+- 8³) elektrileping – elektrienergia müümise leping, sealhulgas füüsilise või juriidilise isiku ja tootja vaheline taastuvelektrienergia müügileping, välja arvatud elektrienergia tuletisinstrumendi leping;
 
 - 8⁴) energiasalvestusüksus – elektripaigaldise osa, kus salvestatakse energiat, sealhulgas kahesuunalist laadimist võimaldav elektrisõiduki laadimispunkt;
 
