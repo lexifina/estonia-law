@@ -8,6 +8,12 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 2¹) biomasskütus – elektrituruseaduse § 57 lõikes 2 sätestatud biomassist toodetud gaasiline ja tahkekütus;
 
+- 2²) biogaas – elektrituruseaduse § 57 lõikes 2 sätestatud biomassist toodetud gaasiline kütus;
+
+- 2³) metsa biomass – metsanduses toodetud biomass;
+
+- 2⁴) põllumajanduslik biomass – põllumajanduses toodetud biomass;
+
 - 3) energia – energiatooted, sealhulgas põlevkütus, soojus, taastuvenergia, elekter ja muu energiatoode;
 
 - 4) energiaaudit – süstemaatiline menetlus, mida tehakse adekvaatsete teadmiste saamiseks hoone või hoonete rühma, tööstusliku või kaubandusliku protsessi või käitise või eraõiguslike või avalik-õiguslike teenuste energiatarbimise profiili kohta ning millega määratakse kulutõhusa energiasäästu võimalused ja säästu suurus ning mille tulemuste põhjal koostatakse aruanne;
@@ -52,6 +58,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 20¹) lõppkasutaja – füüsiline või juriidiline isik, kes ostab kütet, jahutust ja sooja tarbevett isiklikuks lõpptarbimiseks, või kesksest allikast kütte, jahutuse ja sooja tarbeveega varustatava korteri või hoone elanikust või kasutajast füüsiline või juriidiline isik, kellel ei ole lepingut energiatarnijaga;
 
+- 20²) lignotselluloosmaterjal – ligniinist, tselluloosist ja hemitselluloosist koosnev materjal, mille allikaks on mets, puittaimsed energiakultuurid ning metsatööstuse jäägid ja jäätmed;
+
 - 21) lõpptarbija – füüsiline või juriidiline isik, kes ostab energiat energiatarnijaga sõlmitud lepingu alusel;
 
 - 21¹) mitmeotstarbeline hoone – rohkem kui ühe ehitise kasutusotstarbega elamu või mitteelamu, milles elab või mida kasutab lisaks lõpptarbijale lõppkasutaja;
@@ -74,7 +82,15 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 26¹) päritolutunnistuste süsteemihaldaja – süsteemihaldur maagaasiseaduse tähenduses ja põhivõrguettevõtja elektrituruseaduse tähenduses;
 
+- 26²) taastuvenergia müügileping – leping, mille alusel füüsiline või juriidiline isik lepib kokku taastuvenergia ostmises otse tootjalt ning mis hõlmab muu hulgas elektrilepinguid elektrituruseaduse § 3 punkti 8³ mõistes ning taastuvatest energiaallikatest toodetud kütte ja jahutuse müügilepinguid;
+
+- 26³) toetuskava – vahend, kava või mehhanism, mille abil edendatakse taastuvatest energiaallikatest toodetud energia kasutamist ning mis hõlmab muu hulgas investeeringu- ja tegevustoetuseid;
+
+- 26⁴) toiduks mittekasutatav tselluloosmaterjal – peamiselt tselluloosist ja hemitselluloosist koosnev lähteaine, mis on väiksema ligniinisisaldusega kui lignotselluloosmaterjal ning mille alla kuuluvad toidu- ja söödakultuuride jäägid, väikese tärklisesisaldusega rohttaimsed energiakultuurid, haljasväetistaimed enne ja pärast põhikultuure, söödakultuurid ning tööstuslikud jäägid;
+
 - 27) tõhus kaugküte ja -jahutus – kaugkütte- või kaugjahutussüsteem, mis kasutab vähemalt 50 protsenti taastuvenergiat, 50 protsenti heitsoojust, 75 protsenti koostoodetud soojust või 50 protsenti taastuvenergia ja heitsoojuse või koostoodetud soojuse kombinatsiooni;
+
+- 27¹) tõhus koostootmine – soojus- ja elektrienergia koostootmine, mis vastab käesoleva seaduse § 8 lõike 2 alusel kehtestatud nõuetele;
 
 - 28) volitatud isik – juriidiline isik, kellele Vabariigi Valitsus või riigiasutus on delegeerinud volituse arendada, juhtida või hallata energiapoliitika osaks olevat rahastamiskava Vabariigi Valitsuse või riigiasutuse nimel;
 

@@ -38,6 +38,8 @@
 
 - 9) kontrollib, kas käesoleva seaduse § 44 lõikes 4² nimetatud avatud tarne raames müüdava elektrienergia hind on põhjendatud;
 
+- 9¹) hindab taastuvelektrienergia müügilepingutega seotud regulatiivseid ja haldustõkkeid ning esitab juhised selliste lepingute kasutuselevõtmise põhjendamatute tõkete kõrvaldamiseks;
+
 - 10) kontrollib müüja poolt tarbijale esitatud käesoleva seaduse §-s 75¹ nimetatud andmeid;
 
 - 11) kontrollib, kas üldteenuse korras müüdava elektrienergia hind on kooskõlas käesoleva seaduse §-ga 76³;

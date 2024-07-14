@@ -5,3 +5,5 @@
 (2) Käesoleva paragrahvi lõikes 1 nimetatud eesmärkide täitmise arvutamisel ei võeta arvesse biokütuseid, vedelaid biokütuseid ega biomasskütuseid ega nendest toodetud energiat, mis ei vasta käesoleva seaduse § 32³ lõigetes 1–6 kirjeldatud põhimõtetele ega atmosfääriõhu kaitse seaduse § 120 lõike 1 alusel kehtestatud määruses nimetatud kasvuhoonegaaside heitkoguste vähendamise kriteeriumidele ning mille kasutamine ei ole kooskõlas jäätmehierarhiaga jäätmeseaduse tähenduses.
 
 (3) Taastuvenergia osakaal riigi summaarses lõpptarbimises ei või olla väiksem kui Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 taastuvatest energiaallikatest toodetud energia kasutamise edendamise kohta (ELT L 328, 21.12.2018, lk 82–209) I lisa A osas esitatud tabeli kolmandas veerus nimetatud lähteosakaal.
+
+(4) Käesoleva paragrahvi lõikes 1 sätestatud riikliku taastuvenergia eesmärgi saavutamiseks on taastuvenergia projektide ehitamiseks, ajakohastamiseks ja käitamiseks vajaliku loamenetluse kontaktpunktiks Kliimaministeerium.

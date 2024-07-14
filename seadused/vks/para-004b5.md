@@ -1,6 +1,6 @@
 # § 4⁵. Kütuse müügi piirang
 
-(1) Kütuse importimisel, tarbimisse lubamisel ja kütuse maksuladustamise lõpetamisel võib kütuse müüja müüa kütust piiramatus koguses, välja arvatud käesoleva paragrahvi lõikes 4 ja käesoleva seaduse § 4² lõike 1 teises lauses sätestatud juhtudel.
+(1) Kütuse importimise, tarbimisse lubamise ja kütuse maksuladustamise lõpetamise korral võib kütuse müüja müüa kütust piiramatus koguses, välja arvatud käesoleva paragrahvi lõikes 4 sätestatud juhul ja juhul, kui esineb põhjendatud kahtlus, et kütuse müüja jätab käibemaksukohustuse täitmata.
 
 (2) Tarbimisse lubatud kütuse müüja võib kalendrikuus müüa kütust koguses, mille väärtus ei ületa esitatud tagatise jagatist kütuse keskmise müügihinna ja käibemaksuseaduse § 15 lõikes 1 sätestatud käibemaksumäära korrutisega, mille tulemusest on lahutatud tema eelmisel kalendrikuul müüdud kütuse koguse väärtus.
 

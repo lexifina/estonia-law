@@ -22,7 +22,9 @@
 
 - 6) kui tootja on raskustes olev ettevõtja Euroopa Komisjoni raskustes olevate mittefinantsettevõtjate päästmiseks ja ümberkorraldamiseks antava riigiabi suuniste tähenduses;
 
-- 7) kui tootjal on täitmata Euroopa Komisjoni otsuse alusel ebaseaduslikuks ja siseturuga kokkusobimatuks tunnistatud riigiabi tagasimaksmise kohustus.
+- 7) kui tootjal on täitmata Euroopa Komisjoni otsuse alusel ebaseaduslikuks ja siseturuga kokkusobimatuks tunnistatud riigiabi tagasimaksmise kohustus;
+
+- 8) jäätmete ja jääkide bioloogiliselt lagunevast osast ning tööstus- ja olmejäätmete bioloogiliselt lagunevatest komponentidest elektrienergiat tootvate käitiste elektrienergia eest, kui jäätmeseaduse § 136³ lõikes 2 sätestatud sihtarvude täitmine ei ole tõendatud sama paragrahvi lõike 4 alusel kehtestatud korra kohaselt.
 
 (3) Käesoleva seaduse § 59 lõikes 2 nimetatud taotluses esitatakse tootmiseks kasutatud seadmete andmed, toetuse saamiseks õigusaktides ettenähtud andmed ning elektrienergia päritolu selgitamiseks vajalikud põhivõrguettevõtja kehtestatud andmed, kui elektrienergia päritolu ja kogust ei ole võimalik üheselt määrata.
 
@@ -32,7 +34,7 @@
 
 (6) [Kehtetu]
 
-(7) Põhivõrguettevõtja avaldab oma veebilehel järgmise teabe, lähtudes Euroopa Parlamendi ja nõukogu direktiivist 2009/28/EÜ taastuvatest energiaallikatest toodetud energia kasutamise edendamise kohta ning direktiivide 2001/77/EÜ ja 2003/30/EÜ muutmise ja hilisema kehtetuks tunnistamise kohta (ELT L 140, 05.06.2009, lk 16–62) ning Euroopa Parlamendi ja nõukogu direktiivis 2004/8/EÜ soojus- ja elektrienergia koostootmise stimuleerimiseks siseturu kasuliku soojuse nõudluse alusel, millega muudetakse direktiivi 92/42/EMÜ (ELT L 052, 21.02.2004, lk 50–60), sätestatud eesmärkidest:
+(7) Lähtudes Euroopa Parlamendi ja nõukogu direktiivist (EL) 2018/2001 taastuvatest energiaallikatest toodetud energia kasutamise edendamise kohta (ELT L 328, 21.12.2018, lk 82–209) ning Euroopa Parlamendi ja nõukogu direktiivis (EL) 2018/2002, millega muudetakse direktiivi 2012/27/EL, milles käsitletakse energiatõhusust (ELT L 328, 21.12.2018, lk 210–230), sätestatud eesmärkidest, avaldab põhivõrguettevõtja oma veebilehel järgmise teabe:
 
 - 1) taastuvast energiaallikast ning tõhusa koostootmise režiimil toodetava elektrienergia koguse prognoos järgmise kalendrikuu ja järgmise kalendriaasta kohta;
 
@@ -48,6 +50,10 @@
 
 - 3) käesoleva paragrahvi lõikes 5 sätestatud elektrienergia koguse saavutamise prognoos jooksva kalendriaasta kohta, võttes aluseks eelmistel kuudel tuuleenergiast tegelikult toodetud elektrienergia koguse;
 
-- 4) käesoleva paragrahvi lõikes 3 nimetatud andmete loetelu ja nende esitamise kord.
+- 4) käesoleva paragrahvi lõikes 3 nimetatud andmete loetelu ja nende esitamise kord;
+
+- 5) toetusvahendite järgmise viie aasta eeldatava eelarve või eelarve planeerimise piirangute puhul järgmise kolme aasta eeldatava eelarve.
 
 (8) Kui käesoleva seaduse § 59⁴ lõike 5, § 59⁵ lõike 1 või § 59⁶ lõike 1 alusel välja kuulutatud vähempakkumise võitnud tootja võõrandab oma vähempakkumises kasutatud tootmisseadme pärast § 59⁴ lõikes 11, § 59⁵ lõikes 5 või § 59⁶ lõikes 8 nimetatud korralduse vastuvõtmist, läheb toetuse saamise õigus üle tootmisseadme uuele elektrienergia tootjast omanikule. Tootmisseadme uus omanik teavitab vähempakkumise läbiviijat tootmisseadme omandamisest 14 päeva jooksul pärast tootmisseadme omandamist.
+
+(9) Käesoleva seaduse § 59, 59⁴, 59⁵ või 59⁶ alusel määratud toetuse maksab põhivõrguettevõtja välja vastavalt tootja väljamakse taotlusele. Tootja ei saa taotleda toetuse väljamaksmist tagantjärele enam kui ühe aasta eest.

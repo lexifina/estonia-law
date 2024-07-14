@@ -41,3 +41,7 @@
 - 3) elektrienergia on toodetud tootmisseadmega, mille summaarne nimisoojusvõimsus on üle 100 MW, ja tootmisel on kasutatud tõhusa koostootmise tehnoloogiat või ainult elektrienergiat tootvate käitiste puhul on saavutatud elektritootmise netokasutegur vähemalt 36 protsenti;
 
 - 4) elektrienergia tootmisel on rakendatud biomassist tekkiva süsinikdioksiidi kogumist ja säilitamist.
+
+(14) Biomasskütustest üksnes elektrienergiat tootvate tootmisseadmete toodetud elektrienergiat võetakse käesoleva paragrahvi lõike 2 kohaldamisel ning elektrituruseaduse §-des 59, 59⁴, 59⁵ ja 59⁶ sätestatud toetuse maksmisel arvesse juhul, kui need ei kasuta ühe kuu arvestuses peamise kütusena fossiilkütust ja kui käesoleva seaduse § 8 lõike 1 kohase aruande järgi ei ole tõhusa koostootmise tehnoloogiat võimalik kulutõhusalt rakendada.
+
+(15) Käesoleva paragrahvi lõike 2 kohaldamisel võetakse biokütuseid ja vedelaid biokütuseid arvesse juhul, kui need vastavad käesoleva seaduse §-s 32³ ning atmosfääriõhu kaitse seaduse alusel sätestatud biokütuse nõuetele ja säästlikkuse kriteeriumitele.
