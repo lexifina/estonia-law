@@ -18,6 +18,8 @@
 
 - 1) kelle tegevus seoses omandamisega vastab krediidivahendaja kindla ja usaldusväärse juhtimise põhimõtetele, mille hulka kuulub vastutustundliku laenamise põhimõtete tundmine ja rakendamine;
 
-- 2) kes pärast osaluse omandamist või suurendamist valib, nimetab või määrab krediidivahendaja juhiks üksnes sellise isiku, kes vastab käesoleva seaduse §-s 39 sätestatud nõuetele;
+- 1¹) kes on laitmatu ärialase mainega;
+
+- 2) kes pärast osaluse omandamist või suurendamist valib, nimetab või määrab krediidivahendaja juhiks üksnes sellise isiku, kes vastab käesoleva seaduse §-s 39 sätestatud nõuetele.
 
 - 3) [Kehtetu]

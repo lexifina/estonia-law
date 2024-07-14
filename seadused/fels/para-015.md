@@ -22,7 +22,7 @@
 
 (9) Finantsinspektsioon ei anna luba lihtsustatud finantsseisundi taastamise kava koostamiseks krediidiasutusele või konsolideerimisgrupile, kelle maksejõuetus ning sellele järgnev lõpetamine ja likvideerimine võivad avaldada olulist mõju finantsturgudele, muudele krediidiasutustele, rahastamistingimustele või majandusele laiemalt.
 
-(10) Kui Finantsinspektsiooni hinnangul ei ole luba lihtsustatud finantsseisundi taastamise kava koostamiseks enam õigustatud, võib Finantsinspektsioon igal ajal loa tühistada ja nõuda finantsseisundi taastamise kava koostamist täies mahus. Finantsinspektsioon annab mõistliku tähtaja uue finantsseisundi taastamise kava koostamiseks.
+(10) Kui Finantsinspektsiooni hinnangul ei ole luba lihtsustatud finantsseisundi taastamise kava koostamiseks enam õigustatud, võib Finantsinspektsioon igal ajal loa kehtetuks tunnistada ja nõuda finantsseisundi taastamise kava koostamist täies mahus. Finantsinspektsioon annab mõistliku tähtaja uue finantsseisundi taastamise kava koostamiseks.
 
 (11) Käesoleva paragrahvi lõikes 8 nimetatud luba ei mõjuta Finantsinspektsiooni õigust rakendada kriisiennetus- või kriisilahendusmeedet.
 

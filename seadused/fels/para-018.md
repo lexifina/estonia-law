@@ -28,7 +28,7 @@
 
 (4) Kui Finantsinspektsioon on konsolideerimisgrupi kriisilahendusasutus, esitab ta ettepaneku ühisotsuse kohta teise asjaomase lepinguriigi kriisilahendusasutusele.
 
-(4¹) Kui rohkem kui üks samasse globaalsesse süsteemselt olulisse ettevõtjasse kuuluv globaalne süsteemselt oluline krediidiasutus on kriisilahendussubjekt, arutab Finantsinspektsioon kriisilahendussubjekti kriisilahendusasutuse või konsolideerimisgrupi tasandi kriisilahendusasutusega Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 72e kohaldamist ja kohandamist ning nad lepivad vajaduse korral kooskõlas globaalse süsteemselt olulise ettevõtja kriisilahendusstrateegiaga kokku asjakohaste nõuete kogusumma.
+(4¹) Kui rohkem kui üks samasse globaalsesse süsteemselt olulisse ettevõtjasse kuuluv globaalne süsteemselt oluline krediidiasutus on kriisilahendussubjekt või kolmanda riigi ettevõtja, mis Euroopa Liidus asutatuna oleks käsitatav kriisilahendussubjektina, arutab Finantsinspektsioon kriisilahendussubjekti kriisilahendusasutuse või konsolideerimisgrupi tasandi kriisilahendusasutusega Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 72e kohaldamist ja kohandamist ning nad lepivad vajaduse korral kooskõlas globaalse süsteemselt olulise ettevõtja kriisilahendusstrateegiaga kokku asjakohaste nõuete kogusumma.
 
 (4²) Käesoleva paragrahvi lõikes 4¹ nimetatud erisust võib kohaldada tingimusel, et:
 
@@ -36,7 +36,7 @@
 
 - 2) seda ei kohaldata selleks, et kõrvaldada kriisilahenduse konsolideerimisgruppide vahelistest riskipositsioonidest tulenevaid erinevusi;
 
-- 3) käesoleva seaduse § 17⁴ lõike 4 punktis 1 ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 12 nimetatud summade kogusumma üksikute kriisilahendussubjektide puhul ei tohi olla väiksem kui käesoleva seaduse § 17⁴ lõike 4 punktis 2 ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 12 nimetatud summade kogusumma.
+- 3) käesoleva seaduse § 17⁴ lõike 4 punktis 1 ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 12a punktis a nimetatud summade kogusumma üksikute kriisilahendussubjektide ja kolmanda riigi ettevõtjate, mis Euroopa Liidus asutatuna oleksid käsitatavad kriisilahendussubjektidena, puhul ei tohi olla väiksem kui § 17⁴ lõike 4 punktis 2 ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 12a punktis b nimetatud summade kogusumma.
 
 (5) Finantsinspektsioon peab jõudma teise asjaomase lepinguriigi kriisilahendusasutusega ühisotsusele konsolideerimisgrupi miinimumnõude määramise kohta nelja kuu jooksul käesoleva paragrahvi lõikes 4 nimetatud ettepaneku esitamisest või selle saamisest arvates.
 

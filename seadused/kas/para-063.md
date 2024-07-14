@@ -8,7 +8,7 @@
 
 - 2) krediidiasutusesisese informatsiooni ja dokumentide liikumise korra;
 
-- 3) krediidiasutuse arvel ning klientide nimel ja arvel tehingute ja toimingute tegemise korra, sealhulgas tarbijale krediidi andmiseks tarbija maksevõime hindamise, tarbijale teabe andmise ning krediidilepingu tagatiseks oleva vara hindamise korra, samuti nõustamisteenuse osutamise ja tarbija vaidluste lahendamise korra;
+- 3) krediidiasutuse arvel ning klientide nimel ja arvel tehingute ja toimingute tegemise korra, sealhulgas tarbijale krediidi andmiseks tarbija maksevõime hindamise, krediidilepingu tingimuste täitmise jälgimise ja krediidilepingu muutmise korra, asjakohasel juhul ka võlaõigusseaduse §-s 416¹ sätestatud võla ümberkujundamise abinõude rakendamiseks, ning tarbijale teabe andmise ja krediidilepingu tagatiseks oleva vara hindamise korra, samuti nõustamisteenuse osutamise ja tarbija vaidluste lahendamise korra;
 
 - 3¹) tehingute ja toimingute tegemise korra krediidiasutuse segavaldusettevõtjaga ja sellise emaettevõtja teise tütarettevõtjaga ning sisekontrolli protseduurid tehingutest ja toimingutest tulenevate riskide juhtimiseks ja aruannete esitamiseks;
 

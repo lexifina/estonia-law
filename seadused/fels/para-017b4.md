@@ -14,9 +14,9 @@
 
 (3) Finantsinspektsioon kehtestab käesoleva paragrahvi lõike 1 punktis 2 ja lõike 2 punktis 2 nimetatud omavahendite ja kõlblike kohustuste täiendava nõude, kui käesoleva paragrahvi lõike 1 punktis 1 või lõike 2 punktis 1 nimetatud nõue ei ole piisav, et täita käesoleva seaduse miinimumnõudele sätestatud tingimusi.
 
-(4) Käesoleva seaduse § 18 lõike 4¹ kohaldamisel, kui rohkem kui üks samasse globaalsesse süsteemselt olulisse ettevõtjasse kuuluv üksus on kriisilahendussubjekt, arvutab Finantsinspektsioon käesoleva paragrahvi lõikes 3 nimetatud nõuete summa:
+(4) Käesoleva seaduse § 18 lõike 4¹ kohaldamisel, kui rohkem kui üks samasse globaalsesse süsteemselt olulisse ettevõtjasse kuuluv üksus on kriisilahendussubjekt või kolmanda riigi ettevõtja, mis Euroopa Liidus asutatuna oleks käsitatav kriisilahendussubjektina, arvutab Finantsinspektsioon käesoleva paragrahvi lõikes 3 nimetatud nõuete summa:
 
-- 1) iga kriisilahendussubjekti kohta eraldi;
+- 1) iga kriisilahendussubjekti ja kolmanda riigi ettevõtja, mis Euroopa Liidus asutatuna oleks käsitatav kriisilahendussubjektina, kohta eraldi;
 
 - 2) Euroopa Liidus tegutseva emaettevõtja puhul, nagu see oleks globaalse süsteemselt olulise ettevõtja ainus kriisilahendussubjekt.
 

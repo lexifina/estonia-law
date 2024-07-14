@@ -6,7 +6,7 @@
 
 - 1) pakutavate krediidilepingute ja osutatavate teenuste tundmine;
 
-- 2) krediidilepingute ettevalmistamine ja sõlmimine, sealhulgas tarbija krediidivõimelisuse hindamine, ning krediidilepingu täitmise tingimused, samuti tarbijakrediidi pakkumisele kohaldatavad tingimused;
+- 2) krediidilepingute ettevalmistamine ja sõlmimine, sealhulgas tarbija krediidivõimelisuse hindamine, ning krediidilepingu täitmise tingimused ja selle muutmise tingimused, samuti tarbijakrediidi pakkumisele kohaldatavad tingimused;
 
 - 3) krediidi vahendamise ja nõustamisteenuse osutamise tingimused;
 

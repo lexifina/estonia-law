@@ -1,6 +1,6 @@
 # § 28. Oluline osalus
 
-(1) Oluline osalus käesoleva seaduse tähenduses on otsene või kaudne osalus krediidiandja aktsia- või osakapitalis, mis on vähemalt 20 protsenti äriühingu aktsia- või osakapitalist, seda väljendavatest kõigist õigustest või kõigist häältest äriühingus, või osalus, mis võimaldab saavutada olulise mõju äriühingu juhtorganite üle.
+(1) Oluline osalus käesoleva seaduse tähenduses on otsene või kaudne osalus krediidiandja või -vahendaja aktsia- või osakapitalis, mis on vähemalt 20 protsenti äriühingu aktsia- või osakapitalist, seda väljendavatest kõigist õigustest või kõigist häältest äriühingus, või osalus, mis võimaldab saavutada olulise mõju äriühingu juhtorganite üle.
 
 (2) Osalus on otsene, kui isik omab või teostab seda isiklikult.
 

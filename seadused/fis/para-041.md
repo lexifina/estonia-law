@@ -30,6 +30,8 @@
 
 (5⁷) Varapõhise tokeni emitendi või välisriigi varapõhise tokeni emitendi Eesti filiaali järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks emiteeritud krüptovara väärtuse aritmeetiline keskmine, mis on arvutatud Inspektsioonile esitatud aruannete andmetel eelmise aasta 31. detsembri ning jooksva aasta 31. märtsi ja 30. juuni seisuga.
 
+(5⁸) Krediidiinkasso järelevalvetasu mahuosa ettemakse arvutamisel võetakse aluseks tema või välisriigi krediidiinkasso Eesti filiaali hallatavate krediidilepingute ja nendest tulenevate nõuete koondjäägi kogusumma aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud aruannete andmete põhjal eelmise aasta 31. detsembri ning jooksva aasta 31. märtsi ja 30. juuni seisuga, või tema eelmise aasta kasumiaruandes kajastatud äritulu.
+
 (6) Lõpetamise korral võetakse aluseks likvideerimisbilanss.
 
 (7) Järelevalvetasu ettemakse arvutamisel käesoleva paragrahvi lõigetes 1 ja 2 sätestatud alustel lähtutakse üksnes sellise kvartalilõpu seisu andmetest, kui rahastamiskohustuslasel oli vastavaks tegevuseks Finantsinspektsiooni väljastatud kehtiv tegevusluba.
