@@ -52,6 +52,8 @@
 
 - 2) tagatisvara halduril pandikirjaportfelli omandavale krediidiasutusele pandikirjaseaduse § 45 alusel pandikirjaportfelli tervikuna võõrandamise lepingu sõlmimiseks ja täitmiseks.
 
+(4⁵) Krediidiasutusel on õigus avaldada pangasaladust sisaldavaid andmeid krediidiostjale ja asjakohasel juhul krediidiinkassole krediidiinkassode ja -ostjate seaduses sätestatud juhtudel ja ulatuses.
+
 (5) Kirjalikus või elektroonilises vormis või täitemenetluse seadustiku §-s 63 sätestatud täitmisregistri (edaspidi täitmisregister) kaudu esitatud järelepärimise vastusena peab krediidiasutus avaldama pangasaladuse:
 
 - 1) kohtule kohtumenetlust reguleerivates seadustes ettenähtud juhtudel ja korras;

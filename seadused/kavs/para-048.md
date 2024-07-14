@@ -24,6 +24,8 @@
 
 - 7) tarbijaga peetud krediidi andmise või krediidilepingu täitmisega seotud kirjavahetus;
 
+- 7¹) krediidilepingu muudatused koos asjakohase teabevahetusega, sealhulgas võlaõigusseaduse §-s 416¹ sätestatud võla ümberkujundamise kohta;
+
 - 8) dokumendid tarbija krediidivõimelisuse hindamise aluseks olevate andmete kontrollimise kohta;
 
 - 9) hüpoteekkrediidiandja või -vahendaja puhul dokumendid tagatiseks oleva kinnisvara kontrollimise, kindlustamise ja hindamise kohta, sealhulgas kinnisvara hindaja hinnang tagatise maksumuse kohta.

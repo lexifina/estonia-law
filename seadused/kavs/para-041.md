@@ -12,4 +12,4 @@
 
 (3) Krediidiandja või -vahendaja esitab audiitori valimise või määramise korral Finantsinspektsioonile tema nime ja audiitori kinnituse, et tema suhtes puuduvad asjaolud, mis välistavad õiguse olla krediidiandja või -vahendaja audiitor.
 
-(4) Krediidiandja või -vahendaja on kohustatud juhtide ja audiitori valimise või määramise kavatsusest, samuti nende tagasiastumisest või enne volituste tähtaja lõppemist tagasikutsumise algatamisest teavitama Finantsinspektsiooni vähemalt kümme päeva enne vastava otsuse tegemist või viivitamata pärast vastava avalduse saamist.
+(4) Krediidiandja ja -vahendaja on kohustatud juhtide ja audiitori valimise või määramise või ametiaja pikendamise kavatsusest, samuti nende tagasikutsumisest või enne volituste tähtaja lõppemist tagasikutsumise algatamisest teavitama Finantsinspektsiooni vähemalt kümme päeva enne vastava otsuse tegemist või viivitamata pärast vastava avalduse saamist.

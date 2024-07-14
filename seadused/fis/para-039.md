@@ -8,7 +8,7 @@
 
 - 3) väärtpaberite keskdepositooriumi ja pensioniregistri pidaja ja väärtpaberiarveldussüsteemi korraldaja korral õigusakti kohaselt nõutavast kõrgeimast minimaalsest omakapitali summast;
 
-- 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse, krediidiandja, fondivalitseja ja määratud väljamaksetega tööandja pensionifondi korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsia-, osa- või algkapitali summast;
+- 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse, krediidiandja, krediidiinkasso, fondivalitseja ja määratud väljamaksetega tööandja pensionifondi korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsia-, osa- või algkapitali summast;
 
 - 5) pensionifondi fondivalitseja korral õigusakti kohaselt nõutavast algkapitali minimaalsest summast;
 
@@ -27,6 +27,8 @@
 - 1¹) krediidiandja või välisriigi krediidiandja filiaali korral 0,01–1 protsendiga krediidiandja või vastava Eesti filiaali tarbijatele väljastatud tarbimiskrediidi jäägist;
 
 - 1²) krediidivahendaja või välisriigi krediidivahendaja Eesti filiaali korral 0,01–1 protsendiga krediidivahendaja või vastava Eesti filiaali tarbijatele vahendatud tarbimiskrediidi summast;
+
+- 1³) krediidiinkasso või välisriigi krediidiinkasso Eesti filiaali korral 0,01–1 protsendiga krediidiinkasso poolt hallatavate krediidilepingute ja nendest tulenevate nõuete koondjäägist või 0,1–0,7 protsendiga ärituludest;
 
 - 2) investeerimisühingu või välisriigi investeerimisühingu Eesti filiaali korral 0,05 kuni 0,3 protsendiga investeerimisühingu või vastava Eesti filiaali varast;
 

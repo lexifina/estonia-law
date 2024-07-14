@@ -12,12 +12,20 @@
 
 - 4) ta ei ole suuteline korraldama krediidiandja või -vahendaja tegevust selliselt, et tarbijate huvid oleksid piisavalt kaitstud;
 
-- 5) ta on esitanud Finantsinspektsioonile valeinformatsiooni või jätnud olulise informatsiooni esitamata;
+- 5) ta ei ole varasemas suhtluses järelevalveasutustega tegutsenud läbipaistvalt, avatult ja koostöövalmilt, sealhulgas on ta esitanud järelevalveasutustele valeinformatsiooni või jätnud olulise informatsiooni esitamata;
 
-- 6) teda on karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest või terrorikuriteo või selle toimepanemisele suunatud tegevuse rahastamise või toetamise eest ning tema vastavad karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud või tema suhtes on kohaldatud rahvusvahelist sanktsiooni.
+- 6) teda on karistatud varavastase, majandusalase, ametialase, avaliku usalduse vastase või isikuvastase süüteo või terrorikuriteo või selle toimepanemisele suunatud tegevuse rahastamise või toetamise eest või tarbijakrediidi väljastamisega seotud süüteo eest ja karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud, tema suhtes on kohaldatud rahvusvahelist sanktsiooni või ta tegeleb või on tegelenud liigkasuvõtmisega.
 
 (3) Krediidiandja või -vahendaja juhiks, samuti selle emaettevõtja või sellega samasse konsolideerimisgruppi kuuluva äriühingu nõukogu või juhatuse liikmeks on keelatud valida või määrata isikut, kelle varasem tegevus on kaasa toonud äriühingu pankroti või sundlikvideerimise või tegevusloa kehtetuks tunnistamise või kelle suhtes kehtib ettevõtluskeeld või kelle varasem tegevus äriühingu juhina on näidanud, et ta ei ole suuteline korraldama äriühingu juhtimist selliselt, et äriühingu aktsionäride, osanike, liikmete, võlausaldajate ja tarbijate huvid oleksid küllaldaselt kaitstud, või kelle varasem tegevus on näidanud, et ta muul mõjuval põhjusel ei ole sobiv äriühingut juhtima.
 
-(4) Krediidiandja või -vahendaja juhiks ei või määrata isikut, kellele või kellega seotud äriühingule on tehtud korduvalt ettekirjutus või rakendatud muid karistusi vastutustundliku laenamise nõuete rikkumise, võlaõigusseaduse §-s 406² sätestatud krediidi kulukuse määra ülempiiri ületamise või võlaõigusseaduse § 113² kohaselt tarbijalt nõutava sissenõudmiskulude hüvitise piirangu rikkumise eest.
+(4) Käesoleva paragrahvi lõike 2 punktis 6 käsitatakse liigkasuvõtmisena eelkõige olukordi, kus isik ise või temaga seotud äriühing on süstemaatiliselt väljastanud tarbijakrediiti või seda on tehtud tema juhtimisel selliselt, et:
+
+- 1) on rikutud vastutustundliku laenamise põhimõtet;
+
+- 2) väljastatud krediidi kulukuse määr on ületanud võlaõigusseaduse §-s 406² sätestatud krediidi kulukuse määra ülempiiri;
+
+- 3) maksetega viivitamise eest on nõutud ebamõistlikus ulatuses viivitusintressi või sissenõudmiskulude hüvitamist või
+
+- 4) on ilmnenud muid eeltoodud olukordadele sarnaseid olukordi.
 
 (5) Krediidiandja või -vahendaja juhid on kohustatud regulaarselt üle vaatama käesoleva seaduse alusel kehtestatud eeskirjad ja muud protseduurireeglid, hindama nende tulemuslikkust ning rakendama asjakohaseid meetmeid puuduste kõrvaldamiseks.

@@ -30,6 +30,8 @@
 
 (5⁷) Varapõhise tokeni emitendi või välisriigi varapõhise tokeni emitendi Eesti filiaali järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks emiteeritud krüptovara väärtuse aritmeetiline keskmine, mis on arvutatud Inspektsioonile esitatud aruannete andmete põhjal eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga.
 
+(5⁸) Krediidiinkasso järelevalvetasu mahuosa lõppmakse arvutamisel võetakse aluseks tema või välisriigi krediidiinkasso Eesti filiaali hallatavate krediidilepingute ja nendest tulenevate nõuete koondjäägi kogusumma aritmeetiline keskmine, mis on arvutatud tema Inspektsioonile esitatud aruannete andmete põhjal eelmise aasta 31. märtsi, 30. juuni, 30. septembri ja 31. detsembri seisuga, või tema eelmise aasta kasumiaruandes kajastatud äritulu.
+
 (6) Rahastamiskohustuse tekkimisel kalendriaasta kestel võetakse järgneva eelarveaasta järelevalvetasu mahuosa lõppmakse arvutamisel aluseks käesoleva paragrahvi lõigetes 1–3 sätestatud vara, tarbimiskrediidi jääk 31. detsembri seisuga või brutokindlustusmaksete, määratud väljamaksetega tööandja pensionifondi tehtud sissemaksete või maksetehingute kogusumma, arvestades käesoleva seaduse §-s 44¹ sätestatut.
 
 (7) Lõpetamise korral võetakse aluseks likvideerimisbilanss.
