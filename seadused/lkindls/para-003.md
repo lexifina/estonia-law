@@ -4,4 +4,4 @@
 
 (2) Liikluses ei tohi kasutada kindlustuskohustusega hõlmatud sõidukit, millel ei ole kohustuslikku liikluskindlustust või automaatset liikluskindlustust (edaspidi koos liikluskindlustus).
 
-(3) Välisriigis põhiasukohta omava sõiduki juhil peab liikluses osalemise korral kaasas olema poliis, roheline kaart või muu kohustusliku lepingu olemasolu tõendav dokument.
+(3) Välisriigis põhiasukohta omava sõiduki ja liiklusregistris registreerimise kohustuseta sõiduki juhil peab liikluses osalemise korral kaasas olema poliis, roheline kaart või muu kohustusliku lepingu olemasolu tõendav dokument, mille võib esitada ka elektroonilisel kujul.
