@@ -12,6 +12,8 @@
 
 (2) Kindlustusandja on kohustatud tagama, et kõiki andmeid, millele tal on ligipääs, töödeldakse üksnes käesoleva paragrahvi lõikes 1 toodud eesmärgil.
 
+(2¹) Lisaks käesoleva paragrahvi lõikes 1 sätestatule on fondil õigus andmeid töödelda tagasinõude esitamiseks, automaatse liikluskindlustuse rakendamiseks, fondi omavahendite arvutamiseks, liikluskindlustuse statistika ja uuringute tegemiseks, järelevalveks kindlustuskohustuse täitmise üle ning käesoleva seaduse §-s 69 nimetatud halduslepinguga võetud ülesannete täitmiseks.
+
 (3) Registri vastutav töötleja tagab oma veebilehel võimaluse teha avalik päring, mille kaudu saab sõiduki registreerimismärgi või tehasetähise alusel kontrollida registrist andmeid:
 
 - 1) sõiduki suhtes sõlmitud lepingu ja selle kinnituseks väljastatud poliisi olemasolu kohta;
