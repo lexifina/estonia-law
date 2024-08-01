@@ -14,7 +14,7 @@
 
 (6) Õppealajuhataja, õpetajate, tugispetsialistide ning teiste õppe- ja kasvatusalal töötavate isikute ametikohtade täitmiseks korraldab direktor avaliku konkursi, kui välislepingus ei ole sätestatud teisiti. Konkursi läbiviimise korra kehtestab kooli hoolekogu direktori ettepanekul.
 
-(7) Kui õpetaja vaba ametikoha täitmiseks korraldatud konkursil ei leita kvalifikatsiooninõuetele vastavat õpetajat, võib direktor sõlmida tähtajalise töölepingu kuni üheks aastaks isikuga, kellel on vähemalt keskharidus ning kelle kvalifikatsioon ja pedagoogiline kompetentsus on piisavad, et tagada kooli õppekavas määratud õpieesmärkide täitmine ning õpitulemuste saavutamine. Sellisel juhul korraldab direktor aasta jooksul uue avaliku konkursi.
+(7) Kui õpetaja vaba ametikoha täitmiseks korraldatud konkursil ei leita kvalifikatsiooninõuetele vastavat õpetajat, võib direktor sõlmida tähtajalise töölepingu kuni üheks aastaks isikuga, kellel on vähemalt keskharidus, kelle kvalifikatsioon ja pedagoogiline kompetentsus on piisavad, et tagada kooli õppekavas määratud õpieesmärkide täitmine ja õpitulemuste saavutamine, ning kelle eesti keele oskus vastab keeleseaduses ja selle alusel kehtestatud nõuetele. Sellisel juhul korraldab direktor aasta jooksul uue avaliku konkursi.
 
 (8) [Kehtetu]
 
