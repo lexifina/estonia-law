@@ -4,6 +4,8 @@
 
 (2) Pädev asutus teeb hoonestusloa menetluse algatamise või sellest keeldumise otsuse käesoleva seadustiku § 113⁷ lõikes 3, § 113⁹ lõikes 3 või § 113¹¹ lõikes 4 sätestatud tähtaja jooksul. Põhjendatud juhul on pädeval asutusel õigus tähtaega pikendada.
 
+(2¹) Hoonestusloa menetlus algatatakse ehitisregistris. Esitatud taotluse andmed ja dokumendid kannab ehitisregistrisse pädev asutus.
+
 (3) Hoonestusloa menetluse algatamisel määrab pädev asutus:
 
 - 1) isiku, kelle taotlust hakatakse menetlema;
