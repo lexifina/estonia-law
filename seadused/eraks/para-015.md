@@ -2,7 +2,7 @@
 
 (1) Õppekeel määratakse erakooli põhikirjas, ühisõppekava korral ühisõppekava koostöölepingus.
 
-(1¹) Gümnaasiumi õppekeele määramisel lähtutakse põhikooli- ja gümnaasiumiseadusega kehtestatud nõuetest, kui gümnaasiumi pidaja osanik, aktsionär, asutaja või liige on riik või kohalik omavalitsus. Nimetatud gümnaasiumis või selle üksikutes klassides võib õpe toimuda eesti keelest erinevas keeles või kakskeelsena, kui erakooli arengukavast lähtuval nõukogu ettepanekul ja kooli pidaja taotlusel annab selleks loa Vabariigi Valitsus.
+(1¹) Põhikooli ja gümnaasiumi õppekeele määramisel lähtutakse põhikooli- ja gümnaasiumiseadusega kehtestatud nõuetest, kui põhikooli või gümnaasiumi pidaja osanik, aktsionär, asutaja või liige on riik või kohalik omavalitsus.
 
 (2) Põhikoolis ja gümnaasiumis, kus eesti keel ei ole õppekeeleks, on eesti keele õpe kohustuslik riikliku õppekavaga määratud mahus, et lõpetaja võiks järgmisel haridustasemel jätkata õpinguid eesti keeles.
 
