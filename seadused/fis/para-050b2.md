@@ -1,14 +1,14 @@
 # § 50². Õigusrikkumistest teavitamine
 
-(1) Inspektsioon kehtestab sise-eeskirjad finantsjärelevalve subjekti tegevust reguleerivas õigusaktis sätestatud kohustuse rikkumise või võimaliku rikkumise kohta Inspektsioonile esitatud teavituse (edaspidi käesolevas paragrahvis teavitus) vastuvõtmiseks ja töötlemiseks. Käesoleva lõike esimeses lauses sätestatut ei kohaldata õigusaktiga sätestatud juhul Inspektsioonile teabe esitamisele.
+(1) Inspektsioon kehtestab sise-eeskirjad finantsjärelevalve subjekti tegevust reguleerivas õigusaktis sätestatud kohustuse rikkumise või võimaliku rikkumise kohta Inspektsioonile esitatud teavituse (edaspidi käesolevas paragrahvis teavitus) vastuvõtmiseks ja töötlemiseks, arvestades tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seaduses ja selle alusel kehtestatud õigusaktides sätestatut. Käesoleva lõike esimeses lauses sätestatut ei kohaldata muu õigusaktiga sätestatud juhul Inspektsioonile teabe esitamisele.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud sise-eeskirjadega määratakse kindlaks:
 
-- 1) teavituse vastuvõtmise ning tagasiside ja selgituste andmise eest vastutavad töötajad;
+- 1) teavituse vastuvõtmise, järelmeetmete võtmise ning tagasiside ja selgituste andmise eest vastutavad töötajad;
 
 - 2) teavituse vastuvõtmiseks ning tagasiside ja selgituste andmiseks kasutatavad sõltumatud suhtluskanalid;
 
-- 3) teavituse vastuvõtmise ja töötlemise kord;
+- 3) teavituse vastuvõtmise, töötlemise ja järelmeetmete võtmise kord;
 
 - 4) teavituse kohta tagasiside andmise kord, sealhulgas tagasiside viis, sisu ja aeg;
 

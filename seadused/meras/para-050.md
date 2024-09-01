@@ -34,4 +34,6 @@
 
 (4) Selle makseasutuse sise-eeskirjad, kes pakub üksnes käesoleva seaduse § 3 lõike 1 punktis 8 nimetatud makseteenust, ei pea sisaldama käesoleva paragrahvi lõike 3 punktis 12 nimetatud korda.
 
+(4¹) Makseasutus ja e-raha asutus kehtestavad oma töötajatele käesolevas seaduses sätestatud nõuete rikkumisest teavitamise korra ja loovad vastavalt tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seaduse §-le 8 teavituskanali, mis võimaldab asutusesisest õigusrikkumisest teavitamist. Õigusrikkumisest teavitamisel kohaldatakse teavitaja kaitset tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seaduse ja selle alusel kehtestatud õigusaktide tähenduses.
+
 (5) Valdkonna eest vastutav minister võib määrusega kehtestada sise-eeskirjadele esitatavad täpsemad nõuded.

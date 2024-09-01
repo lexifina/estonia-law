@@ -1,4 +1,4 @@
-# § 343. Fondivalitseja töötaja kohustus Finantsinspektsiooni teavitada
+# § 343. Õigusrikkumisest teavitamine
 
 (1) Fondivalitseja töötaja on kohustatud Finantsinspektsioonile viivitamata kirjalikult teatama asjaoludest, mille tagajärjeks on või võib olla:
 
@@ -8,4 +8,4 @@
 
 (2) Käesoleva paragrahvi lõike 1 kohaselt Finantsinspektsioonile andmete esitamisega ei riku fondivalitseja töötaja või muu fondivalitseja tegevusega seotud kolmas isik talle õigusakti või lepinguga pandud andmete saladuses hoidmise kohustust.
 
-(3) Fondivalitseja kehtestab oma töötajatele käesolevas seaduses sätestatud nõuete rikkumisest teavitamise korra, mis võimaldab sõltumatut õigusrikkumisest teavitamist.
+(3) Fondivalitseja kehtestab oma töötajatele käesolevas seaduses sätestatud nõuete rikkumisest teavitamise korra ja loob vastavalt tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seaduse §-le 8 teavituskanali, mis võimaldab asutusesisest õigusrikkumisest teavitamist. Õigusrikkumisest teavitamisel kohaldatakse teavitaja kaitset tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seaduse ja selle alusel kehtestatud õigusaktide tähenduses.

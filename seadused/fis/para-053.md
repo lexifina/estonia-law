@@ -30,7 +30,7 @@
 
 - 1) käesoleva seaduse § 50² lõikes 2 nimetatud teave;
 
-- 2) selgitus, et teavituse võib esitada kirjalikus ja püsivat kirjalikku taasesitamist võimaldavas vormis, telefoni teel ning kohtumisel Inspektsiooni määratud töötajaga;
+- 2) selgitus, et teavituse võib esitada kirjalikus ja püsivat kirjalikku taasesitamist võimaldavas vormis, telefoni või muu häälsõnumivahetuse süsteemi teel ning kohtumisel Inspektsiooni määratud töötajaga;
 
 - 3) kinnitus, et teavitajal on õigus jääda anonüümseks;
 
@@ -44,7 +44,9 @@
 
 - 8) viide käesoleva seaduse § 50³ lõigetes 5 ja 6 sätestatule;
 
-- 9) teavituste vastuvõtmise ja töötlemise statistika isikustamata kujul.
+- 9) teavituste vastuvõtmise ja töötlemise statistika isikustamata kujul;
+
+- 10) viide tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seaduses ja selle alusel kehtestatud õigusaktis sätestatud kaitsemeetmetele.
 
 (3²) Inspektsioon avaldab oma veebilehel lingid, mille kaudu käesoleva seaduse § 2 lõikes 1 nimetatud õigusaktid on Riigi Teatajast kättesaadavad.
 
