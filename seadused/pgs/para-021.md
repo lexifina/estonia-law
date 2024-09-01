@@ -1,17 +1,13 @@
 # § 21. Õppekeel
 
-(1) Kooli või klassi õppekeeleks loetakse keel, milles toimuv õpe moodustab vähemalt 60 protsenti riiklikes õppekavades määratud väikseimast lubatud õppe koormusest. Kui õpe ei toimu üheski keeles 60 protsendi ulatuses, loetakse õpe kakskeelseks. Kakskeelse õppe puhul käsitatakse õppekeeltena kahte keelt, milles toimub enamus õppest.
+(1) Põhikooli ja gümnaasiumi õppekeel on eesti keel.
 
-(2) Põhikooli õppekeel on eesti keel. Põhikoolis või selle üksikutes klassides võib kooli hoolekogu ettepanekul munitsipaalkoolis valla- või linnavolikogu otsuse alusel ning riigikoolis valdkonna eest vastutava ministri otsuse alusel olla õppekeel mis tahes keel.
+(2) Põhiharidust omandavatele õpilastele, kelle emakeel ei ole õppekeel või kes koduses suhtluses räägivad õppekeelest erinevat keelt, mis on vähemalt ühe vanema emakeel, korraldab kool keele- ja kultuuriõpet, kui seda soovivad vähemalt kümme sama emakeele või koduse suhtluskeelega õpilast. Keele- ja kultuuriõppe läbiviimiseks on koolil õigus vaba tunnimahu puudumisel õpilase suurimat lubatud nädala õppekoormust suurendada ühe tunni võrra.
 
-(3) Gümnaasiumi õppekeel on eesti keel. Munitsipaalgümnaasiumis või selle üksikutes klassides võib õppekeeleks olla ka muu keel. Loa muus keeles toimuvaks õppeks või kakskeelseks õppeks annab Vabariigi Valitsus valla- või linnavolikogu taotluse alusel. Sellise ettepaneku teeb valla- või linnavolikogule kooli arengukavast lähtudes hoolekogu.
+(3) Käesoleva paragrahvi lõikes 2 sätestatud keele- ja kultuuriõppeks võimaluste loomise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.
 
-(4) Koolis või klassis, kus õppekeel ei ole eesti keel, on eesti keele õpe 1. klassist alates kohustuslik. Kool tagab niisuguses koolis või klassis eesti keele õppe korraldamise tasemel, mis võimaldaks põhikooli lõpetajatel jätkata õpinguid eesti õppekeelega õppeasutuses.
+(4) Käesoleva paragrahvi lõikes 2 sätestatud keele- ja kultuuriõpet korraldab, sealhulgas keele- ja kultuuriõppeks vajalikud materjalid hangib kool.
 
-(5) Põhiharidust omandavatele õpilastele, kelle emakeel ei ole õppekeel või kes koduses suhtluses räägivad õppekeelest erinevat keelt, mis on vähemalt ühe vanema emakeel, korraldab kool keele- ja kultuuriõpet, kui seda soovivad vähemalt kümme sama emakeele või koduse suhtluskeelega õpilast.
+(5) Kurti või kuulmislangusega õpilast õpetades võib peale eesti õppekeele kasutada eesti viipekeelt ja viibeldud eesti keelt.
 
-(6) Käesoleva paragrahvi lõikes 5 sätestatud keele- ja kultuuriõppeks võimaluste loomise tingimused ja korra kehtestab Vabariigi Valitsus.
-
-(7) Käesoleva paragrahvi lõikes 5 sätestatud keele- ja kultuuriõppeks võimaluste loomise koordineerimist, sealhulgas keele- ja kultuuriõppeks vajalike materjalide hankimist, korraldab Haridus- ja Noorteamet.
-
-(8) [Kehtetu]
+(6) Haridusliku erivajadusega õpilast õpetades võib peale eesti õppekeele või selle asemel kasutada muud keelt, kui kooliväline nõustamismeeskond on õpilasele tõhustatud toe või eritoe rakendamise soovitust andes leidnud, et eesti keeles õppimine ei ole õpilase arengu eripära tõttu jõukohane.

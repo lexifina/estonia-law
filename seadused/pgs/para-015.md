@@ -6,9 +6,9 @@
 
 (3) Põhikooli riiklikus õppekavas ja gümnaasiumi riiklikus õppekavas esitatakse ainevaldkonniti vähemalt järgmiste kohustuslike õppeainete ainekavad:
 
-- 1) keel ja kirjandus: eesti keel (eesti õppekeelega koolis), vene keel (vene õppekeelega koolis) ning kirjandus;
+- 1) keel ja kirjandus: eesti keel, vene keel (vene õppekeelega klassis), kirjandus ning eesti keel teise keelena;
 
-- 2) võõrkeeled: eesti keel teise keelena, A-võõrkeelena inglise keel, saksa keel, prantsuse keel, vene keel, B-võõrkeelena inglise keel, saksa keel, prantsuse keel, vene keel;
+- 2) võõrkeeled: A-võõrkeelena inglise keel, saksa keel, prantsuse keel ja B-võõrkeelena inglise keel, saksa keel, prantsuse keel, vene keel;
 
 - 3) matemaatika: põhikoolis matemaatika, gümnaasiumis kitsas matemaatika ja lai matemaatika;
 
