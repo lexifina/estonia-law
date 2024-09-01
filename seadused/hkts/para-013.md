@@ -62,6 +62,8 @@
 
 - 21) muuseumiseaduse § 9 lõike 2 alusel riigile kuuluva muuseumikogu kasutamiseks sõlmitav haldusleping;
 
+- 21¹) muinsuskaitseseaduse § 79¹ lõike 10 alusel sõlmitav haldusleping;
+
 - 22) metsaseaduse § 6 lõikes 3 nimetatud haldusleping;
 
 - 23) liikluskindlustuse seaduse § 69 lõikes 1 nimetatud haldusleping;
