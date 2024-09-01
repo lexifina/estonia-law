@@ -12,6 +12,6 @@
 
 (6) Depositooriumil ja depositooriumi töötajatel tuleb teatada käesolevas seaduses sätestatud nõuete rikkumisest vastavalt käesoleva seaduse § 343 lõikele 1. Rikkumisest teatajale kohaldatakse käesoleva seaduse § 343 lõiget 2.
 
-(6¹) Depositoorium kehtestab oma töötajatele käesolevas seaduses sätestatud nõuete rikkumisest teavitamise korra, mis võimaldab sõltumatut ja autonoomset õigusrikkumisest teavitamist.
+(6¹) Depositoorium kehtestab oma töötajatele käesolevas seaduses sätestatud nõuete rikkumisest teavitamise korra ja loob vastavalt tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seaduse §-le 8 teavituskanali, mis võimaldab asutusesisest ja autonoomset õigusrikkumisest teavitamist. Õigusrikkumisest teavitamisel kohaldatakse teavitaja kaitset tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seaduse ja selle alusel kehtestatud õigusaktide tähenduses.
 
 (7) Käesolevas paragrahvis nimetatud nõuded kohalduvad ka kolmandatele isikutele, kellele on fondi vara hoidmise ülesanded edasi antud.

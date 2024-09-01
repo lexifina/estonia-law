@@ -112,7 +112,7 @@
 
   - 5. jagu Andmete esitamise kohustus
 
-  - 6. jagu Rikkumisest teavitamine
+- 21¹. peatükk RIKKUMISEST TEAVITAMINE
 
 - 22. peatükk VAHEKOHUS
 

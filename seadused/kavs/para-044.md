@@ -40,7 +40,9 @@
 
 - 15) käesoleva seaduse §-s 46 esitatud tegevuse edasiandmise kord;
 
-- 16) sisemised protseduurireeglid rahvusvahelise sanktsiooni seaduse alusel kehtestatud rahvusvaheliste sanktsioonide rakendamiseks ning rahapesu ja terrorismi rahastamise tõkestamise seaduse rakendamiseks ning nende täitmise kontrollimise sisekontrollieeskirjad.
+- 16) sisemised protseduurireeglid rahvusvahelise sanktsiooni seaduse alusel kehtestatud rahvusvaheliste sanktsioonide rakendamiseks ning rahapesu ja terrorismi rahastamise tõkestamise seaduse rakendamiseks ning nende täitmise kontrollimise sisekontrollieeskirjad;
+
+- 17) käesolevas seaduses sätestatud nõuete rikkumisest teavitamise kord ja vastavalt tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seaduse §-le 8 teavituskanal, mis võimaldab asutusesisest õigusrikkumisest teavitamist.
 
 (4) Käesoleva paragrahvi lõike 3 punkti 17 alusel sätestatud kord ja teavituskanal peavad tagama, et õigusrikkumisest teavitamisel kohaldatakse teavitaja kaitset tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seaduse ja selle alusel kehtestatud õigusaktide tähenduses.
 

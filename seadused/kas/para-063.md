@@ -27,3 +27,5 @@
 (4) Krediidiasutuse poolt tarbijale laenu andmisega seotud tegevuste edasiandmisele kolmandale isikule kohaldatakse krediidiandjate ja -vahendajate seaduse §-s 46 sätestatut.
 
 (5) Krediidiasutus, kes soovib hakata osutama nõustamisteenust krediidiandjate ja -vahendajate seaduse § 7 tähenduses, peab sellest eelnevalt teavitama Finantsinspektsiooni.
+
+(6) Krediidiasutus kehtestab oma töötajatele käesolevas seaduses sätestatud nõuete rikkumisest teavitamise korra ja loob vastavalt tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seaduse §-le 8 teavituskanali, mis võimaldab asutusesisest õigusrikkumisest teavitamist. Õigusrikkumisest teavitamisel kohaldatakse teavitaja kaitset tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seaduse ja selle alusel kehtestatud õigusaktide tähenduses.
