@@ -94,15 +94,19 @@
 
 - 5) töötlevale üksusele spetsiaalselt salastatud teabe töötlemiseks loodud tarkvara lähtekood, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel 30 aastaks;
 
-- 6) piiratud tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave. See teave salastatakse piiratud tasemel 30 aastaks;
+- 6) piiratud tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid või turvameetmeid kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel 30 aastaks;
 
 - 7) konfidentsiaalse või kõrgema taseme salastatud teabe töötlussüsteemis teabe töötlemise tingimused ja kasutajate ülesannete jagunemine salastatud teabe töötlemisel. See teave salastatakse piiratud tasemel 30 aastaks;
 
-- 8) konfidentsiaalsel tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks;
+- 8) konfidentsiaalsel tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid või turvameetmeid kajastav teave. See teave salastatakse konfidentsiaalsel tasemel 30 aastaks. Käesoleva määruse § 22 lõike 1 punkti 17 alusel kehtestatud korras võib seda teavet salastada madalamal tasemel;
 
-- 9) salajasel tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave. See teave salastatakse salajasel tasemel 50 aastaks;
+- 9) salajasel tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid või turvameetmeid kajastav teave. See teave salastatakse salajasel tasemel 50 aastaks. Käesoleva määruse § 22 lõike 1 punkti 17 alusel kehtestatud korras võib seda teavet salastada madalamal tasemel;
 
-- 10) täiesti salajasel tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave. See teave salastatakse täiesti salajasel tasemel 50 aastaks.
+- 10) täiesti salajasel tasemel salastatud teavet töötleva töötlussüsteemi tehnilisi andmeid või turvameetmeid kajastav teave. See teave salastatakse täiesti salajasel tasemel 50 aastaks. Käesoleva määruse § 22 lõike 1 punkti 17 alusel kehtestatud korras võib seda teavet salastada madalamal tasemel;
+
+- 11) salastatud teavet töötleva töötlussüsteemi haavatavuse analüüsi ja riskianalüüsi tulemusi ning jääkriskide hinnanguid kajastav teave. See teave salastatakse töötlussüsteemis töödeldava teabe kõrgeimal salastatuse tasemel kuni 50 aastaks. Käesoleva määruse § 22 lõike 1 punkti 17 alusel kehtestatud korras võib seda teavet salastada madalamal tasemel;
+
+- 12) salastatud teavet töötleva töötlussüsteemi toimimist ja efektiivsust kajastav teave. See teave salastatakse töötlussüsteemis töödeldava teabe kõrgeimal salastatuse tasemel kuni 30 aastaks. Käesoleva määruse § 22 lõike 1 punkti 17 alusel kehtestatud korras võib seda teavet salastada madalamal tasemel.
 
 (3) Lõike 1 punktis 18 ning lõike 2 punktides 6 ja 8–10 nimetatud töötlussüsteemi tehnilisi andmeid ja turvameetmeid kajastav teave on teave, millest nähtuvad:
 
@@ -110,7 +114,7 @@
 
 - 2) töötlussüsteemi tehniline kirjeldus;
 
-- 2¹) töötlussüsteemi toimimist ja efektiivsust kajastavad analüüsid ja hinnangud;
+- 2¹) [Kehtetu]
 
 - 3) töötlussüsteemi võrguskeem;
 
@@ -118,15 +122,19 @@
 
 - 4¹) teave töötlussüsteemis rakendatavate turvameetmete kohta;
 
-- 5) töötlussüsteemis elektrooniliste krüptovõtmete haldamise tarkvara seadistus;
+- 5) teave töötlussüsteemis rakendatavate krüptograafiliste turvameetmete kohta;
 
-- 6) õigusaktis sätestatud elektroonilise teabeturbe nõude täitmata jätmise kompenseerimiseks rakendatav turvameede;
+- 6) õigusaktis sätestatud elektroonilise teabeturbe nõude täitmata jätmise kompenseerimiseks rakendatav turvameede.
 
-- 7) töötlussüsteemi riskianalüüsi tulemused;
+- 7) [Kehtetu]
 
-- 8) töötlussüsteemi jääkriskide hinnangud;
+- 8) [Kehtetu]
 
-- 9) töötlussüsteemi haavatavuse analüüsi tulemused.
+- 9) [Kehtetu]
+
+(3¹) Enne käesoleva määruse § 8 lõike 2 punktides 8–12 nimetatud teabe töötlussüsteemis töödeldava teabe kõrgeimast salastatuse tasemest madalamal tasemel salastamist peab töötlev üksus kooskõlastama käesoleva määruse § 22 lõike 1 punkti 17 alusel kehtestatud korra Välisluureametiga. Korra kehtestamise aluseks olevate nõuete juhendi töötab välja Välisluureamet.
+
+(3²) Relvasüsteemide ja rahvusvaheliselt ühiseks kasutamiseks mõeldud töötlussüsteemide puhul kooskõlastab Välisluureamet käesoleva paragrahvi lõike 2 punktides 8–12 nimetatud teabe salastatuse tasemed igal juhul eraldi.
 
 (4) Kaitseväe korralduse seaduse § 37 lõike 1 punktides 1, 2 ja 5 ning lõikes 2 nimetatud viisil teavet koguva kaitseväeluure ülesannet täitva Kaitseväe struktuuriüksuse kasutuses olevaid hooneid ja rajatisi käsitleva teabe osas on riigisaladuseks teave struktuuriüksuse erivajadusteks kohandatud hoonete ja ruumide kohta, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel tasemel 50 aastaks või hoone või rajatise valduse lõppemiseni.
 
