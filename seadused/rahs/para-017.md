@@ -2,7 +2,7 @@
 
 (1) Iga valla ja linna ning Tallinnas linnaosa territooriumil moodustatakse vähemalt üks jaoskond. Jaoskonnal on hääletamisruum või hääletamisruumid, kus korraldab hääletamist jaoskonnakomisjon.
 
-(2) Valla- või linnavalitsus määrab hiljemalt 50. päeval enne rahvahääletuse päeva määrusega kindlaks:
+(2) Valla- või linnavalitsus määrab hiljemalt 60. päeval enne rahvahääletuse päeva määrusega kindlaks:
 
 - 1) jaoskondade arvu ja numeratsiooni ning milliseid hääletamisliike iga jaoskond korraldab;
 
