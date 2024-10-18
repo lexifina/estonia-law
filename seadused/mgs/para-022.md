@@ -42,7 +42,7 @@
 
 - 1) ettevõtja, kes osutab gaasivõrgus ülekandeteenust;
 
-- 2) ettevõtja, kelle jaotusvõrguga on ühendatud üle 10 000 tarbija.
+- 2) ettevõtja, kelle jaotusvõrguga on ühendatud üle 1000 tarbija.
 
 (15¹) Võrguettevõtja esitab Konkurentsiametile tingimused piiriülesele taristule juurdepääsuks ning metoodika võimsuse jaotamiseks ja ülekoormusega tegelemiseks. Võrguettevõtja muudab Konkurentsiameti põhjendatud ettepanekul nimetatud tingimusi ja metoodikat.
 

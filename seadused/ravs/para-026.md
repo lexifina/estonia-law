@@ -2,6 +2,20 @@
 
 (1) Ravimeid võib hulgi müüa ja väljastada ainult ravimite hulgimüügi tegevusloa omaja ning ravimite tootmise tegevusloa omaja.
 
+(1¹) Ravimite hulgimüügi tegevusloa omaja, kelle kaudu tagatakse ravimite hulgimüük ravimitega katkematu varustatuse tagamiseks ja hädaolukorra, eriolukorra, erakorralise seisukorra, kõrgendatud kaitsevalmiduse või sõjaseisukorra ajal ja kes vastab käesoleva paragrahvi lõikes 1² sätestatud ja lõike 1³ alusel kehtestatud tingimustele ning kelle elutähtsa teenuse osutajaks määramise kohta on Ravimiamet teinud ettepaneku, on hädaolukorra seaduse § 36 lõike 2 punktis 2 nimetatud elutähtsa teenuse osutaja.
+
+(1²) Käesoleva paragrahvi lõikes 1¹ nimetatud elutähtsa teenuse osutaja määramisel lähtutakse:
+
+- 1) turustatavate ravimite nomenklatuurist;
+
+- 2) turustatavate ravimite osakaalust ravimite turumahus;
+
+- 3) võimest tagada koostöös lepingupartneritega ravimitega katkematu varustatus.
+
+(1³) Käesoleva paragrahvi lõikes 1¹ nimetatud elutähtsa teenuse osutaja määramise täpsemad tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(1⁴) Ravimiamet hindab perioodiliselt elutähtsa teenuse osutajate vastavust käesoleva paragrahvi lõikes 1² sätestatud ja lõike 1³ alusel kehtestatud tingimustele ning esitab vajaduse korral ettepaneku elutähtsa teenuse osutajate määramise või väljaarvamise kohta.
+
 (2) [Kehtetu]
 
 (3) Ravimite hulgimüügiks loetakse ravimite sissevedu, hankimist, ladustamist, säilitamist, transportimist ja väljavedu eesmärgiga ravimeid hulgi müüa või muul viisil hulgi väljastada.

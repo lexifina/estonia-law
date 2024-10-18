@@ -14,6 +14,6 @@
 
 (7) Riigiteid korrashoidev ettevõtja on hädaolukorra seaduse § 36 lõike 1¹ punktis 4 nimetatud elutähtsa teenuse osutaja.
 
-(8) Kohalikke teid korrashoidev ettevõtja, kes tegutseb tiheasustusalal vähemalt 10 000 elanikuga kohaliku omavalitsuse üksuses, on hädaolukorra seaduse § 36 lõike 4 punktis 2 nimetatud elutähtsa teenuse osutaja.
+(8) Kohalikke teid korrashoidev ettevõtja on hädaolukorra seaduse § 36 lõike 4 punktis 2 nimetatud elutähtsa teenuse osutaja.
 
 (9) Kohalikke teid korrashoidev ettevõtja on üldhuviteenuse osutaja majandustegevuse seadustiku üldosa seaduse tähenduses.

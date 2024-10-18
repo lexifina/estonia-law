@@ -29,3 +29,5 @@
 (2¹) Rahvusringhääling on kohustatud käesoleva paragrahvi lõike 1 punktis 10 sätestatud ülesande täitmiseks kasutatavate võrgu- ja infosüsteemide turvalisuse tagamiseks täitma küberturvalisuse seaduse §-dega 7 ja 8 ning nende alusel kehtestatud nõudeid.
 
 (3) Rahvusringhääling korraldab oma programmide, saadete ja meediateenuste tutvustamist ning väärtustab talle kuuluvaid kaubamärke.
+
+(4) Hädaolukorra seaduse § 36 lõike 2¹ punktis 1 nimetatud elutähtsa teenuse osutaja on Rahvusringhääling.
