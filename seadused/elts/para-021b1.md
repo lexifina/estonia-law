@@ -8,4 +8,4 @@ Hädaolukorra seaduse § 36 lõike 1¹ punktis 1 nimetatud elutähtsa teenuse os
 
 - 3) põhivõrguettevõtja;
 
-- 4) võrguettevõtja, kelle jaotusvõrguga on ühendatud üle 10 000 tarbija.
+- 4) võrguettevõtja, kelle jaotusvõrguga on ühendatud üle 5000 tarbija.

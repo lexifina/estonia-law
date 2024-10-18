@@ -120,6 +120,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 46) riigieelarve seaduse § 53¹ alusel kehtestatud riigisiseste toetusprogrammide ja välissuhtlemisseaduse § 8 lõike 4 alusel kehtestatud toetusmeetmete elluviimisega seotud isikutele ning perioodi 2014–2020 struktuuritoetuse seaduse §-s 1 ja perioodi 2021–2027 Euroopa Liidu ühtekuuluvus- ja siseturvalisuspoliitika fondide rakendamise seaduse §-s 1 nimetatud fondide korraldusasutusele ning toetuse andmisega tegelevatele isikutele ulatuses, mis on vajalik toetuse saamise nõuetekohasuse, sihipärase kasutamise ja kulude abikõlblikkuse kontrollimiseks;
 
+- 46¹) Justiitsministeeriumile isiku karistusandmete väljastamiseks elutähtsa teenuse osutajatele hädaolukorra seaduse § 41¹ lõikes 1 nimetatud taustakontrolli eesmärgil;
+
 - 47) vanglateenistuse ametnikule karistusseadustikus sätestatud ülesannete täitmiseks ning kinnipeetava ja kriminaalhooldusaluse kriminogeensete riskide hindamiseks;
 
 - 48) Rahandusministeeriumile avaliku teenistuse arendamise ja juhtimise analüüsimiseks;

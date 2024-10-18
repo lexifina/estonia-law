@@ -8,7 +8,7 @@
 
 (4) Eriarstiabi osutava haigla liigid on piirkondlik haigla, keskhaigla, üldhaigla, kohalik haigla, erihaigla ja taastusravihaigla. Nõuded haigla liikidele kehtestab valdkonna eest vastutav minister.
 
-(4¹) Käesoleva seaduse § 55 lõike 1 alusel kehtestatud haiglavõrgu haigla on hädaolukorra seaduse § 36 lõikes 2 nimetatud elutähtsa teenuse osutaja.
+(4¹) Käesoleva seaduse § 55 lõike 1 alusel kehtestatud haiglavõrgu haigla on hädaolukorra seaduse § 36 lõike 2 punktis 1 nimetatud elutähtsa teenuse osutaja.
 
 (4²) Käesoleva seaduse § 55 lõike 1 alusel kehtestatud haiglavõrgu piirkondliku haigla ja keskhaigla pidaja peab statsionaarse eriarstiabi osutamisel võrgu- ja infosüsteemi turvalisuse tagamiseks täitma küberturvalisuse seaduse §-dega 7 ja 8 ning nende alusel kehtestatud nõudeid.
 

@@ -10,6 +10,8 @@
 
 - 2) investeeringud varustuskindluse tagamise ning tegevus- ja arenduskohustuse täitmiseks;
 
+- 2¹) investeeringud elutähtsa teenuse toimepidevuse tagamiseks;
+
 - 3) keskkonnanõuete täitmine;
 
 - 4) kvaliteedi- ja ohutusnõuete täitmine;

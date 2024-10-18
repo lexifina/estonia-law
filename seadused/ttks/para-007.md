@@ -17,3 +17,19 @@
 (3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud perearsti tegevusele kohaldatakse käesoleva seaduse haiglavälise eriarstiabi osutamist reguleerivaid sätteid.
 
 (4) Pereõde on koos perearstiga töötav õde või ämmaemand, kes osutab tervishoiuteenust perearsti nimistusse kuuluvatele isikutele käesoleva seaduse § 8 lõike 6¹ alusel sätestatud ulatuses ja korras.
+
+(5) Perearstiabi osutaja, kes vastab käesoleva paragrahvi lõikes 6 sätestatud ja lõike 7 alusel kehtestatud tingimustele ning kelle elutähtsa teenuse osutajaks määramise kohta on Terviseamet kooskõlastatult Tervisekassaga teinud ettepaneku, on hädaolukorra seaduse § 36 lõike 2 punktis 1 nimetatud elutähtsa teenuse osutaja.
+
+(6) Käesoleva paragrahvi lõikes 5 nimetatud elutähtsa teenuse osutaja määramisel lähtutakse:
+
+- 1) maakondades ja linnades ühtlase kättesaadavuse põhimõttest;
+
+- 2) perearstiabi osutaja või tervisekeskusena tegutsevate perearstiabi osutajate toimepidevusest;
+
+- 3) kõikide osutatavate tervishoiuteenuste, sealhulgas tervist toetavate teenuste mahust tervikuna.
+
+(7) Käesoleva paragrahvi lõikes 5 nimetatud elutähtsa teenuse osutaja määramise täpsemad tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(8) Terviseamet hindab perioodiliselt elutähtsa teenuse osutajate vastavust käesoleva paragrahvi lõikes 6 sätestatud ja lõike 7 alusel kehtestatud tingimustele ning esitab vajaduse korral kooskõlastatult Tervisekassaga ettepaneku elutähtsa teenuse osutajate määramise või väljaarvamise kohta.
+
+(9) Elutähtsa teenuse osutajast perearstiabi osutaja on kohustatud viivitamata teavitama Terviseametit, kui muutuvad käesoleva paragrahvi lõigete 6 ja 7 alusel arvesse võetud asjaolud, mida võeti arvesse tema elutähtsa teenuse osutajaks määramisel.
