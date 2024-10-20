@@ -32,6 +32,8 @@
 
 8². peatükk PÄRITOLUTUNNISTUS
 
+8³. peatükk Taastuvenergia kasutuselevõtu kiirendamine
+
 9. peatükk Riiklik järelevalve
 
 10. peatükk Rakendussätted

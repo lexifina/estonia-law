@@ -10,4 +10,4 @@
 
 - 2) käesoleva seaduse § 28 lõikes 1 sätestatud nõue teha energiaauditeid.
 
-(4) Keskkonnaameti pädevusse kuulub riikliku järelevalve teostamine käesoleva seaduse §-s 32³ sätestatud nõuete täitmise üle.
+(4) Keskkonnaameti pädevusse kuulub riikliku järelevalve teostamine käesoleva seaduse §-s 32³ sätestatud nõuete täitmise ning §-s 32¹³ sätestatud leevendusmeetmete ja §-s 32¹⁴ sätestatud hüvitusmeetmete rakendamise üle.
