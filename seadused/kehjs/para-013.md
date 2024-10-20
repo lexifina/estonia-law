@@ -16,7 +16,7 @@
 
 - 7) kavandatava tegevuse ja selle reaalsete alternatiivsete võimaluste keskkonnamõju hindamise ning selle tulemuste avalikustamise ajakava;
 
-- 8) andmed arendaja kohta ning juhteksperdi nimi või eksperdirühma koosseis, nimetades ja põhjendades, milliseid valdkondi ja millist mõju hakkab iga rühma kuuluv isik hindama;
+- 8) andmed arendaja kohta, programmi koostanud juhteksperdi nimi ning keskkonnamõju hindamise aruande koostamiseks vajaliku eksperdirühma koosseis, nimetades, milliseid valdkondi ja millist mõju hakkab iga eksperdirühma liige hindama;
 
 - 9) asjaomaste asutuste loetelu koos menetlusse kaasamise põhjendusega;
 
