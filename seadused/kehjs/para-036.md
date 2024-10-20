@@ -18,7 +18,7 @@
 
 - 7) sisaldab keskkonnamõju strateegilise hindamise ja selle tulemuste avalikustamise ajakava, mis tuleneb strateegilise planeerimisdokumendi koostamise ajakavast;
 
-- 8) sisaldab andmeid strateegilise planeerimisdokumendi koostaja kohta ning programmi koostanud juhteksperdi nime, sealhulgas juhteksperdi käesoleva seaduse § 34 lõike 4 punkti 6 kohast allkirjastatud kinnitust, ja eksperdirühma koosseisu, nimetades, milliseid valdkondi ja millist mõju hakkab iga eksperdirühma kuuluv isik hindama;
+- 8) sisaldab andmeid strateegilise planeerimisdokumendi koostaja kohta ning programmi koostanud juhteksperdi nime, sealhulgas juhteksperdi käesoleva seaduse § 34 lõike 4 punkti 6 kohast allkirjastatud kinnitust, ja keskkonnamõju strateegilise hindamise aruande koostamiseks vajaliku eksperdirühma koosseisu, nimetades, milliseid valdkondi ja millist mõju hakkab iga eksperdirühma liige hindama;
 
 - 9) kirjeldab käesoleva seaduse § 36¹ kohaseid asjaomaste asutuste või planeerimisseaduse § 18 lõikes 1, § 35 lõikes 1, § 61 lõikes 1, § 81 lõikes 1 ja § 103 lõikes 1 nimetatud isikute ja asutuste esitatud seisukohti.
 

@@ -36,7 +36,7 @@
 
 - 1) arendaja ja otsustaja nimesid ning nende kontaktisikute nimesid ja kontaktandmeid;
 
-- 2) kavandatava tegevuse lühikirjeldust, eesmärke ja täpset asukohta;
+- 2) kavandatava tegevuse lühikirjeldust, eesmärke ja täpset asukohta ning teavet võimaliku otsuse laadi kohta või otsuse eelnõu kohta, kui see on olemas;
 
 - 3) programmi ja muude asjakohaste dokumentidega tutvumise aega ja kohta, sealhulgas veebilehe aadressi, kus dokumendid on kättesaadavad;
 

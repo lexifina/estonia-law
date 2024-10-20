@@ -12,7 +12,7 @@
 
 - 2) andmed otsustaja kohta, märkides, kelle poole on võimalik pöörduda küsimuste ja märkuste korral;
 
-- 3) teave kavandatava tegevuse keskkonnamõju hindamise ja tegevusloa taotluse menetlemise kohta.
+- 3) teave kavandatava tegevuse keskkonnamõju hindamise ja tegevusloa taotluse menetlemise ning võimaliku otsuse laadi kohta.
 
 (4¹) Kui mõjutatav riik ei vasta keskkonnamõju hindamise algatamise teatele käesoleva paragrahvi lõikes 3 nimetatud aja jooksul või ei soovi osaleda keskkonnamõju hindamise protseduuris, siis keskkonnamõju hindamisel käesoleva paragrahvi lõikeid 5–8 ei kohaldata.
 

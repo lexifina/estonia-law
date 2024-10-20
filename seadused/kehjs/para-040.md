@@ -30,7 +30,7 @@
 
 - 8) strateegilise planeerimisdokumendi elluviimisega kaasneva olulise ebasoodsa keskkonnamõju vältimiseks ja leevendamiseks kavandatud meetmeid ning nende meetmete eeldatava tõhususe hinnangut;
 
-- 8¹) vajaduse korral ülevaadet strateegilise planeerimisdokumendi elluviimisega eeldatavalt kaasneva ebasoodsa keskkonnamõju põhjustatava võimaliku kahjustuse reaalsetest hüvitusmeetmetest looduskaitseseaduse § 70¹ tähenduses, samuti nende meetmete tõhususe ja vajaliku rakendusmahu hinnangut;
+- 8¹) vajaduse korral ülevaadet strateegilise planeerimisdokumendi elluviimisega eeldatavalt kaasneva ebasoodsa keskkonnamõju põhjustatava võimaliku kahjustuse reaalsetest hüvitusmeetmetest looduskaitseseaduse § 70¹ või energiamajanduse korralduse seaduse § 32¹⁴ tähenduses, samuti nende meetmete tõhususe ja vajaliku rakendusmahu hinnangut;
 
 - 9) ülevaadet põhjustest, mille alusel valiti alternatiivsed arengustsenaariumid, mida strateegilise planeerimisdokumendi koostamisel käsitleti;
 
