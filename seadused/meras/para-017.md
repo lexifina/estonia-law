@@ -8,7 +8,7 @@
 
 (4) Käesoleva paragrahvi lõigetes 1–3 nimetatud andmed ja dokumendid esitatakse Finantsinspektsioonile tema poolt määratud mõistliku tähtaja jooksul.
 
-(5) Kui taotleja ei ole kõrvaldanud käesoleva paragrahvi lõikes 1 nimetatud puudusi ettenähtud tähtaja jooksul või ei ole tähtpäevaks esitanud Finantsinspektsiooni nõutud andmeid või dokumente, võib Finantsinspektsioon jätta tegevusloa taotluse läbi vaatamata. Taotluse läbi vaatamata jätmise korral tagastab Finantsinspektsioon esitatud dokumendid.
+(5) Kui taotleja ei ole kõrvaldanud käesoleva paragrahvi lõikes 1 nimetatud puudusi ettenähtud tähtaja jooksul või ei ole tähtpäevaks esitanud Finantsinspektsiooni nõutud andmeid või dokumente või taotlus on esitatud oluliste puudustega, võib Finantsinspektsioon jätta tegevusloa taotluse läbi vaatamata.
 
 (6) Finantsinspektsioon teeb tegevusloa taotluse menetlemisel koostööd vastava lepinguriigi finantsjärelevalve asutusega, kui:
 

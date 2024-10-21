@@ -1,3 +1,3 @@
-# § 114. Jagunemise keeld
+# § 114. Jagunemise ja piiriülese ümberkujundamise keeld
 
-Investeerimisühingu jagunemine ei ole lubatud.
+Investeerimisühingu jagunemine ja piiriülene ümberkujundamine ei ole lubatud.

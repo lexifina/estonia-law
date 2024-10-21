@@ -14,7 +14,9 @@
 
 - 5) filiaali asutamise korral selle ärinimi ja aadress;
 
-- 6) äriseadustiku § 386 lõike 2 punktides 1, 3, 4 ja 5 nimetatud andmed ja dokumendid;
+- 6) äriseadustiku § 386 lõike 2 punktides 1, 3 ja 5 nimetatud andmed ning dokumendid;
+
+- 6¹) äriühingu põhikirja või ühingulepingu asukohariigi seaduste kohaselt tõestatud ärakiri, kui põhikiri või ühinguleping tuleb registrile esitada ka ühingu asukohariigis;
 
 - 7) olemasolu korral kahe viimase majandusaasta aruanded;
 

@@ -12,7 +12,9 @@
 
 - 4) andmed investeerimisühingus olulist osalust omavate isikute kohta vastavalt käesoleva seaduse § 74 lõikes 1 sätestatule;
 
-- 5) andmed vastavalt äriseadustiku § 386 lõike 2 punktides 1, 3, 4 ja 5 sätestatule;
+- 5) andmed vastavalt äriseadustiku § 386 lõike 2 punktides 1, 3 ja 5 sätestatule;
+
+- 5¹) äriühingu põhikirja või ühingulepingu asukohariigi seaduste kohaselt tõestatud ärakiri, kui põhikiri või ühinguleping tuleb registrile esitada ka ühingu asukohariigis;
 
 - 6) taotleja kahe viimase majandusaasta aruanded;
 
