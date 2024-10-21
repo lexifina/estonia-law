@@ -94,7 +94,7 @@
 
 - 3) nende ebasoodsate arengute kohta konsolideerimisgruppi kuuluvates ettevõtjates, mis võivad mõjutada krediidiasutuse või investeerimisühingu või kogu konsolideerimisgrupi tegevust;
 
-- 4) erakorraliste järelevalveliste meetmete ja oluliste karistuste kohta, mida on rakendatud Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 krediidiasutuste ja investeerimisühingute suhtes kohaldatavate usaldatavusnõuete kohta ja määruse (EL) nr 648/2012 muutmise kohta (ELT L 176, 27.06.2013, lk 1–337) sätestatud omavahendite nõuete rikkumisega seoses.
+- 4) erakorraliste järelevalveliste meetmete ja oluliste karistuste kohta, mida on rakendatud Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013, mis käsitleb krediidiasutuste suhtes kohaldatavaid usaldatavusnõudeid ja millega muudetakse määrust (EL) nr 648/2012 (ELT L 176, 27.06.2013, lk 1–337), sätestatud omavahendite nõuete rikkumisega seoses.
 
 (13) Inspektsioon ei pea kiireloomulistel juhtudel või juhul, kui konsulteerimine vähendaks rakendatavate meetmete efektiivsust, asjaomaste pädevate asutustega konsulteerima käesoleva paragrahvi lõike 12 punktis 4 sätestatud meetmete rakendamiseks. Sellisel juhul teavitab Inspektsioon meetmete rakendamisest asjasse puutuvaid pädevaid asutusi esimesel võimalusel.
 

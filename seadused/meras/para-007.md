@@ -1,6 +1,6 @@
 # § 7. E-raha asutus
 
-(1) E-raha asutus on aktsiaselts või osaühing, kelle püsiv tegevus on enda nimel e-raha väljastamine.
+(1) E-raha asutus on aktsiaselts või osaühing, kelle püsiv tegevus on enda nimel e-raha väljastamine. E-raha asutus võib tegutseda üksnes aktsiaseltsina, kui ta osutab käesoleva paragrahvi lõike 2 punktis 1 või 2 nimetatud teenust.
 
 (2) E-raha asutus võib lisaks e-raha väljastamisele tegeleda järgmisega:
 

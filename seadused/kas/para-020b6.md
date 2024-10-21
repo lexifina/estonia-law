@@ -4,7 +4,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud isikule, kes on asutatud teises lepinguriigis ning kes vastab Euroopa Parlamendi ja nõukogu direktiivis 2013/36/EL krediidiasutusele kehtestatud nõuetele, kohaldatakse käesoleva seaduse §-des 21⁴–21⁶, 22 ja 97² sätestatut.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud isikule, kes ei vasta käesoleva paragrahvi lõikes 2 sätestatud nõuetele, kohaldatakse käesoleva seaduse paragrahvides 21–21³, 22 ja § 97² lõigetes 1–3 sätestatut. See isik võib Eestis teenuseid osutada üksnes filiaali kaudu.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud isikule, kes ei vasta käesoleva paragrahvi lõikes 2 sätestatud nõuetele, kohaldatakse käesoleva seaduse paragrahvides 21–21³, 22 ja § 97² lõigetes 1–3 sätestatut. See isik võib Eestis teenuseid osutada üksnes Eesti äriregistrisse kantud filiaali kaudu.
 
 (4) Piiriülene teenus käesoleva paragrahvi tähenduses on teenus, mida Eestis osutab isik, kes ise või kelle filiaal ei ole registreeritud Eestis. Piiriülese teenuse kohta sätestatut kohaldatakse ka juhul, kui piiriülest teenust pakutakse kolmanda isiku kaudu.
 

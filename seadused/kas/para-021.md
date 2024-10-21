@@ -12,7 +12,9 @@
 
 - 4) käesoleva seaduse § 30 lõikes 3 nõutud andmed ja dokumendid asutavas krediidiasutuses olulist osalust omavate aktsionäride kohta;
 
-- 5) äriseadustiku § 386 lõike 2 punktides 1, 3, 4 ja 5 ettenähtud dokumendid.
+- 5) äriseadustiku § 386 lõike 2 punktides 1, 3 ja 5 nimetatud andmed ja dokumendid;
+
+- 6) äriühingu põhikirja või ühingulepingu asukohariigi seaduste kohaselt tõestatud ärakiri, kui põhikiri või ühinguleping tuleb registrile esitada ka ühingu asukohariigis.
 
 (3) Finantsinspektsioonile tuleb esitada ka krediidiasutuse päritoluriigi finantsjärelevalve asutuse nõusolek tütarettevõtjast krediidiasutuse asutamiseks või filiaali asutamiseks Eestis ning kinnitus selle kohta, et krediidiasutus omab kehtivat tegevusluba, samuti andmed krediidiasutuse omavahendite suuruse, kapitali adekvaatsuse ning päritoluriigi hoiuste tagamise süsteemi kohta.
 

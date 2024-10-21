@@ -48,7 +48,7 @@
 
 - 2) e-raha asutused käesoleva seaduse tähenduses;
 
-- 3) krediidiasutused ja nende filiaalid Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 krediidiasutuste ja investeerimisühingute suhtes kohaldatavate usaldatavusnõuete kohta ja määruse (EL) nr 648/2012 muutmise kohta (ELT L 176, 27.06.2013, lk 1–337) artikli 4 lõike 1 punktide 1 ja 17 tähenduses;
+- 3) krediidiasutused ja nende filiaalid Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013, mis käsitleb krediidiasutuste suhtes kohaldatavaid usaldatavusnõudeid ja millega muudetakse määrust (EL) nr 648/2012 (ELT L 176, 27.06.2013, lk 1–337), artikli 4 lõike 1 punktide 1 ja 17 tähenduses;
 
 - 4) postiteenuse osutaja, kes osutab finantsteenuseid postiseaduse § 36 tähenduses;
 

@@ -6,7 +6,7 @@
 
 - 2) Finantsinspektsioon on teinud käesoleva seaduse § 43 lõikes 3 või 4 nimetatud ettekirjutuse;
 
-- 3) tehingust ei ole Finantsinspektsiooni käesoleva seaduse §-s 54 sätestatud korras teavitatud;
+- 3) tehingust ei ole Finantsinspektsiooni käesoleva seaduse §-s 39 sätestatud korras teavitatud;
 
 - 4) tehing on tehtud pärast käesoleva seaduse § 43 lõikes 1 või enne §-s 41 nimetatud tähtaja möödumist või enne, kui olulise osaluse omandamine oli käesoleva seaduse alusel lubatud.
 

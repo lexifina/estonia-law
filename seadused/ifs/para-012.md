@@ -2,7 +2,7 @@
 
 (1) Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
-- 1) algkapital on Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 krediidiasutuste ja investeerimisühingute suhtes kohaldatavate usaldatavusnõuete kohta ja määruse (EL) nr 648/2012 muutmise kohta (ELT L 176/1, 27.06.2013) artikli 26 lõike 1 alapunktides a–e nimetatud kapital ja reservid, arvestades artikli 26 lõikes 2 sätestatut;
+- 1) algkapital on Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013, mis käsitleb krediidiasutuste suhtes kohaldatavaid usaldatavusnõudeid ja millega muudetakse määrust (EL) nr 648/2012 (ELT L 176, 27.06.2013, lk 1–337), artikli 26 lõike 1 alapunktides a–e nimetatud kapital ja reservid, arvestades artikli 26 lõikes 2 sätestatut;
 
 - 2) depositoorium on krediidiasutus või investeerimisühing või muu juriidiline isik, millele on käesoleva seadusega antud õigus depositooriumi ülesandeid täita ja mis hoiab fondi vara ning täidab muid talle õigusaktides ja depoolepingus sätestatud ülesandeid;
 
