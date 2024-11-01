@@ -35,3 +35,5 @@
 - 15) teave, mis on vaja kanda keskkonnaloale keskkonnaseadustiku üldosa seaduse § 53 lõike 3 alusel kehtestatud andmekoosseisu kohaselt.
 
 (2) Veeloas määratakse vee erikasutuse liigist lähtudes keskkonnaseadustiku üldosa seaduse § 53 lõike 1 punktides 7 ja 8 sätestatud asjakohased meetmed.
+
+(3) Lisaks Euroopa Parlamendi ja nõukogu määruse (EL) 2020/741 I lisas sätestatule kehtestab käesoleva paragrahvi lõike 1 punktis 14¹ nimetatud kvaliteediklassid, neile vastavad kasutusotstarbed ja seire nõuded valdkonna eest vastutav minister määrusega.

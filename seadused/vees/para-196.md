@@ -38,6 +38,8 @@
 
 (3) [Kehtetu]
 
+(3¹) Taaskasutusvee kasutamine käesoleva seaduse tähenduses on taaskasutusvee kasutusele võtmine lõppkasutaja poolt vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) 2020/741 ning käesoleva seaduse § 193 lõike 3 alusel kehtestatud kasutusotstarvetele.
+
 (4) Keskkonnaamet registreerib veekeskkonnariskiga tegevuse.
 
 (5) Keskkonnaamet võib nõuda veeloa taotlemist käesoleva paragrahvi lõike 2 punktis 12 nimetatud veekeskkonnariskiga tegevuseks, kui tegevusel võib olla pinna- ja põhjavee omadustele oluline ebasoodne mõju.
