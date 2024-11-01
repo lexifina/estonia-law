@@ -14,4 +14,8 @@
 
 (7) Reovee puhastamise, taaskasutusvee tootmise ning heitvee suublasse juhtimise ja seire nõuded, heitvee ja taaskasutusvee saastenäitajate ja saasteainete sisalduse piirväärtused ning heitvee ja taaskasutusvee nõuetele vastavuse hindamise meetmed kehtestab valdkonna eest vastutav minister määrusega.
 
+(7¹) Taaskasutusvesi käesoleva seaduse tähenduses on vesi, mis vastab lisaks Euroopa Parlamendi ja nõukogu määruse (EL) 2020/741, mis käsitleb vee taaskasutuse miinimumnõudeid (ELT L 177, 05.06.2020, lk 32–55), artikli 3 punktis 4 esitatud määratlusele ka käesoleva seaduse § 193 lõike 3 alusel kehtestatud kvaliteediklassidest tulenevale taaskasutusvee määratlusele.
+
+(7²) Taaskasutusvee tootmine käesoleva seaduse tähenduses on reovee, karjääri- või kaevandusvee, jahutusvee või vesiviljelusest pärineva vee puhastamine üleandmiseks kolmandale isikule.
+
 (8) Reoveekogumisalal koormusega 2000 inimekvivalenti või rohkem on heitvee pinnasesse juhtimine keelatud.
