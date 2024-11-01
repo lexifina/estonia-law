@@ -18,7 +18,7 @@
 
 - 1) perearst ei ole alustanud perearstiabi osutamist käesoleva seaduse § 35 lõikes 2 nimetatud otsuses määratud kuupäeval või on rohkem kui 60 kalendripäevaks katkestanud perearstiabi osutamise;
 
-- 2) osutatavate tervishoiuteenuste kvaliteet ei vasta käesoleva seaduse § 56 lõike 1 punkti 7 alusel kehtestatud nõuetele;
+- 2) osutatavate tervishoiuteenuste kvaliteet ei vasta käesoleva seaduse § 3² lõike 9 alusel kehtestatud nõuetele;
 
 - 3) perearst ei täida käesoleva seaduse § 8 lõike 6¹ alusel kehtestatud tööjuhendis ettenähtud nõudeid perearsti nimistusse kantud inimestele tervishoiuteenuse kättesaadavuse ja järjepidevuse tagamisel;
 

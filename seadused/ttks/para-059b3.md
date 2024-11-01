@@ -2,7 +2,13 @@
 
 (1) Patsiendil on juurdepääs oma isikuandmetele tervise infosüsteemis. Patsiendi elu või tervise kaitseks võib tervishoiuteenuse osutaja andmete infosüsteemi edastamisel määrata kuni kuuekuulise tähtaja, mille jooksul saab patsient esmakordselt tutvuda isikuandmetega ainult tervishoiutöötaja vahendusel.
 
-(2) Tervishoiuteenuse osutajal on juurdepääs tervise infosüsteemis olevatele isikuandmetele käesoleva seaduse § 4¹ lõigetes 1–1² sätestatud eesmärkidel ja korras.
+(2) Tervishoiuteenuse osutajal on juurdepääs tervise infosüsteemis olevatele isikuandmetele järgmistel juhtudel:
+
+- 1) käesoleva seaduse § 4¹ lõike 1 punktides 1 ja 2 sätestatud eesmärkidel ja korras;
+
+- 2) käesoleva seaduse § 4¹ lõike 1 punktis 3 tervishoiuteenuste kvaliteedi ning patsiendiohutusjuhtumite analüüsimise ja ennetamisega seotud eesmärkidel ja korras;
+
+- 3) käesoleva seaduse § 4¹ lõikes 1² sätestatud eesmärkidel ja korras.
 
 (2¹) Lisaks käesoleva paragrahvi lõikes 2 nimetatud isikule on tervise infosüsteemis olevatele isikuandmetele juurdepääs tervishoiuteenusel osalemiseks järgmistel isikutel:
 
