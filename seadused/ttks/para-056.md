@@ -14,7 +14,7 @@
 
 - 6) [Kehtetu]
 
-- 7) tervishoiuteenuste kvaliteedi tagamise nõuded;
+- 7) [Kehtetu]
 
 - 8) [Kehtetu]
 

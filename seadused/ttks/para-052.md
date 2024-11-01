@@ -14,7 +14,7 @@
 
 - 2⁴) hädaolukorrast tulenevalt või sõjas haavata saanud isikute raviks käesoleva paragrahvi lõike 1³ alusel kehtestatud tingimuste ja korra kohaselt Tervisekassa kaudu tervishoiuteenuse osutajale või kiirabibrigaadi pidajale teenuste eest tasumist riigieelarvega ettenähtud summa piires;
 
-- 3) tervishoiuteenuse kvaliteedi ekspertkomisjoni tegevust;
+- 3) [Kehtetu]
 
 - 4) riiklikke tervishoiuprogramme;
 

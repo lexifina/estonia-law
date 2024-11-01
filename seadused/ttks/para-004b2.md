@@ -31,3 +31,13 @@
 - 5) verekaardi, transfusiooniprotokolli ja transfusioonijärgse reaktsiooni protokolli andmeid 30 aastat isiku surmast.
 
 (6) Digitaalselt säilitatavate andmete töötlemisel määratakse logide säilitamise tähtaeg käesoleva paragrahvi lõike 3 alusel sätestatud ministri määruses.
+
+(7) Sellise tervishoiutöötaja suhtes, kes on nõuetekohaselt dokumenteerinud patsiendiohutusjuhtumi, millest on teavitatud ka patsiendiohutuse andmekogu pidajat, ei algata korrakaitseorgan esitatud teabe alusel järelevalvemenetlust, samuti ei saa tööandja öelda dokumenteeritud patsiendiohutusjuhtumi alusel töölepingut üles ega teha töölepingu ülesütlemiseks vajalikke ettevalmistavaid toiminguid, välja arvatud järgmistel juhtudel:
+
+- 1) tervishoiutöötaja tegevuses oli tahtluse tunnuseid;
+
+- 2) tervishoiutöötaja põhjustas patsiendiohutusjuhtumi alkoholi, narkootilise või psühhotroopse aine või muu joovastava aine tarvitamisest põhjustatud joobeseisundis;
+
+- 3) tegemist oli tervishoiuteenuse osutamise nõuete või hea kliinilise tava ilmse ja tõsise eiramisega, millega otseselt põhjustati kahju inimese tervisele ja elule.
+
+(8) Käesoleva paragrahvi lõikes 7 sätestatud regulatsiooni kohaldatakse ka sellise tervishoiutöötaja suhtes, kellel ei olnud objektiivsetel põhjustel võimalik või otstarbekas esitada teavet enda tegevuse või tegevusetuse kohta, kuid patsiendiohutusjuhtumi kohta on esitanud teabe teine tervishoiutöötaja või tervishoiuteenuse osutaja volitatud kvaliteedi ja ohutuse eest vastutav isik.
