@@ -38,6 +38,8 @@
 
 - 5) tervishoiuteenuse osutaja tegevusloa ja selle menetluse andmed;
 
+- 5¹) tervishoiuteenuse osutaja vastutuskindlustuslepingu sõlmimisega seotud andmed;
+
 - 6) tervishoiuteenuse osutaja majandustegevuse üldandmed;
 
 - 7) infosüsteemi logid.
