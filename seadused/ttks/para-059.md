@@ -12,7 +12,9 @@
 
 - 4) annab haldusakte vastavalt käesoleva paragrahvi lõikele 6;
 
-- 5) otsustab tervishoiuteenuse osutaja tegevusvaru ümberjagamise.
+- 5) otsustab tervishoiuteenuse osutaja tegevusvaru ümberjagamise;
+
+- 6) otsustab riigi tervishoiuvaru kasutamise, lähtudes käesoleva seaduse § 57⁶ lõikest 6.
 
 (3) Hädaolukorraks valmistumisel ja hädaolukorra ohu korral kiirabibrigaadi pidaja ja haiglavõrgu haigla pidaja:
 

@@ -12,7 +12,7 @@
 
 (4) Tervishoiu riigikaitseks valmistumisel Terviseamet:
 
-- 1) kavandab koostöös Kaitseministeeriumiga ja kooskõlastatult Vabariigi Valitsuse julgeolekukomisjoniga kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal tervishoiuteenuste osutamiseks vajaliku tervishoiuvaru moodustamist ja kasutamist;
+- 1) kavandab koostöös Kaitseministeeriumiga ja kooskõlastatult Vabariigi Valitsuse julgeolekukomisjoniga kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal riigi tervishoiuvaru moodustamist ja kasutamist;
 
 - 2) kavandab kooskõlas riigikaitseseaduses sätestatud piirangutega tervishoiutöötajate poolt töökohustuse täitmise korraldust kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal ning peab selle üle arvestust tervishoiukorralduse infosüsteemis;
 
@@ -48,7 +48,7 @@
 
 - 3) annab valdkonna eest vastutava ministri otsustest lähtuvalt tervishoiuteenuse osutajale korraldusi tegevuse ümberkorraldamiseks ning otsustab tervishoiuteenuse osutaja tegevusvaru ümberjagamise;
 
-- 4) otsustab riigi tervishoiuvaru kasutamise.
+- 4) otsustab riigi tervishoiuvaru kasutamise, lähtudes käesoleva seaduse § 57⁶ lõikest 6.
 
 (10) Kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal tervishoiuteenuse osutaja:
 
