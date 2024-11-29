@@ -8,7 +8,7 @@
 
 - 3) nõuded haigla funktsionaalsele arengukavale ja ehitusprojekti meditsiinitehnoloogia osale ning haigla funktsionaalse arengukava kinnitamise korra;
 
-- 4) tervishoiuteenuste kättesaadavuse ja ravijärjekorra pidamise nõuded;
+- 4) tervishoiuteenuste kättesaadavuse ja ravijärjekorra pidamise nõuded.
 
 - 5) [Kehtetu]
 
@@ -22,6 +22,6 @@
 
 - 10) [Kehtetu]
 
-- 11) hädaolukorra seaduse § 18¹ lõikes 1 sätestatud riigi tegevusvarusse kuuluva tervishoiuvaldkonna varu ja riigikaitseseaduse § 5 lõikes 4 sätestatud tervishoiuvaldkonna riigi varu moodustamise, hoidmise, kasutamise, kontrollimise, uuendamise, täiendamise ja aruandluse korra.
+- 11) [Kehtetu]
 
 (2) Sotsiaalministeeriumi või valdkonna eest vastutava ministri määratud asutus avaldab statistilised andmed asutuse põhimääruses sätestatud korras.
