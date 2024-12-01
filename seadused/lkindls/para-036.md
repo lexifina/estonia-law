@@ -6,6 +6,6 @@
 
 (3) Kindlustusandjal ei ole käesoleva paragrahvi lõike 2 alusel kahju hüvitamise kohustust, kui:
 
-- 1) tegemist on käesoleva seaduse § 4 punktides 3–5 nimetatud sõidukiga;
+- 1) tegemist on käesoleva seaduse § 4 lõike 1 punktis 3, 4 või 5 või lõikes 2 nimetatud sõiduki või maastikusõiduki või selle haagisega;
 
 - 2) kindlustusjuhtum põhjustatakse liiklusregistris registreerimata sõidukiga, sealhulgas sõidukiga, mis loetakse registreerimata sõidukiks, või sõidukiga, mille suhtes on rakendunud automaatne liikluskindlustus.

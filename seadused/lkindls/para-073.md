@@ -2,7 +2,7 @@
 
 (1) Registri põhiandmed avaliku teabe seaduse § 43⁶ lõike 1 tähenduses on andmed:
 
-- 1) käesoleva seaduse alusel sõlmitud lepingute kohta;
+- 1) sõlmitud lepingute ja automaatse liikluskindlustuse kohta;
 
 - 2) Eestis toimunud kindlustusjuhtumite kohta;
 

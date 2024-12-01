@@ -2,7 +2,7 @@
 
 (1) Kindlustusandja hüvitab kahjustatud isikule kindlustusjuhtumi tagajärjel tekkinud osalise või puuduva töövõime või ajutise töövõimetuse tõttu saamata jääva sotsiaalmaksuga maksustatava tulu, arvestades kahjustatud isiku töövõime vähenemise ulatust (edaspidi töövõimetushüvitis). Eeldatakse, et töövõime ajutise kaotamise korral on kahjustatud isiku töövõime täielikult kadunud.
 
-(2) Töövõimetushüvitist makstakse isikule alates 16-aastaseks saamisest.
+(2) [Kehtetu]
 
 (3) Kindlustusandja hüvitab kahjustatud isiku tööandjale töötervishoiu ja tööohutuse seaduse § 12² lõike 1 alusel välja makstud haigushüvitise.
 

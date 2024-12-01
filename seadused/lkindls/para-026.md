@@ -16,4 +16,4 @@
 
 (8) Kui kindlustusandja on kahjustatud isikule täies ulatuses hüvitanud asja kindlustusjuhtumieelse väärtuse, läheb asja omandiõigus üle kindlustusandjale. Kui kahjustatud isik asja valdust kindlustusandjale üle ei anna, on kindlustusandjal õigus vähendada väljamakstavat kindlustushüvitist hüvitatud asja kindlustusjuhtumijärgse väärtuse võrra.
 
-(9) Sõiduki väärtuse vähenemisest tekkinud kahju hüvitatakse juhul, kui sõiduk sai kindlustusjuhtumis raskelt kahjustada ja kahjustatud isik nõuab sõiduki taastamise mõistlike kulutuste hüvitamist. Sõiduk on raskelt kahjustatud, kui selle taastamise kulud ületavad 50 protsenti sõiduki turuhinnast ja taastusremont hõlmab kandevkere või raami kuju taastamist olulises ulatuses.
+(9) [Kehtetu]

@@ -1,7 +1,7 @@
 # § 80. Riikliku järelevalve erisused
 
-(1) Politseiametnik või abipolitseinik kontrollib välispiiri ületamisel kindlustuskohustuse täitmist üksnes nende Eestisse sisenevate sõidukite puhul, mille põhiasukoht ei ole lepinguriigis.
+(1) Politseiametnik või abipolitseinik kontrollib välispiiri ületamisel liikluskindlustuse olemasolu üksnes nende Eestisse sisenevate sõidukite puhul, mille põhiasukoht ei ole lepinguriigis.
 
 (2) Politseiametnik või abipolitseinik ei luba Eestisse siseneda sõidukiga, millel puudub kehtiv liikluskindlustus.
 
-(3) Lepinguriigis põhiasukohta omava, samuti lepinguriigi kaudu Eestisse siseneva või Eestist lepinguriiki väljuva kolmanda riigi sõiduki kontrollimine üksnes kindlustuskohustuse täitmise kindlakstegemise eesmärgil ei ole lubatud.
+(3) Lepinguriigis põhiasukohta omava, samuti lepinguriigi kaudu Eestisse siseneva või Eestist lepinguriiki väljuva kolmanda riigi sõiduki kontrollimine üksnes liikluskindlustuse olemasolu kindlakstegemise eesmärgil ei ole lubatud.
