@@ -22,4 +22,8 @@ Fondil on õigus esitada tagasinõue:
 
 - 10) Eesti kindlustusandja vastu käesoleva seaduse § 50¹ kohaselt makstud hüvitise ulatuses;
 
-- 11) käesoleva seaduse §-des 53 ja 54 sätestatud isikute vastu Eesti kindlustusandja asemel § 50¹ kohaselt fondi makstud hüvitise ulatuses.
+- 11) käesoleva seaduse §-des 53 ja 54 sätestatud isikute vastu Eesti kindlustusandja asemel § 50¹ kohaselt fondi makstud hüvitise ulatuses;
+
+- 12) spordiseaduse § 24¹ lõikes 2 sätestatud kindlustuslepingu või tagatiskokkuleppe olemasolu tagamata jätnud spordiürituse korraldaja või asjaomase spordialaliidu vastu, kui kahju on põhjustatud nimetatud spordiseaduse paragrahvi kohaselt kindlustamata sõidukiga või ulatuses, milles vabatahtlik kindlustus kahju ei hüvita;
+
+- 13) isiku vastu, kes vastutab käesoleva seaduse § 1 lõike 1² punktis 2 sätestatud juhul sõidukiga kahju tekitamise eest.

@@ -4,11 +4,15 @@
 
 - 1) lepingute sõlmimine ja nende täitmise tagamine, sealhulgas kindlustusjuhtumite lahendamine;
 
+- 1¹) automaatse liikluskindlustuse rakendamine;
+
+- 1²) kindlustuskohustusest vabastuste kohta arvestuse pidamine;
+
 - 2) kindlustusjuhtumite tõttu kahjustatud isikute õiguste tagamine;
 
 - 3) liikluskindlustuse süsteemi toimimise ja kindlustuskohustuse täitmise tagamine;
 
-- 4) kindlustuskohustuse täitmise kontrollimine;
+- 4) kindlustuskohustuse täitmise, liikluskindlustuse olemasolu ja kindlustuskohustusest vabastuse kehtivuse kontrollimine;
 
 - 5) liikluskindlustuse statistika kogumine, muu hulgas kindlustusriski hindamise, liikluskahju ennetamise ja liiklusohutuse uuringute tegemise eesmärgil.
 

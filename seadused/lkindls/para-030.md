@@ -1,4 +1,4 @@
-# § 30. Ülalpidamishüvitise ja töövõimetushüvitise muutmine
+# § 30. Töövõimetushüvitise muutmine
 
 (1) Kindlustusandja arvutab töövõimetushüvitise ümber, kui muutuvad töövõimetushüvitise arvutamise aluseks olnud asjaolud või ilmnevad uued asjaolud, mida tuleb töövõimetushüvitise arvutamisel arvestada. Kui kindlustusandja arvutab töövõimetushüvitise ümber, siis netotulu uuesti ei indekseerita.
 
@@ -6,6 +6,6 @@
 
 (3) Kui ümberarvestamise tulemusel selgub, et kindlustusandja on maksnud töövõimetushüvitist suuremas summas, kui ta muutunud või ilmnenud uusi asjaolusid arvestades oleks pidanud maksma, on kindlustusandjal õigus enammakstud summa järgmise perioodi eest tasumisele kuuluvast kindlustushüvitisest maha arvata.
 
-(4) Kindlustusandjal ei ole kohustust muuta ülalpidamishüvitise suurust tagasiulatuvalt.
+(4) [Kehtetu]
 
 (5) Töövõimetoetuse seaduse § 18 alusel töövõimetoetuse maksmise peatamise aja eest ei maksta kahjustatud isikule ka töövõimetushüvitist selle ajavahemiku eest.

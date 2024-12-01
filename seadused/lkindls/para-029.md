@@ -1,6 +1,6 @@
-# § 29. Ülalpidamishüvitise ja töövõimetushüvitise arvutamine
+# § 29. Töövõimetushüvitise arvutamine
 
-(1) Ülalpidamishüvitise ja töövõimetushüvitise (edaspidi käesolevas paragrahvis hüvitis) arvutamise aluseks on kahjustatud isiku ühe kalendripäeva netotulu, mis leitakse kahjustatud isiku sotsiaalmaksuga maksustatud tulust, millest arvatakse maha tulumaks ja isiku töötuskindlustusmakse, ning seejärel jagatakse käesoleva paragrahvi lõigetes 2–7 sätestatud perioodi pikkusega kalendripäevades (edaspidi netotulu). Arvestusest jäetakse välja kalendripäevad, millal kahjustatud isik oli ajutiselt töövõimetu.
+(1) Töövõimetushüvitise (edaspidi käesolevas paragrahvis hüvitis) arvutamise aluseks on kahjustatud isiku ühe kalendripäeva netotulu, mis leitakse kahjustatud isiku sotsiaalmaksuga maksustatud tulust, millest arvatakse maha tulumaks ja isiku töötuskindlustusmakse, ning seejärel jagatakse käesoleva paragrahvi lõigetes 2–7 sätestatud perioodi pikkusega kalendripäevades (edaspidi netotulu). Arvestusest jäetakse välja kalendripäevad, millal kahjustatud isik oli ajutiselt töövõimetu.
 
 (2) Kui kahjustatud isik sai kindlustusjuhtumi ajal sotsiaalmaksuga maksustatud tulu, võetakse netotulu arvutamisel aluseks kindlustusjuhtumile eelnenud ajavahemik, mille jooksul kahjustatud isik sai katkematult sotsiaalmaksuga maksustatud tulu, kuid mitte rohkem kui 12 kalendrikuud.
 
@@ -14,9 +14,9 @@
 
 (7) Kui kahjustatud isik oli kindlustusjuhtumi toimumise ajal vanemapuhkusel, võetakse netotulu arvutamisel aluseks kahjustatud isiku vanemapuhkuse algusele vahetult eelnenud 12 kalendrikuu jooksul sotsiaalmaksuga maksustatud tulu.
 
-(8) Kui käesoleva paragrahvi lõigete 1–7 alusel arvutatud netotulu on väiksem kui Vabariigi Valitsuse kehtestatud töötasu alammäära ja arvu 30 jagatis, loetakse kahjustatud isiku sotsiaalmaksuga maksustatavaks tuluks Vabariigi Valitsuse kehtestatud töötasu alammäära ja arvu 30 jagatis.
+(8) [Kehtetu]
 
-(9) Hüvitise arvutamisel kahjustatud isiku netotulu indekseeritakse. Indekseerimisel korrutatakse netotulu Statistikaameti viimase avaldatud tarbijahinnaindeksi ja kindlustusjuhtumi toimumise kalendrikuule järgnenud kalendrikuul avaldatud tarbijahinnaindeksi jagatisega.
+(9) Hüvitise arvutamisel kahjustatud isiku netotulu indekseeritakse, arvestades keskmise brutopalga muutust.
 
 (10) Ühe kalendrikuu hüvitis on käesoleva paragrahvi lõike 9 kohaselt indekseeritud kalendripäeva netotulu ja arvu 30 korrutis, millest arvestatakse maha kahjustatud isikule muu kohustusliku kindlustuse või seaduse alusel määratud hüvitise või kompensatsiooni summa kalendrikuu kohta.
 

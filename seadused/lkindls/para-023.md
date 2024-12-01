@@ -1,11 +1,13 @@
 # § 23. Kahju hüvitamise õiguslikud alused
 
-(1) Kahjustatud isik võib kindlustusjuhtumi toimumise korral esitada kahju hüvitamise nõude kindlustusandja vastu, kui kindlustatud isik vastutab kahjustatud isiku ees:
+(1) Kahjustatud isik võib kindlustusjuhtumi toimumise korral esitada kahju hüvitamise nõude kindlustusandja vastu, kui kindlustatud isik vastutab kahjustatud isiku ees.
 
-- 1) võlaõigusseaduse § 1057 alusel;
+- 1) [Kehtetu]
 
-- 2) võlaõigusseaduse õigusvastaselt ja süüliselt tekitatud kahju hüvitamise sätete alusel või
+- 2) [Kehtetu]
 
-- 3) reisijaveolepingu alusel.
+- 3) [Kehtetu]
 
-(2) Matusekulud kandnud isik võib kindlustusandja vastu esitada nõude võlaõigusseaduse § 129 alusel.
+(2) [Kehtetu]
+
+(3) Kindlustusandja peab kahjustatud isikule tema nõudmisel selgitama kahju hüvitamise põhimõtteid ja kindlustusandja kasutatavat kahjuhüvitise arvutamise metoodikat.

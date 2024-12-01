@@ -16,4 +16,4 @@
 
 (6) Kui kahju põhjustaja kindlustusandja või tema Eestisse nimetatud esindaja ei tee kahe kalendrikuu jooksul käesoleva paragrahvi lõikes 3 nimetatud nõude esitamisest arvates kahju hüvitamise või sellest keeldumise kohta põhjendatud otsust, on fondil kohustus teha kindlustusjuhtumi toimumise asjaolude ja nõude täitmise ulatuse kindlaksmääramiseks vajalikud toimingud ning põhjendatud otsus kahju hüvitamise või sellest keeldumise kohta.
 
-(7) Käesolevas paragrahvis sätestatud fondi kohustuste suhtes kohaldatakse Euroopa Parlamendi ja nõukogu direktiivi 2009/103/EÜ mootorsõidukite kasutamise tsiviilvastutuskindlustuse ja sellise vastutuse kindlustamise kohustuse täitmise kohta kodifitseeritud versiooni (ELT L 263, 07.10.2009, lk 11–31) artikli 24 lõike 3 punkti a alusel 2002. aasta 29. aprillil lepinguriikide fondi ülesandeid täitvate asutuste vahel sõlmitud lepingut.
+(7) Käesolevas paragrahvis sätestatud fondi kohustuste suhtes kohaldatakse Euroopa Parlamendi ja nõukogu direktiivi 2009/103/EÜ artikli 24 lõike 3 punkti a alusel 2002. aasta 29. aprillil lepinguriikide fondi ülesandeid täitvate asutuste vahel sõlmitud lepingut.
