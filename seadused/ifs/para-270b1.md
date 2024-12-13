@@ -6,9 +6,9 @@
 
 - 2) annab investorile teavet, kuidas käesoleva lõike punktis 1 nimetatud korraldusi teha ning kuidas toimub osakute, aktsiate või osade eest saadava tulu väljamaksmine;
 
-- 3) annab investorile teavet tema õigustest, mis tulenevad alternatiivfondi investeerimisest;
+- 3) annab investorile teavet tema õigustest, mis tulenevad alternatiivfondi turustamise kohaks olevas lepinguriigis alternatiivfondi investeerimisest;
 
-- 4) teeb investorile kättesaadavaks käesoleva seaduse §-des 269 ja 270 nimetatud teabe;
+- 4) teeb investorile tutvumiseks ja kopeerimiseks kättesaadavaks käesoleva seaduse §-des 269 ja 270 nimetatud teabe;
 
 - 5) teavitab Finantsinspektsiooni kontaktisikust, kes vahendab Finantsinspektsioonile vajalikku teavet;
 
@@ -16,4 +16,4 @@
 
 (2) Fondivalitseja täidab käesoleva paragrahvi lõikes 1 nimetatud ülesandeid eesti või inglise keeles ja elektrooniliste vahendite abil.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud ülesandeid võib fondivalitseja edasi anda kirjaliku lepingu alusel kolmandale isikule. Lepingus täpsustatakse ülesannete jaotus ja sätestatakse kolmanda isiku õigus saada fondivalitsejalt ülesannete täitmiseks vajalikku teavet ja asjakohaseid dokumente.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud ülesandeid võivad täita fondivalitseja, kolmas isik või mõlemad. Kui fondivalitseja annab lõikes 1 nimetatud ülesannete täitmise edasi kolmandale isikule, sõlmitakse selleks kirjalik leping. Lepingus täpsustatakse ülesannete jaotus ning sätestatakse kolmanda isiku õigus saada fondivalitsejalt ülesannete täitmiseks vajalikku teavet ja asjakohaseid dokumente.

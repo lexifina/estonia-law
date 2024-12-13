@@ -16,4 +16,4 @@
 
 (5) Fondivalitseja ei pea alates päevast, kui Finantsinspektsioon sai fondivalitseja päritoluriigi finantsjärelevalve asutuselt teavituse kõigi muudatuste kohta, mis on tehtud käesoleva seaduse § 413 lõike 1 punktides 2–6 nimetatud teabes, tõendama vastavust Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1156 artiklis 5 nimetatud alternatiivfondi pakkumise nõuetele.
 
-(6) Fondivalitseja ei või 36 kuu jooksul alternatiivfondi pakkumise lõpetamisest arvates teatises nimetatud fondi osakuid või aktsiaid Eestis eelturustada ega rakendada muid selliseid investeerimisstrateegiaid.
+(6) Fondivalitseja ei või 36 kuu jooksul alternatiivfondi pakkumise lõpetamisest arvates teatises nimetatud fondi osakuid või aktsiaid Eestis eelturustada ega rakendada muid sarnaseid investeerimisstrateegiaid ega -ideid.

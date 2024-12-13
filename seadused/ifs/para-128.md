@@ -6,6 +6,6 @@
 
 (3) Kinnisasjade, kinnisasjadesse investeeriva teise fondi või muu äriühingu osakute ja aktsiate ja muude väärtpaberite väärtus kokku ei või moodustada rohkem kui 70 protsenti vabatahtliku ning rohkem kui 40 protsenti kohustusliku pensionifondi vara väärtusest.
 
-(4) Käesoleva paragrahvi lõikes 3 sätestatud piirangut kohaldatakse ka investeeringutele, mis on tehtud väärtpaberitesse või muudesse instrumentidesse, mille hind või millest saadav tulu sõltub otseselt või kaudselt kinnisvara hinnast või selle muutusest.
+(4) Käesoleva paragrahvi lõikes 3 sätestatud piirangut kohaldatakse ka investeeringutele, mis on tehtud väärtpaberitesse või muudesse instrumentidesse, mille hind või millest saadav tulu sõltub otseselt kinnisvara hinnast või selle muutusest.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud investeering võetakse pensionifondi vara investeerimisel nimetatud instrumentidesse arvesse täies ulatuses.

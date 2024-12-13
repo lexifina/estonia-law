@@ -20,6 +20,6 @@
 
 (3) Kinnise fondi osakute ja aktsiate suhtes ei kohaldata käesolevas jaos teiste fondide osakutesse või aktsiatesse investeerimise kohta sätestatut.
 
-(4) Eurofondi vara ei või investeerida väärismetallidesse ja väärtpaberitesse, mille alusvaraks on väärismetall või mille hind sõltub väärismetallist.
+(4) Eurofondi vara ei või investeerida väärismetallidesse ega neid esindavatesse sertifikaatidesse.
 
 (5) Aktsiaseltsifondina asutatud eurofond võib omada ja omandada kinnisvara, mis on vajalik otseselt tema igapäevaseks äritegevuseks.

@@ -16,6 +16,6 @@
 
 (3) Fondi tingimuste või põhikirja muudatusi ei tule Finantsinspektsiooniga kooskõlastada, kui:
 
-- 1) muudetakse üksnes neid sätteid, mida fond on kohustatud muutma tulenevalt õigusaktides tehtud muudatustest või millega tehakse tingimustes või põhikirjas parandusi või muudatusi, mis ei mõjuta osakuomanike või aktsionäride õigusi ja kohustusi või mis on osakuomanike või aktsionäride suhtes soodustava iseloomuga, nagu osakuomanike või aktsionäride arvel makstavate tasude või kulude piirmäära alandamine, ning
+- 1) muudetakse üksnes neid sätteid, mida fond on kohustatud muutma tulenevalt õigusaktides tehtud muudatustest või millega tehakse tingimustes või põhikirjas parandusi või redaktsioonilisi muudatusi või muudatusi, mis on osakuomanike või aktsionäride suhtes soodustava iseloomuga, nagu osakuomanike või aktsionäride arvel makstavate tasude või kulude piirmäära alandamine, ning
 
 - 2) muudetud fondi tingimused või põhikiri esitatakse viivitamata Finantsinspektsioonile.

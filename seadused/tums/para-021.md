@@ -4,7 +4,7 @@
 
 (1¹) Väljamaksena ei käsitata:
 
-- 1) ülesöeldud täiendava kogumispensioni kindlustuslepingu tagastusväärtust kogumispensionide seaduse § 63 lõikes 5² sätestatud juhul;
+- 1) kogumispensionide seaduse § 63 lõikes 5² sätestatud tingimustele vastavaid täiendava kogumispensioni kindlustuslepingu osalist väljamakset ja ülesöeldud lepingu tagastusväärtust;
 
 - 2) lõppenud täiendava kogumispensioni kindlustuslepingu kindlustuspensioni kogumispensionide seaduse § 63 lõikes 5³ sätestatud juhul;
 
@@ -20,7 +20,7 @@
 
 - 3) kindlustusandja likvideerimisel tehtavad väljamaksed.
 
-(2¹) Kui täiendava kogumispensioni kindlustuslepingu kindlustusmakse tasumiseks on kasutatud ülesöeldud täiendava kogumispensioni kindlustuslepingu tagastusväärtust kogumispensionide seaduse § 63 lõike 5² kohaselt, arvestatakse viieaastast tähtaega nimetatud lepingutest varasema sõlmimisest arvates. Kui täiendava kogumispensioni kindlustusleping on sõlmitud kogumispensionide seaduse § 64 kohaselt vabatahtliku pensionifondi osakute tagasivõtmishinna eest, arvestatakse viieaastast tähtaega kindlustusvõtja poolt vabatahtliku pensionifondi osakute esmasest omandamisest arvates, kui see toimus lepingu sõlmimisest varem.
+(2¹) Kui täiendava kogumispensioni kindlustuslepingu kindlustusmakse tasumiseks on kasutatud kogumispensionide seaduse § 63 lõike 5² kohaselt teise lepingu osalist väljamakset või ülesöeldud lepingu tagastusväärtust, arvestatakse viieaastast tähtaega nimetatud lepingutest varasema sõlmimisest arvates. Kui täiendava kogumispensioni kindlustusleping on sõlmitud kogumispensionide seaduse § 64 kohaselt vabatahtliku pensionifondi osakute tagasivõtmishinna eest, arvestatakse viieaastast tähtaega kindlustusvõtja poolt vabatahtliku pensionifondi osakute esmasest omandamisest arvates, kui see toimus lepingu sõlmimisest varem.
 
 (3) Paragrahvi 4 lõikes 2 sätestatud määraga maksustatakse kogumispensionide seaduses sätestatud korras Eestis loodud vabatahtliku pensionifondi ja samaväärsetel alustel lepinguriigis tegutseva vabatahtliku pensionifondi osakuomanikule tehtavad järgmised väljamaksed:
 
@@ -30,7 +30,7 @@
 
 - 3) vabatahtliku pensionifondi likvideerimisel sellest pensionifondist tehtavad väljamaksed.
 
-(3¹) Kui vabatahtliku pensionifondi osakud on omandatud ülesöeldud täiendava kogumispensioni kindlustuslepingu tagastusväärtuse eest kogumispensionide seaduse § 63 lõike 5² kohaselt, arvestatakse viieaastast tähtaega ülesöeldud lepingu sõlmimisest arvates, kui see toimus osakuomaniku poolt vabatahtliku pensionifondi osakute esmasest omandamisest varem.
+(3¹) Kui vabatahtliku pensionifondi osakud on omandatud kogumispensionide seaduse § 63 lõike 5² kohaselt täiendava kogumispensioni kindlustuslepingu osalise väljamakse või ülesöeldud lepingu tagastusväärtuse eest, arvestatakse viieaastast tähtaega selle lepingu sõlmimisest arvates, kui osakuomanik sõlmis lepingu vabatahtliku pensionifondi osakute esmasest omandamisest varem.
 
 (3²) Paragrahvi 4 lõikes 2 sätestatud määraga maksustatakse PEPP-i säästjale ja PEPP-i pensionisaajale tehtavad PEPP-i lepingu järgmised väljamaksed:
 
