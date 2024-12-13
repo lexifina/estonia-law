@@ -22,6 +22,12 @@
 
 - 2) kaalutud keskmise meetod – ühe võõrandatud väärtpaberi soetamismaksumus leitakse võõrandamise hetkeks olemasolevate samanimeliste väärtpaberite soetamismaksumuse summa jagamisel nende arvuga.
 
+(6¹) Väärtpaberite soetamismaksumusele võib juurde arvata väärtpaberikonto kasutamisega seotud tasu.
+
+(6²) Krüptovara soetamismaksumusele võib juurde arvata krüptovaraga kauplemise platvormi kasutamisega seotud tasu.
+
+(6³) Ühisrahastusteenuse osutaja vahendusel soetatud laenunõude, väärtpaberi või osaluse soetamismaksumusele võib juurde arvata ühisrahastusteenuse platvormi kasutamise tasu.
+
 (7) Kui vara müügitehingul kohustusega või õigusega osta see vara tagasi kindlaksmääratud tähtajal ja kindlaksmääratud hinnaga (repotehing) on vara tagasiostuhind kõrgem selle müügihinnast, loetakse tagasiostetud vara soetamismaksumuseks repotehingu käigus müüdud vara müügihind.
 
 (8) Paragrahvide 48–50 alusel või välisriigis maksustatud vara soetamismaksumust suurendatakse tulumaksuga maksustatud summa võrra.

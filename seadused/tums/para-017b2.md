@@ -2,19 +2,21 @@
 
 (1) Tulumaksukohustuse edasilükkamiseks tuleb:
 
-- 1) finantsvara soetada üksnes selleks krediidiasutuses või krediidiasutuse püsivas tegevuskohas avatud rahakontol (edaspidi investeerimiskonto) oleva raha eest ja
+- 1) finantsvara soetada üksnes investeerimiskontol oleva raha eest ja
 
-- 2) finantsvaralt saadud tulu kanda viivitamatult investeerimiskontole.
+- 2) finantsvaralt saadud tulu kanda viivitamata investeerimiskontole, välja arvatud lõikes 2 sätestatud juhul.
 
-(2) Lõikes 1 sätestatud nõudeid ei kohaldata finantsvara vahetamise korral.
+(2) Lõikes 1 sätestatud nõudeid ei kohaldata finantsvara vahetamise korral ega tulu suhtes, mis on saadud § 17¹ lõikes 2 nimetatud finantsvaralt, kui seda ei ole investeerimisühingu juures avatud kontolt või ühisrahastusteenuse osutaja hallataval platvormil avatud kontolt välja kantud.
 
-(3) Investeerimiskonto võib avada § 17¹ lõike 2 punktis 1 nimetatud riigi residendist krediidiasutuses või krediidiasutuse nimetatud riigis asuvas püsivas tegevuskohas.
+(3) Investeerimiskonto on § 17¹ lõike 2 punktis 1 nimetatud riigi residendist krediidiasutuses või nimetatud riigis asuvas krediidiasutuse püsivas tegevuskohas, lepinguriigi residendist makseasutuses või e-raha asutuses või lepinguriigis asuvas makseasutuse või e-raha asutuse püsivas tegevuskohas avatud konto, millel hoitakse maksumaksja raha. Investeerimiskontona käsitatakse ka lepinguriigi residendist investeerimisühingu juures avatud kontot, kui investeerimisühing on selle kaudu tehingute tegemiseks avanud maksumaksja arvel eelmises lauses nimetatud tingimustele vastava konto või hoiab maksumaksja raha viisil, mis võimaldab seda eristada investeerimisühingu enda ja teiste klientide rahast.
 
 (4) Investeerimiskontolt väljamakse tegemisel maksustatakse summa, mille võrra kõikidelt investeerimiskontodelt tehtud väljamaksed ületavad selle väljamakse järgselt kõikidele investeerimiskontodele tehtud sissemaksete jääki. Sissemaksete jääk arvutatakse pärast iga sisse- ja väljamakset, liites sissemakse eelnevale jäägile või lahutades väljamakse eelnevast jäägist.
 
-(5) Investeerimiskonto väljamaksena käsitatakse kõiki investeerimiskontolt tehtud kandeid, millega ei soetata finantsvara või millega ei kanta raha üle teisele investeerimiskontole. Väljamaksena käsitatakse ka §-s 17¹ nimetatud tulu, mida ei kanta käesoleva paragrahvi lõike 1 punkti 2 kohaselt investeerimiskontole. Väljamaksena ei käsitata valuuta konverteerimist investeerimiskontol.
+(5) Investeerimiskonto väljamaksena käsitatakse kõiki investeerimiskontolt tehtud kandeid, millega ei soetata finantsvara või millega ei kanta raha üle maksumaksja teisele investeerimiskontole. Väljamaksena käsitatakse ka finantsvaralt saadud tulu, mida ei kanta viivitamata investeerimiskontole, välja arvatud lõikes 2 sätestatud juhul. Väljamaksena ei käsitata valuuta konverteerimist finantsvara soetamiseks ega investeerimiskonto, väärtpaberikonto või ühisrahastusteenuse osutaja hallatava platvormi kasutamisega seotud tasu.
 
 (6) Investeerimiskonto sissemaksena käsitatakse kõiki investeerimiskontole tehtud kandeid. Sissemaksena käsitatakse ka §-s 17¹ nimetatud tulu, kui see on tulumaksuga maksustatud, ja enne konto investeerimiskontona kasutusele võtmist sellel olevat jääki. Sissemaksena ei käsitata finantsvaralt saadud maksustamata tulu ega raha, mis kanti üle teiselt investeerimiskontolt.
+
+(6¹) Võimenduslaenu ei käsitata investeerimiskonto sissemaksena ja nimetatud laenu põhiosa tagastamist ei käsitata investeerimiskonto väljamaksena. Võimenduslaenuna käsitatakse tehingut, millega krediidiasutus või investeerimisühing annab laenu seoses väärtpaberite ostu, müügi, hoidmise või nendega kauplemisega.
 
 (7) Finantsvara soetamise ja võõrandamisega otseselt seotud dokumentaalselt tõendatud kulu käsitatakse investeerimiskonto sissemaksena, kui seda ei ole juba arvestatud sissemakse osana.
 

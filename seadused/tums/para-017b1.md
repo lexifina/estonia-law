@@ -6,17 +6,23 @@
 
 - 1) väärtpaberit, mida pakutakse lepinguriigis või Majandusliku Koostöö ja Arengu Organisatsiooni liikmesriigis avalikult väärtpaberituru seaduse või vastava välisriigi õigusaktide tähenduses;
 
+- 1¹) punktis 1 nimetamata võlaväärtpaberit, mille on emiteerinud punktis 1 nimetatud riigi residendist krediidiasutus või temaga samasse konsolideerimisgruppi kuuluv punktis 1 nimetatud riigi residendist äriühing;
+
 - 2) väärtpaberit, mis on võetud kauplemisele punktis 1 nimetatud riigi reguleeritud väärtpaberiturul või mitmepoolses kauplemissüsteemis (edaspidi käesolevas paragrahvis turg) või mille kohta on esitatud taotlus kauplemisele võtmiseks sellisel turul tingimusel, et selle turu üle teostatakse finantsjärelevalvet ning see turg on selle riigi poolt tunnustatud ja korrapäraselt korraldatav ning selle vahendusel on avalikkusel võimalik omandada ja võõrandada väärtpabereid;
 
 - 3) punktidega 1 ja 2 hõlmamata investeerimisfondi aktsiat või osakut investeerimisfondide seaduse tähenduses või punktis 1 nimetatud välisriigis asutatud sellise investeerimisfondi aktsiat või osakut, mille üle teostatakse finantsjärelevalvet;
 
 - 4) punktis 1 nimetatud riigi residendist krediidiasutuses või krediidiasutuse nimetatud riigis asuvas püsivas tegevuskohas avatud hoiust;
 
-- 5) alates 2010. aasta 1. augustist sõlmitud investeerimisriskiga elukindlustuslepingut, mille alusvaraks on punktides 1–4 ja lõike 3 punktis 1 nimetatud finantsvara ning mis on sõlmitud punktis 1 nimetatud riigi kindlustusandjaga;
+- 5) investeerimisriskiga elukindlustuslepingut, mille alusvaraks on punktides 1–4 ja lõike 3 punktis 1 nimetatud finantsvara ning mis on sõlmitud punktis 1 nimetatud riigi kindlustusandjaga;
 
-- 6) punktidega 1 ja 2 hõlmamata tuletisinstrumenti, mille osapooleks on punktis 1 nimetatud riigi residendist fondivalitseja, investeerimisühing või krediidiasutus ning mille alusvaraks on punktides 2–4 nimetatud finantsvara ja
+- 6) punktidega 1 ja 2 hõlmamata sellist tuletisinstrumenti või hetkelepingut, mille osapooleks on punktis 1 nimetatud riigi residendist fondivalitseja, investeerimisühing või krediidiasutus ning mille alusvaraks on punktides 2–4 nimetatud finantsvara või valuuta või mille hind sõltub otseselt või kaudselt valuutavahetuskurssidest;
 
-- 7) punktidega 1 ja 2 hõlmamata lühiajalist võlaväärtpaberit, kui võlaväärtpaber on likviidne ja selle väärtus on igal ajal täpselt määratav ning selle on emiteerinud punktis 1 nimetatud riigi resident, kes vastab investeerimisfondide seaduse § 107 lõike 2 punktides 1–4 sätestatud tingimustele.
+- 7) punktidega 1 ja 2 hõlmamata lühiajalist võlaväärtpaberit, kui võlaväärtpaber on likviidne ja selle väärtus on igal ajal täpselt määratav ning selle on emiteerinud punktis 1 nimetatud riigi resident, kes vastab investeerimisfondide seaduse § 107 lõike 2 punktides 1–4 sätestatud tingimustele;
+
+- 8) pandikirja pandikirjaseaduse tähenduses või Euroopa Parlamendi ja nõukogu direktiivi (EL) 2019/2162, mis käsitleb pandikirjade emiteerimist ja pandikirjade avalikku järelevalvet ning millega muudetakse direktiive 2009/65/EÜ ja 2014/59/EL (ELT L 328, 18.12.2019, lk 29–57), tähenduses;
+
+- 9) laenu, mis on antud, ja niisugust väärtpaberit või osalust, mis on soetatud sellise ühisrahastusteenuse osutaja vahendusel, kes on saanud tegevusloa Euroopa Parlamendi ja nõukogu määruse (EL) 2020/1503, mis käsitleb ettevõtjatele Euroopa ühisrahastusteenuse osutajaid ning millega muudetakse määrust (EL) 2017/1129 ja direktiivi (EL) 2019/1937 (ELT L 347, 20.10.2020, lk 1–49), alusel.
 
 (3) Finantsvarana käsitatakse ka lõike 2 punktis 1 nimetamata riigi investeerimisfondi aktsiat või osakut ja sellise riigi turul kauplemisele võetud väärtpaberit tingimusel, et:
 
