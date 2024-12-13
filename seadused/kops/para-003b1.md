@@ -4,7 +4,7 @@
 
 (2) Pensioni investeerimiskontole laekunud raha investeerib kohustatud isik või see isik, kes ei ole enam kohustatud isik, kuid kellel on pensioni investeerimiskontol raha või selle eest soetatud finantsvara.
 
-(3) Investeeringute tegemiseks pensioni investeerimiskonto kaudu võib kasutada üksnes tulumaksuseaduse § 17¹ lõigetes 2 ja 3 nimetatud finantsvara, arvestades sama paragrahvi lõigetes 4–8 sätestatut.
+(3) Investeeringute tegemiseks pensioni investeerimiskonto kaudu võib kasutada üksnes tulumaksuseaduse § 17¹ lõike 2 punktides 1–8 ja lõikes 3 nimetatud finantsvara, arvestades sama paragrahvi lõigetes 4–8 sätestatut.
 
 (4) Pensioni investeerimiskontoga seotud väärtpaberikontol võib registreerida üksnes pensioni investeerimiskonto kaudu soetatud finantsvara.
 
@@ -12,7 +12,9 @@
 
 (6) Pensioni investeerimiskontol olev raha ja selle eest soetatud finantsvara ei või olla tagatiseks või muul viisil koormatud.
 
-(7) Pensioni investeerimiskonto avamise ja haldamisega seotud tasud ning tasud, mis kaasnevad finantsvara soetamise ja võõrandamisega, samuti finantsvara soetamisel sõlmitud lepingu lõppemisel makstavad tasud, makstakse pensioni investeerimiskontol olevast rahast või soetatud finantsvara arvelt. Kui isiku samas krediidiasutuses avatud pensioni investeerimiskontodel ei ole raha ning isikul puudub pensioni investeerimiskontol oleva raha eest soetatud finantsvara, mida saaks kasutada kulude katmiseks, kaetakse kulud isiku samas krediidiasutuses oleval muul pangakontol oleva raha arvelt.
+(7) Pensioni investeerimiskonto ja finantsvaraga seotud tasud ja kulud makstakse pensioni investeerimiskontol olevast rahast. Kui pensioni investeerimiskontol ei ole raha nimetatud tasude ja kulude maksmiseks, on krediidiasutusel õigus lubada puuduoleva summa ulatuses pensioni investeerimiskonto jääki ületada ning arvestada sellelt viivitusintressi, kasutada selleks pensioni investeerimiskonto kaudu soetatud finantsvara võõrandamist, sealhulgas finantsvara soetamisel sõlmitud lepingu lõpetamist, või realiseerida muul viisil finantsvarast tulenev väärtus.
+
+(7¹) Kui käesoleva paragrahvi lõikes 7 sätestatud meetmeid ei saa rakendada, on krediidiasutusel õigus katta pensioni investeerimiskonto ja finantsvaraga seotud tasusid ja kulusid, sealhulgas viivitusintressi, isiku samas krediidiasutuses oleval muul pangakontol oleva raha arvelt.
 
 (8) Käesoleva paragrahvi lõikes 5 sätestatud nõude täitmise tagab pensioni investeerimiskonto avanud krediidiasutus. Pensioni investeerimiskontol olnud raha eest sõlmitud tulumaksuseaduse § 17¹ lõike 2 punktis 5 nimetatud investeerimisriskiga elukindlustuslepingu puhul tagab käesoleva paragrahvi lõikes 5 sätestatud nõude täitmise selle kindlustuslepingu sõlminud kindlustusandja.
 
