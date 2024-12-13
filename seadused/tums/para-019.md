@@ -18,6 +18,8 @@
 
 - 3³) riigieelarve seaduse ja atmosfääriõhu kaitse seaduse alusel füüsilisele isikule makstavat toetust lasterikka pere elamistingimuste parendamiseks ja väikeelamu energiatõhususe suurendamiseks;
 
+- 3⁴) riigieelarvest füüsilisele isikule makstavat toetust eluruumi Kaitseväe ja Kaitseliidu harjutusväljast tulenevatele häiringutele vastupidavamaks muutmiseks;
+
 - 4) rahvusvahelisi ja riiklikke kultuuri- ja teaduspreemiaid ning Vabariigi Valitsuse poolt antavaid haridus- ja spordipreemiaid;
 
 - 5) [Kehtetu]

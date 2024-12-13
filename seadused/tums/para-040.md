@@ -8,9 +8,11 @@
 
 - 2) mitteresidendi Eestis registreeritud püsivale tegevuskohale tehtavatelt väljamaksetelt;
 
+- 2¹) mitteresidendist kindlustusandjale tehtavatelt väljamaksetelt, kui kindlustusandja on tulumaksu kinnipidajat teavitanud, et tegemist on § 31 lõike 1 punktis 10 nimetatud tuluga;
+
 - 3) äriregistrisse või lepinguriigi registrisse kantud füüsilisest isikust ettevõtjale tehtud väljamaksetelt, kui väljamakse on saaja ettevõtlustulu;
 
-- 4) residendist füüsilisele isikule makstavalt intressilt (§ 17 lõige 1) ning kindlustushüvitiselt (§ 20 lõige 3), kui maksumaksja on tulumaksu kinnipidajat teavitanud, et intress või kindlustushüvitis on saadud §-s 17² nimetatud investeerimiskontol või pensioni investeerimiskontol olnud raha eest soetatud finantsvaralt.
+- 4) residendist füüsilisele isikule makstavalt intressilt (§ 17 lõige 1) ning kindlustushüvitiselt (§ 20 lõige 3), kui maksumaksja on tulumaksu kinnipidajat teavitanud, et intress või kindlustushüvitis on saadud §-s 17² nimetatud investeerimiskontol või pensioni investeerimiskontol olnud rahalt või selle eest soetatud finantsvaralt.
 
 (2¹) [Kehtetu]
 

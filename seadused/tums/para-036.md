@@ -8,7 +8,7 @@
 
 (4) Kui maksustamisele kuuluv tulu on saadud mitterahalises vormis, siis on maksumaksja tulu suuruseks tuluna saadud asja või varalise õiguse turuhind.
 
-(5) Välisvaluutas saadud tulu, tulust lubatud mahaarvamised ning makstud või kinnipeetud tulumaks arvestatakse ümber eurodeks tulu saamise, väljamakse tegemise ja tulumaksu tasumise või kinnipidamise päeval kehtinud Euroopa Keskpanga päevakursi alusel.
+(5) Välisvaluutas saadud tulu, tulust tehtavad mahaarvamised ja makstud või kinnipeetud tulumaks arvestatakse ümber eurodeks tulu saamise, kulu tegemise ja tulumaksu tasumise või kinnipidamise päeval kehtinud Euroopa Keskpanga päevakursi alusel või tegelikult kasutatud kursi alusel.
 
 (6) Füüsilise isiku pankroti väljakuulutamisel peetakse tulumaksuga maksustatavate tulude ja kulude ning tasutud ja kinnipeetud tulumaksu arvestust eraldi maksustamisperioodi pankroti väljakuulutamisele eelneva ja sellele järgneva osa kohta.
 

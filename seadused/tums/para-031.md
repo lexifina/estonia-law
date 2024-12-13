@@ -22,7 +22,9 @@
 
 - 8) paragrahvi 13 lõike 3 punktides 2 ja 2¹ nimetatud hüvitisi samades punktides nimetatud tingimustel ja piirmäärades;
 
-- 9) paragrahvi 15 lõike 4 punktides 9–11 nimetatud tulu.
+- 9) paragrahvi 15 lõike 4 punktides 9–11 nimetatud tulu;
+
+- 10) tulu, mida mitteresidendist kindlustusandja, kellel ei ole Eestis püsivat tegevuskohta, saab investeerimisriskiga elukindlustuslepingu alusvaraks olevalt varalt, kui lepingu kohaselt on kindlustusandjal kohustus kindlustusvõtja, kindlustatu või soodustatud isiku ees vähemalt alusvara väärtuses.
 
 (2) [Kehtetu]
 
