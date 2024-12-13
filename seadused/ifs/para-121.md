@@ -6,9 +6,9 @@
 
 - 1) krediidiasutuste hoiustesse;
 
-- 2) väärismetallidesse;
+- 2) väärismetallidesse ja neid või toormeid esindavatesse sertifikaatidesse;
 
-- 3) väärtpaberituru seaduse §-s 2 nimetatud väärtpaberitesse, sealhulgas väärtpaberitesse, mille alusvaraks on väärismetall või toore või mille hind sõltub väärismetallist või toormest;
+- 3) väärtpaberituru seaduse §-s 2 nimetatud väärtpaberitesse, sealhulgas väärtpaberitesse, mille alusvaraks on väärismetall või toore;
 
 - 4) kinnisasjadesse.
 

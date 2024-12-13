@@ -16,9 +16,11 @@
 
 - 1) kasutada ülesöeldud lepingu kogu tagastusväärtust või osa tagastusväärtusest kindlustusvõtja teise lepingu või uue sõlmitud lepingu kindlustusmakse tasumiseks;
 
-- 2) kasutada ülesöeldud lepingu kogu tagastusväärtust või osa tagastusväärtusest vabatahtliku pensionifondi osakute omandamiseks.
+- 2) kasutada ülesöeldud lepingu kogu tagastusväärtust või osa tagastusväärtusest vabatahtliku pensionifondi osakute omandamiseks;
 
-(5²) Käesoleva paragrahvi lõikes 5¹ nimetatud summasid kindlustusvõtjale välja ei maksta ja ülesöeldud lepingu kindlustusandja kannab vastavalt lepingu kogu tagastusväärtuse või osa tagastusväärtusest lepingus ettenähtud tähtaja jooksul, kuid mitte hiljem kui kaks kuud pärast lepingu ülesütlemise avalduse saamist, kindlustusvõtja sõlmitud teise lepingu kindlustusmaksena selle lepingu sõlminud kindlustusandjale või kooskõlastatult kindlustusvõtja valitud vabatahtliku pensionifondi fondivalitsejaga kindlustusvõtja sissemaksena vabatahtlikku pensionifondi.
+- 3) kasutada lepingu osalist väljamakset kindlustusvõtja teise lepingu või uue sõlmitud lepingu kindlustusmakse tasumiseks või vabatahtliku pensionifondi osakute omandamiseks, kui lepingu tingimuste kohaselt kindlustusvõtjale sellist osalist väljamakset võimaldatakse.
+
+(5²) Käesoleva paragrahvi lõikes 5¹ nimetatud summasid kindlustusvõtjale välja ei maksta ja kindlustusandja tasub lepingu osalise väljamakse, tagastusväärtuse või osa sellest lepingus ettenähtud tähtaja jooksul, kuid lepingu ülesütlemise korral hiljemalt kaks kuud pärast lepingu ülesütlemise avalduse saamist, kindlustusvõtja sõlmitud teise lepingu kindlustusmaksena selle lepingu sõlminud kindlustusandjale või kooskõlastatult kindlustusvõtja valitud vabatahtliku pensionifondi valitsejaga kindlustusvõtja sissemaksena vabatahtlikku pensionifondi.
 
 (5³) Käesoleva paragrahvi lõikes 5² sätestatut võib lepingu lõppemisel kohaldada kindlustusvõtja soovil ka selle lepingu alusel väljamaksmisele kuuluva kindlustuspensioni suhtes.
 

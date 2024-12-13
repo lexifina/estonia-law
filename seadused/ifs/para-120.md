@@ -6,7 +6,7 @@
 
 - 1) kinnisasjadesse;
 
-- 2) väärismetallidesse ja väärtpaberitesse, mille alusvaraks on väärismetall või mille hind sõltub väärismetallist.
+- 2) väärismetallidesse ja neid esindavatesse sertifikaatidesse.
 
 (3) Ühegi kinnisasja soetusväärtus koos kinnisasjade haldamiseks vajalike esemete soetusväärtusega ei tohi omandamise ajal ületada 20 protsenti fondi vara väärtusest.
 

@@ -2,7 +2,7 @@
 
 (1) Fondivalitseja peab looma sõltumatu siseauditi süsteemi, kui see on vajalik ja proportsionaalne, arvestades fondivalitseja tegevuse laadi, ulatust ja keerukust, ning õiguslikud, tehnilised ja organisatsioonilised meetmed siseauditi teostamiseks. Siseauditi puudumise korral peab fondivalitseja suutma tõendada, et fondivalitseja siseauditi reeglid ning nende rakendamise kord vastavad käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele ning neid rakendatakse pidevalt ja tulemuslikult.
 
-(2) Fondivalitseja nõukogu nimetab siseauditi teostamise eest vastutavaks isikuks siseaudiitori, kellega sõlmitakse leping kirjalikus vormis. Siseaudiitor ei või täita muid ülesandeid, mis põhjustavad või võivad põhjustada huvide konflikti.
+(2) Fondivalitseja nõukogu nimetab siseauditi teostamise eest vastutavaks isikuks siseaudiitori, kellega sõlmitakse leping kirjalikus vormis. Siseaudiitorile kohaldatakse audiitortegevuse seaduses atesteeritud siseaudiitorile sätestatud nõudeid ja tegevuse õiguslikke aluseid. Siseaudiitor ei või täita muid ülesandeid, mis põhjustavad või võivad põhjustada huvide konflikti.
 
 (3) Siseaudiitor peab tagama, et:
 

@@ -18,7 +18,7 @@
 
 (1¹) Teise lepinguriigi eurofondi avalikuks pakkumiseks ei pea fondivalitseja omama Eestis püsivat asu- või tegevuskohta ega määrama esindajaks kolmandat isikut.
 
-(1²) Käesoleva paragrahvi lõikes 1 nimetatud ülesandeid võib fondivalitseja edasi anda kirjaliku lepingu alusel kolmandale isikule. Lepingus täpsustatakse ülesannete jaotus ja sätestatakse kolmanda isiku õigus saada fondilt ülesannete täitmiseks vajalikku teavet ja asjakohaseid dokumente.
+(1²) Käesoleva paragrahvi lõikes 1 nimetatud ülesandeid võivad täita fondivalitseja, kolmas isik või mõlemad. Kui fondivalitseja annab lõikes 1 nimetatud ülesannete täitmise edasi kolmandale isikule, sõlmitakse selleks kirjalik leping. Lepingus täpsustatakse ülesannete jaotus ning sätestatakse kolmanda isiku õigus saada fondilt ülesannete täitmiseks vajalikku teavet ja asjakohaseid dokumente.
 
 (2) Teise lepinguriigi eurofondi võib Eestis avalikult pakkuda päevast, kui eurofondi päritoluriigi finantsjärelevalve asutus esitab Finantsinspektsioonile kinnituse eurofondi vastavuse kohta Euroopa Parlamendi ja nõukogu direktiivi 2009/65/EÜ nõuetele ning teavitab fondivalitsejat sellest, et Finantsinspektsioonile on esitatud järgmised andmed ja dokumendid:
 
