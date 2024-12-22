@@ -22,4 +22,4 @@
 
 (8) Kui kindlustatud isikul on samaaegselt õigus ajutise töövõimetuse hüvitisele rohkem kui ühel käesoleva paragrahvi lõigetes 2, 5 ja 5¹ nimetatud alusel, arvutatakse kalendripäeva keskmine tulu kindlustatud isiku jaoks soodsamal alusel.
 
-(9) Käesoleva seaduse § 51 lõike 1 punktides 3, 4 ja 4¹ sätestatud kindlustusjuhtumite puhul arvutatakse kalendripäeva keskmine tulu, lähtudes haiguslehel märgitud töö- või teenistuskohustuste täitmisest vabastuse alguspäevale eelnenud päeval kehtinud töötasust.
+(9) Käesoleva seaduse § 51 lõike 1 punktides 3, 4 ja 4¹ sätestatud kindlustusjuhtumite puhul arvutatakse haiguslehele märgitud töö- või teenistuskohustuste täitmisest vabastuse alguspäevale eelnenud päeval kehtinud töötasu töölepingu seaduse § 29 lõike 8 alusel kehtestatud korra kohaselt.

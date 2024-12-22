@@ -1,8 +1,8 @@
 # § 70. Visiiditasu ja täiendav omaosalus ambulatoorse eriarstiabi eest tasumisel
 
-(1) Kui ambulatoorset eriarstiabi osutatakse perearstiabi osutaja või eriarstiabi osutaja saatekirja alusel või käesoleva paragrahvi lõikes 3 sätestatud juhul ilma saatekirjata, on eriarstiabi osutajal õigus nõuda kindlustatud isikult visiiditasu maksmist.
+(1) Kui ambulatoorset eriarstiabi osutatakse perearstiabi osutaja, eriarstiabi või iseseisva õendusabi osutaja saatekirja alusel või käesoleva paragrahvi lõikes 3 sätestatud juhul ilma saatekirjata, on eriarstiabi osutajal õigus nõuda kindlustatud isikult visiiditasu maksmist.
 
-(2) Ambulatoorse eriarstiabi osutamisel Eestis tervishoiuteenuste osutamise tegevusluba omava perearstiabi või eriarstiabi osutaja saatekirjata ei võta Tervisekassa üle tervishoiuteenuse eest tasumise kohustust (täiendav omaosalus), välja arvatud käesoleva paragrahvi lõikes 3 nimetatud juhtudel.
+(2) Ambulatoorse eriarstiabi osutamisel Eestis tervishoiuteenuste osutamise tegevusluba omava perearstiabi, eriarstiabi või iseseisva õendusabi osutaja saatekirjata ei võta Tervisekassa üle tervishoiuteenuse eest tasumise kohustust (täiendav omaosalus), välja arvatud käesoleva paragrahvi lõikes 3 nimetatud juhtudel.
 
 (3) Eestis tervishoiuteenuste osutamise tegevusluba omava perearstiabi või eriarstiabi osutaja saatekirjata võtab Tervisekassa kindlustatud isikult üle tervishoiuteenuse eest tasumise kohustuse ambulatoorse eriarstiabi osutamisel, juhul kui eriarstiabi osutatakse trauma, tuberkuloosi, silmahaiguse, naha- või suguhaiguse tõttu või juhul kui osutatakse günekoloogilist või psühhiaatrilist abi või eriarstiabi osutaja jätab patsiendi tema terviseseisundi tõttu eriarstiabi osutaja jälgimisele või ravile.
 
