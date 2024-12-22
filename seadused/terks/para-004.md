@@ -6,4 +6,6 @@
 
 (3) Tervisekassa nõuab kindlustatult või sotsiaalmaksu maksjalt Tervisekassa kasuks sisse kulud ravikindlustuse seaduses ettenähtud juhtudel.
 
+(3¹) Tervisekassal on tagasinõudeõigus isiku suhtes, kes vastutab sellise juhtumi toimumise eest, mille tõttu Tervisekassa tasus tervishoiuteenuse osutajale ravikindlustusega hõlmamata isikule tervishoiuteenuse osutamise eest, samuti kindlustusandjate ja Eesti Liikluskindlustuse Fondi suhtes, kes on kohustatud võimaldama hüvitisi sama juhtumi raames.
+
 (4) Tervisekassa nõuab kindlustatult põhjendatud kahtluse korral arstliku läbivaatuse või terviseuuringute läbimist ja nende tulemuste avaldamist Tervisekassale.
