@@ -30,7 +30,11 @@
 
 - 6) märgukirja või selgitustaotluse sisu ei ole loetav või arusaadav;
 
-- 7) selgitustaotlusele vastamine nõuab teabe suure mahu tõttu asutuse või organi töökorralduse muutmist, takistab talle pandud avalike ülesannete täitmist või nõuab põhjendamatult suuri kulutusi.
+- 7) selgitustaotlusele vastamine nõuab teabe suure mahu tõttu asutuse või organi töökorralduse muutmist, takistab talle pandud avalike ülesannete täitmist või nõuab põhjendamatult suuri kulutusi;
+
+- 8) selgitustaotluse või märgukirja adressaat on sama isiku samasisulisele pöördumisele uue pöördumise esitamisele eelneva aasta jooksul vastanud ning vajadus saada teavet uuesti ei ole põhjendatud;
+
+- 9) isik ilmselgelt kuritarvitab pöördumise õigust.
 
 (10) Käesoleva paragrahvi lõike 9 punkti 3, 6 või 7 alusel vastamisest loobumisel edastatakse märgukirja või selgitustaotluse esitajale viivitamata sellekohane teade. Teates näidatakse ära, milliste puuduste kõrvaldamisel oleks võimalik märgukirjale või selgitustaotlusele vastata.
 
