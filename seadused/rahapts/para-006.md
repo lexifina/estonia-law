@@ -14,6 +14,8 @@
 
 - 3) e-raha asutus makseasutuste ja e-raha asutuste seaduse tähenduses;
 
+- 3¹) krüptovarateenuse osutaja Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1114 artikli 3 lõike 1 punkti 15 tähenduses, kes osutab üht või mitut artikli 3 lõike 1 punktis 16 sätestatud krüptovarateenust, välja arvatud artikli 3 lõike 1 punkti 16 alapunktis h nimetatud krüptovarateenust osutav isik;
+
 - 4) kindlustusandja kindlustustegevuse seaduse tähenduses (edaspidi kindlustusandja) ulatuses, milles ta pakub elukindlustusega seotud teenuseid, välja arvatud kogumispensionide seaduse tähenduses kohustusliku kogumispensioni kindlustuslepingutega seotud teenuseid;
 
 - 5) kindlustusmaakler kindlustustegevuse seaduse tähenduses (edaspidi kindlustusmaakler) ulatuses, milles ta tegeleb elukindlustuse turustamisega või pakub muid investeerimisega seotud teenuseid;

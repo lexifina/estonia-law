@@ -6,9 +6,9 @@
 
 (1²) Valuutavahetusteenust võib osutada tehingus osalevat isikut tuvastamata, kui sularahas vahetatava summa väärtus ühekordses tehingus või seotud tehingutena ei ületa 1000 eurot.
 
-(1³) Virtuaalvääringu teenuse pakkujal on keelatud osutada ärisuhte väliselt teenuseid.
+(1³) Virtuaalvääringu teenuse pakkujal ja krüptovarateenuse osutajal on keelatud osutada ärisuhte väliselt teenuseid.
 
-(2) Krediidiasutusel, finantseerimisasutusel ja virtuaalvääringu teenuse pakkujal on keelatud sõlmida lepingut või teha otsust anonüümse konto, hoiuraamatu, virtuaalvääringu rahakoti või hoiulaeka avamise kohta. Keeldu rikkuv tehing on tühine.
+(2) Krediidiasutusel, finantseerimisasutusel ja virtuaalvääringu teenuse pakkujal on keelatud sõlmida lepingut või teha otsust anonüümse konto, hoiuraamatu, virtuaalvääringu rahakoti, krüptovara konto või hoiulaeka avamise kohta. Keeldu rikkuv tehing on tühine.
 
 (2¹) Saajale makseteenuse pakkuja ei võta vastu anonüümse ettemaksekaardiga tehtavat makset, kui täidetud ei ole kõik järgmised tingimused:
 
@@ -22,7 +22,7 @@
 
 - 5) makse suurus on mitte üle 50 euro.
 
-(2²) Virtuaalvääringu teenuse pakkuja peab isikusamasuse tuvastamisel koguma kontaktandmetena vähemalt isiku telefoninumbri ja elektronposti aadressi.
+(2²) Virtuaalvääringu teenuse pakkuja ja krüptovarateenuse osutaja peavad isikusamasuse tuvastamisel koguma kontaktandmetena vähemalt isiku telefoninumbri ja elektronposti aadressi.
 
 (2³) Virtuaalvääringu teenuse pakkuja on kohustatud virtuaalvääringu vahetamise ja ülekandeteenuse puhul kohaldama vähemalt käesoleva paragrahvi lõigetes 2⁴, 2⁵ ja 2⁷ sätestatud hoolsusmeetmeid.
 

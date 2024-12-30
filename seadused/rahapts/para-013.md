@@ -10,6 +10,8 @@
 
 - 4) kohustatud isiku ja klientide vaheliste suhtlus- või vahenduskanalitega või toodete, teenuste või tehingute edastamiskanalitega seonduv risk.
 
+(1¹) Riskihinnangu tulemusel määrab krüptovarateenuse osutaja kindlaks rahapesu ja terrorismi rahastamise riski, mis on seotud isehallatavale aadressile suunatud või sealt pärinevate krüptovaraülekannetega.
+
 (2) Riskide tuvastamiseks, hindamiseks ja analüüsimiseks tehtavad sammud peavad olema proportsionaalsed kohustatud isiku majandus- ja kutsetegevuse laadi, ulatuse ning keerukusastmega.
 
 (3) Riskihinnangu tulemusel määrab kohustatud isik kindlaks:
