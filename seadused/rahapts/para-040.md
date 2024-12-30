@@ -10,7 +10,9 @@
 
 - 4) mõlema asutuse asjakohaste kohustuste dokumenteerimine;
 
-- 5) laiendatud kasutusõigusega kontode puhul selles veendumine, et respondentasutus on kontrollinud korrespondentasutuse kontodele otsest juurdepääsu omavate klientide isikusamasust, kohaldab nende suhtes pidevalt hoolsusmeetmeid ning suudab taotluse korral esitada asjakohased kliendi suhtes rakendatavad hoolsusmeetmed.
+- 5) laiendatud kasutusõigusega kontode puhul selles veendumine, et respondentasutus on kontrollinud korrespondentasutuse kontodele otsest juurdepääsu omavate klientide isikusamasust, kohaldab nende suhtes pidevalt hoolsusmeetmeid ning suudab taotluse korral esitada asjakohased kliendi suhtes rakendatavate hoolsusmeetmete andmed.
+
+(1¹) Krüptovarateenuse osutaja teeb kindlaks, kas respondentasutuseks oleval krüptovarateenuse osutajal on tegevusluba või kas ta on registreeritud, kui kliendiks olev krüptovarateenuse osutaja on asutatud kolmandas riigis.
 
 (2) Krediidi- või finantseerimisasutus kui kohustatud isik, kes osutab teenust teisele krediidi- või finantseerimisasutusele käesoleva seaduse §-s 7 sätestatud korrespondentsuhtes, kus teenusest saavad kasu teenust saava krediidi- või finantseerimisasutuse kliendid (edaspidi lõplikult kasusaav klient), ei pea järgmiselt nimetatud tingimuste korral lõplikult kasusaavate klientide suhtes §-s 20 sätestatud hoolsusmeetmeid kohaldama, kui kohustatud isik:
 
@@ -25,3 +27,5 @@
 (3) Kohustatud isikul on keelatud käesoleva paragrahvi lõiget 2 kohaldada, kui kliendiks olev krediidi- või finantseerimisasutus on asutatud suure riskiga kolmandas riigis.
 
 (4) Käesolevast seadusest tulenevate nõuete täitmise eest vastutab käesoleva paragrahvi lõiget 2 kohaldav kohustatud isik.
+
+(5) Krüptovarateenuse osutaja arvestab korrespondentsuhte sõlmimisel ja teenuse osutamisel Euroopa Pangandusjärelevalve Asutuse asjakohaste suunistega.

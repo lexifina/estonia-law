@@ -14,6 +14,8 @@
 
 (5²) Rahapesu Andmebürool on õigus edastada käesoleva paragrahvi lõikes 4 nimetatud teavet Tarbijakaitse ja Tehnilise Järelevalve Ametile ning välisinvesteeringukomisjonile välisinvesteeringu usaldusväärsuse hindamiseks.
 
+(5³) Rahapesu Andmebürool on õigus edastada käesoleva paragrahvi lõikes 4 nimetatud teavet Finantsinspektsioonile Euroopa Parlamendi ja nõukogu määruses (EL) 2023/1114 sätestatud tegevusloaga seotud menetluste tarbeks.
+
 (6) Rahapesu Andmebüroo juhi loal võib isikutele, keda on vajalik kaasata Rahapesu Andmebüroo ülesannete täitmiseks, ajutiselt anda ligipääsu ülesande täitmiseks vajalikus ja piisavas ulatuses andmetele. Loa saanud isiku õiguste ja pädevuste suhtes kohaldatakse Rahapesu Andmebüroo ametniku ja töötaja kohta käesoleva paragrahvi lõigetes 1–5² ning käesoleva seaduse §-s 61 sätestatut.
 
 (7) Rahapesu Andmebüroo võib üksikjuhtumil edastada kohustatud isiku kontaktisikule Rahapesu Andmebüroos registreeritud andmeid vajalikus ja piisavas ulatuses ühiste meetmete võtmiseks terrorismi rahastamise, rahapesu või nendega seotud kuritegude tõkestamisel.

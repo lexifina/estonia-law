@@ -32,6 +32,6 @@
 
 - 6) kindlustuslepingu alusel väljamakse tegemisel selle konto numbri, mida väljamakse summa ulatuses krediteeriti;
 
-- 7) maksevahenduse korral andmed, mille edastamine on kohustuslik vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) nr 2015/847;
+- 7) rahaülekannete ja krüptovaraülekannete korral andmed, mille säilitamine on kohustuslik vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) nr 2023/1113;
 
 - 8) muu tehingu puhul tehingu summa, vääringu ja konto numbri.
