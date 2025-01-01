@@ -30,7 +30,7 @@
 
     - 3. jaotis Põhikooli- ja gümnaasiumiseaduse alusel tehtavad toimingud
 
-- 5. peatükk Justiitsministeeriumi valitsemisala toimingud
+- 5. peatükk Justiits- ja Digiministeeriumi valitsemisala toimingud
 
   - 1. jagu Kohtu toimingud
 
@@ -63,6 +63,10 @@
   - 6. jagu Konkurentsiameti toimingud
 
     - 1. jaotis Konkurentsiseaduse alusel tehtavad toimingud
+
+  - 7. jagu Riigi Infosüsteemi Ameti toimingud
+
+    - 1. jaotis E-identimise ja e-tehingute usaldusteenuste seaduse alusel tehtavad toimingud
 
 - 6. peatükk Kliimaministeeriumi valitsemisala toimingud
 
@@ -248,6 +252,12 @@
 
     - 1. jaotis E-identimise ja e-tehingute usaldusteenuste seaduse alusel tehtavad toimingud
 
+  - 11. jagu Maa- ja Ruumiameti toimingud
+
+    - 1. jaotis Maakatastriseaduse alusel tehtavad toimingud
+
+    - 2. jaotis Maaparandusseaduse alusel tehtavad toimingud
+
 - 9. peatükk Maaeluministeeriumi valitsemisala toimingud
 
   - 1. jagu Valdkonna eest vastutava ministri toimingud
@@ -356,6 +366,8 @@
 
     - 3. jaotis Rakkude, kudede ja elundite hankimise, käitlemise ja siirdamise seaduse alusel tehtavad toimingud
 
+    - 4. jaotis Meditsiiniseadme seaduse alusel tehtavad toimingud
+
   - 2. jagu Sotsiaalkindlustusameti toimingud
 
     - 1. jaotis Sotsiaalhoolekande seaduse alusel tehtavad toimingud
@@ -375,6 +387,8 @@
     - 6. jaotis Kemikaaliseaduse alusel tehtavad toimingud
 
     - 7. jaotis Meditsiiniseadme seaduse alusel tehtavad toimingud
+
+    - 8. jaotis Tubakaseaduse alusel tehtavad toimingud
 
 - 13. peatükk Välisministeeriumi valitsemisala toimingud
 
