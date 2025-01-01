@@ -1,4 +1,4 @@
-# § 96. Nõuded seemne pakendajale ja seemne pakendamisele
+# § 96. Nõuded seemne pakendajale ning seemne ja seemnekartuli pakendamisele
 
 (1) Seemne pakendamiseks peab isikul olema nõuetekohane hoone või ruum (edaspidi pakendamiskoht), seemne nõuetekohaseks müügipakendisse pakendamiseks sobivad seadmed, vahendid ja muu vajalik varustus, pakendamisprotsessi tehnoloogiline skeem, millel on näha seemnepartiide segunemise vältimise seisukohalt olulised parameetrid, samuti ruumide plaan koos seadmete ja sisseseade paigutuse plaaniga, kus on näidatud seemne, mittenõuetekohase seemne ning jäätmete liikumisteed, ning määratud pakendamise eest vastutav isik.
 
@@ -16,7 +16,7 @@
 
 (1⁴) Kui isik soovib etikette trükkida, peavad tal olema nõuetekohase etiketi trükkimiseks vajalik seade ja vahendid ning määratud etiketi trükkimise eest vastutav isik. Isik peab etikettide trükkimise üle arvestust pidama.
 
-(1⁵) Etikettide trükkimiseks peab isik hiljemalt seitse päeva enne trükkimise alustamist esitama teate koos käesoleva paragrahvi lõikes 1⁴ nimetatud andmetega Põllumajandus- ja Toiduametile, näidates ära taimeliigi või -liikide grupi ning kategooria, mille seemne pakendamiseks etikette trükkima hakatakse.
+(1⁵) Etikettide trükkimiseks peab isik hiljemalt seitse päeva enne trükkimise alustamist esitama teate koos käesoleva paragrahvi lõikes 1⁴ nimetatud andmetega Põllumajandus- ja Toiduametile, näidates ära taimeliigi või -liikide grupi ning kategooria, mille seemne või seemnekartuli pakendamiseks etikette trükkima hakatakse.
 
 (1⁶) Köögiviljakultuuride standardseemne, säilitussordi seemne, säilitussordi standardseemne ja eritingimustes kasvatamiseks aretatud sordi seemne pakendamise eest vastutav isik:
 

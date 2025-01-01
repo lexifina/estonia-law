@@ -2,6 +2,8 @@
 
 (1) Oma ülesannete täitmiseks metsanduses peab riik metsa paiknemise, pindala, tagavara, seisundi ja kasutamise arvestust metsaressursi arvestuse riiklikus registris (edaspidi metsaregister).
 
+(1¹) Metsaregistris peab riik arvestust ka taimede paljundamise ja sordikaitse seaduse §-s 5¹ nimetatud tegevuste üle.
+
 (2) Metsaregistri põhimääruse, sealhulgas volitatud töötlejad, andmete täpsema koosseisu ja kasutusse andmise korra ning säilitamise tähtaja, kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Metsaregistri vastutav töötleja on Kliimaministeerium.

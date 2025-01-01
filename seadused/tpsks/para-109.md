@@ -9,3 +9,5 @@
 (4) Köögiviljakultuuri paljundusmaterjali võib importida üksnes Euroopa Komisjoni määratud liiduvälisest riigist, milles toodetud paljundusmaterjal ja mille paljundusmaterjali tootmiseks esitatavad nõuded vastavad Euroopa Liidus esitatavatele nõuetele.
 
 (5) Kultiveerimismaterjali võib importida üksnes Euroopa Komisjoni määratud liiduvälisest riigist, milles toodetud kultiveerimismaterjal ja mille kultiveerimismaterjali tootmiseks esitatavad nõuded vastavad Euroopa Liidus esitatavatele nõuetele.
+
+(6) Käesoleva paragrahvi lõikes 1 nimetatud seemne samaväärsuse kontroll tehakse taimekaitseseaduse §-s 37 nimetatud nõuete täitmise üle tehtava kontrolli käigus.
