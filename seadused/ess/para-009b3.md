@@ -16,4 +16,4 @@
 
 - 2) ümber planeerida olemasolev sageduskasutus.
 
-(4) Majandus- ja Kommunikatsiooniministeerium teavitab käesoleva paragrahvi lõikes 2 või 3 nimetatud juhtudel tähtaja edasilükkamisest ning selle põhjusest Euroopa Komisjoni ja teiste Euroopa Liidu liikmesriikide järelevalveasutusi ning sideettevõtjaid.
+(4) Justiits- ja Digiministeerium teavitab käesoleva paragrahvi lõikes 2 või 3 nimetatud juhtudel tähtaja edasilükkamisest ning selle põhjusest Euroopa Komisjoni ja teiste Euroopa Liidu liikmesriikide järelevalveasutusi ning sideettevõtjaid.

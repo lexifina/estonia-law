@@ -1,6 +1,6 @@
 # § 150. Teabevahetus Euroopa Komisjoni, Euroopa Sideameti ja Euroopa Liidu liikmesriikide järelevalveasutustega
 
-(1) Majandus- ja Kommunikatsiooniministeerium ning Tarbijakaitse ja Tehnilise Järelevalve Amet on kohustatud andma Euroopa Komisjonile ja Euroopa Sideametile vastava nõude esitamise korral teavet.
+(1) Justiits- ja Digiministeerium ning Tarbijakaitse ja Tehnilise Järelevalve Amet on kohustatud andma Euroopa Komisjonile ja Euroopa Sideametile vastava nõude esitamise korral teavet.
 
 (2) Tarbijakaitse ja Tehnilise Järelevalve Amet võib anda teavet ka teiste Euroopa Liidu liikmesriikide järelevalveasutustele.
 

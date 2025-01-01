@@ -4,7 +4,7 @@
 
 (2) Kui käesoleva paragrahvi lõikes 1 sätestatud avalik konkurss või riigihange ebaõnnestub, teeb Tarbijakaitse ja Tehnilise Järelevalve Amet otsuse, millega kehtestab universaalteenuse osutajale, kellel käesoleva paragrahvi lõikes 1 nimetatud avaliku konkursi või riigihanke korraldamise ajal oli universaalteenuse osutamise kohustus, universaalteenuse osutamise kohustuse avaliku konkursi või riigihanke korraldamise ajal kehtinud tingimustel kuni käesoleva seaduse § 72 lõikes 3 nimetatud lepingu sõlmimiseni.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud avaliku konkursi või riigihanke korraldab Majandus- ja Kommunikatsiooniministeerium või Tarbijakaitse ja Tehnilise Järelevalve Amet valdkonna eest vastutava ministri volitusel.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud avaliku konkursi või riigihanke korraldab Justiits- ja Digiministeerium või Tarbijakaitse ja Tehnilise Järelevalve Amet valdkonna eest vastutava ministri volitusel.
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud korras universaalteenuse osutamise kohustusega sideettevõtja määramisel arvestatakse vajadust tagada universaalteenuse osutamine kuluefektiivsel ja konkurentsi mittekahjustaval viisil taskukohase hinnaga lühikeses ja pikas perspektiivis kooskõlas käesoleva seaduse §-s 134 sätestatud eesmärkidega.
 

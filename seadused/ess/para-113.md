@@ -12,7 +12,7 @@
 
 - 3) tagama valitud sõnumite ja nende ülekandmisega seonduvate andmete kaitse.
 
-(4) Sideettevõtja poolt sõnumite ülekandmise jälitus- või julgeolekuasutuse tsentraalsesse või kaasaskantavasse jälgimisseadmesse otsustab jälitus- või julgeolekuasutus. Jälitus- või julgeolekuasutus teavitab Majandus- ja Kommunikatsiooniministeeriumi sideettevõtjatest, kes kannavad sõnumeid üle jälitus- või julgeolekuasutuse tsentraalsesse jälgimisseadmesse.
+(4) Sideettevõtja poolt sõnumite ülekandmise jälitus- või julgeolekuasutuse tsentraalsesse või kaasaskantavasse jälgimisseadmesse otsustab jälitus- või julgeolekuasutus. Jälitus- või julgeolekuasutus teavitab Justiits- ja Digiministeeriumi sideettevõtjatest, kes kannavad sõnumeid üle jälitus- või julgeolekuasutuse tsentraalsesse jälgimisseadmesse.
 
 (5) Sõnum kantakse tsentraalsesse jälgimisseadmesse üle sõnumit jaotavat liidest ning vastavat riist- ja tarkvara kasutades, tagades tsentraalse jälgimisseadme abil toimingute kohta sõltumatute logifailide (toimingu aeg, liik, objekt ja number) säilimise vähemalt viis aastat. Sideettevõtja on kohustatud kustutama või hävitama logifailid, mis on vanemad kui viis aastat, ning edastama Tarbijakaitse ja Tehnilise Järelevalve Ametile, Riigikogu julgeolekuasutuste järelevalve erikomisjonile ja Riigiprokuratuurile akti, milles on märgitud kustutatud või hävitatud logifailide loomise ajavahemik, nende kustutamise või hävitamise aeg ja koht ning vastava toimingu teinud sideettevõtja esindaja nimi, isikukood ja ametinimetus.
 
