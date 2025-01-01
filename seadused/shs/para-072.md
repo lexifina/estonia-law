@@ -1,6 +1,6 @@
 # § 72. Erihoolekandeteenuse rahastamine
 
-(1) Erihoolekandeteenust saama õigustatud isikule osutatavat erihoolekandeteenust rahastatakse riigieelarvest Sotsiaalkindlustusameti eelarve kaudu, kogukonnas elamise teenust või ööpäevaringset erihooldusteenust saama õigustatud isiku poolt ning käesoleva seaduse §-s 89 sätestatud juhul kohaliku omavalitsuse üksuse poolt.
+(1) Erihoolekandeteenust saama õigustatud isikule osutatavat erihoolekandeteenust rahastatakse riigieelarvest Sotsiaalkindlustusameti eelarve kaudu, kogukonnas elamise teenust, päeva- ja nädalahoiuteenust või ööpäevaringset erihooldusteenust saama õigustatud isiku poolt ning käesoleva seaduse §-s 89 sätestatud juhul kohaliku omavalitsuse üksuse poolt.
 
 (2) Riigieelarvest ei rahastata erihoolekandeteenuse, välja arvatud kohtumääruse alusel ööpäevaringse erihooldusteenuse osutamist:
 
@@ -18,6 +18,6 @@
 
 - 2) erihoolekandeteenuste nende kulude koostisosad, mis kaetakse riigieelarvest teenuse maksimaalse maksumuse hulgas;
 
-- 3) kogukonnas elamise teenuse ja ööpäevaringse erihooldusteenuse isiku omaosaluse kulude koostisosad.
+- 3) kogukonnas elamise teenuse, päeva- ja nädalahoiuteenuse ning ööpäevaringse erihooldusteenuse isiku omaosaluse kulude koostisosad.
 
 (6) [Kehtetu]

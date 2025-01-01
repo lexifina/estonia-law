@@ -2,7 +2,7 @@
 
 (1) Teenuseosutaja lõpetab erihoolekandeteenuse osutamise suunamisotsuse alusel juhul, kui:
 
-- 1) isik ei kasuta teenust kauem kui kaks kuud järjest, välja arvatud statsionaarse tervishoiuteenuse osutamise korral;
+- 1) isik ei kasuta igapäevaelu toetamise teenust, töötamise toetamise teenust, toetatud elamise teenust ning päeva- ja nädalahoiuteenust vähemalt minimaalses mahus kauem kui kaks kuud järjest või kogukonnas elamise teenust ja ööpäevaringset erihooldusteenust kauem kui kaks kuud järjest, välja arvatud statsionaarse tervishoiuteenuse osutamise korral;
 
 - 2) teenuseosutaja ja Sotsiaalkindlustusameti vahel sõlmitud leping lõpeb ning samad pooled ei sõlmi sama erihoolekandeteenuse osutamiseks uut lepingut või
 
@@ -26,7 +26,9 @@
 
 - 1) soovib erihoolekandeteenuse kasutamise lõpetada enne suunamisotsuses märgitud tähtaja lõppu;
 
-- 2) ei ole kasutanud erihoolekandeteenust rohkem kui kaks kuud järjest;
+- 2) ei ole kasutanud igapäevaelu toetamise teenust, töötamise toetamise teenust, toetatud elamise teenust ning päeva- ja nädalahoiuteenust vähemalt minimaalses mahus kauem kui kaks kuud järjest või kogukonnas elamise teenust ja ööpäevaringset erihooldusteenust kauem kui kaks kuud järjest;
+
+- 2¹) ei ole kasutanud erihoolekandeteenust rohkem kui neli kuud ühe aasta jooksul;
 
 - 3) ei ole teenuseosutaja juurde pöördunud erihoolekandeteenuse kasutamiseks käesoleva seaduse § 71 lõigetes 6 ja 7 sätestatud tähtaja jooksul kokkulepitud tähtpäevast arvates või
 

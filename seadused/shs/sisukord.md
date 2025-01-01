@@ -70,6 +70,8 @@
 
   - 5. jaotis Kogukonnas elamise teenus
 
+  - 5¹. jaotis Päeva- ja nädalahoiuteenus
+
   - 6. jaotis Ööpäevaringne erihooldusteenus
 
 - 4. jagu Täisealise isiku nõusolekuta hooldamine

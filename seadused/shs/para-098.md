@@ -6,4 +6,4 @@
 
 - 2) ta suudab toime tulla enese eest hoolitsemisega ja osaleda majapidamistöödes;
 
-- 3) talle ei osutata samal ajal igapäevaelu toetamise teenust, toetatud elamise teenust või ööpäevaringset erihooldusteenust.
+- 3) talle ei osutata samal ajal igapäevaelu toetamise teenust, toetatud elamise teenust, päeva- ja nädalahoiuteenust ega ööpäevaringset erihooldusteenust.

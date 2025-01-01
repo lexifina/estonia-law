@@ -26,7 +26,7 @@
 
 (4) Sotsiaalkindlustusamet otsustab erihoolekandeteenuse osutamise või sellest keeldumise, välja arvatud kohtumäärusega hoolekandeasutusse paigutatud isiku puhul, 40 tööpäeva jooksul taotluse ja kõikide nõutavate dokumentide saamisest arvates.
 
-(5) Sotsiaalkindlustusametil on õigus suunata isik käesoleva seaduse § 65 lõikes 2 nimetatud sotsiaalse rehabilitatsiooni teenuse osutaja juurde rehabilitatsiooniplaani koostamisele erihoolekandeteenuse vajaduse hindamiseks.
+(5) [Kehtetu]
 
 (6) Erihoolekandeteenuse osutamise maksimaalne tähtaeg, mille jooksul isikul on õigus teenust saada, võib olla erihoolekandeteenuse vajaduse väljaselgitamisel kindlaks määratud tähtaja pikkune, kuid ei tohi üldjuhul ületada viit aastat. Erandjuhtumitel võib määrata tähtajaks kuni kümme aastat.
 

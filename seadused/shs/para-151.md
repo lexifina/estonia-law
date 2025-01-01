@@ -18,4 +18,6 @@ Tegevusluba on nõutav järgmiste sotsiaalteenuste osutamiseks:
 
 - 8) kogukonnas elamise teenus;
 
+- 8¹) päeva- ja nädalahoiuteenus;
+
 - 9) ööpäevaringne erihooldusteenus.

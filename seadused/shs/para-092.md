@@ -8,4 +8,4 @@
 
 - 2) ta vajab enne tööle asumist või töötamise ajal pidevalt toetust ja juhendamist;
 
-- 3) talle ei osutata samal ajal ööpäevaringset erihooldusteenust.
+- 3) talle ei osutata samal ajal päeva- ja nädalahoiuteenust ega ööpäevaringset erihooldusteenust.

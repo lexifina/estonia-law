@@ -4,4 +4,4 @@
 
 - 1) isikul on raske, sügava või püsiva kuluga psüühikahäire;
 
-- 2) isikule ei osutata samal ajal kogukonnas elamise teenust ega ööpäevaringset erihooldusteenust.
+- 2) isikule ei osutata samal ajal kogukonnas elamise teenust, päeva- ja nädalahoiuteenust ega ööpäevaringset erihooldusteenust.
