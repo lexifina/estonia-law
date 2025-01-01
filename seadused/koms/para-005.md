@@ -14,7 +14,7 @@ Kohalikud maksud on:
 
 - 6) teede ja tänavate sulgemise maks;
 
-- 7) mootorsõidukimaks;
+- 7) [Kehtetu]
 
 - 8) loomapidamismaks;
 

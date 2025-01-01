@@ -20,7 +20,9 @@
 
 - 8) raskeveokimaks;
 
-- 9) ettevõtlustulu maks.
+- 9) ettevõtlustulu maks;
+
+- 10) mootorsõidukimaks.
 
 (3) Kohalikud maksud kehtestatakse valla- või linnavolikogu määrusega vastavalt kohalike maksude seaduses sätestatud tingimustele.
 

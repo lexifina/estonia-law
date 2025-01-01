@@ -20,6 +20,8 @@
 
 (2²) Sõidukite andmebaasi tehakse tulumaksuseaduse § 48 lõikes 8² sätestatud teavituse alusel sõiduauto kandesse vastav märge sõiduauto üksnes töö-, ameti- või teenistusülesannete täitmiseks kasutamise kohta.
 
+(2³) Sõidukite andmebaasis peetakse arvestust ka käesoleva seaduse 12³. peatükis sätestatud registreerimistasu üle.
+
 (3) Väikelaevade, alla 12-meetrise kogupikkusega laevade ja jettide andmebaasis peetakse arvestust meresõiduohutuse seaduse nõuetele vastavate Eestis registreeritud väikelaevade, alla 12-meetrise kogupikkusega laevade ja jettide, nende omanike ja vastutavate kasutajate ning kasutamisele ja käsutamisele seatud piirangute ning kohtutäiturile üleandmise märgete üle.
 
 (4) Juhilubade ja muude juhtimisõigust tõendavate dokumentide andmebaasis peetakse arvestust juhtimisõiguse andmise, peatamise, äravõtmise, kehtetuks tunnistamise ja taastamise, samuti Eestis väljaantud juhilubade ja muude juhtimisõigust tõendavate dokumentide üle.
