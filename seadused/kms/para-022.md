@@ -1,6 +1,6 @@
 # § 22. Maksukohustuslasena registrist kustutamine
 
-(1) Kui isik on registreeritud maksukohustuslasena ja tema tehtavate käesoleva seaduse § 1 lõike 1 punktides 1 ja 3 nimetatud tehingute maksustatav käive ei ületa tema arvestuste kohaselt järgneva 12 kuu jooksul käesoleva seaduse § 19 lõikes 1 sätestatud piirmäära, võib ta esitada maksuhaldurile avalduse enda registrist kustutamiseks, välja arvatud käesoleva paragrahvi lõikes 2 nimetatud juhul.
+(1) Kui isik on registreeritud maksukohustuslasena ja tema tehtavate käesoleva seaduse § 19¹ lõikes 3 nimetatud tehingute käive, mille tekkimise koht on Eesti, ei ole ületanud jooksval ega eelmisel kalendriaastal ega ületa tema arvestuste kohaselt järgneva 12 kuu jooksul käesoleva seaduse § 19 lõikes 1 sätestatud piirmäära, võib ta esitada maksuhaldurile avalduse enda registrist kustutamiseks, välja arvatud käesoleva paragrahvi lõikes 2 nimetatud juhul.
 
 (2) Ettevõtlusega tegelev teise liikmesriigi isik võib esitada maksuhaldurile avalduse enda maksukohustuslasena registrist kustutamiseks, kui on täidetud kõik järgmised tingimused:
 
@@ -10,9 +10,9 @@
 
 - 3) isik on olnud maksukohustuslasena registreeritud vähemalt kaks kalendriaastat;
 
-- 4) isiku tehtavate käesoleva seaduse § 1 lõike 1 punktides 1 ja 3 nimetatud tehingute maksustatav käive ei ületa tema arvestuste kohaselt järgneva 12 kuu jooksul § 19 lõikes 1 või 4 sätestatud piirmäära.
+- 4) isiku tehtavate käesoleva seaduse § 19¹ lõikes 3 nimetatud tehingute käive, mille tekkimise koht on Eesti, ei ole ületanud jooksval ega eelmisel kalendriaastal ega ületa tema arvestuste kohaselt järgneva 12 kuu jooksul § 19 lõikes 1 või 4 sätestatud piirmäära.
 
-(2¹) Kui ettevõtlusega tegelev teise liikmesriigi isik on registreeritud maksukohustuslasena käesoleva seaduse § 19 lõike 4 või § 20 lõike 2 alusel enne § 19 lõikes 4 sätestatud registreerimiskohustuse tekkimist ning registreerib ennast teises liikmesriigis teenuse, ühendusesisese kaugmüügi ja internetipõhise kauplemiskoha kaudu kauba võõrandamise käibemaksuga maksustamise erikorra rakendajana, kustutatakse ta maksukohustuslasena registrist tema avalduse alusel tingimusel, et tema tehtavate § 1 lõike 1 punktides 1 ja 3 nimetatud tehingute maksustatav käive ei ületa tema arvestuste kohaselt järgneva 12 kuu jooksul § 19 lõikes 1 sätestatud piirmäära.
+(2¹) Kui ettevõtlusega tegelev teise liikmesriigi isik on registreeritud maksukohustuslasena käesoleva seaduse § 19 lõike 4 või § 20 lõike 2 alusel enne § 19 lõikes 4 sätestatud registreerimiskohustuse tekkimist ning registreerib ennast teises liikmesriigis teenuse, ühendusesisese kaugmüügi ja internetipõhise kauplemiskoha kaudu kauba võõrandamise käibemaksuga maksustamise erikorra rakendajana, kustutatakse ta maksukohustuslasena registrist tema avalduse alusel tingimusel, et tema tehtavate § 19¹ lõikes 3 nimetatud tehingute käive, mille tekkimise koht on Eesti, ei ole ületanud jooksval ega eelmisel kalendriaastal ega ületa tema arvestuste kohaselt järgneva 12 kuu jooksul § 19 lõikes 1 sätestatud piirmäära.
 
 (3) Maksuhalduril on õigus kustutada registrist maksukohustuslane, kes ei ole esitanud käibedeklaratsiooni kuue viimase järjestikuse maksustamisperioodi kohta.
 

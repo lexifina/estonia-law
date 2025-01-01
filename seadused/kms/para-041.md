@@ -2,7 +2,7 @@
 
 (1) Maksukohustuslane, kes soetab kasutatud kauba, originaalkunstiteose või kollektsiooni- ja antiikeseme edasimüügi tarbeks ning ei kasuta nimetatud kaupa, võib edasimüügil järgida käesoleva paragrahvi lõikes 3 sätestatud maksustatava väärtuse arvestamise korda, kui ta on soetanud selle kauba:
 
-- 1) Eesti või teise liikmesriigi isikult, kes ei ole maksukohustuslane;
+- 1) isikult, kes ei ole maksukohustuslane;
 
 - 2) Eesti või teise liikmesriigi maksukohustuslaselt, kes ei lisanud kauba võõrandamisel kauba hinnale käibemaksu ning kes ei saanud selle kauba soetamisel tasutud sisendkäibemaksu maha arvata;
 
@@ -18,7 +18,7 @@
 
 - 1) tema enda imporditud originaalkunstiteos, kollektsiooni- või antiikese;
 
-- 2) originaalkunstiteos, mille on maksukohustuslasele müünud autor või autoriõiguse valdaja.
+- 2) originaalkunstiteos, mille on maksukohustuslasele müünud autor, autoriõiguse valdaja või maksukohustuslane, kes ei järgi seda teost edasi müües käesolevas paragrahvis sätestatud käibemaksuga maksustamise erikorda.
 
 (6) Maksukohustuslane, kes rakendab käesoleva paragrahvi lõikes 5 sätestatud võimalust, peab selles lõikes nimetatud kaupade edasimüügil järgima käesoleva paragrahvi lõikes 3 sätestatud maksustatava väärtuse arvestamise korda vähemalt kahe kalendriaasta jooksul, arvates käesoleva paragrahvi lõikes 5 sätestatud võimaluse rakendamisest.
 
@@ -30,6 +30,6 @@
 
 - 1) originaalkunstiteose, kollektsiooni- või antiikeseme importimisel;
 
-- 2) originaalkunstiteose soetamisel autorilt või autoriõiguste valdajalt.
+- 2) originaalkunstiteose soetamisel autorilt, autoriõiguse valdajalt või maksukohustuslaselt, kes ei järgi seda teost edasi müües käesolevas paragrahvis sätestatud käibemaksuga maksustamise erikorda.
 
 (10) Maksukohustuslane on kohustatud pidama käesoleva paragrahvi lõikes 3 sätestatud maksustatava väärtuse arvestamise korda järgides eraldi arvestust võõrandatud kaupade soetamise ja võõrandamise kohta. Maksukohustuslasel peavad olema dokumendid, mis tõendavad kauba soetamist käesoleva paragrahvi lõikes 1 nimetatud isikult ning kauba vastavust käesoleva paragrahvi lõikes 2 nimetatud tingimustele.

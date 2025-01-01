@@ -1,6 +1,6 @@
 # § 44. Kassapõhise käibemaksuarvestuse erikord
 
-(1) Maksukohustuslane, kelle maksustatav käive ei ületanud eelmisel kalendriaastal ega jooksva kalendriaasta algusest arvates 200 000 eurot, võib rakendada kassapõhise käibemaksuarvestuse erikorda (edaspidi käesolevas paragrahvis erikord). Isik teavitab kirjalikult maksuhaldurit maksustamisperioodist, millest alates ta hakkab erikorda rakendama, kas enda maksukohustuslasena registreerimise taotluse esitamisel või hiljemalt erikorra rakendamisele eelneval maksustamisperioodil. Käesolevas lõikes nimetatud piirmäära arvestust peab maksukohustuslane kassapõhiselt. Maksustatava käibe piirmäära arvestamisel ei võeta arvesse põhivara võõrandamist ja kinnisasja juhuslikku kaubana võõrandamist.
+(1) Maksukohustuslane, kelle käesoleva seaduse § 19¹ lõikes 3 nimetatud tehingute käive, mille tekkimise koht on Eesti, ei ületanud eelmisel kalendriaastal ega jooksva kalendriaasta algusest arvates 200 000 eurot, võib rakendada kassapõhise käibemaksuarvestuse erikorda (edaspidi käesolevas paragrahvis erikord). Isik teavitab kirjalikult maksuhaldurit maksustamisperioodist, millest alates ta hakkab erikorda rakendama, kas enda maksukohustuslasena registreerimise taotluse esitamisel või hiljemalt erikorra rakendamisele eelneval maksustamisperioodil. Käesolevas lõikes nimetatud piirmäära arvestust peab maksukohustuslane kassapõhiselt. Piirmäära arvestamisel ei võeta arvesse põhivara võõrandamist ja kinnisasja juhuslikku kaubana võõrandamist.
 
 (2) Isik, kes soovib erikorda rakendada, peab käesoleva seaduse § 19 lõikes 1 nimetatud registreerimiskohustuse piirmäära arvestust kassapõhiselt. Tehingule, millega nimetatud piirmäär ületatakse, tuleb lisada käibemaks kogu tehingu ulatuses.
 
@@ -16,7 +16,7 @@
 
 (8) Erikorra rakendamisest loobumiseks teavitab maksukohustuslane sellest kirjalikult maksuhaldurit hiljemalt loobumisele eelneval maksustamisperioodil ning käesoleva paragrahvi lõikes 9 sätestatud juhul hiljemalt esimesel maksustamisperioodil, millest alates loobuti erikorra rakendamisest.
 
-(9) Maksukohustuslasel on kohustus erikorra rakendamisest loobuda, kui maksukohustuslase maksustatav käive ületab kalendriaasta algusest arvates 200 000 eurot. Nimetatud suuruses käibe tekkimisele järgneva kalendrikuu esimesest kuupäevast erikorda ei rakendata. Maksustatava käibe piirmäära arvestamisel ei võeta arvesse põhivara võõrandamist ja kinnisasja juhuslikku kaubana võõrandamist.
+(9) Maksukohustuslasel on kohustus erikorra rakendamisest loobuda, kui maksukohustuslase käesoleva seaduse § 19¹ lõikes 3 nimetatud tehingute käive, mille tekkimise koht on Eesti, ületab kalendriaasta algusest arvates 200 000 eurot. Nimetatud suuruses käibe tekkimisele järgneva kalendrikuu esimesest kuupäevast erikorda ei rakendata. Piirmäära arvestamisel ei võeta arvesse põhivara võõrandamist ja kinnisasja juhuslikku kaubana võõrandamist.
 
 (10) Erikorra rakendamise lõppemise järgselt arvestab maksukohustuslane erikorra rakendamise perioodil lähetatud ja kättesaadavaks tehtud kaubalt ja osutatud teenuselt käibemaksu ning soetatud kauba ja saadud teenuse sisendkäibemaksu käesolevas paragrahvis sätestatud korras. Enne erikorra rakendamist toimunud käibe ning soetatud kauba ja saadud teenuse sisendkäibemaksu arvestamisele kohaldatakse käibemaksuarvestuse üldkorda.
 
