@@ -10,7 +10,7 @@
 
 - 3) üks õigusteadlane.
 
-(3) Valdkonna eest vastutav minister võib nimetada metoodikakomisjoni liikmeks ka Justiitsministeeriumi esindaja.
+(3) Valdkonna eest vastutav minister võib nimetada metoodikakomisjoni liikmeks ka Justiits- ja Digiministeeriumi esindaja.
 
 (4) Metoodikakomisjon on otsustusvõimeline, kui otsuse tegemisel osaleb üle poole komisjoni liikmetest. Metoodikakomisjoni koosolekut juhib metoodikakomisjoni esimees, kelle komisjoni liikmed valivad endi hulgast lihthäälteenamusega. Otsuste vastuvõtmisel häälte võrdse jagunemise korral on otsustav metoodikakomisjoni esimehe hääl.
 

@@ -6,7 +6,7 @@
 
 (3) Kohtutäituri, pankrotihalduri ja saneerimisnõustaja eksami erialateadmiste testi valdkonnad ja eksami hindamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Eksamid korraldatakse Justiitsministeeriumi ettepanekul või koja algatusel. Eksamid korraldatakse vähemalt üks kord aastas. Eksami toimumise aja ja koha ning eksamil osalemiseks vajalike dokumentide loetelu ja dokumentide esitamise tähtaja määrab eksamikomisjon. Teade eksami toimumise kohta avaldatakse koja veebilehel.
+(4) Eksamid korraldatakse Justiits- ja Digiministeeriumi ettepanekul või koja algatusel. Eksamid korraldatakse vähemalt üks kord aastas. Eksami toimumise aja ja koha ning eksamil osalemiseks vajalike dokumentide loetelu ja dokumentide esitamise tähtaja määrab eksamikomisjon. Teade eksami toimumise kohta avaldatakse koja veebilehel.
 
 (5) Enne pankrotihalduri, saneerimisnõustaja või kohtutäituri eksami, samuti käesoleva seaduse § 97 lõikes 4 nimetatud eksami ning korduseksami sooritamist peab eksamineeritav tasuma kojale tasu 127 eurot. Koda võib põhjendatud juhtudel eksami tasu määra alandada või isiku tasu maksmisest vabastada.
 

@@ -8,7 +8,7 @@
 
 (4) Asendataval kohtutäituril on keelatud teha ametitoiminguid ja osutada ametiteenuseid.
 
-(5) Kui kohtutäituri ametikoht on ajutiselt täitmata, võib ametikogu määrata sellele kohale asendaja. Justiitsministeeriumi nõudmisel määrab ametikogu täitmata ametikohale asendaja.
+(5) Kui kohtutäituri ametikoht on ajutiselt täitmata, võib ametikogu määrata sellele kohale asendaja. Justiits- ja Digiministeeriumi nõudmisel määrab ametikogu täitmata ametikohale asendaja.
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud asendaja tegutseb koja kulul, kulud kaetakse ametikogu eelarveosast. Asendaja tegevuse tulemusena laekuvad tulud on ametikogu tulud.
 

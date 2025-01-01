@@ -26,7 +26,7 @@ Koja ülesanded on muu hulgas:
 
 - 11) kohtutäiturite asendamisega seotud küsimuste korraldamine ning kohtutäiturite, pankrotihaldurite, saneerimisnõustajate ja usaldusisikute kohta avalikkusele vajaliku info kättesaadavuse tagamine koja veebilehel;
 
-- 12) Justiitsministeeriumi abistamine kohtutäiturite ja pankrotihaldurite üle haldusjärelevalve teostamisel;
+- 12) Justiits- ja Digiministeeriumi abistamine kohtutäiturite ja pankrotihaldurite üle haldusjärelevalve teostamisel;
 
 - 13) kohtutäiturite, pankrotihaldurite, saneerimisnõustajate ja usaldusisikute tööks vajalike infosüsteemide arendamine ja haldamine;
 

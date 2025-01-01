@@ -1,6 +1,6 @@
 # § 54. Haldusjärelevalve teostaja
 
-(1) Haldusjärelevalvet kohtutäituri tegevuse üle teostavad Justiitsministeerium ja koja ametikogu juhatus. Haldusjärelevalvet koja põhikirja, organite otsuste ja koja kehtestatud hea ametitava täitmise üle teostab koja aukohus (edaspidi aukohus).
+(1) Haldusjärelevalvet kohtutäituri tegevuse üle teostavad Justiits- ja Digiministeerium ja koja ametikogu juhatus. Haldusjärelevalvet koja põhikirja, organite otsuste ja koja kehtestatud hea ametitava täitmise üle teostab koja aukohus (edaspidi aukohus).
 
 (2) [Kehtetu]
 

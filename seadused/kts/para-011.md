@@ -12,7 +12,7 @@
 
 - 3) kohtuvälisele menetlejale, uurimisasutusele ja prokuratuurile väärteo- või kriminaalmenetluses, samuti välislepingus sätestatud korras välisriigist saabunud õigusabi taotluse alusel;
 
-- 4) kojale ja Justiitsministeeriumile järelevalve- ja distsiplinaarmenetluses;
+- 4) kojale ja Justiits- ja Digiministeeriumile järelevalve- ja distsiplinaarmenetluses;
 
 - 5) muudele isikutele, kellel on seadusest tulenevalt õigus andmeid saada või kellele andmete avaldamine on seadusest tuleneva ülesande täitmiseks põhjendatult vajalik.
 

@@ -4,7 +4,7 @@
 
 (2) Kohtutäituri vaba ametikoht täidetakse konkursi alusel. Konkurss kuulutatakse välja kindla tööpiirkonna kohtutäituri ametikohale.
 
-(3) Vaba kohtutäituri ametikoha täitmise vajaduse üle otsustab ning kohtutäituri ametikoha täitmise konkursi kuulutab välja Justiitsministeerium.
+(3) Vaba kohtutäituri ametikoha täitmise vajaduse üle otsustab ning kohtutäituri ametikoha täitmise konkursi kuulutab välja Justiits- ja Digiministeerium.
 
 (4) Konkursil osalemiseks esitatakse eksamikomisjonile avaldus, millele lisatakse järgmised dokumendid:
 

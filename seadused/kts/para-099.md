@@ -4,7 +4,7 @@
 
 (2) Aukohtusse kuulub neli kohtutäiturit, neli kutsekogu liiget ja üks usaldusisik.
 
-(2¹) Valdkonna eest vastutav minister võib nimetada aukohtu liikmeks Justiitsministeeriumi esindaja.
+(2¹) Valdkonna eest vastutav minister võib nimetada aukohtu liikmeks Justiits- ja Digiministeeriumi esindaja.
 
 (2²) Usaldusisikust aukohtu liikme nimetab usaldusisikute nimekirjas olevatest isikutest valdkonna eest vastutav minister.
 
