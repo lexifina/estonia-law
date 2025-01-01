@@ -1,3 +1,3 @@
 # § 338. Abielukande tegemine
 
-Abielukande tegemise eest tasutakse riigilõivu 30 eurot.
+Abielukande tegemise eest tasutakse riigilõivu 70 eurot.

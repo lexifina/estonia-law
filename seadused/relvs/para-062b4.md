@@ -14,7 +14,7 @@
 
 (4) Relva ja laskemoona Euroopa Liidus edasitoimetamise eelloa ja loa vormid kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Eestis väljastab tulirelvapassi füüsilisele isikule Politsei- ja Piirivalveamet, kui isikule on käesoleva seaduse alusel väljastatud relvaluba või relvakandmisluba ning on tasutud riigilõiv.
+(5) Eestis väljastab tulirelvapassi füüsilisele isikule Politsei- ja Piirivalveamet, kui isikule on käesoleva seaduse alusel väljastatud relvaluba või relvakandmisluba.
 
 (6) Tulirelvapass kehtib kuni viis aastat. Tulirelvapassi kehtivus on piiratud relvaomaniku relvaloa või relvakandmisloa kehtivusega ja tulirelvapass kaotab kehtivuse relvaomaniku relvaloa või relvakandmisloa kehtetuks tunnistamise korral.
 

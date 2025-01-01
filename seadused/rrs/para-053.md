@@ -20,6 +20,6 @@
 
 (4) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/1191, millega edendatakse kodanike vaba liikumist, lihtsustades teatavate avalike dokumentide Euroopa Liidus esitamise nõudeid, ja muudetakse määrust (EL) nr 1024/2012 (ELT L 200, 26.07.2016, lk 1–136), alusel väljastatakse isikule mitmekeelne standardvorm ja sellele lisatav rahvastikuregistri väljavõte.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud mitmekeelse standardvormi ja sellele lisatava rahvastikuregistri väljavõtte väljastab isikule perekonnaseisutoimingute seaduse § 3 lõikes 3² sätestatud maakonnakeskuse kohaliku omavalitsuse üksus.
+(5) Käesoleva paragrahvi lõikes 4 nimetatud mitmekeelse standardvormi ja sellele lisatava rahvastikuregistri väljavõtte väljastab isikule perekonnaseisutoimingute seaduse § 3 lõikes 3² sätestatud maakonnakeskuse kohaliku omavalitsuse üksus või Eesti välisesindus.
 
 (6) Käesoleva paragrahvi lõikes 4 nimetatud mitmekeelse standardvormi ja sellele lisatava rahvastikuregistri väljavõtte väljastamise kui maakonnakeskuse kohaliku omavalitsuse üksuse täidetava riikliku ülesande kulu hüvitatakse maakonnakeskuse kohaliku omavalitsuse üksusele riigieelarvest, võttes aluseks eelarveaastale eelnenud aastal tehtud toimingute arvu ning vastava aasta riigieelarves sätestatud ühe toimingu keskmise arvutatud kulu.

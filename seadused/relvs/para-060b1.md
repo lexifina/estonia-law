@@ -22,4 +22,6 @@
 
 - 9) eriloa soovitav kehtivusaeg.
 
+(2¹) Enne eriloa taotlemist peab taotleja tasuma riigilõivu.
+
 (3) Relva, tulirelva olulise osa ja laskemoona ajutise väljaveo korral lisatakse taotlusele relva, tulirelva olulise osa ja laskemoona lõppkasutajamaa pädeva asutuse väljaantud riiki sisseveo loa koopia.

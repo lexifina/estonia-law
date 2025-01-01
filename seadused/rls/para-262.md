@@ -1,3 +1,5 @@
 # § 262. Uue isikunime taotluse läbivaatamine
 
-Uue eesnime, perekonnanime või isikunime andmise või eesnime, perekonnanime või isikunime taastamise taotluse läbivaatamise eest tasutakse riigilõivu 100 eurot.
+(1) Uue eesnime andmise, uue perekonnanime andmise, eesnime taastamise või perekonnanime taastamise taotluse läbivaatamise eest tasutakse riigilõivu 150 eurot.
+
+(2) Uue isikunime andmise või isikunime taastamise taotluse läbivaatamise eest tasutakse riigilõivu 300 eurot.

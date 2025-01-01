@@ -1,25 +1,25 @@
 # § 276. Viisataotluse, viibimisaja vormistamise ja viibimisaja pikendamise taotluse läbivaatamine
 
-(1) Lennujaama transiitviisa taotluse läbivaatamise eest tasutakse riigilõivu 80 eurot.
+(1) Lennujaama transiidiviisa ja lühiajalise viisa ning nende viisadega määratud viibimisaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu viisaeeskirjas ning selle alusel antud õigusaktis sätestatud korras ja ulatuses.
 
-(2) Piiripunktis esitatud ühekordse lühiajalise viisa taotluse läbivaatamise eest tasutakse riigilõivu 80 eurot.
+(2) [Kehtetu]
 
-(3) Pikaajalise viisa taotluse läbivaatamise eest tasutakse riigilõivu 100 eurot.
+(3) Pikaajalise viisa taotluse läbivaatamise eest tasutakse riigilõivu 120 eurot.
 
 (3¹) Tähtajalise elamisloa kehtivusaja lõppemisest tuleneva Eestis viibimise õiguse pikaajalise viisana vormistamise taotluse läbivaatamise eest tasutakse riigilõivu 30 eurot.
 
-(4) Viibimisaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu 30 eurot.
+(4) Muu seadusliku alusega kui lennujaama transiidiviisaga või lühiajalise viisaga määratud viibimisaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu 30 eurot.
 
 (5) Euroopa Ühenduse sõlmitud välislepingus ette nähtud juhtudel tasutakse riigilõivu välislepingus sätestatud määras.
 
-(6) Lühiajalise viisa taotluse läbivaatamise eest tasutakse riigilõivu 80 eurot.
+(6) [Kehtetu]
 
-(7) Piiratud territoriaalse kehtivusega lühiajalise viisa taotluse läbivaatamise eest tasutakse riigilõivu 80 eurot.
+(7) [Kehtetu]
 
-(8) 6–11 aasta vanuse lapse viisataotluse läbivaatamise eest tasutakse riigilõivu 40 eurot.
+(8) 6–11 aasta vanuse lapse pikaajalise viisa taotluse läbivaatamise eest tasutakse riigilõivu 60 eurot.
 
 (9) Viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise ja viibimisaja ennetähtaegse lõpetamise otsuse vaidlustamisel esitatud avalduse esmakordse läbivaatamise eest tasutakse riigilõivu 80 eurot.
 
 (10) Viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise ja viibimisaja ennetähtaegse lõpetamise otsuse vaidlustamisel esitatud avalduse teistkordse läbivaatamise eest tasutakse riigilõivu 80 eurot.
 
-(11) Viisataotluse läbivaatamise eest käesoleva paragrahvi lõigetes 1, 2, 6 ja 7 tasutavat riigilõivu määra suurendatakse või vähendatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 810/2009, millega kehtestatakse ühenduse viisaeeskiri (viisaeeskiri) (ELT L 243, 15.09.2009, lk 1–58), artiklis 25a sätestatud korras ja ulatuses.
+(11) [Kehtetu]
