@@ -4,7 +4,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud arvamuste väljaselgitamiseks teeb otsust või õigusakti kavandav valitsusasutus selle eelnõu lühikirjelduse avalikult kättesaadavaks, esitab täiendava informatsiooni saamise aja ja koha ning määrab arvamuse esitamiseks mõistliku tähtaja, mis ei või olla lühem kui 30 kalendripäeva. Otsust või õigusakti kavandav valitsusasutus teeb laekunud arvamuste kokkuvõtted avalikult kättesaadavaks.
 
-(3) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab Majandus- ja Kommunikatsiooniministeeriumi menetluses olevast konsultatsioonist ja selle tulemusest. Majandus- ja Kommunikatsiooniministeerium annab sellekohase taotluse alusel nimetatud informatsiooni asjast huvitatud isikule.
+(3) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitabJustiits- ja Digiministeeriumi menetluses olevast konsultatsioonist ja selle tulemusest. Justiits- ja Digiministeerium annab sellekohase taotluse alusel nimetatud informatsiooni asjast huvitatud isikule.
 
 (4) Käesoleva paragrahvi konsultatsioonide ühtne kontaktpunkt on Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
