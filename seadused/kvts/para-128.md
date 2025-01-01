@@ -12,6 +12,6 @@
 
 (6) Suunatud tegevväelasele maksab palka või töötasu suunamiskoha asutus asutuses kehtiva korra järgi.
 
-(7) Tegevväelase pikaajalises välislähetuses viibimise ajaks määratakse põhipalk ja makstakse palka vastavalt avaliku teenistuse seaduses sätestatud korrale.
+(7) Tegevväelase välisteenistuses või pikaajalises välislähetuses viibimise ajaks määratakse põhipalk ja makstakse palka avaliku teenistuse seaduses sätestatud tingimustel ja korras.
 
-(8) Käesoleva paragrahvi lõikes 7 sätestatud juhul määratakse tegevväelasele välislähetuse ajaks tema rahuaja ametikoha palgaaste.
+(8) Käesoleva paragrahvi lõikes 7 sätestatud juhul määratakse tegevväelasele välisteenistuse või pikaajalise välislähetuse ajaks tema rahuaja ametikoha palgaaste.

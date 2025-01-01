@@ -1,12 +1,12 @@
-# § 40. Välisesinduse diplomaatiliselt ametikohalt tagasikutsumise alused
+# § 40. Välisesinduse diplomaatiliselt ametikohalt ennetähtaegse tagasikutsumise alused
 
-Välisesinduse diplomaatiliselt ametikohalt tagasikutsumise aluseks võib olla:
+Välisesinduse diplomaatiliselt ametikohalt ennetähtaegse tagasikutsumise aluseks võib olla:
 
-- 1) diplomaadi lähetuse lõppemine;
+- 1) [Kehtetu]
 
 - 2) diplomaadi taotlus;
 
-- 3) asukohariigi või rahvusvahelise organisatsiooni taotlus;
+- 3) asukohariigi või rahvusvahelise organisatsiooni taotlus või asukohariigi nõusolekust keeldumine;
 
 - 4) diplomaadi sobimatus ametikohale;
 
@@ -16,4 +16,8 @@ Välisesinduse diplomaatiliselt ametikohalt tagasikutsumise aluseks võib olla:
 
 - 7) diplomaadi vanemapuhkusele jäämine;
 
-- 8) diplomaadi teenistusest vabastamine.
+- 8) diplomaadi teenistusest vabastamine ametiasutuse algatusel;
+
+- 9) asukohariigis puhkenud kriitiline olukord;
+
+- 10) välisesinduse tegevuse lõpetamine või selle töö ümberkorraldamine.

@@ -6,9 +6,9 @@
 
 - 1¹) üks Eestis elav mittetöötav vanem, vanema abikaasa, vanema registreeritud elukaaslane, lapsendaja, eestkostja või hoolduspere vanem, kes kasvatab kolme või enamat alla 19-aastast Eestis elavat või välismaal õppimise tõttu perest eemal viibivat last, kellest vähemalt üks on alla 8-aastane, ja kellele makstakse perehüvitiste seaduse § 21 alusel lasterikka pere toetust, või toetuse mittemaksmisel isik, kes on esitanud Sotsiaalkindlustusametile taotluse, et riik maksaks tema eest sotsiaalmaksu;
 
-- 2) välisteenistuse seaduse § 67 ja avaliku teenistuse seaduse § 46 alusel abikaasa- ja registreeritud elukaaslase tasu saav isik;
+- 2) välisteenistuse seaduse § 67 alusel abikaasa- ja registreeritud elukaaslase tasu saav isik;
 
-- 2¹) rahvusvahelise kaitseorganisatsiooni struktuuriüksuse ameti- või teenistuskohale lähetatud ametnik või tegevväelase kaasasolev mittetöötav abikaasa või registreeritud elukaaslane, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
+- 2¹) [Kehtetu]
 
 - 2²) Vabariigi Presidendi ametivolituste ajal ja pärast ametivolituste lõppemist Vabariigi Presidendi mittetöötav abikaasa, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
 
@@ -16,7 +16,7 @@
 
 - 3¹) isik, kellel on ajateenistuse, reservteenistuse, korralise asendusteenistuse või reservasendusteenistuse ajal tekkinud ajutine töövõimetus, kui isiku eest ei maksta sotsiaalmaksu käesoleva seaduse § 2 lõikes 1 või käesolevas lõikes sätestatud muul alusel;
 
-- 3²) pikaajaliselt välisriiki riiklike ülesannete täitmiseks lähetatud tegevväelase kaasasolev mittetöötav abikaasa või registreeritud elukaaslane, kes ei saa riiklikku pensioni ega ole osalise või puuduva töövõimega isik;
+- 3²) [Kehtetu]
 
 - 3³) kaitseväeteenistuse seaduse § 56 lõike 1 punkti 1 tähenduses ajateenistuse lõpetanud isiku eest kaks kuud ajateenistusest vabastamise päevast arvates, välja arvatud juhul, kui tema eest makstakse või ta ise maksab sotsiaalmaksu käesoleva seaduse § 2 lõikes 1 või käesolevas paragrahvis sätestatud muul alusel või kui ta on kindlustatud isik ravikindlustuse seaduse § 5 lõike 4 alusel;
 

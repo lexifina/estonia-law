@@ -1,5 +1,5 @@
 # § 81. Komisjoni esimees ja aseesimees
 
-(1) Atesteerimiskomisjoni esimees on Välisministeeriumi kantsler.
+(1) Konkursikomisjoni esimees on Välisministeeriumi kantsler.
 
-(2) Atesteerimiskomisjoni aseesimees on Välisministeeriumi personaliosakonna peadirektor.
+(2) Konkursikomisjoni aseesimees on Välisministeeriumi personaliosakonna peadirektor.

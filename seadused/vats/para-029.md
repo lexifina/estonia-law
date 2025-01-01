@@ -2,16 +2,16 @@
 
 (1) Välisesindusse lähetamise eelduseks on:
 
-- 1) karjääridiplomaadi vormikohane kandideerimistaotlus või suunatud pakkumise korral tema kirjalik nõusolek või
+- 1) karjääridiplomaadi kandideerimistaotlus või suunatud pakkumise korral tema kirjalikku taasesitamist võimaldavas vormis nõusolek või
 
-- 2) erialadiplomaadi kirjalik nõusolek.
+- 2) erialadiplomaadi kirjalikku taasesitamist võimaldavas vormis nõusolek.
 
-(1¹) Erialadiplomaadi ametikoht ja selle nimetust kehtestav õigusakt kooskõlastatakse lähetajaministeeriumiga.
+(2) Karjääridiplomaadi välisesindusse lähetamise otsuse alus on konkursikomisjoni ettepanek.
 
-(2) Välisesindusse diplomaatilisele ametikohale erialadiplomaadi lähetamiseks esitab lähetajaministeerium Välisministeeriumile taotluse ja teenistujat käsitlevad dokumendid.
+(3) Välisesindusse lähetamise otsuse teeb ja välisesindusse lähetab diplomaadi ametisse nimetamise õigust omav isik.
 
-(3) Välisesindusse lähetamise otsuse alus on atesteerimiskomisjoni ettepanek.
+(4) Lähetusaeg on kuni viis aastat. Lähetusaja määrab diplomaadi ametisse nimetamise õigust omav isik. Lähetusaega võib poolte kokkuleppel lühendada või kuni kolme aasta võrra pikendada. Käesoleva seaduse § 40 punktides 3–10 esitatud alusel võib lähetusaega lühendada ka diplomaadi nõusolekuta.
 
-(4) Välisesindusse lähetamise otsuse teeb ja välisesindusse lähetab Välisministeeriumi kantsler. Erialadiplomaadi välisesindusse lähetamise käskkiri koostatakse lähetajaministeeriumi eelnõu alusel ja lähetajaministeeriumi kantsleriga kooskõlastatult.
+(5) Ametisse nimetamise õigust omav isik võib asukohariigi ebaturvalisuse tõttu mitte lubada diplomaadi perekonnaliikmetel välisesindusse pikaajalisse lähetusse kaasa minna või muuta otsust perekonnaliikmete kaasasoleku kohta lähetuse jooksul.
 
-(5) Kuni viieaastase lähetusaja ja lähetuskohta saabumise kuupäeva määrab Välisministeeriumi kantsler. Nimetatud lähetusaega võib poolte kokkuleppel lühendada või kuni kolme aasta võrra pikendada. Käesoleva seaduse § 40 punktides 3–7 toodud alustel võib lähetustähtaega lühendada ka diplomaadi nõusolekuta.
+(6) Lähetamisest teatatakse diplomaadile võimaluse korral vähemalt kolm kuud ette. Talle antakse isiklike asjade korraldamiseks aega kuni üks nädal, mille jooksul ta on ametikohustustest vabastatud.

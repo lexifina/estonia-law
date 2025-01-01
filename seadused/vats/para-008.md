@@ -1,4 +1,4 @@
-# § 8. Välisesinduse juht
+# § 8. Välisesinduse juhtimine
 
 (1) Välisesinduse juht on välisesinduses töötav karjääridiplomaat, kes esindab Eestit välisesinduse asukohariigis või rahvusvahelise organisatsiooni juures ning kes juhib välisesindust ja vastutab selle ülesannete täitmise eest.
 
@@ -20,4 +20,4 @@
 
 - 7) asekonsul.
 
-(4) Kuni erakorralise ja täievolilise suursaadiku, saadiku või asjuri nimetamiseni või erakorralise ja täievolilise suursaadiku, saadiku või asjuri välisesinduse asukohariigist äraolekul juhib välisesindust välisesinduse juhi kohustusi täitev karjääridiplomaat, kes kasutab ajutise asjuri nimetust.
+(4) Kuni erakorralise ja täievolilise suursaadiku, saadiku või asjuri nimetamiseni või erakorralise ja täievolilise suursaadiku, saadiku või asjuri välisesinduse asukohariigist äraolekul juhib välisesindust välisesinduse juhi kohustusi täitev diplomaat, kes kasutab ajutise asjuri nimetust.

@@ -16,4 +16,4 @@
 
 - 2) alaline esindus.
 
-(4) Välisesinduse juurde kuulub esinduse juhi residents. Residentsi kasutamise, sisustamise ja kulude hüvitamise alused ning korra kehtestab valdkonna eest vastutav minister määrusega.
+(4) Välisesinduse juurde kuulub esinduse juhi residents.

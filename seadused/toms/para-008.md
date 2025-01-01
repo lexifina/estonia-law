@@ -32,7 +32,7 @@
 
 - 12) ei vasta ühele või mitmele käesoleva seaduse § 3 lõike 1 punktides 1–4 nimetatud tingimusele;
 
-- 13) on Eesti Vabariigi välisesinduses töötava teenistujaga kaasas olev mittetöötav abikaasa või registreeritud elukaaslane, kellele makstakse abikaasa- ja registreeritud elukaaslase tasu välisteenistuse seaduse § 67 lõike 1 alusel, või pikaajalisse välislähetusse saadetud ametnikuga kaasas olev mittetöötav abikaasa või registreeritud elukaaslane, kellele makstakse abikaasa- ja registreeritud elukaaslase tasu avaliku teenistuse seaduse § 46 lõike 1 alusel;
+- 13) on Eesti Vabariigi välisesinduses töötava teenistujaga või pikaajalisse välislähetusse saadetud ametnikuga kaasasolev abikaasa või registreeritud elukaaslane, kellele makstakse abikaasa- ja registreeritud elukaaslase tasu välisteenistuse seaduse § 67 alusel;
 
 - 14) saab päästeteenistuse seaduse § 19 alusel vanaduspensioni ootel oleva päästeteenistuja toetust.
 

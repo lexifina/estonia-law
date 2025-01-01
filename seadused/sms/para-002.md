@@ -60,7 +60,9 @@
 
 - 7) kohaliku omavalitsuse volikogu liikme puhul;
 
-- 8) laevapere liikme puhul kuni 750 eurolt iga töötatud kuu kohta, kui tasu on saadud töötamise eest tulumaksuseaduse § 13 lõikes 5 või 6 nimetatud tingimustele vastaval laeval. Laevapere liikme töösuhte algamise või lõppemise kuul või töölepingu seaduse §-s 19 nimetatud juhul arvutatakse tasu proportsionaalselt töötatud päevade arvule.
+- 8) laevapere liikme puhul kuni 750 eurolt iga töötatud kuu kohta, kui tasu on saadud töötamise eest tulumaksuseaduse § 13 lõikes 5 või 6 nimetatud tingimustele vastaval laeval. Laevapere liikme töösuhte algamise või lõppemise kuul või töölepingu seaduse §-s 19 nimetatud juhul arvutatakse tasu proportsionaalselt töötatud päevade arvule;
+
+- 9) töötaja või ametniku puhul, kes on välisteenistuse seaduse § 67 alusel abikaasa- ja registreeritud elukaaslase tasu saav isik.
 
 (5) Füüsilisest isikust ettevõtja maksab sotsiaalmaksu aastas vähemalt käesoleva seaduse §-s 2¹ nimetatud kuumäära 12-kordselt summalt, välja arvatud järgmistel juhtudel:
 

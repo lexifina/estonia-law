@@ -1,12 +1,12 @@
-# § 52. Välisesindusest tagasikutsumise alused
+# § 52. Välisesindusest ennetähtaegse tagasikutsumise alused
 
-Välisesindusest tagasikutsumise aluseks võib olla:
+Välisesindusest ennetähtaegse tagasikutsumise aluseks võib olla:
 
-- 1) haldusteenistuja lähetuse lõppemine;
+- 1) [Kehtetu]
 
 - 2) haldusteenistuja taotlus;
 
-- 3) asukohariigi või rahvusvahelise organisatsiooni taotlus;
+- 3) asukohariigi või rahvusvahelise organisatsiooni taotlus või asukohariigi nõusolekust keeldumine;
 
 - 4) haldusteenistuja sobimatus teenistuskohale;
 
@@ -16,4 +16,8 @@ Välisesindusest tagasikutsumise aluseks võib olla:
 
 - 7) haldusteenistuja vanemapuhkusele jäämine;
 
-- 8) haldusteenistuja Välisministeeriumi teenistusest vabastamine.
+- 8) haldusteenistuja teenistusest vabastamine või töölepingu lõpetamine ametiasutuse algatusel;
+
+- 9) asukohariigis puhkenud kriitiline olukord;
+
+- 10) välisesinduse tegevuse lõpetamine või selle töö ümberkorraldamine.

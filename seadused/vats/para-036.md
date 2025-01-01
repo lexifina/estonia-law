@@ -1,3 +1,5 @@
 # § 36. Asjuri nimetamine
 
-Asjuri nimetab valdkonna eest vastutav minister atesteerimiskomisjoni ettepanekul, teatades sellest kirjalikult Vabariigi Valitsusele ja Vabariigi Presidendile.
+(1) Asjuri nimetab valdkonna eest vastutav minister konkursikomisjoni ettepanekul, teatades sellest Vabariigi Valitsusele ja Vabariigi Presidendile.
+
+(2) Asjuri kohta annab teenistusalased käskkirjad valdkonna eest vastutav minister või tema volituse alusel kantsler.

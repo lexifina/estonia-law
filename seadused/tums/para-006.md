@@ -1,6 +1,6 @@
 # § 6. Resident
 
-(1) Füüsiline isik on resident, kui tema elukoht on Eestis või kui ta viibib Eestis 12 järjestikuse kalendrikuu jooksul vähemalt 183 päeval. Isik loetakse residendiks alates tema Eestisse saabumise päevast. Samuti on resident välisteenistuses viibiv Eesti diplomaat. Residendist füüsiline isik maksab tulumaksu kõikidelt nii Eestis kui väljaspool Eestit saadud, nii §-des 13–22 loetletud kui ka loetlemata tuludelt.
+(1) Füüsiline isik on resident, kui tema elukoht on Eestis või kui ta viibib Eestis 12 järjestikuse kalendrikuu jooksul vähemalt 183 päeval. Isik loetakse residendiks alates tema Eestisse saabumise päevast. Samuti on resident pikaajalises välislähetuses viibiv diplomaat või haldusteenistuja ning temaga kaasasolev perekonnaliige ja tugiisik. Residendist füüsiline isik maksab tulumaksu kõikidelt nii Eestis kui väljaspool Eestit saadud, nii §-des 13–22 loetletud kui ka loetlemata tuludelt.
 
 (2) Juriidiline isik, välja arvatud usaldusfond, on resident, kui ta on asutatud Eesti seaduse alusel. Resident on ka Euroopa äriühing (SE) ja Euroopa ühistu (SCE), kelle asukoht on registreeritud Eestis. Residendist juriidiline isik maksab tulumaksu §-des 48–52¹ nimetatud maksuobjektidelt ning peab kinni tulumaksu §-s 41 loetletud väljamaksetelt.
 

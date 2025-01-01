@@ -1,12 +1,6 @@
 # § 74. Üldnõuded
 
-(1) Teenistuja peab:
-
-- 1) olema ustav Eesti põhiseaduslikule korrale;
-
-- 2) kaitsma Eesti iseseisvust;
-
-- 3) olema oma tegevuses korrektne ja väärikas, hoides kõrgel Eesti rahvusvahelist mainet.
+(1) [Kehtetu]
 
 (2) Välisesinduses töötav teenistuja:
 
