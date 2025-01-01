@@ -38,6 +38,8 @@
 
 - 4. jagu Komisjoni otsus, selle avaldamine ja järgimine
 
+6¹. peatükk Kollektiivne esindushagi
+
 7. peatükk Riiklik järelevalve
 
 8. peatükk Vastutus

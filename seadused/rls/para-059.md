@@ -10,6 +10,8 @@
 
 (5) Avalduse või kaebuse esitamisel hagita menetluse korras läbivaadatavas asjas, samuti enne hagi esitamist esitatud kohtualluvuse kindlaksmääramise avalduse esitamisel tasutakse riigilõivu 50 eurot.
 
+(5¹) Kollektiivse esindushagi avalduse esitamisel individuaalsete õiguskaitsevahendite kindlaksmääramise asjas tasutakse riigilõivu 420 eurot.
+
 (6) Avalduse esitamisel maksekäsu kiirmenetluse asjas tasutakse riigilõivu kolm protsenti nõudelt, kuid mitte alla 65 euro.
 
 (6¹) Korteriühistu avalduse esitamisel maksekäsu kiirmenetluse asjas tasutakse riigilõivu 25 eurot esitatud nõuete arvust olenemata.

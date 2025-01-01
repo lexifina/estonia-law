@@ -52,6 +52,8 @@
 
 (1³) Inspektsioon võib avaldada hoiatusteateid käesolevas seaduses sätestatud korras.
 
+(1⁴) Inspektsioon on pädev üksus tarbijakaitseseaduse §-de 60² ja 66² tähenduses ning võib pöörduda Eesti Vabariigi nimel tarbijate ja jaeinvestorite kollektiivsete huvide kaitseks riigisisese kollektiivse esindushagiga maakohtusse, samuti piiriülese kollektiivse esindushagiga teise Euroopa Liidu liikmesriigi kohtusse.
+
 (2) Inspektsioonil on oma ülesannete täitmisel kõik käesolevas seaduses ning käesoleva seaduse §-s 2 nimetatud seadustes ja nende alusel antud õigusaktides sätestatud õigused.
 
 (3) Finantsinspektsioon kohaldab finantsjärelevalve- ja kriisilahendusmenetluses haldusmenetluse seaduse sätteid, arvestades käesolevast seadusest ning käesoleva seaduse §-s 2 ja käesoleva paragrahvi lõike 1 punktis 7 nimetatud seadustest tulenevaid erisusi.

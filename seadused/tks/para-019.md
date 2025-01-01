@@ -12,6 +12,8 @@
 
 - 4) esindada tarbijat kohtus tsiviilkohtumenetluse seadustiku § 218 lõike 1 punktis 1 või 2 sätestatud tingimustele vastava isiku kaudu;
 
+- 4¹) esitada Eesti Vabariigi või Euroopa Liidu liikmesriigi kohtule kollektiivne esindushagi kaupleja rikkumise tuvastamiseks ja lõpetamiseks või edasise rikkumise keelamiseks ning õiguskaitsevahendite kindlaksmääramiseks vastavalt käesoleva seaduse §-le 66¹ ja 6¹. peatükile ning tsiviilkohtumenetluse seadustiku 49¹. peatükile;
+
 - 5) esindada tarbijat tema nõusolekul käesoleva lõike punktis 4 nimetamata riigiasutuses ning suhetes kaupleja või tootjaga;
 
 - 6) esindada tarbijat tema nõusolekul kohtuvälise vaidluse lahendamisel;

@@ -11,3 +11,5 @@
 (5) Tsiviilseadustiku üldosa seaduse § 157 lõikes 1¹ aegumise kohta sätestatut kohaldatakse alates 2019. aasta 1. juulist jõustunud kohtuotsusest, kohtulikust kokkuleppest või muust täitedokumendist tulenevatele nõuetele.
 
 (6) Tsiviilseadustiku üldosa seaduse § 157 lõikes 6 aegumise peatumise kohta sätestatut kohaldatakse ka enne 2021. aasta 1. aprilli täitmiseks esitatud nõuetele.
+
+(7) Tsiviilseadustiku üldosa seaduse §-s 160¹ sätestatut kohaldatakse individuaalsete õiguskaitsevahendite kindlaksmääramise esindushagi esitamisele nende tarbijate ja andmesubjektide nõuete suhtes, mis tulenevad 2023. aasta 25. juunil või hiljem toime pandud tarbijate või andmesubjektide kollektiivseid huve kahjustavast tegevusest.
