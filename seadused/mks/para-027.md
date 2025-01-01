@@ -34,7 +34,7 @@
 
 - 11) andmeid keskkonnatasude maksja keskkonnakasutuse kohta;
 
-- 12) ettevõtlustulu lihtsustatud maksustamise seaduse tähenduses ettevõtlustulu maksu maksja kohta töötamise registrisse kantud andmeid.
+- 12) ettevõtlustulu maksu maksja nime, isikukoodi ja talle kuuluva ettevõtluskonto numbri.
 
 (2) Maksuhalduri haldusaktist ja jõustunud kohtulahendist tuleneva kohustuse korral on maksuvõla ning käesoleva seaduse § 31 lõike 1 punktis 4 ja § 128 lõikes 4 nimetatud kohustuste suurus ja tekkimise aeg lubatud avalikustada pärast kohustuse täitmise tähtpäeva saabumist, kui selle täitmist ei ole peatatud. Kui maksukohustuslane on kohustuse täitmise aluseks oleva haldusakti vaidlustanud, tehakse tema taotlusel sellekohane märge avaldatavate andmete juurde. Ilma maksukohustuslase taotluseta tehakse vastav märge avaldatavate andmete juurde juhul, kui maksuhaldur on vaidlustamisest muul viisil teada saanud.
 
