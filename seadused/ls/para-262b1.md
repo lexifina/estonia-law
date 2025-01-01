@@ -4,13 +4,13 @@
 
 (2) Lühimenetluses kohaldatakse mõjutustrahvi järgmiselt:
 
-- 1) käesoleva seaduse §-s 203, § 207 lõikes 1, § 230 lõikes 1, § 231 lõikes 1 ning §-des 232 ja 261⁸ sätestatud väärtegude korral määratakse mõjutustrahv suurusega 80 eurot;
+- 1) käesoleva seaduse §-s 203, § 207 lõikes 1, § 230 lõikes 1, § 231 lõikes 1 ning §-des 232 ja 261⁸ sätestatud väärtegude korral määratakse mõjutustrahv suurusega 160 eurot;
 
 - 2) käesoleva seaduse § 221 lõikes 1, § 222 lõikes 1, §-des 239 ja 239¹, § 241 lõikes 2 ja §-s 261⁹ sätestatud väärtegude korral määratakse mõjutustrahv suurusega 80 eurot;
 
 - 3) käesoleva seaduse §-s 206, § 241 lõikes 1, § 242 lõikes 1 ja § 259 lõikes 1 sätestatud väärtegude korral määratakse mõjutustrahv suurusega 40 eurot;
 
-- 4) käesoleva seaduse § 227 lõikes 1 sätestatud väärteo korral määratakse mõjutustrahv, mille suurus eurodes saadakse lubatud suurimat sõidukiirust ületatud kilomeetrite arvu korrutamisel arvuga 5.
+- 4) käesoleva seaduse § 227 lõikes 1 sätestatud väärteo korral määratakse mõjutustrahv, mille suurus eurodes saadakse lubatud suurimat sõidukiirust ületatud kilomeetrite arvu korrutamisel arvuga 7.
 
 (3) Kohtuväline menetleja võib käesoleva paragrahvi lõikes 1 sätestatud väärteokoosseisu korral kohaldada mõjutusmeedet.
 

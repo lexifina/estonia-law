@@ -16,7 +16,7 @@
 
 (3) Lühimenetluse kohaldamise korral vähemalt neljateist-, kuid alla kaheksateistaastase isiku suhtes teavitatakse sellest viivitamata tema seaduslikku esindajat.
 
-(4) Mõjutustrahvi maksimaalmäär on 100 eurot. Mõjutustrahvi määr väärteo eest kehtestatakse seadusega. Mõjutustrahvi määramise korral vähemalt neljateist-, kuid alla kaheksateistaastasele isikule jagatakse seaduses sätestatud mõjutustrahvi määr kahega.
+(4) Mõjutustrahvi maksimaalmäär on 160 eurot. Mõjutustrahvi määr väärteo eest kehtestatakse seadusega. Mõjutustrahvi määramise korral vähemalt neljateist-, kuid alla kaheksateistaastasele isikule jagatakse seaduses sätestatud mõjutustrahvi määr kahega.
 
 (5) Lühimenetlusele allutatud isikule mõjutustrahvi kohaldamisel lähtutakse karistusseadustiku § 63 lõigetes 1 ja 3 sätestatust.
 
@@ -40,6 +40,8 @@
 
 - 3) anda väärteo asjaolude kohta selgitusi;
 
-- 4) vaidlustada lühimenetluse otsus käesolevas seadustikus sätestatud korras.
+- 4) vaidlustada lühimenetluse otsus käesolevas seadustikus sätestatud korras;
+
+- 5) taotleda mõjutustrahvi tasumist ositi.
 
 (9) Lühimenetluse kohaldamisel võib kohtuväline menetleja jätta tõendi vormistamata ja märkida lühimenetluse otsusesse üksnes tõendiallika.

@@ -6,4 +6,4 @@
 
 - 2) § 50 lõikes 1 sätestatud väärteokoosseisu korral.
 
-(2) Käesoleva seaduse § 44 lõikes 1 ja § 50 lõikes 1 sätestatud väärteo korral määratakse mõjutustrahv suurusega 40 eurot.
+(2) Käesoleva seaduse § 44 lõikes 1 ja § 50 lõikes 1 sätestatud väärteo korral määratakse mõjutustrahv suurusega 80 eurot.
