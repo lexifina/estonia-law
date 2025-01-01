@@ -46,6 +46,8 @@
 
 - 4) isik, kes soovib kasutada § 23 lõikes 4 sätestatud õigust;
 
-- 5) maksustamisperioodil väärtpabereid võõrandanud isik, kes soovib kasutada § 39 lõikes 3 sätestatud õigust.
+- 4¹) isik, kes soovib kasutada § 38 lõikes 6¹, 6² või 6³ sätestatud õigust;
+
+- 5) isik, kes soovib kasutada § 39 lõikes 3 sätestatud õigust.
 
 (7) Tuludeklaratsioonide ning nende lisade vormid ja täitmise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
