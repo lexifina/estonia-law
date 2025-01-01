@@ -1,3 +1,3 @@
-# § 267. Relvade ja laskemoonaga seonduval tegevusalal tegevusloa andmine ning selle kehtivusaja pikendamine
+# § 267. Relvade ja laskemoonaga seotud tegevusalal tegevusloa taotluse läbivaatamine
 
-Relvade ja laskemoonaga seonduval tegevusalal tegevusloa andmise ning selle kehtivusaja pikendamise eest tasutakse riigilõivu 260 eurot.
+Relvade ja laskemoonaga seotud tegevusalal tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu 365 eurot.

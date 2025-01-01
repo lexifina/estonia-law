@@ -44,6 +44,8 @@
 
 - 10) loa kehtivuse lõppkuupäev.
 
+(2³) Enne relva ümbertegemise, laskekõlbmatuks muutmise, relva laskekõlbmatusnõuetele vastavuse tuvastamise või lammutamise loa taotlemist peab taotleja tasuma riigilõivu.
+
 (3) Relvaloa puudumise korral lisatakse avaldusele relva omamise seaduslikkust tõendav dokument, mis tagastatakse pärast kontrollimist loa taotlejale.
 
 (4) Politsei- ja Piirivalveamet vaatab taotluse läbi hiljemalt ühe kuu jooksul, arvates kõigi nõutavate dokumentide esitamise päevast.

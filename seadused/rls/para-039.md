@@ -4,23 +4,25 @@
 
 (2) Viisataotluse läbivaatamise eest on riigilõivu tasumisest vabastatud:
 
-- 1) alla kuue aasta vanune laps;
+- 1) pikaajalise viisa taotluse puhul alla kuue aasta vanune laps;
 
-- 2) lühiajalise viisa taotluse puhul õpingute või täiendusõppe eesmärgil reisiv õpilane, üliõpilane ja kraadiõppe üliõpilane ning temaga kaasas olev õpetaja;
+- 1¹) isik, kes on lennujaama transiidiviisa ja lühiajalise viisa taotlemisel vabastatud riigilõivu tasumisest Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 810/2009, millega kehtestatakse ühenduse viisaeeskiri (viisaeeskiri) (ELT L 243, 15.09.2009, lk 1–58) (edaspidi viisaeeskiri), sätestatud korras;
 
-- 3) lühiajalise viisa taotluse puhul teadlane, kes reisib teadusliku uurimistegevuse eesmärgil, nagu on määratletud Euroopa Parlamendi ja nõukogu soovituses 2005/761/EÜ liikmesriikide poolt ühtsete lühiajaliste viisade andmise hõlbustamise kohta kolmandate riikide teadlastele, kes reisivad ühenduses teadusliku uurimistegevuse eesmärgil (ELT L 289, 03.11.2005, lk 23–25);
+- 2) [Kehtetu]
 
-- 4) lühiajalise viisa taotluse puhul kuni 25 aasta vanune mittetulundusühingu esindaja, kes osaleb mittetulundusühingu korraldatud seminaril, konverentsil, spordi-, kultuuri- või haridusüritusel;
+- 3) [Kehtetu]
 
-- 5) Eesti kodaniku perekonnaliige;
+- 4) [Kehtetu]
 
-- 6) Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodaniku perekonnaliige;
+- 5) Eesti kodaniku abikaasa, registreeritud elukaaslane, alaealine laps ja täisealine laps, kes ei ole terviseseisundi või puude tõttu suuteline iseseisvalt toime tulema, kui ta reisib Eesti kodaniku juurde või temaga koos;
+
+- 6) Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi, Šveitsi Konföderatsiooni või Ühendkuningriigi kodaniku perekonnaliige, kui tal on Euroopa Liidu õiguse alusel vaba liikumise õigus;
 
 - 7) isik, kes saabub Eestisse Vabariigi Presidendi, Riigikogu juhatuse liikme, Vabariigi Valitsuse liikme, õiguskantsleri, riigikontrolöri, Riigikohtu esimehe või Kaitseväe juhataja kutsel põhjendatud kultuurihuvide, välispoliitiliste, arengupoliitiliste või muude oluliste üldiste huvide edendamiseks või humanitaarkaalutlustel;
 
 - 8) isik Vabariigi Valitsuse otsusega või Vabariigi Valitsuse sõlmitud rahvusvahelises lepingus või Euroopa Liidu õigusaktis või rahvusvahelise kohustusega ette nähtud juhul või rahvusvahelise tava kohaselt;
 
-- 9) diplomaatilise ja teenistuspassi kasutaja.
+- 9) pikaajalise viisa taotluse puhul diplomaatilise või teenistuspassi kasutajana Eestisse akrediteeritav välisriigi või rahvusvahelise organisatsiooni esinduse töötaja ja tema perekonnaliige.
 
 (3) Viibimisaja pikendamise taotluse läbivaatamise eest riigilõivu tasumisest on vabastatud isik, kes on taotlenud viibimisaja pikendamist vääramatu jõu tõttu või humanitaarkaalutlustel.
 
