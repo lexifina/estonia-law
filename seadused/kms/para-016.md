@@ -10,7 +10,7 @@
 
 - 3) teenus, mida mittetulundusühing tasuta või liikmemaksu eest osutab oma liikmetele, ning spordirajatise või spordivahendite kasutamise teenus, mida mittetulundusühing või sihtasutus osutab füüsilisele isikule;
 
-- 4) sotsiaalhoolekande seaduse §-des 8, 17, 20, 23, 26, 27, 30, 33, 41, 44, 45⁵, 45¹⁵, 56, 87, 91, 94, 97, 100 ja 130¹ nimetatud sotsiaalteenus ning §-s 45¹ nimetatud riigi- või kohaliku omavalitsuse üksuse eelarvest rahastatav sotsiaalteenus;
+- 4) sotsiaalhoolekande seaduse §-des 8, 17, 20, 23, 26, 27, 30, 33, 41, 44, 45⁵, 45¹⁵, 56, 87, 91, 94, 97, 99¹, 100, 130¹ ja § 156 lõikes 3⁹ nimetatud sotsiaalteenus ning §-s 45¹ nimetatud riigi- või kohaliku omavalitsuse üksuse eelarvest rahastatav sotsiaalteenus;
 
 - 5) laste ja noorukite kaitsega seotud turvakoduteenus;
 
@@ -26,7 +26,7 @@
 
 - 2) kinnisasja või selle osa üürile, rendile või kasutusvaldusse andmine. Majutusteenuse osutamisele ning sõidukite parkimismaja või parkimiskoha, statsionaarselt paigaldatud seadme või masina või seifi üürile, rendile või kasutusvaldusse andmisele maksuvabastust ei kohaldata;
 
-- 3) kinnisasi või selle osa. Maksuvabastust ei kohaldata kinnisasjale, mille oluline osa on ehitis ehitusseadustiku tähenduses või ehitise osa ja mis võõrandatakse enne ehitise või selle osa esmast kasutuselevõttu, kinnisasjale, mille oluline osa on oluliselt parendatud ehitis või selle osa ja mis võõrandatakse enne ehitise või selle osa parendamisele järgnevat taaskasutuselevõttu, ega ehitusmaale. Ehitis või selle osa on oluliselt parendatud, kui parendustega seotud kulutused ületavad vähemalt 10 protsenti ehitise või selle osa soetusmaksumust enne parendamist;
+- 3) kinnisasi või selle osa. Maksuvabastust ei kohaldata kinnisasjale, mille oluline osa on ehitis ehitusseadustiku tähenduses või ehitise osa ja mis võõrandatakse enne ehitise või selle osa esmast kasutuselevõttu või esmakordselt ühe aasta jooksul pärast esmast kasutuselevõttu, kinnisasjale, mille oluline osa on oluliselt parendatud ehitis või selle osa ja mis võõrandatakse enne ehitise või selle osa parendamisele järgnevat taaskasutuselevõttu või esmakordselt ühe aasta jooksul pärast taaskasutuselevõttu, ega ehitusmaale. Ehitis või selle osa on oluliselt parendatud, kui parendustega seotud kulutused ületavad vähemalt 10 protsenti ehitise või selle osa soetusmaksumust enne parendamist;
 
 - 4) Eesti Vabariigi kehtiv postimaksevahend, kui seda müüakse nimiväärtuses;
 
