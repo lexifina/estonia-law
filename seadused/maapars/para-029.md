@@ -4,7 +4,7 @@
 
 - 1) tagab ehitamiseks vajalike lubade olemasolu;
 
-- 2) esitab Põllumajandus- ja Toiduametile hiljemalt kolm päeva enne maaparandussüsteemi või väikesüsteemi ehitamise algust ehitamise alustamise teatise, millest selgub tööde alustamise päev, maaparandussüsteemi ehitaja nimi ja omanikujärelevalve tegija ning vastutava spetsialisti nimi;
+- 2) esitab Maa- ja Ruumiametile hiljemalt kolm päeva enne maaparandussüsteemi või väikesüsteemi ehitamise algust ehitamise alustamise teatise, millest selgub tööde alustamise päev, maaparandussüsteemi ehitaja nimi ja omanikujärelevalve tegija ning vastutava spetsialisti nimi;
 
 - 3) tagab maaparandussüsteemi ehitamise ehitusloa alusel ja ehitusprojekti kohaselt;
 
@@ -12,7 +12,7 @@
 
 - 5) tagab maaparandussüsteemi ehitamise korral nõuetekohase omanikujärelevalve tegemise;
 
-- 6) taotleb Põllumajandus- ja Toiduametilt pärast maaparandussüsteemi valmimist selle kasutusloa või pärast väikesüsteemi valmimist selle kasutusloa;
+- 6) taotleb Maa- ja Ruumiametilt pärast maaparandussüsteemi valmimist selle kasutusloa või pärast väikesüsteemi valmimist selle kasutusloa;
 
 - 7) tagab vajaduse korral maaparanduse uurimistöö tegemise;
 

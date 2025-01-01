@@ -4,7 +4,7 @@
 
 (2) Maaparandussüsteemide registri põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
-(3) Maaparandussüsteemide registri vastutav töötleja on Regionaal- ja Põllumajandusministeerium ja volitatud töötleja Põllumajandus- ja Toiduamet.
+(3) Maaparandussüsteemide registri vastutav töötleja on Regionaal- ja Põllumajandusministeerium ja volitatud töötleja Maa- ja Ruumiamet.
 
 (4) Maaparandussüsteemide registri pidamise eesmärk on avaldada teavet kavandatavate, ehitatavate ja olemasolevate maaparandussüsteemide ning nendega seotud menetluste kohta ning võimaldada pidada arvestust ja teostada järelevalvet kõigi nende maaparandussüsteemide üle.
 

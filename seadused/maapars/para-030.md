@@ -16,7 +16,7 @@
 
 - 4) ehitamise nõuetekohast ja õigeaegset dokumenteerimist.
 
-(5) Omanikujärelevalve tegija teavitab viivitamata Põllumajandus- ja Toiduametit projekteerijale käesoleva paragrahvi lõikes 3 sätestatud nõude või ehitajale lõike 4 punktis 3 sätestatud nõude esitamisest.
+(5) Omanikujärelevalve tegija teavitab viivitamata Maa- ja Ruumiametit projekteerijale käesoleva paragrahvi lõikes 3 sätestatud nõude või ehitajale lõike 4 punktis 3 sätestatud nõude esitamisest.
 
 (6) Omanikujärelevalve kestab maaparandussüsteemi ehitamise alustamisest kuni maaparandussüsteemi valmimiseni.
 

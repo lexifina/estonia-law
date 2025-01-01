@@ -6,4 +6,4 @@
 
 (3) Ehitamise alustamise päevaks loetakse ehitusprojektile vastavate tööde tegemise esimene päev.
 
-(4) Käesoleva seaduse § 50 lõikes 5, § 51 lõikes 7 ja § 53 lõikes 4 sätestatud juhul kehtib ehitusluba Põllumajandus- ja Toiduameti kooskõlastuses määratud maaparandussüsteemi rekonstrueerimise lõpetamise tähtpäevani.
+(4) Käesoleva seaduse § 50 lõikes 5, § 51 lõikes 7 ja § 53 lõikes 4 sätestatud juhul kehtib ehitusluba Maa- ja Ruumiameti kooskõlastuses määratud maaparandussüsteemi rekonstrueerimise lõpetamise tähtpäevani.
