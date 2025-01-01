@@ -12,6 +12,6 @@
 
 (2) Terviseamet võib nõuda uudset tubakatoodet võõrandamiseks Eestisse toovalt või Eestis seda toodet tootvalt ettevõtjalt lisauuringute tegemist või lisateabe esitamist.
 
-(3) Terviseamet teeb kogu uudse tubakatoote kohta esitatud info kättesaadavaks Euroopa Komisjonile.
+(3) Terviseamet teeb kogu uudse tubakatoote kohta esitatud info kättesaadavaks Euroopa Komisjonile. Käesoleva seaduse nõuetele mittevastavaid teateid Terviseameti lehel ei avaldata ja avaldatud, ent nõuetele mittevastavad teated kustutatakse.
 
 (4) Kõik turuleviidavad uudsed tubakatooted peavad vastama käesoleva seadusega tubakatoodetele kehtestatud nõuetele.

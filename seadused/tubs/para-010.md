@@ -12,11 +12,11 @@
 
 (3) Sigarettide ja suitsetamistubaka puhul esitab tubakatooteid võõrandamiseks Eestisse toov või Eestis tubakatooteid tootev ettevõtja lisaks käesoleva paragrahvi lõike 1 punktis 1 nimetatud teabele tehnilise dokumendi, milles esitatakse kasutatud lisaainete üldine kirjeldus ja nende omadused.
 
-(4) Käesoleva paragrahvi lõigete 1–3 alusel esitatud andmed avaldatakse Terviseameti veebilehel. Andmeid avaldades, välja arvatud tubakatoodete tõrva-, nikotiini- ja vingugaasisisaldust käsitlevate andmete puhul, arvestatakse tubakatoote koostisega seotud ärisaladuse kaitse vajadust.
+(4) Käesoleva paragrahvi lõigete 1–3 alusel esitatud andmed avaldatakse pärast teate nõuetele vastavuse kontrollimist ja esitatud teabe hindamist Terviseameti veebilehel. Andmeid avaldades, välja arvatud tubakatoodete tõrva-, nikotiini- ja vingugaasisisaldust käsitlevate andmete puhul, arvestatakse tubakatoote koostisega seotud ärisaladuse kaitse vajadust. Käesoleva seaduse nõuetele mittevastavaid teateid Terviseameti lehel ei avaldata ja avaldatud, ent nõuetele mittevastavad teated kustutatakse.
 
 (5) Tubakatooteid võõrandamiseks Eestisse toov või Eestis tubakatooteid tootev ettevõtja esitab Terviseametile kättesaadavad sise- ja välisuuringud, mis käsitlevad turu-uuringuid ja uuringuid eri tarbijarühmade, sealhulgas noorte ja praeguste suitsetajate eelistuste kohta seoses koostisosade ja eralduvate ainetega, samuti kokkuvõtted turu-uuringutest, mida ta korraldab uute toodete turule toomisel.
 
-(6) Tubakatooteid võõrandamiseks Eestisse toov või Eestis tubakatooteid tootev ettevõtja esitab Terviseametile müügikogused tootemarkide ja -liikide kaupa.
+(6) Tubakatooteid võõrandamiseks Eestisse toov või Eestis tubakatooteid tootev ettevõtja teatab iga aasta 31. märtsiks Terviseametile andmete esitamiseks ettenähtud ühisportaali kaudu tubakatoodete ja tubakatootega seonduvate toodete müügikogused tootemarkide ja -liikide kaupa eelmise kalendriaasta kohta.
 
 (7) Lisaks käesoleva paragrahvi lõikes 1 nimetatud aruandele tuleb mõnede sigarettides ja suitsetamistubakas sisalduvate ning komisjoni rakendusotsusega (EL) 2016/787, millega sätestatakse sigarettides ja isevalmistatavate sigarettide tubakas sisalduvate lisaainete erinimekiri seoses rangemate teatamiskohustustega (ELT L 131, 20.05.2016, lk 88–90), kinnitatud erinimekirja (edaspidi erinimekiri) kantud lisaainete kohta teha täiendavad uuringud, milles iga lisaaine kohta uuritakse, kas see:
 
