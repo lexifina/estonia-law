@@ -4,7 +4,7 @@
 
 (2) Toll lubab tollideklaratsiooni muuta, kui deklareeritud andmetes ilmnenud vea tõttu on muutunud:
 
-- 1) kauba märgitud kogus või tolliväärtus vähemalt Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 471/2009, mis käsitleb ühenduse statistikat väliskaubanduse kohta kolmandate riikidega ning millega tunnistatakse kehtetuks nõukogu määrus (EÜ) nr 1172/95 (ELT L 152, 16.06.2009, lk 23–29), artikli 3 lõikes 4 nimetatud statistilise läve võrra;
+- 1) kauba märgitud kogus või tolliväärtus vähemalt statistilise läve võrra, mis on sätestatud komisjoni rakendusmääruse (EL) 2020/1197, milles sätestatakse tehnilised spetsifikatsioonid ja kord vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) 2019/2152, mis käsitleb Euroopa ettevõtlusstatistikat ning millega tunnistatakse kehtetuks 10 ettevõtlusstatistika valdkonna õigusakti (ELT L 271, 18.08.2020, lk 1–170), V lisa liite punktis j;
 
 - 2) tollimaksu summa;
 

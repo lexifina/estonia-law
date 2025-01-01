@@ -10,9 +10,15 @@
 
 - 3) eriotstarbeline värvimis- ja märgistusvahend;
 
-- 4) suitsu-, heli-, valgus- või muud efekti või pisaravoolust või valuaistingut esile kutsuvad granaadid ja padrunid;
+- 4) [Kehtetu]
 
-- 5) teenistuskoer.
+- 5) teenistuskoer;
+
+- 6) sidumisvahendid;
+
+- 7) sõiduki sundpeatamise vahend;
+
+- 8) tehniline tõke.
 
 (3) Maksu- ja Tolliameti teenistusrelvad on:
 

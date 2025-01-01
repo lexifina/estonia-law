@@ -6,7 +6,7 @@
 
 (3) Tolli automaatse numbrituvastussüsteemi andmekogu pidamise eesmärk on riiklike maksude kogumise tagamiseks ning maksupettuste ja salakaubaveo tõkestamiseks teabe kogumine Eesti territooriumile, piiripunkti ja vabatsooni sisenevate ning sealt lahkuvate transpordivahendite ja kaubakonteinerite kohta ja selle teabe töötlemine.
 
-(4) Tolli automaatse numbrituvastussüsteemi andmekogu andmed ei ole avalikud. Andmekogule on juurdepääs Maksu- ja Tolliametil, Politsei- ja Piirivalveametil, Rahapesu Andmebürool, Kaitsepolitseiametil ning Välisluureametil.
+(4) Tolli automaatse numbrituvastussüsteemi andmekogu andmed ei ole avalikud. Andmekogule on juurdepääs Maksu- ja Tolliametil, Politsei- ja Piirivalveametil, Rahapesu Andmebürool, Kaitsepolitseiametil, Kaitseväel ning Välisluureametil.
 
 (5) Tolli automaatse numbrituvastussüsteemi andmekogu vastutav töötleja võib avaldada andmekogu andmeid teise riigi tolliasutusele liidu õigusakti või välislepingu alusel toimuva tolli- või maksualase koostöö raames.
 
