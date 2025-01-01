@@ -14,6 +14,6 @@
 
 (5) Munitsipaalomandisse jäävate veekogude aluse maa ja hoonestamata sotsiaalmaa ning munitsipaalomandis olevate teede, tänavate ja raudteede teenindamiseks vajaliku maa katastriüksuse moodustamisel piiriprotokolli ei koostata.
 
-(5¹) Käesoleva seaduse § 38 lõike 3 kohaselt välja selgitatud munitsipaalomandisse antava maa munitsipaalomandisse andmise otsustab Maa-ameti peadirektor.
+(5¹) Käesoleva seaduse § 38 lõike 3 kohaselt välja selgitatud munitsipaalomandisse antava maa munitsipaalomandisse andmise otsustab Maa- ja Ruumiameti peadirektor.
 
 (6) Maa munitsipaalomandisse andmise korra kehtestab Vabariigi Valitsus määrusega.

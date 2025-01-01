@@ -14,8 +14,8 @@
 
 (7) Hüpoteegisumma vähendamisel või kinnisasja jagamise tulemusel tekkiva kinnisasja hüpoteegi alt vabastamise korral koostatakse selleks ajaks tasumata väljaostuvõla tasumiseks uus maksegraafik käesoleva seaduse § 22³ 7. lõike punktides 1–3 sätestatud tingimustel, lähtudes tasumata väljaostuvõla summast.
 
-(8) Maareformi käigus Eesti Vabariigi kasuks hüpoteegiga koormatud kinnisasja võõrandamisel muutub väljaostuvõlg sissenõutavaks. Vastav märkus kantakse Maa-ameti kinnistamisavalduse alusel kinnistusregistriosa kolmandasse jakku. Hüpoteegipidajal on õigus anda kinnisasja võõrandamisel nõusolek väljaostuvõla ülekandmiseks kinnisasja omandajale juhul, kui hüpoteegiga koormatud kinnisasi võõrandatakse otsejoones sugulasele, õele, vennale, abikaasale, registreeritud elukaaslasele või isikule, kes võtab täitemenetluse või maksejõuetusmenetluse tulemusena üle kinnisasja omaniku võlakohustused.
+(8) Maareformi käigus Eesti Vabariigi kasuks hüpoteegiga koormatud kinnisasja võõrandamisel muutub väljaostuvõlg sissenõutavaks. Vastav märkus kantakse Maa- ja Ruumiameti kinnistamisavalduse alusel kinnistusregistriosa kolmandasse jakku. Hüpoteegipidajal on õigus anda kinnisasja võõrandamisel nõusolek väljaostuvõla ülekandmiseks kinnisasja omandajale juhul, kui hüpoteegiga koormatud kinnisasi võõrandatakse otsejoones sugulasele, õele, vennale, abikaasale, registreeritud elukaaslasele või isikule, kes võtab täitemenetluse või maksejõuetusmenetluse tulemusena üle kinnisasja omaniku võlakohustused.
 
 (9) Käesoleva seaduse alusel tekkinud maa väljaostuvõla ülekandmise korral maa uuele omanikule muudetakse maksegraafikut arvestusega, et aastas tasumisele kuuluv summa oleks vähemalt 360 eurot. Käesolevat lõiget ei kohaldata, kui väljaostuvõlg kantakse üle kinnisasja pärijale või kui aastas tasumisele kuuluv summa on suurem kui 360 eurot.
 
-(10) Järelevalvet väljaostuvõla tasumise üle teeb Maa-amet.
+(10) Järelevalvet väljaostuvõla tasumise üle teeb Maa- ja Ruumiamet.

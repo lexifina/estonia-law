@@ -1,6 +1,6 @@
 # § 39⁵. Piiratud asjaõiguse kustutamine
 
-(1) Maareformi käigus seatud piiratud asjaõigus lõpetatakse ja kustutatakse kinnisturegistriosast Maa-ameti digitaalallkirjastatud kinnistamisavalduse alusel, kui:
+(1) Maareformi käigus seatud piiratud asjaõigus lõpetatakse ja kustutatakse kinnisturegistriosast Maa- ja Ruumiameti digitaalallkirjastatud kinnistamisavalduse alusel, kui:
 
 - 1) kasutusvalduse kanne on kaotanud igasuguse õigusliku tähenduse või kui kasutusvalduse tähtaeg on möödunud;
 
