@@ -1,6 +1,6 @@
 # § 7. Maksu tasumine
 
-(1) Kuni 64-eurone maamaks mis tahes kohaliku omavalitsuse üksuses asuvalt maalt tasutakse 31. märtsiks. Maamaksust, mis ületab 64 eurot, tasutakse 31. märtsiks vähemalt pool, kuid mitte vähem kui 64 eurot. Ülejäänud osa maamaksust tasutakse hiljemalt 1. oktoobriks.
+(1) Kuni 100-eurone maamaks mis tahes kohaliku omavalitsuse üksuses asuvalt maalt tasutakse 31. märtsiks. Maamaksust, mis ületab 100 eurot, tasutakse 31. märtsiks vähemalt pool, kuid mitte vähem kui 100 eurot. Ülejäänud osa maamaksust tasutakse hiljemalt 1. oktoobriks.
 
 (2) Maksu- ja Tolliamet väljastab maksumaksjale maksuteate tasumisele kuuluva maamaksu summa kohta hiljemalt 15. veebruariks. Maamaksuteade on haldusakt, millele rakendatakse maksukorralduse seaduses maksuotsuse kohta sätestatut, kui seaduses ei ole sätestatud teisiti. Maksuteadet ei pea allkirjastama.
 
