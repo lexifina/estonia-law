@@ -1,8 +1,8 @@
 # § 2⁴. Puude raskusastme otsuse tegemise tähtaeg ja puude raskusastme kestus
 
-(1) Sotsiaalkindlustusamet teeb puude raskusastme tuvastamise või tuvastamata jätmise otsuse 15 tööpäeva jooksul ekspertiisiks piisavate andmete saamise päevast arvates.
+(1) Sotsiaalkindlustusamet teeb puude raskusastme tuvastamise või tuvastamata jätmise otsuse 30 tööpäeva jooksul ekspertiisiks piisavate andmete saamise päevast arvates.
 
-(2) Kui puude raskusastme tuvastamiseks kasutatakse eksperdiarvamust ja töötukassa antud töövõime hindamise otsust, teeb Sotsiaalkindlustusamet puude raskusastme tuvastamise otsuse 15 tööpäeva jooksul eksperdiarvamuse ja töötukassa tehtud töövõime hindamise otsuse saamise päevast arvates.
+(2) Kui puude raskusastme tuvastamiseks kasutatakse eksperdiarvamust ja töötukassa antud töövõime hindamise otsust, teeb Sotsiaalkindlustusamet puude raskusastme tuvastamise otsuse 30 tööpäeva jooksul eksperdiarvamuse ja töötukassa tehtud töövõime hindamise otsuse saamise päevast arvates.
 
 (2¹) Kui puude raskusastme tuvastamiseks kasutatakse eksperdiarvamust ja töötukassa antud töövõime hindamise otsust ning isik on puude raskusastme tuvastamise taotluse esitanud korduvekspertiisi tähtajal, kuid puude raskusastme tuvastamise otsust ei ole tehtud enne senise puude raskusastme tuvastamise otsuse kestuse lõppu, pikendab Sotsiaalkindlustusamet puude raskusastme tuvastamise otsuse kestust kuni uue puude raskusastme tuvastamise või mittetuvastamise otsuse tegemiseni.
 
