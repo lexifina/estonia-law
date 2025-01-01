@@ -1,12 +1,12 @@
 # § 70. ETAK-i andmete alusel koostatavad topograafilised kaardid
 
-(1) ETAK-i andmete alusel koostab Maa-amet järgmisi digitaalkaarte ja -plaane:
+(1) ETAK-i andmete alusel koostab Maa- ja Ruumiamet järgmisi digitaalkaarte ja -plaane:
 
 - 1) Eesti topograafiline kaart mõõtkavas 1 : 10 000;
 
 - 2) Eesti topograafiline kaart mõõtkavas 1 : 50 000.
 
-(2) ETAK-i andmete alusel koostab Maa-amet järgmisi tardkujul kaarte:
+(2) ETAK-i andmete alusel koostab Maa- ja Ruumiamet järgmisi tardkujul kaarte:
 
 - 1) Eesti topograafiline kaart mõõtkavas 1 : 20 000;
 
