@@ -16,12 +16,18 @@
 
 - 1) kelle rahvastikuregistrisse kantud elukohas elav teine isik on tema eestkostja või eestkostetav;
 
-- 2) kellele osutatakse ööpäevaringset hooldusteenust;
+- 2) [Kehtetu]
 
 - 3) kelle rahvastikuregistrisse kantud elukohas elavale teisele isikule osutatakse ööpäevaringset hooldusteenust;
 
 - 4) kelle rahvastikuregistrisse kantud elukohas elav teine isik on temalt ülalpidamist saama õigustatud isik perekonnaseaduse § 97 punkti 1 või 2 tähenduses.
 
-(5) Pensionäritoetuse saamisele ei ole õigust isikul, kes viibib vangistuses või eelvangistuses või kellele kohus on määranud psühhiaatrilise sundravi, mida kohaldatakse statsionaarse ravina.
+(5) Pensionäritoetuse saamisele ei ole õigust isikul:
+
+- 1) kes viibib vangistuses või eelvangistuses;
+
+- 2) kellele kohus on määranud psühhiaatrilise sundravi, mida kohaldatakse statsionaarse ravina;
+
+- 3) kellele osutatakse väljaspool kodu osutatavat ööpäevaringset üldhooldusteenust, ööpäevaringset erihooldusteenust või kogukonnas elamise teenust.
 
 (6) Kui isik on olnud vangistuses või eelvangistuses või talle on kohaldatud psühhiaatrilist sundravi statsionaarse ravina, kuid ta mõisteti õigeks või teda ei karistatud vabaduskaotusega, määratakse talle pensionäritoetus tagasiulatuvalt.
