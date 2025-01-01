@@ -56,7 +56,7 @@
 
 (5²) Väljaspool kodu üldhooldusteenuse osutaja kannab sotsiaalteenuste ja -toetuste andmeregistrisse 14 kalendripäeva jooksul teenusele asumisest või teenuse osutamise lõpetamisest:
 
-- 1) teenust saava isiku käesoleva seaduse § 142¹ punktis 1 nimetatud üldandmed;
+- 1) teenust saava isiku käesoleva seaduse § 142¹ lõike 1 punktis 1 nimetatud üldandmed;
 
 - 2) isikule teenuse osutamise lõpetamise andmed.
 

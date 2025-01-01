@@ -12,7 +12,7 @@
 
 - 1) ta saab välisriigist pensioni – teabe pensioni saamise kohta 1. aprilli seisuga;
 
-- 2) talle või temaga samas rahvastikuregistrisse kantud elukohas elavale isikule osutatakse ööpäevaringset hooldusteenust, välja arvatud väljaspool kodu osutatav üldhooldusteenus, ööpäevaringne erihooldusteenus ja kogukonnas elamise teenus, – teabe ööpäevaringse hooldusteenuse saamise kohta alates 1. aprillist kuni 30. septembrini või teabe vastava asjaolu muutumise kohta.
+- 2) temaga samas rahvastikuregistrisse kantud elukohas elavale isikule osutatakse ööpäevaringset hooldusteenust, välja arvatud väljaspool kodu osutatav üldhooldusteenus, ööpäevaringne erihooldusteenus ja kogukonnas elamise teenus, – teabe ööpäevaringse hooldusteenuse saamise kohta alates 1. aprillist kuni 30. septembrini või teabe vastava asjaolu muutumise kohta.
 
 (6) Käesoleva paragrahvi lõike 5 punktis 1 toodud juhul esitab isik Sotsiaalkindlustusametile jooksva kalendriaasta 31. detsembriks ka vastava välisriigi ametiasutuse kinnitatud tõendi välisriigist saadava pensioni igakuise netosumma kohta 1. aprillist kuni 30. septembrini.
 
