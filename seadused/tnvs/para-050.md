@@ -1,10 +1,12 @@
 # § 50. Turujärelevalves osalevate asutuste pädevus
 
-(1) Toodetele õigusaktidega kehtestatud nõuete täitmise üle teevad riiklikku järelevalvet turujärelevalveasutused. Turujärelevalveasutused käesoleva seaduse tähenduses on Tarbijakaitse ja Tehnilise Järelevalve Amet, Terviseamet, Transpordiamet, Põllumajandus- ja Toiduamet ning Keskkonnaamet.
+(1) Toodetele õigusaktidega kehtestatud nõuete täitmise üle teevad riiklikku järelevalvet turujärelevalveasutused. Turujärelevalveasutused käesoleva seaduse tähenduses on Tarbijakaitse ja Tehnilise Järelevalve Amet, Terviseamet, Ravimiamet, Transpordiamet, Põllumajandus- ja Toiduamet ning Keskkonnaamet.
 
 (2) [Kehtetu]
 
 (3) Terviseamet teeb riiklikku järelevalvet toodete terviseohutuse nõuete täitmise üle.
+
+(3¹) Ravimiamet teeb riiklikku järelevalvet meditsiiniseadme ohutusnõuete täitmise üle meditsiiniseadme seaduse, Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745, milles käsitletakse meditsiiniseadmeid, millega muudetakse direktiivi 2001/83/EÜ, määrust (EÜ) nr 178/2002 ja määrust (EÜ) nr 1223/2009 ning millega tunnistatakse kehtetuks nõukogu direktiivid 90/385/EMÜ ja 93/42/EMÜ (ELT L 117, 05.05.2017, lk 1–175), ning Euroopa Parlamendi ja nõukogu määruse (EL) 2017/746 in vitro diagnostikameditsiiniseadmete kohta ning millega tunnistatakse kehtetuks direktiiv 98/79/EÜ ja komisjoni otsus 2010/227/EL (ELT L 117, 05.05.2017, lk 176–332) alusel.
 
 (4) Transpordiamet teeb riiklikku järelevalvet nende nõuete täitmise üle, mis on kehtestatud järgmistele toodetele:
 

@@ -4,9 +4,9 @@
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule teostavad riiklikku järelevalvet ka järgmised korrakaitseorganid:
 
-- 1) Ravimiamet käesoleva seaduse 2. peatükis ja §-s 18 sätestatud nõuete järgimise üle ravimi reklaamis;
+- 1) Ravimiamet käesoleva seaduse 2. peatükis ja §-s 18 sätestatud nõuete järgimise üle ravimi reklaamis ning 2. peatükis sätestatud nõuete järgimise üle meditsiiniseadme reklaamis;
 
-- 2) Terviseamet käesoleva seaduse 2. peatükis sätestatud nõuete järgimise üle meditsiiniseadme reklaamis ning 2. peatükis ja §-s 22 sätestatud nõuete järgimise üle tervishoiuteenuse reklaamis;
+- 2) Terviseamet käesoleva seaduse 2. peatükis ja §-s 22 sätestatud nõuete järgimise üle tervishoiuteenuse reklaamis;
 
 - 3) Põllumajandus- ja Toiduamet käesoleva seaduse 2. peatükis ja §-s 26 sätestatud nõuete järgimise üle taimekaitsevahendi reklaamis;
 
