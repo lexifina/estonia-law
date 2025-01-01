@@ -10,7 +10,7 @@
 
 - 4) kohtudirektor;
 
-- 5) Justiitsministeeriumi esindaja;
+- 5) Justiits- ja Digiministeeriumi esindaja;
 
 - 6) Notarite Koja määratud notar.
 

@@ -4,4 +4,4 @@
 
 (2) Nõukoja istungi kutsub kokku Riigikohtu esimees või valdkonna eest vastutav minister. Istungi kokkukutsuja määrab istungi päevakorra. Nõukoja esimees on Riigikohtu esimees.
 
-(3) Nõukoda on otsustusvõimeline, kui kohal on üle poole liikmetest. Nõukoda võtab otsuseid vastu kohalolijate häälteenamusega. Nõukoda kinnitab esimesel istungil kodukorra. Nõukoja tehnilise teenindamise tagab Justiitsministeerium.
+(3) Nõukoda on otsustusvõimeline, kui kohal on üle poole liikmetest. Nõukoda võtab otsuseid vastu kohalolijate häälteenamusega. Nõukoda kinnitab esimesel istungil kodukorra. Nõukoja tehnilise teenindamise tagab Justiits- ja Digiministeerium.

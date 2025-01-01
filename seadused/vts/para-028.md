@@ -1,6 +1,6 @@
 # § 28. Riiklik järelevalve vandetõlgi kutsetegevuse üle
 
-(1) Riiklikku järelevalvet vandetõlgi kutsetegevuse üle teostab Justiitsministeerium.
+(1) Riiklikku järelevalvet vandetõlgi kutsetegevuse üle teostab Justiits- ja Digiministeerium.
 
 (2) Vandetõlk on kohustatud esitama järelevalve teostamiseks vajalikud andmed ja dokumendid.
 

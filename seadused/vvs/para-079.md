@@ -2,7 +2,7 @@
 
 (1) Riigikantseleid juhib riigisekretär, kelle nimetab ametisse ja vabastab ametist peaminister oma korraldusega.
 
-(2) Riigisekretäriks võib olla üksnes juriidilist kõrgharidust omav isik.
+(2) Riigisekretäriks võib olla üksnes kõrgharidusega isik.
 
 (3) Riigisekretär võtab sõnaõigusega osa valitsuse istungitest.
 

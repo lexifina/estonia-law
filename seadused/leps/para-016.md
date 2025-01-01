@@ -2,7 +2,7 @@
 
 (1) Notari avalduse alusel registreerib Notarite Koda notari lepitajana. Andmed lepitajana tegutseda soovivate notarite kohta edastatakse valdkonna eest vastutavale ministrile.
 
-(2) Notarite Koda ja Justiitsministeerium avaldavad andmed notaritest lepitajate kohta oma veebilehel.
+(2) Notarite Koda ja Justiits- ja Digiministeerium avaldavad andmed notaritest lepitajate kohta oma veebilehel.
 
 (3) Notari poolt lepitustegevuse läbiviimise suhtes, sealhulgas selle tegevusega kaasneva varalise vastutuse suhtes, kohaldatakse lisaks käesolevale seadusele notari ametitegevust reguleerivate õigusaktide sätteid.
 

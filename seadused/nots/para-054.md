@@ -4,7 +4,7 @@
 
 (2) Atesteerimisel kontrollitakse notari teadmiste ja kutseoskuste vastavust ametikohale. Atesteerimine toimub eksami vormis, mille sisu ja toimumise kava kinnitab valdkonna eest vastutav minister.
 
-(3) Atesteerimise viib läbi atesteerimiskomisjon (edaspidi komisjon). Komisjoni kuuluvad kaks Justiitsministeeriumi ametnikku valdkonna eest vastutava ministri määramisel, kaks Notarite Koja poolt nimetatud notarit, kaks Riigikohtu esimehe poolt nimetatud kohtunikku ja kaks akadeemilise õigusteadusliku kõrgharidusega isikut valdkonna eest vastutava ministri määramisel. Komisjoni töökorra ja koosseisu kinnitab valdkonna eest vastutav minister.
+(3) Atesteerimise viib läbi atesteerimiskomisjon (edaspidi komisjon). Komisjoni kuuluvad kaks Justiits- ja Digiministeeriumi ametnikku valdkonna eest vastutava ministri määramisel, kaks Notarite Koja poolt nimetatud notarit, kaks Riigikohtu esimehe poolt nimetatud kohtunikku ja kaks akadeemilise õigusteadusliku kõrgharidusega isikut valdkonna eest vastutava ministri määramisel. Komisjoni töökorra ja koosseisu kinnitab valdkonna eest vastutav minister.
 
 (4) Komisjoni otsusega loetakse notar ametikohale vastavaks või mittevastavaks.
 

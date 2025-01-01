@@ -8,7 +8,7 @@
 
 (3¹) [Kehtetu]
 
-(3²) Kui riigieelarve ei ole eelarveaasta alguseks vastu võetud, eraldab Justiitsministeerium kuni riigieelarve vastuvõtmiseni iga kuu advokatuurile riigi õigusabi tasu ja kulude katmiseks ühe kaheteistkümnendiku eelmise aasta eelarve asjaomasest kulust.
+(3²) Kui riigieelarve ei ole eelarveaasta alguseks vastu võetud, eraldab Justiits- ja Digiministeerium kuni riigieelarve vastuvõtmiseni iga kuu advokatuurile riigi õigusabi tasu ja kulude katmiseks ühe kaheteistkümnendiku eelmise aasta eelarve asjaomasest kulust.
 
 (3³) Riigi õigusabi tasu suuruse ja kulude hüvitamise kindlaksmääramiseks dokumentide esitamise korra e-toimiku kaudu kehtestab valdkonna eest vastutav minister määrusega.
 

@@ -2,7 +2,7 @@
 
 (1) Aukohtu otsuse peale võib huvitatud isik esitada kaebuse halduskohtule.
 
-(2) Justiitsministeerium võib esitada aukohtu otsuse peale halduskohtule protesti, kui distsiplinaarsüüteoasi on seotud:
+(2) Justiits- ja Digiministeerium võib esitada aukohtu otsuse peale halduskohtule protesti, kui distsiplinaarsüüteoasi on seotud:
 
 - 1) riigi õigusabi osutamisega või selle korraldamisega;
 
@@ -10,6 +10,6 @@
 
 - 3) patendivolinikuna tegutsemisega.
 
-(3) Aukohus edastab aukohtu otsused, mille peale on Justiitsministeeriumil õigus esitada käesoleva paragrahvi lõike 2 kohaselt protest, viivitamata Justiitsministeeriumile. Justiitsministeeriumil on õigus nõuda nimetatud aukohtumenetluse asjades tutvumiseks ka muid aukohtumenetluse dokumente.
+(3) Aukohus edastab aukohtu otsused, mille peale on Justiits- ja Digiministeeriumil õigus esitada käesoleva paragrahvi lõike 2 kohaselt protest, viivitamata Justiits- ja Digiministeeriumile. Justiits- ja Digiministeeriumil on õigus nõuda nimetatud aukohtumenetluse asjades tutvumiseks ka muid aukohtumenetluse dokumente.
 
-(4) Justiitsministeerium võib esitada aukohtu otsuse peale halduskohtule protesti 30 päeva jooksul aukohtu otsuse kättesaamisest arvates.
+(4) Justiits- ja Digiministeerium võib esitada aukohtu otsuse peale halduskohtule protesti 30 päeva jooksul aukohtu otsuse kättesaamisest arvates.

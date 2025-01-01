@@ -4,7 +4,7 @@
 
 (2) Karistusseadustiku § 157¹ lõigetes 1 ja 3 ettenähtud väärtegude kohtuväline menetleja on Andmekaitse Inspektsioon.
 
-(3) Karistusseadustiku § 218 lõigetes 1 ja 2, §-s 275 ning § 325 lõikes 1 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet, Justiitsministeerium ja vangla.
+(3) Karistusseadustiku § 218 lõigetes 1 ja 2, §-s 275 ning § 325 lõikes 1 ettenähtud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet, Justiits- ja Digiministeerium ja vangla.
 
 (4) Karistusseadustiku §-s 225¹ ettenähtud väärtegude kohtuväline menetleja on Tarbijakaitse ja Tehnilise Järelevalve Amet.
 

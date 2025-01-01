@@ -2,7 +2,7 @@
 
 (1) Kriminaalhooldusabilisena võib tegutseda isik, kelle kriminaalhooldusosakonna juhataja on kandnud kriminaalhooldusabiliste nimekirja.
 
-(2) Osakonna kriminaalhooldusabiliste nimekirja peab kriminaalhooldusosakonna juhataja, üleriigilist kriminaalhooldusabiliste nimekirja peab Justiitsministeerium.
+(2) Osakonna kriminaalhooldusabiliste nimekirja peab kriminaalhooldusosakonna juhataja, üleriigilist kriminaalhooldusabiliste nimekirja peab Justiits- ja Digiministeerium.
 
 (3) Kriminaalhooldusabiliste nimekirja märgitakse kriminaalhooldusabilise ees- ja perekonnanimi, elukoht, telefon ja töökoht. Kui kriminaalhooldusabiline eelistab tegelemist kindla isikute rühmaga, tehakse selle kohta nimekirja märge.
 

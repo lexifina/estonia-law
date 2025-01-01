@@ -6,7 +6,7 @@
 
 (2¹) Pärimisregister on elektrooniline andmekogu, mille eesmärk on aidata kaasa pärimismenetluse korrektsele läbiviimisele ning pärija ja pärandaja õiguste kaitse tagamisele, võimaldada dokumentide ja andmete elektroonilist säilimist, edastamist ning avalikkuse informeerimist.
 
-(2²) Pärimisregistri vastutav töötleja on Justiitsministeerium ning volitatud töötlejad on notarid, erikutsega konsulaarametnikud ja kohtud.
+(2²) Pärimisregistri vastutav töötleja on Justiits- ja Digiministeerium ning volitatud töötlejad on notarid, erikutsega konsulaarametnikud ja kohtud.
 
 (3) Valdkonna eest vastutav minister kehtestab määrusega pärimisregistri pidamise, pärimisregistrisse kannete tegemise ja pärimisregistrist teabe väljastamise korra.
 

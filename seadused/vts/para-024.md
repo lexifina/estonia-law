@@ -22,4 +22,4 @@
 
 - 4) kui ilmnevad muud asjaolud, mis teevad võimatuks vandetõlgina töötamise.
 
-(3) Isik, kellelt on ära võetud vandetõlgi kutse, on kohustatud Justiitsministeeriumile viivitamata üle andma vandetõlgi kutsetunnistuse.
+(3) Isik, kellelt on ära võetud vandetõlgi kutse, on kohustatud Justiits- ja Digiministeeriumile viivitamata üle andma vandetõlgi kutsetunnistuse.

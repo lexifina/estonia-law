@@ -10,7 +10,7 @@
 
 (3) Terviktekstid koostab ja esitab avaldamiseks:
 
-- 1) Justiitsministeerium – seadused, Vabariigi Presidendi seadlused, Riigikogu otsused, Vabariigi Valitsuse määrused ja korraldused ning ministrite määrused;
+- 1) Justiits- ja Digiministeerium – seadused, Vabariigi Presidendi seadlused, Riigikogu otsused, Vabariigi Valitsuse määrused ja korraldused ning ministrite määrused;
 
 - 2) [Kehtetu]
 

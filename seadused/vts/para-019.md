@@ -20,7 +20,7 @@
 
 - 5) asjakohasel tõlkesuunal vandetõlgi kutse saanud isiku;
 
-- 6) Justiitsministeeriumi ametniku.
+- 6) Justiits- ja Digiministeeriumi ametniku.
 
 (3) Valdkonna eest vastutav minister nimetab käesoleva paragrahvi lõikes 2 nimetatud isikute hulgast eksamikomisjoni liikmed ja komisjoni esimehe iga kord enne eksami toimumist.
 

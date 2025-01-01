@@ -1,6 +1,6 @@
 # § 39. Kohtuhaldus
 
-(1) Esimese ja teise astme kohtuasutusi hallatakse kohtute haldamise nõukoja ja Justiitsministeeriumi koostöös. Kohtud täidavad kohtuhaldusülesandeid, kui see tuleneb seadusest.
+(1) Esimese ja teise astme kohtuasutusi hallatakse kohtute haldamise nõukoja ja Justiits- ja Digiministeeriumi koostöös. Kohtud täidavad kohtuhaldusülesandeid, kui see tuleneb seadusest.
 
 (2) Valdkonna eest vastutav minister võib oma pädevusse kuuluva kohtuhaldusülesande anda üle kohtule.
 

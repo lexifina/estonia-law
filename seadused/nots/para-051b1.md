@@ -4,7 +4,7 @@
 
 (2) Eksamikomisjon koosneb viiest liikmest, kellest vähemalt kolm on notarid. Eksamikomisjoni notaritest liikmed valitakse Notarite Koja koosolekul. Notarite Koja eestseisus võib nimetada eksamikomisjoni liikmeks isiku, kes ei ole Notarite Koja liige.
 
-(3) Valdkonna eest vastutav minister võib nimetada eksamikomisjoni liikmeks Justiitsministeeriumi esindaja.
+(3) Valdkonna eest vastutav minister võib nimetada eksamikomisjoni liikmeks Justiits- ja Digiministeeriumi esindaja.
 
 (4) Eksamikomisjoni liikme äraolekul asendab teda eksamikomisjoni töös asendusliige. Eksamikomisjoni notaritest asendusliikmed valitakse Notarite Koja koosolekul.
 

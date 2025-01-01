@@ -4,4 +4,4 @@
 
 (2) Käesoleva seadusega teoste ja teose esitajate, fonogrammitootjate ning televisiooni- ja raadioteenuse osutajate poolt loodud resultaatide kasutamisele kehtestatud nõuded ei laiene juhtumitele, mil nende kasutamine leidis aset enne 1992. aasta 12. detsembrit.
 
-(3) Teoste osas, mille autoriõiguse kehtivuse tähtaeg on lõppenud, kaitseb teose autorsust, autori nime ning autori au ja väärikust Justiitsministeerium (§ 44 1. lõige). Seda sätet kohaldatakse ka teoste esitajate suhtes (§ 74 4. lõige).
+(3) Teoste osas, mille autoriõiguse kehtivuse tähtaeg on lõppenud, kaitseb teose autorsust, autori nime ning autori au ja väärikust Justiits- ja Digiministeerium (§ 44 1. lõige). Seda sätet kohaldatakse ka teoste esitajate suhtes (§ 74 4. lõige).

@@ -1,8 +1,8 @@
 # § 5. Haldusjärelevalve ametipidamise üle
 
-(1) Haldusjärelevalvet notari ametipidamise üle teostavad Justiitsministeerium ja Notarite Koda.
+(1) Haldusjärelevalvet notari ametipidamise üle teostavad Justiits- ja Digiministeerium ja Notarite Koda.
 
-(2) Justiitsministeerium võib haldusjärelevalve rahapesu ja terrorismi rahastamise tõkestamise seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle, aga ka haldusjärelevalve muudes üksikküsimustes delegeerida Notarite Kojale. Justiitsministeerium võib delegeeritud haldusjärelevalve valdkonnas anda juhendeid haldusjärelevalve teostamiseks ning muuta neis valdkondades Notarite Koja poolt vastu võetud otsuseid.
+(2) Justiits- ja Digiministeerium võib haldusjärelevalve rahapesu ja terrorismi rahastamise tõkestamise seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle, aga ka haldusjärelevalve muudes üksikküsimustes delegeerida Notarite Kojale. Justiits- ja Digiministeerium võib delegeeritud haldusjärelevalve valdkonnas anda juhendeid haldusjärelevalve teostamiseks ning muuta neis valdkondades Notarite Koja poolt vastu võetud otsuseid.
 
 (3) Haldusjärelevalve eesmärgiks on kontrollida notari nõuetekohast ametipidamist, sealhulgas notaribüroo töökorraldust, ametitegevuse raamatute pidamist, dokumentide säilitamist, elektroonilist isikuandmete töötlust notaribüroos ning ettenähtud ühendust arvutivõrgu kaudu registritega, käesoleva seaduse §-s 35 nimetatud ametitoimingute täitmist, osalejate esindamist käesoleva seaduse § 30 lõike 2 alusel ning nõutava ametikindlustuse olemasolu. Haldusjärelevalve ei laiene ametitoimingute sisule.
 

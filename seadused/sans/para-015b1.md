@@ -34,4 +34,4 @@
 
 (6) Saneerimisnõustaja kutse taotleja usaldusväärsuse kontrollimisele kohaldatakse kohtute seaduse § 117¹.
 
-(7) Saneerimisnõustajana võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Justiitsministeerium. Välisriigi kutsekvalifikatsiooni omandanud isik lisatakse saneerimisnõustajate nimekirja tema avalduse alusel kümne päeva jooksul avalduse esitamisest.
+(7) Saneerimisnõustajana võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Justiits- ja Digiministeerium. Välisriigi kutsekvalifikatsiooni omandanud isik lisatakse saneerimisnõustajate nimekirja tema avalduse alusel kümne päeva jooksul avalduse esitamisest.

@@ -1,6 +1,6 @@
 # § 25. Üleriigilise planeeringu ülevaatamise kohustus
 
-(1) Regionaal- ja Põllumajandusministeerium vaatab üleriigilise planeeringu koos maakonnaplaneeringutega üle vähemalt iga viie aasta tagant ja esitab Vabariigi Valitsusele kokkuvõtte ülevaatamise tulemustest kuue kuu jooksul ülevaatamisest arvates.
+(1) Majandus- ja Kommunikatsiooniministeerium vaatab üleriigilise planeeringu koos maakonnaplaneeringutega üle vähemalt iga viie aasta tagant ja esitab Vabariigi Valitsusele kokkuvõtte ülevaatamise tulemustest kuue kuu jooksul ülevaatamisest arvates.
 
 (2) Üleriigilise planeeringu ülevaatamisega selgitatakse välja:
 

@@ -12,7 +12,7 @@
 
 (6) Riigi eriplaneeringu koostamisel on kohustuslik keskkonnamõju strateegiline hindamine.
 
-(7) Riigi eriplaneeringu koostamise korraldaja on Regionaal- ja Põllumajandusministeerium. Vabariigi Valitsus võib vajaduse korral riigikaitse ja julgeoleku valdkonda puudutavates küsimustes otsustada, et riigi eriplaneeringu koostamise korraldaja on selle valdkonna valitsusasutus.
+(7) Riigi eriplaneeringu koostamise korraldaja on Majandus- ja Kommunikatsiooniministeerium. Vabariigi Valitsus võib vajaduse korral riigikaitse ja julgeoleku valdkonda puudutavates küsimustes otsustada, et riigi eriplaneeringu koostamise korraldaja on selle valdkonna valitsusasutus.
 
 (8) [Kehtetu]
 

@@ -4,6 +4,6 @@
 
 (2) [Kehtetu]
 
-(3) Kui Siseministeerium peab vajalikuks, et Justiitsministeerium teostaks haldusjärelevalvet notari perekonnaseisutoimingute tegemise seaduslikkuse üle, pöördub ta haldusjärelevalve teostamise taotlusega Justiitsministeeriumi poole.
+(3) Kui Siseministeerium peab vajalikuks, et Justiits- ja Digiministeerium teostaks haldusjärelevalvet notari perekonnaseisutoimingute tegemise seaduslikkuse üle, pöördub ta haldusjärelevalve teostamise taotlusega Justiits- ja Digiministeeriumi poole.
 
 (4) [Kehtetu]

@@ -2,7 +2,7 @@
 
 (1) Kui orbteoseks tunnistatud teose või fonogrammi staatus on osaliselt või täielikult tühistatud, on õiguste omajal õigus saada tasu teose või fonogrammi kasutamise eest.
 
-(2) Autorile või fonogrammitootjale väljamakstava tasu suuruse määramiseks kinnitatakse kolmeaastaseks perioodiks komisjon, kuhu kuuluvad autoreid, esitajaid, fonogrammitootjaid ja audiovisuaalsete teoste produtsente esindavate organisatsioonide, Kultuuriministeeriumi ning Justiitsministeeriumi esindajad.
+(2) Autorile või fonogrammitootjale väljamakstava tasu suuruse määramiseks kinnitatakse kolmeaastaseks perioodiks komisjon, kuhu kuuluvad autoreid, esitajaid, fonogrammitootjaid ja audiovisuaalsete teoste produtsente esindavate organisatsioonide, Kultuuriministeeriumi ning Justiits- ja Digiministeeriumi esindajad.
 
 (3) Komisjon kinnitatakse valdkonna eest vastutava ministri käskkirjaga, kelle juhitava ministeeriumi ülesandeks põhimääruse kohaselt on tasu maksmine orbteoseks tunnistatud teose või fonogrammi kasutamise eest.
 

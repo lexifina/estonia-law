@@ -1,6 +1,6 @@
 # § 13. Ametlikud Teadaanded
 
-(1) Ametlikud Teadaanded on Eesti Vabariigi ametlik võrguväljaanne ja andmekogu, mille väljaandja on Justiitsministeerium.
+(1) Ametlikud Teadaanded on Eesti Vabariigi ametlik võrguväljaanne ja andmekogu, mille väljaandja on Justiits- ja Digiministeerium.
 
 (2) Ametlikes Teadaannetes avaldatakse teated, kutsed ja kuulutused (edaspidi teadaanne), mille avaldamise kohustus tuleneb seadusest või Vabariigi Valitsuse või ministri määrusest ja mille avaldamist muus väljaandes ei ole ette nähtud.
 

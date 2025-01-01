@@ -40,7 +40,7 @@
 
 (8) Tasu jaotatakse autorite, teoste esitajate, fonogrammitootjate ja filmi esmasalvestuse tootjate vahel, lähtudes teoste ja fonogrammide kasutamisest ning muudest käesoleva seadusega ettenähtud tingimustest.
 
-(9) Tasu jagatakse jaotuskava alusel, mille väljatöötamiseks kinnitab valdkonna eest vastutav minister igal aastal komisjoni, kuhu proportsionaalselt kuuluvad autoreid, esitajaid, fonogrammitootjaid ja filmi esmasalvestuse tootjaid esindavad kollektiivse esindamise organisatsioonid ning üks Justiitsministeeriumi esindaja.
+(9) Tasu jagatakse jaotuskava alusel, mille väljatöötamiseks kinnitab valdkonna eest vastutav minister igal aastal komisjoni, kuhu proportsionaalselt kuuluvad autoreid, esitajaid, fonogrammitootjaid ja filmi esmasalvestuse tootjaid esindavad kollektiivse esindamise organisatsioonid ning üks Justiits-ja Digiministeeriumi esindaja.
 
 (10) Tasu võib maksta ka organisatsioonidele muusika- ja filmikultuuri arendamiseks ning koolitus- ja teadusprogrammide finantseerimiseks või kasutamiseks muudel analoogsetel eesmärkidel, kuid mitte üle kümne protsendi jaotamisele kuuluvast tasust.
 
@@ -48,7 +48,7 @@
 
 (12) Tasu koguma võib valdkonna eest vastutav minister volitada kollektiivse esindamise organisatsiooni. Valdkonna eest vastutav minister võib tasu koguma volitada ka muu eraõigusliku juriidilise isiku, valitsusasutuse või valitsusasutuse hallatava riigiasutuse juhul, kui ükski kollektiivse esindamise organisatsioon ei ole võimeline või ei nõustu tasu koguma.
 
-(12¹) Tasu kogujal on õigus kogutud tasust maha arvata tasu kogumise ja maksmisega seotud põhjendatud kulutused. Tasu koguja esitab Justiitsministeeriumile tasu kogumise, maksmise ning tehtud mahaarvestuste kohta kirjalikus vormis aruande iga aasta 31. jaanuariks.
+(12¹) Tasu kogujal on õigus kogutud tasust maha arvata tasu kogumise ja maksmisega seotud põhjendatud kulutused. Tasu koguja esitab Justiits- ja Digiministeeriumile tasu kogumise, maksmise ning tehtud mahaarvestuste kohta kirjalikus vormis aruande iga aasta 31. jaanuariks.
 
 (13) Tasu kogujaks määratud isikul on õigus saada tolli- ja statistikaorganisatsioonidelt, tootja- ja impordiorganisatsioonidelt ning müüjatelt vajalikke andmeid. Esitatud andmed on konfidentsiaalsed ning tasu kogujal on õigus neid kasutada või avaldada ainult seoses tasu kogumisega.
 
@@ -56,4 +56,4 @@
 
 (15) Kui käesoleva paragrahvi 1. lõikes nimetatud isik viivitab tasu maksmisega, on ta kohustatud tasuma võlgnetavalt tasult tasu kogujale viivist võlaõigusseaduse § 113 1. lõike teises lauses sätestatud määras arvates tasu maksmise kohustuse sissenõutavaks muutumisest kuni selle kohase täitmiseni, kuid mitte rohkem kui 50 protsenti võlgnetavast tasust. Kui käesoleva paragrahvi 1. lõikes nimetatud isik ei esita tasu kogujale tema poolt toodetud või Eestisse toodud salvestusseadmete ja -kandjate kohta andmeid, mis on vajalikud tasu suuruse kindlaksmääramiseks, arvestatakse maksmata tasult viivist arvates sellele päevale järgnevast päevast, millal vastavad andmed oleks tulnud esitada.
 
-(16) Tasu koguja käesolevas paragrahvis sätestatud kohustuste täitmise üle teostab haldusjärelevalvet Justiitsministeerium.
+(16) Tasu koguja käesolevas paragrahvis sätestatud kohustuste täitmise üle teostab haldusjärelevalvet Justiits- ja Digiministeerium.

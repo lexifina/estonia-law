@@ -38,4 +38,4 @@
 
 - 2) edastab deklaratsiooni kontrollimise materjalid prokuratuurile või kohtuvälisele menetlejale, kui ametiisiku deklaratsiooni kontrollimise tulemusel on tekkinud süüteokahtlus.
 
-(8) Käesoleva paragrahvi lõigetes 1–5 nimetatud kontrolli teostajal on õigus saada registri pidajalt andmeid tema kontrollitavate deklaratsioonide esitamise ja nende kontrollimise kohta. Justiitsministeeriumil on õigus saada registri pidajalt deklaratsioonide esitamise ja kontrollimise kohta andmeid käesoleva seaduse §-s 8 nimetatud ülesande täitmiseks.
+(8) Käesoleva paragrahvi lõigetes 1–5 nimetatud kontrolli teostajal on õigus saada registri pidajalt andmeid tema kontrollitavate deklaratsioonide esitamise ja nende kontrollimise kohta. Justiits- ja Digiministeeriumil on õigus saada registri pidajalt deklaratsioonide esitamise ja kontrollimise kohta andmeid käesoleva seaduse §-s 8 nimetatud ülesande täitmiseks.
