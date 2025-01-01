@@ -20,4 +20,4 @@
 
 (5) Käesoleva paragrahvi lõikes 1 sätestatud kriteeriumide täpsema sisu, kriteeriumidele vastavuse hindajad ning hindamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Meditsiiniseadmete loetelu muutmise ettepaneku tegemise võib algatada meditsiiniseadme tootja või tema volitatud esindaja, astudes läbirääkimistesse Tervisekassaga. Meditsiiniseadmete loetelu muutmise ettepaneku tegemise võib algatada Terviseamet või Tervisekassa, astudes tootja või tema volitatud esindajaga läbirääkimistesse. Taotluse esitaja peab teatavaks tegema kõik talle teada olevad läbirääkimistel tähtsust omavad asjaolud.
+(6) Meditsiiniseadmete loetelu muutmise ettepaneku tegemise võib algatada meditsiiniseadme tootja või tema volitatud esindaja, astudes läbirääkimistesse Tervisekassaga. Meditsiiniseadmete loetelu muutmise ettepaneku tegemise võib algatada Ravimiamet või Tervisekassa, astudes tootja või tema volitatud esindajaga läbirääkimistesse. Taotluse esitaja peab teatavaks tegema kõik talle teada olevad läbirääkimistel tähtsust omavad asjaolud.

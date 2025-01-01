@@ -40,6 +40,8 @@
 
 (5²) [Kehtetu]
 
+(5³) Terviseameti poolt riiklikku või haldusjärelevalvet tegeval isikul on juurdepääs tervise infosüsteemis olevatele isikuandmetele seaduses sätestatud järelevalvemenetluse läbiviimiseks.
+
 (6) Muudel isikutel on juurdepääs tervise infosüsteemis olevatele isikuandmetele, kui see õigus tuleneb seadusest.
 
 (7) Lisaks käesoleva paragrahvi lõikes 6 sätestatule väljastatakse isikuandmeid üksnes andmesubjekti enda nõusolekul, ilma andmesubjekti nõusolekuta teadus- ja ajaloouuringu ning riikliku statistika vajadusteks või süüteo- või kohtumenetluses tõe väljaselgitamiseks, Terviseametile ja Andmekaitse Inspektsioonile nende ülesannete täitmise tagamiseks, Kaitseministeeriumile kaitseväeteenistuse seaduses ja Kaitseliidu seaduses sätestatud terviseseisundi hindamise üle järelevalve tegemiseks ning muul juhul, kui tervise infosüsteemist andmete väljastamine või edastamine on seaduses sätestatud.

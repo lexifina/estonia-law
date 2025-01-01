@@ -2,7 +2,7 @@
 
 (1) [Kehtetu]
 
-(1¹) Tegevusloa annab Tarbijakaitse ja Tehnilise Järelevalve Amet. Meditsiiniseadmete valdkonnas annab tegevusloa Terviseamet.
+(1¹) Tegevusloa annab Tarbijakaitse ja Tehnilise Järelevalve Amet. Meditsiiniseadmete valdkonnas annab tegevusloa Ravimiamet.
 
 (1²) Tegevusloa andmisse võib kaasata vastavas valdkonnas turujärelevalvet tegeva asutuse.
 
