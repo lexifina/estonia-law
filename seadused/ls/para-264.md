@@ -64,6 +64,10 @@
 
 (16) Mootorsõiduki või selle haagise registrikande peatamist kohaldatakse ka liiklusregistris registreeritud sõiduki suhtes, mille tehnonõuetele vastavuse kehtivusest on möödunud kaks aastat ja enne 2014. aasta 1. oktoobrit sõlmitud liikluskindlustuse lepingu järgi ei ole viimase kahe aasta jooksul poliisi väljastatud.
 
+(16¹) Käesoleva seaduse § 77 lõikes 6¹ nimetatud alusel saab mootorsõiduki registrist kustutamist taotleda kuni 2026. aasta 31. detsembrini juhul, kui sõiduki registrikanne on peatatud.
+
+(16²) Kui mootorsõiduki registrikanne on 2026. aasta 1. juuli seisuga olnud peatatud kauem kui seitse aastat, loetakse sõiduk käesoleva seaduse § 77 lõike 6¹ tähenduses kadunud sõidukiks ja 2026. aasta 1. novembril kustutab Transpordiamet selle registrist.
+
 (17) Alates 2015. aasta 1. aprillist võib mootorsõidukijuhi ja mootorsõiduki juhtimisõiguse taotleja esitada Transpordiametile § 102 lõikes 4 nimetatud paberil tervisetõendi ainult juhul, kui objektiivsetel põhjustel ei olnud tervisetõendit võimalik koostada või väljastada elektrooniliselt tervise infosüsteemi vahendusel.
 
 (18) A-kategooria mootorsõiduki juhtimisõigusega isik võib 2016. aasta 1. jaanuarini juhtida B1-kategooria autot.
@@ -85,3 +89,5 @@
 (25) Kuni 2018. aasta 1. juunini kehtinud autoveoseaduse alusel Majandus- ja Kommunikatsiooniministeeriumi tunnustatud alarmsõidukijuhi koolitaja teatamiskohustus loetakse käesoleva seaduse jõustumisel täidetuks.
 
 (26) Enne 2024. aasta 1. juulit automaatse liiklusjärelevalve süsteemi andmekogusse kantud andmeid töödeldakse edasi politsei andmekogus.
+
+(27) Kui ajavahemikul 2025. aasta 1. jaanuarist kuni 30. juunini tekib käesoleva seaduse § 190²⁷ alusel õigus taotleda registreerimistasu tagastamist, saab taotlust esitada alates 2025. aasta 1. juulist.
