@@ -1,6 +1,6 @@
 # § 39⁴. Hüpoteegipidaja õigused ja kohustused
 
-(1) Maareformi käigus Eesti Vabariigi kasuks seatava hüpoteegi puhul täidab hüpoteegipidaja ülesandeid Maa-amet.
+(1) Maareformi käigus Eesti Vabariigi kasuks seatava hüpoteegi puhul täidab hüpoteegipidaja ülesandeid Maa- ja Ruumiamet.
 
 (2) Hüpoteegiga koormatud kinnisasja jagamisel moodustatava kinnisasja hüpoteegi alt vabastamiseks määratakse järelmaksunõuet hüpoteegiga tagama jääva kinnisasja harilik väärtus. Hüpoteegipidaja võib lubada kinnisasja jagamist ilma hindamiseta, kui jagamine toimub avalikes huvides või sellega ei kahjustata riigi huve. Hüpoteegipidaja nõusolekul võib jagamisel moodustatava kinnisasja hüpoteegi alt vabastada ja jätta hüpoteegi koormama vaid kinnisasja, mille väärtus katab hüpoteegiga tagatud nõude summa 1,2 korda.
 

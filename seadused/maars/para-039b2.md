@@ -20,4 +20,4 @@
 
 (5) Käesoleva paragrahvi 1. lõikes nimetatud hüpoteegi seadmisel ei või kokku leppida, et seatava hüpoteegi suhtes ei kehti asjaõigusseaduse § 332 1. lõikes sätestatud nõue.
 
-(6) Hüpoteegi seadmise lepingu sõlmimise, hüpoteegi ülekandmise, muutmise ja loovutamise ning kinnisasja hüpoteegi alt vabastamisega seotud kulud, sealhulgas notari tasu ja riigilõivu, tasub hüpoteegiga koormatud kinnisasja omanik, välja arvatud juhul, kui piiratud asjaõigus lõpetatakse ja kustutatakse Maa-ameti kinnistamisavalduse alusel vastavalt käesoleva seaduse § 39⁵ lõikele 1.
+(6) Hüpoteegi seadmise lepingu sõlmimise, hüpoteegi ülekandmise, muutmise ja loovutamise ning kinnisasja hüpoteegi alt vabastamisega seotud kulud, sealhulgas notari tasu ja riigilõivu, tasub hüpoteegiga koormatud kinnisasja omanik, välja arvatud juhul, kui piiratud asjaõigus lõpetatakse ja kustutatakse Maa- ja Ruumiameti kinnistamisavalduse alusel vastavalt käesoleva seaduse § 39⁵ lõikele 1.

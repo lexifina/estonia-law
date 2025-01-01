@@ -1,8 +1,8 @@
 # § 31³. Kinnisasjaga liitmiseks sobiva maa omandamine
 
-(1) Kinnisasjaga liitmiseks sobiva maa omandamise menetlus algab piirneva kinnisasja omaniku taotluse esitamisega või menetluse algatamisega valla- või linnavalitsuse või Maa-ameti poolt. Maa liidetakse kinnisasjale juurdelõike tegemisega piiri muutmise teel maakorraldusseaduses sätestatud alustel, arvestades käesolevas paragrahvis sätestatud erisusi.
+(1) Kinnisasjaga liitmiseks sobiva maa omandamise menetlus algab piirneva kinnisasja omaniku taotluse esitamisega või menetluse algatamisega valla- või linnavalitsuse või Maa- ja Ruumiameti poolt. Maa liidetakse kinnisasjale juurdelõike tegemisega piiri muutmise teel maakorraldusseaduses sätestatud alustel, arvestades käesolevas paragrahvis sätestatud erisusi.
 
-(2) Valla- või linnavalitsus või Maa-amet teeb kinnisasjaga liitmiseks sobiva maa omandisse andmise eeltoimingud, mille käigus selgitab välja kinnisasjaga liitmiseks sobiva maa ning koostab maaüksuse asendiplaani, kandes maa piirid katastrikaardi väljatrükile, millelt nähtuvad selgelt piirnevate kinnisasjade piirid ja katastritunnused. Valla- või linnavalitsus selgitab välja, kas kinnisasjaga liitmiseks sobiva maa kohta on esitatud maa tagastamise või ostueesõigusega erastamise avaldusi või on algatatud maa riigi omandisse jätmise menetlus või kas piirneva kinnisasja riigivara valitseja on huvitatud nimetatud maa riigi omandisse jätmisest või kas on otstarbekas maa liita piirneva munitsipaalomandis oleva kinnisasjaga.
+(2) Valla- või linnavalitsus või Maa- ja Ruumiamet teeb kinnisasjaga liitmiseks sobiva maa omandisse andmise eeltoimingud, mille käigus selgitab välja kinnisasjaga liitmiseks sobiva maa ning koostab maaüksuse asendiplaani, kandes maa piirid katastrikaardi väljatrükile, millelt nähtuvad selgelt piirnevate kinnisasjade piirid ja katastritunnused. Valla- või linnavalitsus selgitab välja, kas kinnisasjaga liitmiseks sobiva maa kohta on esitatud maa tagastamise või ostueesõigusega erastamise avaldusi või on algatatud maa riigi omandisse jätmise menetlus või kas piirneva kinnisasja riigivara valitseja on huvitatud nimetatud maa riigi omandisse jätmisest või kas on otstarbekas maa liita piirneva munitsipaalomandis oleva kinnisasjaga.
 
 (3) [Kehtetu]
 
@@ -18,7 +18,7 @@
 
 (8) Maakorralduse tulemusel tekkiva katastriüksuse sihtotstarbeks määratakse selle kinnisasja sihtotstarve, millega juurdelõige liidetakse. Kui juurdelõikena liidetava maa tegelik kasutus sellest erineb, võib katastriüksusele määrata mitu sihtotstarvet. Sihtotstarbe määramise otsuses märgitakse ka liidetava osa sihtotstarve.
 
-(9) Omandatava maa eest tasutakse Maa-ametile hüvitis, mille määramisel võetakse aluseks maa korraliste hindamiste tulemuste alusel määratud madalaim maa maksustamishind. Metsamaa omandamisel lisatakse hüvitisele kasvava metsa maksumus, mis määratakse samadel alustel nagu maa ostueesõigusega erastamisel.
+(9) Omandatava maa eest tasutakse Maa- ja Ruumiametile hüvitis, mille määramisel võetakse aluseks maa korraliste hindamiste tulemuste alusel määratud madalaim maa maksustamishind. Metsamaa omandamisel lisatakse hüvitisele kasvava metsa maksumus, mis määratakse samadel alustel nagu maa ostueesõigusega erastamisel.
 
 (9¹) Omandatava maa eest hüvitise tasumisel saab kasutada järelmaksu vastavalt käesoleva seaduse § 22³ 7. ja 8. lõikele. Järelmaksu tasumise tagamiseks koormatakse hüpoteegiga kinnisasi, millega juurdelõige liidetakse. Hüpoteegi seadmisele, väljaostuvõla tasumisele ja hüpoteegi haldamisele kohaldatakse käesoleva seaduse VIII². osas sätestatut.
 

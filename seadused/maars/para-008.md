@@ -6,4 +6,4 @@
 
 (3) Talumaast võib eraldada maad kuni 2 ha, mida ehitise omanikul on vastavalt käesolevale seadusele õigus ostueesõigusega erastada, kui selle maa erastamine ei ole teisiti võimalik või kui taluperemees ja ehitise omanik ei lepi kokku teisiti.
 
-(4) Kui Eesti NSV taluseaduse alusel seaduslikus korras põliseks kasutamiseks antud maa sihtotstarbelist kasutamist ei ole alustatud enne 1996. aasta 1. aprilli, otsustab maakasutusõiguse lõpetamise Maa-ameti peadirektor.
+(4) Kui Eesti NSV taluseaduse alusel seaduslikus korras põliseks kasutamiseks antud maa sihtotstarbelist kasutamist ei ole alustatud enne 1996. aasta 1. aprilli, otsustab maakasutusõiguse lõpetamise Maa- ja Ruumiameti peadirektor.

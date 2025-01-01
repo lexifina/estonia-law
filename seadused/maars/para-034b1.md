@@ -2,7 +2,7 @@
 
 (1) Kasutusvalduse võib seada isiku kasuks, kellele anti maa kasutada Eesti NSV taluseaduse alusel ning kes kasutab seda maad kasutusvalduse taotlemise ajal ega soovi maad omandada.
 
-(2) Põllumajandusliku tootmisega tegeleva, käesoleva seaduse § 23³ alusel maa kasutusvaldusesse saamise õiguse omandanud isiku kasuks seatakse põllumajandusmaale kasutusvaldus kuni 15 aastaks. Kasutusvalduse pikendamiseks veel kuni 15 aastaks esitab kasutusvaldaja kirjaliku taotluse Maa-ametile hiljemalt kolm kuud enne kasutusvalduse lõppemist. Lepingut ei pikendata, kui kasutusvaldusesse antud maa on vajalik riigivõimu teostamiseks, kohalikule omavalitsusele tema ülesannete täitmiseks või muul avalikul eesmärgil.
+(2) Põllumajandusliku tootmisega tegeleva, käesoleva seaduse § 23³ alusel maa kasutusvaldusesse saamise õiguse omandanud isiku kasuks seatakse põllumajandusmaale kasutusvaldus kuni 15 aastaks. Kasutusvalduse pikendamiseks veel kuni 15 aastaks esitab kasutusvaldaja kirjaliku taotluse Maa- ja Ruumiametile hiljemalt kolm kuud enne kasutusvalduse lõppemist. Lepingut ei pikendata, kui kasutusvaldusesse antud maa on vajalik riigivõimu teostamiseks, kohalikule omavalitsusele tema ülesannete täitmiseks või muul avalikul eesmärgil.
 
 (2¹) Maa antakse kasutusvaldusesse vastavuses planeeringu ja maakorralduse nõuetega. Maa kasutusvaldusesse andmiseks võib katastripidaja loal katastriüksuse moodustada plaani- ja kaardimaterjali alusel üksnes juhul, kui kasutusvaldusesse antav maa piirneb üksnes riigi maakatastris registreeritud, mõõdistamise teel (välja arvatud aerofotogeodeetiline mõõdistamisviis) moodustatud katastriüksustega. Maa kasutusvaldusesse andmisel käesoleva seaduse § 23³ alusel antakse maa kasutusvaldusesse moodustatud katastriüksuste kaupa, mitte nende kogumina.
 
@@ -12,7 +12,7 @@
 
 (4) Isik, kelle kasuks kasutusvaldus on seatud käesoleva paragrahvi alusel, tasub esimesel viiel aastal ainult maamaksu, kasutusvalduse tasu maksmine algab viie aasta möödumisel kasutusvalduse kinnistusraamatusse kandmisest. Kasutusvalduse aastatasu suurus on 2% kehtivast maa maksustamishinnast, kuid mitte vähem kui 6,35 eurot.
 
-(5) Kasutusvalduse seadmist korraldab Maa-amet Vabariigi Valitsuse kehtestatud korras. Kohaliku omavalitsuse üksus teeb maa kasutusvaldusesse andmisel käesolevas seaduses ja sellest tulenevates õigusaktides sätestatud eeltoimingud. Käesoleva seaduse § 31 1. lõike punkti 12 alusel riigi omandisse jäetud maa kinnistusraamatusse kandmise avaldusega samaaegselt võib esitada lihtkirjalikus vormis sõlmitud asjaõiguslepingu kasutusvalduse seadmiseks. Kasutusvalduse seadmise lepingu sõlmib Maa-ameti peadirektor või tema volitatud isik.
+(5) Kasutusvalduse seadmist korraldab Maa- ja Ruumiamet Vabariigi Valitsuse kehtestatud korras. Kohaliku omavalitsuse üksus teeb maa kasutusvaldusesse andmisel käesolevas seaduses ja sellest tulenevates õigusaktides sätestatud eeltoimingud. Käesoleva seaduse § 31 1. lõike punkti 12 alusel riigi omandisse jäetud maa kinnistusraamatusse kandmise avaldusega samaaegselt võib esitada lihtkirjalikus vormis sõlmitud asjaõiguslepingu kasutusvalduse seadmiseks. Kasutusvalduse seadmise lepingu sõlmib Maa- ja Ruumiameti peadirektor või tema volitatud isik.
 
 (5¹) Maale kasutusvalduse seadmise leping peab sisaldama asjaõiguslepingu sätteid maa ja maaga seotud asjaõiguste kinnistamiseks. Maale kasutusvalduse seadmise lepingute kohustuslikeks tingimusteks on vastavalt asjaoludele:
 
@@ -34,13 +34,13 @@
 
 (6) Maa kasutusvaldusesse saaja kannab maa kasutusvaldusesse andmisega seotud kulud, mille koosseisu ja määramise alused kehtestab Vabariigi Valitsus.
 
-(6¹) Kui kasutusvaldaja ei soovi põllumajanduslikku tootmist jätkata, lõpetab Maa-amet maa kasutusvalduse lepingu. Maa-ametil on õigus samaaegselt lepingu lõpetamisega sõlmida samadel tingimustel kasutusvalduse seadmise leping ühe isikuga, kes jätkab põllumajanduslikku tootmist ja on kastutusvaldaja sugulane või kasutusvaldajaga koos elav abikaasa.
+(6¹) Kui kasutusvaldaja ei soovi põllumajanduslikku tootmist jätkata, lõpetab Maa- ja Ruumiamet maa kasutusvalduse lepingu. Maa- ja Ruumiametil on õigus samaaegselt lepingu lõpetamisega sõlmida samadel tingimustel kasutusvalduse seadmise leping ühe isikuga, kes jätkab põllumajanduslikku tootmist ja on kastutusvaldaja sugulane või kasutusvaldajaga koos elav abikaasa.
 
 (6²) Füüsilisest isikust kasutusvaldaja asemel võib kasutusvaldusesse antud maad kasutusvaldajaga sõlmitud kirjaliku lepingu alusel kasutada isik, kes jätkab põllumajanduslikku tootmist sellel maal ning on kasutusvaldaja sugulane või abikaasa või juriidiline isik, mille kogu aktsia- või osakapitalist või häälte koguarvust kuulub enamus kasutusvaldajale, tema sugulasele või abikaasale. Kasutusvaldaja teavitab kasutusvalduse seadjat maa kasutusse andmisest ja edastab lepingu kuu aja jooksul pärast selle sõlmimist.
 
 (7) Kasutusvaldaja surma korral võib tema asemele kasutusvalduse seadmise lepingusse astuda kasutusvaldajaga koos elanud abikaasa. Kui kasutusvaldajal ei olnud temaga koos elanud abikaasat või kui abikaasa ei soovi kasutusvalduse seadmise lepingusse astuda, on kasutusvalduse seadmise lepingusse astumise õigus ühel pärijal vastavalt pärijatevahelisele kokkuleppele.
 
-(8) Maa-amet lõpetab kasutusvalduse lepingu ning nõuab lisaks käesoleva paragrahvi 5¹. lõike punktis 8 sätestatud leppetrahvile vajaduse korral kasutusvaldajalt sisse tekitatud kahju, kui maa kasutaja:
+(8) Maa- ja Ruumiamet lõpetab kasutusvalduse lepingu ning nõuab lisaks käesoleva paragrahvi 5¹. lõike punktis 8 sätestatud leppetrahvile vajaduse korral kasutusvaldajalt sisse tekitatud kahju, kui maa kasutaja:
 
 - 1) rikub käesoleva paragrahvi 3¹. lõikes sätestatut;
 

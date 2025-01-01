@@ -28,4 +28,4 @@
 
 - 12) kui kasutusvaldaja rikub käesolevas paragrahvis sätestatut, on kasutusvalduse seadjal õigus kasutusvalduse leping lõpetada ja nõuda leppetrahvi ühe aasta kasutusvalduse tasu ulatuses.
 
-(3) Maa-amet otsustab kasutusvalduse lepingu pikendamise, sõlmib kasutusvaldajaga kirjalikus vormis asjaõiguslepingu ja esitab kirjalikus vormis kinnistamisavalduse kasutusvalduse kandmiseks kinnistusraamatusse.
+(3) Maa- ja Ruumiamet otsustab kasutusvalduse lepingu pikendamise, sõlmib kasutusvaldajaga kirjalikus vormis asjaõiguslepingu ja esitab kirjalikus vormis kinnistamisavalduse kasutusvalduse kandmiseks kinnistusraamatusse.
