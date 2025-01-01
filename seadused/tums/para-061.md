@@ -152,12 +152,28 @@
 
 - 6) Päästeliit;
 
-- 7) Rotary Klubi Tallinn Vanalinn.
+- 7) Rotary Klubi Tallinn Vanalinn;
 
-(66¹) Valdkonna eest vastutav minister analüüsib hiljemalt 2027. aastal 2024. aasta 1. jaanuaril jõustunud käesoleva seaduse § 5 lõike 1 muudatusega kaasnevat mõju ja esitab Vabariigi Valitsusele vajaduse korral ettepaneku regulatsiooni muutmiseks.
+- 8) Mittetulundusühing Freedom Convoy.
+
+(66¹) Valdkonna eest vastutav minister analüüsib hiljemalt 2029. aastal 2024., 2025., 2026. ja 2027. aasta 1. jaanuaril jõustunud § 5 lõike 1 muudatusega kaasnevat mõju tervikuna ning esitab Vabariigi Valitsusele järelhindamise tulemused ja vajaduse korral ettepaneku regulatsiooni muutmiseks.
 
 (66²) Kui enne 2010. aasta 1. augustit sõlmitud investeerimisriskiga elukindlustuslepingu alusel tehti väljamakseid enne 2024. aasta 1. jaanuari, arvatakse § 20 lõikes 3 nimetatud summast lisaks alates 2024. aasta 1. jaanuarist tasutud kindlustusmaksetele maha ka kuni 2023. aasta 31. detsembrini tasutud kindlustusmaksete osa, mis ületab kuni sama kuupäevani tehtud väljamakseid.
 
 (66³) Käesoleva seaduse 2024. aasta 10. aprillil vastuvõetud redaktsiooni § 26 lõiget 2¹ ja § 61 lõiget 66 rakendatakse tagasiulatuvalt alates 2024. aasta 1. jaanuarist.
 
 (67) Füüsilise isiku deklaratsiooni esitamisel 2023. aasta eest kohaldatakse kuni 2023. aasta 31. detsembrini kehtinud tulumaksuseadust.
+
+(67¹) Investeerimisühingu juures enne 2024. aasta 1. jaanuari avatud konto võib 2024. aasta eest esitatavas füüsilise isiku tuludeklaratsioonis deklareerida investeerimiskontona. Sellise konto kaudu enne nimetatud kuupäeva soetatud finantsvaralt saadava kasu või tulu korral tekkiva tulumaksukohustuse edasilükkamiseks deklareeritakse finantsvara soetamismaksumus investeerimiskonto 2024. aasta sissemaksena. Sellist finantsvara käsitatakse investeerimiskontol olnud raha eest soetatud finantsvarana.
+
+(67²) Kuni 2024. aasta 31. detsembrini kehtinud §-s 50¹ nimetatud väljamakse kohta annab väljamakse tegija tõendi kuni nimetatud kuupäevani kehtinud § 50 lõikes 9 sätestatud korras.
+
+(68) Residendist äriühing peab kinni tulumaksu määraga 7% füüsilisele isikule makstud käesoleva seaduse § 50 lõike 1¹ alusel tulumaksust vabastatud dividendilt või muult kasumieraldiselt, juhul kui dividendi või muu kasumieraldise aluseks olev kasum oli maksustatud kuni 2024. aasta 31. detsembrini kehtinud § 50¹ alusel.
+
+(69) Residendist krediidiasutus ja mitteresidendist krediidiasutuse Eesti filiaal võivad käesoleva seaduse § 50 lõike 1 või 2 või § 53 lõike 4 alusel tasumisele kuuluvast tulumaksust maha arvata ka kuni 2024. aasta 31. detsembrini kehtinud § 47¹ alusel eelmistel kalendriaastatel makstud avansilised maksed.
+
+(70) Residendist krediidiasutus ja mitteresidendist krediidiasutuse Eesti filiaal tasuvad käesoleva seaduse §-s 47¹ sätestatud avansilise makse 2024. aasta neljandas kvartalis teenitud kasumilt 14% määraga. Nimetatud kasumilt makstud avansiline makse arvatakse maha jaotatud kasumilt tasumisele kuuluvast tulumaksust kuni 2024. aasta 31. detsembrini kehtinud § 54 lõike 4¹ kohaselt.
+
+(71) Rahandusministeerium analüüsib hiljemalt 2027. aastal kuni 2024. aasta 1. jaanuarini kehtinud käesoleva seaduse §-de 23¹, 23⁴ ja 25 kehtetuks tunnistamisega ning 2028. aastal §-de 4 ja 23 muutmisega ja § 50¹ kehtetuks tunnistamisega kaasnevaid mõjusid ning esitab vajaduse korral Vabariigi Valitsusele ettepaneku regulatsiooni muutmiseks.
+
+(72) Paragrahvi 5 lõike 1 muutmisega kohaliku omavalitsuse üksusele kaasnev tulubaasi laekumise vähenemine kompenseeritakse kuni 2035. aastani vastava aasta riigieelarve seaduses sätestatud ulatuses.
