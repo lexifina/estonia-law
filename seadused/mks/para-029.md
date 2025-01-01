@@ -44,7 +44,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 18) Tööinspektsioonile riikliku järelevalve teostamiseks tööalaste õigusaktide täitmise üle;
 
-- 18¹) Majandus- ja Kommunikatsiooniministeeriumile tööandjat puudutavate töötamise registri andmete kohta tööaja kokkulepete analüüsimiseks ja kujundamiseks;
+- 18¹) [Kehtetu]
 
 - 19) [Kehtetu]
 
@@ -54,7 +54,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 22) Finantsinspektsioonile finantsjärelevalve teostamiseks ning isikute kontrollimiseks tulenevalt Finantsinspektsioonile seadusega pandud ülesannetest;
 
-- 23) eraõiguslikule juriidilisele isikule maamaksuteadete kättetoimetamisega seotud tööde tegemiseks;
+- 23) eraõiguslikule juriidilisele isikule maamaksuteadete ja mootorsõidukimaksu teadete kättetoimetamisega seotud tööde tegemiseks;
 
 - 24) Rahandusministeeriumile raamatupidamise seadusest tuleneva riigi raamatupidamise ja finantsaruandluse korralduse kohustuse täitmiseks;
 
@@ -120,7 +120,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 46) riigieelarve seaduse § 53¹ alusel kehtestatud riigisiseste toetusprogrammide ja välissuhtlemisseaduse § 8 lõike 4 alusel kehtestatud toetusmeetmete elluviimisega seotud isikutele ning perioodi 2014–2020 struktuuritoetuse seaduse §-s 1 ja perioodi 2021–2027 Euroopa Liidu ühtekuuluvus- ja siseturvalisuspoliitika fondide rakendamise seaduse §-s 1 nimetatud fondide korraldusasutusele ning toetuse andmisega tegelevatele isikutele ulatuses, mis on vajalik toetuse saamise nõuetekohasuse, sihipärase kasutamise ja kulude abikõlblikkuse kontrollimiseks;
 
-- 46¹) Justiitsministeeriumile isiku karistusandmete väljastamiseks elutähtsa teenuse osutajatele hädaolukorra seaduse § 41¹ lõikes 1 nimetatud taustakontrolli eesmärgil;
+- 46¹) Justiits- ja Digiministeeriumile isiku karistusandmete väljastamiseks elutähtsa teenuse osutajatele hädaolukorra seaduse § 41¹ lõikes 1 nimetatud taustakontrolli eesmärgil;
 
 - 47) vanglateenistuse ametnikule karistusseadustikus sätestatud ülesannete täitmiseks ning kinnipeetava ja kriminaalhooldusaluse kriminogeensete riskide hindamiseks;
 
@@ -162,4 +162,6 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 64) Tarbijakaitse ja Tehnilise Järelevalve Ametile ja välisinvesteeringukomisjonile välisinvesteeringu usaldusväärsuse hindamise seaduses sätestatud ülesannete täitmiseks;
 
-- 65) Tarbijakaitse ja Tehnilise Järelevalve Ametile Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2065, mis käsitleb digiteenuste ühtset turgu ja millega muudetakse direktiivi 2000/31/EÜ (digiteenuste määrus) (ELT L 277, 27.10.2022, lk 1–102), artikli 52 lõikes 4 sätestatud sunniraha määramiseks.
+- 65) Tarbijakaitse ja Tehnilise Järelevalve Ametile Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2065, mis käsitleb digiteenuste ühtset turgu ja millega muudetakse direktiivi 2000/31/EÜ (digiteenuste määrus) (ELT L 277, 27.10.2022, lk 1–102), artikli 52 lõikes 4 sätestatud sunniraha määramiseks;
+
+- 66) Välisministeeriumile ja lähetajaministeeriumile välisteenistuse seaduse § 67 lõikes 2 nimetatud abikaasa- ja registreeritud elukaaslase tasu vähendamise kohaldamiseks.
