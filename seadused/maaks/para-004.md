@@ -1,6 +1,6 @@
 # § 4. Maakorralduse läbiviijad ning nende õigused ja kohustused
 
-(1) Lihtsaid maakorraldustoiminguid võib läbi viia isik, kellele on maakatastriseaduse kohaselt väljastatud kehtiv maakorraldustööde tegevuslitsents. Ümberkruntimist võib läbi viia isik, kellel on kutseseadusele vastav kehtiv 6. või 7. taseme maakorraldaja kutse. Kõiki maakorraldustoiminguid võib läbi viia Maa-amet.
+(1) Lihtsaid maakorraldustoiminguid võib läbi viia isik, kellele on maakatastriseaduse kohaselt väljastatud kehtiv maakorraldustööde tegevuslitsents. Ümberkruntimist võib läbi viia isik, kellel on kutseseadusele vastav kehtiv 6. või 7. taseme maakorraldaja kutse. Kõiki maakorraldustoiminguid võib läbi viia Maa- ja Ruumiamet.
 
 (2) Maakorralduse läbiviijal on õigus:
 
