@@ -1,6 +1,6 @@
 # § 32. Riikliku pensioni määramine
 
-(1) Sotsiaalkindlustusamet teeb riikliku pensioni määramise või sellest keeldumise otsuse 15 tööpäeva jooksul arvates nõuetekohase pensioniavalduse esitamisest.
+(1) Sotsiaalkindlustusamet teeb riikliku pensioni määramise või sellest keeldumise otsuse 30 tööpäeva jooksul arvates nõuetekohase pensioniavalduse esitamisest.
 
 (2) Riiklik pension määratakse pensioni taotlemise päevast. Varasemast tähtajast määratakse pension järgmistel juhtudel:
 

@@ -16,6 +16,6 @@
 
 (4) Hinnakokkulepe on Tervisekassa ja ravimitootja või väljastatud ravimi müügiluba omava isiku vahel sõlmitud üksikjuhtumit reguleeriv haldusleping piirhinnast madalama või võrdse jaemüügihinnaga ravimite või piirhinnaga hõlmamata ravimite hulgimüügi ostuhinna kohta, mille soodustuse protsent on 100, 75 või 50.
 
-(5) Apteegist ravimi väljastamisel on omaosaluse alusmäär 2,5 eurot retsepti kohta. Omaosaluse alusmäära rakendatakse ainult Tervisekassas kindlustatud isiku suhtes ambulatoorse ravi korral.
+(5) Apteegist ravimi väljastamisel on omaosaluse alusmäär 3,50 eurot retsepti kohta. Omaosaluse alusmäära rakendatakse ainult Tervisekassas kindlustatud isiku suhtes ambulatoorse ravi korral.
 
 (6) Informatsioon kehtivate piirhindade ja hinnakokkulepetes märgitud hindade kohta peab olema raviteenuse tarbijale kättesaadav Tervisekassa veebilehel, apteegis ja retsepti väljakirjutava tervishoiuteenuse osutaja juures.

@@ -1,6 +1,6 @@
 # § 8. Perehüvitiste määramine ja maksmine
 
-(1) Perehüvitiste määramise või määramata jätmise otsustab Sotsiaalkindlustusamet.
+(1) Perehüvitiste määramise või määramata jätmise otsustab Sotsiaalkindlustusamet 30 tööpäeva jooksul nõuetekohase taotluse esitamisest arvates.
 
 (2) Kui isikul on õigus saada mitut liiki perehüvitisi, määratakse ja makstakse need samal ajal, kui käesolevas seaduses ei ole sätestatud teisiti.
 
