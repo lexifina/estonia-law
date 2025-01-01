@@ -2,4 +2,4 @@
 
 (1) Kohtuväline menetleja kohaldab väärteomenetluse alustamisel lühimenetlust käesoleva seaduse §-s 49 sätestatud väärteokoosseisu korral.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud väärteo korral määratakse mõjutustrahv suurusega 20 eurot.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud väärteo korral määratakse mõjutustrahv suurusega 40 eurot.
