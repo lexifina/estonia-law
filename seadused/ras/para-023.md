@@ -6,7 +6,7 @@
 
 (3) Riiklike geodeetiliste tööde käigus paigaldatud geodeetiliste märkide omanik on Eesti Vabariik, kohalike geodeetiliste tööde käigus paigaldatud geodeetiliste märkide omanik on kohaliku omavalitsuse üksus.
 
-(4) Kinnisasja omanik peab lubama teostada geodeetilise märgi mõõtmis- ja hooldustöid ning tagama juurdepääsu märgile. Kui kinnisasjal asuv geodeetiline märk on kahjustatud või hävinud, peab kinnisasja omanik sellest viivitamata teavitama asukohajärgset valla- või linnavalitsust. Kui kahjustatud või hävinud geodeetiline märk kuulub riigile, peab valla- või linnavalitsus teavitama sellest Maa-ametit.
+(4) Kinnisasja omanik peab lubama teostada geodeetilise märgi mõõtmis- ja hooldustöid ning tagama juurdepääsu märgile. Kui kinnisasjal asuv geodeetiline märk on kahjustatud või hävinud, peab kinnisasja omanik sellest viivitamata teavitama asukohajärgset valla- või linnavalitsust. Kui kahjustatud või hävinud geodeetiline märk kuulub riigile, peab valla- või linnavalitsus teavitama sellest Maa- ja Ruumiametit.
 
 (5) Geodeetilise märgi paigaldamine ehitisele ei tohi oluliselt kahjustada ehitise välisilmet ega takistada ehitise sihipärast kasutamist.
 

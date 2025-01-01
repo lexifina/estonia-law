@@ -4,4 +4,4 @@
 
 (2) Topograafiliste nähtuste klassifikaatori kehtestab klassifikaatori haldaja riigi infosüsteemi kindlustavas klassifikaatorite süsteemis ettenähtud korras.
 
-(3) Topograafiliste nähtuste klassifikaatori haldaja on Maa-amet.
+(3) Topograafiliste nähtuste klassifikaatori haldaja on Maa- ja Ruumiamet.
