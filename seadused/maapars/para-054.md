@@ -2,15 +2,15 @@
 
 (1) Maaparandussüsteemi kasutusotstarve loetakse lõppenuks, kui maaparandussüsteem on iganenud või lagunenud või muul põhjusel kaotanud olulise osa oma toimimisvõimest või kui kasutusotstarbe lõppenuks lugemise vajadus tuleneb avalikust huvist.
 
-(2) Maaparandussüsteemi omanik esitab Põllumajandus- ja Toiduametile maaparandussüsteemi kasutusotstarbe lõppenuks lugemise taotluse.
+(2) Maaparandussüsteemi omanik esitab Maa- ja Ruumiametile maaparandussüsteemi kasutusotstarbe lõppenuks lugemise taotluse.
 
-(3) Põllumajandus- ja Toiduamet kontrollib kohapeal käesoleva paragrahvi lõikes 2 nimetatud taotluse põhjendatust esimesel võimalusel, kuid hiljemalt ajaks, kui taotluse saamisest on möödunud kuus kuud.
+(3) Maa- ja Ruumiamet kontrollib kohapeal käesoleva paragrahvi lõikes 2 nimetatud taotluse põhjendatust esimesel võimalusel, kuid hiljemalt ajaks, kui taotluse saamisest on möödunud kuus kuud.
 
-(4) Põllumajandus- ja Toiduamet teeb maaparandussüsteemi kasutusotstarbe lõppenuks lugemise või sellest keeldumise otsuse viie päeva jooksul kohapealse kontrolli tegemisest arvates.
+(4) Maa- ja Ruumiamet teeb maaparandussüsteemi kasutusotstarbe lõppenuks lugemise või sellest keeldumise otsuse viie päeva jooksul kohapealse kontrolli tegemisest arvates.
 
 (5) Maaparandussüsteemi kasutusotstarbe lõppenuks lugemise korral võib maaparandussüsteemi omanikule kõrvaltingimusena kehtestada kohustuse maaparandussüsteem lammutada, kui maaparandussüsteem võib põhjustada ohtu inimesele, varale või keskkonnale.
 
-(6) Maaparandussüsteemi kasutusotstarbe lõppenuks lugemise korral kannab Põllumajandus- ja Toiduamet andmed maaparandussüsteemi kasutusotstarbe lõppenuks lugemise kohta maaparandussüsteemide registrisse ning kitsenduste kaardile tehakse asjakohane muudatus.
+(6) Maaparandussüsteemi kasutusotstarbe lõppenuks lugemise korral kannab Maa- ja Ruumiamet andmed maaparandussüsteemi kasutusotstarbe lõppenuks lugemise kohta maaparandussüsteemide registrisse ning kitsenduste kaardile tehakse asjakohane muudatus.
 
 (7) Maaparandussüsteemi kasutusotstarvet ei loeta lõppenuks, välja arvatud avalikust huvist tuleneval juhul, kui:
 

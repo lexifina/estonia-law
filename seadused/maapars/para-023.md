@@ -8,7 +8,7 @@
 
 - 2) käesoleva seaduse § 12 lõike 2 punktides 3–5 ja § 22 lõike 2 punktides 2–6 nimetatud andmed.
 
-(3) Põllumajandus- ja Toiduamet keeldub ehitusloa andmisest, kui:
+(3) Maa- ja Ruumiamet keeldub ehitusloa andmisest, kui:
 
 - 1) ehitusprojekt ei vasta projekteerimistingimustele;
 
@@ -32,4 +32,4 @@
 
 - 11) taotleja on taotluses esitanud teadvalt valeandmeid, mis mõjutavad ehitusloa andmise otsustamist.
 
-(4) Põllumajandus- ja Toiduamet teeb ehitusloa andmise või selle andmisest keeldumise otsuse 30 päeva jooksul käesoleva seaduse § 22 lõikes 1 nimetatud nõuetekohaste dokumentide saamisest arvates. Ehitusloa andmisest teavitatakse asjaomast kohaliku omavalitsuse üksust.
+(4) Maa- ja Ruumiamet teeb ehitusloa andmise või selle andmisest keeldumise otsuse 30 päeva jooksul käesoleva seaduse § 22 lõikes 1 nimetatud nõuetekohaste dokumentide saamisest arvates. Ehitusloa andmisest teavitatakse asjaomast kohaliku omavalitsuse üksust.

@@ -6,4 +6,4 @@
 
 (3) [Kehtetu]
 
-(4) Üldkoosoleku otsuse alusel registri kande tegemiseks esitab maaparandusühistu maaparandusühistute registrile koos muude kande aluseks olevate dokumentidega Põllumajandus- ja Toiduameti õiendi, mis ei ole antud varem kui seitse tööpäeva enne üldkoosoleku toimumise päeva.
+(4) Üldkoosoleku otsuse alusel registri kande tegemiseks esitab maaparandusühistu maaparandusühistute registrile koos muude kande aluseks olevate dokumentidega Maa- ja Ruumiameti õiendi, mis ei ole antud varem kui seitse tööpäeva enne üldkoosoleku toimumise päeva.

@@ -8,4 +8,4 @@
 
 (4) Üldkoosoleku otsused võetakse vastu üldkoosolekul osalenud liikmete poolthäälte enamusega.
 
-(5) Üldkoosoleku läbiviimiseks ning maaparandussüsteemi piiri muutumisel ja maakorraldustoimingu tegemisel põhiliikme ühiseesvoolu hoiukohustuse arvestamiseks on maaparandusühistul õigus taotleda Põllumajandus- ja Toiduametilt oma tegevuspiirkonna kohta maaparandusühistu tegevuspiirkonna kaardi ja õiendi väljastamist. Õiendis märgitakse ka maaparandusühistu igale põhiliikmele kuuluv häälte arv, lähtudes põhikirjas määratud häälte jagunemisest.
+(5) Üldkoosoleku läbiviimiseks ning maaparandussüsteemi piiri muutumisel ja maakorraldustoimingu tegemisel põhiliikme ühiseesvoolu hoiukohustuse arvestamiseks on maaparandusühistul õigus taotleda Maa- ja Ruumiametilt oma tegevuspiirkonna kohta maaparandusühistu tegevuspiirkonna kaardi ja õiendi väljastamist. Õiendis märgitakse ka maaparandusühistu igale põhiliikmele kuuluv häälte arv, lähtudes põhikirjas määratud häälte jagunemisest.

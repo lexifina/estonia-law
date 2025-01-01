@@ -4,7 +4,7 @@
 
 (2) Maaparandusseiret korraldavad:
 
-- 1) Põllumajandus- ja Toiduamet – maa kuivendusseisundi ja maaparanduse keskkonnamõju puhul;
+- 1) Maa- ja Ruumiamet – maa kuivendusseisundi ja maaparanduse keskkonnamõju puhul;
 
 - 2) Regionaal- ja Põllumajandusministeeriumi hallatav asutus, kelle ülesanne on koordineerida ja arendada põllu- ja maamajanduse valdkonna teadmussiiret, nõuandeteenust ja innovatsiooni toetavat tegevust – maa lubjatarbe ja maakasutuse keskkonnamõju puhul.
 

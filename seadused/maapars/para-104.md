@@ -1,6 +1,6 @@
 # § 104. Maaparandussüsteemi teostusjoonise üleandmine omanikule
 
-(1) Põllumajandus- ja Toiduamet annab maaparandussüsteemi omaniku või muu õigustatud isiku soovil temale üle maaparandussüsteemi teostusjoonise (edaspidi teostusjoonis) ärakirja. Põllumajandus- ja Toiduamet võib nimetatud ärakirja valmistamise eest võtta kulupõhist tasu.
+(1) Maa- ja Ruumiamet annab maaparandussüsteemi omaniku või muu õigustatud isiku soovil temale üle maaparandussüsteemi teostusjoonise (edaspidi teostusjoonis) ärakirja. Maa- ja Ruumiamet võib nimetatud ärakirja valmistamise eest võtta kulupõhist tasu.
 
 (2) Väljastatavalt teostusjooniselt peavad nähtuma järgmised andmed:
 

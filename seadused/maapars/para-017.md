@@ -6,6 +6,6 @@
 
 (3) Kui projekteerimise käigus selgub, et tehtud maaparanduse uurimistöö on ebapiisav või vastuoluline, korraldab projekteerija lisauurimistöö tegemise.
 
-(4) Maaparanduse uurimistöö teinud isik esitab selle tulemused Põllumajandus- ja Toiduametile 30 päeva jooksul uurimistöö lõpetamisest arvates.
+(4) Maaparanduse uurimistöö teinud isik esitab selle tulemused Maa- ja Ruumiametile 30 päeva jooksul uurimistöö lõpetamisest arvates.
 
 (5) Maaparanduse uurimistöö nõuded kehtestab valdkonna eest vastutav minister määrusega.
