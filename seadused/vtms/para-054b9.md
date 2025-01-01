@@ -20,13 +20,15 @@
 
 - 9) mõjutustrahvi ja vajaduse korral seaduses sätestatud mõjutusmeetme määramise alus;
 
-- 10) mõjutustrahvi määr ja vajaduse korral seaduses sätestatud mõjutusmeetme tingimused.
+- 10) mõjutustrahvi määr ja vajaduse korral seaduses sätestatud mõjutusmeetme tingimused;
+
+- 11) mõjutustrahvi ositi tasumine mõjuvatel põhjustel, arvestades, et ositi tasutava mõjutustrahvi täitmise tähtaeg ei tohi ületada ühte aastat.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatud andmetele märgitakse lühimenetluse otsuses:
 
 - 1) selgitus selle kohta, et lühimenetluses määratav mõjutustrahv ei ole süüteo eest kohaldatav karistus, seda ei kanta karistusregistrisse ja sellele ei või tugineda süüteo korduvuse arvestamisel ega muude süüteo eest ette nähtud õigusjärelmite kohaldamisel;
 
-- 2) teave selle kohta, et mõjutustrahvi peab tasuma 15 päeva jooksul lühimenetluse otsuse kättesaamisest arvates ja pärast selle tähtaja möödumist muutub mõjutustrahv sundtäidetavaks;
+- 2) kui mõjutustrahv ei ole määratud tasuda ositi, siis teave selle kohta, et mõjutustrahvi peab tasuma 45 päeva jooksul lühimenetluse otsuse kättesaamisest arvates ja pärast selle tähtaja möödumist muutub mõjutustrahv sundtäidetavaks;
 
 - 3) selle arvelduskonto andmed, millele mõjutustrahv tuleb kanda: panga nimi, konto valdaja, viitenumber ja kontonumber;
 
@@ -38,7 +40,7 @@
 
 - 1) teave selle kohta, et lühimenetlusele allutatud isik vabastatakse mõjutustrahvi tasumisest, kui ta on kinni pidanud lühimenetluse otsuses märgitud mõjutusmeetme tingimustest;
 
-- 2) teave selle kohta, et mõjutusmeetmest loobumise või selle tingimuste eiramise korral peab lühimenetlusele allutatud isik tasuma mõjutustrahvi 15 päeva jooksul otsuses märgitud mõjutusmeetmest loobumisest või selle tingimuste eiramisest arvates ning pärast selle tähtaja möödumist muutub mõjutustrahv sundtäidetavaks;
+- 2) teave selle kohta, et mõjutusmeetmest loobumise või selle tingimuste eiramise korral peab lühimenetlusele allutatud isik tasuma mõjutustrahvi 45 päeva jooksul otsuses märgitud mõjutusmeetmest loobumisest või selle tingimuste eiramisest arvates ning pärast selle tähtaja möödumist muutub mõjutustrahv sundtäidetavaks;
 
 - 3) teave selle kohta, et kui isik, kes vabastati mõjutustrahvi tasumisest, on kinni pidanud otsuses märgitud mõjutusmeetme tingimustest, on temal või tema esindajal õigus 15 päeva jooksul lühimenetluse otsuse kättesaamisest arvates nõuda kohtuväliselt menetlejalt tõendite vormistamist ja edastamist taotluse esitajale ning vaidlustada lühimenetluse otsus, esitades kaebuse maakohtule.
 

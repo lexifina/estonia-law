@@ -10,7 +10,7 @@
 
 (3) Mootorsõiduki eest vastutavale isikule määratav hoiatustrahv ei ole süüteo eest kohaldatav karistus, seda ei kanta karistusregistrisse ning sellele ei või tugineda süüteo korduvuse arvestamisel ega muude süüteo eest ette nähtud õigusjärelmite kohaldamisel.
 
-(4) Hoiatustrahvi maksimaalmäär on 300 eurot. Hoiatustrahvi määrad konkreetsete väärtegude eest kehtestatakse liiklusseaduses.
+(4) Hoiatustrahvi maksimaalmäär on 420 eurot. Hoiatustrahvi määrad konkreetsete väärtegude eest kehtestatakse liiklusseaduses.
 
 (5) Vähetähtsa liiklusväärteo puhul võib kohtuväline menetleja jätta hoiatustrahvi määramata ja piirduda mootorsõiduki eest vastutava isiku kirjaliku hoiatamisega, kui ta leiab, et mootorsõiduki eest vastutava isiku hoiatamine teda trahvimata on piisav.
 
