@@ -1,6 +1,6 @@
 # § 23. Hindamise läbiviimine
 
-(1) Maakorralduse läbiviija korraldab kinnisasja hariliku väärtuse hindamise. Vajaduse korral kaasatakse kutsetunnistusega hindaja, kellel on kutseseaduse kohane kehtiv 7. taseme vara hindaja kutse. Kinnisasja hariliku väärtuse võib selgitada Maa-amet maakatastriseaduse § 9 lõike 2¹ alusel peetavas tehingute andmebaasis sisalduvate tehinguandmete ja turuanalüüsi alusel, lähtudes maa hindamise seaduse, looduskaitseseaduse, riigivaraseaduse või muu asjakohase seaduse alusel kinnitatud metoodikast.
+(1) Maakorralduse läbiviija korraldab kinnisasja hariliku väärtuse hindamise. Vajaduse korral kaasatakse kutsetunnistusega hindaja, kellel on kutseseaduse kohane kehtiv 7. taseme vara hindaja kutse. Kinnisasja hariliku väärtuse võib selgitada Maa- ja Ruumiamet maakatastriseaduse § 9 lõike 2¹ alusel peetavas tehingute andmebaasis sisalduvate tehinguandmete ja turuanalüüsi alusel, lähtudes maa hindamise seaduse, looduskaitseseaduse, riigivaraseaduse või muu asjakohase seaduse alusel kinnitatud metoodikast.
 
 (2) [Kehtetu]
 
