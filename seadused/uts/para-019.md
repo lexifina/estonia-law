@@ -16,7 +16,7 @@
 
 - 6) valla- ja linnavalitsus raudteeliikluses korraldataval valla- või linnasisesel sõitjateveol, välja arvatud käesoleva lõike punktis 1 nimetatud juhul.
 
-(2) Käesoleva paragrahvi lõike 1 punktides 3–6 nimetatud sõitjateveol võib pädev asutus olla ka piirkondlik ühistranspordikeskus.
+(2) Käesoleva paragrahvi lõike 1 punktides 5 ja 6 nimetatud sõitjateveol võib pädev asutus olla ka piirkondlik ühistranspordikeskus.
 
 (3) [Kehtetu]
 

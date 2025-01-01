@@ -1,6 +1,6 @@
 # § 20. Avaliku teenindamise leping
 
-(1) Avaliku teenindamise kohustuse saab vedajale panna üksnes pädeva asutuse ja vedaja vahelise avaliku teenindamise lepingu alusel, välja arvatud käesoleva seaduse § 22 lõikes 1 sätestatud juhul.
+(1) [Kehtetu]
 
 (2) Avaliku teenindamise lepinguga määratakse vähemalt:
 
