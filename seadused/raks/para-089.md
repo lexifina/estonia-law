@@ -65,3 +65,5 @@
 (28) Käesoleva seaduse 2024. aasta 15. mail jõustunud muudatusi rakendatakse alates 2024. aasta 15. maist toimunud kindlustusjuhtumite puhul avatud uutele haiguslehtedele.
 
 (29) Kui rasedale või emapuhkuse õigust omavale isikule kirjutatakse välja tööst keeldumise tõttu või terviseseisundile vastava töö andmiseks haigusleht enne 2024. aasta 15. maid, kohaldatakse tema kindlustusjuhtumile käesoleva seaduse enne 2024. aasta 15. maid kehtinud redaktsiooni.
+
+(30) Kuni 2024. aasta 31. detsembrini kindlustatud isiku ambulatoorseks raviks vajalike ja ravimite loetellu kantud ravimite ostmiseks põhjendatult ning tõendatult tasutud summade hüvitamisel kohaldab Tervisekassa täiendava ravimihüvitise suuruse arvutamisel ja menetlemisel käesoleva seaduse redaktsiooni, mis kehtis kuni 2024. aasta 31. detsembrini.
