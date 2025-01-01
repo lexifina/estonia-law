@@ -4,7 +4,7 @@
 
 - 1) punktides 1–7¹, 11 ja 13 nimetatud väljamaksetelt § 4 lõike 1 kohaselt;
 
-- 1¹) punktis 7² nimetatud väljamakselt – 7%;
+- 1¹) [Kehtetu]
 
 - 2) punktides 8–10 ja punktis 12 nimetatud väljamaksetelt – 10%.
 

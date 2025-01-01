@@ -1,6 +1,6 @@
 # § 57¹. Maksusoodustustega seonduv informatsioonikohustus
 
-(1) Residendist krediidi- või finantseerimisasutus ja mitteresidendist krediidiasutuse Eesti äriregistrisse kantud filiaal võib Maksu- ja Tolliametile esitada deklaratsiooni kalendriaastal füüsiliste isikute poolt tasutud selliste laenude intresside kohta, mille üheks eesmärgiks on eluaseme soetamine (sealhulgas ehitamine).
+(1) [Kehtetu]
 
 (2) Riigi või kohaliku omavalitsuse üksuse haridusasutus, avalik-õiguslik ülikool ja erakool, kellel on tegevusluba, registreering Eesti Hariduse Infosüsteemis, kutseõppe läbiviimise õigus või õigus kõrgharidustaseme õpet läbi viia, on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni kalendriaastal füüsiliste isikute tasutud §-s 26 nimetatud koolituskulude kohta.
 
@@ -12,7 +12,7 @@
 
 (5) Pensioniregistri pidaja on kohustatud esitama Maksu- ja Tolliametile deklaratsiooni vabatahtlike pensionifondide, välja arvatud PEPP-ina registreeritud pensionifondide osakute soetamiseks kalendriaastal makstud summade kohta. Deklaratsioonis ei näidata summasid, mille eest pensionifondi osakud soetati osakute vahetamise käigus, ega kogumispensionide seaduse § 63 lõikes 5² nimetatud sissemakset.
 
-(5¹) Sotsiaalkindlustusamet esitab Maksu- ja Tolliametile 31. detsembri seisuga § 23¹ lõikes 3 nimetatud lapsetoetust saavate isikute nimed ja isikukoodid ning laste nimed ja isikukoodid.
+(5¹) [Kehtetu]
 
 (5²) Väärtpaberite keskdepositoorium ja pensioniregistri pidaja esitab Maksu- ja Tolliametile maksustamisperioodil väärtpabereid võõrandanud residendist füüsilise isiku kohta järgmised andmed:
 
@@ -34,4 +34,4 @@
 
 (7) Põllumajanduse Registrite ja Informatsiooni Amet on kohustatud kalendriaastale järgneva aasta 1. veebruariks esitama Maksu- ja Tolliametile deklaratsiooni kalendriaastal füüsilistele isikutele tasutud Natura 2000 erametsamaa toetuste kohta.
 
-(8) Kaitsevägi on kohustatud Maksu- ja Tolliameti nõudmisel esitama andmed ajateenijale kaitseväeteenistuse seaduse § 54 lõikes 14 nimetatud hüvitise maksmise kohta.
+(8) [Kehtetu]

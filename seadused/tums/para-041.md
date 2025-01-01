@@ -18,7 +18,7 @@ Tulumaks peetakse kinni:
 
 - 7¹) lepingulisele investeerimisfondile või aktsiaseltsifondile makstavalt renditulult (§ 31³);
 
-- 7²) füüsilisele isikule makstud dividendilt või muult kasumieraldiselt, kui see on § 50¹ alusel maksustatav dividendi maksva äriühingu tasemel või dividendi maksmise aluseks olevat kasumit jaotanud äriühingu tasemel ja kui see ei ole maksustatav § 50 lõike 1 alusel või kui see on makstud kasumist, mis teeniti §-s 52¹ sätestatud korra rakendamisel (§ 18 lõige 1³ ja § 29 lõige 7¹);
+- 7²) [Kehtetu]
 
 - 8) mitteresidendile makstavalt litsentsitasult (§ 29 lõike 6 punkt 4);
 

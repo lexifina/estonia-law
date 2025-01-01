@@ -20,6 +20,6 @@
 
 - 9) maksualast koostööd mittetegevas jurisdiktsioonis asuva juriidilise isiku tulu (§ 22).
 
-(2) Füüsilise isiku maksustatava tulu hulka ei kuulu §-de 48–53 alusel maksustatavad erisoodustused, kingitused ja annetused, dividendid või muud kasumieraldised, välja arvatud § 50¹ alusel maksustatavad dividendid ja kasumieraldised ning dividendid ja muud kasumieraldised, mis on makstud kasumist, mis teeniti §-s 52¹ sätestatud korra rakendamisel.
+(2) Füüsilise isiku maksustatava tulu hulka ei kuulu §-de 48–53 alusel maksustatavad erisoodustused, kingitused ja annetused ega dividendid või muud kasumieraldised.
 
 (3) Füüsilise isiku tulu ei ole teise isiku kasuks tehtud dokumendiga tõendatud kulu hüvitis, riigi või kohaliku omavalitsuse üksuse makstud või kohtu või vaidluste kohtuväliseks lahendamiseks loodud organi välja mõistetud või kinnitatud mittevaralise kahju hüvitis ega otsese varalise kahju hüvitis, välja arvatud hüvitis, mida makstakse seoses ettevõtlusega. Käesolevat lõiget ei kohaldata hüvitistele, mille maksustamisele on kehtestatud eraldi tingimused ja piirmäärad.

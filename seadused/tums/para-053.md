@@ -6,7 +6,7 @@
 
 (3) Paragrahvi 49 alusel maksustatakse tulumaksuga kingitused ja annetused ning vastuvõtukulud, mida mitteresident teeb püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel, sõltumata sellest, kas kingituse või annetuse saajaks, külaliseks või koostööpartneriks on resident või mitteresident. Külaliseks ja koostööpartneriks loetakse ka mitteresidendi peakontori või muu väljaspool Eestit asuva struktuuriüksuse esindajaid.
 
-(4) Paragrahvi 50, 50¹ või 50² alusel maksustatakse tulumaksuga püsivale tegevuskohale omistatud kasum, mis on maksustamisperioodil püsivast tegevuskohast rahalises või mitterahalises vormis välja viidud.
+(4) Paragrahvi 50 või 50² alusel maksustatakse tulumaksuga püsivale tegevuskohale omistatud kasum, mis on maksustamisperioodil püsivast tegevuskohast rahalises või mitterahalises vormis välja viidud.
 
 (4¹) Püsivast tegevuskohast väljaviidud kasumit, mille aluseks on püsiva tegevuskoha kaudu või püsiva tegevuskoha arvel saadud dividend, ei maksustata lõikes 4 sätestatud tulumaksuga, kui dividendi saajale kuulus dividendi saamise ajal vähemalt 10% dividendi maksnud äriühingu aktsiatest, osadest või häältest ja kui:
 
