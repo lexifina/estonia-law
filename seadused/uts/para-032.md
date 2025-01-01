@@ -4,7 +4,7 @@
 
 - 1) sõita ühissõidukis tasuta või osalise tasu eest;
 
-- 2) sõita ühissõidukis täishinna eest ning saada enne või pärast sõitu osalist või täielikku rahalist hüvitist.
+- 2) sõita ühissõidukis tasu eest ning saada enne või pärast sõitu osalist või täielikku rahalist hüvitist.
 
 (2) Sõidusoodustuse olemasolu saab tõendada:
 
@@ -16,10 +16,6 @@
 
 - 4) muu dokumendi, elektroonilise vahendi või asjaoluga, mis võimaldab järeldada sõidusoodustuse olemasolu.
 
-(3) Isiku puudest tuleneva sõidusoodustuse olemasolu saab tõendada vaid:
+(3) Inimese puudest tuleneva sõidusoodustuse olemasolu tõendatakse riikliku pensionikindlustuse seaduse või puuetega inimeste sotsiaaltoetuste seaduse alusel väljastatud puuet tõendava dokumendi või puudega isiku kaardiga. Avaliku teenindamise lepingu alusel teenindatavatel bussiliinidel võib isik puudest tuleneva sõidusoodustuse saamiseks tõendada oma sõiduõigust ka sõidukaardi isikustamisel, kinnitades andmete olemasolu sotsiaalkaitse infosüsteemis. Isikustamisel edastatakse avaliku teenindamise kohustuse täitjale ja tema volitusel piletimüüki korraldavale isikule andmetena üksnes sõidusoodustuse olemasolu fakt.
 
-- 1) riikliku pensionikindlustuse seaduse § 35 alusel väljastatud pensionitunnistusega, millele on märgitud andmed puude raskusastme ja puude tähtaja kohta;
-
-- 2) puuetega inimeste sotsiaaltoetuste seaduse § 2³ alusel väljastatud puudega isiku kaardiga;
-
-- 3) raske nägemispuudega isiku puhul Sotsiaalkindlustusameti väljastatud tõendiga.
+(4) Sõidusoodustuse olemasolu kontrollimiseks võib avaliku teenindamise kohustuse täitja ja tema volitusel piletimüüki korraldav isik saada vastava tehnilise lahenduse olemasolu korral asjakohaseid andmeid rahvastikuregistrist, Eesti hariduse infosüsteemist, sotsiaalkaitse infosüsteemist ning liiklusregistrist. Kontrollimisel edastatakse avaliku teenindamise kohustuse täitjale ja tema volitusel piletimüüki korraldavale isikule andmetena üksnes sõidusoodustuse olemasolu fakt.

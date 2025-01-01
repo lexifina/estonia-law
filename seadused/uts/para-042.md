@@ -16,7 +16,7 @@
 
 - 2) Regionaal- ja Põllumajandusministeerium bussiveoks maakonnaliinil, riigisisesel ja rahvusvahelisel kaugliinil;
 
-- 3) Kliimaministeerium bussiveoks rahvusvahelisel kaugliinil;
+- 3) [Kehtetu]
 
 - 4) piirkondlik ühistranspordikeskus valla- või linnaliinil ja maakonnaliinil, kui teda on selleks käesoleva paragrahvi lõikes 4 või 5 sätestatud korras volitatud.
 

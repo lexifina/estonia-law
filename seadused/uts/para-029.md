@@ -6,7 +6,7 @@
 
 - 2) toetuse eraldamise või maksmise või toetuse kasutamise kohta on esitatud vale või puudulik informatsioon ning see on oluliselt mõjutanud toetuse saamist või selleks kehtestatud tingimusi;
 
-- 3) avaliku teenindamise lepingu alusel teostatava liiniveo majandusarvestuse eraldamisel muust ettevõtlusest ei ole täidetud käesoleva seaduse §-s 23 sätestatud nõuded;
+- 3) avaliku teenindamise kohustusest tulenevalt teostatava liiniveo majandusarvestuse eraldamisel muust ettevõtlusest ei ole täidetud käesoleva seaduse §-s 23 ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1370/2007 lisa punktis 5 sätestatud nõuded;
 
 - 4) toetuse saaja on keeldunud esitamast informatsiooni, dokumente või muid materjale, mida on vaja toetuse määramise või toetuse kasutamise kohta otsuse tegemiseks;
 
@@ -14,7 +14,7 @@
 
 - 6) teenust ei ole osutatud kokkulepitud tingimustel;
 
-- 7) toetuse saaja kasum on ebamõistlikult suur ja temaga ei sõlmitud avaliku teenindamise lepingut avatud hankemenetluse tulemusel;
+- 7) toetuse saajale on makstud toetust, mida käsitatakse ebaseadusliku riigiabina;
 
 - 8) toetuse kasutamise nõudeid on muul viisil eiratud;
 

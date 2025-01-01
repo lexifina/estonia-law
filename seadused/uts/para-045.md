@@ -8,7 +8,7 @@
 
 (4) Nõuded vedaja nime ning liini nimetuse ja numbri tähistamisele sõidukil kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Valla-, linna- ja maakonnaliinide igas ühissõidukis peab olema vähemalt kaks tähistatud istekohta käesoleva seaduse §-s 34 nimetatud isikutele. Teised sõitjad on kohustatud need istekohad vajaduse korral vabastama.
+(5) Valla-, linna- ja maakonnaliinide igas ühissõidukis peab olema vähemalt kaks tähistatud istekohta puudega või piiratud liikumisvõimega inimestele. Teised sõitjad on kohustatud need istekohad vajaduse korral vabastama.
 
 (6) Teenuse kvaliteeti, sealhulgas sõitjate mugavust ja keskkonnasäästlikkust tagavad nõuded võib kehtestada:
 
