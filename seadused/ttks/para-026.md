@@ -4,4 +4,4 @@
 
 (2) Ravikindlustusega hõlmamata isik tasub iseseisva õendusabi eest ise.
 
-(3) Ööpäevaringse erihooldusteenuse osutamise käigus osutatud iseseisvat õendusabi rahastatakse riigieelarvest Sotsiaalkindlustusameti kaudu sõltumata isiku ravikindlustusega hõlmatusest.
+(3) Ööpäevaringse erihooldusteenuse osutamise käigus osutatud iseseisvat õendusabi rahastatakse riigieelarvest Tervisekassa kaudu sõltumata isiku ravikindlustusega hõlmatusest.

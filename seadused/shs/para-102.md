@@ -14,12 +14,12 @@
 
 (3) Kui ööpäevaringse erihooldusteenuse osutaja soovib ööpäevaringset erihooldusteenust saava täisealise isiku viia väljapoole tegevusloal märgitud kohta, peab ta saama täisealiselt isikult ja seadusliku esindaja olemasolu korral viimaselt selleks nõusoleku.
 
-(4) Ööpäevaringse erihooldusteenuse osutaja tagab iseseisva õendusabi kättesaadavuse 40 teenust saava täisealise isiku kohta vähemalt 40 tundi nädalas.
+(4) Ööpäevaringse erihooldusteenuse osutaja tagab tema juures ööpäevaringset erihooldusteenust saavatele isikutele iseseisva õendusabi ulatuses, mille eest Tervisekassa on tasu maksmise kohustuse üle võtnud.
 
-(5) Kui ööpäevaringset erihooldusteenust osutatakse ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega täisealisele isikule, tagab teenuseosutaja iseseisva õendusabi kättesaadavuse 30 teenust saava täisealise isiku kohta vähemalt 40 tundi nädalas.
+(5) [Kehtetu]
 
-(6) Kui ööpäevaringset erihooldusteenust osutatakse kohtumäärusega hoolekandeasutusse paigutatud täisealistele isikutele, tagab teenuseosutaja õendusabi kättesaadavuse 20 teenust saava kohtumäärusega hoolekandeasutusse paigutatud täisealise isiku kohta vähemalt 40 tundi nädalas.
+(6) [Kehtetu]
 
-(7) Kui ööpäevaringset erihooldusteenust osutatakse ainult intellektipuudega täisealistele isikutele, sealhulgas kohtumäärusega hoolekandeasutusse paigutatud intellektipuudega täisealistele isikutele, tagab teenuseosutaja iseseisva õendusabi kättesaadavuse 40 teenust saava intellektipuudega täisealise isiku kohta vähemalt 40 tundi nädalas.
+(7) [Kehtetu]
 
 (8) Ööpäevaringset erihooldusteenust, välja arvatud majutamist, võib kohtumäärusega hoolekandeasutusse paigutatud täisealistele isikutele osutada käesoleva seaduse § 101 lõikes 1 nimetatud täisealiste isikutega, äärmusliku abi- ja toetusvajadusega täisealiste isikutega ja ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega täisealiste isikutega samades ruumides ja samal ajal, arvestades käesoleva seaduse §-s 103 sätestatut.
