@@ -18,6 +18,6 @@
 
 (7) Talumistasu ei maksta, kui selle suurus isiku omandis olevate kinnisasjade eest kokku on tehnovõrgu või -rajatise omaniku kohta alla viie euro.
 
-(8) Maa maksustamishinna suuruse arvutamisel lähtutakse Maa-ameti andmetest.
+(8) Maa maksustamishinna suuruse arvutamisel lähtutakse Maa- ja Ruumiameti andmetest.
 
 (9) Talumistasu võib 2024. aastal muutuda kuni 33 protsenti ja 2025. aastal kuni 66 protsenti 2022. aasta korralise hindamise ja 2001. aasta korralise hindamise tulemuste alusel määratud maa maksustamishindade alusel arvutatud talumistasude vahest.

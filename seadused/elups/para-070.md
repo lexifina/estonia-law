@@ -8,7 +8,7 @@
 
 (4) Maa heas põllumajandus- ja keskkonnaseisundis hoidmise nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Käesoleva paragrahvi lõikes 1 nimetatud nõuete täitmist kontrollivad PRIA ning oma pädevuse piires Põllumajandus- ja Toiduamet ning Keskkonnaamet.
+(5) Käesoleva paragrahvi lõikes 1 nimetatud nõuete täitmist kontrollivad PRIA ning oma pädevuse piires Põllumajandus- ja Toiduamet, Maa- ja Ruumiamet ning Keskkonnaamet.
 
 (6) Käesoleva paragrahvi lõikes 1 nimetatud nõuete kontrollimisel rakendatakse Euroopa Parlamendi ja nõukogu määruse (EL) nr 1306/2013 artikli 99 lõike 2 kohast varajase hoiatamise süsteemi.
 

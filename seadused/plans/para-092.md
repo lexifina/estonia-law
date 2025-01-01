@@ -1,6 +1,6 @@
 # § 92. Üldplaneeringu ülevaatamise kohustus
 
-(1) Üldplaneeringu vaatab üle kohaliku omavalitsuse volikogu iga viie aasta tagant. Kohaliku omavalitsuse volikogu esitab valdkonna eest vastutavale ministrile kokkuvõtte üldplaneeringu ülevaatamise tulemusest kuue kuu jooksul ülevaatamisest arvates.
+(1) Üldplaneeringu vaatab üle kohaliku omavalitsuse volikogu iga viie aasta tagant. Kohaliku omavalitsuse volikogu esitab Maa- ja Ruumiametile kokkuvõtte üldplaneeringu ülevaatamise tulemusest kuue kuu jooksul ülevaatamisest arvates.
 
 (2) Üldplaneeringu ülevaatamisega selgitatakse välja ja vaadatakse üle:
 

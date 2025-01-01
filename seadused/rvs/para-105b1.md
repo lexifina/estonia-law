@@ -10,7 +10,7 @@
 
 (3) Käesolevas paragrahvis sätestatud kinnisasja võõrandamist ei pea kooskõlastama Rahandusministeeriumiga ega taotlema selleks Vabariigi Valitsuse nõusolekut.
 
-(4) Käesoleva paragrahvi alusel maa võõrandamise või sellest keeldumise otsustab riigivara valitseja või Maa-amet. Võõrandamise otsuses määratakse müügi- ja asjaõiguslepingu sõlmimise tähtaeg, mis võib olla kuni kolm kuud maa võõrandamise otsuse tegemisest. Põhjendatud juhul võib otsustaja tähtaega pikendada.
+(4) Käesoleva paragrahvi alusel maa võõrandamise või sellest keeldumise otsustab riigivara valitseja või Maa- ja Ruumiamet. Võõrandamise otsuses määratakse müügi- ja asjaõiguslepingu sõlmimise tähtaeg, mis võib olla kuni kolm kuud maa võõrandamise otsuse tegemisest. Põhjendatud juhul võib otsustaja tähtaega pikendada.
 
 (5) Maa hinna järelmaksuga tasumisel koormatakse kinnisasi hüpoteegiga riigi kasuks. Järelmaksunõuete haldamisele, hüpoteegi seadmisele ja kustutamisele ning hüpoteegipidaja õiguste ja kohustuste täitmisele kohaldatakse maareformi seaduses sätestatut.
 

@@ -26,4 +26,4 @@
 
 (3) Käesoleva paragrahvi lõike 2 punkti 3 rakendamisel arvestatakse iga loaga seotud rikkumisi eraldi.
 
-(4) Loa andja teavitab loa kehtetuks tunnistamisest uuringuruumi asukoha kohaliku omavalitsuse üksust, Maa-ametit ja Kliimaministeeriumi.
+(4) Loa andja teavitab loa kehtetuks tunnistamisest uuringuruumi asukoha kohaliku omavalitsuse üksust, riigiasutust, kelle ülesanne on tagada riigi geoloogiaalane pädevus, ja Kliimaministeeriumi.

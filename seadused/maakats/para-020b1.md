@@ -2,7 +2,7 @@
 
 (1) [Kehtetu]
 
-(2) Notar on kohustatud kümne päeva jooksul pärast kinnistu või selle mõttelise osa võõrandamise tehingu tõestamist esitama katastripidajale võõrandaja kulul lepingu ärakirja. Ärakirja esitamise asemel võib notar Notarite Koja ja Maa-ameti kokkuleppe alusel, mis muu hulgas sisaldab andmete edastamise viisi, esitada katastripidajale tehingu õiendi, kus on järgmised andmed:
+(2) Notar on kohustatud kümne päeva jooksul pärast kinnistu või selle mõttelise osa võõrandamise tehingu tõestamist esitama katastripidajale võõrandaja kulul lepingu ärakirja. Ärakirja esitamise asemel võib notar Notarite Koja ja Maa- ja Ruumiameti kokkuleppe alusel, mis muu hulgas sisaldab andmete edastamise viisi, esitada katastripidajale tehingu õiendi, kus on järgmised andmed:
 
 - 1) notariaalregistri number;
 

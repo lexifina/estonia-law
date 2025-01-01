@@ -18,7 +18,7 @@
 
 - 7) ministeerium.
 
-(3) Seaduses või Vabariigi Valitsuse määruses sätestatud juhtudel täidab riigivara valitseja ülesandeid riigitulundusasutus ning maareformi seaduses ja selle alusel antud määrustes sätestatud juhtudel Maa-amet.
+(3) Seaduses või Vabariigi Valitsuse määruses sätestatud juhtudel täidab riigivara valitseja ülesandeid riigitulundusasutus ning maareformi seaduses ja selle alusel antud määrustes sätestatud juhtudel Maa- ja Ruumiamet.
 
 (3¹) Kui riigivara valitseja ülesandeid täidab riigitulundusasutus, kohaldatakse tema suhtes ministeeriumi kohta sätestatut. Käesoleva seaduse alusel Vabariigi Valitsuse pädevuses olevate küsimuste otsustamiseks esitatakse ettepanekud valdkonna eest vastutava ministri kaudu.
 

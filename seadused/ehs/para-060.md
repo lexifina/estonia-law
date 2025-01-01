@@ -37,3 +37,5 @@
 (4) Ehitisregistri veebilehe ja X-tee kaudu on juurdepääs kõikidele ehitisregistri andmetele, välja arvatud hooneregistri arhiivi andmed, täidetud ettekirjutusega seotud andmed, registrist kustutatud ehitise andmed ning sideettevõtja ja võrguvaldaja füüsilist taristut puudutav infovahetus.
 
 (5) Ehitisregistrile andmete esitamise teatise vorminõuded ja esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(6) Ehitisregistri andmeid säilitatakse tähtajatult. Ehitisregistri põhimääruses võib sätestada lühemad säilitamise tähtajad.

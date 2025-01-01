@@ -4,7 +4,7 @@
 
 (2) Käesoleva seaduse § 76 lõigetes 1 ja 2 nimetatud isikud ja asutused esitavad üldplaneeringu lähteseisukohtade ja keskkonnamõju strateegilise hindamise programmi kohta oma pädevusvaldkonnast lähtudes ettepanekud, samuti hinnangu keskkonnamõju strateegilise hindamise programmi asjakohasuse ja piisavuse kohta.
 
-(3) Valdkonna eest vastutaval ministril või tema volitatud ametnikul on õigus määrata lisaks lähteseisukohtades nimetatud koostöötegijatele ja kaasatavatele isikuid ning asutusi, kellega tuleb teha üldplaneeringu koostamisel koostööd või keda tuleb üldplaneeringu koostamisse kaasata.
+(3) Maa- ja Ruumiametil on õigus määrata lisaks lähteseisukohtades nimetatud koostöötegijatele ja kaasatavatele isikuid ning asutusi, kellega tuleb teha üldplaneeringu koostamisel koostööd või keda tuleb üldplaneeringu koostamisse kaasata.
 
 (4) Kui käesoleva seaduse § 76 lõigetes 1 ja 2 nimetatud isik või asutus ei ole oma ettepanekuid määratud tähtaja jooksul esitanud, loetakse, et ta ei soovi üldplaneeringu lähteseisukohtade ja keskkonnamõju strateegilise hindamise programmi kohta ettepanekuid esitada.
 

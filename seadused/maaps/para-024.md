@@ -1,6 +1,6 @@
 # § 24. Reservvaru kaevandatavaks ja kasutatavaks tunnistamine
 
-(1) Kaevandamisloa taotleja, loa omaja või taotluse esitamisest huvitatud isiku avalduse alusel võib valdkonna eest vastutav minister või maavarade registri vastutav töötleja tunnistada täiendavat geoloogilist uuringut nõudmata aktiivse reservvaru kaevandatavaks ja kasutatavaks maavaravaruks, kui on täidetud kõik järgmised tingimused:
+(1) Kaevandamisloa taotleja, loa omaja või taotluse esitamisest huvitatud isiku avalduse alusel võib valdkonna eest vastutav minister või riigiasutus, kelle ülesanne on tagada riigi geoloogiaalane pädevus, tunnistada täiendavat geoloogilist uuringut nõudmata aktiivse reservvaru kaevandatavaks ja kasutatavaks maavaravaruks, kui on täidetud kõik järgmised tingimused:
 
 - 1) maardla, milles reservvaru paikneb, on lihtsa ja ühtlase ehitusega;
 

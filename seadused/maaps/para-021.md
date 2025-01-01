@@ -4,9 +4,9 @@
 
 (1¹) Maavarade registri asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Järvelubja, järvemuda, meremuda, kruusa, liiva, lubjakivi, dolokivi, savi ja turba kohta maavarade registri kande tegemise otsustab maavarade registri vastutav töötleja.
+(2) Järvelubja, järvemuda, meremuda, kruusa, liiva, lubjakivi, dolokivi, savi ja turba kohta maavarade registri kande tegemise otsustab riigiasutus, kelle ülesanne on tagada riigi geoloogiaalane pädevus.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi kohta maavarade registri kande tegemise otsustab valdkonna eest vastutav minister, küsides maavarade komisjoni arvamust.
+(3) Käesoleva paragrahvi lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi kohta maavarade registri kande tegemise otsustab riigiasutus, kelle ülesanne on tagada riigi geoloogiaalane pädevus, küsides maavarade komisjoni arvamust.
 
 (4) Uuringuloata kameraaltöö põhjal saadud geoloogilise teabe alusel era- või munitsipaalmaa kohta maavarade registrisse kande tegemiseks, kui kande tulemusena tekib kinnisasjale maardla, on vajalik kinnisasja omaniku nõusolek.
 

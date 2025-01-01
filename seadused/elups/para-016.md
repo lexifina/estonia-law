@@ -22,4 +22,4 @@
 
 - 3) taotluses või taotluse menetluse käigus on teadlikult esitatud valeandmeid.
 
-(9) Taotluse vastavust toetuse saamise nõuetele kontrollib PRIA, Põllumajandus- ja Toiduamet või Keskkonnaamet toetuse andmise tingimustes sätestatud juhul ja ulatuses.
+(9) Taotluse vastavust toetuse saamise nõuetele kontrollib PRIA, Põllumajandus- ja Toiduamet, Maa- ja Ruumiamet või Keskkonnaamet toetuse andmise tingimustes sätestatud juhul ja ulatuses.

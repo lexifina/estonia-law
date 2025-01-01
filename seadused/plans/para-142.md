@@ -12,7 +12,7 @@
 
 (3) Kui üldplaneeringu põhilahenduse muutmise ettepanekut sisaldava detailplaneeringu koostamisel on nõutav keskkonnamõju strateegilise hindamise korraldamine, lähtutakse detailplaneeringu menetlemisel üldplaneeringu menetlemisele ettenähtud nõuetest.
 
-(4) Valdkonna eest vastutaval ministril või tema volitatud ametnikul on õigus määrata täiendavalt isikuid ja asutusi, kellega tuleb teha üldplaneeringu põhilahenduse muutmise ettepanekut sisaldava detailplaneeringu koostamisel koostööd või keda tuleb üldplaneeringu koostamisse kaasata.
+(4) Maa- ja Ruumiametil on õigus määrata täiendavalt isikuid ja asutusi, kellega tuleb teha üldplaneeringu põhilahenduse muutmise ettepanekut sisaldava detailplaneeringu koostamisel koostööd või keda tuleb üldplaneeringu koostamisse kaasata.
 
 (5) Üldplaneeringu põhilahenduse muutmise ettepanekut sisaldava detailplaneeringu puhul kohaldatakse käesoleva seaduse §-s 90 sätestatud nõudeid.
 

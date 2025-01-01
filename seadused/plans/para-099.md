@@ -2,7 +2,7 @@
 
 (1) Kohaliku omavalitsuse eriplaneeringu eelvalik tehakse koostöös valitsusasutustega, kelle valitsemisalas olevaid küsimusi kohaliku omavalitsuse eriplaneering käsitleb.
 
-(2) Kohaliku omavalitsuse eriplaneeringu eelvaliku koostamisse kaasatakse valdkonna eest vastutav minister, isikud, kelle õigusi võib planeering puudutada, isikud, kes on avaldanud soovi olla eelvaliku tegemisse kaasatud, samuti isikud ja asutused, kellel võib olla põhjendatud huvi eeldatavalt kaasneva olulise keskkonnamõju või kohaliku omavalitsuse eriplaneeringu elluviimise vastu, sealhulgas valitsusvälised keskkonnaorganisatsioonid neid ühendava organisatsiooni kaudu.
+(2) Kohaliku omavalitsuse eriplaneeringu eelvaliku koostamisse kaasatakse Maa- ja Ruumiamet, isikud, kelle õigusi võib planeering puudutada, isikud, kes on avaldanud soovi olla eelvaliku tegemisse kaasatud, samuti isikud ja asutused, kellel võib olla põhjendatud huvi eeldatavalt kaasneva olulise keskkonnamõju või kohaliku omavalitsuse eriplaneeringu elluviimise vastu, sealhulgas valitsusvälised keskkonnaorganisatsioonid neid ühendava organisatsiooni kaudu.
 
 (3) Kohaliku omavalitsuse eriplaneeringu eelvaliku tegemisse võib kaasata isiku, kelle huve planeering võib puudutada. Kui kohaliku omavalitsuse eriplaneeringu koostamise korraldaja kaasab käesolevas lõikes nimetatud isiku, kohaldatakse tema suhtes käesoleva paragrahvi lõikes 2 nimetatud isiku ja asutuse suhtes sätestatut.
 

@@ -2,7 +2,7 @@
 
 (1) Üldgeoloogilise uurimistöö loa või uuringuloa saamiseks esitatakse loa andjale taotlus.
 
-(2) Loa andja saadab üldgeoloogilise uurimistöö loa või uuringuloa taotluse arvamuse saamiseks viivitamata maavarade registri vastutavale töötlejale, kes esitab oma arvamuse kirjalikult kümne päeva jooksul taotluse saamisest arvates.
+(2) Loa andja saadab üldgeoloogilise uurimistöö loa või uuringuloa taotluse arvamuse saamiseks viivitamata riigiasutusele, kelle ülesanne on tagada riigi geoloogiaalane pädevus, kes esitab oma arvamuse kirjalikult kümne päeva jooksul taotluse saamisest arvates.
 
 (3) Loa andja saadab uuringuloa taotluse uuringuruumi ja selle teenindusala asukoha riigivara valitseja volitatud asutusele, selle puudumise korral riigivara valitsejale, kes annab nõusoleku riigile kuuluva kinnisasja kasutamiseks või keeldub selle andmisest 30 päeva jooksul taotluse saamisest arvates. Käesolevas lõikes sätestatu ei kohaldu maareformi seaduse § 31 lõikes 2 nimetatud maale.
 

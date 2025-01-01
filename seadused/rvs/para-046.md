@@ -8,7 +8,7 @@
 
 (2) Hindamisaruande võib koostada käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõuet järgimata, kui:
 
-- 1) hariliku väärtuse on hinnanud Maa-amet;
+- 1) hariliku väärtuse on hinnanud Maa- ja Ruumiamet;
 
 - 2) harilikku väärtust ei ole võimalik hinnata aktiivse turu puudumise tõttu ja võõrandamise tasus lepitakse kokku muudel põhjendatud alustel;
 

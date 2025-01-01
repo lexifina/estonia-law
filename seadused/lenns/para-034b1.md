@@ -16,6 +16,6 @@
 
 (7) Lennuvälja lähiümbruse mõõtmed ja kõrguspiirangud sõltuvad lennuraja pikkusest, lennutegevuse laadist ning lennuvälja varustatusest lennujuhtimis- ning raadionavigatsiooniseadmetega. Kopteriväljaku lähiümbruse mõõtmed ning kõrguspiirangud sõltuvad kopteri lennuklassist, lennutegevuse laadist ja kopteriväljaku varustatusest lennujuhtimis- ning raadionavigatsiooniseadmetega. Täpsed lähiümbruse mõõtmed ja kõrguspiirangud kehtestab Transpordiamet, arvestades käesoleva paragrahvi lõike 8 alusel kehtestatud lähiümbruse mõõtmeid ja kõrguspiirangute miinimum- ja maksimummõõtmeid.
 
-(7¹) Transpordiamet edastab kehtestatud lähiümbruse mõõtmed Maa-ametile maakatastrisse kandmiseks. Lähiümbruse mõõtmeid peab kohalik omavalitsus arvestama üld- ja detailplaneeringute koostamisel.
+(7¹) Transpordiamet edastab kehtestatud lähiümbruse mõõtmed Maa- ja Ruumiametile maakatastrisse kandmiseks. Lähiümbruse mõõtmeid peab kohalik omavalitsus arvestama üld- ja detailplaneeringute koostamisel.
 
 (8) Lennuvälja lähiümbruse mõõtmed ja kõrguspiirangute miinimum- ja maksimummõõtmed ning lähiümbruse mõõtmete ja kõrguspiirangute miinimumnõuded lennuraja klassifikatsiooni kaupa ja kopteriväljaku lähiümbruse mõõtmed ja kõrguspiirangute miinimum- ja maksimummõõtmed ning lähiümbruse mõõtmete ja kõrguspiirangute miinimumnõuded kopteri lennuklassi alusel kehtestab valdkonna eest vastutav minister määrusega.

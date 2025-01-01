@@ -6,7 +6,7 @@
 
 (2) Register asutatakse, selle pidamise põhimäärus kinnitatakse ja volitatud töötleja määratakse valdkonna eest vastutava ministri poolt avaliku teabe seaduses sätestatud korras, arvestades käesoleva peatüki erisusi.
 
-(3) Registri vastutav töötleja on Maa-amet.
+(3) Registri vastutav töötleja on Maa- ja Ruumiamet.
 
 (4) Registri vastutav töötleja korraldab registri pidamise käigus kohanimede süsteemse hõive ning eritlemise, et tagada kõigi kohanimede ja nimeobjektide ruumikujude vastavus tegelikule kasutusele. Vajaduse korral teeb registri vastutav töötleja ettepanekuid ruumiandmekogumites ja maakaartidel kasutatavate nimede vastavusse viimiseks kohanimedele esitatavate nõuetega ja tegeliku nimekasutusega.
 
