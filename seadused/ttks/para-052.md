@@ -36,13 +36,13 @@
 
 - 12) [Kehtetu]
 
-(1¹) Sotsiaalhoolekande seaduses sätestatud ööpäevaringse erihooldusteenuse osutamise käigus osutatud iseseisvat õendusabi rahastatakse riigieelarvest Sotsiaalkindlustusameti kaudu ööpäevaringse erihooldusteenuse maksimaalse maksumuse hulgas.
+(1¹) Sotsiaalhoolekande seaduses sätestatud ööpäevaringse erihooldusteenuse osutamise käigus osutatud iseseisvat õendusabi rahastatakse riigieelarvest Tervisekassa kaudu ja riigieelarves Tervisekassa eelarvesse ettenähtud vahenditest Tervisekassa tervishoiuteenuste loetelus sätestatud alustel, tingimustel ja korras.
 
 (1²) Eriolukorra, erakorralise seisukorra või sõjaseisukorraga seotud hüvitisi ja teenuste eest tasumist võib rakendada kuni vajaduse äralangemiseni, kuid mitte kauem kui 60 kalendripäeva pärast eriolukorra, erakorralise seisukorra või sõjaseisukorra lõppemist.
 
 (1³) Vabariigi Valitsus võib määrusega kehtestada käesoleva paragrahvi lõike 1 punktides 2¹–2⁴ nimetatud hüvitiste ning teenuste eest maksmise tingimused ja korra.
 
-(2) Riigieelarvest Justiitsministeeriumi kaudu rahastatakse:
+(2) Riigieelarvest Justiits- ja Digiministeeriumi kaudu rahastatakse:
 
 - 1) [Kehtetu]
 
