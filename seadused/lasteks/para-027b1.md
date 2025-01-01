@@ -1,23 +1,5 @@
-# § 27¹. Abivajava lapse väljaselgitamine
+# § 27¹. Lapsega töötava isiku teade abivajavast lapsest
 
-(1) Lapse rahvastikuregistrisse kantud elukoha järgsel kohaliku omavalitsuse üksusel on õigus abivajava lapse väljaselgitamise eesmärgil töödelda sotsiaalteenuste ja -toetuste andmeregistris selliste laste andmeid, kelle puhul on Sotsiaalkindlustusametile esitatud puude raskusastme tuvastamise taotlus puuetega inimeste sotsiaaltoetuste seaduse kohaselt.
+(1) Alus-, põhi-, kesk-, kutse- ja huvihariduse ning lastehoiu õpetaja või tugispetsialist, lastehoius töötav lapsehoidja, laste hoolekandeasutuse töötaja, noorsootöötaja või lapsega töötav treener, huviringi juhendaja, tervishoiutöötaja, politseiametnik või ohvriabitöötaja teatab töös või kutsetegevuses märgatud abivajavast lapsest käesoleva seaduse § 27 kohaselt, edastades vähimas vajalikus ulatuses temale teadaolevad § 34² lõigetes 3 ja 4 nimetatud andmed. Teatada võib ka asutuses selleks määratud kontaktisiku kaudu.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud eesmärgil töötleb kohaliku omavalitsuse üksus järgmisi isikuandmeid:
-
-- 1) lapse ees- ja perekonnanimi;
-
-- 2) lapse elu- ja viibimiskoht;
-
-- 3) lapse isikukood;
-
-- 4) info puude raskusastme tuvastamise või mittetuvastamise kohta;
-
-- 5) info harvikhaigusega lapsele puudega lapse sotsiaaltoetuse määramise kohta;
-
-- 6) puude raskusastme tuvastamise korral puude raskusaste, kestus ja funktsiooni kõrvalekalle;
-
-- 7) vanema või eestkostja nimi ja isikukood või juriidilise isiku registrikood ja kontaktandmed;
-
-- 8) vanema või eestkostja rahvastikuregistrijärgne elukoht ja viibimiskoht;
-
-- 9) lapse surmakuupäev.
+(2) Lastekaitsetöötaja võib anda käesoleva paragrahvi lõike 1 alusel abivajavast lapsest teatanud isikule teavet juhtumi menetluse alustamise kohta, kui see on vajalik lapse heaolu toetamiseks.

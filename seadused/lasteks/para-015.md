@@ -24,7 +24,11 @@
 
 - 4) lastekaitsealase teavitustegevuse korraldamine;
 
-- 5) kohaliku omavalitsuse üksuse lastekaitsetöötajate töönõustamise korraldamine;
+- 4¹) lastekaitsetöötajate täienduskoolituse korraldamine;
+
+- 4²) vanemlike oskuste arendamine, sellega seotud täienduskoolituste ja ennetustegevuste korraldamine;
+
+- 5) [Kehtetu]
 
 - 6) lasteabitelefoni 116 111 pidamine;
 
@@ -32,6 +36,8 @@
 
 - 7) riikliku ja haldusjärelevalve teostamine käesolevas seaduses sätestatud alustel.
 
-(4) Käesoleva paragrahvi lõike 3 punktides 4–6 loetletud ülesannete täitmise võib halduslepinguga anda üle eraõiguslikule isikule.
+(3¹) Käesoleva paragrahvi lõike 3 punktis 4¹ nimetatud lastekaitsetöötajate täienduskoolituse tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(4) Käesoleva paragrahvi lõike 3 punktis 4 loetletud ülesannete täitmise võib halduslepinguga anda üle eraõiguslikule isikule.
 
 (5) Sotsiaalkindlustusamet täidab keskasutusena nõukogu määruse (EL) 2019/1111, mis käsitleb kohtualluvust, abieluasjade ja vanemliku vastutusega seotud kohtuasjades tehtud lahendite tunnustamist ja täitmist ning rahvusvahelisi lapserööve (uuesti sõnastatud) (ELT L 178, 02.07.2019, lk 1–115), artikli 79 punktides a, b, f ja g ning artiklites 80 ja 82 ette nähtud ülesandeid.
