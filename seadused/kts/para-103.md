@@ -10,6 +10,6 @@
 
 (4) Aukohtu otsuse peale võivad kohtutäitur, pankrotihaldur, saneerimisnõustaja ja usaldusisik esitada kaebuse halduskohtule.
 
-(5) Aukohus edastab oma otsuse viivitamata Justiitsministeeriumile. Justiitsministeeriumil on õigus nõuda aukohtumenetluse asjades tutvumiseks ka muid aukohtumenetluse dokumente.
+(5) Aukohus edastab oma otsuse viivitamata Justiits- ja Digiministeeriumile. Justiits- ja Digiministeeriumil on õigus nõuda aukohtumenetluse asjades tutvumiseks ka muid aukohtumenetluse dokumente.
 
-(6) Justiitsministeerium võib esitada aukohtu otsuse peale halduskohtule protesti 30 päeva jooksul aukohtu otsuse kättesaamisest arvates.
+(6) Justiits- ja Digiministeerium võib esitada aukohtu otsuse peale halduskohtule protesti 30 päeva jooksul aukohtu otsuse kättesaamisest arvates.

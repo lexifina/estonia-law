@@ -6,4 +6,4 @@ Aukohus võib lahendada:
 
 - 2) kohtutäituri, pankrotihalduri, saneerimisnõustaja või usaldusisiku käitumise kohta esitatud kaebusi;
 
-- 3) kohtutäituri, pankrotihalduri, saneerimisnõustaja või usaldusisiku tegevuse kohta esitatud kaebusi või distsiplinaarasju, samuti asju, mille on arutamiseks andnud Justiitsministeerium.
+- 3) kohtutäituri, pankrotihalduri, saneerimisnõustaja või usaldusisiku tegevuse kohta esitatud kaebusi või distsiplinaarasju, samuti asju, mille on arutamiseks andnud Justiits- ja Digiministeerium.
