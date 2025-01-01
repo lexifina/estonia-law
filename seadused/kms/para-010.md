@@ -6,9 +6,9 @@
 
 - 1) osutatakse Eestis asuva kinnisasjaga seotud teenust, sealhulgas ehitamine, hindamine ja hooldamine ning kinnisasja võõrandamiseks, ehitamise ettevalmistamiseks ja korraldamiseks osutatav teenus ning majutusteenus;
 
-- 2) osutatakse Eestis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusteenust või messi või näitusega seotud teenust isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik. Teenuse hulka arvatakse ka asjaomase ürituse korraldamine ja kõrvalteenuse osutamine;
+- 2) osutatakse Eestis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusteenust või messi või näitusega seotud teenust isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik, välja arvatud juhul, kui teenust osutatakse voogedastuse teel või muul viisil virtuaalselt. Teenuse hulka arvatakse ka asjaomase ürituse korraldamine ja kõrvalteenuse osutamine;
 
-- 2¹) osutatakse Eestis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusüritusele või messile või näitusele sissepääsu teenust või sissepääsuteenusega seotud kõrvalteenust teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele või ettevõtlusega tegelevale ühendusevälise riigi isikule;
+- 2¹) osutatakse Eestis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusüritusele või messile või näitusele sissepääsu teenust või sissepääsuteenusega seotud kõrvalteenust teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele või ettevõtlusega tegelevale ühendusevälise riigi isikule, välja arvatud juhul, kui nimetatud üritustel osalemine on virtuaalne;
 
 - 3) osutatakse Eestis reisijateveo teenust, kaasa arvatud reisijate isikliku pagasi ja isikliku transpordivahendi vedu;
 
@@ -40,9 +40,9 @@
 
 - 1) osutatakse välisriigis asuva kinnisasjaga seotud teenust, sealhulgas ehitamine, hindamine ja hooldamine ning kinnisasja võõrandamiseks, ehitamise ettevalmistamiseks ja korraldamiseks osutatav teenus ning majutusteenus;
 
-- 2) osutatakse välisriigis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusteenust või messi või näitusega seotud teenust isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik. Teenuse hulka arvatakse ka asjaomase ürituse korraldamine ja kõrvalteenuse osutamine;
+- 2) osutatakse välisriigis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusteenust või messi või näitusega seotud teenust isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik, välja arvatud juhul, kui teenust osutatakse voogedastuse teel või muul viisil virtuaalselt. Teenuse hulka arvatakse ka asjaomase ürituse korraldamine ja kõrvalteenuse osutamine;
 
-- 2¹) osutatakse välisriigis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusüritusele või messile või näitusele sissepääsu teenust või sissepääsuteenusega seotud kõrvalteenust maksukohustuslasele või piiratud maksukohustuslasele või ettevõtlusega tegelevale ühendusevälise riigi isikule;
+- 2¹) osutatakse välisriigis kultuuri-, kunsti-, spordi-, haridus-, teadus- või meelelahutusüritusele või messile või näitusele sissepääsu teenust või sissepääsuteenusega seotud kõrvalteenust maksukohustuslasele või piiratud maksukohustuslasele või ettevõtlusega tegelevale ühendusevälise riigi isikule, välja arvatud juhul, kui nimetatud üritustel osalemine on virtuaalne;
 
 - 3) tehakse tööd välisriigis asuva vallasasjaga või hinnatakse välisriigis asuvat vallasasja ning käesolevas punktis nimetatud teenuseid osutatakse isikule, kes ei ole üheski liikmesriigis maksukohustuslasena ega piiratud maksukohustuslasena registreeritud isik ega ettevõtlusega tegelev ühendusevälise riigi isik;
 

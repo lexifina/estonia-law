@@ -44,7 +44,9 @@
 
 - 16) isik, kelle andmeid kogutakse vedelkütuse seaduse alusel;
 
-- 17) makseteenuse pakkuja käibemaksuseaduse § 36¹ tähenduses ja makse saaja, kelle andmeid töödeldakse käibemaksuseaduse § 36¹ alusel.
+- 17) makseteenuse pakkuja käibemaksuseaduse § 36¹ tähenduses ja makse saaja, kelle andmeid töödeldakse käibemaksuseaduse § 36¹ alusel;
+
+- 18) käibemaksuseaduse § 19 lõikes 1¹ nimetatud isik ja väikeettevõtete erikorra rakendaja käibemaksuseaduse § 19¹ tähenduses.
 
 (2¹) Registris peetakse eraldi arvestust iga registrisse kantud isiku käesolevast seadusest, maksuseadusest, hasartmänguseadusest, vedelkütuse seadusest ja tollialastest õigusaktidest tulenevate õiguste ja kohustuste kohta, samuti käesoleva seaduse § 1 lõikes 6 nimetatud rahaliste kohustuste ning nende täitmise kohta.
 
