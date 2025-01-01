@@ -50,6 +50,6 @@
 
 - 4) edasine tegevuskava.
 
-(7) Pärast lõikes 6 nimetatud mõjude järelhindamise aruande koostamist esitatakse see Vabariigi Valitsusele ja reglemendi § 21 lõikes 1 sätestatud korras Riigikogule. Aruande koostanud ministeerium saadab nimetatud aruande ka puudutatud huvirühma esindajale ja Justiitsministeeriumile.
+(7) Pärast lõikes 6 nimetatud mõjude järelhindamise aruande koostamist esitatakse see Vabariigi Valitsusele ja reglemendi § 21 lõikes 1 sätestatud korras Riigikogule. Aruande koostanud ministeerium saadab nimetatud aruande ka puudutatud huvirühma esindajale ja Justiits- ja Digiministeeriumile.
 
 (8) Kaasatud huvirühmade arvamuste ja ettepanekute arvestamine vormistatakse reglemendi § 4 lõike 2 alusel kehtestatud kaasamise hea tava korras ja esitatakse seletuskirja lisana.

@@ -12,4 +12,4 @@
 
 (5) Pankroti väljakuulutamisel Euroopa Parlamendi ja nõukogu määruse (EL) 2015/848 maksejõuetusmenetluse kohta (ELT L 141, 05.06.2015, lk 19–72) alusel võlgniku suhtes, kes on kantud Eestis äriregistrisse või mittetulundusühingute ja sihtasutuste registrisse või kellel on Eestis tegevuskoht, on pankrotiteate avaldamiseks kohustatud pankrotihaldur või pankrotimenetluse algatanud riigi pädev asutus. Lisaks käesoleva paragrahvi lõikes 2 sätestatud andmetele märgitakse teates, kas pankrotimenetlus algatati määruse artikli 3 lõike 1 või 2 alusel ning millise riigi õigust pankrotimenetlusele kohaldatakse.
 
-(6) Kui teate avaldamist taotletakse Euroopa Parlamendi ja nõukogu määruse (EL) 2015/848 artikli 28 lõike 2 alusel, avaldab Justiitsministeerium teate väljaandes Ametlikud Teadaanded.
+(6) Kui teate avaldamist taotletakse Euroopa Parlamendi ja nõukogu määruse (EL) 2015/848 artikli 28 lõike 2 alusel, avaldab Justiits- ja Digiministeerium teate väljaandes Ametlikud Teadaanded.
