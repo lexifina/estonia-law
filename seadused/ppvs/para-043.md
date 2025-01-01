@@ -4,7 +4,7 @@
 
 (2) Politsei- ja Piirivalveameti peadirektori nimetab ametikohale viieks aastaks Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul, kuulates ära Riigikogu õiguskomisjoni arvamuse.
 
-(3) Politsei- ja Piirivalveameti peadirektoriks võib nimetada isiku, kellel on pikaajaline suure organisatsiooni juhtimise kogemus või pikaajaline juhtimiskogemus Siseministeeriumis, Justiitsministeeriumis, Kaitseministeeriumis, Politsei- ja Piirivalveametis, Kaitsepolitseiametis, Välisluureametis, Päästeametis, Maksu- ja Tolliametis, prokuratuuris, vanglateenistuses või kohtus.
+(3) Politsei- ja Piirivalveameti peadirektoriks võib nimetada isiku, kellel on pikaajaline suure organisatsiooni juhtimise kogemus või pikaajaline juhtimiskogemus Siseministeeriumis, Justiits- ja Digiministeeriumis, Kaitseministeeriumis, Politsei- ja Piirivalveametis, Kaitsepolitseiametis, Välisluureametis, Päästeametis, Maksu- ja Tolliametis, prokuratuuris, vanglateenistuses või kohtus.
 
 (4) Kaitsepolitseiameti peadirektori nimetab ametikohale viieks aastaks Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul, kuulates ära Riigikogu õiguskomisjoni ja Riigikogu julgeolekuasutuste järelevalve komisjoni arvamuse.
 

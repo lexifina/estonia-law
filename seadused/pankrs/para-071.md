@@ -8,9 +8,9 @@
 
 - 2) vääritu teo eest, mis on vastuolus üldtunnustatud kõlblusnormidega või mis vähendab usaldust pankrotihalduri kutse vastu, sõltumata sellest, kas tegu on pandud toime pankrotihalduri kohustusi täites;
 
-- 3) käesoleva paragrahvi lõikes 1 nimetatud rikkumise eest, kui Justiitsministeerium on andnud asja arutamise aukohtule.
+- 3) käesoleva paragrahvi lõikes 1 nimetatud rikkumise eest, kui Justiits- ja Digiministeerium on andnud asja arutamise aukohtule.
 
-(3) Koja aukohus ei aruta ega karista distsiplinaarkorras koja liikmeks olevat advokaati. Koja aukohus võib taotleda advokatuuri aukohtult advokaadi suhtes aukohtumenetluse algatamist. Justiitsministeerium võib taotleda advokatuuri aukohtumenetluse algatamist vastavalt advokatuuriseaduse § 16 lõikele 4 või koja aukohtumenetluse algatamist vastavalt kohtutäituri seaduse § 101 lõikele 2.
+(3) Koja aukohus ei aruta ega karista distsiplinaarkorras koja liikmeks olevat advokaati. Koja aukohus võib taotleda advokatuuri aukohtult advokaadi suhtes aukohtumenetluse algatamist. Justiits- ja Digiministeerium võib taotleda advokatuuri aukohtumenetluse algatamist vastavalt advokatuuriseaduse § 16 lõikele 4 või koja aukohtumenetluse algatamist vastavalt kohtutäituri seaduse § 101 lõikele 2.
 
 (4) Koja aukohtu määratavad distsiplinaarkaristused on:
 

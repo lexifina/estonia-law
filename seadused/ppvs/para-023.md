@@ -1,6 +1,6 @@
 # § 23. Registrisse andmete esitamine
 
-(1) Käesoleva seaduse § 22 lõike 1 punktis 1 nimetatud andmeid esitavad Politsei- ja Piirivalveamet, Kaitsepolitseiamet, prokuratuur, Maksu- ja Tolliamet, kohus kohtumenetluses olevate asjade ning Justiitsministeerium jõustunud kohtuotsuste puhul.
+(1) Käesoleva seaduse § 22 lõike 1 punktis 1 nimetatud andmeid esitavad Politsei- ja Piirivalveamet, Kaitsepolitseiamet, prokuratuur, Maksu- ja Tolliamet, kohus kohtumenetluses olevate asjade ning Justiits- ja Digiministeerium jõustunud kohtuotsuste puhul.
 
 (2) Käesoleva seaduse § 22 lõike 1 punktis 2 nimetatud andmeid esitab Politsei- ja Piirivalveamet.
 
