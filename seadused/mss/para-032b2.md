@@ -1,6 +1,6 @@
 # § 32². Vabamüügi sertifikaadi väljastamine
 
-(1) Terviseamet väljastab Eestis registreeritud tootjale või volitatud esindajale taotluse alusel meditsiiniseadme ekspordiks vabamüügi sertifikaadi, mis tõendab, et tootja või volitatud esindaja registreeritud tegevuskoht on Eesti Vabariigis ning CE-märgist kandvat asjaomast meditsiiniseadet võib Euroopa Liidus turustada.
+(1) Ravimiamet väljastab Eestis registreeritud tootjale või volitatud esindajale taotluse alusel meditsiiniseadme ekspordiks vabamüügi sertifikaadi, mis tõendab, et tootja või volitatud esindaja registreeritud tegevuskoht on Eesti Vabariigis ning CE-märgist kandvat asjaomast meditsiiniseadet võib Euroopa Liidus turustada.
 
 (2) Vabamüügi sertifikaat koostatakse inglise keeles ja ühes eksemplaris ning väljastatakse paberil.
 

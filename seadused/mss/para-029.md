@@ -34,4 +34,4 @@
 
 (4) Meditsiiniseadmete ja abivahendite andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Meditsiiniseadmete ja abivahendite andmekogu vastutav töötleja on Terviseamet.
+(5) Meditsiiniseadmete ja abivahendite andmekogu vastutav töötleja on Ravimiamet.
