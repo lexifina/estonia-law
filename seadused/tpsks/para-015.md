@@ -1,3 +1,3 @@
 # § 15. Nõuded sordinime kohta
 
-Sordinimi peab vastama nõuetele, mis on kehtestatud komisjoni määrusega (EÜ) nr 637/2009, millega kehtestatakse rakenduseeskirjad seoses põllumajandustaimesortide ja -köögiviljasortide nimede sobivusega (ELT L 191, 23.07.2009, lk 10–14).
+Sordinimi peab vastama nõuetele, mis on kehtestatud komisjoni rakendusmäärusega (EL) 2021/384, milles käsitletakse põllumajandustaimesortide ja köögiviljasortide nimede sobivust ning millega tunnistatakse kehtetuks määrus (EÜ) nr 637/2009 (ELT L 74, 04.03.2021, lk 27–34).

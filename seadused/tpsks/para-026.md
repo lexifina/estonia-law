@@ -23,3 +23,5 @@
 (6) Sordi vastavuse geneetiliste ressursside säilitamiseks ettenähtud põllu- või köögiviljakultuuri sordile teeb kindlaks registripidaja.
 
 (7) [Kehtetu]
+
+(8) Puuvilja- ja marjakultuuri tuntud sort võetakse sordilehte, kui see vastab käesoleva paragrahvi lõike 1 punktides 1 ja 3 sätestatud nõuetele.

@@ -4,7 +4,7 @@
 
 (1¹) Geneetiliste ressursside säilitamiseks ettenähtud sordi sordilehte võtmine on menetlus, mille käigus tehakse kindlaks sordi vastavus käesoleva seaduse §-s 10 sätestatud nõuetele.
 
-(2) Nõuetekohane sort võetakse sordilehte sordi omaniku või sordi säilitaja esitatud taotluse alusel. Registripidaja avaldab andmed laekunud taotluste kohta veebilehel ja Põllumajandus- ja Toiduameti ametlikus väljaandes.
+(2) Nõuetekohane sort ning puuvilja- ja marjakultuuri tuntud sort võetakse sordilehte sordi omaniku või sordi säilitaja esitatud taotluse alusel. Registripidaja avaldab andmed laekunud taotluste kohta veebilehel ja Põllumajandus- ja Toiduameti ametlikus väljaandes.
 
 (3) Sordi säilitaja käesoleva seaduse tähenduses on sordi omanik või isik, kes sordi registreerimise korral tagab, et sort vastab eristatavuse, ühtlikkuse ja püsivuse nõuetele (edaspidi sordi säilimine).
 

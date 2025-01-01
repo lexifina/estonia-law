@@ -2,7 +2,11 @@
 
 (1) Majanduskatsete tulemused kajastatakse aruandes, mis esitatakse registripidajale.
 
+(1¹) Puuvilja- ja marjakultuuri tuntud sordi kohta esitatakse registripidajale nõuetele vastav sordikirjeldus.
+
 (2) Registripidaja teeb majanduskatsete tulemuste põhjal ja sordi majanduslikku viljelusväärtust arvestades sordi sordilehte võtmise või sordilehte võtmisest keeldumise otsuse viimase katseaasta majanduskatsete aruande saamise aasta 31. detsembriks.
+
+(2¹) Registripidaja teeb talle esitatud puuvilja- ja marjakultuuri tuntud sordi sordikirjelduse alusel sordilehte võtmise või sellest keeldumise otsuse kahe kalendrikuu jooksul sordikirjelduse esitamisest arvates.
 
 (3) Geneetiliste ressursside säilitamiseks ettenähtud sordi sordilehte võtmise või sordilehte võtmisest keeldumise otsuse teeb registripidaja enne 1. veebruari esitatud taotluse ja sellele lisatud dokumentide alusel kahe kalendrikuu jooksul, arvestades põllu- ja köögiviljakultuuride geneetiliste ressursside säilitamise korraldamisega tegeleva asutuse arvamust. Põllu- ja köögiviljakultuuride geneetiliste ressursside säilitamisega tegelev asutus on Regionaal- ja Põllumajandusministeerium.
 
