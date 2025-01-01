@@ -6,7 +6,7 @@
 
 - 1) haiguste ennetamiseks või raviks osutatud tervishoiuteenus (tervishoiuteenuse hüvitis);
 
-- 2) ravim või meditsiiniseade (ravimihüvitis, täiendav ravimihüvitis ja meditsiiniseadmehüvitis).
+- 2) ravim või meditsiiniseade (ravimihüvitis, meditsiiniseadmehüvitis ning täiendav ravimi- ja meditsiiniseadmehüvitis).
 
 (3) Tervisekassa kulud ravimihüvitisele ei või ületada tervishoiukulude aastaeelarves 20 protsenti tervishoiuteenuse hüvitise kuludest. Haigestumise prognoosimatust kasvust tulenevate ravimihüvitise täiendavate kulude katmiseks võib Tervisekassa nõukogu otsusega kasutada Tervisekassa seaduse §-s 39¹ sätestatud riskireservi vahendeid.
 

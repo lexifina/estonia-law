@@ -24,7 +24,7 @@
 
 - 3. jagu Teisene arvamus
 
-- 4. jagu Ravimihüvitis, täiendav ravimihüvitis ja meditsiiniseadmehüvitis
+- 4. jagu Ravimihüvitis, meditsiiniseadmehüvitis ning täiendav ravimi- ja meditsiiniseadmehüvitis
 
 - 5. jagu Rahalised hüvitised
 
