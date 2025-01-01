@@ -22,7 +22,7 @@
 
 (4) Käesoleva paragrahvi lõikes 1¹ nimetatud isik kannab jäätmetekitajalt vastuvõetud probleemtoodetest tekkinud jäätmete käitlemise kulud.
 
-(4¹) Kui tootjale tagastataval mootorsõidukil puuduvad varem selle mootorsõiduki komplektis olnud materjalimahukuselt või tehniliselt olulised osad nagu kere, sillad, mootor, käigukast, katalüsaator või elektrooniline juhtplokk või kui mootorsõidukile on lisatud muid jäätmeid, võib tootja jäätmevaldajalt nõuda osalist jäätmekäitluskulude kandmist, võttes arvesse puuduvate osade materjali väärtuse tagastatavas sõidukis ja sõidukile lisatud jäätmete käitluskulud.
+(4¹) [Kehtetu]
 
 (4²) Kui tootjale tagastatavast elektri- ja elektroonikaseadmetest tekkinud jäätmed ei ole algse seadmega võrreldes komplektsed ning neis puuduvad varem seadme komplektis või koostises olnud materjalimahukuselt ja maksumuselt või jäätmete ohtlikkuse seisukohalt olulised osad või kui seadmele on lisatud muid jäätmeid, võib tootja jäätmevaldajalt nõuda osalist jäätmekäitluskulude kandmist. Vaidlused seadme komplektsuse üle lahendab linna- või vallavalitsuse volitatud isik.
 
