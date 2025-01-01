@@ -1,6 +1,6 @@
 # § 100. Mootorsõiduki juhtimisõiguse andmise üldnõuded
 
-(1) Mootorsõiduki juhtimisõigus antakse isikule, kelle alaline elukoht on Eestis või kes suudab tõendada, et ta on Eestis õppinud vähemalt kuus kuud, kelle vanus ja terviseseisund vastavad kehtivatele nõuetele ja kes on omandanud mootorsõidukijuhi kvalifikatsiooni. Käesoleva seaduse § 99 lõikes 3 nimetatud isikutele juhtimisõiguse andmisel ei rakendata alalise elukoha nõuet.
+(1) Mootorsõiduki juhtimisõigus antakse isikule, kelle alaline elukoht on Eestis või kes suudab tõendada, et ta on Eestis õppinud vähemalt kuus kuud, kelle vanus ja terviseseisund vastavad kehtivatele nõuetele ja kes on omandanud mootorsõidukijuhi kvalifikatsiooni. Käesoleva seaduse § 99 lõikes 5 nimetatud isikutele juhtimisõiguse andmisel ei rakendata alalise elukoha nõuet.
 
 (2) Alaline elukoht käesoleva seaduse tähenduses on koht, kus isik tavaliselt elab iga kalendriaasta jooksul vähemalt 185 päeva isiklike või tööalaste sidemete tõttu, või kui tööalased sidemed puuduvad, seoses isiklike sidemetega, millest ilmneb nimetatud isiku märkimisväärne seos tema elukohaga. Kui isiku tööalased ja isiklikud sidemed on eri kohtades ja ta elab seetõttu järgemööda kahes või enamas Euroopa Liidu liikmesriigis asuvas eri kohas, loetakse tema alaliseks elukohaks tema isiklike sidemetega seotud koht, kui ta sinna korrapäraselt tagasi pöördub. Alalist elukohta tõendavad rahvastikuregistri andmed. Isik on kohustatud tõendama oma alalist elamist Eestis.
 

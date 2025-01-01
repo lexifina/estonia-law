@@ -2,7 +2,7 @@
 
 (1) Esmase juhiloa ja juhiloa väljastab, vahetab ja tunnistab kehtetuks Transpordiamet.
 
-(1¹) Esmane juhiluba ja juhiluba väljastatakse isikule või vahetatakse isikul, kelle alaline elukoht on Eestis. Käesoleva seaduse § 99 lõikes 3 nimetatud juhiluba omavale isikule juhiloa väljastamisel ei rakendata Eesti alalise elukoha nõuet.
+(1¹) Esmane juhiluba ja juhiluba väljastatakse isikule või vahetatakse isikul, kelle alaline elukoht on Eestis. Käesoleva seaduse § 99 lõikes 5 nimetatud juhiluba omavale isikule juhiloa väljastamisel ei rakendata Eesti alalise elukoha nõuet.
 
 (2) Esmane juhiluba ja juhiluba antakse välja kümne tööpäeva jooksul sellekohase eksami sooritamisele või juhiloa vahetamise taotluse esitamisele järgnevast päevast arvates.
 

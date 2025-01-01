@@ -18,7 +18,9 @@
 
 - 7) teisaldamist tähistava liiklusmärgiga märgistatud alale õigusvastaselt;
 
-- 8) ühissõidukirajale.
+- 8) ühissõidukirajale;
+
+- 9) avalikult kasutataval teel ja sõidukil puudub registreerimismärk, sõiduk on registreerimata rohkem kui kolm kuud või sõiduk ei ole komplektne jäätmeseaduse § 26³ lõike 5 tähenduses.
 
 (2¹) Robotliikuri võib teisaldada valvega hoiukohta või politseiasutusse, kui:
 
@@ -36,7 +38,11 @@
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud valvega hoiukoha asukoha kehtestab kohalik omavalitsus.
 
-(5) Käesoleva paragrahvi lõikes 2 sätestatud juhtudel on sõiduki teisaldamise õigus politseiasutusel ja kohalikul omavalitsusel ning lõikes 2¹ sätestatud juhtudel politseiasutusel.
+(5) Sõiduki teisaldamise õigus on:
+
+- 1) käesoleva paragrahvi lõigetes 2 ja 2¹ sätestatud juhtudel politseiasutusel;
+
+- 2) käesoleva paragrahvi lõikes 2 sätestatud juhtudel kohaliku omavalitsuse üksusel ja riigiteel Transpordiametil.
 
 (5¹) Eratee omanikul on õigus nõuda sõiduki teisaldamist käesoleva paragrahvi lõikes 2 sätestatud juhtudel politseiasutuselt või kohalikult omavalitsuselt ning lõikes 2¹ sätestatud juhtudel politseiasutuselt.
 

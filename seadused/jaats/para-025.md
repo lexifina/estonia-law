@@ -30,7 +30,7 @@
 
 - 2) [Kehtetu]
 
-- 3) mootorsõiduk – neljarattaline mootorsõiduk liiklusseaduse tähenduses ning kolmerattaline mootorsõiduk, välja arvatud kolmerattaline mootorratas;
+- 3) mootorsõiduk – M1-, N1- ja L2e-kategooria mootorsõiduk ning M1-, N1- ja L2e-kategooria mootorsõiduki osa, välja arvatud liiklusseaduse § 83 kohane ajaloolise väärtusega sõiduk ja selle osad, mis on hoiustatud nõuetekohaselt ja keskkonnasõbralikul viisil sademekindla ja vedelikukindla pinnakattega rajatises ning mille hoiustamisega ei kaasne keskkonnahäiringut keskkonnaseadustiku üldosa seaduse § 3 lõike 1 tähenduses;
 
 - 4) elektri- ja elektroonikaseade – seade, mis vajab töötamiseks elektrivoolu või elektromagnetvälja, ning seade selle voolu ja välja tekitamiseks, suunamiseks ning mõõtmiseks ja on mõeldud kasutamiseks pingel mitte üle 1000 V vahelduvvoolu ning mitte üle 1500 V alalisvoolu korral;
 

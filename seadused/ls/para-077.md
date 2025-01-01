@@ -30,15 +30,21 @@
 
 - 3) ajutiselt registreeritud mootorsõiduki või selle haagise registreerimistähtaja lõppemisel;
 
-- 4) käesoleva lõike punktis 2 nimetamata sõiduki või vanasõiduki puhul omaniku või tema esindaja taotluse alusel;
+- 4) käesoleva lõike punktis 2 nimetamata sõiduki, vanasõiduki või varasemalt vanasõidukina tunnustatud sõiduki puhul omaniku või tema esindaja taotluse alusel;
 
 - 5) Euroopa Liidu liikmesriigi vastava ametiasutuse ametliku informatsiooni alusel mootorsõiduki või selle haagise registreerimise kohta selles liikmesriigis;
 
 - 6) Siseministeeriumi taotluse alusel käesoleva lõike punktis 2 nimetatud sõiduki üleandmisel muuseumile või sisejulgeoleku koolitusasutusele õppevahendiks;
 
-- 7) Keskkonnaameti, Politsei- ja Piirivalveameti või Päästeameti tõendi alusel, kui käesoleva lõike punktis 2 nimetatud sõiduk on hävinud ning sõidukit ei saa nõuetekohaselt lammutada või
+- 7) Kaitseväe, Keskkonnaameti, Politsei- ja Piirivalveameti või Päästeameti tõendi alusel, kui käesoleva lõike punktis 2 nimetatud sõiduk on hävinud ning sõidukit ei saa nõuetekohaselt lammutada või
 
 - 8) muul seaduses sätestatud juhul.
+
+(6¹) Mootorsõiduk loetakse kadunud sõidukiks ja kustutatakse liiklusregistrist omaniku või tema pärija taotluse alusel, kui isik kinnitab, et käesoleva paragrahvi lõike 6 punktis 2 nimetatud sõiduk:
+
+- 1) on võõrandatud, ei ole tema valduses, võõrandamisleping ei ole säilinud ning omandaja ei ole ettenähtud aja jooksul esitanud taotlust registriandmete muutmiseks või
+
+- 2) on hävinenud ja seda ei saa nõuetekohaselt lammutada.
 
 (7) Mootorsõiduki või selle haagise omanik või tema esindaja võib taotleda mootorsõiduki või selle haagise ajutist registrist kustutamist. Mootorsõiduk ja selle haagis kustutatakse ajutiselt registrist 1–24 kuuks. Mootorsõiduki või selle haagise omaniku või tema esindaja taotlusel ajutiselt registrist kustutatud mootorsõiduki või selle haagise registrist ajutiselt kustutamise lõpetamiseks ning mootorsõiduki või selle haagise ajutiselt kustutamise tähtaja möödumisel loetakse sõiduk registris olevaks.
 
@@ -50,14 +56,16 @@
 
 (8¹) Mootorsõiduki või selle haagise registrikande peatamine on toiming, millega Transpordiamet kustutab sõiduki andmed liiklusregistrist kuni registrikande taastumiseni.
 
-(8²) Transpordiamet peatab mootorsõiduki või selle haagise registrikande, kui on möödunud kaks aastat:
+(8²) [Kehtetu]
 
-- 1) käesoleva seaduse § 73 lõike 6 kohaselt sõiduki tehnonõuetele vastavuse kehtivusest ja
+(8³) [Kehtetu]
 
-- 2) sõiduki suhtes sõlmitud viimasest kindlustuslepingu poliisi kehtivusest.
-
-(8³) Mootorsõiduki või selle haagise registrikanne taastub, kui sõiduk vastab kehtivatele tehnonõuetele ning läbib tehnonõuetele vastavuse kontrolli.
-
-(8⁴) Mootorsõiduk või selle haagis, mis on liiklusregistrist ajutiselt kustutatud või mille registrikanne on peatatud, loetakse registreerimata sõidukiks ning sellise sõiduki kasutamine liikluses on keelatud. Erandkorras võib mootorsõidukit või selle haagist, mille registrikanne on peatatud, kasutada liikluses käesoleva seaduse § 73 lõikes 7⁴ nimetatud juhtudel.
+(8⁴) Mootorsõiduk või selle haagis, mis on liiklusregistrist ajutiselt kustutatud, loetakse registreerimata sõidukiks ning selle kasutamine liikluses on keelatud.
 
 (9) Käsutuspiiranguga koormatud mootorsõiduki või selle haagise registriandmete muutmiseks mootorsõiduki ja haagise võõrandamisel, kasutaja vahetumisel või registrist kustutamiseks peab esitama piirangu kehtestaja kirjaliku nõusoleku.
+
+(10) Käsutuspiiranguga koormatud mootorsõiduki registrist kustutamisel käesoleva seaduse § 264 lõikes 16² nimetatud juhul ei pea küsima piirangu kehtestaja nõusolekut, kui sõiduki viimase kehtiva käsutuspiirangu seadmisest on möödunud rohkem kui kümme aastat.
+
+(11) Kui tuvastatakse mootorsõiduk, mis on registrist kustutatud, võib sõiduki valdaja või selle kinnisasja omanik, millel sõiduk asub, anda sõiduki registrisse kantud omaniku nõusolekuta nõuetekohaseks lammutamiseks üle jäätmeseaduse § 26³ lõike 1 nõuetele vastavale jäätmekäitlejale.
+
+(12) Käesoleva paragrahvi lõikes 11 nimetatud juhul ei nõua jäätmekäitleja mootorsõiduki registreerimisdokumente ega registrisse kantud omaniku nõusolekut ning edastab lammutustõendi Transpordiametile.
