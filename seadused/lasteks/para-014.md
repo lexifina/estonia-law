@@ -12,10 +12,10 @@
 
 - 5) lastekaitsealaste uuringute ja analüüside tegemise korraldamine ning lastekaitsemeetmete planeerimine ja arendamine;
 
-- 6) lapse õiguste kaitseks ja heaolu tagamiseks juhiste, rakendussuuniste ja muude teabematerjalide väljatöötamine ning nendest avalikkuse teavitamine;
+- 6) lapse õiguste kaitseks ja heaolu tagamiseks juhiste, rakendussuuniste ja muude teabematerjalide väljatöötamine ning nendest avalikkuse teavitamine.
 
-- 7) lastekaitsetöötajate täienduskoolituse korraldamine.
+- 7) [Kehtetu]
 
-(2) Lastekaitsetöötajate täienduskoolituse tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(2) [Kehtetu]
 
-(3) Käesoleva paragrahvi lõike 1 punktides 5–7 nimetatud ülesannete täitmise võib halduslepinguga anda üle eraõiguslikule isikule.
+(3) Käesoleva paragrahvi lõike 1 punktides 5 ja 6 nimetatud ülesannete täitmise võib halduslepinguga anda üle eraõiguslikule isikule.

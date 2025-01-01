@@ -14,7 +14,7 @@
 
 - 2) edasisest andmetöötlusest keeldumise korral isiku isikukoodi puude raskusastme kestuse lõpuni.
 
-(3³) Lastekaitseseaduse § 27¹ lõikes 2 nimetatud isikuandmeid säilitatakse sotsiaalteenuste ja -toetuste andmeregistris kuni lapse täisealiseks saamiseni.
+(3³) Lastekaitseseaduse § 27² lõigetes 2 ja 3 nimetatud isikuandmeid säilitatakse sotsiaalteenuste ja -toetuste andmeregistris kuni lapse täisealiseks saamiseni.
 
 (4) Sotsiaalteenuste ja -toetuste andmeregistrisse kantud lapsendamise ning hoolduspere sooviavaldusi säilitatakse 50 aastat menetluse lõpukuupäevast arvates.
 
