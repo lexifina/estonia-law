@@ -1,3 +1,3 @@
 # § 40. Menetlus
 
-Käesolevas peatükis sätestatud väärtegude kohtuväline menetleja on Terviseamet.
+Käesolevas peatükis sätestatud väärtegude kohtuväline menetleja on Ravimiamet.
