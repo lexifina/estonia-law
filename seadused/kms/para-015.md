@@ -1,6 +1,8 @@
 # § 15. Käibemaksumäärad
 
-(1) Käibemaksumäär on 22 protsenti maksustatavast väärtusest, välja arvatud käesoleva paragrahvi lõigetes 2–4 sätestatud juhtudel.
+(1) Käibemaksumäär on 22 protsenti maksustatavast väärtusest, välja arvatud käesoleva paragrahvi lõigetes 1¹–4 sätestatud juhtudel.
+
+(1¹) Käibemaksumäär on 13 protsenti majutuse või majutuse koos hommikusöögiga maksustatavast väärtusest, välja arvatud selle teenusega kaasneva kauba või teenuse puhul.
 
 (2) Käibemaksumäär on 9 protsenti järgmiste kaupade ja teenuste maksustatavast väärtusest:
 
@@ -10,9 +12,13 @@
 
 - 3) [Kehtetu]
 
-- 4) majutus või majutus koos hommikusöögiga, välja arvatud selle teenusega kaasnev kaup või teenus.
+- 4) [Kehtetu]
 
-(2¹) Käibemaksumäär on 5 protsenti nii füüsilisel kandjal kui ka elektroonilise ajakirjandusväljaande maksustatavast väärtusest, välja arvatud peamiselt reklaami või erakuulutusi avaldava või peamiselt erootilise või pornograafilise sisuga või video- või muusikasisuga ajakirjandusväljaande puhul.
+- 5) ajakirjandusväljaanne, nii füüsilisel kandjal kui ka elektrooniline, välja arvatud peamiselt reklaami või erakuulutusi avaldav või peamiselt erootilise või pornograafilise sisuga või
+
+- video- või muusikasisuga väljaanne.
+
+(2¹) [Kehtetu]
 
 (3) Käibemaksumäär on null protsenti järgmiste kaupade maksustatavast väärtusest:
 
