@@ -6,7 +6,7 @@
 
 (3) Käesolevas jaos kasutatakse töötamise registriga seotud mõisteid järgmises tähenduses:
 
-- 1) töötamine – töö tegemine töölepingu või võlaõigusliku lepingu alusel, avalik teenistus avaliku teenistuse seaduse § 5 tähenduses, äriühingu või füüsilisest isikust ettevõtja majandushuvides töö tegemine tasu saamata ja ettevõtlustulu lihtsustatud maksustamise seaduse §-s 1 nimetatud teenuse osutamine või kauba müümine;
+- 1) töötamine – töö tegemine töölepingu või võlaõigusliku lepingu alusel, avalik teenistus avaliku teenistuse seaduse § 5 tähenduses ja äriühingu või füüsilisest isikust ettevõtja majandushuvides töö tegemine tasu saamata;
 
 - 2) tööd tegev isik – füüsiline isik, kes teeb tööd käesoleva lõike punktis 1 toodud tähenduses;
 
@@ -22,7 +22,7 @@
 
 - 1) töölepingu alusel töötav isik;
 
-- 2) võlaõigusliku lepingu alusel teenust osutav isik, välja arvatud füüsilisest isikust ettevõtja;
+- 2) võlaõigusliku lepingu alusel teenust osutav isik, välja arvatud füüsilisest isikust ettevõtja ja ettevõtlustulu maksu maksja;
 
 - 3) juriidilise isiku juhtimis- või kontrollorgani liige;
 
@@ -50,9 +50,9 @@
 
 - 15) [Kehtetu]
 
-- 16) pikaajalisse välislähetusse saadetud ametnikuga kaasas olev mittetöötav abikaasa või registreeritud elukaaslane, kellele makstakse abikaasa- ja registreeritud elukaaslase tasu avaliku teenistuse seaduse § 46 alusel, või välisteenistujaga või pikaajalises lähetuses Eesti Vabariigi välisesinduses töötava haldusteenistujaga kaasas olev mittetöötav abikaasa või registreeritud elukaaslane, kellele makstakse abikaasa- ja registreeritud elukaaslase tasu välisteenistuse seaduse § 67 alusel;
+- 16) Eesti Vabariigi välisesinduses töötava teenistujaga või pikaajalisse välislähetusse saadetud ametnikuga kaasasolev abikaasa või registreeritud elukaaslane, kellele makstakse abikaasa- ja registreeritud elukaaslase tasu välisteenistuse seaduse § 67 alusel.
 
-- 17) ettevõtlustulu maksu maksja ettevõtlustulu lihtsustatud maksustamise seaduse tähenduses;
+- 17) [Kehtetu]
 
 (5) Töötamise registrisse kantakse andmed äriühingus ja füüsilisest isikust ettevõtja juures ettevõtja majandushuvides töötavate tasu mittesaavate isikute kohta.
 
