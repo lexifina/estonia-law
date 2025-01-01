@@ -4,4 +4,4 @@
 
 (2) Täitemenetluse objektiks olevat relva ja laskemoona võib võõrandada käesoleva seadusega kehtestatud tingimustel ja korras. Relva võõrandamise luba väljastatakse kohtutäituri taotluse alusel.
 
-(3) Sõjarelva, sõjalise otstarbega laskemoona, lahingumoona ja nende olulisi osi ei või arestida ega täitemenetluses müüa.
+(3) Sõjarelva, relvasüsteemi, sõjarelva laskemoona, lahingumoona ja nende olulisi osi ei või arestida ega täitemenetluses müüa.

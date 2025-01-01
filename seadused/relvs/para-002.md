@@ -14,9 +14,9 @@
 
 - 4) strateegilise kauba seaduse kohaselt demilitariseeritud sõjarelvale, kui käesolev seadus ei sätesta teisiti;
 
-- 4¹) sõjarelvade, nende oluliste osade, sõjalise otstarbega laskemoona ja lahingumoona Eestisse sisseveole ja Eestist väljaveole strateegilise kauba seaduse §-s 6 sätestatud eriloa alusel;
+- 4¹) sõjarelvade, relvasüsteemide, nende oluliste osade, sõjarelva laskemoona ja lahingumoona Eestisse sisseveole ning Eestist väljaveole strateegilise kauba seaduse §-s 6 sätestatud eriloa alusel;
 
-- 5) lõhkematerjalile ja pürotehnilisele tootele lõhkematerjaliseadusega reguleeritud küsimustes, välja arvatud sõjalise otstarbega laskemoonale ja pürotehnilisele tootele ning lahingumoonale, kui käesolev seadus ei sätesta teisiti;
+- 5) lõhkematerjalile ja pürotehnilisele tootele lõhkematerjaliseadusega reguleeritud küsimustes, välja arvatud sõjarelva laskemoonale ja pürotehnilisele tootele ning lahingumoonale, kui käesolev seadus ei sätesta teisiti;
 
 - 5¹) [Kehtetu]
 

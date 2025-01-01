@@ -1,6 +1,6 @@
 # § 83⁷. Osaluse omandamisest teavitamisel esitatavad andmed ja nende kontroll
 
-(1) Käesoleva seaduse § 83⁶ lõikes 1 või 2 nimetatud olulise osaluse omandaja teeb tegevusloa andjale teatavaks sõjarelva, laskemoona või lahingumoona käitlemisega tegelevas ettevõtjas omandatava osaluse suuruse ja esitab järgmised andmed:
+(1) Käesoleva seaduse § 83⁶ lõikes 1 või 2 nimetatud olulise osaluse omandaja teeb tegevusloa andjale teatavaks sõjarelva, relvasüsteemi, sõjarelva laskemoona või lahingumoona käitlemisega tegelevas ettevõtjas omandatava osaluse suuruse ja esitab järgmised andmed:
 
 - 1) füüsilisest isikust omandaja ees- ja perekonnanimi, isikukood, selle puudumise korral sünniaeg, ning tegelik elukoha aadress;
 

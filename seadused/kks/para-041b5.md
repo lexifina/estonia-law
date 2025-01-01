@@ -1,6 +1,6 @@
 # § 41⁵. Kaitseväe õigused taustakontrolli teostamisel
 
-(1) Kaitseväe põhimääruses määratud struktuuriüksusel on õigus isikuankeedis esitatud andmete õigsuse kontrollimiseks, tegevväelase, ametniku või töötaja Kaitseväkke sobivuse üle otsustamiseks ja Kaitseväele teenuse osutamisega seotud isiku Kaitseväe julgeolekualale lubamise üle otsustamiseks:
+(1) Kaitseväe põhimääruses määratud struktuuriüksusel on käesoleva seaduse § 41³ lõikes 1 nimetatud asjaolude ning §-s 41⁴ sätestatud isikuankeedis esitatud andmete õigsuse kontrollimiseks õigus:
 
 - 1) pöörduda riigi ja kohaliku omavalitsuse üksuse asutuste ja ametiisikute, samuti füüsiliste ja juriidiliste isikute poole järelepärimisega kontrollitava isikuandmete kohta;
 

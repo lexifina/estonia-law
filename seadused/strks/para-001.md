@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimis- ja kohaldamisala
 
-(1) Käesolev seadus kehtestab strateegilise kauba kontrolli süsteemi, reguleerides strateegilise kauba vedu, strateegilise kaubaga seotud teenuse osutamist, strateegilise kauba sisseveo ja lõppkasutuse järelevalvet, strateegilise kauba käitlemist, sealhulgas demilitariseerimist, vastutust ning riikliku järelevalve tegemist nimetatud valdkondades.
+(1) Käesolev seadus kehtestab strateegilise kauba kontrolli süsteemi, reguleerides strateegilise kauba vedu, strateegilise kaubaga seotud teenuse osutamist, strateegilise kauba sisseveo ja lõppkasutuse järelevalvet, strateegilise kauba käitlemist, sealhulgas demilitariseerimist, vastutust ning riikliku järelevalve tegemist nimetatud valdkondades. Käesolevas seaduses reguleeritakse Euroopa Kaitsefondi meetmes osalemiseks tagatise andmist Euroopa Parlamendi ja nõukogu määruse (EL) 2021/697, millega luuakse Euroopa Kaitsefond ja tunnistatakse kehtetuks määrus (EL) 2018/1092 (ELT L 170, 12.05.2021, lk 149–177), alusel.
 
 (2) Käesolevat seadust, välja arvatud strateegilise kauba sisseveo ja lõppkasutuse järelevalve tagamise kohta sätestatu, ei kohaldata:
 

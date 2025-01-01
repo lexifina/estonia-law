@@ -28,25 +28,25 @@
 
 11. peatükk RELVADE JA LASKEMOONA VALMISTAMINE, MARKEERIMINE, MÜÜK, PARANDAMINE, ÜMBERTEGEMINE, LASKEKÕLBMATUKS MUUTMINE NING LASKEKÕLBMATUSNÕUETELE VASTAVUSE TUVASTAMINE, LAMMUTAMINE JA HÄVITAMINE
 
-11¹. peatükk SÕJARELVA, SELLE LASKEMOONA JA LAHINGUMOONA KÄITLEMINE
+11¹. peatükk SÕJARELVA, RELVASÜSTEEMI, SÕJARELVA LASKEMOONA JA LAHINGUMOONA KÄITLEMINE
 
 - 1. jagu Üldsätted
 
-- 2. jagu Sõjarelva, laskemoona ja lahingumoona käitlemisega tegeleva ettevõtja aktsiate ja osade ning ettevõtja omandamisel kohaldatavad erandid
+- 2. jagu Sõjarelva, relvasüsteemi, sõjarelva laskemoona ja lahingumoona käitlemisega tegeleva ettevõtja aktsiate ja osade ning ettevõtja omandamisel kohaldatavad erandid
 
-- 3. jagu Sõjarelva, laskemoona ja lahingumoona käitlemisega tegeleva ettevõtja maksejõuetuse korral kohaldatavad erandid
+- 3. jagu Sõjarelva, relvasüsteemi, sõjarelva laskemoona ja lahingumoona käitlemisega tegeleva ettevõtja maksejõuetuse korral kohaldatavad erandid
 
 - 4. jagu Tellijaga lepingu sõlmimise erisused
 
-- 5. jagu Nõuded sõjarelva, laskemoona ja lahingumoona käitlevale ettevõtjale
+- 5. jagu Nõuded sõjarelva, relvasüsteemi, sõjarelva laskemoona ja lahingumoona käitlevale ettevõtjale
 
 - 6. jagu Taustakontroll
 
-- 7. jagu Tegevusluba sõjarelvade, laskemoona ja lahingumoonaga seotud tegevusaladel
+- 7. jagu Tegevusluba sõjarelvade, relvasüsteemi, sõjarelva laskemoona ja lahingumoonaga seotud tegevusaladel
 
-- 8. jagu Sõjarelva, laskemoona ja lahingumoona käitlemiskoht ning sõjarelva, laskemoona ja lahingumoona käitleva ettevõtte käitamisluba
+- 8. jagu Sõjarelva, relvasüsteemi, sõjarelva laskemoona ja lahingumoona käitlemiskoht ning sõjarelva, relvasüsteemi, sõjarelva laskemoona ja lahingumoona käitleva ettevõtte käitamisluba
 
-- 9. jagu Sõjarelva, laskemoona ja lahingumoona soetamine, valmistamine, hoidmine, edasitoimetamine, vedu ja hävitamine, sõjarelva kandmine, parandamine, ümbertegemine, laskekõlbmatuks muutmine ja lammutamine
+- 9. jagu Sõjarelva, relvasüsteemi, sõjarelva laskemoona ja lahingumoona soetamine, valmistamine, hoidmine, edasitoimetamine, vedu ja hävitamine, sõjarelva kandmine, parandamine, ümbertegemine, laskekõlbmatuks muutmine ja lammutamine
 
 12. peatükk LASKETIIR JA LASKEPAIK
 

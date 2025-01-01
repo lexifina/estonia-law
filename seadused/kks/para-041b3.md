@@ -1,6 +1,6 @@
 # § 41³. Taustakontroll
 
-(1) Kaitseväkke teenistusse või tööle kandideeriva isiku ning tegevväelase, ametniku või töötaja Kaitseväkke sobivuse hindamisel ja Kaitseväele teenuse osutamisega seotud isikute Kaitseväe julgeolekualale lubamise otsustamisel kontrollib Kaitseväe põhimääruses määratud struktuuriüksus, kas:
+(1) Kaitseväkke teenistusse või tööle kandideeriva isiku ning tegevväelase, ametniku või töötaja Kaitseväkke sobivuse hindamisel, Kaitseväele teenuse osutamisega seotud isiku Kaitseväe julgeolekualale lubamise otsustamisel või isiku Kaitseväe julgeolekualale saatjata viibimise lubamise otsustamisel kontrollib Kaitseväe põhimääruses määratud struktuuriüksus, kas:
 
 - 1) isiku tegevus on või on olnud suunatud Eesti Vabariigi või Kaitseväe üksuste julgeoleku vastu;
 
@@ -20,8 +20,10 @@
 
 - 9) isik on pikemat aega viibinud välisriigis asjaoludel, mis ei ole tuvastatavad.
 
+(1¹) Käesoleva paragrahvi lõikes 1 sätestatud kontrolli ei tehta isiku suhtes, kes viibib Kaitseväe julgeolekualal seoses kaitseväeteenistuskohustuse täitmisega.
+
 (2) Käesoleva paragrahvi lõikes 1 nimetatud asjaolud, välja arvatud punktis 5 nimetatud asjaolu, on isiku Kaitseväe tegevteenistusse võtmisest keeldumise ja tegevteenistusest vabastamise aluseks juhul, kui need toovad endaga kaasa usalduse kaotuse isiku vastu ning võib arvata, et isik ei suuda ka edaspidi teenistuskohustusi täita. Käesoleva paragrahvi lõike 1 punktis 5 nimetatud asjaolu kontrollitakse kaitseväeteenistuse seaduse alusel ja selle ilmnemisel lähtutakse kaitseväeteenistuse seadusest.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud asjaolud, välja arvatud punktides 4, 5 ja 8 nimetatud asjaolud, ning isiku terviseseisund võivad olla isiku Kaitseväkke ametnikuna teenistusse võtmisest keeldumise aluseks ja teenistusest vabastamise aluseks juhul, kui need toovad endaga kaasa usalduse kaotuse isiku vastu ning võib arvata, et isik ei suuda ka edaspidi teenistuskohustusi täita. Käesoleva paragrahvi lõike 1 punktides 4, 5 ja 8 nimetatud asjaolude esinemise korral lähtutakse avaliku teenistuse seadusest.
 
-(4) Käesoleva paragrahvi lõikes 1 nimetatud asjaolud võivad olla aluseks isiku Kaitseväkke tööle võtmisest keeldumiseks ja töölepingu ülesütlemiseks ning Kaitseväele teenuse osutamisega seotud isikule Kaitseväe julgeolekualal saatjata viibimise õiguse andmisest keeldumiseks.
+(4) Käesoleva paragrahvi lõikes 1 nimetatud asjaolud võivad olla aluseks isiku Kaitseväkke tööle võtmisest keeldumiseks ja töölepingu ülesütlemiseks ning isikule Kaitseväe julgeolekualal saatjata viibimise õiguse andmisest keeldumiseks.

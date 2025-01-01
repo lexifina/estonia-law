@@ -14,7 +14,9 @@
 
 - 5) lõhkematerjali ja pürotehnilise toote veoteenuse osutamisel;
 
-- 6) relvaseaduse kohast tegevusluba omaval isikul relvaseaduses ja selle alusel kehtestatud õigusaktis lubatud koguses ja tingimustel laskemoona ning püssirohu hoidmisel, võõrandamisel ja kasutamisel.
+- 6) relvaseaduse kohast tegevusluba omaval isikul relvaseaduses ja selle alusel kehtestatud õigusaktis lubatud koguses ja tingimustel laskemoona ning püssirohu hoidmisel, võõrandamisel, vedamisel ja kasutamisel;
+
+- 7) lõhkematerjali käitleval ettevõtjal, kui tal on relvaseaduse kohane tegevusluba sõjarelva laskemoona või lahingumoona valmistamiseks või hoidmiseks ning loamenetluses on hõlmatud käesoleva seaduse tegevusloa kontrolliesemes olevad nõuded.
 
 (3) Netomass on tootes sisalduva lõhkeaine või pürotehnilise aine mass. Käesolevas seaduses kilogrammides mõõdetava kogusena mõeldakse netomassi.
 

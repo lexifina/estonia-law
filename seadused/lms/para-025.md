@@ -16,7 +16,9 @@
 
 - 6) käitlemiskohal, millel on relvaseaduse kohane luba ja kus käideldakse ohtlike veoste rahvusvahelise autoveo Euroopa kokkuleppe kohasesse ohuklassi 1.3C või ohuklassi 1.4S kuuluvaid tooteid koguses, mis ei ületa 50 kilogrammi;
 
-- 7) käitlemiskohal, millel on kemikaaliseaduse kohane ohtliku ettevõtte või suurõnnetuse ohuga ettevõtte käitamisluba, mis hõlmab lõhkematerjali või pürotehnilise toote käitlemist.
+- 7) käitlemiskohal, millel on kemikaaliseaduse kohane ohtliku ettevõtte või suurõnnetuse ohuga ettevõtte käitamisluba, mis hõlmab lõhkematerjali või pürotehnilise toote käitlemist;
+
+- 8) käitlemiskohal, millel on relvaseaduse kohane käitamisluba, kui seal käideldakse lõhkeainet sisaldavat laskemoona või lahingumoona, ning hõlmatud on käesoleva seaduse kohase käitamisloa kontrolliesemes olevad nõuded.
 
 (3) Käitamisloaga nähakse ette käitlemiskohas lubatavad tegevused ning hoitava lõhkematerjali ja pürotehniliste toodete maksimaalne kogus allklasside ja sobivusrühmade järgi.
 

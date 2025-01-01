@@ -12,7 +12,7 @@
 
 - 2) sõjaväerelv – relv, mis on ette nähtud Kaitseministeeriumi valitsemisala asutustele teenistusülesannete või teenistuskohustuste täitmiseks.
 
-(3) Sõjarelv on sõjalisel otstarbel kasutatav või sõjalisel otstarbel kasutamiseks konstrueeritud, valmistatud, määratud või kohandatud relv või relvasüsteem.
+(3) Sõjarelv on sõjalisel otstarbel kasutatav või sõjalisel otstarbel kasutamiseks konstrueeritud, valmistatud, määratud või kohandatud relv või relvasüsteemi üks oluline osa.
 
 (4) Harjutusrelv on ametirelv, mis on spetsiaalselt konstrueeritud või kohandatud mittekahjustava või vähe kahjustava suunatud lendkeha väljalaskmiseks ja milles kasutatakse mittekahjustavat või vähe kahjustavat laskemoona, või treeninguks kasutatav tulirelv, millest ei ole võimalik tulistada.
 
