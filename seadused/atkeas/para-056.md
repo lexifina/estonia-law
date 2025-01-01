@@ -1,16 +1,16 @@
 # § 56. Tubakatoote aktsiisimäär
 
-(1) Sigarettide aktsiisimäär koosneb fikseeritud määrast 1000 sigareti kohta ja sigarettide maksimaalse jaehinna alusel arvutatud proportsionaalsest määrast. Fikseeritud määr on 100,50 eurot ja proportsionaalne määr 30 protsenti sigarettide maksimaalsest jaehinnast.
+(1) Sigarettide aktsiisimäär koosneb fikseeritud määrast 1000 sigareti kohta ja sigarettide maksimaalse jaehinna alusel arvutatud proportsionaalsest määrast. Fikseeritud määr on 106,00 eurot ja proportsionaalne määr 30 protsenti sigarettide maksimaalsest jaehinnast.
 
-(1¹) Sigarettidelt makstakse aktsiisi käesoleva paragrahvi lõikes 1 sätestatud määra alusel, kuid mitte vähem kui 169,10 eurot 1000 sigareti kohta.
+(1¹) Sigarettidelt makstakse aktsiisi käesoleva paragrahvi lõikes 1 sätestatud määra alusel, kuid mitte vähem kui 177,70 eurot 1000 sigareti kohta.
 
-(2) Sigari ja sigarillo aktsiisimäär koosneb fikseeritud määrast 1000 sigari või sigarillo kohta ja nimetatud toote maksimaalse jaehinna alusel arvutatud proportsionaalsest määrast. Fikseeritud määr on 151 eurot ja proportsionaalne määr 10 protsenti sigari või sigarillo maksimaalsest jaehinnast. Sigarilt ja sigarillolt makstakse aktsiisi eelmise lausega kehtestatud määra alusel, kuid vähemalt 222 eurot 1000 sigari või sigarillo kohta.
+(2) Sigari ja sigarillo aktsiisimäär koosneb fikseeritud määrast 1000 sigari või sigarillo kohta ja nimetatud toote maksimaalse jaehinna alusel arvutatud proportsionaalsest määrast. Fikseeritud määr on 151 eurot ja proportsionaalne määr 10 protsenti sigari või sigarillo maksimaalsest jaehinnast. Sigarilt ja sigarillolt makstakse aktsiisi eelmise lausega kehtestatud määra alusel, kuid vähemalt 233 eurot 1000 sigari või sigarillo kohta.
 
-(3) Suitsetamistubaka aktsiisimäär on 112,40 eurot ühe kilogrammi suitsetamistubaka kohta.
+(3) Suitsetamistubaka aktsiisimäär on 118,00 eurot ühe kilogrammi suitsetamistubaka kohta.
 
 (4) [Kehtetu]
 
-(5) Tubakavedeliku aktsiisimäär on 0,21 eurot vedeliku ühe milliliitri kohta.
+(5) Tubakavedeliku aktsiisimäär on 0,22 eurot vedeliku ühe milliliitri kohta.
 
 (6) Tubaka tahke aseaine aktsiisimäär on sama, mis suitsetamistubaka aktsiisimäär.
 
