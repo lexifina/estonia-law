@@ -1,3 +1,5 @@
-# § 286³. Sotsiaalse rehabilitatsiooni teenuse osutamise tegevusloa taotluse läbivaatamine
+# § 286³. Sotsiaalse rehabilitatsiooni teenuse osutamise tegevusloa ja selle muutmise taotluse läbivaatamine
 
-Sotsiaalse rehabilitatsiooni teenuse osutamise tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu 32 eurot.
+(1) Sotsiaalse rehabilitatsiooni teenuse osutamise tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu 100 eurot.
+
+(2) Sotsiaalse rehabilitatsiooni teenuse osutamise tegevusloal märgitud tegevuskohaga seotud muutmise taotluse läbivaatamise eest tasutakse riigilõivu 50 eurot.

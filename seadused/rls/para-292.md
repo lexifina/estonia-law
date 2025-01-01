@@ -2,10 +2,10 @@
 
 (1) Proviisori või farmatseudina registreerimise taotluse, sealhulgas Euroopa kutsekaardi taotluse läbivaatamise eest tasub riigilõivu:
 
-- 1) isik, kes on kutse omandanud Eestis, – 13 eurot;
+- 1) isik, kes on kutse omandanud Eestis, – 15 eurot;
 
-- 2) isik, kes on kutse omandanud välisriigis, – 195 eurot.
+- 2) isik, kes on kutse omandanud välisriigis, – 260 eurot.
 
-(2) Proviisori kutsekvalifikatsiooni tunnustamise taotluse, sealhulgas Euroopa kutsekaardi taotluse läbivaatamise eest tasutakse riigilõivu 195 eurot.
+(2) Proviisori kutsekvalifikatsiooni tunnustamise taotluse, sealhulgas Euroopa kutsekaardi taotluse läbivaatamise eest tasutakse riigilõivu 200 eurot.
 
-(3) Tervishoiukorralduse infosüsteemis proviisori või farmatseudi registreeringu tõendi või proviisori kutsekvalifikatsiooni tunnustamise tõendi kinnitatud ärakirja väljastamise eest tasutakse riigilõivu seitse eurot.
+(3) Tervishoiukorralduse infosüsteemis proviisori või farmatseudi registreeringu tõendi või proviisori kutsekvalifikatsiooni tunnustamise tõendi kinnitatud ärakirja väljastamise eest tasutakse riigilõivu 15 eurot.

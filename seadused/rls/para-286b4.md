@@ -1,3 +1,5 @@
-# § 286⁴. Turvakoduteenuse osutamise tegevusloa taotluse läbivaatamine
+# § 286⁴. Turvakoduteenuse osutamise tegevusloa ja selle muutmise taotluse läbivaatamine
 
-Turvakoduteenuse osutamise tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu 32 eurot.
+(1) Turvakoduteenuse osutamise tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu 100 eurot.
+
+(2) Turvakoduteenuse osutamise tegevusloal märgitud tegevuskohaga seotud muutmise taotluse läbivaatamise eest tasutakse riigilõivu 50 eurot.

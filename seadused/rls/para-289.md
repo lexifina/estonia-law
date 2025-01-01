@@ -2,6 +2,6 @@
 
 Terviseametis tervishoiutöötajana registreerimise taotluse läbivaatamise eest tasutakse riigilõivu:
 
-- 1) kui kutse on omandatud Eestis – 13 eurot;
+- 1) kui kutse on omandatud Eestis – 15 eurot;
 
-- 2) kui kutse on omandatud välisriigis – 195 eurot.
+- 2) kui kutse on omandatud välisriigis – 260 eurot.
