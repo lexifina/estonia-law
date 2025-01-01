@@ -8,9 +8,9 @@
 
 (4) Kõik vaided ja taotlused haldusmenetluse algatamiseks või haldusmenetluse käigus esitatakse kirjalikult, kui valdkonna eest vastutav minister ei ole määrusega lubanud ka suulise taotluse esitamist. Turvalise tehnilise võimekuse olemasolu korral võib vangla võimaldada vaiete, taotluste ja muude pöördumiste koostamist ning esitamist kirjaliku vormi asemel elektroonilises vormis. Elektroonilises vormis esitatud vaie, taotlus või muu pöördumine kinnitatakse elektrooniliselt.
 
-(4¹) Justiitsministeerium vaatab läbi vangla direktori haldusakti või toimingu peale esitatud vaideid. Vanglateenistus vaatab läbi muu vanglas töötava isiku haldusakti või toimingu peale esitatud vaideid.
+(4¹) Justiits- ja Digiministeerium vaatab läbi vangla direktori haldusakti või toimingu peale esitatud vaideid. Vanglateenistus vaatab läbi muu vanglas töötava isiku haldusakti või toimingu peale esitatud vaideid.
 
-(5) Kinnipeetaval, arestialusel või vahistatul on õigus esitada vangla haldusakti või toimingu peale kaebus halduskohtule halduskohtumenetluse seadustikus sätestatud alustel ja korras tingimusel, et kinnipeetav, arestialune või vahistatu on eelnevalt esitanud vaide vanglateenistusele või Justiitsministeeriumile ning vanglateenistus või Justiitsministeerium on vaide tagastanud, osaliselt rahuldanud, rahuldamata või tähtaegselt lahendamata jätnud.
+(5) Kinnipeetaval, arestialusel või vahistatul on õigus esitada vangla haldusakti või toimingu peale kaebus halduskohtule halduskohtumenetluse seadustikus sätestatud alustel ja korras tingimusel, et kinnipeetav, arestialune või vahistatu on eelnevalt esitanud vaide vanglateenistusele või Justiits- ja Digiministeeriumile ning vanglateenistus või Justiits- ja Digiministeerium on vaide tagastanud, osaliselt rahuldanud, rahuldamata või tähtaegselt lahendamata jätnud.
 
 (6) [Kehtetu]
 

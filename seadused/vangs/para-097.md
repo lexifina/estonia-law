@@ -4,4 +4,4 @@
 
 (2) Vahistatu kirjavahetuse ja telefoni teel edastatavate sõnumite sisu võib kontrollida üksnes kohtu loal kriminaalmenetluse seadustikus sätestatud alustel ja korras.
 
-(3) Keelatud on kontrollida vahistatu kirju ja telefonikõnesid kaitsjale, advokaadist esindajale, õiguskantslerile, prokuratuurile, kohtule ja Justiitsministeeriumile.
+(3) Keelatud on kontrollida vahistatu kirju ja telefonikõnesid kaitsjale, advokaadist esindajale, õiguskantslerile, prokuratuurile, kohtule ja Justiits- ja Digiministeeriumile.

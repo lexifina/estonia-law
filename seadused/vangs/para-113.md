@@ -6,7 +6,7 @@
 
 (3) Vanglaametniku ametikohale nimetamisel võib ametnikule panna ametiastmele vastava vanglaametniku ettevalmistusteenistuse läbimise kohustuse.
 
-(4) Vanglaametniku ettevalmistusteenistuse läbimise kohustust ei või panna isikule, kellel on teadus- või magistrikraad või sellele vastav kvalifikatsioon või kes on vähemalt kaks aastat töötanud kohtuniku, prokuröri, kõrgema politsei-, piirivalve-, pääste- või vanglaametnikuna või Justiitsministeeriumi vanglateenistusse kuuluva ametniku ametikohal.
+(4) Vanglaametniku ettevalmistusteenistuse läbimise kohustust ei või panna isikule, kellel on teadus- või magistrikraad või sellele vastav kvalifikatsioon või kes on vähemalt kaks aastat töötanud kohtuniku, prokuröri, kõrgema politsei-, piirivalve-, pääste- või vanglaametnikuna või Justiits- ja Digiministeeriumi vanglateenistusse kuuluva ametniku ametikohal.
 
 (5) Vangla direktor nimetatakse ametisse viieks aastaks.
 
