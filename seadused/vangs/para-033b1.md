@@ -1,6 +1,6 @@
 # § 33¹. Päringu tegemine sideettevõtjale
 
-(1) Justiitsministeeriumi vanglate osakond ja vangla võivad teha päringu elektroonilise side ettevõtjale kriminaalmenetluse seadustiku § 126² lõike 1 punktides 1 ja 2 nimetatud alusel ning kriminaalmenetluse seadustiku § 126² lõike 3 punktides 1 ja 2 nimetatud isikute suhtes järgmiste andmete saamiseks
+(1) Justiits- ja Digiministeeriumi vanglate osakond ja vangla võivad teha päringu elektroonilise side ettevõtjale kriminaalmenetluse seadustiku § 126² lõike 1 punktides 1 ja 2 nimetatud alusel ning kriminaalmenetluse seadustiku § 126² lõike 3 punktides 1 ja 2 nimetatud isikute suhtes järgmiste andmete saamiseks
 
 - 1) elektroonilise side võrgus kasutatavate identifitseerimistunnustega seotud lõppkasutaja tuvastamiseks vajalikud andmed, välja arvatud sõnumi edastamise faktiga seotud andmed;
 

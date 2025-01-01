@@ -4,10 +4,10 @@
 
 (1¹) Teenistuseks vanglaametnikuna loetakse ka teenistus sisekaitselise rakenduskõrgkooli või muu vanglaametnike ettevalmistusteenistust läbiviiva asutuse korrektsioonialast haridust andva struktuuriüksuse juhi ja korrektsiooni erialaõppejõu ametikohal, samuti osalemine eksperdina rahvusvahelisel tsiviilmissioonil.
 
-(2) Justiitsministeeriumi ametnik võib täita vanglaametniku või muu vanglatöötaja ülesandeid.
+(2) Justiits- ja Digiministeeriumi ametnik võib täita vanglaametniku või muu vanglatöötaja ülesandeid.
 
-(2¹) Justiitsministeeriumi ametnik võib anda vanglaametnikule või muule vanglatöötajale korraldusi.
+(2¹) Justiits- ja Digiministeeriumi ametnik võib anda vanglaametnikule või muule vanglatöötajale korraldusi.
 
 (3) Käesoleva paragrahvi lõigetes 2 ja 2¹ nimetatud ülesannete täitmise ja korralduste andmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Kui Justiitsministeeriumi ametnik täidab vanglas teenistusülesandeid, laienevad temale vanglaametniku või muu vanglatöötaja õigused ja kohustused, välja arvatud käesoleva seaduse 6. peatüki 2. jaos sätestatud vanglaametniku õigused.
+(4) Kui Justiits- ja Digiministeeriumi ametnik täidab vanglas teenistusülesandeid, laienevad temale vanglaametniku või muu vanglatöötaja õigused ja kohustused, välja arvatud käesoleva seaduse 6. peatüki 2. jaos sätestatud vanglaametniku õigused.

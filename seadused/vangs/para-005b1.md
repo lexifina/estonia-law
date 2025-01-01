@@ -22,6 +22,6 @@
 
 - 10) koondada teavet jälitusmenetluse ja sellega seotud isikute kohta.
 
-(2) Vangiregistri vastutav töötleja on Justiitsministeerium. Vangiregistri volitatud töötlejad sätestatakse vangiregistri põhimääruses.
+(2) Vangiregistri vastutav töötleja on Justiits- ja Digiministeerium. Vangiregistri volitatud töötlejad sätestatakse vangiregistri põhimääruses.
 
 (3) Vangiregistri asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega.

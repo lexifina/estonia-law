@@ -20,4 +20,4 @@
 
 (3) Andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister.
 
-(4) Andmekogu vastutav töötleja on Justiitsministeerium. Andmekogu volitatud töötlejad on vangla ja muu andmekogu põhimääruses nimetatud asutus või isik.
+(4) Andmekogu vastutav töötleja on Justiits- ja Digiministeerium. Andmekogu volitatud töötlejad on vangla ja muu andmekogu põhimääruses nimetatud asutus või isik.

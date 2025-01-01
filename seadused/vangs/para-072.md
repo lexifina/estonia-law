@@ -1,6 +1,6 @@
 # § 72. Vangla julgeolekut ja korda ohustava sündmuse lahendamine
 
-(1) Kõikide vangla üldist julgeolekut või vangistuse täideviimist vahetult ohustavate sündmuste lahendamist juhib vangla või Justiitsministeerium.
+(1) Kõikide vangla üldist julgeolekut või vangistuse täideviimist vahetult ohustavate sündmuste lahendamist juhib vangla või Justiits- ja Digiministeerium.
 
 (1¹) Käesoleva paragrahvi lõikes 1 nimetatud sündmuse lahendamisel on vanglateenistusel õigus kehtestada isikule vanglas viibimise keeld.
 

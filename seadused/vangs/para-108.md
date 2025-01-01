@@ -8,7 +8,7 @@
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud ülesannete täitmiseks on vanglakomisjonil õigus vastu võtta otsuseid, soovitusi ja proteste.
 
-(5) Vanglakomisjon esitab iga aasta 1. veebruariks Justiitsministeeriumile aruande oma eelneva aasta töö kohta. Aruanne esitatakse vanglakomisjoni esimehe kaudu.
+(5) Vanglakomisjon esitab iga aasta 1. veebruariks Justiits- ja Digiministeeriumile aruande oma eelneva aasta töö kohta. Aruanne esitatakse vanglakomisjoni esimehe kaudu.
 
 (6) Vanglakomisjoni liige ei tohi avaldada talle oma ülesannete täitmisega teatavaks saanud kinnipeetava delikaatseid isikuandmeid.
 

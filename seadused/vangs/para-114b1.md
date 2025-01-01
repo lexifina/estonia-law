@@ -1,6 +1,6 @@
 # § 114¹. Taustakontroll
 
-(1) Vanglasse teenistusse või tööle või vanglaametniku erialale õppima (edaspidi vanglasse tööle) asuda sooviv isik esitab Justiitsministeeriumi vanglate osakonnale või vanglale isikuandmete ankeedi.
+(1) Vanglasse teenistusse või tööle või vanglaametniku erialale õppima (edaspidi vanglasse tööle) asuda sooviv isik esitab Justiits- ja Digiministeeriumi vanglate osakonnale või vanglale isikuandmete ankeedi.
 
 (2) Isikuandmete ankeedis küsitakse andmeid, mis võimaldavad hinnata isiku sobivust ametikohale. Lisaks võib küsida isiku vanemate, õe, venna, lapse, abikaasa, endise abikaasa, registreeritud elukaaslase, endise registreeritud elukaaslase, samuti elukaaslase ees- ja perekonnanime, isikukoodi, isikukoodi puudumise korral sünniaega ja -kohta, ning kontaktandmeid.
 
