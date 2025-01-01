@@ -1,6 +1,6 @@
 # § 10². Elektrooniliste sigarettide ja täitepakendite koostisest teatamine
 
-(1) Elektroonilisi sigarette või nende täitepakendeid või elektroonilisi sigarette ja nende täitepakendeid võõrandamiseks Eestisse toov või neid Eestis tootev ettevõtja esitab kuus kuud enne toote kavandatavat turuleviimist või iga olulise muudatuse puhul Terviseametile elektroonilises vormis aruande. Aruanne esitatakse vastavalt Euroopa Komisjoni rakendusotsuses (EL) 2015/2183, millega seatakse sisse e-sigarettidest ja täitekapslitest teatamise ühtne vorm (ELT L 309, 26.11.2015, lk 15–27), sätestatud vormile, mis sõltuvalt sellest, kas tegemist on elektroonilise sigareti või täitepakendiga, sisaldab järgmist teavet:
+(1) Elektroonilisi sigarette või nende täitepakendeid, sealhulgas nikotiinisisalduseta sigarette või nende täitepakendeid, võõrandamiseks Eestisse toov või neid Eestis tootev ettevõtja esitab kuus kuud enne toote kavandatavat turuleviimist või iga olulise muudatuse puhul Terviseametile elektroonilises vormis aruande. Aruanne esitatakse vastavalt Euroopa Komisjoni rakendusotsuses (EL) 2015/2183, millega seatakse sisse e-sigarettidest ja täitekapslitest teatamise ühtne vorm (ELT L 309, 26.11.2015, lk 15–27), sätestatud vormile, mis sõltuvalt sellest, kas tegemist on elektroonilise sigareti või täitepakendiga, sisaldab järgmist teavet:
 
 - 1) tootja, Euroopa Liidus vastutava juriidilise või füüsilise isiku ja vajaduse korral Euroopa Liitu importija nimi ja kontaktandmed;
 
@@ -16,7 +16,7 @@
 
 - 7) deklaratsioon, et neid tooteid võõrandamiseks Eestisse toov ja Eestis tubakatooteid tootev ettevõtja kannavad täit vastutust toote kvaliteedi ja ohutuse eest, kui seda kasutatakse tootja ettenähtud tingimustel.
 
-(2) Elektroonilisi sigarette või nende täitepakendeid või elektroonilisi sigarette ja nende täitepakendeid võõrandamiseks Eestisse toov või neid Eestis tootev ettevõtja on kohustatud esitama Terviseametile igal aastal järgmised andmed:
+(2) Elektroonilisi sigarette või nende täitepakendeid või elektroonilisi sigarette ja nende täitepakendeid võõrandamiseks Eestisse toov või neid Eestis tootev ettevõtja on kohustatud esitama Terviseametile 31. märtsiks eelmise kalendriaasta kohta järgmised andmed:
 
 - 1) toodete müügimahud tootemarkide ja -liikide kaupa;
 
@@ -34,4 +34,4 @@
 
 (6) Kui Terviseamet on kindel või tal on põhjendatult alust arvata, et konkreetne elektrooniline sigaret või selle täitepakend või mõlemad või elektrooniliste sigarettide või täitepakendi tüüp või mõlemad võivad kujutada tõsist ohtu inimese tervisele, võib ta võtta asjakohaseid ajutisi meetmeid, teavitades sellest viivitamata Euroopa Komisjoni ning teiste liikmesriikide pädevaid asutusi. Euroopa Komisjon määrab pärast teavituse saamist, kas asjaomane ajutine meede on põhjendatud, ning teavitab seejärel Terviseametit, et see saaks vajaduse korral tagada asjakohaste järelmeetmete võtmise.
 
-(7) Käesoleva paragrahvi lõike 1 alusel esitatud andmed avaldatakse Terviseameti veebilehel. Andmeid avaldades arvestatakse toote koostisega seotud ärisaladuse kaitse vajadust.
+(7) Käesoleva paragrahvi lõike 1 alusel esitatud andmed avaldatakse pärast teate nõuetele vastavuse kontrollimist ja esitatud teabe hindamist Terviseameti veebilehel. Andmeid avaldades arvestatakse toote koostisega seotud ärisaladuse kaitse vajadust. Käesoleva seaduse nõuetele mittevastavaid teateid Terviseameti lehel ei avaldata ja avaldatud, ent nõuetele mittevastavad teated kustutatakse.

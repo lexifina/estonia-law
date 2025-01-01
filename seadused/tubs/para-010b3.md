@@ -4,4 +4,4 @@
 
 (2) Toote koostise muutmisel esitatakse Terviseametile käesoleva paragrahvi lõikes 1 nimetatud teave enne toote turuleviimist.
 
-(3) Käesoleva paragrahvi lõigete 1 ja 2 alusel esitatud teave avaldatakse Terviseameti veebilehel. Andmeid avaldades arvestatakse toote koostisega seotud ärisaladuse kaitse vajadust.
+(3) Käesoleva paragrahvi lõigete 1 ja 2 alusel esitatud teave avaldatakse pärast teate nõuetele vastavuse kontrollimist ja esitatud teabe hindamist Terviseameti veebilehel. Andmeid avaldades arvestatakse toote koostisega seotud ärisaladuse kaitse vajadust. Käesoleva seaduse nõuetele mittevastavaid teateid Terviseameti lehel ei avaldata ja avaldatud, ent nõuetele mittevastavad teated kustutatakse.
