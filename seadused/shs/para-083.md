@@ -16,11 +16,11 @@
 
 - 7) erihoolekandeteenuse osutamise vältel aktiivselt tegelema isikuga, kaasates teda vastavalt tema võimetele ja vajadustele teenuse sisuna sätestatud tegevuste elluviimisse;
 
-- 8) teavitama isikut, tema seaduslikku esindajat ja Sotsiaalkindlustusametit erihoolekandeteenuse osutamise lõppemise tähtpäeva saabumisest, teenuse jätkamise vajadusest ning lepingu lõppemisest ja ennetähtaegse lõpetamise kavatsusest igapäevaelu toetamise teenuse ja töötamise toetamise teenuse puhul vähemalt kolm kuud enne teenuse osutamise lõppemise tähtpäeva ning toetatud elamise teenuse, kogukonnas elamise teenuse ja ööpäevaringse erihooldusteenuse puhul vähemalt kuus kuud enne teenuse osutamise lõppemise tähtpäeva saabumist;
+- 8) teavitama isikut, tema seaduslikku esindajat ja Sotsiaalkindlustusametit erihoolekandeteenuse osutamise lõppemise tähtpäeva saabumisest, teenuse jätkamise vajadusest ning lepingu lõppemisest ja ennetähtaegse lõpetamise kavatsusest igapäevaelu toetamise teenuse ja töötamise toetamise teenuse puhul vähemalt kolm kuud enne teenuse osutamise lõppemise tähtpäeva ning toetatud elamise teenuse, kogukonnas elamise teenuse, päeva- ja nädalahoiuteenuse ning ööpäevaringse erihooldusteenuse puhul vähemalt kuus kuud enne teenuse osutamise lõppemise tähtpäeva saabumist;
 
 - 9) teavitama esimesel võimalusel teenust saavat isikut ja Sotsiaalkindlustusametit ning olemasolu korral isiku seaduslikku esindajat erihoolekandeteenuse osutamise kestel tekkinud kahtlusest, et isikule osutatav teenus ei vasta tema vajadustele;
 
-- 10) teavitama kogukonnas elamise teenust ja ööpäevaringset erihooldusteenust saama suunatud isikut, kellel on raskusi omaosaluse tasumisega, võimalusest hüvitada omaosaluse puudujääv osa riigieelarvest;
+- 10) teavitama kogukonnas elamise teenust, päeva- ja nädalahoiuteenust ning ööpäevaringset erihooldusteenust saama suunatud isikut, kellel on raskusi omaosaluse tasumisega, võimalusest hüvitada omaosaluse puudujääv osa riigieelarvest;
 
 - 11) hindama kolm kuud enne isiku suunamisotsuses märgitud teenuse osutamise lõpetamise kuupäeva saabumist isikule osutatud teenuse eesmärkide täitmist või täitmata jätmist ja isikule teenuse osutamise jätkamise vajadust ning esitama Sotsiaalkindlustusametile kirjaliku hinnangu teenuse eesmärkide täitmise või täitmata jätmise ja isikule teenuse osutamise jätkamise vajaduse kohta;
 

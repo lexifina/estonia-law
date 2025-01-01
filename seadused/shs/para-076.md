@@ -6,6 +6,6 @@
 
 (3) Sotsiaalkindlustusamet võib erihoolekandeteenuse järjekorda panna vähemalt 16-aastase teenust saama õigustatud isiku juhul, kui tema toetusvajaduse hindamisel on tuvastatud erihoolekandeteenuse vajadus.
 
-(4) Isik, kes on ööpäevaringse erihoolekandeteenuse saamiseks registreeritud järjekorda, kuid kelle rehabilitatsiooniplaani kehtivusaeg on selleks ajaks lõppenud, kui avaneb võimalus teenust saada, ja kelle toetusvajadust ei ole veel hinnatud, võib saada erihoolekandeteenust rehabilitatsiooniplaanis planeeritud tegevuskava alusel kuni toetusvajaduse hindamiseni, kuid kõige kauem ühe aasta jooksul.
+(4) [Kehtetu]
 
 (5) Erihoolekandeteenuste järjekorda võetud isik on kohustatud asuma teenust kasutama ühe kuu jooksul teenuse osutamise otsuse tegemise kuupäevast arvates, kui riigieelarves on olemas rahalised vahendid isikule erihoolekandeteenuse osutamiseks ja erihoolekandeteenuse osutajal, kelle juurde isik soovib teenust saama minna, on olemas vaba koht. Kui isik keeldub mõjuva põhjuseta minemast erihoolekandeteenust saama, arvatakse ta erihoolekandeteenuste järjekorrast välja.

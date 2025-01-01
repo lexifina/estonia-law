@@ -20,4 +20,4 @@
 
 (6) [Kehtetu]
 
-(7) Igapäevaelu toetamise teenuse, töötamise toetamise teenuse, toetatud elamise teenuse, kogukonnas elamise teenuse ja ööpäevaringse erihooldusteenuse osutamise tegevusloa taotlemise korral esitab taotleja lisaks käesoleva paragrahvi lõikes 3 nimetatud andmetele tegevusjuhendaja tervisetõendi nakkushaiguste suhtes tervisekontrolli läbimise kohta.
+(7) Igapäevaelu toetamise teenuse, töötamise toetamise teenuse, toetatud elamise teenuse, kogukonnas elamise teenuse, päeva- ja nädalahoiuteenuse ning ööpäevaringse erihooldusteenuse osutamise tegevusloa taotlemise korral esitab taotleja lisaks käesoleva paragrahvi lõikes 3 nimetatud andmetele tegevusjuhendaja tervisetõendi nakkushaiguste suhtes tervisekontrolli läbimise kohta.

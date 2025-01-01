@@ -12,7 +12,7 @@
 
 - 5) täisealise isiku toimetulekut ei ole võimalik tagada muu käesolevas seaduses nimetatud sotsiaalteenusega;
 
-- 6) täisealisele isikule ei osutata samal ajal igapäevaelu toetamise teenust, töötamise toetamise teenust, toetatud elamise teenust või kogukonnas elamise teenust;
+- 6) täisealisele isikule ei osutata samal ajal igapäevaelu toetamise teenust, töötamise toetamise teenust, toetatud elamise teenust, kogukonnas elamise teenust ega päeva- ja nädalahoiuteenust;
 
 - 7) täisealine isik vajab abi enese eest hoolitsemisel;
 

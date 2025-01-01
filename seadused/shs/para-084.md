@@ -2,7 +2,7 @@
 
 (1) [Kehtetu]
 
-(2) Toetatud elamise teenust, kogukonnas elamise teenust või ööpäevaringset erihooldusteenust saama suunatud isik on kohustatud esitama suunamisotsuses nimetatud teenuseosutajale oma terviseseisundi kohta tõendi, milles on märgitud ravi nõudvate somaatiliste haiguste esinemine ja raviarsti määratud raviskeemid ning teenuseosutaja nõudmise korral ka teave nakkushaiguste esinemise kohta.
+(2) Toetatud elamise teenust, kogukonnas elamise teenust, päeva- ja nädalahoiuteenust või ööpäevaringset erihooldusteenust saama suunatud isik on kohustatud esitama suunamisotsuses nimetatud teenuseosutajale oma terviseseisundi kohta tõendi, milles on märgitud ravi nõudvate somaatiliste haiguste esinemine ja raviarsti määratud raviskeemid ning teenuseosutaja nõudmise korral ka teave nakkushaiguste esinemise kohta.
 
 (3) [Kehtetu]
 

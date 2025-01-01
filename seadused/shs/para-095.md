@@ -6,4 +6,6 @@
 
 - 2) ta suudab ise enda eest hoolitseda;
 
-- 3) ta suudab juhendamise korral toime tulla igapäevaelu toimingutega.
+- 3) ta suudab juhendamise korral toime tulla igapäevaelu toimingutega;
+
+- 4) talle ei osutata samal ajal kogukonnas elamise teenust, päeva- ja nädalahoiuteenust ega ööpäevaringset erihooldusteenust.

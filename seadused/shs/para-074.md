@@ -14,7 +14,7 @@
 
 (7) Käesoleva paragrahvi lõikes 6 nimetatud otsus tehakse teatavaks ka teenuseosutajale, kelle juures isik soovib erihoolekandeteenust saada.
 
-(8) Puudujääva osa tasub Sotsiaalkindlustusamet kogukonnas elamise teenuse või ööpäevaringse erihooldusteenuse osutajale, kelle juures isik erihoolekandeteenust saab, eelneva kalendrikuu eest iga kuu suunamisotsuse ja teenuseosutaja esitatud arvete alusel.
+(8) Puudujääva osa tasub Sotsiaalkindlustusamet kogukonnas elamise teenuse, päeva- ja nädalahoiuteenuse või ööpäevaringse erihooldusteenuse osutajale, kelle juures isik erihoolekandeteenust saab, eelneva kalendrikuu eest iga kuu suunamisotsuse ja teenuseosutaja esitatud arvete alusel.
 
 (9) Sotsiaalkindlustusamet kontrollib igal kalendrikuul isiku eelneva kalendrikuu tulusid, võttes aluseks Maksu- ja Tolliameti andmed. Isiku tulu muutumise korral muudab Sotsiaalkindlustusamet isiku omaosaluse puudujääva osa hüvitise suurust. Sotsiaalkindlustusamet edastab isikule või tema seaduslikule esindajale omaosaluse puudujääva osa hüvitamise muudatuse kohta kirjaliku teate.
 
