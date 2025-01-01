@@ -22,7 +22,7 @@
 
 - 8) tagab registri andmete sisestamise, muutmise ja kustutamise ning registri andmetega tutvumise ainult selleks õigust omavatele isikutele;
 
-- 9) esitab vajaduse korral Justiitsministeeriumile statistikat registriandmetest.
+- 9) esitab vajaduse korral Justiits- ja Digiministeeriumile statistikat registriandmetest.
 
 (1³) Volitatud töötleja:
 

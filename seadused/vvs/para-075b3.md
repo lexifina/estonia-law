@@ -1,8 +1,8 @@
 # § 75³. Haldusjärelevalve omavalitsusüksuste tegevuse üle
 
-(1) Justiitsministeerium teostab haldusjärelevalvet kohaliku omavalitsuse üksuste haldusaktide õiguspärasuse üle ning Rahandusministeerium seaduses sätestatud juhtudel ja ulatuses kohaliku omavalitsuse üksuste kasutuses või valduses oleva riigivara kasutamise seaduslikkuse ja otstarbekuse üle.
+(1) Justiits- ja Digiministeerium teostab haldusjärelevalvet kohaliku omavalitsuse üksuste haldusaktide õiguspärasuse üle ning Rahandusministeerium seaduses sätestatud juhtudel ja ulatuses kohaliku omavalitsuse üksuste kasutuses või valduses oleva riigivara kasutamise seaduslikkuse ja otstarbekuse üle.
 
-(2) Justiitsministeeriumil on õigus kaasata haldusjärelevalve teostamisse ministeerium, kelle valdkonda kuulub järelevalvatava kohaliku omavalitsuse üksuse haldusakt.
+(2) Justiits- ja Digiministeeriumil on õigus kaasata haldusjärelevalve teostamisse ministeerium, kelle valdkonda kuulub järelevalvatava kohaliku omavalitsuse üksuse haldusakt.
 
 (3) Valdkonna eest vastutaval ministril või tema volitatud ametnikul on õigus nõuda kohaliku omavalitsuse üksuste jõustunud õigusaktide ärakirju. Kohaliku omavalitsuse üksused on kohustatud ärakirjad esitama hiljemalt seitsmendal päeval pärast valdkonna eest vastutava ministri või tema volitatud ametniku nõude saamist.
 

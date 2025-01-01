@@ -1,12 +1,12 @@
 # § 67. Järelevalve tegija kohustused
 
-(1) Kui Finantsinspektsioon, advokatuuri juhatus, Justiitsministeerium või Notarite Koda tuvastab järelevalvet tehes olukorra, mille tunnused osutavad rahapesu või terrorismi rahastamise kahtlusele, teatab ta sellest käesoleva seaduse § 49 alusel viivitamata Rahapesu Andmebüroole.
+(1) Kui Finantsinspektsioon, advokatuuri juhatus, Justiits- ja Digiministeerium või Notarite Koda tuvastab järelevalvet tehes olukorra, mille tunnused osutavad rahapesu või terrorismi rahastamise kahtlusele, teatab ta sellest käesoleva seaduse § 49 alusel viivitamata Rahapesu Andmebüroole.
 
 (1¹) Kui Finantsinspektsioonil tekib finantsjärelevalve käigus kogutud info või materjalide pinnalt, eelkõige krediidiasutuse või investeerimisühingu juhtimise korralduse, ärimudeli või tegevuse hindamisel, põhjendatud kahtlus, et kõnealuses krediidiasutuses või investeerimisühingus on toimunud või toimub rahapesu või terrorismi rahastamine või krediidiasutus või investeerimisühing on seotud rahapesu või terrorismi rahastamisega või toime pannud selle katse või rahapesuks või terrorismi rahastamiseks on suurenenud risk, teavitab Finantsinspektsioon sellest viivitamata Rahapesu Andmebürood ja Euroopa Pangandusjärelevalve Asutust.
 
 (1²) Käesoleva paragrahvi lõikes 1 sätestatud juhul teevad rahapesu või terrorismi rahastamise võimaliku suurenenud riski korral Finantsinspektsioon ja Rahapesu Andmebüroo koostööd ning teavitavad oma ühisest hinnangust viivitamata Euroopa Pangandusjärelevalve Asutust.
 
-(2) Finantsinspektsioon, advokatuuri juhatus ja Justiitsministeerium on kohustatud esitama Rahapesu Andmebüroole hiljemalt 15. aprilliks teabe eelmisel kalendriaastal:
+(2) Finantsinspektsioon, advokatuuri juhatus ja Justiits- ja Digiministeerium on kohustatud esitama Rahapesu Andmebüroole hiljemalt 15. aprilliks teabe eelmisel kalendriaastal:
 
 - 1) läbi viidud järelevalvemenetluste arvu ja järelevalvega hõlmatud kohustatud isikute arvu kohta nende liikide kaupa;
 

@@ -2,7 +2,7 @@
 
 (1) Välisriigis vandetõlgi kutse omandanud isikul on õigus nõuda oma kvalifikatsiooni tunnustamist Eestis vastavalt välisriigi kutsekvalifikatsiooni tunnustamise seadusele.
 
-(2) Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Justiitsministeerium.
+(2) Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Justiits- ja Digiministeerium.
 
 (3) Välisriigis omandatud vandetõlgi kvalifikatsiooni hindab vandetõlgi kvalifikatsiooni tunnustamise komisjon välisriigi kutsekvalifikatsiooni tunnustamise seaduse §-s 17 sätestatud menetluse kohaselt.
 

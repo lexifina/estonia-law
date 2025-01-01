@@ -12,7 +12,7 @@
 
 - 3) [Kehtetu]
 
-- 3¹) vajaduse korral valdkonna eest vastutava ministri nimetatud Justiitsministeeriumi esindaja;
+- 3¹) vajaduse korral valdkonna eest vastutava ministri nimetatud Justiits- ja Digiministeeriumi esindaja;
 
 - 4) prokuröride üldkogu valitud riigiprokurör ja tema asendusliige;
 

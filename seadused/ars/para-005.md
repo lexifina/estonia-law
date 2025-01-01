@@ -4,4 +4,4 @@
 
 (2) Äriregistrit peetakse elektrooniliselt.
 
-(3) Äriregistri vastutav töötleja on Justiitsministeerium ning volitatud töötlejad on registripidaja ja valdkonna eest vastutava ministri määratud e-äriregistri haldaja.
+(3) Äriregistri vastutav töötleja on Justiits- ja Digiministeerium ning volitatud töötlejad on registripidaja ja valdkonna eest vastutava ministri määratud e-äriregistri haldaja.

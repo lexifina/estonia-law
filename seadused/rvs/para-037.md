@@ -45,3 +45,9 @@
 (6) Vallasasja hariliku väärtusega alla 30 000 euro võib käesoleva paragrahvi lõigetes 3–5 nimetamata juhul võõrandada riigivara valitseja kehtestatud korras, arvestades käesoleva seaduse §-s 8 sätestatud põhimõtteid.
 
 (7) [Kehtetu]
+
+(8) Riigivara valitseja või tema volitatud asutus võib kinnisasja võõrandada üksnes Regionaal- ja Põllumajandusministeeriumi nõusolekul, kui:
+
+- 1) tegemist on põllumajanduslikul otstarbel kasutatava maatulundusmaa sihtotstarbega maaga;
+
+- 2) asukohajärgne kohaliku omavalitsuse üksus on esitanud käesoleva seaduse § 96 lõikes 5 nimetatud taotluse koos põhjendusega selle kohta, et kinnisasi on talle vajalik.

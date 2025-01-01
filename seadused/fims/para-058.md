@@ -14,7 +14,7 @@
 
 - 5) on läbinud käesoleva seaduse §-s 60 sätestatud esmase koolituse.
 
-(3) Usaldusisikuna võib usaldusisikute nimekirja kanda ka välisriigi kutsekvalifikatsiooni omandanud isiku, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Justiitsministeerium.
+(3) Usaldusisikuna võib usaldusisikute nimekirja kanda ka välisriigi kutsekvalifikatsiooni omandanud isiku, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Justiits- ja Digiministeerium.
 
 (4) Isik esitab enda usaldusisikute nimekirja kandmiseks koja kutsekogu juhatusele taotluse ühe aasta jooksul pärast eksami sooritamist ja esmase koolituskava täitmist. Koja kutsekogu juhatus otsustab taotluse rahuldamise ühe kuu jooksul taotluse saamisest arvates, tehes selle kohta kirjaliku otsuse. Otsuse ärakiri saadetakse isikule. Taotluse rahuldamata jätmist peab põhjendama.
 

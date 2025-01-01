@@ -8,7 +8,7 @@
 
 - 2) Riigikontroll – ühe liikme kohta;
 
-- 3) Justiitsministeerium – ühe liikme kohta.
+- 3) Justiits- ja Digiministeerium – ühe liikme kohta.
 
 - 4) [Kehtetu]
 

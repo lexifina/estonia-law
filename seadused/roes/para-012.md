@@ -22,7 +22,7 @@
 
 (2) Kui taotlus on esitatud väljaspool kohtumenetlust ja taotlusest ei selgu, millist käesoleva seaduse § 4 lõikes 3 nimetatud liiki riigi õigusabi taotletakse, loetakse taotlus esitatuks riigi õigusabi saamiseks isiku muu õigusalase nõustamisena.
 
-(3) Riigi õigusabi taotluse näidisvormi ja selles sisalduvate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega ning taotluse näidisvorm peab olema igaühele vabalt kättesaadav Justiitsministeeriumi veebilehel ning igas kohtus ja advokaadibüroos.
+(3) Riigi õigusabi taotluse näidisvormi ja selles sisalduvate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega ning taotluse näidisvorm peab olema igaühele vabalt kättesaadav Justiits- ja Digiministeeriumi veebilehel ning igas kohtus ja advokaadibüroos.
 
 (4) Kriminaalmenetluses füüsilisest isikust kahtlustatava esitatud taotlus kaitsja määramiseks peab sisaldama vähemalt käesoleva paragrahvi lõike 1 punktides 1 ja 7 nimetatud andmeid ning osundust kriminaalasjale, milles kaitsja osalemist soovitakse.
 

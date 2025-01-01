@@ -6,9 +6,9 @@
 
 (3) Eesti Advokatuuri (edaspidi advokatuur) juhatus teeb järelevalvet advokatuuri liikmete poolt käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle advokatuuriseaduse alusel, arvestades käesolevas seaduses sätestatut.
 
-(4) Justiitsministeerium teeb järelevalvet notarite poolt käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle notariaadiseaduse alusel, arvestades käesolevas seaduses sätestatut. Justiitsministeerium võib järelevalve tegemise delegeerida Notarite Kojale.
+(4) Justiits- ja Digiministeerium teeb järelevalvet notarite poolt käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle notariaadiseaduse alusel, arvestades käesolevas seaduses sätestatut. Justiits- ja Digiministeerium võib järelevalve tegemise delegeerida Notarite Kojale.
 
-(5) Finantsinspektsioon, advokatuuri juhatus, Justiitsministeerium ja Notarite Koda teevad Rahapesu Andmebürooga koostööd, lähtudes käesoleva seaduse eesmärkidest.
+(5) Finantsinspektsioon, advokatuuri juhatus, Justiits- ja Digiministeerium ja Notarite Koda teevad Rahapesu Andmebürooga koostööd, lähtudes käesoleva seaduse eesmärkidest.
 
 (6) Järelevalveasutustel on õigus vahetada teavet ja teha koostööd teiste riikide järelevalveasutustega, lähtudes käesolevas seaduses sätestatud ülesannetest.
 

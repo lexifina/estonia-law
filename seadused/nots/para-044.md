@@ -14,7 +14,7 @@
 
 - 4¹) korraldada Notarite Koja vahekohtu tegevust;
 
-- 5) teostada käesoleva seaduse §-s 5 nimetatud haldusjärelevalvet ja osutada Justiitsministeeriumile kaasabi haldusjärelevalve teostamisel;
+- 5) teostada käesoleva seaduse §-s 5 nimetatud haldusjärelevalvet ja osutada Justiits- ja Digiministeeriumile kaasabi haldusjärelevalve teostamisel;
 
 - 6) hallata ja arendada Notarite Koja peetavaid infosüsteeme;
 

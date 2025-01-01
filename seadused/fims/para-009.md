@@ -4,4 +4,4 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud määrusega kehtestatud vormide kasutamine on kohustuslik.
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud vormid on igaühele vabalt ja tasuta kättesaadavad Justiitsministeeriumi veebilehel ning kohtus.
+(3) Käesoleva paragrahvi lõikes 1 nimetatud vormid on igaühele vabalt ja tasuta kättesaadavad Justiits- ja Digiministeeriumi veebilehel ning kohtus.

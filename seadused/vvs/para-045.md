@@ -4,7 +4,7 @@ Valitsemisalade korraldamiseks on moodustatud järgmised ministeeriumid:
 
 - 1) Haridus- ja Teadusministeerium;
 
-- 2) Justiitsministeerium;
+- 2) Justiits- ja Digiministeerium;
 
 - 3) Kaitseministeerium;
 

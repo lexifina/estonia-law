@@ -23,3 +23,5 @@
 (5) Käesoleva paragrahvi lõikes 2 nimetatud juhtudel ei ole Vabariigi Valitsuse nõusolekut vaja eluruumi kasutusse andmisel, kohaliku omavalitsuse üksusele seadusest tulenevate ülesannete täitmiseks riigivara kasutamiseks andmisel ega käesoleva seaduse § 18¹ lõike 2 punktides 4 ja 5 sätestatud juhtudel.
 
 (6) [Kehtetu]
+
+(7) Põllumajanduslikul otstarbel kasutatava maatulundusmaa sihtotstarbega maa võib riigivara valitseja või tema volitatud asutus anda kasutamiseks üksnes Regionaal- ja Põllumajandusministeeriumi nõusolekul.

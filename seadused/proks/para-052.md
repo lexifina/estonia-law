@@ -1,12 +1,12 @@
-# § 52. Prokuröri nimetamine Riigiprokuratuuri, Justiitsministeeriumi, Riigikohtu või Euroopa Prokuratuuri koosseisus ettenähtud ametikohale
+# § 52. Prokuröri nimetamine Riigiprokuratuuri, Justiits- ja Digiministeeriumi, Riigikohtu või Euroopa Prokuratuuri koosseisus ettenähtud ametikohale
 
 (1) Riigi peaprokurör võib prokuröri tema nõusolekul nimetada Riigiprokuratuuri koosseisus ettenähtud ametikohale rahvusvahelise õigusalase koostööga seotud ülesannete täitmiseks.
 
-(2) Kuulanud ära riigi peaprokuröri arvamuse, võib prokuröri tema nõusolekul konkursita üle viia Riigikohtusse või nimetada konkursita Justiitsministeeriumi koosseisus ettenähtud ametikohale prokuratuuride haldamisega või rahvusvahelise õigusalase koostööga seotud ülesannete täitmiseks.
+(2) Kuulanud ära riigi peaprokuröri arvamuse, võib prokuröri tema nõusolekul konkursita üle viia Riigikohtusse või nimetada konkursita Justiits- ja Digiministeeriumi koosseisus ettenähtud ametikohale prokuratuuride haldamisega või rahvusvahelise õigusalase koostööga seotud ülesannete täitmiseks.
 
-(3) Prokuröri nimetamise korral Justiitsministeeriumi, Riigikohtu või Riigiprokuratuuri koosseisus ettenähtud ametikohale säilivad tal senisel ametikohal ettenähtud ametihüved.
+(3) Prokuröri nimetamise korral Justiits- ja Digiministeeriumi, Riigikohtu või Riigiprokuratuuri koosseisus ettenähtud ametikohale säilivad tal senisel ametikohal ettenähtud ametihüved.
 
-(4) Prokuröril, kes on käesoleva paragrahvi lõikes 1 või 2 nimetatud alusel töötanud Justiitsministeeriumis, Riigikohtus või Riigiprokuratuuris, on õigus ilma avaliku konkursita pöörduda tagasi senisele ametikohale, teatades sellest vähemalt üks kuu ette.
+(4) Prokuröril, kes on käesoleva paragrahvi lõikes 1 või 2 nimetatud alusel töötanud Justiits- ja Digiministeeriumis, Riigikohtus või Riigiprokuratuuris, on õigus ilma avaliku konkursita pöörduda tagasi senisele ametikohale, teatades sellest vähemalt üks kuu ette.
 
 (4¹) Prokuröri nimetamise korral Euroopa peaprokuröriks tema teenistussuhe prokuratuuris lõpeb.
 
@@ -24,4 +24,4 @@
 
 (4⁶) Kui Euroopa prokuröril või Euroopa delegaatprokuröril puudub pärast ametiaja lõppemist Euroopa Prokuratuuris võimalus tagasi pöörduda senisele ametikohale, võib riigi peaprokurör määrata isiku tema nõusolekul madalama astme prokuröriks või prokuröriks teise prokuratuuri. Kui uuel ametikohal prokurörile makstav palk on väiksem võrreldes sellega, mis ta oleks saanud, kui ta oleks tagasi pöördunud senisele ametikohale, säilitatakse talle kuue kuu jooksul kõrgem palk.
 
-(5) Teenistusaeg Justiitsministeeriumis, Riigikohtus, Euroopa Prokuratuuris või Riigiprokuratuuris arvatakse prokuröri senise ametikoha teenistusaja hulka.
+(5) Teenistusaeg Justiits- ja Digiministeeriumis, Riigikohtus, Euroopa Prokuratuuris või Riigiprokuratuuris arvatakse prokuröri senise ametikoha teenistusaja hulka.

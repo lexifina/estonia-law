@@ -10,7 +10,7 @@
 
 (4) Eesti Advokatuuri juhatus teeb järelevalvet Eesti Advokatuuri liikmete poolt käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle advokatuuriseaduse alusel, arvestades käesolevas seaduses sätestatut.
 
-(5) Justiitsministeerium teeb järelevalvet notarite poolt käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle notariaadiseaduse alusel, arvestades käesolevas seaduses sätestatut. Justiitsministeerium võib järelevalve tegemise delegeerida Notarite Kojale.
+(5) Justiits- ja Digiministeerium teeb järelevalvet notarite poolt käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle notariaadiseaduse alusel, arvestades käesolevas seaduses sätestatut. Justiits- ja Digiministeerium võib järelevalve tegemise delegeerida Notarite Kojale.
 
 (6) Tarbijakaitse ja Tehnilise Järelevalve Amet teeb riiklikku järelevalvet käesoleva seaduse § 11 lõike 3 punktis 6 nimetatud teenuseid reguleeriva rahvusvahelist sanktsiooni kehtestava ja rakendava õigusakti ning käesoleva seaduse alusel kehtestatud õigusaktide nõuete täitmise üle käesolevas seaduses sätestatud korras.
 

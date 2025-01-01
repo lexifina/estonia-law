@@ -38,7 +38,7 @@
 
 - 16¹) laevakinnistusraamatusse kantud laeva vastutava isiku laeva lipuõiguse ja laevaregistrite seaduse § 47 lõikes 6 sätestatud kontaktandmete muutmine;
 
-- 17) Maa-ameti poolt maareformi käigus hoonestusõiguse seadmise eesmärgil riigi omandisse jäetud maa puhul hoonestusõiguse kande tegemine;
+- 17) Maa- ja Ruumiameti poolt maareformi käigus hoonestusõiguse seadmise eesmärgil riigi omandisse jäetud maa puhul hoonestusõiguse kande tegemine;
 
 - 18) avalikes huvides kinnisasja vahetamisel nii riigi omandisse antava kui ka riigilt üle antava kinnisasja kohta kande tegemine.
 
