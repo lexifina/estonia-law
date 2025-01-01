@@ -14,9 +14,9 @@
 
 (3) Tegevusloa saamiseks ja uuendamiseks peab tegevusloa taotleja esitama Ravimiametile komisjoni delegeeritud määruse (EL) 2015/1011 artikli 3 lõike 2 punktis b nimetatud dokumendid ning tasuma riigilõivu.
 
-(4) Teise kategooria lähteaine turuleviimiseks, impordiks, ekspordiks ja vahendustegevuseks ning kolmanda kategooria lähteaine ekspordiks peab ettevõte registreerima oma tootmis- ja kauplemiskohtade (tegevuskohaks olevate ruumide) aadressid Ravimiametis.
+(4) Teise kategooria lähteaine turuleviimiseks, impordiks, ekspordiks ja vahendustegevuseks ning kolmanda kategooria lähteaine ekspordiks peab ettevõte registreerima oma tootmis- ja kauplemiskohtade (tegevuskohaks olevate ruumide) aadressid Ravimiametis ning tasuma riigilõivu riigilõivuseaduses sätestatud määras.
 
-(4¹) Teise kategooria alamkategooriasse 2A kuuluva lähteaine käitlemise peab Eestis püsivat tegevuskohta omav ettevõtja registreerima Ravimiametis enne nimetatud aine omandamist.
+(4¹) Eestis püsivat tegevuskohta omav ettevõtja peab enne teise kategooria alamkategooriasse 2A kuuluva lähteaine omandamist registreerima nimetatud aine käitlemise Ravimiametis ja tasuma riigilõivu riigilõivuseaduses sätestatud määras.
 
 (5) Apteegiteenuse tegevusloa omaja ei pea taotlema käesoleva paragrahvi lõigetes 2, 4 ja 4¹ ettenähtud tegevusluba või registreeringut lähteainete omandamiseks, omamiseks ja kasutamiseks, kui lähteaineid kasutatakse lähteainete käitlemise nõudeid järgides ainult ravimite valmistamiseks.
 
