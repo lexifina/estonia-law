@@ -1,6 +1,6 @@
 # § 3. Katastripidaja ja tema ülesanded
 
-(1) Katastri vastutav töötleja on Maa-amet (edaspidi katastripidaja).
+(1) Katastri vastutav töötleja on Maa- ja Ruumiamet (edaspidi katastripidaja).
 
 (1¹) Katastri volitatud töötleja on Keskkonnaministeeriumi Infotehnoloogiakeskus.
 

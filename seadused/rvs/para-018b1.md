@@ -20,7 +20,7 @@
 
 - 5) kinnisasja või hoonestusõigust koormatakse ostueesõiguse või reaalservituudiga;
 
-- 6) turupõhise kasutustasu on välja selgitanud Maa-amet;
+- 6) turupõhise kasutustasu on välja selgitanud Maa- ja Ruumiamet;
 
 - 7) turupõhist kasutustasu ei ole võimalik hinnata aktiivse turu puudumise või võrdlusandmete ebapiisavuse tõttu ja selle kohta on vastava kutsetunnistusega hindaja kirjalik kinnitus.
 

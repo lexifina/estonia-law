@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse 6. peatüki 2. jao 3. jaotises sätestatud koolikava toetuse andmise üle teostab PRIA riiklikku järelevalvet ka sellises haridusasutuses, kes ise koolikava toetust ei taotle, kuid kes osaleb koolikava toetuse rakendamisel.
 
-(4) Regionaal- ja Põllumajandusministeerium, Põllumajandus- ja Toiduamet, Keskkonnaamet, riigi sihtasutus ning käesoleva seaduse § 48 lõikes 2 nimetatud asutus teostavad riiklikku järelevalvet nende strateegiakava sekkumiste kohta esitatud nõuete ja nende programmiperioodi 2014–2020 maaelu arengu toetuste kohta esitatud nõuete täitmise üle, millele vastavust nad kontrollivad käesolevas seaduses või selle alusel kehtestatud määruses sätestatud juhul ka taotluste lahendamisel.
+(4) Regionaal- ja Põllumajandusministeerium, Põllumajandus- ja Toiduamet, Maa- ja Ruumiamet, Keskkonnaamet, riigi sihtasutus ning käesoleva seaduse § 48 lõikes 2 nimetatud asutus teostavad riiklikku järelevalvet nende strateegiakava sekkumiste kohta esitatud nõuete ja nende programmiperioodi 2014–2020 maaelu arengu toetuste kohta esitatud nõuete täitmise üle, millele vastavust nad kontrollivad käesolevas seaduses või selle alusel kehtestatud määruses sätestatud juhul ka taotluste lahendamisel.
 
 (5) Käesoleva seaduse §-s 78 sätestatud põllumajandustoote koostis- ja kvaliteedinõuetele vastavuse üle ning ladustamiskoha nõuetekohasuse ja sekkumiskokkuostu korral käitleja käitlemisruumi, sealhulgas hoiu- ja säilitusruumi nõuetekohasuse üle teostavad riiklikku järelevalvet Põllumajandus- ja Toiduamet ning PRIA.
 

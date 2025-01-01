@@ -2,7 +2,7 @@
 
 (1) Menetluse läbiviija korraldab omandatava kinnisasja ja piiratud asjaõiguse väärtuse ning omandamisega seotud muu varalise kahju hindamise tähtajaga, mis ei või olla lühem kui kaks nädalat ega pikem kui kaks kuud.
 
-(2) Vajaduse korral tellitakse väärtuse määramiseks hindamine kutsetunnistusega hindajalt, kellel on kutseseaduse kohane kehtiv 7. taseme vara hindaja kutse, või selgitab väärtuse välja Maa-amet maakatastriseaduse § 9 lõike 2¹ alusel peetavas tehingute andmebaasis sisalduvate tehinguandmete ja turuanalüüsi alusel. Menetluse läbiviija võib väärtuse määrata, lähtudes maa hindamise seaduse, looduskaitseseaduse, riigivaraseaduse või muu asjakohase seaduse alusel kinnitatud metoodikast.
+(2) Vajaduse korral tellitakse väärtuse määramiseks hindamine kutsetunnistusega hindajalt, kellel on kutseseaduse kohane kehtiv 7. taseme vara hindaja kutse, või selgitab väärtuse välja Maa- ja Ruumiamet maakatastriseaduse § 9 lõike 2¹ alusel peetavas tehingute andmebaasis sisalduvate tehinguandmete ja turuanalüüsi alusel. Menetluse läbiviija võib väärtuse määrata, lähtudes maa hindamise seaduse, looduskaitseseaduse, riigivaraseaduse või muu asjakohase seaduse alusel kinnitatud metoodikast.
 
 (3) Kinnisasja omandamisel viiakse hindamine läbi hüvitamise eesmärgil. Kahju hüvitamine on tegevus, mille eesmärk on kahju kannatava isiku asetamine olukorda, mis on võimalikult lähedane olukorrale, milles ta oleks olnud, kui omandamise asjaolu ei oleks esinenud.
 

@@ -8,7 +8,7 @@
 
 - 3) maavara majanduslikult otstarbekas ja säästlik kasutamine.
 
-(2) Kliimaministeerium või Vabariigi Valitsuse volitatud asutus võib lubada maapõue seisundit ja kasutamist mõjutavat tegevust üksnes juhul, kui kavandatav tegevus:
+(2) Kliimaministeerium või kliimaministri volitusel Kliimaministeeriumi valitsemisala riigiasutus, kelle ülesanne on geoloogiline kaardistamine ning geoloogilise teabe säilitamine ja kättesaadavuse tagamine (edaspidi riigiasutus, kelle ülesanne on tagada riigi geoloogiaalane pädevus), võib lubada maapõue seisundit ja kasutamist mõjutavat tegevust üksnes juhul, kui kavandatav tegevus:
 
 - 1) ei halvenda maavara kaevandamisväärsena säilimise või maavarale juurdepääsu olemasolevat olukorda;
 
@@ -16,7 +16,7 @@
 
 - 3) halvendab maavara kaevandamisväärsena säilimise või maavarale juurdepääsu olemasolevat olukorda, kuid tegemist on ülekaaluka avaliku huviga ehitisega, sealhulgas tehnovõrgu, rajatise või ehitusseadustiku tähenduses riigikaitselise ehitise (edaspidi riigikaitseline ehitis) ehitamisega, mille jaoks ei ole mõistlikku alternatiivset asukohta, või tegemist on elektrituruseaduse tähenduses taastuvat energiaallikat kasutava elektrienergia tootmisseadme ja seonduva taristu (edaspidi taastuvenergia ehitis) ehitamisega.
 
-(2¹) Kliimaministeerium või Vabariigi Valitsuse volitatud asutus võib lubada taastuvenergia ehitise ehitamist:
+(2¹) Kliimaministeerium või kliimaministri volitusel riigiasutus, kelle ülesanne on tagada riigi geoloogiaalane pädevus, võib lubada taastuvenergia ehitise ehitamist:
 
 - 1) turbamaardla alal, mis ei ole kantud kaevandamiseks sobivate turbaalade nimekirja ja mille kohta ei ole kehtivat kaevandamisluba ega geoloogilise uuringu luba ning ei ole esitatud kaevandamisloa ega geoloogilise uuringu loa taotlust;
 

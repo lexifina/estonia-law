@@ -20,6 +20,6 @@
 
 (5) Litsentsi kehtetuks tunnistamise otsus saadetakse litsentsi omavale isikule hiljemalt kolme tööpäeva jooksul, arvates otsuse tegemisest.
 
-(6) Maa-ametil on õigus igal ajal kontrollida litsentsi omava isiku tegevuse vastavust õigusaktidele.
+(6) Maa- ja Ruumiametil on õigus igal ajal kontrollida litsentsi omava isiku tegevuse vastavust õigusaktidele.
 
 (7) Kui litsentsi väljaandmise aluseks olnud asjaolud on muutunud, on litsentsi omav isik kohustatud viivitamatult teatama litsentsi väljaandjale toimunud muudatustest ja esitama vastavad dokumendid.

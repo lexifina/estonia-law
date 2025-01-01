@@ -1,6 +1,6 @@
 # § 11. Maa müügi- ja asjaõiguslepingu sõlmimine
 
-(1) Kasutusvaldusesse antud maa müügi- ja asjaõiguslepingu sõlmib riigi nimel Maa-ameti peadirektor või tema volitatud isik.
+(1) Kasutusvaldusesse antud maa müügi- ja asjaõiguslepingu sõlmib riigi nimel Maa- ja Ruumiameti peadirektor või tema volitatud isik.
 
 (2) Kasutusvaldusesse antud maa müügi- ja asjaõigusleping sõlmitakse maa võõrandamise otsuses määratud tähtaja jooksul. Põhjendatud juhtudel võib maa võõrandamise korraldaja eelnimetatud tähtaega pikendada.
 

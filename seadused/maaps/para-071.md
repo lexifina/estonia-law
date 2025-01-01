@@ -12,4 +12,4 @@
 
 (3) [Kehtetu]
 
-(4) Kaevandamisloa andja teavitab loa kehtetuks tunnistamisest mäeeraldise asukoha kohaliku omavalitsuse üksust, Maa-ametit, Kliimaministeeriumi ja Tarbijakaitse ja Tehnilise Järelevalve Ametit.
+(4) Kaevandamisloa andja teavitab loa kehtetuks tunnistamisest mäeeraldise asukoha kohaliku omavalitsuse üksust, riigiasutust, kelle ülesanne on tagada riigi geoloogiaalane pädevus, Kliimaministeeriumi ja Tarbijakaitse ja Tehnilise Järelevalve Ametit.
