@@ -1,6 +1,6 @@
 # § 48. Abivahendite loetelu
 
-(1) Abivahend käesoleva seaduse tähenduses on toode või vahend, mille abil on võimalik ennetada tekkinud või kaasasündinud kahjustuse või puude süvenemist, kompenseerida kahjustusest või puudest tingitud funktsioonihäiret, parandada või säilitada füüsilist ja sotsiaalset iseseisvust ning tegevus- ja töövõimet.
+(1) Abivahend käesoleva seaduse tähenduses on toode, mis aitab parandada inimese funktsioneerimisvõimet, kompenseerida funktsioonihäiret ja saavutada või säilitada igapäevaelus võimalikult iseseisev toimetulek.
 
 (2) Abivahendite loetelu, kuhu kantakse käesoleva paragrahvi lõikes 3 nimetatud andmed, kehtestab valdkonna eest vastutav minister määrusega.
 

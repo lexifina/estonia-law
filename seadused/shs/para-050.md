@@ -16,13 +16,13 @@
 
 (5) Informatsioon kehtivate piirhindade kohta peab olema abivahendi kasutajale taotluse esitamisel kättesaadav.
 
-(6) Piirmäär on õigustatud isikult ülevõetava tasu maksmise kohustuse protsentuaalne osa, mis arvutatakse abivahendi jaemüügihinnast või piirhinnast, kui jaemüügihind ületab piirhinda.
+(6) Piirmäär on õigustatud isikult ülevõetava tasu maksmise kohustuse protsentuaalne osa, mis arvutatakse abivahendi piirhinnast.
 
 (7) Piirmäärade kehtestamisel lähtutakse järgmistest kriteeriumidest:
 
-- 1) puude või abivajaduse süvenemise võimalikkus;
+- 1) funktsioonihäire või abivajaduse süvenemise võimalikkus;
 
-- 2) puude või abivajadusega kaasnevate toimetuleku raskuste leevendamine ja muud humaansed kaalutlused;
+- 2) funktsioonihäire või abivajadusega kaasnevate toimetuleku raskuste leevendamine ja muud humaansed kaalutlused;
 
 - 3) vastavus abivahendite jaoks eraldatud rahalistele vahenditele.
 
@@ -36,14 +36,10 @@
 
 - 4) 16–17-aastasel isikul, kellel on tuvastatud osaline või puuduv töövõime töövõimetoetuse seaduse alusel, – piirmäär 90 protsenti.
 
-(9) Isiku omaosalus on abivahendi maksumuse ja riigi osaluse summa vahe, kuid mitte väiksem kui 7 eurot. Sotsiaalkindlustusamet võib isiku taotlusel erandkorras vähendada abivahendi omaosalust viie protsendini abivahendi kogumaksumusest, kui:
+(9) Isiku omaosalus müügitehingu korral on abivahendi maksumuse ja riigi osaluse summa vahe, kuid mitte väiksem kui 7 eurot.
 
-- 1) isiku majanduslik olukord ei võimalda omaosalust tasuda;
+(9¹) Sotsiaalkindlustusamet vähendab isiku omaosalust kuni viie protsendini, kuid mitte alla 7 euro abivahendi maksumusest müügitehingu puhul, juhul kui isikule või tema perekonnale on abivahendi soetamise kuul või sellele eelnenud 12 kuu jooksul makstud toimetulekutoetust.
 
-- 2) abivahendi soetamine tekitab isikule suures ulatuses lisakulutusi;
-
-- 3) isik ei ole muudel põhjendatud juhtudel võimeline omaosalust täies ulatuses tasuma.
-
-(10) Abivahendi omaosaluse vähendamise täpsustatud tingimused, juhud ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(10) [Kehtetu]
 
 (11) Isiku omaosalus võib olla väiksem kui käesoleva paragrahvi lõikes 9 sätestatud summa naha kaitse ja puhastamise vahendite ja uriini absorbeerivate abivahendite puhul ning abivahendi üürimisel.

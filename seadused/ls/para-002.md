@@ -194,6 +194,8 @@ Käesoleva seaduse tähenduses:
 
 - 88) troll on sõitjate vedamiseks ettenähtud elektrikontaktliiniga ühendatud auto, millel on lisaks juhikohale rohkem kui kaheksa istekohta;
 
+- 88¹) täiselektriline mootorsõiduk on mootorsõiduk, mille veomootoriks on elektrimootor ja millel puudub sisepõlemismootor;
+
 - 89) täismass on valmistaja määratud juhi, sõitjate ja veosega täisvarustuses sõiduki suurim mass;
 
 - 90) tühimass on valmistaja määratud täisvarustuses sõiduki mass;

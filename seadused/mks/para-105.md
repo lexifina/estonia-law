@@ -28,15 +28,17 @@
 
 - 6) maamaks;
 
-- 6¹) maavara kaevandamisõiguse tasu;
+- 6¹) mootorsõidukimaks;
 
-- 6²) vee erikasutusõiguse tasu;
+- 6²) maavara kaevandamisõiguse tasu;
 
-- 6³) saastetasu jäätmete kõrvaldamisel;
+- 6³) vee erikasutusõiguse tasu;
 
-- 6⁴) saastetasu saasteainete heitmisel veekogusse, põhjavette või pinnasesse;
+- 6⁴) saastetasu jäätmete kõrvaldamisel;
 
-- 6⁵) saastetasu saasteainete heitmisel välisõhku;
+- 6⁵) saastetasu saasteainete heitmisel veekogusse, põhjavette või pinnasesse;
+
+- 6⁶) saastetasu saasteainete heitmisel välisõhku;
 
 - 7) tollimaks;
 
