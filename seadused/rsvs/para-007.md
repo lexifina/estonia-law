@@ -20,6 +20,8 @@ Riigikaitse riigisaladus on:
 
 - 6) riigikaitselisi leiutisi ja uuringuid ning nende tulemusi käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse vajaduse korral salajasel või madalamal tasemel kuni 30 aastaks;
 
+- 6¹) sõjalise otstarbega asja omadusi, projekteerimist, valmistamist ja kohandamist käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel või madalamal tasemel kuni 30 aastaks;
+
 - 7) kaitseväeluurega tegeleva Kaitseväe struktuuriüksuse kogutud ja sünteesitud teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 50 aastaks;
 
 - 8) Kaitseväe korralduse seaduse § 37 lõike 1 punktides 1, 2 ja 5 ning lõikes 2 nimetatud volitusi rakendava Kaitseväe struktuuriüksuse koosseisu, ülesandeid ja eelarve jaotust käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel või madalamal tasemel kuni 50 aastaks;

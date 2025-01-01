@@ -24,6 +24,8 @@
 
 7¹. peatükk Sõjalise kauba demilitariseerimine
 
+7². peatükk Tagatise andmine Euroopa Kaitsefondi meetmes osalemiseks ja toetuse saamiseks
+
 8. peatükk Riiklik järelevalve
 
 9. peatükk Vastutus

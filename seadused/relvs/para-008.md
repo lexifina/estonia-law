@@ -6,4 +6,4 @@
 
 (3) Kui pankrotivaras olevat relva ja laskemoona ei õnnestu võõrandada kuue kuu jooksul pärast pankroti väljakuulutamist, hävitatakse need käesoleva seaduse §-s 83 sätestatud korras.
 
-(4) Pankrotivaras olevale sõjarelvale, sõjalise otstarbega laskemoonale ja lahingumoonale kohaldatakse käesoleva seaduse 11¹. peatüki 3. jaos sätestatud nõudeid.
+(4) Pankrotivaras olevale sõjarelvale, sõjarelva laskemoonale ja lahingumoonale kohaldatakse käesoleva seaduse 11¹. peatüki 3. jaos sätestatud nõudeid.

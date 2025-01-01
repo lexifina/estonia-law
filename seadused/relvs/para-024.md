@@ -4,7 +4,7 @@
 
 - 1) tagada Eestisse kaubana saabunud ja Eestis alaliselt asuvate teenistus- ja tsiviilrelvade ning nende laskemoona, tulirelva oluliste osade, lisaseadmete ja laskekõlbmatute relvade jälgitavus;
 
-- 2) tagada käesoleva seaduse § 83³³ lõikes 1 sätestatud tegevusloa omaja soetatud või valmistatud sõjarelva, selle olulise osa, laskemoona ja lahingumoona jälgitavus;
+- 2) tagada käesoleva seaduse § 83³³ lõikes 1 sätestatud tegevusloa omaja soetatud või valmistatud sõjarelva, relvasüsteemi, nende olulise osa, sõjarelva laskemoona ja lahingumoona jälgitavus;
 
 - 3) tagada käesoleva seaduse alusel luba taotlevate isikute, loa omajate ning relvaomanike ja -valdajate üle tõhus järelevalve;
 
@@ -32,7 +32,7 @@
 
 - 9) teenistusrelvade, nende oluliste osade, lisaseadmete ja laskemoona omanike ning valdajate andmed;
 
-- 10) sõjarelvade, nende oluliste osade, laskemoona ja lahingumoona käibe jälgitavuse tagamiseks vajalikud andmed;
+- 10) sõjarelva, relvasüsteemi, nende oluliste osade, sõjarelva laskemoona ja lahingumoona käibe jälgitavuse tagamiseks vajalikud andmed;
 
 - 11) leitud relva andmed;
 
@@ -58,7 +58,7 @@
 
 (7) Käesoleva seaduse § 66 lõike 1 punktides 1–2, 5 ja 6 sätestatud tegevusloa omaja esitab teenistus- ja tsiviilrelvade registrisse andmed, mis tagavad tsiviilkäibes lubatud relva, tulirelva olulise osa, lisaseadme, piiratud käibega padrunisalve, laskemoona, püssirohu ja sütiku käibe jälgitavuse.
 
-(8) Käesoleva seaduse § 83³³ lõike 1 punktides 1 ja 6 sätestatud tegevusloa omaja esitab teenistus- ja tsiviilrelvade registrisse andmed, mis tagavad sõjarelva, selle olulise osa, laskemoona ning lahingumoona käibe jälgitavuse.
+(8) Käesoleva seaduse § 83³³ lõike 1 punktides 1 ja 6 sätestatud tegevusloa omaja esitab teenistus- ja tsiviilrelvade registrisse andmed, mis tagavad sõjarelva, relvasüsteemi, nende olulise osa, sõjarelva laskemoona ning lahingumoona käibe jälgitavuse.
 
 (9) Käesoleva paragrahvi lõikes 1 nimetatud eesmärkide täitmiseks võib töödelda ka isiku varasemaid rahvastikuregistri isikuandmeid.
 

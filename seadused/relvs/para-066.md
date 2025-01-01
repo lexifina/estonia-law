@@ -16,7 +16,7 @@
 
 - 6) gaasipihusti, pneumorelva, hoiatus- ja signaalrelva valmistamine ja ümbertegemine.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud tegevusluba on nõutav ka isikul, kes omab mõne teise Euroopa Majanduspiirkonna lepinguriigi väljastatud tegevusluba.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud tegevusluba on nõutav ka isikul, kes omab mõne teise Euroopa Liidu liikmesriigi väljastatud tegevusluba.
 
 (3) Tegevusluba antakse üheks kuni viieks aastaks või ajutise kohustuse või ülesande täitmise ajaks, kui selleks kulub vähem kui üks aasta.
 

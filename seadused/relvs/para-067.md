@@ -2,7 +2,7 @@
 
 (1) Ettevõtjale antakse tegevusluba, kui on täidetud järgmised nõuded:
 
-- 1) ta on teovõimeline Euroopa Majanduspiirkonna lepinguriigi kodanik või Euroopa Majanduspiirkonna lepinguriigis asutatud juriidiline isik;
+- 1) ta on teovõimeline Euroopa Liidu liikmesriigi kodanik või Euroopa Liidu liikmesriigis asutatud juriidiline isik;
 
 - 1¹) ta on usaldusväärne, mis tähendab eelkõige seda, et tema suhtes ei ole seaduse alusel kohaldatud majandustegevuse keeldu;
 
