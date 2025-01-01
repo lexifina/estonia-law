@@ -1,7 +1,5 @@
 # § 4. Maksu määr
 
-Ettevõtlustulu maksu määr on:
+(1) Ettevõtlustulu maksu määr on 20 protsenti ettevõtluskontole laekunud summast.
 
-- 1) 20 protsenti ettevõtluskontole laekunud summast, kui summa ei ületa 25 000 eurot kalendriaastas;
-
-- 2) 40 protsenti ettevõtluskontole laekunud 25 000 eurot ületavast summast kalendriaastas.
+(2) Kui maksumaksja on kogumispensionide seaduse § 6 tähenduses kohustatud isik, suureneb käesoleva paragrahvi lõikes 1 nimetatud maksumäär kogumispensionide seaduse §-s 9 sätestatud määra võrra.
