@@ -2,16 +2,18 @@
 
 (1) Välisesindusse lähetamise eelduseks on:
 
-- 1) koosseisulise haldusteenistuja vormikohane kandideerimistaotlus või suunatud pakkumise korral tema kirjalik nõusolek või
+- 1) koosseisulise haldusteenistuja kandideerimistaotlus või suunatud pakkumise korral tema kirjalikku taasesitamist võimaldavas vormis nõusolek või
 
-- 2) koosseisuvälise haldusteenistuja kirjalik nõusolek.
+- 2) koosseisuvälise haldusteenistuja kirjalikku taasesitamist võimaldavas vormis nõusolek.
 
-(1¹) Koosseisuvälise haldusteenistuja ametikoht ja selle nimetust kehtestav õigusakt kooskõlastatakse lähetajaministeeriumiga.
+(2) Koosseisuvälise haldusteenistuja teenistuskoha loob ja kaotab oma koosseisus Välisministeerium lähetajaministeeriumi ettepanekul. Koosseisuvälise haldusteenistuja teenistuskoha loomine ei ole Välisministeeriumile kohustuslik. Välisesinduse sulgemise korral kaotab Välisministeerium teenistuskoha lähetajaministeeriumi ettepanekuta.
 
-(2) Välisesindusse mittediplomaatilisele teenistuskohale koosseisuvälise haldusteenistuja lähetamiseks esitab lähetajaministeerium Välisministeeriumile taotluse ja teenistujat käsitlevad dokumendid.
+(3) Koosseisulise haldusteenistuja välisesindusse lähetamise otsuse alus on konkursikomisjoni ettepanek.
 
-(3) Välisesindusse lähetamise otsuse alus on atesteerimiskomisjoni ettepanek.
+(4) Välisesindusse lähetamise otsuse teeb ja välisesindusse lähetab haldusteenistuja ametisse nimetamise või temaga töölepingu sõlmimise õigust omav isik. Koosseisuvälise haldusteenistuja välisesindusse lähetamise otsusest teavitab lähetajaministeerium eelnevalt Välisministeeriumi.
 
-(4) Välisesindusse lähetamise otsuse teeb ja välisesindusse lähetab Välisministeeriumi kantsler. Koosseisuvälise haldusteenistuja välisesindusse lähetamise käskkiri koostatakse lähetajaministeeriumi eelnõu alusel ja lähetajaministeeriumi kantsleriga kooskõlastatult.
+(5) Lähetamisest teatatakse haldusteenistujale võimaluse korral vähemalt kolm kuud ette. Talle antakse isiklike asjade korraldamiseks aega kuni üks nädal, mille jooksul ta on teenistuskohustustest vabastatud.
 
-(5) Kuni viieaastase lähetusaja ja lähetuskohta saabumise kuupäeva määrab Välisministeeriumi kantsler. Nimetatud lähetusaega võib poolte kokkuleppel lühendada või kuni kolme aasta võrra pikendada. Käesoleva seaduse § 52 punktides 3–7 toodud alustel võib lähetustähtaega lühendada ka teenistuja nõusolekuta.
+(6) Lähetusaeg on kuni viis aastat. Lähetusaja määrab haldusteenistuja ametisse nimetamise või temaga töölepingu sõlmimise õigust omav isik. Lähetusaega võib poolte kokkuleppel lühendada või kuni kolme aasta võrra pikendada. Käesoleva seaduse § 52 punktides 3–10 esitatud alusel võib lähetusaega lühendada ka teenistuja nõusolekuta.
+
+(7) Ametisse nimetamise või töölepingu sõlmimise õigust omav isik võib asukohariigi ebaturvalisuse tõttu mitte lubada haldusteenistuja perekonnaliikmetel välisesindusse pikaajalisse lähetusse kaasa minna või muuta otsust perekonnaliikmete kaasasoleku kohta lähetuse jooksul.

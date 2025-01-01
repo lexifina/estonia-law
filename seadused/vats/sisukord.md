@@ -4,7 +4,7 @@
 
 2. peatükk DIPLOMAAT
 
-- 1. jagu Diplomaatilised ametikohad ja palgaastmed
+- 1. jagu Välisesinduse juht ning mitteresideeriv erakorraline ja täievoliline suursaadik
 
 - 2. jagu Diplomaatilised teenistusastmed ja diplomaatiline auaste
 
@@ -48,9 +48,9 @@
 
 - 3. jagu Distsiplinaarkaristused
 
-5. peatükk ATESTEERIMINE JA VABA TEENISTUSKOHA TÄITMINE
+5. peatükk KONKURSIKOMISJON JA VABA TEENISTUSKOHA TÄITMINE
 
-- 1. jagu Atesteerimiskomisjon
+- 1. jagu Konkursikomisjon
 
 - 2. jagu Teenistuja atesteerimine
 

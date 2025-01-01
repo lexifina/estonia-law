@@ -38,7 +38,7 @@
 
 - 7) aja-, asendus- või reservteenistuses viibimine;
 
-- 8) Eesti Vabariigi välisesinduses töötava teenistujaga mittetöötava abikaasa või registreeritud elukaaslasena kaasas olek, kui isikule makstakse välisteenistuse seaduse § 67 lõikes 1 nimetatud abikaasa- ja registreeritud elukaaslase tasu, või pikaajalisse välislähetusse saadetud ametnikuga mittetöötava abikaasa või registreeritud elukaaslasena kaasas olek, kui isikule makstakse abikaasa- ja registreeritud elukaaslase tasu avaliku teenistuse seaduse § 46 lõike 1 alusel.
+- 8) Eesti Vabariigi välisesinduses töötava teenistujaga või pikaajalisse välislähetusse saadetud ametnikuga abikaasana või registreeritud elukaaslasena kaasasolek, kui talle makstakse välisteenistuse seaduse §-s 67 nimetatud abikaasa- ja registreeritud elukaaslase tasu.
 
 (4) Käesoleva paragrahvi lõike 3 punktides 1, 2, 4 ja 8 nimetatud töö ja tööga võrdsustatud tegevust, välja arvatud ametis olemine Euroopa Parlamendi liikmena, arvestatakse maksukorralduse seaduse §-s 25¹ sätestatud töötamise registri andmete alusel.
 

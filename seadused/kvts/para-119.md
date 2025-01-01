@@ -16,4 +16,4 @@
 
 (7) Tegevväelase suunamisel loetakse tema teenistussuhe peatunuks käesoleva seaduse § 131 lõike 1 punktis 8 sätestatud alusel.
 
-(8) Tegevväelase teenistussuhte peatumise erisused seoses Eesti Vabariigi välisesindusse tööle asumisega sätestatakse välisteenistuse seaduses.
+(8) [Kehtetu]
