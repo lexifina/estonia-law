@@ -20,4 +20,6 @@
 
 - 6) teekasutustasu kehtima hakkamise aeg.
 
+(4¹) Andmekogu vastutav töötleja teeb oma veebilehel iga aasta 25. märtsiks kättesaadavaks Euroopa Parlamendi ja nõukogu direktiivi 1999/62/EÜ artikli 11 lõikes 2 nimetatud teabe teekasutustasu kohta.
+
 (5) Teekasutustasu andmekogu asutab ja selle pidamise põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
