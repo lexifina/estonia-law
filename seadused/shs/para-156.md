@@ -18,8 +18,12 @@
 
 (3⁶) [Kehtetu]
 
-(3⁷) Riigieelarves määratakse riigieelarve võimalustest lähtudes kohaliku omavalitsuse üksustele toetus pikaajalist hooldust vajavatele täisealistele isikutele teenuste osutamiseks. Toetus jaotatakse kohaliku omavalitsuse üksuste vahel proportsionaalselt 65–84-aastaste ja vähemalt 85-aastaste elanike arvu alusel. Seejuures üle 85-aastaste elanike arv arvestatakse koefitsiendiga 4,8.
+(3⁷) [Kehtetu]
 
-(3⁸) Kohaliku omavalitsuse üksus võib kasutada käesoleva paragrahvi lõikes 3⁷ nimetatud toetust väljaspool kodu osutatava üldhooldusteenuse korraldamiseks või muudeks sotsiaalteenusteks, mis aitavad vähendada pikaajalist hooldust vajavate inimeste kõrvalabi vajadust või nende perekonnaliikmete hoolduskoormust.
+(3⁸) [Kehtetu]
+
+(3⁹) Riigieelarvest määratakse kohaliku omavalitsuse üksusele riigieelarve võimalustest lähtudes toetus psühhosotsiaalse ja psühholoogilise abi (edaspidi koos vaimse tervise teenus) korraldamiseks. Vaimse tervise teenust osutab asjakohase ettevalmistusega isik kohaliku omavalitsuse üksuse kehtestatud korras. Toetus jaotatakse kohaliku omavalitsuse üksuste vahel proportsionaalselt elanike arvuga. Seejuures arvestatakse, et minimaalne toetus kohaliku omavalitsuse üksuse kohta oleks vähemalt 1/250 ja maksimaalne toetus kuni 1/16 riigieelarve seaduse § 48 lõike 4 alusel määratud toetusfondi vaimse tervise teenuse toetuse kogumahust.
+
+(3¹⁰) Käesoleva paragrahvi lõikes 3⁹ nimetatud toetuse kasutamisel peab kohaliku omavalitsuse üksus lähtuma põhimõttest, et vaimse tervise teenuse toetusega ei asendata oma eelarvest kaetavaid kulusid.
 
 (4) Käesolevas paragrahvis nimetatud kohaliku omavalitsuse üksustele eraldatavate ja kohaliku omavalitsuse üksuste vahel rahaliste vahendite jaotamise põhimõtted kehtestab riigieelarve seaduse alusel Vabariigi Valitsus määrusega.
