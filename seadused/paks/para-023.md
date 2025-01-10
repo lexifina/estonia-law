@@ -1,10 +1,10 @@
 # § 23. Pakendi märgistamine
 
-(1) Pakendiettevõtja, kes laseb turule pakendatud kaupa, kannab pakendile, millele on kehtestatud tagatisraha, või pakendi etiketile tagatisraha märgi. Pakendiettevõtja, kes on oma kohustused vastavalt käesoleva seaduse § 12¹ lõikele 2 üle andnud taaskasutusorganisatsioonile, kannab pakendile või etiketile tagatisraha märgile lisaks taaskasutusorganisatsioonis registreeritud ribakoodi. Pakendiettevõtja, kes ei ole oma kohustusi taaskasutusorganisatsioonile üle andnud, ei tohi kasutada taaskasutusorganisatsioonis registreeritud ribakoodi.
+(1) Pakendiettevõtja, kes laseb turule pakendatud kaupa, kannab pakendile, millele on käesoleva seaduse § 21 lõigete 2–3¹ alusel kehtestatud tagatisraha, või sellise pakendi etiketile tagatisraha märgi. Pakendiettevõtja, kes on oma kohustused vastavalt käesoleva seaduse § 12¹ lõikele 2 üle andnud taaskasutusorganisatsioonile, kannab pakendile või etiketile tagatisraha märgile lisaks taaskasutusorganisatsioonis registreeritud ribakoodi. Pakendiettevõtja, kes ei ole oma kohustusi taaskasutusorganisatsioonile üle andnud, ei tohi kasutada taaskasutusorganisatsioonis registreeritud ribakoodi.
 
-(2) Kui pakendil, millele on kehtestatud tagatisraha, puudub tagatisraha märk või ribakood või see ei ole pakendil või etiketil selgelt nähtav ja loetav või on füüsiliselt vigastatud, kuulub pakend tagasivõtmisele käesoleva seaduse §-s 20 sätestatud korras ning selle pakendi eest tagatisraha ei tagastata.
+(2) Kui pakendil, millele on käesoleva seaduse § 21 lõigete 2–3¹ alusel kehtestatud tagatisraha, puudub tagatisraha märk või ribakood või see ei ole pakendil või etiketil selgelt nähtav ja loetav või on füüsiliselt vigastatud, kuulub pakend tagasivõtmisele käesoleva seaduse §-s 20 sätestatud korras ning selle pakendi eest tagatisraha ei tagastata.
 
-(2¹) Kui pakendil, millele on kehtestatud tagatisraha, tagatisraha märk muutub, siis alates uue märgi kehtima hakkamisest tagastatakse tagatisraha seni kehtinud märgiga pakendi eest 24 kuu jooksul, misjärel kuulub pakend tagasivõtmisele käesoleva seaduse §-s 20 sätestatud korras ning selle pakendi eest tagatisraha ei tagastata.
+(2¹) Kui pakendil, millele on käesoleva seaduse § 21 lõigete 2–3¹ alusel kehtestatud tagatisraha, tagatisraha märk muutub, siis alates uue märgi kehtima hakkamisest tagastatakse tagatisraha seni kehtinud märgiga pakendi eest 24 kuu jooksul, misjärel kuulub pakend tagasivõtmisele käesoleva seaduse §-s 20 sätestatud korras ning selle pakendi eest tagatisraha ei tagastata.
 
 (3) Pakendi ja pakendijäätmete kogumise, korduskasutuse ja taaskasutuse lihtsustamiseks võib pakendiettevõtja kanda pakendile või etiketile:
 
@@ -20,6 +20,6 @@
 
 (6) Valdkonna eest vastutav minister kehtestab tagatisraha märgid, mida on kohustatud kasutama pakendiettevõtjad, kes on oma kohustused taaskasutusorganisatsioonile üle andnud, arvestades taaskasutusorganisatsiooni ettepanekut.
 
-(7) Pakendiettevõtja, kes ei ole oma kohustusi taaskasutusorganisatsioonile üle andnud ja laseb turule tagatisrahaga pakendi, on kohustatud kirjalikult teavitama oma märgistusest Kliimaministeeriumi enne tagatisrahaga pakendi turule laskmist.
+(7) [Kehtetu]
 
-(8) Kui pakendil, millele on kehtestatud tagatisraha, tagatisraha märk muutub, siis pakendiettevõtja, kes müüb pakendatud kaupa lõppkasutajale või tarbijale, lõpetab seni kehtinud märgiga pakendi müügi uue märgi kehtestamisest 12 kuu möödumisel.
+(8) Kui pakendil, millele on käesoleva seaduse § 21 lõigete 2–3¹ alusel kehtestatud tagatisraha, tagatisraha märk muutub, siis pakendiettevõtja, kes müüb pakendatud kaupa lõppkasutajale või tarbijale, lõpetab seni kehtinud märgiga pakendi müügi uue märgi kehtestamisest 12 kuu möödumisel.

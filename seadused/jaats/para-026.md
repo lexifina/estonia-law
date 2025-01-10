@@ -14,7 +14,7 @@
 
 (1⁶) [Kehtetu]
 
-(1⁷) Elektri- ja elektroonikaseadme, niisutatud pühkepaberi, õhupalli, filtriga tubakatoote ja koos tubakatootega kasutamiseks turustatava filtri ning plasti sisaldava kalapüügivahendi tootja, kes laseb majandus- või kutsetegevuse korras oma tooteid teise Euroopa Liidu liikmesriigi turule, kus tal puudub asukoht, määrab selles liikmesriigis elu- või asukohta omava füüsilisest või juriidilisest isikust volitatud esindaja, kes täidab tema eest tootjale pandud kohustusi.
+(1⁷) Elektri- ja elektroonikaseadme, mootorsõiduki, mootorsõiduki osa, rehvi, põllumajandusplasti, niisutatud pühkepaberi, õhupalli, filtriga tubakatoote ja koos tubakatootega kasutamiseks turustatava filtri ning plasti sisaldava kalapüügivahendi tootja, kes laseb majandus- või kutsetegevuse korras oma tooteid teise Euroopa Liidu liikmesriigi turule, kus tal puudub asukoht, määrab kirjaliku volitusega selles liikmesriigis elu- või asukohta omava füüsilisest või juriidilisest isikust esindaja, kes täidab tema eest tootjale pandud kohustusi.
 
 (2) [Kehtetu]
 
@@ -26,7 +26,7 @@
 
 (4²) Kui tootjale tagastatavast elektri- ja elektroonikaseadmetest tekkinud jäätmed ei ole algse seadmega võrreldes komplektsed ning neis puuduvad varem seadme komplektis või koostises olnud materjalimahukuselt ja maksumuselt või jäätmete ohtlikkuse seisukohalt olulised osad või kui seadmele on lisatud muid jäätmeid, võib tootja jäätmevaldajalt nõuda osalist jäätmekäitluskulude kandmist. Vaidlused seadme komplektsuse üle lahendab linna- või vallavalitsuse volitatud isik.
 
-(4³) Mootorsõidukeid ja mootorsõiduki haagiseid turule toov tootja peab mootorsõidukite ja mootorsõiduki haagise rehvide osas pidama eraldi arvestust rehvide koguse ja massi üle ning korraldama kasutuselt kõrvaldatud vanarehvide kogumise ja taaskasutamise.
+(4³) [Kehtetu]
 
 (5) Enne probleemtoote suhtes kohalduvate tootja kohustuste tekkimist turule lastud probleemtoodetest tekkinud jäätmete (endisaegsed jäätmed) jäätmehoolduse tagamise ning selle finantseerimise kohustused lasuvad tootjatel, kes vastavate probleemtoodete jäätmeteks muutmise ajal turul tegutsevad, proportsionaalselt nende osaga seda tüüpi probleemtoodete turul.
 

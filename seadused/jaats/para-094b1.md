@@ -12,7 +12,7 @@
 
 - 4) jäätmehoidla asukoha kirjelduse, selle hüdrogeoloogilise ja geoloogilise iseloomustuse;
 
-- 5) jäätmehoidla kasutamisel, sulgemisel ja järelhooldusel käitaja kohustuste täitmise finantstagatise olemasolu kirjaliku tõenduse.
+- 5) jäätmehoidla kasutamisel, sulgemisel ja järelhooldusel käitaja kohustuste täitmise rahalise tagatise olemasolu kirjaliku tõenduse.
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud loa taotluses ei pea esitama andmeid, mis on kirjas taotlusele lisatavas kaevandamisjäätmekavas.
 

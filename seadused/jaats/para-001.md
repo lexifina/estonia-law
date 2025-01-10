@@ -34,13 +34,15 @@
 
 (3) Käesolev seadus reguleerib pakendijäätmete käitlemist niivõrd, kuivõrd see ei ole reguleeritud pakendiseadusega.
 
-(3¹) Kaevandamisjäätmete käitlemisele ei kohaldata käesoleva seaduse § 19 lõikeid 3 ja 5, § 31, 34–35¹, 37 ja 38, § 39 lõikeid 1–3, § 40, 42 ja 43–59 ning 3., 4. ja 6.–9. peatükki, välja arvatud juhul, kui kaevandamisjäätmeid ladestatakse prügilas.
+(3¹) Kaevandamisjäätmete käitlemisele ei kohaldata käesoleva seaduse § 19 lõikeid 3 ja 5, § 31, 34–35¹, 37 ja 38, § 39 lõikeid 1–3, § 40, 42 ja 43–59 ning 3., 4., 8. ja 9. peatükki, välja arvatud juhul, kui kaevandamisjäätmeid ladestatakse prügilas.
 
 (3²) Uuringute, maavarade kaevandamise, rikastamise ja ladustamise ning karjääride töö käigus tekkinud püsijäätmete, maavarade, välja arvatud nafta ja vee aurustumisel tekkinud maavarad peale kipsi ja anhüdriidi, uuringute käigus tekkinud tavajäätmete ja saastumata pinnase ning turba kaevandamise, rikastamise ja ladustamise käigus tekkinud jäätmete suhtes ei kohaldata jäätmehoidla sulgemise nõudeid, käesoleva seaduse § 33¹ lõikeid 2–6, § 35³, § 73 lõike 2 punkti 8 ja § 94¹, välja arvatud juhul, kui neid jäätmeid ladustatakse A-kategooria jäätmehoidlas.
 
 (3³) Saastumata pinnas on käesoleva seaduse tähenduses pinnas, mis eemaldatakse kaevandamise käigus maapinna ülemisest kihist ja mida ei loeta saastunuks vastavalt Eesti või Euroopa Liidu õigusaktidele.
 
 (3⁴) Tavajäätmete suhtes ei kohaldata käesoleva seaduse § 33¹ lõikeid 2 ja 5 ning § 35³, välja arvatud juhul, kui neid jäätmeid ladustatakse A-kategooria jäätmehoidlas.
+
+(3⁵) Kaevandamisjäätmete ladustamisel jäätmehoidlas ei kohaldata käesoleva seaduse § 28 lõiget 7.
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 

@@ -8,7 +8,7 @@
 
 - 1¹) käesoleva seaduse § 36 lõike 5 alusel kehtestatud olmejäätmete liigiti kogumise korra;
 
-- 2) jäätmetest inimeste tervisele ja keskkonnale tuleneda võiva ohu vältimise, või kui see ei ole võimalik, siis vähendamise meetmed, sealhulgas olmejäätmete regulaarne äravedu tiheasustusalalt vähemalt üks kord nelja nädala jooksul ja hajaasustusalalt vähemalt üks kord 12 nädala jooksul. Tiheasustusalalt, kus biojäätmete kompostimine on jäätmetekke kohas tagatud, võib olmejäätmeid regulaarselt ära vedada üks kord 12 nädala jooksul;
+- 2) jäätmetest inimeste tervisele ja keskkonnale tuleneda võiva ohu vältimise, või kui see ei ole võimalik, siis vähendamise meetmed, sealhulgas olmejäätmete regulaarne äravedu tiheasustusalalt vähemalt üks kord nelja nädala jooksul ja hajaasustusalalt vähemalt üks kord 12 nädala jooksul, kusjuures tiheasustusalalt, kus jäätmetekke kohas on tagatud biojäätmete kompostimine või regulaarne äravedu vähemalt üks kord nelja nädala jooksul, võib olmejäätmeid regulaarselt ära vedada üks kord 12 nädala jooksul;
 
 - 2¹) biojäätmete kompostimise nõuded kompostimise tagamiseks käesoleva paragrahvi lõike 2 punkti 2 kohaselt;
 

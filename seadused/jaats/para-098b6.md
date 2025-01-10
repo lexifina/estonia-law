@@ -2,7 +2,7 @@
 
 Lisaks käesoleva seaduse § 83 lõikes 1 sätestatule keeldub loa andja ohtlike jäätmete taaskasutamiseks või kõrvaldamiseks jäätmeloa andmisest, kui:
 
-- 1) taotlejal puudub käesoleva seaduse § 98⁵ lõike 1 punktis 2 nimetatud garantii või finantstagatis;
+- 1) taotlejal puudub käesoleva seaduse § 98⁵ lõike 1 punktis 2 nimetatud garantii või rahaline tagatis;
 
 - 2) taotleja jäätmekäitluse tehnilise ja keskkonnanõuetekohase toimimise eest vastutav füüsiline isik ei vasta käesoleva seaduse § 78 lõike 4 alusel sätestatud koolitus- ja pädevusnõuetele või tal ei ole lõike 5 kohast kutsekvalifikatsiooni;
 

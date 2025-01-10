@@ -8,4 +8,4 @@
 
 (4) [Kehtetu]
 
-(5) Jäätmete liigitamise korra ja jäätmenimistu kehtestab valdkonna eest vastutav minister määrusega.
+(5) Jäätmete proovivõtu ning liigitamise korra ja jäätmenimistu kehtestab valdkonna eest vastutav minister määrusega.
