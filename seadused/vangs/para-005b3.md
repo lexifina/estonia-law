@@ -12,7 +12,9 @@
 
 - 5) andmed kinnipeetava, arestialuse, vahistatu või kriminaalhooldusaluse hariduse, hõivatuse ja varasema töökogemuse kohta;
 
-- 6) andmed kinnipeetava, arestialuse, vahistatu või kriminaalhooldusaluse terviseseisundi, sealhulgas tema sõltuvuskäitumise kohta, tervisest tulenevate piirangute ja talle tervishoiuteenuste osutamise kohta;
+- 6) andmed kinnipeetava, arestialuse, vahistatu või kriminaalhooldusaluse terviseseisundi, sealhulgas tema sõltuvuskäitumise ja tervisest tulenevate piirangute kohta;
+
+- 6¹) andmed usulise kuuluvuse kohta, kui isik on need vanglale avaldanud;
 
 - 7) andmed kinnipeetava või kriminaalhooldusaluse senise elukäigu ja hoiakute ning nendest tuleneva uue kuriteo riski ja ohtlikkuse kohta ning riskide maandamise meetodite ja nende rakendamise kohta;
 
