@@ -16,7 +16,7 @@
 
 - 7) prokuratuuril kriminaalmenetluse läbiviimise ning jälitustoimingu planeerimise eesmärgil;
 
-- 8) vanglateenistusel vanglaametniku erialale õppima asuva isiku või vanglaametniku erialal õppiva isiku seaduse nõuetele vastavuse kontrollimise ning kinnipeetava või kriminaalhooldusaluse kriminogeensete riskide hindamise eesmärgil;
+- 8) vanglateenistusel vangistusseaduse § 105⁴ lõike 1 punktis 1 ja § 105⁵ lõikes 4 nimetatud isikule taustakontrolli tegemiseks ning kinnipeetava või kriminaalhooldusaluse kriminogeensete riskide hindamiseks;
 
 - 9) lapsega töötamist võimaldaval isikul, vastava tegevusloa väljastajal ja lapse seaduslikul esindajal lastekaitseseaduse tähenduses lapsega töötava isiku või vastavale kohale kandideeriva isiku seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
@@ -40,6 +40,6 @@
 
 (2) Registri arhiivis asuvaid andmeid väljastatakse päringu alusel, milles on märgitud käesoleva seaduse § 15 lõikes 2 loetletud andmed ning viide andmete saamise õiguslikule alusele.
 
-(2¹) Käesoleva paragrahvi lõike 1 punktis 9 nimetatud juhul kuvatakse päringu vastus positiivse või negatiivse tulemusena nii kehtivate kui ka arhiveeritud karistusandmete kohta.
+(2¹) Käesoleva paragrahvi lõike 1 punktis 9 nimetatud juhul kuvatakse päringu vastus positiivse või negatiivse tulemusena nii kehtivate kui ka arhiveeritud karistusandmete kohta. Vastuses ei kajastata isiku karistusandmeid osas, mille kohta on Sotsiaalkindlustusamet teinud lastekaitseseaduse § 20 lõikes 6 nimetatud lapsega töötamise piirangu ümberhindamise otsuse.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 14 nimetatud juhul registri arhiivist andmete väljastamine toimub registri ja Eesti Hariduse Infosüsteemi vahel andmevahetuskihi X-tee kaudu.
