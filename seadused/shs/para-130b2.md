@@ -28,6 +28,6 @@
 
 - 5) Sotsiaalkindlustusameti arvamus lapse vabadust piirava meetme sobivuse kohta;
 
-- 6) ülevaade meetmetest, mida kohaliku omavalitsuse üksus kohaldab lapse ja teda kasvatavate isikute suhete ning last kasvatavate isikute toimetuleku ja vanemlike oskuste toetamiseks lapse kinnise lasteasutuse teenuse saamise ajal ja järel;
+- 6) ülevaade meetmetest, mida kohaliku omavalitsuse üksus kohaldab lapse ja teda kasvatavate isikute suhete ning last kasvatavate isikute toimetuleku ja vanemlike oskuste toetamiseks lapse kinnise lasteasutuse teenuse saamise ajal ja järel.
 
-- 7) ettepanek lapsele sobivaima kinnise lasteasutuse teenuse osutaja kohta.
+- 7) [Kehtetu]

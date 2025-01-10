@@ -16,11 +16,11 @@
 
 - 1) riigisisese ja rahvusvahelise lapsendamise korraldamine ning rahvusvahelise lapsendamise komisjoni teenindamine;
 
-- 1¹) hooldusperede sobivuse hindamine ja hooldusperede ettevalmistamisega seotud toimingute tegemine;
+- 1¹) hooldusperede leidmine, nende sobivuse hindamine ja hooldusperede ettevalmistamisega seotud toimingute tegemine;
 
 - 2) lastekaitsealase statistika kogumine;
 
-- 3) riigi ja kohaliku omavalitsuse üksuse ametiasutuste ja nende ametiisikute ning avalik-õiguslike ja eraõiguslike juriidiliste isikute ööpäevaringne nõustamine abivajava või hädaohus oleva lapse abistamiseks;
+- 3) riigi ja kohaliku omavalitsuse üksuse ametiasutuste ja nende ametiisikute ning juriidiliste ja füüsiliste isikute ööpäevaringne nõustamine abivajava või hädaohus oleva lapse abistamiseks;
 
 - 4) lastekaitsealase teavitustegevuse korraldamine;
 
@@ -30,7 +30,7 @@
 
 - 5) [Kehtetu]
 
-- 6) lasteabitelefoni 116 111 pidamine;
+- 6) lasteabitelefoni 116 111 pidamine ja selle kaudu või muul viisil lasteabile saabunud teabe vastuvõtmine, lapse abivajaduse väljaselgitamine ja hädaohus oleva lapse ajutine perekonnast eraldamine käesoleva seaduse § 33 alusel;
 
 - 6¹) seksuaalselt väärkoheldud lapse ja seksuaalselt väärkohtlevalt käituva lapse abistamiseks käesoleva seaduse §-s 29¹ sätestatud meetmete pakkumine;
 

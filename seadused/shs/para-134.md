@@ -16,7 +16,7 @@
 
 - 1) toetuse taotleja või toetust taotleva perekonna liige on töövõimeline tööealine isik, kes ei tööta ega õpi täiskoormusega ega viibi akadeemilisel puhkusel;
 
-- 2) toetuse taotleja või toetust taotleva perekonna liige on töövõimeline tööealine isik, kes ei tööta ega ole Eesti Töötukassas töötu või tööotsijana registreeritud;
+- 2) toetuse taotleja või toetust taotleva perekonna liige on töövõimeline tööealine isik, kes ei tööta ega ole Eesti Töötukassas töötuna arvele võetud;
 
 - 3) toetuse taotleja või toetust taotleva perekonna liige on töövõimeline tööealine isik, kes ei tööta ja on Eesti Töötukassas töötuna arvele võetud, kuid on mõjuva põhjuseta jätnud tegevuskava täitmata või keeldunud talle pakutud sobivast tööst;
 
