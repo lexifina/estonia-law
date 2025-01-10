@@ -6,7 +6,7 @@
 
 - 2) pidada arvestust kinnipeetavate ja vahistatute vastu esitatud nõuete täitmise üle;
 
-- 3) tagada kriminaalpoliitiliste otsuste tegemiseks vajaliku statistika kogumine;
+- 3) võimaldada süstematiseeritud andmetöötlust uuringute ja statistiliste ülevaadete tegemiseks, poliitika kujundamiseks, vanglate ja arestimajade sisemise töökorralduse analüüsimiseks ning otsuste tegemiseks;
 
 - 4) võimaldada andmete ja dokumentide elektroonilist edastamist.
 
