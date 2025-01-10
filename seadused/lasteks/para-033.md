@@ -8,6 +8,10 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud otsusega eraldatakse hädaohus olev laps perekonnast ja määratakse tema viibimiskoht ning vajaduse korral lapse ja vanema suhtluskord kuni 72 tunniks alates lapse perekonnast eraldamisest.
 
+(2¹) Käesoleva paragrahvi lõikes 1 nimetatud otsuse resolutiivosa edastatakse ka teenuseosutajale või muule isikule, kelle juurde perekonnast eraldatud laps ajutiselt paigutatakse.
+
 (3) Kohaliku omavalitsuse üksus või Sotsiaalkindlustusamet peab hindama lapse olukorda ja abivajadust ning käesoleva paragrahvi lõikes 2 sätestatud tähtaega arvestades pöörduma kohtusse hooldusõiguse ja vajaduse korral suhtlusõiguse piiramiseks perekonnaseaduses sätestatud alustel.
+
+(3¹) Isik või asutus, kellel on hädaohus oleva lapse olukorra ja abivajaduse hindamiseks või käesoleva paragrahvi lõikes 1 nimetatud otsuse tegemiseks vajalikku teavet ja andmeid, vastab viivitamata lastekaitsetöötaja nõudele saada asjakohast teavet ja andmeid.
 
 (4) Kui hädaohus olev laps tuleb ise või satub muul viisil teenuseosutaja juurde, peab teenuseosutaja viivitamata taotlema käesoleva paragrahvi lõikes 1 nimetatud otsust lapse ajutise perekonnast eraldamise kohta, kui talle on saanud teatavaks või tal on alust arvata, et lapse hooldusõigust teostav isik on põhjustanud lapse hädaohtu sattumise.

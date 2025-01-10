@@ -16,6 +16,8 @@
 
 8. peatükk Perekonnast eraldatud lapse kaitse
 
+8¹. peatükk Isikuandmete töötlemine lapse õiguste ja heaolu tagamiseks
+
 9. peatükk Lasteasutus
 
 10. peatükk Riiklik ja haldusjärelevalve

@@ -10,4 +10,4 @@
 
 (5) Kohaliku omavalitsuse üksus teostab riiklikku järelevalvet käesoleva seaduse §-des 21 ja 22, § 23 lõikes 1 ning §-des 24, 27 ja 31 sätestatud nõuete täitmise üle.
 
-(6) Haldusjärelevalvet käesoleva seaduse §-s 17 kohaliku omavalitsuse üksuse kohta sätestatud nõuete ning §-s 28, § 32 lõikes 3 ja lõike 5 punktis 2, § 33 lõigetes 1 ja 4 ning §-s 34 kohaliku omavalitsuse üksuse lastekaitsetöötaja kohta sätestatud nõuete täitmise üle teostab Sotsiaalkindlustusamet.
+(6) Haldusjärelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud kohaliku omavalitsuse üksuse ülesannete täitmise üle teostab Sotsiaalkindlustusamet.

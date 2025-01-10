@@ -8,4 +8,18 @@
 
 (3) Lapsega töötamist võimaldav isik või vastava tegevusloa väljastaja on kohustatud kontrollima käesoleva paragrahvi lõigetes 1–2 sätestatud piirangutest kinnipidamist isiku töölevõtmisel või tegevusloa väljastamisel. Lapsega töötamist võimaldav isik on kohustatud kontrollima lapsega töötava isiku vastavust käesoleva paragrahvi lõigetele 1–2 vähemalt kord 12 kuu jooksul, kui teavitust isiku karistusandmete muutumise kohta ei edastata automaatselt. Juriidilise isiku puhul on käesolevas lõikes sätestatud nõuete täitmise kohustatud korraldama juriidilise isiku seaduslik esindaja, kes võib selle kohustuse edasi delegeerida. Kui nõuete täitmise korraldamine on juriidilise isiku seadusliku esindaja poolt edasi delegeeritud, vastutab nõuete täitmise korraldamise eest isik, kellele see kohustus on delegeeritud.
 
-(4) Isik, keda on karistatud kriminaalkoodeksi § 118 lõike 2 või § 202 alusel või karistusseadustiku § 175, 175¹, 178 või 179 alusel, võib esitada Sotsiaalkindlustusametile taotluse lapsega töötamise keelu ümberhindamiseks, kui keelu aluseks olev tegu ei ole kehtiva õiguse kohaselt karistatav või on üle viidud teise süüteokoosseisu alla.
+(4) Isik, keda on karistatud kriminaalkoodeksi § 118 lõike 2 või § 202 alusel või karistusseadustiku § 175, 175¹, 178 või 179 alusel, võib esitada Sotsiaalkindlustusametile taotluse lapsega töötamise piirangu ümberhindamiseks, kui piirangu aluseks olev tegu ei ole kehtiva õiguse kohaselt karistatav või on üle viidud teise süüteokoosseisu alla.
+
+(5) Käesoleva paragrahvi lõikes 4 nimetatud taotluses esitatakse põhjendused piirangu ümberhindamise aluse ja vajaduse kohta ning taotlusele lisatakse isiku suhtes jõustunud süüdimõistva kohtuotsuse koopia.
+
+(6) Sotsiaalkindlustusamet lahendab taotluse 60 päeva jooksul ning tunnistab isikule kehtiva lapsega töötamise piirangu kehtetuks, kui taotluse esitamise ajal kehtiva õiguse alusel:
+
+- 1) ei ole kohtuotsuse kohaselt toime pandud tegu karistatav;
+
+- 2) ei ole kohtuotsuse kohaselt toime pandud tegu karistatav käesoleva paragrahvi lõigetes 1 ja 2 nimetatud süüteona või
+
+- 3) oleks kohtuotsuse kohaselt toime pandud tegu karistatav käesoleva paragrahvi lõikes 2 nimetatud süüteona ning isiku karistusandmed on karistusregistrist kustutatud ja kantud karistusregistri arhiivi.
+
+(7) Sotsiaalkindlustusamet võib kaasata taotluse lahendamise menetlusse Justiits- ja Digiministeeriumi arvamuse andmiseks taotleja toime pandud teo karistatavuse kohta vastavalt käesoleva paragrahvi lõike 6 punktidele 1–3.
+
+(8) Sotsiaalkindlustusamet edastab otsuse lapsega töötamise piirangu kehtetuks tunnistamise kohta karistusregistri volitatud töötlejale, kes eemaldab isiku karistusandmed karistusregistri seaduse § 20 lõike 1 punkti 9 alusel tehtava päringu vastusest.
