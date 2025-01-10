@@ -12,6 +12,8 @@
 
 - 2) olemasolevate jäätmete kogumissüsteemide ja käitlemistaristu kirjeldust, ülevaadet suurematest kõrvaldamis- ja taaskasutamiskohtadest, sealhulgas hinnangut vajadusele rajada uusi ja sulgeda olemasolevaid, ning hinnangut seotud investeeringutele, sealhulgas kohaliku omavalitsuse üksustele suunatavatele investeeringutele, ja muudele rahalistele vahenditele;
 
+- 2¹) piisavat teavet asukoha kriteeriumide kohta tegevuskoha identifitseerimiseks ja vajaduse korral tulevaste kõrvaldamis- või peamiste taaskasutamisrajatiste võimsust;
+
 - 3) ülevaadet ohtlike jäätmete, vanaõli, kriitilise tähtsusega tooraine olulise sisaldusega jäätmete ja muude selliste jäätmevoogude käitlemisest, mille kohta on Euroopa Liidu tasandil kehtestatud eraldi kord;
 
 - 4) hinnangut vajadusele luua uusi kogumissüsteeme, võttes arvesse, milliseid materjale ja millistes piirkondades liigiti kogutakse ja milliseid erandeid on tehtud ning milliseid meetmeid võetakse liigiti kogumise parandamiseks;

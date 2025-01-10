@@ -34,7 +34,7 @@
 
 - 4) elektri- ja elektroonikaseade – seade, mis vajab töötamiseks elektrivoolu või elektromagnetvälja, ning seade selle voolu ja välja tekitamiseks, suunamiseks ning mõõtmiseks ja on mõeldud kasutamiseks pingel mitte üle 1000 V vahelduvvoolu ning mitte üle 1500 V alalisvoolu korral;
 
-- 5) rehv on liiklusseaduse § 2 punktis 36 määratletud maastikusõiduki ja punktis 40 määratletud mootorsõiduki rehv ning nende haagise rehv;
+- 5) rehv – liiklusseaduse § 2 punktis 9 määratletud haagise, punktis 36 määratletud maastikusõiduki, punktis 40 määratletud mootorsõiduki, punktis 58 määratletud pukseeritava seadme ja punktis 91 määratletud vahetatava pukseeritava seadeldise rehv;
 
 - 6) põllumajandusplast – põllumajanduses kasutatav silopallikile, silokattekile, kiletunnel, kattevõrk ja plastnöör;
 

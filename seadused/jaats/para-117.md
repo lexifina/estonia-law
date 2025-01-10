@@ -18,7 +18,7 @@
 
 - 2) käesoleva paragrahvi lõike 1¹ punktides 2 ja 3 loetletud isikutelt.
 
-(2¹) Muu isik kui tootja, kes võtab jäätmevaldajalt vastu probleemtootest tekkinud jäätmeid ning taaskasutab või kõrvaldab neid, on kohustatud esitama probleemtooteregistrile andmed probleemtoodetest tekkinud jäätmete käitlemise kohta käesoleva seaduse § 26¹ lõike 2 alusel sätestatud nõuete kohaselt.
+(2¹) Muu isik kui tootja, kes võtab jäätmevaldajalt vastu probleemtootest tekkinud jäätmeid ning taaskasutab või kõrvaldab neid, on kohustatud esitama probleemtooteregistrile andmed probleemtoodetest tekkinud jäätmete käitlemise kohta käesoleva seaduse §-s 25¹ sätestatud kohustuste ja § 26 lõike 3 alusel kehtestatud nõuete kohaselt.
 
 (2²) Kui käesoleva paragrahvi lõikes 2¹ nimetatud isik pakub teenust probleemtoote tootjale ja esitab probleemtooteregistrile andmed tema nimel, loetakse probleemtoote tootja probleemtoodetest tekkinud jäätmete käitlemise andmete esitamise kohustus täidetuks.
 

@@ -16,6 +16,6 @@
 
 - 5) toodete parandamise ja korduskasutuse edendamiseks teha intellektuaalomandi õigusi piiramata kättesaadavaks toodete vajalikud varuosad, kasutusjuhendid, tehniline teave ning muud vahendid, seadmed ja tarkvara;
 
-- 6) vähendada toidujäätmete teket ning eelistada toidu annetamist ja muul viisil ümberjaotamist inimestele tarbimiseks;
+- 6) vähendada toidujäätmete teket ning soodustada toidu annetamist ja muul viisil inimtarbimiseks ümberjaotamist, eelistades seda, et toit jääb inimeste toiduks, mitte ei saa söödaks, ning et seda ei töödelda ümber toiduks mittekasutatavaks tooteks;
 
 - 7) vältida mereprügi teket.

@@ -4,7 +4,11 @@
 
 (1¹) Tootja käesoleva seaduse tähenduses on isik, kes oma majandus- või kutsetegevuse raames kavandab, projekteerib, valmistab, töötleb, müüb või veab sisse tooteid.
 
-(1²) Mootorsõiduki tootja käesoleva seaduse tähenduses on isik, kes valmistab mootorsõidukeid või veab majandus- või kutsetegevuse korras Eestisse sisse mootorsõidukeid.
+(1²) Mootorsõiduki tootja käesoleva seaduse tähenduses on:
+
+- 1) Eestis tegevuskohta omav füüsiline või juriidiline isik, kes oma majandus- või kutsetegevuse korras valmistab, müüb või impordib, olenemata kasutatavast müügiviisist, sealhulgas Euroopa Parlamendi ja nõukogu direktiivi 2011/83/EL artikli 2 punktis 7 määratletud sidevahendi abil sõlmitud lepinguga, Eesti turule M1-, N1- ja L2e-kategooria sõidukeid;
+
+- 2) Euroopa Liidu liikmesriigis või väljaspool Euroopa Liitu asuv füüsiline või juriidiline isik, kes oma majandus- või kutsetegevuse korras müüb Euroopa Parlamendi ja nõukogu direktiivi 2011/83/EL artikli 2 punktis 7 määratletud sidevahendi abil sõlmitud lepinguga otse Eesti kodumajapidamistele või muudele kasutajatele M1-, N1- ja L2e-kategooria sõidukeid.
 
 (1³) Elektri- ja elektroonikaseadme tootja käesoleva seaduse tähenduses on füüsiline või juriidiline isik, kes sõltumata müügiviisist, kaasa arvatud müük sidevahendi abil:
 
@@ -18,15 +22,27 @@
 
 (1⁴) Patarei ja aku tootja käesoleva seaduse tähenduses on isik, kes sõltumata müügiviisist, müük sidevahendi abil kaasa arvatud, laseb majandus- või kutsetegevuse korras Eesti turule patareisid ja akusid, sealhulgas elektri- ja elektroonikaseadmetesse või mootorsõidukitesse paigaldatud patareisid või akusid.
 
-(1⁵) Rehvi tootja käesoleva seaduse tähenduses on isik, kes valmistab rehve või veab majandus- või kutsetegevuse korras Eestisse sisse rehve.
+(1⁵) Rehvi tootja käesoleva seaduse tähenduses on:
 
-(1⁶) Põllumajandusplasti tootja käesoleva seaduse tähenduses on isik, kes valmistab või veab majandus- või kutsetegevuse korras Eestisse sisse põllumajandusplasti.
+- 1) Eestis tegevuskohta omav füüsiline või juriidiline isik, kes oma majandus- või kutsetegevuse korras valmistab, müüb või impordib, olenemata kasutatavast müügiviisist, sealhulgas Euroopa Parlamendi ja nõukogu direktiivi 2011/83/EL artikli 2 punktis 7 määratletud sidevahendi abil sõlmitud lepinguga, Eesti turule rehve, sealhulgas koos liiklusseaduse § 2 punktis 9 määratletud haagisega, punktis 36 määratletud maastikusõidukiga, punktis 40 määratletud mootorsõidukiga, punktis 58 määratletud pukseeritava seadmega ja punktis 91 määratletud vahetatava pukseeritava seadeldisega;
 
-(1⁷) Mootorsõiduki osa tootja käesoleva seaduse tähenduses on isik, kes sõltumata müügiviisist, müük sidevahendi abil kaasa arvatud, laseb majandus- või kutsetegevuse korras Eesti turule mootorsõiduki osi.
+- 2) Euroopa Liidu liikmesriigis või väljaspool Euroopa Liitu asuv füüsiline või juriidiline isik, kes oma majandus- või kutsetegevuse korras müüb Euroopa Parlamendi ja nõukogu direktiivi 2011/83/EL artikli 2 punktis 7 määratletud sidevahendi abil sõlmitud lepinguga otse Eesti kodumajapidamistele või muudele kasutajatele rehve, sealhulgas koos liiklusseaduse § 2 punktis 9 määratletud haagisega, punktis 36 määratletud maastikusõidukiga, punktis 40 määratletud mootorsõidukiga, punktis 58 määratletud pukseeritava seadmega ja punktis 91 määratletud vahetatava pukseeritava seadeldisega.
+
+(1⁶) Põllumajandusplasti tootja käesoleva seaduse tähenduses on:
+
+- 1) Eestis tegevuskohta omav füüsiline või juriidiline isik, kes oma majandus- või kutsetegevuse korras valmistab, müüb või impordib, olenemata kasutatavast müügiviisist, sealhulgas Euroopa Parlamendi ja nõukogu direktiivi 2011/83/EL artikli 2 punktis 7 määratletud sidevahendi abil sõlmitud lepinguga, Eesti turule põllumajandusplasti;
+
+- 2) Euroopa Liidu liikmesriigis või väljaspool Euroopa Liitu asuv füüsiline või juriidiline isik, kes oma majandus- või kutsetegevuse korras müüb Euroopa Parlamendi ja nõukogu direktiivi 2011/83/EL artikli 2 punktis 7 määratletud sidevahendi abil sõlmitud lepinguga otse Eesti kodumajapidamistele või muudele kasutajatele põllumajandusplasti.
+
+(1⁷) Mootorsõiduki osa tootja käesoleva seaduse tähenduses on:
+
+- 1) Eestis tegevuskohta omav füüsiline või juriidiline isik, kes oma majandus- või kutsetegevuse korras valmistab, müüb või impordib, olenemata kasutatavast müügiviisist, sealhulgas Euroopa Parlamendi ja nõukogu direktiivi 2011/83/EL artikli 2 punktis 7 määratletud sidevahendi abil sõlmitud lepinguga, Eesti turule M1-, N1- ja L2e-kategooria sõidukite osi;
+
+- 2) Euroopa Liidu liikmesriigis või väljaspool Euroopa Liitu asuv füüsiline või juriidiline isik, kes oma majandus- või kutsetegevuse korras müüb Euroopa Parlamendi ja nõukogu direktiivi 2011/83/EL artikli 2 punktis 7 määratletud sidevahendi abil sõlmitud lepinguga otse Eesti kodumajapidamistele või muudele kasutajatele M1-, N1- ja L2e-kategooria sõidukite osi.
 
 (1⁸) Turule laskmine käesoleva seaduse tähenduses on majandus- või kutsetegevuse käigus toote esmakordne Eesti turul kättesaadavaks tegemine.
 
-(1⁹) Turul kättesaadavaks tegemine käesoleva seaduse tähenduses on kaubandustegevuse käigus toote tasu eest või tasuta tarnimine Eesti turule toote turustamiseks, tarbimiseks või kasutamiseks.
+(1⁹) Turul kättesaadavaks tegemine käesoleva seaduse tähenduses on majandus- või kutsetegevuse korras toote tasu eest või tasuta tarnimine Eesti turule toote turustamiseks, tarbimiseks või teistele isikutele kasutamiseks.
 
 (1¹⁰) Plasti sisaldava kalapüügivahendi tootja käesoleva seaduse tähenduses on füüsiline või juriidiline isik:
 
@@ -94,6 +110,6 @@
 
 - 5) ohtlike ainete olemasolu, lähtudes seejuures toote olelusringil põhinevast käsitlusviisist ja sellest, kui palju on tootja toote valmistamisel arvestanud käesoleva seaduse § 21 lõigetes 1 ja 2 ning § 24 lõigetes 1 ja 3 sätestatud nõudeid.
 
-(5) Turustaja käesoleva seaduse tähenduses on tarneahelas osalev füüsiline või juriidiline isik, kes teeb probleemtoote turul kättesaadavaks. Turustaja võib olla samal ajal ka tootja käesoleva paragrahvi lõigete 1¹–1⁷ tähenduses.
+(5) Turustaja käesoleva seaduse tähenduses on tarneahelas osalev füüsiline või juriidiline isik, kes teeb probleemtoote turul kättesaadavaks.
 
 (6) Volitatud esindaja käesoleva seaduse tähenduses on isik, kes täidab liikmesriigi territooriumil tootja laiendatud tootjavastutuse süsteemidega seotud kohustusi, kui tootjal puudub liikmesriigis asukoht. Volitused kehtivad üksnes siis, kui volitatud esindaja on need kirjalikult heaks kiitnud ja need kehtivad vähemalt kõigi sama liiki probleemtoodete puhul. Volitatud esindaja täidab tootjalt saadud volituses kindlaksmääratud ülesandeid.

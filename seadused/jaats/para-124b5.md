@@ -1,6 +1,6 @@
-# § 124⁵. Ohtlikke aineid sisaldavate probleemtoodete ja nendest toodetest eraldatud osade kokkuostmise piirangu rikkumine
+# § 124⁵. Probleemtoodete ja probleemtoodetest eraldatud osade vastuvõtmise ja kokkuostmise piirangu rikkumine
 
-(1) Ohtlikke aineid sisaldavate probleemtoodete või nendest toodetest eraldatud osade kokkuostmise piirangu rikkumise eest –
+(1) Probleemtoodete või probleemtoodetest eraldatud osade vastuvõtmise ja kokkuostmise piirangu rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
