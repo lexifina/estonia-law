@@ -12,6 +12,6 @@
 
 (3) [Kehtetu]
 
-(4) Kõik elektroonilise kinnistusraamatu andmed salvestatakse ja säilitatakse ühes andmetöötluskeskuses. Valdkonna eest vastutav minister määrab elektroonilise kinnistusraamatu andmetöötluskeskuse ning kehtestab andmetöötluse korra.
+(4) Kõik elektroonilise kinnistusraamatu andmed salvestatakse ja säilitatakse alaliselt ühes andmetöötluskeskuses. Valdkonna eest vastutav minister määrab elektroonilise kinnistusraamatu andmetöötluskeskuse ning kehtestab andmetöötluse korra.
 
 (5) Andmetöötluskeskus ei ole kinnistusosakond ega pea kinnistusraamatut, vaid tagab üksnes kinnistusraamatu andmete elektroonilise salvestamise, kestvalt muutumatu säilitamise ja taasesitamise.
