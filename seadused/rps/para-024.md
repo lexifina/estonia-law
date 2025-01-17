@@ -1,53 +1,57 @@
 # § 24. Tegevusaruanne
 
-(1) Tegevusaruandes antakse ülevaade raamatupidamiskohustuslase tegevusest ja asjaoludest, millel on määrav tähtsus raamatupidamiskohustuslase finantsseisundi ja majandustegevuse hindamisel, olulistest sündmustest majandusaastal ning eeldatavatest arengusuundadest. Muu hulgas peab tegevusaruanne sisaldama teavet raamatupidamiskohustuslase välisriigis registreeritud filiaalide olemasolu kohta.
+(1) Tegevusaruandes antakse ülevaade raamatupidamiskohustuslase tegevusest ja asjaoludest, millel on määrav tähtsus raamatupidamiskohustuslase finantsseisundi ja majandustegevuse hindamisel, olulistest sündmustest majandusaastal ning eeldatavatest arengusuundadest.
 
-(2) Tegevusaruandes kirjeldatakse muu hulgas:
+(2) Suurettevõtja ja VKE, kes on audiitortegevuse seaduse § 13 lõike 1 punktis 1 nimetatud avaliku huvi üksus, on kohustatud esitama tegevusaruande eraldi alajaotisena kestlikkusaruande, mis annab ülevaate raamatupidamiskohustuslase tegevusega kaasnevatest keskkonna- ja sotsiaalsetest mõjudest ja ühingujuhtimisest ning raamatupidamiskohustuslase arengust, tulemustest ja seisundist. Kestlikkusaruande esitamise kohustust kohaldatakse äriühingust raamatupidamiskohustuslasele.
 
-- 1) peamisi tegevusvaldkondi, toote- ja teenusegruppe;
+(3) Käesoleva paragrahvi lõikes 2 nimetatud kestlikkusaruande esitaja koostab kestlikkusaruande Euroopa kestlikkusaruandluse standardi alusel. VKE võib kestlikkusaruande koostada ka Euroopa VKE kestlikkusaruandluse standardi alusel.
 
-- 2) olulisemaid aruandeaasta jooksul toimunud ning lähitulevikus planeeritavaid investeeringuid;
+(4) Kestlikkusaruande koostamise kohustusest on vabastatud raamatupidamiskohustuslane, kes kuulub konsolideerimisgruppi, mille konsolideeriv üksus koostab ja avaldab konsolideerimisgrupi auditeeritud kestlikkusaruande vastavalt Euroopa kestlikkusaruandluse standardile, Euroopa VKE kestlikkusaruandluse standardile või üldtunnustatud kestlikkusaruandluse standarditele. Kestlikkusaruande koostamise kohustusest vabastust ei kohaldata suurettevõtjale, kes on audiitortegevuse seaduse § 13 lõike 1 punktis 1 nimetatud avaliku huvi üksus.
 
-- 3) olulisi uurimis- ja arendustegevuse projekte ning nendega seotud väljaminekuid aruandeaastal ja järgmistel aastatel;
+(5) Käesoleva paragrahvi lõikes 4 nimetatud kestlikkusaruande koostamisest vabastatud raamatupidamiskohustuslane avalikustab oma tegevusaruandes:
 
-- 4) [Kehtetu]
+- 1) teabe selle kohta, et ta on vabastatud kestlikkusaruande koostamise kohustusest;
 
-- 5) raamatupidamise aastaaruande koostamise perioodil toimunud olulisi sündmusi, mis ei kajastu raamatupidamise aastaaruandes, kuid mis oluliselt mõjutavad või võivad mõjutada järgmiste majandusaastate tulemusi.
+- 2) konsolideerimisgrupi kestlikkusaruande koostaja ärinime ja registrisse kantud asukoha;
 
-(3) Raamatupidamiskohustuslane, kelle majandusaasta aruandeid auditeeritakse või seadustest lähtuvalt tuleb auditeerida, kirjeldab tegevusaruandes lisaks käesoleva paragrahvi lõikes 2 sätestatule:
+- 3) konsolideerimisgrupi kestlikkusaruande veebilehe aadressi.
 
-- 1) raamatupidamiskohustuslase tegevuskeskkonna üldist (makromajanduslikku) arengut ja selle mõju tema finantstulemusele;
+(6) Kestlikkusaruandes võib jätta avaldamata teabe raamatupidamiskohustuslase oodatava arengu või läbirääkimisjärgus küsimuste kohta juhul, kui avaldamata jätmine ei takista õiglase ja tasakaalustatud ülevaate saamist raamatupidamiskohustuslase arengust, tulemustest, seisundist ja tema tegevuse mõjust ning kui avaldamine kahjustaks tegevjuhtkonna põhjendatud arvamuse kohaselt oluliselt raamatupidamiskohustuslase äriseisundit.
 
-- 2) raamatupidamiskohustuslase äritegevuse hooajalisust või majandustegevuse tsüklilisust;
+(7) Kui see ei sisaldu käesoleva paragrahvi lõikes 2 nimetatud kestlikkusaruandes, antakse tegevusaruandes muu hulgas ülevaade raamatupidamiskohustuslase:
 
-- 3) raamatupidamiskohustuslase tegevusega kaasnevaid olulisi keskkonna- ja sotsiaalseid mõjusid;
+- 1) peamistest tegevusvaldkondadest ning toote- ja teenusegruppidest;
+
+- 2) juhtimis- ja organisatsiooni struktuurist, sealhulgas välisriigis registreeritud filiaalidest;
+
+- 3) aruandeaasta jooksul tehtud ja lähitulevikus planeeritavatest olulisematest investeeringutest;
+
+- 4) olulisematest uurimis- ja arendustegevuse projektidest ning nendega seotud väljaminekutest aruandeaastal ja järgmistel aastatel;
+
+- 5) majandusaasta aruande koostamise perioodil toimunud olulistest sündmustest, mis ei kajastu raamatupidamise aastaaruandes, kuid mis oluliselt mõjutavad või võivad mõjutada järgmiste majandusaastate tulemusi.
+
+(8) Lisaks käesoleva paragrahvi lõikes 7 sätestatule, kui see ei sisaldu lõikes 2 nimetatud kestlikkusaruandes, kirjeldab raamatupidamiskohustuslane, kelle majandusaasta aruandeid auditeeritakse või seaduste järgi tuleb auditeerida, tegevusaruandes oma:
+
+- 1) tegevuskeskkonna üldist (makromajanduslikku) arengut ja selle mõju tema finantstulemusele;
+
+- 2) äritegevuse hooajalisust või majandustegevuse tsüklilisust;
+
+- 3) tegevusega kaasnevaid olulisi keskkonna- ja sotsiaalseid mõjusid;
 
 - 4) finantsinstrumentide finantsriskide maandamise eesmärke ja põhimõtteid ning majandusaastal ja aruande koostamise perioodil ilmnenud valuutakursside, intressimäärade ja börsikursside muutumisega seonduvaid riske;
 
-- 5) peamisi finantssuhtarve majandusaasta ning sellele eelnenud majandusaasta kohta ning nende arvutamise metoodikat.
+- 5) peamisi finantssuhtarve majandusaasta ja sellele eelnenud majandusaasta kohta ning nende arvutamise metoodikat.
 
-(4) Juhul kui äriühingust raamatupidamiskohustuslase omakapital bilansipäeva seisuga ei vasta äriseadustikus kehtestatud nõuetele, tuleb tegevusaruandes kirjeldada kavandatavaid tegevusi omakapitali taastamiseks.
+(9) Lisaks käesoleva paragrahvi lõigetes 7 ja 8 sätestatule, kui see ei sisaldu lõikes 2 nimetatud kestlikkusaruandes, kirjeldavad suurettevõtja ja VKE, kes on audiitortegevuse seaduse § 13 lõike 1 punktis 1 nimetatud avaliku huvi üksus, oma tegevusaruandes:
 
-(5) Kui raamatupidamiskohustuslane on majandusaasta kestel omandanud või tagatiseks võtnud oma aktsiaid või osasid, esitatakse tegevusaruandes omandatud või tagatiseks võetud võõrandatud ja võõrandamata:
+- 1) peamisi immateriaalseid ressursse, nende osalust väärtusloomes ja mõju ärimudelile;
+
+- 2) tegev- ja kõrgema juhtkonna suhtes kohaldatava mitmekesisuspoliitika eesmärke, rakendamist ja tulemusi.
+
+(10) Kui äriühingust raamatupidamiskohustuslase omakapital aruandekuupäeva seisuga ei vasta äriseadustikus kehtestatud nõuetele, kirjeldatakse tegevusaruandes omakapitali taastamiseks kavandatavaid tegevusi.
+
+(11) Kui raamatupidamiskohustuslane on majandusaasta kestel omandanud või tagatiseks võtnud oma aktsiaid või osasid, esitatakse tegevusaruandes omandatud või tagatiseks võetud võõrandatud ja võõrandamata:
 
 - 1) aktsiate või osade arv ja nende nimiväärtus, nimiväärtuse puudumise korral arvestuslik nimiväärtus ja osakaal aktsia- või osakapitalis;
 
 - 2) aktsiate või osade eest makstud tasu suurus ja nende omandamise või tagatiseks võtmise põhjus.
-
-(6) Suurettevõtja, kes on audiitortegevuse seaduse §-s 13 nimetatud avaliku huvi üksus ja kelle töötajate arv bilansipäeva seisuga on suurem kui 500, peab raamatupidamiskohustuslase arengust, tulemustest, seisundist ja tegevuse mõjust ülevaate saamiseks esitama tegevusaruandes vajalikus ulatuses informatsiooni oma tegevusega kaasnevate keskkonna- ja sotsiaalsete mõjude ning inimressursi juhtimise, inimõiguste järgimise ja korruptsioonivastast võitlust käsitlevate küsimuste kohta, lisades asjakohasel juhul täiendavaid selgitusi või viidates raamatupidamise aastaaruandes kajastatud informatsioonile.
-
-(6¹) Käesoleva paragrahvi lõikes 6 nimetatud kohustuse raames peab raamatupidamiskohustuslane tegevusaruandes muu hulgas kirjeldama oma:
-
-- 1) ärimudelit;
-
-- 2) käesoleva paragrahvi lõikes 6 nimetatud mõjude ja küsimuste suhtes rakendatavat poliitikat ning selle tulemusi, sealhulgas rakendatavate hoolsuskohustuse standardite täitmist;
-
-- 3) käesoleva paragrahvi lõikes 6 nimetatud mõjude ja küsimustega seonduvaid peamisi riske ja riskide juhtimist, sealhulgas ärisuhteid, pakutavaid ja müüdavaid kaupu ning pakutavaid ja osutatavaid teenuseid, mille olemusest või ulatusest tulenevalt on tõenäoline, et nende tegevustega kaasneb negatiivne keskkonna- või sotsiaalne mõju või muu negatiivne mõju lõikes 6 nimetatud küsimustes;
-
-- 4) peamisi mitterahalisi tulemusnäitajaid.
-
-(7) Kui käesoleva paragrahvi lõike 6¹ punktis 2 nimetatud poliitika on kirjeldatud raamatupidamiskohustuslase rakendatavas ühingujuhtimise tavas või muus raamistikus, tuleb tegevusaruandes esitada viide asjakohasele raamistiku sättele.
-
-(7¹) Kui käesoleva paragrahvi lõigetes 6 ja 6¹ nimetatud informatsiooni esitamisel kasutatakse Euroopa Liidu või rahvusvahelist raamistikku, tuleb tegevusaruandes esitada viide vastavale raamistikule.
-
-(8) Kui käesoleva paragrahvi lõikes 6 nimetatud raamatupidamiskohustuslasel puudub tema tegevusega kaasnevaid keskkonna- ja sotsiaalseid mõjusid ning inimressursi juhtimist ja inimõiguste järgimist ning korruptsioonivastast võitlust käsitlev poliitika või kui aruandeaastal välja töötatud poliitikat rakendatud ei ole, tuleb tegevusaruandes esitada argumenteeritud selgitus selle kohta, miks neid põhimõtteid välja töötatud ei ole või miks raamatupidamiskohustuslane välja töötatud poliitikat ei rakenda.

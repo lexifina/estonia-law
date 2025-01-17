@@ -34,6 +34,26 @@
 
 (14) Käesoleva seaduse § 35 redaktsiooni, mis jõustub 2017. aasta 1. jaanuaril, kohaldatakse aruandeperioodidele, mis algavad 2017. aasta 1. jaanuaril või hiljem, ja nende kohta koostatud aruannetele.
 
-(15) Toimkonna juhendid ja üldeeskiri tuleb viia käesoleva seaduse § 3 punktide 1−5 2016. aasta 1. jaanuaril jõustunud redaktsiooniga kooskõlla 2017. aasta 1. jaanuariks.
+(15) Toimkonna juhendid ja üldeeskiri tuleb viia käesoleva seaduse § 3 punktide 1–5 2016. aasta 1. jaanuaril jõustunud redaktsiooniga kooskõlla 2017. aasta 1. jaanuariks.
 
 (16) Käesoleva seaduse § 14¹ lõike 6 ja § 44 muudatused, mis jõustuvad 2021. aasta 31. detsembril, kohalduvad pärast muudatuste jõustumist algavale majandusaastale.
+
+(17) Käesoleva seaduse § 3 punkte 14–17 kohaldatakse aruandeperioodidele, mis algavad 2024. aasta 1. jaanuaril või hiljem.
+
+(18) Käesoleva seaduse § 24 lõiget 2 kohaldatakse sellise äriühingust suurettevõtja ja sellise suure konsolideerimisgrupi, kes on audiitortegevuse seaduse §-s 13 nimetatud avaliku huvi üksus ja kelle keskmine töötajate arv majandusaasta jooksul on suurem kui 500, aruandeperioodidele, mis algavad 2024. aasta 1. jaanuaril või hiljem.
+
+(19) Käesoleva seaduse § 24 lõiget 2 kohaldatakse äriühingust suurettevõtja ja suure konsolideerimisgrupi aruandeperioodidele, mis algavad 2025. aasta 1. jaanuaril või hiljem.
+
+(20) Käesoleva seaduse § 24 lõiget 2 kohaldatakse sellise VKE, kes on audiitortegevuse seaduse § 13 lõike 1 punktis 1 nimetatud avaliku huvi üksus, aruandeperioodidele, mis algavad 2026. aasta 1. jaanuaril või hiljem. Käesoleva seaduse § 24 lõiget 2 ei kohaldata käesolevas lõikes nimetatud VKE enne 2028. aasta 1. jaanuari algavatele aruandeperioodidele juhul, kui ta esitab tegevusaruandes kestlikkusaruande esitamata jätmise põhjenduse.
+
+(21) Käesoleva seaduse §-des 24 ja 31 nimetatud kestlikkusaruande koostamise kohustust kohaldatakse järgmiste äriühingute aruandeperioodidele, mis algavad 2026. aasta 1. jaanuaril või hiljem:
+
+- 1) kaptiivkindlustusandja ja kaptiivedasikindlustusandja kindlustustegevuse seaduse § 8 tähenduses, kes on suurettevõtja või audiitortegevuse seaduse § 13 lõike 1 punktis 1 nimetatud avaliku huvi üksusest VKE;
+
+- 2) väike ja mittekeerukas finantsinstitutsioon Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013, mis käsitleb krediidiasutuste suhtes kohaldatavaid usaldatavusnõudeid ja millega muudetakse määrust (EL) nr 648/2012 (ELT L 176, 27.06.2013, lk 1–337), artikli 4 lõike 1 punkti 145 tähenduses, kes on suurettevõtja või audiitortegevuse seaduse § 13 lõike 1 punktis 1 nimetatud avaliku huvi üksusest VKE.
+
+(22) Käesoleva paragrahvi lõikes 21 nimetatud raamatupidamiskohustuslased lähtuvad käesoleva seaduse § 24 lõikes 2 sätestatud kestlikkusaruande koostamisel § 3 punktides 9¹ ja 9² nimetatud kestlikkusaruandluse standarditest.
+
+(23) Käesoleva seaduse § 25 lõiget 4 kohaldatakse majandusaasta aruannete suhtes aruandeperioodide kohta, mis algavad 2024. aasta 1. jaanuaril või hiljem.
+
+(24) Käesoleva seaduse § 31 lõikeid 7–10 kohaldatakse aruandeperioodidele, mis algavad 2028. aasta 1. jaanuaril või hiljem.

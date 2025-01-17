@@ -1,6 +1,6 @@
 # § 45². Valitsussektori üksusele tehtud maksete aruanne
 
-(1) Suurettevõtja ning audiitortegevuse seaduse §-s 13 nimetatud äriühingust avaliku huvi üksus, kes tegeleb mäetööstuse või looduslikult tekkinud metsade raiega Euroopa Parlamendi ja nõukogu direktiivi 2013/34/EL teatavat liiki ettevõtjate aruandeaasta finantsaruannete, konsolideeritud finantsaruannete ja nendega seotud aruannete kohta ja millega muudetakse Euroopa Parlamendi ja nõukogu direktiivi 2006/43/EÜ ning tunnistatakse kehtetuks nõukogu direktiivid 78/660/EMÜ ja 83/349/EMÜ (ELT L 182, 29.06.2013, lk 19), artikli 41 tähenduses, esitab majandusaasta aruande lisana lepinguriigi või mittelepinguriigi (edaspidi kolmas riik) valitsussektori üksustele tehtud maksete aruande.
+(1) Suurettevõtja ning audiitortegevuse seaduse §-s 13 nimetatud äriühingust avaliku huvi üksus, kes tegeleb mäetööstuse või looduslikult tekkinud metsade raiega Euroopa Parlamendi ja nõukogu direktiivi 2013/34/EL artikli 41 tähenduses, esitab majandusaasta aruande lisana lepinguriigi või mittelepinguriigi (edaspidi kolmas riik) valitsussektori üksustele tehtud maksete aruande.
 
 (2) Valitsussektori üksustele tehtud maksete aruandes tuleb esitada Euroopa Parlamendi ja nõukogu direktiivi 2013/34/EL artiklis 43 nõutud informatsioon.
 

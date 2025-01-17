@@ -4,7 +4,7 @@
 
 (2) [Kehtetu]
 
-(3) Raamatupidamiskohustuslane lähtub majandusaasta aruande ja lõpparuande ning nendega koos esitatavate dokumentide koostamisel käesoleva paragrahvi lõike 1 alusel kehtestatud taksonoomiast ning käesoleva paragrahvi lõike 2 alusel kehtestatud aruandevormidest.
+(3) Raamatupidamiskohustuslane lähtub majandusaasta aruande ja lõpparuande ning nendega koos esitatavate dokumentide koostamisel käesoleva paragrahvi lõike 1 alusel kehtestatud taksonoomiast.
 
 (4) Riigi või kohaliku omavalitsuse asutus või muu avalikke ülesandeid täitev isik ei või nõuda raamatupidamiskohustuslaselt nende taksonoomiaga hõlmatud andmete esitamist, mis raamatupidamiskohustuslane on seaduses sätestatud korras esitanud registrile avaldamiseks koos majandusaasta aruandega.
 

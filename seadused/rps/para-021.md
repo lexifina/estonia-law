@@ -54,7 +54,7 @@
 
 - 10) materiaalse ja immateriaalse põhivara muutuste kirjelduse rühmade kaupa (soetusmaksumus, akumuleeritud kulum ning jääkväärtus perioodi alguses ja lõpus; perioodi jooksul soetatud, müüdud ja üle kantud põhivara; perioodi kulum ja muud muutused);
 
-- 11) olulised sündmused pärast bilansipäeva;
+- 11) olulised sündmused pärast aruandekuupäeva;
 
 - 12) oluliste bilansis kajastamata tehingute olemuse ja ärilise eesmärgi kirjelduse;
 
@@ -62,7 +62,7 @@
 
 - 14) selle konsolideerimisgrupi, kuhu väikeettevõtja kuulub, konsolideeritud finantsaruandeid koostava konsolideeriva üksuse nime ja registrijärgse asukoha.
 
-(4) Mikroettevõtja peab lühendatud raamatupidamise aastaaruande lisades avalikustama vähemalt käesoleva paragrahvi lõike 3 punktides 4, 6 ja 7 ning § 24 lõikes 5 nimetatud teabe.
+(4) Mikroettevõtja peab lühendatud raamatupidamise aastaaruande lisades avalikustama vähemalt käesoleva paragrahvi lõike 3 punktides 4, 6, 7 ja 13 ning § 24 lõikes 10 nimetatud teabe.
 
 (5) Raamatupidamise aastaaruande lisad peavad vastama ühele käesoleva seaduse §-s 17 nimetatud finantsaruandluse standardile.
 
@@ -70,4 +70,4 @@
 
 (7) Kui Eesti finantsaruandluse standardi mõne sätte järgimine takistab raamatupidamise aastaaruande eesmärgi saavutamist, on sellest sättest lubatud kõrvale kalduda, selgitades raamatupidamise aastaaruande koostamisel kasutatavaid arvestuspõhimõtteid kirjeldavas lisas kõrvalekaldumise põhjuseid.
 
-(8) Käesoleva paragrahvi lõigetes 6 ja 7 sätestatut ei kohaldata mikroettevõtja lühendatud raamatupidamise aastaaruandele.
+(8) [Kehtetu]
