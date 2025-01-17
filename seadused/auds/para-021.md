@@ -6,7 +6,7 @@
 
 (3) Kutseeksami programmi koostab ja esitab Rahandusministeeriumile:
 
-- 1) käesoleva seaduse § 19 lõike 1 punktide 1, 2 ja 5 kohta Audiitorkogu;
+- 1) käesoleva seaduse § 19 lõike 1 punktide 1–2 ja 5 kohta Audiitorkogu;
 
 - 2) käesoleva seaduse § 19 lõike 1 punkti 3 kohta Riigikontroll.
 

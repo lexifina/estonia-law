@@ -1,8 +1,8 @@
 # § 37. Siseaudiitori kutse ja kutsetaseme äravõtmine
 
-(1) Valdkonna eest vastutav minister võtab siseaudiitori kutse või kutsetaseme ära siseaudiitori avalduse alusel.
+(1) Valdkonna eest vastutav minister või tema volitatud ministeeriumi ametnik võtab siseaudiitori kutse või kutsetaseme ära siseaudiitori avalduse alusel.
 
-(2) Valdkonna eest vastutav minister otsustab siseaudiitori kutse või kutsetaseme äravõtmise:
+(2) Valdkonna eest vastutav minister või tema volitatud ministeeriumi ametnik otsustab siseaudiitori kutse või kutsetaseme äravõtmise:
 
 - 1) siseaudiitorile või tema kutsetegevusele käesoleva seaduse §-des 66–75 sätestatu korduva või olulise rikkumise korral;
 

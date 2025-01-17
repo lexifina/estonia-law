@@ -2,7 +2,7 @@
 
 (1) Vandeaudiitori kutsetegevuse standardid on:
 
-- 1) Euroopa Komisjoni üle võetud ja määrusega kehtestatud rahvusvahelised standardid;
+- 1) Euroopa Komisjoni määrusega kehtestatud rahvusvahelised standardid;
 
 - 2) käesoleva lõike punktis 1 sätestatud standarditega katmata osas Rahvusvahelise Arvestusekspertide Föderatsiooni (edaspidi IFAC) põhimõtete ja rahvusvaheliste standardite alusel koostatud standardid;
 
@@ -18,9 +18,11 @@
 
 - 3) rahvusvahelised kindlustandvate teenuste standardid;
 
+- 3¹) rahvusvahelised kestlikkuskindluse standardid;
+
 - 4) rahvusvahelised seonduvate teenuste standardid;
 
-- 5) rahvusvaheline kvaliteedikontrolli standard;
+- 5) rahvusvahelised kvaliteedikontrolli standardid;
 
 - 6) eetikakoodeks;
 

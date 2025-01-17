@@ -54,7 +54,7 @@
 
 - 20) [Kehtetu]
 
-- 21) igakülgse koostöö tegemine pädevate asutuste, Euroopa Komisjoni ja Rahandusministeeriumiga, sealhulgas ettepanekute tegemine käesoleva seaduse alusel;
+- 21) igakülgse koostöö tegemine pädevate asutuste, Euroopa audiitorite järelevalveasutuste komitee, Euroopa Komisjoni ja Rahandusministeeriumiga, sealhulgas ettepanekute tegemine käesoleva seaduse alusel;
 
 - 22) otsuste tegemine käesoleva seaduse § 160 lõike 2 alusel;
 
@@ -74,7 +74,11 @@
 
 - 30) Audiitorkogu juhatusele ettepanekute tegemine ja korralduste andmine;
 
-- 31) audiitorettevõtja vabatahtlikuks lõpetamiseks loa andmine.
+- 31) audiitorettevõtja vabatahtlikuks lõpetamiseks loa andmine;
+
+- 32) avaliku huvi üksusega sõlmitud kliendilepingu ülesütlemise vaidlustamine kohtus, kui selleks on mõjuv põhjus;
+
+- 33) turul valitseva kvaliteedi ja konkurentsi seiramine vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 537/2014 artiklile 27.
 
 (2) Järelevalvenõukogu ülesanne on korraldada:
 

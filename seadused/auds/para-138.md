@@ -4,7 +4,7 @@
 
 (2) Järelevalvenõukogu määrab töörühma suuruse ja valib liikmed lähtuvalt riskianalüüsist, eesmärgist, ajakavast ja objektist. Töörühmas peab olema vähemalt kaks liiget.
 
-(3) Töörühma liikmed peavad olema läbinud Rahandusministeeriumi või järelevalvenõukogu korraldatud erikoolituse kvaliteedikontrolli alal ja neil peab olema asjakohane erialane haridus ja kogemus auditi ja finantsaruandluse valdkonnas.
+(3) Töörühma liige peab olema läbinud järelevalvenõukogu korraldatud erikoolituse kvaliteedikontrolli alal ning omama asjakohast kutseharidust ja -kogemust audiitorkontrolli ja finantsaruandluse valdkonnas. Kestlikkusaruande audiitorkontrolli kvaliteedikontrolli tegemisel peab töörühma liige olema läbinud kvaliteedikontrollialase erikoolituse ning omama asjakohast kutseharidust ja -kogemust audiitorkontrolli ja kestlikkusaruandluse või muude kestlikkusega seotud teenuste valdkonnas.
 
 (4) [Kehtetu]
 

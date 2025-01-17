@@ -20,6 +20,8 @@
 
 - 4) määratud ajal või ulatuses täiendava kutseeksami sooritamata jätmisel.
 
+(4¹) Järelevalvenõukogu otsustab finantsvandeaudiitori ja kestlikkusvandeaudiitori kutse äravõtmise teineteisest eraldi.
+
 (5) Käesoleva paragrahvi lõikes 4 nimetatud otsus vandeaudiitori kutse äravõtmise kohta peab sisaldama järgmisi andmeid:
 
 - 1) vandeaudiitori kutse saanud isiku nimi ja isikukood või selle puudumisel sünniaeg;
@@ -38,4 +40,4 @@
 
 (9) Vandeaudiitori kutse äravõtmisel võib isik, kellelt kutse ära võeti käesoleva paragrahvi lõike 4 punktis 1 või 2 nimetatud asjaolude alusel, taotleda kutset uuesti kolme aasta möödumisel vandeaudiitori kutse äravõtmisest arvates, kuid mitte enne, kui karistusandmed on karistusregistrist karistusregistri seaduse kohaselt kustutatud.
 
-(10) Vandeaudiitori kutse äravõtmisega loetakse selle olemasolul äravõetuks ka avaliku sektori vandeaudiitori kutsetase.
+(10) Kui finantsvandeaudiitori kutse äravõtmisel jääb vandeaudiitorile alles käesoleva seaduse § 3 lõikes 2 nimetatud kutse, säilib tal avaliku sektori vandeaudiitori kutsetase koos alles jäänud kutsega.

@@ -12,7 +12,7 @@
 
 (3) Liikmesus seoses liikmemaksu tasumise kohustusega määratakse kindlaks liikmemaksu arvestusperioodiks oleva majandusaasta 1. juuli seisuga.
 
-(4) Vandeaudiitori liikmemaksu suurus on 50–100 eurot vandeaudiitori kohta.
+(4) Vandeaudiitori liikmemaksu suurus on 50–200 eurot vandeaudiitori kohta.
 
 (5) Tegevusloamaksu määr on 0,3–0,8% audiitorettevõtja liikmemaksu arvestusperioodile eelneva liikmemaksu arvestusperioodi summaarsest käesoleva seaduse § 81 lõikes 1 nimetatud tegevusloa alusel osutatud audiitorteenuste müügitulust, mida kajastatakse § 157 kohases tegevusaruandes.
 
