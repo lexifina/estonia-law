@@ -12,6 +12,8 @@
 
 - 4) kolmas isik, üksnes põhjendatud vajaduse korral;
 
+- 4¹) Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 artikli 3 lõike 1 punktis 19 nimetatud kolmandast isikust info- ja kommunikatsioonitehnoloogia teenuse osutaja;
+
 - 5) krediidiasutuse likvideerija või pankrotihaldur;
 
 - 6) riigi- ja kohaliku omavalitsusüksuse asutus ning riigi andmekogu vastutav ja volitatud töötleja;

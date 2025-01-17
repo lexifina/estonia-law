@@ -48,6 +48,10 @@
 
 - 14) käesoleva lõike punktis 13 nimetatud infosüsteemide, nendega seotud teenustaseme kokkulepete ning tarkvara ja süsteemide või litsentside omanike loetelu, sealhulgas nende jaotus krediidiasutuse või temaga seotud juriidiliste isikute, kriitiliste funktsioonide ja põhiäriliinide vahel;
 
+- 14¹) Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 artikli 3 punktis 23 nimetatud kriitilise tähtsusega kolmandast isikust info- ja tehnoloogiateenuse osutaja andmed;
+
+- 14²) Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 IV peatüki kohased digitaalse tegevuskerksuse testimise tulemused;
+
 - 15) krediidiasutusega samasse konsolideerimisgruppi kuuluvate ja muude krediidiasutusega seotud juriidiliste isikute loetelu ning nende isikute vaheliste vastastikuste seoste ning vastastikuse sõltuvuse kirjeldus, sealhulgas ühised või ühiselt kasutatavad töötajad, töövahendid ja süsteemid, kapitali-, rahastamis- või likviidsuskokkulepped, olemasolevad või tingimuslikud krediidiriski positsioonid, ristgarantii lepingud, risttagatiskokkulepped, samaaegse makseviivituse tingimused ning sidusüksustevahelise tasaarvestuse kokkulepped, riskide ülekandmised ja kompensatsioonitehingud ning teenustasemete kokkulepped;
 
 - 16) iga käesoleva lõike punktis 15 nimetatud juriidilise isiku finantsjärelevalve asutus ja kriisilahendusasutus;

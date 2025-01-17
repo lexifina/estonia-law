@@ -10,6 +10,6 @@
 
 - 3) sisekontrolli meetmete piisavus ja tõhusus;
 
-- 4) infosüsteemide turvalisus.
+- 4) info- ja kommunikatsioonitehnoloogia süsteemide turvalisus.
 
 (3) Lisaks käesoleva paragrahvi lõikes 2 sätestatule peab makseasutus esitama Finantsinspektsioonile audiitori eriotstarbelise aruande makseteenuste ning käesoleva seaduse § 5 lõikes 2 nimetatud teenuste osutamise, eelkõige maksete mahu, arvu ja teenustasude kohta. Vastav aruanne esitatakse Finantsinspektsioonile koos majandusaasta aruandega.

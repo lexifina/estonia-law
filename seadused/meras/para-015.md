@@ -18,7 +18,7 @@
 
 - 8) käesoleva seaduse §-s 50 sätestatud sise-eeskirjad ja raamatupidamise sise-eeskiri või nende projektid;
 
-- 9) andmed kavandatavate teenuste osutamiseks vajalike infotehnoloogiliste ja muude vahendite ning süsteemide kohta;
+- 9) andmed kavandatavate teenuste osutamiseks vajalike info- ja kommunikatsioonitehnoloogia ning muude vahendite ja süsteemide kohta ning info- ja kommunikatsioonitehnoloogia teenuste kasutamise kord kooskõlas Euroopa Parlamendi ja nõukogu määrusega (EL) 2022/2554, mis käsitleb finantssektori digitaalset tegevuskerksust ning millega muudetakse määrusi (EÜ) nr 1060/2009, (EL) nr 648/2012, (EL) nr 600/2014, (EL) nr 909/2014 ja (EL) 2016/1011 (ELT L 333, 27.12.2022, lk 1–79);
 
 - 10) kirjeldus sisekontrolli süsteemi ja meetmete kohta, mis tagaks kohustuste täitmise seoses rahapesu ja terrorismi rahastamise tõkestamisega ning raha ülekandmisel edastatava teabega maksja kohta;
 
@@ -44,7 +44,7 @@
 
 - 1) põhjalikku osutatavate makseteenustega seotud riskide hinnangut ning nende turvalisuskontrolli ja riskide maandamise meetmete kirjeldust, mis on võetud tarvitusele klientidele piisava kaitse pakkumiseks väljaselgitatud ohtude, sealhulgas pettuse ning tundlike ja isikuandmete ebaseadusliku kasutamise eest;
 
-- 2) selgitust, kuidas turvalisuskontrolli ja riskide maandamise meetmetega, sealhulgas käesoleva seaduse § 63⁵ lõikes 1 nimetatud turvameetmetega, tagatakse andmekaitse ja tehnilise turvalisuse kõrge tase, muu hulgas infosüsteemide jaoks, mida kasutavad taotleja või kolmandad isikud, kellele antakse edasi makseteenuse osutamisega seotud tegevusi või tööülesandeid.
+- 2) selgitust, kuidas turvalisuskontrolli ja riskide maandamise meetmetega, sealhulgas käesoleva seaduse § 63⁵ lõikes 1 nimetatud turvameetmetega, tagatakse digitaalse tegevuskerksuse kõrge tase Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 II peatüki kohaselt, eelkõige andmekaitses ning tehnilise turvalisuse, sealhulgas info- ja kommunikatsioonitehnoloogia süsteemide jaoks, mida kasutab taotleja või kolmas isik, kellele antakse edasi makseteenuse osutamisega seotud tegevusi või tööülesandeid.
 
 (1²) Taotleja, kes taotleb tegevusluba käesoleva seaduse § 3 lõike 1 punktis 7 või 8 nimetatud makseteenuse osutamiseks, esitab koos taotlusega käesoleva seaduse §-s 63⁷ nimetatud vastutuskindlustuse või muu võrreldava tagatise olemasolu tõendava dokumendi. Käesoleva paragrahvi lõike 1 punktis 7 sätestatut ei kohaldata taotleja suhtes, kes taotleb tegevusluba üksnes käesoleva seaduse § 3 lõike 1 punktis 7 nimetatud teenuse osutamiseks.
 

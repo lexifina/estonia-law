@@ -1,6 +1,6 @@
 # § 125². Organisatsioonilised lisanõuded elektroonilisel kauplemisel
 
-(1) Korraldaja rakendab õiguslikke, tehnilisi ja organisatsioonilisi meetmeid, et vältida ja hallata algoritmkauplemisest ja selleks kasutatavatest infotehnoloogilistest süsteemidest tulenevat ohtu väärtpaberituru korra- ja õiguspärasele toimimisele. Muu hulgas nõuab korraldaja turul osalejalt algoritmide asjakohast testimist ja selleks vajaliku keskkonna loomist.
+(1) Korraldaja rakendab õiguslikke, tehnilisi ja organisatsioonilisi meetmeid, et vältida ja hallata algoritmkauplemisest ja selleks kasutatavatest infotehnoloogilistest süsteemidest tulenevat ohtu väärtpaberituru korra- ja õiguspärasele toimimisele. Muu hulgas nõuab korraldaja turul osalejalt algoritmide asjakohast testimist ja selleks vajaliku keskkonna loomist Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 II ja IV peatükis sätestatu kohaselt.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud meetmed peavad võimaldama piirata turul osaleja poolt turu kauplemissüsteemi sisestatud ja täitmata korralduste suhet, aeglustada korralduste voogu, kui on oht turu kauplemissüsteem üle koormata, ning kohaldada ja piirata väikseimat hinnasammu käesoleva seaduse § 137¹ tähenduses.
 

@@ -8,10 +8,10 @@
 
 (4) Registripidaja on kohustatud tagama, et registri vastutava töötleja nõudel esitatakse temale viivitamata vastutava töötleja määratud nõuetele vastav registriandmete varukoopia ja et registriandmetele on juurdepääs avaliku teabe seaduses sätestatud korras.
 
-(5) Registripidaja võimaldab Finantsinspektsioonil, Riigi Infosüsteemi Ametil ja Andmekaitse Inspektsioonil igal ajal kontrollida käesoleva paragrahvi lõike 7 kohaselt valitud turvastandardite rakendamist nii registripidaja, infosüsteemi majutamisteenuse pakkuja kui ka infosüsteemi majutamise asukohas. Kui infosüsteemi majutatakse väljaspool Eestit, tuleb registripidajal hüvitada kontrollijale kohapealse kontrolliga seotud mõistlikud kulutused.
+(5) Registripidaja võimaldab Finantsinspektsioonil, Riigi Infosüsteemi Ametil ja Andmekaitse Inspektsioonil igal ajal kontrollida turvastandardite rakendamist nii registripidaja, infosüsteemi majutamisteenuse pakkuja kui ka infosüsteemi majutamise asukohas. Kui infosüsteemi majutatakse väljaspool Eestit, tuleb registripidajal hüvitada kontrollijale kohapealse kontrolliga seotud mõistlikud kulutused.
 
 (6) Finantsinspektsioonil, Riigi Infosüsteemi Ametil ja Andmekaitse Inspektsioonil on õigus nõuda infosüsteemis olevate andmete teises lepinguriigis majutamise lõpetamist, kui käesoleva paragrahvi lõikes 5 nimetatud kontrollimine on takistatud.
 
-(7) Registripidaja lähtub infosüsteemi infoturbe tagamisel avaliku teabe seaduse alusel kehtestatud infosüsteemide turvameetmete süsteemist või muust samaväärsest standardist, mis on piisav, et täita Euroopa Parlamendi ja nõukogu määruse (EL) nr 909/2014 ning selle alusel keskdepositooriumi infosüsteemi infoturbe kohta kehtestatud nõudeid. Muu samaväärse standardi kasutamisest on registripidaja kohustatud eelnevalt teavitama Riigi Infosüsteemi Ametit.
+(7) [Kehtetu]
 
 (8) Euroopa Parlamendi ja nõukogu määruse (EL) nr 909/2014 artikli 30 lõikes 5 määratud avaliku sektori asutusele edasi antud tegevusteks kasutatava infosüsteemi majutamise tingimused, registripidaja vastutus ja kohaldatavad turvameetmed nähakse ette registripidaja ja vastava avaliku sektori asutuse vahelise kokkuleppega.

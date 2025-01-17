@@ -32,7 +32,7 @@
 
 - 15) korda ja meetmeid, mis on vajalikud pideva juurdepääsu säilitamiseks finantsturgude infrastruktuuridele;
 
-- 16) korda ja meetmeid, mis on vajalikud krediidiasutuse tegevusprotsesside, sealhulgas infrastruktuuri ja IT-teenuste jätkuvaks pidevaks toimimiseks;
+- 16) korda ja meetmeid, mis on vajalikud krediidiasutuse tegevusprotsesside jätkuvaks pidevaks toimimiseks, sealhulgas Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554, mis käsitleb finantssektori digitaalset tegevuskerksust ning millega muudetakse määrusi (EÜ) nr 1060/2009, (EL) nr 648/2012, (EL) nr 600/2014, (EL) nr 909/2014 ja (EL) 2016/1011 (ELT L 333, 27.12.2022, lk 1–79), kohaselt loodud ja hallatavate võrgu- ja infosüsteemide toimimiseks;
 
 - 17) eelkokkuleppeid, et soodustada vara või äriliinide võõrandamist ajavahemiku jooksul, mis on piisav finantsilise usaldusväärsuse taastamiseks;
 

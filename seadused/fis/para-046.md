@@ -59,3 +59,5 @@
 (8) Inspektsioon teavitab Euroopa Komisjoni ja asjaomast Euroopa järelevalveasutust ning teise lepinguriigi finantsjärelevalve asutust kõikidest kokkulepetest, mis on sõlmitud järelevalveülesannete üleandmiseks, sealhulgas sellise üleandmise täpsetest tingimustest.
 
 (9) Inspektsioon teeb koostööd Euroopa Komisjoniga kaaskindlustuse tegevuse üle järelevalve teostamisel. Koostöö hõlmab selliste juhtude ülevaatamist, kui juhtiv kindlustusandja ei täida juhtiva kindlustusandja ülesandeid täielikult või kui mitme kindlustusandja osalemine ei ole teatud kindlustusriskide kindlustamisel asjakohane.
+
+(10) Inspektsioon osaleb Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 artiklis 32 sätestatud järelevaatamisfoorumi töös ning teavitab sellest sama artikli lõike 5 kohaselt juhtivat järelevaatamisasutust.

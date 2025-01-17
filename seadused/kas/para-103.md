@@ -18,6 +18,8 @@
 
 (3¹) Finantsinspektsioonil on õigus rakendada Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1238 artiklites 63 ja 67 sätestatud meetmeid. Finantsinspektsioon avalikustab nimetatud artiklite kohaste meetmete alusel tehtud otsuse kohta teate oma veebilehel vastavalt nimetatud määruse artikli 63 lõikele 4 ja artiklile 67.
 
+(3²) Finantsinspektsioonil on Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 nõuete kohase täitmise üle järelevalve teostamisel kõik nimetatud määruses, käesolevas seaduses ja Finantsinspektsiooni seaduses sätestatud õigused. Finantsinspektsioon avalikustab nimetatud määruses sätestatud kohustuse rikkumise kohta tehtud otsuse oma veebilehel määruse artiklis 54 sätestatu kohaselt.
+
 (4) Finantsinspektsioon avalikustab oma veebilehel käesolevas seaduses, finantskriisi ennetamise ja lahendamise seaduses, pandikirjaseaduses või Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 sätestatud kohustuse rikkumise eest väärteoasjas jõustunud lahendi või haldusakti viivitamata pärast selle jõustumist. Veebilehel märgitakse vähemalt rikkumise liik ja laad, rikkumise eest vastutava isiku andmed ning teave lahendi vaidlustamise ja kehtetuks tunnistamise kohta. Kogu nimetatud teave on veebilehel kättesaadav vähemalt viis aastat, kui seaduses ei ole sätestatud teisiti.
 
 (5) Finantsinspektsioonil on asjaolusid hinnates õigus lükata väärteoasjas tehtud lahendi või haldusakti avalikustamine edasi või jätta rikkuja isik seaduses sätestatud juhul isikuandmete kaitse tagamiseks avalikustamata, kui on täidetud vähemalt üks järgmistest tingimustest:
