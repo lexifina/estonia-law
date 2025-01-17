@@ -26,13 +26,15 @@
 
 - 12) Euroopa Parlamendi ja nõukogu määrus (EL) 2019/2088;
 
-- 13) Euroopa Parlamendi ja nõukogu määrus (EL) 2020/852, millega kehtestatakse kestlike investeeringute hõlbustamise raamistik ja muudetakse määrust (EL) 2019/2088 (ELT L 198, 22.06.2020, lk 13–43);
+- 13) Euroopa Parlamendi ja nõukogu määrus (EL) 2020/852;
 
 - 14) Euroopa Parlamendi ja nõukogu määrus (EL) 2020/1503;
 
 - 15) Euroopa Parlamendi ja nõukogu määrus (EL) 2019/2033;
 
-- 16) Euroopa Parlamendi ja nõukogu määrus (EL) 2023/1114.
+- 16) Euroopa Parlamendi ja nõukogu määrus (EL) 2023/1114;
+
+- 17) Euroopa Parlamendi ja nõukogu määrus (EL) 2022/2554.
 
 (1¹) Inspektsioon kohustab investeerimisühingut võtma võimalikult vara vajalikke meetmeid, muu hulgas tagamaks, et klientide vara hoitakse vastavalt käesoleva seaduse §-le 88 nõuetekohaselt lahus, kui:
 
@@ -77,3 +79,5 @@
 (5¹) Inspektsioon määrab kindlaks käesoleva paragrahvi lõikes 5 nimetatud ülevaatamise ja hindamise sageduse ja intensiivsuse, võttes arvesse investeerimisühingu suurust, tegevuse laadi, ulatust ja keerukust, süsteemset olulisust ja proportsionaalsuse põhimõtet. Ülevaatamisel ja hindamisel võtab inspektsioon muu hulgas arvesse, kas investeerimisühingul on sõlmitud kutsekindlustus.
 
 (6) Inspektsioon kontrollib regulaarselt investeerimisühingu, reguleeritud turu korraldaja ja erandi alusel tegutseva aruandlusteenuse osutaja vastavust käesoleva seaduse § 48 lõikes 4 sätestatule. Inspektsioon peab oma ülesandeid ja võimalusi arvestades kavandama võimalusel vähemalt üheks aastaks ette järelevalvelisi protseduure (järelevalvekava) käesoleva lõike esimeses lauses nimetatud isiku, tema teises lepinguriigis asuva tütarettevõtja ja filiaali suhtes, kui see on asjakohane ja proportsionaalne, arvestades isiku tegevuse laadi, ulatust ja keerukust.
+
+(7) Inspektsioonil on Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 nõuete kohase täitmise üle järelevalve teostamisel lisaks käesoleva paragrahvi lõike 1 teises lauses sätestatule kõik nimetatud määruses sätestatud õigused. Inspektsioon avalikustab nimetatud määruses sätestatud kohustuse rikkumise kohta tehtud otsuse oma veebilehel määruse artiklis 54 sätestatu kohaselt.
