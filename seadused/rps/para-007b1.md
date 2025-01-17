@@ -24,7 +24,7 @@
 
 - 4) masintöödeldava algdokumendi vormingu ja esitamise kohta on seaduse või selle alusel antud määrusega ette nähtud käesolevas seaduses sätestatust erinev kord.
 
-(9) Käesoleva paragrahvi lõike 8 punktides 1−3 nimetatud juhtudel lepitakse algdokumendi vorming ja esitamise tingimused kokku tehingupartnerite vahel.
+(9) Käesoleva paragrahvi lõike 8 punktides 1–3 nimetatud juhtudel lepitakse algdokumendi vorming ja esitamise tingimused kokku tehingupartnerite vahel.
 
 (10) Käesoleva paragrahvi lõikes 7 nimetatud isikutele esitatavate masintöödeldavate algdokumentide vorming ja tehnilised nõuded sätestatakse masintöödeldava algdokumendi juhendis, mille kehtestab valdkonna eest vastutav minister määrusega.
 
