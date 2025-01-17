@@ -16,7 +16,7 @@
 
 (6) Mitmepoolse kauplemissüsteemi ja organiseeritud kauplemissüsteemi reglemendi suhtes kohaldatakse käesoleva seaduse § 127 lõigetes 1¹, 1², 3 ja 4 ning §-des 128–130 sätestatut.
 
-(7) Mitmepoolse kauplemissüsteemi ja organiseeritud kauplemissüsteemi korraldajale kohaldatakse käesoleva seaduse § 124⁶ lõigetes 1 ja 3, §-des 125¹ ja 125², § 132 lõigetes 5 ja 6 ning §-des 134⁴, 136¹, 137¹ ja 147¹ turu korraldaja kohta sätestatut. Mitmepoolse kauplemissüsteemi korraldajale kohaldatakse lisaks § 124⁶ lõigetes 1 ja 5–7 sätestatut.
+(7) Mitmepoolse kauplemissüsteemi ja organiseeritud kauplemissüsteemi korraldajale kohaldatakse käesoleva seaduse § 124⁶ lõigetes 1 ja 3, §-des 125¹–125³, § 132 lõigetes 5 ja 6 ning §-des 134⁴, 136¹, 137¹ ja 147¹ turu korraldaja kohta sätestatut. Mitmepoolse kauplemissüsteemi korraldajale kohaldatakse lisaks § 124⁶ lõigetes 1 ja 5–7 sätestatut.
 
 (8) Organiseeritud kauplemissüsteemi korraldaja rakendab meetmeid, et vältida kliendi korralduste täitmist organiseeritud kauplemissüsteemis korraldaja või korraldajaga samasse konsolideerimisgruppi kuuluva isiku arvel. Organiseeritud kauplemissüsteemi korraldaja võib oma arvel kaubelda üksnes võlakohustusega, mille on emiteerinud Euroopa Liit, liikmesriik, liitriigist liikmesriigi liige, nende valitsusasutus või amet, ühe või mitme liikmesriigi eriotstarbeline rahastamisvahend, vähemalt kahe liikmesriigi asutatud rahvusvaheline organisatsioon või avalik-õiguslik institutsioon, mille eesmärk on koondada rahalisi vahendeid ja osutada finantsabi oma liikmetele, või Euroopa Investeerimispank ja millel puudub likviidne turg. Käesoleva lõike teises lauses sätestatut ei kohaldata oma arvel kauplemisele ostu- ja müügikorralduste sobitamisel käesoleva seaduse § 124⁶ lõike 8 tähenduses.
 

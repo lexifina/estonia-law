@@ -10,7 +10,7 @@
 
 - 2) töötajate valiku kriteeriumid, töö- või ametiülesanded, alluvussuhted ja otsustuskord, aruandlusahelad, aruannete esitamise ja teabe andmise protseduur fondivalitsejas ja suhetes kolmandate isikutega ning õiguste delegeerimine, sätestades funktsioonide lahususe fondi investeerimispoliitika kindlaksmääramisel, fondi arvel väärtpaberitega kauplemisel, fondivalitsejale kohustuste võtmisel, teenuste kajastamisel raamatupidamises ja aruannetes ning riskide hindamisel;
 
-- 3) nõuded infotehnoloogilise korralduse, infoturbe tagamise ja talitluspidevuse kohta;
+- 3) nõuded info- ja kommunikatsioonitehnoloogilise korralduse, infoturbe tagamise ja talitluspidevuse kohta, mis peavad asjakohasel juhul olema kooskõlas Euroopa Parlamendi ja nõukogu määruses (EL) 2022/2554, mis käsitleb finantssektori digitaalset tegevuskerksust ning millega muudetakse määrusi (EÜ) nr 1060/2009, (EL) nr 648/2012, (EL) nr 600/2014, (EL) nr 909/2014 ja (EL) 2016/1011 (ELT L 333, 27.12.2022, lk 1–79), sätestatud info- ja kommunikatsioonitehnoloogia riskide juhtimise nõuetega;
 
 - 4) sisekontrolli süsteemi toimimise kord, sealhulgas siseauditi, vastavuskontrolli ja riskikontrolli teostamise kord ning riskijuhtimise reeglid ja nende rakendamise kord;
 

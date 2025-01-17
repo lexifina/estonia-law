@@ -1,4 +1,4 @@
-# § 63⁶. Intsidendist teatamine
+# § 63⁶. Intsidendist ja küberohust teavitamine
 
 (1) Makseteenuse pakkujad teavitavad viivitamata Finantsinspektsiooni olulisest operatsiooni- või turvaintsidendist, mis on seotud nende pakutavate makseteenustega.
 
@@ -7,3 +7,11 @@
 (3) Makseteenuse pakkuja esitab regulaarselt Finantsinspektsioonile statistilisi andmeid erinevate makseviisidega seotud pettuste kohta.
 
 (4) Valdkonna eest vastutav minister võib määrusega kehtestada käesoleva paragrahvi lõikes 3 nimetatud andmete täpsema koosseisu ning esitamise vormi, sageduse ja tähtajad.
+
+(5) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatut ei kohaldata makseasutusele ega e-raha asutusele. Makseasutus ja e-raha asutus lähtuvad olulisest operatsiooni- või turvaintsidendist Finantsinspektsioonile teavitamisel Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 III peatükis sätestatust.
+
+(6) Makseasutus ja e-raha asutus teavitavad Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 artikli 3 punktis 10 sätestatud tõsisest info- ja kommunikatsioonitehnoloogiaga seotud intsidendist Finantsinspektsiooni ning Riigi Infosüsteemi Ametit Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 artiklis 19 sätestatu kohaselt.
+
+(7) Makseasutus ja e-raha asutus kasutavad käesoleva paragrahvi lõikes 6 sätestatud juhul esialgse teate ja raportite edastamiseks Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 artikli 20 alusel kehtestatud teavitusvorme ning lähtuvad teavitamisel kehtestatud tähtaegadest, välja arvatud juhul, kui tehnilistel põhjustel ei ole võimalik esialgset teadet edastada asjakohast vormi kasutades.
+
+(8) Kui makseasutus või e-raha asutus otsustab Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 artikli 19 lõike 2 kohaselt teavitada Finantsinspektsiooni olulisest küberohust, edastab makseasutus või e-raha asutus teavituse ühtlasi Riigi Infosüsteemi Ametile.

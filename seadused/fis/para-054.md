@@ -32,7 +32,9 @@
 
 - 11) Tarbijakaitse ja Tehnilise Järelevalve Ametile Euroopa Parlamendi ja nõukogu määruse (EL) 2017/2394 tarbijakaitsealaste õigusaktide täitmise tagamise eest vastutavate liikmesriigi asutuste vahelise koostöö kohta ja millega tunnistatakse kehtetuks määrus (EÜ) nr 2006/2004 (ELT L 345, 27.12.2017, lk 1–26) lisas nimetatud finantsteenuste osutamist reguleerivate õigusaktide täitmise tagamisel korrarikkumise väljaselgitamiseks vajalike asjaolude kindlakstegemiseks, finantsjärelevalve subjekti esitatud teabe kontrollimiseks või korrarikkumise kõrvaldamiseks tarbijakaitseseaduse § 62¹ lõigetes 3 ja 4 sätestatud korras;
 
-- 12) Rahapesu Andmebüroole rahapesu ja terrorismi rahastamise tõkestamise seadusest tulenevate ülesannete täitmiseks vajalikus ulatuses.
+- 12) Rahapesu Andmebüroole rahapesu ja terrorismi rahastamise tõkestamise seadusest tulenevate ülesannete täitmiseks vajalikus ulatuses;
+
+- 13) Riigi Infosüsteemi Ametile Euroopa Parlamendi ja nõukogu määruses (EL) 2022/2554 ja käesoleva seaduse §-s 47¹¹ sätestatud koostöö ulatuses.
 
 (4¹) Inspektsioonil on õigus konfidentsiaalset teavet edastada välisriigi finantsjärelevalve asutusele, välisriigi muule pädevale asutusele või isikule üksnes juhul, kui konfidentsiaalse teabe saajal lasub kohustus hoida saadud teavet konfidentsiaalsena ja see teave on vajalik finantsjärelevalve teostamiseks. Lepinguriigi keskpangale või muule pädevale asutusele võib edastada konfidentsiaalset teavet, mis on vajalik tema ülesannete täitmiseks, sealhulgas teavet, mis on vajalik rahanduspoliitika teostamiseks, likviidsusküsimuste lahendamiseks, makse- ja arveldussüsteemide toimimiseks ning muudel eesmärkidel selle lepinguriigi finantssüsteemi stabiilsuse tagamiseks.
 

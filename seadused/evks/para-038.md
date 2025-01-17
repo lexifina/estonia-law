@@ -6,6 +6,8 @@
 
 (1²) Finantsinspektsioon teostab järelevalvet Euroopa Parlamendi ja nõukogu määruse (EL) nr 909/2014 alusel, sealhulgas on Finantsinspektsioonil õigus määrata sunniraha ja rakendada muid järelevalvemeetmeid Euroopa Parlamendi ja nõukogu määruse (EL) nr 909/2014 artiklis 63 sätestatud nõuete rikkumiste eest.
 
+(1³) Finantsinspektsioon teostab lisaks käesoleva paragrahvi lõikes 1² sätestatule järelevalvet Euroopa Parlamendi ja nõukogu määruses (EL) 2022/2554 sätestatu täitmise üle.
+
 (2) Järelevalvet krediidiasutustest kontohaldurite tegevuse üle teostab Finantsinspektsioon (edaspidi järelevalve teostaja) krediidiasutuste seaduses, käesolevas seaduses ja nendest tulenevates õigusaktides sätestatud korras.
 
 (3) Vajaduse korral kaasatakse järelevalve teostamiseks sõltumatuid eksperte ning tehakse koostööd teiste Eesti ja välismaiste järelevalveorganitega.

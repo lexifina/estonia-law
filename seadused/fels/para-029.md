@@ -10,13 +10,13 @@
 
 - 4) krediidiasutuse kriitiliste funktsioonide, põhiäriliinide ja vara väärtuse määramise ning turustatavuse protsessi üksikasjalik kirjeldus;
 
-- 5) kriitiliste funktsioonide ja põhiäriliinide õiguslikult ja majanduslikult teistest funktsioonidest eraldamise võimaluste kohta, et tagada krediidiasutuse maksejõuetuse korral tema tegevuse jätkumine;
+- 5) kriitiliste funktsioonide ja põhiäriliinide õiguslikult ja majanduslikult teistest funktsioonidest eraldamise võimaluste kohta, et tagada krediidiasutuse maksejõuetuse korral tema tegevuse jätkumine ja digitaalne tegevuskerksus;
 
 - 6) kava iga olulise aspekti elluviimise prognoositav ajakava;
 
 - 7) ülevaade konsolideerimisgruppi kuuluvate isikute vastastikusest sõltuvusest;
 
-- 8) krediidiasutuse jätkusuutlikkuse tagamiseks vajalike oluliste toimingute ja süsteemide kirjeldus;
+- 8) krediidiasutuse jätkusuutlikkuse tagamiseks vajalike oluliste toimingute ja süsteemide kirjeldus, sealhulgas küberturvalisuse seaduse § 2 punktis 1 sätestatud võrgu- ja infosüsteemide kirjeldus;
 
 - 9) kriisilahendamise rahastamise võimaluste selgitus, arvestades käesoleva paragrahvi lõikes 3 sätestatut;
 

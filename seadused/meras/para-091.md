@@ -1,6 +1,6 @@
-# § 91. Finantsinspektsiooni ülesanded
+# § 91. Finantsinspektsiooni ülesanded, õigused ja rakendatavad meetmed
 
-Järelevalve teostamiseks Finantsinspektsioon:
+(1) Järelevalve teostamiseks Finantsinspektsioon:
 
 - 1) otsustab käesolevas seaduses sätestatud lubade andmise, muutmise ja kehtetuks tunnistamise;
 
@@ -13,3 +13,5 @@ Järelevalve teostamiseks Finantsinspektsioon:
 - 5) teeb vastavalt vajadusele täitmiseks kohustuslikke ettekirjutusi ja annab korraldusi;
 
 - 6) täidab muid käesolevast seadusest ja selle alusel antud õigusaktidest tulenevaid ülesandeid.
+
+(2) Finantsinspektsioonil on Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 nõuete kohase täitmise üle järelevalve teostamisel kõik nimetatud määruses, käesolevas seaduses ja Finantsinspektsiooni seaduses sätestatud õigused. Finantsinspektsioon avalikustab nimetatud määruses sätestatud kohustuse rikkumise kohta tehtud otsuse oma veebilehel määruse artiklis 54 sätestatu kohaselt.

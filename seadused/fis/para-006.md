@@ -28,6 +28,8 @@
 
 - 7⁴) oma pädevuse piires ja kehtiva Finantsinspektsiooni strateegia alusel soodustada finantstehnoloogia arengut;
 
+- 7⁵) täita Euroopa Parlamendi ja nõukogu määrusest (EL) 2022/2554, mis käsitleb finantssektori digitaalset tegevuskerksust ning millega muudetakse määrusi (EÜ) nr 1060/2009, (EL) nr 648/2012, (EL) nr 600/2014, (EL) nr 909/2014 ja (EL) 2016/1011 (ELT L 333, 27.12.2022, lk 1–79), tulenevaid ülesandeid ja teha küberturvalisuse valdkonnas koostööd Eesti ja teiste liikmesriikide küberturvalisuse pädevate asutustega;
+
 - 8) täita muid seadusest tulenevaid ülesandeid, mis on vajalikud finantsjärelevalve eesmärgi saavutamiseks.
 
 (1¹) Inspektsioon analüüsib ja jälgib finantskriisi lahendamise funktsiooni täitmiseks pidevalt finantsseisundi taastamise kava ning finantskriisi ennetamise ja lahendamise seaduses ning selle alusel antud õigusaktides sätestatud muude kohustuste järgimist subjektide poolt.

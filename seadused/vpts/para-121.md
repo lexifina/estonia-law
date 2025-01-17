@@ -4,6 +4,6 @@
 
 (2) Tegevusloa taotlemiseks esitavad asutatava või tegutseva äriühingu (edaspidi käesolevas peatükis taotleja) juhatuse liikmed kirjaliku avalduse ning käesoleva seaduse § 54 lõike 1 punktides 1–10, 12 ja 15 nimetatud andmed ja dokumendid ning käesoleva seaduse §-s 127 nimetatud reglemendi projekti ja taotleja äriplaani järgmise kolme aasta kohta (edaspidi käesolevas peatükis taotlus).
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud äriplaan peab sisaldama turu kauplemis-, arveldus-, teabe- ja muude süsteemide toimimise täpset kirjeldust, samuti taotleja organisatsioonilise ülesehituse, tegevuskohtade, rakendatavate infotehnoloogiliste ja muude tehniliste vahendite ning majandusnäitajate kirjeldust.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud äriplaan peab sisaldama turu kauplemis-, arveldus-, teabe- ja muude süsteemide toimimise täpset kirjeldust, samuti taotleja organisatsioonilise ülesehituse, tegevuskohtade, rakendatavate info- ja kommunikatsioonitehnoloogia ja muude tehniliste vahendite ning majandusnäitajate kirjeldust.
 
 (4) Valdkonna eest vastutav minister võib kehtestada oma määrusega täpsemad nõuded käesoleva paragrahvi lõikes 2 nimetatud äriplaanile.

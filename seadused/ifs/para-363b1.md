@@ -13,3 +13,5 @@
 - 5) riskimaandamise meetmete kasutamine.
 
 (2) Investeeringute tegemisega seotud riskide jälgimine ja mõõtmine peab hõlmama ka võimalikke tööandja pensionifondi vara investeerimisega kaasnevaid keskkonna-, sotsiaalseid ja juhtimisriske.
+
+(3) Tööandja pensionifondi valitseja suhtes ei kohaldata käesoleva seaduse § 345 lõikes 1¹ ja §-s 345¹ sätestatut, kui fondi kuulub vähem kui 15 osakuomanikku.

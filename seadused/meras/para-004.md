@@ -18,7 +18,7 @@
 
 - 8) maksetehingud, mis on seotud väärtpaberite haldamise või hoidmisega, sealhulgas nendelt saadavate dividendide või muude tulude jaotamise või väärtpaberite lunastamise, tagasiostmise või müügiga, mida teostavad käesoleva lõike punktis 7 nimetatud isikud või investeerimisühingud, krediidiasutused, fondivalitsejad või muud isikud, kellel on õigus osutada investeerimisteenuseid või väärtpaberite hoidmise teenust;
 
-- 9) makseteenuste osutamise tehnilised tugiteenused, sealhulgas andmetöötluse ja andmete säilitamisega ning usalduse ja eraelu puutumatuse kaitsega seotud teenused, andmete ja olemi autentimisega, sidevõrgu- ja infotehnoloogiliste teenuste osutamisega, makseteenustes kasutatavate terminalide ja seadmete kasutamiseks andmise ja nende hooldusega seotud teenused, mille käigus ülekantav raha ei kuulu selliste teenuste pakkujatele;
+- 9) makseteenuste osutamise tehnilised tugiteenused, sealhulgas andmetöötluse ja andmete säilitamisega ning usalduse ja eraelu puutumatuse kaitsega seotud teenused, andmete ja olemi autentimisega, info- ja kommunikatsioonitehnoloogia teenuste ning sidevõrguteenuste osutamisega, makseteenustes kasutatavate terminalide ja seadmete kasutamiseks andmise ja nende hooldusega seotud teenused, mille käigus ülekantav raha ei kuulu selliste teenuste pakkujatele;
 
 - 10) teenused, mis põhinevad üksnes piiratud viisil kasutataval makseinstrumendil ja mille puhul on täidetud vähemalt üks käesoleva paragrahvi lõikes 3 sätestatud tingimus;
 

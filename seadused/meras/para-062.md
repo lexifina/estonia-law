@@ -2,7 +2,7 @@
 
 (1) Makseasutusel ja e-raha asutusel on oma kohustuste paremaks täitmiseks õigus makseteenuse ja e-raha teenuse osutamisega seotud tegevusi või tööülesandeid edasi anda kolmandale isikule (edaspidi käesolevas paragrahvis edasiandmine). Nimetatud juhul peavad makseasutus ja e-raha asutus sellest eelnevalt teavitama Finantsinspektsiooni.
 
-(2) Olulisi tööülesandeid, tegevusi ja infosüsteeme ei või edasi anda sellisel viisil, mis võib kahjustada või vähendada makseasutuse või e-raha asutuse suutlikkust teostada efektiivset sisekontrolli või makseasutuse või e-raha asutuse üle vajalikul tasemel järelevalve teostamist.
+(2) Olulisi tööülesandeid, tegevusi ning info- ja kommunikatsioonitehnoloogia süsteeme ei või edasi anda sellisel viisil, mis võib kahjustada või vähendada makseasutuse või e-raha asutuse suutlikkust teostada efektiivset sisekontrolli või makseasutuse või e-raha asutuse üle vajalikul tasemel järelevalve teostamist.
 
 (3) Oluline tööülesanne või tegevus on selline tegevus, mille puudulik täitmine või täitmata jätmine kahjustaks oluliselt makseasutuse või e-raha asutuse vastavust käesoleva seaduse nõuetele või selle alusel antud õigusaktide nõuetele või tegevusloa saamise tingimustele ja sellega kaasnevatele kohustustele või kahjustaks oluliselt makseasutuse või e-raha asutuse finantstulemust, usaldusväärsust või osutatavate teenuste usaldusväärsust või nende osutamise järjepidevust.
 

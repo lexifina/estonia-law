@@ -16,17 +16,17 @@
 
 - 5) andmekogude pidamise ja andmete käitlemise kord;
 
-- 6) sisemised protseduurireeglid, millega määratakse kasutatavate infotehnoloogiaalaste ning klientide vara hoidmise süsteemide turvalisus ning nende regulaarne kontrollimine;
+- 6) sisemised protseduurireeglid, millega määratakse kasutatavate info- ja kommunikatsioonitehnoloogia ning klientide vara hoidmise süsteemide turvalisus ning nende regulaarne kontrollimine;
 
 - 7) sisekontrolli süsteemi toimimise kord;
 
 - 8) sisemised protseduurireeglid rahvusvahelise sanktsiooni seaduse alusel kehtestatud rahvusvaheliste sanktsioonide rakendamiseks ning rahapesu ja terrorismi rahastamise tõkestamise seaduse rakendamiseks ning nende täitmise kontrollimise sisekontrollieeskirjad;
 
-- 9) turvalisusega seotud kliendikaebuste ja turvaintsidentide väljaselgitamise ja lahendamise ning nende suhtes meetmete rakendamise kord, sealhulgas intsidentidest teatamise kord vastavalt käesoleva seaduse §-le 63⁶, ning oluliste operatsiooni- ja turvaintsidentide avastamise ja klassifitseerimise menetlus;
+- 9) turvalisusega seotud kliendikaebuste ja turvaintsidentide väljaselgitamise ja lahendamise ning nende suhtes meetmete rakendamise kord, sealhulgas intsidentidest teatamise kord kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 III peatükis sätestatud tõsisest info- ja kommunikatsioonitehnoloogiaga seotud intsidendist ning osutatava makseteenusega seotud olulisest operatsiooni- või turvaintsidendist teavitamise nõuetega;
 
 - 10) tundlikele makseandmetele juurdepääsu registreerimise, seire, jälgimise ja piiramise kord;
 
-- 11) talitluspidevuse tagamise kord, sealhulgas oluliste toimingute loetelu, tõhusad hädaolukorra lahendamise plaanid ning nende plaanide asjakohasuse ja tõhususe regulaarse katsetamise ja läbivaatamise menetlus;
+- 11) talitluspidevuse tagamise kord, sealhulgas oluliste toimingute loetelu, tõhusad info- ja kommunikatsioonitehnoloogia talitluspidevuse põhimõtted ja plaanid ning info- ja kommunikatsioonitehnoloogia reageerimis- ja taasteplaanid ning nende plaanide asjakohasuse ja tõhususe regulaarse testimise ning läbivaatamise menetlus kooskõlas Euroopa Parlamendi ja nõukogu määruses (EL) 2022/2554 sätestatuga;
 
 - 12) tulemuslikkuse, tehingute ja pettuse kohta statistiliste andmete kogumise kord;
 

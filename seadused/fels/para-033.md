@@ -16,7 +16,9 @@
 
 - 3) kehtivate kokkulepete olemasolu krediidiasutuse või konsolideerimisgrupi oluliste töötajatega kindlustamiseks, infrastruktuuri toimimiseks, rahastuse ja likviidsuse tagamiseks ning kapitaliga varustamiseks, et toetada põhiäriliine ja kriitilisi funktsioone ning säilitada nende toimimine;
 
-- 4) krediidiasutuse teenuslepingute täielikult täitmisele pööratavus krediidiasutuse kriisilahendusmenetluse korral;
+- 4) krediidiasutuse teenuslepingute, sealhulgas info- ja kommunikatsioonitehnoloogia teenuse osutamisega seotud lepingute püsivus ja täielikult täitmisele pööratavus krediidiasutuse kriisilahendusmenetluse korral;
+
+- 4¹) kriitilisi funktsioone ja põhiäriliine toetavate võrgu- ja infosüsteemide digitaalne tegevuskerksus, võttes arvesse Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2554 artiklis 19 sätestatud teavitusi tõsistest info- ja kommunikatsioonitehnoloogiaga seotud intsidentidest, kui see on asjakohane, ja määruse IV peatüki kohase digitaalse tegevuskerksuse testimise tulemusi;
 
 - 5) krediidiasutuse juhtimisstruktuuri asjakohasus krediidiasutuse teenuslepingutega seonduvate sise-eeskirjade järgimise haldamiseks ja tagamiseks;
 
