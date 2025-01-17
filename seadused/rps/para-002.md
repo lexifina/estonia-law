@@ -10,4 +10,4 @@
 
 (5) Riigiraamatupidamiskohustuslase suhtes kohaldatakse käesolevas seaduses raamatupidamiskohustuslase kohta sätestatut, kui seaduses ei ole sätestatud teisiti.
 
-(6) Kui äriühing lakkab täitmast käesoleva seaduse § 3 punktides 14–20 nimetatud teatavale äriühingurühmale seatud kriteeriume, lõpeb käesolevas seaduses selle äriühingu majandusaasta aruande koostamist käsitlevate erisätete kohaldamine üksnes juhul, kui äriühing ei täida nimetatud kriteeriume kahel järjestikusel bilansipäeval.
+(6) Kui raamatupidamiskohustuslane lakkab täitmast käesoleva seaduse § 3 punktides 14–20 nimetatud kriteeriume, lõpeb tema majandusaasta aruande koostamist käsitlevate käesoleva seaduse erisätete kohaldamine üksnes juhul, kui ta ei täida nimetatud kriteeriume kahel järjestikusel aruandekuupäeval. Äriühingust raamatupidamiskohustuslane, kelle peamiseks tuluallikaks on kaupade ja teenuste müük, võib käesoleva seaduse § 3 punktides 14–17 sätestatud kriteeriumidele vastavuse hindamisel lähtuda aruandeaasta tulu asemel müügitulust.

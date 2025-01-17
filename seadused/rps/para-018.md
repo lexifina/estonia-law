@@ -8,9 +8,9 @@
 
 Raamatupidamiskohustuslane, kes lähtub käesoleva seaduse § 14¹ lõike 2 alusel kehtestatud aruandevormidest, võib esitada käesoleva seaduse lisas 1 esitatud bilansiskeemi kirjeid kasvavas likviidsuse järjekorras.
 
-(3¹) Lühendatud raamatupidamise aastaaruandes peab mikroettevõtja esitama bilansis vähemalt käesoleva seaduse lisas 1 esitatud bilansiskeemi tärniga tähistatud kirjed.
+(3¹) [Kehtetu]
 
-(3²) Lühendatud raamatupidamise aastaaruandes võib väikeettevõtja esitada käesoleva seaduse lisas 1 esitatud bilansiskeemi kirjete ja lisas 2 esitatud kasumiaruande skeemis toodud araabia numbritega tähistatud kirjete alaliigendused bilansi ja kasumiaruande asemel raamatupidamise aastaaruande lisades.
+(3²) Lühendatud raamatupidamise aastaaruandes võivad mikro- ja väikeettevõtja esitada käesoleva seaduse lisas 1 esitatud bilansiskeemi kirjete alaliigendused bilansi asemel raamatupidamise aastaaruande lisades.
 
 (3³) Suurettevõtja ja keskmise suurusega ettevõtja, kes lähtub käesoleva seaduse § 14¹ lõike 2 alusel kehtestatud aruandevormidest, peab esitama käesoleva seaduse lisas 1 esitatud bilansiskeemi kirjete ja lisas 2 esitatud kasumiaruande skeemis toodud araabia numbritega tähistatud kirjete alaliigendused bilansi ja kasumiaruande asemel raamatupidamise aastaaruande lisades.
 

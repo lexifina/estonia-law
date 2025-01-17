@@ -2,7 +2,7 @@
 
 (1) Konsolideerimisgrupi tegevusaruandes antakse ülevaade konsolideerimisgrupi tegevusest ja asjaoludest, millel on määrav tähtsus konsolideeriva üksuse ja konsolideerimisgrupi finantsseisundi ja tegevuse hindamisel, olulistest sündmustest majandusaastal ning eeldatavatest arengusuundadest.
 
-(2) Lisaks käesoleva seaduse § 24 lõigetes 1−4 nimetatule näidatakse konsolideerimisgrupi tegevusaruandes ära:
+(2) Lisaks käesoleva seaduse § 24 lõigetes 1 ja 7–9 nimetatule näidatakse konsolideerimisgrupi tegevusaruandes ära:
 
 - 1) konsolideerimisgrupi struktuur ning konsolideeriva üksuse otsene ja kaudne osalus konsolideeritavates üksustes. Kui konsolideeriv üksus otseselt või kaudselt ei oma häälteenamust konsolideeritavas üksuses, näidatakse ära valitseva mõju alus;
 
@@ -28,8 +28,16 @@
 
 - 2) aktsiate või osade eest makstud tasu suurus ning nende omandamise või tagatiseks võtmise põhjus.
 
-(4) Suure konsolideerimisgrupi konsolideeriv üksus, kes on audiitortegevuse seaduse §-s 13 nimetatud avaliku huvi üksus ja kelle töötajate arv bilansipäeva seisuga on suurem kui 500, esitab konsolideerimisgrupi tegevusega kaasnevate keskkonna- ja sotsiaalsete mõjude, inimressursi juhtimise, inimõiguste järgimise ning korruptsioonivastase võitlusega seotud küsimuste kohta informatsiooni käesoleva seaduse § 24 lõigetes 6−8 sätestatu kohaselt konsolideerimisgrupi tegevusaruandes.
+(4) Suure konsolideerimisgrupi konsolideeriv üksus esitab tegevusaruande eraldi alajaotisena konsolideeritud kestlikkusaruande, mis annab ülevaate konsolideerimisgrupi tegevusega kaasnevatest mõjudest keskkonna-, sotsiaal- ja ühingujuhtimise valdkonnas. Konsolideeritud kestlikkusaruande esitamise kohustust kohaldatakse äriühingust konsolideerivale üksusele, arvestamata käesoleva seaduse §-s 29 sätestatut. Konsolideeritud kestlikkusaruanne koostatakse vastavalt Euroopa kestlikkusaruandluse standardile.
 
-(5) Käesoleva seaduse § 29 lõike 5 või 6 kohaselt konsolideerimisgrupi aruande koostamisest vabastatud konsolideeriva üksuse ja tema konsolideeritava üksuse kohta tuleb käesoleva paragrahvi lõikes 4 sätestatud informatsioon esitada konsolideerimisgrupi majandusaasta aruannet koostava konsolideeriva üksuse konsolideeritud tegevusaruandes.
+(5) [Kehtetu]
 
-(6) Konsolideeriv ja konsolideeritav üksus ei ole kohustatud oma tegevusaruandes esitama käesoleva seaduse § 24 lõigetes 6−8 nimetatud informatsiooni, kui see kajastatakse käesoleva paragrahvi lõigete 4 ja 5 kohaselt konsolideeriva üksuse koostatavas konsolideeritud tegevusaruandes.
+(6) [Kehtetu]
+
+(7) Kolmandas riigis asutatud konsolideerimisgrupi tütarettevõtja ja filiaal avaldavad esmase emaettevõtja kestlikkusaruande, mis on koostatud vastavalt käesoleva seaduse § 3 punktides 9¹–9³ nimetatud standarditele. Käesolevas lõikes sätestatud kohustust ei kohaldata mikroettevõtjale.
+
+(8) Kui kolmandas riigis asutatud emaettevõtja ei esita tütarettevõtjale või filiaalile tema nõudmisel kestlikkusaruande koostamiseks vajalikku teavet, koostab ja avaldab tütarettevõtja või filiaal kestlikkusaruande, mis sisaldab kogu tema valduses olevat, saadud või omandatud teavet, ning teeb kestlikkusaruandes sellekohase märke. Kui kolmandas riigis asutatud emaettevõtja ei esita tütarettevõtjale või filiaalile kestlikkusaruande audiitorkontrolli arvamust, teeb tütarettevõtja või filiaal kestlikkusaruandes sellekohase märke.
+
+(9) Käesoleva paragrahvi lõigetes 7 ja 8 nimetatud kohustus on äriühingust suurettevõtjal, avaliku huvi üksusel audiitortegevuse seaduse § 13 lõike 1 punkti 1 tähenduses ja filiaalil juhul, kui konsolideerimisgrupi müügitulu lepinguriikides kahel viimasel järjestikusel majandusaastal on olnud üle 150 000 000 euro.
+
+(10) Käesoleva paragrahvi lõigetes 7 ja 8 nimetatud kohustust kohaldatakse filiaalile üksnes juhul, kui tema eelmise majandusaasta müügitulu oli üle 40 000 000 euro ja kui konsolideerimisgrupis ei ole muud tütarettevõtjat, kellele see kohustus kohaldub.

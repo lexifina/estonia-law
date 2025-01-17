@@ -18,7 +18,13 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 8) rahvusvaheliselt tunnustatud arvestuse ja aruandluse põhimõtted – Euroopa Liidu direktiivid, mis reguleerivad raamatupidamist, ja üldtunnustatud finantsaruandluse standardid;
 
-- 9) üldtunnustatud finantsaruandluse standardid – Rahvusvahelise Arvestusstandardite Nõukogu (IASB – ingl International Accounting Standards Board) kinnitatud rahvusvahelised finantsaruandluse standardid (IFRS – ingl International Financial Reporting Standards), väikese ja keskmise suurusega ettevõtete rahvusvaheline finantsaruandlusstandard (IFRS for SMEs – ingl International Financial Reporting Standard for Small and Medium-sized Entities), Rahvusvahelise Arvestusekspertide Föderatsiooni (IFAC – ingl International Federation of Accountants) Rahvusvahelise Avaliku Sektori Arvestusstandardi Nõukogu (International Public Sector Accounting Standards Board (IPSASB)) kinnitatud rahvusvahelised avaliku sektori finantsarvestuse standardid (IPSAS – ingl International Public Sector Accounting Standards) ja muud analoogsed standardid;
+- 9) üldtunnustatud finantsaruandluse standardid – Rahvusvahelise Arvestusstandardite Nõukogu (IASB – ingl International Accounting Standards Board) kinnitatud rahvusvahelised finantsaruandluse standardid (IFRS – ingl International Financial Reporting Standards), väikese ja keskmise suurusega ettevõtja (edaspidi VKE) rahvusvaheline finantsaruandlusstandard (IFRS for SMEs – ingl International Financial Reporting Standard for Small and Medium-sized Entities), Rahvusvahelise Arvestusekspertide Föderatsiooni (IFAC – ingl International Federation of Accountants) Rahvusvahelise Avaliku Sektori Arvestusstandardi Nõukogu (International Public Sector Accounting Standards Board (IPSASB)) kinnitatud rahvusvahelised avaliku sektori finantsarvestuse standardid (IPSAS – ingl International Public Sector Accounting Standards) ja muud analoogsed standardid;
+
+- 9¹) Euroopa kestlikkusaruandluse standard – Euroopa Liidu kestlikkusaruandluse standardid (ESRS – ingl European Sustainability Reporting Standards), mis on kehtestatud Euroopa Parlamendi ja nõukogu direktiivi 2013/34/EL teatavat liiki ettevõtjate aruandeaasta finantsaruannete, konsolideeritud finantsaruannete ja nendega seotud aruannete kohta ja millega muudetakse Euroopa Parlamendi ja nõukogu direktiivi 2006/43/EÜ ning tunnistatakse kehtetuks nõukogu direktiivid 78/660/EMÜ ja 83/349/EMÜ (ELT L 182, 29.06.2013, lk 19–76) artikli 29b lõike 1 alusel;
+
+- 9²) Euroopa VKE kestlikkusaruandluse standard – Euroopa Liidu kestlikkusaruandluse standardid VKE jaoks (ESRS for SME – ingl European Sustainability Reporting Standards for small and medium-sized undertakings), mis on kehtestatud Euroopa Parlamendi ja nõukogu direktiivi 2013/34/EL artikli 29c lõike 1 alusel;
+
+- 9³) üldtunnustatud kestlikkusaruandluse standardid – Rahvusvaheliste Kestlikkusstandardite Nõukogu (ISSB – ingl International Sustainability Standards Board) kinnitatud rahvusvahelised kestlikkusaruandluse standardid (IFRS S – ingl IFRS Sustainability Disclosure Standards), Globaalse Aruandlusalgatuse (GRI – ingl Global Reporting Initiative) kinnitatud kestlikkusaruandluse standardid ja muud analoogsed kestlikkusaruandluse standardid, arvestades Euroopa Liidu kestlikkusaruandluse standardite samaväärsust käsitleva rakendusakti nõudeid;
 
 - 10) [Kehtetu]
 
@@ -28,16 +34,16 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 13) majandusaasta aruande taksonoomia – majandusaasta aruande standardiseeritud elementide ja sidusbaaside kogum;
 
-- 14) mikroettevõtja – osaühing, kelle näitajad vastavad aruandeaasta bilansipäeval kõikidele järgmistele tingimustele: varad kokku kuni 175 000 eurot, kohustised ei ole suuremad kui omakapital, üks osanik, kes on ka juhatuse liige, ja kelle müügitulu on aruandeaastal kuni 50 000 eurot;
+- 14) mikroettevõtja – raamatupidamiskohustuslane, kelle aruandekuupäeva näitajatest kaks ei ületa järgmisi näitajaid: varad kokku 450 000 eurot, aruandeaasta tulu 900 000 eurot ja keskmine töötajate arv aruandeaasta jooksul 10 inimest;
 
-- 15) väikeettevõtja – Eestis registreeritud äriühing, kes ei ole mikroettevõtja ja kelle näitajatest võib aruandeaasta bilansipäeval vaid üks ületada järgmisi tingimusi: varad kokku 4 000 000 eurot, müügitulu 8 000 000 eurot ja keskmine töötajate arv aruandeaasta jooksul 50 inimest;
+- 15) väikeettevõtja – raamatupidamiskohustuslane, kes ei ole mikroettevõtja ja kelle aruandekuupäeva näitajatest kaks ei ületa järgmisi näitajaid: varad kokku 7 500 000 eurot, aruandeaasta tulu 15 000 000 eurot ja keskmine töötajate arv aruandeaasta jooksul 50 inimest;
 
-- 16) keskmise suurusega ettevõtja – Eestis registreeritud äriühing, kes ei ole mikroettevõtja ega väikeettevõtja ja kelle näitajatest võib aruandeaasta bilansipäeval vaid üks ületada järgmisi tingimusi: varad kokku 20 000 000 eurot, müügitulu 40 000 000 eurot ja keskmine töötajate arv aruandeaasta jooksul 250 inimest;
+- 16) keskmise suurusega ettevõtja – raamatupidamiskohustuslane, kes ei ole mikroettevõtja ega väikeettevõtja ja kelle aruandekuupäeva näitajatest kaks ei ületa järgmisi näitajaid: varad kokku 25 000 000 eurot, tulu 50 000 000 eurot ja keskmine töötajate arv aruandeaasta jooksul 250 inimest;
 
-- 17) suurettevõtja – Eestis registreeritud äriühing, kelle näitajatest aruandeaasta bilansipäeval vähemalt kaks ületavad järgmisi tingimusi: varad kokku 20 000 000 eurot, müügitulu 40 000 000 eurot ja keskmine töötajate arv aruandeaasta jooksul 250 inimest;
+- 17) suurettevõtja – raamatupidamiskohustuslane, kes ei ole mikroettevõtja, väikeettevõtja ega keskmise suurusega ettevõtja;
 
-- 18) väike konsolideerimisgrupp – konsolideerimisgrupp, kelle aruandeaasta bilansipäeva konsolideeritud näitajatest rohkem kui üks ei ületa käesoleva paragrahvi punktis 15 nimetatud tingimusi;
+- 18) väike konsolideerimisgrupp – konsolideerimisgrupp, kelle aruandeaasta aruandekuupäeva konsolideeritud näitajatest rohkem kui üks ei ületa käesoleva paragrahvi punktis 15 nimetatud tingimusi;
 
-- 19) keskmise suurusega konsolideerimisgrupp – konsolideerimisgrupp, kes ei ole väike konsolideerimisgrupp ja kelle aruandeaasta bilansipäeva konsolideeritud näitajatest rohkem kui üks ei ületa käesoleva paragrahvi punktis 16 nimetatud tingimusi;
+- 19) keskmise suurusega konsolideerimisgrupp – konsolideerimisgrupp, kes ei ole väike konsolideerimisgrupp ja kelle aruandeaasta aruandekuupäeva konsolideeritud näitajatest rohkem kui üks ei ületa käesoleva paragrahvi punktis 16 nimetatud tingimusi;
 
-- 20) suur konsolideerimisgrupp – konsolideerimisgrupp, kelle aruandeaasta bilansipäeva konsolideeritud näitajatest vähemalt kaks ületavad käesoleva paragrahvi punktis 17 toodud tingimusi.
+- 20) suur konsolideerimisgrupp – konsolideerimisgrupp, kes ei ole väike ega keskmise suurusega konsolideerimisgrupp.

@@ -14,4 +14,4 @@
 
 (4) Raamatupidamise aastaaruande koostamisel kasutatavate arvestuspõhimõtete ja avalikustatava informatsiooni valikul lähtutakse käesoleva seaduse §-des 16 ja 17 sätestatud nõuetest.
 
-(5) Raamatupidamise aastaaruanne koostatakse eesti keeles ja Eestis ametlikult kehtiva vääringu järgi, märkides arvnäitajate puhul kasutatud täpsusastme (näiteks tuhandetes vääringuühikutes).
+(5) Raamatupidamise aastaaruanne koostatakse Eestis ametlikult kehtiva vääringu järgi, märkides arvnäitajate puhul kasutatud täpsusastme (näiteks tuhandetes vääringuühikutes).
