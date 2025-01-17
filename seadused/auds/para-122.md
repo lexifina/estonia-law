@@ -1,6 +1,6 @@
 # § 122. Järelevalveks vajalik info ja dokumendid
 
-(1) Järelevalvenõukogu liikmel ja käesoleva seaduse § 138 lõikes 1 nimetatud töörühma liikmel on õigus kontrollida Audiitorkogu liikme ja kolmanda riigi registreeritud vandeaudiitori kutsetegevusega seotud üksikasju, saada Audiitorkogu liikmelt ja kolmanda riigi registreeritud vandeaudiitorilt järelevalveks vajalikku informatsiooni, tutvuda Audiitorkogu liikme ja kolmanda riigi registreeritud vandeaudiitori kutsetegevusega seotud dokumentidega mis tahes teabekandjal ning saada nendest koopiaid, ärakirju ja väljavõtteid.
+(1) Järelevalvenõukogu liikmel ja käesoleva seaduse § 138 lõikes 1 nimetatud töörühma liikmel on õigus kontrollida Audiitorkogu liikme ja kolmanda riigi registreeritud vandeaudiitori kutsetegevusega seotud üksikasju, saada Audiitorkogu liikmelt, kolmanda riigi pädevalt asutuselt ja kolmanda riigi registreeritud vandeaudiitorilt järelevalveks vajalikku informatsiooni, tutvuda Audiitorkogu liikme ja kolmanda riigi registreeritud vandeaudiitori kutsetegevusega seotud dokumentidega mis tahes teabekandjal ning saada nendest koopiaid, ärakirju ja väljavõtteid.
 
 (2) Audiitorkogu juhatusele teatavaks saanud teabe Audiitorkogu liikme või kolmanda riigi registreeritud vandeaudiitori poolt käesoleva seaduse rikkumise kohta peab Audiitorkogu juhatus edastama järelevalvenõukogule.
 

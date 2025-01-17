@@ -4,6 +4,8 @@
 
 - 1) raamatupidamise eriosa;
 
+- 1¹) kestlikkusarvestuse eriosa;
+
 - 2) vandeaudiitori eriosa;
 
 - 3) avaliku õiguse eriosa;

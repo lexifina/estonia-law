@@ -8,6 +8,8 @@
 
 (1³) Avaliku huvi üksuse raamatupidamise aastaaruande kohustusliku auditi tegemiseks võib lepinguid sõlmida või sõlmitud lepinguid pikendada järjest kuni kümneks aastaks. Järgides Euroopa Parlamendi ja nõukogu määruse (EL) nr 537/2014, mis käsitleb avaliku huvi üksuste kohustusliku auditi erinõudeid ning millega tunnistatakse kehtetuks komisjoni otsus 2005/909/EÜ (ELT L 158/77, 27.05.2014, lk 77–112), artikli 17 lõike 4 punktis a ja lõikes 5 sätestatud tingimusi, võib lepinguid sõlmida või sõlmitud lepinguid pikendada kokku kuni 20 järjestikuseks aastaks.
 
+(1⁴) Raamatupidamise aastaaruande ja kestlikkusaruande audiitorkontrolli tegemiseks võib kliendilepingu sõlmida erinevate audiitorühingutega.
+
 (2) Kliendilepingus lepitakse kokku vähemalt:
 
 - 1) audiitorteenuses ja selle objektis;
@@ -16,7 +18,7 @@
 
 - 3) vandeaudiitori aruande või tema kutsetegevuse muu aruande allkirjastajas;
 
-- 4) konsolideerimisgrupi olemasolul konsolideerimisgrupi audiitorettevõtjas ja raamatupidamise aastaaruande audiitorkontrolli kohustusega konsolideeritava üksuse vandeaudiitori aruande allkirjastajas;
+- 4) konsolideerimisgrupi olemasolul konsolideerimisgrupi audiitorettevõtjas ja audiitorkontrolli kohustusega konsolideeritava üksuse olemasolul konsolideeritava üksuse vandeaudiitori aruande allkirjastajas;
 
 - 5) audiitorteenuse osutamise tasu (edaspidi kliendilepingu tasu) suuruses ja tasumise korras.
 
@@ -24,6 +26,6 @@
 
 (4) Audiitorettevõtja on kohustatud registri infosüsteemi vahendusel teavitama järelevalvenõukogu kindlustandva audiitorteenuse osutamiseks esimese kliendilepingu sõlmimisest avaliku huvi üksusega ja viimase sellise kliendilepingu lõppemisest viie tööpäeva jooksul lepingu sõlmimisest või lõppemisest arvates.
 
-(5) Konsolideerimisgrupi raamatupidamise aastaaruande auditi või ülevaatuse audiitorteenuse osutaja on konsolideerimisgrupi audiitorettevõtja.
+(5) Konsolideerimisgrupi raamatupidamise aastaaruannet kontrollib konsolideerimisgrupi raamatupidamise aastaaruande audiitorettevõtja. Konsolideerimisgrupi kestlikkusaruannet kontrollib konsolideerimisgrupi kestlikkusaruande audiitorettevõtja.
 
 (6) Käesoleva paragrahvi lõigetes 1–5 sätestatut ei kohaldata vandeaudiitorist avalikule teenistujale avalikus teenistuses.

@@ -18,6 +18,8 @@
 
 - 6) kliendi emaettevõttele audiitorteenuse osutajale;
 
+- 6¹) kliendi sama majandusaasta aruande osaks oleva eraldi aruande audiitorkontrolli tegevale vandeaudiitorile;
+
 - 7) vandeaudiitorite võrgustikku kuulumisel sisemise kvaliteedikontrolli läbiviijaile;
 
 - 8) rahapesu ja terrorismi rahastamise tõkestamise seaduse § 16 lõike 2 või § 51 lõike 2 punkti 4 alusel;

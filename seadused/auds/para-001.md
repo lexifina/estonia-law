@@ -4,7 +4,7 @@ Käesoleva seadusega sätestatakse:
 
 - 1) majandusarvestusala (edaspidi arvestusala) audiitortegevuse õiguslikud alused;
 
-- 2) vandeaudiitorile ja vandeaudiitorite ühingule esitatavad nõuded;
+- 2) vandeaudiitorile ja audiitorettevõtjale esitatavad nõuded;
 
 - 3) vandeaudiitori ja vandeaudiitorite ühingu tegevuse õiguslikud alused ja vastutus;
 
@@ -16,6 +16,6 @@ Käesoleva seadusega sätestatakse:
 
 - 7) Audiitorkogu õiguslik seisund, pädevus ja vastutus, samuti tegevuse ja töökorralduse ning rahastamise alused;
 
-- 8) siseaudiitorite, vandeaudiitorite, vandeaudiitorite ühingute ja Audiitorkogu üle järelevalve teostamise alused;
+- 8) siseaudiitorite, vandeaudiitorite, audiitorettevõtjate ja Audiitorkogu üle järelevalve teostamise alused;
 
 - 9) audiitortegevuse registri (edaspidi register) tegevuse alused.

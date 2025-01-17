@@ -1,3 +1,5 @@
 # § 95². Audiitorettevõtja nimetamise õigust piirava kokkuleppe tühisus
 
-Kokkulepe, mis piirab audiitorettevõtja nimetamiseks õigustatud isikute valikuvabadust raamatupidamise aastaaruande auditit või ülevaatust tegeva audiitorettevõtja nimetamisel mõne audiitorettevõtja või audiitorettevõtjate kategooriaga, on tühine.
+(1) Kokkulepe, mis piirab audiitorettevõtja nimetamiseks õigustatud isikute valikuvabadust raamatupidamise aastaaruande auditit või ülevaatust või kestlikkusaruande audiitorkontrolli tegeva audiitorettevõtja nimetamisel mõne audiitorettevõtja või audiitorettevõtjate kategooriaga, on tühine.
+
+(2) Raamatupidamise seaduse tähenduses kestlikkusaruande audiitorkontrolli kohustusega suurettevõtja aktsionäril või osanikul, kellele kuulub rohkem kui viis protsenti hääleõigustest või suurettevõtte kapitalist, või aktsionäridel või osanikel, kellele ühiselt kuulub rohkem kui viis protsenti hääleõigustest või suurettevõtte kapitalist, on õigus teha üldkoosolekule ettepanek, et kestlikkusaruande audiitorkontrolli teeb ja vandeaudiitori aruande esitab üldkoosolekule kestlikkusvandeaudiitor, kes ei kuulu auditit või ülevaatust tegeva audiitorettevõtjaga samasse audiitorettevõtjasse või võrgustikku. Käesoleva lõike esimeses lauses sätestatud õigust ei ole käesoleva seaduse § 13 lõike 1 punktis 1 nimetatud avaliku huvi üksuse aktsionäril ega osanikul.

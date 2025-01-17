@@ -1,6 +1,6 @@
 # § 36. Siseaudiitori kutse ja kutsetaseme andmine ning tunnustamine
 
-(1) Kutseeksami sooritanud siseaudiitori kutse või avaliku sektori üksuse või ühingu siseaudiitori kutsetaseme taotlejale antakse kutse või kutsetase valdkonna eest vastutava ministri otsusega. Kutset või kutsetaset kinnitav märge kantakse registrisse valdkonna eest vastutava ministri otsuse alusel.
+(1) Kutseeksami sooritanud siseaudiitori kutse või avaliku sektori üksuse või ühingu siseaudiitori kutsetaseme taotlejale antakse kutse või kutsetase valdkonna eest vastutava ministri või tema volitatud ministeeriumi ametniku otsusega. Kutset või kutsetaset kinnitav märge kantakse registrisse valdkonna eest vastutava ministri või tema volitatud ministeeriumi ametniku otsuse alusel.
 
 (2) Kutseeksami siseaudiitori eriosa alamosaga sarnase eksami sooritanud või välisriigis siseaudiitori kutsetegevuse kvalifikatsiooni omandanud isik võib Rahandusministeeriumilt taotleda selle tulemuse tunnustamist kutseeksami siseaudiitori eriosa alamosa sooritamisena.
 

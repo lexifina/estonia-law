@@ -10,13 +10,21 @@
 
 (2) Eksamineeritav peab olema enne kutseeksami tegemiseks avalduse esitamist praktiseerinud käesoleva paragrahvi lõike 7 alusel kehtestatud korras:
 
-- 1) mõnes lepinguriigis tunnustatud vandeaudiitori juhendamisel vähemalt kolm aastat, kui ta taotleb vandeaudiitori kutset;
+- 1) [Kehtetu]
+
+- 1¹) vähemalt kolm aastat raamatupidamise aastaaruande, konsolideeritud aastaaruande või muu sarnase aruande audiitorkontrolli tegemist mõnes lepinguriigis tunnustatud vandeaudiitori juhendamisel, kui ta taotleb finantsvandeaudiitori kutset;
+
+- 1²) vähemalt kaheksa kuud käesoleva lõike punktis 1¹ nimetatud perioodist kestlikkusaruande audiitorkontrolli tegemist või muude kestlikkusega seotud teenuste osutamist mõnes lepinguriigis tunnustatud vandeaudiitori juhendamisel, kui ta taotleb kestlikkusvandeaudiitori kutset;
 
 - 2) tunnustatud siseaudiitori juhendamisel vähemalt kaks aastat, kui ta taotleb siseaudiitori kutset või kutsetaset.
 
-(3) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõue loetakse täidetuks isiku puhul, kes taotleb vandeaudiitori kutset ja tõendab käesoleva paragrahvi lõike 7 alusel kehtestatud korras, et ta on vähemalt seitse aastat tegutsenud kutsealal, mis on võimaldanud tal omandada küllaldased teadmised rahanduse, õiguse ja arvestuse valdkonnas.
+(3) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõue loetakse täidetuks isiku puhul, kes taotleb finantsvandeaudiitori kutset ja tõendab käesoleva paragrahvi lõike 7 alusel kehtestatud korras, et ta on vähemalt seitse aastat tegutsenud kutsealal, mis on võimaldanud tal omandada küllaldased teadmised rahanduse, õiguse ja arvestuse valdkonnas.
 
-(4) Käesoleva paragrahvi lõike 1 punktis 1 ja lõike 2 punktis 1 sätestatud nõuded loetakse täidetuks isiku puhul, kes taotleb vandeaudiitori kutset ja tõendab käesoleva paragrahvi lõike 7 alusel kehtestatud korras, et ta on vähemalt 15 aastat tegutsenud kutsealal, mis on võimaldanud tal omandada küllaldased teadmised rahanduse, õiguse ja arvestuse valdkonnas.
+(3¹) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud nõue loetakse täidetuks isiku puhul, kes taotleb kestlikkusvandeaudiitori kutset ja tõendab lõike 7 alusel kehtestatud korras, et ta on vähemalt seitse aastat tegutsenud kutsealal, mis on võimaldanud tal omandada küllaldased teadmised keskkonna-, sotsiaal-, ühingu üldjuhtimise, õiguse ja arvestuse valdkonnas.
+
+(4) Käesoleva paragrahvi lõike 1 punktis 1 ja lõike 2 punktis 1¹ sätestatud nõuded loetakse täidetuks isiku puhul, kes taotleb finantsvandeaudiitori kutset ja tõendab käesoleva paragrahvi lõike 7 alusel kehtestatud korras, et ta on vähemalt 15 aastat tegutsenud kutsealal, mis on võimaldanud tal omandada küllaldased teadmised rahanduse, õiguse ja arvestuse valdkonnas.
+
+(4¹) Käesoleva paragrahvi lõike 1 punktis 1 ja lõike 2 punktis 1² sätestatud nõuded loetakse täidetuks isiku puhul, kes taotleb kestlikkusvandeaudiitori kutset ja tõendab lõike 7 alusel kehtestatud korras, et ta on vähemalt 15 aastat tegutsenud kutsealal, mis on võimaldanud tal omandada küllaldased teadmised keskkonna-, sotsiaal-, ühingu üldjuhtimise, õiguse ja arvestuse valdkonnas.
 
 (5) Käesoleva paragrahvi lõike 2 punktis 2 sätestatud nõue loetakse täidetuks isiku puhul, kes taotleb siseaudiitori kutset või kutsetaset ja tõendab käesoleva paragrahvi lõike 7 alusel kehtestatud korras, et ta on vähemalt viis aastat tegutsenud kutsealal, mis on võimaldanud tal omandada küllaldased teadmised rahanduse, õiguse ja sisekontrolli valdkonnas.
 

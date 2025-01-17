@@ -2,7 +2,7 @@
 
 (1) Registri asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
-(2) Registrit peetakse elektrooniliselt vandeaudiitorite, audiitorettevõtjate, avaliku sektori vandeaudiitorite, siseaudiitorite, käesoleva seaduse § 30 alusel tunnustatud isikute ja kolmanda riigi vandeaudiitorite kohta.
+(2) Registrit peetakse elektrooniliselt.
 
 (3) Registri vastutav töötleja on Rahandusministeerium, kes korraldab registri pidamist.
 

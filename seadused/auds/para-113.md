@@ -8,6 +8,6 @@
 
 (4) Presidendi tasu suurus määratakse eelarves üldkoosoleku otsusega.
 
-(5) President valitakse kolmeks aastaks.
+(5) President valitakse kuni 42 kuuks.
 
 (6) [Kehtetu]

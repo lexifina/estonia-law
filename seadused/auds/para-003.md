@@ -1,3 +1,7 @@
 # § 3. Vandeaudiitor
 
-Vandeaudiitor on isik, kes on sooritanud arvestusala eksperdi kutseeksami (edaspidi kutseeksam) raamatupidamise ja vandeaudiitori eriosa, kellele on antud vandeaudiitori kutse ning kes on andnud vande.
+(1) Vandeaudiitor on finantsvandeaudiitor ja kestlikkusvandeaudiitor.
+
+(2) Finantsvandeaudiitor on vandeaudiitor, kellel on finantsvandeaudiitori kutse ja kes vastab käesolevas seaduses finantsvandeaudiitorile sätestatud nõuetele.
+
+(3) Kestlikkusvandeaudiitor on vandeaudiitor, kellel on kestlikkusvandeaudiitori kutse ja kes vastab käesolevas seaduses kestlikkusvandeaudiitorile sätestatud nõuetele.

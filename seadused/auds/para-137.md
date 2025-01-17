@@ -20,6 +20,8 @@
 
 - 3) sisekontrolli kui süsteemi ja selle toimivust;
 
+- 3¹) kohustusliku audiitorkontrolli tasu suurust;
+
 - 4) muid toiminguid ja protseduure, mis on vajalikud järelevalve eesmärkide saavutamiseks või ülesannete täitmiseks.
 
 (7) Kvaliteedikontrolli läbiviimisel arvestatakse kontrollitava tegevuse ulatust ja mahtu ning asjaolu, et käesoleva paragrahvi lõike 6 punktis 1 nimetatud standardid on mõeldud kohaldamiseks viisil, mis on proportsionaalne auditeeritava üksuse tegevuse ulatuse ja keerukusega.

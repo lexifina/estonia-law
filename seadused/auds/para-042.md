@@ -4,7 +4,7 @@
 
 (2) Vandeaudiitori täiendusõppe korra kinnitab järelevalvenõukogu.
 
-(3) Vandeaudiitor on kohustatud osalema Audiitorkogu tunnustatud või tema korraldatavas täiendusõppes valdkondades, mis on sätestatud käesoleva seaduse §-s 22, vähemalt 120 akadeemilise tunni ulatuses kolmeaastase arvestusperioodi jooksul. Nimetatud mahust vähemalt 48 akadeemilist tundi peab hõlmama Audiitorkogu korraldatav täiendusõpe.
+(3) Vandeaudiitor on kohustatud osalema Audiitorkogu tunnustatud või tema korraldatavas täiendusõppes valdkondades, mis on sätestatud käesoleva seaduse §-s 22, vähemalt 120 akadeemilise tunni ulatuses kolmeaastase arvestusperioodi jooksul. Vandeaudiitor on finantsvandeaudiitori ja kestlikkusvandeaudiitori kutse samaaegsel omamisel kohustatud lisaks käesoleva lõike esimeses lauses sätestatud täiendusõppele osalema täiendusõppes valdkondades, mis on sätestatud käesoleva seaduse §-s 22, 40 tunni ulatuses kolmeaastase arvestusperioodi jooksul. Täiendusõppe mahust vähemalt 40 protsenti peab olema Audiitorkogu korraldatav täiendusõpe.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud täiendusõppe kohustusest vähemalt 60 akadeemilist tundi peab vandeaudiitor täitma kahe aasta jooksul alates kolmeaastase arvestusperioodi algusest.
 

@@ -2,7 +2,7 @@
 
 (1) Kutseeksami programm hõlmab vandeaudiitori ja siseaudiitori kutsetegevuse ulatuses vähemalt järgmised valdkonnad:
 
-- 1) arvestus, sealhulgas raamatupidamine ja audiitortegevus;
+- 1) arvestus, sealhulgas raamatupidamine, kestlikkusarvestus ja audiitortegevus;
 
 - 2) ettevõtte rahandus;
 
@@ -20,7 +20,7 @@
 
 - 2) rahvusvahelised finantsaruandluse standardid ja nende tõlgendused;
 
-- 3) Eesti hea raamatupidamistava ja selle tõlgendused;
+- 3) Eesti finantsaruandluse standard ja selle tõlgendused;
 
 - 4) kulu-, juhtimis- ja maksuarvestus;
 
@@ -30,7 +30,7 @@
 
 - 7) riskijuhtimine, sisekontroll ja siseaudiitori kutsetegevus;
 
-- 8) ühinguõigus, sealhulgas hea ühingujuhtimise tava;
+- 8) ühinguõigus, sealhulgas ühingu üldjuhtimise hea tava;
 
 - 9) majandushaldusõigus;
 
@@ -50,4 +50,12 @@
 
 - 17) mikro- ja makroökonoomika;
 
-- 18) äri- ja avaliku sektori juhtimine.
+- 18) äri- ja avaliku sektori juhtimine;
+
+- 19) Euroopa kestlikkusaruandluse standardid ja nende tõlgendused;
+
+- 20) kestlikkusanalüüs;
+
+- 21) keskkonnaõigus;
+
+- 22) kestlikkusaspektidega seotud hoolsuskohustuse täitmise menetlused.
