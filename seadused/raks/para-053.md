@@ -14,6 +14,8 @@
 
 (4¹) Ettevõtlustulu maksu maksja teeb omapoolsed töövõimetuslehe kanded seitsme kalendripäeva jooksul alates töövõimetuslehe lõpetamisest, kuid mitte hiljem kui käesoleva paragrahvi lõigetes 5 ja 5² sätestatud tähtpäevaks ja korras. Tervisekassa maksab ajutise töövõimetuse hüvitise välja vastavalt käesoleva paragrahvi lõikele 6.
 
+(4²) Kindlustatud isiku endisel tööandjal või füüsilisest isikust ettevõtjal ei ole kohustust teha töövõimetuslehele omapoolseid kandeid, kui eelmisele töövõimetuslehele järgnev töövõimetusleht algab pärast töö- või teenistussuhte lõppemist.
+
 (5) Hüvitis määratakse ja makstakse, kui kindlustatud isiku tööandja või füüsilisest isikust ettevõtja on teinud kindlustatud isiku elektroonilisele töövõimetuslehele omapoolsed kanded hiljemalt 90. kalendripäeval alates töövõimetuslehe lõpetamisele järgnevast kuupäevast. Hüvitist ei määrata ega maksta, kui töövõimetuslehele ei ole tehtud kandeid käesolevas lõikes sätestatud tähtaja jooksul.
 
 (5¹) Kui kindlustatud isik esitab tööandjale või füüsilisest isikust ettevõtjale paberil töövõimetuslehe, teeb tööandja või füüsilisest isikust ettevõtja kindlustatud isiku samasisulisele elektroonilisele töövõimetuslehele X-tee liidese kaudu omapoolsed kanded seitsme kalendripäeva jooksul alates kindlustatud isikult paberil töövõimetuslehe saamise päevast.
