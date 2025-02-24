@@ -2,7 +2,7 @@
 
 (1) Ühise põllumajanduspoliitika abinõu rakendamiseks turuinfo esitamata jätmise eest –
 
-karistatakse rahatrahviga kuni 300 trahviühikut.
+karistatakse rahatrahviga kuni 100 trahviühikut.
 
 (2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 

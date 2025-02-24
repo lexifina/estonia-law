@@ -10,9 +10,9 @@
 
 - 4) Euroopa Parlamendi ja nõukogu määruses (EL) nr 1308/2013, millega kehtestatakse põllumajandustoodete ühine turukorraldus ning millega tunnistatakse kehtetuks nõukogu määrused (EMÜ) nr 922/72, (EMÜ) nr 234/79, (EÜ) nr 1037/2001 ja (EÜ) nr 1234/2007 (ELT L 347, 20.12.2013, lk 671–854), sätestatud alusel ja korras rakendatavad turukorraldusabinõud;
 
-- 5) Euroopa Parlamendi ja nõukogu määruses (EL) nr 1151/2012 põllumajandustoodete ja toidu kvaliteedikavade kohta (ELT L 343, 14.12.2012, lk 1–29) sätestatud alusel ja korras rakendatavad abinõud;
+- 5) Euroopa Parlamendi ja nõukogu määruses (EL) 2024/1143, milles käsitletakse veinile, piiritusjookidele ja põllumajandustoodetele antavaid geograafilisi tähiseid ning põllumajandustoodete garanteeritud traditsioonilisi tooteid ja vabatahtlikke kvaliteedimõisteid ning millega muudetakse määrusi (EL) nr 1308/2013, (EL) 2019/787 ja (EL) 2019/1753 ning tunnistatakse kehtetuks määrus (EL) nr 1151/2012 (ELT L 2024/1143, 23.04.2024), sätestatud alusel ja korras rakendatavad abinõud;
 
-- 6) Euroopa Parlamendi ja nõukogu määruses (EL) 2019/787, milles käsitletakse piiritusjookide määratlemist, kirjeldamist, esitlemist ja märgistamist, piiritusjookide nimetuste kasutamist muude toiduainete esitlemisel ja märgistamisel, piiritusjookide geograafiliste tähiste kaitset ning põllumajandusliku päritoluga etüülalkoholi ja destillaatide kasutamist alkohoolsetes jookides ning millega tunnistatakse kehtetuks määrus (EÜ) nr 110/2008 (ELT L 130, 17.05.2019, lk 1–54), sätestatud alusel ja korras rakendatavad abinõud;
+- 6) [Kehtetu]
 
 - 7) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1144/2014 siseturul ja kolmandates riikides võetavate põllumajandustoodete teavitus- ja müügiedendusmeetmete kohta, millega tunnistatakse kehtetuks nõukogu määrus (EÜ) nr 3/2008 (ELT L 317, 04.11.2014, lk 56–70), alusel rakendatavad teavitus- ja müügiedendusmeetmed.
 

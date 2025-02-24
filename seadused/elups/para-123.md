@@ -8,4 +8,6 @@
 
 (4) Toetuse tagasinõudmise otsuse teeb PRIA.
 
+(4¹) Toetus jäetakse tagasi nõudmata, kui tagasinõutav toetus ilma intressideta on kuni 100 eurot.
+
 (5) Toetuse, mis on ebaseaduslik või väärkasutatud riigiabi nõukogu määruse (EL) 2015/1589, millega kehtestatakse üksikasjalikud eeskirjad Euroopa Liidu toimimise lepingu artikli 108 kohaldamiseks (ELT L 248, 24.09.2015, lk 9–29), tähenduses, nõuab tagasi PRIA konkurentsiseaduse §-s 42 sätestatud alustel ja korras ning sellisel juhul tagasinõudmise suhtes käesoleva seaduse §-e 124–126 ei kohaldata.

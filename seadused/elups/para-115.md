@@ -25,3 +25,5 @@
 - 11) muud Euroopa Liidu õigusaktide või seaduste kohaselt avalikustatavad andmed.
 
 (2) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud andmed avalikustatakse Euroopa Parlamendi ja nõukogu määruse (EL) 2021/2116 artikli 100 alusel kehtestatud õigusaktis sätestatu kohaselt.
+
+(3) Turuinfo ja põllumajandusliku kestlikkuse andmevõrgu andmed avaldab käesoleva seaduse § 73 lõike 2 kohaselt määratud Regionaal- ja Põllumajandusministeeriumi valitsemisala asutus oma veebilehel Euroopa Parlamendi ja nõukogu määruse (EL) nr 1308/2013 artiklis 223 ning nõukogu määruses (EÜ) nr 1217/2009 ja selle alusel kehtestatud õigusaktides sätestatu kohaselt.
