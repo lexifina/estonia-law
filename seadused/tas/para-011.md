@@ -1,6 +1,6 @@
 # § 11. Asepresidendid
 
-(1) Asepresident juhib presidendi määratud töövaldkonda. Asepresident võib ühtlasi täita osakonnajuhataja ülesandeid.
+(1) Asepresident juhib presidendi määratud töövaldkonda.
 
 (2) Asepresidentide arvu määrab üldkogu.
 
