@@ -6,7 +6,9 @@
 
 (3) Linna- ja vallavalitsus, puu- ja köögivilja ning piima ja piimatoote pakkuja võivad koolikava toetust taotleda, kui nad on selles haridusasutusega kirjalikult kokku leppinud.
 
-(4) Õppepäeva jooksul pakutava puu- ja köögivilja ning piima ja piimatoote pakkumise eest antava koolikava toetuse määra ühe lapse kohta arvutab PRIA, arvestades selleks riigieelarvest eraldatud vahendite jaotust, abisaavate laste arvu ning õppepäevade arvu. PRIA avaldab toetuse määra oma veebilehel kümme tööpäeva enne taotlusperioodi algust.
+(4) Puu- ja köögivilja ning piima ja piimatoote pakkumise eest antava koolikava toetuse määra, vormi ja suuruse kehtestab valdkonna eest vastutav minister määrusega.
+
+(4¹) Kui koolikava toetuseks eraldatud vahendid on käimasolevaks õppeaastaks ammendunud, toetust järgmiseks taotlusperioodiks ei anta. PRIA avaldab sellekohase teate hiljemalt kümme tööpäeva enne taotlusperioodi algust väljaandes Ametlikud Teadaanded ja oma veebilehel.
 
 (5) Haridusasutuses pakutava puu- ja köögivilja vastavust turustusstandarditele ning piima ja piimatoote vastavust kvaliteedi- ja koostisnõuetele kontrollib Põllumajandus- ja Toiduamet.
 

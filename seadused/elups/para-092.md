@@ -6,9 +6,9 @@
 
 (3) Kvaliteedikava peab vastama järgmistele nõuetele:
 
-- 1) kvaliteedikava raames toodetud lõpptoode on põllumajandustoode või jaekaubanduses realiseeritav toiduks ettenähtud eriliste omadustega toiduaine, mille tootmise põhitoorainena kasutatakse 100 protsendi ulatuses kvaliteedikavas osalevate põllumajandustootjate toodetud põllumajandustooteid;
+- 1) [Kehtetu]
 
-- 2) kvaliteedikava raames toodetud lõpptoode vastab vähemalt ühele komisjoni delegeeritud määruse (EL) 2022/126, millega täiendatakse Euroopa Parlamendi ja nõukogu määrust (EL) 2021/2115 täiendavate nõuetega teatavatele sekkumisviisidele, mille liikmesriigid määravad kindlaks kõnealuse määruse kohastes ajavahemikuks 2023–2027 ette nähtud ÜPP strateegiakavades, ning eeskirjadega, milles käsitletakse maa heas põllumajandus- ja keskkonnaseisundis hoidmise (HPK) 1. standardi kohast suhtarvu (ELT L 20, 31.01.2022, lk 52–94), artiklis 47 sätestatud nõudele;
+- 2) kvaliteedikava vastab komisjoni delegeeritud määruse (EL) 2022/126, millega täiendatakse Euroopa Parlamendi ja nõukogu määrust (EL) 2021/2115 täiendavate nõuetega teatavatele sekkumisviisidele, mille liikmesriigid määravad kindlaks kõnealuse määruse kohastes ajavahemikuks 2023–2027 ette nähtud ÜPP strateegiakavades, ning eeskirjadega, milles käsitletakse maa heas põllumajandus- ja keskkonnaseisundis hoidmise (HPK) 1. standardi kohast suhtarvu (ELT L 20, 31.01.2022, lk 52–94), artiklis 47 sätestatud nõuetele;
 
 - 3) kvaliteedikava peab olema avatud ka teistele huvitatud isikutele.
 

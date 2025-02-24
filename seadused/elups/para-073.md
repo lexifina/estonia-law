@@ -2,13 +2,7 @@
 
 (1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1308/2013 artiklites 151 ja 223 sätestatud põllumajandustoodete ühise turukorralduse abinõude rakendamiseks vajalike Euroopa Komisjonile esitatavate andmete (edaspidi turuinfo) kogumise ja töötlemise korraldab Regionaal- ja Põllumajandusministeerium, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(2) Regionaal- ja Põllumajandusministeerium võib turuinfo kogumiseks ja töötlemiseks:
-
-- 1) määrata valitsemisala asutuse;
-
-- 2) valida juriidilise isiku, kellega sõlmitakse halduskoostöö seaduses sätestatud korras haldusleping, või
-
-- 3) tellida turuinfo kogumise ja töötlemise Statistikaametilt riikliku statistika seaduse § 20 alusel riikliku statistika programmivälise statistikatööna.
+(2) Regionaal- ja Põllumajandusministeerium võib turuinfo kogumiseks ja töötlemiseks määrata enda hallatava asutuse, kelle tegevusvaldkonda kuuluvad ühise põllumajanduspoliitika rakendamiseks vajalikud tegevused.
 
 (3) Käesoleva paragrahvi lõike 2 alusel turuinfot koguv ja töötlev isik või asutus tagab turuinfo kogumiseks ja töötlemiseks esindusliku valimi olemasolu ning turuinfo esitajate isikuandmete töötlemise ja kaitse Euroopa Parlamendi ja nõukogu määruse (EL) nr 1308/2013 artikli 224 kohaselt.
 

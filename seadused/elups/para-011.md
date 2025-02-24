@@ -1,6 +1,8 @@
 # § 11. Kalendriaastal antavate toetuste ja toetuste andmiseks ettenähtud vahendite kindlaksmääramine
 
-(1) Strateegiakava sekkumiste raames kalendriaastal antavad toetused kehtestab valdkonna eest vastutav minister igal aastal määrusega, märkides vajaduse korral ära need eelarveaastal antavad toetused, mida antakse ainult maksetaotluse alusel ja üksnes kehtiva kohustuse ulatuses.
+(1) Strateegiakava sekkumiste raames ühel või mitmel kalendriaastal antavad toetused kehtestab valdkonna eest vastutav minister määrusega.
+
+(1¹) Valdkonna eest vastutav minister võib käesoleva paragrahvi lõikes 1 nimetatud määruses ette näha ka sellised eelarveaastal antavad toetused, mida antakse ainult maksetaotluse alusel ja üksnes kehtiva kohustuse ulatuses.
 
 (2) Kohaliku arengu strateegia meetmed, mille raames on kalendriaastal võimalik LEADER-projektitoetust taotleda, taotlusvoorude toimumise aja ja nimetatud meetmete raames toetuse andmiseks ettenähtud vahendite jaotuse määrab kohalik tegevusrühm kindlaks iga kalendriaasta kohta koostatud kohaliku arengu strateegia rakendamise kavas (edaspidi rakenduskava).
 

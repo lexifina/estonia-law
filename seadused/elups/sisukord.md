@@ -32,11 +32,13 @@
 
   - 6. jaotis Maaelu arengu toetuse andmine rahastamisvahendi kaudu
 
-- 5. jagu Strateegiakava sekkumistega seotud ühtne haldus- ja kontrollisüsteem ning tingimuslikkus
+- 5. jagu Strateegiakava sekkumistega seotud ühtne haldus- ja kontrollisüsteem, tingimuslikkus ning sotsiaalne tingimuslikkus
 
   - 1. jaotis Ühtne haldus- ja kontrollisüsteem
 
   - 2. jaotis Tingimuslikkus ja sellega seotud kontrollisüsteem
+
+  - 3. jaotis Sotsiaalne tingimuslikkus ja sellega seotud kontrollisüsteem
 
 - 6. jagu Seire, aruandlus ja hindamine
 
@@ -74,7 +76,7 @@
 
 10. peatükk Tagatised
 
-11. peatükk Põllumajandusarvestus
+11. peatükk Põllumajandusliku kestlikkuse andmevõrk ja põllumajandusarvestus
 
 12. peatükk Ühise põllumajanduspoliitika abinõudega seotud Euroopa Liidu finantshuvide kaitseks kohaldatavad meetmed
 
