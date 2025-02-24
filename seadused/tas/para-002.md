@@ -8,7 +8,7 @@
 
 - 2) arendab rahvusvahelist teaduslikku koostööd;
 
-- 3) kirjastab teaduslikke väljaandeid;
+- 3) kirjastab teaduslikke, populaarteaduslikke ja muid temaatilisi väljaandeid;
 
 - 4) aitab kaasa uute teadlaspõlvkondade ettevalmistamisele;
 
@@ -16,7 +16,7 @@
 
 - 6) viib läbi teadustööde konkursse ja määrab auhindu;
 
-- 7) määrab stipendiume ja uurimistoetusi teadlastele ja üliõpilastele;
+- 7) annab välja stipendiume ja uurimistoetusi teadlastele, üliõpilastele ja õpilastele;
 
 - 8) nõustab Riigikogu, Vabariigi Valitsust ja riigiasutusi ning annab neile soovitusi;
 
@@ -26,4 +26,6 @@
 
 - 11) esitab arvamusi Eesti teaduse korralduse ning teadus- ja arendustegevuse finantseerimise kohta;
 
-- 12) aitab kaasa teadlaste loomingulise potentsiaali realiseerimisele ja kaitseb nende õigusi.
+- 12) aitab kaasa teadlaste loomingulise potentsiaali realiseerimisele ja kaitseb nende õigusi;
+
+- 13) arendab muid tegevusi, mis on vajalikud Akadeemia missiooni täitmiseks.

@@ -14,15 +14,17 @@
 
 - 4) aidata kaasa teaduse, kultuuri ja hariduse väärtustamisele Eestis;
 
-- 5) olla vastavalt oma erialale Akadeemia ühe osakonna liige ning võtta osa üldkogu ja oma osakonnakogu istungitest.
+- 5) võtta osa üldkogu istungitest ja käesoleva seaduse § 2 lõikes 2 nimetatud ülesannete täitmisest;
+
+- 6) osaleda Akadeemia seisukohtade ja arvamuste kujundamises.
 
 (4) Akadeemikul on õigus:
 
-- 1) võtta osa Akadeemia juhatuse ja kõigi osakonnakogude koosolekutest;
+- 1) võtta osa Akadeemia eestseisuse koosolekutest;
 
-- 2) esitada Akadeemia üldkogule, juhatusele ja oma osakonnakogule arutamiseks teaduslikke ja teaduslik-organisatsioonilisi küsimusi;
+- 2) esitada Akadeemia üldkogule ja eestseisusele arutamiseks teaduslikke ja teaduskorralduslikke küsimusi;
 
-- 3) saada teavet Akadeemia üldkogu ja juhatuse otsuste kohta ning Akadeemia poolt Riigikogule, Vabariigi Valitsusele ning teadus- ja arendusasutustele ametlikult esitatud seisukohtadest, samuti saada teavet muudest Akadeemia tegevust puudutavatest olulistest küsimustest;
+- 3) saada teavet Akadeemia üldkogu ja eestseisuse otsuste kohta ning Akadeemia poolt Riigikogule, Vabariigi Valitsusele ning teadus- ja arendusasutustele ametlikult esitatud seisukohtadest, samuti saada teavet muudest Akadeemia tegevust puudutavatest olulistest küsimustest;
 
 - 4) olla valitud mis tahes juhtivale ametikohale Akadeemias;
 
