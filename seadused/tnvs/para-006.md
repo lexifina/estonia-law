@@ -8,16 +8,4 @@
 
 (2) Kui toode vastab käesoleva seaduse § 41 lõikes 1 nimetatud harmoneeritud standardi nõuetele, tuleb toote ohutust eeldada harmoneeritud standardiga kaetud nõuete osas.
 
-(3) Kui käesoleva paragrahvi lõigete 1 ja 2 kohaselt ei ole võimalik toote ohutust eeldada, hinnatakse selle ohutust, arvestades:
-
-- 1) Eesti standardeiks ülevõetud Euroopa standardiorganisatsioonide standardeid, mis ei ole harmoneeritud standardid;
-
-- 2) algupäraseid Eesti standardeid;
-
-- 3) Euroopa Komisjoni soovitusi, milles antakse juhiseid toote ohutuse hindamiseks;
-
-- 4) konkreetse tööstusharu toote ohutuse hea tava reegleid;
-
-- 5) teaduse ja tehnika hetkeseisu;
-
-- 6) tarbijate põhjendatud ootusi ohutuse suhtes.
+(3) Kui käesoleva paragrahvi lõigete 1 ja 2 kohaselt ei ole võimalik toote ohutust eeldada, hinnatakse selle ohutust Euroopa Parlamendi ja nõukogu määruse (EL) 2023/988 artiklites 6–8 sätestatud toote ohutuse hindamise kriteeriumitest, üldisele ohutusnõudele vastamise eeldusest ja toote ohutuse hindamisel arvestatavatest lisaelementidest lähtudes.

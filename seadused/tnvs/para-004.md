@@ -32,4 +32,4 @@
 
 - 14) volitatud esindaja – Euroopa Liidus asuv isik, kes on saanud tootjalt kirjaliku volituse tegutseda tema nimel kindlaksmääratud ülesannetes.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatud mõistetele kasutatakse käesolevas seaduses ka Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 765/2008, millega sätestatakse akrediteerimise ja turujärelevalve nõuded seoses toodete turustamisega ja tunnistatakse kehtetuks määrus (EMÜ) nr 339/93 (ELT L 218, 13.08.2008, lk 30–47), ning Euroopa Parlamendi ja nõukogu määruses (EL) 2019/1020 kasutatud mõisteid.
+(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatud mõistetele kasutatakse käesolevas seaduses ka Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 765/2008, millega sätestatakse akrediteerimise ja turujärelevalve nõuded seoses toodete turustamisega ja tunnistatakse kehtetuks määrus (EMÜ) nr 339/93 (ELT L 218, 13.08.2008, lk 30–47), ning Euroopa Parlamendi ja nõukogu määrustes (EL) 2019/1020 ja (EL) 2023/988 kasutatud mõisteid.

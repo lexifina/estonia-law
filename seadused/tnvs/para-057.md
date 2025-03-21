@@ -1,10 +1,10 @@
 # § 57. Teavitamine toote turule laskmise kitsendustest ning turujärelevalve käigus kogutud teabest
 
-(1) Kui toote turule laskmisele kohaldatakse käesoleva seaduse § 56 lõikes 2 loetletud kitsendusi, samuti kui turujärelevalveasutus rakendab või kavatseb rakendada tootjate ja levitajate suhtes tootest tuleneva vahetu ohu tõttu soovituslikke, kokkuleppelisi või kohustuslikke meetmeid, millega nähakse ette eritingimused sellise toote võimaliku turule laskmise või kasutamise korral, või kui ettevõtja on võtnud vabatahtlikult ise selliseid meetmeid seoses väga ohtlike toodetega ja teavitanud sellest turujärelevalveasutust, teavitab asjakohane turujärelevalveasutus sellest Euroopa Komisjoni ja teisi liikmesriike, kui teavitamise kohustus ei tulene muust õigusaktist.
+(1) Ohtlikest toodetest teavitatakse Euroopa Liidu kiirhoiatussüsteemis Safety Gate Euroopa Parlamendi ja nõukogu määruse (EL) 2023/988 artikli 26 kohaselt.
 
-(2) Teavitamisel põhjendatakse kohaldatud kitsendusi. Teavitada tuleb ka kitsenduste muutmisest ja kehtetuks tunnistamisest.
+(2) [Kehtetu]
 
-(3) Kui võib eeldada, et tootest tuleneva ohu mõjud ei välju või ei saa väljuda Eesti territooriumilt, teavitatakse vaid toote ohutuse seisukohast teisi Euroopa Liidu liikmesriike huvitada võivatest kitsendustest, eriti kitsendustest, mida kohaldatakse varem teavitamata ohtude suhtes.
+(3) [Kehtetu]
 
 (4) Toote turule laskmise kitsendustest ja turujärelevalve käigus kogutud teabest Euroopa Komisjoni teavitamise korra kehtestab Vabariigi Valitsus määrusega.
 

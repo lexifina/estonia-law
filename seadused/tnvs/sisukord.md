@@ -6,7 +6,7 @@
 
 - 1. jagu Tootele esitatavad nõuded
 
-- 2. jagu Ettevõtja üldised kohustused
+- 2. jagu Ettevõtja ja internetipõhise kauplemiskoha pakkuja üldised kohustused
 
 - 3. jagu Ettevõtja täiendavad kohustused harmoneeritud valdkonnas
 

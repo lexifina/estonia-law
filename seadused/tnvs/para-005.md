@@ -12,6 +12,6 @@
 
 (6) Tootele esitatavad nõuded võivad tuleneda ka Euroopa Liidu otsekohalduvast õigusaktist.
 
-(7) Euroopa Parlamendi ja nõukogu direktiivi 2001/95/EÜ üldise tooteohutuse kohta (EÜT L 11, 15.1.2002, lk 4–17) artikli 13 alusel vastu võetud Euroopa Komisjoni otsuste eesmärkide saavutamiseks võib valdkonna eest vastutav minister määrusega kehtestada täpsemad nõuded.
+(7) [Kehtetu]
 
 (8) Kui Eesti õigusaktiga esitatakse tootele nõue, mis ei tulene EL ühtlustamise õigusaktist, võib sellisele nõudele mittevastava toote Eestis turule lasta ja kasutusele võtta, kui see on õiguspäraselt valmistatud Euroopa Majanduspiirkonna lepinguriigis või Šveitsis või kui see on õiguspäraselt valmistatud või turule lastud Euroopa Liidu liikmesriigis või Türgis, tingimusel et selle toote puhul on tagatud Eesti õigusaktis sätestatuga samaväärne kaitse.
