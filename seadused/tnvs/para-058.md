@@ -4,7 +4,7 @@
 
 (2) Kui ettevõtjale ei antud võimalust esitada vastuväiteid enne ettekirjutuse tegemist toote turult kõrvaldamise või toote lõppkasutajalt tagasinõudmise kohta või enne vastava toimingu tegemist põhjusel, et turujärelevalveasutus oli kohustatud meetmeid rakendama viivitamata, tuleb ettevõtja arvamust küsida mõistliku aja jooksul pärast ettekirjutuse või toimingu tegemist.
 
-(3) Toote lõppkasutajalt tagasinõudmise või turult kõrvaldamise nõuet sätestavas ettekirjutuses ning toimingu tegemise korral tuleb meetmete rakendamisel soodustada levitajate, kasutajate ja lõppkasutajate osavõttu.
+(3) Toote lõppkasutajalt tagasinõudmise või turult kõrvaldamise nõuet sätestavas ettekirjutuses ning toimingu tegemise korral tuleb meetmete rakendamisel soodustada levitajate ja lõppkasutajate osavõttu.
 
 (4) Ettekirjutuse või toimingu kohta vaide esitamine ei võta ettevõtjalt kohustust täita ettekirjutust.
 

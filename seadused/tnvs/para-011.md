@@ -1,29 +1,15 @@
-# § 11. Tootja kohustused
+# § 11. Ettevõtja ja internetipõhise kauplemiskoha pakkuja kohustused
 
-(1) Tootja annab tarbijale asjakohast teavet, et võimaldada tal hinnata toote võimalikke ohte tavalise või mõistliku kasutusea jooksul, kui ohud ei ole sellekohaste hoiatusteta kohe selged, ning võtta kasutusele ettevaatusabinõusid nende ohtude vältimiseks.
+(1) Ettevõtjale kohaldatakse Euroopa Parlamendi ja nõukogu määruse (EL) 2023/988 III peatükis ning internetipõhise kauplemiskoha pakkujale IV peatükis sätestatud nõudeid.
 
-(2) Hoiatuste olemasolu ei vabasta tootjat muude käesolevas seaduses sätestatud nõuete täitmisest.
+(2) [Kehtetu]
 
-(3) Tootja rakendab pakutava toote eripära kohaseid abinõusid, mis võimaldavad tal:
+(3) [Kehtetu]
 
-- 1) olla teadlik ohust, mida toode võib põhjustada;
+(4) [Kehtetu]
 
-- 2) valida ohu vältimiseks sobiv tegevus, nagu toote turult kõrvaldamine, tarbijate hoiatamine või toote tarbijalt tagasinõudmine.
+(5) [Kehtetu]
 
-(4) Käesoleva paragrahvi lõikes 3 loetletud abinõud hõlmavad:
+(6) [Kehtetu]
 
-- 1) toote või selle pakendi märgistamist tootja nime või kaubamärgi ja kontaktandmetega viitega toote tüübi-, partii- või seerianumbrile või muule märkele, mis võimaldab seda tuvastada, välja arvatud kui sellise teabe esitamata jätmine on põhjendatud;
-
-- 2) turule lastud toote pistelist katsetamist, vajaduse korral kaebusteregistri pidamist ja levitajate teavitamist sellekohasest seirest;
-
-- 3) muid asjakohaseid meetmeid.
-
-(5) Käesoleva paragrahvi lõike 4 punktis 2 loetletud tegevusi algatab tootja ise või turujärelevalveasutuse nõudel.
-
-(6) Kui muudest käesolevas seaduses sätestatud abinõudest ei piisa ohu vältimiseks, nõutakse toode tarbijalt tagasi, kui:
-
-- 1) tootja peab seda vajalikuks või
-
-- 2) turujärelevalveasutus kohustab selleks tootjat.
-
-(7) Kui tootja ei asu Euroopa Liidus, kohaldatakse käesoleva paragrahvi sätteid tootja esindajale. Kui tootjal ei ole Euroopa Liidus esindajat, kohaldatakse käesoleva paragrahvi sätteid importijale.
+(7) [Kehtetu]

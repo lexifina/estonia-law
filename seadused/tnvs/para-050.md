@@ -34,7 +34,7 @@
 
 - 2) elektriseadmed;
 
-- 3) raadioseade;
+- 3) raadioseadmed;
 
 - 4) küttegaas, küttegaasiseade, küttegaasiseadme abiseadmed;
 
@@ -50,7 +50,7 @@
 
 - 10) kohustuslikule metroloogilisele kontrollile alluvad mõõteseadmed ja kinnispakid;
 
-- 11) kodumasinad, soojusseadmed ja seadised nende energiatõhususe, energiamärgistuse ja ökodisaini nõuete osas;
+- 11) energiamõjuga tooted nende energiatõhususe, energiamärgistuse ja ökodisaini nõuete osas;
 
 - 12) surveseadmed, sealhulgas surveanumad, torustikud, ohutus- ja lisaseadised, ohtliku vedeliku anumad ja aerosooliballoonid;
 
