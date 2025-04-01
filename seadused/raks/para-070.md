@@ -8,11 +8,13 @@
 
 (4) Kindlustatud isiku suunamisel ambulatoorse eriarstiabi osutaja juurde sellesama tervishoiuteenuse osutaja teise tervishoiutöötaja või teise tervishoiuteenuse osutaja sedasama tervishoiuteenust osutava tervishoiutöötaja juurde ei tohi kindlustatud isikult nõuda visiiditasu maksmist.
 
+(4¹) Kui ambulatoorse eriarstiabi osutaja jätab kindlustatud isiku tema terviseseisundi tõttu eriarstiabi osutaja jälgimisele või ravile, tohib kindlustatud isikult nõuda visiiditasu kord aastas.
+
 (5) Visiiditasu ei või nõuda, kui:
 
-- 1) ambulatoorset eriarstiabi osutatakse rasedale;
+- 1) ambulatoorset eriarstiabi osutatakse seoses raseduse või sünnitusega;
 
-- 2) ambulatoorset eriarstiabi osutatakse alla kaheaastasele kindlustatud isikule;
+- 2) [Kehtetu]
 
 - 3) vältimatu ambulatoorse eriarstiabi osutamisele järgneb vahetult statsionaarse tervishoiuteenuse osutamine.
 
