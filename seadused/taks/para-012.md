@@ -1,6 +1,6 @@
 # § 12. Täienduskoolituse olulistest tingimustest teavitamine
 
-(1) Lisaks majandustegevuse seadustiku üldosa seaduse § 31 lõikes 2 sätestatule teeb täienduskoolitusasutuse pidaja täienduskoolituses osalejale ja koolituse rahastajale teatavaks vähemalt järgmised andmed ja dokumendid:
+(1) Lisaks majandustegevuse seadustiku üldosa seaduse § 31 lõikes 2 sätestatule teeb täienduskoolitusasutus täienduskoolituses osalejale ja koolituse rahastajale teatavaks vähemalt järgmised andmed ja dokumendid:
 
 - 1) täienduskoolituse õppekava;
 
@@ -10,12 +10,12 @@
 
 - 4) täienduskoolituse läbiviimise koht ja aadress;
 
-- 5) õppemaksu suurus ja muud õpingutega kaasnevad kulud, sealhulgas õppevahendite kulud;
+- 5) õppetasu suurus ja muud õpingutega kaasnevad kulud, sealhulgas õppevahendite kulud;
 
-- 6) õppemaksu tasumise kord ja tähtaeg;
+- 6) õppetasu tasumise kord ja tähtaeg;
 
-- 7) õppemaksu tagastamise alused ja kord;
+- 7) õppetasu tagastamise alused ja kord.
 
-- 8) vaidluste lahendamise kord.
+- 8) [Kehtetu]
 
-(2) Kui täienduskoolituse tellija tellib täienduskoolitust riigihangete seaduse alusel või korraldab koolituse tellimiseks muu konkursi, viiakse täienduskoolitus läbi tellija teatavaks tehtud tingimuste kohaselt.
+(2) [Kehtetu]

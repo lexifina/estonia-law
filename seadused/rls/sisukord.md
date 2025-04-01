@@ -30,6 +30,8 @@
 
     - 3. jaotis Põhikooli- ja gümnaasiumiseaduse alusel tehtavad toimingud
 
+    - 4. jaotis Täiskasvanute koolituse seaduse alusel tehtavad toimingud
+
 - 5. peatükk Justiits- ja Digiministeeriumi valitsemisala toimingud
 
   - 1. jagu Kohtu toimingud
