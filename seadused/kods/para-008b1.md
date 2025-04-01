@@ -1,6 +1,6 @@
 # § 8¹. Keeleõppe kulude hüvitamine
 
-(1) Käesoleva seaduse § 8 lõikes 3 nimetatud eesti keele eksami ning käesoleva seaduse § 9 lõikes 2 nimetatud Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmise eksami positiivselt sooritanud isikule hüvitatakse tasemeeksamiks ettevalmistamisele suunatud eesti keele täienduskoolituse läbiviimiseks tegevusluba omavale täienduskoolitusasutuse pidajale eesti keele õppe eest tasutud õppemaksust kuni 100 protsenti Vabariigi Valitsuse kehtestatud piirmäära ulatuses.
+(1) Käesoleva seaduse § 8 lõikes 3 nimetatud eesti keele eksami ning käesoleva seaduse § 9 lõikes 2 nimetatud Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmise eksami positiivselt sooritanud isikule hüvitatakse tasemeeksamiks ettevalmistamisele suunatud eesti keele täienduskoolituse läbiviimiseks tegevusluba omavale täienduskoolitusasutusele eesti keele õppe eest tasutud õppemaksust kuni 100 protsenti Vabariigi Valitsuse kehtestatud piirmäära ulatuses.
 
 (2) Keeleõppekulude hüvitamise korraldab Haridus- ja Noorteamet.
 

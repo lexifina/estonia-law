@@ -1,3 +1,3 @@
 # § 10. Õppekeskkond
 
-Täienduskoolitusasutuse õppekeskkond peab olema piisav täienduskoolituse läbiviimiseks ning õppekava eesmärkide ja õpiväljundite saavutamiseks. Täienduskoolitusasutuse pidaja kirjeldab täienduskoolituse õppekavas õppekeskkonda, kus täienduskoolitust läbi viiakse.
+Õppekeskkond on õppijate õppimist ja arengut toetav füüsiline või digitaalne keskkond. Täienduskoolitusasutuse õppekeskkond peab olema täienduskoolituseks ja õppekava õpiväljundite saavutamiseks piisav.

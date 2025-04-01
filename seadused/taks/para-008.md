@@ -1,13 +1,11 @@
 # § 8. Täienduskoolitusasutust käsitleva teabe avalikustamine
 
-(1) Täienduskoolitusasutuse pidaja avalikustab Eesti Hariduse Infosüsteemi (edaspidi hariduse infosüsteem) kaudu täienduskoolitusasutuse õppekavarühmad, milles täienduskoolitust läbi viiakse, täienduskoolituse läbiviimise tegevusloa väljaandmise aluseks olnud õppekavad, tegevusloa andmed, asutuse kontaktandmed ja veebilehe aadressi.
+(1) Täienduskoolitusasutus avalikustab hariduse infosüsteemi kaudu õppekavarühmad, milles ta täienduskoolitust läbi viib, oma kontaktandmed ja veebilehe või avalikult ligipääsetava digikeskkonna aadressi.
 
-(2) Täienduskoolitusasutuse pidaja avalikustab oma veebilehel täienduskoolituse õppekorralduse alused, täienduskoolituse õppekavad, täienduskoolituskursusega seotud täiskasvanute koolitajate nimed koos nende kompetentsust tõendava kvalifikatsiooni, õpi- või töökogemuse kirjeldusega, loakohustusega täienduskoolituse läbiviimiseks antud tegevusloa andmed ning täienduskoolitusasutuse tegevuse kvaliteedi tagamise alused.
+(2) Täienduskoolitusasutus avalikustab eesti keeles oma veebilehel või avalikult ligipääsetavas digikeskkonnas täienduskoolituse õppekorralduse alused, täienduskoolituse õppekavad, täienduskoolitusega seotud täiskasvanute koolitajate nimed koos nende kompetentsust tõendava kvalifikatsiooni, õpi- või töökogemuse kirjeldusega, täienduskoolitusasutuse tegevuse kvaliteedi tagamise alused ja loakohustusega täienduskoolituse läbiviimiseks antud tegevusloa andmed. Teave peab olema ajakohane, kergesti leitav ja üheselt mõistetav.
 
-(3) Täienduskoolitusasutuse pidaja loob võimalused käesoleva paragrahvi lõikes 2 sätestatud dokumentidega tutvumiseks täienduskoolitusasutuses.
+(3) Täienduskoolitusasutus ei pea avalikustama tellimuskoolituste õppekavasid ja nendega seotud koolitajate andmeid. Tellimuskoolitus on tellija soovidest ja vajadustest lähtuv täienduskoolitus, mida viiakse läbi tellijaga kokku lepitud tingimustel ja korras.
 
-(4) Täienduskoolitusasutuse pidaja ei pea avalikustama või tutvumiseks kättesaadavaks tegema õppekavasid ja nendega seotud täiskasvanute koolitajate andmeid, kui õppekava on lepingu alusel välja töötatud üksnes lepingus määratletud isikute koolitamiseks.
+(4) Täienduskoolitusasutus teeb iga aasta 31. märtsiks hariduse infosüsteemi kaudu kättesaadavaks Eesti Vabariigi haridusseaduse § 36⁶ lõike 3² alusel sätestatud tegevusnäitajad eelmise kalendriaasta kohta.
 
-(5) Täienduskoolitusasutuse pidaja teeb iga aasta 31. märtsiks hariduse infosüsteemi kaudu kättesaadavaks Eesti Vabariigi haridusseaduse § 36⁶ lõike 3² alusel kehtestatud ministri määruses sätestatud tegevusnäitajad eelmise kalendriaasta kohta.
-
-(6) Täienduskoolitusasutuse pidaja peab tagama, et käesoleva paragrahvi lõikes 5 nimetatud andmete õigsus on dokumentaalselt tõendatav.
+(5) Täienduskoolitusasutus tagab, et käesoleva paragrahvi lõikes 4 nimetatud tegevusnäitajate õigsus on dokumentaalselt tõendatav. Täienduskoolitusasutus säilitab tegevusnäitajate aluseks olevaid dokumente kolm aastat arvates selle kalendriaasta lõpust, mil dokument loodi.

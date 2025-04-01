@@ -2,9 +2,13 @@
 
 1. peatükk Üldsätted
 
-2. peatükk Nõuded täienduskoolitusasutuse pidamisele
+2. peatükk Nõuded täienduskoolitusasutusele
 
 3. peatükk Täienduskoolituse läbiviimine ja teabe avalikustamine
+
+- 1. jagu Täienduskoolituse läbiviimise nõuded ja teabe avalikustamine
+
+- 2. jagu Mikrokvalifikatsiooniõppe läbiviimise nõuded
 
 4. peatükk Õppija õigus õppepuhkusele
 

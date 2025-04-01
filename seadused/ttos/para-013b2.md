@@ -26,6 +26,6 @@
 
 - 3) kontrollib regulaarselt esmaabivahendite olemasolu ja vastavust ettevõtte vajadustele.
 
-(4) Esmaabiandja koolituse ja täienduskoolituse viib läbi täienduskoolitusasutuse pidaja vastavalt täiskasvanute koolituse seaduse nõuetele.
+(4) Esmaabiandja koolituse ja täienduskoolituse viib läbi täienduskoolitusasutus vastavalt täiskasvanute koolituse seaduse nõuetele.
 
 (5) Esmaabiandja koolituse ja täienduskoolituse korra täienduskoolitusasutuses kehtestab valdkonna eest vastutav minister määrusega.
