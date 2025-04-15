@@ -8,7 +8,7 @@ Kandidaadid Euroopa Liidu institutsioonidesse, komiteedesse ja asutustesse esita
 
 - 3) kontrollikoja liikme kandidaadi esitab rahandusvaldkonna eest vastutav minister, kuulanud ära riigikontrolöri arvamuse;
 
-- 4) majandus- ja sotsiaalkomitee seitsme liikme kandidaadid esitab sotsiaalvaldkonna eest vastutav minister kooskõlastatult majandusvaldkonna eest vastutava ministriga ja teiste asjaomaste ministritega, kuulanud ära asjaomaste valitsusväliste organisatsioonide ettepanekud;
+- 4) majandus- ja sotsiaalkomitee seitsme liikme kandidaadid esitab majanduspoliitika kavandamise ja elluviimise eest vastutav minister kooskõlastatult teiste asjaomaste ministritega, kuulanud ära asjaomaste valitsusväliste organisatsioonide ettepanekud;
 
 - 5) regioonide komitee seitsme liikme kandidaadid esitab regionaalvaldkonna eest vastutav minister, kuulanud ära üleriigilise kohaliku omavalitsuse üksuste liidu arvamuse;
 
