@@ -28,6 +28,8 @@
 
 - 4⁹) politsei ja piirivalve seaduse § 3 lõike 1 punktis 4 sätestatud otsingu- ja päästetööl osalemine merel;
 
+- 4¹⁰) Eesti merealal veesõidukist või muust ujuvvahendist lähtuva elutähtsa teenuse toimepidevust tagavat taristut, samuti riigikaitseobjekti, sadamat või muud rajatist või seadmestikku ähvardava ohu ennetamine, väljaselgitamine ja tõrjumine või korrarikkumise kõrvaldamine;
+
 - 5) muude talle seadusega antud ülesannete täitmine.
 
 (1¹) Kaitsevägi kaasatakse vajaduse korral korrakaitseseaduse 5. peatükis politseile ettenähtud vahetu sunni kohaldamise õigusega:

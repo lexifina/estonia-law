@@ -8,7 +8,11 @@
 
 - 3) Kaitseväe julgeolekuala või julgeolekualal viibiva kaitseväelase vastu suunatud ründe tõrjumisel või käesoleva seaduse §-des 55 ja 56 sätestatud meetmete tagamisel;
 
-- 4) isikute kaitsel.
+- 4) isikute kaitsel;
+
+- 5) käesoleva seaduse § 3 lõike 1 punktis 4¹⁰ sätestatud juhtudel.
+
+(1¹) Kaitsevägi võib käesoleva seaduse § 3 lõike 1 punktis 4¹⁰ sätestatud juhul kohaldada korrakaitseseaduse §-des 30–33 ja 45–53 nimetatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras ning kooskõlas rahvusvahelise õigusega.
 
 (2) Käesolevas paragrahvis sätestatud ülesannete täitmisel kohaldab Kaitsevägi vahetut sundi korrakaitseseaduses sätestatud alusel ja korras.
 
