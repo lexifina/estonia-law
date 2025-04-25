@@ -10,6 +10,6 @@
 
 - 4) puurkaevu või -augu kasutamise otstarve.
 
-(2) Kohaliku omavalitsuse üksus arvestab puurkaevu või -augu asukoha kooskõlastamisel üld- ja detailplaneeringut, kohaliku omavalitsuse üksuse ühisveevärgi ja -kanalisatsiooni arengukava ning vee-ettevõtja olemasolevaid teeninduspiirkondi.
+(2) Kohaliku omavalitsuse üksus arvestab puurkaevu või -augu asukoha kooskõlastamisel üld- ja detailplaneeringut, kohaliku omavalitsuse üksuse ühisveevärgi ja -kanalisatsiooni arendamise kava ning vee-ettevõtja olemasolevaid teeninduspiirkondi.
 
 (3) Kohaliku omavalitsuse üksus kooskõlastab rajatava puurkaevu või -augu asukoha või keeldub selle kooskõlastamisest kümne tööpäeva jooksul puurkaevu või -augu asukoha kooskõlastamise taotluse saamisest arvates.

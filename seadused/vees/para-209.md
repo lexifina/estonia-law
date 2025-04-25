@@ -12,7 +12,7 @@
 
 - 5) kelle varasemad hüdrogeoloogilised tööd valdkonnas, milleks tegevusluba taotletakse, vastavad õigusaktide nõuetele ja töö eesmärgile.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatule antakse tegevusluba:
+(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatule antakse tegevusluba käesoleva seaduse §-s 208 nimetatud töö valdkonna järgi:
 
 - 1) hüdrogeoloogilisteks uuringuteks ja hüdrogeoloogiliseks kaardistamiseks ettevõtjale, kelle heaks tegutseb lepingu alusel füüsiline isik, kellel on geoloogiaalane kõrgharidus;
 

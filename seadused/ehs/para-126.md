@@ -6,7 +6,7 @@
 
 - 1) puurkaevu või -augu asukoha kooskõlastus;
 
-- 2) veehaarde sanitaarkaitseala või toiteala projekt, kui selle koostamine on õigusaktide kohaselt nõutav;
+- 2) veehaarde sanitaarkaitseala projekt, kui selle koostamine on õigusaktide kohaselt nõutav;
 
 - 3) puurkaevu või -augu ehitusprojekt.
 
@@ -24,7 +24,7 @@
 
 - 6) puurkaevu ehitusprojektikohane tootlikkus ületab piirkonnas kinnitatud vaba põhjaveevaru koguse;
 
-- 7) ühisveevärgi puurkaevuga avatava põhjaveekihi vee kvaliteet eeldatavasti ei vasta joogivee tootmiseks kasutatava või kasutada kavatsetava põhjavee kvaliteedinõuetele;
+- 7) [Kehtetu]
 
 - 8) taotleja ei ole esitanud kõiki nõuetekohaseid dokumente või on teadvalt esitanud valeandmeid.
 

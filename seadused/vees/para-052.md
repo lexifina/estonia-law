@@ -8,7 +8,7 @@
 
 (4) Meetmeprogrammi rakendamise tegevuskava koostamisse kaasatakse vesikonnas asuvad kohaliku omavalitsuse üksused ja huvirühmad.
 
-(5) Meetmeprogrammi rakendamise tegevuskava kehtestab valdkonna eest vastutav minister käskkirjaga.
+(5) Meetmeprogrammi rakendamise tegevuskava kehtestab Keskkonnaameti peadirektor käskkirjaga.
 
 (6) Keskkonnaamet koostab meetmeprogrammi rakendamise ülevaate ja esitab selle veemajanduskomisjonile heakskiitmiseks iga aasta 1. mail.
 
