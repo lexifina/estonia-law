@@ -1,4 +1,4 @@
-# § 176. Töötamiseks antava tähtajalise elamisloa eesmärk
+# § 176. Töötamiseks antava tähtajalise elamisloa eesmärk ja andmise lisatingimused
 
 (1) Tähtajalise elamisloa töötamiseks andmise eesmärk on soodustada Eesti majanduse, teaduse, hariduse või kultuuri arengut, luues võimaluse võtta Eestisse tööle vajalike teadmiste ja oskustega välismaalasi.
 

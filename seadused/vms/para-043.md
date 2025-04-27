@@ -32,6 +32,8 @@
 
 (3²) Valdkonna eest vastutav minister või tema volitusel Politsei- ja Piirivalveameti peadirektor võib hädaolukorras või eriolukorras anda Eestis viibivale välismaalasele, kelle tagasipöördumine päritoluriiki on takistatud, seadusliku aluse Eestis viibimiseks käesoleva paragrahvi lõike 1 punkti 5 tähenduses.
 
+(3³) Eestis sündinud alaealise lapse Eestis viibimise seaduslik alus on käesoleva paragrahvi lõike 1 punktis 5 sätestatud seaduslik alus, kui tema vanem viibis lapse sünni ajal Eestis seaduslikult.
+
 (4) Käesoleva paragrahvi lõike 1 punktis 8 sätestatud alus on välismaalase Eestis viibimise seaduslik alus järgneva 90 päeva jooksul elamisloa kehtivusaja lõppemise päevast arvates, kui välismaalase tähtajalise elamisloa kehtivusaeg lõppes tähtaja saabumisel.
 
 (4¹) Käesoleva paragrahvi lõikes 4 sätestatud Eestis viibimise seaduslik alus ei kohaldu, kui välismaalasele on antud elamisluba lühiajaliseks töötamiseks käesoleva seaduse § 176² alusel.

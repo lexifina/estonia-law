@@ -15,3 +15,5 @@
 - 6) välismaalase puhul ei ole nõutav tähtajalise elamisloa olemasolu Eestis.
 
 (2) Tähtajalise elamisloa taotluse võib jätta läbi vaatamata, kui Politsei- ja Piirivalveamet on käesoleva seaduse § 40² lõike 1 alusel andnud hinnangu välismaalase kutsuja ebausaldusväärsuse kohta.
+
+(3) Käesoleva paragrahvi lõike 1 punkti 6 võib jätta kohaldamata, kui välismaalane on Eesti kinnipidamisasutuses viibiv selline kinnipeetav, vahistatu või arestialune, keda ei pea ükski riik kehtiva seaduse alusel oma kodanikuks.

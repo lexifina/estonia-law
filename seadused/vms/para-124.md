@@ -44,7 +44,9 @@
 
 - 10) välismaalase kohta on andmeid või on põhjendatud alus arvata, et ta kuulub kuritegelikku ühendusse või on seotud narkootikumide, psühhotroopsete ainete või isikute ebaseadusliku toimetamisega üle riigipiiri või ajutise kontrolljoone või kuulub terroristlikku ühendusse või ta on toime pannud või on põhjendatud alus arvata, et ta võib toime panna terrorikuriteo, või ta on seotud terrorikuriteo rahastamise või toetamisega või rahapesuga;
 
-- 11) välismaalane töötab või on põhjendatud alus arvata, et ta töötab välisriigi luure- või julgeolekuteenistuses, või ta on olnud või on põhjendatud alus arvata, et ta on olnud välisriigi luure- või julgeolekuteenistuses ning tema vanus, auaste või muud asjaolud ei välista tema kutsumist teenistusse välisriigi julgeoleku- või relvajõududesse või teistesse relvastatud formeeringutesse;
+- 11) välismaalane töötab või on töötanud välisriigi luure- või julgeolekuteenistuses või muus jõustruktuuris või on seotud või on olnud seotud välisriigi luure- või julgeolekuteenistuse või muu jõustruktuuriga;
+
+- 11¹) on põhjendatud alus arvata, et välismaalane töötab või on töötanud välisriigi luure- või julgeolekuteenistuses või muus jõustruktuuris või on seotud või on olnud seotud välisriigi luure- või julgeolekuteenistuse või muu jõustruktuuriga;
 
 - 12) välismaalane on saanud või on põhjendatud alus arvata, et ta on saanud eriväljaõppe või eriettevalmistuse dessantoperatsioonideks või diversiooni või sabotaaži alal või muu eriväljaõppe, mille käigus omandatud teadmisi ja oskusi saab vahetult rakendada illegaalsete relvaformeeringute ülesehitamisel või väljaõppel;
 
@@ -52,7 +54,7 @@
 
 - 14) välismaalase puhul on põhjendatud alus arvata, et ta on toime pannud inimsusevastaseid kuritegusid või sõjakuritegusid.
 
-(3) Käesoleva paragrahvi lõike 2 punktides 1–4, 6 ja 9–14 nimetatud asjaolusid käsitletakse ohuna riigi julgeolekule. See ei välista muude asjaolude käsitlemist ohuna riigi julgeolekule.
+(3) Käesoleva paragrahvi lõike 2 punktides 1–6 ja 9–14 nimetatud asjaolusid käsitletakse ohuna riigi julgeolekule. See ei välista muude asjaolude käsitlemist ohuna riigi julgeolekule.
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatu ei välista muude asjaolude käsitlemist ohuna avalikule korrale.
 

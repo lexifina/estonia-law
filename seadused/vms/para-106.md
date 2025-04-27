@@ -72,7 +72,7 @@
 
 (12¹) Kui välismaalane on eelnevalt töötanud käesoleva seaduse § 176² alusel antud tähtajalise elamisloa alusel, võib tööandja registreerida tema uue lühiajalise töötamise ühe aasta möödumisel pärast nimetatud elamisloa kehtivusaja lõppemist.
 
-(13) Teise Euroopa Liidu liikmesriigi ettevõtjasiseselt üleviidud töötaja elamisloaga on lühiajaline Eestis töötamine ettevõtjasisese üleviimise eesmärgil lubatud juhtivtöötaja, spetsialisti või praktikandina elamisloa kehtivusaja jooksul.
+(13) Käesoleva paragrahvi lõiget 1³ ei kohaldata välismaalasele, kes töötab ettevõtjasisese üleviimise eesmärgil lühiajaliselt Eestis juhtivtöötaja, spetsialisti või praktikandina teise Euroopa Liidu liikmesriigi kehtiva ettevõtjasiseselt üleviidud töötaja elamisloa alusel.
 
 (14) Välismaalase lühiajalise töötamise ettevõtjasiseselt üleviidud töötajana käesoleva paragrahvi lõikes 13 nimetatud juhul võib registreerida, kui:
 
