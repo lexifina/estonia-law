@@ -6,4 +6,4 @@
 
 (3) Isik peab taotlusele lisama kõik ettenähtud tõendid.
 
-(4) Isik võib esitada taotluse ja sellele lisatud tõendid eesti, vene või inglise keeles, kui käesolev seadus ei sätesta teisiti.
+(4) Isik võib esitada taotluse ja sellele lisatud tõendid eesti või inglise keeles, kui käesolev seadus ei sätesta teisiti.

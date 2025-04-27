@@ -10,6 +10,6 @@
 
 - 3) tal on piisavad rahalised vahendid, et katta majutus- ja viibimiskulud Eestis viibimise ajal ning pöörduda tagasi oma päritoluriiki või transiidiriiki;
 
-- 4) tal on kehtiv tervisekindlustusleping, mis tagab tema haigusest või vigastusest tingitud ravikulude tasumise viisa kehtivusajal, mitmekordse viisa puhul esimese kavandatud viibimisaja lõppemiseni.
+- 4) tal on kehtiv tervisekindlustusleping, mis tagab tema haigusest või vigastusest tingitud ravikulude tasumise viisa kehtivusajal.
 
 (3) Tervisekindlustuslepingut ei pea pikaajalise viisa puhul olema, kui välismaalane on ravikindlustuse seaduse kohaselt kohustusliku ravikindlustusega kindlustatud isik või välismaalase ravikulud tasub muu riik või rahvusvaheline organisatsioon või välislepingus sätestatud juhul.

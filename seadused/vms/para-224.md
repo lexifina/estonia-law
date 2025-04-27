@@ -16,7 +16,9 @@
 
 - 7) ettevõtluseks tähtajalise elamisloa taotlemisel esitatava äriplaani kirjelduse andmete loetelu;
 
-- 8) võõrustamislepingus sisalduvate andmete loetelu.
+- 8) võõrustamislepingus sisalduvate andmete loetelu;
+
+- 9) Eesti Töötukassa loa taotlemise korra ja tähtaja ning taotluses esitatavate andmete ja taotlusele lisatavate tõendite loetelu.
 
 (1¹) Valdkonna eest vastutav minister kehtestab määrusega käesoleva seaduse § 181 lõikes 7 ja § 192 lõikes 2¹ nimetatud erafondivalitsejale esitatavad nõuded või erafondivalitsejate loetelu.
 

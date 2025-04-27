@@ -14,4 +14,8 @@
 
 - 6) õppimiseks välislepingu alusel asutatud õppeasutuses või Välisministeeriumi toetatud koolitusasutuses.
 
-(2) Tähtajalise elamisloa kõrgharidustaseme õppes õppimiseks käesoleva paragrahvi lõikes 1 nimetatud õppeasutuses võib anda õppekava täiskoormusega läbimiseks kõrgharidusseaduse § 14 tähenduses ja kui õppeasutus on institutsionaalselt akrediteeritud.
+(2) Tähtajalise elamisloa kõrgharidustaseme õppes õppimiseks käesoleva paragrahvi lõikes 1 nimetatud institutsionaalselt akrediteeritud õppeasutuses võib anda:
+
+- 1) esimese või teise astme õppekava täiskoormusega läbimiseks kõrgharidusseaduse § 14 tähenduses;
+
+- 2) doktoriõppe läbimiseks kõrgharidusseaduse § 8 tähenduses.

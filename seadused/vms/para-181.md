@@ -24,9 +24,9 @@
 
 - 11) välismaalane on omandanud Eestis neljanda või viienda taseme kutseõppes kutsehariduse või rakenduskõrgharidus- või bakalaureuseõppes, bakalaureuse- ja magistriõppe integreeritud õppekavadel põhinevas õppes, magistriõppes või doktoriõppes kõrghariduse;
 
-- 12) töötamine iduettevõttes;
+- 12) töötamine iduettevõttes.
 
-- 13) töötamine lapsehoidja-koduabilisena.
+- 13) [Kehtetu]
 
 (2) Töötamiseks tähtajalise elamisloa võib anda ilma Eesti Töötukassa loa nõuet täitmata:
 
@@ -40,7 +40,9 @@
 
 - 5) töötamiseks ettevõtjasiseselt üleviidud töötajana käesoleva seaduse § 190¹⁴ alusel;
 
-- 6) töötamiseks kasvuettevõttes.
+- 6) töötamiseks kasvuettevõttes;
+
+- 7) lühiajaliseks töötamiseks käesoleva seaduse § 176² lõike 1 alusel.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud Eestis registrisse kantud eraõigusliku juriidilise isiku juhtimis- või järelevalvefunktsiooni täitmise eesmärgil võib anda tähtajalise elamisloa töötamiseks täisühingu ja usaldusühingu osanikule, osaühingu, aktsiaseltsi, sihtasutuse ja tulundusühingu juhatuse või nõukogu liikmele, mittetulundusühingu juhatuse liikmele, prokuristile, likvideerijale, pankrotihaldurile, audiitorile, revidendile, revisjonikomisjoni liikmele ja välismaa äriühingu filiaali juhatajale.
 

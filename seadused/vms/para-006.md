@@ -1,3 +1,3 @@
-# § 6. Eestis püsiv elamine
+# § 6. Püsivalt Eestis elamine
 
-Välismaalase püsiv Eestis elamine käesoleva seaduse tähenduses on välismaalase Eestis viibimine Eesti elamisloa või elamisõiguse alusel.
+Püsivalt Eestis elamine käesoleva seaduse tähenduses on välismaalase Eestis viibimine Eesti elamisloa või elamisõiguse alusel, kui tema peamine elukoht on Eestis.

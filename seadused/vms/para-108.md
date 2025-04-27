@@ -18,7 +18,7 @@
 
 - 7) [Kehtetu]
 
-- 8) on kahtlus, et välismaalase Eestis töötamise eesmärk ei vasta tegelikule eesmärgile, või
+- 8) on kahtlus, et välismaalase Eestis töötamise eesmärk ei vasta tegelikule eesmärgile;
 
 - 9) välismaalane, tööandja, kasutajaettevõtja või vastuvõttev üksus on esitanud valeandmeid menetluses tähtsust omavate asjaolude kohta, on kasutanud pettust või on esitanud võltsitud dokumente.
 
