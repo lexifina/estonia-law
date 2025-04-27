@@ -26,6 +26,8 @@
 
 - 11) menetlusalusele isikule mõistetud rahatrahvi määr või karistusseadustiku § 63 lõike 1 kohaldamisel rahatrahvi määr seadussätte alusel, mis näeb ette raskeima karistuse, või karistusseadustiku § 63 lõike 3 kohaldamisel rahatrahvi määrad iga väärteo eest eraldi;
 
+- 11¹) konfiskeerimise otsustus, kui konfiskeerimise otsustamine on kohtuvälise menetleja pädevuses;
+
 - 12) rahatrahvi tasumine ositi, järgides karistusseadustiku § 66 lõigetes 2 ja 3 sätestatut;
 
 - 13) asitõendina kasutatava, arestitud või muu äravõetud objektiga toimimise viis;
