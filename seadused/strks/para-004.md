@@ -8,7 +8,7 @@
 
 - 2) välisriigis asuva sõjalise kauba omandamine selle võõrandamiseks teise välisriiki.
 
-(3) Kahesuguse kasutusega kauba vahendus on vahendusteenus nõukogu määruse (EÜ) nr 428/2009 tähenduses, sealhulgas:
+(3) Kahesuguse kasutusega kauba vahendus on vahendusteenus Euroopa Parlamendi ja nõukogu määruse (EL) 2021/821 tähenduses, sealhulgas:
 
 - 1) tehingute üle läbirääkimiste pidamine või selliste tehingute korraldamine, mille eesmärk on kahesuguse kasutusega kauba müümine, ostmine või tarnimine Euroopa Liidu välisest riigist teise Euroopa Liidu välisesse riiki, või
 

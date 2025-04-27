@@ -10,9 +10,9 @@
 
 (5) Kahesuguse kasutusega kauba sisseveoks ei ole eriluba vaja.
 
-(6) Kahesuguse kasutusega kauba Euroopa Liidu sisese edasitoimetamise loale nõukogu määruse (EÜ) nr 428/2009 artikli 22 lõigetes 1 ja 2 nimetatud juhtudel kohaldatakse litsentsi kohta sätestatut.
+(6) Kahesuguse kasutusega kauba Euroopa Liidu sisese edasitoimetamise loale kohaldatakse Euroopa Parlamendi ja nõukogu määruse (EL) 2021/821 artikli 11 lõigetes 1 ja 2 nimetatud juhtudel litsentsi kohta sätestatut.
 
-(7) Kahesuguse kasutusega kauba ja käesoleva seaduse § 2 lõike 11 kohaselt strateegilise kaubana käsitatava kauba transiidiks ning vahenduseks on eriluba vaja üksnes nõukogu määruse (EÜ) nr 428/2009 artiklites 5 ja 6 sätestatud kaalutlustel ja strateegilise kauba komisjoni sellekohasel otsusel.
+(7) Kahesuguse kasutusega kauba ja käesoleva seaduse § 2 lõike 11 kohaselt strateegilise kaubana käsitatava kauba transiidiks ning vahenduseks on eriluba vaja üksnes Euroopa Parlamendi ja nõukogu määruse (EL) 2021/821 artiklites 6 ja 7 sätestatud kaalutlustel ja strateegilise kauba komisjoni sellekohasel otsusel.
 
 (8) Strateegilise kauba veoks vajalikud dokumendid või teave esitatakse tolliasutusele tolliformaalsuste käigus koos tollideklaratsiooniga või kauba vabastamiseks järelevalve alt.
 
