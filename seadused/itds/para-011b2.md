@@ -8,8 +8,8 @@
 
 (4) [Kehtetu]
 
-(5) Digitaalse isikutunnistuse taotluse võib isik või tema seaduslik esindaja esitada Eesti konsulaarametnikule, kes edastab selle isikusamasuse kontrollimise järel läbivaatamiseks Politsei- ja Piirivalveametile.
+(5) [Kehtetu]
 
-(6) Käesoleva paragrahvi lõikes 5 sätestatud juhtudel on isik või tema seaduslik esindaja kohustatud isiklikult pöörduma Eesti konsulaarametniku poole, kui talle ei ole eelnevalt välja antud muud käesoleva seaduse § 15 lõikes 4 sätestatud dokumenti.
+(6) [Kehtetu]
 
 (7) Biomeetriliste andmeteta dokumendi taotlemisel alla 15-aastasele või piiratud teovõimega täisealisele isikule ei pea tema seaduslik esindaja taotluse esitamiseks isiklikult pöörduma dokumendi väljaandmiseks pädevasse asutusse või Eesti konsulaarametniku poole, kui seaduslikule esindajale on välja antud käesoleva seaduse § 15 lõikes 4 nimetatud dokument või tal on kehtiv Eesti elamisluba.

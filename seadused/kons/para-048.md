@@ -1,5 +1,5 @@
-# § 48. Digitaalse isikutunnistuse taotluse edastamine ning digitaalse isikutunnistuse väljastamine
+# § 48. Digitaalse isikutunnistuse väljastamine
 
-(1) Konsulaarametnik edastab välisriigi kodaniku ja välismaalase digitaalse isikutunnistuse väljaandmise taotluse Politsei- ja Piirivalveametile isikut tõendavate dokumentide seaduse kohaselt.
+(1) [Kehtetu]
 
-(2) Konsulaarametnik väljastab digitaalse isikutunnistuse välisriigis viibivale välisriigi kodanikule ja välismaalasele isikut tõendavate dokumentide seaduse kohaselt.
+(2) Konsulaarametnik väljastab digitaalse isikutunnistuse välisriigis viibivale välisriigi kodanikule isikut tõendavate dokumentide seaduse kohaselt.
