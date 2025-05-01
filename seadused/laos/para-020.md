@@ -6,6 +6,8 @@ Laevahüpoteegi kanne peab sisaldama järgmisi andmeid:
 
 - 2) laevahüpoteegi rahaline suurus;
 
-- 3)--4)
+- 3) [Kehtetu]
+
+- 4) [Kehtetu]
 
 - 5) laevahüpoteegi liik, kui on tegemist ühishüpoteegiga.
