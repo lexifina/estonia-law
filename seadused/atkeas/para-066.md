@@ -8,29 +8,29 @@
 
 (4) Petrooleumi aktsiisimäär on 330,10 eurot 1000 liitri petrooleumi kohta.
 
-(5) Vedelgaasi aktsiisimäär on 65,01 eurot 1000 kilogrammi vedelgaasi kohta.
+(5) Vedelgaasi aktsiisimäär on 79,91 eurot 1000 kilogrammi vedelgaasi kohta.
 
 (5¹) Mootorivedelgaasi aktsiisimäär on 193 eurot 1000 kilogrammi mootorivedelgaasi kohta.
 
-(6) Diislikütuse aktsiisimäär on 399 eurot 1000 liitri diislikütuse kohta.
+(6) Diislikütuse aktsiisimäär on 428 eurot 1000 liitri diislikütuse kohta.
 
 (7) Eriotstarbelise diislikütuse aktsiisimäär on 21 eurot 1000 liitri eriotstarbelise diislikütuse kohta.
 
-(7¹) Kerge kütteõli aktsiisimäär on 399 eurot 1000 liitri kerge kütteõli kohta.
+(7¹) Kerge kütteõli aktsiisimäär on 428 eurot 1000 liitri kerge kütteõli kohta.
 
-(8) Raske kütteõli aktsiisimäär on 456 eurot 1000 kilogrammi raske kütteõli kohta.
+(8) Raske kütteõli aktsiisimäär on 490 eurot 1000 kilogrammi raske kütteõli kohta.
 
 (8¹) Raske kütteõli, mille tihedus temperatuuril 15 ºC on suurem kui 900 kilogrammi m³ kohta, viskoossus temperatuuril 40 ºC on suurem kui 5 mm²/s ja väävlisisaldus on suurem kui 0,5 massiprotsenti, aktsiisimäär on 58 eurot 1000 kilogrammi kohta.
 
-(9) Põlevkivikütteõli aktsiisimäär on 447 eurot 1000 kilogrammi põlevkivikütteõli kohta.
+(9) Põlevkivikütteõli aktsiisimäär on 481 eurot 1000 kilogrammi põlevkivikütteõli kohta.
 
 (9¹) Põlevkivikütteõli, mille tihedus temperatuuril 15 ºC on suurem kui 900 kilogrammi m³ kohta, viskoossus temperatuuril 40 ºC on suurem kui 5 mm²/s ja väävlisisaldus on suurem kui 0,5 massiprotsenti, aktsiisimäär on 57 eurot 1000 kilogrammi kohta.
 
-(10) Maagaasi aktsiisimäär on 47,81 eurot 1000 m³ maagaasi kohta.
+(10) Maagaasi aktsiisimäär on 56,42 eurot 1000 m³ maagaasi kohta.
 
-(10¹) Mootorimaagaasi aktsiisimäär on 41,83 eurot 1000 m³ mootorimaagaasi kohta.
+(10¹) Mootorimaagaasi aktsiisimäär on 43,66 eurot 1000 m³ mootorimaagaasi kohta.
 
-(10²) Veeldatud olekus mootorimaagaasi aktsiisimäär on 58,34 eurot 1000 kilogrammi nimetatud kütuse kohta.
+(10²) Veeldatud olekus mootorimaagaasi aktsiisimäär on 60,90 eurot 1000 kilogrammi nimetatud kütuse kohta.
 
 (10³) Maagaasi soodusaktsiisimäär energia aktsiisivabastuse luba omavale intensiivse gaasitarbimisega ettevõtjale on 11,30 eurot 1000 m³ maagaasi kohta.
 
@@ -40,7 +40,7 @@
 
 (11¹) Põlevkivi aktsiisimäär on 0,93 eurot põlevkivi ülemise kütteväärtuse gigadžauli kohta.
 
-(12) Elektrienergia aktsiisimäär on 1,45 eurot ühe megavatt-tunni elektrienergia kohta.
+(12) Elektrienergia aktsiisimäär on 2,1 eurot ühe megavatt-tunni elektrienergia kohta.
 
 (12¹) Elektrienergia aktsiisimäär energia aktsiisivabastuse luba omavale elektrointensiivsele ettevõtjale on 0,5 eurot ühe megavatt-tunni elektrienergia kohta (edaspidi elektrienergia soodusaktsiisimäär).
 
@@ -52,7 +52,7 @@
 
 (15) [Kehtetu]
 
-(16) Kütuse, mille KNi kaheksa numbrit on 2710 19 31 või 2710 19 35, aktsiisimäär on 399 eurot 1000 liitri kütuse kohta.
+(16) Kütuse, mille KNi kaheksa numbrit on 2710 19 31 või 2710 19 35, aktsiisimäär on 428 eurot 1000 liitri kütuse kohta.
 
 (17) Kütuse, mille KNi kaheksa numbrit on 2710 19 51 või 2710 19 55, aktsiisimäär on 58 eurot 1000 kilogrammi kohta.
 
