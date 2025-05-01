@@ -2,4 +2,4 @@
 
 Lootsimise nõuete rikkumise eest –
 
-karistatakse rahatrahviga kuni 100 trahviühikut.
+karistatakse rahatrahviga kuni 300 trahviühikut.

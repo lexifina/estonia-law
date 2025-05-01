@@ -1,8 +1,8 @@
-# § 68. Lootsitasu
+# § 68. Lootsitasu ja lootsitasu maksmise kord
 
 (1) [Kehtetu]
 
-(2) Kohustusliku lootsimise alas lootsimise eest maksab reeder lootsitasu.
+(2) Lootsimise eest maksab vastavalt lootsitellimusele lootsitasu reeder, laevaagent või sadamapidaja, välja arvatud käesoleva paragrahvi lõikes 5 nimetatud juhul.
 
 (2¹) Lootsitasu arvestamisel lähtutakse eesmärgist tagada lootsiteenuse katkematu, kvaliteetne ja jätkusuutlik pakkumine, tehes selleks vajalikke investeeringuid ning arvestades meremajanduse arengu tagamise vajadusega.
 
@@ -102,13 +102,15 @@
 
 (2⁵) Käesoleva paragrahvi lõigetes 2² ja 2³ nimetatud lootsitasu asemel rakendub lootsi väljakutse muutmise korral tellimuse muutmise tasu ning lootsi tellimuse tühistamise korral tellimuse tühistamise tasu, arvestades käesoleva paragrahvi lõikes 3 nimetatud erisusega.
 
-(2⁶) Kui tegemist on avamerelootsimisega või lootsimisega sadama akvatooriumil, Väinameres, õhtusel või öisel ajal, puhkepäevadel või riiklikel pühadel, samuti kui tegemist on mehitamata ujuvobjekti lootsimisega või esineb takistus lootsitavalt laevalt lahkumisel, lähtutakse lootsitasu arvestamisel asjakohastest erisustest.
+(2⁶) Kui tegemist on avamerelootsimisega või lootsimisega Väinameres, õhtusel või öisel ajal, puhkepäevadel või riiklikel pühadel, samuti kui tegemist on mehitamata ujuvobjekti lootsimisega või esineb takistus lootsitavalt laevalt lahkumisel, lähtutakse lootsitasu arvestamisel asjakohastest erisustest.
 
-(2⁷) Lootsitasu ning käesoleva paragrahvi lõikes 2⁴ nimetatud lisatasu, lõikes 2⁵ nimetatud tasu ning lõikes 2⁶ nimetatud erisuste määrad ja lootsitasu maksmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(2⁷) Lootsitasu ning käesoleva paragrahvi lõikes 2⁴ nimetatud lisatasu, lõikes 2⁵ nimetatud tasu ning lõikes 2⁶ nimetatud erisuste määrad kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Kui kapten on tellinud lootsi laevale selles laevaliikluse piirkonnas, kus lootsimine ei ole kohustuslik, ja loobub lootsi teenustest, maksab reeder lootsitasu kehtestatud tariifi järgi.
+(2⁸) Kui samaaegselt lootsitakse mitut laeva, makstakse iga lootsitava laeva eest lootsitasu käesoleva paragrahvi lõike 2⁷ alusel kehtestatud lootsitasu määradest lähtudes.
 
-(4) Reeder, kelle laev on vabastatud kohustuslikust lootsimisest ega kasuta lootsiteenust, ei maksa lootsitasu. Samuti on lootsitasu maksmisest vabastatud:
+(3) Kui loots on tellitud laevale selles laevaliikluse piirkonnas, kus lootsimine ei ole kohustuslik, ja lootsi teenusest loobutakse, maksab reeder või laevaagent lootsitasu käesoleva paragrahvi lõike 2⁷ alusel kehtestatud lootsitasu määradest lähtudes.
+
+(4) Laeva eest, mis on vabastatud kohustuslikust lootsimisest ega kasuta lootsiteenust, ei maksta lootsitasu. Samuti on lootsitasu maksmisest vabastatud:
 
 - 1) ujuvhospitalid ning õppe- ja uurimisprogramme täitvad laevad;
 
@@ -118,8 +120,46 @@
 
 - 4) laevad, mis on sisenenud sadamasse haigeid, laevaõnnetuse läbiteinud isikuid või surnuid maale tooma.
 
-(5) Käesoleva paragrahvi lõike 4 punktides 1–3 nimetatud laevadele lootsiteenuse osutamise eest tasub lootsitasu maksmisest vabastatud laeva võõrustav või kutsunud isik. Nimetatud juhtudel tasutakse lootsitasu 50 protsenti tasumäärast.
+(5) Käesoleva paragrahvi lõike 4 punktides 1–3 nimetatud laevadele lootsiteenuse osutamise eest tasub lootsitasu maksmisest vabastatud laeva võõrustav või kutsunud isik. Nimetatud juhtudel makstakse lootsitasu 50 protsenti käesoleva paragrahvi lõike 2⁷ alusel kehtestatud lootsitasu määradest lähtudes arvestatud lootsitasust.
 
-(6) Makseteatis, millega kohustatakse lootsitasu maksma, on täitedokument täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses. Kui Riigilaevastik määrab lootsitasu maksmiseks tähtaja, muutub lootsitasu täidetavaks nimetatud tähtaja lõppemisel. Täitedokumendile lisab kinnituse makseteatise täidetavuse kohta Riigilaevastik.
+(5¹) Lootsitasu laekub riigieelarvesse.
 
-(7) Kui reeder ei ole tasunud lootsitasu tähtaegselt, on ta kohustatud maksma tähtpäevaks tasumata summalt viivist 0,05 protsenti päevas, arvates lootsitasu täidetavaks muutumisest kuni kohase täitmiseni, kuid kogusummas mitte rohkem kui Riigilaevastiku poolt temale esitatud makseteatises märgitud lootsitasu.
+(5²) Lootsitasu arvestab ja makseteatise väljastab Riigilaevastik.
+
+(5³) Riigilaevastik esitab lootsitellimuses lootsitasu maksjana nimetatud isikule maksmisele kuuluva lootsitasu kohta makseteatise. Kui lootsitellimuses lootsitasu maksjana nimetatud isiku andmed on puudulikud või ebaõiged, esitab Riigilaevastik makseteatise laevaagendile.
+
+(5⁴) Makseteatis koostatakse lootsikviitungi andmete põhjal. Ühe makseteatise võib koostada ja esitada mitme lootsimise kohta.
+
+(5⁵) Makseteatis esitatakse lootsitasu maksjale 30 päeva jooksul lootsiteenuse osutamisest arvates.
+
+(5⁶) Makseteatisel näidatakse:
+
+- 1) makseteatise väljastaja nimetus;
+
+- 2) makseteatise koostaja ees- ja perekonnanimi ning ametinimetus;
+
+- 3) makseteatise koostamise kuupäev;
+
+- 4) lootsitasu maksja nimi, registrikood ja aadress;
+
+- 5) lootsikviitungi number ja väljaandmise kuupäev;
+
+- 6) lootsitud laeva nimi;
+
+- 7) tasumisele kuuluva lootsitasu suurus;
+
+- 8) makseteatise õiguslik ja faktiline alus;
+
+- 9) maksetähtpäev;
+
+- 10) hoiatus viivise maksmise kohustuse ja sundtäitmise rakendamise kohta, kui lootsitasu jäetakse tähtpäevaks tasumata.
+
+(5⁷) Makseteatis esitatakse lootsitasu maksjale elektroonilise mereinfosüsteemi kaudu.
+
+(5⁸) Lootsitasu maksmise tähtaeg on 30 päeva makseteatise elektroonilises mereinfosüsteemis kättesaadavaks tegemisest arvates.
+
+(6) Makseteatis, millega kohustatakse lootsitasu maksma, on täitedokument täitemenetluse seadustiku § 2 lõike 1 punkti 21 tähenduses. Kui makseteatise saanud isik ei ole maksnud lootsitasu tähtaegselt, muutub lootsitasu täidetavaks käesoleva paragrahvi lõikes 5⁸ nimetatud tähtaja lõppemisel. Täitedokumendile lisab kinnituse makseteatise täidetavuse kohta Riigilaevastik.
+
+(7) Kui makseteatise saanud isik ei ole tasunud lootsitasu tähtaegselt, on ta kohustatud maksma tähtpäevaks tasumata summalt viivist 0,05 protsenti päevas, arvates lootsitasu täidetavaks muutumisest kuni kohase täitmiseni, kuid kogusummas mitte rohkem kui Riigilaevastiku poolt temale esitatud makseteatises märgitud lootsitasu.
+
+(8) Lootsiteenuse osutaja võib keelduda laevale lootsiteenuse osutamisest, kui reederi sama või mõne teise laeva varasema lootsimise eest väljastatud makseteatisel näidatud lootsitasu maksetähtpäev on möödunud, kuid lootsitasu on maksmata.

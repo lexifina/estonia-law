@@ -16,7 +16,7 @@
 
 - 7) IBC koodeksi tähenduses X kategooria keskkonnaohtlike kemikaalide sattumine vette koguses 0,5 tonni või enam.
 
-(2) Raske laevaõnnetus on laevaõnnetus, mida ei käsitata väga raske laevaõnnetusena ning millega kaasneb tulekahju, plahvatus, kokkupõrge, laeva madalikule sõit, tormikahjustus, jääkahjustus, kere mõranemine või arvatav kere vigastus või muu selline, mille tagajärjeks on:
+(2) Raske laevaõnnetus on laevaõnnetus, mida ei käsitata väga raske laevaõnnetusena ning millega kaasneb tulekahju, plahvatus, kokkupõrge, laeva madalale sõit, tormikahjustus, jääkahjustus, kere mõranemine või arvatav kere vigastus või muu selline, mille tagajärjeks on:
 
 - 1) laeva peajõuseadmete töövõimetus, ulatuslikud eluruumide vigastused, tõsised konstruktsioonilised vigastused, nagu näiteks läbivad veealused kere vigastused, mis muutsid laeva merekõlbmatuks või sisevetel sõidukõlbmatuks;
 
@@ -26,4 +26,6 @@
 
 (3) Kerge laevaõnnetus on laevaõnnetus, mida ei käsitata väga raske või raske laevaõnnetusena.
 
-(4) Ohtlik juhtum on sündmus või sündmuste jada, mis ei ole laevaõnnetus ja mis on aset leidnud seoses laeva kasutamisega ning mis ohustab, või juhul, kui ei rakendata meetmeid, võib kahjustada laeva, selle pardal asuvaid inimesi või teisi inimesi või keskkonda.
+(4) Ohtlik juhtum on sündmus või sündmuste jada, mis ei ole laevaõnnetus ja mis on aset leidnud otseselt seoses laeva käitamisega ning mis ohustas, või kui seda ei oleks kõrvaldatud, ohustaks laeva, selle pardal asuvaid inimesi või muid isikuid või keskkonda.
+
+(5) Ohtlik juhtum ei hõlma tahtlikku tegu või tegevusetust, mille eesmärk on ohustada laeva, füüsilist isikut või keskkonda.

@@ -26,7 +26,7 @@
 
 - 2) laeva ja siseveelaeva nõuetekohane mehitatus;
 
-- 3) laeva nõuetekohane lastimine, lossimine ja ballastimine;
+- 3) laeva nõuetekohane lastimine, lossimine, ballastimine ja punkerdamine;
 
 - 4) laeva elukeskkonna nõuetekohasus;
 

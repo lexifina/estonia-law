@@ -2,4 +2,4 @@
 
 Lootsimisel tööandjale, Transpordiametile või sadamakaptenile lootsimispiirkonnas meresõitu ohustavatest muutustest või takistustest või lootsitava laevaga juhtunud laevaõnnetusest või merereostusest teatamata jätmise eest –
 
-karistatakse rahatrahviga kuni 100 trahviühikut.
+karistatakse rahatrahviga kuni 300 trahviühikut.

@@ -18,6 +18,8 @@
 
 - 7) Eesti Vabariigi sõjalaevad;
 
+- 7¹) Põhja-Atlandi Lepingu Organisatsiooni liikmesriigi ja muu välisriigi, kellega Eesti teeb sõjalist koostööd, sõjalaevad ning ranniku- ja piirivalve ja reostustõrje funktsiooni täitvad Euroopa Liidu liikmesriigi ja Euroopa Majanduspiirkonna liikmesriigi laevad, välja arvatud juhul, kui laev kasutab sadama akvatooriumil manööverdamiseks või sadamasse sisenemiseks või sealt väljumiseks vedurlaeva teenust või kui lootsiteenust nõuab sadamapidaja;
+
 - 8) käesoleva seaduse § 55 lõike 2 alusel kehtestatud lootsimise korras määratud ankrualale saabuvad ja sealt lahkuvad laevad.
 
 (1¹) Käesoleva paragrahvi lõike 1 punktis 1¹ nimetatud sadamateenuste osutamisega seotud laeva reeder peab vabastuse saamiseks teatama Transpordiametile ja käesoleva seaduse § 56 lõikes 1 nimetatud lootsiteenuse osutajale laeva nime, IMO numbri, lipuriigi ja kogumahutavuse vähemalt viis tööpäeva enne nimetatud laevaga sadamateenuse osutamise alustamist sadamas.

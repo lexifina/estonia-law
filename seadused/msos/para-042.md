@@ -16,7 +16,7 @@
 
 (2) Ohtlikku lasti ei pakuta vedamiseks ega võeta laeva pardale enne, kui kaptenile või reederile on esitatud ohtliku lasti ja iga ohtliku osalasti kohta deklaratsioon (edaspidi ohtliku lasti deklaratsioon) paberil või muus kirjalikku taasesitamist võimaldavas vormis. Ohtliku lasti deklaratsiooni esitamise kohustus on lastisaatjal või tema volitatud esindajal.
 
-(2¹) Kui rahvusvahelise laevade põhjustatava merereostuse vältimise konventsiooni II lisa reegli 16 kohaselt on kemikaalitankeri lossimisel nõutud lastioperatsioonide ülevaatus, peab ülevaatuse läbi viima Transpordiameti järelevalveametnik.
+(2¹) Kui rahvusvahelise laevade põhjustatava merereostuse vältimise konventsiooni II lisa reegli 16 kohaselt on kemikaalitankeri lossimisel nõutud lastioperatsioonide ülevaatus, viib ülevaatuse läbi käesoleva seaduse § 10 punkti 1 kohase majandustegevusteate esitanud ettevõtja või Transpordiameti järelevalveametnik.
 
 (2²) Transpordiameti järelevalveametniku poolt läbiviidud kemikaalitankeri lastioperatsioonide ülevaatuse eest tasub reeder riigilõivu kümne tööpäeva jooksul pärast ülevaatuse toimumist.
 

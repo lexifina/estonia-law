@@ -14,7 +14,7 @@
 
 - 3) vanemmereloots – laevade lootsimine lootsimispiirkonna ulatuses ilma piiranguteta;
 
-- 4) avamereloots – laevade lootsimine väljaspool lootsimispiirkonda Läänemere ulatuses.
+- 4) avamereloots – laevade lootsimine väljaspool kohustusliku lootsimise ala Läänemere ulatuses.
 
 (3) [Kehtetu]
 

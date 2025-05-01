@@ -2,7 +2,7 @@
 
 (1) Väikelaevade, alla 12-meetrise kogupikkusega laevade ja jettide registreerimise või kasutamise nõuete rikkumise eest –
 
-karistatakse rahatrahviga kuni 200 trahviühikut.
+karistatakse rahatrahviga kuni 300 trahviühikut.
 
 (2) Sama teo eest, kui sellega on tekitatud:
 

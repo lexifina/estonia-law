@@ -50,7 +50,7 @@
 
 (12) [Kehtetu]
 
-(13) Sadama ja sadamarajatise turvaplaanides kajastatavate teemade täpsustatud loetelu kehtestab valdkonna eest vastutav minister määrusega.
+(13) [Kehtetu]
 
 (14) Sadama ja sadamarajatise turvaplaanide ning nendes tehtud muudatuste läbivaatamise eest tuleb tasuda riigilõivu.
 

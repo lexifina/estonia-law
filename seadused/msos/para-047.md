@@ -6,13 +6,17 @@
 
 (3) Üldkasutatava veetee ja sisevete hüdrograafilist mõõdistamist korraldab Transpordiamet.
 
+(3¹) Üldkasutataval veeteel paigaldab, hooldab, haldab ja arendab ujuvmärke ning hooldab, haldab ja arendab püsimärkide tulesid ning satelliitidel põhineva asukoha määramise süsteemi diferentsiaalsüsteemi ja maapealset kesklaine raadionavigatsioonisüsteemi Riigilaevastik.
+
+(3²) Piiriveekogul paigaldab ujuvaid piirimärke Politsei- ja Piirivalveameti määratud asukohtadesse ning hooldab, haldab ja arendab neid piirimärke Riigilaevastik.
+
 (4) Üldkasutataval veeteel korraldab navigatsioonimärgistuse ja laevateede projekteerimist, rajamist, hooldamist ning haldamist Transpordiamet. Laevatee paiknemisest, selle parameetritest ja märgistusest ning nende muutustest teavitab veeliiklejaid Transpordiamet.
 
-(4¹) Hüdrograafilise mõõdistustöö tegemiseks on vaja Transpordiameti luba. Pärast töö tegemist tuleb Transpordiametile heakskiitmiseks esitada mõõdistustöö aruanne. Transpordiamet keeldub loa andmisest või aruande heakskiitmisest, kui kavandatav või tehtud mõõdistustöö ei võimalda tagada ohutut veeliiklust või kui mõõdistustehnoloogia ja -metoodika ei võimalda saavutada nõutud täpsusklassile vastavaid tulemusi.
+(4¹) Hüdrograafilise mõõdistustöö tegemiseks on vaja Transpordiameti luba. Pärast töö tegemist tuleb Transpordiametile heakskiitmiseks esitada mõõdistustöö aruanne.
 
 (4²) Navigatsiooniteabes võib kasutada üksnes heakskiidetud mõõdistustöö aruandes kajastatud mõõdistusandmeid.
 
-(4³) Navigatsioonimärgistuse rajamiseks, paigaldamiseks, muutmiseks ja eemaldamiseks on vaja Transpordiameti luba. Transpordiamet keeldub loa andmisest, kui navigatsioonimärgistuse projekteerimisel ei ole lähtutud või eemaldamisel ei lähtuta ohutu meresõidu põhimõtetest ja tavadest. Eeldatakse, et navigatsioonimärgistuse rajamine, paigaldamine, muutmine või eemaldamine vastab ohutu meresõidu põhimõtetele ja tavadele, kui projekteerimisel või eemaldamisel on lähtutud Rahvusvahelise Tuletornide ja Meremärkide Administratsioonide Assotsiatsiooni (IALA) ning Maailma Veetransporditaristu Liidu (PIANC) juhenditest ja soovitustest.
+(4³) Navigatsioonimärgistuse rajamiseks, muutmiseks ja tühistamiseks on vaja Transpordiameti luba. Transpordiamet keeldub loa andmisest, kui navigatsioonimärgistuse projekteerimisel ei ole lähtutud või tühistamisel ei lähtuta ohutu meresõidu põhimõtetest ja tavadest. Eeldatakse, et navigatsioonimärgistuse rajamine, muutmine või tühistamine vastab ohutu meresõidu põhimõtetele ja tavadele, kui projekteerimisel või tühistamisel on lähtutud Rahvusvahelise Navigatsioonimärkide Organisatsiooni (IALA) ning Maailma Veetransporditaristu Liidu (PIANC) juhenditest ja soovitustest.
 
 (4⁴) Navigatsiooniteabes avaldatava navigatsioonimärgistuse kiidab pärast selle rajamist, paigaldamist ja muutmist heaks Transpordiamet. Transpordiamet keeldub navigatsioonimärgistuse heakskiitmisest, kui see ei vasta käesoleva paragrahvi lõikes 4³ nimetatud loa taotlemisel esitatud projektile.
 
@@ -22,10 +26,20 @@
 
 (4⁷) Hüdrograafia infosüsteemi ja navigatsioonimärkide andmekogu vastutav töötleja on Transpordiamet.
 
-(5) Hüdrograafiliste mõõdistustööde loetelu, loa andmise ja mõõdistustöö aruande heakskiitmise korra ning nõuded mõõdistustöö tegemisele kehtestab valdkonna eest vastutav minister määrusega.
+(5) Hüdrograafiliste mõõdistustööde loetelu, loa taotlemise, andmise ja mõõdistustöö aruande heakskiitmise korra ning nõuded mõõdistustöö tegemisele kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Navigatsioonimärgistuse rajamise, paigaldamise ja muutmise ning märgistusest teavitamise nõuded ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(5¹) Transpordiamet keeldub hüdrograafilise mõõdistustöö loa andmisest või hüdrograafilise mõõdistustöö aruande heakskiitmisest, kui:
+
+- 1) kavandatav või tehtud mõõdistustöö ei võimalda tagada ohutut veeliiklust või
+
+- 2) mõõdistustehnoloogia ja -metoodika ei võimalda saavutada nõutud täpsusklassile vastavaid tulemusi.
+
+(5²) Transpordiamet kooskõlastab hüdrograafilise mõõdistustöö loa andmise Kaitseväe ja Kaitsepolitseiametiga. Loa andmisest keeldutakse, kui mõõdistustöö tegija või tegemine võib ohustada riigi julgeolekut.
+
+(6) Navigatsioonimärgistuse rajamise, muutmise ja tühistamise ning märgistusest teavitamise nõuded ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Hüdrograafia infosüsteemi põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+
+(7¹) Hüdrograafia infosüsteemi vastutav töötleja keeldub infosüsteemist andmete väljastamisest, kui see võib ohustada riigi julgeolekut. Infosüsteemi vastutav töötleja kooskõlastab taotletavate andmete väljastamise Kaitseväe ja Kaitsepolitseiametiga enne andmete väljastamist.
 
 (8) Navigatsioonimärkide andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.

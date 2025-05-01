@@ -52,7 +52,9 @@ Käesoleva seaduse tähenduses on:
 
 - 21) rahvusvaheline meresõit – meresõit väljaspool kohalikku rannasõitu, mille ajal sisenetakse välisriigi sadamasse, ja meresõit väljaspool lähisõitu;
 
-- 22) lähisõit – meresõit Läänemerel, sisenemiseta Kieli kanalisse ja jäädes Kattegati väinas Skageni neeme paralleelist lõuna poole;
+- 22) lähisõit – meresõit Läänemerel sisenemiseta Kieli kanalisse;
+
+- 22¹) Läänemeri – mereala koos Põhjalahe ja Soome lahega, mis piirneb Kattegati väinas Skageni neeme paralleeliga 57º44.8' N;
 
 - 23) sõidupiirkond – laeva või väikelaeva lubatud kaugenemine sadamast, varjumispaigast või kaldast, mis piirangu korral määratakse meremiilides, laevatatavatel sisevetel kilomeetrites ja mille määramisel arvestatakse laeva või väikelaeva konstruktsiooni, seadmeid, püstuvuse näitajaid, ohutusvarustust ning varusid;
 
@@ -100,4 +102,8 @@ Käesoleva seaduse tähenduses on:
 
 - 42) merematkelaev – vähemalt 60 tundi kestvat ja lisaks reisi algus- ja lõpp-punktile veel vähemalt kahte sadamat külastav organiseeritud huvireisi sooritav reisilaev, mis ei osale regulaarses liiniliikluses, ei vea kaupa ning ei võta huvireisi jooksul peale ega lase maale liinireisijaid;
 
-- 43) oluline lainekõrgus – konkreetsel ajavahemikul täheldatud lainete kõrgeima kolmandiku keskmine kõrgus.
+- 43) oluline lainekõrgus – konkreetsel ajavahemikul täheldatud lainete kõrgeima kolmandiku keskmine kõrgus;
+
+- 44) punkerdamine – laeva varustamine mootorikütuse või -õlidega, sealhulgas alternatiiv- ja taastuvkütustega;
+
+- 45) punkerdaja – punkerdamise teenust osutav ettevõtja.
