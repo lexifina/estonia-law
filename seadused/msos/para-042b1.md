@@ -12,7 +12,7 @@
 
 - 5) sihtsadamasse või lootsi laevalemineku ja laevalt mahatuleku kohta saabumise eeldatavast ajast kõrvalekaldumisest kolme või rohkema tunni võrra teavitatakse sihtsadamat ja Transpordiametit.
 
-(2) Kui rahvusvahelisi regulaarreise teostatakse kahe või enama riigi vahel, millest vähemalt üks on Eesti, võib Transpordiamet reederi taotlusel taotleda teistelt liikmesriikidelt erandi tegemist, kui täidetud on käesoleva paragrahvi lõike 1 punktides 2–5 sätestatud tingimused.
+(2) Kui rahvusvahelisi regulaarreise teostatakse kahe või enama Euroopa Liidu liikmesriigi vahel, millest vähemalt üks on Eesti, võib Transpordiamet reederi taotlusel taotleda teistelt liikmesriikidelt erandi tegemist, kui täidetud on käesoleva paragrahvi lõike 1 punktides 2–5 sätestatud tingimused.
 
 (3) Erandi tegemise tingimuste rikkumise korral lõpetab Transpordiamet viivitamata erandi tegemise või taotleb selle lõpetamist käesoleva paragrahvi lõikes 2 sätestatud juhul asjaomaselt Euroopa Liidu liikmesriigilt.
 

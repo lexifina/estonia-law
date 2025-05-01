@@ -38,7 +38,7 @@
 
 (9⁴) Kalapüügil on veekogul keelatud takistada veeliiklust navigatsiooniteabes avaldatud laevateel ja ankrualal. Merel ning Peipsi, Lämmi-, Pihkva ja Võrtsjärves, kui laevatee külgi ei ole avaldatud, ei tohi takistada veeliiklust lähemal kui 150 meetrit laevatee teljest.
 
-(10) Laeva kapten ja väikelaeva või muu veesõiduki juht on kohustatud esimesel võimalusel teatama kahjustatud või teisaldatud navigatsioonimärgist, navigatsioonimärgistuse tulede kustumisest, ettenähtud asukohast äratriivimisest või muudest veeteel avastatud ohtudest Transpordiametile ning avastatud reostusest politseiasutusele.
+(10) Laeva kapten ja väikelaeva või muu veesõiduki juht on kohustatud esimesel võimalusel teatama kahjustatud või teisaldatud navigatsioonimärgist, navigatsioonimärgistuse tulede kustumisest, ettenähtud asukohast äratriivimisest või muudest veeteel avastatud ohtudest Transpordiametile.
 
 (11) Veesõiduki kinnitamine navigatsioonimärgi külge ja navigatsioonimärgi kahjustamine on keelatud.
 

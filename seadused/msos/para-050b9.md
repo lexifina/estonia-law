@@ -2,7 +2,7 @@
 
 (1) Veeteetasu maksmisest on vabastatud:
 
-- 1) Eesti Vabariigile kuuluvad haldusülesandeid täitvad laevad;
+- 1) Eesti Vabariigi riigihaldusülesandeid täitvad laevad;
 
 - 2) Eesti Vabariigi sõjalaevad;
 

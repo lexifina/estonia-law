@@ -24,7 +24,7 @@
 
 (5²) Mereõppeasutuse õppurite tasemeõppe (kutse- ja kõrgharidus) ning täienduskoolituse õppekava läbimise eksami vastuvõtmiseks moodustab mereõppeasutus eksamikomisjoni.
 
-(5³) Meresõidudiplomi taotleja peab omama kutsekvalifikatsiooni vastavat taset ning kõrgharidust, mille omandamisel ta on saanud teadmised ja praktilised oskused valitud ametikohal töötamiseks, järgmiste meresõidudiplomite saamiseks:
+(5³) Meresõidudiplomi taotlejal peab olema kutsekvalifikatsiooni vastav tase ja kõrgharidus, mille omandamisel ta on saanud teadmised, arusaamad, kogemused ja pädevuse valitud ametikohal töötamiseks ning mis vastab meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelise konventsiooni reeglile II/2 või III/2 ja Transpordiameti heakskiidetud õppekavale, järgmiste meresõidudiplomite saamiseks:
 
 - 1) väiksema kui 3000-se kogumahutavusega laeva vanemtüürimehe meresõidudiplom;
 
@@ -54,9 +54,9 @@
 
 - 3) mereväe õppeasutuse lõpetanule meresõidudiplomi või kutsetunnistuse väljastamisel;
 
-- 3¹) välisriigis väljastatud meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelisele konventsioonile vastava meresõidudiplomi vahetamisel samaväärse Eesti meresõidudiplomi vastu;
+- 3¹) meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelisele konventsioonile vastava välisriigis väljastatud meresõidudiplomi alusel samaväärse Eesti meresõidudiplomi taotlemisel, arvestades käesoleva paragrahvi lõikes 6¹ sätestatut;
 
-- 3²) isikutel, kellel on kehtiv e-residendi digitaalne isikutunnistus, on enne käesolevas lõikes nimetatud hindamisi läbitud erialane täiendusõpe;
+- 3²) [Kehtetu]
 
 - 4) muudel seaduses ja meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud juhtudel.
 
@@ -78,6 +78,10 @@
 
 - 7) laeva turvaülema tunnistus.
 
+(5⁹) Kutsekvalifikatsiooni kõrgema taseme Eesti meresõidudiplomi või kutsetunnistuse taotlemiseks vajaliku meresõidupraktikana arvestatakse Eesti meresõidudiplomi või kutsetunnistusega käesoleva paragrahvi lõike 1 alusel kehtestatud nõuete kohaselt läbitud meresõidupraktikat.
+
 (6) Transpordiamet tunnustab Euroopa Liidu liikmesriigi ja Euroopa Majanduspiirkonna lepingu osalisriigi poolt nõuetekohaselt väljastatud meresõidudiplomeid, kutsetunnistusi, kinnituslehti, tervisetõendeid ning teisi tunnistusi.
+
+(6¹) Välisriigis omandatud kutse korral hindab Transpordiamet välisriigi mereõppeasutuse õppekava mahu ja õppeperioodi vastavust meremeeste väljaõppe, diplomeerimise ja vahiteenuste aluste rahvusvahelise konventsiooni ja käesoleva paragrahvi lõike 1 alusel kehtestatud nõuetele. Kui õppekava sisu ja maht või meresõidupraktika või muu praktika ei ole samaväärne, siis tuleb Eesti meresõidudiplomi või kutsetunnistuse taotlejal läbida puuduolevas osas täiendusõpe või meresõidupraktika või muu praktika ja esitada vastava õppe või praktika läbimist tõendav dokument Transpordiametile.
 
 (7) Laevapere liikme kutseeksamile registreerimise ja kutseeksami vastuvõtmise eest ning laevapere liikme meresõidudiplomi ja kutsetunnistuse, täienduskoolituse läbimist tõendava tunnistuse või tõendi, soodustusloa ning siseveelaeva laevajuhi diplomi väljastamise eest tuleb tasuda riigilõivu.

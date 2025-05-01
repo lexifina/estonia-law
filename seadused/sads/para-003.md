@@ -1,4 +1,4 @@
-# § 3. Sadamateenus
+# § 3. Sadamateenus ja sadama lisateenus
 
 (1) Sadamateenusena käsitatakse järgmisi sadamas teostatavaid tegevusi:
 
@@ -17,3 +17,7 @@
 - 7) laevajäätmete vastuvõtmine.
 
 (2) Sadamateenusena käsitatakse ka neid käesoleva paragrahvi lõikes 1 nimetatud tegevusi, mida ei osutata teistele isikutele.
+
+(3) Sadama lisateenusena käsitatakse sadamas teostatavaid avalikkusele suunatud tegevusi sõltuvalt sadama tegevuse eesmärgist.
+
+(4) Sadama lisateenuste loetelu kehtestab valdkonna eest vastutav minister määrusega.

@@ -10,22 +10,24 @@
 
 - 4) laevahukk, eeldatav hukk või hülgamine;
 
-- 5) laeva kahjustamine;
+- 5) laeva kahjustamine, mis mõjutab oluliselt laeva konstruktsioonilist terviklikkust, toimivust või käitamiskarakteristikuid ning nõuab olulise komponendi suuremahulist remonti või väljavahetamist või mis toob kaasa laeva hävimise;
 
-- 6) laeva madalikule sõit või vigastamine või laeva osalemine kokkupõrkes;
+- 6) laeva madalale sõit või juhitavuse või käikuvuse kaotus või laeva osalemine kokkupõrkes;
 
-- 7) kaldaehitise, navigatsioonimärgi või hüdrotehnilise rajatise kahjustamine;
+- 7) meretaristu kahjustamine, mis võib tõsiselt ohustada laeva, teist laeva või füüsilist isikut ning mis mõjutab oluliselt meretaristu konstruktsioonilist terviklikkust, toimivust või käitamiskarakteristikuid ning nõuab olulise komponendi suuremahulist remonti või väljavahetamist või mis toob kaasa meretaristu hävimise;
 
-- 8) keskkonnareostus.
+- 8) tõsine keskkonnakahju või tõsise keskkonnakahju tekkimise võimalus, mis tuleneb laeva või laevade kahjustamisest.
 
 (2) Laevaõnnetusena ei käsitata:
 
-- 1) laeva või selle seadme kahjustust või riket, mis ei põhjusta laeva meresõiduomaduste või sisevetel sõiduomaduste kaotust, kui lisaülevaatuse või volitatud klassifikatsiooniühingu inspekteerimise tulemusena ei peatata tunnistuste kehtivust ja kui laeva ei ole vaja kohe remontida või kui kaldaehitist või navigatsioonimärki ei viida ekspluatatsioonist välja;
+- 1) laeva või selle seadme kahjustust või riket, kui lisaülevaatuse tulemusena ei peatata laeva tunnistuste kehtivust ja kui laeva ei ole vaja kohe remontida;
 
 - 2) käesoleva paragrahvi lõikes 1 nimetatud sündmust, mis toimus ekspluatatsioonist väljaviidud laeval;
 
 - 3) üksnes lastikaotust;
 
-- 4) laeva või selle seadmete kahjustust või riket, mis põhjustas laeva lühiajalise meresõiduomaduste kaotuse, kuid millega ei kaasnenud muid laeva kahjustusi ega inimese vigastust või surma;
+- 4) [Kehtetu]
 
-- 5) madalikule sõitu sisevetel, kui laev sai madalikult lahti omal jõul ja kahjustusteta ning see ei takistanud veeliiklust.
+- 5) madalale sõitu sisevetes, kui laev sai madalalt lahti omal jõul ja kahjustusteta ning see ei takistanud veeliiklust;
+
+- 6) tahtlikku tegu või tegevusetust, mille eesmärk on ohustada laeva, füüsilist isikut või keskkonda.

@@ -18,7 +18,7 @@
 
 - 2) töötab teisaldataval ujuvvahendil;
 
-- 3) töötab sõjalaeval või politseiasutuse või muul riigihaldusülesandeid täitval laeval;
+- 3) töötab sõjalaeval või muul riigihaldusülesandeid täitval laeval;
 
 - 4) töötab laeval, millega tehakse vaid kohalikes huvides piiratud ulatuses laevareise, mille puhul kaugus lähtepunktist ei ole ühelgi juhul rohkem kui kümme kilomeetrit, või
 

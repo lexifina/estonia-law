@@ -10,6 +10,8 @@
 
 (5) Käesoleva paragrahvi lõigete 3 ja 4 tähenduses on sadama külastus üks sadamasse sissesõit ja väljasõit, kusjuures laevaga manööverdab üksnes kapten või vanemtüürimees, kellele taotletakse lootsitasõidu luba.
 
+(5¹) Käesoleva paragrahvi lõigetes 3 ja 4 nimetatud lootsi juhendamisel sadama külastamiseks tuleb esitada lootsitellimus ja maksta lootsitasu kehtestatud tasumäärade järgi.
+
 (6) Lootsitasõidu loa saamiseks tuleb laeva kaptenil või vanemtüürimehel sooritada lootsitasõidu eksam. Lootsitasõidu eksami korraldab Transpordiamet. Lootsitasõidu eksam koosneb teoreetilisest ja praktilisest osast. Eksam sooritatakse eesti keeles.
 
 (6¹) Kui taotletakse lootsitasõidu luba ja lootsitasõidu vaheaeg ei ole üle 12 kuu, tuleb loa saamiseks sooritada lootsitasõidu eksami teoreetiline osa. Lootsitasõidu loa taotlemisel ei kohaldata käesoleva paragrahvi lõikeid 3 ja 4, kui varem väljastatud lootsitasõidu loa kehtivusaja lõppemisest on möödunud kuni 24 kuud.
@@ -18,6 +20,6 @@
 
 (8) Lootsitasõidu luba kehtib ainult selles sadamas, mille kohta sooritati lootsitasõidu eksam.
 
-(9) Lootsitasõidu loa väljaandmise, kehtivuse peatamise ja kehtetuks tunnistamise ning kapteni ja vanemtüürimehe eksamineerimise korra ning eksamiküsimuste teemade loetelu ja loale kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
+(9) Lootsitasõidu loa taotlemise, väljaandmise, kehtivuse peatamise ja kehtetuks tunnistamise ning kapteni ja vanemtüürimehe eksamineerimise korra ning eksamiküsimuste teemade loetelu ja loale kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (10) Lootsitasõidu eksami vastuvõtmise eest ning lootsitasõidu loa väljastamise eest tuleb tasuda riigilõivu.

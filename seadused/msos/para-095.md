@@ -12,7 +12,7 @@
 
 (6) Alla 15 m kogupikkusega kalalaevadele antud mõõtekirjad tuleb käesoleva seaduse § 3 lõike 3 alusel kehtestatud tingimustele vastava mõõtekirja vastu ümber vahetada 2004. aasta 1. maiks.
 
-(7) Käesoleva seaduse § 20 lõiget 5³ ei rakendata isikute suhtes, kes on lõpetanud mereõppeasutuse või on asunud õppima mereõppeasutuses enne 2005. aasta 1. juulit.
+(7) [Kehtetu]
 
 (8) Transpordiamet on pädev asutus ja täidab administratsiooni kohustusi laevade ja laevapere liikmete osas järgmiste IMO konventsioonide mõistes, millega Eesti Vabariik on ühinenud:
 

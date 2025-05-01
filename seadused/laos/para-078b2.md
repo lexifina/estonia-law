@@ -1,6 +1,6 @@
 # § 78². Laeva arestimine
 
-(1) Laev arestitakse käesoleva seaduse §-s 78¹ nimetatud merinõude alusel. Laeva arestimisele hagi tagamise abinõuna kohaldatakse tsiviilkohtumenetluse hagi tagamise sätteid, arvestades käesolevas seaduses kehtestatud erisusi.
+(1) Laeva võib arestida käesoleva seaduse §-s 78¹ nimetatud merinõude täitmise tagamiseks üksnes rahvusvahelises laevade arestimise konventsioonis sätestatud tingimustel. Laeva arestimisele hagi tagamise abinõuna kohaldatakse tsiviilkohtumenetluse hagi tagamise sätteid, arvestades käesolevas seaduses kehtestatud erisusi.
 
 (2) Arestida võib laeva, mille suhtes on kohtule esitatud avaldus merinõude tagamiseks, kui:
 
@@ -14,7 +14,13 @@
 
 - 5) nõue on suunatud laeva omaniku või reederi vastu ja see on tagatud merivõlaga.
 
-(3) Arestida võib merinõude põhjustanud laeva omaniku või seda laeva laevapereta või ajaprahi- või reisiprahilepinguga prahtinud isiku igat laeva, välja arvatud juhul, kui nõue tuleneb laeva omandiõiguse või valduse vaidlustest.
+(3) Arestida võib igat laeva, mis on aresti seadmise ajal selle isiku omandis, kes vastutab merinõude täitmise eest ja kes oli nõude tekkimise ajal:
+
+- 1) selle laeva omanik, mille vastu merinõue tekkis, või
+
+- 2) selle laeva laevapereta prahtija, ajaprahtija või reisiprahtija, mille vastu merinõue tekkis.
+
+(3¹) Käesoleva paragrahvi lõiget 3 ei kohaldata laeva omandiõiguse või valdusega seotud nõuete suhtes.
 
 (4) Kui laev on arestitud või ta on aresti alt vabastatud kas tagatise andmisel või muul põhjusel, ei või laeva sama hagi tagamiseks enam arestida, välja arvatud juhul, kui:
 

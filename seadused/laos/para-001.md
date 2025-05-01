@@ -4,6 +4,6 @@
 
 (2) Asjaõiguste tekkimine, muutmine ja lõppemine kinnistatud laevale toimub vastavalt käesolevale seadusele.
 
-(3) Merivõlgade tekkimine ja lõppemine toimub vastavalt käesolevale seadusele ja rahvusvahelisele konventsioonile, millega Eesti on ühinenud, sõltumata sellest, kas merivõlaga tagatud nõue on suunatud kinnistatud või kinnistamata laeva vastu.
+(3) Merivõlgade tekkimine ja lõppemine toimub vastavalt käesolevale seadusele ja rahvusvahelisele merivõlgade ja pantide konventsioonile, sõltumata sellest, kas merivõlaga tagatud nõue on suunatud kinnistatud või kinnistamata laeva vastu.
 
-(4) Nii kinnistatud kui ka kinnistamata laeva arestimine merinõude ja hagi tagamiseks toimub vastavalt käesolevale seadusele ja rahvusvahelisele konventsioonile, millega Eesti on ühinenud.
+(4) Nii kinnistatud kui ka kinnistamata laeva arestimine merinõude ja hagi tagamiseks toimub vastavalt käesolevale seadusele ja rahvusvahelisele laevade arestimise konventsioonile.

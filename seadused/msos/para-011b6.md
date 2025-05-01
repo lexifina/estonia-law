@@ -14,7 +14,7 @@
 
 - 6) aktiga tutvunud isiku allkiri.
 
-(2) Mittevastavuse kõrvaldamiseks määrab Transpordiamet kooskõlastatult reederiga mittevastavuse kõrvaldamise meetmed ja tähtaja. Mittevastavuse kõrvaldamise maksimaalne tähtaeg on kolm kuud. Reeder vastutab mittevastavuse kõrvaldamiseks vajalike meetmete rakendamise eest.
+(2) Mittevastavuse kõrvaldamiseks määrab Transpordiamet kooskõlastatult reederiga mittevastavuse kõrvaldamise meetmed ja tähtaja. Reeder vastutab mittevastavuse kõrvaldamiseks vajalike meetmete rakendamise eest.
 
 (3) Kui mittevastavuse kõrvaldamise meetmeid ei määrata turvaülevaatuse käigus reederi kooskõlastuse puudumise tõttu, esitab reeder mittevastavuse kõrvaldamiseks võetavad meetmed Transpordiametile kooskõlastamiseks viie tööpäeva jooksul mittevastavuse akti reederile üleandmisest arvates.
 

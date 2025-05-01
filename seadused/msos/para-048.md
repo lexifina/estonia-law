@@ -10,4 +10,4 @@
 
 (5) Silla, õhuliini, veealuse kaabli, torujuhtme või muu sellise rajatise on selle omanik kohustatud veeteel tähistama Transpordiameti nõudmisel.
 
-(6) Transpordiametil on õigus kinnisasja omaniku või valdaja nõusolekuta navigatsioonimärgi mõjupiirkonnas kasvavat taimestikku piirata või seda eemaldada, kui see takistab navigatsioonimärgi nähtavust. Transpordiamet teavitab eelnevalt kinnisasja omanikku või valdajat taimestiku piiramise või eemaldamise vajadusest.
+(6) Riigilaevastikul on õigus kinnisasja omaniku või valdaja nõusolekuta navigatsioonimärgi mõjupiirkonnas kasvavat taimestikku piirata või seda eemaldada, kui see takistab navigatsioonimärgi nähtavust. Riigilaevastik teavitab eelnevalt kinnisasja omanikku või valdajat taimestiku piiramise või eemaldamise vajadusest.
