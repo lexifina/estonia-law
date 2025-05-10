@@ -8,6 +8,6 @@
 
 - 2) loa omaja ei täida seaduses või selle alusel kehtestatud õigusaktis sätestatud nõudeid;
 
-- 3) ravimi kohta saavad teatavaks uued andmed, mis võrreldes loa taotlemiseks esitatud andmetega kinnitavad ravimi väiksemat efektiivsust või suuremat ohtlikkust või mille alusel osutub ravimi efektiivsuse ja ohu suhe arstiteaduse nüüdisaegset taset arvestades ebasoodsaks;
+- 3) ravimi kohta saavad teatavaks uued andmed, mis võrreldes loa taotlemiseks esitatud andmetega kinnitavad ravimi väiksemat efektiivsust või suuremat ohtlikkust või mille alusel osutub ravimi efektiivsuse ja ohu suhe arstiteaduse nüüdisaegset taset arvestades ebasoodsaks.
 
-- 4) sama näidustusega ja samale patsiendirühmale mõeldud müügiloaga ravim on muutunud kättesaadavaks.
+- 4) [Kehtetu]

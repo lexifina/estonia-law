@@ -2,13 +2,13 @@
 
 Haiglaerandi korras võib taotleda haiglaerandi ravimi valmistamise ja kasutamise luba (edaspidi haiglaerandi luba), kui loa taotlemine vastab kõigile järgmistele tingimustele:
 
-- 1) sama näidustusega ja samale patsiendirühmale mõeldud müügiloaga uudne ravim puudub või seda ei turustata;
+- 1) sarnane uudne müügiloaga ravim puudub või ei ole Eestis patsientidele piisavalt kättesaadav;
 
-- 2) sama näidustusega ja samale patsiendirühmale suunatud kliiniline uuring Euroopa Liidus puudub või patsienti ei ole kaasatud uuringusse;
+- 2) sarnase uudse ravimi kliiniline uuring Eestis puudub või patsienti ei saa kaasata uuringusse;
 
-- 3) sama näidustusega ja samale patsiendirühmale mõeldud sarnane haiglaerandi ravim Eestis puudub;
+- 3) [Kehtetu]
 
-- 4) olemasolevad ravivõimalused on ammendunud ja ravimi kasutamine konkreetse patsiendi raviks on meditsiiniliselt põhjendatud;
+- 4) olemasolevad ravivõimalused on ammendunud või ravimi kasutamine konkreetse patsiendi raviks on meditsiiniliselt eelistatud;
 
 - 5) ravimi kohta on piisavalt teadusandmeid, mis lubavad eeldada, et ravimist saadav kasu ületab ravimi kasutamisega kaasnevad võimalikud riskid;
 
