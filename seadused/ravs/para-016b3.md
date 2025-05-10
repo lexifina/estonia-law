@@ -6,15 +6,19 @@
 
 - 2) rakendab uudsete ravimite heade tootmistavade nõudeid ning käesoleva seaduse § 16 lõike 8, rakkude, kudede ja elundite hankimise, käitlemise ja siirdamise seaduse § 22 lõike 3 ning vereseaduse § 8 lõike 4 alusel kehtestatud nõudeid asjakohases ulatuses, et tagada haiglaerandi ravimi kvaliteet;
 
-- 3) tagab haiglaerandi ravimi jälgitavuse alates lähte- ja toormaterjali hankimisest ning haldab seda 30 aasta jooksul pärast ravimi kasutamist;
+- 3) tagab haiglaerandi ravimi jälgitavuse alates lähte- ja toormaterjali hankimisest ning haldab seda 30 aasta jooksul pärast ravimi kasutamist, kaasa arvatud loa kehtivuse lõppemise korral;
 
 - 4) sõlmib inimpäritolu vere, rakkude ja kudede kasutamisel haiglaerandi ravimi valmistamiseks verekeskuse, hankija või käitlejaga kirjaliku lepingu, et leppida kokku poolte õigused ja kohustused, teabevahetuse kord ning rasketest kõrvaltoimetest ja tõsistest kõrvalekalletest teavitamise kord;
 
-- 5) esitab Ravimiametile iga kolme kuu järel loa väljastamisest käesoleva paragrahvi lõike 6 alusel kehtestatud andmed haiglaerandi ravimi valmistamise ja kasutamise kohta;
+- 5) esitab Ravimiametile iga 12 kuu järel loa väljastamisest käesoleva paragrahvi lõike 6 alusel kehtestatud andmed haiglaerandi ravimi valmistamise ja kasutamise kohta;
 
-- 6) esitab Ravimiametile iga kolme kuu järel loa väljastamisest haiglaerandi ravimi kasutamisel esinenud kõrvaltoimete loetelu koos kirjeldusega ning hinnangu kõrvaltoime ja ravimi seotuse kohta;
+- 6) esitab Ravimiametile iga 12 kuu järel loa väljastamisest haiglaerandi ravimi kasutamisel esinenud kõrvaltoimete loetelu koos kirjeldusega ning hinnangu kõrvaltoime ja ravimi seotuse kohta;
 
 - 7) esitab Ravimiametile kuue kuu jooksul loa kehtivuse lõppemisest lõpparuande, mis sisaldab haiglaerandi ravimi kasutamisel esinenud kõrvalnähtude loetelu koos kirjeldusega, hinnangut kõrvalnähu ja ravimi seotuse kohta ning andmeid ravimi efektiivsuse kohta;
+
+- 7¹) koostab ja esitab Ravimiametile loa kehtivuse lõppemise korral ravimi efektiivsusseire plaani edasise täitmise kava kuni ravimit saanud patsientide jälgimise aja lõpuni ning jälgimisaja lõpus esitab nimetatud plaani alusel kogutud andmed;
+
+- 7²) esitab Ravimiameti nõudmisel käesoleva lõike punktides 5, 6 ja 7¹ nimetatud andmed 15 tööpäeva jooksul asjakohase nõude saamisest arvates;
 
 - 8) järgib Maailma Arstide Liidu Helsingi deklaratsioonis ja teistes rahvusvahelistes juhendites kehtestatud nõudeid.
 
