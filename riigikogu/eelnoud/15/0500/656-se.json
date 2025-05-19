@@ -10,14 +10,14 @@
   "title": "Karistusseadustiku ja kriminaalmenetluse seadustiku muutmise seadus (karistusõiguslik jurisdiktsioon ja merealuse taristu lõhkumine)",
   "initiated": "2025-05-19",
   "active_stage": "TEINE_LUGEMINE",
-  "active_status": "I_LUGEMINE_LOPETATUD",
+  "active_status": "SAADETUD_II_LUGEMISELE",
   "proceeding_status": "IN_PROCESS",
-  "status_date": "2025-10-08",
+  "status_date": "2026-12-07",
   "leading_committee": "Õiguskomisjon",
   "amendments_deadline": "2025-10-22T17:15:00",
   "uuid": "60c1b7d3-a643-4fdb-a63d-766b8fc976d2",
   "source": "https://api.riigikogu.ee/api/volumes/drafts/60c1b7d3-a643-4fdb-a63d-766b8fc976d2",
   "listing": "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
-  "status_as_of": "2026-11-16",
+  "status_as_of": "2026-12-08",
   "text_status": "metadata only; texts, readings and votes at the source link"
 }
