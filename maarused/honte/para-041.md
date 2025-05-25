@@ -8,7 +8,7 @@
 
 - 2) eesmärk;
 
-- 3) lahendusettepanek ja selle mõju.
+- 3) lahendusettepanek ja selle mõju, sealhulgas mõju halduskoormusele ning selle kasvu korral ülevaade, mille võrra olemasolevat halduskoormust vähendatakse.
 
 (3) Teises alaosas „Eelnõu ettevalmistaja” nimetatakse järgmiste isikute nimed, ametikohad ja kontaktandmed:
 
