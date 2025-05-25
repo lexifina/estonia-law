@@ -1,3 +1,3 @@
 # § 68. Määruse kehtetuks tunnistamine
 
-[Käesolevast tekstist välja jäetud.]
+[Käesolevast tekstist välja jäetud].
