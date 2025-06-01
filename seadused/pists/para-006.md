@@ -12,11 +12,11 @@
 
 (5) Puudega lapse toetust makstakse järgmistes suurustes:
 
-- 1) keskmise puudega lapsele – 540 protsenti sotsiaaltoetuste määrast;
+- 1) sügava puudega lapsele – 270 eurot;
 
-- 2) raske puudega lapsele ja käesoleva paragrahvi lõikes 1¹ nimetatud lapsele – 630 protsenti sotsiaaltoetuste määrast;
+- 2) raske puudega lapsele ja käesoleva paragrahvi lõikes 1¹ nimetatud lapsele – 180 eurot;
 
-- 3) sügava puudega lapsele – 945 protsenti sotsiaaltoetuste määrast.
+- 3) keskmise puudega lapsele – 139 eurot.
 
 (6) Valdkonna eest vastutav minister kehtestab määrusega nende harvikhaiguste loetelu, mille puhul makstakse käesoleva paragrahvi lõikes 1¹ sätestatud juhul puudega lapse toetust.
 
