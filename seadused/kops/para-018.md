@@ -10,6 +10,8 @@
 
 - 3¹) osakute omandamisel käesoleva seaduse § 17¹ lõigete 4 ja 6 kohaselt;
 
+- 3²) osakute omandamisel käesoleva seaduse § 46² lõike 3 kohaselt;
+
 - 4) pensionifondi osakute omandamisel pensionifondivalitseja poolt investeerimisfondide seaduse §-des 68–71 sätestatu kohaselt;
 
 - 5) osakute omandamisel teise pensionifondi likvideerimisel käesoleva seaduse §-des 37–39 sätestatu kohaselt;
@@ -27,5 +29,7 @@
 - 4) raha ühelt pensioni investeerimiskontolt teisele kandmisel käesoleva seaduse §-des 23–27 sätestatu kohaselt;
 
 - 4¹) raha pensioni investeerimiskontole kandmisel käesoleva seaduse § 17¹ lõigete 4 ja 6 kohaselt;
+
+- 4²) raha pensioni investeerimiskontole kandmisel käesoleva seaduse § 46² lõike 3 kohaselt;
 
 - 5) pensionifondi likvideerimisel käesoleva seaduse §-des 37–39 sätestatu kohaselt.
