@@ -36,6 +36,6 @@
 
 (8¹) Puudega lapse seisundi muutumise kohta info saamisel on Sotsiaalkindlustusametil kohustus lapse abivajadust uuesti hinnata. Kohustus teavitada Sotsiaalkindlustusametit puudega lapse seisundi muutumisest on igal isikul, kellel on vastav teave olemas.
 
-(9) Puude raskusastme tuvastamise tingimused ja korra ning puudega tööealise inimese toetuse tingimused kehtestab valdkonna eest vastutav minister määrusega.
+(9) Puude raskusastme tuvastamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (10) Puude raskusastme tuvastamise päevaks loetakse käesoleva seaduse § 2² lõikes 5 sätestatud päev.
