@@ -28,7 +28,7 @@
 
 - 13) viibib ambulatoorsel või statsionaarsel ravil või tema suhtes kohaldatakse seaduses sätestatud asenduskaristust või mõjutusvahendit, millest tulenevalt isikul ei ole võimalik käesoleva lõike punktides 1–11 nimetatud tingimusi täita;
 
-- 14) viibib aja-, asendus- või reservteenistuses.
+- 14) viibib ajateenistuses, korralises asendusteenistuses või erakorralises reservasendusteenistuses.
 
 (2) Puuduva töövõimega isikul on õigus töövõimetoetusele.
 

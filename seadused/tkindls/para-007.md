@@ -2,7 +2,7 @@
 
 (1) Töötuskindlustusstaaž (edaspidi kindlustusstaaž) on periood:
 
-- 1) mille eest kindlustatu sai tasu töölepingu alusel töötamise või avalikus teenistuses olemise eest või tasu riikliku lepitajana, valla- või linnavalitsuse liikmena, osavalla- või linnaosavanemana või avaliku teenistuse seaduse §-s 46 või välisteenistuse seaduse §-s 67 ettenähtud abikaasa- ja registreeritud elukaaslase tasu, kui nendelt on kohustus käesolevas seaduses sätestatud korras kinni pidada töötuskindlustusmakse;
+- 1) mille eest kindlustatu sai tasu töölepingu alusel töötamise või avalikus teenistuses olemise eest või tasu riikliku lepitajana, valla- või linnavalitsuse liikmena, vallavanema või linnapeana, osavalla- või linnaosavanemana või avaliku teenistuse seaduse §-s 46 või välisteenistuse seaduse §-s 67 ettenähtud abikaasa- ja registreeritud elukaaslase tasu, kui nendelt on kohustus käesolevas seaduses sätestatud korras kinni pidada töötuskindlustusmakse;
 
 - 2) millal kindlustatu sai tasu võlaõigusliku lepingu alusel teenuse osutamise eest, kui sellelt on käesolevas seaduses sätestatud korras kinni peetud töötuskindlustusmakse.
 

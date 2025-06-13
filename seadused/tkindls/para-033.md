@@ -6,7 +6,7 @@
 
 (3) Töötukassa eelarve koosneb järgmistest osadest:
 
-- 1) töötuskindlustushüvitise sihtfondi eelarve;
+- 1) töötuskindlustushüvitiste sihtfondi eelarve;
 
 - 2) koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi eelarve;
 
@@ -18,7 +18,7 @@
 
 - 5) eraldised riigieelarvest tööturuteenuste osutamiseks ning tööturutoetuste, töövõimetoetuse ja erijuhtude sotsiaalmaksu maksmiseks.
 
-(4) Töötukassa tegevuskulud ja eraldised reservkapitali jagatakse proportsionaalselt töötuskindlustushüvitise sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vahel.
+(4) Töötukassa tegevuskulud ja eraldised reservkapitali jagatakse proportsionaalselt töötuskindlustushüvitiste sihtfondi ning koondamise ja tööandja maksejõuetuse puhul makstavate hüvitiste sihtfondi vahel.
 
 (5) Töötukassa eelarve valmistatakse ette, kinnitatakse ja selle täitmist kontrollitakse kooskõlas käesoleva seaduse ja töötukassa põhikirjaga.
 

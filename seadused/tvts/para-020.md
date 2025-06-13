@@ -2,7 +2,7 @@
 
 (1) Töötukassa võib nõuda õigusliku aluseta määratud ja makstud töövõimetoetuse selle saajalt tagasi.
 
-(2) Vastavalt isikuga sõlmitud kirjalikule kokkuleppele maksab isik õigusliku aluseta makstud toetuse tagasi korraga või osade kaupa tagasimaksegraafiku alusel või see peetakse korraga või osade kaupa kinni järgmiste kalendrikuude eest makstavast toetusest.
+(2) Vastavalt isikuga sõlmitud kirjalikule kokkuleppele maksab isik õigusliku aluseta makstud toetuse tagasi korraga või osade kaupa tagasimaksegraafiku alusel või see peetakse korraga või osade kaupa kinni töövõimetoetuse järgmistest väljamaksetest.
 
 (3) Kui kirjaliku kokkuleppeni ei jõuta või isik ei täida kokkulepet, on töötukassal õigus enammakstud summa töövõimetoetusest korraga või osade kaupa kinni pidada. Töövõimetoetuse kinnipidamisel säilitatakse vähemalt 50 protsenti maksmisele kuuluvast summast.
 

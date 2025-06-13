@@ -28,7 +28,7 @@
 
 - 10) õpib õppeasutuses statsionaarses õppes või täiskoormusega õppes, välja arvatud juhul, kui keskhariduse tasemel toimuvas statsionaarses õppes, kutseõppe statsionaarses õppes või kõrghariduse tasemel toimuvas täiskoormusega õppes õppiv isik on viimase 12 kuu jooksul olnud vähemalt 180 päeva hõivatud käesoleva seaduse § 18 lõike 3 punktides 1–4 nimetatud tegevusega või viibib akadeemilisel puhkusel;
 
-- 11) on aja-, asendus- või reservteenistuses;
+- 11) on ajateenistuses, korralises asendusteenistuses või erakorralises reservasendusteenistuses;
 
 - 12) ei vasta ühele või mitmele käesoleva seaduse § 3 lõike 1 punktides 1–4 nimetatud tingimusele;
 

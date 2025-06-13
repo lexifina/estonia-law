@@ -8,9 +8,11 @@
 
 - 2) puuduva töövõimega isikul – 100 protsenti päevamäärast.
 
+(2¹) Töövõimetoetuse maksmisel ümardatakse väljamakstav summa sendi täpsusega.
+
 (3) Kui osalise või puuduva töövõimega isiku sissetulek töövõimetoetuse maksmise kuule eelnenud kalendrikuul ületab 90-kordset kehtivat päevamäära, arvutatakse toetuse suurus ümber, vähendades tema toetust töövõimetoetuse maksmise kuu eest summa võrra, mis on pool tema sissetuleku ja 90-kordse päevamäära vahest.
 
-(3¹) Kui töövõimetoetuse saaja on tõendanud, et tema sissetulek töövõimetoetuse maksmise kuule eelnenud kalendrikuul ületas 90-kordset kehtivat päevamäära puhkusetasu, ajutise töövõimetuse hüvitise, tööandja makstava haigushüvitise või tööandja makstava vabatahtliku töövõimetushüvitise väljamaksmise aja või temast olenemata põhjusel muutunud tasu või hüvitise väljamaksmise aja tõttu, loetakse sissetulek saaduks kalendrikuul, millal see oleks välja makstud, kui nimetatud asjaolusid ei oleks esinenud.
+(3¹) Kui töövõimetoetuse saaja on tõendanud, et tema sissetulek töövõimetoetuse maksmise kuule eelnenud kalendrikuul ületas 90-kordset kehtivat päevamäära puhkusetasu, töölepingu lõppemisel makstud töötasu, teenistussuhte lõppemisel makstud palga, ajutise töövõimetuse hüvitise, tööandja makstava haigushüvitise või tööandja makstava vabatahtliku töövõimetushüvitise väljamaksmise aja või temast olenemata põhjusel muutunud tasu või hüvitise väljamaksmise aja tõttu, loetakse sissetulek saaduks kalendrikuul, millal see oleks välja makstud, kui nimetatud asjaolusid ei oleks esinenud.
 
 (3²) [Kehtetu]
 
