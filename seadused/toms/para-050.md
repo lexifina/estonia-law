@@ -1,3 +1,3 @@
-# § 50. Töövõimetoetuse seaduse muutmine
+# § 50.
 
-Töövõimetoetuse seaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
