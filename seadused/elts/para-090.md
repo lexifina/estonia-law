@@ -2,7 +2,17 @@
 
 (1) Võrguettevõtja võib katkestada tarbija võrguühenduse, kui tarbija on jätnud talle osutatud võrguteenuse või üldteenuse eest või elektrienergia avatud tarne katkemise korral võrguettevõtja osutatud avatud tarne eest makstava rahasumma tasumata või kui tarbija on võrgulepingus ettenähtud kohustust oluliselt rikkunud muul viisil.
 
-(2) Enne käesoleva paragrahvi lõikes 1 käsitletud põhjusel võrguühenduse katkestamist edastatakse tarbijale tarbimiskoha aadressil või lepingus nimetatud aadressil asjakohane teade. Teates nimetatakse võrguühenduse katkestamise põhjus, kavandatud katkestamise aeg ning tarbija õigusi ja vaidluste lahendamise võimalusi käsitlev teave.
+(2) Enne käesoleva paragrahvi lõikes 1 käsitletud põhjusel võrguühenduse katkestamist edastatakse tarbijale tarbimiskoha aadressil või lepingus nimetatud aadressil asjakohane teade. Teates nimetatakse võrguühenduse katkestamise põhjus, kavandatud katkestamise aeg, tarbija õigusi ja vaidluste lahendamise võimalusi käsitlev teave ning teave muude võimaluste kohta kui tarbimiskoha võrgust lahti ühendamine.
+
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud teave muude võimaluste kohta kui võrgust lahti ühendamine peab sisaldama vähemalt järgmist teavet:
+
+- 1) sotsiaalhoolekande seaduses sätestatud võimalused;
+
+- 2) energia säästmise võimalused või viide sellist teavet sisaldavatele veebilehtedele;
+
+- 3) alternatiivsed maksevõimalused;
+
+- 4) võrguühenduse võimsuse piiramise võimalused, kui võrguettevõtja seda võimaldab.
 
 (3) Füüsilisest isikust tarbijale edastatakse käesoleva paragrahvi lõikes 2 nimetatud teade kirjalikult tarbija antud kontaktaadressil.
 

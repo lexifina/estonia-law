@@ -1,6 +1,6 @@
 # § 66². Paindlikkusteenused
 
-(1) Jaotusvõrgu toimimise ja arendamise tõhustamise eesmärgil paindlikkusteenuste osutajate leidmiseks korraldab jaotusvõrguettevõtja riigihanke. Riigihanke korraldamisel ei tohi jaotusvõrguettevõtja eelistada oma sidusettevõtjat.
+(1) Jaotusvõrgu toimimise ja arendamise tõhustamise eesmärgil paindlikkusteenuste osutajate leidmiseks korraldab jaotusvõrguettevõtja riigihanke. Riigihanke korraldamisel ei tohi jaotusvõrguettevõtja eelistada endaga seotud ettevõtjaid.
 
 (2) Jaotusvõrguettevõtja kooskõlastab käesoleva paragrahvi lõikes 1 nimetatud riigihanke tingimused Konkurentsiametiga. Konkurentsiamet võib jätta riigihanke tingimused kooskõlastamata, kui need ei vasta võrdse kohtlemise ja läbipaistvuse põhimõttele.
 

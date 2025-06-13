@@ -2,7 +2,7 @@
 
 (1) Väiketarbijal on õigus osta mõistliku, põhjendatud ja võrdse kohtlemise põhimõtet järgiva hinnaga elektrienergiat võrguettevõtjalt, kelle võrguga tema elektripaigaldis on ühendatud (edaspidi üldteenus).
 
-(2) Võrguettevõtja osutab üldteenust ise või kui ta ise elektrienergiat ei müü, korraldab ta teenuse osutamiseks müüja leidmiseks riigihanke, eelistamata seejuures sidusettevõtjat.
+(2) Võrguettevõtja osutab üldteenust ise või kui ta ise elektrienergiat ei müü, korraldab ta teenuse osutamiseks müüja leidmiseks riigihanke, eelistamata seejuures endaga seotud ettevõtjaid.
 
 (2¹) Kui riigihanke teel elektrimüüja leidmine ebaõnnestub, nimetab jaotusvõrguettevõtja ajutise elektrimüüja selle ajani, mil elektrimüüja leitakse uue riigihanke teel.
 
