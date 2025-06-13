@@ -1,0 +1,9 @@
+# § 35¹. Piiriülene andmevahetus
+
+(1) Töötukassa kasutab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 987/2009, milles sätestatakse määruse (EÜ) nr 883/2004 (sotsiaalkindlustussüsteemide koordineerimise kohta) rakendamise kord (ELT L 284, 30.10.2009, lk 1–42), artikli 4 lõike 2 rakendamiseks loodud ühtset turvalist keskkonda (edaspidi andmevahetuse infosüsteem) töötuskindlustuse, töövõime hindamise ning töövõimetoetusega seotud andmete edastamiseks teisele Euroopa Liidu liikmesriigile, Euroopa Majanduspiirkonna lepinguriigile ning Šveitsi Konföderatsioonile ning neilt andmete vastuvõtmiseks, kui teise riigi kontaktasutus on andmevahetuse infosüsteemiga liitunud.
+
+(2) Andmevahetuse infosüsteemi kaudu edastatakse ja võetakse vastu käesoleva seaduse § 35 lõike 4 punktides 1‒8 ja 12 nimetatud andmeid. Töödeldavate andmete täpsema koosseisu kehtestab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 987/2009 artikli 4 lõike 1 alusel sotsiaalkindlustussüsteemide kooskõlastamise halduskomisjon (edaspidi halduskomisjon).
+
+(3) Vabariigi Valitsuse seaduse § 43 lõike 5 alusel moodustatud Sotsiaalministeeriumi hallatav riigiasutus täidab andmevahetuse infosüsteemis Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 987/2009 artikli 1 lõike 2 punktis a nimetatud juurdepääsupunkti ülesandeid Eesti juurdepääsupunktina. Kui nende ülesannete täitmisel tekivad küberintsidendid küberturvalisuse seaduse tähenduses, on Eesti juurdepääsupunktil lisaks andmete edastamisele ja vastuvõtmisele õigus küberintsidendi lahendamise eesmärgil lugeda ja kustutada andmeid, piirata nende edastamist ning säilitada andmevahetuse infosüsteemi kaudu edastatavaid isikuandmeid kuni intsidendi lahendamiseni.
+
+(4) Kui küberintsidendi lahendamise eesmärgil on andmete edastamist piiratud, edastatakse need andmed viivitamata pärast intsidendi lahendamist, kui see on infosüsteemi andmevahetuse turvalisust kahjustamata võimalik. Seejärel säilitatud andmed kustutatakse viivitamata.
