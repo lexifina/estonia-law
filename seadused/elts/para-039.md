@@ -4,6 +4,8 @@
 
 - 1) tagab süsteemi varustuskindluse kooskõlas elektrisüsteemi toimimise võrgueeskirjaga;
 
+- 1¹) tagab elektrisüsteemi saartalitluseks vajaliku elektritootmisvõimsuse kättesaadavuse käesoleva seaduse ja selle alusel kehtestatud õigusakti nõuete kohaselt;
+
 - 2) koostab igal aastal tegevuskava varustuskindluse tagamiseks järgmisel aastal ja vajaduse korral täiendab seda;
 
 - 3) kavandab ja juhib tootmist süsteemis ning elektrienergia ülekannet põhivõrgus ja tarbimist, arvestades süsteemi tehnilisi võimalusi;
@@ -46,7 +48,9 @@
 
 (2) Kui süsteemihaldur annab käesoleva seaduse § 40 lõikes 2 nimetatud korralduse tootjale või bilansihaldurile, kellel ei ole temaga sõlmitud asjaomast tootmisvõimsuse reguleerimislepingut, või vähendab või suurendab tootmist § 40 lõikes 2 nimetatud alustel ja see põhjustab tootjale või bilansihaldurile kulutusi, hüvitab ta pärast seda mõistliku aja jooksul need kulutused, mis on põhjendatud ja tõendatud ning mida ei oleks tekkinud, kui korraldus oleks jäetud andmata või kui ta ei oleks tootmist suurendanud või vähendanud.
 
-(2¹) Süsteemihaldur ei hüvita tootjale saamata jäänud tulu, kui ta andis tootjale tootmise vähendamise korralduse käesoleva seaduse § 40 lõikes 2 nimetatud alustel ja kõik muud võimalused olid ammendatud.
+(2¹) Rahalist hüvitist makstakse Euroopa Parlamendi ja nõukogu määruse (EL) 2019/943 artikli 13 lõike 7 kohase koormuse ümberjaotamise korral ja juhul, kui see on käesoleva paragrahvi lõikes 2² nimetatud metoodika alusel ette nähtud. Süsteemihaldur ja jaotusvõrguettevõtja ei maksa tootjale rahalist hüvitist tootmise piiramise korral, kui süsteemihaldur andis tootjale tootmise vähendamise korralduse käesoleva seaduse § 40 lõikes 2 nimetatud alustel ja kõik muud võimalused olid ammendatud.
+
+(2²) Süsteemihaldur koostab tootmissuunalise võimsuse piiramise hüvitamise metoodika ja esitab selle enne kehtestamist turuosalistele avalikule konsultatsioonile.
 
 (3) Süsteemihaldur ei või oma ülesannete täitmise käigus saadud teavet avaldada kolmandale isikule. See ei kehti, kui teabe avaldamine on ette nähtud seadusega või kui teave tuleb edastada käesolevast seadusest tulenevate kohustuste täitmiseks.
 

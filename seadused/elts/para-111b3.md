@@ -28,14 +28,34 @@
 
 (14) Käesoleva seaduse § 87¹ lõikes 1 nimetatud tagatist rakendatakse käesoleva lõike jõustumise seisuga esitatud liitumistaotluse ning sõlmitud ja täitmisel oleva tootmissuunalise liitumislepingu suhtes alates 60 päeva möödumisest käesoleva lõike jõustumisest arvates.
 
-(15) Käesoleva seaduse § 87¹ lõikes 6 nimetatud tasu rakendatakse käesoleva lõike jõustumise seisuga sõlmitud ja täitmisel oleva tootmissuunalise liitumislepingu suhtes alates § 87¹ lõikes 4 nimetatud perioodi möödumisest.
+(15) Käesoleva seaduse § 87¹ lõikes 6 nimetatud tasu rakendatakse käesoleva lõike jõustumise seisuga sõlmitud ja täitmisel oleva tootmissuunalise liitumislepingu suhtes alates § 87¹ lõikes 4 nimetatud perioodi möödumisest iga järgmise aasta eest.
 
-(16) Käesoleva seaduse § 87¹ lõikes 6 nimetatud tasu rakendatakse käesoleva lõike jõustumise seisuga võrguettevõtja poolt täidetud tootmissuunalise liitumislepingu suhtes alates § 87¹ lõikes 4 nimetatud perioodi möödumisest.
+(16) Käesoleva seaduse § 87¹ lõikes 6 nimetatud tasu rakendatakse liitumislepingute suhtes, mille liitumislepingujärgne võrguühendus ja kõik tootmissuunalise liitumise kasutamiseks vajalikud liitumislepingukohased tööd on valminud hiljemalt 2023. aasta 17. märtsi seisuga. Käesoleva seaduse § 87¹ lõikes 4 nimetatud tähtaega arvestatakse alates 2023. aasta 17. märtsist ning tasu rakendatakse samas lõikes nimetatud perioodi möödumisest arvates iga järgmise aasta eest.
 
-(17) Käesoleva seaduse § 87¹ lõikes 7 nimetatud tasu rakendatakse käesoleva lõike jõustumise seisuga sõlmitud tootmissuunalise võrgulepingu suhtes alates kahe aasta möödumisest käesoleva lõike jõustumisest arvates.
+(16¹) Käesoleva seaduse § 87¹ lõiget 6³ rakendatakse tagasiulatuvalt alates 2023. aasta 17. märtsist.
 
-(18) Käesoleva seaduse § 87¹ lõigetes 6 ja 7 nimetatud tasu rakendatakse riikliku julgeoleku tagamise eesmärgil kehtestatud piirangute piirkonnas käesoleva lõike jõustumise seisuga tuulest elektrienergia tootmiseks sõlmitud võrgu- või liitumislepingu suhtes mitte varem kui alates 2025. aasta 1. jaanuarist § 87¹ lõikes 4 nimetatud perioodi möödumisel tingimusel, et piirangud on kõrvaldatud.
+(17) Käesoleva seaduse § 87¹ lõigetes 7 ja 7¹ nimetatud tähtaegasid arvestatakse käesoleva lõike jõustumise seisuga ka nende tootmissuunaliste võrgulepingute puhul, mis on sõlmitud enne käesoleva lõike jõustumist. Käesoleva seaduse § 87¹ lõike 7 rakendamisel arvestatakse enne 2023. aasta 17. märtsi valminud võrguühenduste suhtes sama paragrahvi lõikes 4 nimetatud perioodi alates 2023. aasta 17. märtsist.
+
+(17¹) Käesoleva seaduse § 87¹ lõike 6 esimest, kolmandat ja viiendat lauset ning sama paragrahvi lõike 7 esimest lauset rakendatakse tagasiulatuvalt alates 2023. aasta 17. märtsist.
+
+(17²) Käesoleva seaduse § 87¹ lõike 7¹ teist lauset rakendatakse tagasiulatuvalt alates 2023. aasta 17. märtsist.
+
+(18) Käesoleva seaduse § 87¹ lõigetes 6 ja 7 nimetatud tasu rakendatakse riikliku julgeoleku tagamise eesmärgil kehtestatud piirangute piirkonnas käesoleva lõike jõustumise seisuga elektrienergia tootmiseks sõlmitud võrgu- või liitumislepingu suhtes mitte varem kui alates 2025. aasta 1. jaanuarist § 87¹ lõikes 4 nimetatud perioodi möödumisel tingimusel, et piirangud on kõrvaldatud.
 
 (19) Pärast universaalteenuse regulatsiooni kehtetuks muutumist muutub tootjale, kellel on kohustus käesoleva seaduse § 76⁶ alusel toota elektrienergiat universaalteenuse osutamiseks, väljastatud täitmiseks kohustuslik otsus sellest hetkest kehtetuks.
 
 (20) Käesoleva seaduse § 59¹ lõike 9 teist lauset kohaldatakse tootja väljamakse taotluse suhtes, mis on esitatud pärast 2025. aasta 13. juulit.
+
+(21) Käesoleva seaduse § 71 lõikes 10² nimetatud tasude tagasiulatuvat võtmist rakendatakse alates 2027. aasta 1. jaanuarist.
+
+(22) Käesoleva seaduse § 59¹ lõike 2 punkti 8 kohaldatakse tootja väljamakse taotluse suhtes, mis on esitatud pärast 2025. aasta 1. septembrit.
+
+(23) Käesoleva seaduse § 74 lõikes 7 nimetatud liitumistasude hinnakirja kehtima hakkamise seisuga kehtivale põhivõrguettevõtjaga sõlmitud liitumislepingule, mille alusel ei ole tasutud liitumistasu kolmandat osamakset, rakendatakse § 72 lõikes 6³ sätestatud liitumistasu juhul, kui olemasolev liitumistasu on kõrgem kui § 72 lõikes 6³ nimetatud liitumistasu. Vähendatav liitumistasu kulu arvestatakse pärast turuosalise liitumistasu vähendamist põhivõrguettevõtja võrguteenuse osutamiseks vajaliku põhivara hulka ja võetakse arvesse käesoleva seaduse § 71 lõike 1 punktides 3–5 nimetatud võrgutasu arvutamisel.
+
+(24) Käesoleva seaduse § 72 lõikeid 6³–6⁶ rakendatakse 30 päeva möödudes pärast § 74 lõikes 7 nimetatud liitumistasude hinnakirja avalikustamist võrguettevõtja veebilehel.
+
+(25) Käesoleva seaduse § 74 lõikes 7 nimetatud liitumistasude hinnakiri hakkab kehtima 30. päeval pärast selle avalikustamist võrguettevõtja veebilehel.
+
+(26) Käesoleva seaduse § 87¹ lõikeid 1, 2 ja 3 kohaldatakse elektrivõrguga liitumisel kuni § 74 lõikes 7 nimetatud liitumistasude hinnakirja kehtima hakkamiseni.
+
+(27) Käesoleva seaduse § 87¹ lõike 7 teises lauses sätestatud tasu vabastust rakendatakse alates 2023. aasta 17. märtsist tehnilise koostöö ja varustuskindluse tagamise lepingule, mis on sõlmitud enne 2024. aastat.
