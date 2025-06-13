@@ -46,17 +46,17 @@
 
 - 12) kontrollib energiamajanduse korralduse seaduse §-s 32⁷ nimetatud päritolutunnistuse väljaandmist, üleandmist ja kehtivust;
 
-- 13) kontrollib süsteemihalduri määratud bilansienergia hindu;
+- 13) kontrollib süsteemihalduri määratud bilansiteenuse ja bilansienergia hindu;
 
 - 14) kontrollib võrguettevõtja võetavat edastamistasu elektrienergia transiidi eest ning liitumistasu ja tingimuste muutmise tasu, lähtudes käesoleva seaduse §-dest 71–73;
 
-- 15) annab käesoleva seaduse § 39 lõikes 7 nimetatud süsteemihalduri koostatud aruandele hinnangu oma aastaaruandes, arvestades seda, kas süsteemihalduri aruanne on kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) 2019/943 artikli 30 lõike 1 punktis b nimetatud ühenduseülese võrgu arengukavaga, ning vajaduse korral annab soovitusi süsteemihalduri investeerimiskava muutmiseks;
+- 15) annab käesoleva seaduse § 39 lõikes 7 nimetatud süsteemihalduri koostatud aruandele hinnangu oma aastaaruandes, arvestades seda, kas süsteemihalduri aruanne on kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) 2019/943 artikli 30 lõike 1 punktis b nimetatud ühenduseülese võrgu arengukavaga;
 
 - 16) jälgib Euroopa Liidu liikmesriikide ja kolmandate riikide põhivõrguettevõtjate vahelist tehnilist koostööd;
 
 - 17) teeb koostööd teiste liikmesriikide asjaomaste asutustega piirkonna elektrituru andmevahetusplatvormide ühitamiseks;
 
-- 18) jälgib turu avamise ja konkurentsi taset, sealhulgas elektribörsi ja kodutarbijatele määratud hindu ning avaldab vähemalt kord aastas soovitusi kodutarbijatele müüdava elektrienergia hinnakujunduse kohta;
+- 18) jälgib turu arengut ja konkurentsi, sealhulgas dünaamilise elektrihinnaga lepingute statistikat ja nende mõju tarbijate arvetele, ning avaldab vähemalt kord aastas sellekohase aruande, mis sisaldab ka soovitusi kodutarbijatele müüdava elektrienergia hinnakujunduse kohta;
 
 - 19) jälgib, kui palju aega kulub võrguettevõtjatel ühenduste rajamiseks ning remonditöödeks;
 
@@ -68,7 +68,7 @@
 
 - 22¹) jälgib, et omatoodetud elektrienergia tarbimisele ja energiakogukondade arendamisele ei seataks turuosaliste poolt takistusi ega piiranguid;
 
-- 22²) töötab välja käesoleva seaduse § 21⁴ lõikes 3 nimetatud tarbimiskajas osalemise tingimused;
+- 22²) kooskõlastab käesoleva seaduse § 21⁴ lõikes 3 nimetatud tarbimiskajas osalemise tingimused;
 
 - 23) kontrollib, et tarbijatele on tagatud kiire juurdepääs nende tarbimisandmetele ilma lisatasu nõudmata;
 
@@ -110,4 +110,4 @@
 
 - 8) konkurentsi olukord elektriturul.
 
-(11) Kui käesolevas seaduses sätestatud suletud jaotusvõrku, energiakogukonda ja aktiivseid võrguteenuse kasutajaid puudutavates võlaõiguslikes küsimustes kokkuleppele ei jõuta, lahendatakse need tsiviilkohtumenetluse seadustikus või tarbijakaitseseaduses sätestatud korras.
+(11) Kui käesolevas seaduses sätestatud suletud jaotusvõrku, energiakogukonda, tootmise piiramisega seotud kulude hüvitamist, mis ei lähtu käesoleva seaduse § 40 lõike 3 alusel kehtestatud korrast, agregeerimislepinguid ning aktiivseid võrguteenuse kasutajaid puudutavates võlaõiguslikes küsimustes kokkuleppele ei jõuta, lahendatakse need tsiviilkohtumenetluse seadustikus või tarbijakaitseseaduses sätestatud korras.

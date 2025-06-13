@@ -18,9 +18,13 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 4) bilansi selgitamine – bilansi kindlaksmääramine viisil, mis võimaldab igal kauplemisperioodil koostada turuosalise bilansi ja selgitada avatud tarne suuruse ning bilansist kõrvalekaldumise korral koostada selle kohta aruande;
 
+- 4¹) kauplemisperioodil netomõõtmine – kauplemisperioodil mõõtepunkti läbinud tootmis- ja tarbimissuunalise elektrienergia saldeerimine;
+
 - 5) bilansivastutus – turuosalise kohustus tagada, et tema poolt kauplemisperioodil ostetud ja/või võrku antud elektrienergia kogus ning tema poolt samal kauplemisperioodil müüdud ja/või võrgust võetud elektrienergia kogus on tasakaalus;
 
 - 6) bilansileping – süsteemihalduri ja bilansihalduri vahel sõlmitud avatud tarne leping, mille alusel süsteemihaldur müüb bilansihaldurile või ostab temalt igal kauplemisperioodil bilansi tagamiseks vajaliku koguse bilansienergiat;
+
+- 6¹) dünaamilise elektrihinnaga leping – elektrileping, mis kajastab osaliselt või täielikult hinnakõikumisi Eesti hinnapiirkonna järgmise päeva turul kauplemisperioodide jooksul;
 
 - 7) edastamine – elektrienergia transport võrgus;
 
@@ -66,7 +70,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 15²) [Kehtetu]
 
-- 16) mõõteseade – elektrienergia arvesti ning selle juurde kuuluvad mõõtetrafod ja tariifilülitusseadmed;
+- 16) mõõteseade – elektrienergia arvesti ning selle juurde kuuluvad mõõtetrafod ja tariifilülitusseadmed, sealhulgas seadmed, mis ei edasta ega võta vastu andmeid;
 
 - 17) määratud tarne – turuosalisele temaga kauplemisperioodiks kokkulepitud sellise elektrienergiakoguse müümine, millest on bilansihaldurile ette teatatud käesolevas seaduses ja elektrituru toimimise võrgueeskirjas sätestatud korras;
 
@@ -75,6 +79,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 - 19) netovõimsus – tootmisseadme poolt võrku antava võimsuse ülemmäär;
 
 - 19¹) netovõimsuse kasutatavus – valmisolek anda elektriline netovõimsus võrku 24 tunni jooksul süsteemihalduri asjakohase korralduse tegemisest alates;
+
+- 19²) olemasolev põhivõrk – liitumistaotluse esitamise hetkel olemasoleva pingeastme ja varustuskindluse tasemega põhivõrk või liitumise tõttu olemasolevast õhuliinist kuni ühe visangu kaugusele rajatav uus alajaam või uus põhivõrk, mille rajamise näeb ette põhivõrguettevõtja investeeringute kava, samuti rajatav uus alajaam olukorras, kus olemasolevat alajaama ei ole võimalik enam laiendada;
 
 - 20) otseliin – võrguettevõtja teeninduspiirkonnas asuv liin, millel puudub eraldi võrguühendus võrguga, välja arvatud suletud jaotusvõrguga, kuid mis võib olla võrguga kaudses ühenduses turuosalise elektripaigaldise kaudu ning mis on ette nähtud elektrienergia edastamiseks ühest elektrijaamast teise või teisele turuosalisele kas oma tarbeks kasutamiseks, edasimüügiks või edastamiseks;
 
@@ -92,9 +98,9 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 22³) sagedusega mitteseotud tugiteenus – teenus, mida võrguettevõtja kasutab püsitalitlusolekus pinge juhtimiseks, kiireks reaktiivvoolusisestuseks, kohaliku võrgu stabiilsusinertsiks, lühisvoolu korral, isekäivitusvõimeks ja saartalitlusvõimeks;
 
-- 22⁴) salvestusperiood – ajavahemik 1. aprillist kuni 31. märtsini, mille kestel elektrivõrgust võetud ja elektrivõrku tagasi antud elektrienergia loetakse salvestatud elektrienergiaks;
+- 22⁴) salvestusperiood – kalendrikuu, mille kestel elektrivõrgust võetud ja elektrivõrku tagasi antud elektrienergia loetakse salvestatud elektrienergiaks;
 
-- 22⁵) sidusettevõtja – ettevõtja, milles teine ettevõtja omab 20 protsenti või rohkem aktsionäride või osanike hääleõigusest ning mille tegevus- ja finantspõhimõtetele avaldab kõnealune teine ettevõtja märkimisväärset mõju;
+- 22⁵) seotud ettevõtjad – kaks või enam ettevõtjat kontsernis ja samadele aktsionäridele kuuluvad ettevõtjad;
 
 - 23) süsteem – elektrienergia tootmise, salvestamise ja edastamise tehniline süsteem, mille moodustavad Eesti territooriumil asuvad elektrijaamad ning neid üksteisega, tarbijatega ja teiste riikide elektrisüsteemidega ühendav võrk koos vastavate juhtimis-, kaitse- ja sidesüsteemidega;
 
@@ -120,6 +126,10 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 26⁴) [Kehtetu]
 
+- 26⁵) tähtajaline fikseeritud elektrihinnaga leping – fikseeritud kehtivusajaga elektrileping, mille lepingulised tingimused ja elektrihind püsivad lepingu kehtivusajal muutumatuna;
+
+- 26⁶) vahetustasu – tasu, mille elektrimüüja või agregaator otse või kaudselt määrab tarbijale tarnija või agregeerimisega tegeleva turuosalise vahetamise eest;
+
 - 27) valitsev mõju – valitsev mõju ettevõtja üle konkurentsiseaduse tähenduses;
 
 - 28) varustuskindlus – süsteemi võime tagada tarbijate nõuetekohane elektrivarustus;
@@ -127,6 +137,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 - 28¹) vedel biokütus – elektrienergia tootmiseks kasutatav biomassist saadud vedelkütus;
 
 - 28²) vertikaalselt integreeritud ettevõtja – elektriettevõtja või elektriettevõtjad, kelle üle on ühel või mitmel isikul valitsev mõju ja kus asjaomase elektriettevõtja või -ettevõtjate vähemalt üks ülesanne on elektrienergia edastamine ning teine ülesanne elektrienergia tootmine või müümine;
+
+- 28³) horisontaalselt integreeritud ettevõtja – elektriettevõtja, kelle vähemalt üks ülesanne on elektrienergia müügiks tootmine, ülekandmine, jaotamine või tarnimine ja teine ülesanne on väljaspool elektrisektorit;
 
 - 29) võrk – elektripaigaldis või selle osa, mis on ette nähtud elektrienergia edastamiseks tarbija või tootja liitumispunktini;
 
