@@ -22,7 +22,7 @@
 
 - 8²) lepingu alusel makstava tasu vähemalt kaks erinevat tasumisviisi;
 
-- 9) teave kaebuste käsitlemise kohta;
+- 9) teave kaebuste käsitlemise kohta, sealhulgas teave tarbija õiguste kohta, mis on seotud vaidluste kohtuvälise lahendamisega tarbijakaitseseaduse alusel, ja õiguse kohta pöörduda kaebusega käesoleva seaduse § 99 lõikes 1 sätestatud juhtudel Konkurentsiameti poole;
 
 - 10) võrgulepingu ja elektrilepingu puhul lepingu tähtaeg.
 
@@ -33,3 +33,7 @@
 (4) [Kehtetu]
 
 (5) [Kehtetu]
+
+(6) Elektrimüüja, kes teenindab vähemalt 200 000 tarbijat, peab tarbija soovi korral pakkuma tarbijale dünaamilise elektrihinnaga lepingut ja vähemalt aastase kehtivusajaga tähtajalist fikseeritud elektrihinnaga lepingut.
+
+(7) Elektrilepingu sõlmimise eel teavitab elektrimüüja tarbijat sõlmitava lepinguga kaasnevatest võimalustest, maksumusest ja riskidest.

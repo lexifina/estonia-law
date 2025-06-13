@@ -40,7 +40,11 @@
 
 - 6) võrguettevõtja poolt võrguga ühendamise ja tarbimis- või tootmistingimuste muutmise eest võetava tasu arvestamise kord;
 
-- 7) põhivõrguettevõtja ja naaberriikide asjaomaste võrguettevõtjate tehnilise koostöö tingimused.
+- 7) põhivõrguettevõtja ja naaberriikide asjaomaste võrguettevõtjate tehnilise koostöö tingimused;
+
+- 8) elektrisüsteemi saartalitlusvõime tagamise tehnilised nõuded;
+
+- 9) tarbimiskajas osalemise tingimustega seotud õigused ja kohustused.
 
 (4) Valdkonna eest vastutav minister kehtestab määrusega elektrituru toimimise võrgueeskirja, millega sätestatakse:
 

@@ -10,7 +10,7 @@
 
 (5) Põhivõrguettevõtja teeb liitumistingimused teatavaks Euroopa Komisjonile.
 
-(6) Võrguettevõtja avaldab oma veebilehel või vähemalt ühes üleriigilise levikuga päevalehes ning teatab ka Konkurentsiametile oma võrgutegevuse tõhusust, kvaliteeti ja tulukust käsitlevad põhiandmed.
+(6) Võrguettevõtja avaldab oma veebilehel ja teatab ka Konkurentsiametile oma võrgutegevuse tõhusust, kvaliteeti ja tulukust käsitlevad põhiandmed.
 
 (7) Jaotusvõrguettevõtja esitab Riigi Kaitseinvesteeringute Keskusele selle nõudmisel andmed tsiviiltoetuse registrisse kandmiseks. Võrguettevõtja ei võta andmete esitamise eest tasu.
 

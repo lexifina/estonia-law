@@ -10,4 +10,4 @@
 
 (5) Teeninduspiirkonna muutmine jõustub, kui Konkurentsiamet on üheaegselt teinud asjakohased muudatused jaotusvõrguettevõtjatele tegevusloa andmise otsustes nimetatud teeninduspiirkondade andmetes ja teeninduspiirkonna muutmisest on teavitatud asjaomaseid tarbijaid.
 
-(6) Teeninduspiirkonna muutmisest teatavad jaotusvõrguettevõtjad tarbijatele vähemalt ühes üleriigilise levikuga päevalehes.
+(6) Teeninduspiirkonna muutmisest teatavad jaotusvõrguettevõtjad tarbijatele oma veebilehel.

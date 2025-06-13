@@ -11,3 +11,5 @@
 (5) Süsteemihaldur avalikustab bilansienergia hinna ja bilansilepingu tüüptingimused oma veebilehel.
 
 (6) Süsteemihaldur töötab välja ja esitab Konkurentsiametile kooskõlastamiseks bilansiteenuse hinna arvutamise ühtse metoodika.
+
+(7) Süsteemihaldur tagab käesoleva paragrahvi lõikes 6 nimetatud metoodikas, et energiasalvestusüksusele ei kohaldata topelt käesoleva seaduse § 53¹ lõikes 1 nimetatud tasakaalustamisvõimsuse kulu.

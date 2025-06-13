@@ -6,8 +6,12 @@
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud tüüptingimuste muudatus kehtib kõigi muutmise ajal jõus olevate lepingute ja pärast muutmist sõlmitavate lepingute kohta.
 
-(4) Võrguettevõtja või müüja edastab tarbijale enne lepingutingimuste muutmist sellekohase teate. Teates nimetatakse kavandatav muudatus ja selle tegemise alus, muudatuse jõustumise aeg ning esitatakse teave selle kohta, et tarbijal on õigus leping üles öelda, kui ta muudatustega ei nõustu.
+(3¹) Müüja võib ühepoolselt muuta elektrilepingu ja agregeerimislepingu tingimusi, kui muutmise vajadus tuleneb õigusaktide muutmisest.
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud teade edastatakse tarbijale koos talle esitatava arvega vähemalt 30 päeva enne kavandatava muudatuse jõustumist.
+(4) Võrguettevõtja või müüja edastab tarbijale enne lepingutingimuste muutmist sellekohase teate. Teates nimetatakse kavandatav muudatus ja selle tegemise alus, muudatuse jõustumise aeg ning esitatakse teave selle kohta, et tarbijal on õigus leping üles öelda, kui ta muudatustega ei nõustu. Kui elektrimüüja või agregaator tulenevalt õigusaktist muudab elektrilepingut või agregeerimislepingut, ei vabasta see tarbijat ennetähtaegse lõpetamise tasu maksmisest.
+
+(5) Käesoleva paragrahvi lõikes 4 nimetatud teade edastatakse tarbijale koos talle esitatava arvega või kirjalikult tarbija antud kontaktaadressil vähemalt 30 päeva enne kavandatava muudatuse jõustumist.
 
 (6) [Kehtetu]
+
+(7) Elektrimüüja peab tarbija üleviimiseks fikseeritud elektrihinnaga lepingult dünaamilise elektrihinnaga lepingule saama tarbijalt selge nõustumuse.
