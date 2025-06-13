@@ -2,7 +2,7 @@
 
 (1) Otseliini rajamise ja kasutamise õigus on tarbijal ning elektriettevõtjal enda või tarbijate, samuti selle elektriettevõtjaga ühte kontserni kuuluva ettevõtja varustamiseks elektrienergiaga üksnes juhul, kui:
 
-- 1) otseliin rajatakse tootja elektrijaamaga samale kinnistule, sellega piirnevale kinnistule või tootmisseadmest kuni kuue kilomeetri kaugusel paikneva elektripaigaldiseni;
+- 1) otseliin rajatakse tootja elektrijaamaga samale kinnistule, sellega piirnevale kinnistule või tootmisseadmest või tootmisseadme liitumispunktist kuni elektripaigaldiseni;
 
 - 2) võrguettevõtjaga käesoleva seaduse § 83 kohaselt sõlmitud võrgulepingu muutmise vajaduse korral on otseliini rajaja võrguettevõtjaga kokku leppinud tarbimis- või tootmistingimustes või otseliini rajamisest ja tootmisseadme võrguga ühendamisest tingitud tarbimis- või tootmistingimuste muutmises;
 

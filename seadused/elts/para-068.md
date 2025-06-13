@@ -12,9 +12,9 @@
 
 (1¹) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud juhtumit ei loeta elektrienergia või võrguteenuse ebaseaduslikuks tarbimiseks, kui:
 
-- 1) võrguettevõtja ja müüja esitavad tarbitud võrguteenuse ja elektrienergia eest tarbijale regulaarselt arveid ning tarbija on arved õigeaegselt tasunud;
+- 1) käesoleva seaduse § 15 lõike 6 punktis 1 või 2 nimetatud isik esitab tarbitud võrguteenuse ja elektrienergia eest oma tarbijale regulaarselt arveid ning tarbija on arved õigeks ajaks tasunud;
 
-- 2) tarbija tasub tarbitud võrguteenuse ja elektrienergia eest vähemalt üks kord kvartalis, kui arveid ei ole esitatud;
+- 2) [Kehtetu]
 
 - 3) turuosalise avatud tarne leping on katkenud ning kuni uue lepingu sõlmimiseni osutab talle avatud tarnet see võrguettevõtja, kelle võrguga on tema elektripaigaldis ühendatud.
 

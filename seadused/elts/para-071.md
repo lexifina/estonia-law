@@ -22,7 +22,7 @@
 
 (5) Võrgutasud tuleb kujundada selliselt, et järjepidevalt oleks tagatud:
 
-- 1) vajalike muutuv- ja tegevuskulude katmine;
+- 1) vajalike muutuv- ja tegevuskulude katmine, mille hulka loetakse muu hulgas võrgupiirangutest lähtuvad tootja elektrienergia võrku sisestamise piiramisega seotud kulud;
 
 - 2) investeeringud tegevus- ja arenduskohustuse täitmiseks;
 

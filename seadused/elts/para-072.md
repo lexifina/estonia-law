@@ -14,6 +14,30 @@
 
 (6) Käesoleva seaduse § 71 lõike 1 punktides 3–5 nimetatud võrgutasude hinna arvutamisel võetakse aluseks viimase kolme kalendriaasta aritmeetiline keskmine müügikogus. Vajaduse korral tehakse müügikoguse leidmiseks lisaanalüüs.
 
+(6¹) Võrguettevõtjal on võrgu arenduskohustuse ajal õigus teha lisaks olemasoleva võrgulepingu täitmisele investeering, mis on vajalik võrguettevõtja prognoositud uue tootmis- ja tarbimissuunalise võimsuse liitmiseks või tarbimis- või tootmistingimuste muutmiseks võrgus. Põhivõrgus võib sellise investeeringu teha ainult liitumisel põhivõrguettevõtja olemasoleva põhivõrguga.
+
+(6²) Võrgu arenduskohustusega seotud võrguettevõtja investeering võetakse arvesse käesoleva seaduse § 71 lõike 1 punktides 3–5 nimetatud võrgutasude hinna arvutamisel ja arvestatakse võrguettevõtja võrguteenuse osutamiseks vajaliku põhivara hulka.
+
+(6³) Põhivõrguga ühendamisel võib liitumistasu koosneda kulupõhisest hinnast, liitumistasu fikseeritud määrast, mida arvestatakse eurodes ühe megavoltampri kohta (edaspidi võrgutugevdustasu), põhivõrguettevõtja hinnakirjas fikseeritud kulukomponentidel põhinevatest võrguühenduse rajamiseks vajalike alajaamatööde kuludest (edaspidi võrguühendustasu) ning menetlus-, toimingu- ja projektijuhtimistasust või muust tasust, kui see on käesoleva seaduse § 73 lõikes 1 nimetatud metoodika alusel ette nähtud. Põhivõrguga ühendamise liitumistasu maksmise ja selle kujunemise täpsemad tingimused sätestatakse käesoleva seaduse § 42 lõike 3 alusel kehtestatud määruses.
+
+(6⁴) Võrguga liitumisel või võrgu tarbimis- või tootmistingimuste muutmisel, milleks kasutatakse käesoleva paragrahvi lõikes 6¹ nimetatud investeeringut, vähendatakse võrguettevõtja võrgu arenduskohustuse raames võrguteenuse osutamiseks vajalikku ja põhivara hulka arvestatud kulu laekunud võrgutugevdustasu ning võrguühendustasu võrra. Menetlus-, toimingu- ja projektijuhtimistasu tagasi ei arvestata.
+
+(6⁵) Uue tootmisvõimsusega liitumisel või tootmisvõimsuse suurendamise korral olemasolevas põhivõrgus tuleb käesoleva seaduse § 73 lõikes 1 nimetatud liitumistasu arvutamise metoodikas arvesse võtta:
+
+- 1) põhivõrguettevõtja võrgu arengukava järgi planeeritavate võrguinvesteeringute prognoositavat maksumust;
+
+- 2) põhimõtet, et arenduskohustuse raames tehtavad investeeringud toovad kasu nii tootmisele kui ka tarbimisele, ning sellest lähtudes määrata fikseeritud tasu arvutusse pool arengukava järgi planeeritavate võrguinvesteeringute prognoositavast maksumusest;
+
+- 3) uute tootmissuunaliste liitumiste prognoositavat mahtu;
+
+- 4) vajadust tagada võimalikult stabiilne fikseeritud tasu, et vähendada tootmisvõimsuse arendamise riske.
+
+(6⁶) Uue tootmisvõimsusega liitumisel või tootmisvõimsuse suurendamise korral olemasolevas põhivõrgus tuleb liitumispunkti loomisega seotud tasu käesoleva seaduse § 73 lõikes 1 nimetatud metoodikas arvesse võtta:
+
+- 1) liitumispunkti rajamise keskmisi kulusid;
+
+- 2) vajadust tagada võimalikult stabiilne fikseeritud tasu, et vähendada tootmisvõimsuse arendamise riske.
+
 (7) Hinna sisse ei arvata järgmisi kuluartikleid:
 
 - 1) ebatõenäoliselt laekuvate nõuete kulu;
@@ -44,7 +68,7 @@
 
 - 3) tagastamatu abi ja sihtfinantseerimise raames soetatud põhivara;
 
-- 4) liitumistasudest soetatud põhivara;
+- 4) liitumistasudest soetatud põhivara, kui see ei ole seotud käesoleva paragrahvi lõike 6¹ alusel soetatud põhivaraga;
 
 - 5) põhivara, mida ettevõtja ei kasuta võrguteenuse osutamiseks.
 
