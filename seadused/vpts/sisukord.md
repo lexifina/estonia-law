@@ -64,6 +64,8 @@
 
   - 1. jagu Turul osalemine ja väärtpaberi kauplemisele võtmine
 
+  - 1¹. jagu Sooline tasakaal aktsiaemitendi juhtorganites
+
   - 2. jagu Tehingud turul
 
   - 3. jagu Teabe edastamine

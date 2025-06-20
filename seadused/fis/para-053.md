@@ -61,3 +61,5 @@
 - 3) [Kehtetu]
 
 - 4) Eestis emiteeritud pandikirjade ja neid emiteerinud emitentide kohta vastavalt pandikirjaseaduses sätestatule.
+
+(5) Finantsinspektsioon avalikustab oma veebilehel andmed Eesti aktsiaemitentide juhtorganite soolise tasakaalu kohta vastavalt väärpaberituru seaduses sätestatule.
