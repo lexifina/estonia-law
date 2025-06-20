@@ -18,4 +18,6 @@ Volinik:
 
 - 8) teeb koostööd teiste isikute ja asutustega soolise võrdõiguslikkuse ja võrdse kohtlemise edendamisel, sealhulgas tegutseb Euroopa Liidu liikmesriikide koostöö kontaktpunktina Euroopa Liidu ja Euroopa Majanduspiirkonna liikmesriigi kodanikest töötajate ning nende pereliikmete vaba liikumise õiguse teostamise toetamiseks;
 
-- 9) võtab tarvitusele meetmeid võrdse kohtlemise ja soolise võrdõiguslikkuse edendamiseks.
+- 9) võtab tarvitusele meetmeid võrdse kohtlemise ja soolise võrdõiguslikkuse edendamiseks;
+
+- 10) edendab, analüüsib, seirab ja toetab reguleeritud väärtpaberiturul kaubeldava hääleõigust andva aktsia emitentide nõukogude ja juhatuste soolist tasakaalu.
