@@ -1,6 +1,6 @@
 # § 63. Tasu maksmise kohustuse ülevõtmise otsustamine
 
-(1) Sotsiaalkindlustusamet otsustab tasu maksmise kohustuse ülevõtmise käesoleva seaduse § 59 lõike 1 punktides 1, 2, 8 ja 9 nimetatud isiku puhul kümne tööpäeva jooksul ja sama lõike punktides 3–7 nimetatud isiku puhul 40 tööpäeva jooksul taotluse saamisest arvates.
+(1) Sotsiaalkindlustusamet otsustab tasu maksmise kohustuse ülevõtmise käesoleva seaduse § 59 lõike 1 punktides 1, 2 ja 9 nimetatud isiku puhul kümne tööpäeva jooksul ja sama lõike punktides 3–7 nimetatud isiku puhul 40 tööpäeva jooksul taotluse saamisest arvates.
 
 (2) Sotsiaalkindlustusameti töötajal on sotsiaalse rehabilitatsiooni teenuse eest tasu maksmise kohustuse ülevõtmise otsustamisel õigus saada:
 

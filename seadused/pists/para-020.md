@@ -6,11 +6,11 @@
 
 (2) [Kehtetu]
 
-(2¹) Puuetega inimeste sotsiaaltoetuste maksmine peatatakse süüdimõistetud toetuse saaja vanglas või arestimajas vangistuse kandmise ajaks, välja arvatud kui isik vajab oma puude tõttu individuaalset abivahendit.
+(2¹) Puuetega inimeste sotsiaaltoetuste maksmine peatatakse süüdimõistetud toetuse saaja vanglas või arestimajas vangistuse kandmise ajaks.
 
-(2²) Kui vanglas või arestimajas karistust kandev isik vajab puude tõttu individuaalset abivahendit, lisab vangla või arestimaja isiku ekspertiisitaotlusele teatise, kus on märgitud abivahendi kasutamisega seotud kulud, nende finantseerimise allikad ja osakaal finantseerimisel.
+(2²) [Kehtetu]
 
-(2³) Kui isiku suhtes on tõkendina kasutatud vahi alla võtmist, peatatakse vahi all oleku ajaks puuetega inimeste sotsiaaltoetuste maksmine, välja arvatud kui isik vajab oma puude tõttu individuaalset abivahendit. Sotsiaaltoetus makstakse isikule tagantjärele välja pärast kohtuotsuse jõustumist juhul, kui isik mõisteti õigeks või teda ei karistatud vangistusega.
+(2³) Kui isiku suhtes on tõkendina kasutatud vahi alla võtmist, peatatakse vahi all oleku ajaks puuetega inimeste sotsiaaltoetuste maksmine. Sotsiaaltoetus makstakse isikule tagantjärele välja pärast kohtuotsuse jõustumist juhul, kui isik mõisteti õigeks või teda ei karistatud vangistusega.
 
 (3) [Kehtetu]
 

@@ -24,7 +24,7 @@
 
 (2¹) Valdkonna eest vastutav minister kehtestab määrusega abivahendite kaupa loetelu spetsialistide kohta, kellel ei ole kutseseaduse alusel välja antud abivahendispetsialisti kutset, kuid kellel on abivahendi müümiseks või üürimiseks sobiv kvalifikatsioon ja vajalik ettevalmistus.
 
-(3) Abivahendi kasutamise koolituse täpsustatud korra ja ulatuse kehtestab valdkonna eest vastutav minister määrusega.
+(3) Abivahendi kasutamise nõustamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Abivahendi müüja või üürija peab käesoleva seaduse §-s 54 nimetatud lepingu kehtivuse ajal tagama, et meditsiiniseadme seaduse § 29 alusel asutatud meditsiiniseadmete ja abivahendite andmekogus kajastub tema pakutavate abivahendite kohta järgmine teave:
 

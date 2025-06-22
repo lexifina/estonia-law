@@ -24,11 +24,11 @@
 
 (5) Rehabilitatsiooniplaani ja rehabilitatsiooniprogrammi võib sotsiaalse rehabilitatsiooni teenuse osutamise käigus muuta, kui see on vajalik rehabilitatsiooni eesmärgi saavutamiseks.
 
-(6) Teenuse vajaduse kindlaks määramisel koostatud tegevuskavas, rehabilitatsiooniplaanis ja rehabilitatsiooniprogrammis sisalduvate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
+(6) Tegevuskavas, rehabilitatsiooniplaanis ja rehabilitatsiooniprogrammis sisalduvate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (7) Rehabilitatsiooniprogrammi kriteeriumidele vastavuse hindamiseks moodustab valdkonna eest vastutav minister Sotsiaalkindlustusameti juurde rehabilitatsiooniprogrammide hindamise nõuandva komisjoni, mille arvamus ei ole Sotsiaalkindlustusametile rehabilitatsiooniprogrammi kinnitamisel siduv.
 
-(8) Rehabilitatsiooniprogrammi hindamise komisjoni kuulub Sotsiaalkindlustusameti, Haridus- ja Teadusministeeriumi, Eesti Töötukassa, Haridus- ja Teadusministeeriumi hallatava riigiasutuse ja puuetega inimeste huve esindava organisatsiooni esindaja. Rehabilitatsiooniprogrammi hindamise komisjon kaasab iga programmi hindamisse vähemalt kaks erialaeksperti.
+(8) Rehabilitatsiooniprogrammi hindamise komisjoni kuulub Sotsiaalkindlustusameti, Sotsiaalministeeriumi, Majandus- ja Kommunikatsiooniministeeriumi, Eesti Töötukassa, Haridus- ja Teadusministeeriumi hallatava riigiasutuse ning puudega inimeste huve esindava organisatsiooni esindaja. Rehabilitatsiooniprogrammi hindamise komisjon kaasab iga programmi hindamisse vähemalt kaks erialaeksperti.
 
 (9) Sotsiaalkindlustusamet hindab rehabilitatsiooniprogrammi järgmiste kriteeriumide põhjal:
 
