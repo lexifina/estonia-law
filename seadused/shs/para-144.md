@@ -78,6 +78,8 @@
 
 - 5) riikliku perelepitusteenuse seaduses sätestatud perelepitusteenust saavate lepitusosaliste üldandmed, vaidlusest puudutatud lapse üldandmed ning andmed perelepitusteenuse osutamisega seotud dokumentide ja toimingute kohta;
 
-- 6) andmed ohvriabile suunamise ja ohvriabi vabatahtlike kohta.
+- 6) andmed ohvriabile suunamise ja ohvriabi vabatahtlike kohta;
+
+- 7) sotsiaalse rehabilitatsiooni teenuse ja erihoolekandeteenuse vajaduse hindamise andmed.
 
 (7) Eraõiguslik juriidiline isik, kellega Sotsiaalkindlustusamet on sõlminud halduslepingu välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 3¹ alusel, kannab sotsiaalteenuste ja -toetuste andmeregistrisse rahvusvahelise kaitse saanud isiku või perekonna eest sama seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed, kui selline kohustus tuleb halduslepingust.

@@ -42,6 +42,6 @@
 
 (5) Abivahendi nimetus käesoleva seaduse tähenduses hõlmab sama funktsiooni ja sihtotstarbega abivahendeid.
 
-(6) Abivahendi kasutusaeg käesoleva seaduse tähenduses on abivahendile kehtestatud ajaline periood, mille lõppedes loetakse abivahend tarbimisväärtuse kaotanuks. Abivahendi kasutusaeg on ühtlasi abivahendi üürimise korral tasu maksmise kohustuse ülevõtmisel üüriperioodiks. Riik ei võta tasu maksmise kohustust üle abivahendi eest, mille kasutusaeg on lõppenud.
+(6) Abivahendi kasutusaeg käesoleva seaduse tähenduses on abivahendile kehtestatud kasutusaeg, mis algab selle esmakordsest kasutuselevõtust ja mille lõppemisel loetakse abivahend tarbimisväärtuse kaotanuks. Riik ei võta tasu maksmise kohustust üle abivahendi eest, mille kasutusaeg on lõppenud.
 
 (7) Sellise abivahendi ostmise puhul, millele on määratud koguseline piirlimiit ühe kuu kohta, mõistetakse käesoleva seaduse tähenduses kasutusajana perioodi, mille möödumisega lõpeb tasu maksmise kohustuse ülevõtmine.

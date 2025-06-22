@@ -8,4 +8,4 @@
 
 (2) Riik võtab tasu maksmise kohustuse käesoleva seaduse §-s 63 nimetatud otsuse alusel üle kuni kaheks aastaks.
 
-(3) Sotsiaalse rehabilitatsiooni teenus on teenuse vajaduse kindlaks määramisel koostatud tegevuskava, rehabilitatsiooniplaani või rehabilitatsiooniprogrammi alusel ja käesoleva seaduse § 62 lõikes 2 nimetatud eesmärkidel osutatavate rehabiliteerivate teenuste kogum.
+(3) Sotsiaalse rehabilitatsiooni teenus on tegevuskava, rehabilitatsiooniplaani või rehabilitatsiooniprogrammi alusel ja käesoleva seaduse § 62 lõikes 2 nimetatud eesmärkidel osutatavate rehabiliteerivate teenuste kogum.

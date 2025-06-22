@@ -4,7 +4,7 @@
 
 - 1) isiku üldandmed – isikukood, sugu, sünniaeg, ees- ja perekonnanimi, elu- ja viibimiskoha andmed ning kontaktandmed;
 
-- 2) isiku kohta käivad muud andmed – erivajaduse, puude, töövõime, sotsiaalse seisundi, ravikindlustuse, hariduse, eestkoste, hooldaja, käesolevas seaduses ja lastekaitseseaduses nimetatud muude isikute, läbi viidud hindamise, juhtumiplaani, makstud toetuse ja osutatud teenuse, sissetuleku, eluaseme ja eluasemekulude andmed ning alla 18-aastase isiku vanema hooldusõiguse, alla 18-aastase isiku perest eraldamise ja paigutamise andmed;
+- 2) isiku kohta käivad muud andmed – erivajaduse, puude, töövõime, terviseseisundiga seotud tegutsemise ja osalemise piirangute, erihoolekandeteenuse ja sotsiaalse rehabilitatsiooni teenuse puhul isiku psüühikahäire diagnoosi, sotsiaalse seisundi, ravikindlustuse, hariduse, eestkoste, hooldaja, käesolevas seaduses ja lastekaitseseaduses nimetatud muude isikute, läbi viidud hindamise, juhtumiplaani, makstud toetuse ja osutatud teenuse, sissetuleku, eluaseme ja eluasemekulude andmed ning alla 18-aastase isiku vanema hooldusõiguse, alla 18-aastase isiku perest eraldamise ja paigutamise andmed;
 
 - 3) abi osutamise ja lapsendamise sooviavalduse menetlemise andmed – menetluse üldandmed, menetlusega seotud toimingute ja dokumentide andmed;
 

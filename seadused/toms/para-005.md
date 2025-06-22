@@ -30,7 +30,7 @@
 
 - 5) isiku sissetuleku andmed;
 
-- 6) andmed isiku terviseseisundi, töövõime hindamise ning tuvastatud töövõime ulatuse, püsiva töövõimetuse ja puude raskusastme kohta;
+- 6) andmed isiku terviseseisundi, töövõime hindamise ning tuvastatud töövõime ulatuse, püsiva töövõimetuse ja puude raskusastme ning sellega seotud tegutsemise ja osalemise piirangute kohta;
 
 - 7) andmed isikule riigi ja kohaliku omavalitsuse üksuse poolt toetuse, pensioni, hüvitise ja elatisabi maksmise ja teenuse pakkumise kohta ning andmed isikule koostatud juhtumiplaani kohta;
 

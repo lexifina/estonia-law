@@ -32,7 +32,7 @@
 
 - 2) töövõimetoetuse kojukandeks – puude raskusastme andmeid;
 
-- 3) töövõime hindamiseks – püsiva töövõimetuse ja tähtajatult määratud invaliidsusgrupi andmeid ning puude raskusastme tuvastamise taotlusega koos esitatud töövõime hindamise taotluse andmeid;
+- 3) töövõime hindamiseks – püsiva töövõimetuse ja tähtajatult määratud invaliidsusgrupi andmeid, puude raskusastme tuvastamise taotlusega koos esitatud töövõime hindamise taotluse andmeid ja puude raskusastme ning sellega seotud tegutsemise ja osalemise piirangute andmeid;
 
 - 4) töövõimetoetuse suuruse kindlaksmääramiseks – püsiva töövõimetuse andmeid, kordusekspertiisi tähtaega ja makstava töövõimetuspensioni suurust.
 

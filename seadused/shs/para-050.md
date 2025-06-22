@@ -1,6 +1,6 @@
 # § 50. Piirhind, piirmäär ja omaosalus
 
-(1) Piirhind on abivahendite loetelusse kantud sama funktsiooni ja sihtotstarbega abivahendi eest tasu maksmise kohustuse ülevõtmise aluseks olev maksimaalne jaemüügihind.
+(1) Piirhind käesoleva seaduse tähenduses on abivahendite loetelus sama funktsiooni ja sihtotstarbega abivahendile kehtestatud maksimaalne hind, mille alusel võetakse üle abivahendi eest tasu maksmise kohustus.
 
 (2) Müügi puhul lähtutakse piirhinna arvutamisel eelmisel aastal kõige enam ostetud abivahendi müügihinnast. Piirhindade kujundamisel lähtutakse põhimõttest, et üks kolmandik müügil olevatest abivahenditest oleksid piirhinnast kallimad ning kaks kolmandikku müügil olevatest abivahenditest oleksid sama hinnaga või odavamad.
 
@@ -42,4 +42,4 @@
 
 (10) [Kehtetu]
 
-(11) Isiku omaosalus võib olla väiksem kui käesoleva paragrahvi lõikes 9 sätestatud summa naha kaitse ja puhastamise vahendite ja uriini absorbeerivate abivahendite puhul ning abivahendi üürimisel.
+(11) Isiku omaosalus võib olla väiksem kui käesoleva paragrahvi lõikes 9 sätestatud summa naha kaitse ja puhastamise vahendite, uriini absorbeerivate abivahendite, söögipõllede ja punktkirjavarustuse puhul ning abivahendi üürimisel.
