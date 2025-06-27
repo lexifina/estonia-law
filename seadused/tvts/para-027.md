@@ -23,3 +23,5 @@
 (8¹) Käesoleva paragrahvi lõikes 7² nimetatud ettemakse suurus võrdub isikule makstud töövõimetuspensionist arvutatud päevamäära ja väljamaksmise kuu kalendripäevade arvu korrutisega. Päevamäär leitakse töövõimetuspensioni kuu üldsumma jagamisel 30-ga.
 
 (9) Käesoleva paragrahvi lõigetes 7–7² nimetatud ettemakse tegemisel ei kohaldata käesoleva seaduse § 12 lõikes 1 ning § 13 lõigetes 3 ja 5–7 sätestatut.
+
+(10) Käesoleva seaduse § 13 lõike 3¹ 2025. aasta 13. juunil jõustunud redaktsiooni kohaldatakse pärast 2025. aasta 30. aprilli lõppenud töölepingu lõppemisel makstud töötasule ja teenistussuhte lõppemisel makstud palgale.
