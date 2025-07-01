@@ -16,4 +16,4 @@
 
 (5) Väärismetalltootel on lubatud muu märgistus, kui see ei halvenda oma kuju ega paiknemise poolest käesoleva paragrahvi lõigetes 2–4 nimetatud märgiste nähtavust, loetavust ega tähenduse mõistmist.
 
-(6) Väärismetalltootele kantud kohustuslikud ja mittekohustuslikud märgised peavad olema selgelt loetavad ja vastama oma kuju poolest käesoleva seaduse ning selle alusel kehtestatud õigusaktide nõuetele ning kuju ja kandmisviisi poolest nimemärgiste riiklikusse registrisse kantud nimemärgisele. Kui väärismetalltoode ei ole märgistatud käesolevas seaduses ettenähtud kohustuslike märgistega, peavad käesoleva paragrahvi lõikes 4 nimetatud märgised olema selgelt loetavad.
+(6) Väärismetalltootele kantud kohustuslikud ja mittekohustuslikud märgised peavad olema selgelt loetavad ja vastama oma kuju poolest käesoleva seaduse ning selle alusel kehtestatud õigusaktide nõuetele ning kuju ja kandmisviisi poolest käesoleva seaduse § 12 lõikes 1 nimetatud infosüsteemis registreeritud nimemärgisele. Kui väärismetalltoode ei ole märgistatud käesolevas seaduses ettenähtud kohustuslike märgistega, peavad käesoleva paragrahvi lõikes 4 nimetatud märgised olema selgelt loetavad.
