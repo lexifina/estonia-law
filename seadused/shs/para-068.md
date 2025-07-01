@@ -31,3 +31,5 @@
 (6) Vähemalt üks rehabilitatsioonimeeskonna spetsialist peab olema läbinud valdkonna eest vastutava ministri määrusega kehtestatud rehabilitatsioonivaldkonna koolituse või käesoleva paragrahvi lõikes 2 nimetatud eriala omandamisel läbinud rehabilitatsioonivaldkonna koolituse õppekava moodulites nimetatud ained.
 
 (7) Rehabilitatsioonivaldkonna koolituse õppekava ja koolituse sisu kehtestab valdkonna eest vastutav minister määrusega.
+
+(8) Rehabilitatsioonimeeskonna spetsialist ei tohi olla isik, kellel on kehtiv karistus tahtlikult toimepandud kuriteo eest, mis võib ohtu seada teenust saama õigustatud isiku elu, tervise või vara.
