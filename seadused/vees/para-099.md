@@ -1,9 +1,9 @@
 # § 99. Reoveekogumisala moodustamine ja muutmine
 
-(1) Reoveekogumisala moodustamiseks või muutmiseks tuleb kohaliku omavalitsuse üksusel esitada Kliimaministeeriumile vabas vormis taotlus.
+(1) Reoveekogumisala moodustamiseks või muutmiseks esitab kohaliku omavalitsuse üksus Keskkonnaametile taotluse.
 
-(2) Lähtudes käesoleva seaduse §-s 100 sätestatud reoveekogumisala moodustamise kriteeriumidest ning olles kooskõlastanud reoveekogumisala moodustamise ja selle ulatuse asjaomase kohaliku omavalitsuse üksusega, kehtestab reoveekogumisalad valdkonna eest vastutav minister käskkirjaga.
+(2) Lähtudes käesoleva seaduse §-s 100 sätestatud reoveekogumisala moodustamise kriteeriumidest ning olles kooskõlastanud reoveekogumisala moodustamise ja selle ulatuse asjaomase kohaliku omavalitsuse üksusega, kehtestab reoveekogumisalad Keskkonnaameti peadirektor käskkirjaga.
 
 (3) Kohaliku omavalitsuse üksus kannab reoveekogumisala piirid üldplaneeringule koos perspektiivis ühiskanalisatsiooniga kaetava alaga, mis ei ole reoveekogumisalaks määratud või sellega hõlmatud.
 
-(4) Kehtestatud reoveekogumisala muudab valdkonna eest vastutav minister omal algatusel või asjaomase kohaliku omavalitsuse üksuse ettepanekul või Keskkonnaameti ettepanekul, mis on kooskõlastatud kohaliku omavalitsuse üksusega, reoveekogumisala moodustamise kriteeriumidest lähtudes.
+(4) Reoveekogumisala muudab Keskkonnaamet omal algatusel, kooskõlastades muutmise kohaliku omavalitsuse üksusega, või asjaomase kohaliku omavalitsuse üksuse ettepanekul reoveekogumisala moodustamise kriteeriumidest lähtudes.
