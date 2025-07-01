@@ -20,7 +20,7 @@
 
 - 8) [Kehtetu]
 
-- 9) peamised finantssuhtarvud konsolideeriva üksuse majandusaasta ning sellele eelnenud majandusaasta kohta ning nende arvutamise metoodika.
+- 9) konsolideerimisgrupi peamised finantssuhtarvud majandusaasta ning sellele eelnenud majandusaasta kohta ning nende arvutamise metoodika.
 
 (3) Konsolideerimisgrupi tegevusaruandes tuleb muu hulgas näidata majandusaasta kestel konsolideeriva või tema konsolideeritava üksuse omandanud või tagatiseks võtnud konsolideeriva üksuse osade või aktsiate võõrandatud ja võõrandamata:
 
