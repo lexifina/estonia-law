@@ -1,10 +1,10 @@
 # § 66. Kütuse ja elektrienergia aktsiisimäär
 
-(1) Pliivaba bensiini aktsiisimäär on 563 eurot 1000 liitri pliivaba bensiini kohta.
+(1) Pliivaba bensiini aktsiisimäär on 591 eurot 1000 liitri pliivaba bensiini kohta.
 
-(2) Pliibensiini aktsiisimäär on 563 eurot 1000 liitri pliibensiini kohta.
+(2) Pliibensiini aktsiisimäär on 591 eurot 1000 liitri pliibensiini kohta.
 
-(3) Lennukibensiini aktsiisimäär on 563 eurot 1000 liitri lennukibensiini kohta.
+(3) Lennukibensiini aktsiisimäär on 591 eurot 1000 liitri lennukibensiini kohta.
 
 (4) Petrooleumi aktsiisimäär on 330,10 eurot 1000 liitri petrooleumi kohta.
 
@@ -46,7 +46,7 @@
 
 (12²) Elektrienergia soodusaktsiisimäär on riigiabi komisjoni määruse (EL) nr 651/2014 artikli 44 tähenduses ning selle andmisel järgitakse nimetatud määruses ja konkurentsiseaduse §-s 34² sätestatut. Riigiabiga seotud andmed on avalik teave. Kliimaministeerium esitab riigiabi ja vähese tähtsusega abi registrile andmed elektrointensiivsele ettevõtjale antud riigiabi kohta vastavalt konkurentsiseaduse § 49² lõikele 3.
 
-(13) Käesoleva seaduse § 20 punktis 1 nimetatud kütusesarnase toote või kütusesarnase toote, mille KNi esimesed kuus numbrit või kaheksa numbrit on 2707 10, 2707 20, 2707 30, 2707 50, 2710 12 11–2710 12 25, 2710 12 90, 2710 20 90, 2902 20 00, 2902 30 00, 2902 41 00, 2902 42 00, 2902 43 00 või 2902 44 00, aktsiisimäär on 563 eurot 1000 liitri kütusesarnase toote kohta.
+(13) Käesoleva seaduse § 20 punktis 1 nimetatud kütusesarnase toote või kütusesarnase toote, mille KNi esimesed kuus numbrit või kaheksa numbrit on 2707 10, 2707 20, 2707 30, 2707 50, 2710 12 11–2710 12 25, 2710 12 90, 2710 20 90, 2902 20 00, 2902 30 00, 2902 41 00, 2902 42 00, 2902 43 00 või 2902 44 00, aktsiisimäär on 591 eurot 1000 liitri kütusesarnase toote kohta.
 
 (14) Kütuse, mille KNi kaheksa numbrit on 2710 19 11 või 2710 19 15, aktsiisimäär on 330,10 eurot 1000 liitri kütuse kohta.
 
