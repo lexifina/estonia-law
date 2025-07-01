@@ -6,4 +6,4 @@
 
 (3) Suhteliselt kaitstud või kaitstud põhjaveega piirkonnas tuleb moodustada reoveekogumisala, kui ühe hektari kohta tekkiv koormus on 20 inimekvivalenti või suurem.
 
-(4) Keskkonnaameti ettepanekul võib reoveekogumisala moodustada käesoleva paragrahvi lõigetes 1–3 sätestatud koormustest väiksemate koormuste korral, kui see on vajalik veekaitse eesmärkide saavutamiseks ning kui see on sotsiaal-majanduslikult põhjendatud.
+(4) Reoveekogumisala võib moodustada käesoleva paragrahvi lõigetes 1–3 sätestatud koormustest väiksemate koormuste korral, kui see on vajalik veekaitse eesmärkide saavutamiseks ja kui see on sotsiaal-majanduslikult põhjendatud.
