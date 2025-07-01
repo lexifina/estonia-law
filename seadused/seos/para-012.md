@@ -14,6 +14,8 @@
 
 - 3) lubade andmestik;
 
+- 3¹) nimemärgiste andmestik;
+
 - 4) ameti tegevusvaldkonnaga seotud sündmuste andmestik, kuhu kantakse Tarbijakaitse ja Tehnilise Järelevalve Ameti põhimäärusest tulenevate tegevusvaldkondadega seotud sündmused;
 
 - 5) väärteomenetluste andmestik;

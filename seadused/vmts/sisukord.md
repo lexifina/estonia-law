@@ -8,7 +8,7 @@
 
 - 2. jagu Väärismetalltoote märgised
 
-- 3. jagu Nimemärgiste riiklik register
+- 3. jagu Nimemärgise registreerimine
 
 - 4. jagu Väärismetalltoodete sissevedu
 

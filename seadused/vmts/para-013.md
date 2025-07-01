@@ -1,7 +1,3 @@
-# § 13. Registreerimistaotlus
+# § 13. Registreerimise taotlemine
 
-Ettevõtja, kes soovib kanda oma nimemärgise nimemärgiste riiklikusse registrisse, esitab nimemärgiste riikliku registri volitatud töötlejale kirjaliku taotluse, milles peab sisalduma:
-
-- 1) nimemärgise registreerimise avaldus;
-
-- 2) nimemärgise suurendatud kujutis paberil mõõtkavas 20:1 või elektrooniliselt.
+Valmistaja või sissevedaja esitab Tarbijakaitse ja Tehnilise Järelevalve Ametile elektrooniliselt taotluse ettevõtte üldandmetega ja nimemärgise digitaalse kujutise käesoleva seaduse § 12 lõikes 1 nimetatud infosüsteemi kaudu. Lisaks esitab sissevedaja sisseveetava väärismetalltoote valmistaja kirjaliku nõusoleku, et ta lubab oma nimemärgise registreerida sissevedaja nimemärgisena.

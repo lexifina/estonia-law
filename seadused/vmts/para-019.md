@@ -1,15 +1,13 @@
-# § 19. Registriandmete kustutamine
+# § 19. Registreeringu muutmine, kehtetuks tunnistamine ja kustutamine
 
-(1) Nimemärgiste riiklikusse registrisse kantud registriandmed kustutatakse:
+(1) Nimemärgise registreering tunnistatakse kehtetuks:
 
-- 1) selle ettevõtja taotluse alusel, kelle nimemärgis on registrisse kantud;
+- 1) registreeringut taotlenud ettevõtja taotluse alusel;
 
-- 2) kui ilmneb, et ettevõtja, kelle nimemärgis on registrisse kantud, on oma registreerimistaotluses esitanud andmeid, mis ei vasta tegelikkusele ja millel on registrikande tegemisel oluline tähtsus.
+- 2) registreeringut taotlenud ettevõtja tegevuse lõppemisel.
 
-- 3) [Kehtetu]
+(2) Nimemärgise registreering kustutatakse, kui ilmneb, et ettevõtja, kelle nimemärgis on registreeritud, on registreerimistaotluses esitanud andmeid, mis ei vasta tegelikkusele ja millel on registreeringu tegemisel oluline tähtsus. Nimemärgise registreeringu kustutamisel edastatakse ettevõtjale, kelle nimemärgis oli registreeritud, motiveeritud teade registreeringu kustutamise kohta hiljemalt registreeringu kustutamise päevale järgneval tööpäeval.
 
-- 4) [Kehtetu]
+(3) Valmistaja või sissevedaja esitab taotluse nimemärgise registreeringu muutmiseks või kehtetuks tunnistamiseks Tarbijakaitse ja Tehnilise Järelevalve Ametile elektrooniliselt käesoleva seaduse § 12 lõikes 1 nimetatud infosüsteemi kaudu.
 
-(2) Motiveeritud teade registriandmete kustutamise kohta edastatakse ettevõtjale, kelle nimemärgis oli registrisse kantud, posti teel või elektrooniliselt hiljemalt registriandmete kustutamise päevale järgneval tööpäeval.
-
-(3) Nimemärgiste riikliku registri volitatud töötleja säilitab registrist kustutatud nimemärgiste kohta käinud registriandmeid oma veebilehel märkega «Registrist kustutatud» kolme aasta jooksul registriandmete kustutamise päevast arvates.
+(4) Nimemärgise registreeringu kehtetuks tunnistamisel ja registreeringu kehtivusaja lõppemisel tehakse käesoleva seaduse § 12 lõikes 1 nimetatud infosüsteemi sellekohane kanne.

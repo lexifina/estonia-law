@@ -1,13 +1,7 @@
-# § 12. Nimemärgiste riikliku registri toimimise üldised alused
+# § 12. Registreerimise üldised alused
 
-(1) Nimemärgiste riikliku registri eesmärk on:
+(1) Nimemärgis registreeritakse valmistaja või sissevedaja taotluse alusel seadme ohutuse seaduse §-s 12 nimetatud Tarbijakaitse ja Tehnilise Järelevalve Ameti järelevalve infosüsteemis.
 
-- 1) valmistajate ja sissevedajate nimemärgiste kohta andmete säilitamine;
+(2) Nimemärgise registreerimise, registreeringu kehtivusaja pikendamise ja muutmise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
 
-- 2) registrisse kantud nimemärgiseid käsitleva teabe töötlemise võimaldamine;
-
-- 3) esitatud nimemärgiste näidis- ja võrdlusjäljendite säilitamine;
-
-- 4) väärismetalltootele kantud nimemärgise võrdlemise võimaldamine registris säilitatavate nimemärgise näidis- ja võrdlusjäljenditega.
-
-(2) Nimemärgiste riikliku registri asutab, registri pidamise põhimääruse kehtestab ning registri vastutava ja volitatud töötleja määrab Vabariigi Valitsus avaliku teabe seaduses sätestatud korras.
+(3) Nimemärgisele esitatavad täpsustatud nõuded ning registreerimise taotlemise, registreerimise, registreeringu kehtivusaja pikendamise, registreeringu muutmise ja kehtetuks tunnistamise ning registreerimisest keeldumise korra kehtestab valdkonna eest vastutav minister määrusega.
