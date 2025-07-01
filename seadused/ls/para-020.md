@@ -28,7 +28,7 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetamata mootorsõidukit ei tohi lõike 4 punktides 1–3 nimetatud kohtades parkida ühelgi viisil.
 
-(6) Kõnniteel võib juht peatada sõiduki ka veose laadimiseks, kuid mitte lähemal kui 15 meetrit ühissõidukite peatuskohast ning jättes jalakäijale vabaks vähemalt 1,5 meetri laiuse käiguriba.
+(6) [Kehtetu]
 
 (7) Asulavälisel teel väljaspool parklat või puhkekohta peatatakse või pargitakse sõiduk parempoolsel teepeenral või selle puudumise korral teel võimalikult paremal. Sõidukit tohib peatada ja parkida ainult ühes reas ja sõiduki pikitelg peab olema rööpne tee äärega. Käesolevat lõiget ei kohaldata käesoleva paragrahvi lõikes 4² sätestatud viisil peatumisele ja parkimisele.
 
