@@ -1,33 +1,51 @@
 # § 78¹. Leebuse kohaldamise taotlus
 
-(1) Kriminaalmenetluse seadustiku § 205¹ kohaldamiseks võib karistusseadustiku §-s 400 sätestatud kuriteo osaline esitada leebuse kohaldamise taotluse Konkurentsiametile viisil, mis võimaldab kirjalikku taasesitamist ning taotluse Konkurentsiametile laekumise kuupäeva ja kellaaja fikseerimist.
+(1) Käesoleva seaduse §-s 73¹⁹ sätestatud leebuse kohaldamiseks võib käesoleva seaduse §-s 4 või Euroopa Liidu toimimise lepingu artiklis 101 sätestatud keelatud teo toimepanemises osalevat või osalenud ettevõtjat või ettevõtjate ühendust moodustav isik esitada leebuse kohaldamise taotluse Konkurentsiametile vormis, mis võimaldab kirjalikku taasesitamist ning taotluse Konkurentsiametile laekumise kuupäeva ja kellaaja fikseerimist. Ettevõtjate ühendust moodustaval isikul on käesolevas lõikes nimetatud õigus üksnes juhul, kui ühendus tegeleb majandustegevusega ühenduse nimel ja osaleb või osales käesoleva seaduse §-s 4 või Euroopa Liidu toimimise lepingu artiklis 101 sätestatud keelatud teo toimepanemises samuti ühenduse nimel, mitte selle liikmeks olevate ettevõtjate nimel.
 
-(2) Leebuse kohaldamise taotlus peab sisaldama järgmisi andmeid:
+(1¹) Leebusetaotleja peab leebuse kohaldamise taotluse esitama eesti keeles või koos tõlkega eesti keelde. Konkurentsiameti nõusolekul võib taotluse esitada muus keeles.
 
-- 1) taotleja nimi, isikukood, sünniaeg või registreerimisnumber, aadress ja muud kontaktandmed;
+(2) Leebuse kohaldamise taotlus peab sisaldama järgmist teavet:
 
-- 2) identifitseerimist võimaldavad andmed teiste isikute kohta, kes osalevad karistusseadustiku §-s 400 sätestatud kuriteos;
+- 1) leebusetaotleja nimi, registreerimisnumber või isikukood, aadress ja muud kontaktandmed ning teave selle kohta, kas leebusetaotleja soovib, et tema leebusetaotluse rahuldamata jätmise korral avaldataks tema taotlus väärteomenetluses karistust kergendava asjaoluna;
 
-- 3) karistusseadustiku §-s 400 sätestatud kuriteo põhjalik kirjeldus, sealhulgas andmed mõjutatud kaupade kohta, rikkumise geograafiline ulatus ning rikkumise aeg ja viis;
+- 2) identifitseerimist võimaldavad andmed teiste ettevõtjate või ettevõtjate ühenduste kohta, kes osalevad või on osalenud käesoleva seaduse §-s 4 või Euroopa Liidu toimimise lepingu artiklis 101 sätestatud keelatud teo toimepanemises;
 
-- 4) kõik leebusetaotlejale kättesaadavad ja teadaolevad tõendid karistusseadustiku §-s 400 sätestatud kuriteo kohta. Kui tõendite esitamine koos taotlusega ei ole tehniliselt võimalik, võib need esitada viivituseta muul viisil. Kui tõendite kohene esitamine ei ole võimalik, loetakse küllaldaseks tõendite kirjelduse esitamine koos tõendite asukoha teatamisega;
+- 3) käesoleva seaduse §-s 4 või Euroopa Liidu toimimise lepingu artiklis 101 sätestatud keelatud teo põhjalik kirjeldus, sealhulgas leebusetaotleja osalus selles, teave mõjutatud kaupade kohta, käesoleva seaduse §-s 4 või Euroopa Liidu toimimise lepingu artiklis 101 sätestatud keelatud teo geograafiline ulatus ning sama keelatud teo toimepanemise aeg ja viis;
 
-- 5) andmed teiste konkurentsiasutuste või muude asutuste kohta, kellele leebusetaotleja on esitanud leebuse kohaldamise taotluse või kellele ta kavatseb selle esitada.
+- 4) kõik leebusetaotlejale teadaolev muu teave käesoleva seaduse §-s 4 või Euroopa Liidu toimimise lepingu artiklis 101 sätestatud keelatud teo kohta;
 
-(3) Kui leebust taotleb füüsiline isik oma nimel, loetakse leebusetaotlejaks see isik. Kui leebust taotleb juriidilise isiku esindaja juriidilise isiku nimel, loetakse leebusetaotlejaks juriidiline isik koos selle isikuga seotud füüsiliste isikutega. Juriidilise isikuga seotud füüsiline isik käesoleva paragrahvi tähenduses on juriidilise isiku esindaja, liige, osanik, aktsionär, juhtimis- või järelevalveorgani liige ja töötaja, sealhulgas juhul, kui füüsilise isiku suhe juriidilise isikuga on lõppenud. Leebust ei kohaldata juriidilise isikuga seotud füüsilisele isikule, kes ei täida käesoleva paragrahvi lõike 5 punktides 2–6 sätestatud tingimusi või kellele leebuse kohaldamise on leebusetaotlejaks olev juriidiline isik põhjendatult välistanud leebuse kohaldamise taotluses.
+- 5) andmed teiste konkurentsiasutuste kohta, kellele leebusetaotleja on esitanud leebuse kohaldamise taotluse või kellele ta kavatseb selle esitada.
 
-(4) Konkurentsiamet kinnitab leebusetaotlejale viivituseta leebuse kohaldamise taotluse kättesaamist, märkides selle Konkurentsiametile laekumise täpse aja, ning edastab taotluse koos lisadega prokuratuurile.
+(2¹) Kui käesoleva paragrahvi lõikes 2 nimetatud teabe esitamine ei ole kohe võimalik, võib leebusetaotleja leebuse kohaldamise taotluses esmalt taotleda leebuse kohaldamise järjekohta. Selleks esitab leebusetaotleja Konkurentsiametile kogu eelnimetatud lõikes nimetatud talle kättesaadava teabe koos samas lõikes nimetatud muu teabe esitamise viivitust tingivate asjaoludega. Kui Konkurentsiameti hinnangul on põhjendatud anda leebuse kohaldamise järjekoht, annab ta leebusetaotlejale täiendava tähtaja kogu kõnealuses lõikes nimetatud teabe esitamiseks. Täiendava tähtaja jooksul esitatud teave loetakse esitatuks taotluse esitamise kuupäeval ja kellaajal.
+
+(2²) Kui Konkurentsiameti hinnangul ei ole leebusetaotlejale käesoleva paragrahvi lõikes 2¹ nimetatud järjekoha andmine põhjendatud või kui ta annab leebusetaotlejale järjekoha, kuid leebusetaotleja ei esita tähtajaks kogu lõikes 2 nimetatud teavet, jätab Konkurentsiamet leebuse kohaldamise taotluse läbi vaatamata.
+
+(2³) Kui leebusetaotleja on varem esitanud rohkem kui kolme Euroopa Liidu liikmesriigi territooriumi mõjutanud Euroopa Liidu toimimise lepingu artiklis 101 sätestatud salajase keelatud teo kohta Euroopa Komisjonile taotluse leebuse kohaldamiseks või leebuse kohaldamise järjekoha saamiseks, võib ta Konkurentsiametile sama keelatud tegu puudutavas leebuse kohaldamise taotluses esitada käesoleva paragrahvi lõikes 2 nimetatud teabe asemel selle teabe lühikirjelduse ja teatada liikmesriigid, kust tõenäoliselt on võimalik sama keelatud teo tuvastamiseks tõendeid koguda. Sellisel juhul käsitleb Konkurentsiamet esitatud leebuse kohaldamise taotlust esialgu lihtsustatud leebuse kohaldamise taotlusena.
+
+(2⁴) Käesoleva paragrahvi lõikes 2³ nimetatud juhul on leebusetaotleja peamiseks kontaktpunktiks Euroopa Komisjon, kuni Euroopa Komisjon otsustab, kas ta menetleb Euroopa Liidu toimimise lepingu artiklis 101 sätestatud keelatud tegu osaliselt või täielikult. Senikaua võib Konkurentsiamet leebusetaotlejalt lõikes 2 nimetatud teabe osas nõuda üksnes selgitusi konkreetsete asjaolude kohta. Kogu lõikes 2 nimetatud teavet võib Konkurentsiamet enne Euroopa Komisjoni nimetatud otsust nõuda üksnes erandlikel asjaoludel, kui see on vajalik keelatud teo piiritlemiseks või liikmesriikide konkurentsiasutuste pädevuse jaotamiseks.
+
+(2⁵) Kui Euroopa Komisjon teatab Konkurentsiametile oma otsusest käesoleva paragrahvi lõikes 2³ nimetatud salajast käesoleva seaduse §-s 4 või Euroopa Liidu toimimise lepingu artiklis 101 sätestatud keelatud tegu mitte menetleda, annab Konkurentsiamet leebusetaotlejale täiendava tähtaja kogu lõikes 2 nimetatud teabe esitamiseks. Täiendava tähtaja jooksul esitatud teave loetakse esitatuks lihtsustatud leebuse kohaldamise taotluse esitamise kuupäeval ja kellaajal ning taotlus loetakse tagantjärele leebuse kohaldamise taotluseks juhul, kui selles kirjeldatud käesoleva seaduse §-s 4 või Euroopa Liidu toimimise lepingu artiklis 101 sätestatud keelatud tegu puudutab samu mõjutatud kaupu ning on sama geograafilise ulatuse ja kestusega kui Euroopa Komisjonile esitatud leebuse kohaldamise taotluses, mida on võidud ajakohastada.
+
+(2⁶) Kui Konkurentsiamet annab leebusetaotlejale käesoleva paragrahvi lõikes 2⁵ nimetatud täiendava tähtaja, kuid leebusetaotleja ei esita tähtajaks kogu lõikes 2 nimetatud teavet või esitatud teabe kohaselt ei puuduta leebuse kohaldamise taotluses kirjeldatud keelatud tegu samu mõjutatud kaupu või ei ole sama geograafilise ulatuse või kestusega kui Euroopa Komisjonile esitatud leebuse kohaldamise taotluses, mida on võidud ajakohastada, jätab Konkurentsiamet leebuse kohaldamise taotluse läbi vaatamata.
+
+(3) [Kehtetu]
+
+(4) Kui leebusetaotleja seda taotleb, kinnitab Konkurentsiamet talle viivitamata kirjalikult, et on saanud kätte leebuse kohaldamise taotluse, mis sisaldab kogu käesoleva paragrahvi lõikes 2 nimetatud teavet või mida Konkurentsiamet käsitleb esialgu lihtsustatud leebuse kohaldamise taotlusena, märkides selle Konkurentsiametile laekumise kuupäeva ja kellaaja.
+
+(4¹) Kui Konkurentsiamet käsitleb talle esitatud leebuse kohaldamise taotlust esialgu lihtsustatud leebuse kohaldamise taotlusena, kinnitab ta leebusetaotlejale viivitamata, kas leebusetaotleja on käesoleva seaduse §-s 4 või Euroopa Liidu toimimise lepingu artiklis 101 sätestatud keelatud teo suhtes esimene leebusetaotleja. Kui leebusetaotleja on keelatud teo suhtes esimene leebusetaotleja, teavitab Konkurentsiamet leebusetaotlejat ka sellest, kas tema leebuse kohaldamise taotlus vastab käesoleva paragrahvi lõikes 2³ sätestatud tingimustele.
 
 (5) Leebuse kohaldamiseks peavad olema täidetud järgmised tingimused:
 
-- 1) leebuse kohaldamise taotlus on esitatud taotleja enda algatusel ning vastab käesoleva paragrahvi lõigetes 1 ja 2 sätestatud nõuetele;
+- 1) leebuse kohaldamise taotlus vastab käesoleva paragrahvi lõigetes 1–2 sätestatud nõuetele;
 
-- 2) leebusetaotleja lõpetab prokuratuuriga kooskõlastatult osalemise karistusseadustiku §-s 400 sätestatud kuriteotunnustele vastava teo toimepanemises, välja arvatud juhul, kui ta kaasatakse jälitustoimingusse;
+- 2) leebusetaotleja lõpetab Konkurentsiametiga kooskõlastatult viivitamata osalemise käesoleva seaduse §-s 4 või Euroopa Liidu toimimise lepingu artiklis 101 sätestatud keelatud teo toimepanemises, välja arvatud juhul, kui keelatud teo toimepanemises osalemise jätkamine on Konkurentsiameti hinnangul vajalik konkurentsijärelevalvemenetluse terviklikkuse tagamiseks;
 
-- 3) prokuratuuri antud tingimustel avaldab leebusetaotleja ja teeb võimaluse korral täielikult, avameelselt ja moonutusteta kättesaadavaks kõik talle teada olevad tõendid karistusseadustiku §-s 400 sätestatud kuriteo kohta;
+- 3) [Kehtetu]
 
-- 4) leebusetaotleja teeb oma kulul täielikku ja heauskset koostööd uurimisasutuste ja prokuratuuriga kuni karistusseadustiku §-s 400 sätestatud kuriteo menetluse lõpuni;
+- 4) leebusetaotleja teeb viivitamata oma kulul täielikku, pidevat ja heauskset koostööd Konkurentsiametiga käesoleva seaduse §-s 4 või Euroopa Liidu toimimise lepingu artiklis 101 sätestatud keelatud teo suhtes läbiviidava menetluse lõpuni, sealhulgas on Konkurentsiametile kättesaadav, et vastata igale teabenõudele, mis võib nimetatud keelatud teo asjaolude tuvastamisele kaasa aidata, ning võimaldab Konkurentsiametil küsitleda temaga seotud füüsilisi isikuid ja teeb mõistlikke jõupingutusi, et võimaldada küsitleda temaga varem seotud olnud füüsilisi isikuid;
 
-- 5) leebusetaotleja ei ole kallutanud teisi isikuid karistusseadustiku §-s 400 sätestatud kuritegu toime panema ega juhtinud kuriteo ettevalmistamist või toimepanemist;
+- 5) [Kehtetu]
 
-- 6) leebusetaotleja ei ole enne ega pärast leebuse kohaldamise taotluse esitamist pahauskselt hävitanud ega kõrvale toimetanud karistusseadustiku §-s 400 sätestatud kuriteo menetluses asjakohaseid tõendeid ega avaldanud prokuratuuri loata leebuse kohaldamise taotluse või kriminaalmenetluse asjaolusid.
+- 6) leebusetaotleja ei ole enne ega pärast leebuse kohaldamise taotluse esitamist võltsinud, hävitanud ega kõrvale toimetanud asjakohast teavet;
+
+- 7) leebusetaotleja ei ole leebuse kohaldamise taotluse esitamise ja sisuga seotud asjaolusid enne taotluse esitamist avaldanud kellelegi muule kui teisele konkurentsiasutusele ega pärast taotluse esitamist, kuid enne asjas koostatud etteheiteid käesoleva seaduse § 78²⁷ tähenduses avaldanud kellelegi ilma Konkurentsiameti loata.

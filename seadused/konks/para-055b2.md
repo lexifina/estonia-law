@@ -1,0 +1,3 @@
+# § 55². Konkurentsiameti aruandekohustus
+
+Konkurentsiamet esitab valdkonna eest vastutavale ministrile iga aasta 1. aprilliks eelmise kalendriaasta kohta Konkurentsiameti konkurentsiteenistuse tegevuse koondaruande, mis sisaldab ülevaadet Konkurentsiametile kui konkurentsiasutusele käesoleva seadusega pandud ülesannete täitmise kohta, teavet Konkurentsiameti konkurentsiteenistuse teenistujate tööle võtmise ja töölt vabastamise, teenistujate arvu ja eelarvevahendite suuruse kohta ning selle kohta, kuidas teenistujate arv ja eelarvevahendite suurus on eelmiste aastatega võrreldes muutunud. Koondaruanne avalikustatakse Konkurentsiameti veebilehel.

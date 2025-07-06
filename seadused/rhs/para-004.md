@@ -8,7 +8,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 3) eriõigus on kahele või enamale ettevõtjale Euroopa Liidu õigusaktidega kooskõlas oleva õigusakti, haldusakti või halduslepinguga antud õigus tegutseda teatud tegevusalal, mille tulemusel on sellel tegevusalal tegutsemine kolmandatel ettevõtjatel oluliselt piiratud;
 
-- 4) ettevõtja on ettevõtja konkurentsiseaduse tähenduses, sealhulgas konkurentsiseaduse § 2 lõikes 2 nimetatud isik;
+- 4) ettevõtja on äriühing, füüsilisest isikust ettevõtja või muu majandus- või kutsetegevuses osalev isik või juriidiliseks isikuks mitteolev ühendus või ettevõtja huvides tegutsev isik või riik, kohaliku omavalitsuse üksus, avalik-õiguslik juriidiline isik või muu haldusülesandeid täitev isik, kes osaleb kaubaturul;
 
 - 5) hankemenetlus on riigihanke korraldamine käesoleva seaduse 2. peatükis sätestatud korras;
 

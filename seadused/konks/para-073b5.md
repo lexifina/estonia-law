@@ -1,9 +1,7 @@
 # § 73⁵. Turgu valitseva seisundi kuritarvitamine
 
-(1) Ebaõiglaste äritingimuste kehtestamise, tootmise või teenindamise või kaubaturu, tehnilise arengu või investeeringute piiramise, samuti muu tegevuse eest, millega on kaasnenud ettevõtja turgu valitseva seisundi kuritarvitamine kaubaturul, –
+(1) Ettevõtja või ettevõtjate ühenduse poolt käesoleva seaduse §-s 16 sätestatud turgu valitseva seisundi kuritarvitamise keelu või Euroopa Liidu toimimise lepingu artikli 102 rikkumise eest –
 
-karistatakse rahatrahviga kuni 300 trahviühikut või arestiga.
+karistatakse rahatrahviga kuni kümme protsenti ettevõtja või ettevõtjate ühenduse üleilmsest kogukäibest.
 
-(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
-
-karistatakse rahatrahviga kuni 400 000 eurot.
+(2) [Kehtetu]
