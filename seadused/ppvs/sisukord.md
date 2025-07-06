@@ -38,7 +38,7 @@
 
 - 5. jagu Broneeringuinfo andmekogu
 
-- 6. jagu Automaatse biomeetrilise isikutuvastuse süsteemi andmekogu
+- 6. jagu Andmekogu ABIS
 
 4. peatükk VAHETU SUND
 
