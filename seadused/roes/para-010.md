@@ -6,7 +6,7 @@
 
 (3) Taotlus riigi õigusabi saamiseks esindamisena tsiviilasja kohtueelses menetluses või väärteoasja kohtuvälises menetluses, õigusdokumendi koostamisena või muu õigusalase nõustamise või esindamisena esitatakse taotleja elu- või asukohajärgsele või õigusteenuse osutamise eeldatava koha järgsele maakohtule. Kui riigi õigusabi taotlejal ei ole Eestis elukohta, võib ta taotluse esitada ka maakohtule, kelle tööpiirkonnas ta viibib.
 
-(3¹) Taotlus riigi õigusabi saamiseks esindamisena haldusmenetluses esitatakse taotleja elu- või asukohajärgsele või õigusteenuse osutamise eeldatava koha järgsele halduskohtule.
+(3¹) Taotlus riigi õigusabi saamiseks esindamisena haldusmenetluses esitatakse taotleja elu- või asukohajärgsele või õigusteenuse osutamise eeldatava koha järgsele halduskohtule. Taotlus riigi õigusabi saamiseks konkurentsijärelevalvemenetluses esindamiseks esitatakse Konkurentsiameti asukoha järgsele halduskohtule.
 
 (4) Kui kaitsja osavõtt kogu kriminaalmenetlusest ei ole kohustuslik ja kahtlustatav ei ole endale kaitsjat valinud, kuid soovib kaitsja osavõttu, esitab ta taotluse riigi õigusabi saamiseks uurimisasutusele või prokuratuurile.
 

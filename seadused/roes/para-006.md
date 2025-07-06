@@ -23,3 +23,5 @@
 (4) Kriminaalmenetluses saab kahtlustatavana või süüdistatavana riigi õigusabi juriidiline isik, kes ei ole kaitsjat valinud kokkuleppel, välja arvatud kriminaalmenetluse seadustiku §-s 44¹ ja § 227 lõikes 5 sätestatud juhtudel, ja kelle kriminaalasjas on kaitsja osavõtt seaduse järgi kohustuslik või kes taotleb kaitsja osavõttu. Väärteoasja kohtumenetluses saab menetlusaluse isikuna riigi õigusabi juriidiline isik, kes ei ole kaitsjat valinud kokkuleppel ja kelle väärteoasjas on kaitsja osavõtt seaduse järgi kohustuslik.
 
 (5) Teistmismenetluseks antakse riigi õigusabi sõltumata asja liigist käesoleva paragrahvi lõikes 1 nimetatud füüsilisele isikule.
+
+(6) Konkurentsijärelevalvemenetluses saab riigi õigusabi järelevalvealune isik, kellel ei ole lepingulist esindajat ja kes taotleb esindaja osavõttu.

@@ -28,6 +28,6 @@
 
 (1¹) Teistmismenetluseks ei anta riigi õigusabi lisaks käesoleva paragrahvi lõikes 1 märgitule ka juhul, kui riigi õigusabi taotluses ei ole märgitud teistmisaluseid või kui märgitud teistmisalustest nähtub, et taotlejal on ilmselt vähe võimalusi oma õigusi kaitsta, või kui teistmisavalduse esitamise tähtaeg on möödunud. Riigikohus ei pea riigi õigusabi andmata jätmist põhjendama.
 
-(2) Riigi õigusabi andmisest ei või käesoleva paragrahvi lõikes 1 sätestatud alusel keelduda, kui õigusabi taotletakse käesoleva seaduse § 6 lõikes 2 nimetatud juhul. Käesoleva paragrahvi lõike 1 punkti 1, 2, 5–10 või 12 alusel ei või riigi õigusabi andmisest keelduda, kui õigusabi taotletakse käesoleva seaduse § 6 lõikes 4 nimetatud juhul.
+(2) Riigi õigusabi andmisest ei või käesoleva paragrahvi lõikes 1 sätestatud alusel keelduda, kui õigusabi taotletakse käesoleva seaduse § 6 lõikes 2 nimetatud juhul. Käesoleva paragrahvi lõike 1 punkti 1, 2, 5–10 või 12 alusel ei või riigi õigusabi andmisest keelduda, kui õigusabi taotletakse käesoleva seaduse § 6 lõikes 4 või 6 nimetatud juhul.
 
 (3) Riigi õigusabi võib anda käesoleva paragrahvi lõike 1 punktis 1 sätestatud piiranguta, kui advokaadi abi on asja õigeks lahendamiseks ilmselt vajalik poolte võrdsuse tagamiseks või arvestades asja keerukust.

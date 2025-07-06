@@ -10,7 +10,7 @@
 
 - 3) menetlusalune isik on võtnud kohustuse osaleda sotsiaalprogrammis või
 
-- 4) alaealine menetlusalune isik on võtnud kohustuse kasutada vahendusteenust või võtnud muu asjakohase kohustuse.
+- 4) menetlusalune isik on võtnud kohustuse kasutada vahendusteenust või võtnud muu asjakohase kohustuse.
 
 (1¹) Käesoleva paragrahvi lõike 1 punktis 3 ettenähtud kohustuse täitmisel lähtutakse kindla sotsiaalprogrammi kohaldamise minimaalsest tähtajast, mis ei tohi ületada kümmet kuud. Kokkuvõtte sotsiaalprogrammi läbimise kohta lisab kohtuväline menetleja väärteotoimikusse.
 

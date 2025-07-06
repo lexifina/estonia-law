@@ -6,20 +6,20 @@
 
 - 2) kaubaturu piiritlemiseks;
 
-- 3) kokkuleppe, tegevuse või otsuse kontrollimiseks;
+- 3) [Kehtetu]
 
 - 4) [Kehtetu]
 
-- 5) turgu valitsevat seisundit omava ettevõtja tegevuse kontrollimiseks;
+- 5) [Kehtetu]
 
-- 6) koondumise või koondumise loa tingimuste täitmise kontrollimiseks;
+- 6) koondumise või koondumise loa tingimuste täitmise kontrollimiseks.
 
 - 7) [Kehtetu]
 
 - 8) [Kehtetu]
 
-- 9) käesoleva seaduse täitmise üle riikliku järelevalve teostamiseks.
+- 9) [Kehtetu]
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud teavet nõutakse kirjalikus või kirjalikku taasesitamist võimaldavas taotluses, milles nimetatakse teabenõude eesmärk ja õiguslik alus ning viidatakse ettekirjutuse tegemise võimalusele teabe esitamata jätmise või mittetäieliku, ebaõige või eksitava teabe esitamise korral. Teabe esitamise tähtajaks määratakse vähemalt kümme kalendripäeva.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud teavet nõutakse kirjalikus või kirjalikku taasesitamist võimaldavas vormis. Teabe esitamise tähtajaks määratakse vähemalt kümme kalendripäeva. Teabenõude täitmise tagamiseks võib Konkurentsiamet kohaldada sunniraha käesoleva seaduse §-s 57¹ sätestatud määras.
 
 (3) [Kehtetu]

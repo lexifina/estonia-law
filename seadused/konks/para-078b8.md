@@ -2,7 +2,7 @@
 
 (1) Kohus võib keelduda tõendite kogumisest keelatud teo toimepanemisest tekkinud nõude menetluses, kui tõend sisaldab ärisaladust või muud konfidentsiaalset teavet, eelkõige kolmandaid isikuid puudutavat teavet, mis kohtu hinnangul ei ole nõude asjaolude tõendamiseks proportsionaalne.
 
-(2) Kohus võib keelatud teo toimepanemisest tekkinud nõude menetluses koguda järgmisi tõendeid üksnes juhul, kui keelatud teo riikliku või haldusjärelevalve teostaja, kohtuväline või -eelne menetleja või keelatud tegu menetlev kohus (edaspidi menetleja) on oma menetluse lõpetanud:
+(2) Kohus võib keelatud teo toimepanemisest tekkinud nõude menetluses koguda järgmisi tõendeid üksnes juhul, kui keelatud teo menetleja või keelatud tegu menetlev kohus (edaspidi menetleja) on oma menetluse lõpetanud:
 
 - 1) tõend, mille isik on keelatud teo menetluse jaoks koostanud;
 

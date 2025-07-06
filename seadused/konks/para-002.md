@@ -1,8 +1,8 @@
 # § 2. Ettevõtja
 
-(1) Ettevõtja käesoleva seaduse tähenduses on äriühing, füüsilisest isikust ettevõtja või muu majandus- või kutsetegevuses osalev isik või juriidiliseks isikuks mitteolev ühendus või ettevõtja huvides tegutsev isik.
+(1) Ettevõtja käesoleva seaduse tähenduses on majandustegevusega tegelev isik sõltumata tema õiguslikust vormist ja rahastamisviisist.
 
-(2) Kui riik, kohaliku omavalitsuse üksus, avalik-õiguslik juriidiline isik või muu haldusülesandeid täitev isik osaleb kaubaturul, kohaldatakse talle ettevõtja kohta käivaid sätteid.
+(2) [Kehtetu]
 
 (3) Käesoleva seaduse tähenduses võib lugeda üheks ettevõtjaks üksteisega valitseva mõju kaudu seotud ettevõtjad.
 

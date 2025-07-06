@@ -23,3 +23,5 @@
 - 2) haldusorgani poolt isikule tema taotlusel soodustava haldusaktiga antava toetuse andmise menetluses.
 
 (9) Käesolevat seadust ei kohaldata vanglateenistuse tegevusele arestialuse suhtes aresti täideviimisel, kinnipeetava ja vahistatu suhtes vangistuse ja eelvangistuse täideviimise korraldamisel ning Politsei- ja Piirivalveameti tegevusele arestialuse suhtes aresti täideviimisel ja vahistatu viibimisel arestimajas.
+
+(10) Käesolevat seadust ei kohaldata Konkurentsiameti tegevusele konkurentsiseaduse 2. ja 4. peatüki ning Euroopa Liidu toimimise lepingu artiklite 101 ja 102 täitmise tagamisel, välja arvatud juhul, kui konkurentsiseaduses on sätestatud teisiti.

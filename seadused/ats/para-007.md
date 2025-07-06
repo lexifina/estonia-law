@@ -10,6 +10,8 @@
 
 - 2) riikliku ja haldusjärelevalve teostamine, samuti siseauditi läbiviimine;
 
+- 2¹) konkurentsijärelevalvemenetluse läbiviimine;
+
 - 3) riigi julgeoleku ja põhiseadusliku korra tagamine;
 
 - 4) alaliselt riigi sõjaline kaitsmine ja valmistumine selleks;
