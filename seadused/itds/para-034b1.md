@@ -6,7 +6,7 @@
 
 - 2) kolmanda riigi kodanikule, kellel on Eestis viibimiseks riigikaitseseaduse alusel antud luba;
 
-- 3) välismaalase, kellel on Eestis viibimiseks riigikaitseseaduse alusel antud luba, ülalpeetavale isikule, kui ülalpeetav isik on kolmanda riigi kodanik ja viibib Eestis koos nimetatud välismaalasega;
+- 3) välismaalase, kellel on Eestis viibimiseks riigikaitseseaduse alusel antud luba, ülalpeetavale isikule, kui ülalpeetav isik on kolmanda riigi kodanik ja viibib Eestis koos nimetatud välismaalasega.
 
 - 4) [Kehtetu]
 
