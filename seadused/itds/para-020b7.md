@@ -2,7 +2,7 @@
 
 (1) E-residendi digitaalse isikutunnistuse väljaandmist taotlev isik või e-resident on kohustatud tõendama või põhistama e-residendi digitaalse isikutunnistuse väljaandmise aluseks olevaid asjaolusid. Tõendama ja põhistama ei pea neid asjaolusid, mis on haldusorganile teada või on üldtuntud.
 
-(1¹) E-residendi digitaalse isikutunnistuse taotluse võib isik esitada Eesti konsulaarametnikule, kes edastab selle taotleja isikusamasuse kontrollimise ja biomeetriliste andmete võtmise järel läbivaatamiseks Politsei- ja Piirivalveametile.
+(1¹) E-residendi digitaalse isikutunnistuse taotlus esitatakse isiklikult Politsei- ja Piirivalveameti iseteeninduses.
 
 (2) Isiku taotluse e-residendi digitaalse isikutunnistuse väljaandmiseks võib jätta läbi vaatamata, kui sama isiku suhtes on varem keeldutud e-residendi digitaalse isikutunnistuse väljaandmisest ning isik ei tõenda, et asjaolud on muutunud.
 

@@ -18,4 +18,4 @@
 
 (9) Dokumenti tehakse märge, millised sõrmejäljekujutised on dokumenti kantud.
 
-(10) Kui isik on elamisloa, elamisõiguse, tööloa või isikut tõendava dokumendi taotluse menetluses daktüloskopeeritud ning daktüloskopeerimisel võetud sõrmejäljed võimaldavad isiku tuvastamist ja vastavad valdkonna eest vastutava ministri määrusega kehtestatud nõuetele, ei pea taotlejat daktüloskopeerima.
+(10) Kui isik on elamisloa, elamisõiguse, tööloa või dokumendi taotluse menetluses daktüloskopeeritud ning daktüloskopeerimisel võetud sõrmejäljed võimaldavad isiku tuvastamist ja vastavad valdkonna eest vastutava ministri määrusega kehtestatud nõuetele, ei pea taotlejat daktüloskopeerima.

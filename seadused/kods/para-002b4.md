@@ -10,8 +10,26 @@
 
 (5) Andmekogu ABIS asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega.
 
-(6) Andmekogu ABIS vastutav töötleja on Politsei- ja Piirivalveamet. Volitatud töötleja määratakse kindlaks andmekogu põhimääruses.
+(6) Andmekogu ABIS vastutav töötleja on Politsei- ja Piirivalveamet.
 
-(7) Andmekogusse ABIS kantavate andmete koosseis ja nende säilitamise tähtaeg nähakse ette andmekogu põhimääruses.
+(7) Andmekogu ABIS põhimääruses sätestatakse andmekogu ABIS pidamise kord, sealhulgas:
+
+- 1) andmeandjad ja nendelt saadavad andmed;
+
+- 2) täpsem andmekoosseis;
+
+- 3) andmekogudevaheline andmevahetus;
+
+- 4) vastutava töötleja ülesanded;
+
+- 5) volitatud töötleja ja tema ülesanded;
+
+- 6) andmetele juurdepääsu andmise ja andmete väljastamise kord;
+
+- 7) andmete säilitamise täpsemad tähtajad;
+
+- 8) muud korralduslikud küsimused.
+
+(7¹) Käesoleva seaduse alusel andmekogusse ABIS kantud andmeid säilitatakse tähtajatult. Andmete säilitamise lühemad tähtajad sätestatakse andmekogu ABIS põhimääruses.
 
 (8) Andmekogus ABIS sisalduvad andmed on juurdepääsupiiranguga ning on tunnistatud asutusesiseseks kasutamiseks mõeldud teabeks.

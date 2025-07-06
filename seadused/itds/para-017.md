@@ -10,8 +10,10 @@
 
 - 2) selgitab dokumendi kasutajale tema õigusi dokumendi kontrollimiseks võtmise vaidlustamiseks;
 
-- 3) kontrollib dokumendi kehtivust või edastab dokumendi selle kehtivuse kontrollimiseks dokumendi väljaandnud asutusele.
+- 3) kontrollib dokumendi kehtivust või edastab dokumendi selle kehtivuse kontrollimiseks dokumendi väljaandjale.
 
 (3¹) Käesoleva paragrahvi lõiget 3 ei kohaldata, kui dokumendi kehtivust kontrollitakse viivituseta kohapeal.
+
+(3²) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud tõendit ei anta, kui dokumendi kasutaja esitab dokumendi selle kehtivuse kontrollimiseks dokumendi väljaandjale.
 
 (4) Dokumendi kontrollimiseks võtmise tõendi vormi kehtestab valdkonna eest vastutav minister määrusega.

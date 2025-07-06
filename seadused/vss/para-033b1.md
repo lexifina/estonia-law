@@ -2,7 +2,7 @@
 
 (1) Haldusaktist, kohtulahendist või õigusaktist tuleneva sissesõidukeelu rakendamiseks kantakse andmed sissesõidukeeldude riiklikusse registrisse.
 
-(2) Kui välismaalasele on kohaldatud Schengeni sissesõidukeeldu, edastab Politsei- ja Piirivalveamet sissesõidukeelu andmed ka Schengeni infosüsteemi vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) 2018/1861, milles käsitletakse Schengeni infosüsteemi (SIS) loomist, toimimist ja kasutamist piirikontrolli valdkonnas ning millega muudetakse Schengeni lepingu rakendamise konventsiooni ja määrust (EÜ) nr 1987/2006 ning tunnistatakse kehtetuks määrus (EÜ) nr 1987/2006 (ELT L 312, 07.12.2018, lk 14–55).
+(2) Kui välismaalasele on kohaldatud Schengeni sissesõidukeeldu, edastab Politsei- ja Piirivalveamet sissesõidukeelu andmed ka Schengeni infosüsteemi vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) 2018/1861.
 
 (3) Välismaalase lahkumiskohustusega kaasneva Schengeni sissesõidukeelu jõustab Politsei- ja Piirivalveamet Schengeni infosüsteemis välismaalase lahkumiskohustuse täitmisel.
 

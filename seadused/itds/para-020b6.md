@@ -2,6 +2,12 @@
 
 (1) [Kehtetu]
 
+(1¹) E-residendi digitaalse isikutunnistuse taotlus tagastatakse läbi vaatamata, kui taotleja on sellise riigi kodanik, milles on suurem rahapesuoht või terrorismi rahastamise oht või millega Eestil puudub justiits-, julgeoleku- või õiguskaitsealane koostöösuhe, välja arvatud juhul, kui taotlejale kohaldatakse käesoleva paragrahvi lõike 1² alusel kehtestatud erisusi.
+
+(1²) Käesoleva paragrahvi lõikes 1¹ nimetatud riikide loetelu ja nende kodanikele e-residendi digitaalse isikutunnistuse väljaandmise erisused kehtestab valdkonna eest vastutav minister määrusega.
+
+(1³) Valdkonna eest vastutav minister kooskõlastab käesoleva paragrahvi lõikes 1² nimetatud määruse eelnõu Välisministeeriumiga.
+
 (2) E-residendi digitaalse isikutunnistuse väljaandmisest keeldutakse, kui:
 
 - 1) isik ohustab avalikku korda või riigi julgeolekut;
