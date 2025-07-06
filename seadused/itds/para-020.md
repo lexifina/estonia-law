@@ -6,4 +6,4 @@
 
 (2¹) [Kehtetu]
 
-(3) Isikutunnistusele kantavate digitaalsete andmete kehtivusaja määrab valdkonna eest vastutav minister määrusega. Digitaalsete andmete kehtivusaeg ei tohi ületada isikutunnistuse kehtivusaega. Digitaalsete andmete kehtivusaja lõppemine ei ole isikutunnistuse kehtivuse lõppemise aluseks.
+(3) Isikutunnistuse ja sellele kantud digitaalsete andmete kehtivusaeg on sama. Kui isikutunnistusele kantud digitaalsete andmete kehtivusaeg lõpetatakse, ei ole see isikutunnistuse kehtivusaja lõppemise aluseks.

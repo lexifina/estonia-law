@@ -4,4 +4,6 @@
 
 (2) [Kehtetu]
 
-(3) Välisriigi kodanikule välismaalase passi väljaandmiseks peab välismaalane esitama oma kodakondsusriigi pädeva ametiasutuse nõusoleku talle välismaalase passi väljaandmiseks või tõendama, et nimetatud nõusolekut ei ole võimalik saada.
+(3) Välisriigi kodanikule välismaalase passi väljaandmiseks peab välismaalane esitama oma kodakondsusriigi pädeva ametiasutuse nõusoleku talle välismaalase passi väljaandmiseks.
+
+(4) Käesoleva paragrahvi lõikes 3 sätestatud kodakondsusriigi pädeva ametiasutuse nõusolekut ei pea esitama välisriigi kodanik, kes on täiendava kaitse saaja välismaalasele rahvusvahelise kaitse andmise seaduse § 4 lõike 3 tähenduses.

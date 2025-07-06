@@ -1,6 +1,6 @@
 # § 37. Välisriigis ajutise viibimise ja püsiva elukoha registreerimine
 
-(1) Konsulaarametnik või aukonsul registreerib välisriigis ajutiselt viibiva või püsivalt elava Eesti kodaniku või välismaalase andmed tema taotlusel.
+(1) Konsulaarametnik registreerib välisriigis ajutiselt viibiva või püsivalt elava Eesti kodaniku või välismaalase andmed tema taotlusel.
 
 (1¹) Kui turvalises veebikeskkonnas esitatud taotluses esitatud andmete vastavust kehtestatud nõuetele on kontrollitud automaatselt andmekogude vahendusel, registreeritakse püsiv elukoht konsulaarametniku otsuseta.
 

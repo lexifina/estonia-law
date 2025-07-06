@@ -10,11 +10,23 @@
 
 (3) Isikult tema elukohas või viibimiskohas taotluse vastuvõtmiseks esitab taotleja või tema seaduslik esindaja Politsei- ja Piirivalveametile kirjaliku sooviavalduse ja lisab sellele käesoleva paragrahvi lõigetes 1 ja 2 nimetatud asjaolusid tõendavad dokumendid.
 
-(4) Kui dokumendi taotleja isiklik pöördumine Politsei- ja Piirivalveametisse on nõutav, võib Politsei- ja Piirivalveamet Eestis vanglas kinni peetava isiku dokumendi väljaandmise taotluse vastu võtta, taotleja isiku tuvastada või kontrollida taotleja isikusamasust ja võtta biomeetrilised andmed tema kinnipidamiskohas Eestis juhul, kui taotlus on põhjendatud, isik vajab vanglas viibimise ajal dokumenti ja isikul ei ole võimalik isiklikult dokumendi väljaandmiseks pädevasse asutusse pöörduda.
+(4) Kinnipidamisasutuse volitatud ametnik või töötaja edastab Eesti vanglas kinni peetava isiku dokumendi väljaandmise taotluse Politsei- ja Piirivalveametile, kontrollib tema isikusamasust ning võib võtta temalt biomeetrilised andmed, kui:
 
-(5) Käesoleva paragrahvi lõikes 4 nimetatud taotlejalt võib Politsei- ja Piirivalveamet isiku kinnipidamiskohas Eestis dokumendi taotluse vastu võtta, kui dokumendi taotlus on põhjendatud, isik vajab vanglas viibimise ajal dokumenti piiriületuse eesmärgil väljaspool Euroopa Liitu ja isikul ei ole võimalik isiklikult dokumendi väljaandmiseks pädevasse asutusse pöörduda.
+- 1) taotlus on põhjendatud;
 
-(6) Isikult tema kinnipidamiskohas Eestis dokumendi taotluse vastuvõtmiseks esitab vangla direktor kinnituse, mis tõendab vanglas kinni peetava isiku vajadust ületada riigipiiri.
+- 2) isik vajab vanglas viibimise ajal dokumenti;
+
+- 3) isiklik pöördumine Politsei- ja Piirivalveametisse on nõutav, kuid isikul ei ole võimalik seda teha.
+
+(4¹) Kinnipidamisasutuse volitatud ametnik või töötaja võtab Eesti vanglas kinni peetavalt isikult käesoleva paragrahvi lõike 4 alusel biomeetrilised andmed käesoleva seaduse § 15 lõike 6 alusel kehtestatud korras.
+
+(4²) Käesoleva paragrahvi lõike 4 alusel võetud biomeetrilised andmed kantakse andmekogusse ABIS.
+
+(4³) Kui kinnipidamisasutuse volitatud ametnik või töötaja ei saa tehnilisel põhjusel võtta Eesti vanglas kinni peetavalt isikult käesoleva paragrahvi lõike 4 alusel biomeetrilisi andmeid, võtab need Politsei- ja Piirivalveamet vanglas.
+
+(5) [Kehtetu]
+
+(6) Politsei- ja Piirivalveamet võtab Eesti vanglas kinni peetava isiku dokumendi väljaandmise taotluse vastu juhul, kui kinnipidamisasutuse volitatud ametnik või töötaja lisab sellele kinnituse, mis tõendab isiku põhjendatud vajadust dokumenti taotleda.
 
 (7) Valdkonna eest vastutav minister kehtestab määrusega vanuse alampiiri, millest nooremat isikut ei daktüloskopeerita isikutunnistuse, reisidokumendi, kolmanda riigi kodaniku elamisloa või elamisõiguse taotluse esitamisel ning elamisloakaardi taotlemisel ja millest noorema isiku suhtes ei kohaldata biomeetriliste andmetega dokumendi taotlemisel isikliku ilmumise nõuet.
 

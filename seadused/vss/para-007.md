@@ -1,6 +1,8 @@
 # § 7. Lahkumisettekirjutus
 
-(1) Viibimisaluseta Eestis viibivale välismaalasele tehakse ettekirjutus Eestist lahkumiseks (edaspidi lahkumisettekirjutus).
+(1) Viibimisaluseta Eestis viibivale välismaalasele tehakse ettekirjutus Eestist lahkumiseks (edaspidi lahkumisettekirjutus). Lahkumisettekirjutus tehakse lahkumiseks käesoleva seaduse §-s 17 nimetatud vastuvõtvasse riiki.
+
+(1¹) Kui lahkumisettekirjutus tehakse lahkumiseks kolmandasse riiki, peab välismaalane lahkuma lisaks Eestile teisest Schengeni konventsiooni või Euroopa Liidu liikmesriigist.
 
 (2) Lahkumisettekirjutusega tehakse kindlaks, et välismaalane viibib Eestis ebaseaduslikult, pannakse välismaalasele kohustus Eestist lahkuda, määratakse lahkumiskohustuse vabatahtliku täitmise tähtaeg, tehakse hoiatus välismaalase suhtes sunniraha rakendamise kohta lahkumisettekirjutuse täitmata jätmise korral, tehakse hoiatus lahkumiskohustuse sundtäitmise kohta ja vajaduse korral kohaldatakse välismaalase suhtes sissesõidukeeldu.
 

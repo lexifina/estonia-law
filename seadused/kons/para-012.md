@@ -1,6 +1,6 @@
 # § 12. Konsulaarteenuste ja konsulaarabi registreerimine
 
-(1) Konsulaarametniku ametitoimingute andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+(1) Konsulaarametniku ametitoimingute ja diplomaatiliste passide andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Konsulaarametniku konsulaarteenuse ja konsulaarabi osutamise toimingud registreeritakse ametitoimingute raamatus. Konsulaarametniku ametitoimingute raamatut peetakse digitaalse andmekoguna.
 
@@ -12,10 +12,10 @@
 
 - 3) teenuse osutaja isikuandmed.
 
-(3¹) Isiku tuvastamisel ja isikusamasuse kontrollimisel isikut tõendavate dokumentide seaduse § 15⁵ tähenduses võib töödelda isiku identiteediandmeid, mis on kantud konsulaarametniku ametitoimingute andmekogusse.
+(3¹) Isiku tuvastamisel ja isikusamasuse kontrollimisel isikut tõendavate dokumentide seaduse § 15⁵ tähenduses võib töödelda isiku identiteediandmeid, mis on kantud konsulaarametniku ametitoimingute ja diplomaatiliste passide andmekogusse.
 
-(4) Konsulaarametniku ametitoimingute andmekogu vastutav töötleja on Välisministeerium.
+(4) Konsulaarametniku ametitoimingute ja diplomaatiliste passide andmekogu vastutav töötleja on Välisministeerium.
 
-(5) Konsulaarametniku ametitoimingute andmekogus sisalduvate andmete säilitamise tähtaeg sätestatakse andmekogu põhimääruses.
+(5) Konsulaarametniku ametitoimingute ja diplomaatiliste passide andmekogus sisalduvate andmete säilitamise tähtaeg sätestatakse andmekogu põhimääruses.
 
 (6) Isiku tuvastamise või isikusamasuse kontrollimise eesmärgil töödeldavad biomeetrilised andmed kustutatakse andmekogust viivitamata pärast võrdlusuuringu tegemist.

@@ -10,7 +10,7 @@
 
 (4) [Kehtetu]
 
-(5) Digitaalse isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 25 eurot ja välisesinduses 55 eurot.
+(5) [Kehtetu]
 
 (6) E-residendi digitaalse isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 150 eurot.
 
@@ -46,7 +46,7 @@
 
 - 3) 45 eurot, kui tegemist on alla üheaastase lapsega, kellele ei ole eelnevalt väljastatud isikut tõendavat dokumenti.
 
-(20) Käesoleva paragrahvi lõikes 1, 2, 3, 5, 7, 8, 10, 11 või 13 nimetatud dokumendi välisesinduses või aukonsuli kaudu väljastamise eest tasutakse dokumendi taotlemisel riigilõivu 20 eurot. Dokumendi väljastuskoha muutmisel pärast dokumendi väljaandmise taotluse läbivaatamiseks võtmist käesolevas lõikes nimetatud riigilõivu ei tagastata.
+(20) Käesoleva paragrahvi lõikes 1, 2, 3, 7, 8, 10, 11 või 13 nimetatud dokumendi välisesinduses või aukonsuli kaudu väljastamise eest tasutakse dokumendi taotlemisel riigilõivu 20 eurot.
 
 (21) Isiku soovil isikutunnistuse, elamisloakaardi või reisidokumendi väljastamise eest Politsei- ja Piirivalveameti turvalise teenuse osutaja kaudu tasutakse riigilõivu käesoleva paragrahvi lõigetes 1–3¹, 8, 11 ja 12 sätestatud riigilõivumäärast 10 eurot vähem.
 

@@ -1,6 +1,6 @@
 # § 15. Dokumendi väljaandmise ja kehtetuks tunnistamise korraldamine
 
-(1) Valdkonna eest vastutav minister kehtestab määrusega dokumendi väljaandmise taotlemisel esitatavate tõendite ja andmete loetelu ning väljaandmise tähtajad.
+(1) Valdkonna eest vastutav minister kehtestab määrusega dokumendi väljaandmise korra ja tähtajad, selleks esitatavate andmete ja tõendite loetelu ning nõuded nendele ja taotlusele.
 
 (2) Valdkonna eest vastutav minister kehtestab määrusega isikutunnistuse, digitaalse isikutunnistuse, elamisloakaardi, Eesti kodaniku passi, välismaalase passi, ajutise reisidokumendi, pagulase reisidokumendi, meremehe teenistusraamatu ja meresõidutunnistuse taotleja isiku tuvastamise ja isikusamasuse kontrollimise korra.
 

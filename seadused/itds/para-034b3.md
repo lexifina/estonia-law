@@ -4,4 +4,4 @@
 
 (2) Elamisloakaardi kehtivusaeg ei tohi ületada isikule antud elamisloa, elamisõiguse või riigikaitseseaduse alusel antud Eestis viibimise loa kehtivusaega või Eestis asuvas välisesinduses töötamise tähtaega.
 
-(3) Elamisloakaardile kantavate digitaalsete andmete kehtivusaja määrab valdkonna eest vastutav minister määrusega. Digitaalsete andmete kehtivusaeg ei tohi ületada elamisloakaardi kehtivusaega. Digitaalsete andmete kehtivusaja lõppemine ei ole elamisloakaardi kehtivuse lõppemise aluseks.
+(3) Elamisloakaardi ja sellele kantud digitaalsete andmete kehtivusaeg on sama. Kui elamisloakaardile kantud digitaalsete andmete kehtivusaeg lõpetatakse, ei ole see elamisloakaardi kehtivusaja lõppemise aluseks.

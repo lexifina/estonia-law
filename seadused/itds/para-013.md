@@ -34,4 +34,4 @@
 
 (4) Kehtetuks tunnistatud dokumendi kehtivust ei taastata.
 
-(5) Dokumendi väljastaja teeb kehtetuks tunnistatud dokumenti vastava märke või muudab selle muul viisil kasutamiskõlbmatuks, välja arvatud juhul, kui dokument on kadunud või hävinud.
+(5) Dokumendi väljastaja muudab kehtetuks tunnistatud dokumendi kasutamiskõlbmatuks, kui dokumendi taotleja selle uue dokumendi väljastamisel esitab.
