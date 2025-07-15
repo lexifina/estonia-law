@@ -38,7 +38,7 @@
 
 - 2) makseasutuste ja e-raha asutuste seaduse § 4¹ lõigetes 1 ja 3 nimetatud teated esitanud isikute kohta, näidates ära, millisel alusel välistatakse isiku täidetud maksetehingud ja osutatud teenused makseasutuste ja e-raha asutuste seaduse kohaldamisalast.
 
-(8) Inspektsioon teavitab pärast makseasutuste ja e-raha asutuste seaduse § 63⁶ lõikes 1 nimetatud teate saamist viivitamata Euroopa Pangandusjärelevalve Asutust ja Euroopa Keskpanka olulisest operatsiooni- või turvaintsidendist.
+(8) Inspektsioon teavitab pärast makseasutuste ja e-raha asutuste seaduse § 63⁶ lõikes 1 nimetatud teate saamist viivitamata Euroopa Pangandusjärelevalve Asutust ja Euroopa Keskpanka olulisest operatsiooni- või turvaintsidendist. Inspektsioon hindab koostöös Euroopa Pangandusjärelevalve Asutuse ja Euroopa Keskpangaga intsidendi olulisust teiste liikmesriikide jaoks ning teavitab neid vajaduse korral.
 
 (9) Inspektsioon edastab Euroopa Pangandusjärelevalve Asutusele ja Euroopa Keskpangale koondkujul vastavalt makseasutuste ja e-raha asutuste seaduse § 63⁶ lõikele 3 saadud statistilised andmed.
 

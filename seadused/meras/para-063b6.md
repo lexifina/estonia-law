@@ -1,6 +1,8 @@
 # § 63⁶. Intsidendist ja küberohust teavitamine
 
-(1) Makseteenuse pakkujad teavitavad viivitamata Finantsinspektsiooni olulisest operatsiooni- või turvaintsidendist, mis on seotud nende pakutavate makseteenustega.
+(1) Makseteenuse pakkujad teavitavad viivitamata Finantsinspektsiooni olulisest operatsiooni- või turvaintsidendist, mis on seotud nende pakutavate makseteenustega. Finantsinspektsioonile tuleb ühtlasi edastada intsidendi üksikasjad ja teave selle kohta, mida on intsidendi lahendamiseks ette võetud või plaanitakse ette võtta. Kui eelnimetatu esitamine ei ole viivitamata võimalik, tuleb intsidendi üksikasjad ja vastav teave esitada esimesel võimalusel.
+
+(1¹) Finantsinspektsioon hindab käesoleva paragrahvi lõike 1 kohaselt saadud teavet ja rakendab asjakohasel juhul vajalikke meetmeid, sealhulgas teavitab vajaduse korral teisi asjaomaseid riigiasutusi.
 
 (2) Kui käesoleva paragrahvi lõikes 1 nimetatud intsidendil on või võib olla mõju klientide finantshuvidele, teavitab makseteenuse pakkuja viivitamata kliente intsidendist ja kõigist abinõudest, mida saab võtta kasutusele intsidendi negatiivse mõju leevendamiseks.
 
