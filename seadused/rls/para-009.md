@@ -4,7 +4,7 @@
 
 (2) Riigilõiv tasutakse Eestis käibel olevas rahas, arvestades käesoleva seaduse §-st 10 tulenevaid erisusi.
 
-(3) Riigilõivu tasuja soovil on riigilõivu võtja kohustatud kuni 10 euro suuruse riigilõivu vastu võtma sularahas.
+(3) Riigilõivu tasuja soovil on riigilõivu võtja kohustatud vähemalt kuni 10 euro suuruse riigilõivu vastu võtma sularahas.
 
 (4) Riigilõivu tasumisel märgitakse maksedokumendile selle toimingu nimetus, mille eest riigilõiv tasutakse, või viide käesoleva seaduse riigilõivumäära kehtestavale sättele, krediidiasutuse kaudu riigilõivu tasumisel ka viitenumber. Toimingu nimetust ei pea märkima, kui see on tuvastatav viitenumbri kaudu. Riigilõivu tasumisel teise isiku eest märgitakse ka selle isiku nimi, kui seaduses ei ole sätestatud teisiti.
 
