@@ -18,7 +18,7 @@
 
 - 8) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 767/2008, mis käsitleb viisainfosüsteemi (VIS) ja liikmesriikide vahelist teabevahetust lühiajaliste viisade kohta (VIS määrus) (ELT L 218, 13.08.2008, lk 60–81), alusel asutatud viisainfosüsteemis VIS andmete töötlemiseks pädevate asutuste loetelu;
 
-- 9) viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise ja viibimisaja ennetähtaegse lõpetamise otsuse vaidlustamiseks esitatava avalduse vormi, avalduses esitatavate andmete ja avaldusele lisatavate tõendite loetelu.
+- 9) viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise ja viibimisaja ennetähtaegse lõpetamise otsuse vaide esitamise korra, vaides esitatavate andmete ja vaidele lisatavate dokumentide loetelu, vaide vormi ning vaide läbivaatamise tähtaja.
 
 (2) Valdkonna eest vastutav minister kehtestab määrusega:
 

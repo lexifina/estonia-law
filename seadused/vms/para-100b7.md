@@ -1,7 +1,5 @@
-# § 100⁷. Avalduse alusel tehtud otsus
+# § 100⁷. Vaideotsuse põhjendamine
 
-Haldusorgan võib:
+(1) Vaideotsust ei põhjendata.
 
-- 1) avalduse rahuldada ja tunnistada viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise või viibimisaja ennetähtaegse lõpetamise otsuse kehtetuks ning teha uue otsuse;
-
-- 2) jätta avalduse rahuldamata ja viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise või viibimisaja ennetähtaegse lõpetamise otsuse muutmata.
+(2) Välismaalasele ega muule isikule ei avaldata vaideotsuse aluseks olevat asjaolu, vaideotsuse tegemise põhjust ega seotud teavet.

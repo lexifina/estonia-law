@@ -1,7 +1,25 @@
-# § 100⁶. Avalduse läbivaatamise menetlus
+# § 100⁶. Vaide läbivaataja volitused
 
-(1) Avalduse läbivaatamise käigus kontrollib pädev haldusorgan viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise ja viibimisaja ennetähtaegse lõpetamise otsuse õiguspärasust ja otstarbekust.
+(1) Politsei- ja Piirivalveamet võib vaideotsusega:
 
-(2) Kui avalduse läbivaatamise käigus ilmneb, et välismaalasele viisa andmist ei ole kooskõlastanud valdkonna eest vastutava ministri määratud Siseministeeriumi valitsemisala asutus, edastab Eesti välisesindus viisataotluse uuesti kooskõlastamiseks Siseministeeriumi valitsemisala asutustele.
+- 1) rahuldada vaide, tunnistada otsuse kehtetuks ja teha uue otsuse;
 
-(3) Välismaalase poolt esitatud avaldus vaadatakse läbi ja vajaduse korral tehakse uus otsus 15 päeva jooksul avalduse esitamise päevast arvates.
+- 2) jätta vaide rahuldamata;
+
+- 3) jätta vaide läbi vaatamata.
+
+(2) Välisministeerium võib vaideotsusega:
+
+- 1) rahuldada vaide ning tunnistada viisa andmisest keeldumise, viisa tühistamise või viisa kehtetuks tunnistamise otsuse kehtetuks ja teha Eesti välisesindusele ettekirjutuse asi uuesti läbi vaadata;
+
+- 2) jätta vaide rahuldamata;
+
+- 3) jätta vaide läbi vaatamata.
+
+(3) Kaitsepolitseiamet võib vaideotsusega:
+
+- 1) rahuldada vaide ja tunnistada viisa tühistamise või viisa kehtetuks tunnistamise otsuse kehtetuks;
+
+- 2) jätta vaide rahuldamata;
+
+- 3) jätta vaide läbi vaatamata.
