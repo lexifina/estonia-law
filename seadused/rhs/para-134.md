@@ -2,7 +2,7 @@
 
 Käesolevat seadust ei ole hankija kohustatud rakendama kaitse- ja julgeolekuvaldkonnas kontsessioonilepingu sõlmimisel:
 
-- 1) ühe või mitme Euroopa Liidu liikmesriigi ja ühe või mitme kolmanda riigi vahel sõlmitud rahvusvahelisest kokkuleppest tuleneva erimenetluse alusel;
+- 1) ühe või mitme Euroopa Liidu liikmesriigi ja ühe või mitme riigi, mis ei ole Euroopa Liidu liikmesriik, vahel sõlmitud rahvusvahelisest kokkuleppest tuleneva erimenetluse alusel;
 
 - 2) kaitseväeüksuste paigutamisega seotud rahvusvahelisest kokkuleppest tuleneva erimenetluse alusel;
 
