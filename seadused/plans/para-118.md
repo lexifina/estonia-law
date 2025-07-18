@@ -1,6 +1,6 @@
 # § 118. Kohaliku omavalitsuse eriplaneeringu avalik väljapanek
 
-(1) Pärast kohaliku omavalitsuse eriplaneeringu vastuvõtmist korraldab kohaliku omavalitsuse eriplaneeringu koostamise korraldaja kohaliku omavalitsuse eriplaneeringu avaliku väljapaneku.
+(1) Pärast kohaliku omavalitsuse eriplaneeringu detailse lahenduse ja keskkonnamõju strateegilise hindamise aruande eelnõu kooskõlastamist ja arvamuste alusel vajalike muudatuste tegemist korraldab kohaliku omavalitsuse eriplaneeringu koostamise korraldaja nende avaliku väljapaneku.
 
 (2) Avaliku väljapaneku jooksul on igal isikul õigus avaldada kohaliku omavalitsuse eriplaneeringu kohta arvamust.
 

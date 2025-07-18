@@ -16,13 +16,15 @@
 
 - 1) elektrienergia tootmise alustamise tähtpäeva ning ajavahemiku, millal elektrienergiat tuleb toota;
 
-- 2) pakkumise esemeks oleva toetatava elektrienergia liigi ja maksimaalse koguse ühe kalendriaasta kohta;
+- 2) pakkumise esemeks oleva toetatava elektrienergia liigi, tootmise tehnoloogia ja suurima pakutava koguse koos maksimaalse suurendamise võimalusega ühe kalendriaasta kohta;
 
 - 3) pakkumise jõusoleku minimaalse tähtaja;
 
 - 4) pakkumise tagatise suuruse ja tasumise tingimused;
 
-- 5) pakkumise võitja toetuse ülemmäära.
+- 5) pakkumise võitja toetuse ülemmäära;
+
+- 6) käesoleva paragrahvi lõike 5² punktis 4 nimetatud vähempakkumise puhul toetuse ja Eesti hinnapiirkonna järgmise päeva turu elektrienergia kauplemisperioodi börsihinna summa, milleni võib maksta toetust.
 
 (5²) Sõltuvalt elektrisüsteemi vajadustest võib vähempakkumine olla suunatud taastuvast energiaallikast sellise täiendava elektrienergia tootmisele, mida toodetakse:
 
@@ -30,7 +32,9 @@
 
 - 2) olemasoleva tootmisseadmega või
 
-- 3) uue reguleerimisvõimaluseta tootmisvõimsusega tootmisseadmega.
+- 3) uue reguleerimisvõimaluseta tootmisvõimsusega tootmisseadmega;
+
+- 4) uue maismaal tuuleenergia tootmiseks kasutatava tootmisseadmega.
 
 (5³) Reguleerimisvõimaluseta tootmisvõimsusega tootmisseadmena mõistetakse käesolevas seaduses sellist tootmisseadet, millega toodetava elektrienergia kogust ei saa tootja vastavalt süsteemihalduri korraldustele reguleerida.
 
@@ -40,7 +44,7 @@
 
 - 2) punktis 2 nimetatud tootmisseadme puhul 10 eurot, kuid koos toetuse väljamaksmise kalendrikuule eelnenud kalendrikuu Eesti hinnapiirkonna järgmise päeva turu elektrienergia aritmeetilise keskmise börsihinnaga ei või saadav summa kokku ületada 60 eurot;
 
-- 3) punktis 3 nimetatud tootmisseadme puhul 30 eurot.
+- 3) punktides 3 ja 4 nimetatud tootmisseadme puhul 30 eurot.
 
 (5⁵) Kui vähempakkumise on võitnud käesoleva paragrahvi lõike 5² punktis 2 nimetatud tootmisseadmega tootja, esitab tootja vähempakkumise läbiviijale hiljemalt iga aasta 1. veebruariks ülevaate eelmisel kalendriaastal toetuse kasutamise raames kasutatud kütuse sisseostuhindade kohta.
 
@@ -48,7 +52,7 @@
 
 (5⁷) Käesoleva paragrahvi lõikes 5⁶ nimetatud tootja puhul on tegemist ülekompenseerimisega, kui toetuse ja kütuse sisseostuhindade erinevus võimaldab tootjal teenida elektrienergia tootmisel sektori keskmisest tulukusest suuremat tulukust.
 
-(6) Vähempakkumisel võib osaleda lisaks Eesti juriidilisele isikule ka Euroopa Majanduspiirkonna riigist pärit juriidiline isik, kui tema asukohariigi õigusega lubatakse Eesti juriidilisel isikul osaleda nimetatud riigis samasugusel vähempakkumisel.
+(6) [Kehtetu]
 
 (7) Vähempakkumisele ei saa esitada taastuvast energiaallikast toodetavat elektrienergiat, millega panustatakse vähempakkumisele eelnenud kuni 12 kuu jooksul käesoleva paragrahvi lõikes 1 sätestatud eesmärgi saavutamisse, ega sellise tootmisseadmega toodetud elektrienergiat, millega toodetud elektrienergia eest on tootja vähempakkumise väljakuulutamise ajaks saanud käesoleva paragrahvi või käesoleva seaduse § 59, 59⁵ või 59⁶ alusel toetust kokku 12 aasta jooksul.
 
@@ -56,9 +60,15 @@
 
 (9) [Kehtetu]
 
-(10) Vähempakkumise tingimused ja korra kehtestab Vabariigi Valitsus määrusega. Vähempakkumise tingimuste ja korra kehtestamisel lähtub Vabariigi Valitsus käesoleva seaduse § 59 lõikes 2¹ nimetatud suunistest.
+(10) Vähempakkumise tingimused ja korra, vähempakkumises nõutava toodangu arvestamise ning vähempakkumise võitjatele toetuse arvestamise korra kehtestab Vabariigi Valitsus määrusega, lähtudes Euroopa Liidu riigiabi reeglitest.
 
 (11) Valdkonna eest vastutava ministri ettepanekul otsustab Vabariigi Valitsus korraldusega, milline tootja toodab käesoleva paragrahvi lõike 5 alusel välja selgitatud täiendava elektrienergia koguse ning kellele vähempakkumise tulemuse alusel makstakse toetust kuni 12 aastat alates tootmise alustamisest.
+
+(11¹) Kui tootja alustab tootmist vähempakkumise teates nimetatud tootmise alustamise tähtpäevast või käesoleva seaduse § 59⁸ lõike 4 punkti 1 alusel antud täiendavast tähtpäevast hiljem, hakkab toetusperiood kulgema vastavalt vähempakkumise teates märgitud tootmise alustamise tähtpäevast või § 59⁸ lõike 4 punkti 1 alusel antud täiendavast tähtpäevast. Tootja kaotab õiguse saada toetust selle perioodi eest, mille võrra alustati tootmist hiljem vähempakkumise teates märgitud tähtpäevast või käesoleva seaduse § 59⁸ lõike 4 punkti 1 alusel antud täiendavast tähtpäevast.
+
+(11²) Kui tootja toodab pärast vähempakkumise teates märgitud tootmise alustamise tähtpäeva või käesoleva seaduse § 59⁸ lõike 4 punkti 1 alusel antud täiendavat tähtpäeva tegevusloa alusel tegutseva võrguettevõtja võrku elektrienergiat 12 kuu jooksul vähem kui 60 protsenti korralduses märgitud aastasest mahust, peatatakse toetuse maksed tootjale puuduse tuvastamisest arvates, senikaua kui tootmisseade on kuni 12 kuu jooksul tootnud tegevusloa alusel tegutseva võrguettevõtja võrku vähemalt 60 protsendi ulatuses nimetatud korralduses märgitud aastasest mahust. Toetuse maksmise peatumine ei peata toetusperioodi kulgemist ega pikenda toetuse maksmise ajavahemikku.
+
+(11³) Kui vähempakkumise võitnud pakkumuses sisaldus enam kui üks tootmisseade, loetakse käesoleva seaduse § 108 lõike 3 tähenduses tootmise alustamise ajaks päev, millal kõigi samas pakkumuses sisaldunud tootmisseadmetega alustati tootmist, või võitjaks tunnistatud pakkuja põhjendatud taotluse alusel päev, millal osa pakkumuses sisaldunud tootmisseadmetega alustati tootmist, ning § 108 lõike 3¹ mõistes tootmise alustamise ajaks päev, millal tootja on esitanud vähempakkumise läbiviijale võrgulepingud ja avalduse kõikide või pakutud toodetava energia kogust katvate samas pakkumuses osalenud tootmisseadmetega tootmise alustamise kohta.
 
 (12) Vabariigi Valitsusel on õigus tunnistada käesoleva paragrahvi lõikes 11 nimetatud korraldus kehtetuks, kui vähempakkumise võitja ei täida vähempakkumises ettenähtud tingimusi. Korralduse võib tunnistada kehtetuks ka siis, kui vähempakkumise võitjale ei ole hiljemalt 18 kuu jooksul pärast korralduse vastuvõtmist väljastatud tootmisseadme rajamiseks ehitusluba ja vähempakkumise võitja ei ole tootmisseadme võrku ühendamiseks sõlminud liitumislepingut.
 

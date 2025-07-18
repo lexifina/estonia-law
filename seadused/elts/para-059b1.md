@@ -54,6 +54,6 @@
 
 - 5) toetusvahendite järgmise viie aasta eeldatava eelarve või eelarve planeerimise piirangute puhul järgmise kolme aasta eeldatava eelarve.
 
-(8) Kui käesoleva seaduse § 59⁴ lõike 5, § 59⁵ lõike 1 või § 59⁶ lõike 1 alusel välja kuulutatud vähempakkumise võitnud tootja võõrandab oma vähempakkumises kasutatud tootmisseadme pärast § 59⁴ lõikes 11, § 59⁵ lõikes 5 või § 59⁶ lõikes 8 nimetatud korralduse vastuvõtmist, läheb toetuse saamise õigus üle tootmisseadme uuele elektrienergia tootjast omanikule. Tootmisseadme uus omanik teavitab vähempakkumise läbiviijat tootmisseadme omandamisest 14 päeva jooksul pärast tootmisseadme omandamist.
+(8) Kui käesoleva seaduse § 59⁴ lõike 5, § 59⁵ lõike 1 või § 59⁶ lõike 1 alusel välja kuulutatud vähempakkumise võitnud tootja võõrandab oma vähempakkumises kasutatud tootmisseadme pärast § 59⁴ lõikes 11, § 59⁵ lõikes 5 või § 59⁶ lõikes 8 nimetatud korralduse vastuvõtmist, läheb toetuse saamise õigus ja sellega seotud kohustused üle tootmisseadme uuele elektrienergia tootjast omanikule. Tootmisseadme uus omanik teavitab vähempakkumise läbiviijat tootmisseadme omandamisest 14 päeva jooksul pärast tootmisseadme omandamist.
 
 (9) Käesoleva seaduse § 59, 59⁴, 59⁵ või 59⁶ alusel määratud toetuse maksab põhivõrguettevõtja välja vastavalt tootja väljamakse taotlusele. Tootja ei saa taotleda toetuse väljamaksmist tagantjärele enam kui ühe aasta eest.

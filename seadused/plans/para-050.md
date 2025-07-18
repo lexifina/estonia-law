@@ -1,6 +1,6 @@
 # § 50. Riigi eriplaneeringu avalik väljapanek
 
-(1) Pärast riigi eriplaneeringu vastuvõtmist korraldab riigi eriplaneeringu koostamise korraldaja selle avaliku väljapaneku. Avalik väljapanek korraldatakse vähemalt planeeringuala valla või asula keskuses ja linna või linnaosa keskuses. Avalike veekogude ja majandusvööndi planeerimisel korraldatakse avalik väljapanek vähemalt riigi eriplaneeringu koostamist korraldavas valitsusasutuses.
+(1) Pärast riigi eriplaneeringu detailse lahenduse ja keskkonnamõju strateegilise hindamise aruande eelnõu kooskõlastamist ja arvamuste alusel vajalike muudatuste tegemist korraldab riigi eriplaneeringu koostamise korraldaja nende avaliku väljapaneku. Avalik väljapanek korraldatakse vähemalt planeeringualal asuvas sobivas kohaliku omavalitsuse üksuses. Avalike veekogude ja majandusvööndi planeerimisel korraldatakse avalik väljapanek vähemalt riigi eriplaneeringu koostamist korraldavas valitsusasutuses.
 
 (2) Riigi eriplaneeringu avaliku väljapaneku jooksul on igal isikul õigus esitada selle kohta arvamust.
 
