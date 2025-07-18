@@ -1,9 +1,13 @@
-# § 100⁵. Avalduse läbivaatamise pädevus
+# § 100⁵. Vaide läbivaatamine
 
-(1) Kui viisa andmisest keeldumise, viisa tühistamise või viisa kehtetuks tunnistamise otsuse tegi Eesti välisesindus, vaatab avalduse läbi ja teeb vajaduse korral uue otsuse Eesti välisesindus.
+(1) Vaide läbivaatamisel kontrollib:
 
-(2) Kui viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise või viibimisaja ennetähtaegse lõpetamise otsuse tegi Politsei- ja Piirivalveamet või Kaitsepolitseiamet, vaatab avalduse läbi ja teeb vajaduse korral uue otsuse vastavalt Politsei- ja Piirivalveamet või Kaitsepolitseiamet.
+- 1) vaide läbivaataja otsuse õiguspärasust ja otstarbekust;
 
-(3) Viibimisaja pikendamisest keeldumise otsuse peale esitatud avalduse vaatab läbi ja teeb vajaduse korral uue otsuse Politsei- ja Piirivalveamet.
+- 2) käesoleva seaduse § 100⁴ lõike 4 või 5 alusel kaasatud asutus viisa andmise kooskõlastamata jätmise õiguspärasust ja otstarbekust.
 
-(4) Kui viisa andmisest keeldumise otsuse peale esitatud avalduse läbivaatamise käigus ilmneb, et välismaalasele viisa andmist ei ole kooskõlastanud valdkonna eest vastutava ministri määratud Siseministeeriumi valitsemisala asutus, edastab Eesti välisesindus viisataotluse uuesti kooskõlastamiseks Siseministeeriumi valitsemisala asutustele.
+(2) Käesoleva seaduse § 100⁴ lõike 4 või 5 alusel kaasatud asutus esitab vaide läbivaatajale:
+
+- 1) viisa andmise kooskõlastamata jätmise põhjenduse või
+
+- 2) viisa andmise kooskõlastamise põhjenduse, kui ta pärast viisa andmise kooskõlastamata jätmise kontrolli viisa andmise kooskõlastab.

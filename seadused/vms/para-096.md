@@ -2,7 +2,7 @@
 
 (1) Välisministeerium võib viisataotluse menetlemisega seotud ülesanded halduslepingu alusel üle anda eraõiguslikule isikule, kes vastab viisaeeskirjas sätestatud välisele teenuseosutajale esitatavatele nõuetele.
 
-(2) Pikaajalise viisa menetluse korral ei või üle anda käesoleva seaduse §-des 81, 82, 85 ja 86, § 90 lõikes 3, § 97 lõikes 2 ega käesoleva jaotise 4. ja 5. alljaotises sätestatud ülesandeid.
+(2) Pikaajalise viisa menetluse korral ei või üle anda käesoleva seaduse §-des 81, 82, 85 ja 86, § 90 lõikes 3, § 97 lõikes 2 ega käesoleva jaotise 4. alljaotises sätestatud ülesandeid.
 
 (3) Lühiajalise viisa menetluse korral võib üle anda need ülesanded, mille välisele teenuseosutajale üleandmine on lubatud viisaeeskirjas.
 

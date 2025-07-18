@@ -50,7 +50,7 @@
 
     - 4. alljaotis Vaidlustamine
 
-    - 5. alljaotis Vaidlustamise käigus tehtud otsuse edasikaebamine
+    - 5. alljaotis Otsuse ja vaideotsuse edasikaebamine
 
   - 6. jaotis Viisaasjade korraldamine
 
