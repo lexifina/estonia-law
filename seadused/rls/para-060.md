@@ -12,6 +12,8 @@
 
 (6) Halduskohtule esialgse õiguskaitse taotluse esitamisel tasutakse riigilõivu 20 eurot.
 
+(6¹) Halduskohtule viisa andmisest keeldumise, viisa tühistamise, viisa kehtetuks tunnistamise, viibimisaja pikendamisest keeldumise või viibimisaja ennetähtaegse lõpetamise otsuse või selle vaide kohta tehtud otsuse peale kaebuse esitamisel tasutakse riigilõivu 280 eurot.
+
 (7) Halduskohtu otsuse peale apellatsioonkaebuse esitamisel tasutakse riigilõivu sama palju, kui tuleb tasuda kaebuse esialgsel esitamisel halduskohtule, arvestades apellatsioonkaebuse ulatust.
 
 (8) Riigikohtule kassatsioonkaebuse ja teistmisavalduse esitamisel tasutakse riigilõivu 50 eurot.
