@@ -1,3 +1,3 @@
-# § 36. Väärtpaberituru seaduse muutmine
+# § 36.
 
-Väärtpaberituru seaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
