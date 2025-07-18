@@ -1,6 +1,6 @@
-# § 2³. Biokütuse säästlikkuse kriteeriumitele vastavuse tõendamine
+# § 2³. Biokütuse ja kestliku lennukikütuse säästlikkuse kriteeriumitele vastavuse tõendamine
 
-(1) Käesoleva seaduse § 2¹ lõikes 1 sätestatud kohustuse täitmiseks säilitab tarnija tarbimisse lubatud biokütuse kohta teabe, mis võimaldab kontrollida biokütuse säästlikkuse kriteeriumitele vastavust kogu tarneahela ulatuses. Teavet säilitatakse vähemalt viis aastat.
+(1) Käesoleva seaduse § 2¹ lõigetes 1 ja 1² sätestatud kohustuse täitmiseks säilitavad tarnija ja lennukikütuse tarnija tarbimisse lubatud biokütuse ja kestliku lennukikütuse kohta teabe, mis võimaldab kontrollida kütuse säästlikkuse kriteeriumitele vastavust kogu tarneahela ulatuses. Teavet säilitatakse vähemalt viis aastat.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud teave peab sisaldama järgmisi andmeid:
 
@@ -20,14 +20,16 @@
 
 - 8) süsinikumahukus väljendatuna grammides süsinikuekvivalenti megadžauli kohta.
 
-(3) Biokütuse säästlikkuse kriteeriumitele vastavust tõendatakse ühte või mitut järgnevat meetodit kasutades:
+(2¹) Käesoleva paragrahvi lõikes 1 nimetatud kestliku lennukikütuse säästlikkuse kriteeriumitele vastavust tõendav teave peab sisaldama Euroopa Parlamendi ja nõukogu määruse (EL) 2023/2405 artiklis 10 loetletud andmeid.
 
-- 1) Euroopa Komisjoni poolt Euroopa Parlamendi ja nõukogu direktiivi 2009/28/EÜ taastuvatest energiaallikatest toodetud energia kasutamise edendamise kohta ning direktiivide 2001/77/EÜ ja 2003/30/EÜ muutmise ja hilisema kehtetuks tunnistamise kohta (ELT L 140, 05.06.2009, lk 16–62) alusel tunnustatud vabatahtlik skeem;
+(3) Biokütuse ja kestliku lennukikütuse säästlikkuse kriteeriumitele vastavust tõendatakse ühte või mitut järgmist meetodit kasutades:
 
-- 2) teise Euroopa Liidu liikmesriigi skeem;
+- 1) Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 alusel tunnustatud vabatahtlik kava;
 
-- 3) skeem, mille kujundamise aluseks on kolmanda riigiga sõlmitud Euroopa Komisjoni tunnustatud kahe- või mitmepoolne leping.
+- 2) teise Euroopa Liidu liikmesriigi kava;
 
-(4) Tarnija tagab biokütuse käitlemisel, et toimib massibilansi süsteem, mis võimaldab korraldada sellise saadetise segamist, mis sisaldab erinevatele biokütuse säästlikkuse kriteeriumitele vastavat toorainet või biokütust (edaspidi segu), ja omavahelist segamist ning sellise segamise üle arvestuse pidamist. Segu puhul peab olema tagatud teave iga segu sisaldusse kuuluva saadetise biokütuse säästlikkuse kriteeriumitele vastavuse ja saadetise koguse kohta. Segust võib väljastada samas koguses ja samadele biokütuse säästlikkuse kriteeriumitele vastavat saadetist, nagu seda on segusse lisatud.
+- 3) kava, mille koostamise aluseks on kolmanda riigiga sõlmitud Euroopa Komisjoni tunnustatud kahe- või mitmepoolne leping.
 
-(5) Massibilansi süsteemi kasutamine peab tagama kogu tarneahela ulatuses biokütuse säästlikkuse kriteeriumitele vastavuse kohta teabe edastamise järelevalveasutusele ja sõltumatule audiitorile.
+(4) Tarnija ja lennukikütuse tarnija tagavad kütuse käitlemisel, et toimib massibilansisüsteem, mis võimaldab korraldada sellise saadetise segamist, mis sisaldab erinevatele biokütuse või kestliku lennukikütuse säästlikkuse kriteeriumitele vastavat toorainet või kütust (edaspidi segu), ja selliste saadetiste omavahelist segamist ning sellise segamise üle arvestuse pidamist. Segu puhul peab olema tagatud teave iga segu sisaldusse kuuluva saadetise biokütuse või kestliku lennukikütuse säästlikkuse kriteeriumitele vastavuse ja saadetise koguse kohta. Segust võib väljastada samas koguses ja samadele biokütuse või kestliku lennukikütuse säästlikkuse kriteeriumitele vastavat saadetist, nagu seda on segusse lisatud.
+
+(5) Massibilansisüsteemi kasutamine peab tagama kogu tarneahela ulatuses biokütuse ja kestliku lennukikütuse säästlikkuse kriteeriumitele vastavuse kohta teabe edastamise järelevalveasutusele ja sõltumatule audiitorile.

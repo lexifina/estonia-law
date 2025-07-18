@@ -2,21 +2,17 @@
 
 (1) Käesolevas seaduses sätestatud nõuete täitmise üle teostavad riiklikku järelevalvet vastavalt oma pädevusele:
 
-- 1) Konkurentsiamet;
+- 1) [Kehtetu]
 
 - 2) Maksu- ja Tolliamet;
 
 - 3) Tarbijakaitse ja Tehnilise Järelevalve Amet;
 
-- 4) Keskkonnaamet.
+- 4) Keskkonnaamet;
 
-(2) Konkurentsiameti pädevusse kuulub:
+- 5) Transpordiamet.
 
-- 1) registriandmete kontroll;
-
-- 2) kütuse ja kütuse käitlemise nõuetele vastavuse kontrollimine;
-
-- 3) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine.
+(2) [Kehtetu]
 
 (3) Maksu- ja Tolliameti pädevusse kuulub:
 
@@ -30,7 +26,7 @@
 
 - 4) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine;
 
-- 5) kütuse käesoleva seaduse §-s 2¹ nimetatud nõudele vastavuse hindamine;
+- 5) [Kehtetu]
 
 - 6) kütusemahuti registreerimise kohustuse täitmise kontroll ning järelevalve käesoleva seaduse §-s 19³ nimetatud andmekogusse kantud andmete õigsuse üle.
 
@@ -42,4 +38,16 @@
 
 - 3) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine.
 
-(5) Keskkonnaameti pädevusse kuuluvad kütusemahuti registreerimise kohustuse täitmise kontroll ning järelevalve käesoleva seaduse §-s 2¹ sätestatud kohustuse ja §-s 2⁴ nimetatud aruande esitamise kohustuse täitmise ja aruande käesolevas seaduses sätestatud nõuetele vastavuse üle.
+(5) Keskkonnaameti pädevusse kuulub:
+
+- 1) kütusemahuti registreerimise kohustuse täitmise kontrollimine;
+
+- 2) käesoleva seaduse §-s 2¹ sätestatud kohustuse ja §-s 2⁴ nimetatud aruande esitamise kohustuse täitmise ning aruande käesolevas seaduses sätestatud nõuetele vastavuse kontrollimine;
+
+- 3) Euroopa Parlamendi ja nõukogu määruses (EL) 2023/2405 sätestatud lennukikütuse tarnija aruande esitamise kohustuse täitmise ja nõuetele vastavuse kontrollimine.
+
+(6) Transpordiameti pädevusse kuulub:
+
+- 1) Euroopa Parlamendi ja nõukogu määruses (EL) 2023/2405 sätestatud õhusõiduki käitaja lennukikütuste kasutamise ja aruande esitamise kohustuse täitmise ning nõuetele vastavuse kontrollimine;
+
+- 2) lennuvälja käitaja kestlike lennukikütuste kättesaadavuse tagamise kohustuse täitmise kontrollimine.

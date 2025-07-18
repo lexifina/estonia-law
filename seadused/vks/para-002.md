@@ -40,7 +40,11 @@
 
 - 16) esimese põlvkonna biokütus on biokütus, mida toodetakse teraviljast ja muust tärkliserikkast põllukultuurist, suhkru- ja õlikultuurist ning kultuurist, mida kasvatatakse põllumajandusmaal põhikultuurina peamiselt energia tootmiseks;
 
-- 17) täiustatud biokütus on biokütus, mida toodetakse Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 taastuvatest energiaallikatest toodetud energia kasutamise edendamise kohta (ELT L 328, 21.12.2018, lk 82–209) IX lisa A osas nimetatud toorainest.
+- 17) täiustatud biokütus on biokütus, mida toodetakse Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 taastuvatest energiaallikatest toodetud energia kasutamise edendamise kohta (ELT L 328, 21.12.2018, lk 82–209) IX lisa A osas nimetatud toorainest;
+
+- 18) kestlikud lennukikütused on Euroopa Parlamendi ja nõukogu määruse (EL) 2023/2405 artikli 3 punktis 7 määratletud kütused;
+
+- 19) lennukikütuse tarnija on Euroopa Parlamendi ja nõukogu määruse (EL) 2023/2405 artikli 3 punkti 19 kohane isik, kes tarnib Eestis asuvas liidu lennujaamas õhusõiduki käitajale ärilise lennutranspordi lennu tarbeks lennukikütust.
 
 (2) [Kehtetu]
 

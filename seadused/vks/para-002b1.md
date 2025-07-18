@@ -1,8 +1,12 @@
-# § 2¹. Tarbimisse lubatud biokütuse osakaal
+# § 2¹. Tarbimisse lubatud biokütuse ja kestlike lennukikütuste osakaal
 
 (1) Kütuse müüjal, kelle kohta on majandustegevuse registrisse kantud kütuse tarbimisse lubamise märge või kütuse maksuladustamise lõpetamise märge, ja kütuse impordi tegevusluba omaval isikul (edaspidi koos tarnija) peab tarbimisse lubatud bensiini, diislikütuse, biokütuse ja maanteetranspordis kasutusse antud elektrienergia koguenergias biokütuse või lõpptarbimisse antud biometaani, vesiniku või elektrienergia koguenergia osakaal poolaasta kaalutud keskmise väärtusena 30. juuni ja 31. detsembri seisuga olema vähemalt 7,5 protsenti.
 
 (1¹) Kui tarnija on kalendriaasta esimesel poolaastal täitnud käesoleva paragrahvi lõikes 1 sätestatud kohustust suuremas ulatuses, kui seadus ette näeb, võib ta esimese poolaasta kohustust ületava osa võtta arvesse sama kalendriaasta teise poolaasta kohustuse täitmisel või müüa selle käesoleva seaduse §-des 2² ja 2⁶ sätestatud korras teisele tarnijale, kes võib võtta seda arvesse käesoleva paragrahvi lõikes 1 sätestatud kohustuse täitmisel vastava kalendriaasta teisel poolaastal.
+
+(1²) Lennukikütuse tarnimisel ja tankimisel lähtutakse Euroopa Parlamendi ja nõukogu määruse (EL) 2023/2405 artiklis 4 ja I lisas kehtestatud kestliku lennukikütuse osakaalu nõudest. Kestliku lennukikütuse osakaalu nõuet ei rakendata kütuse puhul, mis on tarbimisse lubatud vedelkütusevaru seaduse § 7 lõikes 2 nimetatud juhul ja hädaolukorra seaduse § 18³ lõikes 1 või 2 nimetatud otsuse alusel.
+
+(1³) Lennukikütuse tarnija, kellel on tekkinud Euroopa Parlamendi ja nõukogu määruse (EL) 2023/2405 artiklis 4 ja I lisas kestliku lennukikütuse miinimumosakaalu suhtes kehtestatud kohustuste täitmisel puudujääk, peab tarnima järgmisel aruandeperioodil turule lisaks asjaomase aruandeperioodi kohustuslikus koguses lennukikütusele ka sellises koguses kütuse, mis on võrdne selle puudujäägiga, arvestades Euroopa Parlamendi ja nõukogu määruse (EL) 2023/2405 artikli 12 lõike 8 kohast erandit sünteetilistele kütustele.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud kohustuse täitmiseks arvesse võetav biokütus peab vastama atmosfääriõhu kaitse seaduse alusel sätestatud biokütuse säästlikkuse kriteeriumitele.
 
@@ -40,7 +44,7 @@
 
 - 2) kütuse puhul, mis on võetud kasutusele vedelkütusevaru seaduse § 5 lõikes 5 nimetatud vedelkütusevaru uuendamisel;
 
-- 3) kütuse puhul, mis on tarbimisse lubatud vedelkütusevaru seaduse § 7 lõikes 2 nimetatud korralduse alusel;
+- 3) kütuse puhul, mis on tarbimisse lubatud vedelkütusevaru seaduse § 7 lõikes 2 nimetatud varustamisraskuste korral hädaolukorra seaduse § 18³ lõikes 1 või 2 nimetatud otsuse alusel;
 
 - 4) kütuse puhul, mis on tarbimisse lubatud hädaolukorra seaduse § 19 lõikes 1 nimetatud vedelkütusega varustamisest tingitud eriolukorra ajal.
 
