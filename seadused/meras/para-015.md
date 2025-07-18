@@ -52,7 +52,7 @@
 
 (1⁴) Taotleja, kes taotleb käesoleva seaduse § 11 lõikes 3 sätestatud erandi kohaldamist, esitab Finantsinspektsioonile üksnes käesoleva paragrahvi lõike 1 punktides 1–5, 8, 14, 16 ja 19 ning lõikes 1² nimetatud andmed ja dokumendid, samuti käesoleva paragrahvi lõikes 3 nimetatud meetmete kirjelduse sise-eeskirja ja raamatupidamise sise-eeskirja kohta.
 
-(2) Kui tegevusloa taotluse menetlemise ajal toimuvad käesoleva paragrahvi lõigetes 1²–1⁴ nimetatud andmetes või dokumentides muudatused, esitab taotleja viivitamata pärast muudatuste tegemist või nendest teadasaamist Finantsinspektsioonile need andmed või dokumendid uuendatud kujul.
+(2) [Kehtetu]
 
 (3) Taotleja esitab kirjelduse käesoleva paragrahvi lõike 1 punktides 7, 8, 10 ja 11 sätestatud dokumentide ja nende täitmise auditeerimiskorra ja organisatsioonilise korralduse kohta, mille ta on kehtestanud selleks, et rakendada kõiki vajalikke meetmeid oma klientide õigustatud huvide kaitsmiseks ja makseteenuste toimimise jätkuvuse ning usaldusväärsuse tagamiseks.
 

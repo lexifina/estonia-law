@@ -18,8 +18,8 @@
 
 (6) Käesoleva paragrahvi lõikeid 2–4 ei kohaldata:
 
-- 1) arveldussüsteemide suhtes;
+- 1) [Kehtetu]
 
-- 2) maksesüsteemide suhtes, mis koosnevad üksnes makseteenuse pakkujatest, kes kuuluvad konsolideerimisgruppi, mis koosneb omakorda seotud kapitaliga üksustest ning kus ühel seotud üksustest on tegelik kontroll teiste üle;
+- 2) maksesüsteemide suhtes, mis koosnevad üksnes makseteenuse pakkujatest, kes kuuluvad konsolideerimisgruppi, mis koosneb omakorda seotud kapitaliga üksustest ning kus ühel seotud üksustest on tegelik kontroll teiste üle.
 
-- 3) maksesüsteemide suhtes, mille korraldaja on Eesti Pank, lepinguriigi keskpank või Euroopa Keskpank.
+- 3) [Kehtetu]

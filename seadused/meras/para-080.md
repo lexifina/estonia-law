@@ -4,7 +4,7 @@
 
 - 1) lahus enda ja e-raha väljastamisega mitteseotud tegevusaladega seotud varast;
 
-- 2) eraldi kontol krediidiasutuses või investeerima selle likviidsetesse ja madala riskitasemega instrumentidesse.
+- 2) eraldi kontol krediidiasutuses või Eesti Pangas avatud kontol kooskõlas Eesti Panga kehtestatud reeglite ja tingimustega või investeerima selle likviidsetesse ja madala riskitasemega instrumentidesse.
 
 (2) E-raha väljastamisel e-raha asutuse valdusse antud kliendi rahalised vahendid, samuti nende arvel omandatud vara, kuuluvad sellele kliendile ning neid ei arvata e-raha asutuse pankrotivara hulka ja nende arvel ei rahuldata e-raha asutuse teiste võlausaldajate nõudeid.
 
