@@ -1,6 +1,6 @@
 # § 38. Riigi eriplaneeringu asukoha eelvaliku otsuse eelnõu ja keskkonnamõju strateegilise hindamise esimese etapi aruande avalik väljapanek
 
-(1) Riigi eriplaneeringu koostamise korraldaja korraldab riigi eriplaneeringu asukoha eelvaliku otsuse eelnõu ja keskkonnamõju strateegilise hindamise esimese etapi aruande avaliku väljapaneku. Avalik väljapanek korraldatakse vähemalt planeeringuala kohaliku omavalitsuse üksuse keskuses ja valla suuremate asulate keskustes. Avalike veekogude ja majandusvööndi planeerimisel korraldatakse avalik väljapanek vähemalt riigi eriplaneeringu koostamist korraldavas valitsusasutuses.
+(1) Riigi eriplaneeringu koostamise korraldaja korraldab riigi eriplaneeringu asukoha eelvaliku otsuse eelnõu ja keskkonnamõju strateegilise hindamise esimese etapi aruande avaliku väljapaneku. Avalik väljapanek korraldatakse vähemalt planeeringualal asuvas sobivas kohaliku omavalitsuse üksuses. Avalike veekogude ja majandusvööndi planeerimisel korraldatakse avalik väljapanek vähemalt riigi eriplaneeringu koostamist korraldavas valitsusasutuses.
 
 (2) Avaliku väljapaneku jooksul on igal isikul õigus esitada riigi eriplaneeringu asukoha eelvaliku otsuse eelnõu ja keskkonnamõju strateegilise hindamise esimese etapi aruande kohta arvamust.
 

@@ -10,6 +10,6 @@
 
 (3) Kui kohaliku omavalitsuse üksus ei ole kehtestanud käesoleva paragrahvi lõike 2 alusel maismaal paikneva tuuleelektrijaama tuuleenergiast elektrienergia tootmise tasu määra, rakendatakse tasu määramisel käesoleva paragrahvi lõikes 1 sätestatud tasu madalamat võimalikku määra.
 
-(4) Käesoleva paragrahvi lõike 2 alusel kehtestatud tasu määra muudatuse peab kohaliku omavalitsuse üksuse volikogu vastu võtma hiljemalt kuus kuud enne uue eelarveaasta algust.
+(4) Käesoleva paragrahvi lõike 2 alusel kehtestatud tasu määra muudatuse peab kohaliku omavalitsuse üksuse volikogu vastu võtma hiljemalt kuus kuud enne tasumäära rakendamise kvartali algust.
 
 (5) Kliimaministeerium avaldab kümne tööpäeva jooksul pärast kvartali lõppu käesoleva paragrahvi lõike 1 punktis 2 nimetatud kvartali Eesti hinnapiirkonna järgmise päeva turu elektrienergia aritmeetilise keskmise börsihinna oma veebilehel.

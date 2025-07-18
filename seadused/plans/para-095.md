@@ -14,7 +14,7 @@
 
 (7) Kohaliku omavalitsuse eriplaneeringu menetlus koosneb ehitise asukoha eelvaliku tegemisest, mille eesmärk on ehitisele sobivaima asukoha leidmine, ja detailse lahenduse koostamise menetlusest.
 
-(8) Kohaliku omavalitsuse eriplaneering on ehitusprojekti koostamise alus, välja arvatud juhul, kui kohaliku omavalitsuse eriplaneering on kehtestatud asukoha eelvaliku otsuse alusel.
+(8) Kohaliku omavalitsuse eriplaneering on ehitusprojekti koostamise alus, välja arvatud juhul, kui kohaliku omavalitsuse eriplaneering on kehtestatud asukoha eelvaliku alusel.
 
 (8¹) Kohaliku omavalitsuse eriplaneeringuga võib teha ettepaneku maakonnaplaneeringu muutmiseks.
 

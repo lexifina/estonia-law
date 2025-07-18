@@ -59,3 +59,9 @@
 (26) Käesoleva seaduse § 87¹ lõikeid 1, 2 ja 3 kohaldatakse elektrivõrguga liitumisel kuni § 74 lõikes 7 nimetatud liitumistasude hinnakirja kehtima hakkamiseni.
 
 (27) Käesoleva seaduse § 87¹ lõike 7 teises lauses sätestatud tasu vabastust rakendatakse alates 2023. aasta 17. märtsist tehnilise koostöö ja varustuskindluse tagamise lepingule, mis on sõlmitud enne 2024. aastat.
+
+(28) Käesoleva seaduse § 58 lõiget 2² kohaldatakse pärast käesoleva lõike jõustumist korraldatud vähempakkumisele.
+
+(29) Enne käesoleva lõike jõustumist korraldatud vähempakkumisele kohaldatakse käesoleva seaduse § 59⁴ lõikeid 11¹–11³, kui käesolevast seadusest ei tulene teisiti.
+
+(30) Enne käesoleva lõike jõustumist korraldatud vähempakkumisele kohaldatakse käesoleva seaduse § 59⁸ lõike 4 punkti 1 vähempakkumise korraldamise ajal kehtinud redaktsiooni.

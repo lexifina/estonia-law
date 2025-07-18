@@ -12,7 +12,7 @@
 
 (4) Kohaliku omavalitsuse üksus avaldab veebilehel teabe elukohaga seotud tuuleenergiast elektrienergia tootmise tasu kohta.
 
-(5) Kui käesoleva paragrahvi lõike 3 kohaselt arvestatud maksimaalses summas elukohaga seotud tuuleenergiast elektrienergia tootmise tasu kogusumma aasta kohta ületab 50 protsenti kohaliku omavalitsuse üksusele laekunud tasust, jaotatakse laekunud tasust 50 protsenti tuulepargi mõjualas asuvate eluruumide omanike vahel proportsionaalselt.
+(5) [Kehtetu]
 
 (6) Kui käesoleva paragrahvi lõike 1 kohaselt väljamakstav elukohaga seotud tuuleenergiast elektrienergia tootmise tasude kogusumma aasta kohta jääb alla 50 protsendi kohaliku omavalitsuse üksusele laekunud maismaal paikneva tuuleelektrijaama tuuleenergiast elektrienergia tootmise tasust, jääb väljamakstud summat ületav osa laekunud tasust kohaliku omavalitsuse üksusele.
 
@@ -26,4 +26,4 @@
 
 (11) Elukohaga seotud tuuleenergiast elektrienergia tootmise tasu maksab kohaliku omavalitsuse üksus eluruumi omanikule või tema kirjalikult volitatud isikule 30 päeva jooksul pärast taotluse esitamise tähtaega.
 
-(12) Kohaliku omavalitsuse üksus maksab elukohaga seotud tuuleenergiast elektrienergia tootmise tasu enda territooriumil paikneva tuulepargi kohta ka teise kohaliku omavalitsuse üksuse territooriumil asuva käesoleva paragrahvi lõikes 1 sätestatud tingimustele vastava eluruumi eest, kui eluruumi asukoha kohaliku omavalitsuse üksuses tuuleelektrijaama ei asu.
+(12) Kohaliku omavalitsuse üksus maksab elukohaga seotud tuuleenergiast elektrienergia tootmise tasu enda territooriumil paikneva tuulepargi kohta ka teise kohaliku omavalitsuse üksuse territooriumil asuva käesoleva paragrahvi lõikes 1 sätestatud tingimustele vastava eluruumi eest.

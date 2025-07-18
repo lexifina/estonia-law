@@ -18,6 +18,6 @@
 
 (9) Riigi eriplaneeringu menetlus koosneb ehitise asukoha eelvaliku tegemisest, mille eesmärk on ehitisele sobivaima asukoha leidmine, ja detailse lahenduse koostamise menetlusest.
 
-(10) Riigi eriplaneering on ehitusprojekti koostamise alus, välja arvatud juhul, kui riigi eriplaneering on kehtestatud asukoha eelvaliku otsuse alusel.
+(10) Riigi eriplaneering on ehitusprojekti koostamise alus, välja arvatud juhul, kui riigi eriplaneering on kehtestatud asukoha eelvaliku alusel.
 
 (11) Riigi eriplaneeringu koostamise vältel avalikustatakse riigi eriplaneering koos olulisemate lisade, eelkõige uuringute, kooskõlastuste, arvamuste ja muu ajakohase teabega eriplaneeringu koostamise korraldaja veebilehel.

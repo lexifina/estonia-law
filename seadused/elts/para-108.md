@@ -10,6 +10,8 @@
 
 (3) Käesolevas paragrahvis nimetatud tootmise alustamise ajana käsitatakse päeva, millal nõuetekohane tootmisseade esimest korda annab elektrienergiat võrku või otseliini.
 
+(3¹) Käesoleva seaduse § 59⁴ lõike 5² punktides 3 ja 4 nimetatud tootmisseadme puhul käsitatakse tootmise alustamise ajana päeva, millal tootja esitab vähempakkumise läbiviijale võrgulepingu ja avalduse tootmisseadmega tootmise alustamise kohta.
+
 (4) Kui tootja on tootmisseadmega toodetud elektrienergia eest saanud käesoleva seaduse § 59 alusel 12 aastat toetust ja see tootmisseade asendatakse teise tootmisseadmega, ei maksta toetust teise tootmisseadmega toodetud elektrienergia eest.
 
 (5) Kui tootja on hiljemalt 2018. aasta 31. detsembril saanud käesoleva seaduse § 59 alusel toetust tootmisseadmega toodetud elektrienergia eest, makstakse selle tootmisseadme asemele paigaldatud tootmisseadmega toodetud elektrienergia eest § 59 alusel toetust, kuni asendatud tootmisseadmega tootmise alustamisest möödub 12 aastat. Võimsuse eest, mis ületab asendatava tootmisseadme võimsust, makstakse toetust üksnes käesoleva seaduse § 59⁴, 59⁵ või 59⁶ alusel vähempakkumise võitjaks osutumise korral.

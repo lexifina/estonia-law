@@ -18,7 +18,7 @@
 
 (4) Kui vähempakkumise läbiviija tuvastab vähempakkumise võitja tegevuses käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuetele mittevastavuse, võib vähempakkumise läbiviija:
 
-- 1) anda vähempakkumise võitjale tootmisega alustamiseks kuni kuuekuulise täiendava tähtaja, kui vähempakkumise võitja pakkumises olev tootmisseade on vähempakkumise teates nimetatud tähtajaks valminud, kuid elektrienergia tootmist ei ole tähtajaks selle tootmisseadmega alustatud;
+- 1) anda vähempakkumise võitjale tootmisega alustamiseks kuni kaheksateistkuulise täiendava tähtaja, kui vähempakkumise võitja pakkumises oleva tootmisseadmega ei ole võimalik alustada tootmist vähempakkumise teates nimetatud tähtajaks tootjast sõltumatul põhjusel, mis on ilmnenud pärast pakkumuse esitamist;
 
 - 2) peatada vähempakkumise võitjale toetuse maksmine kuni mittevastavuse kõrvaldamiseni;
 

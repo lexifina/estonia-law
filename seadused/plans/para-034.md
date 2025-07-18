@@ -1,5 +1,3 @@
 # § 34. Riigi eriplaneeringu asukoha eelvaliku lähteseisukohtade ja keskkonnamõju strateegilise hindamise programmi avaliku väljapaneku ja avaliku arutelu tulemuste arvestamine
 
-(1) Kui riigi eriplaneeringu asukoha eelvaliku lähteseisukohtade ja keskkonnamõju strateegilise hindamise programmi avalikul väljapanekul esitati asukoha eelvaliku lähteseisukohtade ja keskkonnamõju strateegilise hindamise programmi kohta kirjalikke arvamusi, avaldatakse informatsioon avaliku väljapaneku ja avaliku arutelu tulemuste kohta ühes üleriigilise levikuga ajalehes, planeeringuala kohaliku omavalitsuse üksuse valla- või linnalehes või linnaosadega linnade puhul linnaosalehes ja Ametlikes Teadaannetes 30 päeva jooksul avaliku arutelu toimumise päevast arvates. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või informatsiooni avaldamine ei ole valla- või linnalehe ilmumissageduse tõttu 30 päeva jooksul võimalik, avaldatakse informatsioon märgitud tähtajal planeeringuala maakonnalehes.
-
-(2) Avaliku väljapaneku ja avaliku arutelu tulemuste alusel tehakse riigi eriplaneeringu asukoha eelvaliku lähteseisukohtades ja keskkonnamõju strateegilise hindamise programmis vajalikud muudatused.
+[Kehtetu]

@@ -16,7 +16,7 @@
 
 - 6) kehtestatud planeeringu järgimine, ülevaatamine ja selle elluviimine osas, mis puudutab planeerimisalase tegevuse korraldajale õigusaktiga pandud ülesannete täitmist.
 
-(2¹) Planeeringu koostamise korraldaja võib ehitusprojekti koostamise aluseks oleva planeeringu tellimise ja käesoleva paragrahvi lõike 2 punktis 5 nimetatud mõjude hindamise kulude kandmiseks sõlmida lepingu planeeringu koostamisest huvitatud isikuga.
+(2¹) Planeeringu koostamise korraldaja võib ehitusprojekti aluseks oleva planeeringu, samuti riigi või kohaliku omavalitsuse eriplaneeringu tellimise ja käesoleva paragrahvi lõike 2 punktis 5 nimetatud mõjude hindamise kulude kandmiseks sõlmida lepingu planeeringu koostamisest huvitatud isikuga.
 
 (3) Valdkonna eest vastutav minister võib moodustada kuni kahekümnest liikmest koosneva nõukoja, mis nõustab planeerimisalase tegevuse korraldajaid ja töötab välja juhendeid tasakaalustatud ning ühiskonnaliikmete pikaajalisi vajadusi ja huve arvestava ruumilise arengu saavutamiseks.
 

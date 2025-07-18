@@ -1,6 +1,6 @@
 # § 116. Kohaliku omavalitsuse eriplaneeringu detailse lahenduse ja keskkonnamõju strateegilise hindamise aruande eelnõu esitamine kooskõlastamiseks ja arvamuse andmiseks
 
-(1) Kohaliku omavalitsuse eriplaneeringu detailse lahenduse ja keskkonnamõju strateegilise hindamise aruande eelnõu esitatakse kooskõlastamiseks käesoleva seaduse § 112 lõikes 1 nimetatud asutustele ning teavitatakse § 112 lõikes 2 nimetatud isikuid ja asutusi võimalusest esitada kohaliku omavalitsuse eriplaneeringu detailse lahenduse ja keskkonnamõju strateegilise hindamise aruande eelnõu kohta arvamust.
+(1) Pärast keskkonnamõju strateegilise hindamise aruande tulemuste lisamist kohaliku omavalitsuse eriplaneeringusse esitatakse kohaliku omavalitsuse eriplaneeringu detailse lahenduse ja keskkonnamõju strateegilise hindamise aruande eelnõu kooskõlastamiseks käesoleva seaduse § 112 lõikes 1 nimetatud asutustele ning teavitatakse § 112 lõikes 2 nimetatud isikuid ja asutusi võimalusest esitada selle eelnõu kohta arvamust.
 
 (2) Kui kooskõlastaja või arvamuse andja ei ole 30 päeva jooksul kohaliku omavalitsuse eriplaneeringu detailse lahenduse eelnõu ja keskkonnamõju strateegilise hindamise aruande eelnõu saamisest arvates kooskõlastamisest keeldunud või arvamust avaldanud ega ole taotlenud tähtaja pikendamist, loetakse kohaliku omavalitsuse eriplaneeringu detailne lahendus ja keskkonnamõju strateegilise hindamise aruande eelnõu kooskõlastaja poolt vaikimisi kooskõlastatuks või eeldatakse, et arvamuse andja ei soovi nende kohta arvamust avaldada, kui seadus ei sätesta teisiti.
 
