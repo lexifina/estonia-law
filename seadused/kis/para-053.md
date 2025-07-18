@@ -10,4 +10,4 @@
 
 (3) Jälgimisalal tagatakse kaitse ioniseeriva kiirguse eest asjakohase seire kaudu.
 
-(4) Kontrolli- ja jälgimisala määratlemise alused ning seal kehtivad kohustused kiirgustegevusloa omajale kehtestab valdkonna eest vastutav minister määrusega.
+(4) Kontrolli- ja jälgimisala määratlemise alused ning seal kehtivad kohustused kiirgustegevuse tegijale kehtestab valdkonna eest vastutav minister määrusega.

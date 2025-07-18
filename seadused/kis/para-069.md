@@ -1,3 +1,3 @@
-# § 69. Kiirgustegevusloa andja
+# § 69. Kiirgustegevusloa ja kiirgustegevuse registreeringu andja
 
-Kiirgustegevusloa annab Keskkonnaamet (edaspidi loa andja).
+Kiirgustegevusloa ja kiirgustegevuse registreeringu annab Keskkonnaamet (edaspidi loa andja või registreeringu andja).

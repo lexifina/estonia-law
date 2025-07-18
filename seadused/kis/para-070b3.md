@@ -1,10 +1,10 @@
 # § 70³. Tunnustamisest keeldumine ja tunnustuse kehtetuks tunnistamine
 
-(1) Keskkonnaamet keeldub kiirgustegevusluba tunnustamast, kui:
+(1) Keskkonnaamet keeldub lepinguriigi tegevusluba tunnustamast, kui:
 
-- 1) tunnustust taotletakse tegevuseks, milleks ei ole taotleja asukohariigis väljastatud kiirgustegevusluba;
+- 1) tunnustust taotletakse tegevuseks, milleks ei ole taotleja asukohariigis väljastatud lepinguriigi tegevusluba;
 
-- 2) tunnustust taotletakse selleks ajaks, kui taotleja asukohariigis väljastatud kiirgustegevusluba ei kehti;
+- 2) tunnustust taotletakse selleks ajaks, kui taotleja asukohariigis väljastatud lepinguriigi tegevusluba ei kehti;
 
 - 3) tunnustuse taotlejal puuduvad nõutava erialase ettevalmistusega kiirgustöötajad või ei ole tagatud nende isikudooside seire;
 

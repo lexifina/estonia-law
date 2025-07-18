@@ -1,6 +1,6 @@
-# § 121. Radioaktiivset ainet sisaldava kiirgusallika ja radioaktiivsete jäätmete üleandmine kiirgustegevusloata isikule
+# § 121. Radioaktiivset ainet sisaldava kiirgusallika ja radioaktiivsete jäätmete üleandmine kiirgustegevusloata või kiirgustegevuse registreeringuta isikule
 
-(1) Radioaktiivset ainet sisaldava kiirgusallika või radioaktiivsete jäätmete üleandmise eest kiirgustegevusloata isikule –
+(1) Radioaktiivset ainet sisaldava kiirgusallika või radioaktiivsete jäätmete üleandmise eest kiirgustegevusloata või kiirgustegevuse registreeringuta isikule –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

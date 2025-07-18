@@ -20,9 +20,9 @@
 
 - 4. jagu Radioaktiivsed jäägid, jäätmed ja heited
 
-4. peatükk Kiirgustegevusega seotud load
+4. peatükk Kiirgustegevusega seotud load ja registreeringud
 
-- 1. jagu Kiirgustegevusluba
+- 1. jagu Kiirgustegevusluba ja kiirgustegevuse registreering
 
 - 2. jagu Kiirgustegevusluba radioaktiivsete jäätmete sisse-, välja- ja läbiveoks
 

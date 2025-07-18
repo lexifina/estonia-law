@@ -6,4 +6,4 @@
 
 (2) Kiirgusohutuse riikliku auditi korraldab Kliimaministeerium vähemalt iga kümne aasta järel või viivitamata, kui tuumakäitises on tekkinud avariikiirituse olukord.
 
-(3) Temaatilisi vastastikhindamisi korraldab Kliimaministeerium vähemalt iga kuue aasta järel.
+(3) Temaatilisi vastastikhindamisi korraldab Kliimaministeerium Euroopa Komisjoni juhiste kohaselt.

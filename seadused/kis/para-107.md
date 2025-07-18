@@ -18,4 +18,4 @@
 
 (4) Sekkumises osalev radioaktiivsete jäätmete käitleja on juriidiline isik, kellel on kiirgustegevusluba radioaktiivsete jäätmete ladustuskoha haldamiseks ja radioaktiivse aine veoks ning võimekus radioaktiivselt saastatud alalt saaste eemaldamiseks.
 
-(5) Sekkumises osaleva radioaktiivsete jäätmete käitleja nimetab valdkonna eest vastutav minister käskkirjaga.
+(5) Sekkumises osaleva radioaktiivsete jäätmete käitleja nimetab valdkonna eest vastutav minister käskkirjaga või sõlmib sekkumises osalemise ülesande täitmiseks halduslepingu käesoleva seaduse § 61 lõikes 5 nimetatud tingimustel.

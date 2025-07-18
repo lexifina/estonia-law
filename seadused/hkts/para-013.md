@@ -82,7 +82,9 @@
 
 - 30) maapõueseaduse § 93 lõikes 6 nimetatud haldusleping;
 
-- 31) veeseaduse § 243 lõikes 4 nimetatud haldusleping.
+- 31) veeseaduse § 243 lõikes 4 nimetatud haldusleping;
+
+- 32) kiirgusseaduse § 61 lõikes 5 ja § 107 lõikes 5 nimetatud haldusleping.
 
 (2) Riigihanke korraldamiseks ettenähtud kord kehtib käesoleva paragrahvi lõike 1 alusel sõlmitava halduslepingu kohta, sõltumata halduslepingus ettenähtud haldusülesande täitmise tellimise maksumusest.
 
