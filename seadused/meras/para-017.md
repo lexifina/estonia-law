@@ -1,6 +1,8 @@
 # § 17. Tegevusloa taotluse läbivaatamine
 
-(1) Kui taotleja ei ole tegevusloa taotlemisel esitanud kõiki käesoleva seaduse §-s 15 nimetatud andmeid ja dokumente või need on ebaõiged, eksitavad või mittetäielikud või ei ole nõuetekohaselt vormistatud, on Finantsinspektsioonil õigus nõuda taotlejalt puuduste kõrvaldamist.
+(1) Kui taotleja ei ole tegevusloa taotlemisel esitanud kõiki käesoleva seaduse §-s 15 nimetatud andmeid ja dokumente või need on ebaõiged, eksitavad, oluliste puudustega või mittetäielikud või ei ole nõuetekohaselt vormistatud, on Finantsinspektsioonil õigus jätta taotlus läbi vaatamata või nõuda taotlejalt puuduste kõrvaldamist.
+
+(1¹) Kui tegevusloa taotluse menetlemise ajal tehakse muudatusi käesoleva seaduse §-s 15 nimetatud andmetes või dokumentides, esitab taotleja viivitamata Finantsinspektsioonile need andmed ja dokumendid uuendatud kujul. Kui muudatus on oluline, võib Finantsinspektsioon lugeda menetlustähtaja alguseks selle olulise muudatuse kättesaamise aja. Sel juhul peab Finantsinspektsioon teatama taotlejale uue menetlustähtaja.
 
 (2) Kui käesoleva seaduse §-s 15 nimetatud andmete ja dokumentide põhjal ei ole võimalik veenduda, kas tegevusloa taotlejal on makseteenuste või e-raha teenuste pakkumiseks piisavad võimalused ja kas ta vastab käesoleva seadusega või selle alusel antud õigusaktidega makseasutuse või e-raha asutuse suhtes kehtestatud nõuetele, või kui on vaja kontrollida muid taotlejaga seotud asjaolusid, võib Finantsinspektsioon nõuda lisaandmete ja -dokumentide esitamist.
 

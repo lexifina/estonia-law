@@ -4,7 +4,7 @@
 
 - 1) hoidma lahus makseteenuste osutamisega seoses talle usaldatud kliendi vara enda ja makseteenuste osutamisega mitteseotud tegevusaladega seotud varast;
 
-- 2) hoidma kliendi raha eraldi kontol krediidiasutuses või investeerima selle likviidsetesse ja madala riskitasemega instrumentidesse, kui makseasutus ei ole raha saamise päevale järgneva tööpäeva lõpuks makseteenuste osutamisega seoses olevaid rahalisi vahendeid makse saajale või teisele makseteenuse pakkujale edastanud.
+- 2) hoidma kliendi raha eraldi kontol krediidiasutuses või Eesti Pangas avatud kontol kooskõlas Eesti Panga kehtestatud reeglite ja tingimustega või investeerima selle turvalistesse, likviidsetesse ja madala riskitasemega instrumentidesse, kui makseasutus ei ole raha saamise päevale järgneva tööpäeva lõpuks makseteenuste osutamisega seoses olevaid rahalisi vahendeid makse saajale või teisele makseteenuse pakkujale edastanud.
 
 (2) Makseteenuste osutamisega seoses makseasutusele usaldatud kliendi vara, samuti selle arvel omandatud vara, kuulub makseteenusega seotud kliendile ning seda ei arvata makseasutuse pankrotivara hulka ja selle arvel ei rahuldata makseasutuse teiste võlausaldajate nõudeid.
 
