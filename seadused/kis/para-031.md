@@ -6,9 +6,9 @@
 
 - 1) kiirgustaseme mõõtmine ühes mõõtepunktis – 25–75 eurot;
 
-- 2) väikese ja mõõduka ohuga kiirgustegevuse kiirgusohutushinnangu koostamine ning kiirgusvarjestuse arvutamine – üks tund 10–30 eurot;
+- 2) kiirgustegevuse kiirgusohutushinnangu koostamine ning kiirgusvarjestuse arvutamine – üks tund 10–30 eurot;
 
-- 3) termoluminestsentsdosimeetri näidu mõõtmine – 13–39 eurot;
+- 3) termoluminestsentsdosimeetriga mõõtmine isikudoosi määramiseks – 13–39 eurot;
 
 - 4) aine radioaktiivsuse laboratoorne analüüs – 50–320 eurot;
 

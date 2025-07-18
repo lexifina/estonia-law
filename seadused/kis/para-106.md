@@ -4,6 +4,6 @@
 
 (1¹) Kaitsemeetmed on meetmed, välja arvatud parandusmeetmed, mida rakendatakse selliste dooside vältimiseks või vähendamiseks, mida vastasel juhul võidakse saada avariikiirituse või püsikiirituse olukorras.
 
-(1²) Parandusmeetmed on kiirgusallika kõrvaldamine või selle võimsuse vähendamine või kiiritusraja katkestamine või selle mõju vähendamine, et ära hoida või vähendada doose, mida muidu võidakse saada püsikiirituse olukorras.
+(1²) Parandusmeetmed on kiirgusallika kõrvaldamine või selle võimsuse vähendamine või kiiritusraja katkestamine või selle mõju vähendamine, et ära hoida või vähendada doose, mida vastasel korral võidakse saada avariikiirituse või püsikiirituse olukorras.
 
 (2) Kaitsemeetmeid rakendatakse, kui kahjustuse vähenemine on kaitsemeetmete rakendamisel tekkiva kahju ja kulutuste õigustamiseks piisav.

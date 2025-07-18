@@ -1,6 +1,6 @@
-# § 32. Kiirgustegevusloa omaja üldkohustused
+# § 32. Kiirgustegevuse tegija üldkohustused
 
-(1) Kiirgustegevusloa omaja on kohustatud:
+(1) Kiirgustegevuse tegija on kohustatud:
 
 - 1) järgima kiirgusohutuse põhimõtteid;
 
@@ -18,9 +18,9 @@
 
 - 8) tõendama pädeva asutuse nõudmisel radioaktiivse aine või radioaktiivset ainet sisaldava kiirgusseadme omamise seaduslikkust;
 
-- 9) tegema enne kiirgusallika üleandmist kindlaks, kas vastuvõtjal on asjakohane kiirgustegevusluba;
+- 9) tegema enne kiirgusallika üleandmist kindlaks, kas vastuvõtjal on asjakohane kiirgustegevusluba või kiirgustegevuse registreering;
 
-- 10) muutma kiirgusallika pärast kasutamise lõpetamist ohutuks vastavalt kiirgustegevusloa taotluses esitatud ohutustamise kavale;
+- 10) muutma kiirgusallika pärast kasutamise lõpetamist ohutuks vastavalt ohutustamise kavale;
 
 - 11) tagama radioaktiivsete jäätmete käitlemise viisil, mille prognoositav kahjulik mõju tulevastele põlvedele ei oleks suurem kui käesoleva seadusega või selle alusel kehtestatud õigusaktidega lubatud;
 

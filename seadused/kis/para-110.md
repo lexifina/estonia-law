@@ -1,5 +1,5 @@
-# § 110. Kiirgushädaolukorra mõjupiirkonnas viibinud isikute tervisekontroll
+# § 110. Avariikiirituse olukorra mõjupiirkonnas viibinud isikute tervisekontroll
 
-(1) Keskkonnaamet tagab vajaduse korral elanikukiirituse ja avarii- või avariikutsekiirituse isikudooside seire hindamise ja hindamise tulemuste esitamise tervisekontrolli teostavale arstile.
+(1) Keskkonnaamet tagab vajaduse korral avarii- või avariikutsekiirituse isikudooside hindamise, seire ja hindamise tulemuste esitamise tervisekontrolli tegevale arstile.
 
-(2) Tervisekontrolli kulud kaetakse Vabariigi Valitsuse reservfondist ning hiljem nõutakse sisse kiirgushädaolukorra põhjustajalt.
+(2) Tervisekontrolli kulud kaetakse riigieelarvest ja nõutakse hiljem sisse avariikiirituse olukorra põhjustajalt.

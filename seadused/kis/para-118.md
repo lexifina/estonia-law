@@ -1,6 +1,6 @@
-# § 118. Kiirgustegevusloa omaja kohustuste rikkumine
+# § 118. Kiirgustegevuse tegija kohustuste rikkumine
 
-(1) Käesolevas seaduses sätestatud kiirgustegevusloa omaja kohustuste rikkumise eest –
+(1) Käesolevas seaduses sätestatud kiirgustegevuse tegija kohustuste rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

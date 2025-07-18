@@ -1,8 +1,8 @@
 # § 52. Välistöötaja kiirgusohutuse tagamine
 
-(1) Kiirgustegevusloa omaja tagab välistöötajale kiirgustöötajaga võrdse kiirgusohutuse ning tema töö iseloomu ja töökoha tingimusi arvestava väljaõppe ja kiirgusohutusalase juhendamise.
+(1) Kiirgustegevuse tegija tagab välistöötajale kiirgustöötajaga võrdse kiirgusohutuse ning tema töö iseloomu ja töökoha tingimusi arvestava väljaõppe ja kiirgusohutusalase juhendamise.
 
-(1¹) Enne välistöötaja tööle lubamist kontrollib kiirgustegevusloa omaja doosikaardile kantud andmete põhjal, et välistöötaja:
+(1¹) Enne välistöötaja tööle lubamist kontrollib kiirgustegevuse tegija doosikaardile kantud andmete põhjal, et välistöötaja:
 
 - 1) sobib kiirgustööle tervisekontrolli andmete alusel;
 

@@ -1,6 +1,6 @@
 # § 35. Kiirgusohutuse kvaliteedijuhtimise süsteem
 
-(1) Kiirgustegevusloa omaja on kohustatud välja töötama ja rakendama kiirgusohutuse ning sellega seotud muu tegevuse kvaliteedijuhtimise süsteemi, mis tagab käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete ning kiirgustegevusloaga määratud tingimuste täitmise.
+(1) Kiirgustegevuse tegija on kohustatud välja töötama ja rakendama kiirgusohutuse ning sellega seotud muu tegevuse kvaliteedijuhtimise süsteemi, mis tagab käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete ning kiirgustegevusloa või kiirgustegevuse registreeringuga määratud tingimuste täitmise.
 
 (2) Kiirgusohutuse kvaliteedijuhtimise süsteem käsitleb:
 

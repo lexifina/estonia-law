@@ -1,3 +1,3 @@
-# § 24¹. Kiirgustegevusloa omaja vastutus
+# § 24¹. Kiirgustegevuse tegija vastutus
 
-Kiirgustegevusloa omaja vastutab kiirgusseaduses ja loa tingimustes sätestatud kohustuste täitmise eest, et tagada kiirgusohutus ning töötajate kaitse mis tahes loa omaja valduses oleva kiirgusallika või tegevusega seotud kiirgusolukorras.
+Kiirgustegevuse tegija vastutab käesolevas seaduses ja kiirgustegevusloa või kiirgustegevuse registreeringu tingimustes sätestatud kohustuste täitmise eest, et tagada kiirgusohutus ja töötajate kaitse kõigis olukordades, mis on seotud tema valduses oleva kiirgusallika või kiirgustegevusega.

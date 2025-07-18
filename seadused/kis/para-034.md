@@ -1,21 +1,39 @@
-# § 34. Kiirgustegevuse ohuastmed
+# § 34. Kiirgustegevuse ohuaste
 
-(1) Sõltuvalt radioaktiivse kiirgusallika kategooriast või kiirgustegevusega seotud ohu suurusest eristatakse:
+(1) Eristatakse järgmiste ohuastmetega kiirgustegevusi:
 
-- 1) väikese ohuga kiirgustegevust, mille käigus kiirgustöötaja saab või võib saada efektiivdoosi kuni üks millisiivertit aastas;
+- 1) väga väikese ohuga kiirgustegevus;
 
-- 2) mõõduka ohuga kiirgustegevust, mille käigus kiirgustöötaja saab või võib saada efektiivdoosi üks kuni kuus millisiivertit aastas;
+- 2) väikese ohuga kiirgustegevus;
 
-- 3) suure ohuga kiirgustegevust, mille käigus kiirgustöötaja saab või võib saada suurema efektiivdoosi kui kuus millisiivertit aastas.
+- 3) mõõduka ohuga kiirgustegevus;
 
-(2) Lisaks käesoleva paragrahvi lõike 1 punktis 3 sätestatule on kiirgustegevus suure ohuga, kui kiirgustegevusluba taotletakse:
+- 4) suure ohuga kiirgustegevus.
 
-- 1) kõrgaktiivse kiirgusallikaga seotud kiirgustegevuseks;
+(2) Kiirgustegevuse ohuaste määratakse, võttes arvesse järgmisi kiirgusallika ja kiirgustegevusega seotud riskitegureid:
 
-- 2) tuumakäitise käitamiseks;
+- 1) kiirgusohutuse ja füüsilise kaitse riskid;
 
-- 3) tuumkütusetsükli mis tahes rajatise ekspluateerimiseks, sulgemiseks ja dekomissioneerimiseks;
+- 2) taristu ja ressursid;
 
-- 4) radioaktiivsete jäätmete vahe- ja lõppladustamiseks.
+- 3) ohutuskultuur;
 
-(3) Radioaktiivsete kiirgusallikate kategooriad ja kiirgusallika füüsilise kaitse nõuded sõltuvalt kiirgusallika kategooriast kehtestab valdkonna eest vastutav minister määrusega.
+- 4) kiirgustöötajate ja elanike potentsiaalsed hinnatavad doosid normaalsetes töötingimustes ning avarii- ja püsikiirituse olukorras;
+
+- 5) muud olulised tegurid.
+
+(3) Kiirgustegevuse ohuastme määramise korra kehtestab valdkonna eest vastutav minister määrusega, võttes arvesse käesoleva paragrahvi lõikes 2 sätestatut.
+
+(4) Keskkonnaamet määrab kiirgustegevuse ohuastme kiirgustegevusloa ja kiirgustegevuse registreeringu andmise menetluses käesoleva paragrahvi lõike 3 alusel kehtestatud korra kohaselt.
+
+(5) Suure ohuga kiirgustegevuseks loetakse alati järgmised kiirgustegevused:
+
+- 1) kõrgaktiivse kiirgusallikaga seotud kiirgustegevus;
+
+- 2) tuumakäitise käitamine;
+
+- 3) tuumkütusetsükli mis tahes rajatise ekspluateerimine, sulgemine ja dekomissioneerimine;
+
+- 4) radioaktiivsete jäätmete vahe- ja lõppladustamine.
+
+(6) Radioaktiivsete kiirgusallikate kategooriad ja kiirgusallika füüsilise kaitse nõuded kiirgusallika kategooria järgi kehtestab valdkonna eest vastutav minister määrusega.

@@ -1,6 +1,6 @@
 # § 70¹. Lepinguriigi kiirgustegevusloa tunnustamine
 
-Kui ettevõtja on registreeritud teises Euroopa Majanduspiirkonna lepinguriigis ning talle on seal väljastatud kiirgustegevusluba, esitab ettevõtja Eestis teenuse osutamiseks Keskkonnaametile selle tegevusloa tunnustamiseks taotluse, milles esitatakse sõltuvalt kiirgustegevuse eripärast järgmised andmed ja dokumendid:
+Kui ettevõtja on registreeritud teises Euroopa Majanduspiirkonna lepinguriigis ning talle on seal väljastatud kiirgustegevusluba või muu dokument, mis tõendab õigust kiirgustegevust teha (edaspidi lepinguriigi tegevusluba), esitab ettevõtja Eestis teenuse osutamiseks Keskkonnaametile selle tegevusloa tunnustamiseks taotluse, milles esitatakse sõltuvalt kiirgustegevuse eripärast järgmised andmed ja dokumendid:
 
 - 1) taotleja nimi, registrikood ja kontaktandmed;
 

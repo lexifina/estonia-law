@@ -1,6 +1,6 @@
-# § 68. Kiirgustegevusluba
+# § 68. Kiirgustegevusluba ja kiirgustegevuse registreering
 
-(1) Kiirgustegevusluba on vaja:
+(1) Kiirgustegevusluba on vaja väikese, mõõduka ja suure ohuga kiirgustegevuse korral:
 
 - 1) tuumkütusetsükli mis tahes rajatise ekspluateerimiseks, sulgemiseks ja dekomissioneerimiseks;
 
@@ -10,18 +10,20 @@
 
 - 4) radioaktiivsete jäätmete käitlemiseks ja veoks;
 
-- 5) suurenenud looduskiiritusega seotud tegevuseks, mille korral looduslikest radionukliididest põhjustatud kiirgus on kiirgusohutuse seisukohalt oluline.
+- 5) suurenenud looduskiiritusega seotud tegevuseks, mille korral looduslikest radionukliididest põhjustatud kiirgus on kiirgusohutuse seisukohalt oluline;
 
-(2) Kiirgustegevusluba ei ole vaja tegevuseks, milles:
+- 6) kiirgusallika paigaldamiseks, remontimiseks ja hooldamiseks.
 
-- 1) kasutatavate radionukliidide aktiivsus või aktiivsuskontsentratsioon on väiksem kui väljaarvamistase;
+(2) Väga väikese ohuga kiirgustegevuse korral tuleb taotleda kiirgustegevuse registreering.
 
-- 2) kasutatakse elektrikiirgusseadet, mille töötamise ajal ei ületa doosikiirus seadme pinnast 0,1 meetri kaugusel ühte mikrosiivertit tunnis ja millel on kehtiv tüübikinnitus;
+(3) Väga väikese ohuga kiirgustegevuste loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
-- 3) kasutatakse kinnist kiirgusallikat sisaldavat seadet, mille töötamise ajal ei ületa doosikiirus seadme pinnast 0,1 meetri kaugusel ühte mikrosiivertit tunnis ning millel on kehtiv tüübikinnitus ja mille ohutustamise kava on kooskõlastatud Keskkonnaametiga.
+(4) Kiirgustegevusluba ega kiirgustegevuse registreeringut ei ole vaja:
 
-(3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud tüübikinnitus ei ole nõutav visuaalkuvamise katoodkiirte toru või muu kuni 30-kilovoldise potentsiaalide vahe juures töötava elektrikiirgusseadme kasutamisel.
+- 1) tegevuseks radioaktiivse kiirgusallikaga, kui kasutatavate radionukliidide aktiivsus või aktiivsuskontsentratsioon on väiksem kui väljaarvamistase või sellega võrdne;
 
-(4) Kiirgustegevuse alustamine või tegutsemine kiirgustegevusluba nõudval kiirgustööl ilma kiirgustegevusloata on keelatud.
+- 2) kuni 30-kilovoldise potentsiaalide vahe juures töötava elektrikiirgusseadme hoidmiseks, kasutamiseks, paigaldamiseks, remontimiseks ja hooldamiseks, kui seadme töötamise ajal ei ületa doosikiirus seadme pinnast 0,1 meetri kaugusel ühte mikrosiivertit tunnis.
 
-(5) Radionukliidide väljaarvamistasemete tuletamise alused ja väljaarvamistasemed, millega võrdse või millest väiksema väärtuse korral kiirgustegevusluba ei nõuta, kehtestab valdkonna eest vastutav minister määrusega.
+(4¹) Kiirgustegevuse alustamine või tegutsemine kiirgustegevusluba või kiirgustegevuse registreeringut nõudval kiirgustööl ilma kiirgustegevusloata või kiirgustegevuse registreeringuta on keelatud.
+
+(5) Radionukliidide väljaarvamistasemete tuletamise alused ja väljaarvamistasemed, millega võrdse või millest väiksema väärtuse korral kiirgustegevusluba või kiirgustegevuse registreeringut ei nõuta, kehtestab valdkonna eest vastutav minister määrusega.
