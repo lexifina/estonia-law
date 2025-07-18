@@ -31,3 +31,5 @@
 - 5) kokkuvõte;
 
 - 6) järeldus.
+
+(5) Käesolevas paragrahvis sätestatud auditeerimise nõudeid kohaldatakse ka Euroopa Parlamendi ja nõukogu määruses (EL) 2023/2405 käsitletud kestlike lennukikütuste kohta esitatavatele aruannetele.
