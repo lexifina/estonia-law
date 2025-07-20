@@ -12,7 +12,13 @@
 
 - 1) toetust taotlevas spordialaliidus, spordiklubis või spordikoolis treeniva lapse või noore nimi;
 
-- 2) toetust taotlevas spordialaliidus, spordiklubis või spordikoolis treeniva lapse või noore isikukood.
+- 2) toetust taotlevas spordialaliidus, spordiklubis või spordikoolis treeniva lapse või noore isikukood;
+
+- 3) toetust taotlevas spordialaliidus, spordiklubis või spordikoolis treeniva lapse või noore puude andmed;
+
+- 4) toetust taotlevas spordialaliidus, spordiklubis või spordikoolis treeniva lapse või noore nädala treeningkoormus tundides.
+
+(5¹) Tervisekassal on õigus saada toetuse andjalt spordialaliidus, spordiklubis või spordikoolis treeniva lapse või noore treeningkoormuse andmeid, et korraldada ja rahastada spordiga tegelevate laste ja noorte tervisekontrolle, tagades Tervisekassa eelarve efektiivse ja otstarbeka kasutamise.
 
 (6) Treeneri tööjõukulu toetuse taotluste menetlemisel on õigus kasutada käesoleva seaduse §-s 6¹ nimetatud spordi andmekogu andmeid ning kontrollida käesoleva paragrahvi lõikes 5 nimetatud isikuandmete õigsust rahvastikuregistri kaudu.
 

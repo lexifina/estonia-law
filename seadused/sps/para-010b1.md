@@ -2,7 +2,7 @@
 
 (1) Sportlasestipendium on sportlasele makstav tulevikku suunatud toetus, mida makstakse spordiga seotud teadmiste või oskuste omandamise ning võimete arendamise soodustamiseks. Sportlasestipendiumina ei käsitata väljamakset, millega tunnustatakse või tasustatakse mingit tegevust.
 
-(2) Sportlasestipendium määratakse avaliku konkursi korras, mille kohta on avaldatud teade üleriigilise levikuga päevalehes, kohalikus ajalehes, sportlasestipendiumi maksja veebilehel või valdkondlikku teavet sisaldaval veebilehel.
+(2) Sportlasestipendiumi makstakse spordi andmekogusse kantud rahvusliku olümpiakomitee või rahvusliku paralümpiakomitee või nende liikmeks oleva spordialaliidu, maakonna spordiliidu või spordiühenduse või nende liikmeks oleva spordiorganisatsiooni või spordikooli juhtorgani otsuse alusel. Otsusest teavitatakse sportlasestipendiumi maksja või valdkondlikku teavet sisaldaval veebilehel.
 
 (3) Sportlasestipendiumi piirmäär on 12-kordne töölepingu seaduse § 29 lõike 5 alusel kehtestatud kuu töötasu alammäär ühes kalendriaastas. Sportlasestipendiumi võib maksta ühekordselt või perioodiliste väljamaksetena.
 

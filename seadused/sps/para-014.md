@@ -8,7 +8,7 @@
 
 - 2) isikut tõendavate dokumentide seaduse § 2 lõikes 2 või §-s 4 sätestatud dokument;
 
-- 3) rahvusliku olümpiakomitee või paraolümpiakomitee teatis, millega tõendatakse vastavust käesoleva seaduse § 12 lõikes 1 sätestatud tingimustele;
+- 3) rahvusliku olümpiakomitee või paralümpiakomitee teatis, millega tõendatakse vastavust käesoleva seaduse § 12 lõikes 1 sätestatud tingimustele;
 
 - 4) käesoleva seaduse § 12 lõike 2 punktis 2 sätestatud juhul osalist või puuduvat töövõimet tõendav dokument.
 
