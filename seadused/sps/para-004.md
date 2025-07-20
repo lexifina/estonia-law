@@ -10,4 +10,6 @@ Spordiorganisatsioonid käesoleva seaduse mõistes on:
 
 - 4) spordiühendus – spordi spetsiifilises valdkonnas (harrastussport, tervisesport, koolisport, üliõpilassport, puudega inimeste sport, töökohasport, veteranisport jm) või piirkondlikul põhimõttel tegutsevate spordiklubide või füüsiliste isikute ühendus;
 
-- 5) rahvuslik olümpiakomitee – maakonna spordiliite, spordialaliite, spordiühendusi ja olümpiahartas sätestatud tingimustel füüsilisi isikuid ühendav organisatsioon, kes korraldab ühistegevust ja arendab ning kaitseb spordi- ja olümpialiikumist Eestis.
+- 5) rahvuslik olümpiakomitee – maakonna spordiliite, spordialaliite, spordiühendusi ja olümpiahartas sätestatud tingimustel füüsilisi isikuid ühendav organisatsioon, kes korraldab ühistegevust ja arendab ning kaitseb spordi- ja olümpialiikumist Eestis;
+
+- 6) rahvuslik paralümpiakomitee – Eesti puudega inimeste spordi- ja liikumisharrastusega tegelevaid spordiklubisid, spordiühendusi ja spordialaliite ühendav organisatsioon ning paralümpialiikumise ainuesindaja Eestis.

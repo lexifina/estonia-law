@@ -28,9 +28,13 @@
 
 - 4) käesoleva seaduse §-s 10¹ sätestatud sportlasestipendiumi saaja andmed, §-s 10⁵ sätestatud sportlasetoetuse saaja andmed ja toetuse maksmise eelduseks oleva, sportlasega sõlmitud lepingu andmed;
 
-- 5) sportlase nimi, isikukood ja tema sporditulemus.
+- 5) sportlase nimi, isikukood ja tema sporditulemus;
 
-(7) Spordi andmekogusse kantavate andmete, sealhulgas isikuandmete täpsem koosseis ja nende säilitamise tähtaeg, andmetele juurdepääsu ja andmete väljastamise kord ning muud andmekogu pidamiseks vajalikud tingimused sätestatakse andmekogu põhimääruses.
+- 6) spordiobjekti kohta lisatava foto autori ja litsentsiandja andmed.
+
+(6¹) Isikuandmeid säilitatakse 12 aastat alates nende arhiveerimisest, kui põhimääruses ei ole sätestatud lühemat tähtaega. Sporditulemusi säilitatakse tähtajatult. Säilitustähtaja möödumisel isikuandmed anonüümitakse.
+
+(7) Spordi andmekogusse kantavate andmete, sealhulgas isikuandmete täpsem koosseis ja nende säilitamise täpsem tähtaeg, andmetele juurdepääsu ja andmete väljastamise kord ning muud andmekogu pidamiseks vajalikud tingimused sätestatakse andmekogu põhimääruses.
 
 (8) Spordi andmekogu vastutav töötleja on Kultuuriministeerium.
 

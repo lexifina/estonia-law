@@ -12,6 +12,8 @@
 
 - 5) teeb koostööd kõigi organisatsioonide ja asjaomaste asutustega riigisisesel ja rahvusvahelisel tasandil, sealhulgas teiste riikide kontaktpunktidega.
 
+(1¹) Kontaktpunktil on spordivõistluste tulemustega manipuleerimise vastaste toimingute tegemiseks õigus töödelda isikuandmeid.
+
 (2) Kontaktpunkti ülesandeid täidab Kultuuriministeerium. Kultuuriminister võib kontaktpunkti ülesanded halduslepingu alusel anda eraõiguslikule juriidilisele isikule. Halduslepingu sõlmimisel teostab halduslepingu täitmise üle järelevalvet Kultuuriministeerium.
 
 (3) Kui käesoleva paragrahvi lõikes 2 nimetatud haldusleping lõpetatakse ühepoolselt või esineb muu põhjus, mis takistab haldusülesande täitjal jätkata haldusülesande täitmist, korraldab haldusülesande edasise täitmise Kultuuriministeerium.
