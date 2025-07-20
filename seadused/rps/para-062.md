@@ -42,11 +42,11 @@
 
 (18) Käesoleva seaduse § 24 lõiget 2 kohaldatakse sellise äriühingust suurettevõtja ja sellise suure konsolideerimisgrupi, kes on audiitortegevuse seaduse §-s 13 nimetatud avaliku huvi üksus ja kelle keskmine töötajate arv majandusaasta jooksul on suurem kui 500, aruandeperioodidele, mis algavad 2024. aasta 1. jaanuaril või hiljem.
 
-(19) Käesoleva seaduse § 24 lõiget 2 kohaldatakse äriühingust suurettevõtja ja suure konsolideerimisgrupi aruandeperioodidele, mis algavad 2025. aasta 1. jaanuaril või hiljem.
+(19) Käesoleva seaduse § 24 lõiget 2 kohaldatakse äriühingust suurettevõtja ja suure konsolideerimisgrupi aruandeperioodidele, mis algavad 2027. aasta 1. jaanuaril või hiljem.
 
-(20) Käesoleva seaduse § 24 lõiget 2 kohaldatakse sellise VKE, kes on audiitortegevuse seaduse § 13 lõike 1 punktis 1 nimetatud avaliku huvi üksus, aruandeperioodidele, mis algavad 2026. aasta 1. jaanuaril või hiljem. Käesoleva seaduse § 24 lõiget 2 ei kohaldata käesolevas lõikes nimetatud VKE enne 2028. aasta 1. jaanuari algavatele aruandeperioodidele juhul, kui ta esitab tegevusaruandes kestlikkusaruande esitamata jätmise põhjenduse.
+(20) Käesoleva seaduse § 24 lõiget 2 kohaldatakse sellise VKE, kes on audiitortegevuse seaduse § 13 lõike 1 punktis 1 nimetatud avaliku huvi üksus, aruandeperioodidele, mis algavad 2028. aasta 1. jaanuaril või hiljem.
 
-(21) Käesoleva seaduse §-des 24 ja 31 nimetatud kestlikkusaruande koostamise kohustust kohaldatakse järgmiste äriühingute aruandeperioodidele, mis algavad 2026. aasta 1. jaanuaril või hiljem:
+(21) Käesoleva seaduse §-des 24 ja 31 nimetatud kestlikkusaruande koostamise kohustust kohaldatakse järgmiste äriühingute aruandeperioodidele, mis algavad 2028. aasta 1. jaanuaril või hiljem:
 
 - 1) kaptiivkindlustusandja ja kaptiivedasikindlustusandja kindlustustegevuse seaduse § 8 tähenduses, kes on suurettevõtja või audiitortegevuse seaduse § 13 lõike 1 punktis 1 nimetatud avaliku huvi üksusest VKE;
 
