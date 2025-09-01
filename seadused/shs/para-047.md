@@ -1,16 +1,12 @@
 # § 47. Õigustatud isikud
 
-(1) Õigus taotleda tasu maksmise kohustuse ülevõtmist on:
+(1) Õigus taotleda tasu maksmise kohustuse ülevõtmist on isikul, kellel on tuvastatud abivahendi vajadus ja kes vajab abivahendit selleks, et kompenseerida terviseseisundist tingitud funktsioonihäiret ja vähendada selle mõju iseseisvale toimetulekule.
 
-- 1) alaealisel isikul;
+(1¹) Tingimused, millisest terviseseisundist tingitud funktsioonihäire korral on abivahend vajalik, kehtestab valdkonna eest vastutav minister määrusega.
 
-- 2) alates 18. eluaastast tööealisel isikul, kellel on puue puuetega inimeste sotsiaaltoetuste seaduse § 2 tähenduses või kellel on tuvastatud osaline või puuduv töövõime töövõimetoetuse seaduse alusel;
+(2) [Kehtetu]
 
-- 3) riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud isikul.
-
-(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud isikutele on õigus taotleda tasu maksmise kohustuse ülevõtmist isikul, kes peab igapäevaelus toimetulekuks kasutama abivahendit, mis on vajalik enne puude raskusastme tuvastamist või töövõime hindamist.
-
-(2¹) Käesoleva paragrahvi lõikes 2 nimetatud tingimustele vastavate abivahendite loetelu kehtestab valdkonna eest vastutav minister määrusega.
+(2¹) [Kehtetu]
 
 (3) Tasu maksmise kohustuse ülevõtmise taotlemise õigust, välja arvatud individuaalse abivahendi korral, ei ole vangistuses või eelvangistuses viibival isikul.
 
@@ -26,15 +22,17 @@
 
 - 3) on vajalik hooldusteenusel viibivale isikule hügieenitoimingute tegemise tagamiseks, välja arvatud ühekordseks kasutamiseks mõeldud abivahend;
 
-- 4) on ette nähtud rahvatervise seaduse alusel kehtestatud määruses ohutu ja tervist toetava teenuse osutamiseks ning abivahend, mis asendab teenuse osutamiseks ettenähtud toodet või vahendit ja vastab paremini hooldusteenusel viibiva isiku vajadustele;
+- 4) on ette nähtud rahvatervishoiu seaduse § 21 alusel ohutu ja tervist toetava teenuse osutamiseks, ning abivahend, mis asendab teenuse osutamiseks ettenähtud toodet või vahendit ja vastab paremini hooldusteenust saava isiku vajadustele;
 
 - 5) on hoone või mööbli külge kinnitatav ja hõlbustab hoones liikumist.
 
 (3⁴) Käesoleva paragrahvi lõikes 3³ nimetatud tingimustele vastavate abivahendite loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
+(3⁵) Abivahendi tõend on dokument, millega tõendatakse abivahendi kasutamise vajadust ja mille alusel võtab riik abivahendi eest tasu maksmise kohustuse üle.
+
 (4) [Kehtetu]
 
-(5) Valdkonna eest vastutav minister kehtestab määrusega abivahendi kasutamise vajaduse tuvastaja sõltuvalt abivahendi keerukusest.
+(5) Abivahendi kasutamise vajaduse tuvastaja sõltuvalt abivahendi keerukusest ja abivahendi tõendi andmekoosseisu kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) [Kehtetu]
 
