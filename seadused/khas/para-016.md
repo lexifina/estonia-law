@@ -26,11 +26,13 @@
 
 - 1¹) on õppima asudes juba immatrikuleeritud kõrgharidustaseme tasuta õppesse;
 
+- 1²) on õppima asudes juba vastu võetud tasuta koolituskohale keskhariduse järgses kutseõppe tasemeõppes;
+
 - 2) ei õpi eestikeelse õppekava alusel;
 
 - 3) on juba tasuta õppinud kõrgharidustaseme esimesel või teisel astmel vähemalt 365 kalendripäeva ning kelle samalt kõrgharidustaseme astmelt eksmatrikuleerimisest on möödas lühem aeg kui kümme aastat;
 
-- 3¹) on integreeritud bakalaureuse- ja magistriõppesse õppima asumisel juba tasuta õppinud integreeritud bakalaureuse- ja magistriõppes või kõrgharidustaseme esimesel astmel vähemalt 365 kalendripäeva ning õppest eksmatrikuleerimisest on möödas lühem aeg kui kümme aastat;
+- 3¹) on integreeritud bakalaureuse- ja magistriõppesse õppima asumisel juba tasuta õppinud integreeritud bakalaureuse- ja magistriõppes või kõrgharidustaseme teisel astmel vähemalt 365 kalendripäeva ning õppest eksmatrikuleerimisest on möödas lühem aeg kui kümme aastat;
 
 - 3²) on varem kahel korral samal kõrgharidusastmel tasuta õppesse immatrikuleeritud ja viimasest õppest eksmatrikuleerimisest on möödas lühem aeg kui kümme aastat;
 

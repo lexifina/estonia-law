@@ -12,7 +12,7 @@
 
 (4) Riigieksamite vormid ja aja kehtestab valdkonna eest vastutav minister hiljemalt gümnaasiumi lõpueksamitele eelneva õppeaasta 25. maiks.
 
-(5) Gümnaasiumi lõpetamiseks tuleb sooritada riigieksamid eesti keeles või gümnaasiumi riiklikus õppekavas sätestatud juhtudel eesti keeles teise keelena, matemaatikas ja võõrkeeles. Riigieksam on sooritatud, kui saavutatud on vähemalt üks protsent maksimaalsest tulemusest. Riigieksam on sooritatud rahuldavalt, kui saavutatud on vähemalt 20 protsenti maksimaalsest tulemusest.
+(5) Gümnaasiumi lõpetamiseks tuleb sooritada riigieksamid eesti keeles või gümnaasiumi riiklikus õppekavas sätestatud juhtudel eesti keeles teise keelena, matemaatikas ja võõrkeeles. Riigieksam on sooritatud, kui saavutatud on vähemalt üks protsent maksimaalsest tulemusest.
 
 (6) Gümnaasiumi lõpetamiseks tuleb rahuldavalt sooritada:
 

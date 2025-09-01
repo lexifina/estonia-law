@@ -1,10 +1,12 @@
 # § 27. Õpilase kooli vastuvõtmine
 
-(1) Põhikool on kohustatud võtma õpilaseks vastu kõik selleks soovi avaldavad koolikohustuslikud isikud, kellele see kool on elukohajärgne kool. Vanema jaoks on koolikohustuslikule isikule kooli valik vaba, kui soovitud koolis on vabu õppekohti.
+(1) Põhikool on kohustatud võtma õpilaseks vastu kõik selleks soovi avaldavad õppimiskohustuslikud isikud, kellele see kool on elukohajärgne kool. Seadusliku esindaja jaoks on õppimiskohustuslikule isikule kooli valik vaba, kui soovitud koolis on vabu õppekohti.
 
 (2) [Kehtetu]
 
 (3) Gümnaasiumi vastuvõtmise eeldus on põhiharidus või sellele vastav välisriigis omandatud haridus. Kõigil on võrdne õigus konkureerida gümnaasiumi astumiseks. Gümnaasiumi vastuvõtmisel võib hinnata isiku teadmisi ja oskusi, kuid vastuvõtutingimused peavad põhinema objektiivsetel ja eelnevalt avalikustatud kriteeriumidel.
+
+(3¹) Põhiharidusega õppimiskohustusliku lapse vastuvõtu korraldab kool hariduse infosüsteemi elektroonilises keskkonnas. Vastuvõtt, sealhulgas jätkuvastuvõtt, peab olema lõpetatud hiljemalt 31. augustiks. Pärast vastuvõttu vabaks jäänud koolituskohad avalikustab kool oma veebilehel.
 
 (4) Õpilase kooli vastuvõtmise üldised tingimused ja korra kehtestab valdkonna eest vastutav minister.
 

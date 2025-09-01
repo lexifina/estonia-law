@@ -22,4 +22,4 @@
 
 - 4) vanemal, kes kasvatab seitsme- kuni kümneaastast last, – lapse koolivaheajal;
 
-- 5) koolikohustuslikul alaealisel – koolivaheajal.
+- 5) õppimiskohustuslikul alaealisel – koolivaheajal.

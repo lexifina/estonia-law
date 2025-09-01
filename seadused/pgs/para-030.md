@@ -16,6 +16,8 @@
 
 - 3) käesoleva paragrahvi lõike 4 alusel kehtestatud õppeainete hulgast õpilase valitud aines.
 
+(3¹) Käesoleva paragrahvi lõike 3 punktis 3 viidatud ühtse põhikooli lõpueksami võib õpilane sooritada erialase lõpueksami või kutseeksamina. Põhikooli lõpetamiseks õpilase valitud saksa või prantsuse keele põhikooli lõpueksami võib käesoleva paragrahvi lõike 2 alusel valdkonna eest vastutava ministri kehtestatud tingimustel ja korras asendada rahvusvaheliselt tunnustatud eksamiga samas aines.
+
 (4) Ühtsete põhikooli lõpueksamite õppeained, vormid ja ajad kehtestab valdkonna eest vastutav minister hiljemalt põhikooli lõpueksamitele eelneva õppeaasta 25. maiks.
 
 (5) Põhikooli lõpetamise tingimused täitnud õpilasele või eksternile väljastab kool õppenõukogu otsusel põhikooli lõputunnistuse. Põhikooli lõputunnistuste andmed kantakse hariduse infosüsteemi haridust tõendavate dokumentide alamregistrisse.

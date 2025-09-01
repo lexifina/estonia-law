@@ -8,4 +8,6 @@
 
 - 1) on õppima asudes juba immatrikuleeritud kõrgharidustaseme tasuta õppesse;
 
-- 2) on juba tasuta õppinud doktoriõppes vähemalt 365 kalendripäeva ja õppest eksmatrikuleerimisest on möödas lühem aeg kui kümme aastat.
+- 2) on juba tasuta õppinud doktoriõppes vähemalt 365 kalendripäeva ja õppest eksmatrikuleerimisest on möödas lühem aeg kui kümme aastat;
+
+- 3) on õppima asudes juba vastu võetud tasuta koolituskohale keskhariduse järgses kutseõppe tasemeõppes.

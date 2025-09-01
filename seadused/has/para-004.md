@@ -1,6 +1,6 @@
 # § 4. Haridussüsteemi korralduse põhimõtted
 
-(1) Riik ja kohalik omavalitsus tagavad Eestis igaühe võimalused koolikohustuse täitmiseks ja pidevõppeks õigusaktides ettenähtud tingimustel ja korras.
+(1) Riik ja kohalik omavalitsus tagavad Eestis igaühe võimalused õppimiskohustuse täitmiseks ja pidevõppeks õigusaktides ettenähtud tingimustel ja korras.
 
 (2) Eesti territooriumil tagavad riik ja kohalik omavalitsus võimaluse omandada avalikes haridusasutustes ja ülikoolides eestikeelne haridus kõigil haridustasemetel.
 

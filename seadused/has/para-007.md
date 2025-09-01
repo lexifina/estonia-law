@@ -18,7 +18,9 @@
 
 - 7) [Kehtetu]
 
-- 8) peavad koolikohustuslike laste arvestust ja tagavad koolikohustuse täitmise kontrolli, annavad lastele koolikohustuse täitmiseks ainelist ja muud abi, korraldavad sõidu haridusasutusse ja tagasi, tagavad meditsiiniabi ning toitlustamise õppetöö ajal;
+- 8) peavad õppimiskohustuslike laste arvestust ja tagavad õppimiskohustuse täitmise kontrolli, annavad lastele õppimiskohustuse täitmiseks ainelist ja muud abi, tagavad meditsiiniabi ja toitlustamise õppetöö ajal;
+
+- 8¹) korraldavad põhiharidust omandava lapse sõidu haridusasutusse ja tagasi ning hüvitavad põhiharidust, keskharidust, kutseharidust omandavale või lisaõpet läbivale isikule sõidukulu ühistranspordiseaduses sätestatud alustel;
 
 - 9) korraldavad haridusasutuste metoodilist teenindamist, annavad haridusasutuste juhtidele ja õpetajatele nõu koolikorralduslikes küsimustes;
 

@@ -6,4 +6,6 @@
 
 (3) Andmed kooli õppekava kohta kantakse hariduse infosüsteemi õppekavade ja koolituslubade alamregistrisse.
 
-(4) Õpilase või piiratud teovõimega õpilase puhul vanema ja direktori või direktori volitatud õpetaja kokkuleppel võib kool arvestada kooli õppekava välist õppimist või tegevust, sealhulgas õpinguid mõnes teises üldhariduskoolis koolis õpetatava osana, tingimusel et see võimaldab õpilasel saavutada kooli või individuaalse õppekavaga määratletud õpitulemusi.
+(4) Kool arvestab õpilase taotluse alusel või piiratud teovõimega õpilase puhul tema seadusliku esindaja taotluse alusel õpilase õppimist mitteformaalõppes või mõnes teises haridusasutuses õpetatava osana tingimusel, et see võimaldab õpilasel saavutada kooli või individuaalse õppekavaga ettenähtud õpitulemusi.
+
+(5) Õpilase mitteformaalõppes või mõnes teises haridusasutuses läbitud õpingute arvestamise aluseid kirjeldatakse vastavalt riiklikes õppekavades sätestatule kooli õppekava üldosas.

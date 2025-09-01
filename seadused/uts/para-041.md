@@ -6,7 +6,7 @@
 
 - 1) vedu korraldab omavalitsusüksus oma elanike veoks sotsiaaltranspordina tervishoiuteenuse, apteegiteenuse või muu samalaadse teenuse kättesaadavamaks muutmiseks;
 
-- 2) omavalitsusüksus kompenseerib füüsilisele isikule kuni üheksa istekohaga sõiduautoga piirkonna õpilastele koolikohustuse täitmiseks vajaliku transporditeenuse osutamisega seotud kulusid.
+- 2) omavalitsusüksus kompenseerib füüsilisele isikule kuni üheksa istekohaga sõiduautoga piirkonna õpilastele õpinguteks vajaliku transporditeenuse osutamisega seotud kulusid.
 
 (3) Liinivedu ja tasu eest korraldatav sõitjatevedu, mis oma laadilt on võrreldav liiniveoga, on käesoleva seaduse §-s 40 nimetatud dokumendita keelatud.
 

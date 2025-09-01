@@ -14,7 +14,7 @@
 
 - 4. jagu Õpilasele vajaliku toe väljaselgitamine ja rakendamine
 
-4. peatükk ÕPILASED JA VANEMAD
+4. peatükk ÕPILASED JA SEADUSLIKUD ESINDAJAD
 
 5. peatükk KOOLI PIDAMINE
 
