@@ -1,3 +1,3 @@
 # § 44. Arhiiviteatise eest riigilõivu tasumisest vabastamine
 
-Kohus, maksuhaldur, prokuratuur, uurimisasutus, notar, kohtutäitur, pankrotihaldur ja perekonnaseisuasutus on vabastatud riigilõivu tasumisest arhiiviteatise väljastamise eest.
+Riigi- ja kohaliku omavalitsuse asutus, kohtuasutus, notar, kohtutäitur ja pankrotihaldur on vabastatud riigilõivu tasumisest arhiiviteatise väljastamise eest.

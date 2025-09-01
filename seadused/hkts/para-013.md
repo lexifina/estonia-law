@@ -10,6 +10,8 @@
 
 - 1²) kohaliku omavalitsuse korralduse seaduse § 6¹ lõikes 3¹ nimetatud haldusleping;
 
+- 1³) alusharidusseaduse § 5 lõigetes 1 ja 5 nimetatud haldusleping;
+
 - 2) [Kehtetu]
 
 - 2¹) [Kehtetu]

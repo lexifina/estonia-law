@@ -1,6 +1,6 @@
 # § 63. Munitsipaalkooli koolitusluba
 
-(1) Koolitusluba annab vallale või linnale õiguse koolitusloal märgitud haridustasemetel või põhikooli kooliastmetel koolitustegevuse korraldamiseks vastavas koolis. Koolitusloa andmise otsustab valdkonna eest vastutav minister.
+(1) Koolitusluba annab vallale või linnale õiguse koolitusloal märgitud haridustasemetel või põhikooli kooliastmetel koolitustegevuse korraldamiseks vastavas koolis. Käesoleva seaduse § 2 lõike 3 punktis 2 nimetatud tegutsemisvormi puhul kohaldatakse alusharidusseaduses sätestatud erisusi munitsipaallasteaia pidamiseks. Koolitusloa andmise otsustab valdkonna eest vastutav minister.
 
 (2) Koolitusloa saamise taotluse esitab kooli pidaja valdkonna eest vastutavale ministrile vähemalt viis kuud enne õppeaasta algust.
 

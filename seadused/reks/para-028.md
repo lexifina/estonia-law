@@ -52,7 +52,7 @@
 
 (7) Alkoholi reklaam on keelatud:
 
-- 1) koolieelse lasteasutuse, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, noortekeskuse, noorteühingu, noorte püsilaagri ja noorte projektlaagri kasutuses olevas ehitises, välja arvatud õppe- ja kasvatustöövälisel ajal, millal seal toimub üritus täisealistele;
+- 1) lastehoiu, lasteaia, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, noortekeskuse, noorteühingu, noorte püsilaagri ja noorte projektlaagri kasutuses olevas ehitises, välja arvatud õppe- ja kasvatustöövälisel ajal, millal seal toimub üritus täisealistele;
 
 - 2) sportimiseks ettenähtud ehitises, välja arvatud alkohoolse joogi müügikohas;
 

@@ -14,7 +14,7 @@
 
 - 5) muudetakse käesoleva seaduse §-ga 2 sätestatud põhikooli või gümnaasiumi tegutsemise vormi.
 
-(3) Kooli ümberkorraldamise ja tegevuse lõpetamise otsusest tuleb Haridus- ja Teadusministeeriumi, kooli, vanemaid, õpilasi ja õpilaste elukohajärgseid valla- või linnavalitsusi teavitada kirjalikku taasesitamist võimaldavas vormis vähemalt viis kuud enne uue õppeaasta algust.
+(3) Kooli ümberkorraldamise ja tegevuse lõpetamise otsusest tuleb Haridus- ja Teadusministeeriumi, kooli, seaduslikke esindajaid, õpilasi ja õpilaste elukohajärgseid valla- või linnavalitsusi teavitada kirjalikku taasesitamist võimaldavas vormis vähemalt viis kuud enne uue õppeaasta algust.
 
 (4) Kui kooli pidaja on teinud otsuse kool ümber korraldada ning muuta põhikooli või gümnaasiumi tegutsemise vormi selliselt, et koolitustegevus mõnel haridustasemel või põhikooli kooliastmel lõpetatakse, võib ümberkorraldamise otsusega sätestada, et koolitustegevuse lõpetamine vastaval haridustasemel või põhikooli kooliastmel toimub järkjärguliselt ning osades klassides ei toimu õppetööd juba enne kooli lõplikku ümberkorraldamist.
 
@@ -24,6 +24,6 @@
 
 (7) Käesoleva paragrahvi lõike 2 punktis 5 sätestatud juhul taotletakse koolitusluba, kui ümberkorralduse tulemusel hakatakse koolis õpetama põhikooli kooliastmel või haridustasemel, milleks koolil kehtiv koolitusluba puudub. Kui ümberkorraldamise tulemusel lõpetatakse õpetamine mõnel põhikooli kooliastmel või haridustasemel, teeb valdkonna eest vastutav minister koolile väljastatud koolitusloas sellekohased muudatused või väljastab uue koolitusloa.
 
-(8) Lasteasutuse või huvikooli liitmisel üldhariduskooliga kohaldatakse käesolevas seaduses sätestatut. Ühe asutusena tegutseva üldhariduskooli ja lasteasutuse ning ühe asutusena tegutseva üldhariduskooli ja huvikooli ümberkorraldamisel ja tegevuse lõpetamisel kohaldatakse käesolevas seaduses sätestatut.
+(8) Lasteaia või huvikooli liitmisel üldhariduskooliga kohaldatakse käesolevas seaduses sätestatut. Ühe asutusena tegutseva üldhariduskooli ja lasteaia ning ühe asutusena tegutseva üldhariduskooli ja huvikooli ümberkorraldamisel ja tegevuse lõpetamisel kohaldatakse käesolevas seaduses sätestatut.
 
 (9) Kooli pidaja tagab tegevuse lõpetanud kooli õpilastele võimaluse jätkata õpinguid muus koolis.

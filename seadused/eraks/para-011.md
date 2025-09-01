@@ -26,9 +26,9 @@
 
 (4) Erakooli õppekava peab vastama:
 
-- 1) koolieelsel lasteasutusel – koolieelse lasteasutuse riiklikule õppekavale;
+- 1) [Kehtetu]
 
-- 2) ühe asutusena tegutseva lasteaia ja põhikooli puhul – lasteaia osas koolieelse lasteasutuse riiklikule õppekavale ning põhikooli osas põhikooli- ja gümnaasiumiseaduse alusel kehtestatud vastava riikliku õppekavaga kehtestatud kooliastmete pädevustele ja ainete õpitulemustele;
+- 2) ühe asutusena tegutseva lasteaia ja üldhariduskooli puhul – lasteaia osas alushariduse riiklikule õppekavale ning üldhariduskooli osas põhikooli- ja gümnaasiumiseaduse alusel kehtestatud vastava riikliku õppekavaga kehtestatud kooliastmete pädevustele ja ainete õpitulemustele;
 
 - 3) põhikoolil ja gümnaasiumil – põhikooli- ja gümnaasiumiseaduse alusel kehtestatud vastava riikliku õppekavaga kehtestatud haridustaseme pädevusele ja ainete õpitulemustele;
 

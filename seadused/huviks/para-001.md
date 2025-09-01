@@ -6,7 +6,7 @@
 
 (2¹) Huvikoolis võib korraldada noorsootööd noorsootöö seaduse tähenduses. Käesolevat seadust kohaldatakse huvikoolis korraldatavale noorsootööle niivõrd, kuivõrd noorsootöö seadus ei sätesta teisiti
 
-(3) Käesolevat seadust ei kohaldata koolieelse lasteasutuse riikliku õppekava alusel läbiviidavale õppe- ja kasvatustegevusele, millele laienevad koolieelse lasteasutuse seaduse sätted.
+(3) Käesolevat seadust ei kohaldata alushariduse riikliku õppekava alusel läbiviidavale õppe- ja kasvatustegevusele, millele laienevad alusharidusseaduse sätted.
 
 (4) [Kehtetu]
 

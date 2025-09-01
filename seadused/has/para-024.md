@@ -1,5 +1,7 @@
-# § 24. Koolieelsed lasteasutused
+# § 24. Lasteaiad
 
-(1) Alusharidus omandatakse põhiliselt kodus ning selle eest vastutavad vanemad või neid asendavad isikud. Perekondlikku kasvatust toetavad ja täiendavad koolieelsed lasteasutused.
+(1) Alushariduse omandab õppimiskohustuslikust east noorem laps lasteaias või kodus.
 
-(2) Koolieelsete lasteasutuste õigusliku seisundi kehtestavad koolieelse lasteasutuse seadus ja nende põhikirjad.
+(2) Vanemal ja lasteaial või lasteaia pidajal on lapse alushariduse omandamise toetamisel ühine vastutus.
+
+(3) Lasteaia õigusliku seisundi kehtestab alusharidusseadus.

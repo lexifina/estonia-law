@@ -22,7 +22,7 @@
 
 - 7) otseselt õhutada last iseseisvalt tehinguid tegema.
 
-(5) Reklaam on keelatud koolieelse lasteasutuse, põhikooli, gümnaasiumi ja kutseõppeasutuse kasutuses olevates ruumides.
+(5) Reklaam on keelatud lastehoiu, lasteaia, põhikooli, gümnaasiumi ja kutseõppeasutuse kasutuses olevates ruumides.
 
 (6) Käesoleva paragrahvi lõikes 5 sätestatut ei kohaldata reklaamile:
 

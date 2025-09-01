@@ -2,7 +2,7 @@
 
 (1) Erakooli pidajal on erakooli kohta eraldi eelarve ning see on lahus tema teiste asutuste ja ettevõtete raamatupidamisest.
 
-(1¹) Koolieelses lasteasutuses koolieelse lasteasutuse riikliku õppekava alusel töötavate õpetajate palgad ja õppevahendite soetamise kulud võib katta valla- või linnaeelarve vahenditest koolieelse lasteasutuse seaduses sätestatud alustel.
+(1¹) [Kehtetu]
 
 (2) Lähtudes põhikooli- ja gümnaasiumiseaduse §-des 42 ja 82 munitsipaalkoolile sätestatud alustest ja tingimustest, nähakse põhikoolile ja gümnaasiumile igal aastal riigieelarves ette sihtotstarbelised toetused erakooli õpetajate, direktorite ja õppealajuhatajate tööjõukulude ja täienduskoolituse, õppekirjanduse, põhikooli- ja gümnaasiumiseaduse § 39 lõikes 6 nimetatud õpilaskodu kohtade ning statsionaarses õppes põhi- ja keskharidust omandavatele õpilastele koolilõuna toetuseks. Õpilaste eest, kes saavad tõhustatud tuge või erituge, määratakse iga-aastase riigieelarve seadusega toetus kooli tegevuskulude katmiseks. Erakooli pidaja ning Haridus- ja Teadusministeerium sõlmivad toetuste kasutamiseks lepingu.
 

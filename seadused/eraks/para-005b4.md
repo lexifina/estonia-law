@@ -20,7 +20,7 @@
 
 - 8) koolitervishoiuteenuse osutaja kirjalik nõusolek koolitervishoiuteenuse osutamiseks ning andmed koolitervishoiuteenuse tegevusloa olemasolu kohta põhikoolis, gümnaasiumis ja kutseõppeasutuses;
 
-- 8¹) koolieelse lasteasutuse puhul koolieelse lasteasutuse asukohajärgse kohaliku omavalitsuse kirjalik arvamus;
+- 8¹) [Kehtetu]
 
 - 8²) põhikooli ja gümnaasiumi puhul erakooli asukohajärgse kohaliku omavalitsuse kirjalik arvamus;
 

@@ -8,7 +8,7 @@
 
 - 3) reisikindlustus- ja ravikulud, kui neid ei kaeta välislepingu või muu õigusakti kohaselt;
 
-- 4) kaasasoleva lapse koolieelse lasteasutuse tasu või lapsehoiuteenuse kulu;
+- 4) kaasasoleva lapse lastehoiu- või lasteaiatasu või lapsehoiuteenuse kulu;
 
 - 5) alates viieaastase kaasasoleva lapse (või noorema, kui asukohariigis on ette nähtud varasem koolikohustus) põhi- ja keskhariduse omandamise kulud;
 

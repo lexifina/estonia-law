@@ -8,6 +8,6 @@
 
 (2) Erakooli töötajatel, õpilastel ja lapsevanematel on õigus tutvuda õppe- ja kasvatuskorralduse eeskirjade ja õppekavaga.
 
-(3) Õpilasel on õppeaasta jooksul vähemalt kaheksa nädalat koolivaheaega, sellest kaks nädalat õppeaasta sees. Käesolevat sätet ei kohaldata huvikoolile ja koolieelsele lasteasutusele.
+(3) Õpilasel on õppeaasta jooksul vähemalt kaheksa nädalat koolivaheaega. Käesolevat sätet ei kohaldata huvikoolile.
 
 (4) Erakool tagab õpilase koolis viibimise ajal tema tervise kaitse ja koostab tervisekaitse-eeskirjade ja -normide kohase päevakava.

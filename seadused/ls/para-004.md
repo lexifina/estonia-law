@@ -12,7 +12,7 @@
 
 - 1) lapsevanem ja seaduslik esindaja;
 
-- 2) koolieelsed lasteasutused, põhikoolid, gümnaasiumid, kutseõppeasutused, huvikoolid või muud pädevad asutused.
+- 2) lastehoiud, lasteaiad, põhikoolid, gümnaasiumid, kutseõppeasutused, huvikoolid või muud pädevad asutused.
 
 (3) Käesoleva paragrahvi lõike 2 punktis 2 loetletud asutuste poolt läbiviidava laste liikluskasvatuse korra kehtestab Vabariigi Valitsus määrusega.
 

@@ -1,19 +1,13 @@
-# § 45⁴. Nõuded teenust vahetult osutavale isikule
+# § 45⁴. Nõuded lapsehoidjale
 
-(1) Lapsehoidja peab:
+(1) Lapsehoidja peab vastama järgmistele nõuetele:
 
-- 1) olema teovõimeline;
+- 1) tal on vähemalt kesk- või kutseharidus ja kutseseaduse alusel antud lapsehoidja kutse või vähemalt kesk- või kutseharidus, töökogemus lastega ja lapsehoidja kutsestandardiga kooskõlas olevad tööks sobivad isikuomadused, mida hindab tööandja;
 
-- 2) olema lapsehoiuteenuse osutamiseks vajaliku füüsilise ja vaimse tervisega;
+- 2) tema hooldusõigust ei ole perekonnaseaduses sätestatud alustel ära võetud ega piiratud;
 
-- 3) vastama käesoleva seaduse § 45¹³ lõike 1 punktides 3–7 sätestatud nõuetele.
+- 3) ta on läbinud esmaabikoolituse viimase 24 kuu jooksul, seejuures esmakordselt vähemalt 16-tunnise esmaabikoolituse ning teadmiste uuendamiseks 8-tunnise koolituse;
 
-(2) Isik peab lapsehoidjana tegutsemiseks:
+- 4) ta on läbinud korrapärase tervisekontrolli nakkushaiguste suhtes, sealhulgas iga kahe aasta järel kopsude röntgenuuringu, ja tal on nakkushaiguste kontrollimise kohta perearsti väljastatud tervisetõend.
 
-- 1) omama kutseseaduse alusel antud lapsehoidja kutset või
-
-- 2) omama vähemalt kesk- või kutseharidust, töökogemust lastega ja sobivaid isikuomadusi, mida hindab tööandja;
-
-- 3) olema läbinud vähemalt 16-tunnise esmaabikoolituse viimase 36 kuu jooksul.
-
-(3) Lapsehoidjana võib tegutseda ka välisriigi kutsekvalifikatsiooni omandanud isik, kui tema kutsekvalifikatsiooni on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Välisriigi kutsekvalifikatsiooni tunnustamise seaduse § 7 lõikes 2 sätestatud pädev asutus on Sotsiaalministeerium.
+(2) Lapsehoidjana võib tegutseda ka isik, kes on omandanud välisriigis kutsekvalifikatsiooni, mida on tunnustatud välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt. Sama seaduse § 7 lõikes 2 sätestatud pädev asutus on Sotsiaalministeerium.

@@ -6,9 +6,9 @@
 
 (2) Erakooli liigid on:
 
-- 1) koolieelne lasteasutus;
+- 1) [Kehtetu]
 
-- 2) koolieelne lasteasutus ja üldhariduskool, mis tegutsevad ühe asutusena;
+- 2) lasteaed ja üldhariduskool, mis tegutsevad ühe asutusena;
 
 - 3) põhikool;
 

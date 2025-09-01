@@ -18,4 +18,4 @@
 
 (2¹) Käesoleva paragrahvi lõikes 2 nimetatud pidev tugispetsialisti teenus on vajaduse korral lõimitud sotsiaal- või tervishoiuteenustega või mõlematega.
 
-(3) Tõhustatud toe ja eritoe rakendamiseks on kooli direktoril ja haridusliku erivajadusega õpilase õppe koordineerijal õigus töödelda hariduse infosüsteemi teise kooli või lasteasutuse ja koolivälise nõustamismeeskonna kantud andmeid koolivälise nõustamismeeskonna soovituse ning tuge saavale õpilasele rakendatud tõhustatud toe ja eritoe kohta, kuid üksnes mahus ja ulatuses, mis on vajalik tõhustatud toe ja eritoe rakendamiseks.
+(3) Tõhustatud toe ja eritoe rakendamiseks on kooli direktoril ja haridusliku erivajadusega õpilase õppe koordineerijal õigus töödelda hariduse infosüsteemi teise kooli või lasteaia ja koolivälise nõustamismeeskonna kantud andmeid koolivälise nõustamismeeskonna soovituse ning tuge saavale õpilasele rakendatud tõhustatud toe ja eritoe kohta, kuid üksnes mahus ja ulatuses, mis on vajalik tõhustatud toe ja eritoe rakendamiseks.

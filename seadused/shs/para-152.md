@@ -10,11 +10,11 @@
 
 - 2) esmase tegevusloa taotlemise korral hooldustöötajate, turvakodus teenust vahetult osutavate isikute, tegevusjuhendajate, lapsehoidjate, kasvatajate või perevanemate kirjalik nõusolek tegevusluba taotleva teenuse osutaja juurde tööle asumiseks.
 
-(4) Turvakoduteenuse, lapsehoiuteenuse või asendushooldusteenuse osutamise tegevusloa taotlemise korral esitab taotleja lisaks käesoleva paragrahvi lõikes 3 nimetatule turvakodus teenust vahetult osutava isiku, lapsehoidja, perevanema või kasvataja tervisetõendi nakkushaiguste suhtes tervisekontrolli läbimise kohta.
+(4) Turvakoduteenuse, suure hooldus- ja abivajadusega lapse hoiu teenuse või asendushooldusteenuse osutamise tegevusloa taotlemise korral esitab taotleja lisaks käesoleva paragrahvi lõikes 3 nimetatule turvakodus teenust vahetult osutava isiku, lapsehoidja, perevanema või kasvataja tervisetõendi nakkushaiguste suhtes tervisekontrolli läbimise kohta.
 
-(5) Kui lapsehoiuteenust või asendushooldusteenust soovitakse osutada lapsehoidja või perevanema eluruumides, tuleb esitada lisaks käesoleva paragrahvi lõigetes 3 ja 4 nimetatud dokumentidele:
+(5) Kui suure hooldus- ja abivajadusega lapse hoiu teenust või asendushooldusteenust soovitakse osutada lapsehoidja või perevanema eluruumides, tuleb esitada lisaks käesoleva paragrahvi lõigetes 3 ja 4 nimetatud dokumentidele:
 
-- 1) eluruumi omaniku nõusolek lapsehoiuteenuse või asendushooldusteenuse osutamiseks lapsehoidja või perevanema eluruumides;
+- 1) eluruumi omaniku nõusolek suure hooldus- ja abivajadusega lapse hoiu teenuse või asendushooldusteenuse osutamiseks lapsehoidja või perevanema eluruumides;
 
 - 2) lapsehoidja või perevanemaga ühist eluruumi kasutava täisealise isiku tervisetõend nakkushaiguste suhtes tervisekontrolli läbimise kohta.
 

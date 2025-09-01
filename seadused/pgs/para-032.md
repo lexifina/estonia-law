@@ -2,7 +2,7 @@
 
 (1) Testide ja testimisega seonduvate andmete töötlemiseks asutab Vabariigi Valitsus andmekogu, mille eesmärk on võimaldada:
 
-- 1) tasemetööde, ühtsete põhikooli lõpueksamite, riigieksamite, põhikooli või gümnaasiumi lõpueksamit asendavate rahvusvaheliselt tunnustatud võõrkeeleeksamite, riiklike testide ja küsitluste ning teiste üldpädevuste, valdkonnapädevuste, läbivate teemade ja õpitulemuste hindamisvahendite (edaspidi testide) ettevalmistamist;
+- 1) tasemetööde, ühtsete põhikooli lõpueksamite, riigieksamite, põhikooli või gümnaasiumi lõpueksamit asendavate rahvusvaheliselt tunnustatud võõrkeeleeksamite, riiklike testide ja küsitluste ning teiste üldpädevuste, valdkonnapädevuste, läbivate teemade ja teiste õpitulemuste hindamise vahendite ning alusharidusseaduses sätestatud lapse arengu ja koolivalmiduse hindamise vahendite (edaspidi testide) ettevalmistamist;
 
 - 2) testide koostamist, läbiviimist ja hoidmist;
 
