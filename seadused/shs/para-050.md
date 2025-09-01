@@ -28,13 +28,13 @@
 
 (8) Abivahendite loetelus kehtestatud piirmäärade suhtes kohaldatakse järgmisi erandeid:
 
-- 1) kuni 18-aastasel isikul eriarstiabi osutava eriarsti tõendi alusel – piirmäär 50 protsenti;
+- 1) [Kehtetu]
 
-- 2) kuni 18-aastasel isikul, kellel on tuvastatud puue puuetega inimeste sotsiaaltoetuste seaduse alusel või kellel on kuulmislangus alates 30 detsibellist, – piirmäär 90 protsenti;
+- 2) kuni 18-aastasel isikul, kes vastab käesoleva seaduse § 47 lõikes 1 sätestatud tingimustele ja kellele on väljastatud abivahendi tõend, – piirmäär 90 protsenti.
 
-- 3) kuni 26-aastasel isikul, kes õpib põhikoolis, gümnaasiumis, kutseõppeasutuses, rakenduskõrgkoolis või ülikoolis või Haridus- ja Teadusministeeriumi hallatava riigiasutuse statsionaarse õppega täienduskoolituse kursusel ning kes vastab käesoleva seaduse § 47 lõike 1 punktis 2 sätestatule, – piirmäär 90 protsenti;
+- 3) [Kehtetu]
 
-- 4) 16–17-aastasel isikul, kellel on tuvastatud osaline või puuduv töövõime töövõimetoetuse seaduse alusel, – piirmäär 90 protsenti.
+- 4) [Kehtetu]
 
 (9) Isiku omaosalus müügitehingu korral on abivahendi maksumuse ja riigi osaluse summa vahe, kuid mitte väiksem kui 7 eurot.
 

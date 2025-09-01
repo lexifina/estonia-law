@@ -34,7 +34,7 @@
 
 - 13) abivahendi vajaduse tuvastaja;
 
-- 14) abistav kirjeldus, millise funktsioonipiirangu või terviseprobleemi korral abivahend sobib;
+- 14) tingimused, millisest terviseseisundist tingitud funktsioonihäire korral on abivahend vajalik;
 
 - 15) abivahendi ISO-koodi täpsustus või abivahendi rühma kitsendus.
 
