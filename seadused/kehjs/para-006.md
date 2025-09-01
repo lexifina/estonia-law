@@ -36,7 +36,7 @@
 
 - 17) mere ning Peipsi järve, Lämmijärve ja Pihkva järve süvendamine alates pinnase mahust 10 000 kuupmeetrit või muu veekogu süvendamine alates pinnase mahust 500 kuupmeetrit;
 
-- 17¹) merepõhja ning Peipsi järve, Lämmijärve ja Pihkva järve tahkete ainete uputamine alates ainete mahust 10 000 kuupmeetrit, vooluveekogusse tahkete ainete uputamine alates ainete mahust 2000 kuupmeetrit või muusse veekogusse tahkete ainete uputamine alates ainete mahust 500 kuupmeetrit;
+- 17¹) merre kaadamine alates mahust 10 000 kuupmeetrit ning merre, Peipsi järve, Lämmijärve ja Pihkva järve tahkete ainete paigutamine alates ainete mahust 10 000 kuupmeetrit, vooluveekogusse tahkete ainete paigutamine alates ainete mahust 2000 kuupmeetrit või muusse veekogusse tahkete ainete paigutamine alates ainete mahust 500 kuupmeetrit;
 
 - 18) põhjavee võtmine vähemalt 10 miljonit kuupmeetrit aastas;
 
