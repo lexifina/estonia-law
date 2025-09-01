@@ -346,6 +346,8 @@
 
     - 4. jaotis Rahapesu ja terrorismi rahastamise tõkestamise seaduse alusel tehtavad toimingud
 
+    - 5. jaotis Riigisaladuse ja salastatud välisteabe seaduse alusel tehtavad toimingud
+
   - 2. jagu Politsei- ja Piirivalveameti ning Eesti välisesinduse toimingud
 
     - 1. jaotis Kodakondsuse seaduse alusel tehtavad toimingud

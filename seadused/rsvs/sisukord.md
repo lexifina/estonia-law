@@ -24,7 +24,7 @@
 
     - 1. alljaotis Üldsätted
 
-    - 2. alljaotis Riigisaladuse töötlemise lubatavus
+    - 2. alljaotis Töötlemisloa taotlemine ja andmine, selle kehtivuse pikendamine ja lõppemine
 
   - 4. jaotis Julgeolekukontroll
 

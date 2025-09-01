@@ -36,7 +36,9 @@
 
 - 2) Riigikogu Kantseleis, Vabariigi Presidendi Kantseleis, Riigikantseleis, Õiguskantsleri Kantseleis, Eesti Pangas, kohtutes, Riigikontrollis ja julgeolekuasutuses vastava asutuse juht;
 
-- 3) Finantsinspektsioonis Eesti Panga president.
+- 3) Finantsinspektsioonis Eesti Panga president;
+
+- 4) käesoleva lõike punktides 1–3 nimetamata juhtudel Kaitsepolitseiamet.
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud juhul antakse juurdepääsuõigus tähtajaliselt. Juurdepääsuõigus lõpeb määratud tähtaja möödumisel, kui tähtaega ei ole pikendatud, või juurdepääsuõiguse äravõtmisel.
 

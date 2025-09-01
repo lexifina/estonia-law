@@ -1,13 +1,19 @@
-# § 45. Töötlemisluba omava eraõigusliku juriidilise isiku kohustused
+# § 45. Töötlemisluba omava juriidilise isiku kohustused
 
-Lisaks käesoleva seaduse §-s 19 sätestatud kohustuste täitmisele on riigisaladuse töötlemisluba omav eraõiguslik juriidiline isik kohustatud Kaitsepolitseiametile kohe teatama järgmistest asjaoludest:
+(1) Lisaks käesoleva seaduse §-s 20 sätestatud kohustuste täitmisele on riigisaladuse töötlemisluba omav juriidiline isik kohustatud Kaitsepolitseiametile kohe teatama järgmistest asjaoludest:
 
 - 1) ühinemisest, jagunemisest või ümberkujundamisest;
 
-- 2) juhatuse või nõukogu liikmete muutumisest;
+- 2) juhi või juhatuse või nõukogu liikmete muutumisest;
 
-- 3) juhatuse ja nõukogu liikmete pikemal kui kolmekuulisel viibimisel välisriigis nende kontaktandmed;
+- 3) tegeliku kasusaaja muutumisest;
 
-- 4) varaliste kohustuste muutustest, kui tekkinud varaline kohustus ületab 30 protsenti omakapitalist või kui varaliste kohustuste kogumaht ületab 70 protsenti omakapitalist;
+- 4) olulise osaluse omandamisest või muutumisest;
 
-- 5) juriidilise isiku suhtes algatatud pankroti- või likvideerimismenetlusest.
+- 5) juriidilise isiku suhtes algatatud pankroti- või likvideerimismenetlusest;
+
+- 6) eduka pakkumuse otsusest või osalemisest projektis, mis eeldab riigisaladuse või salastatud välisteabe töötlemist.
+
+(2) Osalemisest projektis, mis eeldab salastatud välisteabe töötlemist või välisriigi töötlevale üksusele riigisaladuse edastamist, teavitab töötlemisluba omav juriidiline isik ka riigi julgeoleku volitatud esindajat.
+
+(3) Kord aastas esitab töötlemisluba omav juriidiline isik Kaitsepolitseiametile ülevaate pakkumuste esitamisest ja kandideerimisest projektidesse, mis eeldavad riigisaladuse või salastatud välisteabe töötlemist.

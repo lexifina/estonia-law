@@ -20,7 +20,7 @@
 
 - 9) kellelt on juurdepääsuõigus ära võetud käesoleva seaduse või selle alusel antud õigusakti sätete rikkumise tõttu;
 
-- 10) kellele varem antud juurdepääsuluba on tühistatud riigisaladuse seaduse või selle alusel antud õigusakti sätete rikkumise tõttu viie aasta jooksul juurdepääsuloa tühistamisest arvates.
+- 10) kelle varasem juurdepääsuluba on kehtetuks tunnistatud käesoleva seaduse või selle alusel antud õigusakti sätete rikkumise tõttu, kui juurdepääsuloa kehtetuks tunnistamisest on möödunud vähem kui viis aastat.
 
 (2) Juurdepääsuluba andmast või selle kehtivust pikendamast võib keelduda füüsilisele isikule:
 
@@ -42,7 +42,7 @@
 
 - 8) keda on karistatud ettevaatamatusest toimepandud riigivastase kuriteo eest, sõltumata sellest, kas need karistusandmed on karistusregistrist kustutatud;
 
-- 9) kellel on või on olnud diagnoositud narkootilise või psühhotroopse aine või alkoholi tarvitamise häire või hasartmängusõltuvus;
+- 9) kes tarvitab narkootilisi aineid või kellel on või on olnud diagnoositud narkootilise või psühhotroopse aine või alkoholi tarvitamise häire või hasartmängusõltuvus;
 
 - 10) kes on julgeolekukontrolli teostavale asutusele esitatud juurdepääsuloa taotleja ankeedis või pikendaja ankeedis või vestlusel tahtlikult varjanud andmeid, esitanud valeteavet või võltsitud andmeid, mis on olulised juurdepääsuloa andmise otsustamisel;
 
@@ -62,7 +62,7 @@
 
 - 17) kes ei ole täitnud käesoleva seaduse § 19 lõikes 2 sätestatud teatamiskohustust;
 
-- 18) kellele on käesoleva seaduse § 19 lõike 5 alusel selgitatud ohtu riigi julgeolekule seoses välisriiki reisimisega, kuid kes ei ole järginud temale antud soovitusi seoses välisriiki reisimise või seal viibimisega riigisaladusele ebaseadusliku juurdepääsu katsete ennetamiseks;
+- 18) kellele on käesoleva seaduse § 20 lõike 10 alusel selgitatud ohtu riigi julgeolekule seoses välisriiki reisimisega, kuid kes ei ole järginud temale antud soovitusi seoses välisriiki reisimise või seal viibimisega riigisaladusele ebaseadusliku juurdepääsu katsete ennetamiseks;
 
 - 19) kelle käitumisega võib kaasneda oht muutuda väljapressimise või muu surveavalduse objektiks;
 

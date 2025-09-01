@@ -18,10 +18,10 @@
 
 (3) Juurdepääsuõigust ei anta ainuüksi eesmärgil lubada isikule sissepääs turvaalale või kergendada seal liikumist.
 
-(4) Töötlemisluba ei anna seda omava isikuga lepingulises või teenistussuhtes olevale isikule õigust juurdepääsuks riigisaladusele.
+(4) Töötlemisluba ei anna seda omava isikuga lepingulises või teenistussuhtes olevale füüsilisele isikule õigust juurdepääsuks riigisaladusele.
 
 (5) Ajutise juurdepääsuvajaduse korral antava juurdepääsuõiguse kehtivusaeg ei või ületada selle isiku ajutises ülesandes või töös osalemise aega.
 
-(6) Riigisaladusele juurdepääsu õiguse lõppemine ei vabasta juurdepääsuõigust omanud isikut riigisaladuse hoidmise kohustusest.
+(6) [Kehtetu]
 
-(7) Juurdepääsuõiguse lõppemisel peab juurdepääsuõigust omanud isik tagastama talle riigisaladust edastanud töötlevale üksusele kõik tema valduses olevad salastatud teabekandjad. Teabekandjad, mis sisaldavad juurdepääsuõigust omanud isiku loodud riigisaladust, antakse üle töötlevale üksusele, kelle jaoks teavet loodi, muudel juhtudel Kaitsepolitseiametile.
+(7) [Kehtetu]

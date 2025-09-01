@@ -12,7 +12,7 @@
 
 (5) Vestlusel küsitletakse taotlejat asjaolude kohta, mis on vajalikud käesoleva seaduse §-s 32 ning § 42 lõigetes 2 ja 3 nimetatud asjaolude kontrollimiseks. Taotlejal on vestlusel õigus anda selgitusi, mida ta peab eespool nimetatud asjaolude kontrollimisel oluliseks.
 
-(6) Kontrollitava isiku, käesoleva seaduse § 27 lõigetes 2 ja 5 nimetatud asutuse juhi või juurdepääsu- või töötlemisloa toetaja taotlusel lõpetab julgeolekukontrolli teostav asutus kohe julgeolekukontrolli teostamise. Sellisel juhul ei anta isikule juurdepääsuõigust või töötlemisluba ega pikendata selle kehtivust või võetakse antud piiratud taseme riigisaladusele juurdepääsu õigus ära või tunnistatakse antud juurdepääsu- või töötlemisluba kehtetuks.
+(6) Kontrollitava isiku, käesoleva seaduse § 27 lõigetes 2 ja 5 nimetatud asutuse juhi, juurdepääsuloa toetaja või töötlemisloa taotleja taotlusel lõpetab julgeolekukontrolli teostav asutus kohe julgeolekukontrolli teostamise. Sellisel juhul ei anta isikule juurdepääsuõigust või töötlemisluba ega pikendata selle kehtivust või võetakse antud piiratud taseme riigisaladusele juurdepääsu õigus ära või tunnistatakse antud juurdepääsu- või töötlemisluba kehtetuks.
 
 (7) Kui julgeolekukontrolli teostamisel tekib kahtlus, et isikul võib olla vaimuhaigus, nõrgamõistuslikkus või muu psüühikahäire, mis piirab tema võimet oma käitumisest aru saada või seda juhtida, võtab julgeolekukontrolli teostav asutus isikult nõusoleku tema suunamiseks psühhiaatri läbivaatusele. Nõusoleku andmisest keeldumisel ei anta isikule juurdepääsuõigust ega pikendata selle kehtivust või võetakse antud piiratud taseme riigisaladusele juurdepääsu õigus ära või tunnistatakse antud juurdepääsuluba kehtetuks.
 

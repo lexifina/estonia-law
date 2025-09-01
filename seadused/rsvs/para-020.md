@@ -21,3 +21,9 @@
 (7) Töötlev üksus on kohustatud kontrollima oma valduses olevate teabekandjate olemasolu ja terviklikkust vähemalt üks kord aastas. Arhiivihoidlas olevate teabekandjate olemasolu ja terviklikkust peab kontrollima vähemalt üks kord viie aasta jooksul. Kohustusega hõlmatud teabekandjad, teabekandjate liigid, salastatuse taseme ja kontrolli korra kehtestab Vabariigi Valitsus määrusega riigisaladuse ja salastatud välisteabe kaitse korras.
 
 (8) Riigisaladust valdava töötleva üksuse tegevuse lõpetamisel antakse salastatud teabekandja hoiule Kaitsepolitseiametile, Kaitseliidu ja Kaitseväe puhul Kaitseväe põhimääruses määratud struktuuriüksusele.
+
+(9) A-kategooria töötlemisloa kehtivuse lõppemise või tühisuse tuvastamise korral peab töötlemisluba omanud töötlev üksus tagastama talle riigisaladust edastanud töötlevale üksusele kõik tema valduses olevad salastatud teabekandjad. Teabekandjad, mis sisaldavad töötlemisluba omanud töötleva üksuse loodud riigisaladust, antakse üle sellele töötlevale üksusele, kelle jaoks teavet loodi, muul juhul Kaitsepolitseiametile.
+
+(10) Töötleva üksuse, kellega teenistus- või muust lepingulisest suhtest tulenevalt on isikul juurdepääsuõigus, riigisaladuse kaitset korraldav isik või julgeolekuasutuse ametnik selgitab põhjendamatu viivituseta juurdepääsuõigust omavale isikule välisriiki, mille kohta kehtib teatamiskohustus, reisimisega seotud ohtu tema turvalisusele või riigi julgeolekule ja annab soovitusi seoses sellisesse välisriiki reisimisega.
+
+(11) B-kategooria töötlemisluba omav töötlev üksus täidab üksnes käesoleva paragrahvi lõigetes 2, 3, 6 ja 10 sätestatud kohustusi.
