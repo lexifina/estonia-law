@@ -8,7 +8,7 @@
 
 (4) Töötuna ei võeta arvele isikut, kes:
 
-- 1) on noorem kui 16 aastat;
+- 1) on noorem kui 18 aastat, välja arvatud juhul, kui alla 18-aastane isik on täitnud õppimiskohustuse;
 
 - 2) on jõudnud riikliku pensionikindlustuse seaduse alusel kehtestatud vanaduspensioniikka või kellele on sama seaduse alusel määratud ennetähtaegne vanaduspension;
 

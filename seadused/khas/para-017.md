@@ -16,4 +16,6 @@ Kõrgkool arvab kõrgkooli kehtestatud korras kõrgharidustaseme õppest välja 
 
 - 7) on pannud toime olulise vääritu teo;
 
-- 8) riigikaitselises rakenduskõrgkoolis õppides vabastatakse tegevteenistusest.
+- 8) riigikaitselises rakenduskõrgkoolis õppides vabastatakse tegevteenistusest;
+
+- 9) on surnud.

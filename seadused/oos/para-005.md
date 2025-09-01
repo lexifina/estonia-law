@@ -4,9 +4,9 @@
 
 - 1) on Eesti kodanik või viibib Eestis pikaajalise elaniku või tähtajalise elamisloa või alalise või tähtajalise elamisõiguse alusel;
 
-- 2) õpib kutseõppe tasemeõppe õppekaval, kus on tegevustoetusest moodustatud koolituskohad;
+- 2) õpib kutseõppe tasemeõppe õppekaval, kus on tegevustoetusest moodustatud koolituskohad, välja arvatud ettevalmistava õppe õppekaval;
 
-- 3) õpib kutseõppe tasemeõppe õppekaval statsionaarses õppes ja ei ole ületanud õppekava nominaalkestust.
+- 3) õpib kutseõppe tasemeõppe õppekaval statsionaarses õppes, välja arvatud ettevalmistavas õppes, ja ei ole ületanud õppekava nominaalkestust.
 
 (2) [Kehtetu]
 

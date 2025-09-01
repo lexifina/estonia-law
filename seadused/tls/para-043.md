@@ -10,12 +10,14 @@
 
 - 1) 7–12-aastasel – 2 tundi päevas ja 12 tundi seitsmepäevase ajavahemiku jooksul õppeveerandi kestel väljaspool kooliaega ning 3 tundi päevas ja 15 tundi seitsmepäevase ajavahemiku jooksul koolivaheajal;
 
-- 2) 13–14-aastasel või vanemal koolikohustuslikul töötajal – 2 tundi päevas ja 12 tundi seitsmepäevase ajavahemiku jooksul õppeveerandi kestel väljaspool kooliaega ning 7 tundi päevas ja 35 tundi seitsmepäevase ajavahemiku jooksul koolivaheajal.
+- 2) 13–14-aastasel töötajal – 2 tundi päevas ja 12 tundi seitsmepäevase ajavahemiku jooksul õppeveerandi kestel väljaspool kooliaega ning 7 tundi päevas ja 35 tundi seitsmepäevase ajavahemiku jooksul koolivaheajal;
+
+- 3) vähemalt 15-aastasel õppimiskohustuslikul töötajal – 2 tundi päevas ja 12 tundi seitsmepäevase ajavahemiku jooksul õppeveerandi kestel väljaspool kooliaega ning 8 tundi päevas ja 40 tundi seitsmepäevase ajavahemiku jooksul koolivaheajal.
 
 (4¹) Kui 14-aastane alaealine, kes õpib kutseõppeasutuses, on praktikal kutseõppeasutuse seaduse tähenduses, siis võib tema tööaeg olla 7 tundi päevas ja 35 tundi seitsmepäevase ajavahemiku jooksul. Vähemalt 15-aastasel alaealisel võib samadel tingimustel olla tööaeg 8 tundi päevas ja 40 tundi seitsmepäevase ajavahemiku jooksul.
 
-(4²) Kui koolikohustuslik alaealine teeb kerget tööd kultuuri-, kunsti-, spordi- või reklaamitegevuse alal, siis võib tema tööaeg õppeveerandi kestel väljaspool kooliaega olla 3 tundi päevas ja 12 tundi seitsmepäevase ajavahemiku jooksul.
+(4²) Kui õppimiskohustuslik alaealine teeb kerget tööd kultuuri-, kunsti-, spordi- või reklaamitegevuse alal, siis võib tema tööaeg õppeveerandi kestel väljaspool kooliaega olla 3 tundi päevas ja 12 tundi seitsmepäevase ajavahemiku jooksul.
 
-(5) Kokkulepe, millega kohaldatakse summeeritud tööaja arvestust alaealise töötaja suhtes käesoleva paragrahvi lõikes 4 nimetatud piirangut ületades, on tühine.
+(5) Kokkulepe, millega kohaldatakse summeeritud tööaja arvestust alaealise töötaja suhtes käesoleva paragrahvi lõikes 4 nimetatud piirangut ületades, on tühine. Õppimiskohustuse täitnud alaealise tööaeg ei tohi summeeritud tööaja arvestuse puhul ületada 8 tundi päevas ja 40 tundi seitsmepäevase ajavahemiku jooksul.
 
 (6) Haridustöötajate tööaja kehtestab Vabariigi Valitsus määrusega.

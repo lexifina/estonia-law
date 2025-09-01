@@ -36,6 +36,8 @@
 
 (3¹) Osalise töövõimega isikul, kes pärast põhi-, kesk-, kutse- või kõrghariduse omandamist kavatseb jätkata hariduse omandamist samal või muul haridustasemel või kõrgharidusastmel, on õigus töövõimetoetusele käesoleva paragrahvi lõike 1 tingimusi täitmata pärast õppeasutuse nimekirjast välja arvamist kuni õppima asumiseni, kuid mitte kauem kui 95 päeva.
 
+(3²) Alla 18-aastasel osalise töövõimega isikul on õigus töövõimetoetusele käesoleva paragrahvi lõike 1 tingimusi täitmata kuni 18-aastaseks saamiseni.
+
 (4) Töövõimetoetusele ei ole õigust isikul, kellele makstakse pensioni, vanaduspensioni ootel oleva päästeteenistuja toetust, prokuröri töövõimehüvitist või välisteenistuse seaduse või avaliku teenistuse seaduse alusel makstavat abikaasa- ja registreeritud elukaaslase tasu.
 
 (5) Töövõimetoetusele ei ole õigust akadeemilisel puhkusel oleval osalise töövõimega isikul, välja arvatud juhul, kui akadeemiline puhkus on tingitud tervislikest põhjustest või kui isik vastab vähemalt ühele käesoleva paragrahvi lõikes 1 sätestatud tingimusele.

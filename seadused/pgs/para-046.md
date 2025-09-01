@@ -4,11 +4,11 @@
 
 (2) Direktor määrab haridusliku erivajadusega õpilase õppe koordineerija, kelle ülesanne on korraldada koolisisest meeskonnatööd, mida on vaja õppe ja arengu toetamiseks, ning koordineerida koolivälises võrgustikutöös osalemist.
 
-(3) Haridusliku erivajadusega õpilase õppe koordineerija toetab ja juhendab õpetajat haridusliku erivajaduse väljaselgitamisel, nõustab vanemat ning teeb õpetajale ja direktorile ettepanekuid edaspidiseks pedagoogiliseks tööks, koolis pakutavate õpilase arengut toetavate meetmete rakendamiseks või lisauuringute tegemiseks ning ühelt haridustasemelt teisele ülemineku toetamiseks.
+(3) Haridusliku erivajadusega õpilase õppe koordineerija toetab ja juhendab õpetajat haridusliku erivajaduse väljaselgitamisel, nõustab seaduslikku esindajat ning teeb õpetajale ja direktorile ettepanekuid edaspidiseks pedagoogiliseks tööks, koolis pakutavate õpilase arengut toetavate meetmete rakendamiseks või lisauuringute tegemiseks ning ühelt haridustasemelt teisele ülemineku toetamiseks.
 
-(4) Kui õpilasel ilmneb vajadus saada tuge, teavitatakse sellest vanemat ning kool korraldab õpilase pedagoogilis-psühholoogilise hindamise. Vajaduse korral tehakse koostööd teiste valdkondade spetsialistidega ja soovitatakse lisauuringuid.
+(4) Kui õpilasel ilmneb vajadus saada tuge, teavitatakse sellest seaduslikku esindajat ning kool korraldab õpilase pedagoogilis-psühholoogilise hindamise. Vajaduse korral tehakse koostööd teiste valdkondade spetsialistidega ja soovitatakse lisauuringuid.
 
-(5) Õpilasele, kellel tekib takistusi koolikohustuse täitmisel või mahajäämus õpitulemuste saavutamisel, annab kool üldist tuge, mis kujutab endast õpetaja pakutavat individuaalset lisajuhendamist, tugispetsialistide teenuse kättesaadavust ning vajaduse korral õpiabitundide korraldamist individuaalselt või rühmas.
+(5) Õpilasele, kellel tekib mahajäämus õpitulemuste saavutamisel, annab kool üldist tuge, mis kujutab endast õpetaja pakutavat individuaalset lisajuhendamist, tugispetsialistide teenuse kättesaadavust ning vajaduse korral õpiabitundide korraldamist individuaalselt või rühmas.
 
 (6) Kui kooli tagatud üldine tugi ei anna õpilase arenguks soovitud tulemusi, siis võib rakendada koolivälise nõustamismeeskonna soovitusel tõhustatud tuge või erituge. Sellisel juhul on õpilane käsitletav haridusliku erivajadusega õpilasena.
 
@@ -20,4 +20,4 @@
 
 (10) Õpilase õppekavas sõnastatud eesmärkide täitmiseks ja talle vajaliku toe pakkumiseks võib lisaks tavaklassidele moodustada ka õpiabi- või tasemerühmi või eriklasse. Õpe õpiabi- või tasemerühmas või eriklassis peab olema õpilase vajadustest lähtudes põhjendatud ja ajaliselt piiritletud ning järgida tuleb haridusliku erivajadusega õpilase õppe koordineerija või koolivälise nõustamismeeskonna või mõlema soovitusi. Erituge vajava õpilase õpetamisel tavaklassis peab arvestama koolivälise nõustamismeeskonna soovitusi.
 
-(11) Õpiabi- või tasemerühma või eriklassi vastuvõtmise otsustab direktor. Otsuse tegemisel lähtub direktor õpilase või piiratud teovõimega õpilase puhul vanema nõusolekust.
+(11) Õpiabi- või tasemerühma või eriklassi vastuvõtmise otsustab direktor. Otsuse tegemisel lähtub direktor õpilase või piiratud teovõimega õpilase puhul seadusliku esindaja nõusolekust.

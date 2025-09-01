@@ -16,7 +16,7 @@
 
 - 6) 8. ja 9. klassis 32.
 
-(3) Õpilase väikseim lubatud õppekoormus gümnaasiumis on 96 (mittestatsionaarses õppes 72) kursust. Kõigile õpilastele ühtse kohustusliku õppe koormus gümnaasiumis on 63 (õpilasel, kes õpib eesti keelt teise keelena 67) kursust. Kursus vastab 35 ühe õppeaine raames toimuvale õppetunnile.
+(3) Õpilase väikseim lubatud õppekoormus gümnaasiumis on 96 (mittestatsionaarses õppes 72) kursust. Kõigile õpilastele ühtse kohustusliku õppe koormus gümnaasiumis on 63 (õpilasel, kes õpib eesti keelt teise keelena 67) kursust. Kursus vastab ühe õppeaine 35 õppetunnile, mis on arvestuslikult võrdne 1,5 arvestus- või ainepunktiga, mida kasutatakse õppemahu arvestamise alusena kutse- või kõrgharidusõppes.
 
 (4) Õpet kavandades ja ellu viies arvestatakse, et õpilase õppekoormus oleks ea- ja jõukohane, võimaldades talle aega puhkuseks ja huvitegevuseks.
 
