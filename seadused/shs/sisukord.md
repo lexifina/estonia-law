@@ -28,7 +28,7 @@
 
   - 10. jaotis Võlanõustamisteenus
 
-  - 11. jaotis Lapsehoiuteenus
+  - 11. jaotis Suure hooldus- ja abivajadusega lapse hoiu teenus
 
   - 12. jaotis Asendushooldusteenus
 
@@ -42,7 +42,7 @@
 
   - 2. jaotis Abivahendite loetelu ja tasu maksmise kohustuse ülevõtmise määrad
 
-  - 3. jaotis Tasu maksmise kohustuse ülevõtmise taotlemine ja otsustamine ning abivahendi järjekord
+  - 3. jaotis Tasu maksmise kohustuse ülevõtmise taotlemine ja otsustamine
 
   - 4. jaotis Tasu maksmise kohustuse ülevõtmise leping
 
