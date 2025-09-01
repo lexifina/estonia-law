@@ -6,4 +6,4 @@
 
 (2¹) Kõikidele toimetuleku- ja hooldusõppel olevatele õpilastele koostatakse individuaalne õppekava.
 
-(3) Individuaalse õppekava koostamisel kaasatakse õpilane või piiratud teovõimega õpilase puhul vanem ning vajaduse kohaselt õpetajaid ja tugispetsialiste.
+(3) Individuaalse õppekava koostamisel kaasatakse õpilane või piiratud teovõimega õpilase puhul seaduslik esindaja ning vajaduse kohaselt õpetajaid ja tugispetsialiste.

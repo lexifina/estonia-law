@@ -32,4 +32,4 @@
 
 (10) Munitsipaalkooli eelarve kava projekti kohta annab arvamuse munitsipaalkooli hoolekogu valla- või linnavalitsuse õigusaktidega kehtestatud korra kohaselt. Munitsipaalkooli eelarve kinnitab kooli pidaja valla- või linnavolikogu või valla- või linnavalitsuse õigusaktide kohaselt. Riigikooli eelarve kinnitab valdkonna eest vastutav minister.
 
-(11) Kooli õppekava alusel munitsipaal- või riigikoolis toimuvas põhi- või keskharidusõppes osalemise eest ei tohi õpilastelt või vanematelt nõuda kaasrahastamist. Koolis korraldatava tegevuse puhul, mis ei ole kooli õppekava osa (õppekavaväline tegevus), võib kulusid katta kooli põhimääruses sätestatud tingimustel ja korras õppekavavälises tegevuses osalejate kaasrahastamisel.
+(11) Kooli õppekava alusel munitsipaal- või riigikoolis toimuvas põhi- või keskharidusõppes osalemise eest ei tohi õpilastelt või seaduslikelt esindajatelt nõuda kaasrahastamist. Koolis korraldatava tegevuse puhul, mis ei ole kooli õppekava osa (õppekavaväline tegevus), võib kulusid katta kooli põhimääruses sätestatud tingimustel ja korras õppekavavälises tegevuses osalejate kaasrahastamisel.
