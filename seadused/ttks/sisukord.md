@@ -4,7 +4,7 @@
 
 2. peatükk TERVISHOIUTEENUSTE OSUTAMISE KORRALDUS
 
-- 1. jagu Vältimatu abi ja ravikindlustusega hõlmamata isiku rahvatervise kaitsega seotud tervishoiuteenused
+- 1. jagu Vältimatu abi ja ravikindlustusega hõlmamata isikule rahvastiku tervise kaitseks osutatavad tervishoiuteenused
 
 - 2. jagu Perearstiabi
 

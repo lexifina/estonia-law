@@ -1,6 +1,6 @@
 # § 42. Toetus munitsipaal- ja erakooli õpilaste koolilõuna kulude katmiseks
 
-(1) Kooli pidaja korraldab õpilaste toitlustamise koolis rahvatervise seaduse alusel sätestatud tervisekaitsenõuete kohaselt.
+(1) Kooli pidaja korraldab õpilaste toitlustamise koolis rahvatervishoiu seaduse §-s 22 sätestatud ja selle alusel kehtestatud nõuete kohaselt.
 
 (2) Riigieelarves nähakse ette toetus munitsipaal- ja erakoolis statsionaarses õppes põhi- ja keskharidust omandavate õpilaste koolilõuna kulude katmiseks (edaspidi koolilõuna toetus).
 

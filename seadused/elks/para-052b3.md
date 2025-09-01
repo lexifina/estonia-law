@@ -6,7 +6,7 @@
 
 - 2) tema suhtes on kehtestatud sissesõidukeeld;
 
-- 3) ta ohustab avalikku korda, riigi julgeolekut või rahvatervist.
+- 3) ta ohustab avalikku korda, riigi julgeolekut või rahvastiku tervist.
 
 (2) Riiki mittelubamise otsustab Politsei- ja Piirivalveamet.
 

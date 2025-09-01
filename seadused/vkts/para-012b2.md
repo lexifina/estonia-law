@@ -8,7 +8,7 @@
 
 - 1) asjaomast kutseala Eestis ei reguleerita;
 
-- 2) ühise koolitustesti sisu ei aita piisavalt vähendada suurt ohtu rahvatervisele või tarbijate turvalisusele;
+- 2) ühise koolitustesti sisu ei aita piisavalt vähendada suurt ohtu rahvastiku tervisele või tarbijate turvalisusele;
 
 - 3) ühise koolitustesti sisu raskendaks oluliselt juurdepääsu asjaomasel ametikohal või kutsealal töötamisele võrreldes Eestis nõutavaga.
 

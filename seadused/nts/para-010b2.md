@@ -10,7 +10,7 @@
 
 - 2) kvalifikatsiooninõuetele vastavate noorte- ja projektlaagri juhataja ja kasvatajate kirjalikud nõusolekud ning dokumendid, mis võimaldavad nõuetele vastavust hinnata;
 
-- 3) andmed noorte- ja projektlaagri tegevuseks vajalike ruumide (hoonete), sisustuse ja maa-ala kohta ning nende vastavuse kohta tervisekaitse-, tuleohutus- ja päästenõuetele;
+- 3) andmed noorte- ja projektlaagri tegevuseks vajalike ruumide ja hoonete, sisustuse ja maa-ala kohta ning nende vastavuse kohta elukeskkonna-, tuleohutus- ja päästenõuetele ning andmed toitlustamise vastavuse kohta noorte- ja projektlaagris toitlustamise nõuetele;
 
 - 4) noortelaagri korral laagrivahetuste tegevuskava, mis sisaldab noori arendavate tegevuste loetelu;
 

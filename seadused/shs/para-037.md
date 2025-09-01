@@ -4,6 +4,6 @@
 
 (2) [Kehtetu]
 
-(3) Lapsele turvakoduteenuse osutamisel peavad teenuse osutamise ruumid, nende sisustus, maa-ala ja teenus vastama rahvatervise seaduse § 8 lõike 2 punkti 9 alusel kehtestatud teenuse osutamise nõuetele.
+(3) Turvakoduteenust saava isiku elukeskkond ja toitlustamine peavad vastama rahvatervishoiu seaduse §-des 21 ja 22 sätestatud ning nende alusel kehtestatud nõuetele.
 
 (4) Turvakoduteenuse osutamiseks peab olema tegevusluba vastavalt käesoleva seaduse § 151 punktile 3. Lastele ja täisealistele isikutele teenuse osutamiseks antakse eraldi tegevusluba.

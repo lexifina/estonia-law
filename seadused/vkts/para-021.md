@@ -1,6 +1,6 @@
 # § 21. Välisriigi kutsekvalifikatsiooni eelnev kontroll
 
-(1) Kui esmakordselt asutakse ajutiselt töötama rahva tervist või ohutust mõjutaval reguleeritud ametikohal või kutsealal, on pädeval asutusel õigus kontrollida taotleja välisriigi kutsekvalifikatsiooni, enne kui taotleja Eestis ajutiselt töötama asub. Pädeval asutusel on õigus kontrollida taotleja välisriigi kutsekvalifikatsiooni määral, mis on vajalik taotleja kutsekvalifikatsiooni puudustest tuleneva tõsise kahju vältimiseks isikute tervisele ja ohutusele.
+(1) Kui esmakordselt asutakse ajutiselt töötama rahvastiku tervist või ohutust mõjutaval reguleeritud ametikohal või kutsealal, on pädeval asutusel õigus kontrollida taotleja välisriigi kutsekvalifikatsiooni, enne kui taotleja Eestis ajutiselt töötama asub. Pädeval asutusel on õigus kontrollida taotleja välisriigi kutsekvalifikatsiooni määral, mis on vajalik taotleja kutsekvalifikatsiooni puudustest tuleneva tõsise kahju vältimiseks isikute tervisele ja ohutusele.
 
 (1¹) Pädev asutus ei või nõuda välisriigi kutsekvalifikatsiooni eelnevat kontrolli reguleeritud ametikoha ja kutseala puhul, millel töötamiseks tunnustatakse välisriigi kutsekvalifikatsiooni ühise koolitusraamistiku või koolitustesti alusel.
 
@@ -10,7 +10,7 @@
 
 (3) Pädev asutus teatab taotlejale ühe kuu jooksul pärast käesoleva seaduse §-s 20 nimetatud teatise ja kaasnevate dokumentide esitamist tema kutsekvalifikatsiooni kontrolli tulemustest, sealhulgas otsusest nõuda taotlejalt sobivustesti sooritamist või lubada tal ajutiselt töötada, või otsusest taotleja kutsekvalifikatsiooni mitte kontrollida. Lisakontrolli vajaduse korral on pädeval asutusel õigus sama tähtaja jooksul pikendada kontrolli tegemise tähtaega kahe kuuni, teatades taotlejale viivitamata tähtaja pikendamisest ja pikendamise põhjusest.
 
-(4) Kui taotleja välisriigi kutsekvalifikatsioon erineb oluliselt reguleeritud ametikohal või kutsealal töötamise eelduseks olevast õppekavast ja see erinevus võib rahvatervist või -ohutust kahjustada ning seda erinevust ei saa kompenseerida taotleja töökogemuse või tasemehariduse kaudu või muul moel omandatud kompetentsidega, mida välisriigi pädev asutus on kinnitanud, nõuab pädev asutus taotlejalt sobivustesti sooritamist ja otsustab ajutise töötamise lubamise. Pädev asutus määrab sobivustesti arvestusega, et hiljemalt ühe kuu möödumisel käesoleva paragrahvi lõikes 3 nimetatud kontrolli tulemustest teavitamise tähtajast oleks taotlejal võimalik Eestis ajutiselt töötada.
+(4) Kui taotleja välisriigi kutsekvalifikatsioon erineb oluliselt reguleeritud ametikohal või kutsealal töötamise eelduseks olevast õppekavast ja see erinevus võib rahvastiku tervist või ohutust kahjustada ning seda erinevust ei saa kompenseerida taotleja töökogemuse või tasemehariduse kaudu või muul moel omandatud kompetentsidega, mida välisriigi pädev asutus on kinnitanud, nõuab pädev asutus taotlejalt sobivustesti sooritamist ja otsustab ajutise töötamise lubamise. Pädev asutus määrab sobivustesti arvestusega, et hiljemalt ühe kuu möödumisel käesoleva paragrahvi lõikes 3 nimetatud kontrolli tulemustest teavitamise tähtajast oleks taotlejal võimalik Eestis ajutiselt töötada.
 
 (5) Kui pädev asutus laseb mööda käesoleva paragrahvi lõikes 3 või 4 nimetatud tähtajad, on taotlejal õigus Eestis ajutiselt töötada.
 

@@ -2,7 +2,7 @@
 
 (1) Isikule kasutada antud eluruum peab vastama:
 
-- 1) ehitusseadustiku § 11 lõike 4 alusel kehtestatud eluruumile esitatavatele nõuetele, välja arvatud eluruumi sotsiaalselt põhjendatud normile;
+- 1) rahvatervishoiu seaduse §-s 21 sätestatud ja selle alusel kehtestatud nõuetele;
 
 - 2) isiku ja tema perekonna põhjendatud vajadustele ning perekonna suurusele.
 

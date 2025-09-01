@@ -10,7 +10,7 @@
 
 (3) Põhjendatud kahtluse korral on pädeval asutusel õigus nõuda taotluse edastanud riigi pädevalt asutuselt lisateavet või dokumentide notariaalselt, ametlikult või tunnistusega (apostilliga) kinnitatud ärakirjade esitamist. Pädev asutus ei tohi taotluse edastanud riigi pädevalt asutuselt nõuda varem esitatud ja seni kehtivate dokumentide taasesitamist.
 
-(4) Lisakontrolli vajaduse korral on pädeval asutusel õigus käesoleva paragrahvi lõikes 1 sätestatud otsustamise tähtaega kahe nädala võrra pikendada, teatades taotlejale viivitamata tähtaja pikendamisest ja pikendamise põhjusest. Sellist pikendamist võib pädev asutus ühe korra korrata juhul, kui see on rangelt vajalik, eelkõige tarbijate turvalisuse või rahvatervisega seotud põhjustel.
+(4) Lisakontrolli vajaduse korral on pädeval asutusel õigus käesoleva paragrahvi lõikes 1 sätestatud otsustamise tähtaega kahe nädala võrra pikendada, teatades taotlejale viivitamata tähtaja pikendamisest ja pikendamise põhjusest. Sellist pikendamist võib pädev asutus ühe korra korrata juhul, kui see on rangelt vajalik, eelkõige tarbijate turvalisuse või rahvastiku tervisega seotud põhjustel.
 
 (5) Kui kutsekaarti taotletakse Eestis töötamiseks, kohaldatakse taotluse läbivaatamisele käesoleva seaduse §-des 8–13 sätestatut, kui aga Eestis ajutiseks töötamiseks välisriigi kutsekvalifikatsiooni eelneva kontrolli korral, kohaldatakse taotluse läbivaatamisele § 21 lõigetes 1 ja 2 sätestatut.
 

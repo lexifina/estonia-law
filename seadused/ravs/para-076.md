@@ -22,7 +22,7 @@
 
 - 5) Euroopa Komisjon on teinud vastava otsuse.
 
-(6¹) Ravimiamet võib müügiloa kehtetuks tunnistada, kui ravim ei ole Eestis kolme järjestikuse aasta jooksul müügiloa hoidjalt kättesaadav, välja arvatud, kui rahvatervise huvides on vajalik müügiluba kehtima jätta.
+(6¹) Ravimiamet võib müügiloa kehtetuks tunnistada, kui ravim ei ole Eestis kolme järjestikuse aasta jooksul müügiloa hoidjalt kättesaadav, välja arvatud, kui rahvastiku tervise huvides on vajalik müügiluba kehtima jätta.
 
 (7) Enne Ravimiameti algatusel müügiloa muutmist, müügiloa kehtivuse peatamist või müügiloa kehtetuks tunnistamist teavitab Ravimiamet müügiloa hoidjat asjakohase menetluse alustamisest ning annab müügiloa hoidjale mõistliku tähtaja arvamuse ja vastuväidete esitamiseks, määrates vajaduse korral ka nende esitamise vormi.
 
@@ -30,7 +30,7 @@
 
 (8¹) Müügiloa hoidja teavitab Ravimiametit viivitamata kõigist ravimi turustamise katkestamiseks, turult kõrvaldamiseks või müügiloa kehtetuks tunnistamiseks võetud meetmetest teistes Euroopa Majanduspiirkonna liikmesriikides ning vastavatest põhjustest, eelkõige käesoleva paragrahvi lõike 6 punktides 1 ja 3 nimetatud asjaolude esinemisest. Müügiloa hoidja teavitab Ravimiametit viivitamata ka nendest ühendusevälistes riikides ravimi turustamise katkestamiseks, turult kõrvaldamiseks või müügiloa kehtetuks tunnistamiseks võetud meetmetest, mille põhjuseks on käesoleva paragrahvi lõike 6 punktides 1 ja 3 nimetatud asjaolude esinemine. Kui võetud meetme põhjus on käesoleva paragrahvi lõike 6 punktides 1 ja 3 nimetatud asjaolude esinemine, teavitab müügiloa hoidja ka Euroopa Ravimiametit.
 
-(9) Ravimiamet teavitab ravimi müügiloa muutmise, müügiloa kehtivuse peatamise või müügiloa tühistamise otsusest viivitamata müügiloa hoidjat, asjaomaste ravimite käitlemise tegevusloa omajaid, Euroopa Ravimiametit, teiste liikmesriikide pädevaid asutusi ja Euroopa Komisjoni. Ohu korral rahvatervisele teavitab Ravimiamet ka ravimi väljakirjutamise õigusega isikuid või üldsust.
+(9) Ravimiamet teavitab ravimi müügiloa muutmise, müügiloa kehtivuse peatamise või müügiloa tühistamise otsusest viivitamata müügiloa hoidjat, asjaomaste ravimite käitlemise tegevusloa omajaid, Euroopa Ravimiametit, teiste liikmesriikide pädevaid asutusi ja Euroopa Komisjoni. Ohu korral rahvastiku tervisele teavitab Ravimiamet ka ravimi väljakirjutamise õigusega isikuid või üldsust.
 
 (10) Ravimite puhul, mille kohta on müügiluba väljastatud kahes või enamas liikmesriigis, toimub müügiloa muutmise, müügiloa kehtivuse peatamise või müügiloa tühistamise menetlus Euroopa Majanduspiirkonna ühise menetlusena.
 

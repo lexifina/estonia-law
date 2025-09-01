@@ -8,7 +8,7 @@
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule teostavad riiklikku järelevalvet ka järgmised korrakaitseorganid:
 
-- 1) Terviseamet tarbijale osutatava teenuse terviseohutuse nõuete täitmise üle;
+- 1) Terviseamet tarbijale osutatava teenuse terviseohutuse nõuete ja tervisekaitse valdkonnas kauplemisvõtete nõuete täitmise üle, kui ta teeb teenuse või kauba üle järelevalvet eriseaduse alusel;
 
 - 2) kohaliku omavalitsuse üksus tarbijatele pakutavate kaupade ja osutatavate teenuste hinna avaldamise nõuete ning kauba märgistuse ja kasutusjuhendi suhtes kehtestatud nõuete täitmise üle oma haldusterritooriumil.
 

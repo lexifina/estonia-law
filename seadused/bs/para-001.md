@@ -14,7 +14,7 @@
 
 - 3) meditsiiniseade, mille suhtes kohaldatakse meditsiiniseadme seadust ja asjakohaseid Euroopa Liidu õigusakte;
 
-- 4) kosmeetikatoode, mille suhtes kohaldatakse rahvatervise seadust;
+- 4) kosmeetikatoode, mille suhtes kohaldatakse rahvatervishoiu seadust;
 
 - 5) toiduga kokkupuutumiseks ettenähtud materjal või ese või nende koostisosa, mille suhtes kohaldatakse toiduseadust ja asjakohaseid Euroopa Liidu õigusakte;
 

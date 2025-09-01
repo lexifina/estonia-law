@@ -24,7 +24,7 @@
 
 (4²) Ravimiamet teavitab Euroopa Ravimiametit kõikidest ravimi müügilubadest, mis on antud käesoleva paragrahvi lõikes 4 nimetatud tingimustega.
 
-(5) Ravimiamet võib anda müügiloa rahvatervise või loomade tervise seisukohalt olulisele ravimile, millel on müügiluba mõnes teises Euroopa Majanduspiirkonna liikmesriigis, kuid millel puudub Eestis kehtiv müügiluba ning mille saamiseks ei ole taotlust esitatud. Ravimiamet teavitab müügiloa andmise kavatsusest ravimi müügiloa hoidjat Euroopa Majanduspiirkonna liikmesriigis, kus sellele ravimile on müügiluba antud.
+(5) Ravimiamet võib anda müügiloa rahvastiku tervise või loomade tervise seisukohalt olulisele ravimile, millel on müügiluba mõnes teises Euroopa Majanduspiirkonna liikmesriigis, kuid millel puudub Eestis kehtiv müügiluba ning mille saamiseks ei ole taotlust esitatud. Ravimiamet teavitab müügiloa andmise kavatsusest ravimi müügiloa hoidjat Euroopa Majanduspiirkonna liikmesriigis, kus sellele ravimile on müügiluba antud.
 
 (5¹) Ravimiamet võib patsiendiohutuse või ravimiohutuse järelevalve eesmärgil nõuda pakendi rikkumise vastase vahendi kasutamist ravimi pakendil. Nimetatud nõuet võib rakendada ka müügiloa andmise järel.
 

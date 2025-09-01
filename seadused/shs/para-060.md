@@ -6,11 +6,9 @@
 
 (3) Sotsiaalse rehabilitatsiooni teenuse raames majutamisel peab sotsiaalse rehabilitatsiooni teenuse osutaja tagama majutuse sellises keskkonnas, mis vastab:
 
-- 1) haiglale esitatud nõuetele;
+- 1) haiglale esitatud nõuetele või
 
-- 2) turismiseaduse § 19 lõike 4 alusel kehtestatud majutusettevõtte nõuetest vähemalt külaliskorterile esitatavatele nõuetele või
-
-- 3) rahvatervise seaduse alusel hoolekandeasutusele kehtestatud tervisekaitsenõuetele.
+- 2) turismiseaduse § 19 lõike 3 alusel kehtestatud majutusteenuse osutamise nõuetest vähemalt külaliskorterile esitatavatele nõuetele.
 
 (4) [Kehtetu]
 
