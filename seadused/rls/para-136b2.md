@@ -4,7 +4,7 @@
 
 - 1) vee erikasutus – 1990 eurot;
 
-- 2) saasteainete viimine paiksest saasteallikast välisõhku – 1990 eurot;
+- 2) saasteainete viimine paiksest heiteallikast välisõhku – 1990 eurot;
 
 - 3) jäätmete käitlemine – 1990 eurot, sealjuures ohtlike jäätmete käitlemine – 2980 eurot;
 

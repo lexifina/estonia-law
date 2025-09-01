@@ -1,6 +1,6 @@
 # § 70. Kaevandamisloa kehtivuse peatamine
 
-(1) Käesoleva seaduse § 66 lõike 1 punktis 2 ning keskkonnaseadustiku üldosa seaduse § 59 lõike 1 punktides 2 ja 3 sätestatud alustel võib kaevandamisloa andja kaevandamisloa kehtivuse täielikult või osaliselt peatada kuni kolmeks kuuks.
+(1) Käesoleva seaduse § 66 lõike 1 punktis 2 ning keskkonnaseadustiku üldosa seaduse § 59 lõike 1 punktides 2 ja 3 sätestatud alustel võib kaevandamisloa andja kaevandamisloa kehtivuse täielikult või osaliselt peatada kuni üheks aastaks.
 
 (2) Kaevandamisloa kehtivuse peatamine otsustatakse avatud menetluseta.
 

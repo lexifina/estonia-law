@@ -4,7 +4,7 @@
 
 (2) Ühisveevärgi ja -kanalisatsiooni arendamise kava eesmärgid ja arendusmeetmed peavad olema kooskõlas kohaliku omavalitsuse üksuse arengukavaga.
 
-(3) Ühisveevärgi ja -kanalisatsiooni arendamise kava kooskõlastatakse Terviseametiga ning Põllumajandus- ja Toiduametiga.
+(3) Ühisveevärgi ja -kanalisatsiooni arendamise kava kooskõlastatakse Terviseametiga ning Maa- ja Ruumiametiga.
 
 (4) Ühisveevärgi ja -kanalisatsiooni arendamise kava avalikustamine, avalike arutelude korraldamine ja huvitatud isikute kaasamine toimub kohaliku omavalitsuse korralduse seaduse § 37² kohaselt, arvestades käesolevas seaduses sätestatud erisusi.
 

@@ -16,7 +16,7 @@
 
 - 3) tagama vesiehitisest allpool looduslikus voolusängis ökoloogilise miinimumvooluhulga või loodusliku vooluhulga, kui looduslik vooluhulk on ökoloogilisest miinimumvooluhulgast väiksem;
 
-- 4) teavitama paisu avariist või avariiohust viivitamata Keskkonnaametit ja Häirekeskust ning maaparandussüsteemi osaks oleva rajatise korral ka Põllumajandus- ja Toiduametit;
+- 4) teavitama paisu avariist või avariiohust viivitamata Keskkonnaametit ja Häirekeskust ning maaparandussüsteemi osaks oleva rajatise korral ka Maa- ja Ruumiametit;
 
 - 5) kõrvaldama paisu avarii või avariiohu.
 

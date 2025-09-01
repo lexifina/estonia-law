@@ -27,3 +27,5 @@ L – summaarne ohtlike jäätmete aastane käitlemiskogus tonnides, mis on nime
 (4) Kui käesoleva paragrahvi lõikes 2 esitatud valemi järgi arvutatud garantii või rahalise tagatise summa on suurem kui 320 000 eurot, on rahalise tagatise väärtus 320 000 eurot aastas.
 
 (5) Käesoleva paragrahvi lõike 1 punktis 2 nimetatud garantii või rahaline tagatis peab olemas olema samal ajal, kui tegeletakse ohtlike jäätmete käitlemisega.
+
+(6) Ohtlike jäätmete veol peab garantii või finantstagatis katma vähemalt käesoleva paragrahvi lõikes 3 nimetatud summa.

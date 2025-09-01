@@ -14,7 +14,7 @@
 
 (7) Kaevandamisloa andja saadab käesoleva seaduse § 21 lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi kaevandamisloa taotluse ning taotluse kohta antava haldusakti eelnõu arvamuse saamiseks maavarade komisjonile, kes esitab oma arvamuse kirjalikult kahe kuu jooksul taotluse ja taotluse kohta antava haldusakti eelnõu saamisest arvates.
 
-(8) Kaevandamisloa andja saadab käesoleva seaduse § 21 lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi kaevandamise loa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks valdkonna eest vastutavale ministrile, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
+(8) [Kehtetu]
 
 (9) Kui mäeeraldis või selle teenindusmaa asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, saadab kaevandamisloa andja kaevandamisloa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks Riigi Kaitseinvesteeringute Keskusele, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
 

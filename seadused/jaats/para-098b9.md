@@ -20,8 +20,6 @@
 
 - 9) nende maakondade loetelu, kus kavandatakse ohtlike või tavajäätmete kogumist või vedu.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule määratakse kohaliku omavalitsuse üksuse korraldatud jäätmeveo registreeringus:
+(2) [Kehtetu]
 
-- 1) piirkond, kust kohaliku omavalitsuse üksuse korraldatud jäätmekäitlusega hõlmatud jäätmed kokku kogutakse;
-
-- 2) jäätmekäitluskohad ja isikud, kuhu ja kellele jäätmed üle antakse.
+(3) Käesoleva seaduse § 98⁷ lõike 2 punktis 2 nimetatud jäätmeveo registreeringus ei märgita veetavaid jäätmekoguseid.

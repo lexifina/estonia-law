@@ -48,4 +48,4 @@
 
 (4¹) Käesoleva paragrahvi lõikes 4 nimetatud Vabariigi Valitsuse nõusoleku taotlemisel peatub kaevandamisloa taotluse menetlus alates loataotleja ettepanekust taotleda loa andmiseks nõusolekut Vabariigi Valitsuselt kuni Vabariigi Valitsuse poolt nõusoleku andmise kohta otsuse tegemiseni.
 
-(5) Kaevandamisloa andja võib keelduda käesoleva paragrahvi lõikes 4 sätestatud Vabariigi Valitsuse nõusoleku taotlemisest, kui valdkonna eest vastutava ministri hinnangul riigi huvi loa andmiseks ilmselgelt puudub.
+(5) Kaevandamisloa andja võib keelduda käesoleva paragrahvi lõikes 4 sätestatud Vabariigi Valitsuse nõusoleku taotlemisest, kui Kliimaministeeriumi hinnangul riigi huvi loa andmiseks ilmselgelt puudub.

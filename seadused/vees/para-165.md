@@ -4,7 +4,7 @@
 
 (2) Sõnnikuaun on käesoleva seaduse § 158 lõike 5 alusel kehtestatud nõuete kohaselt põllul hoitav sõnnikukogum.
 
-(3) Sügavallapanusõnnikut, mille kogus ei ületa ühe vegetatsiooniperioodi kasutuskogust, on aunas lubatud hoida kuni kaheksa kuud ja auna asukohast tuleb teavitada Keskkonnaametit, esitades teatise infosüsteemi kaudu vähemalt 14 päeva enne aunastamise alustamist.
+(3) Sügavallapanusõnnikut, mille kogus ei ületa ühe vegetatsiooniperioodi kasutuskogust, on aunas lubatud hoida kuni kaheksa kuud ja auna asukohast tuleb teavitada Keskkonnaametit, esitades teatise keskkonnaotsuste infosüsteemi kaudu enne aunastamise alustamist.
 
 (4) Tahe- ja sügavallapanusõnniku ladustamine auna on keelatud 1. novembrist kuni 31. detsembrini.
 

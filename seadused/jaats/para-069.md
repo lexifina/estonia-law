@@ -1,6 +1,6 @@
 # § 69. Korraldatud jäätmeveoga liitumine
 
-(1) Jäätmevaldaja loetakse liitunuks korraldatud jäätmeveoga elu- või tegevuskohajärgses jäätmeveo piirkonnas. Jäätmevaldaja on korraldatud jäätmeveoga liitunud alates kohaliku omavalitsuse üksuse korraldatud jäätmeveo registreeringu kehtima hakkamisest või käesoleva seaduse § 66 lõikes 4 nimetatud määruse jõustumisest. Liitumisajaks loetakse antud loa või määruse jõustumise ajast hilisemat aega.
+(1) Jäätmevaldaja loetakse liitunuks korraldatud jäätmeveoga elu- või tegevuskohajärgses jäätmeveo piirkonnas. Jäätmevaldaja on korraldatud jäätmeveoga liitunud alates käesoleva seaduse § 66 lõikes 4 nimetatud määruse jõustumisest.
 
 (1¹) Kohaliku omavalitsuse üksus informeerib kirjalikult jäätmevaldajat päevast, mil ta on liitunud korraldatud jäätmeveoga.
 

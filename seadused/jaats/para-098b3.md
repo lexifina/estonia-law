@@ -56,7 +56,9 @@ V – jäätmeveo hind eurodes.
 
 - 8) vee-ettevõtjal enda tegevuses tekkinud reoveesette käitlemise korral;
 
-- 9) kaevandamisloa omajal enda tegevuses tekkinud kaevandamisjäätmete käitlemise korral.
+- 9) kaevandamisloa omajal enda tegevuses tekkinud kaevandamisjäätmete käitlemise korral;
+
+- 10) põllumajandustootjal põllumajanduses kasutatava kääritusjäägi puhul.
 
 (6) Kui keskkonnakaitseluba omav isik ei suuda täita ladustatavate jäätmete käitlemise korraldamise ja käitlemise kohustust, teavitab ta sellest viivitamata Keskkonnaametit.
 

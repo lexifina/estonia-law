@@ -14,7 +14,7 @@
 
 (5) Isik, kes taotleb veeluba taaskasutusvee tootmiseks, lisab veeloa taotlusele riskijuhtimise kava.
 
-(6) Isik kooskõlastab riskijuhtimise kava enne taotluse esitamist Põllumajandus- ja Toiduametiga juhul, kui taaskasutusvett kavandatakse kasutada põllumajanduslikuks niisutuseks.
+(6) Isik kooskõlastab riskijuhtimise kava enne taotluse esitamist Maa- ja Ruumiametiga juhul, kui taaskasutusvett kavandatakse kasutada põllumajanduslikuks niisutuseks.
 
 (7) Keskkonnaamet saadab taaskasutusvee tootmise veeloa taotlusele lisatud riskijuhtimise kava arvamuse avaldamiseks Terviseametile juhul, kui taotluse menetlemise käigus selgub, et taaskasutusvee tootmisel võib olla risk inimese tervisele. Keskkonnaseadustiku üldosa seaduse § 49 lõikes 1 sätestatud keskkonnaloa andmise otsustamise tähtaeg peatub kuni Terviseameti arvamuse saamiseni.
 
