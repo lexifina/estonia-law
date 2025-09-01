@@ -2,7 +2,7 @@
 
 (1) Põhikooli ja gümnaasiumi õppekeel on eesti keel.
 
-(2) Põhiharidust omandavatele õpilastele, kelle emakeel ei ole õppekeel või kes koduses suhtluses räägivad õppekeelest erinevat keelt, mis on vähemalt ühe vanema emakeel, korraldab kool keele- ja kultuuriõpet, kui seda soovivad vähemalt kümme sama emakeele või koduse suhtluskeelega õpilast. Keele- ja kultuuriõppe läbiviimiseks on koolil õigus vaba tunnimahu puudumisel õpilase suurimat lubatud nädala õppekoormust suurendada ühe tunni võrra.
+(2) Põhiharidust omandavatele õpilastele, kelle emakeel ei ole õppekeel või kes koduses suhtluses räägivad õppekeelest erinevat keelt, mis on vähemalt ühe seadusliku esindaja emakeel, korraldab kool keele- ja kultuuriõpet, kui seda soovivad vähemalt kümme sama emakeele või koduse suhtluskeelega õpilast. Keele- ja kultuuriõppe läbiviimiseks on koolil õigus vaba tunnimahu puudumisel õpilase suurimat lubatud nädala õppekoormust suurendada ühe tunni võrra.
 
 (3) Käesoleva paragrahvi lõikes 2 sätestatud keele- ja kultuuriõppeks võimaluste loomise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.
 

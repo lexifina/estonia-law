@@ -16,7 +16,7 @@
 
 - 5) teabevahetuse korraldus;
 
-- 6) koolitöötajate, õpilaste, vanemate ning vajaduse korral teiste isikute teavitamise korraldus;
+- 6) koolitöötajate, õpilaste, seaduslike esindajate ning vajaduse korral teiste isikute teavitamise korraldus;
 
 - 7) õppekorraldus hädaolukorra ajal;
 

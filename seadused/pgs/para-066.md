@@ -14,7 +14,7 @@
 
 - 6) koolis toimuva õppekavavälise tegevuse korraldamise alused;
 
-- 7) õpilaste ja vanemate õigused ja kohustused, sealhulgas esimese õpilasesinduse valimise kord, ning õpilaskonna poolt õpilasesinduse põhimääruse heakskiitmise kord;
+- 7) õpilaste ja seaduslike esindajate õigused ja kohustused, sealhulgas esimese õpilasesinduse valimise kord, ning õpilaskonna poolt õpilasesinduse põhimääruse heakskiitmise kord;
 
 - 8) koolitöötajate õigused ja kohustused;
 

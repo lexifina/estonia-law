@@ -6,6 +6,6 @@
 
 - 2) õpilaste liikumisel ühelt kooliastmelt, õppevormilt või haridustasemelt teisele ei ole riiklikest õppekavadest lähtuvaid takistusi;
 
-- 3) kool lähtub oma tegevuse korraldamisel riiklikes õppekavades väljendatud ühiskonna ootustest, õpilaste vajadustest ja huvidest, arvestades võimaluse korral õpilaste ja vanemate ettepanekuid ja piirkonna eripära;
+- 3) kool lähtub oma tegevuse korraldamisel riiklikes õppekavades väljendatud ühiskonna ootustest, õpilaste vajadustest ja huvidest, arvestades võimaluse korral õpilaste ja seaduslike esindajate ettepanekuid ja piirkonna eripära;
 
 - 4) õpilaste vajadusi ja huve arvestatakse kooli õppekava kujundamisel ning individuaalsete õppekavade rakendamisel.

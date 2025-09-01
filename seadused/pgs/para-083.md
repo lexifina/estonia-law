@@ -8,7 +8,7 @@
 
 (4) Tegevuskulude hulka ei arvata:
 
-- 1) õppega ja õpilase huvitegevusega seotud kulud, mille katab õpilane või vanem;
+- 1) õppega ja õpilase huvitegevusega seotud kulud, mille katab õpilane või seaduslik esindaja;
 
 - 2) riigieelarveliste eraldiste arvelt kaetavad kulud;
 

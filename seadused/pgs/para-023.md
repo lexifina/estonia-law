@@ -4,12 +4,12 @@
 
 - 1) kui õpilase terviseseisund ei võimalda tal kooli päevakavas ettenähtud õppes osaleda või
 
-- 2) kui vanem soovib põhiharidust omandava õpilase õppetööd iseseisvalt korraldada.
+- 2) kui seaduslik esindaja soovib põhiharidust omandava õpilase õppetööd iseseisvalt korraldada.
 
 (2) Kodu- ja haiglaõppe tingimused ning korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Terviseseisundist tulenevat koduõpet korraldab kool vanema taotlusel ja koolivälise nõustamismeeskonna soovitusel.
+(3) Terviseseisundist tulenevat koduõpet korraldab kool seadusliku esindaja taotlusel ja koolivälise nõustamismeeskonna soovitusel.
 
-(4) Koduõpet vanema soovil korraldab ja rahastab vanem.
+(4) Koduõpet seadusliku esindaja soovil korraldab ja rahastab seaduslik esindaja.
 
 (5) Haiglaõppena mõistetakse haiglaravil viibiva põhi- või üldkeskharidust omandava õpilase õpet.

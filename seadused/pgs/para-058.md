@@ -2,11 +2,11 @@
 
 (1) Eesmärgiga mõjutada õpilasi kooli kodukorra kohaselt käituma ja teistest lugu pidama ning ennetada turvalisust ohustavate olukordade tekkimist koolis, võib õpilase suhtes rakendada põhjendatud, asjakohaseid ja proportsionaalseid tugi- ja mõjutusmeetmeid.
 
-(2) Enne tugi- või mõjutusmeetme määramist kuulatakse ära õpilase selgitused ja põhjendatakse õpilasele tugi- või mõjutusmeetme valikut. Õpilasel ja käesoleva paragrahvi lõike 3 punktis 12 sätestatud mõjutusmeetme rakendamisel ka vanemal võimaldatakse enne mõjutusmeetme rakendamist anda arvamus õpilase käitumise ja mõjutusmeetme rakendamise kohta.
+(2) Enne tugi- või mõjutusmeetme määramist kuulatakse ära õpilase selgitused ja põhjendatakse õpilasele tugi- või mõjutusmeetme valikut. Õpilasel ja käesoleva paragrahvi lõike 3 punktis 12 sätestatud mõjutusmeetme rakendamisel ka seaduslikul esindajal võimaldatakse enne mõjutusmeetme rakendamist anda arvamus õpilase käitumise ja mõjutusmeetme rakendamise kohta.
 
 (3) Õpilase suhtes võib rakendada käesolevas seaduses sätestatud tingimustel ja korras kohaldatavaid tugimeetmeid (sealhulgas arenguvestluse läbiviimine, individuaalse õppekava rakendamine, õpilase vastuvõtmine pikapäevarühma, kooli juures tegutsevasse huviringi või õpilaskodusse, tugispetsialisti teenuse osutamine, käitumise tugikava koostamine) ning üht või mitut järgmist mõjutusmeedet:
 
-- 1) õpilase käitumise arutamine vanemaga;
+- 1) õpilase käitumise arutamine seadusliku esindajaga;
 
 - 2) õpilasega tema käitumise arutamine direktori või õppealajuhataja juures;
 
@@ -26,7 +26,7 @@
 
 - 8) konfliktolukorras osalenud poolte lepitamine eesmärgiga saavutada kokkulepe edasiseks tegevuseks;
 
-- 9) kooli jaoks kasuliku tegevuse elluviimine, mida võib kohaldada vaid õpilase või piiratud teovõimega õpilase puhul vanema nõusolekul;
+- 9) kooli jaoks kasuliku tegevuse elluviimine, mida võib kohaldada vaid õpilase või piiratud teovõimega õpilase puhul seadusliku esindaja nõusolekul;
 
 - 10) pärast õppetundide lõppemist koolis viibimise kohustus koos määratud tegevusega kuni 1,5 tunni ulatuses ühe õppepäeva jooksul;
 
@@ -42,7 +42,7 @@
 
 - 1) teavitab relva, lõhkeaine või aine, mida kasutatakse narkootilise joobe tekitamiseks, leidmisest kohe politseid ja annab need viivitamata politseile üle;
 
-- 2) tagastab käesoleva lõike punktis 1 nimetamata esemed ja ained vanemale pärast õpilase käitumise arutamist vanemaga või annab need vajaduse korral asja või aine ohtlikkusest lähtudes üle politseile.
+- 2) tagastab käesoleva lõike punktis 1 nimetamata esemed ja ained seaduslikule esindajale pärast õpilase käitumise arutamist seadusliku esindajaga või annab need vajaduse korral asja või aine ohtlikkusest lähtudes üle politseile.
 
 (5¹) Käesoleva paragrahvi lõike 3 punktis 6¹ sätestatud mõjutusmeedet võib kohaldada õpilase tahte vastaselt tingimusel, et:
 
@@ -86,6 +86,6 @@
 
 (7) Käesoleva paragrahvi lõike 3 punktides 7 ja 10 sätestatud mõjutusmeetmete rakendamise ajal tagab kool järelevalve õpilase üle ja vajaduse korral õpilase pedagoogilise juhendamise.
 
-(8) Ajutist õppes osalemise keeldu koos kohustusega saavutada selle perioodi lõpul nõutavad õpitulemused võib õpilase suhtes rakendada kuni 10 õppepäeva ulatuses ühe poolaasta jooksul. Otsus ajutise õppes osalemise keelu kohaldamise kohta vormistatakse kirjalikult ja toimetatakse õpilasele või piiratud teovõimega õpilase puhul vanemale kätte posti teel või antakse kätte allkirja vastu. Õpilasele, kellele kohaldatakse ajutist õppes osalemise keeldu, koostatakse koostöös õpilase või piiratud teovõimega õpilase puhul koostöös vanemaga individuaalne õppekava, et tagada nõutavate õpitulemuste saavutamine. Piiratud teovõimega õpilase vanem tagab käesolevas lõikes nimetatud mõjutusmeetme kohaldamise ajaks järelevalve õpilase üle ning õppe korraldamise individuaalse õppekava kohaselt.
+(8) Ajutist õppes osalemise keeldu koos kohustusega saavutada selle perioodi lõpul nõutavad õpitulemused võib õpilase suhtes rakendada kuni 10 õppepäeva ulatuses ühe poolaasta jooksul. Otsus ajutise õppes osalemise keelu kohaldamise kohta vormistatakse kirjalikult ja toimetatakse õpilasele või piiratud teovõimega õpilase puhul seaduslikule esindajale kätte posti teel või antakse kätte allkirja vastu. Õpilasele, kellele kohaldatakse ajutist õppes osalemise keeldu, koostatakse koostöös õpilase või piiratud teovõimega õpilase puhul koostöös seadusliku esindajaga individuaalne õppekava, et tagada nõutavate õpitulemuste saavutamine. Piiratud teovõimega õpilase seaduslik esindaja tagab käesolevas lõikes nimetatud mõjutusmeetme kohaldamise ajaks järelevalve õpilase üle ning õppe korraldamise individuaalse õppekava kohaselt.
 
-(9) Tugi- ja mõjutusmeetme rakendamisest teavitamise kord sätestatakse kooli kodukorras. Käesoleva paragrahvi lõike 3 punktides 6¹, 6² ja 10 sätestatud meetmete rakendamisest teavitatakse viivitamata piiratud teovõimega õpilase vanemat. Käesoleva paragrahvi lõike 3 punktis 11 sätestatud meetme rakendamisest teavitatakse piiratud teovõimega õpilase vanemat kirjalikku taasesitamist võimaldavas vormis.
+(9) Tugi- ja mõjutusmeetme rakendamisest teavitamise kord sätestatakse kooli kodukorras. Käesoleva paragrahvi lõike 3 punktides 6¹, 6² ja 10 sätestatud meetmete rakendamisest teavitatakse viivitamata piiratud teovõimega õpilase seaduslikku esindajat. Käesoleva paragrahvi lõike 3 punktis 11 sätestatud meetme rakendamisest teavitatakse piiratud teovõimega õpilase seaduslikku esindajat kirjalikku taasesitamist võimaldavas vormis.
