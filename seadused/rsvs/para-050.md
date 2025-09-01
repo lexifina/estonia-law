@@ -10,8 +10,8 @@
 
 (5) Salastatud välisteavet sisaldavale teabekandjale kantakse salastatud välisteabe avaldaja märgistus, kui see on välislepingus ette nähtud, ja sellele vastava taseme riigisaladuse märgistus.
 
-(6) Salastatud välisteabe töötlussüsteem peab vastama salastatud välisteabe avaldaja esitatud nõuetele. Nõuetele vastavust hinnatakse käesoleva seaduse §-s 46 sätestatud tingimustel ja korras.
+(6) Salastatud välisteabe töötlussüsteem peab vastama salastatud välisteabe avaldaja esitatud nõuetele. Nõuetele vastavust hinnatakse käesoleva seaduse §-s 34² sätestatud tingimustel ja korras.
 
-(7) Vabariigi Valitsuse poolt käesoleva seaduse § 20 lõike 4, § 27 lõike 13, § 31 lõike 5, § 36 lõike 3, § 39 lõike 1, § 41 lõike 6, § 42 lõike 4 ja § 46 lõike 4 alusel kehtestatud määrustes võib kehtestada erisusi salastatud välisteabe kaitsel.
+(7) Vabariigi Valitsuse poolt käesoleva seaduse § 20 lõike 4, § 27 lõike 13, § 31 lõike 5, § 34² lõike 5, § 36 lõike 3, § 39 lõike 1 ja § 41 lõike 6 alusel kehtestatud määrustes võib kehtestada erisusi salastatud välisteabe kaitsel.
 
 (8) Valdkonna eest vastutava ministri poolt käesoleva seaduse § 39 lõike 2 alusel kehtestatud määrustes võib kehtestada erisusi salastatud välisteabe kaitsel.

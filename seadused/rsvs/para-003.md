@@ -30,4 +30,6 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 14) turvaala – konfidentsiaalse, salajase või täiesti salajase taseme riigisaladuse või salastatud välisteabe ja seda sisaldava salastatud teabekandja töötlemiseks lubatav ala;
 
-- 15) töötlev üksus – salastatud teavet töötlev asutus, põhiseaduslik institutsioon või juriidiline isik või töötlemisloa alusel salastatud teavet töötlev füüsiline isik.
+- 14¹) administratiivala – piiratud taseme riigisaladuse või salastatud välisteabe ja seda sisaldava salastatud teabekandja töötlemiseks lubatav ala;
+
+- 15) töötlev üksus – riigisaladust või salastatud välisteavet töötlev asutus, põhiseaduslik institutsioon, Kaitseliit või töötlemisluba omav juriidiline või füüsiline isik.

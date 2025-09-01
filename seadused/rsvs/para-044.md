@@ -12,28 +12,24 @@
 
 - 5) töötlemisloa kehtetuks tunnistamisega.
 
-(2) Töötlemisluba tunnistatakse kehtetuks, kui:
+(2) A-kategooria töötlemisluba tunnistatakse kehtetuks, kui füüsilisel isikul ei ole enam põhjendatud vajadust töödelda riigisaladust või seda sisaldavaid salastatud teabekandjaid enda valduses oleval kinnis- või vallasasjal.
 
-- 1) isikul ei ole enam põhjendatud vajadust töödelda riigisaladust või seda sisaldavaid salastatud teabekandjaid väljaspool riigiasutuse, Kaitseliidu või Eesti Panga valduses olevat kinnis- ja vallasasja;
+(3) A-kategooria töötlemisloa võib tunnistada kehtetuks, kui töötleva üksuse loodud administratiiv- või turvaala ei vasta käesolevas seaduses ja selle alusel antud õigusaktides riigisaladuse ja seda sisaldavate teabekandjate kaitseks kehtestatud tingimustele.
 
-- 2) isiku loodud tingimused ei vasta käesolevas seaduses ja selle alusel antud õigusaktides riigisaladuse ja seda sisaldavate teabekandjate kaitseks kehtestatud tingimustele;
+(4) Töötlemisluba tunnistatakse kehtetuks, kui:
 
-- 3) füüsilise isiku juurdepääsuõigus on lõppenud;
+- 1) füüsilise isiku juurdepääsuõigus on lõppenud;
 
-- 4) juriidilise isiku puhul esineb käesoleva seaduse § 42 lõikes 2 nimetatud asjaolu.
+- 2) juriidilise isiku puhul esineb käesoleva seaduse § 42 lõikes 2 nimetatud asjaolu.
 
-(3) Kui põhjendatud vajadus töödelda riigisaladust või seda sisaldavaid salastatud teabekandjaid väljaspool riigiasutuse, Kaitseliidu või Eesti Panga valduses olevat kinnis- ja vallasasja langeb ära lühiajaliselt, siis võib töötlemisloa jätta kehtetuks tunnistamata.
+(5) Töötlemisloa võib tunnistada kehtetuks, kui:
 
-(4) Juriidilisele isikule antud töötlemisloa võib tunnistada kehtetuks ka juhul, kui:
+- 1) juriidilise isiku puhul esineb käesoleva seaduse § 42 lõikes 3 nimetatud asjaolu;
 
-- 1) isiku puhul esineb käesoleva seaduse § 42 lõikes 3 nimetatud asjaolu;
+- 2) juriidiline isik ühineb, jaguneb või kujundatakse ümber.
 
-- 2) juriidiline isik korraldatakse ümber.
+(6) Töötlemisloa tunnistab kehtetuks Kaitsepolitseiameti peadirektor.
 
-(5) Töötlemisloa tunnistab kehtetuks Kaitsepolitseiameti peadirektor. Kaitsepolitseiamet saadab viie tööpäeva jooksul arvates töötlemisloa kehtetuks tunnistamise otsuse tegemisest otsuse ametlikult kinnitatud ärakirja isikule, kelle töötlemisluba kehtetuks tunnistati, ja teate vastava otsuse tegemisest töötlemisloa toetajale.
+(7) Kaitsepolitseiamet teavitab füüsilise isiku töötlemisloa kehtivuse lõppemisest, kehtetuks tunnistamisest või tühisuse tuvastamisest isikut ennast ja töötlevat üksust, kellega isik on teenistus- või lepingulises suhtes.
 
-(6) Füüsilise isiku töötlemisloa kehtetuks tunnistamisest või tühisuse tuvastamisest teatatakse viivitamata töötlemisloa toetajale ning töötlevale üksusele, kellega isik on teenistus- või lepingulises suhtes.
-
-(7) Juriidilise isiku töötlemisloa kehtetuks tunnistamisest või tühisuse tuvastamisest teatatakse viivitamata töötlemisloa toetajale ning juriidilise isiku juhile või juhtorganile ja tema poolt riigisaladuse kaitset korraldama volitatud isikule.
-
-(8) Töötlemisloa kehtivuse lõppemisel või tühisuse tuvastamisel tagastab loa saanud isik talle riigisaladust edastanud töötlevale üksusele kõik tema valduses olevad salastatud teabekandjad. Teabekandjad, mis sisaldavad töötlemisloa saanud isiku loodud riigisaladust, antakse üle töötlevale üksusele, kelle jaoks teavet loodi, muudel juhtudel Kaitsepolitseiametile.
+(8) Kaitsepolitseiamet teavitab juriidilise isiku töötlemisloa kehtivuse lõppemisest, kehtetuks tunnistamisest või tühisuse tuvastamisest juriidilise isiku juhti või juhtorganit, tema poolt riigisaladuse kaitset korraldama volitatud isikut ja kõiki riigisaladuse töötlemisega seotud juriidilise isiku lepingupartnereid ning riigi julgeoleku volitatud esindajat.
