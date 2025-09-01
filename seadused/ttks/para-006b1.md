@@ -1,7 +1,7 @@
-# § 6¹. Ravikindlustusega hõlmamata isiku rahvatervise kaitsega seotud tervishoiuteenused
+# § 6¹. Ravikindlustusega hõlmamata isikule rahvastiku tervise kaitseks osutatavad tervishoiuteenused
 
-(1) Ravikindlustusega hõlmamata isikul on õigus saada käesoleva paragrahvi lõike 3 alusel kehtestatud tervishoiuteenuseid, mille eesmärk on tagada rahvatervise kaitse.
+(1) Ravikindlustusega hõlmamata isikul on õigus saada käesoleva paragrahvi lõike 3 alusel kehtestatud tervishoiuteenuseid, mille eesmärk on tagada rahvastiku tervise kaitse.
 
-(2) Ravikindlustusega hõlmamata isiku rahvatervise kaitsega seotud tervishoiuteenuste kulud tasutakse Tervisekassa eelarvest Tervisekassa tervishoiuteenuste loetelus sätestatud alustel, tingimustel ja korras.
+(2) Ravikindlustusega hõlmamata isikule rahvastiku tervise kaitseks osutatavate tervishoiuteenuste kulud tasutakse Tervisekassa eelarvest Tervisekassa tervishoiuteenuste loetelus sätestatud alustel, tingimustel ja korras.
 
-(3) Valdkonna eest vastutav minister kehtestab määrusega ravikindlustusega hõlmamata isikule osutatavate rahvatervise kaitsega seotud tervishoiuteenuste loetelu, kuulates enne ära Tervisekassa nõukogu arvamuse.
+(3) Ravikindlustusega hõlmamata isikule rahvastiku tervise kaitseks osutatavate tervishoiuteenuste loetelu kehtestab valdkonna eest vastutav minister määrusega, kuulates enne ära Tervisekassa nõukogu arvamuse.

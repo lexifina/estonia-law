@@ -10,6 +10,6 @@
 
 - 3) isiku suhtes kehtib Eesti poolt kohaldatud sissesõidukeeld ja
 
-- 4) isik võib kujutada ohtu avalikule korrale, riigi julgeolekule, rahvusvahelistele suhetele või rahva tervisele.
+- 4) isik võib kujutada ohtu avalikule korrale, riigi julgeolekule, rahvusvahelistele suhetele või rahvastiku tervisele.
 
 (3) Perekonnaliikmele viisa andmisest keeldumist põhjendatakse ning viisa andmisest keeldumise põhjus ja sellega seonduvad asjaolud tehakse isikule teatavaks ulatuses, mis ei ole vastuolus Euroopa Liidu mis tahes liikmesriigi avaliku korra või riigi julgeoleku tagamise vajadusega.

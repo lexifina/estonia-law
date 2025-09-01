@@ -2,7 +2,7 @@
 
 Riiklikku järelevalvet biotsiididele ja biotsiidi sisaldavatele toodetele ning nende turul kättesaadavaks tegemisele ja kasutamisele käesoleva seaduse ja selle alusel kehtestatud õigusaktide ning biotsiidimäärusega sätestatud nõuete täitmise üle teostavad:
 
-- 1) Terviseamet – biotsiidi ja biotsiidiga töödeldud toote kättesaadavaks tegemisele kehtestatud nõuete täitmise üle, biotsiidile ja biotsiidiga töödeldud tootele kehtestatud nõuete täitmise üle ja biotsiidi kasutamise üle kutselise kahjulike organismide tõrje teenuse osutaja juures ning rahvatervise seaduse ja tervishoiuteenuste korraldamise seadusega reguleeritud valdkondades;
+- 1) Terviseamet – biotsiidi ja biotsiidiga töödeldud toote kättesaadavaks tegemisele kehtestatud nõuete täitmise üle, biotsiidile ja biotsiidiga töödeldud tootele kehtestatud nõuete täitmise üle ja biotsiidi kasutamise üle kutselise kahjulike organismide tõrje teenuse osutaja juures ning rahvatervishoiu seaduse ja tervishoiuteenuste korraldamise seadusega reguleeritud valdkondades;
 
 - 2) Tarbijakaitse ja Tehnilise Järelevalve Amet – käesoleva seaduse § 32 lõikega 8 kehtestatud märgistamise nõuete täitmise üle muudes õigusaktides sätestatud Tarbijakaitse ja Tehnilise Järelevalve Ameti järelevalveobjektidel;
 

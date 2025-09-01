@@ -6,7 +6,7 @@ Tegevusluba antakse, kui:
 
 - 2) noortelaagri põhimäärus vastab käesolevas seaduses sätestatud nõuetele;
 
-- 3) noorte- ja projektlaagril on olemas tegevuseks vajalikud ruumid (hooned), sisustus ja maa-ala, mis vastavad tervisekaitse-, tuleohutus- ja päästenõuetele;
+- 3) noorte- ja projektlaagril on olemas tegevuseks vajalikud ruumid ja hooned, sisustus ja maa-ala, mis vastavad elukeskkonna-, tuleohutus- ja päästenõuetele, ning toitlustamine vastab noorte- ja projektlaagris toitlustamisele kehtestatud nõuetele;
 
 - 4) noorte- ja projektlaager vastab käesolevas seaduses noorte- ja projektlaagri pidamisele kehtestatud nõuetele;
 

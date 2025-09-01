@@ -16,7 +16,7 @@
 
 - 2⁵) kuulanud ära juhatuse arvamuse, teeb valdkonna eest vastutavale ministrile ettepaneku kiirabi eest tasumise korra, kiirabibrigaadi pidajale makstava tasu arvutamise metoodika ja kiirabi hinna ning meditsiinilise kaugkonsultatsiooni teenuse eest makstava tasu arvutamise metoodika ja selle teenuse hinna kehtestamiseks või selle muutmiseks;
 
-- 2⁶) annab valdkonna eest vastutavale ministrile arvamuse ravikindlustusega hõlmamata isikule osutatavate rahvatervise kaitsega seotud tervishoiuteenuste loetelu kehtestamise või selle muutmise kohta;
+- 2⁶) annab valdkonna eest vastutavale ministrile arvamuse ravikindlustusega hõlmamata isikule osutatavate rahvastiku tervise kaitsega seotud tervishoiuteenuste loetelu kehtestamise või selle muutmise kohta;
 
 - 2⁷) teeb valdkonna eest vastutavale ministrile ettepaneku arst-residendi tööjõukulu arvutamise ja baasasutusele hüvitamise aluste kehtestamiseks või muutmiseks;
 

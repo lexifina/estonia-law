@@ -1,6 +1,6 @@
 # § 52⁵. Viibimisõiguse ja elamisõiguse piiramine
 
-(1) Kui käesolevast seadusest ei tulene teisiti, võib Euroopa Liidu kodaniku või tema perekonnaliikme viibimis- või elamisõigust piirata üksnes juhul, kui on põhjendatud alust arvata, et ta ohustab avalikku korda, riigi julgeolekut või rahvatervist.
+(1) Kui käesolevast seadusest ei tulene teisiti, võib Euroopa Liidu kodaniku või tema perekonnaliikme viibimis- või elamisõigust piirata üksnes juhul, kui on põhjendatud alust arvata, et ta ohustab avalikku korda, riigi julgeolekut või rahvastiku tervist.
 
 (2) Viibimis- või elamisõigust ei piirata põhjusel, et Euroopa Liidu kodaniku või tema perekonnaliikme isikut tõendav dokument, elukoha registreerimise tõend, isikut tõendavate dokumentide seaduse alusel välja antud isikutunnistus või elamisloakaart on kehtetu. Viibimis- või elamisõigust ei piirata majanduslikel eesmärkidel.
 

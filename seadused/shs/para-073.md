@@ -14,6 +14,6 @@
 
 (5) Kogukonnas elamise teenust, päeva- ja nädalahoiuteenust ning ööpäevaringset erihooldusteenust saama suunatud isiku omaosaluse maksimaalne maksumus kehtestatakse igaks eelarveaastaks riigieelarvega.
 
-(6) Kui kokkuleppel erihoolekandeteenust saama suunatud isikuga toimub majutamine ja toitlustamine paremates tingimustes, kui on kindlaks määratud rahvatervise seaduse alusel kehtestatud kogukonnas elamise teenuse, päeva- ja nädalahoiuteenuse või ööpäevaringse erihooldusteenuse tervisekaitsenõuetes, võib erihoolekandeteenuse osutaja võtta isikult maksimaalsest suuremat tasu. Tasu peab olema vastavuses pakutavate lisahüvede väärtusega.
+(6) Kui kokkuleppel erihoolekandeteenust saama suunatud isikuga toimub majutamine ja toitlustamine paremates tingimustes, kui on õigusaktides nõutud, võib erihoolekandeteenuse osutaja võtta isikult maksimaalsest suuremat tasu. Tasu peab olema vastavuses pakutavate lisahüvede väärtusega.
 
 (7) Erihoolekandeteenust saama suunatud isikul on õigus nõuda teenuseosutajalt majutamist ja toitlustamist tervisekaitsenõuetes sätestatud erihoolekandeteenusele kehtestatud miinimumnõuete kohaselt.

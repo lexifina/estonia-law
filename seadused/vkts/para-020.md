@@ -22,7 +22,7 @@
 
 (2¹) Käesoleva paragrahvi lõike 2 punktis 4 nimetatud ärakirjade esitamise nõuet ei käsitata nõudena esitada dokument, mille puudumine toob kaasa uue tähtaja määramise ning taotluse võimaliku läbi vaatamata jätmise.
 
-(3) Pädeval asutusel on õigus saada välisriigi pädevalt asutuselt teavet taotleja välisriigis töötamise seaduslikkuse, käitumise ning kutsealaga seonduvate distsiplinaar- ja kriminaalkaristuste olemasolu või puudumise kohta. Samuti on pädeval asutusel õigus saada välisriigi pädevalt asutuselt või juhul, kui ametikoht või kutseala on välisriigis reguleerimata, tugikeskuselt teavet taotleja hariduse kohta ulatuses, mis on vajalik selleks, et hinnata olulisi erinevusi, mis võivad olla ohtlikud rahvatervisele või -ohutusele.
+(3) Pädeval asutusel on õigus saada välisriigi pädevalt asutuselt teavet taotleja välisriigis töötamise seaduslikkuse, käitumise ning kutsealaga seonduvate distsiplinaar- ja kriminaalkaristuste olemasolu või puudumise kohta. Samuti on pädeval asutusel õigus saada välisriigi pädevalt asutuselt või juhul, kui ametikoht või kutseala on välisriigis reguleerimata, tugikeskuselt teavet taotleja hariduse kohta ulatuses, mis on vajalik selleks, et hinnata olulisi erinevusi, mis võivad olla ohtlikud rahvastiku tervisele ja vähendada rahvastiku ohutust.
 
 (4) Kiireloomulistel juhtudel, kui taotlejal ei olnud mõjuvatel põhjustel võimalik pädevat asutust enne ajutiselt töötama asumist teavitada, teavitab taotleja pädevat asutust ajutisest töötamisest tagantjärele ning esitab käesoleva paragrahvi lõigetes 1 ja 2 nimetatud teatise ja dokumendid viivitamata pärast ajutiselt töötama asumist.
 

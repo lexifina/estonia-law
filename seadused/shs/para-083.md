@@ -30,7 +30,7 @@
 
 - 12) koostama statistilisi aruandeid erihoolekandeteenuste kohta käesoleva seaduse § 11 lõike 4 alusel kehtestatud korras ja esitama need Sotsiaalkindlustusametile;
 
-- 13) tagama erihoolekandeteenuse osutamise, teenuse osutamiseks vajalike ruumide ja maa-ala vastavuse rahvatervise seaduse alusel kehtestatud erihoolekandeteenuste tervisekaitsenõuetele, kui teenust osutatakse teenuseosutaja omandis või kasutuses oleval maa-alal või ruumides.
+- 13) tagama erihoolekandeteenuse osutamise, teenuse osutamise koha ja toitlustamise vastavuse käesolevas seaduses ja rahvatervishoiu seaduses sätestatud ning nende alusel kehtestatud nõuetele.
 
 (2) Erihoolekandeteenuse osutaja kogutavate ja säilitatavate dokumentide loetelu kehtestab valdkonna eest vastutav minister määrusega.
 

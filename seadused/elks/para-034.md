@@ -4,7 +4,7 @@
 
 - 1) perekonnaliikme sooviavalduse alusel,
 
-- 2) kui on põhjendatud alust arvata, et perekonnaliige ohustab avalikku korda, riigi julgeolekut või rahvatervist või
+- 2) kui on põhjendatud alust arvata, et perekonnaliige ohustab avalikku korda, riigi julgeolekut või rahvastiku tervist või
 
 - 3) kui perekonnaliige või Euroopa Liidu kodanik, kelle juurde elama asumiseks tähtajaline elamisõigus anti, on kuritarvitanud selles seaduses ettenähtud õigusi või kasutanud pettust eesmärgiga võimaldada perekonnaliikmel omandada Eestis tähtajalist elamisõigust.
 

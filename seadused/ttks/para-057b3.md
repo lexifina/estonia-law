@@ -12,4 +12,4 @@
 
 - 4) vältida hinnangute kordamist;
 
-- 5) anda vajaduse korral Sotsiaalministeeriumile, Tervisekassale, Terviseametile, Ravimiametile ja Tervise Arengu Instituudile arvamus hüvitatavate tervishoiuteenuste, meditsiiniseadmete ja ravimite loetelu koostamisel, ravimite ja immuunpreparaatide hankimisel ning rahvatervise programmide koostamisel.
+- 5) anda vajaduse korral Sotsiaalministeeriumile, Tervisekassale, Terviseametile, Ravimiametile ja Tervise Arengu Instituudile arvamus hüvitatavate tervishoiuteenuste, meditsiiniseadmete ja ravimite loetelu koostamisel, ravimite ja immuunpreparaatide hankimisel ning rahvatervishoiu programmide koostamisel.

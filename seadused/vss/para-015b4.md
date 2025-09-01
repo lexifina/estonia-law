@@ -36,6 +36,6 @@
 
 (8) Kui välismaalane paigutatakse vanglasse või arestimajja, eraldatakse ta vanglakaristust kandvatest kinnipeetavatest, eelvangistust kandvatest vahistatutest ja aresti kandvatest isikutest. Vanglasse või arestimajja paigutatud välismaalase kinnipidamisele kohaldatakse vangistusseaduses vanglas või arestimajas kinnipidamise kohta sätestatut, arvestades käesolevas paragrahvis sätestatud erisusi.
 
-(9) Hädaolukorras kinnipeetud perekonnaliikmed paigutatakse esimesel võimalusel kokku, välja arvatud juhul, kui perekonnaliikme eraldi kinnipidamine on vajalik teiste isikute, rahvatervise, avaliku korra või riigi julgeoleku kaitseks. Perekonna privaatsus tagatakse võimalikult suurel määral.
+(9) Hädaolukorras kinnipeetud perekonnaliikmed paigutatakse esimesel võimalusel kokku, välja arvatud juhul, kui perekonnaliikme eraldi kinnipidamine on vajalik teiste isikute, rahvastiku tervise, avaliku korra või riigi julgeoleku kaitseks. Perekonna privaatsus tagatakse võimalikult suurel määral.
 
 (10) Hädaolukorra lahendamist juhtiv asutus määrab erakorraliste meetmete kohaldamise alguse ja lõpu kuupäeva ning teavitab sellest viivitamata Euroopa Komisjoni.

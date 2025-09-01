@@ -10,6 +10,6 @@
 
 - 2) ühise koolitusraamistiku kasutuselevõtt mõjutaks negatiivselt Eesti haridussüsteemi ja -korraldust;
 
-- 3) ühine koolitusraamistik erineb oluliselt Eesti asjaomasest õppekavast ning ohustab märkimisväärselt avalikku korda, avalikku julgeolekut, rahvatervist, tarbijate turvalisust või keskkonnakaitset.
+- 3) ühine koolitusraamistik erineb oluliselt Eesti asjaomasest õppekavast ning ohustab märkimisväärselt avalikku korda, avalikku julgeolekut, rahvastiku tervist, tarbijate turvalisust või keskkonnakaitset.
 
 (4) Konkreetse reguleeritud ametikoha ja kutseala ühise koolitusraamistiku täpsemad tingimused ja korra kehtestab Euroopa Komisjon rakendusmäärusega Euroopa Parlamendi ja nõukogu direktiivi 2005/36/EÜ artikli 49a lõike 4 alusel.

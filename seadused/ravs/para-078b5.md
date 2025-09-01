@@ -24,7 +24,7 @@
 
 (7) Kui müügiloa hoidja kavatseb esitada ravimi kasutamisega seotud riskide kohta avaliku teate, tuleb sellest viivitamata informeerida Ravimiametit, Euroopa Ravimiametit ja Euroopa Komisjoni. Avalikkusele esitatav ohutusalane teave peab olema objektiivne, ei tohi eksitada ega sisaldada ravimireklaami.
 
-(8) Ravimiamet teavitab Euroopa Ravimiametit, teiste liikmesriikide pädevaid asutusi ja Euroopa Komisjoni vähemalt 24 tundi ette kavatsusest avalikustada teavet ravimi kasutamisega seotud riskide kohta, välja arvatud juhul, kui avalikkust on rahvatervise kaitseks vaja informeerida viivitamata. Avalikustatavast teabest eemaldatakse teave, mis võib kahjustada ärisaladust, ja isikuandmed, mille avaldamine ei ole inimeste tervise kaitse seisukohalt oluline.
+(8) Ravimiamet teavitab Euroopa Ravimiametit, teiste liikmesriikide pädevaid asutusi ja Euroopa Komisjoni vähemalt 24 tundi ette kavatsusest avalikustada teavet ravimi kasutamisega seotud riskide kohta, välja arvatud juhul, kui avalikkust on rahvastiku tervise kaitseks vaja informeerida viivitamata. Avalikustatavast teabest eemaldatakse teave, mis võib kahjustada ärisaladust, ja isikuandmed, mille avaldamine ei ole inimeste tervise kaitse seisukohalt oluline.
 
 (9) Ohu ilmnemisel inimese või looma elule või tervisele või keskkonnale edastab müügiloa hoidja asjakohase teabe ravimi väljakirjutamise õigusega isikutele, kooskõlastades teabe sisu ja selle edastamise plaani enne Ravimiametiga. Ravimiametil on õigus nõuda müügiloa hoidjalt nimetatud teabe edastamist ravimi väljakirjutamise õigusega isikutele, proviisoritele ja farmatseutidele, kui see on vajalik ravimi ohutu ja efektiivse kasutamise tagamiseks.
 

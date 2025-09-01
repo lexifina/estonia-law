@@ -2,7 +2,7 @@
 
 (1) Kinnise lasteasutuse teenuse osutajal on järgmised ülesanded:
 
-- 1) lapse majutamine ja toitlustamine vastavalt rahvatervise seaduse alusel kehtestatud tervisekaitsenõuetele;
+- 1) lapse majutamine ja toitlustamine;
 
 - 2) ööpäevaringse toe ja järelevalve tagamine, et ennetada lapse omavolilist lahkumist teenuse osutamise kohast ning lapse käitumisest lapsele endale või teistele tulenevaid ohte;
 
@@ -24,7 +24,7 @@
 
 (5) Käesoleva paragrahvi lõike 4 punktis 2 sätestatud eraldamisele kohaldatakse käesoleva seaduse § 107 lõigetes 7–9 sätestatud nõudeid.
 
-(6) Käesolevas paragrahvis sätestatud nõuete täitmine tagatakse teenuseosutaja kehtestatud sisekorraeeskirjaga, milles sätestatakse vähemalt:
+(6) Käesoleva paragrahvi lõigetes 1–5 sätestatud nõuete täitmine tagatakse teenuseosutaja kehtestatud sisekorraeeskirjaga, milles sätestatakse vähemalt:
 
 - 1) telefoni ja interneti kasutamise, kirjade saatmise, külaliste vastuvõtmise, kodukülastuse ning väljaspool teenuse osutamise kohta viibimise kord;
 
@@ -35,3 +35,5 @@
 - 4) lapse individuaalse tegevuskava koostamise ja uuendamise ning selle alusel arendavate ja toetavate tegevuste läbiviimise kord;
 
 - 5) lasteasutusse saabumisel lapsele kehtiva sisekorraeeskirja tutvustamise ning teenuse saamise ajal sisekorraeeskirja uuendamise, lapse individuaalsetele vajadustele kohandamise ning lapse arvamuse küsimise ja sellega arvestamise kord.
+
+(7) Kinnise lasteasutuse teenust saava lapse elukeskkond ja toitlustamine peavad vastama rahvatervishoiu seaduse §-des 21 ja 22 sätestatud ning nende alusel kehtestatud nõuetele.

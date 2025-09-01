@@ -12,6 +12,6 @@
 
 (6) Ümbermatmiseks vajalikest töödest teavitatakse selle kinnistu omanikku, millel säilmed asuvad, vähemalt seitse päeva ette. Seda ei ole vaja teha nende säilmete ümbermatmisel, mis asuvad riigimaal.
 
-(7) Ümbermatmiseks ei ole vaja Terviseameti luba, kui lähtuvalt säilmete vanusest ei kujuta nende ümbermatmine rahvatervise seisukohast ohtu. Esimese ja Teise maailmasõja ning Eesti Vabadussõja ajal surnud isikute säilmete ümbermatmiseks ei ole säilmete vanuse tõttu Terviseameti luba vaja.
+(7) Ümbermatmiseks ei ole vaja Terviseameti luba, kui lähtuvalt säilmete vanusest ei kujuta nende ümbermatmine rahvastiku tervisele ohtu. Esimese ja Teise maailmasõja ning Eesti Vabadussõja ajal surnud isikute säilmete ümbermatmiseks ei ole säilmete vanuse tõttu Terviseameti luba vaja.
 
 (8) Ümbermatmistöid teinud isik koostab tehtud tööde aruande.

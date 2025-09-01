@@ -44,4 +44,4 @@
 
 - 2) ravimite Euroopa Liidu retsepti alusel apteekidest väljastamise tingimused ja korra.
 
-(8) Valdkonna eest vastutav minister võib kehtestada määrusega rahvatervise kaitse huvides piiranguid Euroopa Liidu retsepti alusel väljastatavate ravimite ja ravimirühmade kaupa.
+(8) Valdkonna eest vastutav minister võib kehtestada määrusega rahvastiku tervise kaitse huvides piiranguid Euroopa Liidu retsepti alusel väljastatavate ravimite ja ravimirühmade kaupa.

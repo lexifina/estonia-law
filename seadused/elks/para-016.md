@@ -1,6 +1,6 @@
 # § 16. Euroopa Liidu kodaniku tähtajalise elamisõiguse lõpetamine
 
-(1) Euroopa Liidu kodaniku tähtajaline elamisõigus Eestis lõpetatakse, kui on põhjendatud alust arvata, et ta ohustab avalikku korda, riigi julgeolekut või rahvatervist.
+(1) Euroopa Liidu kodaniku tähtajaline elamisõigus Eestis lõpetatakse, kui on põhjendatud alust arvata, et ta ohustab avalikku korda, riigi julgeolekut või rahvastiku tervist.
 
 (2) Euroopa Liidu kodaniku tähtajaline elamisõigus Eestis lõpetatakse Politsei- ja Piirivalveameti otsusega.
 

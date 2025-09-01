@@ -1,6 +1,6 @@
 # § 3. Kohustuslikud mõõtühikud
 
-(1) Kohustuslikud mõõtühikud on rahvusvahelise mõõtühikute süsteemi (SI) mõõtühikud, mida tuleb kasutada majandustegevuses, rahvatervise ja avaliku ohutuse valdkonnas, haldustegevuses ning standardimisel.
+(1) Kohustuslikud mõõtühikud on rahvusvahelise mõõtühikute süsteemi (SI) mõõtühikud, mida tuleb kasutada majandustegevuses, rahvatervishoiu ja avaliku ohutuse valdkonnas, haldustegevuses ning standardimisel.
 
 (2) Kohustuslikku mõõtühikut kohaldatakse mõõtühiku abil väljendatud suuruse väärtuse, mõõtevahendi ja mõõtetulemuse suhtes.
 

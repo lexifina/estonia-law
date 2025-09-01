@@ -8,7 +8,7 @@ Sotsiaalse rehabilitatsiooni teenuse osutaja, kes osutab sotsiaalse rehabilitats
 
 - 3)
 
-- 4) tagama, et teenuse osutamise koht vastab tuleohutuse ja tervisekaitse nõuetele;
+- 4) tagama, et teenuse osutamise koht vastab tuleohutuse nõuetele;
 
 - 5) tagama teenuse osutamise kohale juurdepääsu ehitusseadustiku § 11 lõike 4 alusel kehtestatud nõuete kohaselt;
 

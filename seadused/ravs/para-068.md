@@ -14,6 +14,6 @@
 
 (6) Müügiloa taotluse menetlemise peatamise korral käesoleva paragrahvi lõikes 5 nimetatud asjaoludel ei kohaldata müügiloa taotluse menetlemisele käesoleva paragrahvi lõigetes 2–4 sätestatut. Käesoleva paragrahvi lõikes 5 nimetatud pädeva asutuse koostatud hinnanguaruande põhjal tekkinud küsimustes pöördub Ravimiamet hinnanguaruande koostanud pädeva asutuse poole.
 
-(7) Ravimiamet tunnustab Euroopa Majanduspiirkonna liikmesriigi pädeva asutuse hinnangut ravimi efektiivsusele, ohutusele ja kvaliteedile, välja arvatud, kui on täiendavaid andmeid, et ravimile müügiloa andmine võib ohustada rahvatervist, veterinaarravimi korral looma või inimese tervist.
+(7) Ravimiamet tunnustab Euroopa Majanduspiirkonna liikmesriigi pädeva asutuse hinnangut ravimi efektiivsusele, ohutusele ja kvaliteedile, välja arvatud, kui on täiendavaid andmeid, et ravimile müügiloa andmine võib ohustada rahvastiku tervist, veterinaarravimi korral looma või inimese tervist.
 
 (8) Kui Ravimiamet või müügiloa taotlemise menetlemise protseduuris osalevad teiste liikmesriikide pädevad asutused ei tunnusta hinnanguaruannet, lahendatakse lahkarvamused Euroopa Parlamendi ja nõukogu direktiivis 2001/83/EÜ inimtervishoius kasutatavate ravimite ühenduse eeskirjade kohta (EÜT L 311, 28. 11. 2001, lk 67–128) ettenähtud korras. Ravimiamet järgib oma lõpliku otsuse tegemisel Euroopa Ravimiameti juures asuva inimestel kasutatavate ravimite komitee ja Euroopa Komisjoni otsust.

@@ -1,6 +1,6 @@
 # § 52⁴. Lahkumiskohustus
 
-(1) Euroopa Liidu kodanik või tema perekonnaliige on kohustatud Eestist lahkuma, kui ta ohustab avalikku korda, riigi julgeolekut või rahvatervist.
+(1) Euroopa Liidu kodanik või tema perekonnaliige on kohustatud Eestist lahkuma, kui ta ohustab avalikku korda, riigi julgeolekut või rahvastiku tervist.
 
 (2) Euroopa Liidu kodaniku perekonnaliige on kohustatud Eestist lahkuma, kui:
 

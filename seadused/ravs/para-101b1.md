@@ -14,7 +14,7 @@
 
 - 5) kohustada ravimi müügiloa hoidjat või hulgimüüjat teavitama avalikkust või tervishoiutöötajaid ravimiga seotud ohtudest;
 
-- 6) kohustada käesoleva seaduse § 10² lõikes 4 nimetatud mittetulunduslikku juriidilist isikut mõistliku aja jooksul võimaldama müügiloa hoidjal turustada turvaelementidega ravimit, kui see on vajalik rahvatervise kaitse kaalutustel, kui on põhjendatud oht nimetatud ravimi kättesaadavusele ja kui samaväärse toimeainega ravimit ei turustata.
+- 6) kohustada käesoleva seaduse § 10² lõikes 4 nimetatud mittetulunduslikku juriidilist isikut mõistliku aja jooksul võimaldama müügiloa hoidjal turustada turvaelementidega ravimit, kui see on vajalik rahvastiku tervise kaitse kaalutustel, kui on põhjendatud oht nimetatud ravimi kättesaadavusele ja kui samaväärse toimeainega ravimit ei turustata.
 
 (2) Ravimiametil on õigus riikliku ja haldusjärelevalve teostamisel teha vajaduse korral kontrolloste isikule ette teatamata.
 
