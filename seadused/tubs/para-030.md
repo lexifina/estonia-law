@@ -20,7 +20,9 @@
 
 - 8) ettevõtte kontoriruumis ja muudes üldkasutatavates ruumides;
 
-- 9) spordihoones ning spordi- ja puhkerajatises.
+- 9) spordihoones ning spordi- ja puhkerajatises;
+
+- 10) varjupaigateenuse ja turvakoduteenuse osutamise ruumides.
 
 (3) Suitsetamisruum on ehitises või sõidukis asuv ruum, mille kohta kehtivad järgmised nõuded:
 

@@ -16,6 +16,6 @@
 
 (7) Käesoleva paragrahvi lõigetes 1, 4, 5 ja 6 nimetatud teabe edastamise kord ja edastatavate andmete koosseis kehtestatakse valdkonna eest vastutava ministri määrusega.
 
-(8) Rahvusvahelises kokkuleppes nimetatud ohutegurite või piiriüleste terviseohtude tuvastamisest on Terviseamet kohustatud Maailma Terviseorganisatsioonile teatama ohuteguri või rahvatervist ohustava sündmuse tuvastamisest alates 24 tunni jooksul.
+(8) Rahvusvahelises kokkuleppes nimetatud ohutegurite või piiriüleste terviseohtude tuvastamisest on Terviseamet kohustatud Maailma Terviseorganisatsioonile teatama ohuteguri või rahvastiku tervist ohustava sündmuse tuvastamisest alates 24 tunni jooksul.
 
 (9) Euroopa Liidu Komisjoni koostatud loetelusse kuuluvate nakkushaiguste diagnoosimise on Terviseamet kohustatud tegema teatavaks Euroopa Liidu nakkushaiguste epidemioloogilise järelevalve ja tõrje asutusele.
