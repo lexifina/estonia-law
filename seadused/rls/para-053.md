@@ -1,8 +1,8 @@
-# § 53. Erakooliseaduse, põhikooli- ja gümnaasiumiseaduse ning koolieelse lasteasutuse seaduse alusel koolitusloa või tegevusloa taotluse, kõrgharidusseaduse alusel erakooli kõrgharidustaseme õppeõiguse saamise taotluse ning erakooliseaduse ja kutseõppeasutuse seaduse alusel kutseõppe läbiviimise õiguse saamise taotluse läbivaatamine
+# § 53. Erakooliseaduse ning põhikooli- ja gümnaasiumiseaduse alusel koolitusloa või tegevusloa taotluse, kõrgharidusseaduse alusel erakooli kõrgharidustaseme õppeõiguse saamise taotluse ning erakooliseaduse ja kutseõppeasutuse seaduse alusel kutseõppe läbiviimise õiguse saamise taotluse läbivaatamine
 
 (1) Koolitusloa või tegevusloa taotluse läbivaatamise eest tasutakse riigilõivu:
 
-- 1) alushariduse puhul 500 eurot;
+- 1) [Kehtetu]
 
 - 2) põhihariduse puhul 500 eurot kooliastme kohta;
 

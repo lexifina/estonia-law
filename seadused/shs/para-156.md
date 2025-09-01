@@ -10,7 +10,7 @@
 
 (3²) Kohaliku omavalitsuse üksus võib kasutada käesoleva paragrahvi lõikes 3¹ nimetatud toetust, et osutada suure hooldus- ja abivajadusega lapsele ja tema perele teenuseid, mis toetavad abivajava lapse toimetulekut, ennetavad abivajaduse süvenemist ning aitavad vähendada perekonna hoolduskoormust.
 
-(3³) Suure hooldus- ja abivajadusega isiku puhul võib tema 18-aastaseks saamise aastal käesoleva paragrahvi lõikes 3¹ nimetatud toetust kasutada kuni kalendriaasta lõpuni.
+(3³) Suure hooldus- ja abivajadusega lapse puhul võib käesoleva paragrahvi lõikes 3¹ nimetatud toetust kasutada kuni lapse 18-aastaseks saamiseni. Põhikoolis, gümnaasiumis või kutseõppe tasemeõppes õppiva või Haridus- ja Teadusministeeriumi hallatava riigiasutuse statsionaarse õppega täienduskoolituse kursuse nimekirja arvatud keskhariduseta lapse puhul võib toetust kasutada jooksva õppeaasta või täienduskoolituse kursuse lõppemiseni või õpilase kooli või täienduskoolituse kursuse nimekirjast väljaarvamiseni.
 
 (3⁴) [Kehtetu]
 

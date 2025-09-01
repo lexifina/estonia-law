@@ -58,7 +58,7 @@ Käesoleva seaduse tähenduses:
 
 - 26) kõrvalepööre on parem- või vasakpööre;
 
-- 26¹) lasterühm on koolieelse lasteasutuse laste ja esimese kooliastme õpilaste rühm;
+- 26¹) lasterühm on lastehoiulaste, lasteaialaste ja põhikooli esimese kooliastme õpilaste rühm;
 
 - 27) liikleja on isik, kes osaleb liikluses jalakäija või juhina;
 

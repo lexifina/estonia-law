@@ -10,7 +10,7 @@
 
 - 4) pakkuda isikut häirival viisil talle kaupa või teenust või häirival viisil kerjata või müüa kaupa või osutada teenust viisil, mis ülemäära häirib tegevuskoha läheduses viibivaid inimesi;
 
-- 5) tarbida alkoholi ühissõidukipeatuses, teeliikluses osalevas avalikus kasutuses olevas ühissõidukis, koolieelse lasteasutuse, lasteaia-algkooli, põhikooli, gümnaasiumi, kutseõppeasutuse, huvialakooli, noortelaagri, tervishoiuteenuse osutaja ning hoolekandeasutuse ehitises ja territooriumil või selle osas õppe- ja kasvatustegevuse või tervishoiuteenuse osutamise ajal, samuti lastele suunatud avalikul kogunemisel;
+- 5) tarbida alkoholi ühissõidukipeatuses, teeliikluses osalevas avalikus kasutuses olevas ühissõidukis, lastehoiu, lasteaia, lasteaia-algkooli, põhikooli, gümnaasiumi, kutseõppeasutuse, huvialakooli, noortelaagri, tervishoiuteenuse osutaja ning hoolekandeasutuse ehitises ja territooriumil või selle osas õppe- ja kasvatustegevuse või tervishoiuteenuse osutamise ajal, samuti lastele suunatud avalikul kogunemisel;
 
 - 6) magada või telkida viisil, mis oluliselt häirib teisel isikul koha sihipärast kasutamist;
 

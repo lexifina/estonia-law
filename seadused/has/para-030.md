@@ -2,4 +2,4 @@
 
 (1) Riigiharidusasutused alluvad Haridus- ja Teadusministeeriumile või mõnele teisele täidesaatvale riigivõimuorganile, munitsipaalharidusasutused alluvad kohalikule omavalitsusele.
 
-(2) Erakoolid alluvad neid asutanud juriidilisele või füüsilisele isikule.
+(2) Eralastehoiud, eralasteaiad ja erakoolid alluvad need asutanud juriidilistele või füüsilistele isikutele.

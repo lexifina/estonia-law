@@ -6,7 +6,7 @@
 
 - 1) on omandanud erialase kõrghariduse ning asub 18 kuu jooksul pärast kõrghariduse omandamist esmakordselt tööle kooli logopeedina, eripedagoogina, koolipsühholoogina või sotsiaalpedagoogina. Tugispetsialisti lähtetoetust võib taotleda nelja kuu jooksul pärast erialase kõrghariduse omandamist ka tugispetsialist, kes asus esmakordselt logopeedina, eripedagoogina, koolipsühholoogina või sotsiaalpedagoogina tööle erialase kõrghariduse omandamise ajal või sellele vahetult eelnenud kõrgharidustasemel toimunud õppe käigus, tingimusel et eelnevate õpingute lõpetamise ja erialase kõrghariduse õpingute alustamise vahele jäi kuni üks aasta;
 
-- 2) töötab vähemalt 0,5 ametikohaga koolis logopeedina, eripedagoogina, koolipsühholoogina või sotsiaalpedagoogina, kusjuures 0,5 ametikoha arvestamisel loetakse selle hulka ka samaaegne töötamine kutseõppeasutuses tugispetsialistina;
+- 2) töötab vähemalt 0,5 ametikohaga koolis logopeedina, eripedagoogina, koolipsühholoogina või sotsiaalpedagoogina, kusjuures 0,5 ametikoha hulka loetakse ka samal ajal töötamine lasteaias, lastehoius või kutseõppeasutuses tugispetsialistina;
 
 - 3) vastab ametikohale esitatavatele kvalifikatsiooninõuetele ning
 

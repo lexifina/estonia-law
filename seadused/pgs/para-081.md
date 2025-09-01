@@ -26,6 +26,6 @@
 
 (5) Kooli pidamise üleandmisel tagab uus kooli pidaja õpilastele võimaluse jätkata üldhariduse omandamist samas koolis.
 
-(6) Kooli pidamine antakse üle pärast viimase õppeveerandi lõppu. Kooli pidamise üleandmise otsusest teatatakse kooli õpilastele, vanematele ja töötajatele hiljemalt kaks kuud enne uue õppeaasta algust.
+(6) Kooli pidamine antakse üle pärast viimase õppeveerandi lõppu. Kooli pidamise üleandmise otsusest teatatakse kooli õpilastele, seaduslikele esindajatele ja töötajatele hiljemalt kaks kuud enne uue õppeaasta algust.
 
-(7) Ühe asutusena tegutseva üldhariduskooli ja lasteasutuse ning üldhariduskooli ja huvikooli pidamise üleandmine teisele vallale või linnale toimub käesolevas paragrahvis sätestatud korras.
+(7) Ühe asutusena tegutseva üldhariduskooli ja lasteaia ning üldhariduskooli ja huvikooli pidamise üleandmine teisele vallale või linnale toimub käesolevas paragrahvis sätestatud korras.

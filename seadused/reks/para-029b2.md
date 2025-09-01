@@ -24,7 +24,7 @@
 
 (6) Toto reklaam on keelatud:
 
-- 1) koolieelse lasteasutuse, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, noorte püsilaagri ja noorte projektlaagri kasutuses olevas ehitises, ehitisel, territooriumil ning nende vahetus läheduses, lastele suunatud veebilehel, peamiselt lastele suunatud ürituse toimumise kohas ja ajal ning sellise ürituse pääsmel;
+- 1) lastehoiu, lasteaia, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, noorte püsilaagri ja noorte projektlaagri kasutuses olevas ehitises, ehitisel, territooriumil ning nende vahetus läheduses, lastele suunatud veebilehel, peamiselt lastele suunatud ürituse toimumise kohas ja ajal ning sellise ürituse pääsmel;
 
 - 2) tele- ja raadioprogrammis;
 
@@ -34,13 +34,13 @@
 
 (7) Osavusmängu reklaam on keelatud:
 
-- 1) koolieelse lasteasutuse, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, noorte püsilaagri ja noorte projektlaagri kasutuses olevas ehitises, ehitisel, territooriumil ja nende vahetus läheduses, lastele suunatud veebilehel ning peamiselt lastele suunatud tele- ja raadiosaadete eel ja ajal;
+- 1) lastehoiu, lasteaia, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, noorte püsilaagri ja noorte projektlaagri kasutuses olevas ehitises, ehitisel, territooriumil ja nende vahetus läheduses, lastele suunatud veebilehel ning peamiselt lastele suunatud tele- ja raadiosaadete eel ja ajal;
 
 - 2) ajalehe ning ajakirja esi- ja tagaküljel, välja arvatud juhul, kui see on avaldatud koos sponsorteatega;
 
 - 3) välireklaamina, välja arvatud juhul, kui see on avaldatud koos sponsorteatega.
 
-(8) Loterii reklaam on keelatud koolieelse lasteasutuse, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, noorte püsilaagri ja noorte projektlaagri kasutuses olevas ehitises, ehitisel, territooriumil ning nende vahetus läheduses, lastele suunatud veebilehel, peamiselt lastele suunatud tele- ja raadiosaadete eel ja ajal ning peamiselt lastele suunatud ürituse toimumise kohas ja ajal ning sellise ürituse pääsmel.
+(8) Loterii reklaam on keelatud lastehoiu, lasteaia, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, noorte püsilaagri ja noorte projektlaagri kasutuses olevas ehitises, ehitisel, territooriumil ning nende vahetus läheduses, lastele suunatud veebilehel, peamiselt lastele suunatud tele- ja raadiosaadete eel ja ajal ning peamiselt lastele suunatud ürituse toimumise kohas ja ajal ning sellise ürituse pääsmel.
 
 (9) Lubatud on eksponeerida vaid sellist toto, osavusmängu või loterii korraldaja kaubamärki, mis on kooskõlas käesoleva paragrahvi lõikes 3 sätestatuga. Väljaspool käesoleva paragrahvi lõikes 5 nimetatud kohti võib eksponeerida õnnemängukorraldaja kaubamärki, mis ei väljenda sõnas ega kujuta pildis õnnemängu, õnnemängu mängukohta ja võiduvõimalust ning on kooskõlas käesoleva paragrahvi lõikes 3 sätestatuga. Hasartmängukorraldaja kaubamärgi avalikustamine on keelatud käesoleva paragrahvi lõike 7 punktis 1 nimetatud kohtades ja aegadel.
 

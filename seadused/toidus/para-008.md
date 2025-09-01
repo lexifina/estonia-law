@@ -6,7 +6,7 @@
 
 - 1¹) ettevõte, kus tegeletakse jaekaubandusega (edaspidi jaekaubandusettevõte) ja käideldakse loomset toitu, mida tarnitakse sama ettevõtja jaekaubandusettevõttesse või üksnes teisele jaekaubandusega tegelevale ettevõtjale, välja arvatud juhul, kui tarnimine on käesoleva seaduse § 26 lõike 3 alusel kehtestatud nõuete kohaselt marginaalne, kohaliku ulatusega ja piiratud;
 
-- 1²) koolieelne lasteasutus, põhikool, gümnaasium, tervishoiu- ja hoolekandeasutus, kinnipidamisasutus ning Kaitsevägi, kus tegeletakse toitlustamisega;
+- 1²) lasteaed, põhikool, gümnaasium, tervishoiu- ja hoolekandeasutus, kinnipidamisasutus ning Kaitsevägi, kus tegeletakse toitlustamisega;
 
 - 2) [Kehtetu]
 

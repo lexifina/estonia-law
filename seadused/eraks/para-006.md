@@ -16,7 +16,7 @@
 
 - 7) haridustase või hariduse liik (alus-, põhi-, kesk-, kutse- või huviharidus) ja õppeasutuse liik;
 
-- 8) õppekorralduse alused, koolieelse lasteasutuse puhul koolieelse lasteasutuse seaduse, põhikooli ja gümnaasiumi puhul põhikooli- ja gümnaasiumiseaduse õppekorralduse üldnõuetest lähtudes;
+- 8) ühe asutusena tegutseva lasteaia ja üldhariduskooli õppekorralduse alused lasteaia puhul alusharidusseaduse ning põhikooli ja gümnaasiumi puhul põhikooli- ja gümnaasiumiseaduse õppekorralduse üldnõuetest lähtudes;
 
 - 9) lapse või õpilase (edaspidi õpilane) erakooli vastuvõtmise, koolist väljaarvamise ja kooli lõpetamise kord;
 
