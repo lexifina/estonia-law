@@ -6,7 +6,7 @@
 
 - 2) loomapidajad ja isikud, kes oma tööülesannete tõttu puutuvad vahetult kokku põllumajandusloomade ja loomsete saadustega, välja arvatud loomapidajad, kes peavad põllumajandusloomi, et saada loomseid saadusi enda tarbeks;
 
-- 3) õpetajad ja lasteasutuse töötajad ning teised töökohustuste tõttu laste ja noorukitega vahetult kokkupuutuvad töötajad;
+- 3) õpetajad, lastehoiu ja lasteaia töötajad ning teised töökohustuste tõttu laste ja noorukitega vahetult kokkupuutuvad töötajad;
 
 - 4) abivajajale vahetult teenust osutavad hoolekandetöötajad;
 

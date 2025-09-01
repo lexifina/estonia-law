@@ -4,7 +4,7 @@
 
 (2) Nakkushaiguste epideemilise leviku tõkestamiseks võib Terviseamet haldusaktiga:
 
-- 1) ajutiselt sulgeda koole ning lasteasutusi ja sotsiaalteenuseid osutavaid asutusi või piirata nende tegevust;
+- 1) ajutiselt sulgeda koole, lastehoidusid, lasteaedasid ja sotsiaalteenuseid osutavaid asutusi või piirata nende tegevust;
 
 - 2) nõuda desinfektsiooni, desinsektsiooni, kahjuritõrje või puhastuse korraldamist;
 
@@ -16,7 +16,7 @@
 
 (3) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud terviseuuringuks ja nakkushaiguse diagnoosimiseks võib kohustada isikuid, kes asuvad haiguskoldes või piirkonnas, kus on oht haiguskolde tekkimiseks, ja nendega seotud nakkuskahtlaseid isikuid. Terviseuuringust ja nakkushaiguse diagnoosimisest keeldumisel võib kohaldada isikute suhtes käesolevas seaduses sätestatud viibimiskeeldu või liikumisvabaduse piirangut.
 
-(4) Lasteasutuse ja sotsiaalteenuseid osutava asutuse pidaja võib ajutiselt sulgeda enda juhitava asutuse, kooskõlastades selle Terviseametiga.
+(4) Lastehoiu, lasteaia ja sotsiaalteenuseid osutava asutuse pidaja võib ajutiselt sulgeda enda juhitava asutuse, kooskõlastades selle Terviseametiga.
 
 (5) Eriti ohtliku nakkushaiguse leviku tõkestamiseks võib Terviseamet, kui see on vältimatult vajalik, haldusaktiga lisaks käesoleva paragrahvi lõikes 2 sätestatud meetmetele ja piirangutele ajutiselt:
 
