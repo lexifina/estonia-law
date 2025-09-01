@@ -12,9 +12,9 @@
 
 - 4) korraldab vahendajana jäätmete kõrvaldamist või taaskasutamist teiste nimel;
 
-- 5) tegutseb jäätmete edasimüüjana;
+- 5) tegutseb jäätmete edasimüüjana.
 
-- 6) osutab kohaliku omavalitsuse üksuse korraldatud jäätmeveo teenust.
+- 6) [Kehtetu]
 
 (3) Registreerimise kohustust ei ole:
 
@@ -28,7 +28,9 @@
 
 - 5) isikul, kes kogub müügikohas probleemtoodetest tekkinud jäätmeid või ravimijäätmeid jäätmetekitajalt ning kellel on selleks tegevuseks õigusaktist tulenev kohustus;
 
-- 6) riigi- ja õppeasutustel õppuste käigus jäätmete kasutamiseks, kui kasutamise tingimused on kooskõlastatud Keskkonnaametiga.
+- 6) riigi- ja õppeasutustel õppuste käigus jäätmete kasutamiseks, kui kasutamise tingimused on kooskõlastatud Keskkonnaametiga;
+
+- 7) juriidilisel isikul, kes käitleb ise oma tegevuse käigus tekkivaid biojäätmeid tekkekohal kuni üks tonn aastas käesoleva seaduse nõuete kohaselt.
 
 (4) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud juhul või punktides 2–6 nimetatud tegevusaladel tegutsemise korral nõuab registreeringu andja jäätmeloa taotlemist, kui isiku tegevus vajab keskkonnaohu tõttu täiendavate nõuete või meetmete määramist jäätmeloaga.
 

@@ -30,8 +30,10 @@
 
 - 14) ohtlike jäätmete kogumise või veo korral käesoleva seaduse §-s 98⁵ sätestatud nõuete kohased dokumendid.
 
-(2) Kohaliku omavalitsuse üksuse korraldatud jäätmeveo registreeringu taotluse menetluse käigus esitab registreeringu taotleja jäätmeveoks sõlmitud hankelepingu koos lisadega ja kohaliku omavalitsuse üksuse haldusakti koopia selle kohta, et taotleja on käesoleva seaduse § 67 lõikes 1 nimetatud riigihankel tunnistatud edukaks.
+(2) [Kehtetu]
 
 (3) Jäätmete kogumiskohtade registreeringu taotluses nimetatakse kõik kogumiskohad, kus tegevust kavandatakse.
 
-(4) Registreeringu andja kontrollib esitatud registreeringu taotluse vastavust nõuetele kümne tööpäeva jooksul taotluse esitamisest arvates. Kui taotletav tegevus ei vaja registreeringut või vajab jäätmeluba, teavitab registreeringu andja sellest registreeringut taotlevat isikut kümne tööpäeva jooksul taotluse esitamisest arvates.
+(4) Registreeringu andja kontrollib registreeringu taotluse vastavust nõuetele kümne tööpäeva jooksul taotluse saamisest arvates. Kui taotletavaks tegevuseks ei ole vaja registreeringut või on vaja jäätmeluba, teavitab registreeringu andja sellest registreeringu taotlejat kümne tööpäeva jooksul taotluse saamisest arvates.
+
+(5) Käesoleva seaduse § 98⁷ lõike 2 punktis 2 nimetatud jäätmeveo registreeringu taotlemisel infot jäätmete koguste kohta ei esitata.

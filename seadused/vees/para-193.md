@@ -24,7 +24,7 @@
 
 - 11) veekogu paisutamise ja hüdroenergia kasutamise nõuded;
 
-- 12) mere süvendamise ja tahkete ainete merre uputamise või kaadamise nõuded;
+- 12) mere süvendamise, tahkete ainete merre paigutamise või kaadamise nõuded;
 
 - 13) vesiviljeluse nõuded;
 

@@ -15,3 +15,5 @@
 (7) Käesoleva seaduse § 9 lõiget 5¹ kohaldatakse alates 2015. aasta 1. jaanuarist.
 
 (8) Käesoleva seaduse § 56 lõike 1 punkti 2 rakendatakse käesoleva lõike jõustumisel kehtivas sõnastuses tagasiulatuvalt alates 2017. aasta 1. jaanuarist.
+
+(9) Enne 2025. aasta 1. septembrit kehtinud käesoleva seaduse § 56 lõike 1¹ alusel nimetatud Riigikogu liikmete volitused § 56 lõikes 1 nimetatud sihtasutuse nõukogu liikmetena lõpevad 2025. aasta 31. augustil.

@@ -18,7 +18,7 @@
 
 (8) [Kehtetu]
 
-(9) Loa andja saadab käesoleva seaduse § 21 lõikes 2 nimetamata kivimi, setendi, vedeliku või gaasi uuringuloa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks valdkonna eest vastutavale ministrile, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
+(9) [Kehtetu]
 
 (10) Kui uuringuruum või selle teenindusala asub riigikaitselise ehitise maa-alal või selle piiranguvööndis, saadab loa andja uuringuloa taotluse kohta antava haldusakti eelnõu kooskõlastamiseks Riigi Kaitseinvesteeringute Keskusele, kes kooskõlastab haldusakti eelnõu või keeldub selle kooskõlastamisest 30 päeva jooksul taotluse kohta antava haldusakti eelnõu saamisest arvates.
 

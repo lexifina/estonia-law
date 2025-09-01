@@ -16,11 +16,11 @@ Kui käesoleva seaduse §-s 188 ei ole sätestatud teisiti, siis on veeluba kohu
 
 - 7) paisutatakse veekogu või kasutatakse hüdroenergiat;
 
-- 8) süvendatakse veekogu või paigutatakse veekogu põhja süvenduspinnast mahuga alates 100 kuupmeetrist;
+- 8) süvendatakse merd või paigutatakse mere põhja süvenduspinnast mahuga alates 100 kuupmeetrist;
 
 - 9) juhitakse suublasse maavara kaevandamisel eemaldatavat vett;
 
-- 10) paigutatakse veekogusse tahkeid aineid mahuga alates 100 kuupmeetrist;
+- 10) paigutatakse merre tahkeid aineid mahuga alates 100 kuupmeetrist;
 
 - 11) kaadatakse mahuga alates 100 kuupmeetrist;
 
@@ -30,7 +30,11 @@ Kui käesoleva seaduse §-s 188 ei ole sätestatud teisiti, siis on veeluba kohu
 
 - 14) veekogu puhastamiseks kasutatakse kemikaale, välja arvatud juhul, kui sellega ei muudeta oluliselt vee füüsikalisi või keemilisi või veekogu bioloogilisi omadusi;
 
-- 15) arendatakse vesiviljelust toodangu juurdekasvuga rohkem kui üks tonn aastas;
+- 15) arendatakse kala- või muu käesoleva paragrahvi punktides 15¹ ja 15² nimetamata vee-elusressursi kasvatust toodangu juurdekasvuga rohkem kui üks tonn aastas;
+
+- 15¹) arendatakse vetika- või karbikasvatust, välja arvatud meres, toodangu juurdekasvuga rohkem kui üks tonn aastas;
+
+- 15²) arendatakse vetika- või karbikasvatust meres toodangu juurdekasvuga rohkem kui 100 tonni aastas;
 
 - 16) rajatakse üle ühe hektari või likvideeritakse üle 0,1 hektari suuruse pindalaga seisuveekogu või märgala, välja arvatud maavara kaevandamisel tekkiv veekogu;
 

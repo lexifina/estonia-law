@@ -26,9 +26,9 @@
 
 - 5) nõuetele vastavuse kinnituse nõuet.
 
-(3¹) Kui puudub käesoleva paragrahvi lõike 1 punktis 5 nimetatud Euroopa Komisjoni rakendusakt või käesoleva paragrahvi lõike 2 alusel ei ole kriteeriume kehtestatud, võib Keskkonnaamet keskkonnakaitseloa andmise menetluse käigus üksikjuhtumi põhjal otsustada, kas jäätmeloa või kompleksloa taotluses märgitud jäätmed on lakanud olemast jäätmed käesoleva paragrahvi lõike 1 punktides 1–4 sätestatud tingimuste kohaselt, võttes vajaduse korral arvesse käesoleva paragrahvi lõikes 3 sätestatud nõudeid.
+(3¹) Kui puudub käesoleva paragrahvi lõike 1 punktis 5 nimetatud Euroopa Komisjoni rakendusakt või käesoleva paragrahvi lõike 2 alusel ei ole kriteeriume kehtestatud, võib Keskkonnaamet keskkonnakaitseloa andmise menetluse käigus üksikjuhtumi põhjal otsustada, kas jäätmeloa või keskkonnakompleksloa (edaspidi kompleksluba) taotluses märgitud jäätmed on lakanud olemast jäätmed käesoleva paragrahvi lõike 1 punktides 1–4 sätestatud tingimuste kohaselt, võttes vajaduse korral arvesse käesoleva paragrahvi lõikes 3 sätestatud nõudeid.
 
-(3²) Keskkonnakaitseluba käesoleva seaduse tähenduses on jäätmeluba, keskkonnakompleksluba (edaspidi kompleksluba) ja jäätmekäitleja registreering.
+(3²) Keskkonnakaitseluba käesoleva seaduse tähenduses on jäätmeluba, kompleksluba ja jäätmekäitleja registreering.
 
 (4) Taaskasutamistoiming, mille järel jäätmed on lakanud olemast jäätmed, peab olema määratud taaskasutamistoimingut läbi viinud ettevõtja keskkonnakaitseloas.
 

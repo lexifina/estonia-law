@@ -2,7 +2,7 @@
 
 (1) Ehitamisel maapõues tehtavate tööde ja maaparandussüsteemi ehitamise käigus üle jääva kaevise võõrandamine või selle väljaspool kinnisasja tarbimine, kui võõrandatava või tarbitava kaevise kogus on suurem kui 5000 kuupmeetrit, on lubatud ainult Keskkonnaameti loal.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud loa saamiseks esitab kinnisasja omanik või kinnisasja kasutamise õigust omav isik Keskkonnaametile taotluse, milles kirjeldab:
+(2) Käesoleva paragrahvi lõikes 1 nimetatud loa saamiseks esitab kinnisasja omanik või kinnisasja kasutamise õigust omav isik Keskkonnaametile keskkonnaotsuste infosüsteemi kaudu taotluse, milles kirjeldab:
 
 - 1) kaevise kogust ja kvaliteeti;
 

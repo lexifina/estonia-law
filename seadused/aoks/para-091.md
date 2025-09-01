@@ -33,3 +33,7 @@
 (4) [Kehtetu]
 
 (5) [Kehtetu]
+
+(6) Õhusaasteloa taotlusele lisatakse protsessis kasutatavate kemikaalide ohutuskaardid.
+
+(7) Lubatud heitkoguste projektis ei esitata eraldi andmeid põletusseadmete kohta, mille soojussisendile vastav nimisoojusvõimsus kütuse põletamisel on väiksem kui üks megavatt-tund, ja nendes kasutatavate kütuste kohta, ning nende soojussisendile vastavat nimisoojusvõimsust kajastatakse üksnes käitise summaarses nimisoojusvõimsuses.

@@ -12,7 +12,7 @@
 
 (2) Kui kompleksluba taotletakse sea-, veise- või linnukasvatuseks, tasutakse kompleksloa taotluse läbivaatamise eest riigilõivu 50 protsenti käesoleva paragrahvi lõikes 1 sätestatud riigilõivumäärast.
 
-(3) Kompleksloa muutmise taotluse läbivaatamise eest tasutakse riigilõivu 50 protsenti täismäärast.
+(3) Kompleksloa muutmise taotluse läbivaatamise eest tasutakse riigilõivu 50 protsenti käesoleva paragrahvi lõikes 1 sätestatud riigilõivumäärast, arvestades lõikes 2 sätestatut.
 
 (4) Kui kompleksloa muutmise korral taotletakse käesoleva paragrahvi lõikes 1 nimetatud valdkonna lisamist kompleksloale, tasutakse riigilõivu lõikes 1 sätestatud riigilõivumääras ja lõiget 3 ei rakendata.
 

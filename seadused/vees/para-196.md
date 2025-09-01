@@ -6,17 +6,25 @@
 
 - 1) [Kehtetu]
 
-- 2) veekogu, välja arvatud meri, süvendamine 5–100 kuupmeetrit või sellise veekogu põhja samas mahus süvenduspinnase paigutamine;
+- 2) veekogu, välja arvatud meri, süvendamine või sellise veekogu põhja samas mahus süvenduspinnase paigutamine mahuga alates viiest kuupmeetrist;
 
 - 3) mere süvendamine 50–100 kuupmeetrit või merepõhja samas mahus süvenduspinnase paigutamine;
 
 - 3¹) veekogust, välja arvatud meri, korrashoiu eesmärgil sette eemaldamine mahuga alates viiest kuupmeetrist;
 
-- 4) tee või raudtee koosseisu kuuluva silla või truubi ehitamine avalikult kasutataval veekogul või avalikul veekogul;
+- 4) [Kehtetu]
 
-- 5) veekogusse 5–100 kuupmeetri tahke aine paigutamine;
+- 5) merre 5–100 kuupmeetri tahke aine paigutamine;
 
-- 6) vesiviljelus toodangu juurdekasvuga kuni üks tonn aastas, kui vesiviljelusehitise veesüsteem on pinnaveekoguga ühenduses;
+- 5¹) veekogusse, välja arvatud meri, tahkete ainete paigutamine mahuga alates viiest kuupmeetrist;
+
+- 6) kalakasvatuse või muu käesoleva lõike punktides 6¹–6³ nimetamata vee-elusressursi kasvatuse arendamine toodangu juurdekasvuga kuni üks tonn aastas, kui vesiviljelusehitise veesüsteem on pinnaveekoguga ühenduses;
+
+- 6¹) vetika- või karbikasvatuse, välja arvatud meres, arendamine toodangu juurdekasvuga kuni üks tonn aastas, kui vesiviljelusehitise veesüsteem on pinnaveekoguga ühenduses;
+
+- 6²) vetika- või karbikasvatuse arendamine meres toodangu juurdekasvuga kuni 100 tonni aastas;
+
+- 6³) vähikasvatuse arendamine, kui vesiviljelusehitise veesüsteem on pinnaveekoguga ühenduses;
 
 - 7) maasoojussüsteemi veekogusse paigaldamine;
 
@@ -34,7 +42,11 @@
 
 - 14) taaskasutusvee kasutamine.
 
-(2¹) Registreeringut ei ole vaja maaparandussüsteemi ehitamiseks ja maaparandushoiutöödeks.
+(2¹) Registreeringut ei ole vaja:
+
+- 1) maaparandussüsteemi ehitamiseks ja maaparandushoiutöödeks;
+
+- 2) silla ja truubi ehitamiseks.
 
 (3) [Kehtetu]
 
@@ -43,3 +55,5 @@
 (4) Keskkonnaamet registreerib veekeskkonnariskiga tegevuse.
 
 (5) Keskkonnaamet võib nõuda veeloa taotlemist käesoleva paragrahvi lõike 2 punktis 12 nimetatud veekeskkonnariskiga tegevuseks, kui tegevusel võib olla pinna- ja põhjavee omadustele oluline ebasoodne mõju.
+
+(6) Kui registreeringuga lubatavaks tegevuseks on vaja kehtestada planeering, ei anta registreeringut enne planeeringu kehtestamist.

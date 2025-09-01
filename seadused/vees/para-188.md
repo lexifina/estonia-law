@@ -22,6 +22,8 @@
 
 - 10) ehitise ehitamiseks, kui põhjavett juhitakse ümber maapinnalähedasest põhjaveekihist, mis ei asu kehtestatud põhjaveevaruga alal või joogiveehaarde toitealal;
 
-- 11) ehitise ehitamiseks, kui põhjavett juhitakse ümber maapinnalähedasest põhjaveekihist alla kuue kuu ja kõige rohkem 1000 kuupmeetrit ööpäevas.
+- 11) ehitise ehitamiseks, kui põhjavett juhitakse ümber maapinnalähedasest põhjaveekihist alla kuue kuu ja kõige rohkem 1000 kuupmeetrit ööpäevas;
+
+- 12) silla või truubi ehitamiseks, välja arvatud käesoleva seaduse § 187 punktis 17 nimetatud tegevuse korral.
 
 (2) Kui käesoleva paragrahvi lõike 1 punktis 4 nimetatud maaparandussüsteemi kavandamine või rekonstrueerimine on seotud veekoguga, mis kuulub looduskaitseseaduse § 51 lõike 2 alusel kehtestatud lõhe, jõeforelli, meriforelli ja harjuse kudemis- ja elupaikade nimistusse, siis on vaja maaparandussüsteemi ehitusluba kooskõlastada Keskkonnaametiga.

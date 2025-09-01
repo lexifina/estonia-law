@@ -10,6 +10,14 @@
 
 (4) Kohaliku omavalitsuse üksus peab korraldama biojäätmete liigiti kogumise tekkekohalt, kui neid ei ole võimalik tekkekohal ringlusse võtta. Biojäätmetega koos võib lubada tekkekohalt koguda samasuguste biolagunemis- ja kompostimisomadustega jäätmeid, mis vastavad kompostimise ja biolagunemise teel taaskasutatavate pakendite suhtes kohaldatavatele Euroopa või samaväärsetele riiklikele standarditele.
 
+(4¹) Käesoleva paragrahvi lõike 4 kohaseks biojäätmete tekkekohal ringlusse võtmiseks ja biojäätmete tekkekohalt liigiti kogumise vabastuse saamiseks tuleb jäätmevaldajal esitada kohaliku omavalitsuse üksusele taotlus.
+
+(4²) Kohaliku omavalitsuse üksus peab olema veendunud, et biojäätmeid on võimalik tekkekohal ringlusse võtta.
+
+(4³) Kui kohaliku omavalitsuse üksus nõustub biojäätmete tekkekohal ringlusse võtmisega ja vabastab taotleja biojäätmete tekkekohalt liigiti kogumisest, registreerib kohaliku omavalitsuse üksus käesoleva paragrahvi lõike 4¹ kohase taotluse alusel biojäätmete tekkekohal ringlusse võtmise käesoleva seaduse § 71¹ nimetatud kohaliku omavalitsuse üksuse jäätmevaldajate registris. Juriidiliste isikute puhul tuleb jäätmevaldajate registrisse märkida ka tekkekohal ringlusse võetavate biojäätmete aastakogus.
+
+(4⁴) Biojäätmete tekkekohal ringlusse võtmise lõpetamise korral teavitab jäätmevaldaja sellest kohaliku omavalitsuse üksust ning seejärel kogutakse biojäätmeid tekkekohalt liigiti käesoleva paragrahvi lõike 4 kohaselt.
+
 (5) Kohaliku omavalitsuse üksus võib korraldada pakendijäätmete liigiti kogumise tekkekohalt kokkuleppel pakendiseaduse § 10¹ lõikes 1 nimetatud taaskasutusorganisatsiooniga, kellele tagatakse sellisel juhul osalemine pakendijäätmete taaskasutamise korraldamisel proportsionaalselt tema turuosaga. Pakendijäätmete tekkekohalt kogumine võib toimuda eri liiki pakendimaterjali koos kogumisena.
 
 (6) Kohaliku omavalitsuse üksus võib jäätmekavas ja jäätmehoolduseeskirjas ette näha erandi käesoleva paragrahvi lõigetes 3 ja 4 nimetatud liigiti kogumisest, kui on täidetud vähemalt üks järgmistest tingimustest:

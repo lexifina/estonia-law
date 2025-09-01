@@ -2,7 +2,7 @@
 
 (1) Kliimaministeerium korraldab käesoleva seaduse § 4 lõike 3 alusel keskkonnakaitse valdkonna toetusprogrammi (edaspidi keskkonnaprogramm) elluviimist talle selleks otstarbeks riigieelarvest eraldatud vahenditest riigi sihtasutuse kaudu, mille asutajaõiguste teostajaks on Kliimaministeerium (edaspidi sihtasutus). Keskkonnaprogrammi elluviimiseks eraldab Kliimaministeerium aastas summa, mille suurus vastab vähemalt riigieelarve koostamisele eelnenud aastal vee erikasutusõiguse tasudest riigieelarvesse laekunud rahalisele mahule.
 
-(1¹) Käesoleva paragrahvi lõikes 1 nimetatud sihtasutuse nõukogu liikmetest neli on Riigikogu liikmed, kes nimetatakse Riigikogu otsusega Riigikogu keskkonnakomisjoni ettepanekul. Valdkonna eest vastutav minister on sihtasutuse nõukogu liige oma ametikoha järgselt. Teised sihtasutuse nõukogu liikmed nimetab asutajaõiguste teostaja, kusjuures ühe liikme riigivaraseaduse § 81 lõikes 4 sätestatut arvestades.
+(1¹) [Kehtetu]
 
 (1²) Lisaks käesoleva paragrahvi lõikes 1 sätestatud summale eraldab Kliimaministeerium keskkonnaprogrammi elluviimiseks Ida-Viru maakonna kohaliku omavalitsuse üksuste põlevkivi kaevandamise ja töötlemisega seotud keskkonnamuutuste tagajärgede leevendamise ja nendega toimetuleku toetamise eesmärgil aastas summa, mille suurus vastab vähemalt 0,35 eurole riigieelarve koostamisele eelnenud aastal põlevkivi lend- ja koldetuha, põlevkivi poolkoksi ning tsemendi tootmisel tekkivate ohtlikke aineid sisaldavate või aluseliste tahkete gaasipuhastusjäätmete kõrvaldatud tonni kohta.
 

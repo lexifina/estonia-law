@@ -1,6 +1,6 @@
 # § 120¹. Jäätmete käitlemise nõuete rikkumine
 
-(1) Jäätmete käitlemise eest jäätmeloa või kompleksloata, kui luba on nõutav, või loa nõudeid rikkudes –
+(1) Jäätmete käitlemise eest jäätmeloata, kui luba on nõutav, või loa nõudeid rikkudes –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
