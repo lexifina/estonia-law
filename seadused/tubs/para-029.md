@@ -4,7 +4,9 @@
 
 - 1) laste hoolekandeasutuse ruumides ja asutuse piiratud maa-alal;
 
-- 2) koolieelse lasteasutuse, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, avatud noortekeskuse või noorte püsilaager ja noorte projektlaager ruumides ning nende piiratud maa-alal;
+- 2) lastehoiu, lasteaia, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, avatud noortekeskuse või noorte püsilaager ja noorte projektlaager ruumides ning nende piiratud maa-alal;
+
+- 2¹) toetatud elamise teenuse raames isiku kasutusse antud eluruumis ning kogukonnas elamise teenuse ja ööpäevaringse erihooldusteenuse osutamise ruumides;
 
 - 3) apteegi ruumides;
 
