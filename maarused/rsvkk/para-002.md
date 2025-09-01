@@ -6,7 +6,7 @@ Käesolevas määruses kasutatakse mõisteid järgmises tähenduses:
 
 - 2) [Kehtetu]
 
-- 3) administratiivala – ala, millel on lubatud piiratud tasemel riigisaladuse või salastatud välisteabe ja seda sisaldava salastatud teabekandja töötlemine;
+- 3) [Kehtetu]
 
 - 4) avalik ruum – ala, mis ei ole turva- ega administratiivala;
 

@@ -120,6 +120,8 @@
 
 (6) Riigikaitselisi leiutisi ja uuringuid ning nende tulemusi käsitleva teabe osas on riigisaladuseks riigikaitselisi leiutisi ja uuringuid käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel või madalamal tasemel kuni 30 aastaks.
 
+(6¹) Sõjalise otstarbega asja omadusi, projekteerimist, valmistamist ja kohandamist käsitleva teabe puhul on riigisaladuseks teave, mis käsitleb riigi tellimusel loodava sõjalise otstarbega asja või selle osa omadusi, projekteerimist, valmistamist, parandamist, kohandamist või ümbertegemist, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel või madalamal tasemel kuni 30 aastaks.
+
 (7) Kaitseväeluurega tegeleva Kaitseväe struktuuriüksuse kogutud ja sünteesitud teabe osas on riigisaladuseks:
 
 - 1) sideluure vahenditega kogutud teave või selle põhjal sünteesitud teave, mille põhjal on võimalik tuvastada kogumisviis. See teave salastatakse täiesti salajasel tasemel 50 aastaks;
