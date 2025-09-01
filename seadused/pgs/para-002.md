@@ -1,6 +1,6 @@
 # § 2. Põhikool ja gümnaasium ning nende tegutsemise vormid
 
-(1) Põhikool on üldhariduskool, mis loob võimalused põhihariduse omandamiseks ja koolikohustuse täitmiseks. Põhikoolis on õppekava täitmiseks arvestatud aeg (edaspidi nominaalne õppeaeg) üheksa aastat. Põhikooli kooliastmed on:
+(1) Põhikool on üldhariduskool, mis loob võimalused põhihariduse omandamiseks ja õppimiskohustuse täitmiseks. Põhikoolis on õppekava täitmiseks arvestatud aeg (edaspidi nominaalne õppeaeg) üheksa aastat. Põhikooli kooliastmed on:
 
 - 1) I kooliaste – 1.–3. klass;
 
@@ -14,7 +14,7 @@
 
 - 1) põhikool;
 
-- 2) koolieelne lasteasutus (edaspidi lasteasutus) ja põhikool, mis tegutsevad ühe asutusena;
+- 2) lasteaed ja põhikool, mis tegutsevad ühe asutusena;
 
 - 3) põhikool, kus õpe toimub I või I ja II kooliastmel, kusjuures II kooliastmel ei pea õpe toimuma kõikide II kooliastme klasside ulatuses;
 
@@ -36,7 +36,7 @@
 
 (4) Õpilase vajadusest lähtuvalt võib asutada ja pidada kooli tõhustatud tuge või erituge vajavatele õpilastele.
 
-(5) Ühe asutusena tegutseva üldhariduskooli ja lasteasutuse puhul kohaldatakse lasteasutuse osale koolieelse lasteasutuse seadust ning üldhariduskooli osale käesolevat seadust. Ühe asutusena tegutseva üldhariduskooli ja lasteasutuse direktoril on käesolevast seadusest ja koolieelse lasteasutuse seadusest tulenev pädevus.
+(5) Ühe asutusena tegutseva põhikooli ja lasteaia puhul kohaldatakse lasteaia osale alusharidusseadust ja põhikooli osale käesolevat seadust. Ühe asutusena tegutseva põhikooli ja lasteaia direktoril on käesolevast seadusest ning alusharidusseadusest tulenev pädevus.
 
 (6) Koolis võib korraldada huviharidust huvikooli seaduse tähenduses ja täienduskoolitust täiskasvanute koolituse seaduse tähenduses. Huvihariduse korraldamisele koolis laienevad huvikooli seaduse õppekorraldust, õpilaste õigusi ja kohustusi ning õppe rahastamist reguleerivad sätted ning täienduskoolituse korraldamisele täiskasvanute koolituse seaduse täienduskoolituse sätted. Huvihariduse korraldamisel on kooli direktoril, õppenõukogul ja hoolekogul ka huvikooli seadusest tulenev pädevus.
 
