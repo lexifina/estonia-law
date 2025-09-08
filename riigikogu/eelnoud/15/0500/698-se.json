@@ -10,14 +10,14 @@
   "title": "Maapõueseaduse, maakatastriseaduse ja riigivaraseaduse muutmise seadus (taastuvenergia tootmise arendamine kaevandamisloaga alal)",
   "initiated": "2025-09-08",
   "active_stage": "VASTU_VOETUD",
-  "active_status": "VASTU_VOETUD",
+  "active_status": "SAADETUD_VABARIIGI_PRESIDENDILE",
   "proceeding_status": "PROCESSED",
-  "status_date": "2026-12-16",
+  "status_date": "2026-12-17",
   "leading_committee": "Keskkonnakomisjon",
   "amendments_deadline": "2025-10-29T17:15:00",
   "uuid": "6a8ab988-be77-49f1-bc40-20f97dbce3a4",
   "source": "https://api.riigikogu.ee/api/volumes/drafts/6a8ab988-be77-49f1-bc40-20f97dbce3a4",
   "listing": "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
-  "status_as_of": "2026-12-17",
+  "status_as_of": "2026-12-18",
   "text_status": "metadata only; texts, readings and votes at the source link"
 }
