@@ -70,7 +70,7 @@
 
 - 2) mida maksab oma õpilasele või üliõpilasele Eesti Vabariigi haridusseaduses nimetatud õppeasutus või sellega samaväärne välisriigi õppeasutus;
 
-- 3) mida maksab üliõpilasele riigi või kohaliku omavalitsuse teadus- ja arendusasutus või avalik-õigusliku juriidilise isikuna või sellise isiku asutusena tegutsev teadus- ja arendusasutus seoses tema õppe- ja teadustööga;
+- 3) mida maksab üliõpilasele avalik-õigusliku juriidilise isikuna tegutsev ülikool, riigi- või kohaliku omavalitsuse asutusena tegutsev rakenduskõrgkool või riigi- või kohaliku omavalitsuse asutusena tegutsev teadus- ja arendustegevuse ning innovatsiooni korralduse seaduse § 16 lõikes 1 sätestatud tingimustele vastav asutus seoses üliõpilase õppe- ja teadustööga;
 
 - 4) mida maksab välisriigi valitsus või välisriigi kohaliku omavalitsuse üksus või rahvusvaheline või valitsustevaheline organisatsioon;
 

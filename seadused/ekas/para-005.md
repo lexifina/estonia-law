@@ -4,7 +4,7 @@
 
 - 1) teeb õppe-, teadus-, arendus- ja loometegevusega seotud olulised otsused ning kehtestab selle valdkonna õigusaktid vastavalt akadeemia põhikirjale;
 
-- 2) võtab vastu teadus- ja arendustegevuse korralduse seaduses nimetatud teadusnõukogu moodustamise alused ja töökorra;
+- 2) [Kehtetu]
 
 - 3) esitab nõukogule vastuvõtmiseks põhikirja;
 

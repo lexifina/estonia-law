@@ -12,7 +12,7 @@
 
 - 5) käesoleva seaduse § 50 lõike 5 punktis 3, 4, 6, 10, 11 või 14 nimetatud isik on kantud äriregistrisse ja registreeritud käibemaksukohustuslasena Eestis;
 
-- 5¹) käesoleva seaduse § 50 lõike 5 punktis 8 nimetatud juriidiline isik või asutus vastab teadus- ja arendustegevuse korralduse seaduse § 3 lõikes 1 nimetatud nõuetele ning on esitanud käesoleva seaduse § 52 lõike 1 punktis 6 nimetatud kinnituse.
+- 5¹) käesoleva seaduse § 50 lõike 5 punktis 8 nimetatud juriidiline isik või asutus vastab teadus- ja arendustegevuse ning innovatsiooni korralduse seaduse § 16 lõikes 1 nimetatud nõuetele ning on esitanud käesoleva seaduse § 52 lõike 1 punktis 6 nimetatud kinnituse.
 
 - 6) käesoleva seaduse § 31 lõikes 2 nimetatud juhul esitatud tagatis on Maksu- ja Tolliameti poolt aktsepteeritud.
 

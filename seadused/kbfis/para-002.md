@@ -2,7 +2,7 @@
 
 (1) KBFI on avalik-õiguslik juriidiline isik.
 
-(2) KBFI tegutseb käesoleva seaduse, teadus- ja arendustegevuse korralduse seaduse (RT I 1997, 30, 471), oma põhikirja ja teiste õigusaktide alusel.
+(2) KBFI tegutseb käesoleva seaduse, teadus- ja arendustegevuse ning innovatsiooni korralduse seaduse, oma põhikirja ja teiste õigusaktide alusel.
 
 (3) KBFI põhikirja ja selles tehtavad muudatused kinnitab teadusnõukogu ning registreerib Haridus- ja Teadusministeerium. Põhikiri ja selle muudatused jõustuvad registreerimise hetkest.
 

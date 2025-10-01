@@ -24,7 +24,7 @@
 
 - 1) maa hindaja oma kutsepädevuse kohaseks hindamiseks;
 
-- 2) riikliku statistika tegija ning avalik-õiguslikust juriidilisest isikust teadus- ja arendusasutus seadusega pandud avalik-õigusliku ülesande täitmiseks;
+- 2) riikliku statistika tegija ning teadus- ja arendustegevuse ning innovatsiooni korralduse seaduse § 16 lõikes 1 sätestatud tingimustele vastav avalik-õiguslikust juriidilisest isikust ülikool ning teadus- ja arendusasutus seadusega pandud avalik-õigusliku ülesande täitmiseks;
 
 - 3) tegevusloa kohustusega ja Finantsinspektsiooni järelevalvele allutatud krediidiasutused seoses tagatise hindamisega.
 

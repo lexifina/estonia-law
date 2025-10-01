@@ -1,10 +1,10 @@
 # § 38. Institutsionaalne akrediteerimine
 
-(1) Institutsionaalne akrediteerimine on välishindamine, mille käigus hinnatakse kõrgkooli juhtimise, töökorralduse, õppe- ja teadustegevuse ning õppe- ja uurimiskeskkonna vastavust õigusaktidele, kõrgkooli eesmärkidele ja arengukavale.
+(1) Institutsionaalne akrediteerimine on välishindamine, mille käigus hinnatakse kõrgkooli võimekust tagada ja edendada kõrgkooli õppe-, teadus-, arendus- ja loometegevuse kvaliteeti, sealhulgas juhtimise, töökorralduse, õppe-, teadus-, arendus- ja loometegevuse ning õppe-, teadus-, arendus- ja loometegevuse keskkonna vastavust õigusaktidele, kõrgkooli eesmärkidele ja rahvusvahelistele kokkulepetele.
 
 (2) Kõrgkool tagab, et kõrghariduse kvaliteediagentuur või temaga kooskõlastatult välisriigi pädev kvaliteediagentuur korraldab kõrgkooli institutsionaalse akrediteerimise vähemalt korra seitsme aasta jooksul või käesoleva paragrahvi lõike 3 punktis 2 nimetatud juhul kõrghariduse kvaliteediagentuuri nimetatud tähtaja jooksul.
 
-(3) Institutsionaalse akrediteerimise tulemusel annab kõrghariduse kvaliteediagentuur hinnangu, et kõrgkooli juhtimine, töökorraldus, õppe- ja teadustegevus ning õppe- ja uurimiskeskkond:
+(3) Institutsionaalse akrediteerimise tulemusel annab kõrghariduse kvaliteediagentuur hinnangu, et kõrgkooli juhtimine, töökorraldus, õppe-, teadus- ja arendustegevus ning õppe-, teadus- ja arendustegevuse keskkond:
 
 - 1) vastavad nõuetele, ning akrediteerib kõrgkooli seitsmeks aastaks;
 

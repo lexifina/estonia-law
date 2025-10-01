@@ -1,6 +1,6 @@
 # § 26. Asutusesiseselt valmistatud meditsiiniseadme valmistamisest, tellimusmeditsiiniseadme turul kättesaadavaks tegemisest, meditsiiniseadmete süsteemi, protseduuripaketi ja meditsiiniseadme esmakordsest Eestis levitamisest teavitamine ning andmete edastamine
 
-(1) Tervishoiuteenuse osutaja või teadus- ja arendusasutus, kes Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745 artikli 5 lõike 5 kohaselt või määruse (EL) 2017/746 artikli 5 lõike 5 kohaselt valmistab asutusesiseselt meditsiiniseadmeid (edaspidi asutusesisene valmistaja), avalikustab nende meditsiiniseadmete loetelu oma veebilehel ja esitab loetelu Ravimiametile kümne tööpäeva jooksul veebilehel avaldamisest arvates.
+(1) Tervishoiuteenuse osutaja või teadus- ja arendustegevuse ning innovatsiooni korralduse seaduse § 3 lõigete 2–4 tähenduses teadus- ja arendusasutus, ülikool või evalveeritud rakenduskõrgkool, kes Euroopa Parlamendi ja nõukogu määruse (EL) 2017/745 artikli 5 lõike 5 kohaselt või määruse (EL) 2017/746 artikli 5 lõike 5 kohaselt valmistab asutusesiseselt meditsiiniseadmeid (edaspidi asutusesisene valmistaja), avalikustab nende meditsiiniseadmete loetelu oma veebilehel ja esitab loetelu Ravimiametile kümne tööpäeva jooksul veebilehel avaldamisest arvates.
 
 (2) [Kehtetu]
 

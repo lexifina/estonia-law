@@ -1,6 +1,6 @@
 # § 3. Akadeemia õiguslik seisund
 
-(1) Akadeemia on avalik-õiguslik juriidiline isik, kes tegutseb käesoleva seaduse, teadus- ja arendustegevuse korralduse seaduse, oma põhikirja ja teiste õigusaktide alusel.
+(1) Akadeemia on avalik-õiguslik juriidiline isik, kes tegutseb käesoleva seaduse, teadus- ja arendustegevuse ning innovatsiooni korralduse seaduse, oma põhikirja ja teiste õigusaktide alusel.
 
 (2) Akadeemia on autonoomne, mis seisneb õiguses iseseisvalt:
 
