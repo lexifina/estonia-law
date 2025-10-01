@@ -1,5 +1,5 @@
-# § 31. Ametkondlikust välislepingust teatamine
+# § 31. Ametkondliku välislepingu registreerimine
 
-(1) Valitsusasutus teatab sõlmitud ametkondlikust välislepingust Välisministeeriumile.
+(1) Ametkondliku välislepingu tekst ning selle sõlmimise, muutmise, lõpetamise või lõppemise teave registreeritakse välislepingute andmekogus.
 
-(2) Valdkonna eest vastutav minister kehtestab määrusega valitsusasutuse ametkondlikust välislepingust teatamise korra.
+(2) [Kehtetu]

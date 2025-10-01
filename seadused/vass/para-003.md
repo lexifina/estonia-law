@@ -6,4 +6,4 @@ Käesoleva seaduse tähenduses on:
 
 - 2) välisleping – Eesti Vabariigi ja välisriigi või rahvusvahelise organisatsiooni kahe- või mitmepoolne ühest või mitmest dokumendist koosnev kirjalik kokkulepe, mida reguleeritakse rahvusvahelise õigusega;
 
-- 3) ametkondlik välisleping – Eesti Vabariigi riigiasutuse või omavalitsusüksuse ja välisriigi asutuse või rahvusvahelise organisatsiooni kirjalik kokkulepe, mis on sõlmitud vastavalt nende pädevusele ja mida reguleeritakse rahvusvahelise õigusega.
+- 3) ametkondlik välisleping – välisriigi asutuse või rahvusvahelise organisatsiooniga sõlmitud Eesti Vabariigi riigiasutuse või omavalitsusüksuse kirjalik kokkulepe või avalik-õigusliku juriidilise isiku poolt välislepingu alusel välislepingu rakendamiseks sõlmitud kirjalik kokkulepe, mis on sõlmitud vastavalt nende pädevusele ja mida reguleeritakse rahvusvahelise õigusega.

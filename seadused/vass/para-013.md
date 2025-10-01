@@ -4,6 +4,6 @@
 
 (2) Välislepingu sõlmimise ettevalmistamisse kaasatakse ministeeriumid ja muud valitsusasutused, kelle valitsemisala välislepingus käsitletakse.
 
-(3) Vajaduse korral moodustab välislepingu sõlmimise ettevalmistamist juhtiv minister või riigisekretär käskkirjaga välislepingu sõlmimise ettevalmistamiseks töörühma või Vabariigi Valitsus korraldusega komisjoni või delegatsiooni. Vabariigi Valitsus võib anda töörühma, komisjoni või delegatsiooni juhile välislepingu parafeerimise õiguse.
+(3) Vajaduse korral moodustab Vabariigi Valitsus korraldusega välislepingu sõlmimise ettevalmistamiseks delegatsiooni. Vabariigi Valitsus võib anda delegatsiooni juhile lõppdokumentide vastuvõtmise ja neile allakirjutamise õiguse.
 
 (4) Välislepingu sõlmimise tasand ja viis lepitakse kokku välislepingu sõlmimise ettevalmistamise ajal.

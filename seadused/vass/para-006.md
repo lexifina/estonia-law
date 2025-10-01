@@ -20,6 +20,6 @@
 
 - 3) arutab Vabariigi Valitsuse ettekannet riigi välispoliitikast ja esitab oma ettekande Riigikogu täiskogu asjaomasel istungil;
 
-- 4) arutab Vabariigi Valitsuse esitatud arengukoostöö ja humanitaarabi põhimõtteid ning koos riigikaitsekomisjoniga julgeolekupoliitika aluseid;
+- 4) arutab koos riigikaitsekomisjoniga Vabariigi Valitsuse esitatud julgeolekupoliitika aluseid;
 
 - 5) kuulab ära Välisministeeriumi teabe Eesti Vabariigi erakorraliste ja täievoliliste suursaadikute ja saadikute kandidaatide kohta ning vajaduse korral tutvub kandidaadiga.

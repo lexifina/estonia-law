@@ -8,6 +8,8 @@
 
 - 2. jagu Välissuhtlemisasutuste pädevus
 
+- 3. jagu Andmekogud
+
 3. peatükk VÄLISLEPING
 
 - 1. jagu Välislepingu sõlmimine ja jõustamine
