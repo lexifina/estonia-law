@@ -6,9 +6,9 @@
 
 - 1) diplomaatiline esindus;
 
-- 2) konsulaarasutus;
+- 2) konsulaarasutus.
 
-- 3) erimissioon, mille moodustab Vabariigi Valitsus eriülesande täitmiseks.
+- 3) [Kehtetu]
 
 (3) Diplomaatiline esindus on:
 

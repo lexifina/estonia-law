@@ -12,4 +12,6 @@ Välisleping ratifitseeritakse Riigikogus, kui:
 
 - 5) välislepinguga võtab Eesti Vabariik avalik-õiguslikes suhetes varalisi kohustusi, mille täitmiseks ei ole riigieelarves vahendeid ette nähtud või mis ületavad riigieelarves kehtestatud varalise kohustuse piirmäärasid, mille ulatuses on välislepingu volitatud sõlmima Vabariigi Valitsus;
 
-- 6) välislepingus on ratifitseerimine ette nähtud.
+- 6) välislepingus on ratifitseerimine ette nähtud või
+
+- 7) ratifitseerimise vajadus tuleneb üldise seadusereservatsiooni põhimõttest.

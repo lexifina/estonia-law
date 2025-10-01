@@ -14,4 +14,4 @@
 
 (2) Konsulaarasutuse tegevust reguleeritakse konsulaarseadusega.
 
-(3) Iga erimissiooni pädevuse määrab Vabariigi Valitsus.
+(3) [Kehtetu]

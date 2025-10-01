@@ -6,13 +6,13 @@
 
 - 2) koostab vähemalt üks kord aastas Vabariigi Valitsuse ettekande riigi välispoliitikast;
 
-- 3) töötab välja koos asjaomaste ministeeriumidega julgeolekupoliitika alused;
+- 3) [Kehtetu]
 
 - 4) töötab välja koos asjaomaste ministeeriumidega viisapoliitika ning viib seda vastavalt oma pädevusele ellu;
 
 - 5) töötab välja koos asjaomaste ministeeriumidega välismajanduspoliitika, sealhulgas väliskaubanduspoliitika, investeeringute kaitse poliitika ja strateegilise kauba kontrolli poliitika, ning viib seda vastavalt oma pädevusele ellu;
 
-- 6) töötab välja koos asjaomaste ministeeriumidega arengukoostöö ja humanitaarabi poliitika ning viib seda vastavalt oma pädevusele ellu;
+- 6) töötab välja koos asjaomaste ministeeriumidega arengukoostöö ja humanitaarabi andmise poliitika ning viib seda vastavalt oma pädevusele ellu;
 
 - 7) koostab välissuhtlemisalaste õigusaktide eelnõusid ning osaleb välismajandusalaste õigusaktide eelnõude koostamisel;
 
@@ -26,33 +26,27 @@
 
 - 3) koordineerib teiste riigiasutuste ja omavalitsusüksuste suhtlemist välisriikide ja rahvusvaheliste organisatsioonide esindustega Eesti Vabariigis;
 
-- 4) esineb Vabariigi Valitsuse nimel välissuhtlemisalaste avalduste, deklaratsioonide ja pöördumistega, mis ei kuulu Riigikogu või Vabariigi Valitsuse pädevusse, või ühineb nendega;
+- 4) esineb Vabariigi Valitsuse nimel välissuhtlemisalaste avalduste, deklaratsioonide ja pöördumistega, mis ei kuulu Riigikogu või Vabariigi Valitsuse pädevusse, või ühineb nendega ning sõlmib vastastikuse mõistmise memorandumeid;
 
 - 5) teeb Vabariigi Valitsusele ettepanekuid Eesti Vabariigi diplomaatiliste esinduste asutamise ja sulgemise kohta, avab ja sulgeb Eesti Vabariigi konsulaarasutusi;
 
 - 6) teeb Vabariigi Valitsuse kaudu Vabariigi Presidendile ettepanekuid kuulutada välisriigi diplomaatilise esinduse juht persona non grata’ks või kuulutab Eesti Vabariigis asuva välisriigi esinduse töötaja rahvusvahelise õiguse kohaselt persona non grata’ks;
 
-- 7) koordineerib valitsusdelegatsioonide ja missioonide moodustamist ning nende lähetamist välisriikidesse, rahvusvahelistesse organisatsioonidesse ja rahvusvahelistele nõupidamistele ning vormistab asjakohased volikirjad;
+- 7) koordineerib valitsusdelegatsioonide ja missioonide, sealhulgas erimissioonide moodustamist ning nende lähetamist välisriikidesse, rahvusvahelistesse organisatsioonidesse ja rahvusvahelistele nõupidamistele ning vormistab asjakohased volikirjad;
 
 - 8) koordineerib rahvusvaheliste organisatsioonide korraldatavatel ja teistel tsiviilkriisiohjemissioonidel osalemist ning riiklike ekspertide lähetamist välisriikidesse ja rahvusvahelistesse organisatsioonidesse;
 
-- 9) registreerib Eestis asuvad valitsustevahelised rahvusvahelised organisatsioonid või muud rahvusvahelise kokkuleppega loodud institutsioonid ning nende isikkoosseisu.
+- 9) registreerib Eestis asuvad valitsustevahelised rahvusvahelised organisatsioonid ja muud rahvusvahelise kokkuleppega loodud institutsioonid ja nende isikkoosseisu ning üksuste ja territoriaalvalitsuste esindused.
 
-(2¹) Käesoleva paragrahvi lõike 2 punktis 9 nimetatud ülesande täitmiseks loodud andmekogu eesmärk on välisriikide ja rahvusvaheliste organisatsioonide esinduste, rahvusvaheliste organisatsioonide ja rahvusvahelise kokkuleppega loodud institutsioonide ning nende isikkoosseisu kaitse, et tagada riike esindavate diplomaatiliste esinduste ülesannete tõhus täitmine. Nimetatud eesmärgil võib töödelda järgmisi isikuandmeid:
+(2¹) [Kehtetu]
 
-- 1) diplomaatilise isikutunnistuse taotleja isikuandmed;
-
-- 2) esinduse töötaja perekonnaliikme isikuandmed;
-
-- 3) andmekogu kasutajate isikuandmed.
-
-(2²) Käesoleva paragrahvi lõike 2 punkti 9 alusel loodud andmekogu vastutav töötleja on Välisministeerium. Andmete säilitamise tähtaeg sätestatakse andmekogu põhimääruses.
+(2²) [Kehtetu]
 
 (3) Välislepingute sõlmimisel ja jõustamisel Välisministeerium:
 
-- 1) algatab välislepingute sõlmimise, osaleb selle üle peetavatel läbirääkimistel, valmistab ette või kooskõlastab ning esitab Vabariigi Valitsusele välislepingute eelnõud või vastuvõetud välislepingute tekstid;
+- 1) algatab välislepingu sõlmimise või annab selleks nõusoleku, osaleb välislepingu üle peetavatel läbirääkimistel, valmistab ette või kooskõlastab Vabariigi Valitsusele esitatava välislepingu eelnõu või vastuvõetud teksti ja esitab välislepingu eelnõu või vastuvõetud teksti Vabariigi Valitsusele või annab nõusoleku selle esitamiseks;
 
-- 2) korraldab § 6 lõike 1 punkti 2 ja § 16 alusel vastuvõetud õigusaktide kohaselt vormistatavate lepingukirjade ettevalmistamist, allakirjutamist ning vahetamist või hoiulevõtjale esitamist;
+- 2) korraldab lepingukirjade ettevalmistamist, allakirjutamist ning vahetamist või hoiulevõtjale esitamist;
 
 - 3) säilitab Eesti Vabariigi välislepingud ja korraldab vajadusel nende avaldamist;
 
@@ -62,7 +56,7 @@
 
 (4) Sise- ja välisprotokolli korraldamisel Välisministeerium:
 
-- 1) korraldab ja koordineerib Vabariigi Presidendi, peaministri ja valdkonna eest vastutava ministri välisvisiite ning välisriigi juhtide ja valitsusjuhtide visiite Eesti Vabariiki, osaleb teiste riiklikult oluliste välisvisiitide ja kõrgete külaliste vastuvõtu korraldamisel ning koostab koos Vabariigi Presidendi Kantseleiga riigivisiitide plaani;
+- 1) korraldab ja koordineerib Vabariigi Presidendi, peaministri ja valdkonna eest vastutava ministri välisvisiite ning välisriigi juhtide ja valitsusjuhtide visiite Eesti Vabariiki, osaleb teiste riiklikult oluliste välisvisiitide ja kõrgete külaliste ning erimissioonide vastuvõtu korraldamisel ning koostab koos Vabariigi Presidendi Kantseleiga riigivisiitide plaani;
 
 - 2) akrediteerib välisriikide ja rahvusvaheliste organisatsioonide diplomaate ja konsulaaresindajaid;
 
@@ -76,7 +70,7 @@
 
 - 2) korraldab Eesti Vabariiki puudutavate rahvusvaheliste vaidluste lahendamist välislepingute ja rahvusvahelise õiguse üldtunnustatud põhimõtete ning rahvusvahelise tava ja praktika kohaselt;
 
-- 3) korraldab Eesti Vabariigi esindamist ÜRO Rahvusvahelises Kohtus, Alalises Rahvusvahelises Vahekohtus, Euroopa Inimõiguste Kohtus, Euroopa Kohtus ja esimese astme kohtus ning teistes vaidluste lahendamise rahvusvahelistes institutsioonides.
+- 3) korraldab Eesti Vabariigi esindamist Rahvusvahelises Kohtus, Alalises Vahekohtus, Euroopa Inimõiguste Kohtus ja Euroopa Liidu Kohtus ning vajaduse korral teistes vaidluste lahendamise rahvusvahelistes institutsioonides.
 
 (6) Konsulaarfunktsioonide täitmisel osutab Välisministeerium konsulaarteenust ja konsulaarabi ning täidab muid konsulaarfunktsioone, sealhulgas annab välisesinduste kaudu viisasid konsulaarseaduse kohaselt.
 
@@ -94,20 +88,38 @@
 
 - 6) muude välissuhtlemisküsimuste lahendamine, mis ei ole põhiseaduse, käesoleva seaduse ega teiste seadustega antud Riigikogu, Vabariigi Presidendi või Vabariigi Valitsuse otsustada.
 
-(7¹) Käesoleva paragrahvi lõike 7 punkti 3 alusel loodud andmekogu eesmärk on välissuhtlemise tagamine ning diplomaatilise passi kasutaja isikuandmete ja biomeetriliste andmete töötlemine, mis võimaldab arvestust pidada välja antud, kehtetuks tunnistatud ja kehtivuse kaotanud diplomaatiliste passide üle.
+(7¹) [Kehtetu]
 
-(7²) Käesoleva paragrahvi lõike 7 punkti 3 alusel loodud andmekogu vastutav töötleja on Välisministeerium. Andmekogusse kantavaid andmeid säilitatakse viis aastat menetluse lõpukuupäevast arvates.
+(7²) [Kehtetu]
 
 (8) Valdkonna eest vastutav minister juhib Välisministeeriumi ning esindab Eesti Vabariiki välissuhtlemises käesoleva seaduse ja teiste õigusaktide ning rahvusvahelise õiguse üldtunnustatud põhimõtete, rahvusvahelise tava ja praktika kohaselt.
 
 (9) Valdkonna eest vastutav minister, kooskõlastatult valdkonna eest vastutava ministriga ja kuulanud ära Riigikohtu esimehe, õiguskantsleri ja riigisekretäri arvamuse, esitab rahvusvaheliste kohtute kohtuniku kandidaadid Vabariigi Valitsusele heakskiitmiseks.
 
-(10) Valdkonna eest vastutav minister kehtestab määrusega diplomaatilise isikutunnistuse väljaandmise korra, diplomaatilise isikutunnistuse vormi, tehnilise kirjelduse ning kaardile kantavate andmete loetelu.
+(10) [Kehtetu]
 
-(11) Valdkonna eest vastutav minister kehtestab määrusega arengukoostööprojekti ja arengukoostööprojekti aruande vormid.
+(11) [Kehtetu]
 
 (12) Valdkonna eest vastutav minister kehtestab määrusega välismaiseid massiteabevahendeid esindavate ajakirjanike akrediteerimise tingimused ja korra.
 
 (13) Valdkonna eest vastutav minister kehtestab määrusega välisriigi või rahvusvahelise organisatsiooni esindusele kinnisomandi ja kinnisasja valduse üleandmise tingimused ja korra ning taotluse vormi.
 
-(14) Käesoleva paragrahviga Välisministeeriumile pandud ülesannete täitmiseks ja töö korraldamise tagamiseks vajalike andmekogude asutamise otsustab ja selliste andmekogude põhimäärused kehtestab valdkonna eest vastutav minister.
+(13¹) Valdkonna eest vastutav minister kehtestab määrusega arengukoostöö tegemise ja humanitaarabi andmise tingimused ja korra.
+
+(13²) Valdkonna eest vastutav minister kehtestab määrusega väliskülaliste vastuvõtmisega seotud majutus-, toitlustus-, sõidu-, tõlke- ja muude kulude piirmäärad riigiasutustele.
+
+(14) Käesoleva paragrahviga Välisministeeriumile pandud ülesannete täitmiseks ja töö korraldamise tagamiseks asutab valdkonna eest vastutav minister järgmised andmekogud ning kehtestab nende põhimäärused:
+
+- 1) Eesti äridiplomaatia andmekogu;
+
+- 2) Eesti arengukoostöö andmekogu;
+
+- 3) välisriikide ja rahvusvaheliste organisatsioonide esinduste, rahvusvaheliste organisatsioonide ja rahvusvahelise kokkuleppega loodud institutsioonide ning nende isikkoosseisu andmekogu;
+
+- 4) Euroopa Liidu Kohtu eelotsusemenetluste ja Eesti suhtes algatatud rikkumismenetluste andmekogu;
+
+- 5) välislepingute andmekogu;
+
+- 6) eeltäidetud viisataotluse andmekogu;
+
+- 7) aukonsulite andmekogu.

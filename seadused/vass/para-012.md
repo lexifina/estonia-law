@@ -1,5 +1,5 @@
 # § 12. Välislepingu sõlmimise algatamine
 
-(1) Välislepingu sõlmimise algatamise õigus on Välisministeeriumil.
+(1) Välislepingu sõlmimise algatab Välisministeerium või Välisministeeriumi nõusolekul teine ministeerium või Riigikantselei.
 
-(2) Ministeeriumid ja Riigikantselei esitavad välislepingu sõlmimise algatamise ettepaneku Välisministeeriumile.
+(2) [Kehtetu]

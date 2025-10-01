@@ -8,7 +8,7 @@
 
 (4) Ministeeriumi struktuuri võivad kuuluda nõunikud, kelle ülesanded ja alluvuse määrab minister.
 
-(4¹) Välisministeeriumi struktuuri kuuluvad Eesti Vabariigi diplomaatilised esindused, konsulaarasutused ja eriülesannetega missioonid.
+(4¹) Välisministeeriumi struktuuri kuuluvad Eesti Vabariigi diplomaatilised esindused ja konsulaarasutused.
 
 (4²) [Kehtetu]
 

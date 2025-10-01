@@ -24,9 +24,13 @@
 
 - 2) sõlmitud välisleping eesti keeles või selle tõlge eesti keelde, kui välislepingu tekst on ainult võõrkeeltes, ja vähemalt ühes tõlgendamise aluseks olevas võõrkeeles. Välisleping avaldatakse koos välislepingu sõlmimist käsitleva seadusega või, kui see on avaldatud Euroopa Liidu Teatajas, siis esitatakse viide ja link eesti keeles avaldatud välislepingule või Vabariigi Valitsuse korraldusele, millega otsustati välisleping sõlmida;
 
+- 2¹) välislepingu konsolideeritud tekst, mis sisaldab kõiki seni jõustunud muudatusi, koos viimaste muudatuste jõustumise kuupäevaga, kui selline tekst on koostatud;
+
 - 3) Välisministeeriumi teadaanne välislepingu jõustumise ja kehtivuse lõppemise kohta ning vajaduse korral muu välislepingut puudutav teadaanne;
 
 - 4) Vabariigi Valitsuse välissuhtlemisalane korraldus;
+
+- 4¹) välissuhtlemisalane ministri määrus;
 
 - 5) Vabariigi Presidendi otsus diplomaatilise esindaja nimetamise ja tagasikutsumise kohta.
 
