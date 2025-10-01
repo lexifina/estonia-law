@@ -64,7 +64,7 @@
 
 (16) Mootorsõiduki või selle haagise registrikande peatamist kohaldatakse ka liiklusregistris registreeritud sõiduki suhtes, mille tehnonõuetele vastavuse kehtivusest on möödunud kaks aastat ja enne 2014. aasta 1. oktoobrit sõlmitud liikluskindlustuse lepingu järgi ei ole viimase kahe aasta jooksul poliisi väljastatud.
 
-(16¹) Käesoleva seaduse § 77 lõikes 6¹ nimetatud alusel saab mootorsõiduki registrist kustutamist taotleda kuni 2026. aasta 31. detsembrini juhul, kui sõiduki registrikanne on peatatud.
+(16¹) Käesoleva seaduse § 77 lõikes 6¹ nimetatud alusel saab mootorsõiduki registrist kustutamist taotleda kuni 2026. aasta 31. detsembrini juhul, kui sõiduki registrikanne on peatatud või sõiduk on registrist ajutiselt kustutatud ja on möödunud vähemalt kaks aastat viimase § 73 lõikes 6 nimetatud tehnonõuetele vastavuse kontrolli kehtivusest.
 
 (16²) Kui mootorsõiduki registrikanne on 2026. aasta 1. juuli seisuga olnud peatatud kauem kui seitse aastat, loetakse sõiduk käesoleva seaduse § 77 lõike 6¹ tähenduses kadunud sõidukiks ja 2026. aasta 1. novembril kustutab Transpordiamet selle registrist.
 
