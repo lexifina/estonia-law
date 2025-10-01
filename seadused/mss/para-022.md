@@ -1,26 +1,20 @@
 # § 22. Uuringu tegemise õiguse ja uuringus olulise muudatuse tegemise õiguse taotlemine
 
-(1) Sponsor peab uuringu tegemiseks ja uuringus olulise muudatuse tegemiseks saama arvamuse eetikakomiteelt, arvestades käesolevas seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) 2017/745 või (EL) 2017/746 sätestatud nõudeid.
+(1) Sponsor esitab uuringu tegemiseks ja selles olulise muudatuse tegemiseks taotluse Ravimiametile, arvestades käesolevas seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) 2017/745 või (EL) 2017/746 sätestatud nõudeid.
 
-(2) Sponsor tasub eetikakomiteele uuringu tegemise ja uuringus olulise muudatuse tegemise kohta eetilise arvamuse andmise eest.
+(2) [Kehtetu]
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud tasu suuruse määrab eetikakomitee, lähtudes järgmistest tingimustest:
+(3) [Kehtetu]
 
-- 1) tasu ei tohi olla suurem kui 3000 eurot;
-
-- 2) tasu suuruse määramisel arvestab eetikakomitee arvamuse andmisega kaasnevaid kulusid;
-
-- 3) tasu suurus on avalikustatud.
-
-(4) Uuringus olulise muudatuse tegemise teavituse dokumendid (edaspidi uuringu muudatuse teavitus) ja uuringu taotluse võib sponsor Ravimiametile esitada pärast seda, kui eetikakomitee on andnud uuringu tegemise või uuringus olulise muudatuse tegemise kohta arvamuse.
+(4) [Kehtetu]
 
 (5) Sponsor on kohustatud tasuma:
 
 - 1) uuringu taotluse läbivaatamise eest riigilõivu riigilõivuseaduse kohaselt;
 
-- 2) uuringu erialase hindamise tasu Ravimiametile käesoleva paragrahvi lõike 10 alusel kehtestatud määruse kohaselt;
+- 2) uuringu erialase hindamise tasu, mis sisaldab eetikakomitee hindamist, Ravimiametile käesoleva paragrahvi lõike 10 alusel kehtestatud määruse kohaselt;
 
-- 3) uuringu olulise muudatuse erialase hindamise tasu Ravimiametile käesoleva paragrahvi lõike 10 alusel kehtestatud määruse kohaselt.
+- 3) uuringu olulise muudatuse erialase hindamise tasu, mis sisaldab eetikakomitee hindamist, Ravimiametile käesoleva paragrahvi lõike 10 alusel kehtestatud määruse kohaselt.
 
 (6) Käesoleva paragrahvi lõike 5 punktis 2 nimetatud uuringu erialase hindamise tasu ülempiir on 3000 eurot ja punktis 3 nimetatud uuringu olulise muudatuse erialase hindamise tasu ülempiir on 1000 eurot.
 

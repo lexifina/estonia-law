@@ -6,7 +6,7 @@
 
 - 1) keskhaigla, piirkondlik haigla või erihaigla osutatavate tervishoiuteenuste piires;
 
-- 2) teadus- ja arendusasutus või sellega seotud äriühing;
+- 2) teadus- ja arendustegevuse ning innovatsiooni korralduse seaduse § 3 lõigete 3–5 tähenduses ülikool, evalveeritud rakenduskõrgkool või teadus- ja arendusasutus või sellega seotud äriühing;
 
 - 3) rakkude või kudede käitlemise õigust omav isik või ravimi tootmise tegevusloaga ettevõte.
 

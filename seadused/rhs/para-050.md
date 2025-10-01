@@ -14,7 +14,7 @@ Lisaks käesoleva seaduse §-s 49 sätestatud alustele on hankijal õigus korral
 
 - 6) hankelepingu ese on arhivaal, teavik, teavikute kasutuslitsents või muuseumikogusse arvatav kultuuriväärtusega asi;
 
-- 7) hankelepingu ese on teadus- ja arendustegevuseks otseselt kasutatav asi ning hankija on teadus- ja arendusasutus teadus- ja arendustegevuse korralduse seaduse tähenduses;
+- 7) hankelepingu ese on teadus- ja arendustegevuseks otseselt kasutatav asi ning hankija on juriidiline isik või asutus, mis vastab teadus- ja arendustegevuse ning innovatsiooni korralduse seaduse § 16 lõikes 1 sätestatud tingimustele;
 
 - 8) asju ostetakse seoses lavastuse või kontsertkava ettevalmistamise ja läbiviimisega ning hankijaks on etendusasutus;
 

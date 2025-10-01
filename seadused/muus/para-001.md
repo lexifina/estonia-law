@@ -20,7 +20,7 @@
 
 (3) Käesolevat seadust kohaldatakse riigimuuseumile ja riigi sihtasutuse muuseumile. Avalik-õigusliku isiku muuseumile, munitsipaalmuuseumile ja eramuuseumile kohaldatakse käesolevat seadust niivõrd, kuivõrd see on sätestatud käesolevas seaduses.
 
-(4) Käesolevat seadust ei kohaldata teadus- ja arendusasutuse hallatava teaduskollektsiooni suhtes juhul, kui see on positiivselt läbinud hindamise teadus- ja arendustegevuse korralduse seaduse § 14 lõike 4 punkti 3 alusel kehtestatud tingimuste kohaselt.
+(4) Käesolevat seadust ei kohaldata teadus- ja arendustegevuse ning innovatsiooni korralduse seaduse § 3 lõigete 3–5 tähenduses ülikooli, evalveeritud rakenduskõrgkooli ning teadus- ja arendusasutuse hallatava teaduskollektsiooni suhtes.
 
 (5) Museaali väljaveole ja ekspordile kohaldatakse kultuuriväärtuste väljaveo, ekspordi ja sisseveo seadust.
 

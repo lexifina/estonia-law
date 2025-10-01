@@ -28,7 +28,7 @@
 
 - 7) isik ja asutus, kellele on antud veterinaartegevuse õigus veterinaarseaduse alusel;
 
-- 8) juriidiline isik või asutus, kes on teadus- ja arendusasutus teadus- ja arendustegevuse korralduse seaduse mõistes;
+- 8) juriidiline isik või asutus, kes vastab teadus- ja arendustegevuse ning innovatsiooni korralduse seaduse § 16 lõikes 1 sätestatud tingimustele;
 
 - 9) gümnaasium, kutseõppeasutus, rakenduskõrgkool ja ülikool, kes on kantud Eesti Hariduse Infosüsteemi;
 

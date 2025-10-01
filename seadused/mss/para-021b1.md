@@ -4,7 +4,7 @@
 
 (2) Ravimiamet annab käesoleva paragrahvi lõikes 1 nimetatud loa, kui loa andmisega ei kaasne olulisi riske uuringus osalejate ohutusele ega õigustele ning täidetud on Euroopa Parlamendi ja nõukogu määruses (EL) 2017/745 või (EL) 2017/746 ja käesolevas seaduses sätestatud nõuded.
 
-(3) Sponsor, kes käesoleva paragrahvi lõike 1 kohaselt soovib enda asemel määrata kontaktisiku, võib esitada sõltumatule eetikakomiteele ja Ravimiametile uuringu tegemiseks taotluse dokumendid (edaspidi uuringu taotlus) pärast seda, kui sponsor on saanud loa kasutada kontaktisikut.
+(3) Sponsor, kes käesoleva paragrahvi lõike 1 kohaselt soovib enda asemel määrata kontaktisiku, võib esitada Ravimiametile uuringu tegemiseks taotluse dokumendid (edaspidi uuringu taotlus) pärast seda, kui sponsor on saanud loa kasutada kontaktisikut.
 
 (4) Sponsor teavitab Ravimiametit vähemalt kümme päeva enne uuringu tegemise alustamist, kui ta kavandab teha:
 

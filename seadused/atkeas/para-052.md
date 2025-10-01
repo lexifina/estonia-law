@@ -12,7 +12,7 @@
 
 - 5) alkoholi kao piirnormid;
 
-- 6) kirjalik kinnitus vastavuse kohta teadus- ja arendustegevuse korralduse seaduse § 3 lõike 1 punktides 5–7 sätestatule käesoleva seaduse § 50 lõike 5 punktis 8 nimetatud juriidilise isiku või asutuse puhul.
+- 6) kirjalik kinnitus vastavuse kohta teadus- ja arendustegevuse ning innovatsiooni korralduse seaduse § 16 lõikes 1 sätestatule käesoleva seaduse § 50 lõike 5 punktis 8 nimetatud juriidilise isiku või asutuse puhul.
 
 (2) Maksu- ja Tolliametil on õigus nõuda täiendavaid andmeid alkoholi eesmärgipärase kasutamise tõendamiseks, samuti arvepidamise eeskirja täiendamist.
 
