@@ -1,4 +1,4 @@
-# § 15. Piirikontrolli andmekogu vastutav ja volitatud töötleja
+# § 15. Piirikontrolli andmekogu vastutav töötleja
 
 (1) Piirikontrolli andmekogu vastutav töötleja on Politsei- ja Piirivalveamet.
 
