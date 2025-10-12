@@ -16,12 +16,14 @@
 
 (8) Kõrgendatud kaitsevalmiduse, mobilisatsiooni korral, erakorralise seisukorra või sõjaseisukorra ajal, kui kaitseväekohustuslase suhtes on kehtestatud Eestist lahkumise keeld, on politsei pädevuses kontrollida, kas Eestist lahkuva kodaniku suhtes on kehtestatud lahkumise keeld või piirang. Politsei kohaldab keeldu või piirangut kaitseväekohustuslaste registri andmete alusel.
 
-(9) Politseiametnik kannab vastavalt Schengeni piirieeskirjadele kolmanda riigi kodaniku reisidokumenti piiriületust lubava templijäljendi, kui sellele kodanikule on antud luba ületada välispiir.
+(9) [Kehtetu]
 
-(10) Käesoleva paragrahvi lõikes 9 nimetatud templijäljendit ei kanta Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodaniku reisidokumenti. Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodanikuga kaasas olevate või nendega ühinevate pereliikmete reisidokumentidesse ei kanta sisenemis- ega väljumistemplit juhul, kui nad esitavad Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni pädeva asutuse antud elamisloa või -kaardi.
+(10) [Kehtetu]
 
 (11) Politseil on õigus riigipiiri ületamisel keelata isikute sisenemine riiki väljasõidukohustuse ja sissesõidukeelu seaduses, Euroopa Liidu kodaniku seaduses ja Schengeni piirieeskirjades sätestatud alustel ja korras.
 
 (12) Välislepingu või seadusega võidakse teatava kategooria isikutele kehtestada välispiiri ületamise lihtsustatud kord.
+
+(12¹) Schengeni piirieeskirjade kohases riiklikus lihtsustusprogrammis osalemise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (13) Tollile laienevad isikute ja transpordivahendite riigipiiri ületamise kontrollimisega seonduvad käesolevas paragrahvis loetletud politsei õigused ja kohustused.
