@@ -1,3 +1,3 @@
 # § 131. Kasvuhoonegaaside heitkogus
 
-Kasvuhoonegaaside heitkogus käesoleva seaduse tähenduses on kasvuhoonegaaside lubatud heitkoguse ühikutega kauplemise süsteemi kuuluvate paikse heiteallika käitajate ja õhusõiduki käitajate tegevusest pärinev kasvuhoonegaaside heide atmosfääri.
+Kasvuhoonegaaside heitkogus käesoleva peatüki tähenduses on käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusaladelt pärinev kasvuhoonegaaside heide.

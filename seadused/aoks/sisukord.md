@@ -56,7 +56,7 @@
 
   - 1. jaotis Üldsätted
 
-  - 2. jaotis Kauplemissüsteemi loa andmine, loa kehtivuse peatamine ja taastamine ning kauplemissüsteemi loa sisu
+  - 2. jaotis Esimese kauplemissüsteemi loa andmine, loa kehtivuse peatamine ja taastamine ning esimese kauplemissüsteemi loa sisu
 
   - 3. jaotis Lubatud heitkoguse ühikutega kauplemise kord ja lubatud heitkoguse ühikute eraldamine
 
@@ -75,6 +75,8 @@
 - 6. jagu Fluoritud kasvuhoonegaasid ja nende käitlemine ning fluoritud kasvuhoonegaase ja osoonikihti kahandavaid aineid sisaldavate toodete, seadmete, süsteemide, mahutite ja käitlemistoimingute register
 
 - 7. jagu Süsinikdioksiidi kogumine, transportimine ja maapõues säilitamine
+
+- 8. jagu Pädeva asutuse ja ühtse kontaktpunkti määramine
 
 8. peatükk Riiklik järelevalve
 

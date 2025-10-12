@@ -26,7 +26,9 @@
 
 - 11) rikutakse keskkonnaohutusnõudeid, sealhulgas laevajäätmete üleandmise nõudeid;
 
-- 12) laeval on avastatud turvalisuse nõuete olulisi rikkumisi.
+- 12) laeval on avastatud turvalisuse nõuete olulisi rikkumisi;
+
+- 13) atmosfääriõhu kaitse seaduse § 169 lõigetes 6 ja 7 sätestatud juhul.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud puuduse avastanud riikliku järelevalve asutus, loots või sadamakapten on kohustatud sellest kohe teavitama Transpordiametit.
 
