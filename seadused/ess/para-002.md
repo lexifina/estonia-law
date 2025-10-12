@@ -82,7 +82,7 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 28) läbivühendatavus on lõppkasutajate vaheline ühendatavus;
 
-- 29) lühinumber on kolme- kuni kuuekohaline kümnendnumber, mida võib kasutada üldkasutatava elektroonilise side teenuse osutamiseks või sideettevõtja või muude adressaatide, sealhulgas hädaabiteenistuse lihtsustatud valimiseks;
+- 29) lühinumber on kolme- kuni kuuekohaline kümnendnumber, mida võib kasutada üldkasutatava elektroonilise side teenuse osutamiseks või sideettevõtja või muude adressaatide, sealhulgas Häirekeskuse lihtsustatud valimiseks;
 
 - 30) lühivalikukood on numbri- või eraldusmärk või nende kombinatsioon, mis on seotud kliendile määratud Eesti numeratsiooniplaani kuuluva numbriga ning mida kasutatakse kliendile üldkasutatava elektroonilise side teenuse osutamiseks;
 

@@ -12,4 +12,6 @@
 
 - 3) töökeskkonna müra;
 
-- 4) riigikaitselise tegevusega tekitatud müra.
+- 4) riigikaitselise tegevusega tekitatud müra;
+
+- 5) hädaolukorra seaduse § 13¹ lõike 8 tähenduses sireeniseadme müra.
