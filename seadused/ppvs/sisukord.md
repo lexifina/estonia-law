@@ -26,6 +26,8 @@
 
 2³. peatükk ISIKU TAUSTAKONTROLL
 
+2⁴. peatükk RIIKI SISENEMISE JA RIIGIST LAHKUMISE SÜSTEEMI RAKENDAMINE
+
 3. peatükk ANDMEKOGUD
 
 - 1. jagu Politsei andmekogu
