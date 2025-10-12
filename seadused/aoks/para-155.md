@@ -1,6 +1,6 @@
 # § 155. Tegevusalade loetelu ja kasvuhoonegaaside heitkoguse ühikutega kauplemise kord
 
-(1) Kauplemissüsteemi kuuluvate käitajate tegevusalade loetelu kehtestab Vabariigi Valitsus määrusega.
+(1) Esimesse kauplemissüsteemi kuuluvate paiksete heiteallikate ja õhusõidukite käitajate ning laevandusettevõtjate tegevusalade loetelu, tegevusaladele kohalduvad künnised ja asjakohasel juhul künniste arvutamise alused ning tegevusaladel heitkoguse hulka arvatavate kasvuhoonegaaside loetelu kehtestab Vabariigi Valitsus määrusega.
 
 (2) Kasvuhoonegaaside heitkoguse ühikutega kauplemise korra kehtestab valdkonna eest vastutav minister määrusega.
 
@@ -20,6 +20,10 @@
 
 (5) Kasvuhoonegaaside heitkoguse ühikutega kauplemise registri toimingute eest tasutakse riigilõivu riigilõivuseaduses sätestatud määra järgi.
 
-(6) Paikse saasteallika käitaja ja õhusõiduki käitaja on vabastatud riigilõivu tasumisest arveldus- ja kauplemiskonto avamise taotluse läbivaatamise ning arveldus- ja kauplemiskonto iga-aastase hooldamise eest.
+(6) [Kehtetu]
 
 (7) Keskkonnaamet avaldab oma veebilehel ja esitab Euroopa Komisjonile 2019. aasta 30. septembriks ja sellest kuupäevast alates iga viie aasta järel käesoleva seaduse § 155 lõike 1 alusel kehtestatud määruses nimetatud tegevusaladel Eestis tegutsevate paiksete heiteallikate käitajate loetelu.
+
+(8) Kui esimesse kauplemissüsteemi kuuluva paikse käitise võimsust vähendatakse nii, et käitis ei kuulu enam käesoleva paragrahvi lõike 1 alusel kehtestatud määruse kohaldamisalasse, arvatakse käitis kauplemissüsteemist välja.
+
+(9) Käesoleva paragrahvi lõikes 8 nimetatud käitis võib jääda esimesse kauplemissüsteemi kehtiva ja sellele järgneva viieaastase lubatud heitkoguse ühikute eraldamisperioodi lõpuni, kui käitaja teavitab sellest Keskkonnaametit.

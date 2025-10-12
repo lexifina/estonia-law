@@ -1,6 +1,6 @@
-# § 237¹. Meretranspordist pärit süsinikdioksiidi heitkoguste seire- ja aruandlusnõuete rikkumine
+# § 237¹. Esimesse kauplemissüsteemi mittekuuluvast meretranspordist pärit kasvuhoonegaaside heitkoguse seire- ja aruandlusnõuete rikkumine
 
-(1) Euroopa Parlamendi ja nõukogu määruses (EL) nr 2015/757, mis käsitleb meretranspordist pärit süsinikdioksiidi heitkoguste seiret, aruandlust ja kontrolli ning millega muudetakse direktiivi 2009/16/EÜ (ELT L 123, 19.05.2015, lk 55–76), kehtestatud laevade süsinikdioksiidi heitkoguste seire- ja aruandlusnõuete rikkumise eest –
+(1) Euroopa Parlamendi ja nõukogu määruses (EL) 2015/757 sätestatud esimesse kauplemissüsteemi mittekuuluvast meretranspordist pärit kasvuhoonegaaside heitkoguse seire- ja aruandlusnõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

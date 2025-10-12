@@ -164,4 +164,6 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 65) Tarbijakaitse ja Tehnilise Järelevalve Ametile Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2065, mis käsitleb digiteenuste ühtset turgu ja millega muudetakse direktiivi 2000/31/EÜ (digiteenuste määrus) (ELT L 277, 27.10.2022, lk 1–102), artikli 52 lõikes 4 sätestatud sunniraha määramiseks;
 
-- 66) Välisministeeriumile ja lähetajaministeeriumile välisteenistuse seaduse § 67 lõikes 2 nimetatud abikaasa- ja registreeritud elukaaslase tasu vähendamise kohaldamiseks.
+- 66) Välisministeeriumile ja lähetajaministeeriumile välisteenistuse seaduse § 67 lõikes 2 nimetatud abikaasa- ja registreeritud elukaaslase tasu vähendamise kohaldamiseks;
+
+- 67) Keskkonnaametile atmosfääriõhu kaitse seaduse §-de 216¹ ja 220¹ kohaselt pädeva asutuse ülesannete täitmiseks ning riikliku järelevalve teostamiseks.

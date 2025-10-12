@@ -4,7 +4,9 @@
 
 - 1) laev sõidab Paris MOU aastaaruandes avaldatud musta nimekirja kantud riigi lipu all ja on Paris MOU liikmesriigi sadamas või ankrualas kinni peetud või selle tegevus regulaarreisidel on peatatud või regulaarreiside alustamine on keelatud külastusriigi poolt viimase 36 kuu jooksul rohkem kui kahel korral või
 
-- 2) laev sõidab Paris MOU aastaaruandes avaldatud halli nimekirja kantud riigi lipu all ja on Paris MOU liikmesriigi sadamas või ankrualas kinni peetud või selle tegevus regulaarreisidel on peatatud või regulaarreiside alustamine on keelatud külastusriigi poolt viimase 24 kuu jooksul rohkem kui kahel korral.
+- 2) laev sõidab Paris MOU aastaaruandes avaldatud halli nimekirja kantud riigi lipu all ja on Paris MOU liikmesriigi sadamas või ankrualas kinni peetud või selle tegevus regulaarreisidel on peatatud või regulaarreiside alustamine on keelatud külastusriigi poolt viimase 24 kuu jooksul rohkem kui kahel korral;
+
+- 3) on rikutud atmosfääriõhu kaitse seaduse § 169 lõike 5 kohaselt lubatud heitkoguse ühikute tagastamise kohustust.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud keeld ei laiene vääramatu jõu korral suurema hädaohu ärahoidmiseks ja reostusohu vältimiseks või vähendamiseks laevale, mille sihtsadam ei asu Eestis ning mis suundub erakorralisse remonti mõne teise riigi loal, kui eelnevalt on teavitatud Transpordiametit. Käesoleva paragrahvi lõikes 1 nimetatud keeld ei laiene samuti laevale, mis kooskõlastatult Transpordiametiga siseneb laeva remontimiseks Eesti sadamasse.
 

@@ -1,6 +1,6 @@
-# § 237. Lubatud heitkoguse ühikutega kauplemissüsteemi nõuete rikkumine
+# § 237. Esimese kauplemissüsteemi nõuete rikkumine
 
-(1) Lubatud heitkoguse ühikutega kauplemissüsteemi nõuete rikkumise eest –
+(1) Esimese kauplemissüsteemi nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
