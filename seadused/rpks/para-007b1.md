@@ -10,7 +10,9 @@
 
 (5) Vanaduspensioniiga leitakse ühe kuu täpsusega. Eeldatava eluea muutuses olevad komakohad teisendatakse kuudeks.
 
-(6) Vabariigi Valitsus kehtestab määrusega iga aasta 1. jaanuariks vanaduspensioniea, mis hakkab kehtima kahe aasta pärast.
+(6) Valdkonna eest vastutav minister kehtestab määrusega iga aasta 1. jaanuariks vanaduspensioniea, mis hakkab kehtima kahe aasta pärast.
+
+(6¹) Valdkonna eest vastutav minister kehtestab määrusega vanaduspensioniea 2027. aastaks, arvestades käesoleva seaduse enne 2025. aasta 1. novembrit kehtinud redaktsiooni alusel kehtestatud vanaduspensioniiga 2027. aastaks.
 
 (7) Vanaduspensioniiga võib tõusta kõige rohkem kolm kuud aastas. Kui arvutuste järgi tõuseb vanaduspensioniiga rohkem kui kolm kuud aastas, siis korrigeeritakse vanaduspensioniea tõusul arvestamata jäänud kuude võrra järgmiste aastate vanaduspensioniiga.
 
