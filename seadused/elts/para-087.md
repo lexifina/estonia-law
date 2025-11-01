@@ -26,6 +26,18 @@
 
 - 10) võrgulepingu ja elektrilepingu puhul lepingu tähtaeg.
 
+(1¹) Elektrimüüja esitab elektrilepingut sõlmida soovivale tarbijale enne lepingu sõlmimist lepingu kokkuvõtte, mis sisaldab vähemalt järgmist teavet:
+
+- 1) lepingu muutmise ja lepingu ülesütlemise tingimused;
+
+- 2) elektri koguhind ja selle jaotus kuluosade kaupa;
+
+- 3) info selle kohta, kas hind on fikseeritud või dünaamiline;
+
+- 4) elektrimüüja e-posti aadress ja tarbijavaidluste komisjoni kontakt;
+
+- 5) teave ühekordsete maksete, soodustuste, lisateenuste ja allahindluste kohta.
+
 (2) Kui elektrileping ei ole sõlmitud kirjalikus või kirjalikku taasesitamist võimaldavas või elektroonilises vormis, esitab jaotusvõrguettevõtja või müüja käesoleva paragrahvi lõikes 1 nimetatud andmed käesoleva seaduse § 86 alusel väljastatavas kinnituskirjas. Füüsilisest isikust tarbijale esitatakse käesoleva paragrahvi lõikes 1 nimetatud andmed võlaõigusseaduses sätestatud korras.
 
 (3) Elektrilepingu ja agregeerimislepingu sõlmimise eest kodutarbijalt ja äriühingult, kus töötab vähem kui 50 inimest ning mille aastakäive ja aastane bilansimaht ei ületa 10 miljonit eurot, tasu ei tohi küsida.
