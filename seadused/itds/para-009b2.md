@@ -30,7 +30,7 @@
 
 (7¹) Haldusorgan võib kasutada dokumendi taotluses esitatud kontaktandmeid, et saata isikule käesolevas seaduses sätestatud menetluse või selles väljaantud dokumendi kohta teade.
 
-(8) Haldusorgan võib edastada käesoleva seaduse alusel kogutud isikuandmeid kolmandale isikule selleks, et selgitada välja ja kontrollida dokumendi väljaandmise või kehtetuks tunnistamise menetluses, sertifikaadi kehtivuse peatamise või kehtetuks tunnistamise menetluses või e-residendi digitaalse isikutunnistuse kasutamise üle järelevalve menetluses tähtsust omavaid asjaolusid.
+(8) Haldusorgan võib edastada käesoleva seaduse alusel kogutud isikuandmeid kolmandale isikule selleks, et selgitada välja ja kontrollida dokumendi väljaandmise või kehtetuks tunnistamise menetluses, sertifikaadi kehtetuks tunnistamise menetluses või e-residendi digitaalse isikutunnistuse kasutamise üle järelevalve menetluses tähtsust omavaid asjaolusid.
 
 (8¹) Kolmas isik võib töödelda talle käesoleva paragrahvi lõike 8 alusel edastatud isikuandmeid üksnes selleks, et selgitada välja menetluses tähtsust omavaid asjaolusid. Pärast asjaolude väljaselgitamist ja nendest haldusorganile teada andmist kustutab kolmas isik isikuandmed viivitamata.
 
@@ -50,4 +50,4 @@
 
 (8⁴) Sihtasutus säilitab käesoleva paragrahvi lõikes 8² nimetatud andmeid viis aastat e-residendi digitaalse isikutunnistuse väljaandmisest arvates või kuni e-residendi digitaalse isikutunnistuse kehtetuks tunnistamiseni.
 
-(9) Haldusorgan võib koguda dokumendi väljaandmise või kehtetuks tunnistamise menetluses, sertifikaadi kehtivuse peatamise või kehtetuks tunnistamise menetluses või e-residendi digitaalse isikutunnistuse kasutamise üle järelevalve menetluses tähtsust omada võivate asjaolude kohta andmeid andmekogust, teiselt avalik-õiguslikke ülesandeid täitvalt asutuselt ja isikult ning eraõiguslikult isikult. Nimetatud asutused ja isikud peavad need andmed haldusorganile edastama ja haldusorgan võib neid andmeid töödelda.
+(9) Haldusorgan võib koguda dokumendi väljaandmise või kehtetuks tunnistamise menetluses, sertifikaadi kehtetuks tunnistamise menetluses või e-residendi digitaalse isikutunnistuse kasutamise üle järelevalve menetluses tähtsust omada võivate asjaolude kohta andmeid andmekogust, teiselt avalik-õiguslikke ülesandeid täitvalt asutuselt ja isikult ning eraõiguslikult isikult. Nimetatud asutused ja isikud peavad need andmed haldusorganile edastama ja haldusorgan võib neid andmeid töödelda.

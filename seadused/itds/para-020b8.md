@@ -14,4 +14,4 @@
 
 (2¹) Rahapesu Andmebüroo võib riiklikus järelevalves töödelda e-residendi digitaalse isikutunnistuse väljaandmise menetluses kogutud andmeid ning e-residendi digitaalse isikutunnistuse kasutamise andmeid, et täita rahapesu ja terrorismi rahastamise tõkestamise seaduse § 54 lõike 1 punktis 1 sätestatud ülesannet.
 
-(3) Kui muu haldusorgan või teenuseosutaja on oma ülesannete raames kogunud teavet, mis võib olla e-residendi digitaalse isikutunnistuse kehtetuks tunnistamise või kehtivuse peatamise aluseks, on haldusorgan või teenuseosutaja kohustatud edastama selle teabe Politsei- ja Piirivalveametile.
+(3) Kui muu haldusorgan või teenuseosutaja on oma ülesannete raames kogunud teavet, mis võib olla e-residendi digitaalse isikutunnistuse kehtetuks tunnistamise aluseks, on haldusorgan või teenuseosutaja kohustatud edastama selle teabe Politsei- ja Piirivalveametile.

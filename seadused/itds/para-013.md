@@ -20,7 +20,7 @@
 
 (1¹) [Kehtetu]
 
-(1²) Digitaalset tuvastamist võimaldava sertifikaadi ja digitaalset allkirjastamist võimaldava sertifikaadi peatamine või kehtetuks tunnistamine ei mõjuta isikutunnistuse ja elamisloakaardi kehtivust.
+(1²) Digitaalset tuvastamist võimaldava sertifikaadi ja digitaalset allkirjastamist võimaldava sertifikaadi kehtetuks tunnistamine ei mõjuta isikutunnistuse ja elamisloakaardi kehtivust.
 
 (1³) Digitaalsele isikutunnistusele kantud digitaalset tuvastamist võimaldava sertifikaadi ja digitaalset allkirjastamist võimaldava sertifikaadi kehtetuks tunnistamisel kaotab digitaalne isikutunnistus kehtivuse.
 
