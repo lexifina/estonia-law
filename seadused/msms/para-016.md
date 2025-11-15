@@ -11,3 +11,5 @@
 - 2) andmed mootorsõiduki tuvastamiseks;
 
 - 3) mootorsõiduki tehnilised andmed.
+
+(4) Lapse eest mootorsõidukimaksu kohustuse vähendamise arvutamiseks vajalikud andmed, sealhulgas üldandmed ning andmed lapse, vanema ja hooldusõiguse kohta, saab Maksu- ja Tolliamet rahvastikuregistrist.
