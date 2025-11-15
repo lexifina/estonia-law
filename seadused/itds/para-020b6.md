@@ -1,4 +1,4 @@
-# § 20⁶. E-residendi digitaalse isikutunnistuse väljaandmise, kehtivuse peatamise ja kehtetuks tunnistamise tingimused
+# § 20⁶. E-residendi digitaalse isikutunnistuse väljaandmise ja kehtetuks tunnistamise tingimused
 
 (1) [Kehtetu]
 
@@ -24,4 +24,4 @@
 
 (4) E-residendi digitaalse isikutunnistuse võib tunnistada kehtetuks, kui ilmneb mõni käesoleva paragrahvi lõikes 2 või 3 nimetatud e-residendi digitaalse isikutunnistuse väljaandmisest keeldumise alus.
 
-(5) E-residendi digitaalse isikutunnistuse digitaalset tuvastamist võimaldava sertifikaadi ja digitaalset allkirjastamist võimaldava sertifikaadi kehtivuse võib peatada (edaspidi käesolevas peatükis kehtivuse peatamine), kui on põhjendatud kahtlus, et esineb mõni käesoleva paragrahvi lõikes 2 või 3 nimetatud e-residendi digitaalse isikutunnistuse väljaandmisest keeldumise alus.
+(5) [Kehtetu]
