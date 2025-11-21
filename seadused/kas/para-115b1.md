@@ -10,13 +10,21 @@
 
 (5) Vastavale lepingule või tehingule kohalduvat lepinguriigi õigust kohaldatakse tervendamismeetmete rakendamise tagajärgede suhtes:
 
-- 1) töölepingule;
+- 1) töölepingule.
 
-- 2) tasaarveldust (netting) reguleerivale kokkuleppele;
+- 2) [Kehtetu]
 
-- 3) kokkuleppele, mille alusel väärtpaber müüakse kohustusega see või temaga sarnane väärtpaber fikseeritud hinnaga kokkulepitud ajal tagasi osta (repotehing), kui käesoleva paragrahvi lõikest 8 ei tulene teisiti;
+- 3) [Kehtetu]
 
-- 4) reguleeritud väärtpaberiturul tehtavale tehingule, kui käesoleva paragrahvi lõikest 8 ei tulene teisiti.
+- 4) [Kehtetu]
+
+(5¹) Vastavale lepingule või tehingule kohalduvat õigust kohaldatakse tervendamismeetmete rakendamise tagajärgede suhtes:
+
+- 1) tasaarvestuskokkuleppele väärtpaberituru seaduse § 229⁴ tähenduses, ilma et see piiraks finantskriisi ennetamise ja lahendamise seaduse §-de 43 ja 44 kohaldamist;
+
+- 2) repotehingule Euroopa Parlamendi ja nõukogu määruse (EL) 2015/2365, mis käsitleb väärtpaberitega finantseerimise tehingute ja uuesti kasutamise läbipaistvust ning millega muudetakse määrust (EL) nr 648/2012 (ELT L 337, 23.12.2015, lk 1–34), tähenduses, ilma et see piiraks käesoleva paragrahvi lõike 8 või finantskriisi ennetamise ja lahendamise seaduse §-de 43 ja 44 kohaldamist;
+
+- 3) reguleeritud väärtpaberiturul tehtavale tehingule, kui käesoleva paragrahvi lõikest 8 ei tulene teisiti.
 
 (6) Tervendamismeetmete rakendamise tagajärgede suhtes lepingule, millest tuleneb kinnisasja omandamise või kasutamise õigus, ning krediidiasutusele või krediidiasutuse filiaalile kuuluva kinnisasja käsutustehingu kehtivusele, kui tehing on tehtud pärast selle krediidiasutuse või krediidiasutuse filiaali suhtes tervendamismeetmete rakendamist, kohaldatakse selle lepinguriigi õigust, kus kinnisasi asub.
 

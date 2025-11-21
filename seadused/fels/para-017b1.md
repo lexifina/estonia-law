@@ -18,7 +18,7 @@
 
 (6) Finantsinspektsioon kaalub miinimumnõude määramisel järgmisi asjaolusid:
 
-- 1) eelneva kriisilahenduskõlblikkuse hindamise käigus on kindlaks tehtud kriisilahenduskõlblikkust oluliselt pärssivad takistused ning pärast käesoleva seaduse § 34 lõikes 4² nimetatud meetmete võtmist ei ole krediidiasutus Finantsinspektsiooni nõutud aja jooksul teavitanud võetud abimeetmetest või kindlakstehtud oluliselt pärssivatest takistustest, mida ei saa kõrvaldada ühegi nimetatud meetme võtmisega ning § 17⁴ lõikes 7 nimetatud õiguse kasutamine kompenseeriks osaliselt või täielikult kriisilahenduskõlblikkust oluliselt pärssiva asjaolu negatiivse mõju;
+- 1) eelneva kriisilahenduskõlblikkuse hindamise käigus on kindlaks tehtud kriisilahenduskõlblikkust oluliselt pärssivad takistused ning pärast käesoleva seaduse § 34 lõikes 4, 4¹ või 4² nimetatud meetmete võtmist ei ole krediidiasutus Finantsinspektsiooni nõutud aja jooksul teavitanud võetud abimeetmetest või kindlakstehtud oluliselt pärssivatest takistustest, mida ei saa kõrvaldada ühegi nimetatud meetme võtmisega ning § 17⁴ lõikes 7 nimetatud õiguse kasutamine kompenseeriks osaliselt või täielikult kriisilahenduskõlblikkust oluliselt pärssiva asjaolu negatiivse mõju;
 
 - 2) Finantsinspektsioon leiab, et kriisilahendussubjekti eelistatud kriisilahendusstrateegia teostatavus ja usaldusväärsus on piiratud, arvestades ettevõtja suurust, vastastikust seotust, tema tegevuse laadi, ulatust, riski ja tegevuse keerukust, tema õiguslikku staatust ja aktsionäride struktuuri, või
 
@@ -32,7 +32,7 @@
 
 - 1) kriisilahendussubjekti omavahenditesse kuuluvate instrumentide ja allutatud kõlblike kohustuste turu sügavust, olemasolu korral selliste instrumentide nõudeid hinnastamisele ja otsuse järgimiseks vajalike tehingute tegemiseks vajaminevat aega;
 
-- 2) selliste kõlblike kohustuste instrumentide, mis vastavad kõigile Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 72a nimetatud tingimustele ning mille järelejäänud tähtaeg on lühem kui üks aasta alates kuupäevast, kui tehti otsus käesoleva paragrahvi lõikes 1 või käesoleva seaduse § 17⁴ lõikes 7 nimetatud nõuete kvantitatiivseks kohandamiseks, summat;
+- 2) selliste kõigile Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 72a nimetatud tingimustele vastavate kõlblike kohustuste instrumentide summat, mille järelejäänud tähtaeg on otsuse vastuvõtmise kuupäeva seisuga alla ühe aasta, võttes arvesse käesoleva paragrahvi lõikes 1 ja käesoleva seaduse § 17⁴ lõikes 7 nimetatud nõuete kvantitatiivset kohandamist;
 
 - 3) nende instrumentide, mis vastavad kõigile Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 72a nimetatud tingimustele, välja arvatud nimetatud määruse artikli 72b lõike 2 punkt d, kättesaadavust ja summat;
 

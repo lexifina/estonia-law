@@ -6,7 +6,7 @@
 
 (3) Euroopa kriisilahenduskolleegiumi ülesandeks on muu hulgas miinimumnõuete määramine. Miinimumnõude määramisel võtavad Euroopa kriisilahenduskolleegiumi liikmed arvesse kolmandate riikide ametiasutuste vastu võetud üldist kriisilahendusstrateegiat, kui see on olemas.
 
-(4) Kui Euroopa Liidus asutatud tütarettevõtja või Euroopa Liidus tegutsev emaettevõtja ja selle tütarettevõtjast krediidiasutusest kriisilahendussubjekt ning Euroopa kriisilahenduskolleegiumi liikmed ei ole käesoleva paragrahvi lõikes 3 nimetatud kriisilahendusstrateegiaga nõus, järgib Euroopa Liidus asutatud tütarettevõtja või konsolideeritud alusel Euroopa Liidus tegutsev emaettevõtja käesoleva seaduse §-s 19 sätestatud miinimumnõuet, emiteerides § 19 lõikes 8 nimetatud instrumente oma kolmandas riigis asutatud põhiemaettevõtjale või nimetatud põhiemaettevõtja tütarettevõtjale, mis on asutatud samas kolmandas riigis, või muule ettevõtjale § 19 lõike 8 punktides 1 ja 10 sätestatud tingimustel.
+(4) Kui Euroopa Liidus asutatud tütarettevõtja või Euroopa Liidus tegutsev emaettevõtja ja selle tütarettevõtjast krediidiasutusest kriisilahendussubjekt ning Euroopa kriisilahenduskolleegiumi liikmed on käesoleva paragrahvi lõikes 3 nimetatud kriisilahendusstrateegiaga nõus, järgib Euroopa Liidus asutatud tütarettevõtja või konsolideeritud alusel Euroopa Liidus tegutsev emaettevõtja käesoleva seaduse §-s 19 sätestatud miinimumnõuet, emiteerides § 19 lõigetes 8 ja 8¹ nimetatud instrumente oma kolmandas riigis asutatud põhiemaettevõtjale või nimetatud põhiemaettevõtja tütarettevõtjale, mis on asutatud samas kolmandas riigis, või muule ettevõtjale § 19 lõike 8 punktis 1 ning lõike 8¹ punktides 2 ja 3 sätestatud tingimustel.
 
 (5) Finantsinspektsioon juhatab Euroopa kriisilahenduskolleegiumi, kui:
 
@@ -14,6 +14,6 @@
 
 - 2) Eestis tegutseva kolmanda riigi emaettevõtja või tütarettevõtja bilansiliste varade koguväärtus on suurem teiste Euroopa Liidus tegutsevate üksuste bilansiliste varade koguväärtusest.
 
-(6) Finantsinspektsioon võib kõigi asjaomaste lepinguriikide kriisilahendusasutustega vastastikusel kokkuleppel loobuda Euroopa kriisilahenduskolleegiumi moodustamise nõude täitmisest, kui muu töörühm või kolleegium täidab samu funktsioone ja samu ülesandeid.
+(6) Finantsinspektsioon võib kõigi asjaomaste lepinguriikide kriisilahendusasutustega vastastikusel kokkuleppel loobuda Euroopa kriisilahenduskolleegiumi moodustamise nõude täitmisest, kui muu töörühm või kolleegium täidab samu funktsioone ja samu ülesandeid, nagu on sätestatud käesoleva paragrahvi lõigetes 1–5, ning järgib kõiki käesoleva seaduse §-s 83 sätestatud teabevahetuse tingimusi ja menetlusi, sealhulgas Euroopa kriisilahenduskolleegiumide liikmesust ning neis osalemist puudutavaid tingimusi ja menetlusi. Eelnimetatud juhul kohaldatakse sellistele töörühmadele või kolleegiumidele kõiki käesoleva seaduse Euroopa kriisilahenduskolleegiume puudutavaid sätteid.
 
 (7) Kui käesoleva paragrahvi lõikes 5 või 6 ei ole sätestatud teisiti, tegutseb Euroopa kriisilahenduskolleegium kooskõlas käesoleva seaduse §-ga 81.

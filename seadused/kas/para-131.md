@@ -27,3 +27,5 @@
 (1²) Käesoleva paragrahvi lõike 1 punktis 5¹ nimetatud nõuded on krediidiasutuse pankrotimenetluses kõrgema rahuldamisjärguga kui nõuded, mis tulenevad finantskriisi ennetamise ja lahendamise seaduse § 74 lõikes 1 nimetatud instrumentidest.
 
 (2) Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklites 26–88 sätestatud omavahenditest tulenevad nõuded rahuldatakse pärast käesoleva paragrahvi lõikes 1 nimetatud nõuete rahuldamist. Kui nõuet kajastatakse omavahendite koosseisus vaid osaliselt, käsitatakse seda käesoleva lõike kohaldamisel kogusummas omavahenditest tuleneva nõudena.
+
+(3) Käesolevas paragrahvis sätestatut kohaldatakse lisaks Eestis asutatud krediidiasutustele ka sellistele Eestis asutatud finantseerimisasutusest tütarettevõtjatele, Eestis asutatud finantsvaldusettevõtjatele, segavaldusettevõtjatele ja segafinantsvaldusettevõtjatele, kes kuuluvad selle krediidiasutusega samasse konsolideerimisgruppi.

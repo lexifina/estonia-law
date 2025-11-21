@@ -36,4 +36,4 @@
 
 - 5) võlausaldajate jagamine klassidesse vastavalt nende nõuete rahuldamisjärkudele ning hinnang, kuidas aktsionäride ja võlausaldajate klasse oleks eeldatavalt koheldud, kui krediidiasutus või muu käesoleva paragrahvi lõikes 1 nimetatud isik oleks lõpetatud ja likvideeritud pankrotimenetluses.
 
-(7) Hindamine on lahutamatu osa Finantsinspektsiooni otsusest rakendada kriisilahendusmeetmeid või -õigusi, sealhulgas otsusest kasutada kapitaliinstrumentide allahindamise või teisendamise õigust. Hindamine ei anna iseseisvat kaebeõigust.
+(7) Hindamine on lahutamatu osa Finantsinspektsiooni otsusest rakendada kriisilahendusmeetmeid või -õigusi, sealhulgas otsusest kasutada kapitaliinstrumentide ja kõlblike kohustuste allahindamise või teisendamise õigust. Hindamine ei anna iseseisvat kaebeõigust.

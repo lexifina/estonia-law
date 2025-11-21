@@ -2,7 +2,7 @@
 
 (1) Inspektsioon peab nimekirja:
 
-- 1) inspektsiooni kinnitatud kehtivate prospektide kohta;
+- 1) [Kehtetu]
 
 - 2) inspektsiooni poolt kooskõlastatud ülevõtmispakkumiste kohta;
 

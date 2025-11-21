@@ -1,5 +1,19 @@
-# § 11². Finantstagatisele ning makse- ja väärtpaberiarveldussüsteemidele kohalduvad erisused
+# § 11². Finantstagatisele, makse- ja väärtpaberiarveldussüsteemidele ning lõpetamisel toimuvale tasaarvestusele kohalduvad erisused
 
-(1) Käesoleva seaduse §-s 11 sätestatu ei mõjuta sellise käsutustehingu kehtivust, mis on tehtud asjaõigusseaduse §-s 314¹ nimetatud finantstagatise kokkuleppest tuleneva õiguse teostamiseks või kohustuse täitmiseks, samuti makse- ja arveldussüsteemide seaduses sätestatud arveldussüsteemi või süsteemiühenduse vahendusel tehtavaid tasaarvestusi.
+(1) Käesoleva seaduse §-s 11 sätestatu ei mõjuta:
 
-(2) Käesoleva seaduse §-s 11¹ sätestatut ei kohaldata pankrotiseaduse § 48 lõikes 2 nimetatud tuletistehingu lõpetamisele või muutmisele, kui tuletistehingu üheks pooleks on asjaõigusseaduse § 314¹ lõikes 1 või 2 või väärtpaberituru seaduse § 6 lõike 2 punktis 3 või 4 nimetatud isik või organisatsioon ning lepingu lõpetamine või muutmine saneerimismenetluse algatamisel on lepingu sõlmimise hetkel kokku lepitud.
+- 1) väärtpaberituru seaduse §-s 229² nimetatud lõpetamisel toimuva tasaarvestuse kohaldamist vastavalt tasaarvestuskokkuleppe või finantstagatise kokkuleppe tingimustele;
+
+- 2) finantstagatise kokkuleppest või väärtpaberituru seaduse § 229⁴ lõikes 1 nimetatud tasaarvestuskokkulepet või sellega hõlmatud kvalifitseeruvat finantstehingut tagavast tagatiskokkuleppest tulenevate õiguste kasutamist või kohustuste täitmist vastavalt tagatiskokkuleppe tingimustele;
+
+- 3) makse- ja arveldussüsteemide seaduses sätestatud arveldussüsteemi või süsteemiühenduse vahendusel tehtavaid tasaarvestusi.
+
+(2) Kui kiirendamine väärtpaberituru seaduse tähenduses, lõpetamine või muutmine saneerimismenetluse algatamisel on lepingu sõlmimise ajal kokku lepitud, ei kohaldata käesoleva seaduse §-s 11¹ sätestatut:
+
+- 1) pankrotiseaduse § 48 lõike 1 punktis 1 nimetatud tingimustele vastava tuletistehingu lõpetamisele või muutmisele;
+
+- 2) väärtpaberituru seaduse § 229⁴ lõikes 1 nimetatud tasaarvestuskokkuleppega hõlmatud kvalifitseeruva finantstehingu kiirendamisele, lõpetamisele või muutmisele;
+
+- 3) finantstagatise kokkuleppega tagatud nõuete kiirendamisele, lõpetamisele või muutmisele;
+
+- 4) väärtpaberituru seaduse §-s 229² nimetatud lõpetamisel toimuva tasaarvestuse kohaldamisele vastavalt tasaarvestuskokkuleppe või finantstagatise kokkuleppe tingimustele.

@@ -38,7 +38,11 @@
 
 - 18) kui taotleja soovib tegeleda maksesüsteemi haldamisega, Eesti Panga hinnang selle maksesüsteemi toimimise tehniliste, majanduslike ja juriidiliste põhimõtete ning maksesüsteemi tööd korraldavate reeglite kavandi kohta;
 
-- 19) turvapoliitika kirjeldus.
+- 19) turvapoliitika kirjeldus;
+
+- 20) taotleja peakontori või registrijärgse asukoha aadress;
+
+- 21) tõend Finantsinspektsiooni seaduse § 45³ lõikes 2 sätestatud menetlustasu maksmise kohta.
 
 (1¹) Käesoleva paragrahvi lõike 1 punktis 19 nimetatud turvapoliitika kirjeldus sisaldab:
 

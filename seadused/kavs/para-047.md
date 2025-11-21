@@ -1,6 +1,6 @@
 # § 47. Krediidi andmisele ja krediidi vahendamisele esitatavad nõuded ning andmete säilitamine
 
-(1) Lisaks käesolevas seaduses sätestatule peab krediidiandja või -vahendaja tarbijale krediidi andmisel või krediidi vahendamisel igakülgselt vältima ebaausate kauplemisvõtete kasutamist ja järgima võlaõigusseaduses sätestatud tarbijale piisavate selgituste ja teabe esitamise, tarbija krediidivõimelisuse hindamise ning muid vastutustundliku laenamise nõudeid.
+(1) Lisaks käesolevas seaduses sätestatule peab krediidiandja või -vahendaja tarbijale krediidi andmisel või krediidi vahendamisel vältima ebaausate kauplemisvõtete kasutamist ning järgima võlaõigusseaduses sätestatud nõudeid tarbijale piisavate selgituste ja teabe esitamise kohta. Samuti peab krediidiandja või -vahendaja täitma tarbija krediidivõimelisuse hindamise ja muid vastutustundliku laenamise nõudeid.
 
 (2) Krediidi andmisel või krediidi vahendamisel on krediidiandja või -vahendaja kohustatud tarbija ja samuti tema esindaja isikusamasuse tuvastama ja esitatud teavet kontrollima.
 

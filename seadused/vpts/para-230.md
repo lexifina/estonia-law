@@ -34,7 +34,9 @@
 
 - 16) Euroopa Parlamendi ja nõukogu määrus (EL) 2023/1114;
 
-- 17) Euroopa Parlamendi ja nõukogu määrus (EL) 2022/2554.
+- 17) Euroopa Parlamendi ja nõukogu määrus (EL) 2022/2554;
+
+- 18) Euroopa Parlamendi ja nõukogu määrus (EL) 2023/2631 Euroopa rohevõlakirjade ning teabe vabatahtliku avaldamise kohta seoses keskkonnakestlikuna turustatavate ja kestlikkusega seotud võlakirjadega (ELT L, 2023/2631, 30.11.2023).
 
 (1¹) Inspektsioon kohustab investeerimisühingut võtma võimalikult vara vajalikke meetmeid, muu hulgas tagamaks, et klientide vara hoitakse vastavalt käesoleva seaduse §-le 88 nõuetekohaselt lahus, kui:
 
@@ -48,7 +50,7 @@
 
 (4) Kõikides lepinguriikides informatsiooni tegeliku, tõhusa ja ühetaolise kättesaadavuse huvides jälgib inspektsioon informatsiooni edastamist ja avalikustamist käesoleva seaduse § 184 lõikes 1 nimetatud emitentide poolt, samuti nende emitentide aktsionäride või isikute poolt, kellele loetakse kuuluvaks emitendi väärtpaberitest tulenevad hääleõigused vastavalt käesoleva seaduse § 10 lõikele 3. Inspektsioonil on õigus avalikustada, et nimetatud isikud ei täida oma kohustusi.
 
-(4¹) Inspektsioon avalikustab oma veebilehel käesoleva seaduse 3., 3¹. ja 4. osas, Euroopa Parlamendi ja nõukogu määrustes (EL) nr 600/2014, (EL) nr 596/2014, (EL) nr 1286/2014, (EL) 2017/1129 ja (EL) 2017/2402 ning Euroopa Parlamendi ja nõukogu määruses (EL) 2016/1011 või Euroopa Parlamendi ja nõukogu määruses (EL) 2019/2033 sätestatud kohustuse rikkumisega seoses tehtud väärteoasja lahendi või haldusakti viivitamata pärast selle teatavaks tegemist. Inspektsioon märgib vähemalt rikkumise liigi ja laadi, rikkumise eest vastutava isiku andmed, milleks on juriidilise isiku puhul ärinimi ja registrikood selle olemasolul, füüsilise isiku puhul ees- ja perekonnanimi ning isikukood või selle puudumisel sünniaeg, ning teabe lahendi või haldusakti vaidlustamise ja tühistamise kohta. Inspektsioon tagab, et kogu käesolevas lõikes nimetatud teave on tema veebilehel avalikult kättesaadav vähemalt viie aasta jooksul, kui seaduses ei ole sätestatud teisiti.
+(4¹) Inspektsioon avalikustab oma veebilehel käesoleva seaduse 3., 3¹. ja 4. osas, Euroopa Parlamendi ja nõukogu määrustes (EL) nr 600/2014, (EL) nr 596/2014, (EL) nr 1286/2014, (EL) 2016/1011, (EL) 2017/1129, (EL) 2017/2402, (EL) 2019/2033 ja (EL) 2023/2631 sätestatud kohustuse rikkumisega seoses tehtud väärteoasja lahendi või haldusakti viivitamata pärast selle teatavaks tegemist. Inspektsioon märgib vähemalt rikkumise liigi ja laadi, rikkumise eest vastutava isiku andmed, milleks on juriidilise isiku puhul ärinimi ja registrikood selle olemasolul, füüsilise isiku puhul ees- ja perekonnanimi ning isikukood või selle puudumisel sünniaeg, ning teabe lahendi või haldusakti vaidlustamise ja tühistamise kohta. Inspektsioon tagab, et kogu käesolevas lõikes nimetatud teave on tema veebilehel avalikult kättesaadav vähemalt viie aasta jooksul, kui seaduses ei ole sätestatud teisiti.
 
 (4²) Inspektsioonil on asjaolusid hinnates õigus lükata väärteoasjas tehtud lahendi või haldusakti avalikustamine edasi või jätta rikkuja isik seaduses sätestatud juhul isikuandmete kaitse tagamiseks avalikustamata, kuni on täidetud vähemalt üks järgmistest tingimustest:
 

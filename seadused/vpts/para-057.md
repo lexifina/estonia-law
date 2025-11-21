@@ -2,7 +2,7 @@
 
 Tegevusluba lõpeb:
 
-- 1) investeerimisühingu lõpetamise otsuse tegemisel;
+- 1) investeerimisühingu vabatahtliku lõpetamise korral inspektsioonilt vastava loa saamisel;
 
 - 2) tegevusloa kehtetuks tunnistamisel;
 

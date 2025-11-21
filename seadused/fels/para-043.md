@@ -26,11 +26,11 @@
 
 - 1¹) Euroopa Parlamendi ja nõukogu määruse (EL) nr 648/2012 artikli 14 kohaselt tegevusloa saanud või sama määruse artikli 25 kohaselt Euroopa Väärtpaberiturujärelevalve Asutuse poolt tunnustatud kesksetele vastaspooltele;
 
-- 1²) keskpankadele vara suhtes, mille krediidiasutus on keskpangale pantinud või tagatiseks andnud;
+- 1²) keskpankadele vara suhtes, mille krediidiasutus on keskpangale pantinud või tagatiseks andnud.
 
-- 2) hüvitatavate ja tagatud hoiuste suhtes;
+- 2) [Kehtetu]
 
-- 3) Tagatisfondi seaduse 4. peatüki alusel tagatud investeeringutest tulenevate nõuete suhtes.
+- 3) [Kehtetu]
 
 (4) Finantsinspektsioon võib nõuda, et käesoleva paragrahvi lõike 2 punkti 3 kohaldatakse ka kriisilahendusmenetluses oleva krediidiasutuse tütarettevõtja mis tahes lepingupoolega sõlmitud lepingu suhtes, kui:
 
@@ -42,9 +42,15 @@
 
 (4¹) Käesoleva paragrahvi lõikes 4 sätestatut kohaldatakse juhul, kui Finantsinspektsioon pakub muul viisil piisava kaitse vastavatele lepingulistele kohustustele.
 
-(4²) Finantsinspektsioon määrab käesoleva paragrahvi lõikes 4 nimetatud õiguse kasutamise ulatuse vastavalt iga üksikjuhtumi asjaoludele, hinnates hoolikalt, kas peatamist on sobilik kohaldada ka krediidiasutuste seaduse § 131 lõike 1 punktis 3 nimetatud hoiuste suhtes.
+(4²) Finantsinspektsioon määrab käesoleva paragrahvi lõikes 4 nimetatud õiguse kasutamise ulatuse vastavalt iga üksikjuhtumi asjaoludele, hinnates hoolikalt, kas peatamist on sobilik kohaldada ka tagatud kõlblike hoiuste suhtes, eriti füüsiliste isikute ning mikro-, väikeste ja keskmise suurusega ettevõtjate hoitavate tagatud hoiuste suhtes.
 
 (5) Isik, kelle suhtes kohaldatakse käesoleva paragrahvi lõike 2 punktis 3 sätestatut, võib kasutada lepingust tulenevat ülesütlemisõigust enne käesoleva paragrahvi lõikes 2 nimetatud ajavahemiku lõppu, kui ta saab Finantsinspektsioonilt teate, et lepinguga hõlmatud õigusi ja kohustusi ei anta üle teisele ettevõtjale või ei hinnata alla ega teisendata kohustuste ja nõudeõiguste teisendamise meetme rakendamisel.
+
+(5¹) Kui Finantsinspektsioon kasutab käesoleva paragrahvi lõike 2 punktis 3 või lõikes 4 ette nähtud õigust peatada lepingu ülesütlemise õigus ning kui ei ole esitatud lõike 5 kohast teadet, võib peatatud õigust pärast peatamisaja lõppu kasutada, arvestades käesoleva seaduse §-s 44 sätestatut, järgmiselt:
+
+- 1) kui lepingust tulenevad õigused ja kohustused on üle antud teisele ettevõtjale, võib vastaspool kasutada lepingu ülesütlemise õigust vastavalt asjaomase lepingu tingimustele üksnes saajast ettevõtja mis tahes jätkuva või järgneva täitmist tingiva juhtumi korral;
+
+- 2) kui lepingust tulenevad õigused ja kohustused jäävad kriisilahendusmenetluses olevale krediidiasutusele ning Finantsinspektsioon ei ole sellise lepingu suhtes rakendanud kohustuste ja nõudeõiguste teisendamist kooskõlas käesoleva seaduse § 70 lõike 1 punktiga 1, võib vastaspool pärast peatamisaja lõppu kasutada lepingu lõpetamise õigust vastavalt lepingu tingimustele.
 
 (6) Finantsinspektsioon võib taotleda kohtult kriisilahendusmenetluses oleva krediidiasutuse vara suhtes toimuva sundtäitmise või mis tahes kohtumenetluse peatamist, kui see on vajalik kriisilahendusmeetmete ja -õiguste tõhusaks rakendamiseks.
 

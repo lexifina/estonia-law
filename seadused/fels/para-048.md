@@ -1,6 +1,6 @@
 # § 48. Krediidiasutuse tegevuse reorganiseerimise kava
 
-(1) Kriisilahendusmenetluses oleva krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva ettevõtja juhatus või asjakohasel juhul erihaldur, kes on määratud vastutama juhtimise eest vastavalt käesoleva seaduse §-s 47 sätestatule (edaspidi käesolevas paragrahvis juhatus), peab ühe kuu jooksul kohustuste teisendamise meetme rakendamise otsuse tegemisest arvates koostama ja edastama Finantsinspektsioonile oma krediidiasutuse tegevuse reorganiseerimise kava (edaspidi reorganiseerimiskava), mis on kooskõlas Euroopa Liidu riigiabi reeglitega.
+(1) Krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva ettevõtja juhatus või asjakohasel juhul erihaldur, kes on määratud vastutama juhtimise eest vastavalt käesoleva seaduse §-s 47 sätestatule (edaspidi käesolevas paragrahvis juhatus), peab ühe kuu jooksul kohustuste teisendamise meetme rakendamise otsuse tegemisest arvates koostama ja edastama Finantsinspektsioonile oma krediidiasutuse tegevuse reorganiseerimise kava (edaspidi reorganiseerimiskava), mis on kooskõlas Euroopa Liidu riigiabi reeglitega.
 
 (2) Kui kohustuste teisendamise meedet on rakendatud vastavalt käesoleva seaduse § 56 lõike 1 punktis 1 sätestatule rohkem kui kahe samasse konsolideerimisgruppi kuuluva ettevõtja suhtes, koostab konsolideerimisgrupi emaettevõtja kõiki gruppi kuuluvaid ettevõtjaid hõlmava reorganiseerimiskava ning esitab selle konsolideerimisgrupi kriisilahendusasutusele.
 

@@ -2,7 +2,7 @@
 
 (1) Finantsinspektsioon avalikustab tegevusloa andmise, selle muutmise või kehtetuks tunnistamise oma veebilehel hiljemalt otsuse tegemisele järgneval tööpäeval.
 
-(2) Tegevusloa kehtetuks tunnistamise avalikustab Finantsinspektsioon lisaks käesoleva paragrahvi lõikes 1 ettenähtule veel vähemalt ühes üleriigilise levikuga päevalehes.
+(2) Tegevusloa kehtetuks tunnistamise avalikustab Finantsinspektsioon lisaks käesoleva paragrahvi lõikes 1 ettenähtule veel vähemalt ühes üleriigilise levikuga meediaväljaandes.
 
 (3) Kui tegevusluba on kehtetuks tunnistatud käesoleva seaduse § 17 lõike 1 punkti 2 alusel, avalikustab Finantsinspektsioon rikkumise asjaolud ja rikkumise eest vastutavate isikute andmed.
 

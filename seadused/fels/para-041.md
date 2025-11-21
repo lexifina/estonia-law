@@ -14,7 +14,7 @@
 
 - 5) kriisilahendusmenetluse algatamise tingimused kooskõlas käesoleva seaduse §-ga 39;
 
-- 6) kriitiliste funktsioonide jätkuvuse kord kooskõlas käesoleva seaduse §-ga 46;
+- 6) teenuste osutamise ja vahendite üleandmise kord kooskõlas käesoleva seaduse §-ga 46;
 
 - 7) vajaduse korral Finantsinspektsiooni seaduse § 18 lõike 2 punktis 9 nimetatud avalduse esitamine;
 

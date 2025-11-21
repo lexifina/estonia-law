@@ -38,7 +38,7 @@
 
 - 18) analüüs, kuidas ja millal võib krediidiasutus kavas käsitletavate tingimuste korral taotleda Eesti Panga vahendeid, välja arvatud käesoleva paragrahvi lõikes 3 sätestatud vahendeid, ning määrata kindlaks eeldatavalt tagatisena kvalifitseeruv vara.
 
-(1¹) Käesoleva paragrahvi lõike 1 punktides 15 ja 16 nimetatud miinimumnõude täitmise tähtaegade määramisel arvestatakse krediidiasutuste seaduse §-s 104³ nimetatud täiendavate omavahendite suunise täitmiseks ette nähtud tähtajaga.
+(1¹) Finantsinspektsioon võtab käesoleva seaduse § 28 lõike 6 teises lauses sätestatut silmas pidades käesoleva paragrahvi lõike 1 punktides 15 ja 16 nimetatud tähtaegade määramisel arvesse krediidiasutuste seaduse §-s 104³ sätestatud täiendavate omavahendite nõude täitmiseks ette nähtud tähtaega.
 
 (1²) Kriisilahendusmeetmete ja -õiguste, sealhulgas kohustuste teisendamise rakendamise järel kohaldatakse miinimumnõude täitmisele asjakohast üleminekuperioodi, mis võetakse arvesse käesoleva paragrahvi lõike 1 punktides 15 ja 16 nimetatud miinimumnõude täitmise tähtaegade määramisel.
 

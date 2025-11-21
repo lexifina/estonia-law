@@ -12,13 +12,7 @@
 
 - 5) muu käesoleva lõike punktides 1–4 nimetatud isikuga sarnane välisriigi isik või organisatsioon, kellele on Euroopa Majanduspiirkonna lepinguriigi või Euroopa Liidu õigusakti kohaselt antud õigus olla finantstagatise andjaks või võtjaks.
 
-(2) Finantstagatiseks loetakse kontol oleva raha nõudeõiguse, väärtpaberi või krediidinõude koormamist pandiõigusega ka juhul, kui tehingu üheks pooleks on käesoleva paragrahvi 1. lõike punktides 1–5 nimetatud isik või organisatsioon ja tagatise andjaks või võtjaks on äriühing, kes oma viimase majandusaasta või konsolideeritud aruande kohaselt vastab vähemalt kahele alljärgnevatest tingimustest.
-
-- 1) äriühingul on majandusaasta jooksul keskmiselt rohkem kui 250 töötajat;
-
-- 2) äriühingu aasta bilansimaht ületab 43 miljonit eurot;
-
-- 3) äriühingu aastakäive ületab 50 miljonit eurot.
+(2) Finantstagatiseks loetakse kontol oleva raha nõudeõiguse, väärtpaberi või krediidinõude koormamist pandiõigusega ka juhul, kui tagatise andja või võtja on äriühing ja tehingu teine pool on käesoleva paragrahvi lõikes 1 nimetatud isik või organisatsioon.
 
 (3) Finantstagatisega võib koormata üksnes väärtpaberit, mis on nimetatud väärtpaberituru seaduse § 2 1. lõike punktides 1–5 ja punktis 7 ning sama paragrahvi 3. lõikes, samuti muud eelnimetatud väärtpaberitega seotud õigust või nõuet tingimusel, et väärtpaberit või väärtpaberiga seotud õigust või nõuet väljendatakse ja see kantakse üle üksnes registrikande vahendusel võlaõigusseaduse § 917 2. lõike tähenduses.
 

@@ -1,6 +1,6 @@
 # § 71. Kohustuste teisendamise meetme kohaldamisala
 
-(1) Kohustuste teisendamise meedet võib kohaldada kriisilahendusmenetluses oleva krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku kohustuste suhtes (edaspidi teisendatavad kohustused), välja arvatud järgmised kohustused:
+(1) Kohustuste teisendamise meedet võib kohaldada kriisilahendusmenetluses oleva krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku kohustuste suhtes, välja arvatud järgmised kohustused:
 
 - 1) tagamisele ja hüvitamisele kuuluvad hoiused;
 
@@ -10,11 +10,11 @@
 
 - 4) kohustused, mis on tekkinud kriisilahendusmenetluses oleva krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku kui usaldusisiku ja teise isiku kui kasusaaja vahelise usaldussuhte alusel, tingimusel, et kasusaaja on kaitstud nendele kohaldatava maksejõuetus- või tsiviilõiguse alusel;
 
-- 5) lepingulised kohustused tähtajaga vähem kui seitse päeva äriühingute ees, välja arvatud samasse konsolideerimisgruppi kuuluvate ettevõtjate ees;
+- 5) kohustused äriühingute ees, välja arvatud sama konsolideerimisgrupi ettevõtjate ees olevad kohustused, mille täitmise esialgne tähtaeg on lühem kui seitse päeva;
 
 - 6) kohustused, mille tähtpäevani on jäänud vähem kui seitse päeva ja mis on makse- ja arveldussüsteemide seaduses määratletud arveldussüsteemide ning sama seaduse § 4 lõigetes 1 ja 2 nimetatud süsteemi korraldajate ees või nendes osalejate ees ning mis tulenevad niisuguses süsteemis osalemisest, või Euroopa Parlamendi ja nõukogu määruse (EL) nr 648/2012 artikli 14 kohaselt Euroopa Liidus asutatud kesksete vastaspoolte ees või sama määruse artikli 25 kohaselt kolmandate riikide Euroopa Väärtpaberiturujärelevalve Asutuse tunnustatud kesksete osapoolte ees;
 
-- 6¹) kohustused krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku ees, kes ise ei ole kriisilahendussubjekt, olenemata kohustuste lõpptähtajast;
+- 6¹) kohustused krediidiasutuse või temaga samasse kriisilahenduse konsolideerimisgruppi kuuluva isiku ees, kes ise ei ole kriisilahendussubjekt, olenemata kohustuste lõpptähtajast;
 
 - 7) töölepingute alusel kohustused töötajate ees seoses palgavõlgnevuse, pensionihüvitise või muude kindlaks määratud töötasudega, välja arvatud krediidiasutuste seaduse § 57¹ lõikes 3 nimetatud töötajate tulemustasud, mis ei ole reguleeritud kollektiivlepinguga;
 
@@ -23,6 +23,8 @@
 - 9) kohustused Maksu- ja Tolliameti, Sotsiaalkindlustusameti ning teiste lepinguriikide vastavate maksu- ja sotsiaalkindlustusasutuste ees, kui selliste asutuste nõudeõigused rahuldatakse kohaldatava õiguse alusel eelisjärjekorras;
 
 - 10) Tagatisfondi seaduse alusel tekkivad kohustused seoses hoiuste tagamise osafondi maksetega.
+
+(1¹) Käesoleva paragrahvi lõike 1 punkti 6¹ kohaldamisel peab tütarettevõtja kriisilahendusasutus, kes ei ole kriisilahendussubjekt, hindama, kas käesoleva seaduse § 19 lõikes 8 sätestatud kirjete summa on kriisilahendusstrateegia rakendamise toetamiseks piisav.
 
 (2) Kohustuste teisendamise meetme kohaldamine ei tohi mõjutada pandikirjade tagatisvara. Pandikirjade tagatisvara peab jääma eraldatuks ja piisavalt rahastatuks.
 

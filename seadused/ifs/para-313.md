@@ -24,7 +24,9 @@
 
 - 11) andmed äriühingu kohta, milles taotleja või selle juhi osalus on suurem kui 20 protsenti või mis on tema kontrollitav, kusjuures need andmed peavad sisaldama aktsia- või osakapitali suurust, tegevusalade loetelu ja nimetatud isiku osaluse suurust või kontrolli teostamise asjaolusid;
 
-- 12) kui taotleja taotleb tegevusluba koos õigusega osutada investeerimisteenust või kõrvalteenust, siis investorikaitse osafondi ühekordse osamakse tasumise kohustuse võtmist tõendav dokument.
+- 12) kui taotleja taotleb tegevusluba koos õigusega osutada investeerimisteenust või kõrvalteenust, siis investorikaitse osafondi ühekordse osamakse tasumise kohustuse võtmist tõendav dokument;
+
+- 13) taotleja peakontori või registrijärgse asukoha aadress.
 
 (2) Äriplaan esitatakse vähemalt kolme aasta kohta. Äriplaan peab sisaldama järgmiste asjaolude kirjeldust, prognoose ja analüüsi:
 

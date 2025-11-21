@@ -48,19 +48,19 @@
 
 - 6) kohustus ei tulene hoiusest, mis makstakse välja pankrotimenetluses esimeses järgus vastavalt krediidiasutuste seaduse § 131 lõikele 1.
 
-(4¹) Kõlblikud kohustused on käesoleva seaduse § 71 lõikes 1 nimetatud teisendatavad kohustused, mis vastavad käesoleva paragrahvi lõikes 4 või käesoleva seaduse § 19 lõike 8 punktis 1 sätestatud tingimustele, olenevalt sellest, kumb säte on kohaldatav, ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 72a lõike 1 punktis b sätestatud teise taseme omavahendite instrumentide tingimustele.
+(4¹) Teisendatavad kohustused on kohustused ja kapitaliinstrumendid, mis ei ole esimese taseme põhiomavahendite instrumendid, täiendavate esimese taseme omavahendite instrumendid või teise taseme omavahendite instrumendid ja mis ei ole käesoleva seaduse § 71 lõike 1 kohaselt kohustuste teisendamise meetme kohaldamisalast välja jäetud.
 
-(4²) Allutatud kõlblikud instrumendid on instrumendid, mis vastavad kõigile Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 72a nimetatud tingimustele, välja arvatud nimetatud määruse artikli 72b lõigetes 3–5 sätestatud juhtudel.
+(4²) Kõlblikud kohustused on teisendatavad kohustused, mis vastavad käesoleva paragrahvi lõikes 4 või käesoleva seaduse § 19 lõike 8 punktis 1 sätestatud tingimustele, olenevalt sellest, kumb säte on kohaldatav, ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 72a lõike 1 punktis b sätestatud teise taseme omavahendite instrumentide tingimustele. Allutatud kõlblikud instrumendid on instrumendid, mis vastavad kõigile Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklis 72a nimetatud tingimustele, välja arvatud nimetatud määruse artikli 72b lõigetes 3–5 sätestatud juhtudel.
 
-(4³) Kui Euroopa Liidus asutatud tütarettevõtjast krediidiasutus emiteerib kohustusi olemasolevale aktsionärile, kes ei kuulu samasse kriisilahenduse konsolideerimisgruppi, arvatakse need kohustused kriisilahendussubjekti omavahendite ja kõlblike kohustuste summa hulka, kui on täidetud kõik järgmised tingimused:
+(4³) Kui Euroopa Liidus asutatud tütarettevõtjast krediidiasutus emiteerib kohustusi olemasolevale aktsionärile, kes ei kuulu samasse kriisilahenduse konsolideerimisgruppi, kuid nimetatud tütarettevõtja ise kuulub kriisilahendussubjektiga samasse kriisilahenduse konsolideerimisgruppi, arvatakse need kohustused kriisilahendussubjekti omavahendite ja kõlblike kohustuste summa hulka, kui on täidetud kõik järgmised tingimused:
 
 - 1) kohustused emiteeritakse kooskõlas käesoleva seaduse § 19 lõike 8 punktiga 1;
 
 - 2) selliste kohustuste allahindamise või teisendamise õiguse kasutamine kooskõlas käesoleva seaduse §-dega 56 ja 58 ei mõjuta kriisilahendussubjekti kontrolli tütarettevõtja üle;
 
-- 3) selliste kohustuste summa ei ületa kriisilahendussubjekti jaoks emiteeritud ja tema poolt kas otse või kaudselt teiste samasse kriisilahenduse konsolideerimisgruppi kuuluvate ettevõtjate kaudu ostetud kohustuste ning kooskõlas käesoleva seaduse § 19 lõike 8 punkti 2 kohaselt emiteeritud omavahendite summat;
+- 3) selliste kohustuste summa ei ületa määra, mis saadakse, lahutades käesoleva seaduse § 19 lõigetes 2 ja 4–6 sätestatud väärtustest sellise kohustuste summa, mis on saadud kriisilahendussubjekti jaoks emiteeritud ja tema poolt kas otse või kaudselt teiste samasse kriisilahenduse konsolideerimisgruppi kuuluvate ettevõtjate kaudu ostetud kohustuste ning § 19 lõike 8 punkti 2 kohaselt emiteeritud omavahendite liitmise tulemusel.
 
-- 4) selliste kohustuste summa ei ületa käesoleva seaduse § 19 lõigete 2 ja 4–6 kohaselt nõutavat miinimumnõude taset.
+- 4) [Kehtetu]
 
 (5) Kui käesoleva paragrahvi lõike 4 punktis 4 nimetatud kohustus annab selle omanikule õiguse ennetähtaegsele tagasimaksmisele, on asjaomase kohustuse maksetähtaeg esimesel kuupäeval, millal selline õigus tekib.
 
@@ -80,31 +80,33 @@
 
 - 6) krediidiasutuse võimaliku maksejõuetuse mõju finantsstabiilsusele, sealhulgas seotust muude finantssüsteemi osalistega.
 
-(7¹) Kui kriisilahenduskava näeb ette krediidiasutuse likvideerimise tavapärases maksejõuetusmenetluses, hindab Finantsinspektsioon, kas on asjakohane piirata miinimumnõuet summani, mis on piisav kahjumi katmiseks vastavalt käesoleva seaduse § 17² lõike 2 punktile 1. Finantsinspektsioon hindab piirangut eelkõige seoses võimaliku mõjuga finantsstabiilsusele ja ülekandumise riskile finantssüsteemis.
+(7¹) Kui kriisilahenduskava näeb ette krediidiasutusest likvideerimissubjekti likvideerimise tavapärases maksejõuetusmenetluses, hindab Finantsinspektsioon, kas on asjakohane piirata miinimumnõuet summani, mis on piisav kahjumi katmiseks vastavalt käesoleva seaduse § 17² lõike 2 punktile 1. Finantsinspektsioon hindab piirangut eelkõige seoses võimaliku mõjuga finantsstabiilsusele ja ülekandumise riskile finantssüsteemis.
 
 (7²) Miinimumnõude puhul ei võeta arvesse kohustusi, mille puhul krediidiasutus ei lisa lepingulistesse sätetesse käesoleva seaduse § 22 lõike 1 punktis 1 või 2 nimetatud tingimust või mille puhul ei ole nimetatud tingimused kohaldatavad.
 
 (8) Valdkonna eest vastutav minister võib kehtestada määrusega täpsemad omavahendite ja kõlblike kohustuste miinimumnõude arvutamise alused.
 
-(9) Finantsinspektsioon teavitab Euroopa Pangandusjärelevalve Asutust miinimumnõude kehtestamisest ja selle võimalikust asendamisest kohustuste ja nõudeõiguste teisendamise lepinguga.
+(9) Finantsinspektsioon teavitab Euroopa Pangandusjärelevalve Asutust igast Eestis asuvale ettevõtjale kehtestatud miinimumnõudest käesoleva seaduse 2. peatüki 2. jao kohaselt, sealhulgas § 19 lõike 6 rakendamisest asjaomaste ettevõtjate kohta.
 
 (9¹) Finantsinspektsioon esitab krediidiasutusele omavahendite ja kõlblike kohustuste miinimumnõude kehtestamise otsuse põhjendused koos asjakohaste hinnangutega. Krediidiasutuste seaduse § 104² lõikes 1 nimetatud täiendavate omavahendite nõude taseme muutumisel vaatab Finantsinspektsioon omavahendite ja kõlblike kohustuste miinimumnõude otsuse läbi põhjendamatu viivituseta.
 
 (9²) Investeerimisühingute puhul käsitatakse käesolevas seaduses olevaid täiendavate omavahendite nõuetega seonduvaid viiteid krediidiasutuste seaduse §-le 104² viidetena väärtpaberituru seaduse § 235 punktile 9.
 
-(10) Tasaarvestuskokkulepe on käesoleva seaduse tähenduses kokkulepe, mille puhul mitu nõuet või kohustust saab teisendada üheks netonõudeks, sealhulgas lepingu lõpetamisel toimuv tasaarvestus, mille puhul täitmist tingiva juhtumi toimumisel poolte kohustusi kiirendatakse, nii et need tuleb kohe täita, või need lõpetatakse, ning kummalgi juhul teisendatakse kohustused üheks netonõudeks või asendatakse ühe netonõudega. Tasaarvestuskokkulepe hõlmab ka lõpetamisel toimuvat tasaarvestust käsitlevaid tingimusi, mis on määratletud Euroopa Parlamendi ja nõukogu direktiivi 2002/47/EÜ finantstagatiskokkulepete kohta (EÜT L 168, 27.06.2002, lk 43–50) artikli 2 lõike 1 punkti n alapunktis i, ning makse- ja arveldussüsteemide seaduses sätestatud tasaarvestust.
+(10) Tasaarvestuskokkulepe on käesoleva seaduse tähenduses kokkulepe, mille puhul mitu nõuet või kohustust saab teisendada üheks netonõudeks, sealhulgas lepingu lõpetamisel toimuv tasaarvestus, mille puhul täitmist tingiva juhtumi toimumisel poolte kohustusi kiirendatakse, nii et need tuleb kohe täita, või need lõpetatakse, ning kummalgi juhul teisendatakse kohustused üheks netonõudeks või asendatakse ühe netonõudega. Tasaarvestuskokkulepe hõlmab ka lõpetamisel toimuvat tasaarvestust väärtpaberituru seaduse § 229² tähenduses ning makse- ja arveldussüsteemide seaduses sätestatud tasaarvestust.
 
 (11) Vastastikune tasaarvestuskokkulepe on käesoleva seaduse tähenduses kokkulepe, mille puhul kaks või enam nõuet või kohustust kriisilahendusmenetluses oleva krediidiasutuse ja vastaspoole vahel võib teineteisega tasaarvestada.
 
-(12) Omavahendite ja kõlblike kohustuste miinimumnõude täitmata jätmise korral võib Finantsinspektsioon kohaldada muu hulgas järgmist:
+(12) Omavahendite ja kõlblike kohustuste miinimumnõude täitmata jätmise korral kasutab Finantsinspektsioon vähemalt üht järgmist abinõu:
 
-- 1) õigust võtta kriisilahenduskõlblikkust pärssivate asjaolude suhtes meetmeid või kõrvaldada need pärssivad asjaolud kooskõlas käesoleva seaduse §-ga 30 või 34;
+- 1) õigust võtta kriisilahenduskõlblikkust pärssivate asjaolude suhtes meetmeid või kõrvaldada need pärssivad asjaolud kooskõlas käesoleva seaduse §-ga 34 või 35;
 
 - 2) krediidiasutuste seaduse §-s 86⁵⁰ nimetatud esimese taseme põhiomavahendite koosseisu kuuluvate instrumentide jaotamise piirangute kohta sätestatut;
 
 - 3) õigust teha ettekirjutuse krediidiasutuste seaduse § 104 alusel;
 
 - 4) käesoleva seaduse §-s 36 sätestatud varajase sekkumise meetmeid.
+
+(12¹) Finantsinspektsiooni finantskriisi lahendamise funktsiooni täitja konsulteerib enne käesoleva paragrahvi lõikes 12 sätestatud õiguse kohaldamist Finantsinspektsiooni finantsjärelevalve funktsiooni täitjaga.
 
 (13) Omavahendite ja kõlblike kohustuste miinimumnõude täitmata jätmise korral võib Finantsinspektsioon kooskõlas käesoleva seaduse §-ga 39 või 39¹ hinnata, kas krediidiasutus on maksejõuetu või tõenäoliselt muutub maksejõuetuks.
 

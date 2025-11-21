@@ -4,11 +4,13 @@
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatut kohaldatakse ka krediidiasutuse tütarettevõtja sõlmitud sellise lepingu suhtes, mis sisaldab kohustusi, mida tagab või toetab muul viisil emaettevõtja või konsolideerimisgrupi ettevõtja, või konsolideerimisgrupi ettevõtja sõlmitud sellise lepingu suhtes, mis sisaldab samaaegse makseviivituse sätteid.
 
-(3) Kui kriisilahendusmenetluses olev krediidiasutus jätkab lepingust tulenevate kohustuste täitmist, sealhulgas makse- ja ülekandekohustuste täitmist, ning tagatise andmist, ei ole kriisiennetusmeetme rakendamise, teatud kohustuste peatamise või kriisilahendusmenetluse algatamise otsus ega selle kohaldamisega vahetult seotud mis tahes sündmus aluseks, et:
+(3) Kui krediidiasutus jätkab lepingust tulenevate kohustuste täitmist, sealhulgas makse- ja ülekandekohustuste täitmist, ning tagatise andmist, ei ole kriisiennetusmeetme rakendamise, käesoleva seaduse §-s 40¹ sätestatud teatud kohustuste peatamise või kriisilahendusmeetme või -õiguse rakendamise otsus ega selle kohaldamisega vahetult seotud mis tahes sündmus aluseks, et:
 
 - 1) kasutada lõpetamise, peatamise, muutmise või tasaarvestuse õigust või lõpetamisel toimuva tasaarvestuse õigust, sealhulgas seoses tütarettevõtja sõlmitavate lepingutega, mille kohaseid kohustusi tagab või toetab muul viisil konsolideerimisgrupi ettevõtja ja mis sisaldavad vastastikuste kohustuste täitmata jätmise sätet;
 
-- 2) saada enda omandisse, kontrollida või tagatisena sisse nõuda või muul viisil mõjutada krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku vara lepingu puhul, mis hõlmab vastastikuste kohustuste täitmata jätmise sätet.
+- 2) saada enda omandisse, kontrollida või tagatisena sisse nõuda või muul viisil mõjutada krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku vara lepingu puhul, mis hõlmab vastastikuste kohustuste täitmata jätmise sätet;
+
+- 3) mõjutada krediidiasutuse või krediidiasutusega samasse konsolideerimisgruppi kuuluva isiku lepingulisi õigusi seoses lepinguga, mis sisaldab vastastikuste kohustuste täitmata jätmise sätteid.
 
 (4) Kui käesoleva paragrahvi lõikest 6 ei tulene teisiti, on keelatud kriisilahendusmenetluses oleva krediidiasutuse sõlmitud lepingust tulenevalt:
 

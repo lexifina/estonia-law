@@ -8,7 +8,7 @@
 
 - 3) see on hädavajalik ja proportsionaalne finantsraskuste ulatusliku levimise vältimiseks, eelkõige seoses füüsiliste isikute ning mikroettevõtjate, väikeste ja keskmise suurusega ettevõtjate hoiustega, ja kui see häiriks oluliselt finantsturgude ja nende taristute toimimist viisil, mis võib põhjustada olulisi häireid lepinguriikide majanduses;
 
-- 4) see on hädavajalik ja proportsionaalne võlausaldajate võrdse kohtlemise põhimõtte tagamiseks.
+- 4) teisendamine põhjustaks kohustuste ja nõudeõiguste väärtuse vähenemise sellisel viisil, et võlausaldajad peaksid katma kahjumit suuremas ulatuses kui olukorras, kus vastavate kohustuste teisendamine oleks välistatud.
 
 (2) Finantsinspektsioon võtab käesoleva paragrahvi lõike 1 kohaldamisel arvesse:
 
@@ -22,6 +22,6 @@
 
 (4) Finantsinspektsioon võib käesoleva paragrahvi lõike 1 kohaldamisel suurendada muude teisendatavate kohustuste suhtes kohaldatava allahindamise või teisendamise määra, arvestades, et ükski võlausaldaja ei kata kahjumit suuremas osas, kui ta oleks katnud krediidiasutuse lõpetamisel ja likvideerimisel tavapärases pankrotimenetluses.
 
-(4¹) Finantsinspektsioon hindab põhjalikult, kas sellised kohustused krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku suhtes, kes kuulub samasse kriisilahenduse konsolideerimisgruppi ja ei ole ise kriisilahendussubjekt, mis on välistatud käesoleva paragrahvi lõike 4 alusel, tuleks osaliselt või täielikult välistada kohustuste teisendamise kohaldamisalast, eesmärgiga tagada kriisilahendusstrateegia asjakohane rakendamine.
+(4¹) Finantsinspektsioon hindab põhjalikult, kas sellised kohustused krediidiasutuse või temaga samasse kriisilahenduse konsolideerimisgruppi kuuluva isiku suhtes, kes ise ei ole kriisilahendussubjekt ja kelle suhtes ei kohaldu käesoleva seaduse § 71 lõike 1 punktis 6¹ sätestatud erandid, tuleks kohustuste teisendamise kohaldamisalast osaliselt või täielikult välja jätta, et tagada kriisilahendusstrateegia asjakohane rakendamine. Nimetatud hindamist ei kohaldata käesoleva paragrahvi lõikes 4 sätestatud kohustustele.
 
 (5) Finantsinspektsioon teavitab Euroopa Komisjoni oma kavatsusest rakendada käesoleva paragrahvi lõikes 1 sätestatud erandeid.
