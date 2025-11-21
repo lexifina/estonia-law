@@ -36,13 +36,13 @@
 
 (6) Finantsinspektsioon võib finantsvaldusettevõtja, segafinantsvaldusettevõtja ja segavaldusettevõtja suhtes kriisilahendusmeetmeid või -õigusi rakendada üksnes siis, kui on täidetud kõik käesoleva paragrahvi lõikes 1 sätestatud tingimused nii finantsvaldusettevõtja, segafinantsvaldusettevõtja või segavaldusettevõtja enda kui ka tema tütarettevõtjast krediidiasutuse puhul. Kui nimetatud krediidiasutus on asutatud kolmandas riigis, peab olema selle riigi pädev asutus määranud, et kriisilahenduse eesmärgid on selle riigi õiguse kohaselt täidetud.
 
-(7) Kui segavaldusettevõtjal on otsene või kaudne osalus tütarettevõtjast krediidiasutuses finantsvaldusettevõtja kui vahendaja kaudu ja kriisilahenduskava järgi on finantsvaldusettevõtja kriisilahendussubjekt, peab Finantsinspektsioon konsolideerimisgrupi kriisilahenduse eesmärgil kriisilahendusmeetmeid või -õigusi rakendama selle finantsvaldusettevõtja, mitte segavaldusettevõtja suhtes.
+(7) Kui segavaldusettevõtjal on otsene või kaudne osalus tütarettevõtjast krediidiasutuses finantsvaldusettevõtjast vahendaja kaudu, peab kriisilahenduskava kohast vahendajast finantsvaldusettevõtjat käsitama kriisilahendussubjektina. Nimetatud juhul võib konsolideerimisgrupi kriisilahenduse eesmärgil kehtestatud kriisilahendusmeetmeid või -õigusi rakendada selle vahendajast finantsvaldusettevõtja, mitte segavaldusettevõtja suhtes.
 
 (8) Kui finantsvaldusettevõtja, segafinantsvaldusettevõtja ega segavaldusettevõtja puhul ei ole käesoleva paragrahvi lõikes 1 sätestatud kriisilahendusmenetluse algatamise tingimusi täidetud, võib Finantsinspektsioon nende suhtes siiski rakendada kriisilahendusmeetmeid või -õigusi, kui:
 
 - 1) finantsvaldusettevõtja, segafinantsvaldusettevõtja või segavaldusettevõtja on kriisilahendussubjekt;
 
-- 2) üks või mitu segavaldusettevõtja tütarettevõtjat, kes on krediidiasutused, kuid ei ole kriisilahendussubjektid, vastavad käesoleva paragrahvi lõikes 1 sätestatud tingimustele;
+- 2) üks või mitu finantsvaldusettevõtja, segafinantsvaldusettevõtja või segavaldusettevõtja tütarettevõtjat, kes on krediidiasutused, kuid ei ole kriisilahendussubjektid, vastavad käesoleva paragrahvi lõikes 1 sätestatud tingimustele;
 
 - 3) käesoleva lõike punktis 2 nimetatud tütarettevõtja varad ja kohustused on sellised, et tütarettevõtja maksejõuetus ohustab kriisilahenduse konsolideerimisgruppi tervikuna ning kriisilahendusmeetme rakendamine sellise ettevõtja puhul on vajalik tütarettevõtjast krediidiasutuse kriisilahenduseks või asjakohase kriisilahenduse konsolideerimisgrupi kui terviku kriisilahenduseks.
 

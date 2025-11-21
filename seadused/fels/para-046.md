@@ -1,8 +1,8 @@
-# § 46. Kriitiliste funktsioonide jätkuvus
+# § 46. Teenuste osutamine ja vahendite üleandmine
 
-(1) Finantsinspektsioonil on õigus asjakohasel juhul ette näha kriisilahendusmenetluses oleva krediidiasutuse kriitiliste funktsioonide jätkuvuse kord, mis võimaldab tagada kriisilahendusmenetluses oleva krediidiasutuse sõlmitud lepingutest tulenevate õiguste ja kohustuste täitmist seoses mis tahes üle antud finantsinstrumendi, õiguse, vara või kohustusega.
+(1) Finantsinspektsioonil on õigus asjakohasel juhul ette näha kriisilahendusmenetluses oleva krediidiasutuse teenuste osutamise ja vahendite üleandmise kord, mis võimaldab tagada kriisilahendusmenetluses oleva krediidiasutuse sõlmitud lepingutest tulenevate õiguste ja kohustuste täitmist seoses mis tahes üle antud finantsinstrumendi, õiguse, vara või kohustusega.
 
-(2) Finantsinspektsioonil on kriisilahendusmenetluses oleva krediidiasutuse kriitiliste funktsioonide jätkuvuse tagamiseks õigus rakendada muu hulgas järgmisi meetmeid:
+(2) Finantsinspektsioonil on kriisilahendusmenetluses oleva krediidiasutuse teenuste osutamise või vahendite üleandmise tagamiseks õigus rakendada muu hulgas järgmisi meetmeid:
 
 - 1) nõuda kriisilahendusmenetluses olevalt krediidiasutuselt või temaga samasse konsolideerimisgruppi kuuluvalt isikult selliste teenuste osutamist ja vahendite, välja arvatud rahaliste vahendite üleandmist, mis on omandajale vajalikud ja temale üle antud tulemuslikuks äritegevuseks;
 

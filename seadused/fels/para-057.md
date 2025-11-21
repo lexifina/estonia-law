@@ -24,7 +24,7 @@
 
 - 4) käesoleva seaduse § 56 lõikes 1⁴ nimetatud kõlblike kohustuste põhisumma hinnatakse alla või teisendatakse esimese taseme põhiomavahendite instrumentideks või tehakse mõlemat vajalikus ulatuses, et saavutada § 4 lõikes 1 nimetatud kriisilahenduse eesmärgid, või kuni kõlblike kohustuste ammendumiseni, olenevalt sellest, kumma väärtus on väiksem.
 
-(5) Käesoleva seaduse § 56 lõikes 1⁴ nimetatud kapitaliinstrumendi ja kõlblike kohustuste põhisumma allahindamisel on põhisumma vähendamine lõplik ning selle omanikul ei ole nõudeõigusi seoses allahinnatud instrumendi summaga, välja arvatud juhul, kui instrumentide omanikud ei saa hüvitist kooskõlas käesoleva paragrahvi lõikega 7 või tulenevalt varem tekkinud kohustustest või allahindamisega tekitatud kahju eest. Käesolev nõue ei kohaldu olemasolevate kohustuste ning kahjude eest tekkinud vastutuse suhtes, mis võib tekkida allahindamise õiguse kasutamise õiguspärasuse kontrollimiseks esitatud kaebuse tagajärjel.
+(5) Käesoleva seaduse § 56 lõikes 1⁴ nimetatud kapitaliinstrumentide ja kõlblike kohustuste põhisumma allahindamisel on põhisumma vähendamine püsiv ja kooskõlas § 73 lõikes 3 ette nähtud võimaliku üleshindamismehhanismi kohaldamisega ning kapitaliinstrumendi ja kõlblike kohustuste omanikul ei ole nõudeõigusi seoses allahinnatud instrumendi summaga, välja arvatud juhul, kui instrumentide omanikud ei saa hüvitist vastavalt käesoleva paragrahvi lõikes 7 sätestatule või kahju eest, mis tuleneb varem tekkinud kohustuste täitmisest või kapitaliinstrumendi või kõlblike kohustuste põhisumma allahindamisest. Käesolev nõue ei kohaldu olemasolevate kohustuste ning kahjude eest tekkinud vastutuse suhtes, mis võib tekkida allahindamise õiguse kasutamise õiguspärasuse kontrollimiseks esitatud kaebuse tagajärjel.
 
 (6) Kapitaliinstrumente ja kõlblikke kohustusi võib teisendada üksnes juhul, kui on täidetud järgmised tingimused:
 
@@ -42,4 +42,4 @@
 
 (8) Esimese taseme põhiomavahendite instrumentide pakkumiseks kooskõlas käesoleva paragrahvi lõikega 6 võib Finantsinspektsioon nõuda, et krediidiasutus või temaga samasse konsolideerimisgruppi kuuluv isik peab eelnevalt saama Finantsinspektsiooni nõusoleku vastava arvu esimese taseme põhiomavahendite instrumentide emiteerimiseks.
 
-(9) Finantsinspektsioon viib pärast kapitaliinstrumentide või kõlblike kohustuste allahindamise või teisendamise õiguse kasutamist läbi käesoleva seaduse § 73 lõikes 1 nimetatud varalise seisundi hindamise kooskõlas § 73 lõikega 3.
+(9) Finantsinspektsioon teeb pärast kapitaliinstrumentide või kõlblike kohustuste allahindamist või teisendamist käesoleva seaduse §-s 54 nimetatud täiendava hindamise kooskõlas § 53 lõike 6 punktiga 2 ja §-ga 80.

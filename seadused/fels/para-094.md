@@ -1,6 +1,6 @@
 # § 94. Omavahendite ja kõlblike kohustuste miinimumnõude rikkumine
 
-(1) Krediidiasutuse omavahendite ja kõlblike kohustuste miinimumnõude rikkumise eest –
+(1) Käesolevas seaduses sätestatud omavahendite ja kõlblike kohustuste miinimumnõude rikkumise eest –
 
 karistatakse rahatrahviga kuni 5 000 000 eurot või kuni kahekordses väärteo tulemusel teenitud kasule või ära hoitud kahjule vastavas summas.
 

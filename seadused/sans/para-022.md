@@ -12,7 +12,13 @@
 
 (1¹) Saneerimiskavaga on võimalik ümber kujundada varalisi nõudeid ettevõtja suhtes.
 
-(2) Saneerimiskavas ei saa ümber kujundada töölepingu alusel ega pankrotiseaduse § 48 lõikes 2 nimetatud tuletistehingust tekkinud nõuet, kui tuletistehingu üheks pooleks on asjaõigusseaduse § 314¹ lõikes 1 või 2 või väärtpaberituru seaduse § 6 lõike 2 punktis 3 või 4 nimetatud isik või organisatsioon.
+(2) Saneerimiskavas ei saa ümber kujundada:
+
+- 1) töölepingu alusel tekkinud nõuet;
+
+- 2) pankrotiseaduse § 48 lõike 1 punktis 1 nimetatud tingimustele vastavast tuletistehingust tekkinud nõuet;
+
+- 3) väärtpaberituru seaduse § 229⁴ lõikes 1 nimetatud tasaarvestuskokkuleppest ega sellega hõlmatud kvalifitseeruvast finantstehingust tekkinud nõuet.
 
 (3) Kui nõue kujundatakse ümber käesoleva paragrahvi lõike 1 punktis 4 nimetatud meetmega, on vajalik selle võlausaldaja nõusolek, kelle nõue ümber kujundatakse.
 

@@ -30,7 +30,9 @@
 
 - 14) dokument, millega taotleja võtab kohustuse tasuda Tagatisfondi seaduses ettenähtud investorikaitse osafondi ühekordne osamakse;
 
-- 15) tõend inspektsioonile menetlustasu maksmise kohta.
+- 15) tõend inspektsioonile menetlustasu maksmise kohta;
+
+- 16) taotleja peakontori või registrijärgse asukoha aadress.
 
 (1¹) Taotleja või investeerimisühingu juht on nõukogu liige ja juhatuse liige. Juhina võib inspektsioon käsitada taotleja või investeerimisühingu töötajat ja muud isikut, kes iseseisvalt võtab vastu juhtimisotsuseid taotleja või investeerimisühingu arengu või äritegevuse suhtes.
 

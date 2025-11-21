@@ -18,7 +18,7 @@
 
 - 1) siseneda kõikidesse ruumidesse, järgides kontrollitava suhtes kehtivaid turvaeeskirju;
 
-- 2) kasutada tööks vajalikku eraldi ruumi;
+- 2) nõuda tööks vajalike tingimuste tagamist, sealhulgas eraldi ruumi kasutamist;
 
 - 3) piiranguteta uurida järelevalve teostamisel vajalikke dokumente ja andmekandjaid, teha nendest väljavõtteid, ärakirju ja koopiaid ning jälgida tööprotsesse;
 
@@ -28,10 +28,14 @@
 
 (6) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud juhul võib Finantsinspektsioon volitada kohapealset kontrolli teostama lepinguriigi finantsjärelevalve asutuse või tema nimetatud audiitorettevõtja või eksperdi.
 
-(7) Kontrollija on kohustatud koostama kontrollimise tulemuste kohta kahe kuu jooksul pärast kohapealse kontrolli lõppemist akti, mille Finantsinspektsioon teeb kontrollitavale viivitamata teatavaks.
+(7) Kontrollija on kohustatud koostama kontrollimise tulemuste kohta kolme kuu jooksul pärast kohapealse kontrolli lõppemist akti, mille Finantsinspektsioon teeb kontrollitavale viivitamata teatavaks.
 
 (8) Kontrollitava juhil ja töötajal on õigus ühe kuu jooksul akti kättetoimetamisest arvates esitada kirjalikke selgitusi.
 
-(9) Pärast kontrollitava kirjalike selgituste saamist, kuid hiljemalt neli kuud pärast kohapealse kontrolli lõppemist koostab Finantsinspektsioon lõpliku akti, mis toimetatakse kontrollitavale kätte. Lõplikus aktis esitatud asjaoludega mittenõustumise korral on kontrollitaval õigus lisada aktile kirjalik eriarvamus.
+(9) Pärast kontrollitava kirjalike selgituste saamist, kuid hiljemalt viis kuud pärast kohapealse kontrolli lõppemist koostab Finantsinspektsioon lõpliku akti, mis toimetatakse kontrollitavale kätte.
 
-(10) Kui pärast kohapealset kontrolli või kontrollitava kirjalike selgituste saamist selguvad täiendavad asjaolud või Finantsinspektsioon saab lisainformatsiooni, võib Finantsinspektsioon käesoleva paragrahvi lõikes 7 nimetatud akti või lõikes 9 nimetatud lõpliku akti koostamise tähtaega pikendada kuni kahe kuu võrra, tehes akti või lõpliku akti koostamise uue tähtaja kontrollitavale viivitamata teatavaks ja esitades esialgse tähtaja pikendamise põhjuse.
+(10) Kui pärast kohapealset kontrolli või kontrollitava kirjalike selgituste saamist selguvad lisahindamist vajavad asjaolud või Finantsinspektsioon saab lisateavet, võib Finantsinspektsioon käesoleva paragrahvi lõikes 7 nimetatud akti või lõikes 9 nimetatud lõpliku akti koostamise tähtaega pikendada kuni kahe kuu võrra. Kui lõplikus aktis tehakse sellel perioodil olulisi muudatusi, saadab Finantsinspektsioon selle kontrollitavale kirjalike selgituste saamiseks uuesti.
+
+(11) Finantsinspektsioon võib lõpliku aktiga määrata kontrollitavale puuduste kõrvaldamise tähtaja või muid kohustusi ja rakendada nende täitmata jätmise või ebakohase täitmise korral sunniraha.
+
+(12) Finantsinspektsioonil on õigus kohapealse kontrolli lõplik akt või selle osa avalikustada, kui see on investorite ja finantsjärelevalve subjekti klientide huvides ning finantssektori stabiilsuse ja läbipaistvuse tagamiseks vajalik.

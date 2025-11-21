@@ -12,7 +12,7 @@
 
 - 4) Tagatisfondi;
 
-- 5) asjakohasel juhul konsolideerimisgrupi kriisilahendusasutust;
+- 5) konsolideeritud järelevalvet tegevat asutust, kui krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluva isiku suhtes kohaldatakse krediidiasutuste seaduse §-s 97 ning Finantsinspektsiooni seaduse §-des 47³ ja 47⁵ sätestatut;
 
 - 6) Euroopa Süsteemsete Riskide Nõukogu.
 

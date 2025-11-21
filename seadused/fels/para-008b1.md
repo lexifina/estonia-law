@@ -1,4 +1,4 @@
-# § 8¹. Kriisilahendussubjekt ja kriisilahenduse konsolideerimisgrupp
+# § 8¹. Kriisilahendussubjekt, kriisilahenduse konsolideerimisgrupp ja likvideerimissubjekt
 
 (1) Kriisilahendussubjekt on Euroopa Liidus asutatud:
 
@@ -14,4 +14,10 @@
 
 - 3) kolmandas riigis asutatud ettevõtja, mis ei kuulu kriisilahenduse konsolideerimisgruppi vastavalt kriisilahenduskavale, ega tema tütarettevõtja.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud kriisilahenduse konsolideerimisgrupina ei käsitata keskasutusega püsivalt seotud krediidiasutust ja keskasutust ennast ega nende vastavat tütarettevõtjat, kui vähemalt üks nendest krediidiasutustest või keskasutus on kriisilahendussubjekt.
+(3) Käesoleva paragrahvi lõikes 2 nimetatud kriisilahenduse konsolideerimisgrupina käsitatakse ka keskasutust koos temaga püsivalt seotud krediidiasutuste ja nende tütarettevõtjatega, kui vähemalt üks nendest krediidiasutustest on kriisilahendussubjekt.
+
+(4) Käesoleva seaduse § 17² lõigetes 4 ja 5 nimetatud kriisilahendussubjektina käsitatakse ka § 2 lõike 1 punktides 3 ja 4 nimetatud finantseerimisasutust, finantsvaldusettevõtjat, segafinantsvaldusettevõtjat ja segavaldusettevõtjat.
+
+(5) Euroopa Liidus asutatud tütarettevõtja ja Euroopa Liidus tegutsev emaettevõtja käesoleva seaduse tähenduses on ka lepinguriigis asutatud tütarettevõtja ja lepinguriigis tegutsev emaettevõtja.
+
+(6) Likvideerimissubjekt on Euroopa Liidus asutatud juriidiline isik, kelle suhtes on konsolideerimisgrupi kriisilahenduskavas või konsolideerimisgruppi mittekuuluva isiku puhul kriisilahenduskavas ette nähtud, et ta likvideeritakse tavalises maksejõuetusmenetluses, või isik, kes kuulub kriisilahenduse konsolideerimisgruppi, kuid kes ise ei ole kriisilahendussubjekt ja kelle suhtes ei ole konsolideerimisgrupi kriisilahenduskavas allahindamise ja teisendamise õiguse kasutamist ette nähtud.

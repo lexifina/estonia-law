@@ -6,7 +6,7 @@
 
 - 2) kui käesoleva lõike punkti 1 kohane vähendamine on allahindamise kogusummast väiksem, siis vähendatakse esimese taseme täiendavate omavahendite kirjetel olevaid summasid vajalikul määral ja vajaduse korral kogu esimese taseme täiendavate omavahendite summa ulatuses;
 
-- 3) kui kogu vähendamise summa vastavalt käesoleva lõike punktidele 1 ja 2 on väiksem kui allahindamise kogusumma, siis vähendatakse teise taseme omavahendite kirjetel olevaid summasid vajalikul määral ja vajaduse korral kogu esimese taseme täiendavate omavahendite summa ulatuses;
+- 3) kui kogu vähendamise summa vastavalt käesoleva lõike punktidele 1 ja 2 on väiksem kui allahindamise kogusumma, siis vähendatakse teise taseme omavahendite kirjetel olevaid summasid vajalikul määral ja vajaduse korral kogu teise taseme täiendavate omavahendite summa ulatuses;
 
 - 4) kui käesoleva lõike punktides 1–3 nimetatud omavahendite kirjete vähendamine kokku on kogusummast väiksem, vähendatakse allahindamise kogusumma saamiseks vajalikul määral täiendavatest esimese taseme omavahenditest või teise taseme omavahenditest välja jäävat allutatud kohustuste põhisummat kooskõlas nõuete rahuldamise järjekorraga pankrotimenetluses.
 

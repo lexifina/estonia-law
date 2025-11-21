@@ -10,9 +10,9 @@
 
 - 1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artiklites 92b ja 494 nimetatud nõuded;
 
-- 2) täiendav omavahendite ja kõlblike kohustuste nõue, mille Finantsinspektsioon on määranud vastavalt käesoleva paragrahvi lõikele 3 ning mida täidetakse omavahendite ja kohustustega, mis vastavad käesoleva seaduse §-des 19 ja 81 sätestatud tingimustele.
+- 2) täiendav omavahendite ja kõlblike kohustuste nõue, mille Finantsinspektsioon on määranud vastavalt käesoleva paragrahvi lõikele 3 ning mida täidetakse omavahendite ja kohustustega, mis vastavad käesoleva seaduse §-s 19 ja § 81¹ lõikes 4 sätestatud tingimustele.
 
-(3) Finantsinspektsioon kehtestab käesoleva paragrahvi lõike 1 punktis 2 ja lõike 2 punktis 2 nimetatud omavahendite ja kõlblike kohustuste täiendava nõude, kui käesoleva paragrahvi lõike 1 punktis 1 või lõike 2 punktis 1 nimetatud nõue ei ole piisav, et täita käesoleva seaduse miinimumnõudele sätestatud tingimusi.
+(3) Finantsinspektsioon kehtestab käesoleva paragrahvi lõike 1 punktis 2 ja lõike 2 punktis 2 nimetatud omavahendite ja kõlblike kohustuste täiendava nõude, kui käesoleva paragrahvi lõike 1 punktis 1 või lõike 2 punktis 1 nimetatud nõue ei ole piisav, et täita käesoleva seaduse miinimumnõudele sätestatud tingimusi ega tagada käesoleva seaduse §-s 17² sätestatud tingimuste täitmist.
 
 (4) Käesoleva seaduse § 18 lõike 4¹ kohaldamisel, kui rohkem kui üks samasse globaalsesse süsteemselt olulisse ettevõtjasse kuuluv üksus on kriisilahendussubjekt või kolmanda riigi ettevõtja, mis Euroopa Liidus asutatuna oleks käsitatav kriisilahendussubjektina, arvutab Finantsinspektsioon käesoleva paragrahvi lõikes 3 nimetatud nõuete summa:
 
@@ -36,7 +36,7 @@
 
 - 2) käesoleva seaduse §-s 18 nimetatud nõue võimaldab kriisilahendussubjektil täita § 78 lõigetes 3 ja 6 nimetatud nõudeid.
 
-(9) Finantsinspektsioon võtab käesoleva paragrahvi lõikes 2 nimetatud hindamise käigus arvesse ka asjaomase kriisilahendussubjekti ärimudelile ebaproportsionaalse mõju avaldumise ohtu.
+(9) Finantsinspektsioon võtab käesoleva paragrahvi lõikes 8 nimetatud seisukohta kujundades arvesse ka asjaomase kriisilahendussubjekti ärimudelile ebaproportsionaalse mõju avaldumise ohtu.
 
 (10) Käesoleva paragrahvi lõiget 7 ei kohaldata kriisilahendussubjekti suhtes, kellele kohaldatakse käesoleva seaduse § 18¹ lõiget 3.
 

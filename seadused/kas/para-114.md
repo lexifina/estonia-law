@@ -10,9 +10,9 @@
 
 - 1) enne moratooriumi kehtestamist krediidiasutuse poolt arveldamiseks vastuvõetud maksekäsunditest tulenevate kohustuste täitmine;
 
-- 2) tasaarvelduste teostamine arveldussüsteemi vahendusel;
+- 2) väärtpaberituru seaduse §-s 229³ sätestatud kvalifitseeruvatest finantstehingutest tulenevate eseme üleandmise õiguste või kohustuste või makseõiguste või -kohustuste lõpetamisel või nende kohustuste täitmise kiirendamisel toimuva tasaarvestuse (edaspidi lõpetamisel toimuv tasaarvestus) kohaldamine väärtpaberituru seaduse § 229² tähenduses vastavalt tasaarvestuskokkuleppe või finantstagatise kokkuleppe tingimustele või tasaarvestamine arveldussüsteemi vahendusel;
 
-- 3) asjaõigusseaduse §-s 314¹ nimetatud finantstagatise kokkuleppest tulenevate õiguste teostamiseks või kohustuste täitmiseks antud maksekäsundite täitmine, kui maksekäsund finantstagatise eseme käsutamiseks anti enne moratooriumi kehtestamist või käesoleva paragrahvi lõikes 11 nimetatud ajal.
+- 3) finantstagatise kokkuleppest tulenevate õiguste teostamiseks või kohustuste täitmiseks antud maksekäsundite täitmine, kui finantstagatise kokkulepe on sõlmitud või finantstagatis seatud enne moratooriumi kehtestamist või käesoleva paragrahvi lõikes 11 nimetatud ajal.
 
 (5) Moratooriumi ajal ei teostata krediidiasutuses sundtäitmisi ega krediidiasutuse vara arestimist, välja arvatud kriminaalmenetluse seadustiku alusel vara arestimine.
 
@@ -24,6 +24,18 @@
 
 (9) Enne moratooriumi kehtestamist võetud kohustuste täitmist alustab krediidiasutus moratooriumi lõpetamise päevale järgneval päeval, kui krediidiasutus on oma maksevõime taastanud.
 
-(10) Käesolevas paragrahvis sätestatu ei mõjuta niisuguse käsutustehingu kehtivust, mis on tehtud asjaõigusseaduse §-s 314¹ nimetatud finantstagatise kokkuleppest tuleneva õiguse teostamiseks või kohustuse täitmiseks, samuti arveldussüsteemi või süsteemiühenduse vahendusel tehtavaid tasaarvestusi.
+(10) Käesolevas paragrahvis sätestatu ei mõjuta:
 
-(11) Asjaõigusseaduse §-s 314¹ sätestatud finantstagatise seadmine ja finantstagatise eseme käsutamine pärast moratooriumi kehtestamist on kehtiv, kui see toimub moratooriumi kehtestamise päeval ning finantstagatise kokkuleppe teine pool tõendab, et ta ei teadnud ega pidanudki teadma moratooriumi kehtestamisest.
+- 1) lõpetamisel toimuva tasaarvestuse kohaldamist väärtpaberituru seaduse § 229² tähenduses vastavalt tasaarvestuskokkuleppe või finantstagatise kokkuleppe tingimustele;
+
+- 2) finantstagatise kokkuleppest või väärtpaberituru seaduse § 229⁴ lõikes 1 nimetatud tasaarvestuskokkulepet või sellega hõlmatud kvalifitseeruvat finantstehingut tagavast tagatiskokkuleppest tulenevate õiguste kasutamist või kohustuste täitmist vastavalt tagatiskokkuleppe tingimustele;
+
+- 3) makse- ja arveldussüsteemide seaduses sätestatud arveldussüsteemi või süsteemiühenduse vahendusel tehtavaid tasaarvestusi.
+
+(11) Kui tagatiskokkuleppe või tasaarvestuskokkuleppe teine pool tõendab, et ta ei teadnud ega pidanudki teadma moratooriumi kehtestamisest, siis ei mõjuta moratooriumi kehtestamise otsus samal päeval pärast moratooriumi kehtestamist tehtud järgmiste tehingute või toimingute kehtivust:
+
+- 1) finantstagatise kokkuleppe sõlmimine ja finantstagatise seadmine, täiendamine või asendamine;
+
+- 2) tagatislepingu sõlmimine ja tagatise andmine, et tagada tasaarvestuskokkulepe väärtpaberituru seaduse § 229⁴ lõike 1 tähenduses või sellega hõlmatud kvalifitseeruv finantstehing;
+
+- 3) tasaarvestuskokkuleppe sõlmimine või mis tahes kvalifitseeruva finantstehingu lisamine tasaarvestuskokkuleppesse.

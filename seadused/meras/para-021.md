@@ -2,7 +2,7 @@
 
 Tegevusloa kehtivus lõpeb:
 
-- 1) makseasutuse või e-raha asutuse lõpetamise otsuse tegemisel;
+- 1) makseasutuse või e-raha asutuse vabatahtliku lõpetamise korral Finantsinspektsioonilt makseasutuse või e-raha asutuse lõpetamiseks loa saamisel;
 
 - 2) tegevusloa kehtetuks tunnistamisel;
 

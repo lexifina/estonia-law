@@ -6,11 +6,11 @@
 
 (2) Kui see on vajalik, konsulteerib Finantsinspektsioon enne kriisilahenduskava koostamist teiste lepinguriikide finantsjärelevalve asutustega, kui nendes lepinguriikides asuvad selle krediidiasutuse olulised filiaalid.
 
-(3) Kui Finantsinspektsioon on konsolideerimisgrupi kriisilahendusasutus ja konsolideerimisgrupi emaettevõtja on asutatud Eestis, peab Finantsinspektsioon koostöös konsolideerimisgruppi kuuluvate tütarettevõtjate finantsjärelevalve asutustega ning konsulteerides konsolideerimisgruppi kuuluvate süsteemselt oluliste filiaalide finantsjärelevalve asutustega koostama konsolideerimisgrupi kriisilahenduskava ja seda ka haldama. Konsolideerimisgrupi kriisilahenduskava hõlmab kava kogu konsolideerimisgrupi kriisilahendusmenetluseks kas konsolideerimisgrupi emaettevõtja kriisilahendamise kaudu või konsolideerimisgrupi osadeks lahutamise ja tütarettevõtjate kriisilahendamise kaudu.
+(3) Kui Finantsinspektsioon on konsolideerimisgrupi kriisilahendusasutus ja konsolideerimisgrupi emaettevõtja on asutatud Eestis, peab Finantsinspektsioon koostöös konsolideerimisgruppi kuuluvate tütarettevõtjate kriisilahendusasutustega ning konsulteerides konsolideerimisgruppi kuuluvate süsteemselt oluliste filiaalide kriisilahendusasutustega koostama konsolideerimisgrupi kriisilahenduskava ja seda ka haldama. Konsolideerimisgrupi kriisilahenduskava hõlmab kava kogu konsolideerimisgrupi kriisilahendusmenetluseks kas konsolideerimisgrupi emaettevõtja kriisilahendamise kaudu või konsolideerimisgrupi osadeks lahutamise ja tütarettevõtjate kriisilahendamise kaudu.
 
 (3¹) Käesoleva paragrahvi lõikes 3 nimetatud konsolideerimisgrupi kriisilahenduskavas käsitletakse kõiki konsolideerimisgruppi kuuluvaid kriisilahendussubjekte ja kriisilahenduse allkonsolideerimisgruppe.
 
-(4) Kui Eestis asutatud krediidiasutus on konsolideerimisgrupi tütarettevõtja ja konsolideerimisgrupi emaettevõtja on asutatud teises lepinguriigis, ei pea eraldi kriisilahenduskava tütarettevõtja kohta koostama, välja arvatud juhul, kui:
+(4) Kui Eestis asutatud krediidiasutus on konsolideerimisgrupi tütarettevõtja ja konsolideerimisgrupi emaettevõtja on asutatud teises liikmesriigis, ei pea eraldi kriisilahenduskava tütarettevõtja kohta koostama, välja arvatud juhul, kui:
 
 - 1) krediidiasutus kuulub nõukogu määruse (EL) nr 1024/2013 artikli 6 lõike 4 kohaselt Euroopa Keskpanga otsese järelevalve alla;
 
@@ -66,7 +66,7 @@
 
 - 21) teave vara koormatise, likviidse vara, bilansiväliste tegevuste, riskimaandusstrateegiate ja kirjendamistavade kohta.
 
-(6) Finantsinspektsioon vaatab kriisilahenduskava või konsolideerimisgrupi kriisilahenduskava läbi ja vajaduse korral ajakohastab seda vähemalt kord aastas või pärast krediidiasutuse või konsolideerimisgrupi, sealhulgas konsolideerimisgruppi kuuluva muu juriidilise isiku õigusliku seisundi või organisatsioonilise struktuuri muutmist või pärast majandustegevuse või finantsseisundiga seotud mis tahes sündmust või juhtumit, mis võib oluliselt mõjutada kava tulemuslikku rakendamist.
+(6) Finantsinspektsioon vaatab kriisilahenduskava või konsolideerimisgrupi kriisilahenduskava läbi ja vajaduse korral ajakohastab seda vähemalt kord aastas või pärast krediidiasutuse või konsolideerimisgrupi, sealhulgas konsolideerimisgruppi kuuluva muu juriidilise isiku õigusliku seisundi või organisatsioonilise struktuuri muutmist või pärast majandustegevuse või finantsseisundiga seotud mis tahes sündmust või juhtumit, mis võib oluliselt mõjutada kava tulemuslikku rakendamist. Kriisilahenduskava vaadatakse läbi pärast käesoleva seaduse §-s 56 nimetatud kriisiennetusmeetmete rakendamist.
 
 (6¹) Finantsinspektsioon ajakohastab kriisilahenduskava või konsolideerimisgrupi kriisilahenduskava pärast kriisilahendusmeetmete või -õiguste kohaldamist.
 

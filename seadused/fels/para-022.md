@@ -10,7 +10,7 @@
 
 (2) Finantsinspektsioon võib nõuda, et krediidiasutus või temaga samasse konsolideerimisgruppi kuuluv isik esitab allahindamise ja teisendamise õiguse tingimust sisaldava lepingu jõustatavuse ja kehtivuse kohta erapooletu õigusliku hinnangu.
 
-(2¹) Kui krediidiasutuse hinnangul on käesoleva paragrahvi lõikes 1 nimetatud nõuded kohustuse suhtes õiguslikult või muu asjaolu tõttu teostamatud, teavitab ta Finantsinspektsiooni sellisele järeldusele jõudmisest, sealhulgas teatab kohustuse klassi ja järelduse põhjendused. Kohustused ei hõlma täiendavaid esimese taseme omavahendite instrumente, teise taseme omavahendite instrumente ja võlakirju või muud liiki võõrandatavaid võlainstrumente ega instrumente, mille alusel tekib võlg või tunnustatakse võla olemasolu, kui need instrumendid on tagamata kohustused.
+(2¹) Kui krediidiasutuse hinnangul on käesoleva paragrahvi lõikes 1 nimetatud nõuded kohustuse suhtes õiguslikult või muu asjaolu tõttu teostamatud, teavitab ta Finantsinspektsiooni sellisele järeldusele jõudmisest, sealhulgas teatab kohustuse klassi ja järelduse põhjendused. Kohustused ei hõlma täiendavaid esimese taseme omavahendite instrumente, teise taseme omavahendite instrumente ja võlakirju või muud liiki võõrandatavaid võlainstrumente ega instrumente, mille alusel tekib võlg või tunnustatakse võla olemasolu, kui need instrumendid on tagamata kohustused ja kõrgema nõudeõiguse järguga kui krediidiasutuste seaduse § 131 lõike 1 punktis 5¹ nimetatud kohustused.
 
 (2²) Kui Finantsinspektsioon on saanud krediidiasutuselt käesoleva paragrahvi lõikes 2¹ nimetatud teate, peatub lõikes 1 sätestatud tingimuse lepingulistesse sätetesse lisamise kohustus automaatselt.
 

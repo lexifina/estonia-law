@@ -36,7 +36,7 @@
 
 (8) Erakorralist avalikku finantstoetust võib taotleda vastavalt käesoleva seaduse §-s 79 sätestatule, kui on esinenud süsteemse finantskriisi ilminguid ja kui on täidetud järgmised tingimused:
 
-- 1) krediidiasutuse aktsionärid või võlausaldajad on kahjumi katmiseks või kapitali taastamiseks panustanud summa kohustuste või kapitaliinstrumentide ja kõlblike kohustuste allahindamiseks, teisendamiseks või muul viisil vähemalt 8 protsendi ulatuses teisendatavatest kohustustest ja omavahenditest;
+- 1) krediidiasutuse aktsionärid ja võlausaldajad on kahjumi katmise või kapitali taastamise eesmärgil panustanud kohustuste, sealhulgas teisendatavate kohustuste või kapitaliinstrumentide allahindamiseks, teisendamiseks või muul otstarbel kaheksa protsendi ulatuses krediidiasutuse kohustuste kogusummast, kaasa arvatud omavahenditest;
 
 - 2) see on tingimuslik enne lõpliku heakskiidu saamist vastavalt Euroopa Liidu riigiabi reeglitele.
 

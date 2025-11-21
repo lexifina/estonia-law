@@ -4,7 +4,9 @@
 
 (2) Kui Finantsinspektsioon on konsolideerimisgrupi kriisilahendusasutus, hindab ta konsolideerimisgrupi kriisilahenduskõlblikkust vastavalt käesoleva paragrahvi lõikes 1 sätestatule koos nende lepinguriikide kriisilahendusasutustega, kus asuvad konsolideerimisgrupi tütarettevõtjad, ning konsulteerib sealjuures teiste lepinguriikide kriisilahendusasutustega, kus asub oluline filiaal, kui see on filiaali puhul vajalik, ja nende lepinguriikide finantsjärelevalve asutustega. Konsolideerimisgrupi kriisilahenduskõlblikkuse hinnang võetakse vastu käesoleva seaduse 9. peatükis sätestatud kriisilahenduskolleegiumi menetluse osana.
 
-(2¹) Kui kriisilahenduse konsolideerimisgrupp koosneb mitmest kriisilahenduse konsolideerimisgrupist, tuleb käesoleva paragrahvi lõikes 2 nimetatud kriisilahenduskõlblikkust hinnata iga allkonsolideerimisgrupi kohta eraldi.
+(2¹) Kui kriisilahenduse konsolideerimisgrupp koosneb mitmest kriisilahenduse konsolideerimisgrupist, tuleb lisaks kogu konsolideerimisgrupi kriisilahenduskõlblikkuse hindamisele hinnata vastavalt käesoleva peatüki 1. jaole käesoleva paragrahvi lõikes 2 nimetatud kriisilahenduskõlblikkust iga allkonsolideerimisgrupi kohta eraldi.
+
+(2²) Konsolideerimisgrupi kriisilahenduskõlblikkuse hindamine käesoleva seaduse tähenduses seisneb kõigi konsolideerimisgruppi kuuluvate krediidiasutuste või käesoleva seaduse § 2 lõike 1 punktis 3 nimetatud isikute kriisilahenduskõlblikkuse hindamises.
 
 (3) Finantsinspektsiooni finantskriisi lahendamise funktsiooni täitja hindab kriisilahenduskõlblikkust samal ajal, kui ta koostab ja ajakohastab krediidiasutuse või konsolideerimisgrupi kriisilahenduskava.
 

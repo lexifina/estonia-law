@@ -6,4 +6,4 @@
 
 (3) Kui finantstagatise seadmisel on sõlmitud käesoleva paragrahvi 2. lõikes nimetatud kokkulepe, loetakse müügiõiguse tekkimisel pandiga tagatud nõue rahuldatuks ulatuses, mis vastab panditud eseme kokkulepitud väärtusele.
 
-(4) Finantstagatise kokkuleppe alusel võib pandieseme müümisest etteteatamise tähtaeg olla lühem käesoleva seaduse § 293 1. lõikes sätestatust.
+(4) Finantstagatise kokkuleppe kohasest pandieseme müügist ei pea ette teatama, kui finantstagatise kokkuleppes ei ole kokku lepitud teisiti.

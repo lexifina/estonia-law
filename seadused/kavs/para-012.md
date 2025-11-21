@@ -34,7 +34,9 @@
 
 - 16) andmed, mis kinnitavad krediidiandja või -vahendaja juhtide ja töötajate piisavaid teadmisi, oskusi ja kogemusi;
 
-- 17) tõend Finantsinspektsiooni seaduse § 45³ lõikes 2 sätestatud menetlustasu maksmise kohta.
+- 17) tõend Finantsinspektsiooni seaduse § 45³ lõikes 2 sätestatud menetlustasu maksmise kohta;
+
+- 18) taotleja peakontori või registrijärgse asukoha aadress.
 
 (2) Krediidivahendaja ei pea esitama käesoleva paragrahvi lõike 1 punktides 2 ja 5 nimetatud andmeid ja dokumente. Hüpoteekkrediidivahendaja peab koos taotlusega esitama kutsealast vastutuskindlustust tõendava dokumendi või kutsealasest hooletusest tuleneva vastutuse katmiseks ettenähtud muu võrreldava tagatise.
 

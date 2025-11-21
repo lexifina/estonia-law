@@ -2,7 +2,7 @@
 
 (1) Kooskõlas kriisilahendusmenetluse põhimõtetega ja kriisilahenduse eesmärkide täitmiseks võib Finantsinspektsioon rakendada kohustuste ja nõudeõiguste teisendamise meedet (edaspidi kohustuste teisendamise meede), et:
 
-- 1) rekapitaliseerida kriisilahendusmenetluses olev krediidiasutus või temaga samasse konsolideerimisgruppi kuuluv isik vastavalt krediidiasutuste seaduses või väärtpaberituru seaduses sätestatud tegevusloa saamise tingimustele ja säilitada üldine usaldus selle krediidiasutuse või nimetatud isiku vastu või
+- 1) rekapitaliseerida kriisilahenduse eeltingimustele vastav krediidiasutus või temaga samasse konsolideerimisgruppi kuuluv isik vastavalt krediidiasutuste seaduses või väärtpaberituru seaduses sätestatud tegevusloa saamise tingimustele ja säilitada üldine usaldus selle krediidiasutuse või nimetatud isiku vastu või
 
 - 2) teisendada kohustused omakapitaliks või vähendada nõudeõiguste või kohustuste põhisummat, kui need antakse üle sildasutusele tema kapitali suurendamiseks või aktsiate või varade võõrandamise või vara eraldamise meetmete rakendamiseks.
 

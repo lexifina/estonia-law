@@ -20,7 +20,7 @@
 
 - 3) keskpankade ees.
 
-(4) Finantsinspektsioon määrab peatamisõiguse kasutamise perioodi vastavalt iga üksikjuhtumi asjaoludele, hinnates hoolikalt, kas peatamist on sobilik kohaldada ka krediidiasutuste seaduse § 131 lõike 1 punktis 3 nimetatud hoiuste suhtes.
+(4) Finantsinspektsioon määrab peatamisõiguse kasutamise perioodi vastavalt iga üksikjuhtumi asjaoludele, hinnates hoolikalt, kas peatamist on sobilik kohaldada ka tagatud kõlblike hoiuste suhtes, eriti füüsiliste isikute ning mikro-, väikeste ja keskmise suurusega ettevõtjate hoitavate tagatud hoiuste suhtes.
 
 (5) Peatamisõiguse kasutamise aeg on võimalikult lühike, see ei ole pikem minimaalsest ajavahemikust, mida Finantsinspektsioon peab vajalikuks käesoleva paragrahvi lõike 1 punktides 3 ja 4 nimetatud eesmärgil rakendada, ega tohi kesta kauem kui lõikes 9 nimetatud peatamisteate avaldamisest kuni avaldamispäevale järgneva tööpäeva keskööni krediidiasutuse või muu konsolideerimisgrupi ettevõtja lepinguriigi aja järgi.
 
@@ -40,4 +40,4 @@
 
 - 2) peatada samaks ajavahemikuks asjaomase krediidiasutuse või muu konsolideerimisgruppi kuuluva ettevõtjaga lepingu sõlminud poole lõpetamisõigus, arvestades käesoleva seaduse § 43 lõigetes 1–5 ja §-s 44 sätestatud nõudeid.
 
-(12) Kui Finantsinspektsioon on tulenevalt käesoleva seaduse § 39 lõike 1 punktist 1 kindlaks teinud, et krediidiasutus on maksejõuetu või tõenäoliselt muutub maksejõuetuks, ning on pärast seda kasutanud käesoleva paragrahvi lõike 1 või 11 kohast õigust peatada makse- või ülekandekohustused ning kui seejärel on asjaomase krediidiasutuse suhtes võetud kriisilahendusmeede, ei kasuta Finantsinspektsioon selle krediidiasutuse suhtes käesoleva seaduse §-de 43 ja 44 kohast õigust peatada teatavaid kohustusi või piirata tagatisest tulenevaid õigusi.
+(12) Kui Finantsinspektsioon on tulenevalt käesoleva seaduse § 39 lõike 1 punktist 1 kindlaks teinud, et krediidiasutus on maksejõuetu või tõenäoliselt muutub maksejõuetuks, ning on pärast seda kasutanud käesoleva paragrahvi lõike 1 või 11 kohast õigust peatada makse- või ülekandekohustused ning kui seejärel on asjaomase krediidiasutuse suhtes võetud kriisilahendusmeede, ei kasuta Finantsinspektsioon selle krediidiasutuse suhtes käesoleva seaduse § 43 lõikes 2 sätestatud õigust peatada teatavaid kohustusi või piirata tagatisest tulenevaid õigusi.

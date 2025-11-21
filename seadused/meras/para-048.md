@@ -10,4 +10,4 @@
 
 (3) Makseasutus ja e-raha asutus esitavad ka audiitori valimise või määramise korral Finantsinspektsioonile tema nime ja audiitori kinnituse, et audiitori suhtes puuduvad asjaolud, mis välistavad õiguse olla makseasutuse või e-raha asutuse audiitor.
 
-(4) Makseasutus ja e-raha asutus on kohustatud juhtide ja audiitori valimise või määramise kavatsusest, samuti nende tagasiastumisest või enne volituste tähtaja lõppemist tagasikutsumise algatamisest teavitama Finantsinspektsiooni vähemalt kümme päeva enne vastava otsuse tegemist või viivitamata pärast vastava avalduse saamist.
+(4) Makseasutus ja e-raha asutus on kohustatud juhtide ja audiitori valimise või määramise kavatsusest, samuti nende tagasiastumisest või enne volituste tähtaja lõppemist tagasikutsumise algatamisest või juhi ametiaja pikendamisest teavitama Finantsinspektsiooni vähemalt kümme päeva enne vastava otsuse tegemist või viivitamata pärast vastava avalduse saamist.

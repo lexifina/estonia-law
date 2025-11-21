@@ -4,4 +4,4 @@
 
 (2) Inspektsioon avalikustab tegevusloa andmise, selle muutmise ning kehtetuks tunnistamise oma veebilehel hiljemalt otsuse tegemisele järgneval tööpäeval.
 
-(3) Tegevusloa kehtetuks tunnistamise avalikustab inspektsioon lisaks käesoleva paragrahvi lõikes 2 ettenähtule veel vähemalt ühes üleriigilise levikuga päevalehes.
+(3) Tegevusloa kehtetuks tunnistamise avalikustab inspektsioon lisaks käesoleva paragrahvi lõikes 2 ettenähtule veel vähemalt ühes üleriigilise levikuga meediaväljaandes.

@@ -28,6 +28,8 @@
 
 (6) Käesoleva paragrahvi lõike 5 punktides 3 ja 4 nimetatud loteriidele ei kohaldata võlaõigusseaduse § 4 lõike 2 punktis 1 sätestatut.
 
+(6¹) Hasartmänguna ei käsitata tehingute tegemist tuletisinstrumentidega kauplemiskoha väliselt või kauplemiskoha vahendusel väärtpaberituru seaduse tähenduses.
+
 (7) Lubatud on korraldada üksnes käesoleva seaduse nõuetele vastavaid hasartmänge.
 
 (8) Hasartmängu korraldamine on keelatud, kui mängu tulemuse selgitamise eelduseks on kindlaksmääratud osalejate või panuste arvu saavutamine ja eelduse mittetäitumisel ei ole tagatud panuse täies ulatuses tagastamine mängijale.
