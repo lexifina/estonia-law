@@ -6,7 +6,15 @@
 
 (3) Käesoleva paragrahvi lõiget 2 ei kohaldata heausksele omandamisele asjaõigusseaduse § 56¹ lõike 2, laeva asjaõigusseaduse § 7 lõike 1 ja väärtpaberite registri pidamise seaduse § 9 lõike 2 alusel.
 
-(4) Kui võlgnik käsutas eset pankroti väljakuulutamise päeval, siis eeldatakse, et käsutustehing tehti pärast pankroti väljakuulutamist. Asjaõigusseaduse §-s 314¹ sätestatud finantstagatise seadmine pärast pankroti väljakuulutamist on kehtiv, kui see toimub pankroti väljakuulutamise päeval ning finantstagatise kokkuleppe teine pool tõendab, et ta ei teadnud ega pidanudki teadma ajutise halduri nimetamisest. Pankroti väljakuulutamine ei mõjuta finantstagatise saajale antud õigust finantstagatise eset käsutada või finantstagatisega tagatud nõue finantstagatise arvel rahuldada finantstagatise seadmise kokkuleppes kokkulepitud viisil.
+(4) Kui võlgnik käsutas eset pankroti väljakuulutamise päeval, siis eeldatakse, et käsutustehing tehti pärast pankroti väljakuulutamist. Kui tagatiskokkuleppe või tasaarvestuskokkuleppe teine pool tõendab, et ta ei teadnud ega pidanudki teadma ajutise halduri nimetamisest, siis ei mõjuta pankroti väljakuulutamine samal päeval pärast pankroti väljakuulutamist tehtud järgmiste tehingute või toimingute kehtivust:
+
+- 1) finantstagatise kokkuleppe sõlmimine ja finantstagatise seadmine, täiendamine või asendamine;
+
+- 2) tagatislepingu sõlmimine ja tagatise andmine, et tagada tasaarvestuskokkulepe väärtpaberituru seaduse § 229⁴ lõike 1 tähenduses või sellega hõlmatud kvalifitseeruv finantstehing;
+
+- 3) tasaarvestuskokkuleppe sõlmimine või mis tahes kvalifitseeruva finantstehingu lisamine tasaarvestuskokkuleppesse.
+
+(4¹) Pankroti väljakuulutamine ei mõjuta finantstagatise kokkuleppest või väärtpaberituru seaduse § 229⁴ lõikes 1 nimetatud tasaarvestuskokkulepet või sellega hõlmatud kvalifitseeruvat finantstehingut tagavast tagatiskokkuleppest tulenevate õiguste kasutamist või kohustuste täitmist vastavalt tagatiskokkuleppe tingimustele.
 
 (5) Kui võlgnik on enne pankroti väljakuulutamist käsutanud oma tulevikus tekkivaid nõudeid, muutub käsutus pankroti väljakuulutamisega tühiseks pärast pankroti väljakuulutamist tekkinud nõuete osas.
 

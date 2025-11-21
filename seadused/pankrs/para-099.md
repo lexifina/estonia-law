@@ -1,4 +1,4 @@
-# § 99. Nõuete tasaarvestus
+# § 99. Nõuete tasaarvestus ja lõpetamisel toimuv tasaarvestus
 
 (1) Kui võlausaldaja võis enne pankroti väljakuulutamist oma nõude tasaarvestada võlgniku nõudega, võib ta kaitstud nõude tasaarvestada ka pärast pankroti väljakuulutamist. Avalduse nõude tasaarvestamiseks võib esitada kuni võlausaldajate nimekirja kinnitamiseni.
 
@@ -10,6 +10,6 @@
 
 (4) Võlausaldaja võib tasaarvestada ka käesoleva seaduse § 46 lõikes 7, § 47 lõikes 1, § 48 lõikes 3, § 50 lõikes 4, § 51 lõigetes 4 ja 5 nimetatud nõudeid.
 
-(5) Võlausaldaja võib ühest või mitmest käesoleva seaduse § 48 lõikes 1 nimetatud tuletistehingust tulenevad vastastikused nõuded tasaarvestada ja tasaarvestamisel järelejäänud nõude saldo tasaarvestada tuletistehingu tagamiseks tema kasuks seatud finantstagatisega ka pärast pankroti väljakuulutamist, kui tuletistehingu üheks pooleks on käesoleva seaduse § 48 lõikes 1 nimetatud isik või organisatsioon ning tuletistehingu tegemisel või sellele eelnevalt on kokku lepitud tasaarvestuse tingimustes. Tuletistehingust tulenevad nõuded tasaarvestatakse vastavalt võlgniku ja võlausaldaja vahel sõlmitud tasaarvestamise kokkuleppe tingimustele ning käesoleva paragrahvi lõigetes 1 ja 2 sätestatut ei kohaldata.
+(5) Pankroti väljakuulutamine ei mõjuta lõpetamisel toimuva tasaarvestuse kohaldamist väärtpaberituru seaduse § 229² tähenduses vastavalt sama seaduse § 229⁴ lõikes 1 nimetatud tasaarvestuskokkuleppe tingimustele, sealhulgas netonõude rahuldamist finantstagatise või muu tasaarvestuskokkulepet või sellega hõlmatud kvalifitseeruvat finantstehingut tagava tagatise arvel. Sellisel juhul ei kohaldata käesoleva paragrahvi lõigetes 1 ja 2 sätestatut.
 
-(6) Käesoleva paragrahvi lõikes 5 sätestatut kohaldatakse ka muude vastastikuste nõuete, millele on kooskõlas asjaõigusseaduse §-ga 314² seatud finantstagatiseks kontol oleva raha nõudeõigus, väärtpaber või krediidinõue, tasaarvestamisel, kui tasaarvestuse tingimused on ette nähtud seaduses või finantstagatise kokkuleppes.
+(6) Käesoleva paragrahvi lõikes 5 sätestatut kohaldatakse ka lõpetamisel toimuvale tasaarvestusele väärtpaberituru seaduse § 229² lõike 4 tähenduses, kui tasaarvestuse tingimused on ette nähtud finantstagatise kokkuleppes, finantstagatise kokkulepet sisaldavas kokkuleppes või vastava lepingutingimuse puudumise korral asjakohases õigusnormis.

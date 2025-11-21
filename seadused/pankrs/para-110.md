@@ -14,6 +14,6 @@
 
 (3) Võlgniku lähikondse puhul eeldatakse, et ta teadis, et võlgnik kahjustas tehinguga teadlikult võlausaldajate huve.
 
-(4) Käesoleva seaduse § 48 lõikes 1 nimetatud tuletistehingut ei saa tagasi võita, välja arvatud juhul, kui on ilmne, et tuletistehingu ainuke eesmärk oli teiste võlausaldajate kahjustamine ja tehingu teine pool oli sellest teadlik ning tuletistehing tehti ühe aasta jooksul enne ajutise halduri nimetamist.
+(4) Käesoleva seaduse § 48 lõikes 1 nimetatud tuletistehingut ja tasaarvestuskokkulepet, väärtpaberituru seaduse §-s 229³ nimetatud kvalifitseeruvate finantstehingute lisamist tasaarvestuskokkuleppesse ning lõpetamisel toimuva tasaarvestuse kohaldamist sama seaduse § 229² tähenduses ei saa tagasi võita, välja arvatud juhul, kui on ilmne, et tehingu ainuke eesmärk oli kahjustada teisi võlausaldajaid ja tehingu teine pool oli sellest teadlik ning tehing oli tehtud ühe aasta jooksul enne ajutise halduri nimetamist.
 
 (5) Tehingut, mille eesmärk on pandikirjade tagatisvara moodustamine kooskõlas pandikirjaseaduse §-des 31¹ ja 31⁶ sätestatuga, ei saa tagasi võita.
