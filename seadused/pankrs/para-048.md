@@ -1,7 +1,17 @@
-# § 48. Tuletistehingu täitmine
+# § 48. Teatud finantstehingutega seotud kohustuste täitmata jätmine
 
-(1) Kui tuletistehingu üheks pooleks on asjaõigusseaduse § 314¹ lõikes 1 või 2 või väärtpaberituru seaduse § 6 lõike 2 punktis 2 või 3 nimetatud isik või organisatsioon, kelle tavapärase majandustegevuse käigus on raamlepingus või muus asjakohases lepingus kokku lepitud täitmine kindlaks tähtpäevaks või teatud ajavahemiku jooksul, ning tähtpäev saabub või ajavahemik möödub pärast pankroti väljakuulutamist, siis haldur ega lepingu teine pool ei või nõuda kohustuse täitmist.
+(1) Halduril ei ole õigust nõuda teiselt poolelt:
 
-(2) Tuletistehing käesoleva paragrahvi lõike 1 tähenduses on turuväliselt või kauplemissüsteemi vahendusel väärtpaberituru seaduse § 2 lõike 3 tähenduses tuletisväärtpaberi omandamine või tuletisleping väärtpaberituru seaduse § 2 lõike 10 tähenduses.
+- 1) tasaarvestuskokkuleppega hõlmamata tuletistehinguga seotud kohustuse täitmist, kui üks pool on väärtpaberituru seaduse §-s 229⁵ nimetatud isik, asutus või organisatsioon, kelle tavapärase majandustegevuse käigus on asjakohases lepingus kokku lepitud vastava kohustuse täitmine kindlaks tähtpäevaks või teatud ajavahemiku jooksul ning tähtpäev saabub või ajavahemik möödub pärast pankroti väljakuulutamist;
 
-(3) Käesoleva paragrahvi lõikes 1 nimetatud juhul saab esitada üksnes kohustuse täitmata jätmisest tuleneva nõude. Kohustuse täitmata jätmisest tuleneva nõude suuruseks loetakse tuletistehingus kokkulepitud hinna ja turuhinna vahe kokkulepitud ajahetkel, kuid mitte hiljem kui teisel tööpäeval pärast pankroti väljakuulutamist. Tehingu teine pool võib kohustuse täitmata jätmisest tuleneva nõude esitada üksnes pankrotivõlausaldajana.
+- 2) tasaarvestuskokkuleppe kohase lõpetamisel toimuva tasaarvestusega hõlmatud kohustuse täitmist, loobudes samal ajal tasaarvestuskokkuleppe kohase lõpetamisel toimuva tasaarvestusega hõlmatud kohustuse täitmisest teise poole ees.
+
+(2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud juhul ja tingimustel saab esitada üksnes kohustuse täitmata jätmisest tuleneva nõude. Kohustuse täitmata jätmisest tuleneva nõude suuruseks loetakse tuletistehingu puhul kokkulepitud hinna ja turuhinna vahe kokkulepitud ajal, kuid mitte hiljem kui teisel tööpäeval pärast pankroti väljakuulutamist.
+
+(3) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud juhul ja tingimustel ei või lisaks haldurile ka tehingu teine pool nõuda vastava kohustuse täitmist. Tehingu teine pool võib kohustuse täitmata jätmisest tuleneva nõude esitada üksnes pankrotivõlausaldajana.
+
+(4) Käesoleva seaduse § 46 lõikest 1 tulenev halduri õigus ei takista ega piira tasaarvestuskokkuleppega hõlmatud ühest või mitmest väärtpaberituru seaduse §-s 229³ nimetatud kvalifitseeruvast finantstehingust tulenevate eseme üleandmise õiguste või kohustuste või makseõiguste või -kohustuste lõpetamist või nende kohustuste täitmise kiirendamist vastavalt tasaarvestuskokkuleppe tingimustele.
+
+(5) Tuletistehing käesoleva paragrahvi tähenduses on väärtpaberituru seaduse § 229³ lõike 1 punktides 1 ja 2 sätestatud tuletisväärtpaberiga tehtav tehing või sõlmitav tuletisleping.
+
+(6) Tasaarvestuskokkuleppena käsitatakse käesolevas paragrahvis tasaarvestuskokkulepet väärtpaberituru seaduse § 229⁴ lõike 1 tähenduses.

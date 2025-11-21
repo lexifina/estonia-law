@@ -12,4 +12,4 @@
 
 (3) Võlgniku lähikondse puhul eeldatakse, et ta võlgniku maksejõuetusest teadis.
 
-(4) Asjaõigusseaduse §-s 314¹ sätestatud finantstagatise kokkuleppest tulenevate õiguste teostamiseks või kohustuste täitmiseks tehtud tehingut ja käesoleva seaduse § 48 lõikes 1 nimetatud tuletistehingu tagamiseks seatud tagatist ei saa tagasi võita.
+(4) Finantstagatise kokkuleppest tulenevate õiguste teostamiseks või kohustuste täitmiseks tehtud tehingut ja käesoleva seaduse § 48 lõike 1 punktis 1 nimetatud tuletistehingu või tasaarvestuskokkuleppe või sellega hõlmatud kvalifitseeruva finantstehingu tagamiseks seatud tagatist ei saa tagasi võita.
