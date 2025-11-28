@@ -48,4 +48,4 @@
 
 - 6) leebusetaotleja ei ole enne ega pärast leebuse kohaldamise taotluse esitamist võltsinud, hävitanud ega kõrvale toimetanud asjakohast teavet;
 
-- 7) leebusetaotleja ei ole leebuse kohaldamise taotluse esitamise ja sisuga seotud asjaolusid enne taotluse esitamist avaldanud kellelegi muule kui teisele konkurentsiasutusele ega pärast taotluse esitamist, kuid enne asjas koostatud etteheiteid käesoleva seaduse § 78²⁷ tähenduses avaldanud kellelegi ilma Konkurentsiameti loata.
+- 7) leebusetaotleja ei ole leebuse kohaldamise taotluse esitamise ja sisuga seotud asjaolusid enne taotluse esitamist avaldanud kellelegi muule kui teisele konkurentsiasutusele ega pärast taotluse esitamist, kuid enne asjas koostatud etteheiteid käesoleva seaduse § 53¹⁹ tähenduses avaldanud kellelegi ilma Konkurentsiameti loata.
