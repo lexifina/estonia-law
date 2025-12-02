@@ -10,7 +10,7 @@
 
 (4) Perekonnaseisukande tegemisel kannab perekonnaseisuametnik rahvastikuregistrisse käesolevas seaduses sätestatud andmed. Enne kande tegemist veendub perekonnaseisuametnik andmete õigsuses. Kande tegemisel kasutatakse võimaluse korral juba varem registrisse kantud andmeid. Kannet tegev perekonnaseisuametnik peab kontrollima kande õigsust, täielikkust ja salvestamist rahvastikuregistrisse.
 
-(4¹) Kui perekonnaseisutoimingu tegemise avaldus on esitatud turvalises veebikeskkonnas ja esitatud andmete vastavust õigusaktides kehtestatud tingimustele on kontrollitud automaatselt andmekogude vahendusel, teeb rahvastikuregistri vastutav töötleja kande rahvastikuregistrisse perekonnaseisuametniku vahetu sekkumiseta.
+(4¹) Kui perekonnaseisutoimingu tegemise avaldus on esitatud rahvastikuregistri turvalises veebikeskkonnas (edaspidi turvaline veebikeskkond) ja esitatud andmete vastavust õigusaktides kehtestatud tingimustele on kontrollitud automaatselt andmekogude vahendusel, teeb rahvastikuregistri vastutav töötleja kande rahvastikuregistrisse perekonnaseisuametniku vahetu sekkumiseta.
 
 (4²) Käesoleva paragrahvi lõikes 4¹ nimetatud kande tegemise täpse korra ja tingimused kehtestab valdkonna eest vastutav minister määrusega.
 

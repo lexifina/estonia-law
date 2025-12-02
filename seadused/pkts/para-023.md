@@ -4,7 +4,7 @@
 
 (2) Avalduses märgitakse käesoleva seaduse § 9 lõikes 5 ja § 22 lõikes 1 nimetatud andmed ning avaldusele lisatakse neid andmeid tõendavad dokumendid. Kui lapse sündi registreerib tema juriidilisest isikust eestkostja, märgitakse avalduses käesoleva seaduse § 22 lõikes 1 nimetatud andmed.
 
-(3) Digitaalallkirjaga kinnitatult esitatakse avaldus turvalises veebikeskkonnas juhul, kui Eesti tervishoiuteenuse osutaja on meditsiinilise sünnitõendi andmed rahvastikuregistrile edastanud.
+(3) Sünni registreerimise avalduse võib esitada turvalises veebikeskkonnas, kui Eesti tervishoiuteenuse osutaja on andnud lapsele isikukoodi.
 
 (4) Käesoleva paragrahvi lõikes 3 sätestatud viisil ei saa avaldust esitada perekonnaseaduse §-s 85 sätestatud juhtudel, samuti juhul, kui lapse vanem on alaealine või piiratud teovõimega täisealine.
 

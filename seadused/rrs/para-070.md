@@ -18,7 +18,7 @@
 
 - 8) kohtulahendi alusel, millega otsustatakse lapsendamine.
 
-(2) Isiku rahvastikuregistrisse kantud elukoha aadressi muutmise aluseks ei ole isiku asumine või paigutamine:
+(2) Rahvastikuregistrisse kantud elukoha aadressi ei muudeta käesoleva paragrahvi lõike 1 punkti 1, 6, 7 või 8 alusel juhul, kui rahvastikuregistrisse on kantud isiku viibimiskoha aadress, sest ta on asunud või paigutatud:
 
 - 1) statsionaarsele haiglaravile;
 
@@ -28,9 +28,9 @@
 
 - 4)
 
-- 5) kinnipidamisasutusse;
+- 5) kinnipidamisasutusse.
 
-- 6) kaitseväeteenistusse.
+- 6) [Kehtetu]
 
 (3) Elukoha andmete muutmise otsus tehakse kandena rahvastikuregistris. Kirjalikult vormistatakse vaid elukoha andmete muutmisest keeldumise otsus, kui menetlus on alustatud käesoleva paragrahvi lõike 1 punktides 1–3 sätestatud alustel.
 

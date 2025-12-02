@@ -12,4 +12,6 @@
 
 (1¹) Kui välisriigi perekonnaseisudokumendil olevad andmed muudavad Eesti perekonnaseisutoimingu alusel rahvastikuregistrisse kantud andmeid või tegemist on isiku surmaandmetega, kantakse andmed sellelt dokumendilt rahvastikuregistrisse ka muudel juhtudel, kui on nimetatud käesoleva paragrahvi lõikes 1.
 
+(1²) Perekonnaseisuametnik võib välisriigi perekonnaseisudokumendi alusel muuta või lisada perekonnaseisuandmeid isiku kohta, kellel on kehtiv e-residendi digitaalne isikutunnistus.
+
 (2) Andmehõive tegemisel kohaldatakse käesoleva seaduse § 50.

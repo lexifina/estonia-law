@@ -12,7 +12,7 @@
 
 (2) Perekonnaseisuasutuses säilitatavalt dokumendilt väljastatakse andmeid teatisena või perekonnaseisudokumendi koopiana.
 
-(2¹) Elektrooniline tõend kinnitatakse digitaaltempli või perekonnaseisuametniku digitaalallkirjaga. Paberil väljastatud perekonnaseisudokumendi koopia kinnitab perekonnaseisuametnik allkirjaga ja perekonnaseisuasutuse pitseriga.
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud elektrooniline teatis või perekonnaseisudokumendi elektrooniline koopia kinnitatakse digitaaltempli või perekonnaseisuametniku digitaalallkirjaga. Paberteatise või perekonnaseisudokumendi paberkoopia kinnitab perekonnaseisuametnik allkirja ja väikese riigivapi pitseriga.
 
 (3) Käesoleva paragrahvi lõike 1 punktis 2 sätestatud juhul väljastatakse andmed ainult siis, kui neid ei ole rahvastikuregistrisse kantud.
 

@@ -12,7 +12,7 @@
 
 - 2) perekonnanimi pärast abielu lahutamist;
 
-- 3) mitmendat abielu lahutatakse;
+- 3) [Kehtetu]
 
 - 4) [Kehtetu]
 

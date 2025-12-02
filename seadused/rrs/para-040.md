@@ -20,13 +20,13 @@
 
 - 4) maakonnakeskuse kohaliku omavalitsuse üksus või konsulaarametniku allkirjaga kinnitatud taotluse alusel volitatud töötleja isikukoodi riigi andmekogusse kandmiseks seaduse või andmekogu põhimääruse alusel;
 
-- 5) kohaliku omavalitsuse üksus Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi ja Šveitsi Konföderatsiooni kodaniku elukoha rahvastikuregistrisse kandmisel;
+- 5) kohaliku omavalitsuse üksus Euroopa Liidu kodaniku elukoha rahvastikuregistrisse kandmisel;
 
 - 6) muu avalikku ülesannet täitev asutus või isik oma ülesande täitmisel isikukoodi riigi andmekogusse kandmiseks seaduse või andmekogu põhimääruse alusel.
 
 (4) Volitatud töötleja peab välistama sama isikukoodi moodustamise mitmele isikule, mitme isikukoodi moodustamise samale isikule ja juba kasutuses olnud isikukoodi moodustamise teisele isikule.
 
-(5) Kui isikukood antakse käesoleva paragrahvi lõike 3 punktides 4 ja 5 sätestatud juhtudel, peab isik esitama isikukoodi saamiseks isiklikult kohale ilmudes kirjaliku taotluse.
+(5) Kui isikukood antakse käesoleva paragrahvi lõike 3 punkti 4 kohaselt, peab isik esitama isikukoodi saamiseks isiklikult kohale ilmudes kirjaliku taotluse.
 
 (6) Valdkonna eest vastutav minister kehtestab määrusega isikukoodide moodustamise ja andmise korra.
 

@@ -9,3 +9,5 @@
 (4) Kui piiratud teovõimega täisealisel isikul või alaealisel isikul, kes vajab eestkostet, ei ole rahvastikuregistrisse kantud elukoha aadressi, lähtutakse elukoha andmete rahvastikuregistrisse kandmisel perekonnaseaduse § 176 lõikes 4 sätestatust.
 
 (5) Alaealise lapse elukoha rahvastikuregistrisse kandmisel järgitakse perekonnaseaduses ja lastekaitseseaduses sätestatut.
+
+(6) Kui hooldusõiguslikul vanemal ei ole alaealise lapse elukoha aadressi rahvastikuregistrisse kandmiseks teise hooldusõigusliku vanema nõusolekut, on tal õigus pöörduda kohaliku omavalitsuse üksuse poole, kes viib läbi käesoleva seaduse 11. peatükis sätestatud menetluse.

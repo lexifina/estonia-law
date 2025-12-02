@@ -1,6 +1,6 @@
 # § 25. Vanemate ja eestkostja andmete registreerimine
 
-(1) Lapse ema andmed kantakse rahvastikuregistrisse tervishoiuteenuse osutaja tõendi või kohtulahendi alusel.
+(1) Lapse ema andmed kantakse rahvastikuregistrisse tervishoiuteenuse osutaja tõendi, käesoleva seaduse § 21² lõikes 1 nimetatud tõendite või kohtulahendi alusel.
 
 (2) Lapse isa andmed kantakse rahvastikuregistrisse dokumendi alusel, mis tõendab tema abielu lapse emaga, või käesoleva seaduse §-s 26 nimetatud isaduse omaksvõtu avalduse ja selle juurde kuuluva ema nõusoleku või põlvnemise tuvastamise kohtulahendi või kunstliku viljastamise ja embrüokaitse seaduse § 17¹ lõikes 1 sätestatud nõusoleku alusel.
 

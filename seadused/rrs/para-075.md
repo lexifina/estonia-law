@@ -6,13 +6,19 @@
 
 - 2) isikukood;
 
-- 3) kontaktandmed;
+- 3) kontaktandmed, arvestades käesoleva seaduse § 21 lõiget 3;
 
 - 4) olemasolu korral välisriigi isikukood;
 
 - 5) välisriigist saabumisel eelmise elukoha riik ja Eestist välismaale lahkumise aeg;
 
-- 6) käesoleva seaduse § 21 lõike 1 punktides 16 ja 17 sätestatud andmed, arvestades käesoleva seaduse § 21 lõikes 2 sätestatut.
+- 6) käesoleva seaduse § 21 lõike 1 punktides 16 ja 17 sätestatud andmed, arvestades käesoleva seaduse § 21 lõikeid 2 ja 5.
+
+(1¹) Kui elukoha andmed kantakse rahvastikuregistrisse käesoleva seaduse § 40 lõike 3 punktis 5 sätestatud juhul, märgitakse elukohateates selle esitaja ja isiku kohta, kelle elukoha andmed elukohateates esitatakse:
+
+- 1) käesoleva paragrahvi lõike 1 punktides 1 ja 3–6 nimetatud andmed;
+
+- 2) käesoleva seaduse § 41 lõike 1 punktides 2, 3, 5 ja 10 nimetatud andmed, välja arvatud juhul, kui need on kohaliku omavalitsuse üksusele isikut tõendavalt dokumendilt kättesaadavad.
 
 (2) Elukohateates märgitakse uue elukoha kohta:
 

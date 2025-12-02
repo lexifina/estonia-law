@@ -8,7 +8,7 @@
 
 - 3) rahvastikuregistri subjekti staatust määrava dokumendi tähtaja lõppemisel, tühistamisel või kehtetuks tunnistamisel;
 
-- 4) Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi ja Šveitsi Konföderatsiooni kodanikul elamisõiguse lõppemisel;
+- 4) Euroopa Liidu kodanikul elamisõiguse lõppemisel;
 
 - 5) ekslikult rahvastikuregistri subjektina arvelevõtmise tuvastamisel;
 
@@ -18,4 +18,10 @@
 
 - 8) kui Eesti kodanikule, kelle andmed on kantud rahvastikuregistrisse valijate nimekirja alusel, ei ole välja antud isikut tõendavate dokumentide seaduse § 2 lõike 2 punktis 1 või 2 sätestatud Eesti isikut tõendavat dokumenti.
 
-(2) Käesoleva paragrahvi lõike 1 punktis 3 nimetatud rahvastikuregistri subjekti staatust määrava dokumendi tähtaja lõppemisel lõpeb välismaalase rahvastikuregistri subjekti staatus välismaalaste seaduse § 43 lõikes 4 või 5 sätestatud tähtaja saabumisel, kui välismaalane ei ole taotlenud elamisloa pikendamist, uut tähtajalist elamisluba või pikaajalise elaniku elamisluba.
+(2) Rahvastikuregistri subjekti staatust määrava dokumendi tähtaja lõppemise korral lõpeb rahvastikuregistri subjekti staatus järgmiselt:
+
+- 1) välismaalasel välismaalaste seaduse § 43 lõikes 4 või 5 sätestatud tähtaja saabumisel, kui ta ei taotle tähtajalist elamisluba või selle pikendamist või pikaajalise elaniku elamisluba;
+
+- 2) Euroopa Liidu kodaniku perekonnaliikmel Euroopa Liidu kodaniku seaduse § 10 lõikes 2³ sätestatud tähtaja saabumisel, kui ta ei taotle tähtajalist elamisõigust või selle pikendamist või alalist elamisõigust.
+
+(3) Eesti kodakondsuse kaotamise korral lõpeb rahvastikuregistri subjekti staatus kuus kuud pärast kodakondsuse kaotamist.

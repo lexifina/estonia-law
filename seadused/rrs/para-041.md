@@ -1,6 +1,6 @@
 # § 41. Isikukoodi taotluses esitatavad andmed
 
-(1) Käesoleva seaduse § 40 lõike 3 punktides 4 ja 5 sätestatud juhtudel endale või oma alaealisele lapsele või eestkostetavale isikukoodi taotlemisel märgitakse taotluses isikukoodi saaja kohta järgmised andmed:
+(1) Käesoleva seaduse § 40 lõike 3 punktis 4 sätestatud juhul endale või oma alaealisele lapsele või eestkostetavale isikukoodi taotlemisel märgitakse taotluses isikukoodi saaja kohta järgmised andmed:
 
 - 1) isikunimi;
 
