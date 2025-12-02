@@ -4,7 +4,7 @@ Rahvastikuregistri andmesubjektiks (edaspidi rahvastikuregistri subjekt) on:
 
 - 1) Eesti kodanik;
 
-- 2) Eestis elukoha rahvastikuregistrisse kandnud Euroopa Liidu muu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodanik;
+- 2) Eestis elukoha rahvastikuregistrisse kandnud muu Euroopa Liidu või Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodanik (edaspidi koos Euroopa Liidu kodanik);
 
 - 3) Eestis elamisloa või elamisõiguse saanud välismaalane;
 

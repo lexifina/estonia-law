@@ -8,4 +8,4 @@
 
 (4) Kui perekonnaseisuasutusel või notaril puudub tehniline võimekus rahvastikuregistris andmete parandamiseks või on andmete parandamine perekonnaseisuasutuse või notari poolt ebamõistlikult keeruline, teatab ta viivitamata parandamise vajadusest rahvastikuregistri volitatud töötlejale, kes võib kokkuleppel perekonnaseisuametniku või notariga perekonnaseisuandmed parandada.
 
-(5) Rahvastikuregistri andmete kvaliteedi tõstmise eesmärgil võib rahvastikuregistri volitatud töötleja vastutava töötleja korraldusel parandada perekonnaseisuandmetes andmehõive käigus tekkinud või tarkvarast tingitud vead.
+(5) Rahvastikuregistri volitatud töötleja parandab Siseministeeriumi korraldusel perekonnaseisuandmetes vea, et tagada andmete õigsus.

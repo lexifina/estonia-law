@@ -12,6 +12,6 @@
 
 (6) Välismaalane esitab Eesti elukoha andmed ühe kuu jooksul elamisloa või elamisõiguse alusel Eestisse saabumisest arvates.
 
-(7) Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi ja Šveitsi Konföderatsiooni kodanik esitab elukoha andmed hiljemalt kolm kuud pärast Eestisse sisenemise päeva.
+(7) Euroopa Liidu kodanik esitab elukoha andmed hiljemalt kolm kuud pärast Eestisse sisenemise päeva.
 
-(8) Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi ja Šveitsi Konföderatsiooni kodanik võib Eestisse elama asudes elukoha andmete esitamisel etteulatuvalt teatada Eestist lahkumise kuupäeva ja täpse elukoha aadressi välisriigis, selle puudumisel vähemalt välisriigi nimetuse.
+(8) Euroopa Liidu kodanik võib Eestisse elama asudes elukoha andmete esitamisel etteulatuvalt teatada Eestist lahkumise kuupäeva ja täpse elukoha aadressi välisriigis, selle puudumisel vähemalt välisriigi nimetuse.

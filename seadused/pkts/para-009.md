@@ -42,6 +42,8 @@
 
 (7¹) Isik ei pea märkima perekonnaseisuasutusele esitatavas avalduses käesoleva paragrahvi lõike 5 punktides 7–11 nimetatud andmeid, mis on juba rahvastikuregistrisse kantud ega ole muutunud.
 
+(7²) Perekonnaseisuasutusele esitatavas avalduses ei pea märkima käesoleva paragrahvi lõike 5 punktis 11 nimetatud andmeid alla 11-aastase lapse kohta. Need kantakse rahvastikuregistrisse automaatselt.
+
 (8) Avaldaja võib kuni kande tegemiseni oma avaldust muuta või selle tagasi võtta käesoleva paragrahvi lõikes 2 nimetatud vormis.
 
 (9) [Kehtetu]

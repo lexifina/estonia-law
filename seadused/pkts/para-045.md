@@ -2,7 +2,7 @@
 
 (1) Abielu ei lahutata varem kui ühe kuu ja hiljem kui kolme kuu möödumisel käesoleva seaduse §-s 44 nimetatud avalduse esitamisest.
 
-(2) Avalduse vastuvõtmisel määrab perekonnaseisuametnik kindlaks abielulahutuspäeva, mis tehakse teatavaks mõlemale abikaasale.
+(2) Avalduse vastuvõtmisel määrab perekonnaseisuametnik rahvastikuregistri broneerimissüsteemis kindlaks abielulahutuspäeva, mis tehakse teatavaks mõlemale abikaasale.
 
 (2¹) Kui abikaasa ei saa mõjuval põhjusel abielu lahutamise ühise avalduse esitamiseks perekonnaseisuasutusse ilmuda ja ta esitab notariaalselt tõestatud eraldi avalduse, tehakse abielu lahutamise kuupäev teatavaks avalduse isiklikult perekonnaseisuasutuses esitanud abikaasale ning abielu lahutamise kuupäev loetakse sellega mõlemale abikaasale teatavaks tehtuks.
 

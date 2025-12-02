@@ -6,7 +6,7 @@
 
 - 2) teise või järgmise abielu või kooselu korral dokument selle kohta, et eelmine abielu või kooselu on lõppenud või kehtetuks tunnistatud;
 
-- 3) kohtumäärus alaealise abielluja teovõime laiendamise kohta;
+- 3) [Kehtetu]
 
 - 4) abielu sõlmimise muu takistuse kõrvaldamist kinnitav dokument.
 

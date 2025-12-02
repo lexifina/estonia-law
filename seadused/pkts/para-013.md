@@ -16,4 +16,4 @@
 
 (8) Kui perekonnaseisuasutusel või notaril puudub tehniline võimekus rahvastikuregistris andmete muutmiseks või on andmete muutmine perekonnaseisuasutuse või notari poolt ebamõistlikult keeruline, teatab ta viivitamata muutmise vajadusest rahvastikuregistri volitatud töötlejale, kes võib kokkuleppel perekonnaseisuametniku või notariga perekonnaseisuandmeid muuta.
 
-(9) Rahvastikuregistri andmete kvaliteedi tõstmise eesmärgil võib rahvastikuregistri volitatud töötleja vastutava töötleja korraldusel muuta perekonnaseisuandmetes andmehõive käigus tekkinud või tarkvarast tingitud vead.
+(9) Rahvastikuregistri volitatud töötleja muudab Siseministeeriumi korraldusel perekonnaseisuandmeid, et tagada andmete õigsus.

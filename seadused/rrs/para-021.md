@@ -34,6 +34,12 @@
 
 - 16) kõrgeim omandatud haridustase;
 
-- 17) ütluspõhised andmed rahvuse, emakeele ja omandatud kõrgeima haridustaseme kohta.
+- 17) ütluspõhised andmed rahvuse, emakeele ja kõrgeima omandatud haridustaseme kohta.
 
 (2) Käesoleva paragrahvi lõike 1 punktis 17 nimetatud andmete esitamine on isikule kohustuslik nende rahvastikuregistrist puudumisel või kui haridustase on muutunud ja haridustaseme muudatust ei ole rahvastikuregistrisse kantud käesoleva paragrahvi lõike 1 punkti 16 alusel.
+
+(3) Alla 15-aastase isiku kontaktandmeid rahvastikuregistrisse ei kanta.
+
+(4) Alla 11-aastase lapse kõrgeim omandatud haridustase kantakse rahvastikuregistrisse automaatselt.
+
+(5) Ütluspõhiseid andmeid alla 11-aastase lapse kõrgeima omandatud haridustaseme kohta esitama ei pea.

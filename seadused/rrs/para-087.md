@@ -6,4 +6,12 @@
 
 (3) Kui isiku elukoht ei ole teada, kantakse tema elukoha aadress rahvastikuregistrisse linna ja linnaosa või valla täpsusega.
 
+(3¹) Kui isik ei kasuta enam rahvastikuregistrisse kantud aadressijärgset elukohta ja tema rahvastikuregistrijärgne viibimiskoht on käesoleva seaduse § 96 lõikes 1 nimetatud viibimiskoht, säilitab kohaliku omavalitsuse üksus tema elukoha aadressi rahvastikuregistri aktuaalsete andmete hulgas linna ja linnaosa või valla täpsusega.
+
 (4) Kui ruumi omanik ei anna nõusolekut kanda rahvastikuregistrisse elukohateates märgitud isiku elukoha aadressina temale kuuluva eluruumi aadressi, kuid kohaliku omavalitsuse üksusele teadaolevalt kasutab elukohateate esitanud isik omanikule kuuluvat ruumi oma käesoleva seaduse § 65 lõikes 1 sätestatud elukohana, kannab kohaliku omavalitsuse üksus elukohateates märgitud eluruumi aadressi isiku elukoha aadressina rahvastikuregistrisse.
+
+(5) Kui hooldusõiguslikul vanemal ei ole alaealise lapse elukoha aadressi rahvastikuregistrisse kandmiseks teise hooldusõigusliku vanema nõusolekut, kuid kohaliku omavalitsuse üksusele teadaolevalt kasutab laps elukohateates märgitud ruumi oma käesoleva seaduse § 65 lõikes 1 sätestatud elukohana, kannab kohaliku omavalitsuse üksus selle aadressi tema elukoha aadressina rahvastikuregistrisse, kui:
+
+- 1) lapse elukoha andmete rahvastikuregistrisse kandmiseks ei saada lapse teise hooldusõigusliku vanemaga mõistliku aja jooksul ühendust või
+
+- 2) teine hooldusõiguslik vanem ei anna lapse elukoha andmete rahvastikuregistrisse kandmiseks nõusolekut ja tal ei ole sellest keeldumiseks mõistlikku põhjendust.

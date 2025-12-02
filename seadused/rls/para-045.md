@@ -6,4 +6,4 @@
 
 - 1) riigiasutus, samuti avalik-õiguslikke ülesandeid täitev isik seaduse, halduslepingu või haldusakti alusel avalikke ülesandeid täites;
 
-- 2) kohaliku omavalitsuse üksus rahvastikuregistri seaduse § 87¹ lõikes 2 ja §-s 89 nimetatud rahvastikuregistrisse kantud elukoha aadressi muutmise taotluse avaldamisel.
+- 2) kohaliku omavalitsuse üksus rahvastikuregistri seaduse alusel teadaannet avaldades.
