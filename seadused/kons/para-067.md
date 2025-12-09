@@ -22,9 +22,9 @@
 
 - 10) põrmu välisriiki saatmine;
 
-- 11) tagasipöördumistunnistuse väljastamine;
+- 11) Euroopa Liidu tagasipöördumistunnistuse andmine;
 
-- 12) tagasipöördumise loa andmine;
+- 12) [Kehtetu]
 
 - 13) laeva- ja lennuloa taotlemine;
 

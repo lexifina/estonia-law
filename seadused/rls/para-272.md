@@ -38,9 +38,9 @@
 
 (18) Välisministeeriumi kaudu väljastatava isikut tõendava dokumendi Euroopa Liidu liikmesriigi välisesindusele edastamise taotluse läbivaatamise eest tasutakse riigilõivu 100 eurot.
 
-(19) Tagasipöördumistunnistuse, tagasipöördumise loa ja Euroopa Liidu tagasipöördumistunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu järgmiselt:
+(19) Euroopa Liidu tagasipöördumistunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu järgmiselt:
 
-- 1) 20 eurot, kui reisidokument on muutunud kasutamiskõlbmatuks, hävinud või kaotsi läinud;
+- 1) 20 eurot, kui reisidokument on kadunud, varastatud või hävinud või kui taotlejal ei ole seda muul põhjusel võimalik mõistliku aja jooksul saada;
 
 - 2) 100 eurot, kui reisidokument on kehtivuse kaotanud;
 
