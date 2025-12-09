@@ -1,6 +1,6 @@
 # § 12¹. Dokumendi väljastamine
 
-(1) Dokument väljastatakse Politsei- ja Piirivalveameti või Välisministeeriumi kaudu. Euroopa Liidu tagasipöördumistunnistuse väljastab Euroopa Liidu liikmesriigi, kaasa arvatud Eesti välisesindus.
+(1) Dokument väljastatakse Politsei- ja Piirivalveameti või Välisministeeriumi kaudu. Euroopa Liidu tagasipöördumistunnistuse väljastab Välisministeerium või Euroopa Liidu liikmesriigi välisesindus.
 
 (2) Dokumendi kättesaamiseks peab isik isiklikult ilmuma dokumendi väljastaja asukohta. Dokumendi väljastamisel kontrollib dokumendi väljastaja dokumendi taotleja isikusamasust. Dokumendi kättesaamise kohta annab dokumendi taotleja allkirja.
 
@@ -12,7 +12,7 @@
 
 (2⁴) Käesoleva seaduse § 2 lõike 2 punktides 1–8 sätestatud dokumenti ei või väljastada Välisministeeriumi kaudu, volitatud esindajale ega turvalise teenuse osutaja vahendusel, kui isik on kuulutatud tagaotsitavaks või talle on kriminaalmenetluses kohaldatud tõkendina elukohast lahkumise keeldu või kautsjonit.
 
-(2⁵) Käesoleva paragrahvi lõiget 2¹ ei kohaldata tagasipöördumistunnistuse, tagasipöördumise loa ja Euroopa Liidu tagasipöördumistunnistuse suhtes.
+(2⁵) Käesoleva paragrahvi lõiget 2¹ ei kohaldata Euroopa Liidu tagasipöördumistunnistuse suhtes.
 
 (3) Alla 18-aastane või piiratud teovõimega täisealine isik ei pea dokumendi kättesaamiseks isiklikult dokumendi väljastaja asukohta ilmuma. Dokumendi kasutaja õiguste ja huvide kaitseks võib dokumendi väljastaja nõuda selle väljastamiseks alla 18-aastase või piiratud teovõimega täisealise isiku isiklikku ilmumist.
 

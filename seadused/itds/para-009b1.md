@@ -4,4 +4,4 @@
 
 (2) Kui isiku ees- või perekonnanimi ületab 30 tähemärki, kantakse see dokumenti nii, et nime lõpust jäetakse kirjutamata tähed, mis andmeväljale ei mahu.
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud juhtudel kantakse isikunimi algupärasel kujul dokumendi (välja arvatud isikutunnistus, digitaalne isikutunnistus, elamisloakaart, tagasipöördumistunnistus, tagasipöördumise luba ja Euroopa Liidu tagasipöördumistunnistus) märkustelehele.
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud juhtudel kantakse isikunimi algupärasel kujul dokumendi (välja arvatud isikutunnistus, digitaalne isikutunnistus, elamisloakaart ja Euroopa Liidu tagasipöördumistunnistus) märkustelehele.
