@@ -12,6 +12,8 @@
 
 - 2) kelle Eesti Vabariik võtab välislepingu alusel tagasi.
 
+(2¹) Euroopa Liidu tagasipöördumistunnistuse taotlejat ei daktüloskopeerita.
+
 (3) Eesti kodaniku, esindamata Euroopa Liidu kodaniku ja Eestis elamisloa alusel elava välismaalase välisriigis sündinud alla üheaastasele lapsele antakse Euroopa Liidu tagasipöördumistunnistus sünnitõendi või sünnitunnistuse alusel.
 
 (4) Eesti kodanikule, kellel ei ole kehtivat Eesti dokumenti, võib Euroopa Liidu tagasipöördumistunnistuse anda, kui dokumendi väljastamine on avalikes huvides. Sel juhul ei pea dokumendi andmiseks olema isiku taotlust.
