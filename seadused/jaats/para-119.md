@@ -22,6 +22,8 @@
 
 (9¹) Järelevalvet käesoleva seaduse § 21¹ lõike 1 nõuete täitmise üle teostatakse kemikaaliseaduse 4. peatüki 2. jaos sätestatu kohaselt.
 
+(9²) Järelevalvet Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1542 VIII peatüki, mis käsitleb patareisid ja akusid ning patarei- ja akujäätmeid, nõuete täitmise üle teostab Keskkonnaamet.
+
 (10) Järelevalvet jäätmeluba omava isiku, Keskkonnaametis registreeritud isiku ning ohtlike jäätmete tekitaja jäätmealase tegevuse üle teostatakse regulaarselt.
 
 (11) Kohaliku omavalitsuse üksus või asutus on kohustatud teostama järelevalvet oma haldusterritooriumil probleemtoodete või nendest tekkinud jäätmete tagasivõtmise ja kogumise üle.

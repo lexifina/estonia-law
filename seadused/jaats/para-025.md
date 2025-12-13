@@ -26,7 +26,7 @@
 
 (3) Käesoleva seaduse mõistes on:
 
-- 1) patarei ja aku – ühest või enamast elemendist koosnev mittetaaslaetav (patarei) või taaslaetav (aku) vooluallikas, mis muudab keemilise energia vahetult elektrienergiaks;
+- 1) patarei ja aku – Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1542, mis käsitleb patareisid ja akusid ning patarei- ja akujäätmeid, millega muudetakse direktiivi 2008/98/EÜ ja määrust (EL) 2019/1020 ning tunnistatakse kehtetuks direktiiv 2006/66/EÜ (ELT L 191, 28.07.2023, lk 1–117), artikli 3 lõikes 1 määratletud patarei või aku;
 
 - 2) [Kehtetu]
 

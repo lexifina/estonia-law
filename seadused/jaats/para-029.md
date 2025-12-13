@@ -24,7 +24,7 @@
 
 - 7) romusõidukitele;
 
-- 8) kasutatud patareidele ja akudele;
+- 8) [Kehtetu]
 
 - 9) ehitus- ja lammutusjäätmetele;
 
