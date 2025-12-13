@@ -1,6 +1,6 @@
-# § 45. Piiranguga lõhkeaine lähteaine kättesaadavaks tegemise, sissetoomise, omamise ja kasutamise nõuete rikkumine
+# § 45. Piiranguga lõhkeaine lähteaine kättesaadavaks tegemise, soetamise, sissetoomise, omamise ja kasutamise nõuete rikkumine
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1148 kohase piiranguga lõhkeaine lähteaine kättesaadavaks tegemise, sissetoomise, omamise või kasutamise nõuete rikkumise eest –
+(1) Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1148 kohase piiranguga lõhkeaine lähteaine kättesaadavaks tegemise, soetamise, sissetoomise, omamise või kasutamise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

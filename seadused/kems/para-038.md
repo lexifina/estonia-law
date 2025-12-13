@@ -54,4 +54,6 @@
 
 - 3) kemikaali ja seda sisaldava toote ühenduse turule sisenemisel kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1020 turujärelevalve ja toodete vastavuse kohta ning millega muudetakse direktiivi 2004/42/EÜ ja määruseid (EÜ) nr 765/2008 ja (EL) nr 305/2011 (ELT L 169, 25.06.2019, lk 1–44), VII peatüki nõuetega REACH-määruse kohase registreeringu või autoriseeringu olemasolu;
 
-- 4) REACH-määruse XVII lisa ja muude õigusaktide kohaselt turuleviimiseks keelatud või piiranguga aine, segu ja toote importi.
+- 4) REACH-määruse XVII lisa ja muude õigusaktide kohaselt turuleviimiseks keelatud või piiranguga aine, segu ja toote importi;
+
+- 5) Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1148 kohaselt piiranguga lõhkeaine lähteaine kolmandast riigist sissetoomise nõuete täitmist.
