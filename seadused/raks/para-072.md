@@ -28,4 +28,4 @@
 
 (4) [Kehtetu]
 
-(5) Valdkonna eest vastutav minister kinnitab määrusega visiiditasu ja voodipäevatasu piirmäära hiljemalt jooksva aasta 20. veebruariks.
+(5) [Kehtetu]
