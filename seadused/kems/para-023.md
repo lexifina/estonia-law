@@ -18,7 +18,7 @@
 
 - 3) riskianalüüsi ja ohutusaruande puhul Tarbijakaitse ja Tehnilise Järelevalve Amet koostöös Päästeametiga.
 
-(3) Kohustusliku dokumendi koostamisel ja uuendamisel tuleb see esitada kooskõlastamiseks mõistliku aja jooksul enne tegevuse alustamist või muudatuste tegemist, kuid kindlasti enne käesoleva paragrahvi lõike 1 punktis 1 sätestatud tähtaega. Eelistada tuleb dokumendi elektroonilist esitamist.
+(3) Kohustusliku dokumendi koostamisel ja uuendamisel tuleb see esitada kooskõlastamiseks mõistliku aja jooksul enne tegevuse alustamist või muudatuste tegemist, kuid kindlasti enne käesoleva paragrahvi lõike 1 punktis 1 sätestatud tähtaega. Dokument esitatakse seadme ohutuse seaduse § 12 lõikes 1 nimetatud infosüsteemi kaudu.
 
 (4) Tarbijakaitse ja Tehnilise Järelevalve Amet ja Päästeamet lähtuvad dokumendi kooskõlastamisel käesoleva seaduse § 27 lõikes 5 sätestatud tähtaegadest. Tarbijakaitse ja Tehnilise Järelevalve Amet kooskõlastab teabelehe 14 tööpäeva jooksul nimetatud dokumendi saamisest arvates. Kui dokumenti ei ole eelnimetatud tähtaja, sealhulgas pikendatud tähtaja jooksul kooskõlastatud, ei loeta seda vaikimisi kooskõlastatuks.
 
