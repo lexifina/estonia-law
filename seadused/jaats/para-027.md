@@ -4,7 +4,7 @@
 
 - 1) [Kehtetu]
 
-- 2) elavhõbedat või kaadmiumi sisaldavad patareid ja akud;
+- 2) [Kehtetu]
 
 - 3) kuuevalentse kroomi ühendeid, pliid ja selle ühendeid, elavhõbedat ja selle ühendeid või kaadmiumi ja selle ühendeid sisaldavad mootorsõidukid ja nende osad;
 

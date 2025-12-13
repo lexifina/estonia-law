@@ -6,7 +6,7 @@
 
 (1²) [Kehtetu]
 
-(1³) Patarei ja aku tootja on kohustatud tagasi võtma sama liiki patarei ja aku sõltumata sellest, millal patarei või aku on turule lastud, millist kaubamärki patarei või aku kannab ning kas kasutaja kavatseb osta uue patarei või aku.
+(1³) [Kehtetu]
 
 (1⁴) Rehvi tootja on kohustatud tagasi võtma sama liiki rehvi sõltumata sellest, millal rehv on turule lastud, millist kaubamärki rehv kannab ning kas kasutaja kavatseb osta uue rehvi.
 
@@ -19,6 +19,8 @@
 (2) [Kehtetu]
 
 (3) Probleemtoodetest tekkinud jäätmete kogumise, tootjale tagastamise ning taaskasutamise või kõrvaldamise nõuded ja korra ning sihtarvud ja sihtarvude saavutamise tähtajad kehtestab Vabariigi Valitsus määrusega.
+
+(3¹) Patareidest ja akudest tekkinud jäätmete kogumise, tootjale tagastamise ning taaskasutamise või kõrvaldamise nõuded ja kord ning patarei- ja akujäätmete kogumise ja taaskasutamise sihtarvud on sätestatud Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1542 VIII peatükis.
 
 (4) Käesoleva paragrahvi lõikes 1¹ nimetatud isik kannab jäätmetekitajalt vastuvõetud probleemtoodetest tekkinud jäätmete käitlemise kulud.
 
@@ -38,21 +40,17 @@
 
 (9) Käesoleva seadusega sätestatud kohustused kirjaliku lepinguga tootjate ühendusele üle andnud tootja, kes on täitnud oma kohustused tootjate ühenduse ees, ei ole vastutav probleemtoodetest tekkinud jäätmete kogumise ja taaskasutamise sihtarvude täitmise ning probleemtooteregistrile andmete edastamise eest. Sellisel juhul vastutab tootjate ühendus tootja vastavate kohustuste täitmise eest.
 
-(10) Käesoleva seaduse § 25¹ lõigete 1 ja 2 ning käesoleva paragrahvi lõigete 1¹, 1³–1⁵, 1⁷, 3–5 ja 8 ning §-de 26¹ ja 27 sätteid ei kohaldata nendele patareidele ja akudele, mida kasutatakse:
+(10) [Kehtetu]
 
-- 1) seadmetes, mis on seotud riigi esmatähtsate julgeolekuhuvide kaitsmisega, relvades, laskemoonas ja sõjavarustuses, välja arvatud patareid ja akud, mis ei ole spetsiaalselt määratud sõjaliseks otstarbeks;
-
-- 2) seadmetes, mis on määratud kosmosesse saatmiseks.
-
-(11) Käesoleva seaduse § 25¹ lõigete 1 ja 2 ning käesoleva paragrahvi lõigete 1¹, 1³–1⁵, 1⁷, 3–5 ja 8 ning §-de 26¹ ja 26² sätteid ei kohaldata:
+(11) Käesoleva seaduse § 25¹ lõigete 1 ja 2 ning käesoleva paragrahvi lõigete 1¹, 1⁴, 1⁵, 1⁷, 3–5 ja 8 ning §-de 26¹ ja 26² sätteid ei kohaldata:
 
 - 1) elektri- ja elektroonikaseadmetele, mis on seotud riigi esmatähtsate julgeolekuhuvide kaitsmisega, sealhulgas sõjaliseks eriotstarbeks mõeldud relvadele, laskemoonale ja sõjavarustusele;
 
-- 2) elektri- ja elektroonikaseadmetele, mis on projekteeritud ja paigaldatud muud tüüpi seadme eriomase osana, millele ei kohaldata käesoleva paragrahvi lõigete 1¹, 1³–1⁵, 1⁷, 3–5 ja 8 ning käesoleva seaduse §-de 25¹, 26¹ ja 26² sätteid, või mis ei ole § 25 lõike 3 punkti 4 kohased elektri- ja elektroonikaseadmed ja mis toimivad üksnes kõnealuse muud tüüpi seadme osana;
+- 2) elektri- ja elektroonikaseadmetele, mis on projekteeritud ja paigaldatud muud tüüpi seadme eriomase osana, millele ei kohaldata käesoleva paragrahvi lõigete 1¹, 1⁴, 1⁵, 1⁷, 3–5 ja 8 ning käesoleva seaduse §-de 25¹, 26¹ ja 26² sätteid, või mis ei ole § 25 lõike 3 punkti 4 kohased elektri- ja elektroonikaseadmed ja mis toimivad üksnes kõnealuse muud tüüpi seadme osana;
 
 - 3) hõõglampidele.
 
-(12) Lisaks käesoleva paragrahvi lõikes 11 sätestatule ei kohaldata käesoleva paragrahvi lõigete 1¹, 1³–1⁵, 1⁷, 3–5 ja 8 ning käesoleva seaduse §-de 25¹, 26¹ ja 26² sätteid:
+(12) Lisaks käesoleva paragrahvi lõikes 11 sätestatule ei kohaldata käesoleva paragrahvi lõigete 1¹, 1⁴, 1⁵, 1⁷, 3–5 ja 8 ning käesoleva seaduse §-de 25¹, 26¹ ja 26² sätteid:
 
 - 1) kosmosesse saatmiseks mõeldud elektri- ja elektroonikaseadmetele;
 

@@ -8,21 +8,23 @@
 
 (4) Probleemtoote kasutajale kättesaadavaks tehtava teabe loetelu ning teabe esitamise viisid ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
+(4¹) Patarei ja aku kasutajale kättesaadavaks tehtava teabe loetelu on esitatud Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1542 III peatükis.
+
 (5) Teavitamise kulud tasub tootja või tootjate ühendus. Tootjad ja tootjate ühendused võivad korraldada ühiseid teabekampaaniaid, sel juhul kantakse kulud proportsionaalselt oma turuosaga.
 
 (6) Tootja, kes täidab kohustusi individuaalselt, ja tootjate ühendus on kohustatud säilitama dokumente eelmisel kalendriaastal korraldatud teabekampaaniate, sealhulgas üleriigilise teabekampaania, ja nende kulutuste kohta.
 
-(7) Mootorsõiduki osa, patarei ja aku või kodumajapidamiste elektri- ja elektroonikaseadme tootja ning tootjate ühendus on kohustatud koostöös turustajaga lisaks käesoleva paragrahvi lõikes 2 nimetatud teabele tegema teatavaks ka teabe võimaluse kohta tagastada elektroonikaromu, patarei- ja akujäätmed või kasutatud mootorsõiduki osad müügikohta.
+(7) Mootorsõiduki osa või kodumajapidamiste elektri- ja elektroonikaseadme tootja ning tootjate ühendus on kohustatud koostöös turustajaga lisaks käesoleva paragrahvi lõikes 2 nimetatud teabele tegema teatavaks ka teabe võimaluse kohta tagastada elektroonikaromu või kasutatud mootorsõiduki osad müügikohta.
 
-(8) Patarei ja aku tootja ning tootjate ühendus ei pea käesoleva paragrahvi lõigetes 2 ja 7 nimetatud teavet müügikohas üles panema juhul, kui patarei- ja akujäätmete mahuti on kõigile müügikoha külastajatele nähtavas kohas ning kogumismahutil on asjakohane tähistus.
+(8) [Kehtetu]
 
 (9) Käesoleva paragrahvi lõikes 3 nimetatud teabekampaaniat ei ole kohustatud korraldama:
 
 - 1) elektri- ja elektroonikaseadmete tootja, kes laseb turule üksnes muid seadmeid kui kodumajapidamiste elektri- ja elektroonikaseadmed;
 
-- 2) patarei ja aku tootja, kes laseb turule patareisid või akusid üksnes tööstuslikuks või professionaalseks kasutamiseks või akusid, mida kasutatakse mis tahes tüüpi elektrisõidukites;
+- 2) [Kehtetu]
 
-- 3) patarei ja aku tootja, kes laseb turule patareisid ja akusid üksnes koos mootorsõidukite või maastikusõidukitega, millele ei kohaldata käesoleva seaduse § 25¹ lõikes 1 sätestatud kohustust;
+- 3) [Kehtetu]
 
 - 4) rehvi tootja, kes laseb turule täisrehve või kaevanduskallurite rehve;
 

@@ -20,7 +20,7 @@
 
 - 4) müüb elektri- ja elektroonikaseadmeid sidevahendi abil otse Eesti kodumajapidamistele või muudele kasutajatele, kuid tema tegevuskoht on teises Euroopa Liidu liikmesriigis või väljaspool Euroopa Liitu.
 
-(1⁴) Patarei ja aku tootja käesoleva seaduse tähenduses on isik, kes sõltumata müügiviisist, müük sidevahendi abil kaasa arvatud, laseb majandus- või kutsetegevuse korras Eesti turule patareisid ja akusid, sealhulgas elektri- ja elektroonikaseadmetesse või mootorsõidukitesse paigaldatud patareisid või akusid.
+(1⁴) [Kehtetu]
 
 (1⁵) Rehvi tootja käesoleva seaduse tähenduses on:
 
@@ -113,3 +113,5 @@
 (5) Turustaja käesoleva seaduse tähenduses on tarneahelas osalev füüsiline või juriidiline isik, kes teeb probleemtoote turul kättesaadavaks.
 
 (6) Volitatud esindaja käesoleva seaduse tähenduses on isik, kes täidab liikmesriigi territooriumil tootja laiendatud tootjavastutuse süsteemidega seotud kohustusi, kui tootjal puudub liikmesriigis asukoht. Volitused kehtivad üksnes siis, kui volitatud esindaja on need kirjalikult heaks kiitnud ja need kehtivad vähemalt kõigi sama liiki probleemtoodete puhul. Volitatud esindaja täidab tootjalt saadud volituses kindlaksmääratud ülesandeid.
+
+(7) Euroopa Parlamendi ja nõukogu määruse (EL) 2022/2065, mis käsitleb digiteenuste ühtset turgu ja millega muudetakse direktiivi 2000/31/EÜ (digiteenuste määrus) (ELT L 277, 27.10.2022, lk 1–102), artikli 3 punktis i määratletud digiplatvormil, kes võimaldab tarbijatel sõlmida kauplejatega kauglepinguid, on õigus registreerida end tootjana ja täita oma kauplejate eest laiendatud tootjavastutuse kohustusi. Digiplatvorm peab registreerimisel esitama kauplejate nimed, kelle nimel laiendatud tootjavastutuse kohustusi täidetakse.
