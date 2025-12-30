@@ -4,14 +4,24 @@
 
 (1¹) Relva ja laskemoona väljastav isik peab vastama käesoleva seaduse §-s 38 nimetatud vastutavale isikule kehtestatud nõuetele ja tingimustele.
 
-(2) Relva ja laskemoona väljastamine fikseeritakse nööritud ja Politsei- ja Piirivalveameti pitseriga kinnitatud relvade ja laskemoona arvestusraamatus (edaspidi relvaraamat) allkirja vastu.
+(2) [Kehtetu]
 
-(3) Relvaraamatusse kantakse relva väljastamise ja tagastamise kuupäev ning kellaaeg, relva liik, mark, kaliiber ja markeering, padrunite arv, relva saanud ja relva väljastanud töötaja ees- ja perekonnanimi ning ametikoht.
+(3) Relva ja laskemoona väljastamise üle peetakse arvestust teenistus- ja tsiviilrelvade registris nii, et oleks võimalik igal ajal kontrollida, kellele ja millal relv või laskemoon väljastati. Arvestuse pidamiseks kantakse registrisse vähemalt järgmised andmed:
 
-(4) Pärast töö- või teenistusülesande täitmist peab töötaja relva ja laskemoona tagastama. Relva ja laskemoona vastuvõtnud isik teeb relvaraamatusse märke relva ja laskemoona vastuvõtmise kohta ning kinnitab seda oma allkirjaga.
+- 1) relva väljastamise ja tagastamise kuupäev ning kellaaeg;
 
-(5) Juhul kui töötajal on kaasas isiklik tulirelv, tuleb see juriidilise isiku relva kandmise ajaks anda hoiule juriidilise isiku relvahoidlasse või -kappi. Isikliku tulirelva hoiulevõtmine ja tagastamine peab olema kantud relvaraamatusse.
+- 2) relva liik, mark, mudel, kaliiber ja markeering;
 
-(6) Relvaraamatut säilitatakse viis aastat viimase sissekande tegemise kuupäevast arvates.
+- 3) padrunite arv;
 
-(7) Relvaraamatu vormi kehtestab valdkonna eest vastutav minister määrusega.
+- 4) relva saanud töötaja ees- ja perekonnanimi ning ametikoht;
+
+- 5) relva väljastanud töötaja ees- ja perekonnanimi ning ametikoht.
+
+(4) Pärast töö- või teenistusülesande täitmist peab töötaja relva ja laskemoona tagastama. Relva ja laskemoona vastuvõtnud isik teeb selle kohta märke teenistus- ja tsiviilrelvade registrisse.
+
+(5) Juhul kui töötajal on kaasas isiklik tulirelv, tuleb see juriidilise isiku relva kandmise ajaks anda hoiule juriidilise isiku relvahoidlasse või -kappi. Isikliku tulirelva hoiulevõtmise ja tagastamise kohta tehakse märge teenistus- ja tsiviilrelvade registrisse.
+
+(6) Käesoleva paragrahvi lõikes 3 nimetatud andmeid säilitatakse viis aastat kande tegemisest arvates.
+
+(7) [Kehtetu]
