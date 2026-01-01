@@ -12,4 +12,4 @@
 
 (6) [Kehtetu]
 
-(7) Leping lõpeb käesoleva seaduse alusel sundkindlustuse kindlustuskaitse tekkimisel või lepingu alusel võrdsustatud isiku või käesoleva seaduse § 22 lõikes 2 nimetatud juhul tema ülalpeetava elama asumisel välisriiki.
+(7) Leping lõpeb käesoleva seaduse alusel sundkindlustuse kindlustuskaitse tekkimisel või lepingu alusel kindlustatud isikuga võrdsustatud isiku elama asumisel välisriiki.
