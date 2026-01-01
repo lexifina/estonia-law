@@ -42,4 +42,10 @@
 
 (10) [Kehtetu]
 
-(11) Isiku omaosalus võib olla väiksem kui käesoleva paragrahvi lõikes 9 sätestatud summa naha kaitse ja puhastamise vahendite, uriini absorbeerivate abivahendite, söögipõllede ja punktkirjavarustuse puhul ning abivahendi üürimisel.
+(11) Isiku omaosalus võib olla väiksem kui käesoleva paragrahvi lõikes 9 sätestatud summa järgmiste abivahendite puhul:
+
+- 1) kuupõhise limiidi alusel võimaldatavad enesehoolde- ja kaitseabivahendid;
+
+- 2) abivahendid, mida võimaldatakse koguseliselt piirhinna ulatuses kalendriaasta jooksul;
+
+- 3) üüritavad abivahendid.

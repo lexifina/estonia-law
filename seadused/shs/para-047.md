@@ -20,7 +20,7 @@
 
 - 2) on seotud teenuse osutamiseks kasutatava hoone turvalisuse või sellele ligipääsetavuse tagamisega;
 
-- 3) on vajalik hooldusteenusel viibivale isikule hügieenitoimingute tegemise tagamiseks, välja arvatud ühekordseks kasutamiseks mõeldud abivahend;
+- 3) on vajalik hooldusteenust saavale isikule hügieenitoimingute tegemise tagamiseks, välja arvatud ühekordseks individuaalseks kasutamiseks mõeldud abivahend;
 
 - 4) on ette nähtud rahvatervishoiu seaduse § 21 alusel ohutu ja tervist toetava teenuse osutamiseks, ning abivahend, mis asendab teenuse osutamiseks ettenähtud toodet või vahendit ja vastab paremini hooldusteenust saava isiku vajadustele;
 

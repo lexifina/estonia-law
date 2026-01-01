@@ -1,6 +1,10 @@
 # § 139³. Pensionäritoetuse suurus, määramine ja maksmine
 
-(1) Pensionäritoetuse maksmise määra ja pensionäritoetuse suuruse kehtestab Riigikogu igaks eelarveaastaks riigieelarvega. Toetuse määra arvestamisel võetakse aluseks täisarvuni ümardatud keskmise vanaduspensioni 1,2-kordne suurus, mille Statistikaamet on avaldanud eelarveaastale eelnenud aasta teise kvartali kohta.
+(1) Pensionäritoetuse suuruse kehtestab Riigikogu igaks eelarveaastaks riigieelarvega.
+
+(1¹) Pensionäritoetuse maksmise määr on pensioni määr, millest väiksema pensioni netosumma korral makstakse pensionäritoetust. Pensionäritoetuse maksmise määra arvutamisel võetakse aluseks täisarvuni ümardatud keskmise vanaduspensioni 1,2-kordne suurus, mille Statistikaamet on avaldanud eelarveaastale eelnenud aasta teise kvartali kohta.
+
+(1²) Pensionäritoetuse maksmise määra kehtestab valdkonna eest vastutav minister määrusega hiljemalt eelarveaasta 31. märtsil.
 
 (2) Pensionäritoetus määratakse Sotsiaalkindlustusameti toiminguga.
 
