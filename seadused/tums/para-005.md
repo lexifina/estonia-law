@@ -2,9 +2,9 @@
 
 (1) Residendist füüsiliste isikute makstud tulumaks, arvestamata 4. peatükis sätestatud mahaarvamisi, laekub maksumaksja elukohajärgse kohaliku omavalitsuse üksuse eelarvesse järgmiselt:
 
-- 1) 5,5% residendist füüsilise isiku riiklikust pensionist;
+- 1) 8,5% residendist füüsilise isiku riiklikust pensionist;
 
-- 2) 11,29% residendist füüsilise isiku muust maksustatavast tulust, välja arvatud kohustuslik ja täiendav kogumispension ja vara võõrandamisest saadud kasu.
+- 2) 10,64% residendist füüsilise isiku muust maksustatavast tulust, välja arvatud kohustuslik ja täiendav kogumispension ja vara võõrandamisest saadud kasu.
 
 (1¹) [Kehtetu]
 
