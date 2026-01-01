@@ -8,4 +8,4 @@
 
 (4) Riiklikku järelevalvet §-s 12¹ sätestatud nõuete täitmise üle teostab Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
-(5) Riiklikku järelevalvet käesoleva seaduse § 13 lõike 4 nõuete täitmise üle teostab Riigi Infosüsteemi Amet küberturvalisuse seaduses sätestatud pädevuse piires.
+(5) [Kehtetu]
