@@ -6,9 +6,9 @@
 
 - 2) lähetatud töötaja tööandjat esindava kontaktisiku nimi ja sidevahendite andmed;
 
-- 3) lähetatud töötajate arv, nende nimed, isikukoodid või sünnikuupäevad ja isikut tõendavate dokumentide numbrid;
+- 3) lähetatud töötajate nimed, isikukoodid või sünnikuupäevad ja isikut tõendavate dokumentide numbrid;
 
-- 4) lähetuse eeldatav kestvus ning kavandatav algus- ja lõppkuupäev;
+- 4) lähetuse kavandatav algus- ja lõppkuupäev;
 
 - 5) käesoleva seaduse § 2 lõike 1 punktis 1 nimetatud tellija ja punktides 2 ja 3 nimetatud isiku, kelle juures lähetatud töötaja Eestis töötab, nimi, isiku- või registrikood, tegevusala, elu- või asukoha ja sidevahendite andmed;
 
@@ -59,3 +59,7 @@
 (5) Lähetatud töötaja tööandja esitab dokumendid Tööinspektsioonile viivitamata. Käesoleva paragrahvi lõikes 4 nimetatud dokumente on Tööinspektsioonil õigus nõuda ka kolm aastat pärast töötaja lähetusperioodi lõppemist.
 
 (6) Tööinspektsioon avaldab käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud andmed Maksu- ja Tolliametile maksuseadustega pandud ülesannete täitmise tagamiseks.
+
+(7) Lähetatud töötaja tööandja ei esita Tööinspektsioonile käesoleva paragrahvi lõikes 1 nimetatud andmeid, kui ta on need esitanud Politsei- ja Piirivalveametile välismaalaste seaduse alusel.
+
+(8) Tööinspektsioonil on õigus saada Politsei- ja Piirivalveametilt lähetatud töötaja kohta käesoleva paragrahvi lõikes 1 nimetatud andmeid.
