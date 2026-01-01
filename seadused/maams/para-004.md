@@ -20,7 +20,7 @@
 
 - 8) välislepingus sätestatud juhtudel rahvusvahelise sõjalise peakorteri kasutuses olevalt maalt;
 
-- 9) riigi omandis olevalt ühiskondlike ehitiste maa sihtotstarbega maalt;
+- 9) riigi omandis olevalt ühiskondlike ehitiste maa sihtotstarbega maalt, kui seda maad kasutab riigiasutus, kohaliku omavalitsuse asutus või juriidiline isik käesoleva lõike punktis 2, 3, 5 või 8 nimetatud otstarbel;
 
 - 10) üldkasutatava maa sihtotstarbega maalt;
 
