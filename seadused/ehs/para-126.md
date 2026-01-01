@@ -1,6 +1,18 @@
 # § 126. Puurkaevu ja -augu ehitusloa menetlus
 
-(1) Pädev asutus kooskõlastab puurkaevu või -augu ehitusloa taotluse Keskkonnaametiga. Keskkonnaamet kooskõlastab taotluse või keeldub taotluse kooskõlastamisest kümne tööpäeva jooksul taotluse saamisest arvates.
+(1) Pädev asutus kooskõlastab puurkaevu või -augu ehitusloa taotluse Keskkonnaametiga, kui:
+
+- 1) rajatakse või ehitatakse ümber puurkaev, millest kavatsetakse võtta põhjavett rohkem kui 10 kuupmeetrit ööpäevas või rohkem kui 150 kuupmeetrit kuus või rohkem kui 50 inimese jaoks;
+
+- 2) rajatakse või ehitatakse ümber avatud maasoojussüsteemi puurkaev;
+
+- 3) rajatakse maasoojussüsteemi puurkaev või -auk, mis on sügavam kui 100 meetrit, või maasoojussüsteem, mille projektvõimsus on alates 25 kilovatist;
+
+- 4) rajatakse puurkaev kambriumi-vendi või ordoviitsiumi-kambriumi veekompleksi või kehtestatud põhjaveevaruga alale või põhjaveemaardlasse või ehitatakse ümber puurkaev, mis asub nimetatud aladel;
+
+- 5) rajatakse puurkaev looduskaitseseaduse alusel kaitse alla võetud loodusobjektile või ehitatakse ümber puurkaev, mis asub nimetatud objektil.
+
+(1¹) Keskkonnaamet kooskõlastab puurkaevu või -augu ehitusloa taotluse või keeldub taotluse kooskõlastamisest kümne päeva jooksul taotluse saamisest arvates.
 
 (2) Kooskõlastamisel lisatakse ehitusloa eelnõule lisaks käesoleva seadustiku üldosas sätestatule:
 
@@ -30,13 +42,21 @@
 
 (4) Puurkaevu või -augu ehitusloa taotluse kooskõlastamiseks on Keskkonnaametil õigus nõuda taotlejalt veeuuringute või hüdrogeoloogiliste uuringute tegemist.
 
+(4¹) Lisaks käesoleva seadustiku §-s 44 sätestatud alustele keeldub pädev asutus puurkaevu või -augu ehitusloa andmisest, kui:
+
+- 1) puurkaevu ehitusprojektikohase lahenduse järgi ületatakse piirkonnas vaba põhjaveevaru kogust;
+
+- 2) puurkaevu ehitusprojektikohase lahenduse järgi ei ole põhjaveekihi valik lähtuvalt vee kasutamise otstarbest põhjendatud;
+
+- 3) puurkaevu või -augu ehitusprojektikohane sügavus, konstruktsioon või puurimismeetod ei taga põhjavee kaitse nõuete täitmist.
+
 (5) Kui ühisveevärgi puurkaevu või puurkaevude ehitusprojektikohane tootlikkus kokku on üle 500 kuupmeetri ööpäevas, on ehitusloa taotluse kooskõlastamisel Keskkonnaametil õigus nõuda taotlejalt põhjaveeseire puuraukude rajamist ühisveevärgi puurkaevuga või puurkaevudega avatava põhjaveekihi vee seisundi jälgimiseks põhjaveehaarde mõjupiirkonnas.
 
 (6) Valdkonna eest vastutav minister kehtestab määrusega:
 
 - 1) salvkaevu konstruktsiooni, rajamise, kasutusele võtmise, ümberehitamise ja lammutamise nõuded;
 
-- 2) nõuded puurkaevu ja -augu ehitusprojekti ja konstruktsiooni ning lammutamise ja ümberehitamise ehitusprojekti kohta;
+- 2) puurkaevu ja -augu rajamise, ümberehitamise ja lammutamise nõuded ning nõuded ehitusprojektile, konstruktsioonile ja puurimismeetodile;
 
 - 3) puurkaevu ja -augu projekteerimise, rajamise, kasutusele võtmise, ümberehitamise, lammutamise ja konserveerimise korra;
 
