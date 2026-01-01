@@ -16,4 +16,6 @@
 
 (4¹) Käesoleva seaduse §-des 261⁶–261⁹ sätestatud väärtegude kohtuväline menetleja on Maksu- ja Tolliamet.
 
+(4²) Käesoleva seaduse §-s 261¹¹ sätestatud väärteo kohtuvälised menetlejad on Keskkonnaamet, Politsei- ja Piirivalveamet ning Transpordiamet.
+
 (5) Kohtuväline menetleja või kohus konfiskeerib käesoleva seaduse §-des 215 ja 228 sätestatud väärteo toimepanemise vahetuks objektiks olnud eseme.
