@@ -4,7 +4,7 @@
 
 (2) Riikliku pensionikindlustuse vahenditesse ülekantava sotsiaalmaksu osa määr on 20 protsenti ja riikliku ravikindlustuse vahenditesse ülekantava sotsiaalmaksu osa määr on 13 protsenti.
 
-(3) Kui käesolevas seaduses nimetatud kindlustatav on kogumispensionide seaduse kohaselt kohustatud tasuma kohustusliku kogumispensioni makset, kantakse käesoleva seaduse § 2 lõike 1 punktides 1–4, 6, 8 ja 9 ning § 6 lõike 1 punktis 2 nimetatud tasudelt arvestatud sotsiaalmaks üle käesoleva paragrahvi lõike 4 kohaselt.
+(3) Kui käesolevas seaduses nimetatud kindlustatav on kogumispensionide seaduse kohaselt kohustatud tasuma kohustusliku kogumispensioni makset, kantakse käesoleva seaduse § 2 lõike 1 punktides 1–4, 6, 8 ja 9 ning § 6 lõike 1 punktides 2 ja 5 nimetatud tasudelt arvestatud sotsiaalmaks üle käesoleva paragrahvi lõike 4 kohaselt. Käesoleva seaduse § 6 lõike 1 punktis 5 sätestatu puhul kantakse sotsiaalmaks käesoleva paragrahvi lõike 4 kohaselt üle üksnes sotsiaalmaksu osalt, mis vastab § 6 lõike 1 punktis 5 nimetatud töötajale makstud töötasult arvutatud sotsiaalmaksu summale.
 
 (3¹) Kui füüsilisest isikust ettevõtja on kogumispensionide seaduse kohaselt kohustatud tasuma kohustusliku kogumispensioni makset, toimub käesoleva seaduse § 2 lõike 1 punktis 5 nimetatud tulult arvestatud sotsiaalmaksu ülekandmine vastavalt käesoleva paragrahvi lõikele 4¹.
 
