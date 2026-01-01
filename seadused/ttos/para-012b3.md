@@ -8,4 +8,6 @@
 
 (4) Kui töötajale maksab töövõimetushüvitist Tervisekassa, siis arvutab tööandja maksimaalse vabatahtliku töövõimetushüvitise suuruse, lahutades töötaja keskmisest töötasust ravikindlustuse seaduses sätestatud töövõimetushüvitise protsendile vastava keskmise töötasu summa ja käesoleva seaduse § 12² alusel makstava summa.
 
+(4¹) Ravikindlustuse seaduse § 54 lõikes 1¹ sätestatud ajutise töövõimetuse hüvitise ülempiiri rakendamise korral võib tööandja keskmise töötasu ja ajutise töövõimetuse hüvitise ülempiiri vahe töötajale hüvitada.
+
 (5) Tööandja maksab vabatahtliku töövõimetushüvitise välja käesoleva seaduse § 12² lõikes 5 sätestatud ajal.
