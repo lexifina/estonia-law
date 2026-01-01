@@ -8,7 +8,7 @@
 
 (3) Maa ostueesõigusega erastamise menetluseks vajalikud toimingud tehakse seaduses ja Vabariigi Valitsuse määruses sätestatud tähtaja jooksul.
 
-(3¹) Ehitise omaniku surma korral esitab valla- või linnavalitsus vajaduse korral notarile avalduse pärimismenetluse algatamiseks. Kui kuue kuu jooksul ehitise omaniku surmast arvates ei ole pärija selgunud ja puudub muu pärandvara valitsema õigustatud isik, esitab valla- või linnavalitsus kohtule avalduse pärandvara hoiumeetmete rakendamiseks. Valla- või linnavalitsus võib avalduse esitada ka enne kuue kuu möödumist, kui selleks on mõjuvad põhjused. Nimetatud avalduste esitamisega seotud kulud hüvitatakse kuludokumentide alusel omandireformi reservfondist, välja arvatud juhul, kui kohalik omavalitsus on ise pärija.
+(3¹) Ehitise omaniku surma korral esitab valla- või linnavalitsus vajaduse korral notarile avalduse pärimismenetluse algatamiseks. Kui kuue kuu jooksul ehitise omaniku surmast arvates ei ole pärija selgunud ja puudub muu pärandvara valitsema õigustatud isik, esitab valla- või linnavalitsus kohtule avalduse pärandvara hoiumeetmete rakendamiseks. Valla- või linnavalitsus võib avalduse esitada ka enne kuue kuu möödumist, kui selleks on mõjuvad põhjused. Nimetatud avalduste esitamisega seotud kulud hüvitatakse kuludokumentide alusel riigieelarvest, välja arvatud juhul, kui kohalik omavalitsus on ise pärija.
 
 (4) Erastamise korraldaja, kuulanud ära kohaliku omavalitsuse seisukoha, otsustab piiratud enampakkumisele kutsutavate isikute ringi.
 

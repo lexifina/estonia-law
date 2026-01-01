@@ -16,7 +16,7 @@
 
 (4) Ehitise omanikul on õigus sõlmida müügi- ja asjaõigusleping kolme kuu jooksul maa erastamise otsuse jõustumisest arvates. Kui ehitise omanik nimetatud tähtaja jooksul maa müügi- ja asjaõiguslepingut ei sõlmi, kaotab ta maa erastamise õiguse ja Maa- ja Ruumiamet jätkab hoonestusõiguse seadmise menetlust.
 
-(5) Käesoleva paragrahvi 2. lõike alusel ehitise teenindamiseks vajaliku maa erastamisega seotud kulud ja lepingute sõlmimisega kaasnevad notaritasud kannab erastaja. Hoonestusõiguse seadmisega kaasnevad kulud kantakse omandireformi reservfondist.
+(5) Käesoleva paragrahvi 2. lõike alusel ehitise teenindamiseks vajaliku maa erastamisega seotud kulud ja lepingute sõlmimisega kaasnevad notaritasud kannab erastaja. Hoonestusõiguse seadmisega kaasnevad kulud kantakse riigieelarvest.
 
 (6) Käesoleva paragrahvi 5. lõikes nimetatud kulude koosseisu, piirmäärad ja tasumise korra kehtestab Vabariigi Valitsus määrusega.
 

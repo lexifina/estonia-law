@@ -20,4 +20,4 @@
 
 (4) [Kehtetu]
 
-(5) Alates 2001. aasta 1. juulist toimub Erastamisagentuuri ülalpidamiskulude ja tema lõpetamisega seotud kulude katmine Vabariigi Valitsuse eelarvevälisest omandireformi reservfondist erastamisest laekuva raha kasutamise seaduse §-s 7 sätestatu alusel.
+(5) [Kehtetu]
