@@ -10,7 +10,9 @@
 
 - 4) toetada kunsti- ja sporditegelaste mälestuse jäädvustamist;
 
-- 5) toetada riiklikult tähtsate kultuuriehitiste rajamist ja renoveerimist.
+- 4¹) toetada kultuuri- ja spordivaldkonna projekte, mille elluviimisesse on kaasatud eraraha;
+
+- 5) toetada riiklikult tähtsate kultuuri- ja spordiehitiste rajamist ja renoveerimist.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud ülesannete täitmiseks maksab Kultuurkapital preemiaid ja stipendiume, mida käsitatakse riigipreemiate ja riigieelarvest makstavate stipendiumidena.
 
@@ -20,4 +22,6 @@
 
 (3²) Käesoleva paragrahvi lõike 3¹ alusel makstav loometöötasu jagatakse loomeperioodi kuude arvuga ja makstakse välja igas kuus.
 
-(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud preemiate, stipendiumide, toetuste ja lõikes 3¹ nimetatud loometöötasu maksmise täpsemad alused, taotlemise ja taotluse menetlemise ning toetuse ja loometöötasu tagasinõudmise korra kinnitab Kultuurkapitali nõukogu.
+(3³) Hasartmängumaksu seaduse § 7 lõike 10 punkti 3 alusel eraraha kaasamise toetuseks sihtotstarbeliselt laekunud vahenditest võib toetust anda kultuuri- või spordivaldkonnas tegutsevale mittetulundusühingule ja sihtasutusele, kes on kantud tulumaksuseaduse §-s 11 sätestatud nimekirja. Toetusena määratakse kuni 50 protsenti toetuse taotlejale eelmisel kalendriaastal tehtud eraannetuste summast ning toetusvoor avatakse igal kalendriaastal eelmisel kalendriaastal sihtotstarbeliselt laekunud vahendite ulatuses.
+
+(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud preemiate, stipendiumide, toetuste ja lõigetes 3¹ ja 3³ nimetatud loometöötasu ning eraraha kaasamise toetuse maksmise täpsemad alused, taotlemise ja taotluse menetlemise ning toetuse ja loometöötasu tagasinõudmise korra kinnitab Kultuurkapitali nõukogu.

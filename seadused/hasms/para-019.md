@@ -16,4 +16,6 @@
 
 - 1) tegevusloa taotleja kontrollimisel on Maksu- ja Tolliametile teatavaks saanud andmed, millest nähtub, et tegevusloa taotleja ei ole usaldusväärne isik;
 
-- 2) tegevusloa taotlejale või tegevusloa taotlejas olulist osalust omavale isikule on varem väljastatud tegevusluba, mis on kehtetuks tunnistatud käesoleva seaduse § 20 lõike 1 punktides 2–4 ja 7 nimetatud alusel või tegevusloa omaja on varem väljastatud tegevusloa kehtivuse ajal korduvalt eksinud käesoleva seaduse §-des 9 ja 10 sätestatud nõuete vastu.
+- 2) tegevusloa taotlejale või tegevusloa taotlejas olulist osalust omavale isikule on varem väljastatud tegevusluba, mis on kehtetuks tunnistatud käesoleva seaduse § 20 lõike 1 punktides 2–4 ja 7 nimetatud alusel või tegevusloa omaja on varem väljastatud tegevusloa kehtivuse ajal korduvalt eksinud käesoleva seaduse §-des 9 ja 10 sätestatud nõuete vastu;
+
+- 3) Rahapesu Andmebüroo ei kooskõlasta taotlust.

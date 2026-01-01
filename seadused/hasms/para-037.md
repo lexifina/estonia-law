@@ -8,7 +8,13 @@
 
 - 3) ärihoones või kaubanduskeskuses, kui õnnemängu mängukohta ei saa siseneda ärihoone või kaubanduskeskuse muude ruumide kaudu ja kui samas hoones ei asu eluruume.
 
-(2) Õnnemängu, toto või osavusmängu mängukoht ei või asuda lastehoiu, lasteaia, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, noorte püsilaagri, laste hoolekandeasutuse või noorsootööasutuse kasutuses oleval kinnisasjal.
+(2) Õnnemängu, toto või osavusmängu mängukoht ei või asuda lastehoiu, lasteaia, põhikooli, gümnaasiumi, kutseõppeasutuse, huvikooli, noorte püsilaagri, laste hoolekandeasutuse või noorsootööasutuse kasutuses oleval kinnisasjal, välja arvatud juhul, kui:
+
+- 1) hoone on käesoleva paragrahvi lõike 1 punktis 3 nimetatud ärihoone või kaubanduskeskus, milles paiknevasse õnnemängu mängukohta ei saa siseneda ärihoone või kaubanduskeskuse muude ruumide kaudu;
+
+- 2) käesoleva lõike punktis 1 nimetatud hoones ei asu eluruume;
+
+- 3) kinnisasjal, milles paikneb käesoleva lõike punktis 1 nimetatud hoone, võib väljastpoolt hasartmängu mängukohta avalikult nähtav olla vaid asukoha tähistamiseks ja sissepääsu leidmiseks vältimatult vajalik sõnalisel kujul esitatud teave ja hasartmängukorraldaja kaubamärk.
 
 (3) Üldplaneeringu või detailplaneeringuga võib määratleda piirkonna, kus õnnemängu mängukoht ei tohi asuda.
 
@@ -18,11 +24,15 @@
 
 - 2) võib keelata eraldi hoones asuva õnnemängu mängukoha avamise või selle lahtiolekuaega täiendavalt piirata, kui mängukoht asuks käesoleva paragrahvi lõikes 2 nimetatud kinnisasja vahetus läheduses;
 
-- 3) määratletakse piirkond, mida peetakse käesoleva paragrahvi lõikes 2 nimetatud kinnisasja vahetus läheduses olevaks.
+- 3) määratletakse piirkond, mida peetakse käesoleva paragrahvi lõikes 2 nimetatud kinnisasja vahetus läheduses olevaks;
+
+- 4) võib kehtestada nõuded käesoleva paragrahvi lõike 2 punktis 3 nimetatud teabele.
 
 (5) Õnnemängu või toto mängukohas on lubatud tegeleda üksnes õnnemängu või toto korraldamisega seonduvate kõrvaltegevustega, sealhulgas toitlustamise, valuutavahetuse ning vaba aja ja kultuuriürituste korraldamisega.
 
 (6) Õnnemängu mängukohas peab olema vähemalt 40 mänguautomaati, mille kohta on Maksu- ja Tolliametile edastatud käesoleva seaduse § 36 lõikes 5 nimetatud andmed, või vähemalt viis mängulauda. Arvesse võetakse üksnes sellised mänguautomaadid ja mängulauad, millelt on tasutud hasartmängumaks.
+
+(6¹) Toto mängukohas, kus on lubatud viibida alla 18-aastastel isikutel, peab toto mängimise ala olema eraldatud muude teenuste, mis ei ole hasartmäng, osutamise alast.
 
 (7) Õnnemängu või toto mängukohas peab olema nähtaval kohal mõistliku suurusega eestikeelne hoiatus hasartmängudes osalemise sõltuvust tekitava iseloomu kohta ning nende organisatsioonide kontaktandmed, kes osutavad abi hasartmängusõltlastele.
 
@@ -46,7 +56,7 @@
 
 - 2) kohus kohtumenetluses;
 
-- 3) kriminaalasjas eeluurimist teostav asutus;
+- 3) kriminaalasjas eeluurimist teostav asutus ja prokuratuur;
 
 - 4) Maksu- ja Tolliamet seoses maksuasja menetlemisega;
 

@@ -1,6 +1,6 @@
 # § 27. Mängukoha avamise nõusolek
 
-(1) Õnnemängu, toto või osavusmängu mängukoha võib avada üksnes aadressil, mille kohta on asukohajärgne valla- või linnavalitsus andnud kirjaliku nõusoleku enne korraldusloa taotlemist. Valla- või linnavalitsus otsustab nõusoleku andmise või andmata jätmise ühe kuu jooksul taotluse saamisest arvates. Osavusmängu mängukoha avamise nõusolek antakse kuni 20 aastaks, õnnemängu või toto mängukoha avamise nõusolek antakse 5 kuni 20 aastaks. Valla- või linnavalitsus võib anda kirjaliku nõusoleku taotluses märgitust lühemaks ajaks.
+(1) Õnnemängu, toto või osavusmängu mängukoha võib avada üksnes aadressil, mille kohta on asukohajärgne valla- või linnavalitsus andnud kirjaliku nõusoleku enne korraldusloa taotlemist. Valla- või linnavalitsus otsustab nõusoleku andmise või andmata jätmise kahe kuu jooksul taotluse saamisest arvates. Osavusmängu mängukoha avamise nõusolek antakse kuni 20 aastaks, õnnemängu või toto mängukoha avamise nõusolek antakse 5 kuni 20 aastaks. Valla- või linnavalitsus võib anda kirjaliku nõusoleku taotluses märgitust lühemaks ajaks.
 
 (2) Valla- või linnavalitsuse kirjaliku nõusoleku taotlemisel peab mängukoha avamise nõusolekut taotlev isik (edaspidi nõusoleku taotleja) esitama:
 
@@ -8,7 +8,9 @@
 
 - 2) teabe kavandatava mängukoha asukoha ja lahtiolekuaegade kohta;
 
-- 3) mängukohaks planeeritava hoone või selle osa kohta dokumendi, mis näitab, et nõusoleku taotleja võib hoonet või selle osa kasutada õiguslikul alusel.
+- 3) mängukohaks planeeritava hoone või selle osa kohta dokumendi, mis näitab, et nõusoleku taotleja võib hoonet või selle osa kasutada õiguslikul alusel;
+
+- 4) väljaspool hasartmängu mängukohta avalikustatavad joonised, pildid ja muu teabe.
 
 (3) Valla- või linnavalitsuse nõudel on nõusoleku taotleja kohustatud andma ühe nädala jooksul täiendavat teavet korraldada soovitavate hasartmängude, nende korraldamise tingimuste ning kasutatava mänguinventari kohta.
 

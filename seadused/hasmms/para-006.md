@@ -12,8 +12,8 @@ Hasartmängumaksu määr on:
 
 - 5) 22 protsenti käesoleva seaduse § 1 lõike 1 punktis 3 sätestatud summast;
 
-- 6) 6 protsenti käesoleva seaduse § 1 lõike 1 punktis 4 sätestatud summast;
+- 6) 5,5 protsenti käesoleva seaduse § 1 lõike 1 punktis 4 sätestatud summast;
 
-- 7) 6 protsenti käesoleva seaduse § 1 lõike 1 punktis 5 sätestatud summast;
+- 7) 5,5 protsenti käesoleva seaduse § 1 lõike 1 punktis 5 sätestatud osavusmängu summast;
 
-- 8) 6 protsenti käesoleva seaduse § 1 lõike 1 punktide 6–9 alusel arvestatud summast.
+- 8) 5,5 protsenti käesoleva seaduse § 1 lõike 1 punktide 6–9 alusel arvestatud summast.

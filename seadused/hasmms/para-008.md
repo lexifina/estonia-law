@@ -11,3 +11,5 @@
 (5) [Kehtetu]
 
 (6) Käesoleva seaduse enne 2022. aasta 1. jaanuari kehtinud redaktsiooni § 7 lõike 2 punktides 2–5 nimetatud sihtotstarbeks ettenähtud ja laekunud vahendeid võib kasutada kuni nende vahendite lõppemiseni.
+
+(7) Rahandusministeerium analüüsib hiljemalt 2029. aasta 1. veebruariks 2026. aasta 1. jaanuaril jõustunud hasartmänguseaduse ja teiste seaduste muutmise seaduse rakendamise eesmärgi saavutamist, kaasnenud mõju ja regulatsiooni tulemuslikkust.

@@ -8,7 +8,7 @@
 
 - 3) mängu tulemus määratakse osaliselt või täielikult juhuslikkusel põhineva tegevusega või see sõltub eelnevalt mitteteadaoleva sündmuse toimumisest.
 
-(2) Panus on käesoleva seaduse tähenduses mängus osalemise eest tasutud rahasumma või hasartmängus osalemise õiguse saamise eesmärgil võetav rahaliselt hinnatav kohustus. Panuseks ei peeta tasu kommunikatsioonivahendite kasutamise eest, kui see ei laeku hasartmängukorraldajale ega ületa sellise kommunikatsioonivahendi kasutamise eest tavaliselt tasutavat summat.
+(2) Panus on käesoleva seaduse tähenduses mängus osalemise eest tasutud rahasumma, hasartmängus osalemise õiguse saamise eesmärgil võetav rahaliselt hinnatav kohustus või krüptovara. Panuseks ei peeta tasu kommunikatsioonivahendite kasutamise eest, kui see ei laeku hasartmängukorraldajale ega ületa sellise kommunikatsioonivahendi kasutamise eest tavaliselt tasutavat summat.
 
 (3) Võit on käesoleva seaduse tähenduses hasartmängu tulemusena saadud mängija õigus omandada raha või muu hüve, millel on rahaliselt hinnatav väärtus.
 
@@ -20,13 +20,17 @@
 
 - 2) spordivõistlus;
 
-- 3) loterii, mille võidufondi väärtus on kuni 1000 eurot ja mida ei korraldata sagedamini kui kord nädalas;
+- 3) loterii, mille võidufondi väärtus on kuni 3000 eurot ning mida ei korraldata ja mille võitu ei loosita välja sagedamini kui üks kord nädalas;
 
-- 3¹) loterii, mille võidufondi väärtus on kuni 1000 eurot ja mida korraldatakse Eesti laevaregistrisse kantud rahvusvahelisel meresõidul reisijatevedu teostaval laeval;
+- 3¹) loterii, mille võidufondi väärtus on kuni 3000 eurot ja mida korraldatakse Eesti laevaregistrisse kantud rahvusvahelisel meresõidul reisijatevedu teostaval laeval;
+
+- 3²) loterii, mille võidufondi väärtus on kuni 6000 eurot ning mida ei korraldata ja mille võitu ei loosita välja sagedamini kui üks kord kolme kuu jooksul;
 
 - 4) kaubanduslik loterii, mille võidufondi väärtus on kuni 10 000 eurot.
 
-(6) Käesoleva paragrahvi lõike 5 punktides 3 ja 4 nimetatud loteriidele ei kohaldata võlaõigusseaduse § 4 lõike 2 punktis 1 sätestatut.
+(5¹) Ühe hasartmängukorraldaja poolt käesoleva paragrahvi lõike 5 punktides 3 ja 3² nimetatud loteriide samaaegne korraldamine ei ole lubatud.
+
+(6) Käesoleva paragrahvi lõike 5 punktides 3, 3² ja 4 nimetatud loteriidele ei kohaldata võlaõigusseaduse § 4 lõike 2 punktis 1 sätestatut.
 
 (6¹) Hasartmänguna ei käsitata tehingute tegemist tuletisinstrumentidega kauplemiskoha väliselt või kauplemiskoha vahendusel väärtpaberituru seaduse tähenduses.
 

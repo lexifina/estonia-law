@@ -12,18 +12,12 @@
 
 - 3) maksukorralduse seaduse mõistes maksuvõla olemasolu taotlejal, taotlejas olulist osalust omaval isikul või taotleja juhtorgani liikmel, maksude maksmise tähtaegadest kinnipidamist ning taotleja tahtlikku maksude maksmisest kõrvalehoidumist.
 
+(3¹) Maksu- ja Tolliamet kooskõlastab tegevusloa andmise taotluse Rahapesu Andmebürooga, kes otsustab kooskõlastamise 60 päeva jooksul kõigi nõuetekohaste dokumentide ja andmete esitamisest arvates.
+
+(3²) Rahapesu Andmebüroo jätab taotluse kooskõlastamata, kui taotlus ei vasta rahapesu ja terrorismi rahastamise tõkestamise seaduse § 17 lõigetes 2 ja 5–9 ning § 70 lõike 3 punktides 3–11 ja lõikes 3¹ sätestatud nõuetele.
+
 (4) Maksu- ja Tolliamet teeb otsuse tegevusloa andmise või sellest keeldumise kohta nelja kuu jooksul kõigi vajalike dokumentide ja andmete saamisest arvates, kuid mitte hiljem kui kuue kuu jooksul tegevusloa taotluse saamisest arvates.
 
-(5) Tegevusloa andmise otsuses märgitakse järgmised andmed:
-
-- 1) tegevusloa andmise otsuse number ja kuupäev;
-
-- 2) tegevusloa kehtivuse algus;
-
-- 3) hasartmängukorraldaja nimi, registrikood ja aadress;
-
-- 4) vastavalt käesoleva seaduse § 16 lõikele 2 hasartmängu liik, mille korraldamiseks tegevusluba õiguse annab;
-
-- 5) tegevusloa andmise alus.
+(5) [Kehtetu]
 
 (6) [Kehtetu]

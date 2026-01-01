@@ -2,7 +2,7 @@
 
 (1) Kaughasartmängu korraldamiseks peab hasartmängukorraldaja tagama:
 
-- 1) meetmed Eestis kaughasartmängu mängivate, käesoleva seaduse § 34 lõigetes 2–4 nimetatud vanusest nooremate isikute mängimisvõimaluse välistamiseks;
+- 1) meetmed Eestis kaughasartmängu mängivate, käesoleva seaduse § 34 lõigetes 2 ja 3 nimetatud vanusest nooremate isikute mängimisvõimaluse välistamiseks;
 
 - 2) iga mängija isikusamasuse tuvastamise;
 
@@ -10,9 +10,9 @@
 
 - 4) arvepidamise iga mängija tehtud panuste, hasartmängukorraldaja kontole panuste tegemiseks tehtud maksete, mängijale tehtud tagasimaksete ja väljamakstud võitude kohta;
 
-- 5) panuste ja hasartmängukorraldaja kontole panuste tegemiseks tehtud maksete vastuvõtmise üksnes sama mängija arvelduskontolt või mängijalt sama hasartmängukorraldaja mängukohas;
+- 5) panuste ja hasartmängukorraldaja kontole panuste tegemiseks tehtud maksete vastuvõtmise üksnes sama mängija krediidiasutuses, makseasutuses või e-raha asutuses avatud kontolt või mängijalt sama hasartmängukorraldaja mängukohas;
 
-- 6) väljamaksete tegemise üksnes samale arvelduskontole, millelt mängija on teinud hasartmängukorraldaja kontole makse hasartmängus panuste tegemiseks;
+- 6) väljamaksete tegemise üksnes samale krediidiasutuses, makseasutuses või e-raha asutuses avatud kontole, millelt mängija on teinud hasartmängukorraldaja kontole makse hasartmängus panuste tegemiseks;
 
 - 7) korrakaitseorganitele takistamatu juurdepääsu hasartmängu korraldamiseks kasutatavale mänguinventarile.
 
