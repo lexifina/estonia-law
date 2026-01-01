@@ -36,4 +36,8 @@
 
 (7) [Kehtetu]
 
-(8) Tuuleelektrijaama valdaja esitab keskkonnaotsuste infosüsteemi niisuguse tuulepargi andmed, mille eest on kohustus tasuda tuuleenergiast elektrienergia tootmise tasu, viie päeva jooksul tuuleelektrijaama ehitamise alustamise teatise registreerimisest arvates.
+(8) Tuuleelektrijaama valdaja esitab keskkonnaotsuste infosüsteemi tuuleelektrijaama kohta andmed, mis võimaldavad tuvastada keskkonnatasu maksmise kohustuse ja kindlaks teha tuuleelektrijaamale kohalduva tasumäära.
+
+(9) Käesoleva paragrahvi lõike 8 alusel esitatavate andmete nimistu ning andmete esitamise korra ja tähtaja kehtestab valdkonna eest vastutav minister määrusega.
+
+(10) Tuuleelektrijaama toodetud elektrienergia kogus tehakse kindlaks elektritootmiseks kasutatava elektripaigaldise põhiselt eraldi selleks ettenähtud kauglugemisseadmega mõõdetud koguste alusel.
