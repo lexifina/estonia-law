@@ -9,3 +9,5 @@
 (3) Maakonnaplaneeringu koostamisel on kohustuslik keskkonnamõju strateegiline hindamine. Maakonnaplaneeringu teemaplaneeringu koostamisel tuleb anda eelhinnang ja kaaluda keskkonnamõju strateegilist hindamist, lähtudes keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse § 33 lõigetes 4 ja 5 sätestatud kriteeriumidest ning § 33 lõike 6 kohaste asjaomaste asutuste seisukohtadest.
 
 (4) Maakonnaplaneeringu koostamise korraldaja on Majandus- ja Kommunikatsiooniministeerium.
+
+(5) Maakonnaplaneeringu koostamise korraldamise korral täidab käesoleva seaduse § 4 lõike 2 punktides 3‒5 nimetatud ülesandeid Maa- ja Ruumiamet.
