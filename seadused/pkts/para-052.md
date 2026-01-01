@@ -1,6 +1,6 @@
 # § 52. Haldusjärelevalve perekonnaseisutoimingute tegemise üle
 
-(1) Haldusjärelevalvet linna- ja vallavalitsuse ning vaimuliku poolt käesoleva seaduse ning teiste perekonnaseisutoimingutega seotud õigusaktide järgimise ja tegevuse otstarbekuse üle teostab Siseministeerium.
+(1) Haldusjärelevalvet maakonnakeskuse kohaliku omavalitsuse üksuse ja vaimuliku poolt käesoleva seaduse ning teiste perekonnaseisutoimingutega seotud õigusaktide järgimise ja tegevuse otstarbekuse üle teostab Siseministeerium.
 
 (2) [Kehtetu]
 
