@@ -14,6 +14,8 @@
 
 - 4) mõõteandmed või tarbimisandmed mõõtepunkti kaupa;
 
+- 4¹) spetsiaalse mõõtevahendiga mõõdetud mõõteandmed vastavalt käesoleva seaduse § 59² lõike 10 punktile 4;
+
 - 5) info turuosalise võrgu- ja elektrilepingu ning agregeerimislepingu kehtivusaja kohta;
 
 - 6) elektrituru toimimise võrgueeskirjas sätestatud andmed mõõtepunkti avatud tarnija ja agregaatori kohta;
