@@ -14,4 +14,4 @@
 
 (7) Väikesüsteemi kasutusloale kantakse käesoleva seaduse § 12 lõike 2 punktis 3, § 23 lõike 2 punktis 1 ja § 32 lõike 2 punktides 2–5 nimetatud andmed.
 
-(8) Väikesüsteemi teostusjoonise võib koostada käesoleva seaduse §-s 35 nimetatud ettevõtja, kes tegutseb maaparanduse uurimistöö, ekspertiisi või maaparandussüsteemi projekteerimise alal, või isik, kes vastab käesoleva seaduse § 36 lõigetes 2 ja 5 sätestatud nõuetele või kellel on maakorraldustööde tegevuslitsents.
+(8) Väikesüsteemi teostusjoonise võib koostada käesoleva seaduse §-s 35 nimetatud ettevõtja, kes tegutseb maaparanduse uurimistöö, ekspertiisi või maaparandussüsteemi projekteerimise alal, või isik, kes vastab käesoleva seaduse § 36 lõikes 2 sätestatud nõuetele või kellel on maakorraldustööde tegevuslitsents.

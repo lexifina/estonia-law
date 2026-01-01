@@ -46,8 +46,12 @@
 
 (7) [Kehtetu]
 
-(8) Riigivara valitseja või tema volitatud asutus võib kinnisasja võõrandada üksnes Regionaal- ja Põllumajandusministeeriumi nõusolekul, kui:
+(8) Maatulundusmaa sihtotstarbega kinnisasja, mille koosseisus on vähemalt kaks hektarit põllumajanduslikult kasutatavat haritava maa või loodusliku rohumaa või mõlema nimetatud maa kõlvikut, võib võõrandada üksnes Regionaal- ja Põllumajandusministeeriumi nõusolekul.
 
-- 1) tegemist on põllumajanduslikul otstarbel kasutatava maatulundusmaa sihtotstarbega maaga;
+(9) Regionaal- ja Põllumajandusministeerium võib käesoleva paragrahvi lõike 8 kohasest nõusoleku andmisest keelduda, kui võõrandatav kinnisasi või selle osa:
 
-- 2) asukohajärgne kohaliku omavalitsuse üksus on esitanud käesoleva seaduse § 96 lõikes 5 nimetatud taotluse koos põhjendusega selle kohta, et kinnisasi on talle vajalik.
+- 1) paikneb väärtusliku põllumajandusmaa massiivil või väärtuslikul püsirohumaal;
+
+- 2) on viimase kolme aasta jooksul olnud põllumajanduslikus kasutuses;
+
+- 3) osutub vajalikuks muul avalikul eesmärgil.

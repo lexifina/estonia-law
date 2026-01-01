@@ -16,7 +16,7 @@
 
 - 1) kavandatavat väikesüsteemi ei ole tehniliselt võimalik rajada;
 
-- 2) väikesüsteemi, välja arvatud kraavkuivendusega väikesüsteem, ehituskava on koostanud isik, kes ei vasta käesoleva seaduse § 36 lõigetes 2‒5 sätestatud vastutavale spetsialistile esitatud nõuetele;
+- 2) väikesüsteemi, välja arvatud kraavkuivendusega väikesüsteem, ehituskava on koostanud isik, kes ei vasta käesoleva seaduse § 36 lõigetes 2‒4 sätestatud vastutavale spetsialistile esitatud nõuetele;
 
 - 3) käesoleva paragrahvi lõike 3 punktis 1 nimetatud asutus on jätnud väikesüsteemi ehitusloa eelnõu põhjendatud juhul kooskõlastamata või kui ehitise kaitsevööndit põhjustava teise ehitise omanik ei anna nõusolekut kalduda kõrvale kaitsevööndis kehtivatest piirangutest ning eelnõu ei ole võimalik muuta selliselt, et see vastaks kooskõlastuse tingimustele või ehitise kaitsevööndis kehtivatele piirangutele;
 
