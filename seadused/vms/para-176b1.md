@@ -2,12 +2,14 @@
 
 (1) Tähtajalise elamisloa töötamiseks võib anda välismaalasele ka töötamiseks renditöötajana kasutajaettevõtja juures töölepingu seaduse § 6 lõike 5 tähenduses.
 
-(2) Tähtajalise elamisloa töötamiseks võib anda töötamiseks renditöötajana, kui tööandja on Eestis või Euroopa Majanduspiirkonna teises lepinguriigis registreeritud äriühing, mis tegeleb renditöö vahendamisega, ja tööandjal on seatud tagatis käesoleva seaduse § 178 lõikes 1 sätestatud välismaalase ühe kuu töötasu ulatuses.
+(2) Tähtajalise elamisloa töötamiseks renditöötajana võib anda, kui:
 
-(2¹) Käesoleva paragrahvi lõikes 2 nimetatud tagatiseks võib tööandja valida ühe järgmistest tagatise liikidest:
+- 1) tööandja on kantud Eesti äriregistrisse või on teises Euroopa Majanduspiirkonna liikmesriigis registreeritud äriühing;
 
-- 1) garantii;
+- 2) tööandja tegeleb renditöö vahendamisega;
 
-- 2) deposiit.
+- 3) tööandjal on vahetult enne tähtajalise elamisloa taotluse esitamist vähemalt kuue järjestikuse kuu jooksul olnud tegelik majandustegevus Eestis või teises Euroopa Majanduspiirkonna liikmesriigis.
 
-(3) Tagatise andjaks võib olla Eestis või Euroopa Majanduspiirkonna teises lepinguriigis asuv kindlustusandja või krediidiasutus. Tagatis peab kehtima tähtajalise elamisloa kehtivusaja jooksul.
+(2¹) [Kehtetu]
+
+(3) [Kehtetu]

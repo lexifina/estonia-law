@@ -12,7 +12,7 @@
 
 - 4) erialane tegevus sportlasena, treenerina, spordikohtunikuna või sporditöötajana vastava spordialaliidu kutsel;
 
-- 5) töötamine Eestis registreeritud juriidilise isiku juhtorgani liikmena juhtimis- või järelevalvefunktsiooni täitmiseks;
+- 5) töötamine Eesti äriregistrisse kantud juriidilise isiku juhtorgani liikmena juhtimis- või järelevalvefunktsiooni täitmiseks;
 
 - 6) töötamine eksperdi, nõustaja või konsultandina, kui välismaalasel on vastavas valdkonnas töötamiseks vajalik erialane ettevalmistus;
 

@@ -8,35 +8,37 @@
 
 (4) Käesoleva paragrahvi lõikes 1 nimetatud andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(5) Käesoleva paragrahvi lõikes 1 nimetatud andmekogu põhimääruses sätestatakse:
+(5) Käesoleva paragrahvi lõikes 1 nimetatud andmekogu põhimääruses sätestatakse andmekogu pidamise kord, sealhulgas:
 
-- 1) andmekogu pidamise kord;
+- 1) andmeandjad ja nendelt saadavad andmed;
 
-- 2) andmekogusse kantavate andmete täpne koosseis;
+- 2) täpsem andmekoosseis;
 
-- 3) andmeandjad ja nendelt saadavad andmed;
+- 3) andmekogudevaheline andmevahetus;
 
-- 4) andmekogudevaheline andmevahetus;
+- 4) vastutava töötleja ülesanded;
 
-- 5) vastutava töötleja ülesanded;
+- 5) volitatud töötleja ja tema ülesanded;
 
-- 6) volitatud töötleja ja tema ülesanded;
+- 6) andmetele juurdepääsu andmise ja andmete väljastamise kord;
 
-- 7) andmetele juurdepääsu ja andmete väljastamise kord;
+- 7) andmete säilitamise täpsemad tähtajad;
 
-- 8) muud andmekogu pidamisega seotud korralduslikud küsimused.
+- 8) muud korralduslikud küsimused.
 
 (6) Käesoleva paragrahvi lõikes 1 nimetatud andmekogusse kantakse:
 
-- 1) välismaalasega seotud andmed – ees- ja perekonnanimi, isikukood, sünniaeg, sugu, sünnikoht, kodakondsus, rahvus, kontaktandmed, elukohaandmed, viisa, elamisloa, elamisõiguse või muud staatusega seotud andmed ning isikut tõendavate dokumentidega seotud andmed;
+- 1) välismaalase üldandmed;
 
-- 2) välismaalase ja tema kutsuja või muu isiku, kelle juurde välismaalane tuleb, riskiprofiiliga seotud andmed;
+- 2) välismaalase sünnikoht, rahvus ning isikut tõendava dokumendi ja riskiprofiili andmed;
 
-- 3) välismaalase kutsujaga või muu isikuga, kelle juurde välismaalane tuleb, seotud andmed – nimi, registri- või isikukood, sünniaeg, sugu, kontaktandmed ja elukohaandmed ning esindusõiguse andmed;
+- 3) välismaalase biomeetrilised andmed või andmed biomeetriliste andmete võtmise võimatuse kohta;
 
-- 4) migratsioonijärelevalve teostamisega seotud teenistuja andmed;
+- 4) välismaalase viisa, elamisloa, elamisõiguse või muu Eestis viibimise loa või staatuse andmed;
 
-- 5) migratsioonijärelevalve tööülesande täitmisega seotud andmed.
+- 5) üldandmed ja riskiprofiili andmed kutsuja või muu isiku kohta, kelle juurde välismaalane tuleb, ning tema esindaja esindusõiguse andmed;
+
+- 6) menetlustoimingu andmed ning otsuse ja selle vaidlustamise andmed.
 
 (7) Käesoleva paragrahvi lõikes 1 nimetatud andmekogu andmeid säilitatakse kõige kauem 15 aastat. Andmete säilitamise tähtajad täpsustatakse andmekategooriate kaupa andmekogu põhimääruses.
 
