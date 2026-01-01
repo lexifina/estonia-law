@@ -57,3 +57,5 @@
 - 2) massiosa selliselt, et mootorsõiduki 2400-kilogrammist täismassi ületav iga kilogramm korrutatakse 0,40 euroga kuni summani 440 eurot.
 
 (9) M1-kategooria mootorsõiduk, mis on liiklusregistri andmetel kerenimetusega „elamu”, maksustatakse N1-kategooria mootorsõiduki maksumääraga.
+
+(10) M1-kategooria mootorsõiduk, millel on rohkem kui seitse istekohta, maksustatakse N1-kategooria mootorsõiduki maksumääraga.
