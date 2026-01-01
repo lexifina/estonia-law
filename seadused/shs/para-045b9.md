@@ -32,4 +32,8 @@
 
 - 5) kogub ja säilitab asendushooldusel oleva lapse dokumente ning annab hooldusele suunatud lapse asendushooldusteenuse osutamiseks vajalikud dokumendid üle teenuseosutajale;
 
-- 6) tagab lapse sidemete säilimise vanemate ja kodukohaga ning loob lapsele tingimused sinna tagasitulekuks.
+- 6) tagab lapse sidemete säilimise vanemate ja kodukohaga ning loob lapsele tingimused sinna tagasitulekuks;
+
+- 7) aitab kaasa hooldusperede leidmisele, tehes selleks koostööd Sotsiaalkindlustusameti ning teiste asutuste ja isikutega;
+
+- 8) annab hooldus- ja eestkosteperele enne lapse perre asendushooldusele paigutamist või eestkoste määramisel infot perepõhise asendushoolduse tugiteenuste kohta.

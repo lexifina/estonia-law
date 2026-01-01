@@ -17,3 +17,5 @@
 (4) Hoolduspereks saada soovija esitab avalduse Sotsiaalkindlustusametile, kes teeb hoolduspere sobivuse hindamise ja ettevalmistamisega seotud toimingud.
 
 (5) Sotsiaalkindlustusameti poolt hoolduspere sobivuse hindamiseks kogutavate dokumentide ja esitatavate andmete loetelu ning hoolduspere sobivuse hindamise toimingud kehtestab valdkonna eest vastutav minister määrusega.
+
+(6) Hoolduspere peab pärast lapse perre asendushooldusele paigutamist kasutama käesoleva seaduse § 130⁶ lõike 3 alusel sätestatud kohanemistoe teenust.
