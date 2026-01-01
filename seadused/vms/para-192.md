@@ -12,7 +12,7 @@
 
 (2¹) Käesoleva paragrahvi lõikes 2 nimetatud investeeringu suuruse nõuet ei kohaldata järgmistel juhtudel:
 
-- 1) äriühing on olnud Eestis registreeritud vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest;
+- 1) äriühing on olnud kantud Eesti äriregistrisse vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest;
 
 - 2) iduettevõttele.
 

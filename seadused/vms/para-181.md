@@ -32,7 +32,7 @@
 
 - 1) eksperdi, nõustaja või konsultandina, kui välismaalasel on selleks erialane ettevalmistus;
 
-- 2) Eestis registrisse kantud eraõigusliku juriidilise isiku ja välismaa äriühingu filiaali (edaspidi käesolevas alljaotises eraõiguslik juriidiline isik) juhtimis- või järelevalvefunktsiooni täitmise eesmärgil;
+- 2) Eesti äriregistrisse kantud eraõigusliku juriidilise isiku ja välismaa äriühingu filiaali (edaspidi käesolevas alljaotises eraõiguslik juriidiline isik) juhtimis- või järelevalvefunktsiooni täitmise eesmärgil;
 
 - 3) tippspetsialistina, kui välismaalasel on selleks erialane ettevalmistus.
 
@@ -44,11 +44,11 @@
 
 - 7) lühiajaliseks töötamiseks käesoleva seaduse § 176² lõike 1 alusel.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud Eestis registrisse kantud eraõigusliku juriidilise isiku juhtimis- või järelevalvefunktsiooni täitmise eesmärgil võib anda tähtajalise elamisloa töötamiseks täisühingu ja usaldusühingu osanikule, osaühingu, aktsiaseltsi, sihtasutuse ja tulundusühingu juhatuse või nõukogu liikmele, mittetulundusühingu juhatuse liikmele, prokuristile, likvideerijale, pankrotihaldurile, audiitorile, revidendile, revisjonikomisjoni liikmele ja välismaa äriühingu filiaali juhatajale.
+(3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud Eesti äriregistrisse kantud eraõigusliku juriidilise isiku juhtimis- või järelevalvefunktsiooni täitmise eesmärgil võib anda tähtajalise elamisloa töötamiseks täisühingu ja usaldusühingu osanikule, osaühingu, aktsiaseltsi, sihtasutuse ja tulundusühingu juhatuse või nõukogu liikmele, mittetulundusühingu juhatuse liikmele, prokuristile, likvideerijale, pankrotihaldurile, audiitorile, revidendile, revisjonikomisjoni liikmele ja välismaa äriühingu filiaali juhatajale.
 
-(4) Tippspetsialist käesoleva paragrahvi lõike 2 punkti 3 tähenduses on mis tahes valdkonnas erialast ettevalmistust omav välismaalane, kellele Eestis registreeritud tööandja kohustub maksma erialase töö eest tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 1,5 korrutisega.
+(4) Tippspetsialist käesoleva paragrahvi lõike 2 punkti 3 tähenduses on mis tahes valdkonnas erialast ettevalmistust omav välismaalane, kellele Eesti äriregistrisse kantud tööandja kohustub maksma erialase töö eest tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 1,5 korrutisega.
 
-(5) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud alusel võib elamisloa töötamiseks anda, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähemalt 12 kuud ja täidetud on vähemalt üks järgmistest tingimustest:
+(5) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud alusel võib elamisloa töötamiseks anda, kui äriühing, kuhu välismaalane tööle asub, on olnud kantud Eesti äriregistrisse vähemalt 12 kuud ja täidetud on vähemalt üks järgmistest tingimustest:
 
 - 1) äriühingul on vähemalt 65 000 eurot sissemakstud omakapitali, mille eest on Eestis soetatud ja põhivarana arvele võetud kinnisvara, masinaid või seadmeid või mille eest on tehtud investeering teise Eesti äriregistrisse kantud äriühingusse, millel on tegelik majandustegevus Eestis, või investeerimisfondide seaduse alusel loodud või asutatud investeerimisfondi;
 
@@ -56,13 +56,13 @@
 
 - 3) äriühingus töötavate isikute eest igakuiselt Eestis makstud sotsiaalmaks on vähemalt võrdne viiekordse Eesti aasta keskmise brutokuupalga suuruse tasu korral Eestis igakuiselt makstava sotsiaalmaksuga.
 
-(5¹) Käesoleva paragrahvi lõikes 5 kehtestatud nõuet, et äriühing peab olema Eestis registreeritud vähemalt 12 kuud, ei kohaldata, kui äriühingu emaettevõtja on tegutsenud vähemalt 12 kuud ja emaettevõtja käive aastas on vähemalt kümme miljonit eurot.
+(5¹) Käesoleva paragrahvi lõikes 5 kehtestatud nõuet, et äriühing peab olema kantud Eesti äriregistrisse vähemalt 12 kuud, ei kohaldata, kui äriühingu emaettevõtja on tegutsenud vähemalt 12 kuud ja emaettevõtja käive aastas on vähemalt kümme miljonit eurot.
 
 (5²) Käesoleva paragrahvi lõikes 5¹ nimetatud äriühing peab ühe aasta möödumisel elamisloa andmise päevast arvates täitma vähemalt ühe käesoleva paragrahvi lõike 5 punktides 1–3 sätestatud tingimustest.
 
 (6) [Kehtetu]
 
-(7) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud alusel võib elamisloa töötamiseks anda, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.
+(7) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud alusel võib elamisloa töötamiseks anda, kui äriühing, kuhu välismaalane tööle asub, on olnud kantud Eesti äriregistrisse vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.
 
 (8) Tähtajalise elamisloa töötamiseks võib anda ilma Eesti Töötukassa loa nõuet täitmata töötamiseks valdkonnas, milles on Eestis vaja vähendada tööjõupuudust ning võtta Eestisse tööle vajalike teadmiste ja oskustega välismaalasi, et soodustada Eesti majanduse, teaduse, hariduse või kultuuri arengut. Loetelu valdkondadest, milles on tööjõupuudus, võib kehtestada Vabariigi Valitsus korraldusega kuni kaheks aastaks.
 

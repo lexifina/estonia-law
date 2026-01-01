@@ -10,7 +10,7 @@
 
 - 4) muud isikud või isikute kategooriad, keda ei daktüloskopeerita;
 
-- 5) tähtajalist elamisluba või selle pikendamist taotleva välismaalase daktüloskopeerimise korra ja
+- 5) tähtajalist elamisluba või selle pikendamist taotleva välismaalase daktüloskopeerimise korra;
 
 - 6) tähtajalise elamisloa vormi;
 

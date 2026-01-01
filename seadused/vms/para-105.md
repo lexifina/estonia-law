@@ -12,7 +12,7 @@
 
 (2⁴) Käesoleva paragrahvi lõigetes 2¹–2³ sätestatud seadusest tulenevat õigust töötada Eesti riigilipu all sõitval merelaeval ei ole kohalikku rannasõitu tegevate laevade välismaalastest laevapere liikmetel.
 
-(3) Eestis ajutiseks viibimiseks seaduslikku alust omav välismaalane võib Eestis viibida Eestis registrisse kantud juriidilise isiku või välismaa äriühingu filiaali juhtimis- või järelevalvefunktsiooni täitmise eesmärgil tema ajutise viibimisaja kestuse jooksul.
+(3) Eestis ajutiseks viibimiseks seaduslikku alust omav välismaalane võib Eestis viibida Eesti äriregistrisse kantud juriidilise isiku või välismaa äriühingu filiaali juhtimis- või järelevalvefunktsiooni täitmise eesmärgil tema ajutise viibimisaja kestuse jooksul.
 
 (4) Ilma töötamiseks antava elamisloata võib Eestis töötada välismaalane:
 

@@ -6,7 +6,7 @@
 
 - 1) välismaalasel on töökoha täitmiseks nõutav kvalifikatsioon, haridus, terviseseisund ja töökogemus ning vajalikud erialaoskused ja teadmised;
 
-- 2) tööandja on Eestis registreeritud;
+- 2) tööandja on kantud Eesti äriregistrisse, välja arvatud juhul, kui ta on avalik-õiguslik juriidiline isik;
 
 - 3) lühiajaline töötamine registreeritakse täistööajaga töötamiseks.
 
@@ -32,9 +32,9 @@
 
 (2) Ilma elamisloata töötamiseks võib välislepingus sätestatud tingimustel Eestis töötada välismaalane, kellel on seaduslik alus Eestis ajutiseks viibimiseks ja kelle töötamine on enne tööle asumist registreeritud Politsei- ja Piirivalveametis.
 
-(3) Tippspetsialist käesoleva paragrahvi lõike 1⁴ punkti 3 tähenduses on mis tahes valdkonnas erialast ettevalmistust omav välismaalane, kellele Eestis registreeritud tööandja kohustub maksma erialase töö eest tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 1,5 korrutisega.
+(3) Tippspetsialist käesoleva paragrahvi lõike 1⁴ punkti 3 tähenduses on mis tahes valdkonnas erialast ettevalmistust omav välismaalane, kellele Eesti äriregistrisse kantud tööandja kohustub maksma erialase töö eest tasu, mille suurus on vähemalt võrdne Statistikaameti poolt viimati avaldatud Eesti aasta keskmise brutokuupalga ja koefitsiendi 1,5 korrutisega.
 
-(4) Käesoleva paragrahvi lõike 1⁴ punktis 3 nimetatud alusel võib lühiajalise töötamise registreerida, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähemalt 12 kuud ning lisaks käesoleva paragrahvi lõikes 1¹ sätestatud tingimustele on täidetud vähemalt üks järgmistest tingimustest:
+(4) Käesoleva paragrahvi lõike 1⁴ punktis 3 nimetatud alusel võib lühiajalise töötamise registreerida, kui äriühing, kuhu välismaalane tööle asub, on olnud kantud Eesti äriregistrisse vähemalt 12 kuud ning lisaks käesoleva paragrahvi lõikes 1¹ sätestatud tingimustele on täidetud vähemalt üks järgmistest tingimustest:
 
 - 1) äriühingul on vähemalt 65 000 eurot sissemakstud omakapitali, mille eest on Eestis soetatud ja põhivarana arvele võetud kinnisvara, masinaid või seadmeid või mille eest on tehtud investeering teise Eesti äriregistrisse kantud äriühingusse, millel on tegelik majandustegevus Eestis, või investeerimisfondide seaduse alusel loodud või asutatud investeerimisfondi;
 
@@ -42,21 +42,23 @@
 
 - 3) äriühingus töötavate isikute eest igakuiselt Eestis makstud sotsiaalmaks on vähemalt võrdne viiekordse Eesti aasta keskmise brutokuupalga suuruse tasu korral Eestis igakuiselt makstava sotsiaalmaksuga.
 
-(5) Käesoleva paragrahvi lõike 1⁴ punktis 3 nimetatud alusel võib lühiajalise töötamise registreerida, kui äriühing, kuhu välismaalane tööle asub, on olnud Eestis registreeritud vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.
+(5) Käesoleva paragrahvi lõike 1⁴ punktis 3 nimetatud alusel võib lühiajalise töötamise registreerida, kui äriühing, kuhu välismaalane tööle asub, on olnud kantud Eesti äriregistrisse vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.
 
 (6) [Kehtetu]
 
-(7) Välismaalase lühiajalise Eestis töötamise võib registreerida ka juhul, kui tegemist on renditööga kasutajaettevõtja juures töölepingu seaduse § 6 lõike 5 tähenduses, välja arvatud käesoleva paragrahvi lõikes 13 nimetatud alusel.
+(7) Lühiajaliselt võib Eestis töötada käesoleva paragrahvi lõike 1 alusel ka välismaalane, kes teeb renditööd töölepingu seaduse § 6 lõike 5 tähenduses (edaspidi renditöö), välja arvatud käesoleva paragrahvi lõikes 10, 11 või 13 nimetatud juhul.
 
-(8) Renditöö võib registreerida lühiajalise töötamisena, kui tööandja on Eestis või Euroopa Majanduspiirkonna teises lepinguriigis registreeritud äriühing, mis tegeleb renditöö vahendamisega, ja tööandjal on seatud tagatis käesoleva seaduse § 107 lõikes 1 sätestatud välismaalase ühe kuu töötasu ulatuses.
+(8) Renditöö võib registreerida lühiajalise Eestis töötamisena, kui:
 
-(8¹) Käesoleva paragrahvi lõikes 8 nimetatud tagatiseks võib tööandja valida ühe järgmistest tagatise liikidest:
+- 1) tööandja on kantud Eesti äriregistrisse või on teises Euroopa Majanduspiirkonna liikmesriigis registreeritud äriühing;
 
-- 1) garantii;
+- 2) tööandja tegeleb renditöö vahendamisega;
 
-- 2) deposiit.
+- 3) tööandjal on vahetult enne lühiajalise Eestis töötamise registreerimise taotluse esitamist vähemalt kuue järjestikuse kuu jooksul olnud tegelik majandustegevus Eestis või teises Euroopa Majanduspiirkonna liikmesriigis.
 
-(9) Tagatise andjaks võib olla Eestis või Euroopa Majanduspiirkonna teises lepinguriigis asuv kindlustusandja või krediidiasutus. Tagatis peab kehtima kogu lühiajalise töötamise perioodi jooksul.
+(8¹) [Kehtetu]
+
+(9) [Kehtetu]
 
 (10) Välismaalase lühiajalise töötamise hooajatöötajana võib registreerida, kui:
 
@@ -66,7 +68,7 @@
 
 - 3) välismaalase majutus Eestis viibimise ajal on tagatud õigusaktides kehtestatud nõuetele vastavas eluruumis või majutusettevõttes.
 
-(11) Hooajatöötaja käesoleva seaduse tähenduses on välismaalane, kelle alaline või peamine elukoht on kolmandas riigis ning kes viibib Eestis käesoleva seaduse § 43 lõike 1 punktis 1, 2 või 4 nimetatud alusel ning teeb hooajatööd Eestis registreeritud tööandjaga sõlmitud tähtajalise töölepingu alusel.
+(11) Hooajatöötaja käesoleva seaduse tähenduses on välismaalane, kelle alaline või peamine elukoht on kolmandas riigis ning kes viibib Eestis käesoleva seaduse § 43 lõike 1 punktis 1, 2 või 4 nimetatud alusel ning teeb hooajatööd Eesti äriregistrisse kantud tööandjaga sõlmitud tähtajalise töölepingu alusel.
 
 (12) Kui hooajatöötaja majutus on korraldatud tööandja poolt või kaudu, ei tohi majutuse maksumus olla ülemäära suur ega ebaproportsionaalne võrreldes välismaalase ühe kuu töötasuga ning majutuse maksumust ei tohi välismaalase töötasust maha arvata.
 

@@ -16,7 +16,7 @@
 
 - 5¹) seda näeb ette rahvusvahelist sanktsiooni või Vabariigi Valitsuse sanktsiooni kehtestav õigusakt;
 
-- 6) välismaalane võib kujutada ohtu avalikule korrale, riigi julgeolekule, rahvusvahelistele suhetele või rahva tervisele ja
+- 6) välismaalane võib kujutada ohtu avalikule korrale, riigi julgeolekule, rahvusvahelistele suhetele või rahva tervisele;
 
 - 7) on põhjendatud alus kahelda välismaalase esitatud täiendavate dokumentide ehtsuses või nende sisu õigsuses, tema avalduste usaldusväärsuses või tema kavatsuses lahkuda Eestist enne pikaajalise viisa kehtivusaja lõppu;
 
