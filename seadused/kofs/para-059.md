@@ -38,25 +38,9 @@
 
 (11) Käesoleva seaduse § 29 lõigete 10 ja 13 2019. aasta 1. jaanuaril jõustunud redaktsiooni kohaldatakse aruandeperioodide suhtes, mis algavad 2018. aasta 1. jaanuaril või hiljem.
 
-(12) Kohaliku omavalitsuse üksuse ja tema arvestusüksuse netovõlakoormus võib aruandeaasta lõpul ulatuda:
+(12) [Kehtetu]
 
-- 1) aastatel 2020–2024 lõppenud aruandeaasta põhitegevuse tulude ja põhitegevuse kulude kümnekordse vaheni, kuid ei tohi ületada sama aruandeaasta põhitegevuse tulude kogusummat;
-
-- 2) 2025. aastal lõppenud aruandeaasta põhitegevuse tulude ja põhitegevuse kulude üheksakordse vaheni, kuid ei tohi ületada sama aruandeaasta põhitegevuse tulude kogusummat;
-
-- 3) 2026. aastal lõppenud aruandeaasta põhitegevuse tulude ja põhitegevuse kulude kaheksakordse vaheni, kuid ei tohi ületada sama aruandeaasta põhitegevuse tulude kogusummat;
-
-- 4) 2027. aastal lõppenud aruandeaasta põhitegevuse tulude ja põhitegevuse kulude seitsmekordse vaheni, kuid ei tohi ületada sama aruandeaasta põhitegevuse tulude kogusummat.
-
-(13) Kohaliku omavalitsuse üksuse ja tema arvestusüksuse netovõlakoormus võib ulatuda:
-
-- 1) aastatel 2020–2024 80 protsendini vastava aasta põhitegevuse tuludest, kui põhitegevuse tulude ja põhitegevuse kulude kümnekordne vahe on väiksem kui 80 protsenti vastava aruandeaasta põhitegevuse tuludest;
-
-- 2) 2025. aastal 75 protsendini sama aasta põhitegevuse tuludest, kui põhitegevuse tulude ja põhitegevuse kulude üheksakordne vahe on väiksem kui 75 protsenti vastava aruandeaasta põhitegevuse tuludest;
-
-- 3) 2026. aastal 70 protsendini sama aasta põhitegevuse tuludest, kui põhitegevuse tulude ja põhitegevuse kulude kaheksakordne vahe on väiksem kui 70 protsenti vastava aruandeaasta põhitegevuse tuludest;
-
-- 4) 2027. aastal 65 protsendini sama aasta põhitegevuse tuludest, kui põhitegevuse tulude ja põhitegevuse kulude seitsmekordne vahe on väiksem kui 65 protsenti vastava aruandeaasta põhitegevuse tuludest.
+(13) [Kehtetu]
 
 (14) Käesoleva seaduse §-des 35¹ ja 35² sätestatud piiranguid aastatel 2020–2027 ei rakendata.
 

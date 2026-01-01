@@ -24,9 +24,9 @@
 
 - 8) muud pikaajalised kohustused, mis nõuavad tulevikus raha väljamaksmist.
 
-(3) Netovõlakoormus võib aruandeaasta lõpul ulatuda lõppenud aruandeaasta põhitegevuse tulude ja põhitegevuse kulude kuuekordse vaheni, kuid ei tohi ületada sama aruandeaasta põhitegevuse tulude kogusummat.
+(3) Netovõlakoormus võib aruandeaasta lõpul ulatuda lõppenud aruandeaasta põhitegevuse tulude ja põhitegevuse kulude kaheksakordse vaheni, kuid ei tohi ületada sama aruandeaasta põhitegevuse tulude kogusummat.
 
-(4) Kui käesoleva paragrahvi lõike 3 alusel arvutatud põhitegevuse tulude ja põhitegevuse kulude kuuekordne vahe on väiksem kui 60 protsenti vastava aruandeaasta põhitegevuse tuludest, võib netovõlakoormus ulatuda kuni 60 protsendini vastava aruandeaasta põhitegevuse tuludest.
+(4) Kui käesoleva paragrahvi lõike 3 alusel arvutatud põhitegevuse tulude ja põhitegevuse kulude kaheksakordne vahe on väiksem kui 70 protsenti vastava aruandeaasta põhitegevuse tuludest, võib netovõlakoormus ulatuda kuni 70 protsendini vastava aruandeaasta põhitegevuse tuludest.
 
 (5) Netovõlakoormus võib ületada käesoleva paragrahvi lõigetega 3 ja 4 kehtestatud netovõlakoormuse mahu ülemmäära toetuste sildfinantseerimiseks võetud võlakohustuste kogusumma võrra.
 
