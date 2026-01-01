@@ -1,6 +1,6 @@
 # § 42. Tulumaksu kinnipidamisel tehtavad mahaarvamised
 
-(1) Lepinguriigi residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse maksumaksja kirjaliku avalduse alusel igas kalendrikuus enne kinnipeetava tulumaksu arvutamist maha summa, mis on arvutatud järgmise valemi kohaselt: 654 – 654 / 900 × (väljamakse – 1200). Nimetatud summa ei või olla väiksem kui null ja suurem kui 654. Maksumaksja võib oma avalduses ette näha väiksema summa mahaarvamise. Käesolevat lõiget ei kohaldata lõikes 1³ nimetatud juhul.
+(1) Lepinguriigi residendist füüsilisele isikule tehtud §-s 41 nimetatud väljamaksetest arvatakse maksumaksja kirjaliku avalduse alusel igas kalendrikuus enne kinnipeetava tulumaksu arvutamist maha mitte rohkem kui üks kaheteistkümnendik § 23 lõikes 1 sätestatud maksuvaba tulu summast. Käesolevat lõiget ei kohaldata lõikes 1³ nimetatud juhul.
 
 (1¹) [Kehtetu]
 
@@ -28,6 +28,6 @@
 
 (7) Residendist füüsilisele isikule makstud § 41 punktis 1 nimetatud summadest arvatakse enne kinnipeetava tulumaksu arvutamist maha tema eest tasutud täiendava kogumispensioni kindlustusmaksed ja vabatahtliku pensionifondi osakute soetamiseks makstud summad § 13 lõike 3 punktis 15 sätestatud ulatuses. Arvestust peetakse summeeritult kalendriaasta algusest.
 
-(8) Kui maksumaksja kohta on tulumaksu kinnipidamisel arvestatud maksuvaba tulu suuremas kui lõikes 1 toodud valemi kohaselt arvutatud summas või suuremas kui lõikes 1³ sätestatud summas, on Maksu- ja Tolliametil õigus sellest teavitada tulumaksu kinnipidajat.
+(8) Kui maksumaksja kohta on tulumaksu kinnipidamisel arvestatud maksuvaba tulu suuremas kui lõikes 1 või 1³ sätestatud summas, on Maksu- ja Tolliametil õigus tulumaksu kinnipidajat sellest teavitada.
 
 (9) Paragrahvi 13 lõikes 5 või 6 nimetatud maksustatavale tulule ei kohaldata lõikeid 1 ja 1³.

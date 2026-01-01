@@ -30,7 +30,7 @@
 
 - 1) residendist füüsiline isik, kelle tulu ei ületanud §-s 23 sätestatud maksuvaba tulu määra või kelle maksustamisperioodi tulult ei ole vaja täiendavalt tulumaksu tasuda, välja arvatud lõikes 6¹ nimetatud juhul;
 
-- 1¹) lepinguriigi residendist füüsiline isik, kelle tulu ei ületanud §-s 23 sätestatud maksuvaba tulu määra või kelle maksustamisperioodi tulult ei ole vaja täiendavalt tulumaksu tasuda, välja arvatud juhul, kui isik saab Eestist § 29 lõike 3 alusel maksustatavat ettevõtlustulu või soovib kasutada § 23 lõikes 4 sätestatud õigust;
+- 1¹) lepinguriigi residendist füüsiline isik, kelle tulu ei ületanud §-s 23 sätestatud maksuvaba tulu määra või kelle maksustamisperioodi tulult ei ole vaja täiendavalt tulumaksu tasuda, välja arvatud juhul, kui isik saab Eestist § 29 lõike 3 alusel maksustatavat ettevõtlustulu;
 
 - 2) paragrahvi 43 lõikes 4 nimetatud isik.
 
@@ -44,7 +44,7 @@
 
 - 3) paragrahvi 22 lõikes 6 ja käesoleva paragrahvi lõikes 1³ nimetatud isik;
 
-- 4) isik, kes soovib kasutada § 23 lõikes 4 sätestatud õigust;
+- 4) [Kehtetu]
 
 - 4¹) isik, kes soovib kasutada § 38 lõikes 6¹, 6² või 6³ sätestatud õigust;
 
