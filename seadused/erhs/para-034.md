@@ -8,7 +8,7 @@
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud järelevalve tegemise õigus on Tarbijakaitse ja Tehnilise Järelevalve Ameti ametiisikul meediateenuste seaduse kohaselt.
 
-(4¹) Haldusjärelevalvet käesoleva seaduse § 5 lõike 2¹ nõuete täitmise üle teeb Riigi Infosüsteemi Amet küberturvalisuse seaduses sätestatud pädevuse piires.
+(4¹) [Kehtetu]
 
 (5) Järelevalve teostajal on õigus:
 

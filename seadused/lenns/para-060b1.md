@@ -48,7 +48,7 @@
 
 (4) [Kehtetu]
 
-(5) Riiklikku järelevalvet käesoleva seaduse § 59¹ nõuete täitmise üle teostab Riigi Infosüsteemi Amet küberturvalisuse seaduses sätestatud pädevuse piires.
+(5) [Kehtetu]
 
 (6) Tarbijakaitse ja Tehnilise Järelevalve Ameti pädevuses on riiklik järelevalve:
 

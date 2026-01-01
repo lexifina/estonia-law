@@ -10,6 +10,6 @@
 
 (4¹) Käesoleva seaduse § 55 lõike 1 alusel kehtestatud haiglavõrgu haigla on hädaolukorra seaduse § 36 lõike 2 punktis 1 nimetatud elutähtsa teenuse osutaja.
 
-(4²) Käesoleva seaduse § 55 lõike 1 alusel kehtestatud haiglavõrgu piirkondliku haigla ja keskhaigla pidaja peab statsionaarse eriarstiabi osutamisel võrgu- ja infosüsteemi turvalisuse tagamiseks täitma küberturvalisuse seaduse §-dega 7 ja 8 ning nende alusel kehtestatud nõudeid.
+(4²) [Kehtetu]
 
 (5) Haigla pidaja esitab Sotsiaalministeeriumile käesoleva seaduse § 56 lõike 1 punkti 3 alusel koostatud haigla funktsionaalse arengukava ja eelarve. Valdkonna eest vastutav minister kehtestab haigla funktsionaalse arengukava ja eelarve esitamise ning avalikustamise tingimused ja korra.

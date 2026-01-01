@@ -4,6 +4,6 @@
 
 (2) Nende asutuste ja isikute loetelu, kellele kriitilise tähtsusega sidet osutatakse, ning turvaklassi kinnitab Vabariigi Valitsus korraldusega.
 
-(3) Kriitilise tähtsusega sideteenuse osutaja peab teenuse osutamiseks kasutatava võrgu- ja infosüsteemi turvalisuse tagamiseks täitma küberturvalisuse seaduse §-dega 7 ja 8 ning nende alusel kehtestatud nõudeid.
+(3) [Kehtetu]
 
 (4) Kriitilise tähtsusega side nõuded ja kriitilise tähtsusega side tagamise korra kehtestab valdkonna eest vastutav minister määrusega.
