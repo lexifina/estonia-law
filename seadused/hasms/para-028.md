@@ -12,10 +12,12 @@
 
 - 4) hasartmängu liik või alaliik ning kas hasartmängu korraldatakse kaughasartmänguna;
 
-- 5) käesoleva seaduse § 23 lõike 1 punktis 5 nimetatud isiku nimi ja ametikoht;
+- 5) [Kehtetu]
 
 - 6) korraldusloa andmise alus.
 
-(3) Toto, õnnemängu või osavusmängu mängukoha avamiseks antava korraldusloa andmise otsuses märgitakse lisaks mängukoha aadress ning otsuse tegemise ajal kehtivad ajalised piirangud hasartmängu korraldamise osas. Täiendava õnnemängu korraldusloa otsuses märgitakse kõik mängukohad, kus täiendavat õnnemängu korraldada tohib.
+(3) Toto, õnnemängu või osavusmängu mängukoha avamiseks antava korraldusloa andmise otsuses märgitakse lisaks mängukoha aadress ning otsuse tegemise ajal kehtivad ajalised piirangud hasartmängu korraldamise osas.
+
+(3¹) Kaughasartmängu korraldamiseks antava korraldusloa andmise otsuses märgitakse lisaks Interneti-aadressid, millelt võimaldatakse hasartmängus osaleda.
 
 (4) [Kehtetu]

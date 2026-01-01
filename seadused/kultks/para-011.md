@@ -18,6 +18,10 @@
 
 - 4) jaotab hasartmängumaksu seaduse alusel kultuuriehitistele sihtotstarbeliselt laekunud summad vastavalt Riigikogu otsusega kinnitatud riiklikult tähtsate kultuuriehitiste rajamise ja renoveerimise pingereale;
 
+- 4¹) otsustab hasartmängumaksu seaduse alusel spordiehitistele sihtotstarbeliselt laekunud summa eraldamise korraga ühele spordiehitisele rahvusliku olümpiakomitee ettepanekul;
+
+- 4²) otsustab hasartmängumaksu seaduse alusel eraraha kaasamise toetamiseks sihtotstarbeliselt laekunud vahendite jaotamise;
+
 - 5) määrab kindlaks sihtkapitalide ja ekspertgruppide poolt jaotatavate toetuste ja loometöötasude piirmäärad aastas ja kvartalis;
 
 - 6) analüüsib ekspertgruppide, sihtkapitalide ja Kultuurkapitali tegevuse tulemusi;
@@ -55,6 +59,10 @@
 (2⁵) Käesoleva paragrahvi lõike 2 punktis 4 sätestatud Riigikogu otsuse ja lõikes 2² nimetatud Kultuurkapitali nõukogu otsuse tegemiseks esitab ettepaneku tegija eelnevalt võimalikult täpse ülevaate planeeritud ehitisest, selle funktsioonidest, kultuuripoliitilisest olulisusest, kavandatud tegevustest, kooskõlast muude õigusaktidega ja ehitamise ajagraafikust.
 
 (2⁶) Kultuurkapitali nõukogu võib käesoleva paragrahvi lõike 2² alusel uue otsuse teha juhul, kui sama lõike alusel otsustatud eelmise kultuuriehitise valmimiseks ettenähtud kõik väljamaksed on tehtud.
+
+(2⁷) Käesoleva paragrahvi lõike 2 punktis 4¹ nimetatud rahvusliku olümpiakomitee ettepanek peab sisaldama võimalikult täpset ülevaadet planeeritud spordiehitisest või renoveeritavast spordiehitisest, selle võimalikust omanikust, funktsioonidest, asukohast, spordipoliitilisest ja regionaalsest olulisusest, huvigruppide toetusest, kavandatud tegevustest, kooskõlast muude õigusaktidega ja ehitamise ajagraafikust.
+
+(2⁸) Kultuurkapitali nõukogu võib käesoleva paragrahvi lõike 2 punkti 4¹ alusel uue otsuse teha juhul, kui rahvuslik olümpiakomitee teeb ettepaneku täiendava spordiehitise toetamiseks ning samas punktis nimetatud sihtotstarbeliselt laekunud summa on selleks piisav.
 
 (3) Nõukogu volituste tähtaeg on kaks aastat.
 
