@@ -6,4 +6,4 @@
 
 (3) Järelevalvet vara maksumuse ja kompensatsiooni määramise üle teostab Vabariigi Valitsuse kehtestatud korras Rahandusministeerium, kellel on õigus rakendada Vabariigi Valitsuse seaduses sätestatud abinõusid. Järelevalvemenetluses on Rahandusministeeriumil õigus otsustada ekspertiisi määramine ja nimetada ekspertkomisjon vara võõrandamisaegse maksumuse kindlakstegemiseks. Sellisel juhul tehakse ekspertiis riigi kulul.
 
-(4) Vara kompenseerimisega seotud kulud kaetakse analoogselt §-s 9 sätestatuga.
+(4) [Kehtetu]

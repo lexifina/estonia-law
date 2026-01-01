@@ -16,15 +16,15 @@
 
 - 4) üüritud eluruum on välja arvatud eluruumide hulgast füüsilise kulumise tõttu.
 
-(5) Üürniku väljatõstmisel käesoleva paragrahvi 4. lõike punktides 2, 3 ja 4 sätestatud alustel peab kohalik omavalitsusüksus andma üürniku kasutusse eluruumi, mis asub samas asulas, ei ole vähem heakorrastatud varem kasutatud eluruumist ja elamispinna suurus ning ruumide arv vastab sotsiaalselt põhjendatud normile. Kohalik omavalitsusüksus kasutab seejuures eluruumide erastamise seaduses (RT I 1993, 23, 411; 1995, 44, 671; 57, 979; 1996, 2, 28) ja erastamisest laekuva raha kasutamise seaduses (RT I 1996, 26, 529) sätestatud võimalusi.
+(5) [Kehtetu]
 
 (6) [Kehtetu]
 
-(7) Üürnik ja temaga koos elavad isikud on kohustatud käesoleva paragrahvi 5. alusel uue eluruumi saamisel nende kasutuses oleva eluruumi vabastama.
+(7) [Kehtetu]
 
 (8) Kui üürnik on seaduslikul alusel teinud eluruumi kapitaalremondi või eluruumi ümber ehitanud, hüvitab eluruumi omanik üürnikule üürilepingu pikendamata jätmisel kapitaalremondi või ümberehitusega tehtud vajalikud kulutused asjaõigusseaduse tähenduses. Üürnik võib asjale tehtud parendused, asja rikkumata, ära võtta, kui üürileandja ei ole nõus neid hüvitama.
 
-(9) Tagastatud elamus elavatel üürnikel on õigus uue eluruumi saamiseks eluruumide erastamise seaduses sätestatud korras või õigus taotleda laenu või toetust riigilt või kohalikult omavalitsusüksuselt ümberasumiseks või eluruumi ostmiseks erastamisest laekuva raha kasutamise seaduse alusel.
+(9) [Kehtetu]
 
 (10) Üürnikel on tagastatud elamu, vastava kinnistu või nende osa võõrandamisel ühine ostueesõigus. Tsiviilkäibes oleva reaalosa võõrandamisel on ostueesõigus selle reaalosa üürnikul. Ostueesõigus ei kehti võõrandamisel abikaasale, alanejatele sugulastele, vanematele, õdedele ja vendadele ning nende alanejatele sugulastele. Muus osas kohaldatakse ostueesõigusele asjaõigusseaduse sätteid.
 
