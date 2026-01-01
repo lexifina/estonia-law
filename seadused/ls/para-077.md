@@ -46,13 +46,27 @@
 
 - 2) on hävinenud ja seda ei saa nõuetekohaselt lammutada.
 
-(7) Mootorsõiduki või selle haagise omanik või tema esindaja võib taotleda mootorsõiduki või selle haagise ajutist registrist kustutamist. Mootorsõiduk ja selle haagis kustutatakse ajutiselt registrist 1–24 kuuks. Mootorsõiduki või selle haagise omaniku või tema esindaja taotlusel ajutiselt registrist kustutatud mootorsõiduki või selle haagise registrist ajutiselt kustutamise lõpetamiseks ning mootorsõiduki või selle haagise ajutiselt kustutamise tähtaja möödumisel loetakse sõiduk registris olevaks.
+(6²) Mootorsõiduk loetakse kadunud sõidukiks ja Transpordiamet kustutab selle liiklusregistrist, kui:
 
-(8) Lisaks käesoleva paragrahvi lõikes 6 sätestatule kustutab Transpordiamet mootorsõiduki või selle haagise ajutiselt registrist, kui:
+- 1) registrisse omanikuna kantud füüsilisest isikust omaniku surmast on möödunud vähemalt seitse aastat või registrisse omanikuna kantud juriidiline isik on olnud äriregistrist kustutatud vähemalt üks aasta;
 
-- 1) registrisse kantud omanik teatab mootorsõiduki või selle haagise võõrandamisest, kuid omandaja ei ole ettenähtud aja jooksul esitanud taotlust registriandmete muutmiseks või
+- 2) käesoleva paragrahvi lõike 8 punkti 2 alusel ajutiselt kustutatud sõiduki kohta edastatakse Transpordiametile teave, et tagaotsimine on lõpetatud ja sõidukit ei leitud.
 
-- 2) mootorsõiduk või selle haagis on kuulutatud tagaotsitavaks.
+(7) Mootorsõiduki või selle haagise võib omaniku või tema esindaja taotluse alusel ajutiselt registrist kustutada 1–24 kuuks, vanasõidukina tunnustamata ajaloolise väärtusega sõiduki 1‒60 kuuks ja vanasõiduki 1–144 kuuks, kuid mitte kauemaks kui vanasõidukina tunnustamise tähtaja lõpuni. Ajutiselt kustutatud mootorsõiduki või selle haagise ajutiselt kustutamise lõpetamisel või ajutiselt kustutamise tähtaja möödumisel loetakse sõiduk registris olevaks.
+
+(7¹) Kui mootorsõiduki omanik soovib ajutiselt registrist kustutada sõidukit, millel puudub kehtiv tehnonõuetele vastavuse kontrolli tulemus ja millega ei ole viimase kahe aasta jooksul käidud käesoleva seaduse § 73 lõikes 6 nimetatud tehnonõuetele vastavuse kontrollis, tuleb tõendada sõiduki olemasolu Transpordiameti e-teenuste infosüsteemi kaudu või Transpordiameti büroos. Tõendamine on kehtiv 24 kuud, vanasõidukina tunnustamata ajaloolise väärtusega sõidukil 60 kuud ja vanasõidukil kuni tunnustamise tähtaja lõpuni.
+
+(7²) Käesoleva paragrahvi lõikes 7¹ nimetatud tõendamisel peab sõiduk olema identifitseeritav sõidukina, millena see on registrisse kantud.
+
+(8) Transpordiamet kustutab mootorsõiduki või selle haagise ajutiselt registrist, kui:
+
+- 1) registrisse kantud omanik teatab mootorsõiduki või selle haagise võõrandamisest, kuid omandaja ei ole ettenähtud aja jooksul esitanud taotlust registriandmete muutmiseks;
+
+- 2) mootorsõiduk või selle haagis on kuulutatud tagaotsitavaks;
+
+- 3) selle füüsilisest isikust omaniku surmast on möödunud vähemalt üks aasta;
+
+- 4) selle juriidilisest isikust omanik on olnud äriregistrist kustutatud vähemalt üks kuu.
 
 (8¹) Mootorsõiduki või selle haagise registrikande peatamine on toiming, millega Transpordiamet kustutab sõiduki andmed liiklusregistrist kuni registrikande taastumiseni.
 
@@ -62,6 +76,16 @@
 
 (8⁴) Mootorsõiduk või selle haagis, mis on liiklusregistrist ajutiselt kustutatud, loetakse registreerimata sõidukiks ning selle kasutamine liikluses on keelatud.
 
+(8⁵) Kui mootorsõiduki omaniku või vastutava kasutaja valduses on sõiduk, mille registrikanne on olnud peatatud kauem kui seitse aastat, peab ta:
+
+- 1) sõiduki registrikande taastama käesoleva seaduse § 264⁴ lõike 2 kohaselt;
+
+- 2) taotlema sõiduki ajutist registrist kustutamist käesoleva seaduse § 264⁴ lõike 3 kohaselt või
+
+- 3) andma sõiduki üle jäätmeseaduse § 26³ lõike 1 nõuetele vastavale jäätmekäitlejale.
+
+(8⁶) Käesoleva paragrahvi lõike 8⁵ punktis 3 nimetatud toimingu tegemiseks peab sõiduki vastutav kasutaja saama sõiduki omaniku nõusoleku.
+
 (9) Käsutuspiiranguga koormatud mootorsõiduki või selle haagise registriandmete muutmiseks mootorsõiduki ja haagise võõrandamisel, kasutaja vahetumisel või registrist kustutamiseks peab esitama piirangu kehtestaja kirjaliku nõusoleku.
 
 (10) Käsutuspiiranguga koormatud mootorsõiduki registrist kustutamisel käesoleva seaduse § 264 lõikes 16² nimetatud juhul ei pea küsima piirangu kehtestaja nõusolekut, kui sõiduki viimase kehtiva käsutuspiirangu seadmisest on möödunud rohkem kui kümme aastat.
@@ -69,3 +93,5 @@
 (11) Kui tuvastatakse mootorsõiduk, mis on registrist kustutatud, võib sõiduki valdaja või selle kinnisasja omanik, millel sõiduk asub, anda sõiduki registrisse kantud omaniku nõusolekuta nõuetekohaseks lammutamiseks üle jäätmeseaduse § 26³ lõike 1 nõuetele vastavale jäätmekäitlejale.
 
 (12) Käesoleva paragrahvi lõikes 11 nimetatud juhul ei nõua jäätmekäitleja mootorsõiduki registreerimisdokumente ega registrisse kantud omaniku nõusolekut ning edastab lammutustõendi Transpordiametile.
+
+(13) Käesoleva paragrahvi lõikes 6¹ nimetatud kadunud mootorsõiduki registrist kustutamise ja lõikes 7¹ nimetatud sõiduki ajutiselt registrist kustutamise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
