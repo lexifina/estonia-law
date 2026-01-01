@@ -18,6 +18,18 @@
 
 - 5) 365 päeva määr on 680 eurot.
 
+(3¹) Kui üle 3500-kilogrammise täismassiga Euroopa Parlamendi ja nõukogu määruse (EL) 2019/1242, millega kehtestatakse uute raskeveokite CO2-heite normid ning muudetakse Euroopa Parlamendi ja nõukogu määrusi (EÜ) nr 595/2009 ja (EL) 2018/956 ning nõukogu direktiivi 96/53/EÜ (ELT L 198, 25.07.2019, lk 202–240), artikli 3 punktis 11 nimetatud heiteta raskeveoki (edaspidi heiteta veoauto) ja selle haagise täismasside summa ei ületa 12 000 kilogrammi, on teekasutustasu määrad olenemata telgede arvust järgmised:
+
+- 1) 24 tunni määr on 4 eurot;
+
+- 2) 7 päeva määr on 10 eurot;
+
+- 3) 30 päeva määr on 20 eurot;
+
+- 4) 90 päeva määr on 50 eurot;
+
+- 5) 365 päeva määr on 200 eurot.
+
 (4) Kui veoautol ja selle haagisel on kokku kuni kolm telge, veoauto ja selle haagise täismasside summa on üle 12 000 kilogrammi ning veoauto kuulub heitgaasiklassi EURO 0, EURO I või EURO II, on teekasutustasu määrad järgmised:
 
 - 1) 24 tunni määr on 24 eurot;
@@ -113,3 +125,27 @@
 - 4) 90 päeva määr on 275 eurot;
 
 - 5) 365 päeva määr on 1100 eurot.
+
+(12) Kui heiteta veoautol ja selle haagisel on kokku vähemalt kolm telge ning heiteta veoauto ja selle haagise täismasside summa on üle 12 000 kilogrammi, on teekasutustasu määrad järgmised:
+
+- 1) 24 tunni määr on 6 eurot;
+
+- 2) 7 päeva määr on 15 eurot;
+
+- 3) 30 päeva määr on 30 eurot;
+
+- 4) 90 päeva määr on 75 eurot;
+
+- 5) 365 päeva määr on 300 eurot.
+
+(13) Kui heiteta veoautol ja selle haagisel on kokku vähemalt neli telge ning heiteta veoauto ja selle haagise täismasside summa on üle 12 000 kilogrammi, on teekasutustasu määrad järgmised:
+
+- 1) 24 tunni määr on 10 eurot;
+
+- 2) 7 päeva määr on 25 eurot;
+
+- 3) 30 päeva määr on 50 eurot;
+
+- 4) 90 päeva määr on 125 eurot;
+
+- 5) 365 päeva määr on 500 eurot.
