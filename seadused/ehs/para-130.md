@@ -28,9 +28,9 @@
 
 - 5) hoone energiatõhususe, energiamärgiste, energiaauditi ja olemasolevate mitteelamute laadimistaristu ning käesoleva seaduse § 69⁴ lõikes 1 sätestatud mitteelamu kütte- või jahutussüsteemi energiatõhususe suurendamiseks automaatikasüsteemi paigaldamise nõuete täitmise kontrollimine;
 
-- 5¹) huvipiirkonna määramise nõude täitmise kontrollimine;
+- 5¹) Euroopa Parlamendi ja nõukogu määruses (EL) 2024/1309 sätestatud nõuete täitmise kontrollimine;
 
-- 5²) väikese levialaga raadiosagedusi kasutavale juurdepääsupunktile juurdepääsu õiguse andmise nõuete kontrollimine;
+- 5²) mobiiltelefonivõrgu aktiivseadmele juurdepääsu õiguse andmise nõuete kontrollimine;
 
 - 6) ettevõtjale ja pädevale isikule esitatud nõuete täitmise kontrollimine;
 

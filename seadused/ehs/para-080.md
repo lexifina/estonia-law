@@ -10,7 +10,7 @@
 
 - 4) köistee.
 
-(2) Sideehitis on liin ja liinirajatis elektroonilise side seaduse tähenduses.
+(2) Sideehitis on liin ja liinirajatis, sealhulgas väga suure läbilaskevõimega sidevõrk elektroonilise side seaduse tähenduses.
 
 (3) Lift on:
 
