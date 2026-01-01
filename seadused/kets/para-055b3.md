@@ -1,14 +1,18 @@
 # § 55³. Tuuleenergiast elektrienergia tootmise tasu kandmine kohaliku omavalitsuse üksuse poolt maismaa tuulepargi mõjualas elavatele füüsilistele isikutele
 
-(1) Käesoleva seaduse § 55² lõike 1 alusel kohaliku omavalitsuse üksusele laekunud maismaal paikneva tuuleelektrijaama tuuleenergiast elektrienergia tootmise tasust 50 protsenti maksab kohaliku omavalitsuse üksus maismaa tuulepargi mõjualas asuvate eluruumide omanikele tasu (edaspidi elukohaga seotud tuuleenergiast elektrienergia tootmise tasu), kui eluruum vastab järgmistele tingimustele:
+(1) Käesoleva seaduse § 55² lõike 1 alusel kohaliku omavalitsuse üksusele laekunud maismaal paikneva tuuleelektrijaama tuuleenergiast elektrienergia tootmise tasust 50 protsenti maksab kohaliku omavalitsuse üksus maismaa tuulepargi mõjualas asuvate eluruumide omanikele eluruumi kohta võrdselt tasu (edaspidi elukohaga seotud tuuleenergiast elektrienergia tootmise tasu), kui eluruum vastab taotlemise aastale eelneva kalendriaasta 1. jaanuaril järgmistele tingimustele:
 
 - 1) eluruum on füüsilise isiku omand ja
 
 - 2) eluruum on omaniku rahvastikuregistrijärgne elukoht.
 
-(2) Maismaa tuulepargi mõjuala käesoleva seaduse tähenduses on Eesti Vabariigi piirkond, mis ulatub kuni 250 meetri kõrguse tuuleelektrijaama puhul kahe kilomeetri ja 250-meetrise ning kõrgema tuuleelektrijaama puhul kolme kilomeetri kauguseni tuuleelektrijaama lähima torni keskpunktist. Kui vastavalt kas kahe või kolme kilomeetri kauguseni tuuleelektrijaama lähima torni keskpunktist ulatuv piirjoon läbib kinnistut, ulatub mõjuala kinnisasja kaugeima piirini.
+(2) Maismaa tuulepargi mõjuala käesoleva seaduse tähenduses on Eesti Vabariigi piirkond, mis ulatub kuni 250 meetri kõrguse tuuleelektrijaama puhul kahe kilomeetri ja 250-meetrise ning kõrgema tuuleelektrijaama puhul kolme kilomeetri kauguseni lähima tuuleelektrijaama torni keskpunktist. Kui vastavalt kas kahe või kolme kilomeetri kauguseni lähima tuuleelektrijaama torni keskpunktist ulatuv piirjoon läbib kinnistut, ulatub mõjuala kinnisasja kaugeima piirini.
 
-(3) Elukohaga seotud tuuleenergiast elektrienergia tootmise tasu maksimaalne suurus eluruumi kohta on kalendriaastas vastava aasta kuue kuu Eesti töötasu alammäär.
+(2¹) Elukohaga seotud tuuleenergiast elektrienergia tootmise tasu ei maksta käesoleva seaduse § 21⁵ lõike 1 alusel laekunud tasust, välja arvatud juhul, kui kohaliku omavalitsuse üksus on otsustanud teisiti.
+
+(2²) Kohaliku omavalitsuse üksus võib põhjendatud juhul elukohaga seotud tuuleenergiast elektrienergia tootmise tasu maksta füüsilisele isikule, kes ei vasta käesoleva paragrahvi lõikes 1 või 9 sätestatud nõuetele.
+
+(3) Elukohaga seotud tuuleenergiast elektrienergia tootmise tasu maksimaalne suurus ühe tuulepargi mõjualas asuva eluruumi kohta on kalendriaasta vastava aasta kuue kuu Eesti töötasu alammäär.
 
 (4) Kohaliku omavalitsuse üksus avaldab veebilehel teabe elukohaga seotud tuuleenergiast elektrienergia tootmise tasu kohta.
 
@@ -22,7 +26,7 @@
 
 (9) Elukohaga seotud tuuleenergiast elektrienergia tootmise tasu saamise õigus on isikul, kes oli vastava eluruumi omanik eelmise kalendriaasta 1. jaanuari seisuga.
 
-(10) Ühe eluruumi kohta saab esitada ühe taotluse. Kui eluruum on isikute kaas- või ühisomandis, esitavad isikud taotluse ühiselt ning kohaliku omavalitsuse üksus maksab kaas- või ühisomanikule elukohaga seotud tuuleenergiast elektrienergia tootmise tasu võrdeliselt talle kuuluva eluruumi omandi osaga.
+(10) Kui eluruum on isikute kaas- või ühisomandis, esitavad omanikud taotlused eraldiseisvalt ning kohaliku omavalitsuse üksus maksab nõuetekohase taotluse esitanud kaas- või ühisomanikele elukohaga seotud tuuleenergiast elektrienergia tootmise tasu võrdsetes osades eluruumi kohta arvestatud tasust.
 
 (11) Elukohaga seotud tuuleenergiast elektrienergia tootmise tasu maksab kohaliku omavalitsuse üksus eluruumi omanikule või tema kirjalikult volitatud isikule 30 päeva jooksul pärast taotluse esitamise tähtaega.
 

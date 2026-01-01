@@ -6,7 +6,9 @@
 
 - 2) meres paikneva tuuleelektrijaama puhul meretuulepargi mõjualas asuvale kohaliku omavalitsuse üksusele ja tuuleelektrijaamast põhjustatud kalasaagi vähenemisel kalandusettevõtjale.
 
-(2) Tuuleenergiast elektrienergia tootmise tasu makstakse alates tuuleelektrijaama ehitamise alustamise teatise registreerimisest kuni tuuleelektrijaama tema asukohast eemaldamiseni.
+(2) Tuuleenergiast elektrienergia tootmise tasu makstakse alates tuuleelektrijaama ehitamise alustamisest kuni tuuleelektrijaama selle asukohast eemaldamiseni.
+
+(2¹) Kui tuuleelektrijaama ehitamise alustamise teatis on esitatud enne ehitamise alustamist, loetakse tuuleelektrijaama ehitamise alustamiseks käesoleva seaduse tähenduses teatise esitamisele järgnev päev.
 
 (3) Tuuleelektrijaam käesoleva seaduse tähenduses on tuule kineetilist energiat elektrienergiaks muundav tootmisseade, mille kõrgus on vähemalt 30 meetrit maa- või merepinnast.
 
