@@ -10,9 +10,9 @@
 
 (5) Looduslikku tasakaalu ohustavate võõrliikide isendite tehistingimustes kasvatamine ja tehingud nende liikide elusate isenditega on keelatud, välja arvatud teaduslikult põhjendatud juhtudel Keskkonnaameti loa alusel.
 
-(6) Ettevõtjal peab olema tegevusluba mingi ja kähriku tehistingimustes pidamiseks (edaspidi farmi tegevusluba).
+(6) [Kehtetu]
 
-(7) Mingi ja kähriku isendeid võib Eestisse sisse tuua ainult Keskkonnaameti loa alusel verevärskenduse eesmärgil ning mitte rohkem kui 20 protsendi ulatuses põhikarja suurusest farmi kohta kahe aasta jooksul.
+(7) [Kehtetu]
 
 (8) Valdkonna eest vastutav minister kehtestab määrusega võõrliikide lindude loodusesse laskmisega seonduva teabe vahetamise ja Euroopa Komisjoniga konsulteerimise korra.
 
