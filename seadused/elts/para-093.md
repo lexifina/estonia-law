@@ -70,6 +70,8 @@
 
 - 22²) kooskõlastab käesoleva seaduse § 21⁴ lõikes 3 nimetatud tarbimiskajas osalemise tingimused;
 
+- 22³) jälgib tarbimiskajas osalemise ja agregeerimise mahtusid ning hindab käesoleva seaduse § 21⁴ lõikes 3 nimetatud tingimuste uuendamise vajadust;
+
 - 23) kontrollib, et tarbijatele on tagatud kiire juurdepääs nende tarbimisandmetele ilma lisatasu nõudmata;
 
 - 23¹) jälgib ja hindab põhivõrguettevõtja ja jaotusvõrguettevõtja tulemuslikkust Euroopa Parlamendi ja nõukogu määruse (EL) nr 347/2013 üleeuroopalise energiataristu suuniste kohta ja millega tunnistatakse kehtetuks otsus nr 1364/2006/EÜ ning muudetakse määrusi (EÜ) nr 713/2009, (EÜ) nr 714/2009 ja (EÜ) nr 715/2009 (ELT L 115, 25.04.2013, lk 39–75) artikli 2 punktis 7 määratletud nutivõrgu arendamisel, millega edendatakse energiatõhusust ja taastuvate energiaallikate lõimimist, ning avaldab oma veebilehel iga kahe aasta järel hindamise tulemuste kohta aruande koos soovitustega;

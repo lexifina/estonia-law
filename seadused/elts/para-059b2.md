@@ -17,3 +17,13 @@
 (8) Kui käesoleva paragrahvi lõikes 6 nimetatud andmed jäetakse ettenähtud tähtajal esitamata, on põhivõrguettevõtjal õigus koostada arve jaotusvõrguettevõtja või liinivaldaja tarbijate tarbimise prognoosi alusel. Täpsete andmete selgumise korral esitab põhivõrguettevõtja tasaarvestuse järgmise kuu arvel.
 
 (9) Põhivõrguettevõtja maksab tootjale käesoleva seaduse §-s 59 nimetatud toetuse välja kalendrikuu 21. kuupäeval, kui §-s 59¹ nimetatud nõuded on täidetud.
+
+(10) Salvestusperioodi vältel elektrivõrgust energiasalvestusüksusesse salvestatud elektrienergia eest samal perioodil elektrivõrku tagastatud elektrienergia koguse ulatuses käesolevas paragrahvis viidatud toetuste rahastamise kulu ei rakendu, kui on täidetud vähemalt üks järgmistest tingimustest:
+
+- 1) energiasalvestusüksusele on käesoleva seaduse § 67 lõike 1¹ kohaselt rajatud täiendav mõõtepunkt;
+
+- 2) mõõtepunktis, kus asub energiasalvestusüksus, puudub muu tarbimine kui energiasalvestusüksuse või elektrijaama omatarve ja energiasalvestusüksuse netovõimsus on vähemalt 50 protsenti mõõtepunkti tarbimissuunalisest läbilaskevõimsusest;
+
+- 3) mõõtepunktis, kus asub energiasalvestusüksus, toimub üksnes elektrienergia salvestamine ja tarbimine;
+
+- 4) energiasalvestusüksuse poolt elektrivõrgust võetud ja elektrivõrku tagasi antud elektrienergia on mõõdetud spetsiaalse mõõtevahendiga, energiasalvestusüksus osutab võrguettevõtjale käesoleva seaduse §-s 66² nimetatud paindlikkusteenust või komisjoni määruse (EL) 2017/2195 artikli 2 punktis 3 nimetatud tasakaalustamisteenust ning spetsiaalse mõõtevahendiga mõõdetud mõõteandmed on edastatud käesoleva seaduse §-s 42¹ nimetatud andmevahetusplatvormile.

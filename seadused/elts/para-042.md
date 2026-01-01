@@ -44,7 +44,9 @@
 
 - 8) elektrisüsteemi saartalitlusvõime tagamise tehnilised nõuded;
 
-- 9) tarbimiskajas osalemise tingimustega seotud õigused ja kohustused.
+- 9) tarbimiskajas osalemise tingimustega seotud õigused ja kohustused;
+
+- 10) spetsiaalsele mõõtevahendile kohaldatavad andmete valideerimise nõuded ning tehnilised ja metroloogianõuded.
 
 (4) Valdkonna eest vastutav minister kehtestab määrusega elektrituru toimimise võrgueeskirja, millega sätestatakse:
 

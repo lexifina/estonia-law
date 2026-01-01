@@ -46,6 +46,10 @@
 
 (10) Salvestusperioodi vältel salvestatud elektrienergia elektrivõrku tagastamise eest käesoleva paragrahvi lõike 1 punkti 4 kohast edastamistasu ei rakendata.
 
+(10¹) Salvestusperioodi vältel elektrivõrgust energiasalvestusüksusesse salvestatud elektrienergia eest ei võeta samal perioodil elektrivõrku tagastatud elektrienergia koguse ulatuses käesoleva paragrahvi lõike 1 punkti 4 kohast edastamistasu, kui on täidetud vähemalt üks käesoleva seaduse § 59² lõike 10 punktides 1–4 nimetatud tingimustest.
+
+(10²) Võrguettevõtjal on õigus võtta käesoleva seaduse § 67 lõikes 1¹ nimetatud mõõtepunkti kasutamise tingimuste rikkumise korral tasu salvestatud elektrienergia edastamise ja toetuste rahastamise eest vastavalt võrgust tarbitud elektrienergia kogustele tagasiulatuvalt kuni 12 kuu eest alates rikkumise tuvastamisest.
+
 (11) Võrguettevõtja võib võrgukadude korvamiseks ostetava elektrienergia (edaspidi kaoelekter) hankida elektrienergia tarnelepingu alusel tingimusel, et tarneleping:
 
 - 1) sisaldab üksnes taastuvatest energiaallikatest toodetud elektrienergia tarnet;
@@ -55,3 +59,5 @@
 - 3) on sõlmitud tarnijaga, kes on leitud riigihangete seaduse kohaselt läbiviidud avatud hankemenetluse käigus.
 
 (12) Erandina käesoleva paragrahvi lõike 11 punktist 2 võib tarneleping olla sõlmitud üle 50 protsendi ulatuses iga-aastasest võrguettevõtja poolt prognoositavast kaoelektri kogusest, kui selleks on Konkurentsiamet käesoleva seaduse § 72 lõikes 8 nimetatud põhimõtetest lähtudes andnud heakskiidu.
+
+(13) Käesoleva seaduse §-s 21⁴ nimetatud kohustuste täitmisega seotud põhjendatud kulud lisatakse põhivõrguettevõtja tegevuskuludesse ja nendega arvestatakse võrgutasude kujundamisel.
