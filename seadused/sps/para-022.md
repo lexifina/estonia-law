@@ -6,4 +6,4 @@ Valla- või linnavalitsus võib keelduda loa andmisest kümne tööpäeva jooksu
 
 - 2) kui loa taotlus ei ole esitatud õigeaegselt;
 
-- 3) kui korraldaja ei täida loa taotluse kooskõlastanud ametkondade kooskõlastamise tingimusi, mis peavad olema täidetud enne loa andmist.
+- 3) kui korraldaja ei täida loa taotluse kooskõlastanud asutuste kooskõlastamise tingimusi, mis peavad olema täidetud enne loa andmist.

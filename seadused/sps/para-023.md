@@ -2,7 +2,7 @@
 
 Korraldaja on kohustatud spordiürituse planeerimisel, ettevalmistamisel ja korraldamisel:
 
-- 1) tagama spordiüritusel osalejate turvalisuse;
+- 1) tagama spordiüritusel osalejate turvalisuse, sealhulgas pürotehnika mittekasutamise või kasutamise vastavalt loa tingimustele;
 
 - 2) tagama piletimüügi korralduse range kontrolli, et eri võistlejate toetajad oleksid üksteisest eraldatud;
 
@@ -10,4 +10,4 @@ Korraldaja on kohustatud spordiürituse planeerimisel, ettevalmistamisel ja korr
 
 - 4) tagama võistluspaigas avaliku korra ja heakorra;
 
-- 5) täitma loa taotluse kooskõlastanud ametkondade esitatud tingimusi.
+- 5) täitma loa taotluse kooskõlastanud asutuste esitatud tingimusi.
