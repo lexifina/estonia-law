@@ -26,7 +26,7 @@
 
 (13) Käesoleva seaduse § 87¹ lõikes 5 nimetatud elektrienergia tootmise tehnoloogia muutmise keeldu rakendatakse enne käesoleva lõike jõustumist sõlmitud liitumislepingu suhtes alates 2023. aasta 1. augustist.
 
-(14) Käesoleva seaduse § 87¹ lõikes 1 nimetatud tagatist rakendatakse käesoleva lõike jõustumise seisuga esitatud liitumistaotluse ning sõlmitud ja täitmisel oleva tootmissuunalise liitumislepingu suhtes alates 60 päeva möödumisest käesoleva lõike jõustumisest arvates.
+(14) [Kehtetu]
 
 (15) Käesoleva seaduse § 87¹ lõikes 6 nimetatud tasu rakendatakse käesoleva lõike jõustumise seisuga sõlmitud ja täitmisel oleva tootmissuunalise liitumislepingu suhtes alates § 87¹ lõikes 4 nimetatud perioodi möödumisest iga järgmise aasta eest.
 
@@ -56,7 +56,7 @@
 
 (25) Käesoleva seaduse § 74 lõikes 7 nimetatud liitumistasude hinnakiri hakkab kehtima 30. päeval pärast selle avalikustamist võrguettevõtja veebilehel.
 
-(26) Käesoleva seaduse § 87¹ lõikeid 1, 2 ja 3 kohaldatakse elektrivõrguga liitumisel kuni § 74 lõikes 7 nimetatud liitumistasude hinnakirja kehtima hakkamiseni.
+(26) [Kehtetu]
 
 (27) Käesoleva seaduse § 87¹ lõike 7 teises lauses sätestatud tasu vabastust rakendatakse alates 2023. aasta 17. märtsist tehnilise koostöö ja varustuskindluse tagamise lepingule, mis on sõlmitud enne 2024. aastat.
 

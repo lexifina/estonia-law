@@ -1,16 +1,12 @@
 # § 87¹. Tootmissuunalise liitumise lepingutingimused
 
-(1) Üle 15 kW elektrilise võimsusega seadme võrguga liitmiseks tootmissuunalise liitumise taotluse esitamise ajaks on turuosaline kohustatud maksma võrguettevõtjale tagatiseks 38 000 eurot megavoltampri kohta. Võrguettevõtja ei rakenda tagatise nõuet, kui taotleja on tasunud vähemalt 70 protsenti liitumistasust või kui liitumistaotlus esitatakse korterelamule rajatava tootmisseadme ühendamiseks võrguga. Tagatis tagastatakse turuosalisele või see arvestatakse tema liitumistasu katteks vaid juhul, kui turuosaline on alustanud liitumistaotluse kohase tootmisseadmega elektrienergia tootmist käesoleva paragrahvi lõikes 4 nimetatud perioodi jooksul, või juhul, kui liitumistaotlust ei võetud menetlusse. Muul juhul tagatis tagastamisele ei kuulu.
+(1) [Kehtetu]
 
 (1¹) Põhivõrguettevõtja ja tegevusloaga võrguettevõtja võivad üles öelda tegevusloaga jaotusvõrguettevõtjaga sõlmitud liitumislepingu tootmisvõimsuse ulatuses, milles tootmisseadet käesoleva paragrahvi lõikes 4 nimetatud perioodi jooksul võrku ei ühendatud.
 
-(2) Tagatiseks võib olla:
+(2) [Kehtetu]
 
-- 1) krediidiasutuse, finantseerimisasutuse või kindlustusandja garantii;
-
-- 2) tagatisraha, mis on kantud võrguettevõtja esitatud arvelduskontole.
-
-(3) Käesoleva paragrahvi lõikes 2 nimetatud krediidiasutuse, finantseerimisasutuse või kindlustusandja reiting peab olema vähemalt investeerimisjärgu krediidireiting.
+(3) [Kehtetu]
 
 (4) Tootmise alustamiseks ettenähtud periood on päikesepaneelide paigaldamisel üks aasta, avameretuuleparkide paigaldamisel kolm aastat ja muude tehnoloogiate puhul kaks aastat. Tootmise alustamise perioodi arvestus algab liitumispunkti valmimise tähtajast või võrguühenduse ja tootmisseadme kogu tootmissuunalise liitumisvõimsuse kasutamiseks vajalike liitumislepinguliste tööde valmimise ajast, olenevalt sellest, kumb saabub hiljem.
 
