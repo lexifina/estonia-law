@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Käesolev seadus reguleerib hüvitiste määramise ja maksmise tingimusi ning korda töötuks jäämise, koondamise ja tööandja maksejõuetuse korral, töötuskindlustuse korraldust ning tööturuteenuste ja -toetuste, välja arvatud töötutoetuse finantseerimises osalemist.
+(1) Käesolev seadus reguleerib hüvitiste määramise ja maksmise tingimusi ning korda töötuks jäämise, koondamise ja tööandja maksejõuetuse korral, töötuskindlustuse korraldust ning tööturuteenuste ja -toetuste finantseerimises osalemist.
 
 (2) Käesoleva seadusega luuakse avalik-õiguslik juriidiline isik Eesti Töötukassa (edaspidi töötukassa), mis täidab käesolevast seadusest, tööturumeetmete seadusest, töövõimetoetuse seadusest ning teistest õigusaktidest tulenevaid kohustusi.
 

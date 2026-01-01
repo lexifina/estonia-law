@@ -8,17 +8,17 @@
 
 - 2) korraldab tööturuteenuste osutamist ja osutab tööturuteenuseid;
 
-- 3) maksab tööturutoetusi ja töötutoetust;
+- 3) maksab tööturutoetusi;
 
 - 3¹) hindab töövõimet ja maksab töövõimetoetust;
 
 - 4) maksab sotsiaalmaksu sotsiaalmaksuseaduse § 2 lõike 1 punkti 8 ning § 6 lõike 1 punktide 5–7 ja 11 alusel;
 
-- 5) peab arvestust töötute, tööturuteenuse osutamise, tööturutoetuste ja töötutoetuse maksmise, töövõime hindamise ja töövõimetoetuse maksmise ning käesoleva seaduse alusel kindlustatute ja hüvitiste maksmise üle;
+- 5) peab arvestust töötute, tööturuteenuse osutamise, tööturutoetuste maksmise, töövõime hindamise ja töövõimetoetuse maksmise ning käesoleva seaduse alusel kindlustatute ja hüvitiste maksmise üle;
 
 - 6) analüüsib tööturu olukorda ning töötukassa tegevuse, sealhulgas töötuskindlustuse ja rakendatavate tööturumeetmete ning töövõime hindamise ja töövõimetoetuse mõju ja tulemuslikkust;
 
-- 7) osaleb töötuskindlustuse, tööturumeetmete ja töötutoetuse ning töövõime hindamise ja töövõimetoetuse planeerimisel ning avaldab arvamust töötuskindlustusega, tööturuteenuste ja -toetustega, töötutoetusega ning töövõime hindamise ja töövõimetoetusega seotud õigusaktide eelnõude kohta;
+- 7) osaleb töötuskindlustuse, tööturumeetmete, töövõime hindamise ja töövõimetoetuse planeerimisel ning avaldab arvamust töötuskindlustusega, tööturuteenuste ja -toetustega ning töövõime hindamise ja töövõimetoetusega seotud õigusaktide eelnõude kohta;
 
 - 7¹) kontrollib töötukassa rahastatavate tööturumeetmete kvaliteeti;
 

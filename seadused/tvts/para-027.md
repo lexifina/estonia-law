@@ -25,3 +25,5 @@
 (9) Käesoleva paragrahvi lõigetes 7–7² nimetatud ettemakse tegemisel ei kohaldata käesoleva seaduse § 12 lõikes 1 ning § 13 lõigetes 3 ja 5–7 sätestatut.
 
 (10) Käesoleva seaduse § 13 lõike 3¹ 2025. aasta 13. juunil jõustunud redaktsiooni kohaldatakse pärast 2025. aasta 30. aprilli lõppenud töölepingu lõppemisel makstud töötasule ja teenistussuhte lõppemisel makstud palgale.
+
+(11) Kui osalise või puuduva töövõimega isikule määratakse töövõimetoetus perioodi eest, mille eest talle maksti töötutoetust tööturumeetmete seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni alusel, vähendatakse sama perioodi eest makstavat töövõimetoetust töötutoetuse summa võrra.

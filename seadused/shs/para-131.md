@@ -24,8 +24,16 @@
 
 (9) Kuni 24-aastasel õpilasel, kes õpib põhikoolis, gümnaasiumis või kutseõppeasutuses ja kuni 24-aastasel üliõpilasel, kes õpib ülikoolis, rakenduskõrgkoolis või kutseõppeasutuses ning kelle rahvastikuregistrisse kantud elukoha aadressiandmed ei lange kokku käesoleva paragrahvi lõikes 7 nimetatud perekonnaliikmete elukoha aadressiandmetega, on õigus saada toimetulekutoetust oma rahvastikuregistrijärgse elukoha kohaliku omavalitsuse üksusest, kui tema perekonnale määrati toimetulekutoetus eelmisel või jooksval kuul.
 
-(10) Kui õpilane või üliõpilane saab toimetulekutoetuse taotlemise kuul 25-aastaseks, ei kohaldata tema suhtes käesoleva paragrahvi lõikeid 8 ja 9.
+(9¹) Kohaliku omavalitsuse üksus võib toimetulekutoetuse määrata kuni 24-aastasele õpilasele, kes õpib põhikoolis, gümnaasiumis või kutseõppeasutuses, ja kuni 24-aastasele üliõpilasele, kes õpib ülikoolis, rakenduskõrgkoolis või kutseõppeasutuses, kui tema:
 
-(11) Õpilase ja üliõpilase suhtes, kes on abielus või registreeritud kooselus või lapse vanem või eestkostja, ei kohaldata käesoleva paragrahvi lõikeid 8 ja 9, kui õpilase või üliõpilase tegelik elukoht erineb käesoleva paragrahvi lõikes 7 nimetatud perekonnaliikmete tegelikust elukohast.
+- 1) rahvastikuregistrisse kantud elukoha aadressiandmed ei lange kokku käesoleva paragrahvi lõikes 7 nimetatud perekonnaliikmete elukoha aadressiandmetega;
+
+- 2) perekonnale ei ole toimetulekutoetust määratud eelmisel või jooksval kuul;
+
+- 3) suhted perekonnaliikmetega on katkenud või puuduvad või esinevad muud põhjendavad asjaolud, mis on seotud perekondlike suhete või olukorraga.
+
+(10) Kui õpilane või üliõpilane saab toimetulekutoetuse taotlemise kuul 25-aastaseks, ei kohaldata tema suhtes käesoleva paragrahvi lõikeid 8‒9¹.
+
+(11) Õpilase ja üliõpilase suhtes, kes on abielus või registreeritud kooselus või lapse vanem või eestkostja, ei kohaldata käesoleva paragrahvi lõikeid 8‒9¹, kui õpilase või üliõpilase tegelik elukoht erineb käesoleva paragrahvi lõikes 7 nimetatud perekonnaliikmete tegelikust elukohast.
 
 (12) Eestkostetavat, kelle eestkostjaks on temaga koos elav perekonnaliige, ei loeta toimetulekutoetuse määramisel perekonnaliikmeks.

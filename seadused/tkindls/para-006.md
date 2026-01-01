@@ -1,12 +1,12 @@
-# § 6. Õigus töötuskindlustushüvitisele
+# § 6. Õigus sissetulekupõhisele töötuskindlustushüvitisele
 
-(1) Õigus töötuskindlustushüvitisele on kindlustatul:
+(1) Õigus sissetulekupõhisele töötuskindlustushüvitisele on kindlustatul:
 
 - 1) kes on töötuna arvele võetud tööturumeetmete seaduse § 8 kohaselt ja
 
 - 2) kellel on töötuskindlustusstaaži vähemalt 12 kuud töötuna arvelevõtmisele eelnenud 36 kuu jooksul.
 
-(2) Töötuskindlustushüvitisele ei ole õigust kindlustatul, kelle viimane töö- või teenistussuhe lõppes:
+(2) Sissetulekupõhisele töötuskindlustushüvitisele ei ole õigust kindlustatul, kelle viimane töö- või teenistussuhe lõppes:
 
 - 1) töölepingu ülesütlemisel töötaja algatusel või teenistussuhte lõpetamisel ametniku algatusel, välja arvatud töösuhte lõpetamisel töölepingu seaduse § 37 lõikes 5, § 91 lõikes 2 ja § 107 lõikes 2 või teenistussuhte lõpetamisel avaliku teenistuse seaduse § 105 lõigetes 1 ja 2 nimetatud alustel;
 
@@ -14,14 +14,14 @@
 
 - 3) poolte kokkuleppel.
 
-(2¹) Kindlustatul ei teki õigust töötuskindlustushüvitisele tööturumeetmete seaduse §-s 11 sätestatud ajutise töötamise alusel.
+(2¹) Kindlustatul ei teki õigust sissetulekupõhisele töötuskindlustushüvitisele tööturumeetmete seaduse §-s 11 sätestatud ajutise töötamise alusel.
 
-(3) Kindlustatul, kellele on makstud töötutoetust tööturumeetmete seaduse alusel, on õigus töötuskindlustushüvitisele juhul, kui ta on pärast töötutoetuse maksmise lõpetamist töötanud, olnud avalikus teenistuses või osutanud teenust võlaõigusliku lepingu alusel, välja arvatud tööturumeetmete seaduse §-s 11 nimetatud ajutine töötamine, ja ta vastab muudele käesolevas seaduses sätestatud töötuskindlustushüvitise saamise tingimustele.
+(3) [Kehtetu]
 
-(4) Kindlustatul, kelle viimane töö- või teenistussuhe öeldi üles koondamise tõttu või kes ütles töölepingu üles töölepingu seaduse § 37 lõike 5 alusel ning kes vastab käesoleva paragrahvi lõikes 1 sätestatule, on õigus töötuskindlustushüvitisele:
+(4) Kindlustatul, kelle viimane töö- või teenistussuhe öeldi üles koondamise tõttu või kes ütles töölepingu üles töölepingu seaduse § 37 lõike 5 alusel ning kes vastab käesoleva paragrahvi lõikes 1 sätestatule, on õigus sissetulekupõhisele töötuskindlustushüvitisele:
 
 - 1) kui töösuhe selle tööandjaga või ametniku teenistusstaaž kestis viis kuni kümme aastat – 30 kalendripäeva möödumisel arvates töö- või teenistussuhte lõppemisest;
 
 - 2) kui töösuhe selle tööandjaga või ametniku teenistusstaaž kestis üle kümne aasta – 60 kalendripäeva möödumisel arvates töö- või teenistussuhte lõppemisest.
 
-(5) Kindlustatul, kes kasutas käesoleva paragrahvi lõike 1 punktis 2 nimetatud 36 kuu jooksul emapuhkust, isapuhkust, lapsendajapuhkust või vanemapuhkust, pikendatakse 36-kuulist perioodi puhkusel oldud aja võrra, kui sama aja kohta puuduvad töötukassa andmekogus andmed töötuskindlustusstaaži kohta.
+(5) [Kehtetu]

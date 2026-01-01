@@ -6,7 +6,7 @@
 
 - 2) tööturumeetmete pakkumise korraldamine ja pakkumine, tööandjale töökoha täitmiseks välismaalasega loa andmise otsustamine välismaalaste seaduse alusel ning töötajate vaba liikumise soodustamiseks Euroopa Liidu õigusaktide alusel pandud ülesannete täitmine;
 
-- 3) töötutoetuse määramine ja maksmine;
+- 3) [Kehtetu]
 
 - 4) sotsiaalmaksu erijuhtudel määramine ja maksmine;
 
@@ -40,9 +40,9 @@
 
 - 5) tegevuskava andmed;
 
-- 6) isikule tööturumeetmete osutamise ning hüvitiste, töötutoetuse ja töövõimetoetuse määramise alusandmed;
+- 6) isikule tööturumeetmete osutamise ning hüvitiste ja töövõimetoetuse määramise alusandmed;
 
-- 7) isikule osutatud tööturumeetmete ning hüvitiste, töötutoetuse ja töövõimetoetuse maksmise andmed;
+- 7) isikule osutatud tööturumeetmete ning hüvitiste ja töövõimetoetuse maksmise andmed;
 
 - 8) kindlustatute töötuskindlustusstaaži andmed;
 
@@ -58,7 +58,7 @@
 
 (6) Andmekogu andmeid säilitatakse teenuste osutamiseks, toetuste ja hüvitiste maksmiseks ning töövõime hindamiseks isikustatult järgmiselt:
 
-- 1) töötuna arvelevõtmise, tegevuskava, tööturumeetmete, tööandja ja tööturuteenuse osutaja, töötutoetuse ja töövõimetoetuse maksmise ning töökoha täitmiseks välismaalasega loa taotlemise andmeid säilitatakse nende andmekogusse kandmisest kuni kümme aastat pärast menetluse lõppemist või isiku surma;
+- 1) töötuna arvelevõtmise, tegevuskava, tööturumeetmete, tööandja ja tööturuteenuse osutaja, töövõimetoetuse maksmise ning töökoha täitmiseks välismaalasega loa taotlemise andmeid säilitatakse nende andmekogusse kandmisest kuni kümme aastat pärast menetluse lõppemist või isiku surma;
 
 - 2) kindlustatu ja hüvitiste saajate ning hüvitiste määramise ja maksmise andmeid ning töötuskindlustusmakse andmeid säilitatakse nende andmekogusse kandmisest kuni kümme aastat pärast isiku surma;
 

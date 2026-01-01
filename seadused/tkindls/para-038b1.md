@@ -14,7 +14,7 @@
 
 - 1) tööturuteenuste osutamiseks;
 
-- 2) tööturutoetuste, välja arvatud töötutoetuse maksmiseks;
+- 2) tööturutoetuste maksmiseks;
 
 - 3) [Kehtetu]
 

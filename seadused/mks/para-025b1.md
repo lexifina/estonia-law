@@ -2,7 +2,7 @@
 
 (1) Töötamise register on käesoleva seaduse § 17 lõikes 1 sätestatud registri alamregister, mida peetakse Maksu- ja Tolliametile, Tööinspektsioonile, Eesti Töötukassale, Tervisekassale, Sotsiaalkindlustusametile, Rahapesu Andmebüroole ning Politsei- ja Piirivalveametile seadusega pandud ülesannete täitmise tagamiseks.
 
-(2) Töötamise registri volitatud töötlejad on Tööinspektsioon ja Eesti Töötukassa. Töövaidluskomisjoni juhatajal või sekretäril on õigus teha käesoleva seaduse § 25⁵ punktis 4 nimetatud otsuse alusel töövaidluse lahendamise seaduse §-s 63 nimetatud kandeid. Töötukassal on õigus teha käesoleva seaduse § 25⁵ punktis 3 nimetatud dokumendi alusel kandeid, juhul kui selle alusel tuvastatakse õigus töötuskindlustuse seaduse alusel määratavale hüvitisele või tööturumeetmete seaduse alusel määratavale töötutoetusele.
+(2) Töötamise registri volitatud töötlejad on Tööinspektsioon ja Eesti Töötukassa. Töövaidluskomisjoni juhatajal või sekretäril on õigus teha käesoleva seaduse § 25⁵ punktis 4 nimetatud otsuse alusel töövaidluse lahendamise seaduse §-s 63 nimetatud kandeid. Töötukassal on õigus teha käesoleva seaduse § 25⁵ punktis 3 nimetatud dokumendi alusel kandeid, juhul kui selle alusel tuvastatakse õigus töötuskindlustuse seaduse alusel määratavale hüvitisele.
 
 (3) Käesolevas jaos kasutatakse töötamise registriga seotud mõisteid järgmises tähenduses:
 

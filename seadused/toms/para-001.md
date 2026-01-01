@@ -8,7 +8,7 @@
 
 - 3) töötuna arvelevõtmise nõuded;
 
-- 4) töötutoetuse maksmise tingimused ja kord ning rahastamise põhimõtted;
+- 4) [Kehtetu]
 
 - 5) töövahendus ja renditööjõu vahendamine ettevõtja poolt;
 

@@ -10,6 +10,8 @@
 
 (5) Aluseta määratud ja makstud hüvitise nõuab töötukassa käesoleva paragrahvi lõigetes 1–4 nimetatud isikult tagasi korraga või temaga kokkuleppel koostatud tagasimaksegraafiku alusel.
 
+(5¹) Kui isik alusetult makstud töötuskindlustushüvitist töötukassa antud tähtajaks korraga tagasi ei maksa või käesoleva paragrahvi lõikes 5 nimetatud tagasimaksegraafikut ei täida, on töötukassal õigus alusetult makstu korraga või osade kaupa järgmistest töötuskindlustushüvitise väljamaksetest kinni pidada. Töötuskindlustushüvitise kinnipidamisel säilitatakse isikule vähemalt 50 protsenti maksmisele kuuluvast hüvitisest. Isiku kirjalikul nõusolekul võib kinni pidada rohkem kui 50 protsenti maksmisele kuuluvast hüvitisest.
+
 (6) Kui isik ei maksa alusetult määratud ja makstud hüvitisi tagasi, tehakse enammakstud summade tagasinõudmiseks ettekirjutus koos hoiatusega. Hoiatuses märgitud tähtaja jooksul ettekirjutuse täitmata jätmise korral on töötukassal õigus anda ettekirjutus sundtäitmiseks täitemenetluse seadustikus sätestatud korras.
 
 (7) Ettekirjutus koos hoiatusega toimetatakse kätte elektrooniliselt või posti teel väljastusteatega tähtkirjaga.
