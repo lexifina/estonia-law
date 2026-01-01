@@ -4,7 +4,7 @@
 
 (2) Perekonnaseisuasutused on:
 
-- 1) valla- ja linnavalitsus;
+- 1) [Kehtetu]
 
 - 2) maakonnakeskuse kohaliku omavalitsuse üksus;
 
@@ -12,9 +12,9 @@
 
 - 4) Siseministeerium.
 
-(3) Valla- ja linnavalitsused registreerivad sünde ja väljastavad esmaseid sünnitõendeid.
+(3) [Kehtetu]
 
-(3¹) Kohaliku omavalitsuse üksuse poolt käesoleva seaduse kohaselt perekonnaseisutoimingu tegemise kui riikliku ülesande täitmise kulud hüvitatakse kohaliku omavalitsuse üksusele riigieelarvest, võttes aluseks eelarveaastale eelnenud aastal tehtud toimingute arvu ning vastava aasta riigieelarves sätestatud ühe toimingu keskmise arvutatud kulu.
+(3¹) Maakonnakeskuse kohaliku omavalitsuse üksuse poolt käesoleva seaduse kohaselt perekonnaseisutoimingu tegemise kui riikliku ülesande täitmise kulud hüvitatakse maakonnakeskuse kohaliku omavalitsuse üksusele riigieelarvest, võttes aluseks eelarveaastale eelnenud aastal tehtud toimingute arvu ning vastava aasta riigieelarves sätestatud ühe toimingu keskmise arvutatud kulu.
 
 (3²) Maakonnakeskuse kohaliku omavalitsuse üksus käesoleva seaduse tähenduses on kohaliku omavalitsuse üksus või tema õigusjärglane, kuhu kuulub loetelus nimetatud haldusüksus:
 

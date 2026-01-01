@@ -14,4 +14,4 @@
 
 (3) Perekonnaseisuasutus registreerib sünni seitsme tööpäeva jooksul sünni registreerimise avalduse saamise päevast arvates.
 
-(4) Eestkostja ülesandeid täitev valla- või linnavalitsus registreerib sünni ametiülesande korras seitsme tööpäeva jooksul eestkostja ülesannetesse asumise päevast arvates.
+(4) Eestkostja ülesandeid täitev valla- või linnavalitsus esitab sünni registreerimise avalduse seitsme tööpäeva jooksul eestkostja ülesannetesse asumise päevast arvates.
