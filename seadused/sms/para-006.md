@@ -24,19 +24,19 @@
 
 - 5) äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtja töötaja, kes on osalise või puuduva töövõimega isik ning kelle eest sotsiaalmaksu maksmiseks on tööandja esitanud vastava taotluse, käesoleva paragrahvi lõikes 3 sätestatud tingimustel;
 
-- 6) töötutoetust saav isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 7 alusel;
+- 6) [Kehtetu]
 
-- 6¹) isik, kes on töötuna arvele võetud tööturumeetmete seaduse § 8 alusel, kui tema eest ei maksta sotsiaalmaksu käesoleva lõike punkti 6 või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
+- 6¹) isik, kes on töötuna arvele võetud tööturumeetmete seaduse § 8 alusel, kui tema eest ei maksta sotsiaalmaksu käesoleva lõike punkti 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
 
 - 7) tuumakatastroofi, tuumakatsetuse või aatomielektrijaama avarii tagajärgede likvideerimisest osavõtnud mittetöötav isik, kes ei ole riikliku pensioni saaja ega osalise või puuduva töövõimega isik;
 
-- 8) ravikindlustuse seaduse § 5 lõike 2 punktis 1, 2, 4, 5 või 5¹ või lõikes 3 nimetatud isiku ülalpeetav abikaasa või registreeritud elukaaslane, kes kasvatab vähemalt ühte alla 8-aastast last või 8-aastast last kuni esimese klassi lõpetamiseni või vähemalt kolme alla 16-aastast last ning kelle eest või kelle abikaasa või registreeritud elukaaslase eest ei maksa riik sotsiaalmaksu käesoleva lõike punkti 1 või 1¹ alusel;
+- 8) [Kehtetu]
 
 - 9) sotsiaalhoolekande seaduse § 140 alusel määratud sotsiaaltoetust saav isik;
 
 - 10) üks Eestis elav vanem, vanema abikaasa, vanema registreeritud elukaaslane, lapsendaja, eestkostja või hoolduspere vanem, kes kasvatab seitset või enamat alla 19-aastast Eestis elavat või välismaal õppimise tõttu perest eemal viibivat last ja kellele makstakse perehüvitiste seaduse § 21 alusel lasterikka pere toetust, või toetuse mittemaksmisel isik, kes on esitanud Sotsiaalkindlustusametile taotluse, et riik maksaks tema eest sotsiaalmaksu;
 
-- 11) tööturumeetmete seaduse alusel kehtestatud tööhõiveprogrammis sätestatud tööpraktikal, tööharjutusel või vähemalt 80 tundi kestval tööturukoolitusel osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6, 6¹ või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
+- 11) tööturumeetmete seaduse alusel kehtestatud tööhõiveprogrammis sätestatud tööpraktikal, tööharjutusel või vähemalt 80 tundi kestval tööturukoolitusel osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6¹ või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
 
 - 12) [Kehtetu]
 
@@ -76,9 +76,9 @@
 
 (3¹) Käesoleva paragrahvi lõike 1 punktis 6¹ nimetatud isiku eest makstakse sotsiaalmaksu alates 31. päevast tema töötuna arvele võtmisest arvates.
 
-(3²) Kui isik vastab samal ajal mitmele käesoleva paragrahvi lõike 1 punktides 1–3³ ja 6–15 või lõikes 1¹ või 1² sätestatud tingimusele, makstakse tema eest sotsiaalmaksu ühekordselt käesoleva paragrahvi lõikes 2 sätestatud summalt, arvestades lõigetes 2², 2⁴ ja 2⁵ sätestatud erisusi.
+(3²) Kui isik vastab samal ajal mitmele käesoleva paragrahvi lõike 1 punktides 1–3³ ja 6¹–15 või lõikes 1¹ või 1² sätestatud tingimusele, makstakse tema eest sotsiaalmaksu ühekordselt käesoleva paragrahvi lõikes 2 sätestatud summalt, arvestades lõigetes 2², 2⁴ ja 2⁵ sätestatud erisusi.
 
-(3³) Sotsiaalmaksu makstakse käesoleva paragrahvi lõike 1 punktide 1, 1¹ ja 10 ning seejärel 8 alusel vaid ühe last või lapsi kasvatava isiku eest käesolevas lõikes sätestatud punktide järjekorras.
+(3³) Sotsiaalmaksu makstakse käesoleva paragrahvi lõike 1 punktide 1, 1¹ ja 10 alusel vaid ühe last või lapsi kasvatava isiku eest käesolevas lõikes sätestatud punktide järjekorras.
 
 (4) Käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud sotsiaalmaksu maksab asutus või avalik-õiguslik juriidiline isik, millele nähakse riigi-, valla või linna eelarves ette vastavad kulud. Käesoleva paragrahvi lõikes 1² nimetatud sotsiaalmaksu maksab loomeliit või Kultuuriministeerium, kes maksab loometoetust loovisikute ja loomeliitude seaduse alusel. Sotsiaalmaksu maksmise korra kehtestab valdkonna eest vastutav minister.
 
