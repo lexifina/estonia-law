@@ -10,4 +10,4 @@ Valla- või linnavalitsus annab loa kümne tööpäeva jooksul loa taotluse esit
 
 - 4) spordiürituse toimumise alguse ja lõpu kuupäev ning kellaaeg;
 
-- 5) loa taotluse kooskõlastanud ametkondade esitatud tingimused.
+- 5) loa taotluse kooskõlastanud asutuste esitatud tingimused.
