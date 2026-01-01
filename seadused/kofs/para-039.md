@@ -2,7 +2,7 @@
 
 (1) Kohaliku omavalitsuse üksus või kohaliku omavalitsuse üksuse arvestusüksus ei rakenda finantsdistsipliini tagamise meetmeid, kui:
 
-- 1) kahe järjestikuse aruandeaasta lõpu seisuga oli põhitegevuse tulem väiksem käesoleva seaduse § 33 lõikes 2 nimetatud lubatavast väärtusest või
+- 1) aruandeaasta lõpu seisuga oli põhitegevuse tulem väiksem käesoleva seaduse § 33 lõikes 2 nimetatud lubatavast väärtusest või
 
 - 2) aruandeaasta lõpu seisuga ületas netovõlakoormus käesoleva seaduse § 34 lõigetes 3–5 sätestatud netovõlakoormuse ülemmäära.
 
