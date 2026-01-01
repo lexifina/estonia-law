@@ -14,6 +14,6 @@ Registrisse esitavad andmeid:
 
 - 6) avaliku teenindamise lepingu alusel teenindatavate liinide sõidupileti hindade ja sõidusoodustuste kohta asjaomane pädev asutus, kes on sõlminud avaliku teenindamise lepingu;
 
-- 7) liiniloa alusel teenindatavate bussiliinide sõidupileti hindade ja sõidusoodustuste kohta vedaja enda soovil;
+- 7) liiniloa alusel teenindatavate bussiliinide sõidupileti hindade ja sõidusoodustuste kohta vedaja enda soovil.
 
-- 8) teenindajakaartide kohta asjaomane valla- või linnavalitsus, mittetulundusühing või piirkondlik ühistranspordikeskus.
+- 8) [Kehtetu]

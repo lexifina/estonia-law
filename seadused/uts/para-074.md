@@ -14,7 +14,7 @@
 
 - 6) sõidusoodustuste andmed;
 
-- 7) teenindajakaartide andmed;
+- 7) [Kehtetu]
 
 - 8) muud seadusega sätestatud andmed.
 

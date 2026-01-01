@@ -38,6 +38,18 @@
 
 - 9) sõidukikaardi kehtimise aeg.
 
-(3) Teenindajakaardi kohta avalikustatakse riiklikus ühistranspordiregistris käesoleva seaduse § 73 lõike 3 alusel kehtestatud õigusaktis sätestatud andmed.
+(3) Teenindajakaardi kohta avalikustatakse majandustegevuse registris:
+
+- 1) teenindaja ees- ja perekonnanimi;
+
+- 2) teenindaja isikukood;
+
+- 3) teeninduspiirkond;
+
+- 4) teenindajakaardi andja nimetus;
+
+- 5) teenindajakaardi kehtimise aeg;
+
+- 6) teenindajakaardi number.
 
 (4) Teenindajakaardi vormi kehtestab valdkonna eest vastutav minister määrusega.
