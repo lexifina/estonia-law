@@ -36,7 +36,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 15) [Kehtetu]
 
-- 15¹) Eesti Töötukassale tööturumeetmete seaduses, töötuskindlustuse seaduses ja töövõimetoetuse seaduses sätestatud ülesannete täitmiseks, sealhulgas töötutoetuse, kindlustushüvitiste ja töövõimetoetuse määramiseks ja maksmiseks, tööturumeetmete pakkumiseks ning põhjendatuse üle kontrolli tegemiseks;
+- 15¹) Eesti Töötukassale tööturumeetmete seaduses, töötuskindlustuse seaduses ja töövõimetoetuse seaduses sätestatud ülesannete täitmiseks, sealhulgas kindlustushüvitiste ja töövõimetoetuse määramiseks ja maksmiseks, tööturumeetmete pakkumiseks ning põhjendatuse üle kontrolli tegemiseks;
 
 - 16) turujärelevalve asutusele toote ja teenuse ohutuse järelevalve korraldamiseks;
 

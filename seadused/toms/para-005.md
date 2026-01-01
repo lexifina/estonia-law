@@ -18,7 +18,7 @@
 
 (6) Töötukassal on õigus kaasata tööturumeetme vajaduse hindamisse eksperte.
 
-(7) Tööturumeetmete pakkumise korraldamiseks ja pakkumiseks ning töötutoetuse maksmiseks võivad töötukassa ja tööturuteenuse osutaja töödelda järgmisi isikuandmeid:
+(7) Tööturumeetmete pakkumise korraldamiseks ja pakkumiseks võivad töötukassa ja tööturuteenuse osutaja töödelda järgmisi isikuandmeid:
 
 - 1) isiku üldandmed: ees- ja perekonnanimi, isikukood ja välisriigi isikukoodi väljastanud riik või selle puudumise korral sugu ja sünniaeg, teovõime andmed, elukoha aadress, kontaktandmed (postiaadress, telefoninumber ja e-posti aadress);
 
@@ -40,6 +40,6 @@
 
 - 10) keelteoskuse, digipädevuse ja mootorsõiduki juhtimise oskuse andmed;
 
-- 11) muud andmed, mis on käesolevas seaduses nimetatud eesmärkidel aluseks isikule tööturumeetmete pakkumise korraldamisel ja pakkumisel ning töötutoetuse määramisel.
+- 11) muud andmed, mis on käesolevas seaduses nimetatud eesmärkidel aluseks isikule tööturumeetmete pakkumise korraldamisel ja pakkumisel.
 
 (8) Tööturumeetmed, mille andmeid töötukassa vahetab tööturuteenuse osutajaga infosüsteemide andmevahetuskihi X-tee või töötukassa infosüsteemi kaudu, kehtestatakse tööhõiveprogrammiga. Töötukassa teavitab andmete vahetamisest eelnimetatud viisil tööturuteenuse osutajat vähemalt kuus kuud ette.

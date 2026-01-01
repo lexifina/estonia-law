@@ -8,7 +8,7 @@
 
 4. peatükk Töötukassa pakutavad tööturumeetmed
 
-5. peatükk Tööturumeetmete ja töötutoetuse rahastamise allikad
+5. peatükk Tööturumeetmete rahastamise allikad
 
 6. peatükk Töötutoetuse taotlemise, määramise ja maksmise tingimused ja kord
 

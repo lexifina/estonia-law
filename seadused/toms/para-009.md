@@ -38,4 +38,22 @@
 
 - 5) mis ei pea vastama töötu haridusele, erialale ega varasemale töökogemusele.
 
-(7) Kui isik võetakse kuue kuu jooksul töötuna arveloleku lõpetamisest arvates uuesti töötuna arvele ja ta ei ole selle aja jooksul olnud hõivatud käesoleva seaduse § 18 lõikes 3 nimetatud töö või tööga võrdsustatud tegevusega, võetakse talle sobiva töö määratlemisel arvesse ka viimase 12 kuu töötuna arveloleku perioodid. Kui isik on viimase 12 kuu jooksul olnud töötuna arvel kokku 20 nädalat või vähem, loetakse talle sobivaks töö, mis vastab käesoleva paragrahvi lõikele 5, ja alates 21. töötuna arveloleku nädalast loetakse töötule sobivaks töö, mis vastab käesoleva paragrahvi lõikele 6. Töötuna arveloleku 21. nädalast, mis on saadud viimase 12 kuu töötuna arveloleku perioodide liitmisel, loetakse töötule sobivaks töö, mis vastab käesoleva paragrahvi lõikele 6.
+(7) Kui isik võetakse kuue kuu jooksul töötuna arveloleku lõpetamisest arvates uuesti töötuna arvele ja ta ei ole selle aja jooksul olnud hõivatud käesoleva paragrahvi lõikes 8 nimetatud tegevusega, võetakse talle sobiva töö määratlemisel arvesse ka viimase 12 kuu töötuna arveloleku perioodid. Kui isik on viimase 12 kuu jooksul olnud töötuna arvel kokku 20 nädalat või vähem, loetakse talle sobivaks töö, mis vastab käesoleva paragrahvi lõikele 5, ja alates 21. töötuna arveloleku nädalast loetakse töötule sobivaks töö, mis vastab käesoleva paragrahvi lõikele 6. Töötuna arveloleku 21. nädalast, mis on saadud viimase 12 kuu töötuna arveloleku perioodide liitmisel, loetakse töötule sobivaks töö, mis vastab käesoleva paragrahvi lõikele 6.
+
+(8) Käesoleva paragrahvi lõikes 7 nimetatud tegevuseks loetakse:
+
+- 1) töötamist töölepingu alusel või avalikus teenistuses;
+
+- 2) ametis olemist Riigikogu liikmena, Euroopa Parlamendi liikmena, Vabariigi Presidendina, Vabariigi Valitsuse liikmena, kohtunikuna, õiguskantslerina, riigikontrolörina, riikliku lepitajana, kohaliku omavalitsuse üksuse volikogu palgalise esimehena või palgalise aseesimehena, valla- või linnavalitsuse palgalise liikmena, sealhulgas vallavanemana või linnapeana, osavalla- või linnaosavanemana;
+
+- 3) avalik-õigusliku ameti pidamist sõltumatu isikuna;
+
+- 4) Eestis teenuse osutamist töövõtu-, käsundus- või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel ja teenuse osutamist või kauba müümist ettevõtlustulu lihtsustatud maksustamise seaduse tähenduses;
+
+- 5) tegutsemist füüsilisest isikust ettevõtjana Eestis või osalemist abikaasa või registreeritud elukaaslasena füüsilisest isikust ettevõtja ettevõtte tegevuses, kui abikaasa või registreeritud elukaaslane oli kantud maksukohustuslaste registrisse, arvestamata seejuures ajavahemikku, millal ettevõtte tegevus oli peatatud või hooajaline tegevus lõppenud;
+
+- 6) õppimist õppeasutuse statsionaarses õppes või täiskoormusega õppes, kui isik on oma õpingud lõpetanud;
+
+- 7) viibimist ajateenistuses, korralises asendusteenistuses või erakorralises reservasendusteenistuses;
+
+- 8) Eesti Vabariigi välisesinduses töötava teenistujaga või pikaajalisse välislähetusse saadetud ametnikuga abikaasa või registreeritud elukaaslasena kaasasolekut, kui talle makstakse välisteenistuse seaduse §-s 67 nimetatud abikaasa ja registreeritud elukaaslase tasu.

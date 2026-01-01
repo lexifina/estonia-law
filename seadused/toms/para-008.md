@@ -18,15 +18,15 @@
 
 - 5) peab sõltumatu isikuna avalik-õiguslikku ametit;
 
-- 6) on äriühingu juhatuse liige, prokurist, täis- või usaldusühingut esindama volitatud osanik, välismaa äriühingu filiaali juhataja või mitteresidendi muu püsiva tegevuskoha juht, välja arvatud juhul, kui ta ei saa selle eest tasu ning vastab töötuskindlustuse seaduse § 6 lõike 1 punktis 2 ja lõikes 2 või § 8 lõikes 2 sätestatud töötuskindlustushüvitise saamise tingimustele;
+- 6) on äriühingu juhatuse liige, prokurist, täis- või usaldusühingut esindama volitatud osanik, välismaa äriühingu filiaali juhataja või mitteresidendi muu püsiva tegevuskoha juht, välja arvatud juhul, kui ta ei saa selle eest tasu ning vastab töötuskindlustuse seaduse § 6 lõike 1 punktis 2 ja lõikes 2 või § 6¹ lõike 1 punktis 2 või § 8² lõikes 1 sätestatud töötuskindlustushüvitise saamise tingimustele;
 
 - 7) on juriidilise isiku tulumaksuseaduse §-s 9 nimetatud juhtimis- või kontrollorgani liige, keda ei ole nimetatud käesoleva lõike punktis 6, ja saab selle eest tasu;
 
-- 8) on registreeritud füüsilisest isikust ettevõtjana, välja arvatud juhul, kui tema ettevõtte tegevus on peatatud või hooajaline tegevus on lõppenud ning ta vastab töötuskindlustuse seaduse § 6 lõike 1 punktis 2 ja lõikes 2 või § 8 lõikes 2 sätestatud töötuskindlustushüvitise saamise tingimustele;
+- 8) on registreeritud füüsilisest isikust ettevõtjana, välja arvatud juhul, kui tema ettevõtte tegevus on peatatud või hooajaline tegevus on lõppenud ning ta vastab töötuskindlustuse seaduse § 6 lõike 1 punktis 2 ja lõikes 2 või § 6¹ lõike 1 punktis 2 või § 8² lõikes 1 sätestatud töötuskindlustushüvitise saamise tingimustele;
 
-- 9) on kantud maksukohustuslaste registrisse füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasa või registreeritud elukaaslasena, välja arvatud juhul, kui füüsilisest isikust ettevõtja ettevõtte tegevus on peatatud või hooajaline tegevus on lõppenud ning ta vastab töötuskindlustuse seaduse § 6 lõike 1 punktis 2 ja lõikes 2 või § 8 lõikes 2 sätestatud töötuskindlustushüvitise saamise tingimustele;
+- 9) on kantud maksukohustuslaste registrisse füüsilisest isikust ettevõtja ettevõtte tegevuses osaleva abikaasa või registreeritud elukaaslasena, välja arvatud juhul, kui füüsilisest isikust ettevõtja ettevõtte tegevus on peatatud või hooajaline tegevus on lõppenud ning ta vastab töötuskindlustuse seaduse § 6 lõike 1 punktis 2 ja lõikes 2 või § 6¹ lõike 1 punktis 2 või § 8² lõikes 1 sätestatud töötuskindlustushüvitise saamise tingimustele;
 
-- 10) õpib õppeasutuses statsionaarses õppes või täiskoormusega õppes, välja arvatud juhul, kui keskhariduse tasemel toimuvas statsionaarses õppes, kutseõppe statsionaarses õppes või kõrghariduse tasemel toimuvas täiskoormusega õppes õppiv isik on viimase 12 kuu jooksul olnud vähemalt 180 päeva hõivatud käesoleva seaduse § 18 lõike 3 punktides 1–4 nimetatud tegevusega või viibib akadeemilisel puhkusel;
+- 10) õpib õppeasutuses statsionaarses õppes või täiskoormusega õppes, välja arvatud juhul, kui keskhariduse tasemel toimuvas statsionaarses õppes, kutseõppe statsionaarses õppes või kõrghariduse tasemel toimuvas täiskoormusega õppes õppiv isik vastab töötuskindlustuse seaduse § 6 lõike 1 punktis 2 ja lõikes 2 või § 6¹ lõike 1 punktis 2 või § 8² lõikes 1 sätestatud töötuskindlustushüvitise saamise tingimustele või viibib akadeemilisel puhkusel;
 
 - 11) on ajateenistuses, korralises asendusteenistuses või erakorralises reservasendusteenistuses;
 

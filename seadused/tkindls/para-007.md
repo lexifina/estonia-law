@@ -18,7 +18,11 @@
 
 (2³) Töötuskindlustusstaažina ei arvestata perioodi, millal isik töötas ajutiselt tööturumeetmete seaduse § 11 tähenduses.
 
-(3) Kindlustusstaaži arvestus lõpetatakse ja kindlustusstaaž loetakse nulliks päevast, mil kindlustatule määratakse töötuskindlustushüvitis käesoleva seaduse alusel. Kindlustatu tööle asumisel, välja arvatud ajutine töötamine tööturumeetmete seaduse § 11 tähenduses, algab kindlustusstaaži arvestus uuesti.
+(3) Kindlustusstaaži arvestus lõpetatakse ja kindlustusstaaž loetakse nulliks päevast, mil kindlustatule määratakse sissetulekupõhine töötuskindlustushüvitis käesoleva seaduse alusel. Kindlustatu tööle asumisel, välja arvatud ajutine töötamine tööturumeetmete seaduse § 11 tähenduses, algab kindlustusstaaži arvestus uuesti.
+
+(3¹) Käesoleva seaduse § 6¹ lõike 1 punktis 2 nimetatud referentsperioodi jooksul kogunenud kindlustusstaaž loetakse nulliks päevast, mil kindlustatule määratakse baasmääras töötuskindlustushüvitis käesoleva seaduse alusel. Kindlustatu tööle asumisel, välja arvatud ajutine töötamine tööturumeetmete seaduse § 11 tähenduses, jätkub kindlustusstaaži arvestus.
+
+(3²) Kui käesoleva paragrahvi lõikes 3¹ nimetatud referentsperioodi on pikendatud käesoleva seaduse § 6² lõike 1 alusel, loetakse nulliks kogu pikendatud referentsperioodil kogunenud kindlustusstaaž.
 
 (4) Kindlustusstaaži arvestamisel võetakse aluseks töötukassa andmekogu andmed, mis:
 

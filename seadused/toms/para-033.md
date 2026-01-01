@@ -7,3 +7,11 @@
 (3) Isikule, kellele alustati töötutoetuse maksmist enne käesoleva seaduse jõustumist, makstakse töötutoetust tööturumeetmete seaduses sätestatud tingimustel.
 
 (4) Kui isik on enne käesoleva seaduse jõustumist esitanud töötukassale töötutoetuse saamise avalduse ja töötutoetuse maksmise kohta ei ole tehtud vastavat otsust, tehakse asjakohane otsus tööturumeetmete seaduses sätestatud tingimustel.
+
+(5) Kui isik on enne 2026. aasta 1. jaanuari esitanud töötukassale töötuskindlustuse seaduse alusel avalduse töötuskindlustushüvitise taotlemiseks ja hüvitise määramata jätmise otsus tehakse pärast 2025. aasta 30. novembrit, on tal õigus esitada töötutoetuse saamise avaldus ka pärast 2025. aasta 31. detsembrit. Nimetatud juhul tehakse asjakohane otsus käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni alusel.
+
+(6) Kui isik on enne 2026. aasta 1. jaanuari esitanud töötukassale töötutoetuse saamise avalduse ja töötutoetuse maksmise kohta ei ole tehtud otsust enne 2026. aasta 1. jaanuari, tehakse asjakohane otsus käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni alusel.
+
+(7) Isikule, kellele makstakse töötutoetust või kellele töötutoetuse maksmine on peatatud käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni alusel ning kelle töötutoetuse saamise periood lõppeb pärast 2025. aasta 31. detsembrit, kohaldatakse käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni kuni toetuse maksmise lõpetamiseni.
+
+(8) Käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni alusel määratud töötutoetuse maksmist rahastatakse riigieelarvest Majandus- ja Kommunikatsiooniministeeriumi eelarve kaudu sihtotstarbelise eraldisena töötukassa eelarvesse eraldatud vahenditest.
