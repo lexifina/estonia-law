@@ -24,4 +24,4 @@
 
 (6) [Kehtetu]
 
-(7) Põllumajanduslikul otstarbel kasutatava maatulundusmaa sihtotstarbega maa võib riigivara valitseja või tema volitatud asutus anda kasutamiseks üksnes Regionaal- ja Põllumajandusministeeriumi nõusolekul.
+(7) [Kehtetu]

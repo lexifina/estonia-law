@@ -16,7 +16,7 @@
 
 (3) Majandustegevusteates märgitakse käesoleva paragrahvi lõikes 2 sätestatud maaparandusala, majandustegevuse seadustiku üldosa seaduse § 15 lõikes 1 sätestatud andmed ning ettevõtja vastutava spetsialisti kohta sama seaduse § 15 lõikes 2 sätestatud andmed.
 
-(4) Käesoleva paragrahvi lõikes 2 sätestatud teatamiskohustust ei kohaldata väikesüsteemi ehitamise suhtes. Väikesüsteemi, välja arvatud kraavkuivendusega väikesüsteem, ehituskava võib koostada isik, kes vastab käesoleva seaduse § 36 lõigetes 2‒5 sätestatud vastutavale spetsialistile esitatud nõuetele.
+(4) Käesoleva paragrahvi lõikes 2 sätestatud teatamiskohustust ei kohaldata väikesüsteemi ehitamise suhtes. Väikesüsteemi, välja arvatud kraavkuivendusega väikesüsteem, ehituskava võib koostada isik, kes vastab käesoleva seaduse § 36 lõigetes 2‒4 sätestatud vastutavale spetsialistile esitatud nõuetele.
 
 (5) Maaparandussüsteemi teenindava tee võib ehitada ka ettevõtja, kellel on ehitusseadustiku alusel õigus ehitada avalikult kasutatavaid teid.
 
