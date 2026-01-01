@@ -14,6 +14,8 @@
 
 (7) Riigi eriplaneeringu koostamise korraldaja on Majandus- ja Kommunikatsiooniministeerium. Vabariigi Valitsus võib vajaduse korral riigikaitse ja julgeoleku valdkonda puudutavates küsimustes otsustada, et riigi eriplaneeringu koostamise korraldaja on selle valdkonna valitsusasutus.
 
+(7¹) Riigi eriplaneeringu koostamise korraldamise korral täidab käesoleva seaduse § 4 lõike 2 punktides 3‒5 nimetatud ülesandeid Maa- ja Ruumiamet, välja arvatud juhul, kui Vabariigi Valitsus on käesoleva paragrahvi lõike 7 alusel otsustanud, et planeeringu koostamise korraldaja on muu valitsusasutus.
+
 (8) [Kehtetu]
 
 (9) Riigi eriplaneeringu menetlus koosneb ehitise asukoha eelvaliku tegemisest, mille eesmärk on ehitisele sobivaima asukoha leidmine, ja detailse lahenduse koostamise menetlusest.
