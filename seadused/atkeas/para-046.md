@@ -1,20 +1,20 @@
 # § 46. Alkoholi aktsiisimäär
 
-(1) Õlle aktsiisimäär on 14,00 eurot õlle etanoolisisalduse ühe mahuprotsendi kohta hektoliitris.
+(1) Õlle aktsiisimäär on 15,40 eurot õlle etanoolisisalduse ühe mahuprotsendi kohta hektoliitris.
 
 (1¹) Väikeõlletootja toodetud õlle aktsiisimäär on 50 protsenti käesoleva paragrahvi lõikes 1 nimetatud määrast, kui aktsiisimäära kohaldamisele eelnenud kalendriaastal toodeti õlut kuni 15 000 (kaasa arvatud) hektoliitrit. Õlletootmise alustamisel kohaldatakse soodusmäära, kui planeeritav tootmismaht on kuni 15 000 (kaasa arvatud) hektoliitrit.
 
 (1²) Soodusmäära aluseks oleva tootmismahu piirkoguse ületamise korral jooksval aastal maksustatakse piirkogust ületav õlle kogus aktsiisi täismääraga.
 
-(2) Kääritatud joogi ja veini, mille etanoolisisaldus on kuni kuus (kaasa arvatud) mahuprotsenti, aktsiisimäär on 69,84 eurot kääritatud joogi või veini hektoliitri kohta.
+(2) Kääritatud joogi ja veini, mille etanoolisisaldus on kuni kuus (kaasa arvatud) mahuprotsenti, aktsiisimäär on 76,82 eurot kääritatud joogi või veini hektoliitri kohta.
 
-(3) Kääritatud joogi, mille etanoolisisaldus on üle kuue mahuprotsendi, aktsiisimäär on 162,97 eurot kääritatud joogi hektoliitri kohta.
+(3) Kääritatud joogi, mille etanoolisisaldus on üle kuue mahuprotsendi, aktsiisimäär on 179,27 eurot kääritatud joogi hektoliitri kohta.
 
-(4) Veini, mille etanoolisisaldus on üle kuue mahuprotsendi, aktsiisimäär on 162,97 eurot veini hektoliitri kohta.
+(4) Veini, mille etanoolisisaldus on üle kuue mahuprotsendi, aktsiisimäär on 179,27 eurot veini hektoliitri kohta.
 
-(5) Vahetoote aktsiisimäär on 319,00 eurot vahetoote hektoliitri kohta.
+(5) Vahetoote aktsiisimäär on 350,90 eurot vahetoote hektoliitri kohta.
 
-(6) Muu alkoholi aktsiisimäär on 20,74 eurot muu alkoholi etanoolisisalduse ühe mahuprotsendi kohta hektoliitris.
+(6) Muu alkoholi aktsiisimäär on 22,81 eurot muu alkoholi etanoolisisalduse ühe mahuprotsendi kohta hektoliitris.
 
 (7) Kahtluse korral alkoholi etanoolisisalduses võtab Maksu- ja Tolliamet alkoholist etanoolisisalduse määramiseks vajaliku proovi ja saadab selle vastavale alale akrediteeritud sõltumatusse laborisse analüüsiks. Kui analüüsi tulemusel osutus alkoholi etanoolisisaldus aktsiisimaksja esitatud andmetest erinevaks, tasub analüüsikulud aktsiisimaksja. Analüüsikulude tasumise nõude esitamisele kohaldatakse maksukorralduse seaduses ekspertiisikulude tasumise nõude kohta sätestatut.
 
