@@ -86,6 +86,10 @@
 
 - 7¹. jagu Kinnise lasteasutuse teenus
 
+- 7². jagu Perepõhise asendushoolduse tugiteenused
+
+- 7³. jagu Viipekeele kaugtõlketeenus ja kirjutustõlketeenus
+
 - 8. jagu Toimetulekutoetus
 
 - 9. jagu Vajaduspõhine peretoetus
