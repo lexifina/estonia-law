@@ -6,9 +6,11 @@
 
 - 2) ohvriabi teenuse osutamise, puude raskusastme tuvastamise, abivahendi-, sotsiaalse rehabilitatsiooni ja erihoolekandeteenuse korraldamine;
 
-- 3) ülesannete analüüsimine ja statistika tegemine.
+- 3) ülesannete analüüsimine ja statistika tegemine, sealhulgas pensioniinfo avaldamine;
 
-(2) Infosüsteemi asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega, milles sätestatakse:
+- 4) isikutele teabe andmine nendega seotud õiguste, kohustuste ja menetluste kohta.
+
+(2) Infosüsteemi põhimääruse kehtestab valdkonna eest vastutav minister määrusega, milles sätestatakse:
 
 - 1) volitatud töötleja;
 

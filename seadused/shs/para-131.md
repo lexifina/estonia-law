@@ -2,7 +2,7 @@
 
 (1) Toimetulekutoetuse eesmärk on isikute iseseisvat toimetulekut soodustava ajutise abimeetmena leevendada abi vajavate isikute ja perekondade materiaalset puudust, tagades minimaalsed vahendid esmavajaduste rahuldamiseks.
 
-(2) Toimetulekutoetust on õigus saada üksi elaval isikul või perekonnal, kelle kuu netosissetulek pärast käesoleva seaduse § 133 lõigetes 5 ja 6 sätestatud tingimustel arvestatud eluasemekulude mahaarvamist on alla kehtestatud toimetulekupiiri.
+(2) Toimetulekutoetust on õigus saada üksi elaval isikul või perekonnal, kelle rahalised vahendid ei ole toimetuleku tagamiseks piisavad ja kelle kuu netosissetulek pärast käesoleva seaduse § 133 lõigetes 5 ja 6 sätestatud tingimustel arvestatud eluasemekulude mahaarvamist on alla kehtestatud toimetulekupiiri.
 
 (3) Toimetulekupiiri üksi elavale isikule või perekonna esimesele liikmele kehtestab Riigikogu igaks eelarveaastaks riigieelarvega. Toimetulekupiiri kehtestamisel lähtutakse minimaalsetest tarbimiskuludest toidule, riietusele ja jalanõudele ning muudele kaupadele ja teenustele esmavajaduste rahuldamiseks. Uus toimetulekupiir ei või olla väiksem kehtivast toimetulekupiirist.
 

@@ -72,7 +72,7 @@
 
 - 11) olmejäätmete veo tasu.
 
-(6) Kohaliku omavalitsuse üksus kehtestab toimetulekutoetuse määramiseks käesoleva paragrahvi lõikes 5 nimetatud kulude piirmäärad, mis tagavad isiku ja tema perekonnaliikmete inimväärse äraelamise. Kohaliku omavalitsuse üksus vaatab kehtestatud piirmäärad vähemalt üks kord aastas üle ning vajaduse korral kehtestab uued piirmäärad.
+(6) Kohaliku omavalitsuse üksus kehtestab toimetulekutoetuse määramiseks käesoleva paragrahvi lõikes 5 nimetatud kulude piirmäärad, mis tagavad isiku ja tema perekonnaliikmete esmase toimetuleku. Kohaliku omavalitsuse üksus vaatab kehtestatud piirmäärad vähemalt üks kord aastas üle ning vajaduse korral kehtestab uued piirmäärad.
 
 (6¹) Lisaks käesoleva paragrahvi lõikes 5 nimetatule võib kohaliku omavalitsuse üksus toimetulekutoetuse arvestamisel üksi elavale isikule või perekonnale, kellele on toimetulekutoetuse arvestamisele vahetult eelnenud kuuel kuul määratud toimetulekutoetus, võtta arvesse muid ühekordseid eluasemekulusid, mille tegemise vajadus on vältimatu ja tuleneb õigusaktist või on tingitud ohust inimese tervisele või elule, kuni ühe toimetulekupiiri ulatuses kalendriaasta jooksul.
 
@@ -80,7 +80,7 @@
 
 (7¹) Eluasemekulusid võetakse toimetulekutoetuse arvestamisel arvesse selle eluaseme korral, kus toimetulekutoetuse taotleja alaliselt elab ja mis asub selle kohaliku omavalitsuse üksuse haldusterritooriumil, kust toetust taotletakse, välja arvatud käesoleva seaduse § 131 lõikes 8 nimetatud isiku puhul.
 
-(8) Üüri ei võeta toimetulekutoetuse arvestamisel arvesse, kui üürijaks ja üürnikuks on omavahel abielus või registreeritud kooselus olevad isikud või esimese ja teise astme alanejad ja ülenejad sugulased.
+(8) Üüri ei võeta toimetulekutoetuse arvestamisel arvesse, kui üürileandjaks ja üürnikuks on käesoleva seaduse § 131 lõike 7 punktis 1 või 2 nimetatud isikud või kui üürileandjaks on äriühing, mille osanik, aktsionär või juhtorgani liige on taotleja ise või temaga abielus, registreeritud kooselus või abieluga sarnanevas suhtes olev isik või tema esimese ja teise astme alaneja või üleneja sugulane.
 
 (9) Maamaksukulu ei võeta toimetulekutoetuse arvestamisel arvesse, kui taotleja on maamaksu tasumisest täielikult või osaliselt vabastatud maamaksuseaduse § 11 alusel.
 
@@ -88,9 +88,11 @@
 
 - 1) eluaseme soetamiseks on laenu võtnud toimetulekutoetuse taotleja ise või tema käesoleva seaduse § 131 lõikes 7 nimetatud perekonnaliige, kui toetust taotleb perekond;
 
-- 2) eluaseme soetamiseks võetud laenu puhul on ära kasutatud maksepuhkuse võimalus või esitab toimetulekutoetuse taotleja või tema perekonnaliige dokumendi, mis tõendab, et maksepuhkuse andmist ei ole peetud võimalikuks;
+- 2) eluaseme soetamiseks võetud laenu puhul on kasutatud maksepuhkuse saamise võimalust või esitab toimetulekutoetuse taotleja või tema perekonnaliige dokumendi, mis tõendab, et maksepuhkuse andmist ei ole peetud võimalikuks;
 
-- 3) isik ei ole sõlminud makseraskuste ennetamiseks vabatahtlikku kindlustust või see ei kata täies ulatuses eluaseme soetamiseks võetud laenu tagasimakset.
+- 3) isik ei ole sõlminud makseraskuste ennetamiseks vabatahtlikku kindlustust või see ei kata täies ulatuses eluaseme soetamiseks võetud laenu tagasimakset;
+
+- 4) laenuga soetatud eluase on taotleja rahvastikuregistrijärgne elukoht.
 
 (9²) Eluaseme soetamiseks võetud laenu tagasimakseid võetakse toimetulekutoetuse arvestamisel arvesse kuni kuus kuud kalendriaasta jooksul.
 
