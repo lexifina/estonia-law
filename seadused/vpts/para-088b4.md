@@ -2,7 +2,7 @@
 
 (1) Investeerimisühingul on keelatud teha väärtpaberite kaudu finantseerimise tehinguid väärtpaberitega, mida ta hoiab kliendi jaoks, või selliseid väärtpabereid muul viisil oma arvel või investeerimisühingu mõne teise kliendi või muu isiku arvel kasutada või käsutada. Investeerimisühing võib nimetatud väärtpabereid kasutada üksnes juhul, kui on täidetud järgmised tingimused:
 
-- 1) klient on andnud väärtpaberite kindlaksmääratud tingimustel kasutamiseks eelneva selgesõnalise nõusoleku kirjalikus vormis ning selline nõusolek võib sisalduda kliendiga sõlmitud teenuse osutamise lepingus;
+- 1) klient on andnud väärtpaberite kindlaksmääratud tingimustel kasutamiseks eelneva selgesõnalise nõusoleku kirjalikus või kirjalikku taasesitamist ja isiku identifitseerimist võimaldavas vormis ning selline nõusolek võib sisalduda kliendiga sõlmitud teenuse osutamise lepingus;
 
 - 2) kliendi väärtpaberite kasutamine peab piirduma nimetatud kindlaksmääratud tingimustega.
 

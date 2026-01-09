@@ -46,6 +46,10 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 7⁸) ajutiselt piirata investeerimisühingul osalise või kliendina kauplemiskohas osaleda;
 
+- 7⁹) nõuda kellelt tahes positsiooni või riskipositsiooni suuruse vähendamist;
+
+- 7¹⁰) piirata kelle tahes õigust kaubatuletisinstrumentidesse investeerida, sealhulgas kaubatuletisinstrumentide positsioonipiirangute kehtestamisega;
+
 - 8) esitada muid nõudmisi väärtpaberituru kutselise osalise tegevust reguleerivate õigusaktide täitmiseks;
 
 - 9) nõuda, et investeerimisühingul oleks lisaks Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 artiklis 11 nõutule rohkem omavahendeid, või kohandada nõutavaid omavahendeid ja likviidset vara asjaomase investeerimisühingu äritegevuse olulise muutuse korral;

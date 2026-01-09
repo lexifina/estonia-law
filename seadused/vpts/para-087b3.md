@@ -20,6 +20,6 @@
 
 (10) Pärast kliendi nimel korralduse täitmist teatab investeerimisühing kliendile korralduse täitmise koha.
 
-(11) Kauplemiskoha korraldaja avalikustab vähemalt kord aastas tasuta andmed Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 artiklites 23 ja 28 nimetatud väärtpaberitega seotud korralduste täitmise kvaliteedi kohta selles kauplemiskohas, eelkõige andmed eri väärtpaberitega seotud korralduste täitmise hinna, kulu, kiiruse ja tõenäosuse kohta. Igale korralduste täitjale kohaldatakse käesoleva lõike esimeses lauses sätestatut seoses esimeses lauses nimetamata väärtpaberitega.
+(11) [Kehtetu]
 
-(12) Investeerimisühing avalikustab kord aastas kokkuvõtte viiest peamisest täitmiskohast, kus investeerimisühing eelmise aasta jooksul kliendi korraldusi täitis, kauplemismahu põhjal iga väärtpaberi liigi kohta ja nendes täitmiskohtades tehingute täitmise kvaliteedi kohta.
+(12) [Kehtetu]

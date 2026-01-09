@@ -14,7 +14,7 @@
 
 - 6) teavitama klienti ja potentsiaalset klienti kohaldatavast investori kaitse skeemist;
 
-- 7) teavitama klienti olukorrast, kus kliendi tehingukorralduse alusel tehtud tehingu teiseks pooleks on ta ise, kui investeerimisühing ja klient ei ole kirjalikult ja selgesõnaliselt kokku leppinud teisiti;
+- 7) teavitama klienti olukorrast, kus kliendi tehingukorralduse alusel tehtud tehingu teiseks pooleks on ta ise, kui investeerimisühing ja klient ei ole kirjalikus või kirjalikku taasesitamist ja isiku identifitseerimist võimaldavas vormis ning selgesõnaliselt kokku leppinud teisiti;
 
 - 8) andma kliendi nõudmisel, kuid vähemalt üks kord kolme kuu jooksul, teavet väärtpaberiportfelli valitsemisel kliendi varadega tehtud tehingute, vara väärtuse, väärtpaberiportfelli koosseisu ja muude teenuse osutamisega seotud asjaolude kohta.
 

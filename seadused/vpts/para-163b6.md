@@ -8,7 +8,7 @@
 
 - 3) positsioonide suhtes, mis kuuluvad isikule, kes kuulub konsolideerimisgruppi, mille põhitegevus ei ole investeerimisteenuse osutamine või krediidiasutuste seaduse §-s 6 sätestatud finantsteenuste osutamine või kaubatuletisinstrumentide turutegijana tegutsemine, kui need positsioonid vähendavad objektiivselt mõõdetaval moel kõnealuse isiku äritegevusega otseselt seotud riske;
 
-- 4) positsioonide suhtes, mis tulenevad objektiivselt mõõdetavatest kaubatuletisinstrumentide ja lubatud heitkoguse väärtpaberitega sooritatud tehingutest, mille eesmärk on täita kauplemiskohas likviidsuse tagamise nõudeid, kui sellised nõuded on kehtestatud kooskõlas käesoleva seadusega;
+- 4) positsioonide suhtes, mis tulenevad objektiivselt mõõdetavatest kaubatuletisinstrumentide, heitkoguse ühikute või nende tuletisinstrumentidega sooritatud tehingutest, mille eesmärk on täita kauplemiskohas likviidsuse tagamise nõudeid, kui sellised nõuded on kehtestatud kooskõlas käesoleva seadusega;
 
 - 5) käesoleva seaduse § 2 lõikes 3 nimetatud väärtpaberitele.
 

@@ -6,4 +6,6 @@
 
 (2) Korraldaja kohandab iga väärtpaberi hinnasammu, arvestades vajadusega võimaldada mõistlikult stabiilseid hindu, seejuures liigselt piiramata ostu- ja müügipakkumuste vahemiku edasist vähenemist.
 
+(2¹) Aktsiate suhtes, millel on väljaspool Euroopa Majanduspiirkonda väljastatud rahvusvaheline väärtpaberite identifitseerimisnumber (edaspidi ISIN-kood), või aktsiate suhtes, millel on Euroopa Majanduspiirkonna ISIN-kood ja millega kaubeldakse kolmanda riigi kauplemiskohas kohalikus vääringus või Euroopa Majanduspiirkonna välises vääringus, nagu on sätestatud Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 artikli 23 lõike 1 punktis a, ning mille likviidsuse seisukohast kõige kohasemaks turuks olev kauplemiskoht asub kolmandas riigis, võib korraldaja kohaldada sama hinnasammu, mida kohaldatakse selles kolmanda riigi kauplemiskohas.
+
 (3) Kaubeldava investeerimisfondina käsitatakse investeerimisfondi, mille vähemalt ühte liiki osaku või aktsiaga kaubeldakse kogu päeva jooksul vähemalt ühes kauplemiskohas ja vähemalt ühe turutegijaga, kes rakendab meetmeid, et fondi osakute või aktsiate hind kauplemiskohas ei erineks märkimisväärselt nende puhasväärtusest, ja kui see on asjakohane, siis nende indikatiivsest puhasväärtusest.
