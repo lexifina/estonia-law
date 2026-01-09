@@ -6,7 +6,7 @@
 
 - 2) ei ole kinni peetud prospektis sätestatud pakkumise tingimustest;
 
-- 3) prospekti registreerimisel esitatud teave on osutunud olulisel määral ebaõigeks.
+- 3) prospekti kinnitamisel esitatud teave on osutunud olulisel määral ebaõigeks.
 
 (2) Pakkumise peatamisel kohustab inspektsioon oma ettekirjutusega emitenti või pakkujat kõrvaldama pakkumise peatamise aluseks olnud asjaolud. Nimetatud asjaolude kõrvaldamisel võib emitent või pakkuja inspektsiooni loal pakkumist jätkata.
 

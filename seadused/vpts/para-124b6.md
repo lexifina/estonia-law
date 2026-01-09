@@ -16,4 +16,8 @@
 
 (8) Oma arvel kauplemine ostu- ja müügihuvide sobitamisel on tehing, mille täitja asub ostja ja müüja vahele sellisel viisil, et ei võta ostu- ja müügitehingu samaaegsel täitmisel tururiski ning tehing tehakse hinnaga, mille arvelt tehingu täitja ei saa kasu ega kahju, välja arvatud eelnevalt avaldatud vahendus-, teenus- või muu tasu.
 
+(8¹) Korraldaja kehtestab meetmed ja rakendab neid, et tagada Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 artiklis 22b sätestatud andmete kvaliteedinõuete täitmine.
+
+(8²) Reguleeritud turul peab olema vähemalt kolm olulisel määral aktiivset osalejat, kellel on võimalik hinna kujundamiseks kõigi teiste osalejatega vahetada teavet.
+
 (9) Korraldajale ei kohaldata küberturvalisuse seaduse 2. peatükis sätestatud küberturvalisuse tagamise nõudeid.

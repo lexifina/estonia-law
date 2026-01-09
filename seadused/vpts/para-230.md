@@ -8,6 +8,8 @@
 
 - 3) Euroopa Parlamendi ja nõukogu määrus (EL) nr 462/2013, millega muudetakse määrust (EÜ) nr 1060/2009 reitinguagentuuride kohta (ELT L 146, 21.05.2013, lk 1–33);
 
+- 3¹) Euroopa Parlamendi ja nõukogu määrus (EL) 2024/3005, mis käsitleb keskkonna-, sotsiaal- ja juhtimisalaste (ESG) reitingutega seotud tegevuse läbipaistvust ja integriteeti ning millega muudetakse määrusi (EL) 2019/2088 ja (EL) 2023/2859 (ELT L, 2024/3005, 12.12.2024);
+
 - 4) Euroopa Parlamendi ja nõukogu määrus (EL) nr 1286/2014;
 
 - 5) Euroopa Parlamendi ja nõukogu määrus (EL) nr 596/2014;
@@ -61,6 +63,16 @@
 - 3) väärteoasjas tehtud lahendi, haldusakti või rikkuja isiku avalikustamine põhjustaks asjassepuutuvatele isikutele ebaproportsionaalset ja olulist kahju.
 
 (4³) Inspektsioonil on õigus jätta väärteoasjas tehtud lahend või haldusakt avalikustamata, kui tema hinnangul ei ole ühelgi käesoleva paragrahvi lõikes 4² nimetatud viisil võimalik vältida finantssüsteemi stabiilsuse ohustamist või saavutada väärteoasjas tehtud lahendi või haldusakti avalikustamise proportsionaalsust väheoluliste meetmete rakendamisel.
+
+(4⁴) Korraldatud teabe avalikustamise kohustuse rikkumisega seoses väärteoasjas tehtud lahendi või haldusakti avaldamisel esitab inspektsioon selle ühtlasi Euroopa Väärtpaberiturujärelevalve Asutusele Euroopa ühtse juurdepääsupunkti kaudu kättesaadavaks tegemiseks. Edastatav teave esitatakse Euroopa Parlamendi ja nõukogu määruse (EL) 2023/2859 artikli 2 punktis 3 määratletud, andmete väljavõttu võimaldavas vormingus koos järgmiste metaandmetega:
+
+- 1) kõik selle füüsilise isiku või juriidilise isiku nimed, kellega teave on seotud;
+
+- 2) olemasolu korral juriidilise isiku tunnus, vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) 2023/2859 artikli 7 lõike 4 punktile b;
+
+- 3) teabe liik vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) 2023/2859 artikli 7 lõike 4 punktile c;
+
+- 4) märge selle kohta, kas teave sisaldab isikuandmeid.
 
 (5) Inspektsioon vaatab asjakohasel juhul ja vajalikul määral üle kokkulepped, strateegiad, protsessid ja mehhanismid, mida investeerimisühing kasutab käesoleva seaduse ja Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 järgimiseks, ning hindab usaldusväärse juhtimise ja riskide maandamise seisukohast järgmist:
 

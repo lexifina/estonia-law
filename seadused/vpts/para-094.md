@@ -18,7 +18,7 @@
 
 (6) Kui investeerimisühing kuulub finantskonglomeraati krediidiasutuste seaduse § 110¹ tähenduses, peab ta järgima krediidiasutuste seaduse 9¹. peatükis sätestatut.
 
-(7) Käesoleva paragrahvi lõiget 2 ei kohaldata kaubavahendajate ja lubatud heitkoguse ühikute vahendajate, fondivalitsejate ega kindlustusandjate suhtes.
+(7) Käesoleva paragrahvi lõiget 2 ei kohaldata kaubavahendajate ja heitkoguse ühikute vahendajate, fondivalitsejate ega kindlustusandjate suhtes.
 
 (8) Kui inspektsioon tunnistab käesoleva paragrahvi lõike 2 alusel tehtud otsuse kehtetuks, sealhulgas juhul, kui investeerimisühingu konsolideeritud vara koguväärtus ei vasta enam künnisele, mis on arvutatud 12 järjestikuse kuu alusel, teavitab ta sellest viivitamata investeerimisühingut.
 

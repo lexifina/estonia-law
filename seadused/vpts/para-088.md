@@ -4,7 +4,7 @@
 
 (2) Investeerimisühing on kohustatud võtma tarvitusele piisavad abinõud kliendile kuuluva vara ja kliendi õiguste kaitseks ning tagama kliendi vara hoidmise ja investeerimise vastavalt kokkulepitud tingimustele.
 
-(3) Investeerimisühingul ei ole lubatud kasutada kliendile kuuluvaid väärtpabereid oma huvides, välja arvatud juhul, kui klient on andnud selleks kirjalikus vormis selgesõnalise nõusoleku. Kliendi raha võib oma huvides kasutada üksnes krediidiasutuse arvel ja nimel krediidiasutuste seaduse § 4 lõigetes 1 ja 2 sätestatu kohaselt.
+(3) Investeerimisühingul ei ole lubatud kasutada kliendile kuuluvaid väärtpabereid oma huvides, välja arvatud juhul, kui klient on andnud selleks eelneva selgesõnalise nõusoleku kirjalikus või kirjalikku taasesitamist ja isiku identifitseerimist võimaldavas vormis. Kliendi raha võib oma huvides kasutada üksnes krediidiasutuse arvel ja nimel krediidiasutuste seaduse § 4 lõigetes 1 ja 2 sätestatu kohaselt.
 
 (4) Investeerimisühing võib oma nimel kliendi vara pantida üksnes kliendi kirjalikus vormis antud selgesõnalisel nõusolekul.
 

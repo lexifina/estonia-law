@@ -40,9 +40,9 @@
 
 - 1) on turutegija;
 
-- 2) on reguleeritud turu või mitmepoolse kauplemissüsteemi liige või selles osaleja, välja arvatud selline reguleeritud turu või mitmepoolse kauplemissüsteemi liige või selles osaleja, kes ei ole krediidiasutus, investeerimisühing ega finantseerimisasutus ja kes teeb kauplemiskohas niisuguseid tehinguid, mis vähendavad objektiivselt mõõdetaval viisil tema enda või temaga samasse konsolideerimisgruppi kuuluva isiku äritegevusega või äritegevuse rahastamisega otseselt seotud riske;
+- 2) on reguleeritud turu või mitmepoolse kauplemissüsteemi liige või selles osaleja, välja arvatud selline reguleeritud turu või mitmepoolse kauplemissüsteemi liige või selles osaleja, kes ei ole krediidiasutus, investeerimisühing ega finantseerimisasutus ja kes teeb kauplemiskohas niisuguseid tehinguid, mis on osa likviidsuse juhtimisest või mis vähendavad objektiivselt mõõdetaval viisil tema enda või temaga samasse konsolideerimisgruppi kuuluva isiku äritegevusega või äritegevuse rahastamisega otseselt seotud riske;
 
-- 3) omab otsest elektroonilist juurdepääsu kauplemiskohale, välja arvatud selline juurdepääsu omav isik, kes ei ole krediidiasutus, investeerimisühing ega finantseerimisasutus ja kes teeb kauplemiskohas niisuguseid tehinguid, mis vähendavad objektiivselt mõõdetaval viisil tema enda või temaga samasse konsolideerimisgruppi kuuluva isiku äritegevusega või äritegevuse rahastamisega otseselt seotud riske;
+- 3) [Kehtetu]
 
 - 4) kasutab algoritmipõhist välkkauplemistehnikat või
 

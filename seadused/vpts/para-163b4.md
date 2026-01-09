@@ -2,6 +2,8 @@
 
 (1) Mitmepoolse kauplemissüsteemi ja organiseeritud kauplemissüsteemi korraldajale kohaldatakse käesoleva seaduse §-des 148 ja 149 turu korraldaja kohta sätestatut.
 
+(1¹) Mitmepoolse kauplemissüsteemi ja organiseeritud kauplemissüsteemi korraldaja kehtestab meetmed ja rakendab neid, et tagada Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 artiklis 22b sätestatud andmete kvaliteedinõuete täitmine.
+
 (2) Mitmepoolse kauplemissüsteemi ja organiseeritud kauplemissüsteemi korraldaja esitab inspektsioonile täpse kirjelduse mitmepoolse kauplemissüsteemi või organiseeritud kauplemissüsteemi toimimise kohta, sealhulgas seoste kohta reguleeritud turu, mitmepoolse kauplemissüsteemi, organiseeritud kauplemissüsteemi või kliendi korralduste süsteemse täitjaga, mida korraldaja korraldab või milles korraldajal on osalus, ja mitmepoolses kauplemissüsteemis või organiseeritud kauplemissüsteemis osalejate ja kasutajate kohta.
 
 (3) Inspektsioon teavitab Euroopa Väärtpaberiturujärelevalve Asutust igast mitmepoolse kauplemissüsteemi ja organiseeritud kauplemissüsteemi korraldamiseks antud tegevusloast ning esitab nõudmisel käesoleva paragrahvi lõikes 2 nimetatud teabe.

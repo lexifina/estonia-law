@@ -10,7 +10,7 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud kliendi nõusolek võib olla igakordne enne korralduse täitmisele asumist või sisalduda kliendiga sõlmitud lepingus.
 
-(6) Investeerimisühing vaatab kliendi korralduste parima täitmise reeglid ja klientide korralduste täitmise meetmed vähemalt üks kord aastas üle ning puuduste ilmnemisel ajakohastab need reeglid ja meetmed, teavitades kliente reeglites tehtud peamistest muudatustest. Reeglite ja meetmete ülevaatamisel ning nende muutmise vajaduse kindlakstegemisel hinnatakse muu hulgas, kas investeerimisühingu valitud täitmiskohtades on võimalik saavutada kliendi jaoks parim tulemus, võttes muu hulgas arvesse käesoleva seaduse § 87³ lõigete 11 ja 12 kohaselt avalikustatud teavet.
+(6) Investeerimisühing vaatab kliendi korralduste parima täitmise reeglid ja klientide korralduste täitmise meetmed vähemalt üks kord aastas üle ning puuduste ilmnemisel ajakohastab need reeglid ja meetmed, teavitades kliente reeglites tehtud peamistest muudatustest. Reeglite ja meetmete ülevaatamisel ning nende muutmise vajaduse kindlakstegemisel hinnatakse muu hulgas, kas investeerimisühingu valitud täitmiskohtades on võimalik saavutada kliendi jaoks parim tulemus.
 
 (7) [Kehtetu]
 
