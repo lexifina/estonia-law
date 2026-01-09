@@ -2,9 +2,9 @@
 
 (1) Infosüsteemis töödeldakse järgmisi andmeid:
 
-- 1) isiku üldandmed – isikukood, sugu, sünniaeg, perekonna- ja eesnimi, kontaktandmed, isiku surma või surnuks või teadmata kadunuks tunnistamise andmed, elamisloa ja -õiguse ning kodakondsuse andmed, andmed eestkoste või hooldusõiguste kohta ning andmed Eesti Vabariiki saabumise ja sealt lahkumise kohta;
+- 1) isiku üldandmed, isiku surm, surnuks või teadmata kadunuks tunnistamise fakt, elamisloa ja -õiguse andmed, andmed eestkoste või hooldusõiguse kohta ning andmed Eesti Vabariiki saabumise ja siit lahkumise kohta;
 
-- 2) alusandmed isikule riikliku toetuse, pensioni, hüvitise, elatisabi ning teenuse määramise ja maksmise kohta;
+- 2) alusandmed isikule riikliku toetuse, pensioni, hüvitise, elatisabi ning teenuse määramise ja maksmise kohta, samuti andmed pensioniks kogutud õigustest ülevaate saamiseks ning pensioni suuruse arvutamiseks ja prognoosimiseks;
 
 - 3) andmed isikule riikliku toetuse, pensioni, hüvitise, elatisabi ning teenuse määramise, maksmise, peatamise, lõpetamise või sellest keeldumise ja kinnipidamise kohta;
 

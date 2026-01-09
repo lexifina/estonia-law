@@ -36,7 +36,7 @@
 
 (3²) Käesoleva paragrahvi lõikes 3¹ sätestatud andmete ulatuse ja edastamise korra kehtestab valdkonna eest vastutav minister.
 
-(3³) Sotsiaalkindlustusametil on õigus saada pensioniregistri pidajalt pensionikontole kantud summade ja pensionikonto omaniku andmeid pensioni suuruse arvutamiseks.
+(3³) Sotsiaalkindlustusametil on õigus saada pensioniregistri pidajalt pensionikonto ja selle omaniku andmeid pensioni suuruse arvutamiseks ja isikute nõustamiseks.
 
 (4) Käesoleva paragrahvi lõikes 2, lõike 3 punktides 1 ja 8 ning lõikes 3¹ sätestatud andmete või väljavõtete väljastamine, samuti päringutele vastamine toimub tasu eest vastavalt käesoleva seaduse § 23 lõikes 1 nimetatud hinnakirjale. Käesoleva paragrahvi lõike 3 punktides 2–7, 9 ja 10 ning lõigetes 6¹, 6², 7 ja 8 nimetatud juhtudel toimub andmete või väljavõtete väljastamine ning päringutele vastamine tasuta.
 

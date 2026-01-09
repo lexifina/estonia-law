@@ -22,7 +22,7 @@
 
 - 2) käesoleva seaduse § 133 lõikes 5 nimetatud jooksval kuul tasumisele kuuluvaid eluasemekulusid.
 
-(5) Eluruumi kasutamise õiguslikuks aluseks ei loeta lepingut, mis on sõlmitud käesoleva seaduse § 131 lõikes 7 või 8 nimetatud isikute endi vahel.
+(5) Eluruumi kasutamise õiguslikuks aluseks ei loeta lepingut, mis on sõlmitud käesoleva seaduse § 131 lõikes 7 või 8 nimetatud isikute endi vahel, ega lepingut, mis on sõlmitud äriühinguga, mille osanik, aktsionär või juhtorgani liige on käesoleva seaduse § 131 lõikes 7 või 8 nimetatud isik või taotleja ise.
 
 (5¹) Kui taotleja soovib, et toimetulekutoetuse määramisel võetakse arvesse eluasemekuluna ka eluaseme soetamiseks võetud laenu tagasimakse, lisab ta esmapöördumisel või laenulepingu muutmisel taotlusele dokumendid, mis tõendavad:
 
@@ -36,6 +36,12 @@
 
 (6) Toimetulekutoetuse esmakordse taotlemise või käesolevas lõikes nimetatud esemete koosseisu muutumise korral esitab taotleja lisaks käesoleva paragrahvi lõigetes 1, 3 ja 4 nimetatud dokumentidele kirjaliku loetelu taotleja enda ja tema perekonna omandis olevatest vallasasjadest eluruumidest ja väärtpaberitest väärtpaberituru seaduse tähenduses.
 
-(6¹) Kohaliku omavalitsuse üksus kontrollib riigi infosüsteemi kuuluvatest andmekogudest, kas isikule ja tema pereliikmetele kuulub sõidukeid liiklusseaduse tähenduses ja kinnisasju, et teha selgeks isiku ja tema perekonna varaline seis ning võimalus tagada toimetulekuks piisavad elatusvahendid.
+(6¹) Kohaliku omavalitsuse üksus kontrollib riigi infosüsteemi kuuluvatest andmekogudest, kas taotlejale ja tema perekonnaliikmetele kuulub sõidukeid liiklusseaduse tähenduses ja kinnisasju, samuti kontrollib taotleja ja tema perekonnaliikmete osalust äriühingutes või kuulumist äriühingutesse, et teha selgeks taotleja ja tema perekonna varaline seis ning võimalus tagada toimetulekuks piisavad elatusvahendid.
+
+(6²) Kui taotlejal ja tema perekonnaliikmetel on arveldus-, ettevõtlus- või hoiukonto, tuleb esitada taotleja ja tema perekonnaliikmete eelmise ja jooksva kuu sissetulekuid kajastavad kontoväljavõtted sissetulekute ja rahaliste vahendite väljaselgitamiseks.
+
+(6³) Kui taotleja taotleb toimetulekutoetust rohkem kui kolmel korral ühe aasta jooksul ning taotlejal ja tema perekonnaliikmetel on arveldus-, ettevõtlus- või hoiukonto, tuleb esitada taotleja ja tema perekonnaliikmete eelmise ja jooksva kuu sissetulekuid ja väljaminekuid kajastavad kontoväljavõtted sissetulekute, rahaliste vahendite ja taotleja täiendava abivajaduse väljaselgitamiseks.
+
+(6⁴) Taotleja ja tema perekonnaliikmete kogu varaline seis tuleb välja selgitada ja seda hinnata hiljemalt neljanda ühe aasta jooksul toimunud taotlemise korral.
 
 (7) Toimetulekutoetust ei määrata isikule, kellele osutatakse väljaspool kodu ööpäevaringselt osutatavat üldhooldusteenust, ööpäevaringset majutust sisaldavat erihoolekandeteenust või asendushooldusteenust, samuti isikule, kes viibib kinnipeetava või vahistatuna kinnipidamisasutuses.
