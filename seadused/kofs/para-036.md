@@ -24,4 +24,6 @@
 
 (3) Käesoleva paragrahvi lõike 2 punktides 1 ja 2 nimetatud väärtpaberite emitendiks või hoiuste hoidjaks olev krediidiasutus või filiaalina tegutsev välisriigi krediidiasutus peab olema asutatud Euroopa Majanduspiirkonna lepinguriigis või selle suhtes kehtivad usaldatavusnormatiivid peavad vastama vähemalt sama rangetele nõuetele, kui on sätestatud Euroopa Liidu õigusaktides.
 
-(4) Kohaliku omavalitsuse üksuse likviidsete varade paigutamise ning kasutuselevõtmise tingimused ja korra kehtestab valla- või linnavalitsus, arvestades käesolevas seaduses sätestatud nõudeid.
+(4) Kohaliku omavalitsuse üksus võib likviidseid varasid paigutada ning kasutusele võtta käesoleva seaduse § 36¹ alusel kehtestatud tingimuste ja korra kohaselt.
+
+(5) Volikogu võib volitada valla- või linnavalitsust kehtestama määrusega likviidsete varade paigutamise ning kasutuselevõtmise tingimused ja korra.

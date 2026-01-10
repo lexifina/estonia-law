@@ -1,8 +1,8 @@
 # § 5. Eelarve ülesehitus ja liigendus
 
-(1) Eelarve koosneb osadest ning on kassapõhine või tekkepõhine. Kassapõhise eelarve koostamise erisused on esitatud käesoleva seaduse §-des 6–12. Tekkepõhise eelarve koostamise erisused on esitatud käesoleva seaduse §-des 13–19.
+(1) [Kehtetu]
 
-(2) Eelarveosad on:
+(2) Eelarve koosneb järgmistest osadest:
 
 - 1) põhitegevuse tulud;
 
@@ -14,7 +14,9 @@
 
 - 5) likviidsete varade muutus.
 
-(3) Käesoleva paragrahvi lõikes 2 nimetatud eelarveosade detailsus peab kassapõhise eelarve korral vastama vähemalt käesoleva seaduse §-des 7–11 ja tekkepõhise eelarve korral vähemalt §-des 14–18 sätestatule.
+(2¹) Eelarves võib kavandada nõuete ja kohustuste muutusi eraldi osana, kui need avaldavad olulist mõju eelarvele.
+
+(3) Käesoleva paragrahvi lõikes 2 nimetatud eelarveosade detailsus peab vastama vähemalt käesoleva seaduse §-des 14–18 sätestatule.
 
 (4) Eelarvele võib lisada käesoleva paragrahvi lõikes 2 nimetamata osasid, lisasid ja täiendavat informatsiooni, sealhulgas ametiasutuste ja ametiasutuste hallatavate asutuste ning tegevuste ja eesmärkide vahelisi tehinguid, mis on vajalikud kohaliku omavalitsuse üksuse finantsolukorra täpsustamiseks ja eelarve täiendamiseks, kuid mida ei arvestata lõikes 2 nimetatud eelarveosades.
 

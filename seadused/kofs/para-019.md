@@ -1,6 +1,6 @@
-# § 19. Tekkepõhise eelarve tasakaal, ülejääk ja puudujääk
+# § 19. Eelarve tasakaal, ülejääk ja puudujääk
 
-(1) Põhitegevuse tulude eelarveosa kogusumma ja põhitegevuse kulude eelarveosa kogusumma vahet, millele on liidetud investeerimistegevuse eelarveosa kogusumma, nimetatakse käesolevas seaduses eelarve tulemiks. Eelarve tulem peab võrduma likviidsete varade muutuse eelarveosa kogusumma ja finantseerimistegevuse eelarveosa kogusumma vahega.
+(1) Põhitegevuse tulude eelarveosa kogusumma ja põhitegevuse kulude eelarveosa kogusumma vahet, millele on liidetud investeerimistegevuse eelarveosa kogusumma, nimetatakse käesolevas seaduses eelarve tulemiks. Eelarve tulem peab võrduma finantseerimistegevuse eelarveosa, likviidsete varade ning nõuete ja kohustuste saldo muutusega.
 
 (2) Eelarve on tasakaalus, kui eelarve tulem võrdub nulliga.
 

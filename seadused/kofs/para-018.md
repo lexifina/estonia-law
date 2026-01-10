@@ -1,4 +1,4 @@
-# § 18. Tekkepõhise eelarve likviidsete varade muutuse eelarveosa
+# § 18. Likviidsete varade muutuse eelarveosa
 
 (1) Likviidsete varade muutuse eelarveosa jaotatakse järgmisteks liikideks:
 

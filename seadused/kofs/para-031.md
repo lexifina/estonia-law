@@ -1,9 +1,11 @@
 # § 31. Muud andmed finantstegevuse kohta
 
-(1) Regionaal- ja Põllumajandusministeeriumil on õigus saada põhjendatud juhtudel ühekordselt kohaliku omavalitsuse üksuselt majandusaasta aruandega, eelarvega ja eelarvestrateegiaga ning raamatupidamise seaduse § 35 lõike 2 alusel kehtestatud aruannetega hõlmamata andmeid ning muud informatsiooni, sealhulgas käesoleva seaduse § 34 lõigetes 2 ja 7 nimetatud võlakohustuste võtmiseks sõlmitud lepingute ärakirju. Kui nimetatud informatsioon puudutab kõiki kohaliku omavalitsuse üksusi, on Regionaal- ja Põllumajandusministeerium kohustatud enne andmete küsimist informeerima üleriigilisi omavalitsusliite (edaspidi üleriigiline liit).
+(1) Riigiasutusel on põhjendatud juhul õigus saada kohaliku omavalitsuse üksuselt majandusaasta aruandega, eelarvega, eelarvestrateegiaga, raamatupidamise seaduse § 35 lõike 2 alusel kehtestatud aruannetega, riiklikus statistikas, riiklikes registrites või andmekogudes hõlmamata andmeid ning muud teavet. Kui andmeid või teavet küsitakse kõikide kohaliku omavalitsuse üksuste kohta, teavitab riigiasutus sellest üleriigilist omavalitsusliitu. Nimetatud nõudeid ei rakendata Riigikontrolli puhul, kelle kontrollitoimingute alused tulenevad riigikontrolli seadusest.
+
+(1¹) Regionaal- ja Põllumajandusministeeriumil on õigus saada kohaliku omavalitsuse üksuselt käesoleva seaduse § 34 lõigetes 2 ja 7 nimetatud võlakohustuste võtmiseks sõlmitud lepingute ärakirju.
 
 (2) Kohaliku omavalitsuse üksus teavitab teenuste kontsessioonikokkulepete sõlmimisest Rahandusministeeriumi, esitades informatsiooni projekti sisu, kestuse, finantseerimistingimuste ja rahalise mahu kohta. Informatsioon esitatakse 30 päeva jooksul lepingu sõlmimisest arvates. Rahandusministeeriumil on õigus nõuda nimetatud projekte puudutavate lepingute ja nendega seotud muude dokumentide esitamist.
 
-(3) Riigiasutused, välja arvatud Riigikontroll, kooskõlastavad kohaliku omavalitsuse üksustelt täiendava finantsinformatsiooni küsimise eelnevalt Regionaal- ja Põllumajandusministeeriumiga, välja arvatud õigusaktide alusel toimuva või lepingust tuleneva aruandluse korral.
+(3) [Kehtetu]
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud finantsinformatsiooni saamiseks esitatavas taotluses märgib riigiasutus finantsinformatsiooni küsimise eesmärgi ning küsitavate andmete koosseisu ja mahu. Regionaal- ja Põllumajandusministeerium esitab riigiasutusele seisukoha kümne tööpäeva jooksul taotluse saamise päevast arvates. Regionaal- ja Põllumajandusministeeriumil on õigus finantsinformatsiooni küsimise taotlust mitte kooskõlastada, kui vastavat informatsiooni on võimalik saada olemasolevatest aruannetest.
+(4) [Kehtetu]

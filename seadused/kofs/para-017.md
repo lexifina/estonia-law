@@ -1,4 +1,4 @@
-# § 17. Tekkepõhise eelarve finantseerimistegevuse eelarveosa
+# § 17. Finantseerimistegevuse eelarveosa
 
 (1) Finantseerimistegevuse eelarveosa jaotatakse vähemalt järgmisteks liikideks:
 

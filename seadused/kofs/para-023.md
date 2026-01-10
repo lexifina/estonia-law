@@ -4,6 +4,6 @@
 
 (2) Eelarve võtab volikogu vastu määrusega.
 
-(3) Eelarve avaldatakse seitsme tööpäeva jooksul pärast selle vastuvõtmist kohaliku omavalitsuse üksuse veebilehel. Veebilehel avaldatakse samuti eelarve menetlemist käsitlevad volikogu ja volikogu komisjonide istungite protokollid.
+(3) Eelarve avaldatakse pärast selle vastuvõtmist kohaliku omavalitsuse üksuse veebilehel. Veebilehel avaldatakse samuti eelarve menetlemist käsitlevad volikogu ja volikogu komisjonide istungite protokollid.
 
 (4) Eelarve jõustub eelarveaasta algusest.

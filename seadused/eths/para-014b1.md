@@ -18,9 +18,9 @@
 
 (4⁵) Kuni haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse valla või linna põhimääruse kehtestamiseni võib moodustunud kohaliku omavalitsuse üksus kasutada ühinemislepingus kokkulepitud ühinenud valla või linna sümboolikat, mis vastab kohaliku omavalitsuse korralduse seaduse § 14 lõikes 3 nimetatud nõuetele.
 
-(4⁶) Kui haldusterritoriaalse korralduse muutmise tulemusena moodustatava kohaliku omavalitsuse üksuse kohta on jõustunud käesoleva seaduse § 10 lõikes 1 nimetatud Vabariigi Valitsuse määrus, võivad ühinemise aasta 15. oktoobri seisuga kohaliku omavalitsuse üksuse arengukava ja eelarvestrateegia hõlmata vähemalt kolme eelseisvat eelarveaastat.
+(4⁶) Kui haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu valimiste tulemused kuulutatakse välja vahemikus 1. oktoobrist kuni 31. detsembrini, võivad ühinenud kohaliku omavalitsuse üksuste arengukavad ja eelarvestrateegiad ühinemise aasta 30. novembri seisuga hõlmata vähemalt kolme eelseisvat eelarveaastat.
 
-(5) Kui haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu valimiste tulemused kuulutatakse välja vahemikus 1. oktoober kuni 31. detsember, kinnitab haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu arengukava ja eelarvestrateegia hiljemalt ühinemise aastale järgneva aasta 15. oktoobriks.
+(5) Kui haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu valimiste tulemused kuulutatakse välja vahemikus 1. oktoober kuni 31. detsember, kinnitab haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu arengukava ja eelarvestrateegia hiljemalt ühinemise aastale järgneva aasta 30. novembriks.
 
 (5¹) Kui haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu valimiste tulemused kuulutatakse välja muul ajal kui käesoleva paragrahvi lõikes 5 nimetatud perioodil, kinnitab haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu arengukava ja eelarvestrateegia üheksa kuu jooksul pärast volikogu valimiste tulemuste väljakuulutamist.
 

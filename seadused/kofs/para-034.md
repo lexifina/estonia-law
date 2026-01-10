@@ -32,7 +32,7 @@
 
 (5¹) [Kehtetu]
 
-(6) Sildfinantseerimine käesoleva seaduse tähenduses on välismaise sihtfinantseerimise ja sellega seotud saadava kaasfinantseerimise ulatuses võlakohustuste võtmine väljamaksete teostamiseks vastava projekti raames kuni sihtfinantseeringute ja kaasfinantseeringute laekumiseni.
+(6) Sildfinantseerimine käesoleva seaduse tähenduses on sihtfinantseerimise ja sellega seotud saadava kaasfinantseerimise ulatuses võlakohustuste võtmine väljamaksete teostamiseks vastava projekti raames kuni sihtfinantseeringute ja kaasfinantseeringute laekumiseni.
 
 (7) Lisaks käesoleva paragrahvi lõikes 2 nimetatud bilansilistele võlakohustustele võetakse netovõlakoormuses arvesse bilansiväliselt kajastatud järgmiste perioodide rendikohustused mittekatkestatavatest kasutusrendilepingutest mittekatkestatava perioodiga üle ühe aasta.
 
