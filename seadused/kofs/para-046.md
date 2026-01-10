@@ -14,4 +14,4 @@
 
 (4) Kohaliku omavalitsuse üksus esitab Regionaal- ja Põllumajandusministeeriumile kinnitatud saneerimiskava ja finantsplaani ning saneerimiskava ja finantsplaani muudatused kümne tööpäeva jooksul nende kinnitamisest arvates.
 
-(5) Kohaliku omavalitsuse üksus avaldab kohaliku omavalitsuse üksuse veebilehel kinnitatud saneerimiskava ja finantsplaani ning saneerimiskava ja finantsplaani muudatused seitsme tööpäeva jooksul nende kinnitamisest arvates.
+(5) Kohaliku omavalitsuse üksus avaldab kohaliku omavalitsuse üksuse veebilehel kinnitatud saneerimiskava ja finantsplaani ning saneerimiskava ja finantsplaani muudatused.

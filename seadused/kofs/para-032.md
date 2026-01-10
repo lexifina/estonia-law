@@ -6,7 +6,7 @@
 
 - 2) netovõlakoormuse ülemmäärast käesoleva seaduse § 34 tähenduses.
 
-(2) Põhitegevuse tulemi väärtus ja netovõlakoormus arvutatakse tekkepõhise raamatupidamisarvestuse andmete alusel:
+(2) Põhitegevuse tulemi väärtus ja netovõlakoormus arvutatakse raamatupidamisarvestuse andmete alusel:
 
 - 1) kohaliku omavalitsuse üksuse kohta aruandeaasta lõpu seisuga;
 

@@ -8,8 +8,8 @@ Varadele ja kohustustele esitatavate nõuete rikkumiseks peetakse järgmisi asja
 
 - 3) kohaliku omavalitsuse üksus on laenude andmisel või kohustuste tagamisel eiranud käesoleva seaduse § 37 lõigetes 2 ja 2¹ kehtestatud tingimusi;
 
-- 4) kohaliku omavalitsuse üksus on kohustuste võtmisel eiranud käesoleva seaduse § 38 lõigetes 1–4 kehtestatud tingimusi;
+- 4) kohaliku omavalitsuse üksus on kohustuste võtmisel eiranud käesoleva seaduse § 38 lõigetes 1–4 kehtestatud tingimusi.
 
 - 5) [Kehtetu]
 
-- 6) kohaliku omavalitsuse üksus on kohustuste võtmisel eiranud käesoleva seaduse § 35¹ lõigetes 4–5 sätestatud piiranguid.
+- 6) [Kehtetu]

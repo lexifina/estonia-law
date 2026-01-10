@@ -1,3 +1,3 @@
-# § 13. Tekkepõhine eelarve
+# § 13. Tehingute kavandamine eelarves
 
-Tekkepõhises eelarves kajastatakse tehingud vastavalt nende toimumisele, sõltumata sellest, millal nende eest raha laekub või välja makstakse.
+Eelarves kavandatakse tehingud vastavalt nende toimumisele, sõltumata sellest, millal nende eest raha laekub või välja makstakse.

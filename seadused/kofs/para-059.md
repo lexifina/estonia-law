@@ -34,7 +34,7 @@
 
 (9) Käesoleva seaduse § 63 punkte 4 ja 10–19 rakendatakse 2013. aasta 1. jaanuarist.
 
-(10) Kohaliku omavalitsuse üksus on kohustatud koostama eelarve tekkepõhiselt hiljemalt ülejärgmise eelarveaasta kohta pärast seda, kui riigieelarve on koostatud tekkepõhiselt.
+(10) [Kehtetu]
 
 (11) Käesoleva seaduse § 29 lõigete 10 ja 13 2019. aasta 1. jaanuaril jõustunud redaktsiooni kohaldatakse aruandeperioodide suhtes, mis algavad 2018. aasta 1. jaanuaril või hiljem.
 
@@ -42,7 +42,7 @@
 
 (13) [Kehtetu]
 
-(14) Käesoleva seaduse §-des 35¹ ja 35² sätestatud piiranguid aastatel 2020–2027 ei rakendata.
+(14) [Kehtetu]
 
 (15) 2020. aastal esitab linna- või vallavalitsus eelarve eelnõu ja seletuskirja volikogule hiljemalt 15. detsembriks.
 

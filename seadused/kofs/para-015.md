@@ -1,4 +1,4 @@
-# § 15. Tekkepõhise eelarve põhitegevuse kulude eelarveosa
+# § 15. Põhitegevuse kulude eelarveosa
 
 (1) Põhitegevuse kulude eelarveosas jaotatakse kulud majandusliku sisu järgi vähemalt järgmisteks liikideks:
 
@@ -16,4 +16,6 @@
 
 - 4) põhivara soetamisega kaasnevat käibemaksukulu.
 
-(3) Põhitegevuse kulude eelarveosas võib planeerida ja kogusummas arvesse võtta kuludega seotud nõuete ja kohustuste muutusi, kui prognoositakse nende olulist mõju likviidsete varade muutuse eelarveosas kajastatavale raha ja pangakontode saldo muutusele.
+(3) [Kehtetu]
+
+(4) Majandustehingutega kaasnev käibemaksukulu kajastatakse koos kaupade ja teenuste maksumusega.

@@ -8,7 +8,7 @@
 
 - 3) osaluste, aktsiate, osade ja muude omakapitaliinstrumentide omandamiseks;
 
-- 4) käesoleva seaduse § 34 lõike 2 punktides 1–3 ja 7 nimetatud võlakohustuste täitmiseks;
+- 4) võetud võlakohustuste refinantseerimiseks;
 
 - 5) käesoleva seaduse § 37 lõikes 2 nimetatud laenude andmiseks.
 
@@ -16,4 +16,6 @@
 
 (3) Kui kohaliku omavalitsuse üksusel ei ole piisavalt vahendeid kohtuotsusest tuleneva kohustuse täitmiseks, võib ta võtta laenu kooskõlastatult Regionaal- ja Põllumajandusministeeriumiga. Kooskõlastamiseks peab kohaliku omavalitsuse üksus esitama Regionaal- ja Põllumajandusministeeriumile kirjaliku laenu võtmise kooskõlastamise taotluse, milles on selgitatud laenu võtmise põhjusi. Regionaal- ja Põllumajandusministeerium otsustab laenu võtmise kooskõlastamise või kooskõlastamata jätmise kaalutlusõiguse alusel, arvestades kohaliku omavalitsuse üksuse vahendite kasutamise võimalusega kohtuotsusest tuleneva kohustuse täitmiseks ning täitmise muid võimalusi.
 
-(4) Kohaliku omavalitsuse üksus võib võtta rahavoogude juhtimise eesmärgil laenu tingimusel, et laen makstakse eelarveaasta lõpuks tagasi. Volikogu võib otsustada laenu võtmise iga üksikjuhtumi puhul eraldi või kehtestada valla- või linnavalitsusele eelarveaastaks piirmäära, milleni võib võetavate laenude kogusumma ulatuda.
+(4) Kohaliku omavalitsuse üksus võib võtta rahavoogude juhtimise eesmärgil laenu tingimusel, et laen makstakse eelarveaasta lõpuks tagasi.
+
+(5) Volikogu võib otsustada käesoleva seaduse § 34 lõike 2 punktides 1–3, 7 ja 8 nimetatud võlakohustuste võtmise, § 34 lõikes 7 nimetatud rendikohustuste võtmise ja § 38 lõikes 4 nimetatud rahavoogude juhtimise eesmärgil laenu võtmise iga üksikjuhtumi puhul eraldi või kehtestada valla- või linnavalitsusele eelarveaastaks piirmäära, milleni võib võetavate võlakohustuste kogusumma ulatuda.

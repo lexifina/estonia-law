@@ -1,4 +1,4 @@
-# § 14. Tekkepõhise eelarve põhitegevuse tulude eelarveosa
+# § 14. Põhitegevuse tulude eelarveosa
 
 (1) Põhitegevuse tulude eelarveosas jaotatakse tulud majandusliku sisu järgi vähemalt järgmisteks liikideks:
 

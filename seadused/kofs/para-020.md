@@ -8,7 +8,7 @@
 
 - 1) kohaliku omavalitsuse üksuse majandusliku olukorra analüüs ja prognoos eelarvestrateegia perioodiks;
 
-- 2) eelarvestrateegia vastuvõtmisele eelnenud aasta tegelikud, jooksva aasta eeldatavad ja eelarvestrateegia perioodiks prognoositavad põhitegevuse tulud vähemalt käesoleva seaduse § 7 lõike 1 või § 14 lõike 1 detailsuses, eeldatavad põhitegevuse kulud vähemalt § 8 lõike 1 või § 15 lõike 1 detailsuses, investeerimistegevuse eelarveosa olulisemad tegevused ja investeeringud koos kogumaksumuse prognoosi ja võimalike finantseerimisallikatega, eeldatav finantseerimistegevuse maht ning likviidsete varade muutus;
+- 2) eelarvestrateegia vastuvõtmisele eelnenud aasta tegelikud, jooksva aasta eeldatavad ja eelarvestrateegia perioodiks prognoositavad põhitegevuse tulud vähemalt käesoleva seaduse § 14 lõike 1 detailsuses, eeldatavad põhitegevuse kulud vähemalt § 15 lõike 1 detailsuses, investeerimistegevuse eelarveosa olulisemad tegevused ja investeeringud koos kogumaksumuse prognoosi ja võimalike finantseerimisallikatega, eeldatav finantseerimistegevuse maht ning likviidsete varade muutus;
 
 - 2¹) informatsioon eelarvestrateegia perioodiks kavandatavatest kohalike maksude ja maamaksu muudatustest;
 
@@ -30,6 +30,8 @@
 
 - 1) kaheks mittejärjestikuseks aastaks;
 
-- 2) järgmiseks eelarveaastaks, kui jooksva aasta eelarve põhitegevuse tulem on kavandatud mitte väiksemana kui null.
+- 2) järgmiseks eelarveaastaks, kui jooksva aasta eelarve põhitegevuse tulem on kavandatud vastavalt käesoleva seaduse § 33 lõikele 2.
 
-(7) Käesoleva paragrahvi lõikes 6 nimetatud juhul peab eelarvestrateegiaga kavandatavate aastate põhitegevuse tulemite summa olema mitte väiksem kui null.
+(7) [Kehtetu]
+
+(8) Eelarvestrateegia eelnõu menetlemisel volikogus lisab eelnõu muutmise ettepaneku algataja põhjendused ja arvestused kavandatavate muudatustega kaasnevate väljaminekute ja nende katteallikate kohta. Volikogu tehtava eelnõu muutmise ettepaneku läbivaatamisel kuulatakse ära valla- või linnavalitsuse arvamus.

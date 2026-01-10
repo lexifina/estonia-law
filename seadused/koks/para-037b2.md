@@ -4,7 +4,7 @@
 
 (2) Volikogu võib volitada valla- või linnavalitsust kehtestama määrusega arengukava ja eelarvestrateegia koostamise korra.
 
-(3) Arengukava ja eelarvestrateegia peavad hõlmama iga aasta 15. oktoobri seisuga vähemalt nelja eelseisvat eelarveaastat.
+(3) Arengukava ja eelarvestrateegia peavad hõlmama iga aasta 30. novembri seisuga vähemalt nelja eelseisvat eelarveaastat.
 
 (4) Arengukava ja eelarvestrateegia eelnõu koostab valla- või linnavalitsus ning esitab vastuvõtmiseks valla- või linnavolikogule.
 

@@ -10,9 +10,9 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 4) tegevuse eesmärk – olukorra analüüsi ja arengukava alusel eelarveaastaks püstitatud konkreetne ja mõõdetav siht, mis väljendab taotletavat mõju või tulemust;
 
-- 5) sissetulekud – põhitegevuse tulud vastavalt käesoleva seaduse §-dele 7 ja 14, materiaalse ja immateriaalse põhivara (edaspidi põhivara), osaluste ja muude aktsiate või osade müügitulu, põhivara soetuseks saadav sihtfinantseerimine, finantstulud ja tagasilaekuvad laenud;
+- 5) sissetulekud – põhitegevuse tulud vastavalt käesoleva seaduse §-le 14, materiaalse ja immateriaalse põhivara (edaspidi põhivara), osaluste ja muude aktsiate või osade müügitulu, põhivara soetuseks saadav sihtfinantseerimine, finantstulud ja tagasilaekuvad laenud;
 
-- 6) väljaminekud – põhitegevuse kulud vastavalt käesoleva seaduse §-dele 8 ja 15, põhivara, osaluste ja muude aktsiate või osade soetus, põhivara soetuseks antav sihtfinantseerimine, finantskulud ja laenude andmine ning § 10 lõike 1 punktis 2 ja § 17 lõike 1 punktis 2 nimetatud kohustuste täitmine;
+- 6) väljaminekud – põhitegevuse kulud vastavalt käesoleva seaduse §-le 15, põhivara, osaluste ja muude aktsiate või osade soetus, põhivara soetuseks antav sihtfinantseerimine, finantskulud ja laenude andmine ning § 17 lõike 1 punktis 2 nimetatud kohustuste täitmine;
 
 - 7) investeering – põhivara soetus ja sellega kaasnev käibemaksukulu seoses objekti ehitamise või renoveerimisega või vara soetamisega;
 

@@ -14,7 +14,9 @@
 
 - 3) [Kehtetu]
 
-- 4) sissetulekud suurenevad sihtotstarbeliselt eraldatud vahendite või annetuste võrra ja väljaminekud suurenevad nende arvel tehtavate kulutuste võrra.
+- 4) sissetulekud suurenevad sihtotstarbeliselt eraldatud vahendite või annetuste võrra ja väljaminekud suurenevad nende arvel tehtavate kulutuste võrra;
+
+- 5) esineb käesoleva seaduse § 28 lõikes 5 nimetatud asjaolu.
 
 (5) Kui eelarveaasta jooksul koostatakse lisaeelarve, tuleb selles kavandada käesoleva paragrahvi lõike 4 punktis 4 nimetatud sihtotstarbelised vahendid või annetused ja nende arvel tehtavad väljaminekud.
 
