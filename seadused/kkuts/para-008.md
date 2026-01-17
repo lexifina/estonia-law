@@ -18,4 +18,6 @@
 
 - 5) põhjendatud tulukus.
 
+(3¹) Soojuse piirhinda ei arvata keskkonnatasude seaduse §-des 18¹ ja 20¹ sätestatud jäätmete energiakasutuse saastetasu.
+
 (4) Soojusettevõtja peab avalikustama oma võrgupiirkonnas soojuse piirhinna vähemalt üks kuu enne selle kehtima hakkamist.

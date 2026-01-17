@@ -8,7 +8,7 @@
 
 - 1¹) käesoleva seaduse § 36 lõike 5 alusel kehtestatud olmejäätmete liigiti kogumise korra;
 
-- 2) jäätmetest inimeste tervisele ja keskkonnale tuleneda võiva ohu vältimise, või kui see ei ole võimalik, siis vähendamise meetmed, sealhulgas olmejäätmete regulaarne äravedu tiheasustusalalt vähemalt üks kord nelja nädala jooksul ja hajaasustusalalt vähemalt üks kord 12 nädala jooksul, kusjuures tiheasustusalalt, kus jäätmetekke kohas on tagatud biojäätmete kompostimine või regulaarne äravedu vähemalt üks kord nelja nädala jooksul, võib olmejäätmeid regulaarselt ära vedada üks kord 12 nädala jooksul;
+- 2) jäätmetest inimese tervisele ja keskkonnale tuleneda võiva ohu vältimise meetmed, või kui vältimine ei ole võimalik, siis vähendamise meetmed, sealhulgas biojäätmete korrapärane äravedu vähemalt üks kord nelja nädala jooksul, kui jäätmetekkekohas ei ole tagatud biojäätmete kompostimine, segaolmejäätmete korrapärane äravedu vähemalt üks kord 12 nädala jooksul ning olmes tekkivate tagatisrahata pakendi jäätmete korrapärane äravedu vähemalt üks kord 12 nädala jooksul, lähtudes kulutõhususest ja keskkonnahoidlikkusest;
 
 - 2¹) biojäätmete kompostimise nõuded kompostimise tagamiseks käesoleva paragrahvi lõike 2 punkti 2 kohaselt;
 
@@ -22,7 +22,7 @@
 
 - 7) ehitus- ja lammutusjäätmete, sealhulgas tekkekohal liigiti kogutud puidu, betooni, telliste, plaatide, keraamika, kivide, metalli, klaasi, plasti ja kipsi kogumiskohad ning käitlemise nõuded;
 
-- 8) jäätmete kogumiskoha või -kohad, kuhu tuleb korraldatud jäätmeveoga hõlmatud jäätmed nende edasivedamiseks toimetada, sealhulgas annab teavet korduskasutuseks ettevalmistamise kohtadest;
+- 8) teavet korduskasutuseks ettevalmistamise kohtadest;
 
 - 9) järelevalve korralduse jäätmekäitluse üle kohaliku omavalitsuse üksuse territooriumil;
 
@@ -30,8 +30,8 @@
 
 - 11) jäätmete liigiti kogumise arendamise nõuded koos liigiti kogumise tähtaegadega jäätmeliikide kaupa ja käesoleva seaduse § 31 lõike 6 alusel ettenähtud erandid;
 
-- 12) jäätmete kogumise korraldus hajaasustusalal;
+- 12) jäätmete kogumise korralduse hajaasustusalal, kus on jäetud jäätmevedu korraldamata käesoleva seaduse § 66 lõike 3 alusel;
 
-- 13) suurjäätmete kogumiskohad, mis asuvad jäätmevaldajast maksimaalselt 15 kilomeetri kaugusel.
+- 13) suurjäätmete kogumise korralduse.
 
 (3) [Kehtetu]

@@ -6,7 +6,7 @@
 
 - 2) nõuded jäätmete tekke ning jäätmetest tuleneva tervise- ja keskkonnaohu vältimiseks, sealhulgas meetmed loodusvarade kasutamise tõhususe suurendamiseks ja ebasoodsa mõju piiramiseks ning selliste jäätmete prügilas ladestamise järkjärguliseks vähendamiseks, mis sobivad ringlussevõtuks või muuks taaskasutamiseks;
 
-- 3) riikliku järelevalve alused ja ulatuse;
+- 3) riikliku järelevalve ning haldusjärelevalve alused ja ulatuse;
 
 - 4) vastutuse käesoleva seaduse rikkumise eest.
 
@@ -48,6 +48,10 @@
 
 (4¹) Käesolevas seaduses sätestatud jäätmete käitlemise, jäätmete tekitamise ning prügila ja jäätmehoidla käitamise ning järelhoolduse keskkonnaloa (edaspidi jäätmeluba) menetlusele kohaldatakse keskkonnaseadustiku üldosa seaduse 5. peatükki, arvestades käesolevas seaduses sätestatud erisusi.
 
-(5) Korraldatud jäätmeveo tellimisele kohaldatakse riigihangete seaduses sätestatut, arvestades käesoleva seaduse erisusi. Korraldatud jäätmeveole ei kohaldata riigihangete seaduse §-s 12 sätestatut.
+(5) Korraldatud jäätmeveo tellimisele ja sellega hõlmatud jäätmete taaskasutamise ja kõrvaldamise ning kohaliku omavalitsuse üksuse korraldusel kokku kogutud jäätmete taaskasutamise ja kõrvaldamise tellimisele kohaldatakse riigihangete seaduses sätestatut, arvestades käesoleva seaduse erisusi.
+
+(5¹) Korraldatud jäätmeveo tellimisele ei kohaldata riigihangete seaduse §-s 12 sätestatut.
 
 (6) Käesolevas seaduses sätestatule kohaldatakse toote nõuetele vastavuse seaduse sätteid, arvestades käesolevast seadusest tulenevaid erisusi.
+
+(7) Käesolevas seaduses ettenähtud haldusjärelevalvele kohaliku omavalitsuse üksuse tegevuse üle kohaldatakse Vabariigi Valitsuse seaduse §-e 75¹–75³, arvestades käesoleva seaduse erisusi.

@@ -6,6 +6,6 @@
 
 (3) Kohaliku omavalitsuse üksus võib nõuda isikult, asutuselt ja tootjate ühenduselt nende jäätmealase tegevuse kohta teavet tasuta, kui see on vajalik kohaliku omavalitsuse üksuse jäätmekava koostamiseks või ajakohastamiseks.
 
-(4) Kohaliku omavalitsuse üksus võib nõuda oma haldusterritooriumil tegutsevalt isikult, asutuselt ja tootjate ühenduselt käesoleva seaduse § 39 lõikele 3 vastava jäätmekava koostamist oma kulul ning esitamist, kui see on vajalik kohaliku omavalitsuse üksuse jäätmekava koostamiseks või ajakohastamiseks.
+(4) Kohaliku omavalitsuse üksus võib nõuda oma haldusterritooriumil tegutsevalt isikult, asutuselt ja tootjate ühenduselt käesoleva seaduse § 39 lõikele 3¹ vastava jäätmekava koostamist oma kulul ning esitamist, kui see on vajalik kohaliku omavalitsuse üksuse jäätmekava koostamiseks või ajakohastamiseks.
 
 (5) Valdkonna eest vastutav minister ja kohaliku omavalitsuse üksus on kohustatud säilitama valdkonna arengukava ja selle rakendusdokumendi ning kohaliku omavalitsuse üksuse jäätmekava koostamise käigus kogutud teabe seaduses sätestatud korras.

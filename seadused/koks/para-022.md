@@ -100,6 +100,10 @@
 
 - 36⁷) avalikult kasutataval maa-alal kaubanduse korraldamise nõuete ja korra kehtestamine;
 
+- 36⁸) jäätmeveo teenustasu suuruse määramise ning selle tasumise korra kehtestamine jäätmeseaduse § 66¹ lõike 1 alusel korraldatud jäätmeveo puhul;
+
+- 36⁹) jäätmeveo teenustasu suuruse määramise ning selle tasumise korra kehtestamine, kui kohaliku omavalitsuse üksus ei ole jäätmeseaduse § 135 lõike 2 alusel kohustatud korraldatud jäätmevedu korraldama;
+
 - 37) muud seadusega volikogu ainupädevusse antud küsimused.
 
 (2) Õigusaktiga kohaliku omavalitsuse, kohaliku omavalitsuse üksuse või kohaliku omavalitsuse organi pädevusse antud küsimused otsustab omavalitsusüksuse nimel volikogu, kes võib nende küsimuste lahendamise volitada valla- või linnavalitsusele või volikogu poolt määratud osavalla või linnaosa esinduskogule, ametiasutusele, asutuse struktuuriüksusele või ametnikule.

@@ -2,9 +2,9 @@
 
 (1) Pakendiettevõtja, kes laseb turule pakendatud kaupa, kannab pakendile, millele on käesoleva seaduse § 21 lõigete 2–3¹ alusel kehtestatud tagatisraha, või sellise pakendi etiketile tagatisraha märgi. Pakendiettevõtja, kes on oma kohustused vastavalt käesoleva seaduse § 12¹ lõikele 2 üle andnud taaskasutusorganisatsioonile, kannab pakendile või etiketile tagatisraha märgile lisaks taaskasutusorganisatsioonis registreeritud ribakoodi. Pakendiettevõtja, kes ei ole oma kohustusi taaskasutusorganisatsioonile üle andnud, ei tohi kasutada taaskasutusorganisatsioonis registreeritud ribakoodi.
 
-(2) Kui pakendil, millele on käesoleva seaduse § 21 lõigete 2–3¹ alusel kehtestatud tagatisraha, puudub tagatisraha märk või ribakood või see ei ole pakendil või etiketil selgelt nähtav ja loetav või on füüsiliselt vigastatud, kuulub pakend tagasivõtmisele käesoleva seaduse §-s 20 sätestatud korras ning selle pakendi eest tagatisraha ei tagastata.
+(2) Kui pakendil, millele on käesoleva seaduse § 21 lõigete 2–3¹ alusel kehtestatud tagatisraha, puudub tagatisraha märk või ribakood või see ei ole pakendil või etiketil selgelt nähtav ja loetav või on füüsiliselt vigastatud, kuulub pakend tagasivõtmisele käesoleva seaduse §-des 15 ja 17¹ sätestatud korras ning selle pakendi eest tagatisraha ei tagastata.
 
-(2¹) Kui pakendil, millele on käesoleva seaduse § 21 lõigete 2–3¹ alusel kehtestatud tagatisraha, tagatisraha märk muutub, siis alates uue märgi kehtima hakkamisest tagastatakse tagatisraha seni kehtinud märgiga pakendi eest 24 kuu jooksul, misjärel kuulub pakend tagasivõtmisele käesoleva seaduse §-s 20 sätestatud korras ning selle pakendi eest tagatisraha ei tagastata.
+(2¹) Kui pakendil, millele on käesoleva seaduse § 21 lõigete 2–3¹ alusel kehtestatud tagatisraha, tagatisraha märk muutub, siis alates uue märgi kehtima hakkamisest tagastatakse tagatisraha seni kehtinud märgiga pakendi eest 24 kuu jooksul, misjärel kuulub pakend tagasivõtmisele käesoleva seaduse §-des 15 ja 17¹ sätestatud korras ning selle pakendi eest tagatisraha ei tagastata.
 
 (3) Pakendi ja pakendijäätmete kogumise, korduskasutuse ja taaskasutuse lihtsustamiseks võib pakendiettevõtja kanda pakendile või etiketile:
 

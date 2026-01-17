@@ -1,6 +1,6 @@
 # § 26⁹. Probleemtoodete vastuvõtmise ja kokkuostmise piirang
 
-(1) Probleemtoodete või probleemtoodetest eraldatud osade vastuvõtmine ja kokkuostmine jäätmetena on lubatud üksnes probleemtooteregistris registreeritud tootjal või tootjate ühendusel või keskkonnakaitseluba omaval isikul, kes täidab laiendatud tootjavastutusega seonduvaid tootja kohustusi, sealhulgas käesoleva seaduse § 117 lõikes 2¹ sätestatud kohustust.
+(1) Probleemtoodete või probleemtoodetest eraldatud osade vastuvõtmine ja kokkuostmine jäätmetena on lubatud üksnes probleemtooteregistris registreeritud tootjal või tootjate ühendusel või keskkonnakaitseluba omaval isikul, kes täidab tootja laiendatud tootjavastutusega seotud kohustusi, sealhulgas käesoleva seaduse § 26¹ lõikes 1⁸ sätestatud kohustust.
 
 (2) Probleemtoodetest eraldatud osade kokkuostmine jäätmetena on lubatud probleemtooteregistris registreeritud tootjalt või tootjate ühenduselt või ettevõtjalt, kelle õiguspärase tegevuse tulemusena on jäätmed tekkinud.
 

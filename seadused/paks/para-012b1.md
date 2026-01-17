@@ -1,14 +1,18 @@
 # § 12¹. Laiendatud tootjavastutuse põhimõte
 
-(1) Pakendiettevõtja on kohustatud tagama oma turule lastud pakendatud kauba pakendi ja pakenditest tekkinud jäätmete käitlemise ning kandma selle kulud.
+(1) Pakendiettevõtja on kohustatud tagama oma turulelastud pakendatud kauba pakendi ja pakenditest tekkinud jäätmete tagasivõtmise ja käitlemise ning kandma nende tegevuste kulud.
 
 (2) Pakendiettevõtja võib valida, kas ta täidab kohustused individuaalselt või annab need kirjaliku lepinguga üle taaskasutusorganisatsioonile. Kui pakendiettevõtja annab käesoleva paragrahvi lõikes 1 sätestatud kohustused üle taaskasutusorganisatsioonile, vastutab nende kohustuste täitmise eest taaskasutusorganisatsioon.
+
+(2¹) Müügipakenditest, välja arvatud korduskasutuspakenditest, tekkinud jäätmete käitlemise korraldamiseks on pakendiettevõtja kohustatud sõlmima kirjaliku lepingu taaskasutusorganisatsiooniga.
+
+(2²) Tagatisrahaga pakendeid lõppkasutajale või tarbijale müüv pakendiettevõtja ei saa tagatisrahaga pakendi tagasivõtmise kohustust taaskasutusorganisatsioonile üle anda.
 
 (3) Pakendiettevõtja ja taaskasutusorganisatsioon peavad tagama käesoleva paragrahvi lõikes 1 sätestatud kohustuste täitmiseks vajalikud rahalised või rahalised ja korralduslikud vahendid.
 
 (4) Pakendiettevõtja on kohustatud kandma pakendi ja pakendijäätmete käitlemisel vähemalt kulud, mis tekivad:
 
-- 1) pakendi ja pakendijäätmete liigiti kogumisel ja seejärel transportimisel ning töötlemisel, sealhulgas töötlemisel, mis on vajalik käesoleva seaduse §-s 36 sätestatud sihtarvude saavutamiseks, võttes arvesse asjaomastest toodetest saadud teisese tooraine korduskasutamisest, müügist või sissenõudmata tagatisraha tasudest saadavat tulu;
+- 1) pakendi ja pakendijäätmete liigiti kogumisel ja seejärel transportimisel, arvestades käesoleva seaduse § 15² lõikes 7 sätestatut, ning töötlemisel, sealhulgas töötlemisel, mis on vajalik käesoleva seaduse §-s 36 sätestatud sihtarvude saavutamiseks, võttes arvesse asjaomastest toodetest saadud teisese tooraine korduskasutamisest, müügist või sissenõudmata tagatisraha tasudest saadavat tulu;
 
 - 2) teavitustegevusest, andmete kogumisest ja esitamisest.
 
@@ -24,7 +28,7 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud kulud ei tohi ületada kulusid, mis on vajalikud kulutõhusate jäätmekäitlusteenuste osutamiseks. Kulud määratakse asjaomaste osalejate vahel kindlaks läbipaistval viisil.
 
-(6) Käesoleva paragrahvi lõike 4 punktis 1 sätestatud kulude kandmise kohustus on pakendiettevõtjal üksnes juhul, kui kulu põhjustanud toimingud on teinud tema ise, need on tehtud tema volitusel või ta on varem nende toimingute tegemisest või volituse andmisest ilma seadusliku aluseta keeldunud.
+(6) Käesoleva paragrahvi lõike 4 punktis 1 sätestatud kulude kandmise kohustus on pakendiettevõtjal üksnes juhul, kui kulu põhjustanud toimingud on teinud tema ise, need on tehtud tema volitusel või ta on varem nende toimingute tegemisest või volituse andmisest ilma seadusliku aluseta keeldunud või kui kulu tuleneb käesoleva seaduse §-st 15².
 
 (7) Pakendiettevõtja, kelle asukoht ei ole Eestis, kuid kes sõltumata müügiviisist laseb majandus- või kutsetegevuse korras Eestis turule pakendeid, peab määrama Eestis elu- või asukohta omava füüsilisest või juriidilisest isikust volitatud esindaja, kes täidab tema eest pakendiettevõtjale käesoleva seadusega pandud kohustused.
 

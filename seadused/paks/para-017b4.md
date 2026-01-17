@@ -2,9 +2,9 @@
 
 (1) Taaskasutusorganisatsiooni ülesanne on tagada:
 
-- 1) üleriigiline pakendi ja pakendijäätmete kogumine;
+- 1) üleriigiline pakendi ja pakendijäätmete kogumine, välja arvatud kogumine käesoleva seaduse § 15 lõigete 3 ja 11 alusel;
 
-- 2) kogutud korduskasutuspakendi korduskasutus ja pakendijäätmete taaskasutus;
+- 2) kogutud korduskasutuspakendi korduskasutus ja pakendijäätmete taaskasutus, tagades ringlusse võetavate pakendite ringlussevõtu;
 
 - 3) kõigile pakendiettevõtjatele juurdepääs taaskasutusorganisatsiooni teenustele;
 
@@ -14,7 +14,7 @@
 
 - 4²) pakendiettevõtjale jäätmekäitluse teenustasu arvutamisel pakendite vastupidavuse, parandatavuse, korduskasutatavuse ja ringlussevõetavuse ning ohtlike ainete olemasolu arvesse võtmine, lähtudes seejuures olelusringil põhinevast käsitlusviisist;
 
-- 5) pakendi ja pakendijäätmete käitlemisega seotud teenuse ostmine konkurentsi alusel, lähtudes vahendite säästliku kasutamise, hanke läbipaistvuse ja kontrollitavuse ning teenuse pakkujate võrdse kohtlemise põhimõttest, ja taaskasutamise tõendamine konkurentsi alusel valitud teenuse osutaja kaudu;
+- 5) pakendi ja pakendijäätmete käitlemisega seotud teenuse ostmine konkurentsi alusel, küsides vähemalt kolm võrdsetel alustel esitatavat pakkumust, välja arvatud juhul, kui turul puudub pakkujate paljusus, lähtudes vahendite säästliku kasutamise, hanke läbipaistvuse ja kontrollitavuse ning teenuse pakkujate võrdse kohtlemise põhimõttest, ja taaskasutamise tõendamine konkurentsi alusel valitud teenuse osutaja kaudu;
 
 - 5¹) käesoleva lõike punktis 5 sätestatud valimise korra avalikustamine taaskasutusorganisatsiooni veebilehel;
 
@@ -28,23 +28,27 @@
 
 - 10) taaskasutusorganisatsiooni ning tema liikmete, osanike või aktsionäride vaheliste finantssuhete läbipaistvus;
 
-- 11) avalikkuse ja tarbijate teavitamine pakendi ja pakendijäätmete tagastamise korrast ja nõuetest ning jäätmetekke ja prügistamise vältimisest, sealhulgas ühekordselt kasutatavate plasttoodete prügistamise ning nende jäätmete muu sobimatu kõrvaldamise mõjust keskkonnale, eriti merekeskkonnale;
+- 11) avalikkuse ja tarbijate teavitamine käesoleva lõike punktis 1 nimetatud pakendi ja pakendijäätmete tagastamise korrast ja nõuetest ning jäätmetekke ja prügistamise vältimisest, sealhulgas ühekordselt kasutatavate plasttoodete prügistamise ning nende jäätmete muu sobimatu kõrvaldamise mõjust keskkonnale, eriti merekeskkonnale;
 
-- 12) valdkonna eest vastutavale ministrile iga aasta 31. juuliks oma eelmise kalendriaasta tegevuse kohta kirjaliku ülevaate esitamine.
+- 12) [Kehtetu]
 
-(2) Käesoleva paragrahvi lõike 1 punktis 12 nimetatud ülevaade peab sisaldama muu hulgas teavet:
+- 13) majandusaasta aruande kättesaadavaks tegemine oma veebilehel iga aasta 31. juuliks;
 
-- 1) tekkekohal kogutud ning avaliku konteinerivõrgustiku kaudu kogutud ja taaskasutatud pakendijäätmete kohta jäätmekäitlejate kaupa;
+- 14) teabe avaldamine eelmisel kalendriaastal kokku kogutud, taaskasutatud ja ringlusse võetud pakendijäätmete kohta pakendiliikide kaupa oma veebilehel iga aasta 31. juuliks;
 
-- 2) käesoleva paragrahvi lõike 1 punktis 1 nimetatud kokkulepete kohta;
+- 15) tagatisrahaga pakendite tagastamise ning teavitustegevuse ja selle maksumuse kohta teabe avaldamine oma veebilehel;
 
-- 3) käesoleva seaduse §-s 17¹ sätestatu kohta;
+- 16) järgmisel kalendriaastal ettevõetavate käesoleva lõike punktis 11 nimetatud tegevuste kavandamist sisaldava kommunikatsiooniplaani avaldamine oma veebilehel hiljemalt iga aasta 1. novembriks;
 
-- 4) pakendi taaskasutuse teenustasude ja eelmise kalendriaasta aasta jooksul toimunud pakendimaterjali kokkuostuhinna muutuste kohta;
+- 17) pakendiettevõtjate nõustamine ja teadlikkuse suurendamine käesolevas seaduses sätestatud nõuete täitmisest;
 
-- 5) tagatisrahaga pakendite tagastamise ning teavitustegevuse ja selle maksumuse kohta.
+- 18) pakendi ja pakendijäätmete käitlemisega seotud teenuste ostmisele esitatavate tingimuste avaldamine oma veebilehel;
 
-(3) Käesoleva paragrahvi lõike 1 punktis 12 nimetatud ülevaade ja taaskasutusorganisatsiooni majandusaasta aruanne peavad olema kättesaadavad taaskasutusorganisatsiooni veebilehel.
+- 19) teiste pakendiettevõtjate taaskasutusorganisatsiooni töösse kaasamise strateegia ja eelmisel kalendriaastal kaasatud uutest pakendiettevõtjatest ülevaate avaldamine oma veebilehel iga aasta 31. juuliks.
+
+(2) [Kehtetu]
+
+(3) [Kehtetu]
 
 (4) Taaskasutusorganisatsioon on kohustatud esitama valdkonna eest vastutavale ministrile viimase nõudmisel andmed liikmete, osanike või aktsionäride tehtud tehingute kohta, mis on olnud vajalikud käesoleva paragrahvi lõike 1 punktis 9 sätestatud kohustuste täitmise kontrollimiseks.
 
