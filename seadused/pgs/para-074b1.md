@@ -4,9 +4,13 @@
 
 (2) Põhikooli ja gümnaasiumi õppealajuhataja kvalifikatsiooninõuded on magistrikraad või sellele vastav kvalifikatsioon, õpetajakutse, juhtimiskompetentsid ning eesti keele oskus vastavalt keeleseaduses ja selle alusel kehtestatud nõuetele.
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud juhtimiskompetentse hinnatakse järgmistes valdkondades: organisatsiooni arengu juhtimine, õppekeskkonna kujundamine, personalijuhtimine, ressursside juhtimine ja enesejuhtimine.
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud juhtimiskompetentse hinnatakse üleriigilise koolijuhtide esindusorganisatsiooni heakskiidetud ning Haridus- ja Teadusministeeriumi veebilehel avaldatud kompetentsimudeli alusel.
 
-(4) Põhikooli ja gümnaasiumi õpetaja kvalifikatsiooninõuded on magistrikraad või sellele vastav kvalifikatsioon, õpetajakutse ning eesti keele oskus vastavalt keeleseaduses ja selle alusel kehtestatud nõuetele.
+(4) Põhikooli ja gümnaasiumi õpetaja kvalifikatsiooninõuded on:
+
+- 1) magistrikraad või sellele vastav kvalifikatsioon, õpetajakutse ning eesti keele oskus vastavalt keeleseaduses ja selle alusel kehtestatud nõuetele või
+
+- 2) doktorikraad või sellele vastav kvalifikatsioon ning eesti keele oskus vastavalt keeleseaduses ja selle alusel kehtestatud nõuetele.
 
 (5) Põhikooli valikaine ja gümnaasiumi valikkursuse õpetaja kvalifikatsiooninõuded on kõrgharidus, pedagoogilised kompetentsid ning eesti keele oskus vastavalt keeleseaduses ja selle alusel kehtestatud nõuetele.
 

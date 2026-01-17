@@ -16,6 +16,12 @@
 
 (7) Kui õpetaja vaba ametikoha täitmiseks korraldatud konkursil ei leita kvalifikatsiooninõuetele vastavat õpetajat, võib direktor sõlmida tähtajalise töölepingu kuni üheks aastaks isikuga, kellel on vähemalt keskharidus, kelle kvalifikatsioon ja pedagoogiline kompetentsus on piisavad, et tagada kooli õppekavas määratud õpieesmärkide täitmine ja õpitulemuste saavutamine, ning kelle eesti keele oskus vastab keeleseaduses ja selle alusel kehtestatud nõuetele. Sellisel juhul korraldab direktor aasta jooksul uue avaliku konkursi.
 
+(7¹) Käesoleva paragrahvi lõikes 7 sätestatud juhul võib direktor ühe korra sõlmida tähtajalise töölepingu kuni kolmeks aastaks isikuga, kes:
+
+- 1) läbib kõrghariduse tasemel õpetajakoolitust või
+
+- 2) omab või omandab magistrikraadi või sellele vastavat kvalifikatsiooni.
+
 (8) [Kehtetu]
 
 (9) Koolis töötavate kvalifikatsiooninõuetele vastavate õpetajate arv peab nende läbiviidava õppe- ja kasvatustegevuse mahust lähtuvalt olema piisav, et tagada kooli õppekavas määratud õpieesmärkide täitmine ning õpitulemuste saavutamine.

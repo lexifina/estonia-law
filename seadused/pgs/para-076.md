@@ -1,6 +1,6 @@
 # § 76. Õpetaja töötasu alammäär
 
-(1) Õpetajate töötasu alammäära lepivad kollektiivlepingu seaduses sätestatud tingimustel ja korras kokku:
+(1) Käesoleva seaduse § 74 lõikes 7¹ nimetatud õpetaja ning §-s 74¹ kehtestatud kvalifikatsiooninõuetele vastava õpetaja töötasu alammäära lepivad kollektiivlepingu seaduses sätestatud tingimustel ja korras kokku:
 
 - 1) tööandjate esindajatena valdkonna eest vastutav minister ja üleriigiliste kohaliku omavalitsuse üksuste liitude volitatud esindajad või kohaliku omavalitsuse üksuste ja erakoole pidavate eraõiguslike juriidiliste isikute volitatud esindajad ning
 
