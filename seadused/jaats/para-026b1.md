@@ -16,6 +16,10 @@
 
 (1⁷) Probleemtooteregistris säilitatakse andmeid kõige kauem tähtajatult. Andmete säilitamise täpsemad tähtajad sätestatakse andmekogu põhimääruses.
 
+(1⁸) Muu isik kui tootja, kes võtab jäätmevaldajalt vastu probleemtootest tekkinud jäätmeid ning taaskasutab või kõrvaldab neid, on kohustatud esitama probleemtooteregistrile andmed probleemtoodetest tekkinud jäätmete käitlemise kohta käesoleva seaduse §-s 25¹ sätestatud kohustuste ja § 26 lõike 3 alusel kehtestatud nõuete kohaselt.
+
+(1⁹) Kui käesoleva paragrahvi lõikes 1⁸ nimetatud isik pakub teenust probleemtoote tootjale ja esitab probleemtooteregistrile andmed tema nimel, loetakse probleemtoote tootja probleemtoodetest tekkinud jäätmete käitlemise andmete esitamise kohustus täidetuks.
+
 (2) Probleemtooteregistri põhimääruse kehtestab Vabariigi Valitsus määrusega, milles sätestatakse:
 
 - 1) vastutava ja volitatud töötleja ülesanded;

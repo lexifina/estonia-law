@@ -16,7 +16,7 @@
 
 - 1) toidupakendid;
 
-- 2) joogipakendid;
+- 2) joogipakendid, sealhulgas üle kolme liitri vedelikku mahutavad joogipakendid;
 
 - 3) joogitopsid.
 

@@ -1,6 +1,6 @@
 # § 17³. Tegevusloa taotlus
 
-Tegevusloa saamiseks peab taotleja lisaks majandustegevuse seadustiku üldosa seaduse § 19 lõikes 2 nimetatud andmetele esitama Kliimaministeeriumile järgmised andmed ja dokumendid:
+Tegevusloa saamiseks peab taotleja lisaks majandustegevuse seadustiku üldosa seaduse § 19 lõikes 2 nimetatud andmetele esitama Keskkonnaametile järgmised andmed ja dokumendid:
 
 - 1) põhikirja koopia;
 

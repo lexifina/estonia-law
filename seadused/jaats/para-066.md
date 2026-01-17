@@ -4,7 +4,7 @@
 
 (1¹) [Kehtetu]
 
-(2) Kohaliku omavalitsuse üksus korraldab oma haldusterritooriumil olmejäätmete, eelkõige prügi ehk segaolmejäätmete, nende sortimisjääkide ja olmejäätmete tekkekohas liigiti kogumisel tekkinud jäätmeliikide kogumise ja veo. Korraldatud jäätmevedu võib hõlmata ka teisi olmejäätmete liike või muid jäätmeid, kui see on vajalik käesoleva seaduse nõuete täitmiseks või seda tingib oluline avalik huvi.
+(2) Kohaliku omavalitsuse üksus korraldab oma haldusterritooriumil olmejäätmete, eelkõige prügi ehk segaolmejäätmete, biojäätmete ning olmes tekkivate tagatisrahata pakendi jäätmete kogumise ja veo. Korraldatud jäätmevedu võib hõlmata ka teisi olmejäätmete liike või muid jäätmeid, kui see on vajalik käesoleva seaduse nõuete täitmiseks või seda tingib oluline avalik huvi.
 
 (3) Kohaliku omavalitsuse üksus võib jätta jäätmeveo korraldamata haldusterritooriumi hajaasustusega osades, kus jäätmetekitajate vähesuse ja hajutatuse ning jäätmete väikese koguse tõttu oleks korraldatud jäätmevedu ülemäära kulukas ning korraldatud jäätmeveoks puudub tervise- ja keskkonnakaitsevajadus.
 
@@ -12,6 +12,6 @@
 
 (5) Jäätmeveo teenustasu peab olema piisav, et katta jäätmekäitluskoha rajamis-, kasutamis-, sulgemis- ja järelhoolduskulud ning jäätmete veo ja veo ettevalmistamisega seotud kulud.
 
-(6) Jäätmeveo teenustasu suuruse kindlaksmääramisel juhindutakse jäätmete liigist, kogusest, omadustest, jäätmeveo teenindussagedusest ning teistest asjaoludest, mis oluliselt mõjutavad käitlemise maksumust.
+(6) Jäätmeveo teenustasu suuruse kindlaksmääramisel juhindutakse jäätmete liigist, mahust või kaalust, omadustest, jäätmeveo teenindussagedusest ning teistest asjaoludest, mis oluliselt mõjutavad käitlemise maksumust.
 
 (7) Vähemalt 40 000 elanikuga kohaliku omavalitsuse üksuses olmejäätmete veo teenust osutav ettevõtja on üldhuviteenuse osutaja majandustegevuse seadustiku üldosa seaduse tähenduses.

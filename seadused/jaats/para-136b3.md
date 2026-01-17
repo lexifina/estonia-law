@@ -1,4 +1,4 @@
-# § 136³. Jäätmete taaskasutamise sihtarvud
+# § 136³. Jäätmete liigiti kogumise ja taaskasutamise sihtarvud
 
 (1) Alates 2020. aasta 1. jaanuarist tuleb taaskasutada:
 
@@ -17,3 +17,7 @@
 (3) Käesoleva paragrahvi lõikes 1 sätestatud sihtarvude arvutamisel arvestatakse komisjoni otsust 2011/753/EL, millega kehtestatakse eeskirjad ja arvutusmeetodid Euroopa Parlamendi ja nõukogu direktiivi 2008/98/EÜ artikli 11 lõikes 2 sätestatud eesmärkide täitmise kontrollimiseks (ELT L 310, 25.11.2011, lk 11–16).
 
 (4) Käesoleva paragrahvi lõikes 2 sätestatud sihtarvude arvutamise korra kehtestab valdkonna eest vastutav minister määrusega, arvestades Euroopa Parlamendi ja nõukogu direktiivi 2008/98/EÜ artiklis 11a sätestatut.
+
+(5) Kohaliku omavalitsuse üksus tagab 2027. aastal vähemalt 67 protsendi oma territooriumil kalendriaasta jooksul tekkinud olmejäätmete liigiti kogumise. Nimetatud protsendimäär suureneb igal järgmisel aastal ühe protsendi võrra eelmise aasta aluseks olevast määrast kuni 75 protsendini alates 2035. aastast.
+
+(6) Käesoleva paragrahvi lõikes 5 sätestatud sihtarvu arvutamise, selle kohta andmete kogumise ja selle avaldamise korra kehtestab valdkonna eest vastutav minister määrusega, arvestades Euroopa Parlamendi ja nõukogu direktiivi 2008/98/EÜ artiklis 11a sätestatut.

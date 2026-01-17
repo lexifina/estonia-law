@@ -5,3 +5,5 @@
 (2) Jäätmehoolduse arendamist oma haldusterritooriumil korraldavad omavalitsusorganid.
 
 (3) Riik toetab jäätmehoolduse arendamist riiklike toetusprogrammide kaudu.
+
+(4) Käesoleva paragrahvi lõikes 3 nimetatud toetuse andmise aluseks võib võtta käesoleva seaduse § 136³ lõikes 5 sätestatud olmejäätmete liigiti kogumise sihtarvu saavutamise kohustuse täitmise.

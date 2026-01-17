@@ -50,11 +50,11 @@
 
 (7) Ühekordselt kasutatavate plasttoodete liigid on järgmised:
 
-- 1) joogipakend – korgi või kaanega kuni kolm liitrit vedelikku mahutav joogianum;
+- 1) joogipakend – kuni kolm liitrit vedelikku mahutav joogianum, kaasa arvatud selle kork ja kaas;
 
-- 2) joogipudel – korgi või kaanega kitsama kaelaosa või suuga kuni kolm liitrit vedelikku mahutav joogipakend;
+- 2) joogipudel – kitsama kaelaosaga või suuga kuni kolm liitrit vedelikku mahutav joogipakend, kaasa arvatud selle kork ja kaas;
 
-- 3) joogitops – korgi või kaanega joogianum, mis on mõeldud kas täitmiseks müügikohas või mida müüakse eraldi isiklikuks tarbeks;
+- 3) joogitops – joogianum, mis on mõeldud kas täitmiseks müügikohas või mida müüakse eraldi isiklikuks tarbeks, kaasa arvatud selle kork ja kaas;
 
 - 4) toidupakend – kaanega või kaaneta anum, millest pakutakse kohapeal või kaasavõtmiseks valmistoitu, mida tavaliselt tarbitakse samast anumast ilma täiendava küpsetamise, keetmise või soojendamiseta;
 

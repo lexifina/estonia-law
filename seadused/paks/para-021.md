@@ -20,7 +20,7 @@
 
 (3²) Tagatisraha võib rakendada lisaks käesoleva paragrahvi lõigetes 2–3¹ sätestatule ka teistele pakenditele.
 
-(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud õlut ja vähese etanoolisisaldusega alkohoolset jooki mõistetakse alkoholiseaduse tähenduses, siidrit ja perryt alkoholiseaduse § 4 lõike 2 alusel kehtestatud nõuete tähenduses ning karastusjooki pakendiaktsiisi seaduse tähenduses. Käesoleva paragrahvi lõikes 3¹ nimetatud kanget ja lahjat alkohoolset jooki mõistetakse alkoholiseaduse tähenduses ning siirupit mõistetakse kui mahlakontsentraati või suhkru- või muust siirupist valmistatud jooki.
+(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud õlut ja vähese etanoolisisaldusega alkohoolset jooki mõistetakse alkoholiseaduse tähenduses, siidrit ja perryt alkoholiseaduse § 4 lõike 2 alusel kehtestatud nõuete tähenduses ning karastusjooki kui jooki, mille nõukogu määrusega (EMÜ) nr 2658/87 kehtestatud kombineeritud nomenklatuuri kood on 2009, 2201 või 2202. Käesoleva paragrahvi lõikes 3¹ nimetatud kanget ja lahjat alkohoolset jooki mõistetakse alkoholiseaduse tähenduses ning siirupit mõistetakse kui mahlakontsentraati või suhkru- või muust siirupist valmistatud jooki.
 
 (4¹) Pakendiettevõtja ei lisa tagatisraha:
 
