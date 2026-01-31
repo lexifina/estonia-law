@@ -6,7 +6,7 @@
 
 (3) Käesoleva seaduse §-des 39–41 ja 44–50 nimetatud väärtegude kohtuväline menetleja on Politsei- ja Piirivalveamet.
 
-(4) Käesoleva seaduse §-s 50 nimetatud väärteo kohtuväline menetleja suitsetamisruumile kehtestatud nõuete osas on Terviseamet.
+(4) Käesoleva seaduse §-s 38¹ nimetatud väärteo ja §-s 50 suitsetamisruumile kehtestatud nõuete puhul on väärtegude kohtuväline menetleja Terviseamet.
 
 (5) Käesoleva seaduse §-des 39–43 ja 50 nimetatud väärtegude kohtuväline menetleja on Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
