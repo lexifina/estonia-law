@@ -44,8 +44,8 @@
 
 (6) Terviseohu ühendhoiatused jaotatakse tubakadirektiivi II lisa kohaselt kolme rühma, millest iga rühma kasutatakse teatud aastal ja mis vahelduvad korrapäraselt igal aastal.
 
-(7) Sigarettide ja suitsetamistubaka müügipakendi ja seda vahetult ümbritseva rühmapakendi kõige nähtavamale pinnale ning teisele hästi nähtavale pinnale kantakse käesoleva paragrahvi lõikes 4 nimetatud terviseohu ühendhoiatused sellel aastal kasutusel olevast ühendhoiatuste rühmast ja need vahelduvad korrapäraselt.
+(7) Sigarettide, suitsetamistubaka ja kuumutatud suitsetatava tubakatoote müügipakendi ja seda vahetult ümbritseva rühmapakendi kõige nähtavamale pinnale ning teisele hästi nähtavale pinnale kantakse käesoleva paragrahvi lõikes 4 nimetatud terviseohu ühendhoiatused sellel aastal kasutusel olevast ühendhoiatuste rühmast ja need vahelduvad korrapäraselt.
 
-(8) Käesoleva paragrahvi lõikes 2 nimetatud terviseohu üldhoiatus ja lõikes 3 nimetatud terviseohu lisateave kantakse sigarettide ja suitsetamistubaka müügipakendi ja seda vahetult ümbritseva rühmapakendi külgpinnale.
+(8) Käesoleva paragrahvi lõikes 2 nimetatud terviseohu üldhoiatus ja lõikes 3 nimetatud terviseohu lisateave kantakse sigarettide, suitsetamistubaka ja kuumutatud suitsetatava tubakatoote müügipakendi ja seda vahetult ümbritseva rühmapakendi külgpinnale.
 
 (9) Sigarite ja sigarillode müügipakendi ja seda vahetult ümbritseva rühmapakendi kõige nähtavamale pinnale kantakse käesoleva paragrahvi lõikes 2 nimetatud terviseohu üldhoiatus ja teave suitsetamisest loobumise kohta, milleks on järgmine eestikeelne tekst: „Loobumisel leiad abi www.tubakainfo.ee”. Müügipakendi ja seda vahetult ümbritseva rühmapakendi teisele hästi nähtavale pinnale kantakse käesoleva paragrahvi lõikes 5 nimetatud ühendhoiatuse teksthoiatused, mis vahelduvad korrapäraselt.

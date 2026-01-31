@@ -1,6 +1,6 @@
 # § 16. Suitsetatava tubakatoote terviseohu hoiatuste paigutus
 
-(1) Terviseohu ühendhoiatus kantakse sigarettide ja suitsetamistubaka müügipakendi ja seda vahetult ümbritseva rühmapakendi kõige nähtavamale pinnale ning teisele hästi nähtavale pinnale pakendi ülaservaga paralleelselt pakendi ülemisse serva muu sellele pakendi pinnale kantud teabega samas suunas.
+(1) Terviseohu ühendhoiatus kantakse sigarettide, suitsetamistubaka ja kuumutatud suitsetatava tubakatoote müügipakendi ja seda vahetult ümbritseva rühmapakendi kõige nähtavamale pinnale ning teisele hästi nähtavale pinnale pakendi ülaservaga paralleelselt pakendi ülemisse serva muu sellele pakendi pinnale kantud teabega samas suunas.
 
 (2) Terviseohu ühendhoiatus peab katma 65 protsenti pakendi vastavast välispinnast. Silindrikujulisel pakendil esitatakse kaks terviseohu ühendhoiatust, mis on teineteisest võrdsel kaugusel ja millest kumbki katab 65 protsenti pakendi vastavast kumerast pinnast.
 
