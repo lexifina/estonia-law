@@ -8,7 +8,7 @@
 
 (4) Salastatud välisteabe juurdepääsusertifikaat (edaspidi juurdepääsusertifikaat) antakse juurdepääsuks salastatud välisteabele, kui välislepingus on juurdepääsusertifikaadi andmine vastava taseme salastatud välisteabele juurdepääsu õiguse saamiseks ette nähtud. Juurdepääsusertifikaadi väljastab riigi julgeoleku volitatud esindaja.
 
-(4¹) Käesoleva seaduse § 30¹ lõikes 1 nimetatud isik, kellele soovitakse anda lisaks riigisaladusele juurdepääsu õigusele ka salastatud välisteabele juurdepääsu õigus, peab esitama Kaitseväe kaudu julgeolekukontrolli teostavale asutusele allkirjastatud nõusoleku tema suhtes julgeolekukontrolli teostamiseks ning § 31 lõike 1 punktis 2 nimetatud ankeedi, kui see on välislepingus ette nähtud vastava taseme salastatud välisteabele juurdepääsu õiguse saamiseks.
+(4¹) Käesoleva seaduse § 30¹ lõikes 1 nimetatud isik, kellele soovitakse anda lisaks riigisaladusele juurdepääsu õigusele ka salastatud välisteabele juurdepääsu õigus, peab esitama Kaitseministeeriumi valitsemisala valitsusasutuse kaudu julgeolekukontrolli teostavale asutusele allkirjastatud nõusoleku tema suhtes julgeolekukontrolli teostamiseks ning § 31 lõike 1 punktis 2 nimetatud ankeedi, kui see on välislepingus ette nähtud vastava taseme salastatud välisteabele juurdepääsu õiguse saamiseks.
 
 (5) Riigi julgeoleku volitatud esindaja teavitab viivitamata isiku suhtes julgeolekukontrolli teostamiseks pädevat asutust füüsilisele või juriidilisele isikule salastatud välisteabe juurdepääsusertifikaadi väljastamisest, selle kehtetuks tunnistamisest või tühisuse tuvastamisest.
 

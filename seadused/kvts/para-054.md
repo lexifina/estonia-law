@@ -22,9 +22,9 @@
 
 (7) Ajateenistuskoha ülem võib anda ajateenijale eeskujuliku teenistuse eest lisapuhkust kuni kümme päeva.
 
-(8) Ajateenijale hüvitatakse piirmäära ulatuses üks kord ajateenistuse kestel sõit puhkusele ja tagasi.
+(8) Rahvastikuregistri andmetel välisriigis elavale ajateenijale hüvitatakse piirmäära ulatuses üks kord ajateenistuse kestel sõit puhkusele ja tagasi.
 
-(9) Ajateenijale sõidukulu hüvitamise tingimused, ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(9) Rahvastikuregistri andmetel välisriigis elavale ajateenijale sõidukulu hüvitamise tingimused, ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (10) Ajateenijal on õigus teenistusalastele tagatistele käesoleva seaduse 11. peatükis sätestatud ulatuses ja korras.
 

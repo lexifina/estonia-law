@@ -10,7 +10,7 @@
 
 (4) Tegevväelane võib isiku esitada uue sõjaväelise auastme saamiseks, kui isik on saanud nõutava sõjaväelise väljaõppe, omandanud hariduse ja tal on olnud olemasolev sõjaväeline auaste selleks nõutava vähima aja (edaspidi auastme vanus) jooksul. Ajateenijale võib sõjaväelise auastme anda teda ametikohale nimetamata.
 
-(5) Tegevväelase võib esitada uue sõjaväelise auastme saamiseks, kui ta vastab rahuaja ametikoha nõuetele, on kaitseväeteenistuses olnud vähemalt nõutava auastme vanuse ja rahuaja ametikohale vastavust hinnanud ülem või temast kõrgem ülem on teinud sellekohase ettepaneku.
+(5) Tegevväelase võib esitada uue sõjaväelise auastme saamiseks, kui ta vastab rahuaja ametikoha nõuetele, tema auastme vanus on täitunud ja rahuaja ametikohale vastavust hinnanud ülem või temast kõrgem ülem on teinud sellekohase ettepaneku.
 
 (5¹) Tegevväelase ja isiku võib esitada uue sõjaväelise auastme saamiseks enne auastme vanuse täitumist, kui ettepanekule on lisatud motiveeritud põhjendus auastme vanuse kohaldamata jätmise kohta.
 

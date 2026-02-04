@@ -16,7 +16,9 @@
 
 - 7) Kaitseväe laeval Kaitseväe korralduse seaduse § 3 lõike 1 punktides 4⁶–4⁹ nimetatud ülesannete täitmise ajal;
 
-- 8) Sõjaväepolitsei ülesande täitmisel osalemise ajal Kaitseväe juhataja ettenähtud ulatuses.
+- 8) Sõjaväepolitsei ülesande täitmisel osalemise ajal Kaitseväe juhataja ettenähtud ulatuses;
+
+- 9) kaitseväeluure teostamise ning relvastatud vastupanu ettevalmistamise ja korraldamise ajal Kaitseväe juhataja ettenähtud ulatuses.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud juhtudel antakse tegevväelasele iga 24 tunni kohta vähemalt kuus tundi puhkeaega, millest neli tundi puhkeaega peab olema katkematu. See puhkeaeg arvestatakse üldise tööaja hulka.
 
@@ -24,4 +26,6 @@
 
 (3) Käesoleva paragrahvi lõikes 1 nimetatud juhtudel hüvitatakse tegevväelasele tehtud töö vaba aja andmisega või rahas, arvestades täidetud ülesande keerukust ja ülesande täitmiseks kulunud aega. Hüvitamise ulatuse ja korra kehtestab Kaitseväe juhataja.
 
-(4) Käesolevat paragrahvi ei kohaldata tegevväelasele, kes on rase või kellel on õigus emapuhkusele.
+(4) Käesoleva paragrahvi lõikeid 1–3 ei kohaldata tegevväelasele, kes on rase või kellel on õigus emapuhkusele.
+
+(5) Tegevväelasele ei kohaldata avaliku teenistuse seaduse § 41 lõiget 1 tingimusel, et töötamine ei kahjusta tegevväelase tervist ja ohutust.

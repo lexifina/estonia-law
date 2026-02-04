@@ -10,4 +10,4 @@
 
 (5) Tegevväelase joobeseisundi tuvastamisel loetakse joobeseisundi kontrollimise päeval tegevteenistussuhe peatunuks käesoleva seaduse § 131 lõike 1 punkti 8 tähenduses ning selle päeva eest tegevväelasele palka ja seadusega ettenähtud lisatasusid ei maksta.
 
-(6) Ajateenistuse kestuse või tegevteenistussuhte peatumisest on kaitseväelase ülem kohustatud viivitamata kirjalikult teavitama toetuse ning palga ja seadusega ettenähtud lisatasude kinnipidamiseks pädevat struktuuriüksust.
+(6) [Kehtetu]

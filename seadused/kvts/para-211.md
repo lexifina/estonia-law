@@ -6,7 +6,7 @@
 
 - 1) [Kehtetu]
 
-- 2) töövõimetuspensioni taotlemisel – püsiva töövõimetuse määramise päev;
+- 2) töövõimetuspensioni taotlemisel – püsiva töövõimetuse tuvastamise päev;
 
 - 3) toitjakaotuspensioni taotlemisel – kaitseväelase teenistusülesannete täitmise tõttu hukkumise või surnuks tunnistamise päev.
 
@@ -14,7 +14,7 @@
 
 (4) [Kehtetu]
 
-(5) Töövõimetuspension määratakse sellele pensionile õiguse tekkimise päevast, kui taotlus pensioni määramiseks on esitatud kolme kuu jooksul sellest päevast arvates. Kui toitjakaotuspensioni määramiseks on taotlus esitatud kuue kuu jooksul, määratakse pension sellele pensionile õiguse tekkimise päevast.
+(5) Töövõimetuspension määratakse sellele pensionile õiguse tekkimise päevast, kui taotlus pensioni määramiseks on esitatud kolme kuu jooksul püsiva töövõimetuse määramisest arvates. Kui toitjakaotuspensioni määramiseks on taotlus esitatud kuue kuu jooksul, määratakse pension sellele pensionile õiguse tekkimise päevast.
 
 (6) Kui taotlus pensioni määramiseks on esitatud pärast käesoleva paragrahvi lõikes 5 sätestatud tähtaega, määratakse pension taotluse ja teiste pensioni määramiseks vajalike dokumentide esitamise päevast.
 

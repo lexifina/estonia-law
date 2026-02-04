@@ -8,7 +8,7 @@
 
 - 3) on jõustunud kohtuotsuse alusel saanud karistuseks reaalse vangistuse üle ühe aasta ning karistuse andmed ei ole karistusregistri seaduse kohaselt kantud karistusregistri arhiivi;
 
-- 4) on vahetult tema andmete kaitseväekohustuslaste registrisse kandmisele eelnenud ajal elanud rahvastikuregistri andmetel katkematult vähemalt seitse aastat välisriigis või on sündinud ja elanud välisriigis tema andmete kaitseväekohustuslaste registrisse kandmisele vahetult eelnenud ajal ning ei ole viie aasta jooksul andmete registrisse kandmisest arvates esitanud kirjalikku taotlust ajateenistusse või asendusteenistusse asumiseks;
+- 4) on vahetult tema andmete kaitseväekohustuslaste registrisse kandmisele eelnenud ajal elanud rahvastikuregistri andmetel katkematult vähemalt seitse aastat välisriigis või on sündinud ja elanud välisriigis tema andmete kaitseväekohustuslaste registrisse kandmisele vahetult eelnenud ajal;
 
 - 5) on läbi teinud kohustusliku sõjaväeteenistuse välisriigi relvajõududes või on teeninud sõjaväelasena välisriigi relvajõududes vähemalt 12 kuud või läbi teinud asendusteenistuse välisriigis;
 
@@ -27,3 +27,7 @@
 - 2) käesoleva seaduse § 37 lõigetes 5 ja 6 sätestatud juhtudel – viivitamata vabastamise alusest teada saamisel.
 
 (5) Kaitseressursside Amet võib ajateenistusse asumisest vabastamise taotluse esitanud kutsealuse välja kutsuda, nõuda lisadokumente või otsustada ilma nendeta, kas vabastada ta ajateenistusse asumisest või jätta taotlus rahuldamata. Kaitseressursside Amet märgib ajateenistusse asumisest vabastatud isiku andmed kaitseväekohustuslaste registris reservis oleva isiku andmetena.
+
+(6) Reservis olev isik, kes on vabastatud ajateenistusse asumisest käesoleva paragrahvi lõike 1 punkti 4 alusel ja kes soovib asuda aja- või asendusteenistusse, peab esitama kirjaliku taotluse Kaitseressursside Ametile.
+
+(7) Kaitseressursside Amet võib aja- või asendusteenistusse asumise taotluse esitanud reservis oleva isiku välja kutsuda, nõuda lisadokumente või otsustada ilma nendeta tema aja- või asendusteenistusse kutsumise. Kui reservis olev isik vastab aja- või asendusteenistusse kutsumise nõuetele, märgib Kaitseressursside Amet tema andmed kaitseväekohustuslaste registris kutsealuse andmetena.

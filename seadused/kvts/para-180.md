@@ -16,6 +16,6 @@
 
 (8) Distsiplinaarmenetluse läbiviimise ja dokumenteerimise korra kehtestab Kaitseväe juhataja.
 
-(9) Kaitseväelasel, kelle suhtes distsiplinaarmenetlus läbi viidi, on pärast distsiplinaarmenetlust õigus tutvuda distsiplinaarmenetluse materjalidega.
+(9) Kaitseväelasel, kelle suhtes viiakse läbi distsiplinaarmenetlus, on õigus tutvuda distsiplinaarmenetluse materjalidega menetluse igas etapis ning esitada menetluse jooksul asjasse puutuvaid taotlusi.
 
 (10) Distsiplinaarmenetluse käigus kogutud materjalid säilitatakse kirjalikku taasesitamist võimaldavas vormis menetluse läbiviinud struktuuriüksuses või distsiplinaarsüüteo toime pannud kaitseväelase sõjaväelise auastmega ametikoha asukohas Kaitseväe juhataja kehtestatud korras.

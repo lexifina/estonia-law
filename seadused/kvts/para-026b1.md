@@ -24,6 +24,8 @@
 
 (5) Kaitseväeteenistuskohustuslase, ajateenistusse asunud naissoost isiku, tegevteenistusse asuda sooviva isiku ja tegevväelase terviseseisundi vastavust kaitseväeteenistuskohustuslase või tegevväelase tervisenõuetele hindab Kaitseväe juhataja määratud arst, kaasates vajaduse korral teisi tervishoiuteenuse osutajaid.
 
+(5¹) Vabatahtlikusse teenistusse asuda sooviva isiku terviseseisundit ei hinnata.
+
 (6) Käesoleva paragrahvi lõike 1 punktides 2–4 nimetatud juhtudel hindab kaitseväekohustuslase terviseseisundit Kaitseväe juhataja määratud arst, kaasates vajaduse korral teisi tervishoiuteenuse osutajaid.
 
 (7) Kaitseväe juhataja võib vajaduse korral moodustada käesoleva paragrahvi lõigetes 5 ja 6 nimetatud terviseseisundi hindamiseks arstidest komisjoni.
@@ -36,6 +38,6 @@
 
 (11) Kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku terviseseisundi kaitseväeteenistuskohustuslase või tegevväelase tervisenõuetele vastavuse hindamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(12) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud terviseseisundi hindamise käigus tuvastatud diagnoosid edastatakse tervise infosüsteemi.
+(12) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud terviseseisundi hindamise käigus osutatud tervishoiuteenuste andmed edastatakse tervise infosüsteemi.
 
 (13) Kaitseressursside Amet, Kaitsevägi ja terviseseisundi hindamisse kaasatud tervishoiuteenuse osutaja võivad käesolevas paragrahvis sätestatud ülesannete täitmisel töödelda kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku isikuandmeid, sealhulgas eriliiki isikuandmeid.

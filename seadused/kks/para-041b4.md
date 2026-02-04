@@ -1,6 +1,6 @@
 # § 41⁴. Isikuankeet
 
-(1) Kaitseväkke teenistusse või tööle kandideerimisel ja isiku teenistuse või töösuhte ajal peab isik iga viie aasta järel täitma isikuankeedi, milles tuleb märkida andmed, mis võimaldavad hinnata kontrollitava sobivust teenistusse või tööle Kaitseväkke. Kaitseväkke teenistusse või tööle kandideerimisel teavitatakse isikut taustakontrolli regulaarsusest.
+(1) Kaitseväkke teenistusse või tööle kandideerimisel või vabatahtlikusse teenistusse asumisel ja isiku teenistuse või töösuhte ajal peab isik iga viie aasta järel täitma isikuankeedi, milles tuleb märkida andmed, mis võimaldavad hinnata kontrollitava sobivust teenistusse või tööle Kaitseväkke. Kaitseväkke teenistusse või tööle kandideerimisel või vabatahtlikusse teenistusse asumisel teavitatakse isikut taustakontrolli regulaarsusest.
 
 (2) Isikuankeedis peab isik esitama järgmised andmed:
 
