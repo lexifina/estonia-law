@@ -20,7 +20,9 @@
 
 - 9) kui isik asub riigikaitseseaduse § 46 lõikes 1 nimetatud riigikaitselise töökohustusega ametikohale;
 
-- 10) kui isik on emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel.
+- 10) kui isik on emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel;
+
+- 11) kui isiku kaitseväeteenistus on asendatud asendusteenistusega käesoleva seaduse § 80¹ lõike 3 alusel.
 
 (2) Kaitseväe juhataja või tema volitatud ülem võib vabastada ajavahemikul 1. aprillist kuni 1. oktoobrini reservteenistuses osalemise kohustusest füüsilise isiku, kes tegeleb Euroopa Liidu toimimise lepingu I lisas loetletud põllumajandustoodete, välja arvatud kalandustoodete tootmisega, kui:
 
@@ -34,7 +36,7 @@
 
 - 2) kui reservis olev isik peab õppekogunemise ajal osalema õppetöös kõrg- või keskhariduse omandamise tõttu;
 
-- 3) kui reservis olev isik ei saa õppekogunemisel osaleda usulistel või kõlbelistel põhjustel;
+- 3) [Kehtetu]
 
 - 4) kui isik on ameti- või töökohal, mis on riigikaitseseaduse § 46 lõike 3 alusel kehtestatud Vabariigi Valitsuse määruse kohaselt riigikaitselise töökohustusega ameti- või töökoht, ning isiku reservteenistuses viibimise tõttu võib olla oluliselt mõjutatud tööandja riigikaitseülesande täitmine või elutähtsa teenuse toimepidevuse tagamine;
 
@@ -50,7 +52,7 @@
 
 (3³) Reservis olev isik peab käesoleva paragrahvi lõike 1 punktides 2–5 ja 10 sätestatud asjaolu tõendava dokumendi esitama hiljemalt 15 päeva enne õppekogunemise algust.
 
-(4) Käesoleva paragrahvi lõikes 2 ning lõike 3 punktides 1–4 sätestatud asjaoludel õppekogunemisel osalemise kohustusest vabastamist sooviv reservis olev isik peab esitama taotluse ja vastavat asjaolu tõendava dokumendi hiljemalt 15 päeva enne õppekogunemise algust.
+(4) Käesoleva paragrahvi lõikes 2 ning lõike 3 punktides 1, 2 ja 4 sätestatud asjaoludel õppekogunemisel osalemise kohustusest vabastamist sooviv reservis olev isik peab esitama taotluse ja vastavat asjaolu tõendava dokumendi hiljemalt 15 päeva enne õppekogunemise algust.
 
 (5) [Kehtetu]
 

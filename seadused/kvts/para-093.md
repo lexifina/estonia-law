@@ -12,8 +12,14 @@
 
 (4) [Kehtetu]
 
+(4¹) Valdkonna eest vastutav minister nimetab Kaitseväe juhataja ettepanekul tegevväelase rahuaja ametikohale kuni viieks aastaks.
+
+(4²) Valdkonna eest vastutaval ministril on õigus Kaitseväe juhataja ettepanekul nimetada rahuaja ametikohal olev tegevväelane pärast käesoleva paragrahvi lõikes 4¹ sätestatud aega samale ametikohale täiendavalt kaheks aastaks.
+
 (5) Vabariigi Valitsuse või valdkonna eest vastutava ministri poolt rahuaja ametikohale nimetamise korral on nõutav tegevväelase eelnev kirjalik nõusolek.
 
 (6) Vabariigi Valitsuse või valdkonna eest vastutava ministri poolt rahuaja ametikohale nimetataval tegevväelasel peab olema kehtiv täiesti salajase taseme riigisaladusele juurdepääsu luba ja sellele vastava taseme salastatud välisteabele juurdepääsu sertifikaat.
 
-(7) Käesoleva paragrahvi lõigetes 1¹−3 ja 5−7 sätestatud korras tegevväelase rahuaja ametikohale nimetamisel loetakse tegevväelane nimetatuks ka samale Kaitseväe sõjaaja ametikohale, kui seadus ei sätesta teisiti.
+(7) Käesoleva paragrahvi lõigetes 1¹−4² sätestatud korras tegevväelase rahuaja ametikohale nimetamisel loetakse tegevväelane nimetatuks ka samale Kaitseväe sõjaaja ametikohale, kui seadus ei sätesta teisiti.
+
+(8) Käesoleva paragrahvi lõigete 4¹ ja 4² alusel rahuaja ametikohale nimetatud tegevväelase ametikohal olemise lõpptähtpäeva saabumise korral nimetatakse tegevväelane uuele rahuaja ametikohale või loetakse käesoleva seaduse § 143 alusel tegevteenistusest vabastatuks ametikohal olemise lõpptähtpäevale järgnevast päevast arvates.

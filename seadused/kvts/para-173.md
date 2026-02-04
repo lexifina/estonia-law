@@ -2,7 +2,7 @@
 
 (1) Distsiplinaararesti määranud ülem teatab viivitamata kinnipidamiskohajärgsele halduskohtule distsiplinaararesti määramisest, lisades:
 
-- 1) kinnitatud ärakirja käskkirjast kaitseväelasele distsiplinaararesti määramise kohta;
+- 1) käskkirja kaitseväelasele distsiplinaararesti määramise kohta;
 
 - 2) distsiplinaarjuurdluse kokkuvõtte ja muud asjassepuutuvad materjalid.
 

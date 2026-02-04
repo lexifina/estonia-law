@@ -29,3 +29,5 @@
 (14) Ajateenijal on keelatud ajateenistuskohas oma poliitiliste vaadete levitamine.
 
 (15) Kui seaduses ei ole sätestatud konkreetset piirangut, võib ajateenistuskoha ülem ajateenija põhiõigusi ja vabadusi piirata vaid Kaitseväe julgeoleku või Kaitseväe territooriumil viibivate isikute ohutuse tagamiseks. Piirang peab vastama inimväärikuse põhimõttele ega tohi moonutada seaduses sätestatud teiste õiguste ja vabaduste olemust.
+
+(16) Ajateenijale võib Kaitseväe algatusel ja teenistuse huvides taotleda salastatud teabele juurdepääsu õigust, kui Kaitseväe juhataja on ajateenija rahuaja ametikohale määranud juurdepääsuõiguse taseme riigisaladuse ja salastatud välisteabe seaduses sätestatud korras.

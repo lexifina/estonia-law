@@ -16,6 +16,8 @@
 
 - 7) tegevväelase välisteenistuses viibimise ajaks;
 
+- 7¹) riigikaitselises rakenduskõrgkoolis õppiva tegevväelase soovil akadeemilisel puhkusel viibimise ajaks;
+
 - 8) muudel juhtudel, kui tegevväelane on seaduse alusel ajutiselt vabastatud teenistusülesannete täitmisest.
 
 (2) Tegevteenistuse peatumist arvestatakse päevades, kuudes ja aastates.

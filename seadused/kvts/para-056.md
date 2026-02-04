@@ -32,9 +32,11 @@
 
 - 1) ajateenijal on tekkinud raske perekondlik olukord;
 
-- 2) esmase sõjaväelise väljaõppe läbinud ajateenija võetakse tegevteenistusse kadetina;
+- 2) esmase sõjaväelise väljaõppe läbinud ajateenija võetakse tegevteenistusse;
 
-- 3) esmase sõjaväelise väljaõppe läbinud ajateenija asub kõrgharidust omandama arsti või õe erialal.
+- 3) esmase sõjaväelise väljaõppe läbinud ajateenija asub kõrgharidust omandama arsti või õe erialal;
+
+- 4) esmase sõjaväelise väljaõppe läbinud ajateenijat ei nimetata sõjaaja ametikohale.
 
 (4) Esmane sõjaväeline väljaõpe on väljaõpe, mille käigus omandatakse lahingutegevuseks ja edasise teenistuse jätkamiseks vajalikud esmased sõjaväelised teadmised, oskused ja hoiakud.
 

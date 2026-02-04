@@ -16,6 +16,8 @@
 
 - 6) Kaitseväe teenetemärgi äravõtmine;
 
-- 7) tegevteenistusest vabastamine.
+- 7) tegevteenistusest vabastamine;
+
+- 8) vabatahtlikust teenistusest vabastamine.
 
 (3) Distsiplinaarkaristus määratakse kirjaliku haldusaktiga.

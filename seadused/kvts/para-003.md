@@ -6,4 +6,6 @@
 
 - 1) kaitseväeteenistuskohustuse täitmiseks;
 
-- 2) tegevteenistuseks.
+- 2) tegevteenistuseks;
+
+- 3) vabatahtlikuks teenistuseks.

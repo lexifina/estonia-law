@@ -20,7 +20,7 @@
 
 - 3) võimalus selgituste andmiseks;
 
-- 4) võimalus esitada vaie käesoleva seaduse §-s 214 sätestatud korras või kaebus halduskohtule;
+- 4) [Kehtetu]
 
 - 5) võimalus tutvuda distsiplinaarkinnipidamise protokolliga ning teha meetme tingimuste, käigu ja tulemuste ning protokolli kohta taotlusi, mis protokollitakse.
 

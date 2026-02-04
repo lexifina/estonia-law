@@ -18,6 +18,8 @@
 
 7². peatükk Erakorraline reservasendusteenistus
 
+7³. peatükk Vabatahtlik teenistus
+
 8. peatükk Kaitseväekohustuse võtmine
 
 9. peatükk Tegevteenistus

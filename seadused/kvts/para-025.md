@@ -24,7 +24,7 @@
 
 - 11) sõdur – ei kehtestata.
 
-(2) Kaitseväeteenistuses mitte oleva isiku auastme vanus on käesoleva paragrahvi lõikes 1 sätestatud auastme vanuse kuni kahekordne vanus.
+(2) [Kehtetu]
 
 (3) Auastme vanust arvestatakse sõjaväelise auastme andmise otsuse kuupäevast arvates. Auastme vanust ei arvestata teise auastme põhiliiki kuuluva sõjaväelise auastme andmisel.
 

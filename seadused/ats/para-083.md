@@ -10,7 +10,7 @@ Avaliku võimu teostamise õigus peatub:
 
 - 4) aja- või asendusteenistuses viibimise ajaks;
 
-- 5) õppekogunemise ajaks, samuti ajaks, kui reservväelane mobilisatsiooni tõttu ei saa täita oma teenistusülesandeid;
+- 5) reservteenistuse ajaks, samuti ajaks, kui reservväelane mobilisatsiooni tõttu ei saa täita oma teenistusülesandeid;
 
 - 6) ajaks, kui ametnik on teenistusest kõrvaldatud distsiplinaarmenetluse ajaks käesoleva seaduse § 78 lõike 1 alusel, samuti ajaks, kui ta on teenistusest kõrvaldatud mõnel muul seaduses sätestatud alusel;
 

@@ -12,7 +12,7 @@
 
 (2) Kaitseväe juhataja või tema volitatud ülem võib vabastada reservväelase õppekogunemiselt reservväelase ootamatult tekkinud raske perekondliku või majandusliku olukorra tõttu.
 
-(2¹) Kõrgendatud kaitsevalmiduse ja mobilisatsiooni ajal võib Kaitseväe juhataja või tema volitatud ülem vabastada reservväelase õppekogunemiselt Kaitseväe ülesannetest tuleneval põhjusel.
+(2¹) Kaitseväe juhataja või tema volitatud ülem võib vabastada reservväelase õppekogunemiselt Kaitseväe ülesannetest tuleneval põhjusel.
 
 (3) Ootamatult tekkinud raske perekondliku või majandusliku olukorra tõttu õppekogunemiselt vabastamist sooviv reservväelane peab esitama taotluse ja vastavat asjaolu tõendava dokumendi.
 

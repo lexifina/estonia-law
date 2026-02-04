@@ -2,7 +2,7 @@
 
 (1) Kutsealusel on õigus saada ajapikendust kutseõppeasutusse, rakenduskõrgkooli või ülikooli astumiseks vahetult pärast keskhariduse omandamist sama aasta 15. septembrini.
 
-(2) Pärast vastuvõtmist kutseõppeasutusse, rakenduskõrgkooli või ülikooli, mille lõpetamisel antakse välja riiklikult tunnustatud diplom, teatab kõrgharidust omandama asunud kutsealune Kaitseressursside Ametile kirjalikult 15. septembriks kalendriaasta, millal ta kolme aasta jooksul õppeasutusse vastuvõtmisest arvates soovib asuda kaitseväeteenistuskohustust täitma, kusjuures valitud kalendriaasta ei või olla hilisem kui eriala nominaalajaga lõpetamise aasta.
+(2) Pärast vastuvõtmist kutseõppeasutusse, rakenduskõrgkooli või ülikooli on kutsealusel õigus ajapikendusele kuni õppe nominaalkestuse lõpuni, kui ta esitab ajapikenduse taotluse Kaitseressursside Ametile 30 päeva jooksul õppeasutusse vastuvõtmisest arvates.
 
 (3) Kutsealusel on õigus ajapikendusele üldkeskhariduse omandamiseks statsionaarses õppes kuni selle aasta 1. juulini, mille jooksul ta saab 21-aastaseks.
 
