@@ -28,6 +28,8 @@
 
 - 12) roo varumine külmumata pinnasel.
 
+(2¹) Kaitstava loodusobjekti valitseja võib uluki kaudu leviva haiguse tõkestamiseks piiranguvööndis lubada jahipidamist ja selleks käesoleva paragrahvi lõike 2 punktis 10 nimetatud sõiduvahendiga sõitmist.
+
 (3) Kaitse-eeskirjaga võib piiranguvööndis seada tingimusi maastikuilme ning koosluse loodusliku tasakaalu, liikide ja vanuse mitmekesisuse säilitamiseks ning keelata puidu kokku- ja väljavedu külmumata pinnaselt. Kui kaitse-eeskirjaga on keelatud puidu kokku- ja väljavedu külmumata pinnaselt, võib kaitseala valitseja seda lubada juhul, kui pinnas võimaldab.
 
 (4) Kaitse-eeskirjaga võib piiranguvööndis seada raielangi suurusele ja kujule ning metsa vanusekoosseisule metsaseaduses sätestatust erinevaid piiranguid ning raie tegemise ajapiiranguid, mis on vajalikud koosluse või sellesse kuuluva kaitsealuse liigi säilimiseks ja elutingimuste parandamiseks.

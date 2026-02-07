@@ -20,6 +20,8 @@
 
 (3¹) Käesoleva paragrahvi lõike 2 punktis 5 kehtestatud keeld ei laiene järelevalve- ja päästetöödele, loodusobjekti kaitse korraldamise ja valitsemisega seotud tegevusele ning kaitstava loodusobjekti valitseja nõusolekul tehtavale teadustegevusele.
 
+(3²) Kaitstava loodusobjekti valitseja võib uluki kaudu leviva haiguse tõkestamiseks sihtkaitsevööndis lubada jahipidamist ja selleks käesoleva paragrahvi lõike 2 punktis 4 nimetatud juhul viibimist ning punktis 5 nimetatud sõiduvahendiga sõitmist.
+
 (4) Kaitstava loodusobjekti säilitamiseks vajalike tegevustena või tegevustena, mis seda objekti ei kahjusta, võib sihtkaitsevööndis kaitse-eeskirjaga lubada:
 
 - 1) olemasolevate maaparandussüsteemide hoiutöid ja veerežiimi taastamist;
