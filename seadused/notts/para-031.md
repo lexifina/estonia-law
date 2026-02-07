@@ -120,4 +120,6 @@ Kindla tasumääraga on järgmised notariaaltoimingud:
 
 - 42) andmete kandmine majandustegevuse registrisse – 25 eurot;
 
-- 43) nõukogu määruse (EL) 2019/1111, mis käsitleb kohtualluvust, abieluasjade ja vanemliku vastutusega seotud kohtuasjades tehtud lahendite tunnustamist ja täitmist ning rahvusvahelisi lapserööve (uuesti sõnastatud) (ELT L 178, 02.07.2019, lk 1–115), alusel tõendi väljastamine – 10 eurot.
+- 43) nõukogu määruse (EL) 2019/1111, mis käsitleb kohtualluvust, abieluasjade ja vanemliku vastutusega seotud kohtuasjades tehtud lahendite tunnustamist ja täitmist ning rahvusvahelisi lapserööve (uuesti sõnastatud) (ELT L 178, 02.07.2019, lk 1–115), alusel tõendi väljastamine – 10 eurot;
+
+- 44) asjaõigusseaduse § 126 alusel kinnisasjast loobumise tehingu tõestamine – 200 eurot.
