@@ -2,7 +2,7 @@
 
 (1) Tööaeg kokku ei tohi ületada keskmiselt 48 tundi seitsmepäevase ajavahemiku kohta kuni neljakuulise arvestusperioodi jooksul, kui seaduses ei ole sätestatud teistsugust arvestusperioodi.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud arvestusperioodi võib tervishoiu-, hoolekande-, põllumajandus- ja turismitöötajatel kollektiivlepinguga pikendada kuni 12 kuuni.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud arvestusperioodi võib tervishoiu-, hoolekande-, põllumajandus-, teehoiu- ja turismitöötajatel kollektiivlepinguga pikendada kuni 12 kuuni.
 
 (3) Tööandja ja töötaja võivad leppida kokku käesoleva paragrahvi lõikes 1 sätestatust pikemas tööajas, kui tööaeg kokku ei ületa keskmiselt 52 tundi seitsmepäevase ajavahemiku kohta neljakuulise arvestusperioodi jooksul ja kokkulepe ei ole töötajale ebamõistlikult kahjustav. Töötaja võib kokkuleppe igal ajal üles öelda, teatades sellest kaks nädalat ette.
 
