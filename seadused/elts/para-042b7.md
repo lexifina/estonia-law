@@ -13,3 +13,5 @@
 (6) Süsteemihaldur esitab käesoleva paragrahvi lõikes 5 nimetatud andmete alusel iga kuu seitsmendaks kuupäevaks võrguettevõtjale ja liinivaldajale lõikes 3 nimetatud teenuse hankimise kulu arve, millega ette nähtud summa tasutakse süsteemihaldurile iga kuu 21. kuupäevaks, sõltumata sellest, kas tarbijad on neile esitatud arvete alusel teenuse hankimise tasu tasunud.
 
 (7) Kui käesoleva paragrahvi lõikes 5 nimetatud andmeid ettenähtud tähtpäevaks ei esitata, koostab süsteemihaldur arve lõikes 2 nimetatud jaotusvõrguettevõtja või liinivaldaja hinnangu alusel. Täpsete andmete selgumise järel teeb süsteemihaldur tasaarvelduse järgmise kuu arvel.
+
+(8) Salvestusperioodi vältel elektrivõrgust energiasalvestusüksusesse salvestatud elektrienergia eest samal perioodil elektrivõrku tagastatud elektrienergia koguse ulatuses käesoleva paragrahvi lõikes 4 nimetatud tasu ei võeta, kui on täidetud vähemalt üks käesoleva seaduse § 59² lõike 10 punktides 1–4 nimetatud tingimustest.

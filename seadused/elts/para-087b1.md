@@ -28,11 +28,19 @@
 
 (6³) Käesoleva paragrahvi lõikes 6 sätestatud tasu ei kohaldata tegevusloaga võrguettevõtjate vahel toimuvale tootmissuunalisele liitumisele, kui nad ei ole liitunud tootjana.
 
-(7) Tootmissuunalise võrgulepingu sõlminud turuosaline, kes ei ole viimase kahe aasta jooksul arvates käesoleva paragrahvi lõikes 4 nimetatud perioodi möödumisest vähemalt 95 protsendi ulatuses oma võrgulepingujärgset tootmissuunalist võimsust kasutanud, tasub võrguettevõtjale mittekasutatava tootmissuunalise võrguühenduse võimsuse ulatuses tasu lõikes 6 nimetatud suuruses. Nimetatud tasu ei rakendu mittekasutatava tootmissuunalise võrguühenduse võimsuse ulatuses, mis on seotud käesoleva seaduse § 42² lõikes 1 nimetatud reservvõimsuse mehhanismis osalemisega või mis on vajalik süsteemihalduriga sõlmitud pikaajalise sagedusreservide lepingu täitmiseks või süsteemihalduriga sõlmitud tehnilise koostöö ja varustuskindluse tagamise lepingu täitmiseks.
+(6⁴) Käesoleva paragrahvi lõikes 6 nimetatud tasu ei kohaldata kuni 15 kW netovõimsusega tootmisseadme puhul.
+
+(6⁵) Jaotusvõrguettevõtjal on õigus käesoleva paragrahvi lõikes 6 nimetatud tasu rakendada kalendriaastapõhises arvestuses.
+
+(7) Tootmissuunalise võrgulepingu sõlminud turuosaline, kes ei ole viimase kahe aasta jooksul käesoleva paragrahvi lõikes 4 nimetatud perioodi möödumisest arvates vähemalt 95 protsendi ulatuses oma võrgulepingujärgset tootmissuunalist võimsust kasutanud, tasub võrguettevõtjale mittekasutatava tootmissuunalise võrguühenduse võimsuse ulatuses tasu, mis arvutatakse lepingujärgsest võimsusest 95 protsendile vastava tootmisvõimsuse ja saavutatud võimsuse vahe alusel vastavalt lõikes 6 nimetatud tasu suurusele. Nimetatud tasu ei rakendu mittekasutatava tootmissuunalise võrguühenduse võimsuse ning vajaduse korral sellele lisatud 5-protsendilise varuteguri ulatuses, mis on seotud käesoleva seaduse § 42² lõikes 1 nimetatud reservvõimsuse mehhanismis osalemisega või § 42⁵ lõikes 2 nimetatud saartalitlusvõime tagamise teenuses osalemisega või mis on vajalik süsteemihalduriga sõlmitud pikaajalise sagedusreservide lepingu täitmiseks või süsteemihalduriga sõlmitud tehnilise koostöö ja varustuskindluse tagamise lepingu täitmiseks.
 
 (7¹) Pärast käesoleva paragrahvi lõikes 7 nimetatud esmase kaheaastase perioodi möödumist rakendatakse tasu samas lõikes viidatud suuruses iga järgmise aasta eest, millal turuosaline ei kasutanud vähemalt 95 protsendi ulatuses oma võrgulepingujärgset tootmissuunalist võimsust. Nimetatud tasu ei kohaldata tegevusloaga võrguettevõtjate vahel sõlmitud võrgulepingule, kui nad ei ole liitunud tootjana.
 
 (7²) Käesoleva paragrahvi lõikes 7 nimetatud tasu rakendatakse nii põhi- kui ka jaotusvõrgus oleva turuosalise suhtes, kes on tasu rakendamise hetkel võrgulepingu pool. Kui tasu rakendamise hetkel jaotusvõrgus oleval turuosalisel kehtiv võrguleping puudub, rakendatakse tasu käesoleva paragrahvi lõikes 6 nimetatud turuosalise suhtes.
+
+(7³) Käesoleva paragrahvi lõikes 7 nimetatud tasu ei kohaldata kuni 15 kW netovõimsusega tootmisseadme puhul.
+
+(7⁴) Jaotusvõrguettevõtjal on õigus käesoleva paragrahvi lõikes 7 nimetatud tasu rakendada kalendriaastapõhises arvestuses.
 
 (8) Tootmissuunalise võimsuse kasutamiseks loetakse liitumis- või võrgulepingu järgse tootmissuunalise võrguühenduse võimsuse liitumispunktist võrguettevõtja võrgu suunas edastamist, mis on fikseeritud võrguettevõtja mõõteseadmega, mille alusel tuvastatakse kasutatud tootmissuunalise võimsuse suurus.
 

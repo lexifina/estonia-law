@@ -28,6 +28,10 @@
 
 (14) [Kehtetu]
 
+(14¹) Käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud § 87¹ lõike 1 alusel jaotusvõrguettevõtjale makstud tagatisraha tagastatakse turuosalisele või teatatakse tagatiseks oleva garantii andjale garantiist tulenevatest õigustest loobumisest vaid juhul, kui turuosaline on alustanud liitumistaotluse kohase tootmisseadmega elektrienergia tootmist § 87¹ lõikes 4 nimetatud perioodi jooksul. Muul juhul tagatis tagastamisele ei kuulu.
+
+(14²) Põhivõrguettevõtja algatab käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud § 87¹ lõike 1 alusel põhivõrguettevõtjale makstud tagatisraha tagastamise turuosalisele või tagatiseks oleva garantii andjale garantiist tulenevatest õigustest loobumise menetluse hiljemalt 2026. aasta 31. märtsiks.
+
 (15) Käesoleva seaduse § 87¹ lõikes 6 nimetatud tasu rakendatakse käesoleva lõike jõustumise seisuga sõlmitud ja täitmisel oleva tootmissuunalise liitumislepingu suhtes alates § 87¹ lõikes 4 nimetatud perioodi möödumisest iga järgmise aasta eest.
 
 (16) Käesoleva seaduse § 87¹ lõikes 6 nimetatud tasu rakendatakse liitumislepingute suhtes, mille liitumislepingujärgne võrguühendus ja kõik tootmissuunalise liitumise kasutamiseks vajalikud liitumislepingukohased tööd on valminud hiljemalt 2023. aasta 17. märtsi seisuga. Käesoleva seaduse § 87¹ lõikes 4 nimetatud tähtaega arvestatakse alates 2023. aasta 17. märtsist ning tasu rakendatakse samas lõikes nimetatud perioodi möödumisest arvates iga järgmise aasta eest.
@@ -36,7 +40,7 @@
 
 (17) Käesoleva seaduse § 87¹ lõigetes 7 ja 7¹ nimetatud tähtaegasid arvestatakse käesoleva lõike jõustumise seisuga ka nende tootmissuunaliste võrgulepingute puhul, mis on sõlmitud enne käesoleva lõike jõustumist. Käesoleva seaduse § 87¹ lõike 7 rakendamisel arvestatakse enne 2023. aasta 17. märtsi valminud võrguühenduste suhtes sama paragrahvi lõikes 4 nimetatud perioodi alates 2023. aasta 17. märtsist.
 
-(17¹) Käesoleva seaduse § 87¹ lõike 6 esimest, kolmandat ja viiendat lauset ning sama paragrahvi lõike 7 esimest lauset rakendatakse tagasiulatuvalt alates 2023. aasta 17. märtsist.
+(17¹) Käesoleva seaduse § 87¹ lõike 6 esimest, kolmandat ja viiendat lauset, lõikeid 6⁴ ja 6⁵, lõike 7 esimest lauset ning lõikeid 7³ ja 7⁴ rakendatakse tagasiulatuvalt alates 2023. aasta 17. märtsist.
 
 (17²) Käesoleva seaduse § 87¹ lõike 7¹ teist lauset rakendatakse tagasiulatuvalt alates 2023. aasta 17. märtsist.
 
