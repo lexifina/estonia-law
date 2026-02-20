@@ -14,7 +14,7 @@
 
 - 5) valimisega Vabariigi Presidendiks, nimetamisega riigisekretäriks, riigikontrolöriks, õiguskantsleriks, kohtunikuks või prokuröriks;
 
-- 6) nimetamisega sama valla või linna kohaliku omavalitsuse ametnikuks;
+- 6) [Kehtetu]
 
 - 7) [Kehtetu]
 
@@ -24,7 +24,7 @@
 
 - 10) surmaga.
 
-(1¹) Käesoleva paragrahvi lõike 1 punktis 6 sätestatud piirangut ei kohaldata volikogu liikme suhtes, kelle volitused on peatatud käesoleva seaduse § 19 lõike 2 punkti 1 alusel.
+(1¹) [Kehtetu]
 
 (2) Käesoleva paragrahvi 1. lõike punktis 2 sätestatud juhul esitab volikogu liige avalduse ja käesoleva paragrahvi 1. lõike punktides 3–8 sätestatud juhul informatsiooni valla- või linnasekretärile.
 

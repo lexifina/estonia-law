@@ -1,0 +1,7 @@
+# § 31¹. Isikuandmete töötlemine küsitluste, kaasamise, analüüside ja uuringute vajadusteks
+
+(1) Valla või linna ametiasutusel ja ametiasutuse hallataval asutusel on õigus teenuste arendamise ja innovatsiooni edendamise eesmärgil teha rahulolu- ja tagasisideküsitlusi ning kaasata valla- ja linnaelanikke andmepõhise kohaliku poliitika kujundamisse, sealhulgas arengudokumentide ja õigusaktide koostamisse ning nende mõju hindamisse. Küsitluste korraldamiseks ja elanike kaasamise tarvis valimi moodustamiseks ning valimisse kuuluvate isikutega kontakteerumiseks on valla või linna ametiasutusel ja ametiasutuse hallataval asutusel õigus teha päringuid rahvastikuregistrisse isikute ees- ja perekonnanime, isikukoodi, elukoha- ja kontaktandmete ning emakeele andmete saamiseks.
+
+(2) Küsitlusele vastamine või kaasamisprojektis osalemine on isikule vabatahtlik. Küsitluse või kaasamise käigus saadud isikuandmeid töödeldakse isiku nõusoleku alusel.
+
+(3) Valla või linna ametiasutusel ja ametiasutuse hallataval asutusel on õigus teha poliitika kujundamiseks analüüse ja uuringuid. Kui analüüsi või uuringu tegemiseks on vaja saada teise vastutava või volitatud töötleja andmekogudest isikuandmeid, sealhulgas pseudonüümitud andmeid, siis hindab Andmekaitse Inspektsioon enne andmekogu vastutavale töötlejale taotluse esitamist avaliku huvi olemasolu, andmete töötlemise eesmärki, andmekoosseisu minimaalsust ja andmete säilitamise vajadust. Andmekogust isikuandmete väljastamise otsustab andmekogu vastutav töötleja, võttes arvesse Andmekaitse Inspektsiooni hinnangut.
