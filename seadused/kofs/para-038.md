@@ -18,4 +18,4 @@
 
 (4) Kohaliku omavalitsuse üksus võib võtta rahavoogude juhtimise eesmärgil laenu tingimusel, et laen makstakse eelarveaasta lõpuks tagasi.
 
-(5) Volikogu võib otsustada käesoleva seaduse § 34 lõike 2 punktides 1–3, 7 ja 8 nimetatud võlakohustuste võtmise, § 34 lõikes 7 nimetatud rendikohustuste võtmise ja § 38 lõikes 4 nimetatud rahavoogude juhtimise eesmärgil laenu võtmise iga üksikjuhtumi puhul eraldi või kehtestada valla- või linnavalitsusele eelarveaastaks piirmäära, milleni võib võetavate võlakohustuste kogusumma ulatuda.
+(5) Volikogu võib otsustada käesoleva seaduse § 34 lõike 2 punktides 1–3, 7 ja 8 nimetatud võlakohustuste võtmise, § 34 lõikes 7 nimetatud rendikohustuste võtmise ja § 38 lõikes 4 nimetatud rahavoogude juhtimise eesmärgil laenu võtmise iga üksikjuhtumi puhul eraldi või kehtestada valla- või linnavalitsusele eelarveaastaks piirmäärad, milleni võib võetavate võlakohustuste kogusumma ulatuda.
