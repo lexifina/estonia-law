@@ -20,7 +20,7 @@
 
 - 9) siseauditiüksuse põhimäärus või selle projekt;
 
-- 10) andmed taotleja juhatuse ja nõukogu liikmete, siseauditiüksuse juhi või revisjonikomisjoni esimehe (edaspidi käesolevas peatükis juhid) kohta, mis sisaldavad neist igaühe ees- ja perekonnanime, isikukoodi või selle puudumise korral sünniaega, elukohta, hariduse kirjeldust, töö- ja ametikohtade täielikku loetelu ning juhatuse liikmete puhul nende vastutusvaldkonna kirjeldust, samuti juhtide usaldusväärsust ja käesoleva seaduse nõuetele vastavust kinnitavad dokumendid, mida taotleja peab oluliseks esitada;
+- 10) andmed taotleja juhatuse ja nõukogu liikmete ning siseauditi üksuse juhi (edaspidi käesolevas peatükis juhid) kohta, mis sisaldavad neist igaühe ees- ja perekonnanime, isikukoodi või selle puudumise korral sünniaega, elukohta, hariduse kirjeldust, töö- ja ametikohtade täielikku loetelu ning juhatuse liikmete puhul nende vastutusvaldkonna kirjeldust, samuti juhtide usaldusväärsust ja käesoleva seaduse nõuetele vastavust kinnitavad dokumendid, mida taotleja peab oluliseks esitada;
 
 - 11) andmed taotleja audiitori kohta, mis sisaldavad tema nime, elu- või asukohta, isikukoodi või selle puudumise korral sünniaega või registrikoodi;
 
@@ -46,4 +46,6 @@
 
 (3) Käesoleva paragrahvi lõike 1 punktides 10 ja 11 nimetatud füüsiliste isikute kohta esitatud andmete ja dokumentide õigsust kinnitavad need isikud oma allkirjaga.
 
-(4) Ühistupanga puhul tuleb tegevusloa saamiseks lisaks käesoleva paragrahvi lõikes 1 nimetatud dokumentidele ja andmetele esitada ka revisjonikomisjoni liikmete kohta lõike 1 punktis 10 nimetatud andmed ja dokumendid.
+(4) [Kehtetu]
+
+(5) Kui ühistupanga tegevusloa taotleja on laenuportfelli omav äriühing, kes soovib osutada käesoleva seaduse § 6 lõike 1 punktides 1–3 nimetatud teenuseid, tuleb tegevusloa saamiseks peale käesoleva paragrahvi lõikes 1 nimetatud dokumentide ja andmete esitada ka audiitorettevõtja koostatud varade kvaliteedi hindamise aruanne. Nimetatud aruanne peab sisaldama audiitorettevõtja arvamust krediidiasutuse tegevusloa taotleja laenuportfellile kehtestatud nõuete täitmise kohta.

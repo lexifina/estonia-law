@@ -46,4 +46,6 @@
 
 - 6) teda on karistatud majandusalase, ametialase, varavastase või avaliku usalduse vastase süüteo eest või terrorikuriteo või selle toimepanemisele suunatud tegevuse rahastamise või toetamise eest ja vastavad karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud või tema suhtes on kohaldatud rahvusvahelist sanktsiooni.
 
+(2¹) Hoiu-laenuühistu juhtide sobivuse hindamisel peab Rahapesu Andmebüroo arvestama hoiu-laenuühistu seaduse §-s 36 sätestatuga.
+
 (3) Virtuaalvääringu alase tegevusloa taotleja, taotleja juhtorgani liige ja taotlejas olulist osalust omav isik ei või kahe aasta jooksul Rahapesu Andmebüroo tegevusloa andmisest keeldumise või käesoleva seaduse § 75 lõike 1 punkti 2, 4, 7, 8 või 9 või lõike 2 punkti 1, 2, 3, 4, 5, 6 või 7 või majandustegevuse seadustiku üldosa seaduse § 37 lõike 1 punkti 1 või 3 või lõike 2 punkti 2 või 3 alusel tegevusloa kehtetuks tunnistamise otsuse jõustumisest arvates uut tegevusloa taotlust esitada.

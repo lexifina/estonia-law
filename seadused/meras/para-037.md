@@ -15,3 +15,5 @@
 - 4) sellest tulenev hääleõigus loetakse isikule kuuluvaks.
 
 (4) Käesolevas peatükis aktsiakapitali ja aktsiate suhtes sätestatut kohaldatakse ka osakapitali ja osade suhtes.
+
+(5) Käesoleva seaduse §-des 37–45 sätestatut kohaldatakse ka tulundusühistu suhtes.

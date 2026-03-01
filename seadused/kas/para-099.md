@@ -26,7 +26,7 @@
 
 - 2) nõuda krediidiasutuselt kõiki andmeid, mis on vajalikud usaldatavusnormatiivide ning likviidsete varade ja jooksvate kohustuste vahekorra kontrollimiseks, sealhulgas konsolideeritud alusel;
 
-- 3) saada informatsiooni ning teha koostööd krediidiasutuse siseauditi üksuse või revisjonikomisjoniga.
+- 3) saada informatsiooni ja teha koostööd krediidiasutuse siseauditi üksusega.
 
 (3) Vajaduse korral võib Finantsinspektsioon kohustada isikut ilmuma selgituste andmiseks Finantsinspektsiooni määratud ajal Finantsinspektsiooni ametiruumidesse.
 

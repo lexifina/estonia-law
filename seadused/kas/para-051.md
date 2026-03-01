@@ -16,9 +16,9 @@
 
 - 3) krediidiasutuse lõpetamise või pankrotiavalduse esitamise.
 
-(2¹) Kui juhatus ei kutsu erakorralist üldkoosolekut kokku kümne päeva jooksul aktsionäride, nõukogu või audiitori nõude või Finantsinspektsiooni ettekirjutuse saamisest arvates või juhatus ei kutsu seda kokku muudel seaduses sätestatud juhtudel, on nii aktsionäridel, nõukogul, audiitoril kui ka Finantsinspektsioonil õigus üldkoosolek ise kokku kutsuda.
+(2¹) Kui juhatus ei kutsu erakorralist üldkoosolekut kokku kümne päeva jooksul aktsionäride, liikmete, nõukogu või audiitori nõude või Finantsinspektsiooni ettekirjutuse saamisest arvates või juhatus ei kutsu seda kokku muudel seaduses sätestatud juhtudel, on nii aktsionäridel, liikmetel, nõukogul, audiitoril kui ka Finantsinspektsioonil õigus üldkoosolek ise kokku kutsuda.
 
-(3) Pangale ei rakendata äriseadustiku § 292 lõike 1 punktis 1 ja lõikes 3 ning §-s 301 sätestatut ja ühistupangale ei kohaldata hoiu-laenuühistu seaduse §-s 40 sätestatut.
+(3) Pangale ei rakendata äriseadustiku § 292 lõike 1 punktis 1 ja lõikes 3 ning §-s 301 sätestatut.
 
 (4) Juhatus või aktsionärid, kelle aktsiatega on esindatud vähemalt 1/10 aktsiakapitalist, või 1/10 liikmetest või Finantsinspektsioon võivad nõuda teatud küsimuse päevakorda võtmist. Nõude peab esitama enne aktsionäridele või liikmetele üldkoosoleku kutse saatmist või selle avaldamist.
 
