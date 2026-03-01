@@ -1,0 +1,22 @@
+{
+  "record_type": "national implementing measure (EU directive transposition), as notified",
+  "jurisdiction": "EE",
+  "title": "Tulundusühistuseadus",
+  "type_of_act": "Seadus",
+  "official_journal": "Elektrooniline Riigi Teataja",
+  "official_journal_reference": "RT I, 13.02.2026, 18",
+  "official_journal_page": null,
+  "official_journal_date": "2026-02-13",
+  "entry_into_force": "2026-03-01",
+  "notification_date": "2026-12-10",
+  "commission_reference": "MNE(2026)09585",
+  "nim_celex": "72025L0001EST_202609585",
+  "nim_id": "202609585",
+  "transposes_celex": [
+    "32025L0001"
+  ],
+  "cellar": "http://publications.europa.eu/resource/cellar/6c8ce173-7b24-4288-ac00-c5dde5c9ab31",
+  "source": "https://publications.europa.eu/webapi/rdf/sparql",
+  "retrieved": "2026-12-12",
+  "text_status": "metadata only (the EU record of the measure); the official text is in Riigi Teataja"
+}
