@@ -1,6 +1,6 @@
 # § 3. Krediidiasutuse ettevõtlusvorm ja toimimine elutähtsa teenuse osutajana
 
-(1) Krediidiasutus võib tegutseda aktsiaseltsi või tulundusühistuna ja temale kohaldatakse aktsiaseltsi või hoiu-laenuühistu kohta sätestatut, kui käesolevast seadusest ei tulene teisiti.
+(1) Krediidiasutus võib tegutseda aktsiaseltsi või tulundusühistuna ja temale kohaldatakse vastavalt kas aktsiaseltsi või tulundusühistu kohta sätestatut, kui käesolevast seadusest ei tulene teisiti.
 
 (2) Krediidiasutus ja välisriigi krediidiasutuse filiaal on hädaolukorra seaduse § 36 lõike 3 punktides 1 ja 2 nimetatud elutähtsa teenuse osutaja, kui on täidetud vähemalt üks järgmistest tingimustest:
 

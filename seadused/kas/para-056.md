@@ -4,4 +4,4 @@
 
 (2) Juhatuse liikmel peab olema kõrgharidus ja vähemalt kolmeaastane erialane töökogemus.
 
-(3) Lisaks käesoleva seaduse § 48 lõikes 3 sätestatud isikutele ei või krediidiasutuse juhatuse liikmeks olla nõukogu liige, sisekontrolli töötaja, revisjonikomisjoni liige, revident, audiitor või pankrotivõlgnik. Põhikirjas võib ette näha veel muid isikuid, kes ei või olla juhatuse liikmeks.
+(3) Lisaks käesoleva seaduse § 48 lõikes 3 sätestatud isikutele ei või krediidiasutuse juhatuse liikmeks olla nõukogu liige, sisekontrolli töötaja, audiitor või pankrotivõlgnik. Põhikirjas võib ette näha veel muid isikuid, kes ei või olla juhatuse liikmeks.

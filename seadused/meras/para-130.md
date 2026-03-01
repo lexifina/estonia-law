@@ -23,3 +23,5 @@
 - 2) võlaõigusseaduse § 709 lõikes 15² nimetatud makseteenuse üleviimisel üle viidud maksekontode arv ning üleviimiseks esitatud ja tagasi lükatud taotluste osakaal;
 
 - 3) võlaõigusseaduse § 709 lõike 15¹ tähenduses maksekontoga seotud põhimakseteenuseid pakkuvate krediidiasutuste arv, avatud maksekontode arv ning maksekonto avamiseks esitatud ja tagasi lükatud taotluste osakaal.
+
+(10) Enne 2026. aasta 31. jaanuari asutatud ja tegutsenud hoiu-laenuühistule, kes omab makseasutuse tegevusluba ning jätkab alates 2029. aasta 1. jaanuarist oma tegevust tulundusühistuna, ei kohaldata käesoleva seaduse § 5 lõike 1 teises lauses sätestatut.

@@ -30,7 +30,7 @@
 
 - 1) [Kehtetu]
 
-- 2) teise äriühingu prokurist, audiitor, revisjonikomisjoni liige ega revident.
+- 2) teise äriühingu prokurist ega audiitor.
 
 (3) Krediidiasutuse juhatuse liikmel on keelatud sõlmida teiste isikutega lepinguid, mille kohaselt on tema ülesandeks investeerimine, laenu- ja investeerimisprojektide koostamine või vahendamine või muu sarnane tegevus. Käesolevas lõikes sätestatut ei kohaldata pedagoogilise ega teadustegevuse suhtes.
 

@@ -16,7 +16,7 @@
 
 - 7) krediidiasutuse organisatsioonilise struktuuri kirjelduse;
 
-- 8) dokumendid krediidiasutuse juhtide, siseauditi üksuse juhi ja revisjonikomisjoni esimehe kohta, mis kinnitavad nende isikute usaldusväärsust ja vastavust käesoleva seaduse nõuetele;
+- 8) dokumendid krediidiasutuse juhtide ja siseauditi üksuse juhi kohta, mis kinnitavad nende isikute usaldusväärsust ja vastavust käesoleva seaduse nõuetele;
 
 - 8¹) ühendatava finantseerimisasutuse või abiettevõtja viimase majandusaasta aruande;
 

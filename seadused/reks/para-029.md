@@ -40,6 +40,8 @@
 
 (3⁶) Reklaamis, millega teavitatakse valmisolekust anda elamukinnisvaraga seotud tarbijakrediiti või vahendada elamukinnisvaraga seotud tarbijakrediidilepinguid, tuleb krediidi kulukuse määr tuua esile vähemalt sama selgelt eristuvalt kui mis tahes intressimäär.
 
+(3⁷) Hoiu-laenuühistu reklaam ei tohi sisaldada pakutava hoiuseintressi määra.
+
 (4) [Kehtetu]
 
 (5) [Kehtetu]
