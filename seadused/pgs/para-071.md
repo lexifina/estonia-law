@@ -33,3 +33,11 @@
 (6) Direktori vaba ametikoha täitmiseks korraldatava konkursi läbiviimise korra kehtestab kooli pidaja, esitades selle enne arvamuse andmiseks hoolekogule.
 
 (7) Munitsipaalkooli direktoriga sõlmib töölepingu vallavanem või linnapea või tema volitatud ametiisik. Riigikooli direktoriga sõlmib töölepingu valdkonna eest vastutav minister või tema volitatud ametiisik.
+
+(8) Direktori professionaalse arengu toetamiseks korraldatakse temaga vähemalt üks kord aastas arenguvestlus, mille põhjal lepitakse kokku direktori ja kooli arengueesmärgid. Arenguvestluse korraldamise korra kehtestab kooli pidaja.
+
+(9) Igal viiendal tööaastal toimub direktori atesteerimine. Direktorit atesteerib atesteerimiskomisjon. Direktor loetakse atesteerituks, kui tema töötulemused ja juhtimisviisid vastavad ametikoha nõuetele.
+
+(10) Atesteerimiskomisjoni moodustamise ning direktori atesteerimise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(11) Kui direktor viibib atesteerimiseks ettenähtud viiendal tööaastal vanemapuhkusel, atesteeritakse teda ühe aasta jooksul pärast vanemapuhkuselt naasmist.
