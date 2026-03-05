@@ -4,9 +4,9 @@
 
 (2) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artikli 8 lõikes 1 nimetatud isikud võivad samas artiklis nimetatud tingimustel otsustada väärtpaberite avalikul pakkumisel koostada samas artiklis nimetatud põhiprospekti.
 
-(3) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artikli 14 lõikes 1 nimetatud isikud võivad samas artiklis nimetatud tingimustel otsustada väärtpaberite teiseste emissioonide avalikul pakkumisel koostada samas artiklis nimetatud lihtsustatud prospekti.
+(3) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artikli 14a lõikes 1 nimetatud isikud võivad samas artiklis nimetatud tingimustel otsustada väärtpaberite avalikul pakkumisel koostada samas artiklis nimetatud jätkuprospekti.
 
-(4) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artikli 15 lõikes 1 nimetatud isikud võivad samas artiklis nimetatud tingimustel otsustada väärtpaberite avalikul pakkumisel koostada samas artiklis nimetatud kasvuprospekti.
+(4) Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artikli 15a lõikes 1 nimetatud isikud võivad samas artiklis nimetatud tingimustel otsustada väärtpaberite avalikul pakkumisel koostada samas artiklis nimetatud kasvuemissiooniprospekti.
 
 (5) Inspektsioon teavitab prospekti või selle lisade kinnitamisest esimesel võimalusel, kuid mitte hiljem kui taotluse esitaja teavitamisele järgneva tööpäeva lõpuks Euroopa Väärtpaberiturujärelevalve Asutust, esitades talle ühtlasi:
 
