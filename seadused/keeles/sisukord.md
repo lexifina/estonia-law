@@ -4,6 +4,8 @@
 
 2. peatükk Keelepoliitika ja keelevaldkonna juhtimine
 
+2¹. peatükk Tõlkeandmekogu
+
 3. peatükk Suuline ja kirjalik asjaajamine
 
 4. peatükk Eestikeelne teave ja teenindamine
