@@ -12,6 +12,12 @@
 
 - 4) valla- või linnavalitsus oma haldusterritooriumil välireklaami üle.
 
+(2¹) Tarbijakaitse ja Tehnilise Järelevalve Amet teostab riiklikku järelevalvet Euroopa Parlamendi ja nõukogu määruse (EL) 2024/900 poliitreklaami läbipaistvuse ja suunamise kohta (ELT L, 2024/900, 20.03.2024) artiklites 5–17 ja 21 sätestatud kohustuste täitmise üle.
+
+(2²) Tarbijakaitse ja Tehnilise Järelevalve Amet on riiklik kontaktpunkt Euroopa Parlamendi ja nõukogu määruse (EL) 2024/900 artikli 22 punkti 9 lõike 2 tähenduses.
+
+(2³) Tarbijakaitse ja Tehnilise Järelevalve Amet võib küsida Erakondade Rahastamise Järelevalve Komisjonilt arvamust, kas avaldatud reklaam on poliitreklaam Euroopa Parlamendi ja nõukogu määruse (EL) 2024/900 artikli 3 tähenduses. Erakondade Rahastamise Järelevalve Komisjon esitab arvamuse 30 kalendripäeva jooksul.
+
 (3) Käesoleva seaduse §-s 14 nimetatud nõuete järgimise üle teostavad järelevalvet pankrotiseaduses sätestatud isikud seaduses sätestatud korras.
 
 (4) Käesoleva seaduse §-s 15 nimetatud nõuete järgimise üle teostavad järelevalvet notariaadiseaduses ja kohtutäituri seaduses sätestatud isikud seaduses sätestatud korras.
