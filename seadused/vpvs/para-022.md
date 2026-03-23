@@ -2,7 +2,7 @@
 
 (1) Järgmisel päeval pärast kolmandat hääletusvooru Riigikogus saadab valimiskomisjon igale kohaliku omavalitsuse volikogule teatise tema esindajate arvu kohta valimiskogus.
 
-(2) Lähtudes Eesti hääleõiguslike kodanike riiklikku registrisse kantud kodanike arvust kohaliku omavalitsusüksuse haldusterritooriumil Vabariigi Presidendi valimise aasta 1. jaanuaril, määratakse kohaliku omavalitsuse volikogu esindajate arv järgmiselt:
+(2) Lähtudes rahvastikuregistrisse kantud kohaliku omavalitsuse volikogu valimistel hääleõiguslike Eesti kodanike arvust kohaliku omavalitsusüksuse haldusterritooriumil Vabariigi Presidendi valimise aasta 1. jaanuaril, määratakse kohaliku omavalitsuse volikogu esindajate arv järgmiselt:
 
 - 1) kuni 10 000 hääleõiguslikku Eesti kodanikku – 1 esindaja;
 

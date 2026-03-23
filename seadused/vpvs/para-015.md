@@ -4,7 +4,9 @@
 
 (2) Riigikogu liige võib olla ainult ühe kandidaadi ülesseadjaks.
 
-(3) Kandidaatide registreerimiseks esitamine algab neljandal päeval kell 9.00 ja lõpeb teisel päeval kell 18.00 enne esimese hääletusvooru päeva.
+(3) Vabariigi Presidendi korralisel valimisel algab kandidaatide registreerimiseks esitamine kaheteistkümnendal päeval kell 9.00 ja lõpeb üheksandal päeval kell 18.00 enne esimese hääletusvooru päeva.
+
+(3¹) Vabariigi Presidendi erakorralisel valimisel algab kandidaatide registreerimiseks esitamine neljandal päeval kell 9.00 ja lõpeb teisel päeval kell 18.00 enne esimese hääletusvooru päeva.
 
 (4) Kandidaadi registreerimiseks esitavad ülesseadjad valimiskomisjonile esildise, mis sisaldab:
 
