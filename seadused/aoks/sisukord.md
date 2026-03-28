@@ -72,7 +72,7 @@
 
 - 5. jagu Osoonikihti kahandavate ainete kasutamise reguleerimine
 
-- 6. jagu Fluoritud kasvuhoonegaasid ja nende käitlemine ning fluoritud kasvuhoonegaase ja osoonikihti kahandavaid aineid sisaldavate toodete, seadmete, süsteemide, mahutite ja käitlemistoimingute register
+- 6. jagu Fluoritud kasvuhoonegaasid ja nende käitlemine, fluoritud kasvuhoonegaase ja nende alternatiive käitleva isiku pädevusnõuded ning fluoritud kasvuhoonegaase ja osoonikihti kahandavaid aineid sisaldavate toodete, seadmete, süsteemide, mahutite ja käitlemistoimingute register
 
 - 7. jagu Süsinikdioksiidi kogumine, transportimine ja maapõues säilitamine
 
