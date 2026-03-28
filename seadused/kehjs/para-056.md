@@ -30,4 +30,4 @@
 
 (15) Tegevusloa taotlusele, millele kohaldatakse käesoleva seaduse mis tahes alates 2015. aasta 1. juulist kehtivat redaktsiooni, ja käesoleva seaduse § 26¹ alusel algatatud keskkonnamõju hindamisele kohaldatakse käesoleva seaduse §-e 15¹–18 ja 20¹–22 käesoleva sätte jõustumise ajal kehtivas redaktsioonis. Kui nimetatud paragrahvides sätestatud toimingut on alustatud, lõpetatakse toiming selle alustamise ajal kehtinud redaktsiooni sätte kohaselt.
 
-(16) Käesoleva seaduse § 28² kohaldatakse nõukogu määruse (EL) 2022/2577 kehtivusajal algatatud tegevusloa taotluste keskkonnamõju hindamise menetlustele.
+(16) [Kehtetu]
