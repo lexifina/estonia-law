@@ -1,6 +1,6 @@
 # § 247². Fluoritud kasvuhoonegaaside müügiandmete kogumise ja säilitamise nõuete rikkumine
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 517/2014 artikli 6 punktis 3 nimetatud fluoritud kasvuhoonegaaside müügiandmete kogumise ja säilitamise nõuete rikkumise eest –
+(1) Euroopa Parlamendi ja nõukogu määruse (EL) 2024/573 artikli 7 lõigetes 3–5 nimetatud fluoritud kasvuhoonegaaside müügiandmete kogumise ja säilitamise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

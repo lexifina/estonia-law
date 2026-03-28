@@ -1,9 +1,13 @@
-# § 244. Fluoritud kasvuhoonegaase sisaldavate toodete, seadmete ja süsteemide ebaseaduslik turustamine
+# § 244. Fluoritud kasvuhoonegaase sisaldavate ja nendel põhinevate toodete, seadmete ja süsteemide ebaseaduslik turule laskmine
 
-(1) Euroopa Parlamendi ja nõukogu määruses (EL) nr 517/2014 ja Euroopa Komisjoni rakendusmääruses (EL) nr 2016/879, millega kehtestatakse vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) nr 517/2014 üksikasjalik kord seoses fluorosüsivesinikega täidetud jahutusseadmete, kliimaseadmete ja soojuspumpade turulelaskmiseks vajaliku vastavusdeklaratsiooniga ning selle deklaratsiooni tõendamisega sõltumatu audiitori poolt (ELT L 146, 03.06.2016, lk 1–5), kehtestatud fluoritud kasvuhoonegaase sisaldavate toodete, seadmete ja süsteemide turulelaskmise piirangute rikkumise eest –
+(1) Euroopa Parlamendi ja nõukogu määruse (EL) 2024/573 artikli 11 lõikes 1 või IV lisas nimetatud fluoritud kasvuhoonegaase sisaldavate või neil põhinevate toodete, seadmete või süsteemide turule laskmise keelu rikkumise või toodete, seadmete või süsteemide ebaseadusliku turule laskmise eest –
 
-karistatakse rahatrahviga kuni 300 trahviühikut.
+karistatakse rahatrahviga kuni viiekordses asjaomaseid gaase sisaldavate või neil põhinevate toodete, seadmete või süsteemide turuväärtusele vastavas summas.
 
 (2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
 
-karistatakse rahatrahviga kuni 200 000 eurot.
+karistatakse rahatrahviga kuni viiekordses asjaomaseid gaase sisaldavate või neil põhinevate toodete, seadmete või süsteemide turuväärtusele vastavas summas.
+
+(3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud teo eest, kui see on toime pandud isiku poolt, kes kordab rikkumist viie aasta jooksul, –
+
+karistatakse rahatrahviga kuni kaheksakordses asjaomaseid gaase sisaldavate või neil põhinevate toodete, seadmete või süsteemide turuväärtusele vastavas summas.

@@ -1,6 +1,6 @@
-# § 247. Osoonikihti kahandavate ainete või fluoritud kasvuhoonegaasidega seotud andmete FOKA registrisse kandmise nõuete rikkumine
+# § 247. Osoonikihti kahandavate ainete või fluoritud kasvuhoonegaasidega seotud andmete FOKA registris registreerimise nõuete rikkumine
 
-(1) Osoonikihti kahandavate ainete või fluoritud kasvuhoonegaasidega seotud andmete FOKA registrisse kandmise nõuete rikkumise eest –
+(1) Osoonikihti kahandavate ainete või fluoritud kasvuhoonegaasidega seotud andmete FOKA registris registreerimise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
