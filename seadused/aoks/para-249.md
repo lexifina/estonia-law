@@ -1,6 +1,6 @@
 # § 249. Menetlus
 
-(1) Käesoleva seaduse §-des 227–232, 234, 235, 235¹, 237, 237¹ ja 245–247² sätestatud väärtegude kohtuväline menetleja on Keskkonnaamet.
+(1) Käesoleva seaduse §-des 227–232, 234, 235, 237, 237¹ ja 245–247² sätestatud väärtegude kohtuväline menetleja on Keskkonnaamet.
 
 (2) Käesoleva seaduse §-s 233 sätestatud väärteo kohtuvälised menetlejad on:
 
@@ -12,7 +12,7 @@
 
 - 4) Terviseamet – lenduvaid orgaanilisi ühendeid sisaldavate värvide ja muude pinnakattevahendite ning sõidukite viimistlusmaterjalide kohta esitatavate nõuete rikkumise korral.
 
-(3) Käesoleva seaduse §-s 236 sätestatud väärteo kohtuvälised menetlejad on:
+(3) Käesoleva seaduse §-des 236 ja 236¹ sätestatud väärteo kohtuvälised menetlejad on:
 
 - 1) Keskkonnaamet – osoonikihti kahandavate ainete käitlemise nõuete rikkumise korral;
 
@@ -28,6 +28,8 @@
 
 (5) Käesoleva seaduse §-s 248 sätestatud väärteo kohtuväline menetleja on Terviseamet.
 
-(6) Keskkonnaamet, Maksu- ja Tolliamet ning kohus võivad käesoleva seaduse §-des 233, 236, 244 ja 244¹ sätestatud väärtegude toimepanemise vahendi ning väärteo vahetuks objektiks olnud eseme konfiskeerida karistusseadustiku § 83 kohaselt.
+(6) Keskkonnaamet, Maksu- ja Tolliamet ning kohus võivad käesoleva seaduse §-s 233 sätestatud väärtegude toimepanemise vahendi ning väärteo vahetuks objektiks olnud eseme konfiskeerida vastavalt karistusseadustiku §-le 83.
+
+(6¹) Keskkonnaamet, Maksu- ja Tolliamet ning kohus konfiskeerivad §-des 236¹, 244 ja 244¹ sätestatud väärtegude toimepanemise vahendi ning väärteo vahetuks objektiks olnud eseme.
 
 (7) Konfiskeeritud ese, mis kuulub käesoleva seaduse §-s 244¹ sätestatud väärteo toimepanemise vahendi või väärteo vahetuks objektiks olnud eseme hulka, antakse hävitamiseks üle väärteomenetluse seadustiku §-s 206 sätestatud korras vastavat keskkonnaluba ning fluoritud kasvuhoonegaase sisaldava toote, seadme ja süsteemi käitlemise luba omavale isikule.
