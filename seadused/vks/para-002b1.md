@@ -8,7 +8,7 @@
 
 (1³) Lennukikütuse tarnija, kellel on tekkinud Euroopa Parlamendi ja nõukogu määruse (EL) 2023/2405 artiklis 4 ja I lisas kestliku lennukikütuse miinimumosakaalu suhtes kehtestatud kohustuste täitmisel puudujääk, peab tarnima järgmisel aruandeperioodil turule lisaks asjaomase aruandeperioodi kohustuslikus koguses lennukikütusele ka sellises koguses kütuse, mis on võrdne selle puudujäägiga, arvestades Euroopa Parlamendi ja nõukogu määruse (EL) 2023/2405 artikli 12 lõike 8 kohast erandit sünteetilistele kütustele.
 
-(2) Käesoleva paragrahvi lõikes 1 sätestatud kohustuse täitmiseks arvesse võetav biokütus peab vastama atmosfääriõhu kaitse seaduse alusel sätestatud biokütuse säästlikkuse kriteeriumitele.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud kohustuse täitmiseks arvesse võetav biokütus ja biometaan peavad vastama energiamajanduse korralduse seaduse §-s 32³ sätestatud säästlikkuse kriteeriumidele ja atmosfääriõhu kaitse seaduse § 120 lõike 1 punkti 2 alusel kehtestatud kasvuhoonegaaside heite vähendamise kriteeriumidele.
 
 (3) Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 IX lisas nimetatud toorainetest toodetud biokütuse energiasisaldus võetakse käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse kahekordsena.
 
@@ -24,13 +24,15 @@
 
 (4³) Lõpptarbimisse antud Euroopa Liidu teisest liikmesriigist pärit biometaani võetakse käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse, kui on täidetud järgmised nõuded:
 
-- 1) biometaan on jõudnud füüsiliselt tarnijani;
+- 1) biometaan on füüsiliselt jõudnud lõpptarbimisse andva isikuni kas gaasivõrgu või konteinertranspordi kaudu;
 
-- 2) lähteriigi biometaani tootjal ja sihtriigi tarbimisse andjal on sõlmitud biometaani tarneleping;
+- 2) lähteriigis väljastatud biometaani päritolutunnistus ja energiamajanduse korralduse seaduse §-s 32³ sätestatud säästlikkuse kriteeriumidele ja atmosfääriõhu kaitse seaduse § 120 lõike 1 punkti 2 alusel kehtestatud kasvuhoonegaaside heite vähendamise kriteeriumidele vastavuse tõendus on liikunud lõpptarbimisse andva isiku omandusse ning tarbimisse andja on nendega tõendanud biometaani tarbimisse andmist Eestis;
 
-- 3) biometaani tootmiseks ei ole liikmesriik riigiabi andnud;
+- 3) biometaani tootmiseks ei ole teine Euroopa Liidu liikmesriik andnud investeeringutoetust ega muud toetust riikliku toetuskava kaudu;
 
 - 4) lähteriigi energiabilansist on Eestisse edastatud biometaani kogus välja arvatud.
+
+(4⁴) Lõpptarbimisse antud Eestis toodetud biometaan võetakse käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse, kui see on sisestatud gaasivõrku või füüsiliselt tarnitud Eesti maantee- või raudteetransporti.
 
 (5) Käesoleva paragrahvi lõikes 1 sätestatud biokütuse koguenergia kohustuslikku osakaalu võib Vabariigi Valitsus korraldusega vähendada, kui muu tegevuse tulemusena saavutatav taastuvast energiaallikast toodetud energia osakaal maantee- ja raudteetranspordis on käesoleva paragrahvi lõikes 1 nimetatud kohustusest eeldatavasti vähemalt 0,2 protsendi võrra suurem. Vähendamise ulatus ei tohi olla suurem kui muu tegevuse tulemusena saavutatud taastuvast energiaallikast toodetud energia osakaalu nimetatud kasv.
 

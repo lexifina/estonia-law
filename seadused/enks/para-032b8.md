@@ -12,9 +12,19 @@
 
 - 4) tootja on esitanud käesoleva paragrahvi lõike 11 alusel kehtestatud määrusega kindlaksmääratud teabe, mis on vajalik käesoleva seaduse §-s 32⁹ nimetatud andmete päritolutunnistusel esitamiseks.
 
-(3) Energiakogus, mille kohta päritolutunnistus väljastatakse ja kustutatakse, määratakse kindlaks kauglugemisseadmega.
+(3) Biometaani ja elektrienergia kogus, mille kohta päritolutunnistus väljastatakse, määratakse kindlaks kauglugemisseadmega.
 
-(4) Biometaani päritolutunnistus väljastatakse, kui biometaan vastab maagaasiseaduse § 17³ lõike 2 alusel kehtestatud gaasi kvaliteedinõuetele, biometaani kogus ja kvaliteeditingimustele vastavus on mõõdetud mõõteseaduse § 5 lõikes 1 toodud nõuetele vastavalt ning toodetud biometaani mõõteandmed on edastatud maagaasiseaduse § 10² lõikes 1 nimetatud andmevahetusplatvormile. Käesolevat lõiget kohaldatakse ka biometaanile, mis on toodetud ülekandevõrgust eraldatud tootmisjaamas.
+(4) Biometaani päritolutunnistus väljastatakse, kui on täidetud järgmised nõuded:
+
+- 1) biometaan vastab maagaasiseaduse § 17³ lõike 2 alusel kehtestatud kvaliteedinõuetele;
+
+- 2) biometaani kogus, mille tarbimist tõendatakse päritolutunnistustega, on mõõdetud jälgitavalt kalibreeritud või taatluskohustuse korral taadeldud mõõtevahendiga;
+
+- 3) biometaani mõõteandmed on edastatud maagaasiseaduse § 10² lõikes 1 nimetatud andmevahetusplatvormile.
+
+(4¹) Muu kui bioloogilist päritolu taastuvkütuse päritolutunnistus väljastatakse, kui selline kütus vastab komisjoni delegeeritud määruses (EL) 2023/1184, millega täiendatakse Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 ja kehtestatakse üksikasjalikke norme sisaldav liidu metoodika muust kui bioloogilise päritoluga taastuvtoorainest valmistatud vedelate ja gaasiliste transpordikütuste tootmiseks (ELT L 157, 20.06.2023, lk 11–19), sätestatud nõuetele.
+
+(4²) Võrgust eraldatud tootmisjaamas toodetud biometaanile väljastatakse päritolutunnistus käesoleva paragrahvi lõikes 4 esitatud nõuete kohaselt.
 
 (5) Süsteemihaldajal on õigus saada päritolutunnistuse taotlejalt teavet, mis on vajalik käesoleva paragrahvi lõike 2 alusel esitatud andmete õigsuse kontrollimiseks.
 

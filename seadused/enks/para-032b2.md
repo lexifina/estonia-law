@@ -12,7 +12,11 @@
 
 (3) Taastuvatest energiaallikatest toodetud gaasi, elektrienergiat ja vesinikku võetakse käesoleva paragrahvi lõikes 2 sätestatud taastuvenergia summaarsete lõpptarbimiste arvutamisel arvesse ainult üks kord.
 
-(4) Taastuvelektrienergia summaarne lõpptarbimine arvutatakse taastuvatest energiaallikatest toodetud elektrienergia kogusena, sealhulgas oma tarbeks toodetud taastuvenergia tarbijate ja taastuvenergia kogukondade toodetud elektrienergia kogus, välja arvatud elektrienergia kogus, mis on toodetud eelnevalt mäe otsa pumbatud vett kasutavates pumpelektrijaamades.
+(3¹) Muust kui bioloogilist päritolu taastuvkütusest toodetud energia võetakse arvesse valdkonnas, kus seda käesoleva paragrahvi lõike 2 järgi tarbitakse. Koostöölepingu kaudu on võimalik kokku leppida, et ühes riigis tarbitavat muud kui bioloogilist päritolu taastuvkütust võetakse täiel määral või osaliselt arvesse selle riigi taastuvenergia summaarses lõpptarbimises, kus see kütus toodeti.
+
+(3²) Käesoleva paragrahvi lõikes 3¹ nimetatud koostööleping peab sisaldama muu kui bioloogilist päritolu taastuvkütuse kogust, mida arvestatakse tervikuna ja iga riigi kohta, ning kuupäeva, millal koostööleping hakkab kehtima.
+
+(4) Taastuvelektrienergia summaarne lõpptarbimine arvutatakse taastuvatest energiaallikatest toodetud elektrienergia kogusena, sealhulgas oma tarbeks toodetud taastuvenergia tarbijate ja taastuvenergiakogukondade ning muudest kui bioloogilist päritolu taastuvkütustest toodetud elektrienergia kogus. Taastuvelektrienergia summaarse lõpptarbimise arvutamisel tuleb välja arvata elektrienergia kogus, mis on varem toodetud pumphüdroelektrijaamades või muude kui bioloogilist päritolu taastuvkütuste tootmiseks.
 
 (5) Mitmel kütusel töötava elektrijaama puhul võetakse taastuvelektrienergia summaarse lõpptarbimise arvutamisel arvesse üksnes see osa elektrienergiast, mis on toodetud taastuvatest energiaallikatest, ja iga kütuse energiasisaldust eraldi.
 
@@ -44,4 +48,16 @@
 
 (14) Biomasskütustest üksnes elektrienergiat tootvate tootmisseadmete toodetud elektrienergiat võetakse käesoleva paragrahvi lõike 2 kohaldamisel ning elektrituruseaduse §-des 59, 59⁴, 59⁵ ja 59⁶ sätestatud toetuse maksmisel arvesse juhul, kui need ei kasuta ühe kuu arvestuses peamise kütusena fossiilkütust ja kui käesoleva seaduse § 8 lõike 1 kohase aruande järgi ei ole tõhusa koostootmise tehnoloogiat võimalik kulutõhusalt rakendada.
 
-(15) Käesoleva paragrahvi lõike 2 kohaldamisel võetakse biokütuseid ja vedelaid biokütuseid arvesse juhul, kui need vastavad käesoleva seaduse §-s 32³ ning atmosfääriõhu kaitse seaduse alusel sätestatud biokütuse nõuetele ja säästlikkuse kriteeriumitele.
+(15) Käesoleva paragrahvi lõike 2 alusel taastuvenergia osakaalu arvutamisel, investeeringutoetuse või elektrituruseaduse §-des 59 ja 59⁴–59⁶ sätestatud toetuse maksmisel võetakse biokütuseid ja vedelaid biokütuseid arvesse juhul, kui need vastavad käesoleva seaduse §-s 32³ sätestatud säästlikkuse kriteeriumidele ning atmosfääriõhu kaitse seaduse § 120 lõike 1 alusel kehtestatud biokütuse keskkonnanõuetele ja kasvuhoonegaaside heite vähendamise kriteeriumidele.
+
+(16) Käesoleva seaduse § 32¹ lõikes 5 sätestatud osakaalu arvutamisel võetakse nimetajas arvesse lõppenergia tootmiseks ja muuks kui energiatootmiseks kasutatava vesiniku energiasisaldust, kuid ei võeta arvesse vesinikku:
+
+- 1) mida kasutatakse vahesaadusena tavapäraste transpordikütuste ja biokütuste tootmiseks või
+
+- 2) mis on toodetud tööstuslike jääkgaaside kasvuhoonegaaside sisalduse vähendamise teel ja mida kasutatakse nende konkreetsete gaaside asendamiseks, millest seda toodetakse, või
+
+- 3) mis on toodetud kõrvalsaadusena või saadud tööstusrajatiste kõrvalsaadustest.
+
+(17) Käesoleva seaduse § 32¹ lõikes 5 sätestatud osakaalu arvutamisel võetakse lugejas arvesse tööstussektoris lõppenergia tootmiseks ja muuks kui energiatootmiseks kasutatavate muude kui bioloogilist päritolu taastuvkütuste energiasisaldust, kuid ei võeta arvesse muid kui bioloogilist päritolu taastuvkütuseid, mida kasutatakse vahesaadusena tavapäraste transpordikütuste ja biokütuste tootmiseks.
+
+(18) Käesoleva paragrahvi lõigetes 16 ja 17 nimetatud nimetaja ja lugeja arvutamisel kasutatakse kütuste energiasisalduse väärtusi, mis on esitatud Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 III lisas.

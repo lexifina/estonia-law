@@ -28,6 +28,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 7²) energiaostuvõimetu isik – sotsiaalhoolekande seaduse tähenduses üksi elav isik või perekond, kes on viimase kuue kuu jooksul saanud vähemalt ühel korral toimetulekutoetust ning kelle eelmise kuu sissetulek pereliikme kohta ei ületa töötasu alammäära;
 
+- 7³) energia summaarne lõpptarbimine – kogu energia, mis tarnitakse tööstus-, transpordi-, teenindus-, metsandus-, kalandus- ja põllumajandussektorile ning kodumajapidamistele, elektri- ja soojusenergia tarbimine energiasektoris elektri- ja soojusenergia tootmiseks ning elektri- ja soojuskaod jaotamisel ja ülekandmisel;
+
 - 8) energiasääst – säästetud energia hulk, mis määratakse, mõõtes või hinnates tarbimist enne ja pärast energiatõhususe parandamise meetme rakendamist olukorras, kus on tagatud võrdsed välistingimused, mis võivad mõjutada energiatarbimist;
 
 - 9) energiatarnija – füüsiline või juriidiline isik, sealhulgas jaotusvõrguettevõtja, kes vastutab energia transpordi eest lõpptarbijale või tarbijapaigaldiseni;
@@ -45,6 +47,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 - 15) energiavahendaja – nõudluspoole teenusepakkuja, kes ühendab mitmed lühiajalised tarbimiskoormused müümiseks otse või enampakkumisel organiseeritud energiaturgudel, milleks on elektribörs või börsiväline turg energia, võimsuse, bilansi- ja lisateenustega kauplemiseks mis tahes ajavahemikul, sealhulgas tärminlepingute turud, päev-ette-turud ja päevasisesed turud;
 
 - 15¹) hankimisala – geograafiliselt määratletud ala, kust hangitakse metsa biomassi lähteaine, mille kohta on kättesaadav usaldusväärne ja sõltumatu teave ning mille tingimused on piisavalt ühtsed, et hinnata metsa biomassi vastavust säästlikkuse kriteeriumidele;
+
+- 15²) geotermiline energia – maapinna all soojusena salvestunud energia;
 
 - 16) jaotusvõrguettevõtja – jaotusvõrguettevõtja elektrituruseaduse ja maagaasiseaduse tähenduses;
 
@@ -64,7 +68,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 21¹) mitmeotstarbeline hoone – rohkem kui ühe ehitise kasutusotstarbega elamu või mitteelamu, milles elab või mida kasutab lisaks lõpptarbijale lõppkasutaja;
 
-- 21²) muust kui bioloogilise päritoluga taastuvtoorainest toodetud vedelad ja gaasilised transpordikütused – vedelad või gaasilised kütused, mida kasutatakse transpordisektoris, mis ei ole biokütused ega biogaas ja mille energiasisaldus tuleb muust taastuvast energiaallikast kui biomass;
+- 21²) muu kui bioloogilist päritolu taastuvkütus – vedel ja gaasiline kütus, milles sisalduv energia pärineb muust taastuvenergia allikast kui biomass;
 
 - 21³) mõõtepunkt – koht, kus mõõdetakse tarbitud kütuse või energia hulka;
 
@@ -76,11 +80,13 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 24) osalev isik – ettevõtja või avaliku sektori asutus, kes on võtnud endale vabatahtliku kokkuleppega kohustuse saavutada teatavad eesmärgid või kes on hõlmatud riikliku regulatiivse poliitikameetmega;
 
+- 24¹) osmootne energia – energia, mis tekib looduslikult kahe vedeliku, tavaliselt magevee ja soolase vee soolasisalduse erinevusest;
+
 - 25) poliitikameede – mõjutusvahend, mille Riigikogu, Vabariigi Valitsus või minister on ametlikult kehtestanud või rakendanud turuosalistele toetava raamistiku, nõude või stiimuli loomiseks, et pakkuda ja osta energiateenuseid ning rakendada muid abinõusid energiatõhususe parandamiseks. Poliitikameede võib olla regulatiivne mõjutusvahend, finants- või fiskaalinstrument, vabatahtlik tegevus või teavitustegevus;
 
 - 26) primaarenergia – looduslikust allikast saadud energia, mida tarbitakse teisteks energialiikideks muundamata, välja arvatud mitteenergeetilised kasutusalad;
 
-- 26¹) päritolutunnistuste süsteemihaldaja – süsteemihaldur maagaasiseaduse tähenduses ja põhivõrguettevõtja elektrituruseaduse tähenduses;
+- 26¹) päritolutunnistuste süsteemihaldaja – süsteemihaldur maagaasiseaduse tähenduses ja põhivõrguettevõtja elektrituruseaduse tähenduses, kes väljastab kõikide energiakandjate kohta käesoleva seaduse § 32⁷ lõikes 1 nimetatud päritolutunnistusi ja haldab § 32¹⁰ lõikes 1 nimetatud elektroonilist andmebaasi;
 
 - 26²) taastuvenergia müügileping – leping, mille alusel füüsiline või juriidiline isik lepib kokku taastuvenergia ostmises otse tootjalt ning mis hõlmab muu hulgas elektrilepinguid elektrituruseaduse § 3 punkti 8³ mõistes ning taastuvatest energiaallikatest toodetud kütte ja jahutuse müügilepinguid;
 
@@ -88,9 +94,23 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 26⁴) toiduks mittekasutatav tselluloosmaterjal – peamiselt tselluloosist ja hemitselluloosist koosnev lähteaine, mis on väiksema ligniinisisaldusega kui lignotselluloosmaterjal ning mille alla kuuluvad toidu- ja söödakultuuride jäägid, väikese tärklisesisaldusega rohttaimsed energiakultuurid, haljasväetistaimed enne ja pärast põhikultuure, söödakultuurid ning tööstuslikud jäägid;
 
+- 26⁵) taastuvenergia – taastuvatest mittefossiilsetest allikatest pärit energia, nimelt tuuleenergia, päikeseenergia, geotermiline energia, osmootne energia, ümbritseva keskkonna energia, loodete, lainete ja muu ookeanienergia, hüdroenergia ning käesoleva seaduse § 32³ nõuetele vastavast biomassist, prügilagaasist, reoveepuhasti gaasist ja biogaasist toodetud energia;
+
+- 26⁶) taastuvelektrienergia – elektrituruseaduse § 57 lõike 1 tähenduses taastuvatest energiaallikatest toodetud elektrienergia;
+
+- 26⁷) taastuvenergiajaam – jaam, mis toodab energiat tuuleenergiast (edaspidi tuuleelektrijaam), päikeseenergiast (edaspidi päikeseenergiaseade), geotermilisest energiast, osmootsest energiast, ümbritseva keskkonna energiast, loodete, lainete ja muust ookeanienergiast, hüdroenergiast või käesoleva seaduse § 32³ nõuetele vastavast biomassist, prügilagaasist, reoveepuhasti gaasist või biogaasist või taastuvenergia tootmiseks mitut eespool loetletud taastuvenergia liiki kasutav tootmisseade;
+
+- 26⁸) taastuvkütus – biokütus, vedel biokütus ja biomasskütus atmosfääriõhu kaitse seaduse tähenduses ning muu kui bioloogilist päritolu taastuvkütus;
+
+- 26⁹) taastuvatest energiaallikatest toodetud vesinik – vesinik, mille tootmiseks kasutatakse üksnes taastuvaid energiaallikaid elektrituruseaduse § 57 lõike 1 tähenduses;
+
 - 27) tõhus kaugküte ja -jahutus – kaugkütte- või kaugjahutussüsteem, mis kasutab vähemalt 50 protsenti taastuvenergiat, 50 protsenti heitsoojust, 75 protsenti koostoodetud soojust või 50 protsenti taastuvenergia ja heitsoojuse või koostoodetud soojuse kombinatsiooni;
 
 - 27¹) tõhus koostootmine – soojus- ja elektrienergia koostootmine, mis vastab käesoleva seaduse § 8 lõike 2 alusel kehtestatud nõuetele;
+
+- 27²) tööstuslik ümarpuit – saepalgid, vineeripakud, paberipuit, samuti kogu muu tööstuslikuks otstarbeks sobiv ümarpuit, välja arvatud ümarpuit, mille omadused muudavad selle tööstuslikuks kasutamiseks sobimatuks;
+
+- 27³) tööstussektor – Eesti majanduse tegevusalade klassifikaatori (EMTAK) B, C ja F jakku ning K jao 63. ossa liigitatud ettevõtjad ja tooted;
 
 - 28) volitatud isik – juriidiline isik, kellele Vabariigi Valitsus või riigiasutus on delegeerinud volituse arendada, juhtida või hallata energiapoliitika osaks olevat rahastamiskava Vabariigi Valitsuse või riigiasutuse nimel;
 

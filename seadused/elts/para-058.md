@@ -10,6 +10,8 @@
 
 (2³) Põhivõrguettevõtjal on õigus nõuda toetuse saajalt õigusaktide nõuete kohaste lisakauglugemisseadmete paigaldamist liitumispunktist tootja poole, et tagada elektrienergia päritolu selgitamiseks ja toetusaluse koguse arvestamiseks vajalikud mõõteandmed.
 
+(2⁴) Käesoleva seaduse §-s 59, 59⁴, 59⁵ või 59⁶ nimetatud toetuse tervikuna või osalisel maksmisel saab ühe tegevusloaga jaotus- või põhivõrguettevõtja liitumispunkti taga olla üks tootmisseade.
+
 (3) Tootja esitab põhivõrguettevõtjale iga kalendrikuu viiendaks kuupäevaks tootmisseadmete kaupa andmed eelmise kalendrikuu kogu elektrienergia toodangu kohta ja selle kohta, kui palju ta tootis eelmise kalendrikuu jooksul elektrienergiat taastuvatest energiaallikatest või tõhusa koostootmise režiimil ning missugune osa sellest müüdi käesoleva seaduse §-s 59 nimetatud toetust kasutades.
 
 (4) Konkurentsiametil ja põhivõrguettevõtjal on õigus nõuda tootjalt, liinivaldajalt ja võrguettevõtjalt, kelle liini või võrguga on tootja tootmisseadmed ühendatud, andmeid, mis on vajalikud käesoleva paragrahvi lõike 3 alusel esitatud teabe kontrollimiseks.

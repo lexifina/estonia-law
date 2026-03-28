@@ -7,3 +7,7 @@
 (3) Taastuvenergia osakaal riigi summaarses lõpptarbimises ei või olla väiksem kui Euroopa Parlamendi ja nõukogu direktiivi (EL) 2018/2001 taastuvatest energiaallikatest toodetud energia kasutamise edendamise kohta (ELT L 328, 21.12.2018, lk 82–209) I lisa A osas esitatud tabeli kolmandas veerus nimetatud lähteosakaal.
 
 (4) Käesoleva paragrahvi lõikes 1 sätestatud riikliku taastuvenergia eesmärgi saavutamiseks on taastuvenergia projektide ehitamiseks, ajakohastamiseks ja käitamiseks vajaliku loamenetluse kontaktpunktiks Kliimaministeerium.
+
+(5) Aastaks 2030 on tööstussektoris lõppenergia tootmiseks ja muuks kui energiatootmiseks kasutatud vesinikust vähemalt 42 protsenti ja aastaks 2035 vähemalt 60 protsenti muust kui bioloogilist päritolu taastuvkütusest.
+
+(6) Käesoleva paragrahvi lõikes 5 nimetatud muuks kui energiatootmiseks kasutamine tähendab kütuse kasutamist toorainena tööstuslikus protsessis, välja arvatud energia tootmine.

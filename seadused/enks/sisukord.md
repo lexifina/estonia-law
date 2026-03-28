@@ -34,6 +34,8 @@
 
 8³. peatükk Taastuvenergia kasutuselevõtu kiirendamine
 
+8⁴. peatükk Biokütuse, vedela biokütuse ja biomasskütuse toetuskava kavandamine
+
 9. peatükk Riiklik järelevalve
 
 10. peatükk Rakendussätted
