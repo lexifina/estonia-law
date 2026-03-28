@@ -20,11 +20,19 @@
 
 - 5) elektrienergia eest, mis on toodetud käesoleva seaduse §-s 92⁵ nimetatud koostööprojekti raames;
 
+- 5¹) elektrienergia eest, mis on toodetud energiamajanduse korralduse seaduse tähenduses metsa biomassist ainult elektrienergiat tootvas käitises;
+
 - 6) kui tootja on raskustes olev ettevõtja Euroopa Komisjoni raskustes olevate mittefinantsettevõtjate päästmiseks ja ümberkorraldamiseks antava riigiabi suuniste tähenduses;
 
 - 7) kui tootjal on täitmata Euroopa Komisjoni otsuse alusel ebaseaduslikuks ja siseturuga kokkusobimatuks tunnistatud riigiabi tagasimaksmise kohustus;
 
 - 8) jäätmete ja jääkide bioloogiliselt lagunevast osast ning tööstus- ja olmejäätmete bioloogiliselt lagunevatest komponentidest elektrienergiat tootvate käitiste elektrienergia eest, kui jäätmeseaduse § 136³ lõikes 2 sätestatud sihtarvude täitmine ei ole tõendatud sama paragrahvi lõike 4 alusel kehtestatud korra kohaselt.
+
+(2¹) Käesoleva paragrahvi lõike 2 punkti 5¹ ei kohaldata, kui nimetatud elektrienergia vastab energiamajanduse korralduse seaduse § 32² lõikes 14 sätestatud nõuetele ja vähemalt ühele järgmistest tingimustest:
+
+- 1) seda toodetakse piirkonnas, mis on tahketest fossiilkütustest sõltuvuse tõttu kindlaks määratud Euroopa Parlamendi ja nõukogu määruse (EL) 2021/1056, millega luuakse Õiglase Ülemineku Fond (ELT L 231, 30.06.2021, lk 1–20), kohaselt kehtestatud õiglase ülemineku territoriaalses kavas;
+
+- 2) selle tootmise käigus tekkinud süsihappegaas kogutakse ja säilitatakse.
 
 (3) Käesoleva seaduse § 59 lõikes 2 nimetatud taotluses esitatakse tootmiseks kasutatud seadmete andmed, toetuse saamiseks õigusaktides ettenähtud andmed ning elektrienergia päritolu selgitamiseks vajalikud põhivõrguettevõtja kehtestatud andmed, kui elektrienergia päritolu ja kogust ei ole võimalik üheselt määrata.
 
@@ -47,6 +55,8 @@
 - 2³) elektrienergia lõpptarbimine eelmisel kalendriaastal;
 
 - 2⁴) eelmisel kalendriaastal taastuvast energiaallikast ning tõhusa koostootmise režiimil toodetud elektrienergia protsentuaalne osakaal, lähtudes käesoleva lõike punktidest 2¹–2³;
+
+- 2⁵) kauplemisperioodi kaupa hinnapiirkonnas tarnitud energia tootmisega kaasnenud kasvuhoonegaaside heite määra ja nende prognoosid;
 
 - 3) käesoleva paragrahvi lõikes 5 sätestatud elektrienergia koguse saavutamise prognoos jooksva kalendriaasta kohta, võttes aluseks eelmistel kuudel tuuleenergiast tegelikult toodetud elektrienergia koguse;
 

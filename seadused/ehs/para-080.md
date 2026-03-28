@@ -21,3 +21,5 @@
 (4) Kandur on lifti osa, mille abil sellel asuvaid inimesi või asju tõstetakse või langetatakse.
 
 (5) Lifti paigaldaja on isik, kes vastutab lifti projekteerimise, tootmise, paigaldamise ja turule laskmise eest. Lifti paigaldaja on toote nõuetele vastavuse seaduse tähenduses tootja.
+
+(6) Päikeseenergiaseadmeid, soojuspumpasid ja energiasalvesteid, sealhulgas elektri- ja soojusenergiasalvesteid, samuti vahendeid, mis on vajalikud selliste seadmete, pumpade ja salvestite võrguga ühendamiseks ning taastuvenergia integreerimiseks kütte- ja jahutusvõrkudesse, käsitatakse hoone tehnosüsteemina, kui need on hoone toimimiseks, kasutamiseks või ohutuse tagamiseks vajalikud.

@@ -2,7 +2,7 @@
 
 (1) Käesoleva seaduse § 2² lõikes 2 nimetatud kokkulepete aluseks oleva statistikaga kauplemist korraldab maagaasiseaduse §-s 15 nimetatud süsteemihaldur.
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud kauplemine toimub süsteemihalduri loodud digitaalse keskkonna kaudu, mis on osa maagaasiseaduse § 10² lõikes 1 nimetatud digitaalsest keskkonnast.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud kauplemine toimub süsteemihalduri loodud digitaalse keskkonna kaudu, mis on osa energiamajanduse korralduse seaduse § 32¹⁰ lõikes 1 nimetatud päritolutunnistuste elektroonilisest andmebaasist.
 
 (3) Süsteemihaldur edastab käesoleva paragrahvi lõikes 2 nimetatud digitaalsesse keskkonda iga kuu 10. kuupäevaks järgmised andmed:
 

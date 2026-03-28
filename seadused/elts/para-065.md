@@ -36,6 +36,14 @@
 
 - 8) aeg, millal tootmis- ja salvestusseade võrku lülitati.
 
+(1³) Liituja taotlusel väljastab võrguettevõtja üldsusele ligipääsmatule laadimispunktile tehnilised tingimused, mis tagavad laadimispunkti valmiduse:
+
+- 1) kasutada V2G-süsteemi;
+
+- 2) kasutada nutilaadimist;
+
+- 3) liidestada V2G-süsteemi mõõtepunkti nutiarvesti reaalajalähedaste mõõtmistega.
+
 (2) Võrguettevõtja järgib võrguteenust osutades turuosaliste võrdse kohtlemise põhimõtet.
 
 (3) Võrguettevõtjal on õigus keelduda võrguteenuse osutamisest, kui:

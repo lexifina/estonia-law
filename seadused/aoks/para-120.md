@@ -1,18 +1,22 @@
 # § 120. Kütuste kohta esitatavad keskkonnanõuded
 
-(1) Vedelkütuste kohta esitatavad keskkonnanõuded, biokütuste, vedelate biokütuste ja biomasskütuste säästlikkuse kriteeriumid, vedelkütuste keskkonnanõuetele vastavuse seire ja aruandmise korra ning biokütuste, vedelate biokütuste ja biomasskütuste kasutamisest tuleneva kasvuhoonegaaside heitkoguste vähenemise määramise metoodika kehtestab saasteainete heitkoguste piiramise eesmärgil valdkonna eest vastutav minister määrusega.
+(1) Valdkonna eest vastutav minister kehtestab määrusega:
 
-(2) Käesoleva paragrahvi lõikes 1 nimetatud määrusega sätestatakse:
+- 1) vedelkütuste keskkonnanõuded, vedelkütuste keskkonnanõuetele vastavuse seire ja aruandmise korra;
+
+- 2) biokütuste, vedelate biokütuste, biomasskütuste, muust kui bioloogilist päritolu taastuvkütuste ja ringlussevõetud süsinikupõhiste kütuste kasvuhoonegaaside heite vähendamise kriteeriumid, heitkoguste vähenemise määramise metoodika, seire ja aruandmise korra.
+
+(2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud määrusega sätestatakse:
 
 - 1) maanteesõidukites ja väljaspool teid kasutatavates liikurmasinates, siseveelaevades, põllu- ja metsamajandustraktorites ning väikelaevades, kui need ei ole merel, otto- ja diiselmootorites kasutatava bensiini, diislikütuse, gaasiõli, kerge kütteõli ja mootorikütustena kasutatavate biokütuste kohta esitatavad keskkonnanõuded;
 
 - 2) gaasiõli, kerge kütteõli, raske kütteõli ja laevakütuste kohta esitatavad keskkonnanõuded;
 
-- 3) biokütuste, vedelate biokütuste ja biomasskütuste säästlikkuse kriteeriumid;
+- 3) [Kehtetu]
 
 - 4) väikese väävlisisaldusega laevakütuse kasutamise alternatiivina heitevähendusmeetodite kasutamise lubamise korra;
 
-- 5) biokütuste, vedelate biokütuste ja biomasskütuste kasutamisest tuleneva kasvuhoonegaaside heitkoguste vähenemise määramise metoodika;
+- 5) [Kehtetu]
 
 - 6) vedelkütuste keskkonnanõuetele vastavuse seire ja aruandmise korra;
 

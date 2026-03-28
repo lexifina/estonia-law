@@ -24,7 +24,7 @@
 
 (3) Kütust ei tohi võõrandada, vedada, hoidjale või hoiuleandjale üle anda ega kadusid või jääke maha kanda, kui asjaomasesse asu- või lähtekohta viimise kohta puudub andmekogus varasem kanne.
 
-(4) Andmed tarbimisse lubatud kütuse impordi ja ekspordi ning kütuse tarbimisse lubamise kohta kannab kütuse käitlemise andmekogusse Maksu- ja Tolliamet, võttes aluseks tolliseaduse §-s 13 nimetatud e-tolli andmekogu andmetöötlussüsteemi ning alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 45 lõike 14⁵ alusel asutatud siseriiklike aktsiisikauba saatedokumentide haldamise elektroonilise süsteemi (SADHES) andmed. Tarnija kinnitab eelmises lauses nimetatud andmete õigsust kütuse käitlemise andmekogus. Tarnija ja atmosfääriõhu kaitse seaduse § 123¹ lõikes 5 nimetatud tarnija lisavad andmekogusse käesoleva seaduse § 2³ lõikes 2 nimetatud andmed, atmosfääriõhu kaitse seaduse § 123³ lõikes 2 nimetatud ja lõike 6 alusel kehtestatud määruses kütuse tarnija aruandlust puudutavad andmed ning käesoleva seaduse § 2² lõikes 2 nimetatud kokkuleppe sõlminud tarnijate nimed ja registrikoodid, ülekantud statistika koguse megadžaulides ning statistilise ülekande tegemise ajavahemiku.
+(4) Andmed tarbimisse lubatud kütuse impordi ja ekspordi ning kütuse tarbimisse lubamise kohta kannab kütuse käitlemise andmekogusse Maksu- ja Tolliamet, võttes aluseks tolliseaduse §-s 13 nimetatud e-tolli andmekogu andmetöötlussüsteemi ning alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse § 45 lõike 14⁵ alusel asutatud siseriiklike aktsiisikauba saatedokumentide haldamise elektroonilise süsteemi (SADHES) andmed. Tarnija kinnitab eelmises lauses nimetatud andmete õigsust kütuse käitlemise andmekogus. Tarnija lisab andmekogusse käesoleva seaduse § 2³ lõikes 2 nimetatud andmed ja § 2² lõikes 2 nimetatud kokkuleppe sõlminud tarnijate nimed ja registrikoodid, ülekantud statistika koguse megadžaulides ning statistilise ülekande tegemise ajavahemiku.
 
 (5) [Kehtetu]
 
@@ -36,8 +36,8 @@
 
 - 3) vastavussertifikaadi ja vastavusdeklaratsiooni ning nende aluseks tehtud mõõtmise tulemusi kajastava dokumendi andmekogusse kandjal ja käesoleva seaduse § 9 lõikes 5² nimetatud isikul tema poolt või tema nimel sisestatud andmetele;
 
-- 4) Kliimaministeeriumil, Keskkonnaametil ja Keskkonnaagentuuril käesoleva seaduse §-s 2¹ ning atmosfääriõhu kaitse seaduse §-s 123¹ sätestatud kohustuse täitmise hindamiseks vajalikele andmetele;
+- 4) Kliimaministeeriumil, Keskkonnaametil ja Keskkonnaagentuuril käesoleva seaduse §-s 2¹ sätestatud kohustuse täitmise hindamiseks vajalikele andmetele;
 
-- 5) tarnijal käesoleva seaduse tähenduses käesoleva seaduse §-s 2¹ ning atmosfääriõhu kaitse seaduse §-s 123¹ sätestatud kohustuste täitmist puudutavate andmete osas, välja arvatud ebaausa konkurentsi takistamise ja ärisaladuse kaitse seaduse § 5 lõikes 2 nimetatud teave, kusjuures Keskkonnaametil on kohustus eelnimetatud andmed avaldada hiljemalt käesoleva seaduse §-s 2¹ sätestatud kohustuse täitmise poolaastale järgneva kuu 15. päevaks.
+- 5) tarnijal käesoleva seaduse tähenduses käesoleva seaduse §-s 2¹ sätestatud kohustuse täitmist puudutavate andmete osas, välja arvatud ebaausa konkurentsi takistamise ja ärisaladuse kaitse seaduse § 5 lõikes 2 nimetatud teave, kusjuures Keskkonnaametil on kohustus eelnimetatud andmed avaldada hiljemalt käesoleva seaduse §-s 2¹ sätestatud kohustuse täitmise poolaastale järgneva kuu 15. päevaks.
 
 (7) [Kehtetu]

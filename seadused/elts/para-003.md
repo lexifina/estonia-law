@@ -62,6 +62,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 13¹) laadimispunkt – liides, millega on võimalik laadida korraga ühte elektrisõidukit või vahetada korraga ühe elektrisõiduki aku;
 
+- 13²) nutilaadimine – laadimistoiming, mille käigus akusse suunatava elektrienergia kogust kohandatakse elektroonilise side kaudu saadud teabe alusel dünaamiliselt;
+
 - 14) liin – võrgu kindlaid punkte ühendav võrguosa;
 
 - 15) liitumispunkt – turuosalise elektripaigaldise täpselt määratletud ühenduskoht võrguga;
@@ -153,6 +155,10 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 - 34) võrguühenduse kasutamine – võrguteenuste kasutamine võrguühenduse kaudu;
 
 - 34¹) [Kehtetu]
+
+- 34²) V2G-süsteem – elektrisõidukist ja autolaadijast koosnev süsteem, mis võimaldab suunata elektrienergiat elektrivõrgust nii auto akusse kui ka vastupidi;
+
+- 34³) üldsusele ligipääsmatu laadimispunkt – tavalaadimispunkt, mis ei ole avalik ja kus elektrisõidukeid pargitakse tavapäraselt pikema aja vältel;
 
 - 35) ülekandmine – elektrienergia edastamine ühendatud ülikõrgepinge- ja kõrgepingevõrgu kaudu eesmärgiga edastada elektrienergiat tarbijale või jaotusvõrguettevõtjale, välja arvatud müük;
 
