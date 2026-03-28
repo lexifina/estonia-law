@@ -30,4 +30,6 @@
 
 - 7) käesoleva seaduse § 20 lõike 1 punktis 16 nimetatud seaduses sätestatud taustakontrolli tegemiseks;
 
-- 8) käesoleva seaduse § 20 lõike 1 punktides 12 ja 16 nimetatud juhul Kaitseliidu seaduse või relvaseaduse nõuetele vastavuse kontrollimisel.
+- 8) käesoleva seaduse § 20 lõike 1 punktides 12 ja 16 nimetatud juhul Kaitseliidu seaduse või relvaseaduse nõuetele vastavuse kontrollimisel;
+
+- 9) käesoleva seaduse § 20 lõike 1 punktis 20 nimetatud juhul isiku karistatuse ja väärteo korduvuse arvestamisel.

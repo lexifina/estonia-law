@@ -2,6 +2,6 @@
 
 (1) Kliimaministeerium korraldab osoonikihi kaitsmist ja osoonikihti kahandavate ainete käitlemisega seotud tegevust osoonikihi kaitsmise Viini konventsiooni, osoonikihti kahandavate ainete Montreali protokolli ja Euroopa Liidu osoonikihti kahandavate ainete alaste õigusaktide nõuete kohaselt. Kliimaministeerium võib selle ülesande täitmiseks sõlmida halduskoostöö seaduses sätestatud korras halduslepingu riigi omandis oleva äriühinguga, kelle põhitegevus on keskkonnauuringute läbiviimine. Sellise halduslepingu sõlmimisele ei kohaldata halduskoostöö seaduse §-e 6 ja 14.
 
-(2) Osoonikihti kahandavate ainete käitlemine on käesoleva seaduse tähenduses osoonikihti kahandavate ainete tootmine, kasutamine, sisse- ja väljavedu, turustamine, kogumine, ringlusse võtmine, taastamine, samuti neid aineid sisaldavate või nendel ainetel põhinevate toodete, seadmete ja mahutite sisse- ja väljavedu, turustamine, paigaldamine, hooldamine, teenindamine, lekkekontroll ja märgistamine.
+(2) Osoonikihti kahandavate ainete käitlemine on käesoleva seaduse tähenduses kõik toimingud osoonikihti kahandavate ainetega, mis on nimetatud Euroopa Parlamendi ja nõukogu määruses (EL) 2024/590 ja selle rakendusmäärustes.
 
 (3) Osoonikihti kahandavate ainete, neid aineid sisaldava või nendel ainetel põhineva toote, seadme või mahuti omanik on osoonikihti kahandavate ainete, neid aineid sisaldava või nendel ainetel põhineva toote, seadme või mahuti käitleja.

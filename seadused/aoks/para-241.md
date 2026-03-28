@@ -1,6 +1,6 @@
 # § 241. Fluoritud kasvuhoonegaaside hävitamise nõude rikkumine
 
-(1) Euroopa Parlamendi ja nõukogu määruse (EL) nr 517/2014 kohaste fluoritud kasvuhoonegaaside hävitamise nõuete rikkumise eest –
+(1) Euroopa Parlamendi ja nõukogu määruse (EL) 2024/573 kohaste fluoritud kasvuhoonegaaside hävitamise nõuete rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

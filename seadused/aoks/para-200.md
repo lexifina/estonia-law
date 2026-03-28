@@ -8,7 +8,7 @@
 
 - 3) käitlemisloa omaja ärinimi, registrikood ja kontaktandmed;
 
-- 4) käesoleva seaduse §-s 197 nimetatud tegevusvaldkond, käitlemiseks lubatud fluoritud kasvuhoonegaasi kogused seadmetes ja pumpades ning käitlemistoimingud;
+- 4) käesoleva seaduse § 197 lõikes 1 nimetatud seadmetüüp, käitlemiseks lubatud fluoritud kasvuhoonegaaside või nende alternatiivide kogused seadmetes ja soojuspumpades ning käitlemistoimingud;
 
 - 5) käitlemisloa taotluse esitamise kuupäev.
 

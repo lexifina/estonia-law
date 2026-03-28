@@ -1,6 +1,6 @@
-# § 236. Osoonikihi kaitsmise eesmärgil keelatud ainete, neid aineid sisaldava või nendel ainetel põhineva toote, seadme ja mahuti ebaseaduslik käitlemine
+# § 236. Osoonikihi kaitsmise eesmärgil keelatud ainete kokkukogumise, neid aineid sisaldavate või nendel ainetel põhinevate toodete, seadmete, süsteemide ja mahutite lekkekontrolli ning märgistamise kohustuse täitmata jätmine
 
-(1) Osoonikihi kaitsmise eesmärgil keelatud ainete ebaseadusliku kogumise, ringlusse võtmise, taastamise, neid aineid sisaldavate või nendel ainetel põhinevate toodete, seadmete või mahutite ebaseadusliku paigaldamise, hooldamise, teenindamise, lekkekontrolli või märgistamise eest –
+(1) Osoonikihi kaitsmise eesmärgil keelatud ainete kogumise nõude täitmata jätmise, neid aineid sisaldavate või nendel ainetel põhinevate toodete, seadmete, süsteemide või mahutite nõuetele mittevastava lekkekontrolli või märgistamise eest või lekkekontrolli tegemata või märgistamata jätmise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

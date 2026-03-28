@@ -1,6 +1,6 @@
-# § 247¹. Külmveokite ja -haagiste fluoritud kasvuhoonegaase sisaldavate jahutusseadmete andmete säilitamise nõude rikkumine
+# § 247¹. Külmveokite ja -haagiste fluoritud kasvuhoonegaase sisaldavate külmutusseadmete andmete säilitamise nõude rikkumine
 
-(1) Külmveokite ja -haagiste fluoritud kasvuhoonegaase sisaldavate jahutusseadmete kohta Euroopa Parlamendi ja nõukogu määruse (EL) nr 517/2014 artiklis 6 nimetatud andmete säilitamise nõude rikkumise eest –
+(1) Külmveokite ja -haagiste fluoritud kasvuhoonegaase sisaldavate külmutusseadmete kohta Euroopa Parlamendi ja nõukogu määruse (EL) 2024/573 artiklis 7 nimetatud andmete säilitamise nõude rikkumise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
