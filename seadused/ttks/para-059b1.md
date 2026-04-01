@@ -26,19 +26,21 @@
 
 - 1) patsiendi üldandmed – isikukood ja sünniaeg, sugu, ees- ja perekonnanimi ning kontaktandmed;
 
-- 2) patsiendi muud andmed – töökoha, õppeasutuse, perearsti ja ravikindlustuse andmed ning tahteavalduse, eestkostja või esindaja andmed;
+- 2) patsiendi muud andmed – töökoha, õppeasutuse ja perearsti andmed, ravikindlustuse, ravikindlustushüvitise ja tervishoiuteenusega seotud lisatasu piirmäära andmed ning allkirja kujutis, tahteavalduse ja eestkostja või esindaja andmed;
 
-- 3) patsienti puudutavad meditsiinilised andmed – raviprotsessi ja terviseseisundit kirjeldavad andmed ning kutsed;
+- 3) patsienti puudutavad meditsiinilised ja muud terviseandmed – raviprotsessi ja terviseseisundit kirjeldavad andmed, geneetilised andmed, terviseriskide, tervisekäitumise ja elustiili andmed ning muud tervisega seotud andmed;
 
-- 4) dokumendi koostaja andmed – nimi, tervishoiutöötaja registreerimiskood, tegevusluba, kutse või eriala ja kontaktandmed;
+- 4) dokumendi või andmestiku koostaja andmed – nimi, kood, tegevusluba, kutse või eriala ja kontaktandmed;
+
+- 4¹) patsiendile osutatavate teenustega seotud andmed – kutsed, soovitused ja teavitused ning tervishoiuteenusega seotud tagasiside küsimustikud;
 
 - 5) ravijärjekorra ja digiregistratuuri pidamisega seotud andmed;
 
-- 6) andmetöötluse logid.
+- 6) andmetöötluse logid ja süsteemi teated.
 
 (5) Tervise infosüsteemis säilitatakse andmeid nende infosüsteemi vastuvõtmisest alates tähtajatult, arvestades järgmisi erisusi:
 
-- 1) kiirabikaardi ning ravijärjekorra ja digiregistratuuriga seotud andmeid ja kutseid viis aastat;
+- 1) kiirabikaardi, ravijärjekorra ja digiregistratuuriga seotud andmeid, kutseid, soovitusi ja teavitusi ning tervishoiuteenusega seotud tagasiside andmeid viis aastat;
 
 - 2) meditsiinilisi ülesvõtteid 30 aastat, välja arvatud hambaraviga seotud ülesvõtted, mida säilitatakse 15 aastat;
 
@@ -49,3 +51,5 @@
 - 4) logisid vastavalt infosüsteemi põhimääruses sätestatule.
 
 (6) Käesoleva paragrahvi lõikes 1 nimetatud eesmärkide täitmiseks võib töödelda ka isiku varasemaid rahvastikuregistri üldandmeid, nagu isiku ees- ja perekonnanimi, isikukood ning sugu.
+
+(7) Eraelu kaitseks kehtib infosüsteemis isikuandmetele juurdepääsu piirang andmete säilitamise tähtaja lõpuni.

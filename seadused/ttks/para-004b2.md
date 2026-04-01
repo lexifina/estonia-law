@@ -2,7 +2,7 @@
 
 (1) Tervishoiuteenuse osutamise dokumenteerimisel on kohustuslik järgida dokumenteerimise nõudeid, kasutada riigi infosüsteemis ettenähtud klassifikaatoreid, loendeid, aadressiandmeid ja tervise infosüsteemi standardeid.
 
-(2) Tervishoiuteenuse osutamist tõendavaid dokumente võib luua ja säilitada digitaalselt. Paberdokumendid, mis on digiteeritud, võib enne tähtaega hävitada, kui on tagatud nende terviklikkuse ja autentsuse säilimine ettenähtud säilitustähtaja jooksul.
+(2) Tervishoiuteenuse osutamist tõendavaid dokumente ja andmestikke võib luua ja säilitada digitaalselt. Paberdokumendid, mis on digiteeritud, võib enne tähtaega hävitada, kui on tagatud nende terviklikkuse ja autentsuse säilimine ettenähtud säilitustähtaja jooksul.
 
 (2¹) Tervishoiuteenuse osutaja tagab isikuandmete töötlemise jälgitavuse teenuseosutaja infosüsteemis.
 
@@ -18,7 +18,7 @@
 
 (4) Käesoleva paragrahvi lõike 3 alusel kogutud andmetest säilitatakse ambulatoorse ning statsionaarse tervishoiuteenuse osutamist tõendavaid andmeid 30 aastat patsiendile osutatud teenuse andmete kinnitamisest.
 
-(5) Erinevalt käesoleva paragrahvi lõikes 4 nimetatud tähtajast säilitatakse järgmisi tervishoiuteenuse osutamist tõendavaid andmeid järgmiselt:
+(5) Erinevalt käesoleva paragrahvi lõikes 4 nimetatud tähtajast säilitab tervishoiuteenuse osutaja järgmisi tervishoiuteenuse osutamist tõendavaid andmeid järgmiselt:
 
 - 1) õpilase tervisekaardi andmeid viis aastat kooli lõpetamisest või koolist lahkumisest, samuti kiirabikaardi andmeid ja saatekirja ning saatekirja vastust viis aastat andmete kinnitamisest;
 
@@ -28,7 +28,11 @@
 
 - 4) lahangu protokolli andmeid 30 aastat andmete kinnitamisest;
 
-- 5) verekaardi, transfusiooniprotokolli ja transfusioonijärgse reaktsiooni protokolli andmeid 30 aastat isiku surmast.
+- 5) verekaardi, transfusiooniprotokolli ja transfusioonijärgse reaktsiooni protokolli andmeid 30 aastat isiku surmast;
+
+- 6) tervishoiuteenuse osutamise raames toodetavaid, uuringutes taaskasutamist võimaldavaid geneetilisi toorandmeid 30 aastat andmete kinnitamisest arvates.
+
+(5¹) Tervishoiuteenuse osutaja ei pea järgima käesolevas paragrahvis sätestatud säilitamistähtaega, kui andmeid kogutakse tervise infosüsteemi ja tervishoiuteenuse osutaja on need sinna edastanud.
 
 (6) Digitaalselt säilitatavate andmete töötlemisel määratakse logide säilitamise tähtaeg käesoleva paragrahvi lõike 3 alusel sätestatud ministri määruses.
 

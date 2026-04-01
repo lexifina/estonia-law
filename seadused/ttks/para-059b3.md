@@ -1,4 +1,4 @@
-# § 59³. Tervise infosüsteemi andmetele juurdepääsu võimaldamine
+# § 59³. Tervise infosüsteemi andmetele juurdepääsu võimaldamine ja tasu
 
 (1) Patsiendil on juurdepääs oma isikuandmetele tervise infosüsteemis. Patsiendi elu või tervise kaitseks võib tervishoiuteenuse osutaja andmete infosüsteemi edastamisel määrata kuni kuuekuulise tähtaja, mille jooksul saab patsient esmakordselt tutvuda isikuandmetega ainult tervishoiutöötaja vahendusel.
 
@@ -26,15 +26,17 @@
 
 - 7) radioloogia tehnikul;
 
+- 7¹) geeninõustajal;
+
 - 8) käesoleva seaduse § 30 lõikes 3² nimetatud isikul.
 
 (2²) Käesoleva paragrahvi lõikes 2¹ nimetatud isikute ja käesoleva seaduse § 3 lõikes 6 nimetatud isikute juurdepääsu ulatuse tervise infosüsteemis olevatele isikuandmetele määrab valdkonna eest vastutav minister määrusega.
 
 (3) Patsiendil on õigus keelata käesoleva paragrahvi lõigetes 2 ja 2¹ nimetatud isikute juurdepääs tervise infosüsteemis olevatele isikuandmetele.
 
-(4) Patsiendi väljendatud tahte alusel on tervishoiuteenuse osutajal kohustus kohe keelata juurdepääs tervise infosüsteemis olevatele patsiendi isikuandmetele.
+(4) Patsiendi väljendatud tahte alusel on tervishoiuteenuse osutajal kohustus kohe keelata juurdepääs tervise infosüsteemis olevatele patsiendi isikuandmetele, välja arvatud juhul, kui infosüsteemi põhimääruses ei ole sätestatud teisiti.
 
-(5) Riikliku ekspertiisiasutuse kohtuarsti eksperdil ja riiklikult tunnustatud või riikliku ekspertiisiasutuse või tema lepingupartneri kohtupsühhiaatria eksperdil on juurdepääs tervise infosüsteemis olevatele isikuandmetele kohtuarstliku ekspertiisi ning kohtupsühhiaatria ekspertiisi tegemiseks.
+(5) Riikliku ekspertiisiasutuse kohtuarstil või selle asutuse lepingulisel arstil on juurdepääs tervise infosüsteemis olevatele isikuandmetele kohtuarstliku lahangu, kohtuarstliku ekspertiisi ja kohtupsühhiaatria ekspertiisi tegemiseks ning registreeritud eraeksperdil kohtupsühhiaatria ekspertiisi tegemiseks. Riikliku ekspertiisiasutuse DNA-eksperdil on juurdepääs tervise infosüsteemi geneetilistele andmetele surnu isiku tuvastamiseks, kui isikut ei ole õnnestunud tuvastada muul viisil.
 
 (5¹) [Kehtetu]
 
