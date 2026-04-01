@@ -22,15 +22,17 @@
 
 - 1) taotlus taotleja kontaktandmetega, sealhulgas telefoninumber, elektronposti aadress ja postiaadress;
 
-- 2) juhiluba, kui see ei ole kantud Eesti liiklusregistrisse;
+- 2) juhiluba, kui see ei ole kantud Eesti liiklusregistrisse.
 
 - 3) [Kehtetu]
 
 - 4) [Kehtetu]
 
-- 5) isikut tõendavate dokumentide seaduse § 15 lõike 7 alusel kehtestatud nõuetele vastav foto.
+- 5) [Kehtetu]
 
 (4) Taotlejalt ei või nõuda ning taotleja ei pea esitama andmeid, mis on kantud seaduse alusel asutatud andmekogusse, välja arvatud taotlejat tuvastada võimaldavad andmed ja taotleja kontaktandmed. Keeld kehtib ka andmete suhtes, mida on võimalik tasuta saada Euroopa Majanduspiirkonna lepinguriigi asjaomasest registrist või tasu eest, kui taotleja kinnitab, et kannab nimetatud andmete hankimise kulud.
+
+(4¹) Teenindajakaardile kantakse seda taotlenud isiku foto digitaalselt ja foto saamiseks on teenindajakaardi andjal õigus esitada päring isikut tõendavate dokumentide andmekogusse.
 
 (5) Enne taotluse esitamist peab taksoveoloa, sõidukikaardi ja teenindajakaardi kinnitamise taotleja tasuma riigilõivu, välja arvatud juhul, kui selle dokumendi andja või kinnitaja on mittetulundusühing või piirkondlik ühistranspordikeskus.
 
