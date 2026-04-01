@@ -20,9 +20,9 @@
 
 - 5) patsiendiohutuse andmekogusse juhtumi kohta esitatavad andmed.
 
-(6) Patsiendiohutusjuhtumit tõendavaid dokumente võib luua ja säilitada digitaalselt. Paberdokumendid, mis on digiteeritud, võib enne tähtaega hävitada, kui on tagatud nende terviklikkuse ja autentsuse säilimine ettenähtud säilitustähtaja jooksul.
+(6) Patsiendiohutusjuhtumit tõendavaid dokumente ja andmestikke võib luua ja säilitada digitaalselt. Paberdokumendid, mis on digiteeritud, võib enne tähtaega hävitada, kui on tagatud nende terviklikkuse ja autentsuse säilimine ettenähtud säilitustähtaja jooksul.
 
-(7) Patsiendiohutusjuhtumit tõendavaid dokumente säilitatakse 30 aastat patsiendiohutusjuhtumi registreerimisest arvates.
+(7) Patsiendiohutusjuhtumit tõendavaid dokumente ja andmestikke säilitatakse 30 aastat patsiendiohutusjuhtumi registreerimisest arvates.
 
 (8) Tervishoiuteenuse osutaja:
 

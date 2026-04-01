@@ -14,10 +14,12 @@
 
 - 2) vastavalt nakkushaiguste ennetamise ja tõrje seaduse alusel kehtestatud nakkushaiguste loetelule andmed kohtuarstlikul lahangul avastatud nakkushaiguste kohta.
 
-(1²) Patsiendil on õigus edastada tervise infosüsteemi isikuandmeid teenuste pakkumiseks ja temaga ühenduse võtmiseks, samuti parema tervishoiuteenuse saamiseks ja terviseseisundi hindamiseks, sealhulgas tarkvaralahenduse kasutamiseks vastavalt käesoleva seaduse § 59¹ lõike 3 alusel kehtestatud tervise infosüsteemi põhimääruses sätestatule.
+(1²) Patsiendil on õigus edastada tervise infosüsteemi isikuandmeid, sealhulgas eriliigilisi isikuandmeid, teenuste pakkumiseks ja temaga ühenduse võtmiseks, parema tervishoiuteenuse saamiseks ja terviseseisundi hindamiseks, sealhulgas tarkvaralahenduse kasutamiseks ja kutsete saamiseks.
 
 (1³) Tervishoiuteenuse osutajal on õigus edastada tervise infosüsteemi isikuandmeid tarkvaralahenduse kasutamiseks vastavalt käesoleva seaduse § 59¹ lõike 3 alusel kehtestatud tervise infosüsteemi põhimääruses sätestatule.
 
-(2) Valdkonna eest vastutav minister kehtestab määrusega tervise infosüsteemi edastatavate dokumentide andmekoosseisud ning nende esitamise tingimused ja korra.
+(1⁴) Geenivaramu vastutav töötleja on kohustatud isiku sellekohase tahteavalduse saamise järel edastama tervise infosüsteemi geenivaramu geenidoonori geneetilised andmed ja nendega seotud andmed tervise infosüsteemi põhimääruses sätestatud korras.
+
+(2) Valdkonna eest vastutav minister kehtestab määrusega tervise infosüsteemi edastatavate dokumentide ja andmestike andmekoosseisud ning nende esitamise tingimused ja korra.
 
 (3) Meditsiiniliste ülesvõtete liigid, neile esitatavad infotehnoloogilised nõuded ning kättesaadavaks tegemise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.

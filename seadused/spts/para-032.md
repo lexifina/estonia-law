@@ -37,3 +37,5 @@
 (6) Surma põhjuste registri vastutav töötleja on Sotsiaalministeerium.
 
 (7) Registri andmeid säilitatakse tähtajatult.
+
+(8) Eraelu kaitseks kehtib surma põhjuste registris isikuandmetele juurdepääsu piirang tähtajatult.
