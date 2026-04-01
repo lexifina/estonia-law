@@ -71,3 +71,5 @@
 (31) Käesoleva seaduse 2026. aasta 1. jaanuaril jõustunud ajutise töövõimetuse hüvitise ülempiiri puudutavaid muudatusi rakendatakse alates 2026. aasta 1. jaanuarist toimunud kindlustusjuhtumite puhul avatud uutele töövõimetuslehtedele.
 
 (32) Kui rasedale või emapuhkuse õigust omavale isikule kirjutatakse välja tööst keeldumise tõttu haigusleht enne 2026. aasta 1. jaanuari, kohaldatakse tema kindlustusjuhtumile käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni.
+
+(33) Käesoleva seaduse § 60 lõike 1 punkti 7 kohaldatakse alates 2026. aasta 1. aprillist toimunud kindlustusjuhtumite puhul avatud uutele töövõimetuslehtedele.

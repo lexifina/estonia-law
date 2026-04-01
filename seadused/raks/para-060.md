@@ -10,9 +10,11 @@
 
 - 4) kindlustatud isik ei ilmu määratud ajal tervishoiutöötaja vastuvõtule ilma mõjuva põhjuseta;
 
-- 5) kindlustatud isik saab ajutise töövõimetuse aja eest sotsiaalmaksuseaduse § 2 lõike 1 punktis 1 või 3 nimetatud sotsiaalmaksuga maksustatavat tulu või ettevõtlustulu lihtsustatud maksustamise seaduse alusel maksustatavat tulu.
+- 5) kindlustatud isik saab ajutise töövõimetuse aja eest sotsiaalmaksuseaduse § 2 lõike 1 punktis 1 või 3 nimetatud sotsiaalmaksuga maksustatavat tulu või ettevõtlustulu lihtsustatud maksustamise seaduse alusel maksustatavat tulu;
 
 - 6) [Kehtetu]
+
+- 7) kindlustatud isikul tekib kindlustuskaitse käesoleva seaduse § 5 lõike 2 punkti 6 alusel.
 
 (1¹) Käesoleva paragrahvi lõike 1 punktis 5 ja lõikes 2 nimetatud piirang ei kehti juhul, kui kindlustatud isik saab töötasu töötervishoiu ja tööohutuse seaduse § 12⁴ või 12⁵ alusel.
 
