@@ -10,7 +10,9 @@
 
 - 2) nõuded kaitselennunduse õhusõidukile, selle lennukõlblikkusele ja jätkuvale lennukõlblikkusele, hooldamisele, käitamisele ja lennutegevusele ning nendega seotud isikutele ja koolitustele;
 
-- 3) lennuväljad ja nende osad ning varustus, töötajad ja organisatsioonid, mida kontrollib ja kasutab Kaitseministeeriumi valitsemisala valitsusasutus või Kaitseliit;
+- 3) [Kehtetu]
+
+- 3¹) nõuded kaitselennunduse lennuväljale ja kopteriväljakule ning nende osadele ja varustusele ning töötajatele ja organisatsioonidele;
 
 - 4) operatiivse lennuliikluse lennureeglid;
 

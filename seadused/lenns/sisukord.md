@@ -10,7 +10,7 @@
 
 5. peatükk ÕHUSÕIDUKI MEHITAMINE JA KAPTENI KOHUSTUSED ÕHUSÕIDUKI PARDAL
 
-6. peatükk LENNUVÄLJAD, KOPTERIVÄLJAKUD, AERONAVIGATSIOONISEADMED, LENNULIIKLUSE KORRALDAMISE JA AERONAVIGATSIOONITEENUSE OSUTAJAD NING LENNUPROTSDEUURIDE VÄLJATÖÖTAJAD
+6. peatükk LENNUVÄLJAD, KOPTERIVÄLJAKUD, LENNULIIKLUSE KORRALDAMISE JA AERONAVIGATSIOONITEENUSE OSUTAJAD NING LENNUPROTSDEUURIDE VÄLJATÖÖTAJAD
 
 7. peatükk LENNUTEGEVUS
 
@@ -23,6 +23,8 @@
 - 1. jagu Kaitselennunduse load ja sertifikaadid ning nende andmine ja tunnustamine
 
 - 2. jagu Kaitselennunduse õhusõiduki lennukõlblikkus, lennundusjulgestusnõuded ning reisijate- ja kaubavedu
+
+- 3. jagu Kaitselennunduse lennuvälja ja kopteriväljaku lähiümbrus
 
 8. peatükk LENNUOHUTUST MÕJUTAVAD JUHTUMID
 

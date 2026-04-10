@@ -10,7 +10,7 @@
 
 - 1) taotleja ei vasta komisjoni rakendusmääruses (EL) 2017/373 sätestatud nõuetele;
 
-- 2) teenuse osutamiseks kasutataval aeronavigatsiooniseadmel puudub kehtiv aeronavigatsiooniseadme sertifikaat;
+- 2) teenuse osutamiseks kasutatavad lennuliikluse korraldamise ja aeronavigatsiooniteenuste süsteemid ning koostisosad ei vasta komisjoni delegeeritud määruses (EL) 2023/1768, millega kehtestatakse lennuliikluse korraldamise / aeronavigatsiooniteenuste süsteemide ja lennuliikluse korraldamise / aeronavigatsiooniteenuste koostisosade sertifitseerimise ja deklareerimise üksikasjalikud eeskirjad (ELT L 228, 15.09.2023, lk 1–18), sätestatud nõuetele;
 
 - 3) taotluses on esitatud ebaõigeid andmeid.
 

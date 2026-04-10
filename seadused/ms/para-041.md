@@ -6,6 +6,8 @@
 
 - 2) metsaregistrisse kandmata oluliste metsakahjustuste kohta.
 
+(1¹) Keskkonnaametile võib metsateatise esitada lennundusseaduse § 35² lõike 6 alusel lennuvälja käitaja ja § 46⁴⁰ lõike 7 alusel lennuvälja valdaja.
+
 (2) Käesoleva seaduse tähenduses loetakse mets oluliselt kahjustatuks, kui kahjustuse tõttu on:
 
 - 1) metsauuendusalal või noorendiku arenguklassis olevas puistus metsauuendamisel kasutada lubatud puuliikide elujõuliste puude arv väiksem kui metsa uuenenuks lugemiseks nõutav minimaalne puude arv;

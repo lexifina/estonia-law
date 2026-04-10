@@ -10,7 +10,7 @@
 
 - 3) asub väljaspool käesoleva lõike punktides 1 ja 2 nimetatud alasid, kuid kujutab ohtu lennuliiklusele.
 
-(3) Kui lennutakistus avaldab mõju ohutule lennuliiklusele või lennujuhtimis- ja raadionavigatsiooniseadmete tööle, seab Transpordiamet piirangud lennuvälja käitamistingimustele ja võib nõuda lennuvälja või kopteriväljaku käitajalt lennutakistuse markeerimist või valgustamist 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisa 14 peatükis 6 kehtestatud nõuete kohaselt.
+(3) Kui lennutakistus avaldab mõju ohutule lennuliiklusele või lennuliikluse korraldamise ja aeronavigatsiooniteenuste süsteemide ning koostisosade tööle, seab Transpordiamet piirangud lennuvälja käitamistingimustele ja võib nõuda lennuvälja või kopteriväljaku käitajalt lennutakistuse markeerimist või valgustamist 1944. aasta Chicago rahvusvahelise tsiviillennunduse konventsiooni lisa 14 peatükis 6 kehtestatud nõuete kohaselt.
 
 (4) Lennutakistuse omanikul on lennutakistuse markeerimise või valgustamise talumise kohustus.
 

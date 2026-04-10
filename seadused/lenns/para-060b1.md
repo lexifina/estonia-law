@@ -8,9 +8,9 @@
 
 - 1¹) lennuettevõtja lennutegevusloa Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1008/2008 sätestatud nõuetele vastavuse üle;
 
-- 2) ehitiste ning lennuväljade ja kopteriväljakute lennuohutusnõuetele vastavuse üle;
+- 2) ehitiste ning lennuväljade ja kopteriväljakute lennuohutusnõuetele vastavuse üle, välja arvatud kaitselennunduses;
 
-- 3) lennuliikluse korraldamise teenuse osutaja, aeronavigatsiooniteenuse osutaja ja lennuprotseduuride väljatöötaja üle;
+- 3) lennuliikluse korraldamise teenuse osutaja, aeronavigatsiooniteenuse osutaja, lennuprotseduuride väljatöötaja ning lennuliikluse korraldamise ja aeronavigatsiooniteenuste süsteemide ning koostisosade üle;
 
 - 3¹) mehitamata õhusõidukite liikluse korraldamise teenuse osutaja üle;
 
