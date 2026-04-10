@@ -14,7 +14,7 @@
 
 (6¹) Transpordiametil on õigus lennuvälja käitaja taotlusel teha põhjendatud juhul erand käesoleva paragrahvi lõikes 6 sätestatud lennuvälja kaitsevööndi mõõtmete vähendamiseks, kui sellega on tagatud samaväärne lennuliikluse ohutus. Lennuvälja käitaja lisab taotlusele riskianalüüsi.
 
-(7) Lennuvälja lähiümbruse mõõtmed ja kõrguspiirangud sõltuvad lennuraja pikkusest, lennutegevuse laadist ning lennuvälja varustatusest lennujuhtimis- ning raadionavigatsiooniseadmetega. Kopteriväljaku lähiümbruse mõõtmed ning kõrguspiirangud sõltuvad kopteri lennuklassist, lennutegevuse laadist ja kopteriväljaku varustatusest lennujuhtimis- ning raadionavigatsiooniseadmetega. Täpsed lähiümbruse mõõtmed ja kõrguspiirangud kehtestab Transpordiamet, arvestades käesoleva paragrahvi lõike 8 alusel kehtestatud lähiümbruse mõõtmeid ja kõrguspiirangute miinimum- ja maksimummõõtmeid.
+(7) Lennuvälja lähiümbruse mõõtmed ja kõrguspiirangud sõltuvad lennuraja pikkusest, lennutegevuse laadist ning lennuvälja varustatusest lennuliikluse korraldamise ja aeronavigatsiooniteenuste süsteemide ning koostisosadega. Kopteriväljaku lähiümbruse mõõtmed ning kõrguspiirangud sõltuvad kopteri lennuklassist, lennutegevuse laadist ja kopteriväljaku varustatusest lennuliikluse korraldamise ja aeronavigatsiooniteenuste süsteemide ning koostisosadega. Täpsed lähiümbruse mõõtmed ja kõrguspiirangud kehtestab Transpordiamet, arvestades käesoleva paragrahvi lõike 8 alusel kehtestatud lähiümbruse mõõtmeid ja kõrguspiirangute miinimum- ja maksimummõõtmeid.
 
 (7¹) Transpordiamet edastab kehtestatud lähiümbruse mõõtmed Maa- ja Ruumiametile maakatastrisse kandmiseks. Lähiümbruse mõõtmeid peab kohalik omavalitsus arvestama üld- ja detailplaneeringute koostamisel.
 

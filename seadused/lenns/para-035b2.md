@@ -1,8 +1,8 @@
-# § 35². Lennuvälja kaitsevööndis keelatud tegevused
+# § 35². Lennuvälja kaitsevööndis tegutsemine
 
 (1) Lennuvälja kaitsevööndis asuva kinnisasja valdaja ei tohi oma tegevuse või tegevusetusega takistada lennuvälja sihtotstarbelist kasutamist, halvendada lennuvälja seisundit ega ohustada liiklust.
 
-(2) Lennuvälja kaitsevööndis hooldatakse metsa ja muud puittaimestikku vastavalt Transpordiameti poolt kinnitatud hoolduskavale.
+(2) Lennuvälja kaitsevööndis ja takistuste piirangupinna tagamisel tehakse puude ja muu puittaimestiku raiet Transpordiameti kinnitatud hoolduskava kohaselt.
 
 (3) Lennuvälja kaitsevööndis on keelatud:
 
@@ -28,16 +28,26 @@
 
 - 11) põlevmaterjalide ladustamine üle 3000 kuupmeetri ilma Transpordiametiga kooskõlastamata;
 
-- 12) seadmete paigaldamine, mille töö võib segada lennujuhtimis- ja raadionavigatsiooniseadmete tööd;
+- 12) seadmete paigaldamine, mille töö võib segada lennuliikluse korraldamise ja aeronavigatsiooniteenuste süsteemide ning koostisosade tööd;
 
 - 13) uute elamurajoonide ja ühiskasutusega hoonete ehitamine (näiteks koolid, lasteaiad, haiglad ja ärihooned).
 
-(4) Lennuvälja kaitsevööndis takistuste piirangupinna tagamiseks annab kinnisasja omanikule nõusoleku metsa raadata valdkonna eest vastutav minister või tema volitatud isik, arvestades Transpordiameti või vastava lennuvälja omaniku või käitaja kirjalikku põhjendatud seisukohta ja kaitsevööndi hoolduskava.
+(4) [Kehtetu]
 
-(5) Kui kaitsevööndis kasvav mets takistab lennuliikluse ohutuse tagamiseks vajalikku nähtavust ega taga takistustevaba piirangupinda ning kinnisasja omanik keeldub taotlemast metsa raadamiseks nõusolekut ja metsa raadamast, samuti juhul, kui lennuliikluse ohutuse tagamiseks vajalikku nähtavust takistab muu puittaimestik, mis ei ole mets metsaseaduse tähenduses, ja kinnisasja omanik keeldub seda puittaimestikku raiumast, on lennuvälja omanikul või käitajal õigus pöörduda seisukoha saamiseks Transpordiameti poole.
+(4¹) Kui lennuvälja kaitsevööndis kasvav puu või muu puittaimestik takistab lennuliikluse ohutuse tagamiseks vajalikku nähtavust või ei taga takistuste piirangupinda, edastab lennuvälja käitaja kinnisasja omanikule teate, milles on märgitud puude või muu puittaimestiku raie vajadus ja kohustuse täitmise tähtaeg. Teavitusele lisatakse kaitsevööndi kinnitatud hoolduskava.
 
-(6) Kui Transpordiamet hindab metsa raadamise lennuliikluse ohutuse tagamiseks vajalikuks, on Transpordiametil õigus nõuda kinnisasja asukohajärgselt keskkonnateenistuselt metsa raadamiseks nõusoleku andmist lennuvälja omanikule või käitajale. Kui Transpordiamet hindab muu puittaimestiku likvideerimise lennuliikluse ohutuse tagamiseks vajalikuks, on lennuvälja omanikul õigus see puittaimestik likvideerida.
+(4²) Kui lennuvälja kaitsevööndis asuval metsamaal on vaja teha puude või muu puittaimestiku raiet, lähtutakse raieliigi valikul metsaseaduses sätestatust. Kui raieliik eeldab metsateatise esitamist, peab kinnisasja omanik esitama metsaseaduses sätestatud korras ja tingimustel metsateatise kavandatava raie kohta lennuvälja käitaja esitatud teates ettenähtud tähtaja jooksul. Kui puude või muu puittaimestiku raiet on vaja teha mittemetsamaal, peab kinnisasja omanik korraldama raie, lähtudes kohaliku omavalitsuse kehtestatud raieloa tingimustest ja korrast.
 
-(7) Lennuliikluse ohutuse tagamiseks lennuvälja kaitsevööndis metsa raadamise või muu puittaimestiku likvideerimise korral on kaitsevööndis asuva kinnisasja omanikul õigus lennuvälja omanikult või käitajalt nõuda varalise kahju hüvitamist.
+(5) Lennuvälja omanikul või käitajal on õigus pöörduda seisukoha saamiseks Transpordiameti poole, kui:
 
-(8) Kaitsevööndis asuva metsa raadamise või muu puittaimestiku likvideerimise ulatus, maht ja liik määratakse hoolduskavas, milles võimaluse korral arvestatakse metsaomaniku huvidega.
+- 1) kaitsevööndis asuval metsamaal kasvavad puud takistavad lennuliikluse ohutuse tagamiseks vajalikku nähtavust või ei taga takistuste piirangupinda ja kinnisasja omanik ei esita puude raie kohta metsateatist ega raiu puid lennuvälja käitaja antud tähtaja jooksul;
+
+- 2) kaitsevööndis asuval mittemetsamaal kasvav puu või muu puittaimestik takistab lennuliikluse ohutuse tagamiseks vajalikku nähtavust või läbib piirangupinda ja kinnisasja omanik keeldub raiet tegemast.
+
+(6) Kui Transpordiamet annab seisukoha, milles hindab puude raie lennuliikluse ohutuse tagamiseks vajalikuks, on lennuvälja käitajal õigus esitada Keskkonnaametile metsamaal olevate puude raieks metsateatis. Kui Transpordiamet hindab mittemetsamaal olevate puude või muu puittaimestiku raie lennuliikluse ohutuse tagamiseks vajalikuks, on lennuvälja käitajal õigus korraldada raie ise, lähtudes kohaliku omavalitsuse kehtestatud raieloa tingimustest ja korrast.
+
+(7) Kui lennuliikluse ohutuse tagamiseks lennuvälja kaitsevööndis ja takistuste piirangupinnas likvideeritakse puid või muud puittaimestikku, on kaitsevööndis asuva kinnisasja omanikul õigus lennuvälja käitajalt nõuda varalise kahju hüvitamist.
+
+(7¹) Kui kinnisasja omanik on käesoleva paragrahvi lõikes 4² nimetatud juhul kohustatud raie läbiviimiseks tasuma metsaseaduse § 32 lõike 4 kohaselt raadamisõiguse tasu ja § 41 lõike 5¹ kohaselt metsateatise läbivaatamise eest riigilõivu või kui lennuvälja käitaja esitab käesoleva paragrahvi lõike 6 alusel metsateatise ise, kannab kinnisasja omaniku eest need kulud lennuvälja käitaja.
+
+(8) Kaitsevööndis ja takistuste piirangupinnas asuvate puude või muu puittaimestiku likvideerimise ulatus, maht ja liik määratakse hoolduskavas, milles võimaluse korral arvestatakse kinnisasja omaniku huvidega.
