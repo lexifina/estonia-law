@@ -4,7 +4,7 @@
 
 (2) Eriline tuvastusmeede on:
 
-- 1) daktüloskopeerimine,
+- 1) daktüloskopeerimine;
 
 - 2) isiku või tema kehaosa fotografeerimine või filmimine;
 
