@@ -10,14 +10,14 @@
   "title": "Elektrituruseaduse ja teiste seaduste muutmise seadus",
   "initiated": "2026-04-20",
   "active_stage": "VASTU_VOETUD",
-  "active_status": "SAADETUD_VABARIIGI_PRESIDENDILE",
+  "active_status": "VALJAKUULUTATUD",
   "proceeding_status": "PROCESSED",
-  "status_date": "2026-11-25",
+  "status_date": "2026-12-08",
   "leading_committee": "Majanduskomisjon",
   "amendments_deadline": "2026-11-04T17:15:00",
   "uuid": "9aa6adac-e716-4dbf-a80e-990bc41dbd35",
   "source": "https://api.riigikogu.ee/api/volumes/drafts/9aa6adac-e716-4dbf-a80e-990bc41dbd35",
   "listing": "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
-  "status_as_of": "2026-11-26",
+  "status_as_of": "2026-12-09",
   "text_status": "metadata only; texts, readings and votes at the source link"
 }
