@@ -1,6 +1,6 @@
 # § 61. Mürataseme mõõtmise, määramise ja hindamise meetodid
 
-(1) Mürataseme mõõtmise, määramise ja hindamise meetodid kehtestab valdkonna eest vastutav minister määrusega.
+(1) Välisõhus leviva müra taseme mõõtmise, määramise ja hindamise meetodid ning normtasemete hindamise asukohad kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Mürataseme mõõtmisel peavad mõõtetulemused olema tõendatult jälgitavad mõõteseaduse tähenduses.
 
