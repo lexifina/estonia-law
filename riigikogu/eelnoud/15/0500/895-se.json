@@ -10,14 +10,14 @@
   "title": "Võlaõigusseaduse muutmise seadus",
   "initiated": "2026-04-23",
   "active_stage": "VASTU_VOETUD",
-  "active_status": "VALJAKUULUTATUD",
+  "active_status": "AVALDATUD_RIIGITEATAJAS",
   "proceeding_status": "PROCESSED",
-  "status_date": "2026-11-12",
+  "status_date": "2026-12-07",
   "leading_committee": "Õiguskomisjon",
   "amendments_deadline": "2026-09-30T17:15:00",
   "uuid": "794fe105-a6b9-4bbb-aaa2-eac8201c112d",
   "source": "https://api.riigikogu.ee/api/volumes/drafts/794fe105-a6b9-4bbb-aaa2-eac8201c112d",
   "listing": "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
-  "status_as_of": "2026-11-16",
+  "status_as_of": "2026-12-08",
   "text_status": "metadata only; texts, readings and votes at the source link"
 }
