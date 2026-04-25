@@ -52,4 +52,4 @@
 
 (7) Käesoleva paragrahvi lõikeid 3, 5 ja 6 ei kohaldata füüsilisele isikule, kes ei ole registreeritud füüsilisest isikust ettevõtjana, ega julgeolekuasutuste seaduse §-s 5 nimetatud julgeolekuasutusele.
 
-(8) Maksuhaldur avaldab oma veebilehel maksualase teabevahetuse seaduse §-de 20⁵ ja 20⁶ kohaselt esitatud andmed hiljemalt andmete esitamisele järgneva kuu 10. kuupäeval.
+(8) Maksuhaldur avaldab oma veebilehel maksualase teabevahetuse seaduse §-de 20⁵ ja 20⁶ kohaselt esitatud andmed hiljemalt andmete esitamise tähtpäevale järgneva aasta 31. jaanuariks.
