@@ -14,4 +14,6 @@
 
 - 5) toimingu sooritamise planeeritav aeg.
 
+(2¹) Maksualase teabevahetuse seaduse §-s 20¹ nimetatud eelotsuse taotlemise korral märgitakse taotluses taotleja ja sellise isiku maksukohustuslasena registreerimise number, keda eelotsus tõenäoliselt puudutab, kui tegemist ei ole Eesti residendiga tulumaksuseaduse § 6 tähenduses.
+
 (3) Maksuhalduri nõudmisel esitab taotleja kõik olemasolevad kavandatava toimingu sooritamiseks olulised dokumendid, samuti dokumentide kavandid.
