@@ -20,7 +20,7 @@
 
 (6) Müra vähendamise tegevuskavas toodud müra vähendamise eesmärgid ja prioriteetsed tegevused on osa kohaliku omavalitsuse arengukavast.
 
-(7) Kohaliku omavalitsuse üksus esitab mürakaardi ja müra vähendamise tegevuskava teadmiseks Terviseametile.
+(7) [Kehtetu]
 
 (8) Välisõhu mürakaardi ja müra vähendamise tegevuskava koostamise menetlusele kohaldatakse haldusmenetluse seaduses avatud menetluse kohta sätestatut.
 
