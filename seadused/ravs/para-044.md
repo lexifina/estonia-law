@@ -36,7 +36,7 @@
 
 - 5) tagama püsiva ja piisava ravimite valiku ning kiire kohaletoimetamise Eesti piires;
 
-- 5¹) tagama sama toimeainega ravimite turustamise korral eelisjärjekorras selliste ravimite hankimise ja kättesaadavuse, mille kohta on ravikindlustuse seaduse alusel sõlmitud hinnakokkulepe, välja arvatud ravimite hulgimüügi tegevusloa omaja, kes turustab ainult ühe müügiloa hoidja ravimeid;
+- 5¹) tagama sama toimeainega ravimite turustamise korral eelisjärjekorras selliste ravimite hankimise ja kättesaadavuse, mille kohta on ravikindlustuse seaduse § 42 lõike 4 alusel sõlmitud hinnakokkulepe, välja arvatud ravimite hulgimüügi tegevusloa omaja, kes turustab ainult ühe müügiloa hoidja ravimeid;
 
 - 5²) võimaldama odavama, müügiloaga käsimüügiravimi hulgimüügi korras turustamise, kui müügiloa hoidja ravimi turustamise sooviga tema poole pöördub;
 

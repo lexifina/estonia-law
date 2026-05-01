@@ -50,4 +50,6 @@
 
 - 4) ravimite väljakirjutamise õiguse piiramine kindlustatud isiku tervise huvides või ravimi väljakirjutamise põhjendatuse tagamiseks;
 
+- 4¹) ravimi määramisel soost, vanusest või meditsiinilisest eripärast tingitud vajaduse arvestamine;
+
 - 5) ravikindlustusraha efektiivse ja otstarbeka kasutamise tagamine.

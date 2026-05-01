@@ -8,7 +8,7 @@
 
 - 1) rakendatakse proportsionaalset ja fikseeritud juurdehindlust;
 
-- 2) juurdehindluse piirmäär ei tohi olla suurem kui 6,40 eurot ravimpreparaadi kohta;
+- 2) juurdehindluse piirmäär ei tohi olla suurem kui 6,40 eurot ravimpreparaadi kohta ja ekstemporaalse või seeriaviisiliselt valmistatud ravimi proportsionaalse juurdehindluse piirmäär ei tohi olla suurem kui 6,40 eurot retsepti kohta;
 
 - 3) juurdehindlus eri hinnagruppide ravimitele peab looma võrdse huvitatuse kõigi ravimite käitlemiseks hulgi- ja jaemüügis;
 

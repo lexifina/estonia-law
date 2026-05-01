@@ -10,7 +10,19 @@
 
 (3) [Kehtetu]
 
-(3¹) Käesoleva paragrahvi lõike 1 punktis 2 sätestatud juhtudel ei kohaldata teavitamiskohustust müügiloata ravimile, mis ei ole mõeldud Eestis turustamiseks, ning ravimi kliinilises uuringus kasutatava uuritava ravimi ja täiendava ravimi korral, kui täiendaval ravimil on Euroopa Majanduspiirkonnas kehtiv müügiluba.
+(3¹) Käesoleva paragrahvi lõike 1 punktis 2 sätestatud juhtudel ei kohaldata teavitamiskohustust:
+
+- 1) müügiloata ravimile, mis ei ole mõeldud Eestis turustamiseks;
+
+- 2) ravimi kliinilises uuringus kasutatavale uuritavale ravimile ja täiendavale ravimile, kui täiendaval ravimil on Euroopa Majanduspiirkonnas kehtiv müügiluba;
+
+- 3) toimeainetele;
+
+- 4) hormoonidele, antibiootikumidele ja tugevatoimelistele alkaloididele, mis ei ole ravimi koostises;
+
+- 5) inim- või loomset päritolu rakkudele, kudedele ja elunditele või nendest saadud ainetele;
+
+- 6) verepreparaatidele.
 
 (3²) Käesoleva seaduse § 21 lõike 7 punktide 1 ja 2 ning lõike 7¹ alusel ravimite sisseveol kohaldatakse käesoleva paragrahvi lõike 1 punktis 2 sätestatud nõudeid, kui ravimile on Euroopa Majanduspiirkonna liikmesriigis antud müügiluba.
 

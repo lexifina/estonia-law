@@ -14,4 +14,4 @@
 
 (7) Steriilsete ravimite valmistamise õigust omav apteek võib steriilseid ravimeid teisele apteegile edasimüümiseks väljastada ekstemporaalse ravimi retsepti või tellimislehe põhjal koostatud tellimuse alusel.
 
-(8) Ravimiamet võib lubada apteegis ravimi valmistamise, manustamiseks ettevalmistamise ja jaendamise nõuetest erisusi, kui sama toimeaine ja tugevusega ravimeid Eestis ei turustata või turustatakse ebapiisavas koguses.
+(8) Ravimiamet võib lubada apteegis ravimi valmistamise, manustamiseks ettevalmistamise ja jaendamise nõuetest erisusi, kui sama toimeaine ja tugevusega ravimeid Eestis ei turustata või turustatakse ebapiisavas koguses. Ravimiamet võib ravimi ebapiisavas koguses turustamise korral või rahva tervise huvides lubada seeriaviisiliselt valmistada ja ilma retsepti või tellimisleheta väljastada ka muid kui seeriaviisiliste ravimite loetellu kantud ravimeid. Selline õigus antakse kindlaks tähtajaks.
