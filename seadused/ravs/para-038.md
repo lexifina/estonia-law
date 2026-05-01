@@ -20,4 +20,4 @@
 
 (4¹) Ravimiamet edastab andmed inimtervishoius kasutatavate ravimite ja toimeainete tootmise ning hulgimüügi tegevuslubade kohta Euroopa Parlamendi ja nõukogu direktiivi 2001/83/EÜ artikli 111 lõikes 6 nimetatud andmebaasi.
 
-(5) Ravimiamet võib anda kehtiva üldapteegi tegevusloa omajale tema sellekohase taotluse alusel erandkorras kuni üheks nädalaks loa müüa massiüritustel ja muudel erakorralistel juhtudel väljaspool tegevusloale märgitud tegutsemiskohta ravimpreparaate, mille väljastamiseks apteegis ei ole nõutav retsept (edaspidi käsimüügiravim).
+(5) [Kehtetu]
