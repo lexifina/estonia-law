@@ -1,6 +1,6 @@
 # § 41. Vanemahüvitise määr
 
-(1) Ühe kalendrikuu vanemahüvitise määr (edaspidi käesolevas peatükis hüvitise määr) on eelmise kalendriaasta 1. jaanuaril kehtinud töötasu alammäär. Ühe kalendrikuu hüvitise määr kehtestatakse igaks eelarveaastaks riigieelarvega.
+(1) Ühe kalendrikuu vanemahüvitise määr (edaspidi käesolevas peatükis hüvitise määr) on eelmise kalendriaasta 1. juulil kehtinud töötasu alammäär. Ühe kalendrikuu hüvitise määr kehtestatakse igaks eelarveaastaks riigieelarvega.
 
 (2) Ühe kalendripäeva hüvitise määra arvutamiseks jagatakse ühe kalendrikuu hüvitise määr 30-ga.
 
