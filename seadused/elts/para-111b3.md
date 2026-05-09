@@ -69,3 +69,7 @@
 (29) Enne käesoleva lõike jõustumist korraldatud vähempakkumisele kohaldatakse käesoleva seaduse § 59⁴ lõikeid 11¹–11³, kui käesolevast seadusest ei tulene teisiti.
 
 (30) Enne käesoleva lõike jõustumist korraldatud vähempakkumisele kohaldatakse käesoleva seaduse § 59⁸ lõike 4 punkti 1 vähempakkumise korraldamise ajal kehtinud redaktsiooni.
+
+(31) Käesoleva seaduse § 59² lõikes 4¹ nimetatud vähendamismäära rakendatakse tagasiulatuvalt 2026. aasta 1. jaanuarist.
+
+(32) Perioodil 2026. aasta 1. jaanuarist kuni 2026. aasta 30. aprillini tarbitud võrguteenuse tarbimismahu eest saab käesoleva seaduse § 59² lõikes 4¹ nimetatud vähendamismäära rakendamist taotleda tagasiulatuvalt alates 2026. aasta 1. maist ühekordse tagasimaksena. Tagasimakse teeb põhivõrguettevõtja.

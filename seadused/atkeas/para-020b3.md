@@ -6,7 +6,7 @@
 
 (3) Intensiivse gaasitarbimisega ettevõtja käesoleva seaduse tähenduses on ettevõtja, kes vastab kõikidele järgmistele tingimustele:
 
-- 1) ettevõtja põhitegevusala ega kõrvaltegevusala ei kuulu Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1893/2006 I lisa jao D ossa 35 „Elektrienergia, gaasi, auru ja konditsioneeritud õhuga varustamine”. Kõrvaltegevusalaks ei peeta ettevõtja põhitegevusalal toodetavate toodete tootmiseks kasutatava elektri- ja soojusenergia tootmist;
+- 1) ettevõtja põhitegevusala ega kõrvaltegevusala ei kuulu Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1893/2006 I lisa jao D ossa 35 „Elektrienergia, gaasi, auru ja konditsioneeritud õhuga varustamine”. Kõrvaltegevusalaks ei peeta ettevõtja põhitegevusalal toodetavate toodete tootmiseks kasutatava elektri- ja soojusenergia tootmist ega elektrienergia salvestamist;
 
 - 2) ettevõtjal oli energia aktsiisivabastuse loa taotlemisele vahetult eelnenud ühel kuni neljal järjestikusel majandusaastal gaasitarbimise intensiivsus keskmiselt vähemalt 13 protsenti või ettevõtjal on prognoositud gaasitarbimise intensiivsus järgmisel 12 kalendrikuul keskmiselt vähemalt 13 protsenti;
 

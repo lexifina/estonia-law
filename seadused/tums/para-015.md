@@ -38,9 +38,11 @@
 
 - 11) tulu lepinguriigi investeerimisfondi osakute või aktsiate vahetamisest investeerimisfondide seaduse § 14 lõike 3 punktis 2 või § 18 lõike 5 punktis 2 sätestatud tingimustel ja tulu investeerimisfondi osakute või muu osaluse vahetamisest investeerimisfondide ühinemise käigus;
 
-- 12) tulu taastuvast energiaallikast elektrienergia tootmiseks kasutatava kuni 15 kW netovõimsusega tootmisseadmega toodetud elektrienergia müügist.
+- 12) tulu taastuvast energiaallikast elektrienergia tootmiseks kasutatava kuni 15 kW netovõimsusega tootmisseadmega toodetud elektrienergia müügist;
 
-(4¹) Lõike 4 punktis 12 sätestatud maksuvabastust kohaldatakse ka juhul, kui nimetatud tulu on saadud elektrienergiat müüva korteriühistu liikmena ja tootmisseadme netovõimsus ei ületa 15 kW ühe liitumispunkti või 8 kW ühe korteriomandi kohta.
+- 13) tulu, mis on teenitud elektri tasakaalustamisturgudel osalemisel kuni 15 kW netovõimsusega tootmisseadmega või kuni 15 kW energiasalvestusüksusega või tarbimiskajaga, sealhulgas tasakaalustamisturgude ja elektribörsi turgude hinnavahe hüvitis.
+
+(4¹) Lõike 4 punktides 12 ja 13 sätestatud maksuvabastust kohaldatakse ka juhul, kui nimetatud tulu ja hüvitis on saadud elektrienergiat müüva või tasakaalustamisturgudel või tarbimiskajas osaleva korteriühistu liikmena ning tootmisseadme ja energiasalvestusüksuse või tarbimiskajas koormuse juhtimise netovõimsus ei ületa 15 kW ühe liitumispunkti kohta või 11 kW ühe korteriomandi kohta.
 
 (5) Tulumaksuga ei maksustata kinnisasja, elamuühistu osamaksu või hooneühistu liikmesuse võõrandamisest saadud kasu, kui:
 

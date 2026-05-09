@@ -162,4 +162,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 35) ülekandmine – elektrienergia edastamine ühendatud ülikõrgepinge- ja kõrgepingevõrgu kaudu eesmärgiga edastada elektrienergiat tarbijale või jaotusvõrguettevõtjale, välja arvatud müük;
 
-- 36) üliväike eraldatud võrk – jaotusvõrguettevõtja teeninduspiirkonnas asuv talle kuuluv võrk, millel puudub elektriline ühendus süsteemiga ja kus tarbimine oli 1996. aastal väiksem kui 1 gigavatt-tund (edaspidi GWh).
+- 36) üliväike eraldatud võrk – jaotusvõrguettevõtja teeninduspiirkonnas asuv talle kuuluv võrk, millel puudub elektriline ühendus süsteemiga ja kus tarbimine oli 1996. aastal väiksem kui 1 gigavatt-tund (edaspidi GWh);
+
+- 37) ümberpaigutumise riskiga sektor – sektor, mille Euroopa Liidu tasandi kaubanduse intensiivsuse ja elektritarbimise intensiivsuse korrutis ulatub vähemalt 0,6 protsendini ning mille kaubanduse intensiivsus ja elektritarbimise intensiivsus Euroopa Liidu tasandil on vastavalt vähemalt neli protsenti ja viis protsenti;
+
+- 38) märkimisväärse ümberpaigutumise riskiga sektor – sektor, mille Euroopa Liidu tasandi kaubanduse intensiivsuse ja elektritarbimise intensiivsuse korrutis ulatub vähemalt kahe protsendini ning mille kaubanduse intensiivsus ja elektritarbimise intensiivsus Euroopa Liidu tasandil on kummagi näitaja puhul vähemalt viis protsenti.
