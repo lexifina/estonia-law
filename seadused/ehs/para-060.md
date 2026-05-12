@@ -26,7 +26,7 @@
 
 - 12) energiamärgise andmed;
 
-- 13) võrguvaldaja või -omaniku huvipiirkonna andmed;
+- 13) võrguoperaatori või -omaniku füüsilise taristu andmed vastavalt määruse (EL) 2024/1309 artikli 6 lõikele 1;
 
 - 14) vajaduse korral muud ehitise või ehitamisega seonduvad andmed.
 
@@ -34,7 +34,7 @@
 
 (3) Ehitisregistri andmed avaldatakse ehitisregistri veebilehel. Ehitisregistri andmed tehakse kättesaadavaks X-tee kaudu.
 
-(4) Ehitisregistri veebilehe ja X-tee kaudu on juurdepääs kõikidele ehitisregistri andmetele, välja arvatud hooneregistri arhiivi andmed, täidetud ettekirjutusega seotud andmed, registrist kustutatud ehitise andmed ning sideettevõtja ja võrguvaldaja füüsilist taristut puudutav infovahetus.
+(4) Ehitisregistri veebilehe ja X-tee kaudu on juurdepääs kõikidele ehitisregistri andmetele, välja arvatud hooneregistri arhiivi andmed, täidetud ettekirjutusega seotud andmed ja registrist kustutatud ehitise andmed.
 
 (5) Ehitisregistrile andmete esitamise teatise vorminõuded ja esitamise korra kehtestab valdkonna eest vastutav minister määrusega.
 
