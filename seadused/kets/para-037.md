@@ -22,6 +22,8 @@
 
 (5³) Raadamisõiguse tasu makstakse enne raadamiseks esitatud metsateatise registreerimist metsaregistris.
 
+(5⁴) Käesoleva seaduse § 8¹ lõigetes 1¹ ja 1² nimetatud juhtudel makstakse raadamisõiguse tasu enne metsaseaduse § 41 lõikes 14¹ sätestatud tööde alustamist.
+
 (6) [Kehtetu]
 
 (7) [Kehtetu]

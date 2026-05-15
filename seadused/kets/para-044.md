@@ -16,4 +16,6 @@
 
 (3) Tasutud raadamisõiguse tasu tagastatakse osaliselt või täielikult, kui raadamiseks esitatud metsateatise registreerimisest on möödunud metsaseaduse § 41 lõikes 13 sätestatud tähtaeg või metsateatis on tunnistatud kehtetuks ja isik ei ole raadamisega alustanud või on raadanud metsateatisega lubatust väiksema pindala.
 
-(4) Käesoleva paragrahvi lõikes 3 sätestatud juhul tagastatakse raadamisõiguse tasu raadamata jäänud osa eest.
+(3¹) Käesoleva seaduse § 8¹ lõigetes 1¹ ja 1² nimetatud juhtudel tagastatakse raadamisõiguse tasu osaliselt või täielikult, kui raadamisõiguse tasu maksmise teate väljastamisest on möödunud kolm aastat ja isik ei ole raadamist alustanud või on raadanud kavandatust väiksema pindala.
+
+(4) Käesoleva paragrahvi lõigetes 3 ja 3¹ sätestatud juhtudel tagastatakse raadamisõiguse tasu raadamata jäänud osa eest.

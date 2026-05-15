@@ -57,3 +57,5 @@
 (9) Kvartalisihtide sisseraiumisel peab minimaalseks kvartali suuruseks jääma kümme hektarit.
 
 (10) Raie tegemisel harvesteriga peab selle operaatorile olema kutseseaduses ja selle alusel sätestatud korras antud harvesterioperaatori kutse 4. tase.
+
+(11) Kui raiet tehakse riigi julgeoleku, sealhulgas sõjalise riigikaitse tagamise eesmärgi täitmiseks vastavalt käesoleva seaduse § 41 lõikele 14¹, võib metsa majandamise kohta sätestatud nõuete täitmisest kõrvale kalduda.

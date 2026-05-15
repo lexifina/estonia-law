@@ -2,6 +2,10 @@
 
 (1) Raadamisõiguse tasu makstakse õiguse eest teha metsamaal raadamist. Raadamisõiguse tasu maksab metsateatise esitaja.
 
+(1¹) Kui raadamist kavandatakse metsateatist esitamata riigi julgeoleku, sealhulgas sõjalise riigikaitse tagamise eesmärgi täitmiseks riigikaitsemaal või maakatastriseaduse § 18 lõikes 1¹ sätestatud juhul muu sihtotstarbega maal või ehitusseadustiku § 115 lõigetes 1 ja 1¹ sätestatud riigikaitselise ehitise või kavandatava riigikaitselise ehitise alusel maal või selle teenindamiseks vajalikul maal, maksab raadamisõiguse tasu asjaomane valitsusasutus.
+
+(1²) Kui raadamist kavandatakse metsateatist esitamata ehitusseadustiku § 115 lõikes 1¹ sätestatud juhul eraõigusliku juriidilise isiku riigikaitselise ehitise või kavandatava riigikaitselise ehitise alusel maal või selle teenindamiseks vajalikul maal või maakatastriseaduse § 18 lõikes 1¹ sätestatud juhul muu sihtotstarbega maal, maksab raadamisõiguse tasu eraõiguslik juriidiline isik.
+
 (2) Raadamisõiguse tasu määra ja selle arvutamise metoodika kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Raadamisõiguse tasu määra kehtestamisel lähtutakse Eesti metsamaale talletatud orgaanilise süsiniku kogusest pindalaühiku kohta, metsamaa süsiniku sidumise potentsiaalist pindalaühiku kohta ja kasvuhoonegaaside heitkoguste keskmisest turuhinnast Euroopa Liidus tasumäära arvestamisele eelnenud kümne aasta jooksul.
