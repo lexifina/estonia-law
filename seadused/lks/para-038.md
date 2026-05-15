@@ -40,7 +40,9 @@
 
 - 9) olemasoleva elamu tarbeks rajatavale tehnovõrgule ja -rajatisele;
 
-- 10) Keskkonnaameti nõusolekul riigikaitselisele ehitisele.
+- 10) Keskkonnaameti nõusolekul riigikaitselisele ehitisele ehitusseadustiku § 115 lõike 1 tähenduses ega muule rajatisele riigikaitse tagamise eesmärgil;
+
+- 11) ehitusseadustiku § 115 lõikes 1¹ sätestatud riigikaitselisele ehitisele.
 
 (5) Ehituskeeld ei laiene kehtestatud detailplaneeringuga, kehtestatud üldplaneeringuga või kehtestatud tuuleparki kavandava kohaliku omavalitsuse eriplaneeringuga kavandatud:
 

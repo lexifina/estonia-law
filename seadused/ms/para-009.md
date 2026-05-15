@@ -29,3 +29,5 @@
 (8) Metsaregistri andmete regulaarseks kasutamiseks või väljastamiseks sõlmivad käesoleva paragrahvi lõikes 6 ning lõike 7 punktides 2 ja 3 nimetatud andmete saaja ja metsaregistri volitatud töötleja lepingu.
 
 (9) Metsaühistutega sõlmib metsaregistri andmete regulaarseks kasutamiseks lepingu käesoleva seaduse § 6 lõikes 3 nimetatud isik.
+
+(10) Metsaregistri vastutavale töötlejale esitatakse riigikaitsealase tegevuse korral teavet metsa kasutamise kohta, kui see on vajalik käesoleva paragrahvi lõikes 1 sätestatud metsaressursi arvestuse pidamiseks.

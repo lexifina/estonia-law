@@ -18,6 +18,8 @@
 
 (5¹) Raadamisõiguse tasu arvutatakse raadamiseks esitatud metsateatise alusel ja raadatava metsamaa pindala järgi.
 
+(5²) Käesoleva seaduse § 8¹ lõigetes 1¹ ja 1² nimetatud juhtudel arvutab Keskkonnaamet raadamisõiguse tasu raievajaduse kavandamise käigus raadatava metsamaa pindala järgi.
+
 (6) Saastetasu arvutatakse atmosfääriõhu kaitse seaduse, veeseaduse ja jäätmeseaduse kohaselt saasteainete välisõhku, veekogusse, põhjavette või pinnasesse väljutamise või kõrvaldatud jäätmete mõõdetud või arvutatud koguste järgi.
 
 (6¹) Saastetasu arvutus esitatakse:

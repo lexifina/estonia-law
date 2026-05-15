@@ -2,7 +2,7 @@
 
 (1) Metsaomanik või tema esindaja (edaspidi esitaja) esitab Keskkonnaametile metsateatise:
 
-- 1) kavandatava raie kohta, välja arvatud valgustusraie;
+- 1) kavandatava raie kohta, välja arvatud valgustusraie ja käesoleva seaduse § 28 lõikes 4 nimetatud raie, kui seda kavandatakse riigi julgeoleku, sealhulgas sõjalise riigikaitse tagamiseks;
 
 - 2) metsaregistrisse kandmata oluliste metsakahjustuste kohta.
 
@@ -30,7 +30,7 @@
 
 (8¹) Kui kavandatud raie vastab õigusaktide nõuetele, registreerib Keskkonnaamet selle metsaregistris. Kui metsateatis on esitatud paberil või e-kirjaga, saadab Keskkonnaamet metsateatise esitajale raie registreerimise kohta registriväljavõtte.
 
-(8²) Kui seadusega on ette nähtud raadamise eest maksta raadamisõiguse tasu, registreeritakse metsateatis metsaregistris pärast tasu maksmist.
+(8²) Kui seadusega on ette nähtud raadamise eest maksta raadamisõiguse tasu, registreeritakse metsateatis metsaregistris pärast tasu maksmist. Kui raadamist kavandatakse käesoleva paragrahvi lõikes 14¹ sätestatud eesmärgil, makstakse raadamisõiguse tasu pärast Keskkonnaametilt raadamisõiguse tasu maksmise teate saamist.
 
 (9) [Kehtetu]
 
@@ -48,6 +48,8 @@
 
 (13³) Kui riigilõiv on tasumata pärast kümne päeva möödumist metsateatise registreerimisest metsaregistris, muutub metsateatis kehtetuks.
 
-(14) Metsateatist esitamata võib metsaomanik raiuda kuni 20 tihumeetrit puitu kinnisasja kohta aastas.
+(14) Metsateatist esitamata võib metsaomanik raiuda kuni 20 tihumeetrit puitu kinnisasja kohta aastas. Nimetatud mahupiirangu nõuet ei kohaldata käesoleva paragrahvi lõikes 14¹ sätestatud juhul.
+
+(14¹) Metsateatist esitamata võib kinnisasja omanik või valdaja raiuda metsa riigi julgeoleku, sealhulgas sõjalise riigikaitse tagamise eesmärgi täitmiseks riigikaitsemaal või maakatastriseaduse § 18 lõikes 1¹ sätestatud juhul muu sihtotstarbega maal või ehitusseadustiku § 115 lõigetes 1 ja 1¹ sätestatud riigikaitselise ehitise või kavandatava riigikaitselise ehitise alusel maal või selle teenindamiseks vajalikul maal, kui Keskkonnaamet on enne osalenud raie vajaduse kavandamisel ja mõju Natura 2000 võrgustiku alale on objektiivsete asjaolude tõttu ilmselgelt välistatud.
 
 (15) Metsakahjustust käsitleva metsateatise või muul viisil metsakahjustuse kohta informatsiooni saamise korral hindab Keskkonnaamet metsakaitseekspertiisi vajalikkust. Ekspertiisi tulemustest teavitatakse metsaomanikku 30 tööpäeva jooksul metsateatise või informatsiooni saamisest arvates.
