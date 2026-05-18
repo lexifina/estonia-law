@@ -10,14 +10,14 @@
   "title": "Veterinaarseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
   "initiated": "2026-05-18",
   "active_stage": "VASTU_VOETUD",
-  "active_status": "VALJAKUULUTATUD",
+  "active_status": "AVALDATUD_RIIGITEATAJAS",
   "proceeding_status": "PROCESSED",
-  "status_date": "2026-11-12",
+  "status_date": "2026-12-07",
   "leading_committee": "Maaelukomisjon",
   "amendments_deadline": "2026-09-30T17:15:00",
   "uuid": "f8400de0-4f02-4758-84f2-c6a9489179d7",
   "source": "https://api.riigikogu.ee/api/volumes/drafts/f8400de0-4f02-4758-84f2-c6a9489179d7",
   "listing": "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
-  "status_as_of": "2026-11-16",
+  "status_as_of": "2026-12-08",
   "text_status": "metadata only; texts, readings and votes at the source link"
 }
