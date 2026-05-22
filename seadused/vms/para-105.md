@@ -30,6 +30,10 @@
 
 - 7) kellel on Eestis viibimiseks käesoleva seaduse § 62⁵ alusel antud viisa kaugtöö tegemiseks ja kelle töökohustuste täitmine vastab sama paragrahvi lõike 2 tingimustele;
 
-- 8) kellel on Eestis viibimiseks seaduslik alus ja kelle töötamine on seotud autoriõiguse seaduse kohase sellise audiovisuaalse teose Eestis tootmisega, mis valmib Eesti ja välismaa filmitootjate koostöös ning mis Kultuuriministeeriumi või tema volitatud asutuse kinnitusel soodustab eesti kultuuri arengut ning toetab märgatavalt Eesti rahvusvahelistumist ja Eesti filmitootjate rahvusvahelist konkurentsivõimet, tingimusel et see teos ei jää Eestisse ning selle tegelik kasusaaja rahapesu ja terrorismi rahastamise tõkestamise seaduse tähenduses ei asu Eestis.
+- 8) kellel on Eestis viibimiseks seaduslik alus ja kelle töötamine on seotud autoriõiguse seaduse kohase sellise audiovisuaalse teose Eestis tootmisega, mis valmib Eesti ja välismaa filmitootjate koostöös ning mis Kultuuriministeeriumi või tema volitatud asutuse kinnitusel soodustab eesti kultuuri arengut ning toetab märgatavalt Eesti rahvusvahelistumist ja Eesti filmitootjate rahvusvahelist konkurentsivõimet, tingimusel et see teos ei jää Eestisse ning selle tegelik kasusaaja rahapesu ja terrorismi rahastamise tõkestamise seaduse tähenduses ei asu Eestis;
+
+- 9) kes viibib Eestis käesoleva seaduse § 130 alusel, tingimusel et tal oli tähtajaline elamisluba käesoleva seaduse § 118 punkti 1, 2, 3, 5, 6¹, 6², 7 või 9 alusel;
+
+- 10) kes viibib Eestis käesoleva seaduse § 130 alusel, tingimusel et tal oli tähtajaline elamisluba töötamiseks ja ta jätkab töötamist selles elamisloas kindlaks määratud tööandja juures.
 
 (5) Teise Euroopa Liidu liikmesriigi Euroopa Liidu sinise kaardi valdaja võib Eestis viibida kuni 90 päeva 180-päevase ajavahemiku jooksul selleks, et teha tööandja ärihuvides ajutist tööd, mis on otseselt seotud Euroopa Liidu sinise kaardi valdaja töökohustustega ja hõlmab ärikohtumisel, konverentsil või seminaril osalemist, ärikokkuleppega seotud läbirääkimiste pidamist, müügi- või turundustegevust, ärivõimalusega tutvumist või koolitusel osalemist.
