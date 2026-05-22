@@ -6,8 +6,8 @@
 
 - 2) Eestis töötab vähemalt 50 töötajat;
 
-- 3) on maksnud Eestis viimasel aastal tööjõumakse vähemalt üks miljon eurot ja
+- 3) on maksnud Eestis viimasel aastal tööjõumakse vähemalt üks miljon eurot.
 
-- 4) tööjõumaksude kumulatiivne kasv viimase kolme aasta jooksul on 20 protsenti.
+- 4) [Kehtetu]
 
-(2) Käesoleva paragrahvi lõike 1 punktides 1–4 nimetatud tingimused peavad olema täidetud vahetult enne välismaalasele Eestis seadusliku viibimisaluse taotlemist.
+(2) [Kehtetu]
