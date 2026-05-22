@@ -22,7 +22,7 @@
 
 - 4) [Kehtetu]
 
-- 5) äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtja töötaja, kes on osalise või puuduva töövõimega isik ning kelle eest sotsiaalmaksu maksmiseks on tööandja esitanud vastava taotluse, käesoleva paragrahvi lõikes 3 sätestatud tingimustel;
+- 5) äriühingu, mittetulundusühingu, sihtasutuse või füüsilisest isikust ettevõtja töötaja, kes on osalise või puuduva töövõimega isik, välja arvatud lühiajaliseks Eestis töötamiseks antud pikaajalise viisa alusel Eestis viibiv ja töötav välismaalane, ning kelle eest sotsiaalmaksu maksmiseks on tööandja esitanud vastava taotluse, käesoleva paragrahvi lõikes 3 sätestatud tingimustel;
 
 - 6) [Kehtetu]
 
