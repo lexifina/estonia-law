@@ -10,4 +10,8 @@
 
 (3) Välismaalasel, kellele on antud tähtajaline elamisluba töötamiseks, on lubatud Eestis töötada üksnes elamisloas kindlaks määratud tingimustel, kui käesolev seadus ei sätesta teisiti.
 
-(4) Välismaalane, kellele on antud tähtajaline elamisluba töötamiseks, võib sama tööandja juures asuda tööle teisele ametikohale tingimusel, et muud elamisloas kindlaks määratud tingimused ei muutu ning teisel ametikohal töötamiseks on nõutavad samad kutse- ja kvalifikatsiooninõuded.
+(4) [Kehtetu]
+
+(5) Kui välismaalane vahetab tööandjat käesoleva seaduse § 184¹ lõike 1 alusel, asendatakse töötamiseks antud tähtajalises elamisloas kindlaks määratud töötamise tingimused uue tööandja juures töötamise tingimustega.
+
+(6) Kui välismaalane vahetab töökohta sama tööandja juures käesoleva seaduse § 184² lõike 1 alusel, asendatakse töötamiseks antud tähtajalises elamisloas kindlaks määratud töötamise tingimused uuel töökohal töötamise tingimustega.

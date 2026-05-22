@@ -10,4 +10,10 @@
 
 (3) Töötamiseks antud tähtajalise elamisloa pikendamisel ei kohaldata Eesti Töötukassa loa nõuet.
 
-(4) Käesoleva seaduse § 185 lõikes 4 nimetatud juhul ei kohaldata Eesti Töötukassa loa nõuet.
+(4) Eesti Töötukassa loa nõuet ei kohaldata, kui välismaalane vahetab töökohta sama tööandja juures käesoleva seaduse § 184² lõike 2 alusel.
+
+(4¹) Eesti Töötukassa loa nõuet ei kohaldata, kui välismaalane on Eestis töötanud töötamiseks antud tähtajalise elamisloa alusel vähemalt 12 kuud järjest ja vahetab:
+
+- 1) tööandjat käesoleva seaduse § 184¹ lõike 1 alusel või
+
+- 2) töökohta sama tööandja juures käesoleva seaduse § 184² lõike 1 alusel.

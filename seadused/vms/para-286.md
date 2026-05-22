@@ -13,3 +13,5 @@
 (5) Käesoleva paragrahvi lõikes 4 nimetatud säilitamiskohustuse täitmiseks vajalike andmete ja dokumentide loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Kui välismaalase faktiline tegevus ei vasta talle antud või seadusest tulenevale Eestis töötamise õiguslikule alusele ja eesmärgile, on tööandja, kasutajaettevõtja, vastuvõttev üksus ja välismaalane kohustatud lähtuma neist õiguslikest alustest, millele välismaalase tegevus sisult vastab.
+
+(7) Kui tööandja rikub käesoleva seaduse § 41 lõikes 1¹ sätestatud riigilõivu sissenõudmise keeldu, hüvitab ta viivitamata sissenõutud riigilõivu välismaalasele.

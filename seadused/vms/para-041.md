@@ -18,4 +18,6 @@
 
 - 8) reisiloa andmisest keeldumise, reisiloa tühistamise ja reisiloa kehtetuks tunnistamise otsuse vaide läbivaatamine.
 
+(1¹) Kui töötamiseks antava tähtajalise elamisloa või selle pikendamise taotluse läbivaatamise riigilõivu tasub välismaalase tööandja, ei tohi ta seda välismaalaselt sisse nõuda.
+
 (2) Taotluse läbi vaatamata jätmisel riigilõivu ei tagastata.
