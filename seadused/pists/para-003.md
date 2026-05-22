@@ -1,6 +1,12 @@
 # § 3. Puuetega inimeste sotsiaaltoetuste subjekt
 
-(1) Puuetega inimeste sotsiaaltoetusi määratakse ja makstakse Eesti alalisele elanikule või tähtajalise elamisloa või tähtajalise elamisõiguse alusel Eestis elavale isikule lisakulutusi põhjustava keskmise, raske või sügava puude korral vastavalt käesoleva seaduse sätetele, välja arvatud käesoleva seaduse § 6 lõikes 1¹ sätestatud juhul toetuse maksmise korral.
+(1) Puuetega inimeste sotsiaaltoetusi määratakse ja makstakse keskmisest, raskest või sügavast puudest tingitud lisakulude hüvitamiseks ning käesoleva seaduse § 6 lõikes 1¹ sätestatud juhul puude ennetamiseks ja sellest tingitud lisakulude hüvitamiseks järgmistele isikutele:
+
+- 1) Eesti alaline elanik;
+
+- 2) tähtajalise elamisloa või elamisõiguse alusel Eestis elav välismaalane;
+
+- 3) lühiajaliseks Eestis töötamiseks antud pikaajalise viisa alusel Eestis viibiv ja töötav välismaalane.
 
 (2) Eestis viibival rahvusvahelise kaitse saajal on puuetega inimeste sotsiaaltoetuste saamise õigus Eesti alalise elanikuga võrdsetel alustel.
 

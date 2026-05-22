@@ -32,6 +32,8 @@
 
 (2) Puuduva töövõimega isikul on õigus töövõimetoetusele.
 
+(2¹) Lühiajaliseks Eestis töötamiseks antud pikaajalise viisa alusel Eestis viibival ja töötaval välismaalasel on õigus töövõimetoetusele, kui ta töötab töölepingu alusel või töövõtulepingu, käsunduslepingu või teenuse osutamiseks sõlmitud muu võlaõigusliku lepingu alusel.
+
 (3) Käesoleva paragrahvi lõike 1 punktis 9 sätestatud alusel on õigus töövõimetoetusele ühel vähemalt ühte alla kolmeaastast last kasvataval vanemal, eestkostjal või hoolduspere vanemal.
 
 (3¹) Osalise töövõimega isikul, kes pärast põhi-, kesk-, kutse- või kõrghariduse omandamist kavatseb jätkata hariduse omandamist samal või muul haridustasemel või kõrgharidusastmel, on õigus töövõimetoetusele käesoleva paragrahvi lõike 1 tingimusi täitmata pärast õppeasutuse nimekirjast välja arvamist kuni õppima asumiseni, kuid mitte kauem kui 95 päeva.

@@ -6,6 +6,8 @@
 
 - 2) tähtajalise elamisloa või elamisõiguse alusel Eestis elavale välismaalasele;
 
+- 2¹) lühiajaliseks Eestis töötamiseks antud pikaajalise viisa alusel Eestis viibivale ja töötavale välismaalasele;
+
 - 3) käesolevas seaduses sätestatud erisusi arvestades isikule, kes elab välisriigis, millega Eestil puudub välisleping.
 
 (1¹) Isikul, kelle elukoht on lisaks Eestile välisriigis, on õigus riiklikule pensionile käesoleva seaduse § 4 lõike 1 punktides 1 ja 2 nimetatud isikutega võrdsetel tingimustel, kui ta on resident tulumaksuseaduse § 6 lõike 1 tähenduses.

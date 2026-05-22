@@ -32,7 +32,7 @@
 
 - 1) isiku üldandmed – ees- ja perekonnanimi, sünniaeg ja sugu või isikukood, teovõime, kontaktandmed, surmaaeg;
 
-- 2) isiku muud andmed – kodakondsus, elamisloa ja -õiguse andmed, lühiajaliselt Eestis töötamise andmed, andmed rahvusvahelise või ajutise kaitse saaja või rahvusvahelise kaitse taotleja seisundi kohta, esindusõiguse ja esindaja andmed, andmed töötamise, ettevõtlusega tegelemise ja õppimise kohta, andmed emapuhkuse, isapuhkuse, lapsendajapuhkuse ja vanemapuhkuse kohta, andmed sissetuleku kohta;
+- 2) isiku muud andmed – kodakondsus, elamisloa ja -õiguse andmed, lühiajaliseks Eestis töötamiseks antud pikaajalise viisa andmed, lühiajaliselt Eestis töötamise andmed, andmed rahvusvahelise või ajutise kaitse saaja või rahvusvahelise kaitse taotleja seisundi kohta, esindusõiguse ja esindaja andmed, andmed töötamise, ettevõtlusega tegelemise ja õppimise kohta, andmed emapuhkuse, isapuhkuse, lapsendajapuhkuse ja vanemapuhkuse kohta, andmed sissetuleku kohta;
 
 - 3) andmed terviseseisundi ja puude kohta;
 
