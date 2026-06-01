@@ -14,6 +14,8 @@
 
 (2⁵) Käesoleva paragrahvi lõiget 2¹ ei kohaldata Euroopa Liidu tagasipöördumistunnistuse suhtes.
 
+(2⁶) Kui dokumendi väljaandja ei nõua, et selle taotleja ilmuks dokumendi väljastamiseks isiklikult selle väljaandja asukohta või Eesti välisesindusse, kontrollitakse dokumendi taotleja isikusamasust dokumenti kantud digitaalset tuvastamist või digitaalset allkirjastamist võimaldava sertifikaadi kaudu.
+
 (3) Alla 18-aastane või piiratud teovõimega täisealine isik ei pea dokumendi kättesaamiseks isiklikult dokumendi väljastaja asukohta ilmuma. Dokumendi kasutaja õiguste ja huvide kaitseks võib dokumendi väljastaja nõuda selle väljastamiseks alla 18-aastase või piiratud teovõimega täisealise isiku isiklikku ilmumist.
 
 (4) Dokumendi väljastamisel alla 18-aastase või piiratud teovõimega täisealise isiku seaduslikule esindajale kontrollib dokumendi väljastaja seadusliku esindaja isikusamasust. Alla 18-aastase või piiratud teovõimega täisealise isiku isikusamasust kontrollitakse tema seadusliku esindaja ütluste alusel.
