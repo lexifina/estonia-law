@@ -10,14 +10,14 @@
   "title": "Kodakondsuse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
   "initiated": "2026-06-01",
   "active_stage": "VASTU_VOETUD",
-  "active_status": "VALJAKUULUTATUD",
+  "active_status": "AVALDATUD_RIIGITEATAJAS",
   "proceeding_status": "PROCESSED",
-  "status_date": "2026-11-25",
+  "status_date": "2026-12-07",
   "leading_committee": "Põhiseaduskomisjon",
   "amendments_deadline": "2026-09-29T17:15:00",
   "uuid": "25f2caea-b961-4a20-b64a-91a83f5dbab5",
   "source": "https://api.riigikogu.ee/api/volumes/drafts/25f2caea-b961-4a20-b64a-91a83f5dbab5",
   "listing": "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
-  "status_as_of": "2026-11-26",
+  "status_as_of": "2026-12-08",
   "text_status": "metadata only; texts, readings and votes at the source link"
 }
