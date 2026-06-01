@@ -10,14 +10,14 @@
   "title": "Abipolitseiniku seadus",
   "initiated": "2026-06-01",
   "active_stage": "VASTU_VOETUD",
-  "active_status": "VASTU_VOETUD",
+  "active_status": "SAADETUD_VABARIIGI_PRESIDENDILE",
   "proceeding_status": "PROCESSED",
-  "status_date": "2026-12-09",
+  "status_date": "2026-12-10",
   "leading_committee": "Õiguskomisjon",
   "amendments_deadline": "2026-10-13T17:15:00",
   "uuid": "17cf30f6-3906-4a75-85de-20e9124316aa",
   "source": "https://api.riigikogu.ee/api/volumes/drafts/17cf30f6-3906-4a75-85de-20e9124316aa",
   "listing": "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
-  "status_as_of": "2026-12-09",
+  "status_as_of": "2026-12-11",
   "text_status": "metadata only; texts, readings and votes at the source link"
 }
