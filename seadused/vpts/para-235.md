@@ -4,7 +4,7 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 1) keelata teatud tehingute või toimingute tegemine või piirata nende mahtu;
 
-- 1¹) keelata investeerimisühingu tegevisikul või muul rikkumise eest vastutaval füüsilisel isikul ajutiselt oma arvel väärtpaberitehingute tegemine;
+- 1¹) Euroopa Parlamendi ja nõukogu määruse (EL) nr 596/2014 artikli 30 lõike 1 punktis a viidatud rikkumise korral keelata investeerimisühingus, võrdlusaluse halduris või järelevalvealuses sisendandmete esitajas juhtimiskohustusi täitval isikul nimetatud määruse tähenduses või muul füüsilisel isikul, kes rikkumise eest vastutab, ajutiselt oma arvel väärtpaberitehingute tegemine;
 
 - 1²) keelata, piirata või ajutiselt peatada väärtpaberi või investeerimishoiuse turustamine või muu finantstegevus või -tava Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 artiklites 40–42 sätestatud korras ja tingimustel;
 
@@ -49,6 +49,10 @@ Inspektsioonil on õigus ettekirjutusega:
 - 7⁹) nõuda kellelt tahes positsiooni või riskipositsiooni suuruse vähendamist;
 
 - 7¹⁰) piirata kelle tahes õigust kaubatuletisinstrumentidesse investeerida, sealhulgas kaubatuletisinstrumentide positsioonipiirangute kehtestamisega;
+
+- 7¹¹) Euroopa Parlamendi ja nõukogu määruse (EL) nr 596/2014 artikli 30 lõike 1 punktis a viidatud rikkumise korral keelata investeerimisühingus juhtimiskohustusi täitval isikul nimetatud määruse tähenduses või muul füüsilisel isikul, kes rikkumise eest vastutab, ajutiselt juhtimiskohustuste täitmine investeerimisühingutes, võrdlusaluste haldurites või järelevalvealustes sisendandmete esitajates;
+
+- 7¹²) Euroopa Parlamendi ja nõukogu määruse (EL) nr 596/2014 artiklis 14 või 15 sätestatud keelu korduva rikkumise korral keelata investeerimisühingus, võrdlusaluste halduris või järelevalvealuses sisendandmete esitajas juhtimiskohustusi täitval isikul nimetatud määruse tähenduses või muul füüsilisel isikul, kes rikkumise eest vastutab, vähemalt kümneks aastaks juhtimiskohustuste täitmine investeerimisühingutes, võrdlusaluste haldurites või järelevalvealustes sisendandmete esitajates;
 
 - 8) esitada muid nõudmisi väärtpaberituru kutselise osalise tegevust reguleerivate õigusaktide täitmiseks;
 
