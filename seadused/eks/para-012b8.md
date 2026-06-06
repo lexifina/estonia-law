@@ -1,6 +1,6 @@
 # § 12⁸. Valimiskampaania aruanne
 
-(1) Riigikogu, Euroopa Parlamendi ja kohaliku omavalitsuse volikogu valimiskampaania aruande esitavad erakondade rahastamise järelevalve komisjonile erakonnad, valimisliidud ja üksikkandidaadid. Aruanne esitatakse erakondade rahastamise järelevalve komisjonile komisjoni nõutud vormis ühe kuu jooksul valimispäevast arvates. Valimiskampaania aruanne avalikustatakse erakondade rahastamise järelevalve komisjoni veebilehel.
+(1) Riigikogu, Euroopa Parlamendi ja kohaliku omavalitsuse volikogu valimiskampaania aruande esitavad Erakondade Rahastamise Järelevalve Komisjonile erakonnad, valimisliidud ja üksikkandidaadid. Aruanne esitatakse Erakondade Rahastamise Järelevalve Komisjonile komisjoni nõutud vormis ühe kuu jooksul valimispäevast arvates. Valimiskampaania aruanne avalikustatakse Erakondade Rahastamise Järelevalve Komisjoni veebilehel.
 
 (2) Erakond esitab aruande valimiskampaania läbiviimiseks erakonna nimekirjas kandideerinud isikute ja sidusorganisatsioonide valimiskampaania kulude ja nende tasumiseks kasutatud vahendite päritolu kohta.
 
@@ -10,7 +10,7 @@
 
 (5) Üksikkandidaat esitab aruande valimiskampaania kulude ja kasutatud vahendite päritolu kohta.
 
-(6) Valimiskampaania aruanne koostatakse tasutud ja tasumata kulude kaupa. Tasumata kohustuste kohta esitatakse erakondade rahastamise järelevalve komisjonile kvartaliaruanne kvartali lõpu seisuga kvartalile järgneva kuu 10. kuupäevaks seni, kuni võlasuhe on lõppenud.
+(6) Valimiskampaania aruanne koostatakse valimiskampaania eesmärgil aktiivse valimiskampaania perioodil ja muul ajal tehtud kulude kohta ning esitatakse tasutud ja tasumata kulude kaupa. Tasumata kohustuste kohta esitatakse Erakondade Rahastamise Järelevalve Komisjonile kvartaliaruanne kvartali lõpu seisuga kvartalile järgneva kuu 10. kuupäevaks seni, kuni võlasuhe on lõppenud.
 
 (7) Valimisliit märgib aruandes valimiskampaaniaks kasutatud käesoleva seaduse § 12¹ lõikes 2 nimetatud tuluallika liigi ja saadud laenu, vahendi andja nime ja isiku- või registrikoodi ning vahendi väärtuse ja laekumise kuupäeva.
 
