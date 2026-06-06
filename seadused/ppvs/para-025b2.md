@@ -54,7 +54,7 @@
 
 - 1) on alust arvata, et see on vajalik käesoleva seaduse § 25⁴ lõikes 4 sätestatud eesmärgil;
 
-- 2) pädev asutus, Euroopa Politseiamet (edaspidi Europol), teine Euroopa Liidu liikmesriik või kolmas riik on esitanud põhjendatud taotluse broneeringuinfo saamiseks;
+- 2) pädev asutus, Euroopa Liidu Õiguskaitsekoostöö Amet (edaspidi Europol), teine Euroopa Liidu liikmesriik või kolmas riik on esitanud põhjendatud taotluse broneeringuinfo saamiseks;
 
 - 3) vastava loa on andnud Politsei- ja Piirivalveameti peadirektori volitatud ametnik.
 
