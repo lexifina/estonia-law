@@ -10,4 +10,4 @@
 
 (5) Majandusaasta aruande puuduste kõrvaldamisele kohaldatakse käesoleva seaduse § 12¹ lõikes 13 sätestatut.
 
-(6) Kui erakonna netovara väärtus majandusaasta lõpu seisuga on kolmel järjestikusel aastal negatiivne, taotleb erakond erakondade rahastamise järelevalve komisjonilt ettepanekute esitamist majanduslike raskuste ületamiseks, erakonna likviidsuse taastamiseks, maksejõulisuse parandamiseks ja jätkusuutliku majandamise tagamiseks.
+(6) Kui erakonna netovara väärtus majandusaasta lõpu seisuga on kolmel järjestikusel aastal negatiivne, taotleb erakond Erakondade Rahastamise Järelevalve Komisjonilt ettepanekute esitamist majanduslike raskuste ületamiseks, erakonna likviidsuse taastamiseks, maksejõulisuse parandamiseks ja jätkusuutliku majandamise tagamiseks.
