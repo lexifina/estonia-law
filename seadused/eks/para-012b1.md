@@ -14,7 +14,7 @@
 
 (3) Erakonnal on keelatud kasutada erakonna või erakonna nimekirjas kandideeriva isiku valimiskampaania läbiviimiseks või selle teostamiseks avalikke vahendeid, välja arvatud käesoleva seaduse alusel makstavaid riigieelarvelisi eraldisi. Valimisliidul, üksikkandidaadil, erakonna nimekirjas kandideerival isikul ja valimisliidu nimekirjas kandideerival isikul on keelatud oma valimiskampaania läbiviimiseks või selle teostamiseks kasutada avalikke vahendeid. Sellise keelatud tulu osas rakendatakse käesoleva seaduse §-s 12⁴ sätestatut. Avalikud vahendid käesoleva paragrahvi tähenduses on riigieelarvelised ja kohaliku omavalitsuse eelarvelised vahendid.
 
-(4) Erakond koostab käesoleva paragrahvi lõikes 2 loetletud allikate kaupa tulude ja saadud laenude kohta kvartaliaruande kvartali lõpu seisuga ja esitab selle erakondade rahastamise järelevalve komisjonile komisjoni nõutud vormis kvartalile järgneva kuu 10. kuupäevaks. Aruandes märgitakse käesoleva paragrahvi lõigetes 5 ja 6 nimetatud andmed. Aruanne avalikustatakse erakondade rahastamise järelevalve komisjoni veebilehel. Aruande avalikustamisel erakondade rahastamise järelevalve komisjoni veebilehel asendatakse käesoleva paragrahvi lõigetes 6 ja 7 nimetatud isikukood isiku sünniajaga.
+(4) Erakond koostab käesoleva paragrahvi lõikes 2 loetletud allikate kaupa tulude ja saadud laenude kohta kvartaliaruande kvartali lõpu seisuga ja esitab selle Erakondade Rahastamise Järelevalve Komisjonile komisjoni nõutud vormis kvartalile järgneva kuu 10. kuupäevaks. Aruandes märgitakse käesoleva paragrahvi lõigetes 5–7 nimetatud andmed. Aruanne avalikustatakse Erakondade Rahastamise Järelevalve Komisjoni veebilehel. Aruande avalikustamisel Erakondade Rahastamise Järelevalve Komisjoni veebilehel asendatakse käesoleva paragrahvi lõigetes 6 ja 7 nimetatud isikukood isiku sünniajaga.
 
 (5) Erakond avalikustab ka annetuse, mis on tagastatud selle teinud isikule või kantud riigieelarvesse käesoleva seaduse § 12⁴ lõigete 1–3 kohaselt.
 
@@ -22,7 +22,7 @@
 
 (7) Annetuse kohta märgib erakond, et tegemist on annetusega, annetaja nime ja isikukoodi ning annetuse väärtuse ja laekumise kuupäeva.
 
-(8) Erakond koostab oma kulude kohta kvartaliaruande kvartali lõpu seisuga ja esitab selle erakondade rahastamise järelevalve komisjonile komisjoni nõutud vormis kvartalile järgneva kuu 10. kuupäevaks. Aruandes esitatakse kulud järgnevas jaotuses:
+(8) Erakond koostab oma kulude kohta kvartaliaruande kvartali lõpu seisuga ja esitab selle Erakondade Rahastamise Järelevalve Komisjonile komisjoni nõutud vormis kvartalile järgneva kuu 10. kuupäevaks. Aruandes esitatakse kulud järgnevas jaotuses:
 
 - 1) poliitilise tegevuse kulud;
 
@@ -42,12 +42,14 @@
 
 - 5) muud poliitilise tegevuse kulud.
 
-(10) Käesoleva paragrahvi lõike 8 punktis 3 nimetatud majandamiskulud on käesoleva seaduse tähenduses kontori rendi- ja kommunaalkulud, transpordi-, kütuse-, side-, põhivara kulumi-, kindlustus-, väikevahendite jms kulud.
+(10) Käesoleva paragrahvi lõike 8 punktis 3 nimetatud majandamiskulud on käesoleva seaduse tähenduses kontori rendi- ja kommunaalkulud, transpordi-, kütuse-, side-, põhivara kulumi-, kindlustus-, väikevahendite ja muud sellised kulud.
 
 (11) Käesoleva paragrahvi lõigetes 8 ja 9 nimetatud kulude kohta näidatakse aruandes kululiik ja sellele vastava kulu maksumus kvartali koondsummana.
 
-(12) Erakond esitab erakondade rahastamise järelevalve komisjonile kvartali lõpu seisuga kvartalile järgneva kuu 10. kuupäevaks raamatupidamisliku väljatrüki oma tasumata arvete kohta ja bilansi.
+(12) Erakond esitab Erakondade Rahastamise Järelevalve Komisjonile kvartali lõpu seisuga kvartalile järgneva kuu 10. kuupäevaks raamatupidamisliku väljatrüki oma tasumata arvete kohta ja bilansi.
 
-(13) Kui erakond avastab esitatud aruandes puuduse, esitab ta erakondade rahastamise järelevalve komisjonile viivitamatult muudatust kajastava aruande. Kui uus aruanne esitatakse enne, kui komisjon on puuduse avastanud, ei kohaldata § 12⁴ lõikes 2 sätestatud kohustust kanda riigieelarvesse summa, mis vastab aruandes avastatud puudusele. Kui käesoleva lõike esimeses lauses nimetatud puuduse andmete esitamisel on põhjustanud käesoleva paragrahvi lõikes 1 nimetatud juhul erakonna liige või sidusorganisatsioon, kohaldatakse § 12⁴ lõikes 2 sätestatud kohustust kanda riigieelarvesse summa, mis vastab aruandes avastatud puudusele, arvestades käesoleva lõike esimeses lauses sätestatut erakonna liikme või sidusorganisatsiooni suhtes.
+(13) Kui erakond avastab esitatud aruandes puuduse, esitab ta Erakondade Rahastamise Järelevalve Komisjonile viivitamatult muudatust kajastava aruande.
 
 (14) Erakond on kohustatud pidama teabe avalikustamiseks veebilehte, mille aadressist ta teavitab registriosakonda.
+
+(15) Poliitreklaam märgistatakse vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) 2024/900 poliitreklaami läbipaistvuse ja suunamise kohta (ELT L, 2024/900, 20.03.2024).

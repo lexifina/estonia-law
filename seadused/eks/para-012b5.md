@@ -1,5 +1,5 @@
-# § 12⁵. Erakonna ja kandidaadi arvelduskontod
+# § 12⁵. Erakonna ja kandidaadi makse- ja muud kontod
 
-(1) Erakond võib pidada ja kasutada ainult neid arvelduskontosid, millest ta on teavitanud erakondade rahastamise järelevalve komisjoni.
+(1) Erakond võib kasutada vaid selliseid makse- ja muid kontosid, millest ta on teavitanud Erakondade Rahastamise Järelevalve Komisjoni.
 
-(2) Üksikkandidaat võib valimiskampaania tulude laekumiseks ja kulude tegemiseks kasutada vaid selliseid arvelduskontosid, millest ta on teavitanud erakondade rahastamise järelevalve komisjoni.
+(2) Üksikkandidaat võib valimiskampaania tulude laekumiseks ja kulude tegemiseks kasutada vaid selliseid makse- ja muid kontosid, millest ta on teavitanud Erakondade Rahastamise Järelevalve Komisjoni.

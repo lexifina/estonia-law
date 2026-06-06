@@ -82,6 +82,8 @@
 
 - 10) korruptsioonivastase seaduse alusel huvide deklaratsiooni kontrollijale deklaratsioonis esitatud andmete õigsuse kontrollimiseks;
 
+- 10¹) Erakondade Rahastamise Järelevalve Komisjonile erakonnaseaduse §-s 12⁵ sätestatud teabe kontrollimiseks;
+
 - 11) Tarbijakaitse ja Tehnilise Järelevalve Ametile rahvusvahelise sanktsiooni seaduses, tarbijakaitseseaduses ja välisinvesteeringu usaldusväärsuse hindamise seaduses sätestatud ülesannete täitmiseks;
 
 - 12) Konkurentsiametile konkurentsiseaduse 7². ja 9². peatükis sätestatud ülesannete täitmiseks.
