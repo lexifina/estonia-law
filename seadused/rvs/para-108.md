@@ -21,3 +21,5 @@
 (10) Osaluse valitsejad ja asutajaõiguste teostajad viivad riigi osalusega äriühingute ja riigi asutatud sihtasutuste põhikirjad käesoleva seaduse 2022. aasta 1. jaanuaril jõustunud redaktsiooniga vastavusse hiljemalt 2022. aasta 30. juuniks.
 
 (11) Käesoleva seaduse § 8 lõikes 1¹ nimetatud osaluspoliitika põhimõtted kinnitatakse esimest korda hiljemalt 2024. aastal.
+
+(12) Osaluse valitsejad ja asutajaõiguste teostajad viivad riigi osalusega äriühingute ja riigi asutatud sihtasutuste põhikirjad käesoleva seaduse 2026. aasta 10. juunil jõustunud redaktsiooniga vastavusse hiljemalt 2026. aasta 31. augustiks.

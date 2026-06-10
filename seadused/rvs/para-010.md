@@ -24,4 +24,6 @@
 
 (7) Riigivara valitseja on kohustatud korraldama talle mittevajaliku riigivara üleandmise teisele riigivara valitsejale, kellele see riigivara on vajalik, või korraldama selle võõrandamise või hävitamise või esitama ettepaneku selliste toimingute tegemiseks.
 
-(8) Riigi maareservina säilitatakse maa, millel on riigivõimu teostamise, riigi või kohaliku omavalitsuse avalike eesmärkide täitmise või tulu saamise potentsiaal. Riigi maareservi säilitamise põhimõtted ja maa maareservi arvamise korra kehtestab Vabariigi Valitsus määrusega.
+(7¹) Riigi maareservi (edaspidi maareserv) arvatakse riigi omandis olev kinnisasi, mida ei valitseta ühelgi käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud eesmärgil. Maareservis säilitatakse kinnisasi, mis võib osutuda riigile vajalikuks ühel nimetatud eesmärgil või kohalikule omavalitsusele seadusest tulenevate avalike ülesannete täitmiseks.
+
+(8) Täpsema loetelu maareservis säilitatavate kinnisasjade liikidest ja kinnisasja riigi maareservi arvamise, seal säilitamise ning sealt väljaarvamise täpsemad alused ja korra kehtestab Vabariigi Valitsus määrusega.

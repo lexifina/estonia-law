@@ -4,10 +4,12 @@ Osaluse valitseja ja asutajaõiguste teostaja peab oma asutaja-, osaniku- või a
 
 - 1) riigi asutatud sihtasutus ja selline äriühing, milles riigil on vähemalt otsustusõigus, on kohustatud tagama sisekontrollisüsteemi toimimise;
 
-- 2) käesoleva paragrahvi punktis 1 nimetatud äriühing on kohustatud moodustama siseaudiitori ametikoha või ostma siseaudiitori teenust, kui vähemalt kaks järgmisest kolmest konsolideeritud näitajast aruandeaasta bilansipäeva seisuga on suuremad kui käesolevas punktis märgitud: müügitulu kuus miljonit eurot, bilansimaht kolm miljonit eurot ja töötajate arv 75;
+- 2) käesoleva paragrahvi punktis 1 nimetatud äriühing ja sihtasutus on kohustatud moodustama siseaudiitori ametikoha või ostma siseaudiitori teenust, kui aruandeaasta bilansipäeva seisuga on bilansimaht suurem kui 15 miljonit eurot või aruandeaasta tulud on suuremad kui 10 miljonit eurot;
 
-- 3) punktis 1 nimetatud sihtasutus on kohustatud moodustama siseaudiitori ametikoha või ostma siseaudiitori teenust, kui aruandeaasta bilansipäeva seisuga on sihtasutuse bilansimaht suurem kui kaks miljonit eurot või aruandeaasta tulud on suuremad kui kaks miljonit eurot;
+- 3) [Kehtetu]
 
-- 4) punktis 1 nimetatud äriühingul või sihtasutusel on õigus loobuda siseaudiitori ametikoha loomisest või siseaudiitori teenuse ostmisest, kui see võib nõukogu hinnangul osutuda majanduslikult otstarbekaks. Nõukogu sellekohane otsus tuleb eelnevalt kooskõlastada äriühingu aktsionäride või osanike üldkoosoleku, sihtasutuse asutajaõigusi teostava isiku või kõigi asutajatega;
+- 4) käesoleva paragrahvi punktis 2 sätestatud kohustusega äriühingul ja sihtasutusel on õigus loobuda siseaudiitori ametikoha loomisest ja siseaudiitori teenuse ostmisest, kui talle ei laiene audiitortegevuse seaduse §-s 99 sätestatud auditikomitee moodustamise kohustus, nõukogu sellekohane otsus on kooskõlastatud äriühingu kõigi aktsionäride või osanikega või sihtasutuse kõigi asutajatega ning riigi osaluse valitseja või asutajaõiguste teostaja võimaldab nõukogul kasutada siseauditite tegemiseks enda juhitava asutuse siseauditi üksust;
 
-- 5) osaluse valitsejal või asutajaõiguste teostajal on õigus nõuda erikontrolli tegemist ning kasutada selleks enda poolt juhitava asutuse struktuuriüksust.
+- 5) osaluse valitsejal või asutajaõiguste teostajal on õigus nõuda erikontrolli tegemist ning kasutada selleks enda poolt juhitava asutuse struktuuriüksust;
+
+- 6) osaluse valitsejal ja asutajaõiguste teostajal on õigus tutvuda nõukogu ja siseauditi tegevusega seotud dokumentidega.

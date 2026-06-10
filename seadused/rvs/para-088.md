@@ -14,9 +14,9 @@
 
 - 6) punktis 1 nimetatud äriühingu tütarettevõtjal peab mõnede otsuste tegemiseks olema emaettevõtja üldkoosoleku või nõukogu nõusolek, kui üldkoosolek on nii otsustanud;
 
-- 7) punktis 1 nimetatud äriühingus peab üldkoosolek kehtestama nõukogu töökorra ja nõukogu liikmele nõukogu töös osalemisega kaasnevate kulude katmise korra;
+- 7) [Kehtetu]
 
-- 7¹) punktis 1 nimetatud äriühingus peab üldkoosolek kehtestama äriühingule omaniku ootused, millega määratakse strateegilised ja finantseesmärgid ning mida uuendatakse vähemalt igal kolmandal aastal;
+- 7¹) punktis 1 nimetatud äriühingus peab üldkoosolek kehtestama äriühingule omaniku ootused, millega määratakse valdkondlikud ja finantseesmärgid ning mida uuendatakse vähemalt igal kolmandal aastal;
 
 - 7²) punktis 1 nimetatud äriühingu nõukogu peab kinnitama strateegia, sealhulgas finantsplaani ja aastaeelarve, lähtudes käesoleva lõike punktis 7¹ nimetatud omaniku ootustest;
 

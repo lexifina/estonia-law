@@ -20,7 +20,7 @@
 
 (2) Riigi asutatud sihtasutuse asutajaõiguste teostaja peab oma asutajaõiguste teostamisel hoolitsema, et:
 
-- 1) riigieelarve seaduse tähenduses keskvalitsuse allsektorisse kuuluva sihtasutuse põhikirjas on sätestatud, et kõigi tulude ja kulude kohta koostatakse tasakaalus eelarve, mis peab vastama sihtasutuse finantsplaanile, riigieelarve seaduse §-s 6 esitatud eelarvepositsiooni reeglitele, §-s 10 esitatud netovõlakoormuse reeglile ning § 11 alusel kehtestatud piirangutele;
+- 1) riigieelarve seaduse tähenduses keskvalitsuse allsektorisse kuuluva sihtasutuse põhikirjas on sätestatud, et kõigi tulude ja kulude kohta koostatakse eelarve, mis peab vastama riigieelarve seaduse §-s 6 esitatud eelarvepositsiooni reeglitele, §-s 10 esitatud netovõlakoormuse reeglile ja § 11 alusel kehtestatud piirangutele ning milles põhitegevuse tulem ei ole väiksem ega netovõlakoormus suurem kui nõukogu kinnitatud finantsplaanis;
 
 - 2) sihtasutuse põhikirjas on sätestatud, et sihtasutus koostab ja esitab igal aastal riigieelarve seaduse §-s 12 sätestatud nõuetele vastavalt nõukogu kinnitatud finantsplaani, mis on sihtasutuse eelarve koostamise aluseks.
 
