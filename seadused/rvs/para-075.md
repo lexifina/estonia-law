@@ -18,11 +18,13 @@
 
 (3¹) Riigieelarve seaduse tähenduses keskvalitsusse kuuluva riigi osalusega äriühingu osaluse valitseja peab asutaja-, osaniku- või aktsionäriõiguste teostamisel hoolitsema, et äriühingu põhikirjas on märgitud järgmised erisused:
 
-- 1) äriühingu kõikide tulude ja kulude kohta koostatakse tasakaalus eelarve, mis peab vastama äriühingu finantsplaanile, riigieelarve seaduse §-s 6 esitatud eelarvepositsiooni reeglitele, §-s 10 esitatud netovõlakoormuse reeglile ning § 11 alusel kehtestatud piirangutele;
+- 1) äriühingu kõikide tulude ja kulude kohta koostatakse eelarve, mis peab vastama riigieelarve seaduse §-s 6 esitatud eelarvepositsiooni reeglitele, §-s 10 esitatud netovõlakoormuse reeglile ja § 11 alusel kehtestatud piirangutele ning milles põhitegevuse tulem ei ole väiksem ega netovõlakoormus suurem kui nõukogu kinnitatud finantsplaanis;
 
 - 2) äriühing koostab ja esitab igal aastal riigieelarve seaduse §-s 12 sätestatud nõuetele vastavalt finantsplaani, mis on aluseks äriühingu eelarve koostamisel.
 
 (3²) Käesoleva paragrahvi lõiget 3¹ kohaldatakse riigi osalusega äriühingu tütarettevõtjale, kui see kuulub riigieelarve seaduse tähenduses keskvalitsuse allsektorisse.
+
+(3³) Käesoleva paragrahvi lõike 3¹ punkti 2 kohaldatakse riigi otsustusõigusega äriühingutele, mis ei kuulu riigieelarve seaduse tähenduses keskvalitsusse.
 
 (4) Põhjendatud juhtudel peab osaluse valitseja riigi osalusega äriühingu asutamisel, samuti osaluse omandamisel äriühingus, milles riik ei osalenud, hoolitsema, et äriühingu põhikirjas on sätestatud järgmised erisused:
 

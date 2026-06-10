@@ -12,8 +12,8 @@
 
 (2) Kui käesoleva seaduse § 83 lõikes 1 nimetatud kandidaat on valitud riigi asutatud sihtasutuse nõukogu esimeheks, on ta kohustatud esitama asutajaõiguste teostajale ja valdkonna eest vastutavale ministrile:
 
-- 1) nõukogu koosoleku päevakorra vähemalt kolm tööpäeva enne koosoleku toimumist ja protokolli koopia koos koosoleku materjalidega ühe kuu jooksul pärast nõukogu koosoleku toimumist;
+- 1) nõukogu koosoleku protokolli koopia ühe kuu jooksul pärast nõukogu koosoleku toimumist;
 
-- 2) nõukogu otsuse vastuvõtmise korral koosolekut kokku kutsumata nõukogu otsuse eelnõu samal ajal selle väljasaatmisega nõukogu liikmetele ja hääletusprotokolli või hääletustulemused viie tööpäeva jooksul pärast hääletamist.
+- 2) nõukogu otsuse vastuvõtmise korral koosolekut kokku kutsumata nõukogu otsuse eelnõu ja hääletusprotokolli või hääletustulemused viie tööpäeva jooksul pärast hääletamist.
 
 (3) [Kehtetu]

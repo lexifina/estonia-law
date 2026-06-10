@@ -22,8 +22,10 @@
 
 (1³) Käesoleva paragrahvi lõikeid 1¹ ja 1² ning käesoleva seaduse § 85 lõiget 1² ei kohaldata riigi osalusega äriühingu suhtes, mille väärtpaberid on noteeritud reguleeritud väärtpaberiturul ning mille üldkoosoleku otsusega on moodustatud nõukogu liikmete nimetamisega seotud ettepanekute tegemiseks eraldiseisev nimetamiskomitee, mille vähemalt üheks liikmeks on käesoleva seaduse §-s 80¹ nimetatud nimetamiskomitee liige.
 
+(1⁴) Osalust valitseva ministeeriumi ametniku võib osaluse valitseja riigi äriühingu nõukogu liikmeks valida ja nõukogust tagasi kutsuda nimetamiskomitee ettepanekust lähtumata. Riigi äriühingu nõukogu liikmeks ei valita rohkem kui üks osalust valitseva ministeeriumi ametnik.
+
 (2) [Kehtetu]
 
 (3) [Kehtetu]
 
-(4) Kui riigi asutatud sihtasutuse nõukogusse on asutajaõiguste teostajal õigus määrata üle ühe liikme, siis vähemalt ühe neist valib ta valdkonna eest vastutava ministri ettepanekul.
+(4) Kui käesoleva seaduse § 87 punktis 2 nimetatud sihtasutuse nõukogusse on asutajaõiguste teostajal õigus määrata üle ühe liikme, valib ta ühe neist valdkonna eest vastutava ministri ettepanekul.
