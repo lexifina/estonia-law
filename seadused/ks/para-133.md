@@ -2,11 +2,11 @@
 
 (1) Kohtuniku vanaduspensioni saamiseks vajaliku kohtunikustaaži hulka arvatakse ka enne käesoleva seaduse jõustumist kohtunikuna töötatud aeg.
 
-(2) Seaduse jõustumiseni ametissenimetatud kohtunike pensioniõigusliku staaži hulka arvatakse töötamine kodumaise kõrgkooli teaduskraadiga õigusteaduse õppejõuna, vandeadvokaadina, prokurörina või õiguskantslerina või mõnel teisel juriidilist kõrgkvalifikatsiooni nõudval ametikohal. Käesolevas lõikes sätestatu ei laiene väljateenitud aastate pensioni (§ 132²) staaži arvestamisele.
+(2) Seaduse jõustumiseni ametisse nimetatud kohtunike pensioniõigusliku staaži hulka arvatakse töötamine kodumaise kõrgkooli teaduskraadiga õigusteaduse õppejõuna, vandeadvokaadina, prokurörina või õiguskantslerina või mõnel teisel juriidilist kõrgkvalifikatsiooni nõudval ametikohal. Käesolevas lõikes sätestatu ei laiene väljateenitud aastate pensioni (§ 132²) staaži arvestamisele.
 
 (3) Kohtunikueksamikomisjon teeb otsused kõigi kohtunike pensioniõigusliku staaži kindlaksmääramiseks, pidades silmas käesolevas paragrahvis sätestatut, ühe aasta jooksul käesoleva seaduse jõustumisest.
 
-(4) Käesoleva seaduse §-sid 132¹–132⁶ kohaldatakse ka isikutele, kes seaduse jõustumise ajal kohtunikuna ei tööta, kuid on olnud kohtunikuametis pärast 1991. aasta 31. detsembritt.
+(4) Käesoleva seaduse §-sid 132¹–132⁶ kohaldatakse ka isikutele, kes seaduse jõustumise ajal kohtunikuna ei tööta, kuid on olnud kohtunikuametis pärast 1991. aasta 31. detsembrit.
 
 (5) Seaduse jõustumisest alates viie aasta jooksul tekib kohtuniku vanaduspensioni saamise õigus pärast viieaastast kohtunikuna töötamist ka isikul, kes pärast 1991. aasta 31. detsembrit on kohtunikuametis, on jõudnud vanaduspensioniikka ja on vähemalt kümme aastat töötanud ametikohal, mille kohtunikueksamikomisjon on võrdsustanud töötamisega kohtunikuametis.
 
