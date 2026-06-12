@@ -6,7 +6,7 @@
 
 (3) Kui viisa tühistamise või viisa kehtetuks tunnistamise otsuse on teinud Kaitsepolitseiamet, esitatakse vaie läbivaatamiseks Kaitsepolitseiametile.
 
-(4) Kui viisa andmisest keeldumise otsus põhineb asjaolul, et valdkonna eest vastutava ministri määratud Siseministeeriumi valitsemisala asutus ei kooskõlastanud viisa andmist, kaasab vaide läbivaataja vaide läbivaatamisse selle asutuse, kes:
+(4) Kui viisa andmisest keeldumise otsus põhineb asjaolul, et valdkonna eest vastutava ministri määratud asutus ei kooskõlastanud viisa andmist, kaasab vaide läbivaataja vaide läbivaatamisse selle asutuse, kes:
 
 - 1) kontrollib viisa andmise kooskõlastamata jätmist;
 

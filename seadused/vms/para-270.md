@@ -8,4 +8,4 @@
 
 (4) Haldusorgan võib nõuda isikult kirjaliku taotluse esitamist, et selgitada isikule temaga seonduvalt töödeldavate isikuandmete töötlemise eesmärke, ulatust ja viisi, isikuandmete koosseisu ja allikaid ning kolmandatele isikutele andmete edastamise lubatavust ja avaldada kolmandate isikute andmed, kellele tema isikuandmeid on edastatud.
 
-(5) Kaitsepolitseiamet võib käesolevas seaduses sätestatud ülesannete täitmiseks kohaldada julgeolekuasutuste seaduses isikuandmete töötlemise kohta sätestatut.
+(5) Julgeolekuasutus julgeolekuasutuste seaduse tähenduses võib käesolevas seaduses sätestatud ülesannete täitmiseks kohaldada julgeolekuasutuste seaduses isikuandmete töötlemise kohta sätestatut.
