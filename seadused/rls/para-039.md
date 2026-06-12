@@ -26,6 +26,6 @@
 
 (3) Viibimisaja pikendamise taotluse läbivaatamise eest riigilõivu tasumisest on vabastatud isik, kes on taotlenud viibimisaja pikendamist vääramatu jõu tõttu või humanitaarkaalutlustel.
 
-(4) Politsei- ja Piirivalveametil on õigus isiku majanduslikust olukorrast lähtuvalt või riigiasutuse või kohaliku omavalitsuse üksuse organi põhjendatud taotluse alusel või välislepingus ette nähtud juhul vabastada isik käesoleva seaduse § 273 lõikes 1, 4, 5 või 7, § 274 lõikes 1, 4 või 5, §-s 275 või § 276 lõikes 4 sätestatud riigilõivu tasumisest või vähendada tasutava riigilõivu määra.
+(4) Politsei- ja Piirivalveametil on õigus isiku majanduslikust olukorrast lähtuvalt või riigiasutuse või kohaliku omavalitsuse üksuse organi põhjendatud taotluse alusel või välislepingus ette nähtud juhul vabastada isik käesoleva seaduse § 273 lõikes 1, 4, 5 või 7, § 274 lõikes 1, 4 või 5, §-s 275, § 276 lõikes 4 või §-s 276² sätestatud riigilõivu tasumisest või vähendada tasutava riigilõivu määra.
 
 (5) Konsulaarametnik või piiripunktis viisa andmiseks või andmisest keeldumiseks pädev ametiisik võib kultuuri- või spordihuvide, välispoliitika, arengupoliitika või muude oluliste üldiste huvide edendamiseks või humanitaarkaalutlustel vabastada riigilõivu tasumisest viisataotluse läbivaatamise eest või vähendada tasutava riigilõivu määra.

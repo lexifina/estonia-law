@@ -2,6 +2,8 @@
 
 (1) Väljasaadetavale tagatakse tervisekontrolli ja vajalike tervishoiuteenuste kättesaadavus. Väljasaadetava tervisekontrolli ja talle vajalike tervishoiuteenuste osutamise korraldab Tervisekassa.
 
+(1¹) Tervisekontrolli võib teha videosilla vahendusel, kui selleks kasutatava võrgu- ja infosüsteemi turvalisuse tagamiseks on täidetud küberturvalisuse seaduse §-des 7 ja 8 ning nende alusel sätestatud nõuded.
+
 (2) Väljasaadetava terviseseisundi jälgimiseks on kinnipidamiskeskuses alaline ravipunkt.
 
 (3) Tervishoiuteenuseid osutab kinnipidamiskeskuses perearsti kvalifikatsiooniga isik vastavalt haiglavälise eriarstiabi osutamist reguleerivatele sätetele.

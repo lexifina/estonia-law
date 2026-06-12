@@ -8,6 +8,6 @@
 
 - 3) lühiajaliseks Eestis töötamiseks antud pikaajalise viisa alusel Eestis viibiv ja töötav välismaalane.
 
-(2) Eestis viibival rahvusvahelise kaitse saajal on puuetega inimeste sotsiaaltoetuste saamise õigus Eesti alalise elanikuga võrdsetel alustel.
+(2) [Kehtetu]
 
 (3) Kui Eesti Vabariigi poolt sõlmitud välisleping sisaldab puuetega inimeste sotsiaaltoetuste määramiseks ja maksmiseks käesolevast seadusest erinevaid sätteid, kohaldatakse välislepingut.

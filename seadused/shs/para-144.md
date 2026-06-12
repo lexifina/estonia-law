@@ -32,7 +32,7 @@
 
 - 15) kohaliku omavalitsuse üksuse poolt matuse korraldamise kulude katmiseks makstava toetuse andmed ja kohaliku omavalitsuse üksuse poolt matuse korraldamise andmed;
 
-- 16) rahvusvahelise kaitse saanud isiku või perekonna eest välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed, kui selline kohustus tuleb sama seaduse § 73 lõike 3¹ alusel Sotsiaalkindlustusametiga sõlmitud halduslepingust.
+- 16) rahvusvahelise kaitse saanud isiku või perekonna eest välismaalasele rahvusvahelise kaitse andmise seaduse § 91 lõikes 6 nimetatud kulude katmise andmed, kui selline kohustus tuleb sama seaduse § 91 lõike 5 alusel Sotsiaalkindlustusametiga sõlmitud halduslepingust.
 
 (1¹) Käesoleva seaduse § 15¹ lõikes 2 ning § 15² lõigetes 1 ja 2 nimetatud isikute abivajaduse ja sellele vastava abi ulatuse väljaselgitamisel kannab kohaliku omavalitsuse üksus sotsiaalteenuste ja -toetuste andmeregistrisse abivajaduse, edasise juhtumiplaani ja menetlustoimingute andmed.
 
@@ -72,7 +72,7 @@
 
 - 4¹) andmed välismaalasele rahvusvahelise kaitse andmise seaduse kohaselt vastu võetud rahvusvahelist kaitset taotleva ja kaitse saanud isiku kohta;
 
-- 4²) rahvusvahelise kaitse saanud isiku või perekonna eest välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed, kui neid ei ole andmeregistrisse kandnud kohaliku omavalitsuse üksus või eraõiguslik juriidiline isik, kellega Sotsiaalkindlustusamet on sõlminud halduslepingu sama seaduse § 73 lõike 3¹ alusel;
+- 4²) rahvusvahelise kaitse saanud isiku või perekonna eest välismaalasele rahvusvahelise kaitse andmise seaduse § 91 lõikes 6 nimetatud kulude katmise andmed, kui neid ei ole andmeregistrisse kandnud kohaliku omavalitsuse üksus või eraõiguslik juriidiline isik, kellega Sotsiaalkindlustusamet on sõlminud halduslepingu sama seaduse § 91 lõike 5 alusel;
 
 - 4³) andmed lastekaitseseaduse § 15 lõikes 5 sätestatud ülesannete täitmisega seotud dokumentide ja menetlustoimingute kohta;
 
@@ -82,4 +82,4 @@
 
 - 7) sotsiaalse rehabilitatsiooni teenuse ja erihoolekandeteenuse vajaduse hindamise andmed.
 
-(7) Eraõiguslik juriidiline isik, kellega Sotsiaalkindlustusamet on sõlminud halduslepingu välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 3¹ alusel, kannab sotsiaalteenuste ja -toetuste andmeregistrisse rahvusvahelise kaitse saanud isiku või perekonna eest sama seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed, kui selline kohustus tuleb halduslepingust.
+(7) Eraõiguslik juriidiline isik, kellega Sotsiaalkindlustusamet on sõlminud halduslepingu välismaalasele rahvusvahelise kaitse andmise seaduse § 91 lõike 5 alusel, kannab sotsiaalteenuste ja -toetuste andmeregistrisse rahvusvahelise kaitse saanud isiku või perekonna eest sama seaduse § 91 lõikes 6 nimetatud kulude katmise andmed, kui selline kohustus tuleb halduslepingust.

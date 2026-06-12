@@ -1,6 +1,6 @@
-# § 10. Ettekirjutuse täitmise tagamine
+# § 10. Ettekirjutuse ettevalmistamise ja täitmise tagamine
 
-(1) Põgenemisohu vältimiseks võib Politsei- ja Piirivalveamet kohustada välismaalast ettekirjutuses või otsusega järgima järelevalvemeetmeid ning tasuma sunniraha.
+(1) Põgenemisohu vältimiseks või juhul, kui välismaalase kinnipidamine tema väljasõidukohustuse ettevalmistamiseks või selle täitmiseks käesoleva seaduse §-s 23 sätestatud alusel ei ole proportsionaalne, võib Politsei- ja Piirivalveamet kohustada välismaalast ettekirjutuses või otsusega järgima järelevalvemeetmeid ning tasuma sunniraha.
 
 (2) Järelevalvemeetmed on:
 
@@ -29,3 +29,5 @@
 (5) Sunniraha rakendatakse asendustäitmise ja sunniraha seaduses sätestatud korras, kui käesolev seadus ei sätesta teisiti. Sunniraha võib korduvalt rakendada alates 90. päevast pärast eelmise sunniraha rakendamiseks antud täitekorralduse tegemise päeva.
 
 (6) [Kehtetu]
+
+(7) Politsei- ja Piirivalveamet või Kaitsepolitseiamet kohustab välismaalast, kelle suhtes kohaldatakse Euroopa Parlamendi ja nõukogu määrust (EL) 2024/1349, elama kindlaksmääratud asukohas, välja arvatud juhul, kui see kohustus on välismaalasele juba pandud rahvusvahelise kaitse menetluse läbiviimisel ning tema majutuskoht ei ole muutunud.

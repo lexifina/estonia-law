@@ -18,7 +18,7 @@
 
 - 8) kohaliku omavalitsuse üksuse poolt matuse korraldamise kulude katmiseks makstava toetuse andmed ja kohaliku omavalitsuse üksuse poolt matuse korraldamise andmed – toetuse taotleja andmed ja selle isiku andmed, kelle matuse korraldamise kulude katmiseks toetust makstakse; matuse korraldanud kohaliku omavalitsuse üksuse üldandmed ja selle isiku andmed, kelle matuse kohaliku omavalitsuse üksus korraldas;
 
-- 8¹) rahvusvahelise kaitse saanud isiku või perekonna eest välismaalasele rahvusvahelise kaitse andmise seaduse § 73 lõike 5 punktides 1 ja 3 nimetatud kulude katmise andmed;
+- 8¹) rahvusvahelise kaitse saanud isiku või perekonna eest välismaalasele rahvusvahelise kaitse andmise seaduse § 91 lõikes 6 nimetatud kulude katmise andmed;
 
 - 8²) lastekaitseseaduse § 15 lõikes 5 sätestatud ülesannete täitmisega seotud andmed – isiku ja selle lapse üldandmed, kes on teise Euroopa Liidu liikmesriigi taotluses nimetatud, menetlusega seotud üldandmed ning teise Euroopa Liidu liikmesriigi taotluses nimetatud isikutega seotud toimingute ja dokumentide andmed;
 

@@ -1,37 +1,35 @@
-# § 23. Kinnipidamiskeskusse paigutamine
+# § 23. Eestis viibimisaluseta viibiva välismaalase kinnipidamine ja kinnipidamiskeskusesse paigutamine
 
-(1) Politsei- ja Piirivalveamet või Kaitsepolitseiamet taotleb halduskohtult loa pidada Eestis viibimisaluseta viibiv välismaalane kinni ja paigutada ta kinnipidamiskeskusesse kuni kaheks kuuks, kui käesolevas seaduses sätestatud järelevalvemeetmete kohaldamine ei taga välismaalase Eestist lahkuma kohustamise menetluse läbiviimise või lahkumiskohustuse täitmise tulemuslikkust. See on eelkõige lubatud juhul, kui:
+(1) Politsei- ja Piirivalveamet või Kaitsepolitseiamet võib viibimisaluseta Eestis viibivat välismaalast käesoleva paragrahvi lõikes 2 sätestatud alusel ning käesoleva seaduse § 23¹ lõigetes 1 ja 2 nimetatud asutuses kinni pidada kuni 48 tundi, kui käesolevas seaduses sätestatud järelevalvemeetmeid ei ole võimalik tõhusalt kohaldada tema väljasõidukohustuse ettevalmistamiseks või selle täitmiseks.
 
-- 1) esineb välismaalase põgenemise oht;
+(2) Välismaalast võib kinni pidada järgmistel alustel:
 
-- 2) välismaalane ei täida kaasaaitamiskohustust või
+- 1) isiku tuvastamine või isikusamasuse kontrollimine;
 
-- 3) välismaalasel puuduvad tagasipöördumiseks vajalikud dokumendid või nende hankimine vastuvõtvast või transiidiriigist viibib.
+- 2) isiku kodakondsuse kontrollimine või väljaselgitamine;
 
-(1¹) Halduskohus annab loa välismaalase kinnipidamiseks kuni kaheks kuuks käesoleva paragrahvi lõikes 1 sätestatud alusel, kui käesolevas seaduses sätestatud järelevalvemeetmeid ei ole võimalik tõhusalt kohaldada. Kinnipidamine peab olema kooskõlas proportsionaalsuse põhimõttega ning kinnipidamisel peab igal üksikjuhtumil arvestama välismaalasega seotud olulisi asjaolusid.
+- 3) põgenemisohu esinemine;
 
-(2) [Kehtetu]
+- 4) välismaalane takistab või väldib väljasõidukohustuse menetluse läbiviimist;
 
-(3) [Kehtetu]
+- 5) välismaalane ei täida kaasaaitamiskohustust;
 
-(4) Politsei- ja Piirivalveamet võib väljasaadetava paigutada politsei arestimajja või teise kinnipidamiskohta, kui väljasaadetava kinnipidamine kinnipidamiskeskuses ei ole võimalik kinnipeetavate arvu ettenägematu kasvu tõttu või see on vajalik turvalisuse või tervisekaitse kaalutlustel.
+- 6) välismaalasel puuduvad tagasipöördumiseks vajalikud dokumendid või nende hankimine vastuvõtvast või transiidiriigist viibib;
 
-(5) Käesoleva paragrahvi lõikes 4 sätestatud juhul peab tagama välismaalasele vähemalt järgmiste teenuste osutamise:
+- 7) avaliku korra või riigi julgeoleku tagamine;
 
-- 1) tervisekontroll ja vajaliku tervishoiuteenuse kättesaadavus käesoleva seaduse § 26⁹ lõikes 7 sätestatud ulatuses;
+- 8) välismaalane saadetakse välja teise Schengeni konventsiooni või Euroopa Liidu liikmesriiki või kiirmenetluse korras kolmandasse riiki tagasivõtulepingu või muu kokkuleppe kohaselt;
 
-- 2) toitlustamine;
+- 9) sisenemiskeelu otsuse täitmine;
 
-- 3) informeerimine tema õigustest ja kohustustest;
+- 10) välismaalasele rahvusvahelise kaitse andmise seaduse § 65 lõike 2 punkti 4 alusel kinni peetud välismaalase väljasõidukohustuse täitmine.
 
-- 4) vajaduse korral käesoleva seaduse alusel tehtavas menetlustoimingus keeleabi andmine;
+(3) Kui välismaalast on vaja käesoleva paragrahvi lõikes 2 sätestatud alusel ja lõikes 1 nimetatud tingimusi arvestades kinni pidada kauem kui 48 tundi, taotleb Politsei- ja Piirivalveamet või Kaitsepolitseiamet halduskohtult loa tema kinnipidamiseks ja paigutamiseks Politsei- ja Piirivalveameti või Kaitsepolitseiameti määratud kinnipidamiskohta kuni neljaks kuuks.
 
-- 5) vajaduse korral varustamine esmavajalike riietus- ja muude tarbeesemete ning isikliku hügieeni vahenditega;
+(4) Kui lahkumisettekirjutus on tehtud välismaalasele, keda Euroopa Parlamendi ja nõukogu määruse (EL) 2024/1348 alusel läbiviidavas piirimenetluses kinni ei peetud, võidakse tema väljasõidukohustus täita kinnipidamise teel, kui esinevad käesoleva paragrahvi lõikes 1 nimetatud tingimused ja lõike 2 punktis 3, 4 või 7 sätestatud alus.
 
-- 6) välismaalase soovi korral suhtlemise ja kokkusaamise võimaldamine käesoleva seaduse §-s 26¹⁰ nimetatud isikuga, kui ei esine nimetatud seaduses sätestatud alust kokkusaamine keelata.
+(5) Halduskohus annab käesoleva paragrahvi lõikes 2 sätestatud alusel loa välismaalase kinnipidamiseks Politsei- ja Piirivalveameti või Kaitsepolitseiameti määratud kinnipidamiskohas kuni neljaks kuuks, kui käesolevas seaduses sätestatud järelevalvemeetmeid ei ole võimalik tõhusalt kohaldada.
 
-(6) Kui välismaalane paigutatakse vangla nõusolekul vanglasse või arestimajja, eraldatakse ta vanglakaristust kandvast kinnipeetavast, eelvangistust kandvast vahistatust ja aresti kandvast isikust. Vanglasse või arestimajja paigutatud välismaalase kinnipidamisele kohaldatakse vangistusseaduses vanglas või arestimajas kinnipidamise kohta sätestatut, arvestades käesolevas paragrahvis sätestatud erisusi.
+(6) Kui halduskohus on andnud välismaalasele rahvusvahelise kaitse andmise seaduse alusel loa sellise välismaalase kinnipidamiseks, kelle rahvusvahelise kaitse menetlus on lõpliku otsusega lõppenud või kellel ei ole õigust Eestis lõpliku otsuse tegemiseni viibida, ning Politsei- ja Piirivalveameti või Kaitsepolitseiameti hinnangul esinevad käesoleva paragrahvi lõikes 1 nimetatud tingimused ja lõikes 2 sätestatud alus välismaalase kinnipidamiseks tema väljasaatmise eesmärgil, võib Politsei- ja Piirivalveamet või Kaitsepolitseiamet välismaalast väljasaatmise eesmärgil kinni pidada loas määratud kinnipidamistähtaja lõpuni.
 
-(7) Käesoleva paragrahvi lõikes 4 sätestatud juhul majutatakse perekonnaliikmed kokku. Alaealise välismaalase suhtes kohaldatakse käesoleva seaduse § 26⁵ lõigetes 7 ja 8 sätestatut.
-
-(8) Kui Eestist lahkuma kohustamise menetluse tagamiseks on kinnipidamiskeskusesse paigutatud välismaalane, kellele ei ole tehtud lahkumisettekirjutust, kohaldatakse tema kinnipidamisele käesolevas seaduses väljasaadetava kinnipidamiskeskuses kinnipidamise kohta sätestatut.
+(7) Kinnipidamiseks loa saamise taotluses esitatavate andmete ja tõendite loetelu kehtestab valdkonna eest vastutav minister määrusega.
