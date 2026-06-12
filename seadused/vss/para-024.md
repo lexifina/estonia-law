@@ -8,8 +8,8 @@
 
 (2) Kui väljasaadetav võetakse kriminaalasjas kahtlustatava või süüdistatavana vahi alla, vabastatakse väljasaadetav kinnipidamiskeskusest vahi alla võtmise määruse alusel.
 
-(3) Ettekirjutuse tühistamise või kehtetuks tunnistamise või välismaalasele viibimisaluse andmise otsuse korral vabastatakse välismaalane kinnipidamiskeskusest ettekirjutuse tühistamise või kehtetuks tunnistamise või viibimisaluse andmise otsuse alusel.
+(3) Väljasõidukohustuse pannud haldusakti tühistamise või kehtetuks tunnistamise või välismaalasele viibimisaluse andmise otsuse korral vabastatakse välismaalane kinnipidamiskeskusest väljasõidukohustuse pannud haldusakti tühistamise või kehtetuks tunnistamise või viibimisaluse andmise otsuse alusel.
 
-(4) Ettekirjutuse tühistamisest või kehtetuks tunnistamisest või Eestis viibimisaluse andmisest teavitab Politsei- ja Piirivalveamet kohe välismaalast.
+(4) Väljasõidukohustuse pannud haldusakti tühistamisest või kehtetuks tunnistamisest või Eestis viibimisaluse andmisest teavitab Politsei- ja Piirivalveamet kohe välismaalast.
 
 (5) Kinnipidamiskeskusest vabastamine ei anna väljasaadetavale seaduslikku alust Eestis viibida.

@@ -4,6 +4,8 @@
 
 (1¹) Lahkumisettekirjutuses määratakse lahkumiskohustuse vabatahtliku täitmise tähtaeg.
 
+(1²) Kui välismaalasel, kelle suhtes kohaldatakse piiril toimuvat väljasõidukohustuse menetlust, on kehtiv reisidokument, võib Politsei- ja Piirivalveamet või Kaitsepolitseiamet välismaalase taotlusel teha otsuse lahkumiskohustuse vabatahtliku täitmise tähtaja andmise kohta, arvestades Euroopa Parlamendi ja nõukogu määruses (EL) 2024/1349 sätestatut.
+
 (2) Lahkumiskohustuse vabatahtliku täitmise tähtaja võib jätta määramata ja lahkumisettekirjutuse kohe sundtäita, kui:
 
 - 1) esineb välismaalase põgenemise oht;
@@ -14,7 +16,7 @@
 
 - 4) välismaalane kujutab ohtu avalikule korrale või riigi julgeolekule;
 
-- 5) välismaalase kohta on tehtud käesoleva seaduse § 28² lõikes 1 või 1¹ sätestatud riiki mittelubamise otsus;
+- 5) välismaalase kohta on tehtud käesoleva seaduse § 6¹⁶ lõikes 1 või 2 sätestatud sisenemiskeelu otsus;
 
 - 6) lahkumisettekirjutus tehakse välismaalasele, kes on kinni peetud Eesti välispiiri ebaseadusliku ületamise tõttu ning kes ei ole saanud luba või õigust Eestis viibida;
 

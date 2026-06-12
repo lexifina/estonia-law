@@ -25,3 +25,5 @@
 (10) Õiguskantsler täidab inimõiguste kaitse ja edendamise ülesandeid, lähtudes ÜRO Peaassamblee 1993. aasta 20. detsembri resolutsioonist nr 48/134 „Inimõiguste kaitse ja edendamise riiklike asutuste staatuse ja toimimise põhimõtted”.
 
 (11) Õiguskantsler täidab tulenevalt puuetega inimeste õiguste konventsiooni artikli 33 lõikest 2 konventsiooni rakendamise edendamise, kaitse ja seire ülesandeid.
+
+(12) Õiguskantsler täidab sõltumatu järelevalveasutuse ülesandeid, mis on ette nähtud Euroopa Parlamendi ja nõukogu määruse (EL) 2024/1356, millega kehtestatakse kolmanda riigi kodanike taustakontroll välispiiridel ning muudetakse määrusi (EÜ) nr 767/2008, (EL) 2017/2226, (EL) 2018/1240 ja (EL) 2019/817 (ELT L, 2024/1356, 22.05.2024), artiklis 10 ning Euroopa Parlamendi ja nõukogu määruse (EL) 2024/1348, millega luuakse rahvusvahelise kaitse ühine menetlus liidus ja tunnistatakse kehtetuks direktiiv 2013/32/EL (ELT L, 2024/1348, 22.05.2024), artikli 43 lõikes 4.

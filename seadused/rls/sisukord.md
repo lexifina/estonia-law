@@ -360,6 +360,8 @@
 
     - 4. jaotis Välismaalaste seaduse alusel tehtavad toimingud
 
+    - 5. jaotis Politsei- ja Piirivalveameti väljastatavad tõendid
+
 - 12. peatükk Sotsiaalministeeriumi valitsemisala toimingud
 
   - 1. jagu Ravimiameti toimingud

@@ -1,6 +1,6 @@
 # § 38. Isikut tõendavate dokumentide seaduse alusel tehtava toimingu eest riigilõivu tasumisest vabastamine ja riigilõivumäära vähendamine
 
-(1) Politsei- ja Piirivalveametil ning konsulaarametnikul on õigus isiku majanduslikust olukorrast lähtuvalt või riigiasutuse või kohaliku omavalitsuse üksuse organi põhjendatud taotluse alusel vabastada isik käesoleva seaduse §-s 272 sätestatud riigilõivu tasumisest või vähendada tasutava riigilõivu määra.
+(1) Politsei- ja Piirivalveametil ning konsulaarametnikul on õigus isiku majanduslikust olukorrast lähtuvalt või riigiasutuse või kohaliku omavalitsuse üksuse organi põhjendatud taotluse alusel vabastada isik käesoleva seaduse §-s 272 või §-s 276² sätestatud riigilõivu tasumisest või vähendada tasutava riigilõivu määra.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud riigilõivuvabastust ei kohaldata ja riigilõivumäära ei vähendata, kui taotletav dokument ei ole kohustuslik ning taotleja ei põhjenda vältimatut vajadust kasutada dokumenti.
 

@@ -8,7 +8,7 @@
 
 - 2¹) lühiajaliseks Eestis töötamiseks antud pikaajalise viisa alusel Eestis viibiv ja töötav välismaalane;
 
-- 3) Eestis viibiv rahvusvahelise kaitse, sealhulgas ajutise kaitse saaja või rahvusvahelise kaitse taotleja, kellel on õigus Eestis töötada välismaalasele rahvusvahelise kaitse andmise seaduses sätestatud tingimustel.
+- 3) Eestis viibiv rahvusvahelise kaitse taotleja, kellel on õigus Eestis töötada välismaalasele rahvusvahelise kaitse andmise seaduses sätestatud tingimustel.
 
 (2) Käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud Eesti elanikul, kelle elukoht on mitmes riigis, on õigus töövõime hindamisele ja töövõimetoetusele, kui ta on resident tulumaksuseaduse § 6 lõike 1 tähenduses või kui ta elab Eestis püsivalt välismaalaste seaduse tähenduses.
 

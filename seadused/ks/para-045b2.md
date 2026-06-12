@@ -1,6 +1,6 @@
 # § 45². Maakohtu ja ringkonnakohtu kohtuniku ajutine kaasamine halduskohtu koosseisu
 
-(1) Väljasõidukohustuse ja sissesõidukeelu seaduse § 15⁴ lõike 4 või välismaalasele rahvusvahelise kaitse andmise seaduse § 36⁶ lõike 4 kohaselt laekunud teabe alusel võivad ringkonnakohtute esimehed ühise otsusega saata maakohtu või ringkonnakohtu kohtuniku tema nõusolekuta välismaalase kinnipidamise loa taotlusi ajutiselt läbi vaatama halduskohtusse, kui see on vajalik õigusemõistmise korrakohaseks toimimiseks.
+(1) Väljasõidukohustuse ja sissesõidukeelu seaduse § 23³ lõike 4 või välismaalasele rahvusvahelise kaitse andmise seaduse § 72 lõike 2 või § 73 lõike 6 kohaselt laekunud teabe alusel võivad ringkonnakohtute esimehed ühise otsusega saata maakohtu või ringkonnakohtu kohtuniku tema nõusolekuta välismaalase kinnipidamise loa taotlusi ajutiselt läbi vaatama halduskohtusse, kui see on vajalik õigusemõistmise korrakohaseks toimimiseks.
 
 (1¹) Erakorralise või sõjaseisukorra ajal kaasatakse kohtunik halduskohtusse käesoleva seaduse §-s 38⁴ sätestatud korras.
 

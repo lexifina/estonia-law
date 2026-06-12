@@ -8,4 +8,4 @@ Taotleja on isik, kes on omandanud välisriigi kutsekvalifikatsiooni ja soovib t
 
 - 3) välismaalane, kes viibib Eestis pikaajalise elaniku elamisloa alusel;
 
-- 4) rahvusvahelise kaitse saaja, kes viibib Eestis tähtajalise elamisloa alusel.
+- 4) rahvusvahelise kaitse saaja, kes viibib Eestis tähtajalise elamisloa alusel, või rahvusvahelise kaitse taotleja, kellel on õigus Eestis töötada.
