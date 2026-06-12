@@ -22,6 +22,8 @@
 
 (2²) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud tingimuse täitmisel arvatakse vahetult enne pikaajalise elaniku elamisloa taotluse esitamisele eelneva Eestis elamise aja hulka vahetult enne rahvusvahelise kaitse saamisele eelnenud rahvusvahelise kaitse taotlejana elamise aeg ja rahvusvahelise kaitse saajana Eestis elamise aeg.
 
+(2³) Kui rahvusvahelise kaitse saaja on viibinud teises Euroopa Liidu liikmesriigis ebaseaduslikult, ei arvestata eelneva Eestis elamise aja hulka seda Eestis elamise perioodi, mis eelnes teises liikmesriigis ebaseaduslikule viibimisele. Politsei- ja Piirivalveamet võib käesolevas lõikes sätestatust teha erandeid humaansetel põhjustel.
+
 (3) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud elamisloa alusel elamise nõuet ja punkti 2 ei kohaldata välismaalase suhtes, kes on kaotanud Eesti kodakondsuse või kes on saanud ekslikult Eesti kodaniku isikut tõendava dokumendi, kuue kuu jooksul, arvates Eesti kodakondsuse kaotamisest või Eesti kodaniku isikut tõendava dokumendi kehtetuks tunnistamisest.
 
 (4) Käesoleva paragrahvi lõiget 3 ei kohaldata välismaalase suhtes, kes on esitanud Eesti kodakondsuse või Eesti kodaniku isikut tõendava dokumendi taotlemisel valeandmeid menetluses tähtsust omavate asjaolude kohta või võltsitud dokumente.
