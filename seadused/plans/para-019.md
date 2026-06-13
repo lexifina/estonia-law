@@ -6,9 +6,9 @@
 
 (3) Üleriigilise planeeringu ja keskkonnamõju strateegilise hindamise aruande eelnõu avalik väljapanek kestab vähemalt 30 päeva.
 
-(4) Üleriigilise planeeringu ja keskkonnamõju strateegilise hindamise aruande eelnõu avalikust väljapanekust teatatakse käesoleva seaduse § 15 lõigetes 1 ja 2 nimetatud isikutele ja asutustele hiljemalt 14 päeva enne avaliku väljapaneku algust. Teates märgitakse avaliku väljapaneku aeg ja koht ning käesoleva paragrahvi lõikes 6 nimetatud teave.
+(4) Üleriigilise planeeringu ja keskkonnamõju strateegilise hindamise aruande eelnõu avalikust väljapanekust teatatakse käesoleva seaduse § 15 lõigetes 1 ja 2 nimetatud isikutele ja asutustele enne avaliku väljapaneku algust. Teates märgitakse avaliku väljapaneku aeg ja koht ning käesoleva paragrahvi lõikes 6 nimetatud teave.
 
-(5) Üleriigilise planeeringu ja keskkonnamõju strateegilise hindamise aruande eelnõu avaliku väljapaneku toimumise aeg ja koht teatatakse ühes üleriigilise levikuga ajalehes hiljemalt 14 päeva enne avaliku väljapaneku algust. Teade avalikust väljapanekust avaldatakse üleriigilise planeeringu koostamise korraldaja veebilehel.
+(5) Üleriigilise planeeringu ja keskkonnamõju strateegilise hindamise aruande eelnõu avaliku väljapaneku toimumise aeg ja koht teatatakse ühes üleriigilise levikuga ajalehes enne avaliku väljapaneku algust. Teade avalikust väljapanekust avaldatakse üleriigilise planeeringu koostamise korraldaja veebilehel.
 
 (6) Käesoleva paragrahvi lõikes 4 nimetatud teates tuleb tutvustada lühidalt üleriigilise planeeringu sisu ja planeeringu elluviimisega eeldatavalt kaasneda võivaid olulisi mõjusid, sealhulgas märkida olulisemad kavandatavad muudatused võrreldes olemasoleva olukorraga.
 

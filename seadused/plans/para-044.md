@@ -11,3 +11,5 @@
 (4¹) Korteriomanditeks jagatud kinnisomandi puhul loetakse käesolevas seaduses nimetatud teated kinnisasja omanikule edastatuks ka juhul, kui teade on edastatud korteriühistule. Korteriühistu juhatus on kohustatud edastama saadud teate kõigile korteriomanikele.
 
 (5) Riigi eriplaneeringu detailse lahenduse koostamise vältel avalikustatakse see lahendus koos olulisemate lisade, eelkõige uuringute, kooskõlastuste, arvamuste ja muu ajakohase teabega riigi eriplaneeringu koostamise korraldaja veebilehel.
+
+(6) Riigi eriplaneeringu koostamise korraldaja võib planeeringu koostamise käigus esitatud kirjalikele arvamustele vastata koondvastusega enne planeeringu avalikku väljapanekut, kuid mitte hiljem kui 60 päeva möödumisel kirjalike arvamuste saamisest arvates.

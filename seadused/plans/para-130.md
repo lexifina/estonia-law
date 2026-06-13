@@ -8,9 +8,9 @@
 
 - 2) planeeringuga soovitakse muuta kehtestatud üldplaneeringut;
 
-- 3) planeeringuga kavandatakse linnaehituslikult olulisi muudatusi;
+- 3) planeeringuga kavandatakse linnaehituslikult olulisi muudatusi.
 
-- 4) planeering koostatakse olulise keskkonnamõjuga tegevuse kavandamiseks.
+- 4) [Kehtetu]
 
 (3) Taotletud planeeringuala muutmine on lubatud planeerimisalase tegevuse korraldaja ja huvitatud isiku kokkuleppel. Kui planeeringu koostamise korraldaja muudab planeerimismenetluses taotluse eset, sealhulgas laiendab esialgselt taotletud planeeringuala, siis on huvitatud isikul õigus nõuda planeeringu koostamise korraldajalt planeeringu koostamiseks või koostamise tellimiseks täiendavate kulutuste kandmise proportsionaalset jagamist planeeringu koostamise korraldaja ja huvitatud isiku vahel.
 

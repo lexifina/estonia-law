@@ -4,7 +4,9 @@
 
 - 1) detailplaneeringu kehtestamisest on möödunud vähemalt viis aastat ja detailplaneeringut ei ole asutud ellu viima;
 
-- 2) planeeringu koostamise korraldaja või planeeritava kinnistu omanik soovib planeeringu elluviimisest loobuda.
+- 2) planeeringu koostamise korraldaja või planeeritava kinnistu omanik soovib planeeringu elluviimisest loobuda;
+
+- 3) pärast detailplaneeringu kehtestamist on ilmnenud asjaolud, mis välistavad planeeringu elluviimise tulevikus.
 
 (2) Detailplaneeringu võib tunnistada osaliselt kehtetuks, kui on tagatud planeeringu terviklahenduse elluviimine pärast detailplaneeringu osalist kehtetuks tunnistamist.
 
@@ -14,7 +16,7 @@
 
 (5) Detailplaneeringu kehtetuks tunnistamisest teavitatakse käesoleva seaduse § 127 lõigetes 1 ja 2 nimetatud isikuid ja asutusi ning teavitatakse ajalehes lähtudes käesoleva seaduse § 139 lõigetes 3 ja 5 sätestatud nõuetest.
 
-(6) Detailplaneeringu tunnistab kehtetuks kohaliku omavalitsuse volikogu.
+(6) Detailplaneeringu tunnistab kehtetuks kohaliku omavalitsuse üksus.
 
 (7) Detailplaneeringu muutmiseks tuleb koostada uus sama planeeringuala hõlmav detailplaneering, lähtudes käesolevas seaduses detailplaneeringu koostamisele ettenähtud nõuetest.
 

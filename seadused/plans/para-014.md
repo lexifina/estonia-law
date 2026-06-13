@@ -16,7 +16,7 @@
 
 - 7) muude käesolevas paragrahvis nimetatud ülesannetega seonduvate ülesannete lahendamine.
 
-(2) Käesoleva seaduse § 13 lõikes 2 nimetatud teemaplaneeringu ülesanded on:
+(2) Mereala ja sellega piirneva rannikuala ning majandusvööndi teemaplaneeringu ülesanded on:
 
 - 1) mereala tasakaalustatud ruumilise arengu üldiste põhimõtete ja suundumuste määratlemine;
 

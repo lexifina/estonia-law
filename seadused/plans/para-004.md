@@ -18,6 +18,8 @@
 
 (2¹) Planeeringu koostamise korraldaja võib ehitusprojekti aluseks oleva planeeringu, samuti riigi või kohaliku omavalitsuse eriplaneeringu tellimise ja käesoleva paragrahvi lõike 2 punktis 5 nimetatud mõjude hindamise kulude kandmiseks sõlmida lepingu planeeringu koostamisest huvitatud isikuga.
 
+(2²) Planeerimisalase tegevuse korraldaja võib määrata planeerimismenetluses toimingu tegemiseks mõistliku tähtaja juhul, kui käesolevas seaduses või muus õigusaktis ei ole toimingu tegemiseks tähtaega sätestatud.
+
 (3) Valdkonna eest vastutav minister võib moodustada kuni kahekümnest liikmest koosneva nõukoja, mis nõustab planeerimisalase tegevuse korraldajaid ja töötab välja juhendeid tasakaalustatud ning ühiskonnaliikmete pikaajalisi vajadusi ja huve arvestava ruumilise arengu saavutamiseks.
 
 (4) Vabariigi Valitsus kehtestab määrusega koostöö tegemise korra ja planeeringute kooskõlastamise alused.
