@@ -1,10 +1,6 @@
 # § 136. Detailplaneeringu avaliku väljapaneku tulemuste avalik arutelu
 
-(1) Detailplaneeringu avaliku väljapaneku tulemuste avaliku arutelu korraldab detailplaneeringu koostamise korraldaja 45 päeva jooksul pärast avaliku väljapaneku lõppemist. Avalik arutelu korraldatakse vähemalt planeeringuala:
-
-- 1) valla või asula keskuses;
-
-- 2) linna või linnaosa keskuses.
+(1) Detailplaneeringu avaliku väljapaneku tulemuste avaliku arutelu korraldab detailplaneeringu koostamise korraldaja 45 päeva jooksul pärast avaliku väljapaneku lõppemist. Avalik arutelu korraldatakse vähemalt planeeringuala kohaliku omavalitsuse üksuse sobivas kohas.
 
 (2) Avaliku arutelu korraldamine ei ole nõutav, kui detailplaneeringu kohta ei esitatud avaliku väljapaneku kestel kirjalikke arvamusi või kui kõik kirjalikult esitatud arvamused on arvesse võetud.
 

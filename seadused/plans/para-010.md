@@ -4,4 +4,4 @@
 
 (2) Riiklikku huvi väljendav planeering peab lähtuma riiklikest huvidest, arvestades võimaluse korral kohalikke huve ja vajadusi.
 
-(3) Kohalikku huvi väljendav planeering peab lähtuma kohalikest huvidest ja olema kooskõlas riiklikke huve väljendava planeeringuga ning vajaduse korral teiste ruumilist aspekti väljendavate strateegiliste dokumentidega.
+(3) Kohalikku huvi väljendav planeering peab lähtuma kohalikest huvidest ja olema kooskõlas riiklikke huve väljendava planeeringuga ning teiste ruumilist aspekti väljendavate strateegiliste dokumentidega.

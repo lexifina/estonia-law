@@ -8,7 +8,7 @@
 
 - 3) krundi ehitusõiguse määramine;
 
-- 4) detailplaneeringu kohustuslike hoonete ja rajatiste toimimiseks vajalike ehitiste, sealhulgas tehnovõrkude ja -rajatiste ning avalikule teele juurdepääsuteede võimaliku asukoha määramine;
+- 4) detailplaneeringu kohustuslike hoonete ja rajatiste toimimiseks vajalike ehitiste, sealhulgas asjaõigusseaduse tähenduses tehnovõrkude ja -rajatiste ning avalikule teele juurdepääsuteede võimaliku asukoha määramine;
 
 - 5) ehitise ehituslike tingimuste määramine;
 

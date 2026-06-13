@@ -2,9 +2,9 @@
 
 (1) Üleriigiline planeering koostatakse kogu riigi territooriumi ja majandusvööndi kohta.
 
-(2) Üleriigilise planeeringu võib koostada teemaplaneeringuna merealade ja nendega piirneva rannikuala, samuti majandusvööndi planeerimiseks.
+(2) Üleriigilise planeeringu võib koostada teemaplaneeringuna.
 
-(3) Üleriigilise planeeringu eesmärk on riigi ruumilise arengu põhimõtete ja suundumuste määratlemine.
+(3) Üleriigiline planeering on planeering, mille eesmärk on määrata kindlaks riigi territooriumi ja majandusvööndi säästva ning tasakaalustatud ruumilise arengu pikaajalised põhimõtted ja suundumused ning kavandada Eesti strateegiliste sihtide saavutamiseks terviklik ruumilahendus.
 
 (4) Üleriigilise planeeringu koostamisel on kohustuslik keskkonnamõju strateegiline hindamine.
 

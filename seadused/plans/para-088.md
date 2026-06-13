@@ -1,6 +1,6 @@
 # § 88. Üldplaneeringu avaliku väljapaneku tulemuste avalik arutelu
 
-(1) Üldplaneeringu avaliku väljapaneku tulemuste avalik arutelu korraldatakse 45 päeva jooksul pärast avaliku väljapaneku lõppemist. Avalik arutelu korraldatakse vähemalt planeeringuala kohaliku omavalitsuse üksuse keskuses ja valla suuremate asulate keskustes. Linnaosadega linnades korraldatakse avalik arutelu linnaosa keskuses.
+(1) Üldplaneeringu avaliku väljapaneku tulemuste avalik arutelu korraldatakse 45 päeva jooksul pärast avaliku väljapaneku lõppemist. Avalik arutelu korraldatakse vähemalt planeeringuala kohaliku omavalitsuse üksuse keskuses. Linnaosadega linnades korraldatakse avalik arutelu linnaosa keskuses.
 
 (2) Avaliku arutelu korraldamine ei ole nõutav, kui üldplaneeringu kohta ei esitatud avaliku väljapaneku kestel kirjalikke arvamusi või kui kõik kirjalikult esitatud arvamused on arvesse võetud.
 

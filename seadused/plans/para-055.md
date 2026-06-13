@@ -10,4 +10,4 @@
 
 (4) Maakonnaplaneeringu koostamise korraldaja on Majandus- ja Kommunikatsiooniministeerium.
 
-(5) Maakonnaplaneeringu koostamise korraldamise korral täidab käesoleva seaduse § 4 lõike 2 punktides 3‒5 nimetatud ülesandeid Maa- ja Ruumiamet.
+(5) [Kehtetu]

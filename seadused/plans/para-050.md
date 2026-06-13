@@ -8,9 +8,9 @@
 
 (4) Riigi eriplaneeringu avalik väljapanek kestab vähemalt 30 päeva.
 
-(5) Riigi eriplaneeringu avalikust väljapanekust teatatakse käesoleva seaduse § 44 lõigetes 1 ja 2 nimetatud isikutele ja asutustele hiljemalt 14 päeva enne avaliku väljapaneku algust. Teates märgitakse riigi eriplaneeringu avaliku väljapaneku aeg ja koht ning käesoleva paragrahvi lõikes 7 nimetatud teave.
+(5) Riigi eriplaneeringu avalikust väljapanekust teatatakse käesoleva seaduse § 44 lõigetes 1 ja 2 nimetatud isikutele ja asutustele enne avaliku väljapaneku algust. Teates märgitakse riigi eriplaneeringu avaliku väljapaneku aeg ja koht ning käesoleva paragrahvi lõikes 7 nimetatud teave.
 
-(6) Riigi eriplaneeringu avaliku väljapaneku toimumise aeg ja koht teatatakse ühes üleriigilise levikuga ajalehes, planeeringuala kohaliku omavalitsuse üksuse valla- või linnalehes või linnaosadega linnade puhul linnaosalehes ning Ametlikes Teadaannetes hiljemalt 14 päeva enne avaliku väljapaneku algust. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või ei ole teatamine valla- või linnalehe ilmumissageduse tõttu hiljemalt 14 päeva enne avaliku väljapaneku algust võimalik, avaldatakse teade hiljemalt 14 päeva enne avaliku väljapaneku algust planeeringuala maakonnalehes. Teade riigi eriplaneeringu avalikust väljapanekust avaldatakse riigi eriplaneeringu koostamise korraldaja veebilehel.
+(6) Riigi eriplaneeringu avaliku väljapaneku toimumise aeg ja koht teatatakse ühes üleriigilise levikuga ajalehes, planeeringuala kohaliku omavalitsuse üksuse valla- või linnalehes või linnaosadega linnade puhul linnaosalehes ning Ametlikes Teadaannetes enne avaliku väljapaneku algust. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või ei ole teatamine valla- või linnalehe ilmumissageduse tõttu enne avaliku väljapaneku algust võimalik, avaldatakse teade enne avaliku väljapaneku algust planeeringuala maakonnalehes. Teade riigi eriplaneeringu avalikust väljapanekust avaldatakse riigi eriplaneeringu koostamise korraldaja veebilehel.
 
 (7) Käesoleva paragrahvi lõikes 6 nimetatud teates tuleb:
 

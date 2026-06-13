@@ -1,6 +1,6 @@
 # § 87. Üldplaneeringu avalik väljapanek
 
-(1) Pärast üldplaneeringu ja keskkonnamõju strateegilise hindamise aruande vastuvõtmist korraldab planeeringu koostamise korraldaja üldplaneeringu avaliku väljapaneku. Avalik väljapanek korraldatakse vähemalt planeeringuala kohaliku omavalitsuse üksuse keskuses ja valla suuremate asulate keskustes. Linnaosadega linnades korraldatakse avalik väljapanek linnaosa keskuses.
+(1) Pärast üldplaneeringu ja keskkonnamõju strateegilise hindamise aruande vastuvõtmist korraldab planeeringu koostamise korraldaja üldplaneeringu avaliku väljapaneku. Avalik väljapanek korraldatakse vähemalt planeeringuala kohaliku omavalitsuse üksuse keskuses. Linnaosadega linnades korraldatakse avalik väljapanek linnaosa keskuses.
 
 (2) Avaliku väljapaneku jooksul on igal isikul õigus avaldada üldplaneeringu kohta arvamust.
 
@@ -8,9 +8,9 @@
 
 (4) Üldplaneeringu avalik väljapanek kestab vähemalt 30 päeva.
 
-(5) Üldplaneeringu avalikust väljapanekust teatatakse käesoleva seaduse § 76 lõigetes 1 ja 2 nimetatud isikutele ja asutustele hiljemalt 14 päeva enne avaliku väljapaneku algust. Teates märgitakse üldplaneeringu avaliku väljapaneku aeg ja koht ning käesoleva paragrahvi lõikes 7 nimetatud teave.
+(5) Üldplaneeringu avalikust väljapanekust teatatakse käesoleva seaduse § 76 lõigetes 1 ja 2 nimetatud isikutele ja asutustele enne avaliku väljapaneku algust. Teates märgitakse üldplaneeringu avaliku väljapaneku aeg ja koht ning käesoleva paragrahvi lõikes 7 nimetatud teave.
 
-(6) Üldplaneeringu avaliku väljapaneku ja avaliku arutelu toimumise aeg ja koht teatatakse valla- või linnalehes, samuti maakonnalehes või üleriigilise levikuga ajalehes, mille on kohaliku omavalitsuse üksus määranud valla või linna ametlike teadete avaldamise kohaks, hiljemalt 14 päeva enne avaliku väljapaneku algust. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või ei ole teatamine valla- või linnalehe ilmumissageduse tõttu hiljemalt 14 päeva enne avaliku väljapaneku algust võimalik, avaldatakse teade hiljemalt 14 päeva enne avaliku väljapaneku algust planeeringuala maakonnalehes. Teade üldplaneeringu avalikust väljapanekust ja avalikust arutelust avaldatakse üldplaneeringu koostamise korraldaja veebilehel.
+(6) Üldplaneeringu avaliku väljapaneku toimumise aeg ja koht teatatakse valla- või linnalehes, samuti maakonnalehes või üleriigilise levikuga ajalehes, mille on kohaliku omavalitsuse üksus määranud valla või linna ametlike teadete avaldamise kohaks, enne avaliku väljapaneku algust. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või ei ole teatamine valla- või linnalehe ilmumissageduse tõttu võimalik, avaldatakse teade enne avaliku väljapaneku algust planeeringuala maakonnalehes. Teade üldplaneeringu avalikust väljapanekust avaldatakse üldplaneeringu koostamise korraldaja veebilehel.
 
 (7) Käesoleva paragrahvi lõikes 6 nimetatud teates tuleb:
 

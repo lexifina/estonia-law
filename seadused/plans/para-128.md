@@ -26,7 +26,9 @@
 
 - 2) detailplaneeringu koostamise vajadus;
 
-- 3) võimalike uuringute vajadus.
+- 3) võimalike uuringute vajadus;
+
+- 4) algatamise otsusega tutvumise aeg ja koht.
 
 (6) Detailplaneeringu algatamisest teavitatakse 30 päeva jooksul algatamisest arvates valla- või linnalehes või linnaosadega linnade puhul linnaosalehes, samuti maakonnalehes või üleriigilise levikuga ajalehes, mille kohaliku omavalitsuse üksus on määranud valla või linna ametlike teadete avaldamise kohaks. Kui teavitamine ei ole valla- või linnalehe ilmumissageduse tõttu 30 päeva jooksul võimalik, avaldatakse teade valla- või linnalehes esimesel võimalusel, samuti teavitatakse 30 päeva jooksul algatamisest arvates maakonnalehes. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub, avaldatakse teade 30 päeva jooksul planeeringu algatamisest arvates planeeringuala maakonnalehes.
 

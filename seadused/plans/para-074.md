@@ -10,7 +10,7 @@
 
 (4) Üldplaneeringu koostamisel on kohustuslik keskkonnamõju strateegiline hindamine. Üldplaneeringu teemaplaneeringu koostamisel tuleb anda eelhinnang ja kaaluda keskkonnamõju strateegilist hindamist, lähtudes keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse § 33 lõigetes 4 ja 5 sätestatud kriteeriumidest ning § 33 lõike 6 kohaste asjaomaste asutuste seisukohtadest.
 
-(5) Üldplaneering on kohaliku omavalitsuse eriplaneeringu ja detailplaneeringu koostamise ja detailplaneeringu koostamise kohustuse puudumisel projekteerimistingimuste andmise alus.
+(5) Üldplaneering on detailplaneeringu koostamise ja detailplaneeringu koostamise kohustuse puudumisel projekteerimistingimuste andmise alus.
 
 (6) Kui planeeritaval maa-alal asub muinsuskaitseala või selle kaitsevöönd, arvestatakse üldplaneeringu koostamisel üldplaneeringu muinsuskaitse eritingimustega, lähtudes muinsuskaitseseaduses sätestatust.
 

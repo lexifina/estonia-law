@@ -1,6 +1,6 @@
 # § 67. Maakonnaplaneeringu avalik väljapanek
 
-(1) Pärast maakonnaplaneeringu vastuvõtmist korraldab maakonnaplaneeringu koostamise korraldaja selle avaliku väljapaneku. Avalik väljapanek korraldatakse vähemalt planeeringuala maakonna keskuses.
+(1) Pärast maakonnaplaneeringu ja keskkonnamõju strateegilise hindamise aruande eelnõu kooskõlastamist ning arvamuste alusel vajalike muudatuste tegemist korraldab maakonnaplaneeringu koostamise korraldaja maakonnaplaneeringu avaliku väljapaneku. Avalik väljapanek korraldatakse vähemalt planeeringuala maakonna keskuses.
 
 (2) Avaliku väljapaneku jooksul on igal isikul õigus avaldada maakonnaplaneeringu kohta arvamust.
 
@@ -8,9 +8,9 @@
 
 (4) Maakonnaplaneeringu avalik väljapanek kestab vähemalt 30 päeva.
 
-(5) Maakonnaplaneeringu avalikust väljapanekust teatatakse käesoleva seaduse § 57 lõigetes 1 ja 2 nimetatud isikutele ja asutustele hiljemalt 14 päeva enne avaliku väljapaneku algust. Teates märgitakse maakonnaplaneeringu avaliku väljapaneku aeg ja koht ning käesoleva paragrahvi lõikes 7 nimetatud teave.
+(5) Maakonnaplaneeringu avalikust väljapanekust teatatakse käesoleva seaduse § 57 lõigetes 1 ja 2 nimetatud isikutele ja asutustele enne avaliku väljapaneku algust. Teates märgitakse maakonnaplaneeringu avaliku väljapaneku aeg ja koht ning käesoleva paragrahvi lõikes 7 nimetatud teave.
 
-(6) Maakonnaplaneeringu avaliku väljapaneku toimumise aeg ja koht teatatakse maakonnalehes või ühes üleriigilise levikuga ajalehes ja planeeringuala kohaliku omavalitsuse üksuse valla- või linnalehes hiljemalt 14 päeva enne avaliku väljapaneku algust. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või ei ole teatamine valla- või linnalehe ilmumissageduse tõttu hiljemalt 14 päeva enne avaliku väljapaneku algust võimalik, avaldatakse teade hiljemalt 14 päeva enne avaliku väljapaneku algust planeeringuala maakonnalehes. Teade maakonnaplaneeringu avalikust väljapanekust avaldatakse maakonnaplaneeringu koostamise korraldaja veebilehel.
+(6) Maakonnaplaneeringu avaliku väljapaneku toimumise aeg ja koht teatatakse maakonnalehes või ühes üleriigilise levikuga ajalehes ja planeeringuala kohaliku omavalitsuse üksuse valla- või linnalehes enne avaliku väljapaneku algust. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või ei ole teatamine valla- või linnalehe ilmumissageduse tõttu enne avaliku väljapaneku algust võimalik, avaldatakse teade enne avaliku väljapaneku algust planeeringuala maakonnalehes. Teade maakonnaplaneeringu avalikust väljapanekust avaldatakse maakonnaplaneeringu koostamise korraldaja veebilehel.
 
 (7) Käesoleva paragrahvi lõikes 6 nimetatud teates tuleb:
 

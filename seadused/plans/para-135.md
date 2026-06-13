@@ -1,10 +1,6 @@
 # § 135. Detailplaneeringu avalik väljapanek
 
-(1) Pärast detailplaneeringu vastuvõtmist korraldab detailplaneeringu koostamise korraldaja vähemalt ühe detailplaneeringu avaliku väljapaneku. Täiendava avaliku väljapaneku korraldamise otsustamisel tuleb lähtuda eelkõige avalikust huvist, planeeringuala suurusest ja muudest planeeringu koostamise korraldaja hinnangul olulistest asjaoludest. Avalik väljapanek korraldatakse vähemalt planeeringuala:
-
-- 1) valla või asula keskuses;
-
-- 2) linna või linnaosa keskuses.
+(1) Pärast detailplaneeringu vastuvõtmist korraldab detailplaneeringu koostamise korraldaja vähemalt ühe detailplaneeringu avaliku väljapaneku. Täiendava avaliku väljapaneku korraldamise otsustamisel tuleb lähtuda eelkõige avalikust huvist, planeeringuala suurusest ja muudest planeeringu koostamise korraldaja hinnangul olulistest asjaoludest. Avalik väljapanek korraldatakse vähemalt planeeringuala kohaliku omavalitsuse üksuse sobivas kohas.
 
 (2) Avaliku väljapaneku jooksul on igal isikul õigus avaldada detailplaneeringu kohta arvamust.
 
@@ -14,9 +10,9 @@
 
 (5) Detailplaneeringu avalik väljapanek kestab vähemalt 14 päeva. Üldplaneeringut muutva detailplaneeringu ja detailplaneeringu, mille koostamise aluseks puudub kehtestatud üldplaneering, avalik väljapanek kestab vähemalt 30 päeva.
 
-(6) Detailplaneeringu avalikust väljapanekust teatatakse käesoleva seaduse § 127 lõigetes 1 ja 2 nimetatud isikutele ja asutustele hiljemalt 14 päeva enne avaliku väljapaneku algust. Teates märgitakse detailplaneeringu väljapaneku aeg ja koht ning käesoleva paragrahvi lõikes 8 nimetatud teave.
+(6) Detailplaneeringu avalikust väljapanekust teatatakse käesoleva seaduse § 127 lõigetes 1 ja 2 nimetatud isikutele ja asutustele enne avaliku väljapaneku algust. Teates märgitakse detailplaneeringu väljapaneku aeg ja koht ning käesoleva paragrahvi lõikes 8 nimetatud teave.
 
-(7) Detailplaneeringu avaliku väljapaneku toimumise aeg ja koht teatatakse hiljemalt 14 päeva enne avaliku väljapaneku algust valla- või linnalehes või linnaosadega linnade puhul linnaosa lehes, samuti maakonnalehes või üleriigilise levikuga ajalehes, mille kohaliku omavalitsuse üksus on määranud valla või linna ametlike teadete avaldamise kohaks. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või ei ole teatamine valla- või linnalehe ilmumissageduse tõttu hiljemalt 14 päeva enne avaliku väljapaneku algust võimalik, avaldatakse teade hiljemalt 14 päeva enne avaliku väljapaneku algust planeeringuala maakonnalehes. Teade detailplaneeringu avalikust väljapanekust avaldatakse detailplaneeringu koostamise korraldaja veebilehel.
+(7) Detailplaneeringu avaliku väljapaneku toimumise aeg ja koht teatatakse enne avaliku väljapaneku algust valla- või linnalehes või linnaosadega linnade puhul linnaosa lehes, samuti maakonnalehes või üleriigilise levikuga ajalehes, mille kohaliku omavalitsuse üksus on määranud valla või linna ametlike teadete avaldamise kohaks. Kui kohaliku omavalitsuse üksusel valla- või linnaleht puudub või ei ole teatamine valla- või linnalehe ilmumissageduse tõttu enne avaliku väljapaneku algust võimalik, avaldatakse teade enne avaliku väljapaneku algust planeeringuala maakonnalehes. Teade detailplaneeringu avalikust väljapanekust avaldatakse detailplaneeringu koostamise korraldaja veebilehel.
 
 (8) Käesoleva paragrahvi lõikes 7 nimetatud teates tuleb:
 

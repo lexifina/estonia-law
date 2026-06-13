@@ -9,3 +9,5 @@
 (4) Käesoleva paragrahvi lõigetes 1–3 nimetatud isikud ja asutused teatavad maakonnaplaneeringu koostamise korraldajale neile käesolevas seaduses ettenähtud teadete edastamise viisi ja selleks vajalikud kontaktandmed. Kui isikud või asutused teadete edastamise viisi ei teata, edastab maakonnaplaneeringu koostamise korraldaja käesolevas seaduses nimetatud teated posti teel või elektrooniliselt. Kui teated edastatakse posti teel, võib need kätte toimetada lihtkirjaga, tähtkirjaga või väljastusteatega tähtkirjaga.
 
 (5) Maakonnaplaneeringu koostamise vältel avalikustatakse see koos olulisemate lisade, eelkõige uuringute, kooskõlastuste, arvamuste ja muu ajakohase teabega maakonnaplaneeringu koostamise korraldaja veebilehel.
+
+(6) Maakonnaplaneeringu koostamise korraldaja võib planeeringu koostamise käigus esitatud kirjalikele arvamustele vastata koondvastusega enne planeeringu avalikku väljapanekut, kuid mitte hiljem kui 60 päeva möödumisel kirjalike arvamuste saamisest arvates.

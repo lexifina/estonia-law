@@ -6,7 +6,7 @@
 
 - 2) kohaliku tähtsusega jäätmekäitluskohtade asukoha ja nendest tekkivate kitsenduste määramine;
 
-- 3) tehnovõrkude ja -rajatiste üldise asukoha ja nendest tekkivate kitsenduste määramine;
+- 3) asjaõigusseaduse tähenduses tehnovõrkude ja -rajatiste üldise asukoha ja nendest tekkivate kitsenduste määramine;
 
 - 4) olulise ruumilise mõjuga ehitise asukoha valimine;
 
@@ -36,7 +36,7 @@
 
 - 17) kohaliku tähtsusega kultuuripärandi säilitamise meetmete, sealhulgas selle üldiste kasutustingimuste määramine;
 
-- 18) planeeringuala üldiste kasutus- ja ehitustingimuste, sealhulgas projekteerimistingimuste andmise aluseks olevate tingimuste, maakasutuse juhtotstarbe, maksimaalse ehitusmahu, hoonestuse kõrguspiirangu ja haljastusnõuete määramine;
+- 18) planeeringuala üldiste kasutus- ja ehitustingimuste, sealhulgas projekteerimistingimuste andmise aluseks olevate tingimuste, maakasutuse juhtotstarbe, maksimaalse ehitusmahu, hoonestuse kõrguspiirangu, haljastusnõuete ja vajaduse korral vaatekoridoride määramine;
 
 - 19) riigikaitselise otstarbega maa-alade määramine ning maakonnaplaneeringus määratud riigikaitselise otstarbega maa-alade piiride täpsustamine;
 
@@ -56,7 +56,7 @@
 
 - 26) detailplaneeringu koostamise kohustusega alade või juhtude määramine;
 
-- 27) maareformiseaduse ja looduskaitseseaduse tähenduses tiheasustusega alade määramine;
+- 27) maareformi seaduse ja looduskaitseseaduse tähenduses tiheasustusega alade määramine;
 
 - 28) maaparandussüsteemide asukoha ja nendest tekkivate kitsenduste määramine;
 
