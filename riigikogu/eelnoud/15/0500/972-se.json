@@ -10,14 +10,14 @@
   "title": "Tööturumeetmete seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
   "initiated": "2026-06-18",
   "active_stage": "VASTU_VOETUD",
-  "active_status": "SAADETUD_VABARIIGI_PRESIDENDILE",
+  "active_status": "VALJAKUULUTATUD",
   "proceeding_status": "PROCESSED",
-  "status_date": "2026-11-18",
+  "status_date": "2026-12-03",
   "leading_committee": "Sotsiaalkomisjon",
   "amendments_deadline": "2026-10-14T17:15:00",
   "uuid": "4d428fa9-a840-49e8-9a6c-32683ce20a95",
   "source": "https://api.riigikogu.ee/api/volumes/drafts/4d428fa9-a840-49e8-9a6c-32683ce20a95",
   "listing": "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
-  "status_as_of": "2026-11-23",
+  "status_as_of": "2026-12-04",
   "text_status": "metadata only; texts, readings and votes at the source link"
 }
