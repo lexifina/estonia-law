@@ -7,7 +7,7 @@
   "mark": 980,
   "draft_type": "SE",
   "draft_type_name": "seaduseelnõu",
-  "title": "Okupatsioonirežiimide poolt represseeritud isiku seaduse muutmise ja sotsiaalhoolekande seaduse muutmise seadus (represseeritute ja tuumakatastroofi tagajärgede likvideerijate toetuse suurendamine)",
+  "title": "Okupatsioonirežiimide poolt represseeritud isiku seaduse ja sotsiaalhoolekande seaduse muutmise seadus (represseeritute ja tuumakatastroofi tagajärgede likvideerijate toetuse suurendamine)",
   "initiated": "2026-06-18",
   "active_stage": "TEINE_LUGEMINE",
   "active_status": "SAADETUD_II_LUGEMISELE",
@@ -18,6 +18,6 @@
   "uuid": "c6ccd71d-8bd6-4400-bf17-830ea1913485",
   "source": "https://api.riigikogu.ee/api/volumes/drafts/c6ccd71d-8bd6-4400-bf17-830ea1913485",
   "listing": "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
-  "status_as_of": "2026-12-09",
+  "status_as_of": "2026-12-15",
   "text_status": "metadata only; texts, readings and votes at the source link"
 }
