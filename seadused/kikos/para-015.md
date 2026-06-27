@@ -27,3 +27,5 @@
 (3) Koguduse või kloostri liitumisel kiriku või koguduste liiduga ja koguduse või kloostri väljaastumisel või väljaarvamisel sealt esitab vastava kiriku või koguduste liidu juhatus registrile dokumendid käesoleva seaduse § 13 lõikes 4 toodud korras.
 
 (4) Avaldusele lisatavale protokolli väljavõttele ei pea lisama koosolekust osavõtnute nimekirja või muud dokumenti usulise ühenduse liikmeskonna kohta.
+
+(5) Registrisse kantud andmete muutmise avalduse läbivaatamisel kohaldab registripidaja käesoleva seaduse §-s 14 sätestatut.

@@ -4,6 +4,6 @@
 
 (2) Usuliste ühenduste registrit peetakse Eestis asuvate usuliste ühenduste kohta.
 
-(3) Usuliste ühenduste registrit peab Tartu Maakohtu registriosakond (edaspidi registripidaja).
+(3) [Kehtetu]
 
 (4) [Kehtetu]

@@ -11,3 +11,5 @@
 (5) Klooster käesoleva seaduse mõistes on ühte usku tunnistavate füüsiliste isikute vabatahtlik ühiseluline ühendus, kes tegutseb vastava kiriku või iseseisva põhikirja alusel ja valitud või nimetatud kloostriülema juhtimisel ning kantakse registrisse käesoleva seadusega ettenähtud juhtudel ja korras.
 
 (6) Välislepingu alusel tegutseva kiriku institutsiooni suhtes kohaldatakse käesolevat seadust sarnaselt kirikusse kuuluva koguduse kohta sätestatuga.
+
+(7) Kogudus võib kuuluda ühte kirikusse või koguduste liitu.

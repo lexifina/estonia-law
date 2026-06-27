@@ -24,6 +24,10 @@
 
 - 11) liikmete õigused ja kohustused või kord, kuidas võib liikmetele kohustusi kehtestada.
 
+(1¹) Usulise ühenduse põhikirjas võib ette näha erisusi mittetulundusühingute seaduses liikmete ja juhtimise kohta sätestatust, kui need tulenevad usulise ühenduse ajalooliselt väljakujunenud õpetusest ja struktuurist ning erisused on kooskõlas käesoleva seaduse § 3 lõikes 2¹ sätestatuga.
+
+(1²) Käesoleva paragrahvi lõikes 1 nimetatud andmetega seotud otsuse tegemise või otsuse tegemisel osalemise õigust ei või põhikirjaga anda välisriigis asuvale juhtorganile, vaimulikule keskusele, vaimulikule juhile ega ühendusele, kes kujutab ohtu Eesti riigi julgeolekule või põhiseaduslikule või avalikule korrale. Eespool nimetatud ohu hindamisel kohaldatakse käesoleva seaduse § 3 lõiget 2².
+
 (2) Kui kirik või koguduste liit muudab oma põhikirja, millega kaasneb kiriku muutumine koguduste liiduks või koguduste liidu muutumine kirikuks, peavad nimetatud otsuse poolt olema ja selle allkirjastama kõigi vastavasse kirikusse või koguduste liitu kuuluvate koguduste esindajad. Allkirjad otsusel peavad olema notariaalselt kinnitatud.
 
 (3) Usulise ühenduse põhikirja muudatus jõustub vastava kande tegemisel registrisse.
