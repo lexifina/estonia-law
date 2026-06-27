@@ -2,7 +2,7 @@
 
 (1) Usuline ühendus on eraõiguslik juriidiline isik, kelle suhtes kohaldatakse mittetulundusühingute seadust, kuivõrd käesolevast seadusest ei tulene teisiti.
 
-(2) Usulise ühenduse põhikirjas võib ette näha erisusi mittetulundusühingute seaduses liikmeskonna ja juhtimise kohta sätestatust, kui need tulenevad usulise ühenduse ajalooliselt väljakujunenud õpetusest ja struktuurist.
+(2) [Kehtetu]
 
 (3) Usulise ühenduse ümberkujundamine teist liiki juriidiliseks isikuks ei ole lubatud.
 
