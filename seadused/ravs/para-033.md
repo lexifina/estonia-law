@@ -22,6 +22,8 @@
 
 (1⁸) Ravimi väljakirjutanud arst, hambaarst, õde või ämmaemand vastutab ravimi väljakirjutamise põhjendatuse ja õigusaktidele vastavuse eest.
 
+(1⁹) Käesoleva paragrahvi lõikes 1⁴ nimetatud ravimi väljakirjutamise õigust omaval tervishoiutöötajal on õigus kirjutada ravim välja endale erandlikus olukorras ägeda mööduva haiguse tavapäraseks raviks või kroonilise seisundi tõttu varem määratud ravi järjepidevuse tagamiseks, kui see on olukorda arvestades otstarbekas.
+
 (2) Retseptiravimeid võib üldapteegist ja veterinaarapteegist väljastada nõuetekohase tellimislehe alusel tervishoiuteenuse osutajale, sealhulgas füüsilisest isikust ettevõtjana tegutsevale tervishoiuteenuse osutajale, ning teistele ravimite väljakirjutamise õigust omavatele isikutele, samuti isikutele, kellel on muust õigusaktist tulenev retseptiravimite hankimise õigus, ja Ravimiameti loal isikutele, kes vajavad retseptiravimeid õigusaktidest tulenevate ülesannete täitmiseks.
 
 (2¹) Kaugmüügi korras tellitud ravimite kättetoimetamine on lubatud ainult käesoleva seaduse § 31 lõikes 5² nimetatud õigusega apteegist ning Euroopa Majanduspiirkonna liikmesriigis või Šveitsis tegevuskohta omavast vastava õigusega apteegist, välja arvatud käesoleva seaduse § 25 lõike 2 teises lauses sätestatud juhtudel.
@@ -42,6 +44,8 @@
 
 - 1) ravimite väljakirjutamise ja apteekidest väljastamise tingimused ja korra ning retsepti vormi;
 
-- 2) ravimite Euroopa Liidu retsepti alusel apteekidest väljastamise tingimused ja korra.
+- 2) ravimite Euroopa Liidu retsepti alusel apteekidest väljastamise tingimused ja korra;
+
+- 3) nende ravimirühmade ja ravimite toimeainete loetelu, mille endale väljakirjutamine on piiratud või keelatud.
 
 (8) Valdkonna eest vastutav minister võib kehtestada määrusega rahvastiku tervise kaitse huvides piiranguid Euroopa Liidu retsepti alusel väljastatavate ravimite ja ravimirühmade kaupa.
