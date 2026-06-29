@@ -12,9 +12,9 @@
 
 - 4) seda kalalaeva ei ole sama omaniku või valdaja taotlusel registrist varem kustutatud.
 
-(3) Kalalaeva lisamise õiguse alusel võib kalalaeva kanda ainult sellesse kalalaevastiku segmenti, kuhu kuulus registrist kustutatud kalalaev.
+(3) Kui registrist kustutatakse merel kaluri kalapüügiloa alusel püüdev kalalaev, võib tekkinud kalalaeva lisamise õiguse arvelt lisada kalalaeva üksnes sellesse kalalaevastiku segmenti, kuhu kuuluvad merel kaluri kalapüügiloa alusel püüdvad kalalaevad.
 
-(4) Kalalaeva lisamise õigus lõpeb 36 kuu möödumisel kalalaeva registrist kustutamisest arvates. Kui kalalaeva registrisse kandmise menetlus ei ole tähtpäevaks lõppenud, lõpeb kalalaeva lisamise õigus kalalaeva registrisse kandmise menetluse lõppedes.
+(4) Kalalaeva lisamise õigus lõpeb 66 kuu möödumisel kalalaeva registrist kustutamisest arvates. Kui kalalaeva registrisse kandmise menetlus ei ole tähtpäevaks lõppenud, lõpeb kalalaeva lisamise õigus kalalaeva registrisse kandmise menetluse lõppedes.
 
 (5) Kui kalalaevastiku segmenti, kuhu käesoleva seaduse § 35 lõike 2 alusel kehtestatud määruse kohaselt kalalaeva lisada ei või, kantud kalalaev kustutatakse registrist käesoleva seaduse § 37 punkti 3 või 4 alusel, võib kalalaeva registrisse tagasi kanda ainult sama kalalaeva registrist kustutamisega tekkinud kalalaeva lisamise õiguse alusel, välja arvatud käesoleva paragrahvi lõikes 6 sätestatud juhul.
 

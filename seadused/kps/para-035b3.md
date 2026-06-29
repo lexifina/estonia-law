@@ -8,7 +8,7 @@
 
 - 3) kalalaeva lisamise õigus on lõppenud.
 
-(2) Registri vastutav töötleja otsustab hiljemalt püügivõimsuse vabanemise aastale järgneva aasta 31. märtsil, millises kalalaevastiku segmendis võib vabanenud püügivõimsuse arvel taotleda kalalaeva registrisse kandmist.
+(2) Registri vastutav töötleja otsustab hiljemalt püügivõimsuse vabanemise aastale järgneva aasta 31. märtsil, millises kalalaevastiku segmendis võib vabanenud püügivõimsuse arvel taotleda kalalaeva registrisse kandmist. Kui registri vastutav töötleja ei ole 31. märtsiks otsust teinud, siis loetakse vabanenud püügivõimsus kantuks sellesse kalalaevastiku segmenti, kuhu kuulus registrist kustutatud kalalaev.
 
 (3) Käesoleva paragrahvi lõike 1 kohaselt vabanenud püügivõimsuse arvel kalalaeva registrisse kandmist ei saa taotleda enne, kui registri vastutav töötleja on otsustanud, millises kalalaevastiku segmendis võib selle püügivõimsuse arvel taotleda kalalaeva registrisse kandmist.
 

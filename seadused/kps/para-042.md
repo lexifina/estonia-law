@@ -1,6 +1,10 @@
 # § 42. Kutselise kalapüügi loa andmine ja tingimused
 
-(1) Kutselise kalapüügi luba antakse aastas lubatud väljapüügimahu, püügipäevade arvu, püügivahendite arvu, laevade püügikoormuse või püügivõimsuse või kalalaevade arvu (edaspidi püügivõimalused) piires tähtajaliselt ja mitte kauemaks kui üheks kalendriaastaks. Kui lubatud aastasaak on kehtestatud Läänemerel kastmõrra kohta või Peipsi, Lämmi- ja Pihkva järvel püügivahendi kohta, siis nende püügivahenditega püügiks kutselise kalapüügi loa andmisel arvestatakse lisaks esimeses lauses sätestatule ka lubatud aastasaaki.
+(1) Kutselise kalapüügi luba antakse aastas lubatud väljapüügimahu, püügipäevade arvu, püügivahendite arvu, laevade püügikoormuse või püügivõimsuse või kalalaevade arvu (edaspidi püügivõimalused) piires tähtajaliselt ja mitte kauemaks kui üheks kalendriaastaks.
+
+(1¹) Kui lubatud aastasaak on kehtestatud Läänemerel kastmõrra kohta või Peipsi, Lämmi- ja Pihkva järvel püügivahendi kohta, siis nende püügivahenditega püügiks kutselise kalapüügi loa andmisel arvestatakse lisaks käesoleva paragrahvi lõikes 1 sätestatule ka lubatud aastasaaki.
+
+(1²) Kui on kehtestatud püügivahendiga veealale väljumiste arv, siis nende püügivahenditega püügiks kutselise kalapüügi loa andmisel arvestatakse lisaks käesoleva paragrahvi lõigetes 1 ja 1¹ sätestatule ka püügivahendiga veealale väljumiste arvu.
 
 (2) Püügipäev käesoleva seaduse tähenduses on kalendripäev, millal kalalaev viibib veealal, kus kalapüüki reguleeritakse, sõltumata sellest, kas kala tegelikult püütakse.
 
@@ -12,9 +16,11 @@
 
 (6) Kutselise kalapüügi loa taotlemisel esitatavate dokumentide loetelu, kalapüügiloa andmise, kehtivuse peatamise ning kehtetuks tunnistamise korra, kalapüügivõimaluste arvutamise metoodika ja kalapüügiloa taotluse ning kalapüügiloa vormid kehtestab Vabariigi Valitsus määrusega.
 
-(7) Kalapüügiloas määratakse lubatud püügivahend, püügivõimalus, püügiaeg ja kalapüügi koht ning loale kantud püügivahendi lubatud aastasaak, kui see on ühele või mitmele loale kantud püügivahendile kehtestatud. Lubatud aastasaak arvutatakse käesoleva seaduse § 47 lõike 1 alusel kehtestatud püügivahendi aastasaagi ja loale kantud sama püügivahendi püügivõimaluse või § 47 lõike 2 alusel Läänemerel kehtestatud kastmõrra aastasaagi ja kastmõrra püügivõimaluse korrutisena. Kui ettevõtja on omandanud kalapüügiõiguse väljaspool Eesti Vabariigi jurisdiktsiooni asuval veealal Eesti Vabariigist sõltumata, kuid kalapüügiõiguse andja nõuab kalapüügiõiguse kasutamiseks Eesti Vabariigi nõusolekut, märgitakse kalapüügiloas kalapüügi koht ja kalapüügiõiguse omandamise alus.
+(7) Kalapüügiloas määratakse lubatud püügivahend, püügivõimalus, püügiaeg ja kalapüügi koht ning loale kantud püügivahendi lubatud aastasaak ja püügivahendiga veealale väljumiste arv, kui need on ühele või mitmele loale kantud püügivahendile kehtestatud. Lubatud aastasaak arvutatakse käesoleva seaduse § 47 lõike 1 alusel kehtestatud püügivahendi aastasaagi ja loale kantud sama püügivahendi püügivõimaluse või sama paragrahvi lõike 2 alusel Läänemerel kehtestatud kastmõrra aastasaagi ja kastmõrra püügivõimaluse korrutisena. Püügivahendiga veealale väljumiste arv arvutatakse käesoleva seaduse § 47¹ lõike 1 alusel kehtestatud püügivahendiga veealale väljumiste arvu ja loale kantud sama püügivahendi püügivõimaluse korrutisena. Kui ettevõtja on omandanud kalapüügiõiguse väljaspool Eesti Vabariigi jurisdiktsiooni asuval veealal Eesti Vabariigist sõltumata, kuid kalapüügiõiguse andja nõuab kalapüügiõiguse kasutamiseks Eesti Vabariigi nõusolekut, märgitakse kalapüügiloas kalapüügi koht ja kalapüügiõiguse omandamise alus.
 
 (7¹) Kui samale kalapüügiloale kantakse mitme püügivahendi püügivõimalus ja neile kehtestatud lubatud aastasaak, siis kalapüügiloale märgitakse kõikide kalapüügiloale kantud püügivahendite aastasaagi ja nende püügivahendite püügivõimaluste korrutiste kogusumma.
+
+(7²) Kui samale kalapüügiloale kantakse mitme püügivahendi püügivõimalus ja nendele püügivahenditele on kehtestatud ühine püügivahendiga veealale väljumiste arv, siis kalapüügiloale märgitakse kõikide kalapüügiloale kantud püügivahendite veealale väljumiste arvu ja nende püügivahendite püügivõimaluste korrutiste kogusumma.
 
 (8) Kui lubatud aastasaak on kehtestatud kastmõrdade kaupa, arvestatakse esimeses järjekorras selle isiku räimepüük, kellele on määratud kastmõrraga püügiks lubatud räime aastasaak, talle määratud lubatud räime aastasaagi arvele. Kui sellele isikule lubatud räime aastasaak on ammendunud, peab ta lõpetama kastmõrraga püügi.
 

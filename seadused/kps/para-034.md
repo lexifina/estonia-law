@@ -20,7 +20,7 @@
 
 - 2) andmed ajaloolise püügiõiguse, püügivõimaluste jaotamise ja omandamise ning kasutada andmise ja saamise kohta;
 
-- 3) andmed kutselise kalapüügi õiguse omandamise ja lõppemise, sealhulgas kalapüügiõiguse tasu maksmise kohta;
+- 3) andmed kutselise kalapüügi õiguse omandamise ja lõppemise, sealhulgas kalapüügiõiguse tasu maksmise ja püügivahendiga veealale väljumiste arvu kohta;
 
 - 4) käesoleva seaduse § 61 lõigetes 1 ja 3–8 nimetatud andmed.
 
