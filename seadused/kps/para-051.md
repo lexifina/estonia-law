@@ -12,6 +12,8 @@
 
 (6) Kui jagatud püügivõimalused ei rahuldanud kalapüügilubade taotlusi täies ulatuses, jaotatakse täiendavalt avanenud püügivõimalused vastavalt käesoleva paragrahvi lõike 1 alusel määratud ajaloolisele püügiõigusele.
 
+(6¹) Euroopa Parlamendi ja nõukogu määruse (EL) nr 1380/2013 artikli 15 lõike 9 või nõukogu määruse (EÜ) nr 847/96, millega kehtestatakse lubatud kogupüükide (TAC) ja kvootide haldamise täiendavad tingimused ühest aastast teise ülekandmisel (EÜT L 115, 09.05.1996, lk 3–5), artikli 4 lõike 2 alusel avanevad täiendavad püügivõimalused jaotatakse vastavalt taotlustele, arvestades seda, kui palju jäi taotlejal kasutamata eelneval aastal temale määratud püügivõimalustest.
+
 (7) Kui püügivõimalused jagati vastavalt taotlustele, jaotatakse täiendavalt avanenud püügivõimalused nõuetekohaste taotluste loa andjani jõudmise järjekorras.
 
 (8) Püügivõimaluste avanemiseks loetakse püügivõimaluste kehtestamist käesoleva seaduse § 45 või 46 alusel.

@@ -1,6 +1,6 @@
 # § 44. Kutselise kalapüügi loa kehtivuse ennetähtaegne lõppemine, peatamine ja kehtetuks tunnistamine
 
-(1) Kalapüügiloa kehtivus lõpeb enne tähtaega, kui sellega määratud püügivõimalused või käesoleva seaduse § 42 lõikes 8¹ sätestatud juhul püügivahenditega püügil lubatud aastasaak on ammendatud.
+(1) Kalapüügiloa kehtivus lõpeb osaliselt või täielikult enne tähtaega, kui sellega määratud püügivõimalused, lubatud aastasaak või püügivahendiga veealale väljumiste arv on ammendatud.
 
 (2) Kalapüügiloa andja peatab kalapüügiloa kehtivuse, kui esineb vähemalt üks järgmistest põhjustest:
 
