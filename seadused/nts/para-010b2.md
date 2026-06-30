@@ -12,11 +12,11 @@
 
 - 3) andmed noorte- ja projektlaagri tegevuseks vajalike ruumide ja hoonete, sisustuse ja maa-ala kohta ning nende vastavuse kohta elukeskkonna-, tuleohutus- ja päästenõuetele;
 
-- 4) noortelaagri korral laagrivahetuste tegevuskava, mis sisaldab noori arendavate tegevuste loetelu;
+- 4) noortelaagri korral laagrivahetuste tegevuskava, mis sisaldab mitteformaalõppe eesmärke, noori arendavate tegevuste loetelu ning kirjeldust, kuidas toetatakse noore tervist ja isiksuse mitmekülgset arengut;
 
 - 5) projektlaagri korral selle pidamise eest vastutava isiku nimi, isikukood ja elukoht ning projektlaagri pidamise täpne asukoht;
 
-- 6) projektlaagri korral selle eesmärk ja päevakava.
+- 6) projektlaagri korral selle mitteformaalõppe eesmärgid, meetodid ja päevakava.
 
 (4) Noortelaagri põhimääruse kinnitab noortelaagri pidaja ning selles märgitakse:
 

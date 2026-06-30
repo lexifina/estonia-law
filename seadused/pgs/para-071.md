@@ -32,7 +32,7 @@
 
 (6) Direktori vaba ametikoha täitmiseks korraldatava konkursi läbiviimise korra kehtestab kooli pidaja, esitades selle enne arvamuse andmiseks hoolekogule.
 
-(7) Munitsipaalkooli direktoriga sõlmib töölepingu vallavanem või linnapea või tema volitatud ametiisik. Riigikooli direktoriga sõlmib töölepingu valdkonna eest vastutav minister või tema volitatud ametiisik.
+(7) Direktoriga sõlmitakse tähtajatu tööleping. Munitsipaalkooli direktoriga sõlmib töölepingu vallavanem või linnapea või tema volitatud ametiisik. Riigikooli direktoriga sõlmib töölepingu valdkonna eest vastutav minister või tema volitatud ametiisik.
 
 (8) Direktori professionaalse arengu toetamiseks korraldatakse temaga vähemalt üks kord aastas arenguvestlus, mille põhjal lepitakse kokku direktori ja kooli arengueesmärgid. Arenguvestluse korraldamise korra kehtestab kooli pidaja.
 
