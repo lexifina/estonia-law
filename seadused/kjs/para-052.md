@@ -1,0 +1,7 @@
+# § 52. Sunniraha
+
+(1) Finantsinspektsioon võib käesoleva seaduse alusel tehtud ettekirjutuse või muu haldusakti täitmata jätmise või ebakohase täitmise korral rakendada sunniraha asendustäitmise ja sunniraha seaduses sätestatud korras.
+
+(2) Kui haldusakt jäetakse täitmata või see on täidetud ebakohaselt, on sunniraha ülemmäär füüsilise isiku puhul esimesel korral kuni 5000 eurot ja järgmistel kordadel kuni 10 000 eurot ühe ja sama kohustuse täitmisele sundimiseks, kokku kuni 1 000 000 eurot.
+
+(3) Kui haldusakt jäetakse täitmata või see on täidetud ebakohaselt, on sunniraha ülemmäär juriidilise isiku puhul esimesel korral kuni 10 000 eurot ja järgmistel kordadel kuni 100 000 eurot ühe ja sama kohustuse täitmisele sundimiseks, kokku kuni 3 000 000 eurot või kuni kümme protsenti aastasest netokäibest.
