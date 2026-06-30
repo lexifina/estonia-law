@@ -10,7 +10,7 @@
 
 - 2) õpilasega tema käitumise arutamine direktori või õppealajuhataja juures;
 
-- 3) õpilasega tema käitumise arutamine õppenõukogus;
+- 3) [Kehtetu]
 
 - 4) õpilasele tugiisiku määramine;
 
@@ -34,7 +34,7 @@
 
 - 12) ajutine õppes osalemise keeld koos kohustusega saavutada selle perioodi lõpul nõutavad õpitulemused.
 
-(4) Käesoleva paragrahvi lõikes 3 sätestatud mõjutusmeetmete rakendamise otsustab direktor või tema volitatud isik, välja arvatud lõike 3 punktis 12 sätestatud mõjutusmeetme rakendamise, mida otsustab õppenõukogu.
+(4) Käesoleva paragrahvi lõikes 3 sätestatud mõjutusmeetmete rakendamise otsustab direktor või tema volitatud isik.
 
 (4¹) Käesoleva paragrahvi lõike 3 punktis 6¹ sätestatud mõjutusmeetme kohaldajaks võivad olla direktor ning direktori määratud isik, kellel on ettevalmistus mõjutusmeetme kohaldamiseks (edaspidi mõlemad kontrollija). Kontrollija peab olema kõrgharidusega ja teadlik meetme rakendamisega kaasneda võivatest ohtudest, meetme õiguslikest alustest ja kohaldamise tingimustest ning tal peavad olema teadmised, oskused ja sobivad isiksuseomadused meetme kohaldamiseks lapse huvidest lähtudes.
 
