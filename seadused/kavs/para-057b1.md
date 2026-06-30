@@ -1,6 +1,6 @@
 # § 57¹. Krediidiostjate kohta andmete esitamine Finantsinspektsioonile
 
-(1) Krediidiandja, kes loovutab viivituses oleva tarbijakrediidilepingu või sellest tuleneva nõude krediidiostjale, esitab Finantsinspektsioonile järgmise teabe:
+(1) Krediidiandja või käesoleva seaduse § 2 lõikes 2 nimetatud krediidivahendaja, kes loovutab viivituses oleva tarbijakrediidilepingu või sellest tuleneva nõude krediidiostjale, esitab Finantsinspektsioonile järgmise teabe:
 
 - 1) krediidiostja või asjakohasel juhul tema krediidiinkassode ja -ostjate seaduse § 62 kohaselt määratud esindaja juriidilise isiku tunnus, selle puudumise korral krediidiostja või tema juhatuse liikmete ja olulist osalust omavate isikute nimed ja andmed ning krediidiostja ja tema krediidiinkassode ja -ostjate seaduse § 62 kohaselt määratud esindaja aadress;
 

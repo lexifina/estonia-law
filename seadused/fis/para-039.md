@@ -10,6 +10,8 @@
 
 - 4) investeerimisühingu, makseasutuse, reguleeritud väärtpaberituru korraldaja, e-raha asutuse, krediidiandja, krediidiinkasso, fondivalitseja ja määratud väljamaksetega tööandja pensionifondi korral tegevusloas märgitud tegevusalaga tegelemiseks õigusakti kohaselt nõutavast kõrgeimast minimaalsest aktsia-, osa- või algkapitali summast;
 
+- 4¹) krediiditeaberegistri pidaja korral krediiditeaberegistri pidamiseks õigusakti kohaselt nõutavast suurimast minimaalsest aktsiakapitali summast;
+
 - 5) pensionifondi fondivalitseja korral õigusakti kohaselt nõutavast algkapitali minimaalsest summast;
 
 - 6) ühisrahastusteenuse osutaja korral Euroopa Parlamendi ja nõukogu määruse (EL) 2020/1503, mis käsitleb ettevõtjatele Euroopa ühisrahastusteenuse osutajaid ning millega muudetakse määrust (EL) 2017/1129 ja direktiivi (EL) 2019/1937 (ELT L 347, 20.10.2020, lk 1–49), artikli 11 lõike 1 punktis a nimetatud summast;
@@ -29,6 +31,8 @@
 - 1²) krediidivahendaja või välisriigi krediidivahendaja Eesti filiaali korral 0,01–1 protsendiga krediidivahendaja või vastava Eesti filiaali tarbijatele vahendatud tarbimiskrediidi summast;
 
 - 1³) krediidiinkasso või välisriigi krediidiinkasso Eesti filiaali korral 0,01–1 protsendiga krediidiinkasso poolt hallatavate krediidilepingute ja nendest tulenevate nõuete koondjäägist või 0,1–0,7 protsendiga ärituludest;
+
+- 1⁴) krediiditeaberegistri pidaja korral 0,1–0,7 protsendiga ärituludest;
 
 - 2) investeerimisühingu või välisriigi investeerimisühingu Eesti filiaali korral 0,05 kuni 0,3 protsendiga investeerimisühingu või vastava Eesti filiaali varast;
 

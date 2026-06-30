@@ -14,4 +14,4 @@
 
 (5) Käesolevas paragrahvis sätestatut kohaldatakse ka juhul, kui krediidiostja loovutab viivituses oleva krediidilepingu või sellest tuleneva nõude algsele krediidiostjale, krediidiasutusele või krediidiandjale tagasi.
 
-(6) Valdkonna eest vastutav minister võib määrusega kehtestada täpsema korra ja vormid krediidiostjalt või tema määratud esindajalt Finantsinspektsioonile esitatava teabe kohta.
+(6) Valdkonna eest vastutav minister võib oma määrusega ette näha krediidiostjate või nende määratud esindajate kohta andmete esitamise aruannete vormid, koostamise metoodika ja esitamise korra.
