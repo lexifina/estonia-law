@@ -64,7 +64,7 @@
 
 (9) Muinsuskaitseamet teostab järelevalvet muinsuskaitseseaduses sätestatud alustel ja korras.
 
-(10) Päästeamet teostab riiklikku järelevalvet ehitise tuleohutusnõuete täitmise üle.
+(10) Päästeamet teostab riiklikku järelevalvet ehitise tuleohutusnõuete ja varjendile esitatavate nõuete täitmise üle.
 
 (11) Terviseamet teostab riiklikku järelevalvet ehitise terviseohutust puudutavate nõuete täitmise üle, kui nimetatud nõuete üle järelevalve teostamise pädevus on seaduse või selle alusel antud õigusaktide kohaselt Terviseametil.
 

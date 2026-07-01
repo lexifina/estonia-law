@@ -8,6 +8,8 @@
 
 - 2) tuleohutust;
 
+- 2¹) varjendi rajamist;
+
 - 3) hügieeni, tervist ja keskkonda;
 
 - 4) kasutamise ohutust ja juurdepääsu, sealhulgas ehitisest inimeste evakuatsiooni ja pääste vajadusi ning operatiivkaarti;
@@ -28,4 +30,6 @@
 
 (3) Ehitisele esitatavate nõuete sisustamisel järgitakse Euroopa Parlamendi ja nõukogu määruse (EL) nr 305/2011, millega sätestatakse ehitustoodete ühtlustatud turustustingimused ning tunnistatakse kehtetuks nõukogu direktiiv 89/106/EMÜ (ELT L 88, 04.04.2011, lk 5–43), I lisas sätestatud olulisi nõudeid.
 
-(4) Valdkonna eest vastutav minister võib määrusega täpsustada ehitisele esitatavaid nõudeid.
+(4) Valdkonna eest vastutav minister võib määrusega täpsustada ehitisele esitatavaid nõudeid, välja arvatud käesoleva paragrahvi lõike 2 punktis 2¹ sätestatud nõuete osas.
+
+(5) Vabariigi Valitsus võib määrusega täpsustada ehitisele esitatavaid nõudeid käesoleva paragrahvi lõike 2 punktis 2¹ sätestatud nõuete osas.
