@@ -68,6 +68,6 @@
 
 - 15) [Kehtetu]
 
-(5) Riigi Teataja neljandas osas «Kohaliku omavalitsuse määrused», mille kohta võib kasutada lühendtähist KO, avaldatakse valla- ja linnavolikogu ning valla- ja linnavalitsuse määrused.
+(5) Riigi Teataja neljandas osas „Kohaliku omavalitsuse määrused”, mille kohta võib kasutada lühendtähist KO, avaldatakse valla- ja linnavolikogu ning valla- ja linnavalitsuse määrused ning piiritlemata arvu juhtumeid reguleerivad halduslepingud.
 
 (6) Käesoleva paragrahvi lõigetes 2 kuni 5 nimetamata akti võib Riigi Teatajas avaldada Riigikogu, Vabariigi Valitsuse või Riigi Teataja väljaandja otsusel.

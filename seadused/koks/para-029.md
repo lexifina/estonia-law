@@ -1,9 +1,9 @@
 # § 29. Valitsuse volituste tähtaeg
 
-(1) Valla- või linnavalitsus saab oma volitused volikogu poolt valitsuse ametisse kinnitamise päevast.
+(1) Valitsus saab oma volitused alates volikogu poolt valitsuse ametisse kinnitamise päevale järgnevast päevast.
 
 (2) Valitsus esitab lahkumispalve volikogu uue koosseisu esimesel istungil.
 
-(3) Pärast lahkumispalve esitamist täidab valla- või linnavalitsus oma ülesandeid ja tema volitused kehtivad kuni uue valitsuse ametisse kinnitamiseni.
+(3) Pärast lahkumispalve esitamist täidab valitsus oma ülesandeid ja tema volitused kehtivad kuni uue valitsuse ametisse kinnitamise päevale järgneva päevani.
 
 (4) [Kehtetu]

@@ -1,9 +1,9 @@
-# § 58. Asustusüksuse vanem ja linnapea
+# § 58. Asustusüksuse vanem
 
-(1) Alevi, aleviku või küla koosolekul võidakse valida alevi-, aleviku- või külavanem.
+(1) Linna kui asustusüksuse, alevi, aleviku või küla koosolekul võib valida linna-, alevi-, aleviku- või külavanema.
 
-(2) Linna kui asustusüksuse linnapea, alevi-, aleviku- või külavanem võib osaleda valla- või linnavolikogu istungil sõnaõigusega.
+(2) Linna-, alevi-, aleviku- või külavanem võib osaleda volikogu istungil sõnaõigusega.
 
-(3) Volikogu võib võtta vastu linna kui asustusüksuse linnapea, alevi-, aleviku- ja külavanema statuudi, milles määratakse asustusüksuse linnapea, alevi-, aleviku- ja külavanema valimise kord, kandidaadile esitatavad nõuded, nimetatute õigused ja kohustused ning volituste kestuse periood. Linna kui asustusüksuse linnapea, alevi-, aleviku- või külavanema volituste kestus ei ole piiratud volikogu volituste kestusega.
+(3) Volikogu võib vastu võtta linna-, alevi-, aleviku- ja külavanema statuudi, milles määratakse nende valimise kord, kandidaadile esitatavad nõuded, nimetatute õigused ja kohustused ning volituste kestuse periood. Linna-, alevi-, aleviku- või külavanema volituste kestus ei ole piiratud volikogu volituste kestusega.
 
-(4) Valla- või linnavalitsuse ülesannete täitmine linna kui asustusüksuse linnapea, alevi-, aleviku- või külavanema poolt sätestatakse lepinguga.
+(4) Valitsuse ülesannete täitmine linna-, alevi-, aleviku- või külavanema poolt sätestatakse lepinguga.

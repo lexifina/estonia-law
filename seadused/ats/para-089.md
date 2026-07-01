@@ -8,4 +8,4 @@
 
 (4) Kui ametnik valitakse vallavanemaks või linnapeaks, siis tema teenistussuhte viimane päev on vastavalt kohaliku omavalitsuse korralduse seaduse § 50 lõikes 2 sätestatule ametiasutust enda valimisest teavitamise päev.
 
-(5) Kui ametnik tuleks teenistusest vabastada kohaliku omavalitsuse üksuse volikogu liikmeks valimise korral, on tema teenistussuhte viimane päev valla või linna valimiskomisjoni kohaliku omavalitsuse üksuse volikogu töös osalemise soovist teavitamise päev.
+(5) [Kehtetu]

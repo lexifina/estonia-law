@@ -1,6 +1,6 @@
 # § 47. Volikogu komisjonid
 
-(1) Volikogu võib moodustada nii alatisi kui ka ajutisi komisjone. Komisjonide esimehed ja aseesimehed tuleb valida volikogu liikmete hulgast. Igal volikogu liikmel on õigus kuuluda vähemalt ühte komisjoni. Teised komisjoni liikmed kinnitab volikogu komisjoni esimehe esildusel, arvestades liikmete määramisel erakondade ja valimisliitude eelnevalt esitatud ettepanekuid.
+(1) Volikogu võib moodustada oma volituste ajaks nii alatisi kui ka ajutisi komisjone. Komisjonide esimehed ja aseesimehed tuleb valida volikogu liikmete hulgast. Teised komisjoni liikmed kinnitab volikogu komisjoni esimehe esildise alusel, arvestades erakondade ja valimisliitude varem esitatud ettepanekuid. Igal volikogu liikmel on õigus kuuluda vähemalt ühte komisjoni.
 
 (1¹) Komisjoni esimees ja aseesimees või aseesimehed valitakse üheaegselt salajasel hääletusel. Volikogu liikmel on üks hääl.
 
@@ -12,6 +12,8 @@
 
 (1⁵) Kui häälte võrdse jagunemise tõttu ei osutu kandidaat komisjoni aseesimeheks valituks, heidetakse liisku või korraldatakse võrdselt hääli kogunute vahel valimise lisavoor. Kui ka lisavoorus jagunevad hääled võrdselt, heidetakse liisku.
 
-(1⁶) Komisjoni esimehe või aseesimehe volituste lõppemisel seoses tema umbusaldamisega, tagasiastumisega, volikogu liikme volituste lõppemise või peatumisega valitakse uuesti nii komisjoni esimees kui ka aseesimees.
+(1⁶) Komisjoni esimehe ja aseesimehe volitused lõpevad tema volikogu liikme volituste peatumise või ennetähtaegse lõppemisega samal ajal. Komisjoni esimehe või aseesimehe volituste lõppemisel seoses tema umbusaldamise, tagasiastumise, volikogu liikme volituste lõppemise või peatumisega valitakse uus komisjoni esimees ja aseesimees.
 
-(2) Volikogu komisjoni moodustamise kord ning tegevuse alused ja kord sätestatakse valla või linna põhimääruses.
+(2) Volikogu komisjoni moodustamise kord ning tegevuse alused ja kord sätestatakse volikogu määruses.
+
+(3) Komisjoni liikmed peavad komisjoni liikme ülesannete täitmise tõttu teatavaks saanud teabe puhul järgima käesoleva seaduse §-s 26¹ sätestatud teabe mitteavaldamise piirangut.

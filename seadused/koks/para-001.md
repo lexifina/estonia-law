@@ -1,6 +1,6 @@
 # § 1. Seaduse reguleerimisala
 
-(1) Kohaliku omavalitsuse korralduse seadus määrab kindlaks kohaliku omavalitsuse ülesanded, vastutuse ja korralduse ning omavalitsusüksuste suhted omavahel ja riigiorganitega.
+(1) Käesolev seadus määrab kohaliku omavalitsuse pädevuse, vastutuse ja korralduse ning kohaliku omavalitsuse üksuste (edaspidi omavalitsusüksus) suhted omavahel ja riigiorganitega.
 
 (1¹) Kohaliku omavalitsuse korralduse erisused püsiasustusega väikesaartel on sätestatud püsiasustusega väikesaarte seaduses.
 

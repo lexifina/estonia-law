@@ -1,15 +1,3 @@
 # § 23. Volikogu õigusaktidele esitatavad nõuded ja õigusaktide jõustumine
 
-(1) Volikogu õigusaktid avalikustatakse valla või linna põhimääruses sätestatud korras. Volikogu määrus avaldatakse Riigi Teatajas ja jõustub kolmandal päeval pärast avaldamist, kui määruses ei ole sätestatud hilisemat tähtpäeva.
-
-(2) Määruses ei saa kehtestada tagasiulatuvalt sätteid, mis toovad kaasa isikute kohustuste ja vastutuse suurenemise.
-
-(3) Volikogu otsus jõustub teatavakstegemisest.
-
-(4) Volikogu määrustele ja otsustele kirjutab alla volikogu esimees või tema asendaja.
-
-(5) Volikogu määrused ja otsused ning istungite protokollid peavad olema seaduses ja valla või linna põhimääruses sätestatud korras kättesaadavad kõigile isikutele.
-
-(6) [Kehtetu]
-
-(7) Volikogu määrused ja otsused ning istungite protokollid vormistatakse eesti keeles. Omavalitsusüksustes, mille püsielanike enamiku keel ei ole eesti keel, võidakse volikogu istungite protokollid lisaks eesti keelele vormistada ka selle omavalitsusüksuse püsielanike enamiku moodustava vähemusrahvuse keeles.
+[Kehtetu]

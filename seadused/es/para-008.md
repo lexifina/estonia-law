@@ -4,7 +4,7 @@ Kohaliku omavalitsuse volikogu võimkonda elamusuhete reguleerimisel tema haldus
 
 - 1) eluruumi või selle kasutusõigust mitteomavate, samuti elamistingimuste parandamisel abi vajavate isikute arvestuse korra kehtestamine;
 
-- 2) munitsipaalomandis olevate eluruumide valdamise, kasutamise ja käsutamise korra, sealhulgas hooldus- ja remondieeskirjade kehtestamine;
+- 2) [Kehtetu]
 
 - 3) [Kehtetu]
 

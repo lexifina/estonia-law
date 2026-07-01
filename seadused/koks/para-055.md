@@ -10,11 +10,11 @@
 
 - 3) kellele on Vabariigi Valitsuse moodustatud valla- ja linnasekretäride kutsekomisjoni poolt enne 2011. aasta 1. märtsi väljastatud valla- ja linnasekretäride kutsenõuetele vastavuse tunnistus ja kes on töötanud avaliku teenistuse seaduse § 2 tähenduses riigi või kohaliku omavalitsuse ametiasutuses vähemalt kaks aastat, kuid kes ei vasta käesoleva lõike punktides 1 ja 2 sätestatud haridusnõuetele.
 
-(3) Valla- või linnasekretär ei kuulu valitsuse koosseisu, kuid ta võtab sõnaõigusega osa valitsuse istungitest.
+(3) Valla- või linnasekretär ei kuulu valitsuse koosseisu, kuid võtab sõnaõigusega osa valitsuse istungitest. Valla- või linnasekretär võib sõnaõigusega osa võtta volikogu istungist.
 
 (4) Valla- või linnasekretär:
 
-- 1) juhib valla- või linnakantseleid ning esitab vallavanemale või linnapeale ettepanekuid valla- või linnakantselei ülesannete, struktuuri ja teenistujate koosseisu kohta;
+- 1) [Kehtetu]
 
 - 2) annab kaasallkirja valitsuse määrustele ja korraldustele;
 
@@ -26,19 +26,19 @@
 
 - 6) esindab valda või linna kohtus või volitab selleks teisi isikuid;
 
-- 7) hoiab valla või linna vapipitsatit;
+- 7) [Kehtetu]
 
 - 8) osaleb valitsuse istungi dokumentide ettevalmistamisel ja korraldab istungite protokollimist;
 
-- 9) annab valla- või linnakantselei sisemise töö korraldamiseks käskkirju;
+- 9) [Kehtetu]
 
-- 9¹) registreerib kriminaalmenetluse seadustiku §-s 141 sätestatud juhul eeluurimiskohtuniku määruse või kohtumääruse alusel vallavanema või linnapea teenistussuhte peatumise määruse selle saamisele järgnevast tööpäevast;
+- 9¹) [Kehtetu]
 
 - 9²) [Kehtetu]
 
 - 9³) korraldab valimisi või rahvahääletusi vallas või linnas Euroopa Parlamendi valimise seaduses, kohaliku omavalitsuse volikogu valimise seaduses, Riigikogu valimise seaduses või rahvahääletuse seaduses sätestatud korras;
 
-- 10) täidab teisi seaduses, valla või linna põhimääruses ja kohaliku omavalitsuse üksuse õigusaktis valla- või linnasekretärile sätestatud ülesandeid.
+- 10) täidab teisi seaduses ja valla või linna õigusaktis valla- või linnasekretärile määratud ülesandeid.
 
 (5) Valla- või linnasekretäri äraolekul asendab teda vallavanema või linnapea käskkirjaga määratud isik. Valla- või linnasekretäri asendajal on kõik valla- või linnasekretäri õigused ja kohustused ning ta peab vastama käesoleva paragrahvi lõikes 2 sätestatud vanuse ja kodakondsuse nõudele ning ühele lõike 2 punktides 1–3 valla- või linnasekretäri ametisse nimetamiseks esitatud tingimusele.
 

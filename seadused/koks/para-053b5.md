@@ -1,5 +1,5 @@
 # § 53⁵. Korrakaitseametniku vormiriietus ja ametitunnused
 
-(1) Korrakaitseametnikud kannavad kohaliku omavalitsuse sümboolikaga vormiriietust või muid neid eristavaid ametitunnuseid, mis erinevad selgelt politsei omadest.
+(1) Korrakaitseametnik kannab vormiriietust, millel on omavalitsusüksuse sümbol ja korrakaitseametniku ametitunnused. Korrakaitseametniku vormiriietus ei tohi eksitavalt sarnaneda riigi ametiasutuse ametniku vormiriietusega.
 
-(2) Korrakaitseametniku vormiriietuse ja muud ametitunnused kehtestab valdkonna eest vastutav minister määrusega.
+(2) Korrakaitseametniku vormiriietuse ja ametitunnuste kirjelduse kehtestab valdkonna eest vastutav minister määrusega.

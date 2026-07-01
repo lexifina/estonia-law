@@ -6,4 +6,4 @@
 
 (3) Kui valimisringkonna kandidaatide koondnimekirjas on ainult üksikkandidaadid, lõpevad volikogu liikme volituste taastumisel selle volikogu liikme volitused, kes on viimasena määratud asendama volikogu liiget sellest valimisringkonnast.
 
-(4) Volikogu liikme volitused taastuvad ja teda asendanud volikogu liikme volitused lõpevad valla või linna valimiskomisjoni otsuse jõustumise hetkest.
+(4) Volikogu liikme volitused taastatakse ja teda asendanud volikogu liikme volitused lõpevad valla või linna valimiskomisjoni otsuse jõustumisest arvates.

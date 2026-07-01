@@ -1,5 +1,7 @@
-# § 5. Valla ja linna eelarve ning õigus kehtestada makse ja panna peale koormisi
+# § 5. Valla ja linna eelarve ning õigus kehtestada makse ja koormisi
 
-(1) Vallal ja linnal on käesolevast seadusest ja eelarve- ning maksuseadustest lähtuv iseseisev eelarve.
+(1) Vallal ja linnal on iseseisev eelarve.
 
-(2) Volikogul on seaduse alusel õigus kehtestada makse ja panna peale koormisi.
+(1¹) Valla ja linna eelarve koostamise, vastuvõtmise, täitmise ja avalikustamise ning aruandluse nõuded sätestatakse kohaliku omavalitsuse üksuse finantsjuhtimise seaduses.
+
+(2) Volikogul on seaduse alusel õigus kehtestada makse ja koormisi.
