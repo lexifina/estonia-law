@@ -8,29 +8,17 @@
 
 - 2) ettevõtja poolt käesoleva seaduse § 17 kohaselt määratud kontaktisik vastab käesolevas seaduses sätestatud nõuetele;
 
-- 3) ettevõtja tütarettevõtja, kelle tegevuseks soovitakse kasutada ettevõtja nimele taotletavat tegevusluba, vastab käesoleva lõike punktides 1 ja 2 nimetatud nõuetele;
+- 3) ettevõtja tütarettevõtja, kelle tegevuseks soovitakse kasutada ettevõtja nimele taotletavat tegevusluba, vastab käesoleva lõike punktides 1 ja 2 nimetatud nõuetele.
 
-- 4) käesoleva seaduse § 70 lõike 1 punktis 4 nimetatud tegevusalal tegevusluba taotleva ettevõtja registrijärgne asukoht, juhatuse asukoht ja tegevuskoht on Eestis või välisriigi äriühing tegutseb Eestis äriregistrisse kantud filiaali kaudu, mille tegevuskoht ja juhataja asukoht on Eestis;
+- 4) [Kehtetu]
 
-- 5) käesoleva seaduse § 70 lõike 1 punktis 4 nimetatud tegevusalal tegevusluba taotlevale ettevõtjale on avatud maksekonto krediidiasutuses, e-raha asutuses või makseasutuses, mis on asutatud Eestis või Euroopa Majanduspiirkonna lepinguriigis ja osutab Eestis teenuseid piiriüleselt või mis on asutanud Eestis filiaali;
+- 5) [Kehtetu]
 
 - 6) [Kehtetu]
 
-- 7) käesoleva seaduse § 70 lõike 1 punktis 4 nimetatud tegevusalal tegevusluba taotlev ettevõtja peab vastama §-des 72¹–72⁵ sätestatud nõuetele.
+- 7) [Kehtetu]
 
-(1¹) Rahapesu Andmebürool on õigus keelduda virtuaalvääringu alase tegevusloa andmisest, kui:
-
-- 1) ettevõtja ja teise isiku vaheline märkimisväärne seos takistab taotleja üle piisava järelevalve teostamist või see on takistatud teise riigi, kus isik, kellega taotlejal on märkimisväärne seos, on asutatud, õigusaktidest tulenevate nõuete või nende rakendamise tõttu;
-
-- 2) ettevõtja esitatud andmetest selgub, et tema eesmärk ei ole tegutseda Eestis või tema äritegevusel ei ole seoseid Eestiga või tema äritegevusel ei ole peale Eesti tegevuskoha ning Eestis asuvate juhatuse liikmete märkimisväärseid seoseid Eestiga;
-
-- 3) ettevõtja esitatud sise-eeskirjad ei ole taotleja tegevuse laadi, ulatust ja keerukuse astet arvestades piisavad, proportsionaalsed ja üheselt mõistetavad või on kehtiva õigusega vastuolus;
-
-- 4) ettevõtja infotehnoloogilised süsteemid ja muud tehnoloogilised vahendid ei ole teenuse osutamiseks piisavad;
-
-- 5) esineb kahtlus aktsia- või osakapitali legaalses päritolus;
-
-- 6) ettevõtjale või ettevõtjas olulist osalust omavale isikule on varem väljastatud tegevusluba, mis on kehtetuks tunnistatud käesoleva seaduse § 75 lõike 1 punkti 2, 4, 7, 8 või 9 või lõike 2 punkti 1, 2, 3, 4, 5, 6 või 7 või majandustegevuse seadustiku üldosa seaduse § 37 lõike 1 punkti 1 või 3 või lõike 2 punkti 2 või 3 alusel.
+(1¹) [Kehtetu]
 
 (2) Isikul ei ole korrektset ärialast mainet, kui Rahapesu Andmebüroo on tuvastanud asjaolud, mis seavad kahtluse alla selle olemasolu või kinnitavad selle puudumist. Isiku ärialane maine ei ole korrektne muu hulgas, kui:
 
@@ -48,4 +36,4 @@
 
 (2¹) Hoiu-laenuühistu juhtide sobivuse hindamisel peab Rahapesu Andmebüroo arvestama hoiu-laenuühistu seaduse §-s 36 sätestatuga.
 
-(3) Virtuaalvääringu alase tegevusloa taotleja, taotleja juhtorgani liige ja taotlejas olulist osalust omav isik ei või kahe aasta jooksul Rahapesu Andmebüroo tegevusloa andmisest keeldumise või käesoleva seaduse § 75 lõike 1 punkti 2, 4, 7, 8 või 9 või lõike 2 punkti 1, 2, 3, 4, 5, 6 või 7 või majandustegevuse seadustiku üldosa seaduse § 37 lõike 1 punkti 1 või 3 või lõike 2 punkti 2 või 3 alusel tegevusloa kehtetuks tunnistamise otsuse jõustumisest arvates uut tegevusloa taotlust esitada.
+(3) [Kehtetu]
