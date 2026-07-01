@@ -10,4 +10,4 @@
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud ülesannete täitmisel on Keskkonnaametil õigus kohaldada sunnivahendeid maksukorralduse seaduses sätestatud korras. Sunniraha ja asendustäitmise kulud nõutakse sisse täitemenetluse seadustikus sätestatud korras.
 
-(6) Keskkonnaametil on käesoleva seaduse nõuete täitmise kontrollimise eesmärgil õigus lisaks maksukorralduse seaduses sätestatule viibida loodusvara kasutamise, saasteainete välisõhku, veekogusse, põhjavette või pinnasesse väljutamise või jäätmete kõrvaldamise kohas ning teha seal kontrollmõõtmisi ja võtta proove.
+(6) Keskkonnaametil on käesoleva seaduse nõuete täitmise kontrollimise eesmärgil õigus lisaks maksukorralduse seaduses sätestatule viibida loodusvara kasutamise, saasteainete välisõhku, veekogusse, põhjavette või pinnasesse väljutamise kohas ja jäätmekäitluskohas ning teha seal kontrollmõõtmisi ja võtta proove.

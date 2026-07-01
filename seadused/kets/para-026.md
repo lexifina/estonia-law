@@ -1,4 +1,4 @@
-# § 26. Saastetasu kõrgendatud määrad saasteainete väljutamisel keskkonda ja jäätmete kõrvaldamisel ilma loata
+# § 26. Saastetasu kõrgendatud määrad saasteainete väljutamisel keskkonda, jäätmete kõrvaldamisel ja energiakasutusel ilma loata
 
 (1) Saasteainete väljutamisel välisõhku paiksest heiteallikast ilma loata kõrgendatakse käesoleva seaduse § 19 lõikes 1 sätestatud saastetasumäärasid:
 
@@ -21,3 +21,5 @@
 - 2) [Kehtetu]
 
 - 3) 1000 korda käesoleva seaduse § 21 lõike 1 punktis 3 nimetatud jäätmete puhul.
+
+(4) Jäätmete energiakasutusel ilma keskkonnaloata, sealhulgas põletatud jäätmeliigi puudumisel keskkonnaloalt, kõrgendatakse käesoleva seaduse §-s 20¹ sätestatud saastetasumäärasid 10 korda.

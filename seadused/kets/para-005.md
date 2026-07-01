@@ -1,6 +1,6 @@
 # § 5. Keskkonnatasu maksmise kohustus
 
-(1) Keskkonnatasu maksab isik, kes on saanud keskkonnaloaga või seadusega sätestatud muul alusel õiguse eemaldada looduslikust seisundist loodusvara, väljutada keskkonda saasteaineid või kõrvaldada jäätmeid või on teinud seda vastavat õigust omamata, kui käesolevas seaduses ei ole sätestatud teisiti.
+(1) Keskkonnatasu maksab isik, kes on saanud keskkonnaloaga või seadusega sätestatud muul alusel õiguse eemaldada looduslikust seisundist loodusvara, väljutada keskkonda saasteaineid, põletada jäätmeid energiakasutuse otstarbel või kõrvaldada jäätmeid või on teinud seda vastavat õigust omamata, kui käesolevas seaduses ei ole sätestatud teisiti.
 
 (2) Keskkonnaluba käesoleva seaduse tähenduses on:
 
@@ -30,11 +30,11 @@
 
 (3) Keskkonnatasu maksmise kohustus ei laiene isikule, kelle keskkonnakasutuse ulatus ei nõua keskkonnaloa olemasolu, kui käesolevas seaduses ei ole sätestatud teisiti.
 
-(4) Kui isik kasutab loodusvara, heidab keskkonda saasteaineid või kõrvaldab jäätmeid keskkonnaloas lubatust suuremas koguses, loa omamise nõuet eirates või keelatud kohas, maksab ta keskkonnatasu kõrgendatud määra järgi.
+(4) Kui isik kasutab loodusvara, heidab keskkonda saasteaineid, põletab jäätmeid energiakasutuse otstarbel või kõrvaldab jäätmeid keskkonnaloas lubatust suuremas koguses, loa omamise nõuet eirates või keelatud kohas, maksab ta keskkonnatasu kõrgendatud määra järgi.
 
 (5) Kui saasteaineid heidetakse keskkonda või jäätmeid kõrvaldatakse kütuseterminalist, mootorsõidukilt, ujuvvahendilt, lennukilt või rongilt selleks mitteettenähtud kohas, sõltumata saasteainete keskkonda väljutamise või jäätmete kõrvaldamise põhjusest, maksab saastetasu kütuseterminali omanik või mootorsõiduki, ujuvvahendi, lennuki või rongi otsene valdaja.
 
-(6) Keskkonnatasu ei võeta, kui loodusvara kasutamine, saasteainete väljutamine keskkonda või jäätmete kõrvaldamine keskkonnaloata või lubatust suuremas koguses toimub:
+(6) Keskkonnatasu ei võeta, kui loodusvara kasutamine, saasteainete väljutamine keskkonda, jäätmete energiakasutus või kõrvaldamine keskkonnaloata või lubatust suuremas koguses toimub:
 
 - 1) sellega tekitatud kahjustusest veelgi suurema kahju ärahoidmiseks;
 
