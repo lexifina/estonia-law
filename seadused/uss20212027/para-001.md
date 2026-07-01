@@ -18,4 +18,6 @@
 
 (4) Varjupaiga-, Rände- ja Integratsioonifondi ning Sisejulgeolekufondi ning piirihalduse ja viisapoliitika rahastu rakenduskavade (edaspidi siseturvalisuspoliitika rakenduskavad) elluviimisel kohaldatakse käesoleva seaduse 1. ja 2. peatükis sätestatut, arvestades 4. peatükist tulenevaid erisusi.
 
+(4¹) Käesoleva seaduse §-s 21 nimetatud toetuse haldamise registris töödeldakse sama paragrahvi lõike 1 punktides 1, 2 ja 4 sätestatud eesmärgil ning kooskõlas lõigetega 3 ja 4 atmosfääriõhu kaitse seaduse, keskkonnatasude seaduse, maaelu ja põllumajandusturu korraldamise seaduse ning riigieelarve seaduse alusel toetuse andmise ja menetlemise andmeid, kui toetust hallatakse toetuse haldamise registri kaudu.
+
 (5) Käesolevas seaduses ette nähtud menetlusele kohaldatakse käesolevat seadust ja selle alusel antud õigusakte, Interregi programmide puhul ka seirekomisjoni otsusega kehtestatut, ning nendes reguleerimata küsimustes Euroopa Liidu õigusakte ja haldusmenetluse seadust.
