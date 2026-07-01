@@ -18,6 +18,8 @@
 
 - 7) jäätmete kõrvaldamine ladestamise teel prügilasse või muude toimingute abil, mille tulemuseks on jäätmete keskkonda viimine (edaspidi jäätmete kõrvaldamine);
 
+- 7¹) jäätmete põletamine energia saamise otstarbel (edaspidi jäätmete põletamine energiakasutuse otstarbel või jäätmete energiakasutus);
+
 - 8) tuuleenergiast elektrienergia tootmine;
 
 - 9) raadamine.
@@ -30,6 +32,6 @@
 
 (5¹) Metsamaal raadamisõiguse tasumäära kehtestamisel lähtutakse eesmärgist kompenseerida raadamisest tingitud süsinikuvaru ja süsiniku sidumise võime kahanemine maakasutussektoris.
 
-(6) Saastetasu makstakse käesoleva seadusega kehtestatud saastetasumäärade järgi. Tasumäärade kehtestamisel arvestatakse heitekoha saastetundlikkust, saasteaine ohtlikkust ja parima võimaliku tehnika kasutamist.
+(6) Saastetasu makstakse käesoleva seadusega kehtestatud saastetasumäärade järgi. Tasumäärade kehtestamisel arvestatakse heitekoha saastetundlikkust, saasteaine ohtlikkust, parima võimaliku tehnika kasutamist ja ringmajanduse põhimõtteid.
 
 (7) Keskkonnahäiringu hüvitamise tasu makstakse käesolevas seaduses ja selle alusel kehtestatud põhimõtete järgi. Tasumäärade ja nende arvutamise aluste kehtestamisel arvestatakse tegevusega kaasneva keskkonnahäiringu ulatust, mõjupiirkonda ja intensiivsust.

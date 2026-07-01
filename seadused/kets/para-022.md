@@ -14,4 +14,6 @@ Keskkonnatasusid arvestatakse kõrgendatud määra järgi, kui:
 
 - 6) saasteaineid heidetakse või jäätmeid viiakse keskkonda ilma loata;
 
-- 7) loodusvara kasutatakse lubatust suuremas mahus või ilma loata.
+- 7) loodusvara kasutatakse lubatust suuremas mahus või ilma loata;
+
+- 8) jäätmeid põletatakse energiakasutuse otstarbel lubatust suuremas koguses või ilma loata.

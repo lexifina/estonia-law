@@ -20,7 +20,7 @@
 
 (5²) Käesoleva seaduse § 8¹ lõigetes 1¹ ja 1² nimetatud juhtudel arvutab Keskkonnaamet raadamisõiguse tasu raievajaduse kavandamise käigus raadatava metsamaa pindala järgi.
 
-(6) Saastetasu arvutatakse atmosfääriõhu kaitse seaduse, veeseaduse ja jäätmeseaduse kohaselt saasteainete välisõhku, veekogusse, põhjavette või pinnasesse väljutamise või kõrvaldatud jäätmete mõõdetud või arvutatud koguste järgi.
+(6) Saastetasu arvutatakse atmosfääriõhu kaitse seaduse, veeseaduse ja jäätmeseaduse kohaselt saasteainete välisõhku, veekogusse, põhjavette või pinnasesse väljutamise, energiakasutuse otstarbel põletamisse suunatud või kõrvaldatud jäätmete mõõdetud või arvutatud koguste järgi.
 
 (6¹) Saastetasu arvutus esitatakse:
 
@@ -28,13 +28,17 @@
 
 - 2) saasteainete veekogudesse, põhjavette või pinnasesse väljutamisel iga keskkonnaloas eraldi käsitletud väljalasu kohta;
 
-- 3) jäätmete keskkonda viimisel jäätmete kõrvaldamiskohtade kaupa.
+- 3) jäätmete keskkonda viimisel jäätmete kõrvaldamiskohtade kaupa;
+
+- 4) jäätmete energiakasutusel jäätmekäitluskohtade kaupa.
 
 (6²) Kui veeloas on sätestatud kohustus korraldada suublasse juhitavas vees sisalduvate saasteainete seiret harvemini kui üks kord kvartalis, arvutatakse saastetasu selle aruandekvartali kohta, mil seiret ei teostata, viimaste saastetasu arvutamise aluseks olnud seiretulemuste alusel.
 
 (6³) Kui veeloa omanik ei täida aruandekvartalis veeloa alusel määratud suublasse juhitavas vees sisalduvate saasteainete seirekohustust ning kui aruandekvartalis ei ole võetud proove § 33¹ lõike 6 kohaselt, võib Keskkonnaamet § 34¹ lõikes 1 sätestatud alusel tasumisele kuuluva summa määramisel võtta aluseks viimased saastetasu arvutamise aluseks olnud seiretulemused.
 
 (6⁴) Aruandekvartali veesaastetasu arvutatakse keskkonnaloas märgitud seiretihedusega võetud kõikide veeproovide analüüsitulemuste alusel.
+
+(6⁵) Jäätmete energiakasutuse kohta ei pea saastetasu deklaratsiooni esitama, kui energiakasutuse otstarbel põletatakse ainult puidujäätmeid.
 
 (7) [Kehtetu]
 
