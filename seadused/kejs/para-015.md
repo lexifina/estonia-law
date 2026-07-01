@@ -1,7 +1,7 @@
-# § 15. Keskkonnakaitseinspektori relvad ja erivahendid
+# § 15. Riigi keskkonnakaitseinspektori õigus vahetu sunni kohaldamiseks
 
-(1) Riigi ja kohaliku omavalitsuse keskkonnakaitseinspektoril, kelle ametikohustuseks on kasvava metsa, jahiuluki- ja kalavaru kaitse, on lubatud ametiülesannete täitmisel kanda teenistusrelva ning kasutada erivahendina teenistuskoera ja käeraudu.
+(1) Riigi keskkonnakaitseinspektoril on lubatud keskkonnajärelevalves ametiülesannete täitmisel kasutada seaduses sätestatud juhul füüsilist jõudu ning kanda ja kasutada seaduses sätestatud juhul ja liiki teenistusrelva ja erivahendeid korrakaitseseaduses sätestatud alusel ja korras.
 
-(2) [Kehtetu]
+(2) Teenistusrelva ja selle laskemoona käideldakse ja antakse üle ning relvaluba antakse relvaseaduses ja selle alusel kehtestatud korras.
 
-(3) Teenistusrelva soetamine ja relvaloa andmine toimub vastavalt relvaseadusele (RT I 2001, 65, 377; 88, 531; 102, 673; 2002, 29, 175; 53, 336; 61, 375; 63, 387) ja selle alusel kehtestatud korrale.
+(3) Riigi keskkonnakaitseinspektori erivahendite kandmise ja hoidmise korra kehtestab valdkonna eest vastutav minister määrusega.
