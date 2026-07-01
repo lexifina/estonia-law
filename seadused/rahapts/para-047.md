@@ -16,7 +16,7 @@
 
 (5) Kui kohustatud isik teeb isikusamasuse tuvastamiseks päringu riigi infosüsteemi kuuluvasse andmekogusse, siis loetakse käesolevas paragrahvis sätestatud kohustused täidetuks, kui teave elektroonilise päringu tegemise kohta nimetatud registrisse on taasesitatav viie aasta jooksul pärast ärisuhte lõppemist või tehingu tegemist.
 
-(5¹) Virtuaalvääringu teenuse pakkuja peab säilitama käesoleva seaduse § 25 lõigetes 2²–2⁵, 2⁷ ja 2⁸ sätestatud kohustuste täitmisega seonduvaid dokumente, dokumentide koopiaid ja andmeid viis aastat pärast kliendiga ärisuhte lõppemist.
+(5¹) [Kehtetu]
 
 (6) Kohustatud isik säilitab käesoleva seaduse § 31 rakendamisel digitaalseks isiku tõendamiseks ette nähtud dokumendi andmeid, teavet elektroonilise päringu tegemise kohta isikut tõendavate dokumentide andmekogusse ning isikusamasuse tuvastamise ja kontrollimise protseduuri andmeid koos ajatempliga viis aastat pärast ärisuhte lõppemist.
 

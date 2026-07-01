@@ -22,7 +22,7 @@
 
 - 9) usaldushalduse ja äriühingute teenuse pakkujad;
 
-- 10) virtuaalvääringu teenuse pakkujad;
+- 10) [Kehtetu]
 
 - 11) [Kehtetu]
 
@@ -50,6 +50,6 @@
 
 (4) Käesolevat seadust kohaldatakse Eesti Pangale, kui ta kõrvaldab käibelt või vahetab ümber pangatähti või münte üle 10 000 euro väärtuses või sellega võrdväärse summa muus vääringus või kui talle tasutakse meenemüntide või teiste numismaatilis-bonistiliste toodete eest sularahas üle 10 000 euro või sellega võrdväärse summa muus vääringus, sõltumata sellest, kas tasutakse ühe maksena või mitme omavahel seotud maksena kuni üheaastase perioodi jooksul.
 
-(5) Käesoleva paragrahvi lõike 1 punktis 10 nimetatud virtuaalvääringu teenuse pakkujatele kohaldatakse käesolevas seaduses finantseerimisasutuste kohta sätestatut. Käesoleva seaduse kohaldamisel virtuaalvääringu teenuse pakkujatele lähtutakse teenusepakkuja tegelikust tahtest ning tema tegevuse olemusest ja eesmärgist.
+(5) [Kehtetu]
 
 (6) Käesoleva seaduse 9. peatükki kohaldatakse kõigile eraõiguslikele juriidilistele isikutele ja usaldushalduritele.

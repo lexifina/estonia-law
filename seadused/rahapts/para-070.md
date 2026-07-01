@@ -8,7 +8,7 @@
 
 - 3) pandimajateenuse osutamine;
 
-- 4) virtuaalvääringu teenuse pakkumine;
+- 4) [Kehtetu]
 
 - 5) [Kehtetu]
 
@@ -50,32 +50,12 @@
 
 (3¹) Kui käesoleva paragrahvi lõike 3 punktis 8 või 9 nimetatud riigi väljastatud dokumendid ei tõenda karistuse puudumist nõutavas ulatuses, lisatakse neile selle isiku vande all antud tunnistus, kelle karistuse puudumist tuleb tõendada.
 
-(3²) Virtuaalvääringu alase tegevusloa taotluses esitatakse lisaks majandustegevuse seadustiku üldosa seaduses ja käesoleva paragrahvi lõikes 3 sätestatule järgmised andmed ja dokumendid:
+(3²) [Kehtetu]
 
-- 1) varade ja aktsia- või osakapitali suurus ning seda ja selle sissemaksmist tõendavad dokumendid;
+(4) Käesoleva paragrahvi lõikes 3 nimetatud andmetele lisatakse lõike 1 punktis 1 nimetatud tegevusala tegevusloa taotluse korral teave selle kohta, mis finantsteenust osutama hakatakse.
 
-- 2) taotleja algbilanss ja ülevaade tuludest, kuludest, kasumist ja rahavoogudest ning nende aluseks olevatest eeldustest või tegutseva äriühingu puhul bilanss ja kasumiaruanne tegevusloa taotluse esitamisele eelnenud kuu lõpu seisuga ning olemasolu korral viimase kolme majandusaasta aruanded, juhul kui need ei ole esitatud ja tehtud kättesaadavaks riigi poolt peetavates andmebaasides;
+(4¹) [Kehtetu]
 
-- 3) käesoleva seaduse §-s 70¹ sätestatud nõuetele vastav äriplaan;
-
-- 4) vastavalt käesoleva seaduse §-le 13 koostatud riskiisu kindlaksmääramise ja riskihinnangu dokumentatsioon;
-
-- 5) andmed kavandatavate teenuste osutamiseks vajalike infotehnoloogiliste süsteemide ning muude tehnoloogiliste vahendite ja süsteemide kohta, sealhulgas teenuse järjepidevuse ja kliendi varade kaitsmise tagamiseks kasutatavate turvameetmete kirjeldus, talituspidevuse tagamise meetmete kirjeldus ja tegevuse tehnilise korralduse tase;
-
-- 6) kirjeldus kavandatavate teenuste osutamisel kasutatavatest infotehnoloogilistest süsteemidest ja muudest tehnoloogilistest vahenditest, millega teenuse osutaja tagab käesoleva seaduse § 25 lõigetes 2⁴ ja 2⁵ sätestatud andmete edastamise ning kliendi ja tema tegelike kasusaajate tuvastamise, kliendile riskiastme määramise ning ärisuhte tehingute ja klientide tuvastamise ning jälgimise viisil, mis võimaldab täita käesolevas seaduses sätestatud kohustusi ja rahvusvahelise sanktsiooni seaduses sätestatud erikohustusi, sealhulgas tuvastada suuremat riski iseloomustavad asjaolud ja kahtlased tehingud ning nendest viivitamata teatada;
-
-- 7) iga aktsionäri, osaniku või liikme omandatavate või talle kuuluvate aktsiate või osade ja häälte arv;
-
-- 8) taotleja audiitorettevõtja ja siseaudiitori andmed, mis sisaldavad nime, elu- või asukohta, isikukoodi või selle puudumise korral sünniaega ja sünnikohta või registrikoodi;
-
-- 9) taotlejas olulist osalust omavate isikute andmed, mis sisaldavad nime, isikukoodi, selle puudumise korral sünniaega, sünnikohta, kodakondsust, elukoha aadressi, ametikohta ja kontaktandmeid;
-
-- 10) andmed äriühingute kohta, milles taotleja juhtorgani liikme või taotlejas olulist osalust omava isiku osalus on suurem kui 20 protsenti, kusjuures andmed sisaldavad iga äriühingu nime, asukohta, registrikoodi ning taotleja juhtorgani liikmele või taotlejas olulist osalust omavale isikule kuuluvate aktsiate või osade ja häälte arvu.
-
-(4) Käesoleva paragrahvi lõikes 3 nimetatud andmetele lisatakse käesoleva paragrahvi lõike 1 punktis 1 või 4 nimetatud tegevusala tegevusloa taotluse korral info selle kohta, millist finantsteenust või virtuaalvääringu teenust osutama hakatakse.
-
-(4¹) Virtuaalvääringu alast tegevusluba ei saa teisele isikule üle anda.
-
-(5) Kui ettevõtja soovib tegevusluba kasutada ka tütarettevõtja tegevuseks, esitab ta tegevusloa taotluses selle tütarettevõtja kohta lisaks majandustegevuse seadustiku üldosa seaduses sätestatule kõik käesoleva paragrahvi lõikes 3 ning vajaduse korral ka käesoleva paragrahvi lõigetes 3² ja 4 nimetatud andmed ning dokumendid.
+(5) Kui ettevõtja soovib tegevusluba kasutada ka tütarettevõtja tegevuseks, esitab ta tegevusloa taotluses selle tütarettevõtja kohta lisaks majandustegevuse seadustiku üldosa seaduses sätestatule kõik käesoleva paragrahvi lõikes 3 ning vajaduse korral ka lõikes 4 nimetatud andmed ja dokumendid.
 
 (6) Ettevõtja esitab käesoleva paragrahvi lõikes 1 nimetatud tegevusloaga seotud taotlused ja teated üksnes ühtse kontaktpunkti põhimõttel Eesti teabevärava või notari kaudu.

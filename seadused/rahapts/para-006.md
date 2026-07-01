@@ -26,6 +26,8 @@
 
 - 8) krediidiandja ja krediidivahendaja krediidiandjate ja -vahendajate seaduse tähenduses;
 
+- 8¹) ühisrahastusteenuse osutaja Euroopa Parlamendi ja nõukogu määruse (EL) 2020/1503, mis käsitleb ettevõtjatele Euroopa ühisrahastusteenuse osutajaid ning millega muudetakse määrust (EL) 2017/1129 ja direktiivi (EL) 2019/1937 (ELT L 347, 20.10.2020, lk 1–49), tähenduses;
+
 - 9) hoiu-laenuühistu hoiu-laenuühistu seaduse tähenduses;
 
 - 10) e-raha asutuse või makseteenuse pakkuja määratud keskne kontaktpunkt;
