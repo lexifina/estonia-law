@@ -1,7 +1,7 @@
 # § 66. Vahetu sunni kasutamine
 
-(1) Keskkonnaameti inspektoril on lubatud kohaldada korrakaitseseadusega sätestatud meetmete rakendamisel füüsilist jõudu, erivahendeid ja teenistusrelvi korrakaitseseaduses sätestatud alusel ja korras.
+(1) Keskkonnaametil on lubatud kasutada füüsilist jõudu, erivahendeid ja teenistusrelvi korrakaitseseaduses sätestatud alusel ja korras.
 
-(2) Keskkonnaameti inspektori erivahend on käerauad.
+(2) Keskkonnaameti erivahendid on käerauad.
 
-(3) Keskkonnaameti inspektori teenistusrelv on tulirelv.
+(3) Keskkonnaameti teenistusrelvad on tulirelv, gaasirelv ja külmrelv.
