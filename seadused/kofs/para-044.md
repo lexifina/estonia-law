@@ -12,7 +12,7 @@
 
 (4) [Kehtetu]
 
-(5) Kohaliku omavalitsuse üksuse raske finantsolukorra ohu kõrvaldamise menetluse algatamisega seoses peab volikogu kuni saneerimiskava kinnitamiseni kohaliku omavalitsuse korralduse seaduse § 22 lõike 1 punktides 1–8, 19, 21, 22, 24, 25 ja 34–36 nimetatud tegevustega seotud õigusaktide eelnõud Regionaal- ja Põllumajandusministeeriumiga kooskõlastama.
+(5) Kohaliku omavalitsuse üksuse raske finantsolukorra ohu kõrvaldamise menetluse algatamisega seoses peab volikogu kuni saneerimiskava kinnitamiseni kohaliku omavalitsuse korralduse seaduse § 22 lõike 1 punktides 1–6, 7, 8, 19, 21, 22, 24, 25, 34, 35 ja 36 nimetatud tegevustega seotud õigusaktide eelnõud Regionaal- ja Põllumajandusministeeriumiga kooskõlastama.
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud eelnõude kooskõlastamiseks esitab kohaliku omavalitsuse üksuse volikogu õigusakti eelnõu koos seletuskirjaga Regionaal- ja Põllumajandusministeeriumile.
 

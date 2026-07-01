@@ -2,7 +2,7 @@
 
 (1) Volikogu istungi protokollile kirjutab alla volikogu esimees või tema asendaja.
 
-(2) Valla- või linnavalitsuse istungi protokollile kirjutavad alla vallavanem või linnapea või nende asendaja ja protokollija.
+(2) Valitsuse istungi protokollile kirjutavad alla vallavanem või linnapea või nende asendaja ja protokollija.
 
 (3) Volikogu või valitsuse komisjoni koosoleku protokollile kirjutab alla koosoleku juhataja.
 
@@ -12,8 +12,8 @@
 
 (6) Volikogu istungite protokollid peavad olema kättesaadavad igaühele.
 
-(7) Valla- või linnavalitsuse istungite ning volikogu ja valitsuse komisjonide koosolekute protokollid peavad olema igaühele kättesaadavad valla või linna põhimääruses sätestatud korras.
+(7) Valitsuse istungite ning volikogu ja valitsuse komisjonide koosolekute protokollid peavad olema igaühele kättesaadavad valla või linna õigusaktides sätestatud korras.
 
 (8) Üldkättesaadavaks ei tehta protokollides sisalduvaid andmeid, mille väljastamine on seadusega piiratud või mõeldud valla või linna ametiasutuste siseseks kasutamiseks.
 
-(9) Protokollid ja teised dokumendid peavad vastama haldusdokumentidele kehtestatud põhinõuetele.
+(9) [Kehtetu]

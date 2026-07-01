@@ -12,24 +12,24 @@
 
 (3) Revisjonikomisjonil on õigus:
 
-- 1) kontrollida ja hinnata valla- või linnavalitsuse, valla- või linnavalitsuse ametiasutuste ja nende ametiasutuste hallatavate asutuste või kohaliku omavalitsuse üksuse valitseva mõju all oleva äriühingu, sihtasutuse ja mittetulundusühingu tegevuse seaduslikkust, otstarbekust ja tulemuslikkust ning valla või linna vara kasutamise sihipärasust;
+- 1) kontrollida ja hinnata valitsuse, valla või linna ametiasutuste ja nende hallatavate asutuste või omavalitsusüksuse valitseva mõju all oleva äriühingu, sihtasutuse ja mittetulundusühingu tegevuse seaduslikkust, otstarbekust ja tulemuslikkust ning valla või linna vara kasutamise sihipärasust;
 
-- 2) kontrollida ja hinnata valla- või linnaeelarve täitmist.
+- 2) kontrollida ja hinnata valla või linna eelarve täitmist.
 
 (3¹) Revisjonikomisjon hindab tulemuslikkust järgmiste kriteeriumite kohaselt:
 
-- 1) säästlikkus, mis tähendab eesmärkide saavutamiseks tehtavate kulutuste minimeerimist;
+- 1) säästlikkus, mis tähendab eesmärkide saavutamiseks tehtavate kulutuste kokkuhoidu;
 
 - 2) tõhusus, mis tähendab kulutuste ja nende abil saavutatavate tulemuste suhet;
 
 - 3) mõjusus, mis tähendab tegevuse tegelikku mõju võrrelduna kavatsetud mõjuga.
 
-(4) Revisjonikomisjon täidab oma pädevuses olevaid ülesandeid valla või linna põhimääruses sätestatud korras tööplaani alusel või volikogu ülesandel.
+(4) Revisjonikomisjon täidab oma pädevuses olevaid ülesandeid volikogu õigusaktis sätestatud korras tööplaani alusel või volikogu ülesandel.
 
-(5) Revisjonikomisjoni otsus ja revisjoniakt saadetakse valla- või linnavalitsusele, kes võtab revisjoniakti suhtes seisukoha ja esitab selle kümne päeva jooksul revisjonikomisjonile. Revisjonikomisjon esitab eelnimetatud dokumendid volikogule otsuse tegemiseks kontrolli tulemuste realiseerimise kohta, lisades nendele dokumentidele otsuse tegemiseks vajaliku volikogu õigusakti eelnõu.
+(5) Valitsus esitab seisukoha revisjonikomisjoni otsuse ja revisjoniakti kohta kümne tööpäeva jooksul nende dokumentide saamisest arvates. Revisjonikomisjon esitab need dokumendid koos volikogu õigusakti eelnõuga volikogule otsuse tegemiseks kontrolli tulemuste elluviimise kohta.
 
-(6) Revisjonikomisjonil on õigus saada teavet ja kõiki oma tööks vajalikke dokumente.
+(6) Revisjonikomisjonil on õigus saada käesoleva paragrahvi lõikes 3 nimetatud ülesannete täitmiseks vajalikke dokumente ja teavet. Revisjonikomisjoni küsimusele vastamisel kohaldatakse käesoleva seaduse § 26 lõikeid 2 ja 3.
 
-(7) Revisjonikomisjon esitab vähemalt kord aastas aruande oma tegevuse kohta volikogu istungil.
+(7) Revisjonikomisjon esitab vähemalt kord aastas volikogu istungil aruande oma tegevuse kohta.
 
-(8) Revisjonikomisjoni aruanne avaldatakse kohaliku omavalitsuse üksuse veebilehel.
+(8) Revisjonikomisjoni aruanded avaldatakse valla või linna veebilehel.

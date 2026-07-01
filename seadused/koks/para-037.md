@@ -1,29 +1,29 @@
-# § 37. Arengukava koostamise põhimõtted
+# § 37. Arengu kavandamise põhimõtted
 
-(1) Vallal ja linnal peab olema arengukava ja eelarvestrateegia, mis on aluseks eri eluvaldkondade arengu integreerimisele ja koordineerimisele.
+(1) Vallal ja linnal peavad olema arengukava, eelarvestrateegia ja üldplaneering, mis on omavahel kooskõlas ning aluseks eri eluvaldkondade arengu integreerimisele ja koordineerimisele.
 
 (2) Arengukava koostatakse valla või linna kohta ja selles esitatakse vähemalt:
 
-- 1) majandusliku, sotsiaalse ja kultuurilise keskkonna ning looduskeskkonna ja rahvastiku tervise arengu pikaajalised suundumused ja vajadused;
+- 1) majanduse, ettevõtluse, sotsiaalse ja looduskeskkonna ning rahvastiku ja selle tervise arengu, hariduse-, kultuuri- ning noorte- ja vanemaealiste valdkonna pikaajalised suundumused ja vajadused;
 
-- 2) probleemide ja võimaluste hetkeolukorra analüüs tegevusvaldkondade lõikes;
+- 2) probleemide ja võimaluste hetkeolukorra analüüs tegevusvaldkondade kaupa, välja arvatud juhul, kui tegevusvaldkonna hetkeolukorra analüüs sisaldub täiendavas arengukavas;
 
 - 3) tegevusvaldkondade strateegilised eesmärgid koos taotletava mõjuga arengukava perioodi lõpuni;
 
-- 4) strateegiliste eesmärkide täitmiseks vajalikud tegevused arengukava perioodi lõpuni.
+- 4) strateegiliste eesmärkide täitmiseks vajalikud tegevussuunad arengukava perioodi lõpuni.
 
-(2¹) Kui Eesti territooriumi haldusjaotuse seaduse § 9¹ kohases ühinemislepingus on kokku lepitud investeeringute või muu arendustegevuse kavandamises, siis tuleb nimetatud investeeringud või arendustegevused esitada ka arengukavas.
+(2¹) Omavalitsusüksuste ühinemise käigus kokku lepitud arengusuunad, sealhulgas muudatused teenuste osutamises, ning investeeringud esitatakse ka arengukavas ja eelarvestrateegias.
 
-(3) Vald ja linn võivad koostada täiendava arengukava:
+(3) Omavalitsusüksus võib koostada valla või linna arengukavaga kooskõlas oleva täiendava arengukava:
 
-- 1) mõne valla või linna territooriumi osa kohta;
+- 1) mõne valla või linna territooriumiosa kohta;
 
-- 2) mõne tegevusvaldkonna arendamiseks;
+- 2) mitme valla või linna või nende territooriumiosade arendamiseks kokkuleppe alusel ühise arengukavana;
 
-- 3) mitme valla või linna või nende territooriumi osade kohta kokkuleppe alusel.
+- 3) mõne tegevusvaldkonna arendamiseks, sealhulgas selle mitme valla või linna poolseks ühiseks arendamiseks.
 
-(4) Käesoleva paragrahvi lõikes 3 nimetatud täiendavad arengukavad peavad olema kooskõlas arengukavaga. Arengukava peab arvestama valla ja linna üldplaneeringut.
+(4) [Kehtetu]
 
-(4¹) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud arengukavad peavad arvestama maakonna arengustrateegiat.
+(4¹) Valla või linna arengukava ja täiendavate arengukavade koostamisel arvestatakse maakonna arengustrateegia suundumusi.
 
-(5) Kui käesoleva paragrahvi lõike 3 punktis 2 nimetatud täiendav arengukava sisaldab tegevusvaldkonna hetkeolukorra analüüsi, ei pea seda arengukavas esitama.
+(5) Valla või linna arengukava ja täiendavate arengukavade koostamisel lähtutakse riigi pikaajalise arengustrateegia sihtidest ning arvestatakse muid riigi strateegilise ja ruumilise arengu suundumusi.

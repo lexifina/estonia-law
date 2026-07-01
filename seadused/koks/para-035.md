@@ -1,12 +1,12 @@
 # § 35. Majandustegevus ja osalemine juriidilistes isikutes
 
-(1) Vald või linn võib teenuste osutamiseks asutada valla või linna ametiasutuse hallatavaid asutusi või valdade ja linnade ühisasutusi, mis ei ole juriidilised isikud. Vald või linn võib olla osanik või aktsionär äriühingus, samuti asutada sihtasutusi ja olla mittetulundusühingu liige, arvestades kohaliku omavalitsuse üksuse finantsjuhtimise seaduses esitatud tingimusi. Valla või linna eraõiguslikes isikutes osalemise ning kohaliku omavalitsuse üksuse finantsjuhtimise seaduse täitmise korraldamise tingimused ja korra kehtestab valla- või linnavolikogu.
+(1) Omavalitsusüksuse eraõiguslikes juriidilistes isikutes osalemise tingimused ja korra kehtestab volikogu määrusega, arvestades käesolevast seadusest ja teistest õigusaktidest tulenevaid nõudeid.
 
-(2) Valla või linna ametiasutuse hallatava asutuse asutamise ja selle tegevuse lõpetamise otsustab volikogu. Hallatava asutuse põhimääruse, struktuuri ja koosseisu kinnitamine ning muutmine toimub volikogu poolt kehtestatud korras. Valla või linna ametiasutus ja ametiasutuse hallatav asutus registreeritakse riigi ja kohaliku omavalitsuse asutuste registris.
+(2) Omavalitsusüksus võib olla osanik või aktsionär äriühingus, asutada sihtasutusi ja olla tulundusühistu või mittetulundusühingu liige, kui see on vajalik kohaliku omavalitsuse ülesannete täitmiseks. Asutamise ja osalemise otsuses peab olema märgitud asutamise või osalemise eesmärk ning kohaliku omavalitsuse ülesanne, mida on vaja täita äriühingu, sihtasutuse, tulundusühistu või mittetulundusühingu kaudu. Omavalitsusüksus võib olla liige vaid tulundusühistus, kus ühistu liige ei vastuta isiklikult ühistu kohustuste eest.
 
-(3) Sihtasutuse, mille ainuasutajaks on vald või linn, samuti osaühingu või aktsiaseltsi, mille ainsaks osanikuks või aktsionäriks on vald või linn, asutamise, ühinemise, jagunemise ja ümberkujundamise ja lõpetamise otsustab ning põhikirja ja selle muudatused kinnitab kohaliku omavalitsuse volikogu. Sihtasutuse, osaühingu või aktsiaseltsi nõukogu liikmed nimetab, samuti muid asutaja, osaniku või aktsionäri õigusi teostab valla- või linnavalitsus. Kui osaühingul ei ole nõukogu, nimetab valla- või linnavalitsus osaühingu juhatuse liikmed.
+(3) Kui sihtasutuse, osaühingu ja aktsiaseltsi ainuasutajaks, ainsaks osanikuks või aktsionäriks on vald või linn, otsustab selle asutamise, ühinemise, jagunemise, ümberkujundamise ja lõpetamise ning asutamise korral põhikirja kinnitamise volikogu. Sihtasutuse, osaühingu või aktsiaseltsi asutaja, osaniku või aktsionäri muid asutamisjärgseid õigusi teostab valitsus, kes nimetab ka nõukogu liikmed. Nõukogu puudumise korral nimetab juhatuse liikmed valitsus.
 
-(3¹) Sihtasutuse või mittetulundusühingu, mille asutajaks on vald või linn, osaühingu või aktsiaseltsi, mille osanikuks või aktsionäriks on vald või linn ning kohaliku omavalitsuse üksuse finantsjuhtimise seaduse § 2 punkti 9 tähenduses valla või linna valitseva mõju all oleva üksuse juhtorgani liikmeks ei või olla isik:
+(3¹) Sihtasutuse, tulundusühistu või mittetulundusühingu, mille asutajaks on vald või linn, osaühingu või aktsiaseltsi, mille osanikuks või aktsionäriks on vald või linn ning kohaliku omavalitsuse üksuse finantsjuhtimise seaduse § 2 punkti 9 tähenduses valla või linna valitseva mõju all oleva üksuse juhtorgani liikmeks ei või olla isik:
 
 - 1) kelle süüline tegevus või tegevusetus on kaasa toonud isiku pankroti;
 
@@ -20,10 +20,16 @@
 
 - 6) kellel on selle eraõigusliku juriidilise isikuga seotud olulised ärihuvid, mis väljenduvad muu hulgas olulise osaluse omamises selles juriidilises isikus väärtpaberituru seaduse § 9 tähenduses või kuulumises sellise äriühingu juhtorganisse, kes on selle eraõigusliku juriidilise isiku oluline kaupade müüja või ostja, teenuste osutaja või tellija.
 
-(4) Kui sihtasutusel on mitu asutajat või kui äriühingus osaleb lisaks linnale või vallale ka teisi osanikke või aktsionäre, samuti kui vald või linn osaleb liikmena mittetulundusühingus, otsustab osalemise ja selle lõpetamise valla- või linnavolikogu. Muus osas teostab osaniku-, aktsionäri-, asutaja- või liikmeõigusi valla- või linnavalitsuse poolt nimetatud isik.
+(3²) Käesoleva paragrahvi lõike 3¹ punktides 1–4 nimetatud piirangud kehtivad viis aastat pärast pankroti väljakuulutamist, tegevusloa kehtetuks tunnistamist, ärikeelu lõppemist või kahju hüvitamist. Käesoleva paragrahvi lõike 3¹ punktis 5 sätestatud keeld ei laiene isikutele, kelle karistusandmed on karistusregistrist kustutatud.
 
-(4¹) Kui sihtasutuse asutanud vald või linn ühineb ja kohaliku omavalitsuse üksuse õigusjärglus läheb üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksusele, ei kohaldata sihtasutuste seaduse § 5 lõikes 5 sätestatut ja sihtasutuse asutajaõigused lähevad üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksusele.
+(3³) Kui valla või linna sihtasutuse, osaühingu või aktsiaseltsi ainuasutajaks, ainsaks osanikuks või aktsionäriks on vald või linn, võib volikogu kehtestada määrusega juhtorgani liikme valimise, juhtorgani liikmeks olemise ja tasustamise lisatingimused ja -korra.
 
-(4²) Kui mittetulundusühingu liikmeks olev vald või linn ühineb ja kohaliku omavalitsuse üksuse õigusjärglus läheb üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksusele, ei kohaldata mittetulundusühingute seaduse § 14 lõikes 2 sätestatut ja ühinemise korral läheb liikmeõigus üle moodustunud kohaliku omavalitsuse üksusele.
+(3⁴) Volikogu võib volitada käesoleva paragrahvi lõikes 3³ sätestatud tingimusi ja korda kehtestama valitsuse.
 
-(5) Vallal või linnal on õigus oma ülesannete täitmiseks sõlmida lepinguid.
+(4) Kui sihtasutusel on mitu asutajat või kui äriühingus osaleb peale valla või linna ka teisi osanikke või aktsionäre, samuti kui vald või linn osaleb liikmena tulundusühistus või mittetulundusühingus, otsustab osalemise ja selle lõpetamise volikogu. Muus osas teostab osaniku-, aktsionäri-, asutaja- või liikmeõigusi valitsus või valitsuse nimetatud isik.
+
+(4¹) Kui sihtasutuse asutanud vald või linn ühineb ja omavalitsusüksuse õigusjärglus läheb üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud omavalitsusüksusele, ei kohaldata sihtasutuste seaduse § 5 lõikes 5 sätestatut ja sihtasutuse asutajaõigused lähevad üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud omavalitsusüksusele.
+
+(4²) Kui mittetulundusühingu liikmeks olev vald või linn ühineb ja omavalitsusüksuse õigusjärglus läheb üle haldusterritoriaalse korralduse muutmise tulemusena moodustunud omavalitsusüksusele, ei kohaldata mittetulundusühingute seaduse § 14 lõikes 2 sätestatut ja ühinemise korral läheb liikmeõigus üle moodustunud omavalitsusüksusele.
+
+(5) [Kehtetu]

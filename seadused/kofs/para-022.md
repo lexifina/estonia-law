@@ -18,7 +18,7 @@
 
 - 5) muu oluline informatsioon eelseisva eelarveaasta kohta.
 
-(2¹) Kui vallas või linnas on moodustatud osavald või linnaosa, esitatakse eelarve eelnõu koos seletuskirjaga arvamuse avaldamiseks osavalla- või linnaosakogule. Osavalla- või linnaosakogu arvamus lisatakse volikogule esitatavale eelarve eelnõu seletuskirjale.
+(2¹) Kui vallas või linnas on moodustatud osavald või linnaosa, esitatakse eelarve eelnõu koos seletuskirjaga arvamuse avaldamiseks osavalla- või linnaosakogule. Arvamuse küsimine ja läbivaatamine toimub käesoleva seaduse § 21 lõike 1 või 2 alusel sätestatud korras ja tähtaegadel.
 
 (3) Eelarve eelnõu ja seletuskirja esitab valla- või linnavalitsus volikogule hiljemalt üks kuu enne eelseisva eelarveaasta algust.
 

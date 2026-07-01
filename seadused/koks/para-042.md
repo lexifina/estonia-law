@@ -2,14 +2,14 @@
 
 (1) Volikogu esimees:
 
-- 1) korraldab volikogu tööd, kutsub kokku ja juhatab volikogu istungeid ning korraldab nende ettevalmistamist;
+- 1) korraldab volikogu tööd, kutsub kokku ja juhatab volikogu istungeid ning istungil arutusele tulevate küsimuste ettevalmistamist;
 
-- 2) esindab omavalitsusüksust ja selle volikogu vastavalt seadusega, valla või linna põhimäärusega ning volikogu poolt antud pädevusele;
+- 2) esindab omavalitsusüksust ja selle volikogu seaduse, valla või linna põhimääruse või muude õigusaktidega või volikogu antud pädevuse kohaselt;
 
-- 3) kirjutab alla volikogu poolt vastuvõetud määrustele ja teistele volikogu dokumentidele;
+- 3) kirjutab alla volikogu vastuvõetud õigusaktidele ja teistele volikogu dokumentidele;
 
 - 3¹) annab volikogu sisemise töö korraldamiseks käskkirju;
 
-- 4) täidab muid talle seaduse alusel ja valla või linna põhimäärusega pandud ülesandeid.
+- 4) täidab muid talle seaduse alusel ja volikogu õigusaktidega pandud ülesandeid.
 
-(2) Volikogu esimehe ja aseesimehe ning komisjoni esimehe ja aseesimehe volitused lõpevad samaaegselt tema volikogu liikme volituste peatumisega või ennetähtaegse lõppemisega.
+(2) Volikogu esimehe ja aseesimehe volitused lõpevad tema volikogu liikme volituste peatumise või ennetähtaegse lõppemisega samal ajal.

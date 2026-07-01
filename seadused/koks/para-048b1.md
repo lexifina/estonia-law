@@ -1,17 +1,27 @@
 # § 48¹. Sisekontrollisüsteem ja siseauditeerimine
 
-(1) Volikogu tagab sisekontrollisüsteemi rakendamise ja siseaudiitori kutsetegevuse korraldamise kohalikus omavalitsuses.
+(1) Volikogu tagab sisekontrollisüsteemi olemasolu omavalitsusüksuses.
 
-(2) Sisekontrollisüsteemi rakendab ja selle tulemuslikkuse eest vastutab valla- või linnavalitsus.
+(1¹) Sisekontrollisüsteem on valla või linna ametiasutuse ja hallatava asutuse juhtimisel rakendatav seaduslikkust ja otstarbekust käsitlev terviklik abinõude kompleks, mis võimaldab tagada:
 
-(3) Kui kohaliku omavalitsuse üksuses moodustatakse siseaudiitori kutsetegevuse alaste ülesannete täitmiseks vastav ametikoht või luuakse vastav struktuuriüksus, siis tehakse seda vastavalt käesoleva seaduse § 22 lõike 1 punktile 36.
+- 1) õigusaktidest kinnipidamise ja nende täitmise kontrolli;
 
-(4) Siseaudiitori kutsetegevuse alaste ülesannete täitmiseks nimetab vastava ametniku või struktuuriüksuse juhi ametisse ja vabastab ametist vallavanem või linnapea valla- või linnavolikogu nõusolekul. Vallavanem või linnapea esitab kandidaadi valla- või linnavalitsusele heakskiitmiseks. Valla- või linnavalitsus kiidab heaks kandidaadi ja esitab selle volikogule ametisse nimetamiseks nõusoleku saamiseks. Kui volikogu ei nõustu isiku ametisse nimetamisega, esitab valla- või linnavalitsus uue kandidaadi.
+- 2) vara kaitstuse raiskamisest, ebasihipärasest kasutamisest, ebakompetentsest juhtimisest ja muust sellisest tingitud kahju eest;
 
-(5) Siseaudiitori kutsetegevuse alaste ülesannete täitmiseks ametisse nimetatud ametnik või vastava struktuuriüksuse juht koostab eelarveaastaks siseaudiitori tegevusplaani. Valla- või linnavalitsus kiidab tegevusplaani heaks ja esitab selle volikogule kinnitamiseks. Volikogu kuulab ära revisjonikomisjoni seisukoha ja kinnitab siseaudiitori tegevusplaani valla- või linnaeelarve vastuvõtmise päevaks.
+- 3) asutuse tegevuse otstarbekuse oma ülesannete täitmisel;
 
-(6) Kui kohaliku omavalitsuse üksuses on moodustatud siseaudiitori kutsetegevuse alaste ülesannete täitmiseks vastav ametikoht või loodud vastav struktuuriüksus, esitab vastav ametnik või struktuuriüksuse juht siseaudiitori aruande enne majandusaasta aruande heakskiitmist valla- või linnavalitsusele. Valla- või linnavalitsus esitab siseaudiitori aruande koos majandusaasta aruandega volikogule.
+- 4) asutuse tegevusest tõese, õigeaegse ja usaldusväärse informatsiooni kogumise, säilitamise ja avaldamise.
 
-(7) Siseaudiitori aruanne avaldatakse kohaliku omavalitsuse üksuse veebilehel.
+(2) Sisekontrollisüsteemi toimimise eest omavalitsusüksuses vastutab valitsus. Sisekontrollisüsteemi rakendamise ja selle tulemuslikkuse eest vastutab asjaomase valla või linna ametiasutuse või selle hallatava asutuse juht.
 
-(8) Kohaliku omavalitsuse üksuses rakendatakse siseaudiitori kutsetegevuse korraldamisel ja tema kutsetegevuse alusena audiitortegevuse seaduses sätestatut.
+(3) Omavalitsusüksuses moodustatakse vajaduse korral siseaudiitori ametikoht, luuakse asjakohane struktuuriüksus, määratakse siseauditi eest vastutav isik või tellitakse siseaudiitori teenus väliselt teenusepakkujalt. Kui omavalitsusüksus moodustab siseaudiitori ametikoha või vastava struktuuriüksuse, siis võib volikogu vajaduse korral kehtestada määrusega siseauditeerimise üldise korra.
+
+(4) Siseaudit on valla või linna ametiasutuse ja hallatava asutuse sisene sõltumatu, objektiivne, kindlust ja nõu andev tegevus, mis lisab väärtust asutuse tegevusele ning aitab kaasa asutuse eesmärkide saavutamisele riskijuhtimis-, kontrolli- ja valitsemisprotsesside mõjususe süsteemse hindamise ja täiustamise kaudu.
+
+(5) [Kehtetu]
+
+(6) [Kehtetu]
+
+(7) [Kehtetu]
+
+(8) [Kehtetu]

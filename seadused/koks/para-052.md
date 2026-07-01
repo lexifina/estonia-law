@@ -4,11 +4,11 @@
 
 - 1) ei ole vastu võtnud valla või linna eelarvet kolme kuu jooksul eelarveaasta algusest arvates;
 
-- 1¹) pole kuue kuu jooksul haldusterritoriaalse korralduse muutmise tulemusena moodustunud kohaliku omavalitsuse üksuse volikogu valimiste tulemuste väljakuulutamise päevast arvates kehtestanud ühinemise tulemusena moodustunud valla või linna põhimäärust;
+- 1¹) pole kuue kuu jooksul haldusterritoriaalse korralduse muutmise tulemusena moodustunud omavalitsusüksuse volikogu valimiste tulemuste väljakuulutamise päevast arvates kehtestanud ühinemise tulemusena moodustunud valla või linna põhimäärust;
 
 - 2) pole kahe kuu jooksul uue koosseisu esimese istungi kokkutulemise päevast arvates valinud volikogu esimeest ja vallavanemat või linnapead või pole nelja kuu jooksul uue koosseisu esimese istungi kokkutulemise päevast arvates kinnitanud valitsuse liikmeid;
 
-- 3) pole kahe kuu jooksul volikogu esimehe, vallavanema või linnapea ametist vabastamisest arvates valinud uut volikogu esimeest, vallavanemat või linnapead või pole nelja kuu jooksul vallavanema või linnapea vabastamisest arvates kinnitanud valitsuse liikmeid;
+- 3) pole kahe kuu jooksul volikogu esimehe, vallavanema või linnapea ametist vabastamisest või tagasi astumisest arvates valinud uut volikogu esimeest, vallavanemat või linnapead või pole nelja kuu jooksul vallavanema või linnapea vabastamisest või tagasi astumisest arvates kinnitanud valitsuse liikmeid;
 
 - 4) pole kahe kuu jooksul vallavanemale, linnapeale või valitsusele umbusalduse avaldamise päevast arvates valinud uut vallavanemat või linnapead ja pole nelja kuu jooksul umbusalduse avaldamise päevast arvates kinnitanud valitsuse liikmeid;
 

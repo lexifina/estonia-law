@@ -4,13 +4,15 @@
 
 (1¹) Käesolevat paragrahvi ei kohaldata järgmiste halduslepingute suhtes:
 
-- 1) kohaliku omavalitsuse üksuste liidule riigi või kohaliku omavalitsuse haldusülesande täitmiseks volitamise haldusleping;
+- 1) kohaliku omavalitsuse üksusele, omavalitsusüksuste liidule või kohaliku omavalitsuse korralduse seaduse § 6¹ lõike 2 alusel moodustatud maakondlikule koostööorganile riigi või kohaliku omavalitsuse haldusülesande täitmiseks volitamise haldusleping;
 
 - 1¹) mittetulundusühingule, mille liikmeteks saavad vastavalt põhikirjale olla ainult kohaliku omavalitsuse üksused, riigi või kohaliku omavalitsuse haldusülesande täitmiseks volitamise haldusleping;
 
 - 1²) kohaliku omavalitsuse korralduse seaduse § 6¹ lõikes 3¹ nimetatud haldusleping;
 
 - 1³) alusharidusseaduse § 5 lõigetes 1 ja 5 nimetatud haldusleping;
+
+- 1⁴) kohaliku omavalitsuse korralduse seaduse § 65³ lõikes 1 nimetatud haldusleping, kui sõlmitava lepingu eeldatav maksumus jääb alla riigihanke rahvusvahelise piirmäära;
 
 - 2) [Kehtetu]
 

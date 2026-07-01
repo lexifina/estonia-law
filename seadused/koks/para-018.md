@@ -4,13 +4,13 @@
 
 - 1) volikogu tegutsemisvõimetuks osutumisega;
 
-- 1¹) korraliste valimiste vahelisel perioodil ühinemise teel moodustunud kohaliku omavalitsuse üksuse volikogu liikmete volituste algamisega;
+- 1¹) korraliste valimiste vahelisel perioodil ühinemise teel moodustunud omavalitsusüksuse volikogu liikmete volituste algamisega;
 
 - 2) tagasiastumisega;
 
-- 3) isiku püsiva elukoha muutusega, kui püsiv elukoht ei asu Eesti rahvastikuregistri andmetel selles vallas või linnas;
+- 3) isiku elukoha muutumisega, kui isiku õigusliku tähendusega elukoha aadress rahvastikuregistri seaduse § 65 lõike 1 või 2 tähenduses ei asu rahvastikuregistri andmetel selles vallas või linnas;
 
-- 4) Eesti kodakondsuse kaotamisega;
+- 4) Eesti või muu Euroopa Liidu liikmesriigi kodakondsuse kaotamisega;
 
 - 5) valimisega Vabariigi Presidendiks, nimetamisega riigisekretäriks, riigikontrolöriks, õiguskantsleriks, kohtunikuks või prokuröriks;
 
@@ -18,7 +18,7 @@
 
 - 7) [Kehtetu]
 
-- 8) tahtliku kuriteo eest süüdimõistva kohtuotsuse jõustumisega või seoses jõustunud kohtuotsusega, millega tühistati valla või linna valimiskomisjoni otsus tema registreerimise kohta volikogu liikmeks tema kohaliku omavalitsuse volikogu valimise seadusega sätestatud nõuetele mittevastamise tõttu, kui Riigikohtule esitatud kassatsioonkaebust ei võetud menetlusse või Riigikohus on kaebuse läbi vaadanud ja rahuldamata jätnud;
+- 8) tahtliku kuriteo eest süüdimõistva kohtuotsuse jõustumisega või seoses jõustunud kohtuotsusega, millega tühistati valla või linna valimiskomisjoni otsus tema registreerimise kohta volikogu liikmeks tema kohaliku omavalitsuse volikogu valimise seadusega sätestatud nõuetele mittevastamise tõttu;
 
 - 9) teovõimetuks tunnistamisega valimisõiguse osas;
 
@@ -26,12 +26,6 @@
 
 (1¹) [Kehtetu]
 
-(2) Käesoleva paragrahvi 1. lõike punktis 2 sätestatud juhul esitab volikogu liige avalduse ja käesoleva paragrahvi 1. lõike punktides 3–8 sätestatud juhul informatsiooni valla- või linnasekretärile.
+(2) Käesoleva paragrahvi lõike 1 punktis 2 sätestatud juhul esitab volikogu liige avalduse ja punktides 3–5, 8 ja 9 sätestatud juhul teeb viivitamata selle informatsiooni kirjalikult teatavaks valla- või linnasekretärile.
 
-(3) Valla- või linnasekretär saadab valla või linna valimiskomisjonile kolme tööpäeva jooksul:
-
-- 1) käesoleva paragrahvi 1. lõike punktides 1, 3, 4, 5, 6, 7 ja 10 sätestatud asjaolude teatavaks saamisest vastava teate;
-
-- 2) käesoleva paragrahvi 1. lõike punktides 8 ja 9 sätestatud juhtudel vastava kohtuotsuse pärast selle kättesaamist;
-
-- 3) käesoleva paragrahvi 2. lõikes sätestatud juhul vastava avalduse pärast selle kättesaamist.
+(3) Valla- või linnasekretär teavitab kolme tööpäeva jooksul käesoleva paragrahvi lõigetes 1 ja 2 nimetatud asjaoludest teadasaamisest arvates valla või linna valimiskomisjoni.

@@ -6,8 +6,22 @@
 
 (3) Volikogu ja valitsuse õigusaktid kehtivad antud omavalitsusüksuse haldusterritooriumil.
 
-(3¹) Kui kohaliku omavalitsuse üksused on moodustanud ülesannete täitmiseks ühisameti, käsitatakse ühisameti haldusakti selle kohaliku omavalitsuse üksuse haldusaktina, kelle nimel ühisamet akti andis. Ühisameti ülesannete täitmisel ja haldusaktide andmisel kohaldatakse selle kohaliku omavalitsuse üksuse õigusakte, kes on halduslepinguga volitanud ühisameti ülesannet täitma.
+(3¹) [Kehtetu]
 
-(4) Volikogu ja valitsuse määruse eelnõule kohaldatakse Vabariigi Valitsuse poolt Vabariigi Valitsuse ja ministri määruse eelnõu kohta kehtestatud normitehnilisi nõudeid erisustega, mis tulenevad kohaliku omavalitsusüksuse õiguslikust seisundist. Volikogu võib kehtestada täpsema korra normitehniliste nõuete rakendamiseks.
+(3²) Volikogu ja valitsuse määruse eelnõule ja seletuskirjale kohaldatakse neid normitehnilisi nõudeid, mis Vabariigi Valitsus on kehtestanud Vabariigi Valitsuse ja ministri määruse eelnõu kohta.
 
-(5) Volikogu ja valitsuse määrused avaldatakse Riigi Teatajas vastuvõetud algtekstidena ning nende alusel kõiki muudatusi sisaldavate terviktekstidena.
+(4) Volikogu võib kehtestada määrusega täpsema korra volikogu ja valitsuse õigusaktide ning eelnõude seletuskirjade normitehniliste nõuete rakendamiseks.
+
+(4¹) Volikogu võib volitada valitsust kehtestama valitsuse õigusaktidele ning eelnõude seletuskirjadele esitatavate normitehniliste nõuete kohaldamise ja eelnõude menetlemise täpsema korra.
+
+(5) Volikogu ja valitsuse määrused avaldatakse Riigi Teatajas Riigi Teataja seaduses sätestatud korras.
+
+(6) Volikogu ja valitsuse määrus jõustub üldises korras kolmandal päeval pärast Riigi Teatajas avaldamist, kui määruses ei ole sätestatud hilisemat jõustumise tähtpäeva või kui ei kohaldu haldusmenetluse seaduse §-s 93 sätestatud muud erandid.
+
+(7) Volikogu otsus ja valitsuse korraldus jõustuvad nende teatavakstegemisest, kui otsuses või korralduses ei ole sätestatud hilisemat jõustumise tähtpäeva.
+
+(8) Volikogu määrustele ja otsustele kirjutab alla volikogu esimees. Valitsuse määrustele ja korraldustele kirjutavad alla vallavanem või linnapea ja valla- või linnasekretär.
+
+(9) Volikogu otsused, valitsuse korraldused ja istungite protokollid peavad olema kõigile isikutele kättesaadavad. Andmeid, mille väljastamine on seadusega keelatud või mis on mõeldud üksnes valla või linna ametiasutuse, ühisameti või -asutuse või hallatava asutuse siseseks kasutamiseks, ei avalikustata.
+
+(10) Volikogu ja valitsuse õigusaktid ning istungite protokollid vormistatakse eesti keeles. Omavalitsusüksustes, mille püsielanike enamiku keel ei ole eesti keel, võib volikogu istungite protokollid tõlkida ka selle omavalitsusüksuse püsielanike enamiku moodustava vähemusrahvuse keelde.
