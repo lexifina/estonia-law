@@ -1,0 +1,22 @@
+{
+  "record_type": "national implementing measure (EU directive transposition), as notified",
+  "jurisdiction": "EE",
+  "title": "Töölepingu seadus",
+  "type_of_act": "Seadus",
+  "official_journal": "Elektrooniline Riigi Teataja",
+  "official_journal_reference": "RT I, 03.07.2026, 36",
+  "official_journal_page": null,
+  "official_journal_date": "2026-07-03",
+  "entry_into_force": "2027-01-01",
+  "notification_date": "2026-12-10",
+  "commission_reference": "MNE(2026)09584",
+  "nim_celex": "72025L0001EST_202609584",
+  "nim_id": "202609584",
+  "transposes_celex": [
+    "32025L0001"
+  ],
+  "cellar": "http://publications.europa.eu/resource/cellar/d20e524e-ecea-4bbf-ba03-e81b5380906c",
+  "source": "https://publications.europa.eu/webapi/rdf/sparql",
+  "retrieved": "2026-12-12",
+  "text_status": "metadata only (the EU record of the measure); the official text is in Riigi Teataja"
+}
