@@ -7,3 +7,5 @@
 (2) Tervishoiutöötaja ettekirjutusel võidakse kinnipeetavale keelata teatud toiduainete ostmine täielikult või osaliselt, kui need võivad kahjustada kinnipeetava tervist.
 
 (3) Turvalise tehnilise võimekuse olemasolul võib tagada sisseostude tegemise võimaluse veebilahenduse kaudu. Veebilahenduse kaudu sisseostude tegemise võimaldamiseks on vanglateenistusel õigus töödelda kinnipeetava nõusolekul tema näokujutise või sõrmejälje andmeid. Kui kinnipeetav ei ole näokujutise või sõrmejälje andmete töötlemisega nõus, autendib kinnipeetava vanglateenistuse ametnik.
+
+(4) Vangla territooriumil ei kohaldata tubakaseaduse § 22 lõike 2 punktis 7 sätestatut tubakavabale huuletubakale.
