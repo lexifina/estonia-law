@@ -8,6 +8,10 @@
 
 (4) Alkohoolset jooki ei tohi teadvalt võõrandada või üle anda isikule, kes võtab alkohoolse joogi vastu selle alaealisele pakkumise või üleandmise eesmärgil.
 
-(5) Alaealist ei tohi rakendada töödel, mis on seotud alkoholi käitlemisega, välja arvatud ladustamisel või edasitoimetamisel kaubanduslikul eesmärgil, kui on tagatud, et alaealine puutub selle käigus kokku üksnes avamata pakendis alkoholiga.
+(5) Alaealist ei tohi rakendada töödel, mis on seotud alkoholi käitlemisega, välja arvatud juhul, kui töö toimub täisealise töötaja järelevalve all ning:
+
+- 1) tegemist on alkoholi ladustamise või edasitoimetamisega kaubanduslikul eesmärgil ja on tagatud, et alaealine puutub selle käigus kokku üksnes avamata pakendis alkoholiga;
+
+- 2) töö on seotud alkohoolse joogi valmistamise, müügiks pakkumise või müügiga käesoleva seaduse § 3 lõike 1 punktide 1 ja 5 tähenduses ning alaealine on vähemalt 16-aastane.
 
 (6) Kui alkohoolne jook on alaealise omandisse üle läinud pärandvara koosseisus, tagab tema seaduslik esindaja, et alkohoolne jook ei satuks alaealise otsesesse valdusesse.

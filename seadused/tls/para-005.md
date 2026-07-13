@@ -32,7 +32,7 @@
 
 (2) Tööandja teavitab töötajat andmetest heauskselt, selgelt ja arusaadavalt. Töötajal on igal ajal õigus andmetega tutvuda. Tööandja võib nõuda töötajalt kinnitust käesolevas paragrahvis nimetatud andmete esitamise kohta.
 
-(3) Kui töötajale ei ole andmeid enne tööle asumist esitatud, võib ta neid igal ajal nõuda. Tööandjal on kohustus esitada andmed kahe nädala jooksul nõude saamisest arvates.
+(3) Kui töötajale ei ole andmeid enne tööle asumist esitatud, on tööandjal kohustus esitada andmed seitsme kalendripäeva jooksul pärast tööle asumist.
 
 (4) Andmete muudatused esitatakse töötajale kirjalikult hiljemalt muudatuste jõustumise päeval, arvestades käesoleva paragrahvi lõigetes 2 ja 3 sätestatut.
 

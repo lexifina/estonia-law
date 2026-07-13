@@ -22,19 +22,9 @@
 
 (1³) Veose saatja, ekspedeerija ning veoseveo tellimisel osalev pea- ja alltöövõtja tagavad, et tellitud veoteenuse teostamisel järgitakse käesoleva seaduse §-des 2¹ ja 5¹ sätestatud nõudeid, mis käsitlevad § 2 lõike 1 punktis 1 sätestatud tingimustele vastavat Eestisse lähetatud sõidukijuhti.
 
-(1⁴) Kui töötaja lähetus kestab kauem kui üks kuu, peab tööandja esitama töötajale kirjalikult järgmised andmed:
+(1⁴) [Kehtetu]
 
-- 1) lähetusperioodi kestus Eestis;
-
-- 2) töötasu ja selle maksmise vääring;
-
-- 3) lähetusega seotud hüved ning reisi-, söögi- ja majutuskulude hüvitamise kord;
-
-- 4) riigist tagasipöördumise tingimused;
-
-- 5) link Tööinspektsiooni ametlikule veebileheküljele, kus on teave Eestisse lähetatud töötaja töötingimuste, kohaldatava õiguse, kohaldatavate kollektiivlepingute ja muu olulise kohta.
-
-(1⁵) Käesoleva paragrahvi lõikes 1⁴ nimetatud andmete muudatusest teatatakse lähetatud töötajale kirjalikult hiljemalt muudatuse jõustumise päeval.
+(1⁵) [Kehtetu]
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud töötingimustele kohaldatakse lähetatud töötajale töötervishoiu ja tööohutuse seadust. Lähetatud töötajale kohaldatakse töötervishoiu ja tööohutuse seadust ka siis, kui see on talle vähem soodne kui välisriigi seaduse sätted.
 

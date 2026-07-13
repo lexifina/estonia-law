@@ -2,9 +2,15 @@
 
 (1) Töölepingu sõlmimiseks vajalik alaealise tahteavaldus, mis on tehtud seadusliku esindaja eelneva nõusolekuta, on tühine, välja arvatud, kui seaduslik esindaja tahteavalduse hiljem heaks kiidab.
 
-(2) Alaealise seaduslik esindaja ei tohi anda nõusolekut õppimiskohustusliku alaealise töötamiseks koolivaheajal rohkem kui pooleks iga koolivaheaja kestusest.
+(2) Alaealise seaduslik esindaja ei tohi anda nõusolekut õppimiskohustusliku alaealise töötamiseks kauem kui:
 
-(3) Tööandja ei tohi lubada tööle 7–12-aastast alaealist enne kümne tööpäeva möödumist alaealise registreerimisest maksukorralduse seaduse §-s 25¹ sätestatud töötamise registris.
+- 1) kaks kuud suvevaheajal, tingimusel et alaealisele jääb vähemalt neljanädalane järjestikune puhkeaeg;
+
+- 2) viis kalendripäeva ühe nädala pikkusel koolivaheajal;
+
+- 3) kümme kalendripäeva kahe nädala pikkusel koolivaheajal.
+
+(3) Tööandja ei tohi lubada tööle 7–12-aastast alaealist enne viie tööpäeva möödumist alaealise registreerimisest maksukorralduse seaduse §-s 25¹ sätestatud töötamise registris, välja arvatud juhul, kui tööinspektor on saanud tööandjalt käesoleva paragrahvi lõikes 4 nimetatud andmed varem ja andnud alaealise töötamiseks nõusoleku enne alaealise registreerimist töötamise registris.
 
 (4) 7–12-aastase töötaja registreerimisel töötamise registris esitab tööandja täiendavalt Tööinspektsioonile töökeskkonna andmekogu kaudu või kirjalikku taasesitamist võimaldavas vormis andmed alaealise seadusliku esindaja nõusoleku, alaealise töötingimuste ja töökohustuste ning õppimiskohustuslikkuse kohta.
 

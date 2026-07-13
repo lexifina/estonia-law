@@ -30,4 +30,6 @@
 
 - 12) andma töötaja nõudmisel andmeid temale arvutatud ja makstud või maksmisele kuuluva töötasu kohta ning muid töötajat või töösuhet iseloomustavaid teatisi;
 
-- 13) mitte avaldama töötaja nõusolekuta või seadusest tuleneva aluseta andmeid töötajale arvutatud, makstud või maksmisele kuuluva töötasu kohta.
+- 13) mitte avaldama töötaja nõusolekuta või seadusest tuleneva aluseta andmeid töötajale arvutatud, makstud või maksmisele kuuluva töötasu kohta;
+
+- 14) mitte takistama töötajal avalikustada oma töötasu suurust.

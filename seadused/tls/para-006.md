@@ -26,4 +26,12 @@
 
 - 5) riigist tagasipöördumise tingimused.
 
+(8¹) Kui töötaja on lähetatud töötaja, kellele kohaldatakse Euroopa Parlamendi ja nõukogu direktiivi 96/71/EÜ töötajate lähetamise kohta seoses teenuste osutamisega (EÜT L 18, 21.01.1997, lk 1–6) ning tema lähetus kestab kauem kui ühe kuu, peab tööandja lisaks käesoleva seaduse §-s 5 ja käesoleva paragrahvi lõikes 8 nimetatud andmetele teatama töötajale enne tema ärasõitu järgmised andmed:
+
+- 1) tasu, millele töötajal on õigus vastavalt vastuvõtvas riigis kohaldatavale õigusele;
+
+- 2) reisi-, söögi- ja majutuskulude hüvitamise kord;
+
+- 3) link vastuvõtva riigi ametlikule veebileheküljele, kus on teave vastuvõtvas riigis lähetatud töötaja töötingimuste, kohaldatava õiguse, kohaldatavate kollektiivlepingute ja muu olulise kohta.
+
 (9) Kui tööandja ei ole käesoleva paragrahvi lõigetes 2–5 nimetatud andmeid töötajale kirjalikult teatanud, eeldatakse, et kokkuleppeid ei ole sõlmitud või kohustust ei ole määratud.

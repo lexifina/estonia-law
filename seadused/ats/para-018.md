@@ -2,6 +2,8 @@
 
 (1) Värbamine ja valik peavad põhinema eelnevalt avalikustatud tingimustel ning kandidaatide võrdsel kohtlemisel.
 
+(1¹) Ametiasutus esitab kandidaadile teabe pakutava ametikoha põhipalga või selle vahemiku kohta kirjalikku taasesitamist võimaldavas vormis, eelkõige konkursikuulutuses või muul viisil, enne värbamisvestlust.
+
 (2) Väljakuulutatud konkursist võib loobuda või konkursi avalikustatud tingimusi muuta ainult põhjendatud juhul, teatades sellest kandidaatidele esimesel võimalusel kirjalikku taasesitamist võimaldavas vormis ning avaliku konkursi korral ametiasutuse ja avaliku teenistuse kesksel veebilehel ning sisekonkursi korral ametiasutusesisese infovahetuskanali kaudu.
 
 (3) Ametikohale asumise ettepanek tehakse kandidaadile, kelle haridus, töökogemus, teadmised ja oskused vastavad enim teenistusülesannete täitmiseks kehtestatud nõuetele.
