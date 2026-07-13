@@ -14,7 +14,7 @@
 
 - 5) oma tarbeks soetatud pürotehnilise toote hoidmisel koguses, mis ei ületa 20 kilogrammi;
 
-- 6) käitlemiskohal, millel on relvaseaduse kohane luba ja kus käideldakse ohtlike veoste rahvusvahelise autoveo Euroopa kokkuleppe kohasesse ohuklassi 1.3C või ohuklassi 1.4S kuuluvaid tooteid koguses, mis ei ületa 50 kilogrammi;
+- 6) käitlemiskohal, millel on relvaseadusekohane luba ja kus käideldakse ohtlike veoste rahvusvahelise autoveo Euroopa kokkuleppe kohasesse ohuklassi 1.3C kuuluvat püssirohtu koguses, mis on väiksem kui 50 kilogrammi, või ohuklassi 1.4S kuuluvaid tooteid koguses, mis on väiksem kui 900 kilogrammi;
 
 - 7) käitlemiskohal, millel on kemikaaliseaduse kohane ohtliku ettevõtte või suurõnnetuse ohuga ettevõtte käitamisluba, mis hõlmab lõhkematerjali või pürotehnilise toote käitlemist;
 

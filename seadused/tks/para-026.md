@@ -8,6 +8,6 @@
 
 (4) Kui kaupleja keeldub tarbijalt saadud kaebuses sisalduva nõude rahuldamisest või leiab, et tarbija nõude rahuldamine ei ole võimalik, esitab kaupleja tarbijale paberil või muul püsival andmekandjal teabe tunnustatud vaidluste kohtuvälise lahendamise üksuse kohta, kuhu tarbija saab pöörduda kauplejaga tekkinud vaidluse lahendamiseks.
 
-(5) Kauplejad, kes sõlmivad tarbijatega lepinguid elektrooniliste vahendite abil, ja infoühiskonna teenuse osutajad, kes võimaldavad tarbija ja kaupleja vahelisi lepinguid sõlmida arvutivõrgu abil, teavitavad tarbijaid internetipõhisest vaidluste lahendamise platvormist vastavalt Euroopa Parlamendi ja nõukogu määrusele (EL) nr 524/2013 tarbijavaidluste internetipõhise lahendamise kohta, millega muudetakse määrust (EÜ) nr 2006/2004 ja direktiivi 2009/22/EÜ (tarbijavaidluste internetipõhise lahendamise määrus) (ELT L 165, 18.06.2013, lk 1−11).
+(5) [Kehtetu]
 
 (6) Kui kaupleja kohustus teavitada tarbijat vaidluse kohtuväliseks lahendamiseks menetluse algatamise võimalusest on sätestatud ka muus õigusaktis, kohaldatakse neid sätteid lisaks käesolevas paragrahvis sätestatule.

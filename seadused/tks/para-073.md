@@ -1,6 +1,6 @@
-# § 73. Vaidluste kohtuvälise lahendamise üksuse ja internetipõhise vaidluste kohtuvälise lahendamise platvormi kohta teabe esitamata jätmine
+# § 73. Vaidluste kohtuvälise lahendamise üksuse kohta teabe esitamata jätmine
 
-(1) Vaidluste kohtuvälise lahendamise üksuse või internetipõhise vaidluste kohtuvälise lahendamise platvormi kohta teabe esitamata jätmise eest –
+(1) Vaidluste kohtuvälise lahendamise üksuse kohta teabe esitamata jätmise eest –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 
