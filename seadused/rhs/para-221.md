@@ -1,4 +1,4 @@
-# § 221. Alltöövõtjate kontollimine kuni 2018. aasta 31. detsembrini
+# § 221. Alltöövõtjate kontrollimine kuni 2018. aasta 31. detsembrini
 
 (1) Kuni 2018. aasta 31. detsembrini lähtub hankija alltöövõtjate kontrollimisel lisaks käesoleva seaduse § 122 lõigetele 1, 4, 7 ja 11 ka käesolevas paragrahvis sätestatust.
 
