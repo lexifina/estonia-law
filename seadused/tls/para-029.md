@@ -14,6 +14,8 @@
 
 (6) Vabariigi Valitsuse kehtestatud alammäärast madalamat töötasu ei või töötajale maksta.
 
+(6¹) Tööandja peab tagama naiste ja meeste sama või võrdväärse töö eest võrdse tasustamise.
+
 (7) [Kehtetu]
 
 (8) Vabariigi Valitsus kehtestab määrusega keskmise töötasu maksmise tingimused ja korra.

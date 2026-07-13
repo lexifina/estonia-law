@@ -1,6 +1,6 @@
 # § 7. Töölepingu sõlmimine alaealisega
 
-(1) Tööandja ei tohi töölepingut sõlmida alla 15-aastase või õppimiskohustusliku alaealisega ega teda tööle lubada, välja arvatud käesoleva paragrahvi lõikes 4 sätestatud juhtudel.
+(1) Tööandja ei tohi töölepingut sõlmida alla 15-aastase või õppimiskohustusliku alaealisega ega teda tööle lubada, välja arvatud käesoleva paragrahvi lõigetes 4–4² sätestatud juhtudel.
 
 (1¹) Õppimiskohustus käesoleva seaduse tähenduses on alaealisel kuni põhihariduse omandamiseni või 17-aastaseks saamiseni.
 
@@ -29,6 +29,8 @@
 - 3) toitlustus- või majutusettevõttes tehtavad abitööd;
 
 - 4) muud tööd, mis vastavad käesoleva paragrahvi lõigetes 2 ja 4 sätestatud nõuetele.
+
+(4²) Pereettevõttes võib 7–17-aastase alaealisega sõlmida tähtajalise töölepingu kerge töö tegemiseks käesoleva paragrahvi lõike 4 teises lauses ja lõikes 4¹ sätestatud tegevusvaldkonna piiranguid kohaldamata.
 
 (5) [Kehtetu]
 
