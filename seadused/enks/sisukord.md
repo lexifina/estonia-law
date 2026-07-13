@@ -36,6 +36,8 @@
 
 8⁴. peatükk Biokütuse, vedela biokütuse ja biomasskütuse toetuskava kavandamine
 
+8⁵. peatükk Alternatiivkütuste laadimis- ja tankimispunktide andmed ja tunnuskoodid
+
 9. peatükk Riiklik järelevalve
 
 10. peatükk Rakendussätted
