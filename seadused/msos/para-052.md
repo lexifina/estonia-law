@@ -12,4 +12,4 @@
 
 (3) Laevaliiklusteeninduse piirkonnas osutab laevaliiklusjuht laevadele laevaliiklusteenuseid. Laevaliiklusjuhi osutatud laevaliiklusteenuse kasutamine ei vabasta kaptenit vastutusest.
 
-(4) Laeva, mille kapten laeva sisenemisel laevaliikluse korraldamise süsteemi tööpiirkonda ei teata laevaliiklusjuhile sisenemisest, ei täida liiklemise korda või ei pööra tähelepanu laevaliiklusjuhi väljakutsetele, võib Kaitsevägi või Politsei- ja Piirivalveamet rikkumise põhjuste väljaselgitamiseks kinni pidada.
+(4) Laeva, mille kapten laeva sisenemisel laevaliikluse korraldamise süsteemi tööpiirkonda ei teata laevaliiklusjuhile sisenemisest, ei täida liiklemise korda või ei pööra tähelepanu laevaliiklusjuhi väljakutsetele, võib Kaitsevägi või Politsei- ja Piirivalveamet rikkumise põhjuste väljaselgitamiseks sundpeatada riigipiiri seaduse §-s 11⁴ sätestatud alusel ja korras. Laeva peatamisel lähtutakse põhimõttest, et laeva peatab lähim vastavat varustust ja väljaõpet omav üksus.

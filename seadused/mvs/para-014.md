@@ -1,6 +1,6 @@
 # § 14. Ujuvvahendite kinnipidamine ja arestimine
 
-(1) Pädevatel riigiasutustel on majandusvööndis kooskõlas rahvusvahelise mereõiguse normidega õigus kontrollimise eesmärgil saada ujuvvahenditelt teavet ja vajaduse korral neid kinni pidada.
+(1) Pädevatel riigiasutustel on majandusvööndis kooskõlas rahvusvahelise mereõiguse normidega õigus kontrollimise eesmärgil saada ujuvvahenditelt teavet ja vajaduse korral neid peatada või neid või nende meeskonnaliikmeid kinni pidada kuni rikkumise asjaolude väljaselgitamiseni.
 
 (2) Ujuvvahendi mitteallumisel Eesti ametliku esindaja seaduslikule nõudmisele on viimasel õigus ujuvvahendit jälitada, peatada ja arestida, kui on küllaldaselt tõendeid, et:
 

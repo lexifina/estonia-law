@@ -11,3 +11,9 @@
 - 1) kohalikku rannasõitu tegevalt alla 300-se kogumahutavusega reisilaevalt;
 
 - 2) 300-se ja suurema, kuid alla 500-se kogumahutavusega laevalt, mis ei ole reisilaev ja mis teeb ainult kohalikku rannasõitu väljaspool laevateid, mida tavaliselt kasutavad AIS-seadmega laevad.
+
+(4) Ankrualal või sadama reidil olevale laevale teenust osutav laev või väikelaev (edaspidi reiditeenust osutav laev) peab olema varustatud käesoleva seadusega kehtestatud nõuetele vastava sisselülitatud:
+
+- 1) A-klassi AIS-seadmega, kui ankruala või sadama reid asub kaugemal kui üheksa meremiili rannajoonest;
+
+- 2) vähemalt B-klassi AIS-seadmega, kui ankruala või sadama reid asub kuni üheksa meremiili kaugusel rannajoonest.

@@ -12,4 +12,6 @@
 
 (6) Kõik juriidilised ja füüsilised isikud on kohustatud hoidma nende omanduses, valduses või kasutuses olevate tehissaarte, rajatiste ja seadmestiku ohutust tagavad seadmed ja signalisatsiooni töökorras.
 
+(6¹) Isik, kelle omanduses, valduses või kasutuses on tehissaared, rajatised ja seadmestikud, peab teavitama Kaitseväge kõikidest kavandatavatest veealustest vaatlustegevustest ja hooldustöödest. Esitatav teave peab sisaldama riigipiiri seaduse § 14² lõike 3 alusel kehtestatud määruses sätestatud andmeid.
+
 (7) Merekeskkonna reostamine üle lubatud määra tehissaartelt, rajatistelt ja seadmestikult on keelatud. Tehissaared, rajatised ja seadmestik tuleb pärast kasutamise lõpetamist merest eemaldada.

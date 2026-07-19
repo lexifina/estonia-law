@@ -38,6 +38,8 @@
 
 (6) Navigatsioonimärgistuse rajamise, muutmise ja tühistamise ning märgistusest teavitamise nõuded ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
+(6¹) Kaitsevägi võib põhiseaduslikku korda, riigi julgeolekut või inimeste elu ja tervist ähvardava suurenenud ohu ajal riigi sõjalise kaitsmise või selleks vahetult valmistumise korral anda veeteel liiklemise piiramiseks Transpordiametile või Riigilaevastikule korraldusi navigatsioonimärgistuse muutmiseks. Navigatsioonimärgistust muudetakse ja sellest teavitatakse veeliiklejaid ulatuses, et tagada veeliikluse ohutus ning Eesti merepiiri valvamine ja kaitse.
+
 (7) Hüdrograafia infosüsteemi põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (7¹) Hüdrograafia infosüsteemi vastutav töötleja keeldub infosüsteemist andmete väljastamisest, kui see võib ohustada riigi julgeolekut. Infosüsteemi vastutav töötleja kooskõlastab taotletavate andmete väljastamise Kaitseväe ja Kaitsepolitseiametiga enne andmete väljastamist.

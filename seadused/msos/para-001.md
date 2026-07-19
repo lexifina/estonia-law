@@ -6,11 +6,13 @@
 
 (2) Välisriigi lippu kandvatele laevadele, väikelaevadele ja muudele veesõidukitele kohaldatakse käesolevat seadust juhul, kui see on käesolevas seaduses sätestatud.
 
+(2¹) Riigi sõjalise kaitse ja selleks valmistumisega seotud tegevustele merel kohaldatakse käesolevat seadust üksnes juhul, kui see on käesolevas seaduses sätestatud.
+
 (3) [Kehtetu]
 
-(4) Sõjalaevale laieneb üksnes käesoleva seaduse § 19 lõige 7 ja 11. peatükk, kui seadusega ei sätestata teisiti.
+(4) Sõjalaevale kohaldatakse käesoleva seaduse § 45 ja § 49 lõiget 1, kui seaduses või välislepingus ei ole sätestatud teisiti. Kaitseväe ja Kaitseliidu veesõidukite registris olevale veesõidukile kohaldatakse käesoleva seaduse § 12 lõiget 7, § 13 lõiget 10, § 17 lõiget 10, § 45 ja § 49 lõiget 1, kui seaduses ei ole sätestatud teisiti.
 
-(4¹) Päästetööde paatidele laienevad üksnes käesoleva seaduse § 19 lõige 7 ja § 20 lõige 5⁵ ning 11. peatükk.
+(4¹) Päästetööde paatidele laienevad üksnes käesoleva seaduse § 20 lõige 5⁵ ning 11. peatükk.
 
 (4²) [Kehtetu]
 

@@ -12,6 +12,6 @@
 
 - 4) muu majandustegevus.
 
-(3) Merepõhja ja selle all oleva maapõue loodusvarade kasutamist ja kaitset reguleerib mandrilava seadus.
+(3) [Kehtetu]
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.

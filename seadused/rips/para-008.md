@@ -8,7 +8,7 @@
 
 - 3) ujuvvahendite (edaspidi laevad) territoriaal- ja sisemerre, samuti piiriveekogude Eestile kuuluvatesse vetesse sisenemise, nendes liikumise ja viibimise ning nendest väljumise kord;
 
-- 4) õhusõidukite Eesti õhuruumi sisenemise, õhuruumis liikumise ning õhuruumist väljumise kord;
+- 4) õhusõidukiga õhupiiri ületamise kord;
 
 - 5) isikute ja transpordivahendite piiripunkti sisenemise, selles paiknemise ja sellest väljumise ning kaupade piiripunkti sisseveo, selles paiknemise ja sellest väljaveo kord.
 

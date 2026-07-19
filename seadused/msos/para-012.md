@@ -13,3 +13,5 @@
 (5) Alla 12-meetrise kogupikkusega laevale, välja arvatud reisilaevale, lootsilaevale ja sadamateenuseid osutavale laevale, kohaldatakse väikelaevale kehtestatud tehnilisi nõudeid.
 
 (6) Alla 7-meetrise kogupikkusega laevale, välja arvatud reisilaevale, ei kohaldata käesoleva seaduse § 13 lõike 4 punktides 2–5 sätestatud tehnilise ülevaatuse nõudeid.
+
+(7) Kaitseväe ja Kaitseliidu veesõidukite registris oleva laeva ja väikelaeva üle teostab tehnilist järelevalvet Kaitsevägi.

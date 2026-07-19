@@ -1,8 +1,8 @@
 # § 11⁴. Riikliku järelevalve meetmed
 
-(1) Piirirežiimi tagamisega, sealhulgas riigipiiri valvamisega, ja piirikontrolliga seotud riikliku järelevalve teostamisel võib politsei ja piirikontrolliga seotud riikliku järelevalve teostamisel toll kohaldada korrakaitseseaduse §-des 30, 31, 32, 33, 45, 46, 47, 48, 49, 50, 51, 52 ja 53 nimetatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
+(1) Piirirežiimi tagamisega, sealhulgas riigipiiri valvamisega, ja piirikontrolliga seotud riikliku järelevalve teostamisel võib politsei ja piirikontrolliga seotud riikliku järelevalve teostamisel toll kohaldada korrakaitseseaduse §-des 30, 31, 32, 33, 44, 45, 45¹, 46, 47, 48, 49, 50, 51, 52 ja 53 nimetatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
-(1¹) Merepiiri valvamise ning sise- ja territoriaalmerel piirirežiimi tagamisega seotud riikliku järelevalve teostamisel võib Kaitsevägi kohaldada korrakaitseseaduse §-des 30–33 ja 45–53 nimetatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
+(1¹) Merepiiri valvamise ning sise- ja territoriaalmerel piirirežiimi tagamisega seotud riikliku järelevalve teostamisel võib Kaitsevägi kohaldada korrakaitseseaduse §-des 30, 31, 32, 33, 44, 45, 45¹, 46, 47, 48, 49, 50, 51, 52 ja 53 nimetatud riikliku järelevalve erimeetmeid korrakaitseseaduses sätestatud alusel ja korras.
 
 (1²) Kaitseväe järelevalve pädevusega ametnik võib merepiiri valvamise ning sise- ja territoriaalmerel piirirežiimi tagamisega seotud riikliku järelevalve teostamisel kohaldada vahetut sundi ja kasutada erivahendit või relva korrakaitseseaduses sätestatud alusel ja korras.
 

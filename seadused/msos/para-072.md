@@ -1,6 +1,6 @@
 # § 72. Laevaõnnetusest ja ohtlikust juhtumist teatamine
 
-(1) Laevaõnnetuse korral on Eesti riigilippu kandva laeva kapten või reeder kohustatud õnnetuse asjaoludest teatama viivitamata Transpordiametile ja Ohutusjuurdluse Keskusele. Eesti merealadel ja sisevetel toimunud laevaõnnetusest on kapten, reeder või laevaagent kohustatud teatama viivitamata politseiasutusele ja kui õnnetusega kaasneb reostus või selle oht, ka Keskkonnaametile. Politseiasutus teatab laevaõnnetusest viivitamata Kaitseväele, Transpordiametile ja Ohutusjuurdluse Keskusele.
+(1) Eesti päästepiirkonnas toimunud laevaõnnetusest on laeva kapten, reeder või laevaagent kohustatud viivitamata teatama Politsei- ja Piirivalveametile. Laevaõnnetuse korral on Eesti riigilippu kandva laeva kapten või reeder kohustatud õnnetuse asjaoludest viivitamata teatama Transpordiametile ja Ohutusjuurdluse Keskusele.
 
 (1¹) Kui laevaõnnetus toimus Eesti sadamas või sadama sissesõiduteel, on sadamakapten kohustatud sellest viivitamata teatama Transpordiametile ja Ohutusjuurdluse Keskusele.
 
