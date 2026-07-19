@@ -22,6 +22,8 @@
 
 - 1) korruptsiooni ennetamise alase teadlikkuse;
 
+- 1¹) teadlikkuse ametiseisundi olemasolust;
+
 - 2) kohustustest kinnipidamise kontrolli.
 
 (4) Riigi- või kohaliku omavalitsuse üksuse asutus peab tagama, et tema nimel, ülesandel või järelevalve all ei täida teenistuses olles või lepingu alusel avalikku ülesannet ametiisik, kellel on karistatus tahtlikult toimepandud kutse- või ametiõiguste kuritarvitamise või ametikohustuste rikkumisega seotud kuriteo, samuti kelmuse, usalduse kuritarvitamise, altkäemaksu andmise või vahendamise, mõjuvõimuga kauplemise, avaliku usalduse vastase kuriteo või majandusalase kuriteo eest.
