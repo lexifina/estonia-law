@@ -44,7 +44,7 @@
 
 - 2) hädaolukorra lahendamise üle terrorikuriteo korral;
 
-- 3) käesoleva seaduse § 4¹ lõikes 4 sätestatud loa nõude täitmise üle geograafilises alas või ajutises geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
+- 3) käesoleva seaduse § 4¹ lõikes 4 ja lõike 1¹ punktis 2 sätestatud loa nõude täitmise üle geograafilises alas või ajutises geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
 
 (4) [Kehtetu]
 
@@ -58,22 +58,26 @@
 
 - 3) Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1008/2008 kehtestatud lennuteenuse hinnakujunduse läbipaistvuse nõuete täitmise üle.
 
-(7) Kaitseväe pädevuses on haldusjärelevalve kaitselennunduse nõuete täitmise üle, välja arvatud aeronavigatsiooniteenuse osutamise üle, ning riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 sätestatud loa nõude täitmise üle lennupiirangutega alas, geograafilises alas ja ajutises geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
+(7) Kaitseväe pädevuses on haldusjärelevalve kaitselennunduse nõuete täitmise üle, välja arvatud aeronavigatsiooniteenuse osutamise üle, ning riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 ja lõike 1¹ punktis 2 sätestatud loa nõude täitmise üle lennupiirangutega alas, geograafilises alas ja ajutises geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
 
-(8) Politsei- ja Piirivalveameti pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 sätestatud loa nõude täitmise üle:
+(8) Politsei- ja Piirivalveameti pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 ja lõike 1¹ punktis 2 sätestatud loa nõude täitmise üle:
 
 - 1) lennupiirangutega alas, geograafilises alas ja ajutises geograafilises alas, kus ta on käesoleva seaduse § 4¹ lõike 7 alusel määratud loa andjaks;
 
-- 2) lennupiirangutega alas ja geograafilises alas, kus Transpordiamet on käesoleva seaduse § 4¹ lõike 7 alusel määratud loa andjaks;
+- 2) lennupiirangutega alas, geograafilises alas ja ajutises geograafilises alas, kus Transpordiamet on käesoleva seaduse § 4¹ lõike 7 alusel määratud loa andjaks;
 
-- 3) ajutises geograafilises alas, kus Päästeamet on käesoleva seaduse § 4¹ lõike 7 alusel määratud loa andjaks;
+- 3) [Kehtetu]
 
 - 4) geograafilises alas, mis on kehtestatud politsei ja piirivalve seaduse § 3 lõike 4 alusel sätestatud valvatava objekti kohale.
 
-(9) Keskkonnaameti pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 sätestatud loa nõude täitmise üle lennupiirangutega alas ja geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
+(8¹) Päästeameti pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõike 1¹ punktis 2 sätestatud loa nõude täitmise üle ajutises geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
 
-(10) Vangla pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 sätestatud loa nõude täitmise üle geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
+(8²) Kui pädev korrakaitseorgan ei saa või ei saa õigel ajal välja selgitada või tõrjuda mehitamata õhusõidukist lähtuvat olulist või kõrgendatud ohtu või kõrvaldada korrarikkumist, kohaldab Politsei- ja Piirivalveamet edasilükkamatuid meetmeid korrakaitseseaduse alusel ning teavitab viivitamata pädevat korrakaitseorganit. Politsei- ja Piirivalveamet kohaldab edasilükkamatuid meetmeid, kui see ei takista ülemäära tema enda ülesannete täitmist.
 
-(11) Välisluureameti pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 sätestatud loa nõude täitmise üle geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
+(9) Keskkonnaameti pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 ja lõike 1¹ punktis 2 sätestatud loa nõude täitmise üle lennupiirangutega alas, geograafilises alas ja ajutises geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
 
-(12) Maksu- ja Tolliameti pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 sätestatud loa nõude täitmise üle ajutises geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
+(10) Vangla pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 ja lõike 1¹ punktis 2 sätestatud loa nõude täitmise üle geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
+
+(11) Välisluureameti pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 ja lõike 1¹ punktis 2 sätestatud loa nõude täitmise üle geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
+
+(12) Maksu- ja Tolliameti pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 ja lõike 1¹ punktis 2 sätestatud loa nõude täitmise üle ajutises geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.

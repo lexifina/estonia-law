@@ -80,6 +80,8 @@
 
 - 1) teavitab Politsei- ja Piirivalveameti asjakohast struktuuriüksust, Häirekeskust, lennuvälja või kopteriväljaku julgestusteenistust ning Tallinnas Tallinna lennuvälja peadispetšerit ohuolukorras olevast õhusõidukist;
 
+- 1¹) edastab õhuruumi seire andmeid Kaitseväele Eesti õhuruumi valvamise ülesande täitmiseks vajalikus ulatuses, Politsei- ja Piirivalveametile politsei ja piirivalve seaduses sätestatud ülesande täitmiseks vajalikus ulatuses, Transpordiametile käesolevas seaduses sätestatud ülesannete täitmiseks vajalikus ulatuses ning riigikaitseseaduse alusel alaliseks või ajutiseks riigikaitseobjektiks määratud objekti turvatöötajale või turvajuhile turvategevuse seaduse §-s 26¹ sätestatud ülesande täitmiseks vajalikus ulatuses;
+
 - 2) [Kehtetu]
 
 - 3) tagab ohuolukorda sattunud õhusõiduki lennu juhtimise Tallinna lennuinfopiirkonnas ning edastab teabe kõikidele lennumarsruudil asuvatele lennuliiklusteenistustele ning võimaluse korral sihtlennuväljale;
