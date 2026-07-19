@@ -17,3 +17,5 @@
 - 6) ennetus- ja teavitustegevuste korraldamine.
 
 (3) Ohvriabi korraldamisel teeb Sotsiaalkindlustusamet koostööd teiste riigi- ja kohaliku omavalitsuse asutustega ning füüsiliste ja juriidiliste isikutega.
+
+(3¹) Inimkaubanduse ohvrite abistamiseks riikliku suunamismehhanismi, ohvrite piiriülese suunamise kontaktasutuse, inimkaubanduse ennetuse ja koolitusega tegelevate asutuste ning riikliku inimkaubandusevastase võitluse koordinaatori ülesanded kehtestab Vabariigi Valitsus määrusega.

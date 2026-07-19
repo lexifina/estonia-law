@@ -26,7 +26,7 @@
 
 (3) Inimkaubanduse ohvrile osutatakse abi vajaduse äralangemiseni.
 
-(4) Kui Sotsiaalkindlustusametil või Tööinspektsioonil on kahtlus, et isik on inimkaubanduse ohver, võib Politsei- ja Piirivalveametilt või prokuratuurilt kinnituse saamiseni osutada isikule käesoleva paragrahvi lõikes 2 nimetatud teenuseid kuni 14 kalendripäeva.
+(4) Kui on kahtlus, et isik võib olla inimkaubanduse ohver, võib Sotsiaalkindlustusamet käesoleva seaduse § 8 lõikes 1 sätestatud hindamise tulemusel osutada Politsei- ja Piirivalveametilt või prokuratuurilt kinnituse saamiseni isikule käesoleva paragrahvi lõikes 2 nimetatud teenuseid kuni 14 kalendripäeva.
 
 (5) Välismaalasele, kellele on välismaalaste seaduse § 205 alusel antud järelemõtlemisaeg, osutatakse teenust kuni tema Eestis seadusliku viibimise tähtpäeva saabumiseni või ennetähtaegse lahkumiseni. Tähtaja määramisest teavitab Politsei- ja Piirivalveamet kohe Sotsiaalkindlustusametit, kes teeb tähtpäeva saabumisel otsuse teenuste osutamise lõpetamise kohta.
 
