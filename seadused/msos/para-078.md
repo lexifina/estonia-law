@@ -1,6 +1,6 @@
-# § 78. Laeva sadamast väljumise keeld
+# § 78. Laeva kinnipidamine
 
-(1) Transpordiameti järelevalveametnik võib keelata Eesti riigilippu kandval laeval ja välisriigi lippu kandval laeval sadamast väljuda järgmistel juhtudel:
+(1) Transpordiameti järelevalveametnik võib keelata Eesti riigilippu kandval laeval ja välisriigi lippu kandval laeval sadamast väljuda ning välisriigi lippu kandval laeval sise- ja territoriaalmeres liikuda järgmistel juhtudel:
 
 - 1) kapten keelab laeva kontrollimise;
 
@@ -32,15 +32,15 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud puuduse avastanud riikliku järelevalve asutus, loots või sadamakapten on kohustatud sellest kohe teavitama Transpordiametit.
 
-(2¹) Käesoleva paragrahvi lõikes 1 nimetatud puuduste või laeva, inimesi, teist laeva või keskkonda ohustavate puuduste ilmnemise korral peab Transpordiameti järelevalveametnik, kellel on õigus ja kohustus kontrollida välisriigi lippu kandvaid laevu ning kes vastab käesoleva seaduse § 76 lõike 6¹ alusel kehtestatud kvalifikatsiooninõuetele, laeva kinni pidama või rakendama käesoleva paragrahvi lõikes 4 nimetatud kasutamise keeldu. Kinnipidamine või lõikes 4 nimetatud kasutamise keeld kehtivad seni, kuni Transpordiamet on veendunud, et laev võib väljuda merele või laeva kasutamine võib jätkuda. Kinnipeetud laeva ümberpaigutamine teise kai äärde on ilma Transpordiameti vastava loata keelatud.
+(2¹) Käesoleva paragrahvi lõikes 1 nimetatud puuduste või laeva, inimesi, teist laeva või keskkonda ohustavate puuduste ilmnemise korral peab Transpordiameti järelevalveametnik, kellel on õigus ja kohustus kontrollida välisriigi lippu kandvaid laevu ning kes vastab käesoleva seaduse § 76 lõike 6¹ alusel kehtestatud kvalifikatsiooninõuetele, laeva kinni pidama või rakendama käesoleva paragrahvi lõikes 4 nimetatud kasutamise keeldu. Kinnipidamine või lõikes 4 nimetatud kasutamise keeld kehtivad seni, kuni Transpordiamet on veendunud, et laev võib väljuda merele või laeva kasutamine võib jätkuda. Kinnipeetud laeva ümberpaigutamine teise kai äärde või liikumine sise- ja territoriaalmeres on ilma Transpordiameti vastava loata keelatud.
 
-(2²) Kinnipidamine käesoleva seaduse tähenduses on laeva sadamast väljumise keelamine kuni laeva kinnipidamist põhjustanud puuduste kõrvaldamiseni.
+(2²) Kinnipidamine käesoleva seaduse tähenduses on laeva sadamast väljumise või sise- ja territoriaalmeres liikumise keelamine kuni laeva kinnipidamist põhjustanud puuduste kõrvaldamiseni.
 
 (2³) Erandkorras, kui laeva üldine seisukord ei ole ilmselgelt vastav konventsioonide nõuetele, peab Transpordiameti järelevalveametnik laeva kinni ja võib peatada kontrollimise, kuni reeder, klassifikatsiooniühing või laeva lipuriigi pädev asutus on rakendanud abinõusid vastavate konventsioonide nõuete täitmiseks laeval.
 
 (2⁴) Laev peetakse kinni, kui laeva lastiks on ohtlik vedellast või laevakütus, mida vastavalt kehtivatele rahvusvahelistele õigusaktidele on keelatud vedada selle laevaga tema konstruktsiooni või vanuse tõttu, või kui laeval puudub kehtiv kindlustusleping või muu finantstagatis, mis vastab sätestatud vastutuse piirmäärale ja on vajalik antud lasti või laevakütuse korral.
 
-(3) Transpordiameti järelevalveametniku otsus keelata laeval sadamast väljuda peab sisaldama kinnipidamise aluse ja ettekirjutuse selle kohta, millised puudused on vaja kõrvaldada.
+(3) Transpordiameti järelevalveametniku otsus keelata laeval sadamast väljuda või sise- ja territoriaalmeres liikuda peab sisaldama kinnipidamise aluse ja ettekirjutuse selle kohta, millised puudused on vaja kõrvaldada.
 
 (3¹) Kui kontrollimise käigus selgunud asjaoludest tulenevalt laev kinni peetakse, teavitab Transpordiamet laeva kinnipidamisest viivitamata kirjalikult laeva lipuriigi pädevat asutust ja lisab teatele käesoleva seaduse § 76 lõike 6 alusel kehtestatud määruses sätestatud andmeid sisaldava akti. Kui see ei ole võimalik, saadetakse teade koos aktiga selle riigi diplomaatilisele esindajale. Teates tuuakse ära kõik kinnipidamise tinginud asjaolud. Vajaduse korral teavitatakse ka laevale tunnistused väljastanud klassifikatsiooniühingut või laeva ülevaatuse teostajat.
 
@@ -48,7 +48,7 @@
 
 (4¹) [Kehtetu]
 
-(5) Kui laeval on keelatud sadamast väljuda, on Transpordiamet kohustatud sellest viivitamata teatama Politsei- ja Piirivalveametile, Kaitseväele, sadamakaptenile ja lootsiteenuse osutajale.
+(5) Käesoleva paragrahvi lõikes 1 sätestatud keelu rakendamisel on Transpordiamet kohustatud sellest viivitamata teatama Politsei- ja Piirivalveametile, Kaitseväele, lootsiteenuse osutajale ning sadamast väljumise keelu puhul ka sadamakaptenile.
 
 (6) Kapten on kohustatud teatama Transpordiametile laeva kontrollimisest, avastatud puudustest ja laeva kinnipidamisest välissadamas.
 
@@ -58,6 +58,6 @@
 
 (9) [Kehtetu]
 
-(10) Kui laev vabastatakse kinnipidamisest ja laeval lubatakse sadamast lahkuda, teavitab Transpordiamet sellest viivitamata laeva lipuriigi pädevat asutust.
+(10) Kui laev vabastatakse kinnipidamisest, teavitab Transpordiamet sellest viivitamata laeva lipuriigi pädevat asutust.
 
 (11) Kui pärast laeva kontrollimist peetakse laev kinni, tasub reeder enne uue kontrolli läbiviimist riigilõivu.

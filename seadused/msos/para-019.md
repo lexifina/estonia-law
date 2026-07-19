@@ -20,7 +20,7 @@
 
 (6) Kohalikku rannasõitu tegeva reisilaeva ohutusnõuded, reisilaevade klassid, sõidupiirkonnad ja ohutuse tunnistusele kantavate andmete loetelu kehtestab valdkonna eest vastutav minister määrusega.
 
-(7) Sõjalaeva ja enne 2011. aasta 1. jaanuari soetatud politseiasutuse laeva side- ja navigatsioonivahenditega seadistamise ja varustamise nõuded kehtestab Vabariigi Valitsus määrusega.
+(7) [Kehtetu]
 
 (8) Käesoleva paragrahvi lõiget 4 ja lõike 5 punkti 1 kohaldatakse ka välisriigi lippu kandvale Eesti territoriaal- ja sisemerel ning sisevetel kala püüdvale ja püütud kala Eesti sadamas lossivale kalalaevale.
 

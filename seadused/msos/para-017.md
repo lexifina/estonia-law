@@ -21,3 +21,5 @@
 (8) Kui reederil on vaja laeva tehniliseks ülevaatuseks ettevalmistamiseks või teises sadamas remontimiseks, käigukatsetuste läbiviimiseks või muudel seesugustel asjaoludel väljuda sadamast, ja laeval puuduvad nõutavad meresõiduohutust tõendavad tunnistused, väljastab Transpordiamet reederi kirjaliku taotluse alusel laevale, mille merekõlblikkus seda võimaldab, ühekordse ülesõiduloa.
 
 (9) Ühekordse ülesõiduloa väljastamise eest tuleb tasuda riigilõivu.
+
+(10) Kaitseväe ja Kaitseliidu veesõidukite registris oleva laeva ja väikelaeva merekõlblikuks ja sõidukõlblikuks tunnistamise korra kehtestab Kaitsevägi.

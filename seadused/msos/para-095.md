@@ -52,7 +52,7 @@
 
 (14) Riigihaldusülesandeid täitval laeval meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikme kvalifikatsiooni saamiseks sooritatud meresõidupraktika arvatakse laevapere liikme meresõidudiplomi või kutsetunnistuse saamiseks vajaliku meresõidupraktika hulka.
 
-(15) Enne 2011. aasta 1. jaanuari soetatud politseiasutuse laevadele ja nende laevapere liikmetele laienevad üksnes käesoleva seaduse § 19 lõige 7, § 20 lõige 1, välja arvatud «Meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis, 1978» (edaspidi meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvaheline konventsioon) sätestatud laeva juhtkonna liikmete kvalifikatsiooni omistamise osas, § 20 lõige 2, § 21 lõiked 1 ja 2, välja arvatud meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikmete kvalifikatsiooni osas, ning 11. peatükk, välja arvatud § 45 lõige 4.
+(15) Enne 2011. aasta 1. jaanuari Politsei- ja Piirivalveameti soetatud laevadele ja nende laevapere liikmetele laienevad üksnes käesoleva seaduse § 20 lõige 1, välja arvatud «Meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis, 1978» (edaspidi meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvaheline konventsioon) sätestatud laeva juhtkonna liikmete kvalifikatsiooni omistamise osas, § 20 lõige 2, § 21 lõiked 1 ja 2, välja arvatud meremeeste väljaõppe, diplomeerimise ja vahiteenistuse aluste rahvusvahelises konventsioonis sätestatud laeva juhtkonna liikmete kvalifikatsiooni osas, ning 11. peatükk, välja arvatud § 45 lõige 4.
 
 (16) Käesoleva seaduse § 35³ lõike 1 punkte 3 ja 5 ei kohaldata kasutusele võetud väikelaevale, millele ei kohaldu Euroopa Parlamendi ja nõukogu direktiivi 2013/53/EL väikelaevade ja jettide kohta ning direktiivi 94/25/EÜ kehtetuks tunnistamise kohta (ELT L 354, 28.12.2013, lk 90–131) nõuded.
 
@@ -93,3 +93,5 @@
 (25) Kui käesoleva paragrahvi lõike 23 kohane tasumäära vähendamine ühe reisi kohta on suurem kui reisi kohta maksmisele kuuluv veeteetasu, siis loetakse tasumäära vähendamise suurus võrdseks veeteetasuga.
 
 (26) Kui regulaarreise tegev reisilaev, mille puhul kuulub kalendriaastas veeteetasu tasumisele vähem kui 60 korral, alustab käesoleva seaduse § 50¹⁰ lõike 1 punkti 1 kohaste reiside tegemisega 2015. aasta jaanuarikuus, esitatakse käesoleva seaduse § 50¹⁰ lõikes 1² nimetatud reisigraafik Veeteede Ametile hiljemalt 2015. aasta 31. jaanuaril.
+
+(27) Reiditeenust osutav laev, mis tegutses enne käesoleva seaduse § 53¹ lõike 4 jõustumist ja tegutseb pärast seda edasi, peab olema varustatud nõuetele vastava A- või B-klassi AIS-seadmega hiljemalt kuue kuu pärast § 53¹ lõike 4 jõustumisest arvates.

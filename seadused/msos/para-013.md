@@ -81,3 +81,5 @@
 (8) Eesti riigilippu kandva laeva tehniline ülevaatus tehakse Eesti sadamas. Kui reeder taotleb välisriigi sadamas viibiva laeva tehnilist ülevaatust, kannab ta Transpordiameti järelevalveametniku lähetuskulud vastavalt avaliku teenistuse seaduse § 44 lõike 5 alusel kehtestatud korrale.
 
 (9) Laeva tehnilise ülevaatuse eest tasub reeder riigilõivu kümne tööpäeva jooksul ülevaatuse toimumise päevast arvates. Enne riigilõivu tasumist ei väljasta Transpordiamet Eestis registrisse kandmiseks vajalikku ankeeti laeva peamiste tehniliste andmete kohta ega merekõlblikkuse või sõidukõlblikkuse tunnistust.
+
+(10) Kaitseväe ja Kaitseliidu veesõidukite registris oleva laeva ja väikelaeva tehnilise ülevaatuse korra ning tehnilised nõuded laevadele ja väikelaevadele kehtestab Kaitsevägi.

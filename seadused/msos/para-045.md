@@ -20,7 +20,11 @@
 
 (5¹) Lähtudes reaalsest jääolukorrast võib Transpordiameti kehtestada talvise navigatsiooni perioodil jäämurdja poolt teenindatavatele laevadele piiranguid, arvestades nende jääklassi, peamasina võimsust või vajaduse korral muid näitajaid, samuti on tal õigus katkestada mis tahes sadama teenindamine jäämurdja poolt, teatades sellest sadamavaldajale, laevakaptenile ja laevaagendile ning tagades sadamas töö lõpetanud laevade väljaviimise, kui reaalne jääolukord seda võimaldab.
 
+(5²) Kaitsevägi võib põhiseaduslikku korda, riigi julgeolekut või inimeste elu ja tervist ähvardava suurenenud ohu ajal riigi sõjalise kaitsmise või selleks vahetult valmistumise korral kehtestada veeteel liiklemise piiranguid või anda Transpordiametile korraldusi nende kehtestamiseks, samuti anda Transpordiametile korraldusi osutada laevaliiklusteenuseid ulatuses, mis tagab veeliikluse ohutuse ning Eesti merepiiri valvamise ja kaitse.
+
 (6) Veeliiklust ohustava või segava objekti on kohustatud veeteelt kõrvaldama või kandma sellega seonduvad kulud objekti omanik või paigaldaja. Veeliiklust ohustavate või segavate objektide kõrvaldamist laevateelt, välja arvatud sadama akvatooriumilt ja sissesõiduteelt, korraldab Transpordiamet. Sadama pidaja on kohustatud korraldama veeliiklust ohustavate või segavate objektide kõrvaldamise sadama akvatooriumilt ja sissesõiduteelt. Üldkasutataval veeteel olevatest veeliiklust ohustavatest või segavatest objektidest teavitab veeliiklejaid Transpordiamet ja korraldab võimaluse korral nimetatud objektide kõrvaldamise.
+
+(6¹) Lõhkematerjali või muu sõjalise otstarbega veeliiklust ohustava või segava objekti kõrvaldamist Eesti merealal korraldab Kaitsevägi.
 
 (7) Uurimistöödeks vajaliku teadusaparatuuri või muude seadmete ning objektide paigaldamine veeteele võib toimuda ainult Transpordiameti kirjaliku loa olemasolu korral. Transpordiameti kirjaliku loata paigaldatud objekt loetakse veeliiklust ohustavaks või segavaks objektiks.
 
@@ -42,6 +46,6 @@
 
 (11) Veesõiduki kinnitamine navigatsioonimärgi külge ja navigatsioonimärgi kahjustamine on keelatud.
 
-(12) Õhuliini, kaabli, torujuhtme või muu hüdrotehnilise rajatise kahjustamise korral on laeva kapten või väikelaeva või muu veesõiduki juht kohustatud sellest kohe teatama politseiasutusele ja Transpordiametile ning võimaluse korral rajatise valdajale.
+(12) Õhuliini, kaabli, torujuhtme või muu hüdrotehnilise rajatise kahjustamise korral on laeva kapten või väikelaeva või muu veesõiduki juht kohustatud sellest kohe teatama Politsei- ja Piirivalveametile või Kaitseväele ja Transpordiametile ning võimaluse korral rajatise valdajale.
 
 (13) Käesolevat paragrahvi kohaldatakse ka välisriigi lippu kandvale laevale ja väikelaevale ning muule veesõidukile.

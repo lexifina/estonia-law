@@ -4,6 +4,8 @@
 
 (1¹) Kui välisriigi laeva soovitakse kasutada mereuuringute tegemiseks veeseaduse tähenduses, peab välisriik, välisriigi kodanik või juriidiline isik või rahvusvaheline organisatsioon laeva sisenemiseks sisemerre taotlema Kliimaministeeriumilt laevaloa vähemalt 14 kalendripäeva enne kavandatavat sisenemist.
 
+(1²) Käesoleva paragrahvi lõikes 1 nimetatud laevaluba võib olla mitmekordne, kui tegemist on Euroopa Liidu liikmesriigi või Euroopa Majanduspiirkonna lepinguriigi ranniku- ja piirivalve ülesannet täitva või jäämurdetöid tegeva laevaga.
+
 (2) Laevaloa taotlemise ja andmise korra ning laevaloa taotluse vormi kehtestab Vabariigi Valitsus.
 
 (3) Laevaluba ei pea taotlema laev, mis tegeleb inimelude päästmise või merereostuse likvideerimisega.
