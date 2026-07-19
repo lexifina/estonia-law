@@ -8,4 +8,14 @@
 
 (4) Rakenduskõrgkoolis võib rakenduskõrgharidusõppega samas õppekavagrupis toimuda kutseõpe sellise õppekava järgi, mille õpiväljundid vastavad kutseseaduses kehtestatud kvalifikatsiooniraamistiku viiendale tasemele. Sisekaitselises rakenduskõrgkoolis ning tervise ja heaolu valdkonnas õpet korraldavas rakenduskõrgkoolis võib toimuda neljanda taseme kutseõpe.
 
-(5) Kutseõppe korraldamisele rakenduskõrgkoolis kohaldatakse kutseõppeasutuse seaduses õppekava, õppekorralduse, välja arvatud õpilase koolist väljaarvamise, õpetajate, rahastamise, kutseõppe läbiviimise õiguse ja kutseõppe kvaliteedi hindamise kohta sätestatut.
+(5) Kutseõppe korraldamisele rakenduskõrgkoolis kohaldatakse kutseõppeasutuse seaduses sätestatut osas, mis käsitleb:
+
+- 1) õppekava;
+
+- 2) õppekorraldust, välja arvatud õpilase koolist väljaarvamine;
+
+- 3) õpetajaid, välja arvatud kutseõppeasutuse seaduse § 38 lõigetes 7 ja 8 sätestatu;
+
+- 4) rahastamist;
+
+- 5) kutseõppe läbiviimise õigust.

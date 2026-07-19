@@ -30,6 +30,8 @@
 
 - 2) ei õpi eestikeelse õppekava alusel;
 
+- 2¹) asub õppima täiskoormusel eestikeelsel magistriõppekaval, mille maht on alla 120 ainepunkti;
+
 - 3) on juba tasuta õppinud kõrgharidustaseme esimesel või teisel astmel vähemalt 365 kalendripäeva ning kelle samalt kõrgharidustaseme astmelt eksmatrikuleerimisest on möödas lühem aeg kui kümme aastat;
 
 - 3¹) on integreeritud bakalaureuse- ja magistriõppesse õppima asumisel juba tasuta õppinud integreeritud bakalaureuse- ja magistriõppes või kõrgharidustaseme teisel astmel vähemalt 365 kalendripäeva ning õppest eksmatrikuleerimisest on möödas lühem aeg kui kümme aastat;
@@ -43,6 +45,8 @@
 - 6) asub õppima erakõrgkooli sellise õppekava alusel, mille õppekulusid ei kaeta tegevustoetusest või sihttoetusest.
 
 (6¹) Akadeemilisel puhkusel viibimise ajal peatub käesoleva paragrahvi lõike 6 punktides 3 ja 3¹ nimetatud kalendripäevade arvestus.
+
+(6²) Käesoleva paragrahvi lõike 6 punktis 3² nimetatud eksmatrikuleerimiseks ei loeta üliõpilase eksmatrikuleerimist 30 kalendripäeva jooksul pärast immatrikuleerimist.
 
 (7) Kõrgkooli rahastamisel võib kokku leppida õppekavagrupid või õppekavad, mille alusel õppivatelt üliõpilastelt ei ole kõrgkoolil õigust tasu nõuda. Kõrgkool tagab üliõpilaste teavitamise sellistest kokkulepetest.
 

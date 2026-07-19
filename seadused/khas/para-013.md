@@ -6,7 +6,7 @@
 
 (2¹) Ülikool võib doktoriõppe õppekoha täita avalikku konkurssi välja kuulutamata, kui doktorant asub doktoriõppe raames tööle väljaspool ülikooli ja tal on tööleping õppe- ja teadustöö kava täitmiseks või kui doktorant võetakse ülikooli vastu rahvusvahelise koostöölepingu raames.
 
-(3) Kõrgkool võib isikuid õppekohtade täitmisel õppekava spetsiifikast ning õppijate erivajadustest tulenevalt põhjendatud juhtudel rühmitada ja kehtestada erinevatele rühmadele erinevad vastuvõtutingimustele vastavuse hindamise alused. Vastuvõtutingimustele vastavuse hindamisel ei rühmitata isikuid selle põhjal, kas kõrgkoolil on õigus nõuda neilt tasu õppimise eest või mitte.
+(3) Kõrgkool võib isikuid õppekohtade täitmisel õppekava spetsiifikast ning õppijate erivajadustest tulenevalt põhjendatud juhtudel rühmitada ja kehtestada erinevatele rühmadele erinevad vastuvõtutingimustele vastavuse hindamise alused. Vastuvõtutingimustele vastavuse hindamisel ei rühmitata isikuid esimesel ja teisel õppeastmel selle põhjal, kas kõrgkoolil on õigus nõuda neilt tasu õppimise eest või mitte.
 
 (4) Üliõpilaseks võetakse vastu isik, kes:
 

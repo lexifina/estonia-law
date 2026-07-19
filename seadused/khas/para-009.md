@@ -12,7 +12,7 @@
 
 - 4) põhjendused õppe avamise vajaduse kohta, sealhulgas andmed sihtrühma kohta ning kutse- ja erialaliitude ning ametite ettepanekud.
 
-(3) Haridus- ja Teadusministeerium vaatab õppeõiguse taotluse läbi seitsme kuu jooksul. Käesoleva seaduse §-s 37 nimetatud kõrghariduse kvaliteediagentuuri kaasates hinnatakse, kas õppe kvaliteet vastab kõrgharidustaseme õppe nõuetele ning kas õppeks vajalikud ressursid ja jätkusuutlikkus on piisavad.
+(3) Haridus- ja Teadusministeerium vaatab õppeõiguse taotluse läbi seitsme kuu jooksul. Käesoleva seaduse §-s 37 nimetatud kvaliteediagentuuri kaasates hinnatakse, kas õppe kvaliteet vastab kõrgharidustaseme õppe nõuetele ning kas õppeks vajalikud ressursid ja jätkusuutlikkus on piisavad.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud ekspertiisi kulud kannab taotleja.
 
