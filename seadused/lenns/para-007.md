@@ -33,3 +33,13 @@
 - 3) kohaldamisotsusega ei halvendata lennunduse järelevalve kvaliteeti.
 
 (12) Lennuliikluse teenindamisel kasutatavate raadioside-, navigatsiooni- või jälgimisseadmete raadiosageduste koordineerimise eest vastutab Rahvusvahelise Tsiviillennunduse Organisatsiooni sageduste koordinaator Eestis.
+
+(13) Transpordiamet edastab riikliku järelevalveasutuse ülesande täitmise käigus saadud teabe õhuruumis ja selle lähiümbruses lendavate avastatud ja tuvastatud objektide kohta:
+
+- 1) Kaitseväele Eesti õhuruumi valvamise ülesande täitmiseks vajalikus ulatuses;
+
+- 2) Politsei- ja Piirivalveametile politsei ja piirivalve seaduses sätestatud ülesande täitmiseks vajalikus ulatuses;
+
+- 3) riigikaitseseaduse alusel alaliseks või ajutiseks riigikaitseobjektiks määratud objekti omanikule või valdajale, tema turvatöötajale või turvajuhile turvategevuse seaduse §-s 26¹ sätestatud ülesande täitmiseks vajalikus ulatuses;
+
+- 4) käesoleva seaduse alusel määratud sertifitseeritud aeronavigatsiooniteenuse osutajale tema ülesannete täitmiseks vajalikus ulatuses.

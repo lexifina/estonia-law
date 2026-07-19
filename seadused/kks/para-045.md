@@ -4,7 +4,7 @@ Kaitsevägi kasutab jõudu riigi sõjaliseks kaitsmiseks:
 
 - 1) sõjaseisukorra ajal;
 
-- 2) rahuajal väljastpoolt Eesti riigi territooriumi Eesti riigi vastu suunatud ründe tõrjumisel;
+- 2) rahuajal Eesti riigi vastu suunatud relvastatud ründe tõrjumisel;
 
 - 3) tsiviilõhusõiduki tekitatud ohu tõrjumisel;
 

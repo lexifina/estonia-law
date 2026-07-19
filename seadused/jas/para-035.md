@@ -6,7 +6,15 @@
 
 - 2) sidumisvahend;
 
-- 3) teenistusloom.
+- 3) teenistusloom;
+
+- 4) maanduma sundimise vahend;
+
+- 5) juhtimise ülevõtmise vahend;
+
+- 6) raadioside piiraja.
+
+(1¹) Raadioside piirajat võib raadiohäirete tekitamiseks kasutada üksnes elektroonilise side seaduse §-s 115 sätestatud juhtudel ja korras.
 
 (2) Julgeolekuasutuse ametnikule lubatud relvad on:
 

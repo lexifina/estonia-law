@@ -16,6 +16,10 @@ Politsei või seaduses sätestatud juhul muu korrakaitseorgani ametiisiku erivah
 
 - 7) sõiduki sundpeatamise vahend;
 
+- 7¹) maanduma sundimise vahend;
+
+- 7²) juhtimise ülevõtmise vahend;
+
 - 8) veekahur;
 
 - 9) [Kehtetu]
@@ -24,4 +28,6 @@ Politsei või seaduses sätestatud juhul muu korrakaitseorgani ametiisiku erivah
 
 - 11) eriotstarbeline valgus- ja heliseadeldis;
 
-- 12) eriotstarbeline värvimis- ja märgistusvahend.
+- 12) eriotstarbeline värvimis- ja märgistusvahend;
+
+- 13) raadioside piiraja.

@@ -10,7 +10,9 @@
 
 - 3) turvajuhi õpe;
 
-- 4) täienduskoolitus.
+- 4) värskendusõpe;
+
+- 5) eriõpe.
 
 (3) Turvateenistuja väljaõppele ja õppekavale kohaldatakse täiskasvanute koolituse seadust.
 

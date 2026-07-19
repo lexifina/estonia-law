@@ -22,4 +22,4 @@
 
 (8) Siseturvatöötajale, siseturvajuhile või sisevalvetöötajale, välja arvatud avaliku teenistuse seaduse alusel teenistusse nimetatud ametnikule, ja siseturvakorraldajale kohaldatakse käesoleva seaduse §-e 29–31.
 
-(9) Siseturvakorraldajal on käesoleva seaduse § 10 lõike 1 punktides 1, 2, 4–7 ja 10 ning § 16 lõigetes 1 ja 2 sätestatud kohustused.
+(9) Siseturvakorraldajal on käesoleva seaduse § 10 lõike 1 punktides 1, 2, 4–7, 10 ja 11 ning § 16 lõigetes 1 ja 2 sätestatud kohustused.

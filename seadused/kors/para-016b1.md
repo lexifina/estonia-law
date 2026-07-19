@@ -6,7 +6,9 @@
 
 - 2) riigikaitseobjektivastase ründe ennetamine või tõkestamine;
 
-- 3) riigipiiri või ajutise kontrolljoone ebaseadusliku ületamise ennetamine ja tõkestamine, sealhulgas riigipiiri ületamise ajutise piiramise või peatamise korral riigipiiri seaduse §-s 17 nimetatud juhul ning sisepiiril piirikontrolli ja riigipiiri valvamise kehtestamise korral riigipiiri seaduse §-s 11³ nimetatud juhul.
+- 3) riigipiiri või ajutise kontrolljoone ebaseadusliku ületamise ennetamine ja tõkestamine, sealhulgas riigipiiri ületamise ajutise piiramise või peatamise korral riigipiiri seaduse §-s 17 nimetatud juhul ning sisepiiril piirikontrolli ja riigipiiri valvamise kehtestamise korral riigipiiri seaduse §-s 11³ nimetatud juhul;
+
+- 4) isikute ja vara kaitse mehitamata õhusõiduki eest.
 
 (2) Kaitseväe või Kaitseliidu kaasamise käesoleva paragrahvi lõikes 1 nimetatud ülesande täitmisse otsustab Vabariigi Valitsus Vabariigi Presidendi nõusolekul korraldusega.
 
