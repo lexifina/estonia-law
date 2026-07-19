@@ -6,6 +6,16 @@
 
 (3) Kohustusliku keeleoskustaseme määramisel võetakse aluseks Euroopa Nõukogu koostatud Euroopa keeleõppe raamdokumendis määratletud keeleoskustasemed, mille kirjeldus esitatakse käesoleva seaduse lisas 1.
 
-(4) Ametniku, töötaja ja füüsilisest isikust ettevõtja eesti keele oskuse ja kasutamise nõuded kehtestab Vabariigi Valitsus määrusega. Määruses reguleeritakse käesoleva paragrahvi lõigetes 1 ja 2 nimetatud isikute eesti keele oskuse ja kasutamise nõudeid, lähtudes töö iseloomust ja töö- või ametikoha keelekasutusolukorrast.
+(4) Käesoleva paragrahvi lõigetes 1 ja 2 nimetatud isikute eesti keele oskuse ja kasutamise nõuded kehtestab Vabariigi Valitsus määrusega.
 
-(5) Eesti keele oskuse nõudeid ei kohaldata isikule, kes töötab Eestis tähtajaliselt väliseksperdi või välisspetsialistina. Välisõppejõule ja välisteadustöötajale ei kohaldata eesti keele oskuse nõudeid, kui ta on Eestis töötanud vähem kui viis aastat.
+(4¹) Käesoleva paragrahvi lõikes 4 nimetatud määruses reguleeritakse eesti keele oskuse ja kasutamise nõudeid, lähtudes töö iseloomust ja töö- või ametikoha keelekasutusolukorrast.
+
+(5) Käesoleva paragrahvi lõike 4 alusel kehtestatud eesti keele oskuse ja kasutamise nõudeid ei kohaldata välismaalasele, kes viibib Eestis tähtajaliselt kuni viis aastat ning töötab:
+
+- 1) tippspetsialistina välismaalaste seaduse tähenduses;
+
+- 2) võõrkeelt või võõrkeeles õpetava akadeemilise töötajana;
+
+- 3) rahvusvahelise õppekava alusel võõrkeelt või võõrkeeles õpetava õpetaja, abiõpetaja või õpetajat abistava töötajana;
+
+- 4) võõrkeeleõpetajana.
