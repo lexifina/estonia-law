@@ -1,0 +1,22 @@
+{
+  "record_type": "national implementing measure (EU directive transposition), as notified",
+  "jurisdiction": "EE",
+  "title": "Karistusseadustik",
+  "type_of_act": "Seadustik, koodeks",
+  "official_journal": "Elektrooniline Riigi Teataja",
+  "official_journal_reference": "RT I, 09.07.2026, 29",
+  "official_journal_page": null,
+  "official_journal_date": "2026-07-09",
+  "entry_into_force": "2026-07-19",
+  "notification_date": "2026-12-10",
+  "commission_reference": "MNE(2026)09581",
+  "nim_celex": "72025L0001EST_202609581",
+  "nim_id": "202609581",
+  "transposes_celex": [
+    "32025L0001"
+  ],
+  "cellar": "http://publications.europa.eu/resource/cellar/a7d11c6e-2d7f-4d73-9095-5c7f8e85b646",
+  "source": "https://publications.europa.eu/webapi/rdf/sparql",
+  "retrieved": "2026-12-12",
+  "text_status": "metadata only (the EU record of the measure); the official text is in Riigi Teataja"
+}
