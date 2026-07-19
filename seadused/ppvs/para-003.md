@@ -41,3 +41,13 @@
 (6) Politsei- ja Piirivalveamet menetleb käesoleva paragrahvi lõikes 1 sätestatud ülesannetega seoses talle saabunud või Häirekeskuse vastuvõetud hädaabiteadet.
 
 (7) Hädaabiteadete menetlemise korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(8) Politsei- ja Piirivalveamet edastab teabe õhuruumis ja selle lähiümbruses lendavate avastatud ja tuvastatud objektide kohta:
+
+- 1) Kaitseväele Eesti õhuruumi valvamise ülesande täitmiseks vajalikus ulatuses;
+
+- 2) Transpordiametile lennundusseaduses sätestatud ülesannete täitmiseks vajalikus ulatuses;
+
+- 3) riigikaitseseaduse alusel alaliseks või ajutiseks riigikaitseobjektiks määratud objekti omanikule või valdajale, tema turvatöötajale või turvajuhile turvategevuse seaduse §-s 26¹ sätestatud ülesande täitmiseks vajalikus ulatuses;
+
+- 4) lennundusseaduse alusel määratud sertifitseeritud aeronavigatsiooniteenuse osutajale tema ülesannete täitmiseks vajalikus ulatuses.
