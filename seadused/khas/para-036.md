@@ -7,3 +7,5 @@
 (3) Tööandja võib pikka aega tema juures töötanud ja vanaduspensioniealiseks saanud akadeemilisele töötajale anda emeerituse staatuse, et toetada akadeemilise töötaja taandumist aktiivsest õppe- ning teadus- ja arendustegevusest, ning määrata emeeritusetasu.
 
 (4) Kui akadeemiline töötaja võtab emeerituse staatuse vastu, on tööandjal õigus tööleping, mille alusel see akadeemiline töötaja töötab, korraliselt lõpetada, teatades sellest ette vähemalt kaks kuud.
+
+(5) Tööandjal on õigus emeerituse staatus ära võtta vastavalt tööandja kehtestatud põhjustele, tingimustele ja korrale.

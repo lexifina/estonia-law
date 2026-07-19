@@ -27,3 +27,5 @@
 (5) Haridus- ja Teadusministeerium kontrollib õppekava vastavust õigusaktidega kehtestatud nõuetele ning registreerib nõuetele vastava õppekava Eesti hariduse infosüsteemis.
 
 (6) Õppekorralduse alused kehtestab kõrgkool käesoleva paragrahvi lõikes 4 nimetatud kõrgharidusstandardist lähtudes.
+
+(7) Kõrgkoolil on õigus töödelda kõrgharidustaseme õppesse kandideeriva ja kõrgharidustaseme õppes õppiva isiku Eesti Vabariigi haridusseaduse § 36⁶ lõike 2² punktides 1–2, 4 ja 6–12 nimetatud andmeid kõrgkooli põhitegevuse korraldamise eesmärgil, sealhulgas õppesse vastuvõtmiseks, õppetöö korraldamiseks, õppekvaliteedi tagamiseks ja õppekorralduslike otsuste tegemiseks ning kontrollimiseks, kas kõrgkoolil on käesoleva seaduse alusel õigus nõuda õppekulude hüvitamist.

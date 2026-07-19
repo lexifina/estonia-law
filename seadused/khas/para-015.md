@@ -30,6 +30,6 @@
 
 - 4) täita muid kõrgkooli kehtestatud õppekorralduse tingimusi.
 
-(4) Üliõpilaste riiklike stipendiumite liigid, suurused ning nende määramise üldtingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(4) Üliõpilaste riiklike stipendiumite liigid, suurused ning nende määramise üldtingimused ja korra kehtestab valdkonna eest vastutav minister määrusega. Stipendiumi andmise ülesande võib valdkonna eest vastutav minister anda Haridus- ja Noorteametile või kõrgkoolile. Stipendiumite andmise täpse korra võib kehtestada stipendiumi andja, lähtudes käesoleva seaduse ja ministri määrusega kehtestatud nõuetest.
 
 (5) Kõrgkooli kehtestatud tingimustel ja korras on isikul õigus taotleda varasemate õpingute ning töökogemuse arvestamist.

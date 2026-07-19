@@ -2,9 +2,9 @@
 
 (1) Institutsionaalne akrediteerimine on välishindamine, mille käigus hinnatakse kõrgkooli võimekust tagada ja edendada kõrgkooli õppe-, teadus-, arendus- ja loometegevuse kvaliteeti, sealhulgas juhtimise, töökorralduse, õppe-, teadus-, arendus- ja loometegevuse ning õppe-, teadus-, arendus- ja loometegevuse keskkonna vastavust õigusaktidele, kõrgkooli eesmärkidele ja rahvusvahelistele kokkulepetele.
 
-(2) Kõrgkool tagab, et kõrghariduse kvaliteediagentuur või temaga kooskõlastatult välisriigi pädev kvaliteediagentuur korraldab kõrgkooli institutsionaalse akrediteerimise vähemalt korra seitsme aasta jooksul või käesoleva paragrahvi lõike 3 punktis 2 nimetatud juhul kõrghariduse kvaliteediagentuuri nimetatud tähtaja jooksul.
+(2) Kõrgkool tagab, et kvaliteediagentuur või temaga kooskõlastatult välisriigi pädev kvaliteediagentuur korraldab kõrgkooli institutsionaalse akrediteerimise vähemalt korra seitsme aasta jooksul või käesoleva paragrahvi lõike 3 punktis 2 nimetatud juhul kvaliteediagentuuri nimetatud tähtaja jooksul.
 
-(3) Institutsionaalse akrediteerimise tulemusel annab kõrghariduse kvaliteediagentuur hinnangu, et kõrgkooli juhtimine, töökorraldus, õppe-, teadus- ja arendustegevus ning õppe-, teadus- ja arendustegevuse keskkond:
+(3) Institutsionaalse akrediteerimise tulemusel annab kvaliteediagentuur hinnangu, et kõrgkooli juhtimine, töökorraldus, õppe-, teadus- ja arendustegevus ning õppe-, teadus- ja arendustegevuse keskkond:
 
 - 1) vastavad nõuetele, ning akrediteerib kõrgkooli seitsmeks aastaks;
 
@@ -12,7 +12,7 @@
 
 - 3) ei vasta nõuetele, ning jätab kõrgkooli akrediteerimata.
 
-(4) Kui kõrgkool tuleks kolmandat korda akrediteerida kolmeks aastaks, teeb kõrghariduse kvaliteediagentuur otsuse jätta kõrgkool akrediteerimata.
+(4) Kui kõrgkool tuleks kolmandat korda akrediteerida kolmeks aastaks, teeb kvaliteediagentuur otsuse jätta kõrgkool akrediteerimata.
 
 (5) Käesoleva paragrahvi lõike 3 punktis 3 ja lõikes 4 nimetatud juhul valdkonna eest vastutav minister:
 

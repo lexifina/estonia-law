@@ -52,9 +52,9 @@
 
 (2⁵) Eesti hariduse infosüsteemi andmeid säilitatakse järgmiselt:
 
-- 1) õpilaskandidaadi ja tema seadusliku esindaja andmeid, mis on vastuvõtuprotsessis kogutud, säilitatakse 12 kuud alates vastuvõtuotsuse tegemise päevast;
+- 1) õpilaskandidaadi ja tema seadusliku esindaja ning üliõpilaskandidaadi andmeid, mis on vastuvõtuprotsessis kogutud, säilitatakse 12 kuud alates vastuvõtuotsuse tegemise päevast;
 
-- 2) õpilase andmeid, välja arvatud käesoleva lõike punktis 3 nimetatud andmed, säilitatakse kuni 25 aastat pärast haridusasutusest väljaarvamist, sealhulgas lõpetamist;
+- 2) õpilase ja üliõpilase andmeid, välja arvatud käesoleva lõike punktis 3 nimetatud andmed, säilitatakse kuni 25 aastat pärast haridusasutusest väljaarvamist, sealhulgas lõpetamist;
 
 - 3) andmeid isiku omandatud kvalifikatsiooni kohta säilitatakse kümme aastat pärast isiku surma;
 
@@ -72,7 +72,7 @@
 
 (3²) Käesoleva paragrahvi lõikes 3¹ nimetatud tegevusnäitajad kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Eesti hariduse infosüsteemi asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega, milles sätestatakse:
+(4) Eesti hariduse infosüsteemi põhimääruse kehtestab Vabariigi Valitsus määrusega, milles sätestatakse:
 
 - 1) andmekogu volitatud töötleja;
 
