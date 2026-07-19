@@ -10,7 +10,7 @@
 
 - 1) täienduskoolituse õppekava, mille alusel õpetamiseks tegevusluba taotletakse;
 
-- 2) taotluse esitaja kinnitus vajalike õppevahendite olemasolu kohta.
+- 2) taotluse esitaja kinnitus vajalike õppevahendite ja õppekeskkonna olemasolu kohta.
 
 (5) Haridus- ja Teadusministeerium vaatab tegevusloa taotluse läbi kolme kuu jooksul käesoleva paragrahvi lõikes 4 nimetatud andmete ja dokumentide esitamisest arvates. Taotluse lahendamise tähtaeg hakkab kulgema arvates kõigi nõutavate andmete ja dokumentide esitamisest.
 

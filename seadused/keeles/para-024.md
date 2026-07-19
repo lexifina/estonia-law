@@ -2,7 +2,7 @@
 
 (1) Eesti keele oskust hinnatakse tasemeeksamil.
 
-(2) Tasemeeksamite läbiviijate ja hindajate loetelu kinnitab valdkonna eest vastutav minister käskkirjaga.
+(2) Tasemeeksamite läbiviijate ja hindajate loetelu kinnitab Haridus- ja Noorteameti peadirektor käskkirjaga.
 
 (3) Tasemeeksamite ülesehituse ning läbiviimise korra kehtestab valdkonna eest vastutav minister määrusega.
 
