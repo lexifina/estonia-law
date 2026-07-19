@@ -52,6 +52,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 21) korruptsioonivastase seaduse alusel huvide deklaratsiooni üle kontrolli teostajale deklaratsioonis esitatud andmete õigsuse kontrollimiseks;
 
+- 21¹) huvide deklaratsioonide registri volitatud töötlejale korruptsioonivastase seaduse § 14 lõike 3 alusel deklarandi poolt deklaratsiooni esitamisele eelnenud kalendriaasta jooksul saadud tuludeklaratsioonis deklareeritava tulu ning samal perioodil deklarandile Eestis ja välisriigis väljamakstud dividenditulu kohta;
+
 - 22) Finantsinspektsioonile finantsjärelevalve teostamiseks ning isikute kontrollimiseks tulenevalt Finantsinspektsioonile seadusega pandud ülesannetest;
 
 - 23) eraõiguslikule juriidilisele isikule maamaksuteadete ja mootorsõidukimaksu teadete kättetoimetamisega seotud tööde tegemiseks;
