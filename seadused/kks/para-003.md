@@ -10,7 +10,7 @@
 
 - 4) [Kehtetu]
 
-- 4¹) lahingumoona kahjutuks tegemine sise- ja territoriaalmeres ning majandusvööndis;
+- 4¹) laskemoona, lahingumoona ja muu lõhkematerjali kahjutuks tegemine sise- ja territoriaalmeres ning majandusvööndis;
 
 - 4²) demineerimistöö Kaitseväe ja Kaitseliidu territooriumil ning harjutusväljadel;
 
@@ -38,7 +38,9 @@
 
 - 2) erakorralise seisukorra lahendamisse erakorralise seisukorra seaduses sätestatud korras;
 
-- 3) liikluse korraldamisse ja turvalisuse tagamisse eriolukorra piirkonnas hädaolukorra seaduses sätestatud korras.
+- 3) liikluse korraldamisse ja turvalisuse tagamisse eriolukorra piirkonnas hädaolukorra seaduses sätestatud korras;
+
+- 4) isikute ja vara kaitsesse mehitamata õhusõiduki eest korrakaitseseaduses sätestatud korras.
 
 (1²) Kaitsevägi kaasatakse vajaduse korral vahetu sunni kohaldamise õiguseta:
 
@@ -51,5 +53,15 @@
 (2) Kaitseväge võib käesoleva paragrahvi lõigetes 1¹ ja 1² nimetatud ülesannetesse täitmisse kaasata üksnes juhul, kui asjaomane asutus ei saa õigel ajal või üldse mitte seda ülesannet täita ja puuduvad muud vahendid ülesande täitmiseks.
 
 (3) Kaitseväe politsei ülesannete täitmisse kaasamise korra kehtestab Vabariigi Valitsus määrusega.
+
+(3¹) Kaitsevägi edastab Eesti õhuruumi valvamise käigus saadud teabe õhuruumis ja selle lähiümbruses lendavate avastatud ja tuvastatud objektide kohta:
+
+- 1) Politsei- ja Piirivalveametile politsei ja piirivalve seaduses sätestatud ülesannete täitmiseks vajalikus ulatuses;
+
+- 2) Transpordiametile lennundusseaduses sätestatud ülesannete täitmiseks vajalikus ulatuses;
+
+- 3) riigikaitseseaduse alusel alaliseks või ajutiseks riigikaitseobjektiks määratud objekti omanikule või valdajale, tema turvatöötajale või turvajuhile turvategevuse seaduse §-s 26¹ sätestatud ülesande täitmiseks vajalikus ulatuses;
+
+- 4) lennundusseaduse alusel määratud sertifitseeritud aeronavigatsiooniteenuse osutajale tema ülesannete täitmiseks vajalikus ulatuses.
 
 (4) Merereostuse avastamise ja likvideerimise korra kehtestab Vabariigi Valitsus määrusega.
