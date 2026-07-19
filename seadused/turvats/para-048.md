@@ -1,3 +1,3 @@
-# § 48. Turvaseaduse kehtetuks tunnistamine
+# § 48.
 
-Turvaseadus (RT I 2003, 68, 461) tunnistatakse kehtetuks.
+[Käesolevast tekstist välja jäetud.]
