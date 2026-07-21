@@ -1,12 +1,22 @@
 # § 2. Seaduse kohaldamine
 
-(1) Käesolevat seadust kohaldatakse kõigile Eestis asutamisel olevatele, asutatud ja tegutsevatele krediidiasutustele, nende Eestis asuvatele ema- ja tütarettevõtjatele, sealhulgas finantsvaldusettevõtjatele, segavaldusettevõtjatele ja segafinantsvaldusettevõtjatele, samuti krediidiasutuste filiaalidele ja esindustele.
+(1) Käesolevat seadust kohaldatakse kõigile Eestis asutamisel olevatele, asutatud ja tegutsevatele krediidiasutustele, nende Eestis asuvatele ema- ja tütarettevõtjatele, sealhulgas finantsvaldusettevõtjatele, segavaldusettevõtjatele ja segafinantsvaldusettevõtjatele, samuti krediidiasutuste filiaalidele.
 
-(2) Seadust kohaldatakse ka Eesti krediidiasutuste tütarettevõtjatele, filiaalidele ja esindustele välisriigis, kui nende registreerimiskohaks oleva riigi seadus ei näe ette teisiti, samuti välisriikide krediidiasutuste tütarettevõtjatele, filiaalidele ning esindustele Eestis, kui Eesti välislepingutest ei tulene teisiti.
+(2) Käesolevat seadust kohaldatakse ka välisriikide krediidiasutuste tütarettevõtjatele, filiaalidele ja esindustele Eestis, kui Eesti välislepingutest ei tulene teisiti.
+
+(2¹) Euroopa Majanduspiirkonna lepinguriigi krediidiasutusele, sealhulgas selle Eesti filiaalile, kohaldatakse käesoleva seaduse §-s 3, § 12 lõikes 4, §-des 20⁶ ja 21³–21⁶, § 87 lõikes 5⁵, §-s 91, § 92 lõikes 5 ning 9. ja 12. peatükis sätestatut.
+
+(2²) Kolmanda riigi krediidiasutuse Eesti filiaalile kohaldatakse käesoleva seaduse §-des 3, 20⁶, 21, 21² ja 21³, § 87 lõikes 5⁵, §-s 91, § 92 lõikes 5, 8¹, 9. ja 12. peatükis, §-des 141¹⁸ ja 141¹⁹ ning Finantsinspektsiooni seaduse § 47¹ lõikes 6 ja § 47⁵ lõigetes 1² ja 1³, 3–4, 5–7 ning 8 ja 9 sätestatut, kui filiaal osutab järgmisi teenuseid:
+
+- 1) käesoleva seaduse § 6 lõike 1 punktides 2 ja 6 nimetatud teenus, kui seda osutab kolmandas riigis asutatud ettevõtja, kes kvalifitseeruks krediidiasutuseks või vastaks Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013, mis käsitleb krediidiasutuste suhtes kohaldatavaid usaldatavusnõudeid ja millega muudetakse määrust (EL) nr 648/2012 (ELT L 176, 27.06.2013, lk 1–337), artikli 4 lõike 1 punkti 1 alapunktis b sätestatud tingimustele, kui ta oleks asutatud Euroopa Liidus;
+
+- 2) käesoleva seaduse § 6 lõike 1 punktis 1 nimetatud teenus, kui seda osutab kolmandas riigis asutatud ettevõtja.
 
 (3) Krediidiasutusena ei käsitata Eesti Panka.
 
-(4) Väärtpaberituru seaduse tähenduses investeerimisteenust või investeerimisteenuse kõrvalteenust osutavale krediidiasutusele kohaldatakse väärtpaberituru seaduse §-des 45, 46¹, 48 ja 49, § 54 lõike 1 punktis 14, §-des 65, 69 ja 70, § 79 lõigetes 5–8, § 79¹ lõigetes 2 ja 4, §-des 81¹, 82, 82³–82⁴, 82⁶, 82⁹–83, 83², 132, 134¹ ja 138¹, peatükkides 10, 13¹, 17 ja 18¹, 21. peatüki 6. jaos ja seaduse 6. osas ning nende täiendamiseks või rakendamiseks või nende alusel kehtestatud õigusaktides sätestatut. Krediidiasutusele ei kohaldata väärtpaberituru seaduse § 88³ lõikes 1 sätestatut juhul, kui ta hoiustab ise kliendi raha, ning § 88¹ punktis 5 sätestatut.
+(4) Väärtpaberituru seaduse tähenduses investeerimisteenust või investeerimisteenuse kõrvalteenust osutavale krediidiasutusele kohaldatakse väärtpaberituru seaduse §-des 45 ja 46¹, § 47 lõikes 9, §-des 48 ja 49, § 54 lõike 1 punktis 14, §-s 65, § 65¹ lõigetes 1 ja 2, § 65² lõikes 1, §-des 69 ja 70, § 79 lõigetes 5–8, § 79¹ lõigetes 2 ja 4, §-des 81¹, 82, 82³–82⁴, 82⁶, 82⁹–83, 83², 132, 134¹ ja 138¹, peatükkides 10, 13¹, 17 ja 18¹, 21. peatüki 6. jaos ja seaduse 6. osas ning nende täiendamiseks või rakendamiseks või nende alusel kehtestatud õigusaktides sätestatut. Krediidiasutusele ei kohaldata väärtpaberituru seaduse § 88³ lõikes 1 sätestatut juhul, kui ta hoiustab ise kliendi raha, ning § 88¹ punktis 5 sätestatut.
+
+(4¹) Väärtpaberituru seaduse § 43 lõikes 1 nimetatud investeerimisteenuste osutamisel, sealhulgas mis tahes kõrvalteenuse osutamisel, nagu hoiuste kaasamise või krediidi või laenu andmise korral, kui selle eesmärk on osutada teenuseid väärtpaberituru seaduse alusel, ei kohaldata kolmanda riigi krediidiasutuse suhtes käesoleva paragrahvi lõikes 2² sätestatut.
 
 (5) Krediidiasutusele, kes pakub või soovitab investeerimisriskiga hoiust käesoleva seaduse § 89¹ lõike 2 tähenduses, kohaldatakse väärtpaberituru seaduse § 47 lõikes 7 sätestatut.
 
