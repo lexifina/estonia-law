@@ -12,7 +12,7 @@
 
 (6) Osalust valitseva ministeeriumi minister võib volitada aktsionäride üldkoosolekul või osanike koosolekul osalema:
 
-- 1) ministeeriumi kantslerit või asekantslerit, kui tegemist on riigi osalusega äriühinguga, mille väärtpaberid on noteeritud reguleeritud väärtpaberiturul ja riigi osalus annab vähemalt vähemusotsustusõiguse;
+- 1) ministeeriumi kantslerit või asekantslerit, kui tegemist on riigi osalusega äriühinguga, mille väärtpaberid on kauplemisele võetud reguleeritud väärtpaberiturul ja riigi osalus annab vähemalt vähemusotsustusõiguse;
 
 - 2) ministeeriumi ametnikku, kui riigi osalus äriühingus ei anna vähemusotsustusõigust.
 

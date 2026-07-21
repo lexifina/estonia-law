@@ -6,7 +6,7 @@
 
 - 2) võlakiri, vahetusväärtpaber või muu emiteeritud ja kaubeldav võlakohustus, mis ei ole rahaturuinstrument;
 
-- 3) märkimisõigus või muu kaubeldav õigus, mis annab õiguse omandada käesoleva lõike punktis 1 või 2 nimetatud väärtpabereid;
+- 3) märkimisõigus või muu kaubeldav õigus, mis annab õiguse omandada käesoleva lõike punktis 1 või 2 nimetatud väärtpabereid või mis on täidetav rahas, mille arvelduse suurus määratakse kindlaks vabalt võõrandatavate väärtpaberite, valuutade, intressimäärade või tootluste, kaupade või muude indeksite või näitajate alusel;
 
 - 4) investeerimisfondi osak ja aktsia;
 

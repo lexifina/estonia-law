@@ -8,7 +8,7 @@
 
 (2) Avalikku müüki võib kohaldada üksnes selliste väärtpaberite müügil, mis emissiooni tingimuste kohaselt on vabalt võõrandatavad.
 
-(3) Reguleeritud väärtpaberiturul toimunud müügiks loetakse ka reguleeritud väärtpaberituru kauplemissüsteemis reguleeritud väärtpaberiturul noteeritud väärtpaberitega tehtud turuvälist tehingut.
+(3) Reguleeritud väärtpaberiturul toimunud müügiks loetakse ka reguleeritud väärtpaberituru kauplemissüsteemis reguleeritud väärtpaberiturul kauplemisele võetud väärtpaberitega tehtud turuvälist tehingut.
 
 (4) Avaliku müügi ettevalmistamise käigus müügi korraldaja:
 

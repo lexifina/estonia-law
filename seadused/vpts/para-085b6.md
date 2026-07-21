@@ -1,10 +1,18 @@
 # § 85⁶. Kolmanda isiku analüüsiga seotud tasu või hüve
 
-(1) Investeerimisteenuse või kõrvalteenuse osutamisega seoses kolmandalt isikult saadud analüüsi ei käsitata tasu või hüvena § 85² lõike 1 tähenduses, kui selline analüüs on saadud vastutasuna järgmise tegevuse eest:
+(1) Analüüsi, mille kolmas isik koostab väärtpaberiportfelli valitsemise või muid investeerimis- või kõrvalteenuseid osutavale investeerimisühingule, ei käsitata tasu või hüvena käesoleva seaduse § 85² lõike 1 tähenduses, kui:
 
-- 1) otsesed maksed investeerimisühingu poolt ja tema kulul või
+- 1) investeerimisühing ning korralduste täitmise teenust osutav ja analüüse koostav kolmas isik on sõlminud lepingu, milles on kindlaks määratud tasustamise metoodika, sealhulgas see, kuidas võetakse üldiselt investeerimisteenuste kogumaksumuse kindlaksmääramisel arvesse analüüsi kogukulusid;
 
-- 2) maksed analüüsimaksete kontolt, mida käsutab ja mille eest vastutab investeerimisühing, kui on täidetud käesoleva paragrahvi lõikes 2 sätestatud tingimused.
+- 2) investeerimisühing teavitab oma kliente sellest, kas ta otsustab korralduste täitmise teenuse ja kolmanda isiku koostatud analüüsi eest maksta ühismaksega või eraldi, ning teeb neile kättesaadavaks selle teenuse ja analüüsi eest tasumise põhimõtted, sealhulgas esitatava teabe liigi olenevalt investeerimisühingu valitud makseviisist ning asjakohasel juhul selle, kuidas investeerimisühing ennetab või haldab huvide konflikte vastavalt käesoleva seaduse §-s 82⁴ sätestatule, kui ta maksab korralduste täitmise teenuse ja kolmanda isiku koostatud analüüsi eest ühismaksega;
+
+- 3) investeerimisühing hindab kasutatud analüüsi kvaliteeti, kasutatavust ja väärtust ning seda, kuidas see analüüs aitab kaasa paremate investeerimisotsuste tegemisele, igal aastal;
+
+- 4) korralduste täitmise teenuse ja kolmanda isiku koostatud analüüsi eest eraldi maksmisel tasutakse analüüsi eest kas investeerimisühingu poolt ja tema kulul tehtavate otseste maksetega või maksetega investeerimisühingu kontrollitavalt eraldiseisvalt analüüsimaksete kontolt (edaspidi analüüsimaksete konto).
+
+(1¹) Analüüsi, mille investeerimisühing saab analüüsi koostajalt, kes ei osuta korralduste täitmise teenust ega kuulu korralduste täitmise või maakleriteenuseid pakkuva investeerimisühinguga samasse konsolideerimisgruppi, ei käsitata tasu või hüvena käesoleva seaduse § 85² lõike 1 tähenduses. Sellisel juhul järgib investeerimisühing käesoleva paragrahvi lõike 1 punktis 3 sätestatud nõuet.
+
+(1²) Investeerimisühing dokumenteerib talle koostatud kolmanda isiku analüüsidele omistatavad kogukulud, kui need on investeerimisühingule teada, ja teeb taotluse korral selle teabe oma klientidele kättesaadavaks igal aastal.
 
 (2) Analüüsimaksete konto haldamisel peavad olema täidetud järgmised tingimused:
 
@@ -12,38 +20,44 @@
 
 - 2) investeerimisühing koostab konto avamise ja kliendilt analüüsitasu nõudmisega seoses sisemise kontrollimeetmena analüüsi eelarve ning vaatab selle regulaarselt üle;
 
-- 3) investeerimisühing hindab usaldusväärsete kvaliteedikriteeriumide põhjal regulaarselt kolmandalt isikult saadud analüüsi kvaliteeti ja seda, kuivõrd analüüsid võimaldavad teha paremaid investeerimisotsuseid.
+- 3) investeerimisühing vastutab analüüsimaksete konto eest.
 
-(3) Analüüsitasu võib põhineda üksnes analüüsimaksete eelarvel, mille investeerimisühing koostab, et määrata kindlaks investeerimisteenuse või kõrvalteenuse osutamisega seoses kolmandalt isikult saadud analüüsi kasutamise vajadus. Analüüsitasu ei või siduda kliendi nimel täidetud tehingute arvu ega väärtusega.
+(3) Hinnanguline analüüsitasu võib põhineda üksnes analüüsi eelarvel, mille investeerimisühing koostab oma klientidele investeerimisteenuste osutamiseks vajaliku kolmanda isiku koostatud analüüsi jaoks, ning seda ei või siduda kliendi nimel täidetud tehingute arvu ega väärtusega.
 
-(4) Analüüsimaksete konto kasutamisel esitab investeerimisühing enne investeerimisteenuse osutamist kliendile teabe eelarves analüüsidele ettenähtud vahendite ja kliendilt nõutava hinnangulise analüüsitasu kohta ning üks kord aastas teabe kliendi kogukulu kohta seoses kolmanda isiku analüüsidega.
+(4) Analüüsimaksete konto kasutamisel esitab investeerimisühing enne investeerimisteenuse osutamist kliendile teabe eelarves analüüsidele ettenähtud vahendite ja kliendilt nõutava hinnangulise analüüsitasu kohta ning üks kord aastas teabe investeerimisühingu kogukulu kohta seoses kolmanda isiku analüüsidega.
 
-(5) Investeerimisühing esitab kliendi või inspektsiooni nõudmisel kokkuvõtte analüüsimaksete kontolt rahastatud analüüside koostajate ja määratud perioodil neile teostatud maksete kogusumma kohta, investeerimisühingu saadud hüvede ja teenuste, kontolt tehtud maksete ja investeerimisühingu seatud eelarve suhte ning tasu tagastamise või järgmisse perioodi ülekandmise kohta juhul, kui kontol on vahendite ülejääk.
+(5) Investeerimisühing, kes otsustab maksta korralduste täitmise teenuse ja analüüsi eest eraldi ning on kasutusele võtnud analüüsimaksete konto, esitab kliendi või inspektsiooni nõudmisel kõik järgmised andmed:
 
-(6) Kui investeerimisühing kogub kliendilt nõutavat analüüsitasu koos tehingu vahendustasuga, toob investeerimisühing analüüsitasu eraldi välja.
+- 1) analüüsimaksete kontolt rahastatud analüüside koostajate loetelu;
 
-(7) Saadud analüüsitasude kogusumma ei või ületada analüüsimaksete eelarvet.
+- 2) kindlaks määratud perioodil käesoleva lõike punktis 1 nimetatud analüüside koostajatele tehtud maksete kogusumma;
 
-(8) Investeerimisühing määrab kokkuleppel kliendiga analüüsimaksete eelarvel põhineva analüüsitasu ja selle nõudmise sageduse aasta kohta. Analüüsimaksete eelarvet võib suurendada üksnes pärast klientide sellisest kavatsusest selget teavitamist. Investeerimisühing kehtestab korra, mille kohaselt investeerimisühing maksab arvestusperioodi lõpus analüüsimaksete konto ülejäägi kliendile tagasi või tasaarvestab selle järgmise perioodi eelarve alusel kindlaks määratud analüüsitasu arvelt.
+- 3) käesoleva lõike punktis 1 nimetatud analüüsi koostajatelt investeerimisühingule antud hüved ja osutatud teenused;
 
-(9) Analüüsimaksete eelarvet haldab üksnes investeerimisühing. Eelarve põhineb investeerimisühingu hinnatud mõistlikul vajadusel kolmanda isiku analüüside järele. Analüüsimaksete eelarvest kolmanda isiku koostatud analüüside ostmiseks vahendite eraldamisel rakendab investeerimisühing kohast kontrolli ja investeerimisühingu juhtide järelevalvet, et tagada eelarve haldamine ning kasutamine kliendi parimatest huvidest lähtuval viisil. Sellise kontrolli tegemiseks säilitab investeerimisühing muu hulgas analüüsi koostajatele analüüsi eest tehtud makseid tõendavad andmed ning selgituse selle kohta, kuidas makstavad summad käesoleva paragrahvi lõike 2 punktis 3 nimetatud kvaliteedikriteeriumeid arvesse võttes kindlaks määrati. Investeerimisühingul on keelatud kasutada analüüsimaksete eelarvet ja analüüsimaksete kontot investeerimisühingu koostatud analüüside rahastamiseks.
+- 4) analüüsimaksete kontolt tehtud maksete kogusumma võrdlus investeerimisühingu selleks perioodiks kehtestatud analüüsi eelarvega ja nimetatud kontol oleva vahendite ülejäägi korral teave vahendite tagastamise või järgmisse perioodi ülekandmise kohta.
+
+(6) Käesoleva paragrahvi lõikes 5 nimetatud investeerimisühing esitab iga analüüsitasu kogumise korra kohta eraldi analüüsitasu ning ta peab täielikult täitma käesoleva paragrahvi lõigetes 2 ja 4 sätestatud tingimusi.
+
+(7) Käesoleva paragrahvi lõikes 5 nimetatud investeerimisühingu saadud analüüsitasude kogusumma ei või ületada tema koostatud analüüsi eelarvet.
+
+(8) Käesoleva paragrahvi lõikes 5 nimetatud investeerimisühing määrab kokkuleppel kliendiga analüüsi eelarvel põhineva analüüsitasu ja selle nõudmise sageduse aasta kohta. Analüüsi eelarvet võib suurendada üksnes pärast klientide sellisest kavatsusest selget teavitamist. Investeerimisühing kehtestab korra, mille kohaselt investeerimisühing maksab arvestusperioodi lõpus analüüsimaksete konto ülejäägi kliendile tagasi või tasaarvestab selle järgmise perioodi eelarve alusel kindlaks määratud analüüsitasu arvelt.
+
+(9) Käesoleva paragrahvi lõikes 5 nimetatud investeerimisühing vastutab ainuisikuliselt analüüsi eelarve haldamise eest. Analüüsi eelarve põhineb kolmanda isiku koostatud analüüsi vajaduse mõistlikul hindamisel. Analüüsi eelarvest kolmanda isiku koostatud analüüside ostmiseks vajalike vahendite eraldamisel rakendab investeerimisühing kontrolli ja investeerimisühingu juhtide järelevalvet, mida peetakse objektiivselt kohaseks, et tagada eelarve haldamine ja kasutamine kliendi parimates huvides. Sellise kontrolli tegemiseks säilitab investeerimisühing muu hulgas analüüsi koostajatele analüüsi eest tehtud makseid tõendavad andmed ja andmed selle kohta, kuidas makstavad summad käesoleva paragrahvi lõike 11¹ esimeses lauses nimetatud kvaliteedikriteeriume arvesse võttes kindlaks määrati. Investeerimisühingul on keelatud kasutada analüüsi eelarvet ja analüüsimaksete kontot investeerimisühingu koostatud analüüside rahastamiseks.
 
 (10) Analüüsimaksete konto haldamise võib edasi anda kolmandale isikule tingimusel, et see lihtsustab kolmanda isiku koostatud analüüside ostu ja analüüsi koostajale tasu maksmist põhjendamatu viivituseta investeerimisühingu nimel ja korraldusel.
 
-(11) Investeerimisühing kehtestab ja avaldab klientidele käesoleva paragrahvi lõike 1 punktis 2 nimetatud analüüsi kvaliteedi hindamise kriteeriumide määramise korra, selgitades muu hulgas, kuivõrd võib analüüsimaksete kontolt rahastatud kolmanda isiku analüüsidest kliendi portfellile kasu olla, võttes vajaduse korral arvesse eri tüüpi väärtpaberiportfellidele rakendatavaid investeerimisstrateegiaid ja investeerimisühingu meetodeid analüüsiga seotud kulude õiglaseks jaotamiseks erinevate klientide väärtpaberiportfellide vahel.
+(11) [Kehtetu]
+
+(11¹) Olenemata sellest, kuidas investeerimisühing tasub korralduste täitmise teenuse ja analüüsi eest, põhineb käesoleva paragrahvi lõike 1 punktis 3 nimetatud iga-aastane analüüsi hindamine usaldusväärsetel kvaliteedikriteeriumidel, mis võimaldavad investeerimisühingul objektiivselt hinnata analüüsi kvaliteeti, kasutatavust ja väärtust ning seda, kuidas see analüüs aitab kaasa paremate investeerimisotsuste tegemisele. Investeerimisühing võtab kasutusele vajalikud meetmed, kui hindamised näitavad analüüsi kvaliteedi, kasutatavuse või väärtuse puudumist või kui analüüs ei aita kaasa paremate investeerimisotsuste tegemisele.
 
 (12) Investeerimisühing määrab kindlaks eraldi tasu väärtpaberiga seotud korralduse täitmise teenuse osutamise eest, milles kajastab üksnes korralduse täitmisega seotud kulud. Investeerimisühingu poolt lepinguriigi investeerimisühingule antud tasu hüve või osutatud teenuse eest või lepinguriigi investeerimisühingult saadud tasu hüve või teenuse eest määratakse kindlaks eraldi, sealjuures ei tohi sellise hüve andmine, teenuse osutamine ega tasu nende eest sõltuda korralduse täitmise tasu maksmise tasemest ega olla sellest mõjutatud.
 
-(13) Erandina võib investeerimisühing, kes osutab kliendile väärtpaberiportfelli valitsemise või muid investeerimis- või kõrvalteenuseid, tellida kolmandalt isikult analüüse ilma käesoleva paragrahvi lõigetes 1–12 sätestatud nõudeid arvestamata, kui on täidetud järgmised tingimused:
+(13) [Kehtetu]
 
-- 1) investeerimisühing ja analüüsi koostaja on enne korralduste täitmist või analüüside koostamist sõlminud lepingu, milles on kindlaks määratud, milline osa korralduste täitmise ja analüüside eest makstud kombineeritud tasudest või ühismaksetest on analüüsiga seostatav;
-
-- 2) investeerimisühing teavitab klienti analüüse koostavale kolmandale isikule korralduste täitmise ja analüüside eest tehtud ühismaksetest;
-
-- 3) analüüsid, mille eest makstakse kombineeritud tasu või tehakse ühismakse, puudutavad emitente, kelle turukapitalisatsioon analüüsi koostamisele eelnenud 36 kuu jooksul ei ületa ühte miljardit eurot, lähtudes aastalõpunoteeringutest majandusaastatel, mil nad on või olid noteeritud, või omakapitalist majandusaastatel, mil nad ei ole või neid ei olnud noteeritud.
-
-(14) Analüüs käesoleva paragrahvi tähenduses on uurimismaterjal või teenus:
+(14) Analüüs käesoleva paragrahvi ja käesoleva seaduse § 85⁸ tähenduses on analüüsimaterjal või teenus:
 
 - 1) mis on seotud ühe või mitme väärtpaberi või muu varaga või väärtpaberi emitentide või potentsiaalsete emitentidega või mis on tihedalt seotud konkreetse tööstusharu või turuga, nii et see annab teavet selle tööstusharu või turu väärtpaberite, varade või emitentide kohta;
 
 - 2) milles otseselt või kaudselt soovitatakse investeerimisstrateegiat ning milles esitatakse põhjendatud arvamus väärtpaberi või vara praeguse või tulevase väärtuse või hinna kohta või mis sisaldab analüüsi ja algupäraseid seisukohti ning uue või olemasoleva teabe põhjal tehtud järeldusi, mida võidakse kasutada investeerimisstrateegia kujundamisel ning mis võib olla asjakohane ja anda lisaväärtust otsustele, mille investeerimisühing teeb analüüsi eest maksvate klientide nimel.
+
+(15) Käesoleva paragrahvi ja käesoleva seaduse § 85⁸ tähenduses ei käsitata analüüsina kauplemiskommentaare ega muid sihipäraseid kauplemise nõustamise teenuseid, mis on lahutamatult seotud väärtpaberitehingu tegemisega.

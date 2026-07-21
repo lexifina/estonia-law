@@ -30,7 +30,7 @@
 
 - 9) järelevalvet teostava isiku, organi ja organi liikme õigused ning kohustused järelevalve teostamisel, samuti valimise või määramise alused, tingimused ja kord;
 
-- 10) leppetrahvid käesoleva seaduse, selle alusel kehtestatud õigusakti ja reglemendi rikkumise eest;
+- 10) õiguskaitsevahendid, sealhulgas leppetrahvid käesoleva seaduse ning selle alusel kehtestatud õigusakti ja reglemendi rikkumise eest, samuti nende rakendamise vaidlustamise kord ning õiguskaitsevahendite rakendamise avalikustamine korraldaja poolt;
 
 - 11) garantiifondiga seonduv, kui reguleeritud turul on garantiifond.
 

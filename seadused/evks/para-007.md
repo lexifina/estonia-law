@@ -6,13 +6,15 @@
 
 - 1) reguleeritud turul kaubeldavate aktsiate omajate, üle 10 protsendi aktsiatega määratud hääli omavate aktsiate omajate ja registris registreeritud osaühingute osade omajate kohta – kõigil isikutel;
 
-- 2) käesoleva lõike punktis 1 nimetamata väärtpaberite omajate kohta – emitendil ja isikutel, kellel on selleks õigustatud huvi.
+- 2) käesoleva lõike punktis 1 nimetamata väärtpaberite omajate kohta – emitendil, emitendi agendil ja isikutel, kellel on selleks õigustatud huvi.
 
-(2¹) Käesoleva paragrahvi lõikes 2 nimetatud emitendil on õigus teada saada väärtpaberi omaja aadress ja teised väärtpaberi omaja väärtpaberikonto kohta registrisse kantud kontaktandmed.
+(2¹) Käesoleva paragrahvi lõikes 2 nimetatud emitendil ja emitendi agendil on õigus teada saada väärtpaberi omaja aadress ja teised väärtpaberi omaja väärtpaberikonto kohta registrisse kantud kontaktandmed.
 
-(3) Käesoleva seaduse § 5 lõigetes 4 ja 5 ning § 5¹ lõikes 4 sätestatud andmetega võib tutvuda, neist väljavõtteid saada või nende kohta registripidajaga kokkulepitud andmeturvameetmetel ning arvutivõrgul põhineva andmevahetussüsteemi abil päringuid teha:
+(2²) Emitendi agendil on käesoleva paragrahvi lõike 2 punktis 2 ja lõikes 2¹ sätestatud õigus üksnes ulatuses, mis on vajalik selle väärtpaberi emitendiga sõlmitud lepingu või emitendi agendile õigusaktidega pandud kohustuste täitmiseks.
 
-- 1) väärpaberikonto omaja või tema poolt selleks volitatud isik;
+(3) Käesoleva seaduse § 5 lõigetes 4–6 ning § 5¹ lõikes 4 sätestatud andmetega võib tutvuda, neist väljavõtteid saada või nende kohta registripidajaga kokkulepitud andmeturvameetmetel ning arvutivõrgul põhineva andmevahetussüsteemi abil päringuid teha:
+
+- 1) väärpaberikonto omaja või tema poolt selleks volitatud isik, samuti väärtpaberikonto omaja varahooldusõigust teostav eestkostja või tema poolt selleks volitatud isik;
 
 - 2) asutus, kes seaduse alusel teostab riiklikku järelevalvet;
 
