@@ -8,11 +8,13 @@
 
 - 3) füüsilisest isikust ettevõtja meediateenuse osutaja tähenduses;
 
-- 4) lepingulistes suhetes mis tahes meediateenuse osutajaga;
+- 4) mis tahes meediateenuse osutaja juures töölepingu või muu sellesarnase lepingulise suhte alusel juhtival ametikohal ega viisil, mis võimaldab osaleda selle tegevust, programmi või toimetuslikku sisu puudutavate otsuste tegemisel või nende sisulisel suunamisel;
 
 - 5) meediateenuse osutaja osanik, aktsionär ega liige;
 
-- 6) Vabariigi Valitsuse liige.
+- 6) Vabariigi Valitsuse liige;
+
+- 7) Eestis registreeritud erakonna juhtorgani liige, kui ta on käesoleva seaduse § 14 lõike 1 punktis 2 nimetatud asjatundja.
 
 (2) Nõukogu liikme volitused lõpevad ennetähtaegselt:
 
