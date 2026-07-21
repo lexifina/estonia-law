@@ -1,3 +1,3 @@
-# § 31. Turismiseaduse muutmine
+# § 31.
 
-Turismiseaduse § 15² lõike 1 sissejuhatavas lauseosas asendatakse tekstiosa „tarbijakaitseseaduse §-s 22” tekstiosaga „seadme ohutuse seaduse §-s 12”.
+[Käesolevast tekstist välja jäetud.]
