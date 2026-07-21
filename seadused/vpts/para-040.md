@@ -14,4 +14,8 @@
 
 (7) Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 artikli 1 lõigetes 2 ja 5 nimetatud investeerimisühingute puhul teostatakse järelevalvet Euroopa Parlamendi ja nõukogu direktiivi 2013/36/EL, mis käsitleb krediidiasutuste tegevuse alustamise tingimusi ning krediidiasutuste ja investeerimisühingute usaldatavusnõuete täitmise järelevalvet, millega muudetakse direktiivi 2002/87/EÜ ning millega tunnistatakse kehtetuks direktiivid 2006/48/EÜ ja 2006/49/EÜ (ELT L 176, 27.06.2013, lk 338–436), VII ja VIII jaotise kohaste usaldatavusnõuete täitmise üle vastavalt sama määruse artikli 1 lõike 2 teisele lõigule ja artikli 1 lõike 5 kolmandale lõigule.
 
+(7¹) Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 artiklis 7 nimetatud juhul kohaldatakse käesoleva seaduse § 79² lõikeid 2–11, §-e 79³ ja 79⁴, § 82² lõikeid 3–8, §-e 83³ ja 110², § 110³ lõiget 1 ja lõike 2 punkti 3 investeerimisühingu suhtes individuaalsel ja konsolideeritud alusel. Nimetatud sätteid ei kohaldata kolmandas riigis asutatud tütarettevõtja suhtes, kes kuulub konsolideeritud järelevalve alla, kui Euroopa Liidus asuv emaettevõtja tõendab inspektsioonile, et sätete kohaldamine on selle kolmanda riigi õigusega vastuolus.
+
 (8) Investeerimisühingu võlausaldajate nõuete rahuldamisjärkude määramisel lähtutakse krediidiasutuste seaduse §-s 131 sätestatust.
+
+(9) Kolmanda riigi konsolideerimisgrupi investeerimisühingu tegevuse suhtes kohaldatakse krediidiasutuste seaduse §-s 20⁷ sätestatut.
