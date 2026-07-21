@@ -8,11 +8,11 @@
 
 (4) Käesoleva paragrahvi lõikes 2 nimetatud konfidentsiaalse teabe ja finantsjärelevalve tulemusi kajastavate dokumentide avaldamine on lubatud:
 
-- 1) süütegu arutavale kohtule, uurimisasutusele ja prokuratuurile seoses finantsjärelevalve teostamisel avastatud tegudega, samuti finantsjärelevalve subjekti, selle juhi või töötaja tegudega, millel on süüteo tunnused;
+- 1) uurimisasutusele või prokuratuurile seoses kriminaalmenetluse läbiviimisega või rahvusvahelise kriminaalmenetlusalase koostöö taotluse täitmisega, samuti seoses finantsjärelevalve teostamisel avastatud tegudega, millel on süüteo tunnused;
 
 - 1¹) olemasoleva teabe ulatuses julgeolekuasutusele julgeolekuasutuste seaduse §-s 6 ja § 7 lõikes 1 sätestatud ülesannete täitmiseks kuritegude ennetamisel ja tõkestamisel ning riigisaladuse ja salastatud välisteabe seaduses nimetatud julgeolekukontrolli teostamiseks;
 
-- 2) halduskohtule finantsjärelevalve teostamisega seotud asjades;
+- 2) kohtule finantsjärelevalvega seotud süüteo- või haldusasjades;
 
 - 3) Euroopa järelevalveasutuse, Euroopa Komisjoni, Euroopa Süsteemsete Riskide Nõukogu, Euroopa Keskpankade Süsteemi kuuluva keskpanga, Euroopa Keskpanga, maksesüsteemide üle järelevalvet teostava asutuse ja Eesti Panga töötajale ning Rahandusministeeriumi ametnikule, kui see on vajalik tema töö- või teenistusülesande täitmiseks, tingimusel, et ta on seaduse alusel kohustatud hoidma äri- või ametisaladust;
 
@@ -34,7 +34,9 @@
 
 - 12) Rahapesu Andmebüroole rahapesu ja terrorismi rahastamise tõkestamise seadusest tulenevate ülesannete täitmiseks vajalikus ulatuses;
 
-- 13) Riigi Infosüsteemi Ametile Euroopa Parlamendi ja nõukogu määruses (EL) 2022/2554 ja käesoleva seaduse §-s 47¹¹ sätestatud koostöö ulatuses.
+- 13) Riigi Infosüsteemi Ametile Euroopa Parlamendi ja nõukogu määruses (EL) 2022/2554 ja käesoleva seaduse §-s 47¹¹ sätestatud koostöö ulatuses;
+
+- 14) Maksu- ja Tolliametile krediidiasutuse või tema filiaali üle riikliku järelevalve teostamiseks ning isikute kontrollimiseks maksukorralduse seaduses sätestatud ulatuses.
 
 (4¹) Inspektsioonil on õigus konfidentsiaalset teavet edastada välisriigi finantsjärelevalve asutusele, välisriigi muule pädevale asutusele või isikule üksnes juhul, kui konfidentsiaalse teabe saajal lasub kohustus hoida saadud teavet konfidentsiaalsena ja see teave on vajalik finantsjärelevalve teostamiseks. Lepinguriigi keskpangale või muule pädevale asutusele võib edastada konfidentsiaalset teavet, mis on vajalik tema ülesannete täitmiseks, sealhulgas teavet, mis on vajalik rahanduspoliitika teostamiseks, likviidsusküsimuste lahendamiseks, makse- ja arveldussüsteemide toimimiseks ning muudel eesmärkidel selle lepinguriigi finantssüsteemi stabiilsuse tagamiseks.
 
@@ -59,6 +61,8 @@
 (4⁶) Teise lepinguriigi pädevalt järelevalveasutuselt või Euroopa Keskpangalt saadud teavet võib avaldada Riigikontrollile üksnes teabe edastanud asutuse selgesõnalisel nõusolekul ja üksnes eesmärkidel, millega see asutus on nõustunud.
 
 (4⁷) Käesoleva paragrahvi lõikes 2 nimetatud konfidentsiaalse teabe ja finantsjärelevalve tulemusi kajastavate dokumentide avaldamine hädaolukorra seaduse alusel tegutsevatele asutustele ja isikutele ning Riigikantseleile on lubatud, kui see on vajalik nimetatud seadusest tulenevate ülesannete täitmiseks, kusjuures need asutused ja isikud peavad hoidma järelevalvelise teabe konfidentsiaalsust käesoleva seaduse § 34 kohaselt.
+
+(4⁸) Inspektsioon võib edastada Maksu- ja Tolliametile krediidiasutuse ja tema filiaali üle riikliku järelevalve teostamiseks ning isikute kontrollimiseks maksukorralduse seaduses sätestatud ulatuses teise lepinguriigi pädevalt järelevalveasutuselt saadud konfidentsiaalset teavet ainult asjaomase teise lepinguriigi pädeva järelevalveasutuse selgesõnalisel nõusolekul.
 
 (5) Inspektsioonil on õigus täielikult või osaliselt avalikustada väärteoasjas tehtud lahend või haldusakt või -leping, kui see on ette nähtud käesoleva seaduse § 2 lõikes 1 nimetatud seaduses või kui see on vajalik investorite, finantsjärelevalve subjektide klientide või avalikkuse kaitseks või finantsturu õigus- või korrapärase toimimise tagamiseks. Kogu nimetatud teave on veebilehel kättesaadav vähemalt viis aastat, kui seaduses ei ole sätestatud teisiti.
 

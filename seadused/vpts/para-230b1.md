@@ -10,9 +10,9 @@
 
 - 4) investeerimisühinguga samasse konsolideerimisgruppi kuuluvaid äriühinguid.
 
-(2) Inspektsioon teostab konsolideeritud järelevalvet või kontrollib investeerimisühingu konsolideerimisgrupi vastavust Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 artiklis 8 sätestatud kapitalitesti nõuetele (edaspidi kontrollima vastavust kapitalitestile), kui:
+(2) Inspektsioon teostab konsolideeritud järelevalvet individuaalsel alusel või kontrollib investeerimisühingu konsolideerimisgrupi vastavust Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 artiklis 8 sätestatud kapitalitesti nõuetele (edaspidi kontrollima vastavust kapitalitestile), kui:
 
-- 1) Eesti investeerimisühing on emaettevõtja;
+- 1) Eesti investeerimisühing on emaettevõtja ja ükski tema tütarettevõtjatest ei ole krediidiasutus;
 
 - 2) Eesti investeerimisühingu emaettevõtja on Eestis registreeritud investeerimisvaldusettevõtja Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 artikli 4 lõike 1 punkti 57 tähenduses või segafinantsvaldusettevõtja sama määruse artikli 4 lõike 1 punkti 58 tähenduses;
 
@@ -25,6 +25,10 @@
 (2³) Inspektsioon võib loobuda kokkuleppel teiste lepinguriikide väärtpaberiturujärelevalve asutustega järelevalve teostamisest käesoleva paragrahvi lõike 2 punktis 3 ning lõigetes 2¹ ja 2² nimetatud juhtudel, kui see on tulemusliku konsolideeritud järelevalve ja konsolideerimisgrupi kapitalitestiga seotud vastavusnõuete täitmise järelevalve seisukohast asjakohane, võttes arvesse asjaomast investeerimisühingut ja selle tegevuse olulisust Eestis. Sellisel juhul annab inspektsioon vastavad ülesanded üle mõne teise lepinguriigi väärtpaberiturujärelevalve asutusele. Inspektsioon teavitab käesoleva lõike alusel tehtud otsustest Euroopa Komisjoni ja Euroopa Pangandusjärelevalve Asutust.
 
 (2⁴) Enne käesoleva paragrahvi lõikes 2³ nimetatud järelevalveülesannete üleandmist annab inspektsioon emaettevõtjana tegutsevale investeerimisvaldusettevõtjale või segafinantsvaldusettevõtjale või asjakohasel juhul suurima bilansimahuga investeerimisühingule võimaluse esitada kavandatava järelevalveülesannete üleandmise otsuse kohta oma seisukoht.
+
+(2⁵) Inspektsioon teostab käesoleva paragrahvi lõikes 2 nimetatud konsolideeritud järelevalvet juhul, kui krediidiasutuste seaduse § 13⁷ lõikes 3 ei ole sätestatud teisiti.
+
+(2⁶) Inspektsioon kogub andmeid järelevalve teostamiseks Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 435 lõike 2 punkti c alusel, edastab kogutud andmeid Euroopa Pangandusjärelevalve Asutusele ja kasutab neid selleks, et hinnata mitmekesisuse põhimõtete rakendamist.
 
 (3) Kui ükski tütarettevõtjast investeerimisühing ei asu lepinguriigis, kus asub tema konsolideerimisgrupi emaettevõtja, teostab konsolideeritud järelevalvet selle lepinguriigi väärtpaberiturujärelevalve asutus, kes andis välja tegevusloa kõige suurema bilansimahuga tütarettevõtjast investeerimisühingule, kui selle lepinguriigi väärtpaberiturujärelevalve asutusega ei ole teisiti kokku lepitud. Suurema bilansimahu arvutamiseks liidetakse kõikide samasse konsolideerimisgruppi kuuluvate ja sama väärtpaberiturujärelevalve asutuse väljastatud tegevusloa alusel tegutsevate investeerimisühingute bilansimahud.
 
@@ -41,3 +45,5 @@
 (8) Kui investeerimisühing kuulub finantskonglomeraati krediidiasutuste seaduse § 110¹ tähenduses, teostatakse täiendavat järelevalvet investeerimisühingu kui finantskonglomeraadi üksuse üle vastavalt krediidiasutuste seaduse 9¹. peatükis sätestatule.
 
 (9) [Kehtetu]
+
+(10) Inspektsioon arvestab järelevalve teostamisel investeerimisühingu tegevuse iseloomu, keerukust, ulatust ja olulisust ning sellele vastavate riskide hajutamise ja maandamise mehhanismide mõju, riskide geograafilist paiknemist ja investeerimisühingu ärimudelit.

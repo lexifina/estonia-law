@@ -16,7 +16,7 @@
 
 - 1) nende riskide juhtimiseks ja kontrollimiseks, mille puhul osutuvad krediidiasutuse kasutatavad krediidiriski maandamise meetodid prognoositust vähem efektiivseks;
 
-- 2) riskide kontsentreerumise juhtimiseks ja kontrollimiseks, sealhulgas kliendi, keskse vastaspoole omavahel seotud isikute, majandussektori, geograafilise regiooni, tagatise emitendi, tegevuse või toote puhul ning riskide kontsentreerumise puhul krediidiriski maandamise meetodite rakendamise juhtimiseks ja kontrollimiseks;
+- 2) riskide kontsentreerumise juhtimiseks ja kontrollimiseks, sealhulgas kliendi, keskse vastaspoole omavahel seotud isikute, majandussektori, geograafilise regiooni, tagatise emitendi, tegevuse, toote või krüptovara puhul ning riskide kontsentreerumise puhul krediidiriski maandamise meetodite rakendamise juhtimiseks ja kontrollimiseks;
 
 - 3) väärtpaberistamise tehingutest, mille suhtes krediidiasutus on investor, laenude algne väljastaja või tehingu korraldaja, tulenevate riskide, kaasa arvatud maineriski majandusliku sisu õigeks kajastamiseks, hindamiseks, juhtimiseks ja kontrollimiseks;
 
@@ -26,7 +26,7 @@
 
 - 4¹) tururiski tuvastamiseks, hindamiseks ja juhtimiseks, sealhulgas võimaliku likviidsuspuudujäägi käsitlemiseks lühikese riskipositsiooni tähtpäeva saabumisel enne pika riskipositsiooni tähtpäeva;
 
-- 5) operatsiooniriski, sealhulgas tegevuse edasiandmisest tulenevate riskide ning väikese esinemistõenäosusega suure potentsiaalse kahjuga juhtumite juhtimiseks ja kontrollimiseks;
+- 5) operatsiooniriski, sealhulgas Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktis 52b määratletud mudeliriski, tegevuse edasiandmisest tingitud riskide, otseste ja kaudsete krüptovarade riskipositsioonide ja krüptovarateenuse osutajatega seotud riskipositsioonide ning väikese esinemistõenäosusega suure võimaliku kahjuga juhtumite juhtimiseks ja kontrollimiseks;
 
 - 6) likviidsuse ja finantseerimise juhtimiseks ja kontrollimiseks ning likviidsusriski tuvastamiseks, mõõtmiseks, juhtimiseks ja jälgimiseks, et tagada pidev likviidsuse planeerimine ning alternatiivsed finantseerimisallikad.
 
@@ -46,6 +46,14 @@
 
 (3¹⁰) Krediidiasutus peab laenuportfelle piisavalt hajutama, arvestades oma sihtturge ja krediidistrateegiat.
 
+(3¹¹) Krediidiasutus peab hindama krüptovara riskipositsiooni, mida ta kavatseb võtta, ning olemasolevate protsesside ja menetluste piisavust nii vastaspoole kui ka konkreetse tururiski juhtimiseks ning teavitama Finantsinspektsiooni sellistest hindamistest. Juhul kui krüptovaral ei ole tuvastatavat emitenti, peab krediidiasutus kontsentratsiooniriski arvestamise korral võtma aluseks sarnaste omadustega krüptovara riskipositsioonide käsitluse.
+
+(3¹²) Finantsinspektsioon vaatab üle sisemudeli kasutamise heakskiitmise tingimused ja kehtestab asjakohased meetmed mudeli parandamiseks, kui tururiski sisemudelit kasutava krediidiasutuse testimise tulemused või kasumi ja kahjumi päritolu testi tulemused näitavad, et sisemudel ei ole enam piisavalt täpne.
+
+(3¹³) Krediidiasutus peab välja töötama konkreetsed kavad ja mõõdetavad eesmärgid kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) nr 648/2012 artikli 7a nõuetega, et jälgida ja käsitleda kontsentratsiooniriski, mis tuleneb riskipositsioonidest selliste kesksete vastaspoolte suhtes, kes pakuvad ühes või mitmes lepinguriigis süsteemselt olulisi teenuseid.
+
 (4) Krediidiasutuse juhatus on kohustatud viivitamatult teatama Finantsinspektsioonile kõigist asjaoludest, mis võivad oluliselt mõjutada krediidiasutuse või temaga samasse konsolideerimisgruppi kuuluvate äriühingute finantsseisundit.
 
 (5) Krediidiasutus peab kõigi oluliste äriprotsesside kohta välja töötama talitluspidevuse plaani majandustegevuse taastamise ja jätkuvuse tagamiseks. Nimetatud talitluspidevuse plaan tuleb regulaarselt üle vaadata, seda testida ja vajaduse korral uuendada.
+
+(6) Krüptovarana käsitatakse käesolevas seaduses Euroopa Parlamendi ja nõukogu määruse (EL) 2023/1114 artikli 3 lõike 1 punktis 5 määratletud krüptovara, mis ei ole keskpanga digiraha.

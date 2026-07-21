@@ -4,7 +4,15 @@
 
 (2) Valdkonna eest vastutav minister võib määrusega kehtestada täiendavad aruannete ja teabe avalikustamise nõuded.
 
-(2¹) Finantsinspektsioon võib nõuda Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 8. osas sätestatud teabe avaldamist sagedamini kui kord aastas ja otsustada selle avaldamise tähtajad.
+(2¹) Finantsinspektsioon võib teabe avalikustamiseks:
+
+- 1) nõuda krediidiasutuselt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 VIII osas sätestatud teabe avaldamist tihedamini, kui on sätestatud sama määruse artiklites 433–433c;
+
+- 2) määrata krediidiasutustele tähtaja sellise teabe esitamiseks, mis avaldatakse Euroopa Pangandusjärelevalve Asutuse kesksel veebilehel;
+
+- 3) nõuda krediidiasutuselt teabe avaldamist lisaks käesoleva lõike punktis 2 nimetatud veebilehele spetsiifilistes veebiväljaannetes ja kanalites.
+
+(2²) Käesoleva paragrahvi lõike 2¹ punktis 2 nimetatud tähtaja määramist ei kohaldata väikeste ja mittekeerukate krediidiasutuste suhtes.
 
 (3) Krediidiasutus on kohustatud avalikustama raamatupidamise vahearuanded kahe kuu jooksul pärast vastava aruandeperioodi lõppu.
 

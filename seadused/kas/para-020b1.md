@@ -8,7 +8,7 @@
 
 - 3) filiaali aadress lepinguriigis;
 
-- 4) andmed filiaali juhatajate kohta. Nimetatud andmed esitatakse vastavalt käesoleva seaduse § 48 lõikes 7 sätestatule.
+- 4) andmed filiaali juhataja kohta vastavalt käesoleva seaduse § 48¹ lõigetes 6 ja 7 sätestatule.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud dokumendid esitatakse eesti keeles koos ametliku tõlkega selle lepinguriigi ametlikku keelde või ühte ametlikest keeltest, kus krediidiasutus soovib filiaali asutada.
 

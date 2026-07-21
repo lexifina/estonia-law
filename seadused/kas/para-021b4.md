@@ -6,7 +6,7 @@
 
 - 2) filiaali aadress;
 
-- 3) andmed filiaali juhatajate kohta vastavalt käesoleva seaduse § 48 lõikes 7 sätestatule.
+- 3) andmed filiaali juhatajate kohta vastavalt käesoleva seaduse § 48¹ lõigetes 6 ja 7 sätestatule.
 
 (2) Finantsinspektsioon teavitab käesoleva paragrahvi lõikes 1 nimetatud andmete ja dokumentide saamisest viivitamata lepinguriigi finantsjärelevalve asutust. Finantsinspektsioon võib vajaduse korral teha kahe kuu jooksul käesoleva paragrahvi lõikes 1 nimetatud andmete saamisest arvates otsuse, millega määrab avalikes huvides rakendatavad nõuded, mida krediidiasutus peab Eestis järgima. Finantsinspektsioon teeb oma otsuse lepinguriigi finantsjärelevalve asutusele viivitamata teatavaks.
 

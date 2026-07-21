@@ -10,7 +10,7 @@
 
 - 4) tütarettevõtjast krediidiasutuse või filiaali tegevuskava, kavandatava tegevuse üksikasjalik kirjeldus, organisatsiooni struktuuri kirjeldus ja suhted asutava krediidiasutusega;
 
-- 5) andmed tütarettevõtjast krediidiasutuse juhtide või filiaali juhataja kohta. Nimetatud andmed esitatakse vastavalt käesoleva seaduse § 48 lõike 7 nõuetele. Filiaali juhataja peab vastama käesoleva seadusega juhatuse esimehele esitatud nõuetele;
+- 5) andmed tütarettevõtjast krediidiasutuse juhi või filiaali juhataja kohta vastavalt käesoleva seaduse § 48¹ lõigetes 6 ja 7 sätestatule;
 
 - 6) andmed tütarettevõtjast krediidiasutuses olulist osalust omavate aktsionäride kohta vastavalt käesoleva seaduse §-s 30 esitatud nõuetele.
 

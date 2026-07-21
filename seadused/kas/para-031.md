@@ -2,11 +2,11 @@
 
 (1) Finantsinspektsioonil on õigus määrata omandajale tähtaeg, mille jooksul tal on õigus olulist osalust omandada, seda suurendada või muuta pank kontrollitavaks äriühinguks. Finantsinspektsioon võib ettenähtud tähtaega pikendada, kuid tähtaeg ei või ületada kokku 12 kuud. Omandaja on kohustatud nimetatud tähtaja jooksul teavitama olulise osaluse omandamise, selle suurendamise või panga kontrollitavaks äriühinguks muutmise tehingu teostamisest või teostamata jätmise otsusest viivitamata Finantsinspektsiooni.
 
-(2) Olulise osaluse võib omandada, seda suurendada või panga kontrollitavaks äriühinguks muuta, kui Finantsinspektsioon ei keela oma ettekirjutusega olulise osaluse omandamist, selle suurendamist või panga kontrollitavaks äriühinguks muutmist, lähtudes käesoleva seaduse §-s 30¹ ja käesoleva paragrahvi lõikes 3 sätestatust.
+(2) Olulise osaluse võib omandada, seda suurendada või panga kontrollitavaks äriühinguks muuta, kui Finantsinspektsioon ei keela oma ettekirjutusega olulise osaluse omandamist, selle suurendamist või panga kontrollitavaks äriühinguks muutmist, lähtudes käesoleva seaduse §-s 30¹ ja käesoleva paragrahvi lõikes 3 sätestatust ning rahapesu kontrolli funktsiooni täitjalt käesoleva seaduse § 30¹ lõike 4¹ alusel saadud arvamusest.
 
 (3) Finantsinspektsioon võib oma ettekirjutusega keelata olulise osaluse omandamise ja suurendamise ning panga kontrollitavaks äriühinguks muutmise, kui:
 
-- 1) omandaja ei vasta käesoleva seaduse §-s 29¹ sätestatud nõuetele;
+- 1) omandaja ei vasta käesolevas seaduses sätestatud nõuetele, sealhulgas kui omandaja asub rahapesu ja terrorismi rahastamise tõkestamise seaduse § 3 punktis 18 nimetatud suure riskiga kolmandas riigis või sellises kolmandas riigis, mille suhtes kohaldatakse Euroopa Liidu piiravaid meetmeid, ning kui see mõjutab kavandava omandaja suutlikkust rakendada rahapesu ja terrorismi rahastamise tõkestamise korra nõuete täitmiseks nõutavaid tavasid ja protsesse;
 
 - 2) omandaja ei ole ettenähtud tähtpäevaks Finantsinspektsioonile esitanud käesoleva seadusega ettenähtud või Finantsinspektsiooni poolt käesoleva seaduse alusel nõutud andmeid või dokumente;
 

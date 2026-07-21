@@ -22,13 +22,13 @@
 
 - 6) krediidiasutuse juhatuse esimehe ja juhatuse liikmete valimine ja tagasikutsumine;
 
-- 7) krediidiasutuse siseauditi üksuse juhi ametisse nimetamine ja vabastamine ning siseauditi üksuse juhi ettepanekul siseauditi üksuse töötajate ametisse nimetamine ja vabastamine;
+- 7) krediidiasutuse sisekontrollifunktsioonide täitmist juhtivate isikute ametisse nimetamine ja ametist vabastamine ning siseauditi üksuse juhi ettepanekul üksuse töötajate ametisse nimetamine ja ametist vabastamine;
 
 - 8) krediidiasutuse sisemise kapitali ja likviidsuse piisavuse hindamisest lähtuvate peamiste finantsnäitajate, sealhulgas tulude, kulude, kasumi ja rahavoogude prognooside kinnitamine konsolideeritud alusel;
 
 - 9) välisriigis filiaalide asutamise ja sulgemise otsustamine;
 
-- 10) krediidikomitee tegevuse üldpõhimõtete ja pädevuse kinnitamine;
+- 10) auditikomitee, krediidikomitee, riskikomitee, nomineerimiskomitee ning töötasukomitee pädevuse, õiguste ja tegevuspõhimõtete kinnitamine;
 
 - 11) tehingute, mis väljuvad krediidiasutuse igapäevase majandustegevuse raamidest, tegemise otsustamine;
 

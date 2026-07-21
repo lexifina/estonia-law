@@ -16,6 +16,10 @@
 
 - 7) fondivalitseja sise-eeskirjad.
 
+- 8) Konkurentsiameti otsus koondumiseks loa andmise kohta, kui kohustus seda taotleda tuleneb konkurentsiseadusest, või ühendava fondivalitseja kinnitus, et ta on taotlenud Konkurentsiametilt koondumiseks luba ning on selle saanud konkurentsiseaduse § 27 lõike 5 alusel;
+
+- 9) Tarbijakaitse ja Tehnilise Järelevalve Ameti otsus välisinvesteeringu loa andmise kohta, kui kohustus seda taotleda tuleneb välisinvesteeringu usaldusväärsuse hindamise seadusest, või ühendava fondivalitseja kinnitus, et ta on taotlenud Tarbijakaitse ja Tehnilise Järelevalve Ametilt välisinvesteeringu luba ning on selle saanud sama seaduse § 11 lõike 1 kohaselt.
+
 (2) Kui ühinemine toob kaasa fondivalitseja valitsetava avaliku fondi tingimuste või põhikirja muutmise, esitab ühendav fondivalitseja ka käesoleva seaduse §-s 37 nimetatud andmed ja dokumendid.
 
 (3) Kui fondivalitseja ühineb uue fondivalitseja asutamise teel, tuleb taotlusele lisada käesoleva seaduse §-s 313 nimetatud avaldus, andmed ja dokumendid fondivalitseja tegevusloa taotlemiseks.

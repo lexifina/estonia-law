@@ -4,7 +4,7 @@
 
 (2) Käesolevas jaos sätestatut kohaldatakse ka juhul, kui isik omandab mõne muu sündmuse tõttu või tehingu tulemusel pangas olulise osaluse või tema osalus suureneb üle 20, 30 või 50 protsendi panga aktsiakapitalist või aktsiatega esindatud häälte arvust või kui pank muutub selle sündmuse või tehingu tõttu tema kontrollitavaks äriühinguks. Sellisel juhul on isik kohustatud pärast panga üle kontrolli saamisest või olulise osaluse omandamisest või osaluse suurenemisest teadasaamist viivitamata teavitama Finantsinspektsiooni.
 
-(2¹) Finantsinspektsioon teavitab omandajat kirjalikult kahe tööpäeva jooksul käesoleva paragrahvi lõikes 1 või 2 nimetatud teate või lõikes 4 nimetatud lisaandmete ja -dokumentide kättesaamisest ning käesoleva seaduse §-s 30¹ sätestatud menetlustähtaja võimalikust lõppkuupäevast.
+(2¹) Finantsinspektsioon teavitab omandajat kirjalikult viivitamata, kuid hiljemalt kümnendal tööpäeval arvates käesoleva paragrahvi lõikes 1 või 2 nimetatud teate või lõikes 4 nimetatud lisaandmete ja -dokumentide kättesaamisest ning käesoleva seaduse §-s 30¹ sätestatud menetlustähtaja võimalikust lõppkuupäevast.
 
 (3) Finantsinspektsioonile teatatakse selle äriühingu nimi, milles oluline osalus omandatakse või seda suurendatakse või mis muudetakse omandaja poolt kontrollitavaks, samuti selles äriühingus omandatava osaluse suurus ning esitatakse järgmised andmed ja dokumendid:
 
@@ -26,7 +26,7 @@
 
 - 8) kinnitus, et käesoleva lõike punktis 6 nimetatud isiku puhul ei ole esinenud ega esine asjaolusid, mis seaduse kohaselt välistavad tema õiguse olla panga juht;
 
-- 9) olemasolu korral omandaja kolme viimase majandusaasta aruanded. Kui viimase majandusaasta lõppemisest on möödunud rohkem kui üheksa kuud, esitatakse auditeeritud vahearuanne majandusaasta esimese poolaasta kohta. Aruannetele tuleb lisada vandeaudiitori aruanne, kui selle koostamine on õigusaktiga ette nähtud;
+- 9) olemasolu korral omandaja kolme viimase majandusaasta aruanded;
 
 - 10) võimaluse korral füüsilisest isikust omandaja ning temaga seotud äriühingute finantsseisundi hindamiseks vajalikud reitingud ning avalikkusele mõeldud aruanded, juriidilisest isikust omandaja puhul tema ning konsolideerimisgrupi suhtes väljastatud krediidireitingud;
 
@@ -47,6 +47,8 @@
 (3¹) [Kehtetu]
 
 (3²) Finantsinspektsioonile esitatavad andmed ja dokumendid peavad olema eesti keeles. Finantsinspektsiooni nõusolekul võib nimetatud andmed ja dokumendid esitada ka mõnes muus keeles.
+
+(3³) Käesoleva paragrahvi lõike 3 punktis 9 nimetatud juhul tuleb majandusaasta aruandele lisada vandeaudiitori aruanne, kui selle koostamine on õigusaktiga ette nähtud. Kui viimase majandusaasta lõppemisest on möödunud rohkem kui üheksa kuud, esitatakse vahearuanne majandusaasta esimese poolaasta kohta. Vahearuandele tuleb teha audiitorkontroll ja lisada vandeaudiitori aruanne, kui audiitorkontrolli tegemine lõppenud majandusaasta aruandele on õigusaktiga ette nähtud.
 
 (4) Finantsinspektsioon võib kirjalikult nõuda käesoleva paragrahvi lõikes 3 nimetatud dokumentide täpsustamiseks ja kontrollimiseks lisaandmeid ja -dokumente. Sealjuures täpsustatakse, millist lisateavet tuleb Finantsinspektsioonile esitada.
 

@@ -6,7 +6,7 @@
 
 - 1) nõukogu liikme suhtes kriminaalasjas süüdimõistva kohtuotsuse jõustumise korral;
 
-- 2) käesoleva seaduse § 32 lõikes 1 või 2 või §-s 34 sätestatu rikkumise korral;
+- 2) käesoleva seaduse § 32 lõikes 1 või 2 või § 32¹ lõikes 1 või 2 või §-s 34 sätestatu rikkumise korral;
 
 - 3) nõukogu liikme suhtes pankrotiotsuse jõustumise, ärikeelu kohaldamise või seaduse alusel ettevõtjaks olemise õiguse äravõtmise korral;
 

@@ -14,7 +14,7 @@
 
 - 5) Euroopa Süsteemsete Riskide Nõukogu.
 
-(3) Inspektsioon teavitab Euroopa Komisjoni ja käesoleva paragrahvi lõikes 2 nimetatud asjaomast Euroopa järelevalveasutust (edaspidi Euroopa järelevalveasutus):
+(3) Inspektsioon teavitab käesoleva paragrahvi lõikes 2 nimetatud asjaomast Euroopa järelevalveasutust (edaspidi Euroopa järelevalveasutus):
 
 - 1) tütarettevõtjast investeerimisühingule, krediidiasutusele, fondivalitsejale, makseasutusele, e-raha asutusele või kindlustusandjale (edaspidi finantsasutused), keda otseselt või kaudselt kontrollib muu kui käesoleva paragrahvi lõikes 7 nimetatud kolmanda riigi õigusaktide alusel tegutsev või kolmandas riigis asuv emaettevõtja (edaspidi kolmanda riigi emaettevõtja), tegevusloa andmisest ja esitab seejuures konsolideerimisgrupi struktuuri;
 
@@ -34,7 +34,9 @@
 
 - 1¹) iga kalendriaasta 31. detsembri seisuga nende äriühingute arvust, kes osutavad makseteenuseid makseasutuste ja e-raha asutuse seaduse § 11 lõigete 1 ja 2 alusel, ning nende tehtud maksetehingute kogusummast;
 
-- 2) kolmanda riigi e-raha asutuse Eestis asutatavale filiaalile tegevusloa andmisest.
+- 2) kolmanda riigi e-raha asutuse Eestis asutatavale filiaalile tegevusloa andmisest;
+
+- 3) kõigist asjaoludest, mis takistavad kindlustuse turustamisega tegeleva isiku asutamist või teenuste osutamist kolmandas riigis.
 
 (5) Inspektsioon teavitab Euroopa Komisjoni selle nõudmisel:
 
@@ -56,7 +58,7 @@
 
 (7) Euroopa Komisjoni nõudmisel peatab Inspektsioon kuni kolmeks kuuks otsuse tegemise finantsasutuse tegevusloa taotluse või finantsasutuses olulise osaluse omandamise menetluses vastavalt käesoleva paragrahvi lõikes 5 sätestatule juhul, kui ilmneb käesoleva paragrahvi lõike 3 punktis 3 nimetatud asjaolu.
 
-(8) Inspektsioon teavitab Euroopa Komisjoni ja asjaomast Euroopa järelevalveasutust ning teise lepinguriigi finantsjärelevalve asutust kõikidest kokkulepetest, mis on sõlmitud järelevalveülesannete üleandmiseks, sealhulgas sellise üleandmise täpsetest tingimustest.
+(8) Inspektsioon teavitab viivitamata Euroopa Komisjoni ja asjaomast Euroopa järelevalveasutust ning teise lepinguriigi finantsjärelevalve asutust kõikidest kokkulepetest, mis on sõlmitud järelevalveülesannete üleandmiseks, sealhulgas sellise üleandmise täpsetest tingimustest.
 
 (9) Inspektsioon teeb koostööd Euroopa Komisjoniga kaaskindlustuse tegevuse üle järelevalve teostamisel. Koostöö hõlmab selliste juhtude ülevaatamist, kui juhtiv kindlustusandja ei täida juhtiva kindlustusandja ülesandeid täielikult või kui mitme kindlustusandja osalemine ei ole teatud kindlustusriskide kindlustamisel asjakohane.
 

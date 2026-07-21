@@ -10,7 +10,15 @@
 
 - 2) investeerimisteenuste ja kõrvalteenuste osutamise kord, sealhulgas kava investeerimisteenuste osutamisega seotud äritegevuse katkemise ohu määramiseks, selle riski maandamiseks või vältimiseks;
 
-- 3) töötajate valikukriteeriumid, töö- või ametiülesanded, alluvussuhted, aruandlusahelad, aruannete esitamise protseduur ja õiguste delegeerimine, sätestades funktsioonide lahususe investeerimisühingu nimel kohustuste võtmisel, teenuste kajastamisel raamatupidamises ja aruannetes ning riskide hindamisel;
+- 2¹) sisekontrolli süsteemi toimimise kord, mis peab sisaldama ka investeerimisühingu usaldusväärset juhtimiskorda ja raamatupidamise sise-eeskirja;
+
+- 2²) tegevuspõhimõtted õigusaktidest tulenevate kohustuste täitmata jätmise tõttu tekkivate õigusriskide ning nendega seotud muude riskide tuvastamiseks ja maandamiseks või vältimiseks;
+
+- 2³) ülevaade kõigi juhatuse liikmete ja võtmeisikute individuaalsetest töökohustustest, sealhulgas aruandluse ning vastutuse korra üksikasjalikud andmed, samuti käesoleva paragrahvi lõike 3 punktis 3 sätestatud juhtimise korraldusse kaasatud isikud ja nende töökohustused;
+
+- 3) töötajate valikukriteeriumid, töö- või ametiülesanded, selge organisatsiooniline struktuur ning läbipaistvad ja järjepidevad vastutusalad ja alluvussuhted, aruandlusahelad, aruannete esitamise protseduur ja õiguste delegeerimine, sätestades funktsioonide lahususe investeerimisühingu nimel kohustuste võtmisel, teenuste kajastamisel raamatupidamises ja aruannetes ning riskide hindamisel;
+
+- 3¹) juhtide ja võtmeisikute sobivushindamise kord;
 
 - 4) andmekogude pidamise ja andmete käitlemise kord;
 

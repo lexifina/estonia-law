@@ -18,6 +18,10 @@
 
 (7) [Kehtetu]
 
+(7¹) Käesoleva seaduse § 21 lõike 5 teises lauses nimetatud ametiaja piirangu nõuet kohaldatakse juhatuse liikmega alates 2026. aasta 11. jaanuarist sõlmitud ametilepingu suhtes.
+
+(7²) Inspektsiooni juhatuse ja nõukogu liikmed peavad viima oma tegevuse kooskõlla käesoleva seaduse 2026. aasta 17. juunil vastuvõetud redaktsiooni §-des 32 ja 32¹ sätestatud nõuetega 2026. aasta 1. oktoobriks.
+
 (8) Krediidiandja ja -vahendaja kohustust tasuda järelevalvetasu mahuosa määra alusel ettemakset ja lõppmakset kohaldatakse alates 2017. eelarveaastast.
 
 (9) Käesoleva seaduse 2016. aasta 14. detsembril vastuvõetud redaktsiooniga kehtestatud järelevalvetasu mahuosa määrasid fondivalitseja suhtes kohaldatakse 2018. aasta eelarveaasta kohta.

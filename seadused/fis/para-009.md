@@ -10,4 +10,4 @@
 
 - 3) pankrotivõlgnikku ega isikut, kelle suhtes on kohaldatud ärikeeldu või kellelt on seaduse alusel ära võetud õigus olla ettevõtja.
 
-(3) Nõukogu liikme suhtes kohaldatakse huvide konflikti vältimise kohta käesoleva seaduse § 32 lõigetes 1 ja 2 ning saladuse hoidmise kohustuse kohta käesoleva seaduse §-s 34 sätestatut.
+(3) Nõukogu liikme suhtes kohaldatakse huvide konflikti vältimise kohta käesoleva seaduse § 32 lõigetes 1 ja 2 ning § 32¹ lõigetes 1 ja 2 ning saladuse hoidmise kohustuse kohta käesoleva seaduse §-s 34 sätestatut.
