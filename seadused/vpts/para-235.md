@@ -12,7 +12,7 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 2¹) nõuda investeerimisühingu juhatuse liikmete või aktsiaemitendi juhtide tulemustasude vähendamist, nende maksmise peatamist või tehtud maksete tagastamist vastavalt käesoleva seaduse § 79¹ lõikes 3 sätestatule või kui esineb käesoleva seaduse § 135² lõikes 7 sätestatud alus;
 
-- 2²) nõuda investeerimisühingu juhi tagasikutsumist või tema volituste ajutist peatamist;
+- 2²) nõuda investeerimisühingu juhi või võtmeisiku tagasikutsumist või tema volituste ajutist peatamist;
 
 - 2³) nõuda investeerimisühingu vandeaudiitori vahetamist, kui ta ei täida käesoleva seaduse §-s 113 sätestatud teavitamiskohustust;
 
@@ -58,7 +58,7 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 9) nõuda, et investeerimisühingul oleks lisaks Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 artiklis 11 nõutule rohkem omavahendeid, või kohandada nõutavaid omavahendeid ja likviidset vara asjaomase investeerimisühingu äritegevuse olulise muutuse korral;
 
-- 10) nõuda, et investeerimisühing esitaks ühe aasta jooksul käesolevas seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) 2019/2033 sätestatud nõuete kohase kava, millega nähakse ette, kuidas taastatakse järelevalvenõuetele vastavus;
+- 10) nõuda, et investeerimisühing esitaks ühe aasta jooksul käesoleva seaduse ning Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 kohastele järelevalvenõuetele vastavuse taastamise kava, määraks selle rakendamise tähtaja ning korrigeeriks kava ulatust ja rakendamise tähtaega;
 
 - 11) nõuda, et investeerimisühing kohaldaks spetsiifilist eraldiste tegemise korda või varade käsitlemist omavahendite nõuetest tulenevalt;
 
@@ -72,4 +72,8 @@ Inspektsioonil on õigus ettekirjutusega:
 
 - 16) nõuda likviidsuse erinõuete kehtestamist vastavalt käesoleva seaduse §-s 236¹³ sätestatud tingimustele;
 
-- 17) nõuda, et investeerimisühing vähendaks ohte võrgu- ja infosüsteemide turvalisusele, et tagada investeerimisühingute protsesside, andmete ja vara konfidentsiaalsus, terviklikkus ja kättesaadavus.
+- 17) nõuda, et investeerimisühing vähendaks ohte võrgu- ja infosüsteemide turvalisusele, et tagada investeerimisühingute protsesside, andmete ja vara konfidentsiaalsus, terviklikkus ja kättesaadavus;
+
+- 18) peatada selliste emitendi rahastatud analüüside levitamine investeerimisühingu poolt, mis ei ole koostatud kooskõlas käesoleva seaduse § 85⁸ lõikes 2 nimetatud tegevusjuhendiga;
+
+- 19) nõuda, et investeerimisühingud vähendaksid keskse vastaspoole suhtes olevaid riskipositsioone või korrigeeriksid riskipositsioone oma kliiringukontodel kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) nr 648/2012 artikliga 7a, kui inspektsioon leiab, et selle keskse vastaspoole suhtes esineb ülemäärane kontsentratsioonirisk.

@@ -8,7 +8,7 @@
 
 - 2) töötaja, kelle tööülesanded hõlmavad ettevõtja nimel riskide võtmist (edaspidi riskivõtja);
 
-- 3) kontrollifunktsiooni täitmisse kaasatud töötaja;
+- 3) sisekontrollifunktsiooni täitmisse kaasatud töötaja;
 
 - 4) töötaja, kelle töötasu võrdub vähemalt juhatuse liikme või riskivõtja väikseima töötasuga;
 
@@ -28,13 +28,13 @@
 
 (4) Tasustamise põhimõtted peavad olema kehtestatud ja kohaldatavad viisil, mis on sobiv, arvestades investeerimisühingu suurust ja sisemist korraldust ning tegevuse laadi, ulatust ja keerukust.
 
-(5) Investeerimisühingu nõukogu kinnitab investeerimisühingu tasustamise põhimõtted ja vaatab need regulaarselt üle. Järelevalvet tasustamispoliitika rakendamise üle teostab investeerimisühingu nõukogu, välja arvatud juhul, kui investeerimisühingus on moodustatud töötasukomitee.
+(5) [Kehtetu]
 
-(6) Investeerimisühing viib vähemalt üks kord aastas läbi tasustamispoliitika rakendamise keskse ja sõltumatu sisekontrolli.
+(6) Investeerimisühing teeb kontrollifunktsiooni raames vähemalt üks kord aastas tasustamise põhimõtete rakendamise keskse ja sõltumatu sisekontrolli.
 
 (7) Riskijuhtimise ja vastavuskontrolli funktsiooni täitvate kõrgema taseme töötajate töötasu peab olema investeerimisühingu nõukogu või, kui see on moodustatud, siis töötasukomitee otsese järelevalve all.
 
-(8) Kontrollifunktsiooni täitva töötaja tasustamine peab lähtuma kontrollitegevuse eesmärkide saavutamisest ega tohi sõltuda tema kontrollitavate tegevusvaldkondade töötulemustest.
+(8) Sisekontrollifunktsiooni täitvad töötajad peavad olema sõltumatud nende kontrollitavatest äriüksustest, neil peavad olema asjakohased volitused ja neid peab tasustama vastavalt täidetava funktsiooniga seotud eesmärkide saavutamisele, olenemata nende kontrollitavate ärivaldkondade tulemustest.
 
 (9) Tasustamise põhimõtetes eristatakse selgelt järgmisi tasusid:
 
