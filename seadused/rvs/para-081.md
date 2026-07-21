@@ -20,7 +20,7 @@
 
 (1²) Osaluse valitsejal on õigus põhjendatud juhtudel mitte nõustuda nimetamiskomitee ettepanekuga. Nõukogu liikme valimise ja tagasikutsumise ettepanekuga mittenõustumisel teeb nimetamiskomitee osaluse valitsejale uue ettepaneku 15 tööpäeva jooksul mittenõustumisest teada saamisest arvates.
 
-(1³) Käesoleva paragrahvi lõikeid 1¹ ja 1² ning käesoleva seaduse § 85 lõiget 1² ei kohaldata riigi osalusega äriühingu suhtes, mille väärtpaberid on noteeritud reguleeritud väärtpaberiturul ning mille üldkoosoleku otsusega on moodustatud nõukogu liikmete nimetamisega seotud ettepanekute tegemiseks eraldiseisev nimetamiskomitee, mille vähemalt üheks liikmeks on käesoleva seaduse §-s 80¹ nimetatud nimetamiskomitee liige.
+(1³) Käesoleva paragrahvi lõikeid 1¹ ja 1² ning käesoleva seaduse § 85 lõiget 1² ei kohaldata riigi osalusega äriühingu suhtes, mille väärtpaberid on kauplemisele võetud reguleeritud väärtpaberiturul ning mille üldkoosoleku otsusega on moodustatud nõukogu liikmete nimetamisega seotud ettepanekute tegemiseks eraldiseisev nimetamiskomitee, mille vähemalt üheks liikmeks on käesoleva seaduse §-s 80¹ nimetatud nimetamiskomitee liige.
 
 (1⁴) Osalust valitseva ministeeriumi ametniku võib osaluse valitseja riigi äriühingu nõukogu liikmeks valida ja nõukogust tagasi kutsuda nimetamiskomitee ettepanekust lähtumata. Riigi äriühingu nõukogu liikmeks ei valita rohkem kui üks osalust valitseva ministeeriumi ametnik.
 

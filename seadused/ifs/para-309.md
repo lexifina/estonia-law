@@ -14,4 +14,4 @@
 
 (7) Fondivalitseja võib väärtpaberiportfelli valitsemise teenuse osutamisel kliendi vara investeerida enda valitsetavasse fondi üksnes ulatuses, milles klient on talle kirjalikult vastava õiguse andnud.
 
-(8) Käesoleva seaduse §-s 307 nimetatud investeerimisteenust või kõrvalteenust osutavale fondivalitsejale kohaldatakse väärtpaberituru seaduse § 79¹ lõigetes 2 ja 4, §-des 81¹, 82³, 82⁴, 82⁶ ja 82⁹–82¹⁶, § 85 lõikes 1, §-des 85², 85⁴–87², 88–88⁴, 89¹, 90, 90¹ ja 93 ning asjakohastes Euroopa Liidu õigusaktides sätestatut.
+(8) Käesoleva seaduse §-s 307 nimetatud investeerimisteenust või kõrvalteenust osutavale fondivalitsejale kohaldatakse väärtpaberituru seaduse § 47 lõikes 9, § 79¹ lõigetes 2 ja 4, §-des 81¹, 82³, 82⁴, 82⁶ ja 82⁹–82¹⁶, § 85 lõikes 1, §-des 85², 85⁴–87², 88–88⁴, 89¹, 90, 90¹ ja 93 ning asjakohastes Euroopa Liidu õigusaktides sätestatut.

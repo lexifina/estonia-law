@@ -14,4 +14,4 @@
 
 (5) Järelevalve teostaja annab seadusega ettenähtud heakskiite ja kooskõlastusi.
 
-(6) Järelevalve teostaja teeb vajaduse korral käesolevast seadusest, Euroopa Parlamendi ja nõukogu määrusest (EL) nr 909/2014 ja teistest õigusaktidest tulenevate nõuete rikkumise lõpetamiseks registripidajale, kontohaldurile, kindlustusandjale, pensionifondivalitsejale ja esindajakonto omajale täitmiseks kohustuslikke ettekirjutusi.
+(6) Järelevalve teostaja teeb vajaduse korral käesolevast seadusest, Euroopa Parlamendi ja nõukogu määrusest (EL) nr 909/2014 ja teistest õigusaktidest tulenevate nõuete rikkumise lõpetamiseks registripidajale, kontohaldurile, emitendi agendile, kindlustusandjale, pensionifondivalitsejale ja esindajakonto omajale täitmiseks kohustuslikke ettekirjutusi.

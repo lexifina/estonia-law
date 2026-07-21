@@ -4,7 +4,7 @@
 
 - 1) Euroopa Parlamendi ja nõukogu määrus (EL) nr 236/2012 lühikeseks müügi ja krediidiriski vahetustehingute teatavate aspektide kohta (ELT L 86, 24.03.2012, lk 1–24);
 
-- 2) Euroopa Parlamendi ja nõukogu määrus (EL) nr 648/2012 börsiväliste tuletisinstrumentide, kesksete vastaspoolte ja kauplemisteabehoidlate kohta (ELT L 201, 27.07.2012, lk 1–59);
+- 2) Euroopa Parlamendi ja nõukogu määrus (EL) nr 648/2012;
 
 - 3) Euroopa Parlamendi ja nõukogu määrus (EL) nr 462/2013, millega muudetakse määrust (EÜ) nr 1060/2009 reitinguagentuuride kohta (ELT L 146, 21.05.2013, lk 1–33);
 
@@ -60,7 +60,7 @@
 
 - 2) väärteoasjas tehtud lahendi, haldusakti või rikkuja isiku avalikustamine ohustaks tõsiselt finantssüsteemi stabiilsust või pooleliolevat järelevalvemenetlust;
 
-- 3) väärteoasjas tehtud lahendi, haldusakti või rikkuja isiku avalikustamine põhjustaks asjassepuutuvatele isikutele ebaproportsionaalset ja olulist kahju.
+- 3) väärteoasjas tehtud lahendi, haldusakti või rikkuja isiku avalikustamine põhjustaks asjassepuutuvatele isikutele ebaproportsionaalset ja käesoleva seaduse 20. peatükis sätestatud kohustuse rikkumisega seoses tehtud väärteoasja lahendi või haldusakti korral ka olulist kahju.
 
 (4³) Inspektsioonil on õigus jätta väärteoasjas tehtud lahend või haldusakt avalikustamata, kui tema hinnangul ei ole ühelgi käesoleva paragrahvi lõikes 4² nimetatud viisil võimalik vältida finantssüsteemi stabiilsuse ohustamist või saavutada väärteoasjas tehtud lahendi või haldusakti avalikustamise proportsionaalsust väheoluliste meetmete rakendamisel.
 
@@ -74,7 +74,7 @@
 
 - 4) märge selle kohta, kas teave sisaldab isikuandmeid.
 
-(5) Inspektsioon vaatab asjakohasel juhul ja vajalikul määral üle kokkulepped, strateegiad, protsessid ja mehhanismid, mida investeerimisühing kasutab käesoleva seaduse ja Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 järgimiseks, ning hindab usaldusväärse juhtimise ja riskide maandamise seisukohast järgmist:
+(5) Inspektsioon vaatab asjakohasel juhul ja vajalikul määral, võttes arvesse investeerimisühingu suurust, riskiprofiili ja ärimudelit, üle kokkulepped, strateegiad, protsessid ja mehhanismid, mida investeerimisühing kasutab käesoleva seaduse ja Euroopa Parlamendi ja nõukogu määruse (EL) 2019/2033 järgimiseks, ning hindab usaldusväärse juhtimise ja riskide maandamise seisukohast järgmist:
 
 - 1) käesoleva seaduse § 82² lõikes 3 nimetatud riskid;
 
@@ -82,15 +82,17 @@
 
 - 3) investeerimisühingu ärimudel;
 
-- 4) süsteemse riski hinnang;
+- 4) süsteemse riski hinnang, võttes arvesse süsteemse riski kindlakstegemist ja mõõtmist vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Pangandusjärelevalve), muudetakse otsust nr 716/2009/EÜ ning tunnistatakse kehtetuks komisjoni otsus 2009/78/EÜ (ELT L 331, 15.12.2010, lk 12–47), artiklile 23 või Euroopa Süsteemsete Riskide Nõukogu soovitusi;
 
-- 5) investeerimisühingu võrgu- ja infosüsteemide turvariskid;
+- 5) investeerimisühingu võrgu- ja infosüsteemide turvariskid, et tagada investeerimisühingu protsesside, andmete ja vara konfidentsiaalsus, terviklikkus ja kättesaadavus;
 
 - 6) investeerimisühingu avatus kauplemisportfellivälisest tegevusest tulenevale intressiriskile;
 
 - 7) investeerimisühingu juhtimiskorraldus ja juhtide pädevus.
 
 (5¹) Inspektsioon määrab kindlaks käesoleva paragrahvi lõikes 5 nimetatud ülevaatamise ja hindamise sageduse ja intensiivsuse, võttes arvesse investeerimisühingu suurust, tegevuse laadi, ulatust ja keerukust, süsteemset olulisust ja proportsionaalsuse põhimõtet. Ülevaatamisel ja hindamisel võtab inspektsioon muu hulgas arvesse, kas investeerimisühingul on sõlmitud kutsekindlustus.
+
+(5²) Käesoleva paragrahvi lõike 5 punkti 1 kohaldamisel hindab ja jälgib inspektsioon investeerimisühingu sellist arengut, mis on seotud kesksete vastaspoolte suhtes olevatest riskipositsioonidest tuleneva kontsentratsiooniriski juhtimisega, sealhulgas käesoleva seaduse § 82² lõike 6¹ kohaselt välja töötatud kavu ning arengut seoses ärimudeli kooskõlla viimisega Euroopa Parlamendi ja nõukogu määruse (EL) nr 648/2012 artiklis 7a sätestatud nõuetega.
 
 (6) Inspektsioon kontrollib regulaarselt investeerimisühingu, reguleeritud turu korraldaja ja erandi alusel tegutseva aruandlusteenuse osutaja vastavust käesoleva seaduse § 48 lõikes 4 sätestatule. Inspektsioon peab oma ülesandeid ja võimalusi arvestades kavandama võimalusel vähemalt üheks aastaks ette järelevalvelisi protseduure (järelevalvekava) käesoleva lõike esimeses lauses nimetatud isiku, tema teises lepinguriigis asuva tütarettevõtja ja filiaali suhtes, kui see on asjakohane ja proportsionaalne, arvestades isiku tegevuse laadi, ulatust ja keerukust.
 

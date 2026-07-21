@@ -20,6 +20,6 @@
 
 (9) Käesoleva seaduse sätteid, mis ei ole kooskõlas reguleeritud väärtpaberiturul kehtivate äriühingu juhtimise, teabe avalikustamise ja erikontrolli tegemise nõuetega, ei kohaldata:
 
-- 1) riigi osalusega äriühingu või tema konsolideerimisgruppi kuuluva tütarettevõtja suhtes, mille väärtpaberid on noteeritud reguleeritud väärtpaberiturul või mille väärtpaberite noteerimiseks on esitatud avaldus;
+- 1) riigi osalusega äriühingu või tema konsolideerimisgruppi kuuluva tütarettevõtja suhtes, mille väärtpaberid on kauplemisele võetud reguleeritud väärtpaberiturul või mille väärtpaberite kauplemisele võtmiseks on esitatud avaldus;
 
 - 2) käesoleva lõike punktis 1 nimetatud äriühingu konsolideerimisgruppi kuuluva tütarettevõtja suhtes.

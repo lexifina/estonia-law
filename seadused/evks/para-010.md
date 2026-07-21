@@ -12,6 +12,8 @@
 
 - 4) makseagendiks oleva emitendi esindaja andmed, kes on volitatud emitendi nimel tegema väärtpaberite omajatele makseid emitendi poolt emiteeritud väärtpaberitelt;
 
+- 4¹) emitendi agendi andmed, kui emitent taotleb väärtpaberite registreerimist emitendi agendi kaudu;
+
 - 5) osade esmakordsel registreerimisel osanike otsus osade registreerimise kohta registris;
 
 - 6) muud registripidamise korras ettenähtud andmed ja dokumendid.

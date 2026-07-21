@@ -6,4 +6,4 @@
 
 (3) Käesoleva seaduse §-des 25–28 sätestatut kohaldatakse kauplemisprospektile, arvestades, et kahju tekitajal on õigus kahju hüvitada, omandades turul kaubeldava väärtpaberi kannatanult hinna eest, mis kannatanu selle omandamiseks tasus, või kohe pärast väärtpaberi turul kauplemisele võtmist kehtinud müügihinna eest.
 
-(4) Käesoleva osa 14.–18. peatükis väärtpaberite kohta sätestatut ei kohaldata Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artiklis 1 sätestatud eranditele ning käesoleva seaduse § 14 lõikes 2 nimetatud väärtpaberitele. Nimetatud väärtpaberitega turul kauplemine ja nende väärtpaberibörsil noteerimine toimub vastavalt selle turu või väärtpaberibörsi reglemendile, kus väärtpaberid kauplemisele võetakse või noteeritakse.
+(4) Käesoleva osa 14.–17. peatükis väärtpaberite kohta sätestatut ei kohaldata Euroopa Parlamendi ja nõukogu määruse (EL) 2017/1129 artiklis 1 sätestatud erandite ning käesoleva seaduse § 14 lõikes 2 nimetatud väärtpaberite suhtes. Nimetatud väärtpaberitega turul kauplemine toimub vastavalt selle turu reglemendile, kus väärtpaberid kauplemisele võetakse.

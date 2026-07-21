@@ -14,7 +14,7 @@
 
 - 2) hooneühistuseaduses sätestatud hooneühistule;
 
-- 3) reguleeritud turul noteeritud äriühingule;
+- 3) äriühingule, kelle väärtpaberid on kauplemisele võetud reguleeritud turul;
 
 - 4) sihtasutuste seaduses sätestatud sihtasutusele, kelle majandustegevuse eesmärk on põhikirjas määratud soodustatud isikute või isikute ringi huvides vara hoidmine või kogumine ja kellel puudub muu majandustegevus;
 

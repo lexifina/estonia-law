@@ -4,7 +4,7 @@
 
 - 1) väärtpaberite või rahaturuinstrumentidega kaubeldakse lepinguriigi reguleeritud turul väärtpaberituru seaduse § 3 mõistes või muul lepinguriigi reguleeritud turul, mis on selle riigi poolt tunnustatud ja korrapäraselt korraldatav ning mille vahendusel on võimalik avalikkusel omandada või võõrandada väärtpabereid;
 
-- 2) väärtpaberite või rahaturuinstrumentidega kaubeldakse kolmanda riigi väärtpaberibörsil või muul reguleeritud turul, mis on selle riigi poolt tunnustatud ja korrapäraselt korraldatav ning mille vahendusel on võimalik avalikkusel omandada või võõrandada väärtpabereid, ja see on Finantsinspektsiooni poolt heaks kiidetud või on nimetatud fondi tingimustes, põhikirjas või prospektis;
+- 2) väärtpaberite või rahaturuinstrumentidega kaubeldakse kolmanda riigi reguleeritud turul, mis on selle riigi poolt tunnustatud ja korrapäraselt korraldatav ning mille vahendusel on võimalik avalikkusel omandada või võõrandada väärtpabereid, ja see on Finantsinspektsiooni poolt heaks kiidetud või on nimetatud fondi tingimustes, põhikirjas või prospektis;
 
 - 3) väärtpaberitega ei kaubelda reguleeritud turgudel, kuid emiteerimise tingimuste kohaselt võetakse need käesoleva lõike punktis 1 või 2 nimetatud riigi reguleeritud turul kauplemisele 12 kuu jooksul pärast väärtpaberite emiteerimist, ja selline reguleeritud turu valik on Finantsinspektsiooni poolt heaks kiidetud või on nimetatud fondi tingimustes või põhikirjas või prospektis.
 

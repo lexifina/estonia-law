@@ -29,3 +29,5 @@
 - 10) muud seadusega sätestatud andmed.
 
 (5) Registrisse kantakse füüsilisest isikust väärtpaberikonto omaja kõik kodakondsused, kui tal puudub Eesti või muu Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodakondsus või tal on lisaks Eesti või muu Euroopa Liidu liikmesriigi, Euroopa Majanduspiirkonna liikmesriigi või Šveitsi Konföderatsiooni kodakondsusele muu riigi kodakondsus, samuti teadaolevad andmed väärtpaberikonto omaja elamisloa olemasolu kohta ja selle kehtivuse lõpptähtaeg.
+
+(6) Registrisse kantakse väärtpaberite omandamise hind, kui emitent on selle registripidajale registrisse kandmiseks avaldanud väärtpaberite registreerimisel, aktsia- või osakapitali suurendamisel, ühinemisel, jagunemisel, ümberkujundamisel, aktsiate nimiväärtuse vähendamisel aktsiakapitali suurust muutmata või investeerimisfondi osakute väljalaskmise korral. Registripidaja ei kontrolli emitendi avaldatud hinna õigsust.

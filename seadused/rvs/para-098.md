@@ -20,4 +20,4 @@
 
 (6) Täpsemad nõuded käesoleva seaduse § 77 lõikes 2, § 79 lõigetes 2 ja 3 ning käesoleva paragrahvi lõigetes 2–4 nõutud seisukohtade ja teabe esitamisele kehtestab valdkonna eest vastutav minister määrusega.
 
-(7) Kui riigi osalusega äriühingu väärtpaberid on noteeritud reguleeritud väärtpaberiturul, peab osaluse valitseja järgima ning vajaduse korral hoolitsema, et äriühingu põhikirjas on sätestatud tingimus, et käesoleva paragrahvi lõigetes 1 ja 2 nimetatud aruannetes tuleb järgida reguleeritud väärtpaberiturul kehtivaid teabe avalikustamise nõudeid.
+(7) Kui riigi osalusega äriühingu väärtpaberid on kauplemisele võetud reguleeritud väärtpaberiturul, peab osaluse valitseja järgima ning vajaduse korral hoolitsema, et äriühingu põhikirjas on sätestatud tingimus, et käesoleva paragrahvi lõigetes 1 ja 2 nimetatud aruannetes tuleb järgida reguleeritud väärtpaberiturul kehtivaid teabe avalikustamise nõudeid.

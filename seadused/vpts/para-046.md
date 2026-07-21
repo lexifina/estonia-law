@@ -10,7 +10,7 @@
 
 (5) Asjatundliku kliendi käsitamiseks tavakliendina kliendi algatusel sõlmib investeerimisühing kliendiga kirjaliku lepingu, kus tuleb sätestada, milliste teenuste, tehingute või väärtpaberite suhtes asjatundlikku klienti tavakliendina käsitatakse.
 
-(6) Tavaklient võib taotleda enda käsitamist asjatundliku kliendina, kui tema hinnangul on tal piisavad kogemused, teadmised ja asjatundlikkus ise investeerimisotsuste tegemiseks ja nendega seotud riskide adekvaatseks hindamiseks. Investeerimisühing on kohustatud eelnimetatud asjaolusid hindama ning hindamisel peab investeerimisühing võtma arvesse kavandatud tehingute või teenuste laadi.
+(6) Tavaklient võib taotleda enda käsitamist asjatundliku kliendina, kui tema hinnangul on tal piisavad kogemused, teadmised ja asjatundlikkus ise investeerimisotsuste tegemiseks ja nendega seotud riskide adekvaatseks hindamiseks. Investeerimisühing on kohustatud eelnimetatud asjaolusid hindama ning hindamisel peab investeerimisühing võtma arvesse kavandatud tehingute või teenuste laadi. Sellise kliendi puhul ei eeldata asjatundliku kliendi teadmiste ja kogemustega võrreldavaid väärtpaberiturualaseid teadmisi ja kogemusi.
 
 (7) Investeerimisühing võib kliendi asjatundlikkust, kogemusi ja teadmisi hinnata krediidiasutuste, investeerimisühingute ja teiste finantsjärelevalve alla kuuluvate finantseerimisasutuste juhtidele esitatavate nõuete alusel. Äriühingu puhul, kes ei ole käesoleva seaduse tähenduses suurettevõtja, hinnatakse vastavalt käesolevas paragrahvis sätestatule tehingute tegemiseks vajalikku esindusõigust omavat isikut.
 

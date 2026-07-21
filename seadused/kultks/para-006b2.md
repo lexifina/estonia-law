@@ -6,6 +6,6 @@
 
 - 2) käesoleva lõike punktis 1 nimetatud isikuga seotud isik korruptsioonivastase seaduse tähenduses.
 
-(2) Kultuurkapitalil on keelatud võõrandada Kultuurkapitali vara huvitatud isikutele või omandada neilt vara Kultuurkapitali vahendite arvel teisiti kui väärtpaberibörsi või muu organiseeritud avaliku väärtpaberituru vahendusel või avalikul enampakkumisel.
+(2) Kultuurkapitalil on keelatud võõrandada Kultuurkapitali vara huvitatud isikutele või omandada neilt vara Kultuurkapitali vahendite arvel teisiti kui reguleeritud väärtpaberituru või muu organiseeritud avaliku väärtpaberituru vahendusel või avalikul enampakkumisel.
 
 (3) Kultuurkapitali nõukogu liige ei saa taotleda Kultuurkapitalilt toetust ega stipendiumi.

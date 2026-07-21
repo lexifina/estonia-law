@@ -4,7 +4,7 @@
 
 (2) Käesoleva paragrahvi lõike 1 kohaselt väiksemale riskile viitavate asjaolude hindamisel arvestatakse kliendi isikuga seotud riske vähendava asjaoluna vähemalt olukorda, kus klient on:
 
-- 1) reguleeritud turul noteeritud äriühing, kelle suhtes kohaldatakse avalikustamiskohustusi, millega on kehtestatud nõuded, et tagada tegeliku kasusaaja puhul piisav läbipaistvus;
+- 1) äriühing, kelle väärtpaberid on kauplemisele võetud reguleeritud turul ja kelle suhtes kohaldatakse avalikustamiskohustusi, millega on kehtestatud nõuded, et tagada tegeliku kasusaaja puhul piisav läbipaistvus;
 
 - 2) Eestis asutatud avalik-õiguslik juriidiline isik;
 
