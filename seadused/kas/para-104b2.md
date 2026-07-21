@@ -2,7 +2,7 @@
 
 (1) Finantsinspektsioonil on õigus ettekirjutusega nõuda käesoleva seaduse §-des 86⁴⁴–86⁴⁹ ning Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013 sätestatud nõudeid ületavaid täiendavaid omavahendeid.
 
-(2) Finantsinspektsioon kohaldab käesoleva paragrahvi lõikes 1 nimetatud täiendavate omavahendite nõuet, kui krediidiasutuse puhul esineb vähemalt üks järgmistest asjaoludest:
+(2) Finantsinspektsioon kohaldab käesoleva paragrahvi lõikes 1 nimetatud täiendavate omavahendite nõuet, kui ta on käesoleva seaduse § 96 ja § 100 lõike 4 kohase järelevalve, sealhulgas läbivaatamise ja hindamise käigus tuvastanud vähemalt ühe järgmistest asjaoludest:
 
 - 1) krediidiasutus on avatud riskidele või riskielementidele, mis ei ole kaetud või piisavalt kaetud Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 III, IV ja VII osas ning Euroopa Parlamendi ja nõukogu määruse (EL) 2017/2402 2. peatükis sätestatud omavahendite nõuetega;
 
@@ -51,3 +51,11 @@
 (12) Erandina käesoleva paragrahvi lõikest 11 võib Finantsinspektsioon nõuda, et krediidiasutus täidaks oma täiendavate omavahendite nõude suurema osaga esimese taseme omavahenditest või esimese taseme põhiomavahenditest, kui see on vajalik, võttes arvesse asjaomase krediidiasutuse konkreetset olukorda.
 
 (13) Finantsinspektsioon põhjendab käesoleva paragrahvi lõikes 1 nimetatud täiendavate omavahendite nõude kehtestamise otsust krediidiasutusele piisavas ulatuses kirjalikult, esitades vähemalt käesoleva paragrahvi lõigetes 2–6 nimetatud riskide, riskielementide ja seotud aspektide hindamise ülevaate. Käesoleva paragrahvi lõike 2 punktis 5 sätestatud juhul tuleb põhjenduses esitada konkreetsed põhjused, miks täiendavate omavahendite suunise rakendamist ei peeta enam piisavaks.
+
+(14) Kui krediidiasutuse suhtes kohaldatakse Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 92 lõikes 3 sätestatud minimaalset väljundimäära, peab Finantsinspektsioon tagama, et selline täiendavate omavahendite suurus, mis määrati krediidiasutuse suhtes käesoleva seaduse § 104 lõike 1 punkti 5¹ ja käesoleva paragrahvi lõike 1 alusel, et käsitleda muid riske kui ülemäärase finantsvõimenduse risk, ei suurene minimaalse väljundimäära kohaldamisel.
+
+(15) Finantsinspektsioon peab viivitamata, kuid hiljemalt järgmise läbivaatamise käigus üle vaatama käesoleva seaduse § 104 lõike 1 punkti 5¹ ja käesoleva paragrahvi lõike 1 alusel määratud täiendavate omavahendite nõude ning jätma sellest välja selliseid riske hõlmavad kohustused, mis on kaetud minimaalse väljundimäära kohaldamisega. Sellisel juhul ei kohaldata käesoleva paragrahvi lõikes 14 sätestatut.
+
+(16) Finantsinspektsioon käsitab krediidiasutust käesoleva seaduse §-de 86⁴⁴ ja 86⁴⁷–86⁴⁹ ning käesoleva paragrahvi kohaldamisel minimaalse väljundimäära kohaldamisalasse kuuluva krediidiasutusena, kui tema koguriskipositsioon, mis on arvutatud kooskõlas Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 92 lõike 3 esimese lõiguga, ületab alammäärata koguriskipositsiooni, mis on arvutatud kooskõlas sama määruse artikli 92 lõikega 4.
+
+(17) Kui krediidiasutust käsitatakse minimaalse väljundimäära kohaldamisalasse kuuluva krediidiasutusena, ei määra Finantsinspektsioon sellise krediidiasutuse suhtes täiendavate omavahendite nõuet, kui nõudega seotud riskid on kaetud minimaalse väljundimäära kohaldamisega.

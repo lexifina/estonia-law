@@ -4,7 +4,7 @@
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud suunis käsitleb omavahendeid, mis ületavad vastavalt kas Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 III, IV ja VII osaga, Euroopa Parlamendi ja nõukogu määruse (EL) 2017/2402 2. peatükiga, käesoleva seaduse § 104² lõike 1 ja § 86⁴⁴ lõikes 2 nimetatud kombineeritud puhvri nõudega või Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 92 lõikega 1a nõutud omavahendite asjakohast summat, mida on vaja Finantsinspektsiooni poolt vastavalt käesoleva paragrahvi lõikele 1 piisavaks peetava omavahendite üldise taseme saavutamiseks.
 
-(3) Finantsinspektsioonilt krediidiasutusele antud suunis võib hõlmata käesoleva seaduse § 104² lõike 1 kohaselt kehtestatud täiendavate omavahendite nõuetega käsitletavaid riske ainult niivõrd, kuivõrd see katab neid riske, mis ei ole nimetatud nõuetega juba hõlmatud.
+(3) Finantsinspektsioonilt krediidiasutusele antud suunis võib hõlmata käesoleva seaduse § 104² lõike 1 kohaselt kehtestatud täiendavate omavahendite nõuetega käsitletavaid riske ainult niivõrd, kuivõrd see katab neid riske, mis ei ole nimetatud nõuetega juba hõlmatud. Vajaduse korral vaatab Finantsinspektsioon üle suunise, mille ta on andnud krediidiasutusele, kelle suhtes kohaldatakse minimaalset väljundimäära, ja ajakohastab seda.
 
 (4) Muude riskide, välja arvatud ülemäärase finantsvõimenduse riski katmiseks esitatud täiendavate omavahendite suunise täitmiseks kasutatud omavahendeid ei kasutata ühegi järgmise nõude täitmiseks:
 

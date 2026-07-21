@@ -2,7 +2,7 @@
 
 (1) [Kehtetu]
 
-(1¹) Krediidiasutuse juht võib olla muu äriühingu, sealhulgas sidusettevõtja nõukogu või juhatuse liige, kui see on kooskõlas juhi kohustuste ja pädevusega, krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega ning ei too kaasa huvide konflikti. Kui krediidiasutus on järelevalve alla kuuluv oluline üksus Euroopa Keskpanga määruse nr 468/2014, millega kehtestatakse raamistik Euroopa Keskpanga ja riiklike pädevate asutuste vaheliseks ning riiklike määratud asutustega tehtavaks koostööks ühtse järelevalvemehhanismi raames (ühtse järelevalvemehhanismi raammäärus) (ELT L 141, 14.05.2014, lk 1–50), artikli 2 punkti 16 tähenduses, ei või juht olla enamal kui:
+(1¹) Krediidiasutuse juht võib olla muu äriühingu, sealhulgas sidusettevõtja nõukogu või juhatuse liige, kui see on kooskõlas juhi kohustuste ja pädevusega, krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega ning ei too kaasa huvide konflikti. Kui krediidiasutus on järelevalve alla kuuluv oluline üksus Euroopa Keskpanga määruse nr 468/2014, millega kehtestatakse raamistik Euroopa Keskpanga ja riiklike pädevate asutuste vaheliseks ning riiklike määratud asutustega tehtavaks koostööks ühtse järelevalvemehhanismi raames (ühtse järelevalvemehhanismi raammäärus) (ELT L 141, 14.05.2014, lk 1–50), artikli 2 punkti 16 tähenduses, ei või olulise krediidiasutuse juht olla enamal kui:
 
 - 1) ühel juhatuse liikme ametikohal ja kahel nõukogu liikme ametikohal või
 
@@ -12,7 +12,7 @@
 
 - 1) juhi ametikohad samas konsolideerimisgrupis;
 
-- 2) juhi ametikohad Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 113 lõikes 7 nimetatud tingimustele vastavasse kaitseskeemi kuuluvates krediidiasutustes;
+- 2) juhi ametikohad Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 113 lõikes 7 nimetatud tingimustele vastavasse kaitseskeemi kuuluvates krediidiasutustes või äriühingus, milles kaitseskeemi kuuluvatel krediidiasutustel on oluline osalus;
 
 - 3) juhi ametikohad äriühingutes, milles krediidiasutus omab olulist osalust.
 
@@ -24,7 +24,7 @@
 
 - 3) Finantsinspektsioon on andnud loa ühele täiendavale nõukogu liikme kohale asumiseks.
 
-(1⁴) Käesoleva paragrahvi lõike 1³ punktis 3 nimetatud loa taotlemisele kohaldatakse käesoleva seaduse § 48 lõigetes 6 ja 7 sätestatut. Finantsinspektsioon teavitab loa andmisest või sellest keeldumisest krediidiasutust ja nõukogu liiget ning Euroopa Pangandusjärelevalve Asutust.
+(1⁴) Käesoleva paragrahvi lõike 1³ punktis 3 nimetatud loa taotlemisele kohaldatakse käesoleva seaduse §-s 48¹ sätestatut. Finantsinspektsioon teavitab loa andmisest või sellest keeldumisest krediidiasutust ja nõukogu liiget ning Euroopa Pangandusjärelevalve Asutust.
 
 (2) Krediidiasutuse juhatuse liige ei või olla:
 

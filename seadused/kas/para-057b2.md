@@ -8,7 +8,7 @@
 
 - 2) põhitöötasu peab moodustama kogu töötasust piisavalt suure osa, mis võimaldab vajaduse korral jätta tulemustasu määramata või välja maksmata;
 
-- 3) juhi või töötaja personaalseid töötulemusi, arvestades nii rahalisi kui ka muid sise-eeskirjadest ja protseduurireeglitest tulenevaid kriteeriume, jätkusuutlikke ja riskiga korrigeeritud töötulemusi ning tööülesandeid, mida on täidetud lisaks lepingust tulenevatele ülesannetele;
+- 3) juhi või töötaja isiklikke töötulemusi, arvestades nii rahalisi kui ka muid sise-eeskirjadest ja protseduurireeglitest tulenevaid kriteeriume, sealhulgas keskkonna-, sotsiaalseid ja juhtimisriske, jätkusuutlikke ja riskiga korrigeeritud töötulemusi ning tööülesandeid, mida on täidetud lisaks lepingus sätestatud ülesannetele;
 
 - 4) juhi või töötaja personaalseid ja äriüksuse töötulemusi koosmõjus kogu krediidiasutuse näitajatega;
 
@@ -56,6 +56,6 @@
 
 (10) Käesoleva paragrahvi lõigetes 4 ja 5 ning käesoleva seaduse § 57³ lõigetes 3 ja 4 sätestatud nõudeid ei kohaldata:
 
-- 1) krediidiasutusele, mis ei ole vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktile 146 süsteemselt oluline krediidiasutus ning mille varade väärtus on keskmiselt ja individuaalsel alusel jooksvale majandusaastale eelnenud nelja aasta jooksul väiksem kui viis miljardit eurot;
+- 1) krediidiasutusele, mis ei ole vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktile 146 suur krediidiasutus ning mille varade väärtus on keskmiselt ja individuaalsel alusel jooksvale majandusaastale vahetult eelnenud nelja aasta jooksul kuni viis miljardit eurot;
 
 - 2) isikule, kelle aastane tulemustasu ei ületa 50 000 eurot ega ole suurem kui üks kolmandik selle isiku aastasest kogutasust.

@@ -80,13 +80,13 @@
 
 - 6) krediidiasutuse võimaliku maksejõuetuse mõju finantsstabiilsusele, sealhulgas seotust muude finantssüsteemi osalistega.
 
-(7¹) Kui kriisilahenduskava näeb ette krediidiasutusest likvideerimissubjekti likvideerimise tavapärases maksejõuetusmenetluses, hindab Finantsinspektsioon, kas on asjakohane piirata miinimumnõuet summani, mis on piisav kahjumi katmiseks vastavalt käesoleva seaduse § 17² lõike 2 punktile 1. Finantsinspektsioon hindab piirangut eelkõige seoses võimaliku mõjuga finantsstabiilsusele ja ülekandumise riskile finantssüsteemis.
+(7¹) [Kehtetu]
 
 (7²) Miinimumnõude puhul ei võeta arvesse kohustusi, mille puhul krediidiasutus ei lisa lepingulistesse sätetesse käesoleva seaduse § 22 lõike 1 punktis 1 või 2 nimetatud tingimust või mille puhul ei ole nimetatud tingimused kohaldatavad.
 
 (8) Valdkonna eest vastutav minister võib kehtestada määrusega täpsemad omavahendite ja kõlblike kohustuste miinimumnõude arvutamise alused.
 
-(9) Finantsinspektsioon teavitab Euroopa Pangandusjärelevalve Asutust igast Eestis asuvale ettevõtjale kehtestatud miinimumnõudest käesoleva seaduse 2. peatüki 2. jao kohaselt, sealhulgas § 19 lõike 6 rakendamisest asjaomaste ettevõtjate kohta.
+(9) Finantsinspektsioon teavitab Euroopa Pangandusjärelevalve Asutust igast Eestis asuvale ettevõtjale kehtestatud miinimumnõudest käesoleva seaduse 2. peatüki 2. jao kohaselt, sealhulgas § 19¹ rakendamisest asjaomaste ettevõtjate kohta.
 
 (9¹) Finantsinspektsioon esitab krediidiasutusele omavahendite ja kõlblike kohustuste miinimumnõude kehtestamise otsuse põhjendused koos asjakohaste hinnangutega. Krediidiasutuste seaduse § 104² lõikes 1 nimetatud täiendavate omavahendite nõude taseme muutumisel vaatab Finantsinspektsioon omavahendite ja kõlblike kohustuste miinimumnõude otsuse läbi põhjendamatu viivituseta.
 

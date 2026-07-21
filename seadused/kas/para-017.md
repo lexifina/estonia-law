@@ -34,7 +34,9 @@
 
 - 16) krediidiasutus ei ole täitnud Finantsinspektsiooni ettekirjutust ja selle tagajärjel on krediidiasutuse juhiks määratud või on jätkuvalt krediidiasutuse juhtorgani liikmeks isik, kes ei vasta käesolevas seaduses sätestatud nõuetele;
 
-- 17) krediidiasutus kasutab tegevusluba ainult Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punkti 1 alapunktis b nimetatud tegevuseks ja tema koguvara keskmine maht on viiel järjestikusel aastal väiksem, kui on nimetatud artiklis sätestatud.
+- 17) krediidiasutus kasutab tegevusluba ainult Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punkti 1 alapunktis b nimetatud tegevuseks ja tema koguvara keskmine maht on viiel järjestikusel aastal väiksem, kui on nimetatud artiklis sätestatud;
+
+- 18) finantskriisi ennetamise ja lahendamise seaduse § 39 lõikes 1 või Euroopa Parlamendi ja nõukogu määruse (EL) nr 806/2014, millega kehtestatakse ühtsed eeskirjad ja ühtne menetlus krediidiasutuste ja teatavate investeerimisühingute kriisilahenduseks ühtse kriisilahenduskorra ja ühtse kriisilahendusfondi raames ning millega muudetakse määrust (EL) nr 1093/2010 (ELT L 225, 30.07.2014, lk 1–90), artikli 18 lõike 1 punktides a–c nimetatud tingimused on täidetud.
 
 (2) Enne käesoleva paragrahvi lõike 1 alusel tegevusloa kehtetuks tunnistamise otsustamist võib Finantsinspektsioon teha krediidiasutusele ettekirjutuse, andes tähtaja kehtetuks tunnistamise aluseks olevate puuduste kõrvaldamiseks.
 

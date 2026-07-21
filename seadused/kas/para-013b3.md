@@ -1,6 +1,6 @@
 # § 13³. Tegevusloa taotluse läbivaatamine
 
-(1) Kui taotleja ei ole tegevusloa taotlemisel esitanud kõiki käesoleva seaduse §-s 13¹ nimetatud andmeid ja dokumente või need ei ole täielikud või nõuetekohaselt vormistatud, on Finantsinspektsioonil õigus nõuda taotlejalt puuduste kõrvaldamist.
+(1) Kui taotleja ei ole tegevusloa taotlemisel esitanud kõiki käesoleva seaduse §-s 13¹ nimetatud andmeid ja dokumente või need ei ole täielikud või nõuetekohaselt vormistatud, on Finantsinspektsioonil õigus jätta taotlus läbi vaatamata või nõuda taotlejalt puuduste kõrvaldamist.
 
 (2) Kui käesoleva seaduse §-s 13¹ nimetatud andmete ja dokumentide põhjal ei ole võimalik veenduda, kas tegevusloa taotlejal on finantsteenuste osutamiseks piisavad võimalused ja kas ta vastab käesoleva seadusega või selle alusel antud õigusaktidega krediidiasutuse suhtes kehtestatud nõuetele, või kui on vaja kontrollida muid taotlejaga seotud asjaolusid, võib Finantsinspektsioon nõuda lisaandmete ja -dokumentide esitamist.
 

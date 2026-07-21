@@ -10,6 +10,8 @@
 
 (4) Täiendava lisaandmete ja -dokumentide nõudmise korral menetlustähtaeg ei peatu.
 
+(4¹) Finantsinspektsiooni finantsjärelevalve funktsiooni täitja konsulteerib käesoleva seaduse § 29¹ punktis 5 sätestatud nõudele vastavuse hindamisel rahapesu kontrolli funktsiooni täitjaga. Finantsinspektsiooni rahapesu kontrolli funktsiooni täitja esitab oma arvamuse 30 tööpäeva jooksul asjakohase taotluse saamisest arvates.
+
 (5) Kui omandaja üle ei teostata finantsjärelevalvet või omandaja üle teostab järelevalvet kolmanda riigi finantsjärelevalve asutus, võib Finantsinspektsioon käesoleva paragrahvi lõikes 3 nimetatud menetlustähtaja peatamist pikendada kuni 30 tööpäevani.
 
 (6) Finantsinspektsioon teeb olulise osaluse omandamise ja suurendamise ning panga kontrollitavaks äriühinguks muutmise hindamisel koostööd lepinguriigi finantsjärelevalve asutusega, kui omandaja on:

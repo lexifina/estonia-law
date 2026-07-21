@@ -24,6 +24,6 @@
 
 - 5) füüsilised isikud ühiselt, kes omandavad ühise valitseva mõju ühe ettevõtja või tema osa või mitme ettevõtja või nende osade üle, kui nad eelnevalt juba omavad vähemalt ühe ettevõtja üle valitsevat mõju.
 
-(4) Krediidiasutused, finantseerimisasutused ja kindlustusandjad teatavad koondumisest pärast vastava ala riikliku järelevalve asutuselt loa saamist.
+(4) [Kehtetu]
 
 (5) Enne koondumisest teatamist tuleb tasuda riigilõiv koondumise teate menetlemise eest riigilõivuseaduses sätestatud korras.

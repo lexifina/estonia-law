@@ -44,7 +44,7 @@
 
 - 3) muu omavahend, mis on emiteeritud samasse kriisilahenduse konsolideerimisgruppi mittekuuluvate ettevõtjate jaoks ning mille need on ostnud tingimusel, et allahindamise või teisendamise õiguse kasutamine vastavalt käesoleva seaduse §-dele 56–58 ei mõjuta kriisilahendussubjekti kontrolli tütarettevõtja üle.
 
-(8²) Kui käesoleva paragrahvi lõigetes 2, 4, 6 ja 7 nimetatud ettevõtja täidab miinimumnõuet konsolideeritud alusel, hõlmab selle ettevõtja omavahendite ja kõlblike kohustuste summa järgmisi kohustusi, mille on lõike 8 kohaselt emiteerinud Euroopa Liidus asutatud tütarettevõtja, kes kuulub vastava ettevõtja konsolideerimisgruppi:
+(8²) Kui käesoleva paragrahvi lõigetes 2 ja 4–7 ning §-s 19¹ nimetatud ettevõtja täidab miinimumnõuet konsolideeritud alusel, hõlmab selle ettevõtja omavahendite ja kõlblike kohustuste summa järgmisi kohustusi, mille on lõike 8 kohaselt emiteerinud Euroopa Liidus asutatud tütarettevõtja, kes kuulub vastava ettevõtja konsolideerimisgruppi:
 
 - 1) kohustused, mis on emiteeritud kriisilahendussubjekti jaoks ja mille ta on ostnud otse või kaudselt teiste samasse kriisilahenduse konsolideerimisgruppi kuuluvate ettevõtjate kaudu, kes ei kuulu käesoleva seaduse § 17 lõikes 1 sätestatud miinimumnõuet täitva ettevõtja konsolideerimisalasse;
 

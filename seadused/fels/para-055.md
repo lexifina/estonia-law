@@ -46,4 +46,6 @@
 
 (11) Kriisilahendusmeetmete või -õiguste rakendamisel ei kohaldata ümberkujundamise, ühinemise ega jagunemise puhul aktsionäride õiguste suhtes äriseadustikus sätestatut, sealhulgas äriseadustiku §-des 391–405 ja 418–427 aktsiaseltsi ühinemise, §-des 433¹–433¹⁰ piiriülese ühinemise, §-des 462–471 aktsiaseltsi jagunemise, §-des 477¹–477¹⁰ piiriülese jagunemise, §-des 502–504 aktsiaseltsi ümberkujundamise ning §-des 491¹–491¹⁰ piiriülese ümberkujundamise kohta sätestatut.
 
+(11¹) Kui kriisilahendusmeetmete või -õiguste rakendamise tulemusel krediidiasutus ühineb või jaguneb, ei kohaldata tema suhtes krediidiasutuste seaduse 6. peatüki 1. jaos sätestatut, välja arvatud juhul, kui käesolevas seaduses on sätestatud teisiti.
+
 (12) Kui aktsiate, muude omandiõiguse instrumentide, muude õiguste või kohustuste üleandmine hõlmab vara, mis asub teises lepinguriigis, või õigusi või kohustusi reguleeritakse teise lepinguriigi õigusaktidega, toimub üleandmine teise lepinguriigi õiguse kohaselt.

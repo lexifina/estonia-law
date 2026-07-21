@@ -10,6 +10,14 @@
 
 (1¹) Inspektsioon teavitab Euroopa Pangandusjärelevalve Asutust pandikirjade emitentidest vastavalt pandikirjaseaduse §-le 58.
 
+(1²) Inspektsioon esitab Euroopa Pangandusjärelevalve Asutusele oma järelevalve alla kuuluva kolmanda riigi konsolideerimisgrupi kohta järgmise teabe:
+
+- 1) kolmanda riigi konsolideerimisgruppi ning Inspektsiooni järelevalve alla kuuluvate isikute nimed ja varade koguväärtus;
+
+- 2) krediidiasutuste seaduse, väärtpaberituru seaduse või Euroopa Parlamendi ja nõukogu määruse (EL) nr 600/2014 finantsinstrumentide turgude kohta ning millega muudetakse määrust (EL) nr 648/2012 (ELT L 173, 12.06.2014, lk 84–148) alusel tegevusloa saanud kolmanda riigi krediidiasutuse filiaali nimi, varade koguväärtus ja tegevusloas märgitud tegevusalad;
+
+- 3) krediidiasutuste seaduse § 20⁷ lõikele 1 vastava Euroopa Liidus vahelülina tegutseva ettevõtja nimi, tema Euroopa Liidus tegutsemise vorm ja selle kolmanda riigi konsolideerimisgrupi nimi, kuhu ta kuulub.
+
 (2) Inspektsioon edastab Euroopa Pangandusjärelevalve Asutusele kord aastas Eestis tegevusloa saanud krediidiasutuste ja investeerimisühingute juhatuste liikmete ning töötajate tasustamist käsitleva ja avalikustamisele kuuluva teabe vastavalt krediidiasutuste seaduses ja väärtpaberituru seaduses sätestatule.
 
 (3) Kui Inspektsioon tuvastab kontrolli käigus, et krediidiasutus võib omada süsteemset riski Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010, millega asutatakse Euroopa Järelevalveasutus (Euroopa Pangandusjärelevalve), muudetakse otsust nr 716/2009/EÜ ning tunnistatakse kehtetuks komisjoni otsus 2009/78/EÜ (ELT L 331, 15.12.2010, lk 12–47), tähenduses, teavitab Inspektsioon viivitamata kontrolli tulemustest Euroopa Pangandusjärelevalve Asutust.

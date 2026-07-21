@@ -16,7 +16,7 @@
 
 (3) Moratooriumihaldur on kohustatud kahe päeva jooksul pärast määramist:
 
-- 1) paigutama krediidiasutuse asukohta, igasse filiaali ja esindusse teate moratooriumihalduri määramise kohta, tuues teates ära isikute nimed, kelle volitused krediidiasutuse nimel tehinguid sooritada on tühistatud või kelle varasem õigus anda krediidiasutuse poolt korraldusi maksete või ülekannete sooritamiseks on tühistatud;
+- 1) paigutama krediidiasutuse asukohta ja igasse filiaali teate moratooriumihalduri määramise kohta, tuues teates ära isikute nimed, kelle volitused krediidiasutuse nimel tehinguid sooritada on tühistatud või kelle varasem õigus anda krediidiasutuse poolt korraldusi maksete või ülekannete sooritamiseks on tühistatud;
 
 - 2) avaldama käesoleva lõike punktis 1 sätestatud sisuga teate vähemalt ühes üleriigilise levikuga päevalehes ja krediidiasutuse asukoha ning filiaali asukoha kohalikus ajalehes ning kordama seda teadet nelja nädala jooksul kord nädalas;
 

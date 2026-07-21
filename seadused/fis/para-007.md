@@ -20,7 +20,7 @@
 
 - 5²) kinnitab juhatuse ettepanekul Inspektsiooni siseauditi tegemise korra;
 
-- 6) otsustab juhatuse esimehe ja liikmetega ametilepingu sõlmimise, muutmise ja lõpetamise;
+- 6) otsustab juhatuse esimehe ja liikmetega ametilepingu sõlmimise, muutmise, lõpetamise ning ooteaja kohaldamise tingimused;
 
 - 7) kinnitab juhatuse esimehele ja liikmetele makstava ametitasu ja lisatasu suuruse ning nendele kohaldatavad sotsiaalsed garantiid;
 
@@ -30,4 +30,6 @@
 
 - 10) kinnitab nõukogu reglemendi;
 
-- 11) teeb otsuseid muudes seadusega nõukogu pädevusse antud küsimustes.
+- 11) teeb otsuseid muudes seadusega nõukogu pädevusse antud küsimustes;
+
+- 12) kehtestab sise-eeskirjad juhatuse liikmete huvide konflikti ennetamiseks ja finantsinstrumentide võõrandamiseks.

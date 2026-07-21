@@ -6,7 +6,7 @@
 
 - 1) töötama välja äriplaani nõukogu poolt kinnitatud strateegia elluviimiseks;
 
-- 2) kehtestama ja regulaarselt üle vaatama krediidiasutuse riskide võtmise, juhtimise, jälgimise ning maandamise põhimõtted ja protseduurid, mis hõlmavad nii olemasolevaid kui ka potentsiaalseid riske, sealhulgas makromajanduskeskkonnast tulenevaid riske;
+- 2) kehtestama ja vähemalt iga kahe aasta järel üle vaatama krediidiasutuse riskide võtmise, juhtimise, jälgimise ning maandamise põhimõtted ja protseduurid, mis hõlmavad nii olemasolevaid kui ka potentsiaalseid riske, sealhulgas makromajanduskeskkonnast tulenevaid majandustsükli faasiga seotud riske ning keskkonna-, sotsiaalsete ja juhtimistegurite praegusest ning lühiajalisest, keskmise pikkusega ja pikaajalisest mõjust tingitud riske vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktile 52d;
 
 - 2¹) kindlaks määrama krediidiasutuse riskitaluvuse kõigi asjasse puutuvate äriliinide ja äriüksuste kaupa;
 
@@ -53,3 +53,5 @@
 (3) Juhatus peab esitama nõukogule vähemalt kord kolme kuu jooksul ülevaate krediidiasutuse tegevusest ja majanduslikust olukorrast.
 
 (4) Juhatus peab kohe teavitama nõukogu liikmeid krediidiasutuse majandusliku seisundi halvenemisest, selle ohust või usaldatavusnormatiividest kõrvalekaldumisest.
+
+(5) Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 artikli 4 lõike 1 punktis 145 määratletud väikese ja mittekeeruka krediidiasutuse (edaspidi väike ja mittekeerukas krediidiasutus) juhatus võib käesoleva paragrahvi lõike 2 punktis 2 nimetatud riskide võtmise, juhtimise, jälgimise ning maandamise põhimõtted ja protseduurid üle vaadata harvem, kui on sätestatud sama paragrahvi sama lõike samas punktis.

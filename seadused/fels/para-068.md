@@ -12,7 +12,7 @@
 
 - 5) kohtumäärusega sildasutuse sundlõpetamise kohta.
 
-(2) Sildasutuse ühinemisele kohaldatakse krediidiasutuste seaduse 6. peatükis sätestatut.
+(2) Sildasutuse ühinemisele kohaldatakse krediidiasutuste seaduse 6. peatüki 1. jaos sätestatut.
 
 (3) Käesoleva paragrahvi lõike 1 punktides 2 ja 4 sätestatud otsuse võtab vastu Rahandusministeerium Finantsinspektsiooni ettepanekul.
 

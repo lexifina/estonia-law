@@ -24,6 +24,10 @@
 
 - 3) finantsvaldusettevõtja või segafinantsvaldusettevõtja õigusi ja kohustusi ning vastutust konsolideerimisgrupis.
 
-(4) Otsuse finantsvaldusettevõtjale või segafinantsvaldusettevõtjale heakskiidu andmise või sellest keeldumise kohta teeb Finantsinspektsioon nelja kuu jooksul kõigi vajalike nõuetekohaste dokumentide ja andmete saamisest arvates, kuid mitte hiljem kui kuus kuud pärast heakskiitmise taotluse saamist.
+(4) Otsuse finantsvaldusettevõtjale või segafinantsvaldusettevõtjale heakskiidu andmise, sellest keeldumise või heakskiitmise nõudest vabastamise kohta teeb Finantsinspektsioon nelja kuu jooksul kõigi vajalike nõuetekohaste dokumentide ja andmete saamisest arvates, kuid mitte hiljem kui kuus kuud pärast heakskiitmise taotluse saamist.
 
 (5) Käesoleva paragrahvi lõikes 4 nimetatud keeldumise korral võib Finantsinspektsioon vajaduse korral kohaldada käesoleva seaduse § 104⁵ lõike 1 punktides 1–5 sätestatud meetmeid.
+
+(6) Finantsvaldusettevõtja ja segafinantsvaldusettevõtja ühinemise ning jagunemise suhtes kohaldatakse käesoleva seaduse 6. peatüki 1. jaos sätestatut. Kui ühinemise või jagunemise tulemusel asutatakse finantsvaldusettevõtja või segafinantsvaldusettevõtja, peab ta taotlema Finantsinspektsioonilt heakskiitmist ning tema asutamisele ei kohaldata käesoleva seaduse § 68 lõikes 1 sätestatud ühinemisloa või § 70² lõikes 1 sätestatud jagunemisloa taotlemise kohustust ega § 69 lõikes 3 või § 70³ lõikes 3 sätestatud tähtaega.
+
+(7) Finantsvaldusettevõtja ja segafinantsvaldusettevõtja oluliste varade ning kohustuste ülekandmise suhtes kohaldatakse käesoleva seaduse 6. peatüki 2. jaos sätestatut. Kui oluliste varade ja kohustuste ülekandmises osaleb emaettevõtjana tegutsev finantsvaldusettevõtja või segafinantsvaldusettevõtja, rakendatakse tema suhtes käesoleva seaduse § 70⁶ lõikes 2 sätestatud protsendimäärasid konsolideeritud näitajate alusel.

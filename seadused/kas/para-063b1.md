@@ -1,6 +1,6 @@
 # § 63¹. Sisemise kapitali ja likviidsuse piisavuse hindamise protsess
 
-(1) Krediidiasutus peab kehtestama usaldusväärsed, tõhusad ja kõikehõlmavad strateegiad ning neile vastavad protseduurid, et säilitada adekvaatne omavahendite ja likviidsuspuhvrite tase, struktuur ja jaotus struktuuriüksuste ja tegevuste vahel, lähtudes krediidiasutuse võetud riskidest või potentsiaalsetest riskidest.
+(1) Krediidiasutus peab kehtestama usaldusväärsed, tõhusad ja kõikehõlmavad strateegiad ning neile vastavad protseduurid, et säilitada adekvaatne omavahendite ja likviidsuspuhvrite tase, struktuur ja jaotus struktuuriüksuste ja tegevuste vahel, lähtudes krediidiasutuse võetud riskidest või potentsiaalsetest riskidest. Krediidiasutus peab keskkonna-, sotsiaalsete ja juhtimisriskide käsitlemisel võtma arvesse lühikest, keskpikka ja pikka perspektiivi.
 
 (1¹) Kooskõlas käesoleva paragrahvi lõikes 1 nimetatud strateegiate ja protseduuridega peab krediidiasutusel olema kõigi riskide, millele krediidiasutus on avatud, katmiseks piisav sisemine kapital ning piisavalt omavahendeid, et katta stressitestimise ja stsenaariumianalüüsi tulemusena hinnatud võimalik kahju.
 

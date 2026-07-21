@@ -18,6 +18,8 @@
 
 (3) Juhatuse liige ei või olla avalikus teenistuses, töötada teise tööandja juures ega Eesti Panga struktuuriüksuses või iseseisvas allasutuses.
 
-(4) Juhatuse liikme suhtes kohaldatakse käesoleva seaduse §-s 31, § 32 lõigetes 1 ja 2 ning §-s 34 sätestatut.
+(4) Juhatuse liikme suhtes kohaldatakse käesoleva seaduse §-des 31–32¹ ja 34 sätestatut.
 
-(5) Enne juhatuse liikmeks nimetamist esitab isik nõukogule kirjalikult käesoleva seaduse § 32 lõikes 3 nimetatud andmed ning kinnituse, et puuduvad käesolevas seaduses sätestatud asjaolud, mis välistavad tema nimetamise juhatuse liikmeks. Juhatuse liige teatab viivitamatult nõukogule esitatud andmetes toimunud muudatustest.
+(5) Enne juhatuse liikmeks nimetamist esitab isik nõukogule kirjalikult käesoleva seaduse § 32 lõigetes 7 ja 8 nimetatud andmed ning kinnituse, et puuduvad käesolevas seaduses sätestatud asjaolud, mis välistavad tema nimetamise juhatuse liikmeks. Juhatuse liige teatab viivitamatult nõukogule esitatud andmetes toimunud muudatustest.
+
+(6) Juhatuse esimeheks ei või nimetada isikut, kes on kuni kuus kuud enne ametisse astumist olnud finantsjärelevalve subjekti juhatuse või nõukogu liige või finantssektori huve esindava organisatsiooni juht.

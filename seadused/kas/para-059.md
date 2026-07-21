@@ -1,19 +1,17 @@
 # § 59. Sisekontrolli süsteem
 
-(1) Krediidiasutuses ja krediidiasutuse konsolideerimisgruppi kuuluvas äriühingus peab pidevalt toimima sisekontrolli süsteem, mis on proportsionaalne nende tegevuse laadi, ulatuse ja keerukuse astmega ning mis tagab riskide kontrolli, ühingu juhtimise heade tavade järgimise ja siseauditi funktsiooni täitmise.
+(1) Krediidiasutuses ja krediidiasutuse konsolideerimisgruppi kuuluvas äriühingus peab pidevalt toimima sisekontrolli süsteem, mis on proportsionaalne nende tegevuse laadi, ulatuse ja keerukuse astmega ning mis tagab ühingu juhtimise heade tavade järgimise.
 
-(2) Krediidiasutuse sisekontrolli süsteem peab hõlmama kõiki krediidiasutuse juhtimis- ja tegevustasandeid, et tagada krediidiasutuse tegevuse efektiivsus, finantsaruandluse usaldatavus ning vastavus seadustele ja muudele õigusaktidele, krediidiasutuse juhtimisorganite poolt kinnitatud dokumentidele ning headele pangandustavadele ning otsuste vastuvõtmine usaldusväärse ja asjakohase informatsiooni alusel.
+(2) Krediidiasutuse sisekontrolli süsteem peab hõlmama kõiki krediidiasutuse juhtimis- ja tegevustasandeid, et tagada asutuse tegevuse tõhusus, finantsaruandluse usaldatavus ning vastavus seadustele ja muudele õigusaktidele, samuti krediidiasutuse juhtimisorganite kinnitatud dokumentidele ja headele pangandustavadele, ning otsuste vastuvõtmine usaldusväärse ja asjakohase teabe alusel.
 
-(3) Krediidiasutuse sisekontrolli süsteemi osana moodustatakse sõltumatu siseauditi üksus, mis jälgib kogu krediidiasutuse tegevust.
+(3) Sisekontrolli süsteem koosneb siseauditi-, riski- ja vastavuskontrollifunktsioonist. Sisekontrollifunktsioonid peavad olema organisatsiooniliselt sõltumatud ja lahutatud riskide võtmisega seotud tegevustest.
 
-(4) Siseauditi üksus hindab krediidiasutuse tavapärast majandustegevust ja sise-eeskirjade ja protseduurireeglite vastavust ja piisavust krediidiasutuse tegevusele ning kontrollib pidevalt nõukogu ja juhatuse kehtestatud eeskirjadest, protseduurireeglitest, limiitidest ja muudest normidest kinnipidamist ning jälgib Finantsinspektsiooni ettekirjutuste täitmist.
+(4) Sisekontrollifunktsioonide täitjad peavad:
 
-(4¹) [Kehtetu]
+- 1) tagama kõigi oluliste riskide nõuetekohase tuvastamise, mõõtmise ja neist teavitamise;
 
-(4²) Siseauditi üksus või muu samaväärne sõltumatu osapool peab kontrollima ja hindama vähemalt üks kord aastas operatsiooniriski juhtimise korralduse toimimise ning operatsiooniriski standardmeetodi kasutamise korral regulaarselt äriliinide kaardistamise protsessi vastavust käesoleva seaduse ja selle alusel antud õigusaktide nõuetele.
+- 2) andma ülevaate kõigi riskide kohta, millele krediidiasutus on avatud.
 
-(4³) Siseauditi üksus peab vähemalt üks kord aastas kontrollima ja hindama krediidiasutuse juhtide ja töötajate tasustamise põhimõtete vastavust käesolevas seaduses sätestatud nõuetele, välja arvatud juhul, kui krediidiasutuses on moodustatud töötasukomitee.
+(5) Siseauditifunktsiooni ei või kombineerida krediidiasutuse ühegi muu äriliini ega kontrollifunktsiooniga.
 
-(5) Siseauditi üksus analüüsib krediidiasutuse ja selle töötajate tegevuses avastatud puudusi, ülesannete täitmata jätmise ja volituste ületamise juhtumeid, teeb ettepanekuid puuduste kõrvaldamiseks ja vigade vältimise abinõude kohta, koostab oma tegevusest perioodilisi ülevaateid, mis esitatakse krediidiasutuse põhikirjas ettenähtud korras krediidiasutuse nõukogule ning juhatusele.
-
-(6) [Kehtetu]
+(6) Vastavuskontrollifunktsiooni võib kombineerida mõne muu kontrolli tegeva üksuse funktsiooniga, kui see on proportsionaalne krediidiasutuse tegevuse laadi, ulatuse ja keerukuse astmega ega mõjuta vastavuskontrolli tegija sõltumatust ja suutlikkust täita oma ülesandeid.

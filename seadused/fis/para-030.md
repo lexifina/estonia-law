@@ -12,7 +12,7 @@
 
 - 3) pankrotivõlgnik ega isik, kelle suhtes on kohaldatud ärikeeldu või kellelt on seaduse alusel ära võetud teataval ametikohal töötamise või teataval tegevusalal tegutsemise õigus.
 
-(4) Enne töölepingu sõlmimist on töölevõtmist taotlev isik kohustatud esitama juhatusele kirjalikult ülevaate oma hariduse, kvalifikatsiooni, täienduskoolituse, töökogemuse, ettevõtluses osalemise kohta ja käesoleva seaduse § 32 lõikes 3 nimetatud andmed ning kinnituse, et puuduvad käesolevas seaduses sätestatud asjaolud, mis välistavad tema õiguse olla töötaja.
+(4) Enne töölepingu sõlmimist on töölevõtmist taotlev isik kohustatud esitama juhatusele kirjalikult ülevaate oma hariduse, kvalifikatsiooni, täienduskoolituse, töökogemuse, ettevõtluses osalemise kohta ja käesoleva seaduse § 32 lõikes 7 nimetatud andmed ning kinnituse, et puuduvad käesolevas seaduses sätestatud asjaolud, mis välistavad tema õiguse olla töötaja.
 
 (5) Töölepingu sõlmimisel võib kohaldada katseaega kestusega kuni kuus kuud.
 

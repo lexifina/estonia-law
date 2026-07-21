@@ -22,7 +22,7 @@
 
 - 1) taotleja tegevuse organisatsioonilise ja tehnilise korralduse taset;
 
-- 2) taotleja juhtimisega seotud isikute haridust, töökogemust, ärisidemeid, usaldusväärsust ja reputatsiooni;
+- 2) taotleja juhtimisega seotud isikute haridust, töökogemust, ärisidemeid, usaldusväärsust ja mainet;
 
 - 3) käesoleva seaduse §-s 13² sätestatud äriplaani adekvaatsust ja piisavust;
 

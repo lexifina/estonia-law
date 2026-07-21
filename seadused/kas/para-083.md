@@ -4,7 +4,7 @@
 
 (2) Valdkonna eest vastutav minister võib määrusega kehtestada nõuded laenude andmisele ja jälgimisele.
 
-(2¹) Makrofinantsjärelevalve eesmärgil võib Eesti Pank kehtestada kõigile Eestis tegutsevatele krediidiasutustele, nende Eestis asuvatele ema- ja tütarettevõtjatele ning välisriikide krediidiasutuste Eestis tegutsevatele tütarettevõtjatele, filiaalidele ja esindustele nõuded:
+(2¹) Makrofinantsjärelevalve eesmärgil võib Eesti Pank kehtestada kõigile Eestis tegutsevatele krediidiasutustele, nende Eestis asuvatele ema- ja tütarettevõtjatele ning välisriikide krediidiasutuste Eestis tegutsevatele tütarettevõtjatele ja filiaalidele nõuded:
 
 - 1) laenusumma ja laenu tagatisvara suhtele;
 
