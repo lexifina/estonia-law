@@ -36,6 +36,12 @@
 
 - 2) käesolevas lõikes nimetatud isikutele omal algatusel mistahes olulise teabe pandikirju emiteeriva krediidiasutuse ja tema pandikirjaportfelli kohta, kui Inspektsioonil on alust arvata, et see võib oluliselt mõjutada teises lepinguriigis pandikirjade emiteerimise hindamist.
 
+(1⁸) Inspektsioon edastab koostöö käigus omal algatusel või asjakohase taotluse alusel teise lepinguriigi finantsjärelevalve asutusele sellise teabe, mis on oluline või asjakohane järelevalvefunktsioonide täitmiseks käesoleva seaduse, krediidiasutuste seaduse, väärtpaberituru seaduse ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 alusel. Teave on oluline, kui see võib oluliselt mõjutada krediidiasutuse või investeerimisühingu majandusliku toimekindluse hindamist teises lepinguriigis.
+
+(1⁹) Inspektsioon teeb käesoleva seaduse, krediidiasutuste seaduse, väärtpaberituru seaduse ning Euroopa Parlamendi ja nõukogu määruse (EL) nr 575/2013 kohaldamiseks koostööd Euroopa Pangandusjärelevalve Asutusega kooskõlas Euroopa Parlamendi ja nõukogu määrusega (EL) nr 1093/2010.
+
+(1¹⁰) Kui Inspektsioon teostab konsolideeritud järelevalvet Euroopa Liidus emaettevõtjana tegutseva krediidiasutuse, Euroopa Liidus emaettevõtjana tegutseva finantsvaldusettevõtja või Euroopa Liidus emaettevõtjana tegutseva segafinantsvaldusettevõtja kontrolli all oleva krediidiasutuse või investeerimisühingu üle, edastab ta kogu asjakohase teabe kõnealuse emaettevõtja tütarettevõtja üle järelevalvet teostavale pädevale asutusele. Inspektsioon võtab teabe asjakohasuse hindamisel arvesse tütarettevõtja olulisust Eesti finantssüsteemile.
+
 (2) Inspektsioonil on õigus käesoleva paragrahvi lõikes 1 nimetatud koostöösubjektidele edastada, neilt saada ja nendega vahetada oma ülesannete täitmiseks vajalikku konfidentsiaalset teavet käesolevas seaduses sätestatud korras. Isikuandmete edastamisel välisriiki ei kohaldata isikuandmete kaitse seaduses ning Euroopa Parlamendi ja nõukogu määruses (EL) 2016/679 füüsiliste isikute kaitse kohta isikuandmete töötlemisel ja selliste andmete vaba liikumise ning direktiivi 95/46/EÜ kehtetuks tunnistamise kohta (isikuandmete kaitse üldmäärus) (ELT L 119, 04.05.2016, lk 1–88) sätestatut, kui isikuandmete edastamisel järgitakse käesoleva seaduse § 54 lõigetes 4¹ ja 4² sätestatud tingimusi.
 
 (2¹) Kui Inspektsiooni taotlust teabe saamiseks, järelevalvemenetluse algatamiseks või muu sellise toimingu tegemiseks, samuti Inspektsiooni töötajate kohalolekuks teise lepinguriigi finantsjärelevalve asutuse korraldatavas menetluses ei täideta mõistliku aja jooksul või taotlus lükatakse tagasi, võib Inspektsioon teavitada sellisest tagasilükkamisest või täitmata jätmisest mõistliku aja jooksul asjaomast Euroopa järelevalveasutust.
@@ -74,7 +80,9 @@
 
 - 3) väärtpaberituru seaduse § 236¹¹ alusel kehtestatud täiendavate omavahendite nõue.
 
-(9²) Enne karistuse määramist või muu meetme võtmist vastavalt käesoleva paragrahvi lõike 9¹ punktile 2, konsulteerib Inspektsioon konsolideerimisgrupi järelevalve teostajaga, välja arvatud juhul, kui tegemist on kiireloomulise olukorraga või kui konsulteerimine võiks kahjustada Inspektsiooni otsuse tulemuslikkust. Konsulteerimata jätmise korral teavitab Inspektsioon viivitamata vastavast otsusest teisi asjakohaseid väärtpaberiturujärelevalve asutusi.
+(9²) Enne karistuse määramist või muu meetme võtmist vastavalt käesoleva paragrahvi lõike 9¹ punktile 2 konsulteerib Inspektsioon konsolideerimisgrupi järelevalve teostajaga.
+
+(9³) Erandina käesoleva paragrahvi lõikest 9¹ ei ole Inspektsioon kohustatud teiste väärtpaberiturujärelevalve asutustega konsulteerima, kui tegemist on kiireloomulise olukorraga või kui konsulteerimine võiks kahjustada Inspektsiooni otsuse tulemuslikkust. Konsulteerimata jätmise korral teavitab Inspektsioon viivitamata sellekohasest otsusest teisi asjakohaseid väärtpaberiturujärelevalve asutusi.
 
 (10) Enne käesoleva paragrahvi lõikes 8 nimetatud teavitamist võib Inspektsioon rakendada erandkorras mis tahes meetmeid, et kaitsta hoiustajate, investorite ja muude selliste isikute huve. Euroopa Komisjoni, Euroopa Pangandusjärelevalve Asutust ja teiste asjaomaste lepinguriikide pädevaid ametiasutusi teavitatakse sellistest meetmetest kohe.
 
@@ -96,6 +104,10 @@
 
 - 4) erakorraliste järelevalveliste meetmete ja oluliste karistuste kohta, mida on rakendatud Euroopa Parlamendi ja nõukogu määruses (EL) nr 575/2013, mis käsitleb krediidiasutuste suhtes kohaldatavaid usaldatavusnõudeid ja millega muudetakse määrust (EL) nr 648/2012 (ELT L 176, 27.06.2013, lk 1–337), sätestatud omavahendite nõuete rikkumisega seoses.
 
+(12¹) Käesoleva paragrahvi lõike 11 punktis 2 nimetatud koostöökokkuleppega võib kokku leppida lisaülesannete andmises Inspektsioonile, kui ta teostab konsolideeritud järelevalvet, ning täpsustada otsuste tegemise korda ja koostöö tegemist teiste pädevate asutustega.
+
 (13) Inspektsioon ei pea kiireloomulistel juhtudel või juhul, kui konsulteerimine vähendaks rakendatavate meetmete efektiivsust, asjaomaste pädevate asutustega konsulteerima käesoleva paragrahvi lõike 12 punktis 4 sätestatud meetmete rakendamiseks. Sellisel juhul teavitab Inspektsioon meetmete rakendamisest asjasse puutuvaid pädevaid asutusi esimesel võimalusel.
 
 (14) Inspektsioon teavitab liikmesriikide finantsjärelevalve asutusi käesoleva seaduse § 46 lõike 3 punktis 1 sätestatud tegevusloa andmisest tütarettevõtjast kindlustusandjale ning esitab koos teavitusega konsolideerimisgrupi struktuuri.
+
+(15) Kui Inspektsioon teostab konsolideeritud järelevalvet ning tal on vaja teavet, mida valdab teise riigi pädev asutus, kes on selle teabe juba edastanud kolmandale pädevale asutusele, peab Inspektsioon võimaluse korral pöörduma selle teabe saamiseks esmalt asjaomase kolmanda pädeva asutuse poole, et vältida topeltaruandlust.

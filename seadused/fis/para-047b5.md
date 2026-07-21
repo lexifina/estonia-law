@@ -38,7 +38,7 @@
 
 (3¹) Käesoleva paragrahvi lõike 3 punktis 1 nimetatud teabe hulka kuulub muu hulgas:
 
-- 1) teave investeerimisühingute konsolideerimisgrupi juriidilise ja juhtimisstruktuuri kohta, sealhulgas organisatsioonilise struktuuri kirjeldus;
+- 1) teave investeerimisühingute konsolideerimisgrupi juriidilise ja juhtimisstruktuuri kohta, sealhulgas organisatsioonilise struktuuri kirjeldus, mis hõlmab kõiki reguleeritud ja reguleerimata üksusi, reguleerimata tütarettevõtjaid ja emaettevõtjaid ning investeerimisühingute konsolideerimisgrupi reguleeritud üksuste pädevaid asutusi;
 
 - 2) teave investeerimisühingute konsolideerimisgruppi kuuluvatelt investeerimisühingutelt teabe kogumise ja selle kontrollimise menetluse kohta;
 
@@ -48,7 +48,7 @@
 
 - 5) teave väärtpaberituru seaduse § 235 punkti 9 alusel kehtestatud omavahendite erinõuete kohta või samaväärsete nõuete kohta muus lepinguriigis.
 
-(3²) Kui käesoleva paragrahvi lõikes 3¹ nimetatud teavet Inspektsioonile ei esitata või ei vastata tema järelepärimisele mõistliku aja jooksul, võib Inspektsioon pöörduda Euroopa Pangandusjärelevalve Asutuse poole vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010 artiklile 19.
+(3²) Kui Inspektsioonile ei ole esitatud asjakohast teavet vastavalt käesoleva paragrahvi lõike 3 punktile 1 viivitamata või kui koostöötaotlus, eelkõige asjakohase teabe vahetamiseks, on tagasi lükatud või kui sellele ei ole mõistliku aja jooksul vastatud, võib Inspektsioon pöörduda Euroopa Pangandusjärelevalve Asutuse poole vastavalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 1093/2010 artiklile 19.
 
 (4) Kui Inspektsioon ei teosta konsolideeritud järelevalvet, on tal õigus nõuda enda kaasamist kolleegiumisse juhul, kui Inspektsioon teostab finantsjärelevalvet konsolideerimisgruppi kuuluva krediidiasutustest tütarettevõtja üle või kui teise lepinguriigi krediidiasutuse Eestis asutatud filiaal on tunnistatud olulise tähtsusega filiaaliks.
 
@@ -66,4 +66,26 @@
 
 - 4) teavitab õigeks ajaks kõiki asjasse puutuvaid finantsjärelevalve asutusi ja Euroopa Pangandusjärelevalve Asutust kolleegiumi rakendatud meetmetest.
 
+(6¹) Konsolideeritud järelevalve teostamise korral võtab Inspektsioon arvesse kolleegiumi liikmeteks olevate finantsjärelevalve asutuste kavandatava või koordineeritava järelevalvetegevuse olulisust.
+
 (7) Kolleegiumi tegevuses osalevale isikule kohaldub teabe edastamise osas käesoleva seaduse § 54 lõikes 4¹ sätestatu.
+
+(8) Kui Inspektsioon teostab järelevalvet kolmanda riigi krediidiasutuse tütarettevõtja või filiaali üle, peab ta moodustama käesoleva seaduse § 47¹ lõike 4⁶ kohaldamiseks kolleegiumi, mis vastab käesoleva paragrahvi lõigetes 1², 1³, 3–4 ja 5–7 sätestatud tingimustele.
+
+(9) Kolleegiumi moodustamise korral võetakse arvesse järgmist:
+
+- 1) kui kolleegium on moodustatud järelevalve teostamiseks kolmanda riigi konsolideerimisgrupi tütarettevõtjast krediidiasutuse üle, peab järelevalve hõlmama ka samasse konsolideerimisgruppi kuuluvate esimesse klassi liigitatud kolmanda riigi krediidiasutuse filiaale;
+
+- 2) kui kolmanda riigi konsolideerimisgrupp on asutanud kolmanda riigi krediidiasutuse filiaale rohkem kui ühes Euroopa Liidu lepinguriigis, aga mitte ühtegi sellist kolmanda riigi krediidiasutusest tütarettevõtjat, kes kuuluks käesolevas paragrahvis sätestatud kolleegiumi järelevalve alla, moodustatakse kolleegium järelevalve teostamiseks samasse konsolideerimisgruppi kuuluvate esimesse klassi liigitatud kolmanda riigi krediidiasutuse filiaalide üle;
+
+- 3) kui kolmanda riigi konsolideerimisgrupp on asutanud esimesse klassi liigitatud kolmanda riigi krediidiasutuse filiaale rohkem kui ühes Euroopa Liidu lepinguriigis ja vähemalt ühe sellise kolmanda riigi krediidiasutuse tütarettevõtja, kes ei kuuluks käesolevas paragrahvis sätestatud kolleegiumi järelevalve alla, moodustatakse kolleegium järelevalve teostamiseks samasse konsolideerimisgruppi kuuluvate kolmanda riigi filiaalide ja tütarettevõtjate üle.
+
+(10) Lisaks käesoleva paragrahvi lõigetes 1², 1³, 3–4 ja 5–7 sätestatule peab kolleegium:
+
+- 1) koostama aruande kolmanda riigi konsolideerimisgrupi struktuuri ja tegevuse kohta Euroopa Liidus ning ajakohastama seda kord aastas;
+
+- 2) jagama teavet krediidiasutuste seaduse § 96 lõigetes 1, 5 ja 10, § 97² lõigetes 1, 3 ja 3¹ ning käesoleva seaduse § 53 lõike 3 punktis 3 sätestatud järelevalvealase läbivaatamise ja hindamise tulemuste kohta;
+
+- 3) tegema kõik endast oleneva, et kooskõlastada krediidiasutuste seaduse § 104 lõike 1 punktides 1¹, 5, 16¹, 19, 20 ja 22–24 sätestatud järelevalvemeetmete kohaldamine;
+
+- 4) tegema ja koordineerima koostööd asjaomaste kolmanda riigi järelevalveasutustega, kui see on asjakohane.

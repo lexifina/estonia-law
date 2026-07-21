@@ -1,6 +1,6 @@
 # § 53. Inspektsiooni tegevuse avalikustamine
 
-(1) Nõukogu otsused avaldatakse Inspektsiooni poolt tema veebilehel. Käesoleva seaduse § 7 lõike 2 punktides 7 ja 8 ning § 54 lõikes 2 nimetatud teavet sisaldavad otsused ei ole avalik teave, välja arvatud teave juhatuse esimehega ametilepingu lõpetamise asjaolude kohta.
+(1) Nõukogu otsused avaldatakse Inspektsiooni poolt tema veebilehel. Käesoleva seaduse § 7 lõike 2 punktides 7 ja 8 ning § 54 lõikes 2 nimetatud teavet sisaldavad otsused ei ole avalik teave, välja arvatud teave juhatuse esimehega ametilepingu lõpetamise asjaolude kohta, võttes arvesse § 22 lõike 4 teises lauses sätestatud piirangut.
 
 (2) Juhatuse otsused ei ole avalik teave ning need avaldatakse üksnes käesoleva seaduse §-s 2 nimetatud seadustes sätestatud juhtudel ja korras.
 
@@ -50,7 +50,7 @@
 
 (3²) Inspektsioon avaldab oma veebilehel lingid, mille kaudu käesoleva seaduse § 2 lõikes 1 nimetatud õigusaktid on Riigi Teatajast kättesaadavad.
 
-(4) Inspektsioon avalikustab oma veebilehel valdkonna eest vastutava ministri kehtestatud korras ja ulatuses andmed:
+(4) Inspektsioon avalikustab finantssektori läbipaistvuse eesmärgil oma veebilehel valdkonna eest vastutava ministri kehtestatud korras ja ulatuses andmed:
 
 - 1) Eesti finantsjärelevalve subjektide, nende välisriigis asuvate filiaalide, tütarettevõtjate, esinduste ning nende poolt välisriigis piiriüleste teenuste osutamise kohta;
 
@@ -62,4 +62,14 @@
 
 - 4) Eestis emiteeritud pandikirjade ja neid emiteerinud emitentide kohta vastavalt pandikirjaseaduses sätestatule.
 
+(4¹) Käesoleva paragrahvi lõikes 4 sätestatud avalikustamisel võib füüsilisest isikust järelevalve subjekti ja kutselise investori kohta avalikustada järgmised üldandmed:
+
+- 1) ees- ja perekonnanimi;
+
+- 2) isikukood või selle puudumise korral sünniaeg;
+
+- 3) aadress, telefoninumber ja e-posti aadress.
+
 (5) Finantsinspektsioon avalikustab oma veebilehel andmed Eesti aktsiaemitentide juhtorganite soolise tasakaalu kohta vastavalt väärpaberituru seaduses sätestatule.
+
+(6) Käesoleva paragrahvi lõike 3 punktides 1, 1¹, 2, 3 ja 6 nimetatud teave avalikustatakse ühtses vormingus ning seda ajakohastatakse regulaarselt. Teave peab olema piisavalt põhjalik ja täpne, et võimaldada eri lepinguriikide finantsjärelevalve asutuste avalikustatud käesoleva paragrahvi lõike 3 punktides 2, 3 ja 6 nimetatud teavet sisuliselt võrrelda.
