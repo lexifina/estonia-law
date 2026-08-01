@@ -1,3 +1,3 @@
 # § 3. Preemia suurus
 
-Preemia suurus määratakse igal aastal riigieelarves.
+Preemia suuruse kehtestab valdkonna eest vastutav minister määrusega.
