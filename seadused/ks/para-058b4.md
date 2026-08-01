@@ -2,7 +2,7 @@
 
 (1) Kohtuniku võib tema soovil ja kohtu esimehe nõusolekul tähtajaliselt üle viia juriidilisele tööle riigi ametiasutuses või avalik-õigusliku ülikooli õigusteaduse õppejõuks. Kohtuniku võib nimetada riigi peaprokuröriks, õiguskantsleriks või riigikontrolöriks.
 
-(2) Kohtunik võib kohtu esimehe nõusolekul töötada tähtajaliselt juriidilisel tööl rahvusvahelises organisatsioonis või Euroopa Liidu liikmesriigi avalik-õigusliku ülikooli õigusteaduse õppejõuna. Kohtunik võib olla valitud või nimetatud ametikohale rahvusvahelises kohtuinstitutsioonis või Euroopa prokuröri ametikohale.
+(2) Kohtunik võib kohtu esimehe nõusolekul töötada tähtajaliselt juriidilisel tööl rahvusvahelises organisatsioonis või Euroopa Liidu liikmesriigi avalik-õigusliku ülikooli õigusteaduse õppejõuna. Kohtunik võib olla valitud või nimetatud ametikohale rahvusvahelises kohtuinstitutsioonis või Euroopa Prokuratuuri peaprokuröri, Euroopa prokuröri või Euroopa delegaatprokuröri ametikohale.
 
 (3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud korras väljaspool kohut töötamise korral peatuvad kohtuniku volitused, kuid säilivad kohtuniku muud tagatised.
 
