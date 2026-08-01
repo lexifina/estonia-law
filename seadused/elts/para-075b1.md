@@ -32,6 +32,8 @@
 
 (1¹) Kui võrguettevõtja korrigeerib võrgueeskirjas sätestatud korras andmevahetusplatvormil turuosalise mõõteandmeid, esitab müüja turuosalisele korrigeeriva arve, märkides arvele korrigeerimise põhjuse.
 
+(1²) Võrguettevõtja ja elektrimüüja arveldavad tootja ning tarbijaga kauplemisperioodidel netomõõdetud elektrienergia koguste eest.
+
 (2) Müüja vahetamise korral esitab müüja tarbijale lõpparve hiljemalt kuue nädala jooksul pärast müügilepingu lõppemist. Kui pärast lõpparve esitamist tuvastatakse mõõtesüsteemi rike või esitatud andmete erinevus tegelikust tarbimisest, korrigeeritakse andmevahetusplatvormil tarbija mõõteandmeid ning müüja esitab tarbijale lõpparvet korrigeeriva arve.
 
 (2¹) Tarbijale esitataval arvel tuleb eraldi esitada elektrienergia hind, võrgutasud ning lisanduvad tasud, maksud ja lõivud vastavalt mõistetele, mis on sätestatud Euroopa Parlamendi ja nõukogu määruses (EL) 2016/1952, mis käsitleb Euroopa maagaasi- ja elektrihinnastatistikat ning millega tunnistatakse kehtetuks direktiiv 2008/92/EÜ (ELT L 311, 17.11.2016, lk 1–12).
