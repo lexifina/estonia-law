@@ -18,6 +18,16 @@
 
 (1²) Käesoleva paragrahvi lõikes 1¹ sätestatu ei takista sõidukit kontrolliks välja valida ka juhuvaliku alusel või kui on põhjust arvata, et sõidukil võib esineda käesoleva seaduse § 73 lõikes 7¹ nimetatud oluline või ohtlik rike või puudus.
 
+(1³) Teisaldatava automaatse liiklusjärelevalve süsteemi kasutamisel sõidukiiruse mõõtmiseks paigaldab liiklusjärelevalve teostaja enne sõidukiiruse mõõtmist kiirusmõõturi asukohta automaatkontrolli osutusmärgi:
+
+- 1) väljaspool asulat 300 kuni 500 meetri kaugusele;
+
+- 2) asulas 150 kuni 300 meetri kaugusele.
+
+(1⁴) Kui automaatse liiklusjärelevalve süsteemi kasutamisel sõidukiiruse mõõtmiseks on rikutud käesoleva paragrahvi lõikes 1³ sätestatud nõudeid, on sõidukiiruse mõõtmise tulemus kehtetu.
+
+(1⁵) Käesoleva paragrahvi lõikes 1³ nimetatud osutusmärgi paigaldamise täpsemad nõuded kehtestab Vabariigi Valitsus määrusega.
+
 (2) Automaatse liiklusjärelevalve süsteemiga kogutud liiklusalaste õigusrikkumiste andmeid töödeldakse politsei andmekogus.
 
 (3) [Kehtetu]
