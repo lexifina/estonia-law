@@ -30,6 +30,8 @@
 
 - 13) liikluskorralduse projektide tegemine.
 
+(2¹) Käesoleva paragrahvi lõike 2 punktis 11 nimetatud liiklusohutuse auditi tegevusalal tegutsedes on pädeva isiku tõendatud kvalifikatsiooni eeldus käesoleva seadustiku § 102 lõike 2 punktis 5 nimetatud õppekava läbimine ning õppekava korduv läbimine iga seitsme aasta tagant.
+
 (3) Kui isik on omandanud töö eripärale vastava kvalifikatsiooni välisriigis, ei pea ta oma kvalifikatsiooni tõendama kutseseaduse kohase kutsega või muu õigusakti kohase pädevustunnistusega. Välisriigis omandatud kvalifikatsiooni vastavust käesolevast seadustikust tulenevatele nõuetele hindab ja tõendab välisriigi kutsekvalifikatsiooni tunnustamise seaduse kohaselt:
 
 - 1) Tarbijakaitse ja Tehnilise Järelevalve Amet;

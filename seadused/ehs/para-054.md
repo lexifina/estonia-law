@@ -24,12 +24,12 @@
 
 (5) Pädev asutus kaasab menetlusse taotluses märgitud kinnisasja omaniku, kui taotlust ei ole esitanud omanik, ja vajaduse korral kinnisasjaga piirneva kinnisasja omaniku.
 
-(6) Pädev asutus esitab kasutusloa taotluse eelnõu vajaduse korral:
+(6) Pädev asutus esitab kasutusloa taotluse vajaduse korral:
 
 - 1) kooskõlastamiseks asutusele, kelle õigusaktist tulenev pädevus on seotud kasutusloa taotluse esemega;
 
 - 2) arvamuse avaldamiseks asutusele või isikule, kelle õigusi või huve võib ehitis puudutada.
 
-(7) Kui kasutusloa eelnõu kohta on kooskõlastamise või arvamuste andmise käigus esitatud märkusi, võtab pädev asutus need asjakohaselt arvesse või põhjendab arvestamata jätmist. Kasutusluba antakse elektrooniliselt ehitisregistrisse.
+(7) Kui kasutusloa taotluse kohta on kooskõlastamise või arvamuste andmise käigus esitatud märkusi, võtab pädev asutus need asjakohaselt arvesse või põhjendab arvestamata jätmist. Kasutusluba antakse elektrooniliselt ehitisregistrisse.
 
-(8) Kui kooskõlastaja või arvamuse andja ei ole kümne päeva jooksul kasutusloa eelnõu saamisest arvates kooskõlastamisest keeldunud või arvamust avaldanud ega ole taotlenud tähtaja pikendamist, loetakse kasutusloa eelnõu kooskõlastaja poolt vaikimisi kooskõlastatuks või eeldatakse, et arvamuse andja ei soovi kasutusloa eelnõu kohta arvamust avaldada, kui seaduses ei ole sätestatud teisiti.
+(8) Kui kooskõlastaja või arvamuse andja ei ole kümne päeva jooksul kasutusloa taotluse saamisest arvates kooskõlastamisest keeldunud või arvamust avaldanud ega ole taotlenud tähtaja pikendamist, loetakse kasutusloa taotlus kooskõlastaja poolt vaikimisi kooskõlastatuks või eeldatakse, et arvamuse andja ei soovi kasutusloa taotluse kohta arvamust avaldada, kui seaduses ei ole sätestatud teisiti.

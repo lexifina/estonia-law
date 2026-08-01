@@ -1,6 +1,6 @@
 # § 26. Projekteerimistingimused detailplaneeringu koostamise kohustuse puudumisel
 
-(1) Projekteerimistingimused on vajalikud ehitusloakohustusliku hoone või olulise avaliku huviga rajatise (edaspidi käesolevas peatükis oluline rajatis) ehitusprojekti koostamiseks, kui puudub detailplaneeringu koostamise kohustus.
+(1) Projekteerimistingimused on vajalikud ehitusloakohustusliku hoone või ehitusloakohustusliku olulise avaliku huviga rajatise (edaspidi käesolevas peatükis oluline rajatis) ehitusprojekti koostamiseks, kui puudub detailplaneeringu koostamise kohustus, või muudel seaduses sätestatud juhtudel.
 
 (2) Pädev asutus annab projekteerimistingimused hoone või olulise rajatise:
 
@@ -8,15 +8,19 @@
 
 - 2) laiendamiseks üle 33 protsendi selle esialgu kavandatud mahust.
 
+(2¹) Pädev asutus võib isiku taotluse alusel anda projekteerimistingimused ka käesoleva paragrahvi lõigetes 1 ja 2 nimetamata juhul.
+
 (3) Projekteerimistingimuste andmisel arvestatakse:
 
 - 1) hoone või olulise rajatise asukohas väljakujunenud keskkonda, sealhulgas hoonestuslaadi;
 
 - 2) et projekteerimistingimuste andmine ei oleks vastuolus õigusaktide, isikute õiguste või avaliku huviga;
 
-- 3) üldplaneeringus määratud tingimusi;
+- 3) planeeringus määratud tingimusi;
 
-- 4) muinsuskaitse eritingimusi, kui need on nõutavad muinsuskaitseseaduse kohaselt.
+- 4) muinsuskaitse eritingimusi, kui need on nõutavad muinsuskaitseseaduse kohaselt;
+
+- 5) planeerimisseaduse §-s 8 sätestatud põhimõtet.
 
 (4) Projekteerimistingimustega määratakse asjakohasel juhul hoone või olulise rajatise:
 
@@ -32,7 +36,7 @@
 
 - 6) arhitektuurilised, ehituslikud ja kujunduslikud tingimused;
 
-- 7) maa- või veealal asuvate ehitiste teenindamiseks vajaliku ehitise võimalik asukoht;
+- 7) teenindamiseks vajaliku ehitise võimalik asukoht;
 
 - 8) ehitusuuringu tegemise vajadus;
 

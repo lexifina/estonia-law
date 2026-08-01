@@ -6,4 +6,6 @@
 
 - 1) ladustada materjale ning teha lõhkamis-, puurimis-, kaevandamis-, vaia-, kaeve-, täite-, üleujutus- või kuivendustöid ja ehitiste juures ka tõstetöid;
 
-- 2) veekogus asuva ühisveevärgi ja -kanalisatsiooni ehitiste juures teha süvendustöid, pinnase teisaldamistöid, uputada tahkeid aineid, ankurdada veesõidukit või vedada ankruid, kette, logisid, traale või võrke.
+- 2) veekogus asuva ühisveevärgi ja -kanalisatsiooni ehitiste juures teha süvendustöid, pinnase teisaldamistöid, uputada tahkeid aineid, ankurdada veesõidukit või vedada ankruid, kette, logisid, traale või võrke;
+
+- 3) istutada puid.

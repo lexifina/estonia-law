@@ -6,7 +6,7 @@
 
 (3) Ehitusdokumendid on eelkõige:
 
-- 1) teostusjoonised;
+- 1) teostusjoonised või teostusmudel;
 
 - 2) ehituspäevik;
 
@@ -14,12 +14,12 @@
 
 - 4) töökoosolekute protokollid;
 
-- 5) muud ehitamist iseloomustavad dokumendid, sealhulgas seadmete seadistus- ja katseprotokollid, paigaldus-, hooldus- ja kasutusjuhendid.
+- 5) muud ehitamist iseloomustavad dokumendid, sealhulgas seadmete ja tehnosüsteemi seadistus- ja katseprotokollid ning paigaldusjuhendid.
 
 (4) Ehitusdokumendid tuleb üle anda ehitisregistrile, kohaliku omavalitsuse üksusele või muule õigusaktiga määratud pädevale asutusele. Eelistada tuleb dokumentide elektroonilist üleandmist.
 
 (5) Valdkonna eest vastutav minister kehtestab määrusega:
 
-- 1) ehitamise dokumenteerimisele esitatavad nõuded;
+- 1) ehitamise dokumenteerimisele ja ehitusdokumentidele esitatavad nõuded;
 
-- 2) ehitusdokumentide säilitamisele ja üleandmisele esitatavad nõuded, täpsustades, millised dokumendid tuleb üle anda.
+- 2) ehitusdokumentidele, nende üleandmisele ja säilitamisele esitatavad nõuded, seejuures täpsustades, millised dokumendid tuleb üle anda.

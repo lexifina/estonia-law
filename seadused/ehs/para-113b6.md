@@ -11,3 +11,5 @@
 - 2) taotluses toodud veekogu piiritletud ala on kooskõlas kehtestatud riigi eriplaneeringus määratud tuuleelektrijaama rajamiseks sobivaima asukohaga ja
 
 - 3) taotluse aluseks oleva riigi eriplaneeringu kehtestamisest ei ole möödas üle viie aasta.
+
+(4) Hoonestusloa taotlusele ei kohaldata käesoleva paragrahvi lõigetes 1 ja 2 sätestatut, kui taotlus on esitatud avaliku veekogu koormamiseks veekaabelliini, torujuhtme või muu samaväärse kaldaga ühendatud tehnovõrgu või -rajatisega.

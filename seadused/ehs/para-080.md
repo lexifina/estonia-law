@@ -14,7 +14,7 @@
 
 (3) Lift on:
 
-- 1) ehitisse püsivalt paigaldatud, eri tasapindade vahel liikuv tõsteseade, mille kandur liigub piki horisontaalpinna suhtes üle 15-kraadise kaldega jäiku juhikuid ja mis on ette nähtud kas ainult inimese veoks, inimese ja asja veoks või ainult asja veoks, kui inimene pääseb kandurile takistuseta ja juhtimisseadmed on kanduris või kanduril oleva inimese käeulatuses;
+- 1) ehitisse püsivalt paigaldatud, eri tasapindade vahel liikuv tõsteseade, mille tõstekõrgus on üle 2,5 meetri ning mis on ette nähtud kas ainult inimese veoks, inimese ja asja veoks või ainult asja veoks, kui inimene pääseb kandurile takistuseta ning juhtimisseadmed on kanduris või kanduril oleva inimese käeulatuses;
 
 - 2) käesoleva lõike punktis 1 sätestatud fikseeritud suunal liikuv tõsteseade ka siis, kui see ei liigu mööda jäiku juhikuid, näiteks käärlift.
 

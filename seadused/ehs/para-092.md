@@ -10,12 +10,12 @@
 
 (5) Avalikult kasutatav tee on riigitee, kohalik tee ja avalikuks kasutamiseks määratud eratee. Avalikult kasutatavat teed võib kasutada igaüks õigusaktides sätestatud piiranguid järgides.
 
-(6) Riigitee on riigile kuuluv tee, mille osas omaniku ülesandeid täidab Transpordiamet.
+(6) [Kehtetu]
 
-(7) Kohalik tee on tee, mille osas omaniku ülesandeid täidab kohaliku omavalitsuse üksus. Kohalik tee võib olla avalikuks kasutamiseks määratud eratee, kohaliku omavalitsuse üksusele kuuluv tee või kohaliku omavalitsuse volikogu otsuse kohaselt kohaliku omavalitsuse hallatav kohaliku liikluse korraldamiseks vajalik muu tee.
+(7) [Kehtetu]
 
 (8) Avalikkusele ligipääsetav eratee on tee, mis on tee omaniku poolt määratud avalikkusele suunatud funktsiooniga ja mis ei ole riigitee või kohalik tee.
 
-(9) Üleeuroopalise teedevõrgu teena käsitletakse Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1315/2013 nimetatud Eesti territooriumil asuvaid teid.
+(9) Üleeuroopalise teedevõrgu teed on Euroopa Parlamendi ja nõukogu määruses (EL) 2024/1679, milles käsitletakse liidu suuniseid üleeuroopalise transpordivõrgu arendamise kohta ning millega muudetakse määrusi (EL) 2021/1153 ja (EL) nr 913/2010 ja tunnistatakse kehtetuks määrus (EL) nr 1315/2013 (ELT L, 2024/1679, 28.06.2024), märgitud teed.
 
-(10) Valdkonna eest vastutav minister kehtestab määrusega tee liikide ja tee koosseisu kuuluvate rajatiste loetelu, tee ehitamise ja korrashoiu termineid ning riigiteede nimekirja.
+(10) Tee ehitamise ja korrashoiu terminid ning üleeuroopalise teedevõrgu teede asukohad Eesti territooriumil kehtestab valdkonna eest vastutav minister määrusega.

@@ -6,7 +6,7 @@
 
 - 2) töö tegemise aeg;
 
-- 3) puurimismeetodi ja isolatsiooni tegemise kirjeldus;
+- 3) tehtud tööde kirjeldus, sealhulgas puurimismeetodi ja isolatsiooni tegemise kirjeldus;
 
 - 4) vastavalt puurimissügavusele puuri ja manteltoru läbimõõt ning geoloogilise läbilõike kirjeldus;
 

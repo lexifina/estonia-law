@@ -10,4 +10,6 @@
 
 - 2) ehitise ebaseadusliku ehitamisega on kinnisasja omanikule või kinnisasjaga piirnevate kinnisasjade omanikele kaasnenud püsiv negatiivne mõju, mis on üleliia koormav ja mida ei ole võimalik piisavalt vähendada ega leevendada;
 
-- 3) ehitusloas, kasutusloas või muus haldusaktis määratud ehitise lammutamise tähtaeg on saabunud ja ehitist ei ole lammutatud või teisaldatud.
+- 3) ehitise lammutamiseks kehtestatud tähtaeg on saabunud ning uut tähtaega ei ole võimalik määrata.
+
+(4) Korrakaitseorganil on õigus korrarikkumise väljaselgitamiseks peatada ehitise ehitamine või selle kasutamine ka ohukahtluse korral.

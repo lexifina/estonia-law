@@ -1,6 +1,6 @@
 # § 31. Projekteerimistingimuste menetlus
 
-(1) Pädev asutus otsustab projekteerimistingimuste andmise menetluse korraldamise avatud menetlusena. Projekteerimistingimuste andmine avatud menetlusena tuleb korraldada käesoleva seadustiku §-s 27 ja planeerimisseaduse § 125 lõikes 5 nimetatud juhul.
+(1) Pädev asutus võib otsustada projekteerimistingimuste andmise menetluse korraldamise avatud menetlusena. Projekteerimistingimuste andmine avatud menetlusena tuleb korraldada planeerimisseaduse § 125 lõikes 5 nimetatud juhul.
 
 (2) Pädev asutus koostab projekteerimistingimuste eelnõu, korraldab selle kohta eelkõige elektroonilise arvamuste kogumise ja eelnõu kooskõlastamise ning annab projekteerimistingimused 30 päeva jooksul taotluse esitamise päevast arvates. Kui pädev asutus otsustab menetluse korraldada avatud menetlusena, antakse projekteerimistingimused 60 päeva jooksul taotluse esitamise päevast arvates. Pädev asutus annab kooskõlastamiseks või arvamuse avaldamiseks kuni kümme päeva.
 

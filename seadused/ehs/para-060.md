@@ -10,7 +10,7 @@
 
 - 4) ehitamise andmed;
 
-- 5) vallasasjast ehitise omaniku andmed;
+- 5) vallasasjast ehitise omaniku üldandmed;
 
 - 6) ehitustehniliste uuringute andmed;
 
@@ -18,7 +18,7 @@
 
 - 8) ehitise hooldusjuhend;
 
-- 9) ehitise või ehitamisega seotud isikute andmed;
+- 9) ehitise või ehitamisega seotud isikute üldandmed;
 
 - 10) andmed ehitise või ehitamisega seonduvate taotluste ning projekteerimistingimuste, teatiste, lubade ja ettekirjutuste kohta;
 
@@ -30,9 +30,13 @@
 
 - 14) vajaduse korral muud ehitise või ehitamisega seonduvad andmed.
 
+(1¹) Funktsionaalselt koos toimivaid ehitisi võib käsitleda käesolevas seadustikus sätestatud teatise- ja loamenetluses koos, kuid ehitisregistrisse kantakse iga ehitis eraldi.
+
 (2) Ehitisregistri põhimääruses võib täpsustada käesoleva paragrahvi lõikes 1 sätestatud andmete koosseisu ning registrisse kandmise erisusi tulenevalt ehitise kasutamise otstarbest.
 
 (3) Ehitisregistri andmed avaldatakse ehitisregistri veebilehel. Ehitisregistri andmed tehakse kättesaadavaks X-tee kaudu.
+
+(3¹) Ehitise või ehitamisega seotud füüsilise isiku nimi, isikukood, sünniaeg ja kontaktandmed avalikustatakse ehitisregistris, sealhulgas ehitisregistrisse kantud dokumendis, mis tõendab ehitise, ehitamise või ehitise kasutamise nõuetele vastavust, üksnes juhul, kui need andmed on vajalikud ehitise või ehitamisega seotud nõuete täitmise tagamiseks ja kontrollimiseks ning sellega seotud menetluste läbiviimiseks.
 
 (4) Ehitisregistri veebilehe ja X-tee kaudu on juurdepääs kõikidele ehitisregistri andmetele, välja arvatud hooneregistri arhiivi andmed, täidetud ettekirjutusega seotud andmed ja registrist kustutatud ehitise andmed.
 
