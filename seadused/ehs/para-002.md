@@ -1,6 +1,6 @@
 # § 2. Seadustiku kohaldamisala
 
-(1) Käesolevat seadustikku kohaldatakse ehitisele, selle kavandamisele ning ehitamisele, kasutamisele ja korrashoiule niivõrd, kuivõrd seda ei ole reguleeritud muu seadusega, ratifitseeritud rahvusvahelise lepinguga või Euroopa Liidu õigusaktiga. Käesolev seadustik kehtib ka territoriaalmeres ja majandusvööndis.
+(1) Käesolevat seadustikku kohaldatakse ehitisele, selle kavandamisele ning ehitamisele, kasutamisele ja korrashoiule niivõrd, kuivõrd seda ei ole reguleeritud muu seadusega, ratifitseeritud rahvusvahelise lepinguga või Euroopa Liidu õigusaktiga. Käesoleva seadustiku nõuded tegevusele avalikus veekogus kohalduvad samaväärselt ka tegevusele mereala majandusvööndis.
 
 (2) Käesolevat seadustikku ei kohaldata päästesündmuse toimumisel, ohu tõrjumisel ja kõrvaldamisel ning päästesündmuse tagajärgede leevendamisel viivitamata tehtavale, vältimatu ja edasilükkamatu vajaduse tõttu ehitamisele.
 

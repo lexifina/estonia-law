@@ -12,7 +12,7 @@ Pädev asutus keeldub ehitusloa andmisest, kui:
 
 - 5) ehitusprojekt ei vasta ehitusprojektile esitatavatele nõuetele;
 
-- 6) käesoleva seadustiku § 42 lõike 7 punktis 1 nimetatud asutus on jätnud ehitusloa eelnõu põhjendatud juhul kooskõlastamata;
+- 6) käesoleva seadustiku § 42 lõike 7 punktis 1 nimetatud asutus on jätnud ehitusloa taotluse põhjendatud juhul kooskõlastamata;
 
 - 7) pädev asutus on algatanud ehitusprojekti aluseks olnud detailplaneeringu kehtetuks tunnistamise menetluse;
 

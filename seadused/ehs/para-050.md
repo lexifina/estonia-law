@@ -10,7 +10,7 @@
 
 (5) Ehitise osale võib anda osakasutusloa, kui ehitise osa on valmis ning täidetud on õigusaktides esitatud nõuded, eelkõige nõue, et ehitist on võimalik ohutult kasutada.
 
-(6) Kui koos kasutusloa taotlusega esitatav ehitusprojekt sisaldab mitut hoonet ja neid teenindavaid rajatisi, antakse kasutusluba iga hoone kohta eraldi. Kasutusluba antakse eraldi ka igale iseseisvalt kasutatavale rajatisele.
+(6) [Kehtetu]
 
 (7) Valdkonna eest vastutav minister kehtestab määrusega:
 

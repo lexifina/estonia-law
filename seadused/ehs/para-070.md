@@ -12,7 +12,7 @@
 
 - 4) takistada ehitise hooldamist, sealhulgas kaitsevööndiga ehitise asukohast või ehitisest tulenevast ohust teavitavate tähiste paigaldamist;
 
-- 5) takistada kaitsevööndis asuva taimestiku või pinnase säilitamist seisundis, mis ei ohusta ehitist;
+- 5) takistada kaitsevööndiga ehitisele taimestiku või pinnase tõttu tekkinud ohu likvideerimist;
 
 - 6) muud seaduses sätestatud tegevused.
 

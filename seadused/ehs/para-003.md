@@ -4,7 +4,7 @@
 
 (2) Ehitis on hoone või rajatis. Hoone on väliskeskkonnast katuse ja teiste välispiiretega eraldatud siseruumiga ehitis. Rajatis on ehitis, mis ei ole hoone.
 
-(3) Funktsionaalselt koos toimivat ehituslikku kompleksi, mis võib koosneda nii hoonetest kui ka rajatistest, võib käesolevas seadustikus sätestatud teatise- ja loamenetlustes käsitleda ühe ehitisena.
+(3) [Kehtetu]
 
 (4) Ajutine ehitis on lühemaks kui viieaastaseks kasutamiseks mõeldud ehitis, mis lammutatakse selle ajavahemiku möödumisel.
 

@@ -12,4 +12,6 @@
 
 - 5) seaduses sätestatud juhul omanikujärelevalve.
 
-(2) Kui omanik ehitab või koostab ehitusprojekti ise või teeb muid käesoleva seadustikuga reguleeritud töid, peab ta järgima asjatundlikkuse põhimõtet ja tagama töö nõuetele vastavuse, sealhulgas asjakohasel juhul ehitamist dokumenteerima.
+(2) Kui omanik koostab ehitusprojekti, ehitab või teeb omanikujärelevalvet või muid käesoleva seadustikuga reguleeritud töid ise, peab ta järgima asjatundlikkuse põhimõtet ja tagama töö nõuetele vastavuse, sealhulgas asjakohasel juhul ehitamist dokumenteerima.
+
+(3) Kui juriidilisest isikust omanik ehitab ehitusloakohustuslikku ehitist või koostab ehitusloakohustusliku ehitise ehitusprojekti ise, siis kohalduvad talle samad nõuded nagu majandustegevuse korras tegutsevale isikule, sealhulgas peab tema kvalifikatsiooni tõendama haridusel ja töökogemusel põhinev kutseseaduse kohane kutse või muu õigusakti kohane pädevustunnistus.

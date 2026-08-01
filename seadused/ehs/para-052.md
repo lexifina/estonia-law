@@ -28,4 +28,6 @@
 
 (3) Koos kasutusloa taotlusega esitatakse ehitusprojekt, mille järgi ehitis ehitati. Ehitusprojekti ei pea esitama, kui kasutusloa taotlus esitatakse ainult ehitise kasutamise otstarbe muutmiseks.
 
+(3¹) Kui pärast ehitusloa andmist on ehitusprojekti nõuetele vastavuse kontrollimiseks tehtud ekspertiis, esitatakse koos kasutusloa taotlusega ekspertiisiakt.
+
 (4) Kasutusloa taotluse, selle esitamise korra ja kasutusloa vorminõuded kehtestab valdkonna eest vastutav minister määrusega.

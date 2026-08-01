@@ -16,7 +16,7 @@ Pädev asutus keeldub kasutusloa andmisest, kui:
 
 - 7) audit on tegemata;
 
-- 8) käesoleva seadustiku § 54 lõike 6 punktis 1 nimetatud asutus on jätnud kasutusloa eelnõu põhjendatud juhul kooskõlastamata;
+- 8) käesoleva seadustiku § 54 lõike 6 punktis 1 nimetatud asutus on jätnud kasutusloa taotluse põhjendatud juhul kooskõlastamata;
 
 - 9) ehitise kasutamisega kaasneb oluline keskkonnamõju, mida ei ole võimalik piisavalt vältida ega leevendada;
 

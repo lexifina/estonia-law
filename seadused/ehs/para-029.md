@@ -10,7 +10,7 @@
 
 - 3) ehitamisega hõlmatava kinnisasja andmed ja katastritunnus;
 
-- 4) projekteerimistingimuste taotlemise eesmärk, sealhulgas kavandatava hoone või olulise avaliku huviga rajatise kirjeldus või sellega seonduva ehitamise liik ja võimalik asukoht kinnisasjal;
+- 4) projekteerimistingimuste taotlemise eesmärk, sealhulgas kavandatava ehitise kirjeldus või sellega seotud ehitamise liik ja võimalik asukoht kinnisasjal;
 
 - 5) andmed riigilõivu tasumise kohta;
 

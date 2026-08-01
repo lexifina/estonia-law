@@ -12,4 +12,4 @@
 
 - 3) ehitusprojekt ei taga põhjavee kaitse nõuete täitmist.
 
-(4) Puurkaevu või -augu lammutamise teatis esitatakse lisaks pädevale asutusele ka Keskkonnaametile.
+(4) [Kehtetu]

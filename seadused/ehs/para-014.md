@@ -4,7 +4,7 @@
 
 - 1) ehitisele esitatavaid nõudeid, sealhulgas kasutusotstarbest tulenevaid erinõudeid;
 
-- 2) asjakohaseid riskianalüüse ja muid ehitise asukohaga seonduvaid asjaolusid;
+- 2) asjakohaseid ehitusuuringuid ning riskianalüüse ja muid ehitise asukohaga seonduvaid asjaolusid;
 
 - 3) planeeringut või projekteerimistingimusi nende olemasolu või olemasolu kohustuse korral;
 
@@ -22,6 +22,6 @@
 
 (4) Valdkonna eest vastutav minister kehtestab määrusega:
 
-- 1) ehitusprojekti ekspertiisile esitatavad nõuded, sealhulgas täpsemad kriteeriumid nende ehitiste määratlemiseks, mille ehitusprojektile tuleb teha ekspertiis;
+- 1) ehitusprojekti ekspertiisile, selle esitamisele ja säilitamisele esitatavad nõuded, sealhulgas täpsemad kriteeriumid nende ehitiste määratlemiseks, mille ehitusprojektile tuleb teha ekspertiis;
 
-- 2) ehitusuuringutele esitatavad nõuded, sealhulgas uuringu tulemuste vormistamisele ja nende esitamisele.
+- 2) ehitusuuringutele, nende esitamisele ja säilitamisele esitatavad nõuded, sealhulgas nõuded uuringu andmekoosseisule ning tulemuste vormistamisele.

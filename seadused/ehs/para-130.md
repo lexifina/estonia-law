@@ -14,19 +14,19 @@
 
 - 5) ehitise kasutamise otstarbest tulenevalt selle korrashoiu ja kasutamise nõuetele vastavuse kontrollimine;
 
-- 6) kohaliku tee kasutamise ja kaitsmise nõuete järgimise kontrollimine.
+- 6) kohaliku tee kasutamise ja kaitsmise ning kohaliku tee kaitsevööndi nõuete järgimise kontrollimine.
 
 (3) Tarbijakaitse ja Tehnilise Järelevalve Amet teostab riiklikku järelevalvet, täites selleks järgmisi ülesandeid:
 
 - 1) käesoleva paragrahvi lõike 2 punktides 1–5 sätestatud ülesanded raudteerajatise, survetorustiku ja -anuma, elektripaigaldise, sideehitise, lifti, köistee või muu tõsteseadme, avalikus veekogus kaldaga püsivalt ühendamata ehitise, riigikaitselise ja julgeolekuasutuse ehitise ning riigipiiri taristu nõuetele vastavuse kontrollimiseks;
 
-- 2) käesoleva paragrahvi lõike 2 punktides 1–5 sätestatud ülesanded eelkõige ehitise kasutusjärgse ohutuse kontrollimiseks;
+- 2) käesoleva paragrahvi lõike 2 punktides 1–5 sätestatud ülesanded eelkõige ehitise kasutusele võtmise järgse ohutuse kontrollimiseks;
 
 - 3) riigi eriplaneeringu alusel ehitatud ehitise riigi eriplaneeringule ja muudele nõuetele vastavuse kontrollimine;
 
 - 4) ehitise kaitsevööndi ja seal tegutsemise nõuete täitmise kontrollimine;
 
-- 5) hoone energiatõhususe, energiamärgiste, energiaauditi ja olemasolevate mitteelamute laadimistaristu ning käesoleva seaduse § 69⁴ lõikes 1 sätestatud mitteelamu kütte- või jahutussüsteemi energiatõhususe suurendamiseks automaatikasüsteemi paigaldamise nõuete täitmise kontrollimine;
+- 5) hoone energiatõhususe, energiamärgiste, energiaauditi ja olemasolevate mitteelamute laadimistaristu ning käesoleva seadustiku § 69⁴ lõikes 1 sätestatud mitteelamu kütte- või jahutussüsteemi energiatõhususe suurendamiseks automaatikasüsteemi paigaldamise nõuete täitmise kontrollimine;
 
 - 5¹) Euroopa Parlamendi ja nõukogu määruses (EL) 2024/1309 sätestatud nõuete täitmise kontrollimine;
 
@@ -34,7 +34,7 @@
 
 - 6) ettevõtjale ja pädevale isikule esitatud nõuete täitmise kontrollimine;
 
-- 7) kasutuses oleva ehitise või selle osa, kus osutatakse avalikkusele suunatud teenust, puudega inimeste erivajadustest tulenevatele nõuetele vastavuse kontrollimine;
+- 7) kasutuses oleva ehitise või selle osa ligipääsetavuse nõuetele vastavuse kontrollimine;
 
 - 8) tuulegeneraatorite ja tuuleparkide ohutuse kontrollimine.
 

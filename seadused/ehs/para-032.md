@@ -4,7 +4,7 @@ Pädev asutus keeldub projekteerimistingimuste andmisest, kui:
 
 - 1) on algatatud planeering ja sellega seoses on kehtestatud ajutine ehituskeeld;
 
-- 2) projekteerimistingimuste taotlus ei vasta üldplaneeringule;
+- 2) projekteerimistingimuste taotlus ei vasta planeeringule;
 
 - 3) projekteerimistingimuste taotlus ei vasta käesoleva seadustiku §-s 27 esitatud tingimustele;
 

@@ -8,4 +8,4 @@
 
 (4) Ehitise auditit tegev isik ei või olla auditeeritava ehitise omanikuga, kasutajaga, projekteerijaga, ehitajaga, ehitises kasutatava ehitustoote tootjaga, vastava toote importija või levitajaga ja paigaldajaga seotud määral, mis tekitaks kahtlusi auditi tegija sõltumatuses ja erapooletuses.
 
-(5) Ehitise auditile esitatavad nõuded, auditi meetodid, samuti korralise ja erakorralise auditi juhud ja sageduse kehtestab valdkonna eest vastutav minister määrusega.
+(5) Valdkonna eest vastutav minister kehtestab määrusega ehitise auditile, selle meetoditele, auditi esitamisele ja säilitamisele esitatavad nõuded, samuti korralise ning erakorralise auditi juhud ja sageduse.
