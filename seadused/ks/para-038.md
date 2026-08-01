@@ -12,7 +12,7 @@
 
 - 2) arutab õigusemõistmise probleeme ning muid kohtute ja kohtunikutööga seotud küsimusi;
 
-- 3) valib kohtute haldamise nõukoja kohtunikest liikmed ja asendusliikmed kooskõlas käesoleva seaduse § 40 lõikega 1;
+- 3) valib kohtute nõukogu kohtunikest liikmed kooskõlas käesoleva seaduse § 40¹ lõigetega 1–4;
 
 - 4) valib kolmeks aastaks viis ringkonnakohtunikku ja viis esimese astme kohtunikku, kes osalevad distsiplinaarasjade lahendamisel Riigikohtu juures asuvas distsiplinaarkolleegiumis;
 
