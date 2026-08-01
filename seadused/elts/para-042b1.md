@@ -12,7 +12,7 @@
 
 - 3) elektrituru toimimise võrgueeskirjas sätestatud andmed mõõtepunkti kohta;
 
-- 4) mõõteandmed või tarbimisandmed mõõtepunkti kaupa;
+- 4) mõõteandmed või tarbimisandmed mõõtepunkti kaupa ja kauplemisperioodil netomõõdetud mõõteandmed mõõtepunkti kaupa;
 
 - 4¹) spetsiaalse mõõtevahendiga mõõdetud mõõteandmed vastavalt käesoleva seaduse § 59² lõike 10 punktile 4;
 
