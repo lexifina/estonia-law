@@ -8,9 +8,9 @@
 
 - 1) kirisaadetise edastamine lihtsaadetisena, sealhulgas partiisaadetisena, 0–0,19 eurot ühiku eest;
 
-- 2) kirisaadetise edastamine täht- ja väärtsaadetisena, sealhulgas partiisaadetisena, 0–1,59 eurot ühiku eest;
+- 2) kirisaadetise edastamine tähtsaadetisena, sealhulgas partiisaadetisena, 0–1,59 eurot ühiku eest;
 
-- 3) postipaki edastamine liht-, täht- ja väärtsaadetisena, sealhulgas partiisaadetisena, 0–1,15 eurot ühiku eest.
+- 3) postipaki edastamine liht- ja tähtsaadetisena, sealhulgas partiisaadetisena, 0–1,15 eurot ühiku eest.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud makse määra kehtestab Vabariigi Valitsus määrusega valdkonna eest vastutava ministri ettepanekul.
 

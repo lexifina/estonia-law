@@ -2,7 +2,7 @@
 
 (1) Postimaksevahend on postmark ja frankeerimismasina jäljend või postisaadetise edastamise eest tasumist tõendav postisaadetisele kantav muu jäljend.
 
-(2) Postmargi kinnitamisega postisaadetisele tõendatakse postiteenuse eest tasumist. Postmargile trükitakse sõna «Eesti» ja margi nimiväärtus araabia numbritega.
+(2) Postmargi kinnitamisega postisaadetisele tõendatakse postiteenuse eest tasumist. Postmargile trükitakse sõna „Eesti” ja margi nimiväärtus, mis on väljendatud araabia numbri, tähe, sõna, tähise või muu iseloomustava tunnuse abil ning mis vastab Eesti Vabariigis käibel olevale rahaühikule.
 
 (3) Postmarki saab kasutada ainult universaalse postiteenuse eest tasumise tõendamiseks.
 

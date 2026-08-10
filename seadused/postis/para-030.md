@@ -4,11 +4,11 @@
 
 - 1) postisaadetist ei ole võimalik saajale edastada tema postiaadressi puudumise, selle ebatäpsuse, loetamatuse või muu sellesarnase põhjuse tõttu;
 
-- 2) postisaadetise saaja ei tule postiteenuse osutaja määratud aja jooksul postisaadetisele postkontorisse järele või keeldub postisaadetist vastu võtmast;
+- 2) postisaadetise saaja ei tule postiteenuse osutaja määratud aja jooksul postisaadetisele juurdepääsupunkti järele või keeldub postisaadetist vastu võtmast;
 
 - 3) postisaadetise eest ei ole tasutud või on tasutud postiteenuse osutaja kehtestatud tasumäärast vähem ja saaja keeldub puuduvat osa tasumast;
 
-- 4) postisaadetist ei ole võimalik saajale edastada postkasti puudumise, postkastile ligipääsu puudumise või käesolevas seaduses postkasti kohta sätestatud nõuete järgimata jätmise tõttu.
+- 4) postisaadetist ei ole võimalik saajale edastada postkasti puudumise, postkastile ligipääsu puudumise või käesoleva seaduse § 8 lõike 9 alusel postkasti kohta kehtestatud nõuete järgimata jätmise tõttu.
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud juhul peab postiteenuse osutaja tegema mõistlikke pingutusi postisaadetise saaja postiaadressi väljaselgitamiseks.
 

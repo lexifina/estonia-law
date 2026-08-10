@@ -8,9 +8,9 @@
 
 - 3) postisaadetise tollikontrolli võimaldamiseks.
 
-(2) Saaja nõudmisel avatakse täht- ja väärtsaadetis kättetoimetamisel postiteenuse osutaja juuresolekul.
+(2) Saaja nõudmisel avatakse tähtsaadetis kättetoimetamisel postiteenuse osutaja juuresolekul.
 
-(3) Postiteenuse osutajal on õigus nõuda saatjalt täht- ja väärtsaadetise avamist nende vastuvõtmisel.
+(3) Postiteenuse osutajal on õigus nõuda saatjalt tähtsaadetise avamist nende vastuvõtmisel.
 
 (4) Avatud postisaadetis märgistatakse ja avamise kohta koostatakse protokoll postiteenuse osutaja kehtestatud korras.
 

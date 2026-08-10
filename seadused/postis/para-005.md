@@ -2,11 +2,17 @@
 
 (1) Universaalne postiteenus on käesoleva paragrahvi lõikes 2 sätestatud postiteenuste järjepidev, kvaliteetne ja taskukohase tasu eest osutamine kogu Eesti Vabariigi territooriumil õigusaktidega sätestatud alustel ja korras.
 
-(2) Universaalse postiteenuse moodustavad järgmised riigisisesed ja rahvusvahelised postiteenused:
+(2) Universaalse postiteenuse moodustavad järgmised postiteenused:
 
-- 1) kirisaadetise edastamine liht-, täht- ja väärtsaadetisena kaaluga kuni 2 kilogrammi;
+- 1) ülemaailmses postikonventsioonis ja selle eeskirjades kirjeldatud kirisaadetise riigisisene ja rahvusvaheline edastamine liht- ja tähtsaadetisena;
 
-- 2) postipaki edastamine täht- ja väärtsaadetisena kaaluga kuni 20 kilogrammi.
+- 2) kuni 20 kilogrammi kaaluva rahvusvahelise postipaki edastamine tähtsaadetisena.
+
+(2¹) Universaalse postiteenuse hulka kuuluvad järgmised lisateenused:
+
+- 1) kirisaadetise ja postipaki kindlustamine;
+
+- 2) kirisaadetise ja postipaki jälgimine.
 
 (3) Universaalse postiteenuse hulka ei kuulu postisaadetise edastamine partiisaadetisena.
 

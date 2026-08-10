@@ -6,7 +6,13 @@
 
 (3) Jaotusvõrk on seadmete ja vahendite süsteem, mida postiteenuse osutaja kasutab postisaadetise saajale kättetoimetamiseks.
 
-(4) Juurdepääsupunkt on nii tegevuskoht kui ka vahend, mida kasutatakse postiteenuse osutamiseks.
+(4) Juurdepääsupunkt on nii tegevuskoht kui ka vahend, mida kasutatakse postiteenuse osutamiseks. Juurdepääsupunkti asukoht ei pea olema püsiv.
+
+(4¹) Liikuv juurdepääsupunkt on kindla graafiku alusel liikuv postiteenuse osutamise vahend.
+
+(4²) Automatiseeritud juurdepääsupunkt on postiteenuse osutamist võimaldav püsiva asukohaga automatiseeritud vahend.
+
+(4³) Tellitav juurdepääsupunkt on vahend, millega osutatakse postiteenust postiteenuse kasutaja elu- või asukohas.
 
 (5) Postkontor on püsiv tegevuskoht, kus on tagatud kõigi tegevusloaga hõlmatud postiteenuste osutamine.
 

@@ -8,7 +8,7 @@
 
 - 3) perioodiline väljaanne.
 
-(2) Kirisaadetis on postiteenuse osutajale edastamiseks üleantud adresseeritud ning nõuetekohaselt pakitud ese või esemed. Kirisaadetis on näiteks kiri, trükis ja pisipakk.
+(2) Kirisaadetis on postiteenuse osutajale edastamiseks üleantud adresseeritud ja nõuetekohaselt pakitud ese või esemed ülemaailmse postikonventsiooni tähenduses.
 
 (3) Postipakk on postiteenuse osutajale edastamiseks üleantud adresseeritud ning nõuetekohaselt pakitud ese või esemed.
 
@@ -20,7 +20,7 @@
 
 - 2) tähtsaadetise edastamine;
 
-- 3) väärtsaadetise edastamine;
+- 3) [Kehtetu]
 
 - 3¹) partiisaadetise edastamine;
 
@@ -42,33 +42,31 @@
 
 (7) Tähtsaadetisena edastatakse kirisaadetis ja postipakk:
 
-- 1) mis väljastatakse saajale või tema esindajale allkirja vastu või muu isikusamasuse tuvastamist võimaldava tunnuse alusel;
+- 1) mis väljastatakse saajale või tema esindajale allkirja vastu või saaja tuvastamist võimaldava muu tunnuse alusel;
 
 - 2) mille väärtus on postiteenuse osutajale avaldamata;
 
-- 3) mille kaotsimineku või kahjustumise korral maksab postiteenuse osutaja saatjale postiteenuse osutaja eelnevalt määratud garantiisumma.
+- 3) mille kaotsimineku või kahjustumise korral maksab postiteenuse osutaja saatjale postiteenuse osutamise tüüptingimustes ettenähtud hüvitist.
 
-(8) Väärtsaadetisena edastatakse kirisaadetis ja postipakk:
+(8) [Kehtetu]
 
-- 1) mis väljastatakse saajale või tema esindajale allkirja vastu või muu isikusamasuse tuvastamist võimaldava tunnuse alusel;
+(8¹) Partiisaadetisena edastatakse kirisaadetis liht- ja tähtsaadetisena, mille saatja annab postiteenuse osutajale samaaegselt üle edastamiseks vähemalt 100 saajale.
 
-- 2) mille väärtus on postiteenuse osutajale avaldatud;
+(9) Kullerpostisaadetisena edastatakse kirisaadetis ja postipakk, mis vastab vähemalt neljale järgmisele tingimusele:
 
-- 3) mille kaotsimineku või kahjustumise korral maksab postiteenuse osutaja saatjale tema avaldatud saadetise väärtuse.
+- 1) see edastatakse individuaalse kokkuleppe ja kasutaja erinõuete kohaselt;
 
-(8¹) Partiisaadetisena edastatakse:
+- 2) see edastatakse kulleriga kiirel ja usaldusväärsel viisil;
 
-- 1) kirisaadetis, mis antakse saatja poolt postiteenuse osutajale samaaegselt üle edastamiseks vähemalt 100 saajale;
+- 3) see kogutakse saatja elu- või asukohast;
 
-- 2) postipakk, mis antakse saatja poolt postiteenuse osutajale samaaegselt üle edastamiseks vähemalt 25 saajale.
+- 4) see väljastatakse saajale või tema esindajale allkirja vastu või muul viisil saaja tuvastamist võimaldava tunnuse abil;
 
-(9) Kullerpostisaadetisena edastatakse kirisaadetis ja postipakk:
+- 5) selle kohta saadetakse postisaadetise saatjale kättetoimetamise kinnitus kokkulepitud viisil;
 
-- 1) mis väljastatakse saajale või tema esindajale allkirja vastu või muu isikusamasuse tuvastamist võimaldava tunnuse alusel;
+- 6) selle puhul garanteeritakse kindlaksmääratud kuupäeval kohaletoimetamine;
 
-- 2) mis edastatakse kulleriga kiirel ja usaldusväärsel viisil;
-
-- 3) mille saatjal on võimalus igal hetkel saada informatsiooni saadetise asukoha kohta selle teekonnal, sekkuda saadetise kättetoimetamisse ja vajaduse korral korraldada ümber selle edastamist.
+- 7) selle saatjal on võimalik igal ajal saada teavet saadetise asukoha kohta selle teekonnal, sekkuda saadetise kättetoimetamisse ja vajaduse korral korraldada ümber selle edastamine.
 
 (10) Otsepostisaadetisena edastatakse kirisaadetis:
 
@@ -86,8 +84,10 @@
 
 - 1) arvete edastamine;
 
-- 2) käesoleva paragrahvi lõike 10 punktides 1–5 sätestatud tingimustele vastava postisaadetise edastamine koos nimetatud tingimustele mittevastava postisaadetisega.
+- 2) käesoleva paragrahvi lõike 10 punktides 1–5 sätestatud tingimustele vastava postisaadetise edastamine koos nimetatud tingimustele mittevastava postisaadetisega;
+
+- 3) adresseerimata saadetiste edastamine.
 
 (12) Kui otsepostisaadetis ei vasta vähemalt ühele käesoleva paragrahvi lõike 10 punktides 1–4 sätestatud tingimusele, loetakse see lihtsaadetiseks.
 
-(13) Täht- ja väärtsaadetise universaalse postiteenusena edastamisele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
+(13) Tähtsaadetise universaalse postiteenusena edastamisele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.

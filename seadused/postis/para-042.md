@@ -8,7 +8,7 @@
 
 - 2) kuidas on tagatud postiteenuse kasutaja ja postiteenuse osutaja teavitamine universaalse postiteenuse juurdepääsu tingimustest, tüüptingimustest ja tasudest;
 
-- 3) käesoleva seaduse §-s 37 sätestatud universaalse postiteenuse kvaliteedinõuded ja lubatud erandid.
+- 3) valdkonna eest vastutava ministri määrusega kehtestatud universaalse postiteenuse kvaliteedinõuded ja neist lubatud erandid.
 
 (2) Regionaal- ja Põllumajandusministeerium ning Konkurentsiamet on vastava nõude esitamise korral kohustatud andma Euroopa Komisjonile piisava ja asjakohase teabe, mida Euroopa Komisjon vajab ülesannete täitmiseks, mis tulenevad Euroopa Parlamendi ja nõukogu direktiivist 97/67/EÜ ühenduse postiteenuste siseturu arengut ja teenuse kvaliteedi parandamist käsitlevate ühiseeskirjade kohta (EÜT L 15, 21.01.1998, lk 14–25) ning Euroopa Parlamendi ja nõukogu direktiivist 2008/6/EÜ, millega muudetakse direktiivi 97/67/EÜ seoses ühenduse postiteenuste siseturu rajamise lõpuleviimisega (ELT L 52, 27.02.2008, lk 3–20).
 

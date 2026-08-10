@@ -4,14 +4,16 @@
 
 (2) Postkast ja selle paigutamine peavad tagama postisaadetise säilimise.
 
-(3) Postkastile märgitakse korteri või maja number või talu nimi. Juriidilise isiku postkastile märgitakse lisaks juriidilise isiku nimi.
+(3) [Kehtetu]
 
 (4) Postiteenuse osutajale tuleb tagada juurdepääs postkastile.
 
-(5) Linnas, alevis ja alevikus paigaldatakse postkast eramu või ridaelamu esist piirava aia külge või kortermaja esimese korruse eesruumi. Kui eramul või ridaelamul puudub aed, paigutatakse postkast tänavapoolse välisukse lähedusse valgustatud kohta.
+(5) [Kehtetu]
 
-(6) Külas paigutatakse postkast selle omaniku ja universaalse postiteenuse osutaja vahelise kokkuleppe kohaselt isiku elu- või asukohast mõistlikul kaugusel asuvasse ja transpordivahendiga aastaringselt ligipääsetavasse kohta.
+(6) [Kehtetu]
 
 (7) Postkasti paigutamisest või selle asukoha muutmisest teatatakse universaalse postiteenuse osutajale tema tüüptingimustes sätestatud korras.
 
-(8) Käesolevas paragrahvis postkastile ja selle paigutamisele esitatavate nõuete järgimata jätmisel on postiteenuse osutajal õigus jätta postisaadetised saajale edastamata käesoleva seaduse §-s 30 sätestatud kättetoimetamise võimatuse tõttu.
+(8) Käesolevas paragrahvis ja käesoleva paragrahvi lõike 9 alusel kehtestatud õigusaktis postkastile ja selle paigutamisele esitatavate nõuete järgimata jätmisel on postiteenuse osutajal õigus jätta postisaadetised saajale edastamata käesoleva seaduse §-s 30 sätestatud kättetoimetamise võimatuse tõttu.
+
+(9) Postkastile ja selle paigutamisele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
