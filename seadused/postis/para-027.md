@@ -10,7 +10,7 @@
 
 - 3) postisaadetisele esitatavad nõuded (postisaadetise mõõtmed, kaal, lubatud sisu kirjeldus, pakendamine, postiaadressi kohustuslikud osad);
 
-- 4) postiteenuse kvaliteedinõuded (postisaadetise kättetoimetamise viis, aeg, sagedus) ja asjaolud, mida teenuse osutaja loeb vääramatuks jõuks, ning vajaduse korral käesoleva seaduse § 37 alusel kehtestatud erandid;
+- 4) postiteenuse kvaliteedinõuded (postisaadetise kättetoimetamise viis, aeg, sagedus) ja asjaolud, mida teenuse osutaja loeb vääramatuks jõuks, ning vajaduse korral käesoleva seaduse § 37 lõike 1¹ alusel kehtestatud erandid;
 
 - 5) edastamiseks keelatud esemete loetelu;
 

@@ -1,9 +1,9 @@
 # § 36. Finantsteenused
 
-(1) Universaalse postiteenuse osutajal on kohustus osutada oma postivõrgu vahendusel üle Eesti järgmisi finantsteenuseid:
+(1) Universaalse postiteenuse osutajal on oma postivõrgu vahendusel üle Eesti:
 
-- 1) pensionide ja toetuste väljamaksmine;
+- 1) kohustus maksta välja pensionid ja toetused;
 
-- 2) rahasiirded.
+- 2) õigus osutada rahasiirdeteenust.
 
-(2) Finantsteenuste osutamine toimub kooskõlas võlaõigusseaduses maksekäsundile sätestatud nõuetega.
+(2) Käesoleva paragrahvi lõikes 1 sätestatud teenuste osutamisele kohaldatakse võlaõigusseaduses maksekäsundi kohta sätestatut ja teistes asjakohastes õigusaktides sätestatut.
