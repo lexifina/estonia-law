@@ -1,3 +1,3 @@
 # § 49. Teenistusest vabastamine distsiplinaarsüüteo eest
 
-Distsiplinaarsüüteo eest vabastatakse prokurör teenistusest käesoleva seaduse 5. jaos sätestatud korras.
+Prokurör, kelle suhtes on jõustunud distsiplinaarkaristuse otsus teenistusest vabastamiseks, loetakse teenistusest vabastatuks otsuse jõustumise päevast arvates.

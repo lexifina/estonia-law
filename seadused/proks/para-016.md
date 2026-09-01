@@ -8,7 +8,7 @@
 
 (4) [Kehtetu]
 
-(5) Eriasjade prokuröri, ringkonnaprokuröri ning abiprokuröri nimetab ametisse riigi peaprokurör prokuröride konkursikomisjoni ettepanekul.
+(5) Ringkonnaprokuröri ning abiprokuröri nimetab ametisse riigi peaprokurör prokuröride konkursikomisjoni ettepanekul.
 
 (6) Riigi peaprokuröriks ja juhtivprokuröriks võib nimetada isiku, kes on selleks andnud kirjaliku nõusoleku.
 

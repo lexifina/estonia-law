@@ -16,4 +16,6 @@
 
 - 3) ametipalga vähendamine kuni 30 protsenti kuni üheks aastaks;
 
+- 3¹) madalamalseisvale prokuröri ametikohale viimine kuni kaheks aastaks;
+
 - 4) teenistusest vabastamine.

@@ -2,7 +2,9 @@
 
 (1) Riigi peaprokurör võib prokuröri tema nõusolekul nimetada Riigiprokuratuuri koosseisus ettenähtud ametikohale rahvusvahelise õigusalase koostööga seotud ülesannete täitmiseks.
 
-(2) Kuulanud ära riigi peaprokuröri arvamuse, võib prokuröri tema nõusolekul konkursita üle viia Riigikohtusse või nimetada konkursita Justiits- ja Digiministeeriumi koosseisus ettenähtud ametikohale prokuratuuride haldamisega või rahvusvahelise õigusalase koostööga seotud ülesannete täitmiseks.
+(2) Kuulanud ära riigi peaprokuröri arvamuse, võib prokuröri tema nõusolekul konkursita üle viia Riigikohtusse või nimetada konkursita Justiits- ja Digiministeeriumi koosseisus ettenähtud ametikohale, mis nõuab süvateadmisi karistusõigusest ja kriminaalmenetlusest.
+
+(2¹) Prokuröri üleviimisel käesoleva paragrahvi lõikes 2 nimetatud ametikohale säilib prokuröri ametipalk. Kui käesoleva paragrahvi lõikes 2 nimetatud ametikoha palk on kõrgem prokuröri ametipalgast, makstakse prokurörile kõrgemat palka.
 
 (3) Prokuröri nimetamise korral Justiits- ja Digiministeeriumi, Riigikohtu või Riigiprokuratuuri koosseisus ettenähtud ametikohale säilivad tal senisel ametikohal ettenähtud ametihüved.
 
