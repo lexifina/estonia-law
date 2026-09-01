@@ -50,6 +50,8 @@
 
 (8) Õppeasutus kehtestab õppetoetuste, välja arvatud vajaduspõhise õppetoetuse taotlemise, määramise ja maksmise tingimused ja korra ning teeb selle õpilastele ja üliõpilastele teatavaks.
 
+(8¹) Vajaduspõhise õppetoetuse taotlemise, määramise ning maksmise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+
 (9) Kui valdkonna eest vastutav minister volitab vajaduspõhiste õppetoetuste eraldamist korraldama riigi asutatud sihtasutuse, sõlmib valdkonna eest vastutav minister riigi asutatud sihtasutusega vajaduspõhiste õppetoetuste eraldamise korraldamiseks, sealhulgas taotluste menetlemiseks ja vajaduspõhiste õppetoetuste määramiseks, halduslepingu.
 
 (10) Järelevalvet käesoleva paragrahvi lõikes 9 nimetatud halduslepingu täitmise üle korraldab Haridus- ja Teadusministeerium.

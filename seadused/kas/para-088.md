@@ -151,3 +151,5 @@
 - 1) kui see on vajalik täitmata jäetud või valesti täidetud maksega seotud uurimise tulemustest teavitamiseks või
 
 - 2) selleks, et krediidiasutuse enda või maksetehingu täitmisega seotud teise makseteenuse pakkuja klient saaks esitada vale saaja vastu õigusliku nõude rahaliste vahendite tagasinõudmiseks, kui vastavat klienti teenindava makseteenuse pakkuja kaudu rahaliste vahendite tagasisaamine ei õnnestunud.
+
+(12) Krediidiasutus on kohustatud avaldama pangasaladuse õppetoetuste ja õppelaenu seaduse § 23 lõigetes 2–3¹ ja § 24 lõikes 4 sätestatud juhtudel ja korras.
