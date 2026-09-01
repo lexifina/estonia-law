@@ -16,7 +16,7 @@
 
 - 6) kui õpilane ei täida nominaalse õppeaja jooksul gümnaasiumi lõpetamise tingimusi ja tema õppeaega ei ole individuaalse õppekava kohaselt pikendatud;
 
-- 7) kui õpilasele on gümnaasiumis õppides ühe õppeaasta jooksul pandud kolmes või enamas õppeaines üle poolte kursusehinnetena välja „nõrgad” või „puudulikud”, välja arvatud õppimiskohustuslik õpilane;
+- 7) kui õpilasele on gümnaasiumis õppides ühe õppeaasta jooksul kolmes või enamas õppeaines pandud kursusehindena välja „nõrk” või „puudulik”, välja arvatud õppimiskohustuslik õpilane;
 
 - 8) kui õpilane mittestatsionaarses õppes õppides ei ole viie järjestikuse õppenädala jooksul õppetööle ilmunud, välja arvatud õppimiskohustuslik õpilane;
 
@@ -26,7 +26,7 @@
 
 - 11) õpilase surma korral.
 
-(2) Gümnaasiumi kodukorras võib sätestada täiendavaid aluseid 18-aastaste ja vanemate õpilaste gümnaasiumist väljaarvamiseks.
+(2) [Kehtetu]
 
 (3) Põhiharidust omandavat õpilast, kes ajutiselt omandab välisriigi õppeasutuses sama taseme haridust, ei arvata nominaalse õppeaja jooksul kooli õpilaste nimekirjast välja, kui talle rakendatakse välisriigis õppimise ajal seadusliku esindaja taotlusel koduõpet. Üldkeskharidust omandavat õpilast, kes ajutiselt omandab välisriigi õppeasutuses sama taseme haridust, ei arvata nominaalse õppeaja jooksul kooli õpilaste nimekirjast välja, kui ta jätkab välisriigis õppimise ajal õppimist eksternina.
 
