@@ -17,3 +17,5 @@
 - 5) arutab prokuratuuride tegevuse ja prokuröriteenistuse küsimusi ning teeb ettepanekuid nende lahendamiseks.
 
 (3) Prokuröride üldkogu kutsub kokku ja selle tööd juhib riigi peaprokurör.
+
+(4) Prokuröride üldkogu ja sellel hääletamine võib toimuda ka osaliselt või täielikult elektrooniliste vahendite abil.

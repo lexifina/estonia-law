@@ -26,7 +26,7 @@
 
 (3) Ringkonnaprokuröriks võib nimetada isiku, kes on töötanud ühe aasta prokurörina või kolm aastat kohtunikuna, politseiametnikuna, vandeadvokaadina või muul ametikohal, mis nõuab süvateadmisi karistusõigusest ja -menetlusest.
 
-(4) Eriasjade prokuröriks võib nimetada isiku, kes enne ametisse nimetamist töötab prokurörina, välja arvatud abiprokurörina.
+(4) [Kehtetu]
 
 (5) Juhtivprokuröriks ja vanemprokuröriks võib nimetada isiku, kes enne ametisse nimetamist on töötanud kolm aastat kohtunikuna, prokurörina, politseiametnikuna või vandeadvokaadina.
 
@@ -34,4 +34,4 @@
 
 (7) [Kehtetu]
 
-(8) Riigi peaprokuröriks võib nimetada isiku, kes on kogenud ja tunnustatud jurist.
+(8) Riigi peaprokuröriks võib nimetada isiku, kes on kogenud ja tunnustatud jurist ning kellel on teenistusülesannete täitmiseks piisav juhtimiskogemus.

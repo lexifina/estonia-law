@@ -12,15 +12,15 @@
 
 - 4) vanemprokurör – ametipalk on 75 protsenti riigi peaprokuröri ametipalgast;
 
-- 5) eriasjade prokurör – ametipalk on 75 protsenti riigi peaprokuröri ametipalgast;
+- 5) [Kehtetu]
 
 - 6) ringkonnaprokurör – ametipalk on 70 protsenti riigi peaprokuröri ametipalgast.
 
 (3) Abiprokuröri ametipalk ei või ületada ringkonnaprokuröri ametipalka ja pärast katseaega moodustada vähem kui 60 protsenti ringkonnaprokuröri ametipalgast.
 
-(4) Riigi peaprokurör võib Ida-Viru maakonda Viru Ringkonnaprokuratuuri ametisse nimetatavatel või üleviidavatel prokuröridel suurendada ametipalka kuni 1000 euro võrra kuni neljaks aastaks.
+(4) Riigi peaprokurör võib Viru Ringkonnaprokuratuuri Ida-Viru maakonnas töötavate prokuröride ametipalka suurendada kuni 20 protsendi võrra.
 
-(5) Käesoleva paragrahvi lõikes 4 ettenähtud ametipalga suurendamise otsustab riigi peaprokurör eraldi iga ametisse nimetatava või üleviidava prokuröri puhul.
+(5) Käesoleva paragrahvi lõikes 4 ettenähtud ametipalga suurendamise otsustab riigi peaprokurör eraldi iga prokuröri puhul.
 
 (6) Riigi peaprokurör võib avaliku teenistuse seaduses sätestatud põhimõtetest juhindudes määrata prokurörile muutuvpalgana tulemuspalga kindlaks määratud kriteeriumide alusel konkreetse töö või perioodi eest, preemia erakordsete teenistusalaste saavutuste eest või lisatasu täiendavate teenistusülesannete täitmise eest. Riigi peaprokurörile ei maksta muutuvpalka.
 

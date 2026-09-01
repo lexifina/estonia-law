@@ -5,3 +5,5 @@
 (2) Riigiprokuratuuri prokurörid on riigi peaprokurör, juhtivad riigiprokurörid, riigiprokurörid ja abiprokurörid.
 
 (3) Riigiprokuratuur võib jaguneda osakondadeks, mille kinnitab valdkonna eest vastutav minister. Osakonda kuuluvad riigiprokurörid ja abiprokurörid määrab riigi peaprokurör.
+
+(4) Riigiprokuratuuri tööpiirkond on Eesti Vabariigi territoorium.

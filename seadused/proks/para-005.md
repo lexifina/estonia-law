@@ -2,8 +2,10 @@
 
 (1) Ringkonnaprokuratuuri prokurörid tagavad kohtueelse menetluse seaduslikkuse ja tulemuslikkuse ning esindavad riiklikku süüdistust kohtus ja täidavad teisi seadusega neile pandud ülesandeid.
 
-(2) Ringkonnaprokuratuuri prokurörid on juhtivprokurör, vanemprokurörid, eriasjade prokurörid, ringkonnaprokurörid ja abiprokurörid.
+(2) Ringkonnaprokuratuuri prokurörid on juhtivprokurör, vanemprokurörid, ringkonnaprokurörid ja abiprokurörid.
 
-(3) Ringkonnaprokuratuuri asukoha ja tööpiirkonna kehtestab Vabariigi Valitsus määrusega.
+(3) Ringkonnaprokuratuuri asukoha ja tööpiirkonna kehtestab valdkonna eest vastutav minister määrusega. Ringkonnaprokuratuuri prokuröri tööpiirkond on ringkonnaprokuratuuri tööpiirkond.
 
-(4) Ringkonnaprokuratuur võib jaguneda osakondadeks, mille kinnitab valdkonna eest vastutav minister. Osakonda kuuluvad eriasjade prokurörid, ringkonnaprokurörid ja abiprokurörid määrab juhtivprokurör. Juhtivprokuröril on õigus ilma konkursita viia sama ringkonnaprokuratuuri tööpiirkonnas ringkonnaprokuratuuri prokurör tema nõusolekul ühest piirkondlikust osakonnast teise.
+(3¹) Riigi peaprokurör võib prokuröri nõusolekul laiendada tema tööpiirkonda ka väljapoole ringkonnaprokuratuuri piirkonda.
+
+(4) Ringkonnaprokuratuur võib jaguneda osakondadeks, mille kinnitab riigi peaprokurör. Osakonda kuuluvad ringkonnaprokurörid ja abiprokurörid määrab juhtivprokurör. Juhtivprokuröril on õigus konkurssi korraldamata viia sama ringkonnaprokuratuuri tööpiirkonnas prokurör ühest osakonnast teise.

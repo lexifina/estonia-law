@@ -1,3 +1,3 @@
 # § 10. Teenistusalane asendamine
 
-Riigi peaprokurör või juhtivprokurör võib mõjuval põhjusel kriminaalmenetluses asendada alluvat prokuröri või kohustada selleks teist alluvat prokuröri, kes ei tohi olla asendatava alluv. Asendamise korraldus tehakse kirjalikult, märkides asendamise ulatuse ja põhjendades asendamise vajadust.
+Kõrgemalseisev prokurör võib kriminaalmenetluses tööjaotuskava väliselt asendada alluvat prokuröri või kohustada selleks teist alluvat prokuröri, kes ei tohi olla asendatava alluv, või määrata kriminaalasja teise prokuröri alluvusse.

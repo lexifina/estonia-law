@@ -10,4 +10,6 @@
 
 - 3) juhtivprokurör temale alluva ringkonnaprokuratuuri prokuröri suhtes.
 
+(2¹) Distsiplinaarmenetluse algatamise käskkiri või korraldus toimetatakse distsiplinaarsüüteo toimepanemises kahtlustatavale prokurörile kätte viivitamata.
+
 (3) Käesoleva paragrahvi lõike 2 punktis 1 nimetatud juhul võib valdkonna eest vastutav minister distsiplinaarmenetluse algatamisel määrata, et distsiplinaarsüütegu arutab valdkonna eest vastutav minister.

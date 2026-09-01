@@ -1,6 +1,6 @@
 # § 7. Abiprokurör
 
-(1) Abiprokurör tegutseb riigi peaprokuröri, juhtiva riigiprokuröri, juhtivprokuröri, riigiprokuröri, vanemprokuröri, eriasjade prokuröri või ringkonnaprokuröri juhendamisel.
+(1) Abiprokurör tegutseb katseajal riigi peaprokuröri, juhtiva riigiprokuröri, juhtivprokuröri, riigiprokuröri, vanemprokuröri või ringkonnaprokuröri juhendamisel.
 
 (2) Abiprokurör võib täita prokurörile pandud ülesandeid üldkorras kohtusse saadetud kriminaalasjade kohtulikus menetluses ulatuses, milleks on teda konkreetses kriminaalmenetluses volitanud kõrgemalseisev prokurör.
 
