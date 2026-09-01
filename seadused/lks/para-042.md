@@ -8,4 +8,4 @@
 
 (4) Supelranda teenindavate rajatiste iseloomu ja paigutuse määrab kohalik omavalitsus detailplaneeringu koostamise kohustuse korral detailplaneeringuga või projekteerimistingimustega.
 
-(5) Supelrannal ei ole veekaitsevööndit.
+(5) [Kehtetu]

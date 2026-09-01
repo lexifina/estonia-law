@@ -1,14 +1,16 @@
 # § 57. Võõrliigid
 
-(1) Võõrliikide elusate isendite loodusesse laskmine ning võõrtaimeliikide loodusesse istutamine ja külvamine on keelatud, välja arvatud metsaseaduse alusel metsapuudena kasvatada lubatud võõrpuuliikide istutamine ja külvamine.
+(1) Võõrliigi elusa isendi loodusesse laskmine ning võõrtaimeliigi levitamine loodusesse istutamise, külvamise või selle mis tahes elusate osade loodusesse viimise teel on keelatud, sealhulgas tegevus või tegevusetus, mille eesmärgiks või tagajärjeks on looduses võõrliikide arvukuse suurenemine või leviku laienemine, välja arvatud metsaseaduse alusel metsapuuna kasvatada lubatud võõrpuuliigi istutamine, külvamine ja hooldamine.
 
 (2) Nende looduslikku tasakaalu ohustavate võõrliikide nimekirja, mille elusate isendite sissetoomine Eestisse ning tehingud elusate isenditega on keelatud, kehtestab valdkonna eest vastutav minister määrusega.
 
 (3) Loodusesse sattunud võõrliigi isendite arvukuse reguleerimist korraldab Keskkonnaamet.
 
-(4) Tehistingimustes peetavaid võõrliigi isendeid tohib tehistingimustesse ümber asustada üksnes Keskkonnaameti loa alusel. Kitsendus ei laiene lemmikloomadele loomakaitseseaduse § 2 lõike 3 tähenduses.
+(4) Tehistingimustes peetavat looduslikku tasakaalu ohustava võõrliigi isendit tohib tehistingimustesse ümber asustada üksnes Keskkonnaameti loa alusel.
 
 (5) Looduslikku tasakaalu ohustavate võõrliikide isendite tehistingimustes kasvatamine ja tehingud nende liikide elusate isenditega on keelatud, välja arvatud teaduslikult põhjendatud juhtudel Keskkonnaameti loa alusel.
+
+(5¹) Loomaliigi isendit, kes on omandatud enne selle liigi looduslikku tasakaalu ohustavate võõrliikide nimekirja kandmist, on õigus pidada lemmikloomana tema eluea lõpuni, kui välistatakse isendi paljunemine ja loodusesse pääsemine.
 
 (6) [Kehtetu]
 

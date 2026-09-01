@@ -34,7 +34,7 @@
 
 (14) Kinnisasja tasaarvestamise menetlused, mille käigus on käesoleva lõike jõustumise ajaks esitatud tasaarvestamise avaldus, viiakse lõpuni seni kehtinud alustel ja korras.
 
-(15) Enne käesoleva lõike jõustumist sellise kinnisasja, mis on omandatud pärast selle kaitse alla võtmist ja mille võõrandamistehing sisaldas informatsiooni kaitstava loodusobjekti kohta ning mis ei vasta käesoleva seaduse § 20 lõike 1¹ punktides 1–4 toodud eranditele, omandamiseks tehtud avalduste laekumise järjekorda kantud avalduste menetlused viiakse lõpuni nende laekumise järjekorras pärast nende kinnisasjade riigile omandamist, mis on omandatud enne kaitse alla võtmist või mis vastavad käesoleva seaduse § 20 lõike 1¹ punktides 1–4 toodud eranditele
+(15) Kui kinnisasi on omandatud pärast selle kaitse alla võtmist ning selle võõrandamistehing sisaldas informatsiooni kaitstava loodusobjekti kohta ja selle omandamiseks on avaldus tehtud hiljemalt 2013. aasta 14. aprillil, kantakse nimetatud avaldus käesoleva lõike jõustumise järel samasse järjekorda selliste kinnisasja omandamise avaldustega, mis on tehtud enne kaitse alla võtmist või mis vastavad käesoleva seaduse § 20 lõike 1¹ punktides 1–4 ettenähtud eranditele, ja neid avaldusi menetletakse järjekorra alusel ühes järjekorras.
 
 (16) Kui haldusakti andmise menetlus on peatatud käesoleva seaduse § 8 lõike 6 alusel enne 2013. aasta 1. maid, loetakse haldusakti andmise menetlus peatatuks kuni loodusobjekti kaitse alla võtmise või sellest keeldumise otsuse tegemiseni, kuid mitte kauemaks kui 28 kuuks alates 2013. aasta 1. maist.
 
@@ -55,3 +55,13 @@
 (24) Käesoleva seaduse §-e 69¹–69⁹ kohaldatakse vaid juhul, kui kavandatava tegevuse või strateegilise planeerimisdokumendi ainus eesmärk on riigi julgeoleku, sealhulgas sõjalise riigikaitse tagamine.
 
 (25) Enne 2025. aasta 1. jaanuari käesoleva seaduse § 10 lõike 1 või 6 alusel tehtud otsuses olev viide maainfosüsteemile domeeninimega www.maaamet.ee loetakse viiteks maainfosüsteemile domeeninimega www.maaruum.ee.
+
+(26) Enne käesoleva lõike jõustumist kaitse alla võetud alal võib käesoleva seaduse § 30 lõike 4 punktis 6 nimetatud tee või tehnovõrgu ja -rajatise rajamist lubada valitseja nõusolekul, kui kaitsekord ei sätesta teisiti.
+
+(27) Enne käesoleva lõike jõustumist käesoleva seaduse § 20 alusel esitatud võõrandamise avalduse alusel algatab omandamise menetluse või teeb otsuse omandamise või sellest keeldumise kohta Keskkonnaameti peadirektor.
+
+(28) Kui riigile võõrandamise avaldus esitati enne käesoleva lõike jõustumist, omandab riik sellise kinnisasja, mis on omandatud selle kaitse alla võtmise menetluse ajal ja mille võõrandamistehing sisaldas informatsiooni loodusobjekti kaitse alla võtmise menetluse kohta, käesoleva seaduse § 20 lõike 1¹ punktides 1–4 sätestatud juhul. Kui omandamise menetlus algatati enne käesoleva lõike jõustumist, kuid kinnisasja omandamine ei ole käesoleva seaduse § 20 lõike 1¹ kohaselt lubatud, keeldub Keskkonnaameti peadirektor kinnisasja riigile omandamisest ja tunnistab omandamise menetluse algatamise otsuse kehtetuks.
+
+(29) Enne käesoleva lõike jõustumist algatatud planeeringute menetluses kohaldatakse käesoleva seaduse § 38 lõike 2¹ ja § 41 lõike 2 redaktsiooni, mis jõustus samal ajal käesoleva lõikega. Koostamisel oleva planeeringu menetlust korratakse juhul, kui Keskkonnaamet keeldub nõusoleku andmisest ja selle tulemusel muutub planeeringu põhilahendus.
+
+(30) Isikud, kellele on enne käesoleva lõike jõustumist välja antud kehtiv nahkhiirte ja lindude märgistamise luba, loetakse käesoleva seaduse § 58³ tähenduses atesteerituks ja neile saadetakse atesteering e-kirjaga. Atesteeringu andmise järel kaotab märgistamisluba kehtivuse.

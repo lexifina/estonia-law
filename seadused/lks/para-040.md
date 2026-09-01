@@ -2,20 +2,20 @@
 
 (1) Ranna ja kalda ehituskeeluvööndit võib suurendada või vähendada, arvestades ranna või kalda kaitse eesmärke ning lähtudes taimestikust, reljeefist, kõlvikute ja kinnisasjade piiridest, olemasolevast teede- ja tehnovõrgust ning väljakujunenud asustusest.
 
-(2) Ranna ja kalda ehituskeeluvööndit võib kohalik omavalitsus suurendada üldplaneeringuga.
+(2) Kohalik omavalitsus võib ranna ja kalda ehituskeeluvööndit suurendada või vähendada üldplaneeringuga.
 
-(3) Ranna ja kalda ehituskeeluvööndi vähendamine võib toimuda Keskkonnaameti nõusolekul.
+(3) Ranna ja kalda ehituskeeluvööndi vähendamine võib kaitsealal, hoiualal, püsielupaigas ning väljaspool linna kui asustusüksust, alevit ja alevikku toimuda üksnes Keskkonnaameti nõusolekul.
 
-(4) Ehituskeeluvööndi vähendamiseks esitab kohalik omavalitsus Keskkonnaametile taotluse ja planeerimisseaduse kohaselt:
+(4) Ehituskeeluvööndi vähendamiseks esitab kohalik omavalitsus Keskkonnaametile taotluse planeerimismenetluses koos planeeringu kooskõlastamise taotlusega:
 
-- 1) vastuvõetud üldplaneeringu;
+- 1) üldplaneeringu menetluses;
 
-- 2) kehtestatud üldplaneeringu muutmise ettepanekut sisaldava vastuvõetud detailplaneeringu;
+- 2) detailplaneeringu menetluses, kui detailplaneering sisaldab selles osas üldplaneeringu muutmise ettepanekut;
 
-- 3) vastuvõetud detailplaneeringu, kui kehtestatud üldplaneering puudub;
+- 3) detailplaneeringu menetluses, kui kehtestatud üldplaneering puudub;
 
-- 4) vastuvõetud kohaliku omavalitsuse tuuleparki kavandava eriplaneeringu.
+- 4) tuuleparki kavandava planeeringu menetluses, kui planeering sisaldab selles osas üldplaneeringu muutmise ettepanekut.
 
-(5) Keskkonnaamet hindab ehituskeeluvööndi vähendamise vastavust ranna või kalda kaitse eesmärgile ja käesoleva paragrahvi lõikes 1 sätestatule.
+(5) Ehituskeeluvööndi vähendamisel hinnatakse selle vastavust käesoleva paragrahvi lõikes 1 sätestatule.
 
-(6) Ehituskeeluvööndi laiuse suurendamine ja vähendamine jõustub kehtestatud üldplaneeringu, detailplaneeringu või kohaliku omavalitsuse tuuleparki kavandava eriplaneeringu jõustumisel.
+(6) Ehituskeeluvööndi laiuse suurendamine või vähendamine jõustub üldplaneeringu, detailplaneeringu või tuuleparki kavandava planeeringu kehtestamisega.

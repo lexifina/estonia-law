@@ -24,4 +24,4 @@
 
 - 4) loomaliikide elusate isendite korral andmeid eelmise omaniku kohta ning identifitseerimist võimaldavat teavet (märgis, foto, kirjeldus jne).
 
-(6) Hülgetoodetega tehtavad tehingud, mis ei vasta Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1007/2009 hülgetoodetega kauplemise kohta (ELT L 286, 31.10.2009, lk 36–39) ning komisjoni määruses (EL) nr 737/2010, millega kehtestatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1007/2009 (hülgetoodetega kauplemise kohta) üksikasjalikud rakenduseeskirjad (ELT L 216, 17.08.2010, lk 1–10), kehtestatud tingimustele, on keelatud.
+(6) Hülgetoodetega tehtavad tehingud, mis ei vasta Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1007/2009 hülgetoodetega kauplemise kohta (ELT L 286, 31.10.2009, lk 36–39) ning komisjoni rakendusmääruses (EL) 2015/1850, millega kehtestatakse Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1007/2009 (hülgetoodetega kauplemise kohta) üksikasjalikud rakenduseeskirjad (ELT L 271, 16.10.2015, lk 1–11), kehtestatud tingimustele, on keelatud.

@@ -1,12 +1,12 @@
 # § 16. Loodusobjekti sisaldava kinnisasja võõrandamine
 
-(1) Kaitsealal või hoiualal asuva või kaitstavat looduse üksikobjekti või püsielupaika sisaldava kinnisasja või selle osa võõrandamisel või asjaõigusega koormamisel peab asjakohane leping sisaldama järgmist loodusobjektiga seotud teavet:
+(1) Kui võõrandatakse või asjaõigusega koormatakse kinnisasi või selle osa, mis asub kaitsealal, hoiualal või Eesti looduse infosüsteemi kantud kaitse alla võtta kavandataval alal või mis sisaldab kaitstavat looduse üksikobjekti või püsielupaika, kohaliku omavalitsuse tasandil kaitstavat loodusobjekti, Eesti looduse infosüsteemi kantud kaitsealuse liigi elupaika või kasvukohta või hüvitus- või leevendusala, peab asjakohane leping sisaldama loodusobjekti:
 
-- 1) loodusobjekti tüüp ja nimetus;
+- 1) tüüpi;
 
-- 2) loodusobjekti valitseja nimi;
+- 2) registrikoodi;
 
-- 3) viide loodusobjekti kaitse alla võtmise otsusele.
+- 3) nimetust.
 
 (2) [Kehtetu]
 
