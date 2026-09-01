@@ -4,7 +4,7 @@
 
 (2) Õigus üksikvanema lapse toetusele tekib alates lapse sünnist või vanema tagaotsitavaks kuulutamise päevast.
 
-(3) Üksikvanema lapse toetuse suurus on 80 eurot.
+(3) Üksikvanema lapse toetuse suurus on 100 eurot.
 
 (4) Üksikvanema lapse toetuse maksmine lõpetatakse järgmistel juhtudel:
 
