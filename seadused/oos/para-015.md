@@ -2,7 +2,7 @@
 
 (1) Õppelaenu on õigus saada Eesti kodanikul või Eesti Vabariigis pikaajalise elaniku elamisloa või alalise elamisõiguse alusel viibival isikul, kelle õpingute kestus õppekava järgi on kuus kalendrikuud või enam ning kes:
 
-- 1) on täis- või osakoormusega õppiv üliõpilane Eesti ülikoolis, rakenduskõrgkoolis või kutseõppeasutuses või
+- 1) on täis- või osakoormusega või doktoriõppes õppiv üliõpilane Eesti ülikoolis, rakenduskõrgkoolis või kutseõppeasutuses või
 
 - 2) on kutseõppe tasemeõppes õppiv, keskharidust omav õpilane Eesti kutseõppeasutuses või rakenduskõrgkoolis või
 

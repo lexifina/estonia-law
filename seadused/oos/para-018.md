@@ -6,11 +6,11 @@
 
 (2) Laenusaaja kohustub kogu laenusumma koos intressiga tagasi maksma:
 
-- 1) kui laenusaaja lõpetas õppe seoses õppekava täitmisega täies mahus laenusumma tagasimaksmisele asumisest arvates õppekava kahekordse nominaalkestuse jooksul;
+- 1) kui laenusaaja lõpetas õppe seoses õppekava täitmisega täies mahus laenusumma tagasimaksmisele asumisest arvates õppekava neljakordse nominaalkestuse jooksul;
 
 - 2) kui laenusaaja lõpetas õpingud muul kui käesoleva lõike punktis 1 nimetatud põhjusel laenusumma tagasimaksmisele asumisest arvates pooleteisekordse õppeasutuses õpitud aja, kuid mitte lühema kui kuuekuulise perioodi jooksul ja mitte pikema perioodi kui õppekava pooleteisekordse nominaalkestuse jooksul.
 
-(3) Kui laenusaaja on 12 kuu jooksul pärast õppe lõpetamist jätkanud õpinguid käesoleva seaduse § 15 lõigetes 1 või 2 nimetatud õppeasutuses ja õppevormis, kohustub ta kogu laenusumma koos intressiga tagasi maksma laenusumma tagasimaksmisele asumisest arvates perioodi jooksul, mis saadakse, kui liidetakse käesoleva paragrahvi lõikes 2 sätestatut järgides arvestatud perioodid, kuid mitte pikema kui 20-aastase perioodi jooksul.
+(3) Kui laenusaaja on 12 kuu jooksul pärast õppe lõpetamist jätkanud õpinguid käesoleva seaduse § 15 lõigetes 1 või 2 nimetatud õppeasutuses ja õppevormis, kohustub ta kogu laenusumma koos intressiga tagasi maksma laenusumma tagasimaksmisele asumisest arvates perioodi jooksul, mis saadakse, kui liidetakse käesoleva paragrahvi lõikes 2 sätestatut järgides arvestatud perioodid, kuid mitte pikema kui 25-aastase perioodi jooksul.
 
 (4) Õppelaenu tagasimaksmise tähtaja kulgemine peatub ja intressi tasumise kohustust ei teki laenusaajal ajateenistuses viibimise ajaks või ühel vanemal lapse kolmeaastaseks saamiseni või arst-residendil residentuuri lõpetamiseni vastava tõendatud taotluse saamise hetkest. Riik tasub käesolevas lõikes nimetatud perioodil krediidiasutusele õppelaenusumma jäägilt tasumisele kuuluva intressi kommertsintressimäära ulatuses käesoleva seaduse § 16 lõike 2 alusel riigi ja krediidiasutuse vahel sõlmitavas lepingus sätestatud tingimustel.
 
