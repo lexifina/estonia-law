@@ -68,4 +68,4 @@
 
 (6) Kui detailplaneeringus on krunt määratud, on see katastriüksuse moodustamise alus.
 
-(7) Käesoleva paragrahvi lõike 1 punktis 16 nimetatud ehituskeeluvööndi vähendamise kavandamisel peab detailplaneeringu koostamise korraldaja küsima ehituskeelu vööndi vähendamise kohta Keskkonnaameti nõusolekut.
+(7) Käesoleva paragrahvi lõike 1 punktis 16 nimetatud ehituskeeluvööndi vähendamise kavandamisel peab detailplaneeringu koostamise korraldaja küsima Keskkonnaameti nõusolekut ehituskeeluvööndi vähendamise kohta looduskaitseseaduse § 40 lõikes 3 sätestatud juhul.

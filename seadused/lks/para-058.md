@@ -1,6 +1,6 @@
 # § 58. Kodumaiste liikide asustamine, loodusest eemaldamine ja tehiskeskkonnas hoidmine
 
-(1) Kodumaiste liikide võõrsilt sissetoodud elusate isendite loodusesse laskmine on keelatud, välja arvatud teaduslikult põhjendatud taasasustamine Keskkonnaameti loa alusel.
+(1) Kodumaise liigi võõrsilt sissetoodud elusa isendi loodusesse laskmine ja väljastpoolt Eestit pärit kodumaise taimeliigi levitamine loodusesse istutamise, külvamise või selle mis tahes elusate osade loodusesse viimise teel on keelatud, välja arvatud teaduslikult põhjendatud taasasustamine, elupaikade taastamine Keskkonnaameti loa alusel ning metsa uuendamine ja istandike rajamine metsaseaduses sätestatud korras.
 
 (2) Kohaliku liigi loomi tohib ümber asustada Keskkonnaameti loa alusel.
 
@@ -28,7 +28,7 @@
 
 (4) Keelatud on eemaldada loodusest (sh pidada ja kasvatada) kaitsealuse liigi, sealhulgas loomaliigi, mida nõukogu direktiiv 92/43/EMÜ nimetab IV lisa punktis a, või taimeliigi, mida see direktiiv nimetab IV lisa punktis b, isendit, välja arvatud vigastuse ravimiseks ning käesoleva paragrahvi lõikes 5 sätestatud juhtudel.
 
-(5) Kaitsealuse liigi isendit tohib loodusest eemaldada õppe-, meditsiini- või teadusotstarbel või taasasustamise eesmärgil Keskkonnaameti loa alusel või ümberasustamise eesmärgil üksnes siis, kui see ei kahjusta liigi soodsat seisundit.
+(5) Kaitsealuse liigi isendit tohib loodusest eemaldada õppe-, meditsiini- või teadusotstarbel või taasasustamise eesmärgil, välja arvatud käesoleva seaduse § 55 lõikes 8 sätestatud juhtudel, Keskkonnaameti loa alusel või ümberasustamise eesmärgil üksnes siis, kui see ei kahjusta liigi soodsat seisundit.
 
 (6) Kaitsealuse liigi ümberasustamine toimub Vabariigi Valitsuse kehtestatud korras.
 
@@ -40,6 +40,6 @@
 
 - 2) lennuohutuse tagamiseks;
 
-- 3) põllukultuuride, põllumajandusloomade ja kalakasvatuste kahjustamise või muu olulise varalise kahju vältimiseks;
+- 3) põllukultuuride, põllumajandusloomade, kalanduse ja veealade kahjustamise või muu olulise varalise kahju vältimiseks;
 
 - 4) loodusliku taimestiku ja loomastiku kaitse ning looduslike elupaikade säilitamise huvides.

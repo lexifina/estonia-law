@@ -4,4 +4,4 @@
 
 (1¹) Haldusjärelevalvet Euroopa Parlamendi ja nõukogu määruses (EL) nr 511/2014 sätestatud nõuete täitmise üle teostab Keskkonnaamet.
 
-(2) Riiklikku järelevalvet käesolevast seadusest tulenevate nõuete täitmise üle keskkonnajärelevalve seaduse §-s 6 sätestatud juhtudel teostab kohaliku omavalitsuse üksus või asutus.
+(2) Riiklikku järelevalvet käesoleva seaduse § 10 lõike 7 ning § 45 alusel kehtestatud õigusaktide nõuete täitmise üle teeb oma haldusterritooriumil valla- või linnavalitsus.

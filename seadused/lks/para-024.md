@@ -14,7 +14,7 @@
 
 (3) Keskkonnaamet väljastab kaitsekohustuse teatise kohe pärast pruunkaru talvitumispaiga või I kaitsekategooria liigi kasvukoha või elupaiga avastamise teate saamist.
 
-(4) Kaitsekohustuse teatis antakse üle allkirja vastu, saadetakse tähtkirjaga või elektrooniliselt, kui teatise väljastajale on elektronposti aadress teada. Elektroonilisel kättetoimetamisel on isik kohustatud elektronposti teel viivitamata kinnitama teatise kättesaamist. Kui isik ei ole kinnitanud teatise kättesaamist, toimetatakse see talle kätte tähtkirjaga.
+(4) [Kehtetu]
 
 (4¹) Kaitsekohustuse teatist ei toimetata kätte Riigimetsa Majandamise Keskusele.
 

@@ -14,7 +14,7 @@
 
 - 5) uuendusraie;
 
-- 6) maastikukaitseala eritüübina kaitstavates parkides, arboreetumites ja puistutes ning kaitseala piiranguvööndis, mille kaitse-eesmärk on kaitsta parki, arboreetumit ja puistut, puuvõrade ja põõsaste kujundamine, puittaimestiku istutamine ja raie ilma kaitseala valitseja nõusolekuta;
+- 6) kaitstavates parkides, arboreetumites ja puistutes ning kaitseala piiranguvööndis, mille kaitse-eesmärk on kaitsta parki, arboreetumit ja puistut, puuvõrade ja põõsaste kujundamine, puittaimestiku istutamine ja raie ilma kaitseala valitseja nõusolekuta;
 
 - 7) biotsiidi, taimekaitsevahendi ja väetise kasutamine;
 

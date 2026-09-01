@@ -28,7 +28,7 @@
 
 (5) Püsielupaik käesoleva seaduse tähenduses on väljaspool kaitseala või selle piiranguvööndis asuv piiritletud ja erinõuete kohaselt kasutatav:
 
-- 1) kaitsealuse looma sigimisala või muu perioodilise koondumise paik;
+- 1) kaitsealuse looma sigimisala või muu perioodiliselt kasutatav ala;
 
 - 2) kaitsealuse taime või seene looduslik kasvukoht;
 

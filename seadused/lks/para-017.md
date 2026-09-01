@@ -1,10 +1,12 @@
 # § 17. Kaitstaval loodusobjektil vajalik tegevus
 
-(1) Kaitstava loodusobjekti poollooduslike koosluste esinemisaladel on vajalik nende ilmet ja liigikoosseisu tagav tegevus, nagu niitmine, loomade karjatamine, puu- ja põõsarinde kujundamine ja harvendamine või raadamine, mille ulatus määratakse hoiualadel kaitsekorralduskavaga, teistel kaitstavatel loodusobjektidel kaitse-eeskirjaga.
+(1) Kaitstava loodusobjekti poolloodusliku koosluse esinemisalal on vaja selle ilme ja liigikoosseis tagada selliste tegevustega nagu niitmine, loomade karjatamine, puu- ja põõsarinde kujundamine ning harvendamine. Nende tegevuste ulatus määratakse kaitse-eeskirja, kaitsekorralduskava, liigi tegevuskava või elupaiga tegevuskavaga.
 
 (2) Poollooduslike koosluste esinemisaladeks nimetatakse pikaajalise inimtegevuse mõjul kujunenud loodusliku elustiku kooslustega alasid, kus on niidetud heina või karjatatud loomi, nagu puisniidud, loopealsed, soostunud niidud, soo-, ranna-, lammi- ja aruniidud ning puiskarjamaad.
 
-(3) Kaitsealal võib kaitse-eeskirjaga määrata loodusliku metsa- ja sookoosluse taastamiseks vajalikud tegevused, nagu kraavide sulgemine, häilude rajamine ja maapinna mineraliseerimine.
+(3) Kaitsealal, hoiualal ja püsielupaigas võib kaitse-eeskirja, kaitsekorralduskava, liigi tegevuskava või elupaiga tegevuskavaga määrata loodusliku metsa- ja sookoosluse taastamiseks vajalikud tegevused, nagu kraavide sulgemine, häilude rajamine ja maapinna mineraliseerimine.
+
+(3¹) Käesoleva paragrahvi lõikes 3 nimetatud metsa- ja sookoosluse taastamise tegevuse võib Keskkonnaameti nõusolekul jätta tegemata riigikaitsemaal, kui tegevus takistaks riigikaitse eesmärgi saavutamist ja välistatud on oluline mõju kaitse-eesmärgile ning rakendatakse vajalikke leevendusmeetmeid.
 
 (4) Kaitsealal võib kaitse-eeskirjaga määrata vaadete avamiseks vajalikuks tegevuseks raied.
 
