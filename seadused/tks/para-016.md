@@ -50,7 +50,11 @@
 
 - 2) käitumiskoodeksis sisalduva kohustuse täitmata jätmine koodeksit järgima kohustunud kaupleja poolt, kui kaupleja viitab oma seotusele käitumiskoodeksiga;
 
-- 3) kauba turustamine identsena teistes liikmesriikides turustatava kaubaga, kui selle kauba koostis või omadused erinevad oluliselt teises liikmesriigis turustatava kauba koostisest või omadustest, välja arvatud juhul, kui oluline erinevus on õiguslikult ja objektiivselt põhjendatud.
+- 3) kauba turustamine identsena teistes liikmesriikides turustatava kaubaga, kui selle kauba koostis või omadused erinevad oluliselt teises liikmesriigis turustatava kauba koostisest või omadustest, välja arvatud juhul, kui oluline erinevus on õiguslikult ja objektiivselt põhjendatud;
+
+- 4) tulevase keskkonnatoimega seotud keskkonnaväidete esitamine kohustusteta, mis on selged, objektiivsed, avalikud ja kontrollitavad ning on sätestatud rakenduskavas, mis sisaldab mõõdetavaid ja ajaliselt piiritletud eesmärke, infot vajalike eelarvevahendite kohta ning muid olulisi elemente ning mida kontrollib regulaarselt sõltumatu kolmandast isikust ekspert, kelle hinnangud peavad olema tarbijale kättesaadavad;
+
+- 5) tarbijale sellise kasu reklaamimine, mis ei ole asjakohane ega tulene kauba või ettevõtte omadusest.
 
 (5) Käesoleva paragrahvi lõike 4 punktis 2 sätestatut ei peeta eksitavaks kauplemisvõtteks, kui käitumiskoodeksis sisalduv kohustus ei ole täpselt järgitav, vaid on pürgimuslik ja selle täitmist ei ole võimalik kindlaks teha.
 
@@ -72,7 +76,15 @@
 
 - 3) usaldus-, kvaliteedi- või nendega võrdväärse märgi kasutamine ilma sellekohase loata;
 
+- 3¹) sellise kestlikkusmärgise kasutamine, mis ei põhine sertifitseerimisskeemil või mida ei ole kehtestanud avaliku sektori asutus;
+
 - 4) tõele mittevastav väide, et kaupleja, tema kauplemisvõtte või tema pakutava kauba või teenuse on heaks kiitnud, kinnitanud või lubanud avalik-õiguslik või eraõiguslik institutsioon, või samasisulise väite esitamine heakskiiduks, kinnitamiseks või loa saamiseks vajalikele tingimustele vastamata;
+
+- 4¹) üldise keskkonnaväite esitamine, ilma et kaupleja suudaks näidata väite seisukohast olulist tunnustatud suurepärast keskkonnatoimet;
+
+- 4²) keskkonnaväite esitamine kogu toote või kogu kaupleja ettevõtte kohta, kui see puudutab ainult toote konkreetset osa või ainult kaupleja ettevõtte konkreetset tegevust;
+
+- 4³) kasvuhoonegaaside heite kompenseerimise alusel esitatud väide, et kaubal on keskkonnale kasvuhoonegaaside heite poolest neutraalne, väiksem või positiivne mõju;
 
 - 5) ostukutse kauba või teenuse ostmiseks kindlaksmääratud hinnaga, kui kaupleja jätab seejuures avaldamata oma põhjendatud kahtluse, et ta ei ole suuteline sellise hinnaga seda kaupa või teenust või sellega võrdväärset kaupa või teenust pakkuma või korraldama selle tarnimist teise kaupleja poolt ajavahemikus ja kogustes, mis on mõistlikud seda kaupa või teenust, selle reklaamimise ulatust ja pakutud hinda arvestades (peibutusreklaam);
 
@@ -85,6 +97,8 @@
 - 9) tõele mittevastav väide või muul moel tõele mittevastava mulje loomine, et kauba müük või teenuse osutamine on õiguspärane;
 
 - 10) tarbijale õigusaktidega antud õiguste esitamine kaupleja pakkumise eripärana;
+
+- 10¹) Euroopa Liidu turul kõigi asjaomasesse tootekategooriasse kuuluvate toodete suhtes õigusaktidega kehtestatud nõuete esitamine kaupleja pakkumise eripärana;
 
 - 11) reklaamiga mitteseostatavate tekstide edastamine meedias eesmärgiga edendada kauba müüki või teenuse osutamist, kui kaupleja on edastamise eest maksnud, kuid ei anna sellest tarbijale teada teksti sisu või selgelt äratuntava kujutise või heli kaudu (reklaamtekst);
 
@@ -118,4 +132,18 @@
 
 - 25) väide, et arvustuse on esitanud kaupa või teenust kasutanud või selle ostnud tarbija, ilma et kaupleja oleks kasutanud mõistlikke ja proportsionaalseid meetmeid väite kontrollimiseks;
 
-- 26) tõele mittevastava tarbija arvustuse või toetusavalduse esitamine või selle teisele isikule ülesandeks tegemine või tarbija arvustuse või tehtud toetusavalduse väärkasutamine kauba või teenuse reklaamimiseks.
+- 26) tõele mittevastava tarbija arvustuse või toetusavalduse esitamine või selle teisele isikule ülesandeks tegemine või tarbija arvustuse või tehtud toetusavalduse väärkasutamine kauba või teenuse reklaamimiseks;
+
+- 27) tarbija eest teabe varjamine selle kohta, et tarkvarauuendus mõjutab negatiivselt digielementidega kaupade toimimist või digisisu või digiteenuste kasutamist;
+
+- 28) tarkvarauuenduste esitlemine vajalikuna, kui see tõhustab üksnes kasutusviisiga seotud omadusi;
+
+- 29) kommertsteadaanne kauba kohta, millele on lisatud selle vastupidavust piirav funktsioon, hoolimata sellest, et kauplejale on kättesaadav teave selle funktsiooni mõju kohta kauba vastupidavusele;
+
+- 30) valeväide, et kaubal on tavapärastes kasutustingimustes teatav vastupidavus kasutusaja või -intensiivsuse tõttu;
+
+- 31) kauba esitlemine parandatavana, kui see ei ole tegelikult võimalik;
+
+- 32) tarbija sundimine asendama või lisama kauba kuluosi varem, kui see oleks tehnilisel põhjusel vajalik;
+
+- 33) teabe varjamine kauba toimivuse halvenemise kohta, kui kasutatakse kuluosi, varuosi või tarvikuid, mida ei tarni algne tootja, või valeväide, et selliste kuluosade, varuosade või tarvikute kasutamine põhjustab kauba toimivuse halvenemise.
