@@ -27,3 +27,5 @@
 (3) Lisaks käesoleva paragrahvi lõikes 2 nimetatud teabele on ostukutse puhul oluliseks teabeks ka selline teave, mille esitamise nõue kauba või teenuse turustamisel või reklaamimisel on kehtestatud võlaõigusseadusega või muu seadusega tulenevalt Euroopa Liidu õigusaktidest.
 
 (4) Kui kaupleja teeb tarbijatele kättesaadavaks kauba või teenuse kohta esitatud arvustused, peetakse lisaks käesoleva paragrahvi lõigetes 2, 2¹ ja 3 nimetatule oluliseks teabeks ka teavet selle kohta, kas ja kuidas kaupleja tagab, et arvustused on kaupa või teenust tegelikult kasutanud või ostnud tarbijate tehtud.
+
+(5) Kui kaupleja osutab toodete võrdlemise teenust ning annab tarbijatele teavet toodete ja nende tarnijate keskkonna- või sotsiaalsete omaduste või ringlussevõtu kohta, loetakse oluliseks teabeks lisaks käesoleva paragrahvi lõigetes 2, 2¹, 3 ja 4 sätestatule ka teavet võrdlusmeetodi, võrreldavate toodete ja nende tarnijate kohta ning teabe ajakohastamiseks võetud meetmete kohta.
