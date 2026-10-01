@@ -12,7 +12,7 @@
 
 (4²) Häirekeskuse tegevuses osalevate vabatahtlike töökorralduse kehtestab Häirekeskuse peadirektor käskkirjaga.
 
-(5) Päästeamet võib sõlmida juriidilise isikuga tsiviilõigusliku lepingu päästetööl ja ennetustööl osaleva vabatahtliku päästja tegevuse korraldamiseks.
+(5) Päästeamet võib sõlmida juriidilise isikuga tsiviilõigusliku lepingu Päästeameti tegevuses osaleva vabatahtliku tegevuse korraldamiseks.
 
 (5¹) Häirekeskus võib sõlmida juriidilise isikuga tsiviilõigusliku lepingu, et kaasata vabatahtlik käesoleva paragrahvi lõikes 4¹ sätestatud ülesande täitmisse.
 

@@ -8,7 +8,7 @@
 
 (2²) Loetelu tasemeõppe ja täienduskoolituse õppekavadest, mille alusel omandatud kvalifikatsiooni eest võib maksta toetust, toetuse maksmise tingimused ja ulatuse ning toetuse taotlemise ja maksmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(3) Kõrgendatud kaitsevalmiduse, erakorralise seisukorra, mobilisatsiooni ja demobilisatsiooni ajal ajateenistuse kestuse pikendamise korral makstakse ajateenijale ajateenistuses viibitud lisapäevade eest toetust enne kõrgendatud kaitsevalmiduse, erakorralise seisukorra, mobilisatsiooni ja demobilisatsiooni väljakuulutamist määratud toetuse kahekordses ulatuses.
+(3) Riigikaitselise kriisiolukorra, välja arvatud sõjaseisukorra ajal ajateenistuse kestuse pikendamise korral makstakse ajateenijale ajateenistuses viibitud lisapäevade eest toetust enne riigikaitselist kriisiolukorda, välja arvatud sõjaseisukorda, määratud toetuse kahekordses ulatuses.
 
 (4) Ajateenijale tagatakse ajateenistuse läbiviimise kohas tasuta majutus ja toitlustus.
 

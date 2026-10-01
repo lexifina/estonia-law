@@ -8,7 +8,7 @@
 
 - 1) ei vasta või ajutiselt ei vasta kaitseväeteenistuskohustuslase tervisenõuetele;
 
-- 1¹) on asunud või nimetatud riigikaitseseaduse § 46 lõikes 1 sätestatud riigikaitselise töökohustusega ametikohale;
+- 1¹) on asunud või nimetatud kriisiolukorra ja riigikaitse seaduse § 107 lõikes 3 nimetatud kriisiülesandega ametikohale;
 
 - 2) [Kehtetu]
 
@@ -24,7 +24,7 @@
 
 - 8) ei ole läbinud vähemalt põhikooli II kooliastet põhikooli- ja gümnaasiumiseaduse tähenduses.
 
-(4) Lisaõppekogunemisele ei kutsuta lisaks käesoleva paragrahvi lõikes 3 sätestatud isikutele reservis olevat isikut, kes on ameti- või töökohal, mis on riigikaitseseaduse § 46 lõike 3 alusel kehtestatud Vabariigi Valitsuse määruse kohaselt riigikaitselise töökohustusega ameti- või töökoht.
+(4) Lisaõppekogunemisele ei kutsuta lisaks käesoleva paragrahvi lõikes 3 sätestatud isikutele reservis olevat isikut, kes töötab kriisiülesandega ameti- või töökohal, välja arvatud juhul, kui isiku töökohustuse täitmist on kriisiolukorra ja riigikaitse seaduse § 108 lõike 4 alusel, lähtudes lõike 11 alusel antud määrusega kehtestatud tingimustest, tähtajaliselt piiratud.
 
 (5) Reservis olev isik on kohustatud ilmuma reservteenistusse õppekogunemise või lisaõppekogunemise teates märgitud ajal ja kohta.
 

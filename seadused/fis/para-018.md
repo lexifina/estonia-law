@@ -26,6 +26,8 @@
 
 - 10) muu haldusakti andmise finantsjärelevalve- või kriisilahendusmenetluses käesoleva seaduse §-s 2 või § 6 lõike 1 punktis 7 nimetatud seaduses sätestatud alustel, kui käesolevast seadusest ei tulene teisiti.
 
+(2¹) Juhatus otsustab kriisiolukorra ja riigikaitse seaduse alusel Inspektsioonile antud korralduse täitmise.
+
 (3) Juhtimise ja tegevuse korraldamisega seotud küsimustes juhatus:
 
 - 1) esitab nõukogule kinnitamiseks Inspektsiooni tegevuse strateegia;

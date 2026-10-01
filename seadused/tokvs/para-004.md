@@ -7,3 +7,5 @@
 (3) Kindlustusandja on kohustatud vastavalt võlaõigusseaduse §-le 520 sõlmima vastutuskindlustuslepingu või muutma olemasolevat vastutuskindlustuslepingut tervishoiuteenuse osutajaga, kellel on kehtiv tegevusluba, kes taotleb Terviseametilt tegevusloa muutmist või uue tegevusloa väljastamist või kelle majandustegevuse peatamine lõpeb.
 
 (4) Terviseamet on kohustatud kontrollima tervishoiuteenuse osutajate kindlustuskohustuse täitmist.
+
+(5) Käesolevas paragrahvis nimetatud kindlustuskohustus ei kehti tervishoiuteenuste korraldamise seaduse tähenduses tähtajalise tegevusloa puhul, mis on antud kriisiolukorra ajaks.

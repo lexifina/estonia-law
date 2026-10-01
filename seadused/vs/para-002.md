@@ -4,6 +4,6 @@
 
 (2) Käesoleva seaduse alusel teostatavale veterinaarjärelevalvele kohaldatakse korrakaitseseadust käesolevas seaduses sätestatud erisustega.
 
-(3) Käesoleva seaduse alusel teostatavale Euroopa Parlamendi ja nõukogu määruse (EL) 2016/429 artikli 9 lõike 1 punkti a loetellu kantud loomataudi tõrjele kohaldatakse hädaolukorra seadust käesolevas seaduses sätestatud erisustega.
+(3) Käesoleva seaduse alusel teostatavale Euroopa Parlamendi ja nõukogu määruse (EL) 2016/429 artikli 9 lõike 1 punkti a loetellu kantud loomataudi tõrjele kohaldatakse kriisiolukorra ja riigikaitse seadust käesolevas seaduses sätestatud erisustega.
 
 (4) Põllumajanduslooma pidamisel ja loomse saaduse, välja arvatud loomse kõrvalsaaduse käitlemisel osaleva isiku tervisekontrolli suhtes kohaldatakse nakkushaiguste ennetamise ja tõrje seadust.

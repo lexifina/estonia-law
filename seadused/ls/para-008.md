@@ -8,6 +8,8 @@
 
 - 1) kaitseväe ja Kaitseliidu reguleerija kaitseväe ja Kaitseliidu sõidukite kolonni liikluses osalemise korral;
 
+- 1¹) kriisiolukorra ajal korrakaitseorgani poolt riiklikku järelevalvesse kaasatud reguleerija Kaitseväest või Kaitseliidust;
+
 - 2) päästeteenistuja ja vabatahtlik päästja;
 
 - 3) looduskaitsetöötaja kaitsealal looduskaitseseaduse tähenduses, hoiualal, püsielupaigas või kaitstava loodusobjekti piiranguvööndis ning selleni viivatel teedel;

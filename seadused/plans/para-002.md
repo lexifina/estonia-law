@@ -2,7 +2,7 @@
 
 (1) Planeerimisel hõlmatakse nii maa- kui ka veeala, õhuruumi ja maapõue. Käesolevat seadust kohaldatakse seaduses sätestatud juhtudel majandusvööndi välispiirini.
 
-(2) Käesolevat seadust kohaldatakse planeerimisele niivõrd, kuivõrd see ei lähe vastuollu riigisaladuse ja salastatud välisteabe seadusega. Käesolevat seadust ei kohaldata sellise ehitise kavandamisele, mille ainus eesmärk valdkonna eest vastutava ministri ettepanekul ja asjakohase ohuhinnangu alusel antud Vabariigi Valitsuse otsuse kohaselt on riigi julgeoleku, sealhulgas sõjalise riigikaitse tagamine või hädaolukorra lahendamine.
+(2) Käesolevat seadust kohaldatakse planeerimisele niivõrd, kuivõrd see ei lähe vastuollu riigisaladuse ja salastatud välisteabe seadusega. Käesolevat seadust ei kohaldata sellise ehitise kavandamisele, mille ainus eesmärk valdkonna eest vastutava ministri ettepanekul ja asjakohase ohuhinnangu alusel antud Vabariigi Valitsuse otsuse kohaselt on riigi julgeoleku, sealhulgas sõjalise riigikaitse tagamine või kriisiolukorra lahendamine.
 
 (2¹) Käesoleva paragrahvi lõikes 2 nimetatud Vabariigi Valitsuse otsuseta loetakse alljärgnevad riigikaitselised ehitised ehitisteks, mille ainus eesmärk on riigi julgeoleku, sealhulgas sõjalise riigikaitse tagamine ning mille kavandamisel käesolevat seadust ei kohaldata:
 

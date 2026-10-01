@@ -14,4 +14,4 @@
 
 - 4) riigikaitselise tegevusega tekitatud müra;
 
-- 5) hädaolukorra seaduse § 13¹ lõike 8 tähenduses sireeniseadme müra.
+- 5) kriisiolukorra ja riigikaitse seaduse § 93 lõike 9 tähenduses sireeniseadme müra.

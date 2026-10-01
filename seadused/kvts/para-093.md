@@ -6,9 +6,9 @@
 
 (1²) Vabariigi Valitsuse või valdkonna eest vastutava ministri poolt rahuaja ametikohale nimetatav tegevväelane peab vastama käesoleva seaduse § 83 lõikes 1 sätestatud tingimustele.
 
-(2) Kaitseväe juhataja ametikohale nimetab tegevväelase viieks aastaks Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul, võttes arvesse Riigikogu riigikaitsekomisjoni seisukoha.
+(2) Kaitseväe juhataja ametikohale nimetab tegevväelase viieks aastaks Vabariigi Valitsus valdkonna eest vastutava ministri ettepanekul ja Riigikogu riigikaitsekomisjoni nõusolekul.
 
-(3) Vabariigi Valitsusel on õigus valdkonna eest vastutava ministri ettepanekul ja Riigikogu riigikaitsekomisjoni seisukohta arvesse võttes nimetada Kaitseväe juhataja ametikohal olev tegevväelane pärast käesoleva paragrahvi lõikes 2 sätestatud aega Kaitseväe juhataja ametikohale täiendavalt kaheks aastaks.
+(3) Vabariigi Valitsusel on õigus valdkonna eest vastutava ministri ettepanekul ja Riigikogu riigikaitsekomisjoni nõusolekul nimetada Kaitseväe juhataja ametikohal olev tegevväelane pärast käesoleva paragrahvi lõikes 2 sätestatud aega Kaitseväe juhataja ametikohale täiendavalt kaheks aastaks.
 
 (4) [Kehtetu]
 

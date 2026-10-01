@@ -28,7 +28,9 @@
 
 - 13) maksetehingud, mida tehakse emaettevõtja ja tütarettevõtja vahel või sama emaettevõtja mitme tütarettevõtja vahel makseteenuse pakkuja vahendava sekkumiseta, välja arvatud juhul, kui tegemist on samasse konsolideerimisgruppi kuuluva ettevõtja vahendava sekkumisega;
 
-- 14) sularaha- või makseautomaadist sularaha väljavõtmise teenused, kui need töötavad ühe või mitme kaardi väljastaja huvides, kes ei ole kontolt raha välja võtva kliendiga sõlmitud makseteenuse lepingu osapool, tingimusel et selle teenuse pakkujad ei osuta muid käesoleva seaduse §-s 3 loetletud makseteenuseid.
+- 14) sularaha- või makseautomaadist sularaha väljavõtmise teenused, kui need töötavad ühe või mitme kaardi väljastaja huvides, kes ei ole kontolt raha välja võtva kliendiga sõlmitud makseteenuse lepingu osapool, tingimusel et selle teenuse pakkujad ei osuta muid käesoleva seaduse §-s 3 loetletud makseteenuseid;
+
+- 15) pangatähtede käitluse seadmete haldamine.
 
 (2) Lisaks käesoleva paragrahvi lõikes 1 sätestatule välistatakse käesoleva seaduse tähenduses makseteenuste hulgast ka tehingud, mis põhinevad mõnel järgmisel dokumendil, millega pakkuja annab raha makse saaja käsutusse:
 
@@ -61,3 +63,7 @@
 - 2) tehing täidetakse elektroonilise seadme abil ja tehingu summa lisatakse elektroonilise side teenustega seonduvale arvele heategevuse raames, piletite ostmiseks või parkimistasu maksmiseks.
 
 (5) Käesoleva paragrahvi lõike 4 punktis 1 nimetatud digitaalne infosisu hõlmab kaupu või teenuseid, mida pakutakse või mis on toodetud ja tarnitud digitaalsel kujul ja mille kasutamine või tarbimine on võimalik vaid tehnilise seadmega, ega hõlma mingil viisil füüsiliste kaupade ja teenuste kasutamist või tarbimist.
+
+(6) Pangatähtede ja müntide töötlemine käesoleva paragrahvi lõike 1 punkti 3 tähenduses on pangatähtede ja müntide lugemine, sortimine, pakendamine ja arvestuse pidamine ning sularaha- või makseautomaatide kassettide täitmine.
+
+(7) Pangatähtede käitluse seadmete haldamine käesoleva paragrahvi lõike 1 punkti 15 tähenduses on Euroopa Keskpanga kinnitatud sularaha käitlemise registris olevate seadmete omamine, monitoorimine, riistvaralise ja tarkvaralise toimekindluse tagamine ning sularaha- või makseautomaatide kassettide sularaha- või makseautomaatidesse paigaldamise korraldamine.

@@ -2,6 +2,8 @@
 
 (1) Vaba ametikoht täidetakse avaliku konkursi korras.
 
+(1¹) Kriisiolukorra ajal võib vaba ametikoha tähtajaliselt täita ilma konkursita, kui konkursi korraldamine ei ole olukorra kiireloomulisuse tõttu võimalik ja kui ametikoha täitmine on vajalik kriisiolukorra lahendamiseks.
+
 (2) Konkursi avalikust väljakuulutamisest võib loobuda ja korraldada sisekonkursi, kui on põhjendatud alus arvata, et vaba ametikoht on otstarbekas täita konkursi väljakuulutamisega ühe või enama ametiasutuse sees.
 
 (3) Sisekonkursi korraldamise otstarbekust eeldatakse, kui sisekonkursiga hõlmatud ametiasutuse teenistuses olevate ametnike haridus, töökogemus, teadmised ja oskused vastavad teenistusülesannete täitmiseks kehtestatud nõuetele määral, mis võimaldab neil vabal ametikohal täita teenistusülesandeid paremini kui avalikult väljakuulutatud konkursil osalevatel isikutel.

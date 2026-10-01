@@ -10,7 +10,7 @@
 
 (5) Lisaks käesoleva paragrahvi lõigetes 1–4 sätestatud tingimustele vastavatele lubadele kehtivad Eestis järgmised juhiload järgmistel tingimustel:
 
-- 1) riigikaitseseaduse 4. peatüki alusel Eestis viibiva isiku juhiluba koos dokumendiga, mis tõendab Eesti Vabariigi territooriumil viibimise õigust rahvusvahelise sõjalise koostöö tõttu;
+- 1) kriisiolukorra ja riigikaitse seaduse 16. peatüki alusel Eestis viibiva isiku juhiluba koos dokumendiga, mis tõendab Eesti Vabariigi territooriumil viibimise õigust rahvusvahelise sõjalise koostöö tõttu;
 
 - 2) Eestisse akrediteeritud välisriigi diplomaatilise esindaja, konsulaarametniku, erimissiooni või rahvusvahelise organisatsiooni esindaja, diplomaatilise esinduse või konsulaarasutuse, erimissiooni või rahvusvahelise organisatsiooni esinduse haldustöötaja, abiteenistuja, koduteenija või tema perekonnaliikme, kes ei ole Eesti Vabariigi kodanik ega Eestis elamisluba või elamisõigust omav isik, juhiluba koos Välisministeeriumi antud diplomaatilise isikutunnistusega.
 

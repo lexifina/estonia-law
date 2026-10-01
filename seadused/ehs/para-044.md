@@ -22,7 +22,7 @@ Pädev asutus keeldub ehitusloa andmisest, kui:
 
 - 10) ehitise või ehitamisega kaasneb oluline keskkonnamõju, mida ei ole võimalik piisavalt vältida ega leevendada;
 
-- 10¹) ehitise või ehitamisega kaasneb oht riigi julgeolekule või riigikaitseobjektile ja seda ei ole võimalik vältida ega välistada;
+- 10¹) ehitise või ehitamisega kaasneb oht riigi julgeolekule või alaliselt või ajutiselt kaitstavale olulise tähtsusega objektile ja seda ei ole võimalik vältida ega välistada;
 
 - 10²) samale asukohale on antud või menetletakse ehitusluba ja nende lubade koos realiseerimine ei ole võimalik;
 

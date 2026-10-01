@@ -1,8 +1,8 @@
-# § 20. Kaebuse sisu- ja vorminõuded
+# § 20. Kaebuse ja taotluse sisu- ja vorminõuded
 
-(1) Kaebus esitatakse põhistatult ja selles märgitakse:
+(1) Kaebus ja taotlus esitatakse põhistatult ning selles märgitakse:
 
-- 1) andmed kaebuse esitaja kohta;
+- 1) andmed kaebuse või taotluse esitaja kohta;
 
 - 2) andmed vaidlustatava otsuse kohta;
 
@@ -10,4 +10,6 @@
 
 - 4) kuidas vaidlustatav otsus rikub kaebuse esitaja õigusi.
 
-(2) Kaebus allkirjastatakse esitaja poolt ning sellele lisatakse vaidlustatava otsuse tekst ja muud kaebuse aluseks olevad dokumendid.
+(2) Lisaks lõikes 1 nimetatule märgitakse taotluses põhiseaduse sätted või põhimõtted või seaduse sätted, millele vaidlustatav Riigikogu või Vabariigi Presidendi otsus ei vasta.
+
+(3) Kaebuse ja taotluse allkirjastab esitaja ning sellele lisatakse vaidlustatava otsuse tekst ja muud kaebuse või taotluse aluseks olevad dokumendid.

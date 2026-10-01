@@ -56,6 +56,14 @@
 
 (1⁴) Inspektsioon on pädev üksus tarbijakaitseseaduse §-de 60² ja 66² tähenduses ning võib pöörduda Eesti Vabariigi nimel tarbijate ja jaeinvestorite kollektiivsete huvide kaitseks riigisisese kollektiivse esindushagiga maakohtusse, samuti piiriülese kollektiivse esindushagiga teise Euroopa Liidu liikmesriigi kohtusse.
 
+(1⁵) Inspektsiooni püsivad kriisiülesanded on:
+
+- 1) järelevalve tegemine elutähtsa teenuse osutajate toimepidevuse üle kriisiolukorra ja riigikaitse seaduse § 167 lõike 1 punkti 1 kohaselt;
+
+- 2) finantskriisi lahendamine käesoleva seaduse § 2 lõike 3 kohaselt;
+
+- 3) kriisiolukorra ja riigikaitse seaduse tähenduses kriisiolukorraks valmistumine ning kriisiolukorra lahendamisel osalemine ja sellega seonduvate ülesannete täitmine.
+
 (2) Inspektsioonil on oma ülesannete täitmisel kõik käesolevas seaduses ning käesoleva seaduse §-s 2 nimetatud seadustes ja nende alusel antud õigusaktides sätestatud õigused.
 
 (3) Finantsinspektsioon kohaldab finantsjärelevalve- ja kriisilahendusmenetluses haldusmenetluse seaduse sätteid, arvestades käesolevast seadusest ning käesoleva seaduse §-s 2 ja käesoleva paragrahvi lõike 1 punktis 7 nimetatud seadustest tulenevaid erisusi.

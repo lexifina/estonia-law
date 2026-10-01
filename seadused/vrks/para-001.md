@@ -17,3 +17,7 @@
 - 7) Euroopa Parlamendi ja nõukogu määrus (EL) 2024/1359, mis käsitleb kriisiolukordi ja vääramatu jõu olukordi rände- ja varjupaigaküsimuste valdkonnas ning millega muudetakse määrust (EL) 2021/1147 (ELT L, 2024/1359, 22.05.2024).
 
 (2) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesolevas seaduses sätestatud erisusi.
+
+(3) Massilisest sisserändest põhjustatud hädaolukorda käsitatakse käesolevas seaduses väljasõidukohustuse ja sissesõidukeelu seaduse tähenduses.
+
+(4) Käesolevas seaduses massilisest sisserändest põhjustatud hädaolukorra kohta sätestatut võib kohaldada ka kriisiolukorra ajal.

@@ -4,7 +4,9 @@
 
 (2) [Kehtetu]
 
-(2¹) Kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal korraldab omavalitsusüksus lisaks käesoleva paragrahvi 1. ja 2. lõikes sätestatud ülesannetele sõjategevuses kannatada saanud isikute ja sõjaväelise auastmega sõjaaja ametikoha ülesandeid täitma asunud isikute perekondade sotsiaalhoolekannet ning aitab kaasa isikute evakueerimisele ja evakueeritute majutamisele, toitlustamisele ning arstiabi andmisele.
+(2¹) [Kehtetu]
+
+(2²) Omavalitsusüksuse ülesanne on tagada kriisideks valmisolek vastavalt kriisiolukorra ja riigikaitse seadusele ning selle alusel kehtestatud õigusaktidele.
 
 (3) Lisaks käesolevas seaduses sätestatud ülesannetele ja käesoleva seaduse § 2 lõikes 3 nimetatud eesmärkide täitmisele otsustab ning korraldab omavalitsusüksus neid kohaliku elu küsimusi, mis:
 

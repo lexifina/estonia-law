@@ -12,4 +12,4 @@
 
 (4) Välisministeerium, Kliimaministeerium või välisesindus teatab välisriigile laevaloa taotlemise kohta tehtud otsusest seitse kalendripäeva enne kavandatavat sisenemist.
 
-(5) Välisriigi sõjalaeva Eesti territoriaal- või sisevetesse sisenemise suhtes kohaldatakse riigikaitseseadust.
+(5) Välisriigi sõjalaeva Eesti territoriaal- või sisevetesse sisenemise suhtes kohaldatakse kriisiolukorra ja riigikaitse seadust.

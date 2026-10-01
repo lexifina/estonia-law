@@ -6,6 +6,8 @@
 
 - 2) korraldab Vabariigi Valitsuse ja peaministri suhtlemist Riigikogu ja teiste põhiseaduslike institutsioonidega;
 
+- 2¹) nõustab Vabariigi Valitsust ja peaministrit;
+
 - 3) [Kehtetu]
 
 - 4) kontrollib Vabariigi Valitsuse õigusaktide eelnõude vastavust põhiseadusele ja seadustele;
@@ -30,10 +32,16 @@
 
 - 12) koordineerib Euroopa Liidu asjades Eesti seisukohtade kujundamist, pidades silmas käesoleva seaduse § 49 lõike 1 punktides 3²–3⁴ sätestatut;
 
-- 13) juhib riigi julgeolekuolukorra analüüsimist ja hindamist ning riigikaitse planeerimist, koordineerib täidesaatva riigivõimu asutuste tegevust riigikaitse arendamisel ja korraldamisel ning korraldab psühholoogilist kaitset;
+- 13) juhib riigi julgeolekuolukorra analüüsimist ja hindamist;
 
-- 14) töötab välja riigi kriisireguleerimispoliitika ja koordineerib selle elluviimist;
+- 13¹) koordineerib riigi strateegilist kommunikatsiooni;
+
+- 13²) kogub ja töötleb ühtlustatud riigiülese olukorrateadlikkuse tagamiseks tsiviilkriise ja riigikaitset puudutavat teavet;
+
+- 14) töötab välja tsiviilkriisipoliitika ja koordineerib selle elluviimist ning koordineerib riigikaitse laia käsituse poliitika elluviimist;
 
 - 15) valmistab ette oma ülesannete täitmiseks vajalike õigusaktide eelnõud.
 
 (2) Riigikantseleil on õigus saada oma ülesannete täitmiseks ministeeriumidelt ja teistelt täidesaatva riigivõimu asutustelt, kohaliku omavalitsuse üksuse organitelt ja asutustelt ning avalik-õiguslikelt või eraõiguslikelt juriidilistelt isikutelt vajalikku teavet.
+
+(3) Oma ülesannete täitmiseks teeb Riigikantselei koostööd rahvusvaheliste organisatsioonide ning teiste riikide asutuste ja isikutega.

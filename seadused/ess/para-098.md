@@ -29,3 +29,5 @@
 (8) Lõppkasutajal on õigus nõuda sideteenuse osutamise piiramist tema poolt soovitud mahus. Sideettevõtja on kohustatud rakendama lõppkasutaja poolt soovitud piirangu ühe tööpäeva jooksul vastava avalduse saamise päevast arvates. Kui sideteenuse piiramise teenus on tasuline, on sideettevõtja enne piirangu rakendamist kohustatud lõppkasutajat sellest informeerima, jättes talle võimaluse vähemalt ühe tööpäeva jooksul nimetatud teenusest loobuda.
 
 (9) Tarbijakaitse ja Tehnilise Järelevalve Ametil on õigus nõuda, et sideettevõtja piiraks kliendi juurdepääsu sideteenusele või kõne valimise võimalust numbrile, kui see on põhjendatud pettuse või väärkasutuse tõttu. Nimetatud juhul võib Tarbijakaitse ja Tehnilise Järelevalve Amet nõuda, et sideettevõtja lõpetaks käesoleva seaduse § 62 alusel sõlmitud sidumislepingu.
+
+(10) Tarbijakaitse ja Tehnilise Järelevalve Ametil on õigus ettekirjutusega nõuda, et sideettevõtja piiraks lõppkasutajale sideteenuse osutamist või sidevõrgule juurdepääsu, kui teenuse osutamine või juurdepääs kahjustab avalikku korda ähvardava olulise ohu väljaselgitamist või tõrjumist.

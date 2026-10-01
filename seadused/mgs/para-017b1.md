@@ -14,7 +14,9 @@
 
 - 5) annab süsteemihaldurile, teistele terminali halduritele ja teistele võrguettevõtjatele vajalikku teavet, et tagada gaasi ülekanne kooskõlas ühendatud võrkude töökindla ja tõhusa kasutamisega.
 
-(2¹) Terminali haldur on hädaolukorra seaduse § 36 lõike 1¹ punktis 2 nimetatud elutähtsa teenuse osutaja.
+(2¹) Terminali haldur on kriisiolukorra ja riigikaitse seaduse § 81 lõike 3 punktis 11 nimetatud elutähtsa teenuse osutaja.
+
+(2²) Käesoleva paragrahvi lõikes 2¹ nimetatud elutähtsa teenuse osutaja püsiv kriisiülesanne on osutada elutähtsat teenust kriisiolukorra ja riigikaitse seaduses ning selle alusel kehtestatud nõuete kohaselt. Elutähtsa teenuse toimepidevuse korraldaja täpsustab kriisiülesannet, selleks valmistumise ning selle täitmise nõudeid kriisiolukorra ja riigikaitse seaduse § 82 lõike 6 alusel.
 
 (3) Terminali haldur ei tohi avaldada oma ülesannete täitmise käigus teatavaks saanud ärisaladust kolmandatele isikutele, välja arvatud juhul, kui teabe avaldamine on ette nähtud seadusest tulenevate kohustuste täitmiseks.
 

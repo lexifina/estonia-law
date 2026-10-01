@@ -11,3 +11,5 @@
 - 1) see on vajalik vanglas viibivate kinnipeetavate ja vahistatute elu ja tervise kaitseks või
 
 - 2) sündmuse lahendamiseks on vaja kasutada vangla ehitisi.
+
+(4) Käesoleva paragrahvi lõikes 3 sätestatut kohaldatakse ka arestialustele.

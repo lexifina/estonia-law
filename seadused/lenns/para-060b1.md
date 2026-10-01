@@ -42,7 +42,7 @@
 
 - 1) õhusõiduki ja lennuohutusvastaste ründejuhtude ennetamise ja tõkestamise üle julgeolekuasutuste seadusest tulenevate ülesannete täitmisel kuriteo tõkestamiseks;
 
-- 2) hädaolukorra lahendamise üle terrorikuriteo korral;
+- 2) kriisiolukorra lahendamise üle terrorikuriteo korral;
 
 - 3) käesoleva seaduse § 4¹ lõikes 4 ja lõike 1¹ punktis 2 sätestatud loa nõude täitmise üle geograafilises alas või ajutises geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
 
@@ -81,3 +81,5 @@
 (11) Välisluureameti pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 ja lõike 1¹ punktis 2 sätestatud loa nõude täitmise üle geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
 
 (12) Maksu- ja Tolliameti pädevuses on riiklik järelevalve käesoleva seaduse § 4¹ lõikes 4 ja lõike 1¹ punktis 2 sätestatud loa nõude täitmise üle ajutises geograafilises alas, kus ta on sama paragrahvi lõike 7 alusel määratud loa andjaks.
+
+(13) Riiklikku järelevalvet käesoleva seaduse § 7⁸ lõikes 1, § 50⁴¹ lõikes 1 ja § 58⁹ lõikes 3 sätestatud kriisiülesande täitmise ning selleks valmistumise üle tehakse kriisiolukorra ja riigikaitse seaduses sätestatud alustel ja korras.

@@ -2,7 +2,7 @@
 
 (1) Ettevõtja, kes soovib omandada gaasi ülekandevõrku, taotleb enne gaasi ülekandevõrgu omandamist oma vastavuse hindamist riigi sisejulgeolekule. Taotlus esitatakse Siseministeeriumile.
 
-(2) Siseministeerium hindab võimalikke ohte riigi sisejulgeolekule gaasi ülekandevõrgu omandamisel, lähtudes Eesti julgeolekupoliitika alustest.
+(2) Siseministeerium hindab võimalikke ohte riigi sisejulgeolekule gaasi ülekandevõrgu omandamisel, lähtudes julgeolekustrateegiast.
 
 (3) Siseministeerium võib nõuda muudelt riigiasutustelt, isikutelt ja taotlevalt ettevõtjalt hinnangu andmiseks vajalikke dokumente ja teavet. Siseministeerium teostab eelkontrolli ja teeb põhjendatud otsuse 90 päeva jooksul ettevõtja taotluse esitamisest või täiendavate dokumentide või teabe saamisest arvates.
 

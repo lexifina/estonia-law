@@ -4,6 +4,6 @@
 
 (2) Riigivara valitseja võib taotleda teiselt riigivara valitsejalt talle riigivara valitsemise üleandmist, kui riigivara on vajalik tema õigusaktidest tulenevate ülesannete täitmiseks ning teine riigivara valitseja ei vaja seda riigivara oma õigusaktidest tulenevate ülesannete täitmiseks.
 
-(3) Vallasasja, välja arvatud väärtpaberi valitsemise võib ajutiselt või alaliselt üle anda ühelt riigivara valitsejalt teisele täidesaatva riigivõimu asutusele, kui vallasasi on vajalik hädaolukorra lahendamiseks, kõrgendatud kaitsevalmiduse, mobilisatsiooni või demobilisatsiooni toetamiseks või korraldamiseks või sõjaseisukorra lahendamiseks, sealhulgas riigikaitseülesannete täitmiseks.
+(3) Vallasasja, välja arvatud väärtpaberi valitsemise võib üle anda ajutiselt või alaliselt ühelt riigivara valitsejalt teisele täidesaatva riigivõimu asutusele, kui vallasasi on vajalik kriisiolukorra lahendamiseks.
 
-(4) Kinnisasjade ja piiratud asjaõiguste valitsemist hädaolukorra, kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni või demobilisatsiooni ajal ühelt riigivara valitsejalt teisele üle ei anta. Kui hädaolukorra lahendamiseks, kõrgendatud kaitsevalmiduse korraldamiseks, mobilisatsiooni või demobilisatsiooni toetamiseks või korraldamiseks või sõjaseisukorra lahendamiseks on vaja kinnisasja või selle osa kasutada teisel täidesaatva riigivõimu asutusel, võib kinnisasja kasutuse ajutiselt üle võtta.
+(4) Kinnisasjade ja piiratud asjaõiguste valitsemist kriisiolukorra ajal ühelt riigivara valitsejalt teisele üle ei anta. Kui kriisiolukorra lahendamiseks on vaja kinnisasja või selle osa kasutada teisel täidesaatva riigivõimu asutusel, võib kinnisasja kasutuse ajutiselt üle võtta.

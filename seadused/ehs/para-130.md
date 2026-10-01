@@ -71,3 +71,5 @@
 (12) [Kehtetu]
 
 (13) Põllumajandus- ja Toiduamet teostab riiklikku järelevalvet loomade pidamiseks kasutatavate ehitiste üle.
+
+(14) Riiklikku järelevalvet käesoleva seaduse § 97 lõikes 8¹ sätestatud elutähtsa teenuse osutamise nõuete täitmise üle tehakse kriisiolukorra ja riigikaitse seaduses sätestatud alustel ja korras.

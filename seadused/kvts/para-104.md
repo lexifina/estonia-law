@@ -2,11 +2,11 @@
 
 (1) Avaliku teenistuse seaduse tööaega, töö tegemise aja piirangut, tööaja korraldust, ööajal tehtavat tööd ja ületunnitööd reguleerivaid sätteid ei kohaldata tegevväelasele:
 
-- 1) päästesündmuse lahendamisel või eriolukorra töödel osalemise ajal;
+- 1) päästesündmuse lahendamisel;
 
-- 2) erakorralise seisukorra ajal;
+- 2) [Kehtetu]
 
-- 3) hädaolukorra seaduses sätestatud ülesande täitmise ajal;
+- 3) [Kehtetu]
 
 - 4) kelle struktuuriüksuse ülem on määranud rahuaja ametikoha asukohas valvama asutuse vara ja tagama sisekorrast kinnipidamist;
 

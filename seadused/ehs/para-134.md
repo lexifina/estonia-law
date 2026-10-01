@@ -1,6 +1,6 @@
 # § 134. Ehitisele esitatavate nõuete rikkumine
 
-(1) Ehitisele esitatavate nõuete rikkumise eest, kui see toob kaasa ehitatud või ehitamisel olevast ehitisest lähtuva ohu varale, keskkonnale, riigi julgeolekule või riigikaitseobjektile, –
+(1) Ehitisele esitatavate nõuete rikkumise eest, kui see toob kaasa ehitatud või ehitamisel olevast ehitisest lähtuva ohu varale, keskkonnale, riigi julgeolekule või alaliselt või ajutiselt kaitstavale olulise tähtsusega objektile, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

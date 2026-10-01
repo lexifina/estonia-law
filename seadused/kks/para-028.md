@@ -8,7 +8,7 @@
 
 (4) Käsuõiguse üleandmisega võib moodustada ajutisi väeüksusi või allüksusi.
 
-(5) Käsuõiguse üleandmise ja vastuvõtmise korra, käsuõiguse üleandmisel kajastatavate andmete loetelu ning käsuõiguse üleandmise ulatuse kehtestab riigikaitse korraldamise valdkonna eest vastutav minister määrusega.
+(5) Käsuõiguse üleandmise ja vastuvõtmise korra, käsuõiguse üleandmisel kajastatavate andmete loetelu ning käsuõiguse üleandmise ulatuse kehtestab sõjalise riigikaitse korraldamise valdkonna eest vastutav minister määrusega.
 
 (6) Kaitseväe osalemiseks rahvusvahelises sõjalises koostöös võib Kaitseväe juhataja anda osa oma käsuõigusest üle teise riigi või rahvusvahelise organisatsiooni ülemale ning ta võib võtta vastu osa teise riigi või rahvusvahelise organisatsiooni ülema käsuõigusest.
 

@@ -4,9 +4,9 @@
 
 (2) Akt esitatakse avaldamiseks hiljemalt allakirjutamisele või seaduse väljakuulutamisele järgneval tööpäeval. Kohaliku omavalitsuse üksuse määrus esitatakse avaldamiseks hiljemalt kolmandal tööpäeval pärast allakirjutamist.
 
-(2¹) Vabariigi Valitsuse kaitsevalmiduse kõrgendamise korraldus, Riigikogu sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni väljakuulutamise ning kaitsevalmiduse kõrgendamise heaks kiitmise ja heakskiidu lõpetamise otsus, Vabariigi Presidendi sõjaseisukorra ning mobilisatsiooni väljakuulutamise otsus, samuti Vabariigi Valitsuse, peaministri, sisekaitseülema ja Kaitseväe juhataja või Kaitseväe juhataja volitatud ülema, samuti Kaitseväe juhataja volitatud rahvusvahelise organisatsiooni või välisriigi relvajõudude ülema kõrgendatud kaitsevalmiduse korraldamiseks ja sõjaseisukorra lahendamiseks ning mobilisatsiooni ja demobilisatsiooni eesmärgi saavutamiseks antud haldusakt esitatakse avaldamiseks viivitamata.
+(2¹) Vabariigi Valitsuse kriisiolukorra kehtestamise ja lõpetamise ning eriolukorra väljakuulutamise ja lõpetamise otsus, Riigikogu erakorralise ja sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni väljakuulutamise ja lõpetamise otsus, Vabariigi Presidendi sõjaseisukorra ja mobilisatsiooni väljakuulutamise otsus, Riigikogu riigikaitselise kriisiolukorra kehtestamise heakskiitmise ja heaks kiitmata jätmise otsus, Riigikogu põhiõigusi ja -vabadusi piirava meetme heakskiitmise ja heaks kiitmata jätmise otsus, samuti kriisiolukorra lahendamiseks, sealhulgas mobilisatsiooni ja demobilisatsiooni korraldamiseks antud haldusakt esitatakse avaldamiseks viivitamata.
 
-(2²) Vabariigi Valitsuse eriolukorra väljakuulutamise ja lõpetamise, eriolukorra asjaolude muutmise ning eriolukorra väljakuulutamise põhjustanud hädaolukorra lahendamisega seotud korraldus esitatakse avaldamiseks viivitamata.
+(2²) [Kehtetu]
 
 (3) Terviktekstid koostab ja esitab avaldamiseks:
 
@@ -28,7 +28,7 @@
 
 (6¹) Käesoleva paragrahvi lõikes 2¹ nimetatud akt avaldatakse hiljemalt akti esitamisele järgneval päeval.
 
-(6²) Käesoleva paragrahvi lõikes 2² nimetatud korraldus avaldatakse hiljemalt korralduse esitamisele järgneval päeval.
+(6²) [Kehtetu]
 
 (7) Vigadega või nõuetele mittevastava akti avaldamise võib Riigi Teataja väljaandja peatada ja nõuda uue akti esitamist. Sel juhul peatub avaldamise tähtaeg kuni nõuetekohase akti saamiseni.
 

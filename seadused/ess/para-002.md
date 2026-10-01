@@ -146,6 +146,8 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 46³) ringhäälinguvõrk on üldkasutatav elektroonilise side võrk, mis on loodud meediateenuse osutamiseks;
 
+- 46⁴) ringhäälinguvõrgu teenus on ringhäälinguvõrgu kaudu osutatav üldkasutatav elektroonilise side teenus, millega tehakse avalikkusele kättesaadavaks meediateenus;
+
 - 47) [Kehtetu]
 
 - 47¹) seotud teenus on elektroonilise side võrgu või elektroonilise side teenuse osutamisega seotud teenus, mis võimaldab või toetab elektroonilise side teenuste osutamist nimetatud võrgu või teenuse kaudu. Seotud teenus on muu hulgas numbri transleerimine, tingimusjuurdepääsu süsteem ja elektrooniline programmijuht ning identifitseerimise, asukoha ja kohaloleku teenus;

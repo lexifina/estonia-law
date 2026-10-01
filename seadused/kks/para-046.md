@@ -6,4 +6,4 @@
 
 (3) Käesoleva seaduse §-des 47 ja 47¹ sätestatud tõrjemeetmete ja jõu kasutamise otsustab valdkonna eest vastutav minister või Vabariigi Valitsuse volitatud minister, teavitades sellest koheselt Vabariigi Presidenti.
 
-(4) Käesoleva seaduse § 45 punktis 4 sätestatud eesmärgil Kaitseväe kasutamise otsustab Vabariigi Valitsus riigikaitse korraldamise valdkonna eest vastutava ministri ettepanekul, teavitades sellest kohe Vabariigi Presidenti ja Riigikogu riigikaitsekomisjoni.
+(4) Käesoleva seaduse § 45 punktis 4 sätestatud eesmärgil Kaitseväe kasutamise otsustab Vabariigi Valitsus sõjalise riigikaitse korraldamise valdkonna eest vastutava ministri ettepanekul, teavitades sellest kohe Vabariigi Presidenti ja Riigikogu riigikaitsekomisjoni.

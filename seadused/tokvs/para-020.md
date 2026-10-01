@@ -18,7 +18,7 @@ Käesoleva seaduse alusel ei hüvita kindlustusandja kindlustusjuhtumi toimumise
 
 - 8) tervishoiuteenuse osutamise lepingust või muust lepingust tulenevad leppetrahvid;
 
-- 9) kahju, mis on tekkinud kõrgendatud kaitsevalmiduse, erakorralise seisukorra, sõjaseisukorra, eriolukorra või hädaolukorra tõttu või seoses terroriakti toimepanemisega;
+- 9) kahju, mis on tekkinud tervishoiu toimepidevust ohustava olukorra või kriisiolukorra tõttu või seoses terroriakti toimepanemisega;
 
 - 10) saamata jäänud tulu, välja arvatud surma põhjustamise, tervise kahjustamise või kehavigastuse põhjustamise tõttu saamata jäänud tulu käesolevas seaduses sätestatud ulatuses;
 

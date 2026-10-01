@@ -8,4 +8,6 @@ Keelatud on korraldada või pidada koosolekut, mis:
 
 - 3) õhutab vihkamist, vägivalda või diskrimineerimist rahvuse, rassi, nahavärvi, soo, keele, päritolu, usutunnistuse, seksuaalse sättumuse, poliitiliste veendumuste või varalise või sotsiaalse seisundi alusel või
 
-- 4) mille eesmärgiks on kuritegude toimepanemine või nendele õhutamine.
+- 4) mille eesmärgiks on kuritegude toimepanemine või nendele õhutamine;
+
+- 5) on kriisiolukorra ja riigikaitse seaduses sätestatud alusel eriolukorra, erakorralise ja sõjaseisukorra ajal keelatud.

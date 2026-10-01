@@ -2,7 +2,7 @@
 
 (1) Veeluba ei ole vaja:
 
-- 1) vee võtmiseks hädaolukorras, päästesündmuse lahendamiseks või nimetatud sündmuste jäljendamise korral õppustel;
+- 1) vee võtmiseks kriisiolukorras, päästesündmuse lahendamiseks või nimetatud sündmuste jäljendamise korral õppustel;
 
 - 2) põhjavee ärajuhtimiseks kõrge põhjavee tasemega või liigniiskelt alalt õiguspäraselt ehitatud ehitise toimimiseks ja kaitseks;
 
@@ -16,7 +16,7 @@
 
 - 7) veekogust, välja arvatud meri, korrashoiu eesmärgil sette eemaldamiseks;
 
-- 8) käesoleva seaduse § 187 punktides 7, 8, 10, 17 ja 18 nimetatud tegevusteks, mis kaasnevad veekogusse, välja arvatud meri, ehitamisega, kui Vabariigi Valitsus on otsustanud, et tegemist on ehitisega, mille ainus eesmärk on riigi julgeoleku tagamine või hädaolukorra lahendamine;
+- 8) käesoleva seaduse § 187 punktides 7, 8, 10, 17 ja 18 nimetatud tegevusteks, mis kaasnevad veekogusse, välja arvatud meri, ehitamisega, kui Vabariigi Valitsus on otsustanud, et tegemist on ehitisega, mille ainus eesmärk on riigi julgeoleku tagamine või kriisiolukorra lahendamine;
 
 - 9) tegevusteks, mis kaasnevad meretuulepargi rajamisega, milleks antakse ehitusseadustiku § 113¹ lõikes 1² nimetatud meretuulepargi hoonestusluba;
 

@@ -20,6 +20,8 @@
 
 (10) Võrgustikusektori hankija kohaldab sotsiaal- ja eriteenuste hankelepingu sõlmimisel käesoleva seaduse §-s 166 sätestatud korda, kui hankelepingu eeldatav maksumus on võrdne sotsiaal- ja eriteenuste riigihanke piirmääraga või ületab seda ja hankelepingu peamine eesmärk on seotud tema tegutsemisega võrgustikusektoris või kui hankelepingu peamist eesmärki ei ole võimalik kindlaks määrata.
 
+(10¹) Kriisiolukorra ajal on hankijal õigus kriisiolukorra lahendamisega seotud hankelepingu sõlmimisel, mille eeldatav maksumus on vähemalt võrdne lihthanke piirmääraga, kuid on väiksem kui rahvusvaheline piirmäär, kohaldada käesoleva seaduse 3. peatüki 1. jaos sätestatud korda.
+
 (11) Hankijal on õigus kohaldada riigihanke piirmäärast, rahvusvahelisest piirmäärast või hankelepingu olemusest tulenevalt käesolevas seaduses sätestatud kohustuslikku korda ka sellise hankelepingu sõlmimisel, mille eeldatav maksumus ei ulatu vastava piirmäärani või mis oma olemuselt ei vasta seda korda tingivale tunnusele.
 
 (12) Kui hankija alustab riigihanget registris ilma seadusest tuleneva kohustuseta, on ta kohustatud järgima käesolevas seaduses sätestatud riigihanke menetluse korda.

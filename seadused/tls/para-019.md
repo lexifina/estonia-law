@@ -10,6 +10,6 @@ Töötajal on õigus keelduda töö tegemisest eelkõige juhul, kui:
 
 - 4) ta osaleb streigis;
 
-- 5) ta on ajateenistuses või asendusteenistuses või reservteenistuses;
+- 5) ta on ajateenistuses või asendusteenistuses või reservteenistuses või mobilisatsioonikäsu alusel tegevteenistuses;
 
 - 6) tal on muu töölepingus, kollektiivlepingus või seaduses ettenähtud põhjus.

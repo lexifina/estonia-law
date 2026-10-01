@@ -10,6 +10,8 @@
 
 (4¹) Käesoleva seaduse §-s 21² sätestatud nõuete üle teeb järelevalvet Päästeamet.
 
+(4²) Riiklikku järelevalvet käesoleva seaduse § 21¹ lõikes 2 sätestatud elutähtsa teenuse osutamise nõuete täitmise üle tehakse kriisiolukorra ja riigikaitse seaduses sätestatud alustel ja korras.
+
 (5) Liitumislepingust, võrgulepingust, elektrilepingust või agregeerimislepingust tuleneva vaidluse korral, mida pooled ei ole suutnud lahendada kokkuleppe teel, on tarbijal õigus esitada kaebus tarbijavaidluste komisjonile, mõnele teisele sellekohaseid vaidlusi lahendavale isikule või institutsioonile või kohtule.
 
 (6) Lisaks käesoleva paragrahvi lõikes 1 sätestatule täidab Konkurentsiamet järgmisi riikliku järelevalvega seotud ülesandeid:

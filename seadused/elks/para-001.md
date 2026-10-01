@@ -10,7 +10,7 @@
 
 (2²) Käesolevat seadust kohaldatakse käesoleva paragrahvi lõikes 2¹ nimetatud Ühendkuningriigi kodaniku perekonnaliikme suhtes, arvestades käesoleva seaduse § 48 lõikes 1¹ sätestatud erisusi.
 
-(3) Käesolevat seadust ei kohaldata riigikaitseseaduse alusel Eestis viibiva Euroopa Liidu kodaniku ja tema perekonnaliikme suhtes.
+(3) Käesolevat seadust ei kohaldata kriisiolukorra ja riigikaitse seaduse alusel Eestis viibiva Euroopa Liidu kodaniku ja tema perekonnaliikme suhtes.
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 

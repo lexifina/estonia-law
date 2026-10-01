@@ -4,7 +4,7 @@
 
 - 1) kaitseväelise distsipliini tagamisel;
 
-- 2) käesoleva seaduse § 3 lõikes 1¹ sätestatud juhtudel;
+- 2) käesoleva seaduse § 3 lõike 1¹ alusel riiklikku järelevalvesse kaasamisel;
 
 - 2¹) käesoleva seaduse § 3¹ lõikes 1¹ sätestatud juhtudel;
 
@@ -38,4 +38,4 @@
 
 (4²) Kaitseväe üksuse koosseisus oleva ja vajalikku väljaõpet omava, Eesti Vabariigiga sõlmitud kollektiivse enesekaitse põhimõtet sisaldava lepingu osapooleks oleva riigi relvajõudude liige võib käesoleva seaduse § 3² lõikes 1 nimetatud Kaitseväe ülesande täitmisel riikliku järelevalve teostamisel kohaldada vahetut sundi ning kasutada erivahendit või relva korrakaitseseaduses sätestatud alusel ja korras.
 
-(5) Käesolevas paragrahvis ja käesoleva seaduse § 3 lõikes 2 sätestatud ülesannete täitmisel kaitseväelasele ette nähtud enesekaitse vahendite loetelu kehtestab valdkonna eest vastutav minister määrusega.
+(5) Käesolevas paragrahvis sätestatud ülesannete täitmisel kaitseväelasele ette nähtud enesekaitse vahendite loetelu kehtestab valdkonna eest vastutav minister määrusega.

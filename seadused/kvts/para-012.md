@@ -18,6 +18,12 @@
 
 (6) Kaitseväes olevale sõjaväelise auastmega sõjaaja ametikohale (edaspidi sõjaaja ametikoht) võib nimetada iga kaitseväekohustuslase, välja arvatud kutsealuse ja asendusteenistuja, kui seadus ei sätesta teisiti. Sõjaaja ametikohale nimetab isiku Kaitseväe juhataja või tema volitatud isik.
 
+(6¹) Politseiametniku või päästeteenistuja ametikohale nimetatud isik vabastatakse sõjaaja ametikohalt, välja arvatud juhul, kui:
+
+- 1) kriisiolukorra ja riigikaitse seaduse § 108 lõike 3 kohaselt on selgunud, et isikut ei ole võimalik tema sõjaaja ametikohal asendada, ning asutuste juhid või nende volitatud isikud lepivad kokku, et isikut ei vabastata sõjaaja ametikohalt;
+
+- 2) isik on Kaitseliidu tegevliige.
+
 (7) Kaitsevägi võib kaitseväelase ja reservis oleva isiku Kaitseväe huvides nimetada uuele sõjaaja ametikohale tema nõusolekuta.
 
 (8) Sõjaaja ametikohale nimetamise ja ametikohalt vabastamise korra kehtestab Kaitseväe juhataja.

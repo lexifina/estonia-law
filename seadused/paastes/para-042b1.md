@@ -1,6 +1,6 @@
 # § 42¹. Kriisirolliga abidemineerija
 
-(1) Kriisiroll määratakse abidemineerijale (edaspidi kriisirolliga abidemineerija), kes annab nõusoleku abistada Päästeametit demineerimistööl hädaolukorra ohu, hädaolukorra, eriolukorra, erakorralise seisukorra, kõrgendatud kaitsevalmiduse või sõjaseisukorra ajal (edaspidi kriisiaeg) ning kellel on ülesande täitmiseks vajalikud teadmised ja oskused.
+(1) Kriisiroll määratakse abidemineerijale (edaspidi kriisirolliga abidemineerija), kes annab nõusoleku abistada Päästeametit demineerimistööl enne kriisiolukorda ja kriisiolukorra ajal (edaspidi koos kriisiajal) ning kellel on ülesande täitmiseks vajalikud teadmised, oskused ja hoiakud.
 
 (2) Kriisirolliga abidemineerija pädevuses on abistada kriisiajal käesoleva seaduse § 32¹ lõike 2 kohaselt demineerija kutsega päästeametnikku.
 

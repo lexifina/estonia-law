@@ -8,9 +8,9 @@ Avaliku võimu teostamise õigus peatub:
 
 - 3) ajutise töövõimetuse ajaks ravikindlustuse seaduse tähenduses, välja arvatud haiguslehe alusel teenistuses olemisel vastavalt töötervishoiu ja tööohutuse seaduse §-le 12⁴ või 12⁵;
 
-- 4) aja- või asendusteenistuses viibimise ajaks;
+- 4) aja-, asendus- või reservteenistuses või mobilisatsioonikäsu alusel tegevteenistuses viibimise ajaks;
 
-- 5) reservteenistuse ajaks, samuti ajaks, kui reservväelane mobilisatsiooni tõttu ei saa täita oma teenistusülesandeid;
+- 5) [Kehtetu]
 
 - 6) ajaks, kui ametnik on teenistusest kõrvaldatud distsiplinaarmenetluse ajaks käesoleva seaduse § 78 lõike 1 alusel, samuti ajaks, kui ta on teenistusest kõrvaldatud mõnel muul seaduses sätestatud alusel;
 

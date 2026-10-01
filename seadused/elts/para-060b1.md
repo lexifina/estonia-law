@@ -14,4 +14,4 @@
 
 - 2) üliväikeses eraldatud võrgus paiknevatele tarbijatele tagatakse võrgulepingu täitmine käesoleva seaduse § 73 lõike 1 alusel kooskõlastatud võrguteenuse osutamise tüüptingimustel.
 
-(4) Üliväikest eraldatud võrku ei või rajada piirkonda, kus tarbija on elutähtsa teenuse osutaja või riigikaitseobjekti valdaja.
+(4) Üliväikest eraldatud võrku ei või rajada piirkonda, kus tarbija on elutähtsa teenuse osutaja või alaliselt või ajutiselt kaitstava olulise tähtsusega objekti valdaja.

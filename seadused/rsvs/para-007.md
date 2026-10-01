@@ -1,8 +1,8 @@
-# § 7. Riigikaitse riigisaladus
+# § 7. Kriisiolukorra ja riigikaitse riigisaladus
 
-Riigikaitse riigisaladus on:
+Kriisiolukorra ja riigikaitse riigisaladus on:
 
-- 1) riigikaitse ettevalmistamist, juhtimist ja tegevust käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel või madalamal tasemel kuni 50 aastaks;
+- 1) tsiviilkriisiks ja riigikaitseks valmistumist, selle juhtimist ja tegevust käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel või madalamal tasemel kuni 50 aastaks;
 
 - 2) mobilisatsiooni ettevalmistamist ja läbiviimist käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel või madalamal tasemel kuni 30 aastaks;
 

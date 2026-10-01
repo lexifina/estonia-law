@@ -4,6 +4,6 @@
 
 (2) Korralise asendusteenistuse kestuse kehtestab Vabariigi Valitsus määrusega.
 
-(3) Kõrgendatud kaitsevalmiduse, erakorralise seisukorra, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal võib riigikaitse huvidest lähtuvalt korralise asendusteenistuse kestust lühendada või selle lõpetada.
+(3) Riigikaitselise kriisiolukorra ajal võib riigikaitse huvidest lähtuvalt korralise asendusteenistuse kestust lühendada või selle lõpetada.
 
-(4) Kõrgendatud kaitsevalmiduse, erakorralise seisukorra, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal otsustab korralise asendusteenistuse kestuse lühendamise või selle lõpetamise Vabariigi Valitsus korraldusega.
+(4) Riigikaitselise kriisiolukorra ajal otsustab korralise asendusteenistuse kestuse lühendamise või selle lõpetamise Vabariigi Valitsus korraldusega.

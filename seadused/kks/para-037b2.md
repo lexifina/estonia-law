@@ -8,7 +8,9 @@
 
 - 3) sõjalises operatsioonis osaleva Kaitseväe üksuse kaitseks;
 
-- 4) väljaspool Eesti Vabariigi territooriumi tegutsemiseks vajaliku teabe kogumiseks.
+- 4) väljaspool Eesti Vabariigi territooriumi tegutsemiseks vajaliku teabe kogumiseks;
+
+- 5) kriisiolukorra ja riigikaitse seaduse §-des 72 ja 73 sätestatud juhul ja viisil teabe kogumise ülesande täitmiseks.
 
 (2) Eraõigusliku juriidilise isiku, tema struktuuriüksuse või organi või äriühingu filiaali teesklemise otsustab Kaitseväe juhataja.
 

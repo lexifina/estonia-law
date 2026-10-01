@@ -10,7 +10,7 @@
 
 - 4) kiidab heaks ja esitab Riigikogule ettekande riigi välispoliitikast;
 
-- 5) kiidab heaks ja esitab Riigikogule julgeolekupoliitika alused;
+- 5) [Kehtetu]
 
 - 6) tunnustab teisi riike ja sõlmib teiste riikidega diplomaatilisi suhteid;
 
