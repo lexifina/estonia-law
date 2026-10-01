@@ -1,4 +1,4 @@
-# § 23. Töötukassa eesmärk
+# § 23. Töötukassa eesmärk ja püsiv kriisiülesanne
 
 (1) Töötukassa eesmärk on tööturupoliitika elluviimine ja töötuskindlustuse korraldamine käesolevas seaduses, tööturumeetmete seaduses, töövõimetoetuse seaduses ja teistes õigusaktides sätestatud korras.
 
@@ -29,6 +29,8 @@
 - 9) täidab muid õigusaktidest tulenevaid ülesandeid.
 
 (2¹) Käesoleva paragrahvi lõike 2 punktis 8¹ nimetatud EURESe võrgustiku liikmeks ja partneriks vastuvõtmise ning koostöö tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(2²) Töötukassa püsivad kriisiülesanded on käesoleva paragrahvi lõike 2 punktides 1, 3¹ ja 4 nimetatud ülesannete täitmine, tööturumeetmete seaduse alusel töötuna arvelevõtmine ning töötute, töövõime hindamise ja töövõimetoetuse, töötutoetuse maksmise ning käesoleva seaduse alusel kindlustatute ja hüvitiste maksmise üle arvestuse pidamine.
 
 (3) Töötukassal on oma eesmärgi saavutamiseks ja ülesannete täitmiseks vajalikke andmeid õigus saada kõikidelt riigi- ja kohaliku omavalitsuse üksuse asutustelt ja nende peetavatest andmekogudest ning kindlustatutelt, tööandjatelt, töötutelt, tööturumeetmete ja hüvitise taotlejatelt, samuti teistelt isikutelt, kui andmete saamist ei ole piiratud seadusega.
 

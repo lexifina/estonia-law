@@ -4,6 +4,6 @@
 
 (2) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seaduse sätteid, arvestades käesoleva seaduse erisusi.
 
-(3) Päästeasutuse tegevuse korralduse erisused sätestavad erakorralise seisukorra seadus ja hädaolukorra seadus.
+(3) [Kehtetu]
 
 (4) Käesolev seadus ei reguleeri tervishoiuteenuse osutamist, mis on reguleeritud tervishoiuteenuste korraldamise seadusega.

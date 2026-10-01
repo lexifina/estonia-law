@@ -43,3 +43,5 @@
 (10) [Kehtetu]
 
 (11) Käesolevat peatükki kohaldatakse ka välisriigi lippu kandvale laevale ja väikelaevale.
+
+(12) Riiklikku järelevalvet käesoleva seaduse § 50 lõikes 3 sätestatud püsiva kriisiülesande täitmise ning selleks valmistumise üle tehakse kriisiolukorra ja riigikaitse seaduses sätestatud alustel ja korras..

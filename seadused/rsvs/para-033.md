@@ -10,7 +10,7 @@
 
 - 1) julgeolekukontrolli teostamiseks ei ole kolme kuu jooksul arvates dokumentide nõuetekohasest esitamisest olnud võimalik juurdepääsuloa taotlejaga vestlust läbi viia taotlejast olenevatel mõjuvatel põhjustel;
 
-- 1¹) julgeolekukontrolli teostamiseks ei ole kolme kuu jooksul arvates dokumentide nõuetekohasest esitamisest olnud võimalik juurdepääsuloa taotlejaga vestlust läbi viia eriolukorrast, erakorralisest seisukorrast, kõrgendatud kaitsevalmidusest või sõjaseisukorrast tulenevatel põhjustel;
+- 1¹) julgeolekukontrolli teostamiseks ei ole kolme kuu jooksul arvates dokumentide nõuetekohasest esitamisest olnud võimalik juurdepääsuloa taotlejaga vestlust läbi viia eriolukorrast või riigikaitselisest kriisiolukorrast tulenevatel põhjustel;
 
 - 2) juurdepääsuloa andmise otsustamisel on vaja tugineda välisriigist pärinevale teabele;
 

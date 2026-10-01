@@ -13,3 +13,5 @@
 - 3) menetluse läbiviimine oleks väärteo asjaolusid arvestades ebamõistlikult kulukas.
 
 (4) Väärtegu ei ole vähetähtis, kui väärteo toimepanemisega on tekitatud kahju või kui väärteoteates on osutatud tekitatud kahjule, välja arvatud juhul, kui väärteo toimepannud isik on kahju vabatahtlikult hüvitanud või heastanud.
+
+(4¹) Erakorralise ja sõjaseisukorra ajal ei kohaldata käesoleva paragrahvi lõiget 4.

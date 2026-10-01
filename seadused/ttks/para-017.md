@@ -2,9 +2,11 @@
 
 (1) Kiirabi osutab kiirabibrigaad häirekeskuselt saadud väljasõidukorralduse või muul viisil saadud teabe alusel.
 
-(1¹) Kiirabibrigaadi pidaja on hädaolukorra seaduse § 36 lõike 2 punktis 1 nimetatud elutähtsa teenuse osutaja.
+(1¹) Kiirabibrigaadi pidaja, kellega on sõlmitud käesoleva seaduse §-s 17² sätestatud kiirabi rahastamise leping, on kriisiolukorra ja riigikaitse seaduse § 81 lõike 3 punktis 19 nimetatud elutähtsa teenuse osutaja.
 
 (1²) [Kehtetu]
+
+(1³) Käesoleva paragrahvi lõikes 1¹ nimetatud kiirabibrigaadi pidaja püsiv kriisiülesanne on osutada elutähtsat teenust käesolevas seaduses, kriisiolukorra ja riigikaitse seaduses ning nende seaduste alusel kehtestatud nõuete kohaselt. Elutähtsa teenuse toimepidevuse korraldaja täpsustab kriisiülesannet, selleks valmistumise ning selle täitmise nõudeid kriisiolukorra ja riigikaitse seaduse § 82 lõike 6 alusel.
 
 (2) Vabariigi Valitsus kehtestab kiirabi, haiglate ning pääste- ja politseiasutuste, Kaitseväe ning Terviseameti kiirabialase koostöö korra.
 

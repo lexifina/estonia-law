@@ -6,9 +6,9 @@
 
 (3) Käesolevat seadust ei kohaldata sõiduautoga oma kulul sõitjateveole.
 
-(4) Käesolevat seadust ei kohaldata Kaitseväele ja Kaitseliidule ning riigikaitseseaduse alusel Eestis viibiva välisriigi relvajõududele.
+(4) Käesolevat seadust ei kohaldata Kaitseväele ja Kaitseliidule ning kriisiolukorra ja riigikaitse seaduse alusel Eestis viibiva välisriigi relvajõududele.
 
-(5) Käesolevat seadust ei kohaldata autoveole, mida tehakse riigikaitseseaduse alusel riigikaitseülesande või töökohustuse täitmiseks.
+(5) Käesolevat seadust ei kohaldata autoveole, mida tehakse kriisiolukorra ja riigikaitse seaduse alusel riigikaitselise kriisiolukorra ajal kriisiülesande või kodanikukohustuse täitmiseks.
 
 (6) Käesolevat seadust ei kohaldata välisesinduse auto või autorongiga autoveo korraldamisele.
 

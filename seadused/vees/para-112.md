@@ -8,7 +8,7 @@
 
 (4) Maandamiskava koostamisel võetakse muu hulgas arvesse võimalike üleujutuste ulatust ja kulgemisteid, potentsiaalselt üleujutatavaid piirkondi, käesolevas seaduses sätestatud veekaitse eesmärke, pinnase ja vee kasutamise ja kaitse nõudeid, planeeringuid, maakasutust, looduskaitsenõudeid ja -piiranguid, navigatsiooni ja sadamate infrastruktuuri, muud piirkonna toimimiseks olulist infrastruktuuri ning kavaga seotud tulusid ja kulusid.
 
-(5) Maandamiskavas kavandatud asjakohaste meetmete rakendamise vajadust võetakse arvesse veemajanduskava, maaparandushoiukava, planeeringute ning hädaolukorra riskianalüüside ja plaanide koostamisel.
+(5) Maandamiskavas kavandatud asjakohaste meetmete rakendamise vajadust võetakse arvesse veemajanduskava, maaparandushoiukava, planeeringute ning kriisiolukorra riskianalüüside ja plaanide koostamisel.
 
 (6) Maandamiskava koostamist korraldab Kliimaministeerium koostöös Regionaal- ja Põllumajandusministeeriumi, Siseministeeriumi ja teiste asjasse puutuvate ministeeriumidega. Kliimaministeerium kaasab töösse kohaliku omavalitsuse üksused.
 

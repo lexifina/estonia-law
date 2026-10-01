@@ -12,7 +12,7 @@
 
 - 3) vara on vajalik mittetulundusühingule või sihtasutusele tema põhikirjas sätestatud pääste-, haridus-, teadus-, kultuuri-, keele- või noorsootööga seotud ülesande täitmiseks või tervishoiu- või sotsiaalteenuse osutamiseks või muul avalikul eesmärgil;
 
-- 3¹) vara on vajalik kohaliku omavalitsuse üksusele, avalik-õiguslikule juriidilisele isikule või eraõiguslikule juriidilisele isikule hädaolukorra, eriolukorra, kõrgendatud kaitsevalmiduse, erakorralise seisukorra või sõjaseisukorra ajal tema ülesannete täitmiseks või muul avalikul eesmärgil;
+- 3¹) vara on vajalik kohaliku omavalitsuse üksusele, avalik-õiguslikule juriidilisele isikule või eraõiguslikule juriidilisele isikule kriisiolukorra ajal tema ülesannete täitmiseks või paljude inimeste elu või tervist vahetult ohustava sündmuse lahendamiseks või muul avalikul eesmärgil;
 
 - 4) [Kehtetu]
 

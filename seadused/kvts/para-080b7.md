@@ -8,7 +8,7 @@
 
 - 3) kui on jõustunud kohtuotsus, millega reservasendusteenistujale on mõistetud reaalne vangistus;
 
-- 4) kui isik asub riigikaitseseaduse § 46 lõikes 1 nimetatud riigikaitselise töökohustusega ametikohale;
+- 4) kui isik asub kriisiolukorra ja riigikaitse seaduse § 107 lõikes 3 nimetatud kriisiülesandega ametikohale;
 
 - 5) käesoleva seaduse § 59 lõikes 1 sätestatud asutuse või isiku taotluse alusel, kui reservasendusteenistuse väljaõppe eesmärgid on saavutatud.
 

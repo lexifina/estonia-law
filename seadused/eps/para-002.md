@@ -19,3 +19,13 @@
 - 7) oma ülesannete täitmiseks vajaliku statistika kogumine ja avaldamine;
 
 - 8) muud seadusega Eesti Pangale pandud ülesanded, mis ei ole vastuolus käesoleva paragrahvi lõikes 1 nimetatud eesmärkide ja käesoleva lõike punktides 1–7 nimetatud ülesannetega.
+
+(3) Eesti Panga püsivad kriisiülesanded on:
+
+- 1) käesoleva paragrahvi lõike 2 punktides 1, 2 ja 5 sätestatud ülesanded;
+
+- 2) Eesti Panga hallatavate maksesüsteemide toimimise tagamine;
+
+- 3) finantssüsteemi stabiilsusele kaasaaitamine, sealhulgas finantskriiside lahendamisel osalemine;
+
+- 4) elutähtsa teenuse toimepidevuse korraldaja ülesannete täitmine.

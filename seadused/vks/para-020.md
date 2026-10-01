@@ -51,3 +51,5 @@
 - 1) Euroopa Parlamendi ja nõukogu määruses (EL) 2023/2405 sätestatud õhusõiduki käitaja lennukikütuste kasutamise ja aruande esitamise kohustuse täitmise ning nõuetele vastavuse kontrollimine;
 
 - 2) lennuvälja käitaja kestlike lennukikütuste kättesaadavuse tagamise kohustuse täitmise kontrollimine.
+
+(7) Riiklikku järelevalvet käesoleva seaduse § 3 lõikes 7¹ sätestatud elutähtsa teenuse osutamise nõuete täitmise üle tehakse kriisiolukorra ja riigikaitse seaduses sätestatud alustel ja korras.

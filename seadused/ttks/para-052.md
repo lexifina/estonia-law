@@ -6,13 +6,13 @@
 
 - 2) riigi tervishoiuvaru moodustamist, haldamist, uuendamist ja kasutuselevõtmist;
 
-- 2¹) eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal Vabariigi Valitsuse määruse alusel Tervisekassa kaudu isikutele ravikindlustuse seaduses sätestatust soodsamatel tingimustel hüvitiste maksmist eriolukorrast, erakorralisest seisukorrast või sõjaseisukorrast tulenevate toimetulekuraskuste ennetamiseks ja leevendamiseks riigieelarvega ettenähtud summa piires;
+- 2¹) tervishoiu toimepidevust ohustavas olukorras või kriisiolukorra ajal käesoleva paragrahvi lõike 1³ alusel kehtestatud tingimuste ja korra kohaselt Tervisekassa kaudu isikutele ravikindlustuse seaduses sätestatust soodsamatel tingimustel hüvitiste maksmist tervishoiu toimepidevust ohustavast olukorrast või kriisiolukorrast tulenevate toimetulekuraskuste ennetamiseks ja leevendamiseks riigieelarvega ettenähtud summa piires;
 
-- 2²) eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal Vabariigi Valitsuse määruse alusel Tervisekassa kaudu tervishoiuteenuse osutajale või kiirabibrigaadi pidajale eritingimustel teenuste eest tasumist tervishoiuteenuste kvaliteedi ja kättesaadavuse tagamiseks riigieelarvega ettenähtud summa piires;
+- 2²) tervishoiu toimepidevust ohustavast olukorrast või kriisiolukorrast tulenevalt käesoleva paragrahvi lõike 1³ alusel kehtestatud tingimuste ja korra kohaselt Tervisekassa kaudu tervishoiuteenuse osutajale ja kiirabibrigaadi pidajale eritingimustel teenuste eest tasumist tervishoiuteenuste kvaliteedi ja kättesaadavuse tagamiseks riigieelarvega ettenähtud summa piires;
 
-- 2³) COVID-19 põhjustava viiruse levikust tulenevalt käesoleva paragrahvi lõike 1³ alusel kehtestatud tingimuste ja korra kohaselt Tervisekassa kaudu tervishoiuteenuse osutajale või kiirabibrigaadi pidajale teenuste eest tasumist riigieelarvega ettenähtud summa piires;
+- 2³) [Kehtetu]
 
-- 2⁴) hädaolukorrast tulenevalt või sõjas haavata saanud isikute raviks käesoleva paragrahvi lõike 1³ alusel kehtestatud tingimuste ja korra kohaselt Tervisekassa kaudu tervishoiuteenuse osutajale või kiirabibrigaadi pidajale teenuste eest tasumist riigieelarvega ettenähtud summa piires;
+- 2⁴) sõjas haavata saanud isikute raviks käesoleva paragrahvi lõike 1³ alusel kehtestatud tingimuste ja korra kohaselt Tervisekassa kaudu tervishoiuteenuse osutajale ja kiirabibrigaadi pidajale teenuste eest tasumist riigieelarvega ettenähtud summa piires;
 
 - 3) [Kehtetu]
 
@@ -22,7 +22,7 @@
 
 - 6) riiklikke investeeringuid Vabariigi Valitsuse kinnitatud haiglavõrgu kava alusel;
 
-- 7) valmisoleku tagamist tervishoiuteenuste osutamiseks hädaolukorras, kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal; tervishoiuteenuse osutaja tegevusvaru moodustamist ja uuendamist; tervishoiuteenuste osutamise korralduse ümberkorraldamise planeerimist ja ümberkorraldamist ning tervishoiuteenuse osutajate väljaõpet;
+- 7) valmisoleku tagamist tervishoiuteenuste osutamiseks tervishoiu toimepidevust ohustavas olukorras või kriisiolukorra ajal, tervishoiuteenuse osutaja tegevusvaru moodustamist ja uuendamist, tervishoiuteenuste osutamise korralduse ümberkorraldamise planeerimist ja ümberkorraldamist ning tervishoiuteenuse osutajate kriisialast väljaõpet;
 
 - 7¹) [Kehtetu]
 
@@ -38,7 +38,7 @@
 
 (1¹) Sotsiaalhoolekande seaduses sätestatud ööpäevaringse erihooldusteenuse osutamise käigus osutatud iseseisvat õendusabi rahastatakse riigieelarvest Tervisekassa kaudu ja riigieelarves Tervisekassa eelarvesse ettenähtud vahenditest Tervisekassa tervishoiuteenuste loetelus sätestatud alustel, tingimustel ja korras.
 
-(1²) Eriolukorra, erakorralise seisukorra või sõjaseisukorraga seotud hüvitisi ja teenuste eest tasumist võib rakendada kuni vajaduse äralangemiseni, kuid mitte kauem kui 60 kalendripäeva pärast eriolukorra, erakorralise seisukorra või sõjaseisukorra lõppemist.
+(1²) Käesoleva paragrahvi lõike 1 punktides 2¹ ja 2² sätestatud tervishoiu toimepidevust ohustava olukorraga või kriisiolukorraga seotud hüvitisi ja teenuste eest tasumist võib rakendada kuni vajaduse äralangemiseni, kuid mitte kauem kui 90 kalendripäeva pärast nimetatud olukorra lõppemist.
 
 (1³) Vabariigi Valitsus võib määrusega kehtestada käesoleva paragrahvi lõike 1 punktides 2¹–2⁴ nimetatud hüvitiste ning teenuste eest maksmise tingimused ja korra.
 
@@ -68,11 +68,13 @@
 
 (3) Riigieelarves Tervisekassa eelarvesse ettenähtud vahenditest rahastatakse tervishoidu ravikindlustuse seaduses ja käesolevas seaduses sätestatud korras.
 
-(3¹) Vanglas ja arestimajas kinni peetavatele isikutele tervishoiuteenuste osutamist, sealhulgas vanglas kohapeal osutatavat hambaravi, ravimeid, meditsiiniseadmeid ja muid tervishoiuteenuste osutamisega seotud kulusid rahastatakse riigieelarvest Tervisekassa kaudu vangistusseaduse § 52 lõike 1¹ alusel ning Tervisekassa tervishoiuteenuste loetelus sätestatud alustel, tingimustel ja korras.
+(3¹) Vanglas ja arestimajas kinni peetavatele isikutele ning kriisiolukorra ja riigikaitse seaduse §-s 150 nimetatud sõjavangidele tervishoiuteenuste osutamist, sealhulgas vanglas kohapeal osutatavat hambaravi, ravimeid, meditsiiniseadmeid ja muid tervishoiuteenuste osutamisega seotud kulusid rahastatakse riigieelarvest Tervisekassa kaudu vangistusseaduse § 52 lõike 1¹ alusel kehtestatud korras ning Tervisekassa tervishoiuteenuste loetelus sätestatud alustel, tingimustel ja korras.
 
 (3²) Väljasaadetava tervisekontrolli ja talle tervishoiuteenuste osutamist rahastatakse riigieelarvest Tervisekassa kaudu väljasõidukohustuse ja sissesõidukeelu seaduse § 26⁹ lõike 7 alusel kehtestatud ulatuses ja korras.
 
 (3³) Kinnipeetud rahvusvahelise kaitse taotleja tervisekontrolli ja talle tervishoiuteenuste osutamist rahastatakse riigieelarvest Tervisekassa kaudu välismaalasele rahvusvahelise kaitse andmise seaduse § 53 lõike 4 alusel kehtestatud ulatuses ja korras.
+
+(3⁴) Tervisekassa püsiva kriisiülesande täitmine tagatakse riigieelarves ravikindlustuseks ja Tervisekassa eelarves ettenähtud vahenditest.
 
 (4) Tervishoiuteenuse osutajate ehitiste kulum tasutakse riigieelarvest selleks ettenähtud vahenditest Sotsiaalministeeriumi ja Tervisekassa vahel sõlmitud lepingu alusel vastavalt ravikindlustuse seadusele.
 

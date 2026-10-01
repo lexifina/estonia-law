@@ -16,7 +16,7 @@
 
 (5) Sundtoomise määrus edastatakse täitmiseks Politsei- ja Piirivalveametile.
 
-(6) Sundtoomist võib kõrgendatud kaitsevalmiduse, erakorralise seisukorra, mobilisatsiooni ja sõjaseisukorra ajal teostada ka Kaitsevägi. Teostatud sundtoomisest teavitab Kaitsevägi viivitamata Politsei- ja Piirivalveametit.
+(6) Sundtoomist võib riigikaitselise kriisiolukorra, välja arvatud demobilisatsiooni ajal teostada ka Kaitsevägi. Teostatud sundtoomisest teavitab Kaitsevägi viivitamata Politsei- ja Piirivalveametit.
 
 (7) Sundtoomisel on õigus kasutada korrakaitseseaduse §-des 45–51 sätestatud riikliku järelevalve erimeetmeid ja 5. peatükis sätestatud vahetut sundi nii kaua, kui see on eesmärgi saavutamiseks vältimatu.
 

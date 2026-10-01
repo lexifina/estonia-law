@@ -34,7 +34,7 @@
 
 (9) Käesoleva paragrahvi lõike 2 punktides 2 ja 3 nimetatud juhul võib kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku terviseseisundi vastavust kaitseväeteenistuskohustuslase või tegevväelase tervisenõuetele hinnata olemasolevate andmete põhjal arstlikku läbivaatust ja terviseuuringuid tegemata.
 
-(10) Kõrgendatud kaitsevalmiduse, sõjaseisukorra ja mobilisatsiooni ajal võib kaitseväekohustuslase ning kaitseväekohustust võtta sooviva isiku terviseseisundit hinnata olemasolevate andmete põhjal arstlikku läbivaatust ja terviseuuringuid tegemata.
+(10) Riigikaitselise kriisiolukorra, välja arvatud erakorralise seisukorra ja demobilisatsiooni ajal võib kaitseväekohustuslase ning kaitseväekohustust võtta sooviva isiku terviseseisundit hinnata olemasolevate andmete põhjal arstlikku läbivaatust ja terviseuuringuid tegemata.
 
 (11) Kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku terviseseisundi kaitseväeteenistuskohustuslase või tegevväelase tervisenõuetele vastavuse hindamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega.
 

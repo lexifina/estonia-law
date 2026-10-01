@@ -16,10 +16,10 @@
 
 - 2) riigivara antakse üle ühe riigivara valitseja valitsemisala piires.
 
-(7) Käesoleva seaduse § 11 lõigetes 3 ja 4 nimetatud riigivara valitsemise üleandmine ja ajutisse kasutusse võtmine otsustatakse hädaolukorra, kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni või demobilisatsiooni ajal riigivara valitseja või volitatud asutuse ja riigivara üleandmist või ajutisse kasutusse võtmist taotleva täidesaatva riigivõimu asutuse omavahelisel kokkuleppel. Riigivara valitsemise võib üle võtta või ajutisse kasutusse võtta kokkuleppeta, kui see on vältimatult vajalik hädaolukorra, kõrgendatud kaitsevalmiduse või sõjaseisukorra lahendamiseks või mobilisatsiooni või demobilisatsiooni toetamiseks või korraldamiseks.
+(7) Käesoleva seaduse § 11 lõigetes 3 ja 4 nimetatud riigivara valitsemise üleandmine ning ajutisse kasutusse võtmine otsustatakse kriisiolukorra ajal riigivara valitseja või volitatud asutuse ja riigivara üleandmist või ajutist kasutust taotleva täidesaatva riigivõimu asutuse omavahelisel kokkuleppel.
 
-(7¹) Käesoleva seaduse § 11 lõigetes 3 ja 4 nimetatud vara valdajal on õigus keelduda vara üleandmisest või ajutisse kasutusse andmisest, kui taotletav vara on vältimatult vajalik tema ülesannete täitmiseks ja vara kasutusele puudub alternatiiv või vara on vajalik hädaolukorra, kõrgendatud kaitsevalmiduse või sõjaseisukorra lahendamiseks või mobilisatsiooni või demobilisatsiooni toetamiseks või korraldamiseks.
+(7¹) Käesoleva seaduse § 11 lõigetes 3 ja 4 nimetatud vara valdajal on õigus keelduda vara üleandmisest või ajutisse kasutusse andmisest, kui taotletav vara on vajalik tema ülesannete täitmiseks ning vara kasutusele puudub alternatiiv või vara on vajalik kriisiolukorra lahendamiseks, sealhulgas mobilisatsiooni või demobilisatsiooni korraldamiseks.
 
-(7²) Vabariigi Valitsus võib ette näha riigivara valitsemise üleandmisele, ajutisse kasutusse võtmisele, tagastamisele või kulu hüvitamisele käesolevas seaduses sätestatust erinevad tingimused ja korra, kui see on vajalik hädaolukorra, kõrgendatud kaitsevalmiduse või sõjaseisukorra lahendamiseks või mobilisatsiooni või demobilisatsiooni toetamiseks või korraldamiseks.
+(7²) Vabariigi Valitsus võib ette näha riigivara valitsemise üleandmisele, ajutisse kasutusse võtmisele, tagastamisele või kulu hüvitamisele käesolevas seaduses sätestatust erinevad tingimused ja korra, kui see on vajalik kriisiolukorra lahendamiseks, sealhulgas mobilisatsiooni või demobilisatsiooni korraldamiseks.
 
-(8) Käesoleva seaduse § 11 lõigetes 3 ja 4 nimetatud riigivara valitsemise üleandmise ning ajutiseks kasutuseks võtmise, tagastamise ja kulude hüvitamise tingimused ning korra kehtestab Vabariigi Valitsus määrusega.
+(8) Käesoleva seaduse § 11 lõigetes 3 ja 4 nimetatud riigivara valitsemise üleandmise ning ajutisse kasutusse võtmise, tagastamise ja kulu hüvitamise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.

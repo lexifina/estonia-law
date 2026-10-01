@@ -30,4 +30,4 @@
 
 (3) Rahvusringhääling korraldab oma programmide, saadete ja meediateenuste tutvustamist ning väärtustab talle kuuluvaid kaubamärke.
 
-(4) Hädaolukorra seaduse § 36 lõike 2¹ punktis 1 nimetatud elutähtsa teenuse osutaja on Rahvusringhääling.
+(4) Kriisiolukorra ja riigikaitse seaduse § 81 lõike 3 punktis 5 nimetatud elutähtsa teenuse osutaja on Rahvusringhääling.

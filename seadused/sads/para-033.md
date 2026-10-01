@@ -6,4 +6,4 @@
 
 (3) Käesoleva paragrahvi lõike 1 alusel eraõigusliku isiku omandis oleva sadama määramiseks riigikaitse ülesannetega sadamaks peab Kaitseministeeriumil olema sadama kasutamise kohta sõlmitud sadama maa-ala omanikuga sellekohane kokkulepe. Kokkuleppe olemasolu puhul ja sadama määramisel riigikaitse ülesannetega sadamaks loetakse sellise sadama pidajaks Kaitseministeerium.
 
-(4) Lisaks käesoleva paragrahvi lõikes 1 nimetatud sadamale on Vabariigi Valitsusel põhjendatud juhtudel õigus valdkonna eest vastutava ministri ettepanekul kehtestada korraldusega piiranguid muus sadamas osutatavatele sadamateenustele perioodiks, mil sadamas viibivad riigikaitse ülesandeid täitvad laevad. Kulud, mis tekivad sadamale seoses kehtestatud piirangutega, kannab piirangu kehtestaja.
+(4) [Kehtetu]

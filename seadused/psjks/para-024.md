@@ -4,7 +4,7 @@
 
 - 1) tühistada Riigikogu, Riigikogu juhatuse või Vabariigi Presidendi otsuse või selle osa;
 
-- 2) jätta kaebuse rahuldamata.
+- 2) jätta kaebus või taotlus rahuldamata.
 
 (2) Riigikogu või Vabariigi Presidendi otsuse kaebuse esitaja ametist vabastamise kohta võib Riigikohus tunnistada õigusvastaseks seda tühistamata. Sellisel juhul võib Riigikohus mõista kaebuse esitajale välja õiglase rahalise hüvitise.
 

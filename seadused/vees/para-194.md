@@ -16,7 +16,7 @@
 
 (3) Keskkonnaamet kooskõlastab käesoleva paragrahvi lõike 2 punktis 5 sätestatud juhul veeloa kehtetuks tunnistamise Terviseametiga.
 
-(4) Kui põhjavee võtmisel ületatakse kehtestatud põhjaveevaru hädaolukorras või päästesündmuse lahendamisel, ei tunnista Keskkonnaamet veeluba kehtetuks.
+(4) Kui põhjavee võtmisel ületatakse kehtestatud põhjaveevaru kriisiolukorras või päästesündmuse lahendamisel, ei tunnista Keskkonnaamet veeluba kehtetuks.
 
 (5) Kui veeluba antakse kehtestamata põhjaveevaru kasutamiseks, siis võib loa andja veeluba muuta või selle kehtetuks tunnistada pärast põhjaveevaru kehtestamist.
 

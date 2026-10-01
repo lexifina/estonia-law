@@ -45,3 +45,7 @@
 (3¹) Tervisekassa võib oma ülesannete täitmisel koostatud nõude, haldusakti või muu dokumendi toimetada füüsilisele isikule kätte posti teel tähtkirjaga, lihtkirjaga või väljastusteatega tähtkirjaga või elektrooniliselt. Elektroonilist kättetoimetamise viisi kasutatakse juhul, kui on mõistlikult võimalik eeldada, et isikul on juurdepääs enda elektronpostile.
 
 (4) Tervisekassa võib põhikirjas sätestatud korras moodustada komisjone oma ülesannete täitmiseks.
+
+(5) Tervisekassa püsiv kriisiülesanne kriisiolukorra ja riigikaitse seaduse tähenduses on tagada käesolevas seaduses sätestatud ülesannete täitmine.
+
+(6) Valdkonna eest vastutav minister võib määrusega kehtestada käesoleva paragrahvi lõikes 5 nimetatud kriisiülesande täpsustused, selleks valmistumise ja selle täitmise nõuded, kui see on vajalik kriisiolukorra lahendamiseks.

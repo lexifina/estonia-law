@@ -12,4 +12,4 @@
 
 - 2) ehitis või ehitamine ei vasta ehitusprojektile, detailplaneeringutele, projekteerimistingimustele, riigi või kohaliku omavalitsuse eriplaneeringule, ehitisele või ehitamisele esitatavatele nõuetele;
 
-- 3) ehitusloa andmisel ei ole järgitud õigusaktidest tulenevaid nõudeid ja ehitis kujutab ohtu riigi julgeolekule või riigikaitseobjektile ning seda ei ole võimalik vältida ega välistada, kusjuures mõlemad tingimused peavad esinema korraga.
+- 3) ehitusloa andmisel ei ole järgitud õigusaktidest tulenevaid nõudeid ja ehitis kujutab ohtu riigi julgeolekule või alaliselt või ajutiselt kaitstavale olulise tähtsusega objektile ning seda ei ole võimalik vältida ega välistada, kusjuures mõlemad tingimused peavad esinema korraga.

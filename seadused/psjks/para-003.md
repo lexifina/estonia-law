@@ -10,4 +10,6 @@
 
 (4) Ainult üldkogu lahendab taotluse tunnistada Riigikogu liige, Vabariigi President, õiguskantsler või riigikontrolör kestvalt võimetuks täitma oma ülesandeid, lõpetada Riigikogu liikme volitused või lõpetada erakonna tegevus.
 
+(4¹) Erakorralise ja sõjaseisukorra ajal otsustab erakonna ning töötajate ja tööandjate ühingu või selle liidu tegevuse peatamise kolleegium.
+
 (5) Üldkogu vaatab asja läbi vähemalt üheteistkümneliikmelises koosseisus.

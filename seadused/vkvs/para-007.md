@@ -2,7 +2,7 @@
 
 (1) Varu kasutatakse varustamisraskuste korral.
 
-(2) Varustamisraskuste korral võetakse varu kasutusele hädaolukorra seaduse § 18³ lõikes 1 või 2 sätestatud korras.
+(2) Varustamisraskuste korral võetakse varu kasutusele kriisiolukorra ja riigikaitse seaduse § 101 lõikes 1, 2 või 3 sätestatud korras.
 
 (3) Varu kasutusele võtmise otsuses peavad sisalduma:
 

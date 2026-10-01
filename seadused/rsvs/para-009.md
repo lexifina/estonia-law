@@ -6,7 +6,7 @@ Julgeolekuasutuse riigisaladus on:
 
 - 2) julgeolekuasutuse kasutatavat vara ja julgeolekuasutuse eelarve jaotust kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 50 aastaks, välja arvatud julgeolekuasutuse poolt kasutatavaid hooneid ja rajatisi käsitlev teave, mis salastatakse kuni hoone või rajatise valduse lõppemiseni;
 
-- 3) hädaolukorra lahendamisel julgeolekuasutuse tegevust kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 20 aastaks. Salastatus kustub teabe avalikul kasutamisel hädaolukorras;
+- 3) kriisiolukorra lahendamisel julgeolekuasutuse tegevust kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 20 aastaks. Salastatus kustub teabe avalikul kasutamisel kriisiolukorras;
 
 - 4) julgeolekuasutuse ülesannete täitmisel varjatult kogutud teave ning selle kogumist kajastav teave, välja arvatud käesoleva seaduse § 8 punktis 1 nimetatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 50 aastaks. Sellise teabe salastatus kustub selles ulatuses, mis on kantud kriminaaltoimikusse või mida tutvustatakse isikule, kelle suhtes toiming tehti, või isikule, kelle perekonna- või eraelu puutumatust toiminguga riivati;
 

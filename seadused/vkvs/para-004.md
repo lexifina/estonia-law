@@ -1,3 +1,3 @@
 # § 4. Varu moodustamine ja haldamine
 
-Varu moodustab ja seda haldab hädaolukorra seaduse § 18¹ lõikes 1 sätestatud äriühing (edaspidi varu haldaja).
+Varu moodustab ning seda haldab kriisiolukorra ja riigikaitse seaduse § 99 lõikes 3 nimetatud äriühing (edaspidi varu haldaja).

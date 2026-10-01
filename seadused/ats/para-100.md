@@ -10,7 +10,9 @@
 
 - 4) kellel on õigus lapsendajapuhkusele või
 
-- 5) kes kasvatab alla kolmeaastast last.
+- 5) kes kasvatab alla kolmeaastast last;
+
+- 6) kes viibib aja-, asendus- või reservteenistuses või mobilisatsioonikäsu alusel tegevteenistuses.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatut kohaldatakse üksnes juhul, kui ametnik on teavitanud vahetut juhti rasedusest, lapse sünnist, lapse olemasolust, lapsendamise kohtuotsusest või hoolduspere vanema lepingu sõlmimisest enne teenistusest vabastamisest etteteatamist või 14 kalendripäeva jooksul pärast seda. Kui teavitamine ei olnud võimalik nimetatud tähtaja jooksul ametnikust olenematutel põhjustel, tuleb käesoleva paragrahvi lõikes 1 nimetatud asjaolust teavitada esimesel võimalusel. Vahetu juhi nõudmisel peab ametnik esitama arsti või ämmaemanda väljastatud rasedust kinnitava tõendi, lapse sünnitunnistuse, lapsendamise kohtuotsuse või hoolduspere vanema lepingu.
 

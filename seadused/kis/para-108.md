@@ -1,3 +1,3 @@
 # § 108. Sekkumine kiirgushädaolukorras
 
-Vastavalt hädaolukorra seadusele koostatakse kiirgushädaolukorrale reageerimiseks valmisoleku tagamiseks kiirgushädaolukorra lahendamise plaan.
+Kiirgushädaolukorrale reageerimise valmisoleku tagamiseks koostatakse plaan vastavalt kriisiolukorra ja riigikaitse seadusele.

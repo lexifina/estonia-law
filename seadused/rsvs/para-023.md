@@ -32,7 +32,7 @@
 
 - 3) selgitab välja käesoleva seaduse ja selle alusel antud õigusaktide nõuete rikkumisi;
 
-- 4) teeb Vabariigi Valitsuse julgeolekukomisjonile ettepanekuid puuduste kõrvaldamiseks ja õigusrikkumiste vältimiseks;
+- 4) teeb asjaomasele ministeeriumile ja Riigikantseleile ettepanekuid puuduste kõrvaldamiseks ja õigusrikkumiste vältimiseks;
 
 - 5) korraldab regulaarselt koolitust riigisaladuse kaitse korralduse nõuetele vastavuse tagamiseks;
 

@@ -4,7 +4,7 @@
 
 (2) [Kehtetu]
 
-(3) Kaitselennundusmäärustiku kehtestab riigikaitse korraldamise valdkonna eest vastutav minister määrusega, milles sätestatakse:
+(3) Kaitselennundusmäärustiku kehtestab sõjalise riigikaitse korraldamise valdkonna eest vastutav minister määrusega, milles sätestatakse:
 
 - 1) kaitselennunduse õhusõidukite jagunemine;
 
@@ -24,4 +24,4 @@
 
 (5) Eesti õhuruumi kasutamise korra Eesti õhuruumi puutumatuse tagamisel, valvamisel ja kaitsmisel ning selleks valmistumisel kehtestab Kaitseväe juhataja õhuruumi kontrolli plaaniga.
 
-(6) Kaitsevägi võib kõrgendatud kaitsevalmiduse, erakorralise seisukorra ning sõjaseisukorra ajal anda korraldusi lennuliiklusteenust osutava sertifitseeritud aeronavigatsiooniteenuse osutajale, et tagada Eesti õhuruumi puutumatus, valvamine ja kaitsmine.
+(6) Kaitsevägi võib riigikaitselise kriisiolukorra ajal anda korraldusi lennuliiklusteenust osutava sertifitseeritud aeronavigatsiooniteenuse osutajale, et tagada Eesti õhuruumi puutumatus, valvamine ja kaitsmine.

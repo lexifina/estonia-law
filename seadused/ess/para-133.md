@@ -12,4 +12,6 @@
 
 (6) Elektroonilise side valdkonna riiklikku korraldust teostavad Justiits- ja Digiministeerium ja Tarbijakaitse ja Tehnilise Järelevalve Amet käesolevas seaduses sätestatud pädevuse piires ning Konkurentsiamet konkurentsiseaduses sätestatud pädevuse piires.
 
+(6¹) Riiklikku järelevalvet käesoleva seaduse § 87 lõikes 4¹ ja §-s 100⁶ sätestatud kriisiülesande täitmise ja selleks valmistumise üle tehakse kriisiolukorra ja riigikaitse seaduses sätestatud alustel ja korras.
+
 (7) Käesolevast seadusest tulenevate ülesannete täitmisel ja järelevalve teostamisel juhindutakse muu hulgas Euroopa Liidu õigusest.

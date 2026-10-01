@@ -8,7 +8,7 @@
 
 - 3) kellel on raskekujuline psüühika-, isiksuse- või käitumishäire;
 
-- 4) kellel on selline füüsiline puue, mis takistab tal vabatahtliku päästja ülesannete täitmist, välja arvatud ennetustööl osalevad isikud.
+- 4) kellel on selline füüsiline puue, mis takistab tal vabatahtliku päästja ülesannete täitmist.
 
 (2) Abidemineerijaks on keelatud võtta isikut:
 

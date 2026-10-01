@@ -60,7 +60,7 @@
 
 (4⁶) Teise lepinguriigi pädevalt järelevalveasutuselt või Euroopa Keskpangalt saadud teavet võib avaldada Riigikontrollile üksnes teabe edastanud asutuse selgesõnalisel nõusolekul ja üksnes eesmärkidel, millega see asutus on nõustunud.
 
-(4⁷) Käesoleva paragrahvi lõikes 2 nimetatud konfidentsiaalse teabe ja finantsjärelevalve tulemusi kajastavate dokumentide avaldamine hädaolukorra seaduse alusel tegutsevatele asutustele ja isikutele ning Riigikantseleile on lubatud, kui see on vajalik nimetatud seadusest tulenevate ülesannete täitmiseks, kusjuures need asutused ja isikud peavad hoidma järelevalvelise teabe konfidentsiaalsust käesoleva seaduse § 34 kohaselt.
+(4⁷) Käesoleva paragrahvi lõikes 2 nimetatud konfidentsiaalse teabe ja finantsjärelevalve tulemusi kajastavate dokumentide avaldamine kriisiolukorra ja riigikaitse seaduse alusel tegutsevatele asutustele ja isikutele ning Riigikantseleile on lubatud, kui see on vajalik nimetatud seadusest tulenevate ülesannete täitmiseks, kusjuures need asutused või isikud peavad hoidma järelevalvelise informatsiooni konfidentsiaalsust käesoleva seaduse § 34 kohaselt.
 
 (4⁸) Inspektsioon võib edastada Maksu- ja Tolliametile krediidiasutuse ja tema filiaali üle riikliku järelevalve teostamiseks ning isikute kontrollimiseks maksukorralduse seaduses sätestatud ulatuses teise lepinguriigi pädevalt järelevalveasutuselt saadud konfidentsiaalset teavet ainult asjaomase teise lepinguriigi pädeva järelevalveasutuse selgesõnalisel nõusolekul.
 

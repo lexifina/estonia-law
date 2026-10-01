@@ -20,7 +20,7 @@
 
 - 4) riigihaldusülesannetega sadamale ei kohaldata käesoleva seaduse peatükki 3, § 25 lõikeid 2–12 ja § 26–29;
 
-- 5) alaliseks või ajutiseks riigikaitseobjektiks määratud sadamale kohaldatakse käesolevat seadust riigikaitseseadusest tulenevate erisustega.
+- 5) alaliselt või ajutiselt kaitstavaks olulise tähtsusega objektiks määratud sadamale kohaldatakse käesolevat seadust kriisiolukorra ja riigikaitse seadusest tulenevate erisustega.
 
 (2¹) Ettevõtja maksab järelevalvetasu konkurentsiseaduses sätestatud alustel ja korras.
 

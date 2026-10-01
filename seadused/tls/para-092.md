@@ -12,7 +12,7 @@
 
 - 5) täistööajaga töötaja ei soovi jätkata töötamist osalise tööajaga või osalise tööajaga töötaja ei soovi jätkata töötamist täistööajaga;
 
-- 6) töötaja on aja-, asendus- või reservteenistuses;
+- 6) töötaja on aja-, asendus- või reservteenistuses või mobilisatsioonikäsu alusel tegevteenistuses;
 
 - 7) töötaja taotles soolise võrdõiguslikkuse seaduses sätestatud paindlikke töötingimusi või käesoleva seaduse § 18¹ lõikes 1 sätestatud sobivaid töötingimusi;
 

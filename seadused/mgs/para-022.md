@@ -38,7 +38,7 @@
 
 (14) Võrguettevõtja peab tagama oma tegevuse kohta käiva äriliselt kasuliku teabe kasutamise võrdse kohtlemise põhimõttest lähtuvalt.
 
-(15) Hädaolukorra seaduse § 36 lõike 1¹ punktis 2 nimetatud elutähtsa teenuse osutaja on:
+(15) Kriisiolukorra ja riigikaitse seaduse § 81 lõike 3 punktis 11 nimetatud elutähtsa teenuse osutaja on:
 
 - 1) ettevõtja, kes osutab gaasivõrgus ülekandeteenust;
 
@@ -46,4 +46,8 @@
 
 (15¹) Võrguettevõtja esitab Konkurentsiametile tingimused piiriülesele taristule juurdepääsuks ning metoodika võimsuse jaotamiseks ja ülekoormusega tegelemiseks. Võrguettevõtja muudab Konkurentsiameti põhjendatud ettepanekul nimetatud tingimusi ja metoodikat.
 
+(15²) Käesoleva paragrahvi lõikes 15 nimetatud elutähtsa teenuse osutaja püsiv kriisiülesanne on osutada elutähtsat teenust kriisiolukorra ja riigikaitse seaduses ning selle alusel kehtestatud nõuete kohaselt. Elutähtsa teenuse toimepidevuse korraldaja täpsustab kriisiülesannet, selleks valmistumise ning selle täitmise nõudeid kriisiolukorra ja riigikaitse seaduse § 82 lõike 6 alusel.
+
 (16) Võrguettevõtja on üldhuviteenuse osutaja majandustegevuse seadustiku üldosa seaduse tähenduses.
+
+(17) Käesoleva paragrahvi lõikes 15 nimetatud elutähtsa teenuse osutajale võrgu või selle osa arendamise või opereerimise teenust osutava isiku püsiv kriisiülesanne on tagada võrgu toimimine vastavalt kriisiolukorra ja riigikaitse seaduse § 82 lõike 6 alusel kehtestatud toimepidevuse nõuetele.

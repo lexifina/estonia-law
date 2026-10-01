@@ -1,6 +1,6 @@
 # § 135. Ehitamisele esitatavate nõuete rikkumine
 
-(1) Ehitamisele esitatavate nõuete rikkumise eest, kui see toob kaasa ehitise ohtlikkuse varale, keskkonnale, riigi julgeolekule või riigikaitseobjektile, –
+(1) Ehitamisele esitatavate nõuete rikkumise eest, kui see toob kaasa ehitise ohtlikkuse varale, keskkonnale, riigi julgeolekule või alaliselt või ajutiselt kaitstavale olulise tähtsusega objektile, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

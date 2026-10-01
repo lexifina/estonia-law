@@ -14,7 +14,7 @@
 
 - 6) regulaarselt koolituste korraldamine salastatud välisteabe kaitse korralduse nõuetele vastavuse tagamiseks;
 
-- 7) ettepanekute tegemine Vabariigi Valitsuse julgeolekukomisjonile puuduste kõrvaldamiseks ja õigusrikkumiste vältimiseks salastatud välisteabe kaitsel;
+- 7) ettepanekute tegemine asjaomasele ministeeriumile ja Riigikantseleile puuduste kõrvaldamiseks ja õigusrikkumiste vältimiseks salastatud välisteabe kaitsel;
 
 - 8) muude talle välislepinguga pandud ülesannete täitmine.
 

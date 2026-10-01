@@ -1,11 +1,9 @@
-# § 13¹. Sotsiaalteenuste osutamise korraldus erakorralise olukorra ajal
+# § 13¹. Sotsiaalteenuste osutamise erandid eriolukorra, erakorralise ja sõjaseisukorra ajal
 
-(1) Eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal, kui see on vältimatult vajalik erihoolekandeteenuse osutamise jätkamiseks, võib lisaks käesoleva seaduse § 86 lõikes 1 sätestatud isikutele erihoolekandeteenust vahetult osutada ka füüsiline isik, kellel on vähemalt keskharidus ja kellele on tagatud juhendamine § 86 lõikes 1 sätestatud nõuetele vastava isiku poolt.
+(1) Erakorralise või sõjaseisukorra ajal ja kaks aastat pärast sõjaseisukorra lõppemist võib kohaliku omavalitsuse üksuses olla sotsiaaltöötajana ametis isik, kelle ettevalmistus ei vasta käesoleva seaduse §-s 16¹ sätestatud nõudele, kuid kes vastab avaliku teenistuse seaduse § 14 lõikes 1 sätestatud nõuetele.
 
-(2) [Kehtetu]
+(2) Erakorralise või sõjaseisukorra ajal ja kaks aastat pärast sõjaseisukorra lõppemist võib väljaspool kodu osutatavat üldhooldusteenust osutada hooldustöötajana isik, kelle ettevalmistus ei vasta käesoleva seaduse § 22 lõikes 4 sätestatud nõudele, kuid kes on täisealine ja teovõimeline ning kui on tagatud, et teda juhendab hooldustöötaja, kelle ettevalmistus vastab § 22 lõikes 4 sätestatud nõudele.
 
-(3) Eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal peatub käesoleva seaduse § 64 lõikes 5 ja § 80 lõike 1 punktis 1 sätestatud tähtaegade kulgemine.
+(3) Eriolukorra, erakorralise või sõjaseisukorra ajal peatub käesoleva seaduse § 64 lõikes 5 sätestatud tähtaja kulgemine.
 
-(4) Kui eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal on käesoleva seaduse § 80 lõike 1 punktis 1 sätestatud tähtaja kulgemine peatunud ja isik ei kasuta erihoolekandeteenust, hüvitab Sotsiaalkindlustusamet teenuseosutajale täitmata erihoolekandeteenuse koha kulud 95 protsendi ulatuses § 72 lõike 5 punkti 1 alusel kehtestatud selle teenuse maksimaalsest maksumusest, mida isikule osutati, kuid kõige rohkem arvel märgitud ulatuses.
-
-(5) Eriolukorra, erakorralise seisukorra või sõjaseisukorra ajal võib Sotsiaalkindlustusamet valdkonna eest vastutava ministri ettepanekul pikendada sotsiaalse rehabilitatsiooni teenuse eest tasu maksmise kohustuse ülevõtmise või erihoolekandeteenuse osutamise tähtaega kuni eriolukorrast, erakorralisest seisukorrast või sõjaseisukorrast tingitud ümberkorralduse vajaduse äralangemiseni.
+(4) Eriolukorra, erakorralise või sõjaseisukorra ajal võib Sotsiaalkindlustusamet valdkonna eest vastutava ministri ettepanekul pikendada sotsiaalse rehabilitatsiooni teenuse eest tasu maksmise kohustuse ülevõtmise tähtaega kuni eriolukorrast, erakorralisest või sõjaseisukorrast tingitud ümberkorralduse vajaduse äralangemiseni.

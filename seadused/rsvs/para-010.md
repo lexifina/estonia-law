@@ -4,7 +4,7 @@ Infrastruktuuri ja teabe kaitse riigisaladus on:
 
 - 1) Vabariigi Presidendi Kantselei, Eesti Panga, Kaitseliidu ja Vabariigi Valitsuse määrusega riigisaladuse ja salastatud välisteabe kaitse korras määratud valitsusasutuste ning nende valitsusasutuste hallatavate riigiasutuste valve-, häire-, side- ja infosüsteeme käsitlev teave, välja arvatud käesoleva paragrahvi punktis 2 nimetatud teave ja teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse konfidentsiaalsel või madalamal tasemel kuni 30 aastaks;
 
-- 1¹) riigikaitseseaduse tähenduses riigikaitseobjektide, välja arvatud käesoleva paragrahvi punktis 1 nimetatud objektide ja avaliku korra tagamiseks oluliste riigikaitseobjektide valve- ja häiresüsteeme ning kaitsemeetmeid käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel kuni 20 aastaks;
+- 1¹) kriisiolukorra ja riigikaitse seaduse alusel määratud alaliselt või ajutiselt kaitstava olulise tähtsusega objekti, välja arvatud käesoleva paragrahvi punktis 1 nimetatud objektid, ja avaliku korra tagamiseks alaliselt või ajutiselt kaitstava olulise tähtsusega objekti valve- ja häiresüsteeme ning kaitsemeetmeid käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel kuni 20 aastaks;
 
 - 2) riigisaladuse ja salastatud välisteabe töötlussüsteemi käsitlev teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse täiesti salajasel või madalamal tasemel kuni 50 aastaks;
 

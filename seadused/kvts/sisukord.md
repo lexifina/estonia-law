@@ -46,9 +46,9 @@
 
 - 11. jagu Tegevteenistussuhte lõppemine
 
-9¹. peatükk Kaitseväekohustuse täitmine kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal
+9¹. peatükk Kaitseväeteenistuse erandid riigikaitselise kriisiolukorra ajal
 
-- 1. jagu Kaitseväeteenistuse erisused kõrgendatud kaitsevalmiduse, sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni ajal
+- 1. jagu Kaitseväekohustuse täitmine riigikaitselise kriisiolukorra ajal
 
 - 2. jagu Kaitseväeteenistusse kutsumine mobilisatsiooni ajal
 

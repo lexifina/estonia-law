@@ -12,7 +12,7 @@
 
 - 5) kütuse eksport on kütusele ekspordi tolliprotseduuri kohaldamine tolliseadustiku tähenduses;
 
-- 6) kütuse hoiuteenuse osutamine on isiku poolt tema majandustegevuse raames teisele isikule kuuluva kütuse hoidmine ja ladustamine, välja arvatud riigikaitseülesannete täitmiseks vajalike vahendite ja varu hoidmine riigikaitseseaduse tähenduses;
+- 6) kütuse hoiuteenuse osutamine on isiku poolt tema majandustegevuse raames teisele isikule kuuluva kütuse hoidmine ja ladustamine, välja arvatud kriisiülesannete täitmiseks vajalike vahendite ja varu hoidmine kriisiolukorra ja riigikaitse seaduse tähenduses;
 
 - 7) [Kehtetu]
 

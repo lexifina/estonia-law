@@ -1,6 +1,6 @@
 # § 32. Vabatahtlik päästja
 
-(1) Vabatahtlik päästja on isik, kes vabatahtlikult osaleb päästetööl või ennetustööl seaduses sätestatud alustel ja korras.
+(1) Vabatahtlik päästja on isik, kes vabatahtlikult osaleb elanikkonnakaitses, päästetööl või ennetustööl seaduses sätestatud alustel ja korras.
 
 (2) Osalemine päästetööl käesoleva seaduse tähenduses on vabatahtliku päästja poolt päästetöö tegemine koos päästeametnikuga või päästeametniku korraldusel.
 

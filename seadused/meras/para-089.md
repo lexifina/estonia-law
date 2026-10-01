@@ -9,3 +9,5 @@
 (3) Finantsinspektsioonil on käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatu täitmise üle järelevalve teostamisel kõik käesolevas seaduses ja Finantsinspektsiooni seadusest sätestatud õigused.
 
 (4) [Kehtetu]
+
+(5) Riiklikku järelevalvet käesoleva seaduse § 4¹ lõikes 8 ja § 7¹ lõikes 3 sätestatud elutähtsa teenuse osutamise nõuete täitmise üle tehakse kriisiolukorra ja riigikaitse seaduses sätestatud alustel ja korras.

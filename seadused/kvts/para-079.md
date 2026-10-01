@@ -8,7 +8,7 @@
 
 - 3) on jõustunud kohtuotsus, millega reservväelasele on mõistetud reaalne vangistus;
 
-- 4) isik asub riigikaitseseaduse § 46 lõikes 1 nimetatud riigikaitselise töökohustusega ametikohale.
+- 4) isik asub kriisiolukorra ja riigikaitse seaduse § 107 lõikes 3 nimetatud kriisiülesandega ametikohale.
 
 (2) Kaitseväe juhataja või tema volitatud ülem võib vabastada reservväelase õppekogunemiselt reservväelase ootamatult tekkinud raske perekondliku või majandusliku olukorra tõttu.
 

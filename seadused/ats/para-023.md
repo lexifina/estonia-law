@@ -20,6 +20,8 @@
 
 - 8) Konkurentsiameti maksejõuetuse teenistuse juhataja – viieks aastaks.
 
+(2¹) Kriisiolukorra ajal on ametisse nimetamise õigust omaval isikul õigus määratud ajaks ametisse nimetatud isiku nõusolekul tema teenistustähtaja lõppemisel pikendada teenistustähtaega, kui kriisiolukorrast tingituna ei ole võimalik ametikohta täita ja kui ametikoha täitmine on vajalik kriisiolukorra lahendamiseks. Tähtaega võib pikendada kuni 90 kalendripäeva kriisiolukorra lõppemisest arvates.
+
 (3) Kui käesoleva paragrahvi lõike 2 punkti 2 alusel määratud ajaks ametikohale nimetatud ametnik nimetatakse samale ametikohale määratud ajaks järjest rohkem kui kaks korda või kui tema teenistustähtaega pikendatakse rohkem kui üks kord viie aasta jooksul, loetakse ametnik ametikohale nimetatuks määramata ajaks. Isiku nimetamist samale ametikohale loetakse järjestikuseks, kui ametikohalt vabastamise ja ametikohale nimetamise vaheline aeg ei ületa 60 kalendripäeva.
 
 (4) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud tähtaja kulgemine peatub ajaks, kui ametnik viibib emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel.

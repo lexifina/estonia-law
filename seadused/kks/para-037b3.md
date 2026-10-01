@@ -10,7 +10,9 @@
 
 - 4) väljaspool Eesti Vabariigi territooriumi tegutsemiseks vajaliku teabe kogumiseks;
 
-- 5) relvastatud vastupanu ettevalmistamiseks ja korraldamiseks.
+- 5) relvastatud vastupanu ettevalmistamiseks ja korraldamiseks;
+
+- 6) kriisiolukorra ja riigikaitse seaduse §-des 72 ja 73 sätestatud juhul ja viisil teabe kogumise ülesande täitmiseks.
 
 (2) Variisik käesoleva seaduse tähenduses on Kaitseväega töö- või teenistussuhtes olev isik, kes töö- või teenistussuhte varjamise või muudetud identiteedi abil aitab tagada tegevuse varjatust.
 

@@ -10,6 +10,8 @@
 
 - 4) ta võib väärteomenetlust takistada või sellest kõrvale hoida.
 
+(1¹) Erakorralise ja sõjaseisukorra ajal võib isikut kinni pidada kuni 96 tundi.
+
 (2) Isiku kinnipidamise korral:
 
 - 1) toimetatakse ta Politsei- ja Piirivalveametisse või käesoleva seadustiku § 45 kohaselt isiku kinnipidamiseks pädeva kohtuvälise menetleja ametiruumi või politsei arestimajja või vanglasse;

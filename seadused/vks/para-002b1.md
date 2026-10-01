@@ -46,9 +46,9 @@
 
 - 2) kütuse puhul, mis on võetud kasutusele vedelkütusevaru seaduse § 5 lõikes 5 nimetatud vedelkütusevaru uuendamisel;
 
-- 3) kütuse puhul, mis on tarbimisse lubatud vedelkütusevaru seaduse § 7 lõikes 2 nimetatud varustamisraskuste korral hädaolukorra seaduse § 18³ lõikes 1 või 2 nimetatud otsuse alusel;
+- 3) kütuse puhul, mis on tarbimisse lubatud vedelkütusevaru seaduse § 7 lõikes 2 nimetatud varustamisraskuste korral kriisiolukorra ja riigikaitse seaduse § 101 lõikes 1, 2 või 3 nimetatud otsuse alusel;
 
-- 4) kütuse puhul, mis on tarbimisse lubatud hädaolukorra seaduse § 19 lõikes 1 nimetatud vedelkütusega varustamisest tingitud eriolukorra ajal.
+- 4) kütuse puhul, mis on tarbimisse lubatud vedelkütusega varustamisest tingitud kriisiolukorra ajal.
 
 (9) Käesoleva paragrahvi lõikes 1 nimetatud bensiini, diislikütuse ja biokütuse koguenergias peab täiustatud biokütuse osakaal olema vähemalt 0,5 protsenti. Esimese põlvkonna biokütuse koguenergia osakaalu, mis ületab 0,5 protsenti kütuse koguenergiast, käesoleva paragrahvi lõikes 1 nimetatud kohustuse täitmisel arvesse ei võeta.
 

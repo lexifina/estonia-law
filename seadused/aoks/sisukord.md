@@ -78,7 +78,7 @@
 
 - 8. jagu Pädeva asutuse ja ühtse kontaktpunkti määramine
 
-8. peatükk Riiklik järelevalve
+8. peatükk Riiklik ja haldusjärelevalve
 
 9. peatükk Vastutus
 

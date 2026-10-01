@@ -10,9 +10,13 @@
 
 - 4) Vabariigi Presidendi seadluse kinnitamise või tühistamise seaduse eelnõu, mis võetakse arutamisele esimesel võimalusel;
 
-- 5) erakorralise seisukorra väljakuulutamine, mis võetakse arutamisele esimesel võimalusel;
+- 5) erakorralise seisukorra väljakuulutamine või selle pikendamine, mis võetakse arutamisele esimesel võimalusel;
 
-- 6) sõjaseisukorra, mobilisatsiooni või demobilisatsiooni väljakuulutamine ja kaitsevalmiduse kõrgendamisega seotud otsus, mis võetakse arutamisele esimesel võimalusel;
+- 6) sõjaseisukorra, mobilisatsiooni või demobilisatsiooni väljakuulutamine ja riigikaitselise kriisiolukorra heakskiitmisega seotud otsus, mis võetakse arutamisele esimesel võimalusel;
+
+- 6¹) otsuse-eelnõu, mis on seotud Eesti Vabariigi või muu riigi territooriumil korraldataval rahvusvahelisel sõjalisel operatsioonil osalemiseks välisriigi relvajõududele ajutise riigis viibimise loa andmisega ja mis võetakse arutamisele esimesel võimalusel;
+
+- 6²) kriisiolukorra ja riigikaitse seaduse § 62 lõikes 2 nimetatud isiku põhiõiguste ja -vabaduste piiramise üldvolituse alusel otsustatud põhiõigusi ja -vabadusi piirava meetme heakskiitmisega seotud otsuse-eelnõu, mis võetakse arutamisele esimesel võimalusel;
 
 - 7) õiguskantsleri ettepanek seaduse või Riigikogu otsuse vastavusse viimiseks Eesti Vabariigi põhiseaduse või seadusega, mis võetakse arutamisele esimesel võimalusel;
 

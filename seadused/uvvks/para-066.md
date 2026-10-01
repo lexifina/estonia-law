@@ -19,3 +19,5 @@
 (9) Järelevalvet käesoleva seaduse § 61 lõigetes 1–3 ja 5 sätestatud nõuete täitmise üle teeb kohaliku omavalitsuse üksus.
 
 (10) Järelevalvet väljaehitatud ühisveevärgi ja -kanalisatsiooniga liitumise, sealhulgas ebaseadusliku liitumise üle teeb kohaliku omavalitsuse üksus.
+
+(11) Järelevalvet käesoleva seaduse § 6 lõikes 3 sätestatud kriisiülesande täitmise ning selleks valmistumise üle tehakse kriisiolukorra ja riigikaitse seaduses sätestatud alustel ja korras.

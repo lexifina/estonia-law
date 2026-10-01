@@ -1,6 +1,6 @@
 # § 45¹. Suure hooldus- ja abivajadusega lapse hoiu teenuse eesmärk ja sihtgrupp
 
-(1) Suure hooldus- ja abivajadusega lapse hoiu teenuse (edaspidi hoiuteenus) eesmärk on vähendada suure hooldus- ja abivajadusega last kasvatava isiku hoolduskoormust, soodustada tema toimetulekut või töötamist ning toetada lapse heaolu ja arengut.
+(1) Suure hooldus- ja abivajadusega lapse hoiu teenuse eesmärk on vähendada suure hooldus- ja abivajadusega last kasvatava isiku hoolduskoormust, soodustada tema toimetulekut või töötamist ning toetada lapse heaolu ja arengut.
 
 (2) Suure hooldus- ja abivajadusega laps on lastekaitseseaduse tähenduses abivajav laps, kes vajab oma vaimse või füüsilise tervise seisundi tõttu eakohasega võrreldes keskmisest enam hooldust, järelevalvet ja muud tuge.
 

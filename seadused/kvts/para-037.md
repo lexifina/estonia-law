@@ -16,7 +16,7 @@
 
 (6) Käesoleva paragrahvi lõigetes 4, 5 ja 9 sätestatud etteteatamistähtaega ei kohaldata, kui kutsealune on andnud kirjaliku nõusoleku etteteatamistähtaja kohaldamata jätmiseks.
 
-(7) Käesoleva paragrahvi lõike 3 alusel kehtestatud määruse muutmisel kõrgendatud kaitsevalmiduse ning mobilisatsiooni ajal peab muudatuse jõustumise ja ajateenistusse asumise tähtpäeva vahele jääma vähemalt 180 päeva, kui määruse muutmisel suurendatakse kutsealuste arvu või muudetakse ajateenistusse asumise tähtpäev varasemaks.
+(7) Käesoleva paragrahvi lõike 3 alusel kehtestatud määruse muutmisel riigikaitselise kriisiolukorra, välja arvatud erakorralise seisukorra, sõjaseisukorra ja demobilisatsiooni ajal peab muudatuse jõustumise ja ajateenistusse asumise tähtpäeva vahele jääma vähemalt 180 päeva, kui määruse muutmisel suurendatakse kutsealuste arvu või muudetakse ajateenistusse asumise tähtpäev varasemaks.
 
 (8) Käesoleva paragrahvi lõikes 7 sätestatud juhul tehakse Kaitseressursside Ameti otsus ajateenistusse kutsumise ja ajateenistusse asumise aja kohta kutsealusele teatavaks hiljemalt 120 päeva enne ajateenistusse asumise tähtpäeva.
 

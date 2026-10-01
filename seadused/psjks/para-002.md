@@ -20,6 +20,8 @@ Käesoleva seaduse alusel Riigikohus:
 
 - 8) otsustab nõusoleku andmise Riigikogu esimehele Vabariigi Presidendi ülesannetes kuulutada välja Riigikogu erakorralised valimised või keelduda seaduse väljakuulutamisest;
 
-- 9) lahendab taotlusi lõpetada erakonna tegevus;
+- 9) lahendab taotlusi peatada erakonna tegevus või töötajate ja tööandjate ühingu või selle liidu tegevus;
 
-- 10) lahendab kaebusi ja proteste valimiste korraldaja toimingute või valimiskomisjoni otsuste või toimingute peale.
+- 10) lahendab kaebusi ja proteste valimiste korraldaja toimingute või valimiskomisjoni otsuste või toimingute peale;
+
+- 11) lahendab taotlusi kontrollida erakorralise või sõjaseisukorra, mobilisatsiooni ja demobilisatsiooni väljakuulutamise ja lõpetamise otsuse, riigikaitselise kriisiolukorra kehtestamise heakskiitmise ja heakskiitmise lõpetamise otsuse ning Eesti Vabariigi territooriumil korraldataval rahvusvahelisel sõjalisel operatsioonil osalemiseks välisriigi relvajõududele riigis viibimise loa andmise otsuse vastavust põhiseadusele, seadusele ja välislepingule või tunnistab need otsused kehtetuks.

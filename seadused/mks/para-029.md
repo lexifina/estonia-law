@@ -122,7 +122,7 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 46) riigieelarve seaduse § 53¹ alusel kehtestatud riigisiseste toetusprogrammide ja välissuhtlemisseaduse § 8 lõike 4 alusel kehtestatud toetusmeetmete elluviimisega seotud isikutele ning perioodi 2014–2020 struktuuritoetuse seaduse §-s 1 ja perioodi 2021–2027 Euroopa Liidu ühtekuuluvus- ja siseturvalisuspoliitika fondide rakendamise seaduse §-s 1 nimetatud fondide korraldusasutusele ning toetuse andmisega tegelevatele isikutele ulatuses, mis on vajalik toetuse saamise nõuetekohasuse, sihipärase kasutamise ja kulude abikõlblikkuse kontrollimiseks;
 
-- 46¹) Justiits- ja Digiministeeriumile isiku karistusandmete väljastamiseks elutähtsa teenuse osutajatele hädaolukorra seaduse § 41¹ lõikes 1 nimetatud taustakontrolli eesmärgil;
+- 46¹) Justiits- ja Digiministeeriumile isiku karistusandmete väljastamiseks elutähtsa teenuse osutajatele kriisiolukorra ja riigikaitse seaduse § 85 lõikes 1 nimetatud taustakontrolli eesmärgil;
 
 - 47) vanglateenistuse ametnikule karistusseadustikus sätestatud ülesannete täitmiseks ning kinnipeetava ja kriminaalhooldusaluse kriminogeensete riskide hindamiseks;
 
@@ -136,13 +136,13 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 52) Rahvusarhiivile arhiiviseaduses sätestatud ülesannete täitmiseks;
 
-- 53) Kaitseressursside Ametile kaitseväeteenistuse seaduses sätestatud kutsealuse ning asendusteenistuja kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve teostamiseks ning riigikaitseseaduses sätestatud riigikaitselise töökohustuse nõuete kontrollimiseks;
+- 53) Kaitseressursside Ametile kaitseväeteenistuse seaduses sätestatud kutsealuse ja asendusteenistuja kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve korraldamiseks ning kriisiolukorra ja riigikaitse seaduses sätestatud kriisiülesande määramiseks ja täitmise tagamiseks ning kriisiolukorra lahendamiseks vajaliku töökohustuse nõuete kontrollimiseks;
 
-- 53¹) Riigi Kaitseinvesteeringute Keskusele riigikaitseseaduse alusel ühekordse riigikaitseülesande andmiseks ja teatavaks tegemiseks, asja sundkasutusse võtmiseks ja sundvõõrandamiseks ning nende teatavaks tegemiseks, samuti nende täitmise tagamiseks ja järelevalve teostamiseks;
+- 53¹) Riigi Kaitseinvesteeringute Keskusele kriisiolukorra ja riigikaitse seaduse alusel ühekordse kriisiülesande andmiseks ja teatavaks tegemiseks, asja sundkasutusse võtmiseks ja sundvõõrandamiseks ning nende teatavaks tegemiseks, samuti nende täitmise tagamiseks ja järelevalve teostamiseks;
 
-- 54) Kaitseväele kaitseväeteenistuse seaduses nimetatud reservis oleva isiku kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve teostamiseks, riigikaitseseaduse alusel ühekordse töökohustuse panemiseks, selle täitmise tagamiseks ja järelevalve teostamiseks, ning Kaitseväe korralduse seaduses sätestatud kaitseväeluure teostamiseks;
+- 54) Kaitseväele kaitseväeteenistuse seaduses nimetatud reservis oleva isiku kaitseväeteenistuskohustuse täitmise tagamiseks ja riikliku järelevalve teostamiseks, kriisiolukorra ja riigikaitse seaduse alusel kodanikukohustuse rakendamiseks, selle täitmise tagamiseks ja järelevalve teostamiseks, ning Kaitseväe korralduse seaduses sätestatud kaitseväeluure teostamiseks;
 
-- 55) riigikaitseseaduse § 51¹ lõikes 1 ja hädaolukorra seaduse § 26 lõikes 1 nimetatud isikule või asutusele ühekordse töökohustuse või eriolukorra töökohustuse panemise otsustamiseks;
+- 55) kriisiolukorra ja riigikaitse seaduse § 15 alusel ühekordse kriisiülesande või § 115 alusel isikule kodanikukohustuse panemise otsustamiseks;
 
 - 55¹) Päästeametile päästeseaduse § 42¹ lõikes 1 ja § 42³ lõikes 3 nimetatud isiku riigikaitselise töökohustusega ameti- või töökohal töötamise kontrollimiseks;
 
@@ -168,4 +168,6 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 66) Välisministeeriumile ja lähetajaministeeriumile välisteenistuse seaduse § 67 lõikes 2 nimetatud abikaasa- ja registreeritud elukaaslase tasu vähendamise kohaldamiseks;
 
-- 67) Keskkonnaametile atmosfääriõhu kaitse seaduse §-de 216¹ ja 220¹ kohaselt pädeva asutuse ülesannete täitmiseks ning riikliku järelevalve teostamiseks.
+- 67) Keskkonnaametile atmosfääriõhu kaitse seaduse §-de 216¹ ja 220¹ kohaselt pädeva asutuse ülesannete täitmiseks ning riikliku järelevalve teostamiseks;
+
+- 68) Välisministeeriumile välisriikide esindustes töötanud või töötavate isikute töötamise andmete kohta.

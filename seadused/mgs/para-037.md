@@ -2,6 +2,8 @@
 
 (1) Riiklikku järelevalvet käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuete täitmise üle teostab Konkurentsiamet. Konkurentsiamet on käesolevast seadusest tulenevate ülesannete täitmisel sõltumatu ja teostab oma volitusi erapooletult.
 
+(1¹) Riiklikku järelevalvet käesoleva seaduse § 17¹ lõikes 2² ning § 22 lõigetes 15² ja 17 sätestatud kriisiülesande täitmise ning selleks valmistumise üle tehakse kriisiolukorra ja riigikaitse seaduses sätestatud alustel ja korras.
+
 (2) Konkurentsiamet tagab ettevõtja ärisaladuse hoidmise ja kasutab enda käsutuses olevat teavet üksnes käesolevast seadusest tulenevate ülesannete täitmiseks.
 
 (3) Konkurentsiamet täidab käesoleva seaduse alusel järgmisi ülesandeid:

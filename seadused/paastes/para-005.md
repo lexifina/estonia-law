@@ -16,7 +16,9 @@
 
 - 5) [Kehtetu]
 
-- 6) hädaolukorraks valmistumine ja selle lahendamise tagamine hädaolukorra seaduse alusel;
+- 6) kriisiolukorraks valmistumine ning selle lahendamine kriisiolukorra ja riigikaitse seaduse alusel;
+
+- 6¹) tegutsemine elanikkonnakaitse tegevuste eest vastutava asutusena ja elanikkonnakaitse tegevuste koordineerimine;
 
 - 7) üld- ja detailplaneeringu kooskõlastamine;
 
@@ -39,3 +41,5 @@
 (3¹) Käesoleva paragrahvi lõike 1 punktis 1¹ sätestatud ülesande täitmisel lähtutakse politsei ja piirivalve seaduse § 3 lõikes 4¹ sätestatud kiirema abi põhimõttest.
 
 (4) Hädaabiteadete menetlemise korra ja hädaabiteadete menetlemise toimimisele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
+
+(5) Kaitseväge ja Kaitseliitu võib kaasata Päästeameti ülesannete täitmisse ning selle raames riiklikku järelevalvesse korrakaitseseaduses sätestatud tingimustel ja korras.

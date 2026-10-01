@@ -10,7 +10,7 @@
 
 - 3) veoauto omaniku või vastutava kasutaja vahetumisel;
 
-- 4) veoautoga on täidetud riigikaitseülesannet või riigikaitseseaduse alusel pandud töökohustust.
+- 4) veoautoga on täidetud kriisiolukorra ja riigikaitse seaduse tähenduses kriisiülesannet või kriisiülesande täitmiseks vajalikku kodanikukohustust.
 
 (3) Teekasutustasu tagastamiseks võib esitada taotluse kolme kuu jooksul käesoleva paragrahvi lõikes 2 nimetatud aluse tekkimisest arvates.
 

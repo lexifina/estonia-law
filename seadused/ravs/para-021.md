@@ -36,7 +36,7 @@
 
 (8) Lisaks käesoleva paragrahvi lõigetes 1, 7 ja 7¹ nimetatud juhtudele võib Ravimiamet anda müügiloata ravimi turustamise loa ka:
 
-- 1) hädaolukorras, eriolukorras, erakorralises seisukorras ja sõjaseisukorras;
+- 1) kriisiolukorra ajal kriisiolukorra ja riigikaitse seaduse alusel;
 
 - 2) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 726/2004, milles sätestatakse liidu kord inimtervishoius kasutatavate ravimite müügilubade andmise ja järelevalve kohta ning millega asutatakse Euroopa Ravimiamet (ELT L 136, 30.04.2004, lk 1–33), artikli 83 alusel.
 

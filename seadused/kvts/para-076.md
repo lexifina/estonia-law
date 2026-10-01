@@ -18,7 +18,7 @@
 
 - 8) [Kehtetu]
 
-- 9) kui isik asub riigikaitseseaduse § 46 lõikes 1 nimetatud riigikaitselise töökohustusega ametikohale;
+- 9) kui isik asub kriisiolukorra ja riigikaitse seaduse § 107 lõikes 3 nimetatud kriisiülesandega ametikohale;
 
 - 10) kui isik on emapuhkusel, isapuhkusel, lapsendajapuhkusel või vanemapuhkusel;
 
@@ -38,7 +38,7 @@
 
 - 3) [Kehtetu]
 
-- 4) kui isik on ameti- või töökohal, mis on riigikaitseseaduse § 46 lõike 3 alusel kehtestatud Vabariigi Valitsuse määruse kohaselt riigikaitselise töökohustusega ameti- või töökoht, ning isiku reservteenistuses viibimise tõttu võib olla oluliselt mõjutatud tööandja riigikaitseülesande täitmine või elutähtsa teenuse toimepidevuse tagamine;
+- 4) kui isik on kriisiülesandega ameti- või töökohal ning isiku reservteenistuses viibimise tõttu võib olla oluliselt mõjutatud tööandja püsiva kriisiülesande või põhiseadusliku institutsiooni ülesande täitmine või elutähtsa teenuse toimepidevuse tagamine;
 
 - 5) Kaitseväe ülesannetest tuleneval põhjusel.
 

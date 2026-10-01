@@ -9,3 +9,5 @@
 (4) Riiklikku järelevalvet §-s 12¹ sätestatud nõuete täitmise üle teostab Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (5) [Kehtetu]
+
+(6) Riiklikku järelevalvet käesoleva seaduse § 3¹ lõikes 3 ja § 3² lõikes 1 sätestatud kriisiülesande täitmise ning selleks valmistumise üle tehakse kriisiolukorra ja riigikaitse seaduses sätestatud alustel ja korras.

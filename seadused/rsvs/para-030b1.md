@@ -8,7 +8,7 @@
 
 (4) Kui isik ei ole käesoleva paragrahvi lõikes 3 määratud tähtaja jooksul julgeolekukontrollist keeldunud, edastab Kaitseministeeriumi valitsemisala valitsusasutus julgeolekukontrolli teostavale asutusele taotluse julgeolekukontrolli teostamiseks ja juurdepääsuõiguse andmiseks.
 
-(5) Kõrgendatud kaitsevalmiduse, erakorralise seisukorra, mobilisatsiooni ja sõjaseisukorra ajal ning lisaõppekogunemisele kutsumise korral võib käesoleva paragrahvi lõikes 1 nimetatud isiku suhtes teostada julgeolekukontrolli tema nõusolekuta.
+(5) Riigikaitselise kriisiolukorra ajal ja lisaõppekogunemisele kutsumise korral võib käesoleva paragrahvi lõikes 1 nimetatud isiku suhtes teostada julgeolekukontrolli tema nõusolekuta.
 
 (6) Juurdepääsuõiguse andmise otsustab julgeolekukontrolli teostanud asutus.
 

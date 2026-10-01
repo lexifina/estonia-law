@@ -1,6 +1,6 @@
 # § 26. Kodu, perekonna- või eraelu puutumatuse õiguse piiramine
 
-(1) Julgeolekuasutus võib piirata isiku õigust kodu, perekonna- või eraelu puutumatusele käesolevas paragrahvis sätestatud juhtudel.
+(1) Julgeolekuasutus võib piirata isiku õigust kodu, perekonna- või eraelu puutumatusele käesolevas paragrahvis ning kriisiolukorra ja riigikaitse seaduse §-s 73 sätestatud juhul.
 
 (2) Julgeolekuasutuse ametnik võib oma pädevuse piires kuriteo tõkestamiseks siseneda isiku ruumi, hoonesse, piirdega alale, sõidukisse või arvutisüsteemi ilma isiku nõusolekuta ja neid läbi otsida julgeolekuasutuse juhi korraldusel riigi julgeoleku tagamiseks või kui on olemas piisavad andmed ettevalmistatava või toimepandava kuriteo kohta ning kui andmete kogumine on vajalik kuriteo tõkestamiseks.
 

@@ -1,5 +1,3 @@
 # § 57⁴. Tervishoiuteenuse osutaja tegevusvaru
 
-(1) Kiirabibrigaadi pidaja ja haiglavõrgu haigla pidaja tagavad tervishoiuteenuse osutaja tegevusvaru.
-
-(2) Tervishoiuteenuse osutaja tegevusvaru suuruse, moodustamise, hoidmise, kasutamise, kontrollimise, uuendamise, täiendamise ja aruandluse korra kehtestab valdkonna eest vastutav minister.
+Käesolevas seaduses sätestatud elutähtsa teenuse osutaja on kohustatud tagama enda teenuse toimepidevuse tagamiseks tervishoiuteenuse osutaja tegevusvaru, lähtudes kriisiolukorra ja riigikaitse seaduse § 82 lõike 6 alusel kehtestatud elutähtsa teenuse kirjeldusest ja toimepidevuse nõuetest.

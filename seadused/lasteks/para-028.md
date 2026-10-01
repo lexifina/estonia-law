@@ -9,3 +9,5 @@
 - 2) last kasvatava isiku vanemlikele oskustele.
 
 (3) Lastekaitsetöötaja või lapsega töötav isik peab lapse abivajaduse hindamisse kaasama lapse ja last kasvatava isiku või lasteasutuse, kus laps viibib.
+
+(4) Sellise kriisiolukorra ajal, mis mõjutab oluliselt lastekaitsetööd kohaliku omavalitsuse üksuses, hindab lastekaitsetöötaja lapse abivajadust käesoleva paragrahvi alusel, lähtudes nendest meetmetest, mida on kriisiolukorraga kaasnevaid asjaolusid arvestades võimalik lapse abistamiseks kohaldada.

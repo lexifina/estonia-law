@@ -10,7 +10,9 @@
 
 - 4) väljaspool Eesti Vabariigi territooriumi tegutsemiseks vajaliku teabe kogumiseks;
 
-- 5) relvastatud vastupanu ettevalmistamiseks ja korraldamiseks.
+- 5) relvastatud vastupanu ettevalmistamiseks ja korraldamiseks;
+
+- 6) kriisiolukorra ja riigikaitse seaduse §-des 72 ja 73 sätestatud juhul ja viisil teabe kogumise ülesande täitmiseks.
 
 (2) Salajast koostööd tegema kaasatud isik käesoleva seaduse tähenduses on isik, kelle koostöö Kaitseväega ei ole kolmandatele isikutele teada.
 
@@ -30,7 +32,7 @@
 
 (4³) Isiku õiguste piiramise käesoleva paragrahvi lõikes 4¹ ning lõike 4² punktides 2 ja 3 nimetatud viisil otsustab Kaitseväe juhataja või tema poolt volitatud pädeva struktuuriüksuse ülem. Otsus kehtib selles märgitud tähtaja jooksul, kuid mitte kauem kui kaks kuud.
 
-(4⁴) Kaitsevägi teavitab Kaitsepolitseiametit viivitamata käesoleva paragrahvi lõike 4² punktis 3 nimetatud toimingu teostamise otsusest.
+(4⁴) Kaitsevägi teavitab Kaitsepolitseiametit viivitamata käesoleva paragrahvi lõike 4² punktis 3 nimetatud toimingu tegemise otsusest, välja arvatud kriisiolukorra ja riigikaitse seaduse §-s 73 sätestatud juhul.
 
 (5) Kontrolli salajast koostööd tegema kaasatud isiku tegevuse üle teostab Kaitseväe juhataja või tema volitatud ametnik.
 
@@ -38,6 +40,6 @@
 
 (6¹) Kui isik salajase koostööga seotud ülesande täitmisel hukkub või isikul tuvastatakse salajase koostööga seotud ülesande täitmise tõttu saadud tervisekahjustuse tagajärjel ajutine või püsiv töövõimetus, maksab riik hüvitist samadel alustel ja korras, mis on ette nähtud hüvitise maksmisel kaitseväeteenistuse seaduse §-des 196 ja 197 sätestatud juhtudel.
 
-(6²) Kui käesoleva paragrahvi lõikes 6¹ nimetatud juhul tervisekahjustuse saanud isiku töövõimet ei ole kaitseväeteenistuse seaduse §-des 196 ja 197 sätestatud alustel ja korras võimalik hinnata või see kujutab ohtu koostöö salajasuse säilimisele või salajase kaastöötaja või tema pereliikmete elule ja tervisele, lähtutakse hüvitise maksmisel riigikaitseseaduse § 87⁵ alusel kehtestatud kahjunõude menetlemise korrast.
+(6²) Kui käesoleva paragrahvi lõikes 6¹ nimetatud juhul tervisekahjustuse saanud isiku töövõimet ei ole kaitseväeteenistuse seaduse §-des 196 ja 197 sätestatud alustel ja korras võimalik hinnata või see kujutab ohtu koostöö salajasuse säilimisele või salajase kaastöötaja või tema pereliikmete elule ja tervisele, lähtutakse hüvitise maksmisel kriisiolukorra ja riigikaitse seaduse § 164 alusel kehtestatud kahjunõude menetlemise korrast.
 
-(7) Kui isik salajase koostööga seotud ülesande täitmisel rahvusvahelise sõjalise operatsiooni piirkonnas hukkub või saab tervisekahjustuse, lähtutakse hüvitise maksmisel riigikaitseseaduse § 87⁵ alusel kehtestatud kahjunõude menetlemise korrast.
+(7) Kui isik salajase koostööga seotud ülesande täitmisel rahvusvahelise sõjalise operatsiooni piirkonnas hukkub või saab tervisekahjustuse, lähtutakse hüvitise maksmisel kriisiolukorra ja riigikaitse seaduse § 164 alusel kehtestatud kahjunõude menetlemise korrast.

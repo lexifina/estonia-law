@@ -11,3 +11,5 @@
 (2) Alkohoolse joogi jaemüügi õiguse peatamisel riigis, maakonnas või kohaliku omavalitsuse haldusterritooriumil tervikuna teavitatakse alkohoolse joogi jaemüügi õigust omavat isikut sellest viivitamata massiteabevahendite kaudu.
 
 (3) Alkohoolse joogi jaemüügi õiguse peatamisel teatud müügikohtades või ühes müügikohas edastatakse alkohoolse joogi jaemüügi õigust omavale isikule viivitamata sellekohane teade.
+
+(4) Kriisiolukorra ajal selle lahendamise eesmärgil alkohoolse joogi jaemüügi õiguse peatamise otsus jõustub allakirjutamisel, kui selles ei sätestata hilisemat tähtpäeva.

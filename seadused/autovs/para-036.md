@@ -18,7 +18,7 @@
 
 - 3) mis läbib tehnilise arendamise, remondi või hoolduse eesmärgil teekatsetusi ning on uus või ümberehitatud sõiduk, mida pole veel kasutusse võetud;
 
-- 4) mida kasutatakse hädaolukorra ohu kõrvaldamiseks või hädaolukorra, erakorralise seisukorra või päästeseaduse tähenduses päästesündmuse lahendamiseks, sealhulgas sõidukit, mida kasutatakse mitteärilisel humanitaarabi veol;
+- 4) mida kasutatakse päästesündmuse lahendamiseks, kriisiolukorra ajal, sealhulgas sõidukit, mida kasutatakse mitteärilisel humanitaarabi veol;
 
 - 5) mida kasutatakse õppesõidul, sõidueksamil või ameti- või täienduskoolituse sõiduõppeks või ameti- või täienduskoolitusest tuleneva eksami sooritamiseks;
 
