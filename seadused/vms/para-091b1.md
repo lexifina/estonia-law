@@ -2,7 +2,7 @@
 
 (1) Politsei- ja Piirivalveametis võib pikaajalist viisat taotleda välismaalane, kes viibib Eestis ajutiselt käesoleva seaduse § 43 lõike 1 punktides 1–4 ja 6–10 nimetatud alusel.
 
-(1¹) Politsei- ja Piirivalveametis võib pikaajalist viisat taotleda välismaalane, kelle Eestis viibimise seaduslik alus anti hädaolukorras või eriolukorras käesoleva seaduse § 43 lõike 1 punktis 5 nimetatud alusel, pärast hädaolukorra või eriolukorra lõppu.
+(1¹) Pärast massilisest sisserändest põhjustatud hädaolukorra või kriisiolukorra lõppu võib pikaajalist viisat Politsei- ja Piirivalveametis taotleda välismaalane, kellele on antud Eestis viibimise seaduslik alus käesoleva seaduse § 43 lõike 3² alusel.
 
 (1²) Politsei- ja Piirivalveametis võib pikaajalist viisat taotleda Eestis viibivale alaealisele lapsele, kes on Eestis sündinud, kui tema vanem viibis lapse sünni ajal Eestis seaduslikult.
 

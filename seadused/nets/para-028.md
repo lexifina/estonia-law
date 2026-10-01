@@ -38,4 +38,4 @@
 
 (11) Isikut, keda käesolevas paragrahvis nimetatud piirangud puudutavad, kaasatakse viivitamatult vastavalt haldusmenetluse seaduse §-s 40 sätestatule.
 
-(12) Nakkushaiguste epideemilise leviku tõkestamiseks rakendatakse vajaduse korral hädaolukorra seadust.
+(12) [Kehtetu]

@@ -1,6 +1,6 @@
 # § 45². Korrakaitseorgani kaasamine
 
-(1) Terviseamet võib kaasata eriolukorras või hädaolukorras, mis on seotud nakkushaiguse epideemiaga, oma ülesannete täitmisse korrakaitseorgani juhul ja nii kaua, kui ta ei saa ise õigel ajal või piisavalt tulemuslikult neid ülesandeid täita. Korrakaitseorgani kaasamise otsustab Vabariigi Valitsus.
+(1) Terviseamet võib kaasata olukorras, mis on seotud tervishoiu toimepidevust ohustava olukorra või kriisiolukorraga, oma ülesannete täitmisse korrakaitseorgani juhul ja nii kaua, kui ta ei saa ise õigel ajal või piisavalt tulemuslikult neid ülesandeid täita. Korrakaitseorgani kaasamise otsustab Vabariigi Valitsus.
 
 (2) Käesoleva paragrahvi lõike 1 alusel kaasatud korrakaitseorganil on ülesande täitmisel Terviseameti volitused ulatuses, milliste ülesannete täitmisse korrakaitseorgan kaasati.
 

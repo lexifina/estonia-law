@@ -1,3 +1,3 @@
-# § 26. Nakkushaiguste leviku tõkestamine eriolukorra ajal
+# § 26. Nakkushaiguste leviku tõkestamine kriisiolukorra ajal
 
-Nakkushaiguse leviku tõkestamiseks eriolukorra ajal rakendatakse hädaolukorra seadust.
+Nakkushaiguse leviku tõkestamiseks kriisiolukorra ajal rakendatakse kriisiolukorra ja riigikaitse seadust käesolevast seadusest tulenevate erisustega.
