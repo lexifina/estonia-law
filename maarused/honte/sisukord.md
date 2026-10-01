@@ -22,4 +22,6 @@
 
 - 2. jagu Vabariigi Valitsuse määruse ja ministri määruse eelnõu seletuskiri
 
+4¹. peatükk Sätlas koostatud eelnõu vormistuserandid
+
 5. peatükk Rakendussätted
