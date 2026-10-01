@@ -6,7 +6,7 @@
 
 - 2) valmistumine riigi sõjaliseks kaitseks ja osalemiseks kollektiivses enesekaitses;
 
-- 3) osalemine rahvusvahelises sõjalises koostöös riigikaitseseaduses sätestatud korras;
+- 3) osalemine rahvusvahelises sõjalises koostöös käesolevas seaduses ning kriisiolukorra ja riigikaitse seaduses sätestatud korras;
 
 - 4) [Kehtetu]
 
@@ -32,27 +32,13 @@
 
 - 5) muude talle seadusega antud ülesannete täitmine.
 
-(1¹) Kaitsevägi kaasatakse vajaduse korral korrakaitseseaduse 5. peatükis politseile ettenähtud vahetu sunni kohaldamise õigusega:
+(1¹) Kaitseväge võib kaasata riiklikku järelevalvesse korrakaitseseaduses sätestatud tingimustel ja korras.
 
-- 1) riigikaitseobjektivastase ründe, riigipiiri või ajutise kontrolljoone ebaseadusliku ületamise ning kuritegude ennetamisse ja tõkestamisse korrakaitseseaduses sätestatud korras;
+(1²) [Kehtetu]
 
-- 2) erakorralise seisukorra lahendamisse erakorralise seisukorra seaduses sätestatud korras;
+(2) [Kehtetu]
 
-- 3) liikluse korraldamisse ja turvalisuse tagamisse eriolukorra piirkonnas hädaolukorra seaduses sätestatud korras;
-
-- 4) isikute ja vara kaitsesse mehitamata õhusõiduki eest korrakaitseseaduses sätestatud korras.
-
-(1²) Kaitsevägi kaasatakse vajaduse korral vahetu sunni kohaldamise õiguseta:
-
-- 1) eriolukorra tööde tegemisse hädaolukorra seaduses sätestatud korras;
-
-- 2) päästesündmuse lahendamisse päästeseaduses sätestatud korras;
-
-- 3) politsei ja piirivalve seaduse § 3 lõike 1 punktides 1, 5, 6 ja 8 ning hädaolukorra seaduse § 16 lõikes 3 sätestatud ülesannete täitmisse.
-
-(2) Kaitseväge võib käesoleva paragrahvi lõigetes 1¹ ja 1² nimetatud ülesannetesse täitmisse kaasata üksnes juhul, kui asjaomane asutus ei saa õigel ajal või üldse mitte seda ülesannet täita ja puuduvad muud vahendid ülesande täitmiseks.
-
-(3) Kaitseväe politsei ülesannete täitmisse kaasamise korra kehtestab Vabariigi Valitsus määrusega.
+(3) [Kehtetu]
 
 (3¹) Kaitsevägi edastab Eesti õhuruumi valvamise käigus saadud teabe õhuruumis ja selle lähiümbruses lendavate avastatud ja tuvastatud objektide kohta:
 
@@ -60,7 +46,7 @@
 
 - 2) Transpordiametile lennundusseaduses sätestatud ülesannete täitmiseks vajalikus ulatuses;
 
-- 3) riigikaitseseaduse alusel alaliseks või ajutiseks riigikaitseobjektiks määratud objekti omanikule või valdajale, tema turvatöötajale või turvajuhile turvategevuse seaduse §-s 26¹ sätestatud ülesande täitmiseks vajalikus ulatuses;
+- 3) kriisiolukorra ja riigikaitse seaduse alusel ajutiselt või alaliselt kaitstavaks olulise tähtsusega objektiks määratud objekti omanikule või valdajale, tema turvatöötajale või turvajuhile turvategevuse seaduse §-s 26¹ sätestatud ülesande täitmiseks vajalikus ulatuses;
 
 - 4) lennundusseaduse alusel määratud sertifitseeritud aeronavigatsiooniteenuse osutajale tema ülesannete täitmiseks vajalikus ulatuses.
 
