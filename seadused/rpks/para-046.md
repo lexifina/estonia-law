@@ -6,7 +6,7 @@
 
 (3) Kui kohus määrab pensionäri suhtes psühhiaatrilise sundravi kohaldamise, makstakse nimetatud sundravi kohaldamise ajal pensioni pooles rahvapensioni määras, kuid mitte rohkem kui isikule määratud, ümberarvutatud ja indekseeritud pensioni suuruses.
 
-(4) Kui käesoleva paragrahvi lõigetes 1–3 nimetatud pensionäril on käesoleva seaduse § 20 lõike 2 punktis 1 loetletud ülalpeetavaid, makstakse neile riiklikku pensioni järgmises suuruses:
+(4) Kui käesoleva paragrahvi lõigetes 1–3 nimetatud pensionäril on laps, kes on alla 18-aastane või alla 24-aastane gümnaasiumi või kutseõppeasutuse statsionaarses õppes või meditsiinilistel näidustustel muus õppevormis õppiv õpilane või ülikoolis või rakenduskõrgkoolis täiskoormusega õppiv üliõpilane või sellest east vanem osalise või puuduva töövõimega laps, kelle töövõimet hinnati enne 18-aastaseks saamist või statsionaarses õppevormis või meditsiinilistel näidustustel muus õppevormis või täiskoormusega õppimise korral enne 24-aastaseks saamist, või kui eelnimetatud pensionäril on eelkirjeldatud tingimustele vastav vend, õde või lapselaps, kellel ei ole töövõimelisi vanemaid, makstakse lapsele, vennale, õele või lapselapsele riiklikku pensioni järgmises suuruses:
 
 - 1) ühe ülalpeetava puhul 25 protsenti pensionist;
 

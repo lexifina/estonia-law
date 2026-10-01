@@ -8,7 +8,7 @@
 
 (3) [Kehtetu]
 
-(4) Hoolekandeasutuses viibivale alaealisele määratud riiklik pension kantakse panka lapse isiklikule arvele.
+(4) [Kehtetu]
 
 (5) Sotsiaalkindlustusametile esitatud põhjendatud taotluse alusel makstakse riiklikku pensioni maksja kulul posti teel kojukandega isikule, kellel on liikumistakistus või kes elab hajaasustusalal ja kellele pangateenus on raskesti kättesaadav ning kes on:
 

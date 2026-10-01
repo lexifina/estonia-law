@@ -6,4 +6,4 @@
 
 (2) [Kehtetu]
 
-(3) Liiklusõnnetuse tõttu toitja kaotuse korral nõuab Sotsiaalkindlustusamet väljamakstud toitjakaotus- või rahvapensioni summad sisse liikluskindlustusega tegelevalt kindlustusandjalt, kui riiklikku pensioni saaval isikul tekib nõudeõigus liikluskindlustusega tegeleva kindlustusandja vastu.
+(3) Liiklusõnnetuse tõttu toitja kaotuse korral nõuab Sotsiaalkindlustusamet väljamakstud rahvapensioni summad sisse liikluskindlustusega tegelevalt kindlustusandjalt, kui riiklikku pensioni saaval isikul tekib nõudeõigus liikluskindlustusega tegeleva kindlustusandja vastu.

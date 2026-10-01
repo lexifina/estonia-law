@@ -8,6 +8,8 @@
 
 - 3) üksikvanema lapse toetus;
 
+- 3¹) toitjakaotustoetus;
+
 - 4) eestkostetava lapse toetus;
 
 - 5) lasterikka pere toetus;

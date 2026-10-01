@@ -6,7 +6,7 @@
 
 (3) Linna või valla omavalitsuse volikogu võib alandada erastatava eluruumi hinda, juhul kui erastamise õigustatud subjektiks on:
 
-- 1) toitjakaotuspensioni saav isik,
+- 1) toitjakaotuspensioni või toitjakaotustoetust saav isik,
 
 - 2) üksinda alaealisi lapsi kasvatav lapsevanem, kui teine lapsevanem on surnud,
 

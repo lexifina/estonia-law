@@ -6,6 +6,6 @@ Käesolev seadus sätestab järgmised riikliku pensioni liigid:
 
 - 2) [Kehtetu]
 
-- 3) toitjakaotuspension;
+- 3) [Kehtetu]
 
 - 4) rahvapension.

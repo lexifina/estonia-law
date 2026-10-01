@@ -4,7 +4,7 @@
 
 (2) Kohtunikupension indekseeritakse iga aasta 1. aprilliks kõrgemate riigiteenijate ametipalkade seaduse §-s 2¹ nimetatud kõrgeima palgamäära indeksiga.
 
-(3) Kohtuniku vanaduspensioni, väljateenitud aastate pensioni ja toitjakaotuspensioni see osa, mis ületab riikliku pensionikindlustuse seaduse alusel arvutatava vanaduspensioni, ning töövõimetuspension makstakse riigieelarvest.
+(3) Kohtuniku vanaduspensioni, väljateenitud aastate pensioni, töövõimetuspensioni ja riikliku pensionikindlustuse seaduse enne 2026. aasta 1. oktoobrit kehtinud redaktsiooni alusel määratava toitjakaotuspensioni seda osa, mis ületab riikliku pensionikindlustuse seaduse alusel arvutatavat vanaduspensioni, makstakse riigieelarvest.
 
 (4) Kohtunikupensioni ei suurendata avaliku teenistuse seaduses sätestatud alustel. Kui isikul on õigus saada mitut liiki riiklikku pensioni, määratakse talle üks pension tema valikul.
 

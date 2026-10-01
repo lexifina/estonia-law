@@ -12,7 +12,7 @@
 
 - 4) välisriigis tööle asumine, kui pensioni maksmise peatamine või lõpetamine sõltub töötamisest;
 
-- 5) toitjakaotuspensioni korral ka välisriigis õppima asumine, akadeemilisele puhkusele jäämine ja õpingute katkestamine ning välisriigi poolt vanadus-, töövõimetus- või rahvapensioni määramine;
+- 5) rahvapensioni korral välisriigi poolt vanadus-, töövõimetus-, toitjakaotus- või rahvapensioni määramine;
 
 - 6) muu asjaolu.
 

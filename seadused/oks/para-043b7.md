@@ -1,10 +1,10 @@
 # § 43⁷. Ametipensioni ja toitjakaotuspensioni määramine ning maksmine
 
-(1) Ametipensionile ja toitjakaotuspensionile kohaldatakse riikliku pensionikindlustuse seaduse sätteid, arvestades käesoleva seaduse erisusi.
+(1) Ametipensionile kohaldatakse riikliku pensionikindlustuse seadust ja toitjakaotuspensionile sama seaduse enne 2026. aasta 1. oktoobrit kehtinud redaktsiooni, arvestades käesoleva seaduse erisusi.
 
 (2) Ametipension ja toitjakaotuspension, välja arvatud jooksva aasta palga alusel arvutatud pension, indekseeritakse iga aasta 1. aprilliks riikliku pensionikindlustuse seaduse § 26 alusel Vabariigi Valitsuse määrusega kinnitatud pensioniindeksiga.
 
-(3) Ametipensioni ja toitjakaotuspensioni see osa, mis ületab riikliku pensionikindlustuse seaduse alusel arvutatava vanaduspensioni või toitjakaotuspensioni, makstakse riigieelarvest.
+(3) Ametipensioni ja toitjakaotuspensioni seda osa, mis ületab riikliku pensionikindlustuse seaduse alusel arvutatavat vanaduspensioni või sama seaduse enne 2026. aasta 1. oktoobrit kehtinud redaktsiooni alusel määratavat toitjakaotuspensioni, makstakse riigieelarvest.
 
 (4) Ametipensioni ja toitjakaotuspensioni saamise ajal ei ole isikul õigust saada teisi riiklikke pensione. Ametipensioni ei suurendata avaliku teenistuse seaduse § 113 alusel. Kui isikul on õigus saada mitut liiki riiklikku pensioni, määratakse talle üks pension tema valikul.
 

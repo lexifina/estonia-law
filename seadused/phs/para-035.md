@@ -2,7 +2,11 @@
 
 (1) Ema vanemahüvitise saamise õigus on lapse emal.
 
-(2) Ema vanemahüvitist on õigus saada 70 kalendripäeva enne lapse eeldatavat sünnikuupäeva isikul, kelle raseduse on tuvastanud arst või ämmaemand ja kellel on õigus ajutise töövõimetuse hüvitisele ravikindlustuse seaduse alusel.
+(2) Ema vanemahüvitist on õigus saada 70 kalendripäeva enne lapse eeldatavat sünnikuupäeva isikul, kelle raseduse on tuvastanud arst või ämmaemand ja kes vastab ühele järgmistest tingimustest:
+
+- 1) tal on õigus saada ajutise töövõimetuse hüvitist ravikindlustuse seaduse alusel;
+
+- 2) tal ei ole õigust saada ajutise töövõimetuse hüvitist ravikindlustuse seaduse alusel ja tema lapse teine vanem on surnud või lapse teise vanema suhtes on algatatud teadmata kadunud isiku asukoha tuvastamise menetlus ning ema esitab Sotsiaalkindlustusametile omakäelise kinnituse, milles on märgitud lapse teise vanema nimi, isikukood või sünniaeg ja surmaaeg või teadmata kadunud isiku asukoha tuvastamise menetluse korral menetluse alustamise aeg.
 
 (3) Ema vanemahüvitist on õigus saada kuni 100 järjestikust kalendripäeva, millest kuni 70 kalendripäeva enne lapse eeldatavat sünnikuupäeva. Ema vanemahüvitise saamise aeg väheneb nende kalendripäevade võrra, mille võrra ema taotleb ema vanemahüvitist või jääb emapuhkusele vähem kui 70 kalendripäeva enne lapse eeldatavat sünnikuupäeva.
 
