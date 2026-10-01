@@ -40,6 +40,6 @@
 
 - 2) Politsei- ja Piirivalveametile politsei ja piirivalve seaduses sätestatud ülesande täitmiseks vajalikus ulatuses;
 
-- 3) riigikaitseseaduse alusel alaliseks või ajutiseks riigikaitseobjektiks määratud objekti omanikule või valdajale, tema turvatöötajale või turvajuhile turvategevuse seaduse §-s 26¹ sätestatud ülesande täitmiseks vajalikus ulatuses;
+- 3) kriisiolukorra ja riigikaitse seaduse alusel ajutiselt või alaliselt kaitstavaks olulise tähtsusega objektiks määratud objekti omanikule või valdajale, tema turvatöötajale või turvajuhile turvategevuse seaduse §-s 26¹ sätestatud ülesande täitmiseks vajalikus ulatuses;
 
 - 4) käesoleva seaduse alusel määratud sertifitseeritud aeronavigatsiooniteenuse osutajale tema ülesannete täitmiseks vajalikus ulatuses.
