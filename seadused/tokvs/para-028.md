@@ -1,3 +1,3 @@
-# § 28. Eesti Haigekassa seaduse muutmine
+# § 28.
 
-[Käesolevast tekstist välja jäetud.]
+–

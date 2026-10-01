@@ -1,3 +1,3 @@
-# § 35. Võlaõigusseaduse muutmine
+# § 35.
 
-Võlaõigusseaduses tehakse järgmised muudatused:
+[Käesolevast tekstist välja jäetud.]
