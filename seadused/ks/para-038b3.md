@@ -1,3 +1,3 @@
-# § 38³. Kohtute haldamise nõukoja ülesannete osaline üleandmine Riigikohtu esimehele
+# § 38³. Kohtute nõukogu ülesannete üleandmine Riigikohtu esimehele
 
-Käesoleva seaduse § 41 lõike 1 punktides 1, 4 ja 5 nimetatud nõusoleku ja lõikes 2 nimetatud seisukoha annab erakorralise või sõjaseisukorra ajal Riigikohtu esimees.
+Kui kohtute nõukogu ei saa erakorralise või sõjaseisukorra ajal kokku tulla, võib edasilükkamatu vajaduse korral täita kohtute nõukogu ülesandeid Riigikohtu esimees.

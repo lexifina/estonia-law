@@ -14,7 +14,7 @@
 
 (6) Tippjuhtide valikukomisjoni esimees on riigisekretär ja selle koosseisu määrab Vabariigi Valitsus.
 
-(7) Riigikogu Kantselei, Vabariigi Presidendi Kantselei, Riigikontrolli, Õiguskantsleri Kantselei ja Riigikohtu ametnike värbamise ja valiku korra kehtestab vastava ametiasutuse juht. Esimese ja teise astme kohtute kohtuteenistujate värbamise ja valiku korra võib kehtestada valdkonna eest vastutav minister, kuulates ära kohtute haldamise nõukoja arvamuse. Kohaliku omavalitsuse üksuse ametiasutuse ametnike värbamise ja valiku korra kehtestab valla- või linnavalitsus.
+(7) Riigikogu Kantselei, Vabariigi Presidendi Kantselei, Riigikontrolli, Õiguskantsleri Kantselei ja Riigikohtu ametnike värbamise ja valiku korra kehtestab vastava ametiasutuse juht. Esimese ja teise astme kohtute kohtuteenistujate värbamise ja valiku korra võib kehtestada kohtute nõukogu. Kohaliku omavalitsuse üksuse ametiasutuse ametnike värbamise ja valiku korra kehtestab valla- või linnavalitsus.
 
 (8) Käesoleva paragrahvi lõikes 7 nimetamata ametiasutuse ametnike värbamise ja valiku täpsema korra kehtestab ametiasutuse juht või tema volitatud isik, lähtudes käesoleva seaduse § 10 lõike 1 punktis 2 nimetatud Vabariigi Valitsuse määrusest.
 
