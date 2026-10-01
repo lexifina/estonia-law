@@ -1,0 +1,7 @@
+# § 129. Teabe saamise õigus kriisiolukorraks valmistumisel ja selle lahendamisel
+
+(1) Kriisiolukorraks valmistumisel ja selle lahendamisel on püsiva kriisiülesandega asutusel ja isikul, sealhulgas elutähtsa teenuse osutajal ja kohaliku omavalitsuse üksusel, ning põhiseaduslikul institutsioonil õigus saada oma ülesannete täitmiseks vajalikku teavet, sealhulgas avaliku teabe seaduse tähenduses asutatud andmekogusse (edaspidi andmekogu) kantud andmeid, mis ei ole isikuandmed, ja seaduse alusel asutusesiseseks kasutamiseks tunnistatud muud teavet, kui selle teabe väljastamist või teabele juurdepääsu õigust ei ole muu õigusaktiga reguleeritud.
+
+(2) Teabe taotlemisel käesoleva paragrahvi lõikes 1 sätestatud alusel teatatakse teabevaldajale teabe töötlemise alus ja eesmärk ning teabe taotlemise põhjus, väljastatav andmestik ja väljastamise tähtaeg, korduval väljastamisel ka kestus. Väljastatud teavet ei tohi edastada kolmandatele isikutele teabevaldaja loata.
+
+(3) Valitsusasutus, kelle valduses on ohuhinnang või muu tsiviilkriise ja riigikaitset puudutav teave, peab selle edastama Vabariigi Valitsusele, asjaomastele valitsusasutustele, Vabariigi Presidendile, Riigikogu esimehele ja asjaomastele Riigikogu komisjonidele, kui see on vajalik kriisiolukorraks valmistumiseks või selle lahendamiseks ning selle teabe väljastamist või teabele juurdepääsu õigust ei ole muu õigusaktiga piiratud.
