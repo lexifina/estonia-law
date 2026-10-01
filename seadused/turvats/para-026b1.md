@@ -1,6 +1,6 @@
 # § 26¹. Mehitamata õhusõiduki lendu sekkumine
 
-(1) Kui turvaobjekt on riigikaitseseaduse alusel määratud alaliseks või ajutiseks riigikaitseobjektiks, on turvatöötajal ja turvajuhil õigus mehitamata õhusõiduki lendu sekkuda, sealhulgas sundida seda maanduma või suunata või takistada selle liikumist, kui on alust arvata, et õhusõidukist lähtub vahetu oht elutähtsa teenuse toimepidevusele, turvaobjektile, sellel olevale varale või sellel viibivatele isikutele.
+(1) Kui turvaobjekt on kriisiolukorra ja riigikaitse seaduse alusel määratud ajutiselt või alaliselt kaitstavaks olulise tähtsusega objektiks, on turvatöötajal ja turvajuhil õigus mehitamata õhusõiduki lendu sekkuda, sealhulgas sundida seda maanduma või suunata või takistada selle liikumist, kui on alust arvata, et õhusõidukist lähtub vahetu oht elutähtsa teenuse toimepidevusele, turvaobjektile, sellel olevale varale või sellel viibivatele isikutele.
 
 (2) Mehitamata õhusõiduki lendu sekkumine dokumenteeritakse, märkides vähemalt järgmised andmed:
 

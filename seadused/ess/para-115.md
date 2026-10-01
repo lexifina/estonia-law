@@ -16,7 +16,7 @@
 
 - 6) julgeolekuasutusel – mehitamata õhusõidukist lähtuva ohu tõrjumiseks julgeolekuasutuste seaduses sätestatud alusel ja korras;
 
-- 7) turvatöötajal ja turvajuhil – mehitamata õhusõidukist lähtuva ohu tõrjumiseks sellisel turvaobjektil ja selle vahetu läheduse kohal olevas õhuruumis, mis on riigikaitseseaduse alusel määratud alaliseks või ajutiseks riigikaitseobjektiks, ja kui raadioside piiramise vajadus tuleneb riigikaitseseaduse § 85 lõike 1 punktis 2 nimetatud riigikaitseobjekti turvaplaanist ning turvaettevõttele või riigikaitseobjekti omanikule või valdajale on väljastatud sagedusluba, turvategevuse seaduses sätestatud alusel ja korras.
+- 7) turvatöötajal ja turvajuhil – mehitamata õhusõidukist lähtuva ohu tõrjumiseks sellisel turvaobjektil ja selle vahetu läheduse kohal olevas õhuruumis, mis on kriisiolukorra ja riigikaitse seaduse alusel määratud ajutiselt või alaliselt kaitstavaks olulise tähtsusega objektiks, ja kui raadioside piiramise vajadus tuleneb kriisiolukorra ja riigikaitse seaduse § 24 lõike 8 punktis 2 nimetatud turvaplaanist ning ajutiselt või alaliselt kaitstavaks olulise tähtsusega objektiks määratud objekti turvavale turvaettevõttele või objekti omanikule või valdajale on väljastatud sagedusluba, turvategevuse seaduses sätestatud alusel ja korras.
 
 (2) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud objektide ja punktis 4 nimetatud kõrgendatud turvameetmeid nõudvate sündmuste loetelu ning punktides 2¹, 6 ja 7 nimetatud juhtudel kohaldatavad tingimused ning raadioside piiramise korra kehtestab Vabariigi Valitsus määrusega.
 
