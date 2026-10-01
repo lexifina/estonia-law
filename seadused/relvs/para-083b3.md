@@ -22,4 +22,4 @@
 
 - 2) padrunikest, mürsu- või miinikorpus, mis ei ole täidetud lõhkematerjaliga või muu sõjalisel otstarbel kasutatava keemilise aine, segu või muu komponendiga.
 
-(3) Sõjarelvade, relvasüsteemi, sõjarelva laskemoona ja lahingumoona ning nende osade, sealhulgas oluliste osade või komponentide täpsustava loetelu ja liigituse kehtestab riigikaitse korraldamise valdkonna eest vastutav minister määrusega.
+(3) Sõjarelvade, relvasüsteemi, sõjarelva laskemoona ja lahingumoona ning nende osade, sealhulgas oluliste osade või komponentide täpsustava loetelu ja liigituse kehtestab sõjalise riigikaitse korraldamise valdkonna eest vastutav minister määrusega.

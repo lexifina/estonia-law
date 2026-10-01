@@ -4,7 +4,7 @@
 
 (2) Sõjarelva omadustega ametirelva ja selle laskemoona käideldakse käesoleva seaduse § 3 lõike 5 või 6 alusel kehtestatud määruse nõuete kohaselt.
 
-(3) Sõjarelva, relvasüsteemi, sõjarelva laskemoona ja lahingumoona käitlemise nõuded ja korra kehtestab riigikaitse korraldamise valdkonna eest vastutav minister määrusega.
+(3) Sõjarelva, relvasüsteemi, sõjarelva laskemoona ja lahingumoona käitlemise nõuded ja korra kehtestab sõjalise riigikaitse korraldamise valdkonna eest vastutav minister määrusega.
 
 (4) Käesoleva paragrahvi lõike 3 alusel kehtestatud määruses sätestatut ei kohaldata valitsusasutustele ja Kaitseliidule.
 
