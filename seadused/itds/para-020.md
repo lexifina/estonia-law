@@ -2,7 +2,7 @@
 
 (1) Eesti kodanikule ja Euroopa Liidu kodanikule antakse isikutunnistus välja kehtivusajaga kuni viis aastat.
 
-(2) Euroopa Liidu kodaniku isikutunnistuse kehtivusaeg ei tohi ületada talle antud elamisõiguse või riigikaitseseaduse alusel antud Eestis viibimise loa kehtivusaega või Eestis asuvas välisesinduses töötamise tähtaega.
+(2) Euroopa Liidu kodaniku isikutunnistuse kehtivusaeg ei tohi ületada talle antud elamisõiguse või kriisiolukorra ja riigikaitse seaduse alusel antud Eestis viibimise loa kehtivusaega või Eestis asuvas välisesinduses töötamise tähtaega.
 
 (2¹) [Kehtetu]
 
