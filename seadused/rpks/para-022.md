@@ -6,16 +6,16 @@
 
 - 2) [Kehtetu]
 
-- 3) käesoleva seaduse §-s 20 nimetatud isikutel, kellel seoses toitjal nõutava pensionistaaži puudumisega ei ole õigust toitjakaotuspensionile, kui toitja oli elanud Eestis käesoleva seaduse § 4 lõike 1 punktis 1 või 2 nimetatud alusel vähemalt ühe aasta vahetult enne surma;
+- 3) [Kehtetu]
 
 - 4) vanaduspensioniikka jõudnud isikul, kellele maksti käesoleva seaduse § 60 lõike 1 alusel endises suuruses säilitatud pensioni kuni määratud tähtajani.
 
 (2) Rahvapension määratakse järgmiseks tähtajaks:
 
-- 1) käesoleva paragrahvi lõike 1 punktides 1 ja 4 nimetatud isikutele eluajaks;
+- 1) käesoleva paragrahvi lõike 1 punktides 1 ja 4 nimetatud isikutele eluajaks.
 
 - 2) [Kehtetu]
 
-- 3) käesoleva paragrahvi lõike 1 punktis 3 nimetatud isikutele ajaks, mil nad vastavad käesoleva seaduse §-s 20 sätestatud tingimustele.
+- 3) [Kehtetu]
 
 (3) Rahvapensioni ei määrata ning määratud rahvapensioni maksmine lõpetatakse, kui isik saab mõne teise riigi pensioni.

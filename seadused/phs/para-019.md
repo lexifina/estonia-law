@@ -16,6 +16,6 @@
 
 - 2²) lapse isa või teise vanema kohta kande tegemine rahvastikuregistrisse;
 
-- 3) lapse vanema tagaotsimise lõpetamine või sama vanema eest toitjakaotuspensioni või toitjakaotuse korral rahvapensioni määramine;
+- 3) lapse vanema tagaotsimise lõpetamine või sama vanema eest toitjakaotuspensioni või toitjakaotustoetuse määramine;
 
 - 4) vanema abikaasa või registreeritud elukaaslase või kasuvanema kaotuse korral toitjakaotuspensioni või toitja kaotuse korral rahvapensioni määramine.

@@ -6,7 +6,7 @@
 
 - 2) ohvri hooldaja hoolduslehe perioodi lõpuni;
 
-- 3) kuni ohvri ülalpeetaval on õigus toitjakaotuspensionile vastavalt riikliku pensionikindlustuse seaduse §-le 20.
+- 3) kuni isik vastab käesoleva seaduse § 36 lõikes 3 või 3¹ sätestatud tingimustele.
 
 (2) Perioodiliselt makstava hüvitise korral tehakse makseid iga kuu, kui hüvitise maksmise otsuses ei nähta ette teisiti.
 

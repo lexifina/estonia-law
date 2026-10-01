@@ -12,6 +12,6 @@
 
 (5) Sotsiaalkindlustusamet peatab perehüvitiste maksmise, kui kojukandega makstavad hüvitised on välja võtmata vähemalt kaks kuud. Pärast taotluse esitamist makstakse hüvitised taotlejale välja.
 
-(6) Sotsiaalkindlustusamet peatab perehüvitiste maksmise perehüvitisi saavale isikule, kui tema suhtes on algatatud teadmata kadunud isiku asukoha tuvastamise menetlus või kui tema suhtes on algatatud tagaotsimismenetlus põhjusel, et isik hoiab kõrvale vabaduskaotusliku karistuse kandmisest. Perehüvitiste maksmist jätkatakse, kui peatamise põhjus on ära langenud.
+(6) Sotsiaalkindlustusamet peatab perehüvitiste maksmise perehüvitisi saavale isikule, kui tema suhtes on algatatud teadmata kadunud isiku asukoha tuvastamise menetlus või kui ta on kuulutatud tagaotsitavaks põhjusel, et ta hoiab kõrvale vangistuse kandmisest. Perehüvitiste maksmist jätkatakse, kui peatamise põhjus on ära langenud.
 
 (7) Perehüvitiste, välja arvatud vanemahüvitise, maksmine peatatakse 19-aastase ja vanema lapse akadeemilisele puhkusele jäämisele järgnevast kuust. Perehüvitiste maksmist jätkatakse akadeemilise puhkuse lõppemisel käesolevas seaduses sätestatud tingimustel.
