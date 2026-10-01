@@ -18,7 +18,7 @@
 
 (5) Teenistusrelvade, nende laskemoona ja lahingumoona liigid ning teenistusrelvade, nende laskemoona ja lahingumoona ning tulirelva osade käitlemise ja üleandmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
-(6) Sõjaväerelvade, nende laskemoona ning lahingumoona käitlemise nõuded ja korra ning üleandmise korra kehtestab riigikaitse korraldamise valdkonna eest vastutav minister määrusega.
+(6) Sõjaväerelvade, nende laskemoona ning lahingumoona käitlemise nõuded ja korra ning üleandmise korra kehtestab sõjalise riigikaitse korraldamise valdkonna eest vastutav minister määrusega.
 
 (7) Vanglateenistuse teenistusrelvadele ja nende laskemoona ning osade käitlemisele ja üleandmisele kohaldatakse käesoleva paragrahvi lõike 5 alusel kehtestatud korda, kui vangistusseadus ei sätesta teisiti.
 

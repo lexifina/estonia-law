@@ -12,4 +12,4 @@
 
 - 2) isikukood.
 
-(3) Sõjaväerelvade registri põhimääruse kehtestab riigikaitse korraldamise valdkonna eest vastutav minister määrusega.
+(3) Sõjaväerelvade registri põhimääruse kehtestab sõjalise riigikaitse korraldamise valdkonna eest vastutav minister määrusega.
