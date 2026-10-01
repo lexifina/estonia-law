@@ -1,3 +1,3 @@
-# § 124. Töövõimetoetuse seaduse muutmine
+# § 124.
 
-Töövõimetoetuse seaduse § 2 lõike 1 punktist 3 jäetakse välja tekstiosa „rahvusvahelise kaitse, sealhulgas ajutise kaitse saaja või”.
+[Käesolevast tekstist välja jäetud.]
