@@ -1,0 +1,5 @@
+# § 62. Isiku põhiõiguste ja -vabaduste piiramine
+
+(1) Kui sõjaseisukorra ajal on põhiseaduslikku korda või riigi julgeolekut ähvardava ohu tõrjumiseks või avaliku korra või inimeste elu ja tervise kaitseks vaja kohaldada isiku põhiõigusi ja -vabadusi piiravat meedet, mida seaduses ei ole sätestatud, ning kõik muud seaduses sätestatud piiravad meetmed on ammendunud, võib Vabariigi Valitsus otsustada kohaldada seaduses sätestamata piiravat meedet nii kaua, kui see on eesmärgi saavutamiseks vajalik, tagades inimväärikuse põhimõtte järgimise. Piirata ei tohi õigusi ja vabadusi, mis on sätestatud Eesti Vabariigi põhiseaduse §-des 8 ja 11–18, § 20 lõikes 3, §-des 22 ja 23, § 24 lõigetes 2 ja 4, §-des 25, 27 ja 28, § 36 lõikes 2, §-des 40, 41 ja 49 ning § 51 lõikes 1.
+
+(2) Käesoleva paragrahvi lõike 1 alusel tehtud otsuse edastab Vabariigi Valitsus viivitamata Riigikogule. Riigikogu võib enda otsusega kiita Vabariigi Valitsuse käesoleva paragrahvi lõike 1 alusel tehtud otsuse kas osaliselt või täielikult heaks. Piiravate meetmete kohaldamine lõpetatakse Riigikogu otsuse jõustumise päevale järgneval päeval.

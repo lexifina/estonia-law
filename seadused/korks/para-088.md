@@ -1,0 +1,13 @@
+# § 88. Asutustevaheline koostöö, teavitamine ja aruandlus
+
+(1) Elutähtsa teenuse toimepidevuse korraldaja või tema käesoleva seaduse § 82 lõike 4 alusel määratud asutus, Riigi Infosüsteemi Amet, Päästeamet ja Riigikantselei teevad igakülgset koostööd ja vahetavad omavahel teavet elutähtsa teenuse osutajate toimepidevuse, neid mõjutavate ohtude, riskide ja toimepidevuse tagamiseks rakendatud meetmete ning toimunud sündmuste kohta, samuti asjaomast teavet, mis on vajalik järelevalvemenetluseks. Asutused ja isikud hoiavad saladuses neile edastatud teavet, mille kohta on antud teada, et tegemist on äri- või ametisaladusega.
+
+(2) Finantsinspektsioon ja Riigi Infosüsteemi Amet vahetavad vastastikku teavet käesoleva seaduse § 81 lõike 3 punktides 12 ja 17 nimetatud elutähtsaid teenuseid osutavate elutähtsa teenuse osutajate toimepidevuse, neid mõjutavate ohtude, riskide, toimepidevuse tagamiseks rakendatud meetmete ja toimunud sündmuste kohta, samuti asjaomast teavet, mis on vajalik järelevalvemenetluseks, arvestades Finantsinspektsiooni seadusest tulenevate piirangutega.
+
+(3) Kohaliku omavalitsuse üksus esitab kord aastas Päästeametile kokkuvõtva aruande enda korraldatava elutähtsa teenuse osutajatega seotud käesoleva seaduse § 83 lõike 11 punktis 2 nimetatud sündmustest, sealhulgas teabe sündmuste arvu, laadi ja rakendatud meetmete kohta.
+
+(4) Kui sündmusel on või võib olla oluline mõju elutähtsate teenuste osutamise jätkamisele kuues või enamas Euroopa Liidu liikmesriigis, teavitab elutähtsa teenuse toimepidevuse korraldaja või tema käesoleva seaduse § 82 lõike 4 alusel määratud asutus, kelle vastutusvaldkonda mõjutatud elutähtsa teenuse osutaja jääb, sündmusest viivitamata või kuni 24 tunni jooksul Riigikantseleid, kes omakorda teavitab viivitamata Euroopa Komisjoni.
+
+(5) Elutähtsa teenuse toimepidevuse korraldaja või tema käesoleva seaduse § 82 lõike 4 alusel määratud asutus peab teavitama teise Euroopa Liidu liikmesriigi kontaktpunkti sündmusest, kui sellel on või võib olla oluline mõju elutähtsa teenuse osutajatele ja elutähtsate teenuste osutamise jätkamisele selles Euroopa Liidu liikmesriigis.
+
+(6) Käesoleva paragrahvi lõikes 1 nimetatud asutused esitavad kord aastas Riigikantseleile kokkuvõtva aruande elutähtsa teenuse osutajatega seotud käesoleva seaduse § 83 lõike 11 punktis 2 nimetatud sündmustest, sealhulgas teabe sündmuste arvu, laadi ja rakendatud meetmete kohta. Kohaliku omavalitsuse üksuste korraldatavate elutähtsate teenuste kohta esitab kokkuvõtva aruande Päästeamet. Riigikantselei koostab saadud teabe põhjal koondaruande ja esitab selle Euroopa Komisjonile.
