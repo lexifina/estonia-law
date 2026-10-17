@@ -28,6 +28,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 11) riikliku statistika tegijale riikliku statistika seaduses sätestatud ülesannete täitmiseks statistikatöö tegemisel;
 
+- 11¹) Statistikaametile soolise võrdõiguslikkuse seaduses sätestatud ülesannete täitmiseks;
+
 - 12) Sotsiaalkindlustusametile sotsiaalhoolekande seaduses, riikliku pensionikindlustuse seaduses, perehüvitiste seaduses ja ohvriabi seaduses sätestatud ülesannete täitmiseks, sealhulgas pensionide, toetuste, teenuste ja hüvitiste määramiseks ning järelevalve teostamiseks, samuti tervishoiuteenuste korraldamise seaduses sätestatud riigieelarve eraldise arvestamiseks ja Euroopa Liidu sotsiaalkindlustust koordineerivate õigusaktide rakendamiseks;
 
 - 13) sotsiaalteenuste ja -toetuste andmeregistri vastutavale töötlejale ning valla- või linnavalitsusele sotsiaalhoolekande seaduse §-s 15¹ sätestatud ülesande täitmiseks ja isikule toetuse määramiseks või muu materiaalse abi osutamiseks;
