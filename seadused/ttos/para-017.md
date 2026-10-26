@@ -6,11 +6,11 @@
 
 (1²) Võlaõigusseaduse §-s 181 sätestatud piiranguid töökeskkonnavoliniku volituste üleminekul ei kohaldata.
 
-(2) Ettevõttes, kus töötab 10 või rohkem töötajat, valivad töötajad enda hulgast ühe töökeskkonnavoliniku. Kui ettevõttes on töötajaid vähem kui 10, on tööandja kohustatud konsulteerima töötajatega tööohutuse ja töötervishoiu küsimustes.
+(2) Ettevõttes, kus vähemalt kümme protsenti ettevõtte, selle struktuuriüksuse või vahetuse töötajatest avaldab soovi valida töökeskkonnavolinik, tuleb tööandjal korraldada valimised. Kui töökeskkonnavoliniku valimiseks soovi ei avaldata või töökeskkonnavolinikku ei valita, on tööandja kohustatud konsulteerima tööohutuse ja töötervishoiu küsimustes töötajatega.
 
-(3) Ettevõttes, mis koosneb mitmest territoriaalselt eraldatud struktuuriüksusest või kus töötatakse vahetustega ja kus struktuuriüksuses või vahetuses töötab korraga üle kümne töötaja, valivad töötajad igasse struktuuriüksusse või vahetusse ühe töökeskkonnavoliniku.
+(3) [Kehtetu]
 
-(4) Tööandja korraldab töökeskkonnavolinike valimisteks ettevõtte, ettevõtte struktuuriüksuse või vahetuse töötajate koosoleku, milles on töötajatel võimalik osaleda kas otse või lihtkirjalikult volitatud isiku kaudu. Valimised loetakse toimunuks, kui neis on osalenud vähemalt 50 protsenti ettevõtte, ettevõtte struktuuriüksuse või vahetuse töötajatest. Valimiste kord sätestatakse kollektiivlepingus või muus tööandja ja töötajate vahelises kirjalikus kokkuleppes. Tööandja teeb valitud töökeskkonnavolinike nimed ja ametid Tööinspektsioonile teatavaks töökeskkonna andmekogu kaudu või kirjalikku taasesitamist võimaldavas vormis kümne päeva jooksul valimistest arvates.
+(4) Tööandja korraldab töökeskkonnavolinike valimisteks ettevõtte, ettevõtte struktuuriüksuse või vahetuse töötajate koosoleku, milles on töötajatel võimalik osaleda kas otse või lihtkirjalikult volitatud isiku kaudu. Valimised loetakse toimunuks, kui neis on osalenud vähemalt 50 protsenti ettevõtte, ettevõtte struktuuriüksuse või vahetuse töötajatest. Valimiste kord sätestatakse kollektiivlepingus või muus tööandja ja töötajate vahelises kirjalikus kokkuleppes.
 
 (5) Töökeskkonnavoliniku kohustused on:
 

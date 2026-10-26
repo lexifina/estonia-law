@@ -1,6 +1,6 @@
 # § 5¹. Andmete ja dokumentide esitamine ning andmete avaldamine
 
-(1) Lähetatud töötaja tööandja esitab Tööinspektsioonile lähetuse kohta järgmised andmed:
+(1) Lähetatud töötaja tööandja, välja arvatud jae- ja hulgikaubanduse ning finants- ja kindlustustegevuse valdkonnas tegutsev tööandja, esitab Tööinspektsioonile lähetuse kohta järgmised andmed:
 
 - 1) lähetatud töötaja tööandja nimi, isiku- või registrikood, tegevusala, elu- või asukoha ja sidevahendite andmed;
 
@@ -62,4 +62,4 @@
 
 (7) Lähetatud töötaja tööandja ei esita Tööinspektsioonile käesoleva paragrahvi lõikes 1 nimetatud andmeid, kui ta on need esitanud Politsei- ja Piirivalveametile välismaalaste seaduse alusel.
 
-(8) Tööinspektsioonil on õigus saada Politsei- ja Piirivalveametilt lähetatud töötaja kohta käesoleva paragrahvi lõikes 1 nimetatud andmeid.
+(8) Tööinspektsioonil on õigus saada Politsei- ja Piirivalveametilt lähetatud töötaja kohta käesoleva paragrahvi lõikes 1 nimetatud andmeid ning kodakondsuse andmeid.

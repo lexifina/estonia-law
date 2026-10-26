@@ -10,8 +10,10 @@
 
 - 2) õpilase ja üliõpilase tööle õppepraktikal;
 
-- 3) juriidilise isiku juhatuse või seda asendava juhtorgani liikme tööle;
+- 3) [Kehtetu]
 
 - 4) teenuse osutamise lepingu alusel töötava füüsilise isiku (edaspidi teenuseosutaja) tööle käesoleva seaduse § 12 lõigetes 4–9 ja § 24 lõikes 2 sätestatud ulatuses.
+
+(3¹) Käesolevat seadust, välja arvatud § 12 lõikeid 4–9, §-e 12²–12⁵ ja § 24 lõiget 2, ei kohaldata osaühingu suhtes, mille ainuosanik on ühtlasi selle osaühingu ainus juhatuse liige ja töötaja.
 
 (4) Käesolevas seaduses ettenähtud haldusmenetlusele kohaldatakse haldusmenetluse seadust, arvestades käesolevast seadusest tulenevaid erisusi.

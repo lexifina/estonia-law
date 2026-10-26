@@ -10,6 +10,8 @@ Sotsiaalmaksuga ei maksustata järgmisi käesoleva seaduse § 2 lõikes 1 nimeta
 
 - 3¹) [Kehtetu]
 
+- 3²) juhatuse või seda asendava organi liikmele makstud töötervishoiu ja tööohutuse seaduse §-des 12² ja 12³ sätestatud tingimustele vastavat hüvitist;
+
 - 4) Vabariigi Presidendi ametihüve seaduse § 3, Vabariigi Valitsuse seaduse § 31¹ ja välisteenistuse seaduse § 62 lõike 1 alusel tehtavaid väljamakseid;
 
 - 5) töölepingu seaduse §-des 66 ja 135 ning töötervishoiu ja tööohutuse seaduse § 10 lõikes 5 sätestatud täiendavate puhkusepäevade ja lapse toitmise vaheaegade eest makstavat töötasu hüvitist;

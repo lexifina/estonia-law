@@ -1,6 +1,6 @@
 # § 13³. Juhendamine ja väljaõpe
 
-(1) Tööandja juhendab töötajat enne tööle asumist. Juhendamise käigus tehakse eelkõige teatavaks:
+(1) Tööandja, võttes arvesse töötaja töö eripära ja ohtlikkust, juhendab töötajat ja korraldab talle enne tööle asumist väljaõppe ohutute töövõtete omandamiseks, tehes eelkõige teatavaks:
 
 - 1) ettevõtte töötervishoiu ja tööohutuse nõuded ning töökeskkonnavoliniku ja töökeskkonnaspetsialisti kontaktandmed;
 
@@ -20,7 +20,7 @@
 
 - 9) keskkonna saastamisest hoidumise juhised.
 
-(2) Tööandja korraldab töötajale töökohal väljaõppe ohutute töövõtete omandamiseks, võttes muu hulgas arvesse töötaja töö eripära ja ohtlikkust.
+(2) [Kehtetu]
 
 (3) Tööandja peab töötaja juhendamist ja väljaõpet vajalikus osas ja mahus kordama, kui:
 

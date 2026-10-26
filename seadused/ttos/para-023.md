@@ -28,4 +28,4 @@
 
 - 4) tööandja ja tema aadressi.
 
-(8) Tööinspektsioon edastab Terviseametile hiljemalt iga aasta 1. märtsiks kirjalikult eelmise aasta kutsehaigestumiste ja tööst põhjustatud haigestumiste statistilised andmed.
+(8) [Kehtetu]

@@ -6,15 +6,15 @@
 
 (3) Tööandja registreerib kõik tööõnnetused ja kutsehaigestumised ning teeb sellekohased andmed, sealhulgas uurimise tulemused, teatavaks kannatanule, töökeskkonnaspetsialistile, töökeskkonnanõukogule, töökeskkonnavolinikule ja teistele töötajate esindajatele.
 
-(4) Tööandja koostab kutsehaigestumise uurimise tulemuste kohta raporti ja esitab selle kirjalikult või töökeskkonna andmekogu kaudu Tööinspektsioonile ning kannatanule või tema huvide kaitsjale kirjalikult.
+(4) Tööandja koostab kutsehaigestumise uurimise tulemuste kohta raporti ja esitab selle kirjalikult või töökeskkonna andmekogu kaudu Tööinspektsioonile ning kannatanule või tema huvide kaitsjale.
 
-(4¹) Tööandja koostab tööõnnetuse uurimise tulemuste kohta raporti juhul, kui tööõnnetuse tagajärg on ajutine töövõimetus või surm. Tööandja koostab tööõnnetuse uurimise tulemuste kohta raporti töökeskkonna andmekogus või edastab selle kirjalikult Tööinspektsioonile ning esitab raporti kannatanule või tema huvide kaitsjale kirjalikult.
+(4¹) Tööandja koostab tööõnnetuse uurimise tulemuste kohta raporti juhul, kui tööõnnetuse tagajärg on ajutine töövõimetus või surm. Tööandja koostab tööõnnetuse uurimise tulemuste kohta raporti töökeskkonna andmekogus või kirjalikult ning esitab selle töökeskkonna andmekogu kaudu või kirjalikult Tööinspektsioonile ja kannatanule või tema huvide kaitsjale.
 
 (5) Tööinspektsioon uurib vajaduse korral tööõnnetusi ja kutsehaigestumisi.
 
-(6) Tööinspektsioon ei uuri tööõnnetust, millega seoses toimub kriminaalmenetlus.
+(6) [Kehtetu]
 
-(7) Pärast kriminaalmenetluse lõpetamist uurib Tööinspektsioon surmaga lõppenud tööõnnetusi, raske tervisekahjustusega lõppenud tööõnnetusi, mille puhul alustati kriminaalmenetlust töötervishoiu ja tööohutuse nõuete eiramise tõttu, ja vajaduse korral tööõnnetusi, mille puhul alustati kriminaalmenetlust ettevaatamatusest töötervishoiu ja tööohutuse nõuete eiramise tõttu.
+(7) [Kehtetu]
 
 (8) Tööinspektsioonil on õigus nõuda tööandjalt täiendavat uurimist ja tööõnnetuse või kutsehaigestumise raporti muutmist juhul, kui ta tuvastab, et uurimist ei ole tehtud või raport ei ole koostatud nõuetekohaselt.
 

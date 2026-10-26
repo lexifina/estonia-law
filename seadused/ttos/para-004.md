@@ -21,3 +21,13 @@
 (4⁵) Töökohale esitatavad töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus.
 
 (5) Tegevusalade töötervishoiu ja tööohutuse nõuded kehtestab Vabariigi Valitsus.
+
+(6) Tööandja paigutab tööohutuse tagamiseks ehitusplatsil ehitustööde tegemise ajaks nähtavale kohale ehitusobjekti eest vastutavate isikute ja ühisel ehitusplatsil tööohutuse eest vastutava koordinaatori nimed ja kontaktandmed.
+
+(7) Tööandjal ja Tööinspektsioonil on õigus asbestitöö suhtes kehtivate töötervishoiu ja tööohutuse nõuete täitmise tagamiseks töödelda järgmisi töötaja isikuandmeid:
+
+- 1) üldandmed;
+
+- 2) väljaõppe andmed;
+
+- 3) tervisekontrolli andmed.
