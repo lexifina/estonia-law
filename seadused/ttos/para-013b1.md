@@ -44,7 +44,7 @@
 
 (5) Sõltumata riskide hindamise tulemustest tuleb tervisekontroll korraldada öötöötajale ja töötajale, kes puutub kokku plii ja selle ühenditega ning asbestitolmuga.
 
-(6) Tööandja korraldab töötaja tervisekontrolli nelja kuu jooksul töötaja tööle asumisest arvates. Kui töötaja on viimase kuue kuu jooksul läbinud teise tööandja juures tervisekontrolli samade töökeskkonna ohutegurite ja sama töö laadi suhtes, võib tööandja korraldada tervisekontrolli töötaja esitatud tervisekontrolli otsuses märgitud ajal.
+(6) Tööandja korraldab töötaja tervisekontrolli kuue kuu jooksul töötaja tööle asumisest arvates. Kui töötaja on viimase kuue kuu jooksul läbinud teise tööandja juures tervisekontrolli samade töökeskkonna ohutegurite ja sama töö laadi suhtes, võib tööandja korraldada tervisekontrolli töötaja esitatud tervisekontrolli otsuses märgitud ajal.
 
 (7) Tööandja korraldab töötaja tervisekontrolli enne bioloogiliste ohutegurite, kantserogeenide, mutageenide, reproduktiivtoksiliste ainete, plii ja selle ühendite ning asbestitolmuga kokkupuute algust ja öötöötaja tervisekontrolli enne öötööle asumist.
 
@@ -56,7 +56,7 @@
 
 (11) Tööandja kannab töötervishoiuteenuse osutamisega seotud kulud. Töötajate tervisekontroll tehakse tööajal ja töötajale makstakse sellel ajal keskmist tööpäevatasu.
 
-(12) Käesoleva paragrahvi lõike 3 punktis 2 nimetatud ettevõtte töötervishoiu olukorra analüüsi korraldab tööandja regulaarselt vastavalt vajadusele, kuid vähemalt üks kord kolme aasta jooksul.
+(12) Tööandja, kelle ettevõttes töötab vähemalt kümme töötajat, korraldab käesoleva paragrahvi lõike 3 punktis 2 nimetatud analüüsi vähemalt üks kord kolme aasta jooksul. Töötajate arvu määramisel kohaldatakse töötajate usaldusisiku seaduse § 18 lõiget 2.
 
 (13) Tööandja rakendab töötervishoiuarsti ettepanekuid töökeskkonna ja töötingimuste parandamiseks ja töötajate tervise edendamiseks, kui sellega ei kaasne tööandjale ebaproportsionaalselt suuri kulusid. Tööandja lisab ettepanekud vajaduse korral riskianalüüsi tegevuskavasse.
 

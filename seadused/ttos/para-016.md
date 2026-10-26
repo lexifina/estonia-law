@@ -1,6 +1,6 @@
 # § 16. Töökeskkonnaspetsialist
 
-(1) Töökeskkonnaspetsialist on töökeskkonnaalaste teadmiste ja oskustega töötaja, keda tööandja on volitanud ettevõttes täitma töötervishoiu- ja tööohutusalaseid kohustusi.
+(1) Töökeskkonnaspetsialist on töökeskkonnaalaste teadmiste ja oskustega töötaja, kes täidab ettevõttes töötervishoiu- ja tööohutusalaseid kohustusi.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud töötaja puudumisel peab tööandja kasutama pädevat ettevõttevälist spetsialisti.
 
@@ -20,4 +20,4 @@
 
 (9) Tööandja võib ise täita töökeskkonnaspetsialisti kohustusi, kui tal on töökeskkonnaalased teadmised ja oskused.
 
-(10) Tööandja teavitab määratud töökeskkonnaspetsialistist Tööinspektsiooni töökeskkonna andmekogu kaudu või kirjalikku taasesitamist võimaldavas vormis kümne päeva jooksul määramisest arvates, esitades tema ees- ja perekonnanime, ametikoha ja kontaktandmed.
+(10) [Kehtetu]

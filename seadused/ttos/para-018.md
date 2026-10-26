@@ -2,7 +2,7 @@
 
 (1) Töökeskkonnanõukogu on tööandja ja töötajate esindajate koostöökogu, kus lahendatakse ettevõtte töötervishoiu ja tööohutusega seotud küsimusi.
 
-(2) Vähemalt 150 töötajaga ettevõttes moodustatakse tööandja algatusel töökeskkonnanõukogu, kus on võrdselt tööandja määratud esindajaid ja töötajate valitud esindajaid. Nõukogu liikmeid on vähemalt neli. Tööandja esindaja volituste kehtivusaja otsustab tööandja. Töötajate esindaja valitakse käesoleva seaduse § 17 lõikes 4 kehtestatud korras ja tema volituste kehtivusaja otsustab töötajate koosolek.
+(2) Ettevõttes moodustatakse tööandja algatusel või juhul, kui vähemalt kümme protsenti ettevõtte töötajatest avaldab selleks soovi, töökeskkonnanõukogu, kus on võrdselt tööandja määratud ja töötajate valitud esindajaid. Tööandja esindaja volituste kehtivusaja otsustab tööandja. Töötajate esindaja valitakse käesoleva seaduse § 17 lõikes 4 kehtestatud korras ja tema volituste kehtivusaja otsustab töötajate koosolek.
 
 (3) Sõltuvalt ettevõtte ohuteguritest ning ettevõttes asetleidnud tööõnnetuste ja kutsehaigusjuhtude arvust on Tööinspektsioonil õigus nõuda töökeskkonnanõukogu moodustamist ka alla 150 töötajaga ettevõttes.
 
@@ -18,7 +18,7 @@
 
 - 2) osaleb ettevõtte töötervishoiu ja tööohutuse arenduskava ning ettevõtte rekonstrueerimise, remondi, tehnoloogiliste uuenduste ja muude plaanide koostamisel;
 
-- 3) tutvub ettevõtte töökeskkonna sisekontrolli tulemustega ning vajaduse korral teeb ettepanekuid puuduste kõrvaldamiseks;
+- 3) kontrollib, kas tööandja täidab töötervishoiu ja tööohutuse nõudeid, ning vajaduse korral teeb ettepanekuid puuduste kõrvaldamiseks;
 
 - 4) analüüsib tööõnnetusi ning kutsehaigestumisi ja muid tööga seotud haigestumisi ning jälgib, et tööandja rakendab abinõusid nende ennetamiseks;
 

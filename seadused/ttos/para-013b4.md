@@ -24,7 +24,7 @@
 
 (6) Tööandja koostab riskianalüüsi kirjalikku taasesitamist võimaldavas vormis.
 
-(7) Tööandja koostab riskianalüüsi töökeskkonna andmekogus või edastab selle kirjalikku taasesitamist võimaldavas vormis Tööinspektsioonile.
+(7) Tööandja, kelle ettevõttes töötab vähemalt kümme töötajat, koostab riskianalüüsi töökeskkonna andmekogus või edastab selle kirjalikku taasesitamist võimaldavas vormis töökeskkonna andmekogusse. Töötajate arvu määramisel kohaldatakse töötajate usaldusisiku seaduse § 18 lõiget 2.
 
 (8) Riskianalüüse säilitatakse töökeskkonna andmekogus, välja arvatud juhul, kui tööandjal puudub kohustus riskianalüüsi andmekogusse lisada.
 

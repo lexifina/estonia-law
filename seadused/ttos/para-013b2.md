@@ -16,6 +16,10 @@
 
 - 7) tagama tervisekahjustuse saanud töötaja toimetamise vastavalt arsti korraldusele tervishoiuasutusse või koju.
 
+(1¹) Tööandja ei pea esmaabiandjat määrama, kui ettevõtte töötajad töötavad üksinda või kui ühises töökeskkonnas tegutsevad tööandjad lepivad kokku ühises esmaabikorralduses.
+
+(1²) Esmaabiandjat ei pea määrama tervishoiuteenuse osutaja.
+
 (2) Esmaabiandjale ei pea koolitust korraldama, kui esmaabiandja igapäevane töö eeldab erakorralise meditsiini, anestesioloogia, intensiivravi või kiirabi teenuse osutamist.
 
 (3) Esmaabiandja täidab järgmisi ülesandeid:

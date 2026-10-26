@@ -14,6 +14,6 @@
 
 - 2) teostama järelevalvet tööõnnetuste uurimise ning tööõnnetuste ja kutsehaiguste ennetamise abinõude rakendamise üle;
 
-- 3) kontrollima vajaduse korral uue või rekonstrueeritud ehitise töötingimuste vastavust kehtestatud nõuetele;
+- 3) [Kehtetu]
 
 - 4) peatama töötaja või teiste isikute elule ohtliku töö tegemise ning keelama eluohtliku töövahendi kasutamise.

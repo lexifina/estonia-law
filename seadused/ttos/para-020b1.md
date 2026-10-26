@@ -4,7 +4,7 @@ Terviseamet:
 
 - 1) osaleb töötervishoiuprogrammide väljatöötamises ja korraldab nende elluviimist;
 
-- 2) analüüsib andmeid töötajate kutsehaigestumise ja tööst põhjustatud haigestumise kohta;
+- 2) [Kehtetu]
 
 - 3) korraldab töötervishoiuspetsialistide täienduskoolitust.
 

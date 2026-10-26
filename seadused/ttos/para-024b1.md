@@ -34,16 +34,16 @@
 
 (4¹) Soolise palgalõhe näitajaid andmekogus ei säilitata.
 
-(5) Töökeskkonna andmekogu asutab ja põhimääruse kehtestab valdkonna eest vastutav minister määrusega, milles sätestatakse:
+(5) Töökeskkonna andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega, milles sätestatakse:
 
-- 1) volitatud töötlejad ja nende ülesanded;
+- 1) vastutava ja volitatud töötleja ülesanded;
 
-- 2) andmeandjad, kogutavate andmete täpsem koosseis ja nende andmekogusse kandmise kord;
+- 2) andmeandjad, kogutavate andmete täpne koosseis ja nende andmekogusse kandmise kord;
 
 - 3) andmetele juurdepääsu ja andmete väljastamise kord;
 
-- 4) andmete säilitamise täpsem kord;
+- 4) andmete säilitamise täpsed tähtajad ja kord;
 
 - 5) muud korraldusküsimused.
 
-(6) Töökeskkonna andmekogu andmed ei ole avalikud.
+(6) [Kehtetu]
