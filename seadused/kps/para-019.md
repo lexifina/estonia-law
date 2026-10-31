@@ -18,7 +18,7 @@
 
 (3) Kalapüügi hindamisel eripüügiks arvestab Regionaal- ja Põllumajandusministeerium püütavate kalaliikide puhul:
 
-- 1) rahvusvahelisest õigusest või ELi õigusest tulenevaid kitsendusi;
+- 1) rahvusvahelisest õigusest või Euroopa Liidu õigusest tulenevaid kitsendusi;
 
 - 2) püügi põhjendatust, harrastuspüügivõistlusel ka püügi ulatust ning seda, kas püügi eesmärki on võimalik saavutada muul viisil.
 

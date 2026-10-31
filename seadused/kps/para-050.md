@@ -6,4 +6,4 @@
 
 (1²) Käesoleva paragrahvi lõigetes 1 ja 1¹ nimetatud püügivõimalusi ei jaotata taotlejate vahel, kellele ei või asjaomaseks aastaks kalapüügiluba anda.
 
-(2) Veeala käesoleva paragrahvi lõike 1 tähenduses on veekogu või selle piiritletud osa, kus püügivõimalused on kehtestatud käesoleva seaduse §-de 45 ja 46 alusel, või ELi määruses nimetatud piirkond, kus püügivõimalused on kehtestatud ELi määrusega.
+(2) Veeala käesoleva paragrahvi lõike 1 tähenduses on veekogu või selle piiritletud osa, kus püügivõimalused on kehtestatud käesoleva seaduse §-de 45 ja 46 alusel, või Euroopa Liidu määruses nimetatud piirkond, kus püügivõimalused on kehtestatud Euroopa Liidu määrusega.
