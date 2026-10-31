@@ -8,6 +8,8 @@
 
 - 3) Euroopa Parlamendi ja nõukogu määruses (EL) nr 1379/2013 kalapüügi- ja vesiviljelustoodete turu ühise korralduse kohta, millega muudetakse nõukogu määruseid (EÜ) nr 1184/2006 ja (EÜ) nr 1224/2009 ning tunnistatakse kehtetuks nõukogu määrus (EÜ) nr 104/2000 (ELT L 354, 28.12.2013, lk 1–21), sätestatud alusel ja korras rakendatavad turukorraldusabinõud;
 
+- 3¹) nõukogu määruses (EÜ) nr 1224/2009, millega luuakse ühenduse kontrollisüsteem ühise kalanduspoliitika eeskirjade järgimise tagamiseks, muudetakse määrusi (EÜ) nr 847/96, (EÜ) nr 2371/2002, (EÜ) nr 811/2004, (EÜ) nr 768/2005, (EÜ) nr 2115/2005, (EÜ) nr 2166/2005, (EÜ) nr 388/2006, (EÜ) nr 509/2007, (EÜ) nr 676/2007, (EÜ) nr 1098/2007, (EÜ) nr 1300/2008, (EÜ) nr 1342/2008 ning tunnistatakse kehtetuks määrused (EMÜ) nr 2847/93, (EÜ) nr 1627/94 ja (EÜ) nr 1966/2006 (ELT L 343, 22.12.2009, lk 1–50), sätestatud kalapüügi- ja vesiviljelustoodete partii jälgitavuse nõuded;
+
 - 4) kalamajanduslik riigiabi ja kalamajanduslik vähese tähtsusega abi, mida antakse kooskõlas asjakohaste Euroopa Liidu õigusaktide või suunistega;
 
 - 5) muu kalamajanduslik abi.

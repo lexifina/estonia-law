@@ -1,7 +1,11 @@
-# § 69. Satelliitjälgimissüsteem
+# § 69. Asukoha jälgimine ja kalapüügi seirekeskus
 
-(1) Merel kalapüügiks kasutatav Eesti kalalaev peab olema varustatud satelliitsidel põhineva laevade jälgimise autonoomse süsteemiga (edaspidi satelliitjälgimissüsteem) kooskõlas nõukogu määruse (EÜ) nr 1224/2009 artikli 9 lõikega 2 ning edastama satelliitjälgimissüsteemi kaudu andmeid komisjoni rakendusmääruse (EL) nr 404/2011 artikli 19 lõikes 1 sätestatu kohaselt. Satelliitjälgimissüsteemiga ei pea olema varustatud kaluri kalapüügiloa alusel püüdev kalalaev, mis vastab nõukogu määruse (EÜ) nr 1224/2009 artikli 9 lõikes 5 sätestatud tingimustele.
+(1) Merel kalapüügiks kasutatav kalalaev ning Peipsi, Lämmi- ja Pihkva järvel kalapüügiks kasutatav mootoriga kalalaev peab olema varustatud nõukogu määruse (EÜ) nr 1224/2009 artiklis 9 sätestatud laevaseireseadmega.
 
-(2) Nõukogu määruse (EÜ) nr 1224/2009 artikli 9 lõikes 7 nimetatud Eesti kalalaevade jälgimise keskus asub Keskkonnaametis.
+(2) Peipsi, Lämmi- ja Pihkva järvel jääkatte olemasolul kutseliseks kalapüügiks kasutatav mootoriga sõiduk peab olema varustatud asukoha jälgimise seadmega.
 
-(3) Satelliitjälgimissüsteemi kaudu andmete esitamise sageduse ja korra ning nõuded satelliitjälgimisseadme kohta kehtestab valdkonna eest vastutav minister määrusega.
+(3) Valdkonna eest vastutav minister võib määrusega kehtestada käesoleva paragrahvi lõigetes 1 ja 2 nimetatud seadmete tehnilised nõuded ning seadmete kaudu edastatavate andmete koosseisu ja andmete esitamise nõuded.
+
+(4) Nõukogu määruse (EÜ) nr 1224/2009 artiklis 9a nimetatud Eesti kalapüügi seirekeskus asub Keskkonnaametis.
+
+(5) Nõukogu määruse (EÜ) nr 1224/2009 artiklis 109 nimetatud ülesannet täidab Keskkonnaamet.

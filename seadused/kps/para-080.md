@@ -1,6 +1,6 @@
 # § 80. Püügivahendite ja veekogus kalade püügijärgseks hoidmiseks mõeldud vahendite tähistamise, märgistamise ja asukoha kindlaks määramise nõuete rikkumine
 
-(1) Nõuetekohaselt tähistamata või märgistamata püügivahendiga kalapüügi eest –
+(1) Nõuetekohaselt tähistamata või märgistamata püügivahendiga kalapüügi eest, kui puudub käesoleva seaduse §-s 88¹ või 88² sätestatud väärteokoosseis, –
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 
@@ -8,7 +8,7 @@ karistatakse rahatrahviga kuni 100 trahviühikut.
 
 karistatakse rahatrahviga kuni 6400 eurot.
 
-(3) Nõuetekohaselt tähistamata, märgistamata või kindlaks määramata asukohaga seisevpüünistega kalapüügi eest või nõuetekohaselt tähistamata, märgistamata või kindlaks määramata asukohaga veekogus kalade püügijärgseks hoidmiseks mõeldud vahendites kala hoidmise eest –
+(3) Nõuetekohaselt tähistamata, märgistamata või kindlaks määramata asukohaga seisevpüünistega kalapüügi eest või nõuetekohaselt tähistamata, märgistamata või kindlaks määramata asukohaga veekogus kalade püügijärgseks hoidmiseks mõeldud vahendites kala hoidmise eest, kui puudub käesoleva seaduse §-s 88¹ või 88² sätestatud väärteokoosseis, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

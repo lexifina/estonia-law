@@ -35,3 +35,5 @@
 (10) Vähem kui kümne nakke- või raamvõrgu kasutamiseks antakse kalapüügiluba, kui lisaks nakke- või raamvõrgule on ettevõtjal võimalus püüda kala ka kastmõrraga või vähemalt kahe ääre- või avaveemõrraga. Peipsi, Lämmi- ja Pihkva järvel vähem kui kümne nakke- või raamvõrgu kasutamiseks kalapüügiluba ei anta.
 
 (11) Kutselisele kalurile, kes on väikesaare püsielanik, võib anda kalapüügiloa viie või enama nakke- või raamvõrgu kasutamiseks.
+
+(12) Käesoleva seaduse § 43 punktis 2 või 7 nimetatud asjaolu ilmnemisel võib anda kalapüügiloa kõrvaltingimusega, mille kohaselt jõustub kalapüügiluba kalalaevatunnistuse kehtima hakkamisel.

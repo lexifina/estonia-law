@@ -1,8 +1,12 @@
-# § 77. Kalapüügiga seotud andmete esitamise korra rikkumine
+# § 77. Kalapüügiga seotud andmete esitamise nõuete rikkumine ja valeandmete esitamine
 
 (1) [Kehtetu]
 
-(2) Kutselise kalapüügiga seotud andmete esitamise korra rikkumise eest –
+(1¹) Harrastuskalapüügi andmete esitamise nõuete rikkumise eest –
+
+karistatakse rahatrahviga kuni 100 trahviühikut.
+
+(2) Kutselise kalapüügiga seotud andmete esitamise nõuete rikkumise eest või valeandmete esitamise eest, kui puudub käesoleva seaduse §-s 88¹ või 88² sätestatud väärteokoosseis, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

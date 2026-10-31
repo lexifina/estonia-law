@@ -14,7 +14,7 @@ Kalalaeva registrisse kandmisest keeldutakse, kui esineb vähemalt üks järgmis
 
 - 6) kalalaev ei vasta õigusaktides kehtestatud nõuetele;
 
-- 7) kalalaev ei ole varustatud laeva asukoha jälgimist võimaldava GPS- või muu satelliitjälgimissüsteemiga, kui see on nõutav;
+- 7) kalalaev ei ole varustatud laeva asukoha jälgimist võimaldava laevaseireseadmega, kui see on nõutav;
 
 - 8) kalalaeva kasutamisel on rikutud rahvusvahelisi või teise riigi kalapüüki reguleerivaid õigusakte ja laev on kantud rahvusvahelise kalandusorganisatsiooni ebaseaduslikku püüki teostanud laevade loetellu või kehtib teise riigi määratud karistus laeva ebasihipärase kasutamise eest, mis ei luba nimetatud laevaga karistuse kehtivuse ajal kala püüda;
 
