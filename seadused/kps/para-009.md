@@ -16,4 +16,4 @@
 
 - 6) saagis kalaliikide ja alamõõdulise kala osakaalu määramise metoodika.
 
-(3) Rahvusvahelisest lepingust tulenevad kalapüügi nõuded ja piirangud väljaspool Eesti Vabariigi jurisdiktsiooni oleval veealal Eesti merelaevatunnistusega laevale, kui seda ei reguleeri ELi õigusaktid või rahvusvahelised lepingud, kehtestab Vabariigi Valitsus määrusega.
+(3) Rahvusvahelisest lepingust tulenevad kalapüügi nõuded ja piirangud väljaspool Eesti Vabariigi jurisdiktsiooni oleval veealal Eesti merelaevatunnistusega laevale, kui seda ei reguleeri Euroopa Liidu õigusaktid või rahvusvahelised lepingud, kehtestab Vabariigi Valitsus määrusega.
