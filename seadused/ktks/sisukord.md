@@ -2,7 +2,7 @@
 
 1. peatükk Üldsätted
 
-2. peatükk Turustusnormid ja tarbijate teavitamine
+2. peatükk Turustusnormid, kalapüügi- ja vesiviljelustoodete partii jälgitavuse nõuded ning tarbijate teavitamine
 
 3. peatükk Tootjaorganisatsioonid
 

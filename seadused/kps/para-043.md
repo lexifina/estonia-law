@@ -2,9 +2,11 @@
 
 Kutselise kalapüügi loa andmisest keeldutakse, kui esineb vähemalt üks järgmistest põhjustest:
 
-- 1) loa taotlejal või taotluses nimetatud kaluril on rohkem kui üks kehtiv karistus väärteo või kuriteo eest, mida on kohaldatud seoses käesoleva seaduse § 71 lõikes 1 nimetatud kalapüüginõuete tõsise rikkumisega;
+- 1) loa taotlejal või taotluses nimetatud kaluril või kaptenil on rohkem kui üks kehtiv karistus väärteo või kuriteo eest, mida on kohaldatud seoses käesoleva seaduse § 71 lõikes 1 nimetatud kalapüüginõuete tõsise rikkumisega;
 
-- 2) loa taotleja või loa taotleja kalalaev ei vasta ELi õigusaktides kehtestatud nõuetele;
+- 1¹) loa taotleja või loa taotluses nimetatud kaluri või kapteni suhtes kohaldatakse nõukogu määruse (EÜ) nr 1224/2009 artikli 92 lõike 6 kolmandas lauses sätestatut;
+
+- 2) loa taotleja või loa taotluses nimetatud kalalaev, kapten või kalur ei vasta Euroopa Liidu õigusaktides kehtestatud nõuetele;
 
 - 3) kalapüüginõuete rikkumise tõttu kalalaeva kalapüügiloa kehtetuks tunnistamisest on möödunud vähem kui aasta;
 
@@ -16,6 +18,6 @@ Kutselise kalapüügi loa andmisest keeldutakse, kui esineb vähemalt üks järg
 
 - 7) selle kalalaeva kalalaevatunnistus, mille märkimist loale taotletakse, on kehtetuks tunnistatud või selle kehtivus on peatatud või tunnistus puudub;
 
-- 8) luba taotletakse tingimustel, mis ei vasta kalalaevastiku segmendile, kuhu taotlusele märgitud kalalaev on riiklikus registris kantud;
+- 8) luba taotletakse tingimustel, mis ei vasta kalalaevastiku segmendile, kuhu taotlusele märgitud kalalaev on riiklikus registris kantud.
 
-- 9) kalalaeva kalapüügiloa taotluses nimetatud kaptenil on rohkem kui üks kehtiv karistus väärteo või kuriteo eest, mida on kohaldatud seoses käesoleva seaduse § 71 lõikes 1 nimetatud kalapüüginõuete tõsise rikkumisega.
+- 9) [Kehtetu]

@@ -14,7 +14,7 @@
 
 - 6) kalapüüki käesolevas seaduses või selle alusel kehtestatud õigusaktis püügivahendi või kalalaeva kohta sätestatud nõudeid ja piiranguid eirates;
 
-- 7) sellise kala müümist, ostmist või käitlemist, mille päritolu ei ole tõendatav, välja arvatud käesoleva seaduse § 13 lõikes 6 sätestatud juhtudel;
+- 7) sellise kala müümist, ostmist või käitlemist, mille päritolu ei ole tõendatav, välja arvatud käesoleva seaduse § 13 lõigetes 2 ja 3 sätestatud juhtudel;
 
 - 8) alamõõdulise kala müümist, ostmist või käitlemist, välja arvatud kaaspüügi tingimustel püütud alamõõdulise kala transport ja käesoleva seaduse § 10 lõikes 9 sätestatud erand;
 

@@ -22,11 +22,11 @@
 
 - 10) tööandjal käesoleva seaduse § 5 lõike 2 punktides 3–5² nimetatud juhtudel isiku tööle või teenistusse võtmisel seadusega sätestatud nõuetele vastavuse kontrollimiseks;
 
-- 11) Põllumajanduse Registrite ja Informatsiooni Ametil ja Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduses nimetatud riigi sihtasutusel sama seaduse § 2 lõikes 1 nimetatud abinõude rakendamise ning eelnimetatud seaduse alusel riikliku järelevalve teostamise eesmärgil;
+- 11) Regionaal- ja Põllumajandusministeeriumil, Põllumajanduse Registrite ja Informatsiooni Ametil ja Euroopa Liidu ühise põllumajanduspoliitika rakendamise seaduses nimetatud riigi sihtasutusel sama seaduse § 2 lõikes 1 nimetatud abinõude rakendamise ning eelnimetatud seaduse alusel riikliku järelevalve teostamise eesmärgil;
 
 - 12) Kaitseliidu liikmeks asuda soovija ja liikme Kaitseliidu seaduse ning relvaseaduse nõuetele vastavuse kontrollimiseks;
 
-- 13) Maaeluministeeriumil ning Põllumajanduse Registrite ja Informatsiooni Ametil kalandusturu korraldamise seaduse § 2 lõikes 1 nimetatud kalandusturu korraldamise abinõude rakendamise ning riikliku järelevalve teostamise eesmärgil;
+- 13) Regionaal- ja Põllumajandusministeeriumil, Põllumajanduse Registrite ja Informatsiooni Ametil ning kalandusturu korraldamise seaduses nimetatud riigi sihtasutusel sama seaduse § 2 lõikes 1 nimetatud kalandusturu korraldamise abinõude rakendamise ning riikliku järelevalve teostamise eesmärgil;
 
 - 14) Haridus- ja Teadusministeeriumil välisriigi kutsekvalifikatsiooni tunnustamise seaduses sätestatud hoiatusmehhanismi rakendamiseks;
 
@@ -40,7 +40,9 @@
 
 - 19) Konkurentsiametil konkurentsiseaduse 7². peatükis sätestatud uurimismeetmete kohaldamiseks;
 
-- 20) kohtuvälisel menetlejal atmosfääriõhu kaitse seaduse § 236¹, 238, 240¹, 244 või 244¹ kohaselt alustatud väärteomenetluses nimetatud korduvuse kontrollimiseks, kui karistusandmete registrisse kandmisest ei ole möödunud rohkem kui viis aastat.
+- 20) kohtuvälisel menetlejal atmosfääriõhu kaitse seaduse § 236¹, 238, 240¹, 244 või 244¹ kohaselt alustatud väärteomenetluses nimetatud korduvuse kontrollimiseks, kui karistusandmete registrisse kandmisest ei ole möödunud rohkem kui viis aastat;
+
+- 21) Keskkonnaametil kalapüügiseaduse § 88² järgi alustatud väärteomenetluses nimetatud korduvuse kontrollimiseks.
 
 (2) Registri arhiivis asuvaid andmeid väljastatakse päringu alusel, milles on märgitud käesoleva seaduse § 15 lõikes 2 loetletud andmed ning viide andmete saamise õiguslikule alusele.
 

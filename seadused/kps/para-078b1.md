@@ -1,6 +1,6 @@
-# § 78¹. Tõendi varjamine, rikkumine ja kõrvaldamine ning laeva tähistuse, nime või registreerimisnumbri võltsimine ja varjamine
+# § 78¹. Tõendi varjamine, rikkumine ja kõrvaldamine
 
-(1) Tõendi varjamise, rikkumise või kõrvaldamise, samuti laeva tähistuse, nime või registreerimisnumbri võltsimise või varjamise eest riiklikus järelevalvemenetluses või väärteomenetluses, –
+(1) Tõendi varjamise, rikkumise või kõrvaldamise eest riiklikus järelevalvemenetluses või väärteomenetluses, kui puudub käesoleva seaduse §-s 88¹ või 88² sätestatud väärteokoosseis, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

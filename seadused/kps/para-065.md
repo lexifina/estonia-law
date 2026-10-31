@@ -4,7 +4,9 @@
 
 - 1) teostada püügile asetatud püügivahendite läbivaatust ilma korrakaitseseaduse § 49 lõikes 2 nimetatud isikute juuresolekuta;
 
-- 2) eemaldada korrakaitseseaduse §-s 52 sätestatud korras paiknemiskohast ja võtta vallasasjana hoiule koos kalaga kalapüügivahendi, mis peab olema õigusakti kohaselt selle omaniku kindlakstegemist võimaldaval viisil märgistatud, kuid millel märgistus puudub või mis ei võimalda kuuluvust tuvastada.
+- 2) eemaldada korrakaitseseaduse §-s 52 sätestatud korras paiknemiskohast ja võtta vallasasjana hoiule koos kalaga kalapüügivahendi, mis peab olema õigusakti kohaselt selle omaniku kindlakstegemist võimaldaval viisil märgistatud, kuid millel märgistus puudub või mis ei võimalda kuuluvust tuvastada;
+
+- 3) suunata kalalaeva sadamasse, kui see on vajalik käesoleva seaduse § 71 lõikes 1 sätestatud korrarikkumise kõrvaldamiseks või sellise korrarikkumise ohu väljaselgitamiseks või tõrjumiseks.
 
 (2) Tähistatud kinnisasjale võib Keskkonnaamet lisaks korrakaitseseaduse §-s 50 sätestatule vahetut sundi kohaldamata siseneda valdaja või muu õigustatud isiku juuresolekuta, kui:
 

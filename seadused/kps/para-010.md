@@ -1,8 +1,8 @@
 # § 10. Keelatud tegevus, püügiviisid ja -vahendid
 
-(1) Keelatud on püüda kala, kelle pikkus on väiksem kalapüügieeskirjaga sätestatud alammõõdust, välja arvatud käesoleva seaduse alusel kehtestatud õigusaktiga või ELi määrusega sätestatud kaaspüügi tingimustel (edaspidi kaaspüügi tingimused).
+(1) Keelatud on püüda kala, kelle pikkus on väiksem kalapüügieeskirjaga sätestatud alammõõdust, välja arvatud käesoleva seaduse alusel kehtestatud õigusaktiga või Euroopa Liidu määrusega sätestatud kaaspüügi tingimustel (edaspidi kaaspüügi tingimused).
 
-(2) Keelatud on püüda kala käesolevas seaduses või selle alusel kehtestatud õigusaktis või ELi õigusaktis või rahvusvahelise lepingu alusel sätestatud keeluajal, -alal või püügivõimalust eirates, välja arvatud käesoleva seaduse § 19 lõike 4 alusel lubatud eriotstarbelisel kalapüügil (edaspidi eripüük) või kaaspüügi tingimustel.
+(2) Keelatud on püüda kala käesolevas seaduses või selle alusel kehtestatud õigusaktis või Euroopa Liidu õigusaktis või rahvusvahelise lepingu alusel sätestatud keeluajal, -alal või püügivõimalust eirates, välja arvatud käesoleva seaduse § 19 lõike 4 alusel lubatud eriotstarbelisel kalapüügil (edaspidi eripüük) või kaaspüügi tingimustel.
 
 (3) Keelatud on koguda veetaimi käesolevas seaduses loetlemata ja kalapüügieeskirjas kirjeldamata püügivahendiga ning käesoleva seaduse alusel kehtestatud õigusaktis sätestatud püügivõimalust eirates.
 
@@ -20,11 +20,11 @@
 
 (8) Keelatud on:
 
-- 1) müüa, osta või käidelda kala, kes on püütud veekogust ajal, mil selle püüdmine on keelatud, välja arvatud juhtumid, kui kala on püütud eripüügil keskkonnatasude seaduse §-s 57 sätestatud eesmärgil, kaaspüügi tingimustel või kui kala ostab füüsiline isik oma tarbeks ühe ööpäeva jooksul nõukogu määruse (EÜ) nr 1224/2009 artikli 65 lõikes 2 nimetatud koguses;
+- 1) müüa, osta või käidelda kala, kes on püütud veekogust ajal, mil selle püüdmine on keelatud, välja arvatud juhtumid, kui kala on püütud eripüügil keskkonnatasude seaduse §-s 57 sätestatud eesmärgil, kaaspüügi tingimustel või kui merest püütud kala ostab füüsiline isik oma tarbeks ühe ööpäeva jooksul nõukogu määruse (EÜ) nr 1224/2009 artiklis 65 nimetatud koguses või kui muust veekogust püütud kala ostab füüsiline isik oma tarbeks ühe ööpäeva jooksul kuni 30 kilogrammi;
 
 - 2) müüa, osta või käidelda alamõõdulist kala, välja arvatud kaaspüügi tingimustel püütud alamõõdulise kala transport;
 
-- 3) müüa, osta või käidelda kala, mille päritolu ei ole tõendatav, välja arvatud kui kala ostab füüsiline isik oma tarbeks ühe ööpäeva jooksul nõukogu määruse (EÜ) nr 1224/2009 artikli 65 lõikes 2 nimetatud koguses;
+- 3) müüa, osta või käidelda kala, mille päritolu ei ole tõendatav, välja arvatud juhtumid, kui merest püütud kala ostab füüsiline isik oma tarbeks ühe ööpäeva jooksul nõukogu määruse (EÜ) nr 1224/2009 artiklis 65 nimetatud koguses või kui muust veekogust püütud kala ostab füüsiline isik oma tarbeks ühe ööpäeva jooksul kuni 30 kilogrammi;
 
 - 4) müüa või osta harrastuskalapüügil või õngepüügil püütud kala;
 
@@ -32,10 +32,12 @@
 
 - 6) töödelda veekogul või vahetult selle rannal või kaldal harrastuskalapüügil või õngepüügil püütud kala, kui selle kalaliigi kohta on käesoleva seaduse § 9 lõike 2 punkti 2 alusel kehtestatud alammõõt ja töötlemine ei võimalda tuvastada püütud kala pikkust.
 
-(9) Erandina käesoleva paragrahvi lõike 8 punktist 2 on lubatud keskkonnatasude seaduse §-s 57 sätestatud eesmärgil eripüügil püütud alamõõdulise kala ja merest püütud käesoleva paragrahvi lõike 4 punktis 1 viidatud liiki kuuluva alamõõdulise kala mitteinimtoiduks ostmine, müümine, transport ja hoidmine.
+(9) Keskkonnatasude seaduse §-s 57 sätestatud eesmärgil on lubatud eripüügil püütud alamõõdulist kala ja merest püütud käesoleva paragrahvi lõike 4 punktis 1 viidatud liiki kuuluvat alamõõdulist kala mitteinimtoiduks osta, müüa, transportida ja hoida.
 
-(10) Keelatud on abistada neid laevu, merel kala nendelt laevadelt ümber laadida või osaleda ühises püügitegevuses nende laevadega, mis on nõukogu määruse (EÜ) nr 1005/2008, millega luuakse ühenduse süsteem ebaseadusliku, teatamata ja reguleerimata kalapüügi vältimiseks, ärahoidmiseks ja lõpetamiseks ning muudetakse määrusi (EMÜ) nr 2847/93, (EÜ) nr 1936/2001 ja (EÜ) nr 601/2004 ning tunnistatakse kehtetuks määrused (EÜ) nr 1093/94 ja (EÜ) nr 1447/1999 (ELT L 286, 29.10.2008, lk 1–32), artiklite 27 ja 30 kohaselt kantud ebaseadusliku, teatamata ja reguleerimata kalapüügiga tegelevate laevade ELi nimekirja.
+(10) Keelatud on abistada neid laevu, merel kala nendelt laevadelt ümber laadida või osaleda ühises püügitegevuses nende laevadega, mis on nõukogu määruse (EÜ) nr 1005/2008, millega luuakse ühenduse süsteem ebaseadusliku, teatamata ja reguleerimata kalapüügi vältimiseks, ärahoidmiseks ja lõpetamiseks ning muudetakse määrusi (EMÜ) nr 2847/93, (EÜ) nr 1936/2001 ja (EÜ) nr 601/2004 ning tunnistatakse kehtetuks määrused (EÜ) nr 1093/94 ja (EÜ) nr 1447/1999 (ELT L 286, 29.10.2008, lk 1–32), artiklite 27 ja 30 kohaselt kantud ebaseadusliku, teatamata ja reguleerimata kalapüügiga tegelevate laevade Euroopa Liidu nimekirja.
 
-(11) Eesti Vabariigi äriregistris registreeritud ettevõtjal on keelatud kasutada kalapüügil laeva, mis on nõukogu määruse (EÜ) nr 1005/2008 artiklite 27 ja 30 kohaselt kantud ebaseadusliku, teatamata ja reguleerimata kalapüügiga tegelevate laevade ELi nimekirja.
+(11) Eesti Vabariigi äriregistris registreeritud ettevõtjal on keelatud kasutada kalapüügil laeva, mis on nõukogu määruse (EÜ) nr 1005/2008 artiklite 27 ja 30 kohaselt kantud ebaseadusliku, teatamata ja reguleerimata kalapüügiga tegelevate laevade Euroopa Liidu nimekirja.
 
-(12) Kutselise kalapüügi luba omaval isikul on keelatud müüa tema püütud kala otse füüsilisele isikule oma tarbeks ühe ööpäeva jooksul suuremas koguses, kui sätestab nõukogu määruse (EÜ) nr 1224/2009 artikli 65 lõige 2.
+(12) Kutselise kalapüügi luba omaval isikul on keelatud müüa merest püütud kala otse füüsilisele isikule oma tarbeks ühe ööpäeva jooksul suuremas koguses, kui sätestab nõukogu määruse (EÜ) nr 1224/2009 artikkel 65.
+
+(13) Kutselise kalapüügi luba omaval isikul on keelatud müüa muust kui käesoleva paragrahvi lõikes 12 sätestatud veekogust püütud kala otse füüsilisele isikule oma tarbeks ühe ööpäeva jooksul rohkem kui 30 kilogrammi.

@@ -6,4 +6,4 @@
 
 (3) Kalalaeva kalapüügiloa annab Põllumajandus- ja Toiduamet.
 
-(4) Ettevõtja võib asendada temale antud kalalaeva kalapüügiloas nimetatud kalalaeva teise tema õiguspärases valduses oleva Eesti merelaevatunnistust või väikelaeva registreerimistunnistust ja kalalaevatunnistust omava kalalaevaga, esitades kalapüügiloa andjale kirjaliku taotluse loa tingimuste muutmiseks. Muudetud tingimustega kalapüügiluba antakse ettevõtjale kahe nädala jooksul taotluse saamisest arvates.
+(4) Ettevõtja võib asendada temale antud kalalaeva kalapüügiloas nimetatud kalalaeva teise tema õiguspärases valduses oleva Eesti merelaevatunnistust või väikelaeva registreerimistunnistust ja kalalaevatunnistust omava kalalaevaga, esitades kalapüügiloa andjale kirjaliku taotluse loa tingimuste muutmiseks. Muudetud tingimustega kalapüügiluba antakse ettevõtjale viie tööpäeva jooksul taotluse saamisest arvates.

@@ -4,7 +4,7 @@
 
 karistatakse rahatrahviga kuni 100 trahviühikut.
 
-(2) Püütud kala või veetaime vette tagasi heitmise keelu rikkumise eest kutselisel kalapüügil –
+(2) Püütud kala või veetaime vette tagasi heitmise keelu rikkumise eest kutselisel kalapüügil, kui puudub käesoleva seaduse §-s 88¹ või 88² sätestatud väärteokoosseis, –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 
