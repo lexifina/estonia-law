@@ -6,4 +6,4 @@
 
 (2¹) Väärteotoimikut ja väärteoasja kohtutoimikut võib pidada ka täielikult või osaliselt digitaalsena.
 
-(3) Toimiku kohta kohaldatakse lisaks käesolevas seadustikus sätestatule ka kriminaalmenetluse seadustiku § 160¹ lõigetes 5, 6 ja 7 sätestatut.
+(3) Toimiku kohta kohaldatakse lisaks käesolevas seadustikus sätestatule ka kriminaalmenetluse seadustiku § 160¹ lõigetes 5, 6 ja 7 ning §-s 160⁵ sätestatut.

@@ -34,7 +34,7 @@
 
 - 14) tsiviilasjas tehtud Eesti kohtulahendite ja muude täitedokumentide tunnustamiseks ja täitmiseks Euroopa Liidu liikmesriigis Euroopa Parlamendi ja nõukogu määruste kohaselt tõendite või kinnituste väljastamine;
 
-- 15) kannatanu varalise kahju hüvitamise tsiviilhagi läbivaatamine kriminaalmenetluses, samuti tsiviilkohtumenetluses, kui tsiviilhagi jäeti kriminaalmenetluses läbi vaatamata kriminaalmenetluse seadustiku § 244¹ alusel.
+- 15) kannatanu varalise kahju hüvitamise tsiviilhagi läbivaatamine kriminaalmenetluses, samuti tsiviilkohtumenetluses, kui tsiviilhagi jäeti kriminaalmenetluses läbi vaatamata kriminaalmenetluse seadustiku § 235², 244¹ või 263¹ alusel.
 
 (2) Riigilõivu tasumisest on vabastatud:
 
