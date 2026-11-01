@@ -1,6 +1,6 @@
 # § 43¹. Väljamakse isikule, kellel ei ole veel õigust kohustuslikule kogumispensionile
 
-(1) Isikul, kellel ei ole käesoleva seaduse § 40 lõike 1 kohaselt veel õigust kohustuslikule kogumispensionile, on õigus nõuda kõigi osakute tagasivõtmist ning neile vastava summa ja kõigil pensioni investeerimiskontodel oleva raha väljamaksmist käesolevas paragrahvis sätestatud tingimustel. Käesolevas lõikes sätestatud õigust saab isik kasutada kuni kaks korda.
+(1) Isikul, kellel ei ole käesoleva seaduse § 40 lõike 1 kohaselt veel õigust kohustuslikule kogumispensionile, on üks kord õigus nõuda kõigi osakute tagasivõtmist ning neile vastava summa ja kõigil pensioni investeerimiskontodel oleva raha väljamaksmist käesolevas paragrahvis sätestatud tingimustel.
 
 (2) Pensionifondi osakud võetakse tagasi ning neile vastav summa ja pensioni investeerimiskontodel olev raha makstakse välja jaanuaris, mais või septembris. Väljamakse tehakse hiljemalt:
 
@@ -16,4 +16,4 @@
 
 (5) Raha väljavõtmisega lõpetab isik maksete tegemise. Maksete tegemine lõpeb väljamakse tegemisele eelnenud kuu lõpu seisuga.
 
-(6) Isikul, kellel ei ole käesoleva seaduse § 40 lõike 1 kohaselt veel õigust kohustuslikule kogumispensionile, on teist korda õigus nõuda kõigi oma pensionifondi osakute tagasivõtmist ning neile vastava summa ja pensioni investeerimiskontodel oleva raha väljamaksmist, kui pärast eelmist raha väljavõtmist on tema makse tasumise kohustuse tekkimisest möödunud vähemalt kümme aastat.
+(6) [Kehtetu]
