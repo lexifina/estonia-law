@@ -10,7 +10,7 @@
 
 (4) Kui kaitsja osavõtt kogu kriminaalmenetlusest ei ole kohustuslik ja kahtlustatav ei ole endale kaitsjat valinud, kuid soovib kaitsja osavõttu, esitab ta taotluse riigi õigusabi saamiseks uurimisasutusele või prokuratuurile.
 
-(5) Kui isik taotleb riigi õigusabi kriminaalmenetluses kannatanu, tsiviilkostja või kolmanda isikuna otsustab temale riigi õigusabi osutamise asja menetlev kohus või kriminaalasja kohtueelses menetluses maakohus, kelle pädevuses oleks kriminaalasja menetleda.
+(5) Kui isik taotleb riigi õigusabi kriminaalmenetluses kannatanu, tsiviilkostja või kolmanda isikuna otsustab temale riigi õigusabi osutamise asja menetlev kohus või kriminaalasja kohtueelses menetluses maakohus, kelle pädevuses oleks kriminaalasja menetleda. Kriminaalmenetluse seadustiku § 41 lõikes 3 sätestatud juhul võib taotluse riigi õigusabi määramiseks esitada prokuratuur.
 
 (5¹) Kui isik taotleb riigi õigusabi teistmismenetluseks, otsustab temale riigi õigusabi osutamise Riigikohus. Riigi õigusabi taotluse võib Riigikohtule esitada ilma advokaadi vahenduseta.
 

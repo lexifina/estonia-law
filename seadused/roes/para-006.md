@@ -8,13 +8,15 @@
 
 (2¹) Lapse elatise asjas saab laps riigi õigusabi oma majanduslikust seisundist sõltumata.
 
-(2²) Kriminaalmenetluses saab riigi õigusabi oma majanduslikust seisundist sõltumata piiratud teovõimega kannatanu, kui:
+(2²) Kriminaalmenetluses saab riigi õigusabi oma majanduslikust seisundist sõltumata kannatanu, kui:
 
-- 1) asjaoludest tulenevalt võib eeldada, et kannatanu seadusliku esindaja huvid on vastuolus kannatanu huvidega;
+- 1) asjaoludest tulenevalt võib eeldada, et piiratud teovõimega kannatanu seadusliku esindaja huvid on vastuolus kannatanu huvidega;
 
 - 2) alaealine kannatanu on perekonnast eraldatud;
 
-- 3) kannatanu on saatjata alaealine välismaalasele rahvusvahelise kaitse andmise seaduse tähenduses.
+- 3) kannatanu on saatjata alaealine välismaalasele rahvusvahelise kaitse andmise seaduse tähenduses;
+
+- 4) kannatanu olulised huvid ja õigused võivad advokaadi abita jääda kaitseta.
 
 (2³) Kriminaalmenetluses saab riigi õigusabi oma majanduslikust seisundist sõltumata karistusseadustiku §-s 237 sätestatud kuriteos kannatanu.
 
