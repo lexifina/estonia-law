@@ -36,7 +36,7 @@
 
 - 6) vaidlustada hankelepingu, kui hankija on sõlminud hankelepingu käesoleva seaduse § 30 lõikes 9 sätestatud korda rikkudes.
 
-(5) Käesoleva paragrahvi lõike 4 punkte 2, 3, 5 ja 6 ei kohaldata juhul, kui sõlmitud hankelepingu maksumus on alla riigihanke piirmäära.
+(5) Käesoleva paragrahvi lõike 4 punkte 2, 3, 5 ja 6 ei kohaldata juhul, kui sõlmitud hankelepingu maksumus on alla lihthanke piirmäära.
 
 (6) Pärast hankelepingu sõlmimist võib kahju hüvitamise taotluse esitada vaidlustuskomisjonile ettevõtja, kellega jäi hankeleping sõlmimata hankija õigusvastase otsuse või riigihanke alusdokumendi tõttu, välja arvatud juhul, kui ta ei ole õigeaegselt hankija otsuseid või riigihanke alusdokumente vaidlustanud, kuigi tal oli see võimalus olemas.
 

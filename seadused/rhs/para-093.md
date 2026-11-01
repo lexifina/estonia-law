@@ -2,19 +2,19 @@
 
 (1) Avatud hankemenetluses ei või pakkumuste esitamise tähtaeg olla lühem kui:
 
-- 1) 15 päeva hanketeate registrile esitamisest arvates, välja arvatud ehitustööde hankelepingu puhul, kui riigihanke eeldatav maksumus on võrdne riigihanke piirmääraga või ületab seda, kuid on väiksem rahvusvahelisest piirmäärast ja kogu hankemenetluse teabevahetus toimub elektrooniliselt;
+- 1) [Kehtetu]
 
-- 2) 20 päeva hanketeate registrile esitamisest arvates, välja arvatud ehitustööde hankelepingu puhul, kui riigihanke eeldatav maksumus on võrdne riigihanke piirmääraga või ületab seda, kuid on väiksem rahvusvahelisest piirmäärast ja kogu hankemenetluse teabevahetus ei toimu elektrooniliselt;
+- 2) [Kehtetu]
 
-- 3) 25 päeva ehitustööde hankelepingu puhul hanketeate registrile esitamisest arvates, kui riigihanke eeldatav maksumus on võrdne riigihanke piirmääraga või ületab seda, kuid on väiksem rahvusvahelisest piirmäärast;
+- 3) [Kehtetu]
 
-- 4) 30 päeva hanketeate väljaannete talitusele esitamisest arvates, välja arvatud ehitustööde hankelepingu puhul, kui riigihanke eeldatav maksumus on võrdne rahvusvahelise piirmääraga või ületab seda ja kogu hankemenetluse teabevahetus toimub elektrooniliselt;
+- 4) 30 päeva hanketeate väljaannete talitusele esitamisest arvates, välja arvatud ehitustööde hankelepingu puhul, kui kogu hankemenetluse teabevahetus toimub elektrooniliselt;
 
-- 5) 35 päeva hanketeate väljaannete talitusele esitamisest arvates, välja arvatud ehitustööde hankelepingu puhul, kui riigihanke eeldatav maksumus on võrdne rahvusvahelise piirmääraga või ületab seda ja kogu hankemenetluse teabevahetus ei toimu elektrooniliselt;
+- 5) 35 päeva hanketeate väljaannete talitusele esitamisest arvates, välja arvatud ehitustööde hankelepingu puhul, kui kogu hankemenetluse teabevahetus ei toimu elektrooniliselt;
 
-- 6) 45 päeva ehitustööde hankelepingu puhul hanketeate väljaannete talitusele esitamisest arvates, kui riigihanke eeldatav maksumus on võrdne rahvusvahelise piirmääraga või ületab seda.
+- 6) 45 päeva ehitustööde hankelepingu puhul hanketeate väljaannete talitusele esitamisest arvates.
 
-(2) Hankija võib käesoleva paragrahvi lõike 1 punktides 2, 4 ja 5 nimetatud tähtaegu lühendada kuni 15 päevani ning punktis 6 nimetatud tähtaega kuni 25 päevani, kui:
+(2) Hankija võib käesoleva paragrahvi lõike 1 punktides 4 ja 5 nimetatud tähtaegu lühendada kuni 15 päevani ning punktis 6 nimetatud tähtaega kuni 25 päevani, kui:
 
 - 1) hankija on esitanud eelteate käesoleva seaduse § 75 lõikes 3 sätestatud korras ning eelteade sisaldab selle esitamise ajal kogu kättesaadavat hanketeates nõutavat kohustuslikku teavet või
 

@@ -2,27 +2,19 @@
 
 (1) Kui hankija leiab, et pakkumuse maksumus on hankelepingu eset arvestades põhjendamatult madal, peab hankija kirjalikku taasesitamist võimaldavas vormis nõudma pakkujalt asjakohast samas vormis esitatud selgitust. Pakkuja on kohustatud esitama selgituse hankijale viie tööpäeva jooksul vastava nõude saamisest arvates.
 
-(2) Hankija on kohustatud ehitustööde hankelepingu või ehitustööde kontsessioonilepingu korral, mille eeldatav maksumus on võrdne riigihanke piirmääraga või ületab seda, nõudma pakkujalt, kelle pakkumuse ta kavatseb edukaks tunnistada, käesoleva paragrahvi lõikes 1 nimetatud selgitust, kui:
+(1¹) Hankija ei ole kohustatud nõudma pakkujalt käesoleva paragrahvi lõikes 1 nimetatud selgitust kontsessioonilepingu korral, kui riigihanke alusdokumentides ei ole sätestatud teisiti.
 
-- 1) hankemenetluses on riigihanke alusdokumentidele vastavaks tunnistatud vähemalt kolm pakkumust ja selle pakkuja pakkumuse maksumus on maksumuselt järgmise vastavaks tunnistatud pakkumuse maksumusest vähemalt 10 protsendi võrra madalam või selle pakkuja pakkumuse maksumus on vastavaks tunnistatud pakkumuste maksumuste keskmisest vähemalt 20 protsendi võrra madalam või
+(2) Hankija on kohustatud ehitustööde hankelepingu korral, mille eeldatav maksumus on vähemalt 500 000 eurot, nõudma pakkujalt, kelle pakkumuse ta kavatseb edukaks tunnistada, käesoleva paragrahvi lõikes 1 nimetatud selgitust, kui hankemenetluses on esitatud vähemalt kolm pakkumust ja selle pakkuja pakkumuse maksumus on järgmise pakkumuse maksumusest vähemalt kümme protsenti väiksem või selle pakkuja pakkumuse maksumus on esitatud pakkumuste maksumuste keskmisest vähemalt 20 protsenti väiksem.
 
-- 2) pakkuja või tema pakkumuses nimetatud alltöövõtja töötajate keskmine töötasu oli võrdlusperioodi jooksul väiksem kui 70 protsenti sama ajavahemiku keskmisest töötasust hankelepingu esemele vastavas valdkonnas.
+(2¹) Hankija võib riigihanke alusdokumendis ette näha käesoleva paragrahvi lõikes 2 sätestatust erineva kõrvalekalde protsendi. Riigihanke alusdokumendis sätestatud kõrvalekalde suurus võib maksumuselt järgmise pakkumuse maksumusega võrrelduna olla vahemikus 5–15 protsenti ja pakkumuste maksumuse keskmisega võrrelduna 10–30 protsenti. Kui hankija ei ole riigihanke alusdokumendis käesolevas lõikes sätestatud erisust ette näinud, kohaldatakse käesoleva paragrahvi lõikes 2 sätestatut.
 
-(2¹) Hankija võib riigihanke alusdokumendis ette näha käesoleva paragrahvi lõike 2 punktis 1 sätestatust erineva kõrvalekalde protsendi. Riigihanke alusdokumendis sätestatud kõrvalekalde suurus võib maksumuselt järgmise vastavaks tunnistatud pakkumuse maksumusega võrrelduna olla vahemikus 5–15 protsenti ja pakkumuste maksumuse keskmisega võrrelduna 10–30 protsenti. Kui hankija ei ole riigihanke alusdokumendis käesolevas lõikes sätestatud erisust ette näinud, kohaldatakse käesoleva paragrahvi lõike 2 punktis 1 sätestatut.
+(3) [Kehtetu]
 
-(3) Käesoleva paragrahvi lõike 2 punktis 2 sätestatu tuvastamiseks nõuab hankija tema määratud mõistliku tähtaja jooksul pakkujalt pakkuja ja pakkumuses nimetatud alltöövõtja asukohariigi pädeva ametiasutuse sellise tõendi esitamist, milles kajastuvad järgmised andmed:
+(4) [Kehtetu]
 
-- 1) pakkuja makstud keskmine töötasu võrdlusperioodi jooksul;
+(5) [Kehtetu]
 
-- 2) iga pakkumuses nimetatud alltöövõtja keskmine töötasu võrdlusperioodi jooksul;
-
-- 3) pakkuja ja pakkumuses nimetatud alltöövõtja asukohariigi hankelepingu esemele vastava valdkonna keskmine töötasu võrdlusperioodiga samal ajavahemikul.
-
-(4) Kui pakkujal ei ole temast mitteoleneval põhjusel võimalik käesoleva paragrahvi lõikes 3 nimetatud tõendit esitada, võib pakkuja esitada lõike 2 punktis 2 sätestatu tuvastamiseks muu asjakohase tõendusmaterjali, mis võimaldab hankijal otsustada, kas nõuda selgitust või mitte. Vajaduse korral võib hankija tõendusmaterjali ise leida.
-
-(5) Hankija ei nõua pakkujalt käesoleva paragrahvi lõikes 3 nimetatud tõendi esitamist, kui vastav teave on tal olemas ja see on lõike 2 punktis 2 sätestatu tuvastamiseks jätkuvalt asjakohane.
-
-(6) Võrdlusperiood käesoleva paragrahvi tähenduses on kuus kalendrikuud, mille viimaseks kuuks on riigihanke algamise kalendrikuust üle-eelmine kalendrikuu. Kui pakkuja või pakkumuses nimetatud alltöövõtja on asutatud või alustanud äritegevust võrdlusperioodi algusest hiljem, on tema võrdlusperioodi alguseks asutamise või äritegevuse alustamise kalendrikuu ja lõpuks riigihanke algamise kalendrikuust üle-eelmine kalendrikuu.
+(6) [Kehtetu]
 
 (7) Pakkumuse madal maksumus võib olla põhjendatud eelkõige:
 

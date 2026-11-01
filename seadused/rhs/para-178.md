@@ -16,7 +16,13 @@
 
 - 7) asjakohastel juhtudel ehitustööde riigihankelepingute ja teenuste riigihankelepingute puhul nende keskkonnajuhtimismeetmete nimekiri, mida ettevõtja saab riigihankelepingu täitmise ajal rakendada.
 
-(2) Käesoleva paragrahvi lõikes 1 loetletud andmete ja dokumentide esitamist võib nõuda hankelepingu täitmiseks hädaolukorras, erakorralise seisukorra või sõjaseisukorra ajal, sarnases olukorras teises Euroopa Liidu liikmesriigis või kolmandas riigis hankija võimalike suuremate vajaduste rahuldamiseks või hankelepingu esemeks olevate asjade hooldamise, uuendamise või kohandamise tagamiseks.
+(2) Käesoleva paragrahvi lõike 1 punktides 1–3 nimetatud andmete ja dokumentide esitamist võib nõuda, et kontrollida pakkuja või taotleja võimet:
+
+- 1) täita hankelepingut;
+
+- 2) tulla toime hankija lisavajadustega hädaolukorras, erakorralise seisukorra või sõjaseisukorra ajal või sarnases olukorras teises riigis;
+
+- 3) tagada hankelepingu esemeks olevate asjade hooldamine, uuendamine või kohandamine.
 
 (3) [Kehtetu]
 

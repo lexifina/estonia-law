@@ -10,7 +10,7 @@
 
 (4) Kui hankija on sätestanud sellise võimaluse hanketeates või kirjeldavas dokumendis, võib ta pidada dialoogi järjestikuste etappidena ja vähendada igas etapis arutatavate lahenduste arvu, kohaldades selleks riigihanke alusdokumentides sätestatud pakkumuste hindamise kriteeriume. Sobivate lahenduste olemasolu korral peab viimases etapis arutatavate lahenduste arv olema piisav konkurentsi tagamiseks.
 
-(5) Dialoogi käigus võib arutada kõiki tulevase hankelepingu tingimusi. Dialoogi käigus ei arutata hindamiskriteeriumide üle.
+(5) Dialoogi käigus võib arutada kõiki riigihanke tingimusi.
 
 (6) Hankija peab dialoogi taotlejatega tema vajadustele kõige paremini vastavate lahenduste väljaselgitamiseni.
 

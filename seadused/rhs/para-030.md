@@ -18,7 +18,7 @@
 
 (7) Käesoleva paragrahvi lõike 6 punktis 2 nimetatud võimalus tuleb ette näha riigihanke alusdokumentides, näidates ära objektiivsed kriteeriumid, millest lähtuvalt hankija otsustab minikonkursi korraldamise kasuks vastava hankelepingu eseme või riigihanke osa suhtes. Riigihanke alusdokumentides tuleb sätestada, milliseid raamlepingu tingimusi võib minikonkurss käsitleda.
 
-(8) Hankija võib käesoleva paragrahvi lõikes 6 nimetatud raamlepingus sätestada hankelepingu sõlmimise tingimuse, mille kohaselt võib hankija sõlmida hankelepingu raamlepingu pooleks oleva vabalt valitud pakkujaga eeldusel, et nende hankelepingute kogumaksumus ei ületa 20 protsenti kogu raamlepingu maksumusest ja iga sellise hankelepingu maksumus on väiksem kui riigihanke piirmäär.
+(8) Hankija võib käesoleva paragrahvi lõikes 6 nimetatud raamlepingus sätestada hankelepingu sõlmimise tingimuse, mille kohaselt võib hankija sõlmida hankelepingu raamlepingu pooleks oleva vabalt valitud pakkujaga eeldusel, et nende hankelepingute kogumaksumus ei ületa 20 protsenti kogu raamlepingu maksumusest ja iga sellise hankelepingu maksumus on väiksem kui lihthanke piirmäär.
 
 (9) Minikonkursile kohaldatakse raamlepingus sätestatud korda järgmistel tingimustel:
 
@@ -28,7 +28,7 @@
 
 - 3) pakkumused esitatakse kirjalikku taasesitamist võimaldavas vormis;
 
-- 3¹) pakkumused avatakse pärast pakkumuste esitamise tähtaega, kui hankelepingu eeldatav maksumus on vähemalt võrdne käesoleva seaduse § 14 lõikes 1 sätestatud lihthanke piirmääraga või lõikes 2 sätestatud vastava riigihanke piirmääraga, kui käesolev seadus selle riigihanke kohta lihthanke piirmäära ei kehtesta;
+- 3¹) pakkumused avatakse pärast pakkumuste esitamise tähtaega, kui hankelepingu eeldatav maksumus on vähemalt võrdne käesoleva seaduse § 14 lõikes 1 sätestatud lihthanke piirmääraga;
 
 - 4) hankija sõlmib hankelepingu pakkujaga, kes on raamlepingu sõlmimiseks koostatud riigihanke alusdokumentides minikonkursile kehtestatud hindamiskriteeriumite kohaselt, mis vastavad käesoleva seaduse §-des 85 ja 86 sätestatud tingimustele, esitanud majanduslikult kõige soodsama pakkumuse.
 
@@ -36,11 +36,7 @@
 
 (10¹) Kui raamlepingu sõlmimiseks korraldatud riigihanke menetluses oli kasutusel hankepass, kontrollib hankija enne minikonkursi tulemuste põhjal hankelepingu sõlmimist, kas pakkujal, kellega ta kavatseb hankelepingu sõlmida, puuduvad käesoleva seaduse § 95 lõigetes 1 ja 4 nimetatud kõrvaldamise alused sama paragrahvi lõigetes 2, 3, 5 ja 6 sätestatud tingimustel, ega sõlmi hankelepingut pakkujaga, kellel mõni kõrvaldamise alus esineb.
 
-(10²) Käesoleva paragrahvi lõiget 10¹ kohaldatakse, kui raamlepingu maksumus on vähemalt võrdne rahvusvahelise piirmääraga ja hankelepingu eeldatav maksumus on vähemalt võrdne:
-
-- 1) käesoleva seaduse § 14 lõikes 1 sätestatud lihthanke piirmääraga või
-
-- 2) käesoleva seaduse § 14 lõikes 2 sätestatud vastava riigihanke piirmääraga, kui käesolev seadus selle riigihanke kohta lihthanke piirmäära ei kehtesta.
+(10²) Käesoleva paragrahvi lõiget 10¹ kohaldatakse, kui hankelepingu eeldatav maksumus on vähemalt võrdne rahvusvahelise piirmääraga. Kui hankelepingu eeldatav maksumus jääb alla rahvusvahelise piirmäära, võib hankija käesoleva paragrahvi lõike 10¹ kohaldamise sätestada riigihanke alusdokumentides.
 
 (10³) Kõrvaldamise aluste kontrollimisel käesoleva paragrahvi lõike 10¹ alusel kohaldab hankija käesoleva seaduse § 96 lõigetes 2–4 sätestatut. Hankija ei nõua kõrvaldamise aluste puudumise kontrollimiseks dokumentide esitamist, kui need dokumendid või vastavad andmed on talle andmekogus olevate andmete põhjal oluliste kulutusteta kättesaadavad või tal on need dokumendid või andmed olemas ja need on kontrollimiseks jätkuvalt asjakohased.
 

@@ -14,4 +14,4 @@
 
 (7) Dünaamilise hankesüsteemiga liitumiseks võib hankija nõuda ettevõtjal aastase netokäibe olemasolu summas, mis ei või olla suurem kui dünaamilise hankesüsteemi alusel sõlmitavatest hankelepingutest kõige suurema hankelepingu kahekordne eeldatav maksumus.
 
-(8) Hankija otsus taotleja liitmise kohta sisaldab otsust sama ettevõtja kvalifitseerimise kohta.
+(8) Dünaamilise hankesüsteemiga liitmisest teavitatakse taotlejat elektroonilises süsteemis.

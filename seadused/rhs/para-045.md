@@ -1,16 +1,8 @@
 # § 45. Teabevahetus
 
-(1) Kui käesolevas seaduses ei ole sätestatud teisiti, toimub kogu riigihankega seotud teabevahetus hankija ja ettevõtja vahel, sealhulgas riigihanke alusdokumentide kättesaadavaks tegemine ning pakkumuse, taotluse ja selgituste esitamine, elektrooniliselt, kui riigihanke eeldatav maksumus on vähemalt võrdne:
+(1) Kui käesolevas seaduses ei ole sätestatud teisiti, toimub kogu riigihankega seotud teabevahetus hankija ja ettevõtja vahel, sealhulgas riigihanke alusdokumentide kättesaadavaks tegemine ning pakkumuse, taotluse ja selgituste esitamine, elektrooniliselt, kui riigihanke eeldatav maksumus on vähemalt võrdne lihthanke piirmääraga.
 
-- 1) käesoleva seaduse § 14 lõikes 1 sätestatud lihthanke piirmääraga või
-
-- 2) käesoleva seaduse § 14 lõikes 2 sätestatud vastava riigihanke piirmääraga, kui käesolev seadus selle riigihanke kohta lihthanke piirmäära ei kehtesta.
-
-(1¹) Raamlepingu või dünaamilise hankesüsteemi alusel hankelepingu sõlmimisel kohaldatakse käesoleva paragrahvi lõiget 1 juhul, kui hankelepingu eeldatav maksumus on vähemalt võrdne:
-
-- 1) käesoleva seaduse § 14 lõikes 1 sätestatud lihthanke piirmääraga või
-
-- 2) käesoleva seaduse § 14 lõikes 2 sätestatud vastava riigihanke piirmääraga, kui käesolev seadus selle riigihanke kohta lihthanke piirmäära ei kehtesta.
+(1¹) Raamlepingu või dünaamilise hankesüsteemi alusel hankelepingu sõlmimisel kohaldatakse käesoleva paragrahvi lõiget 1 juhul, kui hankelepingu eeldatav maksumus on vähemalt võrdne lihthanke piirmääraga.
 
 (2) Teabevahetus ei pea toimuma elektrooniliselt niisuguse teabe osa kohta, mille puhul:
 
@@ -54,16 +46,8 @@
 
 (7) Hankija tagab teabevahetuses andmete tervikluse ning pakkumuse ja taotluse konfidentsiaalsuse.
 
-(7¹) Hankija tutvub pakkumuste või taotluste sisuga alles pärast nende esitamise tähtpäeva saabumist, kui riigihanke eeldatav maksumus on vähemalt võrdne:
+(7¹) Hankija tutvub pakkumuste või taotluste sisuga alles pärast nende esitamise tähtpäeva saabumist, kui riigihanke eeldatav maksumus on vähemalt võrdne lihthanke piirmääraga.
 
-- 1) käesoleva seaduse § 14 lõikes 1 sätestatud lihthanke piirmääraga või
-
-- 2) käesoleva seaduse § 14 lõikes 2 sätestatud vastava riigihanke piirmääraga, kui käesolev seadus selle riigihanke kohta lihthanke piirmäära ei kehtesta.
-
-(7²) Raamlepingu või dünaamilise hankesüsteemi alusel hankelepingu sõlmimisel kohaldatakse käesoleva paragrahvi lõiget 7¹ juhul, kui hankelepingu eeldatav maksumus on vähemalt võrdne:
-
-- 1) käesoleva seaduse § 14 lõikes 1 sätestatud lihthanke piirmääraga või
-
-- 2) käesoleva seaduse § 14 lõikes 2 sätestatud vastava riigihanke piirmääraga, kui käesolev seadus selle riigihanke kohta lihthanke piirmäära ei kehtesta.
+(7²) Raamlepingu või dünaamilise hankesüsteemi alusel hankelepingu sõlmimisel kohaldatakse käesoleva paragrahvi lõiget 7¹ juhul, kui hankelepingu eeldatav maksumus on vähemalt võrdne lihthanke piirmääraga.
 
 (8) Nõuded elektroonilise teabevahetuse seadmele kehtestab valdkonna eest vastutav minister määrusega.

@@ -6,7 +6,7 @@
 
 (3) Kui segalepingu esemeks on samal ajal asi, teenus ja ehitustöö või kaks nendest ning hankelepingu esemed on objektiivselt eraldatavad, võib hankija sõlmida hankelepingud eraldi igale hankelepingu esemele kohaldatavat menetluskorda järgides.
 
-(4) Kui hankija otsustab sõlmida käesoleva paragrahvi lõikes 3 nimetatud segalepingu, kuigi hankelepingu esemed on objektiivselt eraldatavad, sõlmib ta selle lihthanke, riigihanke või rahvusvahelist piirmäära ületavatele menetlustele kohaldatavat korda järgides, kui lepingu esemeks on asjad või teenused, mille eeldatav maksumus on vähemalt võrdne lihthanke, riigihanke või rahvusvahelise piirmääraga ja ehitustööde eeldatav maksumus on vastavalt alla lihthanke, riigihanke või rahvusvahelise piirmäära.
+(4) Kui hankija otsustab sõlmida käesoleva paragrahvi lõikes 3 nimetatud segalepingu, kuigi hankelepingu esemed on objektiivselt eraldatavad, sõlmib ta selle lihthanke või rahvusvahelist piirmäära ületavatele menetlustele kohaldatavat korda järgides, kui lepingu esemeks on asjad või teenused, mille eeldatav maksumus on vähemalt võrdne lihthanke või rahvusvahelise piirmääraga ja ehitustööde eeldatav maksumus on vastavalt alla lihthanke või rahvusvahelise piirmäära.
 
 (5) Kui käesoleva paragrahvi lõikes 4 nimetatud segalepingu peamiseks esemeks on ehitustööd, arvestab hankija pakkumuste esitamise tähtaja määramisel:
 
@@ -18,13 +18,13 @@
 
 (6) Kui hankija otsustab sõlmida käesoleva paragrahvi lõikes 2 nimetatud segalepingu, kuigi hankelepingu esemed on objektiivselt eraldatavad, kohaldab ta selle sõlmimisel:
 
-- 1) käesoleva seaduse 3. peatüki 1. jaos sätestatud korda, kui asjade või teenuste hankelepingu osa eeldatav maksumus on vähemalt võrdne lihthanke piirmääraga, kuid on väiksem kui riigihanke piirmäär ja sotsiaal- või eriteenuste hankelepingu osa eeldatav maksumus on riigihanke piirmäärast väiksem;
+- 1) käesoleva seaduse 3. peatüki 1. jaos sätestatud korda, kui asjade või teenuste hankelepingu osa eeldatav maksumus on vähemalt võrdne lihthanke piirmääraga, kuid on väiksem kui rahvusvaheline piirmäär ja sotsiaal- või eriteenuste hankelepingu osa eeldatav maksumus on rahvusvahelisest piirmäärast väiksem;
 
-- 2) käesoleva seaduse 3. peatüki 2. jaos sätestatud korda, kui asjade või teenuste hankelepingu osa eeldatav maksumus on väiksem kui riigihanke piirmäär ja sotsiaal- või eriteenuste hankelepingu osa eeldatav maksumus on vähemalt võrdne riigihanke piirmääraga;
+- 2) käesoleva seaduse 3. peatüki 2. jaos sätestatud korda, kui asjade või teenuste hankelepingu osa eeldatav maksumus on väiksem kui rahvusvaheline piirmäär ja sotsiaal- või eriteenuste hankelepingu osa eeldatav maksumus on vähemalt võrdne lihthanke piirmääraga;
 
-- 3) käesoleva seaduse 2. peatükis sätestatud korda, kui asjade või teenuste hankelepingu osa eeldatav maksumus on vähemalt võrdne riigihanke piirmääraga ja sotsiaal- või eriteenuste hankelepingu osa eeldatav maksumus on väiksem kui rahvusvaheline piirmäär;
+- 3) käesoleva seaduse 2. peatükis sätestatud korda, kui asjade või teenuste hankelepingu osa eeldatav maksumus on vähemalt võrdne rahvusvahelise piirmääraga.
 
-- 4) käesoleva seaduse 3. peatüki 2. jaos sätestatud korda, kui asjade või teenuste hankelepingu osa eeldatav maksumus on väiksem kui rahvusvaheline piirmäär ja sotsiaal- või eriteenuste hankelepingu osa eeldatav maksumus on vähemalt võrdne rahvusvahelise piirmääraga.
+- 4) [Kehtetu]
 
 (7) Kui segalepingu esemeks on samal ajal käesoleva seaduse kohaldamisalasse kuuluv tegevus ning käesoleva seaduse kohaldamisalast väljajääv tegevus ja lepingu esemed ei ole objektiivselt eraldatavad, sõlmib hankija lepingu peamisele esemele kohaldatavate menetlusreeglite järgi.
 

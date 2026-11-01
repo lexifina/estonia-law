@@ -1,6 +1,8 @@
 # § 117. Pakkumuste hindamine ja pakkumuse edukaks tunnistamine
 
-(1) Hankija hindab vastavaks tunnistatud pakkumusi vastavalt riigihanke alusdokumentides nimetatud pakkumuste hindamise kriteeriumidele antud suhtelisele osakaalule. Hankija tunnistab põhjendatud kirjaliku otsusega edukaks pakkumuste hindamise kriteeriumide kohaselt majanduslikult soodsaima pakkumuse.
+(1) Hankija hindab vastavaks tunnistatud pakkumusi vastavalt riigihanke alusdokumentides nimetatud pakkumuste hindamise kriteeriumidele. Hankija tunnistab põhjendatud kirjaliku otsusega edukaks pakkumuste hindamise kriteeriumide kohaselt majanduslikult soodsaima pakkumuse.
+
+(1¹) Täieliku pöördmenetluse puhul ei ole hankija kohustatud hindama üksnes vastavaks tunnistatud pakkumusi.
 
 (2) Kui hankija on jaganud riigihanke ühe menetluse raames osadeks, hindab ta pakkumusi ja tunnistab pakkumused edukaks osade kaupa.
 

@@ -14,7 +14,7 @@
 
 (5) Kui hankemenetluse alustamisest on teavitatud perioodilise eelteatega, saadab hankija enne nende taotlejate valimist, kellele ta teeb pakkumuse esitamise ettepaneku, täiendavalt kõigile riigihanke suhtes huvi ilmutanud ettevõtjatele ettepaneku esitada hankemenetluses osalemise taotlus.
 
-(6) Käesoleva paragrahvi lõikes 5 nimetatud ettepanek taotluse esitamiseks peab sisaldama kogu teavet, mis on vajalik taotluse esitamiseks, kui see ei ole esitatud perioodilises eelteates, ja pakkumuste hindamise kriteeriume ning nende suhtelist osakaalu, kui neid ei ole näidatud riigihanke alusdokumentides.
+(6) Käesoleva paragrahvi lõikes 5 nimetatud ettepanek taotluse esitamiseks peab sisaldama kogu teavet, mis on vajalik taotluse esitamiseks, kui see ei ole esitatud perioodilises eelteates, ja pakkumuste hindamise kriteeriume, kui neid ei ole näidatud riigihanke alusdokumentides.
 
 (7) Taotlus esitatakse koos taotleja kvalifikatsiooni tõendavate dokumentidega vastavalt riigihanke alusdokumentides nõutule.
 

@@ -20,7 +20,7 @@
 
 - 2) ehitustöö seisneb avaliku otstarbega hoone püstitamises, laiendamises või ümberehitamises;
 
-- 3) ehitustööde hankelepingu või kontsessioonilepingu hind on vähemalt võrdne riigihangete seaduse § 14 lõike 2 punktis 2 nimetatud ehitustööde riigihanke viiekordse piirmääraga.
+- 3) ehitustööde hankelepingu või kontsessioonilepingu hind on vähemalt võrdne riigihangete seaduse § 14 lõike 1 punktis 2 nimetatud ehitustööde lihthanke kümnekordse piirmääraga.
 
 (2¹) Kunstiteose tellimise kohustust ei ole, kui:
 
