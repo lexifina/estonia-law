@@ -6,7 +6,7 @@
 
 - 2) muudatuse väärtusest sõltumata ei muudeta hankelepingu üldist olemust ja muudatuse ulatus, sisu ja kohaldamistingimused, näiteks hinna läbivaatamise kohta, olid riigihanke alusdokumentides selgelt, täpselt ja ühemõtteliselt ette nähtud;
 
-- 3) samalt ettevõtjalt ostetakse täiendavaid asju, teenuseid või ehitustöid, mille järele on hankijal tekkinud vajadus ja mida riigihanke alusdokumendid ei sisaldanud, juhul kui ettevõtja vahetamine põhjustaks hankijale olulist ebamugavust või märkimisväärseid lisakulusid ega oleks majanduslikel või tehnilistel põhjustel võimalik näiteks tulenevalt asjade, teenuste või rajatiste asendatavuse või koostoimimise vajadusest, kusjuures ühegi muudatuse tulemusena ei suurene hankelepingu maksumus rohkem kui 50 protsenti hankelepingu algsest maksumusest;
+- 3) samalt ettevõtjalt ostetakse täiendavaid asju, teenuseid või ehitustöid, mille järele on hankijal tekkinud vajadus ja mida riigihanke alusdokumendid ei sisaldanud, juhul kui ettevõtja vahetamine põhjustaks hankijale olulist ebamugavust või märkimisväärseid lisakulusid ning oleks majanduslikel või tehnilistel põhjustel ebamõistlik näiteks tulenevalt asjade, teenuste või rajatiste asendatavuse või koostoimimise vajadusest, kusjuures ühegi muudatuse tulemusena ei suurene hankelepingu maksumus rohkem kui 50 protsenti hankelepingu algsest maksumusest;
 
 - 4) muudatuse põhjustavad hoolsale hankijale ettenägematud asjaolud, kusjuures hankelepingu üldist olemust ei muudeta ja ühegi muudatuse tulemusena ei suurene hankelepingu maksumus rohkem kui 50 protsenti hankelepingu algsest maksumusest;
 
@@ -30,4 +30,4 @@
 
 (4) Kui hankeleping sisaldab indekseerimistingimust, lähtutakse käesoleva paragrahvi lõike 1 punktides 1, 3 ja 4 nimetatud maksumuse arvutamisel hankelepingu indekseerimisjärgsest maksumusest. Kui kontsessioonilepingus puudub indekseerimistingimus, arvutatakse hankelepingu indekseerimisjärgne maksumus, lähtudes Statistikaameti avaldatud keskmisest inflatsioonist Eestis.
 
-(5) Hankija esitab käesoleva paragrahvi lõike 1 punkti 3 või 4 alusel tehtud muudatuse kohta registrile hankelepingu muutmise teate kümne päeva jooksul muudatuse tegemisest arvates, välja arvatud raamlepingu alusel sõlmitud hankelepingu muutmise korral.
+(5) Hankija esitab käesoleva paragrahvi lõike 1 punkti 3 või 4 alusel tehtud muudatuse kohta registrile hankelepingu muutmise teate 30 päeva jooksul muudatuse tegemisest arvates, välja arvatud raamlepingu alusel sõlmitud hankelepingu muutmise korral.

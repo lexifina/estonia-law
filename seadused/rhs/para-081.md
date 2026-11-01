@@ -10,6 +10,6 @@
 
 (4) Hankemenetluse peatumisel võib hankija teha üksnes käesoleva paragrahvi lõike 1 teises lauses ja lõikes 3 nimetatud toiminguid. Käesoleva paragrahvi lõike 2 alusel peatunud hankemenetlus jätkub pärast lõikes 3 nimetatud tähtaja pikendamise kohta teate saatmist.
 
-(5) Hanketeate muutmiseks esitab hankija registrile muudetud hanketeate ja veendub, et teade hanketeate muutmise kohta on edastatud kõikidele pakkujatele, taotlejatele ja teistele temale teadaolevatele riigihankest huvitatud ettevõtjatele.
+(5) Hanketeate muutmiseks esitab hankija registrile muudetud hanketeate.
 
 (6) Muude riigihanke alusdokumentide muutmisel teeb hankija muudetud riigihanke alusdokumendid elektrooniliselt kättesaadavaks, või kui teabevahetus hankija ja ettevõtja vahel ei toimu elektrooniliselt, edastab need üheaegselt kirjalikku taasesitamist võimaldavas vormis kõigile pakkujatele, väljavalitud taotlejatele või teistele temale teadaolevatele riigihankest huvitatud ettevõtjatele, märkides eraldi ära riigihanke alusdokumentide osad, mida muudeti.

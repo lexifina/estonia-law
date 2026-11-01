@@ -8,7 +8,7 @@
 
 (4) Kui lapse õppimiskohustuse täitmise algus on Eesti Vabariigi haridusseaduse § 10¹ lõikes 4 nimetatud lasteaia või koolivälise nõustamismeeskonna soovitusel ühe õppeaasta võrra edasi lükatud, tagab kohaliku omavalitsuse üksus lapsele võimaluse käia nimetatud perioodil vanema soovil samas lasteaias.
 
-(5) Kohaliku omavalitsuse üksus võib lastehoiukoha tagada munitsipaal- või eralastehoius või munitsipaal- või eralasteaia hoiurühmas ning lasteaiakoha munitsipaal- või eralasteaias. Lapsele lastehoiukoha ja lasteaiakoha võimaldamiseks võib kohaliku omavalitsuse üksus anda haldusakti või sõlmida halduslepingu halduskoostöö seaduses sätestatud korras. Eralastehoiu ja eralasteaia pidajaga ning teise kohaliku omavalitsuse üksusega halduslepingu sõlmimise korral ei kohaldata halduskoostöö seaduse §-s 13 sätestatut.
+(5) Kohaliku omavalitsuse üksus võib lastehoiukoha tagada munitsipaal- või eralastehoius või munitsipaal- või eralasteaia hoiurühmas ning lasteaiakoha munitsipaal- või eralasteaias. Lapsele lastehoiukoha ja lasteaiakoha võimaldamiseks võib kohaliku omavalitsuse üksus anda haldusakti või sõlmida halduslepingu halduskoostöö seaduses sätestatud korras.
 
 (6) Kohaliku omavalitsuse üksus teeb vanemale kättesaadavaks teabe kohaliku omavalitsuse üksuse pakutavatest lastehoiu- ja lasteaiakohtadest.
 

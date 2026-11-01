@@ -16,7 +16,7 @@
 
 (3) Käesoleva paragrahvi lõike 1 punkte 1–4 ei pea hankija kohaldama juhul, kui hankelepingu sõlmimine on hädavajalik ülekaalukast avalikust huvist tuleneval põhjusel ja pakkuja või taotleja kõrvaldamisel jääks hankeleping sõlmimata. Hankija teeb pakkuja või taotleja riigihanke menetlusest kõrvaldamata jätmise kohta põhjendatud kirjaliku otsuse ja võib sõlmida hankelepingu pakkuja või taotlejaga, vaatamata kõrvaldamise aluse olemasolule.
 
-(4) Hankija võib kõrvaldada hankemenetlusest pakkuja või taotleja:
+(4) Hankija võib riigihanke alusdokumentides sätestada, et tal on õigus kõrvaldada hankemenetlusest pakkuja või taotleja:
 
 - 1) [Kehtetu]
 
@@ -46,4 +46,4 @@
 
 (5) Käesoleva paragrahvi lõike 4 punkte 2–11 kohaldatakse riigihanke menetlustes, mis on alanud kolme aasta jooksul lõikes 4 nimetatud teo toimepanemisest või aluse esinemisest arvates.
 
-(6) Kui hankija tuvastab mis tahes ajal riigihanke menetluse käigus, et pakkujal või taotlejal esineb käesoleva paragrahvi lõike 1 punktis 4 või lõike 4¹ kohaldamise korral samas sätestatud alus, annab ta pakkujale või taotlejale vähemalt kolm tööpäeva maksuvõla tasumiseks või ajatamiseks. Hankija võib mõjuvatel põhjustel pakkujale või taotlejale antud tähtaega pikendada. Kui pakkuja või taotleja on hankija antud tähtpäevaks maksuvõla tasunud või ajatanud, ei kõrvalda hankija pakkujat või taotlejat hankemenetlusest.
+(6) Kui hankija tuvastab mis tahes ajal riigihanke menetluse käigus, et pakkujal või taotlejal esineb käesoleva paragrahvi lõike 1 punktis 4 või lõike 4¹ kohaldamise korral samas sätestatud alus, annab ta pakkujale või taotlejale hankemenetluse jooksul ühel korral vähemalt kolm tööpäeva maksuvõla tasumiseks või ajatamiseks. Hankija võib mõjuvatel põhjustel pakkujale või taotlejale antud tähtaega pikendada või anda korduvalt võimaluse maksuvõlg tasuda või ajatada. Kui pakkuja või taotleja on hankija antud tähtpäevaks maksuvõla tasunud või ajatanud, ei kõrvalda hankija pakkujat või taotlejat hankemenetlusest.

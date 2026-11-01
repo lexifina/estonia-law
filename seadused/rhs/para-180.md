@@ -12,7 +12,7 @@ Rahandusministeerium riigihangete valdkonnas:
 
 - 5) teeb riigiülest koostööd välisriikide asutuste ja rahvusvaheliste organisatsioonidega;
 
-- 6) teeb riiklikku ja haldusjärelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide täitmise üle ning väärtegude kohtuvälist menetlust seaduses sätestatud korras ja ulatuses;
+- 6) teeb riiklikku ja haldusjärelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide täitmise üle;
 
 - 7) [Kehtetu]
 

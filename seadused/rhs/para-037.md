@@ -2,7 +2,7 @@
 
 (1) Elektroonilise oksjoni korraldamisest teavitab hankija hanketeates ning võrgustikusektori hankija puhul, kui hankemenetlust alustatakse kvalifitseerimissüsteemi teatega, pakkumuse esitamise kutses ja kui perioodilise eelteatega, taotluse esitamise ettepanekus.
 
-(2) Enne elektroonilise oksjoni alustamist hindab hankija vastavaks tunnistatud pakkumusi lähtuvalt pakkumuste hindamise kriteeriumidest ja nende suhtelisest osakaalust.
+(2) Enne elektroonilise oksjoni alustamist hindab hankija vastavaks tunnistatud pakkumusi lähtuvalt pakkumuste hindamise kriteeriumidest.
 
 (3) Hankija esitab kõigile vastavaks tunnistatud pakkumuse esitanud pakkujatele samal ajal kutse osaleda elektroonilisel oksjonil. Kutsele lisatakse selle pakkuja pakkumuse hindamise tulemused.
 

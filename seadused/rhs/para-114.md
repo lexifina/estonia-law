@@ -1,6 +1,8 @@
 # § 114. Pakkumuste vastavuse kontrollimine
 
-(1) Hankija kontrollib kvalifitseeritud pakkujate esitatud või käesoleva seaduse § 52 lõikes 3 sätestatud juhul enne pakkujate kvalifitseerimist ja §-s 113 sätestatud korras avatud pakkumuste vastavust riigihanke alusdokumentides esitatud tingimustele ning teeb põhjendatud kirjaliku otsuse pakkumuste vastavaks tunnistamise või tagasilükkamise kohta. Pakkuja, kelle pakkumus on tagasi lükatud, ei osale edasises hankemenetluses.
+(1) Hankija kontrollib kvalifitseeritud pakkujate esitatud või pöördmenetluse puhul enne pakkujate kvalifitseerimist ja §-s 113 sätestatud korras avatud pakkumuste vastavust riigihanke alusdokumentides esitatud tingimustele ning teeb põhjendatud kirjaliku otsuse pakkumuste vastavaks tunnistamise või tagasilükkamise kohta. Pakkuja, kelle pakkumus on tagasi lükatud, ei osale edasises hankemenetluses.
+
+(1¹) Hankija võib piirduda ainult selle pakkumuse vastavuse kontrollimisega, mille ta kavatseb käesoleva seaduse § 117 kohase hindamise tagajärjel edukaks tunnistada (edaspidi täielik pöördmenetlus). Sellisel juhul tagab hankija, et hankelepingut ei sõlmita sellise pakkujaga, kelle pakkumus ei vasta riigihanke alusdokumentides esitatud tingimustele. Ülejäänud pakkujad osalevad menetluses edasi.
 
 (2) Hankija lükkab pakkumuse tagasi, kui see ei vasta riigihanke alusdokumentides esitatud tingimustele, kui pakkuja ei esita tähtajaks hankija nõutud selgitusi või pakkuja selgituste põhjal ei ole võimalik üheselt hinnata pakkumuse vastavust riigihanke alusdokumentides esitatud tingimustele. Hankija võib tunnistada pakkumuse vastavaks, kui selles ei esine sisulisi kõrvalekaldeid riigihanke alusdokumentides nimetatud tingimustest.
 
@@ -18,6 +20,6 @@
 
 (8) Kui hankija on jaganud riigihanke ühe menetluse raames osadeks, kontrollib ta igale osale esitatud pakkumuste vastavust riigihanke alusdokumentides esitatud tingimustele eraldi.
 
-(9) Kui hankija on jaganud riigihanke ühe menetluse raames osadeks ja pakkuja on esitanud pakkumuse rohkem kui ühele osale ning tema mõnele osale esitatud pakkumus on tunnistatud vastavaks, osaleb pakkuja menetluses edasi nende osade suhtes.
+(9) Kui hankija on jaganud riigihanke ühe menetluse raames osadeks ja pakkuja on esitanud pakkumuse rohkem kui ühele osale ning tema mõnele osale esitatud pakkumust ei ole tagasi lükatud, osaleb pakkuja menetluses edasi nende osade suhtes.
 
-(10) Kui pakkuja on esitanud rohkem kui ühe pakkumuse või ühe menetluse raames osadeks jaotatud riigihanke korral rohkem kui ühe pakkumuse samale riigihanke osale ning mõni tema poolt selles riigihankes või sellele osale esitatud pakkumus on tunnistatud vastavaks, osaleb ta vastavaks tunnistatud pakkumusega või pakkumustega menetluses edasi.
+(10) Kui pakkuja on esitanud rohkem kui ühe pakkumuse või ühe menetluse raames osadeks jaotatud riigihanke korral rohkem kui ühe pakkumuse samale riigihanke osale ning mõni tema poolt selles riigihankes või sellele osale esitatud pakkumus ei ole tagasi lükatud, osaleb ta selle pakkumuse või nende pakkumustega menetluses edasi.

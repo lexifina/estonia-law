@@ -2,7 +2,7 @@
 
 (1) Hankija ei sõlmi hankelepingut ja kõrvaldab hankemenetlusest ettevõtja käesoleva seaduse § 95 lõike 1 punktis 1, 4 või 5 nimetatud alusel ja lõigetes 2, 3 ja 6 nimetatud tingimustel.
 
-(2) Lisaks käesoleva seaduse § 95 lõike 4 punktides 3 ja 4 sätestatud alustele võib hankija lõikes 5 nimetatud tingimustel jätta ettevõtjaga hankelepingu sõlmimata ja kõrvaldada hankemenetlusest ettevõtja, kes:
+(2) Lisaks käesoleva seaduse § 95 lõike 4 punktides 3, 4 ja 12 sätestatud alustele võib hankija lõikes 5 nimetatud tingimustel jätta ettevõtjaga hankelepingu sõlmimata ja kõrvaldada hankemenetlusest ettevõtja, kes:
 
 - 1) ei ole teadaolevalt piisavalt usaldusväärne, et välistada riigi julgeolekule avalduvaid ohte;
 

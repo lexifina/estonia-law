@@ -14,7 +14,9 @@
 
 - 3) alla lihthanke piirmäära jäävate asjade ostmise ning teenuste ja ehitustööde tellimise kord;
 
-- 4) vajaduse korral sotsiaal- ja eriteenuste, sealhulgas maksumusega alla sotsiaal- ja eriteenuste riigihanke piirmäära, tellimise kord, välja arvatud kaitse- ja julgeolekuvaldkonnas;
+- 4) vajaduse korral sotsiaal- ja eriteenuste, sealhulgas maksumusega alla sotsiaal- ja eriteenuste lihthanke piirmäära, tellimise kord, välja arvatud kaitse- ja julgeolekuvaldkonnas;
+
+- 4¹) vajaduse korral käesoleva seaduse §-s 152¹ sätestatud hankelepingute sõlmimise kord;
 
 - 5) vajaduse korral kaitse- ja julgeolekuvaldkonnas lihtsustatud korras tellitavate teenuste, sealhulgas maksumusega alla kaitse- ja julgeolekuvaldkonna lihtsustatud korras tellitavate teenuste piirmäära, tellimise kord;
 

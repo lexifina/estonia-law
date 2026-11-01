@@ -54,6 +54,8 @@
 
 (6¹) Kui hankelepingu esemeks olevale asjale või teenusele on kehtestatud keskkonnahoidlikkuse kriteeriumid, peavad riigihanke alusdokumendid sisaldama tingimusi, mis arvestavad kogu kasutusiga hõlmavate energia- ja keskkonnamõjudega.
 
+(6²) Hankija võib määrata riigihanke alusdokumentides intellektuaalomandi õiguste suhtes kohaldatava korra.
+
 (7) [Kehtetu]
 
 (7¹) Käesoleva paragrahvi lõigetes 6 ja 6¹ nimetatud keskkonnahoidlikud kriteeriumid ja tingimused kehtestab valdkonna eest vastutav minister määrusega.

@@ -16,6 +16,8 @@ Lisaks käesoleva seaduse §-s 49 sätestatud alustele on hankijal õigus korral
 
 - 7) hankelepingu ese on teadus- ja arendustegevuseks otseselt kasutatav asi ning hankija on juriidiline isik või asutus, mis vastab teadus- ja arendustegevuse ning innovatsiooni korralduse seaduse § 16 lõikes 1 sätestatud tingimustele;
 
+- 7¹) hankelepingu ese on vajalik ühises kaitsetegevuses osaleva Põhja-Atlandi Lepingu Organisatsiooni liikmesriigi sõjaväe üksuse või ühise julgeoleku- ja kaitsepoliitika käigus Euroopa Liidu meetmete rakendamiseks elluviidavas kaitsetegevuses osaleva liikmesriigi sõjaväe üksuse ning sellega kaasas oleva tsiviilkoosseisu ametikohustuste täitmiseks või Kaitseväe õppuste korraldamiseks;
+
 - 8) asju ostetakse seoses lavastuse või kontsertkava ettevalmistamise ja läbiviimisega ning hankijaks on etendusasutus;
 
 - 9) ostetakse toidukaupu, või

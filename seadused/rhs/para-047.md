@@ -16,7 +16,7 @@
 
 - 7) käesoleva seaduse § 70 lõikes 3 nimetatud otsus;
 
-- 8) dünaamilise hankesüsteemiga liitumise lubamise otsus;
+- 8) [Kehtetu]
 
 - 9) pakkumuse vastavaks tunnistamise otsus;
 
@@ -40,7 +40,9 @@
 
 - 2) pakkujale tema pakkumuse tagasilükkamise põhjused;
 
-- 3) vastavaks tunnistatud pakkumuse esitanud pakkujale edukaks tunnistatud pakkumuse esitanud pakkuja (edaspidi edukas pakkuja) või pakkujate nimed ja need edukat pakkumust iseloomustavad andmed, mis andsid edukale pakkumusele eelise tema pakkumusega võrreldes.
+- 3) vastavaks tunnistatud pakkumuse esitanud pakkujale edukaks tunnistatud pakkumuse esitanud pakkuja (edaspidi edukas pakkuja) või pakkujate nimed ja need edukat pakkumust iseloomustavad andmed, mis andsid edukale pakkumusele eelise tema pakkumusega võrreldes;
+
+- 4) pakkujale edukaks tunnistatud pakkumuse esitanud pakkuja või pakkujate nimed ja seda pakkumust iseloomustavad andmed, mis andsid edukale pakkumusele eelise tema pakkumusega võrreldes, kui hankija kohaldab käesoleva seaduse § 114 lõiget 1¹.
 
 (4¹) Kui käesoleva paragrahvi lõikes 1 nimetatud otsusele järgneb hankelepingu või raamlepingu sõlmimine, lisab hankija otsuse kohta esitatavale teatele märke perioodi pikkuse kohta, mille jooksul hankija ei või hankelepingut sõlmida (edaspidi ooteaeg).
 
