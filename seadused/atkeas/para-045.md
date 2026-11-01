@@ -4,7 +4,7 @@
 
 - 1) Eestis asuvale isikule;
 
-- 2) Eestist välisriiki suunduvale õhusõidukile või laevale;
+- 2) Eestist välisriiki suunduvale õhusõidukile või laevale, välja arvatud juhul, kui aktsiisilaopidaja on ise eksportija;
 
 - 3) selle importimise kohast Eestis asuvasse aktsiisilattu ja aktsiisilaopidaja ei ole ise importija;
 

@@ -2,9 +2,9 @@
 
 (1) Alkoholi hulgimüük ja eksport tuleb vormistada saatedokumendiga, mis võimaldab kaupa ja selle partiid identifitseerida. Saatedokumendile peab lisaks muudele õigusaktis sätestatud nõuetele olema kantud:
 
-- 1) alkoholi määratlus (liik, nimi, tootja, müügipakendi maht, etanoolisisaldus, tootjapoolne partii tähistus, kusjuures partii numbri ja aastakäigu samaaegsel kasutamisel peavad olema märgitud mõlemad tähistused);
+- 1) alkoholi määratlus (liik, nimi, tootja, müügipakendi maht, etanoolisisaldus, tootjapoolne partii tähistus, kusjuures partii numbri ja aastakäigu samaaegsel kasutamisel peavad olema märgitud mõlemad tähistused).
 
-- 2) käideldava alkoholi registrikande number, kui see alkohol on kantud riiklikku alkoholiregistrisse.
+- 2) [Kehtetu]
 
 - 3) [Kehtetu]
 

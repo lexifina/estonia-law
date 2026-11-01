@@ -2,8 +2,8 @@
 
 (1) Alkoholi käitleja peab pidama arvestust tema toodetava või Eestisse toimetatava alkoholi kohta selle müügipakendil kasutatava tootjapoolse partii tähistuse järgi.
 
-(2) Veini käitlev ettevõtja peab edastama riikliku alkoholiregistri volitatud töötlejale iga kuu 15. kuupäevaks aruande paberkandjal või elektrooniliselt tema poolt eelmisel kuul ekspordiks, hulgimüügiks või jaemüügiks suunatud veini kohta.
+(2) [Kehtetu]
 
-(3) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatud kohustused ei kehti käitleja suhtes, kes teostab ainult alkoholi jaemüüki.
+(3) Käesoleva paragrahvi lõikes 1 sätestatud kohustus ei kehti käitleja suhtes, kes teostab ainult alkoholi jaemüüki.
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud aruande esitamise korra ja aruande vorminõuded kehtestab valdkonna eest vastutav minister.
+(4) [Kehtetu]

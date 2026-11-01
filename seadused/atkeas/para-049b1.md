@@ -24,7 +24,7 @@
 
 - 3) maksukohustus tekib käesoleva seaduse § 24 lõikes 20¹ nimetatud juhul;
 
-- 4) alkohol esitatakse riikliku alkoholiregistri volitatud töötlejale registrikande tegemiseks;
+- 4) [Kehtetu]
 
 - 5) alkohol saadetakse liiduvälisest riigist füüsilisele isikule mitteärilisel eesmärgil kasutamiseks;
 

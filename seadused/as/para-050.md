@@ -6,6 +6,6 @@
 
 - 1) plommida või pitseerida hoiukoht, kus olev alkohol kuulub või võib kuuluda konfiskeerimisele;
 
-- 2) kui ta avastab mootorsõidukis või selle haagises alkoholi, mis kuulub või võib kuuluda konfiskeerimisele, suunata see mootorsõiduk alkoholi mahalaadimiseks lähimasse paika, kus on võimalik äravõetud alkoholi hoida;
+- 2) kui ta avastab mootorsõidukis või selle haagises alkoholi, mis kuulub või võib kuuluda konfiskeerimisele, suunata see mootorsõiduk alkoholi mahalaadimiseks lähimasse paika, kus on võimalik äravõetud alkoholi hoida.
 
-- 3) saada ametialaseks kasutamiseks riiklikust alkoholiregistrist kõiki andmeid.
+- 3) [Kehtetu]
