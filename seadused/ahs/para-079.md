@@ -1,1 +1,3 @@
-# § 79. Välisteenistuse seaduse muutmine
+# § 79.
+
+[Käesolevast tekstist välja jäetud.]
