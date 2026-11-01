@@ -1,10 +1,10 @@
 # § 18. Dokumendid alkoholi impordil
 
-(1) Alkoholi impordil peab tolliametnik kontrollima lisaks tollieeskirjades sätestatud nõuetele riikliku alkoholiregistri registrikande olemasolu, millest nähtub, et imporditav alkohol on kantud riiklikku alkoholiregistrisse importija taotlusel.
+(1) [Kehtetu]
 
-(2) Alkoholi impordil ei ole riikliku alkoholiregistri registrikande olemasolu nõutav, kui alkoholi kohta koostatakse tollideklaratsioon lähtuvalt käesoleva seaduse § 6 lõikes 2 või 3 sätestatust.
+(2) [Kehtetu]
 
-(3) Käesoleva seaduse § 6 lõikes 2 nimetatud juhtudel tehakse tollideklaratsioonis asjakohane märge.
+(3) [Kehtetu]
 
 (4) Imporditava alkoholi kohta koostatavas tollideklaratsioonis peab kajastuma:
 

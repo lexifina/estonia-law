@@ -10,7 +10,7 @@
 
 - 2) aktsiisikaup, mille aktsiisilaopidaja on kasutanud kvaliteedi kontrollimiseks või saatnud akrediteeritud ja sõltumatusse laborisse kvaliteedi kontrollimiseks või mille aktsiisilaopidaja on kasutanud tootmisseadmete puhastamiseks või muul sarnasel tootmistegevuse otstarbel tema enda kehtestatud ja Maksu- ja Tolliameti aktsepteeritud kulunormide piires;
 
-- 2¹) alkohol, mis esitatakse riiklikku alkoholiregistrisse kandmise eesmärgil akrediteeritud ja sõltumatusse laborisse analüüsimiseks;
+- 2¹) [Kehtetu]
 
 - 3) peremehetu alkohol, mis on maksuhalduri järelevalve all täielikult denatureeritud;
 
