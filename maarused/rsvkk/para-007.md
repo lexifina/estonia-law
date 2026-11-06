@@ -18,7 +18,7 @@
 
 - 3) julgeolekuasutuse eelarve kulude liigendus, eelarve täitmise aruandlus, eelarve planeering ja investeeringud. See teave salastatakse salajasel tasemel 50 aastaks.
 
-(3) Hädaolukorra lahendamisel julgeolekuasutuse tegevust kajastava teabe osas on riigisaladuseks hädaolukorra lahendamisel julgeolekuasutuse tegevust kajastav teave, sealhulgas kasutatavad meetodid ja taktika ning hädaolukorra lahendamisel osalevate ametnike tegevusjuhised. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks. Salastatus kustub teabe avalikul kasutamisel hädaolukorras.
+(3) Kriisiolukorra lahendamisel julgeolekuasutuse tegevust kajastava teabe osas on riigisaladuseks kriisiolukorra lahendamisel julgeolekuasutuse tegevust kajastav teave, sealhulgas kasutatavad meetodid ja taktika ning kriisiolukorra lahendamisel osalevate ametnike tegevusjuhised. See teave salastatakse konfidentsiaalsel tasemel 20 aastaks. Salastatus kustub teabe avalikul kasutamisel kriisiolukorras.
 
 (4) Julgeolekuasutuse ülesannete täitmisel varjatult kogutud teabe ja selle kogumist kajastava teabe osas on riigisaladuseks:
 
@@ -82,9 +82,9 @@
 
 - 4) Riigikantseleis julgeolekuasutuste tööd koordineeriva ja Vabariigi Valitsuse julgeolekukomisjoni tööd korraldava struktuuriüksuse ja teenistujate või Siseministeeriumis ja Kaitseministeeriumis julgeolekuasutuste tööd suunava ja koordineeriva struktuuriüksuse ja teenistujate ülesanded, välja arvatud teave, mille avalikustamine ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel 25 aastaks;
 
-- 5) Riigikantseleis julgeolekuasutuste tööd koordineeriva ja Vabariigi Valitsuse julgeolekukomisjoni tööd korraldava struktuuriüksuse poolt koostatud ohuhinnangud ja riigi julgeolekuteabe hanke ja analüüsi kava. See teave salastatakse salajasel tasemel 50 aastaks;
+- 5) Riigikantseleis julgeolekuasutuste tööd koordineeriva ja Vabariigi Valitsuse julgeolekukomisjoni tööd korraldava struktuuriüksuse poolt koostatud ohuhinnangud, välja arvatud teave, mille avalikustamine ei kahjusta Eesti Vabariigi julgeolekut, ning riigi julgeolekuteabe hanke ja analüüsi kava. See teave salastatakse salajasel tasemel 50 aastaks;
 
-- 6) Riigikantseleis julgeolekuasutuste tööd koordineeriva ja Vabariigi Valitsuse julgeolekukomisjoni tööd korraldava struktuuriüksuse või Siseministeeriumis ja Kaitseministeeriumis julgeolekuasutuste tööd suunava ja koordineeriva struktuuriüksuse poolt julgeolekuteabe alusel analüüsitud ning koostatud teave. See teave salastatakse salajasel tasemel 50 aastaks;
+- 6) Riigikantseleis julgeolekuasutuste tööd koordineeriva ja Vabariigi Valitsuse julgeolekukomisjoni tööd korraldava struktuuriüksuse või Siseministeeriumis ja Kaitseministeeriumis julgeolekuasutuste tööd suunava ja koordineeriva struktuuriüksuse poolt julgeolekuteabe alusel analüüsitud ning koostatud teave, välja arvatud teave, mille avalikustamine ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 50 aastaks;
 
 - 6¹) Siseministeeriumi ja Kaitseministeeriumi koostatud julgeolekuasutuse tegevuse suunamist ja koordineerimist kajastav teave, välja arvatud teave, mille avalikustamine ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 25 aastaks;
 
