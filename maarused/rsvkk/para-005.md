@@ -1,6 +1,6 @@
-# § 5. Riigikaitse riigisaladuse alaliigid
+# § 5. Kriisiolukorra ja riigikaitse riigisaladus
 
-(1) Riigikaitse ettevalmistamist, juhtimist ja tegevust käsitleva teabe osas on riigisaladuseks:
+(1) Tsiviilkriisiks ja riigikaitseks valmistumist, selle juhtimist ja tegevust käsitleva teabe osas on riigisaladuseks:
 
 - 1) [Kehtetu]
 
@@ -48,9 +48,9 @@
 
 - 21) teave küberoperatsioonide korraldamiseks kasutatavate meetodite ja vahendite kohta, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel 50 aastaks;
 
-- 22) riigikaitse ühtseks planeerimiseks töödeldav riigikaitseülesannetega täidesaatva riigivõimu asutuse või asutuste tegevusi, võimeid ja vajadusi kajastav koondteave, välja arvatud teave, mille avalikuks tulek ei kahjusta riigi julgeolekut. See teave salastatakse salajasel tasemel kuni 50 aastaks;
+- 22) kriisiolukorraks valmisoleku ja riigikaitse ühtseks planeerimiseks töödeldav püsiva kriisiülesandega täidesaatva riigivõimu asutuse või asutuste tegevusi, võimeid ja vajadusi kajastav koondteave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse salajasel tasemel kuni 50 aastaks;
 
-- 23) riigikaitseülesandega täidesaatva riigivõimu asutuse riigikaitseks valmistumist, sealhulgas tegevusi, võimeid ja vajadusi kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel kuni 50 aastaks.
+- 23) püsiva kriisiülesandega täidesaatva riigivõimu asutuse tsiviilkriisiks ja riigikaitseks valmistumist, sealhulgas tegevusi, võimeid ja vajadusi kajastav teave, välja arvatud teave, mille avalikuks tulek ei kahjusta Eesti Vabariigi julgeolekut. See teave salastatakse piiratud tasemel kuni 50 aastaks.
 
 (2) Mobilisatsiooni ettevalmistamist ja läbiviimist käsitleva teabe osas on riigisaladuseks:
 
@@ -94,9 +94,9 @@
 
 - 7) radari tegevusseisund ja hooldusajad üldise kaitsevalmiduse ajal. See teave salastatakse piiratud tasemel üheks aastaks;
 
-- 8) radari tegevusseisund ja hooldusajad kõrgendatud kaitsevalmiduse, sõjaseisukorra, erakorralise seisukorra ja mobilisatsiooni ajal. See teave salastatakse salajasel tasemel üheks aastaks;
+- 8) radari tegevusseisund ja hooldusajad mobilisatsiooni, riigikaitselise kriisiolukorra, välja arvatud demobilisatsiooni ajal. See teave salastatakse salajasel tasemel üheks aastaks;
 
-- 9) radari ja seiresüsteemi kõrgendatud kaitsevalmiduse, sõjaseisukorra, erakorralise seisukorra ja mobilisatsiooni ajaks planeeritud asukoht täpsusega üle ühe sekundi. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
+- 9) radari ja seiresüsteemi mobilisatsiooni, riigikaitselise kriisiolukorra, välja arvatud demobilisatsiooni ajaks planeeritud asukoht täpsusega üle ühe sekundi. See teave salastatakse konfidentsiaalsel tasemel 10 aastaks;
 
 - 10) teave õhukaitsesüsteemi koodnimetuse rakendamise ja kindlale süsteemile määramise kohta. See teave salastatakse piiratud tasemel 10 aastaks. Õhukaitsesüsteemi koodnimetus ei ole riigisaladus;
 
@@ -110,7 +110,7 @@
 
 - 15) teave õhukaitsesüsteemi tegevusseisundi kohta üldise kaitsevalmiduse ajal. See teave salastatakse piiratud tasemel üheks aastaks;
 
-- 16) teave õhukaitsesüsteemi tegevusseisundi kohta kõrgendatud kaitsevalmiduse, sõjaseisukorra, erakorralise seisukorra ja mobilisatsiooni ajal. See teave salastatakse salajasel tasemel üheks aastaks;
+- 16) teave õhukaitsesüsteemi tegevusseisundi kohta mobilisatsiooni, riigikaitselise kriisiolukorra, välja arvatud demobilisatsiooni ajal. See teave salastatakse salajasel tasemel üheks aastaks;
 
 - 17) mereseirevahenditega kogutud ja analüüsitud teave. See teave salastatakse salajasel tasemel 10 aastaks;
 
