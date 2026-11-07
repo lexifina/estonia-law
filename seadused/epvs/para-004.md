@@ -1,10 +1,10 @@
 # § 4. Hääletamis- ja kandideerimisõigus
 
-(1) Hääletamisõigus on Eesti kodanikul, kes on valimiste päevaks saanud 18-aastaseks.
+(1) Hääletamisõigus on Eesti kodanikul, kes on valimispäevaks saanud 16-aastaseks.
 
 (2) Hääletamisõigus on Eesti kodakondsust mitteomaval Euroopa Liidu kodanikul (edaspidi Euroopa Liidu kodanik):
 
-- 1) kes on valimispäevaks saanud 18-aastaseks;
+- 1) kes on valimispäevaks saanud 16-aastaseks;
 
 - 2) kelle püsiv elukoht on Eestis, see tähendab tema elukoha aadressiandmed on kantud Eesti Rahvastikuregistrisse (edaspidi rahvastikuregister);
 
@@ -16,11 +16,11 @@
 
 - 2) kohtu poolt süüdi mõistetud kuriteos ja kannab vanglakaristust.
 
-(4) Kandideerimisõigus on Eesti kodanikul, kes on valimispäeval vähemalt 21-aastane.
+(4) Kandideerimisõigus on Eesti kodanikul, kes on valimispäeval vähemalt 18-aastane.
 
 (5) Kandideerimisõigus on Euroopa Liidu kodanikul:
 
-- 1) kes on valimispäeval vähemalt 21-aastane;
+- 1) kes on valimispäeval vähemalt 18-aastane;
 
 - 2) kelle püsiv elukoht on Eestis, see tähendab tema elukoha aadressiandmed on kantud rahvastikuregistrisse;
 

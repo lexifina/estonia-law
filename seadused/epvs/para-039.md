@@ -2,7 +2,7 @@
 
 (1) Eelhääletamine toimub käesoleva seaduse §-s 38 ettenähtud korras.
 
-(2) Eelhääletamise õigus on valijate nimekirjas oleval valijal, kes sellel eelhääletamise päeval on vähemalt 18-aastane.
+(2) Eelhääletamise õigus on valijate nimekirjas oleval valijal, kes sellel eelhääletamise päeval on vähemalt 16-aastane.
 
 (3) Eelhääletamist korraldavad vähemalt kolm jaoskonnakomisjoni liiget.
 
