@@ -7,7 +7,7 @@
   "mark": 1093,
   "draft_type": "OE",
   "draft_type_name": "otsuse eelnõu",
-  "title": "Riigikogu otsus „Riigigarantii andmine Multilateraalse Investeeringute Tagamise Agentuurile Ukraina ülesehitamise ja majanduse toetamiseks\"",
+  "title": "Riigikogu otsus „Riigigarantii andmine Multilateraalsele Investeeringute Tagamise Agentuurile Ukraina ülesehitamise ja majanduse toetamiseks\"",
   "initiated": "2026-11-16",
   "active_stage": "TEINE_LUGEMINE",
   "active_status": "SAADETUD_II_LUGEMISELE",
@@ -18,6 +18,6 @@
   "uuid": "f48d65e0-1c23-4264-beac-7a3ec3f1ccc4",
   "source": "https://api.riigikogu.ee/api/volumes/drafts/f48d65e0-1c23-4264-beac-7a3ec3f1ccc4",
   "listing": "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
-  "status_as_of": "2026-12-09",
+  "status_as_of": "2026-12-15",
   "text_status": "metadata only; texts, readings and votes at the source link"
 }
