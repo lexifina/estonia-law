@@ -8,7 +8,7 @@
 
 - 3) massihävitusrelvade, nende valmistamiseks kasutatavate materjalide, riistvara, tarkvara ja tehnoloogia edastamine ja vedu ning nendega seotud teenused sihtriigist olenemata, välja arvatud juhul, kui see on vältimatult vajalik nende hävitamise eesmärgil;
 
-- 4) jalaväemiinide vedu ja nendega seotud teenus, välja arvatud juhul, kui see on vältimatult vajalik väljaõppe või nende hävitamise eesmärgil;
+- 4) [Kehtetu]
 
 - 5) inimõiguste rikkumiseks kasutatava kauba vedu ja sellega seotud teenus sihtriigist olenemata, välja arvatud juhul, kui kaupa kasutatakse selle ajaloolise väärtuse tõttu avalikuks eksponeerimiseks muuseumis;
 
