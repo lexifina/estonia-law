@@ -4,7 +4,7 @@
 
 (2) [Kehtetu]
 
-(3)
+(3) [Kehtetu]
 
 (4) Teises riigis laskekõlbmatuks muudetud relva kohta, millel ei ole Euroopa Komisjoni rakendusmääruse III lisas sätestatud tõendit, peab relva Eestisse toonud isik esitama taotluse Politsei- ja Piirivalveametile relva laskekõlbmatusnõuetele vastavuse tuvastamiseks 30 päeva jooksul relva Eestisse toomisest arvates.
 
