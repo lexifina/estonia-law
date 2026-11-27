@@ -16,6 +16,8 @@
 
 - 7) maksejuhise täitmise maksimaalne tähtaeg;
 
+- 7¹) maksejuhise kättesaamise edasilükkamise ja lisaturvameetmete rakendamise tingimused tulenevalt käesoleva seaduse §-st 724⁷;
+
 - 8) teave võimaluse kohta kokku leppida makseinstrumendi kaudu tehtavate tehingute kululimiitides vastavalt käesoleva seaduse § 733¹¹ lõikes 2 sätestatule;
 
 - 8¹) ühismärgistusega kaardipõhise makseinstrumendi korral kliendi õigused tulenevalt Euroopa Parlamendi ja nõukogu määruse (EL) nr 2015/751 artikli 8 lõikest 2;
