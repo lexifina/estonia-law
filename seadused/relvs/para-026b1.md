@@ -4,7 +4,7 @@
 
 (2) Politsei- ja Piirivalveamet vaatab taotluse läbi kahe kuu jooksul arvates kõigi nõutavate dokumentide esitamise ja riigilõivu tasumise päevast.
 
-(3) Politsei- ja Piirivalveamet keeldub kollektsioneerimisloa andmisest, kui esineb käesoleva seaduse § 25 lõikes 2 või 3 või § 40 lõikes 1 sätestatud asjaolu.
+(3) Politsei- ja Piirivalveamet keeldub kollektsioneerimisloa andmisest, kui esineb käesoleva seaduse § 25 lõikes 2 või § 40 lõikes 1 sätestatud asjaolu.
 
 (4) Politsei- ja Piirivalveamet võib keelduda kollektsioneerimisloa andmisest, kui esineb käesoleva seaduse § 40 lõikes 1¹ sätestatud asjaolu või kui loa taotleja ohustab avalikku korda.
 
@@ -12,7 +12,7 @@
 
 (6) Kollektsioneerimisluba kehtib kuni viis aastat. Loa kehtivusaja lõppemisel võib loa kehtivust pikendada, kui juriidiline isik vastab käesolevas seaduses sätestatud nõuetele.
 
-(7) Politsei- ja Piirivalveamet peatab kollektsioneerimisloa kehtivuse, kui esineb käesoleva seaduse § 25 lõikes 2 või 3 või § 43 lõike 1 punktis 3–4 või 7 nimetatud asjaolu.
+(7) Politsei- ja Piirivalveamet peatab kollektsioneerimisloa kehtivuse, kui esineb käesoleva seaduse § 25 lõikes 2 või § 43 lõike 1 punktis 3–4 või 7 nimetatud asjaolu.
 
 (8) Politsei- ja Piirivalveamet võib peatada juriidilise isiku kollektsioneerimisloa kehtivuse või tunnistada kollektsioneerimisloa kehtetuks käesoleva seaduse § 40 lõike 1¹ punktides 1‒4 sätestatud juhtudel või kui loa omanik ohustab avalikku korda.
 

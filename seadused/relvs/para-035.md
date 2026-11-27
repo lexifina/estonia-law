@@ -20,6 +20,8 @@
 
 (6) Relvaloa või paralleelrelvaloa võib väljastada isikule, kes on sooritanud eksami, mis koosneb teooriaeksamist ja relva käsitsemise katsest (edaspidi koos relvaeksam). Kui taotletakse gaasi- või akustilise relva soetamisluba või relvaluba, ei pea relvaeksamil relva käsitsemise katset sooritama. Relvaeksami tulemus kehtib üks aasta selle sooritamise päevast arvates.
 
+(6¹) Relva käsitsemise katset ei pea sooritama jahitunnistust omav jahipidamise otstarbel püssile relvaluba või soetamisluba taotlev füüsiline isik, kelle jahieksami käigus sooritatud laskekatsest või suuruluki jahilaskekatse sooritamisest on möödunud vähem kui kuus kuud.
+
 (7) Relvaeksam sooritatakse eesti keeles.
 
 (8) Enne relvaeksamit peab isik tasuma riigilõivu.
@@ -28,9 +30,11 @@
 
 (10) Käesoleva paragrahvi lõike 2 punktides 3 ja 4 ning lõikes 6 sätestatud nõudeid ei kohaldata:
 
-- 1) politseiametnikule, vanglaametnikule, demineerija kutsega Päästeameti ametnikule ja tegevväelasele, kellel on teenistus- või sõjaväerelva kandmise õigus ning kes vastab politsei-, vangla-, pääste- või tegevteenistusse asumisel esitatavatele tervisenõuetele;
+- 1) julgeolekuasutuse ametnikule, politseiametnikule, vanglaametnikule, demineerija kutsega Päästeameti ametnikule ja tegevväelasele, kellel on teenistus- või sõjaväerelva kandmise õigus ning kes vastab julgeolekuasutuse ametniku tervisenõuetele või politsei-, vangla-, pääste- või tegevteenistusse asumisel esitatavatele tervisenõuetele;
 
 - 2) abipolitseinikule, kellele on antud abipolitseiniku seaduse §-s 12 sätestatud alusel ja korras tulirelva kandmise õigus ning kes vastab abipolitseinikuks asumisel esitatavatele tervisenõuetele;
+
+- 2¹) tolliametnikule ja keskkonnakaitseinspektorile, kellel on teenistuses tulirelva kandmise õigus ning käesoleva seaduse §-s 35¹ sätestatud kehtiv tervisetõend;
 
 - 3) Kaitseliidu tegevliikmele, kellel on Kaitseliidu relva kandmise luba ja käesoleva seaduse §-s 35¹ sätestatud kehtiv tervisetõend;
 

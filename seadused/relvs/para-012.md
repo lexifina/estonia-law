@@ -21,3 +21,13 @@
 - 2) vintraudne – tulirelv, mille relvaraua õõnes on vintsooned;
 
 - 3) kombineeritud – sile- ja vintraudade kombinatsiooniga tulirelv.
+
+(4) Tulirelvade liigid laadimisviisi järgi on:
+
+- 1) automaattulirelv – tulirelv, mis laeb ennast automaatselt iga kord pärast lasku ja millega saab päästiku ühekordsel vajutamisel teha rohkem kui ühe lasu;
+
+- 2) poolautomaatne tulirelv – tulirelv, mis laeb ennast automaatselt iga kord pärast lasku ja millega saab päästiku ühekordsel vajutamisel teha ainult ühe lasu;
+
+- 3) käsitsi laetav mitmelasuline tulirelv – tulirelv, mis laetakse iga kord pärast lasku padrunisalvest või -pesast käsitsi käitatava mehhanismiga;
+
+- 4) ühelasuline tulirelv – ilma padrunisalveta tulirelv, mida laetakse enne iga lasku, pannes padruni käsitsi padrunipessa või relvaraua tagaosas olevasse laadimiskohta.

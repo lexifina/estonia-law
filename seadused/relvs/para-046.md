@@ -12,29 +12,29 @@
 
 (5) Füüsiline isik võib hoida laskemoona järgmistes kogustes:
 
-- 1) kuni 200 padrunit isiku omandis või valduses olevate turvalisuse tagamise otstarbega tulirelvade kohta;
+- 1) kuni 1200 padrunit isiku omandis või valduses olevate turvalisuse tagamise otstarbega tulirelvade kohta;
 
-- 2) kuni 100 gaasirelvapadrunit;
+- 2) kuni 300 gaasirelvapadrunit;
 
-- 3) kuni 300 padrunit iga vintraudse jahitulirelva kohta;
+- 3) kuni 1000 padrunit iga vintraudse jahitulirelva kohta;
 
-- 4) kuni 300 padrunit iga sileraudse jahitulirelva kohta;
+- 4) kuni 1000 padrunit iga sileraudse jahitulirelva kohta;
 
-- 5) kuni 5000 padrunit isiku omandis või valduses olevate sporditulirelvade kohta;
+- 5) kuni 10 000 padrunit isiku omandis või valduses olevate sporditulirelvade kohta;
 
-- 6) kuni 1 kg püssirohtu iga tulirelva kohta, kuid kokku mitte üle 5 kg;
+- 6) kuni 1 kilogramm püssirohtu iga tulirelva kohta, kuid kokku mitte üle 5 kilogrammi;
 
-- 7) kuni 5000 sütikut.
+- 7) kuni 10 000 sütikut.
 
 (5¹) Kui isiku nimele on registreeritud tulirelv, millel on mitu otstarvet, võib füüsiline isik hoida laskemoona koguses, mis ei ületa suurima lubatud kogusega otstarbe laskemoona kogust.
 
 (5²) Kui füüsilise isiku nimele on registreeritud tulirelv, millel on mitu otstarvet, ning tema omandis või valduses on sõjaväerelvade registrisse kantud Kaitseliidu tegevliikme relv, võib see füüsiline isik hoida laskemoona käesoleva paragrahvi lõikes 5 nimetatud koguses teenistus- ja tsiviilrelvade registrisse kantud relvade kohta ja Kaitseliidu seaduse § 46 lõikes 7 nimetatud koguses sõjaväerelvade registrisse kantud relvade kohta, kuid kokku mitte rohkem kui 10 000 padrunit.
 
-(6) Padruneid, püssirohtu ja sütikuid hoitakse relvakapis relvadest eraldi lukustatavas osas või relvahoidlas.
+(6) Padruneid, püssirohtu ja sütikuid hoitakse relvakapis või relvahoidlas.
 
-(7) Teisi relvi hoitakse hoiukohas, mis asub relvakapis, lukustatavas sahtlis või laekas.
+(7) [Kehtetu]
 
-(8) Relvakapp, lukustatav sahtel ega laegas ei ole nõutav ühe relva ja selle laskemoona puhul. Sel juhul tuleb relva ja selle laskemoona hoida hoiukohas, mis on kõrvalisele isikule raskesti avastatav ja kättesaadav. Ühte piiratud käibega padrunisalvega tulirelva ja selle laskemoona tuleb hoida käesoleva paragrahvi lõigetes 3–6 sätestatud korras.
+(8) Relvaomaniku viibimisel hoiukohas võib ühte turvalisuse otstarbel registreeritud tulirelva ja kuni 50 padrunit hoida väljaspool relvakappi või relvahoidlat. Sel juhul tuleb relva ja selle laskemoona hoida hoiukohas, mis on kõrvalisele isikule raskesti avastatav ja kättesaadav.
 
 (8¹) Akustilist relva tuleb hoida hoiukohas, mis on kõrvalisele isikule raskesti avastatav ja kättesaadav. Rohkem kui ühte akustilist relva ja vähemalt ühte piiratud käibega padrunisalvega akustilist relva tuleb hoida relvakapis.
 

@@ -16,7 +16,7 @@
 
 - 2) kollektsiooni pidaja elu- või asukoha aadress;
 
-- 3) relvahoidla aadress;
+- 3) hoiukoha aadress;
 
 - 4) kollektsioneeritava relva või laskemoona liik, mark, mudel, kaliiber ja markeering;
 
@@ -56,11 +56,13 @@
 
 (6) Kollektsiooni kuuluvate relvade ja padrunite hoidmine, edasitoimetamine, võõrandamine ja vedu peab toimuma käesoleva seadusega kehtestatud tingimustel ja korras.
 
-(6¹) Kui kollektsiooni kuuluvad üksnes padrunid või relvad, välja arvatud tulirelvad, hoitakse neid relvakapis või relvahoidlas.
+(6¹) Kui kollektsiooni kuuluvad üksnes padrunid või kuni kaheksa piiratud tsiviilkäibega relva, välja arvatud piiratud tsiviilkäibega külmrelvad, hoitakse neid relvakapis või relvahoidlas.
 
 (6²) Kollektsiooni kuuluva piiratud käibega padrunisalve võõrandamine peab toimuma käesoleva seadusega kehtestatud tingimustel ja korras.
 
-(7) Kollektsiooni kuuluvaid tulirelvi tuleb hoida relvahoidlas käesoleva seaduse §-s 46 sätestatud tingimustel ja korras.
+(7) Kollektsiooni kuuluvaid sõjarelvi ja üle kaheksa piiratud tsiviilkäibega relva, välja arvatud piiratud tsiviilkäibega külmrelvad, tuleb hoida relvahoidlas käesoleva seaduse §-s 46 sätestatud tingimustel ja korras.
+
+(7¹) Piiratud tsiviilkäibega külmrelva tuleb hoida hoiukohas tingimustes, mis tagavad selle säilimise ja ohutuse ümbrusele ning välistavad sellele kõrvalise isiku juurdepääsu.
 
 (8) Kollektsiooni kuuluvat relva ja padrunit võib eksponeerida relvahoidlas. Väljaspool relvahoidlat võib kollektsiooni kuuluvat relva ja padrunit eksponeerida Politsei- ja Piirivalveameti ühekordse loa alusel, milles määratakse tingimused relva ja padrunite eksponeerimiseks.
 

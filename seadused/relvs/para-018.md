@@ -8,6 +8,12 @@
 
 - 2¹) hoiatus- ja signaalrelv, mis vastab käesoleva seaduse alusel kehtestatud tehnilistele nõuetele ning millest ei ole võimalik tulistada gaasipadrunis sisalduva gaasilaenguga;
 
+- 2²) enne 1870. aastat valmistatud tulirelva ja selle koopia tingimusel, et nendest ei saa tulistada käesoleva seaduse §-des 19 ja 20 nimetatud laskemoona;
+
+- 2³) laskekõlbmatuks muudetud relv, mille kohta on väljastatud Euroopa Komisjoni rakendusmääruse III lisas sätestatud laskekõlbmatust tõendav dokument;
+
+- 2⁴) enne 2016. aasta 8. aprilli laskekõlbmatuks muudetud relv, mille kohta on käesoleva seaduse alusel väljastatud laskekõlbmatust tõendav tunnistus;
+
 - 3) jahinuga ja -puss;
 
 - 3¹) tääknuga;
@@ -28,7 +34,7 @@
 
 (2) Piiramata tsiviilkäibega padrunikomponent on kuul, haavel või muu lendkeha ja padrunikest.
 
-(3) Piiramata tsiviilkäibega relvale ja laskemoonale laieneb käesolev seadus üksnes käesoleva paragrahvi lõigete 4–9 ning käesoleva seaduse § 10 lõike 1 ja § 28 lõike 2 osas.
+(3) Piiramata tsiviilkäibega relva ja laskemoona käitlemisele kohaldatakse üksnes käesoleva paragrahvi lõigetes 4–9, käesoleva seaduse § 10 lõikes 1, § 28 lõikes 2, §-s 66, § 74 lõike 2 punktides 2 ja 3 ning §-s 75¹ sätestatut.
 
 (4) Piiramata tsiviilkäibega relva ega selle laskemoona ei või soetada, omada, vallata, kanda, hoida ega edasi toimetada alla 18-aastane isik.
 

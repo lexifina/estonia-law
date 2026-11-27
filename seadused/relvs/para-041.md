@@ -10,6 +10,8 @@
 
 - 3) dokumendid, mis tõendavad loa omaja vastavust käesoleva seaduse § 29 lõikes 2 või 3, § 30 lõikes 2 või 5 või § 34 lõikes 1¹, 1², 1³, 1⁴ või 1⁵ sätestatud nõudele.
 
+(2¹) Kui pikendatakse käesoleva seaduse § 28 lõike 1 punktis 2¹ nimetatud otstarbega relva relvaloa või paralleelrelvaloa kehtivust ning loa omajal puudub § 34 lõikes 1⁴ nimetatud tõend selle kohta, et ta on taotlemisele eelnenud 12 kuu jooksul osalenud laskevõistlusel, mille on korraldanud laskespordiorganisatsioon, või laskevõistlusel, kuhu on laskespordiorganisatsioon korraldajana kaasatud, võib loa omaja põhjendatud taotluse alusel Politsei- ja Piirivalveamet lubada loa omajal esitada tõendi selle kohta, et ta on osalenud vastaval laskevõistlusel taotluse esitamisele eelnenud 24 kuu jooksul.
+
 (3) Paralleelrelvaloa kehtivuse pikendamiseks tuleb peale käesoleva paragrahvi lõikes 2 loetletud dokumentide esitada relvaomaniku ees- ja perekonnanimi, isikukood, kontaktandmed ning nõusolek tema relva kasutamiseks paralleelrelvaloa alusel.
 
 (4) Relvakandmisloa kehtivuse pikendamiseks tuleb peale käesoleva paragrahvi lõikes 2 loetletud dokumentide esitada loa omaja ees- ja perekonnanimi, isikukood ning kontaktandmed.

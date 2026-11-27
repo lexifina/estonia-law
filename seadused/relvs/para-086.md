@@ -18,6 +18,6 @@
 
 (7¹) Piiratud käibega padrunisalvega tulirelva võib laenutada üksnes selle laskeinstruktori juuresolekul, kellel on käesoleva seaduse § 28 lõike 1 punktis 2¹ nimetatud otstarbega relvaluba.
 
-(8) Õppeasutuse või põhikirja alusel tegutseva laskespordiklubi lasketiirus või laskepaigas võib laskeinstruktori või relvaluba omava lapsevanema vahetu järelevalve all sporditulirelva kasutada anda vähemalt 12-aastasele isikule. Relvaluba omav lapsevanem või laskeinstruktor võib oma vastutusel ja vahetu järelevalve all anda lasketiirus või laskepaigas oma isiklikku tulirelva ja selle laskemoona kasutada vähemalt 12-aastasele lapsele.
+(8) Õppeasutuse või põhikirja alusel tegutseva laskespordiklubi lasketiirus või laskepaigas võib laskeinstruktori või relvaluba omava lapsevanema vahetu järelevalve all sporditulirelva kasutada anda vähemalt 12-aastasele isikule. Relvaluba omav lapsevanem või laskeinstruktor võib oma vastutusel ja vahetu järelevalve all anda lasketiirus või laskepaigas oma isiklikku tulirelva ja selle laskemoona kasutada vähemalt 12-aastasele isikule.
 
 (9) Pärast relva kasutamist tuleb laenutatud relv viivitamata tagastada laenutajale. Relva väljaviimine lasketiirust või laskepaigast on keelatud.

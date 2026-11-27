@@ -32,12 +32,14 @@
 
 - 2) soomustläbiv laskemoon – tulirelva padrun, mille kuulil on soomustläbistav kõvasüdamik;
 
-- 3) soomust läbistava toimega lõhkelaskemoon ja sellise laskemoona kuulid;
+- 3) lõhkelaskemoon – tulirelva laskemoon, mille kuulis on takistusega kokkupõrkel lõhkev laeng;
 
-- 4) soomust läbistava toimega süütelaskemoon ja sellise laskemoona kuulid;
+- 4) süütelaskemoon – tulirelva laskemoon, mille kuulis on kokkupuutel õhuga või kokkupõrkel takistusega süttiv keemiline segu;
 
 - 5) õõnsaotsalise kuuliga püstoli- ja revolvripadrun;
 
 - 6) eriohtlikkusega relvade, granaadiheitja ja käesoleva seaduse § 83³ lõike 1 punktides 2–4 nimetatud sõjarelva laskemoon.
+
+(4¹) Tsiviilkäibes keelatud padrunikomponendid on käesoleva paragrahvi lõike 4 punktides 1–5 nimetatud laskemoona kuul ja muu lendkeha.
 
 (5) Eriohtlikkusega relvade ja laskemoona liikide loetelu kehtestab valdkonna eest vastutav minister määrusega.

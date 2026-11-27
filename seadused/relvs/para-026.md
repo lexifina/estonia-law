@@ -8,17 +8,17 @@
 
 (4) Politsei- ja Piirivalveamet keeldub kollektsioneerimisloa andmisest, kui esineb käesoleva seaduse § 36 lõikes 1 sätestatud asjaolu, välja arvatud sama lõike punktis 3 sätestatu.
 
-(5) Politsei- ja Piirivalveamet võib keelduda kollektsioneerimisloa andmisest, kui esineb käesoleva seaduse § 25 lõikes 2 või 3 või § 36 lõikes 4 sätestatud asjaolu või kui loa taotleja ohustab avalikku korda.
+(5) Politsei- ja Piirivalveamet võib keelduda kollektsioneerimisloa andmisest, kui esineb käesoleva seaduse § 25 lõikes 2 või § 36 lõikes 4 sätestatud asjaolu või kui loa taotleja ohustab avalikku korda.
 
 (6) Kollektsioneerimisloal märgitakse kollektsioonis säilitamiseks lubatud relvade ja padrunite liigid, samuti kollektsiooni kuuluvad teenistus- ja tsiviilrelvade registris registreeritud relvad.
 
 (7) Kollektsioneerimisluba kehtib kuni viis aastat, ent mitte kauem kui isikule väljastatud tervisetõend. Loa kehtivusaja lõppemisel võib loa kehtivust pikendada, kui isik vastab käesolevas seaduses sätestatud nõuetele.
 
-(8) Politsei- ja Piirivalveamet peatab kollektsioneerimisloa kehtivuse, kui esineb käesoleva seaduse § 25 lõikes 2 või 3 või § 43 lõike 1 punktis 1–3, 5 või 8 sätestatud asjaolu. Kollektsioneerimisloa kehtivuse peatamisel arvestatakse käesoleva seaduse § 43 lõigetes 1¹ ja 1² sätestatut.
+(8) Politsei- ja Piirivalveamet peatab kollektsioneerimisloa kehtivuse, kui esineb käesoleva seaduse § 25 lõikes 2 või § 43 lõike 1 punktis 1–3, 5 või 8 sätestatud asjaolu. Kollektsioneerimisloa kehtivuse peatamisel arvestatakse käesoleva seaduse § 43 lõigetes 1¹ ja 1² sätestatut.
 
 (9) Kollektsioneerimisloa kehtivuse peatatus lõpetatakse, kui peatamise aluseks olnud asjaolud on ära langenud või luba on kehtetuks tunnistatud käesoleva paragrahvi lõikes 10 sätestatud alustel.
 
-(10) Politsei- ja Piirivalveamet tunnistab kollektsioneerimisloa kehtetuks, kui esineb käesoleva seaduse § 36 lõike 1 punktis 1, 2, 4–7, 9 või 10 või § 43 lõike 3 punktis 1, 3–6 või 9 sätestatud asjaolu.
+(10) Politsei- ja Piirivalveamet tunnistab kollektsioneerimisloa kehtetuks, kui esineb käesoleva seaduse § 36 lõike 1 punktis 1, 2, 4–6, 9 või 10 või § 43 lõike 3 punktis 1, 3–6 või 9 sätestatud asjaolu.
 
 (11) Politsei- ja Piirivalveamet võib tunnistada kollektsioneerimisloa kehtetuks, kui esineb käesoleva seaduse § 43 lõikes 3¹, 3² või 3³ sätestatud asjaolu või kui loa omanik ohustab avalikku korda.
 

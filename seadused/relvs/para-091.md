@@ -109,3 +109,11 @@
 (47) Käesoleva seaduse alusel paberil peetavat relvade, tulirelva oluliste osade, piiratud käibega padrunisalvede, helisummutite ja lasersihikute müügiraamatut, laskemoona müügiraamatut ning parandamisele, ümbertegemisele, laskekõlbmatuks muutmisele ja laskekõlbmatusnõuetele vastavuse tuvastamisele toodud relvade ning relvade parandamiseks ja ümbertegemiseks vajalike tulirelva oluliste osade arvestuse raamatut säilitatakse kuni tegevusloa kehtivuse lõppemiseni või kehtetuks tunnistamiseni. Tegevusloa kehtivuse lõppemise või kehtetuks tunnistamise korral on tegevusloa omaja kohustatud andma raamatud üle Politsei- ja Piirivalveametile hiljemalt tegevusloa kehtivuse viimasel päeval.
 
 (48) Käesoleva seaduse alusel paberil peetavat juriidilise isiku nimele registreeritud relva ja selle laskemoona väljastamise arvestuse raamatut säilitatakse viis aastat viimase sissekande kuupäevast arvates.
+
+(49) Isik, kellel on enne käesoleva lõike jõustumist vaid üks tulirelv, peab tagama käesoleva seaduse § 46 lõikes 3 sätestatud nõuetele vastava hoiukoha hiljemalt enne relvaloa kehtivuse pikendamist.
+
+(50) Kui isik on tegutsenud enne käesoleva lõike jõustumist käesoleva seaduse § 66 lõikes 5 nimetatud tegevusaladel, siis on tal kohustus esitada majandustegevusteade käesolevas seaduses sätestatud korras hiljemalt 2027. aasta 1. märtsiks.
+
+(51) Isik, kelle valduses on enne käesoleva lõike jõustumist tulirelva paukpadrun, kuid kellel sellise laskemoona käitlemise õigus puudub, võib seda omada ja vallata 24 kuu jooksul käesoleva lõike jõustumisest arvates.
+
+(52) Kui käesoleva paragrahvi lõikes 51 nimetatud isik on samas lõikes nimetatud tähtaja jooksul esitanud Politsei- ja Piirivalveametile taotluse, mille alusel võib tal tekkida õigus tulirelva paukpadrunit käidelda, võib ta paukpadrunit omada ja vallata kuni selle käitlemise õiguse tekkimiseni või taotluse rahuldamata jätmise otsuse jõustumiseni.

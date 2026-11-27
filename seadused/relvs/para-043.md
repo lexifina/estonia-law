@@ -46,7 +46,7 @@
 
 - 1) seda taotleb loa omaja või relvaomanik;
 
-- 2) loa omaja ei vasta enam käesoleva seadusega kehtestatud nõuetele või kui esineb käesoleva seaduse § 36 lõike 1 punktis 1–7, 9 või 10 või § 40 lõikes 1 nimetatud asjaolu;
+- 2) loa omaja ei vasta enam käesoleva seadusega kehtestatud nõuetele või kui esineb käesoleva seaduse § 36 lõike 1 punktis 1–6¹, 9 või 10 või § 40 lõikes 1 nimetatud asjaolu;
 
 - 3) [Kehtetu]
 
@@ -79,6 +79,8 @@
 (3²) Politsei- ja Piirivalveamet võib tunnistada soetamisloa või relvaloa kehtetuks, kui loa omaja suhtes on põhjendatud kahtlus, et ta võib ohustada Eesti Vabariigi julgeolekut.
 
 (3³) Politsei- ja Piirivalveamet võib tunnistada soetamisloa või relvaloa kehtetuks, kui loa omajat on karistatud korduvalt toimepandud süüteo eest ja tema karistusandmed ei ole karistusregistrist karistusregistri seaduse kohaselt kustutatud.
+
+(3⁴) Politsei- ja Piirivalveamet võib tunnistada soetamisloa või relvaloa kehtetuks, kui loa omaja on karistatud relva, tulirelva olulise osa või laskemoona soetamist, hoidmist, kandmist, vedu või kasutamist reguleerivas õigusaktis sätestatud nõude rikkumise eest.
 
 (4) Paralleelrelvaluba kaotab kehtivuse või selle kehtivus peatub vastavalt relvaloa kehtetuks tunnistamisel või kehtivuse peatamisel. Paralleelrelvaluba võidakse tunnistada kehtetuks ka relvaomaniku avalduse alusel.
 

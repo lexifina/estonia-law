@@ -28,7 +28,7 @@
 
 (6¹) [Kehtetu]
 
-(7) Soetamisluba on kehtiv kolme kuu jooksul, arvates loa väljastamise päevast. Luba võidakse pikendada kolme kuu võrra, kui pikendamise taotlus on esitatud enne soetamisloa kehtivusaja lõppu. Soetamisloa kehtivusaja lõppemisel tuleb taotleda uus soetamisluba.
+(7) Soetamisluba on kehtiv kuue kuu jooksul, arvates loa väljastamise päevast. Luba võidakse pikendada kuue kuu võrra, kui pikendamise taotlus on esitatud enne soetamisloa kehtivusaja lõppu. Soetamisloa kehtivusaja lõppemisel tuleb taotleda uus soetamisluba.
 
 (8) [Kehtetu]
 

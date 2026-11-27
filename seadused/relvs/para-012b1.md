@@ -2,7 +2,7 @@
 
 (1) A-klassi relvad on:
 
-- 1) automaattulirelv – tulirelv, mille ümberlaadimine toimub automaatselt iga kord pärast lasku ja millega saab päästiku ühekordsel vajutamisel teha rohkem kui ühe lasu;
+- 1) automaattulirelv;
 
 - 2) mõne muu eseme kuju imiteeriv tulirelv;
 

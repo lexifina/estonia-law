@@ -2,7 +2,7 @@
 
 (1) Isik, kelle valdusse sattusid relv ja laskemoon omaniku surma tõttu, on kohustatud need viivitamata üle andma politseile käesoleva seaduse § 44 lõigetega 3 ja 4 kehtestatud korras.
 
-(2) Alates pärandi vastuvõtmise päevast kolme kuu jooksul on pärijal õigus:
+(2) Alates pärandi vastuvõtmise päevast kuue kuu jooksul on pärijal õigus:
 
 - 1) esitada taotlus päritud relva kohta relvaloa saamiseks;
 

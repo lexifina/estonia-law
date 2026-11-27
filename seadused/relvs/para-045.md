@@ -4,7 +4,7 @@
 
 (2) Relva ja laskemoona tuleb hoida hoiukohas tingimustes, mis tagavad nende säilimise ja ohutuse ümbrusele ning välistavad neile kõrvalise isiku juurdepääsu.
 
-(3) Tulirelva hoitakse ainult tühjaks laetuna.
+(3) Tulirelva, välja arvatud revolver, hoidmisel ei tohi padrun olla padrunipesas.
 
 (4) Relva ja laskemoona hoitakse käesoleva seaduse §-s 46 sätestatud tingimustel või antakse need ajutiselt hoiule isikule, kellel on:
 
@@ -12,7 +12,7 @@
 
 - 2) tegevusluba relvade või laskemoona hoidmiseks teenusena.
 
-(5) Relva ja laskemoona ajutine hoiuleandmine relvaluba omavale isikule vormistatakse üleandmise-vastuvõtmise aktiga, mis koostatakse kahes eksemplaris, millest üks jääb hoiuleandjale ja teine hoiulevõtjale. Relvaluba omavale teisele isikule võib relva anda ajutisele hoiule kuni üheks ööpäevaks käesoleva seaduse § 46 lõigetes 3, 4 ja 7 sätestatud tingimustel.
+(5) Relva ja laskemoona ajutine hoiuleandmine relvaluba omavale isikule vormistatakse üleandmise-vastuvõtmise aktiga, mis koostatakse kahes eksemplaris, millest üks jääb hoiuleandjale ja teine hoiulevõtjale. Relvaluba omavale teisele isikule võib relva anda ajutisele hoiule kuni üheks ööpäevaks käesoleva seaduse § 46 lõigetes 3 ja 4 sätestatud tingimustel.
 
 (6) Relva ja laskemoona ajutine hoiuleandmine tegevusluba omavale isikule vormistatakse üleandmise-vastuvõtmise aktiga, mis koostatakse kahes eksemplaris, millest üks jääb hoiuleandjale ja teine hoiulevõtjale.
 

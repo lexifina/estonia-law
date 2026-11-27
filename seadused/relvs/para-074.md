@@ -24,6 +24,8 @@
 
 - 1) müüa relva või laskemoona isikule, kes ei esita oma isikut tõendavat dokumenti ja kellel ei ole relva soetamiseks seda liiki relva soetamisluba või laskemoona soetamiseks relvaluba;
 
+- 1¹) müüa piiratud tsiviilkäibega relvale mõeldud laskemoona, püssirohtu ja sütikuid käesoleva seaduse § 29 lõikes 1² nimetatud 15–18-aastasele isikule paralleelrelvaloa alusel;
+
 - 2) müüa piiramata tsiviilkäibega relva alla 18 aasta vanusele isikule;
 
 - 3) teadvalt müüa defektset relva või laskemoona;

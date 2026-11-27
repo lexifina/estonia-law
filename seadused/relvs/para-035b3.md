@@ -2,7 +2,7 @@
 
 (1) Teenistus- ja tsiviilrelvade registrisse kantud andmeid säilitatakse järgmiselt:
 
-- 1) relvade, sealhulgas laskekõlbmatute relvade, tulirelva oluliste osade, lisaseadmete, piiratud käibega padrunisalvede, laskemoona, püssirohu ja sütikute andmed – 30 aastat pärast nende hävitamist, lammutamist, kandmist sõjaväerelvade registrisse, andmist riikliku ekspertiisiasutuse relvakogusse või muuseumi relvakollektsiooni või nende Eestist alaliselt välja viimist;
+- 1) relvade, sealhulgas laskekõlbmatute relvade, tulirelva oluliste osade, tulirelva lisaseadmete, piiratud käibega padrunisalvede, laskemoona, püssirohu ja sütikute andmed – 30 aastat pärast nende hävitamist, lammutamist, kandmist sõjaväerelvade registrisse, andmist riikliku ekspertiisiasutuse relvakogusse või muuseumi relvakollektsiooni või nende Eestist alaliselt välja viimist;
 
 - 2) isikute isikuandmed – 30 aastat pärast isikule käesoleva seaduse alusel antud õiguse lõppemist.
 

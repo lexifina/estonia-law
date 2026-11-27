@@ -12,7 +12,7 @@
 
 (2) Padrunite liigid on:
 
-- 1) tulirelvapadrun, mille lendkehaks on kuul või haavel;
+- 1) tulirelvapadrun, mille lendkehaks on kuul, haavel või valgusrakett;
 
 - 2) gaasirelvapadrun, mille lendkehaks on gaas.
 
