@@ -6,7 +6,7 @@
 
 (3) Helisummuti on tulirelvaga tulistamisel tekkiva heli summutamiseks ettenähtud seade, mida on lubatud tulirelvale kinnitada ja kasutada vaid lasketiirus, laskepaigas, jahipidamisel ning jahiseaduse § 23 lõike 3 punktides 2 ja 3 nimetatud juhtudel. Helisummuti omamise õiguse annab relvaluba.
 
-(3¹) Helisummuti tulirelvale kinnitamise piirang ei kehti käesoleva seaduse § 28 lõike 1 punktis 1 või 2 või § 31 lõike 1 punktis 2 või 6 nimetatud otstarbel registreeritud püssi kohta tingimusel, et seda püssi kantakse vaid jahipidamisel, lasketiirus või laskepaigas.
+(3¹) Helisummuti tulirelvale kinnitamise piirang ei kehti vähemalt käesoleva seaduse § 28 lõike 1 punktis 1 või 2 või § 31 lõike 1 punktis 2 või 6 nimetatud otstarbel registreeritud püssi kohta tingimusel, et seda püssi kantakse vaid jahipidamisel, lasketiirus või laskepaigas.
 
 (4) Lasersihik on tulirelvale sihtimiseks ettenähtud seade, kus sihtimiseks kasutatakse laserikiirt. Lasersihikut võib soetada, omada ja vallata vaid vastava spordialaga tegelemise eesmärgil. Lasersihikut on lubatud kasutada Eesti riigilippu kandval laeval relvastatud laevakaitset osutava ettevõtja relval.
 

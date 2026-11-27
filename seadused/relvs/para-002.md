@@ -6,11 +6,11 @@
 
 - 1¹) esemetele, mis on ette nähtud häire või märguandmiseks, elupäästmiseks, loomatapuks või -uinutamiseks või tööstuslikuks või tehniliseks kasutamiseks, tingimusel et neid saab kasutada üksnes sel otstarbel;
 
-- 2) enne 1870. aastat valmistatud tulirelvale ja selle koopiale tingimusel, et nendest ei saa tulistada käesoleva seaduse §-des 19 ja 20 nimetatud laskemoona;
+- 2) [Kehtetu]
 
-- 3) laskekõlbmatuks muudetud relvale, mille kohta on väljastatud komisjoni rakendusmääruse (EL) 2015/2403, millega kehtestatakse tulirelvade laskekõlbmatuks muutmise norme ja meetodeid käsitlevad ühised suunised, et tagada laskekõlbmatuks muudetud tulirelvade jäädav kasutuskõlbmatus (edaspidi Euroopa Komisjoni rakendusmäärus), III lisas sätestatud laskekõlbmatust tõendav dokument, kui käesolev seadus ei sätesta teisiti;
+- 3) [Kehtetu]
 
-- 3¹) enne 2016. aasta 8. aprilli laskekõlbmatuks muudetud relvale, mille kohta on käesoleva seaduse alusel väljastatud laskekõlbmatust tõendav tunnistus, kui käesolev seadus ei sätesta teisiti;
+- 3¹) [Kehtetu]
 
 - 4) strateegilise kauba seaduse kohaselt demilitariseeritud sõjarelvale, kui käesolev seadus ei sätesta teisiti;
 
@@ -32,7 +32,7 @@
 
 - 11) riigi omandis ja riikliku ekspertiisiasutuse valduses olevale relvale ja laskemoonale, mida riiklik ekspertiisiasutus kasutab ekspertiiside tegemiseks, välja arvatud käesoleva seaduse §-s 10¹ sätestatud juhul;
 
-- 12) Eesti riigilippu kandval laeval relvastatud laevakaitset osutava ettevõtja teenistus- ja tsiviilrelvade registris registreerimata relvade, nende oluliste osade, lisaseadmete ja laskemoona käitlemisele, välja arvatud käesoleva seaduse 2., 12³., 13. ja 13¹. peatükk.
+- 12) Eesti riigilippu kandval laeval relvastatud laevakaitset osutava ettevõtja teenistus- ja tsiviilrelvade registris registreerimata relvade, nende oluliste osade, tulirelva lisaseadmete ja laskemoona käitlemisele, välja arvatud käesoleva seaduse 2., 12³., 13. ja 13¹. peatükk.
 
 (2) [Kehtetu]
 

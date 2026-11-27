@@ -1,6 +1,6 @@
 # § 33. Relva registreerimine
 
-(1) Kui relv soetatakse tegevusloa omajalt, kantakse soetatud relva andmed tehingu sooritamisel teenistus- ja tsiviilrelvade registris relva soetaja relvaloale. Välisriigist soetatud relva registreerimiseks ja selle andmete relvaloale kandmiseks kohustub relva soetaja esitama relva seitsme tööpäeva jooksul Eestisse saabumise päevast arvates elu- või asukohajärgsele prefektuurile.
+(1) Kui relv soetatakse tegevusloa omajalt, kantakse soetatud relva andmed tehingu sooritamisel teenistus- ja tsiviilrelvade registris relva soetaja relvaloale. Välisriigist soetatud relva registreerimiseks ja selle andmete relvaloale kandmiseks kohustub relva soetaja esitama relva kümne tööpäeva jooksul Eestisse saabumise päevast arvates elu- või asukohajärgsele prefektuurile.
 
 (2) [Kehtetu]
 

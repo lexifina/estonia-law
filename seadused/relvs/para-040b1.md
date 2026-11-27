@@ -2,7 +2,7 @@
 
 (1) Relvakandmisluba on juriidilise isiku või etendusasutuse töötajale, laskespordiklubi liikmele või käesoleva seaduse § 31 lõike 5¹ punktides 1 ja 2 nimetatud äriühingu, mittetulundusühingu või sihtasutuse liikmele relva kandmiseks ja edasitoimetamiseks ettenähtud luba.
 
-(2) Juriidiline isik esitab Politsei- ja Piirivalveametile põhjendatud taotluse relvakandmisloa väljastamiseks oma töötajale, laskespordiklubi liikmele või käesoleva seaduse § 31 lõike 5¹ punktides 1 ja 2 nimetatud äriühingu, mittetulundusühingu või sihtasutuse liikmele, kellel on taotletava relvaliigi käitlemiseks kehtiv relvaluba.
+(2) Juriidiline isik esitab Politsei- ja Piirivalveametile põhjendatud taotluse relvakandmisloa väljastamiseks oma töötajale, laskespordiklubi liikmele või käesoleva seaduse § 31 lõike 5¹ punktides 1 ja 2 nimetatud äriühingu, mittetulundusühingu või sihtasutuse liikmele, kes on Euroopa Liidu või NATO liikmesriigi kodanik ning kellel on taotletava relvaliigi käitlemiseks kehtiv relvaluba.
 
 (3) Relvakandmisloa taotluses märgitakse relvaomanikust juriidilise isiku nimi ja registrikood, käesoleva seaduse § 31 lõikes 1 sätestatud relva otstarve ja hoiukoha aadress, isiku ees- ja perekonnanimi ning isikukood ning selle relva liik, mark, mudel ja kaliiber, mille kandmiseks luba taotletakse.
 

@@ -30,9 +30,21 @@
 
 - 1) Kaitseväe ametitõendi või Kaitseliidu liikmetõendi;
 
-- 2) esindusorganisatsiooni kinnituse organisatsiooni liikmeks olemise kohta;
+- 2) esindusorganisatsiooni kinnituse organisatsiooni liikmeks olemise kohta.
 
-- 3) Kaitseväe tõendi, mis tõendab isiku määramist sõjaaja ametikohale.
+- 3) [Kehtetu]
+
+(1⁶) Isik, kes taotleb relvaluba käesoleva seaduse § 28 lõike 1 punktis 1 sätestatud otstarbel selleks, et toetada § 29¹ lõikes 1 nimetatud alaealise jahipidamisega tegelemist, peab lisaks käesoleva paragrahvi lõikes 1 nimetatule tõendama, et alaealisel on:
+
+- 1) kehtiv jahitunnistus ja
+
+- 2) jahiorganisatsiooni kinnitus aktiivselt jahiorganisatsiooni tegevuses osalemise kohta.
+
+(1⁷) Isik, kes taotleb relvaluba käesoleva seaduse § 28 lõike 1 punktis 2 või 2¹ sätestatud otstarbel selleks, et toetada § 29¹ lõikes 2 nimetatud alaealise laskespordiga tegelemist, peab lisaks käesoleva paragrahvi lõikes 1 nimetatule tõendama, et:
+
+- 1) alaealine harjutab aktiivselt laskevõistlusel osalemiseks või osaleb laskevõistlusel, mida on tunnustanud laskespordiorganisatsioon või rahvusvaheline ametlikult tunnustatud laskespordiföderatsioon, ja
+
+- 2) alaealine on vastava laskespordiorganisatsiooni liige ning tal on laskeinstruktori või treeneri kinnitus regulaarses treeningtegevuses osalemise kohta.
 
 (2) Füüsilise isiku relvaluba annab selle omajale õiguse käidelda relvaloale kantud relva või sama liiki relva ja selle laskemoona ning helisummutit, lasersihikut ja öösihikut käesoleva seaduse ning selle alusel kehtestatud õigusaktidega sätestatud tingimustel ja korras. Relvaluba, millele on kantud vaid relva liik, annab selle omajale õiguse soetada relva kasutusse andmise üleandmise-vastuvõtmise akti alusel kasutusse võetud relva laskemoona.
 
@@ -60,6 +72,22 @@
 
 (3) Füüsilisele isikule kuuluva relva kohta võidakse väljastada mitu relvaluba. Relvaluba, mis on väljastatud füüsilisele isikule, kes ei ole relva omanik, nimetatakse paralleelrelvaloaks.
 
+(3¹) 16–17-aastane isik, kes taotleb paralleelrelvaluba käesoleva seaduse § 28 lõike 1 punktis 1 nimetatud otstarbel, peab lisaks käesoleva paragrahvi lõikes 1 nimetatule tõendama, et tal on:
+
+- 1) kehtiv jahitunnistus ja
+
+- 2) jahiorganisatsiooni kinnitus aktiivselt jahiorganisatsiooni tegevuses osalemise kohta ning
+
+- 3) lapsevanema või eestkostja kirjalikku taasesitamist võimaldavas vormis nõusolek loa taotlemiseks.
+
+(3²) 15–17-aastane isik, kes taotleb paralleelrelvaluba käesoleva seaduse § 28 lõike 1 punktis 2 või 2¹ nimetatud otstarbel, peab lisaks käesoleva paragrahvi lõikes 1 nimetatule tõendama, et:
+
+- 1) ta harjutab aktiivselt laskevõistlusel osalemiseks või osaleb laskevõistlusel, mida on tunnustanud laskespordiorganisatsioon või rahvusvaheline ametlikult tunnustatud laskespordiföderatsioon, ja
+
+- 2) ta on vastava laskespordiorganisatsiooni liige ning tal on laskeinstruktori või treeneri kinnitus regulaarses treeningtegevuses osalemise kohta ja
+
+- 3) tal on selleks lapsevanema või eestkostja kirjalikku taasesitamist võimaldavas vormis nõusolek.
+
 (4) Paralleelrelvaluba antakse ühele või kahele füüsilisele isikule juhul, kui relvaomanik on andnud kirjaliku nõusoleku temale kuuluva relva kasutamiseks konkreetselt näidatud isiku või isikute poolt.
 
 (4¹) Paralleelrelvaloale kantakse käesoleva paragrahvi lõikes 2¹ nimetatud andmetele lisaks relvaomaniku ees- ja perekonnanimi ning isikukood.
@@ -72,7 +100,9 @@
 
 - 2) hoida ja edasi toimetada (vedada) relva, helisummutit, öösihikut, laskemoona ja piiratud käibega padrunisalve;
 
-- 3) anda relva, helisummutit, öösihikut, laskemoona ja piiratud käibega padrunisalve oma töötajale, laskespordiklubi liikmele või käesoleva seaduse § 31 lõike 5¹ punktides 1 ja 2 nimetatud isikule kandmiseks ja edasi toimetamiseks.
+- 3) anda relva, helisummutit, öösihikut, laskemoona ja piiratud käibega padrunisalve oma töötajale, laskespordiklubi liikmele või käesoleva seaduse § 31 lõike 5¹ punktides 1 ja 2 nimetatud isikule kandmiseks ja edasi toimetamiseks;
+
+- 4) anda Eestis spordivõistlusel või treeningul osalemiseks või jahipidamiseks teise isiku kasutusse kuni viieks ööpäevaks käesoleva seadusega kehtestatud korras registreeritud relva, helisummuti, lasersihiku, öösihiku ja laskemoona tingimusel, et isik on Euroopa Liidu või NATO liikmesriigi kodanik ning tal on seda liiki sporditulirelva või jahitulirelva kohta antud relvaluba.
 
 (6¹) Juriidilise isiku relvaloale kantakse järgmised andmed:
 
@@ -96,9 +126,13 @@
 
 - 10) loa kehtivuse lõppkuupäev.
 
+(6²) Käesoleva paragrahvi lõike 6 punktis 4 nimetatud juhul relva kasutusse andmisel kohaldatakse relva väljastamisele ning tagastamisele käesoleva seaduse § 52 lõigetes 1–4 ja 6 sätestatud korda ja tingimusi.
+
 (7) Relvaloa kehtivusaeg on kuni viis aastat, kuid mitte pikem kui isikule väljastatud tervisetõendi kehtivusaeg. Paralleelrelvaloa kehtivus on piiratud relvaomaniku relvaloa kehtivusega ja paralleelrelvaluba kaotab kehtivuse relvaomaniku relvaloa kehtetuks tunnistamise korral või relvaomaniku taotluse alusel. Sellisel juhul on isikul õigus vahetada paralleelrelvaluba relvaloa vastu kolme kuu jooksul alates loa kehtivuse lõppemise päevast.
 
 (7¹) Relvaluba ja paralleelrelvaluba, mille kehtivus lõpeb eriolukorra ajal, kehtib edasi eriolukorra ajal ja 60 päeva eriolukorra lõppemisest arvates, hoolimata tervisetõendi kehtivuse lõppemisest.
+
+(7²) Käesoleva seaduse § 29 lõikes 1² nimetatud 15–18-aastasele isikule väljastatud paralleelrelvaluba kehtib kuni isiku 19-aastaseks saamiseni.
 
 (8) Relvaluba antakse välja lühemaks tähtajaks:
 

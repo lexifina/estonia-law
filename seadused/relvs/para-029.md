@@ -8,7 +8,9 @@
 
 (1¹) Rohkem kui kaheksa üksnes turvalisuse tagamise otstarbel soetatud tulirelva omamise korral kohaldatakse nendele relvadele ka käesoleva seaduse § 25 lõikes 7 kollektsioneerimise kohta sätestatut.
 
-(2) Sporditulirelv on rahvusvaheliselt tunnustatud, laskmisega seotud spordiala harrastamiseks ettenähtud tulirelv. Sporditulirelva võib isik soetada, omada ja vallata tingimusel, et ta on vastava spordialaga tegeleva laskespordiklubi liige.
+(1²) 16–18-aastane isik võib vallata jahitulirelva jahipidamiseks ja 15–18-aastane isik sporditulirelva vastava spordialaga tegelemiseks paralleelrelvaloa alusel tingimusel, et tal on selleks lapsevanema või eestkostja kirjalikku taasesitamist võimaldavas vormis nõusolek.
+
+(2) Sporditulirelv on rahvusvaheliselt tunnustatud, laskmisega seotud spordiala harrastamiseks ettenähtud tulirelv. Sporditulirelva võib isik soetada, omada ja vallata tingimusel, et tema, tema laps või eestkostetav on vastava spordialaga tegeleva laskespordiklubi liige.
 
 (2¹) Pneumo-, külm- ja heitrelva võib isik vastava spordialaga tegelemiseks soetada, omada ja vallata tingimusel, et ta on selle spordialaga tegeleva spordiklubi või muu mittetulundusühingu liige, mille üheks põhikirjaliseks tegevuseks on vastava spordialaga tegelemine.
 
@@ -18,7 +20,7 @@
 
 - 2) muul kultuurilisel eesmärgil, kui ta on etendusasutuste seaduse tähenduses etendusasutuse töötaja või sellise juriidilise isiku liige, kes on Eesti äriregistrisse või mittetulundusühingute ja sihtasutuste registrisse kantud äriühing, mittetulundusühing või sihtasutus, kelle üks põhikirjalisi tegevusi on korraldada avalikkusele mõeldud üritusi, kus võib olla vaja kasutada akustilist relva.
 
-(3) Jahitulirelv on jahipidamiseks ette nähtud sileraudne püss, vintraudne püss, kombineeritud püss, püstol ja revolver. Jahipidamiseks ette nähtud sileraudsel, vintraudsel ja kombineeritud püssil peab olema kergesti lülitatav kaitseriiv. Isik võib jahitulirelva soetada, seda omada ja vallata tingimusel, et tal on jahitunnistus.
+(3) Jahitulirelv on jahipidamiseks ette nähtud sileraudne püss, vintraudne püss, kombineeritud püss, püstol ja revolver. Jahipidamiseks ette nähtud sileraudsel, vintraudsel ja kombineeritud püssil peab olema kergesti lülitatav kaitseriiv. Isik võib jahitulirelva soetada, seda omada ja vallata tingimusel, et temal, tema lapsel või eestkostetaval on jahitunnistus.
 
 (4) Isik võib Eestis spordivõistlusel osalemiseks või jahipidamiseks anda teise isiku kasutusse kuni viieks ööpäevaks käesoleva seadusega kehtestatud korras registreeritud relva ning laskemoona tingimusel, et teisel isikul on seda liiki jahitulirelva või sporditulirelva kohta antud relvaluba. Kontrollimisel peab olema võimalik kohe tõendada relva ning laskemoona kasutusse andmist relvaomaniku poolt. Vajaduse korral koostatakse üleandmise-vastuvõtmise akt, mis sisaldab:
 

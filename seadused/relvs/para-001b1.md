@@ -1,6 +1,6 @@
 # § 1¹. Mõisted
 
-(1) Käesolevas seaduses mõistetakse relvana käesoleva seaduse §-s 11 nimetatud relvi.
+(1) Käesolevas seaduses mõistetakse relvana käesoleva seaduse §-s 11 ja § 83³ lõikes 1 nimetatud relvi.
 
 (2) Relva ja laskemoona käitlemine on käesoleva seaduse tähenduses relvade ja laskemoona valmistamine, müük, soetamine, omamine, valdamine, hoidmine, hooldamine, kandmine, edasitoimetamine, vedu, sissevedu, väljavedu, võõrandamine, pärimine, leidmine ja hävitamine ning relvade parandamine, ümbertegemine, laskekõlbmatuks muutmine, lammutamine ja laenutamine.
 
@@ -16,8 +16,8 @@
 
 - 1) tegevväelane kaitseväeteenistuse seaduse § 7 tähenduses;
 
-- 2) sõjaaja ametikohale määratud Kaitseliidu tegevliige;
+- 2) Kaitseliidu tegevliige või toetajaliige;
 
-- 3) sõjaaja ametikohale määratud reservis olev isik, kes on riigieelarvest tegevustoetust saava reservis olevate isikute esindusorganisatsiooni liige (edaspidi esindusorganisatsioon).
+- 3) riigieelarvest tegevustoetust saava reservis olevate isikute esindusorganisatsiooni (edaspidi esindusorganisatsioon) liige.
 
 (8) Eesti riigilippu kandval laeval relvastatud laevakaitset osutav ettevõtja on käesoleva seaduse tähenduses ettevõtja, kes on meresõiduohutuse seaduse § 75³ kohaselt kaasatud laeval kõrgendatud ohu piirkonnas osutama relvastatud laevakaitset.

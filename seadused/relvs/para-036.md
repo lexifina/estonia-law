@@ -12,7 +12,7 @@
 
 - 5) on piiratud teovõimega ja kellele on seetõttu määratud eestkostja;
 
-- 6) on karistatud karistusseadustiku §-s 91¹, 115, 116, 117, 118, 118¹, 119, 119¹, 120, 121, 151, 183, 185, 187, 200, 251, 255, 256, 263, 414, 415, 416, 418, 418¹, 418², 419, 420, 423² või 424 sätestatud kuriteo eest;
+- 6) on karistatud karistusseadustiku §-s 91¹, 115, 116, 118, 118¹, 119¹, 120, 121, 151, 183, 185, 187, 200, 251, 255, 256, 263, 414, 415, 416, 418, 418¹, 418², 419, 420, 423² või 424 sätestatud kuriteo eest;
 
 - 6¹) on karistatud tulirelva, laskemoona, lõhkeseadeldise või lõhkeainega toimepandud kuriteo eest või karistusseadustiku §-s 89, 90, 113, 114, 184, 231, 232, 233, 234, 234¹, 234², 235, 235¹, 235², 235³, 236, 237, 237¹, 237², 237³, 237⁴, 237⁵, 237⁶, 238, 239, 241, 244, 246, 274 või 302 sätestatud kuriteo eest, sõltumata sellest, kas need karistusandmed on karistusregistrist kustutatud;
 

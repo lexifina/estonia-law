@@ -18,8 +18,14 @@
 
 (6¹) Lennuohutuse tagamise eesmärgil esitatakse Transpordiametile lahtise lasketiiru ja laskepaiga laskeala keskpunkti koordinaadid WGS-84 süsteemis, ohuala maksimaalne kõrgus meetrites ning laskeala diagonaali pikkus meetrites vähemalt 90 päeva enne lasketiirus tegevuse alustamist või 30 päeva enne laskepaiga kasutuselevõttu.
 
-(7) Lasketiiru ja laskepaiga ning laskevõistluse ja treeninglaskmise ohutusnõuded kehtestab valdkonna eest vastutav minister määrusega.
+(7) Lasketiiru, laskepaiga, laskevõistluse ja treeninglaskmise ohutusnõuded ning lasketiirus ja laskepaigas laskmise eest vastutava ja laskmist läbiviiva isiku kohustused kehtestab valdkonna eest vastutav minister määrusega.
 
 (8) [Kehtetu]
 
 (9) Käesolevas paragrahvis kasutatud termineid ja esitatud nõudeid kohaldatakse teenistusrelvi käitleva asutuse lasketiirule ja laskepaigale.
+
+(10) Teenistusrelvi käitlev asutus kontrollib oma lasketiiru ja laskepaiga vastavust käesoleva paragrahvi lõike 7 alusel kehtestatud nõuetele vähemalt üks kord aastas.
+
+(11) Teenistusrelvi käitlev asutus teavitab käesoleva paragrahvi lõikes 10 nimetatud kontrolli tulemusest viivitamata käesoleva seaduse § 88 lõikes 2 nimetatud asutust.
+
+(12) Käesoleva paragrahvi lõikes 10 nimetatud kontrolli korra kehtestab teenistusrelvi käitleva asutuse juht või tema volitatud ametnik.

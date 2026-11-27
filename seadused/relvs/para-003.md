@@ -2,15 +2,15 @@
 
 (1) Relvad jagunevad põhilise kasutusvaldkonna järgi järgmiselt:
 
-- 1) ametirelv – relv, mis on seadusega ette nähtud avalikku võimu teostavatele valitsusasutustele, kohaliku omavalitsuse organitele ja asutustele ning kohtutele teenistusülesannete täitmiseks, sisekaitselisele rakenduskõrgkoolile õppetööks ja teenistusülesande täitmiseks ning Kaitseliidule teenistuskohustuste täitmiseks;
+- 1) ametirelv – relv, mis on seadusega ette nähtud valitsusasutustele, kohaliku omavalitsuse organitele ja asutustele ning kohtutele teenistusülesannete täitmiseks, sisekaitselisele rakenduskõrgkoolile õppetööks ja teenistusülesande täitmiseks ning Kaitseliidule teenistuskohustuste täitmiseks;
 
 - 2) tsiviilrelv ‒ relv, mis on põhiliselt ette nähtud jahipidamiseks, asjakohase spordialaga tegelemiseks või turvalisuse tagamiseks.
 
 (2) Ametirelvad jagunevad järgmiselt:
 
-- 1) teenistusrelv – relv, mis on ette nähtud avalikku võimu teostavatele valitsusasutustele, kohaliku omavalitsuse organitele ja asutustele ning kohtutele teenistusülesannete täitmiseks ning sisekaitselisele rakenduskõrgkoolile õppetööks ja teenistusülesande täitmiseks;
+- 1) teenistusrelv – relv, mis on ette nähtud valitsusasutustele, kohaliku omavalitsuse organitele ja asutustele ning kohtutele teenistusülesannete täitmiseks ning sisekaitselisele rakenduskõrgkoolile õppetööks ja teenistusülesande täitmiseks;
 
-- 2) sõjaväerelv – relv, mis on ette nähtud Kaitseministeeriumi valitsemisala asutustele teenistusülesannete või teenistuskohustuste täitmiseks.
+- 2) sõjaväerelv – relv, mis on ette nähtud Kaitseministeeriumi valitsemisala asutustele ja Kaitseliidule teenistusülesannete või teenistuskohustuste täitmiseks.
 
 (3) Sõjarelv on sõjalisel otstarbel kasutatav või sõjalisel otstarbel kasutamiseks konstrueeritud, valmistatud, määratud või kohandatud relv või relvasüsteemi üks oluline osa.
 

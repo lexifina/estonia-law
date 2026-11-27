@@ -18,4 +18,10 @@
 
 (2) Piiratud tsiviilkäibega relvi võib soetada käesoleva seaduse §-s 32 sätestatud relvasoetamisloa (edaspidi soetamisluba) alusel koos järgneva registreerimisega relvaomaniku või -valdaja nimele, välja arvatud juhul, kui relv soetatakse relvade, tulirelva osade või laskemoona valmistamisega, relvade, tulirelva osade või laskemoona müügiga või relvade ja tulirelva osade ümbertegemise ja parandamise teenuse osutamisega tegelemiseks.
 
+(2¹) Piiratud tsiviilkäibega laskemoon on piiratud tsiviilkäibega relvas kasutatav laskemoon, püssirohi ja sütikud.
+
+(2²) Piiratud tsiviilkäibega laskemoona hoitakse käesoleva seaduse §-s 46 sätestatud nõuete kohaselt.
+
 (3) Piiratud tsiviilkäibega relvadele mõeldud laskemoona, püssirohtu ja sütikuid võib soetada käesoleva seaduse §-des 32 ja 34 sätestatud soetamisloa või relvaloa alusel, välja arvatud relvade, tulirelva osade või laskemoona valmistamisega, relvade, tulirelva osade või laskemoona müügiga või relvade ja tulirelva osade ümbertegemise ja parandamise teenuse osutamisega tegelemiseks.
+
+(4) Piiratud tsiviilkäibega relvadele mõeldud laskemoona, püssirohtu ja sütikuid ei või soetada käesoleva seaduse § 29 lõikes 1² nimetatud 15–18-aastane isik paralleelrelvaloa alusel.
