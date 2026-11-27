@@ -14,7 +14,7 @@
 
 (3) Krediidiasutusel on õigus avaldada klienti puudutav pangasaladus kolmandale isikule, kui:
 
-- 1) krediidiasutuse õigus või kohustus avaldada pangasaladust tuleneb käesolevas paragrahvis sätestatust või
+- 1) krediidiasutuse õigus või kohustus avaldada pangasaladust tuleneb käesolevas paragrahvis või käesoleva seaduse §-s 89⁴ sätestatust või
 
 - 2) klient on andnud pangasaladuse avaldamiseks nõusoleku või
 
