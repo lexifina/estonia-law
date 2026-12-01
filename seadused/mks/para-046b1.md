@@ -10,7 +10,7 @@
 
 - 4) maksukohustuslase nimi või ärinimi koos isikukoodi või sünniaja või registrikoodiga või muud isiku identifitseerimist võimaldavad andmed;
 
-- 5) korralduse andmise õiguslik alus;
+- 5) korralduse andmise õiguslik ja käesoleva seaduse § 61 lõikes 2 nimetatud faktiline alus;
 
 - 6) korraldusega tehtav ettekirjutus;
 

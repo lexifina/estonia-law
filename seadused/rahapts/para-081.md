@@ -1,6 +1,6 @@
 # § 81. Maksekonto teabe automatiseeritud edastamise kohustuslikkus
 
-(1) Krediidi- ja finantseerimisasutus, kes on kliendile avanud maksekonto (edaspidi konto), millele on väljastatud IBAN-kood, või üürinud hoiulaeka, peab tagama, et täitemenetluse seadustiku §-s 63 nimetatud täitmisregistri kaudu on kättesaadavad vähemalt käesoleva paragrahvi lõigetes 1¹–1⁵ nimetatud andmed.
+(1) Krediidi- ja finantseerimisasutus, kes on kliendile avanud maksekonto (edaspidi konto), millele on väljastatud IBAN-kood, või üürinud hoiulaeka, teeb täitemenetluse seadustiku §-s 63 nimetatud täitmisregistri infovahetuskanali kaudu Rahapesu Andmebüroole kättesaadavaks käesoleva paragrahvi lõigetes 1¹–1⁵ nimetatud andmed.
 
 (1¹) Konto omaniku ja hoiulaeka üürile võtja kohta tehakse kättesaadavaks:
 
@@ -34,7 +34,11 @@
 
 - 2) konto avamise kuupäev;
 
-- 3) konto sulgemise kuupäev.
+- 3) konto sulgemise kuupäev;
+
+- 4) saldo;
+
+- 5) konto väljavõte.
 
 (1⁵) Hoiulaeka kohta tehakse kättesaadavaks hoiulaeka kasutusse andmise lepingu:
 

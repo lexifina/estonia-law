@@ -1,6 +1,6 @@
 # § 51. Teate konfidentsiaalsus
 
-(1) Kohustatud isikul, juriidiliseks isikuks oleva kohustatud isiku struktuuriüksusel, juhtorgani liikmel ja töötajal on keelatud isikut, selle isiku tegelikku kasusaajat, esindajat või kolmandat isikut teavitada nende kohta Rahapesu Andmebüroole esitatud teatest, sellise teate esitamise plaanist või esitamise toimumisest ning Rahapesu Andmebüroo poolt käesoleva seaduse §-de 57 ja 58 alusel tehtud ettekirjutusest või kriminaalmenetluse alustamisest. Kohustatud isik võib teavitada isikut Rahapesu Andmebüroo poolt talle seatud konto käsutamisest või muust piirangust pärast seda, kui Rahapesu Andmebüroo tehtud ettekirjutus on täidetud.
+(1) Kohustatud isikul, juriidiliseks isikuks oleva kohustatud isiku struktuuriüksusel, juhtorgani liikmel ja töötajal on keelatud isikut, selle isiku tegelikku kasusaajat, esindajat või kolmandat isikut teavitada nende kohta Rahapesu Andmebüroole esitatud teatest, sellise teate esitamise plaanist või esitamise toimumisest ning Rahapesu Andmebüroo poolt käesoleva seaduse § 54 lõike 1 punktides 1, 8 ja 9 sätestatud ülesandeid täites tehtud päringutest ning §-de 57 ja 58 alusel tehtud ettekirjutusest või kriminaalmenetluse alustamisest. Kohustatud isik võib teavitada isikut Rahapesu Andmebüroo poolt talle seatud konto käsutamisest või muust piirangust pärast seda, kui Rahapesu Andmebüroo tehtud ettekirjutus on täidetud.
 
 (2) Käesoleva paragrahvi lõikes 1 sätestatud keeldu ei rakendata teabe esitamisel:
 
