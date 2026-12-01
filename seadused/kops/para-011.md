@@ -16,9 +16,9 @@
 
 (1²) Valdkonna eest vastutav minister kehtestab määrusega:
 
-- 1) käesoleva paragrahvi lõike 1 punktis 4 nimetatud deklaratsiooni vormi;
+- 1) käesoleva paragrahvi lõike 1 punktis 4 nimetatud deklaratsiooni andmekoosseisu;
 
-- 2) käesoleva paragrahvi lõike 1 punktis 5 nimetatud tõendi vormi.
+- 2) käesoleva paragrahvi lõike 1 punktis 5 nimetatud tõendi andmekoosseisu.
 
 (2) Kui füüsilisest isikust ettevõtja on käesoleva seaduse kohaselt kohustatud tasuma makset, on Maksu- ja Tolliamet kohustatud arvutama füüsilise isiku tuludeklaratsiooni, maksukohustuslaste registri ja pensioniregistri andmete alusel makse suuruse ning väljastama füüsilisest isikust ettevõtjale maksuteate tasumisele kuuluva makse suuruse kohta hiljemalt sotsiaalmaksuga maksustamise perioodile järgneva aasta 1. septembril. Maksuteadet ei väljastata elektrooniliselt esitatud deklaratsiooni puhul. Maksuhaldur avaldab maksuarvestuse Maksu- ja Tolliameti e-teenuse keskkonnas „e-maksuamet/e-toll” ning teavitab kohustuste tekkimise tähtpäevast ja võimalusest tutvuda maksuarvestusega keskkonnas „e-maksuamet/e-toll”.
 

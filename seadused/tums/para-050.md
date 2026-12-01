@@ -56,4 +56,4 @@
 
 (8) Lõikes 7 nimetatud andmetele esitatavad nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(9) Lõikes 2 nimetatud väljamakse tegija on maksumaksja nõudmisel kohustatud andma tõendi kalendrikuu jooksul tehtud lõikes 2 nimetatud väljamaksete kohta järgmise kalendrikuu 5. kuupäevaks. Tõendil näidatakse väljamakse kogusumma ja selle osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud. Tõendi vormi ja täitmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(9) Lõikes 2 nimetatud väljamakse tegija on maksumaksja nõudmisel kohustatud andma tõendi kalendrikuu jooksul tehtud lõikes 2 nimetatud väljamaksete kohta järgmise kalendrikuu 5. kuupäevaks. Tõendil näidatakse väljamakse kogusumma ja selle osa, mis on või mille aluseks olev kasumiosa on tulumaksuga maksustatud. Tõendi andmekoosseisu ja täitmise korra kehtestab valdkonna eest vastutav minister määrusega.

@@ -6,7 +6,7 @@
 
 (2¹) Residendist krediidiasutus ja mitteresidendist krediidiasutuse Eesti filiaal on kohustatud esitama iga kvartali kolmanda kuu 10. kuupäevaks Maksu- ja Tolliametile maksudeklaratsiooni eelmise kvartali kasumi kohta.
 
-(3) Lõigetes 1–2¹ ja §-des 54⁴ ja 54⁹ nimetatud maksudeklaratsiooni ja selle lisade vormid ning nende täitmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(3) Lõigetes 1–2¹ ja §-des 54⁴ ja 54⁹ nimetatud maksudeklaratsiooni ja selle lisade andmekoosseisu ning täitmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (4) Maksumaksja on kohustatud kandma §-de 48–53 alusel maksmisele kuuluva tulumaksu Maksu- ja Tolliameti pangakontole hiljemalt maksustamisperioodile järgneva kalendrikuu 10. kuupäevaks.
 
