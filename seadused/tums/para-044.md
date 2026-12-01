@@ -50,4 +50,4 @@
 
 - 5) isik, kes soovib kasutada § 39 lõikes 3 sätestatud õigust.
 
-(7) Tuludeklaratsioonide ning nende lisade vormid ja täitmise kord kehtestatakse valdkonna eest vastutava ministri määrusega.
+(7) Tuludeklaratsioonide ja nende lisade andmekoosseisu ning täitmise korra kehtestab valdkonna eest vastutav minister määrusega.

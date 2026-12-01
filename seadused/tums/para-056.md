@@ -8,4 +8,4 @@
 
 (2¹) [Kehtetu]
 
-(3) Lõigetes 1 ja 1¹ nimetatud deklaratsioon esitatakse väljamakse tegemise kuule järgneva kalendrikuu 10. kuupäevaks. Deklaratsiooni vormi ja täitmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(3) Lõigetes 1 ja 1¹ nimetatud deklaratsioon esitatakse väljamakse tegemise kuule järgneva kalendrikuu 10. kuupäevaks. Deklaratsiooni andmekoosseisu ja täitmise korra kehtestab valdkonna eest vastutav minister määrusega.
