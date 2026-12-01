@@ -13,3 +13,7 @@
 (4) [Kehtetu]
 
 (5) Riigile kuuluvate notari dokumentide säilitamise tähtajad ja säilitamise ning üleandmise korra kehtestab valdkonna eest vastutav minister. Notari ametiteenuste osutamise käigus koostatud muude notari dokumentide säilitamise tähtajad ja säilitamise ning üleandmise korra kehtestab Notarite Koda.
+
+(6) Kaugtõestamise teel tehtud tõestamistoimingu salvestist säilitatakse 10 aastat.
+
+(7) Kaugtõestamise teel notari ametitoimingus osaleva isiku fotot ning tema isiku tuvastamiseks ja isikusamasuse kontrollimiseks vajalikke andmeid säilitatakse 10 aastat.
