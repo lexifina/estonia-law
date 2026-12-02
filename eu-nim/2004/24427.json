@@ -10,7 +10,7 @@
   "entry_into_force": null,
   "notification_date": "2004-02-26",
   "commission_reference": "MNE(2003)54427",
-  "nim_celex": "71986L0609EST_24427",
+  "nim_celex": "71991L0629EST_24427",
   "nim_id": "24427",
   "transposes_celex": [
     "31986L0609",
@@ -27,6 +27,6 @@
   ],
   "cellar": "http://publications.europa.eu/resource/cellar/1de8c9e7-631f-4f7e-ab3c-a8d5f3bf5182",
   "source": "https://publications.europa.eu/webapi/rdf/sparql",
-  "retrieved": "2026-11-16",
+  "retrieved": "2026-12-02",
   "text_status": "metadata only (the EU record of the measure); the official text is in Riigi Teataja"
 }
